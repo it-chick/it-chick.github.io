@@ -113,32 +113,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l1-x2", type:"mcq", after:1, q:"Mei’s recipe site uses JavaScript to scale ingredient amounts when you change the number of servings. A friend says she’ll need a paid dynamic host for that. Is the friend right?", options:[
-      {t:"No: the JavaScript runs in the visitor’s browser", ok:true, why:"That means a free static host can serve it. The host only sends the .js file; the calculation happens on the visitor’s device. Static hosting is enough."},
-      {t:"Yes: any JavaScript needs a dynamic host", why:"Server-side programs need a dynamic host. Browser JavaScript is just another file a static host sends."},
-      {t:"Yes: the numbers change, so the whole site is dynamic", why:"“Dynamic site” means the server builds pages. Here the page changes in the browser after it arrives."},
-      {t:"No, but only if she removes the JavaScript", why:"There’s no need to remove it. Static hosts serve JavaScript files like any other file."}
+      {t:"No: the JavaScript runs in the visitor’s browser", ok:true, why:"The host only sends the .js file, and the calculation happens on the visitor’s own device. A free static host can do that, so static hosting is enough."},
+      {t:"Yes: any JavaScript needs a dynamic host", why:"A program that runs on the server needs a dynamic host. JavaScript for the browser is just another file that a static host sends."},
+      {t:"Yes: the numbers change, so the whole site is dynamic", why:"In a dynamic site, the server builds the pages. Mei’s page arrives as a finished file, and then it changes in the browser."},
+      {t:"No, but only if she removes the JavaScript", why:"She doesn’t need to remove it. Static hosts send JavaScript files like any other file."}
     ]},
     {id:"t2u5-l1-x1", type:"sort", after:2, q:"Priya is planning features for a community library’s site. Which can run on a static host as plain files, and which need a server program or an outside service?", buckets:["Works as a static site","Needs a server or a service"], items:[
-      {t:"Opening hours and a map image", b:0, why:"Ready-made text and an image: the host just sends the files."},
-      {t:"A JavaScript quiz that shows your score straight away", b:0, why:"The quiz runs in the visitor’s browser. Nothing has to be stored on the server."},
-      {t:"A dark-mode button that toggles a CSS class", b:0, why:"JavaScript in the browser changes the page. No server work is needed."},
-      {t:"A members’ area where people log in", b:1, why:"Logins mean checking passwords and remembering who is signed in, which needs a server program and a database."},
-      {t:"A form that stores book reviews for everyone to read", b:1, why:"Keeping what visitors send and showing it to others needs storage on a server (or a service that provides it)."},
-      {t:"Paying a late fee by card", b:1, why:"Payments need a secure server-side payment service. Static files can’t process them, and GitHub says Pages sites shouldn’t be used for sensitive transactions."}
+      {t:"Opening hours and a map image", b:0, why:"The text and the image are ready-made, so the host just sends the files."},
+      {t:"A JavaScript quiz that shows your score straight away", b:0, why:"The quiz runs in the visitor’s browser, and the server doesn’t have to store anything."},
+      {t:"A dark-mode button that toggles a CSS class", b:0, why:"JavaScript changes the page in the browser, so the server has no extra work."},
+      {t:"A members’ area where people log in", b:1, why:"To log people in, a site has to check passwords and remember who is signed in. It needs a server program and a database for that."},
+      {t:"A form that stores book reviews for everyone to read", b:1, why:"The site has to keep the reviews that visitors send and show them to others. It needs storage on a server, or a service that provides it."},
+      {t:"Paying a late fee by card", b:1, why:"Card payments need a secure payment service on a server, and static files can’t process them. GitHub also says Pages sites shouldn’t be used for sensitive transactions."}
     ]},
     {id:"t2u5-l1-x7", type:"explain", after:2, q:"Femi thinks his quiz page can’t go on free static hosting because it is “interactive”. Explain what a static site is, why his quiz will work, and what a static site can’t do on its own.", hint:"Where does JavaScript run: on the host’s server or in the visitor’s browser?", model:"A static site is one where the host simply sends the same ready-made files (HTML, CSS, JavaScript, images) to every visitor. A dynamic site runs a program on the server that builds each page, often from a database. Femi’s quiz is fine, because JavaScript runs in the visitor’s browser, not on the server. So quizzes, toggles and slideshows all work on static hosting. A static site can’t keep what visitors send by itself. Saving scores for everyone, user accounts or form messages need a server program or an outside service.", points:["Says a static host sends the same stored files to everyone", "Contrasts it with a dynamic site that runs a program per request", "Says JavaScript runs in the visitor’s browser, so the quiz works", "Says a static site can’t store what visitors send on its own"]},
     {id:"t2u5-l1-x3", type:"match", after:3, q:"Match each word with its meaning.", pairs:[
-      ["Hosting","Renting space on an always-on server that answers visitors","Hosting is the service; the server is the computer it runs on."],
-      ["Deploy","Copying your files to the host and making that version live","Each deploy replaces what visitors see."],
-      ["Static site","The server sends the same ready-made files to everyone","Nothing is built per request, which keeps it fast and simple."],
-      ["Dynamic site","A server program builds pages for each request","Stores, logins and social networks work this way."],
-      ["Domain name","A name such as example.org that DNS links to a host","A name only: it doesn’t store any files itself."]
+      ["Hosting","Renting space on an always-on server that answers visitors","Hosting is the service you rent. The server is the computer that your site runs on."],
+      ["Deploy","Copying your files to the host and making that version live","Each time you deploy, the new version replaces what visitors see."],
+      ["Static site","The server sends the same ready-made files to everyone","The server doesn’t build anything when a visitor asks for a page, so a static site is fast and simple."],
+      ["Dynamic site","A server program builds pages for each request","Stores, sites with logins and social networks work this way."],
+      ["Domain name","A name such as example.org that DNS links to a host","A domain name is only a name. It doesn’t store any files itself."]
     ]},
     {id:"t2u5-l1-x4", type:"order", after:3, q:"Put the steps of updating a static site in order, from editing to the visitor seeing it.", items:[
       {t:"Change the files on your device or in an online editor", why:"Every update starts with a change to the files."},
-      {t:"Upload the changed files to the host (or the repository it watches)", why:"The host can only publish what it has received."},
-      {t:"The host publishes the new version", why:"Publishing swaps the new files in; with GitHub Pages this happens automatically after a save."},
-      {t:"A visitor’s browser loads the page and gets the new version once its cached copy expires", why:"Browsers may reuse saved copies for a while, so the change can take a little longer to appear for people who visited recently."}
+      {t:"Upload the changed files to the host (or the repository it watches)", why:"The host can only publish files that it has received."},
+      {t:"The host publishes the new version", why:"When the host publishes, the new files replace the old ones. With GitHub Pages, this happens automatically after you save."},
+      {t:"A visitor’s browser loads the page and gets the new version once its cached copy expires", why:"Browsers may reuse saved copies for a while. People who visited recently may have to wait a little longer to see the change."}
     ]}
    ],
    apply:{intro:"Plan the site you will publish in Lessons 3 and 4. Use a notes app or paper.", tasks:[
@@ -255,32 +255,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l6-x1", type:"match", after:0, q:"Match each host with a fact about its free plan, as its own page showed it in December 2026.", pairs:[
-      ["GitHub Pages","Public repositories only, and a soft limit of 100 GB of traffic a month","On GitHub Free, Pages works only in public repositories. Its traffic limit is soft."],
-      ["Netlify","300 credits a month; when they run out, projects pause","Netlify’s free plan counts credits and pauses projects until the next month’s credits arrive."],
-      ["Cloudflare Pages","500 builds a month and up to 20,000 files per site","Cloudflare also suggests its Workers product for new projects."]
+      ["GitHub Pages","Public repositories only, and a soft limit of 100 GB of traffic a month","On GitHub Free, Pages works only in public repositories. The traffic limit is a soft one."],
+      ["Netlify","300 credits a month; when they run out, projects pause","Netlify’s free plan counts credits. When they’re used up, it pauses your projects until the next month’s credits arrive."],
+      ["Cloudflare Pages","500 builds a month and up to 20,000 files per site","Cloudflare Pages lists these limits for its free plan. Cloudflare also suggests its Workers product for new projects."]
     ]},
     {id:"t2u5-l1-x6", type:"mcq", after:1, q:"Oluwaseun wants to sell hand-made jewelry with a basket and card payments. Which hosting choice fits?", options:[
-      {t:"A paid host or an online store platform that handles orders and payments", ok:true, why:"Orders and payments need server-side software, and a commercial store is outside the free static hosts’ intended use."},
+      {t:"A paid host or an online store platform that handles orders and payments", ok:true, why:"Orders and payments need software on a server. The free static hosts also aren’t meant for commercial stores."},
       {t:"GitHub Pages, because it’s free and supports custom domains", why:"GitHub’s rules say Pages isn’t for e-commerce or online businesses, and it can’t process payments."},
       {t:"Any static host, adding JavaScript to take card numbers", why:"Never collect card numbers in your own page script. Payments need a secure payment service, and GitHub says Pages sites shouldn’t be used for sensitive transactions such as sending card numbers."},
-      {t:"A domain name only; the registrar will host the store", why:"A domain is a name. It needs hosting and online store software behind it."}
+      {t:"A domain name only; the registrar will host the store", why:"A domain is only a name. Oluwaseun still needs hosting and online store software behind it."}
     ]},
-    {id:"t2u5-l1-x5", type:"number", after:2, q:"Tomás finds a domain for $2 in the first year. The renewal price is $14 a year. What will he pay in total over **four** years?", answer:44, tol:0, unit:"$", why:"First year $2, then three renewals at $14: 2 + 14 + 14 + 14 = **$44**.", wrongs:[
-      {v:8, tol:0, why:"That’s 4 × $2, as if the first-year price lasted. Renewals cost $14 each."},
-      {v:56, tol:0, why:"That’s 4 × $14. The first year is only $2."},
-      {v:16, tol:0, why:"That’s one year at $2 plus one at $14. The question asks for four years."}
+    {id:"t2u5-l1-x5", type:"number", after:2, q:"Tomás finds a domain for $2 in the first year. The renewal price is $14 a year. What will he pay in total over **four** years?", answer:44, tol:0, unit:"$", why:"Tomás pays $2 in the first year and then renews three times at $14: 2 + 14 + 14 + 14 = **$44**.", wrongs:[
+      {v:8, tol:0, why:"You calculated 4 × $2, as if the first-year price stayed the same. Each renewal costs $14."},
+      {v:56, tol:0, why:"You calculated 4 × $14, but the first year costs only $2."},
+      {v:16, tol:0, why:"You added one year at $2 and one at $14. The question asks for four years."}
     ]},
     {id:"t2u5-l6-x2", type:"mcq", after:2, q:"Hana uses the function from Your turn 2:\n\n`function totalCost(first, renewal, years) {`\n`  return first + renewal * (years - 1);`\n`}`\n`console.log(totalCost(4, 15, 1));`\n\nWhat does Console output show?", options:[
-      {t:"`4`", ok:true, why:"Right. With one year, `years - 1` is 0, so `renewal * 0` is 0. Only the first-year price is left: 4 + 0 = 4."},
-      {t:"`19`", why:"That adds one renewal. For one year there are no renewals: `years - 1` is 0."},
-      {t:"`15`", why:"That is the renewal price. In the first year you pay the first-year price, 4."},
-      {t:"`60`", why:"That multiplies 4 by 15. The function multiplies the renewal by `years - 1`, which is 0 here, then adds the first-year price."}
+      {t:"`4`", ok:true, why:"With one year, `years - 1` is 0, so `renewal * 0` is 0. Only the first-year price is left: 4 + 0 = 4."},
+      {t:"`19`", why:"You added one renewal. In one year there are no renewals, because `years - 1` is 0."},
+      {t:"`15`", why:"15 is the renewal price. In the first year, you pay the first-year price, and that’s 4."},
+      {t:"`60`", why:"You multiplied 4 by 15. The function multiplies the renewal by `years - 1`, which is 0 here, and then adds the first-year price."}
     ]},
     {id:"t2u5-l6-x3", type:"mcq", after:5, q:"Lucía studies only on her phone. She turns on two-factor authentication on GitHub with an authenticator app on that phone. Where should she keep her recovery codes?", options:[
-      {t:"Somewhere she can reach without this phone, such as a password manager on another device or a printout at home", ok:true, why:"Right. Recovery codes are for the day the phone is lost or broken. Kept only on that phone, they would be lost with it."},
-      {t:"In a screenshot on the same phone", why:"If the phone is lost, the screenshot is lost too, and so is her way back into the account."},
-      {t:"In a file in her public repository, so she can always find them", why:"A public repository can be read by anyone. Anyone with the codes could get into her account."},
-      {t:"Nowhere: GitHub can always send them again", why:"Recovery codes are shown when you set up two-factor authentication. Save them then, before you close the page."}
+      {t:"Somewhere she can reach without this phone, such as a password manager on another device or a printout at home", ok:true, why:"Lucía needs the recovery codes when her phone is lost or broken. If she kept them only on that phone, she’d lose them with it."},
+      {t:"In a screenshot on the same phone", why:"If she loses the phone, she loses the screenshot too, and then she can’t get back into her account."},
+      {t:"In a file in her public repository, so she can always find them", why:"Anyone can read a public repository, and anyone who has the codes could get into her account."},
+      {t:"Nowhere: GitHub can always send them again", why:"GitHub shows the recovery codes when you set up two-factor authentication. Save them then, before you close the page."}
     ]}
    ],
    apply:{intro:"Check the hosts’ current limits for yourself, and get the account you’ll use in Lesson 3.", tasks:[
@@ -414,31 +414,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l2-x7", type:"sort", after:0, q:"Sione is about to upload his club’s site to a public repository. Which files are fine to upload, and which should stay off it?", buckets:["Fine to publish","Keep out of the repository"], items:[
-      {t:"index.html and about.html", b:0, why:"These are the site itself; they’re meant to be public."},
-      {t:"style.css", b:0, why:"Style sheets are public by nature: every visitor’s browser downloads them."},
-      {t:"Photos the members agreed can go online", b:0, why:"With permission, these belong on the site."},
-      {t:"members.xlsx with names and phone numbers", b:1, why:"A public repository shows every file to anyone, even files the site never links to. Personal data stays off it."},
-      {t:"A text file with the club’s email password", b:1, why:"Passwords never go in a repository. Once committed, it stays in the history even if you delete the file later."},
-      {t:"Draft notes about a member’s complaint", b:1, why:"Private notes aren’t for a public repository; anyone can read them there."}
+      {t:"index.html and about.html", b:0, why:"These pages are the site itself, and everyone is meant to see them."},
+      {t:"style.css", b:0, why:"Style sheets are always public, because every visitor’s browser downloads them."},
+      {t:"Photos the members agreed can go online", b:0, why:"The members gave their permission, so these photos can go on the site."},
+      {t:"members.xlsx with names and phone numbers", b:1, why:"A public repository shows every file to anyone, even files that the site never links to. Personal data must stay out of it."},
+      {t:"A text file with the club’s email password", b:1, why:"Never put a password in a repository. Once it’s committed, it stays in the history even if you delete the file later."},
+      {t:"Draft notes about a member’s complaint", b:1, why:"Anyone can read the files in a public repository, so private notes don’t belong there."}
     ]},
     {id:"t2u5-l2-x3", type:"order", after:4, q:"Put the steps for publishing a new site through the GitHub website in order.", items:[
-      {t:"Create a public repository with a README", why:"Pages needs a repository to publish from; on the free plan it must be public."},
-      {t:"Add your site’s files with Add file (Create new file, or Upload files for the files inside your site folder)", why:"The files must be in the repository before there’s anything to publish."},
-      {t:"Write a commit message and select Commit changes", why:"Nothing is saved to the repository until you commit."},
-      {t:"With the files committed, open Settings → Pages → Deploy from a branch, choose main and / (root), Save", why:"This tells GitHub what to publish and starts a deploy of the files you just committed."},
-      {t:"Wait for the deploy, then select Visit site", why:"Changes can take up to 10 minutes. The Actions tab shows progress."}
+      {t:"Create a public repository with a README", why:"Pages needs a repository to publish from, and on the free plan it must be public."},
+      {t:"Add your site’s files with Add file (Create new file, or Upload files for the files inside your site folder)", why:"GitHub can’t publish anything until your files are in the repository."},
+      {t:"Write a commit message and select Commit changes", why:"GitHub doesn’t save anything to the repository until you commit."},
+      {t:"With the files committed, open Settings → Pages → Deploy from a branch, choose main and / (root), Save", why:"With these settings, you tell GitHub what to publish, and it starts to deploy the files you just committed."},
+      {t:"Wait for the deploy, then select Visit site", why:"Changes can take up to 10 minutes to appear. You can watch the progress in the Actions tab."}
     ]},
     {id:"t2u5-l2-x1", type:"mcq", after:4, q:"Amara’s GitHub username is shown here as `your-username` (it stands for her real one), and her repository is called `garden-club`. She publishes it with GitHub Pages from `main`, `/ (root)`. What is the site’s address?", options:[
-      {t:"`https://your-username.github.io/garden-club/`", ok:true, why:"A project site is at username.github.io followed by the repository name."},
+      {t:"`https://your-username.github.io/garden-club/`", ok:true, why:"The address of a project site is username.github.io, followed by the repository name."},
       {t:"`https://garden-club.github.io/`", why:"The first part of the address is the account name, not the repository name."},
-      {t:"`https://github.com/your-username/garden-club`", why:"That’s the repository page, where the files are listed. The published site is on github.io."},
-      {t:"`https://your-username.github.io/`", why:"That address belongs to a user site, from a repository named `your-username.github.io`."}
+      {t:"`https://github.com/your-username/garden-club`", why:"This is the repository page, where you see the list of files. The published site is on github.io."},
+      {t:"`https://your-username.github.io/`", why:"This address belongs to a user site, which comes from a repository named `your-username.github.io`."}
     ]},
     {id:"t2u5-l2-x9", type:"mcq", after:5, q:"Sione edits `index.html` on GitHub and commits. He opens the **Actions** tab at once. The newest run has a yellow dot. What does that mean, and what should he do?", options:[
-      {t:"The deploy is still running: wait, then check for a green check mark", ok:true, why:"Right. A yellow or orange dot means the run hasn’t finished. Most finish within a few minutes."},
-      {t:"The deploy failed: he should undo his change", why:"A failed run shows a red cross. A dot means it is still running."},
-      {t:"The site has been unpublished", why:"Unpublishing happens only in Settings → Pages. A run in Actions is a deploy."},
-      {t:"His commit wasn’t saved, so he must edit the file again", why:"The run exists because his commit was saved. Each commit to `main` starts a deploy."}
+      {t:"The deploy is still running: wait, then check for a green check mark", ok:true, why:"A yellow or orange dot means that the run hasn’t finished. Most runs finish within a few minutes."},
+      {t:"The deploy failed: he should undo his change", why:"A failed run shows a red cross. The dot means that it’s still running."},
+      {t:"The site has been unpublished", why:"A site is unpublished only in Settings → Pages. When you see a run in Actions, it’s a deploy."},
+      {t:"His commit wasn’t saved, so he must edit the file again", why:"His commit was saved, and that’s why there is a run. Each commit to `main` starts a deploy."}
     ]}
    ],
    apply:{intro:"If you did the three Your turn tasks, your first site is already live. This task makes it yours.", tasks:[
@@ -555,26 +555,26 @@ ICA.addUnit({
    try:[
     {id:"t2u5-l7-x1", type:"match", after:4, q:"These paths are written in `index.html` of the project site `your-username.github.io/club/`. Match each one with the address the browser asks for.", pairs:[
       ["`style.css`","`your-username.github.io/club/style.css`","A relative path starts from the page’s folder, `/club/`."],
-      ["`images/logo.png`","`your-username.github.io/club/images/logo.png`","From `/club/`, down into `images`."],
-      ["`/style.css`","`your-username.github.io/style.css`","The leading slash starts from the top of the domain, outside the project."],
-      ["`https://example.org/seeds`","`example.org/seeds`, on another website","A full address that starts with `https://` goes exactly where it says."]
+      ["`images/logo.png`","`your-username.github.io/club/images/logo.png`","The path starts in `/club/` and then goes down into the `images` folder."],
+      ["`/style.css`","`your-username.github.io/style.css`","The slash at the start means the top of the domain, so the browser looks outside the project."],
+      ["`https://example.org/seeds`","`example.org/seeds`, on another website","A full address that starts with `https://` always leads to the same place, whichever page it’s on."]
     ]},
     {id:"t2u5-l2-x2", type:"spot", after:4, q:"Kenji’s project site is published at `your-username.github.io/bakery/`. Here are his file list and lines from his `index.html`. He wants to keep the lower-case names that his HTML uses. Tap every file name or line that he should change.", ask:"he should change", mono:true, parts:[
-      "Files: ",{t:"index.html", flag:false, why:"Correct name and place: the home page."},", ",{t:"style.css", flag:false, why:"Fine, and it matches the link below."},", ",{t:"images/Bread.JPG", flag:true, why:"The page asks for `images/bread.jpg`. On the server, `Bread.JPG` is a different name, so the image won’t load. Rename one to match the other."},", ",{t:"Menu Page.html", flag:true, why:"A space in a file name becomes `%20` in the address and is easy to mistype. The link below asks for `menu.html`, which doesn’t exist. Rename it `menu.html`."},", ",{t:"logo.png", flag:false, why:"Fine: it’s at the top level of the project, so the page can load it as `logo.png`."},
-      "\nIn index.html:\n",{t:"<link rel=\"stylesheet\" href=\"style.css\">", flag:false, why:"A relative path that matches the file: it loads `your-username.github.io/bakery/style.css`."},"\n",{t:"<img src=\"images/bread.jpg\" alt=\"Sourdough loaf\">", flag:false, why:"The path itself is fine; the problem is the file’s name (see Bread.JPG)."},"\n",{t:"<img src=\"/logo.png\" alt=\"Kenji’s Bakery\">", flag:true, why:"The leading slash means the top of the domain: `your-username.github.io/logo.png`, outside the project. Use `logo.png`."},"\n",{t:"<a href=\"menu.html\">Menu</a>", flag:false, why:"A good link: once the file is renamed `menu.html`, it works."}
+      "Files: ",{t:"index.html", flag:false, why:"The home page has the correct name and is in the right place."},", ",{t:"style.css", flag:false, why:"The file name is fine, and it matches the link below."},", ",{t:"images/Bread.JPG", flag:true, why:"The page asks for `images/bread.jpg`. For the server, `Bread.JPG` is a different name, so the image won’t load. Kenji should rename the file to match."},", ",{t:"Menu Page.html", flag:true, why:"A space in a file name becomes `%20` in the address, and people easily mistype it. The link below also asks for `menu.html`, and that file doesn’t exist. Kenji should rename this one `menu.html`."},", ",{t:"logo.png", flag:false, why:"The logo is at the top level of the project, so the page can load it as `logo.png`."},
+      "\nIn index.html:\n",{t:"<link rel=\"stylesheet\" href=\"style.css\">", flag:false, why:"This relative path matches the file, so it loads `your-username.github.io/bakery/style.css`."},"\n",{t:"<img src=\"images/bread.jpg\" alt=\"Sourdough loaf\">", flag:false, why:"This path is fine. The problem is the name of the file (see Bread.JPG)."},"\n",{t:"<img src=\"/logo.png\" alt=\"Kenji’s Bakery\">", flag:true, why:"The slash at the start means the top of the domain. The browser asks for `your-username.github.io/logo.png`, which is outside the project. Kenji should use `logo.png`."},"\n",{t:"<a href=\"menu.html\">Menu</a>", flag:false, why:"This link is good. When Kenji renames the file `menu.html`, it will work."}
     ]},
     {id:"t2u5-l7-x2", type:"mcq", after:2, q:"Mei uploads a photo from her iPhone’s Files app into `images/`. On GitHub it is called `garden.HEIC`. Her page says `<img src=\"images/garden.HEIC\" alt=\"Our garden in June\">`. Visitors on most browsers see only the alt text. What should she do?", options:[
-      {t:"Upload the photo again from Photos, check it ends in .jpg or .jpeg, and change the src to match", ok:true, why:"Right. Most browsers can’t show HEIC files. A JPEG works everywhere, and the src must match its exact name."},
-      {t:"Change the src to `images/garden.heic`, in lower case", why:"The capitals must match, but they aren’t the problem here: most browsers can’t show a HEIC file at all."},
-      {t:"Wait a day for GitHub to convert the photo", why:"GitHub stores the file exactly as uploaded. It never converts photos."},
-      {t:"Remove the alt text, so the broken image is hidden", why:"The alt text is what helps here. The fix is a format that browsers can show."}
+      {t:"Upload the photo again from Photos, check it ends in .jpg or .jpeg, and change the src to match", ok:true, why:"Most browsers can’t show HEIC files, but a JPEG works everywhere. The src must match the photo’s exact name."},
+      {t:"Change the src to `images/garden.heic`, in lower case", why:"Capitals do have to match, but they aren’t the problem here. Most browsers can’t show a HEIC file at all."},
+      {t:"Wait a day for GitHub to convert the photo", why:"GitHub stores the file just as Mei uploaded it, and it never converts photos."},
+      {t:"Remove the alt text, so the broken image is hidden", why:"The alt text helps visitors here, so she should keep it. She needs a photo format that browsers can show."}
     ]},
     {id:"t2u5-l7-x3", type:"order", after:2, q:"Hana has only her phone. Put the steps for putting her first photo into an `images` folder on GitHub in order.", items:[
-      {t:"Add file → Create new file, named images/notes.txt", why:"Typing the slash makes the folder. A phone browser can’t upload a folder."},
-      {t:"Type a word in the file and commit", why:"The folder exists only once a file in it has been committed."},
-      {t:"Open the images folder, then Add file → Upload files → choose your files, and commit", why:"Uploads go into the folder you are looking at."},
-      {t:"Delete notes.txt and commit", why:"With a photo in the folder, the helper file isn’t needed, and everything in the repository is public."},
-      {t:"Last, with the photo in place and notes.txt gone, edit index.html so the img src matches the photo’s exact name", why:"The page can only show the photo if the path matches the file name, capitals and all."}
+      {t:"Add file → Create new file, named images/notes.txt", why:"When you type the slash, GitHub makes the folder. You need this trick because a phone browser can’t upload a folder."},
+      {t:"Type a word in the file and commit", why:"The folder exists only after you’ve committed a file in it."},
+      {t:"Open the images folder, then Add file → Upload files → choose your files, and commit", why:"GitHub puts uploads into the folder that you’re looking at."},
+      {t:"Delete notes.txt and commit", why:"The folder has a photo in it now, so Hana doesn’t need the helper file anymore. Everything in the repository is public, so she should delete it."},
+      {t:"Last, with the photo in place and notes.txt gone, edit index.html so the img src matches the photo’s exact name", why:"The page can show the photo only if the path matches the file name, including capital letters."}
     ]}
    ],
    apply:{intro:"Use your own project from the Lesson 1 plan, in your `garden-club` repository or a new one.", tasks:[
@@ -669,35 +669,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l8-x1", type:"mcq", after:0, q:"What does this line log?\n\n`console.log(new URL(\"images/logo.png\", \"https://your-username.github.io/club/index.html\").href);`", options:[
-      {t:"`https://your-username.github.io/club/images/logo.png`", ok:true, why:"Right. The path is relative, so it starts from the page’s folder, `/club/`, and goes down into `images`."},
-      {t:"`https://your-username.github.io/images/logo.png`", why:"That would be the answer for `/images/logo.png`, with a leading slash. Without the slash, the path starts from the page’s own folder."},
-      {t:"`https://your-username.github.io/club/index.html/images/logo.png`", why:"The path starts from the page’s **folder**, not from the page itself. The file name `index.html` is replaced."},
+      {t:"`https://your-username.github.io/club/images/logo.png`", ok:true, why:"The path is relative, so it starts from the page’s folder, `/club/`, and goes down into `images`."},
+      {t:"`https://your-username.github.io/images/logo.png`", why:"You’d get this address for `/images/logo.png`, with a slash at the start. Without the slash, the path starts from the page’s own folder."},
+      {t:"`https://your-username.github.io/club/index.html/images/logo.png`", why:"The path starts from the page’s **folder**, and not from the page itself. The file name `index.html` is replaced."},
       {t:"`images/logo.png`", why:"`new URL` always works out a full address. Its `.href` starts with `https://`."}
     ]},
     {id:"t2u5-l2-x5", type:"mcq", after:1, q:"Tomás dragged his whole `cafe-site` folder onto the upload page. His repository now has `cafe-site/index.html`, `cafe-site/style.css` and so on, and the site shows a 404. What’s the most direct fix through the website?", options:[
-      {t:"Re-upload the files at the top level of the repository", ok:true, why:"Upload the files that are inside `cafe-site` at the top level, then delete the `cafe-site` directory. That puts `index.html` at the top of the publishing source, which is where Pages looks. Deleting the extra folder keeps things tidy."},
+      {t:"Re-upload the files at the top level of the repository", ok:true, why:"Pages looks for `index.html` at the top of the publishing source. Tomás should upload the files that are inside `cafe-site` at the top level, then delete the extra `cafe-site` directory to keep things tidy."},
       {t:"Change the publishing folder in Settings to `/cafe-site`", why:"Pages only offers `/ (root)` or `/docs` as the folder."},
-      {t:"Rename `index.html` to `Index.html`", why:"File names are case-sensitive and Pages looks for `index.html` exactly; this would make things worse."},
-      {t:"Wait 24 hours for the 404 to clear", why:"Waiting won’t help: the file really is in the wrong place."}
+      {t:"Rename `index.html` to `Index.html`", why:"File names are case-sensitive, and Pages looks for `index.html` in lower case. This change would make things worse."},
+      {t:"Wait 24 hours for the 404 to clear", why:"Waiting won’t help, because the file really is in the wrong place."}
     ]},
     {id:"t2u5-l2-x8", type:"explain", after:2, q:"Lin’s new repository holds `Index.html` and `style.css`, and no README. She turns on Pages, but her site’s address shows a 404. Explain the likely cause and the fix.", size:"2–3 sentences", hint:"What exact name does GitHub Pages look for?", model:"GitHub Pages looks for a home page named exactly `index.html`, in lower case, at the top level of the publishing source. File names on a web server are case-sensitive, so `Index.html` is a different name and doesn’t count. With no `index.html` and no README to fall back on, the address shows a 404. The fix is to rename the file to `index.html`: open it, select the pencil, change the name and commit. Then wait for the green check mark and look again in a private tab.", points:["Says Pages looks for a file named exactly `index.html`", "Says file names are case-sensitive, so `Index.html` doesn’t count", "Fixes it by renaming the file to `index.html` on GitHub", "Mentions waiting for the deploy or checking in a private tab"]},
     {id:"t2u5-l2-x6", type:"mcq", after:3, q:"Hana’s latest deploy shows a red cross. The log ends with a message that the deployment timed out, and her only change was one line of text. GitHub’s status page shows an incident affecting Pages. What should she do?", options:[
-      {t:"Wait for the incident to clear, then re-run the failed job (or commit again)", ok:true, why:"The failure isn’t caused by her files. Re-running the job, or committing a small change, starts a fresh deploy once GitHub is healthy."},
-      {t:"Delete the repository and start again", why:"The repository is fine; deleting it would lose its history and break the address for nothing."},
-      {t:"Undo her one-line change, which must have broken the build", why:"A timeout during a GitHub incident points to GitHub, not to one changed line of text."},
-      {t:"Switch the repository to private", why:"Visibility has nothing to do with this failure, and on the free plan a private repository can’t publish with Pages at all."}
+      {t:"Wait for the incident to clear, then re-run the failed job (or commit again)", ok:true, why:"Hana’s files didn’t cause this failure. When GitHub is working again, she can re-run the job or commit a small change to start a fresh deploy."},
+      {t:"Delete the repository and start again", why:"The repository is fine. If she deleted it, she’d lose its history and break the address, and she’d gain nothing."},
+      {t:"Undo her one-line change, which must have broken the build", why:"The deploy timed out during a GitHub incident, so the cause is probably at GitHub. One changed line of text is an unlikely reason."},
+      {t:"Switch the repository to private", why:"A private repository wouldn’t fix this failure. On the free plan, it can’t publish with Pages at all."}
     ]},
     {id:"t2u5-l2-x4", type:"match", after:3, q:"Match each symptom with its most likely cause.", pairs:[
       ["404 at the main address of a brand-new site","The files are inside an extra folder, so `index.html` isn’t at the top level","Pages looks for `index.html` at the top of the publishing source."],
-      ["Text appears but the layout has no styles","The style sheet link doesn’t match the file’s name or path","The page loaded, so the address is right; only the CSS request failed."],
-      ["Your fix doesn’t appear, though the Actions run is green","The browser is showing a cached copy","A private window or a forced reload fetches fresh files."],
-      ["A red cross on the latest run in Actions","The deploy failed or timed out","Read the log; if it’s a GitHub-side error, re-run it or commit again."]
+      ["Text appears but the layout has no styles","The style sheet link doesn’t match the file’s name or path","The page loaded, so the address is right. Only the request for the CSS file failed."],
+      ["Your fix doesn’t appear, though the Actions run is green","The browser is showing a cached copy","If you use a private window or force a reload, the browser gets the new files."],
+      ["A red cross on the latest run in Actions","The deploy failed or timed out","Read the log to see what happened. If the error is on GitHub’s side, re-run the deploy or commit again."]
     ]},
     {id:"t2u5-l4-x7", type:"mcq", after:4, q:"Tomás made a `404.html` for his project site `your-username.github.io/club/` with `<link rel=\"stylesheet\" href=\"style.css\">`. At `/club/missing` it looks fine, but at `/club/events/2025/old` it has no styles. Why?", options:[
-      {t:"The relative path is worked out from the wrong address, so the browser asks for `/club/events/2025/style.css`", ok:true, why:"The 404 page is shown at whatever address was requested. Using `/club/style.css` works from anywhere."},
-      {t:"GitHub Pages never applies CSS to 404 pages", why:"It serves your 404.html like any page; the CSS fails only because of the path."},
-      {t:"The style sheet must be inside the 404 page", why:"An inline style sheet would work, but the real cause is the relative path. Fixing the path is simpler."},
-      {t:"The browser cached an old version", why:"The difference depends on the address’s depth, which points to path resolution, not caching."}
+      {t:"The relative path is worked out from the wrong address, so the browser asks for `/club/events/2025/style.css`", ok:true, why:"The 404 page appears at whatever address the visitor asked for, so a relative path starts from there. The path `/club/style.css` works from anywhere."},
+      {t:"GitHub Pages never applies CSS to 404 pages", why:"GitHub Pages sends your 404.html like any other page. The CSS fails only because of the path."},
+      {t:"The style sheet must be inside the 404 page", why:"A style sheet inside the page would work, but the real cause is the relative path, and it’s simpler to fix that."},
+      {t:"The browser cached an old version", why:"The page works at a short address and fails at a deeper one. A cached copy wouldn’t explain that, but a path problem does."}
     ]}
    ],
    apply:{intro:"Make your site sturdy against the mistakes from this lesson. You do everything through the GitHub website.", tasks:[
@@ -820,49 +820,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l3-x1", type:"mcq", after:1, q:"Dmitri registered a domain two years ago for his photography portfolio. His card expired and he ignored the reminder emails. Last week the domain expired. What’s true now?", options:[
-      {t:"His site and email stop, but he can likely still renew it", ok:true, why:"Registrars cut off an expired domain at some point before deleting it. For generic domains there’s usually time to renew after expiry. ICANN describes a 30-day Redemption Grace Period before the domain is released."},
-      {t:"Nothing changes; once registered, a domain is his forever", why:"Registration lasts for the period paid for. Without renewal, it lapses."},
-      {t:"The domain is immediately registered by someone else", why:"Generic domains go through grace periods first, so he still has time to act now."},
-      {t:"Only the email stops; the website keeps working for good", why:"Both depend on the domain’s DNS. When the registrar cuts off the lapsed domain, both stop."}
+      {t:"His site and email stop, but he can likely still renew it", ok:true, why:"Registrars cut off an expired domain at some point before they delete it. For generic domains, there’s usually time to renew after expiry. ICANN describes a 30-day Redemption Grace Period before the domain is released."},
+      {t:"Nothing changes; once registered, a domain is his forever", why:"You register a domain for the period you pay for. If you don’t renew it, you lose it."},
+      {t:"The domain is immediately registered by someone else", why:"Generic domains go through grace periods first, so Dmitri still has time to act."},
+      {t:"Only the email stops; the website keeps working for good", why:"The website and the email both depend on the domain’s DNS. When the registrar cuts off the expired domain, both stop."}
     ]},
     {id:"t2u5-l3-x2", type:"match", after:2, q:"Match each DNS record type with what it does.", pairs:[
-      ["A","Points a name to an IPv4 address","GitHub Pages gives four IPv4 addresses for an apex domain."],
-      ["AAAA","Points a name to an IPv6 address","Optional, alongside A records."],
-      ["CNAME","Makes a name an alias of another name","Used to make `www` an alias for `your-username.github.io`."],
-      ["TXT","Holds text, for example to prove you control a domain","GitHub’s domain verification uses one."]
+      ["A","Points a name to an IPv4 address","For an apex domain, GitHub Pages gives you four IPv4 addresses to use in A records."],
+      ["AAAA","Points a name to an IPv6 address","AAAA records are optional, and you can add them alongside the A records."],
+      ["CNAME","Makes a name an alias of another name","You can use a CNAME to make `www` an alias for `your-username.github.io`."],
+      ["TXT","Holds text, for example to prove you control a domain","GitHub uses a TXT record when it verifies your domain."]
     ]},
     {id:"t2u5-l3-x5", type:"number", after:2, q:"A record has a TTL of 14400 seconds. After Lucía changes it, how many **hours** might a resolver keep giving out the old answer, at most?", answer:4, tol:0, unit:"hours", why:"14400 seconds ÷ 60 = 240 minutes; 240 ÷ 60 = **4 hours**. A resolver that cached the record just before the change may reuse it for that long.", wrongs:[
-      {v:240, tol:0, why:"That’s the time in minutes. Divide by 60 again for hours."},
-      {v:14400, tol:0, why:"That’s the TTL in seconds, not hours."},
-      {v:24, tol:0, why:"24 hours is GitHub’s general warning for DNS changes. This record’s own TTL gives a shorter limit."}
+      {v:240, tol:0, why:"240 is the time in minutes. Divide by 60 again to get hours."},
+      {v:14400, tol:0, why:"14400 is the TTL in seconds. The question asks for hours."},
+      {v:24, tol:0, why:"GitHub says in general that DNS changes can take 24 hours. This record has its own TTL, and that gives a shorter limit."}
     ]},
     {id:"t2u5-l3-x3", type:"spot", after:3, q:"Priya is connecting `example.com` and `www.example.com` to her GitHub Pages user site (`your-username.github.io`). Here are her DNS records. Tap every record that is wrong or risky.", ask:"is wrong or risky", mono:true, parts:[
-      {t:"@     A      185.199.108.153", flag:false, why:"One of GitHub Pages’ four IPv4 addresses for an apex domain."},"\n",
-      {t:"@     A      185.199.109.153", flag:false, why:"Also correct; she should have all four."},"\n",
-      {t:"@     A      192.0.2.44", flag:true, why:"Not a GitHub Pages address. It looks like a leftover default (“parked page”) record from the provider. Extra apex A records send some visitors to the wrong place and can block the HTTPS certificate."},"\n",
-      {t:"www   CNAME  your-username.github.io/bakery", flag:true, why:"A CNAME holds a host name only: `your-username.github.io`. Never add the repository name or a path."},"\n",
-      {t:"*     CNAME  your-username.github.io", flag:true, why:"A wildcard record. GitHub strongly recommends against it because it risks takeovers of subdomains, even with a verified domain."},"\n",
-      {t:"_github-pages-challenge-your-username   TXT   a1b2c3…", flag:false, why:"The verification record. Keep it, so the domain stays verified."}
+      {t:"@     A      185.199.108.153", flag:false, why:"This is one of GitHub Pages’ four IPv4 addresses for an apex domain."},"\n",
+      {t:"@     A      185.199.109.153", flag:false, why:"This address is correct too. Priya should have all four."},"\n",
+      {t:"@     A      192.0.2.44", flag:true, why:"This address doesn’t belong to GitHub Pages. It’s probably a default (“parked page”) record that the provider left there. Extra apex A records send some visitors to the wrong place and can block the HTTPS certificate."},"\n",
+      {t:"www   CNAME  your-username.github.io/bakery", flag:true, why:"A CNAME can hold only a host name, so the value should be `your-username.github.io`. Never add the repository name or a path."},"\n",
+      {t:"*     CNAME  your-username.github.io", flag:true, why:"This is a wildcard record. GitHub strongly recommends against it because strangers could take over subdomains, even if the domain is verified."},"\n",
+      {t:"_github-pages-challenge-your-username   TXT   a1b2c3…", flag:false, why:"This is the verification record. Priya should keep it, so that her domain stays verified."}
     ]},
     {id:"t2u5-l3-x4", type:"order", after:3, q:"Put the steps for safely connecting a new domain to a GitHub Pages site in order.", items:[
-      {t:"Verify the domain in your profile’s Pages settings (with a TXT record)", why:"GitHub recommends verifying first, so no one else can claim the domain while you set things up."},
-      {t:"Add the custom domain in the repository’s Settings → Pages and save", why:"GitHub warns that creating DNS records before this could let someone else host a site on your domain."},
-      {t:"Create the A records for the apex and a CNAME for www at your DNS provider", why:"Now the name points to GitHub, which already knows which repository it belongs to."},
-      {t:"Wait for the DNS check and certificate", why:"DNS can take up to 24 hours to spread; the certificate is requested after the check passes."},
-      {t:"Select Enforce HTTPS", why:"This only becomes available once the certificate is ready."}
+      {t:"Verify the domain in your profile’s Pages settings (with a TXT record)", why:"GitHub recommends that you verify first, so no one else can claim the domain while you set things up."},
+      {t:"Add the custom domain in the repository’s Settings → Pages and save", why:"GitHub warns that if you create the DNS records before this step, someone else could host a site on your domain."},
+      {t:"Create the A records for the apex and a CNAME for www at your DNS provider", why:"Now the name points to GitHub, and GitHub already knows which repository it belongs to."},
+      {t:"Wait for the DNS check and certificate", why:"DNS changes can take up to 24 hours to spread. GitHub requests the certificate after the DNS check passes."},
+      {t:"Select Enforce HTTPS", why:"You can select this option only when the certificate is ready."}
     ]},
     {id:"t2u5-l3-x6", type:"mcq", after:4, q:"Amara moved her club’s main site to another host and updated the `www` record. But she forgot an old record: `blog` still has a CNAME to her GitHub Pages address (`your-username.github.io`, standing for her username), although she deleted the blog’s repository last year. She never verified the domain. What’s the risk, and what should she do?", options:[
-      {t:"A stranger could publish at the blog address; remove the old record now", ok:true, why:"Someone else could add the blog name to their own repository. A record pointing at GitHub with no site behind it is how takeovers happen. Removing it closes the gap, and verifying the domain prevents it in future."},
-      {t:"No risk: deleting the repository removed the domain everywhere", why:"Deleting a repository doesn’t change DNS. The old record still sends visitors to GitHub."},
-      {t:"The only risk is that the old blog keeps showing", why:"The old blog is gone; the danger is that a stranger’s site could appear at her address."},
-      {t:"She should delete her GitHub account so the domain can’t be used", why:"That doesn’t touch the DNS record, which is the actual problem."}
+      {t:"A stranger could publish at the blog address; remove the old record now", ok:true, why:"The old record still points to GitHub, but there’s no site behind it, so a stranger could add the blog name to their own repository. Amara should remove the record now. If she also verifies the domain, this can’t happen in future."},
+      {t:"No risk: deleting the repository removed the domain everywhere", why:"Deleting a repository doesn’t change DNS, so the old record still sends visitors to GitHub."},
+      {t:"The only risk is that the old blog keeps showing", why:"The old blog is gone. The danger is that a stranger’s site could appear at her address."},
+      {t:"She should delete her GitHub account so the domain can’t be used", why:"The problem is the DNS record, and it would still be there if she deleted her GitHub account."}
     ]},
     {id:"t2u5-l3-x8", type:"explain", after:4, q:"Explain what a domain takeover is, and how verifying your domain and tidying up old DNS records protect you.", hint:"What if a DNS record still points at GitHub Pages after the site has been deleted?", model:"A takeover happens when a DNS record still points your name at a host after your site there is gone. For example, suppose `www.example.com` still points at GitHub Pages after the repository is deleted. No site claims the name. So another GitHub user could add it to their own repository and publish anything at your address. Verify the domain for your account, with a TXT record you keep in place. Then only your repositories can publish to it and its immediate subdomains. And when you stop using a host, remove its DNS records at the same time.", points:["Says a leftover DNS record points at a host where your site no longer exists", "Says someone else could then publish content at your address", "Says verifying (with a TXT record) means only your repositories can use the domain", "Says to remove DNS records when you stop using the host"]},
     {id:"t2u5-l3-x7", type:"mcq", after:5, q:"Fatima added `www.example.com` to her site ten minutes ago. The site loads, but **Enforce HTTPS** is grayed out. What’s the best next step?", options:[
-      {t:"Wait: the certificate may not be ready yet", ok:true, why:"GitHub says it can take up to 24 hours for the option. The certificate is requested after the DNS check passes and takes time. If it stays stuck, removing and re-adding the domain restarts the process."},
-      {t:"Buy a certificate and upload it to the repository", why:"GitHub Pages gets and renews a free Let’s Encrypt certificate itself; there’s nothing to upload."},
-      {t:"Change every link on the site to `http://`", why:"That creates mixed content later. The fix is to wait for the certificate."},
-      {t:"Delete the CNAME file in the repository", why:"That file tells Pages your domain. Deleting it breaks the domain setup."}
+      {t:"Wait: the certificate may not be ready yet", ok:true, why:"GitHub requests the certificate after the DNS check passes, and it says the option can take up to 24 hours. If it stays stuck, Fatima can remove the domain and add it again to restart the process."},
+      {t:"Buy a certificate and upload it to the repository", why:"GitHub Pages gets a free Let’s Encrypt certificate and renews it by itself, so she doesn’t have to upload anything."},
+      {t:"Change every link on the site to `http://`", why:"This would cause mixed content later. Fatima just needs to wait for the certificate."},
+      {t:"Delete the CNAME file in the repository", why:"The CNAME file tells Pages which domain is hers. If she deletes it, the domain setup breaks."}
     ]}
    ],
    apply:{intro:"You don’t need to buy a domain for this lesson. The first two tasks work with any domain. The third is for the day you own one.", tasks:[
@@ -966,28 +966,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l4-x6", type:"mcq", after:0, q:"Ana runs PageSpeed Insights twice in a row on the same page and gets a Performance score of 84, then 88. What should she conclude?", options:[
-      {t:"Lab scores vary a little between runs", ok:true, why:"She should focus on the suggestions listed under the score. Simulated tests vary with conditions. The suggestions (such as oversized images) show what to fix."},
-      {t:"Her site got faster between the two runs", why:"She changed nothing; the difference comes from test conditions."},
-      {t:"The tool is broken and can’t be trusted", why:"Small variation is expected and documented. The tool is still useful."},
-      {t:"She must reach 100 before publishing", why:"90 or above counts as good. Perfect scores aren’t needed, and real visitors’ experience matters most."}
+      {t:"Lab scores vary a little between runs", ok:true, why:"The test runs in simulated conditions, so the score changes a little each time. Ana should look at the suggestions under the score (such as oversized images), because they show what to fix."},
+      {t:"Her site got faster between the two runs", why:"Ana changed nothing between the runs. The difference comes from the test conditions."},
+      {t:"The tool is broken and can’t be trusted", why:"Small differences are normal, and Google documents them. The tool is still useful."},
+      {t:"She must reach 100 before publishing", why:"A score of 90 or above counts as good, so she doesn’t need 100. What real visitors experience matters most."}
     ]},
-    {id:"t2u5-l4-x1", type:"number", after:2, q:"Mei’s gallery page has 12 photos straight from her phone, about 4 MB each. She resizes and compresses each to about 250 KB (0.25 MB). How many MB does a visitor no longer have to download?", answer:45, tol:0.1, unit:"MB", why:"Before: 12 × 4 = 48 MB. After: 12 × 0.25 = 3 MB. Saved: 48 − 3 = **45 MB**, on every visit to that page.", wrongs:[
-      {v:3, tol:0.05, why:"That’s the new total size, not the saving."},
-      {v:48, tol:0.05, why:"That’s the original total. The photos still have to be downloaded, just much smaller."},
-      {v:3.75, tol:0.05, why:"That’s the saving for one photo (4 − 0.25). Multiply by 12."}
+    {id:"t2u5-l4-x1", type:"number", after:2, q:"Mei’s gallery page has 12 photos straight from her phone, about 4 MB each. She resizes and compresses each to about 250 KB (0.25 MB). How many MB does a visitor no longer have to download?", answer:45, tol:0.1, unit:"MB", why:"Before, the photos added up to 12 × 4 = 48 MB. Now they add up to 12 × 0.25 = 3 MB. Each visitor saves 48 − 3 = **45 MB** on every visit to that page.", wrongs:[
+      {v:3, tol:0.05, why:"3 MB is the new total size. The question asks how much is saved."},
+      {v:48, tol:0.05, why:"48 MB is the original total. Visitors still have to download the photos, but they’re much smaller now."},
+      {v:3.75, tol:0.05, why:"You found the saving for one photo (4 − 0.25). Multiply it by 12."}
     ]},
     {id:"t2u5-l4-x9", type:"mcq", after:3, q:"Kenji’s page shows a photo 600 × 400 pixels at most. He saves the photo at 1200 × 800 pixels, twice that size. What should he write in the `<img>` tag?", options:[
-      {t:"`width=\"600\" height=\"400\"`", ok:true, why:"Right. `width` and `height` give the size the image is shown at, so the browser can keep that space free. The file can be up to twice as big for sharp screens."},
-      {t:"`width=\"1200\" height=\"800\"`", why:"Those are the file’s dimensions. With them, the photo would be shown up to 1200 pixels wide where there is room, twice the size he wants."},
+      {t:"`width=\"600\" height=\"400\"`", ok:true, why:"`width` and `height` give the size the image is shown at, so the browser can keep that space free. The file itself can be up to twice as big, so it looks good on sharp screens."},
+      {t:"`width=\"1200\" height=\"800\"`", why:"These are the dimensions of the file. With them, the photo would be shown up to 1200 pixels wide where there’s room, and that’s twice the size Kenji wants."},
       {t:"`width=\"600\"` only, because the height doesn’t matter", why:"Without the height, the browser can’t keep the right space free, so the page may jump as the photo loads."},
-      {t:"No size at all, because CSS handles it", why:"The CSS lets the image shrink on narrow screens. The attributes still tell the browser its shape before it arrives."}
+      {t:"No size at all, because CSS handles it", why:"The CSS lets the image shrink on narrow screens, but the browser still needs the attributes to know the image’s shape before it arrives."}
     ]},
     {id:"t2u5-l4-x8", type:"explain", after:3, q:"A page shows a 4000 × 3000 pixel, 5 MB phone photo at 800 pixels wide. Explain why that slows the page down, and what to do about it.", hint:"Does the browser download only the part it shows?", model:"The browser downloads the whole file, whatever size the page displays it at. Shown 800 pixels wide, the photo uses only about a twenty-fifth of its pixels. So most of those 5 MB is wasted. This hurts most on phones and on slow or expensive mobile data. Resize the photo to about the largest size the page shows it (twice that at most, for sharp screens). Compress it at a sensible quality, and choose a suitable format such as JPEG or WebP. Then add `width` and `height` so the layout doesn’t jump. Add `loading=\"lazy\"` if the image is further down the page.", points:["Says the browser downloads the full file regardless of display size", "Says to resize to about the displayed size (2× at most)", "Says to compress or choose an efficient format such as WebP", "Mentions width and height, or lazy loading for lower images"]},
     {id:"t2u5-l4-x2", type:"match", after:4, q:"Match each image with the format that suits it best.", pairs:[
-      ["A photo of a sunset over hills","JPEG or WebP","Photos compress well in these formats."],
-      ["A screenshot of a settings menu with small text","PNG","PNG keeps the sharp edges of text and flat colors."],
-      ["The café’s logo, made of simple shapes","SVG","Drawn from shapes, so it stays sharp at any size and is tiny."],
-      ["A photo where you want the smallest file current browsers support","AVIF, with a fallback","AVIF compresses better still; a `<picture>` fallback covers older browsers."]
+      ["A photo of a sunset over hills","JPEG or WebP","These two formats make photo files much smaller."],
+      ["A screenshot of a settings menu with small text","PNG","PNG keeps the edges of the text and the flat colors sharp."],
+      ["The café’s logo, made of simple shapes","SVG","An SVG is drawn from shapes, so the logo stays sharp at any size, and the file is tiny."],
+      ["A photo where you want the smallest file current browsers support","AVIF, with a fallback","AVIF files are usually even smaller than JPEG or WebP. For older browsers, you add a fallback with `<picture>`."]
     ]}
    ],
    apply:{intro:"Use your site from Lessons 3 and 4. Make each change on GitHub (open the file, select the pencil, edit it and commit) and check the live site after each deploy.", tasks:[
@@ -1077,24 +1077,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l9-x1", type:"mcq", after:0, q:"A page has `<title>Menu · Riverside Café</title>` and this script:\n\n`console.log(document.title);`\n\nWhat does Console output show?", options:[
-      {t:"`Menu · Riverside Café`", ok:true, why:"Right. `document.title` is the text of the page’s `<title>` element."},
+      {t:"`Menu · Riverside Café`", ok:true, why:"`document.title` gives you the text of the page’s `<title>` element."},
       {t:"`<title>Menu · Riverside Café</title>`", why:"The tags aren’t part of the title. `document.title` gives only the text between them."},
-      {t:"`document.title`", why:"There are no quotes around `document.title`, so JavaScript reads its value instead of showing the words."},
-      {t:"The page’s first heading", why:"The `<h1>` is the heading on the page. `document.title` reads the `<title>` element in the head."}
+      {t:"`document.title`", why:"There are no quotes around `document.title`, so JavaScript reads its value and doesn’t print the words themselves."},
+      {t:"The page’s first heading", why:"The first heading is the `<h1>` on the page. `document.title` reads the `<title>` element in the head."}
     ]},
     {id:"t2u5-l9-x2", type:"match", after:2, q:"Match each tag in the head with where its text usually appears.", pairs:[
       ["`<title>`","The browser tab and the link in search results","Each page should have its own specific title."],
-      ["`<meta name=\"description\">`","Sometimes the text under the link in search results","Google says it may use it when it describes the page well."],
-      ["`<meta property=\"og:image\">`","The picture on a link preview card in a chat app","It needs a full `https://` address."],
-      ["`<link rel=\"icon\">`","The small icon in the tab and in bookmarks","On a project site, keep its path relative."]
+      ["`<meta name=\"description\">`","Sometimes the text under the link in search results","Google says it may use this text when it describes the page well."],
+      ["`<meta property=\"og:image\">`","The picture on a link preview card in a chat app","The image needs a full `https://` address here."],
+      ["`<link rel=\"icon\">`","The small icon in the tab and in bookmarks","On a project site, use a relative path for the icon."]
     ]},
     {id:"t2u5-l4-x3", type:"spot", after:3, q:"Lucía’s café is a project site at `your-username.github.io/cafe/`. Here is part of her page’s head. Tap every line that **needs improving**.", ask:"needs improving", mono:true, parts:[
-      {t:"<html lang=\"en\">", flag:false, why:"Correct: sets the language for screen readers and search engines."},"\n",
-      {t:"<title>Home</title>", flag:true, why:"It works technically, but “Home” says nothing in a tab, a bookmark or a search result. Use something like “Riverside Café · Breakfast and lunch by the river”."},"\n",
-      {t:"<meta name=\"description\" content=\"Breakfast and lunch by the river. Open daily 8:00–16:00.\">", flag:false, why:"A clear, specific summary: what Google may show as the snippet."},"\n",
-      {t:"<meta property=\"og:image\" content=\"images/card.jpg\">", flag:true, why:"Preview builders run on other companies’ computers and need a full `https://` address for the image."},"\n",
-      {t:"<link rel=\"icon\" href=\"/favicon.png\">", flag:true, why:"The leading slash points to `your-username.github.io/favicon.png`, outside the project. Use `favicon.png`."},"\n",
-      {t:"<link rel=\"stylesheet\" href=\"style.css\">", flag:false, why:"A relative path inside the project: it works."}
+      {t:"<html lang=\"en\">", flag:false, why:"This line is correct. It tells screen readers and search engines the language of the page."},"\n",
+      {t:"<title>Home</title>", flag:true, why:"The title works technically, but “Home” doesn’t tell people anything in a tab, a bookmark or a search result. Lucía could use “Riverside Café · Breakfast and lunch by the river”."},"\n",
+      {t:"<meta name=\"description\" content=\"Breakfast and lunch by the river. Open daily 8:00–16:00.\">", flag:false, why:"This summary is clear and specific, and Google may show it as the snippet."},"\n",
+      {t:"<meta property=\"og:image\" content=\"images/card.jpg\">", flag:true, why:"Preview cards are built on other companies’ computers, so they need a full `https://` address for the image."},"\n",
+      {t:"<link rel=\"icon\" href=\"/favicon.png\">", flag:true, why:"The slash at the start leads to `your-username.github.io/favicon.png`, which is outside the project. Lucía should use `favicon.png`."},"\n",
+      {t:"<link rel=\"stylesheet\" href=\"style.css\">", flag:false, why:"This relative path stays inside the project, so it works."}
     ]}
    ],
    apply:{intro:"Give the pages of your live site a proper introduction. Make each change on GitHub with the pencil, and check the live site after the deploy.", tasks:[
@@ -1179,32 +1179,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l4-x4", type:"mcq", after:1, q:"The café’s logo appears at the top of every page and is a link back to the home page. What should its alt text be?", options:[
-      {t:"`alt=\"Riverside Café home\"`", ok:true, why:"When an image is the only content of a link, its alt text is the link’s name, so it should say where the link goes."},
-      {t:"`alt=\"\"`", why:"Empty alt is for decorative images. Here it would leave the link with no name at all."},
-      {t:"`alt=\"logo.png\"`", why:"A file name tells listeners nothing useful."},
-      {t:"`alt=\"Image of a blue and white logo with a coffee cup\"`", why:"Screen readers already say it’s an image or link; what matters is the link’s purpose, not the drawing."}
+      {t:"`alt=\"Riverside Café home\"`", ok:true, why:"When a link contains only an image, the alt text becomes the link’s name, so it should say where the link goes."},
+      {t:"`alt=\"\"`", why:"You use an empty alt for decorative images. Here it would leave the link without a name."},
+      {t:"`alt=\"logo.png\"`", why:"A file name doesn’t tell listeners anything useful."},
+      {t:"`alt=\"Image of a blue and white logo with a coffee cup\"`", why:"Screen readers already say that it’s an image or a link. Listeners need to know where the link goes, and not what the drawing looks like."}
     ]},
     {id:"t2u5-l10-x1", type:"spot", after:2, mono:true, q:"Here is part of Ana’s page about her choir. Tap every line that makes the page harder to use with a screen reader.", ask:"harder with a screen reader", parts:[
-      {t:"<h1>Riverside Choir</h1>", flag:false, why:"One `<h1>` naming the page: good."},"\n",
-      {t:"<h3>Concerts</h3>", flag:true, why:"It skips from `<h1>` to `<h3>`. A section heading one level below the `<h1>` is an `<h2>`."},"\n",
-      {t:"<img src=\"choir.jpg\" alt=\"The choir singing on the town hall steps\">", flag:false, why:"Alt text that says what the photo shows: good."},"\n",
-      {t:"<img src=\"swirl.png\">", flag:true, why:"No `alt` at all. If the swirl is decorative, it needs `alt=\"\"`, so screen readers skip it instead of reading the file name."},"\n",
-      {t:"<p>Tickets: <a href=\"tickets.html\">click here</a></p>", flag:true, why:"In a list of links, “click here” says nothing. Use link text such as “Buy concert tickets”."},"\n",
-      {t:"<p><a href=\"join.html\">Join the choir</a></p>", flag:false, why:"Link text that makes sense on its own: good."}
+      {t:"<h1>Riverside Choir</h1>", flag:false, why:"The page has one `<h1>`, and it names the page, so this line is good."},"\n",
+      {t:"<h3>Concerts</h3>", flag:true, why:"The headings skip from `<h1>` to `<h3>`. A section heading one level below the `<h1>` should be an `<h2>`."},"\n",
+      {t:"<img src=\"choir.jpg\" alt=\"The choir singing on the town hall steps\">", flag:false, why:"This alt text is good, because it says what the photo shows."},"\n",
+      {t:"<img src=\"swirl.png\">", flag:true, why:"This image has no `alt` at all. If the swirl is only decoration, it needs `alt=\"\"`. Then screen readers skip it and don’t read out the file name."},"\n",
+      {t:"<p>Tickets: <a href=\"tickets.html\">click here</a></p>", flag:true, why:"In a list of links, “click here” doesn’t tell anyone where the link goes. Ana could write “Buy concert tickets”."},"\n",
+      {t:"<p><a href=\"join.html\">Join the choir</a></p>", flag:false, why:"This link text is good, because it makes sense on its own."}
     ]},
     {id:"t2u5-l10-x2", type:"mcq", after:4, q:"Dmitri does the keyboard test in Safari on his Mac. Pressing Tab jumps from the search box straight past all his links. What’s the most likely reason?", options:[
-      {t:"Safari’s Tab skips links unless he uses Option + Tab or changes a setting", ok:true, why:"Right. By default, Safari’s Tab moves only between fields and menus. Option + Tab reaches links, or he can turn on “Press Tab to highlight each item on a webpage” in Safari’s Advanced settings."},
-      {t:"His links are broken and must be rewritten", why:"Probably not. Safari skips links with Tab by default, so first try Option + Tab or another browser."},
-      {t:"Links can never be reached with a keyboard", why:"Links are one of the main things a keyboard user moves between. In most browsers, Tab reaches them."},
-      {t:"He must turn on a screen reader before Tab works", why:"The keyboard test doesn’t need a screen reader. In Safari, Tab simply skips links by default."}
+      {t:"Safari’s Tab skips links unless he uses Option + Tab or changes a setting", ok:true, why:"By default, Safari’s Tab moves only between fields and menus. Dmitri can reach links with Option + Tab, or turn on “Press Tab to highlight each item on a webpage” in Safari’s Advanced settings."},
+      {t:"His links are broken and must be rewritten", why:"His links are probably fine. By default, Tab skips links in Safari, so he should first try Option + Tab or another browser."},
+      {t:"Links can never be reached with a keyboard", why:"People who use a keyboard move between links all the time, and in most browsers Tab reaches them."},
+      {t:"He must turn on a screen reader before Tab works", why:"He doesn’t need a screen reader for the keyboard test. In Safari, Tab skips links by default."}
     ]},
     {id:"t2u5-l4-x5", type:"sort", after:4, q:"Kenji ran WAVE on his site. Which problems can an automated checker reliably find, and which need a person to judge?", buckets:["A tool can find it","Needs human judgment"], items:[
-      {t:"An image with no alt attribute at all", b:0, why:"The tool can see the attribute is missing."},
-      {t:"Gray text on a white background below 4.5:1 contrast", b:0, why:"Contrast between solid colors is a calculation tools do well."},
-      {t:"A link with no text inside it", b:0, why:"Empty links are easy to detect in the HTML."},
-      {t:"Alt text that describes the wrong photo", b:1, why:"A tool can see alt text exists, but not whether it matches the image."},
-      {t:"Keyboard focus that jumps around in a confusing order", b:1, why:"Whether the order makes sense needs someone to tab through and judge."},
-      {t:"A page title that doesn’t describe the page", b:1, why:"A tool can see a title exists; only a person can tell if it’s meaningful."}
+      {t:"An image with no alt attribute at all", b:0, why:"The tool can see in the HTML that the attribute is missing."},
+      {t:"Gray text on a white background below 4.5:1 contrast", b:0, why:"Contrast between solid colors can be calculated, and tools do that well."},
+      {t:"A link with no text inside it", b:0, why:"A tool can easily find an empty link in the HTML."},
+      {t:"Alt text that describes the wrong photo", b:1, why:"A tool can see that there is alt text, but it can’t tell whether the text matches the image."},
+      {t:"Keyboard focus that jumps around in a confusing order", b:1, why:"Someone has to press Tab through the page to judge whether the order makes sense."},
+      {t:"A page title that doesn’t describe the page", b:1, why:"A tool can see that there is a title, but only a person can tell whether it describes the page."}
     ]}
    ],
    apply:{intro:"Check your live site. The second task needs a computer.", tasks:[
@@ -1315,32 +1315,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l5-x1", type:"mcq", after:1, q:"Hana renamed `menu.html` to `food.html` and updated her own links. A local newspaper’s article still links to `menu.html`. What’s the kindest fix on GitHub Pages?", options:[
-      {t:"Keep a small `menu.html` that says the page has moved and links to `food.html`", ok:true, why:"GitHub Pages has no server redirects, so a small page at the old address keeps outside links and bookmarks working."},
-      {t:"Ask everyone who ever linked to the page to change their link", why:"She can’t reach everyone, and bookmarks and search results would still break."},
-      {t:"Do nothing: search engines will sort it out", why:"Search engines may update over time, but the newspaper’s link and people’s bookmarks will show a 404."},
-      {t:"Rename `food.html` back and give up on the new name", why:"That works but isn’t necessary: a forwarding page keeps both."}
+      {t:"Keep a small `menu.html` that says the page has moved and links to `food.html`", ok:true, why:"GitHub Pages has no server redirects. With a small page at the old address, outside links and bookmarks keep working."},
+      {t:"Ask everyone who ever linked to the page to change their link", why:"Hana can’t reach everyone, and old bookmarks and search results would still lead to a 404."},
+      {t:"Do nothing: search engines will sort it out", why:"Search engines may update over time, but the newspaper’s link and people’s bookmarks would show a 404."},
+      {t:"Rename `food.html` back and give up on the new name", why:"This would work, but she doesn’t have to give up the new name. With a forwarding page, both addresses work."}
     ]},
     {id:"t2u5-l5-x2", type:"sort", after:3, q:"Oluwaseun is writing down how to rebuild his site from scratch. Which things are saved in the repository’s history, and which must he note separately (privately)?", buckets:["In the repository","Note it separately"], items:[
-      {t:"index.html and the other pages", b:0, why:"Every committed file and its past versions are in the repository."},
-      {t:"The images folder", b:0, why:"Uploaded images are committed files like any other."},
-      {t:"The CNAME file with his domain", b:0, why:"Saving a custom domain (when publishing from a branch) commits this file."},
-      {t:"The DNS records at his DNS provider", b:1, why:"DNS is kept with the DNS provider, not in GitHub."},
-      {t:"The registrar login and the renewal date", b:1, why:"These are with the registrar; a private note helps him (or a successor) find them."},
+      {t:"index.html and the other pages", b:0, why:"The repository has every file he committed, and all their past versions."},
+      {t:"The images folder", b:0, why:"Images that he uploaded are committed like any other files."},
+      {t:"The CNAME file with his domain", b:0, why:"When you publish from a branch and save a custom domain, GitHub commits this file for you."},
+      {t:"The DNS records at his DNS provider", b:1, why:"The DNS records are kept by his DNS provider, so they aren’t in GitHub."},
+      {t:"The registrar login and the renewal date", b:1, why:"The registrar has this information. With a private note, Oluwaseun (or whoever takes over from him) can find it."},
       {t:"The settings of his contact-form service", b:1, why:"The form service keeps its own settings and stored messages."}
     ]},
     {id:"t2u5-l5-x6", type:"order", after:4, q:"Visitors say Sione’s site is down. Put his checks in the order of this lesson’s outside-in checklist.", items:[
-      {t:"Open the site in a private window and on mobile data", why:"First rule out his own cache or network: it may not be down at all."},
-      {t:"Check GitHub’s status page for incidents", why:"If GitHub has a problem, nothing in his repository will fix it."},
-      {t:"Open the Actions tab and read the latest deploy’s log", why:"A failed deploy is the next most likely cause, and the log says why."},
+      {t:"Open the site in a private window and on mobile data", why:"Sione should first find out whether the problem is only his own cache or network. The site may not be down at all."},
+      {t:"Check GitHub’s status page for incidents", why:"If GitHub has a problem, he can’t fix it in his repository."},
+      {t:"Open the Actions tab and read the latest deploy’s log", why:"A failed deploy is the next most likely cause, and the log tells him why it failed."},
       {t:"Look at his most recent commit and compare it with the one before", why:"If the deploy worked, his last change may have broken the page."},
-      {t:"Ask in the GitHub Community Pages discussions, with details", why:"After the checks, a clear question with the error text gets the best help."}
+      {t:"Ask in the GitHub Community Pages discussions, with details", why:"If the checks don’t help, he can ask a clear question. He’ll get the best help if he includes the error text."}
     ]},
     {id:"t2u5-l5-x7", type:"match", after:4, q:"Match each maintenance problem with the best tool or place to check.", pairs:[
-      ["Some links on the site lead to 404s","A link checker such as the W3C Link Checker","It follows each link and reports the broken ones."],
-      ["Pages have become slow to load","PageSpeed Insights","It measures performance and lists what to fix, often images."],
-      ["New images may be missing alt text","WAVE","It flags images without alt text and other errors."],
-      ["The menu page looked better last month","The file’s History on GitHub","Every committed version is kept; you can restore one."],
-      ["The site vanished the day after the domain’s renewal date","The registrar account","An expired registration stops the domain working."]
+      ["Some links on the site lead to 404s","A link checker such as the W3C Link Checker","A link checker follows each link and reports the broken ones."],
+      ["Pages have become slow to load","PageSpeed Insights","PageSpeed Insights measures how fast a page is and lists what to fix. Often that’s images."],
+      ["New images may be missing alt text","WAVE","WAVE marks images without alt text, and it finds other errors too."],
+      ["The menu page looked better last month","The file’s History on GitHub","GitHub keeps every version you’ve committed, so you can restore an old one."],
+      ["The site vanished the day after the domain’s renewal date","The registrar account","When the registration expires, the domain stops working."]
     ]}
    ],
    apply:{intro:"Set up the habits that keep your site healthy.", tasks:[
@@ -1445,31 +1445,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u5-l5-x4", type:"mcq", after:1, q:"Ana wants to add a visitor-counting script to her choir’s site, which has visitors from several countries. Which statement is the most accurate?", options:[
-      {t:"It depends on what the script does and which laws apply", ok:true, why:"Rules differ by place and by what the tool stores or sends. In the EU, for example, the guidance names analytics cookies among those that need consent before being set."},
-      {t:"Every website everywhere must show a cookie banner by law", why:"Requirements depend on the law and on what the site does. A plain static site that sets no cookies may need no banner at all."},
-      {t:"A cookie banner makes any tracking legal", why:"Where consent is required, cookies mustn’t be set until the visitor agrees, and withdrawing consent must be easy. A banner alone doesn’t do that."},
-      {t:"Privacy laws only apply to big companies", why:"Many data-protection laws apply to any organization or person running a site that handles personal data. Some exceptions vary by country."}
+      {t:"It depends on what the script does and which laws apply", ok:true, why:"The rules depend on the place and on what the tool stores or sends. In the EU, for example, the guidance names analytics cookies among those that need consent before they’re set."},
+      {t:"Every website everywhere must show a cookie banner by law", why:"What you need depends on the law and on what the site does. A plain static site that sets no cookies may need no banner at all."},
+      {t:"A cookie banner makes any tracking legal", why:"Where consent is required, cookies mustn’t be set until the visitor agrees, and it must be easy to withdraw consent. A banner alone isn’t enough."},
+      {t:"Privacy laws only apply to big companies", why:"Many data-protection laws apply to any person or organization whose site handles personal data. Some exceptions vary by country."}
     ]},
     {id:"t2u5-l11-x1", type:"mcq", after:2, q:"Kai adds a honeypot field to his contact form. What should it look like to real visitors?", options:[
-      {t:"They shouldn’t see it at all", ok:true, why:"Right. It is hidden from people (for example with `display: none`) and skipped by the keyboard. Only spam programs, which fill in every field, put anything in it."},
-      {t:"A box labeled “Leave this empty”, near the top", why:"Some people would fill it in by mistake, and their messages would be rejected. A honeypot is hidden."},
-      {t:"A box that asks for the visitor’s password", why:"A contact form should never ask for a password, and GitHub says Pages sites shouldn’t be used for sending passwords."},
-      {t:"A small puzzle to solve before sending", why:"That is a CAPTCHA, a different defense. A honeypot is a hidden field."}
+      {t:"They shouldn’t see it at all", ok:true, why:"The field is hidden from people (for example with `display: none`), and the keyboard skips it. Only spam programs put something in it, because they fill in every field."},
+      {t:"A box labeled “Leave this empty”, near the top", why:"Some people would fill it in by mistake, and Kai would never get their messages. A honeypot has to be hidden."},
+      {t:"A box that asks for the visitor’s password", why:"A contact form should never ask for a password. GitHub also says Pages sites shouldn’t be used for sending passwords."},
+      {t:"A small puzzle to solve before sending", why:"A puzzle like this is a CAPTCHA, which is a different defense. A honeypot is a hidden field."}
     ]},
     {id:"t2u5-l5-x5", type:"spot", after:4, q:"Mei is about to make her club’s repository public. Here is its file list. Tap every file that shouldn’t be in a public repository.", ask:"shouldn’t be public", mono:true, parts:[
-      {t:"index.html", flag:false, why:"The site’s home page: meant to be public."},"\n",
-      {t:"style.css", flag:false, why:"Every visitor downloads it anyway."},"\n",
-      {t:"config.js   (contains apiKey = \"sk_live_…\")", flag:true, why:"A live secret key. Remove it and revoke it at the service; keys must never be committed."},"\n",
-      {t:"members.csv   (names; emails; phone numbers)", flag:true, why:"Personal data. A public repository shows it to anyone, even if no page links to it."},"\n",
-      {t:"images/logo.svg", flag:false, why:"The club’s logo is part of the site."},"\n",
-      {t:"404.html", flag:false, why:"The custom error page: meant to be public."},"\n",
+      {t:"index.html", flag:false, why:"This is the site’s home page, so everyone is meant to see it."},"\n",
+      {t:"style.css", flag:false, why:"Every visitor’s browser downloads this file anyway, so it can be public."},"\n",
+      {t:"config.js   (contains apiKey = \"sk_live_…\")", flag:true, why:"This file has a live secret key in it. Mei should remove the key and revoke it at the service. Never commit a key."},"\n",
+      {t:"members.csv   (names; emails; phone numbers)", flag:true, why:"This file contains personal data. In a public repository anyone can see it, even if no page links to it."},"\n",
+      {t:"images/logo.svg", flag:false, why:"The club’s logo is part of the site, so it can be public."},"\n",
+      {t:"404.html", flag:false, why:"This is the custom error page, and visitors are meant to see it."},"\n",
       {t:"notes/committee-minutes-private.txt", flag:true, why:"Private notes don’t belong in a public repository."}
     ]},
     {id:"t2u5-l5-x3", type:"mcq", after:4, q:"Dmitri committed a file containing an API key for a map service to his public repository. Ten minutes later he deleted the file in a new commit. Is he safe now?", options:[
-      {t:"No: the key is still in the history", ok:true, why:"Anyone can open the earlier commit. A leaked key must be treated as stolen: revoke it at the map service and create a new one."},
-      {t:"Yes: deleting the file removes it from GitHub", why:"Deleting creates a new commit; the old version, with the key, is still in the history."},
-      {t:"Yes, as long as the repository has few visitors", why:"Automated tools scan public repositories for keys all the time. Visitor numbers don’t matter."},
-      {t:"He should make the repository private and keep the key", why:"On the free plan that would also stop Pages, and the key may already have been copied. Revoke it."}
+      {t:"No: the key is still in the history", ok:true, why:"Anyone can still open the earlier commit, so Dmitri must treat the key as stolen. He should revoke it at the map service and create a new one."},
+      {t:"Yes: deleting the file removes it from GitHub", why:"When he deletes the file, he makes a new commit. The old version, with the key, is still in the history."},
+      {t:"Yes, as long as the repository has few visitors", why:"Programs search public repositories for keys all the time, so it doesn’t matter how many people visit."},
+      {t:"He should make the repository private and keep the key", why:"On the free plan, his Pages site would stop working too. Someone may already have copied the key, so he must revoke it."}
     ]},
     {id:"t2u5-l5-x8", type:"explain", after:4, q:"Someone commits a file containing an API key to a public GitHub repository, notices, and deletes the file in the next commit. Explain why the key is still exposed and what they must do.", size:"2–3 sentences", hint:"What does a repository remember?", model:"A public repository shows every file and every past version. Deleting a file only adds a new commit. The old version, key included, stays in the history where anyone can find it. So the key must be treated as stolen. They should revoke or change it at the service straight away, so the leaked key stops working. From then on, they should keep secrets out of the repository.", points:["Says the repository keeps every past version in its history", "Says deleting the file doesn’t remove the old version", "Says to treat the key as stolen and revoke or change it at the service", "Says never to commit secrets"]}
    ],
@@ -1489,18 +1489,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u5-q02","t2u5-q05","t2u5-q11","t2u5-q14","t2u5-q52","t2u5-q20","t2u5-q23","t2u5-q30","t2u5-q33","t2u5-q64","t2u5-q44","t2u5-q38"],
   cpBank:[
-    {id:"t2u5-cp01", lesson:"t2u5-l1", level:1, q:"Ama has just deployed a new version of her club’s site. What’s the best habit right after every deploy?", options:[{t:"Nothing: if the upload worked, the live site must be right", why:"An upload can succeed while a path, link or capital letter is still wrong. Only the live site shows what visitors get."}, {t:"Check only the copy of the files on her own device", why:"Her own files may differ from what was uploaded. Visitors see the live address, so that’s the one to check."}, {t:"Open the live address on a phone and a computer", ok:true, why:"Deploying replaces the live site. Checking the real address straight away catches problems before visitors do."}, {t:"Delete the old files from her device", why:"Her own files are her working copy and a backup. Deleting them doesn’t check anything."}]},
-    {id:"t2u5-cp02", lesson:"t2u5-l1", level:2, q:"Rui has just registered `rui-bakes.example`, but nothing appears when he visits it. His site’s files are still only on his laptop. What’s missing?", options:[{t:"Nothing: he just needs to wait for the domain to start working", why:"Waiting won’t create a site. The name has nowhere to point until the files are on a host."}, {t:"A host for the files, and DNS pointing the name at it", ok:true, why:"A domain is only a name. The files need an always-on host, and DNS links the name to it."}, {t:"An HTTPS certificate for his laptop", why:"Certificates are for servers that answer visitors. His laptop isn’t one, and the files must be hosted first."}, {t:"A more expensive ending, such as `.com`", why:"Every ending works the same way. The missing pieces are hosting and DNS."}]},
-    {id:"t2u5-cp03", lesson:"t2u5-l7", level:1, q:"Sara wants to swap `images/team.jpg` on her GitHub Pages site for a newer photo, without changing any HTML. What should she do?", options:[{t:"Upload the new photo as `team.jpg` into `images`", ok:true, why:"Uploading a file with exactly the same name and path replaces it. The HTML still points to the same address, so the new photo shows."}, {t:"Upload it as `Team.jpg` at the top of the repository", why:"The capital T and the different folder make it a different file. The page would still show the old photo."}, {t:"Delete the repository and create a new one", why:"That’s far more work and throws away the history. Replacing one file is enough."}, {t:"Change the photo in her browser’s Inspector", why:"Inspector changes affect only her own copy until she reloads. Visitors would see nothing new."}]},
-    {id:"t2u5-cp04", lesson:"t2u5-l2", level:2, q:"Kai’s repository keeps a program’s code at the top level and its website in a folder called `docs`. What should he choose in **Settings → Pages**?", options:[{t:"Deploy from a branch: `main`, folder `/ (root)`", why:"Pages would then publish the top level, where there is only code and no `index.html`."}, {t:"Make the repository private first", why:"On GitHub’s free plan, a private repository can’t publish with Pages at all."}, {t:"Rename the `docs` folder to `index.html`", why:"`index.html` is a file name, not a folder. He needs the `/docs` publishing source."}, {t:"Deploy from a branch: `main`, folder `/docs`", ok:true, why:"`/docs` is the folder choice for a project that keeps its website beside other code."}]},
-    {id:"t2u5-cp05", lesson:"t2u5-l7", level:3, q:"Priya’s project site is at `your-username.github.io/portfolio/`, and every link and image uses a relative path. She moves the files to a repository named `your-username.github.io` and publishes it the same way. What happens?", options:[{t:"Every link breaks, because relative paths include the old repository name", why:"A relative path starts from the page’s own folder, so it never mentions the repository. The whole folder can move and the paths still match."}, {t:"She must add `/portfolio/` to the start of every path", why:"That folder is no longer part of the address, so those paths would break. Relative paths need no change at all."}, {t:"The site moves to `your-username.github.io/`, and every link still works", ok:true, why:"A repository named `your-username.github.io` is the user site, at the top of the domain. Relative paths work wherever the folder is published."}, {t:"The site stays at `/portfolio/`, because an address can’t change", why:"The repository’s name decides the address. A repository called `your-username.github.io` publishes the user site, at `/`."}]},
-    {id:"t2u5-cp06", lesson:"t2u5-l3", level:3, q:"Why does GitHub’s setup give the apex domain (`@`) four A records, but give `www` a single CNAME?", options:[{t:"DNS doesn’t allow a CNAME beside the apex’s other records", ok:true, why:"So the apex uses A (and optional AAAA) records with the host’s addresses, while `www` can be an alias for `your-username.github.io`."}, {t:"A records are faster, and the apex gets the most visitors", why:"Speed isn’t the reason. The apex simply can’t be a plain CNAME."}, {t:"`www` is less important, so it gets a cheaper record", why:"Records don’t have prices, and GitHub recommends setting up `www` as well."}, {t:"A CNAME only works for names that start with `www`", why:"A CNAME can be used for any subdomain. The restriction is only at the apex."}]},
-    {id:"t2u5-cp07", lesson:"t2u5-l3", level:3, q:"Ana changed her A records this morning. The lookup tool at `dns.google` already shows the new GitHub addresses, but her own phone still shows the old parked page. What does this tell her?", options:[{t:"Her records are wrong and must be typed in again at the registrar", why:"The lookup shows exactly the records she created. Retyping them would only start the wait again."}, {t:"DNS is done; her phone or network has a cached old answer", ok:true, why:"If a lookup tool shows the right records, the change is live. Old answers can be kept up to the TTL. Checking on mobile data or another network shows her what others see."}, {t:"GitHub must be having an outage", why:"Nothing here points to GitHub. A cached answer explains why one device differs from the lookup tool."}, {t:"She must delete the TXT verification record", why:"The TXT record keeps the domain verified. It has nothing to do with which page her phone shows."}]},
-    {id:"t2u5-cp08", lesson:"t2u5-l4", level:2, q:"Omar’s page shows a photo at most 600 px wide. The original from his camera is 4000 px wide. Which width is the most sensible to save it at?", options:[{t:"4000 px, so it stays as sharp as possible", why:"Most of those pixels are never seen, but they are all downloaded. That slows the page, especially on phones."}, {t:"300 px, to make the file as small as possible", why:"That’s smaller than the size it’s shown at, so the photo would look blurry."}, {t:"8000 px, so it looks good on future screens", why:"Enlarging a photo adds no detail. It only makes a much bigger file."}, {t:"About 1200 px: at most twice the shown size", ok:true, why:"Resize to about the largest size the page shows. Very few people see any gain beyond twice that, even on sharp screens."}]},
-    {id:"t2u5-cp09", lesson:"t2u5-l9", level:2, q:"Ravi adds `<meta name=\"keywords\">` with 50 search words, hoping to appear higher in Google. What’s accurate?", options:[{t:"Google ignores that tag; clear titles and content help more", ok:true, why:"No trick guarantees a place in results. Specific titles, honest descriptions and the words people really search for help both people and search engines."}, {t:"It guarantees his site appears for those 50 words", why:"No tag guarantees a place in results, and Google ignores this one completely."}, {t:"It works, but only if he removes the meta description first", why:"The two don’t affect each other. Google ignores keywords, and it may use a good description for the snippet."}, {t:"He should copy the words into his `og:` tags too", why:"Open Graph tags build link previews in chat and social apps. They don’t change search results."}]},
-    {id:"t2u5-cp10", lesson:"t2u5-l4", level:1, q:"Tia’s site went live last week. PageSpeed Insights shows Lighthouse scores but says there is no field data. What does that mean?", options:[{t:"Her site is broken, so Google’s test can’t load the page", why:"Lighthouse scores show the page loaded in the test. Field data just needs real visits first."}, {t:"She has to pay for a Google account to see field data", why:"PageSpeed Insights is free. Field data appears once enough real visits are recorded."}, {t:"Normal: new sites have no data from real visits yet", ok:true, why:"Field data covers real visits over the previous 28 days. Lighthouse’s lab data is enough to start improving the page."}, {t:"Her site loads too fast for field data to measure it", why:"No site is too fast to measure. What’s missing is data from real visitors."}]},
-    {id:"t2u5-cp11", lesson:"t2u5-l5", level:2, q:"Yesterday Mei broke her `menu.html` with a bad edit on the GitHub website. How can she get yesterday’s version back without installing anything?", options:[{t:"Delete the repository and upload all her files again from her device", why:"That throws away the whole history and the Pages settings. One file can be restored from its History."}, {t:"Wait, because GitHub undoes bad edits after a day", why:"GitHub keeps every version but changes nothing by itself. She has to restore the file."}, {t:"Ask visitors to clear their browser cache", why:"The cache isn’t the problem: the live file itself is broken. It needs restoring and committing."}, {t:"Copy the old version from **History**, paste it in, and commit", ok:true, why:"Every commit is kept. Pasting the old contents and committing restores the page, and the history still records what happened."}]},
-    {id:"t2u5-cp12", lesson:"t2u5-l11", level:3, q:"Zoe’s static café site sets no cookies and has no analytics or forms. She adds a map from a map service to her contact page. Which sentence belongs in her privacy notice?", options:[{t:"Nothing is collected, because it’s a static site", why:"Adding things changes the picture. An embedded map sends visitors’ data to the map service, and the host also logs IP addresses."}, {t:"Loading the map sends visitors’ IP addresses to the map service", ok:true, why:"Embedded maps, videos and fonts from other servers make the visitor’s browser contact those companies. They receive data such as the IP address and the page."}, {t:"Only Zoe can see visitors’ data, since she owns the site", why:"Owning the site doesn’t keep the data with her. Each outside service the page loads from receives data too."}, {t:"The map can’t share anything, because her site sets no cookies", why:"Cookies are only one way. Embedded services can set their own cookies, and they receive data such as the IP address with every request."}]}
+    {id:"t2u5-cp01", lesson:"t2u5-l1", level:1, q:"Ama has just deployed a new version of her club’s site. What’s the best habit right after every deploy?", options:[{t:"Nothing: if the upload worked, the live site must be right", why:"The upload can work even when a path, a link or a capital letter is wrong. Ama has to look at the live site to see what visitors get."}, {t:"Check only the copy of the files on her own device", why:"The files on her device may be different from the ones she uploaded. Visitors see the live address, so she should check that."}, {t:"Open the live address on a phone and a computer", ok:true, why:"A deploy replaces the live site. If Ama checks the real address right away, she finds problems before her visitors do."}, {t:"Delete the old files from her device", why:"The files on her device are her working copy and a backup. If she deletes them, she still hasn’t checked anything."}]},
+    {id:"t2u5-cp02", lesson:"t2u5-l1", level:2, q:"Rui has just registered `rui-bakes.example`, but nothing appears when he visits it. His site’s files are still only on his laptop. What’s missing?", options:[{t:"Nothing: he just needs to wait for the domain to start working", why:"Waiting won’t create a site. The files have to be on a host before the name can point to them."}, {t:"A host for the files, and DNS pointing the name at it", ok:true, why:"A domain is only a name. Rui’s files need a host that is always on, and DNS links the name to that host."}, {t:"An HTTPS certificate for his laptop", why:"Certificates are for servers that answer visitors, and Rui’s laptop isn’t one. The files must be hosted first."}, {t:"A more expensive ending, such as `.com`", why:"Every ending works the same way, so a `.com` wouldn’t help. Something else is missing."}]},
+    {id:"t2u5-cp03", lesson:"t2u5-l7", level:1, q:"Sara wants to swap `images/team.jpg` on her GitHub Pages site for a newer photo, without changing any HTML. What should she do?", options:[{t:"Upload the new photo as `team.jpg` into `images`", ok:true, why:"If Sara uploads a file with the same name to the same folder, it replaces the old one. The HTML still points to that address, so the new photo shows."}, {t:"Upload it as `Team.jpg` at the top of the repository", why:"With a capital T and a different folder, it’s a different file. The page would still show the old photo."}, {t:"Delete the repository and create a new one", why:"A new repository is far more work, and she’d lose the history. She only needs to replace one file."}, {t:"Change the photo in her browser’s Inspector", why:"Changes in the Inspector affect only her own copy, and only until she reloads. Her visitors would still see the old photo."}]},
+    {id:"t2u5-cp04", lesson:"t2u5-l2", level:2, q:"Kai’s repository keeps a program’s code at the top level and its website in a folder called `docs`. What should he choose in **Settings → Pages**?", options:[{t:"Deploy from a branch: `main`, folder `/ (root)`", why:"Pages would then publish the top level. Kai has only code there, and no `index.html`."}, {t:"Make the repository private first", why:"On GitHub’s free plan, a private repository can’t publish with Pages at all."}, {t:"Rename the `docs` folder to `index.html`", why:"`index.html` is the name of a file, so it doesn’t work as a folder name. Pages can publish from the folder as it is now."}, {t:"Deploy from a branch: `main`, folder `/docs`", ok:true, why:"You choose `/docs` when a project keeps its website in a folder beside other code."}]},
+    {id:"t2u5-cp05", lesson:"t2u5-l7", level:3, q:"Priya’s project site is at `your-username.github.io/portfolio/`, and every link and image uses a relative path. She moves the files to a repository named `your-username.github.io` and publishes it the same way. What happens?", options:[{t:"Every link breaks, because relative paths include the old repository name", why:"A relative path starts from the page’s own folder and never mentions the repository. Priya can move the whole folder, and the paths still match."}, {t:"She must add `/portfolio/` to the start of every path", why:"That folder is no longer part of the address, so these paths would break. She doesn’t need to change relative paths at all."}, {t:"The site moves to `your-username.github.io/`, and every link still works", ok:true, why:"A repository named `your-username.github.io` is the user site, and it’s at the top of the domain. Relative paths work wherever the folder is published."}, {t:"The site stays at `/portfolio/`, because an address can’t change", why:"The address depends on the repository’s name. A repository called `your-username.github.io` publishes the user site, at `/`."}]},
+    {id:"t2u5-cp06", lesson:"t2u5-l3", level:3, q:"Why does GitHub’s setup give the apex domain (`@`) four A records, but give `www` a single CNAME?", options:[{t:"DNS doesn’t allow a CNAME beside the apex’s other records", ok:true, why:"Because of this rule, the apex uses A (and optional AAAA) records with the host’s addresses. The `www` name can be an alias for `your-username.github.io`."}, {t:"A records are faster, and the apex gets the most visitors", why:"Speed isn’t the reason. DNS rules decide which type of record each name can have."}, {t:"`www` is less important, so it gets a cheaper record", why:"DNS records don’t have prices, and GitHub recommends that you set up `www` as well."}, {t:"A CNAME only works for names that start with `www`", why:"A CNAME works for any subdomain. Only the apex can’t have one."}]},
+    {id:"t2u5-cp07", lesson:"t2u5-l3", level:3, q:"Ana changed her A records this morning. The lookup tool at `dns.google` already shows the new GitHub addresses, but her own phone still shows the old parked page. What does this tell her?", options:[{t:"Her records are wrong and must be typed in again at the registrar", why:"The lookup shows the new addresses, so Ana’s records are right. If she typed them in again, she’d only start the wait again."}, {t:"DNS is done; her phone or network has a cached old answer", ok:true, why:"The lookup tool shows the right records, so the change is live. Devices and networks can keep an old answer until the TTL runs out. If Ana checks on mobile data or another network, she sees what others see."}, {t:"GitHub must be having an outage", why:"There’s no sign of a problem at GitHub. Ana’s phone and the lookup tool show different results, and an old cached answer would explain that."}, {t:"She must delete the TXT verification record", why:"The TXT record keeps the domain verified. It doesn’t affect which page her phone shows."}]},
+    {id:"t2u5-cp08", lesson:"t2u5-l4", level:2, q:"Omar’s page shows a photo at most 600 px wide. The original from his camera is 4000 px wide. Which width is the most sensible to save it at?", options:[{t:"4000 px, so it stays as sharp as possible", why:"Visitors never see most of these pixels, but they have to download all of them. The page gets slow, especially on phones."}, {t:"300 px, to make the file as small as possible", why:"The page shows the photo larger than this, so it would look blurry."}, {t:"8000 px, so it looks good on future screens", why:"A photo doesn’t get more detail when you enlarge it. The file only gets much bigger."}, {t:"About 1200 px: at most twice the shown size", ok:true, why:"Omar should resize the photo to about the largest size that the page shows. Very few people see any improvement beyond twice that size, even on sharp screens."}]},
+    {id:"t2u5-cp09", lesson:"t2u5-l9", level:2, q:"Ravi adds `<meta name=\"keywords\">` with 50 search words, hoping to appear higher in Google. What’s accurate?", options:[{t:"Google ignores that tag; clear titles and content help more", ok:true, why:"No trick can guarantee a place in the results. Ravi should write specific titles, honest descriptions and the words that people really search for. They help both people and search engines."}, {t:"It guarantees his site appears for those 50 words", why:"No tag can guarantee a place in the results, and Google ignores this one completely."}, {t:"It works, but only if he removes the meta description first", why:"The two tags don’t affect each other. Google ignores the keywords, and it may use a good description for the snippet."}, {t:"He should copy the words into his `og:` tags too", why:"Open Graph tags are for link previews in chat and social apps. They don’t change search results."}]},
+    {id:"t2u5-cp10", lesson:"t2u5-l4", level:1, q:"Tia’s site went live last week. PageSpeed Insights shows Lighthouse scores but says there is no field data. What does that mean?", options:[{t:"Her site is broken, so Google’s test can’t load the page", why:"Tia has Lighthouse scores, so the test could load her page. Field data comes from real visits, and that takes time."}, {t:"She has to pay for a Google account to see field data", why:"PageSpeed Insights is free. Field data appears once enough real visits have been recorded."}, {t:"Normal: new sites have no data from real visits yet", ok:true, why:"Field data comes from real visits over the previous 28 days. Tia can already start to improve the page with Lighthouse’s lab data."}, {t:"Her site loads too fast for field data to measure it", why:"A site can’t be too fast to measure. The report just has no data from real visitors yet."}]},
+    {id:"t2u5-cp11", lesson:"t2u5-l5", level:2, q:"Yesterday Mei broke her `menu.html` with a bad edit on the GitHub website. How can she get yesterday’s version back without installing anything?", options:[{t:"Delete the repository and upload all her files again from her device", why:"Mei would lose the whole history and the Pages settings. She can restore this one file from its History."}, {t:"Wait, because GitHub undoes bad edits after a day", why:"GitHub keeps every version, but it doesn’t undo anything by itself. Mei has to restore the file."}, {t:"Ask visitors to clear their browser cache", why:"The cache isn’t the problem, because the live file itself is broken. Mei has to restore it and commit."}, {t:"Copy the old version from **History**, paste it in, and commit", ok:true, why:"GitHub keeps every commit. When Mei pastes the old contents and commits, the page works again, and the history still shows what happened."}]},
+    {id:"t2u5-cp12", lesson:"t2u5-l11", level:3, q:"Zoe’s static café site sets no cookies and has no analytics or forms. She adds a map from a map service to her contact page. Which sentence belongs in her privacy notice?", options:[{t:"Nothing is collected, because it’s a static site", why:"A static site can load things from other companies. The map sends visitors’ data to the map service, and the host also logs IP addresses."}, {t:"Loading the map sends visitors’ IP addresses to the map service", ok:true, why:"When a page has a map, a video or a font from another server, the visitor’s browser contacts that company. The company gets data such as the IP address and the page."}, {t:"Only Zoe can see visitors’ data, since she owns the site", why:"Zoe owns the site, but the data doesn’t stay with her. Every outside service that the page loads from receives data too."}, {t:"The map can’t share anything, because her site sets no cookies", why:"Cookies are only one way to collect data. Embedded services can set their own cookies, and they receive data such as the IP address with every request."}]}
   ],
   codex:[
    {id:"hosting-options", title:"Web hosting options", aka:["hosting","web host","free hosting","GitHub Pages","Netlify","Cloudflare Pages","shared hosting"], tags:["web","publishing"],
@@ -2006,422 +2006,422 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t2u5-q01", lesson:"t2u5-l1", level:1, q:"What is web hosting?", options:[
-     {t:"Renting space on an always-on server", ok:true, why:"The host stores your site on servers that are always connected and answers every browser that asks."},
+     {t:"Renting space on an always-on server", ok:true, why:"The host stores your site on servers that are always connected. They answer every browser that asks for a page."},
      {t:"Buying a domain name", why:"A domain is only a name; it doesn’t store any files."},
-     {t:"Writing the HTML and CSS for your site", why:"That’s building the site. Hosting is where it is kept once built."},
-     {t:"Installing a web browser", why:"Browsers are what visitors use; hosting is on the other side of the connection."}
+     {t:"Writing the HTML and CSS for your site", why:"Writing HTML and CSS is how you build the site. A host then stores the finished site."},
+     {t:"Installing a web browser", why:"Visitors use a browser to look at sites. Hosting is on the other side of the connection."}
    ]},
    {id:"t2u5-q02", lesson:"t2u5-l1", level:2, q:"Which of these features can a purely static site provide without any outside service?", options:[
-     {t:"A photo gallery that opens a larger image when you tap a thumbnail", ok:true, why:"JavaScript and CSS in the browser can do that; nothing needs storing on the server."},
-     {t:"A guestbook where visitors’ messages appear for everyone", why:"Keeping and showing visitors’ messages needs storage on a server or a service."},
-     {t:"Member logins", why:"Logins need a server to check passwords and remember sessions."},
-     {t:"Taking card payments", why:"Payments need a secure server-side payment service."}
+     {t:"A photo gallery that opens a larger image when you tap a thumbnail", ok:true, why:"JavaScript and CSS can do this in the browser, and the server doesn’t need to store anything."},
+     {t:"A guestbook where visitors’ messages appear for everyone", why:"The visitors’ messages have to be stored on a server or by a service before others can see them."},
+     {t:"Member logins", why:"A server has to check the passwords and remember who is logged in."},
+     {t:"Taking card payments", why:"Card payments need a secure payment service that runs on a server."}
    ]},
    {id:"t2u5-q03", lesson:"t2u5-l1", level:1, q:"What does it mean to deploy a site?", options:[
-     {t:"Copy its files to the host and make that version live", ok:true, why:"Deploying publishes a version; every new deploy replaces what visitors see."},
-     {t:"Design it on paper first", why:"Planning comes before building; deploying is publishing."},
-     {t:"Register its domain name", why:"Registering a name is separate from putting files online."},
-     {t:"Delete the old version forever", why:"A deploy replaces the live version, but a repository keeps the history."}
+     {t:"Copy its files to the host and make that version live", ok:true, why:"When you deploy, you publish a version. Every new deploy replaces what visitors see."},
+     {t:"Design it on paper first", why:"You plan a site before you build it, and you deploy it when you publish it."},
+     {t:"Register its domain name", why:"When you register a domain, you only get the name. You put your files online in a separate step."},
+     {t:"Delete the old version forever", why:"A deploy replaces the live version, but the old one isn’t lost if your files are in a repository, because it keeps the history."}
    ]},
    {id:"t2u5-q04", lesson:"t2u5-l6", level:1, q:"According to GitHub’s rules, which use of GitHub Pages is **not** allowed?", options:[
      {t:"Running an online store that takes orders", ok:true, why:"GitHub says Pages isn’t for online businesses, e-commerce or commercial software as a service."},
-     {t:"A personal portfolio", why:"Personal sites are an intended use."},
-     {t:"A school club’s information page", why:"Clubs and projects are an intended use."},
-     {t:"Documentation for an open-source project", why:"Project documentation is one of the most common uses."}
+     {t:"A personal portfolio", why:"GitHub Pages is meant for personal sites like this one."},
+     {t:"A school club’s information page", why:"GitHub Pages is meant for clubs and projects too."},
+     {t:"Documentation for an open-source project", why:"Many people use GitHub Pages for project documentation. It’s one of the most common uses."}
    ]},
    {id:"t2u5-q05", lesson:"t2u5-l6", level:3, q:"Kenji compares two domain offers: A costs $1 the first year and $20 a year after; B costs $12 every year. Which is cheaper over three years?", options:[
-     {t:"B: $36, against $41 for A", ok:true, why:"A: 1 + 20 + 20 = $41. B: 12 × 3 = $36. The renewal price matters more than the first-year offer."},
-     {t:"A: $3, against $36 for B", why:"That uses A’s first-year price for every year; renewals cost $20."},
-     {t:"They cost the same", why:"Work it out: $41 against $36."},
-     {t:"A, because the first year is almost free", why:"The first year is cheap, but two renewals at $20 cost more than B overall."}
+     {t:"B: $36, against $41 for A", ok:true, why:"A costs 1 + 20 + 20 = $41, and B costs 12 × 3 = $36. The renewal price matters more than the first-year offer."},
+     {t:"A: $3, against $36 for B", why:"You used A’s first-year price for every year, but each renewal costs $20."},
+     {t:"They cost the same", why:"If you add up the three years, A costs $41 and B costs $36."},
+     {t:"A, because the first year is almost free", why:"The first year is cheap, but then come two renewals at $20. In total, A costs more than B."}
    ]},
    {id:"t2u5-q06", lesson:"t2u5-l6", level:2, q:"Mei’s free host emails her: the site has used its monthly allowance and is paused until next month. Which host’s free plan works this way, according to its pricing page?", options:[
      {t:"Netlify", ok:true, why:"Netlify’s free plan has 300 credits a month. When they run out, projects pause until the next billing cycle."},
-     {t:"GitHub Pages", why:"GitHub’s bandwidth limit is described as soft; it may rate-limit or contact you rather than pause by a monthly credit count."},
-     {t:"Every host works this way", why:"Hosts handle limits differently, which is why reading each one’s page matters."},
-     {t:"No host would ever do this", why:"Netlify’s pricing page describes exactly this behavior."}
+     {t:"GitHub Pages", why:"GitHub says its bandwidth limit is a soft one. It may slow down your site or contact you, but it doesn’t count monthly credits and pause the site."},
+     {t:"Every host works this way", why:"Each host handles its limits differently, so it’s worth reading each one’s page."},
+     {t:"No host would ever do this", why:"At least one host does this, and its pricing page says so."}
    ]},
    {id:"t2u5-q07", lesson:"t2u5-l1", level:2, q:"Why do many people choose static hosting for a personal site?", options:[
-     {t:"It’s often free, fast and low-maintenance", ok:true, why:"No server program of yours means little maintenance or security work: less to update and less to attack."},
-     {t:"Static sites can’t use JavaScript, so they’re simpler", why:"Static sites can use JavaScript; it runs in the browser."},
-     {t:"Search engines only list static sites", why:"Search engines list both kinds."},
-     {t:"Static hosts include a free domain name of your own", why:"They give you a free address on their domain; your own domain is usually a separate yearly cost."}
+     {t:"It’s often free, fast and low-maintenance", ok:true, why:"You don’t have a server program of your own, so there’s less to update and less to attack. The site needs little maintenance or security work."},
+     {t:"Static sites can’t use JavaScript, so they’re simpler", why:"Static sites can use JavaScript. It runs in the visitor’s browser."},
+     {t:"Search engines only list static sites", why:"Search engines list static and dynamic sites."},
+     {t:"Static hosts include a free domain name of your own", why:"Static hosts give you a free address on their own domain. You usually pay separately, every year, for a domain of your own."}
    ]},
    {id:"t2u5-q08", lesson:"t2u5-l1", level:3, q:"Amara’s community garden site is static and on GitHub Pages. The group now wants volunteers to sign up for watering shifts on the site. What’s the simplest sensible approach?", options:[
-     {t:"Keep the static site and link to a form service", ok:true, why:"Link to (or embed) a sign-up form from a form or scheduling service. The specialist service stores the sign-ups; the static site stays simple. Mention the service in a privacy note."},
-     {t:"Rebuild the whole site on a paid dynamic host", why:"Possible, but far more work and cost for one form."},
-     {t:"Add JavaScript that saves sign-ups in the HTML file", why:"Browser JavaScript can’t change files on the host; every visitor would see only their own change, briefly."},
-     {t:"Ask volunteers to edit the repository", why:"That would require GitHub accounts and write access for everyone: impractical and risky."}
+     {t:"Keep the static site and link to a form service", ok:true, why:"Amara can link to a sign-up form from a form or scheduling service, or embed it. The service stores the sign-ups, and the static site stays simple. She should mention the service in a privacy note."},
+     {t:"Rebuild the whole site on a paid dynamic host", why:"The group could do this, but it’s far more work and money for just one form."},
+     {t:"Add JavaScript that saves sign-ups in the HTML file", why:"JavaScript in the browser can’t change files on the host. Each visitor would see only their own change, and only for a short time."},
+     {t:"Ask volunteers to edit the repository", why:"Every volunteer would need a GitHub account and permission to change the site. This is impractical and risky."}
    ]},
    {id:"t2u5-q09", lesson:"t2u5-l6", level:2, q:"Why is it easy to move a static site to a different host?", options:[
-     {t:"It’s just files, which any static host can serve", ok:true, why:"Upload the same files elsewhere and, with your own domain, update the DNS."},
-     {t:"Hosts copy each other’s sites automatically", why:"They don’t; you deploy to the new host yourself."},
-     {t:"The domain name stores the files", why:"Domains store no files; they point to a host."},
-     {t:"It isn’t easy: static sites are locked to their host", why:"Static files aren’t tied to any host, which is one of their strengths."}
+     {t:"It’s just files, which any static host can serve", ok:true, why:"You upload the same files to the new host. If you have your own domain, you also update the DNS."},
+     {t:"Hosts copy each other’s sites automatically", why:"Hosts don’t copy each other’s sites. You deploy to the new host yourself."},
+     {t:"The domain name stores the files", why:"A domain doesn’t store any files. It points to a host."},
+     {t:"It isn’t easy: static sites are locked to their host", why:"Static files aren’t tied to one host, and this is one of their advantages."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t2u5-q10", lesson:"t2u5-l2", level:1, q:"What is a commit?", options:[
-     {t:"A saved version of the project, with a message saying what changed", ok:true, why:"Every upload or edit you save on GitHub’s website makes a commit."},
-     {t:"A download of the files to your device", why:"Downloading copies files to your device. A commit saves a new version inside the repository."},
+     {t:"A saved version of the project, with a message saying what changed", ok:true, why:"Every time you save an upload or an edit on GitHub’s website, you make a commit."},
+     {t:"A download of the files to your device", why:"When you download, you copy files to your device. When you commit, you save a new version inside the repository."},
      {t:"The live website", why:"The website is published from the commits on the publishing branch."},
-     {t:"A GitHub account setting", why:"Commits belong to repositories, not account settings."}
+     {t:"A GitHub account setting", why:"Commits belong to a repository, and you won’t find them in your account settings."}
    ]},
    {id:"t2u5-q11", lesson:"t2u5-l2", level:2, q:"Priya wants her main personal site at `https://your-username.github.io/`, where `your-username` stands for her GitHub username. What must her repository be called?", options:[
-     {t:"`your-username.github.io`", ok:true, why:"A user site must come from a repository named exactly username.github.io, in lower case."},
-     {t:"`website`", why:"That would publish at `your-username.github.io/website/`, a project site."},
-     {t:"`index.html`", why:"That’s the home page’s file name, not a repository name."},
+     {t:"`your-username.github.io`", ok:true, why:"The repository for a user site must be named username.github.io, all in lower case."},
+     {t:"`website`", why:"With this name, Priya would get a project site at `your-username.github.io/website/`."},
+     {t:"`index.html`", why:"The home page’s file is called `index.html`, but the repository needs a different name."},
      {t:"`Your-Username.github.io`, with capitals to match her display name", why:"GitHub says that if a username contains capital letters, the user site repository name must use lower case."}
    ]},
    {id:"t2u5-q12", lesson:"t2u5-l2", level:1, q:"Where in a repository do you turn on GitHub Pages?", options:[
-     {t:"Settings → Pages → Build and deployment", ok:true, why:"There you choose “Deploy from a branch”, the branch and the folder."},
-     {t:"The Issues tab", why:"Issues are for tracking tasks and bugs."},
-     {t:"Your profile picture → Settings → Emails", why:"Account email settings don’t publish sites. (Profile Settings → Pages is for verifying domains.)"},
-     {t:"Add file → Create new file", why:"That adds files; it doesn’t switch publishing on."}
+     {t:"Settings → Pages → Build and deployment", ok:true, why:"In this section, you choose “Deploy from a branch”, the branch and the folder."},
+     {t:"The Issues tab", why:"You use Issues to keep track of tasks and bugs."},
+     {t:"Your profile picture → Settings → Emails", why:"The email settings of your account don’t publish a site. (In your profile, Settings → Pages is for verifying domains.)"},
+     {t:"Add file → Create new file", why:"You can add files here, but you can’t turn on publishing."}
    ]},
    {id:"t2u5-q13", lesson:"t2u5-l2", level:2, q:"Which file name will GitHub Pages use as a site’s home page?", options:[
-     {t:"`index.html`", ok:true, why:"Pages looks for exactly this name (or index.md or README.md) at the top of the publishing source."},
-     {t:"`Index.html`, with a capital I", why:"File names are case-sensitive; GitHub’s docs say `Index.html` won’t work."},
-     {t:"`home.html`", why:"Any name works for other pages, but the home page must be `index.html`."},
-     {t:"`index.HTML`, with a capital extension", why:"GitHub’s docs say it must be `index.html`, not `index.HTML`."}
+     {t:"`index.html`", ok:true, why:"Pages looks for this name (or index.md or README.md) at the top of the publishing source."},
+     {t:"`Index.html`, with a capital I", why:"File names are case-sensitive, and GitHub’s docs say `Index.html` won’t work."},
+     {t:"`home.html`", why:"Other pages can have any name, but Pages looks for one special name for the home page."},
+     {t:"`index.HTML`, with a capital extension", why:"File names are case-sensitive, and GitHub’s docs say `index.HTML` won’t work."}
    ]},
    {id:"t2u5-q14", lesson:"t2u5-l7", level:3, q:"Tomás’s project site at `your-username.github.io/choir/` shows text but no styling. His page has `<link rel=\"stylesheet\" href=\"/style.css\">` and `style.css` is at the top of the repository. What’s wrong?", options:[
-     {t:"The leading slash makes the browser look for `your-username.github.io/style.css`, outside the project", ok:true, why:"A path starting with `/` begins at the top of the domain. `href=\"style.css\"` would find it inside `/choir/`."},
-     {t:"GitHub Pages doesn’t support CSS", why:"It serves CSS files like any other file."},
-     {t:"Style sheets must be in a folder called css", why:"Any folder works if the path matches."},
-     {t:"He must wait 24 hours for CSS to deploy", why:"CSS deploys with everything else; the path is the problem."}
+     {t:"The leading slash makes the browser look for `your-username.github.io/style.css`, outside the project", ok:true, why:"A path that starts with `/` begins at the top of the domain. With `href=\"style.css\"`, the browser would find the file inside `/choir/`."},
+     {t:"GitHub Pages doesn’t support CSS", why:"GitHub Pages sends CSS files like any other file."},
+     {t:"Style sheets must be in a folder called css", why:"You can use any folder if the path matches it."},
+     {t:"He must wait 24 hours for CSS to deploy", why:"The CSS is deployed together with everything else. The problem is in the path."}
    ]},
    {id:"t2u5-q15", lesson:"t2u5-l7", level:2, q:"On a phone, how can Hana put uploaded photos into an `images` folder through the GitHub website?", options:[
-     {t:"Create `images/notes.txt` to make the folder, then upload there", ok:true, why:"Typing a slash in a new file’s name creates a folder. Then open the folder and use Add file → Upload files: uploads go into the folder you’re viewing."},
-     {t:"Drag the whole folder from the phone’s home screen onto the page", why:"Phones can’t drag folders into a browser page."},
-     {t:"Rename each photo to start with `images-` before uploading it", why:"That changes the name, but doesn’t put the file in a folder; links to `images/…` would fail."},
-     {t:"It’s impossible without a computer", why:"It’s possible with the folder trick described in the lesson."}
+     {t:"Create `images/notes.txt` to make the folder, then upload there", ok:true, why:"When Hana types a slash in a new file’s name, GitHub creates a folder. Then she opens the folder and uses Add file → Upload files, because uploads go into the folder she’s viewing."},
+     {t:"Drag the whole folder from the phone’s home screen onto the page", why:"You can’t drag a folder into a browser page on a phone."},
+     {t:"Rename each photo to start with `images-` before uploading it", why:"This only changes the name of each photo. The files still aren’t in a folder, so links to `images/…` would fail."},
+     {t:"It’s impossible without a computer", why:"Hana can do it on her phone with the folder trick from the lesson."}
    ]},
    {id:"t2u5-q16", lesson:"t2u5-l7", level:2, q:"Where can you watch a GitHub Pages deploy and read its log?", options:[
-     {t:"The repository’s Actions tab", ok:true, why:"Each deploy is a workflow run there, with a status and a log."},
-     {t:"The Insights tab’s traffic graph", why:"Traffic shows visitors, not deploys."},
-     {t:"The README file", why:"The README is a file in the repository, not a log."},
-     {t:"Your email inbox only", why:"GitHub may email about failures, but the full log is in Actions."}
+     {t:"The repository’s Actions tab", ok:true, why:"Each deploy is a workflow run in this tab, and it has a status and a log."},
+     {t:"The Insights tab’s traffic graph", why:"The traffic graph shows how many visitors you have. It doesn’t show your deploys."},
+     {t:"The README file", why:"The README is a file in the repository, and it doesn’t have a log of your deploys."},
+     {t:"Your email inbox only", why:"GitHub may send you an email when a deploy fails, but you can’t read the full log there."}
    ]},
    {id:"t2u5-q17", lesson:"t2u5-l7", level:3, q:"Lucía fixed a typo, the Actions run is green, but her phone still shows the old text. What should she try first?", options:[
-     {t:"Open it in a private tab, or force a full reload", ok:true, why:"That skips the browser’s cached copy. A green run means the new version is live; the old text is almost certainly a cached copy."},
-     {t:"Delete the repository and upload everything again", why:"Drastic and unnecessary: the deploy already worked."},
-     {t:"Change the publishing source to `/docs`", why:"That would move the site’s source and probably cause a 404."},
-     {t:"Wait a week", why:"Cached copies usually expire much sooner, and a private tab shows the new version at once."}
+     {t:"Open it in a private tab, or force a full reload", ok:true, why:"The green run means that the new version is live, so her phone is almost certainly showing a cached copy. A private tab or a full reload skips that copy."},
+     {t:"Delete the repository and upload everything again", why:"The deploy already worked, so this is drastic and unnecessary."},
+     {t:"Change the publishing source to `/docs`", why:"Pages would then look for the site in a different folder, and Lucía would probably get a 404."},
+     {t:"Wait a week", why:"Cached copies usually expire much sooner, and she can see the new version at once in a private tab."}
    ]},
    {id:"t2u5-q18", lesson:"t2u5-l2", level:1, q:"On GitHub’s free plan, what must be true of a repository to publish it with GitHub Pages?", options:[
-     {t:"It must be public", ok:true, why:"Pages is available in public repositories on GitHub Free. Private repositories need a paid plan."},
+     {t:"It must be public", ok:true, why:"On GitHub Free, Pages works only with public repositories. For private ones, you need a paid plan."},
      {t:"It must be private", why:"Private repositories can’t publish with Pages on the free plan."},
-     {t:"It must contain at least 100 files", why:"There’s no minimum; one `index.html` is enough."},
+     {t:"It must contain at least 100 files", why:"There’s no minimum. One `index.html` is enough."},
      {t:"It must be older than a week", why:"A new repository can publish straight away."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t2u5-q19", lesson:"t2u5-l3", level:1, q:"What does a registrar do?", options:[
-     {t:"Registers domain names for you, for a period you pay for", ok:true, why:"You register through a registrar and renew to keep the name."},
-     {t:"Hosts your website’s files", why:"Some registrars also sell hosting. But registering and hosting are different services."},
-     {t:"Issues HTTPS certificates", why:"Certificate authorities, such as Let’s Encrypt, do that."},
-     {t:"Builds your web pages", why:"That’s your job, or a site builder’s."}
+     {t:"Registers domain names for you, for a period you pay for", ok:true, why:"You register a name through a registrar, and you renew it if you want to keep it."},
+     {t:"Hosts your website’s files", why:"Some registrars also sell hosting, but that’s a different service from registering a name."},
+     {t:"Issues HTTPS certificates", why:"Certificates come from certificate authorities, such as Let’s Encrypt."},
+     {t:"Builds your web pages", why:"You build your pages yourself, or you use a site builder."}
    ]},
    {id:"t2u5-q20", lesson:"t2u5-l3", level:2, q:"Which DNS record should point `www.example.com` at a GitHub Pages user site?", options:[
-     {t:"A CNAME record with the value `your-username.github.io`", ok:true, why:"A subdomain is set up as an alias of your github.io name."},
-     {t:"A CNAME record with the value `your-username.github.io/my-repo`", why:"A CNAME holds a host name only; GitHub finds the repository from the domain you saved."},
-     {t:"A TXT record with the value `www`", why:"TXT records hold text such as verification codes; they don’t direct visitors."},
-     {t:"An A record with the value `your-username.github.io`", why:"A records hold IP addresses, not names."}
+     {t:"A CNAME record with the value `your-username.github.io`", ok:true, why:"The CNAME record makes the `www` subdomain an alias of your github.io name."},
+     {t:"A CNAME record with the value `your-username.github.io/my-repo`", why:"A CNAME can hold only a host name. GitHub finds the repository from the domain you saved."},
+     {t:"A TXT record with the value `www`", why:"A TXT record holds text such as a verification code. It doesn’t send visitors anywhere."},
+     {t:"An A record with the value `your-username.github.io`", why:"An A record holds an IP address, so you can’t put a name in it."}
    ]},
    {id:"t2u5-q21", lesson:"t2u5-l3", level:1, q:"In DNS settings, what does `@` usually stand for?", options:[
-     {t:"The domain itself (the apex), such as `example.com`", ok:true, why:"Record names are relative to the domain; `@` means the domain with nothing in front."},
-     {t:"Every subdomain at once", why:"That would be a wildcard, written `*`, which GitHub advises against."},
-     {t:"An email address", why:"Email uses MX records; `@` in DNS settings is shorthand for the apex."},
-     {t:"The `www` subdomain", why:"`www` is written as `www`."}
+     {t:"The domain itself (the apex), such as `example.com`", ok:true, why:"Record names are relative to the domain, so `@` means the domain with nothing in front."},
+     {t:"Every subdomain at once", why:"For every subdomain at once, you’d use a wildcard, written `*`. GitHub advises against it."},
+     {t:"An email address", why:"Email uses MX records. In DNS settings, `@` doesn’t have anything to do with an email address."},
+     {t:"The `www` subdomain", why:"In DNS settings, the `www` subdomain is written as `www`."}
    ]},
    {id:"t2u5-q22", lesson:"t2u5-l3", level:2, q:"Why does GitHub recommend verifying your custom domain?", options:[
-     {t:"So no one else can use your domain on GitHub", ok:true, why:"Without it, other GitHub users could publish their own Pages site at your domain. Verification restricts the domain and its immediate subdomains to your account’s repositories."},
-     {t:"So your site loads faster", why:"Verification is about ownership, not speed."},
-     {t:"It’s required before you’re allowed to buy the domain", why:"You buy the domain from a registrar; verification happens afterwards, on GitHub."},
-     {t:"So the domain renews automatically", why:"Renewal is set at your registrar."}
+     {t:"So no one else can use your domain on GitHub", ok:true, why:"If you don’t verify your domain, other GitHub users could publish their own Pages site at it. After you verify it, only your account’s repositories can use the domain and its immediate subdomains."},
+     {t:"So your site loads faster", why:"Verification shows that you own the domain. It doesn’t change the speed of your site."},
+     {t:"It’s required before you’re allowed to buy the domain", why:"You buy the domain from a registrar first. You verify it afterward, on GitHub."},
+     {t:"So the domain renews automatically", why:"You set up automatic renewal at your registrar."}
    ]},
    {id:"t2u5-q23", lesson:"t2u5-l3", level:3, q:"Fatima deleted her old portfolio repository last year but left `www` pointing to her GitHub Pages address (`your-username.github.io`, standing for her username). Her domain was never verified. Today a stranger’s page appears at her address. What happened, and what should she do?", options:[
-     {t:"A domain takeover: she should verify the domain and fix DNS", ok:true, why:"Someone added her domain to their repository. The leftover record sent visitors to GitHub, where no site claimed the name. Verifying a domain that another account is using (but hasn’t verified) releases it to her at once, and fixing or removing the DNS record closes the gap."},
-     {t:"Her registrar sold the domain on, and she can’t do anything about it", why:"The domain is still hers; the problem is a dangling DNS record."},
-     {t:"Her browser cache is showing someone else’s site", why:"Caches store your own earlier visits; they don’t invent other people’s pages."},
-     {t:"GitHub moved her site to a new owner after a year", why:"GitHub doesn’t transfer sites; the record pointed at GitHub with nothing of hers behind it."}
+     {t:"A domain takeover: she should verify the domain and fix DNS", ok:true, why:"The old record still sent visitors to GitHub, where no site claimed the name, so a stranger added her domain to their repository. If Fatima verifies the domain, it’s released to her at once, because the other account hasn’t verified it. She should also fix or remove the DNS record."},
+     {t:"Her registrar sold the domain on, and she can’t do anything about it", why:"The domain is still hers. The problem is an old DNS record that points to a site she deleted."},
+     {t:"Her browser cache is showing someone else’s site", why:"A cache only stores pages that you visited earlier. It can’t show a stranger’s page that she’s never seen."},
+     {t:"GitHub moved her site to a new owner after a year", why:"GitHub doesn’t give sites to new owners. Her record still pointed at GitHub, but she had no site there anymore."}
    ]},
    {id:"t2u5-q24", lesson:"t2u5-l3", level:2, q:"Ana set up her DNS an hour ago. Some friends see her new site; others still see the registrar’s parking page. What’s the likely reason?", options:[
-     {t:"Some resolvers still have the old answer cached", ok:true, why:"Resolvers keep an answer for the record’s TTL. DNS changes reach people as cached answers expire; GitHub allows up to 24 hours."},
+     {t:"Some resolvers still have the old answer cached", ok:true, why:"Resolvers keep an answer for as long as the record’s TTL says. Ana’s friends see the new site when their cached answers expire. GitHub says this can take up to 24 hours."},
      {t:"Her site is only visible in some countries for now", why:"GitHub Pages doesn’t restrict visitors by country."},
-     {t:"Her friends need to install a certificate", why:"Visitors never install certificates for a site."},
-     {t:"She needs a separate site for each friend", why:"Everyone reaches the same site once DNS has updated."}
+     {t:"Her friends need to install a certificate", why:"Visitors never need to install a certificate for a site."},
+     {t:"She needs a separate site for each friend", why:"When DNS has updated, everyone reaches the same site."}
    ]},
    {id:"t2u5-q25", lesson:"t2u5-l3", level:1, q:"Who provides the HTTPS certificate for a custom domain on GitHub Pages?", options:[
      {t:"GitHub requests it automatically from Let’s Encrypt", ok:true, why:"After the DNS check passes, GitHub gets, installs and renews the certificate for you."},
-     {t:"You must buy one and upload it", why:"There’s nothing to buy or upload on GitHub Pages."},
-     {t:"Your registrar emails it to visitors", why:"Visitors never receive certificates by email. Servers present them during the connection."},
-     {t:"Nobody: custom domains can’t use HTTPS on GitHub Pages", why:"All Pages sites, including correctly configured custom domains, support HTTPS."}
+     {t:"You must buy one and upload it", why:"You don’t need to buy or upload a certificate on GitHub Pages."},
+     {t:"Your registrar emails it to visitors", why:"Visitors never get certificates by email. The server shows its certificate when a browser connects."},
+     {t:"Nobody: custom domains can’t use HTTPS on GitHub Pages", why:"HTTPS works on all Pages sites, and also with custom domains that are set up correctly."}
    ]},
    {id:"t2u5-q26", lesson:"t2u5-l3", level:3, q:"Sione’s site at his custom domain works over HTTPS, but the browser shows a warning on one page that loads a photo from `http://images.example.net/band.jpg`. What’s the fix?", options:[
-     {t:"Change the address to `https://`", ok:true, why:"An HTTP resource on an HTTPS page is mixed content; serving it over HTTPS (or hosting the photo with the site) removes the warning."},
-     {t:"Turn off Enforce HTTPS for the whole site", why:"That weakens the whole site and doesn’t fix the mixed content."},
-     {t:"Remove the custom domain", why:"The domain isn’t the problem; the one insecure image address is."},
-     {t:"Add another A record", why:"DNS records don’t affect which addresses a page loads."}
+     {t:"Change the address to `https://`", ok:true, why:"When an HTTPS page loads something over HTTP, it’s called mixed content. The warning disappears if the photo loads over HTTPS, or if Sione hosts it with his site."},
+     {t:"Turn off Enforce HTTPS for the whole site", why:"This makes the whole site less secure, and the mixed content is still there."},
+     {t:"Remove the custom domain", why:"The domain is fine. The problem is the one insecure image address."},
+     {t:"Add another A record", why:"DNS records don’t change which addresses a page loads."}
    ]},
    {id:"t2u5-q27", lesson:"t2u5-l3", level:2, q:"Kenji’s domain will expire next month. What happens if he doesn’t renew it?", options:[
-     {t:"His site and email there stop working", ok:true, why:"Registration lasts only as long as it’s paid for, and after any grace periods the name can be released to others. ICANN describes a 30-day Redemption Grace Period for generic domains before deletion."},
-     {t:"Nothing: domains are permanent once bought", why:"Domains are registered for a period and must be renewed."},
-     {t:"GitHub renews it for him", why:"GitHub doesn’t sell or renew domains; the registrar does."},
-     {t:"Only the HTTPS padlock disappears", why:"Without the domain, the site can’t be reached by that name at all."}
+     {t:"His site and email there stop working", ok:true, why:"Kenji keeps the domain only as long as he pays for it. After any grace periods, someone else can register the name. ICANN describes a 30-day Redemption Grace Period for generic domains before deletion."},
+     {t:"Nothing: domains are permanent once bought", why:"You register a domain for a certain period, and then you have to renew it."},
+     {t:"GitHub renews it for him", why:"GitHub doesn’t sell or renew domains. Kenji has to renew it at his registrar."},
+     {t:"Only the HTTPS padlock disappears", why:"Without the domain, nobody can reach the site by that name at all."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t2u5-q28", lesson:"t2u5-l4", level:1, q:"In PageSpeed Insights, what Performance score does Google describe as good?", options:[
-     {t:"90 or above", ok:true, why:"90+ is good, 50–89 needs improvement, below 50 is poor."},
-     {t:"50 or above", why:"50–89 is “needs improvement”."},
-     {t:"Exactly 100", why:"Perfect scores aren’t needed; 90 or above is good."},
-     {t:"Any score, as long as the site loads", why:"The scores have defined ranges."}
+     {t:"90 or above", ok:true, why:"Google calls 90 or above good. A score of 50–89 needs improvement, and below 50 is poor."},
+     {t:"50 or above", why:"Google says that a score of 50–89 “needs improvement”."},
+     {t:"Exactly 100", why:"You don’t need a perfect score. Google’s range for “good” starts below 100."},
+     {t:"Any score, as long as the site loads", why:"Google defines ranges for the scores, and only the highest range counts as good."}
    ]},
    {id:"t2u5-q29", lesson:"t2u5-l4", level:2, q:"Which format suits a company logo made of a few flat shapes best?", options:[
-     {t:"SVG", ok:true, why:"SVG draws shapes, so it’s sharp at every size and usually tiny."},
-     {t:"A high-quality JPEG", why:"JPEG is for photos; it blurs sharp edges and can’t be transparent."},
-     {t:"A 4000-pixel PNG", why:"Far bigger than needed; SVG scales without extra pixels."},
-     {t:"A GIF animation", why:"Nothing needs animating; GIF files are also poorly compressed."}
+     {t:"SVG", ok:true, why:"SVG draws the shapes, so the logo is sharp at every size, and the file is usually tiny."},
+     {t:"A high-quality JPEG", why:"JPEG is made for photos. It blurs sharp edges and can’t be transparent."},
+     {t:"A 4000-pixel PNG", why:"This file would be far bigger than you need. An SVG can grow to any size without extra pixels."},
+     {t:"A GIF animation", why:"The logo doesn’t move, so you don’t need an animation. GIF files are also poorly compressed."}
    ]},
    {id:"t2u5-q30", lesson:"t2u5-l4", level:2, q:"Why give an `<img>` its `width` and `height` attributes?", options:[
-     {t:"So the page doesn’t jump while the image loads", ok:true, why:"The browser reserves the right space before the image arrives. That protects CLS (layout stability). CSS such as `max-width: 100%; height: auto;` still lets it shrink on phones."},
-     {t:"To make the file download faster", why:"The attributes don’t change the file; resizing and compressing it does."},
-     {t:"Because images without them never display on the page", why:"They display, but the page may jump as they load."},
-     {t:"To stop search engines indexing the image", why:"These attributes have nothing to do with indexing."}
+     {t:"So the page doesn’t jump while the image loads", ok:true, why:"The browser keeps the right space free before the image arrives, and this protects CLS (layout stability). With CSS such as `max-width: 100%; height: auto;`, the image can still shrink on phones."},
+     {t:"To make the file download faster", why:"The attributes don’t change the file. If you want a faster download, resize and compress the image."},
+     {t:"Because images without them never display on the page", why:"The images do display without them, but the page may jump as they load."},
+     {t:"To stop search engines indexing the image", why:"These attributes don’t affect how search engines index the image."}
    ]},
    {id:"t2u5-q31", lesson:"t2u5-l4", level:2, q:"Where should `loading=\"lazy\"` be used?", options:[
-     {t:"On images further down the page", ok:true, why:"Not on the main image at the top. Lazy loading delays images until the visitor scrolls near them; the first big image should load immediately."},
-     {t:"On every image, including the main one", why:"Delaying the main image slows the main content appearing (LCP)."},
-     {t:"Only on SVG files", why:"It works on any image; position on the page is what matters."},
+     {t:"On images further down the page", ok:true, why:"Lazy loading waits until the visitor scrolls near an image. Don’t use it for the main image at the top, because that one should load immediately."},
+     {t:"On every image, including the main one", why:"If the main image waits, the main content appears later (LCP)."},
+     {t:"Only on SVG files", why:"Lazy loading works on any type of image. You decide by where the image is on the page."},
      {t:"Nowhere: browsers ignore it", why:"Current browsers support native lazy loading."}
    ]},
    {id:"t2u5-q32", lesson:"t2u5-l9", level:1, q:"What does a meta description do?", options:[
-     {t:"Gives a summary that search engines may show", ok:true, why:"A short summary may appear under your link. Google says it may use it when it describes the page better than text from the page."},
-     {t:"Guarantees your page a higher place in search results", why:"There’s no such guarantee."},
-     {t:"Sets the text in the browser tab", why:"The `<title>` does that."},
-     {t:"Lists keywords for Google to rank", why:"Google doesn’t use the keywords meta tag at all."}
+     {t:"Gives a summary that search engines may show", ok:true, why:"This short summary may appear under your link. Google says it may use it when it describes the page better than text from the page."},
+     {t:"Guarantees your page a higher place in search results", why:"A meta description can’t guarantee you a higher place in the results."},
+     {t:"Sets the text in the browser tab", why:"The text in the browser tab comes from the `<title>`."},
+     {t:"Lists keywords for Google to rank", why:"Keywords have their own meta tag, and Google doesn’t use it at all."}
    ]},
    {id:"t2u5-q33", lesson:"t2u5-l9", level:3, q:"Oluwaseun shares his site in a group chat, but the preview shows no image. His head has `<meta property=\"og:image\" content=\"images/card.jpg\">`. What’s the most likely fix?", options:[
-     {t:"Use the full address: `https://…/images/card.jpg`", ok:true, why:"Preview cards are built by the app’s servers, which need an absolute URL for the image."},
-     {t:"Rename the image `og.jpg`", why:"The name doesn’t matter; the address must be complete."},
-     {t:"Add more keywords to the page", why:"Keywords have nothing to do with link previews."},
-     {t:"Move the tag into the body", why:"Meta tags belong in the head; moving it would make things worse."}
+     {t:"Use the full address: `https://…/images/card.jpg`", ok:true, why:"The chat app’s servers build the preview card, and they need the full address of the image."},
+     {t:"Rename the image `og.jpg`", why:"The image can have any name, but the address must be complete."},
+     {t:"Add more keywords to the page", why:"Keywords don’t affect link previews."},
+     {t:"Move the tag into the body", why:"Meta tags belong in the head. If he moved this one, he’d make things worse."}
    ]},
    {id:"t2u5-q34", lesson:"t2u5-l10", level:2, q:"What alt text should a purely decorative swirl between sections have?", options:[
-     {t:"`alt=\"\"` (empty), so screen readers skip it", ok:true, why:"Decorative images add nothing to the content. An empty alt hides them from assistive technology."},
+     {t:"`alt=\"\"` (empty), so screen readers skip it", ok:true, why:"A decorative image doesn’t add anything to the content. With an empty alt, screen readers and other assistive technology skip it."},
      {t:"No alt attribute at all", why:"Without the attribute, some screen readers read the file name instead."},
-     {t:"`alt=\"swirl.png\"`", why:"File names are noise for listeners."},
-     {t:"`alt=\"Decorative image of a beautiful blue swirl\"`", why:"It adds words to listen to with no information."}
+     {t:"`alt=\"swirl.png\"`", why:"A file name doesn’t help people who listen to the page."},
+     {t:"`alt=\"Decorative image of a beautiful blue swirl\"`", why:"People would have to listen to extra words that don’t tell them anything useful."}
    ]},
    {id:"t2u5-q35", lesson:"t2u5-l10", level:3, q:"Hana’s site passes WAVE with no errors. Is it accessible?", options:[
-     {t:"Not necessarily: she should also test by hand", ok:true, why:"Tools can’t judge things like whether alt text is accurate or focus order makes sense. W3C warns a page could pass quick checks yet still have significant barriers."},
-     {t:"Yes: no errors means it’s fully accessible to everyone", why:"Automated tools find only some problems."},
-     {t:"No: WAVE results are always wrong", why:"WAVE is useful; it just can’t judge everything."},
-     {t:"Only if the Lighthouse score is also 100", why:"Lighthouse has the same limits as other automated tools."}
+     {t:"Not necessarily: she should also test by hand", ok:true, why:"Tools can’t judge whether the alt text is accurate or the focus order makes sense. W3C warns that a page could pass quick checks and still have significant barriers."},
+     {t:"Yes: no errors means it’s fully accessible to everyone", why:"Automated tools find only some of the problems."},
+     {t:"No: WAVE results are always wrong", why:"WAVE is useful, but it can’t judge everything."},
+     {t:"Only if the Lighthouse score is also 100", why:"Lighthouse is an automated tool too, so it has the same limits."}
    ]},
    {id:"t2u5-q36", lesson:"t2u5-l8", level:2, q:"On a GitHub Pages project site called `club`, which link in `404.html` will load the style sheet from any wrong address?", options:[
-     {t:"`<link rel=\"stylesheet\" href=\"/club/style.css\">`", ok:true, why:"The 404 page appears at whatever address was requested. A path from the top of the domain, including the repository name, works from anywhere."},
-     {t:"`<link rel=\"stylesheet\" href=\"style.css\">`", why:"Relative paths are worked out from the wrong address, so they fail at deeper addresses."},
-     {t:"`<link rel=\"stylesheet\" href=\"/style.css\">`", why:"On a project site this points outside the project, to the top of the github.io domain."},
-     {t:"`<link rel=\"stylesheet\" href=\"../style.css\">`", why:"This depends on the depth of the requested address, so it fails at some addresses."}
+     {t:"`<link rel=\"stylesheet\" href=\"/club/style.css\">`", ok:true, why:"The 404 page appears at whatever address the visitor asked for. This path starts at the top of the domain and includes the repository name, so it works from anywhere."},
+     {t:"`<link rel=\"stylesheet\" href=\"style.css\">`", why:"The browser works out a relative path from the wrong address, so it fails at deeper addresses."},
+     {t:"`<link rel=\"stylesheet\" href=\"/style.css\">`", why:"On a project site, this path leads outside the project, to the top of the github.io domain."},
+     {t:"`<link rel=\"stylesheet\" href=\"../style.css\">`", why:"This path depends on how deep the requested address is, so it fails at some addresses."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t2u5-q37", lesson:"t2u5-l5", level:1, q:"Why do links to other websites break over time?", options:[
-     {t:"Other sites move, rename or delete their pages", ok:true, why:"You don’t control outside pages, so check those links regularly."},
-     {t:"Browsers stop supporting old links", why:"A link is just an address; browsers don’t expire them."},
-     {t:"GitHub removes outside links after a year", why:"GitHub doesn’t change your files."},
-     {t:"HTML links only last until the next deploy of the other site", why:"Links last as long as the page they point to exists."}
+     {t:"Other sites move, rename or delete their pages", ok:true, why:"You can’t control other people’s pages, so check your links to them regularly."},
+     {t:"Browsers stop supporting old links", why:"A link is just an address, and browsers don’t stop supporting it after some time."},
+     {t:"GitHub removes outside links after a year", why:"GitHub doesn’t change your files, so it doesn’t remove any links."},
+     {t:"HTML links only last until the next deploy of the other site", why:"A link works as long as the page it points to exists."}
    ]},
    {id:"t2u5-q38", lesson:"t2u5-l11", level:3, q:"Kenji’s public repository has a file `config.js` with the secret key for his contact-form service. He removes the key from the file in his next commit. What should he do now?", options:[
-     {t:"Turn the old key off at the form service and make a new one", ok:true, why:"The old commit still contains the key, and public repositories are searched for keys all the time. Once it is turned off (revoked), the leaked key is useless."},
-     {t:"Nothing: the key is no longer in the file", why:"Removing it makes a new commit; the key remains in the history."},
-     {t:"Rename the repository", why:"Renaming doesn’t remove anything from the history."},
-     {t:"Make the repository private and keep using the same key as before", why:"It may already have been copied, and on the free plan Pages would stop. Turn the key off and make a new one."}
+     {t:"Turn the old key off at the form service and make a new one", ok:true, why:"The old commit still contains the key, and people search public repositories for keys all the time. When Kenji turns the key off (revokes it), nobody can use it anymore."},
+     {t:"Nothing: the key is no longer in the file", why:"When Kenji removes the key, he makes a new commit. The key is still in the history."},
+     {t:"Rename the repository", why:"A new name for the repository doesn’t remove anything from its history."},
+     {t:"Make the repository private and keep using the same key as before", why:"Someone may already have copied the key, and on the free plan his Pages site would stop. He should turn the key off and make a new one."}
    ]},
    {id:"t2u5-q39", lesson:"t2u5-l5", level:2, q:"Which of these is **not** kept in your GitHub repository’s history?", options:[
-     {t:"Your domain’s DNS records", ok:true, why:"DNS records are kept at your DNS provider; keep a private note of them."},
-     {t:"Earlier versions of index.html", why:"Every committed version is kept."},
-     {t:"The images you uploaded", why:"Uploaded images are commits like any other file."},
-     {t:"The CNAME file created when you saved a custom domain", why:"When publishing from a branch, saving the domain commits that file."}
+     {t:"Your domain’s DNS records", ok:true, why:"Your DNS provider keeps these records, so write them down in a private note."},
+     {t:"Earlier versions of index.html", why:"The history keeps every version that you’ve committed."},
+     {t:"The images you uploaded", why:"Images that you upload are committed like any other file."},
+     {t:"The CNAME file created when you saved a custom domain", why:"When you publish from a branch and save a custom domain, GitHub commits this file."}
    ]},
    {id:"t2u5-q40", lesson:"t2u5-l5", level:2, q:"Why keep a downloaded ZIP of your repository somewhere else, when GitHub keeps all the history?", options:[
-     {t:"In case the account or repository is lost", ok:true, why:"If you lose access to the account or the repository is deleted, you still have the site. One copy in one account is a single point of failure; a second copy elsewhere follows good backup practice."},
-     {t:"Because GitHub deletes history after a year", why:"GitHub keeps history; the risk is losing access to it."},
-     {t:"Because the ZIP makes the site load faster", why:"A local copy doesn’t affect the live site."},
-     {t:"It’s required before every deploy", why:"It’s a backup habit, not a deploy step."}
+     {t:"In case the account or repository is lost", ok:true, why:"If you lose your account, or if the repository is deleted, you still have the site. It’s risky to have only one copy in one account, so good backups include a second copy somewhere else."},
+     {t:"Because GitHub deletes history after a year", why:"GitHub doesn’t delete the history, but you could lose access to it."},
+     {t:"Because the ZIP makes the site load faster", why:"A copy on your device doesn’t affect the live site."},
+     {t:"It’s required before every deploy", why:"You don’t need a ZIP to deploy. It’s just a good backup habit."}
    ]},
    {id:"t2u5-q41", lesson:"t2u5-l11", level:2, q:"What is a honeypot field in a contact form?", options:[
-     {t:"A hidden field that only bots tend to fill in", ok:true, why:"Real visitors never see it, so a filled-in honeypot signals a bot, and those submissions can be rejected."},
-     {t:"A field that asks for the visitor’s password to stop spam", why:"Contact forms should never ask for passwords."},
+     {t:"A hidden field that only bots tend to fill in", ok:true, why:"Real visitors never see this field. If something is written in it, the sender is probably a bot, and the form can reject the message."},
+     {t:"A field that asks for the visitor’s password to stop spam", why:"A contact form should never ask for a password."},
      {t:"A field that stores cookies", why:"Form fields don’t store cookies."},
-     {t:"A box that offers visitors a prize", why:"It’s a spam trap, not a reward."}
+     {t:"A box that offers visitors a prize", why:"A honeypot is a trap for spam, so it doesn’t offer visitors anything."}
    ]},
    {id:"t2u5-q42", lesson:"t2u5-l11", level:3, q:"Lucía’s café site (visitors mostly in the EU) uses no cookies. She wants to add an analytics script that sets cookies to track visits. What does the EU’s official guidance indicate?", options:[
-     {t:"She needs consent before those cookies are set", ok:true, why:"The EU’s Your Europe guidance lists tracking cookies used for analytics among those needing consent first. It also says withdrawing consent must be as easy as giving it."},
-     {t:"Nothing changes, because analytics is always exempt", why:"Only strictly necessary cookies are exempt; tracking for analytics isn’t."},
-     {t:"Adding a banner that only says “we use cookies” is enough", why:"Where consent is needed, the cookies must wait until the visitor agrees; a notice alone doesn’t do that."},
-     {t:"Cookie rules only apply to sites that sell things", why:"They apply to storing information on visitors’ devices, whatever the site does."}
+     {t:"She needs consent before those cookies are set", ok:true, why:"The EU’s Your Europe guidance lists tracking cookies for analytics among those that need consent first. It also says that it must be as easy to withdraw consent as to give it."},
+     {t:"Nothing changes, because analytics is always exempt", why:"Only strictly necessary cookies are exempt, and tracking for analytics isn’t one of them."},
+     {t:"Adding a banner that only says “we use cookies” is enough", why:"Where consent is needed, the cookies must wait until the visitor agrees. A notice alone isn’t enough."},
+     {t:"Cookie rules only apply to sites that sell things", why:"The rules are about storing information on visitors’ devices. They apply to every kind of site."}
    ]},
    {id:"t2u5-q43", lesson:"t2u5-l11", level:1, q:"Why can’t a static site on GitHub Pages receive contact-form messages by itself?", options:[
-     {t:"There’s no program on the server to receive and store them", ok:true, why:"Static hosting only sends files; a form must send to an outside service, or you use email."},
-     {t:"HTML doesn’t have forms", why:"HTML has forms; the problem is what receives the data."},
-     {t:"GitHub blocks all forms", why:"Forms display fine; they just need somewhere to send data."},
-     {t:"Forms only work with a custom domain", why:"The domain doesn’t matter; a receiver does."}
+     {t:"There’s no program on the server to receive and store them", ok:true, why:"A static host only sends files. The form has to send its messages to an outside service, or you can use email."},
+     {t:"HTML doesn’t have forms", why:"HTML does have forms. The problem is that nothing receives the messages."},
+     {t:"GitHub blocks all forms", why:"Forms appear normally on GitHub Pages. They just need somewhere to send the data."},
+     {t:"Forms only work with a custom domain", why:"A form works with any domain, but it needs something that receives the messages."}
    ]},
    {id:"t2u5-q44", lesson:"t2u5-l5", level:3, q:"Mei’s latest change doesn’t appear for anyone. GitHub’s status page shows no incidents, and the latest Actions run has a red cross. What’s her next step?", options:[
-     {t:"Open that run and read the log to see which step failed and why", ok:true, why:"The log says what went wrong; if it’s a temporary GitHub-side error, she can re-run it."},
-     {t:"Buy a new domain", why:"Nothing points to the domain; the deploy failed."},
-     {t:"Clear her browser cache", why:"Nobody sees the change, so it isn’t her cache."},
-     {t:"Delete the Actions tab", why:"The Actions tab is where she’ll find the answer."}
+     {t:"Open that run and read the log to see which step failed and why", ok:true, why:"The log says what went wrong. If it’s a temporary error on GitHub’s side, Mei can re-run the deploy."},
+     {t:"Buy a new domain", why:"The deploy failed, and there’s no sign of a problem with the domain."},
+     {t:"Clear her browser cache", why:"Nobody else can see the change either, so her cache isn’t the cause."},
+     {t:"Delete the Actions tab", why:"Mei needs the Actions tab, because she can find the reason there."}
    ]},
    {id:"t2u5-q45", lesson:"t2u5-l5", level:2, q:"Which habit best protects a club’s site when the volunteer who built it moves on?", options:[
-     {t:"A second trusted owner and private notes on the setup", ok:true, why:"The site depends on accounts and settings outside the repository. Sharing ownership, and keeping a private note of the domain, DNS and service logins and renewal dates, keeps it running."},
-     {t:"Keeping all passwords in a file in the public repository", why:"Never put passwords in a repository, public or not."},
-     {t:"Turning off two-step verification so others can log in", why:"That weakens security; add other owners instead of sharing one login."},
-     {t:"Deleting the site so it can’t go out of date", why:"That throws away the club’s work rather than handing it over."}
+     {t:"A second trusted owner and private notes on the setup", ok:true, why:"The site depends on accounts and settings outside the repository. It keeps running if a second person is an owner too and there’s a private note of the domain, DNS and service logins and the renewal dates."},
+     {t:"Keeping all passwords in a file in the public repository", why:"Never put passwords in a repository, whether it’s public or not."},
+     {t:"Turning off two-step verification so others can log in", why:"This makes the account less secure. Add other owners, so that nobody has to share a login."},
+     {t:"Deleting the site so it can’t go out of date", why:"The club would lose all the work that went into the site. It’s better to hand the site over to someone else."}
    ]},
     {id:"t2u5-q46", lesson:"t2u5-l1", level:3, q:"Bilal’s static page has a **Like** button with a counter in JavaScript. He taps it ten times on his phone, and it shows 10. Then his friend opens the same page on her own phone. What does her counter show?", options:[
-      {t:"0, because the count was kept only in Bilal’s browser", ok:true, why:"The script runs on each visitor’s own device. Nothing sent the count to the host, and a static host only sends files, so every visitor starts at 0."},
-      {t:"10, because the host saved Bilal’s taps", why:"A static host doesn’t store anything visitors do. It never changes the files it sends."},
+      {t:"0, because the count was kept only in Bilal’s browser", ok:true, why:"The script runs on each visitor’s own device, and nothing sends the count to the host. A static host only sends files, so every visitor starts at 0."},
+      {t:"10, because the host saved Bilal’s taps", why:"A static host doesn’t store anything that visitors do, and it never changes the files it sends."},
       {t:"11, because her visit adds one", why:"The counter goes up only when someone taps the button, and it starts again from 0 on every device."},
-      {t:"An error, because static pages can’t run JavaScript on their own", why:"Static pages can run JavaScript: it runs in the visitor’s browser. It just can’t keep the count for others."}
+      {t:"An error, because static pages can’t run JavaScript on their own", why:"Static pages can run JavaScript in the visitor’s browser. The script just can’t keep the count for other people."}
     ]},
     {id:"t2u5-q47", lesson:"t2u5-l6", level:1, q:"Tomás creates a GitHub account with the username `tomas-r`. What will the address of his GitHub Pages user site be?", options:[
-      {t:"`https://tomas-r.github.io/`", ok:true, why:"The username becomes the first part of every GitHub Pages address, which is why a short, simple username is a good choice."},
-      {t:"`https://github.com/tomas-r/`", why:"That is his profile page on GitHub, not a published website. Sites are on `github.io`."},
-      {t:"`https://tomas-r.com/`", why:"A domain of his own is something he would register separately. GitHub gives him an address on `github.io`."},
-      {t:"An address with a random code, chosen by GitHub", why:"The address follows from his username, so he knows it in advance."}
+      {t:"`https://tomas-r.github.io/`", ok:true, why:"Your username becomes the first part of every GitHub Pages address, so it’s good to choose a short, simple one."},
+      {t:"`https://github.com/tomas-r/`", why:"This is his profile page on GitHub, and not a published website. Published sites are on `github.io`."},
+      {t:"`https://tomas-r.com/`", why:"If Tomás wants a domain of his own, he has to register it separately. GitHub gives him an address on `github.io`."},
+      {t:"An address with a random code, chosen by GitHub", why:"The address comes from his username, so he knows it in advance."}
     ]},
     {id:"t2u5-q48", lesson:"t2u5-l6", level:2, q:"Why might Priya check **Keep my email addresses private** in her GitHub settings before she publishes her site?", options:[
       {t:"Every commit records an email address, and in a public repository anyone can read it", ok:true, why:"With the setting on, GitHub records a private no-reply address on her web commits instead of her real one."},
-      {t:"Without it, her site can’t be published", why:"Pages works either way. The setting is about privacy, not publishing."},
+      {t:"Without it, her site can’t be published", why:"Pages works with or without this setting. It only protects her privacy."},
       {t:"It hides the whole repository from visitors", why:"On the free plan the repository must be public. The setting only hides her email address in commits."},
-      {t:"It stops spam reaching her contact form", why:"A contact form is a separate service. This setting is about the address recorded with each commit."}
+      {t:"It stops spam reaching her contact form", why:"A contact form is a separate service. This setting changes only the address that is recorded with each commit."}
     ]},
     {id:"t2u5-q49", lesson:"t2u5-l2", level:2, q:"Ana published a test site by mistake. She wants the website gone, but she wants to keep the repository and its files. What should she do?", options:[
-      {t:"Unpublish it in Settings → Pages", ok:true, why:"Unpublishing stops the website. The repository, its files and their history stay as they are."},
-      {t:"Delete the repository", why:"That would remove the site, but also the files and their history, which she wants to keep."},
-      {t:"Rename `index.html` to `Index.html`", why:"Visitors would then see a 404 or the README, but the site is still published. Unpublishing is the clean way."},
-      {t:"Make the repository private and keep Pages on", why:"On the free plan, a private repository can’t publish with Pages at all. Unpublishing is the direct way to stop the site."}
+      {t:"Unpublish it in Settings → Pages", ok:true, why:"When Ana unpublishes, the website goes offline. The repository, its files and their history stay as they are."},
+      {t:"Delete the repository", why:"The site would be gone, but so would the files and their history, and she wants to keep them."},
+      {t:"Rename `index.html` to `Index.html`", why:"Visitors would then see a 404 or the README, but the site would still be published. Ana should unpublish it properly."},
+      {t:"Make the repository private and keep Pages on", why:"On the free plan, a private repository can’t publish with Pages at all, so she can’t keep Pages on. She can stop the site more directly."}
     ]},
     {id:"t2u5-q50", lesson:"t2u5-l7", level:2, q:"Mei’s `index.html` and `contact.html` are both at the top level of her repository. Which link should `contact.html` use to go back to the home page?", options:[
-      {t:"`<a href=\"index.html\">Home</a>`", ok:true, why:"Both pages are in the same folder, so the link is just the other file’s name."},
-      {t:"`<a href=\"/index.html\">Home</a>`", why:"On a project site, the leading slash points to the top of the whole domain, outside her project."},
+      {t:"`<a href=\"index.html\">Home</a>`", ok:true, why:"Both pages are in the same folder, so the link only needs the other file’s name."},
+      {t:"`<a href=\"/index.html\">Home</a>`", why:"On a project site, the slash at the start leads to the top of the whole domain, outside her project."},
       {t:"`<a href=\"home.html\">Home</a>`", why:"The home page’s file is called `index.html`. There is no `home.html`, so this link gives a 404."},
-      {t:"`<a href=\"../index.html\">Home</a>`", why:"`../` goes up one folder, out of her project. The two pages are in the same folder."}
+      {t:"`<a href=\"../index.html\">Home</a>`", why:"`../` goes up one folder, so the link leaves her project. The two pages are in the same folder."}
     ]},
     {id:"t2u5-q51", lesson:"t2u5-l7", level:2, q:"Why put a site’s CSS in its own `style.css` file instead of a `<style>` element on each page?", options:[
-      {t:"Every page can link the same file, so one change restyles the whole site", ok:true, why:"With one shared stylesheet, the pages always match, and a fix is made once."},
-      {t:"GitHub Pages ignores `<style>` elements", why:"`<style>` works on GitHub Pages. A shared file is simply easier to keep consistent."},
-      {t:"CSS in a separate file is checked for mistakes", why:"Nothing checks it. The advantage is that every page uses the same rules."},
-      {t:"Pages with `<style>` can’t have photos", why:"The two have nothing to do with each other."}
+      {t:"Every page can link the same file, so one change restyles the whole site", ok:true, why:"When all pages share one style sheet, they always match, and you only have to fix something once."},
+      {t:"GitHub Pages ignores `<style>` elements", why:"`<style>` works on GitHub Pages, but it’s easier to keep the pages consistent with one shared file."},
+      {t:"CSS in a separate file is checked for mistakes", why:"GitHub doesn’t check the file for mistakes. It’s useful because every page follows the same rules."},
+      {t:"Pages with `<style>` can’t have photos", why:"A page with `<style>` can have photos too. The two don’t affect each other."}
     ]},
     {id:"t2u5-q52", lesson:"t2u5-l8", level:2, q:"Sione’s site shows the text of his `README.md` instead of his home page. What does that tell him?", options:[
-      {t:"GitHub Pages found no `index.html` at the top level, so it fell back to the README", ok:true, why:"Pages looks for `index.html`, then `index.md`, then `README.md`. Check the home page’s exact name and that it isn’t inside a folder."},
-      {t:"His README is too long", why:"The README’s length doesn’t matter. It appears because Pages found no `index.html` where it looks."},
-      {t:"His site was unpublished", why:"An unpublished site shows nothing from the repository. The README appearing means the site is live but has no home page."},
-      {t:"His browser cache is broken", why:"A cache shows an older version of your own page, not a different file."}
+      {t:"GitHub Pages found no `index.html` at the top level, so it fell back to the README", ok:true, why:"Pages looks for `index.html`, then `index.md`, then `README.md`. Sione should check the home page’s exact name and make sure it isn’t inside a folder."},
+      {t:"His README is too long", why:"The length of the README doesn’t matter. It appears because Pages didn’t find an `index.html` where it looks."},
+      {t:"His site was unpublished", why:"An unpublished site doesn’t show anything from the repository. Visitors can see the README, so the site is live, but it has no home page."},
+      {t:"His browser cache is broken", why:"A cache shows an older version of your own page. It doesn’t show a different file."}
     ]},
     {id:"t2u5-q53", lesson:"t2u5-l8", level:2, q:"Lucía’s deploy fails. GitHub’s status page shows no problems. She re-runs the failed job and it fails again at the same step. What should she do next?", options:[
-      {t:"Read the log’s message for that step, looking for one of her file names or a line number", ok:true, why:"A failure that repeats while GitHub is healthy is probably caused by something in her files. The log says what went wrong."},
-      {t:"Keep re-running it until it works", why:"Re-running helps with problems on GitHub’s side. The same failure twice in a row points to her files."},
-      {t:"Delete the repository and start again", why:"That throws away her history and doesn’t tell her what went wrong."},
-      {t:"Wait 24 hours for GitHub to fix it", why:"The status page shows no problem on GitHub’s side, so waiting is unlikely to help."}
+      {t:"Read the log’s message for that step, looking for one of her file names or a line number", ok:true, why:"GitHub is working normally and the same step failed twice, so something in Lucía’s files is probably the cause. The log says what went wrong."},
+      {t:"Keep re-running it until it works", why:"Re-running helps when the problem is on GitHub’s side. Here the same step failed twice in a row, so the cause is probably in her files."},
+      {t:"Delete the repository and start again", why:"She’d lose her history, and she still wouldn’t know what went wrong."},
+      {t:"Wait 24 hours for GitHub to fix it", why:"The status page shows no problem on GitHub’s side, so waiting probably won’t help."}
     ]},
     {id:"t2u5-q54", lesson:"t2u5-l8", level:3, q:"What does this log?\n\n`console.log(new URL(\"../style.css\", \"https://your-username.github.io/club/events/june.html\").href);`", options:[
       {t:"`https://your-username.github.io/club/style.css`", ok:true, why:"The page’s folder is `/club/events/`. `../` goes up one folder, to `/club/`, where it finds `style.css`."},
-      {t:"`https://your-username.github.io/style.css`", why:"That goes up two folders. `../` goes up only one, from `events` to `club`."},
-      {t:"`https://your-username.github.io/club/events/style.css`", why:"That would be the answer for `style.css` without `../`. The `../` first goes up one folder."},
+      {t:"`https://your-username.github.io/style.css`", why:"You went up two folders. `../` goes up only one, from `events` to `club`."},
+      {t:"`https://your-username.github.io/club/events/style.css`", why:"You’d get this address for `style.css` without `../`. Here, the `../` goes up one folder first."},
       {t:"`../style.css`", why:"`new URL` always works out a full address that starts with `https://`."}
     ]},
     {id:"t2u5-q55", lesson:"t2u5-l8", level:2, q:"Kenji’s home page loads, but its link to **About** gives a 404. The link says `href=\"About.html\"`, and the file is `about.html`. What’s the fix?", options:[
-      {t:"Change the link to `about.html`, to match the file exactly", ok:true, why:"On a web server, file names are case-sensitive, so the link and the name must match letter for letter."},
+      {t:"Change the link to `about.html`, to match the file exactly", ok:true, why:"On a web server, file names are case-sensitive. The link and the file name must be the same, letter for letter."},
       {t:"Wait for the deploy to finish", why:"The home page already loads, so the deploy worked. The link asks for a file that doesn’t exist."},
-      {t:"Add a slash: `href=\"/About.html\"`", why:"That still has the capital A, and on a project site the slash points outside the project."},
-      {t:"Rename `index.html` to `About.html`, so the link finds a page", why:"That would break the home page. Only the link needs changing."}
+      {t:"Add a slash: `href=\"/About.html\"`", why:"This link still has the capital A. On a project site, the slash also leads outside the project."},
+      {t:"Rename `index.html` to `About.html`, so the link finds a page", why:"The home page would stop working. Kenji only needs to change the link."}
     ]},
     {id:"t2u5-q56", lesson:"t2u5-l8", level:1, q:"What must the file for a custom 404 page on GitHub Pages be called, and where does it go?", options:[
-      {t:"`404.html`, at the top level of the publishing source", ok:true, why:"GitHub Pages looks for that name there, and shows the page for any address that doesn’t exist."},
-      {t:"`error.html`, in an `errors` folder", why:"Pages doesn’t look for that name. It must be `404.html` at the top level."},
-      {t:"`notfound.html`, anywhere in the repository", why:"The name and the place matter: `404.html`, at the top level."},
-      {t:"No file: you set the message in Settings → Pages instead", why:"There is no such setting. You make a page called `404.html`."}
+      {t:"`404.html`, at the top level of the publishing source", ok:true, why:"GitHub Pages looks for this name at the top level, and it shows the page for any address that doesn’t exist."},
+      {t:"`error.html`, in an `errors` folder", why:"Pages doesn’t look for this name or in this folder. The file must be called `404.html` and be at the top level."},
+      {t:"`notfound.html`, anywhere in the repository", why:"Both the name and the place matter. The file must be called `404.html` and be at the top level."},
+      {t:"No file: you set the message in Settings → Pages instead", why:"There’s no such setting. You make a page called `404.html`."}
     ]},
     {id:"t2u5-q57", lesson:"t2u5-l4", level:2, q:"A page has `<picture><source srcset=\"tree.avif\" type=\"image/avif\"><img src=\"tree.jpg\" alt=\"An apple tree in blossom\"></picture>`. Which file does a browser that can’t show AVIF use?", options:[
-      {t:"`tree.jpg`, from the `<img>` inside", ok:true, why:"The browser takes the first format it can show. If it can’t show AVIF, it skips the `<source>` and uses the `<img>`, the fallback."},
-      {t:"`tree.avif`, converted by the browser", why:"Browsers don’t convert formats. A browser that can’t read AVIF skips it."},
-      {t:"No image: it shows only the alt text", why:"The `<img>` is there for exactly this case, so the JPEG appears."},
-      {t:"Both, one after the other", why:"The browser picks one file: the first it can show."}
+      {t:"`tree.jpg`, from the `<img>` inside", ok:true, why:"The browser takes the first format it can show. If it can’t show AVIF, it skips the `<source>` and uses the `<img>` as the fallback."},
+      {t:"`tree.avif`, converted by the browser", why:"Browsers don’t convert images. If a browser can’t read AVIF, it skips the file."},
+      {t:"No image: it shows only the alt text", why:"The `<img>` is there for browsers like this one, so visitors see the JPEG."},
+      {t:"Both, one after the other", why:"The browser uses only one file, and that’s the first one it can show."}
     ]},
     {id:"t2u5-q58", lesson:"t2u5-l4", level:2, q:"Ravi’s page shows a photo 700 pixels wide. His camera file is 4000 pixels wide and 5 MB. Which plan makes the file much smaller without a visible loss on sharp screens?", options:[
-      {t:"Resize it to about 1400 pixels wide and save it at a quality around 75", ok:true, why:"Twice the shown width covers sharp screens, and MDN suggests a quality around 75% gives good results."},
-      {t:"Keep 4000 pixels and set `width=\"700\"` in the HTML", why:"The attribute changes how it’s shown, not what is downloaded. All 5 MB still arrive."},
-      {t:"Resize it to 350 pixels to make it as small as possible", why:"That is smaller than the shown size, so the photo would look blurry."},
-      {t:"Save it as a PNG", why:"PNG suits screenshots and flat colors. For photos it usually makes larger files than JPEG or WebP."}
+      {t:"Resize it to about 1400 pixels wide and save it at a quality around 75", ok:true, why:"A photo with twice the shown width looks good on sharp screens, and MDN suggests that a quality around 75% gives good results."},
+      {t:"Keep 4000 pixels and set `width=\"700\"` in the HTML", why:"The attribute changes how the photo is shown, but not what is downloaded. Visitors still download all 5 MB."},
+      {t:"Resize it to 350 pixels to make it as small as possible", why:"The page shows the photo larger than this, so it would look blurry."},
+      {t:"Save it as a PNG", why:"PNG is good for screenshots and flat colors. For photos, the files are usually larger than JPEG or WebP."}
     ]},
     {id:"t2u5-q59", lesson:"t2u5-l9", level:2, q:"All five pages of Hana’s site have `<title>Hana’s site</title>`. What’s the problem?", options:[
-      {t:"In tabs, bookmarks and search results, visitors can’t tell the pages apart", ok:true, why:"Each page should have its own specific title, such as “Recipes · Hana’s kitchen”."},
-      {t:"Titles must be under five characters", why:"There is no such rule. Titles should be specific and descriptive."},
+      {t:"In tabs, bookmarks and search results, visitors can’t tell the pages apart", ok:true, why:"Each page should have its own specific title. Hana could write “Recipes · Hana’s kitchen”, for example."},
+      {t:"Titles must be under five characters", why:"There’s no such rule. A title should be specific and describe the page."},
       {t:"Nothing: the title only matters on the home page", why:"Every page’s title shows in tabs, bookmarks and search results."},
-      {t:"A page can’t share its title with another page, so the site won’t publish at all", why:"The site publishes fine. The problem is that the titles don’t help anyone."}
+      {t:"A page can’t share its title with another page, so the site won’t publish at all", why:"The site publishes without a problem, but titles that are all the same don’t help anyone."}
     ]},
     {id:"t2u5-q60", lesson:"t2u5-l9", level:2, q:"Which line is a correct Open Graph tag for a preview card’s title?", options:[
-      {t:"`<meta property=\"og:title\" content=\"Green Corner Garden\">`", ok:true, why:"Open Graph tags use `property` for the name and `content` for the value."},
-      {t:"`<meta name=\"og:title\">Green Corner Garden</meta>`", why:"`<meta>` has no closing tag and no text between tags. The value goes in `content`."},
+      {t:"`<meta property=\"og:title\" content=\"Green Corner Garden\">`", ok:true, why:"In an Open Graph tag, `property` holds the name and `content` holds the value."},
+      {t:"`<meta name=\"og:title\">Green Corner Garden</meta>`", why:"`<meta>` has no closing tag, and you can’t put text inside it. The value goes in `content`."},
       {t:"`<og:title>Green Corner Garden</og:title>`", why:"There is no `og:title` element. Open Graph uses `<meta>` tags."},
-      {t:"`<title property=\"og\">Green Corner Garden</title>`", why:"That is the page’s normal title with an extra attribute. Open Graph needs its own `<meta>` tag."}
+      {t:"`<title property=\"og\">Green Corner Garden</title>`", why:"This is the page’s normal title with an extra attribute. Open Graph needs its own `<meta>` tag."}
     ]},
     {id:"t2u5-q61", lesson:"t2u5-l9", level:2, q:"Tomás’s project site is at `your-username.github.io/choir/`. His `favicon.png` is next to `index.html`. Which line should go in the head?", options:[
-      {t:"`<link rel=\"icon\" href=\"favicon.png\" type=\"image/png\">`", ok:true, why:"A relative path finds the file in the same folder as the page."},
-      {t:"`<link rel=\"icon\" href=\"/favicon.png\" type=\"image/png\">`", why:"The leading slash looks at the top of the whole github.io domain, outside his project."},
-      {t:"`<img src=\"favicon.png\" alt=\"icon\">`", why:"That puts the picture on the page itself. A favicon is linked from the head with `rel=\"icon\"`."},
-      {t:"`<meta property=\"og:image\" content=\"favicon.png\">`", why:"`og:image` is for preview cards, and it needs a full address. The tab icon uses `<link rel=\"icon\">`."}
+      {t:"`<link rel=\"icon\" href=\"favicon.png\" type=\"image/png\">`", ok:true, why:"With a relative path, the browser finds the file in the same folder as the page."},
+      {t:"`<link rel=\"icon\" href=\"/favicon.png\" type=\"image/png\">`", why:"With the slash at the start, the browser looks at the top of the whole github.io domain, outside his project."},
+      {t:"`<img src=\"favicon.png\" alt=\"icon\">`", why:"This line puts the picture on the page itself. You link a favicon in the head with `rel=\"icon\"`."},
+      {t:"`<meta property=\"og:image\" content=\"favicon.png\">`", why:"`og:image` is for preview cards, and it needs a full address. For the icon in the tab, use `<link rel=\"icon\">`."}
     ]},
     {id:"t2u5-q62", lesson:"t2u5-l9", level:1, q:"Oluwaseun published his site yesterday. A search for `site:` and his address shows nothing. What’s the most accurate conclusion?", options:[
-      {t:"That is normal for a new site: Google says changes can take hours to months to show", ok:true, why:"Search engines need time to find a new site. Clear titles, descriptions and links from other sites help."},
-      {t:"His site is broken", why:"The search says nothing about whether the site works. Open the address to check that."},
+      {t:"That is normal for a new site: Google says changes can take hours to months to show", ok:true, why:"Search engines need time to find a new site. Clear titles, good descriptions and links from other sites help."},
+      {t:"His site is broken", why:"This search doesn’t tell him whether the site works. He can open the address to check."},
       {t:"He must add a `keywords` meta tag", why:"Google Search doesn’t use the `keywords` meta tag."},
       {t:"GitHub Pages sites never appear in search results", why:"They can appear like any other site, once search engines have found them."}
     ]},
     {id:"t2u5-q63", lesson:"t2u5-l10", level:1, q:"What does `lang=\"en\"` in `<html lang=\"en\">` help with?", options:[
-      {t:"Screen readers pronounce the page’s words in the right language", ok:true, why:"It tells screen readers, and search engines, which language the page is in."},
-      {t:"It translates the page into English for visitors from other countries", why:"It doesn’t change the text. It says which language the text is already in."},
-      {t:"It makes the page load faster", why:"It has no effect on speed."},
-      {t:"It is needed for links to work", why:"Links work without it. It helps people who listen to the page."}
+      {t:"Screen readers pronounce the page’s words in the right language", ok:true, why:"This attribute tells screen readers and search engines which language the page is in."},
+      {t:"It translates the page into English for visitors from other countries", why:"The attribute doesn’t change the text. It only says which language the text is already in."},
+      {t:"It makes the page load faster", why:"This attribute doesn’t affect the speed."},
+      {t:"It is needed for links to work", why:"Links work without it. The attribute helps people who listen to the page."}
     ]},
     {id:"t2u5-q64", lesson:"t2u5-l10", level:2, q:"A screen reader user lists all the links on Mei’s page and hears “read more, read more, read more”. What should Mei change?", options:[
-      {t:"The link text, so each link says where it goes", ok:true, why:"For example “Read the spring newsletter”. Link text should make sense on its own."},
-      {t:"The color of the links", why:"Color helps sighted visitors find links, but the listener hears only the words."},
-      {t:"Nothing: the words around each link explain it", why:"In a list of links, the words around them aren’t read. Each link needs its own clear text."},
-      {t:"Add alt text to the links", why:"`alt` is for images. A text link’s name is its text."}
+      {t:"The link text, so each link says where it goes", ok:true, why:"Link text should make sense on its own. Mei could write “Read the spring newsletter”, for example."},
+      {t:"The color of the links", why:"Color helps sighted visitors to find links, but this person hears only the words."},
+      {t:"Nothing: the words around each link explain it", why:"In a list of links, the screen reader doesn’t read the words around them. Each link needs its own clear text."},
+      {t:"Add alt text to the links", why:"`alt` is for images. A text link gets its name from its own text."}
     ]},
     {id:"t2u5-q65", lesson:"t2u5-l10", level:2, q:"Kenji’s page has an `<h1>`, then the next heading is an `<h4>` because he liked its size. What should he do?", options:[
-      {t:"Use an `<h2>` and change its size with CSS", ok:true, why:"Heading levels give the page’s outline. Size is a job for CSS, so the levels can stay in order."},
+      {t:"Use an `<h2>` and change its size with CSS", ok:true, why:"The heading levels give the page its outline, so they should stay in order. Kenji can change the size with CSS."},
       {t:"Keep the `<h4>`: levels only change the size", why:"Screen reader users jump between headings by level, so a skipped level makes the outline confusing."},
-      {t:"Replace it with bold text", why:"Bold text isn’t a heading, so it disappears from the outline altogether."},
-      {t:"Make every heading an `<h1>`", why:"One `<h1>` names the page; sections below it are `<h2>`."}
+      {t:"Replace it with bold text", why:"Bold text isn’t a heading, so this section would disappear from the outline completely."},
+      {t:"Make every heading an `<h1>`", why:"A page has one `<h1>` that names it, and the sections below it are `<h2>`."}
     ]},
     {id:"t2u5-q66", lesson:"t2u5-l10", level:3, q:"Ana’s site passes WAVE. In the keyboard test on her computer, she presses Tab but can’t see where she is on the page. What’s the likely cause?", options:[
-      {t:"Her CSS removes the focus outline that shows where the keyboard is", ok:true, why:"Some stylesheets switch it off with a rule such as `outline: none`. Keyboard users then can’t see where they are, and an automatic tool may not notice. She should keep a visible outline."},
-      {t:"Her images have no alt text", why:"Alt text is about images for screen readers. Seeing where the keyboard is depends on the focus outline."},
-      {t:"WAVE would have found any keyboard problem", why:"Tools find only some problems. This is one a person finds with the keyboard test."},
-      {t:"Her keyboard is broken", why:"Tab moves the focus, so the keyboard works. What’s missing is the visible mark."}
+      {t:"Her CSS removes the focus outline that shows where the keyboard is", ok:true, why:"Some style sheets switch it off with a rule such as `outline: none`. People who use a keyboard then can’t see where they are, and an automatic tool may not notice. She should keep a visible outline."},
+      {t:"Her images have no alt text", why:"Alt text describes images for screen readers. It doesn’t show where the keyboard is on the page."},
+      {t:"WAVE would have found any keyboard problem", why:"Tools find only some problems. A person has to do the keyboard test to find this one."},
+      {t:"Her keyboard is broken", why:"Tab moves the focus, so the keyboard works. She just can’t see where the focus is."}
     ]},
     {id:"t2u5-q67", lesson:"t2u5-l5", level:2, q:"Priya wants the exact text her `events.html` had last month. Where does she find it on GitHub?", options:[
-      {t:"In the file’s History, on the row for last month’s commit", ok:true, why:"Each row is one saved version. From there she can view the file as it was and copy it back."},
-      {t:"In the Actions tab", why:"Actions shows deploys and their logs, not the content of files."},
-      {t:"In Settings → Pages", why:"Pages settings say what is published and from where. Old versions of files are in History."},
-      {t:"Nowhere: GitHub keeps only the newest version", why:"GitHub keeps every committed version of every file."}
+      {t:"In the file’s History, on the row for last month’s commit", ok:true, why:"Each row in the History is one saved version. Priya can view the file as it was and copy it back."},
+      {t:"In the Actions tab", why:"The Actions tab shows deploys and their logs, but not the content of files."},
+      {t:"In Settings → Pages", why:"The Pages settings say what is published and from where. They don’t show old versions of files."},
+      {t:"Nowhere: GitHub keeps only the newest version", why:"GitHub keeps every version of every file that you’ve committed."}
     ]},
     {id:"t2u5-q68", lesson:"t2u5-l11", level:2, q:"Which of these belongs in a short privacy notice for a club’s static site with a contact form?", options:[
-      {t:"Which form service receives visitors’ messages, and how long they are kept", ok:true, why:"Visitors’ names, emails and messages are personal data, so they should know where they go and for how long."},
-      {t:"The club’s GitHub password, in case members forget it", why:"Passwords never go on a website or in a repository."},
-      {t:"The home addresses of the committee members", why:"A privacy notice says how visitors’ data is handled. It shouldn’t publish other people’s personal details."},
-      {t:"Nothing, because static sites collect no data", why:"The host logs IP addresses, and the form service stores messages. Both are worth saying."}
+      {t:"Which form service receives visitors’ messages, and how long they are kept", ok:true, why:"Names, emails and messages are personal data. Visitors should know where they go and how long they’re kept."},
+      {t:"The club’s GitHub password, in case members forget it", why:"A password never belongs on a website or in a repository."},
+      {t:"The home addresses of the committee members", why:"A privacy notice explains what happens to visitors’ data. It shouldn’t publish other people’s personal details."},
+      {t:"Nothing, because static sites collect no data", why:"The host logs IP addresses, and the form service stores messages. The notice should mention both."}
     ]},
     {id:"t2u5-q69", lesson:"t2u5-l11", level:2, q:"Hana’s page loads its fonts from another company’s server. What does each visit send to that company?", options:[
-      {t:"At least the visitor’s IP address, because the browser asks that server for the font files", ok:true, why:"Every file the browser downloads from another server tells that server the visitor’s IP address. Fonts can be uploaded next to the site’s own files instead."},
-      {t:"Nothing: fonts are only pictures of letters", why:"To get the font files, the visitor’s browser contacts that server, which sees its IP address."},
-      {t:"The visitor’s password", why:"A font request doesn’t carry passwords. But it does tell the server who is asking."},
-      {t:"Only the font’s name, and only once per day", why:"The browser asks the server for the files, which shows the server the visitor’s IP address."}
+      {t:"At least the visitor’s IP address, because the browser asks that server for the font files", ok:true, why:"When a browser downloads a file from another server, that server sees the visitor’s IP address. Hana could upload the fonts next to her site’s own files instead."},
+      {t:"Nothing: fonts are only pictures of letters", why:"The visitor’s browser has to contact that server to get the font files, so the server sees the visitor’s IP address."},
+      {t:"The visitor’s password", why:"A request for a font doesn’t contain any passwords, but it does tell the server who is asking."},
+      {t:"Only the font’s name, and only once per day", why:"The browser asks the server for the font files, and the server sees the visitor’s IP address."}
     ]}
   ]
 });

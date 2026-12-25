@@ -250,22 +250,22 @@ ICA.addUnit({
       [
        "Hayastan",
        "Armenia",
-       "*Hay* is what Armenians call themselves."
+       "*Hay* is what Armenians call themselves, and Hayastan is their country."
       ],
       [
        "Sakartvelo",
        "Georgia",
-       "The place of the Kartvelians."
+       "The name means the place of the Kartvelians."
       ],
       [
        "Tojikiston",
        "Tajikistan",
-       "The Tajik spelling, in Latin letters."
+       "Tojikiston is the Tajik spelling, written here in Latin letters."
       ],
       [
        "Qazaqstan",
        "Kazakhstan",
-       "The Kazakh form, in Latin letters."
+       "Qazaqstan is the Kazakh form, written here in Latin letters."
       ]
      ]
     },
@@ -283,32 +283,32 @@ ICA.addUnit({
       {
        "t": "Dagestan",
        "b": 0,
-       "why": "A republic of Russia, on the Caspian coast north of the main ridge."
+       "why": "Dagestan is a republic of Russia. It lies on the Caspian coast, north of the main ridge."
       },
       {
        "t": "Chechnya",
        "b": 0,
-       "why": "Also a republic of Russia."
+       "why": "Chechnya is a republic of Russia, like Dagestan."
       },
       {
        "t": "Azerbaijan",
        "b": 1,
-       "why": "One of the three independent states south of the ridge."
+       "why": "Azerbaijan is one of the three independent states south of the ridge."
       },
       {
        "t": "Georgia",
        "b": 1,
-       "why": "On the Black Sea, south of the ridge."
+       "why": "Georgia is on the Black Sea, south of the ridge."
       },
       {
        "t": "Tajikistan",
        "b": 2,
-       "why": "One of the five, though its main language is related to Persian."
+       "why": "Tajikistan is one of the five states, though its main language is related to Persian."
       },
       {
        "t": "Kazakhstan",
        "b": 2,
-       "why": "Named apart from “Middle Asia” in Soviet usage, but one of the five since 1993."
+       "why": "The Soviets named Kazakhstan separately from “Middle Asia”, but it has counted as one of the five since 1993."
       }
      ]
     },
@@ -325,15 +325,15 @@ ICA.addUnit({
       {
        "t": "“Aigerim is Kazakhstani, with Korean family roots.”",
        "ok": true,
-       "why": "Right. The civic word covers every citizen, and the second part adds family history."
+       "why": "*Kazakhstani* is the civic word, so it covers every citizen. The second part adds the family history."
       },
       {
        "t": "“Aigerim is a foreigner, since the family is Korean.”",
-       "why": "Citizenship decides this, and Aigerim has it."
+       "why": "What counts here is citizenship, and Aigerim is a citizen of Kazakhstan."
       },
       {
        "t": "“Aigerim is Central Asian, so no country name is needed.”",
-       "why": "That may be true, but it drops the fact that the question gives you."
+       "why": "Aigerim may well be Central Asian, but this sentence leaves out the country, which the question tells you."
       }
      ]
     },
@@ -347,31 +347,31 @@ ICA.addUnit({
       {
        "t": "The republics of Central Asia were created in steps from 1924.",
        "flag": false,
-       "why": "Correct. The Uzbek and Turkmen republics came first."
+       "why": "The draft is right about this. The Uzbek and Turkmen republics came first."
       },
       " ",
       {
        "t": "Local communists had no part in the decisions.",
        "flag": true,
-       "why": "Haugen, Hirsch and Edgar all show local people arguing for their own versions."
+       "why": "Local communists did take part. Haugen, Hirsch and Edgar all show local people arguing for their own versions."
       },
       " ",
       {
        "t": "The final decision was made in Moscow.",
        "flag": false,
-       "why": "Correct. It was a one-party state, and the center decided."
+       "why": "This was a one-party state, and the center decided, so the sentence is fine."
       },
       " ",
       {
        "t": "Samarkand and Bukhara went to the Tajik republic in 1929.",
        "flag": true,
-       "why": "They stayed in the Uzbek republic, although many people there speak Tajik."
+       "why": "Both cities stayed in the Uzbek republic, although many people there speak Tajik."
       },
       " ",
       {
        "t": "In 1991 the lines between the republics became state borders.",
        "flag": false,
-       "why": "Correct. That is why old administrative lines matter so much today."
+       "why": "The draft is right about this, and it’s why old administrative lines matter so much today."
       }
      ]
     },
@@ -383,23 +383,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Soviet officials start to write “Kazakh” instead of “Kirgiz”",
-       "why": "1925."
+       "why": "Soviet officials made this change in 1925."
       },
       {
        "t": "Leaders of five new states agree on one term, “Central Asia”",
-       "why": "January 1993, in Tashkent."
+       "why": "The leaders met in Tashkent in January 1993."
       },
       {
        "t": "Japan’s law changes *Gurujia* to *Jōjia*",
-       "why": "April 2015."
+       "why": "The change in Japan’s law took effect in April 2015."
       },
       {
        "t": "Astana is renamed Nur-Sultan",
-       "why": "March 2019."
+       "why": "Astana got this new name in March 2019."
       },
       {
        "t": "Nur-Sultan becomes Astana again",
-       "why": "September 2022."
+       "why": "The city got its old name back in September 2022."
       }
      ]
     },
@@ -411,20 +411,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first is right, because UN statistics settle such questions.",
-       "why": "The UN office groups countries for its tables. It says that this implies no political judgment."
+       "why": "The UN office groups countries for its tables, and it says that this implies no political judgment."
       },
       {
        "t": "The second is right, because Georgia plays in European football.",
-       "why": "UEFA also made its choice for its own purposes. Kazakhstan plays there too."
+       "why": "UEFA made its choice for its own purposes too. Kazakhstan also plays there."
       },
       {
        "t": "Each uses a grouping made for a purpose, so ask whose it is.",
        "ok": true,
-       "why": "Right. A statistics table and a membership list answer different questions."
+       "why": "A statistics table and a membership list answer different questions, so they can group countries differently."
       },
       {
        "t": "Both are wrong, because the Caucasus is a separate continent.",
-       "why": "No common system of continents has one called the Caucasus."
+       "why": "None of the common systems of continents has one called the Caucasus."
       }
      ]
     },
@@ -669,12 +669,12 @@ ICA.addUnit({
       [
        "A ruling party loses an election and hands over power",
        "Georgia, 2012",
-       "The first peaceful handover by vote in independent Georgia."
+       "In independent Georgia, this was the first time that power changed hands peacefully by vote."
       ],
       [
        "A new prime minister resigns after six days",
        "Armenia, 2018",
-       "Serzh Sargsyan, on April 23."
+       "The prime minister was Serzh Sargsyan, who resigned on April 23."
       ],
       [
        "A son follows his father as president",
@@ -684,7 +684,7 @@ ICA.addUnit({
       [
        "A protest over a rigged election ends a presidency",
        "Georgia, 2003",
-       "The Rose Revolution."
+       "These protests are known as the Rose Revolution."
       ]
      ]
     },
@@ -701,17 +701,17 @@ ICA.addUnit({
       {
        "v": 54,
        "tol": 0.5,
-       "why": "That is the share of votes. The question asks for the share of seats."
+       "why": "54% is the share of votes. The question asks for the share of seats."
       },
       {
        "v": 89,
        "tol": 1,
-       "why": "That is the number of seats. Divide it by 150, then multiply by 100."
+       "why": "89 is the number of seats. Divide it by 150, then multiply by 100."
       },
       {
        "v": 169,
        "tol": 2,
-       "why": "You divided 150 by 89. The part goes on top, and the whole below."
+       "why": "You divided 150 by 89. Divide the part by the whole instead."
       }
      ],
      "hint2": "Part ÷ whole × 100."
@@ -724,20 +724,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether Georgia has a written constitution at all",
-       "why": "It has one, and Article 78 is part of it."
+       "why": "Georgia does have a written constitution, and Article 78 is part of it."
       },
       {
        "t": "Whether the European Union accepts new members",
-       "why": "That is a question for the EU’s own rules, not for these texts."
+       "why": "The EU’s own rules answer this question. The two texts don’t."
       },
       {
        "t": "Whether a delay fits a duty to take “all measures”",
        "ok": true,
-       "why": "Right. The government sees a timetable, and critics see a breach."
+       "why": "The government says that the goal stays the same, but critics say that the delay breaks this duty."
       },
       {
        "t": "Whether Georgia has already become a member of NATO",
-       "why": "It hasn’t. The article sets a goal."
+       "why": "Georgia hasn’t joined NATO. The article only sets a goal."
       }
      ]
     },
@@ -754,32 +754,32 @@ ICA.addUnit({
       {
        "t": "The OSCE’s observers reported a lack of real alternatives in Azerbaijan’s election of 2024.",
        "b": 0,
-       "why": "It names who said it and when."
+       "why": "The sentence names who said it and when."
       },
       {
        "t": "Azerbaijan is a hopeless case.",
        "b": 1,
-       "why": "No source, and no reader could check it."
+       "why": "The sentence gives no source, and no reader could check it."
       },
       {
        "t": "The European Commission’s report of 2026 calls Georgia a candidate “in name only”.",
        "b": 0,
-       "why": "A quotation with an author and a year."
+       "why": "The sentence quotes a report and gives its author and year."
       },
       {
        "t": "Everybody knows that Armenia chose the wrong friends.",
        "b": 1,
-       "why": "“Everybody knows” hides the missing source."
+       "why": "“Everybody knows” hides the fact that there’s no source."
       },
       {
        "t": "According to official results, Civil Contract won Armenia’s election of June 2026.",
        "b": 0,
-       "why": "“According to official results” says where it comes from."
+       "why": "“According to official results” tells you where the information comes from."
       },
       {
        "t": "Georgia’s protesters are naive.",
        "b": 1,
-       "why": "This judges people and gives no evidence."
+       "why": "The sentence judges people and gives no evidence."
       }
      ]
     },
@@ -791,19 +791,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Azerbaijan takes control of the rest of Karabakh",
-       "why": "September 2023."
+       "why": "Azerbaijan took control in September 2023."
       },
       {
        "t": "The treaty text is initialed in Washington",
-       "why": "August 2025."
+       "why": "The text was initialed in August 2025."
       },
       {
        "t": "Armenia’s ruling party wins a parliamentary election",
-       "why": "June 2026."
+       "why": "The election was in June 2026."
       },
       {
        "t": "Armenia’s government publishes a draft constitution",
-       "why": "November 2026."
+       "why": "The draft came out in November 2026."
       }
      ]
     },
@@ -817,25 +817,25 @@ ICA.addUnit({
       {
        "t": "The treaty text was initialed in Washington in August 2025.",
        "flag": false,
-       "why": "Correct."
+       "why": "The date and the place are both right, and so is the word “initialed”."
       },
       " ",
       {
        "t": "Both parliaments have since ratified it.",
        "flag": true,
-       "why": "It has not even been signed."
+       "why": "The parliaments can’t have ratified the treaty, because it hasn’t even been signed."
       },
       " ",
       {
        "t": "Azerbaijan wants a change in Armenia’s constitution first.",
        "flag": false,
-       "why": "Correct. That is its stated condition."
+       "why": "Azerbaijan has stated this condition, so the note is right."
       },
       " ",
       {
        "t": "TRIPP would link Azerbaijan with Nakhchivan across southern Armenia.",
        "flag": false,
-       "why": "Correct."
+       "why": "The note describes the planned route correctly."
       },
       " ",
       {
@@ -1099,17 +1099,17 @@ ICA.addUnit({
       {
        "t": "Nino fled from Sukhumi to Tbilisi in 1993.",
        "b": 1,
-       "why": "Georgia and most states see both cities as part of one country, Georgia."
+       "why": "Georgia and most states see both cities as part of one country, Georgia, so Nino didn’t cross an international border."
       },
       {
        "t": "Anahit fled from Stepanakert (in Azerbaijani, Khankendi) to Yerevan in 2023.",
        "b": 0,
-       "why": "The journey crossed the border from Azerbaijan to Armenia."
+       "why": "Anahit crossed the border from Azerbaijan to Armenia."
       },
       {
        "t": "Elchin fled from Aghdam to Baku in 1993.",
        "b": 1,
-       "why": "Both cities are in Azerbaijan."
+       "why": "Both cities are in Azerbaijan, so Elchin stayed inside the country."
       },
       {
        "t": "Levon’s family fled from Baku to Yerevan in 1990. By 1992 these were two countries.",
@@ -1127,7 +1127,7 @@ ICA.addUnit({
       [
        "*Sargsyan v. Azerbaijan* (2015)",
        "Azerbaijan violated an Armenian villager’s property and home rights",
-       "The villager could neither return nor get compensation."
+       "The Court decided this because the villager could neither return nor get compensation."
       ],
       [
        "*Chiragov and Others v. Armenia* (2015)",
@@ -1137,12 +1137,12 @@ ICA.addUnit({
       [
        "*Georgia v. Russia (II)* (2021)",
        "Russia was responsible for violations in Abkhazia and South Ossetia after the fighting",
-       "It had effective control there once the fighting had stopped."
+       "The Court found that Russia had effective control there once the fighting had stopped."
       ],
       [
        "International Court of Justice order (November 2023)",
        "Azerbaijan must let people who left Karabakh return safely if they wish",
-       "This was a provisional measure, before a final judgment."
+       "The order was a provisional measure, so it came before a final judgment."
       ]
      ]
     },
@@ -1154,20 +1154,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "They show that the Court changed its mind within a day.",
-       "why": "The reasoning in the two judgments points the same way."
+       "why": "The Court didn’t change its mind. The reasoning in the two judgments points the same way."
       },
       {
        "t": "They apply one rule to both states.",
        "ok": true,
-       "why": "Right. Each state had a duty toward people who had lost their homes."
+       "why": "In both cases, the Court said that the state had a duty toward people who had lost their homes."
       },
       {
        "t": "They ended the conflict and returned the land.",
-       "why": "The Court ruled on rights. It didn’t settle the conflict."
+       "why": "The Court ruled on people’s rights. It didn’t settle the conflict."
       },
       {
        "t": "They decided which state owns Karabakh.",
-       "why": "The Court did not rule on that question."
+       "why": "The Court didn’t rule on that question."
       }
      ]
     },
@@ -1181,31 +1181,31 @@ ICA.addUnit({
       {
        "t": "The fence was built by Russian and local guards.",
        "flag": false,
-       "why": "It names who acted."
+       "why": "The sentence is fine, because it names who built the fence."
       },
       " ",
       {
        "t": "It marks the border.",
        "flag": true,
-       "why": "Georgia speaks of an administrative boundary line. Say who calls it a border."
+       "why": "Georgia speaks of an administrative boundary line, so say who calls it a border."
       },
       " ",
       {
        "t": "Some farmers can no longer reach their fields.",
        "flag": false,
-       "why": "This is reported by monitors, and it is specific."
+       "why": "Monitors have reported this, and the sentence is specific."
       },
       " ",
       {
        "t": "The locals have always hated each other.",
        "flag": true,
-       "why": "It is false as a general claim. People there traded, married and shared villages for generations."
+       "why": "As a general claim, this is false. People there traded, married and shared villages for generations."
       },
       " ",
       {
        "t": "EU monitors patrol the Georgian side.",
        "flag": false,
-       "why": "Correct, since October 2008."
+       "why": "EU monitors have been there since October 2008, so the sentence is fine."
       }
      ]
     },
@@ -1217,20 +1217,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Armenia’s law doesn’t allow them to apply.",
-       "why": "It does. More than 40,000 had received it by August 2026."
+       "why": "The law does allow it. More than 40,000 had received citizenship by August 2026."
       },
       {
        "t": "They would have to leave Armenia first.",
-       "why": "Citizenship is open to people who are already in Armenia."
+       "why": "People who are already in Armenia can apply for citizenship."
       },
       {
        "t": "They fear that it could weaken a claim to return.",
        "ok": true,
-       "why": "Right. The passport helps in daily life, but people weigh it against a hope or a claim."
+       "why": "The passport helps in daily life, but some people fear it could weaken their claim. They have to weigh one against the other."
       },
       {
        "t": "They would lose the right to speak their language.",
-       "why": "Armenian is the state language of Armenia."
+       "why": "Nobody would lose this right. Armenian is the state language of Armenia."
       }
      ]
     },
@@ -1477,22 +1477,22 @@ ICA.addUnit({
       [
        "Kazakhstan",
        "A president stepped down for a chosen successor",
-       "Nazarbayev to Tokayev, in 2019."
+       "Nazarbayev stepped down for Tokayev in 2019."
       ],
       [
        "Kyrgyzstan",
        "Three presidents left after protests",
-       "In 2005, 2010 and 2020."
+       "Presidents left after protests in 2005, 2010 and 2020."
       ],
       [
        "Turkmenistan",
        "Power passed from father to son",
-       "Serdar Berdimuhamedov, in March 2022."
+       "Serdar Berdimuhamedov followed his father in March 2022."
       ],
       [
        "Tajikistan",
        "The same leader has stayed since 1992",
-       "Emomali Rahmon."
+       "Emomali Rahmon has been the leader since 1992."
       ]
      ]
     },
@@ -1509,7 +1509,7 @@ ICA.addUnit({
       {
        "t": "The events of January 2022 were an attempted coup.",
        "b": 0,
-       "why": "This was President Tokayev’s description."
+       "why": "President Tokayev described the events this way."
       },
       {
        "t": "People were tortured in custody and need justice.",
@@ -1519,7 +1519,7 @@ ICA.addUnit({
       {
        "t": "87% of voters backed the new constitution.",
        "b": 0,
-       "why": "This is the official result of March 2026."
+       "why": "The number is the official result of March 2026."
       },
       {
        "t": "The new system puts more power around one office.",
@@ -1529,7 +1529,7 @@ ICA.addUnit({
       {
        "t": "A single chamber makes parliament simpler and more modern.",
        "b": 0,
-       "why": "This was the case that officials made for the Kurultai."
+       "why": "Officials used this argument for the Kurultai."
       }
      ]
     },
@@ -1541,27 +1541,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "The UN recognizes Turkmenistan’s neutrality",
-       "why": "December 1995."
+       "why": "The UN did this in December 1995."
       },
       {
        "t": "A peace deal ends Tajikistan’s civil war",
-       "why": "June 1997."
+       "why": "The peace deal came in June 1997."
       },
       {
        "t": "Protests push out a president in Kyrgyzstan for the first time",
-       "why": "2005."
+       "why": "The first president was pushed out in 2005."
       },
       {
        "t": "Mirziyoyev becomes president of Uzbekistan",
-       "why": "2016."
+       "why": "Mirziyoyev became president in 2016."
       },
       {
        "t": "The ILO reports a harvest free from systematic forced labor",
-       "why": "March 2022."
+       "why": "The ILO’s report came out in March 2022."
       },
       {
        "t": "Kazakhstan elects its first Kurultai",
-       "why": "August 2026."
+       "why": "The election was in August 2026."
       }
      ]
     },
@@ -1573,16 +1573,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Voters read party programs closely and then compare tax plans.",
-       "why": "That describes politics built on programs."
+       "why": "This describes politics that is built on party programs."
       },
       {
        "t": "Officials shift their loyalty when they expect the leader to go.",
        "ok": true,
-       "why": "Right. Expectations about the future move the networks."
+       "why": "In Hale’s view, networks move when people change what they expect for the future."
       },
       {
        "t": "A constitutional court decides every dispute between ministries.",
-       "why": "That describes politics through formal rules."
+       "why": "This describes politics that follows formal rules."
       },
       {
        "t": "Protests happen only in countries with high mountains.",
@@ -1598,20 +1598,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It has no diplomatic relations with Türkiye.",
-       "why": "The two countries have normal relations."
+       "why": "Tajikistan and Türkiye have normal relations."
       },
       {
        "t": "It isn’t an independent state.",
-       "why": "It has been independent since 1991."
+       "why": "Tajikistan has been independent since 1991."
       },
       {
        "t": "Its state language is Tajik, a form of Persian.",
        "ok": true,
-       "why": "Right. The organization is built around Turkic-speaking states."
+       "why": "The organization is for Turkic-speaking states, and Tajik isn’t a Turkic language."
       },
       {
        "t": "It was expelled after the civil war of the 1990s.",
-       "why": "It was never a member."
+       "why": "Tajikistan was never a member, so nobody could expel it."
       }
      ]
     },
@@ -1625,31 +1625,31 @@ ICA.addUnit({
       {
        "t": "Kazakhstan and Kyrgyzstan are in the Eurasian Economic Union.",
        "flag": false,
-       "why": "Correct, with Russia, Belarus and Armenia."
+       "why": "The two countries are members together with Russia, Belarus and Armenia."
       },
       " ",
       {
        "t": "All five states are in the CSTO.",
        "flag": true,
-       "why": "Only Kazakhstan, Kyrgyzstan and Tajikistan are."
+       "why": "Only Kazakhstan, Kyrgyzstan and Tajikistan are in the CSTO."
       },
       " ",
       {
        "t": "Turkmenistan stays out of military alliances.",
        "flag": false,
-       "why": "Correct. That is part of its neutrality."
+       "why": "Staying out of alliances is part of Turkmenistan’s neutrality, so the note is right."
       },
       " ",
       {
        "t": "All five recognized Russia’s claims to Ukrainian land.",
        "flag": true,
-       "why": "None of them did."
+       "why": "None of the five states recognized these claims."
       },
       " ",
       {
        "t": "China buys much of Turkmenistan’s gas.",
        "flag": false,
-       "why": "Correct."
+       "why": "The note is right that much of Turkmenistan’s gas goes to China."
       }
      ]
     },
@@ -1933,12 +1933,12 @@ ICA.addUnit({
       {
        "t": "Coal or gas delivered before winter",
        "b": 0,
-       "why": "With fuel, Kyrgyzstan can keep more water in the lake."
+       "why": "When Kyrgyzstan has fuel, it can keep more water in the lake."
       },
       {
        "t": "Protection from winter floods",
        "b": 1,
-       "why": "Large winter releases reach frozen, narrow river beds below."
+       "why": "In winter, large releases of water reach frozen, narrow river beds downstream."
       }
      ]
     },
@@ -1950,20 +1950,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether the agreement of 1998 had been signed by the right ministers",
-       "why": "The study looked at results, and not at signatures."
+       "why": "The study looked at results, not at signatures."
       },
       {
        "t": "Whether the water released matched what would serve everyone best",
        "ok": true,
-       "why": "Right. They measured performance month by month."
+       "why": "Siegfried and Bernauer measured month by month how well the agreement performed."
       },
       {
        "t": "Whether the Toktogul dam was strong enough for an earthquake",
-       "why": "That is a question for engineers."
+       "why": "Engineers would have to answer that question."
       },
       {
        "t": "Whether people in the region support the agreement in opinion polls",
-       "why": "They used data on the river and not on opinions."
+       "why": "The study used data on the river, not on people’s opinions."
       }
      ]
     },
@@ -1976,22 +1976,22 @@ ICA.addUnit({
       [
        "Rogun",
        "A very tall dam on the Vakhsh, in Tajikistan",
-       "It is planned at 335 meters."
+       "Rogun is planned to be 335 meters high."
       ],
       [
        "Qosh Tepa",
        "A canal in northern Afghanistan",
-       "It takes water from the Amu Darya."
+       "The canal takes its water from the Amu Darya."
       ],
       [
        "Kambarata-1",
        "A dam planned by three states together",
-       "It is on the Naryn, above Toktogul."
+       "The dam is planned on the Naryn, above Toktogul."
       ],
       [
        "Toktogul",
        "A Soviet-era dam that heats homes in winter",
-       "It is Kyrgyzstan’s largest reservoir."
+       "Toktogul is Kyrgyzstan’s largest reservoir."
       ]
      ]
     },
@@ -2003,22 +2003,22 @@ ICA.addUnit({
      "answer": 24,
      "tol": 0.4,
      "unit": "%",
-     "why": "18 + 6 = **24%**. The lowest is 18 − 6 = 12%. The same team gave both figures, for area and for mass, in the Tien Shan.",
+     "why": "18 + 6 = **24%**. The lowest is 18 − 6 = 12%. These glaciers are in the Tien Shan, and the same team also estimated how much mass they lost.",
      "wrongs": [
       {
        "v": 18,
        "tol": 0.4,
-       "why": "That is the middle of the range, the best single estimate."
+       "why": "18% is the middle of the range and the best single estimate. The question asks for the highest value."
       },
       {
        "v": 12,
        "tol": 0.4,
-       "why": "That is the lowest value. For the highest, add the 6 points."
+       "why": "You subtracted, so you got the lowest value. For the highest, add the 6 points."
       },
       {
        "v": 108,
        "tol": 1,
-       "why": "You multiplied. Plus or minus means add or subtract."
+       "why": "You multiplied 18 by 6. “Plus or minus” means that you add or subtract."
       }
      ],
      "hint2": "“Plus or minus” gives you two ends. Which one is higher?"
@@ -2033,31 +2033,31 @@ ICA.addUnit({
       {
        "t": "The Middle Corridor crosses the Caspian Sea.",
        "flag": false,
-       "why": "Correct. Containers change from rail to ship and back."
+       "why": "The newsletter is right. Containers change from rail to ship and back."
       },
       " ",
       {
        "t": "It will make every country on the way rich.",
        "flag": true,
-       "why": "Nobody can promise that. Gains depend on contracts and services."
+       "why": "Nobody can promise that every country will get rich. The gains depend on contracts and services."
       },
       " ",
       {
        "t": "The World Bank wrote that trade on it could triple by 2030.",
        "flag": false,
-       "why": "Correct, with the condition that many improvements are made."
+       "why": "The World Bank did write this, but only on the condition that many improvements are made."
       },
       " ",
       {
        "t": "The level of the Caspian is stable.",
        "flag": true,
-       "why": "It is falling, and studies project a large drop by 2100."
+       "why": "The level is falling, and studies project a large drop by 2100."
       },
       " ",
       {
        "t": "Azerbaijan’s gas reaches Italy through Georgia and Türkiye.",
        "flag": false,
-       "why": "Correct. This is the Southern Gas Corridor."
+       "why": "The newsletter is right. This route is called the Southern Gas Corridor."
       }
      ]
     },
@@ -2069,20 +2069,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Shared ownership means that no rules are needed.",
-       "why": "Rules are still needed, on timing, price and repair."
+       "why": "The owners still need rules on timing, price and repair."
       },
       {
        "t": "The dam will produce more rain in the mountains.",
-       "why": "A dam stores water. It doesn’t make any."
+       "why": "A dam stores water, but it doesn’t make any."
       },
       {
        "t": "Each owner loses something if the timing fails.",
        "ok": true,
-       "why": "Right. The interests are built into the project."
+       "why": "All three owners have put something into the project, so all three want the timing to work."
       },
       {
        "t": "Courts can’t hear cases about dams with several owners.",
-       "why": "Shared projects often name a court or an arbitrator."
+       "why": "Courts can hear such cases. Shared projects often name a court or an arbitrator."
       }
      ]
     },
@@ -2380,20 +2380,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Because Uzbek spelling uses *kh* for this sound",
-       "why": "Uzbek Latin writes *Javohir*, with *h*."
+       "why": "In Latin letters, Uzbek writes *Javohir*, with *h*."
       },
       {
        "t": "Because the name came into English through Russian",
        "ok": true,
-       "why": "Right. Uzbek *h* became Russian *х*, and English turned that into *kh*."
+       "why": "The Uzbek *h* became *х* in Russian, and English turned that into *kh*."
       },
       {
        "t": "Because English has no letter *h* at the start of a syllable",
-       "why": "English has it, as in *perhaps*."
+       "why": "English does have this sound in this position, as in *perhaps*."
       },
       {
        "t": "Because *kh* is how the name looks in Turkish",
-       "why": "Turkish would write a plain *h*."
+       "why": "Turkish would write this name with a plain *h*."
       }
      ]
     },
@@ -2411,7 +2411,7 @@ ICA.addUnit({
       {
        "t": "Azərbaycan",
        "b": 0,
-       "why": "The *ə* shows that it is Azerbaijani, written in Latin letters."
+       "why": "The *ə* shows that the sign is Azerbaijani, written in Latin letters."
       },
       {
        "t": "Қазақстан",
@@ -2421,7 +2421,7 @@ ICA.addUnit({
       {
        "t": "საქართველო",
        "b": 2,
-       "why": "This is Georgian: *Sakartvelo*."
+       "why": "The sign is in the Georgian alphabet and says *Sakartvelo*."
       },
       {
        "t": "Тоҷикистон",
@@ -2431,12 +2431,12 @@ ICA.addUnit({
       {
        "t": "Türkmenistan",
        "b": 0,
-       "why": "Latin, with *ü*."
+       "why": "The *ü* is a Latin letter, and so are all the others."
       },
       {
        "t": "Հայաստան",
        "b": 2,
-       "why": "This is Armenian: *Hayastan*."
+       "why": "The sign is in the Armenian alphabet and says *Hayastan*."
       }
      ]
     },
@@ -2448,27 +2448,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Mesrop Mashtots creates the Armenian alphabet",
-       "why": "Around 405."
+       "why": "Mashtots created the alphabet around 405."
       },
       {
        "t": "A congress in Baku backs Latin letters for Turkic languages",
-       "why": "1926."
+       "why": "The congress in Baku was in 1926."
       },
       {
        "t": "Most Latin alphabets in the Soviet republics become Cyrillic",
-       "why": "About 1938 to 1941."
+       "why": "This change took place from about 1938 to 1941."
       },
       {
        "t": "A march in Tbilisi defends Georgian as the state language",
-       "why": "April 14, 1978."
+       "why": "The march was on April 14, 1978."
       },
       {
        "t": "Independent Azerbaijan chooses Latin letters",
-       "why": "1991."
+       "why": "Azerbaijan made this choice in 1991, the year of its independence."
       },
       {
        "t": "Uzbekistan’s president signs a law on four letters",
-       "why": "October 2026."
+       "why": "The president signed the law in October 2026."
       }
      ]
     },
@@ -2480,20 +2480,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Teachers wanted more people to read.",
-       "why": "This is the reason most people would guess."
+       "why": "Most people would guess this reason, so it wouldn’t surprise them."
       },
       {
        "t": "The party wanted distance from Islam.",
-       "why": "This was an important aim, and it fits what most people expect."
+       "why": "This was an important aim, but it fits what most people expect."
       },
       {
        "t": "Moscow didn’t want to look like the old Russian empire.",
        "ok": true,
-       "why": "Right. At that time it avoided pushing Cyrillic, and it changed course in the late 1930s."
+       "why": "In the 1920s, Moscow avoided pushing Cyrillic. It changed course in the late 1930s."
       },
       {
        "t": "The republics had run out of Arabic printing type.",
-       "why": "There is no evidence for this."
+       "why": "This would be surprising, but there’s no evidence that it happened."
       }
      ]
     },
@@ -2506,22 +2506,22 @@ ICA.addUnit({
       [
        "Azerbaijan",
        "Latin, complete since 2001",
-       "The choice was made in 1991."
+       "Azerbaijan chose Latin in 1991, and the change was complete ten years later."
       ],
       [
        "Kazakhstan",
        "Cyrillic, with a move to Latin that has been delayed",
-       "It was announced in 2017, and the first goal was 2025."
+       "Kazakhstan announced the move in 2017, and the first goal was 2025."
       ],
       [
        "Uzbekistan",
        "Latin and Cyrillic side by side, with four letters about to change",
-       "The new letters start in April 2027."
+       "Uzbekistan starts to use the new letters in April 2027."
       ],
       [
        "Tajikistan",
        "Cyrillic, with no change planned",
-       "The state language is a form of Persian."
+       "The state language, Tajik, is a form of Persian, but it’s written in Cyrillic."
       ]
      ]
     },
@@ -2535,19 +2535,19 @@ ICA.addUnit({
       {
        "t": "Kazakhstan’s new constitution still gives Russian a role in state bodies.",
        "flag": false,
-       "why": "Correct. The wording changed to “alongside”."
+       "why": "The comment is right. The wording changed to “alongside”."
       },
       " ",
       {
        "t": "So Russian has been banned there.",
        "flag": true,
-       "why": "This contradicts the text of the constitution."
+       "why": "The constitution still gives Russian a role in state bodies, so it hasn’t been banned."
       },
       " ",
       {
        "t": "Some citizens welcomed the new wording, and others were worried.",
        "flag": false,
-       "why": "Fair. It reports both reactions."
+       "why": "This sentence is fair, because it reports both reactions."
       },
       " ",
       {
@@ -2838,22 +2838,22 @@ ICA.addUnit({
       [
        "Kyrgyz is the state language, and Russian is also official.",
        "People and languages",
-       "It tells the reader what to expect in daily speech."
+       "This fact tells the reader what to expect in daily speech."
       ],
       [
        "The observers’ final report came out in August 2026.",
        "Power",
-       "It belongs with elections."
+       "Everything about elections goes in the box about power."
       ],
       [
        "Many families receive money from relatives in Russia.",
        "Work and money",
-       "It explains how people earn."
+       "This fact explains how people earn a living."
       ],
       [
        "Two groups remember June 2010 in different ways.",
        "Careful here",
-       "It is a painful, disputed memory."
+       "Memories of June 2010 are painful and disputed, so the reader needs to be careful here."
       ]
      ]
     },
@@ -2870,17 +2870,17 @@ ICA.addUnit({
       {
        "t": "A speech on the president’s website",
        "b": 0,
-       "why": "It is the best source for the official position."
+       "why": "A president’s website is the best source for the official position."
       },
       {
        "t": "An ODIHR final report on an election",
        "b": 1,
-       "why": "Observers from many countries follow a published method."
+       "why": "The observers come from many countries and follow a published method."
       },
       {
        "t": "A foreign ministry’s statement on a treaty",
        "b": 0,
-       "why": "It shows how that state wants the treaty to be understood."
+       "why": "The statement shows how that state wants the treaty to be understood."
       },
       {
        "t": "An article in a peer-reviewed journal",
@@ -2890,7 +2890,7 @@ ICA.addUnit({
       {
        "t": "A state news agency’s report of the president’s day",
        "b": 0,
-       "why": "It usually follows the official line."
+       "why": "A state news agency usually follows the official line."
       }
      ]
     },
@@ -2907,15 +2907,15 @@ ICA.addUnit({
       {
        "t": "“In August 2026, Kazakhstan elected its first single-chamber parliament.”",
        "ok": true,
-       "why": "Right. It will still be true and clear years from now."
+       "why": "The sentence gives the month and the year, so it will still be true and clear years from now."
       },
       {
        "t": "“Kazakhstan’s parliament is always changing, as everyone in the region knows.”",
-       "why": "There is no date and no source, and *always* goes too far."
+       "why": "The sentence has no date and no source, and *always* goes too far."
       },
       {
        "t": "“The current parliament in Kazakhstan is brand new, according to people online.”",
-       "why": "*Current* has no date, and “people online” is not a source."
+       "why": "Nobody will know later when *current* was, and “people online” isn’t a source."
       }
      ]
     },
@@ -2927,19 +2927,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Can I name a strong source for it?",
-       "why": "Without a source, the other questions don’t matter."
+       "why": "Start with the source. Without one, the other questions don’t matter."
       },
       {
        "t": "Could it change within two years?",
-       "why": "If so, it needs a month and a year."
+       "why": "If the fact could change soon, it needs a month and a year."
       },
       {
        "t": "Do people there disagree about it?",
-       "why": "If so, the brief says who says what."
+       "why": "If people there disagree, the brief says who says what."
       },
       {
        "t": "Where in the six boxes does it go?",
-       "why": "Only a fact that has passed the checks gets a place."
+       "why": "This question comes last, because only a fact that has passed the checks gets a place."
       }
      ]
     },
@@ -2956,12 +2956,12 @@ ICA.addUnit({
       {
        "v": 0.5,
        "tol": 0.05,
-       "why": "You divided 125 by 250. Divide the words by the speed."
+       "why": "You divided 125 by 250. Divide the number of words by the speed instead."
       },
       {
        "v": 125,
        "tol": 1,
-       "why": "That is your speed, or the difference between the two numbers. Divide instead."
+       "why": "125 is your speed. It’s also what you get if you subtract 125 from 250. Divide the words by the speed instead."
       }
      ],
      "hint2": "How many times does 125 fit into 250?"
@@ -2976,7 +2976,7 @@ ICA.addUnit({
       {
        "t": "Georgia, or Sakartvelo in Georgian, has its capital in Tbilisi.",
        "flag": false,
-       "why": "Exact and useful."
+       "why": "The sentence is exact, and the reader can use it."
       },
       " ",
       {
@@ -2988,19 +2988,19 @@ ICA.addUnit({
       {
        "t": "In November 2024, the government put off EU membership talks until the end of 2028.",
        "flag": false,
-       "why": "It has an actor, a date and a fact."
+       "why": "The sentence says who did what and when."
       },
       " ",
       {
        "t": "Everyone there is against this.",
        "flag": true,
-       "why": "The country is divided. The ruling party has many voters, and large crowds have protested."
+       "why": "People in Georgia are divided. The ruling party has many voters, and large crowds have protested."
       },
       " ",
       {
        "t": "Azerbaijani and Armenian communities are part of the country too.",
        "flag": false,
-       "why": "Good. The brief includes minorities."
+       "why": "The brief includes minorities here, so this sentence is good."
       }
      ]
     },
@@ -3095,20 +3095,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only artists who spoke Kazakh at home",
-     "why": "The word for the ethnic group and language is *Kazakh*."
+     "why": "The label would say *Kazakh* if it meant the ethnic group or the language."
     },
     {
      "t": "Artists from Kazakhstan, of any background",
      "ok": true,
-     "why": "Right. The civic word covers all citizens."
+     "why": "*Kazakhstani* is the civic word, so it covers all citizens."
     },
     {
      "t": "Artists who had moved to Kazakhstan from abroad",
-     "why": "The word says nothing about moving."
+     "why": "The word *Kazakhstani* doesn’t tell you whether somebody has moved."
     },
     {
      "t": "Artists who painted the steppe and its animals",
-     "why": "The label is about people and not about topics."
+     "why": "The label is about the artists, not about what they painted."
     }
    ]
   },
@@ -3120,20 +3120,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The borders are not artificial, because rivers and mountains fixed them.",
-     "why": "Many of them cross valleys and plains. They were negotiated."
+     "why": "Many of these borders cross valleys and plains, because people negotiated them."
     },
     {
      "t": "The essay is right, and only states with natural borders are real.",
-     "why": "By that standard, very few states would be."
+     "why": "By that standard, very few states in the world would be real."
     },
     {
      "t": "Most borders are made by people; what counts is how they were made and used since.",
      "ok": true,
-     "why": "Right. The history of 1924–1936 explains the lines. It doesn’t cancel the states."
+     "why": "The history of 1924–1936 explains where the lines come from. The states are still real."
     },
     {
      "t": "The question is forbidden in modern scholarship.",
-     "why": "Scholars discuss it often."
+     "why": "Nobody forbids the question. Scholars discuss it often."
     }
    ]
   },
@@ -3146,19 +3146,19 @@ ICA.addUnit({
     {
      "t": "Georgia",
      "ok": true,
-     "why": "Right. Georgian Dream won, and the old government accepted defeat."
+     "why": "Georgian Dream won the election, and the old government accepted defeat."
     },
     {
      "t": "Azerbaijan",
-     "why": "The Aliyev family has held the presidency since 1993."
+     "why": "In Azerbaijan, the Aliyev family has held the presidency since 1993."
     },
     {
      "t": "Turkmenistan",
-     "why": "No opposition party has won there."
+     "why": "No opposition party has ever won in Turkmenistan."
     },
     {
      "t": "Armenia",
-     "why": "Its big change came in 2018, after protests."
+     "why": "Armenia’s big change came in 2018, after protests."
     }
    ]
   },
@@ -3170,20 +3170,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The month, because the Washington meeting was in June",
-     "why": "It was in August."
+     "why": "The month is right, because the meeting was in August."
     },
     {
      "t": "The countries, because the talks were about Georgia",
-     "why": "They were about Armenia and Azerbaijan."
+     "why": "The countries are right. The talks were about Armenia and Azerbaijan."
     },
     {
      "t": "The place, since the meeting was held in Baku",
-     "why": "It was held in Washington."
+     "why": "The meeting was held in Washington, not in Baku."
     },
     {
      "t": "The verb, because the text was initialed",
      "ok": true,
-     "why": "Right. Initialing fixes the words. A signature would come later."
+     "why": "When negotiators initial a treaty, they agree on the words. A signature would come later."
     }
    ]
   },
@@ -3195,20 +3195,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Refugees in Georgia",
-     "why": "By the view of Georgia and most states, they never crossed an international border."
+     "why": "Georgia and most states say that the family never crossed an international border."
     },
     {
      "t": "Labor migrants from Abkhazia",
-     "why": "They were forced to flee, and did not move for work."
+     "why": "The family didn’t move for work. They were forced to flee."
     },
     {
      "t": "Internally displaced persons",
      "ok": true,
-     "why": "Right. They fled within Georgia’s recognized borders."
+     "why": "The family fled within Georgia’s recognized borders."
     },
     {
      "t": "Citizens of no state",
-     "why": "They are citizens of Georgia."
+     "why": "The family are citizens of Georgia."
     }
    ]
   },
@@ -3220,20 +3220,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both were brought by Georgians against Russia.",
-     "why": "That is a different case."
+     "why": "Georgia brought a different case against Russia."
     },
     {
      "t": "Each found a state responsible for rights to lost homes.",
      "ok": true,
-     "why": "Right. One was against Azerbaijan, and the other against Armenia."
+     "why": "One judgment was against Azerbaijan, and the other was against Armenia."
     },
     {
      "t": "Both ordered the return of whole regions.",
-     "why": "The Court ruled on the rights of individuals."
+     "why": "The Court ruled on the rights of individuals, not on whole regions."
     },
     {
      "t": "Each was settled before the Court could decide.",
-     "why": "Both ended in judgments on June 16, 2015."
+     "why": "The Court did decide. It gave both judgments on June 16, 2015."
     }
    ]
   },
@@ -3246,19 +3246,19 @@ ICA.addUnit({
     {
      "t": "Forced cotton labor ended; protesters died in 2022.",
      "ok": true,
-     "why": "Right. It gives one gain and one grave event, and both can be checked."
+     "why": "This pair gives one gain and one grave event, and both can be checked."
     },
     {
      "t": "Everything has improved, and the past is best forgotten.",
-     "why": "This leaves out Karakalpakstan and the limits that remain."
+     "why": "This picture leaves out Karakalpakstan and the limits that remain."
     },
     {
      "t": "Nothing has changed; reports of reform are only advertising.",
-     "why": "The ILO’s findings contradict this."
+     "why": "The ILO’s findings show that something has changed."
     },
     {
      "t": "Tourists like Samarkand; the weather is good.",
-     "why": "These are pleasant details, but they don’t describe government."
+     "why": "These are pleasant details, but they don’t tell you how the country is governed."
     }
    ]
   },
@@ -3274,7 +3274,7 @@ ICA.addUnit({
     },
     {
      "t": "Haugen’s, on the borders of the 1920s",
-     "why": "Haugen writes about national delimitation."
+     "why": "Haugen writes about how the republics and their borders were created (national delimitation)."
     },
     {
      "t": "Martin’s, on the alphabets of the 1920s and 1930s",
@@ -3283,7 +3283,7 @@ ICA.addUnit({
     {
      "t": "Radnitz’s, on local elites with their own resources",
      "ok": true,
-     "why": "Right. This is the pattern in *Weapons of the Wealthy*."
+     "why": "Radnitz describes this pattern in *Weapons of the Wealthy*."
     }
    ]
   },
@@ -3295,20 +3295,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Coal cleans the river before the snow arrives.",
-     "why": "It has no such use."
+     "why": "Nobody uses coal to clean the river."
     },
     {
      "t": "The upstream state can then keep more water for summer.",
      "ok": true,
-     "why": "Right. This is the exchange at the center of the old system."
+     "why": "In winter, the upstream state burns the coal instead of releasing water for electricity. The old system was built around this exchange."
     },
     {
      "t": "Upstream states sell the coal to Afghanistan.",
-     "why": "The coal is for their own power and heating."
+     "why": "The upstream states need the coal for their own power and heating."
     },
     {
      "t": "International law orders every state to share its fuel.",
-     "why": "No such rule exists."
+     "why": "International law has no such rule."
     }
    ]
   },
@@ -3320,20 +3320,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Poor compliance and good performance",
-     "why": "It’s the other way around."
+     "why": "The two words are the wrong way around. The states kept the rules, but the results are weak."
     },
     {
      "t": "Good compliance and good performance",
-     "why": "The dry fields show weak results."
+     "why": "The states did follow the rules, but the dry fields show weak results."
     },
     {
      "t": "Good compliance and poor performance",
      "ok": true,
-     "why": "Right. The rules were followed, but they achieved little."
+     "why": "The states followed the rules, but the rules achieved little."
     },
     {
      "t": "Neither can be judged without a court",
-     "why": "Both can be measured with data on the river."
+     "why": "You don’t need a court for this. Data on the river can show both."
     }
    ]
   },
@@ -3345,20 +3345,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Arabic letters, as in the grandparents’ books",
-     "why": "Schools had moved to Latin by about 1930."
+     "why": "By about 1930, schools had already moved to Latin."
     },
     {
      "t": "Cyrillic letters, as in Russian lessons",
-     "why": "Cyrillic for Uzbek came around 1940."
+     "why": "Uzbek changed to Cyrillic later, around 1940."
     },
     {
      "t": "Both Arabic and Cyrillic letters, side by side",
-     "why": "Neither was the school alphabet for Uzbek in that year."
+     "why": "In 1935, neither of these was the school alphabet for Uzbek."
     },
     {
      "t": "Latin letters, from the reform of the 1920s",
      "ok": true,
-     "why": "Right. Five years later the books changed again."
+     "why": "In 1935, schools were still using the Latin letters from the 1920s. About five years later, the books changed again."
     }
    ]
   },
@@ -3375,15 +3375,15 @@ ICA.addUnit({
     {
      "t": "“I found no good figure for rents.”",
      "ok": true,
-     "why": "Right. The reader knows what to check."
+     "why": "Now the reader knows what to check."
     },
     {
      "t": "“Trust me, I read a lot about it.”",
-     "why": "Sources are better than a promise."
+     "why": "Readers can check sources, but they can’t check a promise."
     },
     {
      "t": "“Some facts may be wrong, but that’s normal.”",
-     "why": "It gives a warning without saying which facts are weak."
+     "why": "This ending warns the reader without saying which facts are weak."
     }
    ]
   }
@@ -4084,15 +4084,15 @@ ICA.addUnit({
     {
      "t": "Place of",
      "ok": true,
-     "why": "Right. It is a Persian word, as in *gulistan*, a place of flowers."
+     "why": "*-stan* comes from Persian, as in *gulistan*, a place of flowers."
     },
     {
      "t": "Free republic",
-     "why": "None of these names says anything about the form of government."
+     "why": "None of these names tells you about the form of government."
     },
     {
      "t": "Mountain country",
-     "why": "Much of Kazakhstan is flat steppe. The ending has nothing to do with height."
+     "why": "The ending has nothing to do with height. Much of Kazakhstan is flat steppe."
     },
     {
      "t": "Soviet territory",
@@ -4108,20 +4108,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Armenia, in the mountains to the south",
-     "why": "Armenians say *Hayastan*."
+     "why": "Armenians call their country *Hayastan*."
     },
     {
      "t": "Azerbaijan, on the Caspian coast",
-     "why": "The local form is *Azərbaycan*."
+     "why": "In Azerbaijani, the country is called *Azərbaycan*."
     },
     {
      "t": "Georgia",
      "ok": true,
-     "why": "Right. The name means the place of the Kartvelians."
+     "why": "The name means the place of the Kartvelians."
     },
     {
      "t": "Turkmenistan, east of the Caspian",
-     "why": "The local form is *Türkmenistan*."
+     "why": "In Turkmen, the country is called *Türkmenistan*."
     }
    ]
   },
@@ -4133,20 +4133,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It was invented by a novelist as a name for a fantasy land.",
-     "why": "It is a translation of a Russian geographical term."
+     "why": "No novelist invented the word. It’s a translation of a Russian geographical term."
     },
     {
      "t": "It names the region from a northern point of view.",
      "ok": true,
-     "why": "Right. The south is “beyond” the mountains only for somebody in the north."
+     "why": "The south is “beyond” the mountains only for somebody in the north."
     },
     {
      "t": "It includes Chechnya and Dagestan, which are in Russia.",
-     "why": "It meant the southern side only."
+     "why": "“Transcaucasia” meant only the southern side."
     },
     {
      "t": "It is used only for the mountains and never for the states.",
-     "why": "It was used for the three southern republics."
+     "why": "The word was used for the three southern republics too."
     }
    ]
   },
@@ -4166,12 +4166,12 @@ ICA.addUnit({
     },
     {
      "t": "Pamiris speak several languages of their own.",
-     "why": "This names an ethnic community, and not all citizens of a state."
+     "why": "*Pamiris* names an ethnic community, not all the citizens of a state."
     },
     {
      "t": "Kyrgyzstanis go to the polls in January.",
      "ok": true,
-     "why": "Right. It covers citizens of every background."
+     "why": "*Kyrgyzstanis* covers citizens of every background."
     }
    ]
   },
@@ -4183,16 +4183,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "It was part of Afghanistan and then joined the Soviet Union by treaty.",
-     "why": "It was already under Soviet rule."
+     "why": "The area was already under Soviet rule."
     },
     {
      "t": "It was inside the Uzbek republic, then became its own republic.",
      "ok": true,
-     "why": "Right. The new Tajik republic did not receive Samarkand or Bukhara."
+     "why": "The Tajik area became its own republic in 1929, but it didn’t receive Samarkand or Bukhara."
     },
     {
      "t": "It was an independent state that Moscow recognized for five years.",
-     "why": "It was an autonomous area, and not a state."
+     "why": "The area was autonomous, but it wasn’t a state."
     },
     {
      "t": "It belonged to the Kazakh republic until the borders were redrawn.",
@@ -4208,20 +4208,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They prove that Moscow had no power over the final result.",
-     "why": "All of them show that the center had the last word."
+     "why": "All three show that the center had the last word."
     },
     {
      "t": "They show that the borders were copied from maps of the 1700s.",
-     "why": "The republics of the 1920s were new units."
+     "why": "The republics of the 1920s were new units, so their borders couldn’t be copied from maps of the 1700s."
     },
     {
      "t": "They show local elites and experts taking part, for their own reasons.",
      "ok": true,
-     "why": "Right. The process had many authors, inside a one-party state."
+     "why": "Many people shaped the borders, but they did it inside a one-party state."
     },
     {
      "t": "They show that the borders followed language areas exactly.",
-     "why": "Many people were left outside “their” republic, as in Samarkand."
+     "why": "The borders often didn’t match the languages. Many people were left outside “their” republic, as in Samarkand."
     }
    ]
   },
@@ -4233,20 +4233,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One of the two must contain an error, so write to the publishers.",
-     "why": "Both can be correct for their own purpose."
+     "why": "Both can be correct, because each has its own purpose."
     },
     {
      "t": "Armenia has moved from one continent to another since 2001.",
-     "why": "Only the grouping differs."
+     "why": "Armenia hasn’t moved. Only the grouping is different."
     },
     {
      "t": "The dataset is more reliable, because numbers are neutral.",
-     "why": "A category in a dataset is also a choice."
+     "why": "The numbers may be neutral, but somebody chose the categories."
     },
     {
      "t": "The two groupings were made for different purposes.",
      "ok": true,
-     "why": "Right. One sorts countries for statistics, and the other records membership."
+     "why": "One sorts countries for statistics, and the other records membership."
     }
    ]
   },
@@ -4258,20 +4258,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The prime minister’s office had been abolished by a referendum.",
-     "why": "The referendum of 2015 made that office stronger."
+     "why": "The office still existed. The referendum of 2015 had even made it stronger."
     },
     {
      "t": "It looked like a way around the limit on terms.",
      "ok": true,
-     "why": "Right. Sargsyan had already been president for the two terms allowed."
+     "why": "Sargsyan had already been president for the two terms allowed."
     },
     {
      "t": "Sargsyan’s party had lost an election a week earlier.",
-     "why": "The party had a majority at the time."
+     "why": "The party still had a majority at the time."
     },
     {
      "t": "Sargsyan planned to unite Armenia with a neighbor.",
-     "why": "No such plan was part of the protests."
+     "why": "The protests weren’t about any plan like this."
     }
    ]
   },
@@ -4283,20 +4283,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Heydar Aliyev",
-     "why": "The father was president from 1993 to 2003."
+     "why": "Heydar Aliyev was president from 1993 to 2003."
     },
     {
      "t": "Mehriban Aliyeva",
-     "why": "The first vice president since 2017."
+     "why": "Mehriban Aliyeva has been the first vice president since 2017."
     },
     {
      "t": "Ilham Aliyev",
      "ok": true,
-     "why": "Right. The son followed the father, Heydar Aliyev."
+     "why": "Ilham Aliyev followed his father, Heydar Aliyev."
     },
     {
      "t": "Bidzina Ivanishvili",
-     "why": "This is the founder of Georgia’s ruling party."
+     "why": "Bidzina Ivanishvili is the founder of Georgia’s ruling party."
     }
    ]
   },
@@ -4309,19 +4309,19 @@ ICA.addUnit({
     {
      "t": "The ruling party lost and left office peacefully.",
      "ok": true,
-     "why": "Right. It was the first handover by vote since independence."
+     "why": "Power changed hands by vote for the first time since independence."
     },
     {
      "t": "It was the first election that the opposition boycotted.",
-     "why": "The opposition took part and won."
+     "why": "The opposition took part in the election and won it."
     },
     {
      "t": "It was cancelled after protests on Rustaveli Avenue.",
-     "why": "The election took place and its result was accepted."
+     "why": "The election took place, and its result was accepted."
     },
     {
      "t": "It brought Georgia into the European Union as a member.",
-     "why": "Georgia became a candidate in 2023 and is not a member."
+     "why": "Georgia became a candidate in 2023, but it isn’t a member."
     }
    ]
   },
@@ -4333,20 +4333,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It has joined the European Union and left every Russian-led body.",
-     "why": "It is not even an EU candidate, and it is still in the Eurasian Economic Union."
+     "why": "Armenia isn’t even an EU candidate, and it’s still in the Eurasian Economic Union."
     },
     {
      "t": "It takes a full part in the CSTO and has no plans with the EU.",
-     "why": "It froze its part in the CSTO in 2024 and passed a law on joining the EU in 2025."
+     "why": "Armenia froze its part in the CSTO in 2024 and passed a law on joining the EU in 2025."
     },
     {
      "t": "It has given up its army and declared permanent neutrality.",
-     "why": "That did not happen."
+     "why": "Armenia has done neither of these things."
     },
     {
      "t": "It has frozen its CSTO role but stays in the Eurasian Economic Union.",
      "ok": true,
-     "why": "Right. It is loosening one tie while keeping another."
+     "why": "Armenia is loosening one tie to Russia while keeping another."
     }
    ]
   },
@@ -4358,20 +4358,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The presidents signed it, and it is now in force.",
-     "why": "Signature and ratification are later steps."
+     "why": "A treaty is signed and ratified later. Initialing comes before that."
     },
     {
      "t": "The negotiators agreed on the exact text.",
      "ok": true,
-     "why": "Right. Signing and ratifying still have to follow."
+     "why": "When both sides have initialed a text, they still have to sign and ratify it."
     },
     {
      "t": "One side accepted it, and the other refused.",
-     "why": "Both sides initialed the text."
+     "why": "Both sides initialed the text, so nobody refused it."
     },
     {
      "t": "A court has declared that it is legal.",
-     "why": "No court takes part in this step."
+     "why": "No court takes part when a treaty is initialed."
     }
    ]
   },
@@ -4383,20 +4383,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Georgia has ended its EU path for good.”",
-     "why": "The government says the goal remains, so this goes too far."
+     "why": "The government says that it still wants to join, so “ended for good” goes too far."
     },
     {
      "t": "“Georgia is moving normally toward membership.”",
-     "why": "The Commission says that progress has stopped."
+     "why": "The Commission says that progress has stopped, so “normally” doesn’t fit."
     },
     {
      "t": "Give the decision, the stated goal and the Commission’s view.",
      "ok": true,
-     "why": "Right. A reader needs all three, each with its source."
+     "why": "A reader needs all three, and each one needs its source."
     },
     {
      "t": "Leave it out, because politicians always disagree.",
-     "why": "The disagreement is the news."
+     "why": "Readers should hear about the disagreement, because it’s the news here."
     }
    ]
   },
@@ -4409,19 +4409,19 @@ ICA.addUnit({
     {
      "t": "The state can fund services and security without high taxes.",
      "ok": true,
-     "why": "Right. Governments that depend less on taxpayers may face less pressure from them."
+     "why": "With oil income, the government depends less on taxpayers, so it may face less pressure from them."
     },
     {
      "t": "People in oil-producing countries are not interested in politics.",
-     "why": "That is a stereotype, and protests in many oil states contradict it."
+     "why": "This is a stereotype, and protests in many oil states contradict it."
     },
     {
      "t": "Oil companies choose the president in a secret vote each term.",
-     "why": "There is no evidence for this."
+     "why": "There’s no evidence that oil companies do this."
     },
     {
      "t": "Every country with oil has the same ruling family for decades.",
-     "why": "Norway is one clear counterexample."
+     "why": "“Every country” is wrong. Norway has oil too, and it’s one clear counterexample."
     }
    ]
   },
@@ -4433,20 +4433,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Someone who has crossed a border to find work.",
-     "why": "That describes a labor migrant."
+     "why": "A person who crosses a border to find work is a labor migrant."
     },
     {
      "t": "Someone forced to flee inside their own country.",
      "ok": true,
-     "why": "Right. No international border has been crossed."
+     "why": "Internally displaced people have had to flee, but they haven’t crossed an international border."
     },
     {
      "t": "Someone who has lost citizenship of every country.",
-     "why": "That person is stateless."
+     "why": "A person without any citizenship is stateless."
     },
     {
      "t": "Someone whose asylum claim has been accepted abroad.",
-     "why": "That person is a refugee."
+     "why": "A person whose asylum claim has been accepted abroad is a refugee."
     }
    ]
   },
@@ -4458,20 +4458,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They asked the UN to move the border between them.",
-     "why": "The two villages are far apart, and they did not ask for that."
+     "why": "The two villages are far apart, and the villagers didn’t ask the UN for this."
     },
     {
      "t": "They founded one new village on neutral land.",
-     "why": "Each community moved into the other’s village."
+     "why": "They didn’t found a new village. Each community moved into the other’s village."
     },
     {
      "t": "They exchanged villages by agreement.",
      "ok": true,
-     "why": "Right. They also agreed to care for each other’s cemeteries."
+     "why": "The villagers also agreed to care for each other’s cemeteries."
     },
     {
      "t": "They refused to leave and stayed until today.",
-     "why": "Both communities moved."
+     "why": "Nobody stayed for good, because both communities moved."
     }
    ]
   },
@@ -4484,19 +4484,19 @@ ICA.addUnit({
     {
      "t": "It asked Azerbaijan to allow safe return for those who wish it.",
      "ok": true,
-     "why": "Right. It was a provisional measure, made before the main case is decided."
+     "why": "The order was a provisional measure, made before the main case is decided."
     },
     {
      "t": "It gave Karabakh’s Armenians a state of their own.",
-     "why": "No court has done that."
+     "why": "No court has given Karabakh’s Armenians a state."
     },
     {
      "t": "It was the final judgment in the case.",
-     "why": "A provisional measure comes before a final judgment."
+     "why": "This was a provisional measure, and those come before a final judgment."
     },
     {
      "t": "It ordered Armenia to pay for all the damage since 1988.",
-     "why": "The order said nothing of the kind."
+     "why": "The order said nothing like this."
     }
    ]
   },
@@ -4508,20 +4508,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The line runs through offices and not through the countryside.",
-     "why": "It runs through fields and villages."
+     "why": "The line runs through fields and villages."
     },
     {
      "t": "Both sides agreed on the term in a peace treaty.",
-     "why": "There is no such treaty."
+     "why": "The two sides have no peace treaty that could contain this term."
     },
     {
      "t": "The EU owns the land on both sides of it.",
-     "why": "The EU has unarmed monitors on the Georgian side, and no land."
+     "why": "The EU owns no land there. It has unarmed monitors on the Georgian side."
     },
     {
      "t": "It doesn’t accept that a state border exists there.",
      "ok": true,
-     "why": "Right. Georgia and most states see both areas as part of Georgia."
+     "why": "Georgia and most states see both areas as part of Georgia."
     }
    ]
   },
@@ -4533,20 +4533,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Displaced people forget their home after one generation.",
-     "why": "Their interviews showed strong ties."
+     "why": "In the interviews, displaced people still showed strong ties to their homes."
     },
     {
      "t": "Home can be a past time as well as a place.",
      "ok": true,
-     "why": "Right. Even a full return can’t bring back the life of 1991."
+     "why": "Even a full return can’t bring back the life of 1991."
     },
     {
      "t": "Home is simply the place where somebody now has an address.",
-     "why": "The displaced people they interviewed often felt differently."
+     "why": "The displaced people in the interviews often felt differently."
     },
     {
      "t": "Displaced people care about money and not about places.",
-     "why": "The article is about meaning and belonging."
+     "why": "The article is about what home means and where people feel they belong."
     }
    ]
   },
@@ -4558,7 +4558,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "They free a state from any duty until a treaty is signed.",
-     "why": "The Court said the opposite."
+     "why": "The Court said the opposite. A state still has duties while the talks go on."
     },
     {
      "t": "They must be led by judges and not by diplomats.",
@@ -4567,7 +4567,7 @@ ICA.addUnit({
     {
      "t": "They don’t excuse a state from doing something about lost homes.",
      "ok": true,
-     "why": "Right. A claims system would be one example."
+     "why": "A state could set up a claims system, for example."
     },
     {
      "t": "They prove that one side alone is to blame.",
@@ -4583,20 +4583,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Armenians chose to emigrate from Karabakh for better jobs.”",
-     "why": "It leaves out the blockade, the military operation and the fear."
+     "why": "This sentence leaves out the blockade, the military operation and the fear."
     },
     {
      "t": "“The conflict in Karabakh solved itself.”",
-     "why": "Things done by governments and armies are hidden here."
+     "why": "Governments and armies did things in this conflict, and this sentence hides that."
     },
     {
      "t": "“Everyone in Azerbaijan wanted the Armenians to go.”",
-     "why": "A whole people is judged, without evidence."
+     "why": "This sentence judges a whole people without evidence."
     },
     {
      "t": "“Nearly all Armenians fled after Azerbaijan’s operation; Baku denies forcing them.”",
      "ok": true,
-     "why": "Right. It gives the event, the actor and the disputed point."
+     "why": "The sentence gives the event, says who acted and names the disputed point."
     }
    ]
   },
@@ -4609,19 +4609,19 @@ ICA.addUnit({
     {
      "t": "It was free from systematic child labor and forced labor.",
      "ok": true,
-     "why": "Right. The report came out in March 2022, after years of monitoring."
+     "why": "The report came out in March 2022, after years of monitoring."
     },
     {
      "t": "It was cancelled because of a boycott.",
-     "why": "The harvest took place."
+     "why": "The harvest wasn’t canceled."
     },
     {
      "t": "It was picked entirely by machines for the first time.",
-     "why": "Much of it was still picked by hand."
+     "why": "People still picked much of it by hand."
     },
     {
      "t": "It was the largest harvest since the end of the Soviet Union.",
-     "why": "The report was about working conditions, and not about size."
+     "why": "The report was about working conditions, not about the size of the harvest."
     }
    ]
   },
@@ -4633,16 +4633,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "A council of regional judges",
-     "why": "It is an elected parliament, and it doesn’t judge cases."
+     "why": "The Kurultai is an elected parliament. It doesn’t judge cases."
     },
     {
      "t": "The new single-chamber parliament",
      "ok": true,
-     "why": "Right. It replaced a parliament with two chambers."
+     "why": "The Kurultai replaced a parliament with two chambers."
     },
     {
      "t": "The president’s own political party",
-     "why": "The largest party in 2026 is Adilet."
+     "why": "The Kurultai isn’t a party. The largest party in 2026 is Adilet."
     },
     {
      "t": "A traditional festival held every summer",
@@ -4658,11 +4658,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Free elections with several strong opposition parties",
-     "why": "Observers have not described the elections in that way."
+     "why": "Observers haven’t described the elections like this."
     },
     {
      "t": "The country’s membership in the European Union",
-     "why": "Tajikistan is not a member or a candidate."
+     "why": "Tajikistan isn’t an EU member or a candidate."
     },
     {
      "t": "High income from its oil exports",
@@ -4671,7 +4671,7 @@ ICA.addUnit({
     {
      "t": "Peace after the civil war of the 1990s",
      "ok": true,
-     "why": "Right. For many people who remember the war, this matters most."
+     "why": "Many people still remember the war, and for them this matters most."
     }
    ]
   },
@@ -4683,16 +4683,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Karakalpakstan became an independent state within a month.",
-     "why": "It is still a republic inside Uzbekistan."
+     "why": "Karakalpakstan is still a republic inside Uzbekistan."
     },
     {
      "t": "The government held the vote on leaving that protesters wanted.",
-     "why": "No such vote took place."
+     "why": "The government never held a vote like this."
     },
     {
      "t": "The planned change was dropped, and protesters were jailed.",
      "ok": true,
-     "why": "Right. Both parts belong in a fair account."
+     "why": "A fair account needs both facts."
     },
     {
      "t": "The protests spread to every Uzbek city and brought down the president.",
@@ -4709,19 +4709,19 @@ ICA.addUnit({
     {
      "t": "Keeping good relations with several powers at the same time",
      "ok": true,
-     "why": "Right. It lowers the risk of depending on one of them."
+     "why": "A state that has several partners is less at risk of depending on one of them."
     },
     {
      "t": "Joining every military alliance that sends an invitation",
-     "why": "Turkmenistan joins none, and the others are careful too."
+     "why": "No state in the region does this. Turkmenistan joins none, and the others are careful too."
     },
     {
      "t": "Letting each region of a country run its own foreign policy",
-     "why": "It describes the policy of the state as a whole."
+     "why": "“Multi-vector” describes the policy of the state as a whole."
     },
     {
      "t": "Changing the main ally after every presidential election",
-     "why": "It means balance, and not switching."
+     "why": "The idea is to keep a balance, not to switch from one ally to another."
     }
    ]
   },
@@ -4733,20 +4733,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A gas-rich state whose leader has ruled for decades",
-     "why": "This would support the claim."
+     "why": "This example fits the claim, so it would support it."
     },
     {
      "t": "A state with little oil or gas where one leader has ruled since 1992",
      "ok": true,
-     "why": "Right. Tajikistan shows that other things, such as memories of war, matter too."
+     "why": "Tajikistan has little oil or gas, so other things must matter too, such as memories of war."
     },
     {
      "t": "A report that an oil state pays its police well",
-     "why": "This fits the claim, because income pays for control."
+     "why": "This fits the claim, because the oil income pays for control."
     },
     {
      "t": "A poll in which people say that they like cheap fuel",
-     "why": "This says nothing clear about who stays in power."
+     "why": "The poll says nothing clear about who stays in power."
     }
    ]
   },
@@ -4762,12 +4762,12 @@ ICA.addUnit({
     },
     {
      "t": "Leave the country out of any comparison of the region.",
-     "why": "Its people deserve to be included, with the limits explained."
+     "why": "The people of Turkmenistan deserve to be included, with the limits of the data explained."
     },
     {
      "t": "Say what is known, from whom, and what can’t be checked.",
      "ok": true,
-     "why": "Right. A stated gap is information too."
+     "why": "It’s useful for readers to know what can’t be checked."
     },
     {
      "t": "Fill the gap with travelers’ funny stories.",
@@ -4783,16 +4783,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "In the Caspian Sea, near the port of Aktau",
-     "why": "The Syr Darya flows farther east."
+     "why": "The Caspian is too far west. The Syr Darya flows farther east."
     },
     {
      "t": "In the northern part of the Aral Sea",
      "ok": true,
-     "why": "Right. That is why Kazakhstan also cares how much water is left."
+     "why": "The river ends in Kazakhstan’s part of the Aral Sea, so Kazakhstan also cares how much water is left."
     },
     {
      "t": "In the reservoir behind the Toktogul dam",
-     "why": "Toktogul is upstream, on the Naryn."
+     "why": "Toktogul is upstream, on the Naryn, so the river doesn’t end there."
     },
     {
      "t": "In the Black Sea, on the coast of Georgia",
@@ -4809,19 +4809,19 @@ ICA.addUnit({
     {
      "t": "Fuel sent upstream in winter",
      "ok": true,
-     "why": "Right. Coal, gas and oil let Toktogul hold its water."
+     "why": "Because Kyrgyzstan got coal, gas and oil, Toktogul could hold its water until summer."
     },
     {
      "t": "Wheat sent downstream in spring",
-     "why": "The deal was about energy and water."
+     "why": "The exchange was about energy and water, not about wheat."
     },
     {
      "t": "Workers sent to build new cities",
-     "why": "That was not part of the exchange."
+     "why": "Workers weren’t part of the exchange."
     },
     {
      "t": "Money paid for each cubic meter",
-     "why": "Moscow planned the exchange without a water price."
+     "why": "Moscow planned the exchange without a price for water."
     }
    ]
   },
@@ -4837,16 +4837,16 @@ ICA.addUnit({
     },
     {
      "t": "The Amu Darya doesn’t touch Afghanistan.",
-     "why": "It forms a long part of its northern border."
+     "why": "The Amu Darya forms a long part of Afghanistan’s northern border."
     },
     {
      "t": "Afghanistan was not part of the 1992 agreement.",
      "ok": true,
-     "why": "Right. In addition, most states don’t recognize the Taliban authorities."
+     "why": "There’s also a second problem: most states don’t recognize the Taliban authorities."
     },
     {
      "t": "Uzbekistan and Turkmenistan refuse to use river water.",
-     "why": "Both depend on it for farming."
+     "why": "Both countries depend on the river’s water for farming."
     }
    ]
   },
@@ -4858,20 +4858,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Each state may do as it likes on its own land.",
-     "why": "This helps upstream states, and modern law limits it."
+     "why": "This idea helps upstream states, and modern law limits it."
     },
     {
      "t": "The first state to build a dam owns the river.",
-     "why": "No such principle exists."
+     "why": "No rule says that a dam makes a state the owner of a river."
     },
     {
      "t": "Water should always be sold to the highest bidder.",
-     "why": "This isn’t a principle of river law."
+     "why": "The law on rivers has no principle like this."
     },
     {
      "t": "A state must not cause significant harm to others.",
      "ok": true,
-     "why": "Right. An upstream state would more often begin with its fair share."
+     "why": "A downstream state is the one that gets harmed. An upstream state would more often begin with its fair share."
     }
    ]
   },
@@ -4883,20 +4883,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That all goods must travel by plane across the Caspian",
-     "why": "The route uses ships there."
+     "why": "The goods cross the Caspian on ships."
     },
     {
      "t": "That many improvements are made along the route",
      "ok": true,
-     "why": "Right. The forecast is a “could”, and not a promise."
+     "why": "The World Bank says that trade “could” triple. It doesn’t promise it."
     },
     {
      "t": "That the countries join the European Union first",
-     "why": "The study was about trade and transport."
+     "why": "The study was about trade and transport, not about joining the EU."
     },
     {
      "t": "That the corridor carries only oil and gas",
-     "why": "The study looks at containers and other goods."
+     "why": "The study looks at containers and other goods, so it isn’t only about oil and gas."
     }
    ]
   },
@@ -4908,16 +4908,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Exactly 27% has melted.”",
-     "why": "The range is missing."
+     "why": "This sentence leaves out the range."
     },
     {
      "t": "“Probably 12% to 42% is gone, with a best estimate of 27%.”",
      "ok": true,
-     "why": "Right. It gives the range and the best single figure."
+     "why": "The reader gets the range and also the best single figure."
     },
     {
      "t": "“Scientists don’t know anything about the ice.”",
-     "why": "A range is knowledge with its limits stated."
+     "why": "Scientists do know something. A range tells you what they know and how sure they are."
     },
     {
      "t": "“As much as 42% has melted!”",
@@ -4933,20 +4933,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Who signed first, and in which city?",
-     "why": "That is a detail of the ceremony."
+     "why": "This question only asks about a detail of the ceremony."
     },
     {
      "t": "How long is the text, and in how many languages?",
-     "why": "Length doesn’t show results."
+     "why": "The length of a text doesn’t show whether it works."
     },
     {
      "t": "Did the right amount arrive in the right months?",
      "ok": true,
-     "why": "Right. Performance is measured in the river."
+     "why": "A signature shows only that the sides agreed. To see the results, you have to measure the water in the river."
     },
     {
      "t": "Did newspapers in every country praise it?",
-     "why": "Praise is not evidence of water in the fields."
+     "why": "Praise in a newspaper doesn’t show that water reached the fields."
     }
    ]
   },
@@ -4958,20 +4958,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Changing the meaning of a text into another language",
-     "why": "That is translation."
+     "why": "Changing a text into another language is called translation."
     },
     {
      "t": "Moving a word into another script, letter by letter",
      "ok": true,
-     "why": "Right. *Жавоҳир* becomes *Javohir*."
+     "why": "For example, *Жавоҳир* becomes *Javohir*."
     },
     {
      "t": "Inventing a completely new alphabet for a language",
-     "why": "That is what Mashtots did for Armenian."
+     "why": "Mashtots invented an alphabet for Armenian, but that isn’t transliteration."
     },
     {
      "t": "Speaking two languages in the same conversation",
-     "why": "That is code-switching."
+     "why": "Speaking two languages in one conversation is called code-switching."
     }
    ]
   },
@@ -4984,19 +4984,19 @@ ICA.addUnit({
     {
      "t": "Mkhedruli",
      "ok": true,
-     "why": "Right. The other two Georgian alphabets are used mainly by the Church."
+     "why": "The other two Georgian alphabets are used mainly by the Church."
     },
     {
      "t": "Asomtavruli",
-     "why": "This older script is kept mainly for church use."
+     "why": "Asomtavruli is an older script, and it’s kept mainly for church use."
     },
     {
      "t": "Cyrillic",
-     "why": "Georgian didn’t change to Cyrillic."
+     "why": "Georgian never changed to Cyrillic."
     },
     {
      "t": "Nuskhuri",
-     "why": "This one is also kept mainly by the Church."
+     "why": "Nuskhuri is also kept mainly by the Church."
     }
    ]
   },
@@ -5008,20 +5008,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The Latin letters had failed to raise literacy at all.",
-     "why": "Literacy had risen in these years."
+     "why": "Literacy did rise in these years."
     },
     {
      "t": "Readers in the republics had voted for the change.",
-     "why": "It was decided from above, in the years after the Terror."
+     "why": "Nobody voted on it. The change was decided from above, in the years after the Terror."
     },
     {
      "t": "It wanted Russian to be easier for everyone to learn.",
      "ok": true,
-     "why": "Right. The aims of the state had changed since the 1920s."
+     "why": "The aims of the state had changed since the 1920s."
     },
     {
      "t": "Türkiye asked the Soviet Union to stop using Latin.",
-     "why": "No such request was behind it."
+     "why": "Türkiye didn’t cause the change with a request like this."
     }
    ]
   },
@@ -5033,20 +5033,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The state language, from Uzbek to Russian",
-     "why": "The state language stays Uzbek."
+     "why": "Uzbek stays the state language."
     },
     {
      "t": "The whole alphabet, from Latin back to Cyrillic",
-     "why": "Latin stays, with some new letters."
+     "why": "Uzbekistan keeps the Latin alphabet, with some new letters."
     },
     {
      "t": "The names of all cities on official maps",
-     "why": "The law is about letters."
+     "why": "The law is about letters, not about the names of cities."
     },
     {
      "t": "The form of four letters in the Latin alphabet",
      "ok": true,
-     "why": "Right. *Oʻ, Gʻ, Sh* and *Ch* become *Ö, Ğ, Ş* and *Ç*."
+     "why": "*Oʻ, Gʻ, Sh* and *Ch* become *Ö, Ğ, Ş* and *Ç*."
     }
    ]
   },
@@ -5058,20 +5058,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That they come from one ancient language",
-     "why": "Kazakh is Turkic, and Tajik is a form of Persian."
+     "why": "The two languages aren’t related like this. Kazakh is Turkic, and Tajik is a form of Persian."
     },
     {
      "t": "Very little, because a script can be shared by unrelated languages",
      "ok": true,
-     "why": "Right. Both received Cyrillic for political reasons."
+     "why": "Kazakh and Tajik aren’t closely related. Both received Cyrillic for political reasons."
     },
     {
      "t": "That speakers can understand each other without study",
-     "why": "They can’t. The words and grammar differ."
+     "why": "Speakers can’t understand each other without study, because the words and grammar differ."
     },
     {
      "t": "That Tajik was once a dialect of Russian",
-     "why": "It has never been one."
+     "why": "Tajik has never been a dialect of Russian. It’s a form of Persian."
     }
    ]
   },
@@ -5083,20 +5083,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Latin letters look less beautiful than Cyrillic ones.",
-     "why": "This is a matter of taste."
+     "why": "Whether letters look beautiful is a matter of taste."
     },
     {
      "t": "Keyboard makers may charge more for new letters.",
-     "why": "This is about cost."
+     "why": "This argument is about cost, not about generations."
     },
     {
      "t": "Older readers and old books could be left behind.",
      "ok": true,
-     "why": "Right. The cost falls on some people more than on others."
+     "why": "A quick change would be harder for some people than for others."
     },
     {
      "t": "Other Turkic states have chosen Latin already.",
-     "why": "This is an argument for the change."
+     "why": "This is an argument for the change, not against it."
     }
    ]
   },
@@ -5108,7 +5108,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Laws are the only way to bring a language back.",
-     "why": "The example shows another way."
+     "why": "Q-pop shows that there are other ways too."
     },
     {
      "t": "Young people always reject the state language.",
@@ -5121,7 +5121,7 @@ ICA.addUnit({
     {
      "t": "A language can also gain status through things people enjoy.",
      "ok": true,
-     "why": "Right. Music can make a language feel young and useful."
+     "why": "Music can make a language feel young and useful."
     }
    ]
   },
@@ -5142,7 +5142,7 @@ ICA.addUnit({
     {
      "t": "What the reader will do and already knows",
      "ok": true,
-     "why": "Right. A teacher and a tourist need different things."
+     "why": "A teacher and a tourist need different things from a brief."
     },
     {
      "t": "Whether you like the country’s government",
@@ -5163,11 +5163,11 @@ ICA.addUnit({
     {
      "t": "It says when it was true.",
      "ok": true,
-     "why": "Right. For example, “as of December 2026”."
+     "why": "An example is “as of December 2026”."
     },
     {
      "t": "It was published on the first day of a month.",
-     "why": "The day of publication is not the point."
+     "why": "The day when something was published doesn’t matter here."
     },
     {
      "t": "It describes only events before 1991.",
@@ -5183,20 +5183,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the government page, because it is official",
-     "why": "It is official, but it shows one point of view."
+     "why": "The page is official, but it shows only one point of view."
     },
     {
      "t": "Only the observers’ report, because it is foreign",
-     "why": "Being foreign doesn’t make a source right."
+     "why": "A foreign source isn’t automatically right."
     },
     {
      "t": "Neither, because they don’t agree with each other",
-     "why": "The disagreement is useful to the reader."
+     "why": "The reader should know that the two sources disagree."
     },
     {
      "t": "Both, with a clear label on who says what",
      "ok": true,
-     "why": "Right. The difference is a finding in itself."
+     "why": "The difference between them tells the reader something too."
     }
    ]
   },
@@ -5209,19 +5209,19 @@ ICA.addUnit({
     {
      "t": "“On Sundays, families shop for bread and fruit at the bazaar.”",
      "ok": true,
-     "why": "Right. It shows people doing something ordinary."
+     "why": "The sentence shows people doing something ordinary."
     },
     {
      "t": "“The constitution was changed by referendum.”",
-     "why": "This belongs under Power."
+     "why": "A change of the constitution belongs under Power."
     },
     {
      "t": "“Exports of gold rose last year.”",
-     "why": "This belongs under Work and money, with a year."
+     "why": "Exports belong under Work and money, and the sentence needs a year."
     },
     {
      "t": "“The people are mysterious.”",
-     "why": "This tells the reader nothing that can be checked."
+     "why": "The reader can’t check this sentence and learns nothing from it."
     }
    ]
   },
@@ -5233,20 +5233,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whether the numbers are high enough to be interesting",
-     "why": "Interest isn’t a test of quality."
+     "why": "Interesting numbers can still be wrong."
     },
     {
      "t": "Whether the government liked the results",
-     "why": "That doesn’t show whether they are accurate."
+     "why": "A government can like results that are wrong, so this doesn’t show whether they’re accurate."
     },
     {
      "t": "Who was asked, and if they could answer freely",
      "ok": true,
-     "why": "Right. Fear can change what people tell a stranger."
+     "why": "People who are afraid may tell a stranger something different from what they think."
     },
     {
      "t": "Whether the survey was printed in color",
-     "why": "The design has nothing to do with it."
+     "why": "Color printing doesn’t make a survey better or worse."
     }
    ]
   },
@@ -5258,20 +5258,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“The country is very tribal and always has been.”",
-     "why": "The problem is the claim, and this makes it stronger."
+     "why": "The claim itself is the problem, and “very” makes it even stronger."
     },
     {
      "t": "“The country is fascinating and tribal.”",
-     "why": "A friendly word doesn’t repair a careless one."
+     "why": "The word “fascinating” is friendly, but “tribal” is still a careless word."
     },
     {
      "t": "“Some say the country is tribal.”",
-     "why": "*Some say* hides the source."
+     "why": "*Some say* doesn’t tell the reader who says it."
     },
     {
      "t": "“Region and family ties matter in politics there, as Hale and Radnitz show.”",
      "ok": true,
-     "why": "Right. It is specific and names scholars whom the reader can check."
+     "why": "The sentence is specific, and it names scholars whom the reader can check."
     }
    ]
   },
@@ -5283,20 +5283,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It fills the last line of the page.",
-     "why": "The line has a job to do."
+     "why": "The writer didn’t add this line just to fill the page. It has a purpose."
     },
     {
      "t": "It tells the reader where to be careful and whom to ask.",
      "ok": true,
-     "why": "Right. An honest gap is more useful than a guess."
+     "why": "It’s more useful for the reader to know about a gap than to read a guess."
     },
     {
      "t": "It shows that briefs should always contain mistakes.",
-     "why": "A gap isn’t a mistake."
+     "why": "Leaving something open isn’t a mistake."
     },
     {
      "t": "It protects the writer from every possible complaint.",
-     "why": "It helps the reader. It isn’t a legal notice."
+     "why": "The line is there to help the reader. It isn’t a legal notice."
     }
    ]
   }

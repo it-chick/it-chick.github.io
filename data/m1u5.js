@@ -541,7 +541,7 @@ ICA.addUnit({
       ],
       "done": "Press all three together."
      },
-     "why": "F major is F–A–C. Each time, you skip one white key: G, then B."
+     "why": "F major is F–A–C. You skip one white key each time: first G, then B."
     },
     {
      "id": "m1u5-l1-x2",
@@ -581,16 +581,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "This one is G major. Play it next to the other, and listen for the middle note: here it’s higher."
+       "why": "You’re hearing G major here. Play the two chords one after the other and listen for the middle note: it’s higher in this one."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "This is G minor, G–B♭–D. Its middle note is one half step lower than in G major."
+       "why": "You’re hearing G minor, G–B♭–D. Its middle note is one half step lower than in G major."
       },
       {
        "t": "Both of them",
-       "why": "They aren’t the same. The bottom and top notes match, but the middle note moves."
+       "why": "The two chords have the same bottom and top notes, but the middle note is different."
       }
      ]
     },
@@ -602,19 +602,19 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "half steps",
-     "why": "C to C♯, to D, to E♭: three. A major chord has four.",
+     "why": "Count up from C: C♯ is one, D is two, and E♭ is three. In a major chord, there are four.",
      "wrongs": [
       {
        "v": 4,
-       "why": "Four is for a major chord. Minor is one smaller."
+       "why": "A major chord has four half steps here. In a minor chord, the distance is one smaller."
       },
       {
        "v": 7,
-       "why": "Seven is the distance from the root to the top note."
+       "why": "You counted seven half steps, and that’s the distance from the root to the top note."
       },
       {
        "v": 2,
-       "why": "Two half steps make one whole step, such as C to D. That’s too close."
+       "why": "Two half steps make one whole step, such as C to D. The middle note is farther away than that."
       }
      ],
      "hint2": "Start on C and count each move to the next key, black keys too, until you reach E♭."
@@ -738,7 +738,7 @@ ICA.addUnit({
       {
        "t": "E minor",
        "ok": true,
-       "why": "The lines from the bottom are E, G and B. E to G is three half steps, so it’s minor."
+       "why": "The notes on the lines are E, G and B, from the bottom up. E to G is three half steps, so the chord is minor."
       },
       {
        "t": "G major",
@@ -750,7 +750,7 @@ ICA.addUnit({
       },
       {
        "t": "E major",
-       "why": "E major is E–G♯–B. It would need a sharp sign in front of the G."
+       "why": "E major is E–G♯–B, so you’d see a sharp sign in front of the G."
       }
      ]
     },
@@ -764,31 +764,31 @@ ICA.addUnit({
       {
        "t": "A triad has three notes.",
        "flag": false,
-       "why": "Yes. “Tri” means three, as in triangle."
+       "why": "A triad does have three notes. “Tri” means three, as in “triangle.”"
       },
       " ",
       {
        "t": "Dm means D major.",
        "flag": true,
-       "why": "The small m means minor."
+       "why": "The small m stands for minor, so Dm is D minor."
       },
       " ",
       {
        "t": "The root gives the chord its name.",
        "flag": false,
-       "why": "A chord built up from F is an F chord."
+       "why": "If you build a chord up from F, for example, it’s an F chord."
       },
       " ",
       {
        "t": "If I play E–G–C, it’s no longer a C chord.",
        "flag": true,
-       "why": "The set of notes is the same, so it’s still C."
+       "why": "The three notes are still C, E and G, so it’s still a C chord."
       },
       " ",
       {
        "t": "From major to minor, the middle note goes down a half step.",
        "flag": false,
-       "why": "E to E♭ in a C chord, for example."
+       "why": "In a C chord, for example, E goes down to E♭."
       }
      ]
     }
@@ -1942,11 +1942,11 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "It goes F, B♭, C, F. The last chord is the first one again."
+       "why": "The chords are F, B♭, C, F, so the last chord is the same as the first."
       },
       {
        "t": "Sound B",
-       "why": "It goes F, B♭, F, C. It stops on V, away from home."
+       "why": "The chords are F, B♭, F, C. The line stops on V, away from home."
       },
       {
        "t": "Both",
@@ -2007,22 +2007,22 @@ ICA.addUnit({
       [
        "I",
        "F (F–A–C)",
-       "Note 1 of F major is F."
+       "The first note of F major is F, so chord I is F."
       ],
       [
        "IV",
        "B♭ (B♭–D–F)",
-       "Note 4 of F major is B♭."
+       "The fourth note of F major is B♭, so chord IV is B♭."
       ],
       [
        "V",
        "C (C–E–G)",
-       "Note 5 of F major is C."
+       "The fifth note of F major is C, so chord V is C."
       ],
       [
        "vi",
        "Dm (D–F–A)",
-       "Note 6 of F major is D."
+       "The sixth note of F major is D, and the chord on it is minor."
       ]
      ]
     },
@@ -2039,7 +2039,7 @@ ICA.addUnit({
       {
        "t": "F (F–A–C)",
        "b": 0,
-       "why": "All three notes are white keys."
+       "why": "F, A and C are all white keys."
       },
       {
        "t": "D (D–F♯–A)",
@@ -2049,7 +2049,7 @@ ICA.addUnit({
       {
        "t": "Am (A–C–E)",
        "b": 0,
-       "why": "All three notes are white keys."
+       "why": "A, C and E are all white keys."
       },
       {
        "t": "B♭ (B♭–D–F)",
@@ -2059,7 +2059,7 @@ ICA.addUnit({
       {
        "t": "G (G–B–D)",
        "b": 0,
-       "why": "All three notes are white keys."
+       "why": "G, B and D are all white keys."
       },
       {
        "t": "E (E–G♯–B)",
@@ -2076,19 +2076,19 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0,
      "unit": "notes",
-     "why": "C–E–G and A–C–E: both have C and E.",
+     "why": "C is C–E–G and Am is A–C–E, so both have C and E.",
      "wrongs": [
       {
        "v": 1,
-       "why": "There’s one more. Write the notes of both chords next to each other."
+       "why": "You’ve found one, but there’s another. Write the notes of both chords next to each other."
       },
       {
        "v": 3,
-       "why": "Then they’d be the same chord. C has a G, and Am has an A."
+       "why": "If they shared all three, they’d be the same chord. But C has a G, and Am has an A."
       },
       {
        "v": 0,
-       "why": "They do share some. C is C–E–G, and Am is A–C–E."
+       "why": "The chords do share some notes. C is C–E–G, and Am is A–C–E."
       }
      ],
      "hint2": "Write C–E–G and A–C–E, and circle the letters that are in both."
@@ -2105,15 +2105,15 @@ ICA.addUnit({
       },
       {
        "t": "Count up to note 5",
-       "why": "That’s the root of V."
+       "why": "Note 5 is the root of chord V."
       },
       {
        "t": "From that note, take every second note until you have three",
-       "why": "Take one, skip one: the triad shape."
+       "why": "You take one note and skip the next, and this gives you the shape of a triad."
       },
       {
        "t": "Play the three notes together and listen",
-       "why": "Your ear is the last check."
+       "why": "At the end, listen and check whether the chord sounds right."
       }
      ]
     },
@@ -2134,11 +2134,11 @@ ICA.addUnit({
       },
       {
        "t": "D",
-       "why": "D is a whole step above C. There’s a black key between them."
+       "why": "D is a whole step above C, because there’s a black key between them."
       },
       {
        "t": "None of these three",
-       "why": "One of them touches C on the keyboard. Look for two white keys with no black key between them."
+       "why": "One of these notes is right next to C on the keyboard. Look for two white keys with no black key between them."
       }
      ]
     }
@@ -3683,20 +3683,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first",
-       "why": "That’s C major, home."
+       "why": "The first chord is C major, the home chord."
       },
       {
        "t": "The second",
-       "why": "That’s F major."
+       "why": "The second chord is F major."
       },
       {
        "t": "The third",
        "ok": true,
-       "why": "It’s A minor. The line is C, F, Am, G."
+       "why": "The third chord is A minor. The whole line is C, F, Am, G."
       },
       {
        "t": "The fourth",
-       "why": "That’s G major. The minor one is just before it."
+       "why": "The fourth chord is G major. The minor chord comes just before it."
       }
      ]
     },
@@ -3708,7 +3708,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B2 | B B B2 | B B B B | B4 |]",
      "scoreAlt": "Four bars of four beats on one line. The first two bars: two quarter notes and a half note. The third bar: four quarter notes. The last bar: one whole note.",
      "bpm": 84,
-     "why": "Short, short, long. Then four even ones, and one long note to land on. A clear, steady rhythm makes three plain chords sound like music."
+     "why": "You tap short, short, long. Then come four even notes and one long note at the end. With a clear, steady rhythm, even three plain chords sound like music."
     },
     {
      "id": "m1u5-l3-x3",
@@ -3756,7 +3756,7 @@ ICA.addUnit({
       ],
       "done": "In G major, that’s I going to vi."
      },
-     "why": "G–B–D and E–G–B share G and B. Only one note moves, from D to E."
+     "why": "G–B–D and E–G–B share G and B. You only move one finger, from D to E."
     },
     {
      "id": "m1u5-l3-x4",
@@ -3767,22 +3767,22 @@ ICA.addUnit({
       [
        "I – IV – V – I",
        "G – C – D – G",
-       "In G: I is G, IV is C, V is D."
+       "In G major, I is G, IV is C and V is D."
       ],
       [
        "I – vi – IV – V",
        "G – Em – C – D",
-       "In G: I is G, vi is Em, IV is C, V is D."
+       "In G major, I is G, vi is Em, IV is C and V is D."
       ],
       [
        "I – V – vi – IV",
        "G – D – Em – C",
-       "In G: I is G, V is D, vi is Em, IV is C."
+       "In G major, I is G, V is D, vi is Em and IV is C."
       ],
       [
        "vi – IV – I – V",
        "Em – C – G – D",
-       "In G: vi is Em, IV is C, I is G, V is D."
+       "In G major, vi is Em, IV is C, I is G and V is D."
       ]
      ]
     },
@@ -3794,19 +3794,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Am",
-       "why": "You step on here."
+       "why": "You start the wheel on this chord."
       },
       {
        "t": "F",
-       "why": "F comes after Am in the wheel."
+       "why": "In the wheel, F comes after Am."
       },
       {
        "t": "C",
-       "why": "After F, the wheel starts again with C."
+       "why": "After F, the wheel starts again from C."
       },
       {
        "t": "G",
-       "why": "G comes after C. Then you’re back at Am."
+       "why": "G comes after C, and then you’re back at Am."
       }
      ]
     },
@@ -3819,19 +3819,19 @@ ICA.addUnit({
       {
        "t": "F – C – Dm – B♭",
        "ok": true,
-       "why": "F is 1, C is 5, D is 6 (minor) and B♭ is 4."
+       "why": "In F major, F is note 1, C is note 5, D is note 6 (its chord is minor) and B♭ is note 4."
       },
       {
        "t": "F – B♭ – Dm – C",
-       "why": "That’s I – IV – vi – V. The second and last chords have changed places."
+       "why": "You’ve played I – IV – vi – V, so the second and last chords have changed places."
       },
       {
        "t": "C – G – Am – F",
-       "why": "That’s the right pattern, but in C major."
+       "why": "The pattern is right, but you’ve played it in C major."
       },
       {
        "t": "F – C – D – B♭",
-       "why": "Close. But vi is minor: Dm, with F and not F♯."
+       "why": "You’re close, but vi is a minor chord. Dm has an F, not an F♯."
       }
      ]
     },
@@ -3843,15 +3843,15 @@ ICA.addUnit({
      "answer": 32,
      "tol": 0,
      "unit": "beats",
-     "why": "2 bars × 4 beats = 8 beats for each chord. 4 chords × 8 = 32.",
+     "why": "Each chord lasts 2 bars × 4 beats = 8 beats. With 4 chords, that’s 4 × 8 = 32.",
      "wrongs": [
       {
        "v": 16,
-       "why": "That would be one bar for each chord. Here each one gets two."
+       "why": "You counted one bar for each chord, but here each chord gets two."
       },
       {
        "v": 8,
-       "why": "That’s only the first chord. There are four."
+       "why": "You counted only the first chord, but there are four."
       }
      ],
      "hint2": "First count the beats for one chord, then multiply by four."
@@ -5451,19 +5451,19 @@ ICA.addUnit({
      "answer": 6,
      "tol": 0,
      "unit": "beats",
-     "why": "Two beats in bar 1, and four beats in bar 3.",
+     "why": "C has two beats in bar 1 and four beats in bar 3.",
      "wrongs": [
       {
        "v": 2,
-       "why": "That’s how many times you see the name, or only the first bar. Count its slashes, too."
+       "why": "Maybe you counted how often you see the name, or only the first bar. Each slash is a beat too."
       },
       {
        "v": 4,
-       "why": "You found four slashes, or only bar 3. The two names are beats as well."
+       "why": "Maybe you counted only the four slashes, or only bar 3. Each chord name is a beat too."
       },
       {
        "v": 8,
-       "why": "In bar 1, C has only half of the bar. Then F takes over."
+       "why": "In bar 1, C gets only half of the bar. F takes the other half."
       }
      ],
      "hint2": "A chord lasts from its name until the next name. Count the name and its slashes."
@@ -5479,19 +5479,19 @@ ICA.addUnit({
       {
        "t": "F, C, F, C, G, C",
        "ok": true,
-       "why": "The dots are around the first two bars, so you play those twice and then go on."
+       "why": "The repeat dots are around the first two bars. You play those two bars twice and then go on."
       },
       {
        "t": "F, C, G, C",
-       "why": "That’s the page as it looks. The dots tell you to play two bars again."
+       "why": "You’ve read the chart straight through, but the dots tell you to play two bars again."
       },
       {
        "t": "F, C, G, C, F, C, G, C",
-       "why": "That would need the second set of dots at the very end."
+       "why": "For this order, the second set of dots would have to be at the very end."
       },
       {
        "t": "F, F, C, C, G, C",
-       "why": "The repeat takes the two bars as a group: F, C, then F, C."
+       "why": "You repeat the two bars as a group: F, C, and then F, C again."
       }
      ]
     },
@@ -5504,22 +5504,22 @@ ICA.addUnit({
       [
        "Em",
        "E minor: E–G–B",
-       "Small m, minor."
+       "The small m means minor."
       ],
       [
        "C/G",
        "A C chord with G as the lowest note",
-       "The letter after the slash is the lowest note."
+       "The letter after the slash tells you the lowest note."
       ],
       [
        "C7",
        "A C chord with one more note on top",
-       "That note is B♭."
+       "The extra note is B♭."
       ],
       [
        "N.C.",
        "No chord at all",
-       "The melody or the drums go on alone."
+       "When you see N.C., you don’t play a chord. The melody or the drums go on alone."
       ]
      ]
     },
@@ -5745,19 +5745,19 @@ ICA.addUnit({
       {
        "t": "Every two beats",
        "ok": true,
-       "why": "In a chart: C / G / | Am / F / | C / G / | F / C /."
+       "why": "Written as a chart, it would be C / G / | Am / F / | C / G / | F / C /."
       },
       {
        "t": "Every beat",
-       "why": "That would be a new chord on every click. Here, each one stays for a second click."
+       "why": "If this were right, you’d hear a new chord on every click. Here, each chord stays for a second click."
       },
       {
        "t": "Every four beats",
-       "why": "Four clicks would be a whole bar. Here there are two chords in each bar."
+       "why": "Four clicks are a whole bar, and here you hear two chords in each bar."
       },
       {
        "t": "Every three beats",
-       "why": "Count again from a high click: one, two, change."
+       "why": "Start again from a high click and count: one, two, change."
       }
      ]
     },
@@ -5799,7 +5799,7 @@ ICA.addUnit({
       ],
       "done": "C over E: the same chord, with a new floor."
      },
-     "why": "C/E has the notes C, E and G, with E as the lowest. It helps a bass line to walk step by step."
+     "why": "You play the notes C, E and G, with E as the lowest. With chords like this, a bass line can walk step by step."
     },
     {
      "id": "m1u5-l4-x6",
@@ -5811,31 +5811,31 @@ ICA.addUnit({
       {
        "t": "The six lines down are the strings.",
        "flag": false,
-       "why": "Yes, from the lowest on the left to the highest on the right."
+       "why": "The lines are the strings. The lowest string is on the left, and the highest is on the right."
       },
       " ",
       {
        "t": "A cross means: press here very hard.",
        "flag": true,
-       "why": "A cross means: don’t play this string."
+       "why": "A cross tells you not to play this string at all."
       },
       " ",
       {
        "t": "A dot shows where a finger goes.",
        "flag": false,
-       "why": "The dot is between two frets, where you press."
+       "why": "The dot is between two frets, and that’s where you press."
       },
       " ",
       {
        "t": "A small circle means an open string.",
        "flag": false,
-       "why": "You play it without a finger on it."
+       "why": "You play an open string without a finger on it."
       },
       " ",
       {
        "t": "One chord can only be played in one place on the neck.",
        "flag": true,
-       "why": "The same three notes appear in many places, so most chords have several shapes."
+       "why": "You can find the same three notes in many places, so most chords have several shapes."
       }
      ]
     },
@@ -5847,19 +5847,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read the whole page once, without playing, and find the repeats",
-       "why": "First you need to know the way."
+       "why": "First you need to know which bars you play, and in what order."
       },
       {
        "t": "Find the chords you don’t know, and work out their notes",
-       "why": "Now you know which chords there are, you can prepare the hard ones."
+       "why": "Now you know which chords are coming, so you can prepare the hard ones."
       },
       {
        "t": "Play it slowly, one strum or chord a bar",
-       "why": "With the way and the notes clear, your hands can join in."
+       "why": "You know the order and the notes now, so your hands can start."
       },
       {
        "t": "Bring it up to speed, with a real strumming rhythm",
-       "why": "Speed and rhythm come last, when nothing is a surprise."
+       "why": "You add speed and rhythm last, when nothing in the chart surprises you anymore."
       }
      ]
     }
@@ -7959,15 +7959,15 @@ ICA.addUnit({
       {
        "t": "A A B A",
        "ok": true,
-       "why": "The first two are the same, the third is new, and then the first one comes back."
+       "why": "The first two parts are the same and the third is new. Then the first part comes back."
       },
       {
        "t": "A B A B",
-       "why": "Then the second part would already be new. Here it’s the same as the first."
+       "why": "In A B A B, the second part would already be new. Here it’s the same as the first."
       },
       {
        "t": "A A B B",
-       "why": "It starts like this, but the last part is the first one again."
+       "why": "The beginning is right, but the last part is the first one again."
       },
       {
        "t": "A B A A",
@@ -7984,19 +7984,19 @@ ICA.addUnit({
       {
        "t": "A bridge",
        "ok": true,
-       "why": "It connects two choruses, and gives your ear a change."
+       "why": "A bridge connects two choruses and lets you hear something different."
       },
       {
        "t": "A verse",
-       "why": "A verse comes back with new words. This part comes once."
+       "why": "A verse comes back with new words, but this part comes only once."
       },
       {
        "t": "A chorus",
-       "why": "The chorus is the part that keeps coming back."
+       "why": "A chorus keeps coming back in a song."
       },
       {
        "t": "A call",
-       "why": "A call is a short line that someone answers at once."
+       "why": "A call is a short line that someone answers right away."
       }
      ]
     },
@@ -8008,15 +8008,15 @@ ICA.addUnit({
      "items": [
       {
        "t": "C – C – C – C",
-       "why": "Four bars at home."
+       "why": "The first row has four bars on the home chord."
       },
       {
        "t": "F – F – C – C",
-       "why": "Out to IV for two bars, and back."
+       "why": "The second row goes to IV for two bars and then comes back."
       },
       {
        "t": "G – F – C – C",
-       "why": "V, then IV, then home."
+       "why": "The last row goes from V to IV and then home."
       }
      ]
     },
@@ -8028,19 +8028,19 @@ ICA.addUnit({
      "answer": 8,
      "tol": 0,
      "unit": "bars",
-     "why": "Four in the first row, two in the second and two in the third. The other four are IV (three bars) and V (one bar).",
+     "why": "There are four in the first row, two in the second and two in the third. The other four bars are IV (three bars) and V (one bar).",
      "wrongs": [
       {
        "v": 4,
-       "why": "That’s only the first row. Rows 2 and 3 both end at home."
+       "why": "You counted only the first row. Rows 2 and 3 both end at home too."
       },
       {
        "v": 12,
-       "why": "Then the chord would never change. Look at the start of rows 2 and 3."
+       "why": "If all 12 bars were on I, the chord would never change. Look at the start of rows 2 and 3."
       },
       {
        "v": 6,
-       "why": "You’re missing the end of one row. Rows 2 and 3 both end with two bars of C."
+       "why": "You missed the end of one row. Rows 2 and 3 both end with two bars of C."
       }
      ],
      "hint2": "Go through the chart row by row, and count the Cs."
@@ -8054,22 +8054,22 @@ ICA.addUnit({
       [
        "AABA",
        "One part twice, a new one, then the first again",
-       "“Au clair de la lune” does this."
+       "“Au clair de la lune” has this form."
       ],
       [
        "Rondo",
        "The main part comes back after each new part",
-       "A B A C A, for example."
+       "A rondo can go A B A C A, for example."
       ],
       [
        "Theme and variations",
        "One tune comes again and again, a little changed",
-       "Mozart did it twelve times with one old tune."
+       "Mozart wrote twelve variations on one old tune."
       ],
       [
        "Call and response",
        "One voice sings, and others answer",
-       "The answer often comes right away."
+       "The others often answer right away."
       ]
      ]
     },
@@ -8133,7 +8133,7 @@ ICA.addUnit({
       ],
       "done": "Two answers to one call. In many traditions, the answer changes with the moment."
      },
-     "why": "E, D, C goes home. E, D, G stays open, and invites the next call."
+     "why": "With E, D, C, the answer goes home. With E, D, G, it stays open and invites the next call."
     },
     {
      "id": "m1u5-l5-x7",
@@ -8148,27 +8148,27 @@ ICA.addUnit({
       {
        "t": "New words each time",
        "b": 0,
-       "why": "The tune stays, and the story moves on."
+       "why": "In a verse, the tune stays the same while the story goes on."
       },
       {
        "t": "Often has the title of the song in it",
        "b": 1,
-       "why": "The main message, and often the title, is in the chorus."
+       "why": "The chorus usually has the main message of the song, and often the title too."
       },
       {
        "t": "The same words each time",
        "b": 1,
-       "why": "That’s why you can sing along after two rounds."
+       "why": "The words don’t change, so you can sing along after two rounds."
       },
       {
        "t": "Tells you who, where and what happened",
        "b": 0,
-       "why": "The details of the story are usually in the verses."
+       "why": "The verses usually tell you the details of the story."
       },
       {
        "t": "Often the fullest, loudest part",
        "b": 1,
-       "why": "Many songs save their biggest sound for the chorus."
+       "why": "In many songs, the chorus has the biggest sound."
       }
      ]
     }
@@ -9872,15 +9872,15 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0,
      "unit": "chords",
-     "why": "C (C–E–G) and G (G–B–D).",
+     "why": "You find a G in the chords C (C–E–G) and G (G–B–D).",
      "wrongs": [
       {
        "v": 1,
-       "why": "The G chord has it, of course. But look at the top of the C chord, too."
+       "why": "The G chord has a G, of course. But look at the top of the C chord too."
       },
       {
        "v": 3,
-       "why": "F is F–A–C, and Am is A–C–E. Neither has a G."
+       "why": "F is F–A–C, and Am is A–C–E, so neither of them has a G."
       }
      ],
      "hint2": "Write out all four chords and circle each G."
@@ -9898,7 +9898,7 @@ ICA.addUnit({
       {
        "t": "A",
        "b": 0,
-       "why": "F major is F–A–C. A is one of the three."
+       "why": "F major is F–A–C, and A is one of these three notes."
       },
       {
        "t": "G",
@@ -9908,7 +9908,7 @@ ICA.addUnit({
       {
        "t": "C",
        "b": 0,
-       "why": "F major is F–A–C. C is one of the three."
+       "why": "F major is F–A–C, and C is one of these three notes."
       },
       {
        "t": "E",
@@ -9918,7 +9918,7 @@ ICA.addUnit({
       {
        "t": "F",
        "b": 0,
-       "why": "F major is F–A–C. F is one of the three."
+       "why": "F major is F–A–C, and F is one of these three notes."
       },
       {
        "t": "B",
@@ -10107,16 +10107,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The melody ends on C, but the chord under it is A minor. It leaves the door open."
+       "why": "The melody ends on C, but the chord under it is A minor, so the ending sounds open."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "G goes to C: V to I, the firmest landing."
+       "why": "G goes to C, so you hear V to I. No other ending sounds as firm."
       },
       {
        "t": "Both",
-       "why": "The melody is the same in both, but the last chord isn’t. Listen to the low notes."
+       "why": "Both have the same melody, but the last chord is different. Listen to the low notes."
       }
      ]
     },
@@ -10133,15 +10133,15 @@ ICA.addUnit({
       },
       {
        "t": "C, then F",
-       "why": "C has no A, and F has no G. The two are the wrong way around."
+       "why": "C has no A, and F has no G, so these two chords are the wrong way around."
       },
       {
        "t": "B♭, then C",
-       "why": "C fits the G. But B♭ is B♭–D–F, with no A."
+       "why": "C fits the G. But B♭ is B♭–D–F, and it has no A."
       },
       {
        "t": "Dm, then B♭",
-       "why": "Dm fits the A (D–F–A). But B♭ is B♭–D–F, with no G."
+       "why": "Dm fits the A (D–F–A). But B♭ is B♭–D–F, and it has no G."
       }
      ]
     },
@@ -10183,7 +10183,7 @@ ICA.addUnit({
       ],
       "done": "A minor. Now press all three."
      },
-     "why": "Am is A–C–E. Like C, it contains an E."
+     "why": "Am is A–C–E, so it contains an E, just like C."
     },
     {
      "id": "m1u5-l6-x6",
@@ -10193,19 +10193,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Play or hum the tune until you know it",
-       "why": "The melody leads. Know it first."
+       "why": "The chords have to follow the melody, so you need to know it first."
       },
       {
        "t": "Mark the long notes and the notes on strong beats",
-       "why": "These are the ones that need a match."
+       "why": "These are the notes that need a chord that fits."
       },
       {
        "t": "For each marked note, list the chords that contain it",
-       "why": "Now you can see your choices."
+       "why": "Now you can see which chords you can choose from."
       },
       {
        "t": "Pick one from each list, play it through, and change what you don’t like",
-       "why": "The ear has the last word."
+       "why": "In the end, your ear decides."
       }
      ]
     },
@@ -10282,7 +10282,7 @@ ICA.addUnit({
     {
      "t": "A chord with three notes",
      "ok": true,
-     "why": "“Tri” means three. The notes are stacked with one scale note skipped each time."
+     "why": "“Tri” means three. You stack the notes and skip one scale note each time."
     },
     {
      "t": "A song with three verses",
@@ -10290,11 +10290,11 @@ ICA.addUnit({
     },
     {
      "t": "Three beats in one bar",
-     "why": "That’s about rhythm, such as 3/4 time."
+     "why": "When you talk about beats in a bar, such as 3/4 time, you’re talking about rhythm."
     },
     {
      "t": "Any three black keys in a group",
-     "why": "A group of black keys is a map, not a chord with this name."
+     "why": "The groups of black keys help you find your way on the keyboard, but they aren’t called triads."
     }
    ]
   },
@@ -10306,20 +10306,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The chord is major",
-     "why": "Major chords are written with the letter alone."
+     "why": "For a major chord, you write only the letter."
     },
     {
      "t": "The chord is quiet and slow",
-     "why": "Chord names say nothing about loudness or speed."
+     "why": "A chord name tells you nothing about how loud or fast to play."
     },
     {
      "t": "The melody starts on A",
-     "why": "Chord names tell you the chord, not the tune."
+     "why": "A chord name tells you the chord, not the tune."
     },
     {
      "t": "The chord is minor",
      "ok": true,
-     "why": "Am is A minor. A alone would be A major."
+     "why": "Am is A minor. For A major, you’d write only A."
     }
    ]
   },
@@ -10340,7 +10340,7 @@ ICA.addUnit({
     {
      "t": "E goes down to E♭",
      "ok": true,
-     "why": "The middle note moves a half step down: C–E♭–G is C minor."
+     "why": "The middle note moves down a half step, and C–E♭–G is C minor."
     },
     {
      "t": "G goes down to F♯",
@@ -10380,7 +10380,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s exactly the same",
-     "why": "One note changed. Listen to the middle of the sound."
+     "why": "One note has changed. Listen to the middle of the sound."
     },
     {
      "t": "It has become minor",
@@ -10389,7 +10389,7 @@ ICA.addUnit({
     },
     {
      "t": "It’s the same chord, only louder",
-     "why": "The loudness is the same. One note is different."
+     "why": "Both chords are equally loud, but one note is different."
     },
     {
      "t": "It’s still major, on another root",
@@ -10406,19 +10406,19 @@ ICA.addUnit({
     {
      "t": "D major",
      "ok": true,
-     "why": "D to F♯ is four half steps, so it’s major."
+     "why": "D to F♯ is four half steps, so the chord is major."
     },
     {
      "t": "D minor",
-     "why": "D minor is D–F–A, without a sharp."
+     "why": "D minor is D–F–A, and it has no sharp."
     },
     {
      "t": "F♯ minor",
-     "why": "F♯ minor is F♯–A–C♯. It has no D."
+     "why": "F♯ minor is F♯–A–C♯, so it has no D."
     },
     {
      "t": "A major",
-     "why": "A major is A–C♯–E. It has no D."
+     "why": "A major is A–C♯–E, so it has no D."
     }
    ]
   },
@@ -10430,20 +10430,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "G major",
-     "why": "G major needs B and D: G–B–D."
+     "why": "G major is G–B–D, so the pianist would need a B and a D."
     },
     {
      "t": "E minor",
-     "why": "E minor needs a B: E–G–B."
+     "why": "E minor is E–G–B, so the pianist would need a B."
     },
     {
      "t": "It isn’t a chord",
-     "why": "It is one. The lowest note doesn’t have to be the root."
+     "why": "This is a chord. Its lowest note doesn’t have to be the root."
     },
     {
      "t": "C major",
      "ok": true,
-     "why": "C, E and G make a C chord in any order."
+     "why": "The notes C, E and G make a C chord in any order."
     }
    ]
   },
@@ -10455,20 +10455,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "V, the chord on note 5",
-     "why": "V leans toward home, but it isn’t home itself."
+     "why": "V pulls you toward home, but it isn’t home itself."
     },
     {
      "t": "The chord with the most notes",
-     "why": "The number of notes doesn’t make a home."
+     "why": "A chord doesn’t feel like home because it has more notes."
     },
     {
      "t": "I, the chord on note 1",
      "ok": true,
-     "why": "It’s called the tonic."
+     "why": "Chord I is also called the tonic."
     },
     {
      "t": "vi, the chord on note 6",
-     "why": "It shares two notes with I, so it’s close, but not quite home."
+     "why": "This chord shares two notes with I, so it’s close, but it doesn’t quite feel like home."
     }
    ]
   },
@@ -10480,20 +10480,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They show how loudly to play each chord",
-     "why": "Loudness has its own signs, such as *p* and *f*."
+     "why": "There are other signs for loudness, such as *p* and *f*."
     },
     {
      "t": "The numbers stay the same in every major key",
      "ok": true,
-     "why": "So a pattern can move to a new key at once."
+     "why": "With numbers, you can move a pattern to a new key right away."
     },
     {
      "t": "They count the beats that each chord lasts",
-     "why": "Slashes and bar lines do that."
+     "why": "Slashes and bar lines show you the beats."
     },
     {
      "t": "They tell you which finger to use",
-     "why": "Finger numbers are ordinary digits, 1 to 5."
+     "why": "For fingers, people use ordinary numbers from 1 to 5."
     }
    ]
   },
@@ -10506,19 +10506,19 @@ ICA.addUnit({
     {
      "t": "G",
      "ok": true,
-     "why": "C, D, E, F, G: note 5 is G."
+     "why": "Count up from C: C, D, E, F, G. Note 5 is G."
     },
     {
      "t": "F",
-     "why": "F is note 4, so it’s chord IV."
+     "why": "F is note 4 of C major, so it’s chord IV."
     },
     {
      "t": "A minor",
-     "why": "A is note 6, so it’s chord vi."
+     "why": "A is note 6 of C major, so it’s chord vi."
     },
     {
      "t": "E minor",
-     "why": "E is note 3."
+     "why": "E is only note 3 of C major."
     }
    ]
   },
@@ -10530,20 +10530,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "D",
-     "why": "D is note 5, so it’s chord V."
+     "why": "D is note 5 of G major, so it’s chord V."
     },
     {
      "t": "F",
-     "why": "F isn’t in G major at all. The key has F♯."
+     "why": "There is no F in G major. The key has an F♯."
     },
     {
      "t": "E minor",
-     "why": "E is note 6, so it’s chord vi."
+     "why": "E is note 6 of G major, so it’s chord vi."
     },
     {
      "t": "C",
      "ok": true,
-     "why": "G, A, B, C: note 4 is C."
+     "why": "Count up from G: G, A, B, C. Note 4 is C."
     }
    ]
   },
@@ -10555,7 +10555,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "G",
-     "why": "G is the root of the chord, five half steps below C."
+     "why": "G is the root of this chord, and it’s five half steps below C."
     },
     {
      "t": "D",
@@ -10564,7 +10564,7 @@ ICA.addUnit({
     {
      "t": "B",
      "ok": true,
-     "why": "B and C have no key between them, and that closeness makes a pull."
+     "why": "There is no key between B and C. Because they’re so close, B pulls toward C."
     },
     {
      "t": "F♯",
@@ -10580,7 +10580,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "F, B, C, Dm",
-     "why": "F major has a B♭, so chord IV is built on B♭."
+     "why": "F major has a B♭, so you build chord IV on B♭, not on B."
     },
     {
      "t": "F, B♭, C, Dm",
@@ -10589,11 +10589,11 @@ ICA.addUnit({
     },
     {
      "t": "F, B♭, C, D",
-     "why": "Close, but the chord on note 6 is minor: D–F–A."
+     "why": "You’re close, but the chord on note 6 is minor: D–F–A."
     },
     {
      "t": "F, C, B♭, Dm",
-     "why": "The chords are right, but the order is I, V, IV, vi."
+     "why": "The chords are right, but they’re in the order I, V, IV, vi."
     }
    ]
   },
@@ -10606,19 +10606,19 @@ ICA.addUnit({
     {
      "t": "A row of chords, one after another",
      "ok": true,
-     "why": "The order gives a sense of direction."
+     "why": "The order of the chords gives you a sense of direction."
     },
     {
      "t": "One chord played louder and louder",
-     "why": "Getting louder is about dynamics."
+     "why": "When music gets louder, musicians talk about dynamics."
     },
     {
      "t": "A chord with more than three notes",
-     "why": "That can be a seventh chord, for example."
+     "why": "A chord with more than three notes can be a seventh chord, for example."
     },
     {
      "t": "The words of a song’s chorus",
-     "why": "Those are lyrics."
+     "why": "The words of a song are called lyrics."
     }
    ]
   },
@@ -10630,20 +10630,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One of its notes is wrong",
-     "why": "Nothing is wrong. “Broken” only means spread out in time."
+     "why": "None of the notes are wrong. “Broken” only means that they’re spread out in time."
     },
     {
      "t": "It’s missing its root",
-     "why": "All the notes are there, just not at the same moment."
+     "why": "All of the notes are there, but you don’t hear them at the same moment."
     },
     {
      "t": "It’s played on an instrument that needs repair",
-     "why": "Luckily not. It’s a normal way to play."
+     "why": "Luckily, nothing needs repair. This is a normal way to play a chord."
     },
     {
      "t": "Its notes are played one after another",
      "ok": true,
-     "why": "For example C, E, G, E in place of all three at once."
+     "why": "For example, you play C, E, G, E and not all three notes at once."
     }
    ]
   },
@@ -10655,20 +10655,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C – F – G – Am",
-     "why": "That’s I – IV – V – vi."
+     "why": "These chords are I – IV – V – vi."
     },
     {
      "t": "C – G – Am – F",
-     "why": "That’s I – V – vi – IV."
+     "why": "These chords are I – V – vi – IV."
     },
     {
      "t": "C – Am – F – G",
      "ok": true,
-     "why": "Notes 1, 6, 4 and 5: C, A, F and G. The one on A is minor."
+     "why": "Notes 1, 6, 4 and 5 of C major are C, A, F and G. The chord on A is minor."
     },
     {
      "t": "C – Am – G – F",
-     "why": "That’s I – vi – V – IV. The last two are swapped."
+     "why": "These chords are I – vi – V – IV, so the last two are swapped."
     }
    ]
   },
@@ -10680,20 +10680,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only E moves, up to F",
-     "why": "Then you’d have C–F–G, which isn’t A minor."
+     "why": "If only E moved up to F, you’d have C–F–G, and that isn’t A minor."
     },
     {
      "t": "Only G moves, up to A",
      "ok": true,
-     "why": "C and E are in both chords."
+     "why": "C and E are in both chords, so they can stay where they are."
     },
     {
      "t": "All three notes move",
-     "why": "They could, but two of them can stay where they are."
+     "why": "You could move all three, but two of them can stay where they are."
     },
     {
      "t": "Only C moves, down to B",
-     "why": "Then you’d have B–E–G, which is E minor."
+     "why": "If only C moved down to B, you’d have B–E–G, which is E minor."
     }
    ]
   },
@@ -10706,19 +10706,19 @@ ICA.addUnit({
     {
      "t": "They share a pattern, and may sound very different",
      "ok": true,
-     "why": "Melody, words, rhythm and sound make the song."
+     "why": "The songs also have their own melody, words, rhythm and sound, so they can be very different."
     },
     {
      "t": "One of them must be a copy of the other",
-     "why": "Common patterns are shared by many songs and owned by nobody."
+     "why": "Many songs share the common patterns, and nobody owns them."
     },
     {
      "t": "They’re in the same style and at the same speed",
-     "why": "A pattern can be a slow ballad or a fast dance."
+     "why": "You can play the same pattern as a slow ballad or a fast dance."
     },
     {
      "t": "They have the same melody",
-     "why": "Many melodies fit over the same chords."
+     "why": "You can put many different melodies over the same chords."
     }
    ]
   },
@@ -10730,15 +10730,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "C – F – Am – G",
-     "why": "That’s I – IV – vi – V. Two chords have swapped places."
+     "why": "You’ve chosen I – IV – vi – V, so two chords have swapped places."
     },
     {
      "t": "C – G – Em – F",
-     "why": "The third chord should be vi, which is Am in C major."
+     "why": "The third chord should be vi, and in C major that’s Am."
     },
     {
      "t": "F – C – Dm – B♭",
-     "why": "That’s the right pattern, but in F major."
+     "why": "The pattern is right, but these chords are in F major."
     },
     {
      "t": "C – G – Am – F",
@@ -10755,20 +10755,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Stop playing for one beat",
-     "why": "A rest or “N.C.” would tell you that."
+     "why": "For this, you’d see a rest or “N.C.”"
     },
     {
      "t": "Change to the next chord",
-     "why": "You change only when you see a new chord name."
+     "why": "You change the chord only when you see a new chord name."
     },
     {
      "t": "One more beat of the same chord",
      "ok": true,
-     "why": "C / / / is four beats of C."
+     "why": "For example, C / / / means four beats of C."
     },
     {
      "t": "Play the chord twice as fast",
-     "why": "Slashes show beats, not speed."
+     "why": "Slashes show you the beats. They don’t change the speed."
     }
    ]
   },
@@ -10780,20 +10780,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Press this string hard",
-     "why": "A dot on the string shows where to press."
+     "why": "A dot on the string shows you where to press."
     },
     {
      "t": "Don’t play this string",
      "ok": true,
-     "why": "A small circle would mean: play it open."
+     "why": "If you should play the string open, you’d see a small circle."
     },
     {
      "t": "Play this string twice",
-     "why": "There’s no sign for that in these pictures."
+     "why": "These pictures have no sign for playing a string twice."
     },
     {
      "t": "Tune this string again",
-     "why": "The pictures don’t deal with tuning."
+     "why": "These pictures don’t tell you anything about tuning."
     }
    ]
   },
@@ -10806,19 +10806,19 @@ ICA.addUnit({
     {
      "t": "Two beats each",
      "ok": true,
-     "why": "The name is one beat, and its slash is another."
+     "why": "The chord name is one beat, and the slash after it is another."
     },
     {
      "t": "One beat each",
-     "why": "You’d have two beats left over. The slashes count, too."
+     "why": "You’d have two beats left over in the bar. Count the slashes too."
     },
     {
      "t": "Four beats each",
-     "why": "Then you’d need two bars: C / / / and F / / /."
+     "why": "For four beats each, you’d need two bars: C / / / and F / / /."
     },
     {
      "t": "Three beats of C, one of F",
-     "why": "That would be written C / / F."
+     "why": "This rhythm would be written C / / F."
     }
    ]
   },
@@ -10830,20 +10830,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "First C, then an E chord",
-     "why": "Two chords in a row would each have their own beats."
+     "why": "If you had to play two chords in a row, each would have its own beats."
     },
     {
      "t": "C or E, as you like",
-     "why": "It isn’t a choice. It’s one exact chord."
+     "why": "You can’t choose here. C/E is the name of one particular chord."
     },
     {
      "t": "C major and E major together",
-     "why": "Only one chord is meant. E is just its lowest note."
+     "why": "You play only one chord. E is just its lowest note."
     },
     {
      "t": "A C chord with E as its lowest note",
      "ok": true,
-     "why": "The letter after the slash is the lowest note."
+     "why": "The letter after the slash tells you the lowest note."
     }
    ]
   },
@@ -10855,20 +10855,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "8",
-     "why": "That’s the number on paper. The repeat adds four more."
+     "why": "There are 8 bars on paper, but the repeat adds four more."
     },
     {
      "t": "16",
-     "why": "That would mean repeating the whole chart."
+     "why": "You’d hear 16 bars if you repeated the whole chart."
     },
     {
      "t": "12",
      "ok": true,
-     "why": "Bars 1–4 twice make 8, and then bars 5–8 add 4."
+     "why": "You play bars 1–4 twice, which makes 8 bars. Bars 5–8 add 4 more."
     },
     {
      "t": "10",
-     "why": "The repeat covers four bars, not two."
+     "why": "You repeat four bars here, not two."
     }
    ]
   },
@@ -10880,20 +10880,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "G, B and D",
-     "why": "That’s plain G. The 7 adds one more note."
+     "why": "These are the notes of a plain G chord. The 7 adds one more note."
     },
     {
      "t": "G, B, D and F",
      "ok": true,
-     "why": "A G chord with F added on top."
+     "why": "G7 is a G chord with an F added on top."
     },
     {
      "t": "G, B, D and F♯",
-     "why": "That chord exists, but it has another name. Plain “7” uses F here."
+     "why": "This chord exists, but it has another name. A plain “7” uses F here."
     },
     {
      "t": "Seven notes, from G up to F",
-     "why": "The 7 names the added note. It isn’t the number of notes."
+     "why": "The 7 tells you which note is added, not how many notes there are."
     }
    ]
   },
@@ -10906,19 +10906,19 @@ ICA.addUnit({
     {
      "t": "The chorus",
      "ok": true,
-     "why": "Same tune, same words: the part that everybody sings."
+     "why": "The chorus has the same tune and the same words, so everybody can sing it."
     },
     {
      "t": "The verse",
-     "why": "The verse has the same tune, but usually new words."
+     "why": "A verse has the same tune, but usually new words."
     },
     {
      "t": "The bridge",
-     "why": "The bridge usually comes only once."
+     "why": "A bridge usually comes only once."
     },
     {
      "t": "The introduction",
-     "why": "It’s often played once, and often without words."
+     "why": "The introduction is often played only once, and it often has no words."
     }
    ]
   },
@@ -10938,12 +10938,12 @@ ICA.addUnit({
     },
     {
      "t": "In schools for classical music in the northern US",
-     "why": "It grew outside such schools, from work songs, field calls and spirituals."
+     "why": "The blues grew outside such schools, from work songs, field calls and spirituals."
     },
     {
      "t": "In African American communities in the southern US",
      "ok": true,
-     "why": "It grew there around the end of the 1800s."
+     "why": "The blues grew there around the end of the 1800s."
     }
    ]
   },
@@ -11011,20 +11011,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A A B A",
-     "why": "Then the second part would be the same as the first."
+     "why": "In A A B A, the second part would be the same as the first."
     },
     {
      "t": "A B B A",
-     "why": "Then the second and third parts would be the same."
+     "why": "In A B B A, the second and third parts would be the same."
     },
     {
      "t": "A B A B",
      "ok": true,
-     "why": "New, then the first again, then the second again."
+     "why": "You hear two different parts, and then the first and the second come back."
     },
     {
      "t": "A A B B",
-     "why": "Then the first two parts would be the same."
+     "why": "In A A B B, the first two parts would be the same."
     }
    ]
   },
@@ -11036,20 +11036,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "12 beats",
-     "why": "Twelve is the number of bars. Each has four beats."
+     "why": "Twelve is the number of bars, and each bar has four beats."
     },
     {
      "t": "48 beats",
      "ok": true,
-     "why": "12 bars × 4 beats."
+     "why": "Multiply the bars by the beats in each bar: 12 × 4 = 48."
     },
     {
      "t": "16 beats",
-     "why": "That’s only four bars, the first row."
+     "why": "Sixteen beats are only four bars, and that’s the first row."
     },
     {
      "t": "3 beats",
-     "why": "There are three rows of four bars, not three beats."
+     "why": "The form has three rows of four bars, so three isn’t the number of beats."
     }
    ]
   },
@@ -11062,19 +11062,19 @@ ICA.addUnit({
     {
      "t": "Rondo",
      "ok": true,
-     "why": "The main part keeps coming back between new ones."
+     "why": "In a rondo, the main part keeps coming back between new parts."
     },
     {
      "t": "Theme and variations",
-     "why": "There, one tune keeps changing. Here, part A returns between new parts."
+     "why": "In that form, one tune keeps changing. Here, part A returns between new parts."
     },
     {
      "t": "12-bar blues",
-     "why": "That’s a pattern of bars and chords, not a plan with five parts."
+     "why": "A 12-bar blues is a pattern of bars and chords. It isn’t a plan with five parts."
     },
     {
      "t": "Call and response",
-     "why": "That’s about two sides answering each other, often within seconds."
+     "why": "In call and response, two sides answer each other, often within seconds."
     }
    ]
   },
@@ -11086,20 +11086,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Theme and variations",
-     "why": "That’s one tune in many versions."
+     "why": "In that form, you hear one tune in many versions."
     },
     {
      "t": "A bridge",
-     "why": "A bridge is one part of a song, and usually comes once."
+     "why": "A bridge is one part of a song, and it usually comes only once."
     },
     {
      "t": "Verse and chorus",
-     "why": "Those are longer parts. Here, single lines answer each other."
+     "why": "Verses and choruses are longer. Here, single lines answer each other."
     },
     {
      "t": "Call and response",
      "ok": true,
-     "why": "The two sides may overlap. It’s still a call and its answer."
+     "why": "The leader calls and the group answers, even if the two sides overlap a little."
     }
    ]
   },
@@ -11111,20 +11111,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Always use the chord with the same name",
-     "why": "It often works, but other chords contain the note, too."
+     "why": "This often works, but other chords contain the note too."
     },
     {
      "t": "Use the first chord of the song again",
-     "why": "It may not contain the note at all."
+     "why": "The first chord of the song may not contain this note at all."
     },
     {
      "t": "Look for chords that contain this note",
      "ok": true,
-     "why": "They blend with the melody. After that, your ear decides."
+     "why": "Chords that contain the note blend with the melody. After that, your ear decides."
     },
     {
      "t": "Pick the chord with the most notes",
-     "why": "The number of notes doesn’t tell you if it fits."
+     "why": "You can’t tell from the number of notes whether a chord fits."
     }
    ]
   },
@@ -11136,20 +11136,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Exactly one",
-     "why": "A songbook prints one version, but others can fit as well."
+     "why": "A songbook prints one version, but other chords can fit as well."
     },
     {
      "t": "Usually several",
      "ok": true,
-     "why": "Most notes belong to more than one chord."
+     "why": "Most notes belong to more than one chord, so you can often choose."
     },
     {
      "t": "Two: one major, one minor",
-     "why": "Many mixtures are possible."
+     "why": "You can mix major and minor chords in many ways."
     },
     {
      "t": "None, unless the composer allows it",
-     "why": "Old folk tunes are free for everyone to use."
+     "why": "Everyone is free to use old folk tunes."
     }
    ]
   },
@@ -11162,19 +11162,19 @@ ICA.addUnit({
     {
      "t": "G",
      "ok": true,
-     "why": "G major is G–B–D."
+     "why": "G major is G–B–D, so it contains a D."
     },
     {
      "t": "F",
-     "why": "F major is F–A–C."
+     "why": "F major is F–A–C, so it has no D."
     },
     {
      "t": "C",
-     "why": "C major is C–E–G."
+     "why": "C major is C–E–G, so it has no D."
     },
     {
      "t": "Am",
-     "why": "A minor is A–C–E."
+     "why": "A minor is A–C–E, so it has no D."
     }
    ]
   },
@@ -11186,20 +11186,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C and G",
-     "why": "C is C–E–G, and G is G–B–D. No A in either."
+     "why": "C is C–E–G, and G is G–B–D, so neither of them has an A."
     },
     {
      "t": "F and G",
-     "why": "F has an A, but G is G–B–D."
+     "why": "F has an A, but G is G–B–D and doesn’t have one."
     },
     {
      "t": "C and Am",
-     "why": "Am has an A, but C is C–E–G."
+     "why": "Am has an A, but C is C–E–G and doesn’t have one."
     },
     {
      "t": "F and Am",
      "ok": true,
-     "why": "F is F–A–C, and Am is A–C–E."
+     "why": "F is F–A–C, and Am is A–C–E, so both contain an A."
     }
    ]
   },
@@ -11211,20 +11211,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes, every note needs its own chord",
-     "why": "That would mean a new chord on every short note. It’s rarely done."
+     "why": "You’d have to play a new chord on every short note, and people rarely do that."
     },
     {
      "t": "Yes, you should leave out the D",
-     "why": "Then you’d change the melody. The D is fine there."
+     "why": "If you left it out, you’d change the melody. The D is fine there."
     },
     {
      "t": "No, it only passes by between two chord notes",
      "ok": true,
-     "why": "Quick notes off the strong beats rarely need their own chord."
+     "why": "A quick note that isn’t on a strong beat rarely needs its own chord."
     },
     {
      "t": "No, because D is in the C chord",
-     "why": "C major is C–E–G. The D is a visitor."
+     "why": "C major is C–E–G, so the D isn’t part of the chord."
     }
    ]
   },
@@ -11236,20 +11236,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "It contains the note, but it’s home, so the story feels finished."
+     "why": "This chord contains the note, but it’s home, so the story feels finished."
     },
     {
      "t": "Am",
      "ok": true,
-     "why": "A–C–E contains the C, but it isn’t home."
+     "why": "Am is A–C–E, so it contains the C, but it isn’t the home chord."
     },
     {
      "t": "G",
-     "why": "G–B–D doesn’t contain a C."
+     "why": "G major is G–B–D, and it doesn’t contain a C."
     },
     {
      "t": "Em",
-     "why": "E–G–B doesn’t contain a C."
+     "why": "E minor is E–G–B, and it doesn’t contain a C."
     }
    ]
   }
@@ -11278,19 +11278,19 @@ ICA.addUnit({
     {
      "t": "The note it’s built on and named after",
      "ok": true,
-     "why": "The root of an F chord is F."
+     "why": "For example, the root of an F chord is F."
     },
     {
      "t": "The highest note, always",
-     "why": "The top note of a plain F chord is C."
+     "why": "In a plain F chord, for example, the highest note is C, but the chord is named after F."
     },
     {
      "t": "The longest note in the melody",
-     "why": "The root belongs to the chord, not to the tune."
+     "why": "The root is a part of the chord, not of the melody."
     },
     {
      "t": "The first note of the song",
-     "why": "A song can start on any note."
+     "why": "A song can start on any note, so this doesn’t tell you the root."
     }
    ]
   },
@@ -11302,20 +11302,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Minor",
-     "why": "Minor is the other way around: three, then four."
+     "why": "A minor chord is the other way around: first three half steps, then four."
     },
     {
      "t": "Neither major nor minor",
-     "why": "This is exactly the major pattern."
+     "why": "One of these two kinds of chord does have this pattern."
     },
     {
      "t": "A seventh chord",
-     "why": "That has a fourth note."
+     "why": "A seventh chord has a fourth note."
     },
     {
      "t": "Major",
      "ok": true,
-     "why": "Four, then three: major."
+     "why": "A major chord has four half steps first and then three."
     }
    ]
   },
@@ -11327,20 +11327,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It has come home",
-     "why": "That’s the feeling of I, the tonic."
+     "why": "Listeners get that feeling from I, the tonic."
     },
     {
      "t": "It has changed its speed",
-     "why": "Chords don’t set the speed."
+     "why": "A chord doesn’t change the speed of the music."
     },
     {
      "t": "It isn’t finished yet",
      "ok": true,
-     "why": "V leans toward I, and leaves you waiting."
+     "why": "V pulls toward I, so you’re still waiting for the end."
     },
     {
      "t": "It has become a new song",
-     "why": "One chord can’t tell you that."
+     "why": "You can’t tell from one chord that a new song has started."
     }
    ]
   },
@@ -11352,20 +11352,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Am",
-     "why": "That’s vi in C major."
+     "why": "In C major, Am is chord vi."
     },
     {
      "t": "Em",
      "ok": true,
-     "why": "G, A, B, C, D, E: note 6 is E, and its chord is minor."
+     "why": "Count up from G: G, A, B, C, D, E. Note 6 is E, and its chord is minor."
     },
     {
      "t": "D",
-     "why": "That’s V in G major."
+     "why": "In G major, D is chord V."
     },
     {
      "t": "E",
-     "why": "The root is right, but E major needs a G♯, which isn’t in the key."
+     "why": "You’ve found the right root. But E major needs a G♯, and that note isn’t in the key."
     }
    ]
   },
@@ -11382,15 +11382,15 @@ ICA.addUnit({
     },
     {
      "t": "F – C – B♭ – F",
-     "why": "That’s I – V – IV – I."
+     "why": "These chords are I – V – IV – I."
     },
     {
      "t": "F – B♭ – Dm – F",
-     "why": "The third chord should be V, which is C."
+     "why": "The third chord should be V, and in F major that’s C."
     },
     {
      "t": "C – F – G – C",
-     "why": "That’s the pattern in C major."
+     "why": "This is the right pattern, but in C major."
     }
    ]
   },
@@ -11402,20 +11402,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "F – Am – G – C",
-     "why": "That goes around backward."
+     "why": "You’ve gone around the wheel backward."
     },
     {
      "t": "F – G – Am – C",
-     "why": "G doesn’t come after F in this wheel. C does."
+     "why": "In this wheel, C comes after F, not G."
     },
     {
      "t": "F – C – Am – G",
-     "why": "After C comes G, and then Am."
+     "why": "After C, the wheel goes on with G and then Am."
     },
     {
      "t": "F – C – G – Am",
      "ok": true,
-     "why": "After F, the wheel starts again: C, G, Am."
+     "why": "After F, the wheel starts again with C, G and Am."
     }
    ]
   },
@@ -11427,20 +11427,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Stop until the next bar",
-     "why": "“N.C.” or a rest would tell you to stop."
+     "why": "If you had to stop, you’d see “N.C.” or a rest."
     },
     {
      "t": "Go back to the very beginning",
-     "why": "Repeat signs with two dots at a double line do that."
+     "why": "For this, you’d see a repeat sign, which has two dots at a double line."
     },
     {
      "t": "Play the bar before once more",
      "ok": true,
-     "why": "It means “same again”."
+     "why": "The sign means “same again.”"
     },
     {
      "t": "Play the next bar twice",
-     "why": "The sign looks back, not forward."
+     "why": "This sign is about the bar before it, not the bar after it."
     }
    ]
   },
@@ -11452,7 +11452,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Am, F, G, C, Am, F, G, C",
-     "why": "The dots are only around the first two bars."
+     "why": "The dots are only around the first two bars, so you don’t repeat the rest."
     },
     {
      "t": "Am, F, Am, F, G, C",
@@ -11461,11 +11461,11 @@ ICA.addUnit({
     },
     {
      "t": "Am, Am, F, F, G, C",
-     "why": "You repeat the group, not each single bar."
+     "why": "You repeat the two bars as a group, not each bar on its own."
     },
     {
      "t": "Am, F, G, C",
-     "why": "That leaves out the repeat."
+     "why": "You’ve left out the repeat."
     }
    ]
   },
@@ -11478,19 +11478,19 @@ ICA.addUnit({
     {
      "t": "To bring a change before a part you know returns",
      "ok": true,
-     "why": "New chords or a new tune make the return feel fresh."
+     "why": "After new chords or a new tune, the part that you know sounds fresh again."
     },
     {
      "t": "To say the main message every time",
-     "why": "That’s the chorus."
+     "why": "The chorus gives you the main message each time."
     },
     {
      "t": "To tell the next part of the story with the same tune as before",
-     "why": "That’s a verse."
+     "why": "A verse goes on with the story and uses the same tune."
     },
     {
      "t": "To count the band in before the first note",
-     "why": "That’s a count-in."
+     "why": "When someone counts before the first note, that’s a count-in."
     }
    ]
   },
@@ -11502,20 +11502,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C fills the first row, and comes back in bar 7."
+     "why": "C fills the first row, and it comes back in bar 7."
     },
     {
      "t": "G",
-     "why": "G starts the third row, in bar 9."
+     "why": "G comes later. It starts the third row, in bar 9."
     },
     {
      "t": "Am",
-     "why": "The basic pattern uses only I, IV and V."
+     "why": "The basic pattern uses only I, IV and V, so there’s no Am in it."
     },
     {
      "t": "F",
      "ok": true,
-     "why": "Row 2 is F, F, C, C."
+     "why": "The second row is F, F, C, C, so bar 5 is F."
     }
    ]
   },
@@ -11527,20 +11527,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C major is C–E–G. It has an E."
+     "why": "C major is C–E–G, so it has an E."
     },
     {
      "t": "Am",
-     "why": "A minor is A–C–E. It has an E."
+     "why": "A minor is A–C–E, so it has an E."
     },
     {
      "t": "F",
      "ok": true,
-     "why": "F major is F–A–C."
+     "why": "F major is F–A–C, so there’s no E in it."
     },
     {
      "t": "Em",
-     "why": "E minor is E–G–B. It has an E."
+     "why": "E minor is E–G–B, so it has an E."
     }
    ]
   },
@@ -11557,15 +11557,15 @@ ICA.addUnit({
     {
      "t": "Both chords contain the note C",
      "ok": true,
-     "why": "C is C–E–G, and Am is A–C–E."
+     "why": "C is C–E–G, and Am is A–C–E, so both have the melody note."
     },
     {
      "t": "Am and C are two names for one chord",
-     "why": "They share two notes, but the third is different."
+     "why": "The two chords share two notes, but the third note is different."
     },
     {
      "t": "Minor chords fit under every melody note",
-     "why": "Am doesn’t contain a D, for example."
+     "why": "Some melody notes don’t fit. Am doesn’t contain a D, for example."
     }
    ]
   }

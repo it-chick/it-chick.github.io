@@ -113,34 +113,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l1-x7", after:0, type:"mcq", q:"In one country, a man wearing a sarong to an office is unremarkable; in another, the same outfit draws stares and a word from a manager. What does this best show?", options:[
-      {t:"Deviance depends on the norms of a society and setting.", ok:true, why:"Right. Deviance doesn’t lie in the act itself. The act is identical; the norms and the audience differ, so the reaction differs. That is what sociologists mean by deviance being relative."},
-      {t:"Wearing a sarong to an office is a crime in the second country.", why:"Nothing suggests a law is broken. A stare and a word from a manager are sanctions for breaking an informal workplace norm, and deviance is much wider than crime."},
-      {t:"People in the second country are less tolerant by nature.", why:"Sociology looks for social explanations. The reaction comes from learned norms about office dress, not from people’s nature."},
-      {t:"Deviance only exists where there are formal sanctions.", why:"The stares are informal sanctions, and the manager’s word may be too. Most deviance is controlled informally."}
+      {t:"Deviance depends on the norms of a society and setting.", ok:true, why:"The man wears the same outfit in both countries, but the norms and the people watching are different, so the reaction is different too. Deviance doesn’t lie in the act itself. That is what sociologists mean when they say deviance is relative."},
+      {t:"Wearing a sarong to an office is a crime in the second country.", why:"The story doesn’t say that he broke a law. A stare and a word from a manager are sanctions for breaking an informal workplace norm, and deviance is much wider than crime."},
+      {t:"People in the second country are less tolerant by nature.", why:"Sociology looks for social explanations. People react this way because they learned norms about office dress, not because of their nature."},
+      {t:"Deviance only exists where there are formal sanctions.", why:"The stares are informal sanctions, and the manager’s word may be one too. Most deviance is controlled informally."}
     ]},
     {id:"e2u3-l1-x9", after:1, type:"sort", q:"Is each act deviant but legal in most countries, or a crime as well?", buckets:["Deviant, but not a crime","Deviant and a crime"], items:[
-      {t:"Talking through a whole film in a cinema", b:0, why:"It breaks a folkway and draws angry looks, but no law forbids it."},
+      {t:"Talking through a whole film in a cinema", b:0, why:"Talking through a film breaks a folkway and draws angry looks, but no law forbids it."},
       {t:"Taking money from a colleague’s wallet", b:1, why:"Theft breaks a formal law that the state can punish, so it is a crime as well as deviant."},
-      {t:"Refusing to shake hands when someone offers", b:0, why:"In many places this breaks a courtesy norm. It is not against the law."},
-      {t:"Selling fake medicine online", b:1, why:"This is fraud and can harm health. Laws in almost every country forbid it."},
-      {t:"Wearing a heavy winter coat to a summer wedding", b:0, why:"Guests may stare, which is an informal sanction. No law is broken."},
-      {t:"Driving after drinking a lot of alcohol", b:1, why:"Drunk driving breaks traffic laws and is punished by the state."}
+      {t:"Refusing to shake hands when someone offers", b:0, why:"In many places people find this rude because it breaks a courtesy norm, but it isn’t against the law."},
+      {t:"Selling fake medicine online", b:1, why:"Selling fake medicine is fraud, and it can harm people’s health. Laws in almost every country forbid it."},
+      {t:"Wearing a heavy winter coat to a summer wedding", b:0, why:"Guests may stare, and that’s an informal sanction, but the person in the coat hasn’t broken any law."},
+      {t:"Driving after drinking a lot of alcohol", b:1, why:"Drunk driving breaks traffic laws, and the state punishes it."}
     ], why:"Crime is the part of deviance that breaks a formal law. Most deviance is handled informally."},
     {id:"e2u3-l1-x1", after:2, type:"sort", q:"Sort each sanction into the right box.", buckets:["Positive and informal","Positive and formal","Negative and informal","Negative and formal"], items:[
-      {t:"Lucía’s classmates applaud after her presentation.", b:0, why:"Applause is a reward (positive) given in everyday interaction. No official rule is behind it (informal)."},
-      {t:"Oluwaseun receives a community award from the city council.", b:1, why:"An award from an official body, following its procedures, is a formal reward."},
-      {t:"Fatima’s aunt frowns when Fatima checks her phone during a family meal.", b:2, why:"A frown is disapproval (negative) in face-to-face interaction (informal)."},
-      {t:"A football club bans a fan from its stadium for throwing objects.", b:3, why:"A ban issued by an organization under its official rules is a formal punishment."},
-      {t:"Mei’s manager writes a formal warning into her personnel file.", b:3, why:"It is recorded under the employer’s official procedures, so it is formal. It punishes, so it is negative."},
-      {t:"Sione’s friends tease him for wearing the “wrong” team shirt.", b:2, why:"Teasing is an informal punishment for breaking the group’s expectations."},
-      {t:"Ana gets a scholarship for her exam results.", b:1, why:"A scholarship is an official reward given under set rules."},
-      {t:"A stranger smiles and nods when Kenji gives up his seat.", b:0, why:"A smile is an informal reward for following a courtesy norm."}
-    ], why:"Two questions sort any sanction: Is it a reward or a punishment? Is there an official rule and an official body behind it?"},
+      {t:"Lucía’s classmates applaud after her presentation.", b:0, why:"Applause is a reward, so it’s positive. The classmates clap on their own, without an official rule, so it’s informal."},
+      {t:"Oluwaseun receives a community award from the city council.", b:1, why:"The city council is an official body and follows set procedures, so its award is a formal reward."},
+      {t:"Fatima’s aunt frowns when Fatima checks her phone during a family meal.", b:2, why:"The aunt’s frown shows disapproval, so it’s negative. She does it face to face, without any official rule, so it’s informal."},
+      {t:"A football club bans a fan from its stadium for throwing objects.", b:3, why:"The club is an organization using its official rules, so the ban is a formal punishment."},
+      {t:"Mei’s manager writes a formal warning into her personnel file.", b:3, why:"The warning is recorded under the employer’s official procedures, so it’s formal. It’s a punishment, so it’s negative."},
+      {t:"Sione’s friends tease him for wearing the “wrong” team shirt.", b:2, why:"His friends are punishing him informally for breaking the group’s expectations."},
+      {t:"Ana gets a scholarship for her exam results.", b:1, why:"A scholarship is an official reward that’s given under set rules."},
+      {t:"A stranger smiles and nods when Kenji gives up his seat.", b:0, why:"The stranger’s smile is an informal reward for following a courtesy norm."}
+    ], why:"You can sort any sanction with two questions. Is it a reward or a punishment? Is there an official rule and an official body behind it?"},
     {id:"e2u3-l1-x10", after:3, type:"mcq", q:"In one country, a health group campaigns for years against smoking in bars. A law then bans it, and within ten years most people see smoking in a bar as unacceptable. What does this show?", options:[
-      {t:"Norms can change, and campaigns and laws can move the line of what counts as deviant.", ok:true, why:"Right. The same act moved from normal to deviant. The campaigners acted as what Becker called moral entrepreneurs, and the law turned the new norm into a formal rule."},
-      {t:"Smoking in bars was always deviant; the law only made it visible.", why:"For many years smoking in bars was normal and drew no sanctions. The reaction changed over time, which is the point."},
+      {t:"Norms can change, and campaigns and laws can move the line of what counts as deviant.", ok:true, why:"Smoking in bars used to be normal, and then it became deviant. The campaigners acted as what Becker called moral entrepreneurs, and the law turned the new norm into a formal rule."},
+      {t:"Smoking in bars was always deviant; the law only made it visible.", why:"For many years smoking in bars was normal and drew no sanctions. It only became deviant when people’s reactions changed over time."},
       {t:"Only formal sanctions can change behavior.", why:"The law mattered, but so did changing attitudes. People’s informal reactions changed too, and most social control is informal."},
-      {t:"Deviance is decided by biology, not by society.", why:"Nothing biological changed. The norm and the reaction changed, which is a social process."}
+      {t:"Deviance is decided by biology, not by society.", why:"People’s biology didn’t change in those ten years. The norm and the reaction changed, and that’s a social process."}
     ]}
    ],
    apply:{intro:"Look at deviance and social control in your own surroundings. Observe behavior in public, but never record, photograph or follow anyone, and never break a rule yourself to see what happens.", tasks:[
@@ -246,29 +246,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l1-x2", after:2, type:"match", q:"Match each person to Merton’s adaptation. Assume each society holds up financial success as the main goal.", pairs:[
-      ["Amara studies at night, works two jobs and saves steadily, hoping to buy a home.","Conformity","She accepts both the goal (financial success) and the approved means (work, study, saving)."],
-      ["Dmitri wants to be rich and runs an online investment scam.","Innovation","He accepts the goal but uses illegitimate means to reach it."],
-      ["Hana has stopped hoping for a promotion but still follows every procedure exactly.","Ritualism","She has given up on the goal while sticking rigidly to the approved means."],
-      ["Tomás leaves his job and home and lives withdrawn from mainstream society, chasing neither money nor a career.","Retreatism","He has rejected both the goal and the approved means."],
-      ["Priya joins a movement that wants to replace a profit-based economy with a cooperative one.","Rebellion","She rejects the existing goals and means and works to replace them with new ones."]
-    ], why:"Merton’s question is always the same: does the person accept society’s goals, and do they accept the approved ways of reaching them?"},
+      ["Amara studies at night, works two jobs and saves steadily, hoping to buy a home.","Conformity","Amara accepts the goal (financial success) and also the approved means (work, study and saving)."],
+      ["Dmitri wants to be rich and runs an online investment scam.","Innovation","Dmitri accepts the goal of getting rich, but he uses illegitimate means to reach it."],
+      ["Hana has stopped hoping for a promotion but still follows every procedure exactly.","Ritualism","Hana has given up on the goal, but she still sticks rigidly to the approved means."],
+      ["Tomás leaves his job and home and lives withdrawn from mainstream society, chasing neither money nor a career.","Retreatism","Tomás has rejected both the goal and the approved means."],
+      ["Priya joins a movement that wants to replace a profit-based economy with a cooperative one.","Rebellion","Priya rejects the existing goals and means, and she works to replace them with new ones."]
+    ], why:"To find Merton’s adaptation, always ask two things: does the person accept society’s goals, and do they accept the approved ways of reaching them?"},
     {id:"e2u3-l6-x2", after:3, type:"mcq", q:"In an imaginary town, crime is highest in the district where rents are lowest and people move most often. When families there change, crime stays high. Which theory fits this pattern best?", options:[
-      {t:"Social disorganization theory", ok:true, why:"Right. Crime stays with the place, not with the people. The theory explains this through weak ties between neighbors, which make informal control harder."},
-      {t:"Differential association", why:"That theory is about learning from close friends. It doesn’t explain why crime stays high when the residents change."},
-      {t:"Merton’s ritualism", why:"Ritualism is a response to strain: giving up the goal but following the rules. It says nothing about districts."},
-      {t:"The power elite", why:"Mills’s idea is about who shapes the rules at the top of society, not about crime in one district."}
+      {t:"Social disorganization theory", ok:true, why:"Crime stays high in this district even when different people live there, so it seems to belong to the place. The theory explains this through weak ties between neighbors, which make informal control harder."},
+      {t:"Differential association", why:"Differential association is about learning from close friends. It doesn’t explain why crime stays high when the residents change."},
+      {t:"Merton’s ritualism", why:"Ritualism is a response to strain, where someone gives up the goal but still follows the rules. It doesn’t tell us anything about districts."},
+      {t:"The power elite", why:"Mills’s idea of the power elite is about who shapes the rules at the top of society, not about crime in one district."}
     ]},
     {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Compare two cases: a store worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
-      {t:"Conflict theory", ok:true, why:"Right. Conflict theorists ask whose acts become crimes and whose crimes are punished hardest. This is the white-collar crime question Sutherland raised."},
+      {t:"Conflict theory", ok:true, why:"Conflict theorists ask whose acts become crimes and whose crimes are punished hardest. Sutherland raised the same question about white-collar crime."},
       {t:"Control theory", why:"Control theory asks why people follow rules. It doesn’t focus on unequal punishment."},
       {t:"Strain theory", why:"Strain theory explains why people might break rules to reach a goal. It doesn’t ask why punishments differ."},
-      {t:"Differential association", why:"That theory explains how deviance is learned, not how the justice system treats different groups."}
+      {t:"Differential association", why:"Differential association explains how people learn deviance, not how the justice system treats different groups."}
     ]},
     {id:"e2u3-l6-x1", after:5, type:"mcq", q:"Which question is Hirschi’s control theory built around?", options:[
-      {t:"Why do most people follow the rules?", ok:true, why:"Right. Hirschi turned the usual question around. His answer is social bonds: attachment, commitment, involvement and belief."},
-      {t:"Why do societies promote goals that not everyone can reach?", why:"That is Merton’s strain theory, a functionalist idea."},
-      {t:"Who writes the laws, and whose interests do they protect?", why:"That is the conflict lens."},
-      {t:"How does crime spread when neighbors move away often?", why:"That is social disorganization theory, from the Chicago school."}
+      {t:"Why do most people follow the rules?", ok:true, why:"Hirschi turned the usual question around and asked why people don’t break the rules. His answer is social bonds: attachment, commitment, involvement and belief."},
+      {t:"Why do societies promote goals that not everyone can reach?", why:"Merton’s strain theory asks this question. It’s a functionalist idea."},
+      {t:"Who writes the laws, and whose interests do they protect?", why:"Conflict theorists ask this question."},
+      {t:"How does crime spread when neighbors move away often?", why:"Social disorganization theory, from the Chicago school, asks this question."}
     ]}
    ],
    apply:{intro:"Use the three lenses on something you can find in the news or in your own town.", tasks:[
@@ -361,31 +361,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l1-x4", after:1, type:"order", q:"Put the labeling process in order, from the first act to secondary deviance.", items:[
-      {t:"A young person breaks a rule once (primary deviance).", why:"Everything starts with an act that, on its own, hasn’t changed how the person sees themselves."},
-      {t:"Others react and apply a label such as “troublemaker”.", why:"Labeling theory says the reaction, not the act, is the turning point."},
-      {t:"The label brings stigma: some doors close and some people keep their distance.", why:"Stigma follows the label and changes the person’s opportunities and company."},
-      {t:"The person begins to accept the label as part of who they are.", why:"The self-concept shifts in response to how others treat them."},
-      {t:"Further rule-breaking follows that fits the new identity (secondary deviance).", why:"Secondary deviance comes last. It follows from the adopted identity, which seems to confirm the original label."}
+      {t:"A young person breaks a rule once (primary deviance).", why:"The process starts with one act, which hasn’t yet changed how the person sees themselves."},
+      {t:"Others react and apply a label such as “troublemaker”.", why:"Labeling theory says that the turning point is how others react, not the act itself."},
+      {t:"The label brings stigma: some doors close and some people keep their distance.", why:"Once someone has the label, stigma follows. It changes which opportunities they get and who spends time with them."},
+      {t:"The person begins to accept the label as part of who they are.", why:"The person’s self-concept shifts in response to how others treat them."},
+      {t:"Further rule-breaking follows that fits the new identity (secondary deviance).", why:"Secondary deviance comes last because it follows from the identity the person has adopted. It then seems to confirm the original label."}
     ]},
     {id:"e2u3-l1-x3", after:1, type:"sort", q:"A teenager is caught shoplifting. Which theoretical lens does each explanation come from?", buckets:["Functionalist","Conflict","Interactionist"], items:[
-      {t:"The store’s public prosecution reminds the whole community where the line is.", b:0, why:"Showing everyone the limits of acceptable behavior is one of Durkheim’s functions of deviance."},
-      {t:"She learned it from friends who treat shoplifting as a harmless game.", b:2, why:"Learning deviance from close friends and family is Sutherland’s differential association. It is an interactionist theory."},
-      {t:"Shoplifting by poor teenagers is policed more heavily than tax evasion by wealthy people.", b:1, why:"Asking who is policed and who benefits is the conflict lens."},
-      {t:"She wants the same brands everyone is told to own but can’t afford them.", b:0, why:"A gap between society’s goals and the means to reach them is Merton’s strain theory, part of the functionalist family."},
-      {t:"After being called “a thief” at school, she starts to see herself as one.", b:2, why:"A label that changes self-concept is labeling theory (secondary deviance). It is an interactionist idea."},
-      {t:"Laws protecting property were written mainly by and for those who own the most property.", b:1, why:"Linking law to the interests of the powerful is the conflict perspective."}
-    ], why:"The same act can be explained at three levels. One is society’s needs (functionalist). Another is power and inequality (conflict). The third is everyday learning and labels (interactionist)."},
+      {t:"The store’s public prosecution reminds the whole community where the line is.", b:0, why:"Durkheim said that deviance has functions, and one of them is to show everyone the limits of acceptable behavior."},
+      {t:"She learned it from friends who treat shoplifting as a harmless game.", b:2, why:"Sutherland’s differential association says that people learn deviance from close friends and family. It’s an interactionist theory."},
+      {t:"Shoplifting by poor teenagers is policed more heavily than tax evasion by wealthy people.", b:1, why:"The conflict lens asks who is policed and who benefits."},
+      {t:"She wants the same brands everyone is told to own but can’t afford them.", b:0, why:"She has the goal that society gives her but not the means to reach it. Merton’s strain theory describes this gap, and it’s part of the functionalist family."},
+      {t:"After being called “a thief” at school, she starts to see herself as one.", b:2, why:"Labeling theory says that a label can change someone’s self-concept and lead to secondary deviance. It’s an interactionist idea."},
+      {t:"Laws protecting property were written mainly by and for those who own the most property.", b:1, why:"The conflict perspective links the law to the interests of powerful people."}
+    ], why:"You can explain the same act at three levels. Functionalists look at society’s needs, conflict theorists look at power and inequality, and interactionists look at everyday learning and labels."},
     {id:"e2u3-l7-x1", after:2, type:"mcq", q:"Dmitri is a nurse, a father and a keen chess player. Ten years ago he was convicted of a minor offense. At a new job, a colleague finds out, and soon everyone refers to him as “the one with a record”. Which concept fits best?", options:[
-      {t:"His record has become a master status.", ok:true, why:"Right. One status, the record, overshadows his other statuses as nurse, father and chess player. Goffman would also call the record a stigma."},
-      {t:"This is primary deviance.", why:"Primary deviance is a rule-breaking act that leaves self-image unchanged. Here the question is about how others see him, not about an act."},
-      {t:"This is a formal positive sanction.", why:"Nothing here is a reward, and the colleagues’ talk is informal."},
+      {t:"His record has become a master status.", ok:true, why:"Dmitri is also a nurse, a father and a chess player, but his record now overshadows those statuses. Goffman would also call the record a stigma."},
+      {t:"This is primary deviance.", why:"Primary deviance is a rule-breaking act that leaves a person’s self-image unchanged. This question is about how others see Dmitri, not about an act."},
+      {t:"This is a formal positive sanction.", why:"Dmitri isn’t being rewarded, and his colleagues’ talk is informal."},
       {t:"This is strain theory.", why:"Strain theory explains rule-breaking through a gap between goals and means. It doesn’t describe how a label takes over someone’s identity."}
     ]},
     {id:"e2u3-l7-x2", after:3, type:"mcq", q:"Suppose a city sends more police patrols to the areas with the most recorded crime. A year later, recorded crime has risen in those areas and fallen elsewhere. What is the most careful conclusion?", options:[
-      {t:"Part of the change may come from where police looked, so records alone can’t show it.", ok:true, why:"Right. The records can’t show on their own whether real crime changed. More patrols find more offenses. This is the feedback loop: the records can confirm where police already were, as well as where crime is."},
-      {t:"Crime moved into those areas from the rest of the city, and the new records prove it.", why:"The records count offenses that police found or were told about. Sending more police somewhere changes what is found."},
-      {t:"The patrols failed, because crime went up.", why:"Recorded crime may rise simply because more offenses are found. That doesn’t show real crime rose."},
-      {t:"Records are useless, so nothing can be learned.", why:"Too strong. Records are useful when they are checked against other sources, such as victim surveys."}
+      {t:"Part of the change may come from where police looked, so records alone can’t show it.", ok:true, why:"More patrols find more offenses, so the records can’t show on their own whether real crime changed. In this feedback loop, the records can confirm where police already were, as well as where crime is."},
+      {t:"Crime moved into those areas from the rest of the city, and the new records prove it.", why:"The records count offenses that police found or were told about. If you send more police somewhere, you change what is found."},
+      {t:"The patrols failed, because crime went up.", why:"Recorded crime may rise just because police find more offenses. That doesn’t show that real crime rose."},
+      {t:"Records are useless, so nothing can be learned.", why:"This goes too far. Records are useful when you check them against other sources, such as victim surveys."}
     ]},
     {id:"e2u3-l1-x8", after:4, type:"explain", q:"A 14-year-old is caught shoplifting once. Using labeling theory, explain how this could lead to more deviance, and why the reaction may matter more than the first act.", size:"3–4 sentences", model:"Labeling theory, from Edwin Lemert, separates primary from secondary deviance. The first theft may be primary deviance: the teenager still sees themselves as an ordinary student. Then the school, police or neighbors may label them a ‘thief’. Others may treat them with suspicion and close doors, and the teenager may start to see themselves that way. That is secondary deviance. The label can become a master status that overshadows everything else. So the reaction can start a loop that produces more of the behavior it condemns.", points:["Describes the first act as primary deviance that leaves self-image unchanged", "Explains how a label changes how others treat the person", "Explains how the label can change the person’s self-image (secondary deviance)", "Mentions master status or the loop that produces more deviance"]}
    ],
@@ -488,39 +488,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l8-x1", after:0, type:"mcq", q:"Which of these would a national victim survey of households be **least** able to measure?", options:[
-      {t:"Murders", ok:true, why:"Right. A victim survey asks people what happened to them. A murder victim can’t answer, so surveys rely on police and health records for murder."},
-      {t:"Thefts that were never reported to the police", why:"Victim surveys are designed to catch these. That is their main strength."},
-      {t:"Burglaries of people’s homes", why:"Households can report burglaries in a survey, whether or not they told the police."},
-      {t:"Assaults that the victim was too afraid to report", why:"A confidential survey can capture these. They are part of the dark figure that police records miss."}
+      {t:"Murders", ok:true, why:"A victim survey asks people what happened to them, and a murder victim can’t answer. Researchers use police and health records for murder instead."},
+      {t:"Thefts that were never reported to the police", why:"Victim surveys are designed to catch unreported thefts like these. That is their main strength."},
+      {t:"Burglaries of people’s homes", why:"People can report burglaries in a survey, whether or not they told the police."},
+      {t:"Assaults that the victim was too afraid to report", why:"A confidential survey can capture these assaults. They’re part of the dark figure that police records miss."}
     ]},
-    {id:"e2u3-l1-x5", after:1, type:"number", q:"A city of 240,000 people recorded 1,800 burglaries last year. What is the burglary rate **per 100,000 people**? Type the number only: the unit is already beside the box.", answer:750, tol:0.5, unit:"per 100,000", why:"Rate = count ÷ population × 100,000 = 1,800 ÷ 240,000 × 100,000 = 0.0075 × 100,000 = **750 per 100,000**. Rates let you compare places of different sizes.", wrongs:[
-      {v:7.5, tol:0.05, why:"That’s the rate **per 1,000** people (0.0075 × 1,000). The question asks per 100,000, so multiply by 100,000 instead."},
-      {v:0.75, tol:0.005, why:"That’s the rate per 100 people (a percentage). Multiply 0.0075 by 100,000, not by 100."},
-      {v:0.0075, tol:0.0001, why:"You divided correctly but stopped there. That’s burglaries per person. Multiply by 100,000 to get the rate per 100,000."},
+    {id:"e2u3-l1-x5", after:1, type:"number", q:"A city of 240,000 people recorded 1,800 burglaries last year. What is the burglary rate **per 100,000 people**? Type the number only: the unit is already beside the box.", answer:750, tol:0.5, unit:"per 100,000", why:"Divide the count by the population, then multiply by 100,000: 1,800 ÷ 240,000 × 100,000 = 0.0075 × 100,000 = **750 per 100,000**. With rates, you can compare places of different sizes.", wrongs:[
+      {v:7.5, tol:0.05, why:"You found the rate **per 1,000** people (0.0075 × 1,000). The question asks for the rate per 100,000, so multiply by 100,000 instead."},
+      {v:0.75, tol:0.005, why:"You found the rate per 100 people, which is a percentage. Multiply 0.0075 by 100,000, not by 100."},
+      {v:0.0075, tol:0.0001, why:"You divided correctly, but then you stopped. Your answer is the number of burglaries per person. Multiply it by 100,000 to get the rate per 100,000."},
       {v:133.33, tol:0.5, why:"You divided the population by the count (240,000 ÷ 1,800). Divide the count by the population, then multiply by 100,000."}
     ], hint2:"Divide burglaries by population, then multiply by 100,000."},
-    {id:"e2u3-l8-x2", after:2, type:"number", q:"Recorded frauds in a city rose from 2,400 one year to 3,000 the next, the year an online reporting form started. By what percentage did **recorded** frauds rise?", answer:25, tol:0.1, unit:"%", why:"(3,000 − 2,400) ÷ 2,400 = 600 ÷ 2,400 = 0.25 = **25%**. Remember that this is a rise in recorded frauds. The new online form may explain part or all of it.", wrongs:[
-      {v:20, tol:0.1, why:"You divided by the new figure (600 ÷ 3,000). A percentage change divides by the starting value: 600 ÷ 2,400."},
-      {v:600, tol:0.5, why:"That is the rise in the count. Divide it by the starting count to get a percentage."},
-      {v:125, tol:0.1, why:"That is the new figure as a percentage of the old one (3,000 ÷ 2,400). The rise is 125% − 100% = 25%."}
+    {id:"e2u3-l8-x2", after:2, type:"number", q:"Recorded frauds in a city rose from 2,400 one year to 3,000 the next, the year an online reporting form started. By what percentage did **recorded** frauds rise?", answer:25, tol:0.1, unit:"%", why:"Divide the rise by the starting figure: (3,000 − 2,400) ÷ 2,400 = 600 ÷ 2,400 = 0.25 = **25%**. Remember that only recorded frauds rose by this much. The new online form may explain part or all of it.", wrongs:[
+      {v:20, tol:0.1, why:"You divided by the new figure (600 ÷ 3,000). For a percentage change, divide by the starting value: 600 ÷ 2,400."},
+      {v:600, tol:0.5, why:"You found how many more frauds were recorded. Divide that by the starting count to get a percentage."},
+      {v:125, tol:0.1, why:"You worked out the new figure as a percentage of the old one (3,000 ÷ 2,400). The rise is 125% − 100% = 25%."}
     ], hint2:"Subtract the old count from the new one, then divide by the old count."},
     {id:"e2u3-l1-x6", after:3, type:"spot", q:"Imagine this local news story about crime figures. Tap every claim that is **not supported** by the evidence given.", ask:"is an unsupported or misleading claim", parts:[
       "“",
-      {t:"Police in Port Ellis recorded 6,000 offenses this year, up from 5,000 last year.", flag:false, why:"This is a plain description of the recorded counts. Reporting it is fine."},
+      {t:"Police in Port Ellis recorded 6,000 offenses this year, up from 5,000 last year.", flag:false, why:"This sentence just reports the recorded counts, so it’s fine."},
       " ",
-      {t:"That 20% jump proves residents are now more likely to be victims of crime.", flag:true, why:"Counts aren’t rates. With the population growing from 50,000 to 62,500, the recorded rate actually **fell**, from 100 to 96 offenses per 1,000 residents."},
+      {t:"That 20% jump proves residents are now more likely to be victims of crime.", flag:true, why:"These are counts, not rates. The population grew from 50,000 to 62,500, so the recorded rate actually **fell**, from 100 to 96 offenses per 1,000 residents."},
       " ",
-      {t:"The town’s population grew from 50,000 to 62,500 over the same period.", flag:false, why:"Useful context. It’s exactly what you need to turn counts into rates."},
+      {t:"The town’s population grew from 50,000 to 62,500 over the same period.", flag:false, why:"The population figures are useful, because you need them to turn counts into rates."},
       " ",
-      {t:"Police also launched an online form that makes reporting minor thefts easier.", flag:false, why:"A relevant fact, fairly reported. It’s a reason for caution: easier reporting can raise recorded crime even if real crime doesn’t change."},
+      {t:"Police also launched an online form that makes reporting minor thefts easier.", flag:false, why:"This fact is relevant and fairly reported. It’s also a reason to be careful: when reporting gets easier, recorded crime can rise even if real crime doesn’t change."},
       " ",
-      {t:"Because recorded crime always matches real crime, no other data is needed.", flag:true, why:"Recorded crime only includes offenses that are reported and recorded. The dark figure of crime means victim surveys are needed to check trends."},
+      {t:"Because recorded crime always matches real crime, no other data is needed.", flag:true, why:"Recorded crime only includes offenses that are reported and recorded. Some crime stays hidden (the dark figure of crime), so you need victim surveys to check trends."},
       " ",
-      {t:"The regional victim survey will be published next month.", flag:false, why:"Victim surveys capture crimes not reported to police. Mentioning it is sound."},
+      {t:"The regional victim survey will be published next month.", flag:false, why:"Victim surveys capture crimes that people didn’t report to the police, so it makes sense to mention this one."},
       " ",
-      {t:"The mayor says newcomers must be to blame for the rise.", flag:true, why:"Nothing in the figures shows who committed any offense, and the rate fell. Blaming a group without evidence is scapegoating, not analysis."},
+      {t:"The mayor says newcomers must be to blame for the rise.", flag:true, why:"The figures don’t show who committed any offense, and the rate actually fell. Blaming a group without evidence is scapegoating, not analysis."},
       "”"
-    ], why:"Good crime reporting gives rates, says what was counted, and notes changes in how it was counted."}
+    ], why:"Good crime reporting gives rates. It also says what was counted and mentions any changes in how it was counted."}
    ],
    apply:{intro:"Look at real crime figures from your own country, or any country you are interested in.", tasks:[
      {t:"Read one official crime statistic properly", how:["Find a crime figure from your country’s national statistics office or justice ministry (search for “crime statistics” with your country’s name).","Note whether it comes from police records or a victim survey.","Check whether it’s a count or a rate, and what period it covers.","Look for a note about changes in recording rules or definitions."], write:"The figure, its source, count or rate, police-recorded or survey, and one reason it might not show the full picture…"},
@@ -614,31 +614,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l2-x6", after:1, type:"mcq", q:"Which of these are examples of **wealth** rather than income? Choose all that apply.", options:[
-      {t:"A plot of farmland inherited from a grandparent", ok:true, why:"Land is an asset someone owns: part of wealth."},
-      {t:"Shares in a company", ok:true, why:"Shares are owned assets, so they count toward wealth (the dividends they pay are income)."},
-      {t:"A monthly pension payment", why:"A payment that arrives over time is income, a flow."},
-      {t:"Savings in a bank account", ok:true, why:"Money held now is part of wealth (the interest it earns is income)."},
-      {t:"An hourly wage", why:"Wages are income: money coming in for work."}
-    ], why:"Income is a flow over time; wealth is the net value of what you own at one moment."},
-    {id:"e2u3-l2-x2", after:1, type:"number", q:"Kenji owns a house worth 250,000, savings of 15,000 and a car worth 10,000. He owes 190,000 on his mortgage and 25,000 on a business loan. His salary is 48,000 a year. What is his **wealth** (net worth)?", answer:60000, tol:1, unit:"", why:"Wealth = assets − debts. Assets: 250,000 + 15,000 + 10,000 = 275,000. Debts: 190,000 + 25,000 = 215,000. Wealth = 275,000 − 215,000 = **60,000**. His salary is income, a separate measure, so it isn’t part of the calculation.", wrongs:[
-      {v:275000, tol:1, why:"That’s his total assets. Wealth is net worth: subtract what he owes (215,000)."},
-      {v:108000, tol:1, why:"You added his salary (48,000). Salary is income, a flow, not something he owns. Leave it out."},
+      {t:"A plot of farmland inherited from a grandparent", ok:true, why:"Land is an asset that someone owns, so it’s part of their wealth."},
+      {t:"Shares in a company", ok:true, why:"Shares are assets that you own, so they count toward wealth. The dividends they pay are income."},
+      {t:"A monthly pension payment", why:"A pension payment arrives every month, so it’s a flow of money over time. That makes it income."},
+      {t:"Savings in a bank account", ok:true, why:"Savings are money you have now, so they’re part of your wealth. The interest they earn is income."},
+      {t:"An hourly wage", why:"A wage is income, because it’s money coming in for work."}
+    ], why:"Income is money that flows in over time. Wealth is the net value of what you own at one moment."},
+    {id:"e2u3-l2-x2", after:1, type:"number", q:"Kenji owns a house worth 250,000, savings of 15,000 and a car worth 10,000. He owes 190,000 on his mortgage and 25,000 on a business loan. His salary is 48,000 a year. What is his **wealth** (net worth)?", answer:60000, tol:1, unit:"", why:"Wealth is assets minus debts. His assets are 250,000 + 15,000 + 10,000 = 275,000. His debts are 190,000 + 25,000 = 215,000. So his wealth is 275,000 − 215,000 = **60,000**. His salary is income, a separate measure, so it isn’t part of the calculation.", wrongs:[
+      {v:275000, tol:1, why:"You found his total assets. Wealth is net worth, so subtract what he owes (215,000)."},
+      {v:108000, tol:1, why:"You added his salary (48,000). A salary is income, a flow of money, and not something he owns, so leave it out."},
       {v:85000, tol:1, why:"You subtracted only the mortgage. Subtract the business loan too."},
       {v:490000, tol:1, why:"You added the debts to the assets. Debts reduce wealth, so subtract them: 275,000 − 215,000."}
     ], hint2:"Add everything he owns, then subtract everything he owes. Leave the salary out."},
     {id:"e2u3-l2-x1", after:3, type:"sort", q:"Does each feature belong to a caste system or a class system?", buckets:["Caste system","Class system"], items:[
-      {t:"Your position is fixed at birth and lasts for life.", b:0, why:"A closed system, where position comes from birth (ascribed status), is the defining feature of caste."},
-      {t:"Marrying someone from a different group is possible and fairly common.", b:1, why:"Marrying outside your own group is possible in class systems; caste systems require marriage within the group."},
-      {t:"Your occupation is expected to follow your family’s hereditary group.", b:0, why:"Linking occupation to birth group is a caste feature."},
-      {t:"A child of factory workers can become a lawyer, though it may be harder for her.", b:1, why:"Movement between layers is possible in a class system, even if unequal."},
-      {t:"Rules about purity limit contact between groups.", b:0, why:"Ideas of ritual purity have been used to justify caste boundaries."},
-      {t:"Position depends partly on education and achievement.", b:1, why:"Class systems mix status you are born into (ascribed) with status you earn (achieved)."}
-    ], why:"The key question is openness: can people move between layers, and marry between them?"},
+      {t:"Your position is fixed at birth and lasts for life.", b:0, why:"Caste is a closed system: people get their position from birth (ascribed status) and keep it. This is the defining feature of caste."},
+      {t:"Marrying someone from a different group is possible and fairly common.", b:1, why:"In a class system, people can marry outside their own group. Caste systems require marriage within the group."},
+      {t:"Your occupation is expected to follow your family’s hereditary group.", b:0, why:"In a caste system, the group you’re born into is linked to the work you’re expected to do."},
+      {t:"A child of factory workers can become a lawyer, though it may be harder for her.", b:1, why:"In a class system, people can move between layers, even if the chances are unequal."},
+      {t:"Rules about purity limit contact between groups.", b:0, why:"People have used ideas of ritual purity to justify the boundaries between castes."},
+      {t:"Position depends partly on education and achievement.", b:1, why:"Class systems mix status that you’re born into (ascribed) with status that you earn (achieved)."}
+    ], why:"To tell the two apart, ask how open the system is. Can people move between layers, and can they marry between them?"},
     {id:"e2u3-l2-x4", after:4, type:"mcq", q:"Priya has a master’s degree, works as a delivery rider and earns a low income. Which concept best describes her position?", options:[
-      {t:"Low status consistency: she ranks high on education but low on occupation and income.", ok:true, why:"Right. Status consistency asks whether a person ranks at a similar level across factors. Hers are mismatched."},
-      {t:"Downward intergenerational mobility.", why:"That would compare her to her parents. Nothing here tells us about them."},
-      {t:"A caste system.", why:"Nothing suggests her position is fixed at birth. A mismatch between education and job is a class-system phenomenon."},
-      {t:"Conspicuous consumption.", why:"That means buying visible goods to show status, which isn’t described here."}
+      {t:"Low status consistency: she ranks high on education but low on occupation and income.", ok:true, why:"Status consistency asks whether a person ranks at a similar level on each factor. Priya ranks high on education but low on occupation and income, so her ranks don’t match."},
+      {t:"Downward intergenerational mobility.", why:"For this, we’d have to compare Priya to her parents, and the question doesn’t tell us about them."},
+      {t:"A caste system.", why:"The question doesn’t suggest that Priya’s position is fixed at birth. A mismatch between education and job is something you see in class systems."},
+      {t:"Conspicuous consumption.", why:"Conspicuous consumption means buying visible goods to show your status. The question doesn’t mention Priya buying anything like that."}
     ]}
    ],
    apply:{intro:"Apply these ideas to your own world. Keep personal and family details private: these notes are for you.", tasks:[
@@ -753,31 +753,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l2-x3", after:1, type:"match", q:"Match each situation to the type of social mobility it shows best.", pairs:[
-      ["Oluwaseun’s parents were market traders; he is now a software engineer.","Intergenerational mobility","The comparison is between generations: parents’ position versus the child’s."],
-      ["Ana started as a cleaner at a hotel and, over 20 years, became its general manager.","Intragenerational mobility","The change happens within one person’s working life."],
-      ["When a country industrializes fast, millions of rural families move into factory and office work.","Structural mobility","Whole groups move because the structure of the economy changed, not because of individual effort alone."],
-      ["After the mine closes, a skilled miner in his fifties ends up in lower-paid, insecure work.","Downward intragenerational mobility","He moves down within his own lifetime. (The mine closure also has a structural cause, which is worth noticing.)"]
+      ["Oluwaseun’s parents were market traders; he is now a software engineer.","Intergenerational mobility","Oluwaseun’s position is compared with his parents’ position, so this is mobility between generations."],
+      ["Ana started as a cleaner at a hotel and, over 20 years, became its general manager.","Intragenerational mobility","Ana moved up within her own working life."],
+      ["When a country industrializes fast, millions of rural families move into factory and office work.","Structural mobility","Whole groups moved because the structure of the economy changed, not because of individual effort alone."],
+      ["After the mine closes, a skilled miner in his fifties ends up in lower-paid, insecure work.","Downward intragenerational mobility","The miner moves down within his own lifetime. It’s worth noticing that the mine closing is also a structural cause."]
     ]},
     {id:"e2u3-l2-x7", after:2, type:"spot", q:"A magazine column argues about fairness. Tap every claim that is **not supported** or doesn’t follow from the evidence.", ask:"is an unsupported or faulty claim", parts:[
-      {t:"Our new chief executive grew up in a poor neighborhood and worked her way to the top.", flag:false, why:"A factual story about one person. Nothing wrong with reporting it."},
+      {t:"Our new chief executive grew up in a poor neighborhood and worked her way to the top.", flag:false, why:"This is a factual story about one person, and it’s fine to report it."},
       " ",
-      {t:"Her story proves our country is a meritocracy where anyone can succeed.", flag:true, why:"One case can’t show what is typical. Mobility is measured across whole populations, and no society is a pure meritocracy."},
+      {t:"Her story proves our country is a meritocracy where anyone can succeed.", flag:true, why:"One case can’t show what is typical. Researchers measure mobility across whole populations, and no society is a pure meritocracy."},
       " ",
-      {t:"Over the last 40 years, the share of office jobs in the economy has roughly doubled.", flag:false, why:"A relevant structural fact (assume it’s from official statistics). It actually points to structural mobility."},
+      {t:"Over the last 40 years, the share of office jobs in the economy has roughly doubled.", flag:false, why:"This is a relevant fact about the economy’s structure (assume it’s from official statistics). It actually points to structural mobility."},
       " ",
-      {t:"So everyone who moved into office work did it purely through personal effort.", flag:true, why:"Suppose the number of office jobs doubles. Many people then move up because the structure changed. That is structural mobility, not effort alone."},
+      {t:"So everyone who moved into office work did it purely through personal effort.", flag:true, why:"If the number of office jobs doubles, many people move up because the structure changed. That is structural mobility, not effort alone."},
       " ",
-      {t:"Official data show children of high earners are far more likely to become high earners themselves.", flag:false, why:"This is a fair statement of intergenerational evidence. It is the kind of data that mobility research uses."},
+      {t:"Official data show children of high earners are far more likely to become high earners themselves.", flag:false, why:"This is a fair statement about children and their parents’ position. Mobility researchers use this kind of data."},
       " ",
-      {t:"That just shows talent is inherited, so no other explanation is needed.", flag:true, why:"Parents also pass on wealth, schooling, contacts and expectations. Jumping to one cause ignores the rest."}
+      {t:"That just shows talent is inherited, so no other explanation is needed.", flag:true, why:"Parents also pass on wealth, schooling, contacts and expectations. The writer jumps to one cause and ignores the others."}
     ]},
     {id:"e2u3-l2-x5", after:4, type:"sort", q:"Which thinker’s view does each statement express?", buckets:["Davis and Moore","Marx","Weber"], items:[
-      {t:"Surgeons must be paid more, or too few people would endure the long training.", b:0, why:"Higher rewards for roles that matter most and are hard to fill is the Davis–Moore hypothesis."},
-      {t:"Owners profit from the labor of workers who own nothing but their ability to work.", b:1, why:"The split between owners of the means of production and workers is Marx’s core idea."},
-      {t:"A poorly paid religious leader can still have great social honor.", b:2, why:"Separating status (honor) from class (economic position) is Weber’s contribution."},
-      {t:"Inequality motivates people to fill the most important positions.", b:0, why:"This is the functional argument that stratification benefits society."},
-      {t:"Power, wealth and prestige are three different dimensions of ranking.", b:2, why:"Class, status and party are Weber’s three dimensions."},
-      {t:"Workers will one day become conscious of their shared interests and change the system.", b:1, why:"Class consciousness leading to change is Marx’s prediction."}
+      {t:"Surgeons must be paid more, or too few people would endure the long training.", b:0, why:"The Davis–Moore hypothesis says that roles get higher rewards when they matter most and are hard to fill."},
+      {t:"Owners profit from the labor of workers who own nothing but their ability to work.", b:1, why:"Marx’s core idea is the split between workers and the people who own the means of production."},
+      {t:"A poorly paid religious leader can still have great social honor.", b:2, why:"Weber separated status (honor) from class (economic position), so a poor person can still have high status."},
+      {t:"Inequality motivates people to fill the most important positions.", b:0, why:"Davis and Moore made this functional argument, which says that stratification benefits society."},
+      {t:"Power, wealth and prestige are three different dimensions of ranking.", b:2, why:"Weber named three dimensions of ranking: class, status and party."},
+      {t:"Workers will one day become conscious of their shared interests and change the system.", b:1, why:"Marx predicted that workers would develop class consciousness, and that this would lead to change."}
     ]},
     {id:"e2u3-l2-x8", after:5, type:"explain", q:"A surgeon earns many times more than a care worker. Explain how Davis and Moore’s functionalist argument would justify this difference, and how Melvin Tumin replied.", size:"3–4 sentences", model:"Kingsley Davis and Wilbert Moore (1945), in a functionalist argument, said that jobs which are important and need rare talent and long training must pay more. Otherwise not enough people would take them on, so inequality helps fill vital roles such as surgery. Melvin Tumin (1953) replied that stratification itself blocks talented people from poorer backgrounds, who may not afford the long training, so rewards don’t simply follow talent. He also argued that it is hard to measure how important a job is, so high pay doesn’t prove importance.", points:["States that Davis and Moore link high pay to important jobs needing rare talent and long training", "Identifies it as a functionalist argument that inequality fills vital roles", "Gives Tumin’s point that stratification blocks talented people from poorer backgrounds", "Mentions Tumin’s point that a job’s importance is hard to measure"]}
    ],
@@ -898,36 +898,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l3-x4", after:1, type:"mcq", q:"In the World Bank classification for fiscal year 2027, a country’s GNI per capita is US$3,900. Which group is it in?", options:[
-      {t:"Lower-middle income", ok:true, why:"Right. Lower-middle income runs from $1,176 to $4,635, and $3,900 is in that range."},
-      {t:"Low income", why:"Low income is $1,175 or less. $3,900 is well above that."},
-      {t:"Upper-middle income", why:"Upper-middle income starts at $4,636. $3,900 is below it."},
+      {t:"Lower-middle income", ok:true, why:"Lower-middle income runs from $1,176 to $4,635, and $3,900 is in that range."},
+      {t:"Low income", why:"Low income means $1,175 or less, and $3,900 is well above that."},
+      {t:"Upper-middle income", why:"Upper-middle income starts at $4,636, so $3,900 is below it."},
       {t:"It can’t be classified without its HDI.", why:"The World Bank groups are based on GNI per capita alone. HDI is a separate UNDP measure."}
     ]},
     {id:"e2u3-l3-x3", after:4, type:"sort", q:"Is each statement about absolute poverty or relative poverty?", buckets:["Absolute (extreme) poverty","Relative poverty"], items:[
-      {t:"Living below $3.00 a day in 2021 PPP dollars.", b:0, why:"A single fixed international line is the World Bank’s measure of extreme (absolute) poverty."},
-      {t:"Having less than 60% of the national median household income.", b:1, why:"The line is set by the society’s own middle income, so it’s relative."},
-      {t:"Not having enough food to stay healthy, wherever you live.", b:0, why:"Lacking basic necessities for survival is absolute poverty."},
-      {t:"A child who can’t afford the school trip all her classmates go on.", b:1, why:"She is excluded from what is normal in her society: a mark of relative poverty."},
-      {t:"The poverty line rises as the society becomes richer.", b:1, why:"Relative lines move with typical living standards."},
-      {t:"The same line is used to compare all countries of the world.", b:0, why:"A fixed, worldwide line is the absolute approach."}
+      {t:"Living below $3.00 a day in 2021 PPP dollars.", b:0, why:"This is the World Bank’s measure of extreme (absolute) poverty: one fixed line for every country."},
+      {t:"Having less than 60% of the national median household income.", b:1, why:"This line depends on the middle income in that society, so it’s relative."},
+      {t:"Not having enough food to stay healthy, wherever you live.", b:0, why:"Someone who lacks the basic things they need to survive lives in absolute poverty, wherever they are."},
+      {t:"A child who can’t afford the school trip all her classmates go on.", b:1, why:"The girl can’t join in what is normal in her society, and that’s a mark of relative poverty."},
+      {t:"The poverty line rises as the society becomes richer.", b:1, why:"A relative poverty line moves when typical living standards change."},
+      {t:"The same line is used to compare all countries of the world.", b:0, why:"Absolute poverty is measured with one fixed line for the whole world."}
     ]},
-    {id:"e2u3-l3-x2", after:4, type:"number", q:"Sione’s household of 6 people lives on the equivalent of 495 PPP dollars a month (use 30 days). How much is that **per person per day**, in PPP dollars?", answer:2.75, tol:0.01, unit:"PPP $ per person per day", why:"Per day for the household: 495 ÷ 30 = 16.50. Per person: 16.50 ÷ 6 = **2.75**. That is below the $3.00 international poverty line, so each member counts as living in extreme poverty.", wrongs:[
-      {v:16.5, tol:0.01, why:"That’s the whole household’s income per day. Poverty lines are per person, so divide by 6."},
-      {v:82.5, tol:0.01, why:"That’s per person per month (495 ÷ 6). Divide by 30 as well to get a daily figure."},
+    {id:"e2u3-l3-x2", after:4, type:"number", q:"Sione’s household of 6 people lives on the equivalent of 495 PPP dollars a month (use 30 days). How much is that **per person per day**, in PPP dollars?", answer:2.75, tol:0.01, unit:"PPP $ per person per day", why:"First find the household’s income per day: 495 ÷ 30 = 16.50. Then divide by 6 people: 16.50 ÷ 6 = **2.75**. That is below the $3.00 international poverty line, so each member counts as living in extreme poverty.", wrongs:[
+      {v:16.5, tol:0.01, why:"You found the whole household’s income per day. Poverty lines are per person, so divide by 6."},
+      {v:82.5, tol:0.01, why:"You found the amount per person per month (495 ÷ 6). Divide by 30 as well to get a daily figure."},
       {v:0.36, tol:0.01, why:"You divided the number of people by the daily household income. Divide the income by the people: 16.50 ÷ 6."}
     ], hint2:"Divide the monthly amount by 30, then by the number of people."},
     {id:"e2u3-l3-x7", after:6, type:"spot", q:"Imagine this short news item about a country’s economy. Tap every claim that is **not supported** or is misleading.", ask:"is an unsupported or misleading claim", parts:[
-      {t:"The country’s GNI per capita rose by 8% last year, according to the national statistics office.", flag:false, why:"A clear figure with a source. Fine to report."},
+      {t:"The country’s GNI per capita rose by 8% last year, according to the national statistics office.", flag:false, why:"This is a clear figure with a source, so it’s fine to report."},
       " ",
       {t:"So every family in the country is now 8% better off.", flag:true, why:"GNI per capita is an average. It can rise while many households stay the same or get poorer."},
       " ",
-      {t:"The World Bank moved it from low income to lower-middle income this July.", flag:false, why:"A factual report of the annual reclassification, which happens every July 1."},
+      {t:"The World Bank moved it from low income to lower-middle income this July.", flag:false, why:"This just reports the yearly reclassification, which happens every July 1."},
       " ",
-      {t:"That means extreme poverty there has ended.", flag:true, why:"Income groups are about average income. A lower-middle-income country can still have many people below the $3.00 line."},
+      {t:"That means extreme poverty there has ended.", flag:true, why:"Income groups are based on average income. Many people in a lower-middle-income country can still live below the $3.00 line."},
       " ",
-      {t:"Its HDI is 0.58, in the medium human development group.", flag:false, why:"0.550–0.699 is UNDP’s medium group, so this is consistent."},
+      {t:"Its HDI is 0.58, in the medium human development group.", flag:false, why:"UNDP’s medium group runs from 0.550 to 0.699, so an HDI of 0.58 fits."},
       " ",
-      {t:"At $3 a day converted at today’s exchange rate, few people there are poor.", flag:true, why:"The international poverty line is in PPP dollars, not market exchange rates. Using exchange rates gives the wrong picture."}
+      {t:"At $3 a day converted at today’s exchange rate, few people there are poor.", flag:true, why:"The international poverty line is in PPP dollars. If you use market exchange rates instead, you get the wrong picture."}
     ]}
    ],
    apply:{intro:"Use official sources to look at your own country, or any country that interests you, in global perspective. Thresholds change every July, so note the date of each figure.", tasks:[
@@ -1044,25 +1044,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l3-x1", after:1, type:"order", q:"Put Rostow’s stages of economic growth in order, from first to last.", items:[
-      {t:"Traditional society", why:"Rostow starts with mostly farm-based economies with limited technology."},
+      {t:"Traditional society", why:"Rostow starts with economies that are mostly based on farming and have limited technology."},
       {t:"Preconditions for take-off", why:"Next, trade, infrastructure, banking and education begin to grow."},
-      {t:"Take-off", why:"Rapid growth in a few leading industries comes third."},
+      {t:"Take-off", why:"In the third stage, a few leading industries grow rapidly."},
       {t:"Drive to maturity", why:"Growth then spreads across the whole economy."},
-      {t:"Age of high mass consumption", why:"The final stage: most people can afford consumer goods."}
-    ], why:"Critics note that this ladder assumes every country follows the same path that Western countries took."},
+      {t:"Age of high mass consumption", why:"In the final stage, most people can afford consumer goods."}
+    ], why:"Critics point out that Rostow’s stages assume every country follows the same path that Western countries took."},
     {id:"e2u3-l3-x6", after:3, type:"sort", q:"Which theory would most likely offer each explanation of a country’s poverty?", buckets:["Modernization","Dependency","World-systems"], items:[
-      {t:"It needs more investment, technology and modern institutions to reach take-off.", b:0, why:"Industrializing by adopting new institutions and technology is the modernization recipe."},
-      {t:"Colonial rule set it up to export cheap raw materials, and the pattern never ended.", b:1, why:"Poverty caused by unfair ties to rich countries is the dependency argument."},
-      {t:"It is in the periphery of a single global economy but could move to the semi-periphery.", b:2, why:"Core, semi-periphery and periphery, with movement possible, is Wallerstein’s world-systems model."},
-      {t:"Traditional attitudes to saving and innovation slow its growth.", b:0, why:"Stressing cultural attitudes as a barrier is typical of modernization theory."},
-      {t:"Foreign debt and trade rules keep profits flowing out to rich nations.", b:1, why:"Outflows of wealth to rich countries through debt and trade are central to dependency theory."},
-      {t:"Some middle-ranking countries both exploit poorer ones and are exploited by richer ones.", b:2, why:"That in-between role describes the semi-periphery, a world-systems idea."}
+      {t:"It needs more investment, technology and modern institutions to reach take-off.", b:0, why:"Modernization theory says that countries industrialize by adopting new institutions and technology."},
+      {t:"Colonial rule set it up to export cheap raw materials, and the pattern never ended.", b:1, why:"Dependency theory argues that unfair ties to rich countries cause poverty."},
+      {t:"It is in the periphery of a single global economy but could move to the semi-periphery.", b:2, why:"Wallerstein’s world-systems model has a core, a semi-periphery and a periphery, and countries can move between them."},
+      {t:"Traditional attitudes to saving and innovation slow its growth.", b:0, why:"Modernization theory often sees cultural attitudes as a barrier to growth."},
+      {t:"Foreign debt and trade rules keep profits flowing out to rich nations.", b:1, why:"Dependency theory focuses on how wealth flows out to rich countries through debt and trade."},
+      {t:"Some middle-ranking countries both exploit poorer ones and are exploited by richer ones.", b:2, why:"World-systems theory calls these in-between countries the semi-periphery."}
     ]},
     {id:"e2u3-l3-x5", after:4, type:"match", q:"Match each theory to the critique most often made of it.", pairs:[
       ["Modernization theory","It treats Western countries as the model and ignores colonial history.","Critics call it ethnocentric because it assumes every country should follow the Western path from the same starting point."],
-      ["Dependency theory","It struggles to explain countries that grew rich through world trade.","Countries such as South Korea rose through deep involvement with rich economies, which is hard to square with dependency’s predictions."],
-      ["World-systems theory","It focuses so much on the world economy that culture and local choices fade from view.","Its strength (seeing the whole system) is also its weakness: it can underplay politics, culture and agency."],
-      ["Using GNI per capita alone","It hides inequality inside the country and ignores health and education.","An average income says nothing about how income is shared or how long and well people live; the HDI was designed partly to answer this."]
+      ["Dependency theory","It struggles to explain countries that grew rich through world trade.","Countries such as South Korea grew rich through close involvement with rich economies. That’s hard to explain if dependency theory is right."],
+      ["World-systems theory","It focuses so much on the world economy that culture and local choices fade from view.","World-systems theory is strong because it looks at the whole system. For the same reason, it can pay too little attention to politics, culture and people’s own choices (agency)."],
+      ["Using GNI per capita alone","It hides inequality inside the country and ignores health and education.","An average income doesn’t tell you how income is shared, or how long and how well people live. The HDI was designed partly to answer this."]
     ]},
     {id:"e2u3-l3-x8", after:5, type:"explain", q:"A country earns most of its export income from raw coffee beans and stays poor. Explain how modernization theory and dependency theory would each explain this, and give the main critique of each.", size:"4 sentences", model:"Modernization theory would say the country can develop by changing cultural values and industrializing. For example, it could build factories to process its own coffee. Critics call this ethnocentric. It treats Western countries as the model and assumes every country starts with the same resources. Dependency theory would say rich core nations keep the country dependent through colonial history, loans and trade, so the profits from coffee flow out. Its main critique is that it struggles to explain countries such as China that have risen through world trade.", points:["Gives the modernization explanation (values and industrialization)", "Gives its critique (ethnocentric, unequal starting resources)", "Gives the dependency explanation (core nations keep periphery nations dependent; profits flow out)", "Gives its critique (countries that rose through trade)"]}
    ],
@@ -1170,24 +1170,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l4-x4", after:1, type:"mcq", q:"Which statements fit the sociological view of race as a social construction? Choose all that apply.", options:[
-      {t:"The same person can be classified into different races in different countries.", ok:true, why:"Because categories are drawn by societies, they differ from place to place."},
-      {t:"Census race categories have changed over time.", ok:true, why:"Changes in official categories show that the lines are social decisions."},
-      {t:"Because race is socially constructed, it has no effects on people’s lives.", why:"Socially constructed doesn’t mean unreal. Race shapes treatment, wealth and health; biological anthropologists stress that race and racism have real effects, including on health."},
-      {t:"There is more genetic variation within self-identified racial groups than between them.", ok:true, why:"The NHGRI states this, which is why race doesn’t map neatly onto biology."},
+      {t:"The same person can be classified into different races in different countries.", ok:true, why:"Societies decide where to draw the lines between races, so the categories differ from place to place."},
+      {t:"Census race categories have changed over time.", ok:true, why:"When official categories change, it shows that people decide where the lines are."},
+      {t:"Because race is socially constructed, it has no effects on people’s lives.", why:"Something can be socially constructed and still be real. Race shapes treatment, wealth and health, and biological anthropologists stress that race and racism have real effects, including on health."},
+      {t:"There is more genetic variation within self-identified racial groups than between them.", ok:true, why:"The NHGRI says this, and it’s one reason why race doesn’t match biology neatly."},
       {t:"Racial categories are fixed by clear genetic boundaries.", why:"Human variation mostly changes little by little across geography. There are no clear genetic boundaries that match social race categories."}
     ]},
     {id:"e2u3-l4-x3", after:2, type:"mcq", q:"In a country, people of group A make up 70% of the population. Group B is 30% of the population. But group B holds most land, high office and wealth, and laws favor group B. In sociological terms, which is the minority group?", options:[
-      {t:"Group A, because it has less power and faces unequal treatment.", ok:true, why:"Right. A minority group in sociology is defined by subordination, not size. Black South Africans under apartheid are the classic example."},
-      {t:"Group B, because it is smaller.", why:"Size alone doesn’t decide it. Group B is the dominant group because it holds power and privilege."},
-      {t:"Neither, because minority status needs a group to be under 50%.", why:"Wirth’s definition is about differential and unequal treatment, not percentages."},
-      {t:"Both, because each is a minority of the world’s population.", why:"The concept is about power relations inside a society, not global head counts."}
+      {t:"Group A, because it has less power and faces unequal treatment.", ok:true, why:"In sociology, a minority group is defined by subordination, not size. Black South Africans under apartheid are the classic example."},
+      {t:"Group B, because it is smaller.", why:"Size alone doesn’t decide this. Group B holds power and privilege, so it’s the dominant group."},
+      {t:"Neither, because minority status needs a group to be under 50%.", why:"Wirth’s definition is about being treated differently and unequally, not about percentages."},
+      {t:"Both, because each is a minority of the world’s population.", why:"The concept is about power relations inside one society, not about how many people there are in the world."}
     ]},
     {id:"e2u3-l4-x2", after:4, type:"match", q:"Match each pattern of intergroup relations to an example.", pairs:[
-      ["Pluralism","A country recognizes four official languages, and the groups keep their distinct cultures with equal standing.","Distinct identities kept with equal standing is pluralism, the “salad bowl”."],
-      ["Forced assimilation","Children are taken to boarding schools and punished for speaking their own language.","Making a group abandon its culture for the dominant one, by force, is forced assimilation."],
-      ["De jure segregation","Laws decide which residential areas each racial category may live in.","Separation enforced by law is de jure segregation, as under apartheid."],
-      ["Expulsion","A government orders a whole ethnic group to leave the country within 90 days.","Forcing a group out of a territory is expulsion, as in Uganda in 1972."],
-      ["Amalgamation","Over generations, groups intermarry and a new shared national identity forms.","Blending into a new group, the “melting pot”, is amalgamation."]
+      ["Pluralism","A country recognizes four official languages, and the groups keep their distinct cultures with equal standing.","In pluralism, groups keep their distinct identities and have equal standing. It’s often called the “salad bowl”."],
+      ["Forced assimilation","Children are taken to boarding schools and punished for speaking their own language.","The children are forced to give up their own culture for the dominant one, and that’s forced assimilation."],
+      ["De jure segregation","Laws decide which residential areas each racial category may live in.","De jure segregation means that the law keeps groups apart, as it did under apartheid."],
+      ["Expulsion","A government orders a whole ethnic group to leave the country within 90 days.","Expulsion means forcing a group to leave a territory, as Uganda did in 1972."],
+      ["Amalgamation","Over generations, groups intermarry and a new shared national identity forms.","In amalgamation, groups blend into a new group. It’s often called the “melting pot”."]
     ]}
    ],
    apply:{intro:"Look at how race and ethnicity are defined where you live. Be respectful: describe categories and patterns, not individual people.", tasks:[
@@ -1295,35 +1295,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l4-x1", after:1, type:"sort", q:"Classify each example.", buckets:["Stereotype (a belief)","Prejudice (an attitude)","Discrimination (an action)","Institutional racism (a system)"], items:[
-      {t:"Believing that everyone from a certain country is good at math.", b:0, why:"A too-simple generalization about a whole group is a stereotype, even if it sounds positive."},
-      {t:"Feeling suspicious of a new colleague because of his ethnic background.", b:1, why:"A negative feeling toward someone because of their group is prejudice. No action has been taken yet."},
-      {t:"A manager who never shortlists applicants with foreign-sounding names.", b:2, why:"Treating people unequally because of their group is discrimination."},
-      {t:"A bank policy refusing loans in neighborhoods where most residents are from one ethnic group.", b:3, why:"A rule built into an organization’s routine, with unequal racial effects, is institutional racism."},
-      {t:"Assuming an older woman in a headscarf can’t speak the local language.", b:0, why:"Applying a generalization about a group to an individual is a stereotype at work."},
-      {t:"A school entrance exam held only in the dominant group’s language, in a region where many children from an ethnic minority speak another.", b:3, why:"A routine rule that puts an ethnic group at a disadvantage in a systematic way, whatever anyone intends, is institutional. Institutional racism covers racial and ethnic groups."},
-      {t:"A landlord telling a caller the apartment is taken after hearing his accent.", b:2, why:"Acting to deny someone housing because of their group is discrimination."},
-      {t:"Disliking a neighboring ethnic group without ever having met its members.", b:1, why:"An attitude formed before experience is the root meaning of prejudice (pre-judging)."}
-    ], why:"Belief, attitude, action and system are four different things, and each needs a different response."},
+      {t:"Believing that everyone from a certain country is good at math.", b:0, why:"This is a too-simple generalization about a whole group, so it’s a stereotype, even if it sounds positive."},
+      {t:"Feeling suspicious of a new colleague because of his ethnic background.", b:1, why:"Prejudice is a negative feeling toward someone because of their group. The person feels suspicious but hasn’t acted on it yet."},
+      {t:"A manager who never shortlists applicants with foreign-sounding names.", b:2, why:"The manager treats people unequally because of their group, and that’s discrimination."},
+      {t:"A bank policy refusing loans in neighborhoods where most residents are from one ethnic group.", b:3, why:"The rule is part of how the bank normally works, and it has unequal racial effects. That makes it institutional racism."},
+      {t:"Assuming an older woman in a headscarf can’t speak the local language.", b:0, why:"Someone is applying a generalization about a group to one woman, so this is a stereotype."},
+      {t:"A school entrance exam held only in the dominant group’s language, in a region where many children from an ethnic minority speak another.", b:3, why:"The exam rule is routine, and it puts an ethnic group at a disadvantage in a systematic way, whatever anyone intends. That makes it institutional. Institutional racism covers racial and ethnic groups."},
+      {t:"A landlord telling a caller the apartment is taken after hearing his accent.", b:2, why:"The landlord acts to deny someone housing because of their group, and that’s discrimination."},
+      {t:"Disliking a neighboring ethnic group without ever having met its members.", b:1, why:"The word prejudice comes from “pre-judging”: having an attitude about people before you have any experience of them."}
+    ], why:"A stereotype is a belief, prejudice is an attitude, discrimination is an action and institutional racism is a system. Each one needs a different response."},
     {id:"e2u3-l4-x6", after:3, type:"spot", q:"Imagine this blog post about a hiring study. Tap every claim that **doesn’t follow** from the study described.", ask:"doesn’t follow from the study", parts:[
-      {t:"Researchers sent 2,400 résumés to real job ads in three cities.", flag:false, why:"A clear description of the study design. Fine."},
+      {t:"Researchers sent 2,400 résumés to real job ads in three cities.", flag:false, why:"This clearly describes how the study was designed, so it’s fine."},
       " ",
-      {t:"Each pair of résumés was identical except for the applicant’s name, which signaled ethnicity.", flag:false, why:"This is what makes a field experiment powerful: the name is the only difference."},
+      {t:"Each pair of résumés was identical except for the applicant’s name, which signaled ethnicity.", flag:false, why:"The name is the only difference between the two résumés, and that makes a field experiment like this so powerful."},
       " ",
-      {t:"Applicants with names common in one ethnic minority received fewer callbacks.", flag:false, why:"A reasonable summary of the result."},
+      {t:"Applicants with names common in one ethnic minority received fewer callbacks.", flag:false, why:"This is a reasonable summary of the result."},
       " ",
-      {t:"This proves every employer in the country is racist.", flag:true, why:"An overgeneralization. The study shows an average gap among employers in three cities; it can’t label every employer in the country."},
+      {t:"This proves every employer in the country is racist.", flag:true, why:"This is an overgeneralization. The study shows an average gap among employers in three cities, so it can’t tell us about every employer in the country."},
       " ",
-      {t:"It also shows that the minority applicants had weaker skills.", flag:true, why:"This contradicts the design: the résumés were identical, so skills were held equal. That’s exactly why the gap points to discrimination."},
+      {t:"It also shows that the minority applicants had weaker skills.", flag:true, why:"This contradicts the design. The résumés were identical, so the skills were equal too. That’s why the gap points to discrimination."},
       " ",
-      {t:"The gap is evidence of discrimination at the first step of hiring.", flag:false, why:"That’s what the study measures: who gets invited. It says less about later steps such as interviews or pay."}
-    ], why:"Field experiments are strong because they hold everything equal except the group signal. But their results apply only to the setting studied."},
+      {t:"The gap is evidence of discrimination at the first step of hiring.", flag:false, why:"The study measures who gets invited, so this claim fits. It tells us less about later steps, such as interviews or pay."}
+    ], why:"Field experiments are strong because they keep everything equal except the group signal. But their results apply only to the setting that was studied."},
     {id:"e2u3-l4-x5", after:4, type:"sort", q:"Which perspective does each explanation of ethnic inequality come from?", buckets:["Functionalist","Conflict","Interactionist"], items:[
-      {t:"Excluding a group wastes its talent, which harms the whole society.", b:0, why:"Pointing to a dysfunction for society as a whole is a functionalist argument."},
-      {t:"Employers gain when workers are divided along ethnic lines and can’t organize together.", b:1, why:"Asking who gains from division is the conflict lens."},
-      {t:"A child learns what her skin color “means” from how teachers and classmates react to her.", b:2, why:"Meaning created through everyday interaction is the interactionist focus."},
-      {t:"Shared hostility to an out-group strengthens loyalty inside the in-group.", b:0, why:"Seeing what prejudice does to maintain group solidarity is functionalist."},
+      {t:"Excluding a group wastes its talent, which harms the whole society.", b:0, why:"Functionalists look at what helps or harms society as a whole. Here, excluding a group is a dysfunction."},
+      {t:"Employers gain when workers are divided along ethnic lines and can’t organize together.", b:1, why:"The conflict lens asks who gains when people are divided."},
+      {t:"A child learns what her skin color “means” from how teachers and classmates react to her.", b:2, why:"Interactionists focus on how people create meaning in everyday interaction."},
+      {t:"Shared hostility to an out-group strengthens loyalty inside the in-group.", b:0, why:"This explanation looks at what prejudice does for a group: it keeps the members loyal to each other. That’s a functionalist way of thinking."},
       {t:"Race, class and gender combine to shape a Black working-class woman’s experience at work.", b:1, why:"Intersection theory focuses on overlapping systems of power. As the lesson said, of these three lenses it is closest to conflict theory, even though the textbook gives it its own heading."},
-      {t:"Racial symbols, more than race itself, shape how people treat each other.", b:2, why:"The focus on symbols and meanings is interactionist."}
+      {t:"Racial symbols, more than race itself, shape how people treat each other.", b:2, why:"Interactionists focus on symbols and what they mean to people."}
     ]},
     {id:"e2u3-l4-x7", after:6, type:"explain", q:"A friend says, ‘If race isn’t biological, it can’t really matter.’ Explain why sociologists say race is socially constructed and also has real effects.", size:"3–4 sentences", model:"Sociologists call race a social construction because societies create the categories, usually from visible features, and give them meaning. The categories aren’t biological boxes. Any two people share about 99.9% of their DNA. There is more variation within groups than between them. The categories also differ between countries and change over time. But constructed doesn’t mean unreal. People and institutions act on these categories. So race shapes real outcomes through prejudice, discrimination and systemic racism. These can produce unequal effects even when no one intends harm.", points:["Explains that societies create racial categories and give them meaning", "Gives evidence that the categories aren’t biological, such as shared DNA or differences between countries", "Explains that people and institutions act on the categories", "Names a real effect, such as discrimination or systemic racism"]}
    ],
@@ -1426,32 +1426,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l5-x8", after:1, type:"mcq", q:"Which statement is accurate?", options:[
-      {t:"Knowing that someone is transgender tells you nothing about who they are attracted to.", ok:true, why:"Right. Gender identity and sexual orientation are separate. A transgender person can be heterosexual, gay, bisexual or have another orientation."},
-      {t:"Intersex is another word for transgender.", why:"Intersex is about sex characteristics such as chromosomes or anatomy. Transgender is about gender identity. They are different."},
-      {t:"Gender expression always shows a person’s gender identity.", why:"Expression is outward style. A woman with short hair and a suit is still a woman. Expression doesn’t tell you identity."},
-      {t:"A cisgender person’s identity differs from the sex they were assigned at birth.", why:"That describes a transgender person. Cisgender means the identity matches the sex assigned at birth."}
+      {t:"Knowing that someone is transgender tells you nothing about who they are attracted to.", ok:true, why:"Gender identity and sexual orientation are separate. A transgender person can be heterosexual, gay, bisexual or have another orientation."},
+      {t:"Intersex is another word for transgender.", why:"The two words mean different things. Intersex is about sex characteristics such as chromosomes or anatomy, and transgender is about gender identity."},
+      {t:"Gender expression always shows a person’s gender identity.", why:"Expression is a person’s outward style, and it doesn’t tell you their identity. A woman with short hair and a suit is still a woman."},
+      {t:"A cisgender person’s identity differs from the sex they were assigned at birth.", why:"This describes a transgender person. Cisgender means that someone’s identity matches the sex they were assigned at birth."}
     ]},
     {id:"e2u3-l5-x1", after:2, type:"sort", q:"Which dimension does each statement describe?", buckets:["Sex","Gender roles","Gender identity","Sexual orientation"], items:[
-      {t:"Ana was born with XX chromosomes.", b:0, why:"Chromosomes are a biological characteristic: sex."},
-      {t:"In Dmitri’s family, men are expected to handle money and women to host guests.", b:1, why:"Expectations about who does what are gender roles."},
-      {t:"Sione knows he is a man, though he was assigned female at birth.", b:2, why:"A deeply held inner sense of one’s own gender is gender identity."},
-      {t:"Priya is attracted to people of more than one gender.", b:3, why:"Who someone is attracted to is sexual orientation."},
-      {t:"Some people are born with reproductive anatomy that doesn’t fit typical male or female definitions.", b:0, why:"This describes intersex variation, which is about sex characteristics, not identity."},
-      {t:"A society expects girls to be quiet and boys to be bold.", b:1, why:"Behavior a society expects by gender is a gender role."},
-      {t:"Hana describes herself as nonbinary.", b:2, why:"Nonbinary is a gender identity."},
-      {t:"Kenji has been in relationships with men only, and identifies as gay.", b:3, why:"This describes sexual orientation."}
-    ], why:"The four dimensions are separate: knowing one doesn’t tell you the others."},
+      {t:"Ana was born with XX chromosomes.", b:0, why:"Chromosomes are a biological characteristic, so this statement is about sex."},
+      {t:"In Dmitri’s family, men are expected to handle money and women to host guests.", b:1, why:"Dmitri’s family has expectations about what men and women should do, and those are gender roles."},
+      {t:"Sione knows he is a man, though he was assigned female at birth.", b:2, why:"Gender identity is a person’s deeply held inner sense of their own gender."},
+      {t:"Priya is attracted to people of more than one gender.", b:3, why:"Sexual orientation is about who someone is attracted to."},
+      {t:"Some people are born with reproductive anatomy that doesn’t fit typical male or female definitions.", b:0, why:"This describes intersex variation. It’s about sex characteristics, not identity."},
+      {t:"A society expects girls to be quiet and boys to be bold.", b:1, why:"A gender role is the behavior that a society expects from people because of their gender."},
+      {t:"Hana describes herself as nonbinary.", b:2, why:"Nonbinary is a gender identity, so Hana is describing a sense of their own gender."},
+      {t:"Kenji has been in relationships with men only, and identifies as gay.", b:3, why:"The statement tells us who Kenji is attracted to, so it describes sexual orientation."}
+    ], why:"The four dimensions are separate, so knowing one doesn’t tell you the others."},
     {id:"e2u3-l5-x9", after:2, type:"mcq", q:"A school’s online form asks parents for “Mother’s name” and “Father’s name”, and both boxes must be filled in. A family with two fathers can’t submit it. Which concept best describes the problem?", options:[
-      {t:"Heteronormativity", ok:true, why:"Right. The form assumes every family has one mother and one father, treating different-sex couples as the only normal family form."},
-      {t:"The sexual double standard", why:"That judges the same sexual behavior differently for women and men. The form is about who counts as a family."},
-      {t:"Gender expression", why:"Gender expression is how a person presents themselves. The problem here is the form’s assumption."},
-      {t:"Intersex", why:"Intersex is about sex characteristics. Nothing in the case is about bodies."}
+      {t:"Heteronormativity", ok:true, why:"The form assumes that every family has one mother and one father. It treats different-sex couples as the only normal kind of family."},
+      {t:"The sexual double standard", why:"The sexual double standard judges the same sexual behavior differently for women and men. The form is about who counts as a family."},
+      {t:"Gender expression", why:"Gender expression is how a person presents themselves. The problem here is what the form assumes about families."},
+      {t:"Intersex", why:"Intersex is about sex characteristics, and this case isn’t about anyone’s body."}
     ]},
     {id:"e2u3-l5-x10", after:3, type:"mcq", q:"In Society X, weaving is women’s work and men may not weave. In Society Y, weaving is men’s work. In Society Z, anyone may weave. What do comparisons like this suggest?", options:[
-      {t:"Gender roles are shaped largely by society, since the same task is assigned differently.", ok:true, why:"Right. If biology alone decided who weaves, the pattern would be the same everywhere. Murdock’s comparisons found this kind of variation."},
-      {t:"Weaving is naturally women’s work, and Societies Y and Z have simply misunderstood human nature.", why:"Nothing in the evidence shows that one pattern is natural. The variation points to social causes."},
-      {t:"Societies that divide work by gender are always unequal in pay.", why:"The case says nothing about pay. It shows only that the division of tasks varies."},
-      {t:"Gender roles are the same as sexual orientation.", why:"Gender roles are expected tasks and behaviors. Orientation is about attraction."}
+      {t:"Gender roles are shaped largely by society, since the same task is assigned differently.", ok:true, why:"If biology alone decided who weaves, the pattern would be the same everywhere. Murdock’s comparisons found this kind of variation."},
+      {t:"Weaving is naturally women’s work, and Societies Y and Z have simply misunderstood human nature.", why:"The evidence doesn’t show that one pattern is natural. The differences between the societies point to social causes."},
+      {t:"Societies that divide work by gender are always unequal in pay.", why:"The case doesn’t mention pay. It only shows that societies divide tasks in different ways."},
+      {t:"Gender roles are the same as sexual orientation.", why:"Gender roles are the tasks and behaviors that people expect. Orientation is about attraction."}
     ]}
    ],
    apply:{intro:"Look at how gender and sexuality are shown and talked about around you. Keep notes about general patterns, not about identifiable people.", tasks:[
@@ -1562,41 +1562,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u3-l5-x4", after:0, type:"mcq", q:"At a meeting, Oluwaseun (a man) and Lucía (a woman) make the same firm point. Colleagues later call him “decisive” and her “aggressive”. Which concept best explains this?", options:[
-      {t:"Doing gender: the same act is judged against gender expectations.", ok:true, why:"Right. Behavior is judged against expectations for each gender, so the same act draws different reactions. West and Zimmerman stress accountability: people’s actions are assessed against gender expectations, and breaking them brings informal sanctions."},
-      {t:"Gender socialization in the family: they were raised differently.", why:"Socialization may shape how people judge others, but nothing here is about how Oluwaseun and Lucía were raised. The point is that the same act was judged differently."},
-      {t:"Biological sex makes women more aggressive than men.", why:"The behavior was identical; only the label changed. That points to social expectations, not biology."},
+      {t:"Doing gender: the same act is judged against gender expectations.", ok:true, why:"People judge behavior against what they expect from each gender, so the same act gets different reactions. West and Zimmerman stress accountability: people’s actions are assessed against gender expectations, and breaking them brings informal sanctions."},
+      {t:"Gender socialization in the family: they were raised differently.", why:"Socialization may shape how people judge others, but we don’t know how Oluwaseun and Lucía were raised. We only know that the same act was judged differently."},
+      {t:"Biological sex makes women more aggressive than men.", why:"Both of them behaved the same way, and only the word that colleagues used was different. That points to social expectations, not biology."},
       {t:"The glass ceiling.", why:"The glass ceiling is a barrier to top positions. This case is about how one act is judged in a meeting."}
     ]},
-    {id:"e2u3-l5-x2", after:1, type:"number", q:"In an imaginary country, women’s median monthly earnings are 3,060 and men’s are 3,600. What is the gender pay gap, as a **percentage of men’s earnings**?", answer:15, tol:0.1, unit:"%", why:"Difference: 3,600 − 3,060 = 540. Gap: 540 ÷ 3,600 = 0.15 = **15%**. Pay gaps are conventionally expressed relative to men’s earnings.", wrongs:[
-      {v:17.65, tol:0.1, why:"You divided by women’s earnings (540 ÷ 3,060). The convention is to divide by men’s: 540 ÷ 3,600."},
-      {v:85, tol:0.1, why:"That’s women’s earnings as a share of men’s (3,060 ÷ 3,600). The gap is what’s left: 100 − 85 = 15."},
-      {v:540, tol:0.5, why:"That’s the difference in money. Divide by men’s earnings to turn it into a percentage."}
+    {id:"e2u3-l5-x2", after:1, type:"number", q:"In an imaginary country, women’s median monthly earnings are 3,060 and men’s are 3,600. What is the gender pay gap, as a **percentage of men’s earnings**?", answer:15, tol:0.1, unit:"%", why:"First find the difference: 3,600 − 3,060 = 540. Then divide by men’s earnings: 540 ÷ 3,600 = 0.15 = **15%**. By convention, pay gaps are given relative to men’s earnings.", wrongs:[
+      {v:17.65, tol:0.1, why:"You divided by women’s earnings (540 ÷ 3,060). By convention, you divide by men’s earnings: 540 ÷ 3,600."},
+      {v:85, tol:0.1, why:"You found women’s earnings as a share of men’s (3,060 ÷ 3,600). The gap is the part that’s missing: 100 − 85 = 15."},
+      {v:540, tol:0.5, why:"You found the difference in money. Divide it by men’s earnings to turn it into a percentage."}
     ], hint2:"Find the difference, divide by men’s earnings, then multiply by 100."},
     {id:"e2u3-l5-x5", after:2, type:"spot", q:"Imagine this news summary about the gender pay gap. Tap every claim that is **not supported** or goes beyond the evidence.", ask:"is unsupported or goes beyond the evidence", parts:[
-      {t:"Official statistics show women’s median hourly pay is 12% below men’s.", flag:false, why:"A clear statistic with a source type. Fine."},
+      {t:"Official statistics show women’s median hourly pay is 12% below men’s.", flag:false, why:"This is a clear statistic, and it says what kind of source it comes from, so it’s fine."},
       " ",
-      {t:"So women are paid 12% less than men for doing exactly the same job.", flag:true, why:"The raw gap compares all women with all men across different jobs, hours and experience. It is not the same measure as unequal pay for identical work."},
+      {t:"So women are paid 12% less than men for doing exactly the same job.", flag:true, why:"The raw gap compares all women with all men, across different jobs, hours and experience. Unequal pay for identical work is a different measure."},
       " ",
-      {t:"Part of the gap reflects differences in occupation and hours.", flag:false, why:"Researchers do find this; it’s a fair summary."},
+      {t:"Part of the gap reflects differences in occupation and hours.", flag:false, why:"Researchers do find this, so it’s a fair summary."},
       " ",
-      {t:"So none of the gap could involve discrimination.", flag:true, why:"Explained factors don’t rule out discrimination. Researchers usually find a part that stays unexplained. Occupation and hours can themselves reflect unequal norms."},
+      {t:"So none of the gap could involve discrimination.", flag:true, why:"Even if some factors explain part of the gap, discrimination is still possible. Researchers usually find a part that stays unexplained. Occupation and hours can themselves reflect unequal norms."},
       " ",
-      {t:"UN Women reports that women spend more than 2.5 times as many hours on unpaid care as men.", flag:false, why:"An accurate figure from an authoritative source, relevant to hours in paid work."},
+      {t:"UN Women reports that women spend more than 2.5 times as many hours on unpaid care as men.", flag:false, why:"This figure is accurate and comes from an authoritative source. It’s also relevant to how many hours people spend in paid work."},
       " ",
-      {t:"That proves women naturally prefer caring to paid work.", flag:true, why:"A time-use statistic shows what people do, not why. It can’t show a natural preference; socialization, norms, costs of childcare and job structures all play a part."}
+      {t:"That proves women naturally prefer caring to paid work.", flag:true, why:"A statistic about time shows what people do, not why they do it, so it can’t show a natural preference. Socialization, norms, the cost of childcare and the way jobs are organized all play a part."}
     ]},
     {id:"e2u3-l5-x3", after:3, type:"match", q:"Match each perspective to its explanation of why women do more unpaid care work.", pairs:[
-      ["Functionalist","Dividing roles into earning and caring helps the family run smoothly.","Explaining a pattern by the job it does for family stability is functionalist (Parsons’s instrumental and expressive roles)."],
-      ["Conflict","Women’s economic dependence on men, like workers’ dependence on owners, leaves them doing the unpaid work.","Comparing gender to the power relation between owners and workers, as Engels did, is the conflict view."],
-      ["Feminist","Patriarchal norms define care as women’s duty and undervalue it.","Feminist theory centers gender inequality and how norms value women’s work less."],
-      ["Interactionist","Each time a couple divides chores, they reinforce what “a wife” and “a husband” do.","Gender that is produced in everyday interaction is the interactionist idea of doing gender."],
-      ["Intersectional","A migrant care worker and the professional she works for experience care work very differently.","Looking at how gender combines with class, migration and race is intersectional."]
+      ["Functionalist","Dividing roles into earning and caring helps the family run smoothly.","Functionalists explain a pattern by how it helps the family stay stable. Parsons called these two roles instrumental and expressive."],
+      ["Conflict","Women’s economic dependence on men, like workers’ dependence on owners, leaves them doing the unpaid work.","The conflict view compares gender to the power relation between owners and workers, as Engels did."],
+      ["Feminist","Patriarchal norms define care as women’s duty and undervalue it.","Feminist theory focuses on gender inequality and on how norms value women’s work less."],
+      ["Interactionist","Each time a couple divides chores, they reinforce what “a wife” and “a husband” do.","Interactionists say that people produce gender in everyday interaction. They call this doing gender."],
+      ["Intersectional","A migrant care worker and the professional she works for experience care work very differently.","An intersectional view looks at how gender combines with class, migration and race."]
     ]},
     {id:"e2u3-l5-x6", after:4, type:"mcq", q:"A company says it doesn’t discriminate. It employs many women (mostly white) in offices and many Black workers (mostly men) on the factory floor. But it has almost no Black women anywhere. Which concept best explains why looking at race and gender separately misses the problem?", options:[
-      {t:"Intersectionality", ok:true, why:"Right. This is close to the case Crenshaw analyzed in 1989: checking for sex discrimination and race discrimination one at a time hides discrimination against Black women."},
-      {t:"Status consistency", why:"That compares a person’s rank across education, job and income. It doesn’t address overlapping forms of discrimination."},
+      {t:"Intersectionality", ok:true, why:"This is close to the case that Crenshaw analyzed in 1989. If you check for sex discrimination and race discrimination one at a time, you miss discrimination against Black women."},
+      {t:"Status consistency", why:"Status consistency compares a person’s rank across education, job and income. It doesn’t deal with overlapping forms of discrimination."},
       {t:"Occupational segregation", why:"Occupational segregation explains why women and men work in different jobs. On its own it doesn’t explain why Black women are missing from both kinds of job."},
-      {t:"Amalgamation", why:"That describes groups blending into a new group, not discrimination at the meeting point of race and gender."}
+      {t:"Amalgamation", why:"Amalgamation is when groups blend into a new group. It isn’t about discrimination that combines race and gender."}
     ]},
     {id:"e2u3-l5-x7", after:5, type:"explain", q:"Arjun picks up his children from school every day. Neighbors praise him for ‘helping out’, while mothers who do the same get no comment. Explain this using West and Zimmerman’s idea of ‘doing gender’.", size:"3–4 sentences", model:"West and Zimmerman (1987) argued that gender isn’t only something we have. It is something we do in everyday interaction, knowing we will be judged against expectations for our gender. Arjun and the mothers do the same task, but onlookers judge it by different expectations. Childcare is expected of mothers, so it goes unnoticed. From a father, it counts as extra. Through small judgments like these, people learn what is expected of each gender. Those expectations are kept going in daily life.", points:["Says gender is something people do in interaction, not only have", "Explains that people are judged against expectations for their gender", "Applies this to Arjun and the mothers", "Explains how such judgments keep gender expectations going"]}
    ],
@@ -1612,65 +1612,65 @@ ICA.addUnit({
   checkpoint:["e2u3-q02","e2u3-q05","e2u3-q08","e2u3-q11","e2u3-q14","e2u3-q17","e2u3-q21","e2u3-q24","e2u3-q30","e2u3-q33","e2u3-q38","e2u3-q42"],
   cpBank:[
    {id:"e2u3-cp01", lesson:"e2u3-l1", level:1, q:"Which of these would be **deviant but not a crime** in most countries?", options:[
-     {t:"Taking money from the till at work", why:"This breaks a formal law the state can punish (theft), so it is a crime as well as deviant."},
+     {t:"Taking money from the till at work", why:"Taking money from the till is theft. It breaks a formal law that the state can punish, so it’s a crime as well as deviant."},
      {t:"Driving to work without a license", why:"Driving without a license breaks a law and can be punished by the state, so it is a crime."},
-     {t:"Wearing pajamas to a job interview", ok:true, why:"Right. It breaks a strong informal norm and would draw stares, but no law forbids it. Deviance is wider than crime."},
-     {t:"Selling fake concert tickets online", why:"Selling fake tickets is fraud, a formal law the state can punish. That makes it a crime."}]},
+     {t:"Wearing pajamas to a job interview", ok:true, why:"Pajamas at an interview break a strong informal norm and would draw stares, but no law forbids them. Deviance is wider than crime."},
+     {t:"Selling fake concert tickets online", why:"Selling fake tickets is fraud. It breaks a formal law that the state can punish, so it’s a crime."}]},
    {id:"e2u3-cp02", lesson:"e2u3-l2", level:1, q:"Rafael buys an expensive watch with a large, visible logo, mainly so that colleagues and clients will notice it. Which concept fits best?", options:[
-     {t:"Status consistency", why:"Status consistency is how evenly a person ranks across education, occupation and income. It is not about buying goods to be seen."},
-     {t:"Intragenerational mobility", why:"Intragenerational mobility is moving up or down within one lifetime. Buying a watch doesn’t change Rafael’s class position."},
+     {t:"Status consistency", why:"Status consistency is about how evenly a person ranks across education, occupation and income. It isn’t about buying goods to be seen."},
+     {t:"Intragenerational mobility", why:"Intragenerational mobility means moving up or down within one lifetime. Buying a watch doesn’t change Rafael’s class position."},
      {t:"Meritocracy", why:"A meritocracy is a hypothetical system that rewards people purely on merit. It has nothing to do with showing off purchases."},
-     {t:"Conspicuous consumption", ok:true, why:"Yes. Buying visible goods to signal status is conspicuous consumption, a term coined by Thorstein Veblen."}]},
+     {t:"Conspicuous consumption", ok:true, why:"When people buy visible goods to signal their status, it’s called conspicuous consumption. Thorstein Veblen coined the term."}]},
    {id:"e2u3-cp03", lesson:"e2u3-l11", level:1, q:"A landlord refuses to rent an apartment to a couple because of their ethnic background. Which term names what the landlord **did**?", options:[
-     {t:"Discrimination", ok:true, why:"Correct. Discrimination is an action: treating people unequally because of their group. Refusing to rent is an action."},
+     {t:"Discrimination", ok:true, why:"Discrimination means treating people unequally because of their group. It’s an action, and the landlord acted by refusing to rent to the couple."},
      {t:"A stereotype", why:"A stereotype is an oversimplified belief about a group. The landlord may hold one, but refusing to rent is an action."},
-     {t:"Prejudice", why:"Prejudice is an attitude. The question asks about what the landlord did, which is an action: discrimination."},
+     {t:"Prejudice", why:"Prejudice is an attitude. The question asks what the landlord did, and that’s an action: discrimination."},
      {t:"Double consciousness", why:"Double consciousness, Du Bois’s idea, describes how people facing racism see themselves through others’ eyes. It doesn’t describe the landlord’s act."}]},
    {id:"e2u3-cp04", lesson:"e2u3-l6", level:2, q:"Asked why she has never shoplifted, Rosa says: “My parents would be so disappointed. I’m busy with football training most evenings. And I want to become a nurse, so I can’t get a record.” Which theory does her answer fit best?", options:[
-     {t:"Strain theory", why:"Strain theory explains deviance when goals are promoted but legitimate means are blocked. Rosa is explaining why she conforms."},
-     {t:"Differential association", why:"Differential association says deviance is learned from close associates. Rosa talks about her bonds, not about who taught her what."},
-     {t:"Control theory", ok:true, why:"Right. Hirschi asked why most people conform. Rosa names attachment (parents), involvement (training) and commitment (her career plans)."},
+     {t:"Strain theory", why:"Strain theory explains why people become deviant when society promotes goals but blocks the legitimate means. Rosa is explaining why she conforms."},
+     {t:"Differential association", why:"Differential association says that people learn deviance from close associates. Rosa talks about her bonds, not about who taught her what."},
+     {t:"Control theory", ok:true, why:"Hirschi asked why most people conform. Rosa mentions attachment (her parents), involvement (her training) and commitment (her career plans)."},
      {t:"Labeling theory", why:"Labeling theory explains how a label can lead to secondary deviance. No one has labeled Rosa, and she isn’t deviant."}]},
    {id:"e2u3-cp05", lesson:"e2u3-l3", level:2, q:"Leila’s family can afford food, housing and heating. But they have far less than most families in their city, and the children miss the school trips most classmates go on. Which kind of poverty does this describe?", options:[
      {t:"Extreme (absolute) poverty", why:"Extreme poverty means lacking basics such as food, clean water and shelter. Leila’s family has these basics."},
-     {t:"Relative poverty", ok:true, why:"Yes. Having much less than most people in your own society, so you can’t join in ordinary activities, is relative poverty."},
-     {t:"Subjective poverty", why:"Subjective poverty is about whether people *feel* their income meets their needs. The description compares the family with others instead."},
-     {t:"Debt bondage", why:"Debt bondage is being forced to work to pay off a debt, one of the worst consequences of poverty. Nothing here suggests it."}]},
+     {t:"Relative poverty", ok:true, why:"Leila’s family has much less than most people in their own society, so the children can’t join in ordinary activities. That is relative poverty."},
+     {t:"Subjective poverty", why:"Subjective poverty is about whether people *feel* that their income meets their needs. The description compares the family with others instead."},
+     {t:"Debt bondage", why:"Debt bondage means being forced to work to pay off a debt, and it’s one of the worst consequences of poverty. The description doesn’t mention anything like that."}]},
    {id:"e2u3-cp06", lesson:"e2u3-l10", level:2, q:"Country Z exports raw cocoa beans, relies on cheap labor and has little control over world prices. It imports chocolate made in industrialized countries. In Wallerstein’s world-systems approach, Country Z is part of…", options:[
      {t:"the core", why:"Core countries are industrialized, high-wage and dominant. Country Z exports raw materials and has little control over prices."},
-     {t:"the semi-periphery", why:"Semi-periphery countries are exploited by the core but can exploit the periphery. Nothing suggests Country Z exploits anyone."},
+     {t:"the semi-periphery", why:"Semi-periphery countries are exploited by the core, but they can also exploit the periphery. The question doesn’t suggest that Country Z exploits anyone."},
      {t:"the Second World", why:"First, Second and Third World are outdated Cold War labels, not part of Wallerstein’s approach."},
-     {t:"the periphery", ok:true, why:"Correct. Supplying raw materials and cheap labor with little control over prices is the mark of the periphery."}]},
+     {t:"the periphery", ok:true, why:"Countries in the periphery supply raw materials and cheap labor, and they have little control over prices. Country Z fits this description."}]},
    {id:"e2u3-cp07", lesson:"e2u3-l4", level:2, q:"In a city, no law separates ethnic groups. But housing is divided by income and ethnicity, so most schools end up with students mainly from one group. Which pattern is this?", options:[
      {t:"*De jure* segregation", why:"*De jure* segregation is separation by law. The question says no law separates the groups."},
-     {t:"Pluralism", why:"Pluralism means groups keep their identities with equal standing. Here groups are separated by unequal housing, not side by side as equals."},
-     {t:"*De facto* segregation", ok:true, why:"Right. Separation that happens in practice, through housing and income, without a law requiring it, is *de facto* segregation."},
-     {t:"Assimilation", why:"Assimilation means a minority takes on the dominant culture. This describes groups being kept apart, not blended in."}]},
+     {t:"Pluralism", why:"Pluralism means that groups keep their identities and have equal standing. In this city, unequal housing keeps the groups apart, so they don’t live side by side as equals."},
+     {t:"*De facto* segregation", ok:true, why:"Here, housing and income separate the groups in practice, but no law requires it. This is called *de facto* segregation."},
+     {t:"Assimilation", why:"Assimilation means that a minority takes on the dominant culture. In this city, the groups are kept apart, not blended."}]},
    {id:"e2u3-cp08", lesson:"e2u3-l5", level:2, q:"Kai identifies as a man and is attracted to women. He often wears nail polish and long, decorated hair. The nail polish and hairstyle are part of his…", options:[
-     {t:"gender identity", why:"Gender identity is a person’s deeply held sense of their own gender. Kai’s identity is a man; his style is how he presents himself."},
-     {t:"sexual orientation", why:"Sexual orientation is who someone is attracted to. Kai’s appearance tells you nothing about that."},
+     {t:"gender identity", why:"Gender identity is a person’s deeply held sense of their own gender. Kai identifies as a man, and his style is how he presents himself."},
+     {t:"sexual orientation", why:"Sexual orientation is about who someone is attracted to. Kai’s appearance doesn’t tell you anything about that."},
      {t:"sex", why:"Sex refers to physical differences such as anatomy and chromosomes. Nail polish and hairstyle are social choices."},
-     {t:"gender expression", ok:true, why:"Yes. Gender expression is outward presentation, such as clothes and hair. Knowing it doesn’t tell you a person’s identity or orientation."}]},
+     {t:"gender expression", ok:true, why:"Gender expression is how someone presents themselves outwardly, for example with clothes and hair. It doesn’t tell you a person’s identity or orientation."}]},
    {id:"e2u3-cp09", lesson:"e2u3-l8", level:3, q:"Suppose police in a city patrol Neighborhood A, where most residents belong to an ethnic minority, far more often than Neighborhood B. Recorded drug offenses are higher in A. Which conclusion is most careful?", options:[
-     {t:"Residents of A commit more drug offenses, and the police records prove it", why:"Police records count crimes known to police. More patrols find more offenses, so the records may reflect where police look."},
-     {t:"Recorded figures partly reflect where police look. A routine with unequal effects can be systemic even if no one intends harm", ok:true, why:"Right. Recorded crime depends on policing (the dark figure is larger where police look less). Systemic racism is about unequal effects built into routines, not only intentions."},
-     {t:"The officers must be personally prejudiced, since that is the only way such a gap can appear", why:"Systemic racism can produce unequal effects without individual prejudice. And the data alone can’t show what officers feel."},
+     {t:"Residents of A commit more drug offenses, and the police records prove it", why:"Police records count the crimes that police know about. More patrols find more offenses, so the records may reflect where police look."},
+     {t:"Recorded figures partly reflect where police look. A routine with unequal effects can be systemic even if no one intends harm", ok:true, why:"Recorded crime depends on policing, and the dark figure is larger where police look less. Systemic racism is about unequal effects that are built into routines, not only about intentions."},
+     {t:"The officers must be personally prejudiced, since that is the only way such a gap can appear", why:"Systemic racism can produce unequal effects without individual prejudice. The data alone also can’t show what the officers feel."},
      {t:"Recorded crime figures are useless, so nothing can be learned about either area", why:"This goes too far. Recorded figures have limits, so researchers compare them with other sources, such as victim surveys."}]},
    {id:"e2u3-cp10", lesson:"e2u3-l10", level:3, q:"Over 30 years, a country moves from exporting raw rubber to assembling cars and electronics for export. Millions of farmers’ children take factory and office jobs. Which pair of ideas describes this best?", options:[
-     {t:"Individual intragenerational mobility; a move from the core into the periphery", why:"The change affects whole groups because the economy changed, which is structural. And industrializing moves a country away from the periphery, not into it."},
-     {t:"Structural mobility; a move from the semi-periphery into the periphery", why:"Structural mobility fits, but the direction is wrong. Moving from raw materials to manufacturing means rising out of the periphery."},
+     {t:"Individual intragenerational mobility; a move from the core into the periphery", why:"Whole groups moved because the economy changed, so the mobility is structural. Also, a country that industrializes moves away from the periphery, not into it."},
+     {t:"Structural mobility; a move from the semi-periphery into the periphery", why:"Structural mobility fits, but the direction is wrong. A country that moves from raw materials to manufacturing is rising out of the periphery."},
      {t:"Downward mobility; a sign that industrialization has failed", why:"Farmers’ children moving into factory and office jobs is mostly upward movement, and it reflects growth, not failure."},
-     {t:"Structural mobility; a move from the periphery toward the semi-periphery", ok:true, why:"Yes. Whole groups moved because the economy changed (structural mobility). And countries can change position in the world system, here from raw materials toward manufacturing."}]},
+     {t:"Structural mobility; a move from the periphery toward the semi-periphery", ok:true, why:"Whole groups moved because the economy changed, so this is structural mobility. Countries can also change position in the world system, and this one is moving from raw materials toward manufacturing."}]},
    {id:"e2u3-cp11", lesson:"e2u3-l12", level:3, q:"Ji-woo, a 12-year-old boy, joins a ballet class. Classmates tease him and say ballet is “for girls”. Within a month he quits, and the teasing stops. Which pair of ideas fits best?", options:[
-     {t:"An informal negative sanction. Peers act as an agent of gender socialization.", ok:true, why:"Right. Teasing is an unofficial punishment (informal, negative). The classmates are teaching gender expectations, and peers are one of the four main agents of gender socialization."},
-     {t:"A formal negative sanction; the glass ceiling", why:"Teasing has no official rule or body behind it, so it is informal. The glass ceiling is a barrier to top jobs, not playground pressure."},
+     {t:"An informal negative sanction. Peers act as an agent of gender socialization.", ok:true, why:"Teasing is a punishment (negative) without an official rule behind it (informal). The classmates are teaching gender expectations, and peers are one of the four main agents of gender socialization."},
+     {t:"A formal negative sanction; the glass ceiling", why:"Teasing has no official rule or body behind it, so it’s informal. The glass ceiling is a barrier to top jobs, not pressure from classmates."},
      {t:"A positive informal sanction; doing gender", why:"Teasing is a punishment, not a reward, so it is negative. (Doing gender is related, but this option gets the sanction wrong.)"},
-     {t:"Secondary deviance; patriarchy", why:"Secondary deviance means a label sticks and the person continues the deviance. Ji-woo stopped, so the label did not lead to more deviance."}]},
+     {t:"Secondary deviance; patriarchy", why:"In secondary deviance, a label sticks and the person continues the deviance. Ji-woo stopped, so the label didn’t lead to more deviance."}]},
    {id:"e2u3-cp12", lesson:"e2u3-l9", level:3, q:"In Country Q, primary teachers are mostly women and engineers mostly men. Both jobs need four years’ training, are called vital and are short of staff. Engineers earn far more. What does this suggest about Davis–Moore?", options:[
-     {t:"It supports the hypothesis: engineering must be the more important job, since it pays more", why:"This uses pay to prove importance. The scenario says both jobs are seen as vital, need the same training and lack staff, so Davis–Moore’s factors can’t explain the gap."},
-     {t:"It shows a meritocracy at work: the engineers have simply shown more merit", why:"No real society is a meritocracy; the unit treats it as a hypothetical system. Similar training and importance with unequal pay points to social factors such as gender."},
-     {t:"It challenges the hypothesis: pay doesn’t just follow importance, and gender can shape it", ok:true, why:"Yes. Davis–Moore says vital jobs needing long training pay more, but these two jobs match on both. The gap fits Tumin’s point that pay doesn’t prove importance, and the later criticism that the hypothesis ignores inequalities such as gender."},
-     {t:"It is irrelevant: the pay gap must come from a difference in training", why:"The scenario says both jobs need the same four years of training. The unit also shows that female-dominated work, such as care work, tends to pay less."}]}
+     {t:"It supports the hypothesis: engineering must be the more important job, since it pays more", why:"This answer uses pay to prove importance. The question says that both jobs are seen as vital, need the same training and lack staff, so Davis–Moore’s factors can’t explain the gap."},
+     {t:"It shows a meritocracy at work: the engineers have simply shown more merit", why:"No real society is a meritocracy, and the unit treats it as a hypothetical system. The two jobs are similar in training and importance but unequal in pay, and that points to social factors such as gender."},
+     {t:"It challenges the hypothesis: pay doesn’t just follow importance, and gender can shape it", ok:true, why:"Davis–Moore says that vital jobs with long training pay more, but these two jobs match on both. The gap fits Tumin’s point that pay doesn’t prove importance. It also fits the later criticism that the hypothesis ignores inequalities such as gender."},
+     {t:"It is irrelevant: the pay gap must come from a difference in training", why:"The question says that both jobs need the same four years of training. The unit also shows that work done mostly by women, such as care work, tends to pay less."}]}
   ],
   codex:[
    {id:"deviance", title:"Deviance", aka:["norm violation","deviant behavior","relativity of deviance"], tags:["sociology","deviance"],
@@ -2458,453 +2458,453 @@ ICA.addUnit({
   bank:[
    /* ---- What counts as deviance (e2u3-l1) ---- */
    {id:"e2u3-q01", lesson:"e2u3-l1", level:1, q:"How do sociologists define deviance?", options:[
-     {t:"Breaking a social norm, from customs to laws", ok:true, why:"Deviance covers any norm violation, from small customs to laws."},
-     {t:"Breaking a criminal law", why:"That’s crime, which is only one part of deviance."},
-     {t:"Behavior that harms other people or their property", why:"Some deviance harms no one, and some harmful acts are seen as normal. The definition is about norms, not harm."},
-     {t:"Behavior caused by mental illness", why:"Deviance is a social definition. It has nothing to do with diagnosing individuals."}
+     {t:"Breaking a social norm, from customs to laws", ok:true, why:"Deviance covers any broken norm, from small customs to laws."},
+     {t:"Breaking a criminal law", why:"Breaking a criminal law is crime, and crime is only one part of deviance."},
+     {t:"Behavior that harms other people or their property", why:"Some deviance harms no one, and some harmful acts are seen as normal. Deviance is defined by norms, not by harm."},
+     {t:"Behavior caused by mental illness", why:"Deviance is defined by society’s norms. It isn’t about diagnosing individuals."}
    ]},
    {id:"e2u3-q02", lesson:"e2u3-l1", level:2, q:"Mei’s office expects formal suits; at her friend’s tech start-up, a suit would draw jokes. What does this best illustrate?", options:[
-     {t:"Deviance is relative to the setting.", ok:true, why:"The same act is judged differently in different settings. Identical behavior is deviant in one place and conforming in another because the norms differ."},
+     {t:"Deviance is relative to the setting.", ok:true, why:"A suit fits the norms in Mei’s office but breaks them at the start-up. The same behavior can be deviant in one place and conforming in another because the norms differ."},
      {t:"Suits are deviant in every workplace.", why:"In Mei’s office a suit is the norm, so it isn’t deviant there."},
-     {t:"Jokes are a formal sanction.", why:"Jokes are informal: there’s no official rule or body behind them."},
-     {t:"This is secondary deviance.", why:"Secondary deviance involves a label changing someone’s identity, which isn’t described."}
+     {t:"Jokes are a formal sanction.", why:"Jokes are an informal sanction, because there’s no official rule or body behind them."},
+     {t:"This is secondary deviance.", why:"In secondary deviance, a label changes someone’s identity. The question doesn’t describe that."}
    ]},
    {id:"e2u3-q03", lesson:"e2u3-l1", level:1, q:"Which of these is a **formal negative** sanction?", options:[
-     {t:"A fine for dropping litter", ok:true, why:"It’s a punishment (negative) given under an official rule by an official body (formal)."},
-     {t:"Friends rolling their eyes at a bad joke", why:"That’s informal: no official rule or body is involved."},
-     {t:"An employee-of-the-month award", why:"That’s formal but positive: a reward."},
-     {t:"A neighbor thanking you for help", why:"That’s an informal positive sanction."}
+     {t:"A fine for dropping litter", ok:true, why:"A fine is a punishment, so it’s negative. An official body gives it under an official rule, so it’s formal."},
+     {t:"Friends rolling their eyes at a bad joke", why:"Friends who roll their eyes don’t follow an official rule or act for an official body, so this sanction is informal."},
+     {t:"An employee-of-the-month award", why:"This award is formal, but it’s a reward, so it’s positive."},
+     {t:"A neighbor thanking you for help", why:"When a neighbor thanks you, it’s a reward without any official rule. That makes it an informal positive sanction."}
    ]},
    {id:"e2u3-q46", lesson:"e2u3-l1", level:2, q:"Late at night, with no cars, people or cameras around, Hana waits for the green light before crossing an empty street. What does this best show?", options:[
-     {t:"Internalized social control", ok:true, why:"Right. She follows the norm even when no one is watching. Many norms are learned so well that people follow them without any sanction nearby."},
-     {t:"A formal negative sanction", why:"No one punishes her. A sanction is a reaction from others or an official body."},
-     {t:"Deviance", why:"She is following the rule, not breaking it."},
-     {t:"An informal positive sanction", why:"No one rewards her. She acts on her own sense of the rule."}
+     {t:"Internalized social control", ok:true, why:"Hana follows the norm even when no one is watching. People learn many norms so well that they follow them without any sanction nearby."},
+     {t:"A formal negative sanction", why:"No one punishes Hana. A sanction is a reaction from others or from an official body."},
+     {t:"Deviance", why:"Hana is following the rule, not breaking it."},
+     {t:"An informal positive sanction", why:"No one rewards Hana for waiting. She acts on her own sense of the rule."}
    ]},
    {id:"e2u3-q47", lesson:"e2u3-l1", level:3, q:"A campaign group works for years to make phone use while cycling illegal. A law is passed, and people start to frown at cyclists who use phones. What does this show about deviance?", options:[
-     {t:"Groups can move the line between normal and deviant.", ok:true, why:"Right. Social processes set that line. The campaigners acted as what Becker called moral entrepreneurs. A new law and new informal reactions changed what counts as deviant."},
+     {t:"Groups can move the line between normal and deviant.", ok:true, why:"Social processes decide where that line is. The campaigners acted as what Becker called moral entrepreneurs. A new law and new informal reactions then changed what counts as deviant."},
      {t:"Phone use while cycling was always a crime.", why:"It became a crime only when the law was passed."},
-     {t:"Only formal sanctions, such as laws and fines, matter in social control.", why:"The frowns are informal sanctions. Both kinds are at work here."},
-     {t:"Deviance is a fixed quality of certain acts.", why:"The same act moved from accepted to deviant. That shows deviance is relative."}
+     {t:"Only formal sanctions, such as laws and fines, matter in social control.", why:"The frowns are informal sanctions, and the law is a formal one. Both kinds matter in this example."},
+     {t:"Deviance is a fixed quality of certain acts.", why:"Phone use while cycling used to be accepted, and then it became deviant. The change shows that deviance is relative."}
    ]},
    {id:"e2u3-q48", lesson:"e2u3-l1", level:1, q:"Which statement about deviance is accurate?", options:[
-     {t:"An act can be deviant without being harmful or illegal.", ok:true, why:"Right. Wearing pajamas to a job interview harms no one and breaks no law, but it breaks a norm."},
+     {t:"An act can be deviant without being harmful or illegal.", ok:true, why:"Wearing pajamas to a job interview harms no one and breaks no law, but it does break a norm."},
      {t:"Every deviant act is a crime.", why:"Crime is only the part of deviance that breaks a formal law."},
      {t:"Deviance means the same thing in every society.", why:"Deviance depends on the norms of the place, the time and the audience."},
-     {t:"Deviant always means morally bad.", why:"Deviant means breaking a norm. Some deviance later improves society."}
+     {t:"Deviant always means morally bad.", why:"Deviant only means that something breaks a norm. Some deviance later improves society."}
    ]},
    /* ---- Three lenses (e2u3-l6) ---- */
    {id:"e2u3-q04", lesson:"e2u3-l6", level:2, q:"A group rejects the goal of getting rich and sets a new goal: a fair, shared life. Its members found a village where land is shared and decisions are made together, and they invite others to copy their model. Which of Merton’s responses is this?", options:[
-     {t:"Rebellion", ok:true, why:"Right. Rebellion rejects society’s goals and means and replaces them with new ones: shared land instead of private wealth."},
-     {t:"Retreatism", why:"Retreatists reject goals and means and simply drop out, building nothing new. This group sets new goals, creates new ways to reach them and asks others to join."},
-     {t:"Innovation", why:"Innovation accepts the goal of wealth but uses illegal means. This group rejects the goal itself."},
+     {t:"Rebellion", ok:true, why:"Rebellion means rejecting society’s goals and means and replacing them with new ones. This group chooses shared land instead of private wealth."},
+     {t:"Retreatism", why:"Retreatists reject goals and means and drop out, without building anything new. This group sets new goals, creates new ways to reach them and asks others to join."},
+     {t:"Innovation", why:"Innovators accept the goal of wealth but use illegal means. This group rejects the goal itself."},
      {t:"Ritualism", why:"Ritualists give up the goal but keep following the usual rules. This group replaces the rules too."}
    ]},
    {id:"e2u3-q07", lesson:"e2u3-l6", level:1, q:"Which theory says people learn deviance from the people they spend time with?", options:[
-     {t:"Differential association (Sutherland)", ok:true, why:"Sutherland argued deviance is learned in close groups, like any other behavior."},
-     {t:"Strain theory (Merton)", why:"Strain theory is about gaps between goals and means."},
-     {t:"Control theory (Hirschi)", why:"Control theory is about social bonds that keep people from deviance."},
-     {t:"The Davis–Moore hypothesis", why:"That’s a theory of stratification, not deviance."}
+     {t:"Differential association (Sutherland)", ok:true, why:"Sutherland argued that people learn deviance in close groups, just as they learn any other behavior."},
+     {t:"Strain theory (Merton)", why:"Strain theory is about the gap between society’s goals and the means to reach them."},
+     {t:"Control theory (Hirschi)", why:"Control theory is about the social bonds that keep people from deviance."},
+     {t:"The Davis–Moore hypothesis", why:"The Davis–Moore hypothesis is about stratification, not deviance."}
    ]},
    {id:"e2u3-q08", lesson:"e2u3-l6", level:3, q:"A company’s directors knowingly dump toxic waste and receive a regulatory fine. A teenager who steals a phone receives a criminal record. Which perspective most directly asks why these are treated so differently?", options:[
      {t:"Conflict theory", ok:true, why:"Conflict theorists look at how power shapes which harms are made crimes and how hard they are punished."},
-     {t:"Functionalism", why:"Functionalists ask what deviance does for society. They do not mainly ask why the powerful are treated differently."},
-     {t:"Differential association", why:"That explains how deviance is learned, not how enforcement differs by power."},
-     {t:"Control theory", why:"Control theory explains conformity through bonds. It doesn’t focus on unequal enforcement."}
+     {t:"Functionalism", why:"Functionalists ask what deviance does for society. Unequal treatment of powerful people isn’t their main question."},
+     {t:"Differential association", why:"Differential association explains how people learn deviance, not how enforcement differs by power."},
+     {t:"Control theory", why:"Control theory explains why people conform: they have social bonds. It doesn’t focus on unequal enforcement."}
    ]},
    {id:"e2u3-q49", lesson:"e2u3-l6", level:1, q:"What did Durkheim mean by anomie?", options:[
-     {t:"A state where shared norms no longer guide people, often in fast change", ok:true, why:"Right. Durkheim linked anomie to periods such as sudden economic crises, when the usual rules stop working."},
-     {t:"A label that changes a person’s self-image", why:"That is labeling theory and secondary deviance."},
-     {t:"Learning crime from close friends", why:"That is Sutherland’s differential association."},
-     {t:"A small, powerful group that controls the rules everyone else in society must follow", why:"That is close to Mills’s idea of the power elite."}
+     {t:"A state where shared norms no longer guide people, often in fast change", ok:true, why:"Durkheim linked anomie to times such as sudden economic crises, when the usual rules stop working."},
+     {t:"A label that changes a person’s self-image", why:"Labeling theory describes this, and it’s connected to secondary deviance."},
+     {t:"Learning crime from close friends", why:"Sutherland called this differential association."},
+     {t:"A small, powerful group that controls the rules everyone else in society must follow", why:"This is close to Mills’s idea of the power elite."}
    ]},
    {id:"e2u3-q50", lesson:"e2u3-l6", level:2, q:"A city helps residents of a high-crime district set up neighborhood groups, festivals and a youth sports club, so that neighbors get to know each other. Which theory would most expect this to reduce crime?", options:[
-     {t:"Social disorganization theory", ok:true, why:"Right. It links crime to weak ties between neighbors. Stronger ties make informal social control easier."},
+     {t:"Social disorganization theory", ok:true, why:"Social disorganization theory links crime to weak ties between neighbors. When the ties get stronger, informal social control becomes easier."},
      {t:"Merton’s strain theory", why:"Strain theory would focus on the gap between goals and legal means, such as jobs and schooling."},
      {t:"Conflict theory", why:"Conflict theory would ask who makes the rules and who is punished, not how well neighbors know each other."},
      {t:"Labeling theory", why:"Labeling theory looks at the effects of labels after an act, not at ties between neighbors."}
    ]},
    {id:"e2u3-q51", lesson:"e2u3-l6", level:2, q:"Which of these is an example of white-collar crime?", options:[
-     {t:"An accountant changes a company’s records to hide money taken from clients", ok:true, why:"Right. Fraud committed by someone in a business or professional role is white-collar crime, a term Sutherland introduced in 1939."},
-     {t:"A teenager takes a bicycle from outside a store", why:"That is a street crime (theft), not a crime done through a business or professional role."},
-     {t:"Two strangers fight outside a bar", why:"Assault is a street crime."},
-     {t:"A person sprays large, colorful graffiti on the side of a commuter train late at night", why:"Vandalism is a street crime."}
+     {t:"An accountant changes a company’s records to hide money taken from clients", ok:true, why:"Fraud is white-collar crime when someone commits it in a business or professional role. Sutherland introduced the term in 1939."},
+     {t:"A teenager takes a bicycle from outside a store", why:"Stealing a bicycle is a street crime (theft). It isn’t done through a business or professional role."},
+     {t:"Two strangers fight outside a bar", why:"Fighting is assault, and assault is a street crime."},
+     {t:"A person sprays large, colorful graffiti on the side of a commuter train late at night", why:"Spraying graffiti on a train is vandalism, and that’s a street crime."}
    ]},
    /* ---- Labels and stigma (e2u3-l7) ---- */
    {id:"e2u3-q06", lesson:"e2u3-l7", level:2, q:"At 19, Ravi is convicted of a minor theft. Afterwards, employers turn him down and old friends avoid him. He starts spending time with others who steal, begins to think “I’m a criminal now”, and steals again. According to labeling theory, his later thefts are best described as:", options:[
-     {t:"Secondary deviance", ok:true, why:"Right. The label stuck, doors closed and his self-image changed. Deviance that follows from an accepted label is secondary deviance."},
-     {t:"Primary deviance", why:"Primary deviance was the first theft, before the label changed how he saw himself."},
-     {t:"Anomie", why:"Anomie is a society-wide lack of guiding norms, not one person’s response to a label."},
-     {t:"Ritualism", why:"Ritualism is Merton’s term for giving up goals but keeping the rules. Ravi is breaking rules."}
+     {t:"Secondary deviance", ok:true, why:"The label stuck to Ravi, doors closed and his self-image changed. When deviance follows from a label that the person has accepted, it’s secondary deviance."},
+     {t:"Primary deviance", why:"Ravi’s first theft was primary deviance, because the label hadn’t yet changed how he saw himself."},
+     {t:"Anomie", why:"Anomie means that a whole society lacks guiding norms. It isn’t one person’s response to a label."},
+     {t:"Ritualism", why:"Ritualism is Merton’s term for giving up the goals but keeping the rules. Ravi is breaking rules."}
    ]},
    {id:"e2u3-q52", lesson:"e2u3-l7", level:1, q:"Who introduced the terms primary deviance and secondary deviance?", options:[
-     {t:"Edwin Lemert", ok:true, why:"Right. Lemert (1951) separated a first act that leaves self-image unchanged from deviance that follows an accepted label."},
+     {t:"Edwin Lemert", ok:true, why:"Lemert (1951) separated two things: a first act that leaves the person’s self-image unchanged, and deviance that follows an accepted label."},
      {t:"Robert Merton", why:"Merton developed strain theory and its five responses."},
      {t:"Travis Hirschi", why:"Hirschi developed control theory and its four social bonds."},
      {t:"Thorstein Veblen", why:"Veblen wrote about conspicuous consumption."}
    ]},
    {id:"e2u3-q53", lesson:"e2u3-l7", level:2, q:"In a small town, everyone knows that Ana spent a year in a psychiatric hospital long ago. People still lower their voices around her, and some won’t hire her. Which concept, from Erving Goffman, fits best?", options:[
-     {t:"Stigma", ok:true, why:"Right. Goffman (1963) used stigma for a mark that spoils a person’s identity in others’ eyes. Ana’s past is treated that way."},
-     {t:"Anomie", why:"Anomie is a society-wide lack of guiding norms, not how one person is treated."},
+     {t:"Stigma", ok:true, why:"Goffman (1963) used the word stigma for a mark that spoils a person’s identity in other people’s eyes. The town treats Ana’s past that way."},
+     {t:"Anomie", why:"Anomie means that a whole society lacks guiding norms. It isn’t about how one person is treated."},
      {t:"Status consistency", why:"Status consistency compares a person’s ranks on education, occupation and income."},
-     {t:"Conspicuous consumption", why:"That is buying visible goods to show status."}
+     {t:"Conspicuous consumption", why:"Conspicuous consumption means buying visible goods to show status."}
    ]},
    {id:"e2u3-q54", lesson:"e2u3-l7", level:3, q:"A crime-mapping program sends more patrols to areas with more recorded offenses. Recorded offenses then rise in those areas. A critic says the program may be confirming itself. What is the critic’s reasoning?", options:[
-     {t:"More patrols find more offenses, so records grow where police look, whatever real crime does.", ok:true, why:"Right. This is the feedback loop. The records reflect police attention as well as crime."},
-     {t:"Computer programs can’t count, so the records are wrong.", why:"The counting may be accurate. The problem is what gets counted: offenses that police find."},
-     {t:"Crime always rises where police patrol.", why:"Real crime may rise, fall or stay the same. Recorded crime can rise because more is found."},
+     {t:"More patrols find more offenses, so records grow where police look, whatever real crime does.", ok:true, why:"In this feedback loop, the records reflect where police pay attention as well as where crime happens."},
+     {t:"Computer programs can’t count, so the records are wrong.", why:"The counting may be accurate. The critic’s point is about what gets counted: the offenses that police find."},
+     {t:"Crime always rises where police patrol.", why:"Real crime may rise, fall or stay the same. Recorded crime can go up just because police find more of it."},
      {t:"The program should use only victim surveys, because they count every crime that happens in an area.", why:"Victim surveys help, but they aren’t complete either. They miss some crimes, such as murder."}
    ]},
    {id:"e2u3-q55", lesson:"e2u3-l7", level:3, q:"Which question does labeling theory find hardest to answer?", options:[
-     {t:"Why did the first rule-breaking act happen?", ok:true, why:"Right. Labeling theory explains what happens after others react. For the first act, sociologists use other theories, such as strain or control theory."},
-     {t:"How can a public label change the way others treat someone?", why:"That is exactly what labeling theory explains."},
-     {t:"Why might a label lead to more deviance?", why:"This is the theory’s main idea: secondary deviance."},
-     {t:"How can a label become a master status?", why:"Labeling theorists use this idea often."}
+     {t:"Why did the first rule-breaking act happen?", ok:true, why:"Labeling theory explains what happens after others react. For the first act, sociologists use other theories, such as strain or control theory."},
+     {t:"How can a public label change the way others treat someone?", why:"Labeling theory can answer this question, because it’s about how others react to a label."},
+     {t:"Why might a label lead to more deviance?", why:"This is the theory’s main idea, and it’s called secondary deviance."},
+     {t:"How can a label become a master status?", why:"Labeling theorists often use this idea, so the question isn’t hard for them."}
    ]},
    {id:"e2u3-q56", lesson:"e2u3-l7", level:3, q:"A risk score is equally accurate for two groups, yet people in one group who don’t reoffend are wrongly scored “high risk” more often. Researchers say this can happen when the groups have different arrest rates. What does this show?", options:[
-     {t:"Different definitions of a fair score can conflict, so choosing one involves values.", ok:true, why:"Right. This is the debate after ProPublica’s 2016 study: the tool’s maker and its critics were using different definitions of fairness."},
-     {t:"The score must have been calculated wrongly, because a fair score can’t treat groups differently.", why:"The math can be correct. The conflict comes from the definitions of fairness, not from an error."},
-     {t:"Risk scores are always fairer than human judges.", why:"That doesn’t follow. Supporters argue scores are more consistent, but the case shows a fairness problem."},
+     {t:"Different definitions of a fair score can conflict, so choosing one involves values.", ok:true, why:"People had this debate after ProPublica’s 2016 study. The tool’s maker and its critics were using different definitions of fairness."},
+     {t:"The score must have been calculated wrongly, because a fair score can’t treat groups differently.", why:"The math can be correct. The conflict comes from different definitions of fairness, not from an error."},
+     {t:"Risk scores are always fairer than human judges.", why:"The case doesn’t show this. Supporters argue that scores are more consistent, but here the score has a fairness problem."},
      {t:"Arrest rates don’t affect risk scores.", why:"Scores are often built from arrest records, so arrest rates matter a lot."}
    ]},
    /* ---- Crime statistics (e2u3-l8) ---- */
    {id:"e2u3-q05", lesson:"e2u3-l8", level:3, q:"Suppose a town’s recorded sexual offenses doubled in two years, but the national victim survey shows no rise. Police had also changed how they record reports. What is the most reasonable conclusion?", options:[
-     {t:"The rise may mostly reflect changes in reporting or recording.", ok:true, why:"The figures can’t be read as a doubling of offenses. When recording practice changes and the survey shows no rise, recorded crime is measuring counting as much as crime. The UK ONS reported exactly this kind of effect."},
-     {t:"Sexual offenses definitely doubled; the survey must be wrong.", why:"Victim surveys capture unreported crime, so a mismatch is a reason for caution, not for dismissing the survey."},
-     {t:"Recorded crime and surveys always agree, so there must be a calculation error.", why:"They often diverge because they measure different things in different ways."},
-     {t:"The rise proves the police are failing.", why:"Better recording or more willingness to report can raise figures. It may even reflect improvement."}
+     {t:"The rise may mostly reflect changes in reporting or recording.", ok:true, why:"The figures don’t show that offenses doubled. Police changed how they record reports and the survey shows no rise, so recorded crime reflects the counting as much as the crime. The UK ONS reported this kind of effect."},
+     {t:"Sexual offenses definitely doubled; the survey must be wrong.", why:"Victim surveys capture unreported crime. When they don’t match the police figures, be careful with both and don’t just dismiss the survey."},
+     {t:"Recorded crime and surveys always agree, so there must be a calculation error.", why:"Recorded crime and surveys often differ because they measure different things in different ways."},
+     {t:"The rise proves the police are failing.", why:"Figures can go up because police record better or because people are more willing to report. The rise may even be a sign of improvement."}
    ]},
    {id:"e2u3-q09", lesson:"e2u3-l8", level:2, q:"Town A has 300 robberies and 150,000 people; Town B has 120 robberies and 40,000 people. Which statement is correct?", options:[
-     {t:"Town B has the higher rate: 300 per 100,000, against 200 in Town A.", ok:true, why:"A: 300 ÷ 150,000 × 100,000 = 200. B: 120 ÷ 40,000 × 100,000 = 300. B has fewer robberies but a higher rate."},
-     {t:"Town A has the higher rate because it has more robberies.", why:"More robberies in a bigger town doesn’t mean a higher rate. Compare per 100,000 people."},
-     {t:"The rates are equal.", why:"Work them out: 200 per 100,000 for A and 300 for B."},
-     {t:"Rates can’t be compared between towns of different sizes.", why:"That’s exactly what rates are for."}
+     {t:"Town B has the higher rate: 300 per 100,000, against 200 in Town A.", ok:true, why:"Town A’s rate is 300 ÷ 150,000 × 100,000 = 200. Town B’s rate is 120 ÷ 40,000 × 100,000 = 300. Town B has fewer robberies but a higher rate."},
+     {t:"Town A has the higher rate because it has more robberies.", why:"A bigger town can have more robberies without having a higher rate. Compare the numbers per 100,000 people."},
+     {t:"The rates are equal.", why:"If you work out the rates, you get 200 per 100,000 for Town A and 300 for Town B."},
+     {t:"Rates can’t be compared between towns of different sizes.", why:"Rates were made for this: they let you compare towns of different sizes."}
    ]},
    {id:"e2u3-q57", lesson:"e2u3-l8", level:1, q:"What is the “dark figure of crime”?", options:[
-     {t:"Crime that happens but never appears in police records", ok:true, why:"Right. It includes crimes victims never report and crimes police never record."},
-     {t:"Crime committed at night", why:"The name has nothing to do with time of day."},
+     {t:"Crime that happens but never appears in police records", ok:true, why:"The dark figure includes crimes that victims never report and crimes that police never record."},
+     {t:"Crime committed at night", why:"The name doesn’t refer to the time of day."},
      {t:"Crime that is solved", why:"Solved crime is the smallest part of the funnel, not the hidden part."},
      {t:"Crime against businesses only", why:"The dark figure includes all kinds of unreported crime."}
    ]},
    {id:"e2u3-q58", lesson:"e2u3-l8", level:2, q:"Why do researchers compare police-recorded crime with victim surveys instead of using only one?", options:[
-     {t:"Each source misses things the other catches.", ok:true, why:"Right. Police records miss unreported crime. Surveys miss crimes such as murder and crimes against businesses. Together they give a fuller picture."},
-     {t:"Victim surveys are always exact, so they check police mistakes.", why:"Surveys are samples and have their own errors and gaps."},
+     {t:"Each source misses things the other catches.", ok:true, why:"Police records miss unreported crime. Surveys miss crimes such as murder and crimes against businesses. When researchers use both, they get a fuller picture."},
+     {t:"Victim surveys are always exact, so they check police mistakes.", why:"Surveys only ask a sample of people, so they have their own errors and gaps."},
      {t:"Police records include every crime, so surveys aren’t needed.", why:"Police records miss crimes that are never reported or recorded."},
-     {t:"The law requires them to use two sources.", why:"It is a matter of good method, not a legal rule."}
+     {t:"The law requires them to use two sources.", why:"Researchers compare sources because it’s good method, not because a law requires it."}
    ]},
    {id:"e2u3-q59", lesson:"e2u3-l8", level:3, q:"A website ranks countries by their recorded rate of sexual offenses. Country A’s rate is three times Country B’s. What is the most careful conclusion?", options:[
-     {t:"Laws, reporting and recording may differ, so A isn’t necessarily more dangerous.", ok:true, why:"Right. The figures alone don’t show that A is more dangerous. Countries define offenses differently, and reporting depends on trust in police. Where reporting is easier, recorded rates can be higher."},
-     {t:"Country A is three times as dangerous as Country B, because the rates come from official records.", why:"That reads recorded crime as real crime and ignores differences in definitions and reporting."},
-     {t:"Country B’s police must be hiding crimes.", why:"Nothing in the figures shows this. Many factors affect recorded rates."},
-     {t:"Rates can never be compared between places.", why:"Rates are designed for comparison. The caution is about definitions and reporting."}
+     {t:"Laws, reporting and recording may differ, so A isn’t necessarily more dangerous.", ok:true, why:"The figures alone don’t show that A is more dangerous. Countries define offenses differently, and reporting depends on trust in the police. Where it’s easier to report, recorded rates can be higher."},
+     {t:"Country A is three times as dangerous as Country B, because the rates come from official records.", why:"This treats recorded crime as if it were real crime, and it ignores differences in definitions and reporting."},
+     {t:"Country B’s police must be hiding crimes.", why:"The figures don’t show this. Many factors affect recorded rates."},
+     {t:"Rates can never be compared between places.", why:"Rates are designed for comparison. You just need to be careful about different definitions and reporting."}
    ]},
    {id:"e2u3-q60", lesson:"e2u3-l8", level:2, q:"A town of 50,000 people recorded 75 car thefts last year. What is the rate per 100,000 people?", options:[
-     {t:"150", ok:true, why:"75 ÷ 50,000 × 100,000 = 150 per 100,000."},
-     {t:"1.5", why:"That is the rate per 1,000 people. Multiply by 100,000, not 1,000."},
-     {t:"75", why:"75 is the count. A rate divides by the population first."},
-     {t:"667", why:"That divides the population by the count. Divide the count by the population."}
+     {t:"150", ok:true, why:"Divide the thefts by the population, then multiply by 100,000: 75 ÷ 50,000 × 100,000 = 150 per 100,000."},
+     {t:"1.5", why:"You found the rate per 1,000 people. Multiply by 100,000, not 1,000."},
+     {t:"75", why:"75 is the number of thefts. For a rate, you first divide by the population."},
+     {t:"667", why:"You divided the population by the count. Divide the count by the population instead."}
    ]},
    /* ---- Income, wealth and class (e2u3-l2) ---- */
    {id:"e2u3-q10", lesson:"e2u3-l2", level:1, q:"What is the difference between income and wealth?", options:[
-     {t:"Income is money coming in; wealth is assets minus debts.", ok:true, why:"Income is money coming in over time (a flow); wealth is the net value of what you own minus what you owe at one moment (a stock)."},
-     {t:"They are the same thing measured in different currencies.", why:"They measure different things: flow versus stock."},
-     {t:"Income includes property; wealth includes only wages.", why:"It’s the other way round: property is part of wealth; wages are income."},
+     {t:"Income is money coming in; wealth is assets minus debts.", ok:true, why:"Income is a flow: it’s money that comes in over time. Wealth is a stock: it’s what you own minus what you owe at one moment."},
+     {t:"They are the same thing measured in different currencies.", why:"Income and wealth measure different things. Income is a flow, and wealth is a stock."},
+     {t:"Income includes property; wealth includes only wages.", why:"It’s the other way round. Property is part of wealth, and wages are income."},
      {t:"Wealth is income after tax.", why:"Income after tax is still income. Wealth is assets minus debts."}
    ]},
    {id:"e2u3-q11", lesson:"e2u3-l2", level:2, q:"Dr Fatima trained as a surgeon abroad and now works as a hospital porter while her qualifications are assessed. Which concept fits best?", options:[
-     {t:"Low status consistency", ok:true, why:"Her education ranks high while her occupation and income rank low: an inconsistent status."},
-     {t:"A caste system", why:"Nothing suggests her position is fixed by birth."},
-     {t:"Upward intergenerational mobility", why:"That compares generations; this is about the mismatch in her own current position."},
-     {t:"The Davis–Moore hypothesis", why:"That’s a theory of why roles are rewarded, not a description of her situation."}
+     {t:"Low status consistency", ok:true, why:"Fatima’s education ranks high, but her occupation and income rank low. Her ranks don’t match, so her status is inconsistent."},
+     {t:"A caste system", why:"The question doesn’t suggest that Fatima’s position is fixed by birth."},
+     {t:"Upward intergenerational mobility", why:"Intergenerational mobility compares generations. This question is about a mismatch in Fatima’s own current position."},
+     {t:"The Davis–Moore hypothesis", why:"The Davis–Moore hypothesis explains why roles are rewarded. It doesn’t describe Fatima’s situation."}
    ]},
    {id:"e2u3-q12", lesson:"e2u3-l2", level:1, q:"Which feature is typical of a caste system?", options:[
-     {t:"Position fixed at birth, marrying within the group", ok:true, why:"A closed position set at birth, and marriage only within the group, are the core features of caste."},
-     {t:"Movement up the ranks through education and hard work", why:"That describes a class system’s openness."},
-     {t:"Rewards based purely on merit", why:"That describes the ideal of meritocracy."},
-     {t:"Marriage across groups is common", why:"Marrying across groups is a class-system feature."}
+     {t:"Position fixed at birth, marrying within the group", ok:true, why:"In a caste system, people’s position is set at birth and they marry only within their group. These are the core features of caste."},
+     {t:"Movement up the ranks through education and hard work", why:"This describes a class system, which is more open."},
+     {t:"Rewards based purely on merit", why:"This describes the ideal of meritocracy."},
+     {t:"Marriage across groups is common", why:"Marriage across groups is a feature of class systems."}
    ]},
    {id:"e2u3-q18", lesson:"e2u3-l2", level:1, q:"An OECD study (2018) compared income and wealth inequality. What did it find?", options:[
-     {t:"Wealth was about twice as concentrated as income.", ok:true, why:"The top 10% held on average 52% of household wealth. These are the study’s findings for the OECD countries it covered."},
-     {t:"Income was more unequal than wealth in most countries.", why:"It found the opposite: wealth is far more concentrated."},
-     {t:"Wealth and income were equally unequal.", why:"Wealth concentration was about twice the level of income inequality."},
-     {t:"The bottom 60% held most of the wealth.", why:"The least wealthy 60% held a little over 12%."}
+     {t:"Wealth was about twice as concentrated as income.", ok:true, why:"On average, the top 10% held 52% of household wealth. The study’s findings are for the OECD countries that it covered."},
+     {t:"Income was more unequal than wealth in most countries.", why:"The study found the opposite: wealth is far more concentrated than income."},
+     {t:"Wealth and income were equally unequal.", why:"The study found a big difference: wealth was about twice as concentrated as income."},
+     {t:"The bottom 60% held most of the wealth.", why:"The least wealthy 60% held only a little over 12% of the wealth."}
    ]},
    {id:"e2u3-q61", lesson:"e2u3-l2", level:2, q:"Leila owns a car worth 15,000 and has savings of 30,000. She owes 52,000 on loans. She earns 4,000 a month. What is her wealth?", options:[
-     {t:"−7,000", ok:true, why:"Assets 15,000 + 30,000 = 45,000. Debts 52,000. Wealth = 45,000 − 52,000 = −7,000. Her monthly pay is income, so it isn’t included."},
-     {t:"45,000", why:"That is her assets only. Subtract what she owes."},
+     {t:"−7,000", ok:true, why:"Her assets are 15,000 + 30,000 = 45,000, and her debts are 52,000. So her wealth is 45,000 − 52,000 = −7,000. Her monthly pay is income, so it isn’t included."},
+     {t:"45,000", why:"You only counted her assets. Subtract what she owes."},
      {t:"−3,000", why:"You added her monthly pay. Pay is income, not something she owns."},
-     {t:"97,000", why:"You added the debts to the assets. Debts reduce wealth."}
+     {t:"97,000", why:"You added her debts to her assets. Debts reduce wealth, so subtract them."}
    ]},
    {id:"e2u3-q62", lesson:"e2u3-l2", level:1, q:"Who made the word “meritocracy” popular, and how?", options:[
-     {t:"Michael Young, in a 1958 satire that warned against such a society", ok:true, why:"Right. Young imagined a society where people at the top believed they fully deserved their place, and he saw dangers in it."},
+     {t:"Michael Young, in a 1958 satire that warned against such a society", ok:true, why:"Young imagined a society where the people at the top believed they fully deserved their place, and he saw dangers in it."},
      {t:"Karl Marx, in a plan for a workers’ state", why:"Marx wrote about class and ownership, not meritocracy."},
-     {t:"Kingsley Davis and Wilbert Moore, in their 1945 article", why:"Their article is about why unequal rewards might be useful, not the origin of the word."},
-     {t:"Max Weber, in Economy and Society", why:"Weber wrote about class, status and party."}
+     {t:"Kingsley Davis and Wilbert Moore, in their 1945 article", why:"Their article is about why unequal rewards might be useful. It isn’t where the word comes from."},
+     {t:"Max Weber, in Economy and Society", why:"Weber wrote about class, status and party, not meritocracy."}
    ]},
    /* ---- Mobility and theories (e2u3-l9) ---- */
    {id:"e2u3-q13", lesson:"e2u3-l9", level:2, q:"Over ten years, machines replace most jobs in a region’s textile factories. Thousands of workers move into lower-paid, insecure work. What kind of mobility is this mainly?", options:[
-     {t:"Downward structural mobility", ok:true, why:"Right. Whole groups moved down because the economy changed, not because of each person’s choices."},
-     {t:"Upward intergenerational mobility", why:"The workers moved down, and the change happened within their own working lives, not between generations."},
-     {t:"Low status consistency", why:"Status consistency compares one person’s ranks on different measures. The case is about many people moving down together."},
-     {t:"Proof that the region is a meritocracy", why:"The workers lost jobs because machines replaced them. That says nothing about rewards following merit."}
+     {t:"Downward structural mobility", ok:true, why:"Whole groups moved down because the economy changed, not because of each person’s choices."},
+     {t:"Upward intergenerational mobility", why:"The workers moved down, not up. It also happened within their own working lives, not between generations."},
+     {t:"Low status consistency", why:"Status consistency compares one person’s ranks on different measures. This question is about many people moving down together."},
+     {t:"Proof that the region is a meritocracy", why:"The workers lost their jobs because machines replaced them. This doesn’t tell us whether rewards follow merit."}
    ]},
    {id:"e2u3-q14", lesson:"e2u3-l9", level:3, q:"A football star earns 200 times as much as a nurse. A commentator says: “That proves football matters more to society.” Which reply reflects Tumin’s critique of the Davis–Moore hypothesis?", options:[
-     {t:"High pay doesn’t prove importance; markets, power and access also shape pay.", ok:true, why:"Right. Pay also depends on who can reach the role. Tumin argued that importance is hard to measure, so using pay to prove importance is circular. He also said stratification shapes who gets the chance to train."},
-     {t:"Nurses should be paid exactly as much as football stars.", why:"Tumin’s critique explains how stratification works. It isn’t a pay recommendation."},
-     {t:"The commentator is right: in every society, rewards always follow a job’s importance.", why:"That is close to the Davis–Moore view that Tumin criticized."},
+     {t:"High pay doesn’t prove importance; markets, power and access also shape pay.", ok:true, why:"Pay also depends on who can reach the role. Tumin argued that importance is hard to measure, so using pay to prove importance is circular. He also said that stratification shapes who gets the chance to train."},
+     {t:"Nurses should be paid exactly as much as football stars.", why:"Tumin’s critique explains how stratification works. It doesn’t recommend what people should be paid."},
+     {t:"The commentator is right: in every society, rewards always follow a job’s importance.", why:"This is close to the Davis–Moore view that Tumin criticized."},
      {t:"Pay is decided only by government.", why:"Tumin’s point is about how stratification works, not about who sets pay."}
    ]},
    {id:"e2u3-q15", lesson:"e2u3-l9", level:1, q:"In Marx’s theory, the bourgeoisie are:", options:[
-     {t:"Those who own the means of production", ok:true, why:"Marx defined classes by their relationship to production; owners are the bourgeoisie."},
-     {t:"Workers who sell their labor", why:"That’s the proletariat."},
-     {t:"Government officials", why:"Marx’s classes are defined by ownership, not office."},
-     {t:"People with high social honor", why:"Social honor is Weber’s ‘status’, a separate dimension."}
+     {t:"Those who own the means of production", ok:true, why:"Marx defined classes by their relationship to production, and he called the owners the bourgeoisie."},
+     {t:"Workers who sell their labor", why:"Marx called the workers the proletariat."},
+     {t:"Government officials", why:"Marx defined classes by what people own, not by the office they hold."},
+     {t:"People with high social honor", why:"Weber called social honor “status”, and he saw it as a separate dimension."}
    ]},
    {id:"e2u3-q16", lesson:"e2u3-l9", level:2, q:"A village elder has little money but great respect and influence in community decisions. Which thinker’s framework best captures this?", options:[
-     {t:"Weber: class, status and party are separate dimensions", ok:true, why:"Low class (economic position) can coexist with high status (honor) and party (power)."},
-     {t:"Marx: bourgeoisie and proletariat", why:"A two-class model based on ownership can’t capture honor and influence without wealth."},
-     {t:"Davis–Moore: rewards follow importance", why:"Her rewards aren’t monetary, so the hypothesis doesn’t explain her standing well."},
-     {t:"Merton: strain theory", why:"Strain theory is about deviance, not dimensions of rank."}
+     {t:"Weber: class, status and party are separate dimensions", ok:true, why:"For Weber, someone can have a low class (economic position) and still have high status (honor) and power (party), just like this elder."},
+     {t:"Marx: bourgeoisie and proletariat", why:"Marx’s model has two classes and is based on ownership. It can’t explain honor and influence without wealth."},
+     {t:"Davis–Moore: rewards follow importance", why:"The elder’s rewards aren’t money, so the hypothesis doesn’t explain their standing well."},
+     {t:"Merton: strain theory", why:"Strain theory is about deviance, not about the dimensions of rank."}
    ]},
    {id:"e2u3-q17", lesson:"e2u3-l9", level:3, q:"Amara’s grandparents were street vendors; her parents were teachers; Amara is a doctor. A newspaper says this proves “anyone can make it” in her country. What’s the strongest critique?", options:[
-     {t:"One family’s story can’t show how common mobility is.", ok:true, why:"Mobility must be measured across the whole population. Individual stories are real but can be exceptional. To know the rates of mobility, and whether chances differ by family background, you need data on the whole population."},
+     {t:"One family’s story can’t show how common mobility is.", ok:true, why:"Amara’s story is real, but it could be an exception. To know how common mobility is, and whether chances differ by family background, you need data on the whole population."},
      {t:"Her family experienced downward mobility.", why:"Each generation moved up, so this is upward intergenerational mobility."},
-     {t:"Her story shows a caste system at work.", why:"Each generation changed position, which a caste system wouldn’t allow. The question is how typical her story is."},
-     {t:"Mobility between generations isn’t possible in class systems.", why:"Class systems allow mobility; the question is how much and for whom."}
+     {t:"Her story shows a caste system at work.", why:"Each generation changed position, and a caste system wouldn’t allow that. The question is how typical Amara’s story is."},
+     {t:"Mobility between generations isn’t possible in class systems.", why:"Class systems allow mobility. The question is how much there is and who gets it."}
    ]},
    {id:"e2u3-q63", lesson:"e2u3-l9", level:3, q:"Across countries, those with more income inequality tend to have less mobility between generations (the “Great Gatsby curve”). What can you conclude from this pattern alone?", options:[
-     {t:"They go together, but the pattern alone doesn’t show which causes which.", ok:true, why:"Right. It is a correlation. Inequality might reduce mobility, low mobility might raise inequality, or other factors might affect both."},
+     {t:"They go together, but the pattern alone doesn’t show which causes which.", ok:true, why:"The pattern is a correlation. Inequality might reduce mobility, low mobility might raise inequality, or other factors might affect both."},
      {t:"Inequality definitely causes low mobility.", why:"A correlation across countries can’t show cause on its own."},
      {t:"Mobility is the same in all countries.", why:"The curve shows that mobility differs between countries."},
      {t:"Low mobility only happens in rich countries, where inequality is highest.", why:"The pattern covers countries at many income levels."}
    ]},
    /* ---- Measuring global inequality (e2u3-l3) ---- */
    {id:"e2u3-q19", lesson:"e2u3-l3", level:1, q:"Since June 2025, what is the World Bank’s international (extreme) poverty line?", options:[
-     {t:"$3.00 per person per day, in 2021 PPP dollars", ok:true, why:"The June 2025 update set the line at $3.00 using 2021 purchasing power parities."},
-     {t:"$1.90 per person per day", why:"That’s an older line (2011 prices), still printed in the textbook."},
-     {t:"$2.15 per person per day", why:"That was the line based on 2017 prices; it was replaced in 2025."},
-     {t:"$3.00 per household per day at market exchange rates", why:"The line is per person, and in PPP dollars, not exchange rates."}
+     {t:"$3.00 per person per day, in 2021 PPP dollars", ok:true, why:"The World Bank set the line at $3.00 in its June 2025 update, using 2021 purchasing power parities."},
+     {t:"$1.90 per person per day", why:"$1.90 is an older line, based on 2011 prices. The textbook still prints it."},
+     {t:"$2.15 per person per day", why:"$2.15 was the line based on 2017 prices, and it was replaced in 2025."},
+     {t:"$3.00 per household per day at market exchange rates", why:"The line is per person, not per household. It’s also in PPP dollars, not at market exchange rates."}
    ]},
    {id:"e2u3-q20", lesson:"e2u3-l3", level:1, q:"The Human Development Index combines which dimensions?", options:[
      {t:"A long and healthy life, knowledge, and a decent standard of living", ok:true, why:"UNDP measures these with life expectancy, years of schooling and GNI per capita."},
-     {t:"Income, wealth and the Gini coefficient", why:"The HDI doesn’t include wealth or inequality measures directly."},
-     {t:"Military power, trade and population", why:"None of these are HDI dimensions."},
-     {t:"Happiness, freedom and trust", why:"Those appear in other indices, not the HDI."}
+     {t:"Income, wealth and the Gini coefficient", why:"The HDI doesn’t directly include wealth or measures of inequality."},
+     {t:"Military power, trade and population", why:"The HDI doesn’t include any of these."},
+     {t:"Happiness, freedom and trust", why:"Other indices include these, but the HDI doesn’t."}
    ]},
    {id:"e2u3-q21", lesson:"e2u3-l3", level:2, q:"Using the World Bank thresholds in force from July 1, 2026, a country with GNI per capita of US$12,000 is:", options:[
-     {t:"Upper-middle income", ok:true, why:"Upper-middle runs from $4,636 to $14,375."},
-     {t:"High income", why:"High income starts above $14,375."},
-     {t:"Lower-middle income", why:"Lower-middle tops out at $4,635."},
-     {t:"Low income", why:"Low income is $1,175 or less."}
+     {t:"Upper-middle income", ok:true, why:"The upper-middle group runs from $4,636 to $14,375, and $12,000 is in that range."},
+     {t:"High income", why:"High income starts above $14,375, so $12,000 isn’t enough."},
+     {t:"Lower-middle income", why:"The lower-middle group ends at $4,635, and $12,000 is far above that."},
+     {t:"Low income", why:"Low income means $1,175 or less."}
    ]},
    {id:"e2u3-q22", lesson:"e2u3-l3", level:2, q:"Tomás lives in a high-income country. His income is well above $8.30 a day but below 60% of his country’s median, and he can’t afford things most people there consider normal. He is experiencing:", options:[
-     {t:"Relative poverty", ok:true, why:"He has much less than most people in his own society: relative poverty."},
-     {t:"Absolute (extreme) poverty", why:"He is far above the fixed international line for extreme poverty."},
-     {t:"Structural mobility", why:"That’s about whole groups moving between classes."},
-     {t:"Status consistency", why:"That concerns how evenly someone ranks across factors, not poverty."}
+     {t:"Relative poverty", ok:true, why:"Tomás has much less than most people in his own society, and that’s relative poverty."},
+     {t:"Absolute (extreme) poverty", why:"Tomás is far above the fixed international line for extreme poverty."},
+     {t:"Structural mobility", why:"Structural mobility is about whole groups moving between classes."},
+     {t:"Status consistency", why:"Status consistency is about how evenly someone ranks across factors, not about poverty."}
    ]},
    {id:"e2u3-q26", lesson:"e2u3-l3", level:2, q:"Why does the World Bank express its poverty line in PPP dollars?", options:[
-     {t:"To reflect what money buys in each country", ok:true, why:"PPP converts according to local prices, so $3.00 means the same purchasing power everywhere."},
-     {t:"Because all countries use US dollars", why:"They don’t; PPP is a conversion method for comparing local currencies."},
-     {t:"So that the line never has to be updated", why:"The line is updated when new price data arrive, as it was in 2025. PPP is about comparing what money buys."},
-     {t:"Because exchange rates are always equal to PPP", why:"They often differ a lot, which is why PPP is needed."}
+     {t:"To reflect what money buys in each country", ok:true, why:"PPP takes local prices into account, so $3.00 buys the same amount everywhere."},
+     {t:"Because all countries use US dollars", why:"Not every country uses US dollars. PPP is a way to convert local currencies so that you can compare them."},
+     {t:"So that the line never has to be updated", why:"The World Bank updates the line when new price data arrive, as it did in 2025. PPP is about comparing what money buys."},
+     {t:"Because exchange rates are always equal to PPP", why:"Exchange rates and PPP often differ a lot, and that’s why PPP is needed."}
    ]},
    {id:"e2u3-q27", lesson:"e2u3-l3", level:3, q:"Over 20 years, a country’s GNI per capita doubled, but the number of people living below $3.00 a day barely changed. Which explanation is most plausible?", options:[
-     {t:"Most of the growth went to households that were already better off.", ok:true, why:"Right. GNI per capita is an average. It can rise a lot while the poorest households gain little."},
-     {t:"GNI per capita can’t rise unless poverty falls.", why:"It can. An average says nothing about how income is shared."},
-     {t:"The country must have moved down to a lower income group.", why:"A higher GNI per capita moves a country up, not down."},
-     {t:"The $3.00 line ignores growth because it uses market exchange rates.", why:"The line uses PPP dollars, not exchange rates. The issue is how growth was shared."}
+     {t:"Most of the growth went to households that were already better off.", ok:true, why:"GNI per capita is an average, so it can rise a lot while the poorest households gain little."},
+     {t:"GNI per capita can’t rise unless poverty falls.", why:"GNI per capita can rise even if poverty doesn’t fall. An average doesn’t tell you how income is shared."},
+     {t:"The country must have moved down to a lower income group.", why:"A higher GNI per capita can move a country up to a higher income group, not down."},
+     {t:"The $3.00 line ignores growth because it uses market exchange rates.", why:"The line uses PPP dollars, not exchange rates. The problem here is how the growth was shared."}
    ]},
    /* ---- Theories of global inequality (e2u3-l10) ---- */
    {id:"e2u3-q23", lesson:"e2u3-l10", level:1, q:"Which theory argues that poorer countries were made poor by colonialism and unequal ties to rich countries?", options:[
      {t:"Dependency theory", ok:true, why:"Dependency theorists such as Frank argued that rich countries created underdevelopment and keep it going."},
      {t:"Modernization theory", why:"Modernization theory says poorer countries are at an earlier stage and can catch up."},
-     {t:"Labeling theory", why:"That’s a theory of deviance."},
-     {t:"The Davis–Moore hypothesis", why:"That’s a functionalist theory of stratification within societies."}
+     {t:"Labeling theory", why:"Labeling theory is about deviance, not about poor and rich countries."},
+     {t:"The Davis–Moore hypothesis", why:"The Davis–Moore hypothesis is a functionalist theory about stratification within societies."}
    ]},
    {id:"e2u3-q24", lesson:"e2u3-l10", level:3, q:"An analyst says: “South Korea grew rich through deep involvement in world trade with rich countries.” Which theory does this fact challenge most?", options:[
-     {t:"Dependency theory, which links rich-country ties to poverty", ok:true, why:"Dependency theory predicts that close ties to rich countries keep poorer countries poor. Successful growth through trade with the core is hard to square with classic dependency predictions."},
-     {t:"Modernization theory, which predicts countries can industrialize", why:"Industrialization and growth are broadly what modernization theory predicts."},
-     {t:"World-systems theory, which says no country can change position", why:"World-systems theory expects that countries can move between positions."},
-     {t:"Conflict theory of deviance", why:"That’s about crime and power, not national development."}
+     {t:"Dependency theory, which links rich-country ties to poverty", ok:true, why:"Dependency theory predicts that close ties to rich countries keep poorer countries poor. South Korea grew through trade with the core, so its success is hard to explain with the classic theory."},
+     {t:"Modernization theory, which predicts countries can industrialize", why:"Modernization theory broadly predicts that countries can industrialize and grow, so this fact fits it."},
+     {t:"World-systems theory, which says no country can change position", why:"World-systems theory actually expects that countries can move between positions."},
+     {t:"Conflict theory of deviance", why:"The conflict theory of deviance is about crime and power, not national development."}
    ]},
    {id:"e2u3-q25", lesson:"e2u3-l10", level:1, q:"In world-systems theory, which countries are both exploited by the core and able to exploit the periphery?", options:[
-     {t:"Semi-peripheral countries", ok:true, why:"Wallerstein’s semi-periphery is in between, playing both roles."},
-     {t:"Core countries", why:"Core countries dominate the system rather than being exploited."},
+     {t:"Semi-peripheral countries", ok:true, why:"Wallerstein’s semi-periphery is in between, so its countries play both roles."},
+     {t:"Core countries", why:"Core countries dominate the system, so they aren’t the ones being exploited."},
      {t:"Peripheral countries", why:"Peripheral countries have little power to exploit others."},
-     {t:"Second World countries", why:"That’s a Cold War label, not a world-systems category."}
+     {t:"Second World countries", why:"Second World is a Cold War label, not a world-systems category."}
    ]},
    {id:"e2u3-q64", lesson:"e2u3-l10", level:1, q:"What would modernization theory recommend for a poor, mostly farming country?", options:[
-     {t:"Invest in industry, technology and schools to reach take-off", ok:true, why:"Right. It would also build modern institutions. Modernization theory says poorer countries can develop by following the path of richer ones."},
-     {t:"Cut trade links with rich countries", why:"Reducing dependence on rich countries is closer to dependency theory’s advice."},
-     {t:"Accept a permanent place in the periphery and keep exporting raw crops", why:"No theory in this lesson recommends that, and world-systems theory expects movement between zones."},
-     {t:"Return to a traditional economy", why:"Modernization theory sees traditional society as the first stage to move beyond."}
+     {t:"Invest in industry, technology and schools to reach take-off", ok:true, why:"Modernization theory says that poorer countries can develop by following the path of richer ones. It would also recommend building modern institutions."},
+     {t:"Cut trade links with rich countries", why:"This is closer to dependency theory, which would advise a country to depend less on rich countries."},
+     {t:"Accept a permanent place in the periphery and keep exporting raw crops", why:"No theory in this lesson recommends this, and world-systems theory expects that countries can move between zones."},
+     {t:"Return to a traditional economy", why:"Modernization theory sees traditional society as the first stage, and countries should move beyond it."}
    ]},
    {id:"e2u3-q65", lesson:"e2u3-l10", level:2, q:"Raúl Prebisch argued that prices of raw materials tend to fall compared with prices of manufactured goods. What does this mean for a country that exports coffee and imports machines?", options:[
-     {t:"Over time it must sell more coffee to buy the same number of machines.", ok:true, why:"Right. This is the worsening terms of trade that dependency theorists stressed."},
-     {t:"It will get richer automatically, because it can export more and more coffee.", why:"If coffee prices fall compared with machines, exporting more may only keep it in place."},
-     {t:"Machine prices will fall faster than coffee prices.", why:"That is the opposite of Prebisch’s argument."},
-     {t:"It will become a core country.", why:"Exporting raw materials is a feature of the periphery in world-systems terms."}
+     {t:"Over time it must sell more coffee to buy the same number of machines.", ok:true, why:"Dependency theorists stressed this problem and called it worsening terms of trade."},
+     {t:"It will get richer automatically, because it can export more and more coffee.", why:"If coffee gets cheaper compared with machines, the country may have to export more just to stay in the same place."},
+     {t:"Machine prices will fall faster than coffee prices.", why:"Prebisch argued the opposite."},
+     {t:"It will become a core country.", why:"In world-systems terms, exporting raw materials is a feature of the periphery."}
    ]},
    {id:"e2u3-q66", lesson:"e2u3-l10", level:3, q:"Country K buys advanced machinery and software from rich countries, assembles electronics with mid-level wages, and buys cheap raw materials from poorer countries. In world-systems terms, Country K is most likely in:", options:[
-     {t:"The semi-periphery", ok:true, why:"Right. It depends on the core for technology but can buy cheaply from the periphery: the in-between position."},
+     {t:"The semi-periphery", ok:true, why:"Country K depends on the core for technology, but it can buy cheaply from the periphery. That puts it in between."},
      {t:"The core", why:"Core countries control advanced technology and finance. Country K buys these from others."},
      {t:"The periphery", why:"Periphery countries mainly supply raw materials and cheap labor. Country K manufactures and buys raw materials from others."},
-     {t:"The Third World", why:"That is a Cold War label, not a world-systems category."}
+     {t:"The Third World", why:"Third World is a Cold War label, not a world-systems category."}
    ]},
    /* ---- Race and ethnicity (e2u3-l4) ---- */
    {id:"e2u3-q28", lesson:"e2u3-l4", level:1, q:"What do sociologists mean when they say race is a social construction?", options:[
-     {t:"Societies create the categories, which have real effects.", ok:true, why:"Racial categories vary across places and times. They are social decisions, not natural boundaries, yet they shape people’s lives."},
-     {t:"Race has no effect on people’s lives.", why:"Socially constructed doesn’t mean unreal; race shapes treatment, wealth and health."},
-     {t:"Racial categories are fixed by genetics.", why:"Human genetic variation is mostly gradual and greater within groups than between them."},
-     {t:"Race and ethnicity mean exactly the same thing in every society.", why:"Ethnicity is about shared culture. Race is about visible physical difference that is given meaning."}
+     {t:"Societies create the categories, which have real effects.", ok:true, why:"Racial categories vary across places and times because societies decide on them. They aren’t natural boundaries, but they still shape people’s lives."},
+     {t:"Race has no effect on people’s lives.", why:"Something can be socially constructed and still be real. Race shapes treatment, wealth and health."},
+     {t:"Racial categories are fixed by genetics.", why:"Human genetic variation is mostly gradual, and it’s greater within groups than between them."},
+     {t:"Race and ethnicity mean exactly the same thing in every society.", why:"Ethnicity is about shared culture. Race is about visible physical differences that people give meaning to."}
    ]},
    {id:"e2u3-q29", lesson:"e2u3-l4", level:1, q:"Which is an example of ethnicity rather than race?", options:[
      {t:"Identifying as Kurdish through shared culture", ok:true, why:"Ethnicity is based on shared culture and history, such as language and customs."},
-     {t:"Being classified by skin color on an official form", why:"Classification by perceived physical features is a racial category."},
-     {t:"Having a particular blood type", why:"That’s a biological trait, not an ethnic identity."},
-     {t:"Being a citizen of a country", why:"Citizenship is a legal status; many ethnic groups can share one nationality."}
+     {t:"Being classified by skin color on an official form", why:"The form classifies people by physical features that others see, so this is a racial category."},
+     {t:"Having a particular blood type", why:"A blood type is a biological trait, not an ethnic identity."},
+     {t:"Being a citizen of a country", why:"Citizenship is a legal status, and many ethnic groups can share one nationality."}
    ]},
    {id:"e2u3-q32", lesson:"e2u3-l4", level:2, q:"In a city, migrant workers make up 55% of residents. They can’t vote in city elections, and many jobs are closed to them. In sociological terms, the migrant workers are:", options:[
-     {t:"A minority group, because they have less power and face unequal treatment", ok:true, why:"Right. In sociology, a minority group is defined by less power and unequal treatment, not by size."},
-     {t:"The dominant group, because they are the majority", why:"Being the larger group doesn’t bring power. The residents who can vote and get any job hold more power."},
+     {t:"A minority group, because they have less power and face unequal treatment", ok:true, why:"The migrant workers have less power and are treated unequally. In sociology, that’s what makes a minority group, whatever its size."},
+     {t:"The dominant group, because they are the majority", why:"A larger group doesn’t automatically have more power. The residents who can vote and get any job hold more power."},
      {t:"Neither, because a minority must be under 50%", why:"Wirth’s definition is about unequal treatment, not percentages."},
-     {t:"An example of amalgamation", why:"Amalgamation means groups blending into a new group. Here one group is kept out of rights and jobs."}
+     {t:"An example of amalgamation", why:"Amalgamation means that groups blend into a new group. Here, one group is kept out of rights and jobs."}
    ]},
    {id:"e2u3-q33", lesson:"e2u3-l4", level:3, q:"Over three generations, a migrant family stops speaking its original language at home and adopts the customs of the majority, by choice. Separately, another state takes Indigenous children to boarding schools and forbids their languages. What do the two cases share, and how do they differ?", options:[
-     {t:"Both are assimilation; the first is voluntary and the second is forced.", ok:true, why:"Both involve taking on the dominant culture; consent is the main difference."},
-     {t:"Both are pluralism.", why:"Pluralism means keeping distinct identities with equal standing, which is lost in both cases."},
-     {t:"The first is amalgamation, and the second is pluralism, because both groups still exist.", why:"Neither label fits. No new blended group forms in the first, and the second destroys a group’s language instead of respecting it."},
-     {t:"Both are expulsion.", why:"No one is forced to leave a territory."}
+     {t:"Both are assimilation; the first is voluntary and the second is forced.", ok:true, why:"In both cases, people take on the dominant culture. The main difference is whether they agreed to it."},
+     {t:"Both are pluralism.", why:"Pluralism means that groups keep distinct identities and have equal standing. Neither case fits that."},
+     {t:"The first is amalgamation, and the second is pluralism, because both groups still exist.", why:"Neither label fits. The first case doesn’t create a new blended group, and the second destroys a group’s language instead of respecting it."},
+     {t:"Both are expulsion.", why:"Expulsion means forcing a group to leave a territory, and that doesn’t happen in either case."}
    ]},
    {id:"e2u3-q67", lesson:"e2u3-l4", level:2, q:"Suppose researchers find that in one city, people who are seen as belonging to a certain racial group are refused apartments more often, though the group has no biological basis. Which idea explains why the category still has real effects?", options:[
-     {t:"The Thomas theorem", ok:true, why:"Right. If people define a situation as real, it is real in its consequences. Landlords act on the category, so it shapes real outcomes, even though it is socially constructed."},
-     {t:"Amalgamation", why:"Amalgamation is groups blending into a new group. It doesn’t explain why a constructed category has effects."},
+     {t:"The Thomas theorem", ok:true, why:"The theorem says that if people define a situation as real, it’s real in its consequences. Landlords act on the category, so it shapes real outcomes, even though it’s socially constructed."},
+     {t:"Amalgamation", why:"Amalgamation means that groups blend into a new group. It doesn’t explain why a constructed category has effects."},
      {t:"The contact hypothesis", why:"The contact hypothesis is about how contact can reduce prejudice."},
-     {t:"Status consistency", why:"Status consistency compares one person’s ranks across measures."}
+     {t:"Status consistency", why:"Status consistency compares one person’s ranks across different measures."}
    ]},
    {id:"e2u3-q68", lesson:"e2u3-l4", level:1, q:"Which of these is one of Wagley and Harris’s features of a minority group?", options:[
-     {t:"Membership is involuntary: people are born into the group", ok:true, why:"Right. The other features are unequal treatment, visible physical or cultural traits, awareness of subordination and marrying within the group."},
-     {t:"The group must be less than half of the population", why:"Size is not one of the features. Minority status is about power."},
+     {t:"Membership is involuntary: people are born into the group", ok:true, why:"The other features are unequal treatment, visible physical or cultural traits, awareness of subordination and marrying within the group."},
+     {t:"The group must be less than half of the population", why:"Size isn’t one of the features. Minority status is about power."},
      {t:"The group must be recent migrants", why:"Many minority groups have lived in a place for centuries, or were there first."},
-     {t:"The group must share one religion", why:"Shared religion can be part of ethnicity, but it is not a defining feature of a minority group."}
+     {t:"The group must share one religion", why:"A shared religion can be part of ethnicity, but it isn’t a defining feature of a minority group."}
    ]},
    /* ---- Prejudice, discrimination and racism (e2u3-l11) ---- */
    {id:"e2u3-q30", lesson:"e2u3-l11", level:2, q:"A hiring manager doesn’t dislike any group but follows a company rule to reject applicants without a local school certificate, which excludes most migrants. Which concept fits best?", options:[
-     {t:"Institutional discrimination", ok:true, why:"A routine rule has unequal effects, regardless of personal feelings. The disadvantage comes from the rule, not from individual prejudice."},
-     {t:"Individual prejudice against migrants", why:"Prejudice is an attitude; the manager has none here."},
-     {t:"A stereotype", why:"No generalized belief about a group is being applied."},
-     {t:"Pluralism", why:"Pluralism is a pattern of equal standing between groups, the opposite of this situation."}
+     {t:"Institutional discrimination", ok:true, why:"A routine rule can have unequal effects, whatever people feel. Here the disadvantage comes from the company’s rule, not from the manager’s prejudice."},
+     {t:"Individual prejudice against migrants", why:"Prejudice is an attitude, and this manager doesn’t dislike any group."},
+     {t:"A stereotype", why:"A stereotype is a generalized belief about a group. The manager is following a rule, not applying a belief."},
+     {t:"Pluralism", why:"Pluralism means that groups have equal standing, so it’s the opposite of this situation."}
    ]},
    {id:"e2u3-q31", lesson:"e2u3-l11", level:1, q:"What is the difference between prejudice and discrimination?", options:[
-     {t:"Prejudice is an attitude; discrimination is an action.", ok:true, why:"Feeling or believing something about a group is prejudice. Treating people unequally is discrimination."},
+     {t:"Prejudice is an attitude; discrimination is an action.", ok:true, why:"If you feel or believe something about a group, that’s prejudice. If you treat people unequally, that’s discrimination."},
      {t:"Prejudice is illegal; discrimination is legal.", why:"Laws usually target discriminatory actions, not attitudes."},
-     {t:"They are the same thing.", why:"They often go together but can occur separately."},
-     {t:"Discrimination is a belief; prejudice is a law.", why:"Neither is right: prejudice is an attitude, discrimination an action."}
+     {t:"They are the same thing.", why:"Prejudice and discrimination often go together, but one can happen without the other."},
+     {t:"Discrimination is a belief; prejudice is a law.", why:"Both halves are wrong. Prejudice is an attitude, and discrimination is an action."}
    ]},
    {id:"e2u3-q34", lesson:"e2u3-l11", level:1, q:"Du Bois’s idea of double consciousness describes:", options:[
-     {t:"Seeing oneself through others’ eyes under racism", ok:true, why:"“Always looking at one’s self through the eyes of others” creates a divided sense of identity. These are Du Bois’s own words from 1897 and The Souls of Black Folk (1903)."},
-     {t:"Speaking two languages fluently", why:"Bilingualism isn’t what Du Bois meant."},
-     {t:"Feeling loyal to two countries at the same time", why:"That describes dual or transnational ties. Du Bois meant seeing oneself through the eyes of a society that looks down on you."},
+     {t:"Seeing oneself through others’ eyes under racism", ok:true, why:"Du Bois wrote about “always looking at one’s self through the eyes of others”, which creates a divided sense of identity. These are his own words from 1897 and The Souls of Black Folk (1903)."},
+     {t:"Speaking two languages fluently", why:"Du Bois didn’t mean speaking two languages."},
+     {t:"Feeling loyal to two countries at the same time", why:"This describes dual or transnational ties. Du Bois meant seeing yourself through the eyes of a society that looks down on you."},
      {t:"Being aware of two theoretical perspectives at once", why:"Double consciousness is about identity under racism, not theory."}
    ]},
    {id:"e2u3-q35", lesson:"e2u3-l11", level:3, q:"Suppose a field experiment sends matched applications to 500 restaurant jobs in one city. Applications with names common in one ethnic minority get fewer callbacks. Which conclusion goes too far?", options:[
-     {t:"Every employer in the country discriminates in hiring.", ok:true, why:"Right, this goes too far. The study shows an average gap among 500 employers in one city and one industry. It can’t label every employer in the country."},
-     {t:"There is evidence of discrimination at the callback stage among these employers.", why:"This is a fair conclusion. Matched applications make the name the only difference."},
-     {t:"The study says little about pay after people are hired.", why:"This is a fair limit. The method measures callbacks, not later steps."},
-     {t:"Similar studies in other cities and industries would show how far the result applies.", why:"This is a sensible next step, not an overreach."}
+     {t:"Every employer in the country discriminates in hiring.", ok:true, why:"This goes too far because the study shows an average gap among 500 employers in one city and one industry. It can’t tell us about every employer in the country."},
+     {t:"There is evidence of discrimination at the callback stage among these employers.", why:"This is a fair conclusion. The applications were matched, so the name was the only difference."},
+     {t:"The study says little about pay after people are hired.", why:"This limit is fair, because the method measures callbacks and not later steps."},
+     {t:"Similar studies in other cities and industries would show how far the result applies.", why:"This is a sensible next step, so it doesn’t go too far."}
    ]},
    {id:"e2u3-q36", lesson:"e2u3-l11", level:3, q:"Which explanation of ethnic inequality comes from the conflict perspective?", options:[
-     {t:"Dominant groups gain from it and use power to keep it.", ok:true, why:"Dominant groups benefit from keeping others in low-paid work and protect their advantage through law and custom. Asking who gains from inequality and how power keeps it in place is the conflict lens."},
-     {t:"Prejudice strengthens loyalty inside the in-group.", why:"That’s a functionalist observation about what prejudice does for a group."},
-     {t:"People learn what race ‘means’ from everyday interactions.", why:"That’s interactionist."},
-     {t:"Inequality is a natural result of biological difference.", why:"Sociologists reject this; race isn’t a biological category."}
+     {t:"Dominant groups gain from it and use power to keep it.", ok:true, why:"The conflict lens asks who gains from inequality and how power keeps it in place. Dominant groups benefit from keeping others in low-paid work, and they protect their advantage through law and custom."},
+     {t:"Prejudice strengthens loyalty inside the in-group.", why:"This is a functionalist observation about what prejudice does for a group."},
+     {t:"People learn what race ‘means’ from everyday interactions.", why:"Interactionists focus on how people learn meanings in everyday life, so this is their explanation."},
+     {t:"Inequality is a natural result of biological difference.", why:"Sociologists reject this explanation, because race isn’t a biological category."}
    ]},
    {id:"e2u3-q69", lesson:"e2u3-l11", level:1, q:"What is colorism?", options:[
-     {t:"Unequal treatment based on skin tone, often within the same ethnic group", ok:true, why:"Right. Researchers have described colorism in many regions, including South Asia, Latin America, East Asia and the United States."},
+     {t:"Unequal treatment based on skin tone, often within the same ethnic group", ok:true, why:"Researchers have described colorism in many regions, including South Asia, Latin America, East Asia and the United States."},
      {t:"A census question about color", why:"Some censuses ask about color, but colorism is a form of unequal treatment."},
-     {t:"Preferring bright colors in clothing", why:"That is a matter of taste, not a sociological term."},
-     {t:"Treating every group the same", why:"Colorism is the opposite: unequal treatment."}
+     {t:"Preferring bright colors in clothing", why:"Liking bright clothes is a matter of taste, not a sociological term."},
+     {t:"Treating every group the same", why:"Colorism is the opposite, because it means unequal treatment."}
    ]},
    /* ---- Sex, gender and sexuality (e2u3-l5) ---- */
    {id:"e2u3-q37", lesson:"e2u3-l5", level:1, q:"What is the difference between sex and gender in sociology?", options:[
-     {t:"Sex is biological; gender is socially constructed.", ok:true, why:"Sex refers to biological characteristics. Gender refers to socially constructed roles, behaviors and expectations. This is the textbook’s and the WHO’s distinction."},
-     {t:"They mean the same thing.", why:"Sociologists separate them because they have different causes and vary differently."},
-     {t:"Gender refers to chromosomes; sex refers to clothing.", why:"That reverses and distorts the definitions."},
-     {t:"Sex is about attraction; gender about bodies.", why:"Attraction is sexual orientation; bodies relate to sex."}
+     {t:"Sex is biological; gender is socially constructed.", ok:true, why:"Sex refers to biological characteristics. Gender refers to socially constructed roles, behaviors and expectations. Both the textbook and the WHO make this distinction."},
+     {t:"They mean the same thing.", why:"Sociologists separate sex and gender because they have different causes and vary in different ways."},
+     {t:"Gender refers to chromosomes; sex refers to clothing.", why:"This mixes up the two definitions. Chromosomes are part of sex, not gender."},
+     {t:"Sex is about attraction; gender about bodies.", why:"Attraction is about sexual orientation, and bodies are about sex."}
    ]},
    {id:"e2u3-q38", lesson:"e2u3-l5", level:2, q:"Lucía was assigned female at birth and knows herself to be a woman. She is attracted to women. Which description is accurate?", options:[
-     {t:"She is cisgender; orientation is a separate dimension.", ok:true, why:"Her identity matches her assigned sex (cisgender); who she is attracted to is her orientation, whatever word she uses for it (lesbian, gay, bisexual or another). The two dimensions are separate."},
+     {t:"She is cisgender; orientation is a separate dimension.", ok:true, why:"Lucía’s identity matches her assigned sex, so she’s cisgender. Who she’s attracted to is her orientation, whatever word she uses for it (lesbian, gay, bisexual or another). The two dimensions are separate."},
      {t:"She is transgender because she is attracted to women.", why:"Transgender is about gender identity, not attraction."},
-     {t:"Her gender identity is lesbian.", why:"Lesbian describes sexual orientation, not gender identity."},
-     {t:"She is intersex.", why:"Intersex refers to sex characteristics, which aren’t described here."}
+     {t:"Her gender identity is lesbian.", why:"The word lesbian describes sexual orientation, not gender identity."},
+     {t:"She is intersex.", why:"Intersex refers to sex characteristics, and the question doesn’t describe Lucía’s."}
    ]},
    {id:"e2u3-q70", lesson:"e2u3-l5", level:1, q:"How is being intersex different from being transgender?", options:[
-     {t:"Intersex is about sex characteristics; transgender is about gender identity.", ok:true, why:"Right. An intersex person is born with sex characteristics that don’t fit typical definitions. A transgender person’s gender identity differs from the sex assigned at birth."},
-     {t:"They mean the same thing.", why:"They describe different dimensions: bodies and identity."},
+     {t:"Intersex is about sex characteristics; transgender is about gender identity.", ok:true, why:"An intersex person is born with sex characteristics that don’t fit typical definitions. A transgender person’s gender identity differs from the sex they were assigned at birth."},
+     {t:"They mean the same thing.", why:"The two words describe different dimensions. One is about bodies, and the other is about identity."},
      {t:"Intersex is a sexual orientation.", why:"Orientation is about attraction. Intersex is about sex characteristics."},
-     {t:"Transgender is about chromosomes and hormones; intersex is about a person’s identity.", why:"That reverses the two."}
+     {t:"Transgender is about chromosomes and hormones; intersex is about a person’s identity.", why:"This answer has the two the wrong way round."}
    ]},
    {id:"e2u3-q71", lesson:"e2u3-l5", level:2, q:"A doctor asks every adult woman patient, “Do you have a husband?” Which concept describes the assumption behind the question?", options:[
-     {t:"Heteronormativity", ok:true, why:"Right. The question assumes that a woman’s partner will be a man, treating heterosexuality as the default."},
-     {t:"Gender expression", why:"Gender expression is how a person presents themselves. The issue is the doctor’s assumption."},
-     {t:"Intersex", why:"Intersex is about sex characteristics. Nothing here is about bodies."},
+     {t:"Heteronormativity", ok:true, why:"The doctor assumes that a woman’s partner will be a man. This treats heterosexuality as the default."},
+     {t:"Gender expression", why:"Gender expression is how a person presents themselves. The problem here is what the doctor assumes."},
+     {t:"Intersex", why:"Intersex is about sex characteristics, and the doctor’s question isn’t about bodies."},
      {t:"The glass ceiling", why:"The glass ceiling is a barrier to top jobs."}
    ]},
    {id:"e2u3-q72", lesson:"e2u3-l5", level:2, q:"Two classmates, one woman and one man, both have several short relationships in a year. Others praise him and gossip harshly about her. Which concept fits?", options:[
-     {t:"The sexual double standard", ok:true, why:"Right. The same behavior is judged differently for women and men. Ira Reiss described this in 1960."},
+     {t:"The sexual double standard", ok:true, why:"The classmates judge the same behavior differently for women and men. Ira Reiss described this in 1960."},
      {t:"Status consistency", why:"Status consistency compares a person’s ranks on education, occupation and income."},
-     {t:"Gender identity", why:"Gender identity is a person’s inner sense of their gender. The case is about how others judge behavior."},
+     {t:"Gender identity", why:"Gender identity is a person’s inner sense of their gender. The question is about how others judge behavior."},
      {t:"Structural mobility", why:"Structural mobility is about whole groups moving between classes."}
    ]},
    {id:"e2u3-q73", lesson:"e2u3-l5", level:3, q:"Samoa recognizes fa’afafine as a third gender, and courts in Nepal and India have recognized a legal third gender. What do such cases suggest?", options:[
-     {t:"Gender categories are shaped by society and can differ between places.", ok:true, why:"Right. Different societies draw gender categories in different ways, which points to social as well as biological influences."},
-     {t:"Biology plays no part in sex characteristics.", why:"Sex characteristics are biological. The cases are about how societies organize gender."},
-     {t:"Every society in the world recognizes exactly three genders in its laws.", why:"Most societies recognize two in law. The point is that the number varies."},
-     {t:"Gender and sexual orientation are the same thing.", why:"They are separate dimensions. The cases are about gender categories."}
+     {t:"Gender categories are shaped by society and can differ between places.", ok:true, why:"Different societies draw gender categories in different ways. That points to social influences as well as biological ones."},
+     {t:"Biology plays no part in sex characteristics.", why:"Sex characteristics are biological. The examples are about how societies organize gender."},
+     {t:"Every society in the world recognizes exactly three genders in its laws.", why:"Most societies recognize two genders in law. The examples show that the number varies."},
+     {t:"Gender and sexual orientation are the same thing.", why:"Gender and sexual orientation are separate dimensions, and these examples are about gender categories."}
    ]},
    /* ---- Gender and inequality (e2u3-l12) ---- */
    {id:"e2u3-q39", lesson:"e2u3-l12", level:1, q:"According to the WEF Global Gender Gap Report 2026, where is the global gender gap largest?", options:[
      {t:"Political empowerment (about 22% closed)", ok:true, why:"Political empowerment has by far the lowest score of the four subindexes."},
-     {t:"Educational attainment", why:"Education is close to parity, at about 97% closed."},
-     {t:"Health and survival", why:"Health and survival is about 96% closed."},
-     {t:"Economic participation", why:"It’s a large gap (about 62% closed) but smaller than politics."}
+     {t:"Educational attainment", why:"Education is close to parity, with about 97% of the gap closed."},
+     {t:"Health and survival", why:"In health and survival, about 96% of the gap is closed."},
+     {t:"Economic participation", why:"The economic gap is large (about 62% closed), but the political gap is larger."}
    ]},
    {id:"e2u3-q40", lesson:"e2u3-l12", level:2, q:"Men’s median monthly pay is 2,000 and women’s is 1,640. What is the gender pay gap as a percentage of men’s pay?", options:[
-     {t:"18%", ok:true, why:"(2,000 − 1,640) ÷ 2,000 = 360 ÷ 2,000 = 0.18 = 18%."},
-     {t:"About 22%", why:"That divides by women’s pay (360 ÷ 1,640). The usual measure divides by men’s pay."},
-     {t:"82%", why:"That is women’s pay as a share of men’s. The gap is 100 − 82 = 18."},
-     {t:"360%", why:"360 is the money difference, not a percentage."}
+     {t:"18%", ok:true, why:"Divide the difference by men’s pay: (2,000 − 1,640) ÷ 2,000 = 360 ÷ 2,000 = 0.18 = 18%."},
+     {t:"About 22%", why:"You divided by women’s pay (360 ÷ 1,640). The usual measure divides by men’s pay."},
+     {t:"82%", why:"You found women’s pay as a share of men’s. The gap is 100 − 82 = 18."},
+     {t:"360%", why:"360 is the difference in money, not a percentage."}
    ]},
    {id:"e2u3-q41", lesson:"e2u3-l12", level:1, q:"Who introduced the concept of “doing gender”?", options:[
-     {t:"Candace West and Don Zimmerman (1987)", ok:true, why:"Their article argued gender is accomplished in everyday interaction."},
+     {t:"Candace West and Don Zimmerman (1987)", ok:true, why:"In their article, West and Zimmerman argued that people accomplish gender in everyday interaction."},
      {t:"Kimberlé Crenshaw (1989)", why:"Crenshaw introduced intersectionality."},
-     {t:"Kingsley Davis and Wilbert Moore (1945)", why:"They wrote about stratification."},
+     {t:"Kingsley Davis and Wilbert Moore (1945)", why:"Davis and Moore wrote about stratification."},
      {t:"Edwin Lemert (1951)", why:"Lemert distinguished primary and secondary deviance."}
    ]},
    {id:"e2u3-q42", lesson:"e2u3-l12", level:3, q:"Suppose a study finds that a company pays men and women the same for each job, yet its overall median pay gap is 20%. What is the most likely explanation?", options:[
-     {t:"Women and men are concentrated in different jobs and levels.", ok:true, why:"For example, there may be fewer women in senior, higher-paid roles. A raw gap can come from occupational segregation and the glass ceiling even when equal pay for equal work is respected."},
-     {t:"The figures must be wrong, because equal pay for each job means no overall gap.", why:"The two measures are different; equal pay per job can coexist with a raw gap."},
-     {t:"Women are paid less for doing identical jobs.", why:"The study found equal pay for each job, so that’s ruled out here."},
-     {t:"The company must be breaking equal pay law.", why:"Equal pay law is about pay for the same or equal work, and the study found that was met. The gap comes from who holds which jobs."}
+     {t:"Women and men are concentrated in different jobs and levels.", ok:true, why:"There may be fewer women in senior, higher-paid roles, for example. Occupational segregation and the glass ceiling can cause a raw gap even when a company respects equal pay for equal work."},
+     {t:"The figures must be wrong, because equal pay for each job means no overall gap.", why:"These are two different measures. A company can pay the same for each job and still have a raw gap."},
+     {t:"Women are paid less for doing identical jobs.", why:"The study found equal pay for each job, so this can’t be the explanation."},
+     {t:"The company must be breaking equal pay law.", why:"Equal pay law is about pay for the same or equal work, and the study found that the company does pay equally. The gap comes from who holds which jobs."}
    ]},
    {id:"e2u3-q43", lesson:"e2u3-l12", level:2, q:"Suppose a researcher finds that older women from ethnic minorities earn less than both older white women and younger minority women. Adding up the separate age, gender and ethnicity gaps doesn’t explain the difference. Which concept is she using?", options:[
-     {t:"Intersectionality", ok:true, why:"Right. She looks at how age, gender and ethnicity combine, instead of studying each one alone."},
-     {t:"Structural mobility", why:"That is about whole groups moving between classes as the economy changes."},
-     {t:"Amalgamation", why:"That is groups blending into a new group."},
-     {t:"Primary deviance", why:"That is a term from labeling theory about a first rule-breaking act."}
+     {t:"Intersectionality", ok:true, why:"The researcher looks at how age, gender and ethnicity combine, instead of studying each one alone."},
+     {t:"Structural mobility", why:"Structural mobility is about whole groups moving between classes as the economy changes."},
+     {t:"Amalgamation", why:"Amalgamation means that groups blend into a new group."},
+     {t:"Primary deviance", why:"Primary deviance is a term from labeling theory for a first rule-breaking act."}
    ]},
    {id:"e2u3-q44", lesson:"e2u3-l12", level:1, q:"According to UN Women, how does the time women and girls spend on unpaid care work compare with men’s?", options:[
-     {t:"More than 2.5 times as many hours a day", ok:true, why:"UN Women (2024) reports women and girls spend more than 2.5 times as many hours a day on unpaid care."},
+     {t:"More than 2.5 times as many hours a day", ok:true, why:"UN Women (2024) reports that women and girls spend more than 2.5 times as many hours a day on unpaid care."},
      {t:"About the same", why:"The global data show a large gap."},
-     {t:"Half as much", why:"It’s the other way round."},
+     {t:"Half as much", why:"It’s the other way round: women and girls spend more time on it than men."},
      {t:"About 1.2 times as much", why:"The gap is far larger: more than 2.5 times as many hours."}
    ]},
    {id:"e2u3-q45", lesson:"e2u3-l12", level:3, q:"Which explanation of the gender division of labor reflects the functionalist perspective? What is its main critique?", options:[
-     {t:"Separate roles help families function; critics say this ignores inequality.", ok:true, why:"Critics also say it treats one family form as natural. Parsons’s instrumental (earning) and expressive (caring) roles are the classic functionalist view. It is criticized for ignoring power and change."},
-     {t:"Men benefit from women’s unpaid labor; critics say it’s too focused on biology.", why:"That’s a conflict view, and the critique doesn’t fit it."},
-     {t:"Gender is done in everyday interaction; critics say it’s a macro theory.", why:"That’s interactionist and it’s a micro theory, so the critique is reversed."},
-     {t:"Race, class and gender combine; critics say it ignores gender.", why:"That’s intersectionality, which centers gender along with other positions."}
+     {t:"Separate roles help families function; critics say this ignores inequality.", ok:true, why:"Parsons’s instrumental (earning) and expressive (caring) roles are the classic functionalist view. Critics say that it ignores power and change, and that it treats one family form as natural."},
+     {t:"Men benefit from women’s unpaid labor; critics say it’s too focused on biology.", why:"This is a conflict view, and the critique doesn’t fit it."},
+     {t:"Gender is done in everyday interaction; critics say it’s a macro theory.", why:"This is the interactionist view. It’s a micro theory, not a macro theory, so the critique is the wrong way round."},
+     {t:"Race, class and gender combine; critics say it ignores gender.", why:"This is intersectionality, and gender is central to it, along with other positions."}
    ]}
   ]
 });

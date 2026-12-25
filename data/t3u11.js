@@ -205,18 +205,18 @@ ICA.addUnit({
           answer:0.167,
           tol:0.002,
           unit:"",
-          why:"There are 6 × 6 = 36 equally likely pairs. Six of them total 7: 1+6, 2+5, 3+4, 4+3, 5+2, 6+1. So P = 6 ÷ 36 = 1/6 ≈ 0.167.",
+          why:"Two dice give 6 × 6 = 36 equally likely pairs. Six of the pairs total 7: 1+6, 2+5, 3+4, 4+3, 5+2 and 6+1. So P = 6 ÷ 36 = 1/6 ≈ 0.167.",
           wrongs:[
             {
               v:0.091,
               tol:0.002,
-              why:"0.091 is 1 ÷ 11, treating the 11 possible totals (2 to 12) as equally likely. They aren’t: 7 can happen six ways and 12 only one way."
+              why:"You divided 1 by 11, as if the 11 possible totals (2 to 12) were equally likely. They aren’t: a 7 can happen in six ways, and a 12 in only one way."
             },
-            {v:0.028, tol:0.002, why:"0.028 is 1 ÷ 36, the chance of one particular pair. A total of 7 comes from six different pairs."},
+            {v:0.028, tol:0.002, why:"You divided 1 by 36, which is the chance of one particular pair. A total of 7 comes from six different pairs."},
             {
               v:0.083,
               tol:0.002,
-              why:"0.083 is 3 ÷ 36, counting 1+6, 2+5 and 3+4 but not 6+1, 5+2 and 4+3. With two dice, a 1 then a 6 is a different outcome from a 6 then a 1."
+              why:"You counted 3 of the 36 pairs: 1+6, 2+5 and 3+4. The pairs 6+1, 5+2 and 4+3 count too, because a 1 and then a 6 is a different outcome from a 6 and then a 1."
             }
           ],
           hint2:"List the pairs that make 7, counting (1, 6) and (6, 1) separately. How many pairs are there in all?",
@@ -229,11 +229,11 @@ ICA.addUnit({
           answer:0.06,
           tol:0.0005,
           unit:"",
-          why:"Relative frequency = late loans ÷ all loans = 75 ÷ 1,250 = 0.06. Past data like this is a sensible estimate of the chance for a similar loan.",
+          why:"Divide the late loans by all the loans: 75 ÷ 1,250 = 0.06. This relative frequency is a sensible estimate of the chance that a similar loan comes back late.",
           wrongs:[
-            {v:6, tol:0.01, why:"6 is the percentage. The question asks for a decimal: 6% = 0.06."},
-            {v:16.67, tol:0.05, why:"That is 1,250 ÷ 75, the whole divided by the part. Divide the late loans by all loans: 75 ÷ 1,250."},
-            {v:0.0625, tol:0.0005, why:"Check the division: 75 ÷ 1,250 = 0.06."}
+            {v:6, tol:0.01, why:"You found the percentage. The question asks for a decimal, and 6% = 0.06."},
+            {v:16.67, tol:0.05, why:"You divided 1,250 by 75, which is the whole divided by the part. Turn it around and divide the late loans by all the loans: 75 ÷ 1,250."},
+            {v:0.0625, tol:0.0005, why:"You had the right idea, but check your division: 75 ÷ 1,250 = 0.06."}
           ],
           after:3
         },
@@ -243,27 +243,27 @@ ICA.addUnit({
           q:"Where does each probability most likely come from?",
           buckets:["Equally likely outcomes", "Long-run frequency in data", "Judgment or a model"],
           items:[
-            {t:"The chance a fair die shows 6", b:0, why:"Six equally likely faces, one of which is a 6: 1/6 by counting."},
-            {t:"The chance your name is drawn when 5 of 500 tickets are yours", b:0, why:"A random draw makes every ticket equally likely: 5 ÷ 500 = 0.01."},
+            {t:"The chance a fair die shows 6", b:0, why:"A fair die has six equally likely faces, and one of them is a 6. You can count to get the probability: 1/6."},
+            {t:"The chance your name is drawn when 5 of 500 tickets are yours", b:0, why:"In a random draw, every ticket is equally likely, so you can count: 5 ÷ 500 = 0.01."},
             {
               t:"A delivery company’s 6% chance that a package is late, from last year’s records",
               b:1,
-              why:"It is a relative frequency: late packages ÷ all packages in the past."
+              why:"The company divided its late packages by all its packages from last year, so the 6% is a relative frequency."
             },
             {
               t:"The share of patients readmitted within 30 days last year, used to plan next year",
               b:1,
-              why:"Again a count from past cases, used as an estimate of the chance."
+              why:"The hospital counted what happened to past patients, and it uses that share to estimate the chance for next year."
             },
             {
               t:"A weather service’s “70% chance of rain” tomorrow",
               b:2,
-              why:"Forecasts combine models and expert judgment. Their calibration can be checked against frequencies, but each one is a judgment about one day."
+              why:"Forecasts combine models and expert judgment. You can check over many days how well they’re calibrated, but each forecast is a judgment about one day."
             },
             {
               t:"An investor’s view that a new business has a 1 in 5 chance of succeeding",
               b:2,
-              why:"Nobody can count equally likely outcomes or repeat this exact business. It is a reasoned judgment."
+              why:"The investor can’t count equally likely outcomes or start this same business many times. The 1 in 5 is a reasoned judgment."
             }
           ],
           after:3
@@ -273,10 +273,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A website says the odds of a particular horse winning are “4 to 1 against”. If those odds were fair, what probability would they mean?",
           options:[
-            {t:"0.2 (1 chance in 5)", ok:true, why:"4 to 1 against means 4 losing chances for every 1 winning chance: 5 chances in all, 1 of them a win. 1 ÷ 5 = 0.2."},
-            {t:"0.25 (1 chance in 4)", why:"That divides by 4, but 4 counts only the losing chances. Add the 1 winning chance: 1 in 5."},
-            {t:"0.8 (4 chances in 5)", why:"That is the chance the horse **loses**. “Against” means the 4 is on the losing side."},
-            {t:"4, because odds are already a probability", why:"A probability can’t be above 1. Odds compare losing to winning chances; you must convert them."}
+            {t:"0.2 (1 chance in 5)", ok:true, why:"Odds of 4 to 1 against mean 4 losing chances for every 1 winning chance. That makes 5 chances in all, and 1 of them is a win: 1 ÷ 5 = 0.2."},
+            {t:"0.25 (1 chance in 4)", why:"You divided by 4, but the 4 counts only the losing chances. Add the 1 winning chance, and you get 1 in 5."},
+            {t:"0.8 (4 chances in 5)", why:"0.8 is the chance that the horse **loses**. The word “against” tells you that the 4 is on the losing side."},
+            {t:"4, because odds are already a probability", why:"A probability can’t be above 1. Odds compare the losing chances with the winning chances, so you have to convert them."}
           ],
           after:4
         }
@@ -449,17 +449,17 @@ ICA.addUnit({
             {
               t:"The share of heads will very likely end close to 50%.",
               ok:true,
-              why:"The law of large numbers works by swamping: 1,980 more flips dilute the early lead. Heads need not ever “catch up” to exactly half. The count gap usually stays a few dozen either way; only the share settles."
+              why:"By the law of large numbers, the early lead matters less and less among 1,980 more flips. The number of heads doesn’t have to “catch up” to exactly half. It usually stays a few dozen away, but the share gets close to 50%."
             },
             {
               t:"The coin will produce extra tails to make up for the early heads.",
-              why:"That is the gambler’s fallacy. Each flip is still 50–50; nothing pushes the coin back toward balance."
+              why:"Expecting extra tails is the gambler’s fallacy. Each new flip is still 50–50, and nothing pushes the coin back toward balance."
             },
             {
               t:"The share will stay near 70%, because the coin has shown it favors heads.",
-              why:"14 of 20 is not unusual for a fair coin: 14 or more heads, or 14 or more tails, happens in about 12% of runs of 20 flips. It isn’t strong evidence of a bias."
+              why:"A fair coin can easily give 14 of 20. In about 12% of runs of 20 flips, you get 14 or more heads, or 14 or more tails. So Kenji’s result isn’t strong evidence that the coin is biased."
             },
-            {t:"He will end with exactly 1,000 heads.", why:"Exactly half is possible but unlikely: with 2,000 flips the chance of exactly 1,000 heads is under 2%."}
+            {t:"He will end with exactly 1,000 heads.", why:"He could get exactly half, but it’s unlikely. With 2,000 flips, the chance of exactly 1,000 heads is under 2%."}
           ],
           after:2
         },
@@ -470,11 +470,11 @@ ICA.addUnit({
           answer:50.05,
           tol:0.005,
           unit:"%",
-          why:"Relative frequency = 12,012 ÷ 24,000 = 0.5005 = 50.05%. Very close to 50%, even though there were 12 more heads than exactly half.",
+          why:"Divide the heads by all the flips: 12,012 ÷ 24,000 = 0.5005 = 50.05%. Pearson’s share was very close to 50%, even though he got 12 more heads than exactly half.",
           wrongs:[
-            {v:12, tol:0.5, why:"12 is how many heads above half Pearson got (12,012 − 12,000). The question asks for the share."},
-            {v:0.05, tol:0.005, why:"0.05 is how far the share is from 50%, in percentage points. The share itself is 50.05%."},
-            {v:0.5005, tol:0.0001, why:"0.5005 is right as a decimal. As a percentage, multiply by 100: 50.05%."}
+            {v:12, tol:0.5, why:"You found how many heads above half Pearson got (12,012 − 12,000). The question asks for the share of heads."},
+            {v:0.05, tol:0.005, why:"You found how far the share is from 50%, in percentage points. The share itself is 50.05%."},
+            {v:0.5005, tol:0.0001, why:"Your decimal is right, but the question asks for a percentage. Multiply by 100: 50.05%."}
           ],
           hint2:"Divide heads by flips, then multiply by 100.",
           after:2
@@ -484,13 +484,13 @@ ICA.addUnit({
           type:"mcq",
           q:"A European-style roulette wheel (18 red, 18 black, 1 green zero) has just come up red six times in a row. What is the probability that the next spin is black?",
           options:[
-            {t:"18/37, the same as always", ok:true, why:"Spins are independent and the wheel has no memory. Black has 18 of the 37 pockets on every spin."},
-            {t:"Higher than 18/37, because black is due", why:"That is the gambler’s fallacy. Past spins don’t change the wheel."},
+            {t:"18/37, the same as always", ok:true, why:"The wheel has no memory, so every spin is independent of the ones before. Black has 18 of the 37 pockets on every spin."},
+            {t:"Higher than 18/37, because black is due", why:"Thinking that black is “due” is the gambler’s fallacy. Past spins don’t change the wheel."},
             {
               t:"Lower than 18/37, because the wheel is on a red streak",
-              why:"A streak of six is ordinary for a fair wheel. Treating it as a trend is the mirror image of the gambler’s fallacy."
+              why:"Six in a row is nothing unusual for a fair wheel. If you treat the streak as a trend, you make the opposite mistake to the gambler’s fallacy."
             },
-            {t:"Exactly 1/2, because it is red or black", why:"There are 37 equally likely pockets, and the green zero is neither red nor black: 18/37 ≈ 0.486."}
+            {t:"Exactly 1/2, because it is red or black", why:"The wheel has 37 equally likely pockets, and the green zero is neither red nor black. So the chance of black is 18/37 ≈ 0.486."}
           ],
           after:3
         },
@@ -500,36 +500,36 @@ ICA.addUnit({
           q:"A local newsletter writes about luck. Tap each sentence that misreads probability.",
           ask:"misreads probability",
           parts:[
-            {t:"No ticket bought in our town has won the jackpot for 15 years,", flag:false, why:"A statement about past draws. Nothing wrong with reporting it."},
+            {t:"No ticket bought in our town has won the jackpot for 15 years,", flag:false, why:"The sentence only reports what happened in past draws, so there’s no mistake in it."},
             " ",
             {
               t:"so our town is now overdue for a big win.",
               flag:true,
-              why:"The gambler’s fallacy. Each draw is independent; 15 years without a win doesn’t raise the chance in the next one."
+              why:"Saying that the town is “overdue” is the gambler’s fallacy. Each draw is independent, so 15 years without a win don’t raise the chance in the next one."
             },
             " ",
             {
               t:"Every ticket has the same chance of the jackpot in every draw,",
               flag:false,
-              why:"Correct for a fixed game: the chance per ticket doesn’t change from draw to draw."
+              why:"The newsletter is right about this, as long as the game stays the same. The chance per ticket doesn’t change from draw to draw."
             },
             " ",
             {
               t:"and across thousands of draws the share of winning tickets settles near that chance.",
               flag:false,
-              why:"That is the law of large numbers, stated correctly."
+              why:"The sentence describes the law of large numbers, and it gets it right."
             },
             " ",
             {
               t:"At the summer fair, a coin landed heads six times in a row, so it must have been rigged.",
               flag:true,
-              why:"Six in a row has a probability of 1/64 for any given six flips, and in a long afternoon of flipping, runs that long are expected. One streak is weak evidence."
+              why:"For any given six flips, the chance of six heads is 1/64. If people flip a coin all afternoon, you’d expect a run that long at some point. One streak is only weak evidence that the coin was rigged."
             },
             " ",
             {
               t:"If a coin ever gave 90 heads in 100 flips, that would be strong evidence it isn’t fair.",
               flag:false,
-              why:"Correct. For a fair coin, 90 or more heads in 100 happens about 1.5 times in 100 million billion tries."
+              why:"The newsletter is right here. With a fair coin, you’d get 90 or more heads in 100 flips only about 1.5 times in 100 million billion tries."
             }
           ],
           after:3
@@ -733,11 +733,11 @@ ICA.addUnit({
             {
               t:"`[1] 0.75`",
               ok:true,
-              why:"The first line stores 0.25 under `p` and prints nothing. The second line works out 1 − 0.25 and prints it. `[1]` only numbers the answer."
+              why:"The first line stores 0.25 under the name `p` and prints nothing. The second line works out 1 − 0.25 and prints the result. The `[1]` in front only numbers the answer."
             },
-            {t:"`[1] 0.25` and then `[1] 0.75`", why:"Storing with `<-` prints nothing. Only the second line prints."},
-            {t:"Nothing at all", why:"`1 - p` is a calculation on a line of its own, so R prints its result."},
-            {t:"An error, because p is not a number", why:"`p` holds the number 0.25, stored by the first line in the same run."}
+            {t:"`[1] 0.25` and then `[1] 0.75`", why:"When you store a value with `<-`, R prints nothing. You only see the result of the second line."},
+            {t:"Nothing at all", why:"The line `1 - p` is a calculation that isn’t stored anywhere, so R prints its result."},
+            {t:"An error, because p is not a number", why:"The first line stored the number 0.25 under the name `p`, so R can calculate with it in the second line."}
           ],
           after:1
         },
@@ -748,11 +748,11 @@ ICA.addUnit({
           answer:0.75,
           tol:0.001,
           unit:"",
-          why:"`== \"H\"` gives TRUE, FALSE, TRUE, TRUE. R counts TRUE as 1 and FALSE as 0, so the mean is 3 ÷ 4 = 0.75: the share of heads.",
+          why:"The comparison `== \"H\"` gives TRUE, FALSE, TRUE, TRUE. R counts TRUE as 1 and FALSE as 0, so the mean is 3 ÷ 4 = 0.75, the share of heads.",
           wrongs:[
-            {v:3, tol:0.001, why:"3 is the number of heads, which `sum()` would give. `mean()` gives the share: 3 ÷ 4."},
-            {v:0.25, tol:0.001, why:"0.25 is the share of tails. The comparison asks for \"H\"."},
-            {v:0.5, tol:0.001, why:"0.5 is a fair coin’s probability. This line uses these four flips: 3 of 4 are heads."}
+            {v:3, tol:0.001, why:"You counted the heads, which is what `sum()` would give. `mean()` gives the share: 3 ÷ 4."},
+            {v:0.25, tol:0.001, why:"You found the share of tails. The line compares each flip with \"H\", so it looks for heads."},
+            {v:0.5, tol:0.001, why:"0.5 is the probability of heads for a fair coin. The line works with these four flips, and 3 of the 4 are heads."}
           ],
           after:2
         },
@@ -764,15 +764,15 @@ ICA.addUnit({
             [
               "`flips <- sample(c(\"H\", \"T\"), 100, replace = TRUE)`",
               "Stores 100 random flips under a name",
-              "`<-` stores the result of `sample()`; nothing is printed."
+              "The arrow `<-` stores the result of `sample()` under the name `flips`, and R prints nothing."
             ],
-            ["`flips[1:10]`", "Shows the first ten values", "`1:10` is the numbers 1 to 10; square brackets pick those positions."],
+            ["`flips[1:10]`", "Shows the first ten values", "`1:10` means the numbers 1 to 10, and the square brackets pick the values at those positions."],
             [
               "`set.seed(7)`",
               "Makes the random numbers repeatable",
-              "The same seed gives the same pseudo-random numbers every time."
+              "With the same seed, R gives you the same pseudo-random numbers every time."
             ],
-            ["`# flips for Lesson 3`", "Nothing: R skips it", "A line starting with `#` is a note for people."]
+            ["`# flips for Lesson 3`", "Nothing: R skips it", "R skips everything after a `#`. The line is a note for people who read the code."]
           ],
           after:3
         },
@@ -783,19 +783,19 @@ ICA.addUnit({
           ask:"will give an error",
           mono:true,
           parts:[
-            {t:"set.seed(3)", flag:false, why:"Correct: sets the seed to 3."},
+            {t:"set.seed(3)", flag:false, why:"This line works. It sets the seed to 3."},
             "\n",
             {
               t:"rolls <- sample(1:6, 1,000, replace = TRUE)",
               flag:true,
-              why:"`1,000` has a comma, and a comma separates the parts of a function. So R reads `1` and `000` as two separate parts. Here the line stops with an error (“incorrect number of probabilities”) that does not even mention the comma. In other lines there is no error at all, just a wrong answer. Type `1000`."
+              why:"A comma separates the parts of a function, so R reads `1,000` as two parts, `1` and `000`. Here R stops with an error (“incorrect number of probabilities”) that doesn’t even mention the comma. In other lines you’d get no error at all, only a wrong answer. Type `1000`."
             },
             "\n",
-            {t:"sixes <- rolls == 6", flag:false, why:"Correct: stores TRUE or FALSE for each roll."},
+            {t:"sixes <- rolls == 6", flag:false, why:"This line works. It stores TRUE or FALSE for each roll."},
             "\n",
-            {t:"Mean(sixes)", flag:true, why:"R names are case-sensitive. The function is `mean`, so `Mean` gives “could not find function”."},
+            {t:"Mean(sixes)", flag:true, why:"R sees capital and small letters as different. The function is called `mean`, so `Mean` gives the error “could not find function”."},
             "\n",
-            {t:"sum(sixes)", flag:false, why:"Correct: counts the TRUE values, the number of 6s."}
+            {t:"sum(sixes)", flag:false, why:"This line works. It counts the TRUE values, which is the number of 6s."}
           ],
           after:4
         },
@@ -804,10 +804,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the lines of this simulation in an order that works.",
           items:[
-            {t:"`set.seed(4)`", why:"The seed comes first, before any random numbers are drawn."},
-            {t:"`flips <- sample(c(\"H\", \"T\"), 500, replace = TRUE)`", why:"Next, make and store the flips."},
-            {t:"`heads <- flips == \"H\"`", why:"Then mark each flip TRUE (heads) or FALSE; this needs `flips` to exist."},
-            {t:"`mean(heads)`", why:"Last, the share of heads, which needs `heads`."}
+            {t:"`set.seed(4)`", why:"Set the seed first, before R draws any random numbers."},
+            {t:"`flips <- sample(c(\"H\", \"T\"), 500, replace = TRUE)`", why:"Next, make the flips and store them."},
+            {t:"`heads <- flips == \"H\"`", why:"Then mark each flip as TRUE (heads) or FALSE. R needs `flips` for this line, so it must already exist."},
+            {t:"`mean(heads)`", why:"The share of heads comes last, because R needs `heads` to work it out."}
           ],
           after:4
         }
@@ -1016,10 +1016,10 @@ ICA.addUnit({
           answer:0.65,
           tol:0.001,
           unit:"",
-          why:"The complement rule: P(not dog) = 1 − 0.35 = 0.65.",
+          why:"Use the complement rule: P(not dog) = 1 − 0.35 = 0.65.",
           wrongs:[
-            {v:0.35, tol:0.001, why:"0.35 is P(owns a dog). The complement is everything else: 1 − 0.35."},
-            {v:65, tol:0.01, why:"That is the percentage. Give the decimal: 0.65."}
+            {v:0.35, tol:0.001, why:"0.35 is the probability that an adult owns a dog. The complement is everyone else, so work out 1 − 0.35."},
+            {v:65, tol:0.01, why:"You gave the percentage. The question asks for a decimal: 0.65."}
           ],
           after:2
         },
@@ -1030,11 +1030,11 @@ ICA.addUnit({
           answer:0.6,
           tol:0.001,
           unit:"",
-          why:"Swimmers are in two cells: 150 + 90 = 240. Marginal means one feature, ignoring the other, so divide by everyone: 240 ÷ 400 = 0.6.",
+          why:"Swimmers are in two cells: 150 + 90 = 240. For a marginal probability you look at one feature and ignore the other, so divide by all the members: 240 ÷ 400 = 0.6.",
           wrongs:[
-            {v:0.375, tol:0.001, why:"0.375 is 150 ÷ 400, the joint probability P(swims and uses weights). Add the 90 who swim only."},
-            {v:0.225, tol:0.001, why:"0.225 is 90 ÷ 400, the swimmers who don’t use weights. Swimmers who also use weights count too."},
-            {v:0.625, tol:0.001, why:"0.625 is 250 ÷ 400, the members who use weights. The question asks about swimming."}
+            {v:0.375, tol:0.001, why:"You divided 150 by 400, which is the joint probability P(swims and uses weights). Add the 90 people who only swim."},
+            {v:0.225, tol:0.001, why:"You divided 90 by 400, so you counted only the swimmers who don’t use weights. The swimmers who also use weights count too."},
+            {v:0.625, tol:0.001, why:"You divided 250 by 400, which is the share of members who use weights. The question asks about swimming."}
           ],
           hint2:"Add the two cells that include swimming, then divide by the grand total.",
           after:3
@@ -1046,11 +1046,11 @@ ICA.addUnit({
           answer:0.52,
           tol:0.001,
           unit:"",
-          why:"P(online) = 80/200 = 0.40, P(failed) = 44/200 = 0.22, P(online and failed) = 20/200 = 0.10. So 0.40 + 0.22 − 0.10 = 0.52. Check with counts: 80 online students plus the 24 in-person students who failed = 104 of 200.",
+          why:"P(online) = 80/200 = 0.40, P(failed) = 44/200 = 0.22 and P(online and failed) = 20/200 = 0.10. So the answer is 0.40 + 0.22 − 0.10 = 0.52. You can check with the counts: 80 online students plus the 24 in-person students who failed make 104 of 200.",
           wrongs:[
-            {v:0.62, tol:0.001, why:"0.62 adds 0.40 and 0.22 without subtracting the 20 students who are both online and failed, so they are counted twice."},
-            {v:0.1, tol:0.001, why:"0.10 is the “and” probability. “Or” includes everyone who is online, failed, or both."},
-            {v:0.4, tol:0.001, why:"0.40 is only P(online). Add the in-person students who failed as well."}
+            {v:0.62, tol:0.001, why:"You added 0.40 and 0.22. The 20 students who are both online and failed are now counted twice, so subtract them once."},
+            {v:0.1, tol:0.001, why:"You found the “and” probability. “Or” includes everyone who is online, everyone who failed, and those who are both."},
+            {v:0.4, tol:0.001, why:"You found only P(online). Add the in-person students who failed as well."}
           ],
           hint2:"Use P(A) + P(B) − P(A and B), or count the students who are online, failed, or both.",
           after:5
@@ -1060,10 +1060,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which pair of events is **mutually exclusive**?",
           options:[
-            {t:"One appointment is attended; the same appointment is missed", ok:true, why:"One appointment can’t be both, so P(both) = 0."},
-            {t:"A reminder is sent; the appointment is missed", why:"Both can happen: 48 appointments in the clinic table had a reminder and were still missed."},
-            {t:"A patient is under 40; the patient missed an appointment", why:"A patient can be both. Mutually exclusive means the two can never happen together."},
-            {t:"It rains; a bus is late", why:"Both can happen on the same day."}
+            {t:"One appointment is attended; the same appointment is missed", ok:true, why:"The same appointment can’t be both attended and missed, so P(both) = 0."},
+            {t:"A reminder is sent; the appointment is missed", why:"Both can happen. In the clinic table, 48 appointments had a reminder and were still missed."},
+            {t:"A patient is under 40; the patient missed an appointment", why:"A patient can be under 40 and also miss an appointment. Mutually exclusive means that the two can never happen together."},
+            {t:"It rains; a bus is late", why:"It can rain and a bus can be late on the same day."}
           ],
           after:5
         }
@@ -1286,11 +1286,11 @@ ICA.addUnit({
           answer:0.25,
           tol:0.001,
           unit:"",
-          why:"Condition on online students: there are 80, and 20 of them failed. 20 ÷ 80 = 0.25.",
+          why:"The condition is “online”, so look only at the 80 online students. 20 of them failed: 20 ÷ 80 = 0.25.",
           wrongs:[
-            {v:0.1, tol:0.001, why:"0.1 is 20 ÷ 200, the joint probability P(online and failed). “Given online” means divide by the 80 online students."},
-            {v:0.455, tol:0.002, why:"0.455 is 20 ÷ 44, which is P(online | failed): the condition is the wrong way round."},
-            {v:0.22, tol:0.001, why:"0.22 is 44 ÷ 200, the failure rate of all students. The question asks only about online students."}
+            {v:0.1, tol:0.001, why:"You divided 20 by 200, which is the joint probability P(online and failed). “Given online” means that you divide by the 80 online students."},
+            {v:0.455, tol:0.002, why:"You divided 20 by 44, which is P(online | failed). The condition is the wrong way round."},
+            {v:0.22, tol:0.001, why:"You divided 44 by 200, which is the failure rate of all the students. The question asks only about online students."}
           ],
           hint2:"Which group are you inside? Divide by that group’s total.",
           after:1
@@ -1300,14 +1300,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each piece of notation to its meaning.",
           pairs:[
-            ["P(A and B)", "Both A and B happen", "A joint probability: an inside cell of a two-way table ÷ the grand total."],
-            ["P(A or B)", "A happens, B happens, or both do", "Use P(A) + P(B) − P(A and B)."],
+            ["P(A and B)", "Both A and B happen", "P(A and B) is a joint probability. In a two-way table, you divide an inside cell by the grand total."],
+            ["P(A or B)", "A happens, B happens, or both do", "To find P(A or B), work out P(A) + P(B) − P(A and B)."],
             [
               "P(A | B)",
               "A happens, among the cases where B happens",
-              "A conditional probability: B’s row or column is the new denominator."
+              "P(A | B) is a conditional probability. You look only at B’s row or column, so its total is the new denominator."
             ],
-            ["P(not A)", "A doesn’t happen", "The complement: 1 − P(A)."]
+            ["P(not A)", "A doesn’t happen", "“Not A” is the complement of A, so its probability is 1 − P(A)."]
           ],
           after:3
         },
@@ -1318,11 +1318,11 @@ ICA.addUnit({
           answer:0.107,
           tol:0.001,
           unit:"",
-          why:"P(first dead) = 3/8. Then 2 dead batteries remain among 7, so P(second dead | first dead) = 2/7. Multiply: 3/8 × 2/7 = 6/56 ≈ 0.107.",
+          why:"For the first battery, P(dead) = 3/8. Then 2 dead batteries are left among 7, so P(second dead | first dead) = 2/7. Multiply: 3/8 × 2/7 = 6/56 ≈ 0.107.",
           wrongs:[
-            {v:0.141, tol:0.001, why:"0.141 is 3/8 × 3/8, as if the first battery were put back. Without replacement, only 2 dead ones are left among 7."},
-            {v:0.375, tol:0.001, why:"0.375 is 3/8, the chance that the first one is dead. Both must be dead."},
-            {v:0.75, tol:0.001, why:"0.75 adds 3/8 twice. “Both” needs the multiplication rule."}
+            {v:0.141, tol:0.001, why:"You worked out 3/8 × 3/8, as if Mei put the first battery back. She doesn’t, so only 2 dead batteries are left among 7."},
+            {v:0.375, tol:0.001, why:"3/8 is the chance that the first battery is dead. The question asks for both to be dead."},
+            {v:0.75, tol:0.001, why:"You added 3/8 twice. When both things must happen, use the multiplication rule."}
           ],
           hint2:"Multiply along the tree: P(first dead) × P(second dead | first dead).",
           after:3
@@ -1334,11 +1334,11 @@ ICA.addUnit({
           answer:0.143,
           tol:0.001,
           unit:"",
-          why:"P(no win at one event) = 0.95. P(no win at all three) = 0.95³ = 0.857. So P(at least one win) = 1 − 0.857 = 0.143.",
+          why:"At one event, P(no win) = 0.95. At all three, P(no win) = 0.95³ = 0.857. So P(at least one win) = 1 − 0.857 = 0.143.",
           wrongs:[
-            {v:0.15, tol:0.0005, why:"0.15 adds 0.05 three times. That counts the chance of winning twice or three times more than once; use 1 − P(no wins)."},
-            {v:0.857, tol:0.001, why:"0.857 is the chance of winning **nothing**. Subtract it from 1."},
-            {v:0.000125, tol:0.00001, why:"0.000125 is 0.05³, the chance of winning at **all three** events."}
+            {v:0.15, tol:0.0005, why:"You added 0.05 three times. That counts the chance of winning twice or three times more than once, so use 1 − P(no wins) instead."},
+            {v:0.857, tol:0.001, why:"You found the chance that Amara wins **nothing**. Subtract it from 1."},
+            {v:0.000125, tol:0.00001, why:"You worked out 0.05³, which is the chance that Amara wins at **all three** events."}
           ],
           hint2:"Find the chance of no win at all, then use the complement.",
           after:4
@@ -1351,17 +1351,17 @@ ICA.addUnit({
             {
               t:"They are independent in these data: 40% of orders include cake, with or without oat milk.",
               ok:true,
-              why:"P(cake) = 80/200 = 0.4; P(cake | oat) = 20/50 = 0.4; P(cake | no oat) = 60/150 = 0.4. Knowing about the oat milk doesn’t change the chance of cake."
+              why:"P(cake) = 80/200 = 0.4, P(cake | oat) = 20/50 = 0.4 and P(cake | no oat) = 60/150 = 0.4. If you know that somebody ordered oat milk, the chance of cake doesn’t change."
             },
             {
               t:"They are mutually exclusive, because most oat-milk orders had no cake.",
-              why:"Mutually exclusive means they can’t happen together. Here 20 orders had both."
+              why:"Mutually exclusive means that the two can’t happen together, but 20 orders had both oat milk and cake."
             },
             {
               t:"They are dependent, because 20 is not equal to 60.",
-              why:"Raw counts come from groups of different sizes (50 and 150). Compare rates: 20/50 and 60/150 are both 0.4."
+              why:"The two groups have different sizes (50 and 150), so you can’t compare the raw counts. Compare the rates: 20/50 and 60/150 are both 0.4."
             },
-            {t:"Oat milk makes people buy cake, because 20 oat-milk orders had cake.", why:"The rates are identical, so there is no link at all here, let alone a cause."}
+            {t:"Oat milk makes people buy cake, because 20 oat-milk orders had cake.", why:"Orders with and without oat milk have the same rate of cake. The data show no link at all, so they can’t show a cause."}
           ],
           after:5
         },
@@ -1371,19 +1371,19 @@ ICA.addUnit({
           q:"Sort each pair of events. (A standard pack has 52 playing cards in 4 suits of 13: hearts, diamonds, clubs and spades. Each suit has one king, so there are 4 kings. Hearts and diamonds are red, so half the cards, 26, are red.)",
           buckets:["Mutually exclusive", "Independent", "Neither: can both happen, but are linked"],
           items:[
-            {t:"A single die roll shows 2; the same roll shows 5", b:0, why:"One roll shows one face, so both can’t happen. P(both) = 0."},
-            {t:"A randomly chosen adult is under 30; the same adult is over 60", b:0, why:"No one is in both age groups at once."},
-            {t:"One coin flip lands heads; a second, separate flip lands heads", b:1, why:"Separate flips don’t affect each other: P(both) = 0.5 × 0.5 = 0.25."},
+            {t:"A single die roll shows 2; the same roll shows 5", b:0, why:"One roll shows only one face, so it can’t be a 2 and a 5. P(both) = 0."},
+            {t:"A randomly chosen adult is under 30; the same adult is over 60", b:0, why:"Nobody can be under 30 and over 60 at the same time."},
+            {t:"One coin flip lands heads; a second, separate flip lands heads", b:1, why:"Separate flips don’t affect each other, so you can multiply: P(both) = 0.5 × 0.5 = 0.25."},
             {
               t:"A card from a standard 52-card pack is a heart; the same card is a king",
               b:1,
-              why:"P(king) = 4/52 = 1/13, and among hearts P(king) = 1/13 too. Knowing it’s a heart doesn’t change the chance of a king."
+              why:"In the whole pack, P(king) = 4/52 = 1/13. Among the hearts, P(king) is 1/13 too. Knowing that the card is a heart doesn’t change the chance of a king."
             },
-            {t:"Rain today; rain tomorrow in the same city", b:2, why:"Both can happen, and weather comes in spells, so rain today makes rain tomorrow more likely."},
+            {t:"Rain today; rain tomorrow in the same city", b:2, why:"It can rain on both days. Rainy weather often lasts for a while, so rain today makes rain tomorrow more likely."},
             {
               t:"First ticket drawn is a winner; second ticket drawn (first not put back) is a winner",
               b:2,
-              why:"Both can win, but without replacement the first draw changes what is left: 2/9 instead of 3/10."
+              why:"Both tickets can win. But the first ticket isn’t put back, so the first draw changes what’s left: 2/9 instead of 3/10."
             }
           ],
           after:5
@@ -1568,11 +1568,11 @@ ICA.addUnit({
           answer:1.3,
           tol:0.001,
           unit:"goals",
-          why:"E(X) = 0 × 0.25 + 1 × 0.35 + 2 × 0.25 + 3 × 0.15 = 0 + 0.35 + 0.50 + 0.45 = 1.30 goals per match.",
+          why:"Multiply each number of goals by its probability and add: E(X) = 0 × 0.25 + 1 × 0.35 + 2 × 0.25 + 3 × 0.15 = 0 + 0.35 + 0.50 + 0.45 = 1.30 goals per match.",
           wrongs:[
-            {v:1.5, tol:0.001, why:"1.5 is the plain average of the values 0, 1, 2 and 3. They aren’t equally likely, so weight each by its probability."},
-            {v:1, tol:0.001, why:"1 is the most likely number of goals (0.35). The expected value is the long-run average, which here is a little higher."},
-            {v:0.25, tol:0.001, why:"0.25 is the average of the four probabilities. Multiply each value by its probability, then add."}
+            {v:1.5, tol:0.001, why:"You took the plain average of 0, 1, 2 and 3. These numbers of goals aren’t equally likely, so weight each one by its probability."},
+            {v:1, tol:0.001, why:"1 is the most likely number of goals (0.35). The expected value is the long-run average, which is a little higher here."},
+            {v:0.25, tol:0.001, why:"You took the average of the four probabilities. Multiply each value by its probability, then add."}
           ],
           hint2:"Multiply each number of goals by its probability, then add the four results.",
           after:3
@@ -1585,11 +1585,11 @@ ICA.addUnit({
             {
               t:"Over many matches, the team averages about 1.3 goals per match.",
               ok:true,
-              why:"An expected value is a long-run average. Over 40 matches you would expect about 52 goals, with every single match ending 0, 1, 2 or 3."
+              why:"An expected value is an average over many matches. In 40 matches you’d expect about 52 goals, even though every match ends with 0, 1, 2 or 3."
             },
-            {t:"The team will probably score 1.3 goals in its next match.", why:"No match can end with 1.3 goals. The expected value describes many matches, not one."},
-            {t:"1.3 goals is the most common result.", why:"The most common result is 1 goal. The expected value is a weighted average, not the mode."},
-            {t:"The team scores at least 1.3 goals in exactly half its matches.", why:"That would describe a median. Here the team scores 2 or more in 40% of matches."}
+            {t:"The team will probably score 1.3 goals in its next match.", why:"A team can’t score 1.3 goals in a match. The expected value describes the average over many matches."},
+            {t:"1.3 goals is the most common result.", why:"The most common result is 1 goal. That’s the mode, and the expected value is a weighted average."},
+            {t:"The team scores at least 1.3 goals in exactly half its matches.", why:"A value with half the matches at or above it would be a median. This team scores 2 or more goals in 40% of its matches."}
           ],
           after:3
         },
@@ -1600,12 +1600,12 @@ ICA.addUnit({
           answer:-0.33,
           tol:0.005,
           unit:"",
-          why:"You receive 4 with probability 1/6, so you get back 4 ÷ 6 ≈ 0.67 on average. Subtract the 1 you paid: 0.67 − 1 = −0.33 per game.",
+          why:"You receive 4 with probability 1/6, so on average you get back 4 ÷ 6 ≈ 0.67. Subtract the 1 you paid: 0.67 − 1 = −0.33 per game.",
           wrongs:[
-            {v:0.67, tol:0.005, why:"0.67 is what you get back on average. The question asks for the gain after paying the 1."},
-            {v:0.33, tol:0.005, why:"Right size, wrong sign: on average you lose 0.33 per game, so the gain is −0.33."},
-            {v:3, tol:0.005, why:"3 is your gain when you win (4 − 1). You win only 1 time in 6."},
-            {v:-1, tol:0.005, why:"−1 is what you lose on a game with no 6. Average over both outcomes."}
+            {v:0.67, tol:0.005, why:"You found what you get back on average. The question asks for your gain after you’ve paid the 1."},
+            {v:0.33, tol:0.005, why:"Your number is right, but it needs a minus sign. You lose 0.33 per game on average, so the gain is −0.33."},
+            {v:3, tol:0.005, why:"You gain 3 when you win (4 − 1), but you win only 1 time in 6."},
+            {v:-1, tol:0.005, why:"You lose 1 in a game with no 6. Average over both outcomes, the wins and the losses."}
           ],
           hint2:"Average amount received = 4 × 1/6. Then subtract the cost.",
           after:5
@@ -1616,12 +1616,12 @@ ICA.addUnit({
           q:"Sort each bet by its expected value for **you**.",
           buckets:["Positive for you", "Zero (fair)", "Negative for you"],
           items:[
-            {t:"A friend pays you 3 if a die shows 1 or 2; you pay 1 otherwise", b:0, why:"3 × 2/6 − 1 × 4/6 = 1 − 0.67 = +0.33 per game."},
-            {t:"Pay 2 to roll a die; receive 12 if it shows 6", b:1, why:"You get back 12 × 1/6 = 2 on average, exactly the price. Expected gain 0."},
-            {t:"Pay 1 to flip a fair coin; receive 2 on heads", b:1, why:"2 × 1/2 = 1 back on average, the same as the price."},
-            {t:"Bet 1 on red at European-style roulette", b:2, why:"18/37 − 19/37 = −1/37 ≈ −0.027: the house edge."},
-            {t:"Pay 5 for one of 1,000 raffle tickets with a single 2,000 prize", b:2, why:"2,000 ÷ 1,000 − 5 = −3 per ticket."},
-            {t:"Receive 5 if a die shows 6, pay 0.50 otherwise", b:0, why:"5 × 1/6 − 0.50 × 5/6 = 0.833 − 0.417 = +0.42 per game."}
+            {t:"A friend pays you 3 if a die shows 1 or 2; you pay 1 otherwise", b:0, why:"You win 3 on two of the six faces and pay 1 on the other four: 3 × 2/6 − 1 × 4/6 = 1 − 0.67 = +0.33 per game."},
+            {t:"Pay 2 to roll a die; receive 12 if it shows 6", b:1, why:"On average you get back 12 × 1/6 = 2. You also pay 2, so your expected gain is 0."},
+            {t:"Pay 1 to flip a fair coin; receive 2 on heads", b:1, why:"On average you get back 2 × 1/2 = 1, which is the same as the price."},
+            {t:"Bet 1 on red at European-style roulette", b:2, why:"You win 1 on 18 of the 37 pockets and lose 1 on the other 19: 18/37 − 19/37 = −1/37 ≈ −0.027. This loss is the house edge."},
+            {t:"Pay 5 for one of 1,000 raffle tickets with a single 2,000 prize", b:2, why:"Each ticket wins 2,000 ÷ 1,000 = 2 on average but costs 5, so you lose 3 per ticket (2 − 5 = −3)."},
+            {t:"Receive 5 if a die shows 6, pay 0.50 otherwise", b:0, why:"You receive 5 on one of the six faces and pay 0.50 on the other five: 5 × 1/6 − 0.50 × 5/6 = 0.833 − 0.417 = +0.42 per game."}
           ],
           after:5
         }
@@ -1808,11 +1808,11 @@ ICA.addUnit({
           answer:3,
           tol:0.01,
           unit:"",
-          why:"μ = 0. Squared gaps: (9 − 0)² = 81 and (−1 − 0)² = 1. Weighted: 81 × 0.1 + 1 × 0.9 = 8.1 + 0.9 = 9. That is the variance. σ = √9 = 3.",
+          why:"The mean μ is 0. Square the gaps: (9 − 0)² = 81 and (−1 − 0)² = 1. Weight them: 81 × 0.1 + 1 × 0.9 = 8.1 + 0.9 = 9. That is the variance, so σ = √9 = 3.",
           wrongs:[
-            {v:9, tol:0.01, why:"9 is the variance (the weighted sum of squared gaps). Take the square root to get back to the original units: 3."},
-            {v:0, tol:0.01, why:"An expected value of 0 doesn’t mean no spread. The outcomes are +9 and −1, far from 0."},
-            {v:5, tol:0.01, why:"5 is the plain average of the two distances (9 and 1). Square them, weight by probability, add, then take the square root."}
+            {v:9, tol:0.01, why:"You found the variance, which is the weighted sum of the squared gaps. Take the square root to get back to the original units: 3."},
+            {v:0, tol:0.01, why:"An expected value of 0 doesn’t mean that there’s no spread. The outcomes are +9 and −1, so they’re both away from 0."},
+            {v:5, tol:0.01, why:"You took the plain average of the two distances (9 and 1). Square them, weight them by probability, add, and then take the square root."}
           ],
           hint2:"σ = √( Σ (x − μ)² × P(x) ), with μ = 0.",
           after:0
@@ -1825,19 +1825,19 @@ ICA.addUnit({
             {
               t:"The warranty costs 40 more than expected repairs, on average.",
               ok:true,
-              why:"0.1 × 500 = 50 < 90. She pays 40 on average to remove a 10% chance of a 500 bill: a trade of average cost for less spread. It is worth it mainly if a 500 bill would be hard for her to pay."
+              why:"The expected repair cost is 0.1 × 500 = 50, and the warranty costs 90. So Lucía pays 40 more on average, and in return she can’t get a 500 bill. The warranty is worth it mainly if she’d find it hard to pay 500."
             },
             {
               t:"It is a good deal, because 500 is much more than 90.",
-              why:"The 500 happens only 10% of the time. Weighted by its probability, it is worth 50, less than the 90 price."
+              why:"Lucía has only a 10% chance of a 500 repair. Weighted by that probability, the repair costs 50, which is less than the price of 90."
             },
             {
               t:"Expected value proves she should never buy warranties.",
-              why:"Expected value shows the average cost, not whether reducing risk is worth it to her. Spread and her ability to pay matter too."
+              why:"The expected value tells Lucía the average cost. It can’t tell her whether less risk is worth the money to her, because the spread and what she can afford matter too."
             },
             {
               t:"The warranty is fair, because the seller takes on all the risk.",
-              why:"Fair would mean an expected value of 0 for her. The price (90) is above the expected repair cost (50)."
+              why:"A fair warranty would have an expected value of 0 for Lucía. This one costs 90, which is more than the expected repair cost of 50."
             }
           ],
           after:3
@@ -1862,11 +1862,11 @@ ICA.addUnit({
           answer:30,
           tol:0.01,
           unit:"",
-          why:"SD of a total = σ × √n = 6 × √25 = 6 × 5 = 30. (The expected total is 25 × 20 = 500, so most 25-day totals fall within about 500 ± 60.)",
+          why:"The SD of a total is σ × √n = 6 × √25 = 6 × 5 = 30. (The expected total is 25 × 20 = 500, so most 25-day totals fall within about 500 ± 60.)",
           wrongs:[
-            {v:150, tol:0.01, why:"150 is 6 × 25, which adds up the SDs. For independent days the variances add, so the SD grows with √25 = 5, not 25."},
-            {v:1.2, tol:0.01, why:"1.2 is 6 ÷ 5, the SD of the **average** daily tip. The question asks about the total."},
-            {v:500, tol:0.01, why:"500 is the expected total (25 × 20). The question asks for its SD."}
+            {v:150, tol:0.01, why:"You multiplied 6 by 25, which adds up the SDs. For independent days you add the variances, so the SD grows with √25 = 5, not with 25."},
+            {v:1.2, tol:0.01, why:"You divided 6 by 5, which gives the SD of the **average** daily tip. The question asks about the total."},
+            {v:500, tol:0.01, why:"You found the expected total (25 × 20). The question asks for its SD."}
           ],
           hint2:"σ × √n, with σ = 6 and n = 25.",
           after:3
@@ -1879,14 +1879,14 @@ ICA.addUnit({
             {
               t:"Expected values add, while the SD of the total grows only with the square root of the number of bets.",
               ok:true,
-              why:"A million bets: expected total for players about −27,000, SD about 1,000. The edge dominates the chance wobble."
+              why:"For a million bets, the players’ expected total is about −27,000, with an SD of about 1,000. The house edge is far bigger than the chance wobble."
             },
             {
               t:"The wheel corrects itself, so wins and losses even out over the month.",
-              why:"Nothing corrects itself; that’s the gambler’s fallacy. Random wobble is swamped, not canceled."
+              why:"The wheel doesn’t correct itself, and believing that it does is the gambler’s fallacy. The random wobble is still there, but it’s small next to the total."
             },
-            {t:"Players lose more often as the month goes on.", why:"The chance of red is 18/37 on every spin, early or late."},
-            {t:"With a million bets the house edge becomes larger.", why:"The edge per bet stays 1/37. What changes is how small the wobble is compared with the total."}
+            {t:"Players lose more often as the month goes on.", why:"The chance of red is 18/37 on every spin, early or late in the month."},
+            {t:"With a million bets the house edge becomes larger.", why:"The edge stays at 1/37 per bet. With more bets, the wobble gets smaller compared with the total."}
           ],
           after:4
         }
@@ -2114,20 +2114,20 @@ ICA.addUnit({
           q:"Does each count fit the binomial model (fixed n, two outcomes, independent trials, same p)? (A standard pack has 52 playing cards in 4 suits of 13: hearts, diamonds, clubs and spades. Each suit has one king, so there are 4 kings. Hearts and diamonds are red, so half the cards, 26, are red.)",
           buckets:["Binomial", "Not binomial"],
           items:[
-            {t:"Number of heads in 12 flips of a fair coin", b:0, why:"n = 12 fixed, heads or tails, independent flips, p = 0.5 each time."},
-            {t:"Number of 6s in 30 rolls of a die", b:0, why:"n = 30, “6” or “not 6”, independent rolls, p = 1/6 every roll."},
+            {t:"Number of heads in 12 flips of a fair coin", b:0, why:"The number of flips is fixed (n = 12), and each flip is heads or tails. The flips are independent, and p = 0.5 every time."},
+            {t:"Number of 6s in 30 rolls of a die", b:0, why:"You roll a fixed number of times (n = 30), and each roll is “6” or “not 6”. The rolls are independent, and p = 1/6 every time."},
             {
               t:"How many of 50 randomly chosen adults in a city of a million support a proposal",
               b:0,
-              why:"50 is a tiny share of a million, so picks are close to independent with nearly the same p: binomial is a good model."
+              why:"50 people are a tiny share of a million, so the picks are close to independent and p stays nearly the same. The binomial is a good model here."
             },
-            {t:"Number of rolls needed to get the first 6", b:1, why:"The number of trials isn’t fixed; this counts rolls until a success (a geometric distribution)."},
+            {t:"Number of rolls needed to get the first 6", b:1, why:"You don’t know in advance how many rolls you’ll need, so the number of trials isn’t fixed. Counting the rolls until the first success gives a geometric distribution."},
             {
               t:"Number of red cards among 5 cards dealt from one 52-card pack",
               b:1,
-              why:"Cards aren’t put back, so after each red card the chance of red changes (26/52, then 25/51…)."
+              why:"The cards aren’t put back, so the chance of a red card changes after each card (26/52, then 25/51…)."
             },
-            {t:"Total minutes of 10 phone calls", b:1, why:"A total of times isn’t a count of successes in yes-or-no trials."}
+            {t:"Total minutes of 10 phone calls", b:1, why:"Adding up minutes doesn’t count successes. A binomial count needs yes-or-no trials."}
           ],
           after:0
         },
@@ -2138,11 +2138,11 @@ ICA.addUnit({
           answer:28,
           tol:0,
           unit:"ways",
-          why:"8 choices for the first success × 7 for the second = 56. Each pair was counted twice (trials 1 and 5 = trials 5 and 1), so divide by 2: 28. `=COMBIN(8,2)` or `choose(8, 2)` agrees.",
+          why:"You have 8 choices for the first success and 7 for the second: 8 × 7 = 56. That counts each pair twice (trials 1 and 5 are the same pair as trials 5 and 1), so divide by 2: 28. You can check with `=COMBIN(8,2)` or `choose(8, 2)`.",
           wrongs:[
-            {v:56, tol:0, why:"56 is 8 × 7, which counts every pair twice: once in each order. Divide by 2."},
-            {v:16, tol:0, why:"16 is 8 × 2. Multiply 8 by 7 (one trial is already used), then divide by 2."},
-            {v:64, tol:0, why:"64 is 8 × 8, which lets the same trial be chosen twice. The second choice has only 7 trials left."}
+            {v:56, tol:0, why:"You multiplied 8 × 7, which counts every pair twice, once in each order. Divide by 2."},
+            {v:16, tol:0, why:"You multiplied 8 × 2. Multiply 8 by 7 instead, because one trial is already used, and then divide by 2."},
+            {v:64, tol:0, why:"You multiplied 8 × 8, which lets you choose the same trial twice. For the second choice, only 7 trials are left."}
           ],
           hint2:"8 × 7, then divide by 2.",
           after:3
@@ -2154,11 +2154,11 @@ ICA.addUnit({
           answer:0.23,
           tol:0.001,
           unit:"",
-          why:"P(X = 2) = C(12, 2) × 0.1² × 0.9¹⁰ = 66 × 0.01 × 0.3487 = 0.230. In a spreadsheet: `=BINOM.DIST(2,12,0.1,FALSE)`; in R: `dbinom(2, 12, 0.1)`.",
+          why:"P(X = 2) = C(12, 2) × 0.1² × 0.9¹⁰ = 66 × 0.01 × 0.3487 = 0.230. In a spreadsheet, type `=BINOM.DIST(2,12,0.1,FALSE)`. In R, type `dbinom(2, 12, 0.1)`.",
           wrongs:[
-            {v:0.0035, tol:0.0002, why:"0.0035 is 0.1² × 0.9¹⁰, the probability of one particular order (say, the first two late). There are C(12, 2) = 66 such orders."},
-            {v:0.889, tol:0.001, why:"0.889 is P(X ≤ 2), which the TRUE version gives (Lesson 9). “Exactly 2” needs FALSE, or dbinom."},
-            {v:0.341, tol:0.001, why:"0.341 is P(X ≥ 2), at least 2 late. The question asks for exactly 2."}
+            {v:0.0035, tol:0.0002, why:"You worked out 0.1² × 0.9¹⁰, which is the probability of one particular order (for example, the first two are late). There are C(12, 2) = 66 orders like that."},
+            {v:0.889, tol:0.001, why:"You found P(X ≤ 2), which you get with TRUE (Lesson 9). For “exactly 2”, use FALSE, or dbinom in R."},
+            {v:0.341, tol:0.001, why:"You found P(X ≥ 2), the probability that at least 2 are late. The question asks for exactly 2."}
           ],
           hint2:"C(12, 2) = 66. Multiply by 0.1² and by 0.9¹⁰.",
           after:4
@@ -2168,10 +2168,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which formula gives the probability of **exactly 4** heads in 6 flips of a fair coin?",
           options:[
-            {t:"`=BINOM.DIST(4,6,0.5,FALSE)`", ok:true, why:"Successes (4), trials (6), probability (0.5), and FALSE for exactly. It gives 0.234."},
-            {t:"`=BINOM.DIST(6,4,0.5,FALSE)`", why:"The first two arguments are swapped. Successes come first, then trials."},
-            {t:"`=0.5^4`", why:"That is the chance that four particular flips all land heads. It leaves out the two tails, and the 15 different orders: C(6, 4) = 15."},
-            {t:"`=COMBIN(6,4)`", why:"That counts the paths (15) but is not a probability. Multiply by the probability of one path, 0.5^6."}
+            {t:"`=BINOM.DIST(4,6,0.5,FALSE)`", ok:true, why:"The formula takes the successes (4), the trials (6) and the probability (0.5), and FALSE asks for exactly 4. The result is 0.234."},
+            {t:"`=BINOM.DIST(6,4,0.5,FALSE)`", why:"The first two numbers are swapped. The successes come first, then the trials."},
+            {t:"`=0.5^4`", why:"`0.5^4` is the chance that four particular flips all land heads. It leaves out the two tails and the 15 different orders: C(6, 4) = 15."},
+            {t:"`=COMBIN(6,4)`", why:"`COMBIN(6,4)` counts the 15 paths, so it can’t be a probability. You’d still have to multiply by the probability of one path, 0.5^6."}
           ],
           after:4
         }
@@ -2341,10 +2341,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Same courier: 12 packages, each late with probability 0.1. Which formula gives the probability that **at least 3** are late?",
           options:[
-            {t:"=1-BINOM.DIST(2,12,0.1,TRUE)", ok:true, why:"“At least 3” is everything except 0, 1 and 2, so subtract P(X ≤ 2) from 1. The answer is 0.111."},
-            {t:"=1-BINOM.DIST(3,12,0.1,TRUE)", why:"That subtracts P(X ≤ 3), so it gives P(4 or more) = 0.026. The off-by-one trap."},
-            {t:"=BINOM.DIST(3,12,0.1,FALSE)", why:"FALSE gives exactly 3 late (0.085), not 3 or more."},
-            {t:"=BINOM.DIST(3,12,0.1,TRUE)", why:"TRUE gives P(X ≤ 3), at most 3 (0.974): the opposite end."}
+            {t:"=1-BINOM.DIST(2,12,0.1,TRUE)", ok:true, why:"“At least 3” means everything except 0, 1 and 2, so subtract P(X ≤ 2) from 1. The answer is 0.111."},
+            {t:"=1-BINOM.DIST(3,12,0.1,TRUE)", why:"The formula subtracts P(X ≤ 3), so exactly 3 is left out and you get P(4 or more) = 0.026. It’s easy to be off by one here."},
+            {t:"=BINOM.DIST(3,12,0.1,FALSE)", why:"With FALSE, you get the probability of exactly 3 late packages (0.085), not of 3 or more."},
+            {t:"=BINOM.DIST(3,12,0.1,TRUE)", why:"With TRUE, you get P(X ≤ 3), the probability of at most 3 late packages (0.974). You need the other end."}
           ],
           after:3
         },
@@ -2355,11 +2355,11 @@ ICA.addUnit({
           answer:0.145,
           tol:0.001,
           unit:"",
-          why:"P(X ≥ 6) = P(6) + P(7) + P(8) = (28 + 8 + 1) ÷ 256 = 37 ÷ 256 ≈ 0.145. In a spreadsheet: `=1-BINOM.DIST(5,8,0.5,TRUE)`; in R: `pbinom(5, 8, 0.5, lower.tail = FALSE)`.",
+          why:"P(X ≥ 6) = P(6) + P(7) + P(8) = (28 + 8 + 1) ÷ 256 = 37 ÷ 256 ≈ 0.145. In a spreadsheet, type `=1-BINOM.DIST(5,8,0.5,TRUE)`. In R, type `pbinom(5, 8, 0.5, lower.tail = FALSE)`.",
           wrongs:[
-            {v:0.109, tol:0.001, why:"0.109 is P(X = 6) only. “6 or more” also includes 7 and 8."},
-            {v:0.035, tol:0.001, why:"0.035 is P(X ≥ 7). That is the off-by-one trap: subtract P(X ≤ 5), not P(X ≤ 6)."},
-            {v:0.855, tol:0.001, why:"0.855 is P(X ≤ 5), the complement. Subtract it from 1."}
+            {v:0.109, tol:0.001, why:"You found only P(X = 6). “6 or more” also includes 7 and 8."},
+            {v:0.035, tol:0.001, why:"You found P(X ≥ 7), so you’re off by one. Subtract P(X ≤ 5), not P(X ≤ 6)."},
+            {v:0.855, tol:0.001, why:"You found P(X ≤ 5), which is the complement. Subtract it from 1."}
           ],
           hint2:"1 − P(X ≤ 5), with n = 8 and p = 0.5.",
           after:3
@@ -2369,10 +2369,10 @@ ICA.addUnit({
           type:"mcq",
           q:"12 packages, each late with probability 0.1. Which R line gives P(**fewer than 3** late)?",
           options:[
-            {t:"`pbinom(2, 12, 0.1)`", ok:true, why:"“Fewer than 3” means 0, 1 or 2, so it is “at most 2”. The answer is 0.889."},
-            {t:"`pbinom(3, 12, 0.1)`", why:"That is at most 3, which includes exactly 3. “Fewer than 3” stops at 2."},
-            {t:"`1 - pbinom(2, 12, 0.1)`", why:"That is 3 or more: the opposite end."},
-            {t:"`dbinom(2, 12, 0.1)`", why:"That is exactly 2 only. “Fewer than 3” also includes 0 and 1."}
+            {t:"`pbinom(2, 12, 0.1)`", ok:true, why:"“Fewer than 3” means 0, 1 or 2, which is the same as “at most 2”. The answer is 0.889."},
+            {t:"`pbinom(3, 12, 0.1)`", why:"`pbinom(3, 12, 0.1)` gives at most 3, so it includes exactly 3. “Fewer than 3” stops at 2."},
+            {t:"`1 - pbinom(2, 12, 0.1)`", why:"One minus “at most 2” gives you 3 or more late packages, which is the opposite end."},
+            {t:"`dbinom(2, 12, 0.1)`", why:"`dbinom(2, 12, 0.1)` gives the probability of exactly 2. “Fewer than 3” also includes 0 and 1."}
           ],
           after:3
         },
@@ -2381,14 +2381,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each R call (for 10 trials with p = 0.2) to what it calculates.",
           pairs:[
-            ["dbinom(3, 10, 0.2)", "P(exactly 3 successes)", "The d functions give the probability of one exact value."],
-            ["pbinom(3, 10, 0.2)", "P(3 or fewer successes)", "The p functions are cumulative: everything up to and including 3."],
+            ["dbinom(3, 10, 0.2)", "P(exactly 3 successes)", "Functions that start with d give the probability of one exact value."],
+            ["pbinom(3, 10, 0.2)", "P(3 or fewer successes)", "Functions that start with p are cumulative, so this one adds up everything up to and including 3."],
             [
               "pbinom(3, 10, 0.2, lower.tail = FALSE)",
               "P(4 or more successes)",
-              "lower.tail = FALSE gives P(X > 3), which for counts means 4 or more."
+              "With `lower.tail = FALSE`, R gives P(X > 3). For counts, more than 3 means 4 or more."
             ],
-            ["choose(10, 3)", "The number of ways to pick which 3 of the 10 trials succeed", "The binomial coefficient: 120 here."]
+            ["choose(10, 3)", "The number of ways to pick which 3 of the 10 trials succeed", "`choose(10, 3)` works out the binomial coefficient, which is 120 here."]
           ],
           after:3
         },
@@ -2399,11 +2399,11 @@ ICA.addUnit({
           answer:7.1,
           tol:0.05,
           unit:"complaints",
-          why:"σ = √(n × p × (1 − p)) = √(400 × 0.15 × 0.85) = √51 ≈ 7.1. The mean is 400 × 0.15 = 60, so most weeks have roughly 46 to 74 complaints.",
+          why:"σ = √(n × p × (1 − p)) = √(400 × 0.15 × 0.85) = √51 ≈ 7.1. The mean is 400 × 0.15 = 60, so in most weeks the help line gets roughly 46 to 74 complaints.",
           wrongs:[
-            {v:60, tol:0.05, why:"60 is the mean, n × p. The question asks for the SD."},
-            {v:51, tol:0.05, why:"51 is the variance, n × p × (1 − p). Take its square root."},
-            {v:0.0179, tol:0.0005, why:"0.0179 is the SD of the **share** of complaints, √(p(1 − p) ÷ n). For the count, use √(np(1 − p))."}
+            {v:60, tol:0.05, why:"You found the mean, n × p. The question asks for the SD."},
+            {v:51, tol:0.05, why:"You found the variance, n × p × (1 − p). Take its square root."},
+            {v:0.0179, tol:0.0005, why:"You found the SD of the **share** of complaints, √(p(1 − p) ÷ n). For the count, use √(np(1 − p))."}
           ],
           hint2:"σ = √(n × p × (1 − p)).",
           after:5
@@ -2552,14 +2552,14 @@ ICA.addUnit({
             {
               t:"The data cast serious doubt on the 30% claim.",
               ok:true,
-              why:"A result this low would be very rare if 30% were true (for visitors like these). Under the claim, the expected count is 15 with SD 3.2; 5 or fewer happens about 7 times in 10,000. That is strong evidence against 30%, though not proof."
+              why:"If 30% were true for visitors like these, you’d expect 15 buyers, with an SD of 3.2. You’d see 5 or fewer only about 7 times in 10,000. That’s strong evidence against the 30%, but it isn’t proof."
             },
-            {t:"The claim is proved false, because 5 is less than 15.", why:"Any count can occur by chance. A small probability is evidence against the claim, not proof."},
+            {t:"The claim is proved false, because 5 is less than 15.", why:"Any count can happen by chance. A small probability is evidence against the claim, but it doesn’t prove that the claim is false."},
             {
               t:"The claim is probably true, because 0.0007 is very small.",
-              why:"The small probability is the chance of data this low **if the claim were true**. Small means the claim fits the data badly."
+              why:"0.0007 is the chance of data this low **if the claim were true**. When it’s that small, the claim fits the data badly."
             },
-            {t:"Nothing can be said from a sample of 50.", why:"50 visitors is plenty to see that 5 buyers is far below what a 30% rate would usually give."}
+            {t:"Nothing can be said from a sample of 50.", why:"A sample of 50 is big enough here. With a 30% rate, you’d usually see far more than 5 buyers."}
           ],
           after:2
         },
@@ -2570,11 +2570,11 @@ ICA.addUnit({
           answer:0.0059,
           tol:0.0006,
           unit:"",
-          why:"16 or more is everything except 0 to 15: `1 - pbinom(15, 20, 0.5)` or `=1-BINOM.DIST(15,20,0.5,TRUE)` = 0.0059, about 6 times in 1,000. That is strong evidence against a fair coin, though not proof.",
+          why:"“16 or more” means everything except 0 to 15: `1 - pbinom(15, 20, 0.5)` or `=1-BINOM.DIST(15,20,0.5,TRUE)` = 0.0059. A fair coin does this only about 6 times in 1,000, so you have strong evidence against a fair coin, but not proof.",
           wrongs:[
-            {v:0.0013, tol:0.0003, why:"0.0013 is P(17 or more). That is the off-by-one slip: subtract P(X ≤ 15), not P(X ≤ 16)."},
-            {v:0.0046, tol:0.0003, why:"0.0046 is P(exactly 16). The question asks about 16 **or more**."},
-            {v:0.9941, tol:0.0006, why:"0.9941 is P(15 or fewer). Subtract it from 1."}
+            {v:0.0013, tol:0.0003, why:"You found P(17 or more), so you’re off by one. Subtract P(X ≤ 15), not P(X ≤ 16)."},
+            {v:0.0046, tol:0.0003, why:"You found P(exactly 16). The question asks about 16 **or more**."},
+            {v:0.9941, tol:0.0006, why:"You found P(15 or fewer). Subtract it from 1."}
           ],
           hint2:"1 − pbinom(15, 20, 0.5).",
           after:2
@@ -2601,19 +2601,19 @@ ICA.addUnit({
             {
               t:"A result this low would be rare if the claim were true, so the data cast doubt on the claim.",
               ok:true,
-              why:"0.0098 is the chance of data at least this bad **if** the claim holds: about 1 sample in 100. That is evidence against 95%, not proof."
+              why:"0.0098 is the chance of data at least this bad **if** the claim is true, so it would happen in about 1 sample in 100. That is evidence against the 95%, but it isn’t proof."
             },
             {
               t:"There is a 0.0098 chance that the claim is true.",
-              why:"The probability is worked out **assuming** the claim is true. It is the chance of the data, not of the claim."
+              why:"You work out the probability by **assuming** that the claim is true. So 0.0098 is the chance of data like these, not the chance of the claim."
             },
             {
               t:"The claim is proved false.",
-              why:"Rare results do happen, and the sample could break a BINS condition (calls on one busy morning aren’t independent). It is evidence, not proof."
+              why:"Rare results do happen. The sample could also break a BINS condition: calls on one busy morning, for example, aren’t independent. So 0.0098 is evidence, but it isn’t proof."
             },
             {
               t:"The probability should be for exactly 52, not 52 or fewer.",
-              why:"Any exact count is fairly unlikely. What matters is the result and everything more extreme together."
+              why:"Any exact count is fairly unlikely. You want the chance of this result and everything more extreme together."
             }
           ],
           after:3
@@ -2814,14 +2814,14 @@ ICA.addUnit({
             {
               t:"FALSE gives the height of the curve at 1,000 g, not an area; with TRUE he would get 0.0478.",
               ok:true,
-              why:"The last argument chooses between the density (FALSE) and the cumulative probability (TRUE). Areas need TRUE."
+              why:"The last argument tells NORM.DIST what to give you: FALSE gives the density, and TRUE gives the cumulative probability. For an area, you need TRUE."
             },
-            {t:"Nothing: 1.66% of bags are under 1,000 g.", why:"0.0166 is a density, not a share. The share under 1,000 g is 4.78%."},
+            {t:"Nothing: 1.66% of bags are under 1,000 g.", why:"0.0166 is a density, not a share. The share of bags under 1,000 g is 4.78%."},
             {
               t:"He should have typed the z-score, −1.67, instead of 1,000.",
-              why:"NORM.DIST takes the original value with the mean and SD; it works out z itself. With z you would also need mean 0 and SD 1."
+              why:"NORM.DIST takes the original value with the mean and the SD, and it works out z itself. If you typed z, you’d also have to use mean 0 and SD 1."
             },
-            {t:"NORM.DIST only works for the standard normal.", why:"NORM.DIST takes any mean and SD. (NORM.S.DIST is the standard-normal version.)"}
+            {t:"NORM.DIST only works for the standard normal.", why:"You can use NORM.DIST with any mean and SD. (NORM.S.DIST is the version for the standard normal.)"}
           ],
           after:4
         },
@@ -2832,11 +2832,11 @@ ICA.addUnit({
           answer:0.091,
           tol:0.001,
           unit:"",
-          why:"z = (18 − 20) ÷ 1.5 = −1.33. The area to the left is `=NORM.DIST(18,20,1.5,TRUE)` = `pnorm(18, 20, 1.5)` = 0.091, about 9 phones in 100.",
+          why:"z = (18 − 20) ÷ 1.5 = −1.33. The area to the left is `=NORM.DIST(18,20,1.5,TRUE)` = `pnorm(18, 20, 1.5)` = 0.091, so about 9 phones in 100 last less than 18 hours.",
           wrongs:[
-            {v:0.909, tol:0.001, why:"0.909 is the area to the **right** of 18 hours, the share lasting longer. “Less than” is the left area."},
-            {v:-1.33, tol:0.01, why:"−1.33 is the z-score. Turn it into an area with NORM.DIST(…, TRUE) or pnorm."},
-            {v:0.159, tol:0.001, why:"0.159 is the area below z = −1. Here z is −1.33, a little further out, so the area is smaller."}
+            {v:0.909, tol:0.001, why:"You found the area to the **right** of 18 hours, the share of phones that last longer. For “less than”, you need the area on the left."},
+            {v:-1.33, tol:0.01, why:"You found the z-score. Turn it into an area with NORM.DIST(…, TRUE) or pnorm."},
+            {v:0.159, tol:0.001, why:"You found the area below z = −1. Here z is −1.33, which is a little further out, so the area is smaller."}
           ],
           hint2:"Area to the left of 18: NORM.DIST(18, 20, 1.5, TRUE).",
           after:5
@@ -2848,11 +2848,11 @@ ICA.addUnit({
           answer:0.866,
           tol:0.001,
           unit:"",
-          why:"Between = left of 80 minus left of 50: `=NORM.DIST(80,65,10,TRUE)-NORM.DIST(50,65,10,TRUE)` = 0.9332 − 0.0668 = 0.866. Both scores are 1.5 SDs from the mean.",
+          why:"Take the area left of 80 and subtract the area left of 50: `=NORM.DIST(80,65,10,TRUE)-NORM.DIST(50,65,10,TRUE)` = 0.9332 − 0.0668 = 0.866. Both scores are 1.5 SDs from the mean.",
           wrongs:[
-            {v:0.933, tol:0.001, why:"0.933 is the area to the left of 80 only. Subtract the area to the left of 50."},
-            {v:0.067, tol:0.001, why:"0.067 is the area above 80 (or below 50). The question asks for the middle."},
-            {v:0.95, tol:0.001, why:"95% is the rule for ±2 SDs. 50 and 80 are only ±1.5 SDs from 65."}
+            {v:0.933, tol:0.001, why:"You found the whole area to the left of 80. Subtract the area to the left of 50."},
+            {v:0.067, tol:0.001, why:"You found the area above 80 (or below 50). The question asks for the middle."},
+            {v:0.95, tol:0.001, why:"95% is the rule for ±2 SDs. The scores 50 and 80 are only 1.5 SDs from 65."}
           ],
           hint2:"Find the left area at 80 and at 50, then subtract.",
           after:5
@@ -3009,11 +3009,11 @@ ICA.addUnit({
           answer:89.9,
           tol:0.06,
           unit:"points",
-          why:"`qnorm(0.25, 100, 15)` or `=NORM.INV(0.25,100,15)` = 89.9. The z for the 25th percentile is −0.674, and 100 − 0.674 × 15 = 89.9.",
+          why:"`qnorm(0.25, 100, 15)` or `=NORM.INV(0.25,100,15)` gives 89.9. You can check it with z: the 25th percentile has z = −0.674, and 100 − 0.674 × 15 = 89.9.",
           wrongs:[
-            {v:110.1, tol:0.06, why:"110.1 is the 75th percentile. The function wants the area to the left: 0.25."},
-            {v:-0.7, tol:0.03, why:"That is the z-score (−0.674). Turn it into a score: 100 − 0.674 × 15."},
-            {v:85, tol:0.06, why:"85 is 1 SD below the mean, which has about 16% below it, not 25%."}
+            {v:110.1, tol:0.06, why:"You found the 75th percentile. The function wants the area to the left, which is 0.25."},
+            {v:-0.7, tol:0.03, why:"You found the z-score (−0.674). Turn it into a test score: 100 − 0.674 × 15."},
+            {v:85, tol:0.06, why:"85 is 1 SD below the mean. About 16% of the scores are below it, not 25%."}
           ],
           after:0
         },
@@ -3024,11 +3024,11 @@ ICA.addUnit({
           answer:77.8,
           tol:0.06,
           unit:"points",
-          why:"The top 10% starts at the 90th percentile: `=NORM.INV(0.9,65,10)` = `qnorm(0.9, 65, 10)` = 77.8 (z = 1.28).",
+          why:"The top 10% starts at the 90th percentile, so use 0.9: `=NORM.INV(0.9,65,10)` = `qnorm(0.9, 65, 10)` = 77.8 (z = 1.28).",
           wrongs:[
-            {v:52.2, tol:0.06, why:"52.2 is the 10th percentile, the cut-off for the **bottom** 10%. NORM.INV works with the area to the left, so use 0.9."},
-            {v:1.28, tol:0.01, why:"1.28 is the z-score. Convert back: 65 + 1.28 × 10 = 77.8."},
-            {v:75, tol:0.06, why:"75 is 1 SD above the mean, which leaves about 16% above it, not 10%."}
+            {v:52.2, tol:0.06, why:"You found the 10th percentile, which is the cut-off for the **bottom** 10%. NORM.INV works with the area to the left, so use 0.9."},
+            {v:1.28, tol:0.01, why:"You found the z-score. Convert it back to a score: 65 + 1.28 × 10 = 77.8."},
+            {v:75, tol:0.06, why:"75 is 1 SD above the mean. About 16% of the students score higher than that, not 10%."}
           ],
           hint2:"NORM.INV(0.9, 65, 10): 90% lie below the cut-off.",
           after:2
@@ -3038,10 +3038,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each R call (for a normal variable with mean m and SD s) to what it gives.",
           pairs:[
-            ["pnorm(x, m, s)", "The area to the left of x", "p is for cumulative probability: P(X ≤ x)."],
-            ["pnorm(x, m, s, lower.tail = FALSE)", "The area to the right of x", "Same as 1 − pnorm(x, m, s)."],
-            ["qnorm(0.9, m, s)", "The value with 90% of the area below it", "q is for quantile: the reverse of pnorm."],
-            ["dnorm(x, m, s)", "The height of the curve at x", "d is for density, like FALSE in NORM.DIST. It is not a probability."]
+            ["pnorm(x, m, s)", "The area to the left of x", "The p in `pnorm` stands for cumulative probability, P(X ≤ x)."],
+            ["pnorm(x, m, s, lower.tail = FALSE)", "The area to the right of x", "With `lower.tail = FALSE`, you get the same as 1 − pnorm(x, m, s)."],
+            ["qnorm(0.9, m, s)", "The value with 90% of the area below it", "The q in `qnorm` stands for quantile. It does the reverse of pnorm."],
+            ["dnorm(x, m, s)", "The height of the curve at x", "The d in `dnorm` stands for density, like FALSE in NORM.DIST. The result isn’t a probability."]
           ],
           after:2
         },
@@ -3051,16 +3051,16 @@ ICA.addUnit({
           q:"Would a normal model be a reasonable description?",
           buckets:["Reasonable", "Not reasonable"],
           items:[
-            {t:"Heights of adult women in one country", b:0, why:"A classic roughly normal, symmetric measurement within one group."},
-            {t:"Errors when the same object is weighed many times on a good scale", b:0, why:"Random measurement errors tend to be symmetric and bell-shaped."},
-            {t:"The average of 50 rolls of a die, repeated many times", b:0, why:"Averages of many independent values are close to normal, even though one roll is flat."},
+            {t:"Heights of adult women in one country", b:0, why:"Heights within one group are symmetric and roughly normal. They’re a classic example."},
+            {t:"Errors when the same object is weighed many times on a good scale", b:0, why:"Random measurement errors are usually symmetric and bell-shaped."},
+            {t:"The average of 50 rolls of a die, repeated many times", b:0, why:"Averages of many independent values are close to normal, even though a single roll has a flat distribution."},
             {
               t:"Household incomes in a city",
               b:1,
-              why:"Strongly skewed right with a long tail; a normal model would badly misdescribe the top and could predict negative incomes."
+              why:"Incomes are strongly skewed right, with a long tail. A normal model would describe the top very badly, and it could even predict negative incomes."
             },
-            {t:"Minutes waited at a walk-in clinic", b:1, why:"Waiting times are skewed right, with a floor at zero. In this lesson’s clinic example, a normal model put 7% of waits below zero."},
-            {t:"Number of heads in 4 coin flips", b:1, why:"Only five possible values (0 to 4), and np = 2 is far below 10. Use the binomial directly."}
+            {t:"Minutes waited at a walk-in clinic", b:1, why:"Waiting times can’t go below zero, and they’re skewed right. In this lesson’s clinic example, a normal model put 7% of the waits below zero."},
+            {t:"Number of heads in 4 coin flips", b:1, why:"You can get only five values (0 to 4), and np = 2 is far below 10. Use the binomial directly."}
           ],
           after:3
         }
@@ -3236,11 +3236,11 @@ ICA.addUnit({
           answer:10,
           tol:0.01,
           unit:"heads",
-          why:"SD = √(n × p × (1 − p)) = √(400 × 0.5 × 0.5) = √100 = 10. The mean is 200, and n × p = 200 is well above 10, so the approximation is good.",
+          why:"SD = √(n × p × (1 − p)) = √(400 × 0.5 × 0.5) = √100 = 10. The mean is n × p = 200, which is well above 10, so the approximation is good.",
           wrongs:[
-            {v:100, tol:0.01, why:"100 is the variance, n × p × (1 − p). Take its square root."},
-            {v:200, tol:0.01, why:"200 is the mean, n × p. The question asks for the SD."},
-            {v:0.025, tol:0.001, why:"0.025 is the SD of the **share** of heads, √(0.25 ÷ 400). The question asks about the count."}
+            {v:100, tol:0.01, why:"You found the variance, n × p × (1 − p). Take its square root."},
+            {v:200, tol:0.01, why:"You found the mean, n × p. The question asks for the SD."},
+            {v:0.025, tol:0.001, why:"You found the SD of the **share** of heads, √(0.25 ÷ 400). The question asks about the count."}
           ],
           after:0
         },
@@ -3249,10 +3249,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Single bags of rice have mean 1,010 g and SD 6 g, independently. What is the standard deviation of the **average** weight of 9 bags?",
           options:[
-            {t:"2 g", ok:true, why:"SD of an average = σ ÷ √n = 6 ÷ √9 = 6 ÷ 3 = 2 g. Averages vary less than single values."},
-            {t:"6 g, the same as one bag", why:"Averaging lets high and low bags partly cancel, so the average varies less than one bag."},
-            {t:"0.67 g", why:"That is 6 ÷ 9. The SD shrinks with the **square root** of n, not with n."},
-            {t:"18 g", why:"That is 6 × √9, which describes the SD of the **total** weight of 9 bags, not their average."}
+            {t:"2 g", ok:true, why:"The SD of an average is σ ÷ √n = 6 ÷ √9 = 6 ÷ 3 = 2 g. Averages vary less than single values."},
+            {t:"6 g, the same as one bag", why:"When you average several bags, the heavy and light ones partly cancel. So the average varies less than one bag."},
+            {t:"0.67 g", why:"0.67 is 6 ÷ 9. The SD shrinks with the **square root** of n, not with n."},
+            {t:"18 g", why:"18 is 6 × √9, which is the SD of the **total** weight of 9 bags. The question asks about their average."}
           ],
           after:3
         },
@@ -3263,11 +3263,11 @@ ICA.addUnit({
           answer:42.4,
           tol:0.06,
           unit:"g",
-          why:"SD of a total = σ × √n = 6 × √50 = 6 × 7.07 ≈ 42.4 g. The total varies more than one bag, but much less than 50 × 6 = 300 g, because ups and downs partly cancel.",
+          why:"The SD of a total is σ × √n = 6 × √50 = 6 × 7.07 ≈ 42.4 g. The total varies more than one bag, but much less than 50 × 6 = 300 g, because heavy and light bags partly cancel.",
           wrongs:[
-            {v:300, tol:0.1, why:"300 is 6 × 50: that adds up the SDs. For independent bags the variances add, so the SD grows with √50, not 50."},
-            {v:0.85, tol:0.01, why:"0.85 is 6 ÷ √50, the SD of the **average** of 50 bags."},
-            {v:6, tol:0.01, why:"6 g is the SD of one bag. A total of 50 bags varies more."}
+            {v:300, tol:0.1, why:"You multiplied 6 × 50, which adds up the SDs. For independent bags you add the variances, so the SD grows with √50, not with 50."},
+            {v:0.85, tol:0.01, why:"You divided 6 by √50, which gives the SD of the **average** of 50 bags."},
+            {v:6, tol:0.01, why:"6 g is the SD of one bag. The total of 50 bags varies more."}
           ],
           hint2:"σ × √n, with σ = 6 and n = 50.",
           after:3
@@ -3321,10 +3321,10 @@ ICA.addUnit({
       level:1,
       q:"A game says each loot box has a 0.04 chance of holding a rare item. Players open 2,500 boxes in all. About how many rare items should turn up?",
       options:[
-        {t:"About 4", why:"0.04 is a share of all boxes, not a count. Multiply it by the number of boxes: 2,500 × 0.04."},
-        {t:"About 1,000", why:"That uses 0.4 instead of 0.04. 0.04 is 4 in 100, so 2,500 × 0.04 = 100."},
-        {t:"About 100", ok:true, why:"Over many boxes the share settles near the probability, so expect about 2,500 × 0.04 = 100, give or take some chance wobble."},
-        {t:"About 40", why:"40 would be 4 in every 250 boxes. 0.04 means 4 in every 100, which is 100 in 2,500."}
+        {t:"About 4", why:"0.04 is a share of all the boxes, not a number of items. Multiply it by the number of boxes: 2,500 × 0.04."},
+        {t:"About 1,000", why:"You’d get 1,000 with 0.4 instead of 0.04. 0.04 means 4 in 100, so 2,500 × 0.04 = 100."},
+        {t:"About 100", ok:true, why:"Over many boxes, the share settles near the probability. So you’d expect about 2,500 × 0.04 = 100 rare items, a few more or less by chance."},
+        {t:"About 40", why:"40 items would be 4 in every 250 boxes. 0.04 means 4 in every 100, which is 100 in 2,500."}
       ]
     },
     {
@@ -3336,13 +3336,13 @@ ICA.addUnit({
         {
           t:"About 0.31, the same as for any two rolls",
           ok:true,
-          why:"The die has no memory. P(at least one 6) = 1 − (5/6)² = 1 − 0.694 = 0.306, whatever happened before."
+          why:"The die has no memory, so Ana’s first five rolls don’t matter. P(at least one 6) = 1 − (5/6)² = 1 − 0.694 = 0.306."
         },
-        {t:"Higher than 0.31, because a 6 is now due", why:"That is the gambler’s fallacy. Five rolls without a 6 don’t change the next roll."},
-        {t:"Exactly 1/3, because 1/6 + 1/6 = 1/3", why:"Adding counts “6 on both rolls” twice. Use the complement: 1 − (5/6)² ≈ 0.306."},
+        {t:"Higher than 0.31, because a 6 is now due", why:"Ana’s friend has fallen for the gambler’s fallacy. Five rolls without a 6 don’t change the next roll."},
+        {t:"Exactly 1/3, because 1/6 + 1/6 = 1/3", why:"If you add the two chances, you count “6 on both rolls” twice. Use the complement: 1 − (5/6)² ≈ 0.306."},
         {
           t:"Lower than 0.31, because this die avoids 6",
-          why:"Five rolls without a 6 happen about 40% of the time with a fair die, so they are no real evidence of bias."
+          why:"With a fair die, you get five rolls without a 6 about 40% of the time. So Ana’s rolls don’t show that the die is biased."
         }
       ]
     },
@@ -3352,10 +3352,10 @@ ICA.addUnit({
       level:1,
       q:"Imagine a library’s records for 250 borrowers: 100 are students, and 60 of those students borrowed e-books. In all, 90 borrowers borrowed e-books. Which fraction is **P(e-book | student)**?",
       options:[
-        {t:"60 ÷ 250", why:"That is the joint probability P(student and e-book). “Given student” makes the 100 students the denominator."},
-        {t:"60 ÷ 90", why:"That is P(student | e-book): of the e-book borrowers, the share who are students. The condition is reversed."},
-        {t:"100 ÷ 250", why:"That is P(student), a marginal probability. It ignores e-books altogether."},
-        {t:"60 ÷ 100", ok:true, why:"“Given student” means look only at the 100 students. 60 of them borrowed e-books: 0.6."}
+        {t:"60 ÷ 250", why:"60 ÷ 250 is the joint probability P(student and e-book). “Given student” means that you divide by the 100 students."},
+        {t:"60 ÷ 90", why:"60 ÷ 90 is P(student | e-book), the share of e-book borrowers who are students. The condition is the wrong way round."},
+        {t:"100 ÷ 250", why:"100 ÷ 250 is P(student), a marginal probability. It leaves out e-books completely."},
+        {t:"60 ÷ 100", ok:true, why:"“Given student” means that you look only at the 100 students. 60 of them borrowed e-books, so the probability is 0.6."}
       ]
     },
     {
@@ -3367,14 +3367,14 @@ ICA.addUnit({
         {
           t:"Late buses and rain look independent: 0.2 × 0.3 = 0.06",
           ok:true,
-          why:"For independent events P(A and B) = P(A) × P(B), and here it does: 0.06. Equivalently, P(late | rain) = 0.06 ÷ 0.3 = 0.2, the same as overall."
+          why:"For independent events, P(A and B) = P(A) × P(B), and here both sides are 0.06. You can also check that P(late | rain) = 0.06 ÷ 0.3 = 0.2, the same as on all days."
         },
-        {t:"They are mutually exclusive, because 0.06 is small", why:"Mutually exclusive means P(A and B) = 0. Here both happen together 6% of the time."},
+        {t:"They are mutually exclusive, because 0.06 is small", why:"Mutually exclusive means P(A and B) = 0. Here late buses and rain happen together 6% of the time."},
         {
           t:"They are dependent, because both can happen on the same day",
-          why:"Events that can happen together can still be independent. The test is whether P(A and B) equals P(A) × P(B)."
+          why:"Events that can happen together can still be independent. To test it, check whether P(A and B) equals P(A) × P(B)."
         },
-        {t:"Nothing can be said without the raw counts", why:"The three probabilities are enough for the independence test: compare 0.06 with 0.2 × 0.3."}
+        {t:"Nothing can be said without the raw counts", why:"You don’t need the raw counts to test for independence. The three probabilities are enough: compare 0.06 with 0.2 × 0.3."}
       ]
     },
     {
@@ -3383,10 +3383,10 @@ ICA.addUnit({
       level:2,
       q:"A café gives a free drink worth 4 to one customer in 8, chosen at random. On average, how much does this cost the café per customer?",
       options:[
-        {t:"0.125", why:"0.125 is the probability of winning (1 in 8). Multiply it by the value of the prize."},
-        {t:"0.50", ok:true, why:"Expected cost = 4 × 1/8 = 0.50 per customer. Over 800 customers, about 100 free drinks, costing about 400."},
-        {t:"4", why:"4 is the cost when a customer wins, which happens only 1 time in 8."},
-        {t:"3.50", why:"3.50 is 4 − 0.50. The expected cost is 4 × 1/8 = 0.50."}
+        {t:"0.125", why:"0.125 is the probability of winning (1 in 8). Multiply it by what the drink is worth."},
+        {t:"0.50", ok:true, why:"The expected cost is 4 × 1/8 = 0.50 per customer. With 800 customers, the café would give away about 100 free drinks, and they’d cost about 400."},
+        {t:"4", why:"The café pays 4 only when a customer wins, and that happens only 1 time in 8."},
+        {t:"3.50", why:"You subtracted 0.50 from 4. The expected cost is 4 × 1/8 = 0.50."}
       ]
     },
     {
@@ -3397,20 +3397,20 @@ ICA.addUnit({
       options:[
         {
           t:"No: each game is a gamble, so 500 games are too",
-          why:"Single games are unpredictable, but totals of many games are much steadier. That is why the owner can be confident."
+          why:"You can’t predict a single game, but the total of many games is much steadier. So the owner can be confident about 500 games."
         },
         {
           t:"Yes, because players lose 9 games out of 10",
-          why:"Losing often isn’t enough: if the prize were 25, the owner would lose on average. What matters is the expected value."
+          why:"It isn’t enough that players often lose. With a prize of 25, the owner would lose money on average, so you have to look at the expected value."
         },
         {
           t:"Yes: +0.50 a game to the owner, and the expected 250 is about 2.5 SDs above zero",
           ok:true,
-          why:"Players get 15 × 0.1 = 1.50 back for 2, so the owner expects +0.50 a game, 250 over 500. The SD of the total is about 4.5 × √500 ≈ 100, and the owner ends behind only about 1% of the time."
+          why:"Players pay 2 and get back 15 × 0.1 = 1.50 on average, so the owner expects +0.50 a game, or 250 over 500 games. The SD of the total is about 4.5 × √500 ≈ 100. The owner ends the day behind only about 1% of the time."
         },
         {
           t:"No: one lucky player could wipe out the whole day",
-          why:"One win costs the owner 13 net. It would take 67 or more wins in 500 games (expected 50) to put the owner behind."
+          why:"One win costs the owner 13 (15 − 2). The owner expects 50 wins in 500 games, and it would take 67 or more to end the day behind."
         }
       ]
     },
@@ -3422,17 +3422,17 @@ ICA.addUnit({
       options:[
         {
           t:"How many eggs you check until you find a cracked one",
-          why:"The number of trials isn’t fixed; you stop at the first success. That is a geometric situation."
+          why:"You stop at the first cracked egg, so the number of trials isn’t fixed. Counting until the first success is a geometric situation."
         },
         {
           t:"How many of the 12 eggs in a box are cracked, when each egg cracks with chance 0.03, independently",
           ok:true,
-          why:"Fixed n = 12, cracked or not, independent, same p = 0.03 for each egg: all four BINS conditions hold."
+          why:"There are 12 eggs (fixed n), and each is cracked or not. They’re independent, and p = 0.03 for every egg, so all four BINS conditions hold."
         },
-        {t:"The total weight of the 12 eggs in a box", why:"A total weight isn’t a count of successes in yes-or-no trials."},
+        {t:"The total weight of the 12 eggs in a box", why:"A weight doesn’t count anything. A binomial model needs the number of successes in yes-or-no trials."},
         {
           t:"How many cracked eggs you get taking 4 from a box of 6 that holds 2 cracked",
-          why:"Taking eggs without putting them back from such a small box changes the chance each time."
+          why:"The box is small and you don’t put the eggs back, so the chance of a cracked one changes with each egg you take."
         }
       ]
     },
@@ -3442,10 +3442,10 @@ ICA.addUnit({
       level:2,
       q:"Tomás guesses all 6 questions on a true-or-false quiz. What is the probability that he gets **at least 5** right?",
       options:[
-        {t:"About 0.094", why:"That is P(exactly 5) = 6/64. “At least 5” also includes all 6 right (1/64)."},
-        {t:"About 0.016", why:"That is P(all 6 right) = 1/64 only."},
-        {t:"About 0.109", ok:true, why:"P(5) + P(6) = 6/64 + 1/64 = 7/64 ≈ 0.109. In a spreadsheet: =1-BINOM.DIST(4,6,0.5,TRUE)."},
-        {t:"About 0.891", why:"That is P(4 or fewer), the complement. Subtract it from 1."}
+        {t:"About 0.094", why:"6/64 is P(exactly 5). “At least 5” also includes getting all 6 right (1/64)."},
+        {t:"About 0.016", why:"1/64 is only P(all 6 right). “At least 5” includes exactly 5 as well."},
+        {t:"About 0.109", ok:true, why:"Add the two chances: P(5) + P(6) = 6/64 + 1/64 = 7/64 ≈ 0.109. In a spreadsheet, type =1-BINOM.DIST(4,6,0.5,TRUE)."},
+        {t:"About 0.891", why:"0.891 is P(4 or fewer), the complement. Subtract it from 1."}
       ]
     },
     {
@@ -3454,14 +3454,14 @@ ICA.addUnit({
       level:3,
       q:"A poll asks 400 randomly chosen voters. If support were really 50%, the number in favor would have mean 200 and SD 10. The poll finds 230 in favor. How surprising is that if support is 50%?",
       options:[
-        {t:"Ordinary: polls of 400 are often 30 people off", why:"30 is 3 SDs. With these numbers, typical misses are within about ±20 (2 SDs)."},
+        {t:"Ordinary: polls of 400 are often 30 people off", why:"The poll is 30 people off, which is 3 SDs. Polls like this are usually within about ±20 (2 SDs)."},
         {
           t:"Very surprising: 230 is 3 SDs above 200, about 1 or 2 polls in 1,000",
           ok:true,
-          why:"The count is close to normal (np = 200 ≥ 10). The area beyond 3 SDs is about 0.0013–0.0016, so 50% support fits the poll badly."
+          why:"The count is close to normal, because np = 200 ≥ 10. The area beyond 3 SDs is about 0.0013–0.0016, so 50% support fits this poll badly."
         },
-        {t:"A bit unusual: about 5% of polls would show this", why:"5% outside corresponds to about 2 SDs either side. 230 is 3 SDs above the mean, much rarer."},
-        {t:"Impossible, so support cannot be 50%", why:"Rare isn’t impossible. A small probability is evidence against 50%, not proof."}
+        {t:"A bit unusual: about 5% of polls would show this", why:"About 5% of polls would be more than 2 SDs away on either side. 230 is 3 SDs above the mean, and that’s much rarer."},
+        {t:"Impossible, so support cannot be 50%", why:"A rare result isn’t impossible. The small probability is evidence against 50% support, but it isn’t proof."}
       ]
     },
     {
@@ -3470,10 +3470,10 @@ ICA.addUnit({
       level:2,
       q:"Trips on a train line take a roughly normal time, mean 42 minutes and SD 4. Which formula gives the share of trips that take **more than 50 minutes**?",
       options:[
-        {t:"=NORM.DIST(50,42,4,TRUE)", why:"That is the area to the **left** of 50: trips of 50 minutes or less (0.977)."},
-        {t:"=NORM.DIST(50,42,4,FALSE)", why:"FALSE gives the height of the curve at 50, not an area."},
-        {t:"=NORM.INV(0.5,42,4)", why:"NORM.INV returns a value, not a share: here the median, 42 minutes."},
-        {t:"=1-NORM.DIST(50,42,4,TRUE)", ok:true, why:"The right-hand area is 1 minus the left: 1 − 0.977 = 0.023, about 2 trips in 100 (50 is 2 SDs above the mean)."}
+        {t:"=NORM.DIST(50,42,4,TRUE)", why:"The formula gives the area to the **left** of 50, the share of trips that take 50 minutes or less (0.977)."},
+        {t:"=NORM.DIST(50,42,4,FALSE)", why:"With FALSE, you get the height of the curve at 50, not an area."},
+        {t:"=NORM.INV(0.5,42,4)", why:"NORM.INV gives you a value, not a share. Here it gives the median, 42 minutes."},
+        {t:"=1-NORM.DIST(50,42,4,TRUE)", ok:true, why:"To get the area on the right, subtract the area on the left from 1: 1 − 0.977 = 0.023. That’s about 2 trips in 100 (50 is 2 SDs above the mean)."}
       ]
     },
     {
@@ -3482,10 +3482,10 @@ ICA.addUnit({
       level:3,
       q:"Suppose adults’ weights have SD 15 kg. For 12 people chosen independently, what is the SD of their **total** weight, the number an elevator engineer cares about?",
       options:[
-        {t:"About 4.3 kg", why:"That is 15 ÷ √12, the SD of their **average** weight. For a total, the SD grows with √n."},
-        {t:"180 kg", why:"That is 15 × 12. Spreads don’t simply add: high and low weights partly cancel."},
-        {t:"About 52 kg", ok:true, why:"For a sum of n independent values, the SD is σ × √n = 15 × √12 ≈ 52 kg, as with totals of many bets."},
-        {t:"15 kg, the same as for one person", why:"A total of 12 varies more than one person’s weight, just not 12 times more."}
+        {t:"About 4.3 kg", why:"You get 4.3 from 15 ÷ √12, which is the SD of their **average** weight. For a total, the SD grows with √n."},
+        {t:"180 kg", why:"180 is 15 × 12. You can’t add up the SDs like that, because high and low weights partly cancel."},
+        {t:"About 52 kg", ok:true, why:"For a sum of n independent values, the SD is σ × √n = 15 × √12 ≈ 52 kg. You’ve seen the same rule with totals of many bets."},
+        {t:"15 kg, the same as for one person", why:"The total weight of 12 people varies more than one person’s weight, but not 12 times more."}
       ]
     },
     {
@@ -3496,17 +3496,17 @@ ICA.addUnit({
       options:[
         {
           t:"The model fits perfectly, because the 68% and 95% match",
-          why:"A normal curve puts only about 0.3% beyond 3 SDs. 2% is several times that, so the tails don’t fit."
+          why:"A normal curve has only about 0.3% beyond 3 SDs. Mei’s 2% is several times as much, so the tails don’t fit."
         },
         {
           t:"The middle fits, but the tails are heavier than normal",
           ok:true,
-          why:"About 0.3% should lie beyond 3 SDs; 2% is far more than chance would usually give in 200 values. Normal areas would understate extreme values."
+          why:"About 0.3% should lie beyond 3 SDs. With 200 values, chance alone would rarely give as much as 2%. If Mei uses normal areas, extreme values will look rarer than they are."
         },
-        {t:"The data must contain errors, which should be deleted", why:"Extreme values can be real. Unit 5’s advice holds: investigate before removing anything."},
+        {t:"The data must contain errors, which should be deleted", why:"Extreme values can be real. Follow the advice from Unit 5 and investigate before you remove anything."},
         {
           t:"Nothing: with 200 values, any share beyond 3 SDs is fine",
-          why:"With 200 values a normal model expects about 0.5 of a value beyond 3 SDs; 4 values (2%) is a real mismatch."
+          why:"With 200 values, a normal model expects only about 0.5 of a value beyond 3 SDs. Mei has 4 (2%), so the model really doesn’t fit there."
         }
       ]
     }
@@ -4079,9 +4079,9 @@ ICA.addUnit({
       level:1,
       q:"Which of these **cannot** be a probability?",
       options:[
-        {t:"1.2", ok:true, why:"Probabilities run from 0 to 1. A value above 1 would mean “more than certain”, which is impossible."},
-        {t:"0", why:"0 is a valid probability: the event is impossible, like a die showing 7."},
-        {t:"0.999", why:"0.999 is a valid probability: very likely, but not certain."},
+        {t:"1.2", ok:true, why:"Probabilities go from 0 to 1. A value above 1 would mean “more than certain”, and that’s impossible."},
+        {t:"0", why:"A probability can be 0. It means that the event is impossible, like rolling a 7 with one die."},
+        {t:"0.999", why:"0.999 is between 0 and 1, so it’s a valid probability. It means very likely, but not certain."},
         {t:"1/3", why:"1/3 ≈ 0.333 lies between 0 and 1, so it is a valid probability."}
       ]
     },
@@ -4094,17 +4094,17 @@ ICA.addUnit({
         {
           t:"As a process repeats, an outcome’s share gets closer to its probability.",
           ok:true,
-          why:"That is the law. The share of times an outcome happens (its relative frequency) settles near the probability in the long run (OpenStax 3.1)."
+          why:"The share of times that an outcome happens is its relative frequency. In the long run, it settles near the probability (OpenStax 3.1)."
         },
         {
           t:"After many repeats, the number of heads and tails becomes exactly equal.",
-          why:"The count gap from exactly half usually grows; only the share settles. Pearson ended with 12 more heads than half."
+          why:"The share settles near a half, but the number of heads usually moves further away from exactly half. Pearson still had 12 more heads than half at the end."
         },
         {
           t:"After a run of one outcome, the opposite outcome becomes more likely so things balance out.",
-          why:"That is the gambler’s fallacy. Independent trials have no memory."
+          why:"The idea that things have to balance out is the gambler’s fallacy. Independent trials have no memory."
         },
-        {t:"Small samples show the same proportions as the whole population.", why:"Small samples vary a lot. The law is about large numbers of repeats."}
+        {t:"Small samples show the same proportions as the whole population.", why:"Small samples vary a lot. The law is about what happens over a large number of repeats."}
       ]
     },
     {
@@ -4113,10 +4113,10 @@ ICA.addUnit({
       level:2,
       q:"A spinner has 8 equal sectors: 3 blue, 4 yellow and 1 red. What is the probability that it does **not** land on yellow?",
       options:[
-        {t:"0.5", ok:true, why:"Not yellow means blue or red: 3 + 1 = 4 of the 8 equal sectors. 4 ÷ 8 = 0.5."},
-        {t:"0.375", why:"0.375 is 3 ÷ 8, blue only. Red is also “not yellow”."},
-        {t:"0.67", why:"That treats the three colors as the outcomes (2 of 3 aren’t yellow). The colors don’t have equal-sized sectors; count the 8 sectors."},
-        {t:"0.125", why:"0.125 is 1 ÷ 8, red only."}
+        {t:"0.5", ok:true, why:"Blue and red are not yellow, and together they have 3 + 1 = 4 of the 8 equal sectors. 4 ÷ 8 = 0.5."},
+        {t:"0.375", why:"3 ÷ 8 is the chance of blue only. Red is also “not yellow”."},
+        {t:"0.67", why:"You’d get 0.67 if you counted colors, because 2 of the 3 aren’t yellow. But the colors don’t have the same number of sectors, so count the 8 sectors instead."},
+        {t:"0.125", why:"1 ÷ 8 is the chance of red only. Blue is also “not yellow”."}
       ]
     },
     {
@@ -4125,10 +4125,10 @@ ICA.addUnit({
       level:2,
       q:"Three fair coins are flipped. What is the probability of **exactly two heads**?",
       options:[
-        {t:"3/8", ok:true, why:"There are 8 equally likely outcomes (HHH, HHT, HTH, THH, HTT, THT, TTH, TTT). Three have exactly two heads: 3/8."},
-        {t:"1/4", why:"That treats 0, 1, 2 and 3 heads as equally likely. They aren’t: 1 or 2 heads can happen in three ways each, 0 or 3 heads in only one."},
-        {t:"1/3", why:"There is no list of three equally likely outcomes here. List the 8 outcomes coin by coin."},
-        {t:"1/8", why:"1/8 is the chance of one particular sequence, such as HHT. Three sequences give exactly two heads."}
+        {t:"3/8", ok:true, why:"Three coins have 8 equally likely outcomes (HHH, HHT, HTH, THH, HTT, THT, TTH, TTT). Three of them have exactly two heads, so the probability is 3/8."},
+        {t:"1/4", why:"You’d get 1/4 if 0, 1, 2 and 3 heads were equally likely. They aren’t: 1 head or 2 heads can each happen in three ways, but 0 or 3 heads in only one."},
+        {t:"1/3", why:"For 1/3, you’d need three equally likely outcomes, and three coins don’t give you that. List the 8 outcomes coin by coin."},
+        {t:"1/8", why:"1/8 is the chance of one particular sequence, such as HHT. Three different sequences have exactly two heads."}
       ]
     },
     {
@@ -4140,17 +4140,17 @@ ICA.addUnit({
         {
           t:"On those days the forecasts were badly calibrated: it rained 44% of the time, far below 80%.",
           ok:true,
-          why:"A well-calibrated 80% forecast should see rain on about 40 of 50 days. 22 of 50 (44%) suggests the service was overconfident on those days."
+          why:"With well-calibrated 80% forecasts, it should rain on about 40 of 50 days. It rained on only 22 (44%), so the service was probably overconfident on those days."
         },
         {
           t:"Nothing: a probability can never be checked.",
-          why:"A single forecast can’t be checked, but many forecasts at the same level can be compared with how often it rained."
+          why:"You can’t check a single forecast. But you can take many forecasts with the same percentage and see how often it really rained."
         },
         {
           t:"The forecasts were right whenever it rained and wrong whenever it didn’t.",
-          why:"An 80% forecast expects dry days 20% of the time. Judge the share over many days, not each day."
+          why:"An 80% forecast expects a dry day 20% of the time, so one dry day doesn’t make it wrong. Judge the share over many days."
         },
-        {t:"The forecasts were good, because it rained on many of the days.", why:"Rain on 44% of days is a long way from the 80% promised."}
+        {t:"The forecasts were good, because it rained on many of the days.", why:"It rained on 44% of the days. The service had said 80%, which is a long way off."}
       ]
     },
     {
@@ -4162,19 +4162,19 @@ ICA.addUnit({
         {
           t:"Each draw is independent, so past draws don’t change which numbers come up next.",
           ok:true,
-          why:"This is the gambler’s fallacy. In a fair draw every combination has the same chance every time."
+          why:"Fatima’s idea of “due” numbers is the gambler’s fallacy. In a fair draw, every combination has the same chance every time."
         },
         {
           t:"She should choose the numbers that have come up most often, because they are “hot”.",
-          why:"That is the same mistake in reverse. A fair draw has no hot or cold numbers."
+          why:"Choosing “hot” numbers is the same mistake in reverse. A fair draw has no hot or cold numbers."
         },
         {
           t:"Rare numbers are less likely, because they have shown they come up less.",
-          why:"Small differences in past counts are normal chance variation in a fair draw, not evidence that some numbers are less likely."
+          why:"In a fair draw, some numbers always come up a little less often by chance. That doesn’t show that they’re less likely."
         },
         {
           t:"There is no problem; the law of large numbers makes rare numbers catch up.",
-          why:"The law of large numbers works by diluting early differences over many draws. It does not make lagging numbers more likely."
+          why:"The law of large numbers says that early differences matter less and less over many draws. It doesn’t make rare numbers more likely."
         }
       ]
     },
@@ -4187,16 +4187,16 @@ ICA.addUnit({
         {
           t:"The 2,000-flip result is the more reliable estimate; short runs wobble much more.",
           ok:true,
-          why:"By the law of large numbers, the share from many flips is usually close to the true probability, while 20 flips often give anywhere from 30% to 70%."
+          why:"By the law of large numbers, the share from many flips is usually close to the true probability. With only 20 flips, you often get anywhere from 30% to 70%."
         },
-        {t:"The coin must have changed between the two simulations.", why:"Both results are typical of a fair coin. 13 heads in 20 is common."},
+        {t:"The coin must have changed between the two simulations.", why:"Both results are typical of a fair coin. You’ll often see 13 heads in 20 flips."},
         {
           t:"The two results cancel out, so the true answer is their average, 57.9%.",
-          why:"Averaging the shares gives the small run far too much weight. Combined, there are 1,029 heads in 2,020 flips: about 50.9%."
+          why:"If you average the two shares, the small run counts far too much. Put the flips together instead: 1,029 heads in 2,020 flips is about 50.9%."
         },
         {
           t:"Simulations can’t tell you anything about real coins.",
-          why:"A simulation of a fair coin shows exactly how much a fair coin’s results wobble, which is what helps us judge real results."
+          why:"When you simulate a fair coin, you see how much its results wobble. Then you can judge whether a real result is unusual."
         }
       ]
     },
@@ -4209,11 +4209,11 @@ ICA.addUnit({
         {
           t:"So the same “random” numbers come out every time it runs",
           ok:true,
-          why:"This makes the results repeatable. Computers make pseudo-random numbers from a starting value. Fixing the seed lets anyone reproduce and check the results."
+          why:"Computers make pseudo-random numbers from a starting value, the seed. If you fix the seed, anyone can get the same results again and check them."
         },
-        {t:"To make the results more accurate", why:"The seed doesn’t change accuracy; more repeats do. It only fixes which random numbers are used."},
-        {t:"To make the numbers truly random instead of pseudo-random", why:"The opposite: a seed makes the sequence predictable and repeatable."},
-        {t:"Because 42 gives the most even results", why:"Any number works as a seed. 42 is just a popular choice."}
+        {t:"To make the results more accurate", why:"A seed only decides which random numbers you get. For more accurate results, you need more repeats."},
+        {t:"To make the numbers truly random instead of pseudo-random", why:"A seed can’t make the numbers truly random. It makes the sequence predictable, so you can repeat it."},
+        {t:"Because 42 gives the most even results", why:"You can use any number as a seed. 42 is just a popular choice."}
       ]
     },
     {
@@ -4225,19 +4225,19 @@ ICA.addUnit({
         {
           t:"Somewhere between about 4,900 and 5,100 heads",
           ok:true,
-          why:"About 95% of runs of 10,000 fair flips give between 4,902 and 5,098 heads: within about 1 percentage point of 50%."
+          why:"In about 95% of runs of 10,000 fair flips, you get between 4,902 and 5,098 heads. That’s within about 1 percentage point of 50%."
         },
         {
           t:"Exactly 5,000 heads, by the law of large numbers",
-          why:"Exactly 5,000 is possible but has a probability of under 1%. The law makes the share close to 50%, not the count exactly half."
+          why:"You could get exactly 5,000 heads, but the probability is under 1%. The law says that the share gets close to 50%, not that the count is exactly half."
         },
         {
           t:"Between 4,995 and 5,005 heads, because the gap from half almost disappears",
-          why:"The count gap usually grows with more flips (typically dozens here). Only the share gets closer to 50%."
+          why:"The number of heads usually moves further from half as you flip more, and here it’s typically dozens away. Only the share gets closer to 50%."
         },
         {
           t:"Any number from 4,000 to 6,000 is about equally likely",
-          why:"Results near 5,000 are far more likely than results near 4,000 or 6,000; 4,000 heads would be almost impossible."
+          why:"You’re far more likely to get about 5,000 heads than about 4,000 or 6,000. A result of 4,000 heads would be almost impossible."
         }
       ]
     },
@@ -4250,11 +4250,11 @@ ICA.addUnit({
         {
           t:"Divide a row or column total by the grand total.",
           ok:true,
-          why:"A marginal probability is about one variable on its own, so it uses a total from the margin of the table."
+          why:"A marginal probability is about one variable on its own. You use a total from the margin of the table and divide it by the grand total."
         },
-        {t:"Divide an inside cell by the grand total.", why:"That gives a joint probability: both things happening."},
-        {t:"Divide an inside cell by its row total.", why:"That gives a conditional probability: within that row’s group."},
-        {t:"Add up all the inside cells.", why:"That gives the grand total, a count, not a probability."}
+        {t:"Divide an inside cell by the grand total.", why:"An inside cell divided by the grand total is a joint probability, the chance that both things happen."},
+        {t:"Divide an inside cell by its row total.", why:"An inside cell divided by its row total is a conditional probability, because you only look at that row’s group."},
+        {t:"Add up all the inside cells.", why:"If you add up all the inside cells, you get the grand total. That’s a count, not a probability."}
       ]
     },
     {
@@ -4263,10 +4263,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine a survey of 400 adults: of 200 under 40, 50 cycle to work; of 200 aged 40 or over, 30 cycle. What is **P(cycles | under 40)**?",
       options:[
-        {t:"0.25", ok:true, why:"Look only at the 200 people under 40: 50 of them cycle. 50 ÷ 200 = 0.25."},
-        {t:"0.125", why:"0.125 is 50 ÷ 400, the joint probability P(under 40 and cycles)."},
-        {t:"0.625", why:"0.625 is 50 ÷ 80, P(under 40 | cycles): the condition is reversed."},
-        {t:"0.2", why:"0.2 is 80 ÷ 400, the share of everyone who cycles. The question is about people under 40 only."}
+        {t:"0.25", ok:true, why:"Look only at the 200 people under 40. 50 of them cycle, so the probability is 50 ÷ 200 = 0.25."},
+        {t:"0.125", why:"50 ÷ 400 is the joint probability P(under 40 and cycles). “Given under 40” means that you look only at that group."},
+        {t:"0.625", why:"50 ÷ 80 is P(under 40 | cycles), so the condition is the wrong way round."},
+        {t:"0.2", why:"80 ÷ 400 is the share of all the adults who cycle. The question is only about people under 40."}
       ]
     },
     {
@@ -4275,10 +4275,10 @@ ICA.addUnit({
       level:2,
       q:"Same survey: 200 under 40 (50 cycle) and 200 aged 40 or over (30 cycle). One person is picked at random. What is **P(under 40 or cycles)**?",
       options:[
-        {t:"0.575", ok:true, why:"0.5 + 0.2 − 0.125 = 0.575. With counts: the 200 under 40 plus the 30 older cyclists = 230 of 400."},
-        {t:"0.7", why:"0.7 adds 0.5 and 0.2 without subtracting the 50 people who are both under 40 and cyclists."},
-        {t:"0.125", why:"0.125 is the “and” probability. “Or” includes anyone in either group."},
-        {t:"0.5", why:"0.5 is P(under 40). The older cyclists also count."}
+        {t:"0.575", ok:true, why:"Add the two probabilities and subtract the overlap: 0.5 + 0.2 − 0.125 = 0.575. You can check with the counts: the 200 under 40 plus the 30 older cyclists make 230 of 400."},
+        {t:"0.7", why:"You get 0.7 when you add 0.5 and 0.2. The 50 people who are under 40 and also cycle are then counted twice, so you have to subtract them once."},
+        {t:"0.125", why:"0.125 is the “and” probability. “Or” includes everyone who is in at least one of the groups."},
+        {t:"0.5", why:"0.5 is only P(under 40). The older cyclists count too."}
       ]
     },
     {
@@ -4290,13 +4290,13 @@ ICA.addUnit({
         {
           t:"No: the chance of cycling changes with age group (25% against 15%).",
           ok:true,
-          why:"Independence would need P(cycles | under 40) = P(cycles) = 0.2. It is 0.25, so knowing the age group changes the chance."
+          why:"If the two were independent, P(cycles | under 40) would equal P(cycles) = 0.2. It’s 0.25, so the chance changes when you know the age group."
         },
-        {t:"Yes, because both age groups have 200 people.", why:"Equal group sizes say nothing about independence. Compare the rates of cycling in each group."},
-        {t:"No, because they are mutually exclusive.", why:"They aren’t mutually exclusive: 50 people are both under 40 and cyclists."},
+        {t:"Yes, because both age groups have 200 people.", why:"The size of the groups doesn’t tell you whether the two are independent. Compare how many people cycle in each group, as a rate."},
+        {t:"No, because they are mutually exclusive.", why:"50 people are under 40 and also cycle, so the two can happen together."},
         {
           t:"Yes, because the overall rate (20%) is between 15% and 25%.",
-          why:"The overall rate is always a weighted average of the group rates. Independence needs the group rates to be equal."
+          why:"The overall rate is a weighted average, so it’s never outside the group rates. For independence, the group rates have to be equal."
         }
       ]
     },
@@ -4306,10 +4306,10 @@ ICA.addUnit({
       level:1,
       q:"Which pair of events is **mutually exclusive**?",
       options:[
-        {t:"A random month has 31 days; the same month has 30 days", ok:true, why:"A month can’t have both 31 and 30 days, so the events can’t happen together."},
-        {t:"Two different people each roll a 6", why:"Both can happen. These events are independent, not mutually exclusive."},
-        {t:"A customer buys bread; the same customer also buys some milk", why:"A customer can buy both, so they aren’t mutually exclusive."},
-        {t:"It rains today; it rains tomorrow", why:"Both days can be rainy."}
+        {t:"A random month has 31 days; the same month has 30 days", ok:true, why:"A month can’t have both 31 and 30 days, so the two events can’t happen together."},
+        {t:"Two different people each roll a 6", why:"Both people can roll a 6. Their rolls are independent, not mutually exclusive."},
+        {t:"A customer buys bread; the same customer also buys some milk", why:"A customer can buy both bread and milk, so the events aren’t mutually exclusive."},
+        {t:"It rains today; it rains tomorrow", why:"It can rain on both days, so the events aren’t mutually exclusive."}
       ]
     },
     {
@@ -4318,10 +4318,10 @@ ICA.addUnit({
       level:2,
       q:"A phone’s face unlock fails 5% of the time, independently each try. What is the probability of **at least one failure** in 10 tries?",
       options:[
-        {t:"About 0.40", ok:true, why:"P(no failures) = 0.95¹⁰ ≈ 0.599, so P(at least one) = 1 − 0.599 ≈ 0.401."},
-        {t:"0.50", why:"0.50 adds 0.05 ten times. That counts tries with two or more failures more than once; use 1 − P(none)."},
+        {t:"About 0.40", ok:true, why:"First find the chance of no failures: 0.95¹⁰ ≈ 0.599. Then P(at least one) = 1 − 0.599 ≈ 0.401."},
+        {t:"0.50", why:"You get 0.50 when you add 0.05 ten times. That counts cases with two or more failures more than once, so use 1 − P(none)."},
         {t:"About 0.60", why:"0.60 is the chance of **no** failures. Subtract it from 1."},
-        {t:"0.05", why:"0.05 is the chance of failing on one particular try. Over ten tries, at least one failure is much more likely."}
+        {t:"0.05", why:"0.05 is the chance that one particular try fails. Over ten tries, at least one failure is much more likely."}
       ]
     },
     {
@@ -4330,10 +4330,10 @@ ICA.addUnit({
       level:2,
       q:"A box holds 12 eggs, and 5 are cracked. Two eggs are taken at random, without putting the first back. What is the probability that **both** are cracked?",
       options:[
-        {t:"About 0.15", ok:true, why:"5/12 × 4/11 = 20/132 ≈ 0.152. After one cracked egg is taken, 4 cracked remain among 11."},
-        {t:"About 0.17", why:"0.17 is 5/12 × 5/12, as if the first egg were put back."},
-        {t:"About 0.42", why:"0.42 is 5/12, the chance for the first egg only."},
-        {t:"About 0.83", why:"0.83 adds 5/12 twice. “Both” needs the multiplication rule."}
+        {t:"About 0.15", ok:true, why:"After one cracked egg is taken, 4 cracked eggs are left among 11. So multiply 5/12 × 4/11 = 20/132 ≈ 0.152."},
+        {t:"About 0.17", why:"You get 0.17 from 5/12 × 5/12, as if the first egg were put back."},
+        {t:"About 0.42", why:"5/12 is the chance that the first egg is cracked. The second one has to be cracked too."},
+        {t:"About 0.83", why:"You get 0.83 when you add 5/12 twice. When both things must happen, use the multiplication rule."}
       ]
     },
     {
@@ -4345,13 +4345,13 @@ ICA.addUnit({
         {
           t:"It uses P(belt | hurt) when the question needs P(hurt | belt) compared with P(hurt | no belt).",
           ok:true,
-          why:"If most people wear belts, most crash victims will too. Whether belts help depends on the injury rate among belted versus unbelted people."
+          why:"If most people wear seat belts, most people who get hurt will be wearing one too. To see whether belts help, compare how often people with and without a belt get hurt."
         },
-        {t:"It should have used the addition rule.", why:"The problem is which conditional probability is being used, not the rule for “or”."},
-        {t:"Seat belts and injuries are mutually exclusive.", why:"Belted people can be hurt; the events can happen together."},
+        {t:"It should have used the addition rule.", why:"The addition rule is for “or” questions. The problem here is that the post uses the wrong conditional probability."},
+        {t:"Seat belts and injuries are mutually exclusive.", why:"A person can wear a seat belt and still get hurt, so the two can happen together."},
         {
           t:"There is no error if the numbers are accurate.",
-          why:"Accurate numbers answer the wrong question. Swapping the condition is the same mistake as the prosecutor’s fallacy."
+          why:"The numbers can be accurate and still answer the wrong question. The post swaps the condition, which is the same mistake as the prosecutor’s fallacy."
         }
       ]
     },
@@ -4364,11 +4364,11 @@ ICA.addUnit({
         {
           t:"Failures may share causes, so they aren’t independent.",
           ok:true,
-          why:"The same storm, corrosion or a design flaw could hit both, so the real chance could be much higher. Multiplying is valid only for independent events. Shared causes make joint failure far more likely than the product suggests."
+          why:"The same storm, corrosion or a design flaw could hit both cables. You can only multiply like this when events are independent. With shared causes, both cables are far more likely to fail together than 1 in a million."
         },
-        {t:"The probabilities should have been added: 2 in 1,000.", why:"Adding gives the chance that at least one fails (roughly), not that both fail."},
-        {t:"1 in a million is too small to be a probability.", why:"Any number from 0 to 1 is a valid probability, however small."},
-        {t:"The cables are mutually exclusive, so both can’t fail.", why:"Both cables can fail in the same storm; that is exactly the worry."}
+        {t:"The probabilities should have been added: 2 in 1,000.", why:"If you add them, you get (roughly) the chance that at least one cable fails, not that both fail."},
+        {t:"1 in a million is too small to be a probability.", why:"Any number from 0 to 1 is a valid probability, even a very small one."},
+        {t:"The cables are mutually exclusive, so both can’t fail.", why:"Both cables can fail in the same storm, and that’s what people should worry about."}
       ]
     },
     {
@@ -4377,10 +4377,10 @@ ICA.addUnit({
       level:1,
       q:"Which is a **discrete** random variable?",
       options:[
-        {t:"The number of emails you receive in the next hour", ok:true, why:"A count with separate values (0, 1, 2…) is discrete."},
-        {t:"The time until your next email arrives", why:"Time can take any value in a range, so it is continuous."},
-        {t:"The weight of a randomly chosen apple", why:"Weight is a measurement on a continuous scale."},
-        {t:"Tomorrow’s highest temperature", why:"Temperature is measured on a continuous scale, even if it is rounded when reported."}
+        {t:"The number of emails you receive in the next hour", ok:true, why:"You count emails one by one (0, 1, 2…), so the number is discrete."},
+        {t:"The time until your next email arrives", why:"A time can be any value in a range, so it’s continuous."},
+        {t:"The weight of a randomly chosen apple", why:"You measure weight on a continuous scale. An apple can have any weight in a range."},
+        {t:"Tomorrow’s highest temperature", why:"Temperature is measured on a continuous scale, even if the weather report rounds it."}
       ]
     },
     {
@@ -4392,11 +4392,11 @@ ICA.addUnit({
         {
           t:"The probabilities add to 1.1, not exactly 1.",
           ok:true,
-          why:"Every possible value is listed, so their probabilities must total 1. One of them is too large."
+          why:"The table lists every possible value, so the probabilities have to add up to 1. At least one of them is too large."
         },
-        {t:"Two values can’t have the same probability.", why:"Equal probabilities are fine (a fair die has six)."},
-        {t:"A probability distribution can’t include 0 as a value.", why:"0 is a perfectly good value, for example zero customers."},
-        {t:"Nothing is wrong; probabilities can add to more than 1.", why:"For a complete list of possible values, the total must be exactly 1."}
+        {t:"Two values can’t have the same probability.", why:"Several values can have the same probability. On a fair die, all six do."},
+        {t:"A probability distribution can’t include 0 as a value.", why:"A variable can have the value 0, for example when a store has zero customers."},
+        {t:"Nothing is wrong; probabilities can add to more than 1.", why:"When a table lists all the possible values, the probabilities must add up to exactly 1."}
       ]
     },
     {
@@ -4405,10 +4405,10 @@ ICA.addUnit({
       level:2,
       q:"A small theater sells x last-minute tickets per day with these probabilities: 0: 0.1, 1: 0.3, 2: 0.4, 3: 0.2. What is the expected number of last-minute tickets per day?",
       options:[
-        {t:"1.7", ok:true, why:"0 × 0.1 + 1 × 0.3 + 2 × 0.4 + 3 × 0.2 = 0 + 0.3 + 0.8 + 0.6 = 1.7."},
-        {t:"1.5", why:"1.5 is the plain average of 0, 1, 2 and 3. Weight each value by its probability."},
-        {t:"2", why:"2 is the most likely value (0.4), not the long-run average."},
-        {t:"0.25", why:"0.25 is the average of the probabilities, which always comes out as 1 ÷ (number of values)."}
+        {t:"1.7", ok:true, why:"Multiply each number of tickets by its probability and add: 0 × 0.1 + 1 × 0.3 + 2 × 0.4 + 3 × 0.2 = 0 + 0.3 + 0.8 + 0.6 = 1.7."},
+        {t:"1.5", why:"1.5 is the plain average of 0, 1, 2 and 3. Some of these values are more likely than others, so weight each one by its probability."},
+        {t:"2", why:"2 is the most likely number of tickets (0.4). The expected value is the long-run average."},
+        {t:"0.25", why:"0.25 is the average of the probabilities. That always comes out as 1 ÷ (number of values), so it tells you nothing about the tickets."}
       ]
     },
     {
@@ -4417,10 +4417,10 @@ ICA.addUnit({
       level:2,
       q:"You pay 3 to draw one card from a box of 10. One card wins 20; the others win nothing. What is your expected gain per game?",
       options:[
-        {t:"−1", ok:true, why:"Expected winnings: 20 × 1/10 = 2. Subtract the 3 you paid: 2 − 3 = −1."},
-        {t:"+17", why:"17 is your gain when you win (20 − 3). That happens only 1 time in 10."},
-        {t:"+2", why:"2 is the average amount you get back. Subtract the cost."},
-        {t:"−3", why:"−3 is your result when you lose. Average over both outcomes."}
+        {t:"−1", ok:true, why:"On average you win 20 × 1/10 = 2. Subtract the 3 you paid: 2 − 3 = −1."},
+        {t:"+17", why:"You gain 17 when you win (20 − 3), but you win only 1 time in 10."},
+        {t:"+2", why:"You get back 2 on average, but you also paid to play. Subtract the cost."},
+        {t:"−3", why:"You lose 3 when your card doesn’t win. Average over both outcomes, winning and losing."}
       ]
     },
     {
@@ -4429,10 +4429,10 @@ ICA.addUnit({
       level:2,
       q:"A bet of 1 wins 2 (plus your stake back) with probability 0.25, and otherwise loses the 1. What is its expected value?",
       options:[
-        {t:"−0.25", ok:true, why:"(+2) × 0.25 + (−1) × 0.75 = 0.50 − 0.75 = −0.25 per bet."},
-        {t:"+0.50", why:"That counts only the winning side. Include the 75% of bets that lose 1."},
-        {t:"−0.75", why:"That counts only the losing side. Add the expected winnings of 0.50."},
-        {t:"0, because the prize is twice the stake", why:"A prize of twice the stake would be fair only if you won 1 time in 3. Here you win 1 time in 4."}
+        {t:"−0.25", ok:true, why:"Multiply each result by its probability and add: (+2) × 0.25 + (−1) × 0.75 = 0.50 − 0.75 = −0.25 per bet."},
+        {t:"+0.50", why:"You get +0.50 if you count only the winning side. Include the 75% of bets that lose 1."},
+        {t:"−0.75", why:"You get −0.75 if you count only the losing side. Add the expected winnings of 0.50."},
+        {t:"0, because the prize is twice the stake", why:"With a prize of twice the stake, the bet would be fair only if you won 1 time in 3. Here you win 1 time in 4."}
       ]
     },
     {
@@ -4444,19 +4444,19 @@ ICA.addUnit({
         {
           t:"On average insurance costs him 18 more than it pays back.",
           ok:true,
-          why:"Expected loss = 0.04 × 800 = 32. He is paying to avoid a small chance of losing 800. Paying 50 for certain costs 18 more on average, in exchange for removing a 4% chance of a big loss."
+          why:"His expected loss is 0.04 × 800 = 32, and the insurance costs 50. So Dmitri pays 18 more on average, and in return he’s protected from a 4% chance of losing 800."
         },
         {
           t:"Insurance is a good deal, because 800 is much more than 50.",
-          why:"The 800 is lost only 4% of the time, so the expected loss is 32, less than the premium."
+          why:"Dmitri would lose the 800 only 4% of the time. His expected loss is 32, which is less than the price of the insurance."
         },
         {
           t:"Insurance is fair, because the insurer takes the risk.",
-          why:"A fair price would equal the expected loss (32). 50 is above it, which pays the insurer’s costs and profit."
+          why:"A fair price would be the same as the expected loss (32). The insurance costs 50, and the difference pays for the insurer’s costs and profit."
         },
         {
           t:"Expected value proves he should not insure.",
-          why:"Expected value shows the average cost. Whether reducing risk is worth 18 a year depends on how much an 800 loss would hurt him."
+          why:"The expected value shows the average cost. Whether less risk is worth 18 a year depends on how much it would hurt Dmitri to lose 800."
         }
       ]
     },
@@ -4469,13 +4469,13 @@ ICA.addUnit({
         {
           t:"Both have expected value 0, but A is much riskier.",
           ok:true,
-          why:"Each outcome is 10 (or 1) from the mean of 0, so A’s SD is 10 against B’s 1. Same average, very different spread."
+          why:"With A, each outcome is 10 away from the mean of 0. With B, it’s 1 away. So A’s SD is 10 and B’s is 1, although the averages are the same."
         },
-        {t:"A has the higher expected value, because it can win 10.", why:"A can also lose 10, equally often, so its expected value is 0, the same as B’s."},
-        {t:"They are the same bet, because both are 50–50.", why:"The chances are the same, but the amounts differ, so the spreads differ."},
+        {t:"A has the higher expected value, because it can win 10.", why:"A loses 10 just as often as it wins 10. Its expected value is 0, the same as B’s."},
+        {t:"They are the same bet, because both are 50–50.", why:"The chances are the same, but the amounts are different. So the two bets have different spreads."},
         {
           t:"B is riskier, because small bets are played more often.",
-          why:"Risk here is the spread of one bet’s outcome. A’s outcomes are ten times as far from the average."
+          why:"Risk here means the spread of the outcomes of one bet. A’s outcomes are ten times as far from the average as B’s."
         }
       ]
     },
@@ -4488,16 +4488,16 @@ ICA.addUnit({
         {
           t:"Very likely between about 274,000 and 326,000",
           ok:true,
-          why:"Expected total = 10,000 × 30 = 300,000. SD of the total = 130 × √10,000 = 13,000, so about 95% of years fall within 300,000 ± 26,000."
+          why:"The expected total is 10,000 × 30 = 300,000. The SD of the total is 130 × √10,000 = 13,000, so in about 95% of years the total falls within 300,000 ± 26,000."
         },
-        {t:"Exactly 300,000", why:"300,000 is the expected total, but chance still moves it by thousands each year."},
+        {t:"Exactly 300,000", why:"300,000 is the expected total, but chance still changes it by thousands each year."},
         {
           t:"As unpredictable as a single policy, anywhere from 0 to millions",
-          why:"Independent policies average out. The SD of the total grows only with √n, so the total is relatively steady."
+          why:"With many independent policies, high and low claims average out. The SD of the total grows only with √n, so the total is fairly steady."
         },
         {
           t:"Between 0 and 1,600,000, because the SD of the total is 1,300,000",
-          why:"130 × 10,000 adds up the SDs. For independent policies the variances add, so the SD of the total is 130 × √10,000 = 13,000."
+          why:"You get 1,300,000 from 130 × 10,000, which adds up the SDs. For independent policies you add the variances, so the SD of the total is 130 × √10,000 = 13,000."
         }
       ]
     },
@@ -4510,11 +4510,11 @@ ICA.addUnit({
         {
           t:"It is a long-run average and may not be a value that can actually happen.",
           ok:true,
-          why:"An expected 1.95 cakes a day is an average; no single day has 1.95 cakes."
+          why:"In the cake example, 1.95 cakes a day is an average. No single day has 1.95 cakes."
         },
-        {t:"It is the most likely single outcome.", why:"That is the mode. The expected value is a weighted average, which can differ from the mode."},
-        {t:"It is what will happen next time.", why:"It describes many repeats, not the next one."},
-        {t:"It is always one of the listed values.", why:"Averages often fall between possible values."}
+        {t:"It is the most likely single outcome.", why:"The most likely single outcome is the mode. The expected value is a weighted average, and it can be different."},
+        {t:"It is what will happen next time.", why:"An expected value describes the average over many repeats. It can’t tell you what happens next time."},
+        {t:"It is always one of the listed values.", why:"An average often falls between the possible values, so it doesn’t have to be one of them."}
       ]
     },
     {
@@ -4526,14 +4526,14 @@ ICA.addUnit({
         {
           t:"Picking 5 names without replacement from a class of 12 and counting the left-handed ones",
           ok:true,
-          why:"From such a small class, each pick changes the chances for the next, so trials aren’t independent with the same p."
+          why:"The class is so small that each pick changes the chances for the next one. The trials aren’t independent, and p doesn’t stay the same."
         },
-        {t:"Counting heads in 20 flips of a fair coin", why:"Fixed n, two outcomes, independent flips, p = 0.5 every time: binomial."},
+        {t:"Counting heads in 20 flips of a fair coin", why:"This count is binomial. You flip a fixed number of times, each flip is heads or tails, the flips are independent, and p = 0.5 every time."},
         {
           t:"Counting how many of 15 independent free throws go in, for a player with a steady 70% rate",
-          why:"If each throw is independent with p = 0.7, this fits the binomial."
+          why:"The player takes 15 throws, and each one goes in or doesn’t. If the throws are independent with p = 0.7, the count fits the binomial."
         },
-        {t:"Counting 6s in 60 rolls of a fair die", why:"n = 60, “6 or not”, independent rolls, p = 1/6: binomial."}
+        {t:"Counting 6s in 60 rolls of a fair die", why:"This count is binomial. You roll 60 times, each roll is “6” or “not 6”, the rolls are independent, and p = 1/6 every time."}
       ]
     },
     {
@@ -4542,10 +4542,10 @@ ICA.addUnit({
       level:2,
       q:"A fair coin is flipped 5 times. What is the probability of **exactly 3 heads**?",
       options:[
-        {t:"0.3125", ok:true, why:"C(5, 3) × 0.5³ × 0.5² = 10 × 1/32 = 10/32 = 0.3125. In a spreadsheet: =BINOM.DIST(3,5,0.5,FALSE)."},
-        {t:"0.125", why:"0.125 is 0.5³, the chance of three heads in three particular flips. You need exactly 3 of 5, in any order, with the other two tails."},
-        {t:"0.5", why:"Exactly 3 heads isn’t a 50–50 event; 0, 1, 2, 4 and 5 heads are also possible."},
-        {t:"0.03125", why:"0.03125 is 1/32, the chance of one particular sequence, such as HHHTT. There are 10 such sequences."}
+        {t:"0.3125", ok:true, why:"Multiply the number of orders by the probability of each: C(5, 3) × 0.5³ × 0.5² = 10 × 1/32 = 10/32 = 0.3125. In a spreadsheet, type =BINOM.DIST(3,5,0.5,FALSE)."},
+        {t:"0.125", why:"0.125 is 0.5³, the chance that three particular flips are heads. You need exactly 3 heads among 5 flips, in any order, and the other two must be tails."},
+        {t:"0.5", why:"You can also get 0, 1, 2, 4 or 5 heads, so exactly 3 heads has a much smaller chance than 50–50."},
+        {t:"0.03125", why:"0.03125 is 1/32, the chance of one particular sequence, such as HHHTT. There are 10 sequences with three heads."}
       ]
     },
     {
@@ -4554,10 +4554,10 @@ ICA.addUnit({
       level:1,
       q:"What does `=BINOM.DIST(3,20,0.1,TRUE)` calculate?",
       options:[
-        {t:"The probability of at most 3 successes in 20 trials, each with probability 0.1", ok:true, why:"TRUE makes it cumulative: 0, 1, 2 or 3 successes."},
-        {t:"The probability of exactly 3 successes in 20 trials", why:"Exactly 3 needs FALSE as the last argument."},
-        {t:"The probability of at least 3 successes", why:"At least 3 is 1 − BINOM.DIST(2,20,0.1,TRUE)."},
-        {t:"The expected number of successes", why:"The expected number is n × p = 20 × 0.1 = 2; BINOM.DIST gives probabilities."}
+        {t:"The probability of at most 3 successes in 20 trials, each with probability 0.1", ok:true, why:"With TRUE, the formula is cumulative. It adds up the probabilities of 0, 1, 2 and 3 successes."},
+        {t:"The probability of exactly 3 successes in 20 trials", why:"For exactly 3 successes, the last argument would have to be FALSE."},
+        {t:"The probability of at least 3 successes", why:"For at least 3 successes, you’d type 1 − BINOM.DIST(2,20,0.1,TRUE)."},
+        {t:"The expected number of successes", why:"You’d find the expected number with n × p = 20 × 0.1 = 2. BINOM.DIST gives probabilities."}
       ]
     },
     {
@@ -4566,10 +4566,10 @@ ICA.addUnit({
       level:2,
       q:"A count X follows B(50, 0.2). What are its mean and standard deviation?",
       options:[
-        {t:"Mean 10, SD about 2.83", ok:true, why:"Mean = np = 50 × 0.2 = 10. SD = √(np(1 − p)) = √(50 × 0.2 × 0.8) = √8 ≈ 2.83."},
-        {t:"Mean 10, SD 8", why:"8 is the variance, np(1 − p). Take the square root for the SD."},
-        {t:"Mean 0.2, SD 0.4", why:"Those describe a single trial (a 0 or 1), not the count over 50 trials."},
-        {t:"Mean 10, SD about 3.16", why:"3.16 is √10, which leaves out the factor (1 − p) = 0.8."}
+        {t:"Mean 10, SD about 2.83", ok:true, why:"The mean is np = 50 × 0.2 = 10. The SD is √(np(1 − p)) = √(50 × 0.2 × 0.8) = √8 ≈ 2.83."},
+        {t:"Mean 10, SD 8", why:"8 is the variance, np(1 − p). To get the SD, take the square root."},
+        {t:"Mean 0.2, SD 0.4", why:"A mean of 0.2 and an SD of 0.4 describe a single trial (a 0 or a 1). The question asks about the count over 50 trials."},
+        {t:"Mean 10, SD about 3.16", why:"3.16 is √10, so the factor (1 − p) = 0.8 is missing."}
       ]
     },
     {
@@ -4581,11 +4581,11 @@ ICA.addUnit({
         {
           t:"Use `=1-BINOM.DIST(7,10,0.7,TRUE)`, which gives 0.383",
           ok:true,
-          why:"“At least 8” is 8, 9 or 10, so subtract P(X ≤ 7). Her formula subtracted P(X ≤ 8), which leaves only 9 or 10."
+          why:"“At least 8” means 8, 9 or 10, so Hana has to subtract P(X ≤ 7). She subtracted P(X ≤ 8), and that leaves only 9 or 10."
         },
-        {t:"Nothing: 0.149 is the right answer", why:"0.149 is P(9 or 10). It leaves out exactly 8, which is the most likely single result above 7."},
-        {t:"Use `=BINOM.DIST(8,10,0.7,FALSE)`", why:"That gives exactly 8 (0.233), not 8 or more."},
-        {t:"Use `=BINOM.DIST(8,10,0.7,TRUE)`", why:"That gives at most 8 (0.851), the wrong end of the distribution."}
+        {t:"Nothing: 0.149 is the right answer", why:"0.149 is the probability of 9 or 10. Hana’s formula leaves out exactly 8, which is more likely than 9 or 10."},
+        {t:"Use `=BINOM.DIST(8,10,0.7,FALSE)`", why:"With FALSE, she’d get the probability of exactly 8 (0.233), not of 8 or more."},
+        {t:"Use `=BINOM.DIST(8,10,0.7,TRUE)`", why:"This formula gives at most 8 (0.851), so it’s the wrong end of the distribution."}
       ]
     },
     {
@@ -4594,10 +4594,10 @@ ICA.addUnit({
       level:2,
       q:"Which binomial distribution will look most like a symmetric bell?",
       options:[
-        {t:"n = 100, p = 0.4", ok:true, why:"np = 40 and n(1 − p) = 60 are both well above 10, so the bars form a near-normal bell."},
-        {t:"n = 10, p = 0.05", why:"np = 0.5: most of the probability is at 0, giving a strongly right-skewed shape."},
-        {t:"n = 20, p = 0.95", why:"n(1 − p) = 1: the probability piles up near 20, strongly skewed left."},
-        {t:"n = 5, p = 0.5", why:"It is symmetric but has only six bars; np = 2.5 is too small for a smooth bell."}
+        {t:"n = 100, p = 0.4", ok:true, why:"np = 40 and n(1 − p) = 60 are both well above 10, so the bars form a bell that’s close to normal."},
+        {t:"n = 10, p = 0.05", why:"np is only 0.5. Most of the probability is at 0, so the shape is strongly skewed right."},
+        {t:"n = 20, p = 0.95", why:"n(1 − p) is only 1. Most of the probability is close to 20, so the shape is strongly skewed left."},
+        {t:"n = 5, p = 0.5", why:"The distribution is symmetric, but it has only six bars. np = 2.5 is too small for a smooth bell."}
       ]
     },
     {
@@ -4609,16 +4609,16 @@ ICA.addUnit({
         {
           t:"It is fairly strong evidence that the fault rate is above 2%.",
           ok:true,
-          why:"Under the claim, the expected count is 2 with SD 1.4; 6 or more happens only about 1.5% of the time. That is evidence against 2%, not proof. (It could also mean the sample doesn’t match the claim’s conditions.)"
+          why:"If the claim were true, you’d expect 2 faulty parts, with an SD of 1.4. You’d get 6 or more only about 1.5% of the time. That’s evidence against 2%, but not proof. (The sample might also not match the claim’s conditions.)"
         },
-        {t:"The claim is proved false.", why:"Unlikely results do happen. A small probability is evidence, not proof."},
+        {t:"The claim is proved false.", why:"Unlikely results do happen. A small probability is evidence against the claim, but it doesn’t prove that it’s false."},
         {
           t:"The claim is supported, because 0.015 is close to 0.02.",
-          why:"0.015 isn’t a fault rate; it is the chance of this many faults if the claim were true. Being small counts against the claim."
+          why:"0.015 isn’t a fault rate. It’s the chance of this many faults if the claim were true, and such a small chance counts against the claim."
         },
         {
           t:"Nothing can be concluded, because 6 is a small number of faults.",
-          why:"6 faults out of 100 is three times the claimed rate, and the binomial says how surprising that is."
+          why:"6 faulty parts out of 100 is three times the rate that the supplier claims. The binomial tells you how surprising that is."
         }
       ]
     },
@@ -4628,10 +4628,10 @@ ICA.addUnit({
       level:1,
       q:"Which R call gives the probability of **exactly 4** successes in 10 trials with p = 0.3?",
       options:[
-        {t:"dbinom(4, 10, 0.3)", ok:true, why:"d functions give the probability of one exact value: about 0.200 here."},
-        {t:"pbinom(4, 10, 0.3)", why:"pbinom is cumulative: it gives P(X ≤ 4), about 0.850."},
-        {t:"dbinom(0.3, 10, 4)", why:"The arguments are in the wrong order: successes first, then trials, then probability."},
-        {t:"choose(10, 4)", why:"choose gives the number of ways to pick 4 of 10 (210), not a probability."}
+        {t:"dbinom(4, 10, 0.3)", ok:true, why:"R functions that start with d give the probability of one exact value. Here it’s about 0.200."},
+        {t:"pbinom(4, 10, 0.3)", why:"`pbinom` is cumulative, so this call gives P(X ≤ 4), which is about 0.850."},
+        {t:"dbinom(0.3, 10, 4)", why:"The arguments are in the wrong order. R wants the successes first, then the trials, then the probability."},
+        {t:"choose(10, 4)", why:"`choose` tells you how many ways there are to pick 4 of 10 (210). That’s a count, not a probability."}
       ]
     },
     {
@@ -4643,14 +4643,14 @@ ICA.addUnit({
         {
           t:"No: np = 3 is well below 10, so the count is skewed; use the binomial directly.",
           ok:true,
-          why:"The success–failure condition needs np ≥ 10 and n(1 − p) ≥ 10. With an expected 3 yeses, the distribution is lopsided and a normal curve would mislead."
+          why:"For a normal model, you need np ≥ 10 and n(1 − p) ≥ 10 (the success–failure condition). Lucía can expect only 3 yeses, so the distribution is lopsided and a normal curve would be misleading."
         },
-        {t:"Yes: any count with 30 or more people is normal.", why:"There is no magic 30 for counts. What matters is the expected numbers of successes and failures."},
+        {t:"Yes: any count with 30 or more people is normal.", why:"For counts, a sample of 30 isn’t automatically enough. You have to look at the expected numbers of successes and failures."},
         {
           t:"Yes, as long as the people are chosen at random.",
-          why:"Random sampling makes the binomial apply, but the binomial still isn’t bell-shaped when np is small."
+          why:"If she picks people at random, she can use the binomial. But when np is small, the binomial isn’t bell-shaped."
         },
-        {t:"No, because counts can never be close to normal.", why:"Counts with large np and n(1 − p) are very close to normal (Lesson 13 shows 100 coin flips)."}
+        {t:"No, because counts can never be close to normal.", why:"When np and n(1 − p) are both large, a count is very close to normal (Lesson 13 shows 100 coin flips)."}
       ]
     },
     {
@@ -4659,10 +4659,10 @@ ICA.addUnit({
       level:1,
       q:"For a continuous random variable such as a weight, what is the probability of one exact value, say exactly 72.000… kg?",
       options:[
-        {t:"0", ok:true, why:"Probability is area under the density curve, and a single point has no width, so its area is 0. Only ranges have probabilities."},
-        {t:"The height of the density curve at 72", why:"The height is a density, not a probability."},
-        {t:"1 divided by the number of possible weights", why:"A continuous variable has infinitely many possible values, so this doesn’t work."},
-        {t:"It depends on how common 72 kg is", why:"However common values near 72 kg are, one exact value still has zero area."}
+        {t:"0", ok:true, why:"For a continuous variable, probability is the area under the density curve. A single point has no width, so its area is 0. Only ranges have probabilities."},
+        {t:"The height of the density curve at 72", why:"The height of the curve is a density, not a probability."},
+        {t:"1 divided by the number of possible weights", why:"A continuous variable has infinitely many possible values, so you can’t divide 1 by their number."},
+        {t:"It depends on how common 72 kg is", why:"Values near 72 kg may be very common, but one exact value still has zero area."}
       ]
     },
     {
@@ -4671,10 +4671,10 @@ ICA.addUnit({
       level:2,
       q:"Commute times are roughly normal with mean 30 minutes and SD 5. About what share of commutes take **more than 40 minutes**?",
       options:[
-        {t:"About 2.3%", ok:true, why:"40 is 2 SDs above the mean (z = 2). The area to the right is 1 − 0.9772 = 0.0228: `=1-NORM.DIST(40,30,5,TRUE)`."},
-        {t:"About 97.7%", why:"That is the share taking **less** than 40 minutes."},
-        {t:"About 5%", why:"About 5% lie more than 2 SDs away on **both** sides together. Only half of that is above 40."},
-        {t:"About 16%", why:"About 16% lie more than 1 SD above the mean (35 minutes). 40 is 2 SDs above."}
+        {t:"About 2.3%", ok:true, why:"40 is 2 SDs above the mean (z = 2). The area to the right is 1 − 0.9772 = 0.0228, and you can check it with `=1-NORM.DIST(40,30,5,TRUE)`."},
+        {t:"About 97.7%", why:"97.7% is the share of commutes that take **less** than 40 minutes."},
+        {t:"About 5%", why:"About 5% are more than 2 SDs away from the mean on **both** sides together. Only half of them are above 40."},
+        {t:"About 16%", why:"About 16% are more than 1 SD above the mean, which is 35 minutes. 40 minutes is 2 SDs above it."}
       ]
     },
     {
@@ -4683,10 +4683,10 @@ ICA.addUnit({
       level:2,
       q:"Scores are normal with mean 100 and SD 15. Which formula gives the share **between 90 and 110**?",
       options:[
-        {t:"=NORM.DIST(110,100,15,TRUE)-NORM.DIST(90,100,15,TRUE)", ok:true, why:"Left area at 110 minus left area at 90 leaves the area between them: about 0.495."},
-        {t:"=NORM.DIST(110,100,15,TRUE)+NORM.DIST(90,100,15,TRUE)", why:"Adding the two left areas counts everything below 90 twice. Subtract instead."},
-        {t:"=NORM.DIST(110,100,15,FALSE)-NORM.DIST(90,100,15,FALSE)", why:"FALSE gives curve heights, not areas. By symmetry this one is exactly 0."},
-        {t:"=1-NORM.DIST(110,100,15,TRUE)", why:"That is the share **above** 110."}
+        {t:"=NORM.DIST(110,100,15,TRUE)-NORM.DIST(90,100,15,TRUE)", ok:true, why:"Take the area to the left of 110 and subtract the area to the left of 90. What’s left is the area between them, about 0.495."},
+        {t:"=NORM.DIST(110,100,15,TRUE)+NORM.DIST(90,100,15,TRUE)", why:"If you add the two left areas, you count everything below 90 twice. Subtract instead."},
+        {t:"=NORM.DIST(110,100,15,FALSE)-NORM.DIST(90,100,15,FALSE)", why:"With FALSE, you get the height of the curve, not an area. 90 and 110 are equally far from the mean, so this formula gives exactly 0."},
+        {t:"=1-NORM.DIST(110,100,15,TRUE)", why:"One minus the left area gives you the share **above** 110."}
       ]
     },
     {
@@ -4695,10 +4695,10 @@ ICA.addUnit({
       level:2,
       q:"Suppose newborn weights in a population are normal with mean 3.4 kg and SD 0.5 kg. Below what weight are the lightest 5%?",
       options:[
-        {t:"About 2.58 kg", ok:true, why:"`=NORM.INV(0.05,3.4,0.5)`: z = −1.645, so 3.4 − 1.645 × 0.5 ≈ 2.58 kg."},
-        {t:"About 2.42 kg", why:"That uses z = −1.96, which leaves 2.5% below, not 5%."},
-        {t:"2.9 kg", why:"That is 1 SD below the mean, which leaves about 16% below."},
-        {t:"About 4.22 kg", why:"That is the 95th percentile: the heaviest 5% are above it."}
+        {t:"About 2.58 kg", ok:true, why:"Type `=NORM.INV(0.05,3.4,0.5)`, or use z = −1.645: 3.4 − 1.645 × 0.5 ≈ 2.58 kg."},
+        {t:"About 2.42 kg", why:"You get 2.42 kg with z = −1.96, but only 2.5% of newborns are below that, not 5%."},
+        {t:"2.9 kg", why:"2.9 kg is 1 SD below the mean, and about 16% of newborns weigh less than that."},
+        {t:"About 4.22 kg", why:"4.22 kg is the 95th percentile, so the heaviest 5% are above it."}
       ]
     },
     {
@@ -4710,11 +4710,11 @@ ICA.addUnit({
         {
           t:"97.5% of the standard normal lies below z = 1.96",
           ok:true,
-          why:"That leaves 2.5% in each tail beyond ±1.96. qnorm gives the value with the stated area to its left. ±1.96 holds the middle 95%, which is why 1.96 appears in 95% confidence intervals."
+          why:"`qnorm` gives the value that has the stated area to its left. So 2.5% is left in the tail above 1.96, and another 2.5% is below −1.96. The middle 95% is between them, which is why you see 1.96 in 95% confidence intervals."
         },
-        {t:"There is a 1.96% chance of a value above 0.975", why:"The input 0.975 is an area and the output 1.96 is a z-value, not a percentage."},
-        {t:"The standard normal curve’s height at 0.975 is 1.96", why:"That would be dnorm. A standard normal curve is never taller than about 0.4."},
-        {t:"97.5% of values lie within 1.96 SDs of the mean", why:"95% lie within ±1.96 SDs; 97.5% lie below +1.96."}
+        {t:"There is a 1.96% chance of a value above 0.975", why:"You put in an area (0.975) and get back a z-value (1.96). The 1.96 isn’t a percentage."},
+        {t:"The standard normal curve’s height at 0.975 is 1.96", why:"For the height of the curve, you’d use `dnorm`. A standard normal curve is never higher than about 0.4."},
+        {t:"97.5% of values lie within 1.96 SDs of the mean", why:"95% of values are within ±1.96 SDs of the mean. The 97.5% are all the values below +1.96."}
       ]
     },
     {
@@ -4726,11 +4726,11 @@ ICA.addUnit({
         {
           t:"The normal model doesn’t fit these prices.",
           ok:true,
-          why:"Prices are skewed right and can’t be negative. A model that predicts impossible values is a warning sign. House prices usually have a long right tail; a normal curve misdescribes them."
+          why:"House prices can’t be negative, and they usually have a long tail to the right. A normal curve is symmetric, so it describes them badly. If a model predicts impossible values, take that as a warning."
         },
-        {t:"About 7% of houses must be given away for free.", why:"The 7% is an artifact of a poor model, not a fact about the houses."},
-        {t:"The SD must have been calculated wrongly.", why:"The SD may be right; the problem is the bell shape assumed around it."},
-        {t:"Nothing: normal models are always approximately right.", why:"Normal models suit roughly symmetric data. Strongly skewed data need a different approach."}
+        {t:"About 7% of houses must be given away for free.", why:"The 7% comes from a model that doesn’t fit. It tells you nothing about the real houses."},
+        {t:"The SD must have been calculated wrongly.", why:"The SD may be right. The problem is that the report assumes a bell shape around it."},
+        {t:"Nothing: normal models are always approximately right.", why:"Normal models work for data that are roughly symmetric. When data are strongly skewed, you need a different approach."}
       ]
     },
     {
@@ -4739,10 +4739,10 @@ ICA.addUnit({
       level:2,
       q:"A coffee machine pours cups with mean 250 ml and SD 8 ml, independently. What is the SD of the **average** volume of 16 cups?",
       options:[
-        {t:"2 ml", ok:true, why:"σ ÷ √n = 8 ÷ √16 = 8 ÷ 4 = 2 ml."},
-        {t:"8 ml", why:"That is the SD of one cup. Averages vary less."},
-        {t:"0.5 ml", why:"That is 8 ÷ 16. The SD shrinks with the square root of n."},
-        {t:"32 ml", why:"That is 8 × √16, the SD of the **total** of 16 cups."}
+        {t:"2 ml", ok:true, why:"Divide the SD of one cup by the square root of the number of cups: σ ÷ √n = 8 ÷ √16 = 8 ÷ 4 = 2 ml."},
+        {t:"8 ml", why:"8 ml is the SD of one cup. An average of 16 cups varies less."},
+        {t:"0.5 ml", why:"0.5 is 8 ÷ 16, but the SD shrinks with the square root of n."},
+        {t:"32 ml", why:"32 is 8 × √16, which is the SD of the **total** of 16 cups."}
       ]
     },
     {
@@ -4754,11 +4754,11 @@ ICA.addUnit({
         {
           t:"Unusual: about 2% of the time, because the average has SD 2 ml and 246 is 2 SDs below 250",
           ok:true,
-          why:"For the average, z = (246 − 250) ÷ 2 = −2, and `pnorm(246, 250, 2)` ≈ 0.023. Short cups are common; a short average of 16 is not."
+          why:"For the average, z = (246 − 250) ÷ 2 = −2, and `pnorm(246, 250, 2)` ≈ 0.023. A single cup is often under 246 ml, but the average of 16 cups rarely is."
         },
-        {t:"Common: about 31% of the time, the same as for one cup", why:"The average of 16 cups varies far less than one cup (SD 2 ml rather than 8)."},
-        {t:"Impossible, because the mean is 250 ml", why:"It is possible, just rare. Averages still vary around 250."},
-        {t:"About 50%, because an average is as likely to be below 250 as above", why:"That is true for “below 250”, but 246 is 2 SDs below for the average."}
+        {t:"Common: about 31% of the time, the same as for one cup", why:"An average of 16 cups varies far less than one cup. Its SD is 2 ml, not 8 ml."},
+        {t:"Impossible, because the mean is 250 ml", why:"An average under 246 ml is rare, but it can happen. Averages still vary around 250."},
+        {t:"About 50%, because an average is as likely to be below 250 as above", why:"About 50% of averages are below 250. But 246 is 2 SDs lower than that."}
       ]
     },
     {
@@ -4770,11 +4770,11 @@ ICA.addUnit({
         {
           t:"Mean 100, SD about 9.5",
           ok:true,
-          why:"np = 100 and √(np(1 − p)) = √(1,000 × 0.1 × 0.9) = √90 ≈ 9.49. Both np and n(1 − p) exceed 10, so the approximation is reasonable."
+          why:"The mean is np = 100, and the SD is √(np(1 − p)) = √(1,000 × 0.1 × 0.9) = √90 ≈ 9.49. np and n(1 − p) are both above 10, so the approximation is reasonable."
         },
-        {t:"Mean 100, SD 10", why:"10 is √100 = √(np), which leaves out (1 − p). The correct SD is √90 ≈ 9.49."},
-        {t:"Mean 100, SD 90", why:"90 is the variance, np(1 − p). Take the square root."},
-        {t:"Mean 0.1, SD 0.3", why:"Those describe a single visitor (buy = 1, not = 0), not the count of 1,000."}
+        {t:"Mean 100, SD 10", why:"10 is √100 = √(np), so the factor (1 − p) is missing. The correct SD is √90 ≈ 9.49."},
+        {t:"Mean 100, SD 90", why:"90 is the variance, np(1 − p). Take the square root to get the SD."},
+        {t:"Mean 0.1, SD 0.3", why:"A mean of 0.1 and an SD of 0.3 describe a single visitor (1 = buys, 0 = doesn’t). The question asks about the count for 1,000 visitors."}
       ]
     },
     {
@@ -4783,10 +4783,10 @@ ICA.addUnit({
       level:2,
       q:"A betting site gives odds of **9 to 1 against** a team winning. If those odds were fair, what probability of winning would they mean?",
       options:[
-        {t:"0.1 (1 in 10)", ok:true, why:"9 losing chances and 1 winning chance make 10 in all; 1 of them wins: 1 ÷ 10 = 0.1."},
-        {t:"0.11 (1 in 9)", why:"That divides by the losing chances only. Add the winning chance: 9 + 1 = 10."},
-        {t:"0.9", why:"That is the chance the team **loses**. “Against” puts the 9 on the losing side."},
-        {t:"9, because odds already are a probability", why:"A probability can’t be above 1. Odds compare losing with winning chances and must be converted."}
+        {t:"0.1 (1 in 10)", ok:true, why:"There are 9 losing chances and 1 winning chance, so 10 in all. The probability of winning is 1 ÷ 10 = 0.1."},
+        {t:"0.11 (1 in 9)", why:"You’d get 1 in 9 if you divided only by the losing chances. Add the winning chance: 9 + 1 = 10."},
+        {t:"0.9", why:"0.9 is the chance that the team **loses**. The word “against” tells you that the 9 is on the losing side."},
+        {t:"9, because odds already are a probability", why:"A probability can’t be above 1. Odds compare the losing chances with the winning chances, so you have to convert them."}
       ]
     },
     {
@@ -4795,12 +4795,12 @@ ICA.addUnit({
       level:2,
       q:"Suppose a clinic recorded 240 first visits last year, and 18 of the patients did not come back for their follow-up. What is the best estimate of the chance that a new patient misses the follow-up?",
       options:[
-        {t:"0.075", ok:true, why:"Relative frequency = 18 ÷ 240 = 0.075. Past cases give an estimate of the chance for a similar new case."},
-        {t:"0.18", why:"That treats 18 as a percentage. It is a count: divide it by the 240 visits."},
-        {t:"13.3", why:"That is 240 ÷ 18, the whole divided by the part. Divide the part by the whole."},
+        {t:"0.075", ok:true, why:"Divide the missed follow-ups by all the first visits: 18 ÷ 240 = 0.075. This share from past cases is an estimate of the chance for a similar new patient."},
+        {t:"0.18", why:"18 is a number of patients, not a percentage. Divide it by the 240 visits."},
+        {t:"13.3", why:"13.3 is 240 ÷ 18, which is the whole divided by the part. Turn it around and divide the part by the whole."},
         {
           t:"It can’t be estimated, because each patient is different",
-          why:"Individuals differ, but past data still give a sensible estimate of the chance for a similar patient."
+          why:"Every patient is different, but you can still use past data to make a sensible estimate for a similar patient."
         }
       ]
     },
@@ -4813,11 +4813,11 @@ ICA.addUnit({
         {
           t:"1 about 20% of the time and 0 otherwise, with a new result each time the sheet recalculates",
           ok:true,
-          why:"RAND() is a random decimal from 0 to 1, below 0.2 on about 20% of tries. Then IF gives 1."
+          why:"RAND() gives a random decimal from 0 to 1. It’s below 0.2 on about 20% of tries, and then IF gives 1."
         },
-        {t:"Always 0.2", why:"RAND() changes each time; the formula gives 0 or 1, not 0.2."},
-        {t:"A random whole number from 0 to 20", why:"That would be RANDBETWEEN(0,20). This formula only gives 0 or 1."},
-        {t:"1 about 80% of the time", why:"RAND() is **below** 0.2 only 20% of the time, and that is when IF gives 1."}
+        {t:"Always 0.2", why:"RAND() changes each time, and IF only compares it with 0.2. The formula gives 0 or 1."},
+        {t:"A random whole number from 0 to 20", why:"For whole numbers from 0 to 20, you’d use RANDBETWEEN(0,20). This formula gives only 0 or 1."},
+        {t:"1 about 80% of the time", why:"IF gives 1 when RAND() is **below** 0.2, and that happens only 20% of the time."}
       ]
     },
     {
@@ -4829,11 +4829,11 @@ ICA.addUnit({
         {
           t:"RAND and RANDBETWEEN recalculate when the sheet changes, so each edit is a new run of 50 flips",
           ok:true,
-          why:"That is how simulation formulas work. Each new run shows how much 50 flips can wobble."
+          why:"Simulation formulas are meant to do this. With each new run, Priya can see how much the results of 50 flips can wobble."
         },
-        {t:"The sheet is broken; the share should stay fixed", why:"The changing numbers are intended. To keep one run, copy the cells and paste them as values only."},
-        {t:"The coin is becoming less fair over time", why:"Each run uses a fresh set of fair random flips. The wobble is ordinary chance."},
-        {t:"She needs to add more columns", why:"More flips would make the share wobble less, but it would still change on every recalculation."}
+        {t:"The sheet is broken; the share should stay fixed", why:"The sheet is working normally, and the numbers are supposed to change. If Priya wants to keep one run, she can copy the cells and paste them as values only."},
+        {t:"The coin is becoming less fair over time", why:"The coin stays fair. Each run uses a new set of random flips, so the share wobbles by chance."},
+        {t:"She needs to add more columns", why:"With more flips, the share would wobble less. It would still change every time the sheet recalculates."}
       ]
     },
     {
@@ -4842,10 +4842,10 @@ ICA.addUnit({
       level:1,
       q:"In the Data Lab, what does the line `p <- 18 / 37` do?",
       options:[
-        {t:"Works out 18 ÷ 37 and stores it under the name p, printing nothing", ok:true, why:"`<-` stores a value. To see it, type `p` on a line of its own."},
-        {t:"Prints 0.4864865", why:"Storing prints nothing. Only a value on a line of its own (or `print()`) is shown."},
-        {t:"Checks whether p is less than −18 ÷ 37", why:"`<-` is one symbol, the arrow. A comparison would need a space: `p < -18 / 37`."},
-        {t:"Gives an error, because p has not been created yet", why:"`<-` creates p. It doesn’t need to exist first."}
+        {t:"Works out 18 ÷ 37 and stores it under the name p, printing nothing", ok:true, why:"The arrow `<-` stores a value without showing it. To see it, type `p` on a line of its own."},
+        {t:"Prints 0.4864865", why:"R prints nothing when it stores a value. You’d see the number if you typed `p` on a line of its own, or used `print()`."},
+        {t:"Checks whether p is less than −18 ÷ 37", why:"R reads `<-` as one symbol, the arrow. For a comparison, you’d need a space: `p < -18 / 37`."},
+        {t:"Gives an error, because p has not been created yet", why:"The arrow `<-` creates p, so it doesn’t have to exist before."}
       ]
     },
     {
@@ -4854,10 +4854,10 @@ ICA.addUnit({
       level:2,
       q:"`rolls <- c(4, 6, 6, 1, 6, 3)`. What does `mean(rolls == 6)` give?",
       options:[
-        {t:"0.5", ok:true, why:"`rolls == 6` gives FALSE, TRUE, TRUE, FALSE, TRUE, FALSE. TRUE counts as 1, so the mean is 3 ÷ 6 = 0.5: the share of 6s."},
-        {t:"3", why:"3 is the number of 6s, which `sum(rolls == 6)` gives. `mean()` gives the share."},
-        {t:"4.33", why:"4.33 is `mean(rolls)`, the average roll. The `== 6` turns each roll into TRUE or FALSE first."},
-        {t:"TRUE", why:"`mean()` returns a number, the share of TRUE values."}
+        {t:"0.5", ok:true, why:"`rolls == 6` gives FALSE, TRUE, TRUE, FALSE, TRUE, FALSE. R counts each TRUE as 1, so the mean is 3 ÷ 6 = 0.5, the share of 6s."},
+        {t:"3", why:"3 is the number of 6s, and you’d get it with `sum(rolls == 6)`. `mean()` gives the share."},
+        {t:"4.33", why:"4.33 is the average roll, `mean(rolls)`. Here `== 6` first turns each roll into TRUE or FALSE."},
+        {t:"TRUE", why:"`mean()` gives you a number, the share of TRUE values."}
       ]
     },
     {
@@ -4869,11 +4869,11 @@ ICA.addUnit({
         {
           t:"So H and T stay possible on every draw; without it R stops after two draws",
           ok:true,
-          why:"Without replacement, a two-item vector runs out after 2 draws, so asking for 10 gives an error."
+          why:"Without replacement, R can take each of the two items only once. After 2 draws there’s nothing left, so R gives an error when you ask for 10."
         },
-        {t:"So the flips are the same every time", why:"That is what `set.seed()` does, not `replace`."},
-        {t:"To make heads and tails equally likely", why:"They are equally likely anyway. `prob = …` would change that, not `replace`."},
-        {t:"To replace the old flips stored in the vector", why:"`replace` is about putting each drawn item back before the next draw."}
+        {t:"So the flips are the same every time", why:"To get the same flips every time, you’d use `set.seed()`. `replace` doesn’t do that."},
+        {t:"To make heads and tails equally likely", why:"Heads and tails are equally likely anyway. If you wanted to change that, you’d use `prob = …`."},
+        {t:"To replace the old flips stored in the vector", why:"`replace = TRUE` means that R puts each item back before the next draw. It doesn’t change anything you stored earlier."}
       ]
     },
     {
@@ -4882,10 +4882,10 @@ ICA.addUnit({
       level:2,
       q:"Kenji types `x <- 1,000` in the Data Lab and gets “unexpected ','”. What should he type?",
       options:[
-        {t:"`x <- 1000`", ok:true, why:"In R a comma separates the parts of a function, so a comma inside a number splits it in two. Type numbers without thousands commas."},
-        {t:"`x <- 1.000`", why:"In R a period is the decimal point, so 1.000 is one, not one thousand."},
-        {t:"`x <- \"1,000\"`", why:"Quotes make text, not a number, so math with x would fail."},
-        {t:"`X <- 1,000`", why:"A capital X is a different name, and the comma is still a problem."}
+        {t:"`x <- 1000`", ok:true, why:"In R, a comma separates the parts of a function, so a comma inside a number splits it in two. Type numbers without commas."},
+        {t:"`x <- 1.000`", why:"R uses the period as the decimal point, so it reads 1.000 as one, not one thousand."},
+        {t:"`x <- \"1,000\"`", why:"With quotes, R stores text and not a number. Kenji couldn’t calculate with x."},
+        {t:"`X <- 1,000`", why:"The comma is still there, so R still gives an error. A capital X would also be a different name from x."}
       ]
     },
     {
@@ -4897,11 +4897,11 @@ ICA.addUnit({
         {
           t:"They get exactly the same random numbers and the same results",
           ok:true,
-          why:"The seed fixes the start of the pseudo-random sequence, so the results can be checked and repeated."
+          why:"The seed decides where the pseudo-random sequence starts. With the same seed, anyone can repeat the results and check them."
         },
-        {t:"They get different results, because the numbers are random", why:"Without a seed they would. With the same seed the numbers are identical."},
-        {t:"Only the first random number is the same", why:"The whole sequence follows from the seed."},
-        {t:"The results are more accurate than without a seed", why:"A seed makes results repeatable, not more accurate. More repeats make them more accurate."}
+        {t:"They get different results, because the numbers are random", why:"They’d get different results without a seed. With the same seed, their numbers are identical."},
+        {t:"Only the first random number is the same", why:"The whole sequence depends on the seed, so all the numbers are the same, not only the first."},
+        {t:"The results are more accurate than without a seed", why:"With a seed you can repeat the results, but they don’t get more accurate. For that, you need more repeats."}
       ]
     },
     {
@@ -4910,10 +4910,10 @@ ICA.addUnit({
       level:1,
       q:"The chance that a train is on time is 0.87. What is the chance that it is **not** on time?",
       options:[
-        {t:"0.13", ok:true, why:"The complement rule: 1 − 0.87 = 0.13."},
-        {t:"0.87", why:"That is the chance it **is** on time."},
-        {t:"1.87", why:"Probabilities can’t be above 1. Subtract from 1 instead of adding."},
-        {t:"It can’t be found without more data", why:"An event and its complement always add up to 1, so 0.87 is enough."}
+        {t:"0.13", ok:true, why:"Use the complement rule: 1 − 0.87 = 0.13."},
+        {t:"0.87", why:"0.87 is the chance that the train **is** on time."},
+        {t:"1.87", why:"A probability can’t be above 1. Subtract 0.87 from 1 instead of adding it."},
+        {t:"It can’t be found without more data", why:"The chances of an event and its complement always add up to 1, so 0.87 is all you need."}
       ]
     },
     {
@@ -4922,10 +4922,10 @@ ICA.addUnit({
       level:2,
       q:"Suppose a table of 500 shoppers has these inside cells: paid by card and used a bag 180; paid by card, no bag 120; paid cash and used a bag 80; paid cash, no bag 120. What is P(used a bag), the marginal probability?",
       options:[
-        {t:"0.52", ok:true, why:"Add the bag cells first: 180 + 80 = 260. Then 260 ÷ 500 = 0.52."},
-        {t:"0.36", why:"0.36 is 180 ÷ 500, the joint probability P(card and bag). Cash shoppers with bags count too."},
-        {t:"0.6", why:"0.6 is 180 ÷ 300, P(bag | card). The marginal uses all 500 shoppers."},
-        {t:"0.16", why:"0.16 is 80 ÷ 500, only the cash shoppers with a bag."}
+        {t:"0.52", ok:true, why:"Add the two cells with a bag: 180 + 80 = 260. Then divide by all the shoppers: 260 ÷ 500 = 0.52."},
+        {t:"0.36", why:"0.36 is 180 ÷ 500, the joint probability P(card and bag). The cash shoppers with a bag count too."},
+        {t:"0.6", why:"0.6 is 180 ÷ 300, which is P(bag | card). For the marginal probability, use all 500 shoppers."},
+        {t:"0.16", why:"0.16 is 80 ÷ 500, so it counts only the cash shoppers with a bag."}
       ]
     },
     {
@@ -4934,10 +4934,10 @@ ICA.addUnit({
       level:2,
       q:"In a survey, P(owns a bike) = 0.4, P(owns a car) = 0.7 and P(owns both) = 0.25. What is P(owns a bike or a car)?",
       options:[
-        {t:"0.85", ok:true, why:"0.4 + 0.7 − 0.25 = 0.85. The people with both were counted twice, so subtract them once."},
-        {t:"1.1", why:"1.1 adds without subtracting the overlap. A probability above 1 is the alarm."},
-        {t:"0.25", why:"0.25 is the “and” probability. “Or” includes everyone with either."},
-        {t:"0.28", why:"0.28 is 0.4 × 0.7, which would be P(both) only if the two were independent."}
+        {t:"0.85", ok:true, why:"Add the two probabilities and subtract the overlap: 0.4 + 0.7 − 0.25 = 0.85. The people who own both were counted twice, so you subtract them once."},
+        {t:"1.1", why:"You get 1.1 if you add and don’t subtract the overlap. A probability can’t be above 1, so you can tell that something went wrong."},
+        {t:"0.25", why:"0.25 is the “and” probability. “Or” includes everyone who owns at least one of the two."},
+        {t:"0.28", why:"0.28 is 0.4 × 0.7. That would be P(both) if the two were independent, but the question asks about “or”."}
       ]
     },
     {
@@ -4946,10 +4946,10 @@ ICA.addUnit({
       level:2,
       q:"A box has 5 tickets, 2 of them winners. You draw two without putting the first back. Using a tree, what is P(exactly one winner)?",
       options:[
-        {t:"0.6", ok:true, why:"Two paths: win then lose 2/5 × 3/4 = 0.3, and lose then win 3/5 × 2/4 = 0.3. Add the paths: 0.6."},
-        {t:"0.3", why:"0.3 is one path only. Exactly one winner can happen in either order."},
-        {t:"0.1", why:"0.1 is 2/5 × 1/4, both winners."},
-        {t:"0.48", why:"0.48 is 2 × 0.4 × 0.6, the answer **with** replacement. Without it, the second draw’s chances change."}
+        {t:"0.6", ok:true, why:"There are two paths. Win then lose is 2/5 × 3/4 = 0.3, and lose then win is 3/5 × 2/4 = 0.3. Add them: 0.6."},
+        {t:"0.3", why:"0.3 is the probability of only one path. You can draw the winner first or second."},
+        {t:"0.1", why:"0.1 is 2/5 × 1/4, the chance that both tickets are winners."},
+        {t:"0.48", why:"0.48 is 2 × 0.4 × 0.6, the answer **with** replacement. You don’t put the first ticket back, so the chances change for the second draw."}
       ]
     },
     {
@@ -4958,10 +4958,10 @@ ICA.addUnit({
       level:3,
       q:"A phone store sells 400 independent repair plans. Each costs it 20 on average, with an SD of 90. What is the SD of the store’s total repair cost?",
       options:[
-        {t:"1,800", ok:true, why:"SD of a total = σ × √n = 90 × √400 = 90 × 20 = 1,800. The expected total is 400 × 20 = 8,000."},
-        {t:"36,000", why:"36,000 is 90 × 400, adding up the SDs. For independent plans the variances add, so the SD grows with √n."},
-        {t:"4.5", why:"4.5 is 90 ÷ 20, the SD of the **average** cost per plan."},
-        {t:"8,000", why:"8,000 is the expected total cost, not its SD."}
+        {t:"1,800", ok:true, why:"The SD of a total is σ × √n = 90 × √400 = 90 × 20 = 1,800. (The expected total is 400 × 20 = 8,000.)"},
+        {t:"36,000", why:"36,000 is 90 × 400, which adds up the SDs. For independent plans you add the variances, so the SD grows with √n."},
+        {t:"4.5", why:"4.5 is 90 ÷ 20, which is the SD of the **average** cost per plan."},
+        {t:"8,000", why:"8,000 is the expected total cost. The question asks for its SD."}
       ]
     },
     {
@@ -4973,11 +4973,11 @@ ICA.addUnit({
         {
           t:"The SD is the square root of the variance, so it is back in the original units",
           ok:true,
-          why:"The variance is the probability-weighted average of squared gaps; its square root is the SD."
+          why:"To get the variance, you average the squared gaps, weighted by their probabilities. Its square root is the SD."
         },
-        {t:"They are two names for the same number", why:"The variance is in squared units; the SD is its square root."},
-        {t:"The variance is the SD divided by n", why:"That mixes in the rule for averages. Variance = SD²."},
-        {t:"The variance is always smaller than the SD", why:"Only when the SD is below 1. For an SD of 3, the variance is 9."}
+        {t:"They are two names for the same number", why:"The two numbers are usually different. The variance is in squared units, and the SD is its square root."},
+        {t:"The variance is the SD divided by n", why:"You divide by n in the rule for the variance of an average. For one variable, variance = SD²."},
+        {t:"The variance is always smaller than the SD", why:"The variance is smaller only when the SD is below 1. With an SD of 3, for example, the variance is 9."}
       ]
     },
     {
@@ -4986,10 +4986,10 @@ ICA.addUnit({
       level:2,
       q:"Each of 50 independent bets has an expected value of −0.1. What is the expected total over the 50 bets?",
       options:[
-        {t:"−5", ok:true, why:"Expected values add: 50 × (−0.1) = −5."},
-        {t:"−0.1", why:"That is the expected value of one bet."},
-        {t:"−0.71", why:"That multiplies by √50. The square root is for the SD of a total, not its expected value."},
-        {t:"0, because wins and losses even out", why:"They don’t: the negative expected value adds up bet after bet."}
+        {t:"−5", ok:true, why:"You can add expected values, so the total is 50 × (−0.1) = −5."},
+        {t:"−0.1", why:"−0.1 is the expected value of one bet, and there are 50."},
+        {t:"−0.71", why:"You get −0.71 if you multiply by √50. You need the square root for the SD of a total, not for its expected value."},
+        {t:"0, because wins and losses even out", why:"The wins and losses don’t even out here. Each bet loses a little on average, and those losses add up."}
       ]
     },
     {
@@ -4998,10 +4998,10 @@ ICA.addUnit({
       level:2,
       q:"Work out C(6, 2), the number of ways to choose which 2 of 6 trials are the successes.",
       options:[
-        {t:"15", ok:true, why:"6 choices for the first × 5 for the second = 30; each pair was counted twice, so 30 ÷ 2 = 15."},
-        {t:"30", why:"30 counts every pair twice, once in each order. Divide by 2."},
-        {t:"12", why:"12 is 6 × 2. The second choice has 5 trials left: 6 × 5 ÷ 2."},
-        {t:"36", why:"36 is 6 × 6, which lets the same trial be picked twice."}
+        {t:"15", ok:true, why:"You have 6 choices for the first and 5 for the second: 6 × 5 = 30. Each pair was counted twice, so 30 ÷ 2 = 15."},
+        {t:"30", why:"30 counts every pair twice, once in each order. Divide it by 2."},
+        {t:"12", why:"12 is 6 × 2. After the first choice, 5 trials are left for the second, so work out 6 × 5 ÷ 2."},
+        {t:"36", why:"36 is 6 × 6, which lets you pick the same trial twice."}
       ]
     },
     {
@@ -5013,11 +5013,11 @@ ICA.addUnit({
         {
           t:"It asks for the probability of exactly 2 successes",
           ok:true,
-          why:"FALSE gives one bar of the distribution: exactly k. In R, that is `dbinom(2, 10, 0.25)`."
+          why:"With FALSE, you get one bar of the distribution, the one for exactly k successes. In R, you’d type `dbinom(2, 10, 0.25)`."
         },
-        {t:"It asks for the probability of 2 or fewer", why:"That is TRUE, the cumulative version."},
-        {t:"It says the trials are not independent", why:"BINOM.DIST always assumes independent trials; the last argument chooses exactly or cumulative."},
-        {t:"It switches off the formula", why:"FALSE is a setting of the function, not an off switch."}
+        {t:"It asks for the probability of 2 or fewer", why:"For 2 or fewer, you’d use TRUE, the cumulative version."},
+        {t:"It says the trials are not independent", why:"BINOM.DIST always assumes that the trials are independent. With the last argument, you choose between exactly and cumulative."},
+        {t:"It switches off the formula", why:"FALSE is a setting that tells the function what to calculate. The formula still works."}
       ]
     },
     {
@@ -5029,11 +5029,11 @@ ICA.addUnit({
         {
           t:"Ordinary chance wobble in the simulation; more runs would bring it closer",
           ok:true,
-          why:"A simulated share has its own random error, which shrinks as the number of runs grows."
+          why:"A simulated share is usually a little off by chance. The more runs you do, the smaller this random error gets."
         },
-        {t:"The binomial formula is wrong", why:"The formula is exact under the BINS conditions. The simulation is the estimate."},
-        {t:"The simulation used the wrong probability", why:"A difference of 0.001 is normal for 10,000 runs; a wrong p would show a bigger, steady gap."},
-        {t:"Simulations can’t estimate probabilities", why:"They can, and here it is within about one percentage point."}
+        {t:"The binomial formula is wrong", why:"When the BINS conditions hold, the formula gives the exact value. The simulation only estimates it."},
+        {t:"The simulation used the wrong probability", why:"With 10,000 runs, a difference of about 0.001 is normal. With a wrong p, the gap would be bigger and it wouldn’t go away."},
+        {t:"Simulations can’t estimate probabilities", why:"Simulations can estimate probabilities. This one is within about one percentage point of the exact value."}
       ]
     },
     {
@@ -5042,10 +5042,10 @@ ICA.addUnit({
       level:2,
       q:"A count X follows B(20, 0.3). Which spreadsheet formula gives P(**fewer than 5**)?",
       options:[
-        {t:"`=BINOM.DIST(4,20,0.3,TRUE)`", ok:true, why:"“Fewer than 5” means 0 to 4, so it is “at most 4”."},
-        {t:"`=BINOM.DIST(5,20,0.3,TRUE)`", why:"That includes exactly 5. “Fewer than 5” stops at 4."},
-        {t:"`=1-BINOM.DIST(4,20,0.3,TRUE)`", why:"That is 5 or more, the opposite end."},
-        {t:"`=BINOM.DIST(4,20,0.3,FALSE)`", why:"That is exactly 4 only."}
+        {t:"`=BINOM.DIST(4,20,0.3,TRUE)`", ok:true, why:"“Fewer than 5” means 0 to 4, which is the same as “at most 4”."},
+        {t:"`=BINOM.DIST(5,20,0.3,TRUE)`", why:"With 5 in the formula, exactly 5 is included. “Fewer than 5” stops at 4."},
+        {t:"`=1-BINOM.DIST(4,20,0.3,TRUE)`", why:"One minus “at most 4” gives you 5 or more, which is the opposite end."},
+        {t:"`=BINOM.DIST(4,20,0.3,FALSE)`", why:"With FALSE, you get the probability of exactly 4, without 0, 1, 2 and 3."}
       ]
     },
     {
@@ -5054,10 +5054,10 @@ ICA.addUnit({
       level:1,
       q:"In judging a claim with a binomial probability, what do you assume while you calculate?",
       options:[
-        {t:"That the claim is true", ok:true, why:"You ask how surprising the data would be **if** the claim were true."},
-        {t:"That the claim is false", why:"You start from the claim, then see whether the data fit it badly."},
-        {t:"That the sample is exactly typical", why:"Samples vary; the calculation measures how much."},
-        {t:"Nothing at all", why:"The binomial needs a p, and that p comes from the claim."}
+        {t:"That the claim is true", ok:true, why:"You want to know how surprising the data would be **if** the claim were true."},
+        {t:"That the claim is false", why:"You start by assuming the claim. Then you look at whether the data fit it badly."},
+        {t:"That the sample is exactly typical", why:"Samples vary, and the calculation measures how much. You don’t assume that yours is typical."},
+        {t:"Nothing at all", why:"To use the binomial, you need a value for p. You take it from the claim."}
       ]
     },
     {
@@ -5069,11 +5069,11 @@ ICA.addUnit({
         {
           t:"P(12 or fewer support it) if p = 0.6: `pbinom(12, 30, 0.6)`",
           ok:true,
-          why:"Fewer than expected were seen, so ask how often a count this low or lower happens under the claim. It is about 0.021."
+          why:"Fewer members support the plan than you’d expect. So ask how often you’d see a count this low or lower if the claim were true. The probability is about 0.021."
         },
-        {t:"P(exactly 12) if p = 0.6", why:"Any single count is fairly unlikely. Include everything as extreme or more extreme."},
-        {t:"P(12 or more support it) if p = 0.6: `1 - pbinom(11, 30, 0.6)`", why:"That looks at the wrong tail: the worry is too **few** supporters."},
-        {t:"12 ÷ 30 = 0.4", why:"That is the sample share. It doesn’t say how surprising 0.4 is if 0.6 were true."}
+        {t:"P(exactly 12) if p = 0.6", why:"Any single count is fairly unlikely. Include all the results that are at least as extreme."},
+        {t:"P(12 or more support it) if p = 0.6: `1 - pbinom(11, 30, 0.6)`", why:"You’re looking at the wrong tail. The question is whether 12 supporters are too **few**."},
+        {t:"12 ÷ 30 = 0.4", why:"0.4 is the share in the sample. It doesn’t tell you how surprising that share would be if 0.6 were true."}
       ]
     },
     {
@@ -5085,11 +5085,11 @@ ICA.addUnit({
         {
           t:"The data fit the claim well; they give no evidence against it",
           ok:true,
-          why:"Results like this happen about a third of the time under the claim. That doesn’t prove the claim, but it gives no reason to doubt it."
+          why:"If the claim is true, you’d get a result like this about a third of the time. That doesn’t prove the claim, but it gives you no reason to doubt it."
         },
-        {t:"The claim is proved true", why:"Fitting the data is not proof; other values could fit too."},
-        {t:"There is a 35% chance the claim is true", why:"0.35 is a chance of the data **given** the claim, not a chance of the claim."},
-        {t:"The claim is probably false, because 0.35 is less than 0.5, an even chance", why:"0.35 is a large probability for a result at least this extreme. It isn’t surprising."}
+        {t:"The claim is proved true", why:"The data fit the claim, but that isn’t proof. They could fit other values too."},
+        {t:"There is a 35% chance the claim is true", why:"0.35 is the chance of data like these **given** the claim. It isn’t the chance that the claim is true."},
+        {t:"The claim is probably false, because 0.35 is less than 0.5, an even chance", why:"A result at least this extreme would happen 35% of the time, so it isn’t surprising. You don’t compare the 0.35 with an even chance."}
       ]
     },
     {
@@ -5101,11 +5101,11 @@ ICA.addUnit({
         {
           t:"The result is very unlikely under the claim, but the waterlogged tray may have broken the conditions, so he should test again",
           ok:true,
-          why:"A tiny probability is evidence against the claim **or** against a condition, such as all seeds sharing one bad tray."
+          why:"The tiny probability is evidence against the claim **or** against one of the conditions. Here, all the seeds shared one bad tray, so they may not have been independent."
         },
-        {t:"The company lied, and the probability proves it", why:"Small probabilities are evidence, not proof, and the conditions are doubtful here."},
-        {t:"Nothing: 13 is close enough to 18", why:"Under the claim, 13 or fewer happens about 1 time in 400. That is not close."},
-        {t:"The chance the claim is true is 0.0024", why:"That number is the chance of the data if the claim is true, not the chance of the claim."}
+        {t:"The company lied, and the probability proves it", why:"A small probability is evidence, but it isn’t proof. The conditions are doubtful here too, because of the waterlogged tray."},
+        {t:"Nothing: 13 is close enough to 18", why:"If the claim were true, 13 or fewer seeds would sprout only about 1 time in 400. So 13 isn’t close to 18."},
+        {t:"The chance the claim is true is 0.0024", why:"0.0024 is the chance of data like these if the claim is true. It isn’t the chance that the claim is true."}
       ]
     },
     {
@@ -5117,14 +5117,14 @@ ICA.addUnit({
         {
           t:"Every single count is fairly unlikely; what matters is how rare this result and anything worse are together",
           ok:true,
-          why:"Even the most likely count, 18, has a chance of only 0.29. The tail of results at least as extreme measures surprise."
+          why:"Even the most likely count, 18, has a chance of only 0.29. To see how surprising a result is, add up the chances of all the results that are at least as extreme."
         },
-        {t:"Because exactly 14 can’t be calculated", why:"It can: `dbinom(14, 20, 0.9)`. It just answers the wrong question."},
+        {t:"Because exactly 14 can’t be calculated", why:"You can calculate it with `dbinom(14, 20, 0.9)`. But that number doesn’t answer the question we’re asking."},
         {
           t:"Because “or fewer” always gives a bigger number, which is safer",
-          why:"Size isn’t the point; the tail matches the question “how surprising is this result or worse?”."
+          why:"We don’t choose the tail because its number is bigger. We choose it because it answers the question “how surprising is this result or worse?”."
         },
-        {t:"Because pbinom is more accurate than dbinom", why:"Both are exact. They answer different questions."}
+        {t:"Because pbinom is more accurate than dbinom", why:"`pbinom` and `dbinom` are both exact. They answer different questions."}
       ]
     },
     {
@@ -5133,10 +5133,10 @@ ICA.addUnit({
       level:1,
       q:"What does `=NORM.DIST(170,165,7,FALSE)` give?",
       options:[
-        {t:"The height of the normal curve at 170, which is not a probability", ok:true, why:"FALSE gives the density (the curve’s height). For an area, use TRUE."},
-        {t:"The share of values below 170", why:"That needs TRUE as the last argument."},
-        {t:"The share of values above 170", why:"That is 1 minus NORM.DIST(170,165,7,TRUE)."},
-        {t:"The z-score of 170", why:"The z-score is (170 − 165) ÷ 7 ≈ 0.71; NORM.DIST returns an area or a height."}
+        {t:"The height of the normal curve at 170, which is not a probability", ok:true, why:"With FALSE, you get the density, which is the height of the curve. If you want an area, use TRUE."},
+        {t:"The share of values below 170", why:"For the share below 170, the last argument would have to be TRUE."},
+        {t:"The share of values above 170", why:"For the share above 170, you’d type 1 minus NORM.DIST(170,165,7,TRUE)."},
+        {t:"The z-score of 170", why:"The z-score is (170 − 165) ÷ 7 ≈ 0.71. NORM.DIST gives you an area or a height, not a z-score."}
       ]
     },
     {
@@ -5148,11 +5148,11 @@ ICA.addUnit({
         {
           t:"P(weight < 150 g) and P(weight ≤ 150 g) are both 0.5",
           ok:true,
-          why:"For a continuous variable a single point has no area, so “<” and “≤” give the same area: half the curve."
+          why:"For a continuous variable, a single point has no area. So “<” and “≤” give the same area, which is half the curve here."
         },
-        {t:"P(weight = 150 g) is the biggest probability, about 0.4", why:"A single exact value has probability 0; only ranges have areas."},
-        {t:"P(weight ≤ 150 g) is a little more than P(weight < 150 g)", why:"The extra point adds no area for a continuous variable."},
-        {t:"P(weight < 150 g) is 0.68", why:"68% are within 1 SD of the mean (130 to 170 g); half are below the mean."}
+        {t:"P(weight = 150 g) is the biggest probability, about 0.4", why:"One exact value has a probability of 0. Only ranges have areas."},
+        {t:"P(weight ≤ 150 g) is a little more than P(weight < 150 g)", why:"“≤” adds only one extra point, and for a continuous variable that point has no area."},
+        {t:"P(weight < 150 g) is 0.68", why:"68% of the apples are within 1 SD of the mean (130 to 170 g). Half of them are below the mean."}
       ]
     },
     {
@@ -5161,10 +5161,10 @@ ICA.addUnit({
       level:2,
       q:"Heights in a group are normal with mean 170 cm and SD 8 cm. Using z and the table (z = 1.5 has area 0.9332 to its left), what share are **taller than 182 cm**?",
       options:[
-        {t:"About 6.7%", ok:true, why:"z = (182 − 170) ÷ 8 = 1.5. The area to the right is 1 − 0.9332 = 0.0668."},
-        {t:"About 93.3%", why:"That is the share **shorter** than 182 cm."},
-        {t:"About 1.5%", why:"1.5 is the z-score, not an area."},
-        {t:"About 2.5%", why:"2.5% is above z = 1.96. Here z is only 1.5."}
+        {t:"About 6.7%", ok:true, why:"First find z = (182 − 170) ÷ 8 = 1.5. The area to the right is 1 − 0.9332 = 0.0668."},
+        {t:"About 93.3%", why:"93.3% is the share of people who are **shorter** than 182 cm."},
+        {t:"About 1.5%", why:"1.5 is the z-score. You still have to turn it into an area."},
+        {t:"About 2.5%", why:"2.5% of values are above z = 1.96. Here z is only 1.5."}
       ]
     },
     {
@@ -5176,11 +5176,11 @@ ICA.addUnit({
         {
           t:"`=NORM.INV(0.95,6,2)`",
           ok:true,
-          why:"The slowest 5% are above the 95th percentile, and NORM.INV takes the area to the left: 0.95. It gives about 9.3 minutes."
+          why:"The slowest 5% are above the 95th percentile. NORM.INV takes the area to the left, so use 0.95. The result is about 9.3 minutes."
         },
-        {t:"`=NORM.INV(0.05,6,2)`", why:"That is the 5th percentile, the quickest 5%."},
-        {t:"`=NORM.DIST(0.95,6,2,TRUE)`", why:"NORM.DIST goes from a value to an area. Here you have an area and want a value."},
-        {t:"`=6+0.05*2`", why:"The 5% must be turned into a z-value first (1.645), not multiplied by the SD."}
+        {t:"`=NORM.INV(0.05,6,2)`", why:"With 0.05, you get the 5th percentile, which is the cut-off for the quickest 5%."},
+        {t:"`=NORM.DIST(0.95,6,2,TRUE)`", why:"NORM.DIST takes a value and gives you an area. Here you have an area and want a value."},
+        {t:"`=6+0.05*2`", why:"You can’t multiply the 5% by the SD. First turn it into a z-value (1.645)."}
       ]
     },
     {
@@ -5189,10 +5189,10 @@ ICA.addUnit({
       level:3,
       q:"A juice machine has SD 4 ml. The company wants at most 1% of bottles under 330 ml. What mean should it set? (qnorm(0.01) = −2.326.)",
       options:[
-        {t:"About 339.3 ml", ok:true, why:"330 must be 2.326 SDs below the mean: 330 + 2.326 × 4 = 339.3 ml."},
-        {t:"About 320.7 ml", why:"That subtracts instead of adds: with that mean, 99% of bottles would be short."},
-        {t:"330 ml", why:"With the mean at 330, half the bottles would be short."},
-        {t:"About 334 ml", why:"That adds only 1 SD, which leaves about 16% short."}
+        {t:"About 339.3 ml", ok:true, why:"330 must be 2.326 SDs below the mean, so the mean is 330 + 2.326 × 4 = 339.3 ml."},
+        {t:"About 320.7 ml", why:"You get 320.7 if you subtract instead of adding. With that mean, 99% of the bottles would have less than 330 ml."},
+        {t:"330 ml", why:"If the mean is 330 ml, half of the bottles have less than that."},
+        {t:"About 334 ml", why:"334 is only 1 SD above 330, so about 16% of the bottles would have less than 330 ml."}
       ]
     },
     {
@@ -5204,11 +5204,11 @@ ICA.addUnit({
         {
           t:"A normal model fits badly: the times have a floor at 0 and are probably skewed",
           ok:true,
-          why:"A model that predicts impossible values is a warning sign. Look at a histogram before using normal areas."
+          why:"A delivery can’t take less than 0 days. When a model predicts impossible values, take it as a warning, and look at a histogram before you use normal areas."
         },
-        {t:"9% of deliveries arrive before they are sent", why:"Negative times are impossible; the 9% comes from the wrong model."},
-        {t:"The SD must be wrong", why:"The SD may be right; the bell shape around it is what fails."},
-        {t:"Nothing; normal models are always roughly right", why:"They suit roughly symmetric data, not data with a floor near the mean."}
+        {t:"9% of deliveries arrive before they are sent", why:"Nothing can arrive before it’s sent. The 9% comes from a model that doesn’t fit."},
+        {t:"The SD must be wrong", why:"The SD may be right. The bell shape around it is what doesn’t fit."},
+        {t:"Nothing; normal models are always roughly right", why:"Normal models work for data that are roughly symmetric. These times can’t go below 0, and the mean is close to 0."}
       ]
     },
     {
@@ -5220,11 +5220,11 @@ ICA.addUnit({
         {
           t:"Each count is a bar 1 wide, and the bar for 60 starts at 59.5",
           ok:true,
-          why:"Using 59.5 includes the whole bar for 60; using 60 would leave out its left half."
+          why:"If you start at 59.5, you include the whole bar for 60. If you start at 60, you leave out its left half."
         },
-        {t:"Because 59.5 is the mean", why:"The mean is 50."},
-        {t:"To make the normal answer exactly equal to the exact binomial answer", why:"It brings the approximation very close (0.0287 against 0.0284), but not exactly equal."},
-        {t:"Because normal curves can’t use whole numbers", why:"They can; the half step is about matching bars to areas."}
+        {t:"Because 59.5 is the mean", why:"For 100 fair flips, the mean is 50, not 59.5."},
+        {t:"To make the normal answer exactly equal to the exact binomial answer", why:"With 59.5, the approximation gets very close (0.0287 against 0.0284), but it isn’t exactly equal."},
+        {t:"Because normal curves can’t use whole numbers", why:"You can use whole numbers with a normal curve. You take the half step so that the area matches the bars."}
       ]
     },
     {
@@ -5233,10 +5233,10 @@ ICA.addUnit({
       level:2,
       q:"Single values have SD 12. Which is the SD of the **average** of 9 independent values, and which of their **total**?",
       options:[
-        {t:"Average 4, total 36", ok:true, why:"Average: 12 ÷ √9 = 4. Total: 12 × √9 = 36."},
-        {t:"Average 36, total 4", why:"The two are swapped: averages vary less than single values, totals more."},
-        {t:"Average 1.33, total 108", why:"Those divide and multiply by 9 instead of by √9 = 3."},
-        {t:"Average 12, total 12", why:"Averages and totals of independent values don’t keep the single-value SD."}
+        {t:"Average 4, total 36", ok:true, why:"For the average, divide by √n: 12 ÷ √9 = 4. For the total, multiply by √n: 12 × √9 = 36."},
+        {t:"Average 36, total 4", why:"You have the two the wrong way round. Averages vary less than single values, and totals vary more."},
+        {t:"Average 1.33, total 108", why:"You get these numbers if you divide and multiply by 9. Use √9 = 3 instead."},
+        {t:"Average 12, total 12", why:"Averages and totals of independent values have a different SD from single values."}
       ]
     },
     {
@@ -5248,11 +5248,11 @@ ICA.addUnit({
         {
           t:"Highs and lows partly cancel, and the central limit theorem says the average’s shape gets close to normal as n grows",
           ok:true,
-          why:"Single die rolls are flat, but averages of 50 rolls are bell-shaped; Unit 7 builds on this."
+          why:"Single die rolls have a flat distribution, but averages of 50 rolls are bell-shaped. You’ll use this again in Unit 7."
         },
-        {t:"Because every data set is normal", why:"Many are not: incomes and waiting times are skewed. Averages of them still become close to normal."},
-        {t:"Because averages always equal the mean exactly", why:"Averages vary, but less than single values: SD σ ÷ √n."},
-        {t:"Because computers round the values", why:"Rounding has nothing to do with it."}
+        {t:"Because every data set is normal", why:"Many data sets aren’t normal. Incomes and waiting times, for example, are skewed, but averages of them still become close to normal."},
+        {t:"Because averages always equal the mean exactly", why:"Averages do vary, but less than single values. Their SD is σ ÷ √n."},
+        {t:"Because computers round the values", why:"Computers can round values, but that doesn’t give averages a normal shape."}
       ]
     }
   ]

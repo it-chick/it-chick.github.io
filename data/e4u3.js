@@ -106,59 +106,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u3-l1-x1", type:"sort", q:"Is each one a topic, a research question that isn’t yet a puzzle, or a puzzle?", buckets:["Topic","Question (not a puzzle)","Puzzle"], items:[
-      {t:"The Pacific Islands Forum", b:0, why:"A subject area. It names what you are interested in, but asks nothing."},
-      {t:"Which states have joined the Treaty on the Non-Proliferation of Nuclear Weapons?", b:1, why:"A clear descriptive question with a factual answer. Nothing in it is surprising."},
-      {t:"Why have many states able to build nuclear weapons chosen not to, when realist theory expects states to seek the strongest means of security?", b:2, why:"It names a surprise against a stated expectation, and several answers (alliances, norms, cost, domestic politics) are plausible."},
-      {t:"Climate diplomacy", b:0, why:"A broad area of interest, not a question."},
-      {t:"How many UN peacekeeping operations are active this year?", b:1, why:"A counting question. Useful, but there is no puzzle until you ask why the number is what it is."},
-      {t:"Why has ASEAN survived since 1967 when SEATO, founded earlier for the same region, was dissolved in 1977?", b:2, why:"A contrast that needs explaining, with rival answers to test."}
+      {t:"The Pacific Islands Forum", b:0, why:"The name of an organization tells people what you’re interested in, but it doesn’t ask anything yet."},
+      {t:"Which states have joined the Treaty on the Non-Proliferation of Nuclear Weapons?", b:1, why:"This is a clear descriptive question with a factual answer. Nothing in it is surprising."},
+      {t:"Why have many states able to build nuclear weapons chosen not to, when realist theory expects states to seek the strongest means of security?", b:2, why:"The question names a surprise: realist theory expects one thing, and many states do another. Several answers are plausible, such as alliances, norms, cost and domestic politics."},
+      {t:"Climate diplomacy", b:0, why:"Climate diplomacy is a broad area of interest. It doesn’t ask a question yet."},
+      {t:"How many UN peacekeeping operations are active this year?", b:1, why:"You can answer this by counting. It’s useful, but there’s no puzzle until you ask why the number is what it is."},
+      {t:"Why has ASEAN survived since 1967 when SEATO, founded earlier for the same region, was dissolved in 1977?", b:2, why:"Two organizations in the same region had very different fates. That contrast needs explaining, and you can test rival answers."}
     ]},
     {id:"e4u3-l1-x2", type:"mcq", q:"Which of these is a “how-possible” question in Doty’s sense?", options:[
-      {t:"How did documents make intervening in a country seem natural?", ok:true, why:"Right. It asks how official texts represented a people so that intervention seemed natural and necessary: what made a policy thinkable, through the meanings in texts, rather than which cause produced it."},
-      {t:"Why did the government decide to intervene in 1950 rather than in 1955?", why:"This is a why-question about timing and causes."},
-      {t:"How many troops did the government send?", why:"This is a descriptive question about numbers, even though it starts with “how”."},
-      {t:"Should the government have intervened?", why:"This is a normative question about what ought to have been done."}
+      {t:"How did documents make intervening in a country seem natural?", ok:true, why:"The question asks how official texts represented a people so that intervention seemed natural and necessary. It’s about what made a policy thinkable through the meanings in texts, not about which cause produced it."},
+      {t:"Why did the government decide to intervene in 1950 rather than in 1955?", why:"The question asks about timing and causes, so it’s a why-question."},
+      {t:"How many troops did the government send?", why:"The question starts with “how”, but it only asks for a number, so it’s descriptive."},
+      {t:"Should the government have intervened?", why:"The question asks what ought to have been done, so it’s normative."}
     ]},
     {id:"e4u3-l1-x3", type:"sort", q:"Is each research aim mainly explaining (causes across cases) or understanding (meanings from the inside)?", buckets:["Explaining","Understanding"], items:[
-      {t:"Test whether alliances with a nuclear power reduce the chance that a state builds its own nuclear weapons.", b:0, why:"A causal claim tested across many states."},
-      {t:"Reconstruct how diplomats at the 1955 Bandung Conference understood “peaceful coexistence”.", b:1, why:"It recovers what a concept meant to the actors, in context."},
-      {t:"Estimate whether trade between two countries lowers the risk of a militarized dispute between them.", b:0, why:"A causal pattern across many pairs of countries."},
-      {t:"Interpret what “face” and status meant to negotiators in a regional summit, from interviews and memoirs.", b:1, why:"Meanings and self-understanding from the inside."},
-      {t:"Show how the meaning of “security” in a country’s defense white papers changed over thirty years.", b:1, why:"Tracing changing meanings in texts is interpretive work."}
+      {t:"Test whether alliances with a nuclear power reduce the chance that a state builds its own nuclear weapons.", b:0, why:"The project tests a causal claim across many states, so its aim is explaining."},
+      {t:"Reconstruct how diplomats at the 1955 Bandung Conference understood “peaceful coexistence”.", b:1, why:"The project recovers what a concept meant to the diplomats themselves, in their own context."},
+      {t:"Estimate whether trade between two countries lowers the risk of a militarized dispute between them.", b:0, why:"The project looks for a causal pattern across many pairs of countries."},
+      {t:"Interpret what “face” and status meant to negotiators in a regional summit, from interviews and memoirs.", b:1, why:"Interviews and memoirs show meanings from the inside, in the negotiators’ own words."},
+      {t:"Show how the meaning of “security” in a country’s defense white papers changed over thirty years.", b:1, why:"The project follows how a meaning changes in texts, which is interpretive work."}
     ]},
     {id:"e4u3-l1-x4", type:"match", q:"Match each layer of the research stack to the question it answers.", pairs:[
-      ["Ontology","What is the social world made of?","Ontology is about what exists: social facts, structures, meanings."],
-      ["Epistemology","How can we know about it?","Epistemology is about the grounds of knowledge."],
-      ["Methodology","What logic connects evidence to conclusions?","Methodology is the reasoning that turns evidence into a defensible claim."],
-      ["Methods","Which techniques will collect and analyze the evidence?","Methods are the concrete tools: archives, interviews, regression and so on."]
+      ["Ontology","What is the social world made of?","Ontology is about what exists, for example social facts, structures and meanings."],
+      ["Epistemology","How can we know about it?","Epistemology asks what our knowledge rests on."],
+      ["Methodology","What logic connects evidence to conclusions?","Methodology is the reasoning that turns evidence into a claim you can defend."],
+      ["Methods","Which techniques will collect and analyze the evidence?","Methods are the concrete tools, such as archives, interviews and regression."]
     ]},
     {id:"e4u3-l1-x5", type:"mcq", q:"Amara’s study of “democracy in Southeast Asia” counts every state that held any kind of election in a given year as a democracy. This includes states where opposition parties were banned. What is the main problem?", options:[
-      {t:"Concept stretching: “democracy” no longer separates regime types.", ok:true, why:"Right. The definition drops so many attributes that it no longer separates democracies from other regimes. Moving up Sartori’s ladder this far makes the concept cover cases that most definitions would exclude, so her findings would be about “regimes with elections”, not democracy."},
-      {t:"The ecological fallacy: she infers individual attitudes from national data.", why:"Nothing here concerns individuals. The problem is the definition of the concept."},
-      {t:"Her unit of analysis should be the dyad-year.", why:"Her question is about each country’s regime, so country-years fit. The unit is not the issue."},
-      {t:"There is no problem, because every definition of democracy is equally valid.", why:"Definitions are choices, but they can still be too thin for the claims made. Elections without competition fail most definitions."}
+      {t:"Concept stretching: “democracy” no longer separates regime types.", ok:true, why:"Amara’s definition drops so many attributes that it no longer separates democracies from other regimes. She has moved so far up Sartori’s ladder that the concept covers cases most definitions would exclude. Her findings would be about “regimes with elections”, not democracy."},
+      {t:"The ecological fallacy: she infers individual attitudes from national data.", why:"Amara’s study makes no claims about individual people. The problem is how she defines the concept."},
+      {t:"Her unit of analysis should be the dyad-year.", why:"Amara’s question is about each country’s regime, so country-years fit. The unit isn’t the problem."},
+      {t:"There is no problem, because every definition of democracy is equally valid.", why:"Researchers can choose their definitions, but a definition can still be too thin for the claims they make. Elections without competition fail most definitions of democracy."}
     ]},
-    {id:"e4u3-l1-x6", type:"number", q:"In one year, five fights between a government and a rebel group over territory caused these battle-related deaths: 20, 30, 400, 1,200 and 5,000. Using UCDP’s threshold for an armed conflict, how many of the five does UCDP record as armed conflicts that year?", answer:4, tol:0, unit:"conflicts", why:"UCDP records a state-based armed conflict from 25 battle-related deaths in a calendar year. Four (30, 400, 1,200 and 5,000) reach it; 20 does not. UCDP would class the two with 1,000 or more as “wars” and the other two as minor conflicts.", wrongs:[
-      {v:2, tol:0, why:"That uses the 1,000-death threshold, which UCDP uses for the subcategory “war” and Correlates of War uses for wars. The question asked about armed conflicts, from 25 deaths."},
-      {v:5, tol:0, why:"The fight with 20 deaths falls below UCDP’s 25-death threshold for that year."},
-      {v:3, tol:0, why:"Check the threshold again: it is 25 battle-related deaths, so the fight with 30 counts."}
+    {id:"e4u3-l1-x6", type:"number", q:"In one year, five fights between a government and a rebel group over territory caused these battle-related deaths: 20, 30, 400, 1,200 and 5,000. Using UCDP’s threshold for an armed conflict, how many of the five does UCDP record as armed conflicts that year?", answer:4, tol:0, unit:"conflicts", why:"UCDP records a state-based armed conflict from 25 battle-related deaths in a calendar year. Four of the fights (30, 400, 1,200 and 5,000) reach this number, and 20 doesn’t. UCDP would class the two with 1,000 or more as “wars” and the other two as minor conflicts.", wrongs:[
+      {v:2, tol:0, why:"You used the 1,000-death threshold. UCDP uses it for the subcategory “war”, and Correlates of War uses it for wars. The question asks about armed conflicts, which start at 25 deaths."},
+      {v:5, tol:0, why:"One of the fights had only 20 deaths, which is below UCDP’s 25-death threshold for that year."},
+      {v:3, tol:0, why:"Check the threshold again. It’s 25 battle-related deaths, so the fight with 30 counts."}
     ]},
     {id:"e4u3-l1-x7", type:"mcq", q:"Tomás wants to test the claim that pairs of democracies rarely go to war with each other. Which unit of analysis fits best?", options:[
-      {t:"Dyad-years: each pair of countries in each year.", ok:true, why:"Right. Each pair is coded for both regimes and for whether they fought. The claim is about pairs, so each observation should be a pair at a point in time."},
-      {t:"Country-years: each country in each year, coded for regime and for any war.", why:"That tests whether democracies fight less in general (the “monadic” claim), which is a different and more contested question."},
+      {t:"Dyad-years: each pair of countries in each year.", ok:true, why:"The claim is about pairs of countries, so each observation should be a pair at one point in time. Tomás can then code each pair for both regimes and for whether the two countries fought."},
+      {t:"Country-years: each country in each year, coded for regime and for any war.", why:"With country-years, Tomás would test whether democracies fight less in general (the “monadic” claim). That’s a different and more contested question."},
       {t:"Individual voters in democracies, from opinion surveys.", why:"Survey attitudes might help explain a mechanism, but they can’t show whether pairs of states fought."},
-      {t:"One detailed case study of a single war.", why:"A case can probe the mechanism, but a claim about how rarely something happens across all pairs needs many observations."}
+      {t:"One detailed case study of a single war.", why:"One case can probe the mechanism. But a claim about how rarely something happens across all pairs needs many observations."}
     ]},
     {id:"e4u3-l1-x8", type:"spot", q:"A draft proposal paragraph. Tap the sentences that show a design trap.", ask:"a design trap", parts:[
-      {t:"This research paper examines China–Japan relations.", flag:true, why:"A topic, not a question. What about the relations, when, and what is puzzling?"},
+      {t:"This research paper examines China–Japan relations.", flag:true, why:"The sentence names a topic, not a question. It should say what about the relations is puzzling, and when."},
       " ",
-      {t:"It asks why Japan’s aid program failed in Southeast Asia.", flag:true, why:"The question assumes its answer. First define “failure” and show that it happened."},
+      {t:"It asks why Japan’s aid program failed in Southeast Asia.", flag:true, why:"The question already assumes that the program failed. The author first has to define “failure” and show that it happened."},
       " ",
-      {t:"Constructivism is summarized in Chapter 2 and is not mentioned again in the analysis.", flag:true, why:"Theory as decoration: a framework that is never used to shape the question, the evidence or the analysis."},
+      {t:"Constructivism is summarized in Chapter 2 and is not mentioned again in the analysis.", flag:true, why:"The theory is only decoration here. A framework should shape the question, the evidence or the analysis, and this one is never used."},
       " ",
-      {t:"I will use official aid reports from 1977 to 2007, which are available online.", flag:false, why:"Fine. A defined source base and period, with access checked."},
+      {t:"I will use official aid reports from 1977 to 2007, which are available online.", flag:false, why:"The author names a defined set of sources and a period, and has checked that the sources are available."},
       " ",
-      {t:"The unit of analysis is the aid project.", flag:false, why:"Fine. Naming the unit is good practice."}
+      {t:"The unit of analysis is the aid project.", flag:false, why:"It’s good practice to name the unit of analysis, as this sentence does."}
     ]},
     {id:"e4u3-l1-x9", type:"explain", q:"Amara is studying ASEAN’s non-interference norm. She can’t decide whether to compare wars across many regional organizations or to read the founders’ speeches from 1967. Using Hollis and Smith’s “two stories”, explain how her research question should decide the method.", size:"3–4 sentences", hint:"One story is told from the outside, the other from the inside.", model:"Hollis and Smith argue that there are always two stories. The explaining story is told from outside, like the natural sciences: it looks for causes and patterns across many cases. So if Amara asks whether organizations with a non-interference norm see fewer wars between members, she should compare many cases, often by counting. The understanding story is told from inside: it reconstructs what actions meant to the people taking them. So if she asks what non-interference meant to ASEAN’s founders, she should read their speeches and texts in context. Neither is more scientific; the question decides.", points:["Describes the explaining story: causes and patterns across cases, seen from outside", "Describes the understanding story: what actions meant to the actors, seen from inside", "Matches a question about fewer wars to comparing many cases", "Matches a question about meaning to reading texts in context", "Says neither is more scientific: the question decides"]}
    ],
@@ -248,55 +248,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u3-l2-x1", type:"mcq", q:"Kenji is studying the 1997–98 Asian financial crisis in one country. His supervisor asks: “What is it a case of?” Which answer shows he understands the question?", options:[
-      {t:"“It’s a case of capital flight in fixed-rate economies.”", ok:true, why:"Right. A fuller answer would add: “my universe is emerging economies hit by sudden capital outflows since the 1980s.” He names the wider class (and so the universe of cases) that his findings are meant to speak to."},
-      {t:"“It’s a case of the 1997–98 crisis in this country.”", why:"That only repeats the case. The question asks which wider class of events it belongs to."},
-      {t:"“It’s a case of economics.”", why:"Far too broad to define a universe of cases or a fair test."},
-      {t:"“It isn’t a case of anything; this crisis is completely unique.”", why:"Every event is unique in detail, but a case study aims to learn something about a wider class. If it belonged to no class, there would be nothing to generalize."}
+      {t:"“It’s a case of capital flight in fixed-rate economies.”", ok:true, why:"Kenji names the wider class that his findings should speak to. A fuller answer would add: “my universe is emerging economies hit by sudden capital outflows since the 1980s.”"},
+      {t:"“It’s a case of the 1997–98 crisis in this country.”", why:"This answer only repeats the case. The supervisor wants to know which wider class of events it belongs to."},
+      {t:"“It’s a case of economics.”", why:"“Economics” is far too broad to define a universe of cases or a fair test."},
+      {t:"“It isn’t a case of anything; this crisis is completely unique.”", why:"Every event is unique in its details, but a case study tries to learn something about a wider class. If the crisis belonged to no class, there would be nothing to generalize."}
     ]},
     {id:"e4u3-l2-x2", type:"sort", q:"Is each comparison a most-similar or a most-different design?", buckets:["Most-similar","Most-different"], items:[
-      {t:"Two neighboring Pacific Island states with similar size, history and economy, which voted differently on a regional agreement.", b:0, why:"Similar on many factors, different in outcome: look for the factor that differs."},
-      {t:"A small European state, a large African state and a mid-sized Asian state, all of which created a national human rights institution in the same decade.", b:1, why:"Very different cases with a shared outcome: look for what they share."},
-      {t:"Two Southeast Asian states with similar regimes and income, one of which joined a trade agreement while the other stayed out.", b:0, why:"Holding much constant to isolate what explains the different outcome."},
-      {t:"Three very different countries on three continents that all ended their military’s role in politics in the 1990s.", b:1, why:"Diverse cases with a common outcome: the method of agreement."}
+      {t:"Two neighboring Pacific Island states with similar size, history and economy, which voted differently on a regional agreement.", b:0, why:"The two states are similar in many ways but voted differently, so you look for the factor that differs."},
+      {t:"A small European state, a large African state and a mid-sized Asian state, all of which created a national human rights institution in the same decade.", b:1, why:"The three states are very different but had the same outcome, so you look for what they share."},
+      {t:"Two Southeast Asian states with similar regimes and income, one of which joined a trade agreement while the other stayed out.", b:0, why:"The two states share many features. By holding so much constant, you can find what explains the different outcome."},
+      {t:"Three very different countries on three continents that all ended their military’s role in politics in the 1990s.", b:1, why:"The countries are very different but had the same outcome. This comparison uses the method of agreement."}
     ]},
     {id:"e4u3-l2-x3", type:"match", q:"Match each case-selection reason to the type of case.", pairs:[
-      ["It fits the general pattern well, so you can show the mechanism at work","Typical case","Typical cases are representative of the relationship you want to illustrate."],
-      ["It breaks the pattern, so you can find what the theory misses","Deviant case","Deviant cases help refine or rethink a theory."],
-      ["Conditions are so favorable that if the theory fails here, it is in trouble","Most-likely case","Failure in a most-likely case damages the theory."],
-      ["Conditions are so unfavorable that success here is strong support","Least-likely case","Success where you least expect it is strong evidence."]
+      ["It fits the general pattern well, so you can show the mechanism at work","Typical case","A typical case is a good example of the relationship you want to show."],
+      ["It breaks the pattern, so you can find what the theory misses","Deviant case","A deviant case helps you improve or rethink a theory."],
+      ["Conditions are so favorable that if the theory fails here, it is in trouble","Most-likely case","If a theory fails in a most-likely case, the theory is damaged."],
+      ["Conditions are so unfavorable that success here is strong support","Least-likely case","When a theory works where you’d least expect it to, that’s strong evidence for it."]
     ]},
     {id:"e4u3-l2-x4", type:"mcq", q:"Priya wants to know what makes states acquire nuclear weapons. She studies only the nine states that have them and finds that all nine had a powerful rival. What is the main problem with concluding that rivalry causes proliferation?", options:[
-      {t:"She selected on the dependent variable.", ok:true, why:"Right. Without states that had rivals and didn’t build weapons, she can’t tell whether rivalry makes a difference. Many states with powerful rivals never built nuclear weapons. Only a comparison that includes them can show whether rivalry raises the chances."},
-      {t:"Nine cases is too few for any kind of study.", why:"Nine cases can support useful small-N work. The problem is which cases she chose, not how many."},
+      {t:"She selected on the dependent variable.", ok:true, why:"Many states with powerful rivals never built nuclear weapons. Priya can only see whether rivalry raises the chances if she compares states that have the weapons with states that don’t."},
+      {t:"Nine cases is too few for any kind of study.", why:"Nine cases can be enough for useful small-N work. The problem is which cases she chose, not how many."},
       {t:"She should have chosen a most-different design instead.", why:"Her cases already differ a lot. The problem is that the outcome doesn’t vary at all."},
-      {t:"There is no problem; a factor shared by every case must be the cause.", why:"A factor can be shared by every case simply because it is common everywhere. You need cases without the outcome to know."}
+      {t:"There is no problem; a factor shared by every case must be the cause.", why:"Every case can share a factor just because that factor is common everywhere. To find out, you need cases without the outcome too."}
     ]},
     {id:"e4u3-l2-x5", type:"sort", q:"Explanation A says a leader ordered a strike to distract voters from a scandal. Which test is each piece of evidence?", buckets:["Hoop","Smoking gun","Straw in the wind","Doubly decisive"], items:[
-      {t:"Records show the leader knew of the scandal before giving the order (A requires this, but she would have known anyway).", b:0, why:"Necessary for A but not unique to it: passing keeps A alive; failing would have ruled it out."},
-      {t:"A diary entry that night: “This will take the papers off the scandal.” (Leaders rarely write such things.)", b:1, why:"Strongly points to A if found, but its absence wouldn’t rule A out."},
-      {t:"The leader’s approval rating rose after the strike.", b:2, why:"Consistent with A, but also with a genuine security threat. Weak either way."},
-      {t:"A full recording of the meeting in which she rejects the military’s threat assessment and orders the strike only to change the headlines.", b:3, why:"If authentic, it confirms A and rules out the security-threat rival at once."},
-      {t:"The scandal turns out to have broken only after the order was given.", b:0, why:"A required prior knowledge. This fails the hoop, so A is eliminated."}
+      {t:"Records show the leader knew of the scandal before giving the order (A requires this, but she would have known anyway).", b:0, why:"Explanation A needs this evidence, but the evidence isn’t unique to A. Passing the test keeps A alive, and failing would have ruled it out."},
+      {t:"A diary entry that night: “This will take the papers off the scandal.” (Leaders rarely write such things.)", b:1, why:"A diary entry like this points strongly to A. If nobody had found it, A could still be true."},
+      {t:"The leader’s approval rating rose after the strike.", b:2, why:"The higher approval rating fits A, but it would also fit a genuine security threat. The evidence is weak either way."},
+      {t:"A full recording of the meeting in which she rejects the military’s threat assessment and orders the strike only to change the headlines.", b:3, why:"If the recording is authentic, it confirms A and rules out the rival explanation about security at the same time."},
+      {t:"The scandal turns out to have broken only after the order was given.", b:0, why:"Explanation A requires that the leader knew about the scandal first. She couldn’t have known, so A fails the hoop test and is eliminated."}
     ]},
     {id:"e4u3-l2-x6", type:"order", q:"Put the steps of a process-tracing study in a sensible order.", items:[
-      {t:"State the outcome to be explained and what it is a case of.", why:"First define what you are explaining and the wider class."},
-      {t:"Set out the main explanation and at least one rival, each as a chain of steps.", why:"Without rivals, every fact can be made to fit one story."},
-      {t:"Write down what evidence each explanation predicts, and how certain and unique it is.", why:"Deciding what counts before looking guards against reading evidence to fit."},
-      {t:"Collect the evidence: documents, interviews, records.", why:"Now you know what to look for and where."},
-      {t:"Apply the tests and weigh what passes and fails for each explanation.", why:"Hoops can eliminate; smoking guns can confirm."},
-      {t:"State the conclusion, its scope conditions and the remaining uncertainty.", why:"Honest conclusions say where they hold and what could still change them."}
+      {t:"State the outcome to be explained and what it is a case of.", why:"First define what you’re explaining and which wider class it belongs to."},
+      {t:"Set out the main explanation and at least one rival, each as a chain of steps.", why:"If you have no rival explanation, you can make every fact fit one story."},
+      {t:"Write down what evidence each explanation predicts, and how certain and unique it is.", why:"If you decide in advance what counts as evidence, you’re less likely to read it in a way that fits your story."},
+      {t:"Collect the evidence: documents, interviews, records.", why:"By now, you know what to look for and where."},
+      {t:"Apply the tests and weigh what passes and fails for each explanation.", why:"A failed hoop test can eliminate an explanation, and a smoking gun can confirm one."},
+      {t:"State the conclusion, its scope conditions and the remaining uncertainty.", why:"A good conclusion says where it holds and what could still change it."}
     ]},
     {id:"e4u3-l2-x7", type:"mcq", q:"Which counterfactual best follows the minimal-rewrite rule?", options:[
-      {t:"If the ceasefire proposal had been delivered one day earlier, before the offensive began, fighting might have stopped sooner.", ok:true, why:"Right. It changes one small, plausible thing and keeps the rest of history intact, so its consequences can be reasoned about."},
+      {t:"If the ceasefire proposal had been delivered one day earlier, before the offensive began, fighting might have stopped sooner.", ok:true, why:"This changes one small, plausible thing and keeps the rest of history as it was, so you can reason about what would have followed."},
       {t:"If the region had never been colonized, the war would never have happened.", why:"This rewrites centuries of history, so almost anything could follow. It can’t test a specific causal claim."},
-      {t:"If both countries had been run by the same government, they would not have fought.", why:"A huge, implausible change: it removes the very thing being studied."},
-      {t:"If nuclear weapons had been invented in 1800, the nineteenth century would have been peaceful.", why:"A massive rewrite with countless knock-on changes, so nothing follows clearly."}
+      {t:"If both countries had been run by the same government, they would not have fought.", why:"This change is huge and implausible. It even removes the thing you want to study, a war between two countries."},
+      {t:"If nuclear weapons had been invented in 1800, the nineteenth century would have been peaceful.", why:"This change would alter countless other things in history, so you can’t say clearly what would follow."}
     ]},
     {id:"e4u3-l2-x8", type:"mcq", q:"Lucía compares two states: one joined a regional organization, one did not. They differ in regime type, income, language, alliances and geography. She concludes that regime type explains the difference. What is the main weakness?", options:[
-      {t:"Any other difference could explain the outcome.", ok:true, why:"Right. Her two cases differ in many ways, and any of those differences could explain the outcome just as well. This is Lijphart’s “many variables, small N” problem. She needs cases that hold more constant, more cases, or within-case process tracing."},
-      {t:"She should have chosen two cases with the same outcome.", why:"A same-outcome design uses the method of agreement, which has its own limits. The weakness here is the number of rival differences."},
-      {t:"Regime type can never explain foreign policy.", why:"It may well matter. The problem is that her design can’t separate it from the other differences."},
-      {t:"Two cases are never enough for any research.", why:"Paired comparisons can be powerful when the cases are well matched or combined with process tracing."}
+      {t:"Any other difference could explain the outcome.", ok:true, why:"Any of the other differences could explain the outcome just as well as regime type. Lijphart called this the “many variables, small N” problem. Lucía needs cases that hold more constant, more cases, or within-case process tracing."},
+      {t:"She should have chosen two cases with the same outcome.", why:"With the same outcome in both cases, she’d be using the method of agreement, which has its own limits. Her weakness is the number of rival differences."},
+      {t:"Regime type can never explain foreign policy.", why:"Regime type may well matter. The problem is that her design can’t separate it from the other differences."},
+      {t:"Two cases are never enough for any research.", why:"A comparison of two cases can be powerful when they’re well matched or combined with process tracing."}
     ]},
     {id:"e4u3-l2-x9", type:"explain", q:"Explain why a single case study can’t tell you how common something is, but can still test a theory hard. Use the idea of a least-likely or most-likely case.", size:"3–4 sentences", hint:"What does a case generalize to: a population, or a theory?", model:"A case study is an intensive study of one unit, meant to tell us about a wider class of similar units. Because it is one case chosen on purpose, not a random sample, it can’t show how often something happens across that class. Its conclusions generalize to theory, within stated scope conditions, not statistically to a population. But a well-chosen case can test a theory hard. In a least-likely case the theory should struggle, so if it still works there, that is strong support. In a most-likely case it should certainly work, so failure there damages it.", points:["Says one case is not a sample, so it can’t show how common something is", "Says case conclusions generalize to theory, within scope conditions", "Explains a least-likely case: success there is strong support", "Explains a most-likely case: failure there damages the theory"]}
    ],
@@ -393,50 +393,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u3-l3-x1", type:"sort", q:"Does each project mainly use content analysis or discourse analysis?", buckets:["Content analysis","Discourse analysis"], items:[
-      {t:"Count how often each G20 communiqué from 2008 to 2024 mentions “climate”, using a codebook and two coders.", b:0, why:"Systematic, repeatable counting of manifest content."},
-      {t:"Show how official speeches made a military intervention seem natural by describing the target country as “chaotic” and the intervener as “responsible”.", b:1, why:"It asks how language produces meanings that make a policy thinkable."},
-      {t:"Measure the share of UN Security Council resolutions per decade that refer to human rights.", b:0, why:"Counting a defined feature across a defined set of texts."},
-      {t:"Trace how a country’s defense white papers built an identity of the nation as a “peace-loving middle power” against a threatening Other.", b:1, why:"Identity construction through Self and Other is classic discourse analysis."},
-      {t:"Use a topic model on 10,000 General Debate speeches to see which topics rose and fell.", b:0, why:"Computer-assisted counting of patterns is text-as-data content analysis."}
+      {t:"Count how often each G20 communiqué from 2008 to 2024 mentions “climate”, using a codebook and two coders.", b:0, why:"The project counts manifest content in a systematic way that others can repeat, so it’s content analysis."},
+      {t:"Show how official speeches made a military intervention seem natural by describing the target country as “chaotic” and the intervener as “responsible”.", b:1, why:"The project asks how language creates meanings that make a policy thinkable, so it’s discourse analysis."},
+      {t:"Measure the share of UN Security Council resolutions per decade that refer to human rights.", b:0, why:"When you count one defined feature across a defined set of texts, you’re doing content analysis."},
+      {t:"Trace how a country’s defense white papers built an identity of the nation as a “peace-loving middle power” against a threatening Other.", b:1, why:"The project looks at how a nation builds its identity through Self and Other. This is classic discourse analysis."},
+      {t:"Use a topic model on 10,000 General Debate speeches to see which topics rose and fell.", b:0, why:"The computer counts patterns in the speeches. This text-as-data approach is a form of content analysis."}
     ]},
     {id:"e4u3-l3-x2", type:"match", q:"Match each observation about a speech to Doty’s tool.", pairs:[
-      ["The speech calls the protesters “misguided” and “manipulated”","Predication","Predication is the qualities a text attaches to a subject."],
-      ["It takes for granted that the region cannot manage its own security, without arguing for it","Presupposition","Presupposition is the background a text treats as already true."],
+      ["The speech calls the protesters “misguided” and “manipulated”","Predication","Predication means the qualities that a text attaches to a subject."],
+      ["It takes for granted that the region cannot manage its own security, without arguing for it","Presupposition","Presupposition means the background that a text treats as already true."],
       ["It describes one ally as a “younger sibling” to be guided by the speaker’s country","Subject positioning","Subject positioning places subjects in relation to each other."]
     ]},
-    {id:"e4u3-l3-x3", type:"number", q:"Two coders independently code 50 UN speeches for whether each frames migration as a security issue. They agree on 42 speeches. What is their simple percentage agreement?", answer:84, tol:0.5, unit:"%", why:"42 ÷ 50 = 0.84, so 84%. Remember that simple agreement overstates reliability, because some agreement happens by chance; Krippendorff’s alpha corrects for that and will be lower.", wrongs:[
-      {v:16, tol:0.5, why:"That is the disagreement rate (8 ÷ 50). The question asked for agreement."},
-      {v:42, tol:0.5, why:"42 is the number of speeches they agreed on, not the percentage. Divide by 50."},
+    {id:"e4u3-l3-x3", type:"number", q:"Two coders independently code 50 UN speeches for whether each frames migration as a security issue. They agree on 42 speeches. What is their simple percentage agreement?", answer:84, tol:0.5, unit:"%", why:"42 ÷ 50 = 0.84, so 84%. Some of this agreement happens by chance, so simple agreement makes the coding look more reliable than it is. Krippendorff’s alpha corrects for that and will be lower.", wrongs:[
+      {v:16, tol:0.5, why:"You found the disagreement rate (8 ÷ 50). The question asks for agreement."},
+      {v:42, tol:0.5, why:"42 is the number of speeches they agreed on, not the percentage. Divide it by 50."},
       {v:8, tol:0.5, why:"8 is the number of speeches they disagreed on."}
     ]},
     {id:"e4u3-l3-x4", type:"spot", q:"A student’s paragraph about an archival find. Tap the claims that a careful historian would question.", ask:"questionable", parts:[
-      {t:"A 1965 cable from the ambassador reports that the foreign minister “fully supported” the plan.", flag:false, why:"Fine as a description of what the cable says."},
+      {t:"A 1965 cable from the ambassador reports that the foreign minister “fully supported” the plan.", flag:false, why:"The sentence only describes what the cable says, so there’s no problem with it."},
       " ",
-      {t:"This proves that the foreign minister fully supported the plan.", flag:true, why:"The cable shows what the ambassador reported, perhaps to please his own government. It needs other sources, such as the minister’s side, to establish what he really thought."},
+      {t:"This proves that the foreign minister fully supported the plan.", flag:true, why:"The cable shows what the ambassador reported, perhaps to please his own government. To find out what the minister really thought, the student needs other sources, such as the minister’s own records."},
       " ",
-      {t:"I found no record of objections in the file, so nobody objected.", flag:true, why:"An archival silence is not proof of absence. Objections may have been oral, filed elsewhere, destroyed or still classified."},
+      {t:"I found no record of objections in the file, so nobody objected.", flag:true, why:"When an archive is silent, that isn’t proof that nothing happened. People may have objected out loud, or the record may be filed elsewhere, destroyed or still classified."},
       " ",
-      {t:"I compared the cable with the minister’s own ministry records, which are open for the same year.", flag:false, why:"Fine. Multi-archival comparison is exactly the right move."},
+      {t:"I compared the cable with the minister’s own ministry records, which are open for the same year.", flag:false, why:"The student compared records from two archives, which is good practice for a historian."},
       " ",
-      {t:"Because the document was once secret, it must be more truthful than public statements.", flag:true, why:"Secret documents can also be strategic, mistaken or self-serving. Secrecy changes the audience, not the need for source criticism."}
+      {t:"Because the document was once secret, it must be more truthful than public statements.", flag:true, why:"Secret documents can also be strategic, mistaken or self-serving. They were written for a different audience, but they still need source criticism."}
     ]},
     {id:"e4u3-l3-x5", type:"mcq", q:"Sione attended a regional security workshop held under the Chatham House Rule. Which sentence can he put in his research paper?", options:[
-      {t:"“At a closed workshop in 2025, one participant argued that the agreement would not survive a change of government.”", ok:true, why:"Right. He may use the information, but must not reveal the identity or affiliation of the speaker."},
-      {t:"“A senior official from the foreign ministry of the host country argued that…”", why:"That reveals the speaker’s affiliation, which the Rule forbids."},
-      {t:"“Ambassador K. Tanaka argued that…”", why:"Naming the speaker breaks the Rule."},
-      {t:"Nothing at all: the Rule forbids using anything said at the meeting.", why:"The Rule explicitly allows participants to use the information they receive; it protects identities."}
+      {t:"“At a closed workshop in 2025, one participant argued that the agreement would not survive a change of government.”", ok:true, why:"Sione may use the information, but he mustn’t reveal who the speaker was or where they work, and this sentence doesn’t."},
+      {t:"“A senior official from the foreign ministry of the host country argued that…”", why:"This sentence reveals where the speaker works, and the Rule forbids that."},
+      {t:"“Ambassador K. Tanaka argued that…”", why:"This sentence names the speaker, so it breaks the Rule."},
+      {t:"Nothing at all: the Rule forbids using anything said at the meeting.", why:"The Rule explicitly allows participants to use the information they receive. It protects people’s identities."}
     ]},
     {id:"e4u3-l3-x6", type:"mcq", q:"Mei is studying how a 2015 regional trade deal was negotiated. Why is purposive and snowball sampling of interviewees appropriate here?", options:[
-      {t:"Because she needs particular insiders, who can name others.", ok:true, why:"Right. She needs the specific people who took part, and each can point her to others who were in the room. For process tracing she needs well-placed informants, not a representative sample of the population."},
+      {t:"Because she needs particular insiders, who can name others.", ok:true, why:"Mei needs the specific people who took part, and each of them can tell her who else was in the room. For process tracing, she needs well-placed informants, not a representative sample of the population."},
       {t:"Because random samples are never used in political science.", why:"Random samples are common in surveys. They just don’t fit a question about what a few dozen negotiators did."},
-      {t:"Because snowball samples are always unbiased.", why:"Snowball samples can be biased toward one network. She should aim to include people from every delegation and side."},
-      {t:"Because she only needs to interview one person.", why:"One account is rarely enough. She should cross-check several accounts against documents."}
+      {t:"Because snowball samples are always unbiased.", why:"Snowball samples can be biased toward one network. Mei should try to include people from every delegation and side."},
+      {t:"Because she only needs to interview one person.", why:"One account is rarely enough. Mei should check several accounts against each other and against documents."}
     ]},
     {id:"e4u3-l3-x7", type:"mcq", q:"Oluwaseun, a national of one of the countries in his study, finds that officials of a neighboring country give him only the official line. What is the most useful reflexive response?", options:[
-      {t:"Note how his nationality may shape answers, and report it openly.", ok:true, why:"Right. He should record this in his notes, look for other sources and discuss it in his methods section. Reflexivity means noticing how your position shapes the data, adjusting the design where possible, and being transparent about it."},
-      {t:"Hide his nationality from interviewees.", why:"Deceiving participants raises serious ethical problems and could put him at risk."},
-      {t:"Drop the interviews because they are biased.", why:"All interviews are shaped by context. The official line is itself data about what officials want to present."},
-      {t:"Ignore it, because a good researcher’s identity never affects the research.", why:"Positionality affects access and answers in every project. Ignoring it hides a limitation from readers."}
+      {t:"Note how his nationality may shape answers, and report it openly.", ok:true, why:"Oluwaseun should also look for other sources and discuss this in his methods section. Reflexivity means noticing how your position shapes the data, adjusting the design where you can, and being open about it."},
+      {t:"Hide his nationality from interviewees.", why:"Deceiving participants raises serious ethical problems and could put Oluwaseun at risk."},
+      {t:"Drop the interviews because they are biased.", why:"Context shapes every interview. The official line is data too, because it shows what officials want to present."},
+      {t:"Ignore it, because a good researcher’s identity never affects the research.", why:"A researcher’s position affects access and answers in every project. If Oluwaseun ignores it, he hides a limitation from his readers."}
     ]},
     {id:"e4u3-l3-x8", type:"explain", q:"Two students study the same UN speeches on climate change. One uses content analysis, the other discourse analysis. Explain how their questions and methods differ, and how each can show readers that the result isn’t just personal opinion.", size:"3–5 sentences", hint:"One counts what is in the texts; the other asks what the texts make thinkable.", model:"Content analysis, in Krippendorff’s definition, makes replicable inferences from texts. The first student defines the texts and the unit, writes a codebook and counts categories. One example is whether a speech frames climate change as a security threat. A second coder checks intercoder reliability, using a measure such as Krippendorff’s alpha. Discourse analysis treats language as action and asks what a text makes natural or thinkable. It uses tools such as predication, presupposition and subject positioning. The second student shows the reading isn’t just opinion. She reads widely, quotes generously, shows passages that don’t fit and says how the texts were chosen.", points:["Describes content analysis as coding and counting with a codebook", "Mentions the reliability check with a second coder", "Describes discourse analysis as asking what texts make natural or thinkable", "Names at least one of Doty’s tools", "Says how a discourse analyst makes the reading convincing"]}
    ],
@@ -528,58 +528,58 @@ ICA.addUnit({
    try:[
     {id:"e4u3-l4-x1", type:"match", q:"Match each research need to the dataset that best fits it.", pairs:[
       ["Count state-based armed conflicts each year since 1946, from 25 battle-related deaths","UCDP","UCDP’s armed conflict data start in 1946 and use the 25-death threshold."],
-      ["Compare countries’ material capabilities since 1816 with a composite power score","Correlates of War (National Material Capabilities)","The NMC data give six indicators and the CINC score from 1816."],
+      ["Compare countries’ material capabilities since 1816 with a composite power score","Correlates of War (National Material Capabilities)","The NMC data give six indicators and the CINC score, and they start in 1816."],
       ["Track changes in electoral and liberal democracy since the nineteenth century","V-Dem","V-Dem’s indicators run from 1789 to 2025."],
       ["Find which products a country exports to which partners","UN Comtrade","Comtrade records trade by product and partner country."],
       ["Compare military spending as a share of GDP since 1949","SIPRI Military Expenditure Database","SIPRI’s spending data cover 1949–2025."]
     ]},
     {id:"e4u3-l4-x2", type:"mcq", q:"Hana wants to publish a cleaned version of a dataset alongside her research paper so others can check her work. For which dataset do the maintainer’s terms say she needs written permission before passing the data on?", options:[
-      {t:"Correlates of War", ok:true, why:"Right. COW’s terms forbid passing the data to third parties without written permission from the COW director and the data host, and rule out commercial use."},
-      {t:"UCDP", why:"UCDP data are licensed CC BY 4.0: she may redistribute them if she cites the listed publications."},
-      {t:"V-Dem", why:"V-Dem is CC BY-SA 4.0: she may share an adapted version with attribution, under the same license."},
-      {t:"World Development Indicators", why:"WDI is CC BY 4.0: sharing with attribution is allowed."}
+      {t:"Correlates of War", ok:true, why:"COW’s terms don’t allow anyone to pass the data to third parties without written permission from the COW director and the data host. They also rule out commercial use."},
+      {t:"UCDP", why:"UCDP data are licensed CC BY 4.0, so Hana may pass them on if she cites the listed publications."},
+      {t:"V-Dem", why:"V-Dem is CC BY-SA 4.0, so Hana may share an adapted version if she credits it and uses the same license."},
+      {t:"World Development Indicators", why:"WDI is CC BY 4.0, so Hana may share it if she credits the source."}
     ]},
     {id:"e4u3-l4-x3", type:"sort", q:"Each claim is followed by a critic’s objection. Which problem is the critic pointing to?", buckets:["Confounding","Reverse causality","Selection bias"], items:[
-      {t:"“Opening embassies abroad makes a country richer.” Critic: “It’s the other way round: richer countries can afford to open more embassies.”", b:1, why:"The critic says the arrow runs from wealth to embassies, the reverse of the claim."},
-      {t:"“Peace agreements reached with UN mediation last: almost every agreement in our study is still in force.” Critic: “The study collected only agreements still in force today, so the ones that collapsed are missing.”", b:2, why:"The cases in the data were filtered by the outcome itself (survival), so the sample can’t show how often agreements fail."},
-      {t:"“Democracy keeps pairs of countries at peace.” Critic: “Wealth and shared economic interests could make countries both democratic and peaceful toward each other.”", b:0, why:"A third factor that drives both democracy and peace is a confounder."},
-      {t:"“Sanctions usually work: in most cases in the study, the target gave in.” Critic: “The cases were collected from front-page news, and the press mostly covered sanctions that ended in a dramatic climbdown.”", b:2, why:"How the cases got into the data is linked to the outcome, so the sample over-represents successes."},
-      {t:"“Trade causes peace.” Critic: “Fighting cuts trade, so peaceful pairs trade more.”", b:1, why:"The critic says conflict shapes trade, the reverse direction, as Keshk, Reuveny and Pollins argued."},
-      {t:"“Alliances cause higher military spending.” Critic: “A shared threat makes states both form alliances and spend more.”", b:0, why:"The threat is a third factor behind both."}
+      {t:"“Opening embassies abroad makes a country richer.” Critic: “It’s the other way round: richer countries can afford to open more embassies.”", b:1, why:"The critic turns the claim around: wealth leads to more embassies, not the other way."},
+      {t:"“Peace agreements reached with UN mediation last: almost every agreement in our study is still in force.” Critic: “The study collected only agreements still in force today, so the ones that collapsed are missing.”", b:2, why:"The study only includes agreements that survived, so it can’t show how often agreements fail."},
+      {t:"“Democracy keeps pairs of countries at peace.” Critic: “Wealth and shared economic interests could make countries both democratic and peaceful toward each other.”", b:0, why:"The critic names a third factor, wealth and shared interests, that could lead to both democracy and peace. A factor like this is a confounder."},
+      {t:"“Sanctions usually work: in most cases in the study, the target gave in.” Critic: “The cases were collected from front-page news, and the press mostly covered sanctions that ended in a dramatic climbdown.”", b:2, why:"Dramatic successes were more likely to reach the front page, so the sample has too many of them."},
+      {t:"“Trade causes peace.” Critic: “Fighting cuts trade, so peaceful pairs trade more.”", b:1, why:"The critic says that conflict affects trade, which is the reverse direction. Keshk, Reuveny and Pollins argued this too."},
+      {t:"“Alliances cause higher military spending.” Critic: “A shared threat makes states both form alliances and spend more.”", b:0, why:"The shared threat is a third factor that could cause both the alliances and the spending."}
     ]},
     {id:"e4u3-l4-x4", type:"mcq", q:"A regression of dyad-years finds a negative, statistically significant coefficient on “both countries are members of the same regional organization”, holding distance, trade and regime type constant. Which reading is most accurate?", options:[
-      {t:"An adjusted association, not proof that membership causes peace.", ok:true, why:"Right. In these data, pairs in the same organization had a lower estimated chance of conflict on average, among pairs alike on the measured controls. That alone doesn’t show that membership caused the lower risk. Unmeasured factors, or peaceful pairs being more likely to join together, could explain it."},
-      {t:"Joining a regional organization causes peace between any two members.", why:"A regression on observational data can’t establish cause on its own, and an average says nothing certain about any particular pair."},
-      {t:"Because the result is significant, the effect must be large.", why:"Significance concerns uncertainty, not size. Check the coefficient and its practical meaning."},
-      {t:"The controls guarantee that nothing else could explain the result.", why:"Controls only hold constant what was measured. Omitted factors can still bias the estimate."}
+      {t:"An adjusted association, not proof that membership causes peace.", ok:true, why:"In these data, pairs in the same organization had a lower estimated chance of conflict on average, among pairs alike on the measured controls. Unmeasured factors could still explain it, or peaceful pairs may be more likely to join together."},
+      {t:"Joining a regional organization causes peace between any two members.", why:"A regression on observational data can’t establish a cause on its own. An average also says nothing certain about any particular pair."},
+      {t:"Because the result is significant, the effect must be large.", why:"Significance is about uncertainty, not size. Check the coefficient and what it means in practice."},
+      {t:"The controls guarantee that nothing else could explain the result.", why:"Controls only hold constant what was measured. Factors that were left out can still bias the estimate."}
     ]},
     {id:"e4u3-l4-x5", type:"spot", q:"A practice news paragraph about a study. Tap the sentences that overstate what the evidence shows.", ask:"overstated", parts:[
-      {t:"Researchers analyzed data on 150 countries from 1990 to 2020.", flag:false, why:"Fine. A description of the data."},
+      {t:"Researchers analyzed data on 150 countries from 1990 to 2020.", flag:false, why:"This sentence only describes the data, so it doesn’t overstate anything."},
       " ",
-      {t:"They found that countries with more women in parliament spent less on the military, holding income and region constant.", flag:false, why:"Fine, as long as it is reported as an adjusted association."},
+      {t:"They found that countries with more women in parliament spent less on the military, holding income and region constant.", flag:false, why:"The sentence reports an adjusted association and doesn’t claim a cause, so it’s fine."},
       " ",
-      {t:"This proves that electing more women would cut any country’s military budget.", flag:true, why:"An average association in observational data doesn’t prove cause, and it can’t say what would happen in any particular country."},
+      {t:"This proves that electing more women would cut any country’s military budget.", flag:true, why:"An average association in observational data doesn’t prove a cause. It also can’t say what would happen in any particular country."},
       " ",
-      {t:"The result was statistically significant, so the effect is huge.", flag:true, why:"Significance is about uncertainty, not size. A tiny effect can be significant in a large dataset."},
+      {t:"The result was statistically significant, so the effect is huge.", flag:true, why:"Significance is about uncertainty, not size. In a large dataset, even a tiny effect can be significant."},
       " ",
-      {t:"The authors note that countries with lower threat levels may both elect more women and spend less on defense.", flag:false, why:"Fine. That is a responsible note about possible confounding."}
+      {t:"The authors note that countries with lower threat levels may both elect more women and spend less on defense.", flag:false, why:"The authors point out a possible confounder, which is a responsible thing to do."}
     ]},
-    {id:"e4u3-l4-x6", type:"number", q:"Country A reports exports of 120 million US dollars to Country B. Country B reports imports of 132 million from Country A for the same year. By what percentage is B’s import figure higher than A’s export figure?", answer:10, tol:0.2, unit:"%", why:"(132 − 120) ÷ 120 = 12 ÷ 120 = 0.10, so 10%. Gaps like this are normal in mirror statistics: imports usually include freight and insurance (CIF) while exports don’t (FOB), and timing and product codes can differ.", wrongs:[
-      {v:9.1, tol:0.2, why:"That divides the gap by 132 (B’s figure). The question asks how much higher B’s figure is than A’s, so divide by A’s 120."},
+    {id:"e4u3-l4-x6", type:"number", q:"Country A reports exports of 120 million US dollars to Country B. Country B reports imports of 132 million from Country A for the same year. By what percentage is B’s import figure higher than A’s export figure?", answer:10, tol:0.2, unit:"%", why:"(132 − 120) ÷ 120 = 12 ÷ 120 = 0.10, so 10%. Gaps like this are normal in mirror statistics. Imports usually include freight and insurance (CIF) and exports don’t (FOB), and timing and product codes can differ.", wrongs:[
+      {v:9.1, tol:0.2, why:"You divided the gap by 132 (B’s figure). The question asks how much higher B’s figure is than A’s, so divide by A’s 120."},
       {v:12, tol:0.2, why:"12 is the gap in millions of dollars, not the percentage."},
-      {v:110, tol:0.5, why:"That is B’s figure as a percentage of A’s (132 ÷ 120 × 100). The question asked how much higher, which is 10%."}
+      {v:110, tol:0.5, why:"You found B’s figure as a percentage of A’s (132 ÷ 120 × 100). The question asks how much higher it is, which is 10%."}
     ]},
     {id:"e4u3-l4-x7", type:"mcq", q:"In a nested analysis, Dmitri’s regression of 2,000 country-years fits well. He now wants to check that the proposed mechanism really operates inside countries. Which case should he study?", options:[
-      {t:"A case close to the regression line, where the model predicts well.", ok:true, why:"Right. Lieberman recommends on-the-line cases for model-testing: if the mechanism isn’t visible even where the model fits, that is a warning sign."},
-      {t:"The case furthest from the line.", why:"Off-the-line cases help build or repair a model that fits poorly. For testing a well-fitting model’s mechanism, choose on-the-line cases."},
-      {t:"Any case chosen because it is in the news this year.", why:"Convenience isn’t a reason. In nested analysis the large-N results guide the choice."},
-      {t:"No case: a good regression makes case studies unnecessary.", why:"A regression can’t show the mechanism inside a case, which is exactly what the case study adds."}
+      {t:"A case close to the regression line, where the model predicts well.", ok:true, why:"Lieberman recommends on-the-line cases for testing a model. If Dmitri can’t see the mechanism even where the model fits, that’s a warning sign."},
+      {t:"The case furthest from the line.", why:"Off-the-line cases help you build or repair a model that fits poorly. Dmitri’s model fits well, and he wants to test its mechanism."},
+      {t:"Any case chosen because it is in the news this year.", why:"Being in the news isn’t a good reason to choose a case. In nested analysis, the large-N results guide the choice."},
+      {t:"No case: a good regression makes case studies unnecessary.", why:"A regression can’t show the mechanism inside a case, so Dmitri still needs a case study for that."}
     ]},
     {id:"e4u3-l4-x8", type:"mcq", q:"A regional organization admitted three new members in one year. Ana wants to know whether membership increased their trade with existing members. Which design gives the most convincing causal estimate?", options:[
-      {t:"Difference-in-differences: compare members’ and similar non-members’ changes.", ok:true, why:"Right. Compare how trade changed for the new members before and after joining with how it changed, over the same years, for similar non-members. Comparing changes in both groups removes stable differences between them and shared trends, as long as the two groups would otherwise have moved in parallel."},
-      {t:"Compare the new members’ trade after joining with all non-members’ trade in the same year.", why:"Members and non-members may have differed long before joining. A single after-only comparison can’t separate membership from those differences."},
-      {t:"Look only at whether the new members’ trade rose after joining.", why:"Trade might have risen anyway, because of a global boom. Without a comparison group, you can’t tell."},
-      {t:"Ask officials whether membership increased trade.", why:"Interviews can reveal mechanisms, but officials’ impressions are not an estimate of the effect."}
+      {t:"Difference-in-differences: compare members’ and similar non-members’ changes.", ok:true, why:"Ana compares how trade changed for the new members with how it changed for similar non-members over the same years. This removes stable differences between the groups and trends they share, as long as the two groups would otherwise have moved in parallel."},
+      {t:"Compare the new members’ trade after joining with all non-members’ trade in the same year.", why:"Members and non-members may have been different long before anyone joined. If Ana only compares them afterward, she can’t separate membership from those differences."},
+      {t:"Look only at whether the new members’ trade rose after joining.", why:"Trade might have risen anyway, for example because of a global boom. Without a comparison group, Ana can’t tell."},
+      {t:"Ask officials whether membership increased trade.", why:"Interviews can reveal mechanisms, but officials’ impressions aren’t an estimate of the effect."}
     ]},
     {id:"e4u3-l4-x9", type:"explain", q:"Suppose a study finds that pairs of countries that trade a lot with each other fight less. Explain two reasons why this correlation alone doesn’t show that trade causes peace.", size:"3–4 sentences", hint:"Which way could the arrow run? Could something else cause both?", model:"First, reverse causality: the arrow may run the other way. Keshk, Reuveny and Pollins found the effect running mainly from conflict to trade, because fighting cuts trade, although Hegre, Oneal and Russett found that trade promotes peace too. Second, confounding: a third factor might cause both. Shared economic development or interests could make two countries trade more and fight less; Gartzke made a similar argument about the democratic peace. Leaving such a factor out produces omitted-variable bias. Researchers group these problems as endogeneity, so you need a design that deals with them before reading the link as a cause.", points:["Explains reverse causality: conflict may reduce trade", "Explains confounding: a third factor may cause both", "Names omitted-variable bias or endogeneity", "Gives evidence from the trade–peace debate, attributed to its authors", "Concludes that a design, not a correlation alone, is needed to claim a cause"]}
    ],
@@ -683,59 +683,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u3-l5-x1", type:"sort", q:"What kind of gap does each sentence from a practice literature review identify?", buckets:["Empirical","Theoretical","Methodological"], items:[
-      {t:"Studies of maritime disputes have focused on the South China Sea; disputes among Pacific Island states remain almost unstudied.", b:0, why:"A region or set of cases not yet studied is an empirical gap."},
-      {t:"Realist and constructivist explanations of the alliance have each been argued, but never tested against each other on the same evidence.", b:1, why:"A missing test between theories is a theoretical gap."},
-      {t:"Every study of the policy so far relies on official speeches; none uses archival records or interviews.", b:2, why:"Reliance on one kind of evidence is a methodological gap."},
-      {t:"No study has examined how the norm spread after 2015.", b:0, why:"A period not yet covered is an empirical gap."},
-      {t:"The literature measures influence only through votes; no study uses network data on who talks to whom.", b:2, why:"A gap in how something is measured or studied is methodological."}
+      {t:"Studies of maritime disputes have focused on the South China Sea; disputes among Pacific Island states remain almost unstudied.", b:0, why:"Hardly anyone has studied the Pacific Island disputes yet, so the gap is empirical."},
+      {t:"Realist and constructivist explanations of the alliance have each been argued, but never tested against each other on the same evidence.", b:1, why:"The two theories haven’t been tested against each other, so the gap is theoretical."},
+      {t:"Every study of the policy so far relies on official speeches; none uses archival records or interviews.", b:2, why:"All the studies rely on one kind of evidence, so the gap is methodological."},
+      {t:"No study has examined how the norm spread after 2015.", b:0, why:"Nobody has covered this period yet, so the gap is empirical."},
+      {t:"The literature measures influence only through votes; no study uses network data on who talks to whom.", b:2, why:"The gap is about how influence is measured, so it’s methodological."}
     ]},
     {id:"e4u3-l5-x2", type:"order", q:"Put the parts of an IR research proposal in the usual order.", items:[
-      {t:"Puzzle and research question", why:"Everything else follows from the question."},
-      {t:"Literature review and gap", why:"Shows what is known and what your project adds."},
-      {t:"Theoretical framework and expectations", why:"Says how you will think about the question."},
-      {t:"Method, case selection and sources", why:"Shows how you will answer it, and with what evidence."},
-      {t:"Ethics and risk", why:"Comes once you know whom and what you will study."},
-      {t:"Timeline and references", why:"The practical plan closes the proposal."}
+      {t:"Puzzle and research question", why:"The question comes first, because everything else follows from it."},
+      {t:"Literature review and gap", why:"The review shows what’s already known and what your project adds."},
+      {t:"Theoretical framework and expectations", why:"This part explains how you’ll think about the question."},
+      {t:"Method, case selection and sources", why:"This part shows how you’ll answer the question, and with what evidence."},
+      {t:"Ethics and risk", why:"You can only plan for ethics and risk once you know whom and what you’ll study."},
+      {t:"Timeline and references", why:"The proposal ends with the practical plan and the list of sources."}
     ]},
     {id:"e4u3-l5-x3", type:"mcq", q:"Fatima’s question is “How did officials in two foreign ministries understand the meaning of ‘regional leadership’ between 2010 and 2020?” Her methods section proposes a regression of 160 countries’ voting in the UN General Assembly. What is the problem?", options:[
-      {t:"The method doesn’t fit the question: an interpretive question about officials’ understandings needs texts, interviews or archives, not a cross-national regression.", ok:true, why:"Right. The golden thread is broken. Either the question or the method should change so that the two match."},
-      {t:"Regression is never acceptable in IR.", why:"Regression is widely used in IR. It just doesn’t answer this question."},
-      {t:"She needs more countries in her regression.", why:"More countries won’t help a question about what officials in two ministries understood."},
-      {t:"There is no problem, because voting data are objective.", why:"Votes record what states did, not what officials meant. The question is about meanings."}
+      {t:"The method doesn’t fit the question: an interpretive question about officials’ understandings needs texts, interviews or archives, not a cross-national regression.", ok:true, why:"The question and the method don’t match, so the golden thread is broken. Fatima should change one of them so that they fit together."},
+      {t:"Regression is never acceptable in IR.", why:"Regression is widely used in IR. It just doesn’t answer Fatima’s question."},
+      {t:"She needs more countries in her regression.", why:"More countries won’t help Fatima find out what officials in two ministries understood."},
+      {t:"There is no problem, because voting data are objective.", why:"Votes record what states did, not what officials meant. Fatima’s question is about meanings."}
     ]},
     {id:"e4u3-l5-x4", type:"sort", q:"Fieldwork with activists in a country where dissent is risky. Is each practice good practice or a serious ethical problem?", buckets:["Good practice","Serious problem"], items:[
-      {t:"Recording oral consent, with no names written down, after explaining the risks in the participant’s language.", b:0, why:"It protects participants while still making consent informed."},
-      {t:"Keeping a spreadsheet of participants’ real names and phone numbers next to their interview transcripts on an unencrypted laptop.", b:1, why:"If the laptop is lost or seized, it links named people to what they said."},
-      {t:"Checking whether the country requires a research permit before traveling.", b:0, why:"Local rules matter, and ignoring them can put you and your partners at risk."},
-      {t:"Posting photos from meetings on social media to show the project’s progress.", b:1, why:"Photos can identify participants and places to the authorities."},
-      {t:"Paying the local interpreter fairly and planning for their safety as well as your own.", b:0, why:"Research assistants often carry more risk than the researcher."},
-      {t:"Telling participants their identities will be protected, then quoting them with job titles and towns in a blog post.", b:1, why:"Details like job and town can identify people, breaking the promise of confidentiality."}
+      {t:"Recording oral consent, with no names written down, after explaining the risks in the participant’s language.", b:0, why:"This protects participants, and they can still give informed consent."},
+      {t:"Keeping a spreadsheet of participants’ real names and phone numbers next to their interview transcripts on an unencrypted laptop.", b:1, why:"If the laptop is lost or seized, anyone can link the named people to what they said."},
+      {t:"Checking whether the country requires a research permit before traveling.", b:0, why:"Local rules matter. If you ignore them, you can put yourself and your partners at risk."},
+      {t:"Posting photos from meetings on social media to show the project’s progress.", b:1, why:"The authorities could use the photos to identify participants and places."},
+      {t:"Paying the local interpreter fairly and planning for their safety as well as your own.", b:0, why:"Research assistants often carry more risk than the researcher does."},
+      {t:"Telling participants their identities will be protected, then quoting them with job titles and towns in a blog post.", b:1, why:"Details like a job and a town can identify people, so this breaks the promise of confidentiality."}
     ]},
     {id:"e4u3-l5-x5", type:"spot", q:"A paragraph from a draft research paper. Tap the sentences that break IR writing conventions.", ask:"breaks a convention", parts:[
-      {t:"In 2015, the Japanese government’s cabinet approved a new development cooperation charter.", flag:false, why:"Fine. It says which part of the state acted and when."},
+      {t:"In 2015, the Japanese government’s cabinet approved a new development cooperation charter.", flag:false, why:"The sentence says which part of the state acted and when, so it follows the conventions."},
       " ",
-      {t:"Today the organization has eleven members.", flag:true, why:"Membership changes. Write “As of November 2026, …” so the claim stays accurate."},
+      {t:"Today the organization has eleven members.", flag:true, why:"Membership changes, and “today” doesn’t say when this was true. Write “As of November 2026, …” so that the claim stays accurate."},
       " ",
-      {t:"A senior official told me the policy was “a mistake” (my translation from Japanese).", flag:false, why:"Fine. It says the translation is the author’s own."},
+      {t:"A senior official told me the policy was “a mistake” (my translation from Japanese).", flag:false, why:"The author says that the translation is their own, which is good practice."},
       " ",
-      {t:"The islands, which are obviously the rightful territory of Country A, were discussed at the summit.", flag:true, why:"This takes sides on a contested claim. Use neutral wording, give both names where they differ, and attribute positions to those who hold them."},
+      {t:"The islands, which are obviously the rightful territory of Country A, were discussed at the summit.", flag:true, why:"The sentence takes sides on a contested claim. Use neutral wording, give both names where they differ, and say who holds each position."},
       " ",
-      {t:"Security Council resolution S/RES/1325 (2000) is cited by its symbol and year.", flag:false, why:"Fine. That is how UN documents are cited."},
+      {t:"Security Council resolution S/RES/1325 (2000) is cited by its symbol and year.", flag:false, why:"UN documents are cited by their symbol and year, as in this sentence."},
       " ",
-      {t:"China thought this was unacceptable.", flag:true, why:"Too vague for analysis. Who thought so: the foreign ministry, a spokesperson, state media? Say who, and cite the source."}
+      {t:"China thought this was unacceptable.", flag:true, why:"“China thought” is too vague for analysis. Say who thought so, for example the foreign ministry, a spokesperson or state media, and cite the source."}
     ]},
     {id:"e4u3-l5-x6", type:"match", q:"Match each chapter of a research paper to its job.", pairs:[
-      ["Introduction","States the puzzle, the question, the argument in brief and a roadmap","Readers should know your answer and route from the first chapter."],
-      ["Literature review","Maps the debate and shows the gap","It organizes the field into camps and locates your contribution."],
-      ["Framework and design","Sets out theory, expectations, method, cases and sources","It explains how the analysis will be done and why."],
-      ["Analysis chapters","Present and interpret the evidence, tied back to the framework","They do the empirical work."],
-      ["Conclusion","Gives the answer, its implications, limits and future research","It closes the loop opened in the introduction."]
+      ["Introduction","States the puzzle, the question, the argument in brief and a roadmap","After the first chapter, readers should know your answer and how you’ll get there."],
+      ["Literature review","Maps the debate and shows the gap","The review groups the field into camps and shows where your contribution fits."],
+      ["Framework and design","Sets out theory, expectations, method, cases and sources","This chapter explains how you’ll do the analysis and why."],
+      ["Analysis chapters","Present and interpret the evidence, tied back to the framework","In these chapters, readers see what you found and what it means."],
+      ["Conclusion","Gives the answer, its implications, limits and future research","The conclusion returns to the question that you asked in the introduction."]
     ]},
     {id:"e4u3-l5-x7", type:"mcq", q:"Cheska, a master’s student in regional disaster and community studies from the Philippines, had a local research assistant. The assistant arranged most of her fieldwork interviews, translated them and helped interpret what people meant. What should Cheska do when she writes up?", options:[
-      {t:"Credit the assistant as agreed with them, protecting them if needed.", ok:true, why:"Right. She should also discuss co-authorship if their intellectual contribution was substantial, and protect their identity if naming them would be risky. Fair credit matters, and so does safety: some assistants want to be named, others must not be."},
-      {t:"Leave the assistant out, because only the author of the research paper did research.", why:"Erasing the work of local collaborators is a long-criticized problem in international research."},
-      {t:"Name the assistant in full in every chapter, without asking.", why:"In some settings being named could put the assistant at risk. Ask first."},
-      {t:"Pay the assistant less, because they are local.", why:"Fair pay is part of ethical research practice."}
+      {t:"Credit the assistant as agreed with them, protecting them if needed.", ok:true, why:"Cheska should also discuss co-authorship if the assistant contributed a lot of ideas. Some assistants want to be named, but for others it would be dangerous, so she needs to ask."},
+      {t:"Leave the assistant out, because only the author of the research paper did research.", why:"Leaving out the work of local collaborators is a problem that people have criticized in international research for a long time."},
+      {t:"Name the assistant in full in every chapter, without asking.", why:"In some places, being named could put the assistant at risk, so Cheska should ask first."},
+      {t:"Pay the assistant less, because they are local.", why:"Fair pay is part of doing research ethically."}
     ]},
     {id:"e4u3-l5-x8", type:"explain", q:"A classmate’s literature review summarizes twenty readings one by one. Explain why an IR review should be organized by camps instead. Use the lesson’s ASEAN review to show three things. First, how the map reveals a gap. Second, what kind of gap it is (empirical, theoretical or methodological). Third, what that means for the method.", size:"3–5 sentences", hint:"Look for what all three camps have in common, then ask what new evidence would fill it.", model:"A list of summaries shows what someone has read. A review organized by camps shows the argument the field is having. The gap appears where the camps share a blind spot. In the ASEAN review, realists, institutionalists and constructivists disagree about why ASEAN survives. But most of their studies examine summits and official texts. Few trace how working-level officials apply the norms. That gap is partly empirical (an actor not yet studied) and partly methodological (a question answered with only one kind of evidence). Naming the kind of gap tells the research paper what to do. Here, it should gather new evidence about officials, so the gap leads to the method.", points:["Says a review maps an argument, not a list of readings", "Shows the gap as something all the camps leave out: work beyond summits and official texts", "Classifies the gap as empirical, methodological or both, with a reason", "Links the gap to the method: new evidence about working-level officials"]}
    ],
@@ -755,65 +755,65 @@ ICA.addUnit({
   checkpoint:["e4u3-q02","e4u3-q06","e4u3-q11","e4u3-q14","e4u3-q17","e4u3-q21","e4u3-q24","e4u3-q28","e4u3-q31","e4u3-q35","e4u3-q39","e4u3-q43"],
   cpBank:[
    {id:"e4u3-cp01", lesson:"e4u3-l1", level:1, q:"Suppose that across 30 countries, those with more university graduates show more public support for the UN. Jun wants to claim that graduates themselves support the UN more. What evidence does he need?", options:[
-     {t:"The same country averages, but for 60 countries instead of 30", why:"More countries still give only country averages. However many there are, they can’t show which individuals hold the view: that is the ecological fallacy."},
-     {t:"A survey recording each person’s education and view of the UN", ok:true, why:"Right. His claim is about individuals, so he needs individual-level data. Moving from country averages to individuals is the ecological fallacy."},
-     {t:"The same country averages, collected every year for 30 years", why:"A pattern that lasts over time is still a pattern across countries. It can’t show whether the graduates are the supporters."},
-     {t:"A close case study of the country with the most graduates", why:"That country’s national figures still mix graduates and non-graduates. The problem is the level of the data, not the number of cases."}]},
+     {t:"The same country averages, but for 60 countries instead of 30", why:"With more countries, Jun still has only country averages. They can’t show which individuals hold the view, however many there are. Reading them that way is the ecological fallacy."},
+     {t:"A survey recording each person’s education and view of the UN", ok:true, why:"Jun’s claim is about individuals, so he needs data on individuals. Moving from country averages to individual people is the ecological fallacy."},
+     {t:"The same country averages, collected every year for 30 years", why:"A pattern that lasts for years is still a pattern across countries. It can’t show whether the graduates are the supporters."},
+     {t:"A close case study of the country with the most graduates", why:"This country’s national figures would still mix graduates and non-graduates. The problem is the level of the data, not the number of cases."}]},
    {id:"e4u3-cp02", lesson:"e4u3-l1", level:3, q:"Ana writes: “A state is a great power partly because other great powers treat it as one.” A classmate objects: “It grew strong before they did, so their treatment can’t be the cause.” What is the best reply?", options:[
-     {t:"The classmate is right: a claim is only valid if the cause it names comes before its effect", why:"That applies to causal claims. Ana’s claim is about what great-power status consists of, which is a different kind of claim."},
-     {t:"Ana should settle it by running a regression of great-power status on how others treat states", why:"A regression tests causal links across cases. A claim about what makes something what it is is not settled that way."},
-     {t:"Ana’s claim is normative, about what should be, so it needs no evidence at all", why:"It isn’t a “should” claim, and even normative claims are argued with reasons. Ana is describing what great-power status is made of."},
-     {t:"It is a constitutive claim about what the status is, so asking which came first misses the point", ok:true, why:"Right. Wendt distinguished causal claims (X brought about Y) from constitutive claims (what makes Y what it is). Judging one by the other’s standards is a common seminar mistake."}]},
+     {t:"The classmate is right: a claim is only valid if the cause it names comes before its effect", why:"This rule applies to causal claims. Ana’s claim is about what great-power status consists of, which is a different kind of claim."},
+     {t:"Ana should settle it by running a regression of great-power status on how others treat states", why:"A regression tests causal links across cases. It can’t settle a claim about what makes something what it is."},
+     {t:"Ana’s claim is normative, about what should be, so it needs no evidence at all", why:"Ana isn’t saying what should be. She’s describing what great-power status is made of. Even normative claims need reasons."},
+     {t:"It is a constitutive claim about what the status is, so asking which came first misses the point", ok:true, why:"Wendt distinguished causal claims (X brought about Y) from constitutive claims (what makes Y what it is). In seminars, people often make the mistake of judging one kind by the standards of the other."}]},
    {id:"e4u3-cp03", lesson:"e4u3-l1", level:3, q:"Suppose a study of country-years finds that democracies are involved in wars about as often as other states. Leila says this refutes the democratic peace. What is the best response?", options:[
-     {t:"The democratic peace is mainly a dyadic claim about pairs; this tests the monadic claim, which needs different units and is more contested", ok:true, why:"Right. This links Lesson 1 and Lesson 4: the unit must match the claim. Pairs of democracies rarely fight each other, a finding tested with dyad-years, not country-years."},
+     {t:"The democratic peace is mainly a dyadic claim about pairs; this tests the monadic claim, which needs different units and is more contested", ok:true, why:"The unit has to match the claim, as you saw in Lesson 1 and Lesson 4. Pairs of democracies rarely fight each other, and researchers test this with dyad-years, not country-years."},
      {t:"She is right: any war involving a democracy refutes the democratic peace", why:"Democracies have fought many wars against non-democracies. The core claim is only that pairs of democracies rarely fight each other."},
      {t:"Country-years can never be used in IR, so the study shows nothing", why:"Country-years are the most common unit in cross-national data. They suit claims about countries in general, such as the monadic claim."},
-     {t:"Correlation is not causation, so no study can bear on the democratic peace", why:"That goes too far. Large-N patterns can test whether a claim holds; the issue here is that the study tests a different claim."}]},
+     {t:"Correlation is not causation, so no study can bear on the democratic peace", why:"This goes too far. Large-N patterns can test whether a claim holds. The problem is that this study tests a different claim."}]},
    {id:"e4u3-cp04", lesson:"e4u3-l2", level:1, q:"Three states joined the same regional security pact. One joined after a border war, one to win trade access, and one after a change of government. Which problem for Mill’s method of agreement does this show?", options:[
-     {t:"Concept stretching: “security pact” has been widened too far", why:"Concept stretching is widening a concept until it means little. Here the issue is that different causes led to the same outcome."},
-     {t:"The ecological fallacy: group patterns are read as individual ones", why:"The ecological fallacy is moving from group patterns to individuals. Nothing here does that."},
-     {t:"Equifinality: different causes can produce the same outcome", ok:true, why:"Right. The method of agreement looks for one shared cause, but here three different roads led to the same result."},
-     {t:"Low intercoder reliability: two coders would code the cases differently", why:"Intercoder reliability is about whether two coders agree when coding texts. It doesn’t apply to this comparison."}]},
+     {t:"Concept stretching: “security pact” has been widened too far", why:"Concept stretching means widening a concept until it means very little. Here the problem is that different causes led to the same outcome."},
+     {t:"The ecological fallacy: group patterns are read as individual ones", why:"The ecological fallacy means using group patterns to draw conclusions about individuals. This comparison is only about states."},
+     {t:"Equifinality: different causes can produce the same outcome", ok:true, why:"The method of agreement looks for one shared cause, but these three states joined for three different reasons."},
+     {t:"Low intercoder reliability: two coders would code the cases differently", why:"Intercoder reliability is about whether two coders agree when they code texts. This comparison doesn’t use any coders."}]},
    {id:"e4u3-cp05", lesson:"e4u3-l2", level:2, q:"Hiro’s theory says human-rights norms shape state behavior. He tests it on a military government during a security crisis, where norms should matter least. Norms still shaped its choices. What does this case offer?", options:[
-     {t:"A typical case, which mainly shows how the mechanism usually works across many states", why:"A typical case fits the general pattern well. Hiro chose a case where his theory should struggle, which is a different purpose."},
-     {t:"A most-likely case, which would badly damage the theory if it had failed here", why:"A most-likely case is one where the theory should certainly work. This is the opposite situation."},
-     {t:"Nothing much, because a single case can never support or damage a theory", why:"Crucial cases are valuable precisely because one hard test can strongly support or damage a theory."},
-     {t:"A least-likely case: strong support, as the theory worked where it should struggle", ok:true, why:"Right. A least-likely case is one of Eckstein’s crucial cases. If a theory works even here, that is strong support."}]},
+     {t:"A typical case, which mainly shows how the mechanism usually works across many states", why:"A typical case fits the general pattern well. Hiro chose a case where his theory should struggle, which has a different purpose."},
+     {t:"A most-likely case, which would badly damage the theory if it had failed here", why:"In a most-likely case, the theory should certainly work. Hiro’s case is the opposite."},
+     {t:"Nothing much, because a single case can never support or damage a theory", why:"Crucial cases are valuable because one hard test can strongly support or damage a theory."},
+     {t:"A least-likely case: strong support, as the theory worked where it should struggle", ok:true, why:"A least-likely case is one of Eckstein’s crucial cases. If a theory works even here, that’s strong support for it."}]},
    {id:"e4u3-cp06", lesson:"e4u3-l2", level:3, q:"Explanation A requires that the foreign minister was briefed on a warning before she decided. Mei finds no record of a briefing in the ministry file. What is the best next step?", options:[
-     {t:"Drop explanation A at once, because it has failed the hoop test", why:"A hoop test fails only if the required evidence is shown to be absent. An empty file is an archival silence, not proof that no briefing happened."},
-     {t:"Look for other sources, such as diaries, memoirs or interviews, because a gap in the file is not proof the briefing never happened", ok:true, why:"Right. This combines Lesson 2 and Lesson 3: a hoop test needs reliable evidence, and archives have silences at every stage. Other sources can settle it."},
-     {t:"Treat the empty file as a smoking gun for explanation A", why:"A smoking gun is evidence that strongly supports an explanation. A missing record can’t support A; at most it raises a question."},
-     {t:"Assume the briefing happened, because ministers are always briefed", why:"That replaces evidence with an assumption. The point of the hoop test is to check, not to assume."}]},
+     {t:"Drop explanation A at once, because it has failed the hoop test", why:"Explanation A fails the hoop test only if Mei can show that there was no briefing. The file may just be incomplete, so an empty file doesn’t prove this."},
+     {t:"Look for other sources, such as diaries, memoirs or interviews, because a gap in the file is not proof the briefing never happened", ok:true, why:"A hoop test needs reliable evidence, and archives can have gaps at every stage. Other sources may show whether the briefing took place."},
+     {t:"Treat the empty file as a smoking gun for explanation A", why:"A smoking gun is evidence that strongly supports an explanation. A missing record can’t support A. At most, it raises a question."},
+     {t:"Assume the briefing happened, because ministers are always briefed", why:"Mei would be replacing evidence with an assumption. She’s using the hoop test to check whether the briefing happened."}]},
    {id:"e4u3-cp07", lesson:"e4u3-l3", level:1, q:"A prime minister’s speech quotes a 1950s treaty and answers, point by point, an essay by an opposition leader. Which idea says you should read those texts alongside the speech?", options:[
      {t:"Predication", why:"Predication, one of Doty’s tools, asks which qualities a text attaches to each subject. It doesn’t tell you to read other texts."},
-     {t:"Manifest content", why:"Manifest content is what is on the surface of a text, such as whether a word appears. It is a coding idea, not a reason to read related texts."},
-     {t:"Intertextuality", ok:true, why:"Right. Hansen stressed intertextuality: texts borrow from and answer other texts, so a speech must be read with the texts it quotes, echoes or rebuts."},
-     {t:"The Chatham House Rule", why:"The Chatham House Rule governs how you may use what is said at a meeting. It is not a method for reading texts."}]},
+     {t:"Manifest content", why:"Manifest content is what’s on the surface of a text, such as whether a word appears. It’s an idea for coding and gives you no reason to read related texts."},
+     {t:"Intertextuality", ok:true, why:"Hansen stressed intertextuality, which means that texts borrow from other texts and answer them. You should read a speech together with the texts it quotes, echoes or argues against."},
+     {t:"The Chatham House Rule", why:"The Chatham House Rule says how you may use what people say at a meeting. It isn’t a method for reading texts."}]},
    {id:"e4u3-cp08", lesson:"e4u3-l3", level:2, q:"In an interview, a retired official changes the subject every time Kofi asks about one 2009 decision, but talks freely about everything else. What does Lee Ann Fujii’s work suggest?", options:[
-     {t:"The evasion is itself data about what is still sensitive to say; note it and check documents and other accounts", ok:true, why:"Right. Fujii argued that evasions, denials and silences show what people feel safe saying. Combining them with documents and other accounts (triangulation) makes the evidence stronger."},
-     {t:"Delete that part of the interview, because only direct answers count as evidence", why:"Fujii argued the opposite: evasions and silences are data too."},
-     {t:"Conclude that the 2009 decision must have been illegal", why:"An evasion can have many reasons, such as loyalty, fear or poor memory. It is a clue to follow up, not proof of wrongdoing."},
-     {t:"Keep pressing until he answers, because officials owe researchers answers", why:"Pressing a participant ignores consent and the right to refuse. Elites can decline to answer, and their refusal is informative."}]},
+     {t:"The evasion is itself data about what is still sensitive to say; note it and check documents and other accounts", ok:true, why:"Fujii argued that evasions, denials and silences show what people feel safe saying. Kofi’s evidence gets stronger if he combines them with documents and other accounts (triangulation)."},
+     {t:"Delete that part of the interview, because only direct answers count as evidence", why:"Fujii argued the opposite. For her, evasions and silences are data too."},
+     {t:"Conclude that the 2009 decision must have been illegal", why:"People avoid a question for many reasons, such as loyalty, fear or poor memory. Kofi can follow up this clue, but it doesn’t prove any wrongdoing."},
+     {t:"Keep pressing until he answers, because officials owe researchers answers", why:"If Kofi keeps pressing, he ignores consent and the right to refuse. Elites can decline to answer, and their refusal tells him something too."}]},
    {id:"e4u3-cp09", lesson:"e4u3-l4", level:2, q:"To study whether income affects civil conflict, a researcher uses rainfall shocks. Rainfall changes farm income and is assumed to have no other route to conflict. Which design is this?", options:[
-     {t:"Difference-in-differences", why:"Difference-in-differences compares change over time in an affected group with change in a similar unaffected group. Here rainfall is used to shift income."},
-     {t:"Nested analysis", why:"Nested analysis uses a large-N model to choose cases for close study. It is not a way of making a cause as good as random."},
-     {t:"Process tracing", why:"Process tracing tests a mechanism with evidence inside one case. This design uses a factor across many cases."},
-     {t:"An instrumental variable", ok:true, why:"Right. An instrument shifts X (income), is as good as random, and has no other route to Y. The last assumption should be questioned: could rain affect fighting directly?"}]},
+     {t:"Difference-in-differences", why:"Difference-in-differences compares change over time in an affected group with change in a similar unaffected group. Here the researcher uses rainfall to shift income."},
+     {t:"Nested analysis", why:"Nested analysis uses a large-N model to choose cases for close study. It doesn’t make a cause as good as random."},
+     {t:"Process tracing", why:"Process tracing tests a mechanism with evidence inside one case. This design uses one factor across many cases."},
+     {t:"An instrumental variable", ok:true, why:"An instrument shifts X (income), is as good as random, and has no other route to Y. You should question the last assumption here, because rain might also affect fighting directly."}]},
    {id:"e4u3-cp10", lesson:"e4u3-l4", level:2, q:"A table on 40 countries over 50 years treats its 2,000 country-years as independent observations and reports very small standard errors. Why should a reader be cautious?", options:[
-     {t:"Because 2,000 observations are far too few for a regression on 40 countries to be reliable", why:"2,000 observations is plenty for a regression. The problem is that they are not independent of each other."},
-     {t:"Because years of one country are not independent, so the real uncertainty is larger", ok:true, why:"Right. Observations of the same country across years are linked, so serious studies adjust their standard errors. A table that doesn’t can look more certain than it is."},
-     {t:"Because very small standard errors prove that the effect of the variable is large", why:"Small standard errors are about precision, not size. A precise estimate can still be a small effect."},
-     {t:"Because country-years suit only questions about pairs of states, not single countries", why:"Pairs of states need dyad-years. Country-years are the normal unit for questions about countries."}]},
+     {t:"Because 2,000 observations are far too few for a regression on 40 countries to be reliable", why:"2,000 observations is plenty for a regression. The problem is that they aren’t independent of each other."},
+     {t:"Because years of one country are not independent, so the real uncertainty is larger", ok:true, why:"A country in one year is a lot like the same country a year later, so serious studies adjust their standard errors. A table that doesn’t do this can look more certain than it is."},
+     {t:"Because very small standard errors prove that the effect of the variable is large", why:"Small standard errors are about precision, not size. An effect can be measured precisely and still be small."},
+     {t:"Because country-years suit only questions about pairs of states, not single countries", why:"Dyad-years are the unit for pairs of states. Country-years are the normal unit for questions about countries."}]},
    {id:"e4u3-cp11", lesson:"e4u3-l5", level:3, q:"Lucía promised an interviewee anonymity. Her research paper quotes “the deputy director of the water ministry in a small island state, who took up the post in 2019”. What is the problem?", options:[
-     {t:"None: no name is given, so anonymity is kept", why:"In a small ministry, a job title, place and start year can point to one person. Leaving out the name is not enough."},
-     {t:"Under the Chatham House Rule she may give the affiliation as long as she leaves out the name", why:"The Chatham House Rule says neither the identity nor the affiliation of a speaker may be revealed, and here she also promised anonymity."},
-     {t:"The details could identify the person, so she should remove or blur them", ok:true, why:"Right. This combines Lesson 3 and Lesson 5: anonymity terms must be kept in practice, and what you publish can still harm people after you leave. Think about identifying details in quotes."},
-     {t:"She should add the name, because elite interviews are always on the record", why:"Attribution terms are agreed in advance: on the record, not for attribution, or background only. Elite interviews are not automatically on the record."}]},
+     {t:"None: no name is given, so anonymity is kept", why:"In a small ministry, a job title, a place and a start year can point to one person. It isn’t enough to leave out the name."},
+     {t:"Under the Chatham House Rule she may give the affiliation as long as she leaves out the name", why:"The Chatham House Rule protects both the identity and the affiliation of a speaker. Lucía also promised this person anonymity."},
+     {t:"The details could identify the person, so she should remove or blur them", ok:true, why:"Lucía has to keep her promise in what she publishes, because a text can still harm people after she leaves. She should look for identifying details in every quote."},
+     {t:"She should add the name, because elite interviews are always on the record", why:"Researchers and interviewees agree on the terms in advance: on the record, not for attribution, or background only. Elite interviews aren’t automatically on the record."}]},
    {id:"e4u3-cp12", lesson:"e4u3-l5", level:2, q:"Kofi’s draft says: “UCDP data show that armed conflicts rose last year.” Which revision best follows the unit’s advice?", options:[
-     {t:"Name the exact dataset and version used, and date the claim (“as of November 2026”)", ok:true, why:"Right. This combines Lesson 4 and Lesson 5: maintainers revise data, so record the version, and date anything that changes so readers know when it was true."},
-     {t:"Remove the name UCDP from the sentence, because naming data sources sounds informal", why:"Citing the dataset is required by the maintainers and by academic standards. Readers need to know where the figure came from."},
-     {t:"Switch to Correlates of War, because it is the only official war dataset", why:"Neither dataset is “official”. They measure different things: UCDP counts conflicts from 25 battle-related deaths, Correlates of War counts wars from 1,000."},
-     {t:"Add a word such as “clearly” or “sharply” so that the claim sounds stronger", why:"Boosting a claim doesn’t make it better sourced. The missing pieces are the version and the date."}]},
+     {t:"Name the exact dataset and version used, and date the claim (“as of November 2026”)", ok:true, why:"Maintainers revise their data, so Kofi should record the version he used. He should also date anything that changes, so readers know when it was true."},
+     {t:"Remove the name UCDP from the sentence, because naming data sources sounds informal", why:"The maintainers and academic standards both require Kofi to cite the dataset. Readers need to know where the figure came from."},
+     {t:"Switch to Correlates of War, because it is the only official war dataset", why:"Neither dataset is “official”. They also measure different things: UCDP counts conflicts from 25 battle-related deaths, and Correlates of War counts wars from 1,000."},
+     {t:"Add a word such as “clearly” or “sharply” so that the claim sounds stronger", why:"A stronger word doesn’t give the claim a better source. The version and the date are still missing."}]},
   ],
   codex:[
    {id:"research-puzzles", title:"Puzzles and research questions in IR", aka:["research puzzle","puzzle-driven research","how-possible questions"], tags:["research methods","international relations","research design"],
@@ -1545,278 +1545,278 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u3-q01", lesson:"e4u3-l1", level:1, q:"What makes a research question a “puzzle” in the IR sense?", options:[
-     {t:"It is built around a surprise relative to an expectation, and more than one answer is plausible", ok:true, why:"That is the core idea: a puzzle names what is unexpected and invites rival explanations that evidence can tell apart."},
-     {t:"It is about a topic nobody has studied before", why:"A gap in the literature isn’t the same as a surprise. Many puzzles concern well-studied topics."},
-     {t:"It can be answered with a single fact", why:"Questions with one factual answer are descriptive questions, not puzzles."},
-     {t:"It uses statistics", why:"Puzzles can be answered with any method. The puzzle is about the question, not the tool."}
+     {t:"It is built around a surprise relative to an expectation, and more than one answer is plausible", ok:true, why:"A puzzle names something unexpected. It also invites rival explanations, and evidence can help you choose between them."},
+     {t:"It is about a topic nobody has studied before", why:"A topic can be new without being surprising, and many puzzles are about well-studied topics."},
+     {t:"It can be answered with a single fact", why:"If one fact answers the question, it’s a descriptive question, not a puzzle."},
+     {t:"It uses statistics", why:"You can answer a puzzle with any method. What makes it a puzzle is the question."}
    ]},
    {id:"e4u3-q02", lesson:"e4u3-l1", level:2, q:"Mei asks: “How did official speeches portray a neighboring country so that closing the border seemed the only sensible policy?” What kind of question is this?", options:[
-     {t:"A how-possible question, best answered by analyzing the meanings in texts", ok:true, why:"It asks what made a policy thinkable, which is Doty’s how-possible question."},
-     {t:"A why question about the causes of the decision, best answered with a regression", why:"It isn’t asking which cause produced the decision, and a regression of many countries can’t read meanings in speeches."},
-     {t:"A normative question about whether the border should have closed", why:"Nothing in it asks what ought to have been done."},
-     {t:"A descriptive count of how many speeches mentioned the border", why:"Counting mentions might help, but the question asks how the portrayal made a policy seem sensible."}
+     {t:"A how-possible question, best answered by analyzing the meanings in texts", ok:true, why:"Mei asks what made a policy thinkable, which is Doty’s how-possible question."},
+     {t:"A why question about the causes of the decision, best answered with a regression", why:"Mei isn’t asking which cause produced the decision. A regression of many countries also can’t read the meanings in speeches."},
+     {t:"A normative question about whether the border should have closed", why:"Mei doesn’t ask what ought to have been done."},
+     {t:"A descriptive count of how many speeches mentioned the border", why:"Counting mentions might help, but Mei asks how the portrayal made a policy seem sensible."}
    ]},
    {id:"e4u3-q03", lesson:"e4u3-l1", level:1, q:"In Hollis and Smith’s terms, what is the difference between explaining and understanding?", options:[
-     {t:"Explaining seeks causes; understanding seeks actors’ meanings", ok:true, why:"Explaining looks from the outside for causes and regularities; understanding reconstructs from the inside what actions meant to the actors. That is their “two stories”: an outsider’s causal story and an insider’s interpretive story."},
-     {t:"Explaining is for history and understanding is for economics", why:"Both stories are told across the social sciences; the difference is the kind of account, not the discipline."},
-     {t:"Explaining uses theory and understanding doesn’t", why:"Interpretive work also uses theory; it is a different kind of theory and evidence."},
-     {t:"There is no real difference; they are two words for the same thing", why:"Hollis and Smith argued the two rest on different assumptions and don’t merge neatly."}
+     {t:"Explaining seeks causes; understanding seeks actors’ meanings", ok:true, why:"Hollis and Smith tell “two stories”. Explaining is the outsider’s story, where you look for causes and regularities. Understanding is the insider’s story, where you reconstruct what actions meant to the people involved."},
+     {t:"Explaining is for history and understanding is for economics", why:"People tell both stories across the social sciences. They differ in the kind of account, not in the discipline."},
+     {t:"Explaining uses theory and understanding doesn’t", why:"Interpretive work uses theory too, but the theory and the evidence are of a different kind."},
+     {t:"There is no real difference; they are two words for the same thing", why:"Hollis and Smith argued that the two rest on different assumptions and don’t merge neatly."}
    ]},
    {id:"e4u3-q04", lesson:"e4u3-l1", level:1, q:"Which pairing of term and question is correct?", options:[
-     {t:"Epistemology: how can we know about the social world?", ok:true, why:"Epistemology concerns the grounds of knowledge."},
-     {t:"Ontology: which statistical software should I use?", why:"Ontology concerns what exists. Software is a method-level choice."},
-     {t:"Methods: what is the social world made of?", why:"That is ontology. Methods are the techniques you use."},
-     {t:"Methodology: how many interviews can I afford?", why:"That is a practical planning question. Methodology is the logic linking evidence to claims."}
+     {t:"Epistemology: how can we know about the social world?", ok:true, why:"Epistemology is about what our knowledge rests on."},
+     {t:"Ontology: which statistical software should I use?", why:"Ontology is about what exists. Choosing software is a decision about methods."},
+     {t:"Methods: what is the social world made of?", why:"Ontology asks this question. Methods are the techniques you use."},
+     {t:"Methodology: how many interviews can I afford?", why:"This is a practical planning question. Methodology is the logic that links evidence to claims."}
    ]},
    {id:"e4u3-q05", lesson:"e4u3-l1", level:2, q:"A study counts every country holding any election as a “democracy”, including one-party states. Which problem does Sartori’s work warn about?", options:[
-     {t:"Concept stretching", ok:true, why:"The concept has lost the attributes that distinguish democracies from other regimes. Widening it to cover nearly every regime empties it of meaning."},
-     {t:"The ecological fallacy", why:"That concerns inferring individual traits from group data, which isn’t happening here."},
-     {t:"Reverse causality", why:"No causal claim is being made here; the problem is the definition."},
-     {t:"Low intercoder reliability", why:"Coders may agree perfectly on a bad definition. The issue is the concept itself."}
+     {t:"Concept stretching", ok:true, why:"The study’s concept has lost the attributes that separate democracies from other regimes. If it covers nearly every regime, it no longer means much."},
+     {t:"The ecological fallacy", why:"The ecological fallacy means drawing conclusions about individuals from group data, and this study doesn’t do that."},
+     {t:"Reverse causality", why:"The study doesn’t make a causal claim. The problem is the definition."},
+     {t:"Low intercoder reliability", why:"Coders may agree perfectly on a bad definition. The problem is the concept itself."}
    ]},
    {id:"e4u3-q06", lesson:"e4u3-l1", level:2, q:"In one year a government fights a rebel group, causing about 300 battle-related deaths. How would UCDP and Correlates of War treat it?", options:[
-     {t:"UCDP records it; Correlates of War doesn’t", ok:true, why:"UCDP records an armed conflict at 25 or more deaths; 300 is below the 1,000-death threshold Correlates of War uses for a war. The two projects use different thresholds, which is why their counts differ."},
-     {t:"Both record it as a war", why:"Neither does: 300 deaths is below the 1,000-death level both use for “war”."},
-     {t:"Neither records it at all", why:"UCDP’s threshold for an armed conflict is 25 battle-related deaths a year, so UCDP records it."},
-     {t:"Correlates of War records it, but UCDP doesn’t", why:"It is the other way round: UCDP’s threshold is lower."}
+     {t:"UCDP records it; Correlates of War doesn’t", ok:true, why:"UCDP records an armed conflict from 25 deaths, but Correlates of War needs 1,000 deaths for a war, and 300 is below that. Because their thresholds are different, the two projects get different counts."},
+     {t:"Both record it as a war", why:"Both projects use “war” only from 1,000 deaths, and 300 is below that."},
+     {t:"Neither records it at all", why:"UCDP’s threshold for an armed conflict is 25 battle-related deaths a year, so UCDP does record it."},
+     {t:"Correlates of War records it, but UCDP doesn’t", why:"UCDP has the lower threshold, so it’s the other way around."}
    ]},
    {id:"e4u3-q07", lesson:"e4u3-l1", level:2, q:"Kenji wants to test whether pairs of countries with a defense treaty are less likely to have a militarized dispute. Which unit of analysis fits?", options:[
-     {t:"The dyad-year", ok:true, why:"The claim is about pairs of countries over time, so each observation should be a pair in a year."},
-     {t:"The country-year", why:"Country-years describe single countries; the treaty and dispute are properties of pairs."},
-     {t:"The individual voter", why:"Voters don’t sign treaties or fight disputes; the claim is about states."},
+     {t:"The dyad-year", ok:true, why:"Kenji’s claim is about pairs of countries over time, so each observation should be a pair in one year."},
+     {t:"The country-year", why:"Country-years describe single countries. A treaty or a dispute always involves a pair."},
+     {t:"The individual voter", why:"Voters don’t sign treaties or fight disputes. Kenji’s claim is about states."},
      {t:"The speech", why:"Speeches could help with mechanisms, but they can’t show how often pairs of states clashed."}
    ]},
    {id:"e4u3-q08", lesson:"e4u3-l1", level:3, q:"A research paper says: “I adopt an interpretive approach.” Its methods chapter then sets out hypotheses about independent and dependent variables, tested by regression. What would an examiner most likely say?", options:[
-     {t:"The philosophy and the methods don’t fit together", ok:true, why:"Either the approach or the design needs to change so they are consistent. Examiners look for coherence between the stated philosophy, question and methods."},
-     {t:"Interpretive research never uses evidence of any kind", why:"Interpretive research uses rich evidence; it just interprets meanings rather than estimating causal effects."},
-     {t:"Regression is forbidden in IR research papers", why:"Regression is widely used. The problem is the mismatch with the stated approach."},
-     {t:"Nothing: you can claim any philosophy you like", why:"A stated philosophy should guide the design. A mismatch suggests the author hasn’t thought it through."}
+     {t:"The philosophy and the methods don’t fit together", ok:true, why:"The author should change either the approach or the design. Examiners check whether the stated philosophy, the question and the methods fit together."},
+     {t:"Interpretive research never uses evidence of any kind", why:"Interpretive research uses rich evidence. It interprets meanings and doesn’t estimate causal effects."},
+     {t:"Regression is forbidden in IR research papers", why:"Regression is widely used in IR. The problem is that it doesn’t match the approach that this paper states."},
+     {t:"Nothing: you can claim any philosophy you like", why:"The philosophy you state should guide your design. If the two don’t match, it looks as if you haven’t thought it through."}
    ]},
    {id:"e4u3-q09", lesson:"e4u3-l1", level:3, q:"Which research question contains its own answer, a common design trap?", options:[
-     {t:"“Why did the sanctions against Country A fail?”", ok:true, why:"It assumes failure. The study must first define what failure means and show that it happened."},
-     {t:"“Did the sanctions against Country A change its policy, and if so how?”", why:"This leaves the outcome open for the evidence to decide."},
-     {t:"“How did officials in Country A interpret the sanctions?”", why:"An open interpretive question; it assumes nothing about the result."},
-     {t:"“Under what conditions do sanctions change a target’s policy?”", why:"A general, open causal question with no answer built in."}
+     {t:"“Why did the sanctions against Country A fail?”", ok:true, why:"The question assumes that the sanctions failed. The study first has to define failure and show that it happened."},
+     {t:"“Did the sanctions against Country A change its policy, and if so how?”", why:"This question leaves the outcome open, so the evidence can decide."},
+     {t:"“How did officials in Country A interpret the sanctions?”", why:"This is an open interpretive question, and it doesn’t assume anything about the result."},
+     {t:"“Under what conditions do sanctions change a target’s policy?”", why:"This is a general causal question. It’s open, with no answer built in."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e4u3-q10", lesson:"e4u3-l2", level:1, q:"According to John Gerring (2004), a case study is…", options:[
-     {t:"an intensive study of one unit to understand a wider class", ok:true, why:"That is Gerring’s definition: a single unit is studied to understand a larger class of similar units."},
+     {t:"an intensive study of one unit to understand a wider class", ok:true, why:"Gerring’s definition says that you study a single unit to understand a larger class of similar units."},
      {t:"any study with fewer than ten interviews", why:"A case study is defined by its purpose and depth, not by a number of interviews."},
-     {t:"a description of a single event with no wider purpose at all", why:"Gerring’s point is that case studies aim to understand a larger class."},
-     {t:"a random sample of countries", why:"Random samples are for large-N statistical studies; cases are usually chosen on purpose."}
+     {t:"a description of a single event with no wider purpose at all", why:"For Gerring, a case study does have a wider purpose, because it aims to understand a larger class."},
+     {t:"a random sample of countries", why:"Random samples are for large-N statistical studies. Researchers usually choose their cases on purpose."}
    ]},
    {id:"e4u3-q11", lesson:"e4u3-l2", level:2, q:"Two neighboring states have similar size, economy, history and alliances, but only one joined a regional agreement. Lucía compares them to find what differs. Which design is this?", options:[
-     {t:"A most-similar systems design, using the method of difference", ok:true, why:"Cases alike on background but different in outcome point to the factor that differs."},
-     {t:"A most-different systems design, using the method of agreement", why:"That compares very different cases with the same outcome."},
-     {t:"A large-N regression", why:"Two cases compared in depth are small-N research."},
-     {t:"A deviant case study", why:"A deviant case breaks a general pattern; this is a paired comparison."}
+     {t:"A most-similar systems design, using the method of difference", ok:true, why:"The two states have a similar background but a different outcome, so the factor that differs may explain it."},
+     {t:"A most-different systems design, using the method of agreement", why:"A most-different design compares very different cases that had the same outcome."},
+     {t:"A large-N regression", why:"Lucía compares only two cases in depth, so this is small-N research."},
+     {t:"A deviant case study", why:"A deviant case breaks a general pattern. Lucía is comparing a pair of cases."}
    ]},
    {id:"e4u3-q12", lesson:"e4u3-l2", level:1, q:"Which is a well-known limit of Mill’s methods for social research?", options:[
-     {t:"They assume one cause where there are often several", ok:true, why:"Social outcomes often have several possible causes that also interact. Plural and interacting causes (equifinality, conjunctural causation) defeat the simple methods. Mill himself doubted they suited social questions."},
-     {t:"They require thousands of cases", why:"They are designed for a few cases, which is part of why they struggle."},
-     {t:"They can only be used with survey data from large samples", why:"They are logics of comparison, usable with any evidence."},
+     {t:"They assume one cause where there are often several", ok:true, why:"Social outcomes often have several possible causes that also interact (equifinality and conjunctural causation). Mill’s simple methods can’t handle that, and Mill himself doubted that they suited social questions."},
+     {t:"They require thousands of cases", why:"Mill’s methods were designed for a few cases, which is part of the reason why they struggle."},
+     {t:"They can only be used with survey data from large samples", why:"Mill’s methods are ways of comparing cases, and you can use them with any evidence."},
      {t:"They were invented after the Second World War", why:"Mill set them out in *A System of Logic* in 1843."}
    ]},
    {id:"e4u3-q13", lesson:"e4u3-l2", level:2, q:"A theory predicts that rich, stable democracies will always join regional human rights courts. Hana studies one rich, stable democracy that stayed out. Which kind of case is this?", options:[
-     {t:"A most-likely case in which the theory failed, which is damaging evidence against it", ok:true, why:"Conditions were as favorable as possible, so failure here is a hard blow."},
-     {t:"A least-likely case", why:"A least-likely case is where the theory should struggle; here it should have worked easily."},
-     {t:"A typical case", why:"A typical case fits the pattern; this one breaks it."},
-     {t:"An irrelevant case", why:"Cases that break a theory’s predictions in favorable conditions are among the most informative."}
+     {t:"A most-likely case in which the theory failed, which is damaging evidence against it", ok:true, why:"The conditions were as favorable as they could be, so it hurts the theory badly when it fails here."},
+     {t:"A least-likely case", why:"In a least-likely case, the theory should struggle. Here it should have worked easily."},
+     {t:"A typical case", why:"A typical case fits the pattern, but this democracy breaks it."},
+     {t:"An irrelevant case", why:"When a theory fails in favorable conditions, you learn a lot from the case."}
    ]},
    {id:"e4u3-q14", lesson:"e4u3-l2", level:3, q:"Sione wants to know what causes military coups. He studies only ten countries that had coups and finds all had economic crises. Why can’t he conclude that crises cause coups?", options:[
-     {t:"He selected on the dependent variable", ok:true, why:"Without countries that had crises and no coup, he can’t tell whether crises make coups more likely. If crises are common everywhere, they will appear in every coup case whether or not they matter."},
-     {t:"Ten cases are never enough for any study", why:"Ten cases can support useful work. The problem is that the outcome doesn’t vary."},
-     {t:"He should have used a most-similar design with ten identical countries", why:"Identical countries don’t exist, and the core problem is still the lack of cases without coups."},
-     {t:"Economic data are always unreliable", why:"Data quality matters, but it isn’t the main flaw here."}
+     {t:"He selected on the dependent variable", ok:true, why:"Sione also needs countries that had crises and no coup. If crises are common everywhere, they’ll appear in every coup case, whether or not they matter."},
+     {t:"Ten cases are never enough for any study", why:"Ten cases can be enough for useful work. The problem is that the outcome doesn’t vary."},
+     {t:"He should have used a most-similar design with ten identical countries", why:"No two countries are identical. Sione’s main problem would also remain, because he still has no cases without coups."},
+     {t:"Economic data are always unreliable", why:"Data quality matters, but it isn’t the main problem here."}
    ]},
    {id:"e4u3-q15", lesson:"e4u3-l2", level:1, q:"In process tracing, what does a hoop test do?", options:[
-     {t:"Failing it eliminates the explanation", ok:true, why:"Passing keeps the explanation alive but doesn’t prove it. Hoop evidence is necessary for the explanation but not unique to it."},
-     {t:"Passing it proves the explanation beyond doubt", why:"That would be a doubly decisive or, in a weaker form, a smoking-gun test."},
-     {t:"It barely changes confidence either way", why:"That describes a straw-in-the-wind test."},
-     {t:"It measures intercoder reliability", why:"That is a content-analysis check, not a process-tracing test."}
+     {t:"Failing it eliminates the explanation", ok:true, why:"If an explanation passes the hoop test, it stays alive, but it isn’t proved. The evidence is necessary for the explanation but not unique to it."},
+     {t:"Passing it proves the explanation beyond doubt", why:"Only a doubly decisive test does this, or a smoking-gun test in a weaker form."},
+     {t:"It barely changes confidence either way", why:"A straw-in-the-wind test barely changes your confidence."},
+     {t:"It measures intercoder reliability", why:"Intercoder reliability is a check for content analysis. Process tracing doesn’t use it."}
    ]},
    {id:"e4u3-q16", lesson:"e4u3-l2", level:2, q:"Explanation A says a minister resigned because of a corruption inquiry. A private letter written the day before, saying “I must go before the inquiry reports”, is found. Leaders rarely leave such letters. What kind of evidence is it for A?", options:[
-     {t:"A smoking gun: strong support for A if found", ok:true, why:"Not finding it would not have ruled A out. The letter is close to unique to A, but not certain to exist even if A is true."},
-     {t:"A hoop test: A must pass it to survive", why:"A could be true without such a letter, so it isn’t required."},
-     {t:"A straw in the wind: weak either way", why:"A direct statement of the motive just before the event is much stronger than that."},
-     {t:"Not evidence at all, because it is a private letter", why:"Private documents are often the most revealing evidence, after source criticism."}
+     {t:"A smoking gun: strong support for A if found", ok:true, why:"A letter like this is close to unique to A. But A could be true without it, so if nobody had found the letter, that wouldn’t have ruled A out."},
+     {t:"A hoop test: A must pass it to survive", why:"Explanation A could be true without such a letter, so it isn’t required."},
+     {t:"A straw in the wind: weak either way", why:"The minister states the motive directly, just before the event. This is much stronger than a straw in the wind."},
+     {t:"Not evidence at all, because it is a private letter", why:"Private documents are often the most revealing evidence, once you’ve checked them with source criticism."}
    ]},
    {id:"e4u3-q17", lesson:"e4u3-l2", level:3, q:"Dmitri’s case study shows that every step of his favored explanation can be found in the documents. A reviewer is unconvinced. What is the most likely reason?", options:[
-     {t:"He didn’t test his story against rival explanations", ok:true, why:"Without rivals and the evidence each predicts, the same documents might fit another story equally well. Process tracing gains its strength from comparing rival explanations against evidence that distinguishes them."},
-     {t:"Documents can never be used in process tracing", why:"Documents are central to process tracing."},
-     {t:"He should have used a regression instead", why:"Within-case evidence is the right kind for process tracing; the problem is the missing rivals."},
-     {t:"Finding evidence for every step is a sign of fabrication", why:"Not necessarily. The issue is whether the evidence discriminates between explanations."}
+     {t:"He didn’t test his story against rival explanations", ok:true, why:"The same documents might fit another story equally well. Process tracing gets its strength from comparing rival explanations and finding evidence that separates them."},
+     {t:"Documents can never be used in process tracing", why:"Documents are a central source for process tracing."},
+     {t:"He should have used a regression instead", why:"Evidence from inside the case is the right kind for process tracing, so a regression isn’t what’s missing."},
+     {t:"Finding evidence for every step is a sign of fabrication", why:"Finding evidence for every step doesn’t mean that Dmitri made it up. The question is whether the evidence separates his explanation from others."}
    ]},
    {id:"e4u3-q18", lesson:"e4u3-l2", level:2, q:"Which counterfactual best follows Tetlock and Belkin’s minimal-rewrite rule?", options:[
-     {t:"If the warning cable had reached the capital before the vote rather than after, the vote might have gone the other way", ok:true, why:"It changes one small, plausible detail and keeps the rest of history intact."},
-     {t:"If the country had never existed, the crisis wouldn’t have happened", why:"Deleting a whole country rewrites far too much for anything to follow."},
-     {t:"If all leaders had been pacifists, there would have been no war", why:"A sweeping, implausible change that can’t test a specific claim."},
-     {t:"If the twentieth century had had no nationalism, borders would be different", why:"A vast rewrite with countless knock-on changes."}
+     {t:"If the warning cable had reached the capital before the vote rather than after, the vote might have gone the other way", ok:true, why:"This changes one small, plausible detail and keeps the rest of history as it was."},
+     {t:"If the country had never existed, the crisis wouldn’t have happened", why:"If you delete a whole country, you rewrite so much that you can’t say what would follow."},
+     {t:"If all leaders had been pacifists, there would have been no war", why:"This change is sweeping and implausible, so it can’t test a specific claim."},
+     {t:"If the twentieth century had had no nationalism, borders would be different", why:"This would rewrite a whole century and change countless other things."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e4u3-q19", lesson:"e4u3-l3", level:1, q:"What is the main difference between content analysis and discourse analysis?", options:[
-     {t:"One counts features by rules; the other interprets meanings", ok:true, why:"Content analysis systematically counts features of texts with repeatable rules; discourse analysis interprets how texts produce meanings that make actions thinkable. Many projects use both."},
-     {t:"Content analysis studies speeches and discourse analysis studies treaties", why:"Both can study any kind of text."},
-     {t:"Discourse analysis needs computers and content analysis doesn’t", why:"Content analysis is more often computer-assisted; discourse analysis is usually close reading."},
-     {t:"They are the same method with different names", why:"They rest on different aims and standards."}
+     {t:"One counts features by rules; the other interprets meanings", ok:true, why:"Content analysis counts features of texts with rules that others can repeat. Discourse analysis interprets how texts create meanings that make actions thinkable. Many projects use both."},
+     {t:"Content analysis studies speeches and discourse analysis studies treaties", why:"Both methods can be used on any kind of text."},
+     {t:"Discourse analysis needs computers and content analysis doesn’t", why:"It’s closer to the other way around. Content analysis uses computers more often, and discourse analysis is usually close reading."},
+     {t:"They are the same method with different names", why:"The two methods have different aims and standards."}
    ]},
    {id:"e4u3-q20", lesson:"e4u3-l3", level:2, q:"A speech repeatedly calls a group of protesters “foreign-funded” and “disloyal”. Which of Doty’s tools picks this out?", options:[
-     {t:"Predication", ok:true, why:"Predication is the qualities a text attaches to a subject."},
-     {t:"Presupposition", why:"Presupposition is what a text takes for granted as background, not the labels attached to a subject."},
-     {t:"Intercoder reliability", why:"That is a content-analysis quality check, not a discourse tool."},
-     {t:"Mirror statistics", why:"That is a trade-data concept."}
+     {t:"Predication", ok:true, why:"Predication means the qualities that a text attaches to a subject. This speech attaches “foreign-funded” and “disloyal” to the protesters."},
+     {t:"Presupposition", why:"Presupposition is what a text takes for granted as background, not the labels it attaches to a subject."},
+     {t:"Intercoder reliability", why:"Intercoder reliability is a quality check in content analysis, not one of Doty’s tools."},
+     {t:"Mirror statistics", why:"Mirror statistics is a term from trade data."}
    ]},
    {id:"e4u3-q21", lesson:"e4u3-l3", level:2, q:"Two coders agree on 45 of 60 speeches. Why might Krippendorff’s alpha be lower than their 75% simple agreement?", options:[
-     {t:"Because alpha corrects for the agreement expected by chance, which simple percentage agreement ignores", ok:true, why:"Some agreement happens by chance, especially when one category is common, so chance-corrected measures are lower."},
-     {t:"Because alpha only counts disagreements", why:"Alpha compares observed with chance-expected disagreement; it doesn’t simply count disagreements."},
-     {t:"Because alpha is always exactly half of simple agreement", why:"There is no fixed relationship; it depends on the distribution of codes."},
-     {t:"Because simple agreement counts each speech twice", why:"It doesn’t. 45 ÷ 60 is 75%."}
+     {t:"Because alpha corrects for the agreement expected by chance, which simple percentage agreement ignores", ok:true, why:"Two coders agree on some speeches just by chance, especially when one category is common. Alpha corrects for this, so it’s lower."},
+     {t:"Because alpha only counts disagreements", why:"Alpha compares the disagreement that was observed with the disagreement expected by chance. It doesn’t only count disagreements."},
+     {t:"Because alpha is always exactly half of simple agreement", why:"There’s no fixed relationship between the two. It depends on how the codes are distributed."},
+     {t:"Because simple agreement counts each speech twice", why:"Simple agreement counts each speech once: 45 ÷ 60 is 75%."}
    ]},
    {id:"e4u3-q22", lesson:"e4u3-l3", level:1, q:"What is JACAR?", options:[
-     {t:"An online archive of Japanese historical records", ok:true, why:"It is the Japan Center for Asian Historical Records, under the National Archives of Japan, opened in 2001. It provides digitized records from three sources: the National Archives, the Foreign Ministry’s Diplomatic Archives and the Defence Ministry’s military history collections."},
-     {t:"A conflict dataset maintained by a university in Sweden", why:"That describes UCDP."},
-     {t:"The US State Department’s documentary series", why:"That is *Foreign Relations of the United States* (FRUS)."},
-     {t:"A trade database run by the UN", why:"That is UN Comtrade."}
+     {t:"An online archive of Japanese historical records", ok:true, why:"JACAR is the Japan Center for Asian Historical Records, under the National Archives of Japan. It opened in 2001 and has digitized records from three sources: the National Archives, the Foreign Ministry’s Diplomatic Archives and the Defence Ministry’s military history collections."},
+     {t:"A conflict dataset maintained by a university in Sweden", why:"The Swedish conflict dataset is called UCDP."},
+     {t:"The US State Department’s documentary series", why:"The State Department’s series is called *Foreign Relations of the United States* (FRUS)."},
+     {t:"A trade database run by the UN", why:"The UN’s trade database is called UN Comtrade."}
    ]},
    {id:"e4u3-q23", lesson:"e4u3-l3", level:3, q:"Tomás finds an ambassador’s cable saying the host government “warmly welcomed” a proposal, and writes that the host government supported it. What should a careful historian do first?", options:[
-     {t:"Ask who wrote it and why, and check other sources", ok:true, why:"Ask for whom it was written, and check it against sources such as the host government’s own records. The cable shows what the ambassador reported, possibly to please his own ministry. Source criticism and multi-archival checks come first."},
-     {t:"Accept it, because diplomatic cables are always accurate", why:"Cables are written by people with interests and audiences; they need source criticism."},
-     {t:"Discard it, because cables are always biased", why:"Biased sources can still be valuable evidence, read critically."},
-     {t:"Count how many times the word “welcomed” appears in the file", why:"Counting words won’t tell him whether the report was accurate."}
+     {t:"Ask who wrote it and why, and check other sources", ok:true, why:"The cable shows what the ambassador reported, possibly to please his own ministry. Tomás should also ask whom it was written for and check it against sources such as the host government’s own records."},
+     {t:"Accept it, because diplomatic cables are always accurate", why:"The people who write cables have their own interests and audiences, so cables need source criticism."},
+     {t:"Discard it, because cables are always biased", why:"A biased source can still be valuable evidence if you read it critically."},
+     {t:"Count how many times the word “welcomed” appears in the file", why:"The number of times a word appears won’t tell Tomás whether the report was accurate."}
    ]},
    {id:"e4u3-q24", lesson:"e4u3-l3", level:2, q:"Priya finds no record of any objection to a policy in a foreign ministry file. What can she conclude?", options:[
-     {t:"Only that no objection appears in this file", ok:true, why:"Objections may have been oral, filed elsewhere, destroyed or still closed. An archival silence is not proof of absence. Trouillot showed how silences enter at every stage of making records and histories."},
-     {t:"That nobody in the ministry objected to the policy", why:"Absence from one file can’t establish that nothing happened."},
-     {t:"That the file was falsified", why:"There is no evidence of that; silences are normal in archives."},
-     {t:"That the archive is useless", why:"The file can still tell her much; she just can’t infer absence from silence."}
+     {t:"Only that no objection appears in this file", ok:true, why:"People may have objected out loud, or the record may be filed elsewhere, destroyed or still closed. Trouillot showed that silences enter at every stage of making records and histories."},
+     {t:"That nobody in the ministry objected to the policy", why:"One file without objections can’t show that nobody objected."},
+     {t:"That the file was falsified", why:"Priya has no reason to think that the file was falsified. Archives often have gaps."},
+     {t:"That the archive is useless", why:"The file can still tell Priya a lot. It just can’t tell her that something never happened."}
    ]},
    {id:"e4u3-q25", lesson:"e4u3-l3", level:2, q:"A workshop is held under the Chatham House Rule. Which use of what was said is allowed?", options:[
-     {t:"Using the information without revealing who said it or their affiliation", ok:true, why:"That is exactly what the Rule permits."},
-     {t:"Quoting a speaker by name if the quote is accurate", why:"Naming the speaker breaks the Rule, however accurate the quote."},
-     {t:"Naming the speaker’s ministry but not the speaker", why:"The Rule protects affiliation as well as identity."},
+     {t:"Using the information without revealing who said it or their affiliation", ok:true, why:"The Rule lets you use the information as long as you protect the speaker’s identity and affiliation."},
+     {t:"Quoting a speaker by name if the quote is accurate", why:"If you name the speaker, you break the Rule, however accurate the quote is."},
+     {t:"Naming the speaker’s ministry but not the speaker", why:"The Rule protects the speaker’s affiliation as well as their identity."},
      {t:"Nothing: the information can’t be used at all", why:"The Rule explicitly allows participants to use the information they receive."}
    ]},
    {id:"e4u3-q26", lesson:"e4u3-l3", level:3, q:"Ana interviews several retired negotiators, who all describe their own country’s side as flexible and the other side as rigid. What is the best way to treat these accounts?", options:[
-     {t:"As each side’s memory of the talks, to be cross-checked", ok:true, why:"They show how each side remembers and presents the talks, and should be checked against documents and the other side’s accounts. Elite accounts are valuable but can be self-serving; triangulation and attention to what they choose to say are key."},
-     {t:"As a reliable record, because they were in the room", why:"Being present doesn’t prevent memory errors, hindsight or self-justification."},
-     {t:"As worthless, because elites always lie", why:"Elite interviews are an important source; they just need cross-checking."},
-     {t:"As proof that the other side was rigid, since several people said so", why:"Several people from the same side can share the same perspective; agreement helps only if the sources are independent."}
+     {t:"As each side’s memory of the talks, to be cross-checked", ok:true, why:"The interviews show how each side remembers and presents the talks. Elite accounts are valuable but can be self-serving, so Ana should check them against documents and the other side’s accounts (triangulation). She should also notice what people choose to say."},
+     {t:"As a reliable record, because they were in the room", why:"People who were in the room can still misremember, judge with hindsight or justify themselves."},
+     {t:"As worthless, because elites always lie", why:"Elite interviews are an important source, but Ana needs to cross-check them."},
+     {t:"As proof that the other side was rigid, since several people said so", why:"People from the same side can share the same view of events. Their agreement helps only if the sources are independent."}
    ]},
    {id:"e4u3-q27", lesson:"e4u3-l3", level:1, q:"Which study is a classic example of ethnographic fieldwork in IR?", options:[
-     {t:"Séverine Autesserre’s *Peaceland* (2014), on the everyday practices of international peacebuilders", ok:true, why:"It is based on long fieldwork among interveners and shows how their routines shaped outcomes."},
-     {t:"A regression of trade data from UN Comtrade", why:"That is large-N quantitative work, not ethnography."},
-     {t:"Mill’s *A System of Logic* (1843)", why:"That is a work of logic and philosophy of science."},
-     {t:"A count of UN General Debate speeches", why:"That is content analysis."}
+     {t:"Séverine Autesserre’s *Peaceland* (2014), on the everyday practices of international peacebuilders", ok:true, why:"Autesserre did long fieldwork among interveners. The book shows how their everyday routines shaped outcomes."},
+     {t:"A regression of trade data from UN Comtrade", why:"A regression of trade data is large-N quantitative work, not ethnography."},
+     {t:"Mill’s *A System of Logic* (1843)", why:"Mill’s book is about logic and the philosophy of science."},
+     {t:"A count of UN General Debate speeches", why:"Counting speeches is content analysis, not ethnography."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e4u3-q28", lesson:"e4u3-l4", level:1, q:"Which pairing of dataset and coverage is correct (as of November 2026)?", options:[
      {t:"SIPRI Military Expenditure Database: military spending, 1949–2025", ok:true, why:"SIPRI’s database gives consistent series for 1949–2025."},
-     {t:"V-Dem: trade by product and partner since 1962", why:"That describes UN Comtrade. V-Dem measures democracy, 1789–2025."},
-     {t:"UCDP: wars since 1816", why:"That is Correlates of War. UCDP’s state-based conflict data start in 1946."},
-     {t:"UN Comtrade: democracy indices since 1789", why:"That is V-Dem. Comtrade covers trade from 1962."}
+     {t:"V-Dem: trade by product and partner since 1962", why:"UN Comtrade has trade data like this. V-Dem measures democracy, 1789–2025."},
+     {t:"UCDP: wars since 1816", why:"Correlates of War covers wars since 1816. UCDP’s state-based conflict data start in 1946."},
+     {t:"UN Comtrade: democracy indices since 1789", why:"V-Dem has democracy indices since 1789. Comtrade covers trade from 1962."}
    ]},
    {id:"e4u3-q29", lesson:"e4u3-l4", level:1, q:"What does SIPRI’s trend-indicator value (TIV) measure?", options:[
-     {t:"The volume of military resources transferred, not the financial value of arms deals", ok:true, why:"TIVs are based on unit production costs of a core set of weapons, so they show volume trends, not sale prices."},
-     {t:"The price paid for each arms sale", why:"SIPRI publishes separate estimates of financial value; TIVs are not prices."},
-     {t:"The number of soldiers in each army", why:"Military personnel counts appear in other data, such as Correlates of War."},
-     {t:"A country’s total military budget", why:"That is in SIPRI’s Military Expenditure Database."}
+     {t:"The volume of military resources transferred, not the financial value of arms deals", ok:true, why:"SIPRI bases TIVs on what it costs to produce a core set of weapons. They show trends in volume, not sale prices."},
+     {t:"The price paid for each arms sale", why:"SIPRI publishes separate estimates of financial value. TIVs aren’t prices."},
+     {t:"The number of soldiers in each army", why:"You can find numbers of military personnel in other data, such as Correlates of War."},
+     {t:"A country’s total military budget", why:"Military budgets are in SIPRI’s Military Expenditure Database."}
    ]},
    {id:"e4u3-q30", lesson:"e4u3-l4", level:2, q:"Country A reports exporting goods worth 200 million dollars to Country B; B reports importing 215 million from A in the same year. What is the most likely explanation?", options:[
-     {t:"Normal mirror-statistics differences", ok:true, why:"For example, imports are valued with freight and insurance (CIF) and exports without (FOB), and timing and classification differ. UN Comtrade notes that partner figures usually don’t match for these reasons."},
+     {t:"Normal mirror-statistics differences", ok:true, why:"Imports are usually valued with freight and insurance (CIF) and exports without (FOB), and timing and classification can differ. UN Comtrade notes that partner figures usually don’t match for these reasons."},
      {t:"One of the two governments must be lying about its trade", why:"Gaps of this size are common and have ordinary technical causes."},
-     {t:"The goods were destroyed in transit", why:"Possible in rare cases, but the usual reasons are valuation, timing and classification."},
-     {t:"Comtrade made a calculation error", why:"Comtrade publishes what countries report; differences between reporters are expected."}
+     {t:"The goods were destroyed in transit", why:"Goods may be lost in rare cases, but gaps like this usually come from differences in valuation, timing and classification."},
+     {t:"Comtrade made a calculation error", why:"Comtrade publishes what countries report, so differences between two countries’ reports are expected."}
    ]},
    {id:"e4u3-q31", lesson:"e4u3-l4", level:3, q:"Suppose a study finds that countries receiving more foreign aid grow more slowly, and concludes that aid harms growth. Which objection is strongest?", options:[
-     {t:"Selection: aid goes to countries already in difficulty", ok:true, why:"If donors target struggling economies, recipients were different before any aid arrived, so the comparison mixes aid’s effect with those prior differences. (The same point can be put as reverse causality: slow growth attracts aid.)"},
+     {t:"Selection: aid goes to countries already in difficulty", ok:true, why:"If donors choose struggling economies, those countries were already different before any aid arrived. The comparison then mixes the effect of aid with these earlier differences. (You can also call this reverse causality, because slow growth attracts aid.)"},
      {t:"Aid data are never published", why:"Aid data are widely published, for example in the World Development Indicators."},
-     {t:"Growth can’t be measured", why:"Growth is measured routinely; the problem is the causal inference."},
-     {t:"There is no objection: a correlation in many countries proves causation", why:"Correlation across many cases still faces selection, confounding and reverse causality."}
+     {t:"Growth can’t be measured", why:"Growth is measured all the time. The problem is the conclusion about cause and effect."},
+     {t:"There is no objection: a correlation in many countries proves causation", why:"Even across many cases, a correlation may come from selection, confounding or reverse causality."}
    ]},
    {id:"e4u3-q32", lesson:"e4u3-l4", level:2, q:"A multiple regression reports a coefficient of −0.04 on “shared membership of a regional organization”, holding distance, trade and regime type constant. What does “holding constant” mean here?", options:[
-     {t:"The estimate compares pairs alike on those measured factors", ok:true, why:"Those measured factors are then not driving the estimate. Controls make the comparison like with like on the measured factors, though not on unmeasured ones."},
-     {t:"Distance, trade and regime type did not change during the study", why:"They can vary across cases and years; the model adjusts for them statistically."},
-     {t:"Those factors have no effect on conflict", why:"They may have large effects; holding them constant separates their influence from membership’s."},
-     {t:"Every possible cause has now been accounted for", why:"Only measured factors are held constant; unmeasured confounders remain possible."}
+     {t:"The estimate compares pairs alike on those measured factors", ok:true, why:"Controls make the comparison like with like on the measured factors, so these factors aren’t driving the estimate. Unmeasured factors still could."},
+     {t:"Distance, trade and regime type did not change during the study", why:"Distance, trade and regime type can vary across cases and years. The model adjusts for them statistically."},
+     {t:"Those factors have no effect on conflict", why:"These factors may have large effects. By holding them constant, the model separates their influence from the influence of membership."},
+     {t:"Every possible cause has now been accounted for", why:"The model holds only measured factors constant, so there may still be unmeasured confounders."}
    ]},
    {id:"e4u3-q33", lesson:"e4u3-l4", level:2, q:"Keshk, Reuveny and Pollins (2010) argued about trade and conflict. What was their main claim?", options:[
-     {t:"That the effect runs mainly from conflict to trade", ok:true, why:"Conflict reduces trade, while evidence that trade brings peace is weak. They stressed reverse causality; Hegre, Oneal and Russett (2010) replied that trade does promote peace."},
-     {t:"That trade always prevents war", why:"That is the strong liberal view they challenged."},
-     {t:"That trade and conflict are unrelated in every dataset", why:"They found a strong link from conflict to trade."},
-     {t:"That democracy has no effect on anything", why:"Their argument concerned the direction of the trade–conflict link."}
+     {t:"That the effect runs mainly from conflict to trade", ok:true, why:"In their view, conflict reduces trade, and the evidence that trade brings peace is weak. This is an argument about reverse causality. Hegre, Oneal and Russett (2010) replied that trade does promote peace."},
+     {t:"That trade always prevents war", why:"This is the strong liberal view, and the three authors challenged it."},
+     {t:"That trade and conflict are unrelated in every dataset", why:"The three authors found a strong link between trade and conflict."},
+     {t:"That democracy has no effect on anything", why:"The three authors argued about the direction of the link between trade and conflict, not about democracy."}
    ]},
    {id:"e4u3-q34", lesson:"e4u3-l4", level:1, q:"Which statement about statistical significance is correct?", options:[
-     {t:"A significant result may still be small", ok:true, why:"Significance concerns uncertainty, not importance. With large datasets, tiny effects can be statistically significant."},
-     {t:"A significant result proves causation", why:"Significance says nothing about whether a design rules out confounding or reverse causality."},
-     {t:"A significant result is always large", why:"Size and significance are different things."},
-     {t:"Significance means the data were collected correctly", why:"Significance tests assume the data are sound; they don’t check it."}
+     {t:"A significant result may still be small", ok:true, why:"Significance is about uncertainty, not importance. In a large dataset, even a tiny effect can be statistically significant."},
+     {t:"A significant result proves causation", why:"Significance doesn’t tell you whether a design rules out confounding or reverse causality."},
+     {t:"A significant result is always large", why:"A result can be significant without being large, because significance is about uncertainty."},
+     {t:"Significance means the data were collected correctly", why:"Significance tests assume that the data are sound. They don’t check it."}
    ]},
    {id:"e4u3-q35", lesson:"e4u3-l4", level:3, q:"In nested analysis, Fatima’s large-N model fits poorly: many countries are far from the regression line. What does Lieberman recommend next?", options:[
-     {t:"Study the deviant cases far from the line", ok:true, why:"Off-the-line cases show what the model is missing; then return to the large-N analysis. When the model is weak, model-building case studies of poorly predicted cases help improve it."},
-     {t:"Study only on-the-line cases to confirm the model", why:"That suits a robust model; with a poor fit, the priority is to find missing factors."},
-     {t:"Abandon the research entirely", why:"A poor fit is information; nested analysis is designed to use it."},
-     {t:"Delete the cases far from the line", why:"Removing awkward cases to improve the fit would bias the results."}
+     {t:"Study the deviant cases far from the line", ok:true, why:"Cases off the line can show Fatima what the model is missing. She can use them to improve the model and then return to the large-N analysis."},
+     {t:"Study only on-the-line cases to confirm the model", why:"This suits a model that fits well. Fatima’s model fits poorly, so she first needs to find the missing factors."},
+     {t:"Abandon the research entirely", why:"A poor fit is useful information, and nested analysis is designed to use it."},
+     {t:"Delete the cases far from the line", why:"If Fatima removes awkward cases to improve the fit, she biases her results."}
    ]},
    {id:"e4u3-q36", lesson:"e4u3-l4", level:2, q:"Which design is a difference-in-differences comparison?", options:[
-     {t:"Comparing joiners’ change in trade with non-joiners’ change", ok:true, why:"It compares how trade changed before and after joining with how it changed for similar non-joiners over the same years. That is changes in an affected group against changes in an unaffected group."},
-     {t:"Comparing joiners’ trade after joining with non-joiners’ trade in the same year", why:"That is a single after-only comparison; it can’t remove pre-existing differences."},
-     {t:"Interviewing officials about whether trade rose", why:"Interviews can reveal mechanisms, but this is not a difference-in-differences design."},
-     {t:"Counting how many agreements each country has signed", why:"A count is descriptive, not a causal design."}
+     {t:"Comparing joiners’ change in trade with non-joiners’ change", ok:true, why:"This design compares change with change. You look at how trade changed for the joiners before and after joining, and at how it changed for similar non-joiners over the same years."},
+     {t:"Comparing joiners’ trade after joining with non-joiners’ trade in the same year", why:"This comparison looks only at the time after joining, so it can’t remove differences that were already there before."},
+     {t:"Interviewing officials about whether trade rose", why:"Interviews can reveal mechanisms, but they don’t compare changes in two groups."},
+     {t:"Counting how many agreements each country has signed", why:"A count only describes something. It isn’t a causal design."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e4u3-q37", lesson:"e4u3-l5", level:1, q:"How are IR literature reviews typically organized?", options:[
-     {t:"By debates and schools of thought", ok:true, why:"The review usually ends with the gap the project fills. Grouping sources into camps that answer the puzzle differently is the usual IR shape."},
-     {t:"One paragraph per source, in the order you read them", why:"That is an annotated list, not a review; it summarizes rather than synthesizes."},
-     {t:"Alphabetically by author", why:"That is how a reference list is ordered, not a review."},
-     {t:"Only by publication date, oldest first", why:"Chronology can help within a section, but reviews are organized around arguments."}
+     {t:"By debates and schools of thought", ok:true, why:"An IR review usually groups sources into camps that answer the puzzle differently. It often ends with the gap that the project fills."},
+     {t:"One paragraph per source, in the order you read them", why:"This would be an annotated list. It summarizes each source but doesn’t bring them together."},
+     {t:"Alphabetically by author", why:"A reference list is in alphabetical order, but a review isn’t."},
+     {t:"Only by publication date, oldest first", why:"Order in time can help within a section, but a review is organized around arguments."}
    ]},
    {id:"e4u3-q38", lesson:"e4u3-l5", level:2, q:"“Every existing study of this policy relies on official speeches; none uses archives or interviews.” What kind of gap is this?", options:[
-     {t:"A methodological gap", ok:true, why:"It is about how the question has been studied: one kind of evidence only."},
-     {t:"An empirical gap", why:"An empirical gap is a case, region or period not yet studied."},
-     {t:"A theoretical gap", why:"A theoretical gap is an untested explanation or comparison of theories."},
-     {t:"No gap at all", why:"Relying on one kind of evidence is a recognized gap."}
+     {t:"A methodological gap", ok:true, why:"The gap is about how the question has been studied, because every study used only one kind of evidence."},
+     {t:"An empirical gap", why:"An empirical gap is a case, region or period that nobody has studied yet."},
+     {t:"A theoretical gap", why:"There’s a theoretical gap when an explanation hasn’t been tested or theories haven’t been compared."},
+     {t:"No gap at all", why:"When all studies rely on one kind of evidence, researchers do recognize that as a gap."}
    ]},
    {id:"e4u3-q39", lesson:"e4u3-l5", level:3, q:"Oluwaseun’s question asks how often regional organizations in Africa and Asia have suspended members since 1990. His proposed method is three in-depth interviews with officials. What is the main problem?", options:[
-     {t:"Three interviews can’t establish how often something happens", ok:true, why:"A “how often” question needs systematic data on all relevant cases. The golden thread is broken: the method can’t answer the question. He needs a dataset or systematic document search (interviews could add context)."},
-     {t:"Interviews are never allowed in IR", why:"Interviews are common in IR; they just don’t answer frequency questions."},
-     {t:"Regional organizations in Africa and Asia never suspend members", why:"Some do; the African Union, for example, has suspended members after coups. The issue is the design."},
-     {t:"He needs a least-likely case", why:"Case selection isn’t the issue; a frequency question needs coverage of all cases."}
+     {t:"Three interviews can’t establish how often something happens", ok:true, why:"The golden thread is broken, because the method can’t answer the question. Oluwaseun needs systematic data on all relevant cases, from a dataset or a systematic document search. Interviews could add context."},
+     {t:"Interviews are never allowed in IR", why:"Interviews are common in IR. They just can’t show how often something happens."},
+     {t:"Regional organizations in Africa and Asia never suspend members", why:"Some of them do. The African Union, for example, has suspended members after coups. Oluwaseun’s problem is his design."},
+     {t:"He needs a least-likely case", why:"Choosing a different case won’t help Oluwaseun. A question about frequency needs all the cases."}
    ]},
    {id:"e4u3-q40", lesson:"e4u3-l5", level:2, q:"Hana will interview activists in a country where criticizing the government is dangerous. Which consent procedure is usually safest?", options:[
-     {t:"Oral consent, without writing down names", ok:true, why:"Give a clear explanation first. A signed form creates a record linking named people to the research, which could endanger them."},
-     {t:"Signed consent forms stored with the transcripts", why:"This creates exactly the record that could identify participants if seized."},
-     {t:"No consent, to protect participants", why:"Consent is still required; the question is how to record it safely."},
-     {t:"Posting consent forms online for transparency", why:"That would expose participants publicly."}
+     {t:"Oral consent, without writing down names", ok:true, why:"A signed form would link named people to the research, which could put them in danger. Hana should give a clear explanation before she asks for consent."},
+     {t:"Signed consent forms stored with the transcripts", why:"If someone seized these files, they could identify the participants."},
+     {t:"No consent, to protect participants", why:"Hana still needs consent. She has to find a safe way to record it."},
+     {t:"Posting consent forms online for transparency", why:"Everyone could then see who took part, including the authorities."}
    ]},
    {id:"e4u3-q41", lesson:"e4u3-l5", level:1, q:"Before planning fieldwork in another country, which check is essential?", options:[
-     {t:"Whether permits or local ethics approval are needed", ok:true, why:"Some countries require a research permit, a specific visa or local ethics approval. Approvals can take months. Ignoring them can endanger you and your partners."},
-     {t:"Whether the country’s capital has a good airport", why:"Practical, but not an ethical or legal requirement for research."},
-     {t:"Whether your favorite theory applies there", why:"The research should test the theory, not presuppose it."},
-     {t:"Whether you can avoid ethics review by traveling as a tourist", why:"Deliberately evading ethics review and local rules is unethical and may be illegal."}
+     {t:"Whether permits or local ethics approval are needed", ok:true, why:"Some countries require a research permit, a specific visa or local ethics approval, and approvals can take months. If you ignore this, you can put yourself and your partners in danger."},
+     {t:"Whether the country’s capital has a good airport", why:"A good airport is practical, but it isn’t an ethical or legal requirement for research."},
+     {t:"Whether your favorite theory applies there", why:"Your research should test the theory, so you can’t assume that it applies."},
+     {t:"Whether you can avoid ethics review by traveling as a tourist", why:"Avoiding ethics review and local rules on purpose is unethical, and it may be illegal."}
    ]},
    {id:"e4u3-q42", lesson:"e4u3-l5", level:2, q:"Which sentence follows IR writing conventions best?", options:[
-     {t:"“As of November 2026, the foreign ministry said talks should resume.”", ok:true, why:"It dates a changeable fact and says which part of the state spoke. Naming the spokesperson would make it even more precise."},
-     {t:"“Today the country thinks talks should resume.”", why:"“Today” will date badly, and “the country thinks” doesn’t say who held the view."},
-     {t:"“Everyone knows that talks should resume, so there is no debate.”", why:"Unsupported and vague; academic writing attributes positions."},
-     {t:"“The country obviously wants peace.”", why:"“Obviously” asserts rather than evidences, and the actor is vague."}
+     {t:"“As of November 2026, the foreign ministry said talks should resume.”", ok:true, why:"The sentence gives a date for a fact that can change and says which part of the state spoke. With the spokesperson’s name, it would be even more precise."},
+     {t:"“Today the country thinks talks should resume.”", why:"“Today” will soon be out of date, and “the country thinks” doesn’t say who held the view."},
+     {t:"“Everyone knows that talks should resume, so there is no debate.”", why:"The sentence is vague and gives no support. Academic writing says who holds each position."},
+     {t:"“The country obviously wants peace.”", why:"“Obviously” claims something without giving evidence, and “the country” doesn’t say who wants peace."}
    ]},
    {id:"e4u3-q43", lesson:"e4u3-l5", level:3, q:"A local research assistant did much of the translation and interpretation for Lucía’s interviews. Naming the assistant could put them at risk. What should Lucía do?", options:[
-     {t:"Credit them in a way agreed with the assistant", ok:true, why:"For example, she might credit them without the full name, and discuss co-authorship if their intellectual input was substantial. Fair credit and safety both matter; agree with the assistant how they are credited."},
-     {t:"Leave the assistant out entirely", why:"Erasing collaborators’ work is a long-criticized problem in international research."},
-     {t:"Name them fully anyway, because credit always comes first", why:"Credit must not endanger the person it is meant to honor."},
-     {t:"List herself as translator", why:"Claiming someone else’s work is a breach of research integrity."}
+     {t:"Credit them in a way agreed with the assistant", ok:true, why:"Lucía might credit the assistant without the full name, for example. She should also discuss co-authorship if the assistant contributed a lot of ideas."},
+     {t:"Leave the assistant out entirely", why:"Leaving out collaborators’ work is a problem that people have criticized in international research for a long time."},
+     {t:"Name them fully anyway, because credit always comes first", why:"Credit is meant to honor the assistant, so it mustn’t put them in danger."},
+     {t:"List herself as translator", why:"If Lucía claims someone else’s work as her own, she breaks the rules of research integrity."}
    ]},
    {id:"e4u3-q44", lesson:"e4u3-l5", level:1, q:"How should a research paper cite a UN Security Council resolution?", options:[
-     {t:"By its document symbol and year, such as S/RES/1325 (2000)", ok:true, why:"UN documents are identified by their official symbols."},
-     {t:"By the name of the news site that reported it", why:"Cite the primary document, not a secondary report."},
-     {t:"By the date only", why:"Many documents share dates; the symbol identifies the document."},
+     {t:"By its document symbol and year, such as S/RES/1325 (2000)", ok:true, why:"Every UN document has an official symbol, so readers can find the resolution with it."},
+     {t:"By the name of the news site that reported it", why:"Cite the primary document, not a report about it."},
+     {t:"By the date only", why:"Many documents share the same date, so a date alone doesn’t identify the resolution."},
      {t:"Resolutions don’t need citations", why:"Every source, including primary documents, needs a citation."}
    ]},
    {id:"e4u3-q45", lesson:"e4u3-l5", level:2, q:"Where countries use different names for a disputed place, what do many IR scholars do?", options:[
-     {t:"Give both names at first and explain which one they use", ok:true, why:"They also attribute each claim to those who make it. This keeps the writing neutral and transparent."},
-     {t:"Use only the name preferred by their own country’s government", why:"That signals a position in the dispute without explaining it."},
-     {t:"Avoid mentioning the place at all", why:"If it is relevant, it should be discussed; the issue is how to name it neutrally."},
-     {t:"Invent a new neutral name", why:"New names confuse readers; established names with explanation are clearer."}
+     {t:"Give both names at first and explain which one they use", ok:true, why:"They also say who makes each claim. This keeps the writing neutral and transparent."},
+     {t:"Use only the name preferred by their own country’s government", why:"If you use only one side’s name, you take a position in the dispute without explaining it."},
+     {t:"Avoid mentioning the place at all", why:"If the place is relevant, you should discuss it. You just need a neutral way to name it."},
+     {t:"Invent a new neutral name", why:"Readers won’t recognize a new name. It’s clearer to use established names and explain them."}
    ]}
   ]
 });

@@ -115,49 +115,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u28-l1-x1", after:1, type:"mcq", q:"Why did the Urals suit Russia’s government in the 1700s, according to Mark Bassin?", options:[
-      {t:"They were the highest mountains in the world known at that time", why:"They aren’t high, and height wasn’t the argument."},
-      {t:"They gave the empire a European center and an Asian Siberia, like other empires’ homelands and colonies", why:"Right. The line supported a new picture of Russia as a European empire.", ok:true},
-      {t:"Greek geographers had already put the border there, and Russian scholars wanted to respect that older tradition", why:"The Greeks used the river Tanais (the Don), far to the west of the Urals."},
-      {t:"A treaty with Sweden fixed the border of Europe there", why:"No treaty did this. Scholars proposed the line, and mapmakers copied it."}
+      {t:"They were the highest mountains in the world known at that time", why:"The Urals aren’t high, and nobody argued that they were."},
+      {t:"They gave the empire a European center and an Asian Siberia, like other empires’ homelands and colonies", why:"With this line, Russia could be seen as a European empire. It had a homeland in Europe and a colony in Asia.", ok:true},
+      {t:"Greek geographers had already put the border there, and Russian scholars wanted to respect that older tradition", why:"The Greeks drew the border at the river Tanais (the Don), far to the west of the Urals."},
+      {t:"A treaty with Sweden fixed the border of Europe there", why:"No treaty fixed this border. Scholars proposed the line, and mapmakers copied it."}
     ]},
     {id:"e4u28-l1-x2", after:2, type:"sort", q:"Sort these countries by membership, as of December 2026.", buckets:["In the EU and in Schengen","In the EU, not in Schengen","In Schengen, not in the EU","In neither, but in the Council of Europe"], items:[
-      {t:"Portugal", b:0, why:"It’s in both, and it uses the euro too."},
-      {t:"Bulgaria", b:0, why:"It joined the EU in 2007 and became a full Schengen member in January 2025."},
-      {t:"Ireland", b:1, why:"It’s an EU member that kept its own border checks."},
-      {t:"Cyprus", b:1, why:"In December 2026 member states had not yet decided on its entry to Schengen."},
-      {t:"Iceland", b:2, why:"It takes part in Schengen without being in the EU."},
-      {t:"Switzerland", b:2, why:"It joined Schengen by its own agreement."},
-      {t:"Serbia", b:3, why:"It’s a candidate for the EU and a member of the Council of Europe."},
-      {t:"United Kingdom", b:3, why:"It left the EU in 2020 and was never in Schengen. It was a founder of the Council of Europe."}
+      {t:"Portugal", b:0, why:"Portugal is in both, and it uses the euro too."},
+      {t:"Bulgaria", b:0, why:"Bulgaria joined the EU in 2007 and became a full Schengen member in January 2025."},
+      {t:"Ireland", b:1, why:"Ireland is in the EU, but it kept its own border checks."},
+      {t:"Cyprus", b:1, why:"Cyprus is in the EU, but in December 2026 the member states hadn’t yet decided on its entry to Schengen."},
+      {t:"Iceland", b:2, why:"Iceland takes part in Schengen without being in the EU."},
+      {t:"Switzerland", b:2, why:"Switzerland isn’t in the EU. It joined Schengen by its own agreement."},
+      {t:"Serbia", b:3, why:"Serbia is a candidate for the EU and a member of the Council of Europe."},
+      {t:"United Kingdom", b:3, why:"The UK left the EU in 2020 and was never in Schengen. It was one of the founders of the Council of Europe."}
     ]},
     {id:"e4u28-l1-x3", after:2, type:"number", q:"The Council of Europe has 46 members. All 27 EU states and all 4 non-EU Schengen states are among them. How many members are in neither the EU nor Schengen?", answer:15, tol:0, unit:"members", why:"46 − 27 − 4 = **15**. They include Türkiye, Ukraine, the United Kingdom, Serbia, Moldova, Georgia, Armenia and Azerbaijan.", wrongs:[
       {v:19, tol:0, why:"You subtracted only the 27 EU states. Norway, Iceland, Switzerland and Liechtenstein are in Schengen, so take away 4 more."},
-      {v:17, tol:0, why:"You subtracted all 29 Schengen states. But that leaves out Ireland and Cyprus, which are in the EU and not in Schengen."}
+      {v:17, tol:0, why:"You subtracted all 29 Schengen states. But then Ireland and Cyprus are still in your number, and they’re in the EU."}
     ], hint2:"Start with 46. Take away every EU state, then every Schengen state that isn’t in the EU."},
     {id:"e4u28-l1-x4", after:3, type:"order", q:"Put these steps in order, from the earliest to the latest.", items:[
-      {t:"The Council of Europe is founded", why:"1949."},
-      {t:"Türkiye signs an agreement that links it to the European Communities", why:"1963."},
-      {t:"Voters’ choice takes effect and Greenland leaves the European Community", why:"1985."},
-      {t:"Morocco applies to join the European Communities", why:"July 1987. Türkiye had applied in April."},
-      {t:"The Council of Europe opens a door to Armenia, Azerbaijan and Georgia", why:"1994. They joined in 1999 and 2001."},
-      {t:"The Council of Europe expels Russia", why:"March 16, 2022."}
+      {t:"The Council of Europe is founded", why:"The Council of Europe was founded in 1949, so it’s the oldest step here."},
+      {t:"Türkiye signs an agreement that links it to the European Communities", why:"Türkiye signed this agreement in 1963."},
+      {t:"Voters’ choice takes effect and Greenland leaves the European Community", why:"Greenland left in 1985, after its voters had chosen to go."},
+      {t:"Morocco applies to join the European Communities", why:"Morocco applied in July 1987. Türkiye had applied in April of the same year."},
+      {t:"The Council of Europe opens a door to Armenia, Azerbaijan and Georgia", why:"The door opened in 1994. The three countries joined in 1999 and 2001."},
+      {t:"The Council of Europe expels Russia", why:"Russia was expelled on March 16, 2022."}
     ]},
     {id:"e4u28-l1-x5", after:4, type:"match", q:"Match each writer to the argument.", pairs:[
-      ["Mark Bassin","The Ural line helped Russia to see itself as a European empire","His article of 1991 is about how the border was made."],
-      ["Larry Wolff","“Eastern Europe” was largely an idea of Western writers in the 1700s","The book is *Inventing Eastern Europe* (1994)."],
-      ["Maria Todorova","The Balkans were pictured as Europe’s incomplete self","The book is *Imagining the Balkans* (1997)."],
-      ["Milan Kundera","Prague and Warsaw belonged to the culture of the West","His essay of 1983 made the name “Central Europe” popular again."]
+      ["Mark Bassin","The Ural line helped Russia to see itself as a European empire","Bassin’s article of 1991 is about how this border was made."],
+      ["Larry Wolff","“Eastern Europe” was largely an idea of Western writers in the 1700s","Wolff wrote the book *Inventing Eastern Europe* (1994)."],
+      ["Maria Todorova","The Balkans were pictured as Europe’s incomplete self","Todorova wrote the book *Imagining the Balkans* (1997)."],
+      ["Milan Kundera","Prague and Warsaw belonged to the culture of the West","Kundera’s essay of 1983 made the name “Central Europe” popular again."]
     ]},
     {id:"e4u28-l1-x6", after:6, type:"spot", q:"Read this short text for a student website. Tap the parts that are wrong.", ask:"is wrong", parts:[
-      {t:"The Council of Europe has 46 members.", flag:false, why:"Correct, as of December 2026."},
+      {t:"The Council of Europe has 46 members.", flag:false, why:"The number is right, as of December 2026."},
       " ",
-      {t:"It is one of the main institutions of the EU.", flag:true, why:"Wrong. It’s a separate organization. The EU’s leaders meet in the *European Council*."},
+      {t:"It is one of the main institutions of the EU.", flag:true, why:"The Council of Europe is a separate organization. It’s easy to confuse it with the *European Council*, where the EU’s leaders meet."},
       " ",
-      {t:"Its court can hear a complaint from a person in Armenia.", flag:false, why:"Correct. Armenia has been a member since 2001."},
+      {t:"Its court can hear a complaint from a person in Armenia.", flag:false, why:"People in Armenia can go to this court, because their country has been a member since 2001."},
       " ",
-      {t:"Russia left it in 1991, when the Soviet Union ended.", flag:true, why:"Wrong. Russia joined in 1996 and was expelled in March 2022."},
+      {t:"Russia left it in 1991, when the Soviet Union ended.", flag:true, why:"Russia only joined in 1996. It was expelled in March 2022."},
       " ",
-      {t:"The EU and the Council of Europe use the same flag.", flag:false, why:"Correct. The Council of Europe used it first."}
+      {t:"The EU and the Council of Europe use the same flag.", flag:false, why:"They do share the flag. The Council of Europe used it first."}
     ]},
     {id:"e4u28-l1-x7", after:7, type:"explain", q:"A friend asks: “So, is Georgia in Europe or not?” Write a helpful answer that doesn’t just say yes or no.", size:"4–6 sentences", hint:"Which Europe? Who decided? What do Georgians’ own choices tell you?", model:"It depends on which Europe you mean. Atlases disagree, because the line between Europe and Asia in the Caucasus is a convention, and the UN’s statistics put Georgia in Western Asia. In politics, Georgia has been a member of the Council of Europe since 1999, so its citizens can use the European Court of Human Rights. It’s a candidate for the EU, but it isn’t a member, and it isn’t in Schengen. In 1994 the Council of Europe’s assembly said that the Caucasus countries could apply if they wished to be part of Europe, so their own choice mattered. I’d ask what the question is for: a map, a visa or a football ticket.", points:["Asks or explains which “Europe” is meant","Says that the map line is a convention","Gives at least two correct memberships","Mentions that a country’s own choice played a part"]}
    ],
@@ -296,26 +296,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u28-l2-x1", after:1, type:"order", q:"Put the life of the charger law in order.", items:[
-      {t:"Phone makers sign a voluntary agreement", why:"2009."},
-      {t:"The Parliament votes to ask for a law", why:"January 2020, by 582 votes to 40."},
-      {t:"The Commission publishes its proposal", why:"September 2021. Only now does the formal procedure start."},
-      {t:"Teams from the institutions agree on one text", why:"The trilogue deal came on June 7, 2022."},
-      {t:"The Parliament and the Council pass the final text", why:"October 2022."},
-      {t:"The rule begins to apply to new phones", why:"December 28, 2024, after countries had changed their own laws."}
+      {t:"Phone makers sign a voluntary agreement", why:"The phone makers signed this agreement in 2009."},
+      {t:"The Parliament votes to ask for a law", why:"The Parliament voted in January 2020, by 582 votes to 40."},
+      {t:"The Commission publishes its proposal", why:"The proposal came in September 2021. The formal procedure only starts at this point."},
+      {t:"Teams from the institutions agree on one text", why:"The teams agreed in a trilogue on June 7, 2022."},
+      {t:"The Parliament and the Council pass the final text", why:"Both passed the final text in October 2022."},
+      {t:"The rule begins to apply to new phones", why:"The rule began to apply on December 28, 2024, after countries had changed their own laws."}
     ]},
     {id:"e4u28-l2-x2", after:1, type:"match", q:"Match each actor to its part in making the law.", pairs:[
-      ["European Commission","Writes the proposal","It has the near-exclusive right to start an EU law."],
-      ["European Parliament","Edits and votes, for the voters who elected it","Members are elected every five years."],
-      ["Council of the EU","Edits and votes, for the national governments","One minister from each member state."],
-      ["National parliaments","Check whether the EU should act at all","They have eight weeks to object on grounds of subsidiarity."]
+      ["European Commission","Writes the proposal","The Commission has the near-exclusive right to start an EU law."],
+      ["European Parliament","Edits and votes, for the voters who elected it","Voters elect the members of the Parliament every five years."],
+      ["Council of the EU","Edits and votes, for the national governments","One minister from each member state sits in the Council."],
+      ["National parliaments","Check whether the EU should act at all","National parliaments have eight weeks to object on grounds of subsidiarity."]
     ]},
     {id:"e4u28-l2-x3", after:2, type:"sort", q:"Does each statement describe a directive or a regulation?", buckets:["Directive","Regulation"], items:[
-      {t:"Each country must pass or change its own law", b:0, why:"A directive sets the goal, and national law does the rest."},
-      {t:"The same text applies in Lisbon and Riga on the same day", b:1, why:"A regulation works directly."},
-      {t:"Countries may reach the goal in different ways", b:0, why:"This freedom of method is the point of a directive."},
-      {t:"The GDPR", b:1, why:"One rulebook for personal data in the whole EU."},
-      {t:"A state can be taken to court because its national law came late", b:0, why:"Only a directive needs a national law by a deadline."},
-      {t:"A company can read the EU text itself to find its duties", b:1, why:"No national copy is needed."}
+      {t:"Each country must pass or change its own law", b:0, why:"A directive only sets the goal, so each country needs its own law to reach it."},
+      {t:"The same text applies in Lisbon and Riga on the same day", b:1, why:"A regulation works directly in every country, so nobody has to pass a national law first."},
+      {t:"Countries may reach the goal in different ways", b:0, why:"A directive leaves the method to each country."},
+      {t:"The GDPR", b:1, why:"The GDPR is one set of rules on personal data for the whole EU."},
+      {t:"A state can be taken to court because its national law came late", b:0, why:"Only a directive needs a national law by a deadline, so only a directive can be late in this way."},
+      {t:"A company can read the EU text itself to find its duties", b:1, why:"A regulation applies as it is, so the company doesn’t need a national version."}
     ]},
     {id:"e4u28-l2-x4", after:1, type:"number", q:"For most laws, the Council needs the support of at least 55% of the 27 member states (as well as 65% of the EU’s population). What is the smallest number of states that is enough?", answer:15, tol:0, unit:"states", why:"27 × 0.55 = 14.85. You can’t have part of a state, so round up to **15**.", wrongs:[
       {v:14, tol:0, why:"14 of 27 is only about 52%. When a rule says “at least”, round up, not down."},
@@ -323,21 +323,21 @@ ICA.addUnit({
       {v:18, tol:0, why:"You used 65%. That share is for the population, not for the number of states."}
     ], hint2:"Find 55% of 27, then think about which way to round."},
     {id:"e4u28-l2-x5", after:4, type:"mcq", q:"Which sentence reports the debate about democracy in the EU most fairly?", options:[
-      {t:"“Experts have proved that the EU is undemocratic, so its laws have no real value.”", why:"This presents one side as proved, and its laws are valid law."},
-      {t:"“Critics want a clearer contest over leaders and policies; others say elected governments already control the EU.”", ok:true, why:"Right. It gives each side’s main argument in words that the side could accept."},
-      {t:"“Only people who dislike Europe talk about a democratic deficit, because the system is as good as any country’s.”", why:"Follesdal and Hix aren’t against the EU. They want more political debate in it."},
-      {t:"“Nobody votes in European elections.”", why:"About half of the voters did so in 2024."}
+      {t:"“Experts have proved that the EU is undemocratic, so its laws have no real value.”", why:"The sentence presents one side’s view as proved. EU laws are also valid laws."},
+      {t:"“Critics want a clearer contest over leaders and policies; others say elected governments already control the EU.”", ok:true, why:"Both sides could accept how their main argument is described here."},
+      {t:"“Only people who dislike Europe talk about a democratic deficit, because the system is as good as any country’s.”", why:"Follesdal and Hix talk about this problem, and they aren’t against the EU. They want more political debate in it."},
+      {t:"“Nobody votes in European elections.”", why:"About half of the voters took part in 2024."}
     ]},
     {id:"e4u28-l2-x6", after:6, type:"spot", q:"Read this post about a new EU plan. Tap the parts that are wrong or misleading.", ask:"is wrong or misleading", parts:[
-      {t:"The Commission published a proposal for new rules on toys today.", flag:false, why:"Fine. It names the body and the step."},
+      {t:"The Commission published a proposal for new rules on toys today.", flag:false, why:"The sentence is fine. It says who did something and which step it was."},
       " ",
-      {t:"So the rules are now in force in all 27 countries.", flag:true, why:"Wrong. A proposal is the first step. The Parliament and the Council must still agree."},
+      {t:"So the rules are now in force in all 27 countries.", flag:true, why:"A proposal is only the first step. The Parliament and the Council must still agree."},
       " ",
-      {t:"The Parliament and the Council can both change the text.", flag:false, why:"Correct. Both edit the proposal."},
+      {t:"The Parliament and the Council can both change the text.", flag:false, why:"Both of them can edit the proposal."},
       " ",
-      {t:"National governments can’t influence it any more.", flag:true, why:"Wrong. Their ministers make up the Council."},
+      {t:"National governments can’t influence it any more.", flag:true, why:"National governments still have a say, because their ministers make up the Council."},
       " ",
-      {t:"You can send your own comments through the Commission’s website.", flag:false, why:"Correct. Plans and proposals are opened for comments."}
+      {t:"You can send your own comments through the Commission’s website.", flag:false, why:"The Commission does open its plans and proposals for comments."}
     ]},
     {id:"e4u28-l2-x7", after:8, type:"explain", q:"A friend says: “Brussels just decided that I have to buy a new cable.” Explain, in a friendly way, who decided it, how, and what choice remained.", size:"4–6 sentences", model:"It was a longer story than that. The Commission proposed one plug in 2021, but it couldn’t decide alone. The European Parliament, which voters elect, passed the law by 602 votes to 13, and our own government’s minister had a vote in the Council. Because it’s a directive, each country then put it into national law. You don’t have to throw your old phone away: the rule is for new devices sold since December 2024. And if you dislike rules like this, you can say so on the Commission’s website or in the next European election.", points:["Separates the proposal from the decision","Names both the Parliament and the Council","Explains that the rule is for newly sold devices","Mentions a way for citizens to act"]}
    ],
@@ -470,49 +470,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u28-l3-x1", after:1, type:"order", q:"Put the steps to EU membership in order.", items:[
-      {t:"The country sends an application", why:"Any European state that respects the EU’s values may apply."},
-      {t:"EU leaders give it candidate status", why:"All member governments must agree."},
+      {t:"The country sends an application", why:"Everything starts with an application. Any European state that respects the EU’s values may send one."},
+      {t:"EU leaders give it candidate status", why:"All member governments must agree before a country becomes a candidate."},
       {t:"Talks open, cluster by cluster", why:"The cluster on courts and basic rights opens first."},
-      {t:"The last chapters are provisionally closed", why:"This happens when all states accept that the laws are in place."},
-      {t:"An accession treaty is signed", why:"It sets the date and the conditions."},
-      {t:"Every member state ratifies the treaty", why:"Only then can the country join."}
+      {t:"The last chapters are provisionally closed", why:"A chapter is provisionally closed when all states accept that the laws are in place."},
+      {t:"An accession treaty is signed", why:"The treaty sets the date and the conditions for joining."},
+      {t:"Every member state ratifies the treaty", why:"The country can only join after all members have ratified the treaty."}
     ]},
     {id:"e4u28-l3-x2", after:3, type:"match", q:"Match each country to its story, as of December 2026.", pairs:[
-      ["Croatia","The last country to join, in 2013","Nobody had joined after it."],
-      ["Montenegro","The most advanced candidate, with most chapters closed","Its government aims for 2028."],
-      ["North Macedonia","A candidate since 2005 whose first cluster hadn’t opened","It must first change its constitution, under a compromise of 2022."],
-      ["Iceland","A country whose voters refused to restart talks","The vote was on August 29, 2026."],
-      ["Moldova","It applied in 2022 and saw its last cluster open in December 2026","Ukraine moved at the same time."]
+      ["Croatia","The last country to join, in 2013","As of December 2026, nobody had joined after Croatia."],
+      ["Montenegro","The most advanced candidate, with most chapters closed","Montenegro’s government wants to join in 2028."],
+      ["North Macedonia","A candidate since 2005 whose first cluster hadn’t opened","North Macedonia must first change its constitution, under a compromise of 2022."],
+      ["Iceland","A country whose voters refused to restart talks","Icelanders voted on August 29, 2026."],
+      ["Moldova","It applied in 2022 and saw its last cluster open in December 2026","Ukraine’s last cluster opened at the same time."]
     ]},
     {id:"e4u28-l3-x3", after:4, type:"mcq", q:"According to Schimmelfennig and Sedelmeier, when do the EU’s conditions work best?", options:[
-      {t:"When the EU gives as much money as possible in the first year", why:"Money can help, but the authors stress a believable reward and the cost for leaders."},
-      {t:"When the reward is believable and the changes don’t cost leaders too much power", ok:true, why:"Right. If either part is missing, governments have less reason to act."},
-      {t:"When the country is small, because small countries have fewer laws to change", why:"Size isn’t the explanation. North Macedonia is small and has waited for two decades."},
-      {t:"When the people already agree with every EU rule", why:"No country has met that test, and several have joined."}
+      {t:"When the EU gives as much money as possible in the first year", why:"Money can help, but the authors put more weight on a believable reward and on what the changes cost the leaders."},
+      {t:"When the reward is believable and the changes don’t cost leaders too much power", ok:true, why:"If one of these two is missing, governments have less reason to change anything."},
+      {t:"When the country is small, because small countries have fewer laws to change", why:"Size doesn’t explain it. North Macedonia is small and has waited for two decades."},
+      {t:"When the people already agree with every EU rule", why:"No country has ever agreed with every rule, and several have joined."}
     ]},
     {id:"e4u28-l3-x4", after:3, type:"sort", q:"What was the main obstacle in each case: a dispute with one member state, or a choice by the country’s own voters?", buckets:["A dispute with a member state","A choice by its own voters"], items:[
-      {t:"Croatia’s talks stopped for months over the Bay of Piran", b:0, why:"Slovenia blocked them until both sides sent the border to judges."},
-      {t:"Norway stayed out in 1994", b:1, why:"52% voted no."},
-      {t:"North Macedonia couldn’t open talks in 2020", b:0, why:"Bulgaria blocked them, after an earlier dispute with Greece had been settled."},
-      {t:"Iceland’s talks weren’t restarted in 2026", b:1, why:"Voters narrowly said no in August."},
-      {t:"Greenland left the European Community", b:1, why:"Voters chose this in 1982. It took effect in 1985."},
-      {t:"North Macedonia needed a new name before it could move forward", b:0, why:"Greece objected to the old one."}
+      {t:"Croatia’s talks stopped for months over the Bay of Piran", b:0, why:"Slovenia blocked the talks until both sides asked judges to decide about the border."},
+      {t:"Norway stayed out in 1994", b:1, why:"In the vote, 52% of Norwegian voters said no."},
+      {t:"North Macedonia couldn’t open talks in 2020", b:0, why:"Bulgaria blocked the talks, although an earlier dispute with Greece had been settled."},
+      {t:"Iceland’s talks weren’t restarted in 2026", b:1, why:"Icelanders narrowly voted no in August."},
+      {t:"Greenland left the European Community", b:1, why:"Greenland’s voters chose this in 1982, and it took effect in 1985."},
+      {t:"North Macedonia needed a new name before it could move forward", b:0, why:"Greece objected to the country’s old name."}
     ]},
     {id:"e4u28-l3-x5", after:5, type:"number", q:"In 2016, 51.9% of those who voted chose to leave the EU, and turnout was 72.2%. About what percent of all registered voters chose to leave? Round to a whole number.", answer:37, tol:1, unit:"%", why:"0.519 × 0.722 ≈ 0.375, so about **37%** of registered voters chose to leave. In the same way, about 35% chose to stay, and about 28% didn’t vote. The result was still valid: the rules counted votes cast.", wrongs:[
-      {v:52, tol:0.5, why:"That is the share of people who voted. The question asks about all registered voters."},
-      {v:72, tol:0.5, why:"That is the turnout: everyone who voted, for either side."},
-      {v:20, tol:0.6, why:"You subtracted the two numbers. To find a share of a share, multiply them."}
+      {v:52, tol:0.5, why:"You gave the share of the people who voted. The question asks about all registered voters."},
+      {v:72, tol:0.5, why:"You gave the turnout. It includes everyone who voted, for either side."},
+      {v:20, tol:0.6, why:"You subtracted the two numbers. When you need a share of a share, multiply them."}
     ], hint2:"Change both percentages to decimals and multiply them."},
     {id:"e4u28-l3-x6", after:5, type:"spot", q:"Read this short text about Brexit. Tap the parts that are wrong or not neutral.", ask:"is wrong or not neutral", parts:[
-      {t:"In June 2016, 51.9% of voters chose to leave the EU.", flag:false, why:"Correct."},
+      {t:"In June 2016, 51.9% of voters chose to leave the EU.", flag:false, why:"The number and the date are both right."},
       " ",
-      {t:"Voters who wanted to leave simply didn’t understand the question.", flag:true, why:"Not neutral. It insults a group. Researchers name reasons such as immigration and distrust of politicians."},
+      {t:"Voters who wanted to leave simply didn’t understand the question.", flag:true, why:"The sentence insults a whole group. Researchers name reasons such as immigration and distrust of politicians."},
       " ",
-      {t:"The UK left on January 31, 2020.", flag:false, why:"Correct. The old rules then ran for eleven more months."},
+      {t:"The UK left on January 31, 2020.", flag:false, why:"The date is right. The old rules then stayed in place for eleven more months."},
       " ",
-      {t:"New passport checks began on the Irish land border.", flag:true, why:"Wrong. That border stayed open. Some goods from Great Britain are checked at Northern Irish ports."},
+      {t:"New passport checks began on the Irish land border.", flag:true, why:"The Irish land border stayed open. Some goods from Great Britain are checked at Northern Irish ports."},
       " ",
-      {t:"Economists who reviewed the early evidence reported higher prices and lower investment.", flag:false, why:"Correct, and it says whose finding it is."}
+      {t:"Economists who reviewed the early evidence reported higher prices and lower investment.", flag:false, why:"The sentence is right, and it also tells you whose finding it is."}
     ]},
     {id:"e4u28-l3-x7", after:7, type:"explain", q:"Explain to a friend why North Macedonia was still waiting in December 2026. Be fair to the government in Skopje and to Bulgaria.", size:"4–6 sentences", model:"North Macedonia has been a candidate since 2005. First, a dispute with Greece about the country’s name blocked it, and that ended when the name changed in 2019. Then Bulgaria objected, because it wants guarantees about shared history and the rights of Bulgarians there. Under a compromise of 2022, North Macedonia must name Bulgarians in its constitution before the first cluster opens. The government in Skopje says that it has already given up a lot and wants a guarantee against new demands. Bulgaria and the European Commission say that the condition was agreed and should be met. Because all members must agree, one of them can hold up the process.", points:["Mentions the earlier dispute with Greece","States Bulgaria’s position in words it could accept","States Skopje’s position in words it could accept","Explains that every member state must agree"]}
    ],
@@ -653,42 +653,42 @@ ICA.addUnit({
       {v:0.8, tol:0.001, why:"You divided by 2. That’s a good quick check, but the fixed rate is 1.95583."}
     ], hint2:"The number in euros must be a little more than half of the number in leva."},
     {id:"e4u28-l4-x2", after:1, type:"mcq", q:"In 2022, why was one ECB interest rate hard on both Estonia and France?", options:[
-      {t:"Their prices were rising at very different speeds, but the rate is set for the average", ok:true, why:"Right. Prices rose about 19% in Estonia and 6% in France."},
+      {t:"Their prices were rising at very different speeds, but the rate is set for the average", ok:true, why:"Prices rose about 19% in Estonia and 6% in France, so the same rate couldn’t fit both."},
       {t:"Estonia wasn’t yet a member of the euro area in that year, so its needs weren’t counted", why:"Estonia has used the euro since 2011."},
-      {t:"The ECB sets one rate for large countries and another for small ones", why:"There is one main rate for all of them."},
+      {t:"The ECB sets one rate for large countries and another for small ones", why:"The ECB has one main rate for all the countries, large or small."},
       {t:"France sets the rate for the others", why:"The ECB’s Governing Council decides, with people from all the euro countries."}
     ]},
     {id:"e4u28-l4-x3", after:2, type:"sort", q:"Who decides or pays, mostly?", buckets:["The national budget","The EU budget or EU borrowing","The ECB"], items:[
-      {t:"Teachers’ salaries in Portugal", b:0, why:"Schools are national."},
-      {t:"The main interest rate in Slovakia", b:2, why:"Slovakia uses the euro."},
-      {t:"NextGenerationEU grants of 2021–2026", b:1, why:"The EU borrowed this money for its members."},
-      {t:"State pensions in Italy", b:0, why:"Pensions are paid by each country."},
-      {t:"The amount of new euro banknotes printed each year", b:2, why:"The ECB approves the amount, and national central banks have the notes printed."},
-      {t:"Support for a new tram line under the EU’s regional funds", b:1, why:"These funds are a large part of the EU budget."}
+      {t:"Teachers’ salaries in Portugal", b:0, why:"Each country pays for its own schools."},
+      {t:"The main interest rate in Slovakia", b:2, why:"Slovakia uses the euro, so the ECB sets the rate."},
+      {t:"NextGenerationEU grants of 2021–2026", b:1, why:"The EU borrowed this money for its member states."},
+      {t:"State pensions in Italy", b:0, why:"Each country pays its own pensions."},
+      {t:"The amount of new euro banknotes printed each year", b:2, why:"The ECB approves the amount, and then the national central banks have the notes printed."},
+      {t:"Support for a new tram line under the EU’s regional funds", b:1, why:"The regional funds are a large part of the EU budget."}
     ]},
     {id:"e4u28-l4-x4", after:3, type:"match", q:"Match each position on common borrowing to its main reason.", pairs:[
-      ["“Do it again”","Shared goals such as defense are cheaper to pay for together","Often heard from France, Spain and Italy."],
-      ["“Once was enough”","The people who decide on spending should also pay for it","Often heard from the Netherlands, Austria and the Nordic members."],
-      ["“Yes, but not at our cost”","New priorities mustn’t cut money for farms and poorer regions","Often heard from Poland and several others."]
+      ["“Do it again”","Shared goals such as defense are cheaper to pay for together","You often hear this from France, Spain and Italy."],
+      ["“Once was enough”","The people who decide on spending should also pay for it","You often hear this from the Netherlands, Austria and the Nordic members."],
+      ["“Yes, but not at our cost”","New priorities mustn’t cut money for farms and poorer regions","You often hear this from Poland and several other countries."]
     ]},
     {id:"e4u28-l4-x5", after:4, type:"order", q:"Put the euro’s story in order.", items:[
-      {t:"The Maastricht Treaty sets the 3% and 60% limits", why:"Signed in 1992."},
-      {t:"The euro begins, and the German mark is fixed at 1.95583", why:"1999. Notes and coins followed in 2002."},
-      {t:"Swedish voters say no", why:"September 2003."},
-      {t:"EU leaders agree to borrow together during the pandemic", why:"July 2020."},
-      {t:"Croatia changes its kuna into euros", why:"January 2023."},
-      {t:"Bulgaria becomes the 21st member of the euro area", why:"January 2026."}
+      {t:"The Maastricht Treaty sets the 3% and 60% limits", why:"The treaty was signed in 1992."},
+      {t:"The euro begins, and the German mark is fixed at 1.95583", why:"The euro began in 1999. Notes and coins followed in 2002."},
+      {t:"Swedish voters say no", why:"Swedes voted in September 2003."},
+      {t:"EU leaders agree to borrow together during the pandemic", why:"The leaders agreed on this in July 2020."},
+      {t:"Croatia changes its kuna into euros", why:"Croatia changed its money in January 2023."},
+      {t:"Bulgaria becomes the 21st member of the euro area", why:"Bulgaria joined the euro area in January 2026, so this step comes last."}
     ]},
     {id:"e4u28-l4-x6", after:2, type:"spot", q:"Read this comment about the euro. Tap the parts that are wrong.", ask:"is wrong", parts:[
-      {t:"The EU’s fiscal rules set a limit of 3% of GDP for the yearly deficit.", flag:false, why:"Correct."},
+      {t:"The EU’s fiscal rules set a limit of 3% of GDP for the yearly deficit.", flag:false, why:"The limit for the yearly deficit is 3% of GDP."},
       " ",
-      {t:"The EU budget is much bigger than all national budgets together.", flag:true, why:"Wrong. It’s only about 1% of the EU’s income. National governments spend far more."},
+      {t:"The EU budget is much bigger than all national budgets together.", flag:true, why:"The EU budget is only about 1% of the EU’s income. National governments spend far more."},
       " ",
-      {t:"Denmark has a legal exception and keeps the krone.", flag:false, why:"Correct. Danish voters rejected the euro in 2000."},
+      {t:"Denmark has a legal exception and keeps the krone.", flag:false, why:"Denmark does have an exception. Danish voters rejected the euro in 2000."},
       " ",
-      {t:"Montenegro uses the euro, so it must be an EU member.", flag:true, why:"Wrong. It uses the euro without being a member."},
+      {t:"Montenegro uses the euro, so it must be an EU member.", flag:true, why:"Montenegro does use the euro, but it isn’t a member of the EU."},
       " ",
-      {t:"In 2020 the EU agreed to borrow together on a large scale.", flag:false, why:"Correct. The plan was called NextGenerationEU."}
+      {t:"In 2020 the EU agreed to borrow together on a large scale.", flag:false, why:"The EU did agree to this in 2020. The plan was called NextGenerationEU."}
     ]},
     {id:"e4u28-l4-x7", after:6, type:"explain", q:"Your cousin in Sweden asks: “Should I be glad that we still have the krona?” Don’t give your own verdict. Explain one advantage and one disadvantage of staying outside the euro area.", size:"4–5 sentences", model:"There are good arguments on both sides. An advantage is that Sweden’s own central bank can set a rate that fits Sweden, and the krona can lose value in a slump, which makes Swedish goods cheaper abroad. A disadvantage is that people and companies pay to exchange money, and the krona can also fall when you don’t want it to, so trips and imports cost more. Sweden also has no vote when the ECB decides, although those decisions affect its neighbors and its trade. Which side weighs more depends on what you think is most important.", points:["Gives a correct advantage, such as an own interest rate or exchange rate","Gives a correct disadvantage, such as exchange costs or no vote at the ECB","Doesn’t present one side as proved"]}
    ],
@@ -817,45 +817,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u28-l5-x1", after:1, type:"sort", q:"Which principle does each rule follow?", buckets:["For everyone","Linked to a job","Only for low incomes"], items:[
-      {t:"Every expecting mother can get a box of baby clothes", b:0, why:"Income doesn’t matter."},
-      {t:"A sick worker gets 70% of the last salary from an insurance fund", b:1, why:"The payment depends on the job and the contributions."},
-      {t:"A family gets help with rent after an income check", b:2, why:"This is a means test."},
-      {t:"All residents can see a doctor without a bill", b:0, why:"Being a resident is enough."},
-      {t:"A carpenter’s pension depends on the years paid in", b:1, why:"It’s insurance through work."},
-      {t:"A free school meal for children whose parents earn little", b:2, why:"The rule looks at the parents’ income."}
+      {t:"Every expecting mother can get a box of baby clothes", b:0, why:"Every expecting mother can get the box, so income doesn’t matter."},
+      {t:"A sick worker gets 70% of the last salary from an insurance fund", b:1, why:"How much the worker gets depends on the job and the contributions."},
+      {t:"A family gets help with rent after an income check", b:2, why:"The family has to show how much it earns. This is called a means test."},
+      {t:"All residents can see a doctor without a bill", b:0, why:"You only have to be a resident, so it’s for everyone."},
+      {t:"A carpenter’s pension depends on the years paid in", b:1, why:"The carpenter’s pension is a kind of insurance through work."},
+      {t:"A free school meal for children whose parents earn little", b:2, why:"The meal is only free if the parents’ income is low enough."}
     ]},
     {id:"e4u28-l5-x2", after:2, type:"match", q:"Match each country to its recent pension or labor story.", pairs:[
-      ["Denmark","The pension age follows life expectancy, up to 70","The step to 70 was passed in May 2025."],
-      ["Poland","The pension age was raised, then lowered again","The lower ages came back in 2017."],
-      ["France","A reform led to huge protests and was later stopped for a time","It was passed in 2023 and stopped in late 2025."],
-      ["Germany","A new law made it easier to recruit skilled workers from abroad","The first parts took effect in 2023."]
+      ["Denmark","The pension age follows life expectancy, up to 70","Denmark passed the step to 70 in May 2025."],
+      ["Poland","The pension age was raised, then lowered again","Poland went back to the lower pension ages in 2017."],
+      ["France","A reform led to huge protests and was later stopped for a time","France passed the reform in 2023 and stopped it in late 2025."],
+      ["Germany","A new law made it easier to recruit skilled workers from abroad","The first parts of Germany’s law took effect in 2023."]
     ]},
     {id:"e4u28-l5-x3", after:1, type:"mcq", q:"A newspaper says: “Ireland spends the smallest share of GDP on social benefits, so it cares least.” What is the best reply?", options:[
-      {t:"The figure must be wrong, because Ireland is a rich country", why:"The figure can be right. The problem is the conclusion."},
-      {t:"A share of GDP also depends on how large GDP is and how old people are", ok:true, why:"Right. Ireland’s GDP is unusually large, and its population is young."},
-      {t:"Social spending can never be compared between countries, so all such tables should be ignored", why:"Comparison is useful if you check what is counted and divided by what."},
-      {t:"Ireland cares least, but only about pensions", why:"The figure doesn’t measure caring at all."}
+      {t:"The figure must be wrong, because Ireland is a rich country", why:"The figure can be right. The conclusion about caring is the problem."},
+      {t:"A share of GDP also depends on how large GDP is and how old people are", ok:true, why:"Ireland has an unusually large GDP and a young population, so the share looks small."},
+      {t:"Social spending can never be compared between countries, so all such tables should be ignored", why:"You can compare social spending, as long as you check what’s counted and what it’s divided by."},
+      {t:"Ireland cares least, but only about pensions", why:"The figure doesn’t measure how much a country cares at all."}
     ]},
-    {id:"e4u28-l5-x4", after:3, type:"number", q:"After the European elections of 2024, three groups to the right of the center-right had 84, 78 and 25 of the Parliament’s 720 seats. What percent of all seats was that together? Round to a whole number.", answer:26, tol:0.5, unit:"%", why:"84 + 78 + 25 = 187. Then 187 ÷ 720 × 100 = 25.97, or about **26%**: roughly one seat in four.", wrongs:[
-      {v:12, tol:0.5, why:"That is only the largest of the three groups (84 ÷ 720). Add the seats first."},
+    {id:"e4u28-l5-x4", after:3, type:"number", q:"After the European elections of 2024, three groups to the right of the center-right had 84, 78 and 25 of the Parliament’s 720 seats. What percent of all seats was that together? Round to a whole number.", answer:26, tol:0.5, unit:"%", why:"Add the seats first: 84 + 78 + 25 = 187. Then 187 ÷ 720 × 100 = 25.97, or about **26%**. This is roughly one seat in four.", wrongs:[
+      {v:12, tol:0.5, why:"You only counted the largest of the three groups (84 ÷ 720). Add up all the seats first."},
       {v:35, tol:0.5, why:"You divided 187 by the seats of the other groups (533). Divide by all 720."}
     ], hint2:"Add the seats, divide by 720 and multiply by 100."},
     {id:"e4u28-l5-x5", after:4, type:"match", q:"Match each finding to the explanation that it supports most directly.", pairs:[
-      ["Votes for protest parties rose in areas where imports closed factories","The economy","Rodrik’s work starts from the shocks of globalization."],
-      ["Voters with traditional views on family and religion moved to a new party","Culture","Norris and Inglehart stress a reaction to changing values."],
-      ["Towns that had been losing people for decades voted differently from the growing capital","Place","Rodríguez-Pose stresses the long decline of regions."],
-      ["A new party grew after the two main parties had agreed on nearly everything","The other parties","It’s about what the old parties offer to voters."]
+      ["Votes for protest parties rose in areas where imports closed factories","The economy","Rodrik’s explanation starts with the shocks of globalization, such as imports that close factories."],
+      ["Voters with traditional views on family and religion moved to a new party","Culture","Norris and Inglehart say that some voters are reacting to changing values."],
+      ["Towns that had been losing people for decades voted differently from the growing capital","Place","Rodríguez-Pose stresses that some regions have been declining for a long time."],
+      ["A new party grew after the two main parties had agreed on nearly everything","The other parties","This explanation is about what the old parties offer to voters."]
     ]},
     {id:"e4u28-l5-x6", after:3, type:"spot", q:"A student describes a party in a report. Tap the parts that aren’t neutral or can’t be checked.", ask:"isn’t neutral or can’t be checked", parts:[
-      {t:"The party was founded in 2013 and calls itself conservative.", flag:false, why:"A checkable fact and the party’s own word."},
+      {t:"The party was founded in 2013 and calls itself conservative.", flag:false, why:"You can check the year, and “conservative” is the party’s own word."},
       " ",
-      {t:"Several political scientists place it in the radical right family.", flag:false, why:"Fine, if the student adds the source."},
+      {t:"Several political scientists place it in the radical right family.", flag:false, why:"The sentence is fine if the student adds the source."},
       " ",
-      {t:"Its voters are ignorant.", flag:true, why:"An insult, not a finding. Describe groups with data."},
+      {t:"Its voters are ignorant.", flag:true, why:"The sentence is an insult, not a finding. To describe a group, use data."},
       " ",
-      {t:"It won 14% of the vote in the last election.", flag:false, why:"A figure that can be checked."},
+      {t:"It won 14% of the vote in the last election.", flag:false, why:"You can check this figure."},
       " ",
-      {t:"Everybody knows what it really wants.", flag:true, why:"This can’t be checked. Quote the program or a law that it supported."}
+      {t:"Everybody knows what it really wants.", flag:true, why:"Nobody can check this. The student could quote the party’s program or a law that it supported."}
     ]},
     {id:"e4u28-l5-x7", after:6, type:"explain", q:"Someone says: “Europe is aging, so the welfare state is finished.” Write a careful reply with at least one example.", size:"4–6 sentences", model:"Aging does put pressure on welfare states, because there are now about three people of working age in the EU for each person of 65 or over. But the number doesn’t decide the result alone. Denmark has linked its pension age to life expectancy, and most large parties agreed. Germany has made it easier for skilled workers to come from abroad. Poland chose a lower pension age and will have to pay for it in other ways. So a better sentence is that welfare states are changing, and that voters and governments choose how.", points:["Accepts the real pressure and gives a figure or a reason","Gives at least one correct example of a policy","Explains that choices differ between countries","Avoids predicting the future as a certainty"]}
    ],
@@ -989,48 +989,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u28-l6-x1", after:1, type:"sort", q:"Sort these European countries as of December 2026.", buckets:["In the EU and in NATO","In the EU, not in NATO","In NATO, not in the EU"], items:[
-      {t:"Finland", b:0, why:"EU since 1995, NATO since April 2023."},
-      {t:"Sweden", b:0, why:"EU since 1995, NATO since March 2024."},
-      {t:"Austria", b:1, why:"Its neutrality has been in its law since 1955."},
-      {t:"Ireland", b:1, why:"It’s one of four EU members outside NATO."},
-      {t:"Norway", b:2, why:"It was a founder of NATO, and its voters rejected the EU twice."},
-      {t:"Türkiye", b:2, why:"It has been in NATO since 1952 and is a candidate for the EU."},
-      {t:"Estonia", b:0, why:"It joined both in 2004."}
+      {t:"Finland", b:0, why:"Finland has been in the EU since 1995 and in NATO since April 2023."},
+      {t:"Sweden", b:0, why:"Sweden has been in the EU since 1995 and in NATO since March 2024."},
+      {t:"Austria", b:1, why:"Austria is in the EU, but neutrality has been part of its law since 1955."},
+      {t:"Ireland", b:1, why:"Ireland is one of four EU members outside NATO."},
+      {t:"Norway", b:2, why:"Norway was a founder of NATO, but its voters rejected the EU twice."},
+      {t:"Türkiye", b:2, why:"Türkiye has been in NATO since 1952. It’s only a candidate for the EU."},
+      {t:"Estonia", b:0, why:"Estonia joined both in 2004."}
     ]},
     {id:"e4u28-l6-x2", after:2, type:"order", q:"Put these steps in order.", items:[
-      {t:"Austria makes its neutrality law", why:"1955."},
-      {t:"Finland and Sweden join the EU", why:"1995."},
-      {t:"NATO uses Article 5 for the first time", why:"2001, after the attacks of September 11."},
-      {t:"Finland and Sweden apply to join NATO", why:"May 2022."},
-      {t:"Finland joins NATO", why:"April 4, 2023."},
-      {t:"Sweden joins NATO", why:"March 7, 2024, after Türkiye and Hungary approved."}
+      {t:"Austria makes its neutrality law", why:"Austria made this law in 1955."},
+      {t:"Finland and Sweden join the EU", why:"Both countries joined the EU in 1995."},
+      {t:"NATO uses Article 5 for the first time", why:"NATO used it in 2001, after the attacks of September 11."},
+      {t:"Finland and Sweden apply to join NATO", why:"Both countries applied in May 2022."},
+      {t:"Finland joins NATO", why:"Finland joined on April 4, 2023."},
+      {t:"Sweden joins NATO", why:"Sweden joined on March 7, 2024, after Türkiye and Hungary had approved."}
     ]},
     {id:"e4u28-l6-x3", after:3, type:"mcq", q:"What does NATO’s Article 5 ask of each member after an armed attack on another?", options:[
-      {t:"To send troops at once, without a decision at home", why:"The text leaves the kind of action to each member."},
-      {t:"To take the action that it deems necessary", ok:true, why:"Right. That can include armed force, but it doesn’t have to."},
-      {t:"To ask the UN Security Council for permission first, and to wait for its answer", why:"Actions must be reported to the Council, but no permission is needed for self-defense."},
-      {t:"To pay a fixed sum into a common war fund", why:"Article 5 says nothing about a sum."}
+      {t:"To send troops at once, without a decision at home", why:"The text lets each member choose what kind of action to take."},
+      {t:"To take the action that it deems necessary", ok:true, why:"The action can include armed force, but it doesn’t have to."},
+      {t:"To ask the UN Security Council for permission first, and to wait for its answer", why:"Members must report their actions to the Security Council, but they don’t need permission to defend themselves."},
+      {t:"To pay a fixed sum into a common war fund", why:"Article 5 doesn’t mention any payment."}
     ]},
     {id:"e4u28-l6-x4", after:3, type:"match", q:"Match each phrase or fact to the right promise or policy.", pairs:[
-      ["“by all the means in their power”","The EU’s Article 42.7","It also respects the position of neutral members."],
-      ["“deems necessary”","NATO’s Article 5","Each ally chooses its action."],
-      ["A law that forbids foreign bases","Austria’s neutrality","The law dates from 1955."],
-      ["Loans to members for defense","The EU’s SAFE program","It was created in 2025."]
+      ["“by all the means in their power”","The EU’s Article 42.7","Article 42.7 also respects the position of neutral members."],
+      ["“deems necessary”","NATO’s Article 5","In NATO, each ally chooses its own action."],
+      ["A law that forbids foreign bases","Austria’s neutrality","Austria’s law dates from 1955."],
+      ["Loans to members for defense","The EU’s SAFE program","The EU created SAFE in 2025."]
     ]},
-    {id:"e4u28-l6-x5", after:4, type:"number", q:"A country has a GDP of 300 billion euros and spends 2% of it on defense. Its goal is 3.5% for the armed forces. By how many billion euros a year must its spending rise, if GDP stays the same?", answer:4.5, tol:0.01, unit:"billion euros", why:"2% of 300 is 6. 3.5% of 300 is 10.5. The difference is 10.5 − 6 = **4.5 billion euros** a year.", wrongs:[
-      {v:10.5, tol:0.01, why:"That is the whole new budget. The question asks how much it must rise."},
-      {v:1.5, tol:0.01, why:"That is the difference in percentage points. Take 1.5% of 300 billion."}
+    {id:"e4u28-l6-x5", after:4, type:"number", q:"A country has a GDP of 300 billion euros and spends 2% of it on defense. Its goal is 3.5% for the armed forces. By how many billion euros a year must its spending rise, if GDP stays the same?", answer:4.5, tol:0.01, unit:"billion euros", why:"The country spends 2% of 300, which is 6. Its goal is 3.5% of 300, which is 10.5. The difference is 10.5 − 6 = **4.5 billion euros** a year.", wrongs:[
+      {v:10.5, tol:0.01, why:"You found the whole new budget. The question asks how much it must rise."},
+      {v:1.5, tol:0.01, why:"You found the difference in percentage points. Now take 1.5% of 300 billion."}
     ], hint2:"Find 1.5% of 300, or work out both budgets and subtract."},
     {id:"e4u28-l6-x6", after:5, type:"spot", q:"Read this post from December 2026. Tap the parts that are wrong or unfair.", ask:"is wrong or unfair", parts:[
-      {t:"Finland joined NATO in April 2023, and Sweden in March 2024.", flag:false, why:"Correct."},
+      {t:"Finland joined NATO in April 2023, and Sweden in March 2024.", flag:false, why:"Both dates are right."},
       " ",
-      {t:"All Russian speakers in Finland support the war.", flag:true, why:"Unfair and false. A language says nothing about a person’s politics, and peoples are not governments."},
+      {t:"All Russian speakers in Finland support the war.", flag:true, why:"The sentence is unfair and false. The language that people speak doesn’t tell you their politics, and a people isn’t the same as its government."},
       " ",
-      {t:"More than four million people from Ukraine have temporary protection in the EU.", flag:false, why:"Correct: 4.38 million in October 2026."},
+      {t:"More than four million people from Ukraine have temporary protection in the EU.", flag:false, why:"The number was 4.38 million in October 2026."},
       " ",
-      {t:"Ireland left the EU to stay neutral.", flag:true, why:"Wrong. Ireland is an EU member. The treaty respects its policy."},
+      {t:"Ireland left the EU to stay neutral.", flag:true, why:"Ireland is still an EU member. The EU treaty respects its policy of neutrality."},
       " ",
-      {t:"Scholars disagree about whether Europe could defend itself without the United States.", flag:false, why:"Correct. Meijer and Brooks, and Posen, give different answers."}
+      {t:"Scholars disagree about whether Europe could defend itself without the United States.", flag:false, why:"Scholars do disagree. Meijer and Brooks give one answer, and Posen gives another."}
     ]},
     {id:"e4u28-l6-x7", after:7, type:"explain", q:"Explain to a friend why some Swedes supported joining NATO and others opposed it. Don’t say who was right.", size:"4–6 sentences", model:"Supporters pointed out that Russia had attacked Ukraine, a neighbor that was in no alliance. They thought that a written promise of help was safer than cooperation without one, and that defense in the Baltic Sea is easier to plan together. Opponents said that Sweden had stayed out of wars for about two hundred years without an alliance. They feared being drawn into other countries’ conflicts, and they thought that Sweden could work better for peace and nuclear disarmament from outside. Some also disliked that the decision was made quickly and without a referendum. Sweden applied in May 2022 and became a member in March 2024.", points:["Gives at least one reason that supporters used","Gives at least one reason that opponents used","Uses words that both sides could accept","Gives no verdict"]}
    ],
@@ -1065,65 +1065,65 @@ ICA.addUnit({
   checkpoint:["e4u28-q02","e4u28-q05","e4u28-q10","e4u28-q12","e4u28-q16","e4u28-q19","e4u28-q23","e4u28-q27","e4u28-q30","e4u28-q33","e4u28-q36","e4u28-q39"],
   cpBank:[
    {id:"e4u28-cp01", lesson:"e4u28-l1", level:1, q:"Lena lives in Zurich, in a country that isn’t in the EU. She takes a train to Milan, and nobody asks for her passport. Why not?", options:[
-     {t:"Switzerland is a member of the euro area", why:"It has its own money, the franc."},
-     {t:"Switzerland and Italy are both in Schengen", ok:true, why:"Right. Schengen reaches beyond the EU."},
-     {t:"Italy never checks trains from any country, because it’s an EU founder", why:"Being a founder has nothing to do with border checks."},
-     {t:"Both countries are in the Council of Europe", why:"They are, but this body doesn’t remove border checks."}]},
+     {t:"Switzerland is a member of the euro area", why:"Switzerland has its own money, the franc."},
+     {t:"Switzerland and Italy are both in Schengen", ok:true, why:"Some countries outside the EU are in Schengen too, and Switzerland is one of them."},
+     {t:"Italy never checks trains from any country, because it’s an EU founder", why:"Italy was a founder of the EU, but this has nothing to do with border checks."},
+     {t:"Both countries are in the Council of Europe", why:"Both countries are members, but the Council of Europe doesn’t remove border checks."}]},
    {id:"e4u28-cp02", lesson:"e4u28-l1", level:3, q:"A schoolbook says: “Nature has drawn the eastern border of Europe.” Which correction is best?", options:[
-     {t:"“The border is the river Don, as the Greeks knew.”", why:"This only replaces one old convention with another."},
-     {t:"“Europe has no mountains in the east.”", why:"The Urals exist."},
-     {t:"“Scholars of the 1700s chose the Urals, and the choice suited the Russian empire.”", ok:true, why:"Right. It names who chose, when and why it was useful."},
-     {t:"“The border was fixed by a vote of all the member states of the European Union in 1957.”", why:"No such vote took place, and the EU didn’t exist then."}]},
+     {t:"“The border is the river Don, as the Greeks knew.”", why:"The sentence only replaces one old convention with another."},
+     {t:"“Europe has no mountains in the east.”", why:"There are mountains in the east: the Urals."},
+     {t:"“Scholars of the 1700s chose the Urals, and the choice suited the Russian empire.”", ok:true, why:"This correction says who chose the line, when they chose it and why it was useful."},
+     {t:"“The border was fixed by a vote of all the member states of the European Union in 1957.”", why:"There was no such vote, and the EU didn’t exist yet in 1957."}]},
    {id:"e4u28-cp03", lesson:"e4u28-l2", level:1, q:"An EU law tells countries to cut food waste by a certain date, but each country may choose its own way. What kind of law is it?", options:[
-     {t:"A regulation", why:"A regulation would work directly, with the same words everywhere."},
-     {t:"A directive", ok:true, why:"Right. It sets the goal and leaves the method to each country."},
-     {t:"A trilogue", why:"This is a meeting, not a law."},
-     {t:"A citizens’ initiative that has been signed by at least one million people", why:"An initiative only asks for a proposal."}]},
+     {t:"A regulation", why:"A regulation would work directly, with the same words in every country."},
+     {t:"A directive", ok:true, why:"A directive sets the goal and lets each country choose the method."},
+     {t:"A trilogue", why:"A trilogue is a meeting, not a law."},
+     {t:"A citizens’ initiative that has been signed by at least one million people", why:"A citizens’ initiative only asks for a proposal. It isn’t a law."}]},
    {id:"e4u28-cp04", lesson:"e4u28-l2", level:2, q:"In the story of the charger law, which step took the longest?", options:[
-     {t:"The vote in the Council in October 2022", why:"This took a day."},
-     {t:"The bargaining between the three institutions in the spring of 2022", why:"It took a few weeks."},
-     {t:"The years of relying on a voluntary agreement", ok:true, why:"Right. More than ten years passed between the promise of 2009 and the Parliament’s call for a law."},
-     {t:"Printing the law in 24 languages", why:"This took weeks at most."}]},
+     {t:"The vote in the Council in October 2022", why:"The vote only took a day."},
+     {t:"The bargaining between the three institutions in the spring of 2022", why:"The bargaining took a few weeks."},
+     {t:"The years of relying on a voluntary agreement", ok:true, why:"More than ten years passed between the promise of 2009 and the Parliament’s call for a law."},
+     {t:"Printing the law in 24 languages", why:"The printing took weeks at most."}]},
    {id:"e4u28-cp05", lesson:"e4u28-l3", level:2, q:"Which pair of countries was slowed down on the way to the EU by a dispute with one member state?", options:[
-     {t:"Croatia and North Macedonia", ok:true, why:"Right. Slovenia blocked the first for months, and Greece and Bulgaria the second for years."},
-     {t:"Norway and Iceland", why:"Their own voters said no."},
-     {t:"Greenland and the United Kingdom", why:"These two left. Nobody blocked their way in."},
-     {t:"Switzerland and Liechtenstein, which have both been candidates since the early 1990s", why:"Neither is a candidate."}]},
+     {t:"Croatia and North Macedonia", ok:true, why:"Slovenia blocked Croatia for months. Greece and Bulgaria blocked North Macedonia for years."},
+     {t:"Norway and Iceland", why:"In Norway and Iceland, the countries’ own voters said no."},
+     {t:"Greenland and the United Kingdom", why:"Greenland and the UK left. Nobody blocked their way in."},
+     {t:"Switzerland and Liechtenstein, which have both been candidates since the early 1990s", why:"Neither of these two is a candidate."}]},
    {id:"e4u28-cp06", lesson:"e4u28-l3", level:3, q:"In December 2026, a friend writes: “Ukraine has opened all six clusters, so it has nearly finished.” What is the best answer?", options:[
-     {t:"“Yes, only the signature is missing.”", why:"The chapters must first be closed, and the treaty must be ratified."},
-     {t:"“Opening is the start of the work: chapters must close, and all members must agree and ratify.”", ok:true, why:"Right. Opening a cluster means that the talks on it can begin."},
-     {t:"“No, because clusters are opened only after a country has joined.”", why:"They are opened during the talks, before joining."},
-     {t:"“No, Ukraine never applied.”", why:"It applied in February 2022."}]},
+     {t:"“Yes, only the signature is missing.”", why:"Ukraine still has to close the chapters, and every member must ratify the treaty."},
+     {t:"“Opening is the start of the work: chapters must close, and all members must agree and ratify.”", ok:true, why:"When a cluster opens, the talks about it can begin. There’s still a lot to do after that."},
+     {t:"“No, because clusters are opened only after a country has joined.”", why:"Clusters are opened during the talks, before a country joins."},
+     {t:"“No, Ukraine never applied.”", why:"Ukraine applied in February 2022."}]},
    {id:"e4u28-cp07", lesson:"e4u28-l4", level:1, q:"Why does a euro country in a slump have fewer tools than Sweden?", options:[
-     {t:"It can’t change its own interest rate or let its own currency fall", ok:true, why:"Right. Sweden has its own central bank and the krona."},
-     {t:"It has no parliament", why:"Every euro country has one, and it decides on the national budget."},
-     {t:"It isn’t allowed to spend any public money until the slump is over", why:"It may spend, within the fiscal rules."},
-     {t:"It must close its borders", why:"Nothing like this follows."}]},
+     {t:"It can’t change its own interest rate or let its own currency fall", ok:true, why:"Sweden has both of these tools, because it has its own central bank and the krona."},
+     {t:"It has no parliament", why:"Every euro country has a parliament, and it decides on the national budget."},
+     {t:"It isn’t allowed to spend any public money until the slump is over", why:"A euro country may still spend money, as long as it keeps to the fiscal rules."},
+     {t:"It must close its borders", why:"A country doesn’t have to close its borders because of a slump."}]},
    {id:"e4u28-cp08", lesson:"e4u28-l4", level:3, q:"A politician says: “Our EU neighbors get rich from our money. The EU takes most of our taxes.” Which fact helps most to check the second sentence?", options:[
-     {t:"The euro has 21 members", why:"This says nothing about taxes."},
-     {t:"The EU budget is about 1% of the EU’s yearly income", ok:true, why:"Right. Most taxes stay in national budgets."},
-     {t:"NextGenerationEU was agreed after four days and nights of talks in Brussels in July 2020", why:"This is true, but it doesn’t measure taxes."},
-     {t:"Greece and Italy have high debts", why:"This is a different question."}]},
+     {t:"The euro has 21 members", why:"The number of euro members tells you nothing about taxes."},
+     {t:"The EU budget is about 1% of the EU’s yearly income", ok:true, why:"The EU budget is so small that most taxes must stay in the national budgets."},
+     {t:"NextGenerationEU was agreed after four days and nights of talks in Brussels in July 2020", why:"The talks did go like this, but it doesn’t tell you how much tax goes to the EU."},
+     {t:"Greece and Italy have high debts", why:"Debts are a different question."}]},
    {id:"e4u28-cp09", lesson:"e4u28-l5", level:2, q:"Two countries have the same share of older people. In one, families do most of the care. In the other, public services do. What does this show?", options:[
-     {t:"One of the two must have counted its older people wrongly", why:"The numbers can both be right."},
-     {t:"Aging brings a question, and countries answer it differently", ok:true, why:"Right. This is why welfare types are useful for asking questions."},
-     {t:"The country with public services will always have more children", why:"This doesn’t follow."},
-     {t:"Families in the second country don’t care about their parents or grandparents at all", why:"This is an unfair guess about feelings."}]},
+     {t:"One of the two must have counted its older people wrongly", why:"Both countries could have counted correctly."},
+     {t:"Aging brings a question, and countries answer it differently", ok:true, why:"Both countries are aging, but they’ve chosen different ways to deal with it. Welfare types help you to ask about such differences."},
+     {t:"The country with public services will always have more children", why:"The number of children doesn’t follow from who cares for older people."},
+     {t:"Families in the second country don’t care about their parents or grandparents at all", why:"You can’t know people’s feelings from this, so it’s an unfair guess."}]},
    {id:"e4u28-cp10", lesson:"e4u28-l5", level:3, q:"Which study plan would best test whether decline causes votes for protest parties?", options:[
-     {t:"Interview one angry voter", why:"One voice can suggest ideas, but it can’t test them."},
-     {t:"Compare many regions over time, including declining ones where protest parties stayed small", ok:true, why:"Right. The cases that don’t fit are the real test."},
-     {t:"Read the protest parties’ own posters and count how often the word “decline” appears", why:"This shows what the parties say, not why people vote."},
-     {t:"Study only regions where such a party won", why:"Without the other regions, there’s nothing to compare."}]},
+     {t:"Interview one angry voter", why:"One voter can give you ideas, but you can’t test them with a single interview."},
+     {t:"Compare many regions over time, including declining ones where protest parties stayed small", ok:true, why:"The regions that don’t fit the idea are the real test."},
+     {t:"Read the protest parties’ own posters and count how often the word “decline” appears", why:"The posters show you what the parties say, not why people vote for them."},
+     {t:"Study only regions where such a party won", why:"If you leave out the other regions, you have nothing to compare."}]},
    {id:"e4u28-cp11", lesson:"e4u28-l6", level:1, q:"What did Ireland’s parliament vote for in December 2026?", options:[
      {t:"To join NATO", why:"Ireland stayed outside military alliances."},
-     {t:"To end the rule that larger groups of soldiers need a UN mandate to go abroad", ok:true, why:"Right. The rule was one part of the “triple lock”."},
-     {t:"To write strict neutrality into the constitution, as Swiss voters had done in September", why:"Swiss voters rejected such a plan, and Ireland didn’t do this."},
+     {t:"To end the rule that larger groups of soldiers need a UN mandate to go abroad", ok:true, why:"This rule was one part of the “triple lock”."},
+     {t:"To write strict neutrality into the constitution, as Swiss voters had done in September", why:"Swiss voters rejected a plan like this, and Ireland didn’t do it either."},
      {t:"To leave the EU’s foreign policy", why:"Ireland still takes part in the EU’s foreign policy."}]},
    {id:"e4u28-cp12", lesson:"e4u28-l6", level:2, q:"A government says: “If an ally is attacked, we will decide what help is necessary.” A journalist writes that it’s breaking Article 5. Is the journalist right?", options:[
-     {t:"Yes, since Article 5 demands troops from everyone", why:"The text doesn’t demand troops."},
-     {t:"Yes, since only the United States may decide what is necessary in such a case", why:"Each member decides for itself."},
-     {t:"No: the treaty lets each member take the action that it deems necessary", ok:true, why:"Right. An ally must help, but it chooses how."},
-     {t:"No, since Article 5 isn’t part of a treaty", why:"It’s part of the North Atlantic Treaty of 1949."}]}
+     {t:"Yes, since Article 5 demands troops from everyone", why:"Article 5 doesn’t demand troops."},
+     {t:"Yes, since only the United States may decide what is necessary in such a case", why:"Each member decides for itself what is necessary."},
+     {t:"No: the treaty lets each member take the action that it deems necessary", ok:true, why:"An ally must help, but it can choose how."},
+     {t:"No, since Article 5 isn’t part of a treaty", why:"Article 5 is part of the North Atlantic Treaty of 1949."}]}
   ],
   codex:[
    {id:"eura-european-memberships", title:"Europe’s overlapping memberships and borders", aka:["Council of Europe","Where does Europe end","European Political Community","Urals"], tags:["area studies","Europe","borders"],
@@ -1318,214 +1318,214 @@ ICA.addUnit({
   ],
   bank:[
    {id:"e4u28-q01", lesson:"e4u28-l1", level:1, q:"Which body does the European Court of Human Rights belong to?", options:[
-     {t:"The European Union", why:"The EU’s court is the Court of Justice, in Luxembourg."},
-     {t:"The Council of Europe", ok:true, why:"Right. It has 46 members, and the EU’s 27 are among them."},
+     {t:"The European Union", why:"The EU has a different court, the Court of Justice in Luxembourg."},
+     {t:"The Council of Europe", ok:true, why:"The Council of Europe has 46 members. All 27 EU countries are among them."},
      {t:"The United Nations", why:"The UN’s main court is the International Court of Justice."},
-     {t:"The European Political Community", why:"That is a meeting of leaders, without a court or staff."}]},
+     {t:"The European Political Community", why:"The European Political Community is a meeting of leaders. It has no court or staff."}]},
    {id:"e4u28-q02", lesson:"e4u28-l1", level:1, q:"What is a small box near the edge of a euro banknote’s map likely to show?", options:[
      {t:"Greenland, because it’s part of Denmark", why:"Greenland left the European Community in 1985 and doesn’t use the euro."},
-     {t:"A faraway place that uses the euro", ok:true, why:"Right. The boxes show the Canary Islands and some overseas parts of France."},
+     {t:"A faraway place that uses the euro", ok:true, why:"The boxes show the Canary Islands and some overseas parts of France."},
      {t:"Iceland", why:"Iceland isn’t in the EU and has its own money."},
-     {t:"The Ural Mountains", why:"The mountains aren’t in a box. The map simply runs off the paper in the east."}]},
+     {t:"The Ural Mountains", why:"The Urals aren’t in a box. The map just runs off the paper in the east."}]},
    {id:"e4u28-q03", lesson:"e4u28-l1", level:2, q:"How did the Ural Mountains become the usual edge of Europe on maps?", options:[
-     {t:"Scholars of the 1700s proposed them, and mapmakers followed", ok:true, why:"Right. Before that, most maps used the river Don."},
-     {t:"The ancient Greeks chose them", why:"They used the river Tanais, today’s Don."},
+     {t:"Scholars of the 1700s proposed them, and mapmakers followed", ok:true, why:"Before that, most maps used the river Don."},
+     {t:"The ancient Greeks chose them", why:"The Greeks used the river Tanais, which is called the Don today."},
      {t:"The European Commission drew them on a map when the first six countries joined together", why:"The line is about two hundred years older than the EU."},
-     {t:"A measurement proved that the two continents are divided there", why:"No sea or gap divides them. People had to choose a line."}]},
+     {t:"A measurement proved that the two continents are divided there", why:"There’s no sea or gap between the two continents there, so people had to choose a line."}]},
    {id:"e4u28-q04", lesson:"e4u28-l1", level:2, q:"Türkiye and Morocco both applied to the European Communities in 1987. What was the difference in the answers?", options:[
-     {t:"Both were accepted as candidates in that same year", why:"Neither was. Türkiye became a candidate in 1999."},
-     {t:"Morocco’s application went no further, but Türkiye’s right to apply wasn’t questioned", ok:true, why:"Right. The reason usually given is that Morocco wasn’t a European state. Türkiye was told that the time wasn’t right."},
-     {t:"Türkiye was refused for being outside Europe, and Morocco was asked to wait for economic and political reasons", why:"It’s the other way around."},
-     {t:"Neither received an answer", why:"Both did, and the two answers were very different."}]},
+     {t:"Both were accepted as candidates in that same year", why:"Neither country became a candidate that year. Türkiye had to wait until 1999."},
+     {t:"Morocco’s application went no further, but Türkiye’s right to apply wasn’t questioned", ok:true, why:"People usually say that Morocco was turned down because it wasn’t a European state. Türkiye was told that the time wasn’t right."},
+     {t:"Türkiye was refused for being outside Europe, and Morocco was asked to wait for economic and political reasons", why:"You have the two countries the wrong way around."},
+     {t:"Neither received an answer", why:"Both countries got an answer, and the two answers were very different."}]},
    {id:"e4u28-q05", lesson:"e4u28-l1", level:2, q:"A website says that a train ride needs “no passport check, because both countries are in the EU”. Which pair of countries shows that this reason is wrong?", options:[
-     {t:"Germany and Austria", why:"Both are in the EU and in Schengen, so this pair doesn’t test the reason."},
-     {t:"Norway and Sweden", ok:true, why:"Right. Norway isn’t in the EU, but both are in Schengen, and that is the real reason."},
-     {t:"Spain and Portugal", why:"Both are in the EU and in Schengen."},
-     {t:"Italy and Slovenia", why:"Both are in the EU and in Schengen."}]},
+     {t:"Germany and Austria", why:"Both countries are in the EU and in Schengen, so you can’t tell which one is the reason."},
+     {t:"Norway and Sweden", ok:true, why:"Norway isn’t in the EU, but there’s still no passport check. The real reason is that both countries are in Schengen."},
+     {t:"Spain and Portugal", why:"Spain and Portugal are both in the EU and in Schengen, so the reason could still seem right."},
+     {t:"Italy and Slovenia", why:"Italy and Slovenia are both in the EU and in Schengen, so they don’t show that the reason is wrong."}]},
    {id:"e4u28-q06", lesson:"e4u28-l1", level:3, q:"Which sentence uses Todorova’s argument correctly?", options:[
-     {t:"“The Balkans are Europe’s complete opposite, just as the Orient was for older writers.”", why:"She argued against this. The Balkans were seen as incomplete, not as the opposite."},
-     {t:"“Balkan people invented the word as an insult.”", why:"The insult came from Western writing."},
-     {t:"“Western writers pictured the Balkans as an unfinished Europe.”", ok:true, why:"Right. This is the idea of an incomplete self."},
-     {t:"“The Balkans don’t exist on any map.”", why:"She studied how the name was used, not whether the mountains and countries exist."}]},
+     {t:"“The Balkans are Europe’s complete opposite, just as the Orient was for older writers.”", why:"Todorova argued against this. The Balkans were seen as incomplete, not as the opposite of Europe."},
+     {t:"“Balkan people invented the word as an insult.”", why:"The insult came from Western writers."},
+     {t:"“Western writers pictured the Balkans as an unfinished Europe.”", ok:true, why:"Todorova called this the idea of an incomplete self."},
+     {t:"“The Balkans don’t exist on any map.”", why:"Todorova studied how the name was used, not whether the mountains and countries exist."}]},
    {id:"e4u28-q07", lesson:"e4u28-l1", level:3, q:"A report compares “incomes in Europe” but doesn’t define Europe. Why is this a problem?", options:[
-     {t:"The average may change a lot if countries such as Ukraine, Türkiye or Russia are included", ok:true, why:"Right. The reader can’t check or compare the number without the list."},
-     {t:"Europe has an official border, and the report should print it at the top of every page", why:"There’s no single official border. The report must say which countries it counts."},
-     {t:"Incomes can’t be compared between countries", why:"They can, with care about prices and years."},
-     {t:"Reports should only use the euro area", why:"Any group is fine, if the report names it."}]},
+     {t:"The average may change a lot if countries such as Ukraine, Türkiye or Russia are included", ok:true, why:"Without a list of countries, the reader can’t check the number or compare it with others."},
+     {t:"Europe has an official border, and the report should print it at the top of every page", why:"Europe has no single official border, so the report must say which countries it counts."},
+     {t:"Incomes can’t be compared between countries", why:"You can compare incomes if you’re careful about prices and years."},
+     {t:"Reports should only use the euro area", why:"A report can use any group of countries, as long as it names them."}]},
    {id:"e4u28-q08", lesson:"e4u28-l2", level:1, q:"Which body has the near-exclusive right to propose an EU law?", options:[
-     {t:"The European Parliament", why:"It can ask for a proposal, as it did in 2020, but it doesn’t write it."},
-     {t:"The European Commission", ok:true, why:"Right. It proposed the charger law in September 2021."},
-     {t:"The Council of Europe", why:"This isn’t an EU body."},
+     {t:"The European Parliament", why:"The Parliament can ask for a proposal, as it did in 2020, but it doesn’t write it."},
+     {t:"The European Commission", ok:true, why:"The Commission proposed the charger law, for example, in September 2021."},
+     {t:"The Council of Europe", why:"The Council of Europe isn’t part of the EU."},
      {t:"The European Ombudsman", why:"The Ombudsman looks at complaints about EU bodies."}]},
    {id:"e4u28-q09", lesson:"e4u28-l2", level:1, q:"What is a trilogue?", options:[
      {t:"A law that is published in three languages at the same time", why:"EU laws are published in 24 languages."},
-     {t:"A court with three judges", why:"It has nothing to do with courts."},
-     {t:"A meeting of small teams from the Parliament, the Council and the Commission", ok:true, why:"Right. They look for one text that both law-makers can accept."},
-     {t:"A vote in three rounds", why:"It’s a negotiation, not a vote."}]},
+     {t:"A court with three judges", why:"A trilogue has nothing to do with courts."},
+     {t:"A meeting of small teams from the Parliament, the Council and the Commission", ok:true, why:"The teams look for one text that both law-makers can accept."},
+     {t:"A vote in three rounds", why:"A trilogue is a negotiation, not a vote."}]},
    {id:"e4u28-q10", lesson:"e4u28-l2", level:2, q:"Which name belongs to a law that works directly in every member state, without national copies?", options:[
      {t:"Directive (EU) 2022/2380", why:"A directive must be put into national law."},
-     {t:"Regulation (EU) 2016/679", ok:true, why:"Right. A regulation applies directly. This one is the GDPR."},
-     {t:"Directive (EU) 2019/904 on the reduction of the impact of certain plastic products on the environment", why:"It’s a directive, so each country changed its own law."},
+     {t:"Regulation (EU) 2016/679", ok:true, why:"This regulation is the GDPR. It applies directly in every member state."},
+     {t:"Directive (EU) 2019/904 on the reduction of the impact of certain plastic products on the environment", why:"The name says that it’s a directive, so each country had to change its own law."},
      {t:"Directive 2014/53/EU", why:"This older law on radio equipment is a directive too."}]},
    {id:"e4u28-q11", lesson:"e4u28-l2", level:2, q:"The Parliament approves a text, but the Council doesn’t. What happens?", options:[
-     {t:"The text becomes law, because the Parliament was elected", why:"For most laws, both must agree."},
-     {t:"The Commission decides which of them was right and publishes its own version", why:"The Commission can’t replace their decision."},
-     {t:"There is no law unless they agree on a text", ok:true, why:"Right. This is why both can shape the content."},
-     {t:"The text becomes law only in countries that voted for it", why:"The ordinary procedure doesn’t work this way."}]},
+     {t:"The text becomes law, because the Parliament was elected", why:"For most laws, the Parliament and the Council must both agree."},
+     {t:"The Commission decides which of them was right and publishes its own version", why:"The Commission can’t decide in place of the Parliament and the Council."},
+     {t:"There is no law unless they agree on a text", ok:true, why:"A law needs both of them, so both can shape what’s in it."},
+     {t:"The text becomes law only in countries that voted for it", why:"In the ordinary procedure, a law isn’t only for the countries that voted for it."}]},
    {id:"e4u28-q12", lesson:"e4u28-l2", level:2, q:"Maria, a nurse in Malta, wants the EU to propose a new law. What can she do with a European Citizens’ Initiative?", options:[
-     {t:"Force the Commission to propose exactly the text that she wrote", why:"The Commission must answer, but it may say no."},
-     {t:"Collect one million signatures with others, from at least seven countries", ok:true, why:"Right. Then the Commission must consider the request and reply."},
+     {t:"Force the Commission to propose exactly the text that she wrote", why:"The Commission has to answer Maria, but it may say no."},
+     {t:"Collect one million signatures with others, from at least seven countries", ok:true, why:"After that, the Commission must consider the request and reply."},
      {t:"Cancel a law that she dislikes", why:"An initiative asks for a proposal. It can’t cancel a law."},
-     {t:"Vote in the Council", why:"Only ministers from the governments vote there."}]},
+     {t:"Vote in the Council", why:"Only ministers from the national governments vote in the Council."}]},
    {id:"e4u28-q13", lesson:"e4u28-l2", level:3, q:"Which argument did Andrew Moravcsik make in 2002?", options:[
-     {t:"The EU is controlled by elected governments, courts and national parliaments, so the worry is exaggerated", ok:true, why:"Right. He looked at the checks that already exist."},
-     {t:"European elections offer too little real contest", why:"This is close to Follesdal and Hix, who answered him in 2006."},
-     {t:"The EU should be closed, because no organization above states can ever be democratic", why:"He didn’t argue for ending the EU."},
-     {t:"Trilogues should be shown live", why:"This isn’t his argument."}]},
+     {t:"The EU is controlled by elected governments, courts and national parliaments, so the worry is exaggerated", ok:true, why:"Moravcsik looked at the controls that already exist."},
+     {t:"European elections offer too little real contest", why:"Follesdal and Hix argued something like this when they answered Moravcsik in 2006."},
+     {t:"The EU should be closed, because no organization above states can ever be democratic", why:"Moravcsik didn’t want to end the EU."},
+     {t:"Trilogues should be shown live", why:"Moravcsik didn’t argue about showing trilogues live."}]},
    {id:"e4u28-q14", lesson:"e4u28-l2", level:3, q:"A headline says: “Brussels bans wood stoves.” In the article, the Commission is “asking for comments on an idea”. What should a careful reader write?", options:[
-     {t:"“The EU has banned wood stoves”", why:"Nothing has been decided. Even a proposal doesn’t exist yet."},
-     {t:"“The Commission is considering rules; nothing has been proposed”", ok:true, why:"Right. This names the actor and the step."},
-     {t:"“Wood stoves will be banned next year in all 27 countries, unless a national parliament objects in time”", why:"No date and no text exist, so this is a guess."},
-     {t:"“The story is false”", why:"The idea is real. Only the headline goes too far."}]},
+     {t:"“The EU has banned wood stoves”", why:"Nothing has been decided. There isn’t even a proposal yet."},
+     {t:"“The Commission is considering rules; nothing has been proposed”", ok:true, why:"The sentence says who is acting and which step they’ve reached."},
+     {t:"“Wood stoves will be banned next year in all 27 countries, unless a national parliament objects in time”", why:"There’s no date and no text yet, so this is a guess."},
+     {t:"“The story is false”", why:"The Commission really does have this idea. Only the headline goes too far."}]},
    {id:"e4u28-q15", lesson:"e4u28-l3", level:1, q:"Which country was the last to join the EU, as of December 2026?", options:[
-     {t:"Bulgaria", why:"It joined in 2007."},
-     {t:"Montenegro", why:"It was the most advanced candidate, but not a member."},
-     {t:"Croatia", ok:true, why:"Right. It joined on July 1, 2013."},
-     {t:"Iceland", why:"Its voters rejected new talks in August 2026."}]},
+     {t:"Bulgaria", why:"Bulgaria joined in 2007."},
+     {t:"Montenegro", why:"Montenegro was the most advanced candidate, but it wasn’t a member yet."},
+     {t:"Croatia", ok:true, why:"Croatia joined on July 1, 2013."},
+     {t:"Iceland", why:"Icelandic voters rejected new talks in August 2026."}]},
    {id:"e4u28-q16", lesson:"e4u28-l3", level:1, q:"What does the word *acquis* mean in EU enlargement?", options:[
-     {t:"The body of EU law that a new member must apply", ok:true, why:"Right. It’s divided into chapters for the talks."},
-     {t:"The money that a new member receives", why:"Funds exist, but this isn’t the meaning."},
-     {t:"The vote in which a country’s people decide on joining", why:"That is a referendum."},
-     {t:"The list of countries that wait", why:"Those are the candidates."}]},
+     {t:"The body of EU law that a new member must apply", ok:true, why:"For the talks, the *acquis* is divided into chapters."},
+     {t:"The money that a new member receives", why:"New members do receive money, but the word *acquis* means something else."},
+     {t:"The vote in which a country’s people decide on joining", why:"A vote like this is called a referendum."},
+     {t:"The list of countries that wait", why:"Countries on this list are called candidates."}]},
    {id:"e4u28-q17", lesson:"e4u28-l3", level:2, q:"Why were North Macedonia’s talks blocked again after the change of name in 2019?", options:[
-     {t:"Greece asked for a second new name", why:"The dispute with Greece had been settled."},
-     {t:"Bulgaria objected, over history, language and the rights of Bulgarians", ok:true, why:"Right. A compromise of 2022 then asked for a change in the constitution."},
-     {t:"Its voters rejected the EU in a referendum with a very high turnout", why:"There was no such vote."},
-     {t:"The country had left NATO", why:"It joined NATO in 2020."}]},
+     {t:"Greece asked for a second new name", why:"The dispute with Greece had already been settled."},
+     {t:"Bulgaria objected, over history, language and the rights of Bulgarians", ok:true, why:"Under a compromise of 2022, North Macedonia was then asked to change its constitution."},
+     {t:"Its voters rejected the EU in a referendum with a very high turnout", why:"There was no referendum like this."},
+     {t:"The country had left NATO", why:"North Macedonia joined NATO in 2020."}]},
    {id:"e4u28-q18", lesson:"e4u28-l3", level:2, q:"Which statement about the Irish border after Brexit is correct?", options:[
-     {t:"Passports are checked at every crossing", why:"The land border has no routine checks."},
-     {t:"Northern Ireland left the United Kingdom", why:"It’s still a part of the UK."},
-     {t:"Some goods from Great Britain are checked at Northern Irish ports, so the land border stays open", ok:true, why:"Right. The rules were changed by the Windsor Framework of 2023."},
+     {t:"Passports are checked at every crossing", why:"There are no routine checks on the land border."},
+     {t:"Northern Ireland left the United Kingdom", why:"Northern Ireland is still part of the UK."},
+     {t:"Some goods from Great Britain are checked at Northern Irish ports, so the land border stays open", ok:true, why:"The Windsor Framework of 2023 changed the rules for these checks."},
      {t:"Ireland left the EU together with the UK so that the border could stay open", why:"Ireland is still an EU member."}]},
    {id:"e4u28-q19", lesson:"e4u28-l3", level:2, q:"A minister says: “We are a candidate, so we will be a member in two years.” What is the best comment?", options:[
-     {t:"Correct, since candidates have a fixed date", why:"No date comes with candidate status."},
-     {t:"Impossible, since no candidate has ever joined", why:"Croatia and many others were candidates first."},
-     {t:"Too certain: all members must agree at several more steps", ok:true, why:"Right. The time from candidate to member has ranged from a few years to more than twenty."},
-     {t:"Correct, if the Commission has written a friendly report about the country’s progress this year", why:"The Commission advises, and the member states decide."}]},
+     {t:"Correct, since candidates have a fixed date", why:"Candidate status doesn’t come with a date."},
+     {t:"Impossible, since no candidate has ever joined", why:"Croatia and many other members were candidates first."},
+     {t:"Too certain: all members must agree at several more steps", ok:true, why:"For some countries it took a few years to go from candidate to member, and for others more than twenty."},
+     {t:"Correct, if the Commission has written a friendly report about the country’s progress this year", why:"The Commission only gives advice. The member states decide."}]},
    {id:"e4u28-q20", lesson:"e4u28-l3", level:3, q:"Which finding would weaken the idea that a believable reward changes candidate countries?", options:[
-     {t:"A country reformed its courts soon after receiving a firm date", why:"This supports the idea."},
-     {t:"Several countries reformed just as fast when nobody believed that they would join", ok:true, why:"Right. Then the reward couldn’t explain the reforms."},
-     {t:"A country stopped its reforms after its talks had been blocked for years by a neighbor", why:"This supports the idea. The reward became less believable."},
-     {t:"Leaders refused a reform that would have cost them power", why:"This fits the second part of the theory: high costs for leaders."}]},
+     {t:"A country reformed its courts soon after receiving a firm date", why:"The date made the reward more believable, and the reforms followed. So this supports the idea."},
+     {t:"Several countries reformed just as fast when nobody believed that they would join", ok:true, why:"If nobody believed in the reward, it can’t be the reason for the reforms."},
+     {t:"A country stopped its reforms after its talks had been blocked for years by a neighbor", why:"The reward became less believable, and the reforms stopped. So this supports the idea."},
+     {t:"Leaders refused a reform that would have cost them power", why:"This fits the second part of the theory, which says that reforms are less likely when they cost leaders too much."}]},
    {id:"e4u28-q21", lesson:"e4u28-l3", level:3, q:"Which sentence about Brexit is fair to both sides?", options:[
-     {t:"“Leavers wanted decisions made in London; remainers valued shared influence and free movement.”", ok:true, why:"Right. It gives reasons that each side would accept as its own."},
-     {t:"“Leavers were fooled, and remainers knew the facts.”", why:"This insults one group and praises the other."},
-     {t:"“Remainers didn’t love their country, while leavers wanted it to be free again after so many years.”", why:"It questions one group’s loyalty."},
-     {t:"“Both sides were equally wrong.”", why:"This is a verdict, not a description."}]},
+     {t:"“Leavers wanted decisions made in London; remainers valued shared influence and free movement.”", ok:true, why:"Each side would accept these reasons as its own."},
+     {t:"“Leavers were fooled, and remainers knew the facts.”", why:"The sentence insults one group and praises the other."},
+     {t:"“Remainers didn’t love their country, while leavers wanted it to be free again after so many years.”", why:"The sentence questions whether one group is loyal to its country."},
+     {t:"“Both sides were equally wrong.”", why:"The sentence judges both sides, but it doesn’t describe what they wanted."}]},
    {id:"e4u28-q22", lesson:"e4u28-l4", level:1, q:"Who sets the main interest rate for Bulgaria since January 2026?", options:[
-     {t:"Bulgaria’s parliament", why:"It decides on the national budget, not on interest rates."},
-     {t:"The European Central Bank", ok:true, why:"Right. It sets one rate for all 21 members."},
-     {t:"The European Commission", why:"It watches budgets and proposes laws."},
-     {t:"The German central bank", why:"Germany shares in the ECB’s decisions, like the others."}]},
+     {t:"Bulgaria’s parliament", why:"Bulgaria’s parliament decides on the national budget, not on interest rates."},
+     {t:"The European Central Bank", ok:true, why:"The ECB sets one rate for all 21 members of the euro area."},
+     {t:"The European Commission", why:"The Commission watches budgets and proposes laws."},
+     {t:"The German central bank", why:"Germany takes part in the ECB’s decisions, like the others, but it doesn’t set the rate alone."}]},
    {id:"e4u28-q23", lesson:"e4u28-l4", level:1, q:"What are the two best-known numbers in the EU’s fiscal rules?", options:[
-     {t:"2% for defense and 1% for the EU budget", why:"2% was a NATO goal, and 1% is about the size of the EU budget."},
-     {t:"A deficit of 3% and a debt of 60% of GDP", ok:true, why:"Right. They go back to the Maastricht Treaty."},
-     {t:"A deficit of 60% and a debt of 3%", why:"These are the right numbers in the wrong places."},
+     {t:"2% for defense and 1% for the EU budget", why:"The 2% was a NATO goal, and 1% is about the size of the EU budget."},
+     {t:"A deficit of 3% and a debt of 60% of GDP", ok:true, why:"Both numbers go back to the Maastricht Treaty."},
+     {t:"A deficit of 60% and a debt of 3%", why:"You have the right numbers, but they’re the wrong way around."},
      {t:"An inflation rate of 3% and an unemployment rate of 60%", why:"The rules limit public deficits and debts."}]},
    {id:"e4u28-q24", lesson:"e4u28-l4", level:2, q:"Prices rise by 9% in country A and by 1% in country B. Both use the euro. What is the central bank’s problem?", options:[
-     {t:"It must close one of the two countries’ banks", why:"Nothing like this follows."},
-     {t:"It can set only one rate, which may be too low for A and too high for B", ok:true, why:"Right. In 2022, prices rose by about 19% in Estonia and 6% in France, under one rate."},
-     {t:"It has to choose which country’s flag to print on the notes", why:"Banknotes are the same everywhere."},
-     {t:"It must give B its own currency for as long as prices in A continue to rise so quickly", why:"A member keeps the euro. The bank looks at the average."}]},
+     {t:"It must close one of the two countries’ banks", why:"Different prices don’t mean that a country’s banks have to close."},
+     {t:"It can set only one rate, which may be too low for A and too high for B", ok:true, why:"In 2022, for example, prices rose by about 19% in Estonia and 6% in France, under the same rate."},
+     {t:"It has to choose which country’s flag to print on the notes", why:"Euro banknotes are the same in every country."},
+     {t:"It must give B its own currency for as long as prices in A continue to rise so quickly", why:"Country B keeps the euro. The central bank looks at the average of all the members."}]},
    {id:"e4u28-q25", lesson:"e4u28-l4", level:2, q:"Which country stays outside the euro area because of a legal exception?", options:[
-     {t:"Poland", why:"It has promised to join, but no date is fixed."},
-     {t:"Sweden", why:"It has no legal exception. Voters said no in 2003."},
-     {t:"Denmark", ok:true, why:"Right. Its krone is tied to the euro."},
-     {t:"Montenegro", why:"It uses the euro, and it isn’t an EU member."}]},
+     {t:"Poland", why:"Poland has promised to join, but there’s no fixed date."},
+     {t:"Sweden", why:"Sweden has no legal exception. Its voters said no in 2003."},
+     {t:"Denmark", ok:true, why:"Denmark keeps the krone, which is tied to the euro."},
+     {t:"Montenegro", why:"Montenegro uses the euro, although it isn’t an EU member."}]},
    {id:"e4u28-q26", lesson:"e4u28-l4", level:2, q:"What was new about NextGenerationEU?", options:[
-     {t:"The EU borrowed on a large scale and gave part of the money as grants", ok:true, why:"Right. Leaders agreed on it in July 2020."},
-     {t:"It replaced all national budgets for the years from 2021 to 2026", why:"National budgets stayed far larger."},
+     {t:"The EU borrowed on a large scale and gave part of the money as grants", ok:true, why:"EU leaders agreed on this in July 2020."},
+     {t:"It replaced all national budgets for the years from 2021 to 2026", why:"The national budgets stayed much larger."},
      {t:"It was paid by the United States", why:"The EU borrowed the money itself."},
-     {t:"It ended the euro in two countries", why:"Nobody left the euro area."}]},
+     {t:"It ended the euro in two countries", why:"No country left the euro area."}]},
    {id:"e4u28-q27", lesson:"e4u28-l4", level:3, q:"Mundell’s idea of an optimum currency area suggests which question about the euro?", options:[
-     {t:"Do all the members have the same language, the same history and the same kind of government?", why:"These may matter for trust, but they aren’t his test."},
-     {t:"Can workers and money move to where they are needed when one region has a slump?", ok:true, why:"Right. If they can, a region can recover without its own currency."},
-     {t:"Is the largest member also the oldest?", why:"Age has no part in the idea."},
-     {t:"Do the coins look alike?", why:"The design doesn’t matter."}]},
+     {t:"Do all the members have the same language, the same history and the same kind of government?", why:"Things like these may matter for trust, but they aren’t Mundell’s test."},
+     {t:"Can workers and money move to where they are needed when one region has a slump?", ok:true, why:"If workers and money can move, a region can recover even without its own currency."},
+     {t:"Is the largest member also the oldest?", why:"The age of a country isn’t part of Mundell’s idea."},
+     {t:"Do the coins look alike?", why:"The design of the coins doesn’t matter."}]},
    {id:"e4u28-q28", lesson:"e4u28-l4", level:3, q:"“The Netherlands is against solidarity.” How can this sentence about the budget debate be made fairer?", options:[
-     {t:"“The Dutch government says that countries which spend should also decide and pay.”", ok:true, why:"Right. It names the government and gives its own reason."},
-     {t:"“The Dutch are a careful people.”", why:"This is a claim about national character."},
-     {t:"“The Netherlands is right, because the southern countries have always spent too much money.”", why:"This only changes the side of the unfairness."},
-     {t:"“Nobody knows what the Netherlands thinks.”", why:"Its government has explained its position often."}]},
+     {t:"“The Dutch government says that countries which spend should also decide and pay.”", ok:true, why:"The new sentence names the government, not a whole people, and gives the government’s own reason."},
+     {t:"“The Dutch are a careful people.”", why:"The sentence makes a claim about national character."},
+     {t:"“The Netherlands is right, because the southern countries have always spent too much money.”", why:"The sentence is still unfair. It’s only unfair to the other side now."},
+     {t:"“Nobody knows what the Netherlands thinks.”", why:"The Dutch government has often explained its position."}]},
    {id:"e4u28-q29", lesson:"e4u28-l5", level:1, q:"In Esping-Andersen’s types, which countries are usually named as social democratic?", options:[
-     {t:"Germany and Austria", why:"These are usually called conservative."},
-     {t:"The United Kingdom and Ireland", why:"These are usually called liberal."},
-     {t:"Denmark and Sweden", ok:true, why:"Right. Services are for everyone who is resident, and taxes are high."},
-     {t:"Italy and Greece", why:"Ferrera placed them in a southern type."}]},
+     {t:"Germany and Austria", why:"Germany and Austria are usually called conservative."},
+     {t:"The United Kingdom and Ireland", why:"The UK and Ireland are usually called liberal."},
+     {t:"Denmark and Sweden", ok:true, why:"In these countries, services are for all residents, and taxes are high."},
+     {t:"Italy and Greece", why:"Ferrera put Italy and Greece in a southern type."}]},
    {id:"e4u28-q30", lesson:"e4u28-l5", level:1, q:"About how many people of working age were there in the EU in 2025 for each person of 65 or over?", options:[
-     {t:"About one", why:"That would be a much older society than today’s."},
-     {t:"About three", ok:true, why:"Right. The number has been falling for decades."},
-     {t:"About six", why:"This was closer to the situation in the middle of the last century."},
+     {t:"About one", why:"With only one worker for each older person, society would be much older than it is today."},
+     {t:"About three", ok:true, why:"This number has been falling for decades."},
+     {t:"About six", why:"Six was closer to the truth in the middle of the last century."},
      {t:"About ten", why:"No EU country is that young."}]},
    {id:"e4u28-q31", lesson:"e4u28-l5", level:2, q:"Why did Finland’s baby box become a well-known example of a universal benefit?", options:[
-     {t:"Only poor families may ask for it", why:"This was true at the start, in 1938. It changed in 1949."},
-     {t:"Every expecting mother can get it, whatever the family’s income", ok:true, why:"Right. The only condition is a visit to a clinic during pregnancy."},
-     {t:"It’s sold in every supermarket at a price that the government has fixed by law", why:"It’s a benefit, not a product."},
-     {t:"It’s paid for by employers", why:"The state pays for it."}]},
+     {t:"Only poor families may ask for it", why:"Only poor families could get it at the start, in 1938. This changed in 1949."},
+     {t:"Every expecting mother can get it, whatever the family’s income", ok:true, why:"The mother only has to visit a clinic during the pregnancy."},
+     {t:"It’s sold in every supermarket at a price that the government has fixed by law", why:"The baby box is a benefit, so families don’t buy it."},
+     {t:"It’s paid for by employers", why:"The state pays for the box."}]},
    {id:"e4u28-q32", lesson:"e4u28-l5", level:2, q:"What did researchers find when they studied governments that included radical right parties in Western Europe (Röth, Afonso and Spies, 2018)?", options:[
-     {t:"They ended the welfare state", why:"They held back from cuts more than other right-wing governments did."},
-     {t:"They held back from cutting benefits, and were less ready to loosen business rules", ok:true, why:"Right. The comparison is with right-wing governments without such parties."},
-     {t:"They raised benefits for all residents, including people who had arrived in the country very recently", why:"Many of these parties want benefits mainly for citizens."},
-     {t:"They changed nothing at all", why:"The study found clear differences."}]},
+     {t:"They ended the welfare state", why:"These governments held back from cuts more than other right-wing governments did."},
+     {t:"They held back from cutting benefits, and were less ready to loosen business rules", ok:true, why:"The study compared them with right-wing governments that had no such parties."},
+     {t:"They raised benefits for all residents, including people who had arrived in the country very recently", why:"Many of these parties want benefits mainly for citizens, not for everyone."},
+     {t:"They changed nothing at all", why:"The study did find clear differences."}]},
    {id:"e4u28-q33", lesson:"e4u28-l5", level:2, q:"How do many researchers separate *radical* from *extreme* parties?", options:[
-     {t:"Radical parties are small, and extreme parties are large", why:"Size isn’t the test."},
-     {t:"Radical parties accept elections, and extreme groups reject democracy itself", ok:true, why:"Right. A careful writer names the source of the label."},
-     {t:"Radical parties are on the left, while extreme parties are always on the right of the political scale", why:"Both words are used for the left and for the right."},
-     {t:"The two words mean the same", why:"Researchers use them for different things."}]},
+     {t:"Radical parties are small, and extreme parties are large", why:"The size of a party doesn’t decide this."},
+     {t:"Radical parties accept elections, and extreme groups reject democracy itself", ok:true, why:"A careful writer also says who gave a party this label."},
+     {t:"Radical parties are on the left, while extreme parties are always on the right of the political scale", why:"People use both words for parties on the left and on the right."},
+     {t:"The two words mean the same", why:"Researchers use the two words for different things."}]},
    {id:"e4u28-q34", lesson:"e4u28-l5", level:3, q:"Region X has lost factories and young people for thirty years. In its latest election, a protest party won. What can you conclude?", options:[
-     {t:"The decline caused the result", why:"It may have helped, but one case can’t prove it."},
-     {t:"The result fits the “places” explanation, but other causes must be checked", ok:true, why:"Right. Look at similar regions that voted differently."},
-     {t:"The voters were too old to understand the program", why:"This insults people and explains nothing."},
-     {t:"Every region that loses people will vote in this way at the next election, and at the one after that", why:"Portugal and Ireland show that similar regions can vote differently."}]},
+     {t:"The decline caused the result", why:"The decline may have helped, but you can’t prove it with one case."},
+     {t:"The result fits the “places” explanation, but other causes must be checked", ok:true, why:"To check other causes, you could look at similar regions that voted differently."},
+     {t:"The voters were too old to understand the program", why:"The sentence insults the voters and doesn’t explain anything."},
+     {t:"Every region that loses people will vote in this way at the next election, and at the one after that", why:"Portugal and Ireland show that similar regions don’t always vote the same way."}]},
    {id:"e4u28-q35", lesson:"e4u28-l5", level:3, q:"Denmark and France both raised the pension age, but only France had huge protests. Which question helps most to explain it?", options:[
-     {t:"How were parties and unions included in the decision?", ok:true, why:"Right. Large Danish parties had agreed on the system. France’s government passed its law without a final vote in the National Assembly."},
-     {t:"Which country has the better food?", why:"This has nothing to do with it."},
-     {t:"Do French people simply like to protest more than other people in Europe do?", why:"This is a claim about national character, not an explanation."},
-     {t:"Which country is larger?", why:"Size alone doesn’t explain it."}]},
+     {t:"How were parties and unions included in the decision?", ok:true, why:"The large Danish parties had agreed on the system. In France, the government passed its law without a final vote in the National Assembly."},
+     {t:"Which country has the better food?", why:"Food has nothing to do with pension protests."},
+     {t:"Do French people simply like to protest more than other people in Europe do?", why:"The question suggests that the French have a certain national character. This doesn’t explain anything."},
+     {t:"Which country is larger?", why:"The size of a country doesn’t explain the protests."}]},
    {id:"e4u28-q36", lesson:"e4u28-l6", level:1, q:"Which of these EU countries was not in NATO in December 2026?", options:[
-     {t:"Finland", why:"It joined in April 2023."},
-     {t:"Sweden", why:"It joined in March 2024."},
-     {t:"Austria", ok:true, why:"Right. Its neutrality has been in its law since 1955."},
-     {t:"Estonia", why:"It joined in 2004."}]},
+     {t:"Finland", why:"Finland joined NATO in April 2023."},
+     {t:"Sweden", why:"Sweden joined NATO in March 2024."},
+     {t:"Austria", ok:true, why:"Neutrality has been part of Austria’s law since 1955."},
+     {t:"Estonia", why:"Estonia joined NATO in 2004."}]},
    {id:"e4u28-q37", lesson:"e4u28-l6", level:1, q:"In what way do Helsinki’s underground shelters serve people on an ordinary day?", options:[
-     {t:"They’re closed to everyone until there is a war", why:"Many are open and used every day."},
-     {t:"Many are pools, sports halls or parking garages", ok:true, why:"Right. Finnish rules allow 72 hours to turn them into shelters."},
-     {t:"Only soldiers may enter them, and they need written permission from the ministry", why:"Children learn to swim in one of them."},
-     {t:"They are museums of the Cold War", why:"They’re part of today’s planning."}]},
+     {t:"They’re closed to everyone until there is a war", why:"Many of the shelters are open, and people use them every day."},
+     {t:"Many are pools, sports halls or parking garages", ok:true, why:"Under Finnish rules, there are 72 hours to turn them into shelters."},
+     {t:"Only soldiers may enter them, and they need written permission from the ministry", why:"The shelters aren’t only for soldiers. In one of them, children learn to swim."},
+     {t:"They are museums of the Cold War", why:"The shelters are still part of today’s planning."}]},
    {id:"e4u28-q38", lesson:"e4u28-l6", level:2, q:"Which state fits the term *militarily non-aligned*, but not *neutral*?", options:[
-     {t:"One that has promised to help defend its allies", why:"That state is allied."},
-     {t:"One whose law forbids it to take any side in wars or to let foreign troops use its land", why:"That is close to neutrality."},
-     {t:"One that is in no alliance but joins sanctions and trains with partners", ok:true, why:"Right. Finland and Sweden described themselves this way before 2022."},
-     {t:"One that has no army", why:"Having no army isn’t the same as non-alignment."}]},
+     {t:"One that has promised to help defend its allies", why:"A state that has made this promise is allied."},
+     {t:"One whose law forbids it to take any side in wars or to let foreign troops use its land", why:"A law like this is close to neutrality."},
+     {t:"One that is in no alliance but joins sanctions and trains with partners", ok:true, why:"Finland and Sweden described themselves this way before 2022."},
+     {t:"One that has no army", why:"A state without an army isn’t automatically non-aligned."}]},
    {id:"e4u28-q39", lesson:"e4u28-l6", level:2, q:"What did Türkiye’s government say when it delayed Sweden’s entry to NATO?", options:[
-     {t:"Sweden gave space to groups that Türkiye regards as terrorists", ok:true, why:"Right. Sweden passed a stricter law against terrorism while it waited."},
-     {t:"Sweden was too far from the Black Sea", why:"This wasn’t the argument."},
+     {t:"Sweden gave space to groups that Türkiye regards as terrorists", ok:true, why:"While Sweden was waiting, it passed a stricter law against terrorism."},
+     {t:"Sweden was too far from the Black Sea", why:"Türkiye didn’t talk about the distance."},
      {t:"Sweden should first join the euro area and hold a referendum on its currency", why:"NATO has nothing to do with the euro."},
-     {t:"Sweden had no army", why:"It had one, and an arms industry too."}]},
+     {t:"Sweden had no army", why:"Sweden had an army, and an arms industry too."}]},
    {id:"e4u28-q40", lesson:"e4u28-l6", level:2, q:"Which statement about the EU’s Article 42.7 is correct?", options:[
-     {t:"It replaces NATO for all EU members", why:"It says that NATO remains the basis of defense for its members."},
-     {t:"It was first used by France in November 2015", ok:true, why:"Right. The attacks in Paris were the reason."},
-     {t:"It forces neutral members to send troops to any country that has been attacked", why:"It respects the special position of neutral members."},
-     {t:"It’s only a speech, not a treaty text", why:"It’s part of the Treaty on European Union."}]},
+     {t:"It replaces NATO for all EU members", why:"The article says that NATO is still the basis of defense for its members."},
+     {t:"It was first used by France in November 2015", ok:true, why:"France used it after the attacks in Paris."},
+     {t:"It forces neutral members to send troops to any country that has been attacked", why:"The article respects the special position of neutral members."},
+     {t:"It’s only a speech, not a treaty text", why:"The article is part of the Treaty on European Union."}]},
    {id:"e4u28-q41", lesson:"e4u28-l6", level:3, q:"Meijer and Brooks (2021) and Posen (2020) disagree. What exactly is the disagreement about?", options:[
-     {t:"Whether Russia invaded Ukraine in 2022", why:"Both texts are older than the full-scale invasion."},
-     {t:"Whether Europeans could defend themselves without the United States", ok:true, why:"Right. They judge armies, money and unity differently."},
-     {t:"Whether Finland should have built so many shelters under its cities after the Second World War", why:"They write about military power, not shelters."},
-     {t:"Whether NATO exists", why:"Nobody disputes this."}]},
+     {t:"Whether Russia invaded Ukraine in 2022", why:"Both texts were written before the full-scale invasion."},
+     {t:"Whether Europeans could defend themselves without the United States", ok:true, why:"The authors judge armies, money and unity differently."},
+     {t:"Whether Finland should have built so many shelters under its cities after the Second World War", why:"The authors write about military power, not about shelters."},
+     {t:"Whether NATO exists", why:"Nobody doubts that NATO exists."}]},
    {id:"e4u28-q42", lesson:"e4u28-l6", level:3, q:"A post says: “Country Z now spends 5% on defense.” The source says: “Z has agreed to reach 5% by 2035.” What is the mistake?", options:[
-     {t:"It treats a promise as present spending", ok:true, why:"Right. A goal for 2035 isn’t today’s budget."},
-     {t:"It uses percent instead of euros", why:"A share of GDP is a normal measure."},
-     {t:"It leaves out the names of all the generals who will be responsible for spending the money", why:"This isn’t needed."},
-     {t:"It should say 2%, because no country may promise more", why:"Countries may promise more, and all allies agreed on 5% in 2025."}]}
+     {t:"It treats a promise as present spending", ok:true, why:"Z has a goal for 2035, but the post writes as if Z were already spending the money."},
+     {t:"It uses percent instead of euros", why:"It’s normal to measure defense spending as a share of GDP."},
+     {t:"It leaves out the names of all the generals who will be responsible for spending the money", why:"The post doesn’t need the names of the generals."},
+     {t:"It should say 2%, because no country may promise more", why:"Countries may promise more than 2%. In 2025, all allies agreed on 5%."}]}
   ]
 });

@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A pair of heavy boots",
-     "why": "They can arrive late without harm."
+     "why": "If the boots arrive late, you’ll be fine for a few days."
     },
     {
      "t": "A set of towels",
-     "why": "You can buy or borrow towels."
+     "why": "If the towels don’t arrive, you can buy or borrow some."
     },
     {
      "t": "The original diploma",
      "ok": true,
-     "why": "It’s slow to replace, so it stays with you."
+     "why": "A new diploma takes a long time to get, so the original stays with you."
     },
     {
      "t": "A box of kitchen tools",
-     "why": "It can wait."
+     "why": "You can cook without your own tools for a while, so the box can wait."
     }
    ]
   },
@@ -67,7 +67,7 @@ ICA.addUnit({
     {
      "t": "1,400 units",
      "ok": true,
-     "why": "300 + 400 + 700 = 1,400."
+     "why": "Add the bed, the food and transport, and the deposit with the first month: 300 + 400 + 700 = 1,400."
     },
     {
      "t": "1,000 units",
@@ -75,7 +75,7 @@ ICA.addUnit({
     },
     {
      "t": "1,540 units",
-     "why": "This already has one tenth added."
+     "why": "You’ve already added one tenth. The question asks for the amount before that."
     }
    ]
   },
@@ -88,15 +88,15 @@ ICA.addUnit({
     {
      "t": "One desk’s paper is needed at the next",
      "ok": true,
-     "why": "So you follow the papers, not the map."
+     "why": "You have to go to the desks in the order of the papers, even if another desk is closer."
     },
     {
      "t": "Offices open one after another during the day",
-     "why": "Opening hours aren’t the reason."
+     "why": "The opening hours of the offices aren’t the reason."
     },
     {
      "t": "The most expensive one must come first",
-     "why": "The fee doesn’t decide the order."
+     "why": "The price of a registration doesn’t decide the order."
     },
     {
      "t": "The law always gives the same order everywhere",
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "May 15",
-     "why": "This counts from the landing."
+     "why": "You counted two weeks from the landing."
     },
     {
      "t": "May 9",
-     "why": "That is the day the clock starts."
+     "why": "On this day, the two weeks only begin."
     },
     {
      "t": "August 1",
-     "why": "That’s close to 90 days, which is another country’s rule."
+     "why": "This date is close to 90 days, and that rule is from another country."
     },
     {
      "t": "May 23",
      "ok": true,
-     "why": "Two weeks after May 9."
+     "why": "The two weeks start when they move into the flat, on May 9."
     }
    ]
   },
@@ -137,20 +137,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It has a better picture",
-     "why": "The picture may even be worse."
+     "why": "The picture may even be worse than in a video."
     },
     {
      "t": "It proves who owns the home",
-     "why": "It doesn’t. You still need to confirm the person."
+     "why": "A tour doesn’t prove who owns the home. You still need to confirm the person."
     },
     {
      "t": "You can ask for something to happen now",
      "ok": true,
-     "why": "For example, to open a window or walk in from the street."
+     "why": "For example, you can ask the landlord to open a window or to walk in from the street."
     },
     {
      "t": "It can replace the contract",
-     "why": "You need the contract as well."
+     "why": "After the tour, you still need a contract."
     }
    ]
   },
@@ -162,12 +162,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true, because the bridge costs more in all",
-     "why": "It’s half of the 900 that would be at risk."
+     "why": "The bridge costs only half of the 900 that would be at risk."
     },
     {
      "t": "It pays for seeing the flat before 900 leaves",
      "ok": true,
-     "why": "The smaller, certain cost protects the larger one."
+     "why": "You know that you’ll pay 450. If the flat is a scam, you don’t lose the 900."
     },
     {
      "t": "It’s true, because nights in a hotel are never useful",
@@ -175,7 +175,7 @@ ICA.addUnit({
     },
     {
      "t": "It’s wrong, because the 450 will be returned",
-     "why": "A bridge stay isn’t returned."
+     "why": "Nobody gives you back the money for a bridge stay."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It can read your thoughts from the form",
-     "why": "It only sees your documents."
+     "why": "The bank only sees your documents."
     },
     {
      "t": "Without credit, it lends you nothing",
      "ok": true,
-     "why": "So your papers are enough for most of it."
+     "why": "The bank isn’t lending you any money, so your papers are enough for most of it."
     },
     {
      "t": "Newcomers never need loans",
-     "why": "Some do, later. That isn’t the reason."
+     "why": "Some newcomers do need a loan later, but that isn’t the reason."
     },
     {
      "t": "Your employer pays for all of your debts",
-     "why": "An employer doesn’t do that."
+     "why": "An employer doesn’t pay your debts."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Give them a colleague’s account number",
-     "why": "The pay would belong to someone else’s account."
+     "why": "The pay would go into an account that belongs to someone else."
     },
     {
      "t": "Let the agent collect it for you",
-     "why": "You’d have no control and no record."
+     "why": "You’d have no control over your pay, and no record of it."
     },
     {
      "t": "Tell them to keep the pay for a year",
-     "why": "You need it now, and it could get lost."
+     "why": "You need your pay now, and it could get lost."
     },
     {
      "t": "Ask the employer how they can pay you directly",
      "ok": true,
-     "why": "Cash or a check with a payslip may be possible."
+     "why": "The employer may be able to pay you in cash or by check, with a payslip."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In a weekly pill box in the suitcase",
-     "why": "No label, and it may arrive late."
+     "why": "A weekly box has no label, and the suitcase may arrive late."
     },
     {
      "t": "In a letter that you mail ahead",
-     "why": "Mailing medicine is often not allowed."
+     "why": "In many cases, you aren’t allowed to mail medicine."
     },
     {
      "t": "In its box, in the bag with you",
      "ok": true,
-     "why": "You can show it, and it arrives when you do."
+     "why": "You can show what it is, and it arrives when you do."
     },
     {
      "t": "In a friend’s bag on another flight",
-     "why": "Then your friend carries medicine that isn’t theirs."
+     "why": "Your friend would carry medicine that isn’t theirs."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "June 19",
-     "why": "That’s only one day before."
+     "why": "This is only one day before the landing."
     },
     {
      "t": "June 5",
      "ok": true,
-     "why": "15 days before June 20."
+     "why": "Count back 15 days from June 20, and you get June 5."
     },
     {
      "t": "June 20",
-     "why": "The permit has to be there before arrival."
+     "why": "The person needs the permit before they arrive."
     },
     {
      "t": "No permit was needed",
-     "why": "45 days is above the 30-day limit."
+     "why": "The person brings medicine for 45 days, and that’s above the 30-day limit."
     }
    ]
   },
@@ -288,19 +288,19 @@ ICA.addUnit({
     {
      "t": "Day 13",
      "ok": true,
-     "why": "22 − 9 = 13, and the certificate is needed for the visit."
+     "why": "The bank needs the certificate at the visit, so count back 9 days from day 22: 22 − 9 = 13."
     },
     {
      "t": "Day 18",
-     "why": "This is the legal date. The bank couldn’t be done in time."
+     "why": "The law allows this date, but then the bank couldn’t finish in time."
     },
     {
      "t": "Day 22",
-     "why": "This is the employer’s date."
+     "why": "On this day, the employer needs the number."
     },
     {
      "t": "Day 9",
-     "why": "This is how long the bank takes."
+     "why": "The bank takes 9 days. The question asks for a date."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write to nobody until everything is clear",
-     "why": "The one with the problem loses time."
+     "why": "If you wait, the person with the problem loses time."
     },
     {
      "t": "Cancel all of the appointments",
-     "why": "Some may still work."
+     "why": "You may still be able to use some of the appointments."
     },
     {
      "t": "See which real deadline breaks, and tell that person",
      "ok": true,
-     "why": "Often only one of the four has a problem."
+     "why": "Often only one of the four has a problem, so you don’t have to change everything."
     },
     {
      "t": "Go to each office without the paper",
-     "why": "They’d send you home again."
+     "why": "The offices would send you home again without the paper."
     }
    ]
   }
@@ -545,32 +545,32 @@ ICA.addUnit({
       {
        "t": "Original birth certificate",
        "b": 0,
-       "why": "It can take weeks to replace from another country."
+       "why": "You may need weeks to replace it from another country."
       },
       {
        "t": "Winter boots",
        "b": 1,
-       "why": "You can wait for them, or buy a pair."
+       "why": "You can wait for your boots, or buy a pair."
       },
       {
        "t": "Medicine that you take each day",
        "b": 0,
-       "why": "Four days without it could harm you."
+       "why": "If the suitcase is lost for four days, you’d have no medicine, and that could harm you."
       },
       {
        "t": "Towels and bed sheets",
        "b": 1,
-       "why": "They’re easy to buy or borrow."
+       "why": "Towels and sheets are easy to buy or borrow."
       },
       {
        "t": "The signed letter from the school or employer",
        "b": 0,
-       "why": "You may need to show it at the border."
+       "why": "You may need to show the letter at the border."
       },
       {
        "t": "Your cooking knives",
        "b": 1,
-       "why": "Sharp things usually can’t go in the cabin, and you can wait for them."
+       "why": "You usually can’t take sharp things into the cabin, and you can wait for your knives."
       }
      ]
     },
@@ -582,7 +582,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "End the contract, and ask the bank for help later",
-       "why": "The bank may want to check who you are with a code to that number."
+       "why": "The bank may want to check who you are, and send a code to the old number."
       },
       {
        "t": "Change how the bank sends codes, and test it",
@@ -591,11 +591,11 @@ ICA.addUnit({
       },
       {
        "t": "Give the phone to a friend, who’ll read you the codes",
-       "why": "Codes are like keys. Nobody else should handle them for you."
+       "why": "A code is like a key to your account. Nobody else should handle it for you."
       },
       {
        "t": "Write the bank password on paper instead",
-       "why": "The password alone won’t replace the code."
+       "why": "You still need the code, even if you have the password."
       }
      ]
     },
@@ -607,7 +607,7 @@ ICA.addUnit({
      "answer": 1111,
      "tol": 0,
      "unit": "units",
-     "why": "7 × 30 = 210. 30 × 10 = 300. 210 + 300 + 500 = 1,010. One tenth is 101, so 1,010 + 101 = 1,111.",
+     "why": "The bed costs 7 × 30 = 210, and food and transport cost 30 × 10 = 300. Together with the room, that’s 210 + 300 + 500 = 1,010. One tenth is 101, so 1,010 + 101 = 1,111.",
      "wrongs": [
       {
        "v": 1010,
@@ -636,16 +636,16 @@ ICA.addUnit({
       },
       {
        "t": "A long story about your whole journey, from the first day",
-       "why": "It can lead to new questions, and it still doesn’t answer the first one."
+       "why": "The officer may ask you even more questions, and you still haven’t answered the first one."
       },
       {
        "t": "“Sorry, I didn’t understand. Could you repeat it slowly?”",
        "ok": true,
-       "why": "A clear question protects you from a wrong answer."
+       "why": "If you ask, you don’t give a wrong answer by mistake."
       },
       {
        "t": "Nothing, until the officer asks something easier",
-       "why": "Silence can look as if you’re hiding something."
+       "why": "If you say nothing, it can look as if you’re hiding something."
       }
      ]
     },
@@ -659,31 +659,31 @@ ICA.addUnit({
       {
        "t": "Welcome! Our driver will wait at exit B with a sign.",
        "flag": false,
-       "why": "This is helpful. You can also ask for the driver’s name."
+       "why": "The message tells you where to go. You can also ask for the driver’s name."
       },
       " ",
       {
        "t": "Please give him your passport. We keep all passports in our office.",
        "flag": true,
-       "why": "Your passport stays with you. They may see it or copy it."
+       "why": "Your passport stays with you. They may look at it or copy it, but they may not keep it."
       },
       " ",
       {
        "t": "Your room is at 14 Hill Street, second floor.",
        "flag": false,
-       "why": "A clear address is what you need. Save it on paper."
+       "why": "You need a clear address like this one. Save it on paper."
       },
       " ",
       {
        "t": "At the border, say that you’re a tourist. It’s faster.",
        "flag": true,
-       "why": "It isn’t true, and you’d carry the consequences."
+       "why": "You aren’t a tourist, and if you say so, you’ll be the one in trouble."
       },
       " ",
       {
        "t": "Bring two photos for the residence card.",
        "flag": false,
-       "why": "This is a normal request. You can compare it with the official page."
+       "why": "Many offices ask for photos. You can compare this with the official page."
       },
       " ",
       {
@@ -701,23 +701,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Check your entry date before you leave the airport",
-       "why": "A mistake is easiest to correct on the spot."
+       "why": "If the date is wrong, it’s easiest to correct it right there."
       },
       {
        "t": "Send a message home, eat and sleep",
-       "why": "This comes before any decision."
+       "why": "Tell your family that you’re well, and rest before you decide anything."
       },
       {
        "t": "Get a working phone number",
-       "why": "Offices and landlords need a way to reach you."
+       "why": "Offices and landlords need a number where they can call you."
       },
       {
        "t": "Book the first office visit",
-       "why": "You’re rested now, and they can call you back."
+       "why": "You’ve slept now, and the office can call you back."
       },
       {
        "t": "Sign a rental contract for a longer time",
-       "why": "This is the biggest decision, so it comes last."
+       "why": "A long contract is the biggest decision, so sign it last."
       }
      ]
     },
@@ -1031,17 +1031,17 @@ ICA.addUnit({
       [
        "Tax number",
        "Pay with the right amount of tax",
-       "The employer or tax office uses it."
+       "The employer or the tax office uses this number."
       ],
       [
        "Health insurance",
        "Seeing a doctor without paying everything yourself",
-       "What is covered depends on the plan."
+       "Your plan decides what is covered."
       ],
       [
        "Residence card",
        "An ID that this country gave you",
-       "It often shows how long you may stay."
+       "The card often shows how long you may stay."
       ]
      ]
     },
@@ -1053,19 +1053,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Sign the rental contract",
-       "why": "Everything else waits for this paper."
+       "why": "You need the contract before you can do anything else."
       },
       {
        "t": "Register the address",
-       "why": "The office needs the contract, and gives you a certificate."
+       "why": "You show the contract at the office, and the office gives you a certificate."
       },
       {
        "t": "Get the tax number",
-       "why": "This office needs the certificate."
+       "why": "Now you have the certificate that this office needs."
       },
       {
        "t": "Open the account",
-       "why": "The bank needs the tax number."
+       "why": "Now you have the tax number that the bank needs."
       },
       {
        "t": "Give the account number to your employer",
@@ -1085,15 +1085,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 17,
-       "why": "This counts from the day of entry, June 3. The rule counts from moving in."
+       "why": "You counted from the day of entry, June 3. The rule counts from moving in."
       },
       {
        "v": 14,
-       "why": "14 is the number of days, not the date."
+       "why": "The rule gives 14 days. The question asks for the date."
       },
       {
        "v": 20,
-       "why": "This adds ten days. The rule gives 14."
+       "why": "You added ten days, but the rule gives 14."
       }
      ],
      "hint2": "Which event starts the clock, entry or moving in?"
@@ -1106,20 +1106,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Pay a stranger who offers an address certificate",
-       "why": "It’s false information, and you’d carry the consequences."
+       "why": "The certificate would be false, and you’d be the one in trouble."
       },
       {
        "t": "Wait until one of them changes the rule",
-       "why": "Your deadlines keep counting while you wait."
+       "why": "Your deadlines don’t stop while you wait."
       },
       {
        "t": "Tell the bank that you already have a contract",
-       "why": "It isn’t true, and the bank may close its door."
+       "why": "You don’t have a contract yet. If the bank finds out, it may refuse you."
       },
       {
        "t": "Ask both what else they accept from a newcomer",
        "ok": true,
-       "why": "One of them may take a letter or another paper, and the loop opens."
+       "why": "One of them may accept a letter or another paper, and then you can go on."
       }
      ]
     },
@@ -1133,37 +1133,37 @@ ICA.addUnit({
       {
        "t": "Went to the city office on May 6.",
        "flag": false,
-       "why": "A date and a place are good notes."
+       "why": "It’s good to write down the date and the place."
       },
       " ",
       {
        "t": "They wrote my family name without its second part. I didn’t say anything.",
        "flag": true,
-       "why": "Then the name isn’t the same as in the passport. Ask for a correction soon."
+       "why": "The name isn’t the same as in the passport now. Ask for a correction soon."
       },
       " ",
       {
        "t": "I handed in a copy of the contract.",
        "flag": false,
-       "why": "It’s useful to know what you gave them."
+       "why": "You’ll know later which papers you gave them."
       },
       " ",
       {
        "t": "No receipt, but the man was very friendly.",
        "flag": true,
-       "why": "Friendly is nice. A receipt proves the date."
+       "why": "It’s nice that he was friendly, but only a receipt proves the date."
       },
       " ",
       {
        "t": "The card will come in about three weeks.",
        "flag": false,
-       "why": "Now you know when to ask again."
+       "why": "If the card doesn’t come, you know when to ask."
       },
       " ",
       {
        "t": "I left my only original birth certificate there, I think.",
        "flag": true,
-       "why": "Find out today. Offices often need to see the original and keep only a copy."
+       "why": "Find out today. Offices often need to see the original, but keep only a copy."
       }
      ]
     },
@@ -1176,19 +1176,19 @@ ICA.addUnit({
       {
        "t": "Reporting the new address within 14 days",
        "ok": true,
-       "why": "A move starts a new, shorter clock."
+       "why": "When you move, a new and shorter deadline starts."
       },
       {
        "t": "Nothing, because the person is already registered",
-       "why": "The registration has the old address."
+       "why": "The registration still has the old address."
       },
       {
        "t": "Leaving and entering the country again",
-       "why": "A move inside the country doesn’t ask for that."
+       "why": "If you move inside the country, you don’t have to do that."
       },
       {
        "t": "Reporting it within a year",
-       "why": "The rule gave much less time than that."
+       "why": "The rule gave the person much less time than a year."
       }
      ]
     },
@@ -1490,16 +1490,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sign now, and visit the flat after the move",
-       "why": "The deposit and a year of rent would be at risk."
+       "why": "The worker could lose the deposit and a year of rent."
       },
       {
        "t": "Pay only the deposit now, and sign later",
-       "why": "A deposit without a contract is the easiest money to lose."
+       "why": "It’s very easy to lose a deposit if you don’t have a contract."
       },
       {
        "t": "Book a room for two weeks, and visit the flat first",
        "ok": true,
-       "why": "If the flat is false, only the short stay is spent."
+       "why": "If the flat doesn’t exist, the worker has paid only for the short stay."
       },
       {
        "t": "Ask for more photos, and then sign",
@@ -1520,12 +1520,12 @@ ICA.addUnit({
       {
        "t": "Your cousin visits and meets the neighbor",
        "b": 0,
-       "why": "You chose the cousin."
+       "why": "You chose your cousin yourself, and the writer didn’t."
       },
       {
        "t": "A video in the chat",
        "b": 1,
-       "why": "It can be copied from another ad."
+       "why": "The person may have copied the video from another ad."
       },
       {
        "t": "The rental company answers at a number from its own site",
@@ -1535,17 +1535,17 @@ ICA.addUnit({
       {
        "t": "A photo of an ID card",
        "b": 1,
-       "why": "It may belong to someone else."
+       "why": "The card may belong to someone else."
       },
       {
        "t": "An entry in the public property register",
        "b": 0,
-       "why": "A public office keeps it."
+       "why": "A public office keeps the register, not the person who writes to you."
       },
       {
        "t": "“Ask my last tenant, here’s her number”",
        "b": 1,
-       "why": "The writer chose the person and the number."
+       "why": "The writer chose this person and gave you the number."
       }
      ]
     },
@@ -1557,11 +1557,11 @@ ICA.addUnit({
      "items": [
       {
        "t": "Search for the address, the photos and the name",
-       "why": "It’s free, and it can end the story early."
+       "why": "The search is free, and if you find a problem, you can stop right there."
       },
       {
        "t": "Confirm who may rent out the home",
-       "why": "Now you know if this person has the right."
+       "why": "Now you know if this person may rent it to you."
       },
       {
        "t": "Have someone visit, or take a live tour",
@@ -1569,11 +1569,11 @@ ICA.addUnit({
       },
       {
        "t": "Read and sign the contract, both sides",
-       "why": "Names, price and dates are on paper before any money moves."
+       "why": "The names, the price and the dates are on paper before you pay anything."
       },
       {
        "t": "Pay the deposit by a transfer with a record",
-       "why": "Money leaves last."
+       "why": "You pay only when you’ve checked everything else."
       }
      ]
     },
@@ -1587,37 +1587,37 @@ ICA.addUnit({
       {
        "t": "Room in a shared flat, 14 m², from September 1.",
        "flag": false,
-       "why": "Clear and normal."
+       "why": "The ad says clearly what you get and from when."
       },
       " ",
       {
        "t": "Viewing isn’t possible, but the photos are exact.",
        "flag": true,
-       "why": "Nobody can confirm the inside."
+       "why": "Nobody can check what the flat looks like inside."
       },
       " ",
       {
        "t": "Rent 410 a month, heating extra, about 45.",
        "flag": false,
-       "why": "An extra cost that is named is good information."
+       "why": "The ad tells you about an extra cost, so you can plan for it."
       },
       " ",
       {
        "t": "We accept the deposit only in gift cards or crypto.",
        "flag": true,
-       "why": "Such payments are very hard to get back."
+       "why": "It’s very hard to get your money back if you pay like this."
       },
       " ",
       {
        "t": "You’ll share the kitchen with two nurses who work shifts.",
        "flag": false,
-       "why": "Useful to know about daily life."
+       "why": "It’s good to know who you’ll live with and when they work."
       },
       " ",
       {
        "t": "Send your passport and bank statement with your first message.",
        "flag": true,
-       "why": "Papers come later, after you’ve confirmed the person."
+       "why": "You send your papers later, after you’ve confirmed the person."
       }
      ]
     },
@@ -1629,19 +1629,19 @@ ICA.addUnit({
      "answer": 180,
      "tol": 0,
      "unit": "pounds",
-     "why": "780 × 12 = 9,360 a year. 9,360 ÷ 52 = 180 a week.",
+     "why": "The rent for a year is 780 × 12 = 9,360. A year has 52 weeks: 9,360 ÷ 52 = 180 a week.",
      "wrongs": [
       {
        "v": 195,
-       "why": "This is 780 ÷ 4. A month is a little longer than four weeks."
+       "why": "You divided 780 by 4. A month is a little longer than four weeks."
       },
       {
        "v": 780,
-       "why": "That’s a whole month."
+       "why": "This is the rent for a whole month."
       },
       {
        "v": 900,
-       "why": "That’s five weeks’ rent, the usual limit for the main deposit."
+       "why": "This is the rent for five weeks, the usual limit for the main deposit."
       }
      ],
      "hint2": "First find the rent for a whole year."
@@ -1654,16 +1654,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "“The room costs 90 a month, and it’s on your payslip”",
-       "why": "This is clear, and you can check it."
+       "why": "The price is clear, and you can check it on your payslip."
       },
       {
        "t": "“We lock the house at night and keep the key”",
        "ok": true,
-       "why": "You couldn’t leave, also not in a fire."
+       "why": "You couldn’t leave the house at night, even in a fire."
       },
       {
        "t": "“You share the kitchen with three people”",
-       "why": "Sharing is common, and now you know."
+       "why": "It’s common to share a kitchen, and now you know with how many people."
       },
       {
        "t": "“If you leave the job, you have 30 days to move”",
@@ -1956,22 +1956,22 @@ ICA.addUnit({
       [
        "“Can you show me who you are?”",
        "“Here’s my passport, and my residence card”",
-       "Originals with your name and photo."
+       "The bank wants to see originals with your name and photo."
       ],
       [
        "“Where do you live?”",
        "“Here’s my address certificate”",
-       "It’s a paper from an office."
+       "The certificate comes from an office, so the bank can trust it."
       ],
       [
        "“What will you use the account for?”",
        "“For my pay, my rent and shopping”",
-       "Short, true and complete."
+       "The answer is short and true, and the bank knows everything it needs."
       ],
       [
        "“Where do you pay tax?”",
        "“Here since May, and before that in country A”",
-       "It names the countries and the time."
+       "The bank learns which countries they are and since when."
       ]
      ]
     },
@@ -1988,27 +1988,27 @@ ICA.addUnit({
       {
        "t": "An account that can’t go below zero",
        "b": 0,
-       "why": "The bank lends you nothing."
+       "why": "The bank doesn’t lend you anything."
       },
       {
        "t": "A credit card",
        "b": 1,
-       "why": "The card company pays first and trusts you to pay later."
+       "why": "The card company pays first, and trusts you to pay later."
       },
       {
        "t": "A loan for a motorbike",
        "b": 1,
-       "why": "A loan is paid back over time."
+       "why": "You pay back a loan over a long time, so the bank wants to know if you can."
       },
       {
        "t": "A card that only uses the money in your account",
        "b": 0,
-       "why": "When the account is empty, it stops."
+       "why": "The card stops working when the account is empty."
       },
       {
        "t": "An overdraft for hard months",
        "b": 1,
-       "why": "Going below zero is borrowing."
+       "why": "When you go below zero, you borrow money from the bank."
       }
      ]
     },
@@ -2020,20 +2020,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Your best credit card, please”",
-       "why": "This needs a history that the bank can’t see yet."
+       "why": "You’d need a credit history, and the bank can’t see one yet."
       },
       {
        "t": "“A basic account without credit, please”",
        "ok": true,
-       "why": "It asks the bank to trust your papers, not your past."
+       "why": "For this account, the bank only has to trust your papers. It doesn’t need to know your past."
       },
       {
        "t": "“A loan, so that I can build a history”",
-       "why": "It’s a debt, and it needs a credit check."
+       "why": "A loan is a debt, and it needs a credit check."
       },
       {
        "t": "“An account in my friend’s name for me”",
-       "why": "The account and the pay would belong to the friend."
+       "why": "The account and your pay would belong to your friend."
       }
      ]
     },
@@ -2045,11 +2045,11 @@ ICA.addUnit({
      "options": [
       {
        "t": "The person lives in another EU country",
-       "why": "The bank can’t refuse for this reason alone."
+       "why": "The bank can’t refuse only for this reason."
       },
       {
        "t": "The person doesn’t want a credit card",
-       "why": "A basic account doesn’t have to include credit."
+       "why": "A basic account doesn’t have to include credit, so this is no reason to refuse."
       },
       {
        "t": "The person asks what the account costs",
@@ -2058,7 +2058,7 @@ ICA.addUnit({
       {
        "t": "The rules against money laundering aren’t met",
        "ok": true,
-       "why": "This is one of the reasons that the EU page names."
+       "why": "The EU page names this as one of the reasons."
       }
      ]
     },
@@ -2070,15 +2070,15 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask if a paper is missing or if it’s a refusal",
-       "why": "You need to know which kind of no it is."
+       "why": "You need to know if you can still change the answer."
       },
       {
        "t": "Ask for the reason in writing",
-       "why": "Now you have something to work with."
+       "why": "When you have the reason on paper, you know what to do next."
       },
       {
        "t": "Bring the missing paper, or ask what else they accept",
-       "why": "Many a no ends here."
+       "why": "In many cases, the problem is solved at this point."
       },
       {
        "t": "Complain to the bank itself",
@@ -2086,7 +2086,7 @@ ICA.addUnit({
       },
       {
        "t": "Go to the outside office",
-       "why": "This is the last step, with your papers and dates."
+       "why": "Go there last, and take your papers and dates with you."
       }
      ]
     },
@@ -2098,19 +2098,19 @@ ICA.addUnit({
      "answer": 16,
      "tol": 0,
      "unit": "units",
-     "why": "6 × 4 = 24. 2 × 4 = 8. 24 − 8 = 16.",
+     "why": "Six withdrawals cost 6 × 4 = 24, and two cost 2 × 4 = 8. You save 24 − 8 = 16.",
      "wrongs": [
       {
        "v": 8,
-       "why": "This is what two withdrawals cost. The question asks what you save."
+       "why": "Two withdrawals cost 8. The question asks what you save."
       },
       {
        "v": 24,
-       "why": "This is the cost of six withdrawals."
+       "why": "Six withdrawals cost 24. The question asks what you save."
       },
       {
        "v": 4,
-       "why": "This is the fee for one withdrawal. You make four fewer."
+       "why": "One withdrawal costs 4, and you make four fewer."
       }
      ],
      "hint2": "Find the cost of each plan first."
@@ -2125,7 +2125,7 @@ ICA.addUnit({
       {
        "t": "We pay on the 28th of each month.",
        "flag": false,
-       "why": "A clear date."
+       "why": "The boss gives you a clear date."
       },
       " ",
       {
@@ -2137,25 +2137,25 @@ ICA.addUnit({
       {
        "t": "Please send your account number by the 20th.",
        "flag": false,
-       "why": "A normal request. Now you know the real deadline."
+       "why": "It’s normal to ask for this, and now you know the real deadline."
       },
       " ",
       {
        "t": "Leave your bank card and PIN at the office for safety.",
        "flag": true,
-       "why": "Nobody else needs them. Whoever has both has your money."
+       "why": "Nobody at work needs them. If someone has both, they have your money."
       },
       " ",
       {
        "t": "You’ll get a payslip by email.",
        "flag": false,
-       "why": "This is a good sign."
+       "why": "It’s a good sign when you get a payslip."
       },
       " ",
       {
        "t": "A client will send 2,000 to your account by mistake. Please send it on.",
        "flag": true,
-       "why": "Never pass on other people’s money. It may come from a crime."
+       "why": "Never pass on other people’s money, because it may come from a crime."
       }
      ]
     }
@@ -2443,19 +2443,19 @@ ICA.addUnit({
      "answer": 10,
      "tol": 0,
      "unit": "(month number)",
-     "why": "The rest of July, then August and September. Cover starts on October 1, so month 10.",
+     "why": "The person waits for the rest of July, then August and September. Cover starts on October 1, so the answer is month 10.",
      "wrongs": [
       {
        "v": 9,
-       "why": "You counted July as one of the two months. It’s the rest of July plus two more."
+       "why": "You counted July as one of the two months. The rule says the rest of July and two more."
       },
       {
        "v": 8,
-       "why": "You counted only the rest of July."
+       "why": "You counted only the rest of July. Two more months come after that."
       },
       {
        "v": 11,
-       "why": "This adds three whole months."
+       "why": "You added three whole months after July. The rule says two."
       }
      ],
      "hint2": "The rest of July doesn’t count as one of the two months."
@@ -2473,32 +2473,32 @@ ICA.addUnit({
       {
        "t": "The original box with its label",
        "b": 0,
-       "why": "An officer can see what it is and whose it is."
+       "why": "An officer can see what it is and who it belongs to."
       },
       {
        "t": "All tablets together in one jar",
        "b": 1,
-       "why": "Nobody can tell which is which."
+       "why": "Nobody can tell which tablet is which."
       },
       {
        "t": "A letter with the generic name",
        "b": 0,
-       "why": "The substance has a name that people know in many countries."
+       "why": "People in many countries know the generic name."
       },
       {
        "t": "The box in the suitcase",
        "b": 1,
-       "why": "The suitcase may come late, and you aren’t there if someone has a question."
+       "why": "The suitcase may come late. If someone has a question about the medicine, you aren’t there to answer."
       },
       {
        "t": "A packet for a neighbor’s cousin",
        "b": 1,
-       "why": "Carrying other people’s medicine is often against the law."
+       "why": "In many places, it’s against the law to carry other people’s medicine."
       },
       {
        "t": "The permit, printed",
        "b": 0,
-       "why": "Paper works when a phone doesn’t."
+       "why": "You can show the paper even if your phone doesn’t work."
       }
      ]
     },
@@ -2515,15 +2515,15 @@ ICA.addUnit({
       {
        "t": "Search for the generic name",
        "ok": true,
-       "why": "Rules name the substance, not the brand."
+       "why": "The rules use the name of the substance, not the brand."
       },
       {
        "t": "Ask people in a travel group what they did",
-       "why": "Their medicine, year and route may be different."
+       "why": "They may have another medicine, another route or an older rule."
       },
       {
        "t": "Take it out of the box, so nobody asks",
-       "why": "This makes questions more likely, and it can look like hiding."
+       "why": "An officer will probably ask you more, and it can look as if you’re hiding something."
       }
      ]
     },
@@ -2535,7 +2535,7 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find the generic name on the box",
-       "why": "Every later step needs it."
+       "why": "You need this name for all of the next steps."
       },
       {
        "t": "Read the rule of the health authority",
@@ -2543,15 +2543,15 @@ ICA.addUnit({
       },
       {
        "t": "Get the letter from your doctor",
-       "why": "The application usually asks for it."
+       "why": "You usually have to send this letter with the application."
       },
       {
        "t": "Apply for the permit",
-       "why": "It has to be there before the flight."
+       "why": "You need to have the permit before the flight."
       },
       {
        "t": "Pack the box, the letter and the permit together",
-       "why": "This is the last step, in the bag that stays with you."
+       "why": "At the end, put everything into the bag that stays with you."
       }
      ]
     },
@@ -2563,20 +2563,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Which hospital has the nicest rooms and the best food",
-       "why": "It’s useful later, but it doesn’t show who pays."
+       "why": "The family can look at this later. It doesn’t tell them who pays."
       },
       {
        "t": "If the cook can take two insurances",
-       "why": "The open question is about the other two people."
+       "why": "The cook is already insured. The question is about the other two people."
       },
       {
        "t": "From which day the partner and child are covered",
        "ok": true,
-       "why": "Cover through a job often belongs to the worker only."
+       "why": "Insurance through a job often covers only the worker."
       },
       {
        "t": "How to share one insurance card among three",
-       "why": "A card belongs to one person. Using another’s can be fraud."
+       "why": "A card belongs to one person. It can be fraud to use someone else’s."
       }
      ]
     },
@@ -2590,7 +2590,7 @@ ICA.addUnit({
       {
        "t": "Allergy: penicillin, red skin and trouble breathing (2019).",
        "flag": false,
-       "why": "It says what, and what happens."
+       "why": "The doctor learns what the allergy is and what happens."
       },
       " ",
       {
@@ -2602,19 +2602,19 @@ ICA.addUnit({
       {
        "t": "Operation: appendix, 2011.",
        "flag": false,
-       "why": "Short and complete."
+       "why": "The line says which operation it was and when."
       },
       " ",
       {
        "t": "Vaccinations: I think I had all of them.",
        "flag": true,
-       "why": "A copy of the record is better, also for work or school."
+       "why": "Bring a copy of the record. You may need it for work or school too."
       },
       " ",
       {
        "t": "Interpreter needed: yes, Vietnamese.",
        "flag": false,
-       "why": "Now the clinic can plan it."
+       "why": "Now the clinic can find an interpreter before the visit."
       },
       " ",
       {
@@ -2974,22 +2974,22 @@ ICA.addUnit({
       [
        "Signed contract",
        "Registering the address",
-       "The office wants to see it."
+       "The office wants to see the contract."
       ],
       [
        "Address certificate",
        "The bank visit",
-       "Together with the passport."
+       "The bank wants to see the certificate and the passport."
       ],
       [
        "Receipt for the residence cards",
        "Health cover for partner and child",
-       "The insurer waits for it."
+       "The insurer waits for this receipt."
       ],
       [
        "Vaccination record",
        "The school",
-       "Together with the certificate."
+       "The school wants to see this record and the certificate."
       ]
      ]
     },
@@ -3001,19 +3001,19 @@ ICA.addUnit({
      "answer": 17,
      "tol": 0,
      "unit": "(day)",
-     "why": "25 − 8 = 17.",
+     "why": "The bank needs 8 days, so count back from day 25: 25 − 8 = 17.",
      "wrongs": [
       {
        "v": 25,
-       "why": "This is when the employer needs the number. The bank needs 8 days before that."
+       "why": "On day 25, the employer needs the number. The bank needs 8 days before that."
       },
       {
        "v": 33,
-       "why": "You counted forward. Count backward from day 25."
+       "why": "You counted forward. Count back from day 25."
       },
       {
        "v": 8,
-       "why": "8 is how long the bank takes, not a day in the plan."
+       "why": "The bank takes 8 days. The question asks for a day in the plan."
       }
      ],
      "hint2": "Start at day 25 and walk backward."
@@ -3026,19 +3026,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "See a room, and sign the contract",
-       "why": "Everything else waits for the contract."
+       "why": "The student needs the contract for all of the next steps."
       },
       {
        "t": "Move in",
-       "why": "The address rule begins on this day."
+       "why": "The time for registering the address starts on this day."
       },
       {
        "t": "Register the address",
-       "why": "The certificate is the most wanted paper."
+       "why": "The student gets the certificate now, and most of the other offices ask for it."
       },
       {
        "t": "Visit the bank with the certificate",
-       "why": "The bank takes 5 days from here."
+       "why": "The bank needs 5 days after the visit."
       },
       {
        "t": "Send the account number to the school",
@@ -3058,12 +3058,12 @@ ICA.addUnit({
       },
       {
        "t": "The address registration is no longer valid",
-       "why": "That was done on day 11, so it isn’t affected."
+       "why": "The cook registered the address on day 11, so this doesn’t change."
       },
       {
        "t": "The number comes on day 21, one day too late",
        "ok": true,
-       "why": "16 + 5 = 21, and the employer needs it by day 20."
+       "why": "The bank needs 5 days: 16 + 5 = 21. The employer needs the number by day 20."
       },
       {
        "t": "The school place is lost",
@@ -3080,19 +3080,19 @@ ICA.addUnit({
       {
        "t": "On day 9",
        "ok": true,
-       "why": "There’s time to find another way to pay."
+       "why": "There’s still time to find another way to pay the cook."
       },
       {
        "t": "On day 20, when the number is due",
-       "why": "The pay office may already need it that day."
+       "why": "The pay office may need the number on that same day."
       },
       {
        "t": "On day 28, if no pay arrives",
-       "why": "Then the problem is already there."
+       "why": "By then, the cook already has no pay."
       },
       {
        "t": "Never, because it’s a private matter",
-       "why": "It changes when the pay can arrive, so they need to know."
+       "why": "The employer needs to know, because the pay may arrive later."
       }
      ]
     },
@@ -3106,7 +3106,7 @@ ICA.addUnit({
       {
        "t": "Day 2: buy a prepaid phone card with the passport.",
        "flag": false,
-       "why": "Only a passport is needed."
+       "why": "For a phone card, the nurse only needs the passport."
       },
       " ",
       {
@@ -3118,25 +3118,25 @@ ICA.addUnit({
       {
        "t": "Day 9: register the address with the hospital’s letter.",
        "flag": false,
-       "why": "It’s before day 11 and before day 15."
+       "why": "Day 9 is before day 11 and before day 15, so it’s early enough."
       },
       " ",
       {
        "t": "Day 14: go to the bank again, with the certificate.",
        "flag": true,
-       "why": "14 + 7 = 21. The hospital needs the number by day 18."
+       "why": "The bank needs 7 days: 14 + 7 = 21. The hospital needs the number by day 18."
       },
       " ",
       {
        "t": "Day 20: apply for the residence card.",
        "flag": false,
-       "why": "It’s within 30 days after entry."
+       "why": "The rule gives 30 days after entry, so day 20 is early enough."
       },
       " ",
       {
        "t": "Day 25: ask the clinic for a first visit.",
        "flag": true,
-       "why": "It can take 14 days, and the medicine ends after day 30."
+       "why": "The clinic can take 14 days, but the nurse has medicine only until day 30."
       }
      ]
     },
@@ -3205,19 +3205,19 @@ ICA.addUnit({
     {
      "t": "Living until the first pay comes",
      "ok": true,
-     "why": "It covers bed, food, fees and a home in the first weeks."
+     "why": "The money pays for a bed, food, fees and a home in the first weeks."
     },
     {
      "t": "Paying for the flight and the visa",
-     "why": "Those costs come before you arrive."
+     "why": "You pay for the flight and the visa before you arrive."
     },
     {
      "t": "Sending presents to your family at home",
-     "why": "That’s kind, but it isn’t what this money is for."
+     "why": "Presents are kind, but this money is for something else."
     },
     {
      "t": "Paying back a recruiter after you start",
-     "why": "This isn’t the purpose, and debt to a recruiter is a warning sign."
+     "why": "This money is for something else, and debt to a recruiter is a warning sign."
     }
    ]
   },
@@ -3229,7 +3229,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It decides how much tax you’ll pay that year",
-     "why": "Tax rules are more complicated than one stamp."
+     "why": "One stamp doesn’t decide your tax. The rules are more complicated."
     },
     {
      "t": "The airline needs it for your suitcase",
@@ -3237,12 +3237,12 @@ ICA.addUnit({
     },
     {
      "t": "It shows which language you should speak",
-     "why": "The date says nothing about language."
+     "why": "The date has nothing to do with language."
     },
     {
      "t": "Later deadlines may count from it",
      "ok": true,
-     "why": "A wrong date is easiest to correct on the spot."
+     "why": "If the date is wrong, it’s easiest to correct it at the airport."
     }
    ]
   },
@@ -3254,20 +3254,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because it isn’t more than 10,000",
-     "why": "“10,000 or more” includes 10,000."
+     "why": "The rule says “10,000 or more”, so 10,000 is included."
     },
     {
      "t": "A tax payment at the airport",
-     "why": "The rule asks for a declaration."
+     "why": "The rule doesn’t ask for a tax payment. It asks you to declare the cash."
     },
     {
      "t": "A cash declaration",
      "ok": true,
-     "why": "The rule starts at 10,000, so the exact amount counts."
+     "why": "The rule starts at 10,000, so this amount has to be declared."
     },
     {
      "t": "A letter from your employer about the money",
-     "why": "The rule that you read asks for a form."
+     "why": "The rule asks for a form, not for a letter."
     }
    ]
   },
@@ -3279,12 +3279,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Together in the wallet, so that you can compare them",
-     "why": "One theft would take both cards."
+     "why": "One thief could take both cards at once."
     },
     {
      "t": "In two different places",
      "ok": true,
-     "why": "Then one lost wallet doesn’t take both."
+     "why": "If you lose your wallet, you still have the other card."
     },
     {
      "t": "Both in the suitcase, because it has a lock",
@@ -3292,7 +3292,7 @@ ICA.addUnit({
     },
     {
      "t": "One with you, and one with the driver",
-     "why": "Your card stays with you."
+     "why": "A card never goes to someone you don’t know."
     }
    ]
   },
@@ -3305,19 +3305,19 @@ ICA.addUnit({
     {
      "t": "“I’ll look at it tomorrow, in daylight”",
      "ok": true,
-     "why": "There’s a bed for tonight, so nothing is urgent."
+     "why": "The newcomer has a bed for tonight, so there’s no hurry."
     },
     {
      "t": "“I’ll sign, because a year is safer than a week”",
-     "why": "A long contract that nobody has checked isn’t safer."
+     "why": "A long contract isn’t safer if nobody has checked it."
     },
     {
      "t": "“I’ll sign if you lower the rent”",
-     "why": "A lower price doesn’t show that the flat is his to rent."
+     "why": "A lower price doesn’t show that the man may rent out the flat."
     },
     {
      "t": "“I’ll give you my passport until tomorrow”",
-     "why": "Never leave your passport as a promise."
+     "why": "Never give anyone your passport as a promise."
     }
    ]
   },
@@ -3329,15 +3329,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "Learning to say “I’m a tourist” at the border",
-     "why": "It wouldn’t be true, and it could end the stay."
+     "why": "The worker isn’t a tourist, and a lie could end the stay."
     },
     {
      "t": "Asking the client to pay in the new currency",
-     "why": "The currency doesn’t decide what’s allowed."
+     "why": "The currency doesn’t decide if this work is allowed."
     },
     {
      "t": "Packing a larger screen in the suitcase",
-     "why": "Useful, maybe, but permission comes first."
+     "why": "A screen may be useful, but first the worker needs to know if the work is allowed."
     },
     {
      "t": "Checking on the official page if this work is allowed",
@@ -3354,20 +3354,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A stamp that lets you enter the country",
-     "why": "That’s about entry, not about your home."
+     "why": "A stamp like this is about entering the country, not about your home."
     },
     {
      "t": "A paper that shows where you live",
      "ok": true,
-     "why": "Many desks ask for it, so get it early."
+     "why": "Many offices ask for this paper, so get it early."
     },
     {
      "t": "A photo of your front door with a date",
-     "why": "It doesn’t show that you live there."
+     "why": "A photo of a door doesn’t show that you live there."
     },
     {
      "t": "A map with the way from the station",
-     "why": "Useful for visitors, but no office asks for it."
+     "why": "A map helps your visitors, but no office asks for it."
     }
    ]
   },
@@ -3379,20 +3379,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The name of the office, and its opening hours",
-     "why": "Useful, but not parts of the deadline."
+     "why": "You need to know these things, but they aren’t parts of the deadline."
     },
     {
      "t": "The fee, and the way to pay it",
-     "why": "These matter at the desk, not for counting."
+     "why": "You need these at the desk, but you can’t count the days with them."
     },
     {
      "t": "How many days, and when they start",
      "ok": true,
-     "why": "“14 days after moving in” has both."
+     "why": "For example, “14 days after moving in” says how many days there are and when they start."
     },
     {
      "t": "The form’s number, and its language",
-     "why": "Neither tells you the last day."
+     "why": "The form’s number and language don’t tell you the last day."
     }
    ]
   },
@@ -3405,19 +3405,19 @@ ICA.addUnit({
     {
      "t": "April 4",
      "ok": true,
-     "why": "March has 31 days: 26 days to March 31, and 4 more."
+     "why": "March has 31 days. Count 26 days to March 31, and then 4 more."
     },
     {
      "t": "April 19",
-     "why": "This counts from the flat, but the rule counts from entry."
+     "why": "You counted from the day of moving in, but the rule counts from entry."
     },
     {
      "t": "March 30",
-     "why": "This is day 30 of the month, not 30 days after entry."
+     "why": "You looked for the 30th of the month. The rule means 30 days after entry."
     },
     {
      "t": "May 5",
-     "why": "That would be two months."
+     "why": "This is two months after entry, not 30 days."
     }
    ]
   },
@@ -3433,16 +3433,16 @@ ICA.addUnit({
     },
     {
      "t": "When somebody complains about it",
-     "why": "That may be a bank or a border, on a bad day."
+     "why": "It may happen at a bank or a border, when you really need the paper."
     },
     {
      "t": "Never, because spelling isn’t important",
-     "why": "Offices compare names letter by letter."
+     "why": "Offices compare names letter by letter, so the spelling is important."
     },
     {
      "t": "Before you leave the desk",
      "ok": true,
-     "why": "A correction is easiest while the page is open."
+     "why": "The page is still open, so the office can correct it easily."
     }
    ]
   },
@@ -3454,16 +3454,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "An hour is too long for this service",
-     "why": "The speed isn’t the problem."
+     "why": "It doesn’t matter how fast the service is."
     },
     {
      "t": "It gives an office false information",
      "ok": true,
-     "why": "The buyer signs for it, and carries the consequences."
+     "why": "The buyer signs for something that isn’t true, and the buyer will be the one in trouble."
     },
     {
      "t": "The price is probably too high",
-     "why": "Even a free one would be false."
+     "why": "The certificate would be false even if it were free."
     },
     {
      "t": "The certificate may be in the wrong language",
@@ -3479,7 +3479,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Going to the tax office every day without papers",
-     "why": "Without the paper, the answer stays the same."
+     "why": "If you don’t bring the paper, the office gives you the same answer every day."
     },
     {
      "t": "Asking the employer to pay a friend instead",
@@ -3488,7 +3488,7 @@ ICA.addUnit({
     {
      "t": "Asking both offices what they accept now",
      "ok": true,
-     "why": "One of them may have an earlier time or accept another paper."
+     "why": "One of them may have an earlier appointment, or accept another paper."
     },
     {
      "t": "Just waiting, because offices know about the pay",
@@ -3505,19 +3505,19 @@ ICA.addUnit({
     {
      "t": "A short stay while you look for a longer home",
      "ok": true,
-     "why": "It gives you time to see homes before you sign."
+     "why": "You have time to see homes before you sign."
     },
     {
      "t": "A flat that’s close to a river",
-     "why": "The name is about time, not about the view."
+     "why": "This “bridge” crosses a time, not a river."
     },
     {
      "t": "A contract for at least two years",
-     "why": "That would be the longer home."
+     "why": "Two years would already be the longer home."
     },
     {
      "t": "A room that an employer must offer for free",
-     "why": "Some employers offer rooms, but that’s another thing."
+     "why": "Some employers do offer rooms, but they aren’t called this."
     }
    ]
   },
@@ -3529,20 +3529,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of rooms in the photos",
-     "why": "The photos are simply copied."
+     "why": "The scammer just copies the photos."
     },
     {
      "t": "The name of the city",
-     "why": "Then nobody would find the ad."
+     "why": "If the city were wrong, nobody would find the ad."
     },
     {
      "t": "The language of the contract",
-     "why": "What matters is who answers you."
+     "why": "The language isn’t important here. Look at who answers you."
     },
     {
      "t": "The contact details",
      "ok": true,
-     "why": "The photos and text are from a real home."
+     "why": "The photos and the text come from a real home, but your message goes to the scammer."
     }
    ]
   },
@@ -3554,20 +3554,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The one in the ad",
-     "why": "A scammer would put their own number there."
+     "why": "A scammer would put their own number in the ad."
     },
     {
      "t": "The one on the company’s own website",
      "ok": true,
-     "why": "You found it without the writer’s help."
+     "why": "You found this number yourself, without the writer’s help."
     },
     {
      "t": "The one in the last message",
-     "why": "It comes from the person you want to check."
+     "why": "This number comes from the person that you want to check."
     },
     {
      "t": "The one that a “former tenant” gave you",
-     "why": "The writer may have chosen that person."
+     "why": "The writer may have chosen this “tenant”."
     }
    ]
   },
@@ -3579,20 +3579,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "With the first message, so that they trust you",
-     "why": "It’s too early. They could use it in your name."
+     "why": "It’s too early, because they could use the copy in your name."
     },
     {
      "t": "After you’ve lived there for a year",
-     "why": "The contract usually needs your identity earlier."
+     "why": "The other side usually needs to know who you are before that, for the contract."
     },
     {
      "t": "When the person is confirmed and you’re ready to sign",
      "ok": true,
-     "why": "A line across it says what the copy is for."
+     "why": "Write across the copy what it’s for."
     },
     {
      "t": "When they ask for it a third time",
-     "why": "Pressure isn’t a reason."
+     "why": "If someone keeps asking, that isn’t a reason to send it."
     }
    ]
   },
@@ -3605,19 +3605,19 @@ ICA.addUnit({
     {
      "t": "That you should be more careful",
      "ok": true,
-     "why": "A price far below the street, with hurry, is a common sign of a scam."
+     "why": "The price is far below others in the street, and the owner is in a hurry. Both are common signs of a scam."
     },
     {
      "t": "That the owner is generous to newcomers",
-     "why": "Possible, but nothing here supports it."
+     "why": "The owner may be generous, but the ad doesn’t show that."
     },
     {
      "t": "That A is too expensive for the street",
-     "why": "One very low price doesn’t show that."
+     "why": "You can’t know that from one very low price."
     },
     {
      "t": "That B has no hidden costs",
-     "why": "The price says nothing about other costs."
+     "why": "The rent doesn’t tell you anything about other costs."
     }
    ]
   },
@@ -3629,20 +3629,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Two months are fine if you get a receipt",
-     "why": "A receipt doesn’t change the rule."
+     "why": "A receipt is useful, but it doesn’t change the rule."
     },
     {
      "t": "It’s fine, because you come from abroad",
-     "why": "The rule doesn’t have such an exception in this lesson."
+     "why": "The lesson doesn’t name an exception like this."
     },
     {
      "t": "Only the first of the two months can be paid now",
-     "why": "Even one month of rent comes after signing."
+     "why": "You pay even the first month only after signing."
     },
     {
      "t": "Rent can’t be asked for before both have signed",
      "ok": true,
-     "why": "A small holding deposit can be asked for, up to one week’s rent."
+     "why": "The agent can ask for a small holding deposit, up to one week’s rent."
     }
    ]
   },
@@ -3654,20 +3654,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Is this passport really yours?",
-     "why": "That’s an identity check."
+     "why": "This question is part of an identity check."
     },
     {
      "t": "Do you have enough coins for the fee?",
-     "why": "It isn’t about cash."
+     "why": "A credit check has nothing to do with cash."
     },
     {
      "t": "Have you paid back loans before?",
      "ok": true,
-     "why": "It looks at your past with borrowed money."
+     "why": "The check looks at how you paid back money in the past."
     },
     {
      "t": "Do you like the bank’s service?",
-     "why": "That would be a customer survey."
+     "why": "This question is from a customer survey."
     }
    ]
   },
@@ -3680,19 +3680,19 @@ ICA.addUnit({
     {
      "t": "Credit",
      "ok": true,
-     "why": "It’s an account for the money that you have."
+     "why": "You can only use the money that’s in the account."
     },
     {
      "t": "Payments to other people",
-     "why": "Paying is one of its main uses."
+     "why": "Paying other people is one of the main uses of an account."
     },
     {
      "t": "Taking out cash",
-     "why": "This belongs to daily use."
+     "why": "You need cash in daily life, so this belongs to the account."
     },
     {
      "t": "Receiving your pay",
-     "why": "That’s often why people open it."
+     "why": "Many people open an account for this reason."
     }
    ]
   },
@@ -3704,20 +3704,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“That’s private, so I won’t say”",
-     "why": "The bank has to know, and may refuse."
+     "why": "The bank has to know this, and it may refuse if you don’t answer."
     },
     {
      "t": "“Only for my pay,” so that it’s shorter",
-     "why": "Later payments abroad could look strange."
+     "why": "The bank could be surprised by your payments abroad later."
     },
     {
      "t": "“I don’t know yet”",
-     "why": "A true and simple answer helps you more."
+     "why": "You do know it. A true and simple answer helps you more."
     },
     {
      "t": "“For my pay, and I send money home monthly”",
      "ok": true,
-     "why": "The bank now expects these payments."
+     "why": "The bank now knows that you’ll send money abroad each month."
     }
    ]
   },
@@ -3729,20 +3729,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5 units",
-     "why": "This is the difference for one month."
+     "why": "You save 5 units in one month. The question asks about a year."
     },
     {
      "t": "60 units",
      "ok": true,
-     "why": "5 units a month, times 12."
+     "why": "The difference is 5 units a month: 5 × 12 = 60."
     },
     {
      "t": "84 units",
-     "why": "This is the yearly cost of A."
+     "why": "This is what account A costs in a year."
     },
     {
      "t": "108 units",
-     "why": "This adds both accounts for a year."
+     "why": "You added the fees of both accounts for a year."
     }
    ]
   },
@@ -3754,20 +3754,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The bank may give the person a better card",
-     "why": "The card isn’t the main danger."
+     "why": "A better card for this person isn’t your main problem."
     },
     {
      "t": "You’d have to pay tax on 200 units",
-     "why": "Possible, but far smaller than the other danger."
+     "why": "You may have to pay tax, but the other danger is much bigger."
     },
     {
      "t": "You’d answer for money that may come from a crime",
      "ok": true,
-     "why": "The account has your name on it."
+     "why": "The account has your name on it, so people would think that you’re responsible for the money."
     },
     {
      "t": "The person may forget to pay you",
-     "why": "Even if they pay, the danger stays."
+     "why": "The danger is still there, even if the person pays you."
     }
    ]
   },
@@ -3780,15 +3780,15 @@ ICA.addUnit({
     {
      "t": "“Could I have that in writing, please?”",
      "ok": true,
-     "why": "The bank had to give a refusal in writing, with places to complain."
+     "why": "In Canada, the bank had to refuse in writing and tell you where you can complain."
     },
     {
      "t": "“Then I’ll never come back”",
-     "why": "Understandable, but it doesn’t bring you closer."
+     "why": "Your anger is easy to understand, but you still wouldn’t have an account."
     },
     {
      "t": "“I also have a cousin’s passport”",
-     "why": "Using another person’s papers would be a serious mistake."
+     "why": "It would be a serious mistake to use another person’s papers."
     },
     {
      "t": "“I’ll pay you extra for it”",
@@ -3804,20 +3804,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The name of the company that makes it",
-     "why": "A company makes many medicines."
+     "why": "A company makes many medicines, so its name doesn’t tell you which one it is."
     },
     {
      "t": "The largest word on the front of the box",
-     "why": "That’s usually the brand name."
+     "why": "The largest word is usually the brand name."
     },
     {
      "t": "The name of the illness that it treats",
-     "why": "One substance can be used for several illnesses."
+     "why": "Doctors can use one substance for several illnesses."
     },
     {
      "t": "The name of its active substance",
      "ok": true,
-     "why": "Rules and doctors in many countries use it."
+     "why": "Rules and doctors in many countries use this name."
     }
    ]
   },
@@ -3830,19 +3830,19 @@ ICA.addUnit({
     {
      "t": "The time before the plan starts to pay",
      "ok": true,
-     "why": "You need other cover for these days."
+     "why": "You need other insurance for these days."
     },
     {
      "t": "The minutes that you sit in the clinic",
-     "why": "It’s about the contract, not the chairs."
+     "why": "This kind of waiting is about the contract, not about the clinic."
     },
     {
      "t": "The time that a medicine needs to work",
-     "why": "Ask a pharmacist about that."
+     "why": "You can ask a pharmacist about that, but the plan calls something else a waiting period."
     },
     {
      "t": "The days on which a clinic is closed",
-     "why": "Those are holidays."
+     "why": "On these days, the clinic is closed, but your plan isn’t affected."
     }
    ]
   },
@@ -3854,20 +3854,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "June 1",
-     "why": "April isn’t one of the two extra months."
+     "why": "You counted April as one of the two months. The rule says the rest of April and two more."
     },
     {
      "t": "July 1",
      "ok": true,
-     "why": "The rest of April, then May and June."
+     "why": "The person waited for the rest of April, then May and June."
     },
     {
      "t": "April 5",
-     "why": "There was a waiting period."
+     "why": "The plan didn’t start at once, because there was a waiting period."
     },
     {
      "t": "June 5",
-     "why": "The rule used the rest of the month, not the same day later."
+     "why": "The rule counted the rest of April and then whole months, so cover started on the first of a month."
     }
    ]
   },
@@ -3879,7 +3879,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only those of the new country",
-     "why": "C may have a rule for passengers in transit, too."
+     "why": "Country C may have a rule for passengers in transit too."
     },
     {
      "t": "Only those of your own country",
@@ -3892,7 +3892,7 @@ ICA.addUnit({
     },
     {
      "t": "None, because you have a ticket",
-     "why": "A ticket says nothing about medicine."
+     "why": "A ticket doesn’t allow you to carry a medicine."
     }
    ]
   },
@@ -3905,19 +3905,19 @@ ICA.addUnit({
     {
      "t": "Finding cover for the five weeks",
      "ok": true,
-     "why": "The gap is known, so it can be closed early."
+     "why": "The worker knows about the five weeks now, so there’s time to do something about them."
     },
     {
      "t": "Hoping to stay healthy for five weeks",
-     "why": "Accidents don’t look at the calendar."
+     "why": "An accident can happen on any day."
     },
     {
      "t": "Hiding the end of the job from the insurer",
-     "why": "It could refuse to pay, and it isn’t honest."
+     "why": "It isn’t honest, and the insurer could refuse to pay."
     },
     {
      "t": "Using a colleague’s card in an emergency",
-     "why": "That can be fraud, and doctors would see the wrong record."
+     "why": "It can be fraud, and the doctors would see the wrong person’s record."
     }
    ]
   },
@@ -3929,20 +3929,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Follow the blog, because it’s newer",
-     "why": "A blog can’t protect you at the airport."
+     "why": "If there’s a problem at the airport, the blog can’t help you."
     },
     {
      "t": "Take only half of the tablets",
-     "why": "The page asks for approval, also for a small amount."
+     "why": "The page asks for approval for a small amount too."
     },
     {
      "t": "Buy it at the airport after security",
-     "why": "The rule is about what you bring in, wherever you bought it."
+     "why": "The rule is about what you bring into the country. It doesn’t matter where you bought it."
     },
     {
      "t": "Ask for approval, and wait for the answer",
      "ok": true,
-     "why": "The official rule counts, and the risk would be yours."
+     "why": "The official rule counts, and you’d be the one in trouble."
     }
    ]
   },
@@ -3954,12 +3954,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "The last day that’s printed in the law",
-     "why": "That’s the legal deadline."
+     "why": "The day in the law is called the legal deadline."
     },
     {
      "t": "The last day that lets the next step happen",
      "ok": true,
-     "why": "It may come much earlier than the legal one."
+     "why": "This day may come much earlier than the legal deadline."
     },
     {
      "t": "The day on which an office closes for good",
@@ -3967,7 +3967,7 @@ ICA.addUnit({
     },
     {
      "t": "The day when you feel ready",
-     "why": "A nice day, but no date for a calendar."
+     "why": "It would be nice, but you can’t plan with a day like that."
     }
    ]
   },
@@ -3979,20 +3979,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The vaccination record",
-     "why": "Only the school asks for it."
+     "why": "Only the school asks for this record."
     },
     {
      "t": "The phone contract",
-     "why": "Nobody asks for it."
+     "why": "Nobody asks for the phone contract."
     },
     {
      "t": "The first payslip",
-     "why": "It comes at the end of the month."
+     "why": "The first payslip comes only at the end of the month."
     },
     {
      "t": "The address certificate",
      "ok": true,
-     "why": "So the home and the address office come early."
+     "why": "The family needs a home and a visit to the address office early, because the other tasks wait for this paper."
     }
    ]
   },
@@ -4005,19 +4005,19 @@ ICA.addUnit({
     {
      "t": "Day 13",
      "ok": true,
-     "why": "19 − 6 = 13."
+     "why": "The bank needs 6 days, so count back from day 19: 19 − 6 = 13."
     },
     {
      "t": "Day 25",
-     "why": "This counts forward."
+     "why": "You counted forward. Count back from day 19."
     },
     {
      "t": "Day 19",
-     "why": "The account wouldn’t be ready yet."
+     "why": "The bank needs 6 days, so the account wouldn’t be ready yet."
     },
     {
      "t": "Day 6",
-     "why": "This is only the number of days."
+     "why": "The bank takes 6 days. The question asks for a date."
     }
    ]
   },
@@ -4029,20 +4029,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Put two tasks on each day instead",
-     "why": "Then a delay hurts twice as much."
+     "why": "If something is late now, two tasks have a problem."
     },
     {
      "t": "Write it in smaller letters",
-     "why": "The plan stays just as tight."
+     "why": "The page looks different, but the plan still has no free days."
     },
     {
      "t": "Leave some days free",
      "ok": true,
-     "why": "Then a late step doesn’t push all of the others."
+     "why": "If one step is late, the others can stay where they are."
     },
     {
      "t": "Start the plan one month later",
-     "why": "The deadlines won’t move with you."
+     "why": "The deadlines stay the same, so you’d miss some of them."
     }
    ]
   },
@@ -4054,20 +4054,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only day 20, because the law is stronger",
-     "why": "The law allows it, but the child would start later."
+     "why": "The law allows this day, but the child would start school later."
     },
     {
      "t": "Address by day 9, and day 20 as the legal date",
      "ok": true,
-     "why": "Both are true, and the earlier one leads the plan."
+     "why": "Both dates are true, and the family has to plan with the earlier one."
     },
     {
      "t": "Day 14, in the middle",
-     "why": "It’s too late for the school."
+     "why": "The school needs the certificate by day 9, so day 14 is too late."
     },
     {
      "t": "Nothing, until the school writes again",
-     "why": "Then day 9 may be over."
+     "why": "By then, day 9 may be over."
     }
    ]
   },
@@ -4079,20 +4079,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The tax number, because it’s faster",
-     "why": "It can wait a few days, and the bank can’t."
+     "why": "You get the tax number at once, so it can wait a few days. The bank can’t wait."
     },
     {
      "t": "A rest day, and then both",
-     "why": "The account would then come after day 20."
+     "why": "The account would be ready only after day 20."
     },
     {
      "t": "The school, because children come first",
-     "why": "The school matters, but nothing here is due that day."
+     "why": "The school is important, but it doesn’t need anything by that day."
     },
     {
      "t": "The bank, still on day 15",
      "ok": true,
-     "why": "15 + 5 = 20. One day later would be too late."
+     "why": "The bank needs 5 days: 15 + 5 = 20. If you go one day later, it’s too late."
     }
    ]
   }

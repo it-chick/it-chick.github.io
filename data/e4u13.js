@@ -107,57 +107,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u13-l1-x1", type:"mcq", q:"A group of banks and insurers agrees on climate-risk reporting rules, and most large firms start following them, though no law requires it. In Rosenau’s terms, what is this?", options:[
-      {t:"Governance without government: rules backed by shared goals rather than by police powers", ok:true, why:"Right. Rosenau’s distinction turns on what backs the rules: shared goals and acceptance, not formal authority and enforcement."},
-      {t:"Government, because the rules are widely followed", why:"Being followed is not enough. Government in Rosenau’s sense rests on formal authority and the ability to force compliance."},
-      {t:"Not governance at all, because only states can govern", why:"That is the view the concept was built to challenge: non-state actors can make rules others accept."},
-      {t:"World government, because the rules apply globally", why:"World government would need a central authority above states. Here there is none."}
+      {t:"Governance without government: rules backed by shared goals rather than by police powers", ok:true, why:"Rosenau looks at what stands behind the rules. Here the firms follow them because they share a goal and accept the rules, and no formal authority enforces them."},
+      {t:"Government, because the rules are widely followed", why:"Rules can be widely followed without being government. In Rosenau’s sense, government rests on formal authority and the ability to force compliance."},
+      {t:"Not governance at all, because only states can govern", why:"The concept was built to challenge that view. Non-state actors can also make rules that others accept."},
+      {t:"World government, because the rules apply globally", why:"A world government would need a central authority above states, and there isn’t one in this case."}
     ]},
     {id:"e4u13-l1-x2", type:"sort", q:"Which use of “global governance” does each sentence make (descriptive, analytical or normative, as in the lesson’s table)?", buckets:["Descriptive","Analytical","Normative"], items:[
-      {t:"Rules on internet domain names come from a non-profit, governments and firms together.", b:0, why:"It reports what is happening: a description of who makes the rules."},
-      {t:"To explain fisheries rules, study private labels as well as treaties.", b:1, why:"It recommends how to study the topic: an analytical perspective."},
-      {t:"The world needs stronger governance of pandemics.", b:2, why:"It says what ought to be done: a normative or political program."},
-      {t:"Credit rating agencies influence what governments pay to borrow.", b:0, why:"A claim about how things are, which evidence can test."},
-      {t:"Global governance should give poorer countries more voice.", b:2, why:"A claim about what should be: normative."},
-      {t:"Treat authority as something many actors can hold, not only states.", b:1, why:"A rule for analysis: it tells the researcher where to look."}
+      {t:"Rules on internet domain names come from a non-profit, governments and firms together.", b:0, why:"This sentence reports who makes the domain name rules today, so it’s a description."},
+      {t:"To explain fisheries rules, study private labels as well as treaties.", b:1, why:"This sentence recommends a way to study fisheries rules, so it uses the term as an analytical perspective."},
+      {t:"The world needs stronger governance of pandemics.", b:2, why:"“The world needs” says what ought to be done, so the sentence sets out a normative or political program."},
+      {t:"Credit rating agencies influence what governments pay to borrow.", b:0, why:"This is a claim about how things are, and you could test it with evidence."},
+      {t:"Global governance should give poorer countries more voice.", b:2, why:"The word “should” shows that this is a normative claim. It’s about how things ought to be."},
+      {t:"Treat authority as something many actors can hold, not only states.", b:1, why:"This is a rule for analysis. It tells researchers where to look for authority."}
     ]},
     {id:"e4u13-l1-x3", type:"sort", q:"Hall and Biersteker divide private authority into three kinds. Sort each example.", buckets:["Market authority","Moral authority","Illicit authority"], items:[
-      {t:"A credit rating agency downgrades a country’s bonds.", b:0, why:"Its authority comes from claimed expertise and its place in financial markets."},
-      {t:"A forest certification body sets rules for sustainable timber.", b:1, why:"Its authority rests on principles and reputation, though it also works through markets. Scholars often place certification schemes here."},
-      {t:"A smuggling network enforces its own rules along a border.", b:2, why:"Authority backed by coercion outside the law is illicit."},
-      {t:"An international standards body sets a format for bank card numbers.", b:0, why:"Technical expertise and market adoption: market authority."},
-      {t:"A human rights NGO’s report leads companies to drop a supplier.", b:1, why:"The NGO’s influence rests on moral claims and credibility."},
-      {t:"A private militia taxes traders in an area the state does not control.", b:2, why:"Coercive rule outside the law: illicit authority."}
+      {t:"A credit rating agency downgrades a country’s bonds.", b:0, why:"The agency has authority because it claims expertise and holds an important place in financial markets."},
+      {t:"A forest certification body sets rules for sustainable timber.", b:1, why:"The certification body’s authority rests on principles and reputation, though it also works through markets. Scholars often place certification schemes here."},
+      {t:"A smuggling network enforces its own rules along a border.", b:2, why:"The network backs its rules with coercion outside the law, so its authority is illicit."},
+      {t:"An international standards body sets a format for bank card numbers.", b:0, why:"The standard is followed because of the body’s technical expertise and because the market adopts it. Both are sources of market authority."},
+      {t:"A human rights NGO’s report leads companies to drop a supplier.", b:1, why:"Companies listen to the NGO because of its moral claims and its credibility."},
+      {t:"A private militia taxes traders in an area the state does not control.", b:2, why:"The militia rules by coercion outside the law, so this is illicit authority."}
     ]},
     {id:"e4u13-l1-x4", type:"match", q:"Match each work to its main argument.", pairs:[
-      ["Rosenau & Czempiel, *Governance without Government* (1992)","Rules can be made and kept without a central authority","The volume that launched the concept."],
-      ["Commission on Global Governance, *Our Global Neighbourhood* (1995)","Governance is the sum of the ways public and private actors manage common affairs","Its definition is still widely quoted."],
-      ["Hall & Biersteker (eds., 2002)","Private actors can hold market, moral or illicit authority","*The Emergence of Private Authority in Global Governance*."],
-      ["Slaughter, *A New World Order* (2004)","Networks of regulators, judges and legislators govern across borders","The disaggregated state."],
-      ["Weiss (2000)","The term is so broad it risks explaining little and hiding power","His *Third World Quarterly* article."]
+      ["Rosenau & Czempiel, *Governance without Government* (1992)","Rules can be made and kept without a central authority","This is the volume that launched the concept of governance without government."],
+      ["Commission on Global Governance, *Our Global Neighbourhood* (1995)","Governance is the sum of the ways public and private actors manage common affairs","People still often quote the Commission’s definition of governance."],
+      ["Hall & Biersteker (eds., 2002)","Private actors can hold market, moral or illicit authority","They make this argument in their book *The Emergence of Private Authority in Global Governance*."],
+      ["Slaughter, *A New World Order* (2004)","Networks of regulators, judges and legislators govern across borders","Slaughter calls this the disaggregated state: its separate parts deal directly with their counterparts abroad."],
+      ["Weiss (2000)","The term is so broad it risks explaining little and hiding power","Weiss makes this criticism in an article in *Third World Quarterly*."]
     ]},
     {id:"e4u13-l1-x5", type:"mcq", q:"Banking supervisors from about 30 jurisdictions agree on capital standards, which more than 100 countries then apply. A critic calls this a democratic problem. What is the best version of the critic’s argument?", options:[
-      {t:"Affected publics cannot easily hold the officials to account, and many countries had no seat", ok:true, why:"Right. The rules are made by officials whom affected publics cannot easily see or hold to account. Many countries that apply them had no seat when they were written. This is the accountability critique of government networks, made by Alston and others."},
-      {t:"Banking supervisors are not real government officials, so they have no right to make rules", why:"They are officials; the problem is that their network is outside normal democratic oversight."},
-      {t:"Any international rule is illegitimate", why:"Too sweeping. The critique targets how these rules are made and who takes part, not international rules as such."},
-      {t:"The standards cannot work because no court enforces them", why:"Compliance is a separate question, and in practice many countries apply the standards. The democratic critique is about voice and accountability."}
+      {t:"Affected publics cannot easily hold the officials to account, and many countries had no seat", ok:true, why:"Officials make these rules, and the people affected can’t easily see them or hold them to account. Many countries that apply the rules had no seat when they were written. Alston and others make this accountability critique of government networks."},
+      {t:"Banking supervisors are not real government officials, so they have no right to make rules", why:"Banking supervisors are government officials. The critic’s problem is that their network works outside normal democratic oversight."},
+      {t:"Any international rule is illegitimate", why:"This goes too far. The critique is about how these rules are made and who takes part. It doesn’t reject all international rules."},
+      {t:"The standards cannot work because no court enforces them", why:"Whether countries comply is a separate question, and in practice many do apply the standards. The democratic critique is about voice and accountability."}
     ]},
     {id:"e4u13-l1-x6", type:"sort", q:"Which kind of transnational actor is each?", buckets:["Government network","Epistemic community","Private regulation"], items:[
-      {t:"Central bank officials in East Asia and the Pacific meet regularly to share methods.", b:0, why:"Officials of states dealing directly with counterparts: a government network."},
-      {t:"Atmospheric scientists tell governments that certain chemicals damage the ozone layer.", b:1, why:"Experts with an authoritative claim to policy-relevant knowledge: Haas’s epistemic community."},
-      {t:"A non-profit sets a sustainability standard that seafood buyers require.", b:2, why:"Rules written and applied by a non-state body: transnational private regulation."},
-      {t:"Data protection authorities from many countries coordinate investigations.", b:0, why:"Regulators acting directly together across borders."},
-      {t:"Epidemiologists share models that shape WHO guidance.", b:1, why:"An expert network whose knowledge shapes policy."}
+      {t:"Central bank officials in East Asia and the Pacific meet regularly to share methods.", b:0, why:"Central bank officials work for their states and deal directly with their counterparts abroad, so they form a government network."},
+      {t:"Atmospheric scientists tell governments that certain chemicals damage the ozone layer.", b:1, why:"Governments accept these scientists as authorities on knowledge that matters for policy. Haas calls such a group an epistemic community."},
+      {t:"A non-profit sets a sustainability standard that seafood buyers require.", b:2, why:"A non-state body writes and applies these rules, so this is transnational private regulation."},
+      {t:"Data protection authorities from many countries coordinate investigations.", b:0, why:"These regulators are state officials who work together directly across borders."},
+      {t:"Epidemiologists share models that shape WHO guidance.", b:1, why:"The epidemiologists are a network of experts, and their knowledge shapes policy."}
     ]},
     {id:"e4u13-l1-x7", type:"spot", q:"A student’s seminar paragraph. Tap the claims that **overreach or confuse the concept**.", ask:"overreaches", parts:[
-      {t:"Rosenau and Czempiel’s 1992 volume made “governance without government” a standard phrase.", flag:false, why:"Accurate, and it attributes the idea."},
+      {t:"Rosenau and Czempiel’s 1992 volume made “governance without government” a standard phrase.", flag:false, why:"This claim is accurate, and it says whose idea it is."},
       " ",
-      {t:"Since then, non-state actors have replaced states as the main rule-makers in world politics.", flag:true, why:"Overreach. Most scholars, including those who coined the term, see states as still central; the claim is that others share rule-making."},
+      {t:"Since then, non-state actors have replaced states as the main rule-makers in world politics.", flag:true, why:"This claim overreaches. Most scholars, including those who coined the term, still see states as central. They say that other actors share in making the rules."},
       " ",
-      {t:"Private standards such as eco-labels now shape trade in timber and seafood.", flag:false, why:"A fair descriptive claim that evidence supports."},
+      {t:"Private standards such as eco-labels now shape trade in timber and seafood.", flag:false, why:"This is a fair descriptive claim, and there’s evidence to support it."},
       " ",
-      {t:"This proves that global governance is good for everyone.", flag:true, why:"A jump from description to a sweeping normative verdict. Who benefits is exactly what critics question."},
+      {t:"This proves that global governance is good for everyone.", flag:true, why:"The writer jumps from describing global governance to judging that it’s good for everyone. Critics question that very point: who benefits?"},
       " ",
-      {t:"Weiss warns that the term can hide questions of power.", flag:false, why:"An accurate, attributed summary of a critique."}
+      {t:"Weiss warns that the term can hide questions of power.", flag:false, why:"This sums up a critique accurately and says that it comes from Weiss."}
     ]},
     {id:"e4u13-l1-x8", type:"explain", q:"Explain to a friend what Rosenau meant by “governance without government”, using tuna fishing in the Pacific as your example. Then give one question a critic would ask about it.", size:"3–5 sentences", prompt:"Government means… Governance means…", hint:"Start with where each kind of rule gets its force. Then ask who governs tuna.", model:"Government means rules backed by formal authority and, in the end, by force, such as police powers. Governance means rules that actors keep because they share goals, even with no one at the top to force them. Tuna fishing shows this: a regional fisheries commission sets catch limits, eight island states sell fishing days to foreign fleets, a private eco-label certifies fisheries, and retailers write such labels into their buying rules. No world government is in charge, yet rules are made and followed. A critic would ask by what authority bodies like the eco-label make rules, and whether the people affected can change them.", points:["Defines government as rule backed by formal authority and force", "Defines governance as rules kept through shared goals, without force from the top", "Names several different governors of tuna fishing", "Asks a critic’s question about authority, accountability or whom the rules serve"]}
    ],
@@ -253,54 +253,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u13-l2-x1", type:"sort", q:"Where on the scale does each arrangement fall?", buckets:["Bilateral","Minilateral club","Plurilateral","Universal"], items:[
-      {t:"Japan and India sign a currency swap agreement.", b:0, why:"Two states: bilateral."},
-      {t:"Four maritime democracies coordinate vaccine production.", b:1, why:"A small, self-selected group: the Quad, a minilateral club."},
-      {t:"A subset of WTO members joins an opt-in agreement on e-commerce rules.", b:2, why:"Willing members of a larger organization: plurilateral."},
-      {t:"All UN members adopt a resolution in the General Assembly.", b:3, why:"Open to every member state: universal."},
-      {t:"Leaders of 19 countries, the EU and the AU meet to coordinate economic policy.", b:1, why:"The G20 is large for a club but still self-selected and informal."}
+      {t:"Japan and India sign a currency swap agreement.", b:0, why:"Only two states are involved, so the agreement is bilateral."},
+      {t:"Four maritime democracies coordinate vaccine production.", b:1, why:"This is the Quad, a small group that chose its own members. That makes it a minilateral club."},
+      {t:"A subset of WTO members joins an opt-in agreement on e-commerce rules.", b:2, why:"Only the WTO members that want to join take part, so the agreement is plurilateral."},
+      {t:"All UN members adopt a resolution in the General Assembly.", b:3, why:"Every UN member state can take part in the General Assembly, so this is universal."},
+      {t:"Leaders of 19 countries, the EU and the AU meet to coordinate economic policy.", b:1, why:"The G20 is large for a club, but it’s informal and it still chose its own members."}
     ]},
     {id:"e4u13-l2-x2", type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"Leaders of six industrial democracies meet at Rambouillet", why:"November 1975: the start of the G7."},
-      {t:"G20 finance ministers begin meeting after the Asian financial crisis", why:"1999."},
-      {t:"G20 leaders hold their first summit, in Washington", why:"November 2008."},
-      {t:"BRIC leaders hold their first summit, in Yekaterinburg", why:"June 2009."},
-      {t:"The Quad is revived at officials’ level", why:"November 2017."},
-      {t:"The African Union becomes a G20 member", why:"2023, at the New Delhi summit."},
-      {t:"Indonesia joins BRICS", why:"January 2025."}
+      {t:"Leaders of six industrial democracies meet at Rambouillet", why:"This summit in November 1975 was the start of the G7."},
+      {t:"G20 finance ministers begin meeting after the Asian financial crisis", why:"The finance ministers began meeting in 1999."},
+      {t:"G20 leaders hold their first summit, in Washington", why:"The Washington summit was in November 2008."},
+      {t:"BRIC leaders hold their first summit, in Yekaterinburg", why:"The Yekaterinburg summit was in June 2009."},
+      {t:"The Quad is revived at officials’ level", why:"The Quad was revived in November 2017."},
+      {t:"The African Union becomes a G20 member", why:"The African Union joined in 2023, at the New Delhi summit."},
+      {t:"Indonesia joins BRICS", why:"Indonesia joined in January 2025."}
     ]},
     {id:"e4u13-l2-x3", type:"mcq", q:"What did Moisés Naím mean by the “magic number”?", options:[
-      {t:"The smallest number of countries needed to have the largest possible impact on a problem", ok:true, why:"Right. His 2009 article argued for minilateral deals among the few states that matter most for an issue."},
-      {t:"The number of votes needed to pass a UN resolution", why:"Naím was criticizing slow universal negotiations, not describing UN voting rules."},
-      {t:"Seven, the size of the G7", why:"The magic number varies by problem; it is not fixed at seven."},
-      {t:"The number of permanent members of the Security Council", why:"That is five, and unrelated to Naím’s argument."}
+      {t:"The smallest number of countries needed to have the largest possible impact on a problem", ok:true, why:"In his 2009 article, Naím argued for minilateral deals among the few states that matter most for a problem."},
+      {t:"The number of votes needed to pass a UN resolution", why:"Naím was criticizing slow universal negotiations. He wasn’t describing the UN’s voting rules."},
+      {t:"Seven, the size of the G7", why:"Naím’s magic number changes from problem to problem, so it isn’t fixed at seven."},
+      {t:"The number of permanent members of the Security Council", why:"The Security Council has five permanent members, but Naím’s argument has nothing to do with them."}
     ]},
-    {id:"e4u13-l2-x4", type:"number", q:"How many **sovereign states** are members of the G20 (as of 2026)?", answer:19, tol:0, unit:"states", why:"The G20 has 19 country members plus two regional organizations, the European Union and (since 2023) the African Union. Despite the name, only 19 members are states.", wrongs:[
-      {v:20, tol:0, why:"That counts the EU as a state, or assumes the name gives the number. The EU is a regional organization."},
-      {v:21, tol:0, why:"That is the total number of members, including the EU and the AU, which are not sovereign states."}
+    {id:"e4u13-l2-x4", type:"number", q:"How many **sovereign states** are members of the G20 (as of 2026)?", answer:19, tol:0, unit:"states", why:"The G20 has 19 member countries and two regional organizations: the European Union and, since 2023, the African Union. So in spite of its name, only 19 of its members are states.", wrongs:[
+      {v:20, tol:0, why:"You may have counted the EU as a state, or taken the number from the name. The EU is a regional organization."},
+      {v:21, tol:0, why:"You counted all the members. Two of them, the EU and the AU, aren’t sovereign states."}
     ], hint2:"The name is older than the current membership. Count the countries only."},
     {id:"e4u13-l2-x5", type:"match", q:"Match each grouping to a feature.", pairs:[
-      ["G7","Began in 1975; Japan is its only Asian member","It grew out of the oil shock and currency turmoil of the 1970s."],
-      ["G20","Named itself the “premier forum” for economic cooperation in 2009","The Pittsburgh summit."],
-      ["BRICS","Created a partner-country category at Kazan in 2024","Ten partners as of 2026."],
-      ["The Quad","Grew from cooperation after the 2004 Indian Ocean tsunami","Revived in 2017."],
-      ["Chiang Mai Initiative","ASEAN plus China, Japan and South Korea pool currency support","Agreed in 2000, multilateralized in 2010."]
+      ["G7","Began in 1975; Japan is its only Asian member","The G7 grew out of the oil shock and currency turmoil of the 1970s."],
+      ["G20","Named itself the “premier forum” for economic cooperation in 2009","The G20 gave itself this name at the Pittsburgh summit."],
+      ["BRICS","Created a partner-country category at Kazan in 2024","BRICS has ten partner countries as of 2026."],
+      ["The Quad","Grew from cooperation after the 2004 Indian Ocean tsunami","The four countries revived the Quad in 2017."],
+      ["Chiang Mai Initiative","ASEAN plus China, Japan and South Korea pool currency support","The initiative was agreed in 2000 and became multilateral in 2010."]
     ]},
     {id:"e4u13-l2-x6", type:"spot", q:"A practice news explainer on BRICS. Tap each statement that is **inaccurate or presents a contested view as fact**.", ask:"inaccurate or one-sided", parts:[
-      {t:"BRICS began as an investment-bank acronym in 2001.", flag:false, why:"Correct: Jim O’Neill of Goldman Sachs coined BRIC."},
+      {t:"BRICS began as an investment-bank acronym in 2001.", flag:false, why:"This is accurate. Jim O’Neill of Goldman Sachs coined the acronym BRIC."},
       " ",
-      {t:"It has a permanent secretariat in Shanghai that runs the group.", flag:true, why:"Inaccurate. BRICS has no secretariat; the New Development Bank in Shanghai is a separate institution."},
+      {t:"It has a permanent secretariat in Shanghai that runs the group.", flag:true, why:"This is inaccurate because BRICS has no secretariat. The New Development Bank is in Shanghai, but it’s a separate institution."},
       " ",
-      {t:"Several countries joined from 2024, and Indonesia joined in 2025.", flag:false, why:"Correct."},
+      {t:"Several countries joined from 2024, and Indonesia joined in 2025.", flag:false, why:"These dates are accurate."},
       " ",
-      {t:"Members have adopted a shared currency to replace the dollar.", flag:true, why:"Inaccurate. There is no BRICS currency, and members such as India say they do not seek to replace the dollar."},
+      {t:"Members have adopted a shared currency to replace the dollar.", flag:true, why:"This is inaccurate. There’s no BRICS currency, and members such as India say they don’t want to replace the dollar."},
       " ",
-      {t:"BRICS is clearly an anti-Western military bloc.", flag:true, why:"A contested interpretation stated as fact. Members reject it; others hold it. Attribute such views."}
+      {t:"BRICS is clearly an anti-Western military bloc.", flag:true, why:"This states a contested interpretation as fact. BRICS members reject it and others hold it, so the writer should say whose view it is."}
     ]},
     {id:"e4u13-l2-x7", type:"mcq", q:"Ana argues that the G20 is “more legitimate than the G7 because it includes rising powers”. Which counter-argument is strongest?", options:[
-      {t:"It is more representative but still self-selected", ok:true, why:"Right: most UN members have no seat of their own, and no treaty sets its membership. This grants Ana’s point and then shows its limit, which is how a good counter-argument works."},
-      {t:"The G20 has never achieved anything", why:"Too sweeping and inaccurate: the 2009 crisis package and the Financial Stability Board are often cited."},
-      {t:"Rising powers do not matter much in global governance", why:"An unsupported claim that ignores the reason the G20 was upgraded in 2008."},
-      {t:"The G7 includes more countries than the G20", why:"Factually wrong: the G7 has seven members."}
+      {t:"It is more representative but still self-selected", ok:true, why:"Most UN members have no seat of their own in the G20, and no treaty sets its membership. This reply accepts Ana’s point and then shows its limit, as a good counter-argument does."},
+      {t:"The G20 has never achieved anything", why:"This is inaccurate and goes too far. People often cite the 2009 crisis package and the Financial Stability Board as achievements."},
+      {t:"Rising powers do not matter much in global governance", why:"Nothing supports this claim, and it ignores the reason why the G20 was upgraded in 2008."},
+      {t:"The G7 includes more countries than the G20", why:"This is factually wrong, because the G7 has only seven members."}
     ]},
     {id:"e4u13-l2-x8", type:"explain", q:"Why might governments choose a small club such as the G20, rather than the 193-member UN General Assembly, to deal with a crisis? What do critics say is lost? Use one example from the lesson.", size:"3–5 sentences", hint:"The key line of the lesson: clubs trade legitimacy for speed.", model:"A small club has fewer members who can block or water down a deal, so it can act quickly. Naím’s advice was to gather the smallest number of countries needed for the largest impact. During the financial crisis, for example, G20 leaders agreed in April 2009 a package of about 1.1 trillion US dollars for the IMF and other bodies. Critics answer that most states have no seat, clubs have no treaty and few records, and rival clubs can fragment the rules; in 2010 Norway’s foreign minister called the G20 self-appointed. In short, clubs trade legitimacy for speed.", points:["Explains the speed advantage: fewer members who can block a deal", "Gives an example, such as the G20’s 2009 package", "Names the exclusion or legitimacy critique", "Names a further critique, such as weak accountability or fragmentation", "Sums up the trade-off between speed and legitimacy"]}
    ],
@@ -403,52 +403,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u13-l3-x1", type:"sort", q:"What kind of actor is each?", buckets:["UN or other IO","Public–private partnership","Regional body","Private or civil society"], items:[
-      {t:"The World Health Organization", b:0, why:"A UN specialized agency whose members are states."},
-      {t:"Gavi, the Vaccine Alliance", b:1, why:"A partnership of governments, the WHO, UNICEF, the World Bank, foundations and industry."},
-      {t:"Africa CDC", b:2, why:"A public health agency of the African Union, launched in 2017."},
-      {t:"The Global Fund to Fight AIDS, Tuberculosis and Malaria", b:1, why:"A partnership of governments, civil society, the private sector and affected communities. It was created in 2002."},
-      {t:"A large philanthropic foundation funding vaccine research", b:3, why:"Private money with major influence on agendas."},
-      {t:"PAHO, the Pan American Health Organization", b:2, why:"A regional organization founded in 1902 that also serves as the WHO’s regional office for the Americas."}
+      {t:"The World Health Organization", b:0, why:"The WHO is a specialized agency of the UN, and its members are states."},
+      {t:"Gavi, the Vaccine Alliance", b:1, why:"Gavi brings together governments, the WHO, UNICEF, the World Bank, foundations and industry."},
+      {t:"Africa CDC", b:2, why:"Africa CDC is the African Union’s public health agency. It was launched in 2017."},
+      {t:"The Global Fund to Fight AIDS, Tuberculosis and Malaria", b:1, why:"Governments, civil society, the private sector and affected communities work together in the Global Fund. It was created in 2002."},
+      {t:"A large philanthropic foundation funding vaccine research", b:3, why:"The foundation spends private money, and it has a major influence on which topics get attention."},
+      {t:"PAHO, the Pan American Health Organization", b:2, why:"PAHO is a regional organization founded in 1902. It also serves as the WHO’s regional office for the Americas."}
     ]},
     {id:"e4u13-l3-x2", type:"mcq", q:"Why does the share of earmarked voluntary funding matter for the WHO’s independence?", options:[
-      {t:"Donors who earmark money choose which programs it funds", ok:true, why:"Right: so the organization’s priorities can follow donors rather than its governing bodies. This is why members agreed in 2022 to raise assessed contributions to half of the base budget."},
-      {t:"Voluntary money is illegal under the WHO Constitution", why:"Voluntary contributions are lawful and long-standing; the issue is control, not legality."},
-      {t:"Assessed contributions come only from the United States government", why:"All member states pay assessed contributions, scaled to their economies."},
-      {t:"Earmarked money cannot be spent on emergencies", why:"Some can be; the concern is that the donor, not the WHO, chooses."}
+      {t:"Donors who earmark money choose which programs it funds", ok:true, why:"The WHO’s priorities can then follow its donors instead of its governing bodies. This is why members agreed in 2022 to raise assessed contributions to half of the base budget."},
+      {t:"Voluntary money is illegal under the WHO Constitution", why:"Voluntary contributions are legal and have a long history. The concern is about who controls the money."},
+      {t:"Assessed contributions come only from the United States government", why:"All member states pay assessed contributions, and the amount depends on the size of their economy."},
+      {t:"Earmarked money cannot be spent on emergencies", why:"Some earmarked money can be spent on emergencies. The concern is that the donor makes that choice, and the WHO doesn’t."}
     ]},
     {id:"e4u13-l3-x3", type:"order", q:"Put the Pandemic Agreement’s steps in order.", items:[
-      {t:"The World Health Assembly adopts the text", why:"May 20, 2025."},
-      {t:"Governments negotiate the PABS annex", why:"From 2025; still under way in November 2026."},
-      {t:"The Assembly adopts the annex", why:"Required before the Agreement can open for signature."},
-      {t:"The Agreement opens for signature, and states ratify it", why:"Each state follows its own procedure."},
-      {t:"It enters into force after 60 ratifications", why:"The threshold set in the Agreement."}
+      {t:"The World Health Assembly adopts the text", why:"The Assembly adopted the text on May 20, 2025."},
+      {t:"Governments negotiate the PABS annex", why:"These talks began in 2025 and were still under way in November 2026."},
+      {t:"The Assembly adopts the annex", why:"The Assembly has to adopt the annex before the Agreement can open for signature."},
+      {t:"The Agreement opens for signature, and states ratify it", why:"Each state follows its own procedure to ratify the Agreement."},
+      {t:"It enters into force after 60 ratifications", why:"The Agreement itself sets this threshold of 60 ratifications."}
     ]},
     {id:"e4u13-l3-x4", type:"mcq", q:"Which change did the 2024 amendments to the IHR make?", options:[
-      {t:"They added a “pandemic emergency” alert level above a PHEIC", ok:true, why:"Right, along with National IHR Authorities, equity commitments, a financial mechanism and a States Parties Committee."},
-      {t:"They allowed the WHO to send inspectors into any country without consent", why:"No such power was added; the WHO still depends on cooperation."},
-      {t:"They created the Pandemic Agreement", why:"The Agreement is a separate treaty, adopted in 2025."},
-      {t:"They required all countries to adopt identical travel bans", why:"The IHR aim to avoid unnecessary travel and trade restrictions."}
+      {t:"They added a “pandemic emergency” alert level above a PHEIC", ok:true, why:"The amendments also brought in National IHR Authorities, equity commitments, a financial mechanism and a States Parties Committee."},
+      {t:"They allowed the WHO to send inspectors into any country without consent", why:"The amendments didn’t add any such power. The WHO still depends on countries to cooperate."},
+      {t:"They created the Pandemic Agreement", why:"The Pandemic Agreement is a separate treaty, and it was adopted in 2025."},
+      {t:"They required all countries to adopt identical travel bans", why:"The IHR try to avoid travel and trade restrictions that aren’t needed."}
     ]},
-    {id:"e4u13-l3-x5", type:"number", q:"Practice figures: an organization’s base budget is 4,000 million dollars, of which assessed contributions cover 25%. Members agree that assessed contributions should cover 50% of the same budget. By how many **million dollars** must dues rise?", answer:1000, tol:0, unit:"million dollars", why:"25% of 4,000 = 1,000; 50% of 4,000 = 2,000. The rise is 2,000 − 1,000 = 1,000 million dollars, which doubles the dues.", wrongs:[
-      {v:2000, tol:0, why:"That is the new total of dues, not the increase."},
-      {v:25, tol:0, why:"That is the rise in percentage points, not in dollars."}
+    {id:"e4u13-l3-x5", type:"number", q:"Practice figures: an organization’s base budget is 4,000 million dollars, of which assessed contributions cover 25%. Members agree that assessed contributions should cover 50% of the same budget. By how many **million dollars** must dues rise?", answer:1000, tol:0, unit:"million dollars", why:"Dues are now 25% of 4,000 = 1,000, and they should become 50% of 4,000 = 2,000. The rise is 2,000 − 1,000 = 1,000 million dollars, so the dues double.", wrongs:[
+      {v:2000, tol:0, why:"You found the new total of the dues. The question asks how much they rise."},
+      {v:25, tol:0, why:"You found the rise in percentage points. The question asks for the rise in millions of dollars."}
     ], hint2:"Work out the dues before and after, then subtract."},
     {id:"e4u13-l3-x6", type:"mcq", q:"Kenji writes: “COVAX shows that global health partnerships don’t work.” Which revision is most accurate?", options:[
-      {t:"COVAX delivered nearly 2 billion doses, but late and below its aims", ok:true, why:"Right. It reached 146 economies, but late, largely because richer countries bought ahead and supplies were restricted. The revision states both the achievement and the limits, with the main explanations critics give."},
-      {t:"COVAX met all its targets on time", why:"Inaccurate: deliveries fell well behind early plans."},
-      {t:"COVAX delivered no vaccines", why:"Inaccurate: it delivered nearly 2 billion doses."},
-      {t:"COVAX was run by a single government, which kept most of the doses for itself", why:"Inaccurate: it was co-led by CEPI, Gavi and the WHO, with UNICEF delivering."}
+      {t:"COVAX delivered nearly 2 billion doses, but late and below its aims", ok:true, why:"COVAX reached 146 economies, but late. Critics mainly explain this by richer countries buying ahead and by restricted supplies. The revision states both what COVAX achieved and where it fell short."},
+      {t:"COVAX met all its targets on time", why:"This is inaccurate, because deliveries fell well behind the early plans."},
+      {t:"COVAX delivered no vaccines", why:"This is inaccurate, because COVAX delivered nearly 2 billion doses."},
+      {t:"COVAX was run by a single government, which kept most of the doses for itself", why:"This is inaccurate. CEPI, Gavi and the WHO led COVAX together, and UNICEF delivered the doses."}
     ]},
     {id:"e4u13-l3-x7", type:"spot", q:"A social media post about the Pandemic Agreement. Tap each claim that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      {t:"The World Health Assembly adopted the Agreement in May 2025.", flag:false, why:"Correct."},
+      {t:"The World Health Assembly adopted the Agreement in May 2025.", flag:false, why:"The Assembly did adopt the Agreement in May 2025."},
       " ",
-      {t:"It is now in force and binding on every country.", flag:true, why:"Wrong. As of November 2026 it was not yet open for signature, and it binds only states that ratify it after 60 have done so."},
+      {t:"It is now in force and binding on every country.", flag:true, why:"This is wrong. As of November 2026 the Agreement wasn’t yet open for signature. It will bind only states that ratify it, and only after 60 have done so."},
       " ",
-      {t:"It lets the WHO order lockdowns and vaccine mandates.", flag:true, why:"Misleading. The text says the WHO cannot direct national laws or impose such measures."},
+      {t:"It lets the WHO order lockdowns and vaccine mandates.", flag:true, why:"This is misleading. The text says that the WHO can’t direct national laws or impose such measures."},
       " ",
-      {t:"Its annex on pathogen sharing is still being negotiated.", flag:false, why:"Correct as of November 2026."},
+      {t:"Its annex on pathogen sharing is still being negotiated.", flag:false, why:"This was accurate as of November 2026."},
       " ",
-      {t:"It aims to share some pandemic products with the WHO for fair distribution.", flag:false, why:"A fair summary of the PABS proposal’s 20% target."}
+      {t:"It aims to share some pandemic products with the WHO for fair distribution.", flag:false, why:"This is a fair summary of the 20% target in the PABS proposal."}
     ]},
     {id:"e4u13-l3-x8", type:"explain", q:"The WHO is sometimes said to have “authority without power”. Explain what this means, using what the WHO can and cannot do in an outbreak and how it is funded.", size:"3–5 sentences", hint:"List what it can do, then what it cannot. Then think about where its money comes from.", model:"The WHO has real authority: it sets technical guidance, names diseases, hosts the tobacco convention and the International Health Regulations, and can declare a public health emergency of international concern. But it cannot enter a country, force governments to report or impose measures such as lockdowns or travel bans; the Pandemic Agreement says so explicitly. Its money also depends on members’ choices. Most has long come from voluntary contributions, often earmarked by donors, and the United States, long its largest donor, completed its withdrawal in January 2026. So the WHO advises and persuades, but governments decide.", points:["Gives examples of the WHO’s authority, such as guidance or declaring an emergency", "Says it cannot enforce reports or impose measures on countries", "Explains its dependence on voluntary, often earmarked, funding", "Concludes that it advises while governments decide"]}
    ],
@@ -568,56 +568,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u13-l4-x1", type:"sort", q:"At which layer does each body mainly work?", buckets:["Content and platforms","Standards and protocols","Names and numbers","Physical infrastructure"], items:[
-      {t:"The Internet Engineering Task Force", b:1, why:"It writes internet protocols."},
-      {t:"ICANN", b:2, why:"It coordinates domain names and the root zone."},
-      {t:"APNIC, the Asia-Pacific address registry", b:2, why:"It allocates IP addresses in its region."},
-      {t:"A consortium laying an undersea cable", b:3, why:"Cables are physical infrastructure."},
-      {t:"A national law on removing illegal posts", b:0, why:"Rules on what content may appear are at the top layer."},
-      {t:"The World Wide Web Consortium (W3C)", b:1, why:"It sets web standards such as HTML."}
+      {t:"The Internet Engineering Task Force", b:1, why:"The Task Force writes the protocols that the internet runs on."},
+      {t:"ICANN", b:2, why:"ICANN coordinates domain names and the root zone."},
+      {t:"APNIC, the Asia-Pacific address registry", b:2, why:"APNIC gives out IP addresses in the Asia-Pacific region."},
+      {t:"A consortium laying an undersea cable", b:3, why:"An undersea cable is part of the internet’s physical infrastructure."},
+      {t:"A national law on removing illegal posts", b:0, why:"This law sets rules on what content may appear, and content is the top layer."},
+      {t:"The World Wide Web Consortium (W3C)", b:1, why:"The W3C sets web standards such as HTML."}
     ]},
     {id:"e4u13-l4-x2", type:"sort", q:"Which model does each argument support?", buckets:["Multistakeholder model","Sovereignty or state-led model"], items:[
-      {t:"Engineers and companies understand the technology and should lead.", b:0, why:"A typical multistakeholder argument from expertise."},
-      {t:"Each state is responsible for security and order in its own cyberspace.", b:1, why:"The core claim of cyber sovereignty."},
-      {t:"An intergovernmental body gives every state an equal vote.", b:1, why:"An argument for the ITU or UN over private bodies."},
-      {t:"Open, bottom-up processes prevent any government from controlling the internet.", b:0, why:"The multistakeholder case against state control."},
-      {t:"Private bodies based in one country should not hold global power.", b:1, why:"A criticism of ICANN’s origins made by governments favoring a bigger state role."}
+      {t:"Engineers and companies understand the technology and should lead.", b:0, why:"Supporters of the multistakeholder model often argue from expertise like this."},
+      {t:"Each state is responsible for security and order in its own cyberspace.", b:1, why:"This is the core claim of cyber sovereignty."},
+      {t:"An intergovernmental body gives every state an equal vote.", b:1, why:"People use this argument to prefer the ITU or the UN over private bodies."},
+      {t:"Open, bottom-up processes prevent any government from controlling the internet.", b:0, why:"This is how supporters of the multistakeholder model argue against state control."},
+      {t:"Private bodies based in one country should not hold global power.", b:1, why:"Governments that want a bigger role for states have criticized ICANN’s origins in this way."}
     ]},
     {id:"e4u13-l4-x3", type:"order", q:"Put the UN cyber process in order.", items:[
-      {t:"A GGE agrees that international law applies to cyberspace", why:"2013."},
-      {t:"A GGE agrees eleven voluntary norms", why:"2015, welcomed by the General Assembly."},
-      {t:"The GGE fails to agree a report", why:"2017."},
-      {t:"An open-ended working group and a GGE both report by consensus", why:"2021."},
-      {t:"A second OEWG adopts its final report and creates a Global Mechanism", why:"July 2025; the Mechanism starts in 2026."}
+      {t:"A GGE agrees that international law applies to cyberspace", why:"The group agreed on this in 2013."},
+      {t:"A GGE agrees eleven voluntary norms", why:"The group agreed on the norms in 2015, and the General Assembly welcomed them."},
+      {t:"The GGE fails to agree a report", why:"The group failed to agree on a report in 2017."},
+      {t:"An open-ended working group and a GGE both report by consensus", why:"Both groups reported in 2021."},
+      {t:"A second OEWG adopts its final report and creates a Global Mechanism", why:"The report was adopted in July 2025, and the Mechanism starts in 2026."}
     ]},
     {id:"e4u13-l4-x4", type:"match", q:"Match each AI instrument to its source.", pairs:[
-      ["Hiroshima AI Process (2023)","G7","Launched under Japan’s presidency."],
-      ["Framework Convention on AI (2024)","Council of Europe","The first binding international AI treaty."],
-      ["Recommendation on the Ethics of AI (2021)","UNESCO","Adopted by its member states."],
-      ["AI Principles (2019, updated 2024)","OECD","Non-binding principles."],
-      ["Scientific Panel and Global Dialogue (2025)","UN General Assembly","Created by a resolution in August 2025."]
+      ["Hiroshima AI Process (2023)","G7","The G7 launched this process while Japan held the presidency."],
+      ["Framework Convention on AI (2024)","Council of Europe","The Council of Europe’s convention is the first binding international treaty on AI."],
+      ["Recommendation on the Ethics of AI (2021)","UNESCO","UNESCO’s member states adopted this recommendation."],
+      ["AI Principles (2019, updated 2024)","OECD","The OECD’s principles aren’t binding."],
+      ["Scientific Panel and Global Dialogue (2025)","UN General Assembly","The General Assembly created both with a resolution in August 2025."]
     ]},
     {id:"e4u13-l4-x5", type:"mcq", q:"Under the EU AI Act’s risk-based approach, how is a system that scores job applicants mainly treated?", options:[
-      {t:"As high-risk: allowed, but with strict duties", ok:true, why:"Right: duties on data, documentation, oversight and accuracy. Employment uses are listed as high-risk; under the 2026 Digital Omnibus most such duties apply from December 2027."},
-      {t:"As banned outright", why:"Only a short list of uses is banned, such as social scoring. Hiring tools are regulated, not banned."},
-      {t:"As minimal risk with no duties", why:"Uses that affect access to jobs are treated as high-risk because of their impact on people’s rights."},
-      {t:"As outside the Act because it is only software", why:"The Act covers AI systems, which are software."}
+      {t:"As high-risk: allowed, but with strict duties", ok:true, why:"The Act lists employment uses as high-risk, with duties on data, documentation, oversight and accuracy. Under the 2026 Digital Omnibus, most of these duties apply from December 2027."},
+      {t:"As banned outright", why:"The Act bans only a short list of uses, such as social scoring. Hiring tools are regulated but still allowed."},
+      {t:"As minimal risk with no duties", why:"Hiring tools affect who gets a job, so they can have a serious impact on people’s rights. The Act doesn’t treat them as minimal risk."},
+      {t:"As outside the Act because it is only software", why:"AI systems are software, and the Act covers them."}
     ]},
     {id:"e4u13-l4-x6", type:"spot", q:"A blog post on AI governance. Tap each claim that is **wrong or unattributed opinion**.", ask:"wrong or unattributed", parts:[
-      {t:"The UN General Assembly created a scientific panel on AI in 2025.", flag:false, why:"Correct: resolution 79/325 of August 2025."},
+      {t:"The UN General Assembly created a scientific panel on AI in 2025.", flag:false, why:"This is accurate. The Assembly did it with resolution 79/325 in August 2025."},
       " ",
-      {t:"There is now a single global AI treaty that all countries have ratified.", flag:true, why:"Wrong. The only binding international AI treaty is the Council of Europe’s, and it is far from universal."},
+      {t:"There is now a single global AI treaty that all countries have ratified.", flag:true, why:"This is wrong. The only binding international AI treaty is the Council of Europe’s, and it’s far from universal."},
       " ",
-      {t:"The EU’s approach is obviously the only sensible one.", flag:true, why:"Unattributed opinion. Different governments defend different models; attribute views."},
+      {t:"The EU’s approach is obviously the only sensible one.", flag:true, why:"This is an opinion, and the writer doesn’t say whose it is. Different governments defend different models, so name who holds each view."},
       " ",
-      {t:"Japan’s 2025 AI law focuses on promotion and has no penalties.", flag:false, why:"Correct."},
+      {t:"Japan’s 2025 AI law focuses on promotion and has no penalties.", flag:false, why:"This is an accurate description of Japan’s law."},
       " ",
-      {t:"China has binding rules on generative AI services from 2023.", flag:false, why:"Correct: interim measures took effect in August 2023."}
+      {t:"China has binding rules on generative AI services from 2023.", flag:false, why:"This is accurate. China’s interim measures took effect in August 2023."}
     ]},
     {id:"e4u13-l4-x7", type:"mcq", q:"Why do scholars call AI governance a “regime complex”?", options:[
-      {t:"Because many overlapping bodies govern it, with no hierarchy", ok:true, why:"Right. Principles, summits, national laws and a treaty overlap on the same issue without one body in charge (compare Unit 9)."},
-      {t:"Because AI is technically complex", why:"The term describes the institutions, not the technology."},
-      {t:"Because one organization has full legal authority over all AI", why:"That would be the opposite of a regime complex."},
-      {t:"Because there are no rules at all", why:"There are many rules; the point is that they overlap."}
+      {t:"Because many overlapping bodies govern it, with no hierarchy", ok:true, why:"Principles, summits, national laws and a treaty all deal with AI, and no single body is in charge. You can compare this with Unit 9."},
+      {t:"Because AI is technically complex", why:"The word “complex” here describes the institutions. It isn’t about the technology."},
+      {t:"Because one organization has full legal authority over all AI", why:"A single organization in charge of everything would be the opposite of a regime complex."},
+      {t:"Because there are no rules at all", why:"There are already many rules on AI, and they overlap."}
     ]},
     {id:"e4u13-l4-x8", type:"explain", q:"Compare the multistakeholder and sovereignty models of internet governance. Who decides in each, who argues for each, and what is one criticism of the multistakeholder model?", size:"3–5 sentences", hint:"The dividing line is who should decide. Attribute each model to the governments and groups that argue it.", model:"In the multistakeholder model, governments, firms, engineers and civil society all help make the rules through open, bottom-up processes. The US, the EU, Japan, the technical community and many civil society groups argue that this keeps the internet global, innovative and free. In the sovereignty, or state-led, model, governments decide, in intergovernmental bodies such as the ITU. China, Russia and others argue that states are responsible for security and order online, and that such bodies are more equal. Some Global South scholars criticize the multistakeholder model because its “stakeholders” are mostly Northern firms and experts with the money to attend.", points:["Says who decides in the multistakeholder model: many kinds of actors together", "Says who decides in the sovereignty model: governments, in intergovernmental bodies", "Attributes each model to the actors who argue for it", "Gives the criticism that in practice Northern firms and experts dominate"]}
    ],
@@ -728,56 +728,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u13-l5-x1", type:"match", q:"Match each work to its diagnosis.", pairs:[
-      ["Hale, Held & Young, *Gridlock* (2013)","Cooperation stalls as power spreads, problems harden and institutions fragment","Four pathways to gridlock."],
-      ["Zürn, *A Theory of Global Governance* (2018)","Institutions’ authority creates legitimacy problems and contestation","Authority, legitimacy and contestation."],
-      ["Stuenkel, *Post-Western World* (2016)","Emerging powers build parallel institutions that mostly complement existing ones","A parallel order."],
-      ["Acharya, *The End of American World Order* (2014)","A multiplex world of many actors and orders","Not a single dominant order."],
-      ["Morse & Keohane (2014)","States shift to or create rival institutions when unhappy","Contested multilateralism."]
+      ["Hale, Held & Young, *Gridlock* (2013)","Cooperation stalls as power spreads, problems harden and institutions fragment","The authors describe four pathways that lead to gridlock."],
+      ["Zürn, *A Theory of Global Governance* (2018)","Institutions’ authority creates legitimacy problems and contestation","Zürn’s book is about authority, legitimacy and contestation."],
+      ["Stuenkel, *Post-Western World* (2016)","Emerging powers build parallel institutions that mostly complement existing ones","Stuenkel calls the result a parallel order."],
+      ["Acharya, *The End of American World Order* (2014)","A multiplex world of many actors and orders","In a multiplex world, no single order dominates."],
+      ["Morse & Keohane (2014)","States shift to or create rival institutions when unhappy","Morse and Keohane call this contested multilateralism."]
     ]},
     {id:"e4u13-l5-x2", type:"sort", q:"Who launched each reform effort?", buckets:["The UN itself","A club of states (G20, BRICS…)","A regional organization or one government"], items:[
-      {t:"The Pact for the Future", b:0, why:"Adopted by the General Assembly at the Summit of the Future."},
-      {t:"The UN80 Initiative", b:0, why:"Launched by the Secretary-General to reform the UN’s own work."},
-      {t:"The Common Framework for debt treatments", b:1, why:"Agreed by the G20 (with the Paris Club of creditors) in 2020."},
-      {t:"The African Continental Free Trade Area", b:2, why:"An African Union project."},
-      {t:"The Bridgetown Initiative", b:2, why:"One government’s initiative. It was launched by Barbados’s prime minister to reform development and climate finance."},
-      {t:"The New Development Bank", b:1, why:"Created by the BRICS members, a club; it is also an example of South-led finance."}
+      {t:"The Pact for the Future", b:0, why:"The General Assembly adopted the Pact at the Summit of the Future."},
+      {t:"The UN80 Initiative", b:0, why:"The Secretary-General launched UN80 to reform the UN’s own work."},
+      {t:"The Common Framework for debt treatments", b:1, why:"The G20 agreed on the framework in 2020, together with the Paris Club of creditors."},
+      {t:"The African Continental Free Trade Area", b:2, why:"The free trade area is a project of the African Union."},
+      {t:"The Bridgetown Initiative", b:2, why:"Barbados’s prime minister launched this initiative to reform development and climate finance, so it came from one government."},
+      {t:"The New Development Bank", b:1, why:"The BRICS members, a club of states, created the bank. It’s also an example of South-led finance."}
     ]},
     {id:"e4u13-l5-x3", type:"mcq", q:"Which statement about the Pact for the Future is accurate?", options:[
-      {t:"It was adopted without a vote in September 2024, with two annexes", ok:true, why:"Right. Its annexes are the Global Digital Compact and a Declaration on Future Generations. An amendment was voted down first; the Pact itself was then adopted without a vote."},
-      {t:"It is a binding treaty that requires Security Council reform by 2030", why:"It is a General Assembly outcome document, not a treaty, and sets no binding deadline for Council reform."},
-      {t:"It replaced the UN Charter", why:"Only the Charter’s own amendment procedure can change the Charter."},
-      {t:"The United States vetoed it", why:"There is no veto in the General Assembly."}
+      {t:"It was adopted without a vote in September 2024, with two annexes", ok:true, why:"The annexes are the Global Digital Compact and a Declaration on Future Generations. Members first voted down an amendment, and then they adopted the Pact itself without a vote."},
+      {t:"It is a binding treaty that requires Security Council reform by 2030", why:"The Pact is an outcome document of the General Assembly, so it isn’t a treaty. It also sets no binding deadline for Council reform."},
+      {t:"It replaced the UN Charter", why:"The UN Charter can only be changed through its own amendment procedure."},
+      {t:"The United States vetoed it", why:"No country has a veto in the General Assembly."}
     ]},
     {id:"e4u13-l5-x4", type:"order", q:"Put the parts of a seminar argument in the order of the scaffold.", items:[
-      {t:"State a claim with its scope and date", why:"A clear, narrow claim comes first."},
+      {t:"State a claim with its scope and date", why:"Start with a clear, narrow claim, so that readers know what you’re arguing."},
       {t:"Explain the mechanism", why:"Say how the cause is supposed to produce the effect."},
-      {t:"Give evidence of outcomes", why:"Evidence supports the mechanism, beyond declarations."},
-      {t:"Present the strongest counter-argument", why:"Engage the best opposing view, fairly attributed."},
-      {t:"Reply and state the limits", why:"Answer the counter-argument and say what the claim does not show."},
-      {t:"Say why it matters", why:"Connect the argument back to the wider debate."}
+      {t:"Give evidence of outcomes", why:"Show evidence that the mechanism had real results. Declarations alone aren’t enough."},
+      {t:"Present the strongest counter-argument", why:"Take on the best opposing view, and say fairly who holds it."},
+      {t:"Reply and state the limits", why:"Answer the counter-argument, and say what your claim doesn’t show."},
+      {t:"Say why it matters", why:"At the end, connect your argument to the wider debate."}
     ]},
     {id:"e4u13-l5-x5", type:"spot", q:"A draft seminar paragraph. Tap each sentence that **weakens the argument**.", ask:"weakens the argument", parts:[
-      {t:"The G20 held a leaders’ summit every year from 2008 to 2025.", flag:false, why:"Dated and checkable."},
+      {t:"The G20 held a leaders’ summit every year from 2008 to 2025.", flag:false, why:"This sentence gives dates, and a reader can check it."},
       " ",
-      {t:"Its 2025 declaration promised to tackle debt, so the debt problem is being solved.", flag:true, why:"Treats an output (a promise) as an outcome. Show what changed afterwards."},
+      {t:"Its 2025 declaration promised to tackle debt, so the debt problem is being solved.", flag:true, why:"The writer treats an output (a promise) as if it were an outcome. They need to show what changed afterwards."},
       " ",
-      {t:"The West will inevitably lose control of global governance.", flag:true, why:"A prediction framed as certainty, with a vague bloc (“the West”). Use dated evidence and named actors."},
+      {t:"The West will inevitably lose control of global governance.", flag:true, why:"The writer presents a prediction as certain and talks about a vague bloc, “the West”. Dated evidence and named actors would make this stronger."},
       " ",
-      {t:"Critics such as Støre have argued that the G20 excludes most states.", flag:false, why:"An attributed counter-argument: good practice."},
+      {t:"Critics such as Støre have argued that the G20 excludes most states.", flag:false, why:"The writer includes a counter-argument and says who made it, which is good practice."},
       " ",
-      {t:"On debt, the Common Framework’s first cases took years to complete, which suggests limits.", flag:false, why:"Hedged and based on outcomes."}
+      {t:"On debt, the Common Framework’s first cases took years to complete, which suggests limits.", flag:false, why:"The claim is careful (“suggests”), and it’s based on what really happened in the first cases."}
     ]},
     {id:"e4u13-l5-x6", type:"mcq", q:"Mei wants to test whether a club’s summit “worked”. Which evidence is strongest?", options:[
-      {t:"Data on whether members later carried out the summit’s commitments, such as a compliance study", ok:true, why:"Right. Compliance evidence measures outcomes, not just promises."},
-      {t:"The number of pages in the summit declaration", why:"Length measures output, not effect."},
-      {t:"Leaders’ own press conferences praising the summit", why:"Self-assessment by participants is not independent evidence."},
-      {t:"How many journalists attended", why:"Media attention is not evidence of policy change."}
+      {t:"Data on whether members later carried out the summit’s commitments, such as a compliance study", ok:true, why:"A compliance study shows whether members did what they had promised, so it measures outcomes."},
+      {t:"The number of pages in the summit declaration", why:"The length of a declaration tells Mei about the summit’s output. It doesn’t show any effect."},
+      {t:"Leaders’ own press conferences praising the summit", why:"The leaders are judging their own summit, so their praise isn’t independent evidence."},
+      {t:"How many journalists attended", why:"A summit can get a lot of media attention without changing any policy."}
     ]},
     {id:"e4u13-l5-x7", type:"mcq", q:"Which is the best use of the “fragmentation” scenario in a paper?", options:[
-      {t:"“On internet governance, evidence as of 2026 fits fragmentation better than renewal.”", ok:true, why:"Right. It is narrow, dated and tied to evidence (rival national models). A full version would also note a counter-point, such as the IGF being made permanent in 2025."},
-      {t:"“The world will split into two blocs by 2035, as the rise of rival national internet models shows.”", why:"A prediction, not an analytical use of a scenario."},
-      {t:"“Fragmentation is bad, so we must stop it.”", why:"A normative claim with no evidence about any case."},
-      {t:"“Everything is fragmenting everywhere, from internet governance to trade, health and climate.”", why:"Too sweeping to test."}
+      {t:"“On internet governance, evidence as of 2026 fits fragmentation better than renewal.”", ok:true, why:"The sentence is narrow, dated and tied to evidence (rival national models). A full version would also mention a counter-point, such as the IGF being made permanent in 2025."},
+      {t:"“The world will split into two blocs by 2035, as the rise of rival national internet models shows.”", why:"This sentence predicts the future. An analytical use would compare the scenario with evidence."},
+      {t:"“Fragmentation is bad, so we must stop it.”", why:"This is a normative claim, and it gives no evidence about any case."},
+      {t:"“Everything is fragmenting everywhere, from internet governance to trade, health and climate.”", why:"This claim covers so much that nobody could test it."}
     ]},
     {id:"e4u13-l5-x8", type:"explain", q:"Explain the difference between effectiveness and legitimacy in global governance. Why do a small club such as the G20 and a universal body such as the UN General Assembly often score differently on them?", size:"3–5 sentences", hint:"Effectiveness is about results. Legitimacy is about whether those affected accept the right to decide.", model:"Effectiveness asks whether governance solves the problem, for example fewer infections or more stable finance. Legitimacy asks whether those affected accept the rule-makers’ right to decide, either because the process is fair and gives them a voice (input) or because the results are good (output). The two can pull apart. A club such as the G20 can move fast, so it often scores well on speed and results but poorly on voice, because most states have no seat. A universal body gives every member a voice but is slow. Many reforms try to raise one without losing the other.", points:["Defines effectiveness as solving the problem", "Defines legitimacy as acceptance of the right to decide", "Separates input legitimacy (fair process, voice) from output legitimacy (results)", "Explains why a club is fast but excludes most states", "Explains why a universal body gives voice but is slow"]}
    ],
@@ -813,65 +813,65 @@ ICA.addUnit({
   checkpoint:["e4u13-q02","e4u13-q06","e4u13-q11","e4u13-q14","e4u13-q17","e4u13-q21","e4u13-q24","e4u13-q29","e4u13-q31","e4u13-q35","e4u13-q39","e4u13-q43"],
   cpBank:[
    {id:"e4u13-cp01", lesson:"e4u13-l1", level:1, q:"A region becomes deeply tied into global supply chains. At the same time, parties campaigning on local identity and autonomy grow stronger there. Which of Rosenau’s terms names this double movement?", options:[
-     {t:"A sphere of authority", why:"That is any actor whose rules people accept in an area. It does not describe integration and fragmentation happening together."},
-     {t:"Fragmegration", ok:true, why:"Yes. Rosenau’s word for globalization integrating and fragmenting the world at the same time."},
-     {t:"A disaggregated state", why:"That is Slaughter’s idea. Regulators, judges and legislators deal directly with counterparts abroad."},
-     {t:"Governance without government", why:"That describes rule-making without a central authority. It does not describe the pull between integration and fragmentation."}]},
+     {t:"A sphere of authority", why:"A sphere of authority is any actor whose rules people accept in an area. The term doesn’t describe integration and fragmentation happening together."},
+     {t:"Fragmegration", ok:true, why:"Rosenau invented this word because globalization can integrate and fragment the world at the same time."},
+     {t:"A disaggregated state", why:"The disaggregated state is Slaughter’s idea. In it, regulators, judges and legislators deal directly with their counterparts abroad."},
+     {t:"Governance without government", why:"This term describes rule-making without a central authority. It doesn’t describe the pull between integration and fragmentation."}]},
    {id:"e4u13-cp02", lesson:"e4u13-l1", level:2, q:"Kai writes: “A private board wrote this accounting standard, so states play no part.” Yet his country’s law requires listed firms to use it. Which caution applies?", options:[
-     {t:"Private standards are not real rules, so the board has no authority at all", why:"The lesson rejects this: many private standards are followed worldwide and written into law."},
-     {t:"Market authority rests on expertise alone, so the law here is beside the point", why:"Expertise is one source of market authority, but here the law is part of why firms follow the standard. States often allow or require private rules."},
-     {t:"Private authority often exists because states allow or require it", ok:true, why:"Right. When a regulator writes a standard into law, the state is part of why the private rule is followed."},
-     {t:"Private authority always replaces state authority, as Strange showed", why:"Strange argued that markets were taking over some state functions, but the lesson says states remain central and often work through private actors."}]},
+     {t:"Private standards are not real rules, so the board has no authority at all", why:"The lesson rejects this view. Many private standards are followed worldwide and written into law."},
+     {t:"Market authority rests on expertise alone, so the law here is beside the point", why:"Expertise is one source of market authority, but in this case the law is part of why firms follow the standard. States often allow or require private rules."},
+     {t:"Private authority often exists because states allow or require it", ok:true, why:"When a regulator writes a standard into law, firms follow the private rule partly because the state requires it."},
+     {t:"Private authority always replaces state authority, as Strange showed", why:"Strange argued that markets were taking over some state functions. But the lesson says that states remain central and often work through private actors."}]},
    {id:"e4u13-cp03", lesson:"e4u13-l2", level:1, q:"Suppose most emissions of an industrial gas come from eight countries. A diplomat proposes talks among just those eight, instead of all UN members. Whose idea is she applying?", options:[
-     {t:"Ruggie’s multilateralism: cooperation on general principles applied to all members alike", why:"Ruggie described principled cooperation among all members. He did not describe a deliberately small group."},
-     {t:"Rosenau’s sphere of authority", why:"That concept describes whose rules people accept, not how many states to invite to talks."},
-     {t:"Haas’s epistemic community", why:"An epistemic community is a network of experts, not a choice about which states to include."},
-     {t:"Naím’s minilateralism: the smallest number of countries with the largest impact", ok:true, why:"Yes. Naím’s “magic number” brings together just the states needed to make a real difference to the problem."}]},
+     {t:"Ruggie’s multilateralism: cooperation on general principles applied to all members alike", why:"Ruggie described cooperation among all members, based on shared principles. He wasn’t describing a group that’s kept small on purpose."},
+     {t:"Rosenau’s sphere of authority", why:"A sphere of authority is about whose rules people accept. It doesn’t say how many states to invite to talks."},
+     {t:"Haas’s epistemic community", why:"An epistemic community is a network of experts. The diplomat is choosing which states to include."},
+     {t:"Naím’s minilateralism: the smallest number of countries with the largest impact", ok:true, why:"Naím’s “magic number” brings together only the states that are needed to make a real difference to the problem."}]},
    {id:"e4u13-cp04", lesson:"e4u13-l2", level:2, q:"An informal group of twelve states agrees a new rule for shipping finance in one weekend. It has no treaty and publishes no records, and most of the world’s states had no seat. Which two critiques of club governance fit best?", options:[
-     {t:"Exclusion and weak accountability", ok:true, why:"Right. Most states had no seat (exclusion), and with no treaty or records it is hard to hold the group to account."},
-     {t:"Speed and like-mindedness", why:"These are strengths that supporters claim for clubs, not critiques."},
-     {t:"Fragmentation of rules and forum shopping", why:"These need rival clubs or overlapping rules. The scenario describes only one group."},
-     {t:"Gridlock and veto power", why:"Gridlock is a diagnosis of universal bodies stalling; this club acted quickly."}]},
+     {t:"Exclusion and weak accountability", ok:true, why:"Most states had no seat, so they were excluded. And without a treaty or records, it’s hard to hold the group to account."},
+     {t:"Speed and like-mindedness", why:"Supporters of clubs praise these two things as strengths, so they aren’t critiques."},
+     {t:"Fragmentation of rules and forum shopping", why:"These problems need rival clubs or overlapping rules, and the scenario describes only one group."},
+     {t:"Gridlock and veto power", why:"Gridlock describes universal bodies that stall, but this club acted quickly."}]},
    {id:"e4u13-cp05", lesson:"e4u13-l2", level:3, q:"During a crisis, a small club of large economies acts within days, and its measures clearly calm markets. Most affected states had no voice. Using the unit’s yardsticks, how is this best described?", options:[
-     {t:"Strong input legitimacy, weak output legitimacy", why:"This reverses the terms. Input legitimacy comes from fair procedure and voice, which were missing here."},
-     {t:"Neither effective nor legitimate, because small clubs cannot solve global problems", why:"The scenario says the measures worked, so the club was effective. Clubs are often credited with speed in crises."},
-     {t:"Effective with output legitimacy, but weak input legitimacy from lack of voice", ok:true, why:"Yes. Clubs often score well on speed and results and poorly on voice: they trade legitimacy for speed."},
-     {t:"Fully legitimate, because legitimacy depends only on results", why:"Legitimacy can also rest on procedure and voice (input), and many disagreements are about which yardstick should count most."}]},
+     {t:"Strong input legitimacy, weak output legitimacy", why:"This answer swaps the two terms. Input legitimacy comes from fair procedure and voice, and both were missing here."},
+     {t:"Neither effective nor legitimate, because small clubs cannot solve global problems", why:"The scenario says that the measures worked, so the club was effective. Clubs are often credited with acting fast in crises."},
+     {t:"Effective with output legitimacy, but weak input legitimacy from lack of voice", ok:true, why:"Clubs often do well on speed and results and badly on voice, so they give up some legitimacy to act fast."},
+     {t:"Fully legitimate, because legitimacy depends only on results", why:"Legitimacy can also rest on procedure and voice (input). Many disagreements are about which yardstick should count most."}]},
    {id:"e4u13-cp06", lesson:"e4u13-l3", level:2, q:"Amendments to the International Health Regulations are adopted. Country X takes no action at home and does not reject them before the deadline. What follows?", options:[
-     {t:"X is not bound, because international rules bind only the states that ratify them", why:"That is true of a normal treaty, but the IHR work differently: amendments bind parties unless they reject them in time."},
-     {t:"X is bound, because IHR amendments bind parties unless they reject them in time", ok:true, why:"Right. Parties that rejected the 2024 amendments in time stayed under the earlier version; the others became bound."},
-     {t:"X is bound only once the WHO sends inspectors to check", why:"The WHO cannot enter a country or enforce reports. Being bound is a legal question, not an inspection."},
-     {t:"X has left the WHO, because silence counts as withdrawal", why:"Nothing in the IHR treats silence as withdrawal. Silence means the amendments apply."}]},
+     {t:"X is not bound, because international rules bind only the states that ratify them", why:"A normal treaty works like that, but the IHR are different. Their amendments bind parties unless they reject them in time."},
+     {t:"X is bound, because IHR amendments bind parties unless they reject them in time", ok:true, why:"Parties that rejected the 2024 amendments in time stayed under the earlier version, and the others became bound."},
+     {t:"X is bound only once the WHO sends inspectors to check", why:"The WHO can’t enter a country or enforce reports. Whether X is bound is a legal question, and it doesn’t depend on an inspection."},
+     {t:"X has left the WHO, because silence counts as withdrawal", why:"The IHR don’t treat silence as leaving the WHO. If X stays silent, the amendments apply to it."}]},
    {id:"e4u13-cp07", lesson:"e4u13-l3", level:3, q:"A large private foundation offers a poor country money only for one disease program, and its staff sit on the board that sets priorities. Which two concerns from Lessons 1 and 3 apply most?", options:[
-     {t:"Vaccine nationalism by rich states, and the risk of a splinternet of national networks", why:"Vaccine nationalism is about rich governments securing doses first; the splinternet is about national internets. Neither fits."},
-     {t:"Securitization of health, and the WHO’s emergency alert levels", why:"Nothing in the scenario frames health as a security threat or involves a WHO emergency declaration."},
-     {t:"Gridlock in universal bodies, and the commitment problem in bargaining", why:"Gridlock describes stalled universal bodies; the commitment problem belongs to civil-war bargaining. Neither fits a donor’s choices."},
-     {t:"Vertical funding can weaken health systems, and the foundation answers to no voters", ok:true, why:"Yes. Critics say vertical programs draw money from clinics and nurses, and ask who holds private rule-makers, including foundations, to account."}]},
+     {t:"Vaccine nationalism by rich states, and the risk of a splinternet of national networks", why:"Vaccine nationalism is about rich governments getting doses first, and the splinternet is about separate national internets. Neither one fits this foundation."},
+     {t:"Securitization of health, and the WHO’s emergency alert levels", why:"The scenario doesn’t present health as a security threat, and the WHO hasn’t declared an emergency."},
+     {t:"Gridlock in universal bodies, and the commitment problem in bargaining", why:"Gridlock describes universal bodies that stall, and the commitment problem belongs to bargaining in civil wars. Neither one fits a donor’s choices."},
+     {t:"Vertical funding can weaken health systems, and the foundation answers to no voters", ok:true, why:"Critics say that vertical programs draw money away from clinics and nurses. They also ask who holds private rule-makers, including foundations, to account."}]},
    {id:"e4u13-cp08", lesson:"e4u13-l4", level:1, q:"A regulator says of a new brain-implant technology: “Today we could easily change its design, but we don’t know its effects. In fifteen years we will know, but it will be everywhere.” What is this?", options:[
-     {t:"The Collingridge dilemma", ok:true, why:"Right. Early on a technology is easy to change but its effects are unknown; once effects are clear, it is entrenched."},
-     {t:"The dual-use problem of technology", why:"Dual use means the same technology serves civilian and military ends. The regulator is talking about timing."},
-     {t:"The Brussels effect", why:"That is how EU rules spread through global markets, not a dilemma about when to regulate."},
-     {t:"The splinternet", why:"That is the fear of the internet breaking into national networks."}]},
+     {t:"The Collingridge dilemma", ok:true, why:"A new technology is easy to change, but nobody knows its effects yet. Once the effects are clear, the technology is so widespread that it’s hard to change."},
+     {t:"The dual-use problem of technology", why:"Dual use means that the same technology can serve civilian and military ends. The regulator is talking about timing."},
+     {t:"The Brussels effect", why:"The Brussels effect is about EU rules spreading through global markets. It says nothing about when to regulate."},
+     {t:"The splinternet", why:"The splinternet is the fear that the internet will break up into national networks."}]},
    {id:"e4u13-cp09", lesson:"e4u13-l4", level:2, q:"A diplomat from a small Pacific state wants to take part directly in UN talks on how states should behave in cyberspace. Which format in the lesson was open to all UN members?", options:[
      {t:"The Group of Governmental Experts (GGE)", why:"The GGE was a small group of selected experts, so most states had no seat."},
-     {t:"The Budapest Convention", why:"That is a Council of Europe treaty on cybercrime, not a UN forum on state behavior."},
-     {t:"The Open-ended Working Group (OEWG)", ok:true, why:"Yes. From 2019 the OEWG, proposed by Russia, was open to all UN members and ran alongside a GGE."},
-     {t:"The Internet Engineering Task Force (IETF)", why:"The IETF writes technical protocols. It does not negotiate norms for state behavior."}]},
+     {t:"The Budapest Convention", why:"The Budapest Convention is a Council of Europe treaty on cybercrime. It isn’t a UN forum on how states should behave."},
+     {t:"The Open-ended Working Group (OEWG)", ok:true, why:"The OEWG was proposed by Russia and open to all UN members. It ran alongside a GGE from 2019."},
+     {t:"The Internet Engineering Task Force (IETF)", why:"The IETF writes technical protocols. It doesn’t negotiate norms for how states behave."}]},
    {id:"e4u13-cp10", lesson:"e4u13-l4", level:3, q:"A technical standards body says it is open to “anyone”. Its meetings are held in costly cities, in English, and most participants work for large firms in rich countries. Which critique fits best?", options:[
-     {t:"The Collingridge dilemma: the body acts too early to know the effects", why:"Nothing in the scenario is about timing. The problem is who can take part."},
-     {t:"Openness on paper can exclude: “stakeholders” are often Northern firms and experts", ok:true, why:"Right. This is the Global South critique of multistakeholderism, and it echoes Lesson 1’s question of voice for those affected by private rules."},
-     {t:"The sovereignty model’s claim that intergovernmental bodies are less equal than open ones", why:"This reverses the sovereignty model, which claims bodies such as the ITU are more equal."},
-     {t:"Illicit authority: the firms rule through coercion outside the law", why:"Illicit authority means organized crime or mercenaries. Firms setting standards hold market authority."}]},
+     {t:"The Collingridge dilemma: the body acts too early to know the effects", why:"The scenario says nothing about timing. The problem is who can take part."},
+     {t:"Openness on paper can exclude: “stakeholders” are often Northern firms and experts", ok:true, why:"This is the Global South critique of multistakeholderism. It connects with a question from Lesson 1: do the people affected by private rules have a voice?"},
+     {t:"The sovereignty model’s claim that intergovernmental bodies are less equal than open ones", why:"The sovereignty model claims the opposite: bodies such as the ITU are more equal."},
+     {t:"Illicit authority: the firms rule through coercion outside the law", why:"Illicit authority means groups such as organized crime or mercenaries. Firms that set standards hold market authority."}]},
    {id:"e4u13-cp11", lesson:"e4u13-l5", level:2, q:"A practice paragraph: “**Claim:** In 2023–24 a club of ten states cut plastic waste exports. **Mechanism:** leaders agreed fast without a universal body. **Evidence:** two summit declarations and a new working group.” What is the main weakness?", options:[
-     {t:"The mechanism is impossible, because small clubs never act faster than universal bodies", why:"Speed is the main strength claimed for clubs, so the mechanism is plausible."},
-     {t:"The claim has no date or scope", why:"It names an actor, an issue and the years 2023–24, so the claim is dated and scoped."},
-     {t:"Clubs cannot be studied with evidence at all", why:"They can: compliance studies, such as the G7 Research Group’s reports, track whether commitments were kept."},
-     {t:"The evidence is only outputs; it needs outcomes such as data on actual waste exports", ok:true, why:"Yes. Declarations and new bodies are outputs. To show exports fell, the writer needs evidence of changed behavior."}]},
+     {t:"The mechanism is impossible, because small clubs never act faster than universal bodies", why:"Supporters mainly praise clubs for their speed, so this mechanism is plausible."},
+     {t:"The claim has no date or scope", why:"The claim names an actor, an issue and the years 2023–24, so it has a date and a scope."},
+     {t:"Clubs cannot be studied with evidence at all", why:"Clubs can be studied with evidence. Compliance studies, such as the G7 Research Group’s reports, track whether members kept their commitments."},
+     {t:"The evidence is only outputs; it needs outcomes such as data on actual waste exports", ok:true, why:"Declarations and new working groups are outputs. To show that exports fell, the writer needs evidence that the states changed their behavior."}]},
    {id:"e4u13-cp12", lesson:"e4u13-l5", level:3, q:"As an international court gains power to make rulings that directly affect citizens, protests and national pushback against it grow. Which diagnosis explains this pattern best?", options:[
-     {t:"Hale, Held and Young’s *Gridlock*: power is spread more widely and problems are harder", why:"Gridlock explains why new cooperation stalls. The scenario is about pushback against an institution that already has authority."},
-     {t:"Stuenkel’s *Post-Western World*: emerging powers build parallel institutions", why:"Stuenkel describes new, mostly complementary bodies. No new institution appears in this scenario."},
-     {t:"Zürn: real authority creates legitimacy problems and invites contestation", ok:true, why:"Right. Zürn argues that as institutions exercise authority, states and publics challenge their legitimacy."},
-     {t:"Contested multilateralism: states move to a rival institution", why:"Morse and Keohane describe shifting to or creating another forum. Here the reaction is protest against the court itself."}]}
+     {t:"Hale, Held and Young’s *Gridlock*: power is spread more widely and problems are harder", why:"*Gridlock* explains why new cooperation stalls. This scenario is about pushback against an institution that already has authority."},
+     {t:"Stuenkel’s *Post-Western World*: emerging powers build parallel institutions", why:"Stuenkel describes new bodies that mostly complement the old ones, and there’s no new institution in this scenario."},
+     {t:"Zürn: real authority creates legitimacy problems and invites contestation", ok:true, why:"Zürn argues that when institutions use their authority, states and publics start to challenge their legitimacy."},
+     {t:"Contested multilateralism: states move to a rival institution", why:"Morse and Keohane describe states that move to another forum or create one. Here people are protesting against the court itself."}]}
   ],
   codex:[
    {id:"global-governance-concept", title:"Global governance: the concept and its critics", aka:["governance without government","global governance"], tags:["global governance","theory","international organizations"],
@@ -1308,237 +1308,237 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u13-q01", lesson:"e4u13-l1", level:1, q:"What distinction did Rosenau draw between government and governance?", options:[
-     {t:"Government rests on authority; governance on shared goals", ok:true, why:"Right. Government rests on formal authority and police powers; governance on shared goals that need not be backed by force. This is the core distinction of *Governance without Government* (1992)."},
+     {t:"Government rests on authority; governance on shared goals", ok:true, why:"Government rests on formal authority and police powers. Governance rests on shared goals and doesn’t need force behind it. This is the core distinction of *Governance without Government* (1992)."},
      {t:"Government is national, and governance is always global in scope", why:"Rosenau saw governance at every level, from families to IOs."},
-     {t:"Governance means the same as world government", why:"The point is the opposite: rule without a world government."},
-     {t:"Government is private and governance is public", why:"Governments are public; governance can be public, private or mixed."}]},
+     {t:"Governance means the same as world government", why:"Rosenau meant nearly the opposite: there can be rule without a world government."},
+     {t:"Government is private and governance is public", why:"Governments are public, while governance can be public, private or mixed."}]},
    {id:"e4u13-q02", lesson:"e4u13-l1", level:2, q:"A paper says: “Fisheries rules now come from treaties, private eco-labels and retailers.” Then: “The world therefore needs more global governance.” What has the author done?", options:[
-     {t:"Shifted from a descriptive use of the term to a normative one without saying so", ok:true, why:"Right. As Dingwerth and Pattberg warn, describing governance and calling for more of it are different uses: say which one you mean."},
-     {t:"Made two analytical claims", why:"The second sentence is a claim about what ought to be done, not about how to study the issue."},
-     {t:"Used the term correctly in a single sense throughout", why:"The meaning changes between the sentences."},
-     {t:"Proved that eco-labels work", why:"Nothing in either sentence tests effectiveness."}]},
+     {t:"Shifted from a descriptive use of the term to a normative one without saying so", ok:true, why:"The first sentence describes governance, and the second calls for more of it. Dingwerth and Pattberg warn that these are different uses, so say which one you mean."},
+     {t:"Made two analytical claims", why:"The second sentence says what ought to be done. It doesn’t say how to study the issue."},
+     {t:"Used the term correctly in a single sense throughout", why:"The meaning of the term changes between the two sentences."},
+     {t:"Proved that eco-labels work", why:"Neither sentence tests whether eco-labels work."}]},
    {id:"e4u13-q03", lesson:"e4u13-l1", level:1, q:"Which co-chairs led the Commission on Global Governance, which published *Our Global Neighbourhood* (1995)?", options:[
-     {t:"Ingvar Carlsson and Shridath Ramphal", ok:true, why:"Correct: a former Swedish prime minister and a former Commonwealth Secretary-General from Guyana."},
-     {t:"James Rosenau and Ernst-Otto Czempiel", why:"They edited *Governance without Government* (1992), an academic volume."},
-     {t:"Helen Clark and Ellen Johnson Sirleaf", why:"They co-chaired the Independent Panel on pandemic preparedness (2020–21)."},
-     {t:"Robert Keohane and Joseph Nye", why:"They wrote *Power and Interdependence* (1977)."}]},
+     {t:"Ingvar Carlsson and Shridath Ramphal", ok:true, why:"Carlsson was a former prime minister of Sweden. Ramphal, from Guyana, was a former Commonwealth Secretary-General."},
+     {t:"James Rosenau and Ernst-Otto Czempiel", why:"Rosenau and Czempiel edited *Governance without Government* (1992), which is an academic volume."},
+     {t:"Helen Clark and Ellen Johnson Sirleaf", why:"Clark and Johnson Sirleaf co-chaired the Independent Panel on pandemic preparedness (2020–21)."},
+     {t:"Robert Keohane and Joseph Nye", why:"Keohane and Nye wrote *Power and Interdependence* (1977)."}]},
    {id:"e4u13-q04", lesson:"e4u13-l1", level:2, q:"A credit rating agency’s downgrade makes it costlier for a government to borrow. In Hall and Biersteker’s terms, what kind of authority is this?", options:[
-     {t:"Market authority", ok:true, why:"Right. It rests on claimed expertise and a central place in financial markets."},
+     {t:"Market authority", ok:true, why:"The agency’s influence rests on its claimed expertise and its central place in financial markets."},
      {t:"Moral authority", why:"Moral authority rests on principles and reputation, as with NGOs."},
-     {t:"Illicit authority", why:"Illicit authority rests on coercion outside the law."},
-     {t:"Government authority", why:"The agency is private; its influence comes through markets."}]},
+     {t:"Illicit authority", why:"Illicit authority rests on coercion outside the law, and the agency doesn’t use any."},
+     {t:"Government authority", why:"The agency is a private company, and its influence comes through markets."}]},
    {id:"e4u13-q05", lesson:"e4u13-l1", level:3, q:"Fatima studies a network of data protection regulators that writes common guidance later applied in many countries. Which question goes to the heart of the main critique of such networks?", options:[
-     {t:"Can the people affected hold them to account?", ok:true, why:"Right. Who can see their decisions, and who can hold them to account? The accountability critique (Alston and others) is the main objection to government networks."},
-     {t:"Are the regulators real experts in data protection?", why:"Expertise is usually their strength, not the core critique."},
-     {t:"Do they meet in person or online?", why:"The format of meetings does not touch the main debate."},
-     {t:"Are they part of the UN?", why:"Government networks are usually outside formal IOs; that is part of what makes accountability hard, but the question itself misses the point."}]},
+     {t:"Can the people affected hold them to account?", ok:true, why:"Who can see the network’s decisions, and who can hold its members to account? Alston and others raise this accountability critique, which is the main objection to government networks."},
+     {t:"Are the regulators real experts in data protection?", why:"Regulators usually have plenty of expertise. It’s a strength of these networks, so the core critique is about something else."},
+     {t:"Do they meet in person or online?", why:"The main debate isn’t about how the regulators meet."},
+     {t:"Are they part of the UN?", why:"Government networks are usually outside formal IOs, and this is part of what makes accountability hard. But asking about the UN doesn’t get to the main critique."}]},
    {id:"e4u13-q06", lesson:"e4u13-l1", level:2, q:"Which is the best example of an epistemic community?", options:[
-     {t:"Atmospheric scientists whose shared findings shaped the ozone treaties", ok:true, why:"Right. Haas defined epistemic communities as expert networks with an authoritative claim to policy-relevant knowledge."},
-     {t:"A group of foreign ministers at a summit", why:"Ministers are political decision-makers, not an expert network."},
-     {t:"A trade union striking for higher wages", why:"A union pursues members’ interests; it is not defined by shared expertise."},
-     {t:"A smuggling network", why:"That would be illicit authority, not expertise."}]},
+     {t:"Atmospheric scientists whose shared findings shaped the ozone treaties", ok:true, why:"Haas defined epistemic communities as networks of experts with an authoritative claim to knowledge that matters for policy."},
+     {t:"A group of foreign ministers at a summit", why:"Foreign ministers make political decisions. They aren’t a network of experts."},
+     {t:"A trade union striking for higher wages", why:"A trade union works for its members’ interests. Shared expertise isn’t what defines it."},
+     {t:"A smuggling network", why:"A smuggling network has illicit authority. It isn’t known for its expertise."}]},
    {id:"e4u13-q07", lesson:"e4u13-l1", level:1, q:"What did Weiss argue in his 2000 article on governance?", options:[
-     {t:"That the term had become so elastic it explained little", ok:true, why:"Right: so elastic that it risked explaining little and hiding power. He also criticized “good governance” as a donor program in neutral dress."},
-     {t:"That world government already exists", why:"He asked why scholars stopped discussing world government; he did not claim it exists."},
-     {t:"That states no longer matter", why:"Weiss, a UN scholar, never argued that."},
-     {t:"That private authority is always illegitimate in world politics", why:"That is not his argument; his critique is about the concept’s vagueness and politics."}]},
+     {t:"That the term had become so elastic it explained little", ok:true, why:"Weiss thought the term had been stretched so far that it risked explaining little and hiding power. He also criticized “good governance” as a donor program that was made to look neutral."},
+     {t:"That world government already exists", why:"Weiss asked why scholars had stopped discussing world government. He didn’t claim that it exists."},
+     {t:"That states no longer matter", why:"Weiss is a UN scholar, and he never argued that states no longer matter."},
+     {t:"That private authority is always illegitimate in world politics", why:"Weiss didn’t argue this. He criticized the concept of governance for being vague, and he questioned its politics."}]},
    {id:"e4u13-q08", lesson:"e4u13-l1", level:3, q:"Kenji writes: “Because private standards cover timber and seafood, states have lost control of trade.” Which reply would a realist such as Drezner give?", options:[
-     {t:"Great powers still set the important regulatory outcomes", ok:true, why:"Right. Private rules matter mostly where strong states agree or don’t care. Drezner’s *All Politics Is Global* (2007) makes this argument."},
-     {t:"Private standards are a form of Western cultural imperialism", why:"That is closer to a critical argument, not Drezner’s realist one."},
-     {t:"Private standards are illegal", why:"They are lawful; the question is how much they matter."},
-     {t:"Only the UN can make trade rules", why:"Trade rules come mainly from the WTO and trade agreements, and the realist point is about state power, not the UN."}]},
+     {t:"Great powers still set the important regulatory outcomes", ok:true, why:"A realist would say that private rules matter mostly where strong states agree with them or don’t care. Drezner makes this argument in *All Politics Is Global* (2007)."},
+     {t:"Private standards are a form of Western cultural imperialism", why:"This is closer to a critical argument than to Drezner’s realist one."},
+     {t:"Private standards are illegal", why:"Private standards are legal. The debate is about how much they matter."},
+     {t:"Only the UN can make trade rules", why:"Trade rules come mainly from the WTO and trade agreements. Besides, the realist point is about state power, and the UN isn’t part of it."}]},
    {id:"e4u13-q09", lesson:"e4u13-l1", level:2, q:"Eight Pacific Island states sell fishing days to foreign fleets through a joint scheme. What does this case show about global governance?", options:[
-     {t:"Small states can jointly govern a resource", ok:true, why:"Right: through a sub-regional arrangement, alongside a regional commission and private labels. The Parties to the Nauru Agreement’s Vessel Day Scheme is one of several overlapping layers."},
-     {t:"Only great powers can make binding fisheries rules", why:"The case shows small states shaping the rules."},
-     {t:"The UN directly sets all fishing quotas", why:"Quotas in this region come from a regional commission and national and sub-regional schemes."},
-     {t:"Private eco-labels have replaced states as the main rule-makers", why:"Labels add a layer; states still license and limit fishing."}]},
+     {t:"Small states can jointly govern a resource", ok:true, why:"The eight states work together in a sub-regional arrangement, alongside a regional commission and private labels. Their scheme, the Vessel Day Scheme of the Parties to the Nauru Agreement, is one of several overlapping layers."},
+     {t:"Only great powers can make binding fisheries rules", why:"In this case, small states are shaping the rules."},
+     {t:"The UN directly sets all fishing quotas", why:"Quotas in this region come from a regional commission and from national and sub-regional schemes."},
+     {t:"Private eco-labels have replaced states as the main rule-makers", why:"Eco-labels add another layer, but states still license and limit fishing."}]},
 
    /* ---- Lesson 2 ---- */
    {id:"e4u13-q10", lesson:"e4u13-l2", level:1, q:"When did G20 leaders first hold a summit?", options:[
-     {t:"November 2008, in Washington", ok:true, why:"Right, during the global financial crisis."},
-     {t:"1975, at Rambouillet", why:"That was the first G7-style summit."},
-     {t:"1999, in Berlin", why:"1999 is when G20 finance ministers and central bankers began meeting."},
-     {t:"2009, in Yekaterinburg", why:"That was the first BRIC summit."}]},
+     {t:"November 2008, in Washington", ok:true, why:"The leaders met in Washington during the global financial crisis."},
+     {t:"1975, at Rambouillet", why:"The Rambouillet meeting in 1975 was the first G7-style summit."},
+     {t:"1999, in Berlin", why:"In 1999, the G20 finance ministers and central bankers began meeting. The leaders weren’t there yet."},
+     {t:"2009, in Yekaterinburg", why:"The Yekaterinburg meeting in 2009 was the first BRIC summit."}]},
    {id:"e4u13-q11", lesson:"e4u13-l2", level:2, q:"Which feature do the G7, the G20 and BRICS share?", options:[
-     {t:"No founding treaty or permanent secretariat", ok:true, why:"Right; a rotating presidency or chair runs each year. That is what makes them clubs rather than formal organizations."},
-     {t:"Binding majority voting among their members", why:"They work by consensus; their decisions are political, not legally binding."},
-     {t:"Identical membership", why:"Their memberships differ widely."},
-     {t:"Headquarters in Geneva", why:"None has a headquarters."}]},
+     {t:"No founding treaty or permanent secretariat", ok:true, why:"A rotating presidency or chair runs each group for a year. This is why they count as clubs and not as formal organizations."},
+     {t:"Binding majority voting among their members", why:"These groups work by consensus, and their decisions are political. They aren’t legally binding."},
+     {t:"Identical membership", why:"The three groups have very different members."},
+     {t:"Headquarters in Geneva", why:"None of the three groups has a headquarters."}]},
    {id:"e4u13-q12", lesson:"e4u13-l2", level:1, q:"Which countries joined BRICS as full members from January 2024?", options:[
-     {t:"Egypt, Ethiopia, Iran and the United Arab Emirates", ok:true, why:"Right. Argentina declined its invitation, and Saudi Arabia’s status has been ambiguous; Indonesia joined in 2025."},
-     {t:"Argentina, Mexico, Nigeria and Indonesia", why:"Argentina declined. Mexico and Nigeria did not join as members (Nigeria became a partner). Indonesia joined in 2025."},
-     {t:"Japan, South Korea, Australia and India", why:"India is a founding member; the others are not members."},
-     {t:"Türkiye, Pakistan, Thailand and Vietnam", why:"None joined as full members in 2024; Thailand and Vietnam later became partners."}]},
+     {t:"Egypt, Ethiopia, Iran and the United Arab Emirates", ok:true, why:"Argentina turned down its invitation, and Saudi Arabia’s status has been ambiguous. Indonesia joined later, in 2025."},
+     {t:"Argentina, Mexico, Nigeria and Indonesia", why:"Argentina declined, and Mexico and Nigeria didn’t join as members (Nigeria became a partner). Indonesia joined in 2025."},
+     {t:"Japan, South Korea, Australia and India", why:"India is a founding member of BRICS, and the other three aren’t members."},
+     {t:"Türkiye, Pakistan, Thailand and Vietnam", why:"None of these four joined as full members in 2024. Thailand and Vietnam became partners later."}]},
    {id:"e4u13-q13", lesson:"e4u13-l2", level:3, q:"Priya writes that BRICS is “a united anti-Western bloc”. How should a neutral seminar paper treat this?", options:[
-     {t:"As one contested view, attributed and set beside counter-views", ok:true, why:"Right: attributed to those who hold it, beside members’ own description and scholars who stress internal divisions. Contested characterizations need attribution and counter-views."},
-     {t:"As an established fact, since BRICS members often criticize the West", why:"Members reject it and many scholars doubt it; it cannot be stated as fact."},
-     {t:"As obviously false propaganda", why:"Dismissing a view without evidence is also one-sided."},
-     {t:"By leaving BRICS out of the paper", why:"Avoidance is not neutrality; describe the debate."}]},
+     {t:"As one contested view, attributed and set beside counter-views", ok:true, why:"Priya should say who holds this view. Beside it, she can put the members’ own description and the scholars who stress internal divisions. A contested label always needs a source and counter-views."},
+     {t:"As an established fact, since BRICS members often criticize the West", why:"BRICS members reject this label and many scholars doubt it, so Priya can’t state it as fact."},
+     {t:"As obviously false propaganda", why:"If you dismiss a view without evidence, you’re being one-sided too."},
+     {t:"By leaving BRICS out of the paper", why:"Leaving a topic out doesn’t make a paper neutral. Priya should describe the debate."}]},
    {id:"e4u13-q14", lesson:"e4u13-l2", level:2, q:"Why did the G20 become more prominent than the G7 after 2008?", options:[
-     {t:"The crisis needed large emerging economies at the table", ok:true, why:"Right: a crisis in the world economy needed economies such as China, India and Brazil. Leaders then named the G20 the “premier forum” for economic cooperation in 2009."},
-     {t:"The G7 was dissolved in 2008", why:"The G7 continues to meet every year."},
-     {t:"The UN Security Council created the G20 to replace the G7", why:"The G20 was created by its members, not by the UN."},
-     {t:"The G20 has a larger secretariat", why:"It has no secretariat at all."}]},
+     {t:"The crisis needed large emerging economies at the table", ok:true, why:"The crisis hit the whole world economy, so economies such as China, India and Brazil had to be involved. In 2009, leaders named the G20 the “premier forum” for economic cooperation."},
+     {t:"The G7 was dissolved in 2008", why:"The G7 still exists and meets every year."},
+     {t:"The UN Security Council created the G20 to replace the G7", why:"The G20’s own members created it. The UN had no part in that."},
+     {t:"The G20 has a larger secretariat", why:"The G20 has no secretariat at all."}]},
    {id:"e4u13-q15", lesson:"e4u13-l2", level:1, q:"What is a sherpa in summit diplomacy?", options:[
-     {t:"A leader’s personal negotiator before a summit", ok:true, why:"Right: a personal representative negotiates the summit agenda and declaration in advance, so leaders can agree quickly."},
-     {t:"The head of the G20 secretariat", why:"There is no G20 secretariat."},
-     {t:"A mountain guide hired for summits", why:"The term is borrowed from mountaineering, but here it means a diplomat."},
-     {t:"A journalist given special access to cover the summit talks", why:"Sherpas are officials, not journalists."}]},
+     {t:"A leader’s personal negotiator before a summit", ok:true, why:"A sherpa represents the leader and negotiates the agenda and declaration in advance, so the leaders can agree quickly at the summit."},
+     {t:"The head of the G20 secretariat", why:"The G20 has no secretariat, so nobody can be its head."},
+     {t:"A mountain guide hired for summits", why:"The word is borrowed from mountaineering, but in summit diplomacy a sherpa is a diplomat."},
+     {t:"A journalist given special access to cover the summit talks", why:"Sherpas are officials. They don’t report on the talks as journalists."}]},
    {id:"e4u13-q16", lesson:"e4u13-l2", level:3, q:"Small states led by Singapore formed the Global Governance Group to engage the G20. What critique of club governance does this reflect?", options:[
-     {t:"Exclusion: a few decide for all", ok:true, why:"Right. Decisions affecting all are prepared by a few, so outsiders seek channels for voice. The 3G pressed the G20 to consult the wider UN membership."},
-     {t:"Slowness: clubs take too long to decide", why:"Speed is usually their strength."},
-     {t:"Size: clubs have too many members", why:"The critique is the opposite: too few."},
-     {t:"Legalism: club decisions bind all states", why:"Their outputs are political, not legally binding."}]},
+     {t:"Exclusion: a few decide for all", ok:true, why:"A few countries prepare decisions that affect everyone, so the others look for ways to be heard. The Global Governance Group (3G) pressed the G20 to consult the wider UN membership."},
+     {t:"Slowness: clubs take too long to decide", why:"Clubs are usually fast, and supporters see this as their strength."},
+     {t:"Size: clubs have too many members", why:"Critics say the opposite: clubs have too few members."},
+     {t:"Legalism: club decisions bind all states", why:"What clubs decide is political. It isn’t legally binding."}]},
    {id:"e4u13-q17", lesson:"e4u13-l2", level:2, q:"How do the Quad’s four governments describe the grouping, and how has China’s government described it?", options:[
-     {t:"Members call it an informal partnership; China’s government calls it an exclusive grouping", ok:true, why:"Right. The members say it is not an alliance; China’s government has criticized it as an exclusive grouping aimed at containing China. A neutral account attributes both descriptions."},
-     {t:"Both describe it as a formal military alliance with a mutual defense treaty like NATO’s", why:"The Quad has no treaty or mutual defense clause."},
-     {t:"Both describe it as an ASEAN body", why:"It is not part of ASEAN; some ASEAN governments stress ASEAN centrality in response."},
-     {t:"The members call it a trade bloc, and China’s government calls it a development bank for Asia", why:"Neither description fits."}]},
+     {t:"Members call it an informal partnership; China’s government calls it an exclusive grouping", ok:true, why:"The members say the Quad isn’t an alliance. China’s government has criticized it as an exclusive grouping aimed at containing China. A neutral account says who gives each description."},
+     {t:"Both describe it as a formal military alliance with a mutual defense treaty like NATO’s", why:"The Quad has no treaty and no mutual defense clause."},
+     {t:"Both describe it as an ASEAN body", why:"The Quad isn’t part of ASEAN. Some ASEAN governments have responded to it by stressing ASEAN centrality."},
+     {t:"The members call it a trade bloc, and China’s government calls it a development bank for Asia", why:"The Quad is neither a trade bloc nor a development bank, and neither side describes it that way."}]},
    {id:"e4u13-q18", lesson:"e4u13-l2", level:2, q:"After the WTO’s Appellate Body stopped working in December 2019, a group of members including China and the EU set up an interim appeal arrangement. What is this an example of?", options:[
-     {t:"A plurilateral workaround inside the WTO", ok:true, why:"Right: a plurilateral or minilateral workaround inside a larger organization. Willing members created their own mechanism when the universal one was blocked."},
-     {t:"A universal reform adopted by all members of the WTO", why:"Only some members joined it."},
-     {t:"A bilateral trade deal", why:"It involves many members, not two."},
-     {t:"A new UN agency", why:"It is part of the WTO framework, not the UN."}]},
+     {t:"A plurilateral workaround inside the WTO", ok:true, why:"The universal mechanism was blocked, so the members who were willing created their own inside the larger organization. You could call this plurilateral or minilateral."},
+     {t:"A universal reform adopted by all members of the WTO", why:"Only some WTO members joined the arrangement."},
+     {t:"A bilateral trade deal", why:"A bilateral deal has two sides, and this arrangement has many members."},
+     {t:"A new UN agency", why:"The arrangement belongs to the WTO framework. It has nothing to do with the UN."}]},
 
    /* ---- Lesson 3 ---- */
    {id:"e4u13-q19", lesson:"e4u13-l3", level:1, q:"Why could no country sign the WHO Pandemic Agreement as of November 2026?", options:[
-     {t:"It opens for signature only after its PABS annex is adopted", ok:true, why:"Right. Adoption of the annex on pathogen access and benefit sharing is a prerequisite, and talks on the annex were continuing."},
-     {t:"The World Health Assembly rejected it", why:"The Assembly adopted it in May 2025."},
-     {t:"It needs the Security Council’s approval first", why:"WHO treaties do not need Security Council approval."},
-     {t:"It entered into force automatically, so no signatures are needed", why:"It requires signature and 60 ratifications before it can enter into force."}]},
+     {t:"It opens for signature only after its PABS annex is adopted", ok:true, why:"The annex covers pathogen access and benefit sharing. It has to be adopted before countries can sign, and the talks on it were still going on."},
+     {t:"The World Health Assembly rejected it", why:"The Assembly adopted the Agreement in May 2025."},
+     {t:"It needs the Security Council’s approval first", why:"WHO treaties don’t need the Security Council’s approval."},
+     {t:"It entered into force automatically, so no signatures are needed", why:"The Agreement needs signatures and 60 ratifications before it can enter into force."}]},
    {id:"e4u13-q20", lesson:"e4u13-l3", level:2, q:"What would the PABS system exchange?", options:[
-     {t:"Pathogen samples and data for a share of pandemic products", ok:true, why:"Right: rapid sharing of pathogen samples and genetic data, for guaranteed access to part of manufacturers’ pandemic production. Participating firms would give the WHO rapid access to 20% of real-time production."},
-     {t:"Vaccine patents for cash payments from companies to the WHO", why:"PABS is about pathogens and benefits, not selling patents."},
-     {t:"Travel bans for trade concessions", why:"The Agreement does not trade travel bans."},
-     {t:"WHO membership for voting rights", why:"PABS has nothing to do with membership."}]},
+     {t:"Pathogen samples and data for a share of pandemic products", ok:true, why:"Countries would share pathogen samples and genetic data quickly. In return, they’d get guaranteed access to part of what manufacturers produce in a pandemic. Participating firms would give the WHO rapid access to 20% of their real-time production."},
+     {t:"Vaccine patents for cash payments from companies to the WHO", why:"PABS is about sharing pathogens and benefits. It doesn’t involve selling patents."},
+     {t:"Travel bans for trade concessions", why:"The Agreement doesn’t offer travel bans in exchange for anything."},
+     {t:"WHO membership for voting rights", why:"PABS has nothing to do with WHO membership."}]},
    {id:"e4u13-q21", lesson:"e4u13-l3", level:2, q:"A government says its funding to the WHO is mostly earmarked for one disease program. What governance concern does this raise?", options:[
-     {t:"Earmarked voluntary funding lets donors, rather than the WHO’s governing bodies, set priorities", ok:true, why:"Right. That is why members agreed to raise assessed contributions to half of the base budget by 2030–31."},
-     {t:"It is illegal under the WHO Constitution", why:"Earmarked funding is lawful; the concern is control."},
-     {t:"It means the government has left the WHO", why:"Giving earmarked money is a form of participation."},
-     {t:"It doubles the government’s vote in the Assembly", why:"Each member has one vote regardless of funding."}]},
+     {t:"Earmarked voluntary funding lets donors, rather than the WHO’s governing bodies, set priorities", ok:true, why:"Donors’ control over priorities is the reason why members agreed to raise assessed contributions to half of the base budget by 2030–31."},
+     {t:"It is illegal under the WHO Constitution", why:"Earmarked funding is legal. The concern is about control."},
+     {t:"It means the government has left the WHO", why:"A government that gives earmarked money is still taking part in the WHO."},
+     {t:"It doubles the government’s vote in the Assembly", why:"Each member has one vote in the Assembly, no matter how much it pays."}]},
    {id:"e4u13-q22", lesson:"e4u13-l3", level:1, q:"Which change entered into force on September 19, 2025?", options:[
-     {t:"Amendments to the IHR", ok:true, why:"Right: amendments to the International Health Regulations, including a new “pandemic emergency” alert level. Eleven States Parties rejected them."},
-     {t:"The WHO Pandemic Agreement", why:"The Agreement was adopted in 2025 but is not yet open for signature."},
-     {t:"The founding of Gavi", why:"Gavi was founded in 2000."},
-     {t:"The end of COVAX", why:"COVAX closed at the end of 2023."}]},
+     {t:"Amendments to the IHR", ok:true, why:"The amendments to the International Health Regulations include a new “pandemic emergency” alert level. Eleven States Parties rejected them."},
+     {t:"The WHO Pandemic Agreement", why:"The Pandemic Agreement was adopted in 2025, but it isn’t open for signature yet."},
+     {t:"The founding of Gavi", why:"Gavi was founded much earlier, in 2000."},
+     {t:"The end of COVAX", why:"COVAX closed earlier, at the end of 2023."}]},
    {id:"e4u13-q23", lesson:"e4u13-l3", level:3, q:"Lucía argues that COVAX was a total failure. Which response best balances the evidence?", options:[
-     {t:"It delivered nearly 2 billion doses, but late, as richer countries bought first", ok:true, why:"Right. It delivered nearly 2 billion doses to 146 economies. It is estimated to have helped avert at least 2.7 million deaths. But doses arrived late, because richer countries bought first and exports were restricted. The response grants the critique and adds the achievements."},
-     {t:"It met every target on time and reached every country that asked", why:"Inaccurate: supplies fell well behind early plans."},
-     {t:"It delivered no vaccines", why:"Inaccurate: it delivered nearly 2 billion doses."},
-     {t:"Its delays were caused only by the WHO, which ran the whole scheme badly from Geneva", why:"Most accounts point to market and political factors, such as advance purchases and export limits."}]},
+     {t:"It delivered nearly 2 billion doses, but late, as richer countries bought first", ok:true, why:"COVAX brought nearly 2 billion doses to 146 economies and is estimated to have helped avert at least 2.7 million deaths. But the doses arrived late, because richer countries bought first and exports were restricted. This response accepts Lucía’s critique and adds the achievements."},
+     {t:"It met every target on time and reached every country that asked", why:"This is inaccurate, because supplies fell well behind the early plans."},
+     {t:"It delivered no vaccines", why:"This is inaccurate, because COVAX delivered nearly 2 billion doses."},
+     {t:"Its delays were caused only by the WHO, which ran the whole scheme badly from Geneva", why:"Most accounts blame market and political factors, such as advance purchases and export limits."}]},
    {id:"e4u13-q24", lesson:"e4u13-l3", level:2, q:"Which framing best describes an approach focused on stopping outbreaks at their source before they reach other countries?", options:[
-     {t:"Global health security", ok:true, why:"Right. Critics say it can favor surveillance and borders over health systems."},
-     {t:"Global health equity", why:"Equity stresses fair access to care and medicines for all."},
-     {t:"One Health", why:"One Health links human, animal and environmental health; it is not the same as the security framing."},
-     {t:"Vaccine nationalism", why:"That is governments securing vaccines for themselves first."}]},
+     {t:"Global health security", ok:true, why:"Health security aims to stop outbreaks early. Critics say that it can favor surveillance and borders over health systems."},
+     {t:"Global health equity", why:"Health equity is about fair access to care and medicines for everyone."},
+     {t:"One Health", why:"One Health looks at the links between human, animal and environmental health. Stopping outbreaks at their source is a different framing."},
+     {t:"Vaccine nationalism", why:"Vaccine nationalism means that governments get vaccines for their own people first."}]},
    {id:"e4u13-q25", lesson:"e4u13-l3", level:3, q:"A post claims the Pandemic Agreement “lets the WHO force lockdowns”. What does the text say?", options:[
-     {t:"It says the WHO cannot direct national laws or impose lockdowns", ok:true, why:"Right. The sovereignty clause says so explicitly, and also rules out imposed travel bans or vaccine mandates."},
-     {t:"It gives the WHO power to order lockdowns after a pandemic emergency", why:"No such power exists in the Agreement or the IHR."},
-     {t:"It lets the Security Council order lockdowns", why:"The Agreement does not involve the Security Council."},
-     {t:"It is silent on the question", why:"It addresses the question directly."}]},
+     {t:"It says the WHO cannot direct national laws or impose lockdowns", ok:true, why:"The sovereignty clause says this explicitly. It also rules out travel bans or vaccine mandates imposed by the WHO."},
+     {t:"It gives the WHO power to order lockdowns after a pandemic emergency", why:"Neither the Agreement nor the IHR gives the WHO that power."},
+     {t:"It lets the Security Council order lockdowns", why:"The Security Council has no role in the Agreement."},
+     {t:"It is silent on the question", why:"The Agreement does talk about this question directly."}]},
    {id:"e4u13-q26", lesson:"e4u13-l3", level:1, q:"What is Gavi?", options:[
-     {t:"A vaccine partnership for poorer countries", ok:true, why:"Right: a public–private partnership founded in 2000 that helps lower-income countries buy and deliver vaccines. It co-led COVAX."},
-     {t:"A WHO department that buys vaccines", why:"Gavi is a separate partnership with its own board."},
-     {t:"A pharmaceutical company that makes vaccines", why:"Industry has seats on its board, but it is not a company."},
-     {t:"An African Union agency for public health", why:"That description fits Africa CDC."}]},
+     {t:"A vaccine partnership for poorer countries", ok:true, why:"Gavi is a public–private partnership founded in 2000. It helps lower-income countries buy and deliver vaccines, and it co-led COVAX."},
+     {t:"A WHO department that buys vaccines", why:"Gavi is a separate partnership and has its own board."},
+     {t:"A pharmaceutical company that makes vaccines", why:"Gavi isn’t a company, although the vaccine industry has seats on its board."},
+     {t:"An African Union agency for public health", why:"This describes Africa CDC, which belongs to the African Union."}]},
    {id:"e4u13-q27", lesson:"e4u13-l3", level:2, q:"Critics say partnerships such as Gavi and the Global Fund are “vertical”. What do they mean?", options:[
-     {t:"They fund specific diseases, not whole health systems", ok:true, why:"Right. Funding specific diseases or vaccines may pull resources from whole health systems. The debate is vertical (disease-specific) versus horizontal (system-wide) investment."},
-     {t:"They are run from the top down by the WHO’s headquarters", why:"They are independent partnerships, not run by the WHO."},
-     {t:"They only work in mountainous regions", why:"“Vertical” here describes the funding model."},
-     {t:"They refuse to work with national health ministries", why:"They work closely with governments."}]},
+     {t:"They fund specific diseases, not whole health systems", ok:true, why:"When money goes to specific diseases or vaccines, it may pull resources away from whole health systems. People call the two sides of this debate vertical (disease-specific) and horizontal (system-wide) investment."},
+     {t:"They are run from the top down by the WHO’s headquarters", why:"Gavi and the Global Fund are independent partnerships, so the WHO doesn’t run them."},
+     {t:"They only work in mountainous regions", why:"“Vertical” describes how the money is given. It has nothing to do with mountains."},
+     {t:"They refuse to work with national health ministries", why:"Gavi and the Global Fund work closely with governments."}]},
 
    /* ---- Lesson 4 ---- */
    {id:"e4u13-q28", lesson:"e4u13-l4", level:1, q:"What happened in the IANA stewardship transition of October 2016?", options:[
-     {t:"Oversight passed from the US government to ICANN’s community", ok:true, why:"Right. The US government’s contract over core internet functions, held by the Department of Commerce’s NTIA, was allowed to expire, and oversight passed to ICANN’s global multistakeholder community."},
-     {t:"The ITU took control of domain names from the US government", why:"Oversight went to ICANN’s community, not the ITU."},
-     {t:"China took over the root zone", why:"Inaccurate: no government took over; oversight went to ICANN’s community."},
-     {t:"The internet was split into separate national networks run by states", why:"No such split occurred."}]},
+     {t:"Oversight passed from the US government to ICANN’s community", ok:true, why:"The Department of Commerce’s NTIA held the US government’s contract over core internet functions. The contract was allowed to expire, and oversight passed to ICANN’s global multistakeholder community."},
+     {t:"The ITU took control of domain names from the US government", why:"The ITU didn’t take over. Oversight went to ICANN’s community."},
+     {t:"China took over the root zone", why:"This is inaccurate. No government took over, and oversight went to ICANN’s community."},
+     {t:"The internet was split into separate national networks run by states", why:"The internet wasn’t split up like this."}]},
    {id:"e4u13-q29", lesson:"e4u13-l4", level:2, q:"Which argument would a supporter of a state-led (sovereignty) model of internet governance most likely make?", options:[
-     {t:"Governments are responsible for order, so states should have a bigger role", ok:true, why:"Right. Governments are responsible for security and order, so intergovernmental bodies with equal state votes should have a bigger role. This is the core of the sovereignty position."},
-     {t:"Engineers and companies should lead because they understand the technology best", why:"That is a multistakeholder argument."},
-     {t:"No one should make any rules for the internet", why:"Neither main model argues this."},
-     {t:"ICANN should remain under one government’s contract", why:"Sovereignty advocates criticized exactly that arrangement."}]},
+     {t:"Governments are responsible for order, so states should have a bigger role", ok:true, why:"The core of the sovereignty position is that governments are responsible for security and order. So its supporters want a bigger role for intergovernmental bodies where every state has an equal vote."},
+     {t:"Engineers and companies should lead because they understand the technology best", why:"This argument supports the multistakeholder model."},
+     {t:"No one should make any rules for the internet", why:"Neither of the two main models argues for an internet without rules."},
+     {t:"ICANN should remain under one government’s contract", why:"Supporters of the sovereignty model criticized this arrangement."}]},
    {id:"e4u13-q30", lesson:"e4u13-l4", level:1, q:"What did the 2015 UN Group of Governmental Experts agree?", options:[
-     {t:"Eleven voluntary norms of responsible state behavior in cyberspace", ok:true, why:"Right, for example not deliberately damaging critical infrastructure that serves the public."},
-     {t:"A binding cyber treaty with sanctions", why:"The norms are voluntary; there is no such treaty."},
-     {t:"That international law does not apply online", why:"The 2013 group agreed that it does apply."},
-     {t:"A ban on all state cyber operations", why:"No such ban exists."}]},
+     {t:"Eleven voluntary norms of responsible state behavior in cyberspace", ok:true, why:"One of the norms says that states shouldn’t deliberately damage critical infrastructure that serves the public."},
+     {t:"A binding cyber treaty with sanctions", why:"There’s no such treaty, and what the group agreed on is voluntary."},
+     {t:"That international law does not apply online", why:"The 2013 group had already agreed that international law does apply online."},
+     {t:"A ban on all state cyber operations", why:"No ban like this exists."}]},
    {id:"e4u13-q31", lesson:"e4u13-l4", level:2, q:"Why do scholars describe AI governance as of 2026 as a regime complex?", options:[
-     {t:"Many overlapping forums govern it, with no single hierarchy", ok:true, why:"Right. The OECD, UNESCO, G7, Council of Europe, summits, UN bodies and national laws overlap without a hierarchy, which defines a regime complex."},
-     {t:"One UN agency regulates all AI worldwide through binding rules", why:"No single regulator exists."},
-     {t:"There are no rules on AI anywhere", why:"There are many, overlapping rules."},
-     {t:"AI systems are complex", why:"The term describes institutions, not technology."}]},
+     {t:"Many overlapping forums govern it, with no single hierarchy", ok:true, why:"The OECD, UNESCO, the G7, the Council of Europe, summits, UN bodies and national laws all deal with AI. Their work overlaps and none of them stands above the others, which is what defines a regime complex."},
+     {t:"One UN agency regulates all AI worldwide through binding rules", why:"No single regulator for AI exists."},
+     {t:"There are no rules on AI anywhere", why:"There are many rules on AI, and they overlap."},
+     {t:"AI systems are complex", why:"The word “complex” describes the institutions here. It isn’t about the technology."}]},
    {id:"e4u13-q32", lesson:"e4u13-l4", level:2, q:"What did the UN General Assembly create in August 2025 (resolution 79/325)?", options:[
-     {t:"A scientific panel and a global dialogue on AI", ok:true, why:"Right: an Independent International Scientific Panel on AI and a Global Dialogue on AI Governance. The 40-member panel was appointed in February 2026; the Dialogue was launched in September 2025 and held its first full session in Geneva in July 2026."},
+     {t:"A scientific panel and a global dialogue on AI", ok:true, why:"They are the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance. The panel’s 40 members were appointed in February 2026. The Dialogue was launched in September 2025 and held its first full session in Geneva in July 2026."},
      {t:"A binding global AI treaty", why:"The only binding international AI treaty is the Council of Europe’s."},
-     {t:"A new UN agency with power to license and ban AI models", why:"Neither body has regulatory powers."},
-     {t:"The Global Digital Compact", why:"The Compact was adopted in September 2024 with the Pact for the Future."}]},
+     {t:"A new UN agency with power to license and ban AI models", why:"The bodies created in 2025 have no power to regulate AI."},
+     {t:"The Global Digital Compact", why:"The Global Digital Compact was adopted earlier, in September 2024, together with the Pact for the Future."}]},
    {id:"e4u13-q33", lesson:"e4u13-l4", level:3, q:"Under the EU AI Act as amended in 2026, when do most duties for high-risk uses listed in the Act (such as hiring tools) apply?", options:[
-     {t:"From December 2, 2027", ok:true, why:"Right. The Digital Omnibus, in force from July 2026, moved them from August 2026."},
-     {t:"From February 2, 2025", why:"That is when the bans on prohibited practices applied."},
-     {t:"From August 2, 2025", why:"That is when duties for general-purpose AI models began."},
-     {t:"They never apply, because the Omnibus repealed them", why:"The Omnibus delayed them; it did not repeal them."}]},
+     {t:"From December 2, 2027", ok:true, why:"These duties were first planned for August 2026. The Digital Omnibus, in force from July 2026, moved them to a later date."},
+     {t:"From February 2, 2025", why:"The bans on prohibited practices started to apply on that date."},
+     {t:"From August 2, 2025", why:"The duties for general-purpose AI models began on that date."},
+     {t:"They never apply, because the Omnibus repealed them", why:"The Omnibus delayed these duties, but it didn’t repeal them."}]},
    {id:"e4u13-q34", lesson:"e4u13-l4", level:3, q:"Oluwaseun compares AI rules using Bradford’s three models. Which pairing matches her typology?", options:[
-     {t:"United States: market-driven; China: state-driven; European Union: rights-driven", ok:true, why:"Right. *Digital Empires* (2023) uses these labels; test them against cases."},
-     {t:"United States: state-driven; China: rights-driven; EU: market-driven", why:"This reverses her labels."},
-     {t:"All three: identical models", why:"Her point is that they differ."},
-     {t:"Japan: state-driven; Korea: rights-driven; India: market-driven", why:"Bradford’s three models are built around the US, China and the EU."}]},
+     {t:"United States: market-driven; China: state-driven; European Union: rights-driven", ok:true, why:"Bradford uses these labels in *Digital Empires* (2023). It’s a good idea to test them against real cases."},
+     {t:"United States: state-driven; China: rights-driven; EU: market-driven", why:"This answer mixes up her labels."},
+     {t:"All three: identical models", why:"Bradford’s point is that the three models differ."},
+     {t:"Japan: state-driven; Korea: rights-driven; India: market-driven", why:"Bradford built her three models around the US, China and the EU."}]},
    {id:"e4u13-q35", lesson:"e4u13-l4", level:2, q:"Which statement about the UN Convention against Cybercrime is accurate and neutral?", options:[
-     {t:"Adopted in 2024; supporters stress inclusion, while rights groups warn of surveillance", ok:true, why:"Right. It was adopted by the General Assembly in December 2024 and opened for signature in Hanoi in 2025. The answer states the facts and attributes both views."},
-     {t:"It replaced the Council of Europe’s Budapest Convention, which has now closed", why:"The two treaties coexist."},
-     {t:"It is obviously a tool of repression", why:"An unattributed judgment; present critics’ views as theirs."},
-     {t:"It was adopted by the Security Council in December 2024 and so binds all UN members at once", why:"It was adopted by the General Assembly."}]},
+     {t:"Adopted in 2024; supporters stress inclusion, while rights groups warn of surveillance", ok:true, why:"The General Assembly adopted the convention in December 2024, and it opened for signature in Hanoi in 2025. This answer gives the facts and says who holds each view."},
+     {t:"It replaced the Council of Europe’s Budapest Convention, which has now closed", why:"The Budapest Convention still exists alongside the UN convention."},
+     {t:"It is obviously a tool of repression", why:"This is a judgment, and it doesn’t say whose. Present it as the view of the critics."},
+     {t:"It was adopted by the Security Council in December 2024 and so binds all UN members at once", why:"The General Assembly adopted the convention. The Security Council didn’t."}]},
    {id:"e4u13-q36", lesson:"e4u13-l4", level:1, q:"What did the General Assembly’s WSIS+20 review decide about the Internet Governance Forum in December 2025?", options:[
-     {t:"It made the IGF a permanent UN forum", ok:true, why:"Right, while reaffirming the multistakeholder approach."},
-     {t:"It abolished the IGF", why:"The opposite: it was made permanent."},
-     {t:"It gave the IGF power to make binding rules", why:"The IGF remains a forum for discussion."},
-     {t:"It moved the IGF into ICANN", why:"The IGF remains a UN forum."}]},
+     {t:"It made the IGF a permanent UN forum", ok:true, why:"The review also reaffirmed the multistakeholder approach."},
+     {t:"It abolished the IGF", why:"The review did the opposite and made the IGF permanent."},
+     {t:"It gave the IGF power to make binding rules", why:"The IGF is still a forum for discussion."},
+     {t:"It moved the IGF into ICANN", why:"The IGF is still a UN forum."}]},
 
    /* ---- Lesson 5 ---- */
    {id:"e4u13-q37", lesson:"e4u13-l5", level:1, q:"How was the Pact for the Future adopted in September 2024?", options:[
-     {t:"Without a vote", ok:true, why:"Right. Members first set aside a Russian amendment by 143 votes to 7 with 15 abstentions; the Pact then passed without a vote."},
+     {t:"Without a vote", ok:true, why:"Members first set aside a Russian amendment, by 143 votes to 7 with 15 abstentions. Then the Pact passed without a vote."},
      {t:"By a unanimous recorded vote", why:"There was no recorded vote on the Pact itself."},
-     {t:"It was vetoed in the General Assembly", why:"There is no veto in the General Assembly."},
-     {t:"By the Security Council", why:"It was adopted by the General Assembly."}]},
+     {t:"It was vetoed in the General Assembly", why:"No country has a veto in the General Assembly."},
+     {t:"By the Security Council", why:"The Security Council didn’t adopt the Pact. The General Assembly did."}]},
    {id:"e4u13-q38", lesson:"e4u13-l5", level:2, q:"Hale, Held and Young’s *Gridlock* (2013) explains stalled cooperation mainly through…", options:[
-     {t:"power shifts, harder problems, inertia and fragmentation", ok:true, why:"Right: their four pathways to gridlock are a wider distribution of power, harder problems, institutional inertia and fragmentation."},
-     {t:"the end of the nation-state", why:"They do not argue that states have ended."},
-     {t:"too few international organizations to manage shared problems", why:"Fragmentation among many institutions is part of their diagnosis."},
-     {t:"the success of the WTO", why:"Not their argument."}]},
+     {t:"power shifts, harder problems, inertia and fragmentation", ok:true, why:"The authors name four pathways to gridlock: power is spread more widely, problems are harder, institutions change slowly (inertia), and there are many separate bodies (fragmentation)."},
+     {t:"the end of the nation-state", why:"The authors don’t argue that states have come to an end."},
+     {t:"too few international organizations to manage shared problems", why:"The authors see a problem in having many separate institutions. They call this fragmentation."},
+     {t:"the success of the WTO", why:"The authors don’t explain stalled cooperation by the WTO’s success."}]},
    {id:"e4u13-q39", lesson:"e4u13-l5", level:3, q:"Ana writes: “The 2025 G20 declaration promised debt relief, so the debt problem is being solved.” What is the main weakness?", options:[
-     {t:"It treats a promise as an outcome", ok:true, why:"Right. A promise is an output, not an outcome; she needs evidence of what changed afterwards. Separate declarations from implementation."},
-     {t:"G20 declarations never mention debt", why:"They often do; the issue is evidence of effect."},
-     {t:"She should not cite the G20 at all", why:"Citing it is fine; the inference is the problem."},
-     {t:"Debt is not a global governance issue", why:"It plainly is, through the G20, IMF and creditors."}]},
+     {t:"It treats a promise as an outcome", ok:true, why:"Ana’s evidence is a promise, which is an output. To show an outcome, she needs evidence of what changed afterwards. Keep declarations and their implementation apart."},
+     {t:"G20 declarations never mention debt", why:"G20 declarations often mention debt. Ana’s problem is that she doesn’t show any effect."},
+     {t:"She should not cite the G20 at all", why:"Ana may cite the G20. The problem is the conclusion that she draws from it."},
+     {t:"Debt is not a global governance issue", why:"Debt is a global governance issue, because the G20, the IMF and creditors all deal with it."}]},
    {id:"e4u13-q40", lesson:"e4u13-l5", level:2, q:"Which is an example of a South-led initiative to reform development finance?", options:[
-     {t:"The Bridgetown Initiative launched by Barbados’s prime minister in 2022", ok:true, why:"Right. It focuses on debt and climate finance."},
-     {t:"The G7’s Rambouillet summit", why:"That was a 1975 meeting of industrial democracies."},
-     {t:"The Budapest Convention", why:"That is a Council of Europe cybercrime treaty."},
-     {t:"The IANA stewardship transition", why:"That concerned internet governance."}]},
+     {t:"The Bridgetown Initiative launched by Barbados’s prime minister in 2022", ok:true, why:"The Bridgetown Initiative focuses on debt and climate finance."},
+     {t:"The G7’s Rambouillet summit", why:"The Rambouillet summit was a meeting of industrial democracies in 1975."},
+     {t:"The Budapest Convention", why:"The Budapest Convention is a Council of Europe treaty on cybercrime."},
+     {t:"The IANA stewardship transition", why:"The IANA transition was about internet governance."}]},
    {id:"e4u13-q41", lesson:"e4u13-l5", level:2, q:"What is Stuenkel’s main claim in *Post-Western World* (2016)?", options:[
-     {t:"Emerging powers’ new institutions mostly complement old ones", ok:true, why:"Right. Emerging powers are building parallel institutions that mostly complement, rather than replace, existing ones: a parallel order that hedges rather than overthrows."},
-     {t:"The liberal order is bound to fail", why:"That is Mearsheimer’s 2019 argument."},
-     {t:"Global governance means world government", why:"Not his claim."},
-     {t:"Emerging powers have no real interest in building institutions", why:"His book is about the institutions they build."}]},
+     {t:"Emerging powers’ new institutions mostly complement old ones", ok:true, why:"Stuenkel says that emerging powers are building parallel institutions, and that most of these complement the existing ones. He calls this a parallel order. In his view, the powers are hedging. They aren’t overthrowing the old order."},
+     {t:"The liberal order is bound to fail", why:"Mearsheimer made this argument in 2019."},
+     {t:"Global governance means world government", why:"Stuenkel doesn’t claim this."},
+     {t:"Emerging powers have no real interest in building institutions", why:"Stuenkel’s book is about the institutions that emerging powers build."}]},
    {id:"e4u13-q42", lesson:"e4u13-l5", level:3, q:"Which sentence uses a scenario as an analytical tool rather than a prediction?", options:[
-     {t:"“As of 2026, evidence on AI governance fits a multiplex story better than a renewal story.”", ok:true, why:"Right: narrow, dated and evidence-based. A full version would add a counter-point, such as the UN’s new scientific panel."},
-     {t:"“By 2040 the world will be divided into two blocs, as current evidence on AI governance shows.”", why:"A forecast, not an analytical use, even with evidence attached."},
-     {t:"“Multilateralism is dead.”", why:"Sweeping and untestable as stated."},
-     {t:"“Renewal is the best scenario, so it will happen.”", why:"Confuses a preference with a prediction."}]},
+     {t:"“As of 2026, evidence on AI governance fits a multiplex story better than a renewal story.”", ok:true, why:"The sentence is narrow, dated and based on evidence. A full version would add a counter-point, such as the UN’s new scientific panel."},
+     {t:"“By 2040 the world will be divided into two blocs, as current evidence on AI governance shows.”", why:"This sentence is still a forecast, even though it mentions evidence."},
+     {t:"“Multilateralism is dead.”", why:"This claim is too sweeping, and nobody could test it in this form."},
+     {t:"“Renewal is the best scenario, so it will happen.”", why:"The writer mixes up what they’d like to happen with what will happen."}]},
    {id:"e4u13-q43", lesson:"e4u13-l5", level:2, q:"What distinguishes effectiveness from legitimacy as yardsticks for global governance?", options:[
-     {t:"Effectiveness: problems solved. Legitimacy: rule-makers accepted", ok:true, why:"Right. Effectiveness asks whether problems are solved; legitimacy asks whether those affected accept the rule-makers’ right to decide. They can pull apart, as with fast but exclusive clubs."},
-     {t:"They are the same thing", why:"Scholars treat them as distinct and sometimes in tension."},
-     {t:"Effectiveness concerns law, and legitimacy concerns money and funding", why:"Neither definition is right."},
-     {t:"Legitimacy only matters for democracies", why:"Every institution needs acceptance by those it affects."}]},
+     {t:"Effectiveness: problems solved. Legitimacy: rule-makers accepted", ok:true, why:"A body is effective if it solves problems. It’s legitimate if the people affected accept its right to decide. A fast but exclusive club, for example, can have one without the other."},
+     {t:"They are the same thing", why:"Scholars see them as two different things that are sometimes in tension."},
+     {t:"Effectiveness concerns law, and legitimacy concerns money and funding", why:"Neither of these definitions is right."},
+     {t:"Legitimacy only matters for democracies", why:"Every institution needs to be accepted by the people it affects."}]},
    {id:"e4u13-q44", lesson:"e4u13-l5", level:1, q:"Which pair are the two annexes of the Pact for the Future?", options:[
-     {t:"The Global Digital Compact and the Declaration on Future Generations", ok:true, why:"Right. Both were adopted with the Pact in September 2024."},
-     {t:"The Paris Agreement and the Kyoto Protocol", why:"These are climate treaties."},
-     {t:"The IHR and the Pandemic Agreement", why:"These are WHO instruments."},
-     {t:"The Budapest Convention and the Tallinn Manual", why:"These concern cybercrime and cyber law."}]},
+     {t:"The Global Digital Compact and the Declaration on Future Generations", ok:true, why:"Both annexes were adopted with the Pact in September 2024."},
+     {t:"The Paris Agreement and the Kyoto Protocol", why:"The Paris Agreement and the Kyoto Protocol are climate treaties."},
+     {t:"The IHR and the Pandemic Agreement", why:"The IHR and the Pandemic Agreement are WHO instruments."},
+     {t:"The Budapest Convention and the Tallinn Manual", why:"The Budapest Convention is about cybercrime, and the Tallinn Manual is about cyber law."}]},
    {id:"e4u13-q45", lesson:"e4u13-l5", level:3, q:"Tomás argues that China’s Global Governance Initiative (2025) will replace the UN. Which revision is most defensible?", options:[
-     {t:"China says it strengthens the UN; some Western officials say it aims to reshape rules", ok:true, why:"Right. Attribute the positions and avoid prediction: its effects are not yet clear as of 2026."},
-     {t:"It has already replaced the UN as the main forum for global rules", why:"Inaccurate: the UN continues, and the initiative is framed as supporting it."},
-     {t:"It is certainly harmless, since China’s government says it supports the UN-centered system", why:"An unattributed judgment resting on one side’s claim; describe views instead."},
-     {t:"It is a BRICS treaty", why:"It is a Chinese government initiative, not a BRICS treaty."}]}
+     {t:"China says it strengthens the UN; some Western officials say it aims to reshape rules", ok:true, why:"This revision says who holds each view and doesn’t predict anything. As of 2026, the effects of the initiative aren’t clear yet."},
+     {t:"It has already replaced the UN as the main forum for global rules", why:"This is inaccurate. The UN continues, and China presents the initiative as support for it."},
+     {t:"It is certainly harmless, since China’s government says it supports the UN-centered system", why:"This judgment relies on one side’s claim and is presented as certain. Tomás should describe the different views."},
+     {t:"It is a BRICS treaty", why:"The initiative comes from China’s government. It isn’t a BRICS treaty."}]}
   ]
 });

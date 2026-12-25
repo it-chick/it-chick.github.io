@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "100% acrylic",
-     "why": "That’s the fiber."
+     "why": "“100% acrylic” tells you the fiber, which is what the yarn is made of."
     },
     {
      "t": "4 Medium",
      "ok": true,
-     "why": "That’s the weight, which means the thickness."
+     "why": "“4 Medium” is the weight, and on a yarn label that means the thickness."
     },
     {
      "t": "5.5 mm",
-     "why": "That’s the hook that they suggest."
+     "why": "5.5 mm is the size of the hook that the label suggests."
     },
     {
      "t": "180 m",
-     "why": "That’s the length."
+     "why": "180 m is the length of the yarn in the ball."
     }
    ]
   },
@@ -63,19 +63,19 @@ ICA.addUnit({
     {
      "t": "Their tension",
      "ok": true,
-     "why": "One person lets the yarn run more freely."
+     "why": "One person lets the yarn run more freely, so their stitches are bigger."
     },
     {
      "t": "The number of stitches",
-     "why": "Both have 10."
+     "why": "Both people have 10 stitches, so the number is the same."
     },
     {
      "t": "The names of the stitches",
-     "why": "The names don’t change the size."
+     "why": "You can give a stitch another name, but its size stays the same."
     },
     {
      "t": "The dye lot",
-     "why": "It changes the color a little, not the width."
+     "why": "Another dye lot changes the color a little, but not the width."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "22",
-     "why": "No stitch is added."
+     "why": "You don’t add a stitch at the start, so you can’t have more stitches than chains."
     },
     {
      "t": "21",
-     "why": "You skipped the first chain."
+     "why": "You started in the 2nd chain from the hook, so the first one doesn’t get a stitch."
     },
     {
      "t": "20",
      "ok": true,
-     "why": "One chain is skipped: 21 − 1."
+     "why": "You skip one chain, so you have 21 − 1 = 20 stitches."
     },
     {
      "t": "19",
-     "why": "Only one chain is skipped."
+     "why": "You took away two chains, but you only skip one."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "US treble",
-     "why": "That’s UK double treble."
+     "why": "The UK name for US treble is double treble."
     },
     {
      "t": "US single crochet",
-     "why": "That’s UK double crochet."
+     "why": "The UK name for US single crochet is double crochet."
     },
     {
      "t": "US half double crochet",
-     "why": "That’s UK half treble."
+     "why": "The UK name for US half double crochet is half treble."
     },
     {
      "t": "US double crochet",
      "ok": true,
-     "why": "The UK name is one step up."
+     "why": "The UK names are one step higher, so a US double crochet is a UK treble."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "Medium cotton and a 5 mm hook",
      "ok": true,
-     "why": "Cotton takes up water, and the hook fits medium yarn."
+     "why": "Cotton takes up water, and a 5 mm hook fits medium yarn."
     },
     {
      "t": "Medium acrylic and a 5 mm hook",
-     "why": "The hook fits, but acrylic takes up little water."
+     "why": "The hook fits, but acrylic takes up little water, so the cloth won’t dry dishes well."
     },
     {
      "t": "Bulky wool and a 2 mm hook",
-     "why": "The hook is far too thin, and wool isn’t ideal here."
+     "why": "The hook is far too thin for bulky yarn, and wool isn’t ideal for drying dishes."
     },
     {
      "t": "Cotton lace thread and an 8 mm hook",
-     "why": "You’d get a net, not a cloth."
+     "why": "The thread is very thin and the hook is thick, so you’d get a net and not a cloth."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The hook is too big",
-     "why": "That changes the size of the stitches."
+     "why": "A bigger hook makes bigger stitches, but the number stays the same."
     },
     {
      "t": "You missed the last V",
-     "why": "Then you’d have 17."
+     "why": "If you missed the last V, you’d have 17 stitches."
     },
     {
      "t": "Two stitches went into one V, or one into the turning chain",
      "ok": true,
-     "why": "Both add one stitch."
+     "why": "In both cases you add one stitch by mistake, so you have 19 and not 18."
     },
     {
      "t": "The first chain was tight",
-     "why": "The bottom edge would pull in, but the count would stay."
+     "why": "A tight first chain pulls in the bottom edge, but you’d still have 18 stitches."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "12",
-     "why": "That’s round 2."
+     "why": "You have 12 stitches after round 2."
     },
     {
      "t": "24",
      "ok": true,
-     "why": "Each round adds 6, and 4 × 6 is 24."
+     "why": "Each round adds 6 stitches, so round 4 has 4 × 6 = 24."
     },
     {
      "t": "36",
-     "why": "That’s round 6."
+     "why": "You only get to 36 stitches in round 6."
     },
     {
      "t": "48",
-     "why": "That’s what you’d get if you doubled each time."
+     "why": "You doubled the number each time, but each round adds only 6 stitches."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Chain 1, and turn",
-     "why": "That’s for a new row."
+     "why": "You chain 1 and turn when you start a new row."
     },
     {
      "t": "Go into the stitch, and then yarn over",
-     "why": "That’s how a single crochet begins."
+     "why": "A single crochet begins like that. This T has a line across it."
     },
     {
      "t": "Yarn over twice",
-     "why": "That’s for a T with two lines."
+     "why": "You’d yarn over twice for a T with two lines."
     },
     {
      "t": "Yarn over once, before you go in",
      "ok": true,
-     "why": "One line stands for one yarn over: a US double crochet."
+     "why": "The one line stands for one yarn over, so this is a US double crochet."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Go back to 5 mm, and pull less",
-     "why": "Your hands will soon return to their usual pull."
+     "why": "You can pull less for a while, but your hands will soon go back to their usual pull."
     },
     {
      "t": "Use 4.5 mm",
-     "why": "The stitches would get even smaller."
+     "why": "You already have too many stitches in 10 cm. With a smaller hook, they’d get even smaller."
     },
     {
      "t": "Try 6 mm, and measure again",
      "ok": true,
-     "why": "Each bigger hook brought you closer."
+     "why": "The bigger hook brought you closer to 13, so try the next size and measure again."
     },
     {
      "t": "Leave out 1 stitch in every 13",
-     "why": "That changes the shape, not your gauge."
+     "why": "If you leave out stitches, the shape changes but your gauge stays the same."
     }
    ]
   },
@@ -263,19 +263,19 @@ ICA.addUnit({
     {
      "t": "Ch 1, 1 sc in each st. Then ch 3, 1 dc in each st",
      "ok": true,
-     "why": "The chains fit: 1 for the short stitch, and 3 for the tall one."
+     "why": "A UK dc is a US sc, and a UK tr is a US dc. The chains fit too: 1 for the short stitch and 3 for the tall one."
     },
     {
      "t": "Ch 1, 1 dc in each st. Then ch 3, 1 tr in each st",
-     "why": "Nothing has changed here. These are still the UK names."
+     "why": "These are still the UK names, so nothing has changed."
     },
     {
      "t": "Ch 1, 1 hdc in each st. Then ch 3, 1 dc in each st",
-     "why": "UK dc is US single, not half double."
+     "why": "A UK dc is a US single crochet, not a half double."
     },
     {
      "t": "Ch 1, 1 tr in each st. Then ch 3, 1 dtr in each st",
-     "why": "That goes in the wrong direction."
+     "why": "You went in the wrong direction. The US names are one step lower than the UK names."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A square with a smaller hole in the middle",
-     "why": "The middle was finished in round 1."
+     "why": "You finished the middle in round 1, so round 3 can’t change it."
     },
     {
      "t": "A shape with an extra corner",
      "ok": true,
-     "why": "Two groups with ch 2 between them make a corner."
+     "why": "Two groups with ch 2 between them always make a corner, so now there’s one too many."
     },
     {
      "t": "A normal square, because the count is higher",
-     "why": "A higher count changes the shape."
+     "why": "The extra group doesn’t only change the count. It changes the shape too."
     },
     {
      "t": "A triangle, because one side is missing",
-     "why": "No side is missing. There’s one more."
+     "why": "No side is missing here. The piece has something extra."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ch 24",
-     "why": "That’s the width in centimeters."
+     "why": "24 is the width in centimeters, not the number of chains."
     },
     {
      "t": "Ch 25",
-     "why": "You added 1 to the centimeters."
+     "why": "You added 1 to the centimeters. First, work out how many stitches you need."
     },
     {
      "t": "Ch 36",
-     "why": "That’s the number of stitches. The turn needs one more."
+     "why": "36 is the number of stitches. You need one more chain for the turn."
     },
     {
      "t": "Ch 37",
      "ok": true,
-     "why": "1.5 × 24 = 36 stitches, and 1 chain for the turn."
+     "why": "You get 1.5 stitches in each cm. 1.5 × 24 = 36 stitches, and you add 1 chain for the turn."
     }
    ]
   }
@@ -704,22 +704,22 @@ ICA.addUnit({
       [
        "Medium cotton",
        "A dishcloth",
-       "Cotton takes up water, and medium yarn works up quickly."
+       "Cotton takes up water, and with medium yarn you’ll finish quickly."
       ],
       [
        "Super fine wool with some nylon",
        "A pair of socks",
-       "Thin yarn fits inside a shoe."
+       "Socks made of thin yarn still fit inside your shoes."
       ],
       [
        "Bulky wool",
        "A hat for tomorrow",
-       "Thick yarn needs few stitches."
+       "With thick yarn you need only a few stitches, so the hat can be ready by tomorrow."
       ],
       [
        "Very thin cotton thread",
        "Lace for a pillowcase",
-       "Fine lace needs fine thread and a steel hook."
+       "For fine lace, you need fine thread and a steel hook."
       ]
      ]
     },
@@ -731,11 +731,11 @@ ICA.addUnit({
      "answer": 10,
      "tol": 0,
      "unit": "wraps",
-     "why": "20 wraps in two parts of 2.5 cm: 20 ÷ 2 = 10. That’s medium yarn.",
+     "why": "5 cm is two times 2.5 cm, so 20 ÷ 2 = 10 wraps. That’s medium yarn.",
      "wrongs": [
       {
        "v": 20,
-       "why": "That’s the number for 5 cm. The guide uses 2.5 cm."
+       "why": "20 is the number of wraps for 5 cm, but you need the number for 2.5 cm."
       },
       {
        "v": 40,
@@ -758,22 +758,22 @@ ICA.addUnit({
       {
        "t": "A pad for hot pans, made thick, by someone allergic to wool",
        "b": 0,
-       "why": "It doesn’t melt, and there’s no wool in it."
+       "why": "Cotton doesn’t melt on a hot pan, and there’s no wool in it."
       },
       {
        "t": "A cloth that has to soak up spilled tea",
        "b": 0,
-       "why": "Cotton takes up water."
+       "why": "Cotton takes up water, so it can soak up the tea."
       },
       {
        "t": "A big, low-cost blanket that is washed every week",
        "b": 1,
-       "why": "Acrylic is light, washes easily and often costs less."
+       "why": "Acrylic is light and easy to wash, and it often costs less."
       },
       {
        "t": "A springy, very warm hat that is washed by hand",
        "b": 2,
-       "why": "Wool is warm and has a natural stretch."
+       "why": "Wool is warm, and it has a natural stretch."
       }
      ]
     },
@@ -785,20 +785,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Buy all three of them, because the color number is the same",
-       "why": "The batches can look a little different side by side."
+       "why": "Yarn from two lots can look a little different when you put it side by side."
       },
       {
        "t": "Ask for three balls from one lot",
        "ok": true,
-       "why": "One lot gives you one shade."
+       "why": "All the yarn in one lot has the same shade."
       },
       {
        "t": "Buy only balls with no lot number at all",
-       "why": "Then you can’t compare them."
+       "why": "Without a lot number, you can’t tell if the balls belong together."
       },
       {
        "t": "Choose by weight in grams instead",
-       "why": "Grams say nothing about the shade."
+       "why": "The weight in grams doesn’t tell you anything about the shade."
       }
      ]
     },
@@ -811,19 +811,19 @@ ICA.addUnit({
       {
        "t": "Steel hook 7",
        "ok": true,
-       "why": "On steel hooks a high number is thin. This one is about 1.5 mm."
+       "why": "On steel hooks, a high number means a thin hook. This one is about 1.5 mm."
       },
       {
        "t": "Ordinary US hook 7",
-       "why": "That’s 4.5 mm."
+       "why": "An ordinary US hook 7 is 4.5 mm thick."
       },
       {
        "t": "7 mm",
-       "why": "That’s the thickest of the four."
+       "why": "The 7 mm hook is the thickest of the four."
       },
       {
        "t": "US size H-8",
-       "why": "That’s 5 mm."
+       "why": "A US size H-8 hook is 5 mm thick."
       }
      ]
     },
@@ -837,31 +837,31 @@ ICA.addUnit({
       {
        "t": "It’s 100% acrylic.",
        "flag": true,
-       "why": "It takes up little water, so it won’t dry much."
+       "why": "Acrylic takes up little water, so the cloth won’t dry much."
       },
       " ",
       {
        "t": "It’s medium weight.",
        "flag": false,
-       "why": "That’s easy to work with."
+       "why": "Medium yarn is easy to work with, so it’s fine for a first dishcloth."
       },
       " ",
       {
        "t": "It’s dark blue and very fluffy.",
        "flag": true,
-       "why": "You can’t see the stitches."
+       "why": "On dark, fluffy yarn, it’s hard to see your stitches."
       },
       " ",
       {
        "t": "The label says 5 mm.",
        "flag": false,
-       "why": "That’s a comfortable hook size."
+       "why": "A 5 mm hook is comfortable to hold, so this is fine."
       },
       " ",
       {
        "t": "There’s 120 m in the ball.",
        "flag": false,
-       "why": "That’s enough for a small cloth."
+       "why": "120 m is enough yarn for a small cloth."
       }
      ]
     },
@@ -1258,23 +1258,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Open your yarn hand, with the ball on the little-finger side",
-       "why": "The path starts at the side of the ball."
+       "why": "The yarn comes from the ball, so the path starts on that side of your hand."
       },
       {
        "t": "Bring the yarn in front of the little finger",
-       "why": "That’s the first brake."
+       "why": "The little finger is the first place where the yarn slows down a little."
       },
       {
        "t": "Weave it behind the ring finger and in front of the middle finger",
-       "why": "Each change of side slows it a little."
+       "why": "Every time the yarn changes sides, it slows down a little more."
       },
       {
        "t": "Take it over the index finger",
-       "why": "This finger makes the bridge for the hook."
+       "why": "The index finger holds up the yarn, so that the hook can catch it."
       },
       {
        "t": "Close the hand softly, and test if the yarn slides",
-       "why": "The test comes last. Then you can adjust."
+       "why": "Test the yarn when it’s in place. Then you can adjust it."
       }
      ]
     },
@@ -1291,22 +1291,22 @@ ICA.addUnit({
       {
        "t": "The yarn falls off your finger all the time",
        "b": 0,
-       "why": "It needs more contact, such as a wrap around the little finger."
+       "why": "The yarn needs to touch your hand more, for example with a wrap around the little finger."
       },
       {
        "t": "You have to pull hard to get any yarn",
        "b": 1,
-       "why": "Open your fingers, or skip one."
+       "why": "Open your fingers a little, or skip one, and the yarn will run more easily."
       },
       {
        "t": "Slippery yarn runs through too fast",
        "b": 0,
-       "why": "One more wrap slows it down."
+       "why": "If you wrap the yarn one more time, it slows down."
       },
       {
        "t": "Your finger has a deep red line after a few stitches",
        "b": 1,
-       "why": "The yarn is too tight around it."
+       "why": "The red line shows that the yarn is too tight around your finger."
       }
      ]
     },
@@ -1318,20 +1318,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether the yarn is cotton",
-       "why": "Any fiber can make tight loops."
+       "why": "You can make tight loops with any fiber, so cotton isn’t the reason."
       },
       {
        "t": "Whether the ball of yarn can roll freely on the floor",
-       "why": "That helps the yarn roll, but it doesn’t set the loop."
+       "why": "It’s good if the ball can roll, but that doesn’t decide how big your loops are."
       },
       {
        "t": "Whether the loops form on the throat",
        "ok": true,
-       "why": "The throat is thin. Let the loop pass onto the shaft."
+       "why": "The throat is thin, so loops that form there are small. Let the loop pass onto the shaft."
       },
       {
        "t": "Whether you hold the hook like a knife",
-       "why": "Both grips can make good loops."
+       "why": "You can make good loops with both grips."
       }
      ]
     },
@@ -1343,15 +1343,15 @@ ICA.addUnit({
      "answer": 12.5,
      "tol": 0.05,
      "unit": "stitches",
-     "why": "10 ÷ 8 = 1.25 stitches in each centimeter. 1.25 × 10 = 12.5.",
+     "why": "You have 10 ÷ 8 = 1.25 stitches in each centimeter, and 1.25 × 10 = 12.5.",
      "wrongs": [
       {
        "v": 8,
-       "why": "That’s the width in centimeters."
+       "why": "8 is the width in centimeters. You need the number of stitches in 10 cm."
       },
       {
        "v": 12,
-       "why": "Very close! Keep the decimal for now: 1.25 × 10."
+       "why": "You’re very close! Don’t round the number yet: 1.25 × 10."
       }
      ],
      "hint2": "First find how many stitches are in 1 cm."
@@ -1365,22 +1365,22 @@ ICA.addUnit({
       [
        "Every row has 10 stitches, but the top is wider",
        "The hands relaxed",
-       "Same number, bigger stitches."
+       "The number of stitches is the same, but they got bigger because the hands relaxed."
       ],
       [
        "Row 1 has 10 stitches, and row 6 has 7",
        "Stitches were missed at the edge",
-       "The number changed, so it isn’t tension."
+       "The number of stitches changed, so the tension isn’t the reason."
       ],
       [
        "One loop is very big",
        "The yarn left its path for a moment",
-       "Without the brake, too much yarn ran through."
+       "Nothing slowed the yarn down for a moment, so too much of it ran through."
       ],
       [
        "The whole piece is small and stiff",
        "The loops are tight",
-       "Try the shaft, or a bigger hook."
+       "Form your loops on the shaft, or try a bigger hook."
       ]
      ]
     },
@@ -1393,19 +1393,19 @@ ICA.addUnit({
       {
        "t": "The hat will be too big",
        "ok": true,
-       "why": "Your stitches are bigger, so the same number covers more space."
+       "why": "Your stitches are bigger than in the pattern, so the same number makes a bigger hat."
       },
       {
        "t": "The hat will be too small",
-       "why": "That happens when you have more stitches in 10 cm."
+       "why": "The hat gets too small if you have more stitches in 10 cm than the pattern says."
       },
       {
        "t": "The hat will fit, because the count is the same",
-       "why": "The count is the same, but each stitch is wider."
+       "why": "The number of stitches is the same, but each of yours is wider."
       },
       {
        "t": "The hat will have holes at the top only",
-       "why": "A looser gauge changes the whole hat."
+       "why": "With looser stitches, the whole hat changes and not only the top."
       }
      ]
     },
@@ -1869,23 +1869,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Make a circle, with the ball yarn on top of the tail",
-       "why": "The crossing comes first. It’s what makes the knot hold."
+       "why": "You need to cross the yarn first, because the crossing makes the knot hold."
       },
       {
        "t": "Take the ball yarn behind the circle",
-       "why": "Now a piece of yarn crosses the middle, ready to pull."
+       "why": "Now a piece of yarn lies behind the middle, and you can pull it through."
       },
       {
        "t": "Pull the middle piece to the front, as a loop",
-       "why": "This loop will go on the hook."
+       "why": "This loop will go on the hook later."
       },
       {
        "t": "Pull the loop and the two ends to close the knot",
-       "why": "The knot closes only after the loop is through."
+       "why": "You can only close the knot when the loop is through."
       },
       {
        "t": "Put the hook into the loop, and pull the ball yarn to make it smaller",
-       "why": "The size of the loop comes last."
+       "why": "At the end, you make the loop small enough for your hook."
       }
      ]
     },
@@ -1902,27 +1902,27 @@ ICA.addUnit({
       {
        "t": "The V just above the slip knot",
        "b": 0,
-       "why": "It’s the first chain that you made."
+       "why": "This V is the first chain that you made."
       },
       {
        "t": "The loop on the hook",
        "b": 1,
-       "why": "It’s still open, so it isn’t a finished chain."
+       "why": "The loop on the hook is still open, so it isn’t a finished chain."
       },
       {
        "t": "The slip knot",
        "b": 1,
-       "why": "It only holds the yarn at the start."
+       "why": "The slip knot isn’t a chain. It only holds the yarn at the start."
       },
       {
        "t": "The V just under the hook",
        "b": 0,
-       "why": "It’s your newest finished chain."
+       "why": "This V is the last chain that you finished."
       },
       {
        "t": "The tail",
        "b": 1,
-       "why": "It’s just the end of the yarn."
+       "why": "The tail is only the end of the yarn."
       }
      ]
     },
@@ -1934,7 +1934,7 @@ ICA.addUnit({
      "answer": 25,
      "tol": 0,
      "unit": "chains",
-     "why": "24 stitches, and one more chain that you skip: 25.",
+     "why": "You need 24 chains for the stitches and one more that you skip, so 25.",
      "wrongs": [
       {
        "v": 24,
@@ -1942,7 +1942,7 @@ ICA.addUnit({
       },
       {
        "v": 23,
-       "why": "You took one away. The skipped chain has to be added."
+       "why": "You took one away, but you have to add the chain that you skip."
       }
      ],
      "hint2": "The first stitch goes into the second chain from the hook."
@@ -1955,12 +1955,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Put the hook into the next chain",
-       "why": "You’d soon have three loops. Finish this stitch first."
+       "why": "If you did that, you’d soon have three loops on the hook. Finish this stitch first."
       },
       {
        "t": "Yarn over, and pull through both loops",
        "ok": true,
-       "why": "One loop is left, and the stitch is finished."
+       "why": "After this, only one loop is left, and the stitch is finished."
       },
       {
        "t": "Yarn over, and pull through one loop",
@@ -1968,7 +1968,7 @@ ICA.addUnit({
       },
       {
        "t": "Chain 1, and turn the work over",
-       "why": "That comes at the end of a row, after a finished stitch."
+       "why": "You chain 1 and turn at the end of a row. First, you need to finish this stitch."
       }
      ]
     },
@@ -1982,31 +1982,31 @@ ICA.addUnit({
       {
        "t": "I chained 1 and turned the work.",
        "flag": false,
-       "why": "That’s how every new row starts."
+       "why": "You do this at the start of every new row, so the count doesn’t change."
       },
       " ",
       {
        "t": "I put a stitch into the turning chain, because there was a hole.",
        "flag": true,
-       "why": "The turning chain isn’t a stitch here. This adds one extra."
+       "why": "The turning chain isn’t a stitch here, so you made one stitch too many."
       },
       " ",
       {
        "t": "I put the hook under both sides of each V.",
        "flag": false,
-       "why": "That’s the normal way to work into a row."
+       "why": "This is the normal way to work into a row, so the count stays the same."
       },
       " ",
       {
        "t": "The last V was hard to see, so I turned there.",
        "flag": true,
-       "why": "One stitch is missing at the end of the row."
+       "why": "The last V needs a stitch too, so now one is missing."
       },
       " ",
       {
        "t": "My loops were a bit loose.",
        "flag": false,
-       "why": "Loose loops change the size of the stitches, not the number."
+       "why": "Loose loops make the stitches bigger, but their number stays the same."
       }
      ]
     },
@@ -2019,22 +2019,22 @@ ICA.addUnit({
       [
        "The swatch gets narrower",
        "A stitch was missed at the edge",
-       "Fewer stitches in each row make each row shorter."
+       "If you miss a stitch in each row, the rows get shorter."
       ],
       [
        "The swatch gets wider",
        "Two stitches went into one V",
-       "Extra stitches make each row longer."
+       "If you add a stitch by mistake, the row gets longer."
       ],
       [
        "The slip knot falls apart",
        "The ball yarn went under the tail",
-       "With the wrong crossing there is no knot."
+       "When the yarn crosses the wrong way, you don’t get a knot."
       ],
       [
        "The bottom edge pulls in",
        "The first chain was too tight",
-       "The rows need more room than the chain gives them."
+       "The rows are wider than the first chain, so the chain pulls the edge together."
       ]
      ]
     },
@@ -2452,22 +2452,22 @@ ICA.addUnit({
       [
        "single crochet (sc)",
        "double crochet (dc)",
-       "The short stitch, with 1 turning chain."
+       "This is the short stitch, with 1 turning chain."
       ],
       [
        "half double crochet (hdc)",
        "half treble (htr)",
-       "Both sets use the word “half”."
+       "This pair is easy to remember, because both names have the word “half”."
       ],
       [
        "double crochet (dc)",
        "treble (tr)",
-       "One step up."
+       "The UK name is one step higher than the US name."
       ],
       [
        "treble (tr)",
        "double treble (dtr)",
-       "One step up again."
+       "The UK name is one step higher here too."
       ]
      ]
     },
@@ -2484,27 +2484,27 @@ ICA.addUnit({
       {
        "t": "“Row 2: ch 1, turn, sc in each st”",
        "b": 0,
-       "why": "Only the US set has “sc”."
+       "why": "Only the US names have “sc”, so this line is in US names."
       },
       {
        "t": "“1 htr in each st to end”",
        "b": 1,
-       "why": "Half treble is a UK name."
+       "why": "“Htr” means half treble, and that’s a UK name."
       },
       {
        "t": "“Ch 2, turn, hdc in each st”",
        "b": 0,
-       "why": "Half double is a US name."
+       "why": "“Hdc” means half double crochet, and that’s a US name."
       },
       {
        "t": "“Ch 1, turn, 1 dc in each st”",
        "b": 1,
-       "why": "One chain fits the short stitch, so this “dc” is the UK one."
+       "why": "With only one chain at the start, the stitch must be short. So this “dc” is the UK one."
       },
       {
        "t": "“Ch 4, turn, tr in each st”",
        "b": 0,
-       "why": "Four chains fit the US treble. A UK treble takes 3."
+       "why": "Four chains fit the US treble. A UK treble needs only 3."
       }
      ]
     },
@@ -2516,23 +2516,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Yarn over, before the hook goes in",
-       "why": "That’s the extra wrap that makes the stitch tall."
+       "why": "This extra wrap makes the stitch tall, so it has to come first."
       },
       {
        "t": "Put the hook under both sides of the V",
-       "why": "Now the new stitch joins the old row."
+       "why": "In this step, the hook goes into the old row, where the new stitch will sit."
       },
       {
        "t": "Yarn over, and pull it out: three loops",
-       "why": "Three loops tell you that everything is there."
+       "why": "If you count three loops now, you’ve done everything right so far."
       },
       {
        "t": "Yarn over, and pull through two loops",
-       "why": "Two loops are left."
+       "why": "After this, two loops are left on the hook."
       },
       {
        "t": "Yarn over, and pull through the last two",
-       "why": "One loop is left, and the stitch is closed."
+       "why": "Now one loop is left, and the stitch is closed."
       }
      ]
     },
@@ -2544,20 +2544,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "You used a hook that is too small for this yarn",
-       "why": "The size of the hook doesn’t change the number of loops."
+       "why": "You can use a hook of any size, and the number of loops is the same."
       },
       {
        "t": "You forgot the first yarn over",
        "ok": true,
-       "why": "Without it, you have the two loops of a single crochet."
+       "why": "A double crochet needs that extra loop. Without it, you have the two loops of a single crochet."
       },
       {
        "t": "You went under both sides of the V",
-       "why": "That’s correct, and it doesn’t remove a loop."
+       "why": "You did that correctly, and it doesn’t remove a loop."
       },
       {
        "t": "You skipped one stitch in the row below",
-       "why": "That changes the count of the row, not the loops on the hook."
+       "why": "If you skip a stitch, the row has one stitch fewer, but the loops on the hook stay the same."
       }
      ]
     },
@@ -2569,15 +2569,15 @@ ICA.addUnit({
      "answer": 23,
      "tol": 0,
      "unit": "dc",
-     "why": "The ch 3 is the first stitch, so 24 − 1 = 23.",
+     "why": "The ch 3 is the first stitch, so you make 24 − 1 = 23 dc.",
      "wrongs": [
       {
        "v": 24,
-       "why": "The chain of 3 already counts as one."
+       "why": "The ch 3 at the start already counts as one of the 24."
       },
       {
        "v": 21,
-       "why": "You took away three. The three chains together are one stitch."
+       "why": "You took away three, but the three chains together count as only one stitch."
       }
      ],
      "hint2": "The three chains stand in for one stitch."
@@ -2590,20 +2590,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Two trebles in the next stitch",
-       "why": "The words match, but a US treble is taller."
+       "why": "The word is the same, but a US treble is a taller stitch."
       },
       {
        "t": "One treble in each of the next two stitches",
-       "why": "The pattern puts both into one stitch."
+       "why": "“2 tr in next st” means that both stitches go into the same one."
       },
       {
        "t": "Two single crochet in the next stitch",
-       "why": "That would be “2 dc” in UK names."
+       "why": "In UK names, two single crochet would be “2 dc”."
       },
       {
        "t": "Two double crochet in the next stitch",
        "ok": true,
-       "why": "UK treble is US double crochet."
+       "why": "A UK treble is a US double crochet, and the pattern asks for two of them in one stitch."
       }
      ]
     },
@@ -3038,19 +3038,19 @@ ICA.addUnit({
      "answer": 42,
      "tol": 0,
      "unit": "stitches",
-     "why": "Each round adds 6: 7 × 6 = 42.",
+     "why": "The circle grows by 6 stitches in every round, so round 7 has 7 × 6 = 42.",
      "wrongs": [
       {
        "v": 30,
-       "why": "That’s round 5."
+       "why": "You stopped too early: 30 stitches is round 5."
       },
       {
        "v": 36,
-       "why": "That’s round 6. One more round."
+       "why": "36 stitches is round 6, so you need one more round."
       },
       {
        "v": 48,
-       "why": "That’s round 8."
+       "why": "You went one round too far, because 48 stitches is round 8."
       }
      ],
      "hint2": "Multiply the number of the round by 6."
@@ -3068,22 +3068,22 @@ ICA.addUnit({
       {
        "t": "The edge stands up like a soup bowl",
        "b": 0,
-       "why": "The edge is too short for its place."
+       "why": "The edge is too short to lie flat, so it stands up."
       },
       {
        "t": "The edge makes soft waves",
        "b": 1,
-       "why": "There’s more fabric than the edge has room for."
+       "why": "There’s more fabric than the edge has room for, so it makes waves."
       },
       {
        "t": "You made round 4 without any increases",
        "b": 0,
-       "why": "It should have grown by 6."
+       "why": "Round 4 should have 6 more stitches than round 3."
       },
       {
        "t": "You put 2 stitches into every stitch, in every round",
        "b": 1,
-       "why": "The number doubles each time: 6, 12, 24, 48."
+       "why": "The number doubles each time (6, 12, 24, 48), and that’s much too fast."
       }
      ]
     },
@@ -3095,23 +3095,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Chain 4, and close the ring with a slip stitch",
-       "why": "Everything in round 1 goes into this ring."
+       "why": "You need the ring first, because all of round 1 goes into it."
       },
       {
        "t": "Chain 3 for the first dc",
-       "why": "It has the height of a double crochet."
+       "why": "The three chains are as tall as a double crochet, so they count as the first one."
       },
       {
        "t": "Make 2 dc in the ring, and chain 2",
-       "why": "That’s the first group and the first corner."
+       "why": "Now you have the first group and the first corner."
       },
       {
        "t": "Three times: 3 dc in the ring, chain 2",
-       "why": "Now there are four groups and four corners."
+       "why": "With these three, you have four groups and four corners."
       },
       {
        "t": "Slip stitch in the top of the ch 3",
-       "why": "The round is closed."
+       "why": "This stitch joins the end of the round to its start, so the round is closed."
       }
      ]
     },
@@ -3123,7 +3123,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "At the hook size",
-       "why": "It doesn’t change the number of groups."
+       "why": "A different hook doesn’t change the number of groups."
       },
       {
        "t": "For a corner with one group, or an empty side hole",
@@ -3132,11 +3132,11 @@ ICA.addUnit({
       },
       {
        "t": "At the slip stitch that closed round 1",
-       "why": "It holds the round together, but it isn’t a group."
+       "why": "The slip stitch holds the round together, but it isn’t a group."
       },
       {
        "t": "Nowhere, because 11 is the right number of groups for round 3",
-       "why": "Round 3 has 12: three on each side."
+       "why": "Round 3 should have 12 groups, three on each side."
       }
      ]
     },
@@ -3148,19 +3148,19 @@ ICA.addUnit({
      "answer": 20,
      "tol": 0,
      "unit": "groups",
-     "why": "5 × 4 = 20.",
+     "why": "Each round has 4 groups more than the one before, so round 5 has 5 × 4 = 20.",
      "wrongs": [
       {
        "v": 16,
-       "why": "That’s round 4."
+       "why": "16 groups is round 4, so you need one more round."
       },
       {
        "v": 12,
-       "why": "That’s round 3."
+       "why": "12 groups is round 3, so you need two more rounds."
       },
       {
        "v": 60,
-       "why": "That’s the number of dc: 20 groups × 3."
+       "why": "60 is the number of dc, because each group has 3. The question asks for the groups."
       }
      ],
      "hint2": "Round 1 has 4, round 2 has 8, round 3 has 12."
@@ -3174,22 +3174,22 @@ ICA.addUnit({
       [
        "Oya in the *iğne* style, Turkey",
        "Tiny knots with a needle",
-       "*İğne* means needle."
+       "The Turkish word *iğne* means needle."
       ],
       [
        "Lace from Pag, Croatia",
        "A needle, in a web of thread",
-       "UNESCO calls it needle-point lace."
+       "UNESCO calls the lace from Pag needle-point lace."
       ],
       [
        "Lace from Lepoglava, Croatia",
        "Threads wound on bobbins",
-       "The threads are braided."
+       "In Lepoglava, the threads from the bobbins are braided."
       ],
       [
        "Lace from Hvar, Croatia",
        "Threads from aloe leaves",
-       "Benedictine nuns make it."
+       "Benedictine nuns on Hvar make this lace."
       ]
      ]
     },
@@ -3627,27 +3627,27 @@ ICA.addUnit({
       [
        "A small oval",
        "Chain",
-       "It looks like one chain, seen from the front."
+       "The oval looks like one chain, seen from the front."
       ],
       [
        "A dot",
        "Slip stitch",
-       "It has almost no height."
+       "A slip stitch has almost no height, so its sign is only a dot."
       ],
       [
        "A cross",
        "Single crochet",
-       "× and + are both used."
+       "You’ll see both × and + for a single crochet."
       ],
       [
        "A T with one short line",
        "Double crochet",
-       "One line for one yarn over at the start."
+       "The one line stands for the one yarn over at the start."
       ],
       [
        "A T with no line",
        "Half double crochet",
-       "It’s the plain T."
+       "The half double crochet is the T without any lines on it."
       ]
      ]
     },
@@ -3659,15 +3659,15 @@ ICA.addUnit({
      "answer": 30,
      "tol": 0,
      "unit": "stitches",
-     "why": "One repeat makes 3 + 2 = 5 stitches. It’s done 6 times: 30.",
+     "why": "One repeat makes 3 + 2 = 5 stitches, and you do it 6 times. That’s 30.",
      "wrongs": [
       {
        "v": 25,
-       "why": "You counted 5 repeats. It’s once, and then 5 more: 6."
+       "why": "You counted 5 repeats. You do it once and then 5 more times, so it’s 6."
       },
       {
        "v": 24,
-       "why": "That’s how many stitches of the old round are used."
+       "why": "24 is the number of stitches that you use up from the old round."
       }
      ],
      "hint2": "How many times is the part after the star done in total?"
@@ -3680,20 +3680,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "At the right, above the turning chain",
-       "why": "Rows 1, 3 and 5 begin at the right."
+       "why": "Rows 1, 3 and 5 begin at the right, but row 2 doesn’t."
       },
       {
        "t": "At the left, with 3 ovals",
        "ok": true,
-       "why": "You turned the work, so row 2 goes the other way."
+       "why": "You turned the work after row 1, so row 2 goes the other way."
       },
       {
        "t": "In the middle, like a round",
-       "why": "Only rounds begin in the middle."
+       "why": "Only charts for rounds begin in the middle, and this cloth has rows."
       },
       {
        "t": "At the top, because charts are read downward",
-       "why": "Rows are read from the bottom to the top."
+       "why": "You read the rows of a chart from the bottom to the top."
       }
      ]
     },
@@ -3707,31 +3707,31 @@ ICA.addUnit({
       {
        "t": "Row 2 starts with 3 chains.",
        "flag": false,
-       "why": "The chart shows 3 ovals."
+       "why": "The chart shows 3 ovals there, so this matches."
       },
       " ",
       {
        "t": "Then there’s a dc in the very first stitch.",
        "flag": true,
-       "why": "The 3 ovals stand there. The first dc goes into the second stitch."
+       "why": "The 3 ovals already stand on the first stitch, so the first dc goes into the second one."
       },
       " ",
       {
        "t": "Row 2 has 9 dc, plus the chain.",
        "flag": false,
-       "why": "That makes 10."
+       "why": "The 9 dc and the chain make 10 stitches, as in the chart."
       },
       " ",
       {
        "t": "Row 3 starts with 3 chains.",
        "flag": true,
-       "why": "There’s only 1 oval at the side."
+       "why": "The chart has only 1 oval at the side of row 3."
       },
       " ",
       {
        "t": "The last sc of row 3 goes into the top of the ch 3.",
        "flag": false,
-       "why": "The last cross stands above the ovals."
+       "why": "In the chart, the last cross stands above the ovals, so this matches."
       }
      ]
     },
@@ -3748,27 +3748,27 @@ ICA.addUnit({
       {
        "t": "“sk next st”",
        "b": 0,
-       "why": "You skip one stitch."
+       "why": "This tells you to skip one stitch."
       },
       {
        "t": "“(36 dc)” at the end of a round",
        "b": 1,
-       "why": "It’s the count that you should have."
+       "why": "This is the number of stitches that you should have, so you can check your count."
       },
       {
        "t": "“ch 2”",
        "b": 0,
-       "why": "Make two chains."
+       "why": "This tells you to make two chains."
       },
       {
        "t": "“counts as 1 dc”",
        "b": 1,
-       "why": "It tells you how to count the chain that you’ve just made."
+       "why": "You’ve already made the chain. This only tells you how to count it."
       },
       {
        "t": "“rep from * 3 more times”",
        "b": 0,
-       "why": "Do the part after the star again."
+       "why": "This tells you to do the part after the star again."
       }
      ]
     },
@@ -3780,19 +3780,19 @@ ICA.addUnit({
      "answer": 22,
      "tol": 0,
      "unit": "chains",
-     "why": "14 ÷ 10 × 15 = 21 stitches. One more chain for the turn: 22.",
+     "why": "You need 14 ÷ 10 × 15 = 21 stitches, and one more chain for the turn. That’s 22.",
      "wrongs": [
       {
        "v": 21,
-       "why": "That’s the number of stitches. Add 1 chain."
+       "why": "21 is the number of stitches. Add 1 chain for the turn."
       },
       {
        "v": 15,
-       "why": "That’s the width in centimeters."
+       "why": "15 is the width in centimeters, not the number of chains."
       },
       {
        "v": 14,
-       "why": "That’s the gauge for 10 cm."
+       "why": "14 is the number of stitches in 10 cm, but the scarf is wider than that."
       }
      ],
      "hint2": "Find the stitches in 1 cm first."
@@ -3869,20 +3869,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "None",
-     "why": "Without a loop on the hook, the work could come apart."
+     "why": "If there were no loop on the hook, the work could come apart."
     },
     {
      "t": "One",
      "ok": true,
-     "why": "Every finished stitch leaves one loop on the hook."
+     "why": "When a stitch is finished, one loop is always left on the hook."
     },
     {
      "t": "Two",
-     "why": "Two loops means that you’re in the middle of the stitch."
+     "why": "If you have two loops, you’re still in the middle of the stitch."
     },
     {
      "t": "Three",
-     "why": "Single crochet never has three loops on the hook."
+     "why": "You never have three loops on the hook in single crochet."
     }
    ]
   },
@@ -3894,20 +3894,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Turning the work to the other side",
-     "why": "That’s turning, at the end of a row."
+     "why": "This is called turning, and you do it at the end of a row."
     },
     {
      "t": "Tying a new ball of yarn to the old one",
-     "why": "That’s joining yarn."
+     "why": "This is called joining yarn."
     },
     {
      "t": "Cutting the yarn and pulling the end through",
-     "why": "That’s how you finish a piece."
+     "why": "You do this at the end, when you finish a piece."
     },
     {
      "t": "Bringing the yarn around the hook, ready to pull",
      "ok": true,
-     "why": "The hook then pulls this yarn through a loop."
+     "why": "After the yarn over, the hook can pull this yarn through a loop."
     }
    ]
   },
@@ -3920,19 +3920,19 @@ ICA.addUnit({
     {
      "t": "15",
      "ok": true,
-     "why": "One chain is skipped, and each of the others gets a stitch."
+     "why": "You skip one chain, and each of the other 15 gets a stitch."
     },
     {
      "t": "16",
-     "why": "The chain next to the hook is skipped."
+     "why": "You start in the second chain, so the one next to the hook doesn’t get a stitch."
     },
     {
      "t": "17",
-     "why": "No stitches are added in a normal row."
+     "why": "You don’t add any stitches in a normal row, so you can’t have more than 16."
     },
     {
      "t": "14",
-     "why": "Only one chain is skipped, not two."
+     "why": "You skip only one chain, not two."
     }
    ]
   },
@@ -3944,7 +3944,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut the yarn, and leave a short end",
-     "why": "Then the yarn from the ball would be gone."
+     "why": "If you cut the yarn, you can’t go on with the yarn from the ball."
     },
     {
      "t": "Make a new slip knot next to the last stitch",
@@ -3953,7 +3953,7 @@ ICA.addUnit({
     {
      "t": "Chain 1, and turn the work over",
      "ok": true,
-     "why": "The chain gives the new row its height."
+     "why": "The new row needs some height, and the chain gives it that."
     },
     {
      "t": "Take out the hook and turn it around",
@@ -3970,19 +3970,19 @@ ICA.addUnit({
     {
      "t": "At the last V of each row",
      "ok": true,
-     "why": "The first one is fine, so the missing stitch is probably at the other edge."
+     "why": "The first V is fine, so you’re probably missing a stitch at the other edge."
     },
     {
      "t": "At the slip knot under row 1",
-     "why": "It doesn’t change the number of stitches in later rows."
+     "why": "The slip knot doesn’t change the number of stitches in later rows."
     },
     {
      "t": "At the size of the hook",
-     "why": "The hook changes the size of a stitch, not the number."
+     "why": "The size of the hook changes how big a stitch is, but not how many you have."
     },
     {
      "t": "At the turning chain, which needs its own stitch",
-     "why": "A stitch there would add one, not lose one."
+     "why": "If you put a stitch there, you’d have one more and not one fewer."
     }
    ]
   },
@@ -3994,20 +3994,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A chain stitch in each stitch",
-     "why": "A chain is called a chain in both countries."
+     "why": "A chain is called a chain in both countries, so “dc” means another stitch."
     },
     {
      "t": "The stitch that is called double crochet in the US",
-     "why": "The names are the same, but the stitches are different."
+     "why": "The name is the same in the US, but it’s a different stitch."
     },
     {
      "t": "The stitch that is called single crochet in the US",
      "ok": true,
-     "why": "UK double crochet (dc) and US single crochet (sc) are the same stitch."
+     "why": "The stitch is the same. It’s called double crochet (dc) in the UK and single crochet (sc) in the US."
     },
     {
      "t": "Two single crochet in each stitch",
-     "why": "“1 dc” asks for one stitch, not two."
+     "why": "The pattern says “1 dc”, so you make one stitch and not two."
     }
    ]
   },
@@ -4019,20 +4019,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How many grams the ball has",
-     "why": "That’s the weight of the ball, a different number on the label."
+     "why": "The label also tells you how many grams the ball has, but that’s a different number."
     },
     {
      "t": "How thick the strand is",
      "ok": true,
-     "why": "Light yarn is thin, and bulky yarn is thick."
+     "why": "In this system, light yarn is thin and bulky yarn is thick."
     },
     {
      "t": "How warm the fiber is",
-     "why": "That depends on the fiber."
+     "why": "How warm a yarn is depends on its fiber, not on its “weight”."
     },
     {
      "t": "How much the yarn costs",
-     "why": "Price isn’t part of the system."
+     "why": "The “weight” of a yarn has nothing to do with its price."
     }
    ]
   },
@@ -4044,7 +4044,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The letter",
-     "why": "Letters can change between companies."
+     "why": "The same letter can mean another size at a different company."
     },
     {
      "t": "The color of the handle",
@@ -4053,11 +4053,11 @@ ICA.addUnit({
     {
      "t": "The millimeters",
      "ok": true,
-     "why": "They measure the shaft itself."
+     "why": "The millimeters tell you how thick the shaft really is, so they’re the same everywhere."
     },
     {
      "t": "The name of the brand",
-     "why": "It says nothing about size."
+     "why": "The brand doesn’t tell you how big the hook is."
     }
    ]
   },
@@ -4069,20 +4069,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Super fine",
-     "why": "Thin yarn gives 14 wraps or more."
+     "why": "Super fine yarn is thin, so you’d get 14 wraps or more."
     },
     {
      "t": "Light",
-     "why": "Light yarn gives about 11 to 15 wraps."
+     "why": "With light yarn, you’d get about 11 to 15 wraps."
     },
     {
      "t": "Medium",
-     "why": "Medium yarn gives about 9 to 12 wraps."
+     "why": "With medium yarn, you’d get about 9 to 12 wraps."
     },
     {
      "t": "Bulky",
      "ok": true,
-     "why": "Few wraps mean a thick strand."
+     "why": "Only 7 wraps fit into 2.5 cm, so the strand must be thick."
     }
    ]
   },
@@ -4095,19 +4095,19 @@ ICA.addUnit({
     {
      "t": "A is the thinner yarn",
      "ok": true,
-     "why": "The same weight is spread over a much longer strand."
+     "why": "Both balls weigh the same, but A is much longer. So its strand must be thinner."
     },
     {
      "t": "B has more yarn to crochet with",
-     "why": "B has only a quarter of the length."
+     "why": "B has only a quarter of the length of A."
     },
     {
      "t": "A is made of cotton",
-     "why": "Length doesn’t tell you the fiber."
+     "why": "From the length, you can’t tell which fiber it is."
     },
     {
      "t": "Both need the same hook",
-     "why": "Their thickness is very different."
+     "why": "One yarn is much thicker than the other, so they need different hooks."
     }
    ]
   },
@@ -4124,15 +4124,15 @@ ICA.addUnit({
     {
      "t": "Medium cotton",
      "ok": true,
-     "why": "Cotton doesn’t melt. Work it thick and without holes."
+     "why": "Cotton doesn’t melt. Make the mat thick and without holes."
     },
     {
      "t": "A blend of cotton and polyester",
-     "why": "Polyester can melt too."
+     "why": "The polyester in the blend can melt too."
     },
     {
      "t": "Super fine cotton in a lacy stitch",
-     "why": "The fiber is right, but holes let the heat through."
+     "why": "Cotton is the right fiber, but the heat would come through the holes."
     }
    ]
   },
@@ -4144,20 +4144,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Three, because that’s 255 m",
-     "why": "You’d run out before the end."
+     "why": "The pattern needs 300 m, so you’d run out of yarn before the end."
     },
     {
      "t": "Six, because 6 × 50 = 300",
-     "why": "You used the grams. The pattern asks for meters."
+     "why": "You used the grams, but the pattern asks for meters."
     },
     {
      "t": "Four, all from one dye lot",
      "ok": true,
-     "why": "4 × 85 = 340 m, and one lot keeps the color even."
+     "why": "Four balls give you 4 × 85 = 340 m. If they’re all from one lot, they have the same color."
     },
     {
      "t": "Four, from any lots",
-     "why": "The number is right, but the shades may differ."
+     "why": "Four is the right number, but balls from different lots may have slightly different shades."
     }
    ]
   },
@@ -4169,20 +4169,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To push the hook through the stitches",
-     "why": "That’s the hook hand."
+     "why": "Your other hand, the hook hand, pushes the hook through the stitches."
     },
     {
      "t": "To let the yarn run at an even speed, and hold the work",
      "ok": true,
-     "why": "An even speed gives even stitches."
+     "why": "If the yarn runs evenly, your stitches will be even too."
     },
     {
      "t": "To count the stitches",
-     "why": "You count with your eyes, or out loud."
+     "why": "You count the stitches with your eyes, or out loud."
     },
     {
      "t": "To keep the ball of yarn warm and dry",
-     "why": "The ball is happy in a bowl."
+     "why": "Your hand doesn’t have to hold the ball. You can keep it in a bowl."
     }
    ]
   },
@@ -4194,20 +4194,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How strong the yarn is",
-     "why": "Gauge doesn’t test strength."
+     "why": "Gauge doesn’t tell you if a yarn is strong."
     },
     {
      "t": "How long the ball is",
-     "why": "That’s the length on the label."
+     "why": "You can read the length of the yarn on the label."
     },
     {
      "t": "How old the hook is",
-     "why": "A hook has no gauge like this."
+     "why": "The gauge doesn’t tell you anything about the hook’s age."
     },
     {
      "t": "How many stitches fit into 10 cm",
      "ok": true,
-     "why": "It lets you compare your piece with a pattern."
+     "why": "With this number, you can compare your piece with a pattern."
     }
    ]
   },
@@ -4220,15 +4220,15 @@ ICA.addUnit({
     {
      "t": "A bigger one",
      "ok": true,
-     "why": "Your stitches are too small, so make them bigger."
+     "why": "Your stitches are too small. With a bigger hook, they get bigger, and fewer of them fit into 10 cm."
     },
     {
      "t": "A smaller one",
-     "why": "Then even more stitches would fit into 10 cm."
+     "why": "With a smaller hook, even more stitches would fit into 10 cm."
     },
     {
      "t": "The same one, with a new grip",
-     "why": "A grip changes little. The hook size changes the stitch."
+     "why": "A new grip changes very little. To change the size of your stitches, you need another hook size."
     },
     {
      "t": "A steel one",
@@ -4244,20 +4244,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The notch",
-     "why": "It only catches the yarn."
+     "why": "The notch only catches the yarn."
     },
     {
      "t": "The throat",
-     "why": "It’s thin, so the loops would be tiny."
+     "why": "The throat is thin, so your loops would be tiny."
     },
     {
      "t": "The shaft",
      "ok": true,
-     "why": "It has the size that’s printed on the hook."
+     "why": "The size that’s printed on the hook is the size of the shaft."
     },
     {
      "t": "The handle",
-     "why": "The loops don’t reach it."
+     "why": "The loops don’t get as far as the handle."
     }
    ]
   },
@@ -4273,16 +4273,16 @@ ICA.addUnit({
     },
     {
      "t": "Yes, and a bigger hook will bring the stitches back",
-     "why": "A bigger hook changes the size, not the number."
+     "why": "With a bigger hook, the stitches get bigger, but you don’t get more of them."
     },
     {
      "t": "No, it’s the wrong kind of yarn",
-     "why": "Yarn doesn’t change the count."
+     "why": "The kind of yarn doesn’t change how many stitches you have."
     },
     {
      "t": "No, the number is changing, so stitches are being missed",
      "ok": true,
-     "why": "Tension changes the size only."
+     "why": "Tension only changes the size of the stitches. Here the number goes down in every row."
     }
    ]
   },
@@ -4294,20 +4294,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "30",
-     "why": "That’s one stitch for each centimeter. Yours are a little narrower."
+     "why": "You counted one stitch for each centimeter, but yours are a little narrower than that."
     },
     {
      "t": "36",
      "ok": true,
-     "why": "12 stitches × 3 parts of 10 cm."
+     "why": "30 cm is three times 10 cm, so you need 3 × 12 = 36 stitches."
     },
     {
      "t": "42",
-     "why": "That’s 12 more than 30, but the gauge has to be multiplied."
+     "why": "You added 12 to 30, but you have to multiply the gauge."
     },
     {
      "t": "120",
-     "why": "You multiplied 12 by 10. The width is 3 × 10 cm."
+     "why": "You multiplied 12 by 10, but the width is only 3 × 10 cm."
     }
    ]
   },
@@ -4319,16 +4319,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Half treble",
-     "why": "That’s US half double crochet."
+     "why": "Half treble is the UK name for US half double crochet."
     },
     {
      "t": "Treble",
-     "why": "That’s US double crochet."
+     "why": "Treble is the UK name for US double crochet."
     },
     {
      "t": "Double crochet",
      "ok": true,
-     "why": "UK names are one step up."
+     "why": "UK names are one step higher, so single becomes double."
     },
     {
      "t": "Slip stitch",
@@ -4345,19 +4345,19 @@ ICA.addUnit({
     {
      "t": "3",
      "ok": true,
-     "why": "Three chains reach the height of the stitch."
+     "why": "Three chains are about as tall as a US double crochet."
     },
     {
      "t": "1",
-     "why": "That’s for single crochet."
+     "why": "One chain is enough for a single crochet, but this stitch is taller."
     },
     {
      "t": "2",
-     "why": "That’s for half double crochet."
+     "why": "Two chains are for a half double crochet."
     },
     {
      "t": "4",
-     "why": "That’s for a US treble."
+     "why": "Four chains are for a US treble, which is taller."
     }
    ]
   },
@@ -4369,11 +4369,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "As US double crochet",
-     "why": "“htr” shows that the names are from the UK."
+     "why": "“Htr” shows that the pattern uses UK names, so “dc” isn’t the US stitch."
     },
     {
      "t": "As US half double crochet",
-     "why": "That’s what htr itself means."
+     "why": "US half double crochet is the htr itself, so “dc” must be another stitch."
     },
     {
      "t": "As a slip stitch",
@@ -4382,7 +4382,7 @@ ICA.addUnit({
     {
      "t": "As US single crochet",
      "ok": true,
-     "why": "Half treble is a UK name, so dc is the short stitch."
+     "why": "Half treble is a UK name, so the whole pattern uses UK names. There, dc is the short stitch."
     }
    ]
   },
@@ -4394,20 +4394,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "You go into the same stitch again",
-     "why": "That would be an increase."
+     "why": "If you go into the same stitch again, you make an increase."
     },
     {
      "t": "You pull through all three loops at once",
      "ok": true,
-     "why": "A double crochet closes in two steps."
+     "why": "For a half double, you close all three loops in one step. A double crochet needs two steps."
     },
     {
      "t": "You do one more yarn over before you go in",
-     "why": "That’s how a treble begins."
+     "why": "A treble begins like that, with one more yarn over."
     },
     {
      "t": "You chain one, and turn the work",
-     "why": "The stitch has to be closed first."
+     "why": "You can only turn after the stitch is closed."
     }
    ]
   },
@@ -4419,20 +4419,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "UK names: the stitch is US double crochet",
-     "why": "A UK treble takes three chains."
+     "why": "In UK names, a treble takes three chains and not four."
     },
     {
      "t": "UK names: the stitch is US single crochet",
-     "why": "That’s “dc” in UK names."
+     "why": "In UK names, US single crochet is called “dc” and not “tr”."
     },
     {
      "t": "US names: the stitch is UK double treble",
      "ok": true,
-     "why": "Four chains reach the height of a US treble."
+     "why": "Four chains are as tall as a US treble, and the UK name for that is double treble."
     },
     {
      "t": "US names: the stitch is UK treble",
-     "why": "UK treble is US double crochet."
+     "why": "A UK treble is a US double crochet, so a US pattern wouldn’t call it “tr”."
     }
    ]
   },
@@ -4445,19 +4445,19 @@ ICA.addUnit({
     {
      "t": "In the top of the ch 3 at the end of the row",
      "ok": true,
-     "why": "It counts as a stitch, so it needs a dc too."
+     "why": "The ch 3 counts as a stitch, so you have to put a dc into it at the end of the next row."
     },
     {
      "t": "In the first V, which should get a dc as well",
-     "why": "The ch 3 stands there already."
+     "why": "The new ch 3 already stands on the first V, so it doesn’t need a dc."
     },
     {
      "t": "In the yarn, which is too thin for the hook",
-     "why": "That changes the size, not the count."
+     "why": "Thin yarn changes the size of the stitches, but not the count."
     },
     {
      "t": "In the names, which are from the UK",
-     "why": "The names don’t remove stitches."
+     "why": "You can’t lose a stitch because of its name."
     }
    ]
   },
@@ -4469,20 +4469,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A bigger hook for the next round",
-     "why": "That changes the size, not the number."
+     "why": "With a bigger hook, the stitches get bigger, but you don’t get more of them."
     },
     {
      "t": "Two stitches worked into one stitch",
      "ok": true,
-     "why": "The round then has more stitches than the one before."
+     "why": "After an increase, the round has more stitches than the one before."
     },
     {
      "t": "One stitch that is skipped",
-     "why": "That makes the number smaller."
+     "why": "If you skip a stitch, you have fewer stitches than before."
     },
     {
      "t": "A chain at the start of the new round",
-     "why": "That gives height."
+     "why": "The chain at the start gives the round its height."
     }
    ]
   },
@@ -4494,20 +4494,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It makes a new corner",
-     "why": "Corners come from the ch 2."
+     "why": "The ch 2 makes a corner, not the slip stitch."
     },
     {
      "t": "It adds one more dc",
-     "why": "A slip stitch has almost no height."
+     "why": "A slip stitch has almost no height, so it can’t take the place of a dc."
     },
     {
      "t": "It joins the end of the round to its start",
      "ok": true,
-     "why": "The round is closed."
+     "why": "With the slip stitch, you close the round."
     },
     {
      "t": "It turns the work over",
-     "why": "You don’t turn in these rounds."
+     "why": "You don’t turn the work in these rounds."
     }
    ]
   },
@@ -4520,19 +4520,19 @@ ICA.addUnit({
     {
      "t": "It will start to wave",
      "ok": true,
-     "why": "Round 4 should have 24. There’s too much fabric."
+     "why": "Round 4 should have 24 stitches. With 30, there’s too much fabric."
     },
     {
      "t": "It will curl up like a bowl",
-     "why": "That happens with too few stitches."
+     "why": "The edge curls up when there are too few stitches."
     },
     {
      "t": "It will stay flat, because the number grows",
-     "why": "It has to grow by the same amount each time."
+     "why": "The number does grow, but it has to grow by the same amount each time."
     },
     {
      "t": "It will become a square",
-     "why": "A square needs four corners."
+     "why": "A square needs four corners, and this circle doesn’t have any."
     }
    ]
   },
@@ -4544,20 +4544,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One group of 3 dc",
-     "why": "That’s for a side hole."
+     "why": "One group of 3 dc goes into a side hole. A corner needs more."
     },
     {
      "t": "Six dc without a chain",
-     "why": "Without the ch 2, there’s no corner."
+     "why": "Without the ch 2 in the middle, you don’t get a corner."
     },
     {
      "t": "Three dc, ch 1, 3 dc, ch 1, 3 dc",
-     "why": "That’s one group too many."
+     "why": "You’d have three groups in the corner, and that’s one too many."
     },
     {
      "t": "Three dc, ch 2, 3 dc",
      "ok": true,
-     "why": "Two groups, with the new corner between them."
+     "why": "You make two groups, and the ch 2 between them is the new corner."
     }
    ]
   },
@@ -4569,20 +4569,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Double the stitches in one round",
-     "why": "The edge would wave."
+     "why": "If you double the stitches, there’s too much fabric and the edge waves."
     },
     {
      "t": "Turn the work after every round",
-     "why": "Turning doesn’t make a wall."
+     "why": "Turning the work doesn’t make the edge go up."
     },
     {
      "t": "Work one stitch in each stitch, with no increases",
      "ok": true,
-     "why": "The count stays the same, so the edge goes up."
+     "why": "The number of stitches stays the same, so the edge can’t get wider and goes up."
     },
     {
      "t": "Skip every sixth stitch in every round",
-     "why": "The basket would close like a ball."
+     "why": "The rounds would get smaller and smaller, and the basket would close like a ball."
     }
    ]
   },
@@ -4595,15 +4595,15 @@ ICA.addUnit({
     {
      "t": "Similar laces are known in many places, so a first inventor is hard to prove",
      "ok": true,
-     "why": "Oya, bibilla and kene are close relatives."
+     "why": "Oya, bibilla and kene, for example, are very similar to each other."
     },
     {
      "t": "It must be true, because each kind of lace always stays in the place where it began",
-     "why": "Techniques traveled with people and trade."
+     "why": "People traveled and traded, and they took their techniques with them."
     },
     {
      "t": "It must be crochet, because all lace is crochet",
-     "why": "Lace is also made with needles and bobbins."
+     "why": "People also make lace with needles and bobbins."
     },
     {
      "t": "It must be false, because villages don’t make lace",
@@ -4619,20 +4619,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A slip stitch",
-     "why": "That’s a dot."
+     "why": "The sign for a slip stitch is a dot."
     },
     {
      "t": "A chain",
      "ok": true,
-     "why": "It looks like one link of a chain."
+     "why": "The oval looks like one link of a chain."
     },
     {
      "t": "A single crochet",
-     "why": "That’s a cross."
+     "why": "The sign for a single crochet is a cross."
     },
     {
      "t": "A knot",
-     "why": "Knots aren’t shown in the chart."
+     "why": "Charts don’t have a sign for knots."
     }
    ]
   },
@@ -4644,20 +4644,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "At the bottom left",
-     "why": "Charts for rows begin at the bottom."
+     "why": "You begin at the bottom when a chart has rows, but a granny square has rounds."
     },
     {
      "t": "At the top",
-     "why": "No crochet chart in this unit begins there."
+     "why": "None of the crochet charts in this unit begin at the top."
     },
     {
      "t": "At any corner",
-     "why": "The corners come later."
+     "why": "You only get to the corners later."
     },
     {
      "t": "In the middle",
      "ok": true,
-     "why": "Rounds grow from the inside to the outside."
+     "why": "A granny square grows in rounds, from the inside to the outside."
     }
    ]
   },
@@ -4670,19 +4670,19 @@ ICA.addUnit({
     {
      "t": "8 times",
      "ok": true,
-     "why": "Once, and then 7 more."
+     "why": "You do it once, and then 7 more times."
     },
     {
      "t": "7 times",
-     "why": "That’s only the repeats after the first one."
+     "why": "You counted only the repeats. You also do it a first time."
     },
     {
      "t": "6 times",
-     "why": "Count the first time too."
+     "why": "You do it more often than that. Read the last number again, and count the first time too."
     },
     {
      "t": "14 times",
-     "why": "The part has two stitches, but you count the part once."
+     "why": "There are two stitches in the part, but you only count how often you do the whole part."
     }
    ]
   },
@@ -4694,20 +4694,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "You make 24 more single crochet",
-     "why": "The number isn’t a new job."
+     "why": "The number doesn’t ask you to make more stitches."
     },
     {
      "t": "You make one more sc in any place",
-     "why": "First find out where one is missing."
+     "why": "Before you add a stitch, find out where one is missing."
     },
     {
      "t": "You find the place where a stitch is missing",
      "ok": true,
-     "why": "The number in parentheses is a check."
+     "why": "The number in parentheses is there so that you can check your count."
     },
     {
      "t": "You change to a bigger hook for the next row",
-     "why": "The hook doesn’t change the count."
+     "why": "Another hook doesn’t change the number of stitches."
     }
    ]
   },
@@ -4719,20 +4719,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "24",
-     "why": "That would fit “sc in next 3, 2 sc in next”."
+     "why": "24 stitches would fit “sc in next 3, 2 sc in next”."
     },
     {
      "t": "30",
      "ok": true,
-     "why": "One repeat uses 5 stitches, and there are 6 repeats."
+     "why": "One repeat uses 5 stitches, and you do it 6 times. That’s 30."
     },
     {
      "t": "36",
-     "why": "That’s the number in the new round."
+     "why": "36 is the number of stitches in the new round."
     },
     {
      "t": "25",
-     "why": "That’s only 5 repeats."
+     "why": "You counted only 5 repeats, and there’s one more."
     }
    ]
   },
@@ -4744,20 +4744,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "12 g",
-     "why": "Twice as wide isn’t twice the area."
+     "why": "The cloth is twice as wide, but it’s also longer, so it needs more than twice the yarn."
     },
     {
      "t": "24 g",
-     "why": "That’s 4 swatches. The cloth has the area of 8."
+     "why": "24 g is enough for 4 swatches, but the cloth is as big as 8 of them."
     },
     {
      "t": "48 g",
      "ok": true,
-     "why": "400 ÷ 50 = 8, and 8 × 6 g = 48 g."
+     "why": "The cloth has 400 cm² and the swatch has 50. 400 ÷ 50 = 8, and 8 × 6 g = 48 g."
     },
     {
      "t": "120 g",
-     "why": "That would be enough for 20 swatches."
+     "why": "120 g would be enough for 20 swatches."
     }
    ]
   }

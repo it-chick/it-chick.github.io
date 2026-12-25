@@ -116,28 +116,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l1-x1", after:1, type:"mcq", q:"A dominant state’s leader says: “The current order and free trade benefit everyone equally, so any country that challenges them is an enemy of peace.” Which of E. H. Carr’s ideas fits a critique of this statement best?", options:[
-      {t:"The harmony of interests", ok:true, why:"Carr argued that the claim of a natural harmony of interests suited the powers that gained from the existing order. It made challengers look immoral, while presenting the satisfied powers’ interest as a good for all."},
-      {t:"Power over opinion", why:"Power over opinion is one of Carr’s three kinds of power: propaganda and persuasion. The leader’s claim is about who gains from an order and how that is hidden, which is the harmony of interests."},
-      {t:"Parsimony", why:"Parsimony means explaining a lot with few assumptions. It is a feature of theories, not a critique of what a leader says."},
-      {t:"Pure realism is sterile", why:"That is Carr’s warning about realism without goals. The leader’s claim is a liberal-sounding defense of the status quo, which Carr attacked with the harmony of interests."}
+      {t:"The harmony of interests", ok:true, why:"Carr argued that the powers that gained from the existing order liked to claim a natural harmony of interests. The claim made challengers look immoral, and it presented the satisfied powers’ interest as a good for all."},
+      {t:"Power over opinion", why:"Power over opinion is one of Carr’s three kinds of power, and it covers propaganda and persuasion. The leader’s claim is about who gains from an order and how that is hidden, which is the harmony of interests."},
+      {t:"Parsimony", why:"Parsimony means explaining a lot with few assumptions. You can praise a theory for it, but it doesn’t help you criticize what a leader says."},
+      {t:"Pure realism is sterile", why:"Carr gave that warning about realism without goals. The leader is defending the status quo in liberal-sounding words, and Carr attacked that with the harmony of interests."}
     ]},
     {id:"e4u2-l1-x9", after:3, type:"mcq", q:"In Waltz’s structural theory, why do balances of power form again and again?", options:[
-      {t:"Competition makes states copy what works or fall behind", ok:true, why:"This is Waltz’s mechanism. Balances are an outcome of competition in an anarchic system. No state has to plan them."},
-      {t:"Leaders are born with a strong desire to dominate others", why:"That is Morgenthau’s *animus dominandi*, a first-image idea. Waltz built his theory on the system, not on human nature."},
-      {t:"A world government divides power fairly", why:"There is no world government. That is what anarchy means."},
+      {t:"Competition makes states copy what works or fall behind", ok:true, why:"Waltz says that states compete in an anarchic system, and balances of power come out of that competition. No state has to plan them."},
+      {t:"Leaders are born with a strong desire to dominate others", why:"The desire to dominate is Morgenthau’s *animus dominandi*, a first-image idea. Waltz built his theory on the system, not on human nature."},
+      {t:"A world government divides power fairly", why:"There’s no world government. When theorists call the system anarchic, they mean that nobody stands above the states."},
       {t:"Democracies agree to share power equally", why:"Waltz’s theory doesn’t depend on the kind of government. All states face the same anarchic system."}
     ]},
     {id:"e4u2-l1-x10", after:3, type:"sort", q:"Does each claim fit classical realism (Carr, Morgenthau) or Waltz’s structural realism better?", buckets:["Classical realism","Structural realism"], items:[
-      {t:"The human desire to dominate drives politics among nations.", b:0, why:"Morgenthau’s *animus dominandi* roots power politics in human nature."},
-      {t:"Prudence, weighing the results of each action, is the highest political virtue.", b:0, why:"This is one of Morgenthau’s six principles."},
-      {t:"The anarchic system pushes states into similar behavior, whatever their leaders are like.", b:1, why:"This is Waltz’s third-image argument."},
-      {t:"The theory explains recurring patterns, not one government’s choice.", b:1, why:"Waltz insisted on this in “International Politics Is Not Foreign Policy” (1996)."},
-      {t:"Power over opinion is a kind of power alongside military and economic power.", b:0, why:"Carr named these three kinds of power in 1939."}
+      {t:"The human desire to dominate drives politics among nations.", b:0, why:"Morgenthau traced power politics back to human nature, and he called the desire to dominate *animus dominandi*."},
+      {t:"Prudence, weighing the results of each action, is the highest political virtue.", b:0, why:"Morgenthau, a classical realist, listed prudence among his six principles."},
+      {t:"The anarchic system pushes states into similar behavior, whatever their leaders are like.", b:1, why:"Waltz makes this argument. He explains behavior by the system, which is the third image, and not by leaders."},
+      {t:"The theory explains recurring patterns, not one government’s choice.", b:1, why:"Waltz insisted on this limit to his theory in “International Politics Is Not Foreign Policy” (1996)."},
+      {t:"Power over opinion is a kind of power alongside military and economic power.", b:0, why:"Carr, a classical realist, named these three kinds of power in 1939."}
     ]},
     {id:"e4u2-l1-x11", after:4, type:"match", q:"Match each critic of Waltz to the critique.", pairs:[
-      ["John Ruggie (1983)","His structure can’t explain the shift from medieval rule to sovereign states","Ruggie argued that the biggest change in the system’s history is outside the theory."],
-      ["Richard Ashley (1984)","It treats the state and anarchy as fixed facts and freezes history","“The Poverty of Neorealism” made this charge."],
-      ["Paul Schroeder (1994)","European states often hid or joined the stronger side instead of balancing","Schroeder was a historian of European diplomacy."]
+      ["John Ruggie (1983)","His structure can’t explain the shift from medieval rule to sovereign states","Ruggie argued that Waltz’s theory leaves out the biggest change in the history of the system."],
+      ["Richard Ashley (1984)","It treats the state and anarchy as fixed facts and freezes history","Ashley made this charge in “The Poverty of Neorealism”."],
+      ["Paul Schroeder (1994)","European states often hid or joined the stronger side instead of balancing","Schroeder was a historian of European diplomacy, so he tested the theory against what European states really did."]
     ]},
     {id:"e4u2-l1-x12", after:4, type:"explain", q:"Explain why E. H. Carr attacked the “utopians” of the 1920s, and why he also called pure realism “sterile”.", size:"3–4 sentences", hint:"One danger ignores power; the other has nothing to aim for.", model:"Carr argued that the hopes of the 1920s, that law, public opinion and the League would keep the peace, ignored power. He also argued that the harmony of interests suited the satisfied powers, which presented their own interest in the existing order as a morality for everyone. But he called pure realism sterile because power alone gives people no goal and no reason to act. So, for Carr, sound political thought combines hopes with hard facts.", points:["Says the utopians ignored power", "Explains the harmony of interests as serving the satisfied powers", "Explains why pure realism is sterile: no goal to aim for", "Concludes that Carr wanted hopes and hard facts combined"]}
    ],
@@ -224,30 +224,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l1-x2", after:1, type:"sort", q:"Which branch of realism does each claim belong to?", buckets:["Offensive realism","Defensive realism"], items:[
-      {t:"A great power that can become the dominant power in its own region should try to do so.", b:0, why:"Regional hegemony as the safest position is Mearsheimer’s central claim."},
-      {t:"Expansion usually provokes others to unite against you, so restraint is wiser.", b:1, why:"This is the defensive realist core: grabbing power is self-defeating."},
-      {t:"When great powers overexpand, groups at home and the strategic myths they spread are usually to blame.", b:1, why:"Jack Snyder’s *Myths of Empire* (1991) made this defensive realist argument."},
-      {t:"A distant great power should let local states balance first and step in only if they fail.", b:0, why:"Offshore balancing, with buck-passing, is part of Mearsheimer’s offensive realism."},
-      {t:"Since intentions can never be known for certain, maximizing relative power is the safest bet.", b:0, why:"Both branches note uncertainty, but drawing the conclusion “maximize power” is offensive realism."}
+      {t:"A great power that can become the dominant power in its own region should try to do so.", b:0, why:"Mearsheimer’s central claim is that regional hegemony is the safest position for a great power."},
+      {t:"Expansion usually provokes others to unite against you, so restraint is wiser.", b:1, why:"Defensive realists think that grabbing power is self-defeating, because other states unite against you."},
+      {t:"When great powers overexpand, groups at home and the strategic myths they spread are usually to blame.", b:1, why:"Jack Snyder is a defensive realist, and he made this argument in *Myths of Empire* (1991)."},
+      {t:"A distant great power should let local states balance first and step in only if they fail.", b:0, why:"This strategy is called offshore balancing. Together with buck-passing, it’s part of Mearsheimer’s offensive realism."},
+      {t:"Since intentions can never be known for certain, maximizing relative power is the safest bet.", b:0, why:"Both branches accept that intentions are uncertain. Only offensive realists conclude from this that states should maximize their power."}
     ]},
     {id:"e4u2-l1-x8", after:1, type:"explain", q:"Offensive and defensive realists share the same starting assumptions, yet reach opposite advice for a great power. Explain how each gets from those assumptions to its conclusion, and how Jack Snyder explains why great powers overexpand anyway.", size:"3–5 sentences", hint:"One branch reasons from uncertainty about intentions; the other from how other states react.", model:"Both start from anarchy, uncertainty about others’ intentions and survival as the main goal. Mearsheimer reasons that no state can be sure what others intend, so the safest course is to maximize relative power. Oceans make global hegemony impossible, so great powers seek regional hegemony and try to stop rivals gaining it elsewhere. Defensive realists reason from how others react: expansion usually backfires because others unite against it, so a state should seek enough power, not the most. Snyder explains overexpansion by groups at home that gain from it and the strategic myths they spread.", points:["Names the shared assumptions, such as anarchy, uncertainty about intentions and survival", "Explains Mearsheimer’s reasoning: maximize relative power and seek regional hegemony", "Explains the defensive realists’ reasoning: expansion backfires because others unite against it", "Gives Snyder’s explanation of overexpansion: groups at home and strategic myths"]},
     {id:"e4u2-l1-x4", after:2, type:"mcq", q:"An analyst is convinced that a rival government is building up its army mainly because it feels insecure. Which policy does Jervis’s spiral model suggest, and what is its risk?", options:[
-      {t:"Reassurance; but if the rival is aggressive, it may invite more demands", ok:true, why:"The spiral model treats insecurity as the problem, so it suggests reassurance and arms-control offers. Jervis stressed that misjudging which model fits is costly either way."},
-      {t:"Firm deterrence and clear threats; if the analyst is wrong, nothing is lost", why:"That is the deterrence model’s advice, and it also has a cost: against an insecure rival, threats feed the spiral."},
-      {t:"Doing nothing, because the security dilemma solves itself", why:"Neither model says the dilemma solves itself; both ask what policy reduces danger."},
-      {t:"Seeking regional hegemony to remove the threat for good", why:"That is offensive realist advice, not the spiral model’s."}
+      {t:"Reassurance; but if the rival is aggressive, it may invite more demands", ok:true, why:"In the spiral model, the problem is insecurity, so the model suggests reassurance and arms-control offers. Jervis stressed that you pay a price if you pick the wrong model, in either direction."},
+      {t:"Firm deterrence and clear threats; if the analyst is wrong, nothing is lost", why:"The deterrence model would give this advice, and it isn’t free of risk. If the rival is insecure, threats feed the spiral."},
+      {t:"Doing nothing, because the security dilemma solves itself", why:"Neither of Jervis’s models says that the dilemma solves itself. Both ask which policy reduces the danger."},
+      {t:"Seeking regional hegemony to remove the threat for good", why:"An offensive realist would give this advice. The spiral model starts from the rival’s insecurity."}
     ]},
     {id:"e4u2-l1-x3", after:3, type:"mcq", q:"Two neighbors both build their forces around fixed coastal guns and short-range air defenses that cannot be used to invade, and defending is far cheaper than attacking. Which of Jervis’s four worlds are they in?", options:[
-      {t:"Doubly stable: defense has the edge, and forces look defensive", ok:true, why:"Each can be safe without threatening the other, so the security dilemma has little bite."},
-      {t:"Doubly dangerous: the strongest and most unstable form of the dilemma", why:"That world needs an attack advantage and forces that can’t be told apart; here both conditions point the other way."},
-      {t:"No dilemma, but risky, because attack has the edge", why:"Here defense, not attack, has the edge."},
-      {t:"A dilemma, but manageable, because forces look alike", why:"These forces are easy to tell apart: coastal guns and short-range air defenses can’t invade."}
+      {t:"Doubly stable: defense has the edge, and forces look defensive", ok:true, why:"Each neighbor can be safe without threatening the other, so the security dilemma is weak here."},
+      {t:"Doubly dangerous: the strongest and most unstable form of the dilemma", why:"For that world, attack must have the advantage and forces must be impossible to tell apart. Here, both conditions point the other way."},
+      {t:"No dilemma, but risky, because attack has the edge", why:"In this case, defending is far cheaper than attacking, so attack doesn’t have the edge."},
+      {t:"A dilemma, but manageable, because forces look alike", why:"You can easily tell these forces apart, because coastal guns and short-range air defenses can’t invade."}
     ]},
     {id:"e4u2-l6-x1", after:4, type:"mcq", q:"An official says: “We know our neighbor is building submarines. Our real problem is that we can’t tell whether they are for defending its coast or for attacking our shipping.” In Booth and Wheeler’s terms, which part of the security dilemma is she describing?", options:[
-      {t:"The dilemma of interpretation", ok:true, why:"She is unsure what the other side intends. Booth and Wheeler call this the dilemma of interpretation. The dilemma of response comes next: what to do about it."},
-      {t:"The dilemma of response", why:"The dilemma of response is about choosing what to do. She hasn’t reached that step: she is still trying to read the neighbor’s intentions."},
-      {t:"Buck-passing", why:"Buck-passing means letting another state carry the cost of balancing. Nothing in her statement is about another state."},
-      {t:"Regional hegemony", why:"Regional hegemony is Mearsheimer’s goal of being the only great power in a region. Her statement is about reading a neighbor’s intentions."}
+      {t:"The dilemma of interpretation", ok:true, why:"The official is unsure what the other side intends, and Booth and Wheeler call this the dilemma of interpretation. The dilemma of response comes next, when she has to decide what to do about it."},
+      {t:"The dilemma of response", why:"The dilemma of response is about choosing what to do. The official hasn’t reached that step, because she’s still trying to read the neighbor’s intentions."},
+      {t:"Buck-passing", why:"Buck-passing means letting another state carry the cost of balancing. The official doesn’t mention any other state that could do that."},
+      {t:"Regional hegemony", why:"Regional hegemony means being the only great power in a region, which is the goal that Mearsheimer describes. The official is trying to read a neighbor’s intentions."}
     ]}
    ],
    apply:{intro:"Use the realist tools on public material. Keep your notes private; the aim is clear reasoning.", tasks:[
@@ -336,38 +336,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l7-x2", after:1, type:"mcq", q:"In Schweller’s “Bandwagoning for Profit” (1994), which kind of state is most likely to join a rising power to gain from it?", options:[
-      {t:"A revisionist state that wants to change the existing order", ok:true, why:"Schweller argued that revisionist states may see a rising power as an opportunity, while satisfied states resist it."},
-      {t:"A satisfied state that wants to keep the existing order as it is", why:"Satisfied states have most to lose from a rising challenger, so Schweller expects them to resist it."},
-      {t:"Any state that feels very afraid", why:"Schweller’s point was that bandwagoning is often about gain, not fear."},
-      {t:"Only great powers far from the region", why:"Schweller’s argument is about the goals of states, not their distance or size."}
+      {t:"A revisionist state that wants to change the existing order", ok:true, why:"Schweller argued that a revisionist state may see a rising power as an opportunity, while satisfied states resist it."},
+      {t:"A satisfied state that wants to keep the existing order as it is", why:"A satisfied state has the most to lose from a rising challenger, so Schweller expects it to resist."},
+      {t:"Any state that feels very afraid", why:"Schweller wanted to show that states often bandwagon because they hope to gain something, not because they’re afraid."},
+      {t:"Only great powers far from the region", why:"Schweller looks at the goals of states, not at how far away or how big they are."}
     ]},
     {id:"e4u2-l7-x3", after:2, type:"mcq", q:"Why can neoclassical realism explain one government’s slow response to a threat, when Waltz’s theory says it can’t?", options:[
-      {t:"It adds factors inside the state, such as divided elites", ok:true, why:"Neoclassical realists keep Waltz’s system but add transmission belts at home. That lets them explain particular foreign policies, such as underbalancing."},
-      {t:"It drops anarchy and the international system altogether", why:"It keeps the system as the main source of pressure. It adds politics at home; it doesn’t remove the system."},
-      {t:"It says human nature alone decides foreign policy", why:"That is closer to classical realism. Neoclassical realism looks at institutions, elites and leaders’ images inside a state."},
-      {t:"It assumes all states respond to threats in the same way", why:"The opposite: it explains why states facing the same pressure respond differently."}
+      {t:"It adds factors inside the state, such as divided elites", ok:true, why:"Neoclassical realists keep Waltz’s system but add transmission belts at home. With these, they can explain particular foreign policies, such as underbalancing."},
+      {t:"It drops anarchy and the international system altogether", why:"Neoclassical realism still sees the system as the main source of pressure. It adds politics at home without removing the system."},
+      {t:"It says human nature alone decides foreign policy", why:"Classical realism is closer to that view. Neoclassical realism looks at institutions, elites and leaders’ images inside a state."},
+      {t:"It assumes all states respond to threats in the same way", why:"Neoclassical realism says the opposite. It explains why states respond differently when they face the same pressure."}
     ]},
     {id:"e4u2-l1-x5", after:3, type:"match", q:"Match each scholar to the claim they are known for.", pairs:[
-      ["Stephen Walt (1987)","States balance against threats: power, nearness, offensive capability and intentions","Walt’s balance of threat refined the balance of power."],
-      ["Randall Schweller (1994)","Revisionist states often bandwagon for profit, not out of fear","“Bandwagoning for Profit” brought revisionist motives back in."],
-      ["Kuik Cheng-Chwee (2008)","Smaller states can hedge, mixing engagement with insurance","Kuik studied Malaysia’s and Singapore’s responses to a rising China."],
-      ["Gideon Rose (1998)","Named neoclassical realism: system pressures filtered through politics at home","His review article in *World Politics* gave the branch its name."],
-      ["Graham Allison (2017)","Counted 12 wars in 16 cases of a rising power challenging a ruling one","*Destined for War* popularized “Thucydides’s Trap”."]
+      ["Stephen Walt (1987)","States balance against threats: power, nearness, offensive capability and intentions","Walt refined the balance of power with his balance of threat, which adds more than power alone."],
+      ["Randall Schweller (1994)","Revisionist states often bandwagon for profit, not out of fear","Schweller’s article “Bandwagoning for Profit” made realists pay attention to revisionist motives again."],
+      ["Kuik Cheng-Chwee (2008)","Smaller states can hedge, mixing engagement with insurance","Kuik studied how Malaysia and Singapore responded to a rising China."],
+      ["Gideon Rose (1998)","Named neoclassical realism: system pressures filtered through politics at home","Rose gave the branch its name in a review article in *World Politics*."],
+      ["Graham Allison (2017)","Counted 12 wars in 16 cases of a rising power challenging a ruling one","Allison’s book *Destined for War* made the phrase “Thucydides’s Trap” popular."]
     ]},
-    {id:"e4u2-l7-x1", after:3, type:"number", q:"In Allison’s list of 16 cases, 4 ended without war. What percentage of the cases ended without war?", answer:25, tol:0, unit:"%", why:"4 ÷ 16 × 100 = 25. So 25% ended without war, and 75% (12 of 16) ended in war.", wrongs:[{v:75, why:"75% is the share that ended **in** war (12 of 16). The question asks about the cases that ended without war."},{v:4, why:"4 is the number of cases, not the percentage. Divide 4 by 16 and multiply by 100."},{v:0.25, why:"0.25 is the share as a decimal. Multiply by 100 to get a percentage: 25%."}]},
+    {id:"e4u2-l7-x1", after:3, type:"number", q:"In Allison’s list of 16 cases, 4 ended without war. What percentage of the cases ended without war?", answer:25, tol:0, unit:"%", why:"Divide the 4 cases by 16 and multiply by 100: 4 ÷ 16 × 100 = 25. So 25% ended without war, and 75% (12 of 16) ended in war.", wrongs:[{v:75, why:"You found the share that ended **in** war, which is 75% (12 of 16). The question asks about the cases that ended without war."},{v:4, why:"You gave the number of cases, but the question asks for a percentage. Divide 4 by 16 and multiply by 100."},{v:0.25, why:"You gave the share as a decimal. Multiply 0.25 by 100 to get a percentage: 25%."}]},
     {id:"e4u2-l1-x6", after:4, type:"mcq", q:"A scholar explains a war by the ruling party’s ideology, a coalition of groups at home and popular nationalism, and calls the explanation realist. Which critique would Legro and Moravcsik (1999) make?", options:[
-      {t:"Realism that absorbs all these loses its distinct core", ok:true, why:"If realism absorbs ideology, domestic coalitions and nationalism, it loses what made it different from other theories. That was the argument of “Is Anybody Still a Realist?”."},
-      {t:"Realism should never use evidence from inside states", why:"Neoclassical realists do use domestic factors; the critique is about whether these become the main explanation."},
-      {t:"Wars can only be explained by human nature", why:"That is closer to early classical realism, and it is not Legro and Moravcsik’s point."},
-      {t:"Realism is true by definition, so the explanation must be right", why:"A critique asks whether an explanation fits the theory’s claims, not whether the theory is true by definition."}
+      {t:"Realism that absorbs all these loses its distinct core", ok:true, why:"If realism takes in ideology, domestic coalitions and nationalism, it loses what made it different from other theories. Legro and Moravcsik argued this in “Is Anybody Still a Realist?”."},
+      {t:"Realism should never use evidence from inside states", why:"Neoclassical realists do use domestic factors. Legro and Moravcsik’s critique asks whether these factors become the main explanation."},
+      {t:"Wars can only be explained by human nature", why:"Early classical realism is closer to that view, but Legro and Moravcsik don’t argue this."},
+      {t:"Realism is true by definition, so the explanation must be right", why:"Critics ask whether an explanation fits what the theory claims. They can’t take a theory as true by definition."}
     ]},
     {id:"e4u2-l1-x7", after:4, type:"spot", q:"A classmate’s seminar notes on realism. Tap the claims that are wrong.", ask:"wrong", parts:[
-      {t:"Herz named the security dilemma in 1950.", flag:false, why:"Accurate: John Herz, “Idealist Internationalism and the Security Dilemma”, *World Politics*, 1950."}," ",
-      {t:"Waltz argued that human nature is the root cause of war between states.", flag:true, why:"That is classical realism. Waltz’s structural theory explains recurring patterns by the anarchic system, not human nature."}," ",
-      {t:"Mearsheimer thinks global hegemony is out of reach, so great powers aim at regional hegemony.", flag:false, why:"Accurate: the “stopping power of water” is his reason."}," ",
-      {t:"Neoclassical realism ignores politics at home.", flag:true, why:"The opposite: it adds domestic factors as “transmission belts” between system pressures and policy."}," ",
-      {t:"Allison found that every case of a rising power challenging a ruling one ended in war.", flag:true, why:"He counted 12 wars in 16 cases; four ended without war."}," ",
-      {t:"Carr warned against pure realism as well as utopianism.", flag:false, why:"Accurate: he called pure realism sterile."}
+      {t:"Herz named the security dilemma in 1950.", flag:false, why:"The note is accurate. John Herz used the term in “Idealist Internationalism and the Security Dilemma”, *World Politics*, 1950."}," ",
+      {t:"Waltz argued that human nature is the root cause of war between states.", flag:true, why:"Classical realists point to human nature. Waltz’s structural theory explains recurring patterns by the anarchic system."}," ",
+      {t:"Mearsheimer thinks global hegemony is out of reach, so great powers aim at regional hegemony.", flag:false, why:"This claim is accurate. Mearsheimer’s reason is what he calls the “stopping power of water”."}," ",
+      {t:"Neoclassical realism ignores politics at home.", flag:true, why:"Neoclassical realism does the opposite. It adds domestic factors as “transmission belts” between system pressures and policy."}," ",
+      {t:"Allison found that every case of a rising power challenging a ruling one ended in war.", flag:true, why:"Allison counted 12 wars in 16 cases, so four cases ended without war."}," ",
+      {t:"Carr warned against pure realism as well as utopianism.", flag:false, why:"Your classmate has this right, because Carr called pure realism sterile."}
     ]}
    ],
    apply:{intro:"Use these tools on public sources. There are no right conclusions, only clear reasoning with evidence.", tasks:[
@@ -454,30 +454,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l2-x1", after:0, type:"sort", q:"Which strand of liberalism does each claim come from?", buckets:["Commercial","Republican","Institutional"], items:[
-      {t:"Rising trade between two rivals raises the cost of any war between them.", b:0, why:"Trade ties are the commercial strand’s core mechanism."},
-      {t:"Leaders who must face voters and parliaments find costly wars harder to start.", b:1, why:"Governments at home shaping foreign policy is the republican strand."},
-      {t:"A monitoring body that publishes who keeps the rules makes cheating less tempting.", b:2, why:"Rules and organizations that help states cooperate are the institutional strand."},
-      {t:"A standing forum lowers the cost of negotiating each new deal.", b:2, why:"A body that makes cooperation easier belongs to the institutional strand."},
-      {t:"Firms with investments abroad lobby their governments against conflict with host countries.", b:0, why:"Economic ties creating interests in peace is commercial liberalism."}
+      {t:"Rising trade between two rivals raises the cost of any war between them.", b:0, why:"Commercial liberals expect trade ties to make war too costly, so this claim belongs to them."},
+      {t:"Leaders who must face voters and parliaments find costly wars harder to start.", b:1, why:"The republican strand looks at how governments at home shape foreign policy."},
+      {t:"A monitoring body that publishes who keeps the rules makes cheating less tempting.", b:2, why:"The institutional strand is about rules and organizations that help states cooperate, and this body is one of them."},
+      {t:"A standing forum lowers the cost of negotiating each new deal.", b:2, why:"The forum makes cooperation easier, so the claim belongs to the institutional strand."},
+      {t:"Firms with investments abroad lobby their governments against conflict with host countries.", b:0, why:"In commercial liberalism, economic ties give people an interest in peace, as they do for these firms."}
     ]},
     {id:"e4u2-l2-x2", after:2, type:"mcq", q:"A state whose banks run a payment-messaging network used worldwide threatens to cut a rival’s banks off from it. Which idea fits best?", options:[
-      {t:"Weaponized interdependence: control of a hub creates a chokepoint", ok:true, why:"Farrell and Newman (2019) showed how control over hubs in global networks becomes a tool of pressure."},
-      {t:"Complex interdependence shows that force has no role, so the threat cannot matter", why:"Keohane and Nye described an ideal type, and this is economic, not military, pressure. Interdependence can be used as power."},
-      {t:"The shadow of the future makes the threat impossible", why:"The shadow of the future is about expecting to meet again. It doesn’t stop a state from using a hub as a weapon."},
-      {t:"Hegemonic stability theory says only the hegemon may join networks", why:"The theory is about who keeps an open economy stable, not who may join networks."}
+      {t:"Weaponized interdependence: control of a hub creates a chokepoint", ok:true, why:"Farrell and Newman (2019) showed how a state that controls a hub in a global network can use it to put pressure on others."},
+      {t:"Complex interdependence shows that force has no role, so the threat cannot matter", why:"Keohane and Nye described an ideal type, and the pressure here is economic, not military. States can use interdependence as power."},
+      {t:"The shadow of the future makes the threat impossible", why:"The shadow of the future means that states expect to meet again. It doesn’t stop a state from using a hub as a weapon."},
+      {t:"Hegemonic stability theory says only the hegemon may join networks", why:"Hegemonic stability theory asks who keeps an open economy stable. It doesn’t say who may join networks."}
     ]},
     {id:"e4u2-l2-x8", after:2, type:"explain", q:"A small country sends most of its exports to one large neighbor. Its banks make payments through a messaging network based in a third country that buys little from it. Explain how a commercial liberal would read these ties. Then explain the two different ways, from Hirschman and from Farrell and Newman, in which they could be used against the small country.", size:"3–5 sentences", hint:"One kind of power comes from who depends more; the other from who controls the hub.", model:"A commercial liberal sees the heavy trade as a brake on conflict, because a quarrel would cost both sides too much. But interdependence is also a source of power. Hirschman’s point is about unequal dependence: the small country needs its neighbor’s market more than the neighbor needs its goods, so the neighbor gains influence. Farrell and Newman’s point is about networks: the third country controls the hub the banks use, so it can watch their payments (the panopticon effect) or cut them off (the chokepoint effect), even though it buys little from them. The same ties can restrain conflict or become tools of pressure.", points:["Explains the commercial liberal view that trade raises the cost of conflict", "Applies Hirschman: the neighbor gains influence because the small country depends on it more", "Applies Farrell and Newman: control of the hub lets the third country watch or cut off payments", "Notes that the third country’s power comes from the hub, not from trade volume", "Concludes that the same ties can restrain conflict or give power"]},
     {id:"e4u2-l2-x3", after:3, type:"mcq", q:"Using Krasner’s definition, which of these is best described as an international regime?", options:[
-      {t:"Shared rules on ozone-harming chemicals", ok:true, why:"Many states follow the same principles, norms, rules and decision procedures here, built around the Montreal Protocol. A regime is that set in one issue area."},
+      {t:"Shared rules on ozone-harming chemicals", ok:true, why:"A regime is a set of principles, norms, rules and decision procedures in one issue area. Many states share such a set for these chemicals, built around the Montreal Protocol."},
       {t:"A single joint statement after a two-day summit", why:"One statement may add to a regime, but on its own it isn’t a set of shared expectations and procedures."},
-      {t:"One country’s export-control law", why:"A national law is domestic; a regime is shared among states."},
-      {t:"A company’s internal code of conduct", why:"A private code may matter, but it isn’t a set of rules around which states’ expectations meet."}
+      {t:"One country’s export-control law", why:"A national law applies inside one country, but a regime is shared among states."},
+      {t:"A company’s internal code of conduct", why:"A company’s code may matter, but it isn’t a set of rules around which states’ expectations meet."}
     ]},
     {id:"e4u2-l2-x4", after:4, type:"mcq", q:"In the 1970s many expected the post-war economic institutions to weaken as US dominance declined. What was Keohane’s answer in *After Hegemony* (1984)?", options:[
-      {t:"Institutions can persist without a hegemon", ok:true, why:"They keep providing information and lowering the costs of cooperation. Once built, institutions are cheaper to keep than to rebuild, so states keep them for their own reasons."},
-      {t:"Institutions would collapse, just as hegemonic stability theory predicted", why:"That was the expectation Keohane challenged."},
-      {t:"A new hegemon would quickly replace the United States", why:"Keohane’s argument didn’t depend on a new hegemon; it explained cooperation “after hegemony”."},
-      {t:"Institutions only matter between democracies", why:"Keohane’s argument is about rational states in general, not the kind of government."}
+      {t:"Institutions can persist without a hegemon", ok:true, why:"Institutions keep providing information and lowering the costs of cooperation. They’re cheaper to keep than to rebuild, so states keep them for their own reasons."},
+      {t:"Institutions would collapse, just as hegemonic stability theory predicted", why:"Many people expected this, but Keohane challenged that expectation."},
+      {t:"A new hegemon would quickly replace the United States", why:"Keohane’s argument didn’t depend on a new hegemon. He explained how states can cooperate “after hegemony”."},
+      {t:"Institutions only matter between democracies", why:"Keohane writes about rational states in general, whatever kind of government they have."}
     ]}
    ],
    apply:{intro:"Look for liberal mechanisms, and their limits, in public sources. No accounts or purchases are needed.", tasks:[
@@ -556,31 +556,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l2-x6", after:0, type:"mcq", q:"Kenji points out that democracies have fought many wars against non-democracies. Which claim does this evidence challenge?", options:[
-      {t:"The monadic claim that democracies are more peaceful in general", ok:true, why:"Wars between democracies and non-democracies are evidence against the monadic claim, not the dyadic one."},
-      {t:"The dyadic claim that democracies rarely or never fight each other", why:"The dyadic claim is only about pairs of democracies, so these wars don’t count against it."},
-      {t:"Hegemonic stability theory", why:"That theory is about who keeps the world economy stable, not about the kind of government and war."},
-      {t:"Complex interdependence", why:"Kenji’s point concerns the kind of government and war, not interdependence."}
+      {t:"The monadic claim that democracies are more peaceful in general", ok:true, why:"The monadic claim says that democracies are more peaceful toward everyone, so their wars against non-democracies count against it. They don’t count against the dyadic claim."},
+      {t:"The dyadic claim that democracies rarely or never fight each other", why:"The dyadic claim is only about pairs of democracies, so wars against non-democracies don’t count against it."},
+      {t:"Hegemonic stability theory", why:"Hegemonic stability theory is about who keeps the world economy stable. It doesn’t connect war with the kind of government."},
+      {t:"Complex interdependence", why:"Kenji is talking about war and the kind of government, not about interdependence."}
     ]},
     {id:"e4u2-l8-x1", after:1, type:"mcq", q:"Suppose a researcher finds that two democracies in a crisis stepped back mainly because each leader feared losing the next election if the country went to war. Which explanation does this evidence support most?", options:[
-      {t:"The institutions explanation: elections make costly wars hard to start", ok:true, why:"Fear of voters is a constraint from democratic institutions. Maoz and Russett tested this against the norms explanation."},
-      {t:"The norms explanation: democracies expect each other to settle by compromise", why:"The norms account rests on shared habits of compromise. Here the leaders acted from fear of the voters, which is an institutional constraint."},
-      {t:"Gartzke’s capitalist peace", why:"Gartzke points to markets and shared interests. This evidence is about elections."},
-      {t:"Layne’s claim that power decided the crisis", why:"Layne points to the military balance and national interest. This evidence is about voters."}
+      {t:"The institutions explanation: elections make costly wars hard to start", ok:true, why:"The leaders were afraid of their voters, and that fear comes from democratic institutions. Maoz and Russett tested this explanation against the norms explanation."},
+      {t:"The norms explanation: democracies expect each other to settle by compromise", why:"The norms explanation rests on shared habits of compromise. These leaders acted because they were afraid of the voters, which is an institutional constraint."},
+      {t:"Gartzke’s capitalist peace", why:"Gartzke points to markets and shared interests, but this evidence is about elections."},
+      {t:"Layne’s claim that power decided the crisis", why:"Layne points to the military balance and national interest, but this evidence is about voters."}
     ]},
     {id:"e4u2-l2-x5", after:2, type:"match", q:"Match each critic of the democratic peace with their argument.", pairs:[
-      ["Christopher Layne (1994)","Crises between democracies such as Fashoda (1898) were settled by power and interest","“Kant or Cant” used near-war crises between democracies."],
-      ["David Spiro (1994)","With so few democracies, the peace may be due to chance","He questioned the pattern’s statistical significance."],
-      ["Sebastian Rosato (2003)","The proposed causal mechanisms don’t hold up case by case","“The Flawed Logic of Democratic Peace Theory” targeted the mechanisms."],
-      ["Erik Gartzke (2007)","Market economies and shared interests explain much of the pattern","He called this the capitalist peace."],
-      ["Mansfield and Snyder (2005)","States partway through a change to democracy can be especially war-prone","*Electing to Fight* studied democratizing states."]
+      ["Christopher Layne (1994)","Crises between democracies such as Fashoda (1898) were settled by power and interest","In “Kant or Cant”, Layne looked at crises in which democracies nearly went to war with each other."],
+      ["David Spiro (1994)","With so few democracies, the peace may be due to chance","Spiro asked whether the pattern is statistically significant at all."],
+      ["Sebastian Rosato (2003)","The proposed causal mechanisms don’t hold up case by case","In “The Flawed Logic of Democratic Peace Theory”, Rosato attacked the mechanisms that are supposed to cause the peace."],
+      ["Erik Gartzke (2007)","Market economies and shared interests explain much of the pattern","Gartzke called his explanation the capitalist peace."],
+      ["Mansfield and Snyder (2005)","States partway through a change to democracy can be especially war-prone","Mansfield and Snyder studied states that were becoming democracies in *Electing to Fight*."]
     ]},
     {id:"e4u2-l2-x7", after:4, type:"spot", q:"A student summary of the debate on liberal order. Tap the claims that are wrong.", ask:"wrong", parts:[
-      {t:"Ikenberry argues that winners who bind themselves through institutions make their power less threatening.", flag:false, why:"Accurate: this is the core of *After Victory* (2001)."}," ",
-      {t:"In *Liberal Leviathan* he describes the post-1945 order as free of any hierarchy.", flag:true, why:"He calls it liberal **and hierarchical**: built around US leadership."}," ",
-      {t:"US alliances in East Asia mostly took a hub-and-spokes form.", flag:false, why:"Accurate: separate two-country alliances, which Victor Cha explained partly as a way to restrain allies."}," ",
-      {t:"Acharya argues a multiplex world of many actors and ideas is emerging.", flag:false, why:"Accurate: this is the argument of *The End of American World Order* (2014)."}," ",
-      {t:"All critics agree the order benefited every state equally.", flag:true, why:"Many critics argue the opposite: that it existed alongside empire, coups and unequal economic rules."}," ",
-      {t:"Mearsheimer argued that the liberal order was bound to fail.", flag:false, why:"Accurate: “Bound to Fail” (2019)."}
+      {t:"Ikenberry argues that winners who bind themselves through institutions make their power less threatening.", flag:false, why:"This is accurate, and it’s the core of Ikenberry’s *After Victory* (2001)."}," ",
+      {t:"In *Liberal Leviathan* he describes the post-1945 order as free of any hierarchy.", flag:true, why:"Ikenberry calls the order liberal **and hierarchical**, because it was built around US leadership."}," ",
+      {t:"US alliances in East Asia mostly took a hub-and-spokes form.", flag:false, why:"The summary is accurate here. These were separate two-country alliances, and Victor Cha explained them partly as a way to restrain allies."}," ",
+      {t:"Acharya argues a multiplex world of many actors and ideas is emerging.", flag:false, why:"Acharya does argue this, in *The End of American World Order* (2014)."}," ",
+      {t:"All critics agree the order benefited every state equally.", flag:true, why:"Many critics argue the opposite. They say that the order existed alongside empire, coups and unequal economic rules."}," ",
+      {t:"Mearsheimer argued that the liberal order was bound to fail.", flag:false, why:"This claim is accurate. Mearsheimer’s 2019 article is even called “Bound to Fail”."}
     ]}
    ],
    apply:{intro:"Test liberal claims against real cases. Encyclopedias and library history books are enough.", tasks:[
@@ -675,24 +675,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l3-x1", after:3, type:"mcq", q:"In Wendt’s terms, a state respects a neighbor’s borders only because it calculates that invading would cost more than it gains. Which degree of internalization is this?", options:[
-      {t:"The second degree: price", ok:true, why:"The state follows the rule because it serves its self-interest, after weighing costs and benefits. It is not forced, and it doesn’t accept the rule as right."},
-      {t:"The first degree: force", why:"Force means the state is made to comply, for example by an occupying army. Here it chooses after a calculation."},
-      {t:"The third degree: legitimacy", why:"Legitimacy would mean the state accepts the rule as right in itself, whatever the cost calculation."},
-      {t:"None: Wendt says only material power matters", why:"Wendt argued the opposite: shared ideas shape what material power means."}
+      {t:"The second degree: price", ok:true, why:"The state follows the rule because this serves its self-interest, after it has weighed costs and benefits. Nobody forces it, and it doesn’t accept the rule as right."},
+      {t:"The first degree: force", why:"Force means that somebody makes the state comply, for example an occupying army. Here, the state chooses after a calculation."},
+      {t:"The third degree: legitimacy", why:"With legitimacy, the state would accept the rule as right in itself, whatever the costs and benefits."},
+      {t:"None: Wendt says only material power matters", why:"Wendt argued the opposite. He said that shared ideas shape what material power means."}
     ]},
     {id:"e4u2-l3-x8", after:3, type:"explain", q:"Wendt says a friendly Kantian culture of anarchy held only by force is fragile, while a hostile Hobbesian culture held by legitimacy is very hard to change. Explain why, using his degrees of internalization.", size:"3–4 sentences", hint:"Think of the three reasons someone might pay a fine.", model:"Wendt argues that self-help isn’t a fact of anarchy but an institution: it depends on how states read each other and what they come to expect. Each culture of anarchy can be held at three degrees. At the first, actors follow the rules because they are forced to; at the second, because it pays; at the third, because they accept the rules as right. Rules held only by force collapse when the force goes, so a Kantian culture held that way is fragile. But enemies who believe enmity is natural and right will keep the rivalry going even when nobody forces them.", points:["Says self-help is an institution, not a fact of anarchy", "Describes the three degrees: force, self-interest and legitimacy", "Explains why rules held by force break when the force goes", "Explains why rules accepted as right last, even hostile ones"]},
     {id:"e4u2-l3-x2", after:5, type:"sort", q:"Which logic of action best describes each choice?", buckets:["Logic of consequences","Logic of appropriateness","Logic of arguing"], items:[
-      {t:"A minister supports a trade deal after models show it will add jobs.", b:0, why:"Choosing by expected results is the logic of consequences."},
-      {t:"A diplomat attends a ceremony because that is what an ambassador does.", b:1, why:"Doing what one’s role requires is the logic of appropriateness."},
-      {t:"After long debate with experts, a delegation changes its view on what a treaty should require.", b:2, why:"Being persuaded by reasons is Risse’s logic of arguing."},
-      {t:"A new member state adopts the organization’s customs because members are expected to.", b:1, why:"Following what fits one’s identity as a member is appropriateness."},
-      {t:"A government delays a decision until it can see what rivals do, to keep its options open.", b:0, why:"Strategic calculation of outcomes is the logic of consequences."}
+      {t:"A minister supports a trade deal after models show it will add jobs.", b:0, why:"The minister chooses by the expected results, which is the logic of consequences."},
+      {t:"A diplomat attends a ceremony because that is what an ambassador does.", b:1, why:"The diplomat does what the role of an ambassador requires, which is the logic of appropriateness."},
+      {t:"After long debate with experts, a delegation changes its view on what a treaty should require.", b:2, why:"The delegation was persuaded by reasons, and Risse calls this the logic of arguing."},
+      {t:"A new member state adopts the organization’s customs because members are expected to.", b:1, why:"The state follows what fits its identity as a member, which is the logic of appropriateness."},
+      {t:"A government delays a decision until it can see what rivals do, to keep its options open.", b:0, why:"The government is calculating which outcome will be best for it, so it follows the logic of consequences."}
     ]},
     {id:"e4u2-l3-x7", after:6, type:"mcq", q:"Suppose a researcher finds that Japan increased its defense efforts in periods when US commitment seemed weaker, and relied on the alliance when it seemed strong. Whose argument does this evidence most directly support?", options:[
-      {t:"Jennifer Lind’s realist buck-passing account (2004)", ok:true, why:"Lind argued that Japan’s restraint tracked the reliability of its ally, as buck-passing predicts."},
-      {t:"Katzenstein’s antimilitarist-norms account (1996)", why:"A norms account expects restraint to last whatever the ally does; this evidence points to calculation."},
-      {t:"Copeland’s argument about states’ future intentions (2000)", why:"Copeland’s point is that states can’t know each other’s future intentions. It isn’t an account of Japan’s defense policy."},
-      {t:"Wendt’s idea that self-help is an institution", why:"That idea is about how anarchy gets its meaning. The evidence here tracks an ally’s reliability, which is Lind’s buck-passing argument."}
+      {t:"Jennifer Lind’s realist buck-passing account (2004)", ok:true, why:"Lind argued that Japan held back when its ally was reliable and did more when it wasn’t, as buck-passing predicts."},
+      {t:"Katzenstein’s antimilitarist-norms account (1996)", why:"A norms account expects Japan’s restraint to last whatever the ally does. This evidence points to calculation."},
+      {t:"Copeland’s argument about states’ future intentions (2000)", why:"Copeland says that states can’t know each other’s future intentions. He doesn’t explain Japan’s defense policy."},
+      {t:"Wendt’s idea that self-help is an institution", why:"Wendt’s idea explains how anarchy gets its meaning. This evidence follows an ally’s reliability, which fits Lind’s buck-passing argument."}
     ]}
    ],
    apply:{intro:"Look for shared expectations at work, using public sources only.", tasks:[
@@ -795,29 +795,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l3-x3", after:0, type:"order", q:"Put Finnemore and Sikkink’s norm life cycle in order, with the mechanism at each step.", items:[
-      {t:"Norm entrepreneurs persuade others that a new standard is right", why:"Emergence comes first, driven by persuasion."},
-      {t:"A critical mass of states adopts the norm (they suggested rarely before about a third)", why:"The tipping point separates emergence from cascade."},
-      {t:"Other states follow for legitimacy, to fit in and to be respected", why:"The cascade works through socialization."},
-      {t:"The norm becomes taken for granted through law, professions and habit", why:"Internalization is the final stage: breaking the norm becomes hard even to imagine."}
+      {t:"Norm entrepreneurs persuade others that a new standard is right", why:"A new norm first has to emerge, and this happens when norm entrepreneurs persuade others."},
+      {t:"A critical mass of states adopts the norm (they suggested rarely before about a third)", why:"This is the tipping point. Before it the norm is emerging, and after it the cascade begins."},
+      {t:"Other states follow for legitimacy, to fit in and to be respected", why:"In the cascade, states adopt the norm through socialization."},
+      {t:"The norm becomes taken for granted through law, professions and habit", why:"Internalization is the last stage. By then, states can hardly imagine breaking the norm."}
     ]},
     {id:"e4u2-l9-x1", after:1, type:"mcq", q:"Suppose a report says: “120 states have now joined the treaty, so the norm is internalized.” What is the main problem with this conclusion?", options:[
-      {t:"A treaty shows acceptance in law; internalization must be shown in behavior", ok:true, why:"A count of states parties can show a cascade. Internalization is about behavior that states no longer question, which needs separate evidence."},
-      {t:"120 states is still below the one-third tipping point for norms", why:"One third of the UN’s 193 members is about 64 states, so 120 is well above it."},
-      {t:"Treaties have nothing to do with norms, so the count is irrelevant", why:"Treaties often write norms into law. The problem is treating the treaty count as proof of the last stage."},
-      {t:"Only great powers can internalize a norm fully, so smaller states don’t count", why:"Any state can internalize a norm. The problem is the kind of evidence used."}
+      {t:"A treaty shows acceptance in law; internalization must be shown in behavior", ok:true, why:"If you count the states that joined, you can show a cascade. Internalization means that states no longer question the behavior, and you need separate evidence for that."},
+      {t:"120 states is still below the one-third tipping point for norms", why:"One third of the UN’s 193 members is about 64 states, so 120 is well above the tipping point."},
+      {t:"Treaties have nothing to do with norms, so the count is irrelevant", why:"Treaties often write norms into law. The problem is that the report uses the treaty count as proof of the last stage."},
+      {t:"Only great powers can internalize a norm fully, so smaller states don’t count", why:"Any state can internalize a norm. The report’s problem is the kind of evidence that it uses."}
     ]},
     {id:"e4u2-l3-x4", after:3, type:"mcq", q:"Hana’s community group cannot get its government to respond to a claim about forced evictions. It contacts international NGOs, which persuade foreign governments and a UN body to raise the issue with Hana’s government. What is this?", options:[
-      {t:"The boomerang pattern", ok:true, why:"Blocked at home, activists go abroad so that pressure returns from outside (Keck and Sikkink, 1998)."},
-      {t:"Norm localization", why:"Localization means local actors reshaping an outside norm to fit local beliefs, not routing pressure through foreign allies."},
-      {t:"A norm cascade", why:"A cascade is many states adopting a norm after a tipping point. Here one group routes pressure through allies abroad."},
-      {t:"Internalization", why:"Internalization is when a norm is taken for granted. Hana’s government is ignoring the claim, the opposite."}
+      {t:"The boomerang pattern", ok:true, why:"The activists are blocked at home, so they go abroad, and the pressure comes back from outside. Keck and Sikkink described this pattern in 1998."},
+      {t:"Norm localization", why:"In localization, local actors reshape an outside norm so that it fits local beliefs. Hana’s group does something else and routes pressure through foreign allies."},
+      {t:"A norm cascade", why:"In a cascade, many states adopt a norm after a tipping point. Here, one group routes pressure through allies abroad."},
+      {t:"Internalization", why:"A norm is internalized when people take it for granted. Hana’s government is ignoring the claim, so the opposite is happening."}
     ]},
     {id:"e4u2-l3-x5", after:4, type:"match", q:"A government declares that a fast-spreading disease threatens “the survival of our nation” and asks parliament for emergency powers. Match each securitization term to its part of the case.", pairs:[
-      ["Securitizing actor","The government making the declaration","The actor who frames the issue as a threat to survival."],
-      ["Referent object","The nation said to be threatened","What is claimed to need protecting."],
-      ["Securitizing move","The declaration before anyone accepts it","Until the audience accepts it, it is only a move."],
-      ["Audience","Parliament and the public","Securitization succeeds only if the audience accepts the claim."],
-      ["Extraordinary measures","The emergency powers requested","Measures that would not be accepted in normal politics."]
+      ["Securitizing actor","The government making the declaration","The securitizing actor is the one who presents the issue as a threat to survival."],
+      ["Referent object","The nation said to be threatened","The referent object is what the actor says must be protected."],
+      ["Securitizing move","The declaration before anyone accepts it","The declaration is only a move until the audience accepts it."],
+      ["Audience","Parliament and the public","Parliament and the public decide the outcome, because securitization succeeds only if the audience accepts the claim."],
+      ["Extraordinary measures","The emergency powers requested","People wouldn’t accept these powers in normal politics, and that makes them extraordinary."]
     ]}
    ],
    apply:{intro:"Look for norms and securitizing moves at work, using public sources only.", tasks:[
@@ -904,30 +904,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l10-x1", after:0, type:"mcq", q:"Which of these is **not** one of Bull’s five institutions of international society?", options:[
-      {t:"A world government", ok:true, why:"There is no world government: that is what makes the society “anarchical”. Bull’s five institutions are the balance of power, international law, diplomacy, war and the great powers."},
+      {t:"A world government", ok:true, why:"There’s no world government, and that’s why Bull calls the society “anarchical”. His five institutions are the balance of power, international law, diplomacy, war and the great powers."},
       {t:"Diplomacy", why:"Diplomacy is one of Bull’s five institutions."},
-      {t:"The great powers", why:"For Bull, the great powers managing the system is one of the five institutions."},
-      {t:"War", why:"Bull counted war, fought under shared limits, as an institution that can uphold order."}
+      {t:"The great powers", why:"Bull thought that the great powers help manage the system, so they’re one of his five institutions."},
+      {t:"War", why:"Bull counted war as an institution, because war that’s fought under shared limits can uphold order."}
     ]},
     {id:"e4u2-l10-x2", after:2, type:"mcq", q:"Suppose a study shows that people in many countries now see themselves as members of one global movement for animal welfare, with shared rules they try to make governments follow. Which level of Buzan’s triad does this evidence speak to?", options:[
-      {t:"World society", ok:true, why:"Shared identities and rules among people and groups across borders, beyond states, are what Buzan calls world society."},
-      {t:"International system", why:"An international system is about states in contact. This evidence is about people and groups."},
-      {t:"International society", why:"International society is a society of states. This movement is made up of people and non-state groups."},
-      {t:"A secondary institution", why:"Secondary institutions are organizations that states design, such as the UN. A movement of people isn’t one."}
+      {t:"World society", ok:true, why:"These people share an identity and rules across borders, beyond their states. Buzan calls this world society."},
+      {t:"International system", why:"An international system is made up of states in contact, but this evidence is about people and groups."},
+      {t:"International society", why:"International society is a society of states, but this movement is made up of people and non-state groups."},
+      {t:"A secondary institution", why:"Secondary institutions are organizations that states design, such as the UN. A movement of people isn’t one of them."}
     ]},
     {id:"e4u2-l3-x6", after:3, type:"sort", q:"Is each argument pluralist or solidarist, in English School terms?", buckets:["Pluralist","Solidarist"], items:[
-      {t:"States disagree deeply about values, so international society should rest on sovereignty and non-intervention.", b:0, why:"Coexistence despite different values is the pluralist core."},
-      {t:"States can agree on enough shared values to act together against mass atrocities.", b:1, why:"Shared values justifying common action is solidarism (Wheeler)."},
-      {t:"Humanitarian intervention risks becoming a cover for powerful states’ interests.", b:0, why:"A classic pluralist warning, made by Bull among others."},
-      {t:"Individuals, as well as states, have rights that international society should protect.", b:1, why:"Solidarists give individuals a central place."},
-      {t:"Order among states with different cultures is an achievement worth protecting in itself.", b:0, why:"Pluralists such as Jackson stress the value of coexistence."}
+      {t:"States disagree deeply about values, so international society should rest on sovereignty and non-intervention.", b:0, why:"Pluralists care most about coexistence among states with different values."},
+      {t:"States can agree on enough shared values to act together against mass atrocities.", b:1, why:"Solidarists such as Wheeler say that shared values can justify acting together."},
+      {t:"Humanitarian intervention risks becoming a cover for powerful states’ interests.", b:0, why:"Pluralists often give this warning, and Bull was one of them."},
+      {t:"Individuals, as well as states, have rights that international society should protect.", b:1, why:"Solidarists think that individuals matter in international society, not only states."},
+      {t:"Order among states with different cultures is an achievement worth protecting in itself.", b:0, why:"Pluralists such as Jackson stress how valuable it is that different states can coexist."}
     ]},
     {id:"e4u2-l10-x3", after:5, type:"match", q:"Match each scholar to the work or idea.", pairs:[
-      ["Hedley Bull","*The Anarchical Society* (1977): states form a society without a government","Bull’s book is the English School’s best-known statement."],
-      ["Barry Buzan","Primary and secondary institutions, and the triad of system, society and world society","*From International to World Society?* (2004)."],
-      ["Nicholas Wheeler","*Saving Strangers* (2000): shared values can justify humanitarian action","Wheeler is the best-known solidarist."],
-      ["Robert Jackson","*The Global Covenant* (2000): coexistence among states with different values","Jackson is a leading pluralist."],
-      ["Shogo Suzuki","*Civilization and Empire* (2009): Japan sought recognition as “civilized” and learned to act as an empire","Suzuki studied how China and Japan met European international society."]
+      ["Hedley Bull","*The Anarchical Society* (1977): states form a society without a government","Bull’s book is the best-known statement of the English School."],
+      ["Barry Buzan","Primary and secondary institutions, and the triad of system, society and world society","Buzan sets out these ideas in *From International to World Society?* (2004)."],
+      ["Nicholas Wheeler","*Saving Strangers* (2000): shared values can justify humanitarian action","Wheeler is the best-known solidarist, so he thinks that shared values can justify action."],
+      ["Robert Jackson","*The Global Covenant* (2000): coexistence among states with different values","Jackson is a leading pluralist, so he values coexistence."],
+      ["Shogo Suzuki","*Civilization and Empire* (2009): Japan sought recognition as “civilized” and learned to act as an empire","Suzuki studied what happened when China and Japan met European international society."]
     ]}
    ],
    apply:{intro:"Look for shared rules and institutions in the news, using public sources only.", tasks:[
@@ -1025,30 +1025,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l4-x3", after:1, type:"mcq", q:"A late-industrializing state imports railways, telegraphs and a modern army within a generation, while older social hierarchies remain powerful. Which concept fits best?", options:[
-      {t:"Uneven and combined development", ok:true, why:"Societies develop at different speeds, and latecomers combine borrowed new forms with older ones."},
-      {t:"World-systems theory’s core", why:"The core is the rich center of the world economy. The case is about how a latecomer mixes new and old forms."},
-      {t:"Teschke’s argument about the Peace of Westphalia", why:"Teschke argued that Westphalia didn’t create the modern state system. The case is about how a latecomer mixes new and old forms."},
-      {t:"Rosenberg’s critique of realism’s “timeless laws”", why:"That 1994 critique says realism mistakes features of capitalist modern times for laws. The case asks about how a latecomer develops."}
+      {t:"Uneven and combined development", ok:true, why:"Societies develop at different speeds. A latecomer like this one borrows new forms and combines them with older ones."},
+      {t:"World-systems theory’s core", why:"The core is the rich center of the world economy. This case is about a latecomer that mixes new and old forms."},
+      {t:"Teschke’s argument about the Peace of Westphalia", why:"Teschke argued that Westphalia didn’t create the modern state system. This case is about a latecomer that mixes new and old forms."},
+      {t:"Rosenberg’s critique of realism’s “timeless laws”", why:"In 1994, Rosenberg criticized realism for mistaking features of capitalist modern times for laws. This case is about how a latecomer develops."}
     ]},
     {id:"e4u2-l4-x2", after:2, type:"sort", q:"Is each research question closer to Cox’s problem-solving theory or to critical theory?", buckets:["Problem-solving","Critical"], items:[
-      {t:"How can a trade organization settle disputes faster?", b:0, why:"It takes the institution as given and asks how to make it work better."},
-      {t:"Whose interests shaped the rules the trade organization enforces?", b:1, why:"It asks how the order arose and whom it serves."},
-      {t:"Which aid delivery method reaches the most people per dollar?", b:0, why:"It makes the existing system work better."},
-      {t:"Why do some countries mostly give aid and others mostly receive it?", b:1, why:"It questions the structure that produces the pattern."},
-      {t:"How did the idea that markets should be left alone come to look like common sense?", b:1, why:"Asking how ideas became hegemonic is classic Coxian critical theory."}
+      {t:"How can a trade organization settle disputes faster?", b:0, why:"The question takes the institution as given and asks how to make it work better."},
+      {t:"Whose interests shaped the rules the trade organization enforces?", b:1, why:"The question asks how the order arose and whom it serves."},
+      {t:"Which aid delivery method reaches the most people per dollar?", b:0, why:"The question tries to make the existing aid system work better, without asking why the system exists."},
+      {t:"Why do some countries mostly give aid and others mostly receive it?", b:1, why:"The question looks behind the pattern and asks about the structure that produces it."},
+      {t:"How did the idea that markets should be left alone come to look like common sense?", b:1, why:"Cox’s critical theory often asks how ideas became hegemonic, as this question does."}
     ]},
     {id:"e4u2-l4-x8", after:3, type:"explain", q:"A friend says “critical theory just means criticizing everything.” Explain what Robert Cox meant by “theory is always for someone and for some purpose”. Use his distinction between problem-solving and critical theory, and the lesson’s doctor and public-health comparison.", size:"3–5 sentences", hint:"The doctor and the public-health researcher ask different questions about the same illness.", model:"Cox meant that no theory is neutral. Each starts from a point of view and serves some interests, often by taking the current order for granted. Problem-solving theory is like a doctor treating one patient: it takes the world as given and asks how to make it run more smoothly. Critical theory is like the public-health researcher who asks why so many people in one district fall ill: it asks how the order arose, whom it serves and how it might change. Cox didn’t call problem-solving theory useless; it is useful within its limits, but it hides its own assumptions. So “critical” means questioning an order rather than being negative.", points:["Explains that, for Cox, no theory is neutral", "Defines problem-solving theory as taking the order as given and making it work, like the doctor", "Defines critical theory as asking how the order arose, whom it serves and how it could change", "Notes that Cox saw problem-solving theory as useful but hiding its assumptions", "Corrects the idea that “critical” means “negative”"]},
     {id:"e4u2-l4-x7", after:4, type:"mcq", q:"Which statement fits David Campbell’s argument in *Writing Security* (1992)?", options:[
-      {t:"US foreign policy helped produce American identity", ok:true, why:"It did so by naming what was dangerous and foreign. For Campbell, identity isn’t fixed before policy; it is written through the dangers a state names."},
-      {t:"US foreign policy is best explained by the distribution of capabilities", why:"That is a structural realist claim, which Campbell rejected."},
-      {t:"Security threats are objective facts that discourse cannot affect", why:"Post-structuralists argue that how threats are known depends on discourse."},
-      {t:"Democracies never construct enemies", why:"Campbell’s case was a democracy constructing dangers."}
+      {t:"US foreign policy helped produce American identity", ok:true, why:"US foreign policy did this by naming what was dangerous and foreign. Campbell thinks that identity isn’t fixed before policy, because a state writes it through the dangers it names."},
+      {t:"US foreign policy is best explained by the distribution of capabilities", why:"A structural realist would say this, and Campbell rejected that view."},
+      {t:"Security threats are objective facts that discourse cannot affect", why:"Post-structuralists such as Campbell argue that discourse shapes how we know a threat."},
+      {t:"Democracies never construct enemies", why:"Campbell studied the United States, a democracy that did construct dangers."}
     ]},
     {id:"e4u2-l4-x1", after:6, type:"mcq", q:"Tomás says: “The critical approaches are basically one school: they all agree with each other and only attack realism.” What is the best reply?", options:[
-      {t:"They share key questions but often disagree among themselves", ok:true, why:"They share questions about how the order arose and whom it serves. But a Marxist and a post-structuralist start from different places, production and language, and criticize each other."},
-      {t:"He is right: they form a single school with one leader and one method", why:"There is no single school; “critical” covers several traditions with different starting points."},
-      {t:"They have nothing in common at all", why:"They share the habit of asking how the order arose, whom it serves and how it could change."},
-      {t:"They all reject the study of the economy", why:"Historical materialists put the economy at the center."}
+      {t:"They share key questions but often disagree among themselves", ok:true, why:"These approaches share questions about how the order arose and whom it serves. But a Marxist starts from production and a post-structuralist starts from language, and they criticize each other."},
+      {t:"He is right: they form a single school with one leader and one method", why:"There’s no single school. The word “critical” covers several traditions with different starting points."},
+      {t:"They have nothing in common at all", why:"They do share something. They all ask how the order arose, whom it serves and how it could change."},
+      {t:"They all reject the study of the economy", why:"Historical materialists don’t reject the economy at all, because they put it at the center."}
     ]}
    ],
    apply:{intro:"Ask “for whom?” of real texts. Public sources only; no one is observed or recorded.", tasks:[
@@ -1141,31 +1141,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l4-x4", after:2, type:"match", q:"Match each feminist scholar to the work or argument.", pairs:[
-      ["J. Ann Tickner (1988)","Rewrote Morgenthau’s six principles from a feminist standpoint","Her article in *Millennium* engaged classical realism directly."],
-      ["Jean Bethke Elshtain (1987)","Men as “just warriors”, women as “beautiful souls” in *Women and War*","She showed how war stories rely on paired gender myths."],
-      ["Katharine Moon (1997)","Alliance politics and the lives of women near US bases in South Korea","*Sex Among Allies* linked intimate lives to alliance politics."],
-      ["Valerie Hudson and co-authors (2012)","The security of women is closely linked to the security of states","*Sex and World Peace* used large datasets."],
-      ["Christine Sylvester (1994)","Brought postmodern feminism into IR theory","*Feminist Theory and International Relations in a Postmodern Era*."]
+      ["J. Ann Tickner (1988)","Rewrote Morgenthau’s six principles from a feminist standpoint","Tickner answered classical realism directly in this article, which appeared in *Millennium*."],
+      ["Jean Bethke Elshtain (1987)","Men as “just warriors”, women as “beautiful souls” in *Women and War*","Elshtain showed that war stories rely on a pair of gender myths, one for men and one for women."],
+      ["Katharine Moon (1997)","Alliance politics and the lives of women near US bases in South Korea","In *Sex Among Allies*, Moon connected intimate lives with alliance politics."],
+      ["Valerie Hudson and co-authors (2012)","The security of women is closely linked to the security of states","Hudson and her co-authors used large datasets for *Sex and World Peace*."],
+      ["Christine Sylvester (1994)","Brought postmodern feminism into IR theory","Sylvester did this in *Feminist Theory and International Relations in a Postmodern Era*."]
     ]},
     {id:"e4u2-l4-x5", after:5, type:"spot", q:"Notes on postcolonial and race-critical IR. Tap the claims that are wrong.", ask:"wrong", parts:[
-      {t:"Du Bois wrote in 1903 that the problem of the twentieth century is the problem of the color-line.", flag:false, why:"Accurate: *The Souls of Black Folk* (1903)."}," ",
-      {t:"Vitalis traced *Foreign Affairs* back to the *Journal of Race Development*.", flag:false, why:"Accurate: his 2015 book makes this point about early US IR."}," ",
-      {t:"Postcolonial scholars agree that sovereignty was granted to all peoples equally from 1648.", flag:true, why:"The opposite: they stress that sovereignty was long denied to colonized peoples."}," ",
-      {t:"Chibber’s 2013 book defends postcolonial theory against Marxist critics.", flag:true, why:"Chibber criticizes postcolonial theory from a Marxist position."}," ",
-      {t:"Grovogui studied how international law treated African self-determination.", flag:false, why:"Accurate: *Sovereigns, Quasi Sovereigns, and Africans* (1996)."}
+      {t:"Du Bois wrote in 1903 that the problem of the twentieth century is the problem of the color-line.", flag:false, why:"The note is accurate. Du Bois wrote this in *The Souls of Black Folk* (1903)."}," ",
+      {t:"Vitalis traced *Foreign Affairs* back to the *Journal of Race Development*.", flag:false, why:"This is accurate. Vitalis makes the point in his 2015 book about early US IR."}," ",
+      {t:"Postcolonial scholars agree that sovereignty was granted to all peoples equally from 1648.", flag:true, why:"Postcolonial scholars stress the opposite. Colonized peoples were denied sovereignty for a long time."}," ",
+      {t:"Chibber’s 2013 book defends postcolonial theory against Marxist critics.", flag:true, why:"In this book, Chibber criticizes postcolonial theory from a Marxist position."}," ",
+      {t:"Grovogui studied how international law treated African self-determination.", flag:false, why:"This claim is accurate. Grovogui’s book is *Sovereigns, Quasi Sovereigns, and Africans* (1996)."}
     ]},
     {id:"e4u2-l4-x6", after:6, type:"mcq", q:"Which claim best summarizes Robyn Eckersley’s argument in *The Green State* (2004)?", options:[
-      {t:"States can be reformed to practice ecological democracy", ok:true, why:"Such a state would give a voice to those affected by environmental harm, including people abroad and future generations. Eckersley argued for changing the state rather than abolishing it."},
-      {t:"States should be abolished at once and replaced by local communities", why:"Some radical greens argue something like this, but Eckersley’s point was that states can be reformed."},
-      {t:"Environmental problems are best left to markets alone", why:"That isn’t a green theory position."},
-      {t:"Only great powers matter for environmental politics", why:"Eckersley stressed giving a voice to those affected by harm, wherever they are."}
+      {t:"States can be reformed to practice ecological democracy", ok:true, why:"Eckersley wanted to change the state rather than abolish it. A green state would give a voice to everyone affected by environmental harm, including people abroad and future generations."},
+      {t:"States should be abolished at once and replaced by local communities", why:"Some radical greens argue something like this, but Eckersley thinks that states can be reformed."},
+      {t:"Environmental problems are best left to markets alone", why:"Green theorists don’t want to leave the environment to markets alone."},
+      {t:"Only great powers matter for environmental politics", why:"Eckersley wants to give a voice to everyone who’s affected by harm, wherever they live."}
     ]},
     {id:"e4u2-l11-x1", after:7, type:"sort", q:"Which approach would most likely ask each research question?", buckets:["Feminist","Postcolonial","Green"], items:[
-      {t:"Who does the unpaid care work that keeps a military base running?", b:0, why:"Asking about gendered work that world politics depends on is Enloe’s feminist question."},
-      {t:"How did colonial borders drawn in Europe shape today’s conflicts in Africa?", b:1, why:"The legacy of empire is the postcolonial focus."},
-      {t:"Should future generations have a voice in decisions about fossil fuels?", b:2, why:"Giving a voice to all those affected by environmental harm is Eckersley’s ecological democracy."},
-      {t:"Why did early international law treat some peoples as not ready for sovereignty?", b:1, why:"Unequal sovereignty under empire is a central postcolonial question (Grovogui)."},
-      {t:"How do war stories rely on images of brave men and women who need protecting?", b:0, why:"This is Elshtain’s “just warriors” and “beautiful souls”."}
+      {t:"Who does the unpaid care work that keeps a military base running?", b:0, why:"World politics depends on gendered work like this, and the feminist scholar Enloe asks about it."},
+      {t:"How did colonial borders drawn in Europe shape today’s conflicts in Africa?", b:1, why:"Postcolonial scholars focus on what empire left behind, such as these borders."},
+      {t:"Should future generations have a voice in decisions about fossil fuels?", b:2, why:"In Eckersley’s ecological democracy, everyone who’s affected by environmental harm has a voice, so this is a green question."},
+      {t:"Why did early international law treat some peoples as not ready for sovereignty?", b:1, why:"Postcolonial scholars such as Grovogui ask why sovereignty was so unequal under empire."},
+      {t:"How do war stories rely on images of brave men and women who need protecting?", b:0, why:"The feminist scholar Elshtain wrote about these images and called them “just warriors” and “beautiful souls”."}
     ]}
    ],
    apply:{intro:"Ask who is missing from the story. Public sources only; no one is observed or recorded.", tasks:[
@@ -1258,31 +1258,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l5-x1", after:0, type:"mcq", q:"Which explanation for the lack of non-Western IR theory did Acharya and Buzan **reject**?", options:[
-      {t:"That non-Western societies had no ideas about international order", ok:true, why:"They stressed that such ideas exist but were overlooked, under-resourced or not recognized as “theory”."},
-      {t:"That Western theory enjoyed a first-mover advantage", why:"They accepted this as one of the reasons for Western dominance."},
-      {t:"That many non-Western scholars were trained in the United States", why:"They listed this as a reason, not something they rejected."},
-      {t:"That scarce resources and few publishing outlets held scholars back", why:"These were among the barriers they described."}
+      {t:"That non-Western societies had no ideas about international order", ok:true, why:"Acharya and Buzan stressed that such ideas exist. The ideas were overlooked, under-resourced or not recognized as “theory”."},
+      {t:"That Western theory enjoyed a first-mover advantage", why:"Acharya and Buzan accepted this as one of the reasons for Western dominance."},
+      {t:"That many non-Western scholars were trained in the United States", why:"Acharya and Buzan included this in their list of reasons, so they didn’t reject it."},
+      {t:"That scarce resources and few publishing outlets held scholars back", why:"Acharya and Buzan described these problems among the barriers."}
     ]},
     {id:"e4u2-l5-x8", after:0, type:"explain", q:"Acharya and Buzan asked “Why is there no non-Western IR theory?” Explain why their answer was not that other regions lacked ideas, and how the reasons they gave for Western dominance support that answer.", size:"3–4 sentences", hint:"Think about how the field grew, and who had the resources to publish.", model:"Acharya and Buzan argued that Western dominance came from how the field developed, not from a lack of ideas elsewhere. Western scholars had a first-mover advantage, and many non-Western scholars were trained in the United States. There was also Gramscian hegemony: Western theory came to be accepted as simply “theory”, so ideas from elsewhere were not counted as theory at all. Practical barriers added to this, such as scarce resources, few publishing outlets, language and, in some countries, official disapproval of theoretical work.", points:["Says they did not blame a lack of ideas in other regions", "Explains first-mover advantage or training in the United States", "Explains Gramscian hegemony: Western theory accepted as just “theory”", "Names a practical barrier, such as resources, publishing outlets or language"]},
     {id:"e4u2-l5-x7", after:1, type:"mcq", q:"Pinar Bilgin (2008) said non-Western thought about world politics is often “almost the same but not quite” as Western thought. What was her point?", options:[
-      {t:"Similar-looking thought can hide real differences", ok:true, why:"Long, unequal contact with the West has produced thought that looks similar but differs in unexpected ways, so searching only for something completely different misses it."},
-      {t:"Non-Western thought is a poor copy that adds nothing", why:"That isn’t her claim; she argued the difference is subtle, not absent or worthless."},
-      {t:"Only Western theory can be called theory", why:"Bilgin was questioning that kind of boundary, not defending it."},
-      {t:"Non-Western thought is completely different from Western thought", why:"Her phrase says the opposite: almost the same, but not quite."}
+      {t:"Similar-looking thought can hide real differences", ok:true, why:"Long, unequal contact with the West has produced thought that looks similar but differs in unexpected ways. If you search only for something completely different, you miss it."},
+      {t:"Non-Western thought is a poor copy that adds nothing", why:"Bilgin doesn’t claim this. She argued that the difference is subtle, not that it’s absent or worthless."},
+      {t:"Only Western theory can be called theory", why:"Bilgin questioned that kind of boundary, so she wouldn’t defend it."},
+      {t:"Non-Western thought is completely different from Western thought", why:"Her phrase says the opposite, because “almost the same” can’t mean completely different."}
     ]},
     {id:"e4u2-l5-x3", after:2, type:"mcq", q:"What was William Callahan’s main criticism of tianxia theory (2008)?", options:[
-      {t:"It can make a hierarchical order sound harmless", ok:true, why:"His title asked whether tianxia is “post-hegemonic or a new hegemony”."},
-      {t:"It is a Western idea in Chinese clothing", why:"Callahan didn’t argue that; tianxia is an ancient Chinese concept."},
-      {t:"It is the same as relational theory", why:"Relational theory is Qin Yaqing’s separate project. Callahan’s point was about hierarchy and power."},
-      {t:"It ignores the role that morality plays in politics", why:"Tianxia theory puts great weight on moral order; the critique concerned hierarchy."}
+      {t:"It can make a hierarchical order sound harmless", ok:true, why:"Callahan’s title asked whether tianxia is “post-hegemonic or a new hegemony”."},
+      {t:"It is a Western idea in Chinese clothing", why:"Callahan didn’t argue this, and tianxia is an ancient Chinese concept."},
+      {t:"It is the same as relational theory", why:"Relational theory is a separate project by Qin Yaqing. Callahan wrote about hierarchy and power."},
+      {t:"It ignores the role that morality plays in politics", why:"Tianxia theory puts great weight on moral order, so this criticism wouldn’t fit. Callahan’s critique was about hierarchy."}
     ]},
     {id:"e4u2-l5-x2", after:5, type:"match", q:"Match each idea to the scholar most associated with it.", pairs:[
-      ["Tianxia as a world order starting from the whole world","Zhao Tingyang","*Tianxia tixi* (2005); English edition 2021."],
-      ["Moral realism: leadership and moral standing decide power shifts","Yan Xuetong","*Leadership and the Rise of Great Powers* (2019)."],
-      ["Actors are always actors-in-relations","Qin Yaqing","*A Relational Theory of World Politics* (2018)."],
-      ["Postcolonial states’ main threats come from inside","Mohammed Ayoob","Subaltern realism (2002)."],
-      ["Historical East Asia was a stable hierarchy around China","David Kang","“Getting Asia Wrong” (2003); *East Asia Before the West* (2010)."],
-      ["ASEAN produces process, not progress","Jones and Smith","Their 2007 article in *International Security*."]
+      ["Tianxia as a world order starting from the whole world","Zhao Tingyang","Zhao set out this idea in *Tianxia tixi* (2005), and an English edition came out in 2021."],
+      ["Moral realism: leadership and moral standing decide power shifts","Yan Xuetong","Yan makes this argument in *Leadership and the Rise of Great Powers* (2019)."],
+      ["Actors are always actors-in-relations","Qin Yaqing","Qin builds his theory on this idea in *A Relational Theory of World Politics* (2018)."],
+      ["Postcolonial states’ main threats come from inside","Mohammed Ayoob","Ayoob calls his approach subaltern realism (2002)."],
+      ["Historical East Asia was a stable hierarchy around China","David Kang","Kang argued this in “Getting Asia Wrong” (2003) and in *East Asia Before the West* (2010)."],
+      ["ASEAN produces process, not progress","Jones and Smith","Jones and Smith wrote this in a 2007 article in *International Security*."]
     ]}
    ],
    apply:{intro:"Bring in voices from more regions. Public sources only.", tasks:[
@@ -1377,34 +1377,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u2-l5-x4", after:2, type:"sort", q:"Which lens is each reading of the 1997–98 Asian financial crisis using?", buckets:["Realism","Liberal institutionalism","Constructivism","Critical / Marxist"], items:[
-      {t:"The United States used its weight in the IMF to block Japan’s proposed Asian Monetary Fund.", b:0, why:"Great-power influence and blocked regional leadership is a realist reading."},
-      {t:"The Chiang Mai Initiative created swap rules that lower the cost of helping each other next time.", b:1, why:"Institutions lowering the costs of cooperation is institutionalism."},
-      {t:"Talk of an “Asian miracle” turned quickly into talk of “crony capitalism”.", b:2, why:"How meanings and labels changed is a constructivist focus."},
-      {t:"A “Wall Street–Treasury–IMF complex” pushed open capital markets that served financial interests.", b:3, why:"Wade and Veneroso’s argument is about whose economic interests the rules served."},
-      {t:"In South Korea the crisis is still widely called the “IMF crisis”.", b:2, why:"The name carries a shared memory and meaning, which constructivists study."},
-      {t:"Each government judged the crisis by whether it left it stronger or weaker than its regional rivals.", b:0, why:"Concern with relative position among rivals is a realist reading."}
+      {t:"The United States used its weight in the IMF to block Japan’s proposed Asian Monetary Fund.", b:0, why:"Realists look at great-power influence, and here a great power blocks a rival’s leadership in the region."},
+      {t:"The Chiang Mai Initiative created swap rules that lower the cost of helping each other next time.", b:1, why:"Institutionalists point out that institutions such as this one lower the costs of cooperation."},
+      {t:"Talk of an “Asian miracle” turned quickly into talk of “crony capitalism”.", b:2, why:"Constructivists study how meanings and labels change, as they did here."},
+      {t:"A “Wall Street–Treasury–IMF complex” pushed open capital markets that served financial interests.", b:3, why:"Wade and Veneroso ask whose economic interests the rules served, which is a critical question."},
+      {t:"In South Korea the crisis is still widely called the “IMF crisis”.", b:2, why:"The name carries a shared memory and meaning, and constructivists study things like that."},
+      {t:"Each government judged the crisis by whether it left it stronger or weaker than its regional rivals.", b:0, why:"Realists expect governments to worry about their position compared with their rivals."}
     ]},
     {id:"e4u2-l5-x5", after:5, type:"order", q:"Put the steps of building a theoretical framework in order.", items:[
-      {t:"Pose a puzzle", why:"A puzzle (something surprising that needs explaining) comes first."},
-      {t:"Choose rival theories that would explain it differently", why:"Rivals make the test fair."},
-      {t:"State what each theory expects you to observe", why:"Expectations make evidence able to count."},
-      {t:"Turn concepts into indicators and state scope conditions", why:"Operationalization makes the expectations checkable."},
-      {t:"Gather and weigh the evidence", why:"Only now can the evidence speak."},
-      {t:"Return to the theories in the conclusion", why:"A research project should say what its case shows about theory."}
+      {t:"Pose a puzzle", why:"You start with a puzzle, which is something surprising that needs explaining."},
+      {t:"Choose rival theories that would explain it differently", why:"When you include rival theories, the test is fair."},
+      {t:"State what each theory expects you to observe", why:"If you say what you expect to see, the evidence can count for or against a theory."},
+      {t:"Turn concepts into indicators and state scope conditions", why:"When you operationalize your concepts, you can check what each theory expects."},
+      {t:"Gather and weigh the evidence", why:"You can only weigh the evidence once you know what each theory expects and how you’ll measure it."},
+      {t:"Return to the theories in the conclusion", why:"At the end, a research project should say what its case shows about the theories."}
     ]},
     {id:"e4u2-l12-x1", after:5, type:"mcq", q:"Ana is studying why some small states switch diplomatic recognition. Which is a middle-range theory she could test?", options:[
-      {t:"Small states switch when a rival offers more aid before an election", ok:true, why:"This names one mechanism for one kind of case, which makes it testable. That is what middle-range theory means."},
-      {t:"Liberalism, as a whole family of theories, explains all of world politics", why:"This names a whole family of theories, not one mechanism. It is too broad to test directly."},
-      {t:"Small states always do what the great powers want them to do", why:"This is a sweeping claim about all cases, not a specific mechanism, and it is easy to show wrong with one case."},
-      {t:"Every state is different, so no pattern can be found", why:"This rules out theory altogether, so it gives nothing to test."}
+      {t:"Small states switch when a rival offers more aid before an election", ok:true, why:"This theory names one mechanism for one kind of case, so Ana can test it. A middle-range theory works like that."},
+      {t:"Liberalism, as a whole family of theories, explains all of world politics", why:"Liberalism is a whole family of theories, not one mechanism, so it’s too broad to test directly."},
+      {t:"Small states always do what the great powers want them to do", why:"This is a sweeping claim about all small states, not a specific mechanism. One case is enough to show that it’s wrong."},
+      {t:"Every state is different, so no pattern can be found", why:"If there’s no pattern, there can’t be any theory, so Ana would have nothing to test."}
     ]},
     {id:"e4u2-l5-x6", after:7, type:"spot", q:"From a draft research proposal. Tap the signs of theory used as decoration or poor framework practice.", ask:"poor practice", parts:[
-      {t:"This study uses constructivism because it is the most popular approach today.", flag:true, why:"Popularity is not a reason. A theory should be chosen because it explains the puzzle better than a rival would."}," ",
-      {t:"Chapter 2 sets out what realist and institutionalist accounts would each expect us to find.", flag:false, why:"Good practice: rival expectations make the test fair."}," ",
-      {t:"“Regional identity” is measured through the wording of joint statements over twenty years.", flag:false, why:"Good practice: a concept turned into an observable indicator."}," ",
-      {t:"The theory chapter is not referred to again after Chapter 2.", flag:true, why:"This is the classic sign of theory as decoration."}," ",
-      {t:"Evidence that fits neither theory will be left out to keep the argument clear.", flag:true, why:"Awkward evidence must be reported; it may show the framework’s limits."}," ",
-      {t:"The argument is limited to Southeast Asian states after 1997.", flag:false, why:"Good practice: stating scope conditions."}
+      {t:"This study uses constructivism because it is the most popular approach today.", flag:true, why:"It’s not a good reason that a theory is popular. The writer should choose it because it explains the puzzle better than a rival would."}," ",
+      {t:"Chapter 2 sets out what realist and institutionalist accounts would each expect us to find.", flag:false, why:"This is good practice, because the test is fair when rival theories each say what they expect."}," ",
+      {t:"“Regional identity” is measured through the wording of joint statements over twenty years.", flag:false, why:"This is good practice. The writer has turned a concept into an indicator that you can observe."}," ",
+      {t:"The theory chapter is not referred to again after Chapter 2.", flag:true, why:"If the study never uses its theory chapter again, the theory is only decoration."}," ",
+      {t:"Evidence that fits neither theory will be left out to keep the argument clear.", flag:true, why:"The writer has to report evidence that doesn’t fit, because it may show the limits of the framework."}," ",
+      {t:"The argument is limited to Southeast Asian states after 1997.", flag:false, why:"This is good practice, because the writer states the scope conditions."}
     ]}
    ],
    apply:{intro:"Practice the craft of a framework on events you choose.", tasks:[
@@ -1420,65 +1420,65 @@ ICA.addUnit({
   checkpoint:["e4u2-q02","e4u2-q05","e4u2-q09","e4u2-q15","e4u2-q11","e4u2-q20","e4u2-q23","e4u2-q26","e4u2-q28","e4u2-q31","e4u2-q38","e4u2-q45"],
   cpBank:[
    {id:"e4u2-cp01", lesson:"e4u2-l7", level:2, q:"Country Y is weaker overall than Country X. But Y borders small State Z, has tanks built for invasion, and its leaders threaten Z. Z allies with distant X against Y. Which theory explains Z’s choice best?", options:[
-     {t:"Balance of power: states ally against whichever state is strongest overall", why:"A pure balance-of-power reading would expect Z to balance against X, the strongest state. Z does the opposite, so power alone doesn’t explain it."},
-     {t:"Bandwagoning for profit: Z joins the stronger side to share in its gains", why:"Schweller’s bandwagoning is about joining a rising side for gain. Z is acting out of fear of a nearby threat, not hoping for spoils."},
-     {t:"Walt’s balance of threat: Y is near, has offensive forces and shows hostile intent", ok:true, why:"Walt argued states balance against threats, made of power, geographic nearness, offensive capability and perceived intentions. Y scores high on three of the four."},
-     {t:"Offshore balancing: Z waits for a distant great power to step in and contain Y alone", why:"Offshore balancing is a strategy for the distant great power, which steps in only when needed. Z is actively forming an alliance."}]},
+     {t:"Balance of power: states ally against whichever state is strongest overall", why:"If only power mattered, Z would balance against X, the strongest state. Z does the opposite, so power alone doesn’t explain its choice."},
+     {t:"Bandwagoning for profit: Z joins the stronger side to share in its gains", why:"In Schweller’s bandwagoning, a state joins a rising side because it hopes to gain. Z is afraid of a threat nearby and isn’t hoping for spoils."},
+     {t:"Walt’s balance of threat: Y is near, has offensive forces and shows hostile intent", ok:true, why:"Walt argued that states balance against threats. A threat is made up of power, geographic nearness, offensive capability and perceived intentions, and Y scores high on three of the four."},
+     {t:"Offshore balancing: Z waits for a distant great power to step in and contain Y alone", why:"Offshore balancing is a strategy for a distant great power, which steps in only when needed. Z is actively forming an alliance."}]},
    {id:"e4u2-cp02", lesson:"e4u2-l7", level:2, q:"A state’s leaders agree that a neighbor is rising fast and is a threat. But rival elite factions block new taxes, so defense spending barely grows. Which approach explains this best?", options:[
-     {t:"Neoclassical realism, as in Schweller’s account of underbalancing by divided elites", ok:true, why:"Neoclassical realism says system pressures pass through domestic “transmission belts”. Schweller’s *Unanswered Threats* explains why divided elites can make a state underbalance."},
-     {t:"Structural realism, because Waltz’s theory predicts each government’s budget choices", why:"Waltz insisted his theory explains recurring patterns in the system, not one government’s foreign policy. Domestic splits are outside it."},
-     {t:"Offensive realism, because Mearsheimer says states always maximize relative power", why:"Offensive realism would expect a threatened state to seek more power. It doesn’t explain why domestic politics held this state back."},
-     {t:"Neoliberal institutionalism, because institutions persist after hegemony", why:"Keohane’s argument is about why international institutions survive, not about domestic quarrels over defense taxes."}]},
+     {t:"Neoclassical realism, as in Schweller’s account of underbalancing by divided elites", ok:true, why:"Neoclassical realism says that system pressures pass through domestic “transmission belts”. In *Unanswered Threats*, Schweller explains how divided elites can make a state underbalance."},
+     {t:"Structural realism, because Waltz’s theory predicts each government’s budget choices", why:"Waltz insisted that his theory explains recurring patterns in the system, not one government’s foreign policy. It leaves out disagreements at home."},
+     {t:"Offensive realism, because Mearsheimer says states always maximize relative power", why:"Offensive realists would expect a threatened state to seek more power. They can’t explain why domestic politics held this state back."},
+     {t:"Neoliberal institutionalism, because institutions persist after hegemony", why:"Keohane explains why international institutions survive. He isn’t writing about domestic quarrels over defense taxes."}]},
    {id:"e4u2-cp03", lesson:"e4u2-l2", level:1, q:"At trade talks, a negotiator tells the other side: “I could accept this deal, but my parliament will never ratify it, so you must offer more.” Which idea describes her position?", options:[
-     {t:"Krasner’s definition of an international regime", why:"A regime is a set of principles, norms, rules and procedures in an issue area. The quote is about bargaining with two audiences at once."},
-     {t:"Jervis’s spiral model", why:"The spiral model is about insecure rivals whose threats make each other more afraid. It says nothing about legislatures ratifying deals."},
-     {t:"The shadow of the future", why:"The shadow of the future is the expectation of repeated dealings that makes cooperation pay. The negotiator is pointing to domestic limits, not future rounds."},
-     {t:"Putnam’s two-level game", ok:true, why:"Putnam showed that negotiators bargain at once with foreign governments and with their own legislatures and voters, and can use limits at home to win concessions abroad."}]},
+     {t:"Krasner’s definition of an international regime", why:"A regime is a set of principles, norms, rules and procedures in an issue area. The negotiator is bargaining with two audiences at once."},
+     {t:"Jervis’s spiral model", why:"The spiral model is about insecure rivals whose threats make each other more afraid. It says nothing about parliaments that have to ratify deals."},
+     {t:"The shadow of the future", why:"The shadow of the future means that cooperation pays because the two sides expect to deal with each other again. The negotiator is talking about limits at home, not future rounds."},
+     {t:"Putnam’s two-level game", ok:true, why:"Putnam showed that negotiators bargain with foreign governments and with their own legislatures and voters at the same time. They can use limits at home to win concessions abroad."}]},
    {id:"e4u2-cp04", lesson:"e4u2-l2", level:2, q:"Small Country S sends 60% of its exports to Big Country B. B sends only 2% of its exports to S. A commercial liberal says the trade restrains both sides equally. Which reply best uses Hirschman (1945)?", options:[
-     {t:"Agreed: trade raises the cost of conflict for both, so the restraint is equal", why:"This ignores the imbalance. Hirschman’s point was that dependence is rarely equal, and the less dependent side gains power."},
-     {t:"B gains influence over S, because S depends on B far more than B depends on S", ok:true, why:"Hirschman argued that a large economy can gain influence over small partners that depend on it more than it depends on them. Interdependence is a source of power as well as restraint."},
-     {t:"B can watch S’s data through a network hub, the “panopticon” effect", why:"The panopticon effect, from Farrell and Newman, is about controlling a network hub. This case is about the share of trade, not hubs or data."},
-     {t:"The trade itself is a regime that binds both sides to the same rules", why:"A trade flow is not a regime. A regime needs shared principles, norms, rules and procedures, and it would not remove the imbalance anyway."}]},
+     {t:"Agreed: trade raises the cost of conflict for both, so the restraint is equal", why:"This reply ignores the imbalance. Hirschman pointed out that dependence is rarely equal and that the less dependent side gains power."},
+     {t:"B gains influence over S, because S depends on B far more than B depends on S", ok:true, why:"Hirschman argued that a large economy can gain influence over small partners if they depend on it more than it depends on them. So interdependence can give a state power as well as restrain it."},
+     {t:"B can watch S’s data through a network hub, the “panopticon” effect", why:"The panopticon effect comes from Farrell and Newman, and it’s about controlling a network hub. This case is about shares of trade, not hubs or data."},
+     {t:"The trade itself is a regime that binds both sides to the same rules", why:"A trade flow isn’t a regime, because a regime needs shared principles, norms, rules and procedures. Even a regime wouldn’t remove the imbalance."}]},
    {id:"e4u2-cp05", lesson:"e4u2-l8", level:2, q:"Two elected governments avoid war in a crisis. Newspapers in both countries called the other side “a fellow free nation we cannot fight”. Which argument puts this evidence at its center?", options:[
      {t:"Layne’s “Kant or Cant”: power and national interest, not democracy, decided the crisis", why:"Layne would look at the military balance and national interests, not at how each side described the other."},
-     {t:"Owen: the peace holds when democracies perceive each other as liberal", ok:true, why:"Owen added a constructivist twist to the democratic peace: what matters is whether each side sees the other as liberal, which is exactly what the newspapers show."},
-     {t:"Gartzke’s capitalist peace: market economies explain the pattern", why:"Gartzke points to markets and shared interests. The evidence here is about perceptions of each other as free nations, not economics."},
-     {t:"Spiro’s argument that peace between democracies may be due to chance", why:"Spiro made a statistical point about small numbers. He would not explain one crisis by what newspapers wrote."}]},
+     {t:"Owen: the peace holds when democracies perceive each other as liberal", ok:true, why:"Owen added a constructivist idea to the democratic peace. For him, it matters whether each side sees the other as liberal, and the newspapers show that they did."},
+     {t:"Gartzke’s capitalist peace: market economies explain the pattern", why:"Gartzke points to markets and shared interests. This evidence shows how the two sides saw each other, and it says nothing about economics."},
+     {t:"Spiro’s argument that peace between democracies may be due to chance", why:"Spiro made a statistical point about small numbers. He wouldn’t explain one crisis by what newspapers wrote."}]},
    {id:"e4u2-cp06", lesson:"e4u2-l3", level:3, q:"Two newly independent neighbors each read the other’s first border patrols as hostile and arm in response. Within a few years both treat rivalry as normal. Which pair of readings fits best?", options:[
-     {t:"Jervis’s deterrence model fits, since both are aggressive; Wendt would agree that anarchy made rivalry unavoidable", why:"Nothing shows either side was aggressive, and Wendt argued the opposite: self-help is an institution that actors create, not a fact of anarchy."},
-     {t:"Both would say the rivalry is now permanent, because shared expectations can never change", why:"Wendt’s whole point is that cultures of anarchy can change, although one held by legitimacy is very hard to shift. Jervis also says reassurance can help in a spiral."},
-     {t:"Mearsheimer’s offensive realism fits best, and Wendt is a classic source for that theory", why:"Wendt is a constructivist critic of structural realism, not a source for offensive realism."},
-     {t:"Jervis sees a spiral of insecurity; Wendt adds that their readings built the rivalry", ok:true, why:"This combines Lesson 2 and Lesson 6: insecure states made each other more afraid (a spiral), and, as Wendt argued, their readings of first moves became shared expectations of rivalry."}]},
+     {t:"Jervis’s deterrence model fits, since both are aggressive; Wendt would agree that anarchy made rivalry unavoidable", why:"The case doesn’t show that either side was aggressive. Wendt also argued the opposite: self-help is an institution that actors create, not a fact of anarchy."},
+     {t:"Both would say the rivalry is now permanent, because shared expectations can never change", why:"Wendt argues that cultures of anarchy can change, although one that’s held by legitimacy is very hard to shift. Jervis also says that reassurance can help in a spiral."},
+     {t:"Mearsheimer’s offensive realism fits best, and Wendt is a classic source for that theory", why:"Wendt is a constructivist who criticizes structural realism, so he isn’t a source for offensive realism."},
+     {t:"Jervis sees a spiral of insecurity; Wendt adds that their readings built the rivalry", ok:true, why:"This answer combines Lesson 2 and Lesson 6. Two insecure states made each other more afraid, which is a spiral. Wendt would add that the way they read the first moves grew into shared expectations of rivalry."}]},
    {id:"e4u2-cp07", lesson:"e4u2-l9", level:1, q:"A minister says foreign streaming services threaten “the very survival of our national language” and asks for emergency powers to block them. In Buzan, Wæver and de Wilde’s terms, which sector is this?", options:[
-     {t:"The societal sector, with the national language as referent object", ok:true, why:"The societal sector’s typical referent object is a collective identity such as a nation, religion or language."},
-     {t:"The military sector, with the state’s territory as referent object", why:"Nothing here threatens borders or territory. The claimed threat is to a language, a collective identity."},
-     {t:"The economic sector, with the streaming firms as referent object", why:"The firms are presented as the threat, not as the thing to protect. The referent object is the language."},
+     {t:"The societal sector, with the national language as referent object", ok:true, why:"In the societal sector, the referent object is usually a collective identity, such as a nation, a religion or a language."},
+     {t:"The military sector, with the state’s territory as referent object", why:"The minister doesn’t say that borders or territory are in danger. The claimed threat is to a language, which is a collective identity."},
+     {t:"The economic sector, with the streaming firms as referent object", why:"The minister presents the firms as the threat, not as the thing to protect. The referent object is the language."},
      {t:"The environmental sector, with ecosystems as referent object", why:"The environmental sector covers ecosystems, climate and species. A language belongs to the societal sector."}]},
    {id:"e4u2-cp08", lesson:"e4u2-l10", level:3, q:"Diego describes the 1955 Bandung Conference as part of Bull’s “revolt against the West”. Which point would a postcolonial critic most likely add?", options:[
-     {t:"That Bandung shows Asian and African states fully accepted the old standard of civilization", why:"The revolt Bull described was a struggle against unequal sovereignty and racial hierarchy, so this misreads both Bull and Bandung."},
-     {t:"That racial equality was never among the revolt’s demands", why:"Racial equality was one of Bull’s five struggles, and race is central to postcolonial and race-critical IR, from Du Bois’s color line onwards."},
-     {t:"That “expansion” is a polite word for conquest of peoples with their own orders", ok:true, why:"This links Lesson 8 and Lesson 10: postcolonial critics accept that a revolt happened but challenge the English School’s story of a peaceful “expansion”."},
-     {t:"That the revolt was only about class, so race and empire do not matter", why:"That is closer to a Marxist critique like Chibber’s, and even he does not say empire is irrelevant. Postcolonial scholars put empire and race at the center."}]},
+     {t:"That Bandung shows Asian and African states fully accepted the old standard of civilization", why:"Bull described the revolt as a struggle against unequal sovereignty and racial hierarchy, so this point misreads both Bull and Bandung."},
+     {t:"That racial equality was never among the revolt’s demands", why:"Racial equality was one of Bull’s five struggles. Race is also central to postcolonial and race-critical IR, from Du Bois’s color line onwards."},
+     {t:"That “expansion” is a polite word for conquest of peoples with their own orders", ok:true, why:"This answer connects Lesson 8 and Lesson 10. Postcolonial critics accept that a revolt happened, but they challenge the English School’s story of a peaceful “expansion”."},
+     {t:"That the revolt was only about class, so race and empire do not matter", why:"A Marxist critique like Chibber’s is closer to this, and even he doesn’t say that empire is irrelevant. Postcolonial scholars put empire and race at the center."}]},
    {id:"e4u2-cp09", lesson:"e4u2-l11", level:1, q:"Marisol interviews women who trade food at a heavily guarded border crossing. She argues that their daily experience shows how the security policy really works, in ways officials miss. Which feminist tradition is this?", options:[
-     {t:"Liberal feminism", why:"Liberal feminists ask about women’s inclusion and rights, such as how many women sit in decision-making roles. Marisol’s claim is about what women’s lives reveal."},
-     {t:"Standpoint feminism", ok:true, why:"Standpoint feminists argue that the view from women’s lives reveals what the powerful miss."},
-     {t:"Post-structural feminism", why:"Post-structural feminists study how gender categories themselves are made in discourse, not mainly what one group’s experience reveals."},
-     {t:"Postcolonial feminism", why:"In the lesson, postcolonial feminists, like post-structural ones, study how gender categories are made. Marisol’s claim is about what women’s own lives reveal."}]},
+     {t:"Liberal feminism", why:"Liberal feminists ask about women’s inclusion and rights, for example how many women have decision-making roles. Marisol’s claim is about what women’s lives reveal."},
+     {t:"Standpoint feminism", ok:true, why:"Standpoint feminists argue that you can see things from women’s lives that the powerful miss, as Marisol does here."},
+     {t:"Post-structural feminism", why:"Post-structural feminists mainly study how discourse makes the gender categories themselves. They’re less interested in what one group’s experience reveals."},
+     {t:"Postcolonial feminism", why:"In the lesson, postcolonial feminists study how gender categories are made, like post-structural ones. Marisol’s claim is about what women’s own lives reveal."}]},
    {id:"e4u2-cp10", lesson:"e4u2-l4", level:3, q:"Scholar 1 says an open world economy needs one dominant power willing to stabilize it. Scholar 2 says an order lasts when the dominant group’s ideas seem like common sense to ministries, firms and organizations. Which matching is right?", options:[
-     {t:"1 is Cox’s Gramscian hegemony; 2 is hegemonic stability theory", why:"This reverses them. Cox’s hegemony is about ideas becoming common sense; hegemonic stability theory is about one stabilizing power."},
-     {t:"Both describe Waltz’s idea of polarity", why:"Polarity is the distribution of capabilities among great powers. Neither statement is about counting poles."},
-     {t:"1 is Keohane’s *After Hegemony*; 2 is Mearsheimer’s regional hegemony", why:"Keohane argued that institutions can persist without a hegemon, and Mearsheimer’s regional hegemony is about military dominance, not ideas."},
-     {t:"1 is hegemonic stability theory; 2 is Cox’s Gramscian hegemony", ok:true, why:"This links Lesson 4 and Lesson 9. The same word means a stabilizing state in one theory and an order of ideas and social forces in the other."}]},
+     {t:"1 is Cox’s Gramscian hegemony; 2 is hegemonic stability theory", why:"You have the two the wrong way round. In Cox’s hegemony, ideas become common sense, while hegemonic stability theory is about one stabilizing power."},
+     {t:"Both describe Waltz’s idea of polarity", why:"Polarity describes how capabilities are spread among great powers. Neither scholar is counting poles."},
+     {t:"1 is Keohane’s *After Hegemony*; 2 is Mearsheimer’s regional hegemony", why:"Keohane argued that institutions can persist without a hegemon. Mearsheimer’s regional hegemony is about military dominance, not ideas."},
+     {t:"1 is hegemonic stability theory; 2 is Cox’s Gramscian hegemony", ok:true, why:"This answer connects Lesson 4 and Lesson 9. In one theory, “hegemony” means a state that stabilizes the economy, and in the other it means an order of ideas and social forces."}]},
    {id:"e4u2-cp11", lesson:"e4u2-l5", level:2, q:"Wei argues: “East Asia’s future order will be a stable hierarchy around China, because the old tribute system brought less war than European anarchy.” Whose argument is closest, and who replied?", options:[
-     {t:"Kang’s; Acharya replied that the history was more varied and Southeast Asia rejects a new hierarchy", ok:true, why:"Kang argued the tribute system produced a stable hierarchy with less war; Acharya’s “Will Asia’s Past Be Its Future?” pushed back."},
-     {t:"Acharya’s; Kang replied that Southeast Asian states will reject any revived hierarchy around China", why:"This reverses the two scholars. Kang made the hierarchy argument and Acharya criticized it."},
-     {t:"Qin Yaqing’s relational theory; Jackson and Nexon replied that it was wrong", why:"Qin’s theory is about actors-in-relations, not the tribute system. Jackson and Nexon are cited as making a similar relational move, not as rebutting him."},
-     {t:"Mearsheimer’s offshore balancing; Glaser replied that conflict with a rising China is not inevitable", why:"Offshore balancing is about a distant power containing a rising one. Wei’s argument rests on East Asian historical hierarchy."}]},
+     {t:"Kang’s; Acharya replied that the history was more varied and Southeast Asia rejects a new hierarchy", ok:true, why:"Kang argued that the tribute system produced a stable hierarchy with less war. Acharya disagreed in “Will Asia’s Past Be Its Future?”."},
+     {t:"Acharya’s; Kang replied that Southeast Asian states will reject any revived hierarchy around China", why:"You have the two scholars the wrong way round. Kang made the argument about hierarchy, and Acharya criticized it."},
+     {t:"Qin Yaqing’s relational theory; Jackson and Nexon replied that it was wrong", why:"Qin’s theory is about actors-in-relations, not the tribute system. The lesson cites Jackson and Nexon because they make a similar relational move, not because they reject his theory."},
+     {t:"Mearsheimer’s offshore balancing; Glaser replied that conflict with a rising China is not inevitable", why:"In offshore balancing, a distant power contains a rising one. Wei’s argument rests on the history of hierarchy in East Asia."}]},
    {id:"e4u2-cp12", lesson:"e4u2-l12", level:3, q:"Mina’s research paper asks why some Southeast Asian states balance against a rising power while others hedge. Which framework plan best follows the unit?", options:[
-     {t:"Choose offensive realism because it is the most famous theory, then describe the cases", why:"A theory should be chosen for the puzzle, not for fame. One theory also can’t easily explain why states respond differently."},
-     {t:"Summarize every IR paradigm in the theory chapter to show breadth, and let the cases speak", why:"This is theory as decoration: a framework chapter that the cases never use. It also states no expectations."},
-     {t:"Test Walt’s balance of threat against Kuik’s hedging, with expectations, scope and a return at the end", ok:true, why:"This combines Lesson 3’s theories with Lesson 12’s steps: choose for the puzzle, state expectations, operationalize with scope conditions, and return to theory at the end."},
-     {t:"Avoid stating predictions, because expectations would bias the research", why:"The lesson asks you to state what you should observe if a theory is right and what would count against it. That makes the test honest, not biased."}]},
+     {t:"Choose offensive realism because it is the most famous theory, then describe the cases", why:"Mina should choose a theory because it fits the puzzle, not because it’s famous. One theory also can’t easily explain why states respond differently."},
+     {t:"Summarize every IR paradigm in the theory chapter to show breadth, and let the cases speak", why:"With this plan, the theory is only decoration, because the cases never use the framework chapter. The plan also states no expectations."},
+     {t:"Test Walt’s balance of threat against Kuik’s hedging, with expectations, scope and a return at the end", ok:true, why:"This plan uses the theories from Lesson 3 and the steps from Lesson 12. Mina chooses for the puzzle, states expectations, operationalizes with scope conditions and returns to theory at the end."},
+     {t:"Avoid stating predictions, because expectations would bias the research", why:"The lesson asks you to say what you should observe if a theory is right and what would count against it. This makes the test fair, not biased."}]},
   ],
   codex:[
    {id:"e-h-carr", title:"E. H. Carr", aka:["Edward Hallett Carr"], tags:["international relations","thinker","realism"],
@@ -1883,447 +1883,447 @@ ICA.addUnit({
   bank:[
    /* ---- l1 ---- */
    {id:"e4u2-q01", lesson:"e4u2-l1", level:1, q:"Which three kinds of power did E. H. Carr distinguish in *The Twenty Years’ Crisis*?", options:[
-     {t:"Military, economic and power over opinion", ok:true, why:"Carr added “power over opinion”, propaganda and persuasion, to the material forms."},
-     {t:"Wealth, population and territory", why:"These are sources of strength, but Carr’s three kinds were military, economic and power over opinion."},
-     {t:"Land power, sea power and air power", why:"These are kinds of military power, not Carr’s three categories."},
+     {t:"Military, economic and power over opinion", ok:true, why:"Carr added “power over opinion”, which means propaganda and persuasion, to the two material kinds of power."},
+     {t:"Wealth, population and territory", why:"These can make a state strong, but Carr’s three kinds were military power, economic power and power over opinion."},
+     {t:"Land power, sea power and air power", why:"These three are all kinds of military power, so they aren’t Carr’s categories."},
      {t:"The power of leaders, of parties and of voters", why:"These are actors inside a state. Carr’s categories were military power, economic power and power over opinion."}
    ]},
    {id:"e4u2-q02", lesson:"e4u2-l1", level:2, q:"Priya writes: “Realists such as Carr simply defended power politics and rejected all ideals.” What is the most accurate correction?", options:[
-     {t:"Carr attacked utopianism but also called pure realism sterile", ok:true, why:"He argued that sound thought combines utopia and reality, so he is better read as a critic of both one-sided positions."},
-     {t:"Carr was actually a liberal who supported the League without reservation", why:"Carr sharply criticized interwar liberal hopes; he was not their defender."},
-     {t:"Carr wrote nothing about ideals at all", why:"He wrote at length about the relation between morality and power."},
-     {t:"Carr argued that power over opinion does not exist", why:"The opposite: he named it as one of three kinds of power."}
+     {t:"Carr attacked utopianism but also called pure realism sterile", ok:true, why:"Carr argued that sound thought combines utopia and reality. It’s more accurate to read him as a critic of both one-sided positions."},
+     {t:"Carr was actually a liberal who supported the League without reservation", why:"Carr sharply criticized the liberal hopes of the interwar years, so he didn’t defend them."},
+     {t:"Carr wrote nothing about ideals at all", why:"Carr did write about ideals. He discussed the relation between morality and power at length."},
+     {t:"Carr argued that power over opinion does not exist", why:"Carr said the opposite, because he named it as one of three kinds of power."}
    ]},
    {id:"e4u2-q46", lesson:"e4u2-l1", level:2, q:"How do Richard Ned Lebow and Michael Williams read classical realists such as Morgenthau?", options:[
-     {t:"As an ethical tradition that warns about the limits of power", ok:true, why:"They present classical realism as concerned with ethics and tragedy, not as a simple celebration of power."},
-     {t:"As scientists who proved that the system alone causes every war", why:"That is closer to Waltz’s structural approach, which Lebow and Williams did not use to describe Morgenthau."},
-     {t:"As supporters of any war that increases national power", why:"The opposite: Morgenthau opposed the US war in Vietnam, and Lebow and Williams stress prudence and limits."},
-     {t:"As utopians who ignored power", why:"Classical realists put power at the center; they also warned against using it recklessly."}
+     {t:"As an ethical tradition that warns about the limits of power", ok:true, why:"Lebow and Williams show that classical realists cared about ethics and tragedy and didn’t just celebrate power."},
+     {t:"As scientists who proved that the system alone causes every war", why:"Waltz’s structural approach is closer to this view. Lebow and Williams didn’t describe Morgenthau in this way."},
+     {t:"As supporters of any war that increases national power", why:"Morgenthau opposed the US war in Vietnam, so this can’t be right. Lebow and Williams stress prudence and limits."},
+     {t:"As utopians who ignored power", why:"Classical realists put power at the center. They also warned against using it recklessly."}
    ]},
    {id:"e4u2-q47", lesson:"e4u2-l1", level:3, q:"A student uses Waltz’s *Theory of International Politics* to predict exactly which of two new prime ministers will send troops abroad. What would Waltz say?", options:[
-     {t:"It explains system patterns, not one government’s choice", ok:true, why:"Waltz insisted that “International Politics Is Not Foreign Policy”: his theory explains recurring outcomes, such as balances, not particular choices."},
-     {t:"That is exactly what his theory is designed to predict", why:"Waltz said the opposite. Predicting one leader’s choice needs other theories."},
+     {t:"It explains system patterns, not one government’s choice", ok:true, why:"Waltz insisted that “International Politics Is Not Foreign Policy”. His theory explains outcomes that recur, such as balances, not particular choices."},
+     {t:"That is exactly what his theory is designed to predict", why:"Waltz said the opposite. To predict one leader’s choice, the student needs other theories."},
      {t:"Only human nature, the first image, can answer the question", why:"Waltz moved away from human nature (the first image) toward the system (the third image)."},
-     {t:"The answer depends on Carr’s harmony of interests", why:"The harmony of interests is Carr’s critique of satisfied powers, not part of Waltz’s theory."}
+     {t:"The answer depends on Carr’s harmony of interests", why:"Carr used the harmony of interests to criticize satisfied powers. It isn’t part of Waltz’s theory."}
    ]},
    {id:"e4u2-q48", lesson:"e4u2-l1", level:3, q:"A historian shows how medieval Europe, where several rulers could claim the same land, changed into a system of sovereign states. Which critic of Waltz would use this evidence most directly?", options:[
-     {t:"John Ruggie, who said Waltz’s structure can’t explain it", ok:true, why:"Ruggie (1983) pointed to the shift from medieval rule to sovereign states as the biggest change in the system’s history, and one outside Waltz’s idea of structure."},
-     {t:"Paul Schroeder, who argued that states often didn’t balance", why:"Schroeder’s evidence was about how states responded to threats from 1648 to 1945, not about the change from medieval rule."},
-     {t:"E. H. Carr, who criticized the harmony of interests", why:"Carr wrote in 1939, long before Waltz, and his target was interwar utopianism."},
-     {t:"Hans Morgenthau, who stressed the desire to dominate", why:"Morgenthau was a classical realist, not a critic of Waltz’s structure."}
+     {t:"John Ruggie, who said Waltz’s structure can’t explain it", ok:true, why:"Ruggie (1983) said that the shift from medieval rule to sovereign states was the biggest change in the system’s history. Waltz’s idea of structure can’t account for it."},
+     {t:"Paul Schroeder, who argued that states often didn’t balance", why:"Schroeder looked at how states responded to threats from 1648 to 1945, not at the change from medieval rule."},
+     {t:"E. H. Carr, who criticized the harmony of interests", why:"Carr wrote in 1939, long before Waltz, and he was criticizing interwar utopianism."},
+     {t:"Hans Morgenthau, who stressed the desire to dominate", why:"Morgenthau was a classical realist. He didn’t write as a critic of Waltz’s structure."}
    ]},
    {id:"e4u2-q49", lesson:"e4u2-l1", level:1, q:"Imre Lakatos’s idea of a research program helps describe realism. What is a research program?", options:[
-     {t:"A family of theories sharing a hard core of assumptions", ok:true, why:"Realists share a core (anarchy, self-interested groups, the centrality of power) and argue about what drives states and how much power they want."},
-     {t:"A single theory that all realists agree on in every detail", why:"Realists disagree a great deal; a research program allows rival theories inside it."},
-     {t:"A government plan for funding university research", why:"In Lakatos’s sense, it is a family of theories, not a funding plan."},
-     {t:"A list of predictions that can never be tested", why:"A healthy research program makes predictions that can be tested."}
+     {t:"A family of theories sharing a hard core of assumptions", ok:true, why:"Realists share a core of assumptions: anarchy, self-interested groups and the centrality of power. They argue about what drives states and how much power states want."},
+     {t:"A single theory that all realists agree on in every detail", why:"Realists disagree a great deal, and a research program has room for rival theories."},
+     {t:"A government plan for funding university research", why:"Lakatos used the words in a different sense. For him, a research program is a family of theories, not a funding plan."},
+     {t:"A list of predictions that can never be tested", why:"You can test the predictions of a healthy research program."}
    ]},
    /* ---- l6 ---- */
    {id:"e4u2-q03", lesson:"e4u2-l6", level:1, q:"According to Mearsheimer, why is global hegemony practically impossible?", options:[
-     {t:"The “stopping power of water”", ok:true, why:"Oceans make it very hard to project land power across them. That is why he argues great powers aim at regional hegemony."},
-     {t:"International law forbids it", why:"Mearsheimer does not think law restrains great powers this way."},
-     {t:"Democracies never seek power", why:"His theory is about great powers in general, whatever their regime type."},
-     {t:"Nuclear weapons make all states equal", why:"He does not argue this; the reason he gives is geographical."}
+     {t:"The “stopping power of water”", ok:true, why:"Oceans make it very hard to send land power across them. That’s why Mearsheimer argues that great powers aim at regional hegemony."},
+     {t:"International law forbids it", why:"Mearsheimer doesn’t think that law restrains great powers in this way."},
+     {t:"Democracies never seek power", why:"Mearsheimer writes about great powers in general, whatever their regime type."},
+     {t:"Nuclear weapons make all states equal", why:"Mearsheimer doesn’t argue this. The reason he gives has to do with geography."}
    ]},
    {id:"e4u2-q04", lesson:"e4u2-l6", level:2, q:"Country A watches a rising neighbor but hopes that Country B, which is closer, will build up its army and form alliances to contain it. In Mearsheimer’s terms, what is A doing?", options:[
-     {t:"Buck-passing", ok:true, why:"A is trying to get another state to carry the cost of standing up to the threat."},
-     {t:"Offshore balancing", why:"Offshore balancing is a strategy for a distant great power that steps in only if local states fail. A is simply hoping B will do the work."},
-     {t:"Seeking regional hegemony", why:"Regional hegemony means becoming the only great power in your region. A is avoiding the cost of balancing, not seeking dominance."},
-     {t:"Maximizing relative power", why:"Maximizing relative power would mean building up A’s own strength. A is leaving that to B."}
+     {t:"Buck-passing", ok:true, why:"Country A is trying to get another state to carry the cost of standing up to the threat."},
+     {t:"Offshore balancing", why:"Offshore balancing is a strategy for a distant great power that steps in only if local states fail. Country A just hopes that B will handle the problem."},
+     {t:"Seeking regional hegemony", why:"Regional hegemony means becoming the only great power in your region. Country A wants to avoid the cost of balancing, and it isn’t seeking dominance."},
+     {t:"Maximizing relative power", why:"To maximize relative power, Country A would have to build up its own strength. It’s leaving that to B."}
    ]},
    {id:"e4u2-q05", lesson:"e4u2-l6", level:3, q:"Two rival states’ main weapons can be used equally for attack or defense, and attacking is cheaper than defending. A third state’s weapons are clearly defensive. Which pair is in the most dangerous of Jervis’s four worlds?", options:[
-     {t:"The two rivals: attack has the edge and their forces cannot be told apart", ok:true, why:"Jervis called this combination doubly dangerous."},
-     {t:"The third state and either rival, because defensive weapons provoke attack", why:"Clearly defensive forces ease the dilemma; they do not create the worst case."},
+     {t:"The two rivals: attack has the edge and their forces cannot be told apart", ok:true, why:"Attacking is easier here, and nobody can tell what the weapons are for. Jervis called this combination doubly dangerous."},
+     {t:"The third state and either rival, because defensive weapons provoke attack", why:"Weapons that are clearly defensive ease the dilemma, so they don’t create the worst case."},
      {t:"None: the security dilemma only exists between democracies", why:"The dilemma applies to any states under anarchy, whatever their regime."},
-     {t:"All three equally, because weapons do not matter", why:"Jervis’s whole point is that the kind of weapons and the offense–defense balance matter."}
+     {t:"All three equally, because weapons do not matter", why:"Jervis argues that the kind of weapons and the offense–defense balance do matter."}
    ]},
    {id:"e4u2-q50", lesson:"e4u2-l6", level:2, q:"Munich 1938 is often cited as a classic warning. In Jervis’s terms, what does it warn against?", options:[
-     {t:"Reassuring an aggressive rival, so concessions invite more demands", ok:true, why:"At Munich, concessions failed to stop an aggressive state. That is the risk the deterrence model warns about."},
-     {t:"Using firm deterrence against a rival that is in fact only insecure", why:"That is the risk of the deterrence model, and the warning usually linked to 1914, not Munich."},
-     {t:"Seeking regional hegemony before a rival does", why:"Munich is about how to respond to a rival, not about seeking hegemony."},
-     {t:"Letting defense have the edge in the arms race", why:"The offense–defense balance isn’t the lesson usually drawn from Munich."}
+     {t:"Reassuring an aggressive rival, so concessions invite more demands", ok:true, why:"At Munich, concessions failed to stop an aggressive state. The deterrence model warns about this risk."},
+     {t:"Using firm deterrence against a rival that is in fact only insecure", why:"This is the risk when you follow the deterrence model, but people usually connect that warning with 1914, not Munich."},
+     {t:"Seeking regional hegemony before a rival does", why:"People cite Munich when they discuss how to respond to a rival, not how to seek hegemony."},
+     {t:"Letting defense have the edge in the arms race", why:"People don’t usually draw a lesson about the offense–defense balance from Munich."}
    ]},
    {id:"e4u2-q51", lesson:"e4u2-l6", level:2, q:"In *Myths of Empire* (1991), how did Jack Snyder explain why great powers overexpand, when defensive realism says expansion backfires?", options:[
-     {t:"Groups at home spread strategic myths that favor expansion", ok:true, why:"Snyder blamed domestic coalitions and myths such as “the best defense is a good offense”, not the system."},
-     {t:"The system rewards expansion, so it is always the wise choice", why:"That is closer to offensive realism. Snyder, a defensive realist, thought expansion usually backfires."},
-     {t:"Oceans make expansion easy", why:"Mearsheimer argued the opposite: water stops land armies."},
-     {t:"Great powers never overexpand", why:"Snyder’s book starts from the fact that they often do."}
+     {t:"Groups at home spread strategic myths that favor expansion", ok:true, why:"Snyder didn’t blame the system. He blamed domestic coalitions and myths such as “the best defense is a good offense”."},
+     {t:"The system rewards expansion, so it is always the wise choice", why:"Offensive realists are closer to this view. Snyder is a defensive realist, and he thought that expansion usually backfires."},
+     {t:"Oceans make expansion easy", why:"Mearsheimer argued the opposite, because he says that water stops land armies."},
+     {t:"Great powers never overexpand", why:"Snyder starts his book from the fact that they often do overexpand."}
    ]},
    {id:"e4u2-q52", lesson:"e4u2-l6", level:3, q:"After the 1998 nuclear tests in South Asia, scholars returned to the Sagan–Waltz debate. What did each side argue?", options:[
-     {t:"Waltz: they make rivals careful. Sagan: they add risks of accidents", ok:true, why:"This is the debate set out in *The Spread of Nuclear Weapons: A Debate* (1995)."},
-     {t:"Waltz: nuclear weapons cause more wars. Sagan: they guarantee peace", why:"This reverses their positions."},
-     {t:"Both argued that nuclear weapons have no effect on rivals", why:"Both thought nuclear weapons matter a great deal; they disagreed about whether they make rivals safer."},
-     {t:"Both argued that the tests were an example of buck-passing", why:"Buck-passing means letting another state carry the cost of balancing. Neither framed the tests that way."}
+     {t:"Waltz: they make rivals careful. Sagan: they add risks of accidents", ok:true, why:"Waltz and Sagan set out this debate in *The Spread of Nuclear Weapons: A Debate* (1995)."},
+     {t:"Waltz: nuclear weapons cause more wars. Sagan: they guarantee peace", why:"You have their positions the wrong way round."},
+     {t:"Both argued that nuclear weapons have no effect on rivals", why:"Both thought that nuclear weapons matter a great deal. They disagreed about whether the weapons make rivals safer."},
+     {t:"Both argued that the tests were an example of buck-passing", why:"Buck-passing means letting another state carry the cost of balancing. Neither scholar described the tests in that way."}
    ]},
    /* ---- l7 ---- */
    {id:"e4u2-q06", lesson:"e4u2-l7", level:2, q:"Which statement best describes Walt’s balance of threat theory?", options:[
-     {t:"States balance against threats, which include more than power", ok:true, why:"Threat combines aggregate power, nearness, offensive capability and perceived intentions. *The Origins of Alliances* (1987) refined the balance of power this way."},
-     {t:"States always join the strongest power", why:"That is bandwagoning, which Walt found less common than balancing."},
-     {t:"States balance only against the richest state in the whole system", why:"Wealth is part of aggregate power, but Walt added nearness, offensive capability and intentions."},
-     {t:"Alliances depend only on shared ideology", why:"Walt considered ideology but found threat more important."}
+     {t:"States balance against threats, which include more than power", ok:true, why:"For Walt, a threat combines aggregate power, nearness, offensive capability and perceived intentions. He refined the balance of power in this way in *The Origins of Alliances* (1987)."},
+     {t:"States always join the strongest power", why:"Joining the strongest power is called bandwagoning, and Walt found that it’s less common than balancing."},
+     {t:"States balance only against the richest state in the whole system", why:"Wealth is part of aggregate power, but Walt also looked at nearness, offensive capability and intentions."},
+     {t:"Alliances depend only on shared ideology", why:"Walt did consider ideology, but he found that threat was more important."}
    ]},
    {id:"e4u2-q07", lesson:"e4u2-l7", level:3, q:"A small Southeast Asian state expands trade with a rising power while also holding regular military exercises with a distant great power. Which concept describes this best?", options:[
-     {t:"Hedging: engagement plus insurance", ok:true, why:"Kuik Cheng-Chwee (2008) described this mix in Malaysia’s and Singapore’s policies."},
-     {t:"Pure bandwagoning with the rising power for gain", why:"The military exercises with another power are insurance, not bandwagoning."},
-     {t:"Pure balancing to contain the rising power", why:"The expanding trade is engagement, which pure balancing would not include."},
+     {t:"Hedging: engagement plus insurance", ok:true, why:"The state trades with one power and gets insurance from another. Kuik Cheng-Chwee (2008) described this mix in the policies of Malaysia and Singapore."},
+     {t:"Pure bandwagoning with the rising power for gain", why:"If the state were only bandwagoning, it wouldn’t need insurance. Its military exercises with another power are insurance."},
+     {t:"Pure balancing to contain the rising power", why:"If the state were only balancing, it wouldn’t expand its trade with the rising power. That trade is engagement."},
      {t:"Offshore balancing", why:"Offshore balancing is a strategy for a distant great power, not for a small state in the region."}
    ]},
    {id:"e4u2-q08", lesson:"e4u2-l7", level:2, q:"Fareed Zakaria’s *From Wealth to Power* (1998) explained the slow growth of US influence abroad after 1865 mainly by…", options:[
-     {t:"Weak state power despite great national power", ok:true, why:"The federal government could not yet draw on the nation’s wealth. This is a classic neoclassical realist argument with a domestic “transmission belt”."},
-     {t:"Buck-passing to European powers", why:"Zakaria’s argument is about the state’s capacity to use the country’s wealth, not about passing the cost to others."},
-     {t:"A lack of economic resources in the young country", why:"The US was already very rich; his point is that the state could not yet use that wealth."},
-     {t:"The stopping power of water alone", why:"That is Mearsheimer’s idea, not Zakaria’s explanation."}
+     {t:"Weak state power despite great national power", ok:true, why:"The federal government couldn’t yet draw on the nation’s wealth. This is a classic neoclassical realist argument, because it uses a domestic “transmission belt”."},
+     {t:"Buck-passing to European powers", why:"Zakaria writes about the state’s capacity to use the country’s wealth, not about passing the cost to others."},
+     {t:"A lack of economic resources in the young country", why:"The US was already very rich. Zakaria argues that the state couldn’t yet use that wealth."},
+     {t:"The stopping power of water alone", why:"Mearsheimer wrote about the stopping power of water. Zakaria explains the slow growth in another way."}
    ]},
    {id:"e4u2-q09", lesson:"e4u2-l7", level:3, q:"After each failed prediction, a group of theorists adds a new idea that explains the failure, but the new ideas never predict anything new. What would John Vasquez (1997) call this?", options:[
-     {t:"A degenerating research program", ok:true, why:"In Lakatos’s terms, a program degenerates when it saves itself with new ideas after the fact instead of predicting new facts. Vasquez made this charge against realism."},
-     {t:"A gain in parsimony", why:"Parsimony means explaining a lot with few assumptions. Adding an idea after every failure is the opposite."},
-     {t:"A progressive research program", why:"In Lakatos’s terms, a progressive program predicts new facts that are later confirmed. Here the new ideas predict nothing new."},
-     {t:"Thucydides’s Trap", why:"Thucydides’s Trap is Allison’s term for danger during power shifts, not a judgment about theories."}
+     {t:"A degenerating research program", ok:true, why:"In Lakatos’s terms, a program degenerates when it saves itself with new ideas after the fact and doesn’t predict new facts. Vasquez said that this was happening to realism."},
+     {t:"A gain in parsimony", why:"Parsimony means explaining a lot with few assumptions. These theorists do the opposite when they add an idea after every failure."},
+     {t:"A progressive research program", why:"In Lakatos’s terms, a progressive program predicts new facts that are later confirmed. The new ideas here predict nothing new."},
+     {t:"Thucydides’s Trap", why:"Thucydides’s Trap is Allison’s term for the danger during power shifts. It doesn’t judge theories."}
    ]},
    {id:"e4u2-q53", lesson:"e4u2-l7", level:3, q:"A critic says Allison’s “12 wars in 16 cases” is less solid than it looks. Which point best supports the critic?", options:[
-     {t:"On a short list, each coding choice moves the share a lot", ok:true, why:"On a short list, removing or recoding even two cases moves the percentage. The coding rules decide the number."},
-     {t:"Percentages can never be used in IR", why:"Percentages are often useful; the issue is how the cases behind them were chosen and coded."},
-     {t:"Rising powers never challenge ruling ones", why:"That denies the question itself. The critique is about how the cases are counted."},
-     {t:"All 16 cases really ended in war, so the true share is 100%", why:"Allison found that four cases ended without war."}
+     {t:"On a short list, each coding choice moves the share a lot", ok:true, why:"If you remove or recode even two cases on a short list, the percentage changes. So the number depends on the coding rules."},
+     {t:"Percentages can never be used in IR", why:"Percentages are often useful. The critic’s question is how the cases behind them were chosen and coded."},
+     {t:"Rising powers never challenge ruling ones", why:"Rising powers do challenge ruling ones, and the critic isn’t denying that. The critique is about how the cases are counted."},
+     {t:"All 16 cases really ended in war, so the true share is 100%", why:"Allison found that four cases ended without war, so the share can’t be 100%."}
    ]},
    {id:"e4u2-q54", lesson:"e4u2-l7", level:2, q:"A country’s leaders and public share a long-held belief that using force abroad is wrong. Facing a new threat, the country relies on diplomacy and spends little on defense. Which neoclassical realist “transmission belt” fits best?", options:[
-     {t:"Strategic culture", ok:true, why:"Strategic culture means shared beliefs about the use of force. Ripsman, Taliaferro and Lobell list it as one of the domestic factors that shape a response."},
-     {t:"The distribution of capabilities", why:"That is part of the system’s structure, not a factor inside the state."},
+     {t:"Strategic culture", ok:true, why:"Strategic culture means shared beliefs about the use of force. Ripsman, Taliaferro and Lobell list it as one of the domestic factors that shape a state’s response."},
+     {t:"The distribution of capabilities", why:"The distribution of capabilities is part of the system’s structure, not a factor inside the state."},
      {t:"Offshore balancing", why:"Offshore balancing is a strategy for a distant great power, not a domestic factor."},
-     {t:"Balance of threat", why:"Balance of threat is about which state is seen as a threat. The case is about a belief inside the country that shapes its response."}
+     {t:"Balance of threat", why:"Balance of threat is about which state is seen as a threat. In this case, a belief inside the country shapes its response."}
    ]},
    /* ---- l2 ---- */
    {id:"e4u2-q12", lesson:"e4u2-l2", level:1, q:"In Krasner’s definition, an international regime is…", options:[
-     {t:"Principles, norms, rules and procedures in one issue area", ok:true, why:"They are the principles, norms, rules and decision-making procedures around which actors’ expectations converge. A regime can exist with or without a single organization running it."},
-     {t:"A government that rules several countries at the same time", why:"That would be an empire or federation, not a regime in this sense."},
-     {t:"A military alliance with a joint command", why:"An alliance may be part of a security regime, but the definition is broader."},
-     {t:"Any single treaty, however small", why:"A treaty can be part of a regime; the regime is the wider set of converging expectations."}
+     {t:"Principles, norms, rules and procedures in one issue area", ok:true, why:"Krasner’s regimes are the principles, norms, rules and decision-making procedures around which actors’ expectations converge. A regime can exist with or without a single organization that runs it."},
+     {t:"A government that rules several countries at the same time", why:"A government like that would be an empire or a federation, not a regime in Krasner’s sense."},
+     {t:"A military alliance with a joint command", why:"An alliance may be part of a security regime, but Krasner’s definition is broader."},
+     {t:"Any single treaty, however small", why:"A treaty can be part of a regime, but the regime is the wider set of converging expectations."}
    ]},
    {id:"e4u2-q13", lesson:"e4u2-l2", level:3, q:"The most powerful founder of a trade body loses interest in it. But members keep using the body, because it publishes reliable data on who breaks the rules and makes each new deal cheaper to agree. Which argument does this support?", options:[
      {t:"Keohane’s *After Hegemony*: institutions can last after the hegemon declines", ok:true, why:"Keohane argued that institutions persist because they keep providing information and lowering the costs of deals."},
-     {t:"Hegemonic stability theory: without a dominant power the body should collapse", why:"This evidence goes against that expectation: the body survives without its most powerful founder."},
-     {t:"Mearsheimer’s “False Promise”: institutions only reflect great-power interests", why:"Here the body keeps working after the great power loses interest, which is hard for Mearsheimer’s view to explain."},
-     {t:"Putnam’s two-level game", why:"The two-level game is about negotiators facing approval at home. The evidence here is about why an institution survives."}
+     {t:"Hegemonic stability theory: without a dominant power the body should collapse", why:"This evidence goes against that expectation, because the body survives without its most powerful founder."},
+     {t:"Mearsheimer’s “False Promise”: institutions only reflect great-power interests", why:"The body keeps working after the great power loses interest. Mearsheimer’s view can’t easily explain that."},
+     {t:"Putnam’s two-level game", why:"The two-level game is about negotiators who need approval at home. This evidence is about why an institution survives."}
    ]},
    {id:"e4u2-q15", lesson:"e4u2-l2", level:3, q:"A state whose firms dominate a key semiconductor technology restricts exports of it to a rival. Which idea best explains how this gives the state power over its rival?", options:[
-     {t:"Weaponized interdependence", ok:true, why:"Control of a hub in a global network creates a chokepoint. Farrell and Newman (2019) showed how network hubs become tools of pressure."},
-     {t:"Putnam’s two-level game", why:"The two-level game concerns negotiators and approval at home, not power from controlling a hub."},
-     {t:"The shadow of the future in repeated trade", why:"That concerns expectations of repeated cooperation, not power from controlling a hub."},
-     {t:"Hegemonic stability theory", why:"That theory is about a dominant power keeping the world economy stable, not about using a hub as a weapon."}
+     {t:"Weaponized interdependence", ok:true, why:"When a state controls a hub in a global network, it has a chokepoint. Farrell and Newman (2019) showed how states use such hubs to put pressure on others."},
+     {t:"Putnam’s two-level game", why:"The two-level game is about negotiators who need approval at home. It doesn’t explain how a state gets power from controlling a hub."},
+     {t:"The shadow of the future in repeated trade", why:"The shadow of the future is about expecting to cooperate again and again. It doesn’t explain how a state gets power from controlling a hub."},
+     {t:"Hegemonic stability theory", why:"Hegemonic stability theory is about a dominant power that keeps the world economy stable, not about using a hub as a weapon."}
    ]},
    {id:"e4u2-q55", lesson:"e4u2-l2", level:2, q:"In Moravcsik’s preference-based liberalism, what decides what a state wants?", options:[
-     {t:"The preferences of groups inside the society", ok:true, why:"For Moravcsik, a state represents groups at home, and their ideas, economic interests and institutions shape its preferences."},
-     {t:"Only its position in the distribution of power", why:"That is closer to structural realism. Moravcsik argued that what states want matters more than how much power they have."},
-     {t:"A world government’s instructions", why:"There is no world government."},
-     {t:"The hegemon’s wishes", why:"Moravcsik’s theory starts from society inside each state, not from a dominant power."}
+     {t:"The preferences of groups inside the society", ok:true, why:"For Moravcsik, a state represents groups at home. Their ideas, economic interests and institutions shape what the state prefers."},
+     {t:"Only its position in the distribution of power", why:"Structural realists are closer to this view. Moravcsik argued that what states want matters more than how much power they have."},
+     {t:"A world government’s instructions", why:"There’s no world government that could give instructions."},
+     {t:"The hegemon’s wishes", why:"Moravcsik starts from the society inside each state, not from a dominant power."}
    ]},
    {id:"e4u2-q56", lesson:"e4u2-l2", level:3, q:"Country P sends 45% of its exports to Country Q. Country Q sends 3% of its exports to P. Using Hirschman (1945), which conclusion fits best?", options:[
-     {t:"Q has more influence, because P depends on the trade far more than Q does", ok:true, why:"The same trade flow is 45% of P’s exports but only 3% of Q’s. Stopping it would hurt P much more, so Q gains influence."},
-     {t:"P has more influence, because it sends more of its exports", why:"Sending a large share of exports to one partner makes P more dependent, not more powerful."},
-     {t:"The trade restrains both sides equally", why:"Hirschman’s point is that dependence is rarely equal, and here it clearly isn’t."},
-     {t:"Neither side has influence, because trade has no effect on politics", why:"Hirschman showed that trade can be a tool of influence."}
+     {t:"Q has more influence, because P depends on the trade far more than Q does", ok:true, why:"The same trade is 45% of P’s exports but only 3% of Q’s. If it stopped, P would be hurt much more, so Q gains influence."},
+     {t:"P has more influence, because it sends more of its exports", why:"If P sends a large share of its exports to one partner, it becomes more dependent, not more powerful."},
+     {t:"The trade restrains both sides equally", why:"Hirschman says that dependence is rarely equal, and here it clearly isn’t."},
+     {t:"Neither side has influence, because trade has no effect on politics", why:"Hirschman showed that states can use trade as a tool of influence."}
    ]},
    {id:"e4u2-q57", lesson:"e4u2-l2", level:2, q:"In the neo-neo debate, why did neorealists think cooperation is harder than institutionalists said?", options:[
-     {t:"States worry about who gains more from a deal", ok:true, why:"If a partner gains more, it may become a threat later, so states may refuse deals that leave everyone better off."},
-     {t:"States never care about gains at all", why:"Both sides agreed states care about gains; they disagreed about relative and absolute gains."},
-     {t:"Institutions are forbidden under anarchy", why:"Institutions exist under anarchy; the debate was about how much they matter."},
-     {t:"Neorealists rejected the idea of rational states", why:"Both sides accepted rational states. That is why the debate was called neo-neo."}
+     {t:"States worry about who gains more from a deal", ok:true, why:"A partner that gains more may become a threat later. So states may refuse deals that would leave everyone better off."},
+     {t:"States never care about gains at all", why:"Both sides agreed that states care about gains. They disagreed about relative and absolute gains."},
+     {t:"Institutions are forbidden under anarchy", why:"Institutions do exist under anarchy. The two sides debated how much they matter."},
+     {t:"Neorealists rejected the idea of rational states", why:"Both sides thought of states as rational. Because they shared so much, the debate was called neo-neo."}
    ]},
    /* ---- l8 ---- */
    {id:"e4u2-q10", lesson:"e4u2-l8", level:1, q:"Who first published a statistical study claiming that states with elected governments do not fight each other?", options:[
-     {t:"Dean Babst, in 1964", ok:true, why:"His article appeared in *The Wisconsin Sociologist*."},
-     {t:"Immanuel Kant, in 1795", why:"Kant made a philosophical argument; he did not publish statistics."},
-     {t:"Michael Doyle, in 1983", why:"Doyle’s famous articles came about two decades after Babst."},
+     {t:"Dean Babst, in 1964", ok:true, why:"Babst’s article appeared in *The Wisconsin Sociologist*."},
+     {t:"Immanuel Kant, in 1795", why:"Kant made a philosophical argument and didn’t publish any statistics."},
+     {t:"Michael Doyle, in 1983", why:"Doyle’s articles are famous, but they came about two decades after the first study."},
      {t:"Woodrow Wilson, in 1918", why:"Wilson’s Fourteen Points were a policy speech, not a statistical study."}
    ]},
    {id:"e4u2-q11", lesson:"e4u2-l8", level:2, q:"Which finding would most weaken the **dyadic** democratic peace claim?", options:[
-     {t:"Many clear wars between two well-established democracies", ok:true, why:"The dyadic claim is about pairs of democracies. Wars between them are the evidence that would count against it."},
-     {t:"Many wars between democracies and non-democracies", why:"That evidence bears on the monadic claim, that democracies are more peaceful in general. It says nothing about pairs of democracies."},
-     {t:"Democracies trade a great deal with each other", why:"Heavy trade is part of the commercial strand and Russett and Oneal’s tripod. It doesn’t weaken the dyadic claim."},
-     {t:"Some democracies keep large armies", why:"Having an army isn’t fighting a war. The dyadic claim is about wars between democracies."}
+     {t:"Many clear wars between two well-established democracies", ok:true, why:"The dyadic claim is about pairs of democracies, so wars between them would count against it."},
+     {t:"Many wars between democracies and non-democracies", why:"This evidence counts against the monadic claim, which says that democracies are more peaceful in general. It says nothing about pairs of democracies."},
+     {t:"Democracies trade a great deal with each other", why:"Heavy trade is part of the commercial strand and of Russett and Oneal’s tripod. It doesn’t weaken the dyadic claim."},
+     {t:"Some democracies keep large armies", why:"A state can have an army without fighting a war. The dyadic claim is about wars between democracies."}
    ]},
    {id:"e4u2-q14", lesson:"e4u2-l8", level:3, q:"Lucía argues that peace among rich democracies is really due to their market economies and shared interests, not their democratic institutions. Whose argument is closest to hers?", options:[
-     {t:"Erik Gartzke’s capitalist peace (2007)", ok:true, why:"Gartzke argued that economic development and shared interests explain much of the pattern."},
-     {t:"Michael Doyle’s liberal separate peace", why:"Doyle stressed liberal states, including their political institutions."},
-     {t:"Mansfield and Snyder on democratizing states", why:"Their argument is about states partway through a change to democracy being war-prone."},
-     {t:"John Owen on how democracies perceive each other", why:"Owen’s argument is about perceptions of each other as liberal, not about market economies."}
+     {t:"Erik Gartzke’s capitalist peace (2007)", ok:true, why:"Gartzke argued that economic development and shared interests explain much of the pattern, and Lucía says something very similar."},
+     {t:"Michael Doyle’s liberal separate peace", why:"Doyle stressed liberal states, including their political institutions, but Lucía thinks that institutions aren’t the reason."},
+     {t:"Mansfield and Snyder on democratizing states", why:"Mansfield and Snyder argue that states can be war-prone when they’re partway through a change to democracy."},
+     {t:"John Owen on how democracies perceive each other", why:"Owen writes about whether democracies see each other as liberal, not about market economies."}
    ]},
    {id:"e4u2-q16", lesson:"e4u2-l8", level:1, q:"Which three “legs” did Russett and Oneal’s *Triangulating Peace* (2001) link to peace?", options:[
-     {t:"Democracy, interdependence and international organizations", ok:true, why:"They called it a Kantian peace after Kant’s three conditions."},
-     {t:"Nuclear deterrence, military alliances and arms races", why:"These are realist themes, not the three Kantian legs."},
-     {t:"Shared religion, shared language and shared culture", why:"These are not the variables in their study."},
-     {t:"Hegemony, international regimes and economic sanctions", why:"These are not the three legs they named."}
+     {t:"Democracy, interdependence and international organizations", ok:true, why:"Russett and Oneal called the result a Kantian peace, after Kant’s three conditions."},
+     {t:"Nuclear deterrence, military alliances and arms races", why:"Realists write about these topics, but they aren’t the three Kantian legs."},
+     {t:"Shared religion, shared language and shared culture", why:"Russett and Oneal didn’t use these variables in their study."},
+     {t:"Hegemony, international regimes and economic sanctions", why:"Russett and Oneal named three other legs."}
    ]},
    {id:"e4u2-q17", lesson:"e4u2-l8", level:2, q:"In *Liberal Leviathan* (2011), how did Ikenberry describe the post-1945 US-led order?", options:[
-     {t:"Liberal and hierarchical", ok:true, why:"He saw its troubles as a crisis of authority rather than of its principles, and argued that the order’s liberal features could outlast changes in US leadership."},
-     {t:"A system of equal states with no leader", why:"He stressed US leadership and hierarchy."},
-     {t:"A purely realist balance of power", why:"He emphasized institutions and rules as well as power."},
-     {t:"A failure from the start", why:"That is closer to his critics, not to Ikenberry."}
+     {t:"Liberal and hierarchical", ok:true, why:"Ikenberry saw the order’s troubles as a crisis of authority, not of its principles. He argued that its liberal features could outlast changes in US leadership."},
+     {t:"A system of equal states with no leader", why:"Ikenberry stressed US leadership and hierarchy, so he didn’t see a system without a leader."},
+     {t:"A purely realist balance of power", why:"Ikenberry wrote about institutions and rules as well as power."},
+     {t:"A failure from the start", why:"Ikenberry’s critics come closer to this view than he does."}
    ]},
    {id:"e4u2-q18", lesson:"e4u2-l8", level:3, q:"Mei notes that after 1945 the United States built a multilateral alliance in Europe but separate two-country alliances in East Asia. Which argument explains the Asian pattern partly as a way to restrain allies?", options:[
-     {t:"Victor Cha’s “powerplay” account", ok:true, why:"Cha argued that two-country ties gave Washington more control over allies as well as deterring enemies."},
-     {t:"Waltz’s idea of polarity", why:"Polarity is about how power is spread among great powers, not the form of US alliances in Asia."},
+     {t:"Victor Cha’s “powerplay” account", ok:true, why:"Cha argued that two-country ties helped Washington deter enemies and also gave it more control over its allies."},
+     {t:"Waltz’s idea of polarity", why:"Polarity is about how power is spread among great powers. It doesn’t explain the form of US alliances in Asia."},
      {t:"Keohane’s *After Hegemony*", why:"Keohane explained why institutions last after hegemony, not why US alliances in Asia were bilateral."},
-     {t:"Gartzke’s capitalist peace argument", why:"That concerns peace between market economies."}
+     {t:"Gartzke’s capitalist peace argument", why:"Gartzke writes about peace between market economies, not about the form of alliances."}
    ]},
    /* ---- l3 ---- */
    {id:"e4u2-q19", lesson:"e4u2-l3", level:1, q:"Who distinguished “rationalist” from “reflective” (now usually called reflectivist) approaches in a 1988 presidential address to the International Studies Association?", options:[
-     {t:"Robert Keohane", ok:true, why:"The distinction is still used to map the field."},
-     {t:"Alexander Wendt", why:"Wendt’s key article came in 1992, and he didn’t give that address."},
-     {t:"John Mearsheimer", why:"Mearsheimer is an offensive realist and didn’t give that address."},
-     {t:"Kenneth Waltz", why:"Waltz was a structural realist, not the author of this distinction."}
+     {t:"Robert Keohane", ok:true, why:"Keohane gave this address in 1988, and people still use his distinction to map the field."},
+     {t:"Alexander Wendt", why:"Wendt’s key article came out in 1992, and he didn’t give that address."},
+     {t:"John Mearsheimer", why:"Mearsheimer is an offensive realist, and he didn’t give that address."},
+     {t:"Kenneth Waltz", why:"Waltz was a structural realist, and the distinction doesn’t come from him."}
    ]},
    {id:"e4u2-q20", lesson:"e4u2-l3", level:2, q:"Two states have been close partners for decades. Each treats the other’s security as its own concern, and its leaders would feel shame at breaking a promise to the other. In Wendt’s terms, which culture and degree is this?", options:[
-     {t:"A Kantian culture held at the third degree, by legitimacy", ok:true, why:"They are friends (Kantian), and they keep the rules because they accept them as right (third degree), not because of force or price."},
-     {t:"A Lockean culture held at the second degree, by price", why:"Lockean rivals accept each other’s existence but compete. These states act as friends, and shame points to legitimacy, not a cost calculation."},
-     {t:"A Hobbesian culture held by force", why:"Hobbesian states see each other as enemies. These states are close partners."},
-     {t:"No culture at all: Wendt says only material power matters", why:"Wendt argued that shared ideas give power its meaning."}
+     {t:"A Kantian culture held at the third degree, by legitimacy", ok:true, why:"The two states are friends, so the culture is Kantian. They keep the rules because they accept them as right, not because of force or price, so it’s the third degree."},
+     {t:"A Lockean culture held at the second degree, by price", why:"Lockean rivals accept each other’s existence but compete. These states act as friends, and leaders who’d feel shame aren’t only calculating costs."},
+     {t:"A Hobbesian culture held by force", why:"In a Hobbesian culture, states see each other as enemies. These two are close partners."},
+     {t:"No culture at all: Wendt says only material power matters", why:"Wendt argued that shared ideas give power its meaning, so he doesn’t think that only material power matters."}
    ]},
    {id:"e4u2-q21", lesson:"e4u2-l3", level:1, q:"Which describes the logic of appropriateness (March and Olsen)?", options:[
-     {t:"Actors do what is expected of someone in their role or identity", ok:true, why:"It is contrasted with the logic of consequences."},
-     {t:"Actors choose whatever gives the best expected outcome", why:"That is the logic of consequences."},
-     {t:"Actors change their minds through reasoned debate", why:"That is Risse’s logic of arguing."},
-     {t:"Actors always follow the most powerful state", why:"That is not a logic of action in March and Olsen’s sense."}
+     {t:"Actors do what is expected of someone in their role or identity", ok:true, why:"March and Olsen contrast this logic with the logic of consequences."},
+     {t:"Actors choose whatever gives the best expected outcome", why:"Choosing the best expected outcome is the logic of consequences."},
+     {t:"Actors change their minds through reasoned debate", why:"Changing your mind through reasoned debate is Risse’s logic of arguing."},
+     {t:"Actors always follow the most powerful state", why:"March and Olsen don’t describe a logic of action like this one."}
    ]},
    {id:"e4u2-q58", lesson:"e4u2-l3", level:1, q:"What is the agent–structure problem that Wendt took up in 1987?", options:[
-     {t:"How actors and the system around them shape each other", ok:true, why:"Wendt asked how agents and structures make each other, rather than assuming one simply causes the other."},
-     {t:"How governments choose agents for a spy service", why:"In IR, “agent” here means any actor, such as a state, not a spy."},
-     {t:"Whether government buildings affect how diplomacy works", why:"“Structure” here means the international system, not buildings."},
-     {t:"Why great powers always maximize power", why:"That is offensive realism’s claim, not the agent–structure problem."}
+     {t:"How actors and the system around them shape each other", ok:true, why:"Wendt asked how agents and structures make each other. He didn’t assume that one just causes the other."},
+     {t:"How governments choose agents for a spy service", why:"In IR, the word “agent” means any actor, such as a state. It has nothing to do with spies here."},
+     {t:"Whether government buildings affect how diplomacy works", why:"The word “structure” means the international system here, not buildings."},
+     {t:"Why great powers always maximize power", why:"Offensive realists claim this, but it isn’t the agent–structure problem."}
    ]},
    {id:"e4u2-q59", lesson:"e4u2-l3", level:2, q:"Dale Copeland (2000) criticized Wendt from a realist position. What was his main point?", options:[
-     {t:"States can’t know each other’s future intentions", ok:true, why:"A friendly neighbor today might have different leaders later, so uncertainty about the future keeps fear alive."},
-     {t:"Wendt stays too close to the rationalists", why:"That is Maja Zehfuss’s critique, from the other side."},
-     {t:"Cultures of anarchy can never change", why:"Copeland’s point is about uncertainty, not about cultures being fixed."},
+     {t:"States can’t know each other’s future intentions", ok:true, why:"A friendly neighbor today might have different leaders later. Because the future is uncertain, states stay afraid."},
+     {t:"Wendt stays too close to the rationalists", why:"Maja Zehfuss made this critique, and it comes from the other side of the debate."},
+     {t:"Cultures of anarchy can never change", why:"Copeland writes about uncertainty. He doesn’t say that cultures are fixed."},
      {t:"Shared ideas matter even more than Wendt said they do", why:"Copeland argued that material uncertainty matters more than Wendt allowed."}
    ]},
    {id:"e4u2-q60", lesson:"e4u2-l3", level:2, q:"Ted Hopf (1998) separated conventional and critical constructivism. Which question is typical of **critical** constructivism?", options:[
-     {t:"How was this national identity produced, and whose power does it serve?", ok:true, why:"Critical constructivists ask how identities are made and whom they serve."},
-     {t:"Does this norm cause states to change their behavior over time, and how much?", why:"Asking how norms and identities cause behavior is the conventional constructivist question."},
-     {t:"Which state has the most military power in the region?", why:"That is a realist question about capabilities."},
-     {t:"How can trade rules lower transaction costs?", why:"That is an institutionalist question."}
+     {t:"How was this national identity produced, and whose power does it serve?", ok:true, why:"Critical constructivists want to know how identities are made and whom they serve, and this question asks about both."},
+     {t:"Does this norm cause states to change their behavior over time, and how much?", why:"A conventional constructivist would ask this, because the question is about how norms cause behavior."},
+     {t:"Which state has the most military power in the region?", why:"A realist would ask this, because the question is about capabilities."},
+     {t:"How can trade rules lower transaction costs?", why:"An institutionalist would ask this, because the question is about how rules make cooperation easier."}
    ]},
    /* ---- l9 ---- */
    {id:"e4u2-q22", lesson:"e4u2-l9", level:2, q:"Finnemore and Sikkink suggested that a norm’s tipping point rarely comes before roughly what share of states has adopted it?", options:[
-     {t:"About one third", ok:true, why:"They drew this from earlier empirical studies of norm adoption."},
-     {t:"Nearly all states", why:"By then the cascade would be over; the tipping point comes much earlier."},
-     {t:"One or two states", why:"Early adopters are norm leaders; the tipping point needs a critical mass."},
-     {t:"Exactly half", why:"They did not set the threshold at half."}
+     {t:"About one third", ok:true, why:"Finnemore and Sikkink drew this from earlier empirical studies of how states adopt norms."},
+     {t:"Nearly all states", why:"If nearly all states had adopted the norm, the cascade would be over. The tipping point comes much earlier."},
+     {t:"One or two states", why:"The first states to adopt a norm are norm leaders. The tipping point needs a critical mass."},
+     {t:"Exactly half", why:"Finnemore and Sikkink didn’t set the threshold at half."}
    ]},
    {id:"e4u2-q23", lesson:"e4u2-l9", level:3, q:"In the boomerang pattern, why do activists route their pressure through allies abroad?", options:[
-     {t:"Because the path to their own government is blocked", ok:true, why:"Keck and Sikkink’s point is that activists go abroad when their own government ignores or blocks them, so that pressure comes back from outside."},
-     {t:"Because foreign allies always share their culture", why:"Allies abroad are useful because they can pressure the government, not because they share a culture."},
-     {t:"Because a norm must be localized before it can spread", why:"Localization is a different process: reshaping an outside norm to fit local beliefs."},
-     {t:"Because their government has already internalized the norm", why:"If the norm were internalized, the government would already act on it, and activists wouldn’t need outside pressure."}
+     {t:"Because the path to their own government is blocked", ok:true, why:"Keck and Sikkink say that activists go abroad when their own government ignores or blocks them, so that the pressure comes back from outside."},
+     {t:"Because foreign allies always share their culture", why:"Allies abroad are useful because they can put pressure on the government. They don’t have to share the activists’ culture."},
+     {t:"Because a norm must be localized before it can spread", why:"In localization, people reshape an outside norm so that it fits local beliefs. The boomerang pattern is a different process."},
+     {t:"Because their government has already internalized the norm", why:"If the government had internalized the norm, it would already act on it, and the activists wouldn’t need pressure from outside."}
    ]},
    {id:"e4u2-q24", lesson:"e4u2-l9", level:2, q:"Acharya (2004) showed that in the 1990s ASEAN members reshaped the idea of “common security” into the looser “cooperative security” of the ASEAN Regional Forum. What is this an example of?", options:[
-     {t:"Norm localization", ok:true, why:"Local actors adapted an outside norm to fit their own beliefs and practices."},
-     {t:"A norm cascade driven by Western pressure", why:"Acharya’s point was that local agency, not outside pressure, shaped the result."},
-     {t:"Securitization", why:"Securitization concerns framing threats as existential."},
-     {t:"Buck-passing", why:"Buck-passing is a realist idea about balancing."}
+     {t:"Norm localization", ok:true, why:"ASEAN members adapted a norm from outside so that it fit their own beliefs and practices."},
+     {t:"A norm cascade driven by Western pressure", why:"Acharya argued that local actors shaped the result, not pressure from outside."},
+     {t:"Securitization", why:"Securitization is about presenting something as a threat to survival, and ASEAN didn’t do that here."},
+     {t:"Buck-passing", why:"Buck-passing is a realist idea about balancing, not about how ideas change."}
    ]},
    {id:"e4u2-q25", lesson:"e4u2-l9", level:2, q:"Which critique of securitization theory did Lene Hansen (2000) make?", options:[
-     {t:"A speech-centered model silences those who cannot speak out", ok:true, why:"Some people cannot speak publicly about their insecurity. She called this “security as silence”: some insecurity, often gendered, cannot be voiced, or grows worse if it is."},
-     {t:"Security can never be studied through language", why:"Hansen herself developed discourse methods for security studies."},
-     {t:"Only military threats count as security", why:"She did not argue this; the Copenhagen School itself has five sectors."},
-     {t:"Securitization only happens in authoritarian states, not democracies", why:"That is not her argument."}
+     {t:"A speech-centered model silences those who cannot speak out", ok:true, why:"Some people can’t speak publicly about their insecurity, or it gets worse if they do. Hansen called this “security as silence” and noted that this insecurity is often gendered."},
+     {t:"Security can never be studied through language", why:"Hansen herself developed methods for studying discourse in security studies."},
+     {t:"Only military threats count as security", why:"Hansen didn’t argue this. The Copenhagen School itself has five sectors."},
+     {t:"Securitization only happens in authoritarian states, not democracies", why:"Hansen doesn’t make this argument about types of government."}
    ]},
    {id:"e4u2-q61", lesson:"e4u2-l9", level:2, q:"In securitization theory, when does a securitizing move become securitization?", options:[
-     {t:"When an audience accepts the claim", ok:true, why:"Until the audience accepts it, the claim is only a move. Once it is accepted, extraordinary measures can follow."},
-     {t:"As soon as a minister says the word “threat”", why:"Saying “threat” makes a move at most. Acceptance by an audience is what counts."},
-     {t:"Only when a war begins", why:"Securitization can happen in any sector, such as the economy or the environment, without war."},
-     {t:"When the issue is moved back into ordinary politics", why:"That is desecuritization, the opposite process."}
+     {t:"When an audience accepts the claim", ok:true, why:"The claim is only a move until the audience accepts it. After that, extraordinary measures can follow."},
+     {t:"As soon as a minister says the word “threat”", why:"When a minister says “threat”, it’s a move at most. An audience still has to accept it."},
+     {t:"Only when a war begins", why:"Securitization can happen without war and in any sector, such as the economy or the environment."},
+     {t:"When the issue is moved back into ordinary politics", why:"Moving an issue back into ordinary politics is the opposite process, desecuritization."}
    ]},
    {id:"e4u2-q62", lesson:"e4u2-l9", level:2, q:"Why did Ole Wæver argue that desecuritization is often better than securitization?", options:[
-     {t:"Because emergency politics can silence debate", ok:true, why:"Moving an issue back into normal politics keeps it open to debate and the usual checks."},
-     {t:"Because security issues are never real", why:"Wæver didn’t say threats aren’t real; he worried about what emergency measures do to politics."},
-     {t:"Because only military issues can be securitized", why:"The Copenhagen School says many sectors can be securitized."},
-     {t:"Because audiences always reject securitizing moves", why:"Audiences often accept them; that is why the choice matters."}
+     {t:"Because emergency politics can silence debate", ok:true, why:"When an issue is moved back into normal politics, people can debate it and the usual checks apply."},
+     {t:"Because security issues are never real", why:"Wæver didn’t say that threats aren’t real. He worried about what emergency measures do to politics."},
+     {t:"Because only military issues can be securitized", why:"The Copenhagen School says that issues in many sectors can be securitized."},
+     {t:"Because audiences always reject securitizing moves", why:"Audiences often accept these moves, so it matters which way leaders choose."}
    ]},
    /* ---- l10 ---- */
    {id:"e4u2-q26", lesson:"e4u2-l10", level:3, q:"A diplomat argues that humanitarian intervention must never override sovereignty, because states disagree about values and intervention can hide self-interest. Whose English School work is closest to this view?", options:[
-     {t:"Robert Jackson’s *The Global Covenant* (2000)", ok:true, why:"Jackson is a leading pluralist: he defends coexistence among states with different values."},
-     {t:"Nicholas Wheeler’s *Saving Strangers* (2000)", why:"Wheeler is a solidarist: he argues that shared values can justify humanitarian action."},
-     {t:"Barry Buzan on world society", why:"Buzan’s world society is about shared identities among people across borders, not a defense of non-intervention."},
-     {t:"Shogo Suzuki’s *Civilization and Empire* (2009)", why:"Suzuki studied how China and Japan met European international society, not the intervention debate."}
+     {t:"Robert Jackson’s *The Global Covenant* (2000)", ok:true, why:"Jackson is a leading pluralist who defends coexistence among states with different values."},
+     {t:"Nicholas Wheeler’s *Saving Strangers* (2000)", why:"Wheeler is a solidarist, and he argues that shared values can justify humanitarian action."},
+     {t:"Barry Buzan on world society", why:"Buzan’s world society is about people who share identities across borders. He isn’t defending non-intervention with it."},
+     {t:"Shogo Suzuki’s *Civilization and Empire* (2009)", why:"Suzuki studied how China and Japan met European international society, not the debate about intervention."}
    ]},
    {id:"e4u2-q27", lesson:"e4u2-l10", level:2, q:"In Buzan’s English School terms, what is the difference between primary and secondary institutions?", options:[
-     {t:"Primary ones are evolved practices; secondary ones are bodies like the UN", ok:true, why:"Primary institutions are deep evolved practices such as sovereignty and diplomacy; secondary ones are organizations such as the UN, and they rest on primary ones."},
-     {t:"Primary institutions are older organizations; secondary ones are newer", why:"The distinction is between kinds of institution, not their age."},
-     {t:"Primary institutions belong to great powers; secondary ones to small states", why:"The distinction has nothing to do with the size of states."},
-     {t:"There is no difference; the terms are synonyms", why:"Buzan drew the distinction deliberately."}
+     {t:"Primary ones are evolved practices; secondary ones are bodies like the UN", ok:true, why:"Primary institutions are deep practices that evolved over time, such as sovereignty and diplomacy. Secondary ones are organizations such as the UN, and they rest on the primary ones."},
+     {t:"Primary institutions are older organizations; secondary ones are newer", why:"Buzan separates two kinds of institution. Their age doesn’t matter."},
+     {t:"Primary institutions belong to great powers; secondary ones to small states", why:"Buzan’s distinction has nothing to do with the size of states."},
+     {t:"There is no difference; the terms are synonyms", why:"Buzan drew this distinction deliberately, so the terms don’t mean the same thing."}
    ]},
    {id:"e4u2-q63", lesson:"e4u2-l10", level:2, q:"Why did Hedley Bull count war among the institutions of international society?", options:[
-     {t:"Because war under shared limits can uphold order", ok:true, why:"For example, war can restore a balance of power. For Bull, an institution is a lasting practice. Limited war, under shared rules, has helped keep the society of states going."},
-     {t:"Because he believed war was good in itself", why:"Bull saw limiting violence as a basic goal. He counted war as an institution only when fought under shared limits."},
-     {t:"Because the UN runs all wars", why:"“Institution” in Bull’s sense means a practice, not an organization, and the UN doesn’t run wars."},
-     {t:"Because war removes the need for diplomacy between states", why:"Bull listed both war and diplomacy as institutions that work together."}
+     {t:"Because war under shared limits can uphold order", ok:true, why:"War can restore a balance of power, for example. Bull thought of an institution as a lasting practice, and limited war under shared rules has helped keep the society of states going."},
+     {t:"Because he believed war was good in itself", why:"Bull saw limiting violence as a basic goal. He counted war as an institution only when it’s fought under shared limits."},
+     {t:"Because the UN runs all wars", why:"When Bull says “institution”, he means a practice, not an organization. The UN doesn’t run wars either."},
+     {t:"Because war removes the need for diplomacy between states", why:"Bull listed both war and diplomacy as institutions, and he saw them working together."}
    ]},
    {id:"e4u2-q64", lesson:"e4u2-l10", level:1, q:"In Bull’s account, which of these is one of the basic goals of all social life that international society also serves?", options:[
-     {t:"Making promises count", ok:true, why:"Bull listed limiting violence, keeping promises and stable possession as goals of all social life."},
-     {t:"Making one state the ruler of all others", why:"Bull’s goals include keeping states independent, the opposite."},
-     {t:"Ending all trade between states", why:"Trade isn’t among Bull’s basic goals, and ending it isn’t one."},
-     {t:"Abolishing diplomacy", why:"Diplomacy is one of Bull’s institutions."}
+     {t:"Making promises count", ok:true, why:"Bull listed three goals of all social life: limiting violence, keeping promises and stable possession."},
+     {t:"Making one state the ruler of all others", why:"Bull’s goals include keeping states independent, so this would be the opposite."},
+     {t:"Ending all trade between states", why:"Trade isn’t among Bull’s basic goals, and neither is ending it."},
+     {t:"Abolishing diplomacy", why:"Diplomacy is one of Bull’s institutions, so international society doesn’t want to abolish it."}
    ]},
    {id:"e4u2-q65", lesson:"e4u2-l10", level:2, q:"Which of these was **not** one of the five struggles in Bull’s “revolt against the West”?", options:[
-     {t:"A struggle to restore European empires", ok:true, why:"The revolt was against colonial rule, not for restoring empires."},
+     {t:"A struggle to restore European empires", ok:true, why:"The people in this revolt fought against colonial rule, so they didn’t want to restore empires."},
      {t:"The struggle for racial equality", why:"Racial equality was one of the five struggles."},
-     {t:"The struggle for economic justice", why:"Economic justice was one of the five struggles."},
-     {t:"The struggle for equal sovereignty", why:"Equal sovereignty, against unequal treaties, was one of the five struggles."}
+     {t:"The struggle for economic justice", why:"Bull did include economic justice among the five struggles."},
+     {t:"The struggle for equal sovereignty", why:"Equal sovereignty was one of the five struggles, and it was directed against unequal treaties."}
    ]},
    {id:"e4u2-q66", lesson:"e4u2-l10", level:3, q:"What does Shogo Suzuki’s *Civilization and Empire* (2009) add to the English School story of expansion?", options:[
-     {t:"Japan learned to act as an empire to be seen as “civilized”", ok:true, why:"Suzuki showed that seeking recognition as “civilized” on European terms included imitating European empire."},
+     {t:"Japan learned to act as an empire to be seen as “civilized”", ok:true, why:"Suzuki showed that Japan had to meet European terms to be recognized as “civilized”, and this included imitating European empire."},
      {t:"Japan refused all contact with European states", why:"Suzuki studied how Japan actively sought recognition from European international society."},
-     {t:"The expansion was peaceful and equal for everyone", why:"Suzuki’s account stresses hierarchy and empire."},
-     {t:"China joined European international society before Europe existed", why:"That makes no sense in time. Suzuki studied the 1800s."}
+     {t:"The expansion was peaceful and equal for everyone", why:"Suzuki’s account stresses hierarchy and empire, so the expansion wasn’t equal for everyone."},
+     {t:"China joined European international society before Europe existed", why:"China couldn’t join European international society before Europe existed. Suzuki studied the 1800s."}
    ]},
    /* ---- l4 ---- */
    {id:"e4u2-q28", lesson:"e4u2-l4", level:2, q:"Kenji’s research asks: “How can the UN refugee agency cut the time it takes to decide asylum claims?” In Cox’s terms, what kind of question is this?", options:[
-     {t:"A problem-solving question: it takes the system as given", ok:true, why:"Cox didn’t dismiss such work; he said it should be aware of its assumptions."},
-     {t:"A critical question about whose interests built the order", why:"A critical question would ask why so many people must seek asylum, or who wrote the rules for who counts as a refugee."},
-     {t:"A post-structuralist question about discourse", why:"Nothing here concerns how language makes identities or dangers."},
-     {t:"A historical materialist question about class", why:"The question is about speeding up a process, not about production or class."}
+     {t:"A problem-solving question: it takes the system as given", ok:true, why:"Kenji wants the system to work faster, and he doesn’t question the system itself. Cox didn’t dismiss such work, but he said that it should be aware of its assumptions."},
+     {t:"A critical question about whose interests built the order", why:"A critical question would ask why so many people must seek asylum, or who wrote the rules about who counts as a refugee."},
+     {t:"A post-structuralist question about discourse", why:"Kenji doesn’t ask how language makes identities or dangers."},
+     {t:"A historical materialist question about class", why:"Kenji wants to speed up a process. He isn’t asking about production or class."}
    ]},
    {id:"e4u2-q29", lesson:"e4u2-l4", level:1, q:"In Cox’s framework (1981), which three kinds of force interact?", options:[
-     {t:"Ideas, material capabilities and institutions", ok:true, why:"They interact in social forces, forms of state and world orders."},
-     {t:"Land, labor and capital in production", why:"These are classical economic factors, not Cox’s three forces."},
-     {t:"Individuals, states and the international system", why:"These are the levels of analysis, not Cox’s forces."},
-     {t:"Military, economic and opinion power", why:"Those are Carr’s three kinds of power."}
+     {t:"Ideas, material capabilities and institutions", ok:true, why:"For Cox, these three interact in social forces, forms of state and world orders."},
+     {t:"Land, labor and capital in production", why:"These are classical economic factors, but Cox named three other forces."},
+     {t:"Individuals, states and the international system", why:"These are the levels of analysis, but Cox named three forces."},
+     {t:"Military, economic and opinion power", why:"Carr named these three kinds of power. Cox’s framework uses others."}
    ]},
    {id:"e4u2-q30", lesson:"e4u2-l4", level:1, q:"What did Justin Rosenberg’s *The Empire of Civil Society* (1994) argue about realism?", options:[
-     {t:"It mistakes features of capitalist modernity for timeless laws", ok:true, why:"One such feature is the separation of politics from economics. Rosenberg offered a historical materialist critique of realism."},
-     {t:"It is the only properly scientific theory of international relations", why:"Rosenberg was a critic of realism, not its defender."},
-     {t:"It should focus more on human nature", why:"His critique pointed to social structure and history, not human nature."},
-     {t:"It explains the democratic peace", why:"That is not his argument."}
+     {t:"It mistakes features of capitalist modernity for timeless laws", ok:true, why:"One of these features is the separation of politics from economics. Rosenberg criticized realism from a historical materialist position."},
+     {t:"It is the only properly scientific theory of international relations", why:"Rosenberg criticized realism and didn’t defend it."},
+     {t:"It should focus more on human nature", why:"Rosenberg pointed to social structure and history, not to human nature."},
+     {t:"It explains the democratic peace", why:"Rosenberg’s book is about realism. It doesn’t try to explain the democratic peace."}
    ]},
    {id:"e4u2-q35", lesson:"e4u2-l4", level:2, q:"Which claim fits R. B. J. Walker’s *Inside/Outside* (1993)?", options:[
-     {t:"The line between inside order and outside anarchy is constructed", ok:true, why:"For Walker it is a political construction, not a natural fact. He is a key post-structuralist thinker in IR."},
-     {t:"Anarchy outside states is a timeless fact of nature, not a choice", why:"Walker challenged exactly this assumption."},
-     {t:"States should merge into a world government at once", why:"Walker’s book is a critique of how IR thinks, not a blueprint."},
-     {t:"Domestic politics never affects foreign policy", why:"That is not his argument."}
+     {t:"The line between inside order and outside anarchy is constructed", ok:true, why:"Walker sees the line as a political construction, not a natural fact. He’s a key post-structuralist thinker in IR."},
+     {t:"Anarchy outside states is a timeless fact of nature, not a choice", why:"Walker challenged this assumption in his book."},
+     {t:"States should merge into a world government at once", why:"Walker criticizes how people in IR think. He doesn’t offer a plan for a new world."},
+     {t:"Domestic politics never affects foreign policy", why:"Walker doesn’t argue this. He asks where the line between inside and outside comes from."}
    ]},
    {id:"e4u2-q67", lesson:"e4u2-l4", level:2, q:"In Cox’s terms, what is a historic bloc?", options:[
-     {t:"The alliance of groups, ideas and institutions behind an order", ok:true, why:"Cox took the term from Gramsci to explain how an order rests on consent as well as force."},
-     {t:"A group of neighboring countries in one region of the world", why:"In Cox’s sense it is an alliance of social forces, ideas and institutions, not a regional group of states."},
-     {t:"A period of history in which nothing changes", why:"A historic bloc can change; Cox studied how orders rise and fall."},
-     {t:"A military alliance against a rising power", why:"That is balancing, a realist idea."}
+     {t:"The alliance of groups, ideas and institutions behind an order", ok:true, why:"Cox took the term from Gramsci. He used it to explain how an order rests on consent as well as force."},
+     {t:"A group of neighboring countries in one region of the world", why:"For Cox, a historic bloc is an alliance of social forces, ideas and institutions, not a group of states in one region."},
+     {t:"A period of history in which nothing changes", why:"A historic bloc can change, and Cox studied how orders rise and fall."},
+     {t:"A military alliance against a rising power", why:"An alliance against a rising power is balancing, which is a realist idea."}
    ]},
    {id:"e4u2-q68", lesson:"e4u2-l4", level:3, q:"What did Benno Teschke argue in *The Myth of 1648* (2003)?", options:[
-     {t:"Westphalia didn’t create the modern state system", ok:true, why:"In his account, dynastic states kept fighting over territory until capitalism changed them. Teschke offered a historical materialist account that challenges the usual story of 1648."},
-     {t:"Westphalia created a world government", why:"No one argues this; the debate is about whether it created modern sovereign states."},
-     {t:"Capitalism had nothing to do with the modern state", why:"Teschke argued the opposite: capitalism helped make modern states."},
-     {t:"1648 marks the start of the democratic peace", why:"Teschke’s argument isn’t about the democratic peace."}
+     {t:"Westphalia didn’t create the modern state system", ok:true, why:"Teschke says that dynastic states kept fighting over territory until capitalism changed them. His historical materialist account challenges the usual story of 1648."},
+     {t:"Westphalia created a world government", why:"Nobody argues this. The debate is about whether Westphalia created modern sovereign states."},
+     {t:"Capitalism had nothing to do with the modern state", why:"Teschke argued the opposite, because he says that capitalism helped make modern states."},
+     {t:"1648 marks the start of the democratic peace", why:"Teschke’s book is about how the modern state system began, not about the democratic peace."}
    ]},
    /* ---- l11 ---- */
    {id:"e4u2-q31", lesson:"e4u2-l11", level:3, q:"A scholar studies how women working near foreign military bases were affected by agreements between two allied governments, and how those agreements depended on their work. Which tradition and work does this most resemble?", options:[
-     {t:"Feminist IR, as in Moon’s *Sex Among Allies* (1997)", ok:true, why:"Moon linked intimate lives and alliance politics in US–South Korean relations."},
-     {t:"Offensive realism, as in Mearsheimer (2001)", why:"Mearsheimer’s theory doesn’t study individuals’ lives near bases."},
+     {t:"Feminist IR, as in Moon’s *Sex Among Allies* (1997)", ok:true, why:"Moon showed how intimate lives and alliance politics were linked in US–South Korean relations."},
+     {t:"Offensive realism, as in Mearsheimer (2001)", why:"Mearsheimer’s theory doesn’t look at the lives of individuals near bases."},
      {t:"Regime theory, as in Krasner (1982)", why:"Regime theory studies rules in issue areas, not gendered lives."},
-     {t:"Critical Theory, as in Cox (1981)", why:"Cox studied social forces and world orders. Studying women’s lives to show how an alliance works is Moon’s feminist design."}
+     {t:"Critical Theory, as in Cox (1981)", why:"Cox studied social forces and world orders. Moon’s feminist work uses women’s lives to show how an alliance works."}
    ]},
    {id:"e4u2-q32", lesson:"e4u2-l11", level:2, q:"What did Robert Vitalis argue in *White World Order, Black Power Politics* (2015)?", options:[
-     {t:"Early US IR was openly concerned with “race development”", ok:true, why:"He also showed that the critiques of Black scholars at Howard University were later forgotten, and traced *Foreign Affairs* back to the *Journal of Race Development*."},
-     {t:"Race has never really mattered in world politics or in IR", why:"His book argues the opposite."},
-     {t:"IR began only after 1945", why:"Vitalis studied the field’s earlier history."},
-     {t:"Realism began at Howard University", why:"That is not his claim; the Howard scholars were critics of the field’s racial assumptions."}
+     {t:"Early US IR was openly concerned with “race development”", ok:true, why:"Vitalis traced *Foreign Affairs* back to the *Journal of Race Development*. He also showed that Black scholars at Howard University had criticized the field and that their work was later forgotten."},
+     {t:"Race has never really mattered in world politics or in IR", why:"Vitalis argues the opposite in his book."},
+     {t:"IR began only after 1945", why:"Vitalis studied the history of the field before that time."},
+     {t:"Realism began at Howard University", why:"Vitalis doesn’t claim this. The Howard scholars criticized the field’s racial assumptions."}
    ]},
    {id:"e4u2-q33", lesson:"e4u2-l11", level:2, q:"Which best describes Vivek Chibber’s *Postcolonial Theory and the Specter of Capital* (2013)?", options:[
-     {t:"A Marxist critique of postcolonial theory", ok:true, why:"Chibber argues that postcolonial theory overstates cultural difference and neglects capitalism. It shows that critical approaches argue with each other."},
-     {t:"A defense of postcolonial theory against Marxists", why:"Chibber wrote from a Marxist position against postcolonial theory."},
-     {t:"A realist account of decolonization", why:"Chibber is not a realist."},
-     {t:"A study of the democratic peace", why:"The book is about social theory and capitalism."}
+     {t:"A Marxist critique of postcolonial theory", ok:true, why:"Chibber argues that postcolonial theory overstates cultural difference and neglects capitalism. His book shows that critical approaches argue with each other."},
+     {t:"A defense of postcolonial theory against Marxists", why:"Chibber wrote as a Marxist, and he argued against postcolonial theory."},
+     {t:"A realist account of decolonization", why:"Chibber isn’t a realist, and his book is about a theory, not about how colonies became independent."},
+     {t:"A study of the democratic peace", why:"Chibber writes about social theory and capitalism in this book."}
    ]},
    {id:"e4u2-q34", lesson:"e4u2-l11", level:3, q:"Sione, writing on a low-lying Pacific atoll state, asks whether sovereign states can protect people from harms they did not cause and that cross every border. Which approach is he drawing on most directly?", options:[
-     {t:"Green theory, such as Eckersley’s green state", ok:true, why:"Eckersley argues for a green state practicing ecological democracy; green theory puts ecological limits and justice at the center."},
-     {t:"Offensive realism, as in Mearsheimer’s great-power theory", why:"Offensive realism focuses on great-power competition, not ecological justice."},
-     {t:"Hegemonic stability theory", why:"That concerns stabilizing the world economy."},
-     {t:"Balance of threat", why:"That concerns alliance choices."}
+     {t:"Green theory, such as Eckersley’s green state", ok:true, why:"Eckersley argues for a green state that practices ecological democracy. Green theory puts ecological limits and justice at the center, and Sione’s question is about both."},
+     {t:"Offensive realism, as in Mearsheimer’s great-power theory", why:"Offensive realism focuses on competition between great powers, not on ecological justice."},
+     {t:"Hegemonic stability theory", why:"Hegemonic stability theory is about keeping the world economy stable."},
+     {t:"Balance of threat", why:"Balance of threat explains how states choose their allies."}
    ]},
    {id:"e4u2-q36", lesson:"e4u2-l11", level:1, q:"Which idea is associated with W. E. B. Du Bois’s writing on world politics?", options:[
-     {t:"The global color line", ok:true, why:"Racial hierarchy structured world politics, and European rivalry over Africa lay behind the First World War. See *The Souls of Black Folk* (1903) and “The African Roots of War” (1915)."},
-     {t:"The stopping power of water", why:"That is Mearsheimer’s idea."},
-     {t:"The harmony of interests", why:"Carr criticized that idea; it is not Du Bois’s."},
-     {t:"Cultures of anarchy", why:"That is Wendt’s idea."}
+     {t:"The global color line", ok:true, why:"Du Bois argued that racial hierarchy structured world politics and that European rivalry over Africa lay behind the First World War. You can read this in *The Souls of Black Folk* (1903) and “The African Roots of War” (1915)."},
+     {t:"The stopping power of water", why:"The stopping power of water is Mearsheimer’s idea."},
+     {t:"The harmony of interests", why:"The harmony of interests is an idea that Carr criticized. It doesn’t come from Du Bois."},
+     {t:"Cultures of anarchy", why:"Wendt wrote about cultures of anarchy."}
    ]},
    {id:"e4u2-q69", lesson:"e4u2-l11", level:2, q:"A war film shows soldiers as brave protectors and the women at home only as people who need protecting. Which feminist argument does this illustrate?", options:[
-     {t:"Elshtain’s paired myths of “just warriors” and “beautiful souls”", ok:true, why:"Elshtain’s *Women and War* (1987) studied how war stories rely on these paired images."},
-     {t:"Hudson’s finding that women’s security is linked to states’ security", why:"Hudson used large datasets about states. The film is about images of men and women in war stories."},
-     {t:"Tickner’s reply to Keohane, “You Just Don’t Understand”", why:"That reply was about different kinds of research questions, not war films."},
-     {t:"Du Bois’s global color line", why:"The color line is about racial hierarchy, not gender images in war stories."}
+     {t:"Elshtain’s paired myths of “just warriors” and “beautiful souls”", ok:true, why:"In *Women and War* (1987), Elshtain studied how war stories rely on this pair of images."},
+     {t:"Hudson’s finding that women’s security is linked to states’ security", why:"Hudson used large datasets about states. This film shows images of men and women in war stories."},
+     {t:"Tickner’s reply to Keohane, “You Just Don’t Understand”", why:"Tickner’s reply was about different kinds of research questions, not war films."},
+     {t:"Du Bois’s global color line", why:"The color line is about racial hierarchy, not about images of men and women in war stories."}
    ]},
    /* ---- l5 ---- */
    {id:"e4u2-q37", lesson:"e4u2-l5", level:1, q:"Where did Acharya and Buzan’s 2007 question “Why is there no non-Western international relations theory?” appear?", options:[
-     {t:"In a special issue of *International Relations of the Asia-Pacific*", ok:true, why:"The issue included essays on China, India, Japan and Southeast Asia."},
-     {t:"In the closing chapter of Waltz’s *Theory of International Politics*", why:"Waltz’s book was published in 1979 and did not ask this question."},
-     {t:"In a special issue of *Review of International Studies*", why:"It appeared in *International Relations of the Asia-Pacific*, a journal focused on the region."},
-     {t:"In a special issue of *International Security*", why:"It appeared in *International Relations of the Asia-Pacific*, not in this journal."}
+     {t:"In a special issue of *International Relations of the Asia-Pacific*", ok:true, why:"The special issue included essays on China, India, Japan and Southeast Asia."},
+     {t:"In the closing chapter of Waltz’s *Theory of International Politics*", why:"Waltz published his book in 1979, and it didn’t ask this question."},
+     {t:"In a special issue of *Review of International Studies*", why:"The question appeared in *International Relations of the Asia-Pacific*, a journal that focuses on the region."},
+     {t:"In a special issue of *International Security*", why:"The question appeared in *International Relations of the Asia-Pacific*, not in this journal."}
    ]},
    {id:"e4u2-q38", lesson:"e4u2-l5", level:2, q:"Imagine a country whose government discouraged university research that questioned its official foreign policy, so few scholars wrote theory. Which of Acharya and Buzan’s reasons for Western dominance does this example fit?", options:[
-     {t:"Practical barriers, such as official disapproval", ok:true, why:"Acharya and Buzan listed official disapproval, along with scarce resources, few outlets and language, among the practical barriers."},
-     {t:"A first-mover advantage enjoyed by Western scholars", why:"First-mover advantage is about Western scholars building the field first. The example is about a barrier at home."},
-     {t:"Training of scholars in the United States", why:"The example says nothing about where scholars were trained."},
-     {t:"Gramscian hegemony of Western theory", why:"Gramscian hegemony is about Western theory being accepted as simply “theory”. The example is about a government discouraging research."}
+     {t:"Practical barriers, such as official disapproval", ok:true, why:"Acharya and Buzan listed official disapproval among the practical barriers, along with scarce resources, few outlets and language."},
+     {t:"A first-mover advantage enjoyed by Western scholars", why:"A first-mover advantage means that Western scholars built the field first. This example is about a barrier at home."},
+     {t:"Training of scholars in the United States", why:"The example doesn’t say where the scholars were trained."},
+     {t:"Gramscian hegemony of Western theory", why:"With Gramscian hegemony, people would accept Western theory as just “theory”. In this example, a government discourages research."}
    ]},
    {id:"e4u2-q39", lesson:"e4u2-l5", level:2, q:"A speech describes a future regional order as “one family under heaven in which everyone is included”, led by the largest state. Which question would a critic following William Callahan most likely ask?", options:[
-     {t:"Does the inclusive language hide a hierarchy around one power?", ok:true, why:"Callahan (2008) argued that tianxia’s harmonious language can make a hierarchical order sound harmless."},
-     {t:"Is the idea too new to have any roots in history?", why:"Tianxia is an ancient concept; Callahan’s point concerns how it is used today."},
-     {t:"Does the speech ignore morality?", why:"Tianxia puts great weight on moral order. Callahan’s concern was hierarchy and power."},
-     {t:"Is this just Wallerstein’s world-systems theory under another name?", why:"World-systems theory is about core and periphery in the capitalist economy. Callahan’s concern was hierarchy hidden by harmony."}
+     {t:"Does the inclusive language hide a hierarchy around one power?", ok:true, why:"Callahan (2008) argued that the harmonious language of tianxia can make a hierarchical order sound harmless."},
+     {t:"Is the idea too new to have any roots in history?", why:"Tianxia is an ancient concept. Callahan is concerned about how people use it today."},
+     {t:"Does the speech ignore morality?", why:"Tianxia puts great weight on moral order. Callahan was concerned about hierarchy and power."},
+     {t:"Is this just Wallerstein’s world-systems theory under another name?", why:"World-systems theory is about core and periphery in the capitalist economy. Callahan was concerned that talk of harmony hides a hierarchy."}
    ]},
    {id:"e4u2-q40", lesson:"e4u2-l5", level:1, q:"Which scholar is associated with a relational theory of world politics built on the idea that actors are always actors-in-relations?", options:[
-     {t:"Qin Yaqing", ok:true, why:"*A Relational Theory of World Politics* (2018)."},
-     {t:"Yan Xuetong", why:"Yan is associated with moral realism."},
-     {t:"Zhao Tingyang", why:"Zhao is associated with tianxia."},
-     {t:"David Kang", why:"Kang is known for work on historical East Asian hierarchy."}
+     {t:"Qin Yaqing", ok:true, why:"Qin set out this theory in *A Relational Theory of World Politics* (2018)."},
+     {t:"Yan Xuetong", why:"Yan is known for moral realism, not for a relational theory."},
+     {t:"Zhao Tingyang", why:"Zhao is known for his work on tianxia, not for a relational theory."},
+     {t:"David Kang", why:"Kang is known for his work on hierarchy in East Asian history."}
    ]},
    {id:"e4u2-q41", lesson:"e4u2-l5", level:3, q:"Ana argues that a postcolonial state’s main security problem is armed groups and weak institutions at home, not rival great powers, so mainstream realism misreads it. Whose argument is she closest to?", options:[
-     {t:"Mohammed Ayoob’s subaltern realism", ok:true, why:"Ayoob (2002) put state-building at home at the center."},
-     {t:"Mearsheimer’s offensive realism", why:"Offensive realism focuses on great powers."},
-     {t:"Keohane’s institutionalism", why:"Institutionalism is about cooperation through institutions."},
-     {t:"Campbell’s *Writing Security*", why:"Campbell studied US identity and discourse."}
+     {t:"Mohammed Ayoob’s subaltern realism", ok:true, why:"Ayoob (2002) put state-building at home at the center of his theory, as Ana does."},
+     {t:"Mearsheimer’s offensive realism", why:"Offensive realism focuses on great powers, but Ana looks at problems inside the state."},
+     {t:"Keohane’s institutionalism", why:"Institutionalism is about how states cooperate through institutions, not about problems inside a state."},
+     {t:"Campbell’s *Writing Security*", why:"Campbell studied US identity and discourse, not postcolonial states."}
    ]},
    {id:"e4u2-q43", lesson:"e4u2-l5", level:2, q:"What do Jones and Smith (2007) argue about ASEAN?", options:[
-     {t:"It produces process rather than progress", ok:true, why:"They point to many meetings, limited results and overstated unity. Their article challenged constructivist accounts of an ASEAN security community."},
-     {t:"It has become a supranational union like the EU", why:"Neither they nor most scholars describe ASEAN this way."},
-     {t:"It proves the democratic peace", why:"ASEAN includes many non-democracies; this is not their argument."},
-     {t:"It was founded to balance Japan", why:"That is not their argument."}
+     {t:"It produces process rather than progress", ok:true, why:"Jones and Smith point to many meetings, limited results and overstated unity. Their article challenged constructivists who saw ASEAN as a security community."},
+     {t:"It has become a supranational union like the EU", why:"Jones and Smith don’t describe ASEAN this way, and neither do most scholars."},
+     {t:"It proves the democratic peace", why:"ASEAN includes many non-democracies, and Jones and Smith don’t argue this."},
+     {t:"It was founded to balance Japan", why:"Jones and Smith don’t argue this. Their article is about what ASEAN’s many meetings achieve."}
    ]},
    /* ---- l12 ---- */
    {id:"e4u2-q42", lesson:"e4u2-l12", level:3, q:"Analyzing the 1997–98 crisis, Dmitri argues: “The IMF’s spending cuts made workers pay for the crisis, while foreign lenders got their money back.” Which reading is this?", options:[
-     {t:"A critical or Marxist reading about who paid and who gained", ok:true, why:"Asking which class bore the costs and whose interests the rules protected is the critical and Marxist question."},
-     {t:"A constructivist reading about the labels and identities in the crisis", why:"Dmitri’s point is about who paid and who gained, not about meanings or identity."},
-     {t:"An English School reading about diplomacy", why:"Nothing here is about the shared institutions of a society of states."},
-     {t:"A democratic peace reading", why:"The democratic peace concerns war between democracies."}
+     {t:"A critical or Marxist reading about who paid and who gained", ok:true, why:"Dmitri asks which class paid and whose interests the rules protected. Critical and Marxist scholars ask the same questions."},
+     {t:"A constructivist reading about the labels and identities in the crisis", why:"Dmitri talks about who paid and who gained, not about meanings or identity."},
+     {t:"An English School reading about diplomacy", why:"Dmitri doesn’t mention diplomacy or the other shared institutions of a society of states."},
+     {t:"A democratic peace reading", why:"The democratic peace is about war between democracies, but Dmitri talks about an economic crisis."}
    ]},
    {id:"e4u2-q44", lesson:"e4u2-l12", level:2, q:"In a research project, what does it mean to operationalize a concept such as “regional identity”?", options:[
-     {t:"To make it observable, for example in joint statements’ wording", ok:true, why:"Indicators let evidence speak to the concept."},
-     {t:"To decide in advance that the theory is correct", why:"That would defeat the purpose of testing it."},
-     {t:"To define it with a dictionary quotation only", why:"A dictionary definition does not say how you will observe the concept."},
-     {t:"To leave it undefined so that each reader can interpret it freely", why:"Undefined concepts make a framework impossible to check."}
+     {t:"To make it observable, for example in joint statements’ wording", ok:true, why:"When you have indicators, you can check the concept against evidence."},
+     {t:"To decide in advance that the theory is correct", why:"If you decide this in advance, there’s no point in testing the theory."},
+     {t:"To define it with a dictionary quotation only", why:"A dictionary definition doesn’t say how you’ll observe the concept."},
+     {t:"To leave it undefined so that each reader can interpret it freely", why:"If the concepts are undefined, nobody can check the framework."}
    ]},
    {id:"e4u2-q45", lesson:"e4u2-l12", level:3, q:"Oluwaseun’s research proposal lists six theories in its framework section, describes each one in general, and states no expectations for any of them. What is the main problem?", options:[
-     {t:"Theory as decoration: the theories aren’t turned into anything the study will look for", ok:true, why:"A framework should choose theories for the puzzle and state what each expects. A list of descriptions guides nothing."},
-     {t:"Six theories is too few for a serious study", why:"More theories wouldn’t help. The problem is that none of them is turned into expectations."},
-     {t:"A framework should never mention more than one theory", why:"Rival theories make a test fair. The problem is that these theories are described, not used."},
-     {t:"Expectations would bias the research, so leaving them out is good practice", why:"The opposite: stating expectations, and what would count against them, makes the test honest."}
+     {t:"Theory as decoration: the theories aren’t turned into anything the study will look for", ok:true, why:"Oluwaseun should choose theories for the puzzle and state what each one expects. A list of descriptions doesn’t guide the study."},
+     {t:"Six theories is too few for a serious study", why:"More theories wouldn’t help, because Oluwaseun hasn’t turned any of them into expectations."},
+     {t:"A framework should never mention more than one theory", why:"Rival theories make a test fair. The problem is that Oluwaseun describes these theories but doesn’t use them."},
+     {t:"Expectations would bias the research, so leaving them out is good practice", why:"The test is fair only if you state your expectations and say what would count against them."}
    ]},
    {id:"e4u2-q70", lesson:"e4u2-l12", level:2, q:"In the lesson’s comparison of lenses on the 1997–98 crisis, what is the main thing the realist lens misses?", options:[
-     {t:"Why the region then built new cooperation", ok:true, why:"Realism explains the power behind the IMF and the blocked Asian Monetary Fund, but it struggles to explain the new regional cooperation that followed."},
-     {t:"US influence through the IMF", why:"That is what realism sees best, not what it misses."},
-     {t:"Japan’s proposal being blocked", why:"Realism reads the blocked Asian Monetary Fund as power politics. It sees this."},
-     {t:"The role of power among states in the crisis", why:"Power among states is realism’s main focus."}
+     {t:"Why the region then built new cooperation", ok:true, why:"Realism explains the power behind the IMF and the blocked Asian Monetary Fund. It struggles to explain the new regional cooperation that followed."},
+     {t:"US influence through the IMF", why:"Realism is best at seeing influence like this, so it doesn’t miss it."},
+     {t:"Japan’s proposal being blocked", why:"Realism doesn’t miss this, because it reads the blocked Asian Monetary Fund as power politics."},
+     {t:"The role of power among states in the crisis", why:"Realism focuses on power among states, so it wouldn’t miss this."}
    ]},
    {id:"e4u2-q71", lesson:"e4u2-l12", level:3, q:"Mearsheimer and Walt (2013) and David Lake (2011) gave opposite warnings about theory. Which pair is right?", options:[
-     {t:"Mearsheimer and Walt wanted more theory; Lake wanted less loyalty to “isms”", ok:true, why:"“Leaving Theory Behind” wanted more theory; “Why ‘isms’ Are Evil” wanted less loyalty to big families of theory."},
-     {t:"Mearsheimer and Walt called the “isms” evil; Lake wanted more grand theory", why:"This reverses the two warnings."},
-     {t:"Both argued that theory should be dropped from research", why:"Neither argued that. They disagreed about what kind of theory helps."},
-     {t:"Both argued that every study must use all theories at once", why:"Neither said this. Using every theory at once would make a framework impossible to test."}
+     {t:"Mearsheimer and Walt wanted more theory; Lake wanted less loyalty to “isms”", ok:true, why:"In “Leaving Theory Behind”, Mearsheimer and Walt asked for more theory. In “Why ‘isms’ Are Evil”, Lake asked for less loyalty to big families of theory."},
+     {t:"Mearsheimer and Walt called the “isms” evil; Lake wanted more grand theory", why:"You have the two warnings the wrong way round."},
+     {t:"Both argued that theory should be dropped from research", why:"None of them argued this. They disagreed about what kind of theory helps."},
+     {t:"Both argued that every study must use all theories at once", why:"None of them said this. If a study used every theory at once, nobody could test its framework."}
    ]},
    {id:"e4u2-q72", lesson:"e4u2-l12", level:2, q:"A research proposal says: “The argument applies to small island states in the Pacific between 2010 and 2025.” What is this sentence doing?", options:[
-     {t:"Stating scope conditions", ok:true, why:"Scope conditions say where and when the argument is meant to hold. They keep a study from claiming too much."},
-     {t:"Operationalizing a concept", why:"Operationalizing means turning a concept into an indicator. This sentence sets the cases the argument covers."},
-     {t:"Choosing rival theories", why:"No theory is named here."},
-     {t:"Using theory as decoration", why:"Stating scope is good practice, not decoration."}
+     {t:"Stating scope conditions", ok:true, why:"Scope conditions say where and when the argument is meant to hold, so the study doesn’t claim too much."},
+     {t:"Operationalizing a concept", why:"To operationalize a concept, you turn it into an indicator. This sentence says which cases the argument covers."},
+     {t:"Choosing rival theories", why:"The sentence doesn’t name any theory."},
+     {t:"Using theory as decoration", why:"It’s good practice to state the scope, so this isn’t decoration."}
    ]}
   ]
 });

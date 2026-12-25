@@ -38,19 +38,19 @@ ICA.addUnit({
     {
      "t": "The employer may support a work permit",
      "ok": true,
-     "why": "Check the official list, and ask what the support includes."
+     "why": "The employer may help you with a permit. Check the official list, and ask what the support includes."
     },
     {
      "t": "The visa is already finished and waiting for you",
-     "why": "The state still decides, after an application."
+     "why": "The visa isn’t finished yet. You have to apply, and then the state decides."
     },
     {
      "t": "You’ll have to find a sponsor for the company",
-     "why": "It’s the other way around."
+     "why": "You don’t sponsor the company. It’s the other way around."
     },
     {
      "t": "The company pays for your vacation trips",
-     "why": "Sponsorship here is about permission to work."
+     "why": "In a job ad, sponsorship is about permission to work, not about vacations."
     }
    ]
   },
@@ -62,20 +62,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It takes up more space on the page",
-     "why": "That isn’t a reason. A résumé should be short."
+     "why": "More space on the page doesn’t help you, because a résumé should be short."
     },
     {
      "t": "Numbers aren’t allowed in an international résumé",
-     "why": "They are. Dates in numbers can only be misread."
+     "why": "You may use numbers in a résumé. The problem is that people can misread a date in numbers."
     },
     {
      "t": "It makes you look older and more experienced",
-     "why": "A date format says nothing about experience."
+     "why": "The way you write a date says nothing about your experience."
     },
     {
      "t": "Readers can’t mix up the day and the month",
      "ok": true,
-     "why": "Countries write the numbers in a different order."
+     "why": "Some countries write the day first and others the month. With the month as a word, everybody understands the date."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A coffee you buy before the interview",
-     "why": "You chose it. Nobody asked for it."
+     "why": "You chose to buy the coffee. Nobody asked you to pay for it."
     },
     {
      "t": "Income tax in the new country",
-     "why": "Tax goes to the state, for everyone who earns."
+     "why": "Everyone who earns money pays income tax, and it goes to the state, not to a recruiter."
     },
     {
      "t": "A “registration charge” for a place on the list",
      "ok": true,
-     "why": "It’s money for getting a job, under another name."
+     "why": "You pay this money to get a job, so it’s a recruitment fee under another name."
     },
     {
      "t": "A newspaper with job ads",
-     "why": "It’s a small cost of your own search, not a charge from a recruiter."
+     "why": "A newspaper is a small cost of your own search. No recruiter charges you for it."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The highest pay in a good season",
-     "why": "A weak season would break the plan."
+     "why": "If the season is weak, you’ll earn less, and your plan won’t work."
     },
     {
      "t": "The fixed pay after tax and housing",
      "ok": true,
-     "why": "It’s what you’ll have in your hand each month."
+     "why": "This is the money that you’ll really have in your hand each month."
     },
     {
      "t": "The pay that a colleague says is usual",
-     "why": "Your contract may say something else."
+     "why": "Your colleague may be wrong about your pay, because your contract may say something else."
     },
     {
      "t": "The yearly bonus, divided by twelve months",
-     "why": "A bonus may not come."
+     "why": "You can’t be sure that you’ll get a bonus, so don’t plan with it."
     }
    ]
   },
@@ -137,20 +137,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Booking a room with fast internet",
-     "why": "Good idea, after the question of permission."
+     "why": "Fast internet is a good idea, but first find out whether the work is allowed."
     },
     {
      "t": "Asking the client for a letter in country B’s language",
-     "why": "It may be needed later. First find the rule."
+     "why": "The letter may be needed later. First find out what the rule is."
     },
     {
      "t": "Reading country B’s official page on online work",
      "ok": true,
-     "why": "The place where you are has a say."
+     "why": "The worker will be in country B, so that country’s rules matter too."
     },
     {
      "t": "Opening a small company in country B",
-     "why": "That’s a big step, and it may not be needed at all."
+     "why": "Opening a company is a big step, and it may not be needed at all."
     }
    ]
   },
@@ -163,19 +163,19 @@ ICA.addUnit({
     {
      "t": "A part is accepted, and something is still missing",
      "ok": true,
-     "why": "The office can say which course, test or paper closes the gap."
+     "why": "The office can tell the midwife which course, test or paper is still missing."
     },
     {
      "t": "She may work as a midwife, but only part-time",
-     "why": "“Partly” is about the training, not about the hours."
+     "why": "“Partly” describes the training, not the number of hours."
     },
     {
      "t": "The diploma is false",
-     "why": "A false diploma would get a clear no, and more trouble."
+     "why": "For a false diploma, the midwife would get a clear no, and more trouble."
     },
     {
      "t": "She has to start her whole training again",
-     "why": "Usually only the gap has to be closed."
+     "why": "The midwife usually only has to learn what’s missing."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“That’s fine, because it’s less than other agencies ask.”",
-     "why": "A smaller fee is still a fee."
+     "why": "It’s still a fee, even if other agencies ask for more."
     },
     {
      "t": "“I’ll pay the clinic, and you pay the uniform.”",
-     "why": "Both belong to the costs of recruitment."
+     "why": "The clinic and the uniform are both costs of recruitment, so you shouldn’t pay for either one."
     },
     {
      "t": "“Take it from my first wage, please.”",
-     "why": "It’s the same money, only later."
+     "why": "You’d still pay the same money, only later."
     },
     {
      "t": "“Please ask the hotel to pay these costs too.”",
      "ok": true,
-     "why": "Medical checks and work clothes are on the ILO’s list for the employer’s side."
+     "why": "On the ILO’s list, medical checks and work clothes are costs for the employer."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "0.15 units",
-     "why": "You divided the hours by the money: 200 ÷ 1,300."
+     "why": "You divided the hours by the money: 200 ÷ 1,300. Turn it around."
     },
     {
      "t": "6.50 units",
      "ok": true,
-     "why": "1,300 ÷ 200 = 6.50."
+     "why": "Divide the money by the hours: 1,300 ÷ 200 = 6.50."
     },
     {
      "t": "65 units",
-     "why": "The decimal point has moved by one place."
+     "why": "Your decimal point is one place too far to the right."
     },
     {
      "t": "1,100 units",
-     "why": "You subtracted the hours from the money."
+     "why": "You subtracted the hours from the money. Divide instead."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start as a nurse, because two of three said yes",
-     "why": "Each office decides its own question."
+     "why": "It isn’t a vote. Each office decides about a different question."
     },
     {
      "t": "Start as a nurse, if a doctor watches closely",
-     "why": "Being watched doesn’t replace the permission, unless the council’s rules say so."
+     "why": "A doctor who watches can’t replace the permission, unless the council’s rules say so."
     },
     {
      "t": "Ask the hospital about waiting, or another role that’s allowed",
      "ok": true,
-     "why": "The offer stays open, and nobody breaks a rule."
+     "why": "The nurse can keep the offer this way, and nobody breaks a rule."
     },
     {
      "t": "Give up, because a council that waits will say no",
-     "why": "A slow answer isn’t a no."
+     "why": "The council is slow, but it hasn’t said no."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Send all three, because recruiters need them sooner or later",
-     "why": "Perhaps later, and never to someone you haven’t checked."
+     "why": "A recruiter may need them later, but never send them to someone you haven’t checked."
     },
     {
      "t": "Send the bank statement only, because it has no photo",
-     "why": "It shows even more about you."
+     "why": "A bank statement shows even more about you than the other papers."
     },
     {
      "t": "Send an old passport scan that isn’t valid anymore",
-     "why": "Your data on it can still be misused."
+     "why": "Someone can still misuse the data on an old passport."
     },
     {
      "t": "Offer the résumé once the company’s name is clear",
      "ok": true,
-     "why": "The rest can wait until you’ve checked the employer and there’s an offer."
+     "why": "You can send the other papers when you’ve checked the employer and there’s an offer."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One without any word about holidays",
-     "why": "That’s a question for an email."
+     "why": "You can ask about holidays in an email. It’s no reason to stop."
     },
     {
      "t": "One with a low wage and a clear contract",
-     "why": "You may say no to it, but it isn’t dangerous."
+     "why": "You may say no because of the low wage, but the offer isn’t dangerous."
     },
     {
      "t": "One that wants a deposit and keeps passports",
      "ok": true,
-     "why": "Money and papers in someone else’s hands take away your way out."
+     "why": "If someone else has your money and your passport, it’s hard for you to leave."
     },
     {
      "t": "One from a shop that has never hired from abroad",
-     "why": "It’s an open question, honestly told."
+     "why": "The shop tells you openly that this is new for it. You can still ask how it will work."
     }
    ]
   },
@@ -313,19 +313,19 @@ ICA.addUnit({
     {
      "t": "The offer is unfinished, and five questions can finish it",
      "ok": true,
-     "why": "Many honest offers begin like this."
+     "why": "Many good offers have gaps at the beginning. Your friend can ask about them."
     },
     {
      "t": "Five asks are the same as one stop",
-     "why": "They’re different things. A gap isn’t a danger sign by itself."
+     "why": "An “ask” only means that some information is missing. That isn’t a danger sign by itself."
     },
     {
      "t": "The friend should sign quickly, before someone else does",
-     "why": "Hurry helps only the person who wants you not to ask."
+     "why": "If someone wants your friend to hurry, maybe they don’t want any questions."
     },
     {
      "t": "An offer with any gap at all has to be refused",
-     "why": "Then almost no offer would be left."
+     "why": "Almost every offer has some gap, so your friend would have to refuse nearly all of them."
     }
    ]
   }
@@ -597,19 +597,19 @@ ICA.addUnit({
       {
        "t": "May this hospital hire people from abroad?",
        "ok": true,
-       "why": "If it can’t, even a perfect application has to wait."
+       "why": "If the hospital can’t hire people from abroad, even a perfect application won’t help for now."
       },
       {
        "t": "Does the hospital have a good restaurant and a gym?",
-       "why": "Nice to know, later. It doesn’t decide whether the job is possible."
+       "why": "The nurse can ask about the restaurant and the gym later. They don’t decide whether the job is possible."
       },
       {
        "t": "Which photo would look best on the application form?",
-       "why": "Whether a photo is wanted at all depends on the country."
+       "why": "Some countries don’t even want a photo, so this question can wait."
       },
       {
        "t": "How many other nurses have applied for the job?",
-       "why": "You can’t change that number, and it says nothing about permits."
+       "why": "The nurse can’t change that number, and it says nothing about permits."
       }
      ],
      "id": "b1u3-l1-x1"
@@ -622,22 +622,22 @@ ICA.addUnit({
       [
        "Public employment service",
        "Free listings and official advice",
-       "It’s run or supported by the state."
+       "The state runs or supports this service, so the listings are free."
       ],
       [
        "The employer’s own website",
        "Shows whether the ad is really theirs",
-       "It’s the best check against a copied company name."
+       "Someone can copy a company’s name. If the job is on the employer’s own website, the ad is really theirs."
       ],
       [
        "A friend who works there",
        "Tells you what an ordinary day is like",
-       "No website will tell you about the noise or the breaks."
+       "A friend can tell you about the noise or the breaks. You won’t find that on a website."
       ],
       [
        "A professional association",
        "Jobs for people with your training",
-       "It knows the profession and its rules."
+       "An association like this knows your profession and its rules."
       ]
      ],
      "id": "b1u3-l1-x2"
@@ -649,23 +649,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Copy the employer’s exact name from the ad",
-       "why": "Every later step needs the exact name."
+       "why": "You’ll need the exact name for every step after this one."
       },
       {
        "t": "Open the official list from the immigration office’s page",
-       "why": "A link in a message could lead to a copy."
+       "why": "Go there from the office’s own page, because a link in a message could lead to a false copy."
       },
       {
        "t": "Compare the name on the list with the name in the ad",
-       "why": "One different letter can be another company."
+       "why": "If even one letter is different, it can be another company."
       },
       {
        "t": "Look for the same job on the employer’s own website",
-       "why": "Now you know the employer exists. Is the job real too?"
+       "why": "You know now that the employer exists. Next, find out whether the job is real too."
       },
       {
        "t": "Contact the employer with details from that website",
-       "why": "The last step confirms everything with a person."
+       "why": "At the end, a real person can confirm everything."
       }
      ],
      "id": "b1u3-l1-x3"
@@ -677,20 +677,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The job in the ad is real.",
-       "why": "Someone else may have used the company’s name."
+       "why": "The company is real, but someone else may have used its name in the ad."
       },
       {
        "t": "The company may hire people from abroad.",
        "ok": true,
-       "why": "That’s exactly what the list says, on the day you read it."
+       "why": "The list tells you this, and it was true on the day when you read it."
       },
       {
        "t": "Your permit will be approved without problems.",
-       "why": "The office also looks at you, the job and the papers."
+       "why": "The immigration office also looks at you, the job and your papers."
       },
       {
        "t": "The company treats all of its workers well.",
-       "why": "A list of approvals isn’t a review of the workplace."
+       "why": "The list only shows who may hire people. It doesn’t say how the workers are treated."
       }
      ],
      "id": "b1u3-l1-x4"
@@ -708,32 +708,32 @@ ICA.addUnit({
       {
        "t": "“Visa sponsorship available”",
        "b": 0,
-       "why": "They may support a permit. Check the official list."
+       "why": "The employer may support a permit. Check the official list too."
       },
       {
        "t": "“We apply for the work permit for you”",
        "b": 0,
-       "why": "A clear promise. Ask for it in writing."
+       "why": "The employer promises to apply for you. Ask for the promise in writing."
       },
       {
        "t": "“You must already have the right to work here”",
        "b": 1,
-       "why": "They’re looking for people who don’t need a permit."
+       "why": "The employer is looking for people who don’t need help with a permit."
       },
       {
        "t": "“Only applicants with a valid work permit”",
        "b": 1,
-       "why": "The permit has to be there before you apply."
+       "why": "You need to have the permit before you apply."
       },
       {
        "t": "“Friendly team, free lunch”",
        "b": 2,
-       "why": "Good news about lunch, and nothing about permits."
+       "why": "Free lunch is nice, but the ad says nothing about permits."
       },
       {
        "t": "“Start date: March 1”",
        "b": 2,
-       "why": "A date isn’t an answer. Ask whether it leaves time for a permit."
+       "why": "The date doesn’t tell you about permits. Ask whether there’s enough time to get one."
       }
      ],
      "id": "b1u3-l1-x5"
@@ -747,31 +747,31 @@ ICA.addUnit({
       {
        "t": "My client is at home, so country B’s rules can’t apply to me.",
        "flag": true,
-       "why": "Many rules look at where you are while you work."
+       "why": "Many rules depend on where you are while you work, not on where your client is."
       },
       " ",
       {
        "t": "I’ll read the official page about online work.",
        "flag": false,
-       "why": "That’s the right place to start."
+       "why": "The official page is the right place to start."
       },
       " ",
       {
        "t": "Canada allows it for visitors, so everyone does.",
        "flag": true,
-       "why": "Each country writes its own rule."
+       "why": "Every country makes its own rules, so Canada’s rule doesn’t help in country B."
       },
       " ",
       {
        "t": "I’ll also ask who gets my tax.",
        "flag": false,
-       "why": "Tax is a separate question, and a good one."
+       "why": "Tax is a separate question, and it’s a good one to ask."
       },
       " ",
       {
        "t": "I’ll save the page with today’s date.",
        "flag": false,
-       "why": "Rules change, so the date matters."
+       "why": "Rules can change, so it helps to know when you read the page."
       }
      ],
      "id": "b1u3-l1-x6"
@@ -1117,16 +1117,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "It’s harder to learn than most other jobs",
-       "why": "Many hard jobs, such as programming, are often open to everyone."
+       "why": "Many difficult jobs, such as programming, are often open to everyone."
       },
       {
        "t": "You need an official yes before you may do it",
        "ok": true,
-       "why": "The official permission is the difference."
+       "why": "In a regulated profession, you can’t start before you have official permission."
       },
       {
        "t": "Its workers earn more than the average wage",
-       "why": "Pay has nothing to do with it."
+       "why": "Good or bad pay doesn’t make a profession regulated."
       },
       {
        "t": "Only citizens of the country may work in it",
@@ -1143,22 +1143,22 @@ ICA.addUnit({
       [
        "The regulator",
        "May this person practice the profession here?",
-       "It protects patients, pupils or clients."
+       "The regulator protects patients, pupils or clients, so it checks who may work with them."
       ],
       [
        "The qualifications office",
        "Which level here is this diploma similar to?",
-       "It compares systems of education."
+       "This office compares the systems of education in different countries."
       ],
       [
        "The employer",
        "Can this person do our job well?",
-       "It knows its own kitchen, ward or office."
+       "The employer knows its own kitchen, ward or office, so it can judge this best."
       ],
       [
        "The immigration office",
        "May this person live and work in the country?",
-       "It decides about the permit."
+       "The immigration office decides about the permit."
       ]
      ],
      "id": "b1u3-l2-x2"
@@ -1170,23 +1170,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find the regulator for the profession and the region",
-       "why": "Everything else depends on the right office."
+       "why": "Every other step depends on finding the right office."
       },
       {
        "t": "Read its list of papers, costs and times",
-       "why": "Now you can decide with open eyes, before you pay."
+       "why": "When you know the papers, the costs and the times, you can decide before you pay anything."
       },
       {
        "t": "Ask the old school for proof of training",
-       "why": "You know now which proof the office wants."
+       "why": "You’ve read the list, so you know what to ask the school for."
       },
       {
        "t": "Send the application and pay the fee",
-       "why": "The papers are complete, so the fee isn’t wasted."
+       "why": "Your papers are complete now, so you won’t waste the fee."
       },
       {
        "t": "Resign from the old job when the needed papers are there",
-       "why": "Your income stays safe until the way is clear."
+       "why": "You still have an income until you know that you can go."
       }
      ],
      "id": "b1u3-l2-x3"
@@ -1198,20 +1198,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“I’ve worked for ten years. Please believe me.”",
-       "why": "It’s true, but the office can only use proof."
+       "why": "The ten years are real, but the office can only use proof."
       },
       {
        "t": "“Which part is missing, and how can I close the gap?”",
        "ok": true,
-       "why": "It turns a disappointing letter into a list of steps."
+       "why": "With this question, the nurse finds out what to do next."
       },
       {
        "t": "“Then I’ll try to work as a nurse without it.”",
-       "why": "That can break the law and end the chance of recognition."
+       "why": "Working without permission can break the law, and then the nurse may never be recognized."
       },
       {
        "t": "“Please send my papers back. I won’t continue.”",
-       "why": "The gap may be small. Find out before you decide."
+       "why": "Maybe only a little is missing. The nurse should find out before deciding."
       }
      ],
      "id": "b1u3-l2-x4"
@@ -1228,32 +1228,32 @@ ICA.addUnit({
       {
        "t": "Working as a care assistant, with a permit that allows it",
        "b": 0,
-       "why": "It’s a different job, and the permit covers it."
+       "why": "Care assistant is a different job, and the permit allows it."
       },
       {
        "t": "Signing emails with “registered nurse in country B”",
        "b": 1,
-       "why": "The title isn’t true there yet, and it may be protected."
+       "why": "The nurse isn’t registered in country B yet, and the title may be protected."
       },
       {
        "t": "Taking a language course for hospital words",
        "b": 0,
-       "why": "It helps with the test and with the first shift."
+       "why": "The course helps with the test and with the first shift."
       },
       {
        "t": "Buying a certificate that “opens every door”",
        "b": 1,
-       "why": "It’s fraud, and it can end the whole plan."
+       "why": "Buying a certificate is fraud, and it can end the whole plan."
       },
       {
        "t": "Asking the school for a letter about hours of practice",
        "b": 0,
-       "why": "Such a letter often closes a gap."
+       "why": "The office may ask for proof of practice, and a letter like this often helps."
       },
       {
        "t": "Giving injections alone because the ward is busy",
        "b": 1,
-       "why": "Without permission it can harm patients and the nurse."
+       "why": "The nurse doesn’t have permission yet. It could harm the patients and the nurse too."
       }
      ],
      "id": "b1u3-l2-x5"
@@ -1267,31 +1267,31 @@ ICA.addUnit({
       {
        "t": "Every country has the same list of regulated jobs.",
        "flag": true,
-       "why": "The lists differ, sometimes even between regions."
+       "why": "The lists are different in every country, and sometimes even between regions."
       },
       " ",
       {
        "t": "A diploma can be compared with local levels.",
        "flag": false,
-       "why": "That’s what a qualifications office does."
+       "why": "A qualifications office can compare the diploma for you."
       },
       " ",
       {
        "t": "If your job isn’t regulated, the visa never asks about training.",
        "flag": true,
-       "why": "A visa can have its own rule about training."
+       "why": "A visa can have its own rule about training, even for jobs that aren’t regulated."
       },
       " ",
       {
        "t": "A written reason helps when the answer is no.",
        "flag": false,
-       "why": "You can only answer a reason that you know."
+       "why": "When you know the reason, you can answer it."
       },
       " ",
       {
        "t": "A job offer replaces the regulator’s decision.",
        "flag": true,
-       "why": "The employer and the regulator decide different things."
+       "why": "The employer and the regulator decide about different things, so you need both."
       }
      ],
      "id": "b1u3-l2-x6"
@@ -1637,20 +1637,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sending it to every employer, so nothing is missing",
-       "why": "It’s too long, and it contains private notes."
+       "why": "The list is too long for an employer, and it has private notes in it."
       },
       {
        "t": "Choosing from it when you write each résumé",
        "ok": true,
-       "why": "One complete list saves you from searching your memory."
+       "why": "You have everything in one list, so you don’t need to remember it all again."
       },
       {
        "t": "Showing it to the immigration office at the airport",
-       "why": "The office tells you which papers it wants."
+       "why": "The immigration office tells you which papers it wants to see."
       },
       {
        "t": "Replacing the diploma when you can’t find it",
-       "why": "Your own list isn’t proof of training."
+       "why": "You wrote the list yourself, so it doesn’t prove your training."
       }
      ],
      "id": "b1u3-l3-x1"
@@ -1668,32 +1668,32 @@ ICA.addUnit({
       {
        "t": "The ad says: “One page, no photo.”",
        "b": 0,
-       "why": "The employer tells you exactly what it wants."
+       "why": "The employer tells you what it wants, so do it that way."
       },
       {
        "t": "The online form asks for the newest job first.",
        "b": 0,
-       "why": "The form decides the order."
+       "why": "You have to use the order that the form asks for."
       },
       {
        "t": "The employment service there shows a sample résumé.",
        "b": 1,
-       "why": "It shows the custom. A single ad can still differ."
+       "why": "The sample shows what’s usual there, but one employer may want something different."
       },
       {
        "t": "A colleague in your field there shows you a recent résumé.",
        "b": 1,
-       "why": "It’s a real example, but only one."
+       "why": "The résumé is a real example from your field, but it’s only one."
       },
       {
        "t": "Your résumé looked perfect at home.",
        "b": 2,
-       "why": "That tells you about home, not about country B."
+       "why": "You know what works at home, but country B may be different."
       },
       {
        "t": "A ten-year-old post by an unknown person says “always add a photo”.",
        "b": 2,
-       "why": "It’s old, and you can’t check who wrote it."
+       "why": "The post is old, and you can’t check who wrote it."
       }
      ],
      "id": "b1u3-l3-x2"
@@ -1706,22 +1706,22 @@ ICA.addUnit({
       [
        "Course “HK-2”",
        "Food hygiene course, two days, 2025",
-       "The code means nothing outside the old workplace."
+       "Nobody outside the old workplace knows what the code means."
       ],
       [
        "Final grade 1.4",
        "1.4 on a scale from 1 (best) to 5",
-       "The scale turns a strange number into good news."
+       "Without the scale, a reader abroad can’t know that 1.4 is a very good grade."
       ],
       [
        "Second chef",
        "Second chef, led two cooks when the head chef was away",
-       "The explanation shows the level of the job."
+       "The new version shows how much responsibility the cook had."
       ],
       [
        "05/06/2024",
        "June 5, 2024",
-       "The month in letters can’t be mixed up."
+       "If you write the month as a word, nobody can mix it up with the day."
       ]
      ],
      "id": "b1u3-l3-x3"
@@ -1735,31 +1735,31 @@ ICA.addUnit({
       {
        "t": "I’ve cooked for up to 90 guests an evening.",
        "flag": false,
-       "why": "It’s proof of what the cook can do."
+       "why": "This sentence shows what the cook can do, so it should stay."
       },
       " ",
       {
        "t": "My passport number is in the attached scan.",
        "flag": true,
-       "why": "Nobody needs it for a first answer, and it can be misused."
+       "why": "Nobody needs the passport number for a first answer, and someone could misuse it."
       },
       " ",
       {
        "t": "I can start after three months’ notice.",
        "flag": false,
-       "why": "Useful for the employer’s plan."
+       "why": "The employer needs to know this to plan, so it should stay."
       },
       " ",
       {
        "t": "My bank account number is below.",
        "flag": true,
-       "why": "Bank details come after a signed contract."
+       "why": "You only give your bank details when there’s a signed contract."
       },
       " ",
       {
        "t": "I live in country A, and I would need a work permit.",
        "flag": false,
-       "why": "Honest, short and important."
+       "why": "The employer needs to know this early, and the sentence says it honestly."
       }
      ],
      "id": "b1u3-l3-x4"
@@ -1771,20 +1771,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Nothing, and dates that hide the gap",
-       "why": "Changed dates are untrue, and one phone call can show it."
+       "why": "If the dates are changed, the résumé isn’t true, and one phone call can show it."
       },
       {
        "t": "“2023 to 2024: cared for a family member”",
        "ok": true,
-       "why": "It’s true, short and complete."
+       "why": "The line is short and true, and it explains the whole gap."
       },
       {
        "t": "A page about the illness and the hospital",
-       "why": "The parent’s health is private."
+       "why": "The parent’s health is private, so it doesn’t belong in a résumé."
       },
       {
        "t": "“2023 to 2024: chef in a private home”",
-       "why": "It makes the time sound like a paid job, and that isn’t true."
+       "why": "This line sounds like a paid job, and that isn’t true."
       }
      ],
      "id": "b1u3-l3-x5"
@@ -1796,23 +1796,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write the full master list",
-       "why": "Everything else is chosen from it."
+       "why": "You choose everything else from this list, so it comes first."
       },
       {
        "t": "Read the ad and mark what it asks for",
-       "why": "Now you know what to choose."
+       "why": "When you know what the employer wants, you know what to choose."
       },
       {
        "t": "Choose the lines that fit, and explain local words",
-       "why": "The reader sees the right things and understands them."
+       "why": "The reader sees what matters for this job and understands every word."
       },
       {
        "t": "Ask former colleagues whether they’ll be references",
-       "why": "They should know before you give their names."
+       "why": "Tell them before you give their names to anyone."
       },
       {
        "t": "Send the résumé to the checked employer",
-       "why": "The last step, when the content and the address are right."
+       "why": "Send it at the end, when you’re sure about the content and the address."
       }
      ],
      "id": "b1u3-l3-x6"
@@ -2116,20 +2116,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Employers always have more money than workers",
-       "why": "Often true, but it isn’t the reason. A small café would pay as well."
+       "why": "That’s often true, but it isn’t the reason. A small café would have to pay as well."
       },
       {
        "t": "Agencies work better when they’re paid by companies",
-       "why": "Perhaps, but this is about protecting workers."
+       "why": "Maybe they do, but the rule is there to protect workers."
       },
       {
        "t": "The employer ordered the search, and debt can trap a worker",
        "ok": true,
-       "why": "The customer pays, and the worker starts free."
+       "why": "The employer is the agency’s customer, so the employer pays. Then the worker doesn’t start the job with a debt."
       },
       {
        "t": "Workers from abroad aren’t allowed to send money",
-       "why": "They are. It just shouldn’t go into buying a job."
+       "why": "Workers from abroad may send money. They just shouldn’t have to pay to get a job."
       }
      ],
      "id": "b1u3-l4-x1"
@@ -2146,32 +2146,32 @@ ICA.addUnit({
       {
        "t": "A language test that the employer requires",
        "b": 0,
-       "why": "Tests asked for by the employer are on the list."
+       "why": "The employer asks for this test, so the ILO counts it as a recruitment cost."
       },
       {
        "t": "“Reserving your place”, 150",
        "b": 0,
-       "why": "It’s a charge for getting the job, under a nice name."
+       "why": "The name sounds nice, but you’d be paying to get the job."
       },
       {
        "t": "100 a month from the wages “for our service”",
        "b": 0,
-       "why": "Paying later is still paying."
+       "why": "It’s still a payment for getting the job, even if you pay it later."
       },
       {
        "t": "Safety shoes for the job",
        "b": 0,
-       "why": "Equipment needed for the work is on the list."
+       "why": "You need the shoes for the work, and the ILO’s list includes equipment like this."
       },
       {
        "t": "A guidebook you buy for your days off",
        "b": 1,
-       "why": "You chose it for yourself. Nobody asked for it."
+       "why": "You choose the guidebook for your free time. Nobody asked you to buy it."
       },
       {
        "t": "Presents for your new neighbors",
        "b": 1,
-       "why": "It’s a lovely idea, and it has nothing to do with getting the job."
+       "why": "Presents are a lovely idea, but they have nothing to do with getting the job."
       }
      ],
      "id": "b1u3-l4-x2"
@@ -2183,19 +2183,19 @@ ICA.addUnit({
      "answer": 1000,
      "tol": 0.5,
      "unit": "dollars",
-     "why": "One month’s salary for each year of service: 1 × 1,000 = 1,000. The top limit of two months doesn’t matter for one year.",
+     "why": "The agency may take one month’s salary for each year of the contract: 1 × 1,000 = 1,000. The limit of two months doesn’t matter here, because the contract is only for one year.",
      "wrongs": [
       {
        "v": 2000,
-       "why": "Two months is the highest limit, for contracts of two years or more."
+       "why": "You took two months. That’s the highest limit, and it’s for contracts of two years or more."
       },
       {
        "v": 0,
-       "why": "Zero is the ILO’s principle. This country’s law allows a limited fee."
+       "why": "The ILO says that workers should pay nothing, but the law in this country allows a limited fee."
       },
       {
        "v": 12000,
-       "why": "That’s the salary for the whole year."
+       "why": "You took the salary for the whole year."
       }
      ],
      "hint2": "One month for each year. How many years is the contract?",
@@ -2209,22 +2209,22 @@ ICA.addUnit({
       [
        "Who pays you?",
        "The employer does, after you start.",
-       "The customer pays."
+       "The employer is the customer of the agency, so the employer pays."
       ],
       [
        "Who keeps my passport?",
        "You do, always.",
-       "Your papers belong with you."
+       "Your passport belongs to you, so you should always have it."
       ],
       [
        "May I read the contract first?",
        "Yes, here it is in your language.",
-       "You can only agree to what you understand."
+       "You can’t agree to a contract that you don’t understand."
       ],
       [
        "How can I check your license?",
        "Look for our number on the ministry’s site.",
-       "The check happens outside the agency."
+       "You can check the license on the ministry’s site, so you don’t have to trust the agency’s own words."
       ]
      ],
      "id": "b1u3-l4-x4"
@@ -2236,20 +2236,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Fine, I’ll sign. The first contract is probably old.”",
-       "why": "The new paper could replace a better promise."
+       "why": "Maybe the new contract is worse. If the cook signs it, it could replace the better one."
       },
       {
        "t": "“I’ll read it and compare it with the one I signed.”",
        "ok": true,
-       "why": "It’s calm and polite, and it wins time to ask for advice."
+       "why": "The answer is calm and polite, and the cook gets time to ask for advice."
       },
       {
        "t": "“I’ll tear this up, and I’ll tell everyone about you!”",
-       "why": "The anger makes sense. But the paper is proof, so it’s better to keep it."
+       "why": "It’s normal to be angry. But the paper is proof, so the cook should keep it."
       },
       {
        "t": "“Please sign it for me. I can’t read it anyway.”",
-       "why": "Nobody else should sign for you."
+       "why": "Nobody else should sign a contract for you."
       }
      ],
      "id": "b1u3-l4-x5"
@@ -2261,19 +2261,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Stop, and don’t send any more money",
-       "why": "The next “last fee” may already be on its way."
+       "why": "The agent may ask for another “last fee” soon, so your friend shouldn’t pay anything more."
       },
       {
        "t": "Take screenshots of the chat and the receipt",
-       "why": "It takes a minute, and messages can be deleted."
+       "why": "Messages can be deleted, and screenshots only take a minute."
       },
       {
        "t": "Call the bank or the mobile money service",
-       "why": "A payment from this morning may still be stopped."
+       "why": "The payment is only a few hours old, so maybe it can still be stopped."
       },
       {
        "t": "Report the agent to the office that licenses agencies",
-       "why": "Now you have the proof, and others are protected too."
+       "why": "Your friend has the proof now, and the report can protect other people too."
       }
      ],
      "id": "b1u3-l4-x6"
@@ -2657,22 +2657,22 @@ ICA.addUnit({
       [
        "Who pays when I fly home?",
        "Travel and permit",
-       "It’s expensive, so it belongs in writing."
+       "The flight home is expensive, so the offer should say who pays for it."
       ],
       [
        "What if I’m ill for a week?",
        "Sick days and holidays",
-       "Ask how many days are paid."
+       "Look for the number of sick days that are paid."
       ],
       [
        "Can they end the contract in the first month?",
        "The end: probation and notice",
-       "Rules at the start are often different."
+       "The rules for the first weeks are often different, so check what the offer says about them."
       ],
       [
        "How many people sleep in the room?",
        "Housing",
-       "A shared room can mean two people or eight."
+       "“Shared room” can mean two people or eight, so the offer should say how many."
       ]
      ],
      "id": "b1u3-l5-x1"
@@ -2684,19 +2684,19 @@ ICA.addUnit({
      "answer": 1200,
      "tol": 0.5,
      "unit": "units",
-     "why": "10% of 1,800 is 180. Then 1,800 − 180 − 320 − 100 = 1,200.",
+     "why": "First find the tax: 10% of 1,800 is 180. Then take everything away: 1,800 − 180 − 320 − 100 = 1,200.",
      "wrongs": [
       {
        "v": 1380,
-       "why": "You left out the tax."
+       "why": "You forgot the tax."
       },
       {
        "v": 1620,
-       "why": "That’s after tax only. The room and the meals are still missing."
+       "why": "You only took away the tax. Take away the room and the meals too."
       },
       {
        "v": 1300,
-       "why": "The meals are missing."
+       "why": "You forgot the meals."
       }
      ],
      "hint2": "First take off 10%, then the room, then the meals.",
@@ -2709,20 +2709,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "X leaves more for each hour of work",
-       "why": "1,300 ÷ 200 = 6.50, and Y brings 7.50."
+       "why": "X brings 1,300 ÷ 200 = 6.50 an hour, and Y brings 7.50."
       },
       {
        "t": "Y leaves more each month",
-       "why": "1,200 is less than 1,300."
+       "why": "Y leaves 1,200 a month, and that’s less than 1,300."
       },
       {
        "t": "X leaves more a month, and Y more an hour",
        "ok": true,
-       "why": "X: 6.50 an hour. Y: 7.50 an hour. Both facts matter."
+       "why": "X brings 1,300 a month but only 6.50 an hour. Y brings 7.50 an hour. You need both facts to compare the offers."
       },
       {
        "t": "They’re equal, because the difference is only 100",
-       "why": "The hours differ by 40, and that’s a whole working week."
+       "why": "The hours are different too. With X, you work 40 hours more, and that’s a whole working week."
       }
      ],
      "id": "b1u3-l5-x3"
@@ -2734,20 +2734,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The price of rice in country B",
-       "why": "It matters for the worker’s own life there."
+       "why": "The price of rice matters for the worker, who lives in country B."
       },
       {
        "t": "The amount after exchange and fees",
        "ok": true,
-       "why": "That’s what arrives and what the parents can spend."
+       "why": "This is the money that really arrives, so it’s what the parents can spend."
       },
       {
        "t": "The average rent in country B’s capital",
-       "why": "The parents don’t pay it."
+       "why": "The parents don’t live there, so they don’t pay this rent."
       },
       {
        "t": "The pay before tax in country B",
-       "why": "Part of it never reaches the worker."
+       "why": "The worker never gets all of this money, because tax comes off first."
       }
      ],
      "id": "b1u3-l5-x4"
@@ -2761,37 +2761,37 @@ ICA.addUnit({
       {
        "t": "You start on May 2.",
        "flag": false,
-       "why": "A clear date."
+       "why": "The sentence gives a clear date, so it does promise something."
       },
       " ",
       {
        "t": "You can earn up to 3,500 a month.",
        "flag": true,
-       "why": "“Up to” can also mean 1,200. Ask for the fixed pay."
+       "why": "“Up to 3,500” can also mean 1,200. Ask for the fixed pay."
       },
       " ",
       {
        "t": "The fixed pay is 1,900 before tax.",
        "flag": false,
-       "why": "Now you can calculate."
+       "why": "The sentence gives a fixed number, so you can calculate with it."
       },
       " ",
       {
        "t": "A bigger room may be possible later.",
        "flag": true,
-       "why": "Plan with the room that’s in the contract."
+       "why": "“May be possible” isn’t a promise. Plan with the room that’s in the contract."
       },
       " ",
       {
        "t": "The contract ends with one month’s notice.",
        "flag": false,
-       "why": "It’s clear for both sides."
+       "why": "The rule is clear for you and for the employer."
       },
       " ",
       {
        "t": "Residence is usually no problem.",
        "flag": true,
-       "why": "An employer can’t promise what the state decides."
+       "why": "The state decides about this, so an employer can’t promise it."
       }
      ],
      "id": "b1u3-l5-x5"
@@ -2803,23 +2803,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read the offer and mark the missing lines",
-       "why": "You need to know what to ask."
+       "why": "When you know what’s missing, you know what to ask."
       },
       {
        "t": "Send your questions in one email",
-       "why": "Now the answers will be in writing."
+       "why": "If you ask by email, you’ll also get the answers in writing."
       },
       {
        "t": "Sign the contract with the answers in it",
-       "why": "The promises are now part of the agreement."
+       "why": "When the answers are in the contract, the employer has really agreed to them."
       },
       {
        "t": "Receive the permit",
-       "why": "Until now, the state could still say no."
+       "why": "Before the permit arrives, the state can still say no."
       },
       {
        "t": "Resign from the old job and book the flight",
-       "why": "This is the step that’s hard to take back, so it comes last."
+       "why": "It’s hard to take this step back, so do it when everything else is safe."
       }
      ],
      "id": "b1u3-l5-x6"
@@ -3265,32 +3265,32 @@ ICA.addUnit({
       {
        "t": "“40 hours a week, Saturdays and Sundays off”",
        "b": 0,
-       "why": "It’s clear, and you can compare it."
+       "why": "The hours and the free days are clear, so you can compare them with other offers."
       },
       {
        "t": "“The pay is 2,300 units a month before tax”",
        "b": 0,
-       "why": "Amount, time and tax are all there."
+       "why": "The sentence tells you the amount, the time and that it’s before tax."
       },
       {
        "t": "“Good pay”",
        "b": 1,
-       "why": "Good for whom? Ask for the number."
+       "why": "The word “good” can mean anything. Ask for the number."
       },
       {
        "t": "“We’ll talk about the room when you arrive”",
        "b": 1,
-       "why": "Ask now for the address and the price."
+       "why": "Don’t wait until you arrive. Ask for the address and the price now."
       },
       {
        "t": "“Send 150 to register your contract”",
        "b": 2,
-       "why": "It’s money for getting the job."
+       "why": "You’d be paying to get the job, so stop."
       },
       {
        "t": "“Tell the officer that you’re on vacation”",
        "b": 2,
-       "why": "It’s a lie to the authorities, and you would carry the risk."
+       "why": "They want you to lie to the authorities, and you’d be the one who gets into trouble."
       }
      ],
      "id": "b1u3-l6-x1"
@@ -3303,19 +3303,19 @@ ICA.addUnit({
       {
        "t": "It asks for no money and hides nothing",
        "ok": true,
-       "why": "It names a place, a wage and what it doesn’t know. All of it can be checked."
+       "why": "Offer A tells you the place, the wage and what it doesn’t know yet. You can check all of it."
       },
       {
        "t": "It’s from a family, and families are always honest",
-       "why": "A family can cheat people too. The check is about facts."
+       "why": "A family can cheat people too. You have to check the facts."
       },
       {
        "t": "It pays less, and low pay is always more honest",
-       "why": "Low pay proves nothing."
+       "why": "Low pay doesn’t prove that an offer is honest."
       },
       {
        "t": "Its restaurant is already approved to hire from abroad",
-       "why": "The offer says the opposite: they’ve never done it."
+       "why": "Offer A says the opposite. They’ve never hired anyone from abroad."
       }
      ],
      "id": "b1u3-l6-x2"
@@ -3329,43 +3329,43 @@ ICA.addUnit({
       {
        "t": "We offer work in a fruit packing hall from June to September.",
        "flag": false,
-       "why": "The work and the time are clear."
+       "why": "The sentence says clearly what the work is and when it is."
       },
       " ",
       {
        "t": "The pay is 11 units an hour before tax.",
        "flag": false,
-       "why": "It’s a number that you can compare."
+       "why": "You get a clear number, and you can compare it with other offers."
       },
       " ",
       {
        "t": "A bed in a shared room costs 60 a week.",
        "flag": false,
-       "why": "Ask how many people share it. It isn’t a stop."
+       "why": "This isn’t a stop, but ask how many people share the room."
       },
       " ",
       {
        "t": "The first two weeks’ wages stay with us as a deposit.",
        "flag": true,
-       "why": "Holding back wages ties you to the job."
+       "why": "If they keep your wages, it’s hard for you to leave the job."
       },
       " ",
       {
        "t": "You don’t need a permit if you say you’re visiting a friend.",
        "flag": true,
-       "why": "It’s a lie, and it could cost you the right to stay."
+       "why": "They want you to lie, and you could lose the right to stay."
       },
       " ",
       {
        "t": "Bring your own gloves if you like them better.",
        "flag": false,
-       "why": "It’s your free choice."
+       "why": "You can choose freely, so there’s no problem."
       },
       " ",
       {
        "t": "Give your passport to the driver on arrival.",
        "flag": true,
-       "why": "Your passport stays with you."
+       "why": "Never give your passport away. It should stay with you."
       }
      ],
      "id": "b1u3-l6-x3"
@@ -3377,19 +3377,19 @@ ICA.addUnit({
      "answer": 1416,
      "tol": 0.5,
      "unit": "units",
-     "why": "12% of 1,950 is 234. Then 1,950 − 234 − 300 = 1,416.",
+     "why": "First find the tax and insurance: 12% of 1,950 is 234. Then take both costs away: 1,950 − 234 − 300 = 1,416.",
      "wrongs": [
       {
        "v": 1650,
-       "why": "You left out tax and insurance."
+       "why": "You forgot tax and insurance."
       },
       {
        "v": 1716,
-       "why": "You left out the room."
+       "why": "You forgot the room."
       },
       {
        "v": 1452,
-       "why": "You took off the room first. The 12% is counted on the whole pay."
+       "why": "You took away the room first. The 12% has to come from the whole pay."
       }
      ],
      "hint2": "0.12 × 1,950 = 234.",
@@ -3402,20 +3402,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Resign, because the offer is clearly real",
-       "why": "The offer looks good, but nothing is confirmed yet."
+       "why": "The offer looks good, but nobody has confirmed it yet."
       },
       {
        "t": "Call the clinic with the number on its own website",
        "ok": true,
-       "why": "It’s a quick way to find out whether the offer comes from the clinic."
+       "why": "With one call, the nurse can find out whether the offer really comes from the clinic."
       },
       {
        "t": "Send a passport scan to save time",
-       "why": "First check who’s asking for it."
+       "why": "The nurse should first find out who’s asking for the passport."
       },
       {
        "t": "Wait until offer B raises its pay",
-       "why": "B has several stops. More pay doesn’t repair them."
+       "why": "Offer B has several stops, and more pay wouldn’t make it safe."
       }
      ],
      "id": "b1u3-l6-x5"
@@ -3427,19 +3427,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "“How exciting! Tell me about it.”",
-       "why": "A friend who feels welcome will show you everything."
+       "why": "If you’re happy for your friends, they’ll want to show you everything."
       },
       {
        "t": "Go through the ten points together",
-       "why": "You look at facts, not at the friend’s judgment."
+       "why": "With the ten points, you talk about facts, and your friend doesn’t feel judged."
       },
       {
        "t": "Turn each “ask” into a question for the employer",
-       "why": "Now the friend has something to do."
+       "why": "Your friend can send these questions to the employer."
       },
       {
        "t": "Look at the answers together before anyone signs",
-       "why": "The decision stays with the friend, with better facts."
+       "why": "Your friend still decides, but now with better facts."
       }
      ],
      "id": "b1u3-l6-x6"
@@ -3498,16 +3498,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "One with many good reviews from its workers",
-     "why": "Reviews are opinions. Approval comes from an office."
+     "why": "Reviews only show what people think. An office gives the approval."
     },
     {
      "t": "One that the state allows to hire from abroad",
      "ok": true,
-     "why": "The name differs: licensed sponsor, accredited employer and others."
+     "why": "Countries use different names for this, such as licensed sponsor or accredited employer."
     },
     {
      "t": "One that pays more than the other companies",
-     "why": "Pay and approval are two different things."
+     "why": "An employer can pay well and still not be approved."
     },
     {
      "t": "One that belongs to the government itself",
@@ -3523,20 +3523,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A chat group for people who want to move",
-     "why": "Anyone can write there."
+     "why": "Anyone can write in a chat group, and the state has nothing to do with it."
     },
     {
      "t": "A private agency with a big office",
-     "why": "It’s a business, even when it has a license."
+     "why": "A private agency is a business, even if it has a license."
     },
     {
      "t": "A public employment service",
      "ok": true,
-     "why": "It lists jobs and gives advice, usually free for workers."
+     "why": "The service lists jobs and gives advice, usually for free."
     },
     {
      "t": "A company’s own careers page",
-     "why": "That belongs to the company."
+     "why": "This page belongs to the company, not to the state."
     }
    ]
   },
@@ -3548,20 +3548,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Tap the link in the recruiter’s message",
-     "why": "It could open a copy of the real page."
+     "why": "The link could open a false copy of the real page."
     },
     {
      "t": "Ask the recruiter for a photo of the list",
-     "why": "A photo can be changed or old."
+     "why": "The photo could be old, or someone could have changed it."
     },
     {
      "t": "Use the first ad at the top of the search results",
-     "why": "Ads can be bought by anyone."
+     "why": "Anyone can buy an ad, even a scammer."
     },
     {
      "t": "Open it from the immigration office’s own site",
      "ok": true,
-     "why": "You start from an address that you’ve checked yourself."
+     "why": "You start on a site that you’ve checked yourself, so the list is the real one."
     }
    ]
   },
@@ -3574,19 +3574,19 @@ ICA.addUnit({
     {
      "t": "They aren’t planning to help with a permit",
      "ok": true,
-     "why": "You can still ask one polite question."
+     "why": "The employer probably wants someone who doesn’t need help. You can still ask one polite question."
     },
     {
      "t": "They’ll apply for your permit after the interview",
-     "why": "The ad asks for people who already have permission."
+     "why": "The ad is for people who already have permission."
     },
     {
      "t": "Only people born in country B may apply for the job",
-     "why": "Many people who were born elsewhere have the right to work."
+     "why": "Many people who were born somewhere else have the right to work there."
     },
     {
      "t": "The job is probably false, and you should report it",
-     "why": "It’s an ordinary sentence in honest ads."
+     "why": "You’ll find this sentence in many honest ads."
     }
    ]
   },
@@ -3598,20 +3598,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Send the documents, because the hotel is on the list",
-     "why": "The list is about the hotel, not about this recruiter."
+     "why": "The hotel is on the list, but you don’t know anything about this recruiter."
     },
     {
      "t": "Ask the recruiter to promise that the job is real",
-     "why": "A false recruiter will promise it happily."
+     "why": "A false recruiter will be happy to promise that."
     },
     {
      "t": "Contact the hotel through its own website",
      "ok": true,
-     "why": "The hotel can tell you whether it knows the recruiter."
+     "why": "The hotel can tell you whether it knows this recruiter."
     },
     {
      "t": "Send only half of the documents, to be careful",
-     "why": "Half of your documents can still be misused."
+     "why": "Someone can misuse half of your documents too."
     }
    ]
   },
@@ -3623,20 +3623,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A faster laptop for the time abroad",
-     "why": "It would help with work, not with permission."
+     "why": "A faster laptop makes the work easier, but it doesn’t give anyone permission."
     },
     {
      "t": "The other country’s own rule",
      "ok": true,
-     "why": "One country’s yes doesn’t count in another."
+     "why": "Canada’s rule is only for Canada. The other country may say no."
     },
     {
      "t": "A letter from a friend who did it last year",
-     "why": "The friend may have been lucky, and rules change."
+     "why": "Maybe the friend was just lucky, and rules can change in a year."
     },
     {
      "t": "A local employer who signs a contract",
-     "why": "That would be a different kind of permission, for a local job."
+     "why": "For a job with a local employer, you’d need a different kind of permission."
     }
    ]
   },
@@ -3648,20 +3648,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A prize for people who worked abroad",
-     "why": "It isn’t a prize. It’s a decision about training."
+     "why": "Recognition isn’t a prize. An office decides something about your training."
     },
     {
      "t": "A photo check at the airport",
-     "why": "That’s a check of your identity."
+     "why": "At the airport, they check who you are, not what you’ve learned."
     },
     {
      "t": "A decision on what your training counts as",
      "ok": true,
-     "why": "An office compares it with the country’s own training."
+     "why": "An office compares your training with the training in its own country."
     },
     {
      "t": "A letter from a former boss about your work",
-     "why": "That’s a reference, and it can be useful too."
+     "why": "A letter from a former boss is a reference. It can be useful too."
     }
    ]
   },
@@ -3674,19 +3674,19 @@ ICA.addUnit({
     {
      "t": "Nurse",
      "ok": true,
-     "why": "Mistakes can harm patients, so an office must say yes first."
+     "why": "A nurse’s mistakes can harm patients, so an office has to say yes first."
     },
     {
      "t": "Waiter",
-     "why": "Usually anyone may do this job."
+     "why": "Usually, anyone may work as a waiter."
     },
     {
      "t": "Web designer",
-     "why": "Usually no official permission is needed."
+     "why": "Web designers usually don’t need official permission."
     },
     {
      "t": "Tour guide at a private farm",
-     "why": "Some guides need a license, but it’s far less common."
+     "why": "Some guides do need a license, but that’s much less common."
     }
    ]
   },
@@ -3698,20 +3698,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Permission to work as a doctor or nurse",
-     "why": "Only the regulator can give that."
+     "why": "Only the regulator can give this permission."
     },
     {
      "t": "A useful comparison of levels",
      "ok": true,
-     "why": "It helps with employers, schools and some permits."
+     "why": "The comparison helps when you talk to employers and schools, and for some permits."
     },
     {
      "t": "A work permit for the whole country",
-     "why": "That comes from the immigration office."
+     "why": "You get a work permit from the immigration office."
     },
     {
      "t": "A second degree from a local university",
-     "why": "The degree is still the old one. It has only been compared."
+     "why": "It’s still the same degree. The office has only compared it."
     }
    ]
   },
@@ -3723,20 +3723,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because the job is open to everyone",
-     "why": "The job is open, but the visa can have its own rule."
+     "why": "Anyone may do the job, but the visa can have its own rule."
     },
     {
      "t": "Which cooks’ council gives out a license",
-     "why": "If the job isn’t regulated, there’s no license to get."
+     "why": "The job isn’t regulated, so there’s no license to get."
     },
     {
      "t": "Whether the restaurant prefers a local diploma",
-     "why": "Good to know, but it doesn’t decide about the visa."
+     "why": "It’s good to know what the restaurant prefers, but that doesn’t decide about the visa."
     },
     {
      "t": "Whether the visa asks for recognized training",
      "ok": true,
-     "why": "A job rule and a visa rule are two different things."
+     "why": "The job may be open to everyone, but the visa can still ask for training."
     }
    ]
   },
@@ -3748,20 +3748,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pay today, and see what the office says about the papers",
-     "why": "If the papers don’t fit, the fee may be lost."
+     "why": "If the two papers don’t fit, the nurse may lose the fee."
     },
     {
      "t": "Ask the office about the two papers before paying",
      "ok": true,
-     "why": "A short question can save the fee and weeks of waiting."
+     "why": "One short question can save the fee and weeks of waiting."
     },
     {
      "t": "Leave the two papers out and hope nobody notices",
-     "why": "A missing paper usually stops the application."
+     "why": "If a paper is missing, the office usually stops the application."
     },
     {
      "t": "Ask an agent to write new papers that fit the list",
-     "why": "That would be fraud."
+     "why": "New papers from an agent would be false, and that’s fraud."
     }
    ]
   },
@@ -3773,20 +3773,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Gladly, because the ward really needs me.”",
-     "why": "Kind, but it can harm patients, the nurse and the permit."
+     "why": "The nurse wants to help, but it can harm the patients, the nurse and the permit."
     },
     {
      "t": "“Only if you pay me the full wage of a registered nurse.”",
-     "why": "The wage doesn’t replace the permission."
+     "why": "More money doesn’t replace the permission."
     },
     {
      "t": "“I can start as an assistant, if my permit allows it.”",
      "ok": true,
-     "why": "It offers help within the rules, and names the condition."
+     "why": "The nurse offers to help and still follows the rules."
     },
     {
      "t": "“I’ll never work here, because this is a bad place.”",
-     "why": "The manager may simply not know the rule."
+     "why": "Maybe the manager just doesn’t know the rule, so there’s no need to be angry."
     }
    ]
   },
@@ -3798,20 +3798,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A résumé for people with a master’s degree",
-     "why": "The word means “main copy” here, not a degree."
+     "why": "“Master” means “main copy” here. It has nothing to do with a degree."
     },
     {
      "t": "A private, full list of your work and training",
      "ok": true,
-     "why": "You choose from it for each application."
+     "why": "For each application, you choose the parts that fit."
     },
     {
      "t": "A letter in which a boss praises you",
-     "why": "That’s a reference letter."
+     "why": "A letter like that is a reference letter."
     },
     {
      "t": "An official proof of all your past jobs",
-     "why": "You write it yourself, so it isn’t official."
+     "why": "You write the list yourself, so it isn’t official."
     }
    ]
   },
@@ -3824,19 +3824,19 @@ ICA.addUnit({
     {
      "t": "The employer’s ad",
      "ok": true,
-     "why": "It’s written for exactly this job."
+     "why": "The employer wrote the ad for this job, so it says what they want."
     },
     {
      "t": "A general tip on the internet",
-     "why": "It can’t know this employer."
+     "why": "A general tip can’t know what this employer wants."
     },
     {
      "t": "The custom in your home country",
-     "why": "The reader is somewhere else."
+     "why": "The employer is in another country, so your customs at home don’t help here."
     },
     {
      "t": "The nicest template you can find",
-     "why": "A template shows a design, not a wish."
+     "why": "A nice template only changes how your résumé looks."
     }
    ]
   },
@@ -3848,20 +3848,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "07/08/2025",
-     "why": "July in one country, August in another."
+     "why": "Some people read it as July 8, and others read it as August 7."
     },
     {
      "t": "7.8.25",
-     "why": "The same problem, with a short year too."
+     "why": "People can still mix up the day and the month, and the year is short too."
     },
     {
      "t": "August 7, 2025",
      "ok": true,
-     "why": "The month is a word."
+     "why": "The month is a word, so nobody can mix it up with the day."
     },
     {
      "t": "Last summer",
-     "why": "Summer comes at different times in the north and the south."
+     "why": "Summer comes at different times in the north and the south of the world."
     }
    ]
   },
@@ -3873,20 +3873,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Writing the title in capital letters",
-     "why": "It’s bigger, but not clearer."
+     "why": "Capital letters make the title bigger, but the reader still doesn’t understand it."
     },
     {
      "t": "Replacing it with “Director”",
-     "why": "That may make the job larger than it was."
+     "why": "“Director” may sound like a bigger job than it really was."
     },
     {
      "t": "Leaving the job out of the résumé",
-     "why": "You’d lose good experience."
+     "why": "The job was good experience, so don’t leave it out."
     },
     {
      "t": "Adding what kind of place it was and what you did",
      "ok": true,
-     "why": "For example: “kindergarten, led four teachers”."
+     "why": "You could write “kindergarten, led four teachers”, for example."
     }
    ]
   },
@@ -3899,19 +3899,19 @@ ICA.addUnit({
     {
      "t": "Check that the site is really the employer’s, then ask",
      "ok": true,
-     "why": "An unusual question is a reason to look twice and to ask politely."
+     "why": "The question is unusual, so check the site again and then ask politely."
     },
     {
      "t": "Upload a photo of someone else, to protect yourself",
-     "why": "That’s untrue, and it can cost you the job."
+     "why": "The photo wouldn’t be of you, and you could lose the job because of it."
     },
     {
      "t": "Decide at once that the employer must be a criminal",
-     "why": "It may only be a form from another country."
+     "why": "Maybe the form simply comes from another country."
     },
     {
      "t": "Upload a scan of your passport, because it has a photo",
-     "why": "It shows far more than the form asks for."
+     "why": "A passport shows much more than the form asks for."
     }
    ]
   },
@@ -3923,20 +3923,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write a reference in the manager’s name",
-     "why": "That’s a false document, even if every word is kind."
+     "why": "The document would be false, even if every word in it is kind."
     },
     {
      "t": "Leave the manager out, because it’s too complicated",
-     "why": "A good reference is worth a little work."
+     "why": "A good reference helps a lot, so it’s worth a little work."
     },
     {
      "t": "Ask for a short letter, and get it translated",
      "ok": true,
-     "why": "The new employer can read it, and the words are the manager’s own."
+     "why": "The new employer can read the letter, and the manager really wrote it."
     },
     {
      "t": "Give the number and say nothing about the language",
-     "why": "The call will fail, and both sides will be confused."
+     "why": "They won’t understand each other on the phone, and both of them will be confused."
     }
    ]
   },
@@ -3948,20 +3948,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The worker, but only after the first wage",
-     "why": "Paying later is still paying."
+     "why": "It’s still the worker who pays, only later."
     },
     {
      "t": "The worker’s family",
-     "why": "That moves the debt to people who don’t even get a wage."
+     "why": "The debt would only move to the family, and they don’t even get a wage."
     },
     {
      "t": "The employer",
      "ok": true,
-     "why": "The employer needs the worker and orders the search."
+     "why": "The employer needs a worker and asks for the search, so the employer should pay."
     },
     {
      "t": "The worker and the agency together",
-     "why": "Workers shouldn’t pay in whole or in part."
+     "why": "The ILO says that workers shouldn’t pay at all, not even a part."
     }
    ]
   },
@@ -3974,19 +3974,19 @@ ICA.addUnit({
     {
      "t": "Swapping the agreed contract for another, often worse one",
      "ok": true,
-     "why": "It often happens on arrival, when it’s hard to say no."
+     "why": "It often happens when workers arrive, because then it’s hard to say no."
     },
     {
      "t": "Translating a contract into the worker’s language",
-     "why": "A true translation helps the worker."
+     "why": "A correct translation helps the worker to understand the contract."
     },
     {
      "t": "Changing jobs after the first year",
-     "why": "That’s a normal step, if the permit allows it."
+     "why": "It’s normal to change jobs, if the permit allows it."
     },
     {
      "t": "Sending a copy of the contract to a friend",
-     "why": "That’s a good protection."
+     "why": "It’s a good idea to give a friend a copy. It protects you."
     }
    ]
   },
@@ -3998,20 +3998,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A tax, because it’s taken from the wages",
-     "why": "Taxes go to the state, not to an agency."
+     "why": "The agency takes this money, but a tax goes to the state."
     },
     {
      "t": "Rent, because support includes a place to stay",
-     "why": "Nothing in the text says so. Ask what it pays for."
+     "why": "The text doesn’t say anything about a place to stay. Ask what the money is for."
     },
     {
      "t": "A normal union fee",
-     "why": "You choose to join a union, and the union isn’t the agency."
+     "why": "You can choose whether you join a union, and an agency isn’t a union."
     },
     {
      "t": "A hidden recruitment fee",
      "ok": true,
-     "why": "The name and the timing don’t change what it is."
+     "why": "The agency only gave the fee a new name and takes it later."
     }
    ]
   },
@@ -4023,20 +4023,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Look closely at the certificate and the stamps on its wall",
-     "why": "A certificate can be printed by anyone."
+     "why": "Anyone can print a certificate and hang it on the wall."
     },
     {
      "t": "Search for the number on the licensing office’s site",
      "ok": true,
-     "why": "The proof comes from outside the agency."
+     "why": "You get the proof from the licensing office, not from the agency."
     },
     {
      "t": "Ask two people who work at the agency",
-     "why": "They have a reason to say yes."
+     "why": "They work for the agency, so of course they’ll say yes."
     },
     {
      "t": "Count its followers on social media",
-     "why": "Followers can be bought, and they aren’t a license."
+     "why": "An agency can buy followers, and they don’t show that it has a license."
     }
    ]
   },
@@ -4048,20 +4048,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fair, because the law allows fees",
-     "why": "The law allows one month, not two."
+     "why": "The law only allows one month, and the agency wants two."
     },
     {
      "t": "It’s fine if the worker agrees in writing",
-     "why": "An agreement doesn’t usually lift a legal limit."
+     "why": "The limit is a law. An agreement usually can’t change it."
     },
     {
      "t": "It goes over the limit, and the worker can report it",
      "ok": true,
-     "why": "And even the legal month isn’t what the ILO calls fair."
+     "why": "The agency asks for more than the law allows. The ILO wouldn’t even call one month fair."
     },
     {
      "t": "Only the police may ask the agency for a receipt",
-     "why": "Anyone who pays can ask for one."
+     "why": "Anyone who pays can ask for a receipt."
     }
    ]
   },
@@ -4073,20 +4073,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Is the safe modern, strong and always locked at night?",
-     "why": "A good safe can still keep the owner out."
+     "why": "Even a very good safe can keep the owner away from the passport."
     },
     {
      "t": "Do the boss’s other workers complain about it?",
-     "why": "They may be afraid to say so."
+     "why": "Maybe the other workers are afraid to say anything."
     },
     {
      "t": "Did the worker once say that it was okay?",
-     "why": "People often agree because they feel they have to."
+     "why": "People often say yes because they feel that they have to."
     },
     {
      "t": "Can the worker get it at any time, without asking?",
      "ok": true,
-     "why": "Free access is what the ILO looks at."
+     "why": "The ILO looks at whether workers can get their papers freely."
     }
    ]
   },
@@ -4098,20 +4098,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How high its wages are on average",
-     "why": "Wages and prices are two different things."
+     "why": "The price level is about prices. Wages are something else."
     },
     {
      "t": "How much tax you’ll have to pay there",
-     "why": "That’s in the tax rules."
+     "why": "You’ll find that in the tax rules of the country."
     },
     {
      "t": "How expensive it is, compared with another country",
      "ok": true,
-     "why": "It helps you to see what your money buys there."
+     "why": "The price level helps you to see what your money can buy there."
     },
     {
      "t": "How fast its currency changes from one day to the next",
-     "why": "That’s the movement of the exchange rate."
+     "why": "The exchange rate shows you that, not the price level."
     }
    ]
   },
@@ -4124,19 +4124,19 @@ ICA.addUnit({
     {
      "t": "A trial time at the start of a job",
      "ok": true,
-     "why": "The contract can often end more quickly during it."
+     "why": "In this time, the contract can often end more quickly."
     },
     {
      "t": "A punishment for being late",
-     "why": "The word can mean something like that in court, but not here."
+     "why": "In court, “probation” can mean something like that, but not in a job."
     },
     {
      "t": "The weeks before the permit arrives",
-     "why": "That’s waiting time. The job hasn’t started."
+     "why": "The job hasn’t started yet, so you’re only waiting."
     },
     {
      "t": "The last month before a contract ends",
-     "why": "That may be the notice period."
+     "why": "The last month may be the notice period."
     }
    ]
   },
@@ -4148,20 +4148,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1,600 units",
-     "why": "You left out the tax."
+     "why": "You forgot the tax."
     },
     {
      "t": "1,300 units",
      "ok": true,
-     "why": "2,000 − 300 − 400 = 1,300."
+     "why": "First find the tax: 15% of 2,000 is 300. Then 2,000 − 300 − 400 = 1,300."
     },
     {
      "t": "1,700 units",
-     "why": "You left out the room."
+     "why": "You forgot the room."
     },
     {
      "t": "1,360 units",
-     "why": "The tax is 15% of the whole 2,000, not of 1,600."
+     "why": "You took away the room first. The tax is 15% of the whole 2,000, not of 1,600."
     }
    ]
   },
@@ -4173,20 +4173,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Is it a nice house?”",
-     "why": "Everyone will say yes."
+     "why": "Everyone will say yes to this question, so you won’t learn much."
     },
     {
      "t": "“Do other workers like it there?”",
-     "why": "Interesting, but it isn’t a price or an address."
+     "why": "The answer may be interesting, but you still won’t know the price or the address."
     },
     {
      "t": "“Could you arrange something for me too?”",
-     "why": "You’d get another promise without details."
+     "why": "They’d say yes, but you still wouldn’t have any details."
     },
     {
      "t": "“What’s the address, the price and the number of people?”",
      "ok": true,
-     "why": "Three facts that you can check and compare."
+     "why": "You’ll get three facts that you can check and compare."
     }
    ]
   },
@@ -4198,20 +4198,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A is better in every way, because 1,500 is more",
-     "why": "It’s only better per month, before you look at prices and time."
+     "why": "A only leaves more money per month. You also have to look at the prices and the hours."
     },
     {
      "t": "B can’t be compared, because its prices are different",
-     "why": "You can compare. You only need a few prices."
+     "why": "You can compare them if you know a few prices."
     },
     {
      "t": "B pays more an hour, and its money may buy more",
      "ok": true,
-     "why": "1,400 ÷ 160 = 8.75 against about 7.14, and prices are lower."
+     "why": "B brings 1,400 ÷ 160 = 8.75 an hour, and A only about 7.14. Prices are lower in B’s town too."
     },
     {
      "t": "Both are the same after tax",
-     "why": "Nothing in the numbers says so."
+     "why": "The numbers after tax are different: 1,500 and 1,400."
     }
    ]
   },
@@ -4224,19 +4224,19 @@ ICA.addUnit({
     {
      "t": "“I’ll resign as soon as the permit arrives.”",
      "ok": true,
-     "why": "It’s friendly and clear, and it keeps your income safe."
+     "why": "The answer is friendly and clear, and you keep your income until the permit is there."
     },
     {
      "t": "“I’ll resign today, because we have a contract.”",
-     "why": "If the permit is refused, both jobs could be gone."
+     "why": "If the state refuses the permit, you could lose both jobs."
     },
     {
      "t": "“I’ll come as a tourist and start next week.”",
-     "why": "Working with a visitor’s permit can break the law."
+     "why": "If you work with a visitor’s permit, you may be breaking the law."
     },
     {
      "t": "“I don’t want the job anymore.”",
-     "why": "The question is a little early, but the job may be good."
+     "why": "The employer is asking a little too early, but the job may still be good."
     }
    ]
   },
@@ -4248,20 +4248,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The offer is false",
-     "why": "A missing line isn’t proof of a scam."
+     "why": "A missing line doesn’t prove that the offer is a scam."
     },
     {
      "t": "Something is missing or vague",
      "ok": true,
-     "why": "It becomes a question for the employer."
+     "why": "You turn it into a question for the employer."
     },
     {
      "t": "You should pay and then ask for the money back",
-     "why": "You never pay for the job."
+     "why": "You should never pay to get a job."
     },
     {
      "t": "The employer must ask the state",
-     "why": "The mark is for your own questions."
+     "why": "“Ask” is a note for you. It marks a question that you should ask."
     }
    ]
   },
@@ -4273,20 +4273,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“We can’t offer housing.”",
-     "why": "It’s clear. You’ll need to find a room."
+     "why": "The sentence is clear. You’ll just have to find a room yourself."
     },
     {
      "t": "“Please answer within three weeks.”",
-     "why": "Three weeks leave time to read and ask."
+     "why": "In three weeks, you have enough time to read and ask."
     },
     {
      "t": "“The pay is before tax.”",
-     "why": "That’s a helpful detail."
+     "why": "It helps you to know this, because now you can calculate."
     },
     {
      "t": "“Our office keeps your passport.”",
      "ok": true,
-     "why": "A kept passport takes away your freedom to leave."
+     "why": "Without your passport, you aren’t free to leave."
     }
    ]
   },
@@ -4299,19 +4299,19 @@ ICA.addUnit({
     {
      "t": "Pause, and check it from outside before anything else",
      "ok": true,
-     "why": "One stop is enough, however good the rest looks."
+     "why": "One stop is enough, even if everything else looks great."
     },
     {
      "t": "Accept, because seven is much more than one",
-     "why": "The points aren’t votes. A stop is a red light."
+     "why": "Don’t count the points like votes. One stop means that you should wait."
     },
     {
      "t": "Pay the 100, because it’s small next to the wage",
-     "why": "The first payment is often small. The next one won’t be."
+     "why": "The first payment is often small, but the next one won’t be."
     },
     {
      "t": "Ask them to take the 100 from the first wage",
-     "why": "It’s the same fee, only later."
+     "why": "You’d still pay the same fee, only later."
     }
    ]
   },
@@ -4323,11 +4323,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Visitor visas are always more expensive",
-     "why": "The price isn’t the problem."
+     "why": "The price of the visa isn’t the problem."
     },
     {
      "t": "The employer will have to pay twice",
-     "why": "That would be the employer’s worry."
+     "why": "If the employer had to pay twice, that wouldn’t be your problem."
     },
     {
      "t": "Working on it may be against the law, and you carry the risk",
@@ -4336,7 +4336,7 @@ ICA.addUnit({
     },
     {
      "t": "You’d have to leave your luggage at home",
-     "why": "That has nothing to do with a visa."
+     "why": "A visa has nothing to do with your luggage."
     }
    ]
   },
@@ -4348,20 +4348,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Take offer 2, because hotels sometimes use private accounts",
-     "why": "Perhaps, but you haven’t checked it."
+     "why": "Maybe some hotels do, but you haven’t checked this one."
     },
     {
      "t": "Ask the sender of offer 2 to prove that it’s real",
-     "why": "A false sender will send you false proof."
+     "why": "If the sender is false, you’ll only get false proof."
     },
     {
      "t": "Answer both, and see who writes back first",
-     "why": "A cheat often answers very fast."
+     "why": "A fast answer proves nothing. People who cheat often answer very fast."
     },
     {
      "t": "Call the hotel and ask about both offers",
      "ok": true,
-     "why": "One outside source can settle both questions."
+     "why": "The hotel knows whether each offer is real, so one call answers both questions."
     }
    ]
   },
@@ -4373,20 +4373,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Delete it. Honest employers know all the rules.”",
-     "why": "Small employers often don’t know them, and say so."
+     "why": "Small employers often don’t know the rules, and this one says so openly."
     },
     {
      "t": "“Go there now, start working, and sort out the papers later.”",
-     "why": "Work without a permit puts your friend at risk."
+     "why": "Without a permit, your friend could get into trouble."
     },
     {
      "t": "“Send them the immigration office’s page, and see.”",
      "ok": true,
-     "why": "It costs nothing, and it may open the door. Don’t resign for it yet."
+     "why": "The message costs nothing, and maybe the farm can get approval. Your friend shouldn’t resign yet."
     },
     {
      "t": "“Offer to pay for their approval yourself.”",
-     "why": "That’s the employer’s cost."
+     "why": "The employer should pay for this, not your friend."
     }
    ]
   }

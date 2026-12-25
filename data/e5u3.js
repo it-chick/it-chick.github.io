@@ -85,34 +85,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u3-l1-x1", type:"sort", q:"Where does the main stress fall in each word? Sort them. (GA and SSBE are the same here.)", buckets:["First syllable","Second syllable"], items:[
-      {t:"table", b:0, why:"A two-syllable noun, with the force on the first syllable: /ˈteɪbəl/."},
-      {t:"begin", b:1, why:"A two-syllable verb, with the force on the second: /bɪˈgɪn/."},
-      {t:"garden", b:0, why:"A two-syllable noun again: /ˈgɑrdən/ in GA, /ˈgɑːdən/ in SSBE."},
-      {t:"hotel", b:1, why:"An exception to the noun pattern. It is /hoʊˈtɛl/ in GA and /həʊˈtel/ in SSBE."},
-      {t:"decide", b:1, why:"A verb, with force on the second syllable: /dɪˈsaɪd/."},
-      {t:"answer", b:0, why:"A verb that keeps first-syllable stress: /ˈænsɚ/ in GA. It is one of the exceptions."}
+      {t:"table", b:0, why:"*Table* is a noun with two syllables, and the first one is stronger: /ˈteɪbəl/."},
+      {t:"begin", b:1, why:"*Begin* is a verb with two syllables, and the second one is stronger: /bɪˈgɪn/."},
+      {t:"garden", b:0, why:"*Garden* is another two-syllable noun. It’s /ˈgɑrdən/ in GA and /ˈgɑːdən/ in SSBE."},
+      {t:"hotel", b:1, why:"*Hotel* is a noun, but it doesn’t follow the noun pattern. It’s /hoʊˈtɛl/ in GA and /həʊˈtel/ in SSBE."},
+      {t:"decide", b:1, why:"*Decide* is a verb, and its second syllable is stronger: /dɪˈsaɪd/."},
+      {t:"answer", b:0, why:"*Answer* can be a verb, but it still has its stress on the first syllable: /ˈænsɚ/ in GA. It’s one of the exceptions."}
     ]},
-    {id:"e5u3-l1-x2", type:"ipa", q:"Transcribe the **verb** *record* (“We will record the song”) in GA. Mark the stress.", hearAfter:"e5u3-l1-a2", answer:["rɪˈkɔrd","rəˈkɔrd"], stress:true, why:"The verb has its stress on the second syllable, so the mark ˈ goes before *kɔrd*. The first syllable is weak and uses /ɪ/ or /ə/.", wrongs:[{v:"ˈrɛkɚd", why:"That is the **noun**, with the stress on the first syllable."},{v:"ˈrɛkərd", why:"That is the **noun**, with the stress on the first syllable."},{v:"rɪkɔrd", why:"The sounds are right, but there is no stress mark. This exercise tests stress, so add ˈ before the stressed syllable."}]},
-    {id:"e5u3-l1-x3", type:"ipa", q:"Transcribe the **noun** *permit* (“You need a permit”) in GA. Mark the stress.", answer:["ˈpɝmɪt","ˈpɜrmɪt","ˈpərmɪt"], stress:true, why:"The noun is stressed on the first syllable. GA has the “r-colored” vowel /ɝ/ in *per*. The second syllable is weak: /mɪt/.", wrongs:[{v:"pɚˈmɪt", why:"That is the **verb** *permit*. It is stressed on the second syllable and has a weak first vowel."}]},
+    {id:"e5u3-l1-x2", type:"ipa", q:"Transcribe the **verb** *record* (“We will record the song”) in GA. Mark the stress.", hearAfter:"e5u3-l1-a2", answer:["rɪˈkɔrd","rəˈkɔrd"], stress:true, why:"The verb has its stress on the second syllable, so the mark ˈ goes before *kɔrd*. The first syllable is weak and uses /ɪ/ or /ə/.", wrongs:[{v:"ˈrɛkɚd", why:"You wrote the **noun**, which has its stress on the first syllable."},{v:"ˈrɛkərd", why:"You wrote the **noun**, which has its stress on the first syllable."},{v:"rɪkɔrd", why:"Your sounds are right, but there’s no stress mark. This exercise tests stress, so add ˈ before the stressed syllable."}]},
+    {id:"e5u3-l1-x3", type:"ipa", q:"Transcribe the **noun** *permit* (“You need a permit”) in GA. Mark the stress.", answer:["ˈpɝmɪt","ˈpɜrmɪt","ˈpərmɪt"], stress:true, why:"The noun is stressed on the first syllable. GA has the “r-colored” vowel /ɝ/ in *per*. The second syllable is weak: /mɪt/.", wrongs:[{v:"pɚˈmɪt", why:"You wrote the **verb** *permit*. It’s stressed on the second syllable and has a weak first vowel."}]},
     {id:"e5u3-l1-x4", type:"match", q:"Match each word to the pattern of its stress. Capital letters show the stressed syllable.", pairs:[
-      ["photograph","PHO-to-graph","The noun is stressed on the first syllable, with a lighter stress on the last."],
+      ["photograph","PHO-to-graph","The noun *photograph* is stressed on the first syllable, with a lighter stress on the last."],
       ["photography","pho-TO-gra-phy","The ending *-graphy* puts the stress on the syllable just before it, the second syllable. The first vowel becomes weak."],
       ["photographic","pho-to-GRAPH-ic","The ending *-ic* pulls the stress to the syllable just before it."],
       ["trainee","trai-NEE","The ending *-ee* is stressed itself."]
     ]},
     M("e5u3-l1-x5","Which one is a **compound** (a single thing), with the main stress on the first part?",2,[
-      ["a green house (a house painted green)","This is an adjective plus a noun, so the main stress is on *house*."],
-      ["a black bird (any bird that is black)","This is a phrase, an adjective plus a noun, so the main stress is on *bird*."],
-      ["a hot dog (the food: a sausage in a bun)","Right. As the name of a food, *hot dog* works as one thing, so the stress is on *hot*. A hot dog is not a dog."],
-      ["a hot dog (a dog that feels too warm)","Here *hot* is an ordinary adjective, so the main stress is on *dog*."]
+      ["a green house (a house painted green)","*Green* is an adjective that describes the noun *house*, so this is a phrase and the main stress is on *house*."],
+      ["a black bird (any bird that is black)","This phrase is an adjective plus a noun, so the main stress is on *bird*."],
+      ["a hot dog (the food: a sausage in a bun)","As the name of a food, *hot dog* works as one thing, so the stress is on *hot*. The food isn’t a dog at all."],
+      ["a hot dog (a dog that feels too warm)","Here *hot* is an ordinary adjective that describes the dog, so the main stress is on *dog*."]
     ]),
     {id:"e5u3-l1-x6", type:"spot", q:"Hana reads some sentences aloud, and a friend marks the stress. Tap each word whose stress is **in the wrong place** for the way it is used.", ask:"has the wrong stress", parts:[
-      "“Prices will ", {t:"ˈincrease", flag:true, why:"This is a verb (“prices will grow”), so it should be inˈcrease, with the stress on the second syllable."}, " in May. The ", {t:"ˈincrease", flag:false, why:"This is a noun (“a rise”), so ˈincrease, with first-syllable stress, is correct."}, " will be small. Please ", {t:"reˈcord", flag:false, why:"A verb, so the stress on the second syllable is correct."}, " the number, and keep a ", {t:"reˈcord", flag:true, why:"This is a noun (“a record,” after *a*), so it should be ˈrecord, with the stress on the first syllable."}, " in the notebook.”"
+      "“Prices will ", {t:"ˈincrease", flag:true, why:"In this sentence, the word is a verb (“prices will grow”). It should be inˈcrease, with the stress on the second syllable."}, " in May. The ", {t:"ˈincrease", flag:false, why:"In this sentence, the word is a noun (“a rise”), so ˈincrease with the stress on the first syllable is correct."}, " will be small. Please ", {t:"reˈcord", flag:false, why:"In this sentence, the word is a verb, so it’s correct to stress the second syllable."}, " the number, and keep a ", {t:"reˈcord", flag:true, why:"In this sentence, the word is a noun (“a record,” after *a*). It should be ˈrecord, with the stress on the first syllable."}, " in the notebook.”"
     ]},
     {id:"e5u3-l1-x7", type:"explain", q:"Mariya, who studies English interpreting, says: “I say *record* the same way for the noun and the verb. In my head, it is just one word with one stress. Does it matter?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Think about what a listener hears, and about the vowels.", model:"It does matter, because English uses stress to show the difference between the noun and the verb. The noun is stressed on the first syllable (REcord) and the verb on the second (reCORD), and the vowels change too: the unstressed part becomes weak. If Mariya uses one stress for both, a listener may need extra time to decide which word she means. I would suggest that she learn the pair as two words, and check each with the stress mark in a dictionary, for example GA /ˈrɛkɚd/ and /rɪˈkɔrd/.", points:["Says that the noun and verb have different stress (first vs second syllable)", "Mentions that the vowels also change, with a weak vowel in the unstressed syllable", "Explains the effect on the listener", "Suggests a practical step, such as checking the dictionary stress mark"]},
     {id:"e5u3-l1-x8", type:"number", q:"How many **syllables** does the word *electricity* have? (Count the beats you say, not the letters.)", answer:5, tol:0, unit:"syllables", why:"e-lec-tric-i-ty is five syllables: /ɪ·lɛk·ˈtrɪ·sə·ti/. The main stress falls on *tris*, the syllable just before *-ity*.", wrongs:[
-      {v:7, tol:0, why:"Seven is the count if you add a vowel after each consonant, as Japanese does (*e-re-ku-to-ri-shi-ti*). English has fewer syllables because it does not add vowels after consonants."},
-      {v:4, tol:0, why:"That misses one beat. Say it slowly: e-lec-TRI-ci-ty. There are five."}
+      {v:7, tol:0, why:"You get seven if you add a vowel after each consonant, as Japanese does (*e-re-ku-to-ri-shi-ti*). English doesn’t add these vowels, so the word has fewer syllables."},
+      {v:4, tol:0, why:"You missed one beat. Say it slowly: e-lec-TRI-ci-ty. There are five."}
     ], hint2:"Tap your finger once for each beat: e-lec-TRIS-i-ty."}
    ],
    apply:{
@@ -205,45 +205,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u3-l2-x1", type:"sort", q:"Is each word usually a **content word** (stressed) or a **function word** (weak) in a normal sentence?", buckets:["Content word (stressed)","Function word (weak)"], items:[
-      {t:"ticket", b:0, why:"A noun carries meaning, so it is stressed."},
-      {t:"the", b:1, why:"An article. It does grammar work and is normally very weak."},
-      {t:"finish", b:0, why:"A main verb. It carries meaning, so it is stressed."},
-      {t:"of", b:1, why:"A preposition. Weak in normal speech (see Lesson 3)."},
-      {t:"never", b:0, why:"A negative adverb. It changes the meaning, so speakers stress it."},
-      {t:"can", b:1, why:"An auxiliary verb before a main verb. It is weak, as in “I can swim.”"},
-      {t:"where", b:0, why:"A question word carries the point of the question, so it is stressed."},
-      {t:"them", b:1, why:"A pronoun. Normally weak, unless the speaker wants to contrast it with someone else."}
+      {t:"ticket", b:0, why:"*Ticket* is a noun. Nouns carry meaning, so they’re stressed."},
+      {t:"the", b:1, why:"*The* is an article. It’s there for the grammar, and it’s normally very weak."},
+      {t:"finish", b:0, why:"*Finish* is a main verb. It carries meaning, so it’s stressed."},
+      {t:"of", b:1, why:"*Of* is a preposition, and it’s weak in normal speech (see Lesson 3)."},
+      {t:"never", b:0, why:"*Never* is a negative adverb. It changes the meaning of the sentence, so speakers stress it."},
+      {t:"can", b:1, why:"*Can* is an auxiliary verb that comes before a main verb. It’s weak, as in “I can swim.”"},
+      {t:"where", b:0, why:"*Where* is a question word. It tells the listener what you want to know, so it’s stressed."},
+      {t:"them", b:1, why:"*Them* is a pronoun. It’s normally weak, unless the speaker wants to contrast these people with someone else."}
     ]},
     {id:"e5u3-l2-x2", type:"spot", q:"Tap the words that carry stress when you say this sentence in a **normal, neutral** way: “Hana wants to buy a ticket to the island.”", ask:"carries stress", parts:[
-      {t:"Hana", flag:true, why:"A name (a noun) carries meaning. It is stressed."}, " ", {t:"wants", flag:true, why:"A main verb, stressed."}, " ", {t:"to", flag:false, why:"A weak function word."}, " ", {t:"buy", flag:true, why:"A main verb, stressed."}, " ", {t:"a", flag:false, why:"An article. Weak in normal speech."}, " ", {t:"ticket", flag:true, why:"A noun, stressed."}, " ", {t:"to", flag:false, why:"A preposition. Weak."}, " ", {t:"the", flag:false, why:"An article, weak."}, " ", {t:"island", flag:true, why:"The last content word. It takes the strongest stress."}
+      {t:"Hana", flag:true, why:"*Hana* is a name, so it’s a noun. It carries meaning and is stressed."}, " ", {t:"wants", flag:true, why:"*Wants* is a main verb, so it’s stressed."}, " ", {t:"to", flag:false, why:"This *to* is a function word, so it’s weak."}, " ", {t:"buy", flag:true, why:"*Buy* is a main verb, so it’s stressed."}, " ", {t:"a", flag:false, why:"*A* is an article, and articles are weak in normal speech."}, " ", {t:"ticket", flag:true, why:"*Ticket* is a noun, so it’s stressed."}, " ", {t:"to", flag:false, why:"This *to* is a preposition, so it’s weak."}, " ", {t:"the", flag:false, why:"*The* is an article, so it’s weak."}, " ", {t:"island", flag:true, why:"*Island* is the last content word, so it gets the strongest stress."}
     ]},
     {id:"e5u3-l2-x3", type:"number", q:"How many **stressed beats** are there in this sentence, said in a neutral way? “The teacher wants the students to finish the report.”", answer:5, tol:0, unit:"beats", why:"The content words are *teacher, wants, students, finish, report*. Each has one main stress, so there are five beats: The TEAcher WANTS the STUdents to FINish the rePORT.", wrongs:[
-      {v:13, tol:0, why:"Thirteen is the number of syllables. Rhythm counts stressed beats, not syllables."},
-      {v:9, tol:0, why:"Nine is the number of words. Function words (the, the, to, the) are weak, so they do not make beats."}
+      {v:13, tol:0, why:"You counted the syllables, and there are thirteen. For the rhythm, count only the stressed beats."},
+      {v:9, tol:0, why:"You counted all nine words. Function words (the, the, to, the) are weak, so they don’t make beats."}
     ], hint2:"Underline the nouns, main verbs, adjectives and adverbs first."},
     {id:"e5u3-l2-x4", type:"match", q:"The question sets up the answer. Match each question to the answer with the stress in the right place.", pairs:[
-      ["Who bought the car?","SHE bought the car.","The new information is *who*, so the stress goes on the person."],
-      ["Did she borrow the car?","She BOUGHT the car.","The new information is the action, so the verb carries the stress."],
-      ["What did she buy?","She bought a CAR.","The new information is *what*, so the stress goes on the noun."]
+      ["Who bought the car?","SHE bought the car.","The question asks *who*, so the person is the new information and gets the stress."],
+      ["Did she borrow the car?","She BOUGHT the car.","The question is about the action, so the verb is the new information and gets the stress."],
+      ["What did she buy?","She bought a CAR.","The question asks *what*, so the noun is the new information and gets the stress."]
     ]},
     M("e5u3-l2-x5","English is often called stress-timed, and some languages, such as Japanese or Spanish, are called mora- or syllable-timed. Which statement about these labels is **fair and accurate**?",1,[
-      ["English is stress-timed and Japanese is mora-timed, and measurements prove this exactly.","Too strong. The terms describe tendencies, and measurements show gaps are not perfectly equal in any language."],
-      ["They are useful tendencies, but researchers debate how well the labels fit real speech.","Right. They are useful descriptions of what listeners hear, and they are good for teaching, but they are not exact laws."],
-      ["Japanese has no rhythm of its own, while English has a strong beat.","Every language has rhythm. Japanese rhythm is built on the mora."],
-      ["Stress timing only appears in written English, not in speech.","Timing is about speech, not writing."]
+      ["English is stress-timed and Japanese is mora-timed, and measurements prove this exactly.","This claim is too strong. The terms describe tendencies, and measurements show that the gaps aren’t perfectly equal in any language."],
+      ["They are useful tendencies, but researchers debate how well the labels fit real speech.","The labels describe what listeners hear, and they’re good for teaching. They aren’t exact laws, though."],
+      ["Japanese has no rhythm of its own, while English has a strong beat.","Every language has rhythm. The rhythm of Japanese is built on the mora."],
+      ["Stress timing only appears in written English, not in speech.","Timing describes how people speak, so it doesn’t apply to writing."]
     ]),
     M("e5u3-l2-x6","Which word is stressed most strongly in the answer? Q: “Did you say you bought three tickets?” A: “No, I bought two tickets.”",0,[
-      ["two","Right. *Two* is the word that corrects the other speaker. It carries contrastive stress."],
-      ["bought","The verb is not in question. Both speakers agree that tickets were bought."],
-      ["I","The speaker is not in question either."],
-      ["tickets","This word was already mentioned (given), so it is not stressed in the answer."]
+      ["two","*Two* corrects what the other speaker said, so it gets the strongest stress. We call this contrastive stress."],
+      ["bought","Both speakers agree that the tickets were bought, so the verb doesn’t need the strongest stress."],
+      ["I","Both speakers already know who bought the tickets, so *I* doesn’t need the strongest stress."],
+      ["tickets","The question already mentioned *tickets*, so the word is given information and isn’t stressed in the answer."]
     ]),
     {id:"e5u3-l2-x7", type:"explain", q:"Toby, a master’s student in Japanese linguistics, taught English in the Japanese countryside for two years. He says: “My students read every word clearly, one by one, and then said they couldn’t follow natural English speech. Why does it sound so fast and ‘swallowed’?” (His students’ first language, Japanese, tends to give each beat about the same time.) Explain what is happening, and give one tip you would pass on.", size:"3–5 sentences", prompt:"I would say: …", hint:"Think about stressed and unstressed syllables, and about timing in English and Japanese.", model:"In English, only the content words get strong stress. The small function words are squeezed between the beats, and their vowels become weak. Japanese tends to give each mora about the same time, so the students expect every word to be clear and equal. When they hear English, the weak words seem to disappear, and the speech seems fast even when the speed is normal. A tip: tap a steady beat and say sentences so that only the content words land on the beat. The small words must fit between the taps.", points:["Says that only content words are stressed and function words are squeezed", "Mentions weak vowels or reduced small words", "Links the problem to the different timing habits of the two languages, as tendencies", "Gives a practical tip such as tapping the beat or shadowing"]},
     {id:"e5u3-l2-x8", type:"order", q:"A teacher explains how to find the sentence stress. Put the steps in a sensible order.", items:[
-      {t:"Say what question the sentence answers.", why:"First find out what the listener wants to know. The answer to that question is the new information."},
-      {t:"Find the new information in the answer.", why:"Next, find the part of the sentence that is new. That is the part the listener needs."},
-      {t:"Give the strongest stress to that word.", why:"Then put the main force there: on the content word that carries the new information."},
-      {t:"Say the other content words with lighter stress, and squeeze the function words.", why:"Last, keep the rest of the rhythm: other content words are clear and function words are weak."}
+      {t:"Say what question the sentence answers.", why:"First, find out what the listener wants to know. The answer to that question is the new information."},
+      {t:"Find the new information in the answer.", why:"Next, look for the part of the sentence that is new. The listener needs to hear this part clearly."},
+      {t:"Give the strongest stress to that word.", why:"Then put the most force on the content word that carries the new information."},
+      {t:"Say the other content words with lighter stress, and squeeze the function words.", why:"At the end, take care of the rest of the rhythm. Other content words are clear, and function words are weak."}
     ]}
    ],
    apply:{
@@ -329,38 +329,38 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u3-l3-x1", type:"ipa", q:"Transcribe the word *can* as it sounds in “I can swim” (GA). Use the weak form.", answer:["kən","kɪn"], why:"Before a verb, *can* is a function word and not stressed, so its vowel becomes schwa: /kən/.", wrongs:[{v:"kæn", why:"That is the strong form, used for emphasis (“Yes, I CAN”) or at the end of a sentence."},{v:"kænt", why:"That is *can’t*, a different word with the full vowel and a /t/."}]},
-    {id:"e5u3-l3-x2", type:"ipa", q:"Transcribe the word *for* as it sounds in “a gift for her” (GA). Use the weak form.", answer:["fɚ","fər"], why:"The weak form of *for* in GA is /fɚ/, with the r-colored schwa. The strong form /fɔr/ is used mainly at the end of a clause, for emphasis, or when the word is said alone.", wrongs:[{v:"fɔr", why:"That is the strong form. Here *for* is followed by *her*, so it is weak."},{v:"fə", why:"This is the SSBE weak form. In GA the r-color stays: /fɚ/."}]},
-    {id:"e5u3-l3-x3", type:"ipa", q:"Transcribe “a cup of tea” in GA, with the stress marks. Use the weak forms of *a* and *of*.", answer:["ə ˈkʌp əv ˈti","ə ˈkʌp əv ˈtiː"], stress:true, why:"Two content words get stress: *cup* and *tea*. The small words *a* and *of* are weak: /ə/ and /əv/. That gives /ə ˈkʌp əv ˈti/.", wrongs:[{v:"eɪ ˈkʌp ɑv ˈti", why:"These are strong forms. In normal speech *a* is /ə/ and *of* is /əv/."},{v:"ə kʌp əv ti", why:"The sounds are right, but the stress marks are missing. This exercise tests where the stress goes. Add ˈ before *kʌp* and *ti*."}]},
+    {id:"e5u3-l3-x1", type:"ipa", q:"Transcribe the word *can* as it sounds in “I can swim” (GA). Use the weak form.", answer:["kən","kɪn"], why:"Before a verb, *can* is a function word and not stressed, so its vowel becomes schwa: /kən/.", wrongs:[{v:"kæn", why:"You wrote the strong form. Speakers use it for emphasis (“Yes, I CAN”) or at the end of a sentence."},{v:"kænt", why:"You wrote *can’t*. That’s a different word, with the full vowel and a /t/."}]},
+    {id:"e5u3-l3-x2", type:"ipa", q:"Transcribe the word *for* as it sounds in “a gift for her” (GA). Use the weak form.", answer:["fɚ","fər"], why:"The weak form of *for* in GA is /fɚ/, with the r-colored schwa. The strong form /fɔr/ is used mainly at the end of a clause, for emphasis, or when the word is said alone.", wrongs:[{v:"fɔr", why:"You wrote the strong form. In this phrase, *for* is followed by *her*, so it’s weak."},{v:"fə", why:"You wrote the SSBE weak form. In GA the r-color stays: /fɚ/."}]},
+    {id:"e5u3-l3-x3", type:"ipa", q:"Transcribe “a cup of tea” in GA, with the stress marks. Use the weak forms of *a* and *of*.", answer:["ə ˈkʌp əv ˈti","ə ˈkʌp əv ˈtiː"], stress:true, why:"Two content words get stress: *cup* and *tea*. The small words *a* and *of* are weak: /ə/ and /əv/. That gives /ə ˈkʌp əv ˈti/.", wrongs:[{v:"eɪ ˈkʌp ɑv ˈti", why:"You used the strong forms. In normal speech *a* is /ə/ and *of* is /əv/."},{v:"ə kʌp əv ti", why:"Your sounds are right, but the stress marks are missing. This exercise tests where the stress goes, so add ˈ before *kʌp* and *ti*."}]},
     {id:"e5u3-l3-x4", type:"sort", q:"In each sentence, is the word in bold normally said in its **weak form** or its **strong form**?", buckets:["Weak form (with /ə/ or /ɚ/)","Strong form (full vowel)"], items:[
-      {t:"I **can** swim.", b:0, why:"*Can* before a verb is a normal function word. It is weak: /kən/."},
+      {t:"I **can** swim.", b:0, why:"*Can* comes before a verb here, so it’s a normal function word. It’s weak: /kən/."},
       {t:"Yes, I **can**.", b:1, why:"*Can* is the last word and carries the answer, so it takes the full vowel /kæn/."},
       {t:"What are you looking **for**?", b:1, why:"At the end of the sentence, *for* is strong: /fɔr/."},
-      {t:"A present **for** her.", b:0, why:"*For* is followed by a noun. It is weak: /fɚ/ in GA."},
+      {t:"A present **for** her.", b:0, why:"*For* has another word after it here, so it’s weak: /fɚ/ in GA."},
       {t:"Where are you **from**?", b:1, why:"*From* ends the question, so it keeps its full vowel."},
       {t:"A letter **from** home.", b:0, why:"A word follows *from*, so it is weak: /frəm/."}
     ]},
     M("e5u3-l3-x5","You hear a speaker say /aɪ kən ˈkʌm/ and a second speaker say /aɪ ˈkænt ˈkʌm/. Which statement is correct?",3,[
-      ["Both mean “I can come,” with two different accents.","They are different words. The second has /t/ and a full vowel, so it is *can’t*."],
+      ["Both mean “I can come,” with two different accents.","The two speakers say different words. The second one has a /t/ and a full vowel, so it’s *can’t*."],
       ["The first means “I can’t come.”","/kən/ is the weak form of *can*. The negative has a full vowel and a /t/."],
-      ["The second is a faster way to say “I can come.”","The full vowel and /t/ make it *can’t*, and it is stressed."],
-      ["The first is *can*, and the second is *can’t*.","Right. The positive uses weak /kən/. The negative keeps its full vowel (/kænt/ in GA) and carries stress."]
+      ["The second is a faster way to say “I can come.”","The second speaker uses a full, stressed vowel and a /t/, so the word is *can’t*."],
+      ["The first is *can*, and the second is *can’t*.","Positive *can* has the weak form /kən/ here. The negative keeps its full vowel (/kænt/ in GA) and is stressed."]
     ]),
     {id:"e5u3-l3-x6", type:"spot", q:"Kaito, a first-year undergraduate in information engineering, is reading a sentence aloud as slowly as he can. He says every word in its strong form. Tap the words that a fluent speaker would **normally say in a weak form**.", ask:"are normally weak", parts:[
-      "“I want ", {t:"to", flag:true, why:"A function word. Normally /tə/."}, " go ", {t:"for", flag:true, why:"A function word followed by a noun. Normally /fɚ/ in GA."}, " a ", {t:"walk", flag:false, why:"A noun. It carries stress."}, " ", {t:"from", flag:true, why:"A function word followed by a noun. Normally /frəm/."}, " the ", {t:"station", flag:false, why:"A noun, stressed."}, ".”"
+      "“I want ", {t:"to", flag:true, why:"*To* is a function word. Fluent speakers normally say /tə/."}, " go ", {t:"for", flag:true, why:"*For* is a function word, and a noun follows it. In GA, speakers normally say /fɚ/."}, " a ", {t:"walk", flag:false, why:"*Walk* is a noun in this sentence, so it’s stressed."}, " ", {t:"from", flag:true, why:"*From* is a function word, and a noun follows it. Speakers normally say /frəm/."}, " the ", {t:"station", flag:false, why:"*Station* is a noun, so it’s stressed."}, ".”"
     ]},
     {id:"e5u3-l3-x7", type:"match", q:"Match each word to its common weak form in GA.", pairs:[
-      ["to","/tə/","The vowel /u/ becomes schwa before a consonant."],
-      ["of","/əv/","The vowel is reduced to schwa, but the /v/ stays."],
-      ["and","/ən/","The vowel is schwa, and the /d/ often drops."],
-      ["from","/frəm/","The vowel becomes schwa. The consonants stay."],
-      ["for","/fɚ/","GA keeps the r-color on a weak vowel."]
+      ["to","/tə/","Before a consonant, the vowel /u/ in *to* becomes schwa."],
+      ["of","/əv/","The vowel in *of* is reduced to schwa, but the /v/ stays."],
+      ["and","/ən/","The vowel in *and* becomes schwa, and the /d/ often drops."],
+      ["from","/frəm/","The vowel in *from* becomes schwa, and the consonants stay the same."],
+      ["for","/fɚ/","The vowel in *for* is weak, but GA keeps its r-color."]
     ]},
     M("e5u3-l3-x8","Which is the **best** advice for a learner who cannot hear the small words in fast speech?",0,[
-      ["Find the weak forms in a short clip’s transcript, then listen again.","Right. Seeing where the weak forms are, and hearing them again, trains the ear to expect them."],
-      ["Ask people to speak slowly and clearly every time.","Slow speech uses strong forms, so it does not train you to hear the weak forms of real speech."],
-      ["Ignore the small words. They are not important.","They carry grammar (tense, plural, negation). Missing /t/ in *can’t* changes the meaning."],
-      ["Say every word in its strong form, so that you are sure to be correct.","Strong forms are not wrong, but they make your rhythm stiff, and they do not help you to hear."]
+      ["Find the weak forms in a short clip’s transcript, then listen again.","When you see where the weak forms are and then hear them again, your ear learns to expect them."],
+      ["Ask people to speak slowly and clearly every time.","People use strong forms when they speak slowly, so slow speech doesn’t train you to hear the weak forms of real speech."],
+      ["Ignore the small words. They are not important.","The small words carry grammar, such as tense, plural and negation. If you miss the /t/ in *can’t*, you get the wrong meaning."],
+      ["Say every word in its strong form, so that you are sure to be correct.","Strong forms aren’t wrong, but using them everywhere makes your rhythm stiff. It also doesn’t help you to hear the small words."]
     ])
    ],
    apply:{
@@ -450,37 +450,37 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u3-l4-x1", type:"ipa", q:"Transcribe *water* in General American, the way it is said in everyday speech with a flap. You may write the flap [ɾ] or the dictionary /t/.", hearAfter:"e5u3-l4-a6", answer:["ˈwɔtɚ","ˈwɑtɚ","ˈwɔɾɚ","ˈwɑɾɚ","ˈwɔtər","ˈwɑtər","ˈwɔɾər","ˈwɑɾər"], why:"The /t/ comes after a vowel and before a weak vowel, so it is flapped: [ˈwɔɾɚ]. Many Americans say /ɑ/ instead of /ɔ/ in the first syllable, because of the cot–caught merger. Both are accepted.", wrongs:[{v:"ˈwɔːtə", why:"That is the SSBE pronunciation, with a long vowel, a clear /t/ and no r-color. GA has /ɚ/ at the end."}]},
-    {id:"e5u3-l4-x2", type:"ipa", q:"Transcribe *Did you?* as it sounds in fast, relaxed speech. The /d/ and /j/ join into one sound.", hearAfter:"e5u3-l4-a5", answer:["ˈdɪdʒu","ˈdɪdʒuː","ˈdɪdʒʊ","ˈdɪdʒə"], why:"The /d/ of *did* and the /j/ of *you* fuse into /dʒ/. The result is /ˈdɪdʒu/, with a weaker /ə/ in very fast speech.", wrongs:[{v:"dɪd ju", why:"That is the careful pronunciation, with two separate sounds. The fast pronunciation joins them into /dʒ/."}]},
+    {id:"e5u3-l4-x1", type:"ipa", q:"Transcribe *water* in General American, the way it is said in everyday speech with a flap. You may write the flap [ɾ] or the dictionary /t/.", hearAfter:"e5u3-l4-a6", answer:["ˈwɔtɚ","ˈwɑtɚ","ˈwɔɾɚ","ˈwɑɾɚ","ˈwɔtər","ˈwɑtər","ˈwɔɾər","ˈwɑɾər"], why:"The /t/ comes after a vowel and before a weak vowel, so it is flapped: [ˈwɔɾɚ]. Many Americans say /ɑ/ instead of /ɔ/ in the first syllable, because of the cot–caught merger. Both are accepted.", wrongs:[{v:"ˈwɔːtə", why:"You wrote the SSBE pronunciation, with a long vowel, a clear /t/ and no r-color. GA has /ɚ/ at the end."}]},
+    {id:"e5u3-l4-x2", type:"ipa", q:"Transcribe *Did you?* as it sounds in fast, relaxed speech. The /d/ and /j/ join into one sound.", hearAfter:"e5u3-l4-a5", answer:["ˈdɪdʒu","ˈdɪdʒuː","ˈdɪdʒʊ","ˈdɪdʒə"], why:"The /d/ of *did* and the /j/ of *you* fuse into /dʒ/. The result is /ˈdɪdʒu/, with a weaker /ə/ in very fast speech.", wrongs:[{v:"dɪd ju", why:"You wrote the careful pronunciation, with two separate sounds. In fast speech they join into /dʒ/."}]},
     {id:"e5u3-l4-x3", type:"sort", q:"Which connected-speech process explains each example?", buckets:["Linking","Elision (a sound drops)","Assimilation (a sound changes)","Flapping (GA)"], items:[
-      {t:"pick it up → pi-ki-tup", b:0, why:"The final /k/ and /t/ join the vowels that follow."},
-      {t:"next day → /nɛks deɪ/", b:1, why:"The /t/ in the middle of a consonant group is left out."},
-      {t:"ten pounds → /tɛm paʊndz/", b:2, why:"The /n/ takes the lip position of /p/, so it becomes /m/."},
-      {t:"city → [ˈsɪɾi]", b:3, why:"A /t/ after a vowel and before a weak vowel becomes a tap in GA."},
-      {t:"turn it off → tur-ni-toff", b:0, why:"Another consonant-to-vowel link."},
-      {t:"last night → /læs naɪt/", b:1, why:"The /t/ before /n/ drops."},
-      {t:"in case → /ɪŋ keɪs/", b:2, why:"The /n/ becomes /ŋ/ before /k/."},
-      {t:"better → [ˈbɛɾɚ]", b:3, why:"The same flap rule as in *water* and *city*."}
+      {t:"pick it up → pi-ki-tup", b:0, why:"The /k/ of *pick* and the /t/ of *it* join the vowels that follow them."},
+      {t:"next day → /nɛks deɪ/", b:1, why:"The /t/ of *next* is in the middle of a group of consonants, so speakers leave it out."},
+      {t:"ten pounds → /tɛm paʊndz/", b:2, why:"The lips are getting ready for the /p/ of *pounds*, so the /n/ of *ten* becomes /m/."},
+      {t:"city → [ˈsɪɾi]", b:3, why:"In GA, a /t/ after a vowel and before a weak vowel becomes a quick tap."},
+      {t:"turn it off → tur-ni-toff", b:0, why:"The consonants at the end of *turn* and *it* join the vowels that follow them."},
+      {t:"last night → /læs naɪt/", b:1, why:"The /t/ of *last* comes before /n/, and speakers drop it."},
+      {t:"in case → /ɪŋ keɪs/", b:2, why:"The /n/ of *in* comes before /k/, so it becomes /ŋ/."},
+      {t:"better → [ˈbɛɾɚ]", b:3, why:"The /t/ in *better* follows the same flap rule as in *water* and *city*."}
     ]},
     {id:"e5u3-l4-x4", type:"match", q:"Match each informal spelling to its full form.", pairs:[
-      ["gonna","going to (plus a verb)","The *to* is followed by a verb, so the two words can join."],
+      ["gonna","going to (plus a verb)","A verb comes after *to*, so *going* and *to* can join."],
       ["wanna","want to","*Want* and *to* join, and the /t/ sounds are often lost."],
       ["gotta","got to (must)","The two /t/ sounds join into one (a flap in GA), and *to* becomes /ə/."],
-      ["whaddaya","what do you","Three words are squeezed into one quick group with one stress."],
-      ["dunno","don’t know","The /t/ drops, and the vowel of *don’t* becomes schwa."]
+      ["whaddaya","what do you","In *whaddaya*, three words are squeezed into one quick group with one stress."],
+      ["dunno","don’t know","The /t/ of *don’t* drops, and its vowel becomes schwa."]
     ]},
     M("e5u3-l4-x5","Which sentence **cannot** be changed to use *gonna*?",2,[
-      ["I’m going to call you tonight.","Here *going to* shows the future and a verb follows, so *I’m gonna call you* is possible."],
-      ["It’s going to rain.","Again *going to* is followed by a verb (*rain*), so *It’s gonna rain* is possible."],
-      ["I’m going to the market.","Right. *Going* is the main verb of movement and *to* is a preposition. The sentence cannot become *I’m gonna the market*."],
-      ["We’re going to be late.","Here *going to* is followed by *be*, so *We’re gonna be late* is possible."]
+      ["I’m going to call you tonight.","Here *going to* shows the future and a verb follows it, so you can say *I’m gonna call you*."],
+      ["It’s going to rain.","A verb (*rain*) follows *going to*, so you can say *It’s gonna rain*."],
+      ["I’m going to the market.","*Going* is the main verb here and shows movement, and *to* is a preposition. You can’t say *I’m gonna the market*."],
+      ["We’re going to be late.","The verb *be* follows *going to*, so you can say *We’re gonna be late*."]
     ]),
-    {id:"e5u3-l4-x6", type:"number", q:"In everyday GA speech, how many **syllables** does the word *comfortable* have when it is said /ˈkʌmftɚbəl/?", answer:3, tol:0, unit:"syllables", why:"Say /ˈkʌmf·tɚ·bəl/: three syllables. The spelling suggests four (com-for-ta-ble), but one weak vowel is lost. (The *r* sound also moves after the /t/.) That is a type of elision.", wrongs:[
-      {v:4, tol:0, why:"Four is the number of syllables in the spelling, and in careful speech. In everyday speech, the weak syllable disappears."},
-      {v:5, tol:0, why:"Five is too many. Check each vowel that you actually say."}
+    {id:"e5u3-l4-x6", type:"number", q:"In everyday GA speech, how many **syllables** does the word *comfortable* have when it is said /ˈkʌmftɚbəl/?", answer:3, tol:0, unit:"syllables", why:"/ˈkʌmf·tɚ·bəl/ has three syllables. The spelling suggests four (com-for-ta-ble), but one weak vowel is lost. (The *r* sound also moves after the /t/.) Losing a sound like this is a type of elision.", wrongs:[
+      {v:4, tol:0, why:"The spelling has four syllables, and so does careful speech. In everyday speech, one weak syllable disappears."},
+      {v:5, tol:0, why:"You counted too many. Check each vowel that you actually say."}
     ], hint2:"Say the word as an American does and count the beats."},
     {id:"e5u3-l4-x7", type:"spot", q:"A teacher gives a short talk on flapping. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Flapping is common in everyday General American speech.", flag:false, why:"Accurate. It is one of the best-known features of GA."}, " ", {t:"A flap is a sign of lazy or poor speech.", flag:true, why:"Misleading. It is the normal pronunciation of most American speakers, including careful and educated ones, in the same way that linking is normal in every accent."}, " ", {t:"In *attack*, the /t/ is flapped as well.", flag:true, why:"Inaccurate. The /t/ starts a stressed syllable (/əˈtæk/), so it stays a clear /t/."}, " ", {t:"In GA, *latter* and *ladder* often sound the same.", flag:false, why:"Accurate. Both /t/ and /d/ become a flap after a vowel and before a weak vowel."}, " ", {t:"In dictionaries the word *water* is still written with /t/.", flag:false, why:"Accurate. Dictionaries use a broad transcription, so they show the sound as /t/, and learners are expected to know the flap rule."}
+      {t:"Flapping is common in everyday General American speech.", flag:false, why:"The sentence is accurate. Flapping is one of the best-known features of GA."}, " ", {t:"A flap is a sign of lazy or poor speech.", flag:true, why:"The claim is misleading. Most American speakers flap their /t/, including careful and educated ones. It’s as normal as linking, which every accent has."}, " ", {t:"In *attack*, the /t/ is flapped as well.", flag:true, why:"The claim is wrong. The /t/ in *attack* starts a stressed syllable (/əˈtæk/), so it stays a clear /t/."}, " ", {t:"In GA, *latter* and *ladder* often sound the same.", flag:false, why:"The sentence is accurate. Both /t/ and /d/ become a flap after a vowel and before a weak vowel."}, " ", {t:"In dictionaries the word *water* is still written with /t/.", flag:false, why:"The sentence is accurate. Dictionaries use a broad transcription, so they write /t/ and expect learners to know the flap rule."}
     ]},
     {id:"e5u3-l4-x8", type:"explain", q:"Tomás, who studies English, writes: “My teacher said never to say *gonna*. My friends say it all the time, and so do people in films. Who is right?” Explain what you would tell him.", size:"3–5 sentences", prompt:"I would say: …", hint:"Think about speech and writing, and about register.", model:"Both are right, because they are talking about different situations. *Gonna* is a normal, common way to say *going to* before a verb in relaxed speech, and it is used by educated speakers too. In careful writing, such as an essay or a formal email, the full form *going to* is the usual choice. So the teacher’s rule is really about register, not about correctness. Tomás can use *gonna* with friends, and *going to* when he wants to sound careful. He also needs to remember that *gonna* only replaces *going to* before a verb, not in *I’m going to the market*.", points:["Says that *gonna* is normal in relaxed speech", "Explains that formal writing prefers the full form (register)", "Avoids saying that either speaker is simply wrong", "Mentions the limit: only *going to* + verb, not the movement verb"]}
    ],
@@ -582,38 +582,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u3-l5-x1", type:"sort", q:"Does each sentence usually end with a **fall** ↘ or a **rise** ↗ in a neutral reading?", buckets:["Fall ↘","Rise ↗"], items:[
-      {t:"Is it ready?", b:1, why:"A yes/no question usually rises."},
-      {t:"Where do you live?", b:0, why:"A wh-question usually falls."},
-      {t:"I’m finished.", b:0, why:"A statement usually falls."},
-      {t:"Would you like some tea?", b:1, why:"A yes/no question again, so it rises."},
-      {t:"Sit down.", b:0, why:"A command usually falls."},
-      {t:"Is that your bag?", b:1, why:"A yes/no question, so it rises."}
+      {t:"Is it ready?", b:1, why:"“Is it ready?” is a yes/no question, and these usually rise."},
+      {t:"Where do you live?", b:0, why:"“Where do you live?” is a wh-question, and these usually fall."},
+      {t:"I’m finished.", b:0, why:"“I’m finished” is a statement, and statements usually fall."},
+      {t:"Would you like some tea?", b:1, why:"You can answer this question with yes or no, so it usually rises."},
+      {t:"Sit down.", b:0, why:"“Sit down” is a command, and commands usually fall."},
+      {t:"Is that your bag?", b:1, why:"“Is that your bag?” is a yes/no question, so it rises."}
     ]},
     M("e5u3-l5-x2","A speaker says “It’s cold, isn’t it?” with a **falling** tune on *isn’t it*. What does this mean?",1,[
-      ["She does not know whether it is cold, and wants to find out.","That is the rising tag. A falling tag does not ask for information."],
-      ["She believes it is cold and expects the listener to agree.","Right. A falling tune on the tag shows that the speaker is sure, and just invites the listener to agree."],
-      ["She is angry.","The tune alone does not show anger. Other clues, such as words and voice quality, would do that."],
-      ["She is asking a wh-question.","A tag question is not a wh-question, and a fall is not a sign of wh-questions here."]
+      ["She does not know whether it is cold, and wants to find out.","She’d use a rising tag if she wanted to find out. A falling tag doesn’t ask for information."],
+      ["She believes it is cold and expects the listener to agree.","The falling tune on the tag shows that she’s sure. She’s just inviting the listener to agree."],
+      ["She is angry.","The tune alone doesn’t show anger. You’d need other clues, such as her words and her voice quality."],
+      ["She is asking a wh-question.","*Isn’t it* is a tag question, not a wh-question, and the fall doesn’t turn it into one."]
     ]),
     {id:"e5u3-l5-x3", type:"spot", q:"Priya records her shopping list for a listening exercise. Tap the tune that is **not** what a neutral speaker would use.", ask:"is the wrong tune", parts:[
-      "“I need ", {t:"eggs ↗", flag:false, why:"A rise on a non-final item shows that the list continues."}, ", ", {t:"milk ↗", flag:false, why:"Also correct: the list is not finished."}, ", ", {t:"bread ↗", flag:false, why:"Also correct."}, " and ", {t:"rice ↗", flag:true, why:"The last item should fall (rice ↘) to show that the list is finished. A rise sounds as if more items are coming."}, ".”"
+      "“I need ", {t:"eggs ↗", flag:false, why:"Eggs aren’t the last item, so the rise shows that the list continues."}, ", ", {t:"milk ↗", flag:false, why:"The rise on *milk* is fine, because the list isn’t finished yet."}, ", ", {t:"bread ↗", flag:false, why:"The rise on *bread* is fine too, because one more item is coming."}, " and ", {t:"rice ↗", flag:true, why:"Rice is the last item, so it should fall (rice ↘) to show that the list is finished. With a rise, it sounds as if more items are coming."}, ".”"
     ]},
     M("e5u3-l5-x4","Mei bought a camera. The camera was expensive. In the **second** sentence, which word carries the nucleus (the main pitch movement)?",2,[
-      ["camera","*Camera* is given information, because it was just mentioned. It is usually not stressed again."],
-      ["the","An article is a function word, so it is weak."],
-      ["expensive","Right. *Expensive* is the new information, so it takes the nucleus."],
-      ["was","*Was* is a form of *be*. Here it is the main verb, but it is still a function word, so it is weak."]
+      ["camera","*Camera* was just mentioned, so it’s given information. A word like that usually isn’t stressed again."],
+      ["the","*The* is an article, and articles are function words, so it’s weak here."],
+      ["expensive","*Expensive* is the new information in the second sentence, so it takes the nucleus."],
+      ["was","*Was* is a form of *be*. It’s the main verb here, but it’s still a function word, so it’s weak."]
     ]),
     {id:"e5u3-l5-x5", type:"match", q:"Match each tune to what it usually shows.", pairs:[
-      ["Fall ↘","Finished and certain: statements, wh-questions, commands","The pitch ends low and signals that the speaker is done."],
-      ["Rise ↗","Open: yes/no questions, or “more is coming”","The pitch ends high and invites an answer or a continuation."],
-      ["Fall-rise ↘↗","“Yes, but…” or not sure","The pitch goes down and then up on the nucleus."]
+      ["Fall ↘","Finished and certain: statements, wh-questions, commands","The pitch ends low, and this tells the listener that the speaker is done."],
+      ["Rise ↗","Open: yes/no questions, or “more is coming”","The pitch ends high, so the listener expects to answer or to hear more."],
+      ["Fall-rise ↘↗","“Yes, but…” or not sure","The pitch goes down and then up on the nucleus. The speaker sounds unsure or has a “but” in mind."]
     ]},
     {id:"e5u3-l5-x6", type:"number", q:"A learner says *strike* with five beats: *su-to-ra-i-ku*. The English word /straɪk/ has one syllable. How many **extra** beats has the learner added?", answer:4, tol:0, unit:"beats", why:"The learner says five beats where English has one, so four are extra (5 − 1 = 4). Each added vowel makes a new beat. Keep /str/ together and say one strong beat: /straɪk/. This is one reason why such English can sound slow and flat.", wrongs:[
-      {v:5, tol:0, why:"Five is the total the learner says. The question asks how many are extra: 5 − 1 = 4."},
-      {v:1, tol:0, why:"One is the number of beats in the English word, not the number of extra ones."}
+      {v:5, tol:0, why:"The learner says five beats in total. The question asks how many are extra: 5 − 1 = 4."},
+      {v:1, tol:0, why:"The English word has one beat. The question asks how many extra beats the learner added."}
     ], hint2:"Count the learner’s beats, then take away the one beat of the English word."},
-    {id:"e5u3-l5-x7", type:"ipa", q:"Transcribe the English word *strike* in GA. Remember that it has only one syllable.", hearAfter:"e5u3-l5-a4", answer:["straɪk"], why:"The word has one syllable: /s/ + /t/ + /r/ and then the vowel /aɪ/, then /k/. There are no vowels between the consonants.", wrongs:[{v:"stəraɪk", why:"The /ə/ between /t/ and /r/ is an extra vowel, a link with the katakana pronunciation. English says /str/ together."},{v:"sətraɪk", why:"The /ə/ after /s/ is an extra vowel. In English, /s/ and /t/ are said together."}]},
+    {id:"e5u3-l5-x7", type:"ipa", q:"Transcribe the English word *strike* in GA. Remember that it has only one syllable.", hearAfter:"e5u3-l5-a4", answer:["straɪk"], why:"*Strike* has one syllable: /s/ + /t/ + /r/, then the vowel /aɪ/, then /k/. There are no vowels between the consonants.", wrongs:[{v:"stəraɪk", why:"You put an extra vowel, /ə/, between /t/ and /r/. The katakana pronunciation has a vowel there too, but English says /str/ together."},{v:"sətraɪk", why:"You put an extra vowel, /ə/, after /s/. In English, /s/ and /t/ are said together."}]},
     {id:"e5u3-l5-x8", type:"explain", q:"Yuki, a learner in Japan, records herself reading a paragraph. She says: “Every sound is correct, but my English sounds flat and robotic.” Explain two reasons from this unit, and one thing she can practice.", size:"3–5 sentences", prompt:"I would say: …", hint:"Think about rhythm, weak forms and where the pitch moves.", model:"Correct sounds are only part of what makes speech sound natural. English tends toward stress timing, so Yuki should make stressed syllables longer and squeeze the weak ones, and she should use weak forms such as /tə/ and /əv/ instead of saying every word clearly. English also moves pitch on the stressed syllable of the most important word (the nucleus), but if every syllable has equal length and pitch, there is no clear center. She could practice by marking the nucleus in a short text, putting an arrow at the end of each chunk, and shadowing a model recording.", points:["Names rhythm or timing (stressed vs weak syllables) as a reason", "Names weak forms or squeezed function words, or added vowels", "Mentions pitch movement on the nucleus or the lack of it", "Suggests a practice step such as shadowing or marking the nucleus"]}
    ],
    apply:{
@@ -645,65 +645,65 @@ ICA.addUnit({
   checkpoint:["e5u3-q02","e5u3-q07","e5u3-q11","e5u3-q16","e5u3-q20","e5u3-q24","e5u3-q29","e5u3-q33","e5u3-q37","e5u3-q40","e5u3-q43","e5u3-q45"],
   cpBank:[
    Q("e5u3-cp01","e5u3-l1",1,"Which statement about English word stress is correct?",1,[
-     ["Stress is shown by the spelling of the word, as in *photograph*.","English spelling does not show stress. *Photograph* and *photography* have almost the same letters but different stress."],
-     ["Every word with two or more syllables has one main stress.","Right. Learn it with each new word, and check the dictionary mark ˈ."],
-     ["Stress is only about loudness.","Loudness is one clue. Length, pitch and a clear vowel also matter."],
-     ["Short words like *table* have no stress.","Even a two-syllable word has a main stress: /ˈteɪbəl/."]]),
+     ["Stress is shown by the spelling of the word, as in *photograph*.","English spelling doesn’t show stress. *Photograph* and *photography* have almost the same letters, but the stress is different."],
+     ["Every word with two or more syllables has one main stress.","Learn the main stress with each new word, and look for the mark ˈ in the dictionary."],
+     ["Stress is only about loudness.","Loudness is only one clue to stress. Length, pitch and a clear vowel also matter."],
+     ["Short words like *table* have no stress.","Two-syllable words have a main stress too. *Table* is /ˈteɪbəl/, with the stress on the first syllable."]]),
    Q("e5u3-cp02","e5u3-l1",2,"Hana says: “They will ˈrecord the song” with the stress on the first syllable of the verb. What would a listener probably think?",2,[
-     ["The listener hears a clear verb with no problem.","The verb usually has second-syllable stress, so this one sounds like the noun."],
-     ["The listener will think the speaker said *recorded*.","The word has no ending that changes. Only the stress has changed."],
-     ["It sounds like the noun *record*, so the listener needs a moment.","Yes. The stress pattern points to the noun. The context usually helps, but there is extra work for the listener."],
-     ["The listener thinks the speaker has switched language.","A stress error does not change the language. It changes how easy the word is to recognize."]]),
+     ["The listener hears a clear verb with no problem.","The verb usually has the stress on its second syllable, so Hana’s version sounds like the noun."],
+     ["The listener will think the speaker said *recorded*.","Hana didn’t add an ending to the word. She only changed the stress."],
+     ["It sounds like the noun *record*, so the listener needs a moment.","With this stress, the listener hears the noun first. The context usually helps, but the listener has to do some extra work."],
+     ["The listener thinks the speaker has switched language.","A stress mistake still sounds like English. It just makes the word harder to recognize."]]),
    Q("e5u3-cp03","e5u3-l1",2,"The word *politics* is /ˈpɑlətɪks/ in GA. Where does the main stress fall in *politician* (/ˌpɑləˈtɪʃən/)?",3,[
-     ["On the first syllable, the same as in *politics*.","The ending *-ian* pulls the stress forward, so it does not stay on the first syllable."],
-     ["On the last syllable, *-ian*.","The ending *-ian* is not stressed. It pulls the stress to the syllable before it."],
-     ["On the second syllable, *li*.","The syllable just before *-ian* is *ti*, the third syllable."],
-     ["On the third syllable, *ti*, just before *-ian*.","Right. Endings such as *-ion, -ian, -ic* and *-ity* put the stress on the syllable before them."]]),
+     ["On the first syllable, the same as in *politics*.","The ending *-ian* moves the stress to a later syllable, so it doesn’t stay on the first one."],
+     ["On the last syllable, *-ian*.","The ending *-ian* isn’t stressed itself. It pulls the stress to the syllable before it."],
+     ["On the second syllable, *li*.","*Li* is one syllable too early. The syllable just before *-ian* is *ti*, the third one."],
+     ["On the third syllable, *ti*, just before *-ian*.","Endings such as *-ion, -ian, -ic* and *-ity* put the stress on the syllable before them."]]),
    Q("e5u3-cp04","e5u3-l2",1,"Which group is made up only of content words?",0,[
-     ["ticket, finish, never","A noun, a main verb and a negative adverb all carry meaning, so they are stressed."],
-     ["although, the, through","These are function words and are normally weak."],
-     ["to, for, can","A preposition, a preposition and an auxiliary. All are function words."],
-     ["she, them, a","Pronouns and an article. They are function words."]]),
+     ["ticket, finish, never","*Ticket* is a noun, *finish* is a main verb and *never* is a negative adverb. They all carry meaning, so they’re stressed."],
+     ["although, the, through","*Although*, *the* and *through* are function words, and they’re normally weak."],
+     ["to, for, can","*To* and *for* are prepositions, and *can* is an auxiliary verb. They’re all function words."],
+     ["she, them, a","*She* and *them* are pronouns, and *a* is an article. They’re all function words."]]),
    Q("e5u3-cp05","e5u3-l2",2,"Which sentence has the same number of stressed beats as “Cats chase mice”?",2,[
-     ["The dog was in the garden.","*Dog* and *garden* are the content words, so this sentence has two beats, not three."],
-     ["She said that she would be late.","*Said* and *late* give two beats. The other words are weak."],
-     ["The dogs have eaten the bread.","Right. *Dogs*, *eaten* and *bread* are three stressed beats, though there are six words."],
-     ["My brother bought a new car.","*Brother*, *bought*, *new* and *car* are all content words, so this has four beats."]]),
+     ["The dog was in the garden.","Only *dog* and *garden* are content words, so this sentence has two beats, not three."],
+     ["She said that she would be late.","Only *said* and *late* are stressed, so this sentence has two beats. The other words are weak."],
+     ["The dogs have eaten the bread.","*Dogs*, *eaten* and *bread* are stressed, so there are three beats, even though the sentence has six words."],
+     ["My brother bought a new car.","*Brother*, *bought*, *new* and *car* are all content words, so this sentence has four beats."]]),
    Q("e5u3-cp06","e5u3-l2",3,"A listener says: “Everyone says Japanese is mora-timed, and that is a fact proved by measurement.” What is the best reply?",1,[
-     ["That is right, and English is proven to be stress-timed in the same way.","Neither claim is that strong. The labels describe tendencies."],
-     ["The labels describe tendencies, and researchers still debate them.","Right. It is a fair, careful summary that is good for teaching."],
-     ["Japanese has no timing at all, so the label is empty.","Every language has timing patterns. Japanese counts the mora."],
-     ["The labels apply only to writing, not to speech.","They are about speech."]]),
+     ["That is right, and English is proven to be stress-timed in the same way.","Measurement hasn’t proved either claim that strongly. The labels describe tendencies."],
+     ["The labels describe tendencies, and researchers still debate them.","This reply is fair and careful, and it’s good for teaching."],
+     ["Japanese has no timing at all, so the label is empty.","Every language has timing patterns. Japanese timing counts the mora."],
+     ["The labels apply only to writing, not to speech.","These labels describe the rhythm of speech, not writing."]]),
    Q("e5u3-cp07","e5u3-l3",1,"What is the usual GA weak form of *to* in “going to the store”?",0,[
-     ["/tə/","Right. The vowel becomes schwa, since *to* has no stress there."],
-     ["/tu/","This is the strong form, used when the word stands alone or at the end of a sentence."],
-     ["/toʊ/","This is the vowel of *toe*. It is a different word."],
-     ["/ɑv/","This is not a form of *to*. It is a GA strong form of *of*."]]),
+     ["/tə/","*To* has no stress in this phrase, so its vowel becomes a schwa."],
+     ["/tu/","/tu/ is the strong form. We use it when the word stands alone or comes at the end of a sentence."],
+     ["/toʊ/","/toʊ/ has the vowel of *toe*, so you’d be saying a different word."],
+     ["/ɑv/","/ɑv/ isn’t a form of *to*. It’s a GA strong form of *of*."]]),
    Q("e5u3-cp08","e5u3-l3",2,"A student says: “I can’t hear the word *of* in *a cup of tea*. Is something wrong with my hearing?” What is the best explanation?",3,[
-     ["Yes, your hearing is probably weak for high sounds.","The cause is not hearing. The cause is the weak form."],
-     ["The speaker did not say the word at all.","The word is said, but in a short weak form /əv/."],
-     ["The word is not important, so speakers skip it.","*Of* has an important job, but it is not stressed."],
-     ["*Of* is in its weak form, /əv/, so it is very short.","Right. Practicing with transcripts trains the ear to expect it."]]),
+     ["Yes, your hearing is probably weak for high sounds.","The student’s hearing isn’t the cause. The word is hard to hear because it’s in its weak form."],
+     ["The speaker did not say the word at all.","The speaker does say the word, but in a short weak form, /əv/."],
+     ["The word is not important, so speakers skip it.","*Of* is important in the sentence, and speakers do say it. It just isn’t stressed."],
+     ["*Of* is in its weak form, /əv/, so it is very short.","If the student practices with transcripts, their ear will learn to expect this short form."]]),
    Q("e5u3-cp09","e5u3-l3",3,"Which sentence needs the **strong** form of *for*?",2,[
-     ["I bought a present for her.","*For* is followed by *her*. It is weak: /fɚ/ in GA."],
-     ["It’s time for lunch.","*For* is followed by a noun and is weak."],
-     ["What are you waiting for?","Right. *For* ends the question, so it keeps its full vowel."],
-     ["She works for a bank.","*For* is followed by *a bank*. It is weak."]]),
+     ["I bought a present for her.","*Her* comes after *for*, so *for* is weak: /fɚ/ in GA."],
+     ["It’s time for lunch.","The noun *lunch* comes after *for*, so *for* is weak."],
+     ["What are you waiting for?","*For* is the last word of the question, so it keeps its full vowel."],
+     ["She works for a bank.","*A bank* comes after *for*, so *for* is weak."]]),
    Q("e5u3-cp10","e5u3-l4",1,"Which is an example of **assimilation**?",1,[
-     ["*Pick it up* said as pi-ki-tup","This is linking, not a change of sounds."],
-     ["*Ten pounds* said as /tɛm paʊndz/","Right. The /n/ becomes /m/ before /p/, so it is more like the next sound."],
-     ["*Next day* said as /nɛks deɪ/","This is elision, because a sound is dropped."],
-     ["*Water* said as [ˈwɔɾɚ]","This is flapping, a GA process."]]),
+     ["*Pick it up* said as pi-ki-tup","The words are linked here, but none of the sounds change."],
+     ["*Ten pounds* said as /tɛm paʊndz/","The /n/ becomes /m/ before /p/, so it’s more like the sound that follows it."],
+     ["*Next day* said as /nɛks deɪ/","The /t/ of *next* is dropped here. Dropping a sound is called elision."],
+     ["*Water* said as [ˈwɔɾɚ]","The /t/ in *water* becomes a quick tap here. This GA process is called flapping."]]),
    Q("e5u3-cp11","e5u3-l4",2,"Sione writes in a message to a friend: “I’m gonna go to the market.” Is the use of *gonna* grammatical?",2,[
-     ["No. *Gonna* can never be used.","*Gonna* is used before a verb in informal speech and writing."],
-     ["No. It is only possible in speech, never in writing.","In informal writing, such as messages and dialogue, *gonna* is common."],
-     ["Yes. *Gonna* replaces *going to* before the verb *go*.","Right. It would not work in *I’m going to the market*, where *to* is a preposition."],
-     ["No. It must be written *gunna*.","Both spellings appear, and *gonna* is more common. This is not a grammar matter."]]),
+     ["No. *Gonna* can never be used.","People do use *gonna* before a verb in informal speech and writing."],
+     ["No. It is only possible in speech, never in writing.","You’ll often see *gonna* in informal writing, such as messages and dialogue."],
+     ["Yes. *Gonna* replaces *going to* before the verb *go*.","The verb *go* comes after *gonna*, so Sione’s sentence works. You couldn’t use it in *I’m going to the market*, where *to* is a preposition."],
+     ["No. It must be written *gunna*.","People use both spellings, and *gonna* is more common. The choice of spelling has nothing to do with grammar."]]),
    Q("e5u3-cp12","e5u3-l5",2,"Which tune is usually used on the **last item** of a list?",0,[
-     ["A fall, to show that the list is finished","Right. The earlier items rise to show that there is more, and the last one falls."],
-     ["A rise, like the other items","A final rise suggests that more items are coming."],
-     ["A fall-rise","The fall-rise has another meaning, such as “yes, but.”"],
-     ["A flat pitch with no rise or fall at the end","English speech usually has movement on the nucleus."]])
+     ["A fall, to show that the list is finished","The earlier items rise to show that there’s more to come, and the last one falls."],
+     ["A rise, like the other items","If the last item rises, listeners will think that more items are coming."],
+     ["A fall-rise","A fall-rise has another meaning, such as “yes, but.”"],
+     ["A flat pitch with no rise or fall at the end","In English, the pitch usually moves on the nucleus, so a flat ending isn’t typical."]])
   ],
   codex:[
    {id:"word-stress-english", title:"Word stress in English", aka:["lexical stress","primary stress","syllable stress"], tags:["phonetics","stress"],
@@ -858,238 +858,238 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1: word stress ---- */
    Q("e5u3-q01","e5u3-l1",1,"What is word stress?",2,[
-     ["A short pause between two words in a phrase","A pause is not stress. Stress is inside a word."],
-     ["An accent mark written in the spelling of a word","English spelling does not show stress. A dictionary mark does."],
-     ["The syllable said with more force, length and a clear vowel","Right. A stressed syllable is longer, usually higher, and has a clear vowel."],
-     ["A sound that is added to the end of a word","Stress does not add a sound. It changes how a syllable is said."]]),
+     ["A short pause between two words in a phrase","Stress belongs to a syllable inside a word. A pause comes between words."],
+     ["An accent mark written in the spelling of a word","English spelling doesn’t show stress. You can find it as a mark in the dictionary."],
+     ["The syllable said with more force, length and a clear vowel","A stressed syllable is longer than the others and usually higher, and it has a clear vowel."],
+     ["A sound that is added to the end of a word","Stress doesn’t add a sound. It changes how you say a syllable."]]),
    Q("e5u3-q02","e5u3-l1",1,"In IPA, which mark shows the **main stress**?",0,[
-     ["ˈ placed before the stressed syllable","Right. For example /bəˈnænə/, with the mark before *næ*."],
-     ["ː placed after a vowel","That mark shows a long vowel, such as /iː/."],
-     ["ˌ placed before the first syllable of every word","That mark shows secondary stress, and only in some words."],
-     ["Capital letters","IPA does not use capitals for stress. We use capitals only in this course’s teaching examples."]]),
+     ["ˈ placed before the stressed syllable","In /bəˈnænə/, for example, the mark comes before the stressed syllable *næ*."],
+     ["ː placed after a vowel","The mark ː shows a long vowel, such as /iː/."],
+     ["ˌ placed before the first syllable of every word","The low mark ˌ shows secondary stress, and only some words have it."],
+     ["Capital letters","IPA doesn’t use capital letters for stress. You only see them in this course’s teaching examples."]]),
    Q("e5u3-q03","e5u3-l1",1,"Which word pair is spelled the same but has **noun stress first, verb stress second**?",3,[
-     ["table and chair","These are two different words, not one word used as a noun and a verb."],
-     ["happy and happily","The stress stays on *hap-* in both."],
-     ["answer and visit","These keep first-syllable stress in both uses. They are exceptions."],
-     ["record and record","Right. In GA the noun is /ˈrɛkɚd/ and the verb is /rɪˈkɔrd/."]]),
+     ["table and chair","*Table* and *chair* are two different words, not one word used as a noun and a verb."],
+     ["happy and happily","The stress stays on *hap-* in both words, and they aren’t spelled the same."],
+     ["answer and visit","*Answer* and *visit* are exceptions. The stress is on the first syllable in both the noun and the verb."],
+     ["record and record","In GA, the noun is /ˈrɛkɚd/ and the verb is /rɪˈkɔrd/."]]),
    Q("e5u3-q04","e5u3-l1",2,"Which pronunciation of *photography* has the correct stress?",1,[
-     ["/ˈfoʊtəˌgræfi/","This puts the stress on the first syllable, as in *photograph*. The ending *-graphy* moves it."],
-     ["/fəˈtɑgrəfi/","Right. The stress is on the second syllable, *-tog-*. The first vowel becomes weak."],
-     ["/ˌfoʊtəˈgræfi/","That is not a normal English word. Stress falls before *-graphy*, on *tog*."],
-     ["/foʊtəgrəˈfi/","The stress cannot fall on the last syllable here."]]),
+     ["/ˈfoʊtəˌgræfi/","Here the stress is on the first syllable, as in *photograph*. The ending *-graphy* moves it."],
+     ["/fəˈtɑgrəfi/","The stress is on the second syllable, *-tog-*, and the first vowel becomes weak."],
+     ["/ˌfoʊtəˈgræfi/","English speakers don’t normally say the word like this. The stress comes before *-graphy*, on *tog*."],
+     ["/foʊtəgrəˈfi/","The last syllable of *photography* can’t have the main stress."]]),
    Q("e5u3-q05","e5u3-l1",2,"Which of these is a **compound** noun, with the main stress on the first part?",0,[
-     ["a bus stop near the school","Right. *Bus stop* is a noun plus a noun that names one thing, so the stress is on *bus*."],
-     ["a green house on the corner","This is an adjective plus a noun, so the stress is on *house*."],
-     ["a very big house","Again, this is an adjective plus a noun, with stress on the noun."],
-     ["a big green house","Two adjectives and a noun. The main stress is on *house*."]]),
+     ["a bus stop near the school","*Bus stop* is made of two nouns that name one thing together, so the stress is on *bus*."],
+     ["a green house on the corner","*Green house* is an adjective plus a noun here, so the main stress is on *house*."],
+     ["a very big house","*Big* is an adjective that describes the noun *house*, so the main stress is on *house*."],
+     ["a big green house","*Big* and *green* are adjectives that describe the noun *house*, so the main stress is on *house*."]]),
    Q("e5u3-q06","e5u3-l1",2,"Where does the main stress fall in *information* (/ˌɪnfɚˈmeɪʃən/ in GA)?",2,[
-     ["On *in-*, the first syllable","That is the secondary stress, a lighter one."],
-     ["On *-tion*, the last syllable of the word","*-tion* is never the stressed syllable."],
-     ["On *ma*, the syllable before *-tion*","Right. The ending *-ion* pulls the stress to the syllable before it."],
-     ["On *for*, the second syllable","That syllable is weak, with a schwa-like vowel."]]),
+     ["On *in-*, the first syllable","The first syllable only has secondary stress, which is lighter."],
+     ["On *-tion*, the last syllable of the word","The ending *-tion* is never stressed."],
+     ["On *ma*, the syllable before *-tion*","The ending *-ion* pulls the stress to the syllable before it."],
+     ["On *for*, the second syllable","The second syllable is weak here. Its vowel sounds like a schwa."]]),
    Q("e5u3-q07","e5u3-l1",3,"Hana hears a classmate say *photographer* as /ˈfoʊtəˌgræfɚ/, with the stress on *pho*. The classmate is surprised that people look puzzled. What is the likely reason?",1,[
-     ["The classmate said the wrong consonants.","The consonants are not the issue."],
-     ["The stress is on the wrong syllable; it should be /fəˈtɑgrəfɚ/.","Right. *Photographer* follows the same pattern as *photography*, with the stress on *tog*. A wrong stress can make a familiar word hard to recognize."],
-     ["English speakers rarely use the word *photographer*.","The word is common."],
-     ["The classmate spoke too slowly for a natural rhythm.","Slow speech does not cause this problem. Stress placement does."]]),
+     ["The classmate said the wrong consonants.","The classmate’s consonants are fine, so they aren’t what puzzles people."],
+     ["The stress is on the wrong syllable; it should be /fəˈtɑgrəfɚ/.","*Photographer* has its stress on *tog*, just like *photography*. When the stress is wrong, even a familiar word can be hard to recognize."],
+     ["English speakers rarely use the word *photographer*.","*Photographer* is a common word, so people do know it."],
+     ["The classmate spoke too slowly for a natural rhythm.","Speaking slowly doesn’t cause this problem. People are puzzled because of where the stress is."]]),
    Q("e5u3-q08","e5u3-l1",2,"Which ending usually puts the stress on **the ending itself**?",3,[
-     ["-ing, as in *reading*","*-ing* is an everyday ending that does not move the stress."],
+     ["-ing, as in *reading*","*-ing* is an everyday ending, and it doesn’t move the stress."],
      ["-ness, as in *happiness*","*-ness* leaves the stress where it was, as in *ˈhappiness*."],
      ["-ity, as in *ability*","*-ity* pulls the stress to the syllable before it."],
-     ["-ee, as in *trainee*","Right. *-ee* (also *-eer* and *-ese*) is itself stressed."]]),
+     ["-ee, as in *trainee*","The stress goes on *-ee* itself. The endings *-eer* and *-ese* work the same way."]]),
    Q("e5u3-q09","e5u3-l1",3,"A learner says: “I learn the spelling of each word, and then I put the stress where it feels right.” What is the best advice?",0,[
-     ["Learn the stress of each new word from the dictionary or audio.","Right. Stress is not in the spelling, so it must be learned along with the word."],
-     ["Stress the first syllable, as in most two-syllable nouns.","This works for many nouns, but not for verbs or for words with endings such as *-ic*."],
-     ["Stress the last syllable, where the ending is.","This is wrong for most English words."],
-     ["Do not worry: listeners will understand any stress.","Stress helps listeners to recognize words, and it can change meaning."]]),
+     ["Learn the stress of each new word from the dictionary or audio.","You can’t see the stress in the spelling, so learn it together with the word."],
+     ["Stress the first syllable, as in most two-syllable nouns.","First-syllable stress works for many nouns, but not for verbs or for words with endings such as *-ic*."],
+     ["Stress the last syllable, where the ending is.","Most English words don’t have their main stress on the last syllable."],
+     ["Do not worry: listeners will understand any stress.","Listeners use stress to recognize words, and a different stress can change the meaning."]]),
 
    /* ---- Lesson 2: sentence stress and rhythm ---- */
    Q("e5u3-q10","e5u3-l2",1,"Which kind of word is usually **stressed** in a normal English sentence?",1,[
-     ["Articles such as *a* and *the*","Articles are function words and are weak."],
-     ["Nouns and main verbs","Right. Content words carry the main meaning."],
+     ["Articles such as *a* and *the*","Articles are function words, so they’re usually weak."],
+     ["Nouns and main verbs","Nouns and main verbs are content words, and they carry the main meaning of a sentence."],
      ["Prepositions such as *to* and *of*","Prepositions are function words and are normally weak."],
-     ["Pronouns such as *she* and *them*","Pronouns are function words, and they are weak unless they are contrasted."]]),
+     ["Pronouns such as *she* and *them*","Pronouns are function words. They’re weak unless you want to contrast them with something."]]),
    Q("e5u3-q11","e5u3-l2",2,"Which words are stressed in “The train leaves at seven” in a neutral reading?",2,[
-     ["The, at","These are function words, so they are weak."],
-     ["Every word equally","English does not give every word equal stress."],
-     ["train, leaves, seven","Right. A noun, a main verb and a number carry the meaning."],
-     ["only train and seven","*Leaves* is a main verb, so it is stressed too."]]),
+     ["The, at","*The* and *at* are function words, so they’re weak."],
+     ["Every word equally","English speakers don’t give every word the same stress."],
+     ["train, leaves, seven","*Train* is a noun, *leaves* is a main verb and *seven* is a number. These words carry the meaning."],
+     ["only train and seven","*Leaves* is a main verb, so it’s stressed too."]]),
    Q("e5u3-q12","e5u3-l2",1,"What does “stress-timed” mean when people describe English?",0,[
-     ["The stressed syllables tend to come at fairly regular intervals","Right. The weak syllables are squeezed between the beats."],
-     ["Every syllable has exactly the same length","That is closer to the idea of syllable timing or mora timing."],
-     ["English has no weak syllables","English has many weak syllables, which is the reason for stress timing."],
-     ["English is spoken faster than most other languages, with fewer pauses","Stress timing is about rhythm, not about speaking speed."]]),
+     ["The stressed syllables tend to come at fairly regular intervals","The weak syllables are squeezed in between the beats, so the beats stay fairly regular."],
+     ["Every syllable has exactly the same length","Equal syllables are closer to the idea of syllable timing or mora timing."],
+     ["English has no weak syllables","English has many weak syllables, and they’re the reason for its stress timing."],
+     ["English is spoken faster than most other languages, with fewer pauses","Stress timing describes rhythm. It says nothing about how fast people speak."]]),
    Q("e5u3-q13","e5u3-l2",2,"The sentences “CATS CHASE MICE” and “The CATS have CHASED the MICE” are said at a natural speed. Which statement is most likely true?",3,[
-     ["The second takes about twice as long, because it has twice as many words and syllables.","The time depends on the stressed beats, and both have three."],
-     ["The second takes about three times as long.","The extra small words are squeezed in, so this is too much."],
-     ["They take exactly the same time.","Rhythm is a tendency. The longer one is usually a little longer."],
-     ["The second is longer, but less than twice as long: both have three stressed beats.","Right. The extra small words are squeezed into the gaps between the beats. This is a tendency, not an exact law."]]),
+     ["The second takes about twice as long, because it has twice as many words and syllables.","The time depends mostly on the stressed beats, and both sentences have three."],
+     ["The second takes about three times as long.","Three times as long is far too much, because the extra small words are squeezed in."],
+     ["They take exactly the same time.","Stress timing is only a tendency, so the longer sentence usually does take a little longer."],
+     ["The second is longer, but less than twice as long: both have three stressed beats.","The extra small words are squeezed into the gaps between the beats. This is a tendency, not an exact law."]]),
    Q("e5u3-q14","e5u3-l2",3,"Ren gives every English syllable the same length, as he would in Japanese. A listener finds it hard to follow. What is the best explanation?",1,[
-     ["He is speaking too quietly for the listener to hear.","Volume is not the main issue."],
-     ["Listeners expect stressed syllables to stand out and weak ones to be short.","Right. Rhythm is part of what listeners use to find the important words."],
-     ["His vowels are too short, so he should make every syllable longer.","Longer syllables everywhere would make the problem worse. The weak ones need to be shorter."],
-     ["Ren pronounces every single sound in the words wrongly.","The sounds can be right. The problem is the timing."]]),
+     ["He is speaking too quietly for the listener to hear.","Ren’s volume isn’t the main problem."],
+     ["Listeners expect stressed syllables to stand out and weak ones to be short.","Rhythm helps listeners to find the important words. When every syllable has the same length, nothing stands out."],
+     ["His vowels are too short, so he should make every syllable longer.","If Ren made every syllable longer, he’d be even harder to follow. His weak syllables need to be shorter."],
+     ["Ren pronounces every single sound in the words wrongly.","Ren may be making all the sounds correctly. The problem is his timing."]]),
    Q("e5u3-q15","e5u3-l2",2,"“She bought a RED car.” What does the stress on *red* suggest?",2,[
-     ["That she did not buy it herself","That would need stress on *she* or *bought*."],
-     ["That she rented it instead","That would need stress on *bought*, to contrast with *rent*."],
-     ["That it is red and not another color","Right. The stressed word is the one that contrasts with what the listener may expect."],
-     ["That the car was new and expensive","Nothing in the sentence says this. The stress points to the color."]]),
+     ["That she did not buy it herself","To suggest that, the speaker would stress *she* or *bought*."],
+     ["That she rented it instead","To suggest that, the speaker would stress *bought*, as a contrast with *rented*."],
+     ["That it is red and not another color","The speaker stresses the word that contrasts with what the listener may expect. Here that word is the color."],
+     ["That the car was new and expensive","The sentence doesn’t say anything about the price or age of the car. The stress points to its color."]]),
    Q("e5u3-q16","e5u3-l2",2,"In English, what tends to happen when more weak syllables come between two stressed ones?",0,[
-     ["The weak syllables are squeezed, so the beats stay fairly regular.","Right. This is the idea behind calling English stress-timed."],
-     ["The sentence gets much longer, because each syllable keeps its own time.","That would be closer to syllable timing. English squeezes its weak syllables."],
-     ["The speaker adds a pause before each stressed word.","English does not add pauses. It shortens the weak syllables instead."],
-     ["The stressed words lose their stress to save time.","The stressed words keep their stress. The weak syllables get shorter."]]),
+     ["The weak syllables are squeezed, so the beats stay fairly regular.","English is called stress-timed because of this idea: the beats stay fairly regular and the weak syllables fit in between."],
+     ["The sentence gets much longer, because each syllable keeps its own time.","If each syllable kept its own time, that would be closer to syllable timing. English squeezes its weak syllables."],
+     ["The speaker adds a pause before each stressed word.","English speakers don’t add pauses for this. They shorten the weak syllables instead."],
+     ["The stressed words lose their stress to save time.","The stressed words keep their stress, and the weak syllables get shorter."]]),
    Q("e5u3-q17","e5u3-l2",3,"Lucía says: “I can read English fast, but my own speech sounds slow and heavy.” According to this lesson, what could help?",3,[
-     ["Speaking louder, so each word is clear","Volume does not change the rhythm."],
-     ["Pausing briefly between every word","Pausing makes the rhythm even less natural."],
-     ["Speaking at double speed to sound fluent and natural","Speed does not fix it. Rhythm needs short weak syllables."],
-     ["Putting only the content words on a steady beat","Right. Squeezing function words between beats makes speech sound lighter, without needing a faster speed."]]),
+     ["Speaking louder, so each word is clear","Lucía would be louder, but her rhythm would stay the same."],
+     ["Pausing briefly between every word","Pauses between all the words would make Lucía’s rhythm even less natural."],
+     ["Speaking at double speed to sound fluent and natural","Speaking faster won’t fix Lucía’s rhythm. She needs short weak syllables."],
+     ["Putting only the content words on a steady beat","If Lucía squeezes the function words in between the beats, her speech will sound lighter. She doesn’t even have to speak faster."]]),
    Q("e5u3-q18","e5u3-l2",2,"Which test helps you decide where the main stress of a sentence goes?",1,[
-     ["Find the longest word in the sentence.","Word length does not decide sentence stress."],
-     ["Ask what question the sentence answers.","Right. The new information is what the listener needs."],
-     ["Stress the first word, which starts the idea.","The stress depends on the content and the context."],
-     ["Stress every noun with equal force.","Content words are stressed, but the strongest stress goes to the new information."]]),
+     ["Find the longest word in the sentence.","A long word doesn’t get the main stress just because it’s long."],
+     ["Ask what question the sentence answers.","The answer to the question is the new information, and the listener needs to hear it most clearly."],
+     ["Stress the first word, which starts the idea.","The first word doesn’t get the main stress automatically. It depends on the content and the context."],
+     ["Stress every noun with equal force.","Nouns are content words, so they’re stressed, but the strongest stress goes to the new information."]]),
 
    /* ---- Lesson 3: weak forms ---- */
    Q("e5u3-q19","e5u3-l3",1,"What is a weak form?",2,[
-     ["A small mistake in grammar or spelling","Weak forms are standard pronunciation, not a mistake."],
-     ["A word said very quietly, almost silently","Weak forms are short and use a weak vowel, but volume is not the key."],
-     ["The short way a function word is said, often with schwa","Right. For example, *can* /kən/ and *of* /əv/."],
-     ["A spelling that only appears in text messages, like *u* for *you*","That is an informal spelling. A weak form is a pronunciation."]]),
+     ["A small mistake in grammar or spelling","Weak forms are part of standard pronunciation, so they aren’t mistakes."],
+     ["A word said very quietly, almost silently","A weak form is short and has a weak vowel. How loudly you say it isn’t the main point."],
+     ["The short way a function word is said, often with schwa","For example, *can* becomes /kən/ and *of* becomes /əv/."],
+     ["A spelling that only appears in text messages, like *u* for *you*","*U* for *you* is an informal spelling. A weak form is a way of pronouncing a word."]]),
    Q("e5u3-q20","e5u3-l3",1,"What is the most common weak vowel in English?",0,[
-     ["/ə/ (as in *about*)","Right. This is schwa. Most weak forms contain schwa."],
-     ["/i/ (as in *see*)","/i/ appears in some weak syllables, such as the end of *happy*, but schwa is more common."],
-     ["/æ/ (as in *cat*)","/æ/ is a full vowel, and it is the strong form of words such as *can* and *and*."],
-     ["/u/ (as in *too*)","/u/ is a full vowel, and it is the strong form of *to*."]]),
+     ["/ə/ (as in *about*)","This vowel is called schwa, and most weak forms have it."],
+     ["/i/ (as in *see*)","You’ll find /i/ in some weak syllables, such as the end of *happy*, but schwa is more common."],
+     ["/æ/ (as in *cat*)","/æ/ is a full vowel. You hear it in the strong forms of words such as *can* and *and*."],
+     ["/u/ (as in *too*)","/u/ is a full vowel. You hear it in the strong form of *to*."]]),
    Q("e5u3-q21","e5u3-l3",2,"How is *and* usually said in *bread and butter* in GA?",1,[
-     ["/ænd/, with a full vowel","This is the strong form, used for emphasis or when the word is alone."],
-     ["/ən/ or /n/","Right. The vowel is weak, and the /d/ often drops."],
-     ["/ɑnd/","This is not a form of *and* in GA."],
-     ["/ænt/","This has a /t/ and a full vowel, which is not a form of *and*."]]),
+     ["/ænd/, with a full vowel","/ænd/ is the strong form. We use it for emphasis or when the word is alone."],
+     ["/ən/ or /n/","The vowel of *and* is weak here, and speakers often drop the /d/."],
+     ["/ɑnd/","GA speakers don’t say *and* with this vowel."],
+     ["/ænt/","/ænt/ ends in /t/ and has a full vowel. *And* isn’t said that way."]]),
    Q("e5u3-q22","e5u3-l3",2,"Which sentence uses the **strong** form of *from*?",3,[
-     ["I got a letter from home.","*From* is followed by *home*, so it is weak: /frəm/."],
-     ["She walked from the station.","*From* is followed by a noun, so it is weak."],
-     ["Tea comes from Asia.","*From* is followed by *Asia*, so it is weak."],
-     ["Where are you from?","Right. *From* ends the question, so it keeps its full vowel."]]),
+     ["I got a letter from home.","*Home* comes after *from*, so *from* is weak: /frəm/."],
+     ["She walked from the station.","The noun phrase *the station* comes after *from*, so *from* is weak."],
+     ["Tea comes from Asia.","*Asia* comes after *from*, so *from* is weak."],
+     ["Where are you from?","*From* is the last word of the question, so it keeps its full vowel."]]),
    Q("e5u3-q23","e5u3-l3",3,"Amara hears /aɪ kən ˈkʌm/ in a recording and writes: “I can’t come.” What went wrong?",2,[
-     ["The speaker said *can’t*, but the final /t/ was too quiet for her to hear.","No. *Can’t* keeps a full, stressed vowel even when the /t/ is quiet. Here the vowel is the weak /ə/, so the word is *can*."],
-     ["The speaker said it incorrectly, so anyone would mishear it.","The speaker said a normal weak form."],
-     ["She missed the weak vowel: /kən/ is *can*; *can’t* has a full vowel.","Right. In everyday speech, *can’t* has a clear full vowel, and positive *can* is weak."],
-     ["The two words always sound the same in fast speech.","They are different: /kən/ against /ˈkænt/."]]),
+     ["The speaker said *can’t*, but the final /t/ was too quiet for her to hear.","*Can’t* keeps a full, stressed vowel even when the /t/ is quiet. Amara heard the weak vowel /ə/, so the word is *can*."],
+     ["The speaker said it incorrectly, so anyone would mishear it.","The speaker didn’t make a mistake. This is a normal weak form."],
+     ["She missed the weak vowel: /kən/ is *can*; *can’t* has a full vowel.","In everyday speech, *can’t* has a clear full vowel, and positive *can* is weak. Amara can listen for that difference."],
+     ["The two words always sound the same in fast speech.","The two words sound different even in fast speech: *can* is /kən/ and *can’t* is /ˈkænt/."]]),
    Q("e5u3-q24","e5u3-l3",2,"Why is *can’t* **not** weak?",1,[
-     ["Because *can’t* is a noun, not a verb","*Can’t* is a negative auxiliary verb."],
-     ["Because it carries the negative, so it is stressed","Right. It is not just a grammar word. It changes the meaning of the sentence."],
-     ["Because it is spelled with an apostrophe","The apostrophe is not the cause."],
-     ["Because it is always at the end of a sentence","*Can’t* can appear anywhere."]]),
+     ["Because *can’t* is a noun, not a verb","*Can’t* is a negative auxiliary verb, not a noun."],
+     ["Because it carries the negative, so it is stressed","*Can’t* does more than a normal grammar word. It makes the whole sentence negative, so listeners need to hear it."],
+     ["Because it is spelled with an apostrophe","The apostrophe is only part of the spelling. It doesn’t cause the stress."],
+     ["Because it is always at the end of a sentence","*Can’t* can appear anywhere in a sentence, not just at the end."]]),
    Q("e5u3-q25","e5u3-l3",2,"Which is the SSBE weak form of *for*?",0,[
-     ["/fə/","Right. SSBE does not say /r/ unless a vowel follows. GA has /fɚ/."],
-     ["/fɚ/","This is the GA weak form, with an r-colored vowel."],
-     ["/fɔː/","This is the SSBE strong form."],
-     ["/fɔr/","This is the GA strong form."]]),
+     ["/fə/","SSBE speakers don’t say the /r/ unless a vowel follows. In GA, the weak form is /fɚ/."],
+     ["/fɚ/","/fɚ/ is the GA weak form. It has an r-colored vowel."],
+     ["/fɔː/","/fɔː/ is the SSBE strong form."],
+     ["/fɔr/","/fɔr/ is the GA strong form."]]),
    Q("e5u3-q26","e5u3-l3",3,"A tutor says: “Always say every word in its strong form, so your English is clear.” Which reply is best?",3,[
-     ["The tutor is right, because weak forms are slang and sound careless.","Weak forms are standard speech, not slang."],
-     ["The tutor is wrong. Strong forms are always incorrect in normal, everyday speech.","Strong forms are correct when they are needed, but not when every word has one."],
-     ["Weak forms should only be shown in writing, as in *gonna*.","Weak forms are about speech, not writing."],
-     ["Strong forms suit careful speech, but using only them makes rhythm stiff.","Right. A balance helps both speaking and listening."]]),
+     ["The tutor is right, because weak forms are slang and sound careless.","Weak forms are part of standard speech. They aren’t slang."],
+     ["The tutor is wrong. Strong forms are always incorrect in normal, everyday speech.","Strong forms are correct when you need them. The problem starts when every word has one."],
+     ["Weak forms should only be shown in writing, as in *gonna*.","Weak forms are something you say and hear, so this reply mixes up speech and writing."],
+     ["Strong forms suit careful speech, but using only them makes rhythm stiff.","You need both kinds of forms. A good balance helps you with speaking and with listening."]]),
    Q("e5u3-q27","e5u3-l3",3,"A learner wants to improve listening to weak forms. Which plan fits the lesson best?",2,[
-     ["Listen to slow, careful speech only, so every word is clear.","That uses strong forms and does not train the ear for real speech."],
-     ["Read the spelling of the small words many times.","Spelling does not show weak forms."],
-     ["Find the weak forms in a short clip’s transcript, then listen again.","Right. Seeing where the weak forms are, then hearing them again, trains the ear."],
-     ["Try to speak faster, so your ear gets used to speed.","Speed does not train listening."]]),
+     ["Listen to slow, careful speech only, so every word is clear.","Slow, careful speech uses strong forms, so it doesn’t train your ear for real speech."],
+     ["Read the spelling of the small words many times.","The spelling of a word doesn’t show you its weak form."],
+     ["Find the weak forms in a short clip’s transcript, then listen again.","When you see where the weak forms are and then hear them again, you train your ear to notice them."],
+     ["Try to speak faster, so your ear gets used to speed.","Speaking faster doesn’t train you to listen."]]),
 
    /* ---- Lesson 4: connected speech ---- */
    Q("e5u3-q28","e5u3-l4",1,"What is **linking**?",0,[
-     ["A final consonant joins the next word’s first vowel","Right. *Pick it up* is said pi-ki-tup."],
-     ["A sound is dropped between other consonants","That is elision."],
-     ["A sound changes to be like its neighbor","That is assimilation."],
-     ["A /t/ is said as a quick tap before a weak vowel","That is flapping."]]),
+     ["A final consonant joins the next word’s first vowel","*Pick it up*, for example, is said pi-ki-tup."],
+     ["A sound is dropped between other consonants","Dropping a sound is called elision."],
+     ["A sound changes to be like its neighbor","When a sound becomes more like its neighbor, we call it assimilation."],
+     ["A /t/ is said as a quick tap before a weak vowel","This quick tap is called flapping."]]),
    Q("e5u3-q29","e5u3-l4",1,"Which is an example of **elision**?",1,[
-     ["*Ten pounds* said as /tɛm paʊndz/","This is assimilation. The /n/ changes."],
-     ["*Next day* said as /nɛks deɪ/","Right. The /t/ at the end of *next* is lost."],
-     ["*Turn it off* said as tur-ni-toff","This is linking."],
-     ["*Water* said as [ˈwɔɾɚ]","This is flapping."]]),
+     ["*Ten pounds* said as /tɛm paʊndz/","The /n/ changes to /m/ here, so this is assimilation."],
+     ["*Next day* said as /nɛks deɪ/","The /t/ at the end of *next* is dropped."],
+     ["*Turn it off* said as tur-ni-toff","The final consonants join the vowels that follow them, so this is linking."],
+     ["*Water* said as [ˈwɔɾɚ]","The /t/ becomes a quick tap here, so this is flapping."]]),
    Q("e5u3-q30","e5u3-l4",2,"When does General American flap a /t/?",2,[
-     ["At the start of a word, as in *time*","A word-initial /t/ is a clear /t/, as in *tea*."],
-     ["Only at the end of a sentence, before a pause","Flapping depends on the sounds around the /t/, not on the sentence end."],
-     ["After a vowel and before a weak vowel, as in *water*","Right. The /t/ becomes a quick tap. (It also happens after /r/, as in *party*.)"],
-     ["Before any stressed vowel, as in *attack*","Before a stressed vowel the /t/ stays clear."]]),
+     ["At the start of a word, as in *time*","At the start of a word, Americans say a clear /t/, as in *tea*."],
+     ["Only at the end of a sentence, before a pause","Flapping depends on the sounds around the /t/. The end of the sentence doesn’t matter."],
+     ["After a vowel and before a weak vowel, as in *water*","Between these vowels, the /t/ becomes a quick tap. It also happens after /r/, as in *party*."],
+     ["Before any stressed vowel, as in *attack*","Before a stressed vowel, the /t/ stays clear."]]),
    Q("e5u3-q31","e5u3-l4",2,"*Did you* is often said /ˈdɪdʒu/. What is this process called?",3,[
-     ["Linking, which joins words","Linking joins a consonant to a vowel without changing the sound."],
-     ["Flapping, which makes a tap","Flapping affects /t/ and /d/ between vowels, producing a tap."],
-     ["Elision, which drops a sound from a word","Nothing is simply dropped. Two sounds fuse into a new one."],
-     ["Yod coalescence, a kind of assimilation","Right. /d/ and /j/ fuse into /dʒ/."]]),
+     ["Linking, which joins words","Linking joins a consonant to a vowel, but the sounds themselves don’t change."],
+     ["Flapping, which makes a tap","Flapping turns a /t/ or /d/ between vowels into a quick tap, and there’s no tap in /ˈdɪdʒu/."],
+     ["Elision, which drops a sound from a word","The speaker doesn’t just drop a sound here. Two sounds join and become a new one."],
+     ["Yod coalescence, a kind of assimilation","The /d/ of *did* and the /j/ of *you* join and become /dʒ/."]]),
    Q("e5u3-q32","e5u3-l4",2,"Which statement about *gonna* is correct?",1,[
-     ["It can replace *going to* in every sentence.","It cannot replace *going to* when *to* is a preposition, as in *I’m going to the market*."],
-     ["It can replace *going to* when a verb follows.","Right. For example, *I’m gonna call you*."],
-     ["It is an error that educated speakers never use.","Educated speakers use it in relaxed speech."],
-     ["It is the correct spelling for formal essays.","In formal essays, the full form is used."]]),
+     ["It can replace *going to* in every sentence.","*Gonna* can’t replace *going to* when *to* is a preposition, as in *I’m going to the market*."],
+     ["It can replace *going to* when a verb follows.","For example, you can say *I’m gonna call you*, because the verb *call* follows."],
+     ["It is an error that educated speakers never use.","Educated speakers use *gonna* too when their speech is relaxed."],
+     ["It is the correct spelling for formal essays.","Formal essays need the full form, *going to*."]]),
    Q("e5u3-q33","e5u3-l4",3,"Tomás writes in an essay: “Many people are gonna move to the city.” His tutor asks him to change it. What is the best explanation for the tutor?",0,[
-     ["It is fine in speech, but an essay needs *going to* or *will*.","Right. The choice depends on register, not on right or wrong."],
-     ["*Gonna* is not a real word, so it is always wrong.","It is a recorded informal form, widely used."],
-     ["*Gonna* is slower to say than *going to*.","It is faster. The issue is register."],
-     ["*Gonna* is only used by children and teenagers.","Adults use it all the time."]]),
+     ["It is fine in speech, but an essay needs *going to* or *will*.","*Gonna* isn’t wrong in general, but it doesn’t fit the register of an essay."],
+     ["*Gonna* is not a real word, so it is always wrong.","*Gonna* is a recorded informal form, and many people use it."],
+     ["*Gonna* is slower to say than *going to*.","*Gonna* is faster to say. The tutor’s point is about register."],
+     ["*Gonna* is only used by children and teenagers.","Adults say *gonna* all the time."]]),
    Q("e5u3-q34","e5u3-l4",2,"In fast speech, how does *ten boys* often sound?",3,[
-     ["/tɛn pɔɪz/","The /b/ keeps its voicing. The change happens to the /n/."],
-     ["/tɛŋ bɔɪz/","/n/ becomes /ŋ/ before /k/ or /ɡ/, as in *in case*. Before a lip sound it becomes /m/."],
-     ["/tɛ bɔɪz/","The /n/ does not drop. It changes its place."],
-     ["/tɛm bɔɪz/","Right. The /n/ takes the lip position of /b/, so it becomes /m/. This is assimilation."]]),
+     ["/tɛn pɔɪz/","The /b/ is still voiced in fast speech. The sound that changes is the /n/."],
+     ["/tɛŋ bɔɪz/","/n/ becomes /ŋ/ before /k/ or /ɡ/, as in *in case*. Before a lip sound, it becomes /m/."],
+     ["/tɛ bɔɪz/","Speakers don’t drop the /n/. They say it in a different place in the mouth."],
+     ["/tɛm bɔɪz/","You make /b/ with your lips, and the /n/ moves to the same place, so it becomes /m/. We call this assimilation."]]),
    Q("e5u3-q35","e5u3-l4",3,"A listener hears “Whaddaya want?” and does not understand. Which advice is best?",2,[
-     ["Ask the speaker to say it again in a more correct and careful way.","The speaker is using a normal fast form."],
-     ["Skip the sentence and move on to the next one.","It is better to learn to decode it."],
-     ["Learn the full form, *What do you want?*, and practice hearing it.","Right. Knowing the pattern helps the ear to expect it."],
-     ["Decide that the speaker has a bad accent.","The form is common, and it is not an accent problem."]]),
+     ["Ask the speaker to say it again in a more correct and careful way.","“Whaddaya want?” is a normal fast form, so the speaker isn’t saying anything incorrect."],
+     ["Skip the sentence and move on to the next one.","If the listener skips the sentence, they’ll have the same trouble next time. It’s better to learn how to decode it."],
+     ["Learn the full form, *What do you want?*, and practice hearing it.","Once you know this pattern, your ear can learn to expect it."],
+     ["Decide that the speaker has a bad accent.","“Whaddaya” is a common form, and it has nothing to do with a bad accent."]]),
    Q("e5u3-q36","e5u3-l4",3,"Two Americans say *latter* and *ladder*, and they sound the same. What explains this?",1,[
-     ["Linking","Linking joins words, not sounds inside a word."],
-     ["Flapping","Right. Before a weak vowel, GA turns both /t/ and /d/ into the same quick tap, so the two words can sound the same."],
-     ["Elision","No sound is dropped in these words."],
-     ["Stress timing","Rhythm is not the cause."]]),
+     ["Linking","Linking joins one word to the next. It doesn’t change the sounds inside a word."],
+     ["Flapping","Before a weak vowel, GA turns both /t/ and /d/ into the same quick tap, so the two words can sound the same."],
+     ["Elision","Elision means that a sound is dropped, and both words keep all their sounds here."],
+     ["Stress timing","Stress timing is about rhythm, and rhythm doesn’t make these two words sound the same."]]),
 
    /* ---- Lesson 5: intonation ---- */
    Q("e5u3-q37","e5u3-l5",1,"What is intonation?",0,[
-     ["The pattern of rises and falls in pitch over a phrase","Right. It works together with stress, but it is not the same."],
-     ["The strength of one syllable compared with the others in a word","That is word stress."],
-     ["The length of Japanese vowels","That is vowel length, or morae."],
-     ["The spelling of a question","Intonation is about speech, not spelling."]]),
+     ["The pattern of rises and falls in pitch over a phrase","Intonation works together with stress, but they’re two different things."],
+     ["The strength of one syllable compared with the others in a word","When one syllable is stronger than the others in a word, we call it word stress."],
+     ["The length of Japanese vowels","The length of Japanese vowels is a matter of vowel length, or morae."],
+     ["The spelling of a question","Intonation is something you hear in speech. Spelling doesn’t show it."]]),
    Q("e5u3-q38","e5u3-l5",1,"What tune does a **yes/no question** usually have?",1,[
-     ["A fall","A fall is more common for statements and wh-questions."],
-     ["A rise","Right. *Are you coming ↗?*"],
-     ["A flat tune","English tunes move on the nucleus."],
-     ["A rise on every word","The main rise is on the nucleus and the end."]]),
+     ["A fall","A fall is more common in statements and wh-questions."],
+     ["A rise","For example, your voice goes up at the end of *Are you coming ↗?*"],
+     ["A flat tune","In English, the pitch moves on the nucleus, so a question isn’t usually flat."],
+     ["A rise on every word","The voice doesn’t rise on every word. The main rise is on the nucleus and at the end."]]),
    Q("e5u3-q39","e5u3-l5",2,"What is the nucleus?",2,[
-     ["The first stressed word of a sentence","The nucleus can be anywhere, depending on the new information."],
-     ["The longest word in the phrase","Length does not decide it."],
-     ["The syllable where the main pitch movement starts","Right. In *I’m going to the STORE*, it is *STORE*."],
-     ["A weak syllable at the end of a phrase or sentence","The nucleus is a stressed syllable."]]),
+     ["The first stressed word of a sentence","The nucleus can be anywhere in the sentence. Its place depends on the new information."],
+     ["The longest word in the phrase","The length of a word doesn’t decide where the nucleus is."],
+     ["The syllable where the main pitch movement starts","In *I’m going to the STORE*, for example, the nucleus is *STORE*."],
+     ["A weak syllable at the end of a phrase or sentence","The nucleus is always a stressed syllable, so it can’t be a weak one."]]),
    Q("e5u3-q40","e5u3-l5",2,"Which tune fits the list “eggs, milk, bread and rice” best?",3,[
-     ["Every item falls, including the last.","That sounds as if each item is a separate, finished statement."],
-     ["Every item rises, including the last.","That sounds as if the list is not finished."],
-     ["All items are flat, with no movement.","English lists use movement."],
-     ["Each item rises, except the last, which falls.","Right. The rises say “more to come,” and the last fall says “finished.”"]]),
+     ["Every item falls, including the last.","If every item falls, each one sounds like a separate, finished statement."],
+     ["Every item rises, including the last.","If the last item rises too, it sounds as if the list isn’t finished."],
+     ["All items are flat, with no movement.","English speakers move their pitch when they say a list."],
+     ["Each item rises, except the last, which falls.","The rises tell the listener that there’s more to come, and the fall on *rice* says that the list is finished."]]),
    Q("e5u3-q41","e5u3-l5",2,"“Tomás found a jacket. The jacket was too small.” Why is *jacket* not stressed strongly in the second sentence?",1,[
-     ["Because it is a function word","*Jacket* is a noun and a content word."],
-     ["Because it is given information that was just mentioned","Right. The nucleus moves to the new information, *small*."],
-     ["Because the speaker forgot it","This is a regular pattern in speech."],
-     ["Because it is the subject of the sentence, and subjects are weak","Subjects can be stressed. Here *jacket* is weak because it was just mentioned."]]),
+     ["Because it is a function word","*Jacket* is a noun, so it’s a content word."],
+     ["Because it is given information that was just mentioned","*Jacket* isn’t new anymore, so the nucleus moves to the new information, *small*."],
+     ["Because the speaker forgot it","The speaker didn’t forget the word. This is a regular pattern in speech."],
+     ["Because it is the subject of the sentence, and subjects are weak","Subjects can be stressed. *Jacket* is weak here because it was just mentioned."]]),
    Q("e5u3-q42","e5u3-l5",3,"Mei says to Tomás: “You live in Lima, don’t you?” with a falling tune on *don’t you*. What does it most likely mean?",2,[
-     ["Mei has no idea where Tomás lives.","A falling tag shows that the speaker is fairly sure."],
-     ["Mei is asking a wh-question about his city.","This is a tag question, not a wh-question."],
-     ["Mei thinks he lives in Lima and expects agreement.","Right. A falling tag expects agreement. A rising tag would ask a real question."],
-     ["Mei is angry that Tomás lives in Lima.","The tune does not show anger by itself."]]),
+     ["Mei has no idea where Tomás lives.","The falling tag shows that Mei is fairly sure."],
+     ["Mei is asking a wh-question about his city.","*Don’t you* is a tag question, not a wh-question."],
+     ["Mei thinks he lives in Lima and expects agreement.","With a falling tag, Mei expects Tomás to agree. A rising tag would ask a real question."],
+     ["Mei is angry that Tomás lives in Lima.","A falling tune doesn’t show anger by itself."]]),
    Q("e5u3-q43","e5u3-l5",2,"Why may a learner add vowels to *strike*, as in *su-to-ra-i-ku*?",3,[
-     ["Because *strike* has more letters than sounds.","The problem is how the sounds combine, not the letters."],
-     ["Because the learner cannot say /s/, /t/ or /r/ alone.","Most learners can say each consonant. The problem is the group of three."],
-     ["Because *strike* is a loanword that keeps its foreign vowels in speech.","*Strike* is an English word."],
-     ["Their first language may not allow three consonants together.","Right. A vowel between the consonants makes each one easier, but it also adds syllables."]]),
+     ["Because *strike* has more letters than sounds.","The number of letters isn’t the problem. The learner has trouble with the way the sounds combine."],
+     ["Because the learner cannot say /s/, /t/ or /r/ alone.","Most learners can say each of these consonants alone. It’s hard to say all three together."],
+     ["Because *strike* is a loanword that keeps its foreign vowels in speech.","*Strike* is an English word, so it has no foreign vowels to keep."],
+     ["Their first language may not allow three consonants together.","A vowel between the consonants makes each one easier to say, but it also adds syllables to the word."]]),
    Q("e5u3-q44","e5u3-l5",3,"A learner’s English sounds flat even though all the sounds are right. Which three changes are most likely to help, according to this lesson?",0,[
-     ["Fewer added vowels, shorter weak syllables, a pitch move on the nucleus","Right. These match the three causes of flat-sounding English in this lesson: added vowels, even timing, and pitch in the wrong place."],
-     ["Speaking more loudly, speaking faster, and using more rising tunes","Loudness and speed do not fix the timing or the tune."],
-     ["Equal length for every syllable, and clear full vowels in all small words","That is the even timing that makes English sound flat. Weak syllables should be short, often with schwa."],
-     ["Stress on every word, and a pitch move at the end of each word","If every word is stressed, nothing stands out. English moves the pitch on one nucleus per chunk."]]),
+     ["Fewer added vowels, shorter weak syllables, a pitch move on the nucleus","In this lesson, English sounds flat for three reasons: added vowels, even timing, and pitch in the wrong place. Each of these changes helps with one of them."],
+     ["Speaking more loudly, speaking faster, and using more rising tunes","If the learner speaks louder and faster, the timing and the tune will still be wrong."],
+     ["Equal length for every syllable, and clear full vowels in all small words","Equal length for every syllable is the even timing that makes English sound flat. Weak syllables should be short, often with a schwa."],
+     ["Stress on every word, and a pitch move at the end of each word","If every word is stressed, no word stands out. In English, the pitch moves on one nucleus per chunk."]]),
    Q("e5u3-q45","e5u3-l5",3,"A friend says that statements with a rising tune, “uptalk,” are always a mistake. What is the best reply?",2,[
-     ["She is right. English statements only fall.","Many varieties use rising tunes on statements."],
-     ["She is right, but only in formal writing and speeches.","Tunes are about speech."],
-     ["It is common in some varieties, so it is a difference, not a mistake.","Right. The default tunes are a guide, but real speech varies."],
-     ["It happens only in learner English, not among native speakers.","Many native speakers use it."]])
+     ["She is right. English statements only fall.","In many varieties of English, people use rising tunes on statements."],
+     ["She is right, but only in formal writing and speeches.","Tunes belong to speech, so they don’t apply to formal writing."],
+     ["It is common in some varieties, so it is a difference, not a mistake.","The default tunes are a useful guide, but real speech varies."],
+     ["It happens only in learner English, not among native speakers.","Many native speakers use uptalk too."]])
   ]
 });
 })();

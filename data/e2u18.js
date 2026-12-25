@@ -82,37 +82,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l1-x1", after:2, type:"sort", q:"Which job does each part of a constitution mainly do?", buckets:["Create institutions","Limit power","State rights","Express identity"], items:[
-      {t:"“There shall be a Supreme Court of nine judges.”", b:0, why:"It sets up a body and says how big it is: creating an institution."},
-      {t:"“Parliament may not pass a law that extends its own term of office.”", b:1, why:"It forbids the legislature from doing something that would keep it in power longer. That limits power."},
-      {t:"“Everyone has the right to basic education.”", b:2, why:"It is written as a right that belongs to everyone."},
-      {t:"“We, the people, mindful of our shared history and many languages…”", b:3, why:"Preambles like this say who “the people” are. That is the identity job."},
-      {t:"“The National Assembly consists of 300 members elected for five years.”", b:0, why:"It creates the legislature and says how it is formed."},
+      {t:"“There shall be a Supreme Court of nine judges.”", b:0, why:"This rule sets up a new body and says how many judges it has, so it creates an institution."},
+      {t:"“Parliament may not pass a law that extends its own term of office.”", b:1, why:"Parliament might want to stay in power longer, and this rule doesn’t let it. That limits power."},
+      {t:"“Everyone has the right to basic education.”", b:2, why:"The rule starts with “everyone has the right”, so it states a right that belongs to all people."},
+      {t:"“We, the people, mindful of our shared history and many languages…”", b:3, why:"Many preambles say who “the people” are, as this one does. They express a country’s identity."},
+      {t:"“The National Assembly consists of 300 members elected for five years.”", b:0, why:"This rule creates the legislature and says how its members are chosen."},
       {t:"“The President may serve no more than two terms.”", b:1, why:"A term limit restricts how long one person can hold power."}
     ]},
     {id:"e2u18-l1-x2", after:3, type:"mcq", q:"Which statement about the United Kingdom’s constitution is accurate?", options:[
-      {t:"It is uncodified: its rules are in several laws, court decisions and conventions.", ok:true, why:"Right. The basic rules exist and are mostly written down, but not in one document."},
-      {t:"It does not exist, because there is no document called “the constitution”.", why:"A constitution is a set of basic rules, wherever they are written. The United Kingdom has these rules."},
-      {t:"It is codified in the Parliament Acts of 1911 and 1949, which together form its single main text.", why:"Those Acts are two important sources, but they cover only part of the rules. No single document holds them all."},
-      {t:"Nothing in it is written down; it is all conventions.", why:"Conventions are one source. Most rules are in written laws and court decisions."}
+      {t:"It is uncodified: its rules are in several laws, court decisions and conventions.", ok:true, why:"The basic rules exist, and most of them are written down. They just aren’t all in one document."},
+      {t:"It does not exist, because there is no document called “the constitution”.", why:"A constitution is a set of basic rules, wherever they’re written. The United Kingdom does have these rules."},
+      {t:"It is codified in the Parliament Acts of 1911 and 1949, which together form its single main text.", why:"The two Acts are important sources, but they only cover part of the rules. No single document holds them all."},
+      {t:"Nothing in it is written down; it is all conventions.", why:"Conventions are only one source. Most of the rules are in written laws and court decisions."}
     ]},
     {id:"e2u18-l1-x3", after:3, type:"match", q:"Match each country to how its basic constitutional rules are kept.", pairs:[
-      ["Japan","One codified document in force since 1947","Japan’s constitution is a single document. It has never been amended."],
-      ["Israel","A series of Basic Laws passed one at a time since 1958","Israel has no single constitutional document. It has built a set of Basic Laws over time."],
-      ["New Zealand","A 1986 Act, other laws, the Treaty of Waitangi and conventions","New Zealand’s rules are uncodified and spread across several sources."],
-      ["South Africa","One codified document from 1996 with 14 chapters","South Africa wrote a new constitution after apartheid ended. It is one single document."]
+      ["Japan","One codified document in force since 1947","Japan’s constitution is a single document, and it has never been amended."],
+      ["Israel","A series of Basic Laws passed one at a time since 1958","Israel doesn’t have one single constitutional document. It has built up a set of Basic Laws over time."],
+      ["New Zealand","A 1986 Act, other laws, the Treaty of Waitangi and conventions","New Zealand’s rules are uncodified, so you’ll find them in several different sources."],
+      ["South Africa","One codified document from 1996 with 14 chapters","South Africa wrote a new constitution after apartheid ended, and it’s one single document."]
     ]},
     {id:"e2u18-l1-x4", after:4, type:"spot", q:"A student wrote this summary. Tap the parts that are wrong.", ask:"is wrong", parts:[
-      "Constitutions ", {t:"create institutions and limit their power", flag:false, why:"Correct. These are two of the five main jobs."}, ". ",
-      {t:"A country with no single constitutional document has no constitution", flag:true, why:"Wrong. It has an uncodified constitution, with rules spread across several sources."}, ". ",
-      {t:"A constitutional convention is an unwritten rule. Leaders follow it because everyone expects them to", flag:false, why:"Correct. That is the meaning of a convention."}, ". ",
-      {t:"If a right is in the constitution, the government always respects it", flag:true, why:"Wrong. Some constitutions are not followed. The Soviet constitution of 1936 listed freedoms that the state did not respect."}, ". ",
-      {t:"Most national constitutions last for more than a century", flag:true, why:"Wrong. Research from the Comparative Constitutions Project found that only about half of national constitutions last more than 19 years."}, "."
+      "Constitutions ", {t:"create institutions and limit their power", flag:false, why:"The student is right. These are two of the five main jobs of a constitution."}, ". ",
+      {t:"A country with no single constitutional document has no constitution", flag:true, why:"A country like this has an uncodified constitution, with rules spread across several sources."}, ". ",
+      {t:"A constitutional convention is an unwritten rule. Leaders follow it because everyone expects them to", flag:false, why:"The student explains the word “convention” correctly here."}, ". ",
+      {t:"If a right is in the constitution, the government always respects it", flag:true, why:"Some governments don’t follow their constitution. The Soviet constitution of 1936 listed freedoms that the state didn’t respect."}, ". ",
+      {t:"Most national constitutions last for more than a century", flag:true, why:"Most constitutions don’t last that long. The Comparative Constitutions Project found that only about half of national constitutions last more than 19 years."}, "."
     ]},
     {id:"e2u18-l1-x5", after:4, type:"mcq", q:"Country R’s constitution promises a free press. Yet journalists who criticize the government are often jailed, and the courts never stop it. What is the best description?", options:[
-      {t:"The constitution on paper differs from practice. The text does not limit the people in power.", ok:true, why:"Right. Promises on paper matter only if institutions such as courts and the public make leaders keep them."},
-      {t:"Country R has no constitution.", why:"It has one: a document that sets out rules and rights. The problem is that the rules are not followed."},
-      {t:"Country R has an uncodified constitution.", why:"Codified or uncodified describes where rules are written. It says nothing about whether they are followed."},
-      {t:"A free press is not a constitutional right in any country, so the promise in Country R’s text has no meaning.", why:"Many constitutions do protect press freedom. The issue here is the gap between text and practice."}
+      {t:"The constitution on paper differs from practice. The text does not limit the people in power.", ok:true, why:"Promises on paper only matter if someone makes leaders keep them. That can be the courts, other institutions or the public."},
+      {t:"Country R has no constitution.", why:"Country R does have a constitution, because a document sets out its rules and rights. The problem is that the rules aren’t followed."},
+      {t:"Country R has an uncodified constitution.", why:"“Codified” and “uncodified” tell you where the rules are written. They don’t say whether anyone follows them."},
+      {t:"A free press is not a constitutional right in any country, so the promise in Country R’s text has no meaning.", why:"Many constitutions do protect press freedom. The problem here is the gap between the text and what really happens."}
     ]},
     {id:"e2u18-l1-x6", after:5, type:"explain", q:"A friend says: “The United Kingdom has no constitution, because it never wrote one.” Explain why a political scientist would disagree.", size:"3–4 sentences", model:"A constitution is the set of basic rules that creates a government, gives it powers and limits them. The United Kingdom has those rules, so it has a constitution. Its constitution is uncodified: the rules are spread across ordinary laws such as the Parliament Acts, court decisions and conventions, instead of one document. Most of these rules are written down, so “unwritten” is also misleading.", points:["Defines a constitution as basic rules, not one document","Says the UK’s constitution is uncodified","Names at least two sources, such as laws, court decisions or conventions","Notes that most of the rules are written down"]}
    ],
@@ -194,36 +194,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l2-x1", after:2, type:"order", q:"Put the steps for amending Japan’s constitution (Article 96) in the correct order.", items:[
-      {t:"A draft amendment is proposed in the Diet", why:"Amendments must start in the Diet, Japan’s legislature."},
-      {t:"Two-thirds or more of all members of each house vote for it", why:"Both houses must reach a two-thirds supermajority of all their members."},
-      {t:"It is put to the people in a referendum", why:"After the Diet, voters must ratify the change."},
-      {t:"A majority of votes cast approve it", why:"The referendum needs a majority of the votes cast."},
-      {t:"The Emperor promulgates it in the name of the people", why:"Promulgation, the formal announcement, is the last step. It is a ceremonial act."}
+      {t:"A draft amendment is proposed in the Diet", why:"Amendments have to start in the Diet, which is Japan’s legislature."},
+      {t:"Two-thirds or more of all members of each house vote for it", why:"Both houses need a supermajority of two-thirds of all their members."},
+      {t:"It is put to the people in a referendum", why:"When the Diet has agreed, the voters have to ratify the change."},
+      {t:"A majority of votes cast approve it", why:"More than half of the votes cast in the referendum have to be yes."},
+      {t:"The Emperor promulgates it in the name of the people", why:"To promulgate something means to announce it formally. This is a ceremonial act, and it comes last."}
     ]},
-    {id:"e2u18-l2-x2", after:3, type:"number", q:"South Africa’s National Assembly has 400 members. To amend the Bill of Rights, at least two-thirds of all members must vote yes (and six provinces must agree in the second chamber). What is the smallest number of yes votes needed in the National Assembly?", answer:267, tol:0, unit:"votes", why:"Two-thirds of 400 = 400 × 2 ÷ 3 = 266.67. A vote can’t be split, so round up: 267 votes.", wrongs:[
-      {v:266, tol:0, why:"266 is less than 266.67, so it falls short of two-thirds. Always round up for a supermajority."},
+    {id:"e2u18-l2-x2", after:3, type:"number", q:"South Africa’s National Assembly has 400 members. To amend the Bill of Rights, at least two-thirds of all members must vote yes (and six provinces must agree in the second chamber). What is the smallest number of yes votes needed in the National Assembly?", answer:267, tol:0, unit:"votes", why:"Work out two-thirds of 400: 400 × 2 ÷ 3 = 266.67. You can’t split a vote, so round up to 267 votes.", wrongs:[
+      {v:266, tol:0, why:"266 is less than 266.67, so it’s just below two-thirds. Always round up for a supermajority."},
       {v:201, tol:0, why:"201 is a simple majority of all members. A constitutional amendment needs two-thirds."},
-      {v:300, tol:0, why:"300 is 75%, the level needed to change section 1. The Bill of Rights needs two-thirds."},
-      {v:133, tol:1, why:"About 133 is one-third. Two-thirds is twice as many."}
+      {v:300, tol:0, why:"300 is 75%, which you’d need to change section 1. The Bill of Rights needs two-thirds."},
+      {v:133, tol:1, why:"You found about one-third, which is 133. Two-thirds is twice as many."}
     ]},
     {id:"e2u18-l2-x3", after:4, type:"mcq", q:"Germany’s Basic Law says no amendment may touch the principles of human dignity, democracy and federalism. What is this kind of rule called?", options:[
-      {t:"A constitutional convention", why:"A convention is unwritten. This rule is written in Article 79(3)."},
-      {t:"An unamendable or “eternity” clause", ok:true, why:"Right. It protects certain principles from any amendment, however large the majority."},
-      {t:"A double majority", why:"A double majority is a referendum rule, as in Australia. This rule forbids some changes completely."},
-      {t:"The basic structure doctrine", why:"That doctrine was created by India’s Supreme Court, not written into Germany’s text."}
+      {t:"A constitutional convention", why:"Conventions are unwritten, but this rule is written down in Article 79(3)."},
+      {t:"An unamendable or “eternity” clause", ok:true, why:"A clause like this protects certain principles from every amendment. It doesn’t matter how large the majority is."},
+      {t:"A double majority", why:"A double majority is a rule for referendums, as in Australia. Germany’s rule forbids some changes completely."},
+      {t:"The basic structure doctrine", why:"India’s Supreme Court created that doctrine. It isn’t written into Germany’s text."}
     ]},
     {id:"e2u18-l2-x4", after:4, type:"match", q:"Match each country to the way it protects its constitution.", pairs:[
-      ["Australia","Referendum with a double majority: voters nationally and in most states","Section 128 needs a national majority and a majority in at least four of six states."],
-      ["United States","Two-thirds of both houses of Congress, then three-quarters of the states","Article V gives the states a central role."],
+      ["Australia","Referendum with a double majority: voters nationally and in most states","Section 128 asks for a national majority and also a majority in at least four of the six states."],
+      ["United States","Two-thirds of both houses of Congress, then three-quarters of the states","Under Article V, the states play a central role in any amendment."],
       ["India","A court doctrine that protects the “basic structure”","The Supreme Court set this limit in 1973, in the Kesavananda Bharati case."],
-      ["Brazil","“Stone clauses” that forbid abolishing federalism or the vote","The 1988 constitution lists principles that no amendment may abolish."]
+      ["Brazil","“Stone clauses” that forbid abolishing federalism or the vote","Brazil’s 1988 constitution lists principles that no amendment may abolish."]
     ]},
     {id:"e2u18-l2-x5", after:5, type:"sort", q:"Is each change a formal amendment or a change without amendment?", buckets:["Formal amendment","Change without amendment"], items:[
-      {t:"Voters approve a new article in a referendum after a two-thirds vote in the legislature", b:0, why:"The text itself changes through the formal procedure."},
-      {t:"A top court gives a new reading of an old article", b:1, why:"The words stay the same. The meaning applied to them changes."},
-      {t:"Leaders stop following a long-standing unwritten practice", b:1, why:"Conventions are not in the text, so their decline changes practice without amendment."},
-      {t:"A government adopts a new official interpretation of an article", b:1, why:"Like Japan’s 2014 reading of Article 9, this changes how the text is applied, not the text."},
-      {t:"The legislature and three-quarters of the states approve new wording", b:0, why:"This is the formal United States procedure, which changes the text."}
+      {t:"Voters approve a new article in a referendum after a two-thirds vote in the legislature", b:0, why:"The voters and the legislature follow the formal procedure, and the text itself changes."},
+      {t:"A top court gives a new reading of an old article", b:1, why:"The words of the article stay the same. The court only changes what they’re taken to mean."},
+      {t:"Leaders stop following a long-standing unwritten practice", b:1, why:"Unwritten practices aren’t in the text. If leaders stop following one, the constitution works differently without any amendment."},
+      {t:"A government adopts a new official interpretation of an article", b:1, why:"Japan did this with Article 9 in 2014. The article is applied in a new way, but its text stays the same."},
+      {t:"The legislature and three-quarters of the states approve new wording", b:0, why:"This is the formal procedure in the United States, and it changes the text."}
     ]},
     {id:"e2u18-l2-x6", after:5, type:"explain", q:"Why do most constitutions make amendment harder than passing an ordinary law? Give one reason for, and one cost of, this design.", size:"3–4 sentences", model:"Constitutions set the rules that decide who holds power and how. If a simple majority could change them, the winners of one election could rewrite the rules to keep power or remove rights. Entrenchment, through supermajorities, referendums or regional approval, protects the basic rules from a passing majority. The cost is that useful or widely wanted changes also become hard, and present voters may be bound by choices made long ago.", points:["Says entrenchment protects the basic rules or rights from a temporary majority","Names a tool such as a supermajority, referendum or regional approval","Names a cost, such as blocking wanted changes or binding future generations"]}
    ],
@@ -306,37 +306,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l3-x1", after:3, type:"sort", q:"Sort each description into the arrangement it best fits.", buckets:["Unitary (centralized or decentralized)","Devolved","Federal"], items:[
-      {t:"Regional governments run hospitals under a national law. Parliament can change that law by a simple majority.", b:0, why:"Real tasks, but given by ordinary national law: decentralized unitary."},
-      {t:"The constitution lists the provinces’ powers, and changing the list needs most provinces to agree.", b:2, why:"Power divided by the constitution and protected from the center: federal."},
-      {t:"An elected regional parliament makes some laws, under a national act that could in law be repealed.", b:1, why:"The center passed on law-making power but kept final legal authority. That is devolution."},
-      {t:"Every school follows one national plan, set by the education ministry in the capital.", b:0, why:"Central control of a major policy fits a centralized unitary state."},
-      {t:"A national second chamber gives each state the same number of senators, and states have their own constitutions.", b:2, why:"Equal regional representation and state constitutions are typical features of federations."}
+      {t:"Regional governments run hospitals under a national law. Parliament can change that law by a simple majority.", b:0, why:"The regions have real tasks, but they got them from an ordinary national law. That makes this a decentralized unitary state."},
+      {t:"The constitution lists the provinces’ powers, and changing the list needs most provinces to agree.", b:2, why:"The constitution divides the power, and the center can’t change that alone. This is a federal arrangement."},
+      {t:"An elected regional parliament makes some laws, under a national act that could in law be repealed.", b:1, why:"The center passed on some law-making power, but it could legally take it back. This is called devolution."},
+      {t:"Every school follows one national plan, set by the education ministry in the capital.", b:0, why:"The capital controls a major policy for the whole country, as in a centralized unitary state."},
+      {t:"A national second chamber gives each state the same number of senators, and states have their own constitutions.", b:2, why:"Federations often give every state the same number of seats and let states have their own constitutions."}
     ]},
     {id:"e2u18-l3-x2", after:2, type:"mcq", q:"What is the most important difference between a federal state and a unitary state?", options:[
-      {t:"Federal states have regions; unitary states do not.", why:"Almost all unitary states have regions too, such as Japan’s prefectures."},
-      {t:"In a federal state, the constitution protects the regions’ powers from the national government.", ok:true, why:"Right. In a unitary state, regional powers come from national law and can be changed by the center."},
-      {t:"Federal states are always larger.", why:"Many federations are large, but Switzerland and Belgium are small. Size is not the test."},
-      {t:"Unitary states cannot hold regional elections; their regional leaders are always appointed by the center.", why:"Many unitary states hold regional elections. Japan and Indonesia do."}
+      {t:"Federal states have regions; unitary states do not.", why:"Almost all unitary states have regions too. Japan has its prefectures, for example."},
+      {t:"In a federal state, the constitution protects the regions’ powers from the national government.", ok:true, why:"In a unitary state, the regions get their powers from national law, so the center can change them."},
+      {t:"Federal states are always larger.", why:"Many federations are large, but Switzerland and Belgium are small. Size doesn’t decide it."},
+      {t:"Unitary states cannot hold regional elections; their regional leaders are always appointed by the center.", why:"Many unitary states hold regional elections, and Japan and Indonesia are two examples."}
     ]},
     {id:"e2u18-l3-x3", after:3, type:"match", q:"Match each country to its arrangement.", pairs:[
       ["Nigeria","A federation of 36 states and a Federal Capital Territory","Nigeria’s constitution divides power between the federal government and the states."],
-      ["Japan","A unitary state with 47 prefectures","Prefectures elect their governors and assemblies. But their powers come from national law."],
-      ["United Kingdom","A unitary state with devolved parliaments and assemblies","Scotland, Wales and Northern Ireland received devolved powers by laws passed in 1998."],
-      ["Kenya","A devolved system with 47 counties protected by the constitution","The 2010 constitution created county governments and a Senate for them. Scholars disagree on the right label for Kenya."]
+      ["Japan","A unitary state with 47 prefectures","People in each prefecture elect a governor and an assembly. But the prefectures’ powers come from national law."],
+      ["United Kingdom","A unitary state with devolved parliaments and assemblies","Scotland, Wales and Northern Ireland received devolved powers through laws passed in 1998."],
+      ["Kenya","A devolved system with 47 counties protected by the constitution","The 2010 constitution created county governments and a Senate that represents them. Scholars disagree on what to call Kenya’s system."]
     ]},
     {id:"e2u18-l3-x4", after:2, type:"mcq", q:"A large, diverse country with one central government rewrites its constitution to give strong, protected powers to regions with different languages, hoping to keep them inside the country. In Stepan’s terms, what kind of federalism is this?", options:[
-      {t:"Coming-together federalism", why:"Coming-together federations form when separate units choose to unite. This country was already one state."},
-      {t:"A confederation", why:"In a confederation, members keep almost all power. Here a central government remains and shares power."},
-      {t:"Holding-together federalism", ok:true, why:"Right. An existing state divides power to keep diverse regions inside it, as India, Belgium and Spain did in different ways."},
-      {t:"Devolution", why:"Devolution is usually done by ordinary national law. Here the powers are protected in the constitution, which makes the change federal."}
+      {t:"Coming-together federalism", why:"In coming-together federalism, separate units choose to unite. This country was already one state."},
+      {t:"A confederation", why:"In a confederation, the members keep almost all the power. Here, a central government remains and shares its power."},
+      {t:"Holding-together federalism", ok:true, why:"A state that already exists divides its power so that its different regions stay. India, Belgium and Spain each did this in their own way."},
+      {t:"Devolution", why:"Devolution is usually done with an ordinary national law. Here, the constitution protects the regions’ powers, so the change is federal."}
     ]},
     {id:"e2u18-l3-x5", after:4, type:"spot", q:"Tap the claims in this short article that are not supported.", ask:"is unsupported", parts:[
       "Country P is debating a move to federalism. ",
-      {t:"Supporters say decisions would be made closer to the people they affect", flag:false, why:"This is a standard argument for federalism, fairly reported as what supporters say."}, ". ",
-      {t:"Critics worry that laws could differ from region to region", flag:false, why:"The patchwork concern is a standard argument against federalism."}, ". ",
-      {t:"Research proves that federal countries are always richer", flag:true, why:"No such proof exists. The evidence on federalism’s effects is mixed and depends on design and history."}, ". ",
-      {t:"Since Country P has provinces, it is already federal", flag:true, why:"Unitary states have provinces too. The test is whether the constitution protects their powers."}, " ",
-      {t:"A federal change would need a new or amended constitution", flag:false, why:"Federal powers are set in the constitution, so this is accurate."}, "."
+      {t:"Supporters say decisions would be made closer to the people they affect", flag:false, why:"This is a common argument for federalism, and the article fairly says that it comes from supporters."}, ". ",
+      {t:"Critics worry that laws could differ from region to region", flag:false, why:"Critics of federalism often make this argument. They worry about a patchwork of different laws."}, ". ",
+      {t:"Research proves that federal countries are always richer", flag:true, why:"Nobody has proved this. The evidence on what federalism does is mixed, and it depends on a country’s design and history."}, ". ",
+      {t:"Since Country P has provinces, it is already federal", flag:true, why:"Unitary states have provinces too. To be federal, a country’s constitution has to protect the provinces’ powers."}, " ",
+      {t:"A federal change would need a new or amended constitution", flag:false, why:"This is accurate, because federal powers are set out in the constitution."}, "."
     ]},
     {id:"e2u18-l3-x6", after:5, type:"explain", q:"Scotland has its own parliament that makes laws. Explain why the United Kingdom is still usually called a unitary state.", size:"3–4 sentences", model:"The Scottish Parliament’s powers come from a law passed by the UK Parliament in 1998. That is devolution: the center transferred powers it still legally holds. In principle, the UK Parliament could change or remove those powers by its own law, which is the test of a unitary state. In practice, a convention says it will not normally legislate on devolved matters without consent, so the arrangement is more stable than the law alone suggests.", points:["Says Scotland’s powers come from a national law (devolution)","Explains the test: the center can in law change or remove them","Contrasts this with a federation, where the constitution protects regional powers","Mentions the convention or practical limits"]}
    ],
@@ -419,38 +419,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l4-x1", after:1, type:"sort", q:"Which branch of government does each task belong to?", buckets:["Legislature","Executive","Judiciary"], items:[
-      {t:"Debating and passing a new law on road safety", b:0, why:"Making laws is the legislature’s job."},
-      {t:"A ministry hiring inspectors to enforce the road safety law", b:1, why:"Carrying out laws is the executive’s job, through ministries and the civil service."},
-      {t:"Deciding whether a driver broke the road safety law", b:2, why:"Judging disputes about the law is the courts’ job."},
-      {t:"Approving the national budget", b:0, why:"Approving budgets is a core power of legislatures."},
-      {t:"Deciding whether the road safety law fits the constitution", b:2, why:"Reviewing laws against the constitution is a court power (judicial review)."},
-      {t:"Negotiating a treaty with another country", b:1, why:"The executive usually negotiates treaties. In many countries the legislature must then approve them."}
+      {t:"Debating and passing a new law on road safety", b:0, why:"Debating and passing laws is the legislature’s job."},
+      {t:"A ministry hiring inspectors to enforce the road safety law", b:1, why:"The executive carries out the laws through its ministries and the civil service."},
+      {t:"Deciding whether a driver broke the road safety law", b:2, why:"When there’s a dispute about whether someone broke the law, the courts decide."},
+      {t:"Approving the national budget", b:0, why:"Legislatures approve the budget, and that’s one of their core powers."},
+      {t:"Deciding whether the road safety law fits the constitution", b:2, why:"A court can check whether a law fits the constitution. This power is called judicial review."},
+      {t:"Negotiating a treaty with another country", b:1, why:"The executive usually negotiates treaties. In many countries, the legislature must approve them afterwards."}
     ]},
     {id:"e2u18-l4-x2", after:3, type:"match", q:"Match each check to who is being checked.", pairs:[
-      ["A president vetoes a bill","The legislature","The veto lets the executive block the legislature’s bill."],
-      ["A court declares a law unconstitutional","The legislature, through its law","Judicial review lets courts cancel laws that break the constitution."],
-      ["A legislature removes a president through impeachment","The executive","Impeachment is the legislature’s strongest check on a president."],
-      ["The executive appoints judges","The courts","Appointment gives the executive some influence over who serves as a judge."]
+      ["A president vetoes a bill","The legislature","With a veto, the executive can block a bill that the legislature has passed."],
+      ["A court declares a law unconstitutional","The legislature, through its law","Through judicial review, courts can cancel laws that break the constitution."],
+      ["A legislature removes a president through impeachment","The executive","Impeachment is the strongest check that a legislature has on a president."],
+      ["The executive appoints judges","The courts","The executive has some influence over the courts, because it can choose who serves as a judge."]
     ]},
     {id:"e2u18-l4-x3", after:2, type:"mcq", q:"What was Montesquieu’s main argument for separating powers?", options:[
-      {t:"Separation makes government faster and cheaper.", why:"He was concerned with liberty, not speed. Separation often makes government slower."},
-      {t:"Kings should hold all three powers, so that the state can act quickly and speak with a single voice.", why:"He argued the opposite: power held in one place threatens liberty."},
-      {t:"People are free only when different hands hold the power to make laws, carry them out and judge.", ok:true, why:"Right. If one body holds all three, nothing stops it from abusing power."},
-      {t:"Judges should be elected every year.", why:"He did not argue this. His point was about who holds which power."}
+      {t:"Separation makes government faster and cheaper.", why:"Montesquieu cared about liberty and not about speed. Separation often makes government slower."},
+      {t:"Kings should hold all three powers, so that the state can act quickly and speak with a single voice.", why:"Montesquieu argued the opposite. He thought that liberty is in danger when one person or body holds all the power."},
+      {t:"People are free only when different hands hold the power to make laws, carry them out and judge.", ok:true, why:"If one body holds all three powers, nobody can stop it from abusing them."},
+      {t:"Judges should be elected every year.", why:"Montesquieu didn’t argue for this. He cared about who holds which power."}
     ]},
     {id:"e2u18-l4-x4", after:4, type:"mcq", q:"In Country N, the prime minister and ministers are members of parliament, and the government must keep parliament’s support to stay in office. What does this show?", options:[
-      {t:"A fusion of powers between the executive and the legislature", ok:true, why:"Correct. This is typical of parliamentary systems such as India, Japan and Canada."},
-      {t:"A strict separation of powers", why:"Strict separation is typical of presidential systems. There, voters elect the president on their own."},
-      {t:"A country with no courts", why:"Nothing here is about courts. Parliamentary systems also have independent courts."},
-      {t:"A federal system", why:"Federalism is about national and regional levels. It is not about how the government relates to parliament."}
+      {t:"A fusion of powers between the executive and the legislature", ok:true, why:"The executive comes out of the legislature and depends on it. This is typical of parliamentary systems such as India, Japan and Canada."},
+      {t:"A strict separation of powers", why:"Strict separation is typical of presidential systems, where voters elect the president separately."},
+      {t:"A country with no courts", why:"The description doesn’t mention courts. Parliamentary systems have independent courts too."},
+      {t:"A federal system", why:"Federalism is about national and regional levels. It doesn’t describe how the government relates to parliament."}
     ]},
     {id:"e2u18-l4-x5", after:5, type:"sort", q:"Is each body one of the three branches, or an independent institution outside them?", buckets:["One of the three branches","Independent institution"], items:[
-      {t:"The national parliament", b:0, why:"The parliament is the legislature."},
-      {t:"An electoral commission that runs elections", b:1, why:"Election commissions are usually set up so the government cannot control them."},
-      {t:"An auditor-general who checks how public money is spent", b:1, why:"Audit offices like South Africa’s Auditor-General are independent watchdogs."},
-      {t:"The supreme court", b:0, why:"The top court is part of the judiciary."},
-      {t:"An ombudsman who investigates complaints about public services", b:1, why:"Ombudsmen, like South Africa’s Public Protector, watch over the government from outside it."},
-      {t:"The ministry of health", b:0, why:"Ministries are part of the executive."}
+      {t:"The national parliament", b:0, why:"The national parliament makes the laws, so it’s the legislature."},
+      {t:"An electoral commission that runs elections", b:1, why:"Election commissions are usually set up so that the government can’t control them."},
+      {t:"An auditor-general who checks how public money is spent", b:1, why:"Audit offices watch how the government spends money, and they’re independent. South Africa’s Auditor-General is one example."},
+      {t:"The supreme court", b:0, why:"The supreme court is the top court, so it’s part of the judiciary."},
+      {t:"An ombudsman who investigates complaints about public services", b:1, why:"An ombudsman watches the government from outside. South Africa has one called the Public Protector."},
+      {t:"The ministry of health", b:0, why:"Ministries carry out the government’s work, so they’re part of the executive."}
     ]},
     {id:"e2u18-l4-x6", after:5, type:"explain", q:"Explain the difference between the separation of powers and checks and balances. Use one example.", size:"3–4 sentences", model:"The separation of powers means that making laws, carrying them out and judging disputes are given to different bodies: the legislature, the executive and the courts. Checks and balances are the ways those bodies can limit each other, so none of them acts without limit in its own area. For example, a legislature passes a bill, but the president can veto it, and the legislature can override the veto with a supermajority. Separation divides the power; checks make the parts watch each other.", points:["Defines separation as giving the three jobs to different bodies","Defines checks as ways the branches limit each other","Gives a correct example of a check","Shows how the two ideas work together"]}
    ],
@@ -536,35 +536,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l5-x1", after:2, type:"order", q:"Put the steps of forming a government in a typical parliamentary system in order.", items:[
-      {t:"Voters elect the members of parliament", why:"Everything starts with the parliamentary election."},
-      {t:"Parties work out who can command a majority", why:"If no party has a majority, this step can include coalition talks."},
-      {t:"The head of state appoints (or parliament elects) the prime minister", why:"The formal step depends on the country, but it follows the majority."},
-      {t:"The prime minister chooses the cabinet ministers", why:"The cabinet is formed after the prime minister is in place."},
-      {t:"The government governs while it keeps parliament’s confidence", why:"Its time in office depends on keeping majority support."}
+      {t:"Voters elect the members of parliament", why:"Voters have to choose a parliament before anything else can happen."},
+      {t:"Parties work out who can command a majority", why:"If no party has a majority, the parties may hold coalition talks at this point."},
+      {t:"The head of state appoints (or parliament elects) the prime minister", why:"Whether the head of state or parliament does this depends on the country. In both cases, it’s someone who has a majority."},
+      {t:"The prime minister chooses the cabinet ministers", why:"The prime minister has to be in office first and can then choose the ministers."},
+      {t:"The government governs while it keeps parliament’s confidence", why:"A government can only stay in office while a majority in parliament supports it."}
     ]},
     {id:"e2u18-l5-x2", after:3, type:"match", q:"Match each country to its head of state.", pairs:[
-      ["Japan","A hereditary emperor","The Emperor is a symbol of the state with no powers related to government."],
-      ["Malaysia","A king chosen for five years by the Conference of Rulers","The nine state rulers choose one of themselves."],
-      ["India","A president elected by members of the national and state legislatures","The President of India is chosen by an electoral college."],
-      ["Australia","The monarch, represented by a governor-general","Australia is a constitutional monarchy with a governor-general."]
+      ["Japan","A hereditary emperor","Japan’s Emperor is a symbol of the state and has no powers related to government."],
+      ["Malaysia","A king chosen for five years by the Conference of Rulers","Malaysia has nine state rulers, and they choose one of themselves as king."],
+      ["India","A president elected by members of the national and state legislatures","The members of the national and state legislatures form an electoral college, which chooses India’s president."],
+      ["Australia","The monarch, represented by a governor-general","Australia is a constitutional monarchy, and a governor-general acts for the monarch there."]
     ]},
-    {id:"e2u18-l5-x3", after:4, type:"number", q:"A parliament has 450 seats. What is the smallest number of seats that forms a majority?", answer:226, tol:0, unit:"seats", why:"Half of 450 is 225. A majority must be more than half, so 226 seats.", wrongs:[
-      {v:225, tol:0, why:"225 is exactly half. A tie is not a majority; you need one more."},
-      {v:300, tol:0, why:"300 is two-thirds, a supermajority. To form a government you need only a simple majority."},
-      {v:451, tol:0, why:"That is more than the whole parliament. Halve 450, then add one."}
+    {id:"e2u18-l5-x3", after:4, type:"number", q:"A parliament has 450 seats. What is the smallest number of seats that forms a majority?", answer:226, tol:0, unit:"seats", why:"Half of 450 is 225. A majority has to be more than half, so you need 226 seats.", wrongs:[
+      {v:225, tol:0, why:"225 is exactly half of the seats, which would be a tie. You need one more for a majority."},
+      {v:300, tol:0, why:"300 is two-thirds, which is a supermajority. You only need a simple majority to form a government."},
+      {v:451, tol:0, why:"That’s more seats than the whole parliament has. Halve 450, then add one."}
     ]},
     {id:"e2u18-l5-x4", after:4, type:"mcq", q:"In Germany, opposition parties want to remove the chancellor, but they cannot agree on who should replace her or him. What happens under Article 67?", options:[
-      {t:"They can remove the chancellor anyway, and the president governs until an election", why:"Article 67 does not allow removal without a successor."},
-      {t:"They cannot remove the chancellor unless they elect a successor in the same vote", ok:true, why:"Correct. That is the constructive vote of no confidence. It prevents a government falling with no replacement."},
-      {t:"The courts choose a new chancellor", why:"Courts play no role in choosing the chancellor."},
-      {t:"The chancellor must call a referendum", why:"No referendum is involved. The Bundestag decides."}
+      {t:"They can remove the chancellor anyway, and the president governs until an election", why:"Article 67 doesn’t let them remove the chancellor without electing a successor."},
+      {t:"They cannot remove the chancellor unless they elect a successor in the same vote", ok:true, why:"This is called a constructive vote of no confidence. It makes sure that a government can’t fall without a replacement."},
+      {t:"The courts choose a new chancellor", why:"The courts play no role in choosing the chancellor."},
+      {t:"The chancellor must call a referendum", why:"Article 67 doesn’t involve a referendum. The Bundestag decides."}
     ]},
     {id:"e2u18-l5-x5", after:3, type:"sort", q:"In a typical parliamentary system, who does each task?", buckets:["Head of state","Head of government"], items:[
-      {t:"Formally opens a new session of parliament", b:0, why:"Ceremonial roles like this belong to the head of state."},
-      {t:"Chooses ministers and leads cabinet meetings", b:1, why:"The prime minister leads the government’s daily work."},
-      {t:"Receives foreign ambassadors’ credentials", b:0, why:"Representing the state to other countries is a head-of-state role."},
-      {t:"Answers questions in parliament about government policy", b:1, why:"The head of government is accountable to parliament."},
-      {t:"Formally signs laws passed by parliament", b:0, why:"Signing (or giving assent to) laws is usually a formal head-of-state task."}
+      {t:"Formally opens a new session of parliament", b:0, why:"Opening parliament is a ceremonial role, so the head of state does it."},
+      {t:"Chooses ministers and leads cabinet meetings", b:1, why:"The prime minister leads the government’s daily work, including its cabinet meetings."},
+      {t:"Receives foreign ambassadors’ credentials", b:0, why:"The head of state represents the country to other countries, and that includes receiving their ambassadors."},
+      {t:"Answers questions in parliament about government policy", b:1, why:"The head of government has to explain the government’s policies to parliament."},
+      {t:"Formally signs laws passed by parliament", b:0, why:"Signing laws (or giving assent to them) is usually a formal task for the head of state."}
     ]},
     {id:"e2u18-l5-x6", after:5, type:"explain", q:"Voters cannot remove a prime minister directly. Explain why parliament can remove one between elections.", size:"3–4 sentences", model:"In a parliamentary system, voters elect parliament. The government is formed by whoever can win a majority there. It must keep parliament’s confidence to stay in office. If a majority votes no confidence, it must resign or call an early election. So the prime minister’s power comes from parliament, not straight from voters. Parliament can take it away at any time. Voters act through the members they elect.", points:["Says voters elect parliament, not the prime minister","Explains that the government needs parliament’s confidence","Describes what happens after a vote of no confidence","Links removal to the chain of accountability"]}
    ],
@@ -653,37 +653,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l6-x1", after:1, type:"sort", q:"Is each feature typical of a presidential or a parliamentary system?", buckets:["Presidential","Parliamentary"], items:[
-      {t:"The head of government is elected separately from the legislature", b:0, why:"Separate election of the executive is the defining feature of presidentialism."},
-      {t:"The government can be removed by a vote of no confidence", b:1, why:"Dependence on the legislature’s confidence defines parliamentary systems."},
-      {t:"One person is both head of state and head of government", b:0, why:"Presidents usually hold both roles."},
-      {t:"Ministers are usually members of the legislature", b:1, why:"In parliamentary systems ministers usually sit in parliament (fusion of powers)."},
-      {t:"The head of government serves a fixed term", b:0, why:"Presidents serve fixed terms; prime ministers stay while they keep confidence."},
-      {t:"An early election can be called when the government loses its majority", b:1, why:"Dissolution and early elections are typical of parliamentary systems."}
+      {t:"The head of government is elected separately from the legislature", b:0, why:"In a presidential system, voters elect the executive separately. This is its defining feature."},
+      {t:"The government can be removed by a vote of no confidence", b:1, why:"A parliamentary government needs the legislature’s confidence. If it loses that, it can be removed."},
+      {t:"One person is both head of state and head of government", b:0, why:"Presidents usually hold both of these roles at once."},
+      {t:"Ministers are usually members of the legislature", b:1, why:"In parliamentary systems, ministers usually sit in parliament, which is part of the fusion of powers."},
+      {t:"The head of government serves a fixed term", b:0, why:"Presidents serve a fixed term. Prime ministers can stay for as long as they keep parliament’s confidence."},
+      {t:"An early election can be called when the government loses its majority", b:1, why:"In parliamentary systems, parliament can typically be dissolved so that voters can choose a new one early."}
     ]},
     {id:"e2u18-l6-x2", after:2, type:"match", q:"Match each country to its presidential term rule.", pairs:[
-      ["Mexico","One six-year term, no re-election","Mexico’s constitution bans re-election of the president."],
-      ["United States","Two four-year terms at most","The 22nd Amendment, ratified in 1951, limits presidents to two elected terms."],
-      ["Brazil","Four-year terms with one immediate re-election","Brazil allows a president to be re-elected once in a row."],
-      ["Indonesia","Five-year terms, at most two","Indonesia’s amended constitution limits presidents to two terms."]
+      ["Mexico","One six-year term, no re-election","Mexico’s constitution doesn’t allow a president to be re-elected."],
+      ["United States","Two four-year terms at most","The 22nd Amendment, ratified in 1951, limits US presidents to two elected terms."],
+      ["Brazil","Four-year terms with one immediate re-election","A Brazilian president can be re-elected once in a row."],
+      ["Indonesia","Five-year terms, at most two","Indonesia amended its constitution, and presidents can now serve only two terms."]
     ]},
     {id:"e2u18-l6-x3", after:3, type:"mcq", q:"Which of these is one of Juan Linz’s arguments about the “perils of presidentialism”?", options:[
-      {t:"Presidents are always less popular than prime ministers, so they find it much harder to win a second term.", why:"Linz did not argue this. His points were about how the system is built."},
-      {t:"When president and legislature disagree, both can claim the people’s support, and no rule settles it.", ok:true, why:"Right. This “dual legitimacy” was one of his three main arguments, with rigidity and winner-takes-all."},
-      {t:"Presidential systems have no elections.", why:"Presidential systems hold elections for both president and legislature."},
+      {t:"Presidents are always less popular than prime ministers, so they find it much harder to win a second term.", why:"Linz didn’t argue this. His points were about how the system is built."},
+      {t:"When president and legislature disagree, both can claim the people’s support, and no rule settles it.", ok:true, why:"Linz called this problem “dual legitimacy”. His other two main arguments were about rigidity and about the winner taking everything."},
+      {t:"Presidential systems have no elections.", why:"Presidential systems hold elections for both the president and the legislature."},
       {t:"Presidents cannot appoint ministers.", why:"Presidents do appoint their cabinets."}
     ]},
     {id:"e2u18-l6-x4", after:4, type:"mcq", q:"In a semi-presidential country, the president’s party loses the parliamentary election badly. The opposing side now holds a clear majority. What is most likely to happen?", options:[
-      {t:"The president must resign.", why:"The president has a fixed term and is not responsible to parliament."},
-      {t:"Parliament elects a new president.", why:"The president is directly elected by voters."},
-      {t:"The president appoints a prime minister from the opposing side: cohabitation.", ok:true, why:"Correct. The prime minister needs parliament’s confidence, so the president must choose someone the majority accepts."},
-      {t:"Nothing changes, because the president controls the government.", why:"The cabinet must keep parliament’s support, so the majority’s change matters a lot."}
+      {t:"The president must resign.", why:"The president has a fixed term and isn’t responsible to parliament."},
+      {t:"Parliament elects a new president.", why:"In a semi-presidential system, the voters elect the president directly."},
+      {t:"The president appoints a prime minister from the opposing side: cohabitation.", ok:true, why:"The prime minister needs parliament’s confidence. So the president has to choose someone the new majority will accept."},
+      {t:"Nothing changes, because the president controls the government.", why:"The cabinet needs parliament’s support, so it matters a lot when the majority changes."}
     ]},
     {id:"e2u18-l6-x5", after:5, type:"spot", q:"Tap the statements in this summary that are wrong.", ask:"is wrong", parts:[
-      {t:"In a presidential system, voters elect the president and the lawmakers in two votes", flag:false, why:"Correct: two separate mandates."}, ". ",
-      {t:"The legislature can remove the president at any time if it dislikes the president’s plans", flag:true, why:"Wrong. Presidents serve fixed terms. Removal needs impeachment for serious wrongdoing."}, ". ",
-      {t:"France has a semi-presidential system", flag:false, why:"Correct. France’s 1958 constitution is the classic case."}, ". ",
-      {t:"Cheibub found that presidentialism itself caused most breakdowns", flag:true, why:"Wrong. Cheibub argued that a history of military rule, not presidentialism itself, explained most of the difference."}, ". ",
-      {t:"India is a presidential system because it has a president", flag:true, why:"Wrong. India’s president is mostly ceremonial; the government answers to the Lok Sabha. India is parliamentary."}, "."
+      {t:"In a presidential system, voters elect the president and the lawmakers in two votes", flag:false, why:"This is correct. The president and the lawmakers each get their own mandate from the voters."}, ". ",
+      {t:"The legislature can remove the president at any time if it dislikes the president’s plans", flag:true, why:"Presidents serve fixed terms. A legislature can’t remove one over plans it dislikes, because impeachment is for serious wrongdoing."}, ". ",
+      {t:"France has a semi-presidential system", flag:false, why:"This is correct. France’s 1958 constitution is the classic example."}, ". ",
+      {t:"Cheibub found that presidentialism itself caused most breakdowns", flag:true, why:"Cheibub argued that a history of military rule explained most of the difference, and not presidentialism itself."}, ". ",
+      {t:"India is a presidential system because it has a president", flag:true, why:"India’s president is mostly ceremonial, and the government answers to the Lok Sabha. That makes India parliamentary."}, "."
     ]},
     {id:"e2u18-l6-x6", after:5, type:"explain", q:"Explain how a semi-presidential system differs from the other two systems.", size:"3–5 sentences", model:"A semi-presidential system has a president elected by voters for a fixed term. This is like a presidential system. The legislature cannot remove the president over policy. But there is also a prime minister and cabinet. They answer to the legislature, which can remove them by a vote of no confidence. This is like a parliamentary system. So two people share executive power. When the president’s opponents control the legislature, the president must choose a prime minister from their side. This is called cohabitation.", points:["Names the directly elected president with a fixed term","Names the prime minister and cabinet responsible to the legislature","Says executive power is shared between two people","Mentions cohabitation or how control of the legislature matters"]}
    ],
@@ -769,35 +769,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l7-x1", after:1, type:"mcq", q:"After an election, no party in Country G has a majority. Which of these is NOT one of the usual options?", options:[
-      {t:"Several parties form a coalition with a majority", why:"This is one of the usual options."},
-      {t:"One party governs as a minority government with support from other parties outside the cabinet", why:"This is one of the usual options."},
-      {t:"The largest party takes power with no vote and rules alone, without parliament’s confidence", ok:true, why:"Right. In a parliamentary system, any government needs parliament’s confidence. Being largest is not enough on its own."},
-      {t:"A new election is held if no government can be formed", why:"This is one of the usual options when bargaining fails."}
+      {t:"Several parties form a coalition with a majority", why:"Parties often form a coalition, so this is one of the usual options."},
+      {t:"One party governs as a minority government with support from other parties outside the cabinet", why:"A minority government is one of the usual options too."},
+      {t:"The largest party takes power with no vote and rules alone, without parliament’s confidence", ok:true, why:"In a parliamentary system, every government needs parliament’s confidence. Being the largest party isn’t enough."},
+      {t:"A new election is held if no government can be formed", why:"When the parties can’t agree, a new election is one of the usual options."}
     ]},
-    {id:"e2u18-l7-x2", after:3, type:"number", q:"A parliament has 120 seats. Party P has 41, Q has 33, R has 26 and S has 20. What is the smallest number of seats that forms a majority?", answer:61, tol:0, unit:"seats", why:"Half of 120 is 60. A majority must be more than half: 61 seats.", wrongs:[
-      {v:60, tol:0, why:"60 is exactly half, which ties. A majority needs one more seat."},
-      {v:41, tol:0, why:"41 is party P’s seat total, the largest party, not the majority line."},
-      {v:80, tol:0, why:"80 is two-thirds of 120, a supermajority. Governing needs a simple majority."}
+    {id:"e2u18-l7-x2", after:3, type:"number", q:"A parliament has 120 seats. Party P has 41, Q has 33, R has 26 and S has 20. What is the smallest number of seats that forms a majority?", answer:61, tol:0, unit:"seats", why:"Half of 120 is 60. A majority has to be more than half, so you need 61 seats.", wrongs:[
+      {v:60, tol:0, why:"60 is exactly half of the seats, which would be a tie. You need one more seat for a majority."},
+      {v:41, tol:0, why:"41 is how many seats Party P has. It’s the largest party, but it doesn’t have a majority."},
+      {v:80, tol:0, why:"80 is two-thirds of 120, which is a supermajority. You only need a simple majority to govern."}
     ]},
     {id:"e2u18-l7-x3", after:3, type:"sort", q:"Using the same parliament (120 seats; P 41, Q 33, R 26, S 20; majority 61), sort each coalition.", buckets:["Minimal winning","Majority, but not minimal","Not a majority"], items:[
-      {t:"P + R (67)", b:0, why:"67 is a majority. Without P, R has 26; without R, P has 41. Both are needed."},
-      {t:"P + Q (74)", b:0, why:"74 is a majority, and both parties are needed: P alone has 41 and Q alone has 33."},
-      {t:"P + Q + S (94)", b:1, why:"94 is a majority, but P + Q (74) already wins without S."},
-      {t:"Q + S (53)", b:2, why:"53 is below 61."},
-      {t:"Q + R + S (79)", b:0, why:"79 is a majority. Without Q: 46; without R: 53; without S: 59. All are needed."},
-      {t:"P + S (61)", b:0, why:"Exactly 61 is a majority, and both parties are needed."}
+      {t:"P + R (67)", b:0, why:"Together they have 67, which is a majority. R alone has only 26 and P alone has 41, so both are needed."},
+      {t:"P + Q (74)", b:0, why:"They have 74 together, which is a majority. P alone has 41 and Q alone has 33, so both are needed."},
+      {t:"P + Q + S (94)", b:1, why:"They have 94, which is a majority. But P + Q already have 74, so they don’t need S."},
+      {t:"Q + S (53)", b:2, why:"Q and S have only 53 seats together, and a majority is 61."},
+      {t:"Q + R + S (79)", b:0, why:"They have 79, which is a majority. They’d have 46 without Q, 53 without R and 59 without S, so all three are needed."},
+      {t:"P + S (61)", b:0, why:"They have 61 seats, which is just enough for a majority, and both parties are needed."}
     ]},
     {id:"e2u18-l7-x4", after:4, type:"mcq", q:"Party K governs alone with 45% of the seats. Party L, outside the cabinet, promises to vote with K on confidence votes and the budget. In return, K adopts two of L’s policies. What is this arrangement?", options:[
-      {t:"A coalition government", why:"In a coalition, parties share cabinet posts. L stays outside the cabinet."},
-      {t:"A minority government with a confidence-and-supply agreement", ok:true, why:"Correct. L supports the government on confidence and money in return for policy."},
-      {t:"Cohabitation", why:"Cohabitation happens between a president and a prime minister. It is a feature of the semi-presidential system."},
-      {t:"A caretaker government", why:"A caretaker government only keeps the state running while parties bargain."}
+      {t:"A coalition government", why:"Parties in a coalition share the cabinet posts, but L stays outside the cabinet."},
+      {t:"A minority government with a confidence-and-supply agreement", ok:true, why:"L supports the government on confidence votes and on money (“supply”). In return, it gets some of the policies it wants."},
+      {t:"Cohabitation", why:"Cohabitation involves a president and a prime minister. It happens in semi-presidential systems."},
+      {t:"A caretaker government", why:"A caretaker government only keeps the state running while the parties bargain."}
     ]},
     {id:"e2u18-l7-x5", after:5, type:"match", q:"Match each country to the dated example from the lesson.", pairs:[
-      ["Belgium","541 days to form a government after the 2010 election","The formation lasted until December 2011."],
-      ["South Africa","A Government of National Unity formed in 2024","The governing party lost its majority for the first time since 1994."],
-      ["India","No single-party majority in the Lok Sabha in the elections from 1989 to 2009","Coalitions or minority governments governed in those years."],
-      ["New Zealand","Frequent confidence-and-supply deals since a 1996 electoral change","Its proportional electoral system made single-party majorities rare."]
+      ["Belgium","541 days to form a government after the 2010 election","It took until December 2011 to form a government."],
+      ["South Africa","A Government of National Unity formed in 2024","The governing party had lost its majority for the first time since 1994, so it had to share power."],
+      ["India","No single-party majority in the Lok Sabha in the elections from 1989 to 2009","Coalitions or minority governments ran the country in those years."],
+      ["New Zealand","Frequent confidence-and-supply deals since a 1996 electoral change","New Zealand switched to a proportional electoral system. Since then, one party has rarely won a majority alone."]
     ]},
     {id:"e2u18-l7-x6", after:5, type:"explain", q:"Give one argument for and one against coalition government. Explain why the question is still debated.", size:"3–5 sentences", model:"Supporters say coalitions speak for a wider range of voters. Several parties share power and must compromise. Policy also changes less sharply after elections. Critics say voters can’t know which government they will get. Small parties can gain far more power than their size. And it is harder to know whom to blame. Lijphart argued that consensus democracies do at least as well as majoritarian ones. Other scholars dispute some of his findings, so the evidence is still debated.", points:["Gives a valid argument for coalitions","Gives a valid argument against coalitions","Mentions evidence or scholars on both sides, such as Lijphart and his critics"]}
    ],
@@ -878,38 +878,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l8-x1", after:1, type:"sort", q:"Which job of a legislature does each action show?", buckets:["Making laws","Oversight","Budget","Representation"], items:[
-      {t:"Members vote on a new data protection bill", b:0, why:"Voting on a bill is law-making."},
-      {t:"A committee questions officials about a failed computer system", b:1, why:"Questioning officials about their decisions is oversight."},
-      {t:"The legislature approves next year’s spending plan", b:2, why:"Approving spending is the budget job."},
-      {t:"A member passes on residents’ complaints about flooding in their area", b:3, why:"Speaking for constituents is representation."},
-      {t:"Ministers answer questions in a weekly question time", b:1, why:"Question time is a classic oversight tool."},
-      {t:"A committee proposes amendments to a bill’s wording", b:0, why:"Changing a bill’s text is part of making laws."}
+      {t:"Members vote on a new data protection bill", b:0, why:"A bill is a proposed law, so voting on it is part of making laws."},
+      {t:"A committee questions officials about a failed computer system", b:1, why:"The committee checks what the officials did and asks them to explain. That’s oversight."},
+      {t:"The legislature approves next year’s spending plan", b:2, why:"The legislature decides how much money the government may spend, which is its budget job."},
+      {t:"A member passes on residents’ complaints about flooding in their area", b:3, why:"This member speaks for the people who live in their area. That’s representation."},
+      {t:"Ministers answer questions in a weekly question time", b:1, why:"Question time is a classic way for a legislature to keep an eye on ministers."},
+      {t:"A committee proposes amendments to a bill’s wording", b:0, why:"The committee wants to change the text of a bill, which is part of making laws."}
     ]},
     {id:"e2u18-l8-x2", after:2, type:"order", q:"Put the usual stages of a bill in a two-chamber legislature in order.", items:[
-      {t:"First reading: the bill is introduced and published", why:"The bill must be formally presented first."},
-      {t:"Second reading: debate on the bill’s main ideas", why:"The chamber decides whether the general idea is acceptable."},
-      {t:"Committee stage: line-by-line study and amendments", why:"Detailed work comes after general approval."},
-      {t:"Third reading: final vote in the first chamber", why:"The whole chamber votes on the amended bill."},
-      {t:"The second chamber considers the bill", why:"In a bicameral legislature the other chamber must also act."},
-      {t:"Assent or signature makes it law", why:"The formal final step, unless a president vetoes."}
+      {t:"First reading: the bill is introduced and published", why:"The bill has to be formally presented before anyone can debate it."},
+      {t:"Second reading: debate on the bill’s main ideas", why:"The members decide whether the general idea of the bill is acceptable."},
+      {t:"Committee stage: line-by-line study and amendments", why:"Once the general idea has been approved, a committee works on the details."},
+      {t:"Third reading: final vote in the first chamber", why:"The whole chamber now votes on the bill, including the changes made in committee."},
+      {t:"The second chamber considers the bill", why:"In a bicameral legislature, the other chamber has to deal with the bill too."},
+      {t:"Assent or signature makes it law", why:"This is the last formal step, unless a president vetoes the bill."}
     ]},
     {id:"e2u18-l8-x3", after:3, type:"match", q:"Match each second chamber to how its members are chosen.", pairs:[
-      ["Germany’s Bundesrat","Members of the state governments","The Länder governments send delegates."],
-      ["India’s Rajya Sabha","Mostly elected by state legislative assemblies","It represents the states through their legislatures."],
-      ["Canada’s Senate","Appointed on the prime minister’s advice","Canadian senators are appointed, not elected."],
-      ["Brazil’s Senate","Directly elected, three per state","Each state has equal representation."]
+      ["Germany’s Bundesrat","Members of the state governments","The governments of the Länder send their own members to the Bundesrat."],
+      ["India’s Rajya Sabha","Mostly elected by state legislative assemblies","The Rajya Sabha represents the states, and their legislatures choose most of its members."],
+      ["Canada’s Senate","Appointed on the prime minister’s advice","Nobody votes for Canadian senators. They’re appointed."],
+      ["Brazil’s Senate","Directly elected, three per state","Every Brazilian state has the same number of senators, whatever its size."]
     ]},
     {id:"e2u18-l8-x4", after:3, type:"mcq", q:"Japan’s House of Councillors rejects a bill that the House of Representatives passed. Under Article 59, how can the bill still become law?", options:[
       {t:"The Emperor can approve it alone", why:"The Emperor has no powers related to government."},
-      {t:"It cannot become law in any way", why:"Japan’s constitution gives the lower house a way to override."},
-      {t:"The House of Representatives passes it again with two-thirds of the members present", ok:true, why:"Correct. This makes Japan’s chambers unequal: the lower house has the final word if it reaches two-thirds."},
-      {t:"A referendum must be held, and the bill becomes law if a majority of voters approve it", why:"Referendums are needed for constitutional amendments, not ordinary bills."}
+      {t:"It cannot become law in any way", why:"Japan’s constitution gives the lower house a way to override the upper house."},
+      {t:"The House of Representatives passes it again with two-thirds of the members present", ok:true, why:"If the lower house reaches two-thirds, it has the final word. That’s why Japan’s two chambers aren’t equal."},
+      {t:"A referendum must be held, and the bill becomes law if a majority of voters approve it", why:"Constitutional amendments need a referendum, but ordinary bills don’t."}
     ]},
     {id:"e2u18-l8-x5", after:4, type:"mcq", q:"Why do most federations keep a second chamber?", options:[
-      {t:"Because the second chamber represents the regions in national law-making", ok:true, why:"Right. Equal or weighted seats for each region help protect the federal balance."},
-      {t:"Because federations are required by international law to have two chambers", why:"No such rule exists. It is a design choice."},
-      {t:"Because two chambers make law-making faster", why:"Two chambers usually make it slower."},
-      {t:"Because federations have no lower house", why:"Federations have a lower house elected by population, plus the upper house."}
+      {t:"Because the second chamber represents the regions in national law-making", ok:true, why:"Each region gets equal or weighted seats there, which helps to protect the federal balance."},
+      {t:"Because federations are required by international law to have two chambers", why:"No international law says this. Each country decides how to design its own system."},
+      {t:"Because two chambers make law-making faster", why:"Two chambers usually make law-making slower."},
+      {t:"Because federations have no lower house", why:"Federations do have a lower house, which is elected by population. The upper house comes on top of that."}
     ]},
     {id:"e2u18-l8-x6", after:5, type:"explain", q:"A legislature rarely changes the government’s bills, but its committees often question ministers. Explain why it may still be an important institution.", size:"3–4 sentences", model:"Making laws is only one job of a legislature. It also speaks for voters, controls the budget and watches the executive. Committees question ministers and officials. This makes the government explain its decisions in public. It can bring mistakes and abuses to light. In many democracies, party discipline is strict, so governments write most bills. Then oversight may be the legislature’s most important work.", points:["Names jobs beyond law-making","Explains oversight and why it matters","Mentions party discipline or government control of bills"]}
    ],
@@ -990,36 +990,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l9-x1", after:1, type:"sort", q:"Is each person part of the political executive or the civil service?", buckets:["Political executive","Civil service"], items:[
-      {t:"The minister of agriculture", b:0, why:"Ministers are political leaders who change with the government."},
-      {t:"A tax inspector hired through an open exam", b:1, why:"Permanent officials hired by merit are civil servants."},
-      {t:"The prime minister", b:0, why:"The head of government leads the political executive."},
-      {t:"A senior official who has advised five different ministers", b:1, why:"Staying across governments is the mark of a career civil servant."},
-      {t:"A statistician who prepares the monthly inflation figures", b:1, why:"Statistics offices are staffed by permanent officials."}
+      {t:"The minister of agriculture", b:0, why:"Ministers are political leaders, and they change when the government changes."},
+      {t:"A tax inspector hired through an open exam", b:1, why:"The tax inspector was hired on merit and has a permanent job, so they’re a civil servant."},
+      {t:"The prime minister", b:0, why:"The prime minister is the head of government and leads the political executive."},
+      {t:"A senior official who has advised five different ministers", b:1, why:"This official stayed while five ministers came and went. That’s typical of a career civil servant."},
+      {t:"A statistician who prepares the monthly inflation figures", b:1, why:"Permanent officials work in statistics offices, so the statistician belongs to the civil service."}
     ]},
     {id:"e2u18-l9-x2", after:2, type:"match", q:"Match each step toward merit hiring to its place and date.", pairs:[
-      ["Imperial civil service exams","China, about 605 to 1905","The exams lasted about 1,300 years."],
-      ["Northcote–Trevelyan Report","United Kingdom, 1854","It called for open competitive exams."],
-      ["Pendleton Act","United States, 1883","It began merit hiring for part of the federal government."],
-      ["Union Public Service Commission","India, under the 1950 constitution","It runs exams for India’s top civil services."]
+      ["Imperial civil service exams","China, about 605 to 1905","China used these exams for about 1,300 years."],
+      ["Northcote–Trevelyan Report","United Kingdom, 1854","The report said that officials should be chosen through open, competitive exams."],
+      ["Pendleton Act","United States, 1883","This law started hiring by merit for part of the US federal government."],
+      ["Union Public Service Commission","India, under the 1950 constitution","The Commission runs the exams for India’s top civil services."]
     ]},
     {id:"e2u18-l9-x3", after:2, type:"mcq", q:"A new leader dismisses thousands of experienced officials and gives their jobs to party supporters. What is this called?", options:[
-      {t:"A merit system", why:"A merit system hires people for ability. It protects officials from being fired for political reasons."},
-      {t:"A spoils system, or patronage", ok:true, why:"Right. Jobs go to supporters as rewards, “to the victor belong the spoils”."},
-      {t:"Subsidiarity", why:"Subsidiarity is about which level of government does a task."},
-      {t:"Ministerial responsibility", why:"That is the rule that ministers answer to the legislature for their ministries."}
+      {t:"A merit system", why:"In a merit system, people are hired for their ability. Officials are also protected from being fired for political reasons."},
+      {t:"A spoils system, or patronage", ok:true, why:"The leader rewards supporters with jobs. The name comes from the saying “to the victor belong the spoils”."},
+      {t:"Subsidiarity", why:"Subsidiarity is about which level of government should do a task."},
+      {t:"Ministerial responsibility", why:"Ministerial responsibility means that ministers answer to the legislature for their ministries."}
     ]},
     {id:"e2u18-l9-x4", after:4, type:"mcq", q:"A country decides that each village will choose how to maintain its own footpaths, while the national government keeps control of national highways. Which principle does this follow?", options:[
       {t:"Fusion of powers", why:"Fusion of powers is about how a cabinet and its parliament are joined."},
-      {t:"Collective responsibility", why:"That is about cabinet ministers supporting cabinet decisions."},
-      {t:"Subsidiarity", ok:true, why:"Correct. Each task goes to the lowest level that can handle it well."},
-      {t:"Patronage", why:"Patronage is about giving jobs to supporters."}
+      {t:"Collective responsibility", why:"Collective responsibility means that all cabinet ministers support the cabinet’s decisions."},
+      {t:"Subsidiarity", ok:true, why:"Each task goes to the lowest level that can handle it well. Villages can take care of footpaths, but not of national highways."},
+      {t:"Patronage", why:"Patronage means giving jobs to supporters."}
     ]},
     {id:"e2u18-l9-x5", after:5, type:"order", q:"Put the steps of a new national program in a typical order, from decision to checking.", items:[
-      {t:"The legislature passes the law and approves the money", why:"A program needs legal authority and funding first."},
-      {t:"The minister announces the plan and its start date", why:"The political executive sets direction once the law exists."},
-      {t:"The ministry writes the detailed rules", why:"Civil servants turn the law into rules that can be applied."},
-      {t:"Local governments deliver the service", why:"Delivery often happens at the local level."},
-      {t:"The audit office checks the spending", why:"Audit usually comes after money has been spent."}
+      {t:"The legislature passes the law and approves the money", why:"The program needs a legal basis and money before anyone can start."},
+      {t:"The minister announces the plan and its start date", why:"Once there’s a law, the minister sets the direction. Ministers belong to the political executive."},
+      {t:"The ministry writes the detailed rules", why:"Civil servants turn the law into rules that people can apply."},
+      {t:"Local governments deliver the service", why:"Local governments are often the ones that bring a service to people."},
+      {t:"The audit office checks the spending", why:"Auditors usually check the spending after the money has been used."}
     ]},
     {id:"e2u18-l9-x6", after:5, type:"explain", q:"Civil servants are not elected. Explain how they can still be held accountable in a democracy.", size:"3–4 sentences", model:"In parliamentary systems, ministers answer to parliament for everything their ministry does. So the elected minister is responsible for the civil servants’ work. Other bodies add checks. Audit offices examine spending. Ombudsmen look into complaints. Courts can cancel unlawful decisions. Committees question officials. Freedom of information laws let the public see records. So unelected officials work inside a chain that leads back to elected leaders and the public.", points:["Explains ministerial responsibility","Names at least two other accountability tools","Links officials back to elected leaders or the public"]}
    ],
@@ -1103,39 +1103,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l10-x1", after:1, type:"mcq", q:"In Country D, a new party wins the election and replaces the old cabinet. Courts, elections and the constitution stay the same. What changed?", options:[
-      {t:"The state", why:"The state, with its territory and institutions, stays the same."},
-      {t:"The regime", why:"The basic rules about how power is gained and used did not change."},
-      {t:"The government", ok:true, why:"Right. The people in office changed, inside the same regime."},
-      {t:"Nothing at all", why:"The government changed: new people now hold office."}
+      {t:"The state", why:"The state includes the territory and its institutions, and they’re still the same."},
+      {t:"The regime", why:"The regime is the set of basic rules about how people gain and use power. Those rules didn’t change."},
+      {t:"The government", ok:true, why:"New people are in office now, but the regime is still the same."},
+      {t:"Nothing at all", why:"Something did change, because new people hold office now."}
     ]},
     {id:"e2u18-l10-x2", after:2, type:"sort", q:"Is each item one of Dahl’s guarantees for democracy (polyarchy), or not?", buckets:["One of Dahl’s guarantees","Not one of them"], items:[
-      {t:"Free, fair and frequent elections", b:0, why:"Central to contestation."},
-      {t:"Freedom of expression", b:0, why:"Citizens must be able to criticize the government."},
+      {t:"Free, fair and frequent elections", b:0, why:"Parties can only compete for power if there are real elections. Dahl called this contestation."},
+      {t:"Freedom of expression", b:0, why:"Citizens have to be able to criticize the government, so this is on Dahl’s list."},
       {t:"Access to sources of information other than the government", b:0, why:"Dahl called this alternative information."},
-      {t:"A single national religion", b:1, why:"Not part of Dahl’s list. His guarantees are about competition and participation."},
+      {t:"A single national religion", b:1, why:"Dahl’s guarantees are about competition and participation. Religion isn’t on his list."},
       {t:"Freedom to form independent parties and groups", b:0, why:"Dahl called this associational autonomy."},
-      {t:"A high average income", b:1, why:"Income may relate to democracy, but it is not one of the guarantees."}
+      {t:"A high average income", b:1, why:"Income may be related to democracy, but it isn’t one of the guarantees."}
     ]},
     {id:"e2u18-l10-x3", after:3, type:"match", q:"Match each kind of autocracy to who holds power.", pairs:[
-      ["Military regime","A group of officers","Military regimes often follow coups."],
-      ["Single-party regime","One party that controls the state","Other parties are banned or have no real chance."],
-      ["Personalist regime","One leader and a small circle","Institutions depend on the leader’s personal choices."],
-      ["Absolute monarchy","A ruling family whose monarch holds real executive power","Power passes within the family."]
+      ["Military regime","A group of officers","In this kind of regime, officers rule together, often after a coup."],
+      ["Single-party regime","One party that controls the state","Other parties are banned, or they have no real chance of winning."],
+      ["Personalist regime","One leader and a small circle","The institutions depend on what this one leader decides."],
+      ["Absolute monarchy","A ruling family whose monarch holds real executive power","The power stays in the family and passes from one member to the next."]
     ]},
     {id:"e2u18-l10-x4", after:4, type:"spot", q:"A report describes Country X’s last election. Tap the details that point to competitive authoritarianism.", ask:"suggests competitive authoritarianism", parts:[
-      {t:"Five parties took part", flag:false, why:"Several parties competing is found in democracies and hybrid regimes alike. On its own it says little."}, ". ",
-      {t:"The main opposition candidate was banned from running two months before the vote", flag:true, why:"Removing strong rivals tilts the field: a classic sign."}, ". ",
-      {t:"Ministers used government cars and staff for party rallies", flag:true, why:"Misusing state resources for the ruling party is a sign of an uneven field."}, ". ",
-      {t:"Voting took place on one day in all regions", flag:false, why:"Normal election organization; not a sign of manipulation."}, ". ",
-      {t:"State TV gave the ruling party nearly all of its election coverage", flag:true, why:"One-sided media coverage is a key sign."}, ". ",
-      {t:"International observers were present", flag:false, why:"Observers can be present in many kinds of regime. Their reports matter more than their presence."}, "."
+      {t:"Five parties took part", flag:false, why:"Several parties compete in democracies, but also in hybrid regimes. This detail alone doesn’t tell you much."}, ". ",
+      {t:"The main opposition candidate was banned from running two months before the vote", flag:true, why:"The field isn’t level if strong rivals aren’t allowed to run. This is a classic sign."}, ". ",
+      {t:"Ministers used government cars and staff for party rallies", flag:true, why:"These cars and staff belong to the state. If the ruling party uses them for itself, the field isn’t level."}, ". ",
+      {t:"Voting took place on one day in all regions", flag:false, why:"Many countries vote on a single day. It’s a normal way to organize an election and doesn’t suggest manipulation."}, ". ",
+      {t:"State TV gave the ruling party nearly all of its election coverage", flag:true, why:"Voters mostly hear from one side, and that’s a key sign of an unfair contest."}, ". ",
+      {t:"International observers were present", flag:false, why:"Observers visit elections in many kinds of regime. Their reports tell you more than their presence."}, "."
     ]},
     {id:"e2u18-l10-x5", after:5, type:"sort", q:"Place each imaginary country in V-Dem’s Regimes of the World.", buckets:["Closed autocracy","Electoral autocracy","Electoral democracy","Liberal democracy"], items:[
-      {t:"A monarch appoints the government; there are no national elections.", b:0, why:"No multiparty elections for the executive or legislature."},
-      {t:"Elections are held, but opposition parties are harassed and the media are controlled.", b:1, why:"Multiparty elections that are not free and fair."},
-      {t:"Elections are free and fair, but courts are weak and the president often ignores them.", b:2, why:"Free elections, but weak limits on the executive."},
-      {t:"Elections are free and fair, courts are independent, and minority rights are protected.", b:3, why:"All the electoral features plus rule of law and limits on power."},
-      {t:"One party rules; other parties are banned and no contested elections are held.", b:0, why:"No multiparty elections: closed autocracy."}
+      {t:"A monarch appoints the government; there are no national elections.", b:0, why:"This country has no multiparty elections for the executive or the legislature, so it’s a closed autocracy."},
+      {t:"Elections are held, but opposition parties are harassed and the media are controlled.", b:1, why:"Several parties can run, but the elections aren’t free and fair. That makes it an electoral autocracy."},
+      {t:"Elections are free and fair, but courts are weak and the president often ignores them.", b:2, why:"The elections are free, but there are only weak limits on the president. That makes it an electoral democracy."},
+      {t:"Elections are free and fair, courts are independent, and minority rights are protected.", b:3, why:"This country has free elections, the rule of law and limits on power, so it’s a liberal democracy."},
+      {t:"One party rules; other parties are banned and no contested elections are held.", b:0, why:"There are no multiparty elections, so this country is a closed autocracy."}
     ]},
     {id:"e2u18-l10-x6", after:5, type:"explain", q:"Explain why holding elections does not by itself make a country a democracy.", size:"3–4 sentences", model:"Democracy needs elections that are free and fair. Citizens must really be able to choose and remove their leaders. But rulers can hold elections while they jail or ban opponents. They can control the media and misuse state money. They can lean on election officials and courts. Political scientists call such regimes hybrid regimes, competitive authoritarian regimes or electoral autocracies. So the question is whether elections happen, and also whether the freedoms and fair conditions that give them meaning exist.", points:["Says elections must be free and fair to count","Names at least two ways elections can be manipulated","Uses a term such as hybrid regime or electoral autocracy"]}
    ],
@@ -1220,34 +1220,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l11-x1", after:1, type:"order", q:"Put these third-wave transitions in time order, earliest first.", items:[
-      {t:"Portugal’s revolution", why:"April 1974: Huntington’s starting point for the third wave."},
-      {t:"The Philippines’ People Power Revolution", why:"February 1986."},
-      {t:"South Korea’s June protests and new constitution", why:"1987."},
-      {t:"South Africa’s first democratic election", why:"April 1994."},
-      {t:"Indonesia’s Reformasi", why:"1998, followed by free elections in 1999."}
+      {t:"Portugal’s revolution", why:"This happened in April 1974. For Huntington, the third wave started here."},
+      {t:"The Philippines’ People Power Revolution", why:"The People Power Revolution took place in February 1986."},
+      {t:"South Korea’s June protests and new constitution", why:"The protests and the new constitution came in 1987."},
+      {t:"South Africa’s first democratic election", why:"South Africa held this election in April 1994."},
+      {t:"Indonesia’s Reformasi", why:"Reformasi began in 1998, and free elections followed in 1999."}
     ]},
     {id:"e2u18-l11-x2", after:2, type:"match", q:"Match each explanation of democratization to the scholars who argued it.", pairs:[
-      ["Richer, more educated societies are more likely to be democratic","Lipset (1959)","This is the classic modernization argument."],
-      ["Wealth helps democracies survive more than it causes transitions","Przeworski and Limongi (1997)","They refined the modernization argument with data."],
-      ["Splits among rulers and pacts with moderate opponents drive transitions","O’Donnell and Schmitter (1986)","They studied Latin America and Southern Europe."],
-      ["Democracy spread in waves, each followed by a reverse wave","Huntington (1991)","*The Third Wave* dated the waves."]
+      ["Richer, more educated societies are more likely to be democratic","Lipset (1959)","Lipset made the classic argument about modernization."],
+      ["Wealth helps democracies survive more than it causes transitions","Przeworski and Limongi (1997)","Przeworski and Limongi used data to refine the modernization argument."],
+      ["Splits among rulers and pacts with moderate opponents drive transitions","O’Donnell and Schmitter (1986)","O’Donnell and Schmitter studied transitions in Latin America and Southern Europe."],
+      ["Democracy spread in waves, each followed by a reverse wave","Huntington (1991)","Huntington gave dates for these waves in his book *The Third Wave*."]
     ]},
-    {id:"e2u18-l11-x3", after:4, type:"number", q:"Suppose the EIU gives Country L these category scores: 8.75, 5.36, 6.11, 5.63 and 7.65. What is its overall score (to 2 decimal places)?", answer:6.70, tol:0.01, unit:"out of 10", why:"Add the five scores: 8.75 + 5.36 + 6.11 + 5.63 + 7.65 = 33.50. Divide by 5: 33.50 ÷ 5 = 6.70. That is above 6, so the EIU would call it a flawed democracy.", wrongs:[
-      {v:33.5, tol:0.05, why:"33.50 is the total. The overall score is the average, so divide by 5."},
-      {v:8.38, tol:0.02, why:"That divides by 4 instead of 5. There are five categories."},
-      {v:6.11, tol:0.01, why:"6.11 is the middle value of one category, not the average of all five."}
+    {id:"e2u18-l11-x3", after:4, type:"number", q:"Suppose the EIU gives Country L these category scores: 8.75, 5.36, 6.11, 5.63 and 7.65. What is its overall score (to 2 decimal places)?", answer:6.70, tol:0.01, unit:"out of 10", why:"Add the five scores: 8.75 + 5.36 + 6.11 + 5.63 + 7.65 = 33.50. Then divide by 5: 33.50 ÷ 5 = 6.70. That’s above 6, so the EIU would call it a flawed democracy.", wrongs:[
+      {v:33.5, tol:0.05, why:"33.50 is the total. The overall score is the average, so divide it by 5."},
+      {v:8.38, tol:0.02, why:"You divided by 4, but there are five categories. Divide by 5."},
+      {v:6.11, tol:0.01, why:"6.11 is the middle one of the five scores. The overall score is the average of all five."}
     ]},
     {id:"e2u18-l11-x4", after:5, type:"mcq", q:"Index A calls Country K an electoral democracy, while Index B calls it a hybrid regime, for the same year. What is the most likely explanation?", options:[
-      {t:"One index must have made a typing error", why:"Disagreement is common for countries near the borders between categories. It need not be an error."},
-      {t:"The indices use different definitions, sources and cut-offs, and Country K is near a border between types", ok:true, why:"Right. Indices agree most at the extremes and disagree most in the middle."},
-      {t:"Country K changed its regime halfway through the year, so each index described a different part of that year", why:"Possible, but not the most likely reason. Different methods explain most disagreements."},
-      {t:"Democracy cannot be measured at all", why:"It can be measured, but every method involves choices. That is why methods matter."}
+      {t:"One index must have made a typing error", why:"Indices often disagree about countries near the border between two categories. It doesn’t have to be an error."},
+      {t:"The indices use different definitions, sources and cut-offs, and Country K is near a border between types", ok:true, why:"Indices mostly agree about very democratic and very autocratic countries. They disagree most about the ones in the middle."},
+      {t:"Country K changed its regime halfway through the year, so each index described a different part of that year", why:"This is possible, but it isn’t the most likely reason. Most disagreements come from different methods."},
+      {t:"Democracy cannot be measured at all", why:"You can measure democracy, but every method involves choices. That’s why it matters which method an index uses."}
     ]},
     {id:"e2u18-l11-x5", after:5, type:"spot", q:"A news article uses democracy data. Tap the claims that misuse the data.", ask:"misuses the data", parts:[
-      {t:"According to Freedom House’s 2026 edition, which covers 2025", flag:false, why:"Good practice: it names the index, the edition and the year it describes."}, ", Country P scored 62 out of 100. ",
-      {t:"This proves Country P is the 62nd most democratic country in the world", flag:true, why:"A score is not a rank. 62 out of 100 says nothing directly about position."}, ". ",
-      {t:"Its score fell by 1 point, so its democracy has collapsed", flag:true, why:"A one-point change is small and may be within the uncertainty. “Collapsed” overstates it."}, ". ",
-      {t:"The EIU and V-Dem use different methods, so their results for Country P may differ", flag:false, why:"Accurate and careful."}, "."
+      {t:"According to Freedom House’s 2026 edition, which covers 2025", flag:false, why:"This is good practice. The article names the index, the edition and the year that the data describe."}, ", Country P scored 62 out of 100. ",
+      {t:"This proves Country P is the 62nd most democratic country in the world", flag:true, why:"A score isn’t a rank. If a country scores 62 out of 100, you still don’t know its position."}, ". ",
+      {t:"Its score fell by 1 point, so its democracy has collapsed", flag:true, why:"One point is a small change and may be within the uncertainty. The word “collapsed” is far too strong."}, ". ",
+      {t:"The EIU and V-Dem use different methods, so their results for Country P may differ", flag:false, why:"This sentence is accurate and careful."}, "."
     ]},
     {id:"e2u18-l11-x6", after:5, type:"explain", q:"A friend shares a chart saying one country is “the 40th most democratic in the world”. Explain what you would check before trusting it.", size:"3–5 sentences", model:"First I would check which index the chart uses, because V-Dem, Freedom House and the EIU define and measure democracy differently. I would check the edition and the year it describes, since most reports describe the previous year. I would look at the score and its uncertainty, as well as the rank, because small differences may not be meaningful. Finally, I would compare it with another index, especially if the country is in the middle of the spectrum, where indices disagree most.", points:["Checks which index is used","Checks the edition and the year it describes","Mentions uncertainty or the difference between score and rank","Suggests comparing more than one index"]}
    ],
@@ -1328,35 +1328,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u18-l12-x1", after:1, type:"match", q:"Match each question from the toolkit to the concept that answers it.", pairs:[
-      ["Can the legislature remove the government between elections?","Parliamentary, presidential or semi-presidential system","The confidence relationship defines these systems."],
-      ["Can the center remove the regions’ powers alone?","Unitary, devolved or federal state","This test separates federal states from the others."],
-      ["How hard is it to change the basic rules?","Amendment procedure and entrenchment","Supermajorities, referendums and regional approval make change harder."],
-      ["Are elections free and fair, and are leaders limited?","Regime type","These questions place a country from closed autocracy to liberal democracy."]
+      ["Can the legislature remove the government between elections?","Parliamentary, presidential or semi-presidential system","These systems differ in whether the government depends on the legislature’s confidence."],
+      ["Can the center remove the regions’ powers alone?","Unitary, devolved or federal state","If the center can’t do this alone, the state is federal. This question separates federal states from the others."],
+      ["How hard is it to change the basic rules?","Amendment procedure and entrenchment","Supermajorities, referendums and regional approval all make change harder."],
+      ["Are elections free and fair, and are leaders limited?","Regime type","With these questions, you can place a country anywhere from closed autocracy to liberal democracy."]
     ]},
-    {id:"e2u18-l12-x2", after:3, type:"number", q:"In Benvara, an amendment needs three-fifths of the 200-seat assembly. The president’s party holds 140 seats. How many more votes than the minimum does it have?", answer:20, tol:0, unit:"votes", why:"Three-fifths of 200 = 200 × 3 ÷ 5 = 120. The party has 140, so 140 − 120 = 20 votes more than needed.", wrongs:[
-      {v:120, tol:0, why:"120 is the minimum needed, not the margin above it. Subtract it from 140."},
-      {v:39, tol:0, why:"39 would be the margin over a simple majority (101). Amendments need three-fifths."},
-      {v:60, tol:0, why:"60 is the number of seats held by other parties, not the margin."}
+    {id:"e2u18-l12-x2", after:3, type:"number", q:"In Benvara, an amendment needs three-fifths of the 200-seat assembly. The president’s party holds 140 seats. How many more votes than the minimum does it have?", answer:20, tol:0, unit:"votes", why:"Three-fifths of 200 is 200 × 3 ÷ 5 = 120. The party has 140 seats, and 140 − 120 = 20, so it has 20 votes more than it needs.", wrongs:[
+      {v:120, tol:0, why:"120 is the minimum that’s needed. Subtract it from 140 to see how many votes are left over."},
+      {v:39, tol:0, why:"You compared 140 with a simple majority (101). Amendments need three-fifths."},
+      {v:60, tol:0, why:"60 is the number of seats that the other parties hold. Find out how far 140 is above the minimum."}
     ]},
     {id:"e2u18-l12-x3", after:3, type:"mcq", q:"In Aldoria, one of the three coalition parties leaves the government after a dispute. The remaining two parties no longer have a majority. What is most likely?", options:[
-      {t:"The government continues until its fixed term ends, as it would in a presidential system, since coalitions cannot fall", why:"Aldoria is parliamentary. The government needs the House’s confidence."},
-      {t:"The monarch takes over the government", why:"A constitutional monarch is mostly ceremonial and does not govern."},
-      {t:"The government may lose a confidence vote. Then comes a new coalition, a minority government or an early election", ok:true, why:"Correct. These are the usual outcomes in parliamentary systems."},
-      {t:"The provinces choose a new prime minister", why:"Provinces have protected powers, but they don’t choose the national government."}
+      {t:"The government continues until its fixed term ends, as it would in a presidential system, since coalitions cannot fall", why:"Aldoria is parliamentary, so its government needs the House’s confidence. It can’t just continue without it."},
+      {t:"The monarch takes over the government", why:"A constitutional monarch is mostly ceremonial and doesn’t govern."},
+      {t:"The government may lose a confidence vote. Then comes a new coalition, a minority government or an early election", ok:true, why:"These are the usual outcomes in a parliamentary system when a coalition loses its majority."},
+      {t:"The provinces choose a new prime minister", why:"The provinces have protected powers, but they don’t choose the national government."}
     ]},
     {id:"e2u18-l12-x4", after:4, type:"sort", q:"Which features make it harder to concentrate power, and which make it easier?", buckets:["Harder to concentrate power","Easier to concentrate power"], items:[
-      {t:"Amendment needs two-thirds of both chambers and a referendum", b:0, why:"Strong entrenchment stops one party from rewriting the rules."},
-      {t:"An electoral commission appointed by the president alone", b:1, why:"The referee is chosen by one player."},
-      {t:"Provinces with powers protected by the constitution", b:0, why:"Federalism spreads power across places."},
-      {t:"One chamber controlled by the president’s party with 70% of seats", b:1, why:"Few checks inside the legislature."},
-      {t:"Senior civil servants hired by open exam", b:0, why:"A merit civil service is harder to fill with loyal supporters."},
-      {t:"Many senior posts filled by presidential appointees", b:1, why:"The executive controls more of the state’s staff."}
+      {t:"Amendment needs two-thirds of both chambers and a referendum", b:0, why:"One party can’t easily rewrite the rules if the constitution is this strongly entrenched."},
+      {t:"An electoral commission appointed by the president alone", b:1, why:"The commission is supposed to be neutral, like a referee. Here, the president alone picks it."},
+      {t:"Provinces with powers protected by the constitution", b:0, why:"In a federal system, power is spread across different places."},
+      {t:"One chamber controlled by the president’s party with 70% of seats", b:1, why:"The president’s own party controls the only chamber, so there are few checks inside the legislature."},
+      {t:"Senior civil servants hired by open exam", b:0, why:"If officials are hired on merit, it’s harder to fill the civil service with loyal supporters."},
+      {t:"Many senior posts filled by presidential appointees", b:1, why:"The president chooses more of the state’s staff, so the executive has more control."}
     ]},
     {id:"e2u18-l12-x5", after:5, type:"mcq", q:"A classmate says: “Aldoria’s design is clearly better than Benvara’s, so every country should copy it.” Which reply fits the lesson best?", options:[
-      {t:"Agreed: spreading power has no costs", why:"Spreading power can slow decisions and blur responsibility."},
-      {t:"Each design has trade-offs, and results depend on practice and history, so comparison explains rather than ranks", ok:true, why:"Right. Aldoria’s design makes abuse harder but decisions slower; Benvara’s is the reverse."},
-      {t:"Benvara’s design is always the better one, because it lets leaders act faster, and speed matters most in a crisis", why:"Speed comes with fewer checks. Neither design is always better."},
-      {t:"Designs don’t matter at all; only leaders matter", why:"Rules shape what leaders can do, even if practice also matters."}
+      {t:"Agreed: spreading power has no costs", why:"Spreading power does have costs. It can slow down decisions and make it less clear who’s responsible."},
+      {t:"Each design has trade-offs, and results depend on practice and history, so comparison explains rather than ranks", ok:true, why:"Aldoria’s design makes it harder to abuse power, but decisions take longer. In Benvara, it’s the other way around."},
+      {t:"Benvara’s design is always the better one, because it lets leaders act faster, and speed matters most in a crisis", why:"Leaders can act faster there, but they also face fewer checks. Neither design is always better."},
+      {t:"Designs don’t matter at all; only leaders matter", why:"Rules do shape what leaders can do, even if practice also matters."}
     ]},
     {id:"e2u18-l12-x6", after:6, type:"explain", q:"Imagine a head of government who is very unpopular, but has committed no proven crime. Using Aldoria and Benvara, explain why this would lead to different outcomes.", size:"3–5 sentences", model:"Aldoria is parliamentary, so the prime minister depends on the House’s confidence. Coalition partners or the House could replace the prime minister, or an early election could follow. Benvara is presidential, so the president serves a fixed term and can be removed only by impeachment for serious wrongdoing, which unpopularity alone is not. So the president would stay until the term ends. The difference comes from whether the head of government needs the legislature’s confidence.", points:["Explains the parliamentary outcome in Aldoria","Explains the presidential outcome in Benvara","Names confidence versus fixed term (or impeachment) as the cause"]}
    ],
@@ -1384,65 +1384,65 @@ ICA.addUnit({
   checkpoint:["e2u18-q02","e2u18-q09","e2u18-q15","e2u18-q21","e2u18-q28","e2u18-q33","e2u18-q39","e2u18-q46","e2u18-q51","e2u18-q57","e2u18-q64","e2u18-q69"],
   cpBank:[
    {id:"e2u18-cp01", lesson:"e2u18-l1", level:1, q:"Country A has no document called “the constitution”. Its basic rules are found in several important laws, some court rulings and practices that leaders have followed for centuries. How do political scientists describe this?", options:[
-     {t:"A country without a constitution, ruled by custom alone", why:"It does have a constitution: the basic rules exist. They are just spread across several sources."},
-     {t:"An uncodified constitution", ok:true, why:"Correct. The United Kingdom, New Zealand and Israel are real examples."},
-     {t:"A codified constitution kept in several volumes", why:"Codified means collected into one main document. Here the rules are in separate laws, rulings and practices."},
-     {t:"A confederation of separate legal systems", why:"A confederation is a loose union of states. This is about where one country’s rules are written."}]},
+     {t:"A country without a constitution, ruled by custom alone", why:"Country A does have a constitution, because the basic rules exist. They’re just spread across several sources."},
+     {t:"An uncodified constitution", ok:true, why:"The rules exist, but they aren’t collected in one document. The United Kingdom, New Zealand and Israel are real examples."},
+     {t:"A codified constitution kept in several volumes", why:"“Codified” means that the rules are collected in one main document. Country A’s rules are in separate laws, rulings and practices."},
+     {t:"A confederation of separate legal systems", why:"A confederation is a loose union of states. The question is about where one country’s rules are written."}]},
    {id:"e2u18-cp02", lesson:"e2u18-l3", level:1, q:"Country B’s constitution lists the powers of its 12 regions. The national parliament can change that list only with the agreement of most regional assemblies. What kind of state is Country B?", options:[
-     {t:"A decentralized unitary state, because regions have real tasks", why:"In a unitary state, the center can change regional powers on its own. Here it cannot."},
-     {t:"A devolved state, like the United Kingdom", why:"Devolved powers come from national law that the center could in principle change alone."},
-     {t:"A federal state", ok:true, why:"Right. The constitution protects the regions’ powers, and the center cannot change them alone."},
-     {t:"A closed autocracy", why:"That is a regime type. The question is about how power is divided between places."}]},
+     {t:"A decentralized unitary state, because regions have real tasks", why:"In a unitary state, the center can change the regions’ powers on its own. Country B’s parliament can’t do that."},
+     {t:"A devolved state, like the United Kingdom", why:"Devolved powers come from national law, and in principle the center could change them alone."},
+     {t:"A federal state", ok:true, why:"The constitution protects the regions’ powers, and the center can’t change them alone."},
+     {t:"A closed autocracy", why:"“Closed autocracy” is a type of regime. The question is about how power is divided between places."}]},
    {id:"e2u18-cp03", lesson:"e2u18-l8", level:1, q:"In Country C, members of the upper house are chosen by the members of each regional legislature, not by voters directly. Which real chamber is chosen in a similar way?", options:[
-     {t:"India’s Rajya Sabha", ok:true, why:"Correct. Most of its members are elected by the state legislative assemblies."},
-     {t:"Brazil’s Senate, with three directly elected senators per state", why:"Brazil’s senators are elected directly by voters."},
-     {t:"Canada’s Senate, whose members are appointed on the prime minister’s advice", why:"Canadian senators are appointed, not elected by regional legislatures."},
-     {t:"Germany’s Bundesrat, made up of members of state governments", why:"Bundesrat members are sent by the state governments. State legislatures do not elect them."}]},
+     {t:"India’s Rajya Sabha", ok:true, why:"The state legislative assemblies elect most of the members of the Rajya Sabha."},
+     {t:"Brazil’s Senate, with three directly elected senators per state", why:"Voters elect Brazil’s senators directly."},
+     {t:"Canada’s Senate, whose members are appointed on the prime minister’s advice", why:"Canadian senators are appointed. Regional legislatures don’t elect them."},
+     {t:"Germany’s Bundesrat, made up of members of state governments", why:"The state governments send the members of the Bundesrat. The state legislatures don’t elect them."}]},
    {id:"e2u18-cp04", lesson:"e2u18-l2", level:2, q:"A parliament has 300 members. A three-party coalition holds 190 seats and governs. It wants to amend the constitution, which needs two-thirds of all members. What is true?", options:[
-     {t:"It can amend the constitution, because it governs with a majority", why:"A governing majority (151 or more) is not the same as a two-thirds supermajority."},
-     {t:"It is 10 votes short, so it needs support from outside the coalition", ok:true, why:"Correct. Two-thirds of 300 is 200. The coalition has 190, so it needs at least 10 more votes."},
-     {t:"It is 10 votes short, so the coalition must resign", why:"Failing to reach a supermajority does not remove a government. Only losing confidence does."},
-     {t:"Two-thirds of those present is enough, so members who stay away on the day will help the coalition", why:"The rule here is two-thirds of all members. Absent members count against the change."}]},
+     {t:"It can amend the constitution, because it governs with a majority", why:"A majority of 151 or more is enough to govern. But an amendment needs a two-thirds supermajority."},
+     {t:"It is 10 votes short, so it needs support from outside the coalition", ok:true, why:"Two-thirds of 300 is 200. The coalition has 190, so it needs at least 10 more votes."},
+     {t:"It is 10 votes short, so the coalition must resign", why:"A government doesn’t have to resign because it misses a supermajority. It only falls if it loses parliament’s confidence."},
+     {t:"Two-thirds of those present is enough, so members who stay away on the day will help the coalition", why:"The rule here is two-thirds of all members. If members stay away, that makes the amendment harder to pass."}]},
    {id:"e2u18-cp05", lesson:"e2u18-l5", level:2, q:"After an election in Country D, the king meets party leaders and then appoints as prime minister the person who can win a majority in parliament. The king plays no other part in government. What best describes Country D?", options:[
-     {t:"An absolute monarchy, because the king appoints the prime minister", why:"In an absolute monarchy the monarch holds real power. Here the choice follows parliament’s majority."},
-     {t:"A presidential system with a king", why:"There is no separately elected head of government here."},
-     {t:"A semi-presidential system, because power is shared", why:"Semi-presidential systems have a directly elected president with real power."},
-     {t:"A parliamentary system with a constitutional monarch", ok:true, why:"Right. The monarch is head of state; the prime minister, who needs parliament’s support, is head of government."}]},
+     {t:"An absolute monarchy, because the king appoints the prime minister", why:"In an absolute monarchy, the monarch holds real power. This king only appoints the person who has parliament’s majority."},
+     {t:"A presidential system with a king", why:"The voters in Country D don’t elect a head of government separately."},
+     {t:"A semi-presidential system, because power is shared", why:"A semi-presidential system has a president with real power who is directly elected."},
+     {t:"A parliamentary system with a constitutional monarch", ok:true, why:"The king is head of state. The prime minister is head of government and needs parliament’s support."}]},
    {id:"e2u18-cp06", lesson:"e2u18-l6", level:2, q:"In Country E, the legislature strongly disagrees with the president’s new trade policy. Several members propose a vote to remove the president. Country E has a presidential system. What is most accurate?", options:[
-     {t:"They can remove the president with a simple majority, just as a parliament can remove a prime minister", why:"That describes a no-confidence vote in a parliamentary system. Presidential systems don’t have one."},
-     {t:"Policy disputes aren’t grounds for removal; only impeachment for wrongdoing is", ok:true, why:"Correct. Presidents serve fixed terms. Impeachment is for wrongdoing, not policy."},
+     {t:"They can remove the president with a simple majority, just as a parliament can remove a prime minister", why:"This describes a no-confidence vote in a parliamentary system. Presidential systems don’t have one."},
+     {t:"Policy disputes aren’t grounds for removal; only impeachment for wrongdoing is", ok:true, why:"Presidents serve fixed terms. They can be impeached for wrongdoing, but not because of their policies."},
      {t:"The president must call an early election for the legislature", why:"In presidential systems, neither branch can usually force the other into an early election."},
      {t:"The courts will choose a new president", why:"Courts may play a role in some impeachments, but not in policy disputes."}]},
    {id:"e2u18-cp07", lesson:"e2u18-l9", level:2, q:"A government decides that town councils will plan their own local bus routes, regions will run hospitals, and the national government will keep control of the national railway. Which principle does this follow?", options:[
-     {t:"Ministerial responsibility, because ministers answer for every bus route", why:"Ministerial responsibility is about ministers answering to parliament for their ministries."},
+     {t:"Ministerial responsibility, because ministers answer for every bus route", why:"Ministerial responsibility means that ministers answer to parliament for their ministries."},
      {t:"Fusion of powers between levels of government", why:"Fusion of powers is about how a cabinet and its parliament are joined."},
-     {t:"Subsidiarity", ok:true, why:"Right. Each task goes to the lowest level that can handle it well."},
-     {t:"Patronage, because councils will hire local supporters", why:"Patronage is about giving jobs to supporters. Nothing here is about hiring."}]},
+     {t:"Subsidiarity", ok:true, why:"Each task goes to the lowest level that can handle it well. Towns can plan their buses, but the railway needs the national government."},
+     {t:"Patronage, because councils will hire local supporters", why:"Patronage means giving jobs to supporters. The question doesn’t say anything about hiring."}]},
    {id:"e2u18-cp08", lesson:"e2u18-l4", level:2, q:"Country F’s auditor-general reports that a ministry wasted public money. A parliamentary committee then calls the minister to explain. Which ideas from the unit does this show?", options:[
-     {t:"Oversight by the legislature and an independent watchdog", ok:true, why:"Correct. The audit office is an independent watchdog, and the committee holds the minister accountable."},
-     {t:"Judicial review and impeachment, the two strongest checks in any system", why:"No court is involved, and nobody is being removed from office."},
-     {t:"Devolution of powers from the ministry to the committee", why:"Devolution moves powers to regions. Here parliament is checking the ministry."},
-     {t:"A vote of no confidence against the whole government", why:"Questioning a minister is oversight, not a confidence vote."}]},
+     {t:"Oversight by the legislature and an independent watchdog", ok:true, why:"The audit office is an independent watchdog, and the committee makes the minister answer for what happened."},
+     {t:"Judicial review and impeachment, the two strongest checks in any system", why:"No court is involved here, and nobody is being removed from office."},
+     {t:"Devolution of powers from the ministry to the committee", why:"Devolution moves powers to regions. In this case, parliament is checking a ministry."},
+     {t:"A vote of no confidence against the whole government", why:"Parliament is only questioning one minister. That’s oversight and not a confidence vote."}]},
    {id:"e2u18-cp09", lesson:"e2u18-l10", level:3, q:"For the same year, V-Dem’s Regimes of the World calls Country G an “electoral autocracy”, and the EIU calls it a “hybrid regime”. A student says the two sources contradict each other. What is the best reply?", options:[
-     {t:"They contradict each other, so one of the two indices must simply be wrong about Country G", why:"The labels come from different category systems. Both can describe the same situation."},
-     {t:"The EIU is right because it is newer", why:"Being newer does not make an index right. Each index uses its own method and names."},
-     {t:"Both labels describe elections without fully free and fair conditions, named in each index’s own system", ok:true, why:"Right. The indices use different methods and names, but here they point in a similar direction."},
-     {t:"An electoral autocracy and a hybrid regime are opposites", why:"Both are between closed autocracy and full democracy."}]},
+     {t:"They contradict each other, so one of the two indices must simply be wrong about Country G", why:"The two labels come from different category systems, so both can describe the same situation."},
+     {t:"The EIU is right because it is newer", why:"A newer index isn’t automatically right. Each index uses its own method and its own names."},
+     {t:"Both labels describe elections without fully free and fair conditions, named in each index’s own system", ok:true, why:"The two indices use different methods and names, but here they point in a similar direction."},
+     {t:"An electoral autocracy and a hybrid regime are opposites", why:"Both labels are for countries between closed autocracy and full democracy."}]},
    {id:"e2u18-cp10", lesson:"e2u18-l7", level:3, q:"A parliament has 200 seats. Party A has 95 and governs as a minority, with a confidence-and-supply deal with Party D (12 seats). The other parties (93 seats) bring a constructive no-confidence motion but can’t agree on a new leader. What is most likely?", options:[
-     {t:"The government falls, because Party A alone holds less than half of the 200 seats in parliament", why:"Minority governments survive if enough others support them. With Party D, Party A has 107 votes."},
-     {t:"The government survives: with Party D it has 107 votes, and the motion needs an agreed successor", ok:true, why:"Correct. Both the deal and the constructive rule protect the government here."},
-     {t:"A new election is automatic whenever a motion is brought", why:"A failed motion does not trigger an election."},
-     {t:"Party D must join the cabinet for the deal to count", why:"In confidence-and-supply, the supporting party stays outside the cabinet."}]},
+     {t:"The government falls, because Party A alone holds less than half of the 200 seats in parliament", why:"A minority government can survive if enough others support it. With Party D, Party A has 107 votes."},
+     {t:"The government survives: with Party D it has 107 votes, and the motion needs an agreed successor", ok:true, why:"The deal with Party D protects the government, and so does the constructive rule."},
+     {t:"A new election is automatic whenever a motion is brought", why:"If a motion fails, there’s no new election."},
+     {t:"Party D must join the cabinet for the deal to count", why:"In a confidence-and-supply deal, the supporting party stays outside the cabinet."}]},
    {id:"e2u18-cp11", lesson:"e2u18-l12", level:3, q:"Country H is federal and presidential. After the senate rejects her plan, the president announces a decree taking education powers away from the provinces. What does the unit suggest?", options:[
-     {t:"The decree works, because presidents control every level of government", why:"Separation of powers and federalism both limit what a president can do alone."},
-     {t:"The senate must now resign, because it opposed the president", why:"Presidential systems have no such rule. The senate keeps its fixed term."},
-     {t:"Provincial powers are protected by the constitution, so a decree can’t remove them; courts could review it", ok:true, why:"Right. Changing federal powers usually needs an amendment with regional consent."},
-     {t:"The provinces must accept it, because the country is unitary", why:"Country H is federal, so its provinces’ powers are protected."}]},
+     {t:"The decree works, because presidents control every level of government", why:"The separation of powers and federalism both limit what a president can do alone."},
+     {t:"The senate must now resign, because it opposed the president", why:"Presidential systems have no rule like this. The senators keep their fixed terms."},
+     {t:"Provincial powers are protected by the constitution, so a decree can’t remove them; courts could review it", ok:true, why:"To change federal powers, you usually need an amendment that the regions agree to."},
+     {t:"The provinces must accept it, because the country is unitary", why:"Country H is federal, so the constitution protects its provinces’ powers."}]},
    {id:"e2u18-cp12", lesson:"e2u18-l11", level:3, q:"An index report published in March 2026 says Country J’s democracy score fell from 0.62 to 0.61. A blog writes: “Democracy collapsed in Country J in 2026.” What is the best correction?", options:[
      {t:"The blog is right: any fall shows collapse", why:"A change of 0.01 is small and may be within the index’s uncertainty."},
-     {t:"Scores below 1 mean the country is not a democracy at all", why:"Many indices use a 0–1 scale. A score of 0.61 is not automatically non-democratic."},
-     {t:"The report most likely describes 2025, and a 0.01 change may be within the uncertainty", ok:true, why:"Correct. Check the year described, the size of the change and its uncertainty, and compare indices."},
-     {t:"Index scores never change, so the report must be mistaken", why:"Scores change every year as experts update their judgments."}]}
+     {t:"Scores below 1 mean the country is not a democracy at all", why:"Many indices use a scale from 0 to 1. A score of 0.61 doesn’t automatically mean that a country isn’t a democracy."},
+     {t:"The report most likely describes 2025, and a 0.01 change may be within the uncertainty", ok:true, why:"Check which year the report describes, how big the change is and how uncertain it is. It also helps to compare other indices."},
+     {t:"Index scores never change, so the report must be mistaken", why:"Scores change every year, because experts update their judgments."}]}
   ],
   codex:[
    {id:"what-constitutions-do", title:"What constitutions do", aka:["constitution","codified constitution","uncodified constitution","amendment","entrenchment"], tags:["political science","constitutions"],
@@ -1670,375 +1670,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u18-l1) ---- */
    {id:"e2u18-q01", lesson:"e2u18-l1", level:1, q:"What is a constitution?", options:[
-     {t:"Any law passed by the national legislature, on any subject, as long as a majority of its members vote for it", why:"Ordinary laws are made under the constitution. The constitution is the set of rules about how laws are made."},
-     {t:"The basic rules that create a government, give it powers, limit them and say how the rules can change", ok:true, why:"Correct. A constitution is the “rules about the rules” for a state."},
-     {t:"A list of rights, and nothing else", why:"Rights are one job of a constitution. Constitutions also create institutions and divide and limit power."},
-     {t:"The speech a new leader gives when taking office", why:"An inaugural speech is not a set of binding rules. A constitution is."}]},
+     {t:"Any law passed by the national legislature, on any subject, as long as a majority of its members vote for it", why:"Ordinary laws are made under the constitution. The constitution itself sets the rules for how laws are made."},
+     {t:"The basic rules that create a government, give it powers, limit them and say how the rules can change", ok:true, why:"You can think of a constitution as the “rules about the rules” for a state."},
+     {t:"A list of rights, and nothing else", why:"Listing rights is only one job of a constitution. It also creates institutions, and it divides and limits power."},
+     {t:"The speech a new leader gives when taking office", why:"Nobody has to follow an inaugural speech. A constitution is a set of binding rules."}]},
    {id:"e2u18-q02", lesson:"e2u18-l1", level:1, q:"What does “uncodified constitution” mean?", options:[
-     {t:"The basic rules are spread across several sources instead of one document", ok:true, why:"Right. The United Kingdom, New Zealand and Israel keep their rules in laws, court decisions, conventions and other texts."},
-     {t:"Nothing about the constitution is written down; all of its rules exist only as habits", why:"Most uncodified rules are written in laws and court decisions. They are just not collected in one text."},
+     {t:"The basic rules are spread across several sources instead of one document", ok:true, why:"The United Kingdom, New Zealand and Israel keep their rules in laws, court decisions, conventions and other texts."},
+     {t:"Nothing about the constitution is written down; all of its rules exist only as habits", why:"Most uncodified rules are written down in laws and court decisions. They just aren’t collected in one text."},
      {t:"The country has no constitution", why:"A country with an uncodified constitution still has basic constitutional rules."},
-     {t:"The constitution is secret", why:"Uncodified constitutions are public. Their rules are just found in several places."}]},
+     {t:"The constitution is secret", why:"Uncodified constitutions are public. You just have to look for the rules in several places."}]},
    {id:"e2u18-q03", lesson:"e2u18-l1", level:2, q:"Which sentence from a constitution mainly does the job of **expressing identity and aims**?", options:[
-     {t:"“The legislature shall meet at least once a year.”", why:"This sets a rule for an institution, so it creates institutions."},
-     {t:"“No person shall be punished without a trial.”", why:"This limits power and protects a right."},
-     {t:"“We, the people, determined to build a just and united nation…”", ok:true, why:"Correct. A preamble like this says who the people are and what the state is for."},
-     {t:"“The country is divided into twelve regions, each with an elected council.”", why:"This divides power between places."}]},
+     {t:"“The legislature shall meet at least once a year.”", why:"This sentence sets a rule for the legislature, so its job is about creating institutions."},
+     {t:"“No person shall be punished without a trial.”", why:"This sentence limits power and protects a right."},
+     {t:"“We, the people, determined to build a just and united nation…”", ok:true, why:"A preamble like this says who the people are and what the state is for."},
+     {t:"“The country is divided into twelve regions, each with an elected council.”", why:"This sentence divides power between places."}]},
    {id:"e2u18-q04", lesson:"e2u18-l1", level:2, q:"In the United Kingdom, the monarch formally agrees to every law Parliament passes, though no written law requires it. What is this an example of?", options:[
-     {t:"A codified rule", why:"Codified rules are written in one constitutional document. This rule is not written in any law."},
-     {t:"A bill of rights", why:"A bill of rights lists rights. This is a rule about how leaders behave."},
-     {t:"A preamble", why:"A preamble is an opening statement in a constitutional document."},
-     {t:"A constitutional convention", ok:true, why:"Right. Conventions are unwritten rules that leaders follow because everyone expects them to."}]},
+     {t:"A codified rule", why:"Codified rules are written in one constitutional document. No law contains this rule."},
+     {t:"A bill of rights", why:"A bill of rights is a list of rights. The question is about how leaders are expected to behave."},
+     {t:"A preamble", why:"A preamble is the opening statement of a constitution."},
+     {t:"A constitutional convention", ok:true, why:"Conventions are unwritten rules. Leaders follow them because everyone expects them to."}]},
    {id:"e2u18-q05", lesson:"e2u18-l1", level:3, q:"Ana reads that Country T’s constitution lists freedom of assembly. A news report says peaceful protests there are often broken up and organizers jailed. What should Ana conclude?", options:[
-     {t:"The news report must be false, because a right written in the constitution is always respected in practice", why:"A text can promise a right that is not respected. Check the practice as well as the paper."},
-     {t:"The text and the practice may differ, so she should look at what courts and leaders actually do", ok:true, why:"Correct. Constitutions on paper can differ from practice. Political scientists study both."},
-     {t:"Country T must have an uncodified constitution", why:"Codified or uncodified is about where rules are written, not whether they are followed."},
-     {t:"Freedom of assembly is not really a constitutional right", why:"Many constitutions list it. The question is whether the government respects it."}]},
+     {t:"The news report must be false, because a right written in the constitution is always respected in practice", why:"A constitution can promise a right that the government doesn’t respect. Ana should look at what really happens, too."},
+     {t:"The text and the practice may differ, so she should look at what courts and leaders actually do", ok:true, why:"A constitution can say one thing while the government does another. Political scientists study both sides."},
+     {t:"Country T must have an uncodified constitution", why:"“Codified” and “uncodified” tell you where the rules are written. They don’t tell you whether anyone follows them."},
+     {t:"Freedom of assembly is not really a constitutional right", why:"Many constitutions list this right. The question is whether the government respects it."}]},
    {id:"e2u18-q06", lesson:"e2u18-l1", level:3, q:"A website says: “Most countries have had the same constitution for over a hundred years.” Which reply is best supported?", options:[
-     {t:"True: constitutions are designed to last forever", why:"They may be designed to last, but research shows most are replaced fairly quickly."},
-     {t:"True for every democracy", why:"Many democracies have new constitutions from recent decades. South Africa (1996) and Kenya (2010) are two examples."},
-     {t:"It is impossible to know, because no one has ever collected the world’s constitutions to measure how long they last", why:"The Comparative Constitutions Project has collected constitutions since 1789. So researchers can measure how long they last."},
-     {t:"False: research finds that only about half of national constitutions last more than 19 years", ok:true, why:"Right. Very old constitutions, like those of the United States (1789) and Norway (1814), are unusual."}]},
+     {t:"True: constitutions are designed to last forever", why:"Constitutions may be designed to last, but research shows that most are replaced fairly quickly."},
+     {t:"True for every democracy", why:"Many democracies wrote new constitutions in recent decades. South Africa (1996) and Kenya (2010) are two examples."},
+     {t:"It is impossible to know, because no one has ever collected the world’s constitutions to measure how long they last", why:"The Comparative Constitutions Project has collected the constitutions written since 1789, so researchers can measure how long they last."},
+     {t:"False: research finds that only about half of national constitutions last more than 19 years", ok:true, why:"Very old constitutions are unusual. Two of them are those of the United States (1789) and Norway (1814)."}]},
    /* ---- Lesson 2 (e2u18-l2) ---- */
    {id:"e2u18-q07", lesson:"e2u18-l2", level:1, q:"What does “entrenchment” mean for a constitution?", options:[
-     {t:"The constitution can be changed only by a special procedure that is harder than passing an ordinary law", ok:true, why:"Correct. Entrenched rules are protected by supermajorities, referendums or similar steps."},
-     {t:"The constitution can never be changed in any way, not even by a unanimous vote of parliament and the people", why:"Most entrenched constitutions can be amended. It is just harder. Only some clauses are unamendable."},
-     {t:"The constitution is kept secret by the army", why:"Entrenchment is about how hard amendment is, not who holds the text."},
-     {t:"The constitution is uncodified", why:"Uncodified constitutions are usually the easiest to change. They are the opposite of strongly protected."}]},
+     {t:"The constitution can be changed only by a special procedure that is harder than passing an ordinary law", ok:true, why:"Entrenched rules are protected, for example by supermajorities or referendums."},
+     {t:"The constitution can never be changed in any way, not even by a unanimous vote of parliament and the people", why:"Most entrenched constitutions can be amended, but it’s harder. Only some clauses are unamendable."},
+     {t:"The constitution is kept secret by the army", why:"Entrenchment is about how hard it is to amend the constitution. It doesn’t matter who holds the text."},
+     {t:"The constitution is uncodified", why:"Uncodified constitutions are usually the easiest to change, so they aren’t strongly protected."}]},
    {id:"e2u18-q08", lesson:"e2u18-l2", level:1, q:"In Australia, what is a “double majority” in a constitutional referendum?", options:[
-     {t:"Two votes in the national parliament on the same proposal, held at least a year apart, before it can take effect", why:"The double majority is about voters, not about two votes in parliament."},
-     {t:"Two-thirds of voters in the whole country", why:"It is not a two-thirds rule. It needs two separate majorities."},
-     {t:"A majority of voters nationally, and a majority of voters in at least four of the six states", ok:true, why:"Right. Both conditions must be met, which is one reason only 8 of 45 proposals have passed."},
-     {t:"A majority in both houses of parliament", why:"Parliament must pass the proposal first. But the double majority is about the vote of the people."}]},
+     {t:"Two votes in the national parliament on the same proposal, held at least a year apart, before it can take effect", why:"The double majority is about how the voters decide. It doesn’t mean two votes in parliament."},
+     {t:"Two-thirds of voters in the whole country", why:"Australia doesn’t use a two-thirds rule here. It asks for two separate majorities."},
+     {t:"A majority of voters nationally, and a majority of voters in at least four of the six states", ok:true, why:"A proposal needs both majorities at once. This is one reason why only 8 of 45 proposals have passed."},
+     {t:"A majority in both houses of parliament", why:"Parliament does have to pass the proposal first. But the double majority is about the vote of the people."}]},
    {id:"e2u18-q09", lesson:"e2u18-l2", level:2, q:"A legislature has 300 members. An amendment needs two-thirds of all members. On the day of the vote, 270 members are present and 190 vote yes. Does it pass?", options:[
-     {t:"Yes, because 190 is more than two-thirds of the 270 present", why:"Two-thirds of those present would be 180, but the rule says two-thirds of **all** members."},
-     {t:"Yes, because 190 is a majority", why:"A simple majority is not enough for an amendment here."},
-     {t:"It can’t be known without the number of no votes", why:"The rule depends only on yes votes and the total membership."},
-     {t:"No, because two-thirds of all 300 members is 200", ok:true, why:"Correct. 300 × 2 ÷ 3 = 200. With 190 yes votes it is 10 short. Absent members count against it."}]},
+     {t:"Yes, because 190 is more than two-thirds of the 270 present", why:"Two-thirds of the members present would be 180. But the rule asks for two-thirds of **all** members."},
+     {t:"Yes, because 190 is a majority", why:"A simple majority isn’t enough for an amendment here."},
+     {t:"It can’t be known without the number of no votes", why:"You don’t need the no votes. The rule only looks at the yes votes and the total number of members."},
+     {t:"No, because two-thirds of all 300 members is 200", ok:true, why:"You need 300 × 2 ÷ 3 = 200 yes votes. There were only 190, so 10 are missing. The members who stayed away made it harder."}]},
    {id:"e2u18-q10", lesson:"e2u18-l2", level:2, q:"Which is an example of a constitution changing **without** a formal amendment?", options:[
-     {t:"Voters approve new wording in a referendum", why:"That is a formal amendment: the text changes."},
-     {t:"A government adopts a new official reading of an article, and the courts accept it", ok:true, why:"Right. The words stay the same but their practical meaning changes, as with Japan’s 2014 reading of Article 9."},
-     {t:"Three-quarters of the states ratify a change passed by the national legislature", why:"That is the formal United States amendment procedure."},
-     {t:"An elected assembly writes a new constitution", why:"That replaces the constitution. It is a bigger change than an amendment, and the text changes."}]},
+     {t:"Voters approve new wording in a referendum", why:"When voters approve new wording, the text changes. That’s a formal amendment."},
+     {t:"A government adopts a new official reading of an article, and the courts accept it", ok:true, why:"The words stay the same, but in practice they mean something new. This happened with Japan’s 2014 reading of Article 9."},
+     {t:"Three-quarters of the states ratify a change passed by the national legislature", why:"This is the formal amendment procedure of the United States."},
+     {t:"An elected assembly writes a new constitution", why:"A new constitution replaces the old one. The text changes, and that’s an even bigger step than an amendment."}]},
    {id:"e2u18-q11", lesson:"e2u18-l2", level:3, q:"A new country’s founders fear that a future popular leader could use legal steps to end free elections. Which design choice speaks most directly to that fear?", options:[
-     {t:"Making amendment possible by a simple majority, so the constitution can respond quickly to new problems", why:"That would make it easier, not harder, for a leader with a majority to change the rules."},
-     {t:"Leaving the constitution uncodified", why:"Uncodified constitutions are usually the easiest to change, so they give less protection here."},
-     {t:"An unamendable clause protecting free elections, perhaps with a court to enforce it", ok:true, why:"Correct. Like Germany’s eternity clause, it puts some principles beyond any majority. Critics note this gives judges a lot of power."},
-     {t:"A long preamble about national history", why:"A preamble expresses identity. It rarely limits what a majority can do."}]},
+     {t:"Making amendment possible by a simple majority, so the constitution can respond quickly to new problems", why:"If a simple majority were enough, a leader with a majority could change the rules more easily."},
+     {t:"Leaving the constitution uncodified", why:"Uncodified constitutions are usually the easiest to change, so this would give less protection."},
+     {t:"An unamendable clause protecting free elections, perhaps with a court to enforce it", ok:true, why:"Germany’s eternity clause works like this, because no majority can touch certain principles. Critics point out that it gives judges a lot of power."},
+     {t:"A long preamble about national history", why:"A preamble expresses a country’s identity. It rarely limits what a majority can do."}]},
    {id:"e2u18-q12", lesson:"e2u18-l2", level:3, q:"Mei compares two countries. Country A has amended its constitution 90 times in 70 years. Country B has never amended its constitution. Which conclusion is best supported?", options:[
-     {t:"Country A’s constitution must be weak and ignored", why:"Frequent change often comes from an easier rule or a long, detailed text. It doesn’t mean the constitution is weak."},
-     {t:"Country B’s constitution has not changed in practice", why:"New readings, court decisions and conventions can change how a constitution works without amendment."},
-     {t:"Country B must be less democratic", why:"The number of amendments says nothing direct about how democratic a country is."},
-     {t:"She should compare their amendment procedures and text length before judging", ok:true, why:"Right. How hard amendment is, and how detailed the text is, explain much of the difference."}]},
+     {t:"Country A’s constitution must be weak and ignored", why:"If a constitution changes often, the rule may be easy to meet or the text may be long and detailed. That doesn’t make it weak."},
+     {t:"Country B’s constitution has not changed in practice", why:"A constitution can work differently without any amendment, because of new readings, court decisions or conventions."},
+     {t:"Country B must be less democratic", why:"The number of amendments doesn’t directly tell you how democratic a country is."},
+     {t:"She should compare their amendment procedures and text length before judging", ok:true, why:"How often a constitution changes depends a lot on how hard it is to amend and how detailed the text is."}]},
    /* ---- Lesson 3 (e2u18-l3) ---- */
    {id:"e2u18-q13", lesson:"e2u18-l3", level:1, q:"What is federalism?", options:[
-     {t:"A system where the constitution splits power between the center and the regions", ok:true, why:"Correct. Each level has powers of its own that the other cannot simply take away."},
-     {t:"A system in which the national government holds all power", why:"That describes a centralized unitary state."},
-     {t:"A loose alliance of independent states that keep almost all power and can leave whenever they choose", why:"That is a confederation, which is looser than a federation."},
+     {t:"A system where the constitution splits power between the center and the regions", ok:true, why:"Each level has its own powers, and the other level can’t just take them away."},
+     {t:"A system in which the national government holds all power", why:"If the national government holds all the power, it’s a centralized unitary state."},
+     {t:"A loose alliance of independent states that keep almost all power and can leave whenever they choose", why:"An alliance like this is a confederation, which is looser than a federation."},
      {t:"Any system with elected local councils", why:"Unitary states have elected local councils too."}]},
    {id:"e2u18-q14", lesson:"e2u18-l3", level:1, q:"What is devolution?", options:[
-     {t:"A region declaring independence", why:"That is secession. Devolution happens inside the state."},
-     {t:"Joining a regional organization such as the African Union and sharing some decisions with its other members", why:"That is about relations between states, not layers inside one."},
-     {t:"The center gives some law-making power to elected regional bodies, but keeps the final say", ok:true, why:"Right. Devolution, as in the United Kingdom and Spain, gives regions real power that comes from the center."},
-     {t:"Abolishing the national legislature", why:"Devolution keeps the national legislature. It shares some powers with regions."}]},
+     {t:"A region declaring independence", why:"When a region declares independence, it’s called secession. With devolution, the region stays inside the state."},
+     {t:"Joining a regional organization such as the African Union and sharing some decisions with its other members", why:"This is about how states work together. Devolution is about the levels inside one state."},
+     {t:"The center gives some law-making power to elected regional bodies, but keeps the final say", ok:true, why:"The regions get real power, but it comes from the center. The United Kingdom and Spain are examples."},
+     {t:"Abolishing the national legislature", why:"The national legislature stays when powers are devolved. It just shares some of them with the regions."}]},
    {id:"e2u18-q15", lesson:"e2u18-l3", level:2, q:"Japan has 47 prefectures, each with an elected governor and assembly. Why is Japan still called a unitary state?", options:[
-     {t:"Because the prefectures have no real tasks, so national ministries run all public services in them directly", why:"Prefectures run many services. The point is where their powers come from."},
-     {t:"Because the prefectures’ powers come from national law, which the national legislature can change", ok:true, why:"Correct. Elected regional governments do not make a state federal on their own."},
-     {t:"Because Japan has an emperor", why:"Having a monarch has nothing to do with being unitary or federal. Malaysia has a monarch and is federal."},
-     {t:"Because Japan is small", why:"Size is not the test. Switzerland is small and federal."}]},
+     {t:"Because the prefectures have no real tasks, so national ministries run all public services in them directly", why:"Prefectures do run many services. What matters is where their powers come from."},
+     {t:"Because the prefectures’ powers come from national law, which the national legislature can change", ok:true, why:"A state doesn’t become federal just because its regions have elected governments."},
+     {t:"Because Japan has an emperor", why:"A monarch has nothing to do with whether a state is unitary or federal. Malaysia has a monarch and is federal."},
+     {t:"Because Japan is small", why:"Size doesn’t decide it. Switzerland is small, and it’s federal."}]},
    {id:"e2u18-q16", lesson:"e2u18-l3", level:2, q:"Which feature is most typical of a federation’s national legislature?", options:[
-     {t:"It has only one chamber", why:"Most federations have two chambers, one of which represents the regions."},
-     {t:"Its members are all appointed by the head of state", why:"Members are usually elected, directly or by regional bodies."},
-     {t:"It can abolish the regions by a simple majority whenever the national government finds them too costly", why:"A federal constitution protects the regions. If a simple majority could abolish them, the state would be unitary in effect."},
-     {t:"A second chamber represents the regions, as Brazil’s Senate gives each state three senators", ok:true, why:"Right. Regional representation in a second chamber is a common federal feature."}]},
+     {t:"It has only one chamber", why:"Most federations have two chambers, and one of them represents the regions."},
+     {t:"Its members are all appointed by the head of state", why:"The members are usually elected, either directly or by regional bodies."},
+     {t:"It can abolish the regions by a simple majority whenever the national government finds them too costly", why:"A federal constitution protects the regions. If a simple majority could abolish them, the state would really be unitary."},
+     {t:"A second chamber represents the regions, as Brazil’s Senate gives each state three senators", ok:true, why:"Federations often use their second chamber to represent the regions."}]},
    {id:"e2u18-q17", lesson:"e2u18-l3", level:3, q:"Fatima reads that Country V is “federal” because it has 15 provinces with elected councils. She learns that parliament created the councils by an ordinary law in 2010 and could abolish them the same way. What should she conclude?", options:[
-     {t:"Country V is a decentralized unitary state, not a federation", ok:true, why:"Correct. Regional powers that the center can remove by ordinary law come from the center. That is unitary, however decentralized."},
-     {t:"Country V is federal, because it has provinces", why:"Unitary states have provinces too. The test is constitutional protection."},
-     {t:"Country V is a confederation", why:"In a confederation, the members hold most power. Here the center holds it."},
-     {t:"There is no way to tell", why:"The test question gives an answer: the center can act alone, so it is unitary."}]},
+     {t:"Country V is a decentralized unitary state, not a federation", ok:true, why:"Parliament could take these powers away with an ordinary law. So they come from the center, and the state is unitary, however decentralized it is."},
+     {t:"Country V is federal, because it has provinces", why:"Unitary states have provinces too. You need to know whether the constitution protects their powers."},
+     {t:"Country V is a confederation", why:"In a confederation, the members hold most of the power. In Country V, the center holds it."},
+     {t:"There is no way to tell", why:"You can tell if you ask who can change the councils’ powers. The center can do it alone, so Country V is unitary."}]},
    {id:"e2u18-q18", lesson:"e2u18-l3", level:3, q:"Two people debate federalism. Kofi says federalism lets regions try different policies. Lucía says it makes rights depend on where you live. Which statement is fair to both?", options:[
-     {t:"Kofi is right and Lucía is wrong, because federalism always improves policy", why:"Evidence on federalism is mixed. Neither side is simply right."},
-     {t:"Lucía is right and Kofi is wrong, because unitary states never differ by region", why:"Decentralized unitary states can also differ by region."},
-     {t:"Both describe real features of federalism; which matters more depends on design, history and values", ok:true, why:"Right. Policy variety and patchwork rights are two sides of the same feature."},
-     {t:"Neither point is about federalism", why:"Both are standard arguments in the federalism debate, as Lesson 3 shows."}]},
+     {t:"Kofi is right and Lucía is wrong, because federalism always improves policy", why:"The evidence on federalism is mixed, so you can’t say that one side is right and the other is wrong."},
+     {t:"Lucía is right and Kofi is wrong, because unitary states never differ by region", why:"Regions can also differ from each other in a decentralized unitary state."},
+     {t:"Both describe real features of federalism; which matters more depends on design, history and values", ok:true, why:"If regions can choose their own policies, people’s rights can also differ from place to place. Kofi and Lucía are describing two sides of the same thing."},
+     {t:"Neither point is about federalism", why:"Both are common arguments in the debate about federalism, as you saw in Lesson 3."}]},
    /* ---- Lesson 4 (e2u18-l4) ---- */
    {id:"e2u18-q19", lesson:"e2u18-l4", level:1, q:"What does the “separation of powers” mean?", options:[
-     {t:"Dividing power between the national government and regional governments, so each level has its own tasks", why:"That is federalism. The separation of powers is about the branches of government."},
-     {t:"Giving the jobs of making laws, carrying them out and judging disputes to different bodies", ok:true, why:"Correct. Legislature, executive and judiciary each hold one main job."},
-     {t:"Keeping religion out of government", why:"That is a separate idea, often called separation of religion and state."},
-     {t:"Splitting the legislature into two chambers", why:"That is bicameralism (Lesson 8)."}]},
+     {t:"Dividing power between the national government and regional governments, so each level has its own tasks", why:"Dividing power between levels is federalism. The separation of powers is about the branches of government."},
+     {t:"Giving the jobs of making laws, carrying them out and judging disputes to different bodies", ok:true, why:"The three bodies are the legislature, the executive and the judiciary, and each has one main job."},
+     {t:"Keeping religion out of government", why:"This is a different idea, often called the separation of religion and state."},
+     {t:"Splitting the legislature into two chambers", why:"A legislature with two chambers is called bicameral (Lesson 8)."}]},
    {id:"e2u18-q20", lesson:"e2u18-l4", level:1, q:"Which is an example of a check by the **legislature** on the **executive**?", options:[
-     {t:"A president vetoes a bill", why:"That is the executive checking the legislature."},
-     {t:"A court cancels a law", why:"That is the courts checking the legislature."},
-     {t:"Parliament refuses to approve the government’s budget", ok:true, why:"Right. Control of the budget is one of the legislature’s strongest checks."},
-     {t:"A president appoints a judge", why:"That is the executive influencing the courts."}]},
+     {t:"A president vetoes a bill", why:"With a veto, the executive checks the legislature."},
+     {t:"A court cancels a law", why:"When a court cancels a law, the courts are checking the legislature."},
+     {t:"Parliament refuses to approve the government’s budget", ok:true, why:"The government can’t do much without money, so control of the budget is one of the legislature’s strongest checks."},
+     {t:"A president appoints a judge", why:"When a president appoints a judge, the executive influences the courts."}]},
    {id:"e2u18-q21", lesson:"e2u18-l4", level:2, q:"Why are parliamentary systems said to have a “fusion of powers”?", options:[
-     {t:"Because the courts and the parliament are joined into one body, so judges also vote on new laws", why:"Courts stay independent in parliamentary systems."},
-     {t:"Because the government comes from the legislature and needs its support to stay in office", ok:true, why:"Correct. Ministers usually sit in the legislature, so the executive and legislature are joined."},
-     {t:"Because national and regional governments are merged", why:"That would be about federalism, not branches."},
-     {t:"Because there are no elections", why:"Parliamentary systems elect the legislature. The government is then formed from it."}]},
+     {t:"Because the courts and the parliament are joined into one body, so judges also vote on new laws", why:"The courts stay independent in parliamentary systems."},
+     {t:"Because the government comes from the legislature and needs its support to stay in office", ok:true, why:"Ministers usually sit in the legislature, so the executive and the legislature are joined."},
+     {t:"Because national and regional governments are merged", why:"National and regional governments are levels, so this would be about federalism. A fusion of powers is about the branches."},
+     {t:"Because there are no elections", why:"In parliamentary systems, voters elect the legislature. The government is then formed from it."}]},
    {id:"e2u18-q22", lesson:"e2u18-l4", level:2, q:"In 1788 James Madison wrote that “ambition must be made to counteract ambition.” What did he mean?", options:[
-     {t:"Leaders should have no ambition", why:"He assumed leaders would be ambitious and designed around it."},
-     {t:"Each branch’s wish to protect its own power would stop the other branches from growing too strong", ok:true, why:"Right. Checks work because each branch has reasons to defend its own role."},
-     {t:"The strongest branch should win every conflict", why:"The aim was balance, not victory for one branch."},
-     {t:"Ambitious people should be kept out of government, so that leaders serve the public instead of themselves", why:"The design accepts ambitious people and uses their ambition to limit each other."}]},
+     {t:"Leaders should have no ambition", why:"Madison expected leaders to be ambitious, and he designed the system with that in mind."},
+     {t:"Each branch’s wish to protect its own power would stop the other branches from growing too strong", ok:true, why:"Every branch wants to keep its own role, so it has a reason to stop the others from taking over."},
+     {t:"The strongest branch should win every conflict", why:"Madison wanted a balance between the branches. No branch was supposed to win every time."},
+     {t:"Ambitious people should be kept out of government, so that leaders serve the public instead of themselves", why:"Madison’s design accepts ambitious people. It uses their ambition so that they limit each other."}]},
    {id:"e2u18-q23", lesson:"e2u18-l4", level:3, q:"Over several years, an elected government in Country W fills the election commission with loyal supporters. It cuts the audit office’s budget. It changes the rules for choosing judges. Each step is legal. How would political scientists describe this?", options:[
-     {t:"A normal use of checks and balances", why:"Checks are meant to limit the executive. Here the executive is weakening the bodies that check it."},
-     {t:"Executive aggrandizement, a form of democratic backsliding", ok:true, why:"Correct. Bermeo (2016) described elected leaders weakening checks through legal steps."},
-     {t:"A move to federalism", why:"Nothing here moves power to regions."},
-     {t:"Fusion of powers", why:"Fusion describes how parliamentary systems join the government and the legislature. It is not about weakening watchdogs."}]},
+     {t:"A normal use of checks and balances", why:"Checks are supposed to limit the executive. Here, the executive is weakening the bodies that check it."},
+     {t:"Executive aggrandizement, a form of democratic backsliding", ok:true, why:"Bermeo (2016) described how elected leaders weaken the checks on them through legal steps."},
+     {t:"A move to federalism", why:"The government isn’t giving any power to the regions here."},
+     {t:"Fusion of powers", why:"Fusion of powers describes how the government and the legislature are joined in parliamentary systems. It isn’t about weakening watchdogs."}]},
    {id:"e2u18-q24", lesson:"e2u18-l4", level:3, q:"Priya says: “Our parliament passes laws faster than the United States Congress, so our system must be more democratic.” Which reply is best?", options:[
-     {t:"She is right: speed shows democracy", why:"Speed says little about democracy. Strong checks can slow a system on purpose."},
-     {t:"She is wrong: slow systems are always more democratic, because every delay gives citizens more time to object to a law", why:"Slowness can also be gridlock. Neither speed nor slowness alone measures democracy."},
-     {t:"More checks mean slower laws but more protection against abuse, so speed alone doesn’t show which is more democratic", ok:true, why:"Right. Designers trade off protection against abuse and the ability to act."},
-     {t:"Parliamentary systems have no checks at all", why:"They have courts, votes of confidence and often independent bodies."}]},
+     {t:"She is right: speed shows democracy", why:"Speed doesn’t say much about democracy. Strong checks can slow a system down on purpose."},
+     {t:"She is wrong: slow systems are always more democratic, because every delay gives citizens more time to object to a law", why:"A slow system can also just be stuck in gridlock. You can’t measure democracy by speed or slowness alone."},
+     {t:"More checks mean slower laws but more protection against abuse, so speed alone doesn’t show which is more democratic", ok:true, why:"Strong protection against abuse makes it harder to act quickly. Designers have to find a balance between the two."},
+     {t:"Parliamentary systems have no checks at all", why:"Parliamentary systems do have checks. There are courts, votes of confidence and often independent bodies."}]},
    /* ---- Lesson 5 (e2u18-l5) ---- */
    {id:"e2u18-q25", lesson:"e2u18-l5", level:1, q:"In a parliamentary system, where does the government’s right to stay in office come from?", options:[
-     {t:"A direct vote of the people for the prime minister, held every four or five years", why:"Voters elect parliament. The prime minister is whoever can command a majority there."},
-     {t:"A fixed term that cannot be cut short", why:"Parliamentary governments can fall at any time if they lose parliament’s confidence."},
-     {t:"The support (confidence) of a majority in parliament", ok:true, why:"Correct. The government must keep parliament’s confidence to stay in office."},
-     {t:"The approval of the courts", why:"Courts can review laws, but they do not decide who forms the government."}]},
+     {t:"A direct vote of the people for the prime minister, held every four or five years", why:"Voters elect parliament, not the prime minister. The prime minister is the person who can command a majority there."},
+     {t:"A fixed term that cannot be cut short", why:"A parliamentary government can fall at any time if it loses parliament’s confidence."},
+     {t:"The support (confidence) of a majority in parliament", ok:true, why:"If the majority stops supporting the government, it can’t stay in office."},
+     {t:"The approval of the courts", why:"Courts can review laws, but they don’t decide who forms the government."}]},
    {id:"e2u18-q26", lesson:"e2u18-l5", level:1, q:"What is the head of state’s usual role in a parliamentary system?", options:[
-     {t:"Leading cabinet meetings, setting government policy and answering questions in parliament every week", why:"That is the head of government’s role."},
-     {t:"Mostly ceremonial: it speaks for the whole country, opens parliament and names the prime minister", ok:true, why:"Right. Heads of state in parliamentary systems are expected to stay out of party politics."},
-     {t:"Running the army day to day", why:"Day-to-day command is not a ceremonial head of state’s job."},
+     {t:"Leading cabinet meetings, setting government policy and answering questions in parliament every week", why:"These are the tasks of the head of government."},
+     {t:"Mostly ceremonial: it speaks for the whole country, opens parliament and names the prime minister", ok:true, why:"In a parliamentary system, people expect the head of state to stay out of party politics."},
+     {t:"Running the army day to day", why:"A ceremonial head of state doesn’t command the army day to day."},
      {t:"Writing the budget", why:"The government prepares the budget, and parliament approves it."}]},
    {id:"e2u18-q27", lesson:"e2u18-l5", level:2, q:"What is a constructive vote of no confidence?", options:[
-     {t:"A vote that praises the government", why:"It is a vote to remove a head of government, with a condition."},
-     {t:"A vote in which parliament can remove the head of government only by electing a successor at the same time", ok:true, why:"Correct. Germany (Article 67) and Spain (Article 113) use this rule."},
-     {t:"A vote held by the courts", why:"Votes of confidence are held in parliament."},
-     {t:"A vote that can remove the head of government only if at least two-thirds of all members of parliament support it", why:"The constructive vote needs a majority for a named successor. It does not need two-thirds."}]},
+     {t:"A vote that praises the government", why:"The word “constructive” may sound like praise. But this is a vote to remove a head of government, and it has a condition."},
+     {t:"A vote in which parliament can remove the head of government only by electing a successor at the same time", ok:true, why:"Germany (Article 67) and Spain (Article 113) use this rule."},
+     {t:"A vote held by the courts", why:"Votes of confidence are held in parliament, not in the courts."},
+     {t:"A vote that can remove the head of government only if at least two-thirds of all members of parliament support it", why:"A constructive vote doesn’t need two-thirds. It needs a majority for a successor who has been named."}]},
    {id:"e2u18-q28", lesson:"e2u18-l5", level:2, q:"A parliament has 350 seats. Party X has 172 seats and governs alone. All other members unite against it in a confidence vote. What happens?", options:[
-     {t:"The government survives, because 172 is the largest party", why:"Being largest is not enough. A majority is 176, and the other 178 members outvote it."},
-     {t:"The vote is a tie", why:"172 against 178 is not a tie."},
-     {t:"The government loses: the 178 other members are a majority", ok:true, why:"Right. 350 − 172 = 178, which is more than half of 350. The government must resign or call an election."},
-     {t:"Nothing happens until the next scheduled election", why:"In a parliamentary system, losing a confidence vote has effects right away."}]},
+     {t:"The government survives, because 172 is the largest party", why:"It isn’t enough to be the largest party. A majority is 176, and the other 178 members can outvote Party X."},
+     {t:"The vote is a tie", why:"The vote is 172 against 178, so it isn’t a tie."},
+     {t:"The government loses: the 178 other members are a majority", ok:true, why:"There are 350 − 172 = 178 other members, which is more than half of 350. The government must resign or call an election."},
+     {t:"Nothing happens until the next scheduled election", why:"In a parliamentary system, losing a confidence vote has consequences right away."}]},
    {id:"e2u18-q29", lesson:"e2u18-l5", level:3, q:"In Country Y, the president signs laws, meets ambassadors and appoints the prime minister after elections. The prime minister leads the cabinet and must keep parliament’s support. What kind of system is this most likely?", options:[
-     {t:"A presidential system, because the president signs laws and meets ambassadors", why:"In a presidential system the president leads the government. Here the prime minister leads the cabinet and needs parliament’s support."},
-     {t:"An absolute monarchy", why:"There is no monarch here, and power is shared with an elected parliament."},
-     {t:"A parliamentary republic with a mostly ceremonial president, like India", ok:true, why:"Correct. The president is head of state; the prime minister is head of government and answers to parliament."},
+     {t:"A presidential system, because the president signs laws and meets ambassadors", why:"In a presidential system, the president leads the government. In Country Y, the prime minister leads the cabinet and needs parliament’s support."},
+     {t:"An absolute monarchy", why:"Country Y has no monarch, and an elected parliament shares the power."},
+     {t:"A parliamentary republic with a mostly ceremonial president, like India", ok:true, why:"The president is head of state. The prime minister is head of government and answers to parliament."},
      {t:"A federal system", why:"Federalism is about levels of government. The description is about how the executive relates to parliament."}]},
    {id:"e2u18-q30", lesson:"e2u18-l5", level:3, q:"In a parliamentary country, two opposition parties that disagree on almost everything want to bring down the government together. Which rule would most likely stop them unless they agree on a new leader?", options:[
-     {t:"An ordinary no-confidence vote", why:"An ordinary vote lets them remove the government without agreeing on a replacement."},
-     {t:"A constructive vote of no confidence", ok:true, why:"Right. They would have to elect a successor in the same vote, so they must agree on someone."},
-     {t:"A double majority", why:"That is a referendum rule for amendments, not for removing governments."},
-     {t:"A presidential veto", why:"Vetoes block bills. They are not a rule about confidence votes."}]},
+     {t:"An ordinary no-confidence vote", why:"In an ordinary vote, the two parties could remove the government without agreeing on a replacement."},
+     {t:"A constructive vote of no confidence", ok:true, why:"The two parties would have to elect a successor in the same vote, so they’d need to agree on someone."},
+     {t:"A double majority", why:"A double majority is a rule for referendums on amendments. It has nothing to do with removing a government."},
+     {t:"A presidential veto", why:"A veto blocks a bill. It isn’t a rule about confidence votes."}]},
    /* ---- Lesson 6 (e2u18-l6) ---- */
    {id:"e2u18-q31", lesson:"e2u18-l6", level:1, q:"Which feature defines a presidential system?", options:[
-     {t:"The president is elected apart from the legislature and serves a fixed term", ok:true, why:"Correct. Two separate mandates and a fixed term are the core of presidentialism."},
-     {t:"The country has a president", why:"Germany and India have a president. But the role is mostly ceremonial, so both are parliamentary."},
-     {t:"The president is chosen by parliament and can be removed by a vote of no confidence", why:"That describes a parliamentary arrangement, as in South Africa or Botswana."},
-     {t:"The president shares power with a monarch", why:"Presidential systems are republics, with no monarch."}]},
+     {t:"The president is elected apart from the legislature and serves a fixed term", ok:true, why:"The president and the legislature have separate mandates, and the president’s term is fixed. These are the core features of a presidential system."},
+     {t:"The country has a president", why:"Germany and India both have a president, but the role is mostly ceremonial. Both countries are parliamentary."},
+     {t:"The president is chosen by parliament and can be removed by a vote of no confidence", why:"This describes a parliamentary arrangement, as in South Africa or Botswana."},
+     {t:"The president shares power with a monarch", why:"Presidential systems are republics, so they have no monarch."}]},
    {id:"e2u18-q32", lesson:"e2u18-l6", level:1, q:"What is cohabitation in a semi-presidential system?", options:[
-     {t:"When the president and the prime minister belong to the same party, and that party also controls the legislature", why:"That is the usual situation. Cohabitation is the opposite."},
-     {t:"When two presidents share one term", why:"There is only one president at a time."},
-     {t:"When the president must work with a prime minister from the opposing side, which controls the legislature", ok:true, why:"Right. France had cohabitation in 1986–88, 1993–95 and 1997–2002."},
-     {t:"When parliament and the courts merge", why:"Cohabitation is about the two parts of the executive, not the courts."}]},
+     {t:"When the president and the prime minister belong to the same party, and that party also controls the legislature", why:"This is the usual situation, and cohabitation is the opposite of it."},
+     {t:"When two presidents share one term", why:"There’s only one president at a time."},
+     {t:"When the president must work with a prime minister from the opposing side, which controls the legislature", ok:true, why:"France had cohabitation in 1986–88, 1993–95 and 1997–2002."},
+     {t:"When parliament and the courts merge", why:"Cohabitation is about the two parts of the executive. It doesn’t involve the courts."}]},
    {id:"e2u18-q33", lesson:"e2u18-l6", level:2, q:"Why do most presidential constitutions limit the number of terms a president can serve?", options:[
-     {t:"Because presidents can be removed by no confidence at any time", why:"They cannot. That is part of why term limits matter."},
-     {t:"Because so much power sits with one person for a fixed term, and limits stop anyone from holding it indefinitely", ok:true, why:"Correct. Term limits are a check on concentrated, hard-to-remove executive power."},
+     {t:"Because presidents can be removed by no confidence at any time", why:"Presidents can’t be removed this way. That’s one reason why term limits matter."},
+     {t:"Because so much power sits with one person for a fixed term, and limits stop anyone from holding it indefinitely", ok:true, why:"A president holds a lot of power and is hard to remove, so a term limit is an important check."},
      {t:"Because the legislature must choose a new president every year", why:"Presidents serve fixed terms of several years."},
-     {t:"Because term limits are required by international law, under a United Nations treaty that every country has signed", why:"No international treaty requires presidential term limits. They are national choices."}]},
+     {t:"Because term limits are required by international law, under a United Nations treaty that every country has signed", why:"There’s no international treaty about this. Each country decides for itself whether to limit terms."}]},
    {id:"e2u18-q34", lesson:"e2u18-l6", level:2, q:"Cheibub (2007) and Linz (1990) disagree about presidentialism. Which summary is fair?", options:[
-     {t:"Both say presidential systems never break down", why:"Linz worried that they break down more often."},
-     {t:"Linz said presidential systems are safer than parliamentary ones; Cheibub said they are riskier than parliamentary ones", why:"It is the other way around. Linz argued that presidentialism is riskier; Cheibub argued that it is not riskier in itself."},
-     {t:"Linz said features of presidentialism make breakdown more likely. Cheibub said past military rule explains most of it", ok:true, why:"Right. The debate continues, and most scholars now look at other factors too."},
-     {t:"They agree completely", why:"They reached different conclusions about the causes of breakdown."}]},
+     {t:"Both say presidential systems never break down", why:"Linz worried that presidential systems break down more often."},
+     {t:"Linz said presidential systems are safer than parliamentary ones; Cheibub said they are riskier than parliamentary ones", why:"It’s the other way around. Linz argued that presidentialism is riskier, and Cheibub argued that it isn’t riskier in itself."},
+     {t:"Linz said features of presidentialism make breakdown more likely. Cheibub said past military rule explains most of it", ok:true, why:"The debate isn’t over, and most scholars now look at other factors too."},
+     {t:"They agree completely", why:"Linz and Cheibub came to different conclusions about why presidential systems break down."}]},
    {id:"e2u18-q35", lesson:"e2u18-l6", level:3, q:"Tomás reads that his country’s president lost a majority in the legislature after a mid-term election, but stays in office and now struggles to pass the budget. What is the best description?", options:[
-     {t:"Divided government in a presidential system", ok:true, why:"Correct. The president and the legislature have separate mandates. Neither can remove the other, so they must bargain."},
-     {t:"A vote of no confidence", why:"No such vote exists for a president. That is why the president stays."},
-     {t:"Cohabitation in a parliamentary system", why:"Cohabitation is a term for semi-presidential systems. In a parliamentary system, no leader is elected on their own."},
-     {t:"An impeachment", why:"Nothing suggests serious wrongdoing or a removal process."}]},
+     {t:"Divided government in a presidential system", ok:true, why:"The president and the legislature have separate mandates, and neither can remove the other. So they have to bargain."},
+     {t:"A vote of no confidence", why:"Presidents don’t face no-confidence votes, and that’s why this one stays in office."},
+     {t:"Cohabitation in a parliamentary system", why:"“Cohabitation” is a term for semi-presidential systems. In a parliamentary system, voters don’t elect a leader separately."},
+     {t:"An impeachment", why:"An impeachment is a process for removing a president after serious wrongdoing. Tomás didn’t read about anything like that."}]},
    {id:"e2u18-q36", lesson:"e2u18-l6", level:3, q:"Country E’s voters elect a president, who appoints a premier. The legislature can remove the premier by a no-confidence vote of more than half its members; the premier can then ask the president to dissolve the legislature. Which description fits best?", options:[
-     {t:"Parliamentary, because a no-confidence vote exists", why:"A president elected by voters, with real powers, makes it more than parliamentary."},
-     {t:"Presidential, because the president is directly elected", why:"In a presidential system, no premier answers to the legislature."},
-     {t:"An absolute monarchy", why:"There is no monarch, and power is divided by rules."},
-     {t:"Semi-presidential, like Taiwan’s rules for its premier and Legislative Yuan", ok:true, why:"Right. It has a president elected by voters plus a premier who answers to the legislature. That is semi-presidential."}]},
+     {t:"Parliamentary, because a no-confidence vote exists", why:"Country E’s voters elect a president who has real powers, so it’s more than a parliamentary system."},
+     {t:"Presidential, because the president is directly elected", why:"In a presidential system, there’s no premier who answers to the legislature."},
+     {t:"An absolute monarchy", why:"Country E has no monarch, and its rules divide the power."},
+     {t:"Semi-presidential, like Taiwan’s rules for its premier and Legislative Yuan", ok:true, why:"The voters elect the president, and the premier answers to the legislature. That combination is semi-presidential."}]},
    /* ---- Lesson 7 (e2u18-l7) ---- */
    {id:"e2u18-q37", lesson:"e2u18-l7", level:1, q:"What is a coalition government?", options:[
-     {t:"A government formed by two or more parties that share the cabinet", ok:true, why:"Correct. The parties usually agree on policies and on who gets which ministries."},
-     {t:"A government with no ministers", why:"Coalitions have ministers from several parties."},
-     {t:"A government of independent experts with no parties", why:"That is a technocratic government, not a coalition."},
-     {t:"A government formed by the army", why:"Coalitions are formed by parties in a legislature."}]},
+     {t:"A government formed by two or more parties that share the cabinet", ok:true, why:"The parties usually agree on their policies and on who gets which ministries."},
+     {t:"A government with no ministers", why:"Coalitions do have ministers, and they come from several parties."},
+     {t:"A government of independent experts with no parties", why:"A government of experts is called technocratic. A coalition is something else."},
+     {t:"A government formed by the army", why:"The army has no role here. Parties in a legislature form coalitions."}]},
    {id:"e2u18-q38", lesson:"e2u18-l7", level:1, q:"What does a confidence-and-supply agreement provide?", options:[
      {t:"Cabinet posts for every party in parliament, so that all of them share responsibility for the national budget", why:"The supporting party stays outside the cabinet."},
-     {t:"Support from a party outside the cabinet on confidence votes and the budget, in return for some policies", ok:true, why:"Right. It helps a minority government survive."},
-     {t:"A promise to hold a new election within a year", why:"It is a deal to keep a government in office, not to end it."},
-     {t:"A trade agreement with another country", why:"“Supply” here means government money, not trade."}]},
+     {t:"Support from a party outside the cabinet on confidence votes and the budget, in return for some policies", ok:true, why:"A deal like this helps a minority government to survive."},
+     {t:"A promise to hold a new election within a year", why:"The deal is meant to keep a government in office, not to end it."},
+     {t:"A trade agreement with another country", why:"“Supply” here means money for the government. It has nothing to do with trade."}]},
    {id:"e2u18-q39", lesson:"e2u18-l7", level:2, q:"A parliament has 200 seats. Parties: F 70, G 60, H 40, I 30. Which coalition is minimal winning?", options:[
-     {t:"F + G + H (170)", why:"It is a majority, but F + G alone (130) would still win, so H is not needed."},
-     {t:"G + I (90)", why:"90 is below the majority line of 101."},
-     {t:"F + I (100)", why:"100 is exactly half. A majority needs 101."},
-     {t:"G + H + I (130)", ok:true, why:"Correct. 130 is a majority. Without G: 70; without H: 90; without I: 100. Every party is needed."}]},
+     {t:"F + G + H (170)", why:"This is a majority, but F + G alone (130) would also win. So H isn’t needed."},
+     {t:"G + I (90)", why:"A majority is 101 seats, and these two only have 90."},
+     {t:"F + I (100)", why:"100 is exactly half of the seats. A majority needs 101."},
+     {t:"G + H + I (130)", ok:true, why:"Together they have 130, which is a majority. They’d have 70 without G, 90 without H and 100 without I, so all three are needed."}]},
    {id:"e2u18-q40", lesson:"e2u18-l7", level:2, q:"Why did Riker (1962) expect parties to prefer minimal winning coalitions?", options:[
-     {t:"Because voters demand small governments", why:"His argument was about what parties gain, not what voters demand."},
-     {t:"Because extra partners would also want ministries, so each party’s share would shrink", ok:true, why:"Right. With just enough seats to win, each party gets more of the rewards of office."},
-     {t:"Because the constitution forbids large coalitions", why:"Constitutions do not set coalition sizes."},
+     {t:"Because voters demand small governments", why:"Riker’s argument was about what parties gain, not about what voters demand."},
+     {t:"Because extra partners would also want ministries, so each party’s share would shrink", ok:true, why:"If a coalition has just enough seats to win, each party gets a bigger share of the ministries and other rewards."},
+     {t:"Because the constitution forbids large coalitions", why:"Constitutions don’t say how large a coalition can be."},
      {t:"Because small parties cannot hold ministries", why:"Small parties often hold ministries in coalitions."}]},
    {id:"e2u18-q41", lesson:"e2u18-l7", level:3, q:"After an election, Party A has the most seats, but Parties B, C and D together hold a majority and agree to govern. A’s supporters say this is undemocratic. Which reply fits how parliamentary systems work?", options:[
-     {t:"They are right: the largest party has a legal right to govern", why:"No such right exists. A government needs a majority in parliament."},
-     {t:"Any group that can command a majority can form the government; the largest party has no automatic right", ok:true, why:"Correct. The test is parliament’s confidence. Whether the result is fair is a political judgment people may disagree about."},
-     {t:"The president must choose Party A’s leader", why:"The head of state normally appoints whoever can command a majority."},
-     {t:"A new election is required by law whenever the party with the most seats is left out of the new government", why:"No such rule exists in parliamentary systems generally."}]},
+     {t:"They are right: the largest party has a legal right to govern", why:"The largest party has no such right. A government needs a majority in parliament."},
+     {t:"Any group that can command a majority can form the government; the largest party has no automatic right", ok:true, why:"What counts is parliament’s confidence. Whether the result is fair is a political judgment, and people may disagree about it."},
+     {t:"The president must choose Party A’s leader", why:"The head of state normally appoints the person who can command a majority."},
+     {t:"A new election is required by law whenever the party with the most seats is left out of the new government", why:"Parliamentary systems generally have no rule like this."}]},
    {id:"e2u18-q42", lesson:"e2u18-l7", level:3, q:"Hana says minority governments are always weak and fall quickly. What does research on them suggest?", options:[
-     {t:"She is right: minority governments never last a full term, because the opposition always unites against them", why:"Many minority governments last a full term."},
-     {t:"Minority governments are illegal in most democracies", why:"They are legal and common in parliamentary democracies."},
-     {t:"Minority governments only exist in presidential systems", why:"They belong to parliamentary systems. They are common in Denmark, Sweden, Norway and Canada."},
-     {t:"Strøm (1990) found they are often a deliberate choice and not always weak or short-lived", ok:true, why:"Right. Parties outside the cabinet can keep influence over policy, and many such governments survive."}]},
+     {t:"She is right: minority governments never last a full term, because the opposition always unites against them", why:"Many minority governments last for a full term."},
+     {t:"Minority governments are illegal in most democracies", why:"Minority governments are legal, and they’re common in parliamentary democracies."},
+     {t:"Minority governments only exist in presidential systems", why:"Minority governments belong to parliamentary systems. They’re common in Denmark, Sweden, Norway and Canada."},
+     {t:"Strøm (1990) found they are often a deliberate choice and not always weak or short-lived", ok:true, why:"A party can stay outside the cabinet and still influence policy. Many minority governments survive because of this."}]},
    /* ---- Lesson 8 (e2u18-l8) ---- */
    {id:"e2u18-q43", lesson:"e2u18-l8", level:1, q:"What does “bicameral” mean?", options:[
-     {t:"A legislature with two chambers", ok:true, why:"Correct. In December 2026, the IPU listed 82 bicameral national parliaments."},
-     {t:"A legislature elected every two years", why:"The term is about the number of chambers, not the length of terms."},
-     {t:"A system with two main parties", why:"That is a two-party system (Unit 22)."},
-     {t:"A government formed by two parties", why:"That is a two-party coalition."}]},
+     {t:"A legislature with two chambers", ok:true, why:"In December 2026, the IPU listed 82 national parliaments with two chambers."},
+     {t:"A legislature elected every two years", why:"“Bicameral” is about the number of chambers. It doesn’t tell you how often there are elections."},
+     {t:"A system with two main parties", why:"If there are two main parties, it’s called a two-party system (Unit 22)."},
+     {t:"A government formed by two parties", why:"If two parties form a government together, it’s a two-party coalition."}]},
    {id:"e2u18-q44", lesson:"e2u18-l8", level:1, q:"What is legislative oversight?", options:[
-     {t:"The legislature writing the constitution", why:"Oversight is about watching the executive, not writing constitutions."},
-     {t:"The courts reviewing laws to check that they agree with the constitution, and striking down those that don’t", why:"That is judicial review."},
-     {t:"The president signing bills", why:"That is assent or signature."},
-     {t:"The legislature checking what the executive does, through questions, committees and hearings", ok:true, why:"Right. Oversight makes the government explain its decisions."}]},
+     {t:"The legislature writing the constitution", why:"Oversight means watching the executive. It isn’t about writing constitutions."},
+     {t:"The courts reviewing laws to check that they agree with the constitution, and striking down those that don’t", why:"When courts check laws against the constitution, it’s called judicial review."},
+     {t:"The president signing bills", why:"When a president signs a bill, it’s called assent or signature."},
+     {t:"The legislature checking what the executive does, through questions, committees and hearings", ok:true, why:"Because of oversight, the government has to explain its decisions."}]},
    {id:"e2u18-q45", lesson:"e2u18-l8", level:2, q:"At which stage of a bill does a small group of members usually study it line by line and propose changes?", options:[
-     {t:"First reading", why:"First reading is the formal introduction, usually without debate."},
-     {t:"Committee stage", ok:true, why:"Correct. Committees do the detailed work, often hearing experts."},
-     {t:"Assent", why:"Assent is the final formal approval by the head of state."},
-     {t:"Second reading", why:"Second reading is a debate on the bill’s main ideas, by the whole chamber."}]},
+     {t:"First reading", why:"At the first reading, the bill is formally introduced, usually without a debate."},
+     {t:"Committee stage", ok:true, why:"Committees work on the details of a bill, and they often listen to experts too."},
+     {t:"Assent", why:"Assent is the last formal step, when the head of state approves the bill."},
+     {t:"Second reading", why:"At the second reading, the whole chamber debates the main ideas of the bill."}]},
    {id:"e2u18-q46", lesson:"e2u18-l8", level:2, q:"Which second chamber is made up of delegates of regional governments?", options:[
-     {t:"Germany’s Bundesrat", ok:true, why:"Right. Members of the state (Land) governments sit in the Bundesrat."},
-     {t:"Brazil’s Senate", why:"Brazil’s senators are directly elected by voters, three per state."},
+     {t:"Germany’s Bundesrat", ok:true, why:"Members of the state (Land) governments sit in the Bundesrat."},
+     {t:"Brazil’s Senate", why:"Voters elect Brazil’s senators directly, and there are three for each state."},
      {t:"Canada’s Senate", why:"Canadian senators are appointed on the prime minister’s advice."},
-     {t:"France’s Senate", why:"French senators are elected by an electoral college made up mostly of local council members."}]},
+     {t:"France’s Senate", why:"An electoral college elects France’s senators, and most of its members sit on local councils."}]},
    {id:"e2u18-q47", lesson:"e2u18-l8", level:3, q:"A small island country of 100,000 people is writing a constitution. One adviser proposes two chambers; another proposes one. Which argument best supports one chamber here?", options:[
-     {t:"A second chamber is needed to represent federal regions", why:"A small unitary island country has no federal regions to represent."},
-     {t:"One chamber is required by international law for any state with fewer than a million people", why:"No such law exists."},
-     {t:"One chamber is simpler and cheaper, and voters can see clearly who is responsible", ok:true, why:"Correct. These are standard arguments for unicameralism, and many small countries use one chamber."},
-     {t:"Two chambers always make worse laws", why:"A second chamber can catch mistakes. The point is that the benefits may be smaller here."}]},
+     {t:"A second chamber is needed to represent federal regions", why:"This small country is unitary, so there are no federal regions to represent."},
+     {t:"One chamber is required by international law for any state with fewer than a million people", why:"There’s no international law like this."},
+     {t:"One chamber is simpler and cheaper, and voters can see clearly who is responsible", ok:true, why:"These are common arguments for having one chamber, and many small countries do it this way."},
+     {t:"Two chambers always make worse laws", why:"A second chamber can catch mistakes, so this isn’t true. In a country this small, the benefits may just be smaller."}]},
    {id:"e2u18-q48", lesson:"e2u18-l8", level:3, q:"Kenji reads that his country’s parliament passes 95% of the government’s bills without changes. He concludes that parliament has no power. What is the best reply?", options:[
-     {t:"He is right: a legislature that doesn’t change the government’s bills has no real role left in the political system", why:"Legislatures also watch the government, approve budgets and speak for voters. In parliamentary systems, they can remove governments."},
-     {t:"Passing bills unchanged proves the courts are in control", why:"Courts are not involved in passing bills."},
-     {t:"It proves the country is an autocracy", why:"Strong party discipline in democracies also produces this pattern."},
-     {t:"Party discipline often explains it. Parliament may still matter through oversight, budgets and confidence votes", ok:true, why:"Right. OpenStax calls this the decline of legislative influence, but oversight and confidence remain real powers."}]},
+     {t:"He is right: a legislature that doesn’t change the government’s bills has no real role left in the political system", why:"Legislatures also watch the government, approve budgets and speak for voters. In parliamentary systems, they can even remove governments."},
+     {t:"Passing bills unchanged proves the courts are in control", why:"Courts aren’t involved in passing bills."},
+     {t:"It proves the country is an autocracy", why:"This also happens in democracies where party discipline is strong."},
+     {t:"Party discipline often explains it. Parliament may still matter through oversight, budgets and confidence votes", ok:true, why:"OpenStax calls this the decline of legislative influence. But parliament still has real powers through oversight and confidence votes."}]},
    /* ---- Lesson 9 (e2u18-l9) ---- */
    {id:"e2u18-q49", lesson:"e2u18-l9", level:1, q:"What is the civil service?", options:[
-     {t:"The elected members of the legislature, who serve until the next election and then may be replaced", why:"Legislators are elected; civil servants are hired."},
-     {t:"The permanent staff in ministries and agencies who carry out the government’s decisions", ok:true, why:"Correct. Most stay in their jobs when governments change."},
+     {t:"The elected members of the legislature, who serve until the next election and then may be replaced", why:"Voters elect the legislators, but civil servants are hired."},
+     {t:"The permanent staff in ministries and agencies who carry out the government’s decisions", ok:true, why:"Most civil servants stay in their jobs when the government changes."},
      {t:"The country’s armed forces", why:"The armed forces are separate from the civil service."},
      {t:"The cabinet", why:"The cabinet is part of the political executive."}]},
    {id:"e2u18-q50", lesson:"e2u18-l9", level:1, q:"What does a merit system for public officials mean?", options:[
-     {t:"Officials are chosen by the ruling party, which rewards its loyal members with public jobs after each election win", why:"That is patronage, the opposite of merit."},
-     {t:"Officials are elected by voters", why:"Most officials are hired, not elected."},
-     {t:"Officials are hired and promoted for ability, often by open exams. They can’t be fired for their politics", ok:true, why:"Right. China’s exams, the Northcote–Trevelyan Report and the Pendleton Act are milestones."},
-     {t:"Officials serve only one year", why:"Merit systems usually offer long careers."}]},
+     {t:"Officials are chosen by the ruling party, which rewards its loyal members with public jobs after each election win", why:"Giving jobs to party members is patronage, which is the opposite of merit."},
+     {t:"Officials are elected by voters", why:"Most officials are hired. Voters don’t elect them."},
+     {t:"Officials are hired and promoted for ability, often by open exams. They can’t be fired for their politics", ok:true, why:"China’s exams, the Northcote–Trevelyan Report and the Pendleton Act were important steps toward this."},
+     {t:"Officials serve only one year", why:"Merit systems usually offer officials a long career."}]},
    {id:"e2u18-q51", lesson:"e2u18-l9", level:2, q:"In a parliamentary system, a ministry makes a serious mistake. Who must answer to parliament for it?", options:[
-     {t:"The minister in charge of the ministry", ok:true, why:"Correct. The elected minister answers for the ministry, while civil servants stay politically neutral in public."},
-     {t:"The head of state", why:"The head of state is mostly ceremonial and not responsible for ministries."},
-     {t:"The most junior official involved", why:"Ministerial responsibility puts the duty on the minister."},
-     {t:"Nobody, because civil servants are not elected", why:"Accountability runs through the minister and other tools such as audit and ombudsmen."}]},
+     {t:"The minister in charge of the ministry", ok:true, why:"The minister answers for the ministry in parliament. The civil servants stay politically neutral in public."},
+     {t:"The head of state", why:"The head of state is mostly ceremonial and isn’t responsible for ministries."},
+     {t:"The most junior official involved", why:"Under ministerial responsibility, this is the minister’s duty."},
+     {t:"Nobody, because civil servants are not elected", why:"Someone does have to answer for it. The minister is accountable, and there are also audits and ombudsmen."}]},
    {id:"e2u18-q52", lesson:"e2u18-l9", level:2, q:"What did India’s 73rd and 74th constitutional Amendments (1992) do?", options:[
      {t:"They made India a federal state for the first time", why:"India was already federal. These amendments dealt with local government."},
-     {t:"They abolished local councils", why:"They did the opposite: they strengthened them."},
-     {t:"They created India’s Union Public Service Commission to hire national officials through open and competitive exams", why:"The UPSC was set up under the 1950 constitution."},
-     {t:"They gave elected village and town councils a place in the constitution, with one-third of seats kept for women", ok:true, why:"Right. They protected local government in the constitution."}]},
+     {t:"They abolished local councils", why:"The amendments did the opposite and made local councils stronger."},
+     {t:"They created India’s Union Public Service Commission to hire national officials through open and competitive exams", why:"India already had this commission. It was set up under the 1950 constitution."},
+     {t:"They gave elected village and town councils a place in the constitution, with one-third of seats kept for women", ok:true, why:"Since then, India’s constitution has protected local government."}]},
    {id:"e2u18-q53", lesson:"e2u18-l9", level:3, q:"After an election, a new government in Country U wants to replace 4,000 senior officials with its own supporters, saying the old officials will resist its policies. Which response gives both sides of the debate?", options:[
-     {t:"The plan is always illegal everywhere", why:"Rules differ by country. Some systems allow many political appointments."},
-     {t:"Appointees may follow voters’ choices more closely, but they may have less expertise and be open to patronage", ok:true, why:"Correct. This is the trade-off between political control and a neutral, expert civil service."},
-     {t:"There is no downside, because elected leaders should control everything", why:"Critics point to lost expertise and patronage."},
-     {t:"There is no upside, because officials never resist new policies", why:"Supporters of appointees argue that career officials can sometimes resist change."}]},
+     {t:"The plan is always illegal everywhere", why:"The rules differ from country to country. Some systems allow many political appointments."},
+     {t:"Appointees may follow voters’ choices more closely, but they may have less expertise and be open to patronage", ok:true, why:"With appointees, elected leaders have more control. With a neutral civil service, a country keeps more expertise."},
+     {t:"There is no downside, because elected leaders should control everything", why:"Critics point out that a country can lose expertise and slide into patronage."},
+     {t:"There is no upside, because officials never resist new policies", why:"Supporters of the plan argue that career officials can sometimes resist change."}]},
    {id:"e2u18-q54", lesson:"e2u18-l9", level:3, q:"A city lets residents vote in neighborhood meetings on how to spend part of the city’s budget. Which idea from the lesson does this follow, and where did it start?", options:[
-     {t:"New Public Management, which began in Porto Alegre", why:"New Public Management was a 1980s–90s reform of civil services in countries such as New Zealand."},
-     {t:"Ministerial responsibility, which began in India", why:"Ministerial responsibility is about ministers answering to parliament."},
-     {t:"Participatory budgeting, which Porto Alegre in Brazil began in 1989", ok:true, why:"Right. Many cities have since tried versions of it, with mixed results."},
-     {t:"Patronage, which began in China", why:"Patronage means giving jobs to supporters. China is known for the opposite: merit exams."}]},
+     {t:"New Public Management, which began in Porto Alegre", why:"New Public Management was a reform of civil services in the 1980s and 90s, in countries such as New Zealand."},
+     {t:"Ministerial responsibility, which began in India", why:"Ministerial responsibility means that ministers answer to parliament."},
+     {t:"Participatory budgeting, which Porto Alegre in Brazil began in 1989", ok:true, why:"Many cities have tried versions of this idea since then, and the results have been mixed."},
+     {t:"Patronage, which began in China", why:"Patronage means giving jobs to supporters. China is known for the opposite, because it used merit exams."}]},
    /* ---- Lesson 10 (e2u18-l10) ---- */
    {id:"e2u18-q55", lesson:"e2u18-l10", level:1, q:"What is a political regime?", options:[
-     {t:"The people who hold office right now, such as the current president, prime minister and cabinet ministers", why:"That is the government."},
-     {t:"The basic rules and practices that decide who holds power, how they get it and how they are limited", ok:true, why:"Correct. Governments change inside a regime; a regime change alters the rules themselves."},
-     {t:"The territory and population of a country", why:"Those are features of the state."},
-     {t:"The ruling party’s program", why:"A party program is a set of policies, not the rules of the political system."}]},
+     {t:"The people who hold office right now, such as the current president, prime minister and cabinet ministers", why:"The people in office at the moment are the government."},
+     {t:"The basic rules and practices that decide who holds power, how they get it and how they are limited", ok:true, why:"Governments can change while the regime stays the same. When a regime changes, the rules themselves change."},
+     {t:"The territory and population of a country", why:"The territory and the population belong to the state."},
+     {t:"The ruling party’s program", why:"A party’s program is a set of policies. It doesn’t contain the rules of the political system."}]},
    {id:"e2u18-q56", lesson:"e2u18-l10", level:1, q:"What does a liberal democracy add to an electoral democracy?", options:[
-     {t:"More frequent elections, held every two years instead of every four or five, so leaders face voters more often", why:"Frequency of elections is not the difference."},
-     {t:"A single dominant party", why:"A single dominant party is not a feature of liberal democracy."},
-     {t:"Strong protection of rights, equality before the law, and courts and a legislature that limit the executive", ok:true, why:"Right. Free elections are the base; liberal democracy adds rule of law and constraints."},
-     {t:"An elected head of state", why:"Many liberal democracies have monarchs as heads of state."}]},
+     {t:"More frequent elections, held every two years instead of every four or five, so leaders face voters more often", why:"The two types of democracy don’t differ in how often they hold elections."},
+     {t:"A single dominant party", why:"Liberal democracies aren’t defined by having one dominant party."},
+     {t:"Strong protection of rights, equality before the law, and courts and a legislature that limit the executive", ok:true, why:"Both types have free elections. A liberal democracy also has the rule of law and limits on the executive."},
+     {t:"An elected head of state", why:"Many liberal democracies have a monarch as head of state."}]},
    {id:"e2u18-q57", lesson:"e2u18-l10", level:2, q:"Which description fits competitive authoritarianism, as Levitsky and Way describe it?", options:[
-     {t:"No elections are held at all", why:"That is a closed autocracy."},
-     {t:"Free and fair elections with strong courts", why:"That is a liberal democracy."},
-     {t:"A military council rules openly, bans all political parties and postpones elections with no new date set", why:"That is a military regime without real elections."},
-     {t:"Real elections in which the opposition can sometimes win, but rulers abuse the state to tilt the field", ok:true, why:"Correct. The competition is real but unfair."}]},
+     {t:"No elections are held at all", why:"A country without any elections is a closed autocracy."},
+     {t:"Free and fair elections with strong courts", why:"Free and fair elections with strong courts are signs of a liberal democracy."},
+     {t:"A military council rules openly, bans all political parties and postpones elections with no new date set", why:"This is a military regime without real elections."},
+     {t:"Real elections in which the opposition can sometimes win, but rulers abuse the state to tilt the field", ok:true, why:"The opposition really competes, but the competition isn’t fair."}]},
    {id:"e2u18-q58", lesson:"e2u18-l10", level:2, q:"Barbara Geddes sorted autocracies by their main group of rulers. In which kind do institutions depend mostly on one leader’s personal choices?", options:[
-     {t:"Personalist regime", ok:true, why:"Right. Power is concentrated in one leader and a small circle."},
-     {t:"Military regime", why:"In military regimes, a group of officers holds power."},
-     {t:"Single-party regime", why:"In single-party regimes, a party organization holds power."},
-     {t:"Electoral democracy", why:"That is a democracy, not an autocracy."}]},
+     {t:"Personalist regime", ok:true, why:"One leader and a small circle hold the power, so the institutions depend on them."},
+     {t:"Military regime", why:"In a military regime, a group of officers holds power."},
+     {t:"Single-party regime", why:"In a single-party regime, a party organization holds power."},
+     {t:"Electoral democracy", why:"This is a kind of democracy, and Geddes sorted autocracies."}]},
    {id:"e2u18-q59", lesson:"e2u18-l10", level:3, q:"Oluwaseun reads that Country N “held elections, so it is a democracy”. The same article says the election commission is run by the president’s relatives and opposition rallies were banned. Which conclusion fits the lesson best?", options:[
-     {t:"Country N is a liberal democracy", why:"Without free and fair elections, it is not even an electoral democracy."},
-     {t:"Country N is a closed autocracy", why:"It does hold multiparty elections, so it is not closed."},
-     {t:"Country N looks like an electoral autocracy: elections are held, but not under free and fair conditions", ok:true, why:"Correct. Captured referees and banned rallies show elections without democracy."},
-     {t:"There is no way to say anything without a democracy index", why:"Indices help, but the lesson’s questions already point to a likely answer."}]},
+     {t:"Country N is a liberal democracy", why:"The elections weren’t free and fair, so Country N isn’t even an electoral democracy."},
+     {t:"Country N is a closed autocracy", why:"Country N does hold multiparty elections, so it isn’t a closed autocracy."},
+     {t:"Country N looks like an electoral autocracy: elections are held, but not under free and fair conditions", ok:true, why:"The president’s relatives run the election commission, and the opposition can’t hold rallies. So there are elections, but there’s no real democracy."},
+     {t:"There is no way to say anything without a democracy index", why:"Indices help, but you can already get a likely answer from the lesson’s questions."}]},
    {id:"e2u18-q60", lesson:"e2u18-l10", level:3, q:"Ana says: “Hybrid regimes are always moving toward democracy.” Which reply is best supported?", options:[
-     {t:"True: every hybrid regime eventually becomes a democracy", why:"Many hybrid regimes have lasted for decades or become more autocratic."},
-     {t:"Hybrid regimes can stay in the middle for a long time, or move in either direction", ok:true, why:"Right. Hybrid is not a waiting room; it can be stable."},
-     {t:"Hybrid regimes always become military regimes", why:"There is no such rule."},
-     {t:"Hybrid regimes don’t exist; each country is either free or not free", why:"Political scientists use hybrid categories because many cases fall between."}]},
+     {t:"True: every hybrid regime eventually becomes a democracy", why:"Many hybrid regimes have lasted for decades, and some have become more autocratic."},
+     {t:"Hybrid regimes can stay in the middle for a long time, or move in either direction", ok:true, why:"A hybrid regime isn’t always on its way to something else. It can be stable."},
+     {t:"Hybrid regimes always become military regimes", why:"There’s no rule like this."},
+     {t:"Hybrid regimes don’t exist; each country is either free or not free", why:"Many countries fall somewhere in between, so political scientists use hybrid categories."}]},
    /* ---- Lesson 11 (e2u18-l11) ---- */
    {id:"e2u18-q61", lesson:"e2u18-l11", level:1, q:"According to Huntington, when and where did the third wave of democratization begin?", options:[
-     {t:"In 1945, in Germany", why:"The years after the Second World War belong to Huntington’s second wave."},
-     {t:"In 1989, in Eastern Europe", why:"Eastern Europe’s transitions were part of the third wave, but it began earlier."},
-     {t:"In 1974, with Portugal’s revolution", ok:true, why:"Correct. Huntington dated the third wave from April 1974 in Portugal."},
-     {t:"In 1828, in the United States", why:"Huntington used 1828 as the start of the first wave."}]},
+     {t:"In 1945, in Germany", why:"For Huntington, the years after the Second World War belong to the second wave."},
+     {t:"In 1989, in Eastern Europe", why:"Eastern Europe was part of the third wave, but the wave began earlier."},
+     {t:"In 1974, with Portugal’s revolution", ok:true, why:"Huntington dated the start of the third wave to April 1974 in Portugal."},
+     {t:"In 1828, in the United States", why:"For Huntington, 1828 was the start of the first wave."}]},
    {id:"e2u18-q62", lesson:"e2u18-l11", level:1, q:"How does Freedom House build a country’s total score in *Freedom in the World*?", options:[
-     {t:"Political rights (0–40) plus civil liberties (0–60), for a total out of 100", ok:true, why:"Right. Each of 25 indicators is scored 0 to 4."},
-     {t:"An average of five categories on a 0–10 scale", why:"That describes the EIU Democracy Index."},
-     {t:"A statistical model of answers from more than 4,000 experts, on a 0–1 scale", why:"That describes V-Dem."},
-     {t:"A public vote in each country", why:"Freedom House uses analysts and expert advisers, not a public vote."}]},
+     {t:"Political rights (0–40) plus civil liberties (0–60), for a total out of 100", ok:true, why:"Freedom House scores 25 indicators from 0 to 4 and adds them up."},
+     {t:"An average of five categories on a 0–10 scale", why:"The EIU Democracy Index works this way."},
+     {t:"A statistical model of answers from more than 4,000 experts, on a 0–1 scale", why:"V-Dem works this way."},
+     {t:"A public vote in each country", why:"Freedom House uses analysts and expert advisers. The public doesn’t vote on it."}]},
    {id:"e2u18-q63", lesson:"e2u18-l11", level:2, q:"How does democratic backsliding most often happen today, according to Bermeo (2016)?", options:[
-     {t:"Mostly through sudden military coups", why:"Coups still happen, but Bermeo found slow, legal steps more common today."},
-     {t:"Through elected leaders weakening courts, media and election rules step by step, often legally", ok:true, why:"Correct. This is executive aggrandizement."},
-     {t:"Through foreign invasion", why:"Backsliding is about changes inside a regime."},
-     {t:"Through voters choosing, in a national referendum, to abolish future elections and keep the current leader", why:"This is very rare. Most backsliding is gradual."}]},
+     {t:"Mostly through sudden military coups", why:"There are still coups, but Bermeo found that slow, legal steps are more common today."},
+     {t:"Through elected leaders weakening courts, media and election rules step by step, often legally", ok:true, why:"Bermeo calls this executive aggrandizement."},
+     {t:"Through foreign invasion", why:"In backsliding, the changes happen inside the regime. An invasion comes from outside."},
+     {t:"Through voters choosing, in a national referendum, to abolish future elections and keep the current leader", why:"This is very rare. Most backsliding happens gradually."}]},
    {id:"e2u18-q64", lesson:"e2u18-l11", level:2, q:"The EIU gives a country an overall score of 6.00. Which category does it fall into?", options:[
-     {t:"Full democracy", why:"Full democracy needs a score above 8."},
-     {t:"Flawed democracy", why:"Flawed democracy needs a score above 6. A score of exactly 6.00 is not above 6."},
-     {t:"Hybrid regime", ok:true, why:"Right. Hybrid regimes score above 4 and up to 6, so 6.00 is the top of the hybrid band."},
+     {t:"Full democracy", why:"A country needs a score above 8 to be a full democracy."},
+     {t:"Flawed democracy", why:"A flawed democracy needs a score above 6, and 6.00 isn’t above 6."},
+     {t:"Hybrid regime", ok:true, why:"Hybrid regimes score above 4 and up to 6, so 6.00 is the highest score in this category."},
      {t:"Authoritarian regime", why:"Authoritarian regimes score 4 or below."}]},
    {id:"e2u18-q65", lesson:"e2u18-l11", level:3, q:"Fatima reads two explanations of one country’s transition. One stresses a deal between reformers in the ruling party and moderate opposition leaders. The other stresses months of mass street protests. What is the best conclusion?", options:[
-     {t:"Only one can be right, so she should choose the more recent source", why:"Newer is not always more accurate, and the two can both be partly right."},
-     {t:"Both are known causes: elite deals and pressure from below. Many transitions combine several causes", ok:true, why:"Correct. O’Donnell and Schmitter stressed pacts; protest from below mattered in cases like the Philippines and South Korea."},
-     {t:"Neither matters, because only a country’s level of wealth explains whether and when it becomes a democracy", why:"Wealth helps democracies survive, but it does not explain all transitions."},
-     {t:"Transitions are random, so explanations are useless", why:"Political scientists find patterns, even if no single cause explains every case."}]},
+     {t:"Only one can be right, so she should choose the more recent source", why:"A newer source isn’t always more accurate. Both explanations can also be partly right."},
+     {t:"Both are known causes: elite deals and pressure from below. Many transitions combine several causes", ok:true, why:"O’Donnell and Schmitter stressed pacts between elites. In cases like the Philippines and South Korea, protest from below mattered too."},
+     {t:"Neither matters, because only a country’s level of wealth explains whether and when it becomes a democracy", why:"Wealth helps democracies to survive, but it can’t explain every transition."},
+     {t:"Transitions are random, so explanations are useless", why:"Political scientists do find patterns, even if no single cause explains every case."}]},
    {id:"e2u18-q66", lesson:"e2u18-l11", level:3, q:"A headline says: “Country Z falls from 55th to 58th in the democracy rankings. Democracy in crisis!” What is the most careful response?", options:[
-     {t:"Accept it: any fall in rank shows a crisis", why:"A small change in rank can come from other countries’ scores or from uncertainty."},
-     {t:"Check which index and year it describes, ask if the change is bigger than the uncertainty, and compare another index", ok:true, why:"Right. Ranks hide details; small moves may not be meaningful."},
-     {t:"Reject it: democracy indices are always wrong", why:"Indices are useful when read carefully. They are not always wrong."},
-     {t:"Look only at the newest edition of the best-known index, because it replaces all older editions and every rival measure", why:"Different indices measure different things. Comparing them is more informative."}]},
+     {t:"Accept it: any fall in rank shows a crisis", why:"A country can drop a few places because other countries’ scores changed, or because the scores are uncertain."},
+     {t:"Check which index and year it describes, ask if the change is bigger than the uncertainty, and compare another index", ok:true, why:"A rank hides the details. If a country moves only a few places, it may not mean anything."},
+     {t:"Reject it: democracy indices are always wrong", why:"Democracy indices aren’t always wrong. They’re useful if you read them carefully."},
+     {t:"Look only at the newest edition of the best-known index, because it replaces all older editions and every rival measure", why:"Each index measures something different, so you learn more if you compare several."}]},
    /* ---- Lesson 12 (e2u18-l12) ---- */
    {id:"e2u18-q67", lesson:"e2u18-l12", level:1, q:"Political scientists compare countries to explain why outcomes differ. What is this method called?", options:[
-     {t:"The comparative method", ok:true, why:"Correct. Comparative politics uses it to explain why institutions and results differ."},
-     {t:"Judicial review", why:"Judicial review is the courts’ power to check laws against the constitution."},
-     {t:"Devolution", why:"Devolution is the transfer of powers to regions."},
-     {t:"Entrenchment", why:"Entrenchment protects a constitution from easy change."}]},
+     {t:"The comparative method", ok:true, why:"Comparative politics uses this method to explain why institutions and their results differ."},
+     {t:"Judicial review", why:"Judicial review is the power of courts to check laws against the constitution."},
+     {t:"Devolution", why:"Devolution means that powers are transferred to regions."},
+     {t:"Entrenchment", why:"Entrenchment protects a constitution so that it isn’t easy to change."}]},
    {id:"e2u18-q68", lesson:"e2u18-l12", level:1, q:"Which unit of the Social Science Primers looks next at how votes become seats and why party systems differ?", options:[
-     {t:"Unit 20, “What politics is”", why:"Unit 20 came before this unit and covered power, authority and ideas."},
-     {t:"Unit 22, “Elections, parties and public opinion”", ok:true, why:"Right. It explains electoral systems, parties and public opinion."},
-     {t:"Unit 23, “Rights, courts and the rule of law”", why:"Unit 23 covers rights and courts, not elections."},
-     {t:"Unit 24, on International Relations", why:"Units 24–27 cover International Relations, not elections."}]},
+     {t:"Unit 20, “What politics is”", why:"Unit 20 came before this one. It covered power, authority and ideas."},
+     {t:"Unit 22, “Elections, parties and public opinion”", ok:true, why:"Unit 22 explains electoral systems, parties and public opinion."},
+     {t:"Unit 23, “Rights, courts and the rule of law”", why:"Unit 23 is about rights and courts, not elections."},
+     {t:"Unit 24, on International Relations", why:"Units 24–27 are about International Relations, not elections."}]},
    {id:"e2u18-q69", lesson:"e2u18-l12", level:2, q:"Country O is parliamentary, unitary and has one chamber, and one party holds 65% of the seats. Amendment needs three-fifths of the chamber. What follows?", options:[
-     {t:"The governing party cannot pass ordinary laws without first finding coalition partners", why:"With 65% of seats it has a clear majority for ordinary laws."},
-     {t:"The governing party could amend the constitution without other parties’ votes", ok:true, why:"Correct. 65% is more than three-fifths (60%), so it meets the threshold alone."},
-     {t:"Regional governments can block constitutional changes", why:"In a unitary state with this rule, regions have no veto."},
-     {t:"The head of government has a fixed term and cannot be removed", why:"In a parliamentary system the government needs confidence and can be removed."}]},
+     {t:"The governing party cannot pass ordinary laws without first finding coalition partners", why:"The party has 65% of the seats, which is a clear majority for ordinary laws."},
+     {t:"The governing party could amend the constitution without other parties’ votes", ok:true, why:"Three-fifths is 60%, and the party has 65%. So it can reach the threshold on its own."},
+     {t:"Regional governments can block constitutional changes", why:"Country O is unitary and has no rule that gives the regions a veto."},
+     {t:"The head of government has a fixed term and cannot be removed", why:"In a parliamentary system, the government needs parliament’s confidence and can be removed."}]},
    {id:"e2u18-q70", lesson:"e2u18-l12", level:2, q:"Why might two countries with almost identical constitutions work very differently?", options:[
-     {t:"Because constitutions have no effect at all", why:"Rules shape what is possible, even if they don’t decide everything."},
-     {t:"Because one must have a hidden second constitution", why:"There is no need for a hidden text. Practice explains it."},
-     {t:"Because practice depends on party systems, courts, leaders, history and citizens, as well as the text", ok:true, why:"Right. Paper and practice can differ, as Lesson 1 showed."},
-     {t:"Because identical constitutions are illegal under international law, so one country must have changed its text", why:"No law forbids identical constitutions. Countries often borrow from each other’s constitutions."}]},
+     {t:"Because constitutions have no effect at all", why:"Rules shape what’s possible, even if they don’t decide everything."},
+     {t:"Because one must have a hidden second constitution", why:"You don’t need a hidden text to explain this. The two countries differ in practice."},
+     {t:"Because practice depends on party systems, courts, leaders, history and citizens, as well as the text", ok:true, why:"As you saw in Lesson 1, what a constitution says and what really happens can be different."},
+     {t:"Because identical constitutions are illegal under international law, so one country must have changed its text", why:"No law forbids identical constitutions. Countries often borrow from each other."}]},
    {id:"e2u18-q71", lesson:"e2u18-l12", level:3, q:"Mei compares Country A (federal, two equal chambers, coalition government) with Country B (unitary, one chamber, single-party majority). A new law is needed urgently. What is the most reasonable prediction?", options:[
      {t:"Country A will pass it faster because it has more institutions", why:"More institutions usually mean more steps and more bargaining."},
-     {t:"Both will pass it at the same speed, because institutions don’t affect how fast laws can be passed", why:"Institutions affect how many actors must agree."},
-     {t:"Country B can usually pass it faster, but with fewer checks; Country A needs more actors to agree", ok:true, why:"Correct. Concentrated power is faster; spread power is slower but harder to abuse."},
-     {t:"Country B cannot pass laws without its regions’ approval", why:"In a unitary state with one chamber, regions have no such veto."}]},
+     {t:"Both will pass it at the same speed, because institutions don’t affect how fast laws can be passed", why:"Institutions decide how many people have to agree, so they do affect the speed."},
+     {t:"Country B can usually pass it faster, but with fewer checks; Country A needs more actors to agree", ok:true, why:"A government can act faster when power is concentrated. When power is spread, decisions take longer, but it’s harder to abuse."},
+     {t:"Country B cannot pass laws without its regions’ approval", why:"Country B is unitary and has one chamber, so its regions have no veto like this."}]},
    {id:"e2u18-q72", lesson:"e2u18-l12", level:3, q:"Kofi writes a report comparing two real countries and ends: “Therefore Country X is the best-governed country in its region.” What is the main problem?", options:[
-     {t:"He used the comparative method", why:"Using the comparative method is good practice."},
-     {t:"He described each country’s institutions in too much detail, which makes a short comparative report hard to read", why:"Detail is helpful in a comparison."},
-     {t:"He compared countries from the same region", why:"Comparing within a region can be useful."},
-     {t:"Comparison explains how institutions work; it can’t alone show which is best, because each design has trade-offs", ok:true, why:"Right. A neutral comparison describes and explains rather than ranks."}]}
+     {t:"He used the comparative method", why:"Kofi did well to use the comparative method."},
+     {t:"He described each country’s institutions in too much detail, which makes a short comparative report hard to read", why:"Details are helpful in a comparison."},
+     {t:"He compared countries from the same region", why:"It can be useful to compare countries from the same region."},
+     {t:"Comparison explains how institutions work; it can’t alone show which is best, because each design has trade-offs", ok:true, why:"A neutral comparison describes and explains the countries. It doesn’t rank them."}]}
   ]
 });

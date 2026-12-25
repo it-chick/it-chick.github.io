@@ -246,10 +246,10 @@ ICA.addUnit({
           type:"mcq",
           q:"話す (speak) is a godan verb. What is its potential form?",
           options:[
-            {t:"話せる", ok:true, why:"す moves to the え row (せ) and る is added."},
-            {t:"話される", why:"This is the passive (“is spoken”), which Unit 7 teaches. The potential of a godan verb is え row + る: 話せる."},
-            {t:"話すられる", why:"られる is for ichidan verbs, and it replaces る. 話す is godan: 話せる."},
-            {t:"話しれる", why:"し is the い-row sound (as in 話します). The potential uses the え row: せ."}
+            {t:"話せる", ok:true, why:"話す is godan, so す moves to the え row (せ) and you add る."},
+            {t:"話される", why:"話される is the passive (“is spoken”), which Unit 7 teaches. The potential of a godan verb is え row + る: 話せる."},
+            {t:"話すられる", why:"られる is for ichidan verbs, where it replaces る. 話す is godan, so it becomes 話せる."},
+            {t:"話しれる", why:"し is the い-row sound (as in 話します). For the potential, you need the え row: せ."}
           ]
         },
         {
@@ -262,9 +262,9 @@ ICA.addUnit({
           hint:"う moves to the え row, then add る.",
           hint2:"The え-row partner of う is え.",
           wrongs:[
-            {v:"あわれる", why:"That is the passive (“is met”), which Unit 7 teaches. The potential of a godan verb is え row + る: あえる."},
-            {v:"あいれる", why:"い is the い-row sound (as in [会]{あ}います). The potential uses the え row: え."},
-            {v:"あえれる", why:"There is only one る: う → え, then る. No extra れ."}
+            {v:"あわれる", why:"あわれる is the passive (“is met”), which Unit 7 teaches. The potential of a godan verb is え row + る: あえる."},
+            {v:"あいれる", why:"い is the い-row sound (as in [会]{あ}います). For the potential, you need the え row: え."},
+            {v:"あえれる", why:"You added an extra れ. う becomes え, and then you only need る."}
           ],
           why:"[会]{あ}う ends in う, and the え-row partner of う is え: [会]{あ}える, “can meet”.",
           book:"Write the potential form of 会う (あう, meet) in hiragana."
@@ -279,11 +279,11 @@ ICA.addUnit({
             {
               t:"I can swim.",
               ok:true,
-              why:"You heard: [私]{わたし}は[泳]{およ}げます。 [泳]{およ}げる is the potential of [泳]{およ}ぐ: ぐ moves to the え row (げ) and る is added."
+              why:"The speaker said: [私]{わたし}は[泳]{およ}げます。 [泳]{およ}げる is the potential of [泳]{およ}ぐ: ぐ moves to the え row (げ) and る is added."
             },
-            {t:"I swim.", why:"That would be [泳]{およ}ぎます, with ぎ. You heard げ, the え-row sound of the potential: [泳]{およ}げます."},
-            {t:"I can’t swim.", why:"That would end in ません: [泳]{およ}げません. You heard げます."},
-            {t:"Let’s swim.", why:"That would be [泳]{およ}ぎましょう. You heard [泳]{およ}げます, “can swim”."}
+            {t:"I swim.", why:"“I swim” would be [泳]{およ}ぎます, with ぎ. You heard げ, the え-row sound of the potential: [泳]{およ}げます."},
+            {t:"I can’t swim.", why:"“I can’t swim” would end in ません: [泳]{およ}げません. You heard げます."},
+            {t:"Let’s swim.", why:"“Let’s swim” would be [泳]{およ}ぎましょう. You heard [泳]{およ}げます, “can swim”."}
           ],
           book:"In the app you hear: 私は泳げます。(わたしはおよげます。) What does the speaker say?"
         },
@@ -297,9 +297,9 @@ ICA.addUnit({
           accept:["起きられる"],
           hint2:"The ます-form is [起]{お}きます. Which group is that?",
           wrongs:[
-            {v:"おきれる", why:"That is the short spoken form without ら. The next lesson explains it. Textbooks and writing use the full form: おきられる."},
-            {v:"おきける", why:"That treats the verb as godan. [起]{お}きる is ichidan ([起]{お}きます), so drop る and add られる."},
-            {v:"おけれる", why:"Ichidan verbs keep their stem: [起]{お}き + られる."}
+            {v:"おきれる", why:"おきれる is the short spoken form without ら, which the next lesson explains. Textbooks and writing use the full form: おきられる."},
+            {v:"おきける", why:"You treated the verb as godan. [起]{お}きる is ichidan ([起]{お}きます), so drop る and add られる."},
+            {v:"おけれる", why:"Ichidan verbs keep their whole stem, so it’s [起]{お}き + られる."}
           ],
           why:"You heard [起]{お}きる (get up). It is ichidan ([起]{お}きます), so る → られる: [起]{お}きられる.",
           book:"In the app you hear a verb: 起きる (おきる, get up). Write its potential form in hiragana."
@@ -311,14 +311,14 @@ ICA.addUnit({
           q:"Sort these verbs by how their potential form is made. (Check the ます-form if you are unsure of the group.)",
           buckets:["え row + る (godan)", "る → られる (ichidan)", "becomes できる"],
           items:[
-            {t:"書く (write)", b:0, why:"Godan: く → け + る: 書ける."},
-            {t:"[帰]{かえ}る (go home)", b:0, why:"Godan, because the ます-form is [帰]{かえ}ります. る → れ + る: [帰]{かえ}れる. This is standard, not ら[抜]{ぬ}き."},
-            {t:"[泳]{およ}ぐ (swim)", b:0, why:"Godan: ぐ → げ + る: [泳]{およ}げる."},
-            {t:"見る (see)", b:1, why:"Ichidan (見ます): 見られる."},
-            {t:"[起]{お}きる (get up)", b:1, why:"Ichidan ([起]{お}きます): [起]{お}きられる."},
-            {t:"[教]{おし}える (teach)", b:1, why:"Ichidan ([教]{おし}えます): [教]{おし}えられる."},
-            {t:"する (do)", b:2, why:"The irregular する has the potential できる."},
-            {t:"[勉強]{べんきょう}する (study)", b:2, why:"Compound する verbs follow する: [勉強]{べんきょう}できる."}
+            {t:"書く (write)", b:0, why:"書く is godan, so く becomes け and you add る: 書ける."},
+            {t:"[帰]{かえ}る (go home)", b:0, why:"The ます-form is [帰]{かえ}ります, so this verb is godan. る becomes れ and you add る: [帰]{かえ}れる. This is standard, not ら[抜]{ぬ}き."},
+            {t:"[泳]{およ}ぐ (swim)", b:0, why:"[泳]{およ}ぐ is godan, so ぐ becomes げ and you add る: [泳]{およ}げる."},
+            {t:"見る (see)", b:1, why:"見る is ichidan (見ます), so る becomes られる: 見られる."},
+            {t:"[起]{お}きる (get up)", b:1, why:"[起]{お}きる is ichidan ([起]{お}きます), so its potential is [起]{お}きられる."},
+            {t:"[教]{おし}える (teach)", b:1, why:"[教]{おし}える is ichidan ([教]{おし}えます). Drop る and add られる: [教]{おし}えられる."},
+            {t:"する (do)", b:2, why:"する is irregular, and its potential is できる."},
+            {t:"[勉強]{べんきょう}する (study)", b:2, why:"Compound verbs with する work like する, so you get [勉強]{べんきょう}できる."}
           ]
         },
         {
@@ -327,11 +327,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each verb with its potential form, written in hiragana.",
           pairs:[
-            ["行く (go)", "いける", "Godan: く → け + る. 行く has no exception here."],
-            ["[待]{ま}つ (wait)", "まてる", "Godan: つ → て + る."],
-            ["[買]{か}う (buy)", "かえる", "Godan: う → え + る. (In kana it looks like [帰]{かえ}る, but it is a different word.)"],
-            ["[着]{き}る (wear)", "きられる", "Ichidan ([着]{き}ます): る → られる."],
-            ["[来]{く}る (come)", "こられる", "Irregular: [来]{こ}られる, read こ."]
+            ["行く (go)", "いける", "行く is godan, so く becomes け and you add る. It has no exception here."],
+            ["[待]{ま}つ (wait)", "まてる", "[待]{ま}つ is godan, so つ becomes て and you add る."],
+            ["[買]{か}う (buy)", "かえる", "[買]{か}う is godan, so う becomes え and you add る. (In kana it looks like [帰]{かえ}る, but it’s a different word.)"],
+            ["[着]{き}る (wear)", "きられる", "[着]{き}る is ichidan ([着]{き}ます), so る becomes られる."],
+            ["[来]{く}る (come)", "こられる", "[来]{く}る is irregular. Its potential is [来]{こ}られる, and the kanji is read こ."]
           ]
         },
         {
@@ -340,10 +340,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps for saying “I can’t swim” politely with [泳]{およ}ぐ in order.",
           items:[
-            {t:"Check the group: the ます-form is [泳]{およ}ぎます, so [泳]{およ}ぐ is godan.", why:"The group comes first, because it decides the rule."},
-            {t:"Godan rule: ぐ moves to the え row and る is added: [泳]{およ}げる.", why:"Second: build the potential form."},
-            {t:"[泳]{およ}げる is now an ichidan verb: drop る.", why:"Every potential verb is ichidan, so it conjugates by dropping る."},
-            {t:"Add ません: [泳]{およ}げません.", why:"Last: the polite negative ending."}
+            {t:"Check the group: the ます-form is [泳]{およ}ぎます, so [泳]{およ}ぐ is godan.", why:"You need the group first, because it decides which rule you use."},
+            {t:"Godan rule: ぐ moves to the え row and る is added: [泳]{およ}げる.", why:"Now that you know the group, you can build the potential form."},
+            {t:"[泳]{およ}げる is now an ichidan verb: drop る.", why:"Every potential verb is ichidan, so you drop る before you add an ending."},
+            {t:"Add ません: [泳]{およ}げません.", why:"The polite negative ending ません comes last."}
           ]
         },
         {
@@ -354,10 +354,10 @@ ICA.addUnit({
           answer:"かけません",
           wrongs:[
             {v:"かかれません", why:"書かれる is the passive (“is written”). For a godan verb, the potential moves to the え row and adds る: 書ける, so 書けません."},
-            {v:"かきません", why:"That just means “I don’t write”. “Can’t” needs the potential: 書けません."},
-            {v:"かけれません", why:"There is no extra れ. 書く is godan: く → け + る = 書ける, polite negative 書けません."}
+            {v:"かきません", why:"かきません only means “I don’t write”. For “can’t”, you need the potential: 書けません."},
+            {v:"かけれません", why:"You don’t need the extra れ. 書く is godan: く → け + る = 書ける, and the polite negative is 書けません."}
           ],
-          why:"書く → え row け + る → 書ける, which works like an ichidan verb: 書けます, 書けません.",
+          why:"く moves to the え row (け) and you add る: 書ける. This works like an ichidan verb: 書けます, 書けません.",
           accept:["書けません"],
           book:"Write the polite negative potential of 書く (かく, write) in hiragana: 「漢字はまだあまり___。」",
           hint2:"え row + る, then ません."
@@ -370,10 +370,10 @@ ICA.addUnit({
           answer:["こられます", "こられません"],
           wrongs:[
             {v:"これます", why:"これる is a short spoken form without ら (the next lesson explains it). The standard potential is [来]{こ}られる."},
-            {v:"きられます", why:"In the potential, [来]{く}る is read こ: [来]{こ}られます."},
-            {v:"くられます", why:"[来]{く}る changes its vowel: こ + られる = こられる."}
+            {v:"きられます", why:"In the potential, the kanji of [来]{く}る is read こ: [来]{こ}られます."},
+            {v:"くられます", why:"The vowel of [来]{く}る changes here: こ + られる = こられる."}
           ],
-          why:"[来]{く}る is irregular: potential [来]{こ}られる, polite [来]{こ}られます.",
+          why:"[来]{く}る is irregular. Its potential is [来]{こ}られる, and the polite form is [来]{こ}られます.",
           book:"Write the polite potential of 来る (くる, come) in hiragana: 「ロドリゴさん、日曜日の晩ご飯に___か。」"
         }
       ],
@@ -576,11 +576,11 @@ ICA.addUnit({
           answer:["へ", "に"],
           hint:"A place stays a place, even with a potential verb.",
           wrongs:[
-            {v:"が", why:"が marks the thing you can do, such as [日本語]{にほんご}が[話]{はな}せる. A place you go to keeps へ or に."},
+            {v:"が", why:"が marks the thing you can do, such as [日本語]{にほんご}が[話]{はな}せる. The place you go to keeps へ or に."},
             {v:"を", why:"を marks an object. A destination takes へ or に: [病院]{びょういん}へ[行]{い}けます."},
-            {v:"で", why:"で marks where an action happens or the means. The place you go to takes へ or に."}
+            {v:"で", why:"で marks where an action happens, or what you use for it. The place you go to takes へ or に."}
           ],
-          why:"Other particles don’t change with a potential verb: the destination keeps へ or に, as with [行]{い}く.",
+          why:"The destination keeps へ or に, as with [行]{い}く. A potential verb doesn’t change particles like these.",
           book:"Write the particle: 「一人で病院___行けます。」 (I can go to the hospital on my own.)"
         },
         {
@@ -589,9 +589,9 @@ ICA.addUnit({
           type:"mcq",
           q:"Rewrite [漢字]{かんじ}が書けます (I can write kanji) with ～ことができる.",
           options:[
-            {t:"[漢字]{かんじ}を書くことができます。", ok:true, why:"Dictionary form + こと + ができます, and the object of 書く keeps を inside the こと part."},
+            {t:"[漢字]{かんじ}を書くことができます。", ok:true, why:"Use the dictionary form + こと + ができます. The object of 書く keeps を inside the こと part."},
             {t:"[漢字]{かんじ}を書くができます。", why:"A verb can’t go straight before ができる. It needs こと: 書くことができます."},
-            {t:"[漢字]{かんじ}を書けることができます。", why:"This says “can” twice: the potential 書ける and ～ことができる. Use the dictionary form 書く."},
+            {t:"[漢字]{かんじ}を書けることができます。", why:"This sentence says “can” twice, with the potential 書ける and with ～ことができる. Use the dictionary form 書く."},
             {t:"[漢字]{かんじ}を書きことができます。", why:"こと follows the dictionary form (書く), not the ます stem (書き)."}
           ]
         },
@@ -601,8 +601,8 @@ ICA.addUnit({
           type:"type",
           q:"A library notice says: “You can borrow up to five books.” Type the two missing words in hiragana: 「本は[五冊]{ごさつ}まで[借]{か}りる___できます。」",
           answer:"ことが",
-          wrongs:[{v:"ことを", why:"できる takes が, not を: ～ことができる."}, {v:"のが", why:"In this pattern the noun is always こと: [借]{か}りることができます."}],
-          why:"Dictionary form + ことができる: [借]{か}りることができます, “can borrow”. It is a little more formal than the potential [借]{か}りられます, so it suits rules and notices.",
+          wrongs:[{v:"ことを", why:"できる takes が, not を, so the pattern is ～ことができる."}, {v:"のが", why:"This pattern always uses こと, not の: [借]{か}りることができます."}],
+          why:"Dictionary form + ことができる gives [借]{か}りることができます, “can borrow”. It’s a little more formal than the potential [借]{か}りられます, so it suits rules and notices.",
           accept:["ことが"],
           book:"Write the two missing words in hiragana: 「本は五冊まで借りる___できます。」 (You can borrow up to five books.)",
           hint2:"The noun is always こと, and できる takes が."
@@ -615,18 +615,18 @@ ICA.addUnit({
           ask:"should change",
           parts:[
             "[先生]{せんせい}、[明日]{あした}の[授業]{じゅぎょう}には",
-            {t:"[出]{で}れます", flag:true, why:"ら[抜]{ぬ}き: 出る (attend, go out) is ichidan (出ます), so the written potential is 出られます."},
+            {t:"[出]{で}れます", flag:true, why:"出る (attend, go out) is ichidan (出ます), so [出]{で}れます is ら[抜]{ぬ}き. In writing, use 出られます."},
             "。でも、[朝]{あさ}[早]{はや}く",
-            {t:"[起]{お}きれない", flag:true, why:"ら[抜]{ぬ}き: [起]{お}きる is ichidan, so the written form is [起]{お}きられない (polite: [起]{お}きられません)."},
+            {t:"[起]{お}きれない", flag:true, why:"This is also ら[抜]{ぬ}き. [起]{お}きる is ichidan, so the written form is [起]{お}きられない (polite: [起]{お}きられません)."},
             "ので、[少]{すこ}し[遅]{おく}れます。[宿題]{しゅくだい}は[全部]{ぜんぶ}",
-            {t:"できました", flag:false, why:"No mistake: the past of できる, the potential of する."},
+            {t:"できました", flag:false, why:"できました is fine. It’s the past of できる, the potential of する."},
             "。[今]{いま}は[漢字]{かんじ}が[百]{ひゃく}ぐらい",
-            {t:"[読]{よ}めます", flag:false, why:"No mistake: 読める is the standard potential of the godan verb 読む."},
+            {t:"[読]{よ}めます", flag:false, why:"読める is the standard potential of the godan verb 読む, so Cheska can keep it."},
             "。[授業]{じゅぎょう}の[後]{あと}は、[七時]{しちじ}まで[教室]{きょうしつ}に",
             {
               t:"[残]{のこ}れます",
               flag:false,
-              why:"No mistake: [残]{のこ}る (stay behind) is godan ([残]{のこ}ります), so [残]{のこ}れる is the standard potential, not ら[抜]{ぬ}き."
+              why:"[残]{のこ}る (stay behind) is godan ([残]{のこ}ります), so [残]{のこ}れる is the standard potential. It isn’t ら[抜]{ぬ}き."
             },
             "。"
           ]
@@ -637,13 +637,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Kaito is reading in his room when he notices a strange sound from the room next door. He wasn’t trying to listen. How does he say “I can hear a strange sound”?",
           options:[
-            {t:"[変]{へん}な[音]{おと}が聞こえます。", ok:true, why:"聞こえる is for sounds that reach your ears on their own."},
+            {t:"[変]{へん}な[音]{おと}が聞こえます。", ok:true, why:"Kaito wasn’t trying to listen. 聞こえる is for sounds that reach your ears on their own."},
             {
               t:"[変]{へん}な[音]{おと}が聞けます。",
-              why:"聞ける means you are able to listen because the situation allows it, as with an app or a concert ticket. For a sound that just reaches you, use 聞こえる."
+              why:"聞ける means you’re able to listen because the situation allows it, as with an app or a concert ticket. For a sound that just reaches you, use 聞こえる."
             },
-            {t:"[変]{へん}な[音]{おと}が聞かれます。", why:"聞かれる is the passive of 聞く (“is asked”, “is heard by someone”), not “can hear”."},
-            {t:"[変]{へん}な[音]{おと}が聞きられます。", why:"There is no such form. 聞く is godan, so its potential is 聞ける, and for sounds that reach you, 聞こえる."}
+            {t:"[変]{へん}な[音]{おと}が聞かれます。", why:"聞かれる is the passive of 聞く (“is asked”, “is heard by someone”). It doesn’t mean “can hear”."},
+            {t:"[変]{へん}な[音]{おと}が聞きられます。", why:"This form doesn’t exist. 聞く is godan, so its potential is 聞ける, and for sounds that reach you, you use 聞こえる."}
           ]
         },
         {
@@ -657,15 +657,15 @@ ICA.addUnit({
           wrongs:[
             {
               v:"みられます",
-              why:"[見]{み}られる means you are able to watch because the situation allows it, as with a movie online. A view that is just there takes [見]{み}える."
+              why:"[見]{み}られる means you’re able to watch because the situation allows it, as with a movie online. For a view that’s just there, use [見]{み}える."
             },
             {
               v:"みれます",
-              why:"That is the spoken short form of [見]{み}られる, and it has the wrong meaning here. A view that is just there takes [見]{み}えます."
+              why:"みれます is the short spoken form of [見]{み}られる, and its meaning doesn’t fit here. For a view that’s just there, use [見]{み}えます."
             },
-            {v:"みます", why:"[見]{み}ます means “I look” or “I watch”. “Can see” for a view is [見]{み}えます."}
+            {v:"みます", why:"[見]{み}ます means “I look” or “I watch”. When you “can see” a view, it’s [見]{み}えます."}
           ],
-          why:"[見]{み}える is for what reaches your eyes on its own: [部屋]{へや}から[富士山]{ふじさん}が[見]{み}えます.",
+          why:"Mount Fuji reaches Ana’s eyes on its own, so she uses [見]{み}える: [部屋]{へや}から[富士山]{ふじさん}が[見]{み}えます.",
           book:"Write the verb in hiragana: 「部屋から富士山が___。」 (I can see Mount Fuji from my room.)"
         },
         {
@@ -678,11 +678,11 @@ ICA.addUnit({
             {
               t:"I can see the sea from the window.",
               ok:true,
-              why:"You heard: [窓]{まど}から[海]{うみ}が[見]{み}えます。 [見]{み}える is for a view that reaches your eyes by itself."
+              why:"The speaker said: [窓]{まど}から[海]{うみ}が[見]{み}えます。 [見]{み}える is for a view that reaches your eyes by itself."
             },
-            {t:"I saw the sea from the window.", why:"That would be [見]{み}ました, in the past. You heard [見]{み}えます."},
-            {t:"Please look at the sea from the window.", why:"That would be [見]{み}てください. You heard [見]{み}えます, “can be seen”."},
-            {t:"I want to see the sea from the window.", why:"That would be [見]{み}たいです. You heard [見]{み}えます."}
+            {t:"I saw the sea from the window.", why:"“I saw” would be [見]{み}ました, in the past. You heard [見]{み}えます."},
+            {t:"Please look at the sea from the window.", why:"“Please look” would be [見]{み}てください. You heard [見]{み}えます, “can be seen”."},
+            {t:"I want to see the sea from the window.", why:"“I want to see” would be [見]{み}たいです. You heard [見]{み}えます."}
           ],
           book:"In the app you hear: 窓から海が見えます。(まどからうみがみえます。) What is the speaker saying?"
         },
@@ -696,10 +696,10 @@ ICA.addUnit({
           accept:["聞けます"],
           wrongs:[
             {v:"きこえます", why:"Listen again: the speaker says きけます. 聞こえる would be for a sound that reaches you by itself."},
-            {v:"ききます", why:"Listen again: the speaker says きけます, with け, the potential."},
-            {v:"きかれます", why:"That is the passive. You heard きけます, the potential of [聞]{き}く."}
+            {v:"ききます", why:"Listen again: the speaker says きけます, with け. This is the potential."},
+            {v:"きかれます", why:"きかれます is the passive. You heard きけます, the potential of [聞]{き}く."}
           ],
-          why:"You heard: このアプリでラジオが[聞]{き}けます。 “You can listen to the radio with this app.” [聞]{き}ける means you are able to listen because the app allows it.",
+          why:"The speaker said: このアプリでラジオが[聞]{き}けます。 “You can listen to the radio with this app.” [聞]{き}ける means you’re able to listen because the app allows it.",
           book:"In the app you hear: このアプリでラジオが聞けます。 Write the verb at the end in hiragana."
         }
       ],
@@ -949,10 +949,10 @@ ICA.addUnit({
           type:"mcq",
           q:"[帰]{かえ}る (go home) is a godan verb ([帰]{かえ}ります). What is its volitional form?",
           options:[
-            {t:"[帰]{かえ}ろう", ok:true, why:"Godan: る moves to the お row (ろ) and う is added."},
-            {t:"[帰]{かえ}よう", why:"よう is for ichidan verbs. [帰]{かえ}る only looks like one; its ます-form [帰]{かえ}ります shows it is godan."},
-            {t:"[帰]{かえ}りよう", why:"The volitional doesn’t use the ます stem. Godan: お row + う: [帰]{かえ}ろう."},
-            {t:"[帰]{かえ}れよう", why:"[帰]{かえ}れ is the え row, used for the potential [帰]{かえ}れる. The volitional uses the お row."}
+            {t:"[帰]{かえ}ろう", ok:true, why:"[帰]{かえ}る is godan, so る moves to the お row (ろ) and you add う."},
+            {t:"[帰]{かえ}よう", why:"よう is for ichidan verbs. [帰]{かえ}る only looks like one. Its ます-form [帰]{かえ}ります shows that it’s godan."},
+            {t:"[帰]{かえ}りよう", why:"You don’t use the ます stem for the volitional. For a godan verb, it’s お row + う: [帰]{かえ}ろう."},
+            {t:"[帰]{かえ}れよう", why:"[帰]{かえ}れ is the え row, which you need for the potential [帰]{かえ}れる. The volitional uses the お row."}
           ]
         },
         {
@@ -965,11 +965,11 @@ ICA.addUnit({
           accept:["遊ぼう"],
           hint2:"The verb ends in ぶ. What is its お-row partner?",
           wrongs:[
-            {v:"あそびよう", why:"よう is for ichidan verbs, and the volitional doesn’t use the ます stem. [遊]{あそ}ぶ is godan: ぶ → ぼ + う."},
+            {v:"あそびよう", why:"よう is for ichidan verbs, and the volitional doesn’t use the ます stem. [遊]{あそ}ぶ is godan, so ぶ becomes ぼ and you add う."},
             {v:"あそぼお", why:"The long ō sound is written with う: [遊]{あそ}ぼう."},
-            {v:"あそべる", why:"That is the potential (え row + る), “can play”. The volitional uses the お row: [遊]{あそ}ぼう."}
+            {v:"あそべる", why:"あそべる is the potential (え row + る), “can play”. The volitional uses the お row: [遊]{あそ}ぼう."}
           ],
-          why:"You heard [遊]{あそ}ぶ (play). Godan: ぶ moves to the お row (ぼ) and う is added: [遊]{あそ}ぼう.",
+          why:"You heard [遊]{あそ}ぶ (play). It’s godan, so ぶ moves to the お row (ぼ) and you add う: [遊]{あそ}ぼう.",
           book:"In the app you hear a verb: 遊ぶ (あそぶ, play). Write its volitional form in hiragana."
         },
         {
@@ -981,11 +981,11 @@ ICA.addUnit({
           accept:["始めよう"],
           hint2:"[始]{はじ}めます shows the group: drop る and add よう.",
           wrongs:[
-            {v:"はじめろう", why:"ろう would treat it as godan. [始]{はじ}める is ichidan ([始]{はじ}めます): drop る and add よう."},
-            {v:"はじめましょう", why:"That is the polite “let’s”. Talking to herself, Mariya uses the plain volitional: [始]{はじ}めよう."},
+            {v:"はじめろう", why:"With ろう, you treat the verb as godan. [始]{はじ}める is ichidan ([始]{はじ}めます), so drop る and add よう."},
+            {v:"はじめましょう", why:"はじめましょう is the polite “let’s”. Mariya is talking to herself, so she uses the plain volitional: [始]{はじ}めよう."},
             {v:"はじめよ", why:"The ending is よう, with a long ō: [始]{はじ}めよう."}
           ],
-          why:"Ichidan: [始]{はじ}める → [始]{はじ}め + よう. Said to yourself, the volitional is a decision: “Right, I’ll begin.”",
+          why:"[始]{はじ}める is ichidan, so it becomes [始]{はじ}め + よう. When you say the volitional to yourself, it’s a decision: “Right, I’ll begin.”",
           book:"Write the volitional of 始める (はじめる, begin) in hiragana: 「よし、___。」"
         },
         {
@@ -994,11 +994,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each verb with its volitional form, written in hiragana.",
           pairs:[
-            ["書く (write)", "かこう", "Godan: く → こ + う."],
-            ["[待]{ま}つ (wait)", "まとう", "Godan: つ → と + う."],
-            ["見る (watch)", "みよう", "Ichidan: る → よう."],
-            ["する (do)", "しよう", "Irregular: しよう."],
-            ["[来]{く}る (come)", "こよう", "Irregular: [来]{こ}よう, read こ."]
+            ["書く (write)", "かこう", "書く is godan, so く becomes こ and you add う."],
+            ["[待]{ま}つ (wait)", "まとう", "[待]{ま}つ is godan, so つ becomes と and you add う."],
+            ["見る (watch)", "みよう", "見る is ichidan, so る becomes よう."],
+            ["する (do)", "しよう", "する is irregular, and its volitional is しよう."],
+            ["[来]{く}る (come)", "こよう", "[来]{く}る is irregular. Its volitional is [来]{こ}よう, and the kanji is read こ."]
           ]
         },
         {
@@ -1008,14 +1008,14 @@ ICA.addUnit({
           q:"Sort these forms: volitional (let’s, I’ll) or potential (can)?",
           buckets:["Volitional", "Potential"],
           items:[
-            {t:"書こう", b:0, why:"お row + う: “let’s write”."},
-            {t:"書ける", b:1, why:"え row + る: “can write”."},
-            {t:"[泳]{およ}ごう", b:0, why:"お row + う: “let’s swim”."},
-            {t:"[泳]{およ}げる", b:1, why:"え row + る: “can swim”."},
-            {t:"見よう", b:0, why:"Ichidan + よう: “let’s watch”."},
-            {t:"見られる", b:1, why:"Ichidan + られる: “can watch”."},
-            {t:"[来]{こ}よう", b:0, why:"The volitional of [来]{く}る."},
-            {t:"[来]{こ}られる", b:1, why:"The potential of [来]{く}る."}
+            {t:"書こう", b:0, why:"The こ is from the お row, and う follows it, so this means “let’s write”."},
+            {t:"書ける", b:1, why:"The け is from the え row, and る follows it, so this means “can write”."},
+            {t:"[泳]{およ}ごう", b:0, why:"ご is an お-row sound with う after it. This one means “let’s swim”."},
+            {t:"[泳]{およ}げる", b:1, why:"げ is an え-row sound with る after it. This one means “can swim”."},
+            {t:"見よう", b:0, why:"見る is ichidan, and with よう it means “let’s watch”."},
+            {t:"見られる", b:1, why:"見る is ichidan, and with られる it means “can watch”."},
+            {t:"[来]{こ}よう", b:0, why:"[来]{こ}よう is the volitional of the irregular verb [来]{く}る."},
+            {t:"[来]{こ}られる", b:1, why:"[来]{こ}られる is the potential of the irregular verb [来]{く}る."}
           ]
         },
         {
@@ -1024,10 +1024,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Your roommate Kaito is struggling with three heavy shopping bags. You want to offer, casually, to carry one. What do you say?",
           options:[
-            {t:"[一]{ひと}つ[持]{も}とうか。", ok:true, why:"Volitional + か is a casual offer: “Shall I carry one?”"},
-            {t:"[一]{ひと}つ[持]{も}てる？", why:"[持]{も}てる is the potential: “Can you carry one?” That asks about Kaito’s ability rather than offering help."},
+            {t:"[一]{ひと}つ[持]{も}とうか。", ok:true, why:"With the volitional + か, you make a casual offer: “Shall I carry one?”"},
+            {t:"[一]{ひと}つ[持]{も}てる？", why:"[持]{も}てる is the potential: “Can you carry one?” You’d be asking about Kaito’s ability, not offering help."},
             {t:"[一]{ひと}つ[持]{も}ちたい。", why:"～たい says what you want. It sounds as if you want a bag for yourself, not that you are offering help."},
-            {t:"[一]{ひと}つ[持]{も}つつもり。", why:"つもり states a plan. It doesn’t offer anything or ask Kaito whether he would like help."}
+            {t:"[一]{ひと}つ[持]{も}つつもり。", why:"つもり states a plan. It doesn’t offer anything, and it doesn’t ask Kaito whether he would like help."}
           ]
         },
         {
@@ -1037,11 +1037,11 @@ ICA.addUnit({
           q:"Kaito and his friends have been walking for an hour. He suggests: “Shall we take a short break?” Type the casual volitional in hiragana: 「ちょっと___か。」 ([休]{やす}む, rest)",
           answer:"やすもう",
           wrongs:[
-            {v:"やすみよう", why:"よう is for ichidan verbs. 休む is godan: move to the お row and add う: 休もう."},
+            {v:"やすみよう", why:"よう is for ichidan verbs. 休む is godan, so move to the お row and add う: 休もう."},
             {v:"やすもお", why:"The long お sound is written with う: 休もう."},
-            {v:"やすみましょう", why:"That is the polite “let’s”. Kaito is with friends, so the plain volitional 休もう fits."}
+            {v:"やすみましょう", why:"やすみましょう is the polite “let’s”. Kaito is with friends, so the plain volitional 休もう fits."}
           ],
-          why:"休む → お row も + う → 休もう. With か it becomes a casual suggestion: ちょっと休もうか。",
+          why:"In 休む, む moves to the お row (も) and you add う: 休もう. With か it becomes a casual suggestion: ちょっと休もうか。",
           accept:["休もう"],
           hint2:"休む is godan: む → も, then add う.",
           book:"Write the casual volitional of 休む (やすむ, rest) in hiragana: 「ちょっと___か。」"
@@ -1056,11 +1056,11 @@ ICA.addUnit({
             {
               t:"Offering to carry a bag",
               ok:true,
-              why:"You heard: [荷物]{にもつ}、[持]{も}とうか。 The volitional + か is a casual offer: “Shall I carry your bag?”"
+              why:"The speaker said: [荷物]{にもつ}、[持]{も}とうか。 The volitional + か is a casual offer: “Shall I carry your bag?”"
             },
-            {t:"Asking someone to carry a bag", why:"That would be [持]{も}ってくれない？ or [持]{も}ってください. You heard [持]{も}とうか, an offer."},
-            {t:"Saying she can carry the bag", why:"That would be the potential, [持]{も}てる. You heard [持]{も}とう, the volitional."},
-            {t:"Saying she carried the bag", why:"That would be the past, [持]{も}った. You heard [持]{も}とうか."}
+            {t:"Asking someone to carry a bag", why:"To ask someone, the speaker would say [持]{も}ってくれない？ or [持]{も}ってください. You heard [持]{も}とうか, an offer."},
+            {t:"Saying she can carry the bag", why:"“I can carry it” would be the potential, [持]{も}てる. You heard [持]{も}とう, the volitional."},
+            {t:"Saying she carried the bag", why:"“I carried it” would be the past, [持]{も}った. You heard [持]{も}とうか."}
           ],
           book:"In the app you hear: 荷物、持とうか。(にもつ、もとうか。) What is the speaker doing?"
         }
@@ -1283,10 +1283,10 @@ ICA.addUnit({
           q:"Type the missing verb in hiragana: “I’m thinking of going to bed early tonight.” 「[今夜]{こんや}は[早]{はや}く___と[思]{おも}っています。」 ([寝]{ね}る, go to bed)",
           answer:"ねよう",
           wrongs:[
-            {v:"ねろう", why:"[寝]{ね}る is ichidan: drop る and add よう: [寝]{ね}よう. ろう would treat it as godan."},
-            {v:"ねましょう", why:"The polite ましょう isn’t used before と[思]{おも}う. Use the plain volitional: [寝]{ね}よう."}
+            {v:"ねろう", why:"[寝]{ね}る is ichidan, so drop る and add よう: [寝]{ね}よう. With ろう, you treat it as godan."},
+            {v:"ねましょう", why:"You can’t use the polite ましょう before と[思]{おも}う. Use the plain volitional: [寝]{ね}よう."}
           ],
-          why:"Ichidan: [寝]{ね}る → [寝]{ね} + よう → [寝]{ね}ようと[思]{おも}っています, “I’m thinking of going to bed”.",
+          why:"[寝]{ね}る is ichidan, so it becomes [寝]{ね} + よう. [寝]{ね}ようと[思]{おも}っています means “I’m thinking of going to bed”.",
           accept:["寝よう"],
           hint2:"[寝]{ね}ます shows the group: ichidan.",
           book:"Write the volitional of 寝る (ねる, go to bed) in hiragana: 「今夜は早く___と思っています。」"
@@ -1297,11 +1297,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the pieces in order to say “I’m thinking of studying” ([勉強]{べんきょう}する).",
           items:[
-            {t:"[勉強]{べんきょう}し", why:"The verb stem comes first: する → し."},
-            {t:"よう", why:"する + よう makes the volitional しよう."},
-            {t:"と", why:"と marks what you think (the quoted thought)."},
-            {t:"[思]{おも}って", why:"The て-form of [思]{おも}う, ready for います."},
-            {t:"います", why:"～と[思]{おも}っています: an intention you have had for a while."}
+            {t:"[勉強]{べんきょう}し", why:"Start with the verb stem, where する becomes し."},
+            {t:"よう", why:"When you add よう to し, you get しよう, the volitional of する."},
+            {t:"と", why:"と marks what you think, like a quoted thought."},
+            {t:"[思]{おも}って", why:"This is the て-form of [思]{おも}う, so います can follow it."},
+            {t:"います", why:"～と[思]{おも}っています is for an intention you’ve had for a while."}
           ]
         },
         {
@@ -1310,13 +1310,13 @@ ICA.addUnit({
           type:"mcq",
           q:"How do you say “Aoi is thinking of buying a car”?",
           options:[
-            {t:"あおいさんは車を[買]{か}おうと[思]{おも}っています。", ok:true, why:"Volitional + と[思]{おも}っています is used for someone else’s intention."},
+            {t:"あおいさんは車を[買]{か}おうと[思]{おも}っています。", ok:true, why:"This is Aoi’s intention, not yours. For someone else’s intention, use the volitional + と[思]{おも}っています."},
             {t:"あおいさんは車を[買]{か}おうと[思]{おも}います。", why:"～と[思]{おも}います states your own thoughts now. For other people, use ～と[思]{おも}っています."},
             {
               t:"あおいさんは車を[買]{か}うと[思]{おも}っています。",
-              why:"With the dictionary form, this means “Aoi thinks (someone) will buy a car”, a guess rather than her plan. The intention needs the volitional [買]{か}おう."
+              why:"With the dictionary form, this means “Aoi thinks (someone) will buy a car”. That’s a guess, not her plan. For her intention, you need the volitional [買]{か}おう."
             },
-            {t:"あおいさんは車を[買]{か}おうつもりです。", why:"つもり follows the dictionary form: [買]{か}うつもりです. The volitional form can’t go before つもり."}
+            {t:"あおいさんは車を[買]{か}おうつもりです。", why:"つもり follows the dictionary form: [買]{か}うつもりです. You can’t put the volitional before つもり."}
           ]
         },
         {
@@ -1329,10 +1329,10 @@ ICA.addUnit({
           accept:["見よう"],
           wrongs:[
             {v:"みる", why:"Listen again: the speaker says みよう, the volitional. [見]{み}ると[思]{おも}う would be a guess, not a plan."},
-            {v:"みれる", why:"That would be a spoken “can see”. You heard みよう, “I’ll watch”."},
-            {v:"みましょう", why:"ましょう isn’t used before と[思]{おも}う. You heard the plain volitional: みよう."}
+            {v:"みれる", why:"みれる would be a spoken “can see”. You heard みよう, “I’ll watch”."},
+            {v:"みましょう", why:"The polite ましょう isn’t used before と[思]{おも}う. You heard the plain volitional: みよう."}
           ],
-          why:"You heard: [週末]{しゅうまつ}は[映画]{えいが}を[見]{み}ようと[思]{おも}っています。 “I’m thinking of watching a movie on the weekend.”",
+          why:"The speaker said: [週末]{しゅうまつ}は[映画]{えいが}を[見]{み}ようと[思]{おも}っています。 “I’m thinking of watching a movie on the weekend.”",
           book:"In the app you hear: 週末は映画を見ようと思っています。 Write the verb form before と in hiragana."
         },
         {
@@ -1343,15 +1343,15 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "[今年]{ことし}の[秋]{あき}、日本へ",
-            {t:"行くつもりです", flag:false, why:"No mistake: dictionary form + つもりです."},
+            {t:"行くつもりです", flag:false, why:"Cheska built this one well. つもりです follows the dictionary form."},
             "。[向]{む}こうでは[日本語]{にほんご}を",
-            {t:"[習]{なら}おうと[思]{おも}っています", flag:false, why:"No mistake: [習]{なら}う (learn) is godan, so う → お + う: [習]{なら}おう."},
+            {t:"[習]{なら}おうと[思]{おも}っています", flag:false, why:"[習]{なら}う (learn) is godan, so う becomes お and you add う: [習]{なら}おう. This form is fine."},
             "。[毎日]{まいにち}、[新]{あたら}しい[漢字]{かんじ}を[五]{いつ}つ",
             {t:"[覚]{おぼ}えろうと[思]{おも}います", flag:true, why:"[覚]{おぼ}える (memorize) is ichidan ([覚]{おぼ}えます), so it takes よう: [覚]{おぼ}えようと[思]{おも}います."},
             "。[週末]{しゅうまつ}は[山]{やま}に",
-            {t:"[登]{のぼ}ろうと[思]{おも}っています", flag:false, why:"No mistake: [登]{のぼ}る (climb) is godan ([登]{のぼ}ります): [登]{のぼ}ろう."},
+            {t:"[登]{のぼ}ろうと[思]{おも}っています", flag:false, why:"[登]{のぼ}る (climb) is godan ([登]{のぼ}ります), so [登]{のぼ}ろう is fine."},
             "。[弟]{おとうと}は[一緒]{いっしょ}に",
-            {t:"[行]{い}こうと[思]{おも}います", flag:true, why:"With 弟は as the topic, this is about her brother’s intention, not her own. For someone else, use ～と[思]{おも}っています: [弟]{おとうと}は[一緒]{いっしょ}に[行]{い}こうと[思]{おも}っています."},
+            {t:"[行]{い}こうと[思]{おも}います", flag:true, why:"The topic is 弟は, so this is her brother’s intention, not her own. For someone else, use ～と[思]{おも}っています: [弟]{おとうと}は[一緒]{いっしょ}に[行]{い}こうと[思]{おも}っています."},
             "。"
           ]
         },
@@ -1363,9 +1363,9 @@ ICA.addUnit({
           answer:"うける",
           wrongs:[
             {v:"うけよう", why:"つもり is a noun, so the dictionary form comes before it: [受]{う}けるつもりです. The volitional goes with と[思]{おも}う."},
-            {v:"うけます", why:"The ます-form doesn’t go before a noun. Use the dictionary form: [受]{う}けるつもり."}
+            {v:"うけます", why:"The ます-form can’t go before a noun like つもり. Use the dictionary form: [受]{う}けるつもり."}
           ],
-          why:"Dictionary form + つもりです states a firm personal plan: [受]{う}けるつもりです.",
+          why:"The dictionary form + つもりです states a firm personal plan: [受]{う}けるつもりです.",
           accept:["受ける"],
           hint2:"つもり is a noun, so the verb before it is in the dictionary form.",
           book:"Write the verb in hiragana: 「来年、日本語の試験を___つもりです。」 (受ける, うける, take an exam)"
@@ -1379,11 +1379,11 @@ ICA.addUnit({
             {
               t:"電車は三時に[着]{つ}く[予定]{よてい}です。",
               ok:true,
-              why:"[予定]{よてい} is for schedules and arrangements, and a train has a schedule, not a will of its own."
+              why:"[予定]{よてい} is for schedules and arrangements. A train has a schedule, but it can’t want or decide anything."
             },
             {t:"電車は三時に[着]{つ}くつもりです。", why:"つもり is a person’s intention. A train can’t intend anything, so this sounds like a joke."},
-            {t:"電車は三時に[着]{つ}こうと[思]{おも}っています。", why:"～ようと[思]{おも}う is also a person’s intention. For a schedule, use [予定]{よてい}."},
-            {t:"電車は三時に[着]{つ}きたいです。", why:"～たい is a wish, and only people have wishes. Use [予定]{よてい}."}
+            {t:"電車は三時に[着]{つ}こうと[思]{おも}っています。", why:"～ようと[思]{おも}う is also for a person’s intention. For a schedule, use [予定]{よてい}."},
+            {t:"電車は三時に[着]{つ}きたいです。", why:"～たい is for a wish, and only people have wishes. Use [予定]{よてい}."}
           ]
         },
         {
@@ -1396,16 +1396,16 @@ ICA.addUnit({
             {
               t:"She intends to go back to her country.",
               ok:true,
-              why:"You heard: [夏休]{なつやす}みは[国]{くに}へ[帰]{かえ}るつもりです。 Dictionary form + つもりです: a firm personal plan."
+              why:"The speaker said: [夏休]{なつやす}みは[国]{くに}へ[帰]{かえ}るつもりです。 Dictionary form + つもりです is for a firm personal plan."
             },
             {
               t:"She wants to go back to her country, but she can’t.",
-              why:"That would need [帰]{かえ}りたい and [帰]{かえ}れません. You heard [帰]{かえ}るつもりです, a plan."
+              why:"For this, she’d need [帰]{かえ}りたい and [帰]{かえ}れません. You heard [帰]{かえ}るつもりです, a plan."
             },
-            {t:"She went back to her country.", why:"That would be the past, [帰]{かえ}りました. You heard つもりです, a plan for the future."},
+            {t:"She went back to her country.", why:"“She went back” would be the past, [帰]{かえ}りました. You heard つもりです, a plan for the future."},
             {
               t:"Her flight home has been booked by her company.",
-              why:"You heard つもり, her own intention. Nothing in the sentence says who booked a flight."
+              why:"You heard つもり, her own intention. She doesn’t say who booked a flight."
             }
           ],
           book:"In the app you hear: 夏休みは国へ帰るつもりです。(なつやすみはくにへかえるつもりです。) What does the speaker say?"
@@ -1632,10 +1632,10 @@ ICA.addUnit({
           q:"A notice on a hot-water dispenser. Type the particle in hiragana: 「このボタンを[押]{お}す___、お[湯]{ゆ}が出ます。」 (“When you press this button, hot water comes out.”)",
           answer:"と",
           wrongs:[
-            {v:"なら", why:"なら takes something as given and adds advice or an opinion. For a result that follows automatically every time, use と."},
-            {v:"ば", why:"ば doesn’t follow the dictionary form; the verb changes: [押]{お}せば. After [押]{お}す, the particle is と."}
+            {v:"なら", why:"なら takes something as given and adds advice or an opinion. When the result follows automatically every time, use と."},
+            {v:"ば", why:"ば doesn’t follow the dictionary form, because the verb itself has to change: [押]{お}せば. After [押]{お}す, the particle is と."}
           ],
-          why:"Dictionary form + と: whenever A happens, B follows automatically. Machines and instructions are typical uses.",
+          why:"With the dictionary form + と, B follows automatically whenever A happens. You’ll often see it on machines and in instructions.",
           accept:["と"],
           book:"Write the particle: 「このボタンを押す___、お湯が出ます。」 (When you press this button, hot water comes out.)"
         },
@@ -1649,14 +1649,14 @@ ICA.addUnit({
             {
               t:"When you press this button, the door opens.",
               ok:true,
-              why:"You heard: このボタンを[押]{お}すと、ドアが[開]{あ}きます。 と: the result follows automatically, every time."
+              why:"The speaker said: このボタンを[押]{お}すと、ドアが[開]{あ}きます。 と tells you that the result follows automatically, every time."
             },
             {
               t:"Please press this button to open the door.",
-              why:"That would need a request, ～てください, and a request can’t follow と. You heard a fact about what happens."
+              why:"A request would need ～てください, and a request can’t follow と. You heard a fact about what happens."
             },
-            {t:"When I pressed this button, the door opened.", why:"The sentence ends in the non-past, [開]{あ}きます: it describes what always happens."},
-            {t:"If the door opens, press this button.", why:"The order is the other way round: pressing comes first, then the door opens."}
+            {t:"When I pressed this button, the door opened.", why:"The sentence ends in the non-past, [開]{あ}きます, so it describes what always happens."},
+            {t:"If the door opens, press this button.", why:"You have the order the wrong way round. You press the button first, and then the door opens."}
           ],
           book:"In the app you hear: このボタンを押すと、ドアが開きます。(このボタンをおすと、ドアがあきます。) What does the speaker say?"
         },
@@ -1666,9 +1666,9 @@ ICA.addUnit({
           type:"mcq",
           q:"What is the ば-form of 行く (go)?",
           options:[
-            {t:"行けば", ok:true, why:"Godan: く moves to the え row (け) and ば is added."},
-            {t:"行ければ", why:"This is a real form, but of the potential 行ける: “if (you) can go”. The plain ば-form is 行けば."},
-            {t:"行くば", why:"ば doesn’t attach to the dictionary form. The last kana moves to the え row first: 行けば."},
+            {t:"行けば", ok:true, why:"行く is godan, so く moves to the え row (け) and you add ば."},
+            {t:"行ければ", why:"行ければ is a real form, but it comes from the potential 行ける: “if (you) can go”. The plain ば-form is 行けば."},
+            {t:"行くば", why:"You can’t add ば to the dictionary form. The last kana moves to the え row first: 行けば."},
             {t:"行ったば", why:"ば doesn’t follow the past. You may be thinking of たら: 行ったら."}
           ]
         },
@@ -1679,10 +1679,10 @@ ICA.addUnit({
           q:"Rodrigo would like to go to the gym more, but it is far away. Type the ば-form of [近]{ちか}い (near) in hiragana: 「ジムがもっと___、[毎日]{まいにち}行くんですが。」 (“If the gym were closer, I’d go every day.”)",
           answer:"ちかければ",
           wrongs:[
-            {v:"ちかいば", why:"ば doesn’t attach to the dictionary form. For い-adjectives, い → ければ: [近]{ちか}ければ."},
-            {v:"ちかかったら", why:"That is the たら form. It is also natural here, but this item practices ば: い → ければ."}
+            {v:"ちかいば", why:"You can’t add ば to the dictionary form. With い-adjectives, い becomes ければ: [近]{ちか}ければ."},
+            {v:"ちかかったら", why:"ちかかったら is the たら form. It’s natural here too, but this question practices ば, so い becomes ければ."}
           ],
-          why:"い-adjective: drop い, add ければ: [近]{ちか}い → [近]{ちか}ければ. ば puts the spotlight on the condition that is missing.",
+          why:"For an い-adjective, drop い and add ければ: [近]{ちか}い → [近]{ちか}ければ. With ば, you stress the condition that’s missing.",
           accept:["近ければ"],
           hint2:"Drop the final い, then add ければ.",
           book:"Write the ば-form of 近い (ちかい, near) in hiragana: 「ジムがもっと___、毎日行くんですが。」"
@@ -1695,12 +1695,12 @@ ICA.addUnit({
           answer:"くれば",
           hint2:"[来]{く}る keeps く in the ば-form.",
           wrongs:[
-            {v:"きれば", why:"The ば-form of [来]{く}る keeps the reading く: [来]{く}れば."},
-            {v:"これば", why:"こ is the reading in [来]{こ}ない and [来]{こ}られる. In the ば-form it is く: [来]{く}れば."},
-            {v:"くるば", why:"ば doesn’t attach to the dictionary form. る → れば: [来]{く}れば."},
-            {v:"きたら", why:"きたら is the たら-form, which you will meet in Lesson 6. Here you need the ば-form: る → れば, and 来る keeps く: [来]{く}れば."}
+            {v:"きれば", why:"In the ば-form, [来]{く}る keeps the reading く: [来]{く}れば."},
+            {v:"これば", why:"The kanji is read こ in [来]{こ}ない and [来]{こ}られる. In the ば-form, it’s く: [来]{く}れば."},
+            {v:"くるば", why:"You can’t add ば to the dictionary form. る becomes れ first: [来]{く}れば."},
+            {v:"きたら", why:"きたら is the たら-form, which you’ll meet in Lesson 6. Here you need the ば-form: る → れば, and 来る keeps く: [来]{く}れば."}
           ],
-          why:"[来]{く}る → [来]{く}れば, read くれば.",
+          why:"[来]{く}る becomes [来]{く}れば, and it’s read くれば.",
           book:"Write the ば-form of 来る (くる, come) in hiragana: 「明日早く___、会えますよ。」"
         },
         {
@@ -1714,9 +1714,9 @@ ICA.addUnit({
           wrongs:[
             {v:"いそいだら", why:"Listen again: the speaker uses ば, not たら: いそげば."},
             {v:"いそぐと", why:"Listen again: the speaker says いそげば, with げ from the え row."},
-            {v:"いそげる", why:"That is the potential. You heard いそげば, with ば."}
+            {v:"いそげる", why:"いそげる is the potential. You heard いそげば, with ば."}
           ],
-          why:"You heard: [急]{いそ}げば、[間]{ま}に[合]{あ}います。 “If you hurry, you’ll make it.” Godan: ぐ → げ + ば.",
+          why:"The speaker said: [急]{いそ}げば、[間]{ま}に[合]{あ}います。 “If you hurry, you’ll make it.” The verb is godan, so ぐ becomes げ and you add ば.",
           book:"In the app you hear: 急げば、間に合います。 Write the ば-form at the start in hiragana."
         },
         {
@@ -1727,14 +1727,14 @@ ICA.addUnit({
           buckets:["Natural", "Not natural"],
           items:[
             {t:"[時間]{じかん}があれば、[来]{き}てください。", b:0, why:"The condition, [時間]{じかん}がある, is a state, so a request after ば is fine."},
-            {t:"[分]{わ}からなければ、[聞]{き}いてください。", b:0, why:"A ない-form is a state too, so a request can follow."},
-            {t:"このボタンを[押]{お}すと、[切符]{きっぷ}が[出]{で}ます。", b:0, why:"A machine’s automatic result: a typical use of と."},
-            {t:"[安]{やす}ければ、[買]{か}います。", b:0, why:"The condition is an adjective (a state), so a plan can follow ば."},
-            {t:"[駅]{えき}に[着]{つ}くと、[電話]{でんわ}してください。", b:1, why:"No requests after と."},
+            {t:"[分]{わ}からなければ、[聞]{き}いてください。", b:0, why:"A ない-form counts as a state too, so a request can follow."},
+            {t:"このボタンを[押]{お}すと、[切符]{きっぷ}が[出]{で}ます。", b:0, why:"The machine gives you the ticket automatically. This is a typical use of と."},
+            {t:"[安]{やす}ければ、[買]{か}います。", b:0, why:"The condition is an adjective, so it’s a state. A plan can follow ば here."},
+            {t:"[駅]{えき}に[着]{つ}くと、[電話]{でんわ}してください。", b:1, why:"[電話]{でんわ}してください is a request, and you can’t use a request after と."},
             {
               t:"[駅]{えき}に[着]{つ}けば、[電話]{でんわ}してください。",
               b:1,
-              why:"Arriving is an action, and the same person then calls. Most speakers find a request after this ば unnatural; the next lesson gives the natural form, [着]{つ}いたら."
+              why:"Arriving is an action, and the same person then calls. Most speakers find a request after this ば unnatural. The next lesson gives the natural form, [着]{つ}いたら."
             }
           ]
         }
@@ -1927,11 +1927,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each word with its たら form, written in hiragana.",
           pairs:[
-            ["書く (write)", "かいたら", "Past 書いた + ら."],
-            ["[来]{く}る (come)", "きたら", "Past [来]{き}た (read きた) + ら."],
-            ["する (do)", "したら", "Past した + ら."],
-            ["高い (expensive)", "たかかったら", "Past 高かった + ら."],
-            ["いい (good)", "よかったら", "いい changes to よ: よかった + ら."]
+            ["書く (write)", "かいたら", "Take the past form 書いた and add ら."],
+            ["[来]{く}る (come)", "きたら", "The past of [来]{く}る is [来]{き}た (read きた). Add ら to it."],
+            ["する (do)", "したら", "The past of する is した, and you add ら."],
+            ["高い (expensive)", "たかかったら", "The past of 高い is 高かった, and you add ら."],
+            ["いい (good)", "よかったら", "いい changes to よ, so the past is よかった. Then you add ら."]
           ]
         },
         {
@@ -1944,17 +1944,17 @@ ICA.addUnit({
             {
               t:"When the speaker got home, a package had arrived.",
               ok:true,
-              why:"You heard: [家]{いえ}に[帰]{かえ}ったら、[荷物]{にもつ}が[届]{とど}いていました。 たら + a past ending: “when I did X, I found Y”."
+              why:"The speaker said: [家]{いえ}に[帰]{かえ}ったら、[荷物]{にもつ}が[届]{とど}いていました。 たら + a past ending means “when I did X, I found Y”."
             },
             {
               t:"The speaker will check for a package once she gets home.",
-              why:"The sentence ends in the past, [届]{とど}いていました: it reports what she found."
+              why:"The sentence ends in the past, [届]{とど}いていました, so she’s telling you what she found."
             },
             {
               t:"If a package arrives, the speaker will go home.",
-              why:"The order is the other way round: she got home first, then found the package."
+              why:"You have the order the wrong way round. She got home first and then found the package."
             },
-            {t:"The speaker sent a package before going home.", why:"[届]{とど}く means “arrive, be delivered”. The package came to her home."}
+            {t:"The speaker sent a package before going home.", why:"[届]{とど}く means “arrive, be delivered”, so the package came to her home."}
           ],
           book:"In the app you hear: 家に帰ったら、荷物が届いていました。(いえにかえったら、にもつがとどいていました。) What happened?"
         },
@@ -1966,11 +1966,11 @@ ICA.addUnit({
           answer:"なったら",
           hint2:"Plain past なった + ら.",
           wrongs:[
-            {v:"なると", why:"An invitation (～ましょう) can’t follow と. Use たら: なったら."},
-            {v:"なれば", why:"なる is an action here, and an invitation follows. With たら it is natural: なったら."},
-            {v:"なるなら", why:"なら would mean “if it is the case that it gets to ten”. Ten o’clock will surely come, so たら (once) fits."}
+            {v:"なると", why:"[出]{で}かけましょう is an invitation, and an invitation can’t follow と. Use たら: なったら."},
+            {v:"なれば", why:"なる is an action here, and an invitation follows it. With たら, the sentence is natural: なったら."},
+            {v:"なるなら", why:"なら would mean “if it is the case that it gets to ten”. Ten o’clock will surely come, so you need たら (once)."}
           ],
-          why:"たら for “once”: ten o’clock will surely come, and an invitation can follow たら. なる → なった → なったら.",
+          why:"Ten o’clock will surely come, so たら means “once” here, and an invitation can follow it. なる → なった → なったら.",
           book:"Write the たら form of なる in hiragana: 「十時に___、出かけましょう。」"
         },
         {
@@ -1980,14 +1980,14 @@ ICA.addUnit({
           q:"You want to tell a friend: “Call me once you’ve arrived at the station.” Which ending fits [駅]{えき}に___、電話してね。?",
           options:[
             {t:"[着]{つ}いたら", ok:true, why:"たら means “once X has happened”, and a request can follow it."},
-            {t:"[着]{つ}くと", why:"と can’t be followed by a request such as 電話してね."},
+            {t:"[着]{つ}くと", why:"電話してね is a request, and a request can’t follow と."},
             {
               t:"[着]{つ}けば",
-              why:"[着]{つ}く is an action, and your friend would both arrive and call. Most speakers find a request after an action + ば unnatural when the same person does both. Use たら."
+              why:"[着]{つ}く is an action, and your friend would both arrive and call. When the same person does both, most speakers find a request after ば unnatural. Use たら."
             },
             {
               t:"[着]{つ}くなら",
-              why:"なら lets the result come first, so this suggests calling before arriving: “if you’re going to arrive…”. That isn’t what you mean."
+              why:"なら lets the result come first, so you’d be suggesting a call before arriving: “if you’re going to arrive…”. That isn’t what you mean."
             }
           ]
         },
@@ -2002,7 +2002,7 @@ ICA.addUnit({
             {v:"よければ", why:"よければ is a slightly more formal version of the same phrase, but you heard よかったら."},
             {v:"いいかったら", why:"いい changes to よ: よかったら."}
           ],
-          why:"You heard: よかったら、[一緒]{いっしょ}に[行]{い}きませんか。 “Would you like to come with us?” よかったら makes an invitation gentle.",
+          why:"The speaker said: よかったら、[一緒]{いっしょ}に[行]{い}きませんか。 “Would you like to come with us?” よかったら makes an invitation gentle.",
           book:"In the app you hear: よかったら、一緒に行きませんか。 Write the set phrase at the start in hiragana."
         },
         {
@@ -2014,11 +2014,11 @@ ICA.addUnit({
             {
               t:"[大阪]{おおさか}へ行くなら、[新幹線]{しんかんせん}が[便利]{べんり}ですよ。",
               ok:true,
-              why:"なら takes up what your colleague just said and gives advice about it. The advice (how to travel) applies before the trip."
+              why:"なら takes up what your colleague just said, so you can give advice about it. The advice (how to travel) applies before the trip."
             },
             {
               t:"[大阪]{おおさか}へ行ったら、[新幹線]{しんかんせん}が[便利]{べんり}ですよ。",
-              why:"たら means “once you are in Osaka”, which doesn’t fit advice about how to get there."
+              why:"たら means “once you are in Osaka”. This doesn’t fit advice about how to get there."
             },
             {
               t:"[大阪]{おおさか}へ行くと、[新幹線]{しんかんせん}が[便利]{べんり}ですよ。",
@@ -2026,7 +2026,7 @@ ICA.addUnit({
             },
             {
               t:"[大阪]{おおさか}へ行けば、[新幹線]{しんかんせん}が[便利]{べんり}ですよ。",
-              why:"ば makes going to Osaka a condition for the train being convenient, which sounds odd. To respond to what someone said, use なら."
+              why:"ば makes going to Osaka a condition for the train being convenient, and that sounds odd. To respond to what someone said, use なら."
             }
           ]
         },
@@ -2040,11 +2040,11 @@ ICA.addUnit({
             {v:"と", why:"お[茶]{ちゃ}と would mean “tea and…” or “with tea”. To take up the topic Rodrigo raised, use なら."},
             {
               v:"たら",
-              why:"A noun can’t take たら directly (that would be お[茶]{ちゃ}だったら). The usual way to take up a topic someone has raised is noun + なら."
+              why:"You can’t add たら directly to a noun (that would be お[茶]{ちゃ}だったら). The usual way to take up a topic someone has raised is noun + なら."
             },
-            {v:"だなら", why:"Nouns take なら directly, with no だ: お[茶]{ちゃ}なら."}
+            {v:"だなら", why:"With a noun, you add なら directly, without だ: お[茶]{ちゃ}なら."}
           ],
-          why:"Noun + なら takes up what the other person mentioned (“if it’s tea you’re after”) and gives a recommendation, like ラーメンなら in the lesson. お[茶]{ちゃ}だったら also works.",
+          why:"Noun + なら takes up what the other person mentioned (“if it’s tea you’re after”), and then you give a recommendation, like ラーメンなら in the lesson. お[茶]{ちゃ}だったら also works.",
           accept:["なら", "だったら"],
           book:"Write the missing word in hiragana: 「お茶___、つばめ通りのお店がいいですよ。」 (If it’s tea you’re after, the store on Tsubame Street is good.)"
         },
@@ -2059,10 +2059,10 @@ ICA.addUnit({
               ok:true,
               why:"With なら, the result (buying the guidebook) can happen before the condition (the trip)."
             },
-            {t:"[旅行]{りょこう}に[行]{い}ったら、ガイドブックを[買]{か}います。", why:"With たら, the trip comes first: she would buy the guidebook once she is traveling."},
+            {t:"[旅行]{りょこう}に[行]{い}ったら、ガイドブックを[買]{か}います。", why:"With たら, the trip comes first. Cheska would buy the guidebook once she is traveling."},
             {
               t:"[旅行]{りょこう}に[行]{い}くと、ガイドブックを[買]{か}います。",
-              why:"With と this can only be a habit (“whenever I travel, I buy a guidebook”), with the buying after setting off. と can’t state a one-time plan. It also doesn’t put the buying first."
+              why:"With と, this can only be a habit (“whenever I travel, I buy a guidebook”), and she’d buy it after setting off. You can’t use と for a one-time plan, and it doesn’t put the buying first."
             },
             {
               t:"[旅行]{りょこう}に[行]{い}けば、ガイドブックを[買]{か}います。",
@@ -2245,10 +2245,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Choose **all** the endings that sound natural: 「[春]{はる}に___、[桜]{さくら}が[咲]{さ}きます。」 (When spring comes, the cherry trees bloom.)",
           options:[
-            {t:"なると", ok:true, why:"Natural. と is made for things that happen every time, like the seasons."},
-            {t:"なれば", ok:true, why:"Natural. ば also works for general truths."},
-            {t:"なったら", ok:true, why:"Natural. たら works too: once spring has come, the trees bloom."},
-            {t:"なるなら", why:"なら takes up a topic or someone’s words (“if it’s the case that spring comes”). That doesn’t fit a law of nature."}
+            {t:"なると", ok:true, why:"と is made for things that happen every time, like the seasons, so なると is natural."},
+            {t:"なれば", ok:true, why:"ば also works for general truths, so なれば is natural."},
+            {t:"なったら", ok:true, why:"たら works too. なったら means that once spring has come, the trees bloom."},
+            {t:"なるなら", why:"なら takes up a topic or someone’s words (“if it’s the case that spring comes”). It doesn’t fit something that nature does every year."}
           ]
         },
         {
@@ -2258,14 +2258,14 @@ ICA.addUnit({
           q:"Sort these sentences: natural or not natural?",
           buckets:["Natural", "Not natural"],
           items:[
-            {t:"[駅]{えき}に[着]{つ}いたら、[電話]{でんわ}してください。", b:0, why:"たら can be followed by a request."},
-            {t:"[駅]{えき}に[着]{つ}くと、電話してください。", b:1, why:"No requests after と. Use [着]{つ}いたら."},
+            {t:"[駅]{えき}に[着]{つ}いたら、[電話]{でんわ}してください。", b:0, why:"A request can follow たら, so this is natural."},
+            {t:"[駅]{えき}に[着]{つ}くと、電話してください。", b:1, why:"電話してください is a request, and you can’t use a request after と. Use [着]{つ}いたら."},
             {t:"時間があれば、[手伝]{てつだ}ってください。", b:0, why:"The condition 時間がある is a state, so a request after ば is fine."},
-            {t:"[学生]{がくせい}なら、[半額]{はんがく}です。", b:0, why:"A noun takes なら directly: “If you are a student, it’s half price.”"},
-            {t:"学生だなら、[半額]{はんがく}です。", b:1, why:"The form is wrong: nouns take なら without だ."},
-            {t:"このボタンを[押]{お}すと、ドアが[開]{あ}きます。", b:0, why:"A machine’s automatic result: a typical use of と."},
-            {t:"ドアを[開]{あ}けたと、[猫]{ねこ}がいました。", b:1, why:"と follows the non-past even in a story: ドアを[開]{あ}けると (or [開]{あ}けたら)、[猫]{ねこ}がいました."},
-            {t:"[十時]{じゅうじ}になったら、[出]{で}かけましょう。", b:0, why:"たら for “once”: ten o’clock will surely come, and an invitation can follow."}
+            {t:"[学生]{がくせい}なら、[半額]{はんがく}です。", b:0, why:"You can add なら directly to a noun: “If you are a student, it’s half price.”"},
+            {t:"学生だなら、[半額]{はんがく}です。", b:1, why:"Nouns take なら without だ, so this form is wrong."},
+            {t:"このボタンを[押]{お}すと、ドアが[開]{あ}きます。", b:0, why:"The door opens automatically when you press the button. This is a typical use of と."},
+            {t:"ドアを[開]{あ}けたと、[猫]{ねこ}がいました。", b:1, why:"Even in a story, と follows the non-past: ドアを[開]{あ}けると (or [開]{あ}けたら)、[猫]{ねこ}がいました."},
+            {t:"[十時]{じゅうじ}になったら、[出]{で}かけましょう。", b:0, why:"Ten o’clock will surely come, so たら means “once” here, and an invitation can follow it."}
           ]
         },
         {
@@ -2276,14 +2276,14 @@ ICA.addUnit({
           answer:"なら",
           hint2:"Not drinking has to come before the driving. Which form lets the result come first?",
           wrongs:[
-            {v:"と", why:"A rule like ～てはいけません can’t follow と, and と puts the driving first."},
+            {v:"と", why:"～てはいけません is a rule, and a rule can’t follow と. With と, the driving would also come first."},
             {
               v:"たら",
-              why:"After the dictionary form you can’t add たら. And [運転]{うんてん}したら would mean “after you have driven”, which puts the driving first."
+              why:"You can’t add たら to the dictionary form. And [運転]{うんてん}したら would mean “after you have driven”, so the driving would come first."
             },
-            {v:"ば", why:"ば doesn’t follow the dictionary form: the verb itself changes ([運転]{うんてん}すれば). And it doesn’t let the result come first."}
+            {v:"ば", why:"ば doesn’t follow the dictionary form, because the verb itself changes ([運転]{うんてん}すれば). It also doesn’t let the result come first."}
           ],
-          why:"なら lets the result come before the condition: don’t drink before you drive. [運転]{うんてん}するなら、お[酒]{さけ}を[飲]{の}んではいけません.",
+          why:"With なら, the result can come before the condition: you mustn’t drink before you drive. [運転]{うんてん}するなら、お[酒]{さけ}を[飲]{の}んではいけません.",
           book:"Write the missing word in hiragana: 「車を運転する___、お酒を飲んではいけません。」"
         },
         {
@@ -2294,11 +2294,11 @@ ICA.addUnit({
           answer:["たら", "ると"],
           hint2:"Step 5 of the guide: “when I did X, I found Y”.",
           wrongs:[
-            {v:"れば", why:"ば isn’t used for “when I did X, I found Y”. Use たら or と."},
-            {v:"るなら", why:"なら takes up a topic or puts the result first. It doesn’t tell what you found. Use たら or と."},
-            {v:"たと", why:"と follows the non-past, even in a story: [開]{あ}けると. Or use [開]{あ}けたら."}
+            {v:"れば", why:"You can’t use ば for “when I did X, I found Y”. Use たら or と."},
+            {v:"るなら", why:"なら takes up a topic or puts the result first. It can’t tell what you found, so use たら or と."},
+            {v:"たと", why:"Even in a story, と follows the non-past: [開]{あ}けると. You can also use [開]{あ}けたら."}
           ],
-          why:"For a past discovery, use たら or と: [開]{あ}けたら or [開]{あ}けると.",
+          why:"You’re telling what you found in the past, so use たら or と: [開]{あ}けたら or [開]{あ}けると.",
           book:"Write the ending in hiragana: 「冷蔵庫を開け___、何もありませんでした。」"
         },
         {
@@ -2309,15 +2309,15 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "ロドリゴ：[明日]{あした}、[雨]{あめ}が",
-            {t:"[降]{ふ}ったら", flag:false, why:"No mistake: たら for “if”, followed by a question."},
+            {t:"[降]{ふ}ったら", flag:false, why:"This is fine. たら means “if” here, and a question can follow it."},
             "、どうしますか。\nチェスカ：",
-            {t:"雨なら", flag:false, why:"No mistake: noun + なら, taking up what Rodrigo just mentioned."},
+            {t:"雨なら", flag:false, why:"This is fine. The speaker uses noun + なら to take up what Rodrigo just mentioned."},
             "、[家]{いえ}で[映画]{えいが}を[見]{み}ます。でも、[天気]{てんき}が",
-            {t:"いいければ", flag:true, why:"いい changes to よ: 天気がよければ. (After a state like this, a wish such as ～たいです is fine.)"},
+            {t:"いいければ", flag:true, why:"いい changes to よ, so it’s 天気がよければ. (After a state like this, a wish such as ～たいです is fine.)"},
             "、[公園]{こうえん}へ行きたいです。\nロドリゴ：いいですね。[公園]{こうえん}へ",
-            {t:"行くなら", flag:false, why:"No mistake: なら takes up Cheska’s plan, and making lunch happens before going."},
+            {t:"行くなら", flag:false, why:"This is fine. なら takes up Cheska’s plan, and making lunch happens before going."},
             "、お[弁当]{べんとう}を[作]{つく}りましょうか。\nチェスカ：ありがとう！じゃあ、[公園]{こうえん}に",
-            {t:"[着]{つ}くと", flag:true, why:"A request (～てください) can’t follow と. Use [着]{つ}いたら."},
+            {t:"[着]{つ}くと", flag:true, why:"～てください is a request, and a request can’t follow と. Use [着]{つ}いたら."},
             "、電話してください。"
           ]
         },
@@ -2328,10 +2328,10 @@ ICA.addUnit({
           say:"旅行に行くなら、カメラを買います。",
           q:"Listen. When will the speaker buy a camera?",
           options:[
-            {t:"Before the trip", ok:true, why:"You heard: [旅行]{りょこう}に[行]{い}くなら、カメラを[買]{か}います。 With なら, the result can come before the condition."},
-            {t:"During the trip", why:"That would be [旅行]{りょこう}に[行]{い}ったら: once the trip has started. You heard [行]{い}くなら."},
-            {t:"Only after coming home from the trip", why:"なら doesn’t put the buying after the trip. It lets the buying come first."},
-            {t:"Only if the trip is canceled", why:"Nothing in the sentence is about canceling. なら means “if I’m going on a trip”."}
+            {t:"Before the trip", ok:true, why:"The speaker said: [旅行]{りょこう}に[行]{い}くなら、カメラを[買]{か}います。 With なら, the result can come before the condition."},
+            {t:"During the trip", why:"“Once the trip has started” would be [旅行]{りょこう}に[行]{い}ったら. You heard [行]{い}くなら."},
+            {t:"Only after coming home from the trip", why:"With なら, the buying can come first. It doesn’t put the buying after the trip."},
+            {t:"Only if the trip is canceled", why:"The speaker doesn’t mention canceling. なら means “if I’m going on a trip”."}
           ],
           book:"In the app you hear: 旅行に行くなら、カメラを買います。(りょこうにいくなら、カメラをかいます。) When will the speaker buy a camera?"
         },
@@ -2344,10 +2344,10 @@ ICA.addUnit({
           answer:"あけたら",
           accept:["開けたら"],
           wrongs:[
-            {v:"あけると", why:"That would also be natural, but listen again: the speaker says あけたら."},
-            {v:"あければ", why:"ば isn’t used for “when I did X, I found Y”. You heard あけたら."}
+            {v:"あけると", why:"あけると would also be natural, but listen again: the speaker says あけたら."},
+            {v:"あければ", why:"You can’t use ば for “when I did X, I found Y”. You heard あけたら."}
           ],
-          why:"You heard: [窓]{まど}を[開]{あ}けたら、[雪]{ゆき}が[降]{ふ}っていました。 “When I opened the window, it was snowing.”",
+          why:"The speaker said: [窓]{まど}を[開]{あ}けたら、[雪]{ゆき}が[降]{ふ}っていました。 “When I opened the window, it was snowing.”",
           book:"In the app you hear: 窓を開けたら、雪が降っていました。 Write the verb form before the comma in hiragana."
         }
       ],
@@ -2548,9 +2548,9 @@ ICA.addUnit({
           answer:"あげました",
           wrongs:[
             {v:"くれました", why:"くれる is only for giving toward the speaker or the speaker’s side. Here one person gives to another, so あげました."},
-            {v:"もらいました", why:"With もらう the receiver is the subject: そうたくんはトビーさんにマンガをもらいました."}
+            {v:"もらいました", why:"With もらう, the receiver is the subject: そうたくんはトビーさんにマンガをもらいました."}
           ],
-          why:"Giving between two other people uses あげる, with the receiver marked に: トビーさんはそうたくんにマンガをあげました.",
+          why:"When one person gives something to another, use あげる and mark the receiver with に: トビーさんはそうたくんにマンガをあげました.",
           accept:["あげました"],
           book:"Write the verb in hiragana, polite past: 「トビーさんはそうたくんにマンガを___。」"
         },
@@ -2561,14 +2561,14 @@ ICA.addUnit({
           q:"Toby wants to say “My older sister gave me a scarf.” Which sentence is right?",
           options:[
             {t:"[姉]{あね}がマフラーをくれました。", ok:true, why:"The scarf came to Toby, so the verb is くれる, and the giver is marked with が."},
-            {t:"[姉]{あね}がマフラーをあげました。", why:"あげる is for giving away from you or between others. Something that comes to you takes くれる."},
+            {t:"[姉]{あね}がマフラーをあげました。", why:"あげる is for giving away from you or between other people. When something comes to you, use くれる."},
             {
               t:"[姉]{あね}がマフラーをもらいました。",
-              why:"With もらう the subject is the receiver, so this says his sister received a scarf. For “I got it from my sister”, say [姉]{あね}にマフラーをもらいました."
+              why:"With もらう, the subject is the receiver, so this says his sister received a scarf. For “I got it from my sister”, say [姉]{あね}にマフラーをもらいました."
             },
             {
               t:"[姉]{あね}がマフラーをやりました。",
-              why:"やる is “give” to animals, plants or younger people, from your side. It can’t describe a gift coming to you."
+              why:"やる means “give” to animals, plants or younger people, from your side. You can’t use it for a gift that comes to you."
             }
           ]
         },
@@ -2579,10 +2579,10 @@ ICA.addUnit({
           say:"父が時計をくれました。",
           q:"Listen. Who received the watch?",
           options:[
-            {t:"The speaker", ok:true, why:"You heard: [父]{ちち}が[時計]{とけい}をくれました。 くれる means the gift came to the speaker."},
-            {t:"The speaker’s father", why:"The father is the giver, marked with が. くれる tells you it came to the speaker."},
-            {t:"Someone outside the family", why:"くれる is only for gifts coming to the speaker or the speaker’s side."},
-            {t:"Nobody: the father bought it for himself", why:"くれました means he gave it, and it came to the speaker."}
+            {t:"The speaker", ok:true, why:"The speaker said: [父]{ちち}が[時計]{とけい}をくれました。 くれる means the gift came to the speaker."},
+            {t:"The speaker’s father", why:"The father is marked with が, so he is the giver. くれる tells you that the watch came to the speaker."},
+            {t:"Someone outside the family", why:"くれる is only for gifts that come to the speaker or the speaker’s side."},
+            {t:"Nobody: the father bought it for himself", why:"くれました means that he gave the watch away, and it came to the speaker."}
           ],
           book:"In the app you hear: 父が時計をくれました。(ちちがとけいをくれました。) Who received the watch?"
         },
@@ -2592,10 +2592,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the pieces in order: “My friend gave me a birthday present.”",
           items:[
-            {t:"[友達]{ともだち}が", why:"The giver comes first, marked with が."},
-            {t:"[誕生日]{たんじょうび}の", why:"[誕生日]{たんじょうび}の describes the present, so it comes just before it."},
-            {t:"プレゼントを", why:"The thing given, marked with を."},
-            {t:"くれました", why:"The verb comes last. くれる: the present came to you."}
+            {t:"[友達]{ともだち}が", why:"Your friend is the giver, so [友達]{ともだち} comes first and takes が."},
+            {t:"[誕生日]{たんじょうび}の", why:"[誕生日]{たんじょうび}の describes the present, so it goes just before プレゼント."},
+            {t:"プレゼントを", why:"You mark the thing that is given with を."},
+            {t:"くれました", why:"The verb comes last. You use くれる because the present came to you."}
           ]
         },
         {
@@ -2605,13 +2605,13 @@ ICA.addUnit({
           q:"Sort these sentences: natural, or wrong direction?",
           buckets:["Natural", "Wrong direction"],
           items:[
-            {t:"[友達]{ともだち}が[私]{わたし}に本をくれました。", b:0, why:"The book came to me: くれる."},
-            {t:"[友達]{ともだち}が[私]{わたし}に本をあげました。", b:1, why:"あげる can’t describe something coming to me. Use くれました."},
-            {t:"[私]{わたし}は[友達]{ともだち}に本をあげました。", b:0, why:"I gave it away: あげる."},
-            {t:"[私]{わたし}は[友達]{ともだち}に本をくれました。", b:1, why:"くれる is for things coming to me or my side. When I give, use あげました."},
-            {t:"[私]{わたし}は[友達]{ともだち}から本をもらいました。", b:0, why:"I received it: もらう, with the giver marked by から."},
-            {t:"まりやさんはふみこさんに[花]{はな}をあげました。", b:0, why:"Between two other people: あげる."},
-            {t:"先生が[弟]{おとうと}に[辞書]{じしょ}をくれました。", b:0, why:"My brother is on my side, so the gift coming to him takes くれる."}
+            {t:"[友達]{ともだち}が[私]{わたし}に本をくれました。", b:0, why:"The book came to me, so くれる is right."},
+            {t:"[友達]{ともだち}が[私]{わたし}に本をあげました。", b:1, why:"The book comes to me here, and あげる can’t describe that. Use くれました."},
+            {t:"[私]{わたし}は[友達]{ともだち}に本をあげました。", b:0, why:"I gave the book away, so あげる is right."},
+            {t:"[私]{わたし}は[友達]{ともだち}に本をくれました。", b:1, why:"くれる is for things that come to me or my side. Here I’m the one who gives, so use あげました."},
+            {t:"[私]{わたし}は[友達]{ともだち}から本をもらいました。", b:0, why:"I received the book, so I use もらう and mark the giver with から."},
+            {t:"まりやさんはふみこさんに[花]{はな}をあげました。", b:0, why:"One person gives something to another, and neither of them is me or on my side, so あげる is right."},
+            {t:"先生が[弟]{おとうと}に[辞書]{じしょ}をくれました。", b:0, why:"My brother is on my side, so a gift that comes to him takes くれる."}
           ]
         },
         {
@@ -2622,8 +2622,8 @@ ICA.addUnit({
           answer:"もらいました",
           hint2:"The receiver ([私]{わたし}) is the subject, and the giver takes から.",
           wrongs:[
-            {v:"くれました", why:"With くれる the giver is the subject: [友達]{ともだち}が[花]{はな}をくれました. Here [私]{わたし}は is the subject, so もらいました."},
-            {v:"あげました", why:"あげる would mean you gave the flowers. から marks where they came from, so もらいました."}
+            {v:"くれました", why:"With くれる, the giver is the subject: [友達]{ともだち}が[花]{はな}をくれました. Here [私]{わたし}は is the subject, so you need もらいました."},
+            {v:"あげました", why:"あげる would mean you gave the flowers. から marks where they came from, so you need もらいました."}
           ],
           why:"With もらう, the receiver is the subject and the giver takes に or から: [友達]{ともだち}から[花]{はな}をもらいました.",
           book:"Write the verb in hiragana: 「私は友達から花を___。」 (I got flowers from my friend.)"
@@ -2639,7 +2639,7 @@ ICA.addUnit({
             {v:"くれました", why:"Listen again: the speaker says あげました. The speaker is the giver, so it can’t be くれる."},
             {v:"もらいました", why:"Listen again: the speaker says あげました, “gave”."}
           ],
-          why:"You heard: [私]{わたし}は[弟]{おとうと}に[本]{ほん}をあげました。 “I gave my little brother a book.” The gift goes away from the speaker, so あげる.",
+          why:"The speaker said: [私]{わたし}は[弟]{おとうと}に[本]{ほん}をあげました。 “I gave my little brother a book.” The gift goes away from the speaker, so it’s あげる.",
           book:"In the app you hear: 私は弟に本をあげました。 Write the verb at the end in hiragana."
         }
       ],
@@ -2857,9 +2857,9 @@ ICA.addUnit({
           q:"Choose the particle: [私]{わたし}はまりやさん___[写真]{しゃしん}をとってもらいました。 (I had Mariya take my photo.)",
           options:[
             {t:"に", ok:true, why:"With ～てもらう, the person who does the favor is marked with に."},
-            {t:"が", why:"が would make Mariya the subject, but the subject of もらう is the receiver of the favor, [私]{わたし}."},
-            {t:"を", why:"を already marks the thing ([写真]{しゃしん}). The helper takes に."},
-            {t:"で", why:"で marks places and means, not the person who helps you."}
+            {t:"が", why:"が would make Mariya the subject. But the subject of もらう is the person who receives the favor, [私]{わたし}."},
+            {t:"を", why:"を already marks the thing ([写真]{しゃしん}). The person who helps takes に."},
+            {t:"で", why:"で marks places and means. It can’t mark the person who helps you."}
           ]
         },
         {
@@ -2868,18 +2868,18 @@ ICA.addUnit({
           type:"mcq",
           q:"On a rainy day, your neighbor carried your heavy shopping home for you. Telling a friend later, you want to show you are grateful. Which sentence fits best?",
           options:[
-            {t:"[隣]{となり}の[人]{ひと}が[荷物]{にもつ}を[持]{も}ってくれました。", ok:true, why:"～てくれる says someone did something for you, and it shows your gratitude."},
+            {t:"[隣]{となり}の[人]{ひと}が[荷物]{にもつ}を[持]{も}ってくれました。", ok:true, why:"With ～てくれる, you say that someone did something for you, and you show that you’re grateful."},
             {
               t:"[隣]{となり}の人が[荷物]{にもつ}を[持]{も}ちました。",
-              why:"This is grammatical, but it is a plain fact: “The neighbor carried the bags.” It doesn’t show that it was a kindness to you."
+              why:"This is grammatical, but it only states a fact: “The neighbor carried the bags.” It doesn’t show that your neighbor was being kind to you."
             },
             {
               t:"[隣]{となり}の人が[荷物]{にもつ}を[持]{も}ってあげました。",
-              why:"～てあげる is for favors going away from you. This says the neighbor carried bags for somebody else."
+              why:"～てあげる is for favors that go away from you. This says the neighbor carried bags for somebody else."
             },
             {
               t:"[隣]{となり}の人が[荷物]{にもつ}を[持]{も}ってもらいました。",
-              why:"With ～てもらう the subject is the person who receives the favor, so this says the neighbor had someone carry the bags. You would need [隣]{となり}の人に[持]{も}ってもらいました."
+              why:"With ～てもらう, the subject is the person who receives the favor, so this says the neighbor had someone carry the bags. You would need [隣]{となり}の人に[持]{も}ってもらいました."
             }
           ]
         },
@@ -2890,10 +2890,10 @@ ICA.addUnit({
           q:"Rodrigo tells a colleague: “Fumiko made rice balls for me.” Type the missing verb in hiragana, polite past: 「ふみこさんがおにぎりを[作]{つく}って___。」",
           answer:"くれました",
           wrongs:[
-            {v:"あげました", why:"あげる is for giving away from you, or between other people. The favor comes to Rodrigo, so くれました."},
-            {v:"もらいました", why:"With もらう the receiver is the subject and the giver takes に: ふみこさんに[作]{つく}ってもらいました. With ふみこさんが, use くれました."}
+            {v:"あげました", why:"あげる is for giving away from you or between other people. This favor comes to Rodrigo, so use くれました."},
+            {v:"もらいました", why:"With もらう, the receiver is the subject and the giver takes に: ふみこさんに[作]{つく}ってもらいました. Here you see ふみこさんが, so use くれました."}
           ],
-          why:"～てくれる: someone does a favor for you or your side, and the giver takes が: ふみこさんが[作]{つく}ってくれました.",
+          why:"～てくれる means that someone does a favor for you or your side. The giver takes が: ふみこさんが[作]{つく}ってくれました.",
           accept:["くれました"],
           book:"Write the verb in hiragana, polite past: 「ふみこさんがおにぎりを作って___。」"
         },
@@ -2904,10 +2904,10 @@ ICA.addUnit({
           q:"Cheska asked Aoi to check her essay, and Aoi did. Cheska tells the teacher. Type the missing verb in hiragana, polite past: 「あおいさんに[作文]{さくぶん}を[見]{み}て___。」 (“I had Aoi look over my essay.”)",
           answer:"もらいました",
           wrongs:[
-            {v:"くれました", why:"With くれる the giver is the subject and takes が: あおいさんが見てくれました. With あおいさんに, the receiver is the subject, so もらいました."},
-            {v:"あげました", why:"あげる would mean Cheska did the favor for Aoi. Here Aoi did it for Cheska."}
+            {v:"くれました", why:"With くれる, the giver is the subject and takes が: あおいさんが見てくれました. With あおいさんに, the receiver is the subject, so use もらいました."},
+            {v:"あげました", why:"あげる would mean that Cheska did the favor for Aoi. Here Aoi did it for Cheska."}
           ],
-          why:"～てもらう: the receiver (Cheska, left unsaid) is the subject, and the person who does the favor takes に: あおいさんに見てもらいました.",
+          why:"With ～てもらう, the receiver (Cheska, left unsaid) is the subject, and the person who does the favor takes に: あおいさんに見てもらいました.",
           accept:["もらいました"],
           book:"Write the verb in hiragana, polite past: 「あおいさんに作文を見て___。」"
         },
@@ -2919,15 +2919,15 @@ ICA.addUnit({
           ask:"has the wrong direction",
           parts:[
             "[昨日]{きのう}は[私]{わたし}の[誕生日]{たんじょうび}でした。かいとさんがケーキを",
-            {t:"[作]{つく}ってくれました", flag:false, why:"No mistake: Kaito made it for Rodrigo, so ～てくれる."},
+            {t:"[作]{つく}ってくれました", flag:false, why:"Kaito made it for Rodrigo, so ～てくれる is right."},
             "。チェスカさんは[私]{わたし}に[花]{はな}を",
-            {t:"あげました", flag:true, why:"The flowers came to Rodrigo, so the verb is くれました."},
+            {t:"あげました", flag:true, why:"The flowers came to Rodrigo, so he needs くれました."},
             "。メキシコの[妹]{いもうと}にはかわいいカードを",
-            {t:"もらいました", flag:false, why:"No mistake: Rodrigo is the receiver, and the giver, his sister, is marked with に."},
+            {t:"もらいました", flag:false, why:"Rodrigo received something, and he marked the giver, his sister, with に. もらいました is right."},
             "。[夜]{よる}、[私]{わたし}はふみこさんにもケーキを[少]{すこ}し",
-            {t:"くれました", flag:true, why:"Rodrigo gave some cake to Fumiko-san, so the verb is あげました."},
+            {t:"くれました", flag:true, why:"Rodrigo gave some cake to Fumiko-san, so he needs あげました."},
             "。母は[電話]{でんわ}で[歌]{うた}を",
-            {t:"[歌]{うた}ってくれました", flag:false, why:"No mistake: his mother sang to him over the phone, a favor to him."},
+            {t:"[歌]{うた}ってくれました", flag:false, why:"His mother did him a favor when she sang to him over the phone, so ～てくれる is right."},
             "。"
           ]
         },
@@ -2937,10 +2937,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the pieces in order to ask a stranger, very politely: “Could you take our photo?”",
           items:[
-            {t:"[写真]{しゃしん}を", why:"The object comes first, before the verb."},
-            {t:"とって", why:"The て-form of とる (take a photo) carries the action."},
-            {t:"いただけ", why:"いただける, the potential of いただく, turns the favor into “could I receive it?”"},
-            {t:"ませんか", why:"The negative question ending makes the request soft and polite."}
+            {t:"[写真]{しゃしん}を", why:"The photo is the object, so it comes first, before the verb."},
+            {t:"とって", why:"This is the て-form of とる (take a photo), so いただく can follow it."},
+            {t:"いただけ", why:"いただける is the potential of いただく, so you’re asking “could I receive this favor?”"},
+            {t:"ませんか", why:"When you end with a negative question, the request sounds soft and polite."}
           ]
         },
         {
@@ -2953,11 +2953,11 @@ ICA.addUnit({
             {
               t:"Asking someone to take a photo for her",
               ok:true,
-              why:"You heard: [写真]{しゃしん}をとってもらえませんか。 ～てもらえませんか is a polite request: “Could you take a photo (for me)?”"
+              why:"The speaker said: [写真]{しゃしん}をとってもらえませんか。 ～てもらえませんか is a polite request: “Could you take a photo (for me)?”"
             },
-            {t:"Offering to take someone’s photo", why:"An offer would be とりましょうか. ～てもらえませんか asks for a favor."},
-            {t:"Saying she took a photo for someone", why:"That would be とってあげました. You heard a question: ～てもらえませんか."},
-            {t:"Saying she can’t take photos", why:"That would be とれません. You heard ～てもらえませんか, a request."}
+            {t:"Offering to take someone’s photo", why:"To offer, she’d say とりましょうか. With ～てもらえませんか, she asks for a favor."},
+            {t:"Saying she took a photo for someone", why:"“I took a photo for someone” would be とってあげました. You heard a question: ～てもらえませんか."},
+            {t:"Saying she can’t take photos", why:"“I can’t take photos” would be とれません. You heard ～てもらえませんか, a request."}
           ],
           book:"In the app you hear: 写真をとってもらえませんか。(しゃしんをとってもらえませんか。) What is the speaker doing?"
         },
@@ -2967,10 +2967,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Your teacher is carrying a heavy box down the hallway. How do you offer to help?",
           options:[
-            {t:"[先生]{せんせい}、[持]{も}ちましょうか。", ok:true, why:"～ましょうか is the polite, natural way to offer help."},
-            {t:"[先生]{せんせい}、[持]{も}ってあげましょうか。", why:"～てあげる stresses the favor you are doing, which can sound condescending to someone above you."},
-            {t:"[先生]{せんせい}、[持]{も}ってくれませんか。", why:"This asks the teacher to carry something for you: the opposite of an offer."},
-            {t:"[先生]{せんせい}、[持]{も}ってもらいましょうか。", why:"This means “Shall I have someone carry it?” It doesn’t offer your own help."}
+            {t:"[先生]{せんせい}、[持]{も}ちましょうか。", ok:true, why:"～ましょうか is a polite, natural way to offer help."},
+            {t:"[先生]{せんせい}、[持]{も}ってあげましょうか。", why:"～てあげる stresses the favor you’re doing. To someone above you, that can sound condescending."},
+            {t:"[先生]{せんせい}、[持]{も}ってくれませんか。", why:"You’d be asking the teacher to carry something for you, which is the opposite of an offer."},
+            {t:"[先生]{せんせい}、[持]{も}ってもらいましょうか。", why:"This means “Shall I have someone carry it?” You wouldn’t be offering your own help."}
           ]
         },
         {
@@ -2979,11 +2979,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each plain form with its polite version.",
           pairs:[
-            ["あげる", "さしあげる", "The humble version: you give to someone above you."],
-            ["くれる", "くださる", "The respectful version: someone above you gives to you."],
-            ["もらう", "いただく", "The humble version: you receive from someone above you."],
-            ["～てくれませんか", "～てくださいませんか", "くださる’s ます-form is くださいます, so the request becomes ～てくださいませんか."],
-            ["～てもらえませんか", "～ていただけませんか", "The potential of いただく is いただける: a very polite request."]
+            ["あげる", "さしあげる", "さしあげる is humble. You use it when you give something to someone above you."],
+            ["くれる", "くださる", "くださる is respectful. You use it when someone above you gives you something."],
+            ["もらう", "いただく", "いただく is humble. You use it when you receive something from someone above you."],
+            ["～てくれませんか", "～てくださいませんか", "The ます-form of くださる is くださいます, so the request becomes ～てくださいませんか."],
+            ["～てもらえませんか", "～ていただけませんか", "いただける is the potential of いただく, and it makes a very polite request."]
           ]
         },
         {
@@ -2994,11 +2994,11 @@ ICA.addUnit({
           q:"Listen. Type the verb at the end of the sentence, in hiragana.",
           answer:"くださいました",
           wrongs:[
-            {v:"くださりました", why:"くださる has an irregular ます-form: くださいます, くださいました."},
-            {v:"くれました", why:"Same direction, but listen again: the speaker uses the respectful verb くださいました."},
-            {v:"いただきました", why:"Listen again: the teacher is the subject (が), so the verb is くださいました."}
+            {v:"くださりました", why:"The ます-form of くださる is irregular: くださいます, くださいました."},
+            {v:"くれました", why:"くれました has the same direction, but listen again: the speaker uses the respectful verb くださいました."},
+            {v:"いただきました", why:"Listen again: the teacher is the subject (marked with が), so the verb is くださいました."}
           ],
-          why:"You heard: [先生]{せんせい}が[本]{ほん}をくださいました。 “The teacher gave me a book.” くださる is the respectful くれる.",
+          why:"The speaker said: [先生]{せんせい}が[本]{ほん}をくださいました。 “The teacher gave me a book.” くださる is the respectful form of くれる.",
           book:"In the app you hear: 先生が本をくださいました。 Write the verb at the end in hiragana."
         }
       ],
@@ -3243,10 +3243,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps for building “must come” from [来]{く}る in order.",
           items:[
-            {t:"Make the ない-form: [来]{こ}ない (read こない).", why:"Start from the plain negative."},
-            {t:"Drop the final い: [来]{こ}な.", why:"ない behaves like an い-adjective, so the い comes off before ければ."},
-            {t:"Add ければ: [来]{こ}なければ.", why:"This is the ば-form of ない: “if (you) don’t come”."},
-            {t:"Add なりません: [来]{こ}なければなりません.", why:"“If you don’t come, it won’t do”: you must come."}
+            {t:"Make the ない-form: [来]{こ}ない (read こない).", why:"You start from the plain negative, こない."},
+            {t:"Drop the final い: [来]{こ}な.", why:"ない works like an い-adjective, so you take off the い before you add ければ."},
+            {t:"Add ければ: [来]{こ}なければ.", why:"You now have the ば-form of ない: “if (you) don’t come”."},
+            {t:"Add なりません: [来]{こ}なければなりません.", why:"The whole form means “if you don’t come, it won’t do”, so you must come."}
           ]
         },
         {
@@ -3255,10 +3255,10 @@ ICA.addUnit({
           type:"mcq",
           q:"You have an early train tomorrow, so you have to get up at six. Which sentence says that?",
           options:[
-            {t:"[明日]{あした}は六時に[起]{お}きなければなりません。", ok:true, why:"～なければなりません: “if I don’t get up, it won’t do”, which is to say, I must."},
-            {t:"[明日]{あした}は六時に[起]{お}きなくてもいいです。", why:"～なくてもいい means “don’t have to”, the opposite of what you need."},
-            {t:"[明日]{あした}は六時に[起]{お}きてはいけません。", why:"～てはいけません is a ban: “you must not get up at six”."},
-            {t:"[明日]{あした}は六時に[起]{お}きないければなりません。", why:"The form is wrong: drop い from ない before adding ければ: [起]{お}きなければ."}
+            {t:"[明日]{あした}は六時に[起]{お}きなければなりません。", ok:true, why:"～なければなりません literally says “if I don’t get up, it won’t do”, so it means “I must”."},
+            {t:"[明日]{あした}は六時に[起]{お}きなくてもいいです。", why:"～なくてもいい means “don’t have to”. You need the opposite."},
+            {t:"[明日]{あした}は六時に[起]{お}きてはいけません。", why:"～てはいけません forbids something: “you must not get up at six”."},
+            {t:"[明日]{あした}は六時に[起]{お}きないければなりません。", why:"The form is wrong. Drop い from ない before you add ければ: [起]{お}きなければ."}
           ]
         },
         {
@@ -3268,8 +3268,8 @@ ICA.addUnit({
           q:"Type the polite “must” form in hiragana, using ～なければ: “I have to write the report by Friday.” 「[金曜日]{きんようび}までにレポートを___。」 (書く, write)",
           answer:["かかなければなりません", "かかなければいけません"],
           wrongs:[
-            {v:"かきなければなりません", why:"なければ attaches to the ない-form, not the ます stem: 書か(ない) → 書かなければ."},
-            {v:"かかなくてもいいです", why:"That means “I don’t have to write it”, the opposite."},
+            {v:"かきなければなりません", why:"なければ comes from the ない-form, not the ます stem: 書か(ない) → 書かなければ."},
+            {v:"かかなくてもいいです", why:"かかなくてもいいです means “I don’t have to write it”, which is the opposite."},
             {v:"かかなければなりませんです", why:"ません is already polite, so です doesn’t follow it."}
           ],
           why:"Start from the ない-form 書かない, change ない to なければ, and add なりません (or いけません): 書かなければなりません, literally “if I don’t write it, it won’t do”.",
@@ -3284,10 +3284,10 @@ ICA.addUnit({
           say:"明日は六時に起きなきゃ。",
           q:"Listen. What does the speaker mean?",
           options:[
-            {t:"I have to get up at six tomorrow.", ok:true, why:"You heard: [明日]{あした}は[六時]{ろくじ}に[起]{お}きなきゃ。 ～なきゃ is the casual “must”, from ～なければ."},
-            {t:"I don’t have to get up at six tomorrow.", why:"That would be [起]{お}きなくてもいい. You heard [起]{お}きなきゃ, “must”."},
-            {t:"I can’t get up at six tomorrow.", why:"That would be [起]{お}きられない. You heard [起]{お}きなきゃ."},
-            {t:"I got up at six this morning.", why:"The speaker talks about [明日]{あした}, tomorrow, and says what she must do."}
+            {t:"I have to get up at six tomorrow.", ok:true, why:"The speaker said: [明日]{あした}は[六時]{ろくじ}に[起]{お}きなきゃ。 ～なきゃ is the casual “must”, and it comes from ～なければ."},
+            {t:"I don’t have to get up at six tomorrow.", why:"“I don’t have to get up” would be [起]{お}きなくてもいい. You heard [起]{お}きなきゃ, “must”."},
+            {t:"I can’t get up at six tomorrow.", why:"“I can’t get up” would be [起]{お}きられない. You heard [起]{お}きなきゃ."},
+            {t:"I got up at six this morning.", why:"The speaker is talking about [明日]{あした}, tomorrow, and says what she must do."}
           ],
           book:"In the app you hear: 明日は六時に起きなきゃ。(あしたはろくじにおきなきゃ。) What does the speaker mean?"
         },
@@ -3300,11 +3300,11 @@ ICA.addUnit({
           accept:["寝なきゃ", "寝なくちゃ", "寝ないと"],
           hint2:"Start from the ない-form, [寝]{ね}ない.",
           wrongs:[
-            {v:"ねらなきゃ", why:"[寝]{ね}る is ichidan: the ない-form is [寝]{ね}ない, so [寝]{ね}なきゃ."},
-            {v:"ねなければなりません", why:"That is correct but formal. To a friend late at night, the casual [寝]{ね}なきゃ fits."},
-            {v:"ねなくてもいい", why:"That means “I don’t have to go to bed”, the opposite."}
+            {v:"ねらなきゃ", why:"[寝]{ね}る is ichidan. The ない-form is [寝]{ね}ない, so you get [寝]{ね}なきゃ."},
+            {v:"ねなければなりません", why:"This is correct but formal. In a late-night chat with a friend, the casual [寝]{ね}なきゃ fits better."},
+            {v:"ねなくてもいい", why:"ねなくてもいい means “I don’t have to go to bed”, which is the opposite."}
           ],
-          why:"[寝]{ね}ない → [寝]{ね}なければ → casual [寝]{ね}なきゃ (or [寝]{ね}なくちゃ, [寝]{ね}ないと).",
+          why:"[寝]{ね}ない becomes [寝]{ね}なければ, and the casual form is [寝]{ね}なきゃ (or [寝]{ね}なくちゃ, [寝]{ね}ないと).",
           book:"Write the casual “must” of 寝る (ねる, go to bed) in hiragana: 「あ、もう___。」"
         },
         {
@@ -3314,11 +3314,11 @@ ICA.addUnit({
           q:"Tomorrow is a day off. Mariya tells Toby: “You don’t have to get up early.” Type the missing part in hiragana: 「[明日]{あした}は[休]{やす}みだから、[早]{はや}く___いいよ。」 ([起]{お}きる, get up)",
           answer:["おきなくても", "おきなくて"],
           wrongs:[
-            {v:"おきても", why:"[起]{お}きてもいい means “you may get up”: permission. “Don’t have to” starts from the ない-form: [起]{お}きなくてもいい."},
-            {v:"おきらなくても", why:"[起]{お}きる is ichidan: drop る and add ない: [起]{お}きない → [起]{お}きなくても."},
-            {v:"おきなければ", why:"なければ starts “must”. “Don’t have to” is ない → なくて + もいい."}
+            {v:"おきても", why:"[起]{お}きてもいい gives permission: “you may get up”. For “don’t have to”, start from the ない-form: [起]{お}きなくてもいい."},
+            {v:"おきらなくても", why:"[起]{お}きる is ichidan, so drop る and add ない: [起]{お}きない → [起]{お}きなくても."},
+            {v:"おきなければ", why:"With なければ, you start to say “must”. For “don’t have to”, ない becomes なくて and you add もいい."}
           ],
-          why:"ない-form [起]{お}きない → なくて + もいい: [起]{お}きなくてもいいよ. In casual speech も is often dropped: [起]{お}きなくていいよ.",
+          why:"Start from the ない-form [起]{お}きない, change ない to なくて and add もいい: [起]{お}きなくてもいいよ. In casual speech, も is often dropped: [起]{お}きなくていいよ.",
           accept:["起きなくても", "起きなくて"],
           book:"Write the missing part in hiragana: 「明日は休みだから、早く___いいよ。」 (You don’t have to get up early.)"
         },
@@ -3328,10 +3328,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A: 「この[書類]{しょるい}にはんこを[押]{お}さなければなりませんか。」 (Do I have to stamp this form?) The answer is no, it isn’t necessary. B: 「いいえ、___。」",
           options:[
-            {t:"[押]{お}さなくてもいいです", ok:true, why:"The answer to “must I?” is “you don’t have to”: ～なくてもいいです."},
-            {t:"[押]{お}してはいけません", why:"This bans stamping (“you must not”). The question was only whether it is necessary."},
+            {t:"[押]{お}さなくてもいいです", ok:true, why:"When someone asks “must I?”, the answer “you don’t have to” is ～なくてもいいです."},
+            {t:"[押]{お}してはいけません", why:"This forbids stamping (“you must not”). A only asked whether it’s necessary."},
             {t:"[押]{お}さなければいけません", why:"This means “yes, you must”, which contradicts いいえ."},
-            {t:"[押]{お}さないでください", why:"This is a request not to stamp it. It doesn’t answer whether stamping is necessary."}
+            {t:"[押]{お}さないでください", why:"This asks A not to stamp the form. It doesn’t say whether a stamp is necessary."}
           ]
         },
         {
@@ -3343,10 +3343,10 @@ ICA.addUnit({
           answer:"かかなくて",
           accept:["書かなくて"],
           wrongs:[
-            {v:"かいて", why:"Listen again: the speaker says かかなくて. [書]{か}いてもいい would be permission: “you may write”."},
-            {v:"かかなければ", why:"That would start “must”. You heard かかなくて + もいいです: “don’t have to”."}
+            {v:"かいて", why:"Listen again: the speaker says かかなくて. [書]{か}いてもいい would give permission: “you may write”."},
+            {v:"かかなければ", why:"With かかなければ, the speaker would start to say “must”. You heard かかなくて + もいいです: “don’t have to”."}
           ],
-          why:"You heard: [名前]{なまえ}は[書]{か}かなくてもいいです。 “You don’t have to write your name.”",
+          why:"The speaker said: [名前]{なまえ}は[書]{か}かなくてもいいです。 “You don’t have to write your name.”",
           book:"In the app you hear: 名前は書かなくてもいいです。 Write the verb form before もいいです in hiragana."
         },
         {
@@ -3356,14 +3356,14 @@ ICA.addUnit({
           q:"Sort these sentences about a library by meaning.",
           buckets:["may", "must not", "must", "don’t have to"],
           items:[
-            {t:"ここで[勉強]{べんきょう}してもいいです。", b:0, why:"～てもいい: doing it is OK."},
-            {t:"[本]{ほん}を[三冊]{さんさつ}まで[借]{か}りてもいいです。", b:0, why:"～てもいい: you may borrow up to three books."},
-            {t:"[中]{なか}で食べてはいけません。", b:1, why:"～てはいけません: a ban."},
-            {t:"[大]{おお}きい[声]{こえ}で[話]{はな}してはいけません。", b:1, why:"～てはいけません: talking loudly is not allowed."},
-            {t:"[本]{ほん}は[二週間]{にしゅうかん}で[返]{かえ}さなければなりません。", b:2, why:"～なければなりません: an obligation."},
-            {t:"カードを[見]{み}せなくてはいけません。", b:2, why:"～なくてはいけません: “not showing it is not OK”, so you must."},
-            {t:"[予約]{よやく}しなくてもいいです。", b:3, why:"～なくてもいい: no booking needed."},
-            {t:"名前を[書]{か}かなくてもいいです。", b:3, why:"～なくてもいい: writing your name isn’t necessary."}
+            {t:"ここで[勉強]{べんきょう}してもいいです。", b:0, why:"～てもいい says that something is OK, so you may study here."},
+            {t:"[本]{ほん}を[三冊]{さんさつ}まで[借]{か}りてもいいです。", b:0, why:"With ～てもいい, the library gives permission: you may borrow up to three books."},
+            {t:"[中]{なか}で食べてはいけません。", b:1, why:"～てはいけません forbids something, so you must not eat inside."},
+            {t:"[大]{おお}きい[声]{こえ}で[話]{はな}してはいけません。", b:1, why:"This sentence also has ～てはいけません, so talking loudly isn’t allowed."},
+            {t:"[本]{ほん}は[二週間]{にしゅうかん}で[返]{かえ}さなければなりません。", b:2, why:"～なければなりません is for something you must do. You have to return the books in two weeks."},
+            {t:"カードを[見]{み}せなくてはいけません。", b:2, why:"～なくてはいけません literally means “not showing it is not OK”, so you must show the card."},
+            {t:"[予約]{よやく}しなくてもいいです。", b:3, why:"～なくてもいい says that you don’t need to do something. Here you don’t have to book."},
+            {t:"名前を[書]{か}かなくてもいいです。", b:3, why:"With ～なくてもいい, the sentence says that writing your name isn’t necessary."}
           ]
         }
       ],
@@ -3551,10 +3551,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A friend messages you: 「[財布]{さいふ}を[落]{お}としてしまった……。」 What is she telling you?",
           options:[
-            {t:"She dropped her wallet by accident, and she is upset about it.", ok:true, why:"～てしまう here shows regret about something unintended."},
-            {t:"She dropped her wallet on purpose.", why:"～てしまう suggests the opposite: it happened without her meaning it to, and she regrets it."},
-            {t:"She is going to drop her wallet.", why:"しまった is past: it has already happened."},
-            {t:"She has to drop off her wallet somewhere.", why:"That would need ～なければならない. ～てしまう is about something finished or regretted."}
+            {t:"She dropped her wallet by accident, and she is upset about it.", ok:true, why:"Your friend didn’t mean to drop it. ～てしまう here shows regret about something unintended."},
+            {t:"She dropped her wallet on purpose.", why:"～てしまう suggests the opposite. She didn’t mean to do it, and she regrets it."},
+            {t:"She is going to drop her wallet.", why:"しまった is past, so it has already happened."},
+            {t:"She has to drop off her wallet somewhere.", why:"For “has to”, she’d use ～なければならない. ～てしまう is about something finished or regretted."}
           ]
         },
         {
@@ -3567,11 +3567,11 @@ ICA.addUnit({
             {
               t:"The speaker forgot her umbrella, and she is sorry about it.",
               ok:true,
-              why:"You heard: [傘]{かさ}を[忘]{わす}れちゃった。 ～ちゃった is the casual ～てしまった: something went wrong."
+              why:"The speaker said: [傘]{かさ}を[忘]{わす}れちゃった。 ～ちゃった is the casual form of ～てしまった, and it shows that something went wrong."
             },
-            {t:"The speaker got her umbrella ready in advance.", why:"That would be ～ておいた. You heard [忘]{わす}れちゃった, “forgot, oops”."},
-            {t:"The speaker has to bring an umbrella.", why:"That would be [持]{も}っていかなきゃ. You heard [忘]{わす}れちゃった."},
-            {t:"The speaker doesn’t need an umbrella.", why:"Nothing in the sentence says that. [忘]{わす}れちゃった means she forgot it."}
+            {t:"The speaker got her umbrella ready in advance.", why:"For “in advance”, she’d use ～ておいた. You heard [忘]{わす}れちゃった, “forgot, oops”."},
+            {t:"The speaker has to bring an umbrella.", why:"“I have to bring it” would be [持]{も}っていかなきゃ. You heard [忘]{わす}れちゃった."},
+            {t:"The speaker doesn’t need an umbrella.", why:"The speaker doesn’t say that. [忘]{わす}れちゃった means she forgot the umbrella."}
           ],
           book:"In the app you hear: 傘を忘れちゃった。(かさをわすれちゃった。) What happened?"
         },
@@ -3583,10 +3583,10 @@ ICA.addUnit({
           answer:"なくしてしまいました",
           wrongs:[
             {v:"なくしちゃいました", why:"ちゃう is the casual contraction. In an email to a teacher, write the full form: なくしてしまいました."},
-            {v:"なくしてしまいます", why:"The non-past would mean “I’ll end up losing it”. It has already happened, so the past: しまいました."},
-            {v:"なくしてしまった", why:"That is the plain past. To a teacher, end with ます: なくしてしまいました."}
+            {v:"なくしてしまいます", why:"The non-past would mean “I’ll end up losing it”. Cheska has already lost it, so use the past: しまいました."},
+            {v:"なくしてしまった", why:"なくしてしまった is the plain past. To a teacher, use the ます-form: なくしてしまいました."}
           ],
-          why:"て-form + しまいました: it has happened, and Cheska is sorry about it. なくす → なくして → なくしてしまいました.",
+          why:"The て-form + しまいました says that it has happened and Cheska is sorry about it. なくす → なくして → なくしてしまいました.",
           accept:["無くしてしまいました"],
           book:"Write the verb in hiragana, polite past, with ～てしまう: 「すみません、先週のプリントを___。」 (なくす, lose)"
         },
@@ -3596,10 +3596,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Guests are coming tonight. This afternoon you will buy drinks so that everything is ready. Which sentence says that?",
           options:[
-            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}っておきます。", ok:true, why:"～ておく is doing something in advance, so it is ready for later."},
-            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}ってしまいます。", why:"～てしまう stresses getting it over with, or regret. It doesn’t say “so that it’s ready”."},
-            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}わなくてもいいです。", why:"This says you don’t have to buy drinks, the opposite of the plan."},
-            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}ってくれます。", why:"～てくれる means someone else does it for you, not that you will buy them."}
+            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}っておきます。", ok:true, why:"With ～ておく, you say that you’re doing something in advance, so that it’s ready for later."},
+            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}ってしまいます。", why:"～てしまう stresses regret, or getting something over with. It doesn’t say “so that it’s ready”."},
+            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}わなくてもいいです。", why:"This says you don’t have to buy drinks, which is the opposite of your plan."},
+            {t:"[午後]{ごご}、[飲]{の}み[物]{もの}を[買]{か}ってくれます。", why:"～てくれる means that someone else does it for you. Here you’re going to buy the drinks yourself."}
           ]
         },
         {
@@ -3610,11 +3610,11 @@ ICA.addUnit({
           answer:"おきます",
           hint2:"Doing something now so that it is ready for later.",
           wrongs:[
-            {v:"しまいます", why:"～てしまう stresses finishing or regret. To get ready for later, use ～ておく: [掃除]{そうじ}しておきます."},
-            {v:"あります", why:"～てある describes a result you can see (Unit 7). For an action you do to get ready, use ～ておきます."},
-            {v:"います", why:"～ています is an action in progress. To get ready for later, use ～ておきます."}
+            {v:"しまいます", why:"～てしまう stresses finishing or regret. For something you do to get ready, use ～ておく: [掃除]{そうじ}しておきます."},
+            {v:"あります", why:"～てある describes a result you can see (Unit 7). For something you do to get ready, use ～ておきます."},
+            {v:"います", why:"～ています is for an action in progress. For something you do to get ready for later, use ～ておきます."}
           ],
-          why:"～ておく: doing something now so that it is ready later. [掃除]{そうじ}して + おきます.",
+          why:"With ～ておく, you do something now so that it’s ready later: [掃除]{そうじ}して + おきます.",
           book:"Write the helper verb in hiragana: 「友達が来るから、部屋を掃除して___。」"
         },
         {
@@ -3623,11 +3623,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each full form with its casual contraction.",
           pairs:[
-            ["～なければ", "～なきゃ", "[行]{い}かなければ → 行かなきゃ."],
-            ["～なくては", "～なくちゃ", "やらなくては → やらなくちゃ."],
-            ["～てしまう", "～ちゃう", "食べてしまう → 食べちゃう."],
-            ["～でしまう", "～じゃう", "[飲]{の}んでしまう → [飲]{の}んじゃう."],
-            ["～ておく", "～とく", "[買]{か}っておく → [買]{か}っとく."]
+            ["～なければ", "～なきゃ", "For example, [行]{い}かなければ becomes 行かなきゃ."],
+            ["～なくては", "～なくちゃ", "For example, やらなくては becomes やらなくちゃ."],
+            ["～てしまう", "～ちゃう", "For example, 食べてしまう becomes 食べちゃう."],
+            ["～でしまう", "～じゃう", "For example, [飲]{の}んでしまう becomes [飲]{の}んじゃう."],
+            ["～ておく", "～とく", "For example, [買]{か}っておく becomes [買]{か}っとく."]
           ]
         },
         {
@@ -3640,10 +3640,10 @@ ICA.addUnit({
           accept:["予約しておきます"],
           wrongs:[
             {v:"よやくしてしまいます", why:"Listen again: the speaker says しておきます, “book it in advance”."},
-            {v:"よやくしときます", why:"That is the casual version. The speaker uses the full form: しておきます."},
-            {v:"よやくします", why:"Listen again: there is a helper verb after して: おきます."}
+            {v:"よやくしときます", why:"よやくしときます is the casual version. The speaker uses the full form: しておきます."},
+            {v:"よやくします", why:"Listen again: after して, the speaker adds a helper verb, おきます."}
           ],
-          why:"You heard: ホテルを[予約]{よやく}しておきます。 “I’ll book the hotel in advance.”",
+          why:"The speaker said: ホテルを[予約]{よやく}しておきます。 “I’ll book the hotel in advance.”",
           book:"In the app you hear: ホテルを予約しておきます。 Write everything after ホテルを in hiragana."
         },
         {
@@ -3654,19 +3654,19 @@ ICA.addUnit({
           ask:"should be written in full",
           parts:[
             "ゼミのみなさん\n[明日]{あした}のゼミの[資料]{しりょう}は、もう",
-            {t:"[作]{つく}っておきました", flag:false, why:"No mistake: the full form of ～ておく, polite past."},
+            {t:"[作]{つく}っておきました", flag:false, why:"Cheska already uses the full form of ～ておく here, in the polite past."},
             "。ゼミの前に",
-            {t:"読んどいて", flag:true, why:"Casual ～どく. In a polite email write 読んでおいてください."},
+            {t:"読んどいて", flag:true, why:"～どく is casual. In a polite email, write 読んでおいてください."},
             "ください。[私]{わたし}は午後、[病院]{びょういん}に",
-            {t:"行かなければなりません", flag:false, why:"No mistake: the full, formal “must”."},
+            {t:"行かなければなりません", flag:false, why:"Cheska already uses the full, formal “must” here."},
             "ので、[少]{すこ}し[遅]{おく}れます。[遅]{おく}れることは、[大西]{おおにし}[先生]{せんせい}にもう",
             {
               t:"[話]{はな}しちゃいました",
               flag:true,
-              why:"Casual ～ちゃう. In a polite email use the full form; here simply 話しました is best, since there is nothing to regret."
+              why:"～ちゃう is casual, so a polite email needs a full form. Here 話しました is best, since there’s nothing to regret."
             },
             "。ゼミは[私]{わたし}を[待]{ま}たなくても",
-            {t:"いいです", flag:false, why:"No mistake: ～なくてもいいです, “you don’t have to wait for me”."},
+            {t:"いいです", flag:false, why:"～なくてもいいです is fine in a polite email. It means “you don’t have to wait for me”."},
             "。"
           ]
         }
@@ -3879,10 +3879,10 @@ ICA.addUnit({
           type:"mcq",
           q:"You see an umbrella by the door. It may be Yến’s. Which sentence is correct?",
           options:[
-            {t:"イエンさんの[傘]{かさ}かもしれません。", ok:true, why:"A noun takes かもしれません directly."},
-            {t:"イエンさんの[傘]{かさ}だかもしれません。", why:"Nouns don’t take だ before かもしれない."},
-            {t:"イエンさんの[傘]{かさ}なかもしれません。", why:"な goes before nouns and ので or んです, not before かもしれない."},
-            {t:"イエンさんの[傘]{かさ}のかもしれません。", why:"No の is needed. The noun takes かもしれません directly."}
+            {t:"イエンさんの[傘]{かさ}かもしれません。", ok:true, why:"You can put かもしれません directly after a noun."},
+            {t:"イエンさんの[傘]{かさ}だかもしれません。", why:"A noun doesn’t take だ before かもしれない."},
+            {t:"イエンさんの[傘]{かさ}なかもしれません。", why:"You use な before nouns and before ので or んです, but not before かもしれない."},
+            {t:"イエンさんの[傘]{かさ}のかもしれません。", why:"You don’t need の. The noun takes かもしれません directly."}
           ]
         },
         {
@@ -3893,11 +3893,11 @@ ICA.addUnit({
           answer:["かも", "かもしれない"],
           hint2:"In casual speech, かもしれない is often cut short.",
           wrongs:[
-            {v:"でしょう", why:"でしょう means “probably”, which is more sure than “might”, and it is polite."},
-            {v:"かもしれません", why:"That is correct but polite. Talking casually with a friend, かも or かもしれない fits."},
-            {v:"だかも", why:"No だ is needed: the plain form [来]{こ}ない takes かも directly."}
+            {v:"でしょう", why:"でしょう means “probably”, which is more sure than “might”. It’s also polite, not casual."},
+            {v:"かもしれません", why:"This is correct but polite. In a casual chat with a friend, かも or かもしれない fits."},
+            {v:"だかも", why:"You don’t need だ. The plain form [来]{こ}ない takes かも directly."}
           ],
-          why:"Plain form + かもしれない, or casual かも: ケンは[今日]{きょう}、[来]{こ}ないかも。",
+          why:"After the plain form, use かもしれない, or just かも in casual speech: ケンは[今日]{きょう}、[来]{こ}ないかも。",
           book:"Write the casual ending for “might” in hiragana: 「ケンは今日、来ない___。」"
         },
         {
@@ -3907,10 +3907,10 @@ ICA.addUnit({
           say:"明日は雪が降るかもしれません。",
           q:"Listen. How sure is the speaker that it will snow?",
           options:[
-            {t:"Not sure: it may snow.", ok:true, why:"You heard: [明日]{あした}は[雪]{ゆき}が[降]{ふ}るかもしれません。 かもしれません: possible, but not sure."},
-            {t:"Certain: it will snow.", why:"That would be [降]{ふ}ります, with no guessing word. You heard かもしれません."},
-            {t:"Fairly sure: it will probably snow.", why:"That would be [降]{ふ}るでしょう. You heard かもしれません, which is less sure."},
-            {t:"Sure that it won’t snow.", why:"That would be [降]{ふ}らないでしょう. You heard [降]{ふ}るかもしれません."}
+            {t:"Not sure: it may snow.", ok:true, why:"The speaker said: [明日]{あした}は[雪]{ゆき}が[降]{ふ}るかもしれません。 With かもしれません, something is possible but not sure."},
+            {t:"Certain: it will snow.", why:"“It will snow” would be [降]{ふ}ります, with no guessing word. You heard かもしれません."},
+            {t:"Fairly sure: it will probably snow.", why:"“It will probably snow” would be [降]{ふ}るでしょう. You heard かもしれません, which is less sure."},
+            {t:"Sure that it won’t snow.", why:"“It probably won’t snow” would be [降]{ふ}らないでしょう. You heard [降]{ふ}るかもしれません."}
           ],
           book:"In the app you hear: 明日は雪が降るかもしれません。(あしたはゆきがふるかもしれません。) How sure is the speaker?"
         },
@@ -3922,12 +3922,12 @@ ICA.addUnit({
           answer:["でしょう", "がふるでしょう"],
           hint:"A guess about tomorrow, in polite speech, after a noun.",
           wrongs:[
-            {v:"だでしょう", why:"No だ before でしょう: [雪]{ゆき}でしょう."},
+            {v:"だでしょう", why:"だ can’t go before でしょう: [雪]{ゆき}でしょう."},
             {v:"ましょう", why:"～ましょう means “let’s”. A forecast guesses with でしょう."},
-            {v:"かもしれません", why:"That means “it may snow”, which is less sure than “probably”. Forecasts say [雪]{ゆき}でしょう."},
-            {v:"です", why:"です would state it as a fact. “Probably” needs でしょう."}
+            {v:"かもしれません", why:"かもしれません means “it may snow”, which is less sure than “probably”. Forecasts say [雪]{ゆき}でしょう."},
+            {v:"です", why:"With です, you’d state it as a fact. For “probably”, you need でしょう."}
           ],
-          why:"Noun + でしょう: [雪]{ゆき}でしょう, the standard forecast phrase for “It will probably snow”.",
+          why:"Noun + でしょう gives [雪]{ゆき}でしょう. This is the standard forecast phrase for “It will probably snow”.",
           accept:["が降るでしょう"],
           hint2:"No だ after a noun before でしょう.",
           book:"Write the ending in hiragana: 「明日は雪___。」 (It will probably snow tomorrow.)"
@@ -3938,10 +3938,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence to its meaning.",
           pairs:[
-            ["これ、おいしいでしょう？", "This is tasty, isn’t it? (checking)", "A rising でしょう？ checks that the listener agrees."],
+            ["これ、おいしいでしょう？", "This is tasty, isn’t it? (checking)", "When でしょう？ goes up at the end, you’re checking that the listener agrees."],
             ["すみません、[駅]{えき}はどこでしょうか。", "Excuse me, where is the station? (politely)", "でしょうか is a softer ですか."],
-            ["[明日]{あした}は[晴]{は}れるでしょう。", "It will probably be sunny tomorrow.", "でしょう as a guess, as in a forecast."],
-            ["[明日]{あした}は[晴]{は}れるかもしれません。", "It may be sunny tomorrow.", "かもしれません: possible, not sure."]
+            ["[明日]{あした}は[晴]{は}れるでしょう。", "It will probably be sunny tomorrow.", "Here でしょう is a guess, as in a weather forecast."],
+            ["[明日]{あした}は[晴]{は}れるかもしれません。", "It may be sunny tomorrow.", "かもしれません says that something is possible but not sure."]
           ]
         },
         {
@@ -3952,10 +3952,10 @@ ICA.addUnit({
           q:"Listen. Type the polite question ending that comes after どこ, in hiragana.",
           answer:"でしょうか",
           wrongs:[
-            {v:"ですか", why:"That is also a question, but less soft. Listen again: the speaker says でしょうか."},
+            {v:"ですか", why:"ですか also makes a question, but it’s less soft. Listen again: the speaker says でしょうか."},
             {v:"でしょう", why:"Listen again: there is a か at the end. でしょうか is a polite question."}
           ],
-          why:"You heard: [駅]{えき}はどこでしょうか。 “Could you tell me where the station is?” でしょうか is a softer ですか.",
+          why:"The speaker said: [駅]{えき}はどこでしょうか。 “Could you tell me where the station is?” でしょうか is a softer ですか.",
           book:"In the app you hear: 駅はどこでしょうか。 Write the ending after どこ in hiragana."
         },
         {
@@ -3965,12 +3965,12 @@ ICA.addUnit({
           q:"How sure is the speaker that it will be sunny? Sort the sentences.",
           buckets:["Fairly or very sure", "Not sure (maybe)"],
           items:[
-            {t:"きっと[晴]{は}れるでしょう。", b:0, why:"きっと + でしょう: very sure."},
-            {t:"たぶん[晴]{は}れるでしょう。", b:0, why:"たぶん + でしょう: fairly sure."},
-            {t:"たぶん[晴]{は}れると[思]{おも}います。", b:0, why:"たぶん + と[思]{おも}います: fairly sure, the everyday way to guess."},
-            {t:"[晴]{は}れるかもしれません。", b:1, why:"かもしれません: possible, but not sure."},
-            {t:"もしかしたら[晴]{は}れるかもしれません。", b:1, why:"もしかしたら + かもしれません: just possibly."},
-            {t:"[晴]{は}れるかも。", b:1, why:"かも is casual かもしれない: maybe."}
+            {t:"きっと[晴]{は}れるでしょう。", b:0, why:"With きっと + でしょう, the speaker is very sure."},
+            {t:"たぶん[晴]{は}れるでしょう。", b:0, why:"With たぶん + でしょう, the speaker is fairly sure."},
+            {t:"たぶん[晴]{は}れると[思]{おも}います。", b:0, why:"たぶん + と[思]{おも}います is the everyday way to guess when you’re fairly sure."},
+            {t:"[晴]{は}れるかもしれません。", b:1, why:"The speaker thinks sun is possible but isn’t sure, so かもしれません fits."},
+            {t:"もしかしたら[晴]{は}れるかもしれません。", b:1, why:"もしかしたら + かもしれません means that it’s just possible."},
+            {t:"[晴]{は}れるかも。", b:1, why:"かも is the casual form of かもしれない, so the speaker only says “maybe”."}
           ]
         }
       ],
@@ -4190,12 +4190,12 @@ ICA.addUnit({
           answer:"たべてみました",
           hint:"The て-form of 食べる, then みる in the polite past.",
           wrongs:[
-            {v:"たべてみます", why:"That is non-past: “I’ll try eating it”. The question asks for the past: 食べてみました."},
-            {v:"たべようとしました", why:"That means you attempted to eat it, perhaps without success. To try something and see what it’s like, use ～てみる."},
-            {v:"たべてみた", why:"That is the casual past. The question asks for the polite form: 食べてみました."},
+            {v:"たべてみます", why:"たべてみます is non-past: “I’ll try eating it”. The question asks for the past: 食べてみました."},
+            {v:"たべようとしました", why:"たべようとしました means that you attempted to eat it, perhaps without success. To try something and see what it’s like, use ～てみる."},
+            {v:"たべてみた", why:"たべてみた is the casual past. The question asks for the polite form: 食べてみました."},
             {v:"たべてみまいた", why:"Check the ending: the polite past of みる is みました."}
           ],
-          why:"食べる → 食べて + みました. みる is an ichidan verb, so its polite past is みました.",
+          why:"食べる becomes 食べて, and you add みました. みる is an ichidan verb, so its polite past is みました.",
           accept:["食べてみました"],
           hint2:"て-form + みました.",
           book:"Write in hiragana, polite past: 「納豆を___。」 (I tried eating nattō.)"
@@ -4210,11 +4210,11 @@ ICA.addUnit({
             {
               t:"In a clothing store",
               ok:true,
-              why:"You heard: この[服]{ふく}、[着]{き}てみてもいいですか。 “May I try this on?” ～てみる + ～てもいいですか asks to try something."
+              why:"The speaker said: この[服]{ふく}、[着]{き}てみてもいいですか。 “May I try this on?” You use ～てみる + ～てもいいですか to ask if you may try something."
             },
-            {t:"In a restaurant", why:"The speaker asks to try on clothes ([服]{ふく}, [着]{き}る), not to try food."},
-            {t:"At a train station", why:"[着]{き}てみる means “try on”: the speaker is asking about clothes."},
-            {t:"At the doctor’s", why:"The speaker asks to try on clothes, which fits a store."}
+            {t:"In a restaurant", why:"The speaker wants to try on clothes ([服]{ふく}, [着]{き}る), not food."},
+            {t:"At a train station", why:"[着]{き}てみる means “try on”, so the speaker is asking about clothes. That doesn’t fit a train station."},
+            {t:"At the doctor’s", why:"The speaker asks to try on clothes. You’d do that in a store, not at the doctor’s."}
           ],
           book:"In the app you hear: この服、着てみてもいいですか。(このふく、きてみてもいいですか。) Where is the speaker most likely to be?"
         },
@@ -4227,11 +4227,11 @@ ICA.addUnit({
             {
               t:"He tried hard to get up at six, but couldn’t.",
               ok:true,
-              why:"The volitional + とする means “attempt”, and the second half says it failed."
+              why:"The volitional + とする means “attempt”, and the second half of the sentence says that it failed."
             },
-            {t:"He got up at six to see what it was like.", why:"That would be 六時に[起]{お}きてみました."},
-            {t:"He decided to get up at six from now on.", why:"Deciding would be a different pattern. ～ようとする is about the effort itself."},
-            {t:"He was able to get up at six.", why:"[起]{お}きられませんでした is the potential negative: he couldn’t."}
+            {t:"He got up at six to see what it was like.", why:"“He got up to see what it was like” would be 六時に[起]{お}きてみました."},
+            {t:"He decided to get up at six from now on.", why:"For a decision, he’d use a different pattern. ～ようとする is about the effort itself."},
+            {t:"He was able to get up at six.", why:"[起]{お}きられませんでした is the negative of the potential, so he couldn’t get up."}
           ]
         },
         {
@@ -4242,11 +4242,11 @@ ICA.addUnit({
           answer:"のまない",
           hint:"Negative advice uses the plain ない-form.",
           wrongs:[
-            {v:"のまなかった", why:"Negative advice uses the non-past ない-form: [飲]{の}まないほうがいい. The past ～なかった isn’t used here."},
+            {v:"のまなかった", why:"For negative advice, use the non-past ない-form: [飲]{の}まないほうがいい. You don’t use the past ～なかった here."},
             {v:"のまないで", why:"～ないで is for requests ([飲]{の}まないでください). Before ほうがいい, use the plain ない-form: [飲]{の}まない."},
-            {v:"のんだ", why:"That gives the opposite advice: “you’d better drink”."}
+            {v:"のんだ", why:"のんだ gives the opposite advice: “you’d better drink”."}
           ],
-          why:"[飲]{の}む → [飲]{の}まない (godan: む → ま + ない). The ない-form + ほうがいい means “you’d better not”.",
+          why:"[飲]{の}む is godan, so む becomes ま and you add ない: [飲]{の}まない. The ない-form + ほうがいい means “you’d better not”.",
           accept:["飲まない"],
           book:"Write in hiragana: 「お酒は___ほうがいいよ。」 (You’d better not drink alcohol. 飲む, のむ)"
         },
@@ -4257,9 +4257,9 @@ ICA.addUnit({
           q:"Your manager looks exhausted after a long week. Which is the most suitable thing to say?",
           options:[
             {t:"[少]{すこ}し休んだほうがいいかもしれませんね。", ok:true, why:"かもしれません softens the advice, which suits someone above you."},
-            {t:"[少]{すこ}し休んだほうがいいです。", why:"Grammatical, but bare ～たほうがいいです sounds like firm advice, which can be too strong for a manager."},
-            {t:"[少]{すこ}し休まなかったほうがいいです。", why:"The form is wrong: negative advice uses the ない-form, and you want to say “rest”, not “don’t rest”."},
-            {t:"[少]{すこ}し休みましょう。", why:"～ましょう invites the manager to rest together with you, which doesn’t fit."}
+            {t:"[少]{すこ}し休んだほうがいいです。", why:"This is grammatical, but ～たほうがいいです by itself sounds like firm advice. That can be too strong for a manager."},
+            {t:"[少]{すこ}し休まなかったほうがいいです。", why:"The form is wrong, because negative advice uses the ない-form. You also want to say “rest”, not “don’t rest”."},
+            {t:"[少]{すこ}し休みましょう。", why:"With ～ましょう, you’d invite your manager to rest together with you, and that doesn’t fit."}
           ]
         },
         {
@@ -4273,9 +4273,9 @@ ICA.addUnit({
           hint:"The verb is [無理]{むり}する (overdo it) from the table, in one of its forms.",
           wrongs:[
             {v:"むりした", why:"Listen again: the speaker says むりしない. The た-form would be advice to do it."},
-            {v:"むりしなかった", why:"Negative advice never uses the past. You heard むりしない."}
+            {v:"むりしなかった", why:"You never use the past for negative advice. You heard むりしない."}
           ],
-          why:"You heard: [無理]{むり}しないほうがいいですよ。 “You’d better not overdo it.” The verb is [無理]{むり}する, so the whole form is むりしない (しない alone is the same ない-form). The ない-form + ほうがいい: advice not to do something.",
+          why:"The speaker said: [無理]{むり}しないほうがいいですよ。 “You’d better not overdo it.” The verb is [無理]{むり}する, so the whole form is むりしない (しない alone is the same ない-form). You use the ない-form + ほうがいい to advise someone not to do something.",
           book:"In the app you hear: 無理しないほうがいいですよ。 Write the verb form before ほうが in hiragana."
         },
         {
@@ -4286,16 +4286,16 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "まりやさん、[明日]{あした}の[鳴]{な}り[浜]{はま}ですが、",
-            {t:"雨だかもしれません", flag:true, why:"Nouns take かもしれない directly: 雨かもしれません."},
+            {t:"雨だかもしれません", flag:true, why:"A noun takes かもしれない directly, without だ: 雨かもしれません."},
             "。でも、[天気予報]{てんきよほう}では、",
-            {t:"午後は[晴]{は}れるだろう", flag:false, why:"No mistake: だろう, the plain form of でしょう, for a probable future. Inside a quote with と[言]{い}う, the plain form is usual."},
+            {t:"午後は[晴]{は}れるだろう", flag:false, why:"だろう is the plain form of でしょう, and it’s right for a probable future. Inside a quote with と[言]{い}う, you usually use the plain form."},
             "と[言]{い}っていました。[風]{かぜ}が[強]{つよ}いので、",
-            {t:"[上着]{うわぎ}を[持]{も}っていったほうがいいです", flag:false, why:"No mistake: た-form + ほうがいい for advice."},
+            {t:"[上着]{うわぎ}を[持]{も}っていったほうがいいです", flag:false, why:"Cheska gives advice here with the た-form + ほうがいい, and that’s right."},
             "。[砂]{すな}の[音]{おと}を、もう[一度]{いちど}",
             {
               t:"聞いて見たいです",
               flag:true,
-              why:"A spelling slip rather than a grammar error: by convention the helper verb みる is written in hiragana, 聞いてみたいです."
+              why:"The grammar is fine, but the spelling isn’t. By convention, you write the helper verb みる in hiragana: 聞いてみたいです."
             },
             "。"
           ]
@@ -4361,10 +4361,10 @@ ICA.addUnit({
       level:1,
       q:"[歌]{うた}う (sing) is a godan verb. What is its potential form?",
       options:[
-        {t:"[歌]{うた}われる", why:"This is the passive form (Unit 7). The potential of a godan verb moves to the え row: う → え + る."},
-        {t:"[歌]{うた}える", ok:true, why:"Godan verbs move the last sound to the え row and add る: [歌]{うた}う → [歌]{うた}える."},
+        {t:"[歌]{うた}われる", why:"[歌]{うた}われる is the passive form (Unit 7). For the potential, a godan verb moves to the え row: う → え + る."},
+        {t:"[歌]{うた}える", ok:true, why:"A godan verb moves its last sound to the え row and adds る: [歌]{うた}う → [歌]{うた}える."},
         {t:"[歌]{うた}られる", why:"られる is for ichidan verbs such as [食]{た}べる. [歌]{うた}う is godan."},
-        {t:"[歌]{うた}えれる", why:"There is only one る: う → え, then る. [歌]{うた}えれる has an extra れ."}
+        {t:"[歌]{うた}えれる", why:"[歌]{うた}えれる has an extra れ. う becomes え, and then you only add る."}
       ]
     },
     {
@@ -4373,10 +4373,10 @@ ICA.addUnit({
       level:1,
       q:"[待]{ま}つ (wait) is a godan verb. What is its volitional form (“let’s wait”, “I’ll wait”)?",
       options:[
-        {t:"[待]{ま}ちよう", why:"よう is for ichidan verbs such as [食]{た}べる. Godan verbs move to the お row and add う."},
-        {t:"[待]{ま}てよう", why:"て is the え row. The volitional uses the お row: つ → と + う."},
-        {t:"[待]{ま}とう", ok:true, why:"Godan verbs move the last sound to the お row and add う: つ → と, so [待]{ま}とう."},
-        {t:"[待]{ま}つよう", why:"You don’t add よう to the dictionary form. つ changes to と, then う."}
+        {t:"[待]{ま}ちよう", why:"よう is for ichidan verbs such as [食]{た}べる. A godan verb moves to the お row and adds う."},
+        {t:"[待]{ま}てよう", why:"て is from the え row. The volitional uses the お row: つ → と + う."},
+        {t:"[待]{ま}とう", ok:true, why:"A godan verb moves its last sound to the お row and adds う. つ becomes と, so it’s [待]{ま}とう."},
+        {t:"[待]{ま}つよう", why:"You don’t add よう to the dictionary form. つ changes to と, and then you add う."}
       ]
     },
     {
@@ -4385,10 +4385,10 @@ ICA.addUnit({
       level:1,
       q:"Every morning, Toby waters the vegetables in the garden. Which verb fits? 「[毎朝]{まいあさ}、[野菜]{やさい}に[水]{みず}を＿＿。」",
       options:[
-        {t:"くれます", why:"くれる is for giving to the speaker or the speaker’s side, not to plants."},
-        {t:"もらいます", why:"もらう is receiving. Toby is the one giving the water."},
-        {t:"いただきます", why:"いただく is the humble form of もらう, receiving from someone above you."},
-        {t:"やります", ok:true, why:"やる means “give” to animals and plants: [花]{はな}に水をやる, [野菜]{やさい}に水をやる."}
+        {t:"くれます", why:"くれる is for giving to the speaker or the speaker’s side. It doesn’t work for plants."},
+        {t:"もらいます", why:"もらう means “receive”, but Toby is the one who gives the water."},
+        {t:"いただきます", why:"いただく is the humble form of もらう, so it means receiving something from someone above you."},
+        {t:"やります", ok:true, why:"You use やる when you give something to animals and plants: [花]{はな}に水をやる, [野菜]{やさい}に水をやる."}
       ]
     },
     {
@@ -4397,10 +4397,10 @@ ICA.addUnit({
       level:2,
       q:"Mariya tells Rodrigo about the beach. “On clear days, you can see Shiojima from here.” Which verb fits? 「[天気]{てんき}がいい[日]{ひ}は、ここから[潮島]{しおじま}が＿＿。」",
       options:[
-        {t:"[見]{み}られます", why:"見られる means you are able to watch because the situation allows it, like a movie online. An island in view is 見える."},
-        {t:"[見]{み}えます", ok:true, why:"見える (be visible) is for what reaches your eyes on its own, without effort."},
-        {t:"[見]{み}せます", why:"見せる means “show” something to someone."},
-        {t:"[見]{み}ます", why:"見ます just means “look, watch”. It doesn’t say “can”."}
+        {t:"[見]{み}られます", why:"見られる means you’re able to watch because the situation allows it, like a movie online. For an island in view, use 見える."},
+        {t:"[見]{み}えます", ok:true, why:"見える (be visible) is for what reaches your eyes on its own, without any effort."},
+        {t:"[見]{み}せます", why:"見せる means “show” something to someone, so it doesn’t fit here."},
+        {t:"[見]{み}ます", why:"見ます only means “look” or “watch”. It doesn’t say “can”."}
       ]
     },
     {
@@ -4409,13 +4409,13 @@ ICA.addUnit({
       level:2,
       q:"Yến has thought it through and made a plan: she will apply for a summer internship. Which sentence shows a firm plan, not just a wish or a guess?",
       options:[
-        {t:"「インターンに[応募]{おうぼ}したいです。」", why:"～たい is a wish: she wants to apply. It doesn’t say she has decided."},
+        {t:"「インターンに[応募]{おうぼ}したいです。」", why:"～たい is for a wish. Yến says she wants to apply, but not that she has decided."},
         {
           t:"「インターンに[応募]{おうぼ}すると[思]{おも}います。」",
-          why:"Dictionary form + と[思]{おも}います is a guess (“I think I’ll apply”), not a plan. An intention uses the volitional, or つもり for a firm one."
+          why:"The dictionary form + と[思]{おも}います is a guess (“I think I’ll apply”), not a plan. For an intention, use the volitional, or つもり if it’s firm."
         },
-        {t:"「インターンに[応募]{おうぼ}するかもしれません。」", why:"～かもしれない is a guess: “I might apply.”"},
-        {t:"「インターンに[応募]{おうぼ}するつもりです。」", ok:true, why:"つもり describes a firm intention: she has decided and plans to do it."}
+        {t:"「インターンに[応募]{おうぼ}するかもしれません。」", why:"～かもしれない only makes a guess: “I might apply.”"},
+        {t:"「インターンに[応募]{おうぼ}するつもりです。」", ok:true, why:"つもり describes a firm intention. Yến has decided and plans to do it."}
       ]
     },
     {
@@ -4425,9 +4425,9 @@ ICA.addUnit({
       q:"Rodrigo misses the bus by one minute. Which ending says “I wish I’d left home earlier”? 「もっと[早]{はや}く[家]{いえ}を[出]{で}れば＿＿。」",
       options:[
         {t:"よかった", ok:true, why:"～ばよかった expresses regret: “If I had left earlier, it would have been good.”"},
-        {t:"いい", why:"～ばいい is about now or the future: “It would be good to leave earlier.” He is talking about what already happened."},
-        {t:"よくない", why:"This says leaving earlier would be bad, the opposite of his regret."},
-        {t:"よかったら", why:"よかったら means “if you like” and starts an offer. It can’t end this sentence."}
+        {t:"いい", why:"～ばいい is about now or the future: “It would be good to leave earlier.” Rodrigo is talking about something that has already happened."},
+        {t:"よくない", why:"This says that leaving earlier would be bad, which is the opposite of what Rodrigo regrets."},
+        {t:"よかったら", why:"よかったら means “if you like” and starts an offer. You can’t end this sentence with it."}
       ]
     },
     {
@@ -4436,10 +4436,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska missed a class, and Aoi lent her notes to her. Cheska tells Toby. 「あおいさんがノートを＿＿。」",
       options:[
-        {t:"[貸]{か}してあげました", why:"～てあげる goes away from the speaker. The favor came to Cheska, so use ～てくれる."},
-        {t:"[貸]{か}してもらいました", why:"～てもらう needs the giver with に: あおいさんにノートを[貸]{か}してもらいました. With あおいさんが, use ～てくれる."},
-        {t:"[借]{か}りてくれました", why:"[借]{か}りる is “borrow”. Aoi lent the notes; Cheska borrowed them."},
-        {t:"[貸]{か}してくれました", ok:true, why:"Aoi (が) did a favor for Cheska, the speaker: ～てくれる shows the favor came to her."}
+        {t:"[貸]{か}してあげました", why:"～てあげる is for a favor that goes away from the speaker. This one came to Cheska, so use ～てくれる."},
+        {t:"[貸]{か}してもらいました", why:"With ～てもらう, the giver takes に: あおいさんにノートを[貸]{か}してもらいました. With あおいさんが, use ～てくれる."},
+        {t:"[借]{か}りてくれました", why:"[借]{か}りる means “borrow”. Aoi lent the notes, and Cheska borrowed them."},
+        {t:"[貸]{か}してくれました", ok:true, why:"Aoi (marked with が) did a favor for Cheska, who is speaking. ～てくれる shows that the favor came to her."}
       ]
     },
     {
@@ -4448,10 +4448,10 @@ ICA.addUnit({
       level:2,
       q:"The TV is on. Leaving the room, Fumiko says 「すぐ[戻]{もど}るから、テレビはつけておいてね。」 What does she want?",
       options:[
-        {t:"Turn the TV off until she comes back", why:"That would be [消]{け}しておいて. つけておいて asks for the TV to stay on."},
-        {t:"Leave the TV on", ok:true, why:"～ておく can mean leaving something in a state on purpose: she’ll be right back, so keep it on."},
-        {t:"Turn the TV on before she comes back", why:"～ておく can mean doing something ahead, but the TV is already on. Here it means leaving it on."},
-        {t:"She turned the TV on by accident", why:"An accident would be ～てしまう: つけてしまった. ～ておいて is a request."}
+        {t:"Turn the TV off until she comes back", why:"“Turn it off” would be [消]{け}しておいて. With つけておいて, Fumiko asks for the TV to stay on."},
+        {t:"Leave the TV on", ok:true, why:"～ておく can mean leaving something as it is on purpose. Fumiko will be right back, so she wants the TV to stay on."},
+        {t:"Turn the TV on before she comes back", why:"～ておく can mean doing something ahead of time, but the TV is already on. Here it means leaving it on."},
+        {t:"She turned the TV on by accident", why:"For an accident, she’d use ～てしまう: つけてしまった. ～ておいて is a request."}
       ]
     },
     {
@@ -4463,19 +4463,19 @@ ICA.addUnit({
         {
           t:"「[午後]{ごご}は[雨]{あめ}が[降]{ふ}るかもしれないから、[傘]{かさ}を[持]{も}っていったほうがいいよ。」",
           ok:true,
-          why:"～かもしれない gives the possibility, and ～たほうがいい gives the advice: “You’d better take an umbrella.”"
+          why:"With ～かもしれない, Toby says rain is possible, and with ～たほうがいい he gives advice: “You’d better take an umbrella.”"
         },
         {
           t:"「[午後]{ごご}は[雨]{あめ}が[降]{ふ}るかもしれないから、[傘]{かさ}を[持]{も}っていかなくてもいいよ。」",
-          why:"～なくてもいい means “you don’t have to”: no need to take one. That is the opposite advice."
+          why:"～なくてもいい means “you don’t have to”, so this tells Rodrigo not to bother with an umbrella. That’s the opposite advice."
         },
         {
           t:"「[午後]{ごご}は[雨]{あめ}が[降]{ふ}ったかもしれないから、[傘]{かさ}を[持]{も}っていったほうがいいよ。」",
-          why:"[降]{ふ}ったかもしれない is a guess about the past (“it may have rained”). The rain is still to come."
+          why:"[降]{ふ}ったかもしれない is a guess about the past (“it may have rained”). The rain hasn’t come yet."
         },
         {
           t:"「[午後]{ごご}は[雨]{あめ}が[降]{ふ}るでしょうかもしれないから、[傘]{かさ}を[持]{も}っていったほうがいいよ。」",
-          why:"でしょう and かもしれない are two separate guesses. You can’t stack them."
+          why:"でしょう and かもしれない both make a guess. You can only use one of them at a time."
         }
       ]
     },
@@ -4485,9 +4485,9 @@ ICA.addUnit({
       level:3,
       q:"Mariya wants to say “I can play the piano” with ～ことができる. Which is correct?",
       options:[
-        {t:"「ピアノがひくことができます。」", why:"Inside the こと part, the object keeps its normal を: ピアノをひく."},
-        {t:"「ピアノをひけることができます。」", why:"Use the dictionary form before こと. ひける is already the potential, so this says “can” twice."},
-        {t:"「ピアノをひくことができます。」", ok:true, why:"Dictionary form + こと + ができる, with を for the object inside the こと part."},
+        {t:"「ピアノがひくことができます。」", why:"Inside the こと part, the object keeps を as usual: ピアノをひく."},
+        {t:"「ピアノをひけることができます。」", why:"Use the dictionary form before こと. ひける is already the potential, so this sentence says “can” twice."},
+        {t:"「ピアノをひくことができます。」", ok:true, why:"Mariya uses the dictionary form + こと + ができる, and the object inside the こと part takes を."},
         {t:"「ピアノがひくができます。」", why:"A verb needs こと before ができる. Only a noun can go straight before が: ピアノができます."}
       ]
     },
@@ -4497,14 +4497,14 @@ ICA.addUnit({
       level:3,
       q:"A city flyer for foreign residents says 「[在留]{ざいりゅう}カードは、いつも[持]{も}っていなければなりません。」 What does it tell Rodrigo?",
       options:[
-        {t:"He doesn’t always have to carry the card", why:"“Don’t have to” is ～なくてもいい: [持]{も}っていなくてもいい. ～なければなりません is an obligation."},
-        {t:"He must not carry the card with him", why:"“Must not” is ～てはいけない: [持]{も}っていてはいけない. Here the card has to be with him."},
+        {t:"He doesn’t always have to carry the card", why:"“Don’t have to” is ～なくてもいい: [持]{も}っていなくてもいい. ～なければなりません is for something you must do."},
+        {t:"He must not carry the card with him", why:"“Must not” is ～てはいけない: [持]{も}っていてはいけない. This flyer says that he has to have the card with him."},
         {
           t:"He must always carry his residence card",
           ok:true,
-          why:"Literally “if he isn’t carrying it, it won’t do”: the double negative means he must have the card with him at all times."
+          why:"Literally, the flyer says “if he isn’t carrying it, it won’t do”. The double negative means that he must have the card with him at all times."
         },
-        {t:"He may carry the card if he likes", why:"Permission is ～てもいい: [持]{も}っていてもいい. ～なければなりません is stronger: he has no choice."}
+        {t:"He may carry the card if he likes", why:"For permission, you’d see ～てもいい: [持]{も}っていてもいい. ～なければなりません is stronger, so he has no choice."}
       ]
     },
     {
@@ -4513,10 +4513,10 @@ ICA.addUnit({
       level:3,
       q:"Fumiko made dinner for Toby. Talking to his professor, Toby wants to show respect to Fumiko. Which ending fits? 「ふみこさんが[晩]{ばん}ご[飯]{はん}を[作]{つく}って＿＿。」",
       options:[
-        {t:"いただきました", why:"いただく is humble receiving, used with に: ふみこさんに[作]{つく}っていただきました. With が, use くださる."},
-        {t:"さしあげました", why:"さしあげる goes away from the speaker, to someone above you. The dinner came to Toby."},
-        {t:"くださいました", ok:true, why:"くださる is the respectful くれる: Fumiko (が) did it for Toby, and he raises her."},
-        {t:"くれました", why:"くれる has the right direction, but it is the plain verb. To show respect, use くださいました."}
+        {t:"いただきました", why:"いただく is a humble word for receiving, and you use it with に: ふみこさんに[作]{つく}っていただきました. With が, use くださる."},
+        {t:"さしあげました", why:"さしあげる is for something that goes away from the speaker, to someone above you. The dinner came to Toby."},
+        {t:"くださいました", ok:true, why:"くださる is the respectful form of くれる. Fumiko (marked with が) cooked for Toby, and he shows her respect."},
+        {t:"くれました", why:"くれる has the right direction, but it’s the plain verb. To show respect, use くださいました."}
       ]
     }
   ],
@@ -5036,10 +5036,10 @@ ICA.addUnit({
       level:1,
       q:"What is the potential form of [待]{ま}つ (wait)?",
       options:[
-        {t:"[待]{ま}てる", ok:true, why:"Godan: つ moves to the え row (て) and る is added."},
-        {t:"[待]{ま}たれる", why:"This is the passive (“be waited for”). The potential is え row + る: [待]{ま}てる."},
-        {t:"[待]{ま}ちられる", why:"られる is for ichidan verbs, and it doesn’t attach to the ます stem. [待]{ま}つ is godan: [待]{ま}てる."},
-        {t:"[待]{ま}つられる", why:"られる replaces the る of ichidan verbs; it isn’t added to a godan verb’s dictionary form."}
+        {t:"[待]{ま}てる", ok:true, why:"[待]{ま}つ is godan, so つ moves to the え row (て) and you add る."},
+        {t:"[待]{ま}たれる", why:"[待]{ま}たれる is the passive (“be waited for”). The potential is え row + る: [待]{ま}てる."},
+        {t:"[待]{ま}ちられる", why:"られる is for ichidan verbs, and you can’t add it to the ます stem. [待]{ま}つ is godan: [待]{ま}てる."},
+        {t:"[待]{ま}つられる", why:"られる replaces the る of ichidan verbs. You can’t add it to the dictionary form of a godan verb."}
       ]
     },
     {
@@ -5049,7 +5049,7 @@ ICA.addUnit({
       q:"Which is the standard potential form of [来]{く}る (come), as used in textbooks and writing?",
       options:[
         {t:"こられる", ok:true, why:"[来]{こ}られる, read こられる, is the standard potential of the irregular verb [来]{く}る."},
-        {t:"これる", why:"This is the ら[抜]{ぬ}き form, very common in speech but not used in careful writing or tests."},
+        {t:"これる", why:"This is the ら[抜]{ぬ}き form. It’s very common in speech, but people don’t use it in careful writing or tests."},
         {t:"きられる", why:"[来]{く}る uses こ, not き, in its potential form."},
         {t:"くれる", why:"くれる is a different verb (“give to me”), not a form of [来]{く}る."}
       ]
@@ -5060,10 +5060,10 @@ ICA.addUnit({
       level:2,
       q:"Sōta has an egg allergy. How does he say “I can’t eat eggs”?",
       options:[
-        {t:"[卵]{たまご}は[食]{た}べられません。", ok:true, why:"The potential negative of 食べる: he is not able to eat them."},
-        {t:"[卵]{たまご}は[食]{た}べません。", why:"This means “I don’t eat eggs”, a habit or choice, not an inability."},
-        {t:"[卵]{たまご}は[食]{た}べてはいけません。", why:"This is a rule: “You must not eat eggs.” It is not about his own ability."},
-        {t:"[卵]{たまご}は[食]{た}べたくないです。", why:"This means “I don’t want to eat eggs”: a wish, not an inability."}
+        {t:"[卵]{たまご}は[食]{た}べられません。", ok:true, why:"This is the negative of the potential of 食べる, so Sōta says that he isn’t able to eat them."},
+        {t:"[卵]{たまご}は[食]{た}べません。", why:"This means “I don’t eat eggs”. It’s a habit or a choice, but Sōta isn’t able to eat them."},
+        {t:"[卵]{たまご}は[食]{た}べてはいけません。", why:"This is a rule: “You must not eat eggs.” It doesn’t say what Sōta himself is able to do."},
+        {t:"[卵]{たまご}は[食]{た}べたくないです。", why:"This means “I don’t want to eat eggs”. Sōta would be talking about a wish, not about what he can’t do."}
       ]
     },
     {
@@ -5072,10 +5072,10 @@ ICA.addUnit({
       level:2,
       q:"Which of these is a standard potential form, **not** a ら[抜]{ぬ}き form?",
       options:[
-        {t:"[帰]{かえ}れる", ok:true, why:"[帰]{かえ}る is godan ([帰]{かえ}ります), so る → れる is the normal rule. Nothing has been dropped."},
+        {t:"[帰]{かえ}れる", ok:true, why:"[帰]{かえ}る is godan ([帰]{かえ}ります), so る → れる is the normal rule. No ら has been dropped."},
         {t:"[見]{み}れる", why:"見る is ichidan, so the standard form is 見られる. 見れる is ら[抜]{ぬ}き."},
-        {t:"[起]{お}きれる", why:"[起]{お}きる is ichidan; the standard form is [起]{お}きられる."},
-        {t:"[来]{こ}れる", why:"The standard potential of [来]{く}る is [来]{こ}られる; [来]{こ}れる is ら[抜]{ぬ}き."}
+        {t:"[起]{お}きれる", why:"[起]{お}きる is ichidan, so the standard form is [起]{お}きられる."},
+        {t:"[来]{こ}れる", why:"[来]{こ}れる is ら[抜]{ぬ}き. The standard potential of [来]{く}る is [来]{こ}られる."}
       ]
     },
     {
@@ -5084,7 +5084,7 @@ ICA.addUnit({
       level:3,
       q:"Yến is writing a formal report. Which phrase correctly says “we were able to collect the data”?",
       options:[
-        {t:"データを[集]{あつ}めることができた", ok:true, why:"Dictionary form + ことができた, with を inside the こと part: correct and suitably formal."},
+        {t:"データを[集]{あつ}めることができた", ok:true, why:"Yến uses the dictionary form + ことができた, with を inside the こと part. This is correct and formal enough for a report."},
         {t:"データが[集]{あつ}めれた", why:"[集]{あつ}める is ichidan, so [集]{あつ}めれた is ら[抜]{ぬ}き. A formal report would use [集]{あつ}められた."},
         {t:"データを[集]{あつ}めるができた", why:"A verb needs こと before ができる: [集]{あつ}めることができた."},
         {t:"データを[集]{あつ}められることができた", why:"This says “can” twice. Use either [集]{あつ}められた or [集]{あつ}めることができた."}
@@ -5096,13 +5096,13 @@ ICA.addUnit({
       level:2,
       q:"How do you say “With this app, you can listen to Japanese radio”?",
       options:[
-        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}けます。", ok:true, why:"聞ける, the potential of 聞く: the app makes listening possible."},
+        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}けます。", ok:true, why:"聞ける is the potential of 聞く. The app makes it possible to listen."},
         {
           t:"このアプリで[日本]{にほん}のラジオが[聞]{き}こえます。",
-          why:"聞こえる is for sounds that reach your ears by themselves. Here the app makes something possible, so use 聞ける."
+          why:"聞こえる is for sounds that reach your ears by themselves. Here the app makes listening possible, so use 聞ける."
         },
-        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}かれます。", why:"聞かれる is the passive of 聞く, not “can listen”."},
-        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}きます。", why:"聞きます is just “listen”, and が doesn’t fit with it. “Can” needs the potential 聞けます."}
+        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}かれます。", why:"聞かれる is the passive of 聞く. It doesn’t mean “can listen”."},
+        {t:"このアプリで[日本]{にほん}のラジオが[聞]{き}きます。", why:"聞きます only means “listen”, and が doesn’t fit with it. For “can”, you need the potential 聞けます."}
       ]
     },
     {
@@ -5111,9 +5111,9 @@ ICA.addUnit({
       level:1,
       q:"How do you say “Toby can drive”?",
       options:[
-        {t:"トビーさんは[運転]{うんてん}ができます。", ok:true, why:"Noun + ができる: the potential of する, used straight after a noun."},
-        {t:"トビーさんは[運転]{うんてん}がします。", why:"します is “do”, not “can do”, and it doesn’t take が like this."},
-        {t:"トビーさんは[運転]{うんてん}がしられます。", why:"There is no such form. The potential of する is できる."},
+        {t:"トビーさんは[運転]{うんてん}ができます。", ok:true, why:"できる is the potential of する, and you can put ができる straight after a noun."},
+        {t:"トビーさんは[運転]{うんてん}がします。", why:"します means “do”, not “can do”, and it doesn’t take が like this."},
+        {t:"トビーさんは[運転]{うんてん}がしられます。", why:"This form doesn’t exist. The potential of する is できる."},
         {t:"トビーさんは[運転]{うんてん}ができることができます。", why:"This says “can” twice. [運転]{うんてん}ができます is enough."}
       ]
     },
@@ -5123,10 +5123,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “I couldn’t swim” politely?",
       options:[
-        {t:"[泳]{およ}げませんでした。", ok:true, why:"[泳]{およ}げる (potential) conjugates as ichidan: drop る, add ませんでした."},
-        {t:"[泳]{およ}がれませんでした。", why:"[泳]{およ}がれる is the passive or honorific form, not the potential."},
-        {t:"[泳]{およ}ぎられませんでした。", why:"There is no such form. [泳]{およ}ぐ is godan: [泳]{およ}げる."},
-        {t:"[泳]{およ}げるませんでした。", why:"ませんでした replaces る; it isn’t added after it."}
+        {t:"[泳]{およ}げませんでした。", ok:true, why:"The potential [泳]{およ}げる works like an ichidan verb, so you drop る and add ませんでした."},
+        {t:"[泳]{およ}がれませんでした。", why:"[泳]{およ}がれる is the passive or honorific form. You need the potential here."},
+        {t:"[泳]{およ}ぎられませんでした。", why:"This form doesn’t exist. [泳]{およ}ぐ is godan, so its potential is [泳]{およ}げる."},
+        {t:"[泳]{およ}げるませんでした。", why:"ませんでした replaces る, so you can’t keep both."}
       ]
     },
     {
@@ -5138,16 +5138,16 @@ ICA.addUnit({
         {
           t:"They mean the same; the second sounds a little more formal.",
           ok:true,
-          why:"The potential form and ～ことができる both mean “can”; ～ことができる suits formal writing well."
+          why:"The potential form and ～ことができる both mean “can”. ～ことができる suits formal writing well."
         },
         {
           t:"The first is about ability; the second is about permission.",
-          why:"Neither is about permission. Both describe what Rodrigo is able to do."
+          why:"Neither sentence is about permission. Both describe what Rodrigo is able to do."
         },
-        {t:"The second is in the past tense.", why:"Both are non-past. The past would be 話せました or 話すことができました."},
+        {t:"The second is in the past tense.", why:"Both sentences are non-past. In the past, they would be 話せました or 話すことができました."},
         {
           t:"The first is wrong, because potential verbs must take を.",
-          why:"が is the particle textbooks usually teach with potential verbs, and を is also used. Both sentences are correct."
+          why:"Textbooks usually teach が with potential verbs, but people use を too. Both sentences are correct."
         }
       ]
     },
@@ -5157,10 +5157,10 @@ ICA.addUnit({
       level:1,
       q:"What is the volitional form of [飲]{の}む (drink)?",
       options:[
-        {t:"[飲]{の}もう", ok:true, why:"Godan: む moves to the お row (も) and う is added."},
-        {t:"[飲]{の}みよう", why:"よう is for ichidan verbs, and it doesn’t attach to the ます stem. [飲]{の}む is godan: [飲]{の}もう."},
-        {t:"[飲]{の}めよう", why:"め is the え row, used for the potential [飲]{の}める. The volitional uses the お row."},
-        {t:"[飲]{の}むよう", why:"よう isn’t added to the dictionary form. For a godan verb, the last kana moves to the お row: [飲]{の}もう."}
+        {t:"[飲]{の}もう", ok:true, why:"[飲]{の}む is godan, so む moves to the お row (も) and you add う."},
+        {t:"[飲]{の}みよう", why:"よう is for ichidan verbs, and you can’t add it to the ます stem. [飲]{の}む is godan: [飲]{の}もう."},
+        {t:"[飲]{の}めよう", why:"め is from the え row, which you use for the potential [飲]{の}める. The volitional uses the お row."},
+        {t:"[飲]{の}むよう", why:"You can’t add よう to the dictionary form. For a godan verb, the last kana moves to the お row: [飲]{の}もう."}
       ]
     },
     {
@@ -5170,8 +5170,8 @@ ICA.addUnit({
       q:"What is the volitional form of する?",
       options:[
         {t:"しよう", ok:true, why:"The irregular する becomes しよう."},
-        {t:"すろう", why:"する is irregular, not a godan verb, so it doesn’t take the お row + う rule."},
-        {t:"しろう", why:"There is no such form. (しろ is the blunt command form of する.)"},
+        {t:"すろう", why:"する is irregular. It isn’t a godan verb, so it doesn’t follow the rule お row + う."},
+        {t:"しろう", why:"This form doesn’t exist. (しろ is the blunt command form of する.)"},
         {t:"できよう", why:"できる is the potential of する. The volitional is しよう."}
       ]
     },
@@ -5181,10 +5181,10 @@ ICA.addUnit({
       level:1,
       q:"What is the polite equivalent of 「[一緒]{いっしょ}に[帰]{かえ}ろう」?",
       options:[
-        {t:"[一緒]{いっしょ}に[帰]{かえ}りましょう。", ok:true, why:"～ましょう is the polite “let’s”, matching the casual volitional."},
-        {t:"[一緒]{いっしょ}に[帰]{かえ}ろうです。", why:"です can’t follow the volitional form. The polite version is ～ましょう."},
-        {t:"[一緒]{いっしょ}に[帰]{かえ}れます。", why:"[帰]{かえ}れます is the potential: “(we) can go home together”."},
-        {t:"[一緒]{いっしょ}に[帰]{かえ}りたいです。", why:"This says “I want to go home together”, a wish rather than a suggestion."}
+        {t:"[一緒]{いっしょ}に[帰]{かえ}りましょう。", ok:true, why:"～ましょう is the polite “let’s”, and it matches the casual volitional."},
+        {t:"[一緒]{いっしょ}に[帰]{かえ}ろうです。", why:"You can’t put です after the volitional form. The polite version is ～ましょう."},
+        {t:"[一緒]{いっしょ}に[帰]{かえ}れます。", why:"[帰]{かえ}れます is the potential, so this means “(we) can go home together”."},
+        {t:"[一緒]{いっしょ}に[帰]{かえ}りたいです。", why:"This says “I want to go home together”. It’s a wish, not a suggestion."}
       ]
     },
     {
@@ -5193,9 +5193,9 @@ ICA.addUnit({
       level:2,
       q:"Yến switches off the TV and says to herself: “Right, I’ll study.” What does she say?",
       options:[
-        {t:"よし、[勉強]{べんきょう}しよう。", ok:true, why:"The volitional said to yourself is a decision: “I’ll study.”"},
-        {t:"よし、[勉強]{べんきょう}できる。", why:"できる is “can study”, a statement of ability, not a decision."},
-        {t:"よし、[勉強]{べんきょう}された。", why:"This is a passive past form (“was studied”), not a decision."},
+        {t:"よし、[勉強]{べんきょう}しよう。", ok:true, why:"When you say the volitional to yourself, it’s a decision: “I’ll study.”"},
+        {t:"よし、[勉強]{べんきょう}できる。", why:"できる means “can study”. Yến would be talking about an ability, not making a decision."},
+        {t:"よし、[勉強]{べんきょう}された。", why:"This is a passive past form (“was studied”), so it isn’t a decision."},
         {t:"よし、[勉強]{べんきょう}すろう。", why:"The volitional of する is しよう, not すろう."}
       ]
     },
@@ -5207,7 +5207,7 @@ ICA.addUnit({
       options:[
         {t:"かいとさんはバイトを[変]{か}えようと[思]{おも}っています。", ok:true, why:"For someone else’s intention, use the volitional + と[思]{おも}っています."},
         {t:"かいとさんはバイトを[変]{か}えようと[思]{おも}います。", why:"～と[思]{おも}います states your own thoughts. For another person, use ～と[思]{おも}っています."},
-        {t:"かいとさんはバイトを[変]{か}えろうと[思]{おも}っています。", why:"[変]{か}える (change) is ichidan, so the volitional is [変]{か}えよう."},
+        {t:"かいとさんはバイトを[変]{か}えろうと[思]{おも}っています。", why:"[変]{か}える (change) is ichidan, so its volitional is [変]{か}えよう."},
         {t:"かいとさんはバイトを[変]{か}えようつもりです。", why:"つもり follows the dictionary form: [変]{か}えるつもりです."}
       ]
     },
@@ -5217,10 +5217,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “I intend not to eat sweets this month”?",
       options:[
-        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べないつもりです。", ok:true, why:"ない-form + つもりです: “intend not to”."},
-        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べようつもりです。", why:"The volitional can’t go before つもり, and this has no negative anyway."},
-        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べなかったつもりです。", why:"The past before つもり means “I believe I didn’t eat”, not a plan for this month."},
-        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べないのつもりです。", why:"つもり follows a verb directly, with no の."}
+        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べないつもりです。", ok:true, why:"The ない-form + つもりです means “I intend not to”."},
+        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べようつもりです。", why:"You can’t put the volitional before つもり. The sentence also has no “not” in it."},
+        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べなかったつもりです。", why:"With the past before つもり, you’d say “I believe I didn’t eat”. It isn’t a plan for this month."},
+        {t:"[今月]{こんげつ}は[甘]{あま}いものを[食]{た}べないのつもりです。", why:"つもり follows a verb directly, so you don’t need の."}
       ]
     },
     {
@@ -5229,13 +5229,13 @@ ICA.addUnit({
       level:2,
       q:"What does 「[来年]{らいねん}、[引]{ひ}っ[越]{こ}そうと[思]{おも}います。」 mean?",
       options:[
-        {t:"I’m thinking of moving house next year.", ok:true, why:"Volitional ([引]{ひ}っ[越]{こ}そう) + と[思]{おも}います: the speaker’s intention."},
+        {t:"I’m thinking of moving house next year.", ok:true, why:"The volitional ([引]{ひ}っ[越]{こ}そう) + と[思]{おも}います tells you what the speaker intends to do."},
         {
           t:"I think someone will move house next year.",
-          why:"That would be the dictionary form: [引]{ひ}っ[越]{こ}すと[思]{おも}います. The volitional shows the speaker’s own intention."
+          why:"A guess about someone else would use the dictionary form: [引]{ひ}っ[越]{こ}すと[思]{おも}います. The volitional shows the speaker’s own intention."
         },
-        {t:"I moved house last year.", why:"The sentence is about next year (来年), and it describes an intention, not a past event."},
-        {t:"I can move house next year.", why:"“Can” would need the potential [引]{ひ}っ[越]{こ}せる."}
+        {t:"I moved house last year.", why:"The sentence is about next year (来年). It describes an intention, not something that has already happened."},
+        {t:"I can move house next year.", why:"For “can”, you’d need the potential [引]{ひ}っ[越]{こ}せる."}
       ]
     },
     {
@@ -5244,10 +5244,10 @@ ICA.addUnit({
       level:1,
       q:"What is the casual version of 「[一緒]{いっしょ}に[食]{た}べましょう」 (Let’s eat together)?",
       options:[
-        {t:"[一緒]{いっしょ}に食べよう。", ok:true, why:"食べる is ichidan: る → よう."},
-        {t:"[一緒]{いっしょ}に食べろう。", why:"Ichidan verbs take よう, not ろう: 食べよう."},
-        {t:"[一緒]{いっしょ}に食べれる。", why:"This is a ら[抜]{ぬ}き potential (“can eat”), not “let’s eat”."},
-        {t:"[一緒]{いっしょ}に食べこう。", why:"The お row + う rule is for godan verbs. 食べる is ichidan: 食べよう."}
+        {t:"[一緒]{いっしょ}に食べよう。", ok:true, why:"食べる is ichidan, so る becomes よう."},
+        {t:"[一緒]{いっしょ}に食べろう。", why:"Ichidan verbs take よう, not ろう, so it’s 食べよう."},
+        {t:"[一緒]{いっしょ}に食べれる。", why:"食べれる is a ら[抜]{ぬ}き potential. It means “can eat”, not “let’s eat”."},
+        {t:"[一緒]{いっしょ}に食べこう。", why:"The rule お row + う is for godan verbs. 食べる is ichidan: 食べよう."}
       ]
     },
     {
@@ -5257,12 +5257,12 @@ ICA.addUnit({
       q:"A notice says the meeting is scheduled to start at three. Which sentence describes that?",
       options:[
         {t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まる[予定]{よてい}です。", ok:true, why:"[予定]{よてい} is for arrangements and schedules."},
-        {t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まるつもりです。", why:"つもり is a person’s intention. A meeting can’t intend anything."},
+        {t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まるつもりです。", why:"つもり is for a person’s intention, and a meeting can’t intend anything."},
         {
           t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まろうと[思]{おも}います。",
-          why:"This makes the meeting think about starting. Only people have intentions; use [予定]{よてい}."
+          why:"This sounds as if the meeting itself is thinking about starting. Only people have intentions, so use [予定]{よてい}."
         },
-        {t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まりたいです。", why:"～たい is a person’s wish. Use [予定]{よてい} for schedules."}
+        {t:"[会議]{かいぎ}は[三時]{さんじ}に[始]{はじ}まりたいです。", why:"～たい is for a person’s wish. For schedules, use [予定]{よてい}."}
       ]
     },
     {
@@ -5271,10 +5271,10 @@ ICA.addUnit({
       level:1,
       q:"What is the ば-form of [食]{た}べる (eat)?",
       options:[
-        {t:"食べれば", ok:true, why:"Ichidan: る → れば."},
-        {t:"食べば", why:"Ichidan verbs keep the れ: 食べれば."},
-        {t:"食べるば", why:"ば doesn’t attach to the dictionary form. る becomes れば."},
-        {t:"食べられば", why:"There is no such form. (The potential 食べられる would give 食べられれば, “if (you) can eat”.)"}
+        {t:"食べれば", ok:true, why:"食べる is ichidan, so る becomes れば."},
+        {t:"食べば", why:"You’re missing れ. With an ichidan verb, る becomes れば: 食べれば."},
+        {t:"食べるば", why:"You can’t add ば to the dictionary form. る becomes れば."},
+        {t:"食べられば", why:"This form doesn’t exist. (The potential 食べられる would give 食べられれば, “if (you) can eat”.)"}
       ]
     },
     {
@@ -5284,9 +5284,9 @@ ICA.addUnit({
       q:"What is the ば-form of いい (good)?",
       options:[
         {t:"よければ", ok:true, why:"いい changes to よ in its other forms: よければ, よかったら."},
-        {t:"いいければ", why:"いい is irregular: it uses よ, as in よくない and よかった."},
+        {t:"いいければ", why:"いい is irregular. It uses よ here, as in よくない and よかった."},
         {t:"いいれば", why:"れば is for ichidan verbs. いい is an い-adjective with the irregular stem よ: よければ."},
-        {t:"いいなら", why:"いいなら is the なら form (“if, as you say, it’s fine”), not the ば-form."}
+        {t:"いいなら", why:"いいなら is the なら form (“if, as you say, it’s fine”). The question asks for the ば-form."}
       ]
     },
     {
@@ -5295,10 +5295,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “if you are a student” with a noun conditional?",
       options:[
-        {t:"[学生]{がくせい}なら", ok:true, why:"Nouns take なら directly."},
-        {t:"[学生]{がくせい}だなら", why:"No だ before なら."},
+        {t:"[学生]{がくせい}なら", ok:true, why:"You can put なら directly after a noun."},
+        {t:"[学生]{がくせい}だなら", why:"だ can’t go before なら."},
         {t:"[学生]{がくせい}ければ", why:"ければ is for い-adjectives. Nouns use なら (or, formally, であれば)."},
-        {t:"[学生]{がくせい}れば", why:"There is no such form. Nouns use なら."}
+        {t:"[学生]{がくせい}れば", why:"This form doesn’t exist. Nouns use なら."}
       ]
     },
     {
@@ -5307,10 +5307,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence sounds **unnatural**?",
       options:[
-        {t:"[駅]{えき}に[着]{つ}くと、メールしてください。", ok:true, why:"Unnatural: a request can’t follow と. Use [着]{つ}いたら."},
-        {t:"[窓]{まど}を[開]{あ}けると、[寒]{さむ}くなりますよ。", why:"Natural: getting cold follows naturally from opening the window."},
-        {t:"[右]{みぎ}に[曲]{ま}がると、[病院]{びょういん}があります。", why:"Natural: と is common in directions."},
-        {t:"お[酒]{さけ}を[飲]{の}むと、[顔]{かお}が[赤]{あか}くなります。", why:"Natural: a result that always follows."}
+        {t:"[駅]{えき}に[着]{つ}くと、メールしてください。", ok:true, why:"This one sounds unnatural, because a request can’t follow と. Use [着]{つ}いたら."},
+        {t:"[窓]{まど}を[開]{あ}けると、[寒]{さむ}くなりますよ。", why:"This one is natural. When you open the window, the room gets cold."},
+        {t:"[右]{みぎ}に[曲]{ま}がると、[病院]{びょういん}があります。", why:"This one is natural. People often use と when they give directions."},
+        {t:"お[酒]{さけ}を[飲]{の}むと、[顔]{かお}が[赤]{あか}くなります。", why:"This one is natural. The face turns red every time, so と fits."}
       ]
     },
     {
@@ -5319,15 +5319,15 @@ ICA.addUnit({
       level:3,
       q:"Toby is out at the harbor recording an old fisherman. He tells his professor on the phone: “I’ll call the fisherman once I’m back at the university.” Which sentence fits?",
       options:[
-        {t:"[大学]{だいがく}に[戻]{もど}ったら、[漁師]{りょうし}さんに[電話]{でんわ}します。", ok:true, why:"たら for “once”: Toby will surely get back, and a plan can follow たら."},
+        {t:"[大学]{だいがく}に[戻]{もど}ったら、[漁師]{りょうし}さんに[電話]{でんわ}します。", ok:true, why:"Toby will surely get back, so he uses たら for “once”. A plan can follow たら."},
         {t:"[大学]{だいがく}に[戻]{もど}ると、[漁師]{りょうし}さんに[電話]{でんわ}します。", why:"A one-time plan like 電話します can’t follow と."},
         {
           t:"[大学]{だいがく}に[戻]{もど}れば、[漁師]{りょうし}さんに[電話]{でんわ}します。",
-          why:"Getting back is an action, and Toby does both things, so a plan after ば sounds unnatural. ば also makes his return sound like an “if”, not a “once”."
+          why:"Getting back is an action, and Toby does both things, so a plan after ば sounds unnatural. With ば, his return also sounds like an “if”, not a “once”."
         },
         {
           t:"[大学]{だいがく}に[戻]{もど}るなら、[漁師]{りょうし}さんに[電話]{でんわ}します。",
-          why:"なら treats his return as a topic (“if it’s the case that I go back”) and lets the call come first. That isn’t what Toby means."
+          why:"なら treats his return as a topic (“if it’s the case that I go back”), and the call could come first. Toby doesn’t mean that."
         }
       ]
     },
@@ -5339,8 +5339,8 @@ ICA.addUnit({
       options:[
         {t:"パソコンなら、", ok:true, why:"Noun + なら takes up the topic your friend raised."},
         {t:"パソコンだなら、", why:"なら follows a noun directly, without だ."},
-        {t:"パソコンば、", why:"ば can’t attach to a noun. Use なら."},
-        {t:"パソコンたら、", why:"たら follows a past form (パソコンだったら). With a bare noun the form is wrong."}
+        {t:"パソコンば、", why:"You can’t add ば to a noun. Use なら."},
+        {t:"パソコンたら、", why:"たら follows a past form (パソコンだったら), so you can’t add it to a noun alone."}
       ]
     },
     {
@@ -5350,9 +5350,9 @@ ICA.addUnit({
       q:"Which sentence naturally says “When I opened the box, there was a cat inside”?",
       options:[
         {t:"[箱]{はこ}を[開]{あ}けたら、[猫]{ねこ}がいました。", ok:true, why:"たら + a past ending describes what you found (と would also work: [開]{あ}けると)."},
-        {t:"[箱]{はこ}を[開]{あ}ければ、[猫]{ねこ}がいました。", why:"ば isn’t used for a one-time past discovery like this."},
-        {t:"[箱]{はこ}を[開]{あ}けるなら、[猫]{ねこ}がいました。", why:"なら isn’t used to tell what happened when you did something."},
-        {t:"[箱]{はこ}を[開]{あ}けたと、[猫]{ねこ}がいました。", why:"と follows the non-past: [開]{あ}けると."}
+        {t:"[箱]{はこ}を[開]{あ}ければ、[猫]{ねこ}がいました。", why:"You can’t use ば for something you found once in the past."},
+        {t:"[箱]{はこ}を[開]{あ}けるなら、[猫]{ねこ}がいました。", why:"なら can’t tell what happened when you did something."},
+        {t:"[箱]{はこ}を[開]{あ}けたと、[猫]{ねこ}がいました。", why:"と follows the non-past, so it would be [開]{あ}けると."}
       ]
     },
     {
@@ -5364,11 +5364,11 @@ ICA.addUnit({
         {
           t:"Both are natural and common.",
           ok:true,
-          why:"Both mean “What should I do?” Advice questions are one of the real overlaps: ば and たら are both common here."
+          why:"Both mean “What should I do?” In questions that ask for advice, ば and たら are both common."
         },
         {t:"Only the ば version is correct.", why:"Both are correct and very common."},
-        {t:"The たら version asks about the past.", why:"The た in たら doesn’t make the question past. Both ask what to do now."},
-        {t:"The ば version is rude.", why:"Neither is rude. Both are polite with です."}
+        {t:"The たら version asks about the past.", why:"The た in たら doesn’t make the question past. Cheska and her friend both ask what to do now."},
+        {t:"The ば version is rude.", why:"Neither question is rude. With です, both are polite."}
       ]
     },
     {
@@ -5378,11 +5378,11 @@ ICA.addUnit({
       q:"Your friend will visit Japan next month and needs a visa first. You say: “If you’re going to Japan, get a visa.” Which sentence fits?",
       options:[
         {t:"[日本]{にほん}へ[行]{い}くなら、ビザを[取]{と}ってください。", ok:true, why:"With なら, the result (getting a visa) can happen before the condition (the trip)."},
-        {t:"[日本]{にほん}へ[行]{い}ったら、ビザを[取]{と}ってください。", why:"With たら, the trip comes first, so this says to get a visa after arriving."},
-        {t:"[日本]{にほん}へ[行]{い}くと、ビザを[取]{と}ってください。", why:"A request can’t follow と."},
+        {t:"[日本]{にほん}へ[行]{い}ったら、ビザを[取]{と}ってください。", why:"With たら, the trip comes first, so you’d be telling your friend to get a visa after arriving."},
+        {t:"[日本]{にほん}へ[行]{い}くと、ビザを[取]{と}ってください。", why:"ビザを[取]{と}ってください is a request, and a request can’t follow と."},
         {
           t:"[日本]{にほん}へ[行]{い}けば、ビザを[取]{と}ってください。",
-          why:"Going is an action, and your friend would do both things, so a request after ば sounds unnatural. It doesn’t put the visa first either."
+          why:"Going is an action, and your friend would do both things, so a request after ば sounds unnatural. ば doesn’t put the visa first either."
         }
       ]
     },
@@ -5392,9 +5392,9 @@ ICA.addUnit({
       level:1,
       q:"How do you say “My friend gave me some chocolate”?",
       options:[
-        {t:"[友達]{ともだち}がチョコレートをくれました。", ok:true, why:"It came to you, so くれる, with the giver marked by が."},
-        {t:"[友達]{ともだち}がチョコレートをあげました。", why:"あげる can’t describe something coming to you."},
-        {t:"[友達]{ともだち}がチョコレートをもらいました。", why:"This says your friend received chocolate."},
+        {t:"[友達]{ともだち}がチョコレートをくれました。", ok:true, why:"The chocolate came to you, so you use くれる and mark the giver with が."},
+        {t:"[友達]{ともだち}がチョコレートをあげました。", why:"The chocolate came to you, and あげる can’t describe that."},
+        {t:"[友達]{ともだち}がチョコレートをもらいました。", why:"This says that your friend received some chocolate."},
         {t:"[友達]{ともだち}がチョコレートをさしあげました。", why:"さしあげる is the humble form of あげる, so the direction is still wrong."}
       ]
     },
@@ -5404,12 +5404,12 @@ ICA.addUnit({
       level:1,
       q:"How do you say “I gave my little brother a book”?",
       options:[
-        {t:"[弟]{おとうと}に[本]{ほん}をあげました。", ok:true, why:"You are the giver, so あげる; the receiver takes に."},
-        {t:"[弟]{おとうと}に[本]{ほん}をくれました。", why:"くれる is for things coming to you. When you give, use あげる."},
-        {t:"[弟]{おとうと}に[本]{ほん}をもらいました。", why:"This means you received a book from your brother."},
+        {t:"[弟]{おとうと}に[本]{ほん}をあげました。", ok:true, why:"You’re the giver, so you use あげる, and the receiver takes に."},
+        {t:"[弟]{おとうと}に[本]{ほん}をくれました。", why:"くれる is for things that come to you. When you give something, use あげる."},
+        {t:"[弟]{おとうと}に[本]{ほん}をもらいました。", why:"This means that you received a book from your brother."},
         {
           t:"[弟]{おとうと}に[本]{ほん}をくださいました。",
-          why:"くださる is the respectful form of くれる, so the direction is wrong, and it is too polite for your own brother."
+          why:"くださる is the respectful form of くれる, so the direction is wrong. It’s also too polite for your own brother."
         }
       ]
     },
@@ -5419,10 +5419,10 @@ ICA.addUnit({
       level:1,
       q:"Choose the particle this lesson teaches for an organization: [市]{し}___[手紙]{てがみ}をもらいました。 (I got a letter from the city office.)",
       options:[
-        {t:"から", ok:true, why:"From an organization, から is the usual choice and the one textbooks teach."},
-        {t:"に", why:"に is fine for a person who gives. With an organization such as a city office or a company, から is the usual choice."},
-        {t:"が", why:"が would make the city the subject, but the subject of もらう is the receiver."},
-        {t:"で", why:"で marks a place of action or a means, not the giver."}
+        {t:"から", ok:true, why:"When you receive something from an organization, から is the usual choice and the one textbooks teach."},
+        {t:"に", why:"に is fine for a person who gives. For an organization such as a city office or a company, から is the usual choice."},
+        {t:"が", why:"が would make the city the subject. But the subject of もらう is the receiver."},
+        {t:"で", why:"で marks where something happens or what you use. It doesn’t mark the giver."}
       ]
     },
     {
@@ -5431,13 +5431,13 @@ ICA.addUnit({
       level:2,
       q:"How do you say, respectfully, “The teacher gave me a dictionary”?",
       options:[
-        {t:"[先生]{せんせい}が[辞書]{じしょ}をくださいました。", ok:true, why:"くださる is the respectful form of くれる; its ます-form is くださいます."},
-        {t:"[先生]{せんせい}が[辞書]{じしょ}をさしあげました。", why:"さしあげる is the humble form of あげる: the direction is wrong."},
+        {t:"[先生]{せんせい}が[辞書]{じしょ}をくださいました。", ok:true, why:"くださる is the respectful form of くれる, and its ます-form is くださいます."},
+        {t:"[先生]{せんせい}が[辞書]{じしょ}をさしあげました。", why:"さしあげる is the humble form of あげる, so the direction is wrong."},
         {
           t:"[先生]{せんせい}が[辞書]{じしょ}をいただきました。",
-          why:"With いただく the subject is the receiver: this would say the teacher received a dictionary. You could say 先生に[辞書]{じしょ}をいただきました."
+          why:"With いただく, the subject is the receiver, so this would say that the teacher received a dictionary. You could say 先生に[辞書]{じしょ}をいただきました."
         },
-        {t:"[先生]{せんせい}が[辞書]{じしょ}をくださりました。", why:"くださる has an irregular ます-form: くださいます, くださいました."}
+        {t:"[先生]{せんせい}が[辞書]{じしょ}をくださりました。", why:"The ます-form of くださる is irregular: くださいます, くださいました."}
       ]
     },
     {
@@ -5449,14 +5449,14 @@ ICA.addUnit({
         {
           t:"Fumiko-san taught me Japanese.",
           ok:true,
-          why:"～てもらう: I received the favor of Fumiko-san teaching me. The helper takes に, and the speaker sounds grateful."
+          why:"With ～てもらう, the speaker received a favor: Fumiko-san taught them. The helper takes に, and the speaker sounds grateful."
         },
-        {t:"I taught Fumiko-san Japanese.", why:"That would be ふみこさんに日本語を[教]{おし}えてあげました."},
+        {t:"I taught Fumiko-san Japanese.", why:"“I taught Fumiko-san” would be ふみこさんに日本語を[教]{おし}えてあげました."},
         {
           t:"Fumiko-san was taught Japanese by someone.",
-          why:"The subject of もらう is the receiver of the favor, which is the speaker here, not Fumiko-san."
+          why:"The subject of もらう is the person who receives the favor. Here that’s the speaker, not Fumiko-san."
         },
-        {t:"I asked Fumiko-san to teach me, but she refused.", why:"The sentence says the favor happened: もらいました is past and positive."}
+        {t:"I asked Fumiko-san to teach me, but she refused.", why:"もらいました is past and positive, so Fumiko-san did do the favor."}
       ]
     },
     {
@@ -5465,10 +5465,10 @@ ICA.addUnit({
       level:3,
       q:"Mariya tells a friend that Toby helped her, and she wants to show she is grateful. Which sentence fits?",
       options:[
-        {t:"トビーさんが[手伝]{てつだ}ってくれました。", ok:true, why:"～てくれる: someone did something for you, with gratitude."},
-        {t:"トビーさんが[手伝]{てつだ}ってあげました。", why:"～てあげる is for favors going away from you: this says Toby helped someone else."},
-        {t:"トビーさんが[手伝]{てつだ}ってもらいました。", why:"With ～てもらう, the subject receives the help: this says Toby was helped."},
-        {t:"トビーさんが[手伝]{てつだ}ってさしあげました。", why:"さしあげる is humble “give”, going away from Mariya: wrong direction."}
+        {t:"トビーさんが[手伝]{てつだ}ってくれました。", ok:true, why:"With ～てくれる, Mariya says that someone did something for her, and she shows that she’s grateful."},
+        {t:"トビーさんが[手伝]{てつだ}ってあげました。", why:"～てあげる is for favors that go away from you. This says that Toby helped someone else."},
+        {t:"トビーさんが[手伝]{てつだ}ってもらいました。", why:"With ～てもらう, the subject receives the help, so this says that Toby was helped."},
+        {t:"トビーさんが[手伝]{てつだ}ってさしあげました。", why:"さしあげる is a humble “give” that goes away from Mariya, so the direction is wrong."}
       ]
     },
     {
@@ -5477,12 +5477,12 @@ ICA.addUnit({
       level:2,
       q:"You are lost and want to ask a stranger, very politely, to tell you the way. Which do you say?",
       options:[
-        {t:"すみません、[道]{みち}を[教]{おし}えていただけませんか。", ok:true, why:"～ていただけませんか is a very polite request, right for a stranger."},
-        {t:"すみません、[道]{みち}を[教]{おし}えてくれない？", why:"～てくれない？ is casual, for friends and family."},
-        {t:"すみません、[道]{みち}を[教]{おし}えてあげませんか。", why:"～てあげる is a favor going away from you, so this asks the stranger to teach someone else."},
+        {t:"すみません、[道]{みち}を[教]{おし}えていただけませんか。", ok:true, why:"～ていただけませんか is a very polite request, so it’s right for a stranger."},
+        {t:"すみません、[道]{みち}を[教]{おし}えてくれない？", why:"～てくれない？ is casual. You’d use it with friends and family."},
+        {t:"すみません、[道]{みち}を[教]{おし}えてあげませんか。", why:"～てあげる is for a favor that goes away from you, so you’d be asking the stranger to teach someone else."},
         {
           t:"すみません、[道]{みち}を[教]{おし}えてもらいますか。",
-          why:"This asks whether the stranger will have someone teach them. Requests use ～てもらえませんか or ～ていただけませんか."
+          why:"This asks whether the stranger will have someone teach them. For a request, use ～てもらえませんか or ～ていただけませんか."
         }
       ]
     },
@@ -5495,11 +5495,11 @@ ICA.addUnit({
         {
           t:"くれました",
           ok:true,
-          why:"The vegetables came to you and to your mother, who is on your side (ウチ). A gift coming to your side from an outsider takes くれる."
+          why:"The vegetables came to you and to your mother, who is on your side (ウチ). When a gift comes to your side from an outsider, use くれる."
         },
-        {t:"あげました", why:"あげる can’t describe a gift coming to you. Use くれました."},
-        {t:"もらいました", why:"With もらう the receiver is the subject; this would need 母と[私]{わたし}は[隣]{となり}の人に[野菜]{やさい}をもらいました."},
-        {t:"いただきました", why:"いただく is humble “receive”, with the receiver as the subject, so the sentence doesn’t fit."}
+        {t:"あげました", why:"The gift came to you, and あげる can’t describe that. Use くれました."},
+        {t:"もらいました", why:"With もらう, the receiver is the subject. You’d have to say 母と[私]{わたし}は[隣]{となり}の人に[野菜]{やさい}をもらいました."},
+        {t:"いただきました", why:"いただく is a humble “receive”, and the receiver is its subject, so it doesn’t fit this sentence."}
       ]
     },
     {
@@ -5508,12 +5508,12 @@ ICA.addUnit({
       level:2,
       q:"Cheska lent Rodrigo a dictionary. Neither is your family. Which sentence describes this?",
       options:[
-        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してあげました。", ok:true, why:"A favor between two other people: ～てあげる."},
-        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してくれました。", why:"～てくれる needs the receiver to be you or your side. Rodrigo is neither."},
-        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してもらいました。", why:"This means Cheska had Rodrigo lend her a dictionary: the opposite direction."},
+        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してあげました。", ok:true, why:"Cheska did a favor for another person, and neither is on your side, so you use ～てあげる."},
+        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してくれました。", why:"With ～てくれる, the receiver has to be you or someone on your side. Rodrigo is neither."},
+        {t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}してもらいました。", why:"This means that Cheska had Rodrigo lend her a dictionary, which is the opposite direction."},
         {
           t:"チェスカさんはロドリゴさんに[辞書]{じしょ}を[貸]{か}していただきました。",
-          why:"いただく is humble “receive”: it would mean Cheska received the favor, the opposite direction."
+          why:"いただく is a humble “receive”. This would mean that Cheska received the favor, which is the opposite direction."
         }
       ]
     },
@@ -5524,9 +5524,9 @@ ICA.addUnit({
       q:"How do you say “I must write (it)” politely, with [書]{か}く?",
       options:[
         {t:"書かなければなりません", ok:true, why:"Start from the ない-form 書かない, drop い, add ければ, then add なりません."},
-        {t:"書かないければなりません", why:"The い of ない must be dropped before ければ."},
-        {t:"書きなければなりません", why:"The ない-form of 書く is 書かない (あ row), not 書きない."},
-        {t:"書けなければなりません", why:"This is built on the potential 書ける: “must be able to write”."}
+        {t:"書かないければなりません", why:"You have to drop the い of ない before you add ければ."},
+        {t:"書きなければなりません", why:"The ない-form of 書く is 書かない, with the あ row. There’s no 書きない."},
+        {t:"書けなければなりません", why:"This comes from the potential 書ける, so it means “must be able to write”."}
       ]
     },
     {
@@ -5535,10 +5535,10 @@ ICA.addUnit({
       level:1,
       q:"What does ～なくてもいいです mean?",
       options:[
-        {t:"You don’t have to…", ok:true, why:"Literally “even not doing it is fine”."},
-        {t:"You must not…", why:"That is ～てはいけません."},
-        {t:"You must…", why:"That is ～なければなりません."},
-        {t:"Please don’t…", why:"That is ～ないでください."}
+        {t:"You don’t have to…", ok:true, why:"Literally, this means “even not doing it is fine”."},
+        {t:"You must not…", why:"“You must not” is ～てはいけません."},
+        {t:"You must…", why:"“You must” is ～なければなりません."},
+        {t:"Please don’t…", why:"“Please don’t” is ～ないでください."}
       ]
     },
     {
@@ -5547,10 +5547,10 @@ ICA.addUnit({
       level:1,
       q:"Your friend looks at her watch and says 「あ、もう[帰]{かえ}らなきゃ。」 What does she mean?",
       options:[
-        {t:"Oh, I have to go home now.", ok:true, why:"～なきゃ is the casual contraction of ～なければ, with いけない understood."},
-        {t:"Oh, I don’t have to go home yet.", why:"That would be まだ[帰]{かえ}らなくてもいい."},
-        {t:"Oh, I can’t go home now.", why:"That would be the potential: もう[帰]{かえ}れない."},
-        {t:"Oh, I went home already.", why:"なきゃ is about obligation now, not a past action."}
+        {t:"Oh, I have to go home now.", ok:true, why:"～なきゃ is the casual form of ～なければ, and the listener understands いけない after it."},
+        {t:"Oh, I don’t have to go home yet.", why:"“I don’t have to go home yet” would be まだ[帰]{かえ}らなくてもいい."},
+        {t:"Oh, I can’t go home now.", why:"For “I can’t”, she’d use the potential: もう[帰]{かえ}れない."},
+        {t:"Oh, I went home already.", why:"なきゃ is about something she has to do now, not something she has already done."}
       ]
     },
     {
@@ -5559,8 +5559,8 @@ ICA.addUnit({
       level:2,
       q:"A museum sign forbids photography. Which sentence matches it?",
       options:[
-        {t:"[写真]{しゃしん}をとってはいけません。", ok:true, why:"～てはいけません is a ban: you must not."},
-        {t:"[写真]{しゃしん}をとらなくてもいいです。", why:"This says photos aren’t necessary, which is not a ban."},
+        {t:"[写真]{しゃしん}をとってはいけません。", ok:true, why:"～てはいけません forbids something, so it means “you must not”."},
+        {t:"[写真]{しゃしん}をとらなくてもいいです。", why:"This says that you don’t have to take photos. It doesn’t forbid them."},
         {t:"[写真]{しゃしん}をとらなければなりません。", why:"This says you must take photos."},
         {t:"[写真]{しゃしん}をとってもいいです。", why:"This gives permission: you may take photos."}
       ]
@@ -5571,10 +5571,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「[宿題]{しゅくだい}はもう[全部]{ぜんぶ}やってしまいました。」 mean?",
       options:[
-        {t:"I’ve already done all my homework.", ok:true, why:"～てしまう here means completely finished, helped by もう and [全部]{ぜんぶ}."},
-        {t:"I’ll do all my homework in advance.", why:"That would be ～ておきます."},
-        {t:"I have to do all my homework.", why:"That would be ～なければなりません."},
-        {t:"I don’t have to do my homework.", why:"That would be ～なくてもいいです."}
+        {t:"I’ve already done all my homework.", ok:true, why:"Here ～てしまう means that something is completely finished. もう and [全部]{ぜんぶ} show this too."},
+        {t:"I’ll do all my homework in advance.", why:"“I’ll do it in advance” would be ～ておきます."},
+        {t:"I have to do all my homework.", why:"“I have to do it” would be ～なければなりません."},
+        {t:"I don’t have to do my homework.", why:"“I don’t have to do it” would be ～なくてもいいです."}
       ]
     },
     {
@@ -5583,10 +5583,10 @@ ICA.addUnit({
       level:2,
       q:"What is the casual form of [忘]{わす}れてしまった (I forgot, oops)?",
       options:[
-        {t:"[忘]{わす}れちゃった", ok:true, why:"～てしまった → ～ちゃった."},
+        {t:"[忘]{わす}れちゃった", ok:true, why:"In casual speech, ～てしまった becomes ～ちゃった."},
         {t:"[忘]{わす}れじゃった", why:"～じゃう is only for verbs whose て-form ends in で, such as [飲]{の}んで → [飲]{の}んじゃう."},
-        {t:"[忘]{わす}れとった", why:"～とく is the contraction of ～ておく, not ～てしまう (and its past is ～といた)."},
-        {t:"[忘]{わす}れてちゃった", why:"The contraction replaces てしま with ちゃ; the て doesn’t stay."}
+        {t:"[忘]{わす}れとった", why:"～とく is short for ～ておく, not for ～てしまう (and its past is ～といた)."},
+        {t:"[忘]{わす}れてちゃった", why:"ちゃ replaces てしま, so the て disappears too."}
       ]
     },
     {
@@ -5595,10 +5595,10 @@ ICA.addUnit({
       level:2,
       q:"Before a party, you ask a roommate to put the drinks in the fridge so they are cold in time. Which do you say?",
       options:[
-        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れておいてください。", ok:true, why:"～ておく: do it now so it’s ready for later."},
-        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れなくてもいいです。", why:"This says it isn’t necessary, the opposite of your request."},
-        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れてはいけません。", why:"This forbids it."},
-        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れてしまいました。", why:"This is a past statement (“I’ve put them in”, perhaps with regret), not a request."}
+        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れておいてください。", ok:true, why:"With ～ておく, you ask your roommate to do it now so that the drinks are ready later."},
+        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れなくてもいいです。", why:"This says that it isn’t necessary, which is the opposite of your request."},
+        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れてはいけません。", why:"This forbids your roommate to put the drinks in the fridge."},
+        {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れてしまいました。", why:"This is a statement about the past (“I’ve put them in”, perhaps with regret). You want to make a request."}
       ]
     },
     {
@@ -5607,10 +5607,10 @@ ICA.addUnit({
       level:3,
       q:"Toby arrives late to a meeting and says 「[遅]{おそ}くなってしまって、すみません。」 What does ～てしまって add?",
       options:[
-        {t:"Regret: he is sorry he was late.", ok:true, why:"～てしまう often shows regret for something unfortunate, which suits an apology."},
-        {t:"That he was late on purpose.", why:"～てしまう suggests the opposite: it happened against his wishes."},
-        {t:"That he prepared in advance to be late.", why:"That idea belongs to ～ておく, and it doesn’t fit here."},
-        {t:"That he must be late.", why:"Obligation would need ～なければならない."}
+        {t:"Regret: he is sorry he was late.", ok:true, why:"～てしまう often shows that you regret something unfortunate, so it suits an apology."},
+        {t:"That he was late on purpose.", why:"～てしまう suggests the opposite. Toby didn’t want to be late."},
+        {t:"That he prepared in advance to be late.", why:"You’d use ～ておく for something prepared in advance, and it doesn’t fit here."},
+        {t:"That he must be late.", why:"For “must”, he’d need ～なければならない."}
       ]
     },
     {
@@ -5620,8 +5620,8 @@ ICA.addUnit({
       q:"Which sentence would sound too casual in an email to a teacher?",
       options:[
         {t:"[明日]{あした}までにレポートを[出]{だ}さなきゃいけません。", ok:true, why:"～なきゃ is a casual contraction. In an email to a teacher, write ～なければなりません."},
-        {t:"[明日]{あした}までにレポートを[出]{だ}さなければなりません。", why:"The full form: suitable for a polite email."},
-        {t:"[明日]{あした}までにレポートを[書]{か}いておきます。", why:"～ておきます is the full form and fine in polite writing."},
+        {t:"[明日]{あした}までにレポートを[出]{だ}さなければなりません。", why:"～なければなりません is the full form, so it suits a polite email."},
+        {t:"[明日]{あした}までにレポートを[書]{か}いておきます。", why:"～ておきます is the full form, so it’s fine in polite writing."},
         {t:"[明日]{あした}までにレポートを[出]{だ}さなくてもいいですか。", why:"～なくてもいいですか (“Is it all right if I don’t…?”) is polite and fine in an email."}
       ]
     },
@@ -5631,10 +5631,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「[明日]{あした}は[雨]{あめ}かもしれません。」 mean?",
       options:[
-        {t:"It may rain tomorrow.", ok:true, why:"かもしれません marks a possibility the speaker isn’t sure about."},
-        {t:"It will rain tomorrow.", why:"That would be a plain statement: [明日]{あした}は雨です."},
-        {t:"It probably won’t rain tomorrow.", why:"That would be [明日]{あした}はたぶん雨は[降]{ふ}らないでしょう. かもしれません is positive: it may rain."},
-        {t:"It didn’t rain yesterday.", why:"[明日]{あした} is tomorrow, and nothing here is negative or past."}
+        {t:"It may rain tomorrow.", ok:true, why:"With かもしれません, the speaker says that something is possible but isn’t sure about it."},
+        {t:"It will rain tomorrow.", why:"If the speaker were certain, it would be a plain statement: [明日]{あした}は雨です."},
+        {t:"It probably won’t rain tomorrow.", why:"“It probably won’t rain” would be [明日]{あした}はたぶん雨は[降]{ふ}らないでしょう. かもしれません is positive here: it may rain."},
+        {t:"It didn’t rain yesterday.", why:"[明日]{あした} means tomorrow, and the sentence isn’t negative or past."}
       ]
     },
     {
@@ -5643,10 +5643,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “Yến is probably free”?",
       options:[
-        {t:"イエンさんは[暇]{ひま}でしょう。", ok:true, why:"な-adjectives take でしょう directly."},
-        {t:"イエンさんは[暇]{ひま}だでしょう。", why:"No だ before でしょう."},
-        {t:"イエンさんは[暇]{ひま}なでしょう。", why:"な goes before nouns, ので and んです, not before でしょう."},
-        {t:"イエンさんは[暇]{ひま}ましょう。", why:"ましょう means “let’s” and follows a verb stem. A guess uses でしょう."}
+        {t:"イエンさんは[暇]{ひま}でしょう。", ok:true, why:"You can put でしょう directly after a な-adjective."},
+        {t:"イエンさんは[暇]{ひま}だでしょう。", why:"だ can’t go before でしょう."},
+        {t:"イエンさんは[暇]{ひま}なでしょう。", why:"な goes before nouns, ので and んです, but not before でしょう."},
+        {t:"イエンさんは[暇]{ひま}ましょう。", why:"ましょう means “let’s” and follows a verb stem. To make a guess, use でしょう."}
       ]
     },
     {
@@ -5655,10 +5655,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the correct way to say “You’d better not go”?",
       options:[
-        {t:"[行]{い}かないほうがいいです。", ok:true, why:"Negative advice uses the plain non-past ない-form + ほうがいい."},
-        {t:"[行]{い}かなかったほうがいいです。", why:"The past negative isn’t used for advice. Use 行かないほうがいい."},
+        {t:"[行]{い}かないほうがいいです。", ok:true, why:"For negative advice, use the plain non-past ない-form + ほうがいい."},
+        {t:"[行]{い}かなかったほうがいいです。", why:"You don’t use the past negative for advice. Use 行かないほうがいい."},
         {t:"[行]{い}かないでほうがいいです。", why:"～ないで is for requests (行かないでください). Before ほうがいい, use 行かない."},
-        {t:"[行]{い}ったほうがよくないです。", why:"Literally “having gone is not good”: this is not how Japanese gives advice. Negative advice is 行かないほうがいいです."}
+        {t:"[行]{い}ったほうがよくないです。", why:"Literally, this says “having gone is not good”, and people don’t give advice this way in Japanese. Use 行かないほうがいいです."}
       ]
     },
     {
@@ -5667,8 +5667,8 @@ ICA.addUnit({
       level:2,
       q:"In a clothing store, you want to try on a jacket. What do you ask?",
       options:[
-        {t:"この[上着]{うわぎ}、[着]{き}てみてもいいですか。", ok:true, why:"～てみる (try and see) + てもいいですか (may I): May I try this on?"},
-        {t:"この[上着]{うわぎ}、[着]{き}ようとしてもいいですか。", why:"～ようとする means “attempt, struggle to”, which sounds as if putting it on is a battle."},
+        {t:"この[上着]{うわぎ}、[着]{き}てみてもいいですか。", ok:true, why:"～てみる (try and see) + てもいいですか (may I) gives you “May I try this on?”"},
+        {t:"この[上着]{うわぎ}、[着]{き}ようとしてもいいですか。", why:"～ようとする means “attempt, struggle to”. It would sound as if you had to fight with the jacket to put it on."},
         {t:"この[上着]{うわぎ}、[着]{き}たほうがいいですか。", why:"This asks for advice: “Should I wear this jacket?”"},
         {t:"この[上着]{うわぎ}、[着]{き}るでしょうか。", why:"This sounds like “Will (someone) probably wear this?”, not a request to try it on."}
       ]
@@ -5679,13 +5679,13 @@ ICA.addUnit({
       level:2,
       q:"Toby hands you a manga and says, with a rising voice: 「これ、おもしろいでしょう？」 What does he mean?",
       options:[
-        {t:"This is fun, isn’t it?", ok:true, why:"A rising でしょう？ checks that the listener agrees: he expects you to say yes."},
+        {t:"This is fun, isn’t it?", ok:true, why:"Toby’s voice rises on でしょう？, so he’s checking that you agree. He expects you to say yes."},
         {
           t:"This will probably be fun, I guess.",
-          why:"A guess would have a falling voice, and with something you are both looking at, でしょう？ is a check."
+          why:"For a guess, his voice would fall. You’re both looking at the manga, so でしょう？ checks that you agree."
         },
-        {t:"Is this fun? (he has no idea)", why:"A neutral question would be おもしろいですか. でしょう？ shows he expects a yes."},
-        {t:"Let’s read this.", why:"“Let’s” is ～ましょう, with a verb. でしょう is a different word."}
+        {t:"Is this fun? (he has no idea)", why:"For a neutral question, he’d say おもしろいですか. でしょう？ shows that he expects a yes."},
+        {t:"Let’s read this.", why:"“Let’s” is ～ましょう, and it needs a verb. でしょう is a different word."}
       ]
     },
     {
@@ -5694,10 +5694,10 @@ ICA.addUnit({
       level:3,
       q:"Aoi has a presentation tomorrow and has hardly slept for two nights. Mariya wants to give her friendly advice. Which is best?",
       options:[
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"た-form + ほうがいい: friendly advice, in casual speech that suits two roommates."},
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}ないほうがいいよ。", why:"This advises the opposite: “you’d better not go to bed early”."},
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}てみたほうがいいよ。", why:"～てみる (try and see) adds an odd “experiment” feeling. Plain advice is [寝]{ね}たほうがいい."},
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}なければなりません。", why:"This states an obligation in a formal style, which sounds stiff and bossy between friends."}
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"The た-form + ほうがいい gives friendly advice. The casual style suits two roommates."},
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}ないほうがいいよ。", why:"This gives the opposite advice: “you’d better not go to bed early”."},
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}てみたほうがいいよ。", why:"With ～てみる (try and see), going to bed sounds like an experiment, which is odd here. For plain advice, say [寝]{ね}たほうがいい."},
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}なければなりません。", why:"This says in a formal style that Aoi must go to bed. Between friends, it sounds stiff and bossy."}
       ]
     },
     {
@@ -5706,10 +5706,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito says: 「[新]{あたら}しいレシピで[作]{つく}ってみた。」 What did he do?",
       options:[
-        {t:"He cooked from a new recipe to try it out.", ok:true, why:"～てみた: he tried it out to see how it would turn out."},
-        {t:"He tried hard to cook from a new recipe, but failed.", why:"An attempt that fails would be [作]{つく}ろうとしたけど、できなかった."},
-        {t:"He wants to cook from a new recipe.", why:"That would be [作]{つく}ってみたい. みた is past."},
-        {t:"He will probably cook from a new recipe.", why:"That would be [作]{つく}るでしょう. [作]{つく}ってみた reports something done."}
+        {t:"He cooked from a new recipe to try it out.", ok:true, why:"With ～てみた, Kaito says that he tried it out to see how it would turn out."},
+        {t:"He tried hard to cook from a new recipe, but failed.", why:"If he had tried and failed, he’d say [作]{つく}ろうとしたけど、できなかった."},
+        {t:"He wants to cook from a new recipe.", why:"“He wants to” would be [作]{つく}ってみたい. みた is past."},
+        {t:"He will probably cook from a new recipe.", why:"“He will probably” would be [作]{つく}るでしょう. With [作]{つく}ってみた, he has already done it."}
       ]
     },
     {
@@ -5718,8 +5718,8 @@ ICA.addUnit({
       level:3,
       q:"Which sentence uses ～てみる correctly?",
       options:[
-        {t:"[日本]{にほん}の[歌]{うた}を[歌]{うた}ってみました。[楽]{たの}しかったです。", ok:true, why:"He tried singing to see what it was like, and says how it was."},
-        {t:"[起]{お}きてみましたが、[起]{お}きられませんでした。", why:"A failed attempt uses ～ようとする: [起]{お}きようとしましたが…"},
+        {t:"[日本]{にほん}の[歌]{うた}を[歌]{うた}ってみました。[楽]{たの}しかったです。", ok:true, why:"The speaker tried singing to see what it was like, and then says how it was."},
+        {t:"[起]{お}きてみましたが、[起]{お}きられませんでした。", why:"For a failed attempt, use ～ようとする: [起]{お}きようとしましたが…"},
         {t:"[日本]{にほん}の[歌]{うた}を[歌]{うた}ってみりました。", why:"みる is an ichidan verb, so its polite past is みました: [歌]{うた}ってみました."},
         {t:"[日本]{にほん}の[歌]{うた}を[歌]{うた}いてみました。", why:"The て-form of [歌]{うた}う is [歌]{うた}って (う → って)."}
       ]
@@ -5730,10 +5730,10 @@ ICA.addUnit({
       level:1,
       q:"Which word goes most naturally at the start of a sentence ending in ～かもしれません?",
       options:[
-        {t:"もしかしたら", ok:true, why:"もしかしたら (possibly) matches the uncertainty of かもしれません."},
-        {t:"きっと", why:"きっと (surely) goes with でしょう or a firm statement, not with “maybe”."},
-        {t:"ぜったい", why:"ぜったい (absolutely) clashes with the uncertainty of かもしれません."},
-        {t:"かならず", why:"かならず (without fail) clashes with “maybe”."}
+        {t:"もしかしたら", ok:true, why:"もしかしたら (possibly) fits かもしれません, because both show that you aren’t sure."},
+        {t:"きっと", why:"きっと (surely) goes with でしょう or a firm statement. It doesn’t fit “maybe”."},
+        {t:"ぜったい", why:"ぜったい (absolutely) doesn’t fit かもしれません, which shows that you aren’t sure."},
+        {t:"かならず", why:"かならず means “without fail”, so it doesn’t fit “maybe”."}
       ]
     },
     {
@@ -5742,10 +5742,10 @@ ICA.addUnit({
       level:1,
       q:"[帰]{かえ}る (go home) is a godan verb ([帰]{かえ}ります). What is its potential form?",
       options:[
-        {t:"[帰]{かえ}れる", ok:true, why:"Godan: る moves to the え row (れ) and る is added: [帰]{かえ}れる."},
+        {t:"[帰]{かえ}れる", ok:true, why:"[帰]{かえ}る is godan, so る moves to the え row (れ) and you add る: [帰]{かえ}れる."},
         {t:"[帰]{かえ}られる", why:"られる is for ichidan verbs. [帰]{かえ}ります shows that [帰]{かえ}る is godan."},
-        {t:"[帰]{かえ}りれる", why:"The potential doesn’t use the ます stem. Move the last kana to the え row: [帰]{かえ}れる."},
-        {t:"[帰]{かえ}るれる", why:"The last kana changes; it isn’t kept: る → れ, then る."}
+        {t:"[帰]{かえ}りれる", why:"You don’t use the ます stem for the potential. Move the last kana to the え row: [帰]{かえ}れる."},
+        {t:"[帰]{かえ}るれる", why:"You kept the last kana, but it has to change. る becomes れ, and then you add る."}
       ]
     },
     {
@@ -5754,10 +5754,10 @@ ICA.addUnit({
       level:3,
       q:"Oluwa is asked 「[土曜日]{どようび}も来られますか。」 He can’t come on Saturdays. What does he answer?",
       options:[
-        {t:"すみません、[土曜日]{どようび}はこられません。", ok:true, why:"The polite negative potential of [来]{く}る: [来]{こ}られません, read こ."},
+        {t:"すみません、[土曜日]{どようび}はこられません。", ok:true, why:"This is the polite negative of the potential of [来]{く}る: [来]{こ}られません, read with こ."},
         {t:"すみません、[土曜日]{どようび}はきられません。", why:"In the potential, [来]{く}る is read こ: [来]{こ}られません."},
         {t:"すみません、[土曜日]{どようび}はこられませんでした。", why:"This is past: “I couldn’t come.” The question is about Saturdays from now on."},
-        {t:"すみません、[土曜日]{どようび}はこられます。", why:"This says he can come, which contradicts すみません and the facts."}
+        {t:"すみません、[土曜日]{どようび}はこられます。", why:"This says that Oluwa can come. That doesn’t fit すみません, and it isn’t true."}
       ]
     },
     {
@@ -5769,7 +5769,7 @@ ICA.addUnit({
         {t:"この[言葉]{ことば}が[分]{わ}かりません。", ok:true, why:"[分]{わ}かる already means “can understand”, so it needs no potential form."},
         {t:"この[言葉]{ことば}が[分]{わ}かれません。", why:"[分]{わ}かる has no potential form. ([分]{わ}かれる is a different verb: “split”.)"},
         {t:"この[言葉]{ことば}が[分]{わ}かることができません。", why:"[分]{わ}かる already contains “can”, so ～ことができる is not used with it."},
-        {t:"この[言葉]{ことば}が[分]{わ}かられません。", why:"There is no such form. Use [分]{わ}かりません."}
+        {t:"この[言葉]{ことば}が[分]{わ}かられません。", why:"This form doesn’t exist. Use [分]{わ}かりません."}
       ]
     },
     {
@@ -5778,10 +5778,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito and Rodrigo are choosing what to eat. Kaito suggests ramen, casually. What does he say?",
       options:[
-        {t:"ラーメンを[食]{た}べよう。", ok:true, why:"Ichidan: [食]{た}べる → [食]{た}べよう, the casual “let’s”."},
+        {t:"ラーメンを[食]{た}べよう。", ok:true, why:"[食]{た}べる is ichidan, so it becomes [食]{た}べよう, the casual “let’s”."},
         {t:"ラーメンを[食]{た}べろう。", why:"[食]{た}べる is ichidan, so it takes よう, not ろう."},
-        {t:"ラーメンを[食]{た}べられる。", why:"This is the potential: “(I) can eat ramen.” It isn’t a suggestion."},
-        {t:"ラーメンを[食]{た}べようです。", why:"The volitional has no です version. Polite “let’s” is [食]{た}べましょう."}
+        {t:"ラーメンを[食]{た}べられる。", why:"This is the potential: “(I) can eat ramen.” Kaito wouldn’t be suggesting anything."},
+        {t:"ラーメンを[食]{た}べようです。", why:"You can’t add です to the volitional. The polite “let’s” is [食]{た}べましょう."}
       ]
     },
     {
@@ -5790,10 +5790,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「[仕事]{しごと}をやめるつもりはありません。」 mean?",
       options:[
-        {t:"I have no intention of quitting my job.", ok:true, why:"～つもりはありません firmly rules something out."},
-        {t:"I’m thinking of quitting my job.", why:"That would be やめようと[思]{おも}っています. つもりはありません is the opposite."},
-        {t:"I quit my job without meaning to.", why:"Nothing here is past or accidental. It is about intentions."},
-        {t:"My job is scheduled to end.", why:"A schedule would use [予定]{よてい}. つもり is a person’s intention."}
+        {t:"I have no intention of quitting my job.", ok:true, why:"With ～つもりはありません, the speaker firmly rules something out."},
+        {t:"I’m thinking of quitting my job.", why:"“I’m thinking of quitting” would be やめようと[思]{おも}っています. つもりはありません means the opposite."},
+        {t:"I quit my job without meaning to.", why:"The sentence isn’t about the past or an accident. It’s about what the speaker intends to do."},
+        {t:"My job is scheduled to end.", why:"For a schedule, you’d use [予定]{よてい}. つもり is a person’s intention."}
       ]
     },
     {
@@ -5805,11 +5805,11 @@ ICA.addUnit({
         {
           t:"It is an intention, but nothing is arranged yet.",
           ok:true,
-          why:"～ようと[思]{おも}っています states an intention softly. A booked trip would more likely use つもり or [予定]{よてい}."
+          why:"～ようと[思]{おも}っています is a soft way to state an intention. For a booked trip, Mariya would more likely use つもり or [予定]{よてい}."
         },
-        {t:"It is a fixed schedule, with tickets already bought.", why:"A fixed schedule would use [予定]{よてい}."},
-        {t:"It is a guess about what someone else will do.", why:"A guess would use the dictionary form + と[思]{おも}う. [行]{い}こう is her own intention."},
-        {t:"It is a trip she has already taken.", why:"The volitional is about the future, not the past."}
+        {t:"It is a fixed schedule, with tickets already bought.", why:"For a fixed schedule, Mariya would use [予定]{よてい}."},
+        {t:"It is a guess about what someone else will do.", why:"For a guess, she’d use the dictionary form + と[思]{おも}う. [行]{い}こう shows her own intention."},
+        {t:"It is a trip she has already taken.", why:"The volitional is about the future, so she hasn’t gone yet."}
       ]
     },
     {
@@ -5819,9 +5819,9 @@ ICA.addUnit({
       q:"Which sentence correctly says “When it rains, the bus is late”?",
       options:[
         {t:"[雨]{あめ}だと、バスが[遅]{おく}れます。", ok:true, why:"A noun needs だ before と: [雨]{あめ}だと."},
-        {t:"[雨]{あめ}と、バスが[遅]{おく}れます。", why:"Without だ, [雨]{あめ}と means “rain and…”. A noun needs だ before conditional と."},
-        {t:"[雨]{あめ}だったと、バスが[遅]{おく}れます。", why:"と follows the non-past: [雨]{あめ}だと."},
-        {t:"[雨]{あめ}ければ、バスが[遅]{おく}れます。", why:"ければ is for い-adjectives. A noun takes なら in the ば slot, or だと with と."}
+        {t:"[雨]{あめ}と、バスが[遅]{おく}れます。", why:"Without だ, [雨]{あめ}と means “rain and…”. A noun needs だ before the conditional と."},
+        {t:"[雨]{あめ}だったと、バスが[遅]{おく}れます。", why:"と follows the non-past, so it’s [雨]{あめ}だと."},
+        {t:"[雨]{あめ}ければ、バスが[遅]{おく}れます。", why:"ければ is for い-adjectives. For a noun, use なら in place of ば, or だと with と."}
       ]
     },
     {
@@ -5830,8 +5830,8 @@ ICA.addUnit({
       level:1,
       q:"What is the ば-form of [行]{い}かない (not go)?",
       options:[
-        {t:"[行]{い}かなければ", ok:true, why:"ない works like an い-adjective: drop い, add ければ."},
-        {t:"[行]{い}かないば", why:"ば doesn’t attach to ない directly. ない → なければ."},
+        {t:"[行]{い}かなければ", ok:true, why:"ない works like an い-adjective, so you drop い and add ければ."},
+        {t:"[行]{い}かないば", why:"You can’t add ば to ない directly. ない becomes なければ."},
         {t:"[行]{い}かないければ", why:"Drop the い of ない first: [行]{い}かなければ."},
         {t:"[行]{い}かなけば", why:"The ending is ければ, not けば: [行]{い}かなければ."}
       ]
@@ -5842,9 +5842,9 @@ ICA.addUnit({
       level:2,
       q:"A friend asks how a new coffee machine works. You explain: “If you press this button, coffee comes out.” Which is most natural?",
       options:[
-        {t:"このボタンを[押]{お}すと、コーヒーが[出]{で}ます。", ok:true, why:"A machine’s automatic result: a typical use of と."},
+        {t:"このボタンを[押]{お}すと、コーヒーが[出]{で}ます。", ok:true, why:"The machine does this automatically every time, so と is a typical choice."},
         {t:"このボタンを[押]{お}すなら、コーヒーが[出]{で}ます。", why:"なら takes up a topic or lets the result come first. For a machine’s result, use と."},
-        {t:"このボタンを[押]{お}したと、コーヒーが[出]{で}ます。", why:"と follows the non-past: [押]{お}すと."},
+        {t:"このボタンを[押]{お}したと、コーヒーが[出]{で}ます。", why:"と follows the non-past, so it’s [押]{お}すと."},
         {t:"このボタンを[押]{お}すば、コーヒーが[出]{で}ます。", why:"ば doesn’t follow the dictionary form. The ば-form is [押]{お}せば."}
       ]
     },
@@ -5854,10 +5854,10 @@ ICA.addUnit({
       level:1,
       q:"What is the たら form of [静]{しず}か (quiet)?",
       options:[
-        {t:"[静]{しず}かだったら", ok:true, why:"A な-adjective: [静]{しず}かだった + ら."},
+        {t:"[静]{しず}かだったら", ok:true, why:"[静]{しず}か is a な-adjective, so its past is [静]{しず}かだった. Then you add ら."},
         {t:"[静]{しず}かたら", why:"たら follows the plain past: [静]{しず}かだった → [静]{しず}かだったら."},
         {t:"[静]{しず}かかったら", why:"かった is for い-adjectives. [静]{しず}か is a な-adjective: だったら."},
-        {t:"[静]{しず}かなったら", why:"This mixes な with たら. The past is [静]{しず}かだった, so [静]{しず}かだったら."}
+        {t:"[静]{しず}かなったら", why:"You mixed な with たら. The past is [静]{しず}かだった, so the たら form is [静]{しず}かだったら."}
       ]
     },
     {
@@ -5866,10 +5866,10 @@ ICA.addUnit({
       level:2,
       q:"Your friend says 「おなかがすいた。」 You answer: “If you’re hungry, shall I make something?” Which fits?",
       options:[
-        {t:"おなかがすいたなら、[何]{なに}か[作]{つく}ろうか。", ok:true, why:"なら takes up what your friend said, and an offer can follow it."},
-        {t:"おなかがすくと、[何]{なに}か[作]{つく}ろうか。", why:"An offer can’t follow と."},
-        {t:"おなかがすいたと、[何]{なに}か[作]{つく}ろうか。", why:"と follows the non-past, and an offer can’t follow it anyway."},
-        {t:"おなかがすいただなら、[何]{なに}か[作]{つく}ろうか。", why:"There is no だ before なら after a verb."}
+        {t:"おなかがすいたなら、[何]{なに}か[作]{つく}ろうか。", ok:true, why:"なら takes up what your friend said, and you can make an offer after it."},
+        {t:"おなかがすくと、[何]{なに}か[作]{つく}ろうか。", why:"[作]{つく}ろうか is an offer, and an offer can’t follow と."},
+        {t:"おなかがすいたと、[何]{なに}か[作]{つく}ろうか。", why:"と follows the non-past. An offer can’t follow it anyway."},
+        {t:"おなかがすいただなら、[何]{なに}か[作]{つく}ろうか。", why:"After a verb, you can’t use だ before なら."}
       ]
     },
     {
@@ -5878,9 +5878,9 @@ ICA.addUnit({
       level:3,
       q:"Which sentence says that the speaker will buy souvenirs **while** on the trip?",
       options:[
-        {t:"[旅行]{りょこう}に[行]{い}ったら、おみやげを[買]{か}います。", ok:true, why:"With たら the trip comes first, so the buying happens during the trip."},
-        {t:"[旅行]{りょこう}に[行]{い}くなら、おみやげを[買]{か}います。", why:"With なら the buying can come before the trip, which isn’t the meaning wanted."},
-        {t:"[旅行]{りょこう}に[行]{い}くと、おみやげを[買]{か}います。", why:"With と this can only be a habit (“whenever I travel…”), not a one-time plan."},
+        {t:"[旅行]{りょこう}に[行]{い}ったら、おみやげを[買]{か}います。", ok:true, why:"With たら, the trip comes first, so the speaker buys the souvenirs during the trip."},
+        {t:"[旅行]{りょこう}に[行]{い}くなら、おみやげを[買]{か}います。", why:"With なら, the speaker could buy the souvenirs before the trip. You’re looking for “while on the trip”."},
+        {t:"[旅行]{りょこう}に[行]{い}くと、おみやげを[買]{か}います。", why:"With と, this can only be a habit (“whenever I travel…”). It can’t be a one-time plan."},
         {t:"[旅行]{りょこう}に[行]{い}けば、おみやげを[買]{か}います。", why:"Going is an action, and the same person then makes a plan. Most speakers prefer たら here."}
       ]
     },
@@ -5890,10 +5890,10 @@ ICA.addUnit({
       level:1,
       q:"Which form can **never** be followed by a request such as ～てください?",
       options:[
-        {t:"と", ok:true, why:"The part after と describes what happens. It can’t be a request."},
-        {t:"たら", why:"たら has no limits on requests: [着]{つ}いたら、[電話]{でんわ}してください."},
-        {t:"なら", why:"Requests can follow なら: [行]{い}くなら、ビザを[取]{と}ってください."},
-        {t:"ば, after a state such as あれば", why:"After a state, a request is fine: [時間]{じかん}があれば、[来]{き}てください."}
+        {t:"と", ok:true, why:"The part after と describes what happens, so it can’t be a request."},
+        {t:"たら", why:"You can always use a request after たら: [着]{つ}いたら、[電話]{でんわ}してください."},
+        {t:"なら", why:"A request can follow なら: [行]{い}くなら、ビザを[取]{と}ってください."},
+        {t:"ば, after a state such as あれば", why:"When the condition is a state, a request is fine: [時間]{じかん}があれば、[来]{き}てください."}
       ]
     },
     {
@@ -5902,13 +5902,13 @@ ICA.addUnit({
       level:2,
       q:"Which is the natural way to give directions: “If you go straight ahead, there’s a bank on the right”?",
       options:[
-        {t:"まっすぐ[行]{い}くと、[右]{みぎ}に[銀行]{ぎんこう}があります。", ok:true, why:"Directions are a typical use of と: the result follows naturally. ([行]{い}けば and [行]{い}ったら are also fine here, but they are not among the options.)"},
+        {t:"まっすぐ[行]{い}くと、[右]{みぎ}に[銀行]{ぎんこう}があります。", ok:true, why:"と is typical in directions, because the result follows naturally. ([行]{い}けば and [行]{い}ったら are also fine here, but they aren’t among the options.)"},
         {
           t:"まっすぐ[行]{い}くだと、[右]{みぎ}に[銀行]{ぎんこう}があります。",
           why:"だ goes before と only after a noun or な-adjective ([雨]{あめ}だと). A verb takes と directly: [行]{い}くと."
         },
-        {t:"まっすぐ[行]{い}ったと、[右]{みぎ}に[銀行]{ぎんこう}があります。", why:"と follows the non-past: [行]{い}くと."},
-        {t:"まっすぐ[行]{い}くだら、[右]{みぎ}に[銀行]{ぎんこう}があります。", why:"There is no form だら. The たら form is [行]{い}ったら."}
+        {t:"まっすぐ[行]{い}ったと、[右]{みぎ}に[銀行]{ぎんこう}があります。", why:"と follows the non-past, so it’s [行]{い}くと."},
+        {t:"まっすぐ[行]{い}くだら、[右]{みぎ}に[銀行]{ぎんこう}があります。", why:"The form だら doesn’t fit [行]{い}く. The たら form is [行]{い}ったら."}
       ]
     },
     {
@@ -5917,10 +5917,10 @@ ICA.addUnit({
       level:1,
       q:"In conversation, when you are not sure which conditional to use, which is usually the safest choice?",
       options:[
-        {t:"たら", ok:true, why:"たら is the most widely usable: requests, plans, “once” and past discoveries can all follow it."},
-        {t:"と", why:"と can’t take requests, invitations or plans after it."},
-        {t:"ば", why:"ば sounds unnatural before a request or plan when the condition is an action."},
-        {t:"なら", why:"なら has a special job: taking up a topic, or putting the result first."}
+        {t:"たら", ok:true, why:"You can use たら in the most situations. Requests, plans, “once” and past discoveries can all follow it."},
+        {t:"と", why:"You can’t use a request, an invitation or a plan after と."},
+        {t:"ば", why:"When the condition is an action, ば sounds unnatural before a request or a plan."},
+        {t:"なら", why:"なら is more limited. You use it to take up a topic or to put the result first."}
       ]
     },
     {
@@ -5929,9 +5929,9 @@ ICA.addUnit({
       level:2,
       q:"Who received the present? 「[田中]{たなか}さんが[妹]{いもうと}にプレゼントをくれました。」",
       options:[
-        {t:"The speaker’s younger sister", ok:true, why:"くれる is used because the sister is on the speaker’s side, and に marks her as the receiver."},
-        {t:"Tanaka-san", why:"Tanaka-san is the giver, marked with が."},
-        {t:"The speaker herself", why:"に[妹]{いもうと} marks the sister as the receiver. She is on the speaker’s side, which is why くれる is used."},
+        {t:"The speaker’s younger sister", ok:true, why:"に marks the sister as the receiver. She’s on the speaker’s side, so くれる is right."},
+        {t:"Tanaka-san", why:"Tanaka-san is marked with が, so Tanaka-san is the giver."},
+        {t:"The speaker herself", why:"The sister is marked with に, so she’s the receiver. The sentence uses くれる because she’s on the speaker’s side."},
         {t:"Someone outside the speaker’s family", why:"くれる is only for gifts that come to the speaker or the speaker’s side."}
       ]
     },
@@ -5942,9 +5942,9 @@ ICA.addUnit({
       q:"Choose the particle for the giver: [私]{わたし}はアナさん___[花]{はな}をもらいました。 (I got flowers from Ana.)",
       options:[
         {t:"に", ok:true, why:"With もらう, the giver is marked with に (or から)."},
-        {t:"が", why:"が would make Ana the subject. The subject of もらう is the receiver, [私]{わたし}."},
-        {t:"を", why:"を already marks the thing received, [花]{はな}."},
-        {t:"で", why:"で marks places and means, not the giver."}
+        {t:"が", why:"が would make Ana the subject. But the subject of もらう is the receiver, [私]{わたし}."},
+        {t:"を", why:"を already marks the thing you received, [花]{はな}."},
+        {t:"で", why:"で marks places and means. It doesn’t mark the giver."}
       ]
     },
     {
@@ -5954,9 +5954,9 @@ ICA.addUnit({
       q:"What does 「[窓]{まど}を[開]{あ}けていただけませんか。」 do?",
       options:[
         {t:"It asks someone, very politely, to open the window.", ok:true, why:"～ていただけませんか is the most polite request in this lesson."},
-        {t:"It offers to open the window for someone.", why:"An offer would be [開]{あ}けましょうか."},
-        {t:"It says that someone opened the window for you.", why:"That would be [開]{あ}けてくださいました. This is a question asking for a favor."},
-        {t:"It says that you can’t open the window.", why:"That would be [開]{あ}けられません. いただけませんか is a polite request."}
+        {t:"It offers to open the window for someone.", why:"To make an offer, you’d say [開]{あ}けましょうか."},
+        {t:"It says that someone opened the window for you.", why:"“Someone opened it for you” would be [開]{あ}けてくださいました. This sentence is a question that asks for a favor."},
+        {t:"It says that you can’t open the window.", why:"“You can’t open it” would be [開]{あ}けられません. いただけませんか is a polite request."}
       ]
     },
     {
@@ -5965,9 +5965,9 @@ ICA.addUnit({
       level:1,
       q:"How do you say “I must come” politely, with [来]{く}る?",
       options:[
-        {t:"こなければなりません", ok:true, why:"Start from the ない-form [来]{こ}ない (read こ), then なければなりません."},
+        {t:"こなければなりません", ok:true, why:"Start from the ない-form [来]{こ}ない (read こ), and change ない to なければなりません."},
         {t:"きなければなりません", why:"The ない-form of [来]{く}る is read こない, so this is こなければ."},
-        {t:"くなければなりません", why:"The ない-form of [来]{く}る is read こない."},
+        {t:"くなければなりません", why:"The ない-form of [来]{く}る is read こない, so the first kana can’t be く."},
         {t:"こないければなりません", why:"Drop the い of ない before ければ: [来]{こ}なければ."}
       ]
     },
@@ -5977,10 +5977,10 @@ ICA.addUnit({
       level:3,
       q:"A: 「[明日]{あした}も[来]{こ}なければなりませんか。」 It isn’t necessary. What does B answer?",
       options:[
-        {t:"いいえ、[来]{こ}なくてもいいですよ。", ok:true, why:"The “no” answer to “must I?” is “you don’t have to”: ～なくてもいいです."},
-        {t:"いいえ、[来]{き}てはいけません。", why:"This bans coming (“you must not come”). The question was only whether it is necessary."},
-        {t:"はい、[来]{こ}なくてもいいです。", why:"はい agrees that you must come, then says you don’t have to: the two parts contradict."},
-        {t:"いいえ、[来]{こ}なければなりません。", why:"いいえ followed by “you must come” contradicts itself."}
+        {t:"いいえ、[来]{こ}なくてもいいですよ。", ok:true, why:"When the answer to “must I?” is no, you say “you don’t have to”: ～なくてもいいです."},
+        {t:"いいえ、[来]{き}てはいけません。", why:"This forbids A to come (“you must not come”). A only asked whether it’s necessary."},
+        {t:"はい、[来]{こ}なくてもいいです。", why:"With はい, B agrees that A must come, but then says that A doesn’t have to. The two parts contradict each other."},
+        {t:"いいえ、[来]{こ}なければなりません。", why:"B says no with いいえ but then says “you must come”, so the answer contradicts itself."}
       ]
     },
     {
@@ -5989,10 +5989,10 @@ ICA.addUnit({
       level:2,
       q:"What is the casual form of [読]{よ}んでおく (read in advance)?",
       options:[
-        {t:"[読]{よ}んどく", ok:true, why:"After a で て-form, ～でおく becomes ～どく."},
-        {t:"[読]{よ}んとく", why:"With で, the casual form uses ど, not と: [読]{よ}んどく."},
-        {t:"[読]{よ}んじゃう", why:"That is the casual ～でしまう: finished, or oops."},
-        {t:"[読]{よ}んでく", why:"That is a short form of [読]{よ}んでいく, a different pattern."}
+        {t:"[読]{よ}んどく", ok:true, why:"When the て-form ends in で, ～でおく becomes ～どく."},
+        {t:"[読]{よ}んとく", why:"The て-form ends in で, so the casual form has ど, not と: [読]{よ}んどく."},
+        {t:"[読]{よ}んじゃう", why:"じゃう is the casual form of ～でしまう, which means finished, or oops."},
+        {t:"[読]{よ}んでく", why:"[読]{よ}んでく is short for [読]{よ}んでいく, which is a different pattern."}
       ]
     },
     {
@@ -6002,9 +6002,9 @@ ICA.addUnit({
       q:"Which sentence says “It may be cold tomorrow”?",
       options:[
         {t:"[明日]{あした}は[寒]{さむ}いかもしれません。", ok:true, why:"An い-adjective keeps its い before かもしれません."},
-        {t:"[明日]{あした}は[寒]{さむ}いだかもしれません。", why:"No だ before かもしれません."},
-        {t:"[明日]{あした}は[寒]{さむ}かもしれません。", why:"An い-adjective keeps its final い: [寒]{さむ}い."},
-        {t:"[明日]{あした}は[寒]{さむ}くかもしれません。", why:"The plain form [寒]{さむ}い goes before かもしれません, not [寒]{さむ}く."}
+        {t:"[明日]{あした}は[寒]{さむ}いだかもしれません。", why:"だ can’t go before かもしれません."},
+        {t:"[明日]{あした}は[寒]{さむ}かもしれません。", why:"An い-adjective keeps its final い, so it’s [寒]{さむ}い."},
+        {t:"[明日]{あした}は[寒]{さむ}くかもしれません。", why:"Before かもしれません, use the plain form [寒]{さむ}い, not [寒]{さむ}く."}
       ]
     },
     {
@@ -6013,10 +6013,10 @@ ICA.addUnit({
       level:3,
       q:"A forecaster says 「[午後]{ごご}は[晴]{は}れるでしょう。」 What is she doing?",
       options:[
-        {t:"Making a fairly confident guess", ok:true, why:"でしょう marks a probable future, which is why forecasts use it."},
-        {t:"Inviting people to go out in the afternoon", why:"That would be ～ましょう. でしょう is a guess."},
-        {t:"Stating a fact that is certain", why:"A certain fact would be [晴]{は}れます. でしょう adds “probably”."},
-        {t:"Asking listeners about the weather", why:"A polite question would end in でしょうか."}
+        {t:"Making a fairly confident guess", ok:true, why:"でしょう says that something will probably happen, which is why forecasters use it."},
+        {t:"Inviting people to go out in the afternoon", why:"To invite people, she’d say ～ましょう. でしょう is a guess."},
+        {t:"Stating a fact that is certain", why:"If it were certain, she’d say [晴]{は}れます. でしょう adds “probably”."},
+        {t:"Asking listeners about the weather", why:"If she were asking politely, the sentence would end in でしょうか."}
       ]
     },
     {
@@ -6027,8 +6027,8 @@ ICA.addUnit({
       options:[
         {t:"[先生]{せんせい}に[聞]{き}いてみたらどうですか。", ok:true, why:"～てみる (try and see) + たらどうですか makes a gentle suggestion."},
         {t:"[先生]{せんせい}に[聞]{き}こうとしたらどうですか。", why:"～ようとする means “try hard, attempt”. For “give it a try”, use ～てみる."},
-        {t:"[先生]{せんせい}に[聞]{き}いてみなければなりません。", why:"This says “I have to try asking the teacher”: an obligation, not a suggestion."},
-        {t:"[先生]{せんせい}に[聞]{き}いてしまいましたか。", why:"～てしまう is about finishing or regret, not a suggestion."}
+        {t:"[先生]{せんせい}に[聞]{き}いてみなければなりません。", why:"This says “I have to try asking the teacher”. It’s something you must do, not a suggestion."},
+        {t:"[先生]{せんせい}に[聞]{き}いてしまいましたか。", why:"～てしまう is about finishing or regret. You can’t make a suggestion with it."}
       ]
     }
   ]

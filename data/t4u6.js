@@ -116,54 +116,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l1-x1", type:"sort", q:"Is each of these a topic, or a research question someone could answer with evidence?", buckets:["Topic (still too open)","Research question"], items:[
-      {t:"Food waste in restaurants", b:0, why:"It names an area but says nothing about what will be found out, about whom, or where."},
-      {t:"How much edible food do 20 restaurants in one city throw away in a typical week, by type of food?", b:1, why:"It says what will be measured, for which restaurants, where and over what period."},
-      {t:"Women in engineering", b:0, why:"An important area, but there is no specific question yet: careers? pay? education? which country?"},
-      {t:"Is the share of women among engineering graduates in one country different in 2024 from 2004?", b:1, why:"A comparative question with a clear group, place and two time points; existing statistics could answer it."},
-      {t:"Traditional medicine", b:0, why:"A topic with no stated aspect, place, group or question."},
-      {t:"How do patients at one rural clinic decide whether to use traditional remedies alongside prescribed medicine?", b:1, why:"An exploratory question with a clear group and setting, suitable for interviews."}
+      {t:"Food waste in restaurants", b:0, why:"This names an area, but it doesn’t say what will be found out, about whom, or where."},
+      {t:"How much edible food do 20 restaurants in one city throw away in a typical week, by type of food?", b:1, why:"The question says what will be measured, for which restaurants, where and over what period."},
+      {t:"Women in engineering", b:0, why:"Women in engineering is an important area, but there’s no specific question yet. Is it about careers, pay or education, and in which country?"},
+      {t:"Is the share of women among engineering graduates in one country different in 2024 from 2004?", b:1, why:"This question compares a clear group in one place at two points in time, and existing statistics could answer it."},
+      {t:"Traditional medicine", b:0, why:"“Traditional medicine” is only a topic. It doesn’t state an aspect, a place, a group or a question."},
+      {t:"How do patients at one rural clinic decide whether to use traditional remedies alongside prescribed medicine?", b:1, why:"This is an exploratory question with a clear group and setting, so it would work well for interviews."}
     ]},
     {id:"t4u6-l1-x2", type:"match", q:"Match each question to its type.", pairs:[
-      ["What share of households in one district have a working toilet?","Descriptive","It asks how much or how common something is in one population."],
-      ["Do apprentices and university graduates in the same trade earn different starting salaries?","Comparative","It compares two groups on one outcome."],
-      ["Is the number of trees on a street related to summer street temperature?","Relational","It asks whether two variables go together, without claiming that one causes the other."],
-      ["Does adding a free lunch to an adult literacy class increase how many people finish it?","Causal","It asks whether one change produces another, which needs a design that rules out other explanations."],
-      ["How do refugee families experience their first school year in a new country?","Exploratory","It asks about experiences and meanings that aren’t yet known well enough to measure."]
+      ["What share of households in one district have a working toilet?","Descriptive","The question asks how common working toilets are in one population, the households of one district."],
+      ["Do apprentices and university graduates in the same trade earn different starting salaries?","Comparative","Two groups, apprentices and graduates, are compared on one outcome: their starting salary."],
+      ["Is the number of trees on a street related to summer street temperature?","Relational","The question asks whether trees and temperature go together. It doesn’t claim that one causes the other."],
+      ["Does adding a free lunch to an adult literacy class increase how many people finish it?","Causal","The question asks whether one change (the free lunch) produces another. To answer it, you need a design that rules out other explanations."],
+      ["How do refugee families experience their first school year in a new country?","Exploratory","The question asks about experiences and meanings that aren’t yet known well enough to measure."]
     ]},
     {id:"t4u6-l1-x3", type:"mcq", q:"Tomás is a student with six months and no budget. Which version of his question passes the **Feasible** test best?", options:[
-      {t:"How do part-time students at his college balance work and study? (about 15 interviews)", ok:true, why:"Yes. He can reach these students, 15 interviews fit in six months, and it needs no money beyond his time."},
-      {t:"How do all university students in his country balance work and study? (a national survey)", why:"A national study needs a large random sample, funding and a team. Interesting, but not feasible for one student in six months."},
-      {t:"Does part-time work cause lower grades among students worldwide?", why:"A worldwide causal question would need huge data and a strong causal design. Not feasible here, and the causal claim would be hard to support."},
-      {t:"What have students thought about work throughout history?", why:"Far too broad: no clear group, place, period or sources."}
+      {t:"How do part-time students at his college balance work and study? (about 15 interviews)", ok:true, why:"Tomás can reach these students, 15 interviews fit in six months, and the study costs nothing but his time."},
+      {t:"How do all university students in his country balance work and study? (a national survey)", why:"A national study needs a large random sample, funding and a team. The question is interesting, but one student can’t do it in six months."},
+      {t:"Does part-time work cause lower grades among students worldwide?", why:"A worldwide question about causes would need huge amounts of data and a strong causal design. Tomás can’t do that here, and the causal claim would be hard to support."},
+      {t:"What have students thought about work throughout history?", why:"This version is far too broad, because it has no clear group, place, period or sources."}
     ]},
     {id:"t4u6-l1-x4", type:"match", q:"A study asks: “In adults with long-term back pain (1), does a weekly online exercise class (2), compared with an exercise handout (3), reduce pain scores after three months (4)?” Match each numbered part to its PICO letter.", pairs:[
-      ["(1) Adults with long-term back pain","P: population","These are the people the question is about."],
-      ["(2) A weekly online exercise class","I: intervention","This is the action being tested."],
-      ["(3) An exercise handout","C: comparison","This is what the intervention is compared with."],
-      ["(4) Pain scores after three months","O: outcome","This is the result that will be measured."]
+      ["(1) Adults with long-term back pain","P: population","Adults with long-term back pain are the people the question is about."],
+      ["(2) A weekly online exercise class","I: intervention","The online exercise class is the action being tested."],
+      ["(3) An exercise handout","C: comparison","The handout is what the exercise class is compared with."],
+      ["(4) Pain scores after three months","O: outcome","The pain scores are the result that will be measured."]
     ]},
     {id:"t4u6-l1-x5", type:"mcq", q:"Lucía wants to review what is known about how long-distance truck drivers experience fatigue, using interview and focus-group studies. Which framework fits her search best?", options:[
-      {t:"SPIDER", ok:true, why:"Right. SPIDER (Sample, Phenomenon of Interest, Design, Evaluation, Research type) was designed for finding qualitative and mixed methods studies about experiences."},
-      {t:"PICO", why:"PICO suits questions about the effect of an intervention compared with something else. Lucía has no intervention or comparison; she wants experiences."},
-      {t:"PECO", why:"PECO is for the effect of an exposure on an outcome, such as noise on blood pressure. Her question is about experiences, not effects."},
-      {t:"FINER", why:"FINER checks whether a question is a good one; it doesn’t break a question into searchable parts."}
+      {t:"SPIDER", ok:true, why:"SPIDER (Sample, Phenomenon of Interest, Design, Evaluation, Research type) was designed for finding qualitative and mixed methods studies about experiences."},
+      {t:"PICO", why:"PICO suits questions about the effect of an intervention compared with something else. Lucía has no intervention or comparison, because she wants to know about experiences."},
+      {t:"PECO", why:"PECO is for the effect of an exposure on an outcome, such as noise on blood pressure. Lucía is asking about experiences, not effects."},
+      {t:"FINER", why:"FINER helps you check whether a question is a good one. It doesn’t break the question into parts you can search for."}
     ]},
     {id:"t4u6-l1-x6", type:"spot", q:"Kenji drafted this plan. Tap each part with a **problem**.", ask:"a problem", parts:[
-      {t:"Topic: community gardens in one city.", flag:false, why:"Starting from a topic is fine; it just needs narrowing, which he goes on to do."},
+      {t:"Topic: community gardens in one city.", flag:false, why:"It’s fine to start from a topic. It just needs narrowing, and Kenji goes on to do that."},
       " ",
-      {t:"Question: Should the council fund more community gardens?", flag:true, why:"A value question. Evidence can inform it, but can’t settle it. A researchable version: “What do gardeners say they gain from the three council-funded gardens?” or “Who uses the gardens, and how often?”"},
+      {t:"Question: Should the council fund more community gardens?", flag:true, why:"“Should” makes this a value question. Evidence can inform it but can’t settle it. Kenji could research “What do gardeners say they gain from the three council-funded gardens?” or “Who uses the gardens, and how often?”"},
       " ",
-      {t:"Sub-question: Who uses the three gardens, and how often?", flag:false, why:"A clear descriptive question he could answer by counting visits or with a short survey."},
+      {t:"Sub-question: Who uses the three gardens, and how often?", flag:false, why:"This is a clear descriptive question. Kenji could answer it by counting visits or with a short survey."},
       " ",
-      {t:"Sub-question: Do gardens cause better health and lower crime in the city?", flag:true, why:"Two questions in one, both causal and city-wide. His small study of three gardens can’t support either claim."},
+      {t:"Sub-question: Do gardens cause better health and lower crime in the city?", flag:true, why:"These are two questions in one, and both ask about causes across the whole city. Kenji’s small study of three gardens can’t support either claim."},
       " ",
-      {t:"Method: short interviews with 12 gardeners who agree to take part.", flag:false, why:"A reasonable, feasible method for learning what gardens mean to the people who use them."}
+      {t:"Method: short interviews with 12 gardeners who agree to take part.", flag:false, why:"Short interviews are a reasonable, feasible way to learn what the gardens mean to the people who use them."}
     ]},
     {id:"t4u6-l1-x7", type:"mcq", q:"Fatima’s question is: “Does owning a dog increase how much older adults walk?” She plans one survey asking older adults whether they own a dog and how much they walk. What is the best advice?", options:[
-      {t:"Reword it as a relational question, or choose a design that can test cause.", ok:true, why:"Yes. A relational version is “Is dog ownership associated with walking?” One survey at one time can show that the two go together, but not which causes which, or whether something else (such as health) explains both."},
-      {t:"Keep the question; a large enough survey proves cause.", why:"Size doesn’t fix the problem. A huge survey still shows only an association."},
-      {t:"Drop the walking part of the question, because walking can’t be measured well.", why:"Walking can be measured (questions, step counters). The issue is the causal wording."},
-      {t:"Add “in the world” so the question is more relevant.", why:"That makes it less feasible and doesn’t fix the mismatch between a causal question and a one-time survey."}
+      {t:"Reword it as a relational question, or choose a design that can test cause.", ok:true, why:"A relational version is “Is dog ownership associated with walking?” One survey at one time can show that the two go together. It can’t show which causes which, or whether something else (such as health) explains both."},
+      {t:"Keep the question; a large enough survey proves cause.", why:"A bigger survey doesn’t fix the problem. Even a huge one still shows only an association."},
+      {t:"Drop the walking part of the question, because walking can’t be measured well.", why:"Fatima can measure walking with questions or step counters. The problem is the causal wording."},
+      {t:"Add “in the world” so the question is more relevant.", why:"Adding “in the world” makes the study less feasible. Fatima would still have a causal question and a one-time survey that can’t answer it."}
     ]},
     {id:"t4u6-l1-x8", type:"explain", q:"Luis’s draft research question is “Does technology help farmers?” Explain what’s weak about it, and show how you would narrow it into a question evidence could answer.", size:"3–4 sentences", hint:"Add who, what exactly, where and when, and watch the verb.", model:"It’s really a topic: “technology” and “help” could mean almost anything, and there’s no population, place or time, so no study could ever finish answering it. “Help” also implies cause, which needs a strong design. I’d narrow it by adding who, what exactly, where and when, for example: “Among smallholder maize farmers in two districts, is using a mobile weather-alert service associated with planting dates in the 2026 season?” That names the people, the technology and the outcome, and is honest that it’s relational.", points:["Says the draft is too broad (vague terms, no population, place or time)", "Notes that “help” is a causal verb", "Narrows by adding who, what, where or when", "Gives a revised question that evidence could answer"]}
    ],
@@ -256,55 +256,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l2-x1", type:"order", q:"Put these steps in the order a theory-testing (deductive) study follows them.", items:[
-      {t:"Choose a theory that might explain the problem", why:"Deductive research starts from an existing explanation."},
-      {t:"Derive a hypothesis: what the theory predicts should happen in your setting", why:"The prediction comes from the theory, so it can only be written once a theory is chosen."},
-      {t:"Operationalize: define the concepts in the hypothesis and choose indicators to measure them", why:"Before collecting anything, you decide exactly how each concept in the prediction will be measured."},
-      {t:"Collect data with those measures", why:"Data collection uses the indicators you chose."},
-      {t:"Analyze the data to see whether the prediction holds", why:"Analysis compares what you found with what the hypothesis predicted."},
-      {t:"Decide what the result means for the theory", why:"Last, the result supports, challenges or refines the theory, which closes the cycle."}
+      {t:"Choose a theory that might explain the problem", why:"Deductive research starts from an existing explanation, so you need a theory first."},
+      {t:"Derive a hypothesis: what the theory predicts should happen in your setting", why:"The prediction comes from the theory, so you can only write it once you’ve chosen a theory."},
+      {t:"Operationalize: define the concepts in the hypothesis and choose indicators to measure them", why:"Before you collect anything, you decide how each concept in the prediction will be measured."},
+      {t:"Collect data with those measures", why:"You collect the data with the indicators you chose in the step before."},
+      {t:"Analyze the data to see whether the prediction holds", why:"In the analysis, you compare what you found with what the hypothesis predicted."},
+      {t:"Decide what the result means for the theory", why:"At the end, you decide whether the result supports, challenges or refines the theory. That closes the cycle."}
     ]},
     {id:"t4u6-l2-x2", type:"match", q:"Match each variable to its level of measurement.", pairs:[
-      ["Country of birth","Nominal","Categories with no order."],
-      ["Satisfaction: very unhappy / unhappy / neutral / happy / very happy","Ordinal","The categories are ordered, but the gaps between them aren’t known to be equal."],
-      ["Water temperature in °C","Interval","Equal steps, but 0 °C isn’t “no temperature”, so you can’t say 20 °C is twice as hot as 10 °C."],
-      ["Number of days absent from work","Ratio","Equal steps and a true zero: 10 days is twice 5 days."]
+      ["Country of birth","Nominal","Countries are categories that have no order."],
+      ["Satisfaction: very unhappy / unhappy / neutral / happy / very happy","Ordinal","The answers have a clear order, but we don’t know that the gaps between them are equal."],
+      ["Water temperature in °C","Interval","The steps between degrees are equal, but 0 °C doesn’t mean “no temperature”. That’s why you can’t say 20 °C is twice as hot as 10 °C."],
+      ["Number of days absent from work","Ratio","Days have equal steps and a true zero, so 10 days is twice as many as 5 days."]
     ]},
     {id:"t4u6-l2-x3", type:"mcq", q:"Priya finds that countries with higher average chocolate consumption have more Nobel prize winners per person. She concludes that eating chocolate makes individuals more likely to win a Nobel prize. What is the main error?", options:[
-      {t:"The ecological fallacy: country-level data can’t show what happens to individuals.", ok:true, why:"Yes. Her data are about countries. Nothing shows that the individual winners ate more chocolate; national wealth could also drive both."},
-      {t:"Reverse causation: Nobel prizes make people eat chocolate.", why:"Reverse causation is possible. But the more basic problem is that she draws a conclusion about individuals from country averages."},
-      {t:"The sample is too small, because there are fewer than 200 countries.", why:"The number of countries isn’t the main problem. Even with more countries, group data can’t show individual effects."},
-      {t:"Nobel prizes can’t be counted.", why:"They can be counted easily. The issue is the level of the data."}
+      {t:"The ecological fallacy: country-level data can’t show what happens to individuals.", ok:true, why:"Priya’s data are about countries. They don’t show that the individual winners ate more chocolate, and national wealth could also drive both."},
+      {t:"Reverse causation: Nobel prizes make people eat chocolate.", why:"Reverse causation is possible, but there’s a more basic problem: Priya draws a conclusion about individuals from country averages."},
+      {t:"The sample is too small, because there are fewer than 200 countries.", why:"The number of countries isn’t the main problem. Even with more of them, data about groups can’t show what happens to individuals."},
+      {t:"Nobel prizes can’t be counted.", why:"Nobel prizes are easy to count. The problem is the level of Priya’s data."}
     ]},
     {id:"t4u6-l2-x4", type:"sort", q:"Sort each hypothesis: is it testable as written, or does it need work?", buckets:["Testable as written","Needs work"], items:[
-      {t:"In two cities, households with a rainwater tank use less piped water per person than households without one.", b:0, why:"Named population, two measurable variables and a direction. Data could show it’s wrong."},
-      {t:"Art is good for the soul.", b:1, why:"“Good for the soul” isn’t defined or measurable, and no population is named."},
-      {t:"Among small stores in one region, those that accept mobile payments have higher monthly sales than those that don’t.", b:0, why:"Clear groups, a measurable outcome and a direction."},
-      {t:"Some teachers might sometimes find some training useful.", b:1, why:"So hedged that no result could contradict it."},
-      {t:"Nurses on 12-hour shifts report more fatigue at the end of a shift than nurses on 8-hour shifts.", b:0, why:"Measurable variables, a comparison and a direction."},
-      {t:"Climate affects everything.", b:1, why:"No specific variables, population or direction, so nothing could count against it."}
+      {t:"In two cities, households with a rainwater tank use less piped water per person than households without one.", b:0, why:"The hypothesis names a population, two measurable variables and a direction, so data could show that it’s wrong."},
+      {t:"Art is good for the soul.", b:1, why:"“Good for the soul” isn’t defined and can’t be measured, and the sentence doesn’t name a population."},
+      {t:"Among small stores in one region, those that accept mobile payments have higher monthly sales than those that don’t.", b:0, why:"The hypothesis has clear groups, an outcome you can measure and a direction."},
+      {t:"Some teachers might sometimes find some training useful.", b:1, why:"With “some”, “might” and “sometimes”, the claim is so careful that no result could contradict it."},
+      {t:"Nurses on 12-hour shifts report more fatigue at the end of a shift than nurses on 8-hour shifts.", b:0, why:"Fatigue and shift length can both be measured, and the hypothesis compares two groups and gives a direction."},
+      {t:"Climate affects everything.", b:1, why:"The sentence has no specific variables, population or direction, so no result could count against it."}
     ]},
     {id:"t4u6-l2-x5", type:"mcq", q:"Researchers find that people who carry a lighter are more likely to develop lung disease. Which is the best explanation?", options:[
-      {t:"Smoking is a confounding variable that explains both.", ok:true, why:"Right. Smoking affects both the presumed cause (carrying a lighter) and the effect (lung disease), creating a misleading link."},
-      {t:"Lighters give off fumes that damage lungs.", why:"That would be a direct causal claim with no evidence. The obvious third variable explains the pattern."},
-      {t:"Lung disease is a mediator between lighters and smoking.", why:"A mediator is the route from cause to effect. Here lung disease is the outcome, not a route."},
-      {t:"Carrying a lighter is a moderator.", why:"A moderator changes the strength of an effect. It doesn’t explain a misleading link."}
+      {t:"Smoking is a confounding variable that explains both.", ok:true, why:"Smoking affects both the presumed cause (carrying a lighter) and the effect (lung disease), so it creates a misleading link between them."},
+      {t:"Lighters give off fumes that damage lungs.", why:"This claims a direct cause without any evidence. An obvious third variable explains the pattern."},
+      {t:"Lung disease is a mediator between lighters and smoking.", why:"A mediator is the route from cause to effect. Here lung disease is the outcome, so it can’t be the route."},
+      {t:"Carrying a lighter is a moderator.", why:"A moderator changes how strong an effect is. It doesn’t explain a misleading link."}
     ]},
     {id:"t4u6-l2-x6", type:"mcq", q:"Hana is studying whether schools with sports clubs have fewer students leaving early. She interviews each school’s principal. What is her unit of analysis?", options:[
-      {t:"The school", ok:true, why:"Yes. Her conclusions are about schools (having clubs, early-leaving rates). Principals are her source of information, not what she draws conclusions about."},
-      {t:"The principal", why:"Principals provide the data, but the question is about schools, not about principals themselves."},
-      {t:"Each student", why:"She isn’t collecting data about individual students; early-leaving is measured as a school rate."},
-      {t:"The sports club", why:"Having a club is a variable describing each school, not the unit being studied."}
+      {t:"The school", ok:true, why:"Hana’s conclusions are about schools: whether they have clubs, and how many students leave early. The principals give her the information, but she isn’t drawing conclusions about them."},
+      {t:"The principal", why:"The principals provide the data, but Hana’s question is about schools, not about the principals themselves."},
+      {t:"Each student", why:"Hana isn’t collecting data about individual students. She measures early leaving as a rate for each school."},
+      {t:"The sports club", why:"Having a club is a variable that describes each school. It isn’t the unit Hana is studying."}
     ]},
     {id:"t4u6-l2-x7", type:"spot", q:"Oluwaseun wrote this measurement plan for a study. Tap each part with a **problem**.", ask:"a problem", parts:[
-      {t:"Concept: food security, defined as households having reliable access to enough safe and nutritious food.", flag:false, why:"A clear conceptual definition is exactly the right first step."},
+      {t:"Concept: food security, defined as households having reliable access to enough safe and nutritious food.", flag:false, why:"Oluwaseun is right to start with a clear definition of the concept."},
       " ",
-      {t:"Dimensions: having enough food, and its quality.", flag:false, why:"Naming dimensions is good practice; he could add more, but these are reasonable."},
+      {t:"Dimensions: having enough food, and its quality.", flag:false, why:"It’s good practice to name the dimensions. Oluwaseun could add more, but these two are reasonable."},
       " ",
-      {t:"Indicator: “Is your household food secure? Yes/No.”", flag:true, why:"It just repeats the concept. People understand “food secure” differently. Use concrete questions, such as how often in the past month anyone skipped meals because there wasn’t enough food."},
+      {t:"Indicator: “Is your household food secure? Yes/No.”", flag:true, why:"This question just repeats the concept, and people understand “food secure” differently. Oluwaseun should ask concrete questions, such as how often in the past month anyone skipped meals because there wasn’t enough food."},
       " ",
-      {t:"I’ll then report the average answer to “Which region do you live in?”", flag:true, why:"Region is nominal. You can report how many people are in each region, but an average region means nothing."},
+      {t:"I’ll then report the average answer to “Which region do you live in?”", flag:true, why:"Region is nominal. Oluwaseun can report how many people live in each region, but an “average region” doesn’t mean anything."},
       " ",
-      {t:"I’ll also ask how many meals each person ate yesterday.", flag:false, why:"A concrete, countable indicator of one dimension of food security."}
+      {t:"I’ll also ask how many meals each person ate yesterday.", flag:false, why:"The number of meals is concrete and easy to count, and it’s an indicator of one dimension of food security."}
     ]},
     {id:"t4u6-l2-x8", type:"explain", q:"A study claims to measure “job stress” among teachers using one survey question: “How many hours a week do you work?” Explain the problem, using the ideas of conceptualization and operationalization.", size:"3–4 sentences", hint:"Does the indicator cover the whole concept, or just one dimension of it?", model:"The researcher has jumped straight from a concept to a survey question without conceptualizing it. Job stress could be defined as strain when work demands exceed resources, with several dimensions: workload, lack of control, conflict with colleagues and emotional demands. Hours worked captures only part of workload, so the study measures one dimension and then claims to have measured the whole concept. Better operationalization would use several tested indicators covering each dimension.", points:["Says the concept wasn’t defined (conceptualized) first", "Notes job stress has several dimensions", "Says one indicator captures only part of the concept", "Suggests several indicators or a tested measure"]}
    ],
@@ -421,56 +421,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l6-x1", type:"match", q:"Match each plain question to the word philosophers of research use for it.", pairs:[
-      ["What is the social world made of, and what exists to be studied?","Ontology","Ontology is about what exists: regularities “out there”, shared meanings, hidden structures."],
-      ["How can we know about it, and what counts as good evidence?","Epistemology","Epistemology is about knowledge: how we can know and what justifies a claim."],
-      ["What logic links our evidence to our conclusions?","Methodology","Methodology is the reasoning behind the design. Examples are testing predictions or building understanding from cases."],
-      ["Which tools will collect and analyze the data?","Methods","Methods are the specific techniques: a questionnaire, an interview guide, a regression."],
-      ["What role should the researcher’s values play?","Axiology","Axiology is about values: keep them out, declare them, or openly pursue change."]
+      ["What is the social world made of, and what exists to be studied?","Ontology","Ontology is about what exists. That could be regularities “out there”, shared meanings or hidden structures."],
+      ["How can we know about it, and what counts as good evidence?","Epistemology","Epistemology is about knowledge. It asks how we can know something and what justifies a claim."],
+      ["What logic links our evidence to our conclusions?","Methodology","Methodology is the reasoning behind the design, such as testing predictions or building understanding from cases."],
+      ["Which tools will collect and analyze the data?","Methods","Methods are the specific techniques a study uses, such as a questionnaire, an interview guide or a regression."],
+      ["What role should the researcher’s values play?","Axiology","Axiology is about values. Researchers might keep them out, declare them, or openly work for change."]
     ]},
     {id:"t4u6-l6-x2", type:"sort", q:"Imagine each sentence comes from a methods section. Which stance does it express most clearly?", buckets:["Post-positivist","Interpretivist or constructivist","Critical","Pragmatist"], items:[
-      {t:"We derived a hypothesis from theory and tested it on a random sample; the result could have shown it to be wrong.", b:0, why:"Testing a falsifiable prediction from theory on a probability sample is the post-positivist pattern."},
-      {t:"An independent team repeating the study is the best check on our finding.", b:0, why:"Replication as the route to reliable knowledge is a post-positivist value."},
-      {t:"We wanted to understand what the diagnosis means to each family, in their own words.", b:1, why:"Seeking meanings in participants’ own terms is the interpretive aim."},
-      {t:"Each person at the meeting gave a different account of what happened, and each is part of the story we tell.", b:1, why:"Treating several accounts as valid constructions is constructivist, not a search for one correct version."},
-      {t:"Our aim is to show how the housing rules disadvantage tenants, and to help tenants change them.", b:2, why:"Exposing power and supporting change is the defining aim of critical approaches."},
-      {t:"Tenants’ groups set the questions with us and will decide how the findings are used.", b:2, why:"Sharing control with participants is the mark of participatory, critical research."},
-      {t:"We combined a survey and interviews because together they answer the question best.", b:3, why:"Choosing methods by what best answers the problem is the pragmatist rationale, common in mixed methods."},
-      {t:"We judged each idea by what practical difference it would make for the clinic.", b:3, why:"Judging ideas by their practical consequences is the core pragmatist test, going back to Peirce."}
+      {t:"We derived a hypothesis from theory and tested it on a random sample; the result could have shown it to be wrong.", b:0, why:"The authors take a prediction from theory that could turn out wrong, and test it on a probability sample. Post-positivist studies typically work this way."},
+      {t:"An independent team repeating the study is the best check on our finding.", b:0, why:"Post-positivists value replication as the way to reliable knowledge."},
+      {t:"We wanted to understand what the diagnosis means to each family, in their own words.", b:1, why:"Interpretive researchers want to find out what something means to the participants, in the participants’ own terms."},
+      {t:"Each person at the meeting gave a different account of what happened, and each is part of the story we tell.", b:1, why:"The authors treat several accounts as valid constructions and don’t look for one correct version. That’s a constructivist view."},
+      {t:"Our aim is to show how the housing rules disadvantage tenants, and to help tenants change them.", b:2, why:"Critical approaches are defined by this aim: exposing power and supporting change."},
+      {t:"Tenants’ groups set the questions with us and will decide how the findings are used.", b:2, why:"The researchers share control with the participants, which is typical of participatory, critical research."},
+      {t:"We combined a survey and interviews because together they answer the question best.", b:3, why:"Pragmatists choose the methods that best answer the problem. This reasoning is common in mixed methods research."},
+      {t:"We judged each idea by what practical difference it would make for the clinic.", b:3, why:"Pragmatists judge ideas by their practical consequences. This core test goes back to Peirce."}
     ]},
     {id:"t4u6-l6-x3", type:"mcq", q:"Mei counts how many of her 30 interviewees mention each theme and reports the counts in a table. A classmate says: “Now your study is positivist.” What is the best reply?", options:[
-      {t:"Not necessarily: numbers are a kind of data, not a philosophy", ok:true, why:"Yes. What matters is what she assumes and claims. An interpretive study can report counts to show how widespread a theme was among participants, as long as it doesn’t present them as population estimates. Bhattacherjee makes the same point: data types and paradigms usually travel together, but not always."},
-      {t:"Yes: as soon as a study reports numbers, it becomes positivist.", why:"Data type doesn’t decide philosophy. Constructivists can count and post-positivists can interview."},
-      {t:"Yes, so she should delete the counts to stay interpretive.", why:"Counts can usefully show how often a theme came up. Deleting them doesn’t make the study better; describing them honestly does."},
-      {t:"No, because interview data can never be turned into numbers.", why:"Interview data can be coded and counted; content analysis often does exactly that. The point is what the numbers are used to claim."}
+      {t:"Not necessarily: numbers are a kind of data, not a philosophy", ok:true, why:"What matters is what Mei assumes and claims. An interpretive study can report counts to show how widespread a theme was among participants, as long as it doesn’t present them as population estimates. Bhattacherjee makes the same point: data types and paradigms usually go together, but not always."},
+      {t:"Yes: as soon as a study reports numbers, it becomes positivist.", why:"The type of data doesn’t decide the philosophy. Constructivists can count, and post-positivists can interview."},
+      {t:"Yes, so she should delete the counts to stay interpretive.", why:"Counts can usefully show how often a theme came up. Deleting them won’t improve Mei’s study, but describing them honestly will."},
+      {t:"No, because interview data can never be turned into numbers.", why:"Interview data can be coded and counted, and content analysis often does this. What matters is what Mei uses the numbers to claim."}
     ]},
     {id:"t4u6-l6-x4", type:"match", q:"Match each way of reasoning to an example.", pairs:[
-      ["Deduction","If money worries cause leaving, students with a bursary should leave less often; compare the two groups.","It starts from a theory, derives a prediction and tests it."],
-      ["Induction","Across 20 interviews, leavers kept describing their first placement; a pattern about placements emerges.","It moves from many observations to a general pattern."],
-      ["Abduction","Leaving is highest on the course with the best-rated teaching. The likeliest explanation is its long commute to placements, so check that next.","It reasons from a surprising fact to the most plausible explanation, which is then checked."]
+      ["Deduction","If money worries cause leaving, students with a bursary should leave less often; compare the two groups.","The reasoning starts from a theory about money worries, derives a prediction and then tests it."],
+      ["Induction","Across 20 interviews, leavers kept describing their first placement; a pattern about placements emerges.","The reasoning moves from many observations (20 interviews) to a general pattern."],
+      ["Abduction","Leaving is highest on the course with the best-rated teaching. The likeliest explanation is its long commute to placements, so check that next.","The reasoning goes from a surprising fact to the most plausible explanation, which is then checked."]
     ]},
     {id:"t4u6-l6-x5", type:"spot", q:"Kenji drafted the philosophy paragraph of his proposal. Tap each part that **doesn’t fit** the rest.", ask:"doesn’t fit", parts:[
-      {t:"This study takes an interpretivist position, focusing on what caring for a parent means to adult children.", flag:false, why:"A clear statement of the stance and the focus. Everything else should follow from it."},
+      {t:"This study takes an interpretivist position, focusing on what caring for a parent means to adult children.", flag:false, why:"Kenji states his stance and focus clearly. Everything else in the paragraph should follow from this sentence."},
       " ",
       {t:"I will interview 12 caregivers in depth, chosen purposively for a range of situations.", flag:false, why:"In-depth interviews with a purposive sample fit an interpretive question about meanings."},
       " ",
-      {t:"The aim is to find the single objective truth about caregivers’ experience, free of any influence from me.", flag:true, why:"An interpretive study expects several valid accounts and treats the researcher as part of the process. A single objective truth is a different stance."},
+      {t:"The aim is to find the single objective truth about caregivers’ experience, free of any influence from me.", flag:true, why:"An interpretive study expects several valid accounts and treats the researcher as part of the process. The idea of a single objective truth belongs to a different stance."},
       " ",
-      {t:"I will keep a reflexive journal, because my own experience as a caregiver will shape what I notice.", flag:false, why:"Reflexivity is exactly what an interpretive study should plan for."},
+      {t:"I will keep a reflexive journal, because my own experience as a caregiver will shape what I notice.", flag:false, why:"Kenji plans to reflect on his own influence, and an interpretive study should include this kind of reflexivity."},
       " ",
-      {t:"Quality will be judged mainly by whether the 12 caregivers statistically represent all caregivers in the country.", flag:true, why:"Statistical representativeness is a post-positivist standard. People judge an interpretive study by credibility and transferability."}
+      {t:"Quality will be judged mainly by whether the 12 caregivers statistically represent all caregivers in the country.", flag:true, why:"Statistical representativeness is a post-positivist standard. An interpretive study is judged by its credibility and transferability."}
     ]},
     {id:"t4u6-l6-x6", type:"mcq", q:"Tomás wants to find out whether a free breakfast program raised attendance in 40 schools, and also why some principals embraced it while others didn’t. Which stance most naturally justifies a design that uses both attendance records and interviews?", options:[
-      {t:"Pragmatism: choose the mix of methods that best answers each part of the problem.", ok:true, why:"Yes. His two questions need different evidence, and pragmatism is the usual justification for combining them in one mixed methods design."},
-      {t:"Strict positivism: only the attendance figures count as knowledge.", why:"That would rule out the interviews, yet his second question is about principals’ reasons, which records can’t show."},
-      {t:"Constructivism: attendance is a construction, so it can’t be measured.", why:"A constructivist needn’t deny that attendance can be counted. And this answer would rule out his first question."},
+      {t:"Pragmatism: choose the mix of methods that best answers each part of the problem.", ok:true, why:"Tomás has two questions that need different evidence. Pragmatism is the usual reason for combining them in one mixed methods design."},
+      {t:"Strict positivism: only the attendance figures count as knowledge.", why:"Strict positivism would rule out the interviews. But Tomás’s second question is about the principals’ reasons, and attendance records can’t show those."},
+      {t:"Constructivism: attendance is a construction, so it can’t be measured.", why:"A constructivist doesn’t have to deny that attendance can be counted. This answer would also rule out Tomás’s first question."},
       {t:"Critical theory, which every study of schools must use.", why:"Critical approaches fit questions about power and change. No stance is required for a whole field."}
     ]},
     {id:"t4u6-l6-x7", type:"sort", q:"Which family of stances does each quality yardstick mainly come from?", buckets:["Post-positivist","Interpretivist","Critical"], items:[
-      {t:"Internal validity: could something other than the cause explain the result?", b:0, why:"Ruling out rival causal explanations is the core post-positivist check (Lesson 6)."},
-      {t:"Statistical generalization from a random sample to a population", b:0, why:"Generalizing by probability sampling is a post-positivist goal."},
-      {t:"Test–retest reliability of a measure", b:0, why:"Consistent measurement is a post-positivist concern."},
+      {t:"Internal validity: could something other than the cause explain the result?", b:0, why:"Post-positivists check above all whether another cause could explain the result (Lesson 6)."},
+      {t:"Statistical generalization from a random sample to a population", b:0, why:"Post-positivists aim to generalize from a probability sample to a population."},
+      {t:"Test–retest reliability of a measure", b:0, why:"Test–retest reliability is about measuring consistently, which matters to post-positivists."},
       {t:"Credibility: participants recognize the account as true to their experience", b:1, why:"Credibility is one of Lincoln and Guba’s trustworthiness criteria for interpretive research."},
-      {t:"Transferability: enough detail for readers to judge whether findings fit their setting", b:1, why:"Transferability replaces statistical generalization in interpretive research."},
+      {t:"Transferability: enough detail for readers to judge whether findings fit their setting", b:1, why:"Interpretive research uses transferability in place of statistical generalization."},
       {t:"Catalytic validity: the research helps participants understand and change their situation", b:2, why:"Patti Lather proposed catalytic validity for research that openly aims at change."}
     ]},
     {id:"t4u6-l6-x8", type:"explain", q:"Two researchers study why people stop using a city’s bike-share program. One is post-positivist, the other interpretivist. Explain how their questions and methods would probably differ, and why neither is simply wrong.", size:"3–4 sentences", hint:"What does each count as knowledge, and how would each judge quality?", model:"The post-positivist assumes there are patterns that can be measured, so might survey many users and link the answers to usage records to find which factors predict stopping, judged by validity, reliability and generalizability. The interpretivist focuses on meanings, so might interview a few people who stopped about what the decision meant to them, judged by credibility and transferability. They answer different questions, so neither is wrong; what matters is that each study’s stance, question, design and quality criteria fit together.", points:["Describes a post-positivist approach (measuring patterns or predictors, many cases)", "Describes an interpretivist approach (meanings, interviews, few cases)", "Mentions that they are judged by different quality criteria", "Says what matters is consistency or fit, not one right paradigm"]}
@@ -571,51 +571,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l3-x1", type:"mcq", q:"Why does **random assignment** make an experiment such a strong test of cause?", options:[
-      {t:"Chance makes the groups alike on average, even in things nobody measured.", ok:true, why:"Exactly. So a difference afterwards is most likely due to the intervention. That is what lets experiments rule out confounding variables, even unknown ones."},
-      {t:"It makes the sample represent the whole population.", why:"That’s random **sampling**, which is about generalizing. Random assignment is about fair comparison between groups (Lesson 5 compares the two)."},
-      {t:"It makes the experiment cheaper.", why:"Random assignment costs almost nothing extra, but saving money isn’t why it’s powerful."},
-      {t:"It guarantees that participants don’t know they’re taking part in a study.", why:"Participants usually do know, and must consent. Random assignment is about who gets the intervention, not secrecy."}
+      {t:"Chance makes the groups alike on average, even in things nobody measured.", ok:true, why:"Because the groups are alike on average, a difference afterwards is most likely due to the intervention. That’s how experiments can rule out confounding variables, even unknown ones."},
+      {t:"It makes the sample represent the whole population.", why:"To represent the population, you need random **sampling**, which is about generalizing. Random assignment makes the comparison between groups fair (Lesson 5 compares the two)."},
+      {t:"It makes the experiment cheaper.", why:"Random assignment costs almost nothing extra, but its strength has nothing to do with saving money."},
+      {t:"It guarantees that participants don’t know they’re taking part in a study.", why:"Participants usually do know about the study, and they must consent. Random assignment decides who gets the intervention. It doesn’t keep the study secret."}
     ]},
     {id:"t4u6-l3-x2", type:"sort", q:"Is each study a **true experiment** (random assignment) or a **quasi-experiment** (comparison without random assignment)?", buckets:["True experiment","Quasi-experiment"], items:[
-      {t:"A computer randomly decides which of 200 enrolled clinics get a new training course.", b:0, why:"Chance decides which clinics get the course: random assignment."},
-      {t:"Two towns that chose to install street lights are compared with two towns that didn’t.", b:1, why:"The towns chose for themselves, so they may differ in other ways: no random assignment."},
-      {t:"Monthly hospital admissions for asthma are tracked for three years before and after a city bans diesel buses.", b:1, why:"An interrupted time series. The change wasn’t randomly assigned."},
-      {t:"Students who applied for a scholarship are compared on either side of the score that decided who got it.", b:1, why:"A cut-off (regression discontinuity) design: strong, but the groups were formed by a rule, not by chance."},
-      {t:"Volunteers are given one of two versions of a website by coin toss, and their task times are compared.", b:0, why:"A coin toss is random assignment."}
+      {t:"A computer randomly decides which of 200 enrolled clinics get a new training course.", b:0, why:"Chance decides which clinics get the course, so this is random assignment."},
+      {t:"Two towns that chose to install street lights are compared with two towns that didn’t.", b:1, why:"The towns chose for themselves, so they may differ in other ways too. There was no random assignment."},
+      {t:"Monthly hospital admissions for asthma are tracked for three years before and after a city bans diesel buses.", b:1, why:"This is an interrupted time series. The bus ban wasn’t randomly assigned."},
+      {t:"Students who applied for a scholarship are compared on either side of the score that decided who got it.", b:1, why:"This is a cut-off (regression discontinuity) design. It’s a strong design, but a rule formed the groups, not chance."},
+      {t:"Volunteers are given one of two versions of a website by coin toss, and their task times are compared.", b:0, why:"Tossing a coin is a form of random assignment."}
     ]},
     {id:"t4u6-l3-x3", type:"match", q:"Match each study to its design.", pairs:[
-      ["A national survey asks 3,000 adults about their sleep and their screen use, once.","Cross-sectional","Many people, measured at one point in time."],
-      ["The same 1,500 households are interviewed every year for ten years about income and spending.","Panel","The same households are measured repeatedly."],
-      ["Babies born in one hospital in one year are assessed every few years into adulthood.","Cohort","A group sharing a starting point (birth year and place) is followed over time."],
-      ["People with a rare skin cancer and similar people without it are asked about past sun exposure.","Case-control","It starts from the outcome (cases versus controls) and looks back at exposures."],
-      ["A new random sample of voters is asked the same questions every four years.","Repeated cross-sectional","Same questions and population, but new people each time: it shows change in the population, not in individuals."]
+      ["A national survey asks 3,000 adults about their sleep and their screen use, once.","Cross-sectional","The survey asks many people, but only at one point in time."],
+      ["The same 1,500 households are interviewed every year for ten years about income and spending.","Panel","The same households are measured again and again over ten years."],
+      ["Babies born in one hospital in one year are assessed every few years into adulthood.","Cohort","These people share a starting point (the year and place of their birth) and are followed over time."],
+      ["People with a rare skin cancer and similar people without it are asked about past sun exposure.","Case-control","The study starts from the outcome, comparing people with the cancer (cases) and without it (controls), and then looks back at their exposure."],
+      ["A new random sample of voters is asked the same questions every four years.","Repeated cross-sectional","The questions and the population stay the same, but the people are new each time. So the study shows change in the population, not in individuals."]
     ]},
     {id:"t4u6-l3-x4", type:"mcq", q:"Mei surveyed 800 office workers once. Those who exercise more report less stress. Why can’t her cross-sectional design show that exercise reduces stress?", options:[
-      {t:"Both were measured at once, so the direction and other causes are unclear.", ok:true, why:"Right. Stress might reduce exercise, and other factors (like free time) might drive both. A single snapshot can’t establish time order or rule out confounders. A panel or an experiment would be needed for a causal claim."},
-      {t:"800 people is too few for any conclusion.", why:"800 is a reasonable sample for an association. The problem is the design, not the size."},
-      {t:"Stress can only be studied with interviews.", why:"Stress can be measured with validated questionnaires. The issue is timing and confounding."},
-      {t:"Cross-sectional studies can’t find associations between two variables at all.", why:"They can and do find associations. They just can’t show which came first."}
+      {t:"Both were measured at once, so the direction and other causes are unclear.", ok:true, why:"Stress might reduce exercise, and other factors (like free time) might drive both. One snapshot can’t show what came first or rule out confounders. For a causal claim, Mei would need a panel or an experiment."},
+      {t:"800 people is too few for any conclusion.", why:"800 people is a reasonable sample for finding an association. The problem is Mei’s design, not the size of her sample."},
+      {t:"Stress can only be studied with interviews.", why:"You can measure stress with validated questionnaires. The problem here is timing and confounding."},
+      {t:"Cross-sectional studies can’t find associations between two variables at all.", why:"Cross-sectional studies can find associations, and they do. They just can’t show which variable came first."}
     ]},
     {id:"t4u6-l3-x5", type:"order", q:"Put the stages of an **exploratory sequential** mixed methods study in order.", items:[
-      {t:"Interview a small group to learn how they understand the issue", why:"This design starts qualitative, because too little is known to measure well."},
-      {t:"Analyze the interviews for key ideas and the words people use", why:"The qualitative findings must be analyzed before they can shape anything."},
-      {t:"Build a survey from those ideas and words", why:"The “build” step turns qualitative findings into a measure."},
-      {t:"Pilot and then run the survey with a larger sample", why:"The quantitative strand tests how widely the ideas apply."},
-      {t:"Interpret what the second phase adds to the first", why:"Integration: explain how the two strands together answer the question."}
+      {t:"Interview a small group to learn how they understand the issue", why:"This design starts with qualitative work, because too little is known yet to measure the issue well."},
+      {t:"Analyze the interviews for key ideas and the words people use", why:"You have to analyze the interviews before their findings can shape the next phase."},
+      {t:"Build a survey from those ideas and words", why:"In this “build” step, you turn the qualitative findings into a measure."},
+      {t:"Pilot and then run the survey with a larger sample", why:"The quantitative strand tests how widely the ideas from the interviews apply."},
+      {t:"Interpret what the second phase adds to the first", why:"This last step is integration. You explain how the two strands together answer the question."}
     ]},
     {id:"t4u6-l3-x6", type:"sort", q:"Which design fits each question best?", buckets:["Randomized experiment","Cross-sectional survey","Case study or ethnography","Explanatory sequential mixed methods"], items:[
-      {t:"Does a free bus pass increase older adults’ attendance at a day center? (The center can offer passes to a random half of new members.)", b:0, why:"A causal question, and random assignment is possible and ethical here."},
-      {t:"What share of small businesses in one country accept card payments?", b:1, why:"A descriptive “how common” question needs a representative sample measured once."},
-      {t:"How did one fishing village organize itself after a cyclone?", b:2, why:"A how-and-why question about one setting calls for in-depth study of that case."},
-      {t:"First analyze a region’s test results to find the schools that improved most, then interview staff and students in those schools to explain why.", b:3, why:"Numbers come first and pick out the pattern; the qualitative phase then explains it. That is the explanatory sequential sequence."},
-      {t:"How do apprentices learn the unwritten rules of a construction site?", b:2, why:"Learning unwritten rules is best seen up close over time: ethnography."},
-      {t:"Is household income associated with internet use among adults in one region?", b:1, why:"A relational question that a survey of a random sample can answer."}
+      {t:"Does a free bus pass increase older adults’ attendance at a day center? (The center can offer passes to a random half of new members.)", b:0, why:"The question asks about a cause, and here the center can assign passes at random in an ethical way."},
+      {t:"What share of small businesses in one country accept card payments?", b:1, why:"To find out how common something is, you need a representative sample, measured once."},
+      {t:"How did one fishing village organize itself after a cyclone?", b:2, why:"The question asks how something happened in one setting, so it calls for an in-depth study of that case."},
+      {t:"First analyze a region’s test results to find the schools that improved most, then interview staff and students in those schools to explain why.", b:3, why:"The numbers come first and show the pattern, and then the qualitative phase explains it. That’s the explanatory sequential order."},
+      {t:"How do apprentices learn the unwritten rules of a construction site?", b:2, why:"You learn about unwritten rules best by watching closely over time, which is what ethnography does."},
+      {t:"Is household income associated with internet use among adults in one region?", b:1, why:"The question asks whether two variables are related, and a survey of a random sample can answer that."}
     ]},
     {id:"t4u6-l3-x7", type:"mcq", q:"Sione runs a survey and interviews in the same month, writes up each in separate chapters, and never compares them. What is missing for this to count as good mixed methods research?", options:[
-      {t:"Integration of the two strands.", ok:true, why:"Yes. Integration means bringing the strands together to reach conclusions neither gives alone. Collecting both types isn’t enough; mixed methods means deliberately comparing, connecting or building one strand on the other."},
-      {t:"A larger survey sample.", why:"Sample size might matter for the survey, but it doesn’t make the study mixed methods."},
-      {t:"Doing the interviews first.", why:"Convergent designs collect both strands at the same time; the order isn’t the problem."},
-      {t:"A hypothesis for the interviews.", why:"Qualitative strands usually work from questions, not hypotheses. That isn’t what’s missing."}
+      {t:"Integration of the two strands.", ok:true, why:"Integration means bringing the strands together to reach conclusions that neither gives alone. Sione collected both types of data, but that isn’t enough. In mixed methods, you deliberately compare or connect the strands, or build one on the other."},
+      {t:"A larger survey sample.", why:"A larger sample might help the survey, but it doesn’t turn the study into mixed methods research."},
+      {t:"Doing the interviews first.", why:"The order isn’t the problem. Convergent designs collect both strands at the same time."},
+      {t:"A hypothesis for the interviews.", why:"Qualitative strands usually work from questions, not hypotheses, so a hypothesis isn’t what’s missing."}
     ]},
     {id:"t4u6-l3-x8", type:"explain", q:"Why can a randomized experiment support a claim that a program caused an outcome? Comparing people who chose to join the program with people who didn’t is much weaker.", size:"3–4 sentences", hint:"What does chance do to all the other differences between groups?", model:"When chance decides who gets the program, everything else, such as motivation, health or age, is spread evenly between the groups on average, even things nobody measured. So if the groups differ at the end, the program is the most likely cause. When people choose to join, the joiners may already differ, for example by being keener, and that selection could explain the result instead. Researchers can measure and control for some differences, but never ones they didn’t measure.", points:["Says random assignment spreads other differences evenly between groups", "Notes this includes things nobody measured", "Explains selection: people who choose to join may already differ", "Concludes the difference at the end can be put down to the program"]}
    ],
@@ -713,52 +713,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l4-x1", type:"sort", q:"Probability or non-probability sampling?", buckets:["Probability sample","Non-probability sample"], items:[
-      {t:"A computer picks 300 numbers at random from a complete list of a city’s 12,000 licensed taxi drivers.", b:0, why:"Simple random sampling: every driver on the list had the same known chance."},
-      {t:"A researcher interviews the first 50 shoppers who agree to stop outside one supermarket.", b:1, why:"Convenience: whoever was there and willing. Their chance of selection isn’t known."},
-      {t:"Ten villages are chosen at random from a district list, and every household in them is visited.", b:0, why:"Cluster sampling: the villages were chosen by chance."},
-      {t:"A health worker asks each participant to introduce other caregivers they know.", b:1, why:"Snowball sampling: selection depends on people’s networks, not chance."},
-      {t:"Schools are split by region, and 5 schools are randomly chosen in each region.", b:0, why:"Stratified random sampling: random selection within each region."},
-      {t:"An interviewer must find 40 people under 30 and 40 over 30, choosing anyone willing.", b:1, why:"Quota sampling: the groups are fixed, but people within them aren’t chosen randomly."}
+      {t:"A computer picks 300 numbers at random from a complete list of a city’s 12,000 licensed taxi drivers.", b:0, why:"This is simple random sampling. Every driver on the list had the same known chance of being picked."},
+      {t:"A researcher interviews the first 50 shoppers who agree to stop outside one supermarket.", b:1, why:"This is convenience sampling. The researcher took whoever was there and willing, so nobody knows what chance each shopper had of being selected."},
+      {t:"Ten villages are chosen at random from a district list, and every household in them is visited.", b:0, why:"This is cluster sampling, and the villages were chosen by chance."},
+      {t:"A health worker asks each participant to introduce other caregivers they know.", b:1, why:"This is snowball sampling. Who gets selected depends on people’s networks, not on chance."},
+      {t:"Schools are split by region, and 5 schools are randomly chosen in each region.", b:0, why:"This is stratified random sampling, because the schools are chosen at random within each region."},
+      {t:"An interviewer must find 40 people under 30 and 40 over 30, choosing anyone willing.", b:1, why:"This is quota sampling. The groups are fixed, but the people in them aren’t chosen at random."}
     ]},
-    {id:"t4u6-l4-x2", type:"number", q:"Ana has a list of 6,000 patient records and wants a systematic sample of 300. What sampling interval should she use (take every __th record after a random start)?", answer:20, tol:0, unit:"th record", why:"Interval = population ÷ sample size = 6,000 ÷ 300 = 20. She picks a random starting point between 1 and 20, then takes every 20th record after it.", wrongs:[
-      {v:300, tol:0, why:"300 is the sample size, not the interval. Divide the list size by the sample size."},
-      {v:0.05, tol:0.001, why:"That’s 300 ÷ 6,000, the sampling fraction (5%). The interval is the other way round: 6,000 ÷ 300."},
-      {v:5, tol:0, why:"5 is the sampling fraction written as a percentage. The interval is 6,000 ÷ 300 = 20."}
+    {id:"t4u6-l4-x2", type:"number", q:"Ana has a list of 6,000 patient records and wants a systematic sample of 300. What sampling interval should she use (take every __th record after a random start)?", answer:20, tol:0, unit:"th record", why:"To find the interval, divide the population by the sample size: 6,000 ÷ 300 = 20. Ana picks a random starting point between 1 and 20, and then takes every 20th record after it.", wrongs:[
+      {v:300, tol:0, why:"300 is the size of the sample, not the interval. Divide the size of the list by the size of the sample."},
+      {v:0.05, tol:0.001, why:"You divided 300 by 6,000, which gives the sampling fraction (5%). For the interval, divide the other way round: 6,000 ÷ 300."},
+      {v:5, tol:0, why:"5 is the sampling fraction written as a percentage. To get the interval, calculate 6,000 ÷ 300 = 20."}
     ], hint2:"Divide the number of records on the list by the number you want in the sample."},
-    {id:"t4u6-l4-x3", type:"number", q:"Using the rule of thumb that the margin of error for a simple random sample is about 1 ÷ √n, what is the margin of error with **400** people, in percentage points?", answer:5, tol:0.2, unit:"percentage points", why:"√400 = 20, and 1 ÷ 20 = 0.05, which is 5 percentage points. So a result of 50% would mean roughly 45% to 55%. (This rough rule is for a yes/no question, 95% confidence and a simple random sample, and gives the largest margin, for a 50/50 split; the exact formula gives 4.9 points. Real surveys are usually a little less precise.)", wrongs:[
-      {v:0.05, tol:0.002, why:"That’s the proportion. Multiply by 100 to express it in percentage points: 5."},
-      {v:20, tol:0.1, why:"20 is √400. The margin is 1 divided by that: 1 ÷ 20 = 0.05, or 5 points."},
-      {v:0.25, tol:0.01, why:"That’s 100 ÷ 400. The rule uses the square root of the sample size: 1 ÷ √400."}
+    {id:"t4u6-l4-x3", type:"number", q:"Using the rule of thumb that the margin of error for a simple random sample is about 1 ÷ √n, what is the margin of error with **400** people, in percentage points?", answer:5, tol:0.2, unit:"percentage points", why:"√400 = 20, and 1 ÷ 20 = 0.05, which is 5 percentage points. So a result of 50% would mean roughly 45% to 55%. (This rough rule is for a yes/no question, 95% confidence and a simple random sample. It gives the largest margin, for a 50/50 split, and the exact formula gives 4.9 points. Real surveys are usually a little less precise.)", wrongs:[
+      {v:0.05, tol:0.002, why:"0.05 is the proportion. Multiply it by 100 to get percentage points: 5."},
+      {v:20, tol:0.1, why:"20 is √400. Now divide 1 by that number: 1 ÷ 20 = 0.05, or 5 points."},
+      {v:0.25, tol:0.01, why:"You calculated 100 ÷ 400. The rule uses the square root of the sample size: 1 ÷ √400."}
     ], hint2:"Find the square root of 400 first, then divide 1 by it and turn the result into a percentage."},
     {id:"t4u6-l4-x4", type:"mcq", q:"Dmitri says: “The country has 40 million adults, so a survey of 1,500 randomly chosen adults can’t tell us anything.” What is the best reply?", options:[
-      {t:"Precision depends mainly on sample size, not population size.", ok:true, why:"Right. 1,500 random adults give a margin of only a few percentage points. Once a population is large, its size makes almost no difference. How people are chosen, and how many, is what counts."},
-      {t:"He’s right: you need at least 10% of the population.", why:"That’s a common myth. 10% of 40 million is 4 million people, far more than needed for good precision."},
-      {t:"He’s right unless the survey is done online.", why:"Mode isn’t the issue here; random selection and size are."},
-      {t:"Any sample over 1,000 is perfectly accurate.", why:"No sample is perfectly accurate; there is always a margin of error, and bias can still creep in."}
+      {t:"Precision depends mainly on sample size, not population size.", ok:true, why:"With 1,500 random adults, the margin is only a few percentage points. Once a population is large, its size makes almost no difference. What counts is how people are chosen, and how many."},
+      {t:"He’s right: you need at least 10% of the population.", why:"Many people believe this, but it’s a myth. 10% of 40 million is 4 million people, far more than you need for good precision."},
+      {t:"He’s right unless the survey is done online.", why:"It doesn’t matter here whether the survey is online. Random selection and sample size matter."},
+      {t:"Any sample over 1,000 is perfectly accurate.", why:"No sample is perfectly accurate. There’s always a margin of error, and bias can still creep in."}
     ]},
     {id:"t4u6-l4-x5", type:"match", q:"Match each study to the most suitable sampling approach.", pairs:[
-      ["Estimating what share of households in a country have a bank account","Multistage probability sampling","A national estimate needs chance selection. Multistage designs make it affordable to reach households across a country."],
-      ["Interviewing people who have recovered from a rare illness, found through patient groups and referrals","Snowball","A hard-to-reach group is best found through people’s networks."],
-      ["Choosing three schools that differ sharply in size and location to compare how they use tablets","Purposive (maximum variation)","Cases are picked deliberately for contrast and depth, not to estimate a percentage."],
-      ["Comparing three regions, one of which is small, with enough people from each","Stratified, oversampling the small region","Strata guarantee each region is represented; oversampling gives the small one enough cases."],
-      ["Testing whether a draft questionnaire is easy to understand","Convenience","For piloting, any few willing people from the target group will reveal unclear questions."]
+      ["Estimating what share of households in a country have a bank account","Multistage probability sampling","For a national estimate, the households have to be selected by chance. A multistage design makes it affordable to reach them across a whole country."],
+      ["Interviewing people who have recovered from a rare illness, found through patient groups and referrals","Snowball","People who’ve recovered from a rare illness are hard to reach, so the best way to find them is through their networks."],
+      ["Choosing three schools that differ sharply in size and location to compare how they use tablets","Purposive (maximum variation)","The researcher picks these schools deliberately, for contrast and depth. The aim isn’t to estimate a percentage."],
+      ["Comparing three regions, one of which is small, with enough people from each","Stratified, oversampling the small region","With strata, every region is sure to be represented. Oversampling then gives the small region enough cases."],
+      ["Testing whether a draft questionnaire is easy to understand","Convenience","When you pilot a questionnaire, any few willing people from the target group will show you which questions are unclear."]
     ]},
     {id:"t4u6-l4-x6", type:"mcq", q:"A trial randomly assigns 200 volunteers from one city to a new exercise program or to usual activity. What can it support, and what can’t it?", options:[
-      {t:"A causal claim for people like these volunteers, but not for all adults.", ok:true, why:"Yes. The volunteers weren’t randomly sampled. Random assignment gives internal validity. The lack of random sampling limits external validity."},
-      {t:"It can generalize to all adults, because assignment was random.", why:"Random assignment makes the comparison fair; it doesn’t make volunteers represent everyone."},
-      {t:"It can’t support any causal claim, because the volunteers weren’t randomly sampled.", why:"Causal claims rest on random assignment, which the trial has. Sampling affects who the result applies to."},
-      {t:"It shows only a correlation, like a survey.", why:"Because chance decided who got the program, it can test cause, unlike a survey."}
+      {t:"A causal claim for people like these volunteers, but not for all adults.", ok:true, why:"Random assignment gives the trial internal validity. But the volunteers weren’t randomly sampled, and that limits its external validity."},
+      {t:"It can generalize to all adults, because assignment was random.", why:"Random assignment makes the comparison fair. It doesn’t make the volunteers represent all adults."},
+      {t:"It can’t support any causal claim, because the volunteers weren’t randomly sampled.", why:"A causal claim depends on random assignment, and this trial has it. Sampling affects who the result applies to."},
+      {t:"It shows only a correlation, like a survey.", why:"Chance decided who got the program, so this trial can test cause. A survey can’t do that."}
     ]},
     {id:"t4u6-l4-x7", type:"spot", q:"Mei wrote this sampling plan for an imaginary survey of teachers’ workload in her country. Tap each part with a **problem**.", ask:"a problem", parts:[
-      {t:"Population: all secondary-school teachers in the country.", flag:false, why:"A clear population that matches the question."},
+      {t:"Population: all secondary-school teachers in the country.", flag:false, why:"Mei names a clear population that matches her question."},
       " ",
-      {t:"Frame: the education ministry’s register of schools, with staff lists from each sampled school.", flag:false, why:"A sensible frame. She should check it includes private schools if they are part of the population."},
+      {t:"Frame: the education ministry’s register of schools, with staff lists from each sampled school.", flag:false, why:"This is a sensible frame. Mei should check that it includes private schools if they’re part of her population."},
       " ",
-      {t:"I’ll post a link in a teachers’ social media group and use whoever replies.", flag:true, why:"Self-selected: teachers in that group who choose to reply may be the most overworked or most online. This contradicts the probability frame she just described."},
+      {t:"I’ll post a link in a teachers’ social media group and use whoever replies.", flag:true, why:"These teachers would select themselves. The ones who choose to reply may be the most overworked or spend the most time online. This also contradicts the probability frame that Mei just described."},
       " ",
-      {t:"Because there are 300,000 teachers, I need to survey 30,000 (10%).", flag:true, why:"The 10% rule is a myth. Precision depends on the sample size; a well-drawn random sample of a few thousand would be ample."},
+      {t:"Because there are 300,000 teachers, I need to survey 30,000 (10%).", flag:true, why:"The 10% rule is a myth. Precision depends on the size of the sample, and a well-drawn random sample of a few thousand teachers would be plenty."},
       " ",
-      {t:"I’ll invite extra teachers because I expect some not to reply.", flag:false, why:"Good planning for non-response, though she should also check whether those who don’t reply differ from those who do."}
+      {t:"I’ll invite extra teachers because I expect some not to reply.", flag:false, why:"Mei is planning well for non-response. She should also check whether the teachers who don’t reply differ from those who do."}
     ]},
     {id:"t4u6-l4-x8", type:"explain", q:"Explain the difference between random sampling and random assignment, with an example of a study that uses one but not the other.", size:"3–4 sentences", hint:"What does chance decide in each, and what does each protect?", model:"Random sampling uses chance to decide who gets into the study, so the sample can represent the population and results can be generalized: that’s external validity. Random assignment uses chance to decide which group each participant joins, so differences between groups can be put down to the intervention: that’s internal validity. For example, a national survey uses random sampling but assigns nothing, so it represents the country but can’t prove cause. Many drug trials randomly assign volunteers who weren’t randomly sampled.", points:["Says random sampling decides who is in the study", "Says random assignment decides which group people join", "Links sampling to generalizing and assignment to cause", "Gives an example of a study with one but not the other"]}
    ],
@@ -857,55 +857,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u6-l5-x1", type:"match", q:"Match each worry about a study to the kind of validity it concerns.", pairs:[
-      ["The patients who improved were also the ones whose doctors chose to give them the new treatment.","Internal validity","Selection: the groups may have differed from the start, so the treatment may not be the cause."],
-      ["The study only included university students in one country.","External validity","It’s about whether the result holds for other people and places."],
-      ["“Wellbeing” was measured with one question about income.","Construct validity","The measure doesn’t capture the concept the study claims to measure."],
-      ["The researchers ran 60 tests and reported only the 3 that came out significant.","Statistical conclusion validity","Running many tests and reporting only the “hits” makes chance findings look real."]
+      ["The patients who improved were also the ones whose doctors chose to give them the new treatment.","Internal validity","The worry here is selection. The groups may have differed from the start, so the treatment may not be the reason they improved."],
+      ["The study only included university students in one country.","External validity","The worry is whether the result also holds for other people and places."],
+      ["“Wellbeing” was measured with one question about income.","Construct validity","The study claims to measure wellbeing, but a question about income doesn’t capture that concept."],
+      ["The researchers ran 60 tests and reported only the 3 that came out significant.","Statistical conclusion validity","If you run many tests and report only the “hits”, chance findings look real."]
     ]},
     {id:"t4u6-l5-x2", type:"sort", q:"Imagine reading about these studies. Each one has an internal validity problem. Which threat is it mainly?", buckets:["History","Maturation","Selection","Attrition"], items:[
-      {t:"Sales rose after a store redesigned its window, but a big festival opened in town the same week.", b:0, why:"An outside event happened at the same time as the change."},
-      {t:"Toddlers’ speech improved over six months of a parenting program, with no comparison group.", b:1, why:"Toddlers’ speech develops fast anyway. Without a comparison you can’t separate the program from natural growth."},
-      {t:"Staff who signed up for a wellbeing course reported less stress than staff who didn’t.", b:2, why:"People chose themselves; those who signed up may have differed from the start."},
-      {t:"Half the participants in a diet study left before the end, mostly those who weren’t losing weight.", b:3, why:"Uneven drop-out makes the remaining group look more successful than the whole group was."},
-      {t:"Crime fell after a youth club opened, in the same month the police doubled patrols.", b:0, why:"Another change happened at the same time."},
-      {t:"Students who chose an optional coding club scored higher on logic tests than students who didn’t.", b:2, why:"Students who opt in may already be stronger at logic."}
+      {t:"Sales rose after a store redesigned its window, but a big festival opened in town the same week.", b:0, why:"The festival was an outside event that happened at the same time as the change."},
+      {t:"Toddlers’ speech improved over six months of a parenting program, with no comparison group.", b:1, why:"Toddlers’ speech develops fast anyway. Without a comparison group, you can’t separate the effect of the program from natural growth."},
+      {t:"Staff who signed up for a wellbeing course reported less stress than staff who didn’t.", b:2, why:"The staff decided for themselves whether to take the course, so those who signed up may have been different from the start."},
+      {t:"Half the participants in a diet study left before the end, mostly those who weren’t losing weight.", b:3, why:"Mostly the people who weren’t losing weight left, so the remaining group looks more successful than the whole group was."},
+      {t:"Crime fell after a youth club opened, in the same month the police doubled patrols.", b:0, why:"The police doubled their patrols at the same time, and that could also explain the fall in crime."},
+      {t:"Students who chose an optional coding club scored higher on logic tests than students who didn’t.", b:2, why:"Students who choose a coding club may already be stronger at logic."}
     ]},
-    {id:"t4u6-l5-x3", type:"number", q:"A two-year study starts with 800 participants. 560 complete it. What is the **attrition** (drop-out) rate, as a percentage?", answer:30, tol:0.1, unit:"%", why:"Drop-outs = 800 − 560 = 240. Attrition = 240 ÷ 800 × 100 = 30%. Whether that is a problem depends on whether those who left differ from those who stayed, so studies compare the two groups at the start.", wrongs:[
-      {v:70, tol:0.1, why:"70% is the retention rate (560 ÷ 800). Attrition is the share who left: 240 ÷ 800."},
-      {v:240, tol:0, why:"240 is the number who dropped out. Divide by 800 and multiply by 100 to get a percentage."},
-      {v:0.3, tol:0.01, why:"That’s the proportion. Multiply by 100 for a percentage: 30%."},
-      {v:42.9, tol:0.2, why:"You divided by the 560 who completed. Attrition is measured against the 800 who started."}
+    {id:"t4u6-l5-x3", type:"number", q:"A two-year study starts with 800 participants. 560 complete it. What is the **attrition** (drop-out) rate, as a percentage?", answer:30, tol:0.1, unit:"%", why:"800 − 560 = 240 people dropped out, and 240 ÷ 800 × 100 = 30%. Whether that’s a problem depends on whether those who left differ from those who stayed. That’s why studies compare how the two groups were at the start.", wrongs:[
+      {v:70, tol:0.1, why:"70% is the retention rate (560 ÷ 800). Attrition is the share of people who left: 240 ÷ 800."},
+      {v:240, tol:0, why:"240 is the number of people who dropped out. Divide it by 800 and multiply by 100 to get a percentage."},
+      {v:0.3, tol:0.01, why:"0.3 is the proportion. Multiply it by 100 to get a percentage: 30%."},
+      {v:42.9, tol:0.2, why:"You divided by the 560 people who completed the study. Attrition is measured against the 800 who started."}
     ], hint2:"Work out how many left, then divide by the number who started."},
     {id:"t4u6-l5-x4", type:"mcq", q:"Two trained observers watch the same 20 classroom videos and count “student questions”. They agree on fewer than half the counts. What does this show first of all?", options:[
-      {t:"Poor inter-rater reliability: the coding rules need clarifying and the observers more practice.", ok:true, why:"Yes. When observers disagree about the same material, the measure isn’t consistent. Clear definitions and practice usually fix this."},
-      {t:"Poor external validity.", why:"External validity is about generalizing to other settings. This case is about whether the measurement is consistent."},
-      {t:"That the videos are biased.", why:"The same videos were shown to both. The disagreement comes from the coding, not the material."},
-      {t:"That student questions can’t be studied.", why:"They can, once “question” is defined clearly enough for observers to agree."}
+      {t:"Poor inter-rater reliability: the coding rules need clarifying and the observers more practice.", ok:true, why:"The observers disagree about the same videos, so the measure isn’t consistent. Clear definitions and practice usually fix this."},
+      {t:"Poor external validity.", why:"External validity is about generalizing to other settings. The problem here is whether the measurement is consistent."},
+      {t:"That the videos are biased.", why:"Both observers watched the same videos, so their disagreement comes from the coding, not from the material."},
+      {t:"That student questions can’t be studied.", why:"Student questions can be studied, once “question” is defined clearly enough for observers to agree."}
     ]},
     {id:"t4u6-l5-x5", type:"order", q:"Put these parts of a one-page proposal in a sensible order.", items:[
-      {t:"Background and problem", why:"First explain what is known and what is missing, so readers see why the study matters."},
-      {t:"Research question and aim", why:"The question follows from the gap the background identified."},
-      {t:"Design", why:"The design is chosen to answer that question."},
-      {t:"Participants and sampling", why:"With the design chosen, say who will take part and how they are chosen."},
-      {t:"Data collection and analysis", why:"Then how the data will be gathered and turned into an answer."},
-      {t:"Ethics, limitations and timeline", why:"Finally, show the plan is safe, honest about its limits and achievable."}
+      {t:"Background and problem", why:"First you explain what’s known and what’s missing, so that readers see why the study matters."},
+      {t:"Research question and aim", why:"The question follows from the gap that you showed in the background."},
+      {t:"Design", why:"You choose the design to answer the question, so it comes after the question."},
+      {t:"Participants and sampling", why:"Once you’ve named the design, you say who will take part and how they’ll be chosen."},
+      {t:"Data collection and analysis", why:"Next you say how you’ll gather the data and how you’ll turn them into an answer."},
+      {t:"Ethics, limitations and timeline", why:"At the end you show that the plan is safe and achievable, and you’re honest about its limits."}
     ]},
     {id:"t4u6-l5-x6", type:"spot", q:"Fatima drafted this proposal summary. Tap each part where the **alignment** breaks.", ask:"an alignment problem", parts:[
-      {t:"Question: What share of households in her district use solar lamps?", flag:false, why:"A clear descriptive question."},
+      {t:"Question: What share of households in her district use solar lamps?", flag:false, why:"Fatima asks a clear descriptive question."},
       " ",
-      {t:"Design: a cross-sectional household survey.", flag:false, why:"A one-off survey fits a “what share?” question."},
+      {t:"Design: a cross-sectional household survey.", flag:false, why:"A one-off survey fits a question about “what share” of households do something."},
       " ",
-      {t:"Sample: the 25 households in her own street.", flag:true, why:"A convenience sample of one street can’t estimate a district-wide share. She needs a probability sample across the district."},
+      {t:"Sample: the 25 households in her own street.", flag:true, why:"Fatima’s own street is a convenience sample, and it can’t tell her the share for the whole district. She needs a probability sample from across the district."},
       " ",
-      {t:"Measure: “Does your household use a solar lamp at least once a week?”", flag:false, why:"A clear, concrete indicator."},
+      {t:"Measure: “Does your household use a solar lamp at least once a week?”", flag:false, why:"The question is clear and concrete, so it works well as an indicator."},
       " ",
-      {t:"Conclusion she plans to draw: solar lamps cause children to study longer.", flag:true, why:"A causal claim about a different outcome, which her descriptive survey doesn’t measure or test."}
+      {t:"Conclusion she plans to draw: solar lamps cause children to study longer.", flag:true, why:"This is a causal claim about a different outcome. Fatima’s descriptive survey doesn’t measure how long children study, and it can’t test causes."}
     ]},
     {id:"t4u6-l5-x7", type:"mcq", q:"Kenji’s qualitative study has 18 interviews with nurses in one hospital. A reviewer asks how his findings could apply elsewhere. What is the best answer?", options:[
-      {t:"Describe the setting and people in detail so readers can judge transferability.", ok:true, why:"Yes. Qualitative studies don’t generalize statistically. They support transferability and theoretical generalization through detail and links to existing ideas. Linking the findings to theory also helps."},
-      {t:"Claim the findings apply to all nurses, because 18 is a large number of interviews.", why:"18 interviews in one hospital can’t represent all nurses statistically, however rich they are."},
-      {t:"Add a margin of error to the interview themes.", why:"Margins of error need a probability sample and numerical estimates. They don’t apply to interview themes."},
-      {t:"Say that qualitative research never needs to consider other settings.", why:"Readers rightly want to know where findings might apply. Qualitative research answers that with transferability, not by ignoring it."}
+      {t:"Describe the setting and people in detail so readers can judge transferability.", ok:true, why:"Qualitative studies don’t generalize statistically. If Kenji gives plenty of detail, readers can judge whether the findings transfer to their own setting. It also helps to link the findings to existing ideas and theory, which supports theoretical generalization."},
+      {t:"Claim the findings apply to all nurses, because 18 is a large number of interviews.", why:"However rich the 18 interviews are, they come from one hospital and can’t represent all nurses statistically."},
+      {t:"Add a margin of error to the interview themes.", why:"A margin of error needs a probability sample and numerical estimates, so it doesn’t apply to interview themes."},
+      {t:"Say that qualitative research never needs to consider other settings.", why:"Readers are right to ask where the findings might apply. Qualitative research answers them with transferability. It doesn’t ignore the question."}
     ]},
     {id:"t4u6-l5-x8", type:"explain", q:"A school gives extra tutoring to its 30 lowest-scoring students, and their scores rise the next term. Explain why this doesn’t show the tutoring worked, and what design would make the evidence stronger.", size:"3–4 sentences", hint:"Think about threats to internal validity, such as regression to the mean and maturation.", model:"Unusually low scores tend to drift back toward the average anyway (regression to the mean), and children improve over a term with or without help (maturation). Something else might also have changed that term (history). With no comparison, we can’t separate any of these from the tutoring. A stronger design would compare with a control group of similar low scorers who didn’t get tutoring, ideally chosen by random assignment, so both groups experience the same drift and change.", points:["Names regression to the mean", "Names another threat such as maturation or history", "Says there is no comparison group", "Proposes a control group, ideally randomly assigned"]}
    ],
@@ -924,65 +924,65 @@ ICA.addUnit({
   checkpoint:["t4u6-q02","t4u6-q06","t4u6-q11","t4u6-q15","t4u6-q19","t4u6-q22","t4u6-q26","t4u6-q30","t4u6-q33","t4u6-q37","t4u6-q41","t4u6-q44"],
   cpBank:[
    {id:"t4u6-cp01", lesson:"t4u6-l1", level:1, q:"Wairimu drafts: **“How has the closing of rural banks harmed small farmers?”** Which revision best fixes its main weakness?", options:[
-     {t:"“How badly have rural bank closures harmed small farmers across the country?”", why:"This keeps the built-in assumption that closures caused harm, and makes the question broader too. A good question doesn’t take its answer for granted."},
-     {t:"“Should governments stop rural banks from closing, to protect small farmers?”", why:"This turns it into a value question, which evidence alone can’t settle. Research can answer the factual parts: what happened, to whom."},
-     {t:"“How did small farmers in one district manage money after their bank closed?”", ok:true, why:"The draft assumes closures harmed farmers. This version asks what actually happened, so harm, benefit or no change can all show up, and it names one district."},
-     {t:"“Have rural bank closures harmed small farmers and raised local food prices?”", why:"This is two questions in one, and the first part still assumes the harm is the thing to look for. Split it, or pick one open question."}]},
+     {t:"“How badly have rural bank closures harmed small farmers across the country?”", why:"This version still assumes that the closures caused harm, and it makes the question broader too. A good question doesn’t take its answer for granted."},
+     {t:"“Should governments stop rural banks from closing, to protect small farmers?”", why:"This version is a value question, and evidence alone can’t settle it. Research can answer the factual parts, such as what happened and to whom."},
+     {t:"“How did small farmers in one district manage money after their bank closed?”", ok:true, why:"Wairimu’s draft assumes that the closures harmed farmers. This version asks what actually happened, so harm, benefit or no change can all show up. It also names one district."},
+     {t:"“Have rural bank closures harmed small farmers and raised local food prices?”", why:"This version asks two questions in one, and the first part still assumes that harm is the thing to look for. Wairimu should split it or pick one open question."}]},
    {id:"t4u6-cp02", lesson:"t4u6-l2", level:1, q:"Kemal records how far each family lives from the nearest clinic, in kilometers. What level of measurement is this?", options:[
      {t:"Ratio", ok:true, why:"Distance has equal gaps and a true zero (0 km means no distance), so 10 km really is twice 5 km."},
-     {t:"Interval", why:"Interval scales have equal gaps but no true zero, like °C. Distance does have a true zero."},
+     {t:"Interval", why:"Interval scales, like °C, have equal gaps but no true zero. Distance does have a true zero."},
      {t:"Ordinal", why:"Ordinal data are ordered categories with uneven gaps, such as never, sometimes and often. Kilometers have equal gaps."},
-     {t:"Nominal", why:"Nominal data are unordered categories, such as language spoken at home. Distances are ordered numbers."}]},
+     {t:"Nominal", why:"Nominal data are categories without an order, such as the language spoken at home. Distances are numbers with an order."}]},
    {id:"t4u6-cp03", lesson:"t4u6-l4", level:1, q:"To learn what makes restaurants succeed, Bruno interviews the owners of restaurants that have been open for more than ten years. Which bias should worry him most?", options:[
-     {t:"Non-response", why:"Non-response is about invited people not replying. Bruno’s problem is who could be invited at all."},
-     {t:"Regression to the mean", why:"That is about extreme scores drifting back toward average on a second measurement. It doesn’t fit this sample."},
-     {t:"Self-selection", why:"Self-selection is when people choose to take part. Here, Bruno chose them, but only from the restaurants that lasted."},
-     {t:"Survivorship", ok:true, why:"He only sees the restaurants that “survived”. Those that closed may have done the same things, so he can’t tell what made the difference."}]},
+     {t:"Non-response", why:"Non-response means that people who were invited didn’t reply. Bruno’s problem is who could be invited at all."},
+     {t:"Regression to the mean", why:"Regression to the mean is about extreme scores that drift back toward average on a second measurement. That doesn’t fit Bruno’s sample."},
+     {t:"Self-selection", why:"In self-selection, people choose to take part. Here Bruno chose them, but only from the restaurants that lasted."},
+     {t:"Survivorship", ok:true, why:"Bruno only sees the restaurants that “survived”. The ones that closed may have done the same things, so he can’t tell what made the difference."}]},
    {id:"t4u6-cp04", lesson:"t4u6-l1", level:2, q:"Nadia asks: **“How do midwives in rural clinics decide when to refer a woman to hospital?”** What type of question is this, and which design fits?", options:[
-     {t:"Causal: a randomized experiment", why:"Nothing here asks whether one thing changes another. It asks how people make sense of a decision."},
-     {t:"Exploratory: in-depth interviews or a case study", ok:true, why:"“How do people decide…?” is an exploratory question about a process and its meanings. Qualitative designs suit it."},
-     {t:"Descriptive: a cross-sectional survey of a random sample", why:"A survey suits “how many” or “how often”. Here the aim is to understand how a decision is made."},
-     {t:"Relational: correlating two measured variables", why:"A relational question asks whether two things go together. This question doesn’t name two variables to measure."}]},
+     {t:"Causal: a randomized experiment", why:"Nadia isn’t asking whether one thing changes another. She wants to know how people make sense of a decision."},
+     {t:"Exploratory: in-depth interviews or a case study", ok:true, why:"“How do people decide…?” is an exploratory question about a process and what it means to people. Qualitative designs suit it."},
+     {t:"Descriptive: a cross-sectional survey of a random sample", why:"A survey suits questions like “how many” or “how often”. Nadia wants to understand how a decision is made."},
+     {t:"Relational: correlating two measured variables", why:"A relational question asks whether two things go together. Nadia’s question doesn’t name two variables to measure."}]},
    {id:"t4u6-cp05", lesson:"t4u6-l2", level:2, q:"A reading app raises scores much more for children who already read at home with family than for those who don’t. In this study, reading at home is a…", options:[
-     {t:"Mediator", why:"A mediator is the route by which a cause works. Reading at home doesn’t carry the app’s effect; it changes how big the effect is."},
-     {t:"Control variable", why:"A control variable is held constant in the analysis. Here, reading at home is the key to who benefits."},
-     {t:"Confounding variable", why:"A confounder affects both the presumed cause and the effect, creating a misleading link. Here it changes the size of a real effect."},
-     {t:"Moderator", ok:true, why:"A moderator changes how strong an effect is, or for whom it occurs. The app helps one group of children more than another."}]},
+     {t:"Mediator", why:"A mediator is the route by which a cause works. Reading at home doesn’t carry the app’s effect. It changes how big the effect is."},
+     {t:"Control variable", why:"A control variable is held constant in the analysis. Here, reading at home is what decides who benefits."},
+     {t:"Confounding variable", why:"A confounder affects both the presumed cause and the effect, and so creates a misleading link. Here, reading at home changes the size of a real effect."},
+     {t:"Moderator", ok:true, why:"A moderator changes how strong an effect is, or for whom it happens. This app helps one group of children more than another."}]},
    {id:"t4u6-cp06", lesson:"t4u6-l2", level:2, q:"A study of household food security asks: “In the last 30 days, on how many days did anyone in your home skip a meal because there wasn’t enough food?” What is this question?", options:[
-     {t:"An indicator: the specific item used to measure a variable", ok:true, why:"Operationalization turns a concept (food security) into a variable (skipped-meal days) measured by an indicator (this survey item)."},
-     {t:"A concept: the abstract idea being studied", why:"The concept is food security itself. This question is one concrete way of observing it."},
-     {t:"A theory: an explanation of why food insecurity happens", why:"A theory explains how and why something happens. This question only measures."},
-     {t:"A hypothesis: the relationship the study expects", why:"A hypothesis states an expected relationship between variables. This is a survey item."}]},
+     {t:"An indicator: the specific item used to measure a variable", ok:true, why:"Operationalization turns a concept (food security) into a variable (days with a skipped meal). The variable is measured with an indicator, and here that’s this survey item."},
+     {t:"A concept: the abstract idea being studied", why:"The concept is food security itself. This question is one concrete way to observe it."},
+     {t:"A theory: an explanation of why food insecurity happens", why:"A theory explains how and why something happens. This question only measures something."},
+     {t:"A hypothesis: the relationship the study expects", why:"A hypothesis states what relationship you expect between variables. This is one item in a survey."}]},
    {id:"t4u6-cp07", lesson:"t4u6-l3", level:2, q:"Suppose a city introduced a tax on sugary drinks in 2022. Researchers collect monthly sales figures for five years before and three years after, looking for a break in the trend. What design is this?", options:[
-     {t:"A randomized controlled trial", why:"Nobody was assigned by chance. The whole city got the tax at once."},
-     {t:"A cut-off (regression discontinuity) design", why:"That compares people just above and just below a threshold. Here the comparison is before and after a change over time."},
-     {t:"An interrupted time series", ok:true, why:"Many measurements before and after a change show whether the trend breaks, and reveal any existing trend."},
+     {t:"A randomized controlled trial", why:"Nobody was assigned by chance, because the whole city got the tax at once."},
+     {t:"A cut-off (regression discontinuity) design", why:"A cut-off design compares people just above and just below a threshold. Here, the researchers compare the time before a change with the time after it."},
+     {t:"An interrupted time series", ok:true, why:"With many measurements before and after a change, researchers can see whether the trend breaks. They can also see any trend that was already there."},
      {t:"A case-control study", why:"A case-control study starts from people with and without an outcome and looks back at exposures."}]},
    {id:"t4u6-cp08", lesson:"t4u6-l3", level:3, q:"One school chooses to adopt a new math program; a similar nearby school doesn’t. Both are tested before and after the year, and the program school improves more. Which threat to internal validity remains the biggest?", options:[
-     {t:"Maturation", why:"Students in both schools mature over the year. A comparison group handles that."},
-     {t:"Testing", why:"Both schools sat the same tests twice, so any practice effect affects both groups."},
-     {t:"Selection", ok:true, why:"The school chose the program, so it may differ from the start (keener teachers, say). Without random assignment, this quasi-experiment can’t rule that out."},
-     {t:"Regression to the mean", why:"That applies when a group is picked for extreme scores. Nothing says the schools were chosen that way."}]},
+     {t:"Maturation", why:"Students in both schools get older over the year, so the comparison group takes care of maturation."},
+     {t:"Testing", why:"Both schools took the same tests twice, so any practice effect is the same for both groups."},
+     {t:"Selection", ok:true, why:"The school chose the program, so it may have been different from the start (with keener teachers, for example). This quasi-experiment has no random assignment, so it can’t rule that out."},
+     {t:"Regression to the mean", why:"Regression to the mean matters when a group is picked for its extreme scores. The question doesn’t say the schools were chosen that way."}]},
    {id:"t4u6-cp09", lesson:"t4u6-l4", level:3, q:"A national survey draws 1,000 adults at random. Ravi wants to use it to compare opinion across the country’s 10 regions. What is the main problem?", options:[
-     {t:"None: 1,000 people give about ±3 points for every region", why:"±3 applies to the whole sample. Each region has only about 100 people, so its own margin is much wider."},
-     {t:"Each region has about 100 people: roughly ±10 points, too wide", ok:true, why:"Subgroups need their own numbers. With about 1 ÷ √100 = ±10 points per region, real differences can hide in the noise."},
-     {t:"1,000 is too small for a whole country, whatever he analyzes", why:"Once a population is large, its size barely matters. 1,000 is fine for a national estimate; the regions are the issue."},
-     {t:"He should switch to snowball sampling inside each region", why:"Snowball sampling suits hidden groups. It can’t give estimates of how common opinions are."}]},
+     {t:"None: 1,000 people give about ±3 points for every region", why:"The ±3 points apply to the whole sample. Each region has only about 100 people, so its own margin is much wider."},
+     {t:"Each region has about 100 people: roughly ±10 points, too wide", ok:true, why:"Every subgroup needs enough people of its own. With about 1 ÷ √100 = ±10 points for each region, real differences can hide in the noise."},
+     {t:"1,000 is too small for a whole country, whatever he analyzes", why:"Once a population is large, its size barely matters. 1,000 people are fine for a national estimate. The problem is the regions."},
+     {t:"He should switch to snowball sampling inside each region", why:"Snowball sampling suits hidden groups. It can’t tell Ravi how common an opinion is."}]},
    {id:"t4u6-cp10", lesson:"t4u6-l4", level:3, q:"An agency surveys 5,000 people drawn at random from a list of landline numbers, to estimate how young adults get their news. A colleague says, “5,000 is plenty.” What is the real problem?", options:[
-     {t:"5,000 is too few for a national estimate", why:"The sample is large. Size isn’t the problem; who can be selected is."},
-     {t:"It needs random assignment to be valid", why:"Random assignment is for testing cause in experiments. This is a descriptive survey."},
-     {t:"No problem: random selection from the list represents all young adults", why:"Random selection represents the frame, not people missing from it."},
-     {t:"Many young adults have no landline, so the frame misses them", ok:true, why:"Coverage error means some of the population can never be chosen. A bigger sample shrinks random error, not bias, so results may not generalize."}]},
+     {t:"5,000 is too few for a national estimate", why:"The sample is large, so its size isn’t the problem. What matters is who can be selected."},
+     {t:"It needs random assignment to be valid", why:"Random assignment is for testing causes in experiments. This is a descriptive survey."},
+     {t:"No problem: random selection from the list represents all young adults", why:"A random selection represents the people on the list, but not the people missing from it."},
+     {t:"Many young adults have no landline, so the frame misses them", ok:true, why:"This is a coverage error: some of the population can never be chosen. A bigger sample reduces random error but not bias, so the results may not generalize."}]},
    {id:"t4u6-cp11", lesson:"t4u6-l5", level:2, q:"A team tests a new two-minute hearing app by comparing its results with a full hearing test by an audiologist, in 300 people. What kind of evidence are they gathering?", options:[
-     {t:"Test–retest reliability", why:"That would give the same app to the same people twice. Here the app is compared with a different, established measure."},
-     {t:"Criterion validity", ok:true, why:"Checking a new measure against an established one (here, the full test) is criterion validity."},
-     {t:"Inter-rater reliability", why:"That checks whether different observers agree when rating the same material."},
-     {t:"Internal consistency", why:"That checks whether the items of one scale hang together, for example with Cronbach’s alpha."}]},
+     {t:"Test–retest reliability", why:"For test–retest reliability, the same people would use the same app twice. Here the app is compared with a different, established measure."},
+     {t:"Criterion validity", ok:true, why:"The team checks a new measure against an established one (here, the full test). That’s how you test criterion validity."},
+     {t:"Inter-rater reliability", why:"Inter-rater reliability is about whether different observers agree when they rate the same material."},
+     {t:"Internal consistency", why:"Internal consistency is about whether the items of one scale hang together. You can check it with Cronbach’s alpha, for example."}]},
    {id:"t4u6-cp12", lesson:"t4u6-l5", level:3, q:"Aisha’s proposal asks: **“How common is food insecurity among university students in one city?”** She plans 15 in-depth interviews with students she meets at a campus food bank. What is the best revision?", options:[
-     {t:"Interview 50 food-bank users instead of 15", why:"A bigger sample from the same place is still biased: everyone at a food bank is likely to be food insecure."},
-     {t:"Keep the plan, because qualitative depth is always better", why:"Depth is valuable, but interviews can’t estimate how common something is. The design must fit the question."},
-     {t:"Survey a random sample from enrollment lists", ok:true, why:"A “how common?” question needs a probability sample. Alignment means the question, sample and design fit together."},
-     {t:"Randomly assign students to receive food aid or not", why:"Random assignment tests cause; this question is descriptive. Withholding food aid would also raise serious ethical problems."}]},
+     {t:"Interview 50 food-bank users instead of 15", why:"A bigger sample from the same place is still biased, because everyone at a food bank is likely to be food insecure."},
+     {t:"Keep the plan, because qualitative depth is always better", why:"Depth is valuable, but interviews can’t estimate how common something is. The design has to fit the question."},
+     {t:"Survey a random sample from enrollment lists", ok:true, why:"To find out how common something is, Aisha needs a probability sample. Then her question, sample and design are aligned, which means they fit together."},
+     {t:"Randomly assign students to receive food aid or not", why:"Random assignment tests causes, but Aisha’s question is descriptive. Withholding food aid would also raise serious ethical problems."}]},
   ],
   codex:[
    {id:"research-questions", title:"Research questions", aka:["formulating a research question","topic to question","aims and objectives","question types"], tags:["research","design"],
@@ -1399,279 +1399,279 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"t4u6-q01", lesson:"t4u6-l1", level:1, q:"Which of these is a research question rather than a topic?", options:[
-     {t:"How do first-time voters in one city decide which candidate to support?", ok:true, why:"It names who, where and what will be found out, so evidence could answer it."},
-     {t:"First-time voters, social media and local elections in one city since 2020", why:"An area of interest with no specific question."},
-     {t:"Voting", why:"Far too broad: no group, place, period or question."},
-     {t:"Politics in my country", why:"A broad topic; it doesn’t say what will be found out."}]},
+     {t:"How do first-time voters in one city decide which candidate to support?", ok:true, why:"The question says who, where and what will be found out, so evidence could answer it."},
+     {t:"First-time voters, social media and local elections in one city since 2020", why:"This is an area of interest, but it doesn’t ask a specific question."},
+     {t:"Voting", why:"“Voting” is far too broad. It has no group, place, period or question."},
+     {t:"Politics in my country", why:"This is a broad topic, and it doesn’t say what will be found out."}]},
    {id:"t4u6-q02", lesson:"t4u6-l1", level:2, q:"“Does a free school breakfast improve students’ concentration in the morning?” What type of question is this?", options:[
-     {t:"Causal", ok:true, why:"“Improve” claims that one thing changes another, so it’s a causal question."},
+     {t:"Causal", ok:true, why:"“Improve” means that one thing changes another, so this is a causal question."},
      {t:"Descriptive", why:"A descriptive question asks how much or how often, not whether one thing changes another."},
-     {t:"Exploratory", why:"Exploratory questions ask how people experience or make sense of something; this one asks about an effect."},
-     {t:"Relational", why:"A relational question asks whether two things go together, without claiming cause. “Improve” makes this causal."}]},
+     {t:"Exploratory", why:"Exploratory questions ask how people experience something or make sense of it. This one asks about an effect."},
+     {t:"Relational", why:"A relational question asks whether two things go together, without claiming a cause. The word “improve” claims one."}]},
    {id:"t4u6-q03", lesson:"t4u6-l1", level:1, q:"In FINER, what does the N stand for, and what does it include?", options:[
-     {t:"Novel: it confirms, refutes or extends what is known", ok:true, why:"Right. Novel doesn’t mean never studied; adding new evidence about a known finding counts. So a careful replication can count."},
-     {t:"Necessary: the study must be required by law or by a funder", why:"N stands for novel, not necessary."},
-     {t:"Neutral: the researcher must have no opinion", why:"N stands for novel. Neutrality is a separate issue."},
-     {t:"Numerical: the study must use numbers", why:"FINER applies to qualitative studies too; N stands for novel."}]},
+     {t:"Novel: it confirms, refutes or extends what is known", ok:true, why:"A study can be novel even if the topic has been studied before. New evidence about a known finding counts, so a careful replication can count too."},
+     {t:"Necessary: the study must be required by law or by a funder", why:"The N stands for novel, not necessary."},
+     {t:"Neutral: the researcher must have no opinion", why:"The N stands for novel. Whether a researcher is neutral is a separate issue."},
+     {t:"Numerical: the study must use numbers", why:"The N stands for novel. FINER works for qualitative studies too, so numbers aren’t required."}]},
    {id:"t4u6-q04", lesson:"t4u6-l1", level:2, q:"A review asks: “In adults living near busy roads, is long-term traffic noise, compared with living in quiet areas, associated with high blood pressure?” Which framework fits best?", options:[
-     {t:"PECO", ok:true, why:"People are not assigned to traffic noise. It is an exposure. So Population, Exposure, Comparator, Outcome fits."},
-     {t:"PICO", why:"PICO suits interventions someone deliberately provides. Noise is an exposure, which is what PECO was designed for."},
+     {t:"PECO", ok:true, why:"Nobody assigns people to traffic noise, so it’s an exposure. That’s why Population, Exposure, Comparator, Outcome fits."},
+     {t:"PICO", why:"PICO suits interventions that someone provides on purpose. Noise is an exposure, and PECO was designed for exposures."},
      {t:"SPIDER", why:"SPIDER is for finding qualitative and mixed methods studies about experiences."},
-     {t:"PCC", why:"PCC is for scoping reviews that map a field; this question asks about an exposure–outcome link."}]},
+     {t:"PCC", why:"PCC is for scoping reviews that map a field. This question asks about a link between an exposure and an outcome."}]},
    {id:"t4u6-q05", lesson:"t4u6-l1", level:1, q:"Which source does Oxford’s Centre for Evidence-Based Medicine credit as the first use of PICO to build a clinical question?", options:[
-     {t:"A 1995 article by W. Scott Richardson and colleagues in ACP Journal Club", ok:true, why:"Yes: “The well-built clinical question: a key to evidence-based decisions”."},
-     {t:"The JBI manual for scoping reviews", why:"JBI recommends PCC for scoping reviews; PICO came earlier."},
+     {t:"A 1995 article by W. Scott Richardson and colleagues in ACP Journal Club", ok:true, why:"The article is called “The well-built clinical question: a key to evidence-based decisions”."},
+     {t:"The JBI manual for scoping reviews", why:"JBI recommends PCC for scoping reviews. PICO is older than that."},
      {t:"A 2012 article in Qualitative Health Research", why:"That 2012 article proposed SPIDER as an alternative to PICO."},
-     {t:"A 2018 article in Environment International", why:"That article set out PECO for exposure questions."}]},
+     {t:"A 2018 article in Environment International", why:"The 2018 article set out PECO for questions about exposures."}]},
    {id:"t4u6-q06", lesson:"t4u6-l1", level:3, q:"Priya, a nurse, drafts: “Should hospitals use more volunteers?” Which revision makes it a researchable question?", options:[
-     {t:"“How do patients and staff on two wards describe the effect of volunteer visitors?”", ok:true, why:"It replaces a value question with one evidence can answer, and names who and where."},
-     {t:"“Should all hospitals in the world use more volunteers, and how many more should they use?”", why:"Still a value question, and even broader."},
-     {t:"“Are volunteers good?”", why:"Still a value judgment with no group, setting or measurable focus."},
-     {t:"“Why are volunteers the best way to help patients?”", why:"It assumes the answer (that volunteers are best) instead of finding out."}]},
+     {t:"“How do patients and staff on two wards describe the effect of volunteer visitors?”", ok:true, why:"This version replaces a value question with one that evidence can answer, and it names who and where."},
+     {t:"“Should all hospitals in the world use more volunteers, and how many more should they use?”", why:"This is still a value question, and now it’s even broader."},
+     {t:"“Are volunteers good?”", why:"“Good” still asks for a value judgment, and the question has no group, setting or measurable focus."},
+     {t:"“Why are volunteers the best way to help patients?”", why:"The question already assumes that volunteers are best, when it should be finding out."}]},
    {id:"t4u6-q07", lesson:"t4u6-l1", level:3, q:"Tomás wants to know whether a new fertilizer increases maize yields. His plan is to ask farmers once whether they use it and how good their harvest was. What is the main mismatch?", options:[
-     {t:"A causal question with a one-off survey that can show only an association", ok:true, why:"Farmers who choose the fertilizer may differ in many ways (land, money, skill). A trial or careful comparison over time is needed for a causal claim."},
-     {t:"Maize yields can’t be measured", why:"Yields can be measured in weight per area. The problem is the design."},
-     {t:"The question is too narrow to be interesting to other farmers or researchers", why:"A focused question about one crop and one input is a strength."},
-     {t:"Farmers shouldn’t be asked questions", why:"Asking farmers is fine with consent; the issue is what one survey can show."}]},
+     {t:"A causal question with a one-off survey that can show only an association", ok:true, why:"Farmers who choose the fertilizer may differ in many ways (land, money, skill). For a causal claim, Tomás needs a trial or a careful comparison over time."},
+     {t:"Maize yields can’t be measured", why:"You can measure a yield as weight per area. The problem is Tomás’s design."},
+     {t:"The question is too narrow to be interesting to other farmers or researchers", why:"It’s a strength that the question focuses on one crop and one input."},
+     {t:"Farmers shouldn’t be asked questions", why:"It’s fine to ask farmers if they consent. The problem is how little one survey can show."}]},
    {id:"t4u6-q08", lesson:"t4u6-l1", level:2, q:"Which is the best example of an **objective** (rather than an aim or a question)?", options:[
-     {t:"Interview 15 market traders about how they set prices", ok:true, why:"An objective is a concrete step that helps achieve the aim."},
-     {t:"To understand how market traders set prices", why:"That is an aim: the overall purpose."},
-     {t:"How do market traders set prices?", why:"That is a research question."},
-     {t:"Markets in West Africa", why:"That is a topic."}]},
+     {t:"Interview 15 market traders about how they set prices", ok:true, why:"An objective is a concrete step that helps you reach the aim, and interviewing 15 traders is a concrete step."},
+     {t:"To understand how market traders set prices", why:"“To understand how market traders set prices” is an aim, because it gives the overall purpose."},
+     {t:"How do market traders set prices?", why:"“How do market traders set prices?” is a research question."},
+     {t:"Markets in West Africa", why:"“Markets in West Africa” is a topic."}]},
    {id:"t4u6-q09", lesson:"t4u6-l1", level:3, q:"Kenji’s question is: “Does tourism damage island cultures and economies?” A supervisor says it fails the F in FINER. What is the best fix?", options:[
-     {t:"Narrow it to one aspect, place and period, such as rents in two towns since 2015", ok:true, why:"Narrowing who, what, where and when makes it feasible for one researcher. For example, rental prices in two towns on one island since 2015."},
-     {t:"Add more islands and a longer period so that the results are more general", why:"That makes it even less feasible."},
-     {t:"Remove the word “Does” so it’s a statement", why:"A statement isn’t a question, and the scope is still huge."},
-     {t:"Keep it, but promise to work harder", why:"Feasibility is about scope and resources, not effort."}]},
+     {t:"Narrow it to one aspect, place and period, such as rents in two towns since 2015", ok:true, why:"When Kenji narrows who, what, where and when, one researcher can do the study. For example, he could look at rental prices in two towns on one island since 2015."},
+     {t:"Add more islands and a longer period so that the results are more general", why:"More islands and a longer period make the study even less feasible."},
+     {t:"Remove the word “Does” so it’s a statement", why:"A statement isn’t a question, and the scope would still be huge."},
+     {t:"Keep it, but promise to work harder", why:"Feasibility depends on the scope and the resources, not on how hard Kenji works."}]},
    /* Lesson 2 */
    {id:"t4u6-q10", lesson:"t4u6-l2", level:1, q:"What is operationalization?", options:[
-     {t:"Deciding exactly how a concept will be observed or measured", ok:true, why:"It turns an abstract concept into concrete indicators."},
-     {t:"Deciding which theory to use", why:"Choosing a theory comes earlier; operationalization is about measurement."},
-     {t:"Running the statistical analysis", why:"Analysis happens after data are collected."},
-     {t:"Getting ethics approval", why:"Important, but a different step."}]},
+     {t:"Deciding exactly how a concept will be observed or measured", ok:true, why:"Operationalization turns an abstract concept into concrete indicators."},
+     {t:"Deciding which theory to use", why:"You choose a theory earlier. Operationalization is about measurement."},
+     {t:"Running the statistical analysis", why:"You can only run the analysis after you’ve collected the data."},
+     {t:"Getting ethics approval", why:"Ethics approval is important, but it’s a different step."}]},
    {id:"t4u6-q11", lesson:"t4u6-l2", level:2, q:"Mei records each participant’s highest education level as “none”, “primary”, “secondary” or “university”. What level of measurement is this?", options:[
-     {t:"Ordinal", ok:true, why:"The categories have a clear order, but the gaps between them aren’t equal units."},
-     {t:"Nominal", why:"Nominal categories have no order; education levels do."},
-     {t:"Interval", why:"Interval data have equal steps between values; these categories don’t."},
-     {t:"Ratio", why:"Ratio data have equal steps and a true zero, like years of schooling counted in numbers."}]},
+     {t:"Ordinal", ok:true, why:"The education levels have a clear order, but the gaps between them aren’t equal units."},
+     {t:"Nominal", why:"Nominal categories have no order, but education levels do."},
+     {t:"Interval", why:"Interval data have equal steps between the values, and these categories don’t."},
+     {t:"Ratio", why:"Ratio data have equal steps and a true zero, like the number of years someone spent at school."}]},
    {id:"t4u6-q12", lesson:"t4u6-l2", level:1, q:"What is a unit of analysis?", options:[
-     {t:"The who or what a study draws its conclusions about", ok:true, why:"For example people, households, schools or countries."},
-     {t:"The unit a variable is measured in, such as kilograms", why:"That’s a unit of measurement, not of analysis."},
-     {t:"The chapter of a thesis that contains the analysis", why:"Not a research design term."},
-     {t:"The software used to analyze data", why:"Software is a tool; the unit of analysis is what conclusions are about."}]},
+     {t:"The who or what a study draws its conclusions about", ok:true, why:"The unit of analysis could be people, households, schools or countries, for example."},
+     {t:"The unit a variable is measured in, such as kilograms", why:"Kilograms are a unit of measurement, not a unit of analysis."},
+     {t:"The chapter of a thesis that contains the analysis", why:"“Unit of analysis” is a term from research design. It has nothing to do with the chapters of a thesis."},
+     {t:"The software used to analyze data", why:"Software is a tool. The unit of analysis is what your conclusions are about."}]},
    {id:"t4u6-q13", lesson:"t4u6-l2", level:3, q:"Regions with more doctors per person have higher recorded rates of cancer. Ana concludes that seeing a doctor gives people cancer. What is the best explanation for the pattern?", options:[
-     {t:"More doctors find more cancers, and older populations have more of both", ok:true, why:"The link more likely reflects detection and confounding than cause: older populations need more doctors and have more cancer. Region-level data also can’t show anything about individual patients."},
-     {t:"Doctors spread cancer between patients", why:"There’s no evidence for this; the pattern has obvious alternative explanations."},
-     {t:"The correlation proves cause because it’s based on data from whole regions", why:"Group-level correlations are especially risky for conclusions about individuals."},
+     {t:"More doctors find more cancers, and older populations have more of both", ok:true, why:"The link more likely comes from detection and confounding than from a cause, because older populations need more doctors and have more cancer. Data about regions also can’t show anything about individual patients."},
+     {t:"Doctors spread cancer between patients", why:"There’s no evidence that doctors spread cancer, and the pattern has obvious other explanations."},
+     {t:"The correlation proves cause because it’s based on data from whole regions", why:"It’s especially risky to draw conclusions about individuals from correlations between groups."},
      {t:"Cancer causes doctors to move to a region, so the study is fine", why:"Reverse causation may play a small part, but it doesn’t support Ana’s claim."}]},
    {id:"t4u6-q14", lesson:"t4u6-l2", level:2, q:"Which hypothesis is best written?", options:[
-     {t:"Delivery riders in one city who work over 50 hours a week report more near-misses than others.", ok:true, why:"It names the population, two measurable variables and the expected direction, and data could show it’s wrong."},
-     {t:"Work affects safety.", why:"No population, no direction, and “work” isn’t defined."},
-     {t:"Some delivery riders in the city might have more accidents, depending on many different factors.", why:"So vague nothing could contradict it."},
-     {t:"Delivery work is dangerous because it is unsafe.", why:"Circular: it explains danger with danger."}]},
+     {t:"Delivery riders in one city who work over 50 hours a week report more near-misses than others.", ok:true, why:"The hypothesis names the population, two measurable variables and the expected direction, and data could show that it’s wrong."},
+     {t:"Work affects safety.", why:"This hypothesis has no population and no direction, and it doesn’t define “work”."},
+     {t:"Some delivery riders in the city might have more accidents, depending on many different factors.", why:"The hypothesis is so vague that no result could contradict it."},
+     {t:"Delivery work is dangerous because it is unsafe.", why:"This sentence goes in a circle, because it explains danger with danger."}]},
    {id:"t4u6-q15", lesson:"t4u6-l2", level:3, q:"Oluwaseun finds that students with more books at home get better grades. A colleague says household income may explain both. In this situation, income is a…", options:[
-     {t:"Confounding variable", ok:true, why:"It may influence both the presumed cause (books) and the effect (grades), creating a misleading link."},
-     {t:"Dependent variable", why:"Grades are the dependent variable here."},
-     {t:"Mediator", why:"A mediator lies on the path from cause to effect; income is suggested as a cause of both."},
-     {t:"Unit of analysis", why:"The unit of analysis is the student."}]},
+     {t:"Confounding variable", ok:true, why:"Income may influence both the presumed cause (books) and the effect (grades), and so create a misleading link."},
+     {t:"Dependent variable", why:"The dependent variable here is the students’ grades."},
+     {t:"Mediator", why:"A mediator lies on the path from cause to effect. The colleague suggests that income is a cause of both."},
+     {t:"Unit of analysis", why:"The unit of analysis here is the student."}]},
    {id:"t4u6-q16", lesson:"t4u6-l2", level:2, q:"A mentoring program raises attendance mainly by making students feel they belong at school. Here, “sense of belonging” is a…", options:[
-     {t:"Mediator", ok:true, why:"It is the route through which mentoring affects attendance."},
-     {t:"Moderator", why:"A moderator changes how strong an effect is for different groups; belonging is the pathway itself."},
-     {t:"Confounder", why:"A confounder causes both variables independently; here belonging is caused by mentoring."},
-     {t:"Control group", why:"A control group is a set of participants, not a variable."}]},
+     {t:"Mediator", ok:true, why:"Belonging is the route through which mentoring affects attendance."},
+     {t:"Moderator", why:"A moderator changes how strong an effect is for different groups. Belonging is the pathway itself."},
+     {t:"Confounder", why:"A confounder causes both variables independently. Here, the mentoring causes the sense of belonging."},
+     {t:"Control group", why:"A control group is a set of participants, and belonging is a variable."}]},
    {id:"t4u6-q17", lesson:"t4u6-l2", level:1, q:"Which statement about theory-building and theory-testing research is correct?", options:[
-     {t:"Theory-testing is usually deductive and theory-building usually inductive", ok:true, why:"Testing starts from theory and checks predictions; building starts from data and develops explanations. Many projects do both."},
-     {t:"Only theory-testing research counts as real research, because it uses deduction", why:"Theory-building research, often qualitative, is equally legitimate."},
-     {t:"Theory-building research always uses experiments", why:"It usually uses qualitative data such as interviews and observation."},
+     {t:"Theory-testing is usually deductive and theory-building usually inductive", ok:true, why:"When you test a theory, you start from it and check its predictions. When you build one, you start from data and develop an explanation. Many projects do both."},
+     {t:"Only theory-testing research counts as real research, because it uses deduction", why:"Research that builds theory is often qualitative, and it’s equally legitimate."},
+     {t:"Theory-building research always uses experiments", why:"Theory-building research usually uses qualitative data, such as interviews and observation."},
      {t:"Theory is only needed in the natural sciences", why:"Every field uses theory to explain why things happen."}]},
    {id:"t4u6-q18", lesson:"t4u6-l2", level:3, q:"Hana defines “digital skills” only as being able to search for information, then reports that “older adults lack digital skills”. What is the main weakness?", options:[
-     {t:"Her measure covers one dimension, but her claim is about the whole concept", ok:true, why:"Digital skills also include communicating, staying safe and creating; she should limit her claim or measure more dimensions."},
-     {t:"Older adults can’t be studied", why:"They can, with appropriate consent and methods."},
-     {t:"Searching for information isn’t a digital skill, so her whole measure is invalid", why:"It is one; the issue is that it’s only one."},
-     {t:"She should have used no definition at all", why:"Without a definition there’s nothing to measure."}]},
+     {t:"Her measure covers one dimension, but her claim is about the whole concept", ok:true, why:"Digital skills also include communicating, staying safe and creating. Hana should limit her claim or measure more dimensions."},
+     {t:"Older adults can’t be studied", why:"Older adults can be studied, with appropriate consent and methods."},
+     {t:"Searching for information isn’t a digital skill, so her whole measure is invalid", why:"Searching for information is a digital skill. The problem is that it’s only one of them."},
+     {t:"She should have used no definition at all", why:"Without a definition, Hana wouldn’t know what to measure."}]},
    /* Lesson 4 (t4u6-l3) */
    {id:"t4u6-q19", lesson:"t4u6-l3", level:1, q:"What makes a true experiment different from a quasi-experiment?", options:[
-     {t:"Participants are assigned to groups by chance", ok:true, why:"Random assignment is the defining feature; without it the design is quasi-experimental."},
-     {t:"It takes place in a laboratory", why:"True experiments can happen in the field; the setting isn’t what defines them."},
-     {t:"It has a larger sample", why:"Sample size doesn’t make a design experimental."},
-     {t:"It measures outcomes with numbers", why:"Both designs usually measure numerically."}]},
+     {t:"Participants are assigned to groups by chance", ok:true, why:"Random assignment is what defines a true experiment. Without it, the design is quasi-experimental."},
+     {t:"It takes place in a laboratory", why:"True experiments can also happen in the field, so the setting doesn’t define them."},
+     {t:"It has a larger sample", why:"A larger sample doesn’t turn a study into an experiment."},
+     {t:"It measures outcomes with numbers", why:"Both kinds of experiment usually measure outcomes with numbers."}]},
    {id:"t4u6-q20", lesson:"t4u6-l3", level:2, q:"A country changes its minimum driving age. Researchers compare crash rates of drivers born just before and just after the cut-off date. What kind of design is this?", options:[
-     {t:"A quasi-experiment using a cut-off (a natural experiment)", ok:true, why:"A rule, not the researcher, created comparable groups on either side of the cut-off."},
-     {t:"A randomized controlled trial, because the researchers compare two groups", why:"Comparing two groups isn’t enough: nobody was randomly assigned by the researchers."},
-     {t:"An ethnography", why:"Ethnography means long-term immersion in a community; this compares crash statistics."},
-     {t:"A case-control study", why:"Case-control studies start from people with and without an outcome; this starts from birth dates."}]},
+     {t:"A quasi-experiment using a cut-off (a natural experiment)", ok:true, why:"The researchers didn’t create the groups. A rule did, and the groups on either side of the cut-off date are comparable."},
+     {t:"A randomized controlled trial, because the researchers compare two groups", why:"It isn’t enough to compare two groups. The researchers didn’t assign anyone at random."},
+     {t:"An ethnography", why:"In an ethnography, the researcher spends a long time in a community. This study compares crash statistics."},
+     {t:"A case-control study", why:"Case-control studies start from people with and without an outcome. This one starts from birth dates."}]},
    {id:"t4u6-q21", lesson:"t4u6-l3", level:1, q:"Which design measures the same people repeatedly over time?", options:[
-     {t:"Panel study", ok:true, why:"A panel re-measures the same individuals or households."},
-     {t:"Cross-sectional study", why:"That measures many cases once."},
-     {t:"Repeated cross-sectional study", why:"That measures new samples each time."},
-     {t:"Case-control study", why:"That compares people with and without an outcome, usually looking back."}]},
+     {t:"Panel study", ok:true, why:"A panel study measures the same individuals or households again and again."},
+     {t:"Cross-sectional study", why:"A cross-sectional study measures many cases, but only once."},
+     {t:"Repeated cross-sectional study", why:"A repeated cross-sectional study takes a new sample each time."},
+     {t:"Case-control study", why:"A case-control study compares people with and without an outcome, and it usually looks back."}]},
    {id:"t4u6-q22", lesson:"t4u6-l3", level:2, q:"A researcher surveys a district’s farmers once, finds which crops they grow, then interviews eight farmers whose choices were most unusual to understand why. Which mixed methods design is this?", options:[
-     {t:"Explanatory sequential", ok:true, why:"The quantitative survey comes first. The qualitative interviews then explain particular results."},
-     {t:"Exploratory sequential", why:"That starts with qualitative work and uses it to build a quantitative phase."},
-     {t:"Convergent", why:"Convergent designs collect both strands in the same phase; here one follows from the other."},
-     {t:"Cross-sectional only", why:"There is a cross-sectional survey. But the planned qualitative follow-up makes it mixed methods."}]},
+     {t:"Explanatory sequential", ok:true, why:"The quantitative survey comes first. Then the qualitative interviews explain some of its results."},
+     {t:"Exploratory sequential", why:"An exploratory sequential study starts with qualitative work and uses it to build a quantitative phase."},
+     {t:"Convergent", why:"Convergent designs collect both strands in the same phase. Here, the interviews follow from the survey."},
+     {t:"Cross-sectional only", why:"The survey is cross-sectional, but the planned interviews add a qualitative strand, so the study is mixed methods."}]},
    {id:"t4u6-q23", lesson:"t4u6-l3", level:3, q:"Fatima wants to know whether long night shifts lead to weight gain among factory workers over several years. Which design fits best, given that shifts can’t ethically be assigned?", options:[
-     {t:"A longitudinal panel following night and day workers each year", ok:true, why:"It measures weight and other factors each year. It shows time order and can track change in the same people, while measuring confounders such as age and diet."},
-     {t:"A single cross-sectional survey", why:"It can’t show whether weight gain followed the shifts or came first."},
-     {t:"A randomized experiment assigning people to night shifts for years", why:"Assigning harmful work patterns for years wouldn’t be ethical."},
-     {t:"Eight interviews with one worker’s family", why:"Useful for experiences, but it can’t estimate changes in weight across workers."}]},
+     {t:"A longitudinal panel following night and day workers each year", ok:true, why:"A panel measures weight each year, so it shows what came first and tracks change in the same people. It can also measure confounders such as age and diet."},
+     {t:"A single cross-sectional survey", why:"One survey can’t show whether the weight gain followed the night shifts or came first."},
+     {t:"A randomized experiment assigning people to night shifts for years", why:"It wouldn’t be ethical to assign people to harmful work patterns for years."},
+     {t:"Eight interviews with one worker’s family", why:"These interviews could tell Fatima about experiences, but they can’t estimate how weight changes across workers."}]},
    {id:"t4u6-q24", lesson:"t4u6-l3", level:2, q:"What is the main strength of a case study?", options:[
-     {t:"Explaining how and why something happened, in depth and in context", ok:true, why:"Case studies reveal mechanisms and meanings using several sources."},
-     {t:"Estimating how common something is in a population", why:"That needs a representative sample; case studies aren’t designed for it."},
-     {t:"Proving cause through random assignment", why:"Case studies don’t randomly assign anything."},
-     {t:"Being quick and cheap to run, even with many thousands of cases at once", why:"Case studies are usually detailed studies of one or a few cases."}]},
+     {t:"Explaining how and why something happened, in depth and in context", ok:true, why:"Case studies use several sources to show how something works and what it means to people."},
+     {t:"Estimating how common something is in a population", why:"To estimate how common something is, you need a representative sample. Case studies aren’t designed for that."},
+     {t:"Proving cause through random assignment", why:"Case studies don’t assign anything at random."},
+     {t:"Being quick and cheap to run, even with many thousands of cases at once", why:"A case study usually looks at one or a few cases in detail."}]},
    {id:"t4u6-q25", lesson:"t4u6-l3", level:3, q:"Dmitri runs a cohort study of 2,000 people for ten years. By the end, 40% have dropped out, mostly those in poorer health. Which problem should worry him most?", options:[
-     {t:"Attrition bias: the people who stayed are healthier than those who left", ok:true, why:"Uneven drop-out can make the remaining group unrepresentative and distort results."},
-     {t:"The Hawthorne effect: people change because they know they are being studied", why:"Possible, but the scenario points to uneven drop-out."},
-     {t:"The ecological fallacy", why:"He studies individuals, not groups, so that isn’t the issue."},
-     {t:"Too large a sample", why:"Large samples aren’t a problem; losing a particular kind of participant is."}]},
+     {t:"Attrition bias: the people who stayed are healthier than those who left", ok:true, why:"When one kind of person drops out more often, the remaining group can become unrepresentative and distort the results."},
+     {t:"The Hawthorne effect: people change because they know they are being studied", why:"The Hawthorne effect is possible, but the question points to the uneven drop-out among people in poorer health."},
+     {t:"The ecological fallacy", why:"Dmitri studies individuals, not groups, so the ecological fallacy isn’t the problem."},
+     {t:"Too large a sample", why:"A large sample isn’t a problem. It’s a problem to lose one particular kind of participant."}]},
    {id:"t4u6-q26", lesson:"t4u6-l3", level:2, q:"What does “integration” mean in mixed methods research?", options:[
-     {t:"Deliberately combining the two strands to reach conclusions neither gives alone", ok:true, why:"The two strands are the quantitative and the qualitative. It is what distinguishes mixed methods from simply collecting two kinds of data."},
-     {t:"Using the same software for both kinds of data", why:"Software choices don’t create integration."},
-     {t:"Converting all the interview data into numbers, so that only numbers are analyzed", why:"Turning some qualitative data into numbers is one possible technique. But integration is broader, and it keeps what each strand adds."},
-     {t:"Collecting data from both men and women", why:"That concerns the sample, not the mixing of methods."}]},
+     {t:"Deliberately combining the two strands to reach conclusions neither gives alone", ok:true, why:"The two strands are the quantitative and the qualitative one. When you integrate them, you do more than collect two kinds of data, and that’s what makes a study mixed methods."},
+     {t:"Using the same software for both kinds of data", why:"Using the same software doesn’t integrate the two strands."},
+     {t:"Converting all the interview data into numbers, so that only numbers are analyzed", why:"You can turn some qualitative data into numbers, but that’s only one possible technique. Integration is broader, and it keeps what each strand adds."},
+     {t:"Collecting data from both men and women", why:"Including men and women is about the sample, not about mixing methods."}]},
    {id:"t4u6-q27", lesson:"t4u6-l3", level:1, q:"What can a cross-sectional study usually **not** establish?", options:[
-     {t:"Which of two related variables came first", ok:true, why:"Both are measured at the same time, so time order is unclear."},
-     {t:"How common something is", why:"Cross-sectional studies are good at describing prevalence."},
-     {t:"Whether two variables are associated", why:"They can show associations."},
-     {t:"Differences between groups at one time", why:"They can compare groups measured at the same time."}]},
+     {t:"Which of two related variables came first", ok:true, why:"Both variables are measured at the same time, so you can’t tell which came first."},
+     {t:"How common something is", why:"Cross-sectional studies are good at showing how common something is."},
+     {t:"Whether two variables are associated", why:"A cross-sectional study can show that two variables are associated."},
+     {t:"Differences between groups at one time", why:"A cross-sectional study can compare groups that are measured at the same time."}]},
    /* Lesson 5 (t4u6-l4) */
    {id:"t4u6-q28", lesson:"t4u6-l4", level:1, q:"What is a sampling frame?", options:[
-     {t:"The actual list or source from which a sample is drawn", ok:true, why:"For example a register of businesses or a list of schools."},
-     {t:"The final group of people who took part", why:"That is the sample."},
-     {t:"The time period of the study", why:"Not a sampling term."},
-     {t:"The theory behind the study", why:"That is the theoretical framework."}]},
+     {t:"The actual list or source from which a sample is drawn", ok:true, why:"A register of businesses or a list of schools can be a sampling frame, for example."},
+     {t:"The final group of people who took part", why:"The people who took part are the sample."},
+     {t:"The time period of the study", why:"The time period of a study has nothing to do with sampling frames."},
+     {t:"The theory behind the study", why:"The theory behind a study is called its theoretical framework."}]},
    {id:"t4u6-q29", lesson:"t4u6-l4", level:2, q:"Lucía randomly chooses 20 schools from a national list and surveys every teacher in them. What kind of sample is this?", options:[
-     {t:"Cluster sample", ok:true, why:"Whole groups (schools) are chosen at random and everyone in them is included."},
-     {t:"Stratified sample", why:"Stratified sampling picks people within every group; here only some groups are chosen."},
-     {t:"Snowball sample", why:"Snowball samples grow through referrals, not random selection."},
-     {t:"Quota sample", why:"Quotas fill set numbers without random selection."}]},
+     {t:"Cluster sample", ok:true, why:"Lucía chooses whole groups (schools) at random and includes everyone in them."},
+     {t:"Stratified sample", why:"In stratified sampling, you pick people within every group. Lucía chose only some of the groups."},
+     {t:"Snowball sample", why:"Snowball samples grow through referrals, but Lucía selected her schools at random."},
+     {t:"Quota sample", why:"With quotas, you fill set numbers without selecting people at random."}]},
    {id:"t4u6-q30", lesson:"t4u6-l4", level:2, q:"Roughly what happens to the margin of error of a simple random sample when the sample size is multiplied by four?", options:[
-     {t:"It is roughly halved", ok:true, why:"The margin falls with the square root of the sample size: √4 = 2."},
+     {t:"It is roughly halved", ok:true, why:"The margin shrinks with the square root of the sample size. Since √4 = 2, it’s divided by about 2."},
      {t:"It falls to a quarter", why:"Precision grows with the square root of n, not with n itself."},
-     {t:"It doubles", why:"More people means more precision, so the margin shrinks."},
-     {t:"It doesn’t change", why:"Larger random samples do give smaller margins."}]},
+     {t:"It doubles", why:"More people make the result more precise, so the margin gets smaller."},
+     {t:"It doesn’t change", why:"A larger random sample does give you a smaller margin of error."}]},
    {id:"t4u6-q31", lesson:"t4u6-l4", level:1, q:"Which statement about random sampling and random assignment is correct?", options:[
-     {t:"Random sampling supports generalizing; random assignment supports causal claims", ok:true, why:"They solve different problems: who is in the study versus which group they join."},
-     {t:"They are two names for the same thing", why:"A study can have one without the other."},
-     {t:"Random assignment is what makes a sample represent the whole population it came from", why:"That is the job of random sampling."},
-     {t:"Surveys need random assignment", why:"Surveys usually need random sampling; assignment belongs to experiments."}]},
+     {t:"Random sampling supports generalizing; random assignment supports causal claims", ok:true, why:"Sampling decides who is in the study, and assignment decides which group they join. The two solve different problems."},
+     {t:"They are two names for the same thing", why:"They’re two different things, and a study can have one without the other."},
+     {t:"Random assignment is what makes a sample represent the whole population it came from", why:"Random sampling makes a sample represent its population."},
+     {t:"Surveys need random assignment", why:"Surveys usually need random sampling. Random assignment belongs to experiments."}]},
    {id:"t4u6-q32", lesson:"t4u6-l4", level:3, q:"Sione wants to interview people who sell goods informally at a border crossing; there is no list of them. Which approach is most suitable?", options:[
-     {t:"Snowball or purposive sampling, starting with a few trusted contacts", ok:true, why:"Without a list, probability sampling isn’t possible, and the aim is understanding, which suits purposive approaches. He should seek varied participants."},
-     {t:"Simple random sampling from the official register of traders at the crossing", why:"Informal traders aren’t on the register, so they’d be missed entirely."},
-     {t:"A national random telephone survey", why:"It would reach very few of this specific group."},
-     {t:"Stratified sampling by tax band", why:"Informal traders aren’t recorded in tax bands."}]},
+     {t:"Snowball or purposive sampling, starting with a few trusted contacts", ok:true, why:"Without a list, Sione can’t use probability sampling. He also wants to understand people’s experiences, which suits purposive approaches. He should look for varied participants."},
+     {t:"Simple random sampling from the official register of traders at the crossing", why:"Informal traders aren’t on the official register, so this sample would miss them entirely."},
+     {t:"A national random telephone survey", why:"A national telephone survey would reach very few people from this specific group."},
+     {t:"Stratified sampling by tax band", why:"Informal traders don’t appear in the records of any tax band."}]},
    {id:"t4u6-q33", lesson:"t4u6-l4", level:3, q:"A website poll gets 80,000 votes on a local transport plan. A random sample of 1,000 residents gives a different answer. Which should you trust more for what residents think, and why?", options:[
-     {t:"The random sample, because self-selected votes can be biased however many there are", ok:true, why:"Size reduces random error but not selection bias. Random selection is what makes a sample representative."},
-     {t:"The website poll, because 80,000 is far larger", why:"A biased sample stays biased however large it is."},
-     {t:"Neither, because polls can never be useful", why:"Well-designed random samples are very useful."},
-     {t:"Both equally, because they used the same question", why:"The way people were chosen differs, and that matters most."}]},
+     {t:"The random sample, because self-selected votes can be biased however many there are", ok:true, why:"A bigger sample reduces random error but not selection bias. A sample becomes representative through random selection."},
+     {t:"The website poll, because 80,000 is far larger", why:"The website poll is far larger, but a biased sample stays biased however large it is."},
+     {t:"Neither, because polls can never be useful", why:"Polls with well-designed random samples are very useful."},
+     {t:"Both equally, because they used the same question", why:"The people were chosen in different ways, and that matters most."}]},
    {id:"t4u6-q34", lesson:"t4u6-l4", level:2, q:"Why might a researcher deliberately oversample a small group in a stratified sample?", options:[
-     {t:"To have enough of that group to analyze, then weight the overall results", ok:true, why:"Weighting means the overall figures still represent the population. Oversampling plus weighting gives precise subgroup results without distorting the totals."},
-     {t:"To make the overall results favor that group over the rest of the population", why:"Weighting corrects for oversampling, so totals aren’t distorted."},
-     {t:"Because small groups are easier to reach", why:"They are often harder to reach; that is part of why oversampling is needed."},
-     {t:"To avoid needing a sampling frame", why:"Stratified sampling still needs a frame with group information."}]},
+     {t:"To have enough of that group to analyze, then weight the overall results", ok:true, why:"With oversampling, you get precise results for the small group. Weighting then makes sure that the overall figures still represent the population, so the totals aren’t distorted."},
+     {t:"To make the overall results favor that group over the rest of the population", why:"Weighting corrects for the oversampling, so the overall results don’t favor the small group."},
+     {t:"Because small groups are easier to reach", why:"Small groups are often harder to reach, and that’s part of why oversampling is needed."},
+     {t:"To avoid needing a sampling frame", why:"A stratified sample still needs a frame, and the frame has to show which group each person belongs to."}]},
    {id:"t4u6-q35", lesson:"t4u6-l4", level:1, q:"How do qualitative researchers usually justify how many people to interview?", options:[
-     {t:"By their aims and the richness of the data, reporting how they decided", ok:true, why:"They often stop when new interviews stop adding new insights. Qualitative sample size is about depth and variation, not statistical formulas."},
-     {t:"By using a margin-of-error formula", why:"Margins of error apply to probability samples and numerical estimates."},
-     {t:"Always exactly 30 people", why:"No fixed number fits every study."},
-     {t:"As many interviews as possible, regardless of the time and money available", why:"More isn’t always better; depth of analysis matters."}]},
+     {t:"By their aims and the richness of the data, reporting how they decided", ok:true, why:"Researchers often stop when new interviews no longer add new insights. In qualitative research, sample size is about depth and variation, not statistical formulas."},
+     {t:"By using a margin-of-error formula", why:"Margins of error are for probability samples and numerical estimates."},
+     {t:"Always exactly 30 people", why:"No fixed number of interviews fits every study."},
+     {t:"As many interviews as possible, regardless of the time and money available", why:"More interviews aren’t always better, because the depth of the analysis matters."}]},
    {id:"t4u6-q36", lesson:"t4u6-l4", level:3, q:"Amara plans a trial expecting only a small effect of a new app on sleep. A colleague warns her sample of 40 may be too small. What is the colleague’s concern?", options:[
-     {t:"Low statistical power: 40 people may miss a small effect even if it’s real", ok:true, why:"Small effects need larger samples; a power calculation would show roughly how many."},
-     {t:"40 people can’t give informed consent", why:"Consent doesn’t depend on sample size."},
-     {t:"Small samples always produce biased results, whatever the size of the effect", why:"Small samples are imprecise, not necessarily biased."},
-     {t:"Trials must have at least 1,000 participants", why:"There is no fixed minimum; it depends on the effect size and variability."}]},
+     {t:"Low statistical power: 40 people may miss a small effect even if it’s real", ok:true, why:"You need a larger sample to detect a small effect. A power calculation would show Amara roughly how many people she needs."},
+     {t:"40 people can’t give informed consent", why:"People can give informed consent whatever the size of the sample."},
+     {t:"Small samples always produce biased results, whatever the size of the effect", why:"A small sample gives imprecise results, but they aren’t necessarily biased."},
+     {t:"Trials must have at least 1,000 participants", why:"There’s no fixed minimum for trials. The number depends on the size of the effect and on variability."}]},
    /* Lesson 6 (t4u6-l5) */
    {id:"t4u6-q37", lesson:"t4u6-l5", level:1, q:"Internal validity is about…", options:[
-     {t:"Whether the presumed cause, not something else, produced the observed effect", ok:true, why:"It concerns ruling out alternative explanations within the study."},
-     {t:"Whether results apply to other places", why:"That is external validity."},
-     {t:"Whether the measures really capture the concepts that the researchers intended", why:"That is construct validity."},
-     {t:"Whether the report is well written", why:"Writing quality isn’t a type of validity."}]},
+     {t:"Whether the presumed cause, not something else, produced the observed effect", ok:true, why:"Internal validity is about ruling out other explanations within the study."},
+     {t:"Whether results apply to other places", why:"Whether results apply to other places is a question of external validity."},
+     {t:"Whether the measures really capture the concepts that the researchers intended", why:"Whether the measures capture the concepts is a question of construct validity."},
+     {t:"Whether the report is well written", why:"Good writing helps readers, but it isn’t a type of validity."}]},
    {id:"t4u6-q38", lesson:"t4u6-l5", level:2, q:"A study of a new reading app compares students before and after one school year, with no comparison group. Scores rise. Which threat is most obvious?", options:[
-     {t:"Maturation: students’ reading improves over a year anyway", ok:true, why:"Without a comparison group, normal growth can’t be separated from the app’s effect."},
-     {t:"Ecological fallacy", why:"The data are about individual students; the issue is natural change over time."},
-     {t:"Coverage error", why:"That concerns who is missing from a sampling frame."},
-     {t:"Inter-rater disagreement", why:"Nothing suggests raters disagreed."}]},
+     {t:"Maturation: students’ reading improves over a year anyway", ok:true, why:"Without a comparison group, you can’t separate normal growth from the effect of the app."},
+     {t:"Ecological fallacy", why:"The data here are about individual students. The problem is that students change naturally over time."},
+     {t:"Coverage error", why:"Coverage error is about people who are missing from a sampling frame."},
+     {t:"Inter-rater disagreement", why:"The question doesn’t mention any raters who disagreed."}]},
    {id:"t4u6-q39", lesson:"t4u6-l5", level:2, q:"Students chosen for extra support because they scored lowest on a test score higher on the next test, even before the support starts. What best explains this?", options:[
-     {t:"Regression to the mean: extreme scores tend to move back toward average", ok:true, why:"Some of the lowest scores were partly bad luck on the day, so they tend to rise on retesting."},
-     {t:"The support worked before it began, which shows it is very effective", why:"The rise happened before any support, so it can’t be the cause."},
-     {t:"History", why:"No outside event is mentioned; the pattern comes from selecting extreme scores."},
-     {t:"Attrition", why:"Nobody dropped out in this scenario."}]},
+     {t:"Regression to the mean: extreme scores tend to move back toward average", ok:true, why:"Some of the lowest scores were partly bad luck on the day, so they tend to rise when the students are tested again."},
+     {t:"The support worked before it began, which shows it is very effective", why:"The scores rose before any support started, so the support can’t be the cause."},
+     {t:"History", why:"The question doesn’t mention any outside event. The pattern appears because students with extreme scores were selected."},
+     {t:"Attrition", why:"None of these students dropped out."}]},
    {id:"t4u6-q40", lesson:"t4u6-l5", level:1, q:"Which check tests whether two observers agree when coding the same material?", options:[
-     {t:"Inter-rater reliability", ok:true, why:"It measures agreement between different coders or raters."},
-     {t:"Test–retest reliability", why:"That checks consistency over time for the same people."},
-     {t:"External validity", why:"That concerns generalizing to other people and places."},
-     {t:"Criterion validity", why:"That compares a measure with an established standard or later outcome."}]},
+     {t:"Inter-rater reliability", ok:true, why:"Inter-rater reliability measures how well different coders or raters agree."},
+     {t:"Test–retest reliability", why:"Test–retest reliability checks whether results for the same people stay consistent over time."},
+     {t:"External validity", why:"External validity is about generalizing to other people and places."},
+     {t:"Criterion validity", why:"Criterion validity compares a measure with an established standard or a later outcome."}]},
    {id:"t4u6-q41", lesson:"t4u6-l5", level:3, q:"A happiness scale developed in one country is translated word for word and used in another. What should researchers do before trusting the results?", options:[
-     {t:"Check the translation and test whether the items work the same way locally", ok:true, why:"Back-translation is one way to check a translation. A scale valid in one culture and language may not measure the same concept elsewhere."},
-     {t:"Nothing: a scale that was validated in one country is valid in every other country", why:"Validity is about a particular use with particular people; it doesn’t transfer automatically."},
-     {t:"Double the sample size", why:"More people won’t fix a measure that captures the wrong thing."},
-     {t:"Drop all questions about feelings", why:"That would remove what the scale is meant to measure."}]},
+     {t:"Check the translation and test whether the items work the same way locally", ok:true, why:"A scale that’s valid in one culture and language may not measure the same concept elsewhere. Back-translation is one way to check a translation."},
+     {t:"Nothing: a scale that was validated in one country is valid in every other country", why:"A scale is valid for a particular use with particular people. That doesn’t transfer automatically to another country."},
+     {t:"Double the sample size", why:"If a measure captures the wrong thing, asking more people won’t fix it."},
+     {t:"Drop all questions about feelings", why:"Feelings are what a happiness scale is meant to measure, so you’d lose the point of it."}]},
    {id:"t4u6-q42", lesson:"t4u6-l5", level:2, q:"What does “alignment” mean in a research proposal?", options:[
-     {t:"The question, design, sample, measures and analysis all fit together", ok:true, why:"Each part should follow from the last; mismatches are a common reason proposals are rejected."},
-     {t:"All headings are lined up on the page", why:"It’s about logic, not layout."},
-     {t:"The study agrees with the supervisor’s opinion", why:"Alignment is internal consistency, not agreement with anyone’s views."},
-     {t:"The proposal uses the same citation style and heading format throughout", why:"Consistent citation is good, but that isn’t alignment."}]},
+     {t:"The question, design, sample, measures and analysis all fit together", ok:true, why:"Each part should follow from the one before. When parts don’t match, that’s a common reason for proposals to be rejected."},
+     {t:"All headings are lined up on the page", why:"Alignment is about the logic of the proposal, not its layout."},
+     {t:"The study agrees with the supervisor’s opinion", why:"A proposal is aligned when its own parts are consistent. It doesn’t have to agree with anyone’s opinion."},
+     {t:"The proposal uses the same citation style and heading format throughout", why:"It’s good to cite consistently, but that isn’t what alignment means."}]},
    {id:"t4u6-q43", lesson:"t4u6-l5", level:3, q:"A memory study run entirely with first-year psychology students in one country finds a strong effect. What is the most reasonable reading?", options:[
-     {t:"The effect may be real for that group, but external validity is uncertain", ok:true, why:"It needs testing with other people and settings. A narrow sample limits how far results can be generalized, whatever the internal validity."},
-     {t:"The effect applies to all humans, because human memory works the same everywhere", why:"That assumes generalization instead of testing it."},
-     {t:"The study is worthless", why:"It can be valid for its sample; its reach is the open question."},
-     {t:"The effect must be due to selection bias", why:"Nothing suggests the groups compared inside the study differed, so there’s no reason to dismiss the effect. The open question is how far it generalizes beyond students like these."}]},
+     {t:"The effect may be real for that group, but external validity is uncertain", ok:true, why:"The effect still has to be tested with other people and in other settings. A narrow sample limits how far you can generalize the results, whatever the internal validity."},
+     {t:"The effect applies to all humans, because human memory works the same everywhere", why:"This answer assumes that the effect generalizes, but nobody has tested that yet."},
+     {t:"The study is worthless", why:"The study can be valid for its own sample. We just don’t know how far the result reaches."},
+     {t:"The effect must be due to selection bias", why:"The question doesn’t suggest that the groups inside the study differed, so there’s no reason to dismiss the effect. What we don’t know is how far it generalizes beyond students like these."}]},
    {id:"t4u6-q44", lesson:"t4u6-l5", level:3, q:"Tomás’s proposal asks whether a community radio program changed farmers’ planting decisions. He plans to interview 12 farmers who listened, once. A reviewer says the design doesn’t support his question. What is the best revision?", options:[
-     {t:"Reword the question to fit interviews, or add a before-and-after comparison group", ok:true, why:"He could explore how listeners describe the program’s influence, or compare listeners and non-listeners before and after. Both fix the mismatch: one changes the question to fit the design, the other changes the design to fit a causal question."},
-     {t:"Interview 24 farmers instead of 12, so the results are strong enough to show cause", why:"More interviews with listeners only still can’t show what would have happened without the program."},
-     {t:"Remove the ethics section to save space", why:"Ethics is essential and unrelated to the mismatch."},
-     {t:"Add a hypothesis to the interviews", why:"A hypothesis doesn’t give the design a comparison."}]},
+     {t:"Reword the question to fit interviews, or add a before-and-after comparison group", ok:true, why:"Tomás could explore how listeners describe the program’s influence, or he could compare listeners and non-listeners before and after. The first changes the question to fit the design. The second changes the design to fit a causal question."},
+     {t:"Interview 24 farmers instead of 12, so the results are strong enough to show cause", why:"If Tomás only interviews listeners, even more interviews can’t show what would have happened without the program."},
+     {t:"Remove the ethics section to save space", why:"The ethics section is essential, and it has nothing to do with the mismatch."},
+     {t:"Add a hypothesis to the interviews", why:"A hypothesis doesn’t add a comparison to the design."}]},
    {id:"t4u6-q45", lesson:"t4u6-l5", level:1, q:"Which set of criteria is widely used to judge the trustworthiness of qualitative research?", options:[
-     {t:"Credibility, transferability, dependability and confirmability (Lincoln and Guba)", ok:true, why:"These parallel internal validity, external validity, reliability and objectivity."},
-     {t:"Feasible, interesting, novel, ethical and relevant", why:"That is FINER, for judging research questions."},
-     {t:"Population, intervention, comparison and outcome", why:"That is PICO, for structuring questions."},
-     {t:"Nominal, ordinal, interval and ratio", why:"Those are levels of measurement."}]},
+     {t:"Credibility, transferability, dependability and confirmability (Lincoln and Guba)", ok:true, why:"These four criteria parallel internal validity, external validity, reliability and objectivity."},
+     {t:"Feasible, interesting, novel, ethical and relevant", why:"These are the FINER criteria, which you use to judge research questions."},
+     {t:"Population, intervention, comparison and outcome", why:"These are the parts of PICO, which helps you structure a question."},
+     {t:"Nominal, ordinal, interval and ratio", why:"Nominal, ordinal, interval and ratio are levels of measurement."}]},
    /* Lesson t4u6-l6 (shown as Lesson 3) */
    {id:"t4u6-q46", lesson:"t4u6-l6", level:1, q:"In research philosophy, what does **epistemology** ask?", options:[
-     {t:"How we can know, and what counts as good evidence", ok:true, why:"Epistemology is about knowledge: how we can know and what justifies a claim."},
-     {t:"What the social world is made of, and what exists to be studied", why:"That is ontology, the question of what exists."},
-     {t:"Which tools a study will use to collect and analyze its data", why:"That is methods, the specific techniques."},
-     {t:"What role the researcher’s own values should play in a study", why:"That is axiology, the question of values."}]},
+     {t:"How we can know, and what counts as good evidence", ok:true, why:"Epistemology is about knowledge. It asks how we can know something and what justifies a claim."},
+     {t:"What the social world is made of, and what exists to be studied", why:"What exists is the question that ontology asks."},
+     {t:"Which tools a study will use to collect and analyze its data", why:"The tools for collecting and analyzing data are called methods. They’re the specific techniques of a study."},
+     {t:"What role the researcher’s own values should play in a study", why:"The role of the researcher’s values is the question that axiology asks."}]},
    {id:"t4u6-q47", lesson:"t4u6-l6", level:3, q:"Lucía’s proposal says: “Taking a constructivist position, I will survey 1,000 randomly sampled residents to measure the one true level of trust in the council.” What is the main problem?", options:[
-     {t:"Measuring “one true level” fits post-positivism, not constructivism", ok:true, why:"Constructivists expect several valid constructions of something like trust. Either change the stated stance or reframe the aim, for example around how residents understand trust."},
-     {t:"Constructivists may not use surveys, numbers or random samples at all", why:"Data type isn’t philosophy. A constructivist study can use a survey; the problem is the claim about one true level."},
-     {t:"A random sample of 1,000 residents is too small for a town survey", why:"1,000 is a reasonable survey size. The mismatch is between the stance and the aim."},
-     {t:"A proposal shouldn’t state any philosophical position in its methods", why:"Many proposals are expected to. The issue is that this statement contradicts the aim."}]},
+     {t:"Measuring “one true level” fits post-positivism, not constructivism", ok:true, why:"Constructivists expect several valid constructions of something like trust. Lucía should either change the stance she states or reframe her aim, for example around how residents understand trust."},
+     {t:"Constructivists may not use surveys, numbers or random samples at all", why:"The type of data doesn’t decide the philosophy, so a constructivist study can use a survey. The problem is the claim about one true level."},
+     {t:"A random sample of 1,000 residents is too small for a town survey", why:"1,000 residents is a reasonable size for a survey. The problem is that Lucía’s stance and her aim don’t match."},
+     {t:"A proposal shouldn’t state any philosophical position in its methods", why:"Many proposals are expected to state a position. The problem is that Lucía’s position contradicts her aim."}]},
    {id:"t4u6-q48", lesson:"t4u6-l6", level:1, q:"Which statement best describes **post-positivism**?", options:[
-     {t:"Knowledge is fallible, so claims are tested against evidence", ok:true, why:"Post-positivists keep the aim of explaining patterns and causes. But they accept, with Popper, that claims can be tested and rejected, and can never be finally proved."},
-     {t:"Only what can be directly observed counts, and certainty is possible", why:"That is closer to strict positivism, which post-positivism moved away from."},
-     {t:"Reality is made of meanings, so many valid accounts can exist", why:"That is constructivism."},
-     {t:"Research must aim above all to change unjust power relations", why:"That is the aim of critical approaches."}]},
+     {t:"Knowledge is fallible, so claims are tested against evidence", ok:true, why:"Post-positivists still aim to explain patterns and causes. But they accept, with Popper, that claims can be tested and rejected, and can never be finally proved."},
+     {t:"Only what can be directly observed counts, and certainty is possible", why:"This is closer to strict positivism, which post-positivism moved away from."},
+     {t:"Reality is made of meanings, so many valid accounts can exist", why:"The idea that many valid accounts can exist is constructivism."},
+     {t:"Research must aim above all to change unjust power relations", why:"Changing unjust power relations is the aim of critical approaches."}]},
    {id:"t4u6-q49", lesson:"t4u6-l6", level:2, q:"Which hypothesis is **falsifiable** as written?", options:[
-     {t:"Students given daily reading time will outscore similar students on the year-end test", ok:true, why:"A clear result (no difference, or lower scores) would count against it. That is what Popper meant by falsifiable."},
-     {t:"Some students may benefit from extra reading time in some ways at some point", why:"So hedged that no result could count against it."},
-     {t:"Reading time is good for students’ souls and inner lives", why:"Neither “soul” nor “inner life” is defined or measurable, so no evidence could test it."},
-     {t:"Whatever the results show, the reading program will have worked somehow", why:"It rules out in advance any evidence that could count against it, which is the opposite of falsifiable."}]},
+     {t:"Students given daily reading time will outscore similar students on the year-end test", ok:true, why:"A clear result (no difference, or lower scores) would count against this hypothesis. That’s what Popper meant by falsifiable."},
+     {t:"Some students may benefit from extra reading time in some ways at some point", why:"With words like “some” and “may”, no result could count against this hypothesis."},
+     {t:"Reading time is good for students’ souls and inner lives", why:"“Souls” and “inner lives” aren’t defined and can’t be measured, so no evidence could test this."},
+     {t:"Whatever the results show, the reading program will have worked somehow", why:"This rules out in advance any evidence that could count against it, which is the opposite of falsifiable."}]},
    {id:"t4u6-q50", lesson:"t4u6-l6", level:3, q:"A youth group asks Oluwaseun to study why young people in their neighborhood are stopped by police so often. They want to help set the questions, collect stories and use the results to campaign. Which approach fits best?", options:[
-     {t:"A critical, participatory approach with the group as partners", ok:true, why:"Shared control, attention to power and an aim of change are what critical and participatory research are for. Ethics review and care for participants’ safety still apply."},
-     {t:"An experiment that randomly assigns police stops to young people", why:"Assigning police stops would be unethical and impossible, and it ignores the group’s aims."},
-     {t:"A survey designed without the group, to keep the study neutral", why:"Excluding the group throws away their knowledge and their purpose. Critical research declares its values instead of claiming neutrality."},
-     {t:"No study: campaigning groups can’t take part in real research", why:"Participatory action research is an established tradition in which communities take part in every stage."}]},
+     {t:"A critical, participatory approach with the group as partners", ok:true, why:"Critical and participatory research shares control, pays attention to power and aims for change, as this group wants to. The study still needs ethics review and care for participants’ safety."},
+     {t:"An experiment that randomly assigns police stops to young people", why:"It would be unethical and impossible to assign police stops, and this ignores what the group wants to achieve."},
+     {t:"A survey designed without the group, to keep the study neutral", why:"Without the group, the study would lose their knowledge and their purpose. Critical research declares its values and doesn’t claim to be neutral."},
+     {t:"No study: campaigning groups can’t take part in real research", why:"Communities can take part in every stage of a study. Participatory action research is an established tradition that does this."}]},
    {id:"t4u6-q51", lesson:"t4u6-l6", level:2, q:"Hana notices that the school with the best facilities has the highest absence rate. She asks what would best explain this surprise, and plans to check the most plausible answer. What kind of reasoning is this?", options:[
-     {t:"Abduction", ok:true, why:"Abduction, named by Peirce, is reasoning from a surprising fact to the best available explanation, which is then checked."},
-     {t:"Deduction", why:"Deduction starts from a theory and derives a prediction. Hana started from a surprise in the data."},
-     {t:"Induction", why:"Induction generalizes a pattern from many cases. Hana is explaining one surprising case."},
-     {t:"Operationalization", why:"Operationalization turns a concept into a measure. It isn’t a way of reasoning to an explanation."}]},
+     {t:"Abduction", ok:true, why:"Abduction, named by Peirce, means reasoning from a surprising fact to the best available explanation, which is then checked."},
+     {t:"Deduction", why:"Deduction starts from a theory and derives a prediction. Hana started from a surprise in her data."},
+     {t:"Induction", why:"Induction finds a general pattern in many cases. Hana wants to explain one surprising case."},
+     {t:"Operationalization", why:"Operationalization turns a concept into a measure. It isn’t a way of finding an explanation."}]},
    {id:"t4u6-q52", lesson:"t4u6-l6", level:1, q:"Why is **pragmatism** often used to justify mixed methods research?", options:[
-     {t:"It starts from the problem and picks methods that answer it", ok:true, why:"Pragmatism judges ideas and methods by their practical results. So combining numbers and words is justified when that answers the question best."},
-     {t:"It says that all philosophical questions are meaningless", why:"Pragmatists take philosophical questions seriously; they test ideas by their consequences."},
-     {t:"It requires numbers and words to be given exactly equal weight", why:"Mixed methods designs often give one strand priority. Pragmatism doesn’t demand equal weight."},
+     {t:"It starts from the problem and picks methods that answer it", ok:true, why:"Pragmatism judges ideas and methods by their practical results. So you can combine numbers and words when that answers the question best."},
+     {t:"It says that all philosophical questions are meaningless", why:"Pragmatists take philosophical questions seriously. They test ideas by looking at their consequences."},
+     {t:"It requires numbers and words to be given exactly equal weight", why:"Mixed methods designs often give one strand priority, and pragmatism doesn’t demand equal weight."},
      {t:"It was invented by mixed methods researchers in the 2000s", why:"Pragmatism dates from Peirce, James and Dewey, starting in the 1870s. Mixed methods researchers adopted it later."}]},
    {id:"t4u6-q53", lesson:"t4u6-l6", level:3, q:"A reviewer writes of Priya’s interpretive study of 12 home care workers: “With only 12 participants the results can’t be generalized, so the study is worthless.” What is the fairest reply?", options:[
-     {t:"Judge it by credibility and transferability, not statistical generalization", ok:true, why:"Interpretive research has its own yardsticks. It aims at understanding, with enough detail for readers to judge fit. Priya should also say plainly that the study doesn’t estimate how common the experiences are."},
-     {t:"Agree, and add a margin of error to each theme in the findings", why:"Margins of error need a probability sample and numerical estimates. They don’t apply to interview themes."},
-     {t:"Argue that 12 interviews do represent all home care workers in the country", why:"They don’t, statistically, and claiming so would contradict the study’s own stance."},
-     {t:"Reply that interpretive research needs no quality criteria at all", why:"It does: trustworthiness criteria such as credibility, transferability, dependability and confirmability."}]},
+     {t:"Judge it by credibility and transferability, not statistical generalization", ok:true, why:"Interpretive research has its own standards. It aims at understanding, with enough detail for readers to judge whether the findings fit their setting. Priya should also say plainly that her study doesn’t estimate how common the experiences are."},
+     {t:"Agree, and add a margin of error to each theme in the findings", why:"A margin of error needs a probability sample and numerical estimates, so it doesn’t apply to interview themes."},
+     {t:"Argue that 12 interviews do represent all home care workers in the country", why:"Statistically, 12 interviews don’t represent all home care workers. If Priya claimed they did, she’d contradict her study’s own stance."},
+     {t:"Reply that interpretive research needs no quality criteria at all", why:"Interpretive research does have quality criteria. They’re the trustworthiness criteria, such as credibility, transferability, dependability and confirmability."}]},
    {id:"t4u6-q54", lesson:"t4u6-l6", level:2, q:"Which of these is an **ontological** question?", options:[
-     {t:"Is a “good school” real apart from what people believe about schools?", ok:true, why:"It asks what kind of thing a “good school” is, which is a question about what exists: ontology."},
-     {t:"How many interviews will I need before new ones stop adding ideas?", why:"That is a sampling question."},
-     {t:"Which statistical test suits a comparison of two groups’ exam scores?", why:"That is a question about methods."},
-     {t:"Does my survey question give the same answer when asked two weeks later?", why:"That is a question about reliability of measurement."}]}
+     {t:"Is a “good school” real apart from what people believe about schools?", ok:true, why:"This asks what kind of thing a “good school” is. That’s a question about what exists, which is what ontology means."},
+     {t:"How many interviews will I need before new ones stop adding ideas?", why:"How many interviews you need is a question about sampling."},
+     {t:"Which statistical test suits a comparison of two groups’ exam scores?", why:"Which statistical test to use is a question about methods."},
+     {t:"Does my survey question give the same answer when asked two weeks later?", why:"Whether you’d get the same answer two weeks later is a question about the reliability of a measurement."}]}
   ]
 });

@@ -74,41 +74,41 @@ ICA.addUnit({
    ],
    try:[
     M("e6u9-l1-x1","In a matched-guise study, why is the same person used for both guises?",1,[
-      ["To make the recordings cheaper","Cost is not the reason. The design controls the voice, so that the ratings can be linked to attitudes."],
-      ["So that a different voice, age or text cannot explain the ratings","Right. The speaker and text stay the same, so the difference points to listener attitudes."],
-      ["Because bilingual speakers always sound more intelligent in their second language","Nothing in the method says this."],
-      ["So that listeners know it is one person","The listeners are not told. They think the voices belong to different people."]
+      ["To make the recordings cheaper","The researchers don’t do this to save money. When the voice stays the same, they can link the ratings to attitudes."],
+      ["So that a different voice, age or text cannot explain the ratings","The speaker and the text stay the same, so a difference in the ratings points to the listeners’ attitudes."],
+      ["Because bilingual speakers always sound more intelligent in their second language","The method isn’t based on an idea like this about bilingual speakers."],
+      ["So that listeners know it is one person","Nobody tells the listeners. They think that the voices belong to different people."]
     ]),
     {id:"e6u9-l1-x2", type:"order", q:"Put the steps of a matched-guise study in order.", items:[
-      {t:"A bilingual speaker reads the same text in two languages", why:"The study starts with recordings of the same person in two guises."},
+      {t:"A bilingual speaker reads the same text in two languages", why:"The study starts with recordings of the same person speaking in two guises."},
       {t:"The recordings are mixed with others, so the voices seem to belong to different people", why:"Listeners must not know that the voices are matched."},
-      {t:"Listeners rate each voice on traits such as intelligence and kindness", why:"The ratings are the data."},
-      {t:"Researchers compare the ratings for the two guises of each speaker", why:"The last step compares the guises, and any difference points to attitudes."}
+      {t:"Listeners rate each voice on traits such as intelligence and kindness", why:"These ratings are the data that the researchers need."},
+      {t:"Researchers compare the ratings for the two guises of each speaker", why:"At the end, the researchers compare the guises. The speaker is the same, so any difference points to attitudes."}
     ]},
     {id:"e6u9-l1-x3", type:"sort", q:"Does each trait belong to the status scale or the solidarity scale?", buckets:["Status","Solidarity"], items:[
-      {t:"Educated", b:0, why:"Education is a status trait."},
-      {t:"Friendly", b:1, why:"Warmth is a solidarity trait."},
-      {t:"Successful", b:0, why:"Success is a status trait."},
-      {t:"Trustworthy", b:1, why:"Trust is a solidarity trait."},
-      {t:"Intelligent", b:0, why:"Intelligence is a status trait."},
-      {t:"“One of us”", b:1, why:"Feeling close to a person is a solidarity trait."}
+      {t:"Educated", b:0, why:"Education is linked with social position, so it’s a status trait."},
+      {t:"Friendly", b:1, why:"Warmth makes a person feel close to you, so it’s a solidarity trait."},
+      {t:"Successful", b:0, why:"Success is linked with social position, so it’s a status trait."},
+      {t:"Trustworthy", b:1, why:"Trust brings people closer together, so it’s a solidarity trait."},
+      {t:"Intelligent", b:0, why:"People link intelligence with social position in these studies, so it’s a status trait."},
+      {t:"“One of us”", b:1, why:"“One of us” means that the listener feels close to the speaker. Closeness is a solidarity trait."}
     ]},
     {id:"e6u9-l1-x4", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Language attitude","A feeling or opinion that a person holds about a variety or an accent","It belongs to the listener."],
-      ["Overt prestige","Open praise for a form, often for the standard","School and the news often give it."],
-      ["Covert prestige","Hidden value of a local form inside a group","It shows loyalty and belonging."],
-      ["Complaint tradition","Repeated complaints that standards are falling","Milroy and Milroy describe it."],
-      ["Language subordination","A process that tells some speakers that their speech is inferior","Lippi-Green describes it."]
+      ["Language attitude","A feeling or opinion that a person holds about a variety or an accent","The attitude belongs to the listener, not to the speaker."],
+      ["Overt prestige","Open praise for a form, often for the standard","School and the news often give this kind of open praise."],
+      ["Covert prestige","Hidden value of a local form inside a group","Using the local form shows loyalty and belonging."],
+      ["Complaint tradition","Repeated complaints that standards are falling","Milroy and Milroy describe this tradition."],
+      ["Language subordination","A process that tells some speakers that their speech is inferior","Lippi-Green describes this process."]
     ]},
     {id:"e6u9-l1-x5", type:"spot", q:"A student wrote these notes after Lesson 1. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"A matched-guise result shows that one accent belongs to smarter people.", flag:true, why:"The speaker did not change, so the result shows listener attitudes, and it cannot show anyone’s intelligence."}, " ", {t:"Lambert and colleagues published the matched-guise technique in 1960.", flag:false, why:"Correct. The study was done in Montreal."}, " ", {t:"Covert prestige means that a local form has hidden value inside a group.", flag:false, why:"Correct. It helps to explain why people keep a local accent."}, " ", {t:"Linguists say that every standard variety is bad and should go.", flag:true, why:"Linguists say that a standard does useful work. The problem is the belief that it is better and that other speakers are less able."}, " ", {t:"Status and solidarity ratings can differ for the same accent.", flag:false, why:"Correct. In Coupland and Bishop’s (2007) survey, the order of the accents was not the same on the two scales."}, " ", {t:"Attitudes to accents follow the clarity of each accent.", flag:true, why:"Attitudes follow social ideas and power. Clarity is a separate question."}, "”"
+      "“", {t:"A matched-guise result shows that one accent belongs to smarter people.", flag:true, why:"The speaker did not change, so the result shows what the listeners think. It cannot show anyone’s intelligence."}, " ", {t:"Lambert and colleagues published the matched-guise technique in 1960.", flag:false, why:"This statement is fine. The study was done in Montreal."}, " ", {t:"Covert prestige means that a local form has hidden value inside a group.", flag:false, why:"This statement is fine. The idea helps to explain why people keep a local accent."}, " ", {t:"Linguists say that every standard variety is bad and should go.", flag:true, why:"Linguists say that a standard is useful. The problem is the belief that it is better and that other speakers are less able."}, " ", {t:"Status and solidarity ratings can differ for the same accent.", flag:false, why:"This statement is fine. In Coupland and Bishop’s (2007) survey, the order of the accents was not the same on the two scales."}, " ", {t:"Attitudes to accents follow the clarity of each accent.", flag:true, why:"Attitudes follow social ideas and power. How clear an accent is to a listener is a separate question."}, "”"
     ]},
-    {id:"e6u9-l1-x6", type:"number", q:"Lambert and colleagues published the matched-guise study in 1960. Milroy and Milroy published *Authority in Language* in 1985. How many years were there between the two dates?", answer:25, tol:0, unit:"years", why:"1985 − 1960 = 25 years.", wrongs:[{v:35, tol:0, why:"This adds 10 too many. Check: 1960 + 25 = 1985."},{v:15, tol:0, why:"This subtracts 10 too many. Check: 1960 + 25 = 1985."}], hint2:"Subtract 1960 from 1985."},
+    {id:"e6u9-l1-x6", type:"number", q:"Lambert and colleagues published the matched-guise study in 1960. Milroy and Milroy published *Authority in Language* in 1985. How many years were there between the two dates?", answer:25, tol:0, unit:"years", why:"1985 − 1960 = 25 years.", wrongs:[{v:35, tol:0, why:"Your answer is 10 too high. Check: 1960 + 25 = 1985."},{v:15, tol:0, why:"Your answer is 10 too low. Check: 1960 + 25 = 1985."}], hint2:"Subtract 1960 from 1985."},
     M("e6u9-l1-x7","A manager says, “A study showed that people rate her accent as less professional, so she should not present to clients.” Which reply fits Lesson 1 best?",2,[
-      ["“Yes. The study proves that the accent is less professional for client work.”","A rating shows what listeners think. It does not show a fact about the speaker."],
-      ["“Ratings do not matter, so ignore the listeners.”","Listener attitudes are real, and they can affect people. The reply should deal with them."],
-      ["“The rating shows listeners’ attitudes, so let us judge her presentation.”","Right. The rating does not show her skill. The reply separates the attitude from the evidence about her work."],
-      ["“We should ask clients to guess where she is from.”","This invites more stereotyping, and it is not the point."]
+      ["“Yes. The study proves that the accent is less professional for client work.”","A rating only shows what listeners think. It isn’t a fact about the speaker."],
+      ["“Ratings do not matter, so ignore the listeners.”","Listeners’ attitudes are real, and they can affect people, so the reply should deal with them."],
+      ["“The rating shows listeners’ attitudes, so let us judge her presentation.”","The rating doesn’t tell you how good she is at her job. This reply looks at her work and keeps the listeners’ attitudes separate from it."],
+      ["“We should ask clients to guess where she is from.”","If clients guess where she’s from, that invites more stereotypes. It also doesn’t tell anyone how well she presents."]
     ]),
     {id:"e6u9-l1-x8", type:"explain", q:"Your friend Ana says, “If listeners rate an accent as less intelligent in a study, then it must be true.” Write a short, kind answer.", size:"3–5 sentences", prompt:"A rating can show what listeners think, but …", hint:"Think about the matched-guise design, the same speaker in both guises, and what changes between the two recordings.", points:["Says that in a matched-guise study the speaker and text stay the same","Says that the difference in ratings shows listener attitudes","Says that a rating cannot show a speaker’s real ability","Stays kind and does not blame Ana"], model:"A rating can show what listeners think, but not what is true about the speaker. In a matched-guise study, the same person reads the same text in two guises. The speaker does not change, so a difference in the ratings points to the listeners’ attitudes. Those attitudes come from social ideas about groups of people. They do not measure how intelligent anyone is."}
    ],
@@ -182,39 +182,39 @@ ICA.addUnit({
    ],
    try:[
     M("e6u9-l2-x1","Which measure asks how much of the message the listener actually understood?",2,[
-      ["Accentedness","This is a feeling about how different the voice sounds."],
-      ["Comprehensibility","This is a rating of how easy the speech felt to understand."],
-      ["Intelligibility, in the sense of Munro and Derwing","Right. It is often measured by what listeners write down or answer correctly."],
-      ["Reverse linguistic stereotyping","This is an effect of expectation, not a measure of understanding."]
+      ["Accentedness","Accentedness is a feeling about how different the voice sounds."],
+      ["Comprehensibility","Comprehensibility is a rating of how easy the speech felt to understand."],
+      ["Intelligibility, in the sense of Munro and Derwing","Researchers often measure intelligibility by what listeners write down or answer correctly."],
+      ["Reverse linguistic stereotyping","Reverse linguistic stereotyping describes how expectations affect listeners. It doesn’t measure how much they understood."]
     ]),
     {id:"e6u9-l2-x2", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Accentedness","How different a voice sounds from the accent a listener expects","It is a feeling about the sound."],
-      ["Comprehensibility","How hard or easy the listener says it was to understand","Listeners give a rating."],
-      ["Intelligibility","How much of the message the listener actually understood","Researchers often use a transcription."],
-      ["Reverse linguistic stereotyping","The listener’s expectation about a speaker’s group changes how the speech is judged","Kang and Rubin (2009) use this name."]
+      ["Accentedness","How different a voice sounds from the accent a listener expects","Accentedness is about how the voice sounds to the listener, not about what they understood."],
+      ["Comprehensibility","How hard or easy the listener says it was to understand","To measure this, researchers ask listeners for a rating."],
+      ["Intelligibility","How much of the message the listener actually understood","To measure this, researchers often ask listeners to write down what they heard."],
+      ["Reverse linguistic stereotyping","The listener’s expectation about a speaker’s group changes how the speech is judged","Kang and Rubin (2009) use this name for the effect."]
     ]},
     {id:"e6u9-l2-x3", type:"sort", q:"Does each item describe how speech sounds, or how much was understood?", buckets:["How it sounds","How much was understood"], items:[
-      {t:"A rating of how foreign a voice sounds", b:0, why:"This is accentedness."},
-      {t:"The number of words a listener wrote down correctly", b:1, why:"This is a measure of intelligibility."},
-      {t:"A listener’s feeling that the voice is very different from the local accent", b:0, why:"This is accentedness."},
-      {t:"A test of what the listener learned from a lecture", b:1, why:"This measures how much of the message was understood."},
-      {t:"A rating of how hard the speech was to follow", b:1, why:"This is comprehensibility, a rating about understanding."}
+      {t:"A rating of how foreign a voice sounds", b:0, why:"The listener rates how foreign the voice sounds. This is accentedness."},
+      {t:"The number of words a listener wrote down correctly", b:1, why:"Counting the correct words shows how much the listener understood. This is a measure of intelligibility."},
+      {t:"A listener’s feeling that the voice is very different from the local accent", b:0, why:"The listener is comparing the voice with the local accent. This is accentedness."},
+      {t:"A test of what the listener learned from a lecture", b:1, why:"The test measures how much of the message was understood."},
+      {t:"A rating of how hard the speech was to follow", b:1, why:"The rating is about how easy it was to understand the speaker. This is comprehensibility."}
     ]},
     {id:"e6u9-l2-x4", type:"order", q:"A listener misses part of what a speaker said. Put these steps in the most helpful order.", items:[
       {t:"Say what you did understand", why:"This keeps the exchange friendly and shows that you are listening."},
       {t:"Name the part you missed, such as the last number or one word", why:"A specific request is easier to answer than a general complaint."},
       {t:"Ask the speaker to repeat it or say it another way", why:"Now the speaker knows what to change."},
-      {t:"Say it back in your own words to check", why:"This closes the loop and prevents a second misunderstanding."}
+      {t:"Say it back in your own words to check", why:"Now you can both be sure that you understood, and you avoid a second misunderstanding."}
     ]},
     {id:"e6u9-l2-x5", type:"spot", q:"A student wrote these notes after Lesson 2. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Munro and Derwing found that a strong accent always means poor understanding.", flag:true, why:"They found that the three measures are linked but partly independent. Some strongly accented speech was still highly intelligible."}, " ", {t:"In Rubin’s Study 1, the instructor’s ethnicity was tested even when the English was standard.", flag:false, why:"Correct. This is what the abstract says."}, " ", {t:"In the photo design, the recording was different for each photo.", flag:true, why:"The recording was the same. That is why the difference points to listener expectations."}, " ", {t:"Kang and Rubin (2009) call the effect reverse linguistic stereotyping.", flag:false, why:"Correct. They use this name for it."}, " ", {t:"Real problems such as noise and speed never affect understanding.", flag:true, why:"They do. A fair listener checks what the difficulty is."}, " ", {t:"Listening is a skill that can improve with practice.", flag:false, why:"Correct. Listeners who often hear a variety understand it better, and in Derwing, Rossiter and Munro’s (2002) study, training made listeners more confident."}, "”"
+      "“", {t:"Munro and Derwing found that a strong accent always means poor understanding.", flag:true, why:"They found that the three measures are linked but partly independent. Some strongly accented speech was still highly intelligible."}, " ", {t:"In Rubin’s Study 1, the instructor’s ethnicity was tested even when the English was standard.", flag:false, why:"This statement is fine. The abstract of the study says this."}, " ", {t:"In the photo design, the recording was different for each photo.", flag:true, why:"The recording was the same, and only the photo changed. For this reason, the difference points to listener expectations."}, " ", {t:"Kang and Rubin (2009) call the effect reverse linguistic stereotyping.", flag:false, why:"This statement is fine. Kang and Rubin use this name for it."}, " ", {t:"Real problems such as noise and speed never affect understanding.", flag:true, why:"Noise and speed do affect understanding. A fair listener checks what the difficulty is."}, " ", {t:"Listening is a skill that can improve with practice.", flag:false, why:"This statement is fine. Listeners who often hear a variety understand it better. In Derwing, Rossiter and Munro’s (2002) study, training made listeners more confident."}, "”"
     ]},
-    {id:"e6u9-l2-x6", type:"number", q:"Lambert and colleagues published the matched-guise study in 1960. Rubin published the photo study in 1992. How many years were there between the two dates?", answer:32, tol:0, unit:"years", why:"1992 − 1960 = 32 years.", wrongs:[{v:22, tol:0, why:"This subtracts 10 too many. Check: 1960 + 32 = 1992."},{v:42, tol:0, why:"This adds 10 too many. Check: 1960 + 32 = 1992."}], hint2:"Subtract 1960 from 1992."},
+    {id:"e6u9-l2-x6", type:"number", q:"Lambert and colleagues published the matched-guise study in 1960. Rubin published the photo study in 1992. How many years were there between the two dates?", answer:32, tol:0, unit:"years", why:"1992 − 1960 = 32 years.", wrongs:[{v:22, tol:0, why:"Your answer is 10 too low. Check: 1960 + 32 = 1992."},{v:42, tol:0, why:"Your answer is 10 too high. Check: 1960 + 32 = 1992."}], hint2:"Subtract 1960 from 1992."},
     M("e6u9-l2-x7","A manager hears that customers “can’t understand” a new colleague. Which first step fits Lesson 2 best?",1,[
-      ["Tell the colleague to change his accent","This assumes that the accent is the cause, and it does not check."],
-      ["Listen to some calls and note exactly what was hard","Right. The difficulty may be speed, one word or noise. The step finds the real difficulty before choosing who should change."],
-      ["Ask customers to rate how educated the colleague sounds on the phone","This invites the stereotype that the unit describes."],
-      ["Do nothing, because all complaints are bias","Some difficulties are real. A fair person checks."]
+      ["Tell the colleague to change his accent","The manager would be assuming that the accent is the cause without checking."],
+      ["Listen to some calls and note exactly what was hard","The problem may be the speed, one word or noise on the line. The manager should know that before deciding who should change."],
+      ["Ask customers to rate how educated the colleague sounds on the phone","This question invites the stereotype that the unit describes."],
+      ["Do nothing, because all complaints are bias","Some complaints are about a real difficulty, so it’s fair to check first."]
     ]),
     {id:"e6u9-l2-x8", type:"explain", q:"A classmate says, “If I find an accent hard to follow, that must be because the speaker has a bad accent.” Write a short, kind answer using this lesson.", size:"3–5 sentences", prompt:"It can feel that way, but …", hint:"Think about Munro and Derwing’s three measures, Rubin’s photo design, and the listener’s part of the work.", points:["Says that accent and understanding are different, and that a strong accent can still be understood","Says that expectations can change what listeners report, with a short mention of the photo design","Says that understanding is shared work, and that listeners can practice or ask for help","Does not blame the classmate and does not say that all difficulty is bias"], model:"It can feel that way, but research shows that accent and understanding are different. Munro and Derwing (1995) found that some speech rated as strongly accented was still highly intelligible. Rubin (1992) played the same recording with different photos, and listeners’ reports changed, so expectations matter too. Some difficulties are real, such as noise or an unfamiliar word. A good listener asks which part was hard and helps to solve it. Understanding is shared work."}
    ],
@@ -286,46 +286,46 @@ ICA.addUnit({
    ],
    try:[
     M("e6u9-l3-x1","What did Labov (1963) report about vowels on Martha’s Vineyard?",1,[
-      ["Everyone on the island pronounced the vowels in the same way, old and young","The pronunciation was linked with how islanders felt about the island, so it varied."],
-      ["It was strongest among islanders who were loyal to the island","Right. The more centralized pronunciation was strongest among islanders who felt loyal to the island and planned to stay. The sound became a sign of belonging."],
-      ["Tourists invented the pronunciation","Labov described it as a local feature of the islanders."],
-      ["The vowels were a spelling mistake","They are a pronunciation pattern, and it was regular."]
+      ["Everyone on the island pronounced the vowels in the same way, old and young","The pronunciation wasn’t the same for everyone. It was linked with how islanders felt about the island."],
+      ["It was strongest among islanders who were loyal to the island","The more centralized pronunciation was strongest among islanders who felt loyal to the island and planned to stay. The sound became a sign of belonging."],
+      ["Tourists invented the pronunciation","Labov described the pronunciation as a local feature of the islanders, not of the tourists."],
+      ["The vowels were a spelling mistake","Labov studied how people pronounced the vowels, not how they spelled them, and he found a regular pattern."]
     ]),
     {id:"e6u9-l3-x2", type:"match", q:"Match each researcher to the idea in this lesson.", pairs:[
-      ["Labov (1963)","A sound on Martha’s Vineyard linked to belonging to the island","It shows speech as identity."],
-      ["Bell (1984)","Audience design: speakers shape their speech for the listeners","He studied radio newsreaders in New Zealand."],
-      ["Trudgill (1972)","Covert prestige in Norwich","Local forms had value as signs of group loyalty."],
-      ["McKenzie (2008)","Japanese students rated UK and US speakers high for status, and felt solidarity with a Japanese-accented speaker","Status and solidarity pointed in different directions."]
+      ["Labov (1963)","A sound on Martha’s Vineyard linked to belonging to the island","The study shows that people can express identity through a speech sound."],
+      ["Bell (1984)","Audience design: speakers shape their speech for the listeners","Bell studied radio newsreaders in New Zealand."],
+      ["Trudgill (1972)","Covert prestige in Norwich","In Norwich, local forms had value as signs of group loyalty."],
+      ["McKenzie (2008)","Japanese students rated UK and US speakers high for status, and felt solidarity with a Japanese-accented speaker","The students gave high status to one group of speakers, but they felt closer to the other."]
     ]},
     {id:"e6u9-l3-x3", type:"sort", q:"Does each statement fit the research in this lesson, or not?", buckets:["Fits the lesson","Does not fit"], items:[
-      {t:"Speakers shape their speech for different audiences.", b:0, why:"This is Bell’s audience design."},
-      {t:"A person who speaks differently at home and at work is two-faced.", b:1, why:"The lesson calls this a skill, called style shifting or code-switching."},
-      {t:"A local accent can be a sign of belonging.", b:0, why:"This is the idea behind Labov’s island study."},
-      {t:"Every Singaporean feels the same way about Singlish.", b:1, why:"Attitudes inside a community differ."},
+      {t:"Speakers shape their speech for different audiences.", b:0, why:"Bell calls this audience design."},
+      {t:"A person who speaks differently at home and at work is two-faced.", b:1, why:"The lesson calls this a skill. Its name is style shifting or code-switching."},
+      {t:"A local accent can be a sign of belonging.", b:0, why:"Labov’s island study is based on this idea."},
+      {t:"Every Singaporean feels the same way about Singlish.", b:1, why:"People in the same community can have different attitudes."},
       {t:"A learner may keep an accent and still work on one feature that blocks understanding.", b:0, why:"The lesson describes this as a sensible choice."},
-      {t:"Everyone who learns English must aim for one reference accent.", b:1, why:"There are several goals, and none is required."}
+      {t:"Everyone who learns English must aim for one reference accent.", b:1, why:"Learners can choose from several goals, and none of them is required."}
     ]},
     {id:"e6u9-l3-x4", type:"spot", q:"A student wrote these notes after Lesson 3. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Labov’s island study shows that a sound can signal who belongs to a place.", flag:false, why:"Correct. The study linked a vowel pattern with loyalty to the island."}, " ", {t:"Using one style at home and another at work shows that a person lacks a real identity.", flag:true, why:"Style shifting is a normal skill, and people have many identities."}, " ", {t:"Researchers who ask Japanese students about English accents report mixed views.", flag:false, why:"Correct. In McKenzie (2008) and Sasayama (2013), students rated US or UK English high on status and felt closer to Japanese speakers’ English."}, " ", {t:"Respect means telling people to keep their local variety.", flag:true, why:"Respect means that the choice belongs to the speaker, in both directions."}, " ", {t:"In Sasayama’s (2013) study, many students wanted English spoken by Japanese speakers to be accepted internationally.", flag:false, why:"Correct. They also rated American English higher on traits linked with power."}, " ", {t:"Keeping an accent means that a person can never work on a pronunciation problem.", flag:true, why:"A person can keep an accent and still change a feature that blocks understanding."}, "”"
+      "“", {t:"Labov’s island study shows that a sound can signal who belongs to a place.", flag:false, why:"This statement is fine. The study linked a vowel pattern with loyalty to the island."}, " ", {t:"Using one style at home and another at work shows that a person lacks a real identity.", flag:true, why:"Style shifting is a normal skill, and people have many identities."}, " ", {t:"Researchers who ask Japanese students about English accents report mixed views.", flag:false, why:"This statement is fine. In McKenzie (2008) and Sasayama (2013), students rated US or UK English high on status and felt closer to Japanese speakers’ English."}, " ", {t:"Respect means telling people to keep their local variety.", flag:true, why:"Respect means that the speaker chooses. They may keep the local variety or change it."}, " ", {t:"In Sasayama’s (2013) study, many students wanted English spoken by Japanese speakers to be accepted internationally.", flag:false, why:"This statement is fine. The students also rated American English higher on traits linked with power."}, " ", {t:"Keeping an accent means that a person can never work on a pronunciation problem.", flag:true, why:"A person can keep an accent and still change a feature that blocks understanding."}, "”"
     ]},
-    {id:"e6u9-l3-x5", type:"number", q:"Labov’s Martha’s Vineyard study appeared in 1963. Bell published his study of New Zealand newsreaders in 1984. How many years were there between the two dates?", answer:21, tol:0, unit:"years", why:"1984 − 1963 = 21 years.", wrongs:[{v:11, tol:0, why:"This subtracts 10 too many. Check: 1963 + 21 = 1984."},{v:31, tol:0, why:"This adds 10 too many. Check: 1963 + 21 = 1984."}], hint2:"Subtract 1963 from 1984."},
+    {id:"e6u9-l3-x5", type:"number", q:"Labov’s Martha’s Vineyard study appeared in 1963. Bell published his study of New Zealand newsreaders in 1984. How many years were there between the two dates?", answer:21, tol:0, unit:"years", why:"1984 − 1963 = 21 years.", wrongs:[{v:11, tol:0, why:"Your answer is 10 too low. Check: 1963 + 21 = 1984."},{v:31, tol:0, why:"Your answer is 10 too high. Check: 1963 + 21 = 1984."}], hint2:"Subtract 1963 from 1984."},
     M("e6u9-l3-x6","Mariya Seto, a university student from Shiojima who studies English interpreting, is told by a friend, “You must lose your accent.” Which reply fits Lesson 3 best?",2,[
-      ["“Yes. Everyone must sound like a reference accent to be understood.”","The lesson says that no single accent goal is required."],
-      ["“No. An accent never affects understanding.”","Sometimes one feature does affect understanding, so this goes too far."],
-      ["“My goal is to be easy to follow, and I can keep my accent.”","Right. She may still work on one sound if it blocks understanding. The reply separates clear speech from a chosen accent."],
-      ["“I will stop speaking English.”","This gives up, and nothing in the lesson supports it."]
+      ["“Yes. Everyone must sound like a reference accent to be understood.”","The lesson says that nobody has to aim for one particular accent."],
+      ["“No. An accent never affects understanding.”","One feature of an accent can sometimes make speech harder to understand, so this reply goes too far."],
+      ["“My goal is to be easy to follow, and I can keep my accent.”","If one sound blocks understanding, Mariya can still work on it. Speaking clearly and choosing an accent are two separate things."],
+      ["“I will stop speaking English.”","Mariya would be giving up, and the lesson gives her no reason to do that."]
     ]),
     M("e6u9-l3-x7","A friend says, “Because Singapore has a Speak Good English Movement, Singaporeans all dislike Singlish.” Which reply is the most accurate?",3,[
-      ["“Yes. Surveys show that everyone agrees.”","The lesson reports no such survey, and attitudes differ."],
-      ["“No. Singaporeans all love Singlish.”","This is also too broad."],
-      ["“The movement began in 2000, and it has been criticized.”","This is true but incomplete. It does not answer the claim about everyone."],
-      ["“Supporters and critics both have reasons, and many Singaporeans use both varieties.”","Right. Attitudes inside a community differ."]
+      ["“Yes. Surveys show that everyone agrees.”","The lesson doesn’t mention a survey like this, and people have different attitudes."],
+      ["“No. Singaporeans all love Singlish.”","This reply is too broad as well, because it also speaks for all Singaporeans."],
+      ["“The movement began in 2000, and it has been criticized.”","This is true, but it isn’t a complete answer. It doesn’t deal with the claim about all Singaporeans."],
+      ["“Supporters and critics both have reasons, and many Singaporeans use both varieties.”","People in the same community can have different attitudes, so a claim about everyone is too broad."]
     ]),
     M("e6u9-l3-x8","Which question is **not** one of the three that the lesson suggests for choosing a pronunciation goal?",0,[
-      ["“What is the best accent in the world?”","Right. The lesson gives no best accent, and the questions are about listeners, features and identity."],
-      ["“Who do I talk to, and what do they need from me?”","This is the first question."],
-      ["“Which features, if any, make me hard to follow?”","This is the second question."],
-      ["“How do I want to sound, and why?”","This is the third question."]
+      ["“What is the best accent in the world?”","The lesson doesn’t say that any accent is the best. Its three questions are about listeners, features and identity."],
+      ["“Who do I talk to, and what do they need from me?”","This is the first question that the lesson suggests."],
+      ["“Which features, if any, make me hard to follow?”","This is the second question that the lesson suggests."],
+      ["“How do I want to sound, and why?”","This is the third question that the lesson suggests."]
     ])
    ],
    apply:{
@@ -397,40 +397,40 @@ ICA.addUnit({
    ],
    try:[
     M("e6u9-l4-x1","Which statement best describes the term “native speaker” in this lesson?",1,[
-      ["A person who speaks English perfectly","The label does not measure skill. Some native speakers use language less well than skilled second-language users."],
-      ["A person who learned a language from early childhood as a first language","Right. There is no agreed test for it. It describes how a language was learned, and the category is debated."],
-      ["A person born in an inner-circle country, such as Australia, the UK or the US","Birthplace does not decide it. Many people in outer-circle countries also grow up with English."],
-      ["A person with a teaching qualification","A qualification is a separate matter."]
+      ["A person who speaks English perfectly","The term doesn’t measure skill. Some native speakers use language less well than skilled second-language users."],
+      ["A person who learned a language from early childhood as a first language","The term describes how someone learned a language. There’s no agreed test for it, and people debate the category."],
+      ["A person born in an inner-circle country, such as Australia, the UK or the US","The country of birth doesn’t decide this. Many people in outer-circle countries also grow up with English."],
+      ["A person with a teaching qualification","A teaching qualification has nothing to do with being a native speaker."]
     ]),
     {id:"e6u9-l4-x2", type:"match", q:"Match each author to the idea.", pairs:[
-      ["Holliday (2006)","Native-speakerism as a widespread ideology in English teaching","It treats “native-speaker” teachers as carriers of the best English and methods."],
-      ["Phillipson (1992)","The native-speaker fallacy","The belief that the ideal teacher is a native speaker."],
-      ["Rampton (1990)","Inheritance, expertise and affiliation","He argued that “native speaker” mixes up these three."],
-      ["Medgyes (1992)","Native and non-native teachers have different strengths","He asked who is worth more."]
+      ["Holliday (2006)","Native-speakerism as a widespread ideology in English teaching","This ideology treats “native-speaker” teachers as carriers of the best English and methods."],
+      ["Phillipson (1992)","The native-speaker fallacy","The fallacy is the belief that the ideal teacher is a native speaker."],
+      ["Rampton (1990)","Inheritance, expertise and affiliation","Rampton argued that “native speaker” mixes up these three things."],
+      ["Medgyes (1992)","Native and non-native teachers have different strengths","Medgyes asked who is worth more, the native or the non-native teacher."]
     ]},
     {id:"e6u9-l4-x3", type:"sort", q:"Does the evidence in this lesson support each statement, or not?", buckets:["Supported by the lesson","Not supported"], items:[
       {t:"Some studies of job ads found that many ads ask for native speakers.", b:0, why:"Selvi (2010) found that many ads favored native speakers, and Ruecker and Ives (2015) found the same ideal on recruitment websites."},
       {t:"Research proves that first-language teachers are always better.", b:1, why:"The lesson says the research does not show this."},
-      {t:"A survey of employers cannot tell us why one person was hired.", b:0, why:"The table says that a survey shows what employers say, and not individual decisions."},
-      {t:"Native-speakerism means that every first-language teacher is unkind.", b:1, why:"It is an ideology and not a personal fault, and many first-language teachers teach well."},
+      {t:"A survey of employers cannot tell us why one person was hired.", b:0, why:"A survey shows what employers say. It does not show how they made one decision."},
+      {t:"Native-speakerism means that every first-language teacher is unkind.", b:1, why:"Native-speakerism is an ideology, not a personal fault. Many first-language teachers teach well."},
       {t:"A label can say how a person learned a language, and it cannot say how well they teach.", b:0, why:"This is the main point of the lesson."},
-      {t:"Visa rules can limit teaching jobs in some countries.", b:0, why:"The lesson says this is a fact that a fair reader keeps in mind."}
+      {t:"Visa rules can limit teaching jobs in some countries.", b:0, why:"The lesson says that this is a fact, and that a fair reader keeps it in mind."}
     ]},
     {id:"e6u9-l4-x4", type:"spot", q:"Here are lines from a practice job ad. Tap each line that is a problem because it names a label of origin, and not a skill.", ask:"names a label of origin", parts:[
-      "“", {t:"Native speaker of English required.", flag:true, why:"This names how a person learned a language, and it does not state a skill."}, " ", {t:"Teaching certificate or similar training.", flag:false, why:"Training is a skill that can be checked."}, " ", {t:"Must sound like a person from a named country.", flag:true, why:"It requires one accent. Clear speech does not need one."}, " ", {t:"English at level C1 or higher.", flag:false, why:"A level can be checked with a test or an interview."}, " ", {t:"Sample lesson in the interview.", flag:false, why:"A sample lesson shows teaching directly."}, " ", {t:"Applicants must look like a person from a named country.", flag:true, why:"Appearance is not a skill and it can lead to unfair treatment."}, "”"
+      "“", {t:"Native speaker of English required.", flag:true, why:"This line says how a person learned the language. It does not name a skill."}, " ", {t:"Teaching certificate or similar training.", flag:false, why:"An employer can check whether a person has had this training."}, " ", {t:"Must sound like a person from a named country.", flag:true, why:"This line requires one accent, but clear speech does not need one."}, " ", {t:"English at level C1 or higher.", flag:false, why:"An employer can check a level with a test or an interview."}, " ", {t:"Sample lesson in the interview.", flag:false, why:"In a sample lesson, the employer can see how the person teaches."}, " ", {t:"Applicants must look like a person from a named country.", flag:true, why:"Appearance is not a skill, and asking for it can lead to unfair treatment."}, "”"
     ]},
     {id:"e6u9-l4-x5", type:"order", q:"Put these questions in the order that helps a reader judge a hiring study.", items:[
       {t:"Who was studied? Employers, ads or teachers?", why:"Start with the sample, because it limits what the study can say."},
       {t:"What did the researchers measure?", why:"Then look at the method, such as a survey or a content analysis."},
-      {t:"What does the result show?", why:"Now read the finding, in the author’s own words."},
-      {t:"What does it not show?", why:"Last, name the limits, such as individual decisions or other places."}
+      {t:"What does the result show?", why:"Now read the finding in the author’s own words."},
+      {t:"What does it not show?", why:"At the end, name what the study cannot tell you, for example about individual decisions or other places."}
     ]},
-    {id:"e6u9-l4-x6", type:"number", q:"Phillipson named the native-speaker fallacy in 1992. Holliday named native-speakerism in 2006. How many years were there between the two dates?", answer:14, tol:0, unit:"years", why:"2006 − 1992 = 14 years.", wrongs:[{v:4, tol:0, why:"This subtracts 10 too many. Check: 1992 + 14 = 2006."},{v:24, tol:0, why:"This adds 10 too many. Check: 1992 + 14 = 2006."}], hint2:"Subtract 1992 from 2006."},
+    {id:"e6u9-l4-x6", type:"number", q:"Phillipson named the native-speaker fallacy in 1992. Holliday named native-speakerism in 2006. How many years were there between the two dates?", answer:14, tol:0, unit:"years", why:"2006 − 1992 = 14 years.", wrongs:[{v:4, tol:0, why:"Your answer is 10 too low. Check: 1992 + 14 = 2006."},{v:24, tol:0, why:"Your answer is 10 too high. Check: 1992 + 14 = 2006."}], hint2:"Subtract 1992 from 2006."},
     M("e6u9-l4-x7","Toby Whitlock, a master’s student from Australia, taught English in Japan for two years. A classmate says to him, “You are from Australia, so you must be the best English teacher.” Which reply fits Lesson 4 best?",2,[
-      ["“Yes. Native speakers are always best.”","The lesson says that research does not support this."],
-      ["“No. Only people from Japan should teach English to students in Japan.”","This replaces one label of origin with another. It still says nothing about skill."],
-      ["“The label says how I learned English, not how well I teach.”","Right. Good teaching comes from training and experience. Toby also studies in Japanese, which is not his first language. The reply separates the label from skill."],
-      ["“Let us ask the students to vote on my accent.”","This asks for ratings of a real speaker, which the unit avoids."]
+      ["“Yes. Native speakers are always best.”","The lesson says that research doesn’t support this claim."],
+      ["“No. Only people from Japan should teach English to students in Japan.”","This reply also judges teachers by where they come from. It still says nothing about their skill."],
+      ["“The label says how I learned English, not how well I teach.”","Good teaching comes from training and experience. Toby also knows the other side, because he studies in Japanese, which isn’t his first language."],
+      ["“Let us ask the students to vote on my accent.”","The students would be rating a real speaker’s accent, and this unit avoids that."]
     ]),
     {id:"e6u9-l4-x8", type:"explain", q:"A language-school director says, “Parents ask for native speakers, so a native-speaker requirement is fair.” Write a short, fair answer that takes the reason seriously.", size:"3–5 sentences", prompt:"Parents’ wishes are real, and I would add that …", hint:"Think about what a label shows, what the research on teachers says, and a requirement that names skills.", points:["Accepts that the parents’ wish is a real pressure","Says that the label shows how a language was learned, and not how well someone teaches","Says that research does not show that native speakers are always better teachers","Suggests a requirement that names a skill, such as a language level or training"], model:"Parents’ wishes are real, and I would add that the label does not show teaching skill. It shows how a person learned a language as a child. Research does not show that first-language teachers are always better, and both groups have strengths. A fairer requirement names skills that can be checked, such as English at level C1, a teaching qualification and a sample lesson. The school can then explain these skills to parents."}
    ],
@@ -503,40 +503,40 @@ ICA.addUnit({
    ],
    try:[
     M("e6u9-l5-x1","What is a gatekeeper, in the sense used in this lesson?",2,[
-      ["A person who protects a building","This is a different, everyday meaning of the word."],
-      ["A language teacher who is strict","Strictness is not the point."],
-      ["A person, test or rule that decides who may enter a school, job or discussion","Right. English skill can act as a gate."],
-      ["A word that begins a sentence","This is not a meaning used here."]
+      ["A person who protects a building","The word can have this everyday meaning, but the lesson uses it in a different sense."],
+      ["A language teacher who is strict","A strict teacher isn’t what the lesson means by a gatekeeper."],
+      ["A person, test or rule that decides who may enter a school, job or discussion","English skills can also work as a gate. People who don’t have enough English may not get in."],
+      ["A word that begins a sentence","The word *gatekeeper* doesn’t have this meaning here."]
     ]),
     {id:"e6u9-l5-x2", type:"match", q:"Match each scholar to the position described in this lesson.", pairs:[
-      ["Phillipson (1992)","English dominance is kept in place by structural and cultural inequality","He called this linguistic imperialism."],
-      ["Davies","Parts of the claim are hard to test","Any group that wants English could be said to be persuaded against its interest."],
-      ["Bisong","People often choose English for practical reasons","He wrote about Nigeria."],
-      ["Canagarajah (1999)","Learners and teachers can resist and reshape English","He described creative strategies of teachers and students in formerly colonized communities."],
-      ["Brutt-Griffler (2002)","People in colonized countries took up English for their own purposes","She stresses them as active agents."]
+      ["Phillipson (1992)","English dominance is kept in place by structural and cultural inequality","Phillipson called this linguistic imperialism."],
+      ["Davies","Parts of the claim are hard to test","Davies saw a problem: you could say about any group that wants English that it was persuaded against its interest."],
+      ["Bisong","People often choose English for practical reasons","Bisong wrote about Nigeria."],
+      ["Canagarajah (1999)","Learners and teachers can resist and reshape English","Canagarajah described the creative strategies of teachers and students in formerly colonized communities."],
+      ["Brutt-Griffler (2002)","People in colonized countries took up English for their own purposes","Brutt-Griffler stresses that these people were active agents."]
     ]},
     {id:"e6u9-l5-x3", type:"sort", q:"Is each statement closer to Phillipson’s emphasis, or to the emphasis of critics who stress speaker choice?", buckets:["Stresses structure and inequality","Stresses choice and practical use"], items:[
-      {t:"Laws, schools and budgets can keep English dominant.", b:0, why:"This is an argument about structures."},
-      {t:"Many families choose English-medium schools for practical reasons.", b:1, why:"This stresses a real choice and its reasons."},
-      {t:"Beliefs that English is more modern can keep other languages down.", b:0, why:"This is a cultural inequality, as Phillipson describes it."},
-      {t:"People who use English are not all victims.", b:1, why:"This is Bisong’s kind of point."},
-      {t:"Language inequality works like other kinds of unequal treatment, and it has a name: linguicism.", b:0, why:"This is Phillipson and Skutnabb-Kangas’s idea."}
+      {t:"Laws, schools and budgets can keep English dominant.", b:0, why:"Laws, schools and budgets are structures, so this statement stresses structure."},
+      {t:"Many families choose English-medium schools for practical reasons.", b:1, why:"The families make a choice, and they have practical reasons for it."},
+      {t:"Beliefs that English is more modern can keep other languages down.", b:0, why:"Phillipson describes beliefs like this as a cultural inequality."},
+      {t:"People who use English are not all victims.", b:1, why:"Bisong makes this kind of point about people who choose English."},
+      {t:"Language inequality works like other kinds of unequal treatment, and it has a name: linguicism.", b:0, why:"The idea of linguicism comes from Phillipson and Skutnabb-Kangas."}
     ]},
     {id:"e6u9-l5-x4", type:"order", q:"Put these steps in the order that helps you form a fair view of a debate.", items:[
-      {t:"State each side in its strongest and fairest form", why:"A fair view starts by understanding each side as its supporters would."},
-      {t:"Check what evidence each side gives", why:"Evidence decides which claims you can trust."},
-      {t:"Note where the sides agree", why:"Agreement, such as that power matters, is often larger than it first looks."},
-      {t:"Say what is still unknown, and then give your view with that limit", why:"A careful view is honest about what the evidence cannot show."}
+      {t:"State each side in its strongest and fairest form", why:"If you want to be fair, first understand each side as its supporters would."},
+      {t:"Check what evidence each side gives", why:"You need evidence to decide which claims you can trust."},
+      {t:"Note where the sides agree", why:"The sides often agree on more than you first think, for example that power matters."},
+      {t:"Say what is still unknown, and then give your view with that limit", why:"A careful view also says what the evidence cannot show."}
     ]},
     {id:"e6u9-l5-x5", type:"spot", q:"A student wrote these notes after Lesson 5. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Phillipson’s five fallacies include the belief that the ideal teacher is a native speaker.", flag:false, why:"Correct. It is called the native-speaker fallacy."}, " ", {t:"Everyone agrees with Phillipson completely.", flag:true, why:"Critics such as Davies and Bisong disagree with parts of the argument."}, " ", {t:"English can be a door and a gate at the same time.", flag:false, why:"Correct. Both can be true in the same place."}, " ", {t:"The 1996 Barcelona declaration on linguistic rights is a treaty that binds every country.", flag:true, why:"It was signed by PEN International and nongovernmental organizations. UNESCO did not adopt it, and it is not a treaty."}, " ", {t:"Language shift has only one cause, which is English.", flag:true, why:"Language shift has many causes, and English is only one of them."}, " ", {t:"A fair position respects family choices and community wishes.", flag:false, why:"Correct. It avoids both shortcuts."}, "”"
+      "“", {t:"Phillipson’s five fallacies include the belief that the ideal teacher is a native speaker.", flag:false, why:"This statement is fine. The belief is called the native-speaker fallacy."}, " ", {t:"Everyone agrees with Phillipson completely.", flag:true, why:"Critics such as Davies and Bisong disagree with parts of the argument."}, " ", {t:"English can be a door and a gate at the same time.", flag:false, why:"This statement is fine. English can open opportunities for some people and shut others out in the same place."}, " ", {t:"The 1996 Barcelona declaration on linguistic rights is a treaty that binds every country.", flag:true, why:"It was signed by PEN International and nongovernmental organizations. UNESCO did not adopt it, and it is not a treaty."}, " ", {t:"Language shift has only one cause, which is English.", flag:true, why:"Language shift has many causes, and English is only one of them."}, " ", {t:"A fair position respects family choices and community wishes.", flag:false, why:"This statement is fine. A fair position doesn’t treat English as the enemy, and it doesn’t treat other languages as a problem."}, "”"
     ]},
-    {id:"e6u9-l5-x6", type:"number", q:"Phillipson’s *Linguistic Imperialism* appeared in 1992. Brutt-Griffler’s *World English* appeared in 2002. How many years were there between the two books?", answer:10, tol:0, unit:"years", why:"2002 − 1992 = 10 years.", wrongs:[{v:20, tol:0, why:"This adds 10 too many. Check: 1992 + 10 = 2002."},{v:8, tol:0, why:"This is a counting slip. Check: 1992 + 10 = 2002."}], hint2:"Subtract 1992 from 2002."},
+    {id:"e6u9-l5-x6", type:"number", q:"Phillipson’s *Linguistic Imperialism* appeared in 1992. Brutt-Griffler’s *World English* appeared in 2002. How many years were there between the two books?", answer:10, tol:0, unit:"years", why:"2002 − 1992 = 10 years.", wrongs:[{v:20, tol:0, why:"Your answer is 10 too high. Check: 1992 + 10 = 2002."},{v:8, tol:0, why:"You counted wrong by 2. Check: 1992 + 10 = 2002."}], hint2:"Subtract 1992 from 2002."},
     M("e6u9-l5-x7","Cheska Ibabao, a master’s student from the Philippines, says, “English opened a door for me, but I know it is a gate for other people.” Which comment fits Lesson 5 best?",1,[
-      ["“You are wrong. English cannot be a gate.”","The lesson says that both can be true."],
-      ["“Both can be true for different people.”","Right. English gave her access, and it can also keep out people who lack it. The comment accepts the door and the gate together."],
-      ["“Only people with other languages are kept out.”","This invents a claim that the lesson does not make."],
-      ["“You should stop using your other languages.”","The lesson values the whole repertoire."]
+      ["“You are wrong. English cannot be a gate.”","The lesson says that English can be both a door and a gate."],
+      ["“Both can be true for different people.”","English opened a door for Cheska, and it can also keep out people who don’t have it. This comment accepts both sides."],
+      ["“Only people with other languages are kept out.”","The lesson never says this. The comment makes up a new claim."],
+      ["“You should stop using your other languages.”","The lesson values everything in a person’s repertoire, so Cheska doesn’t need to give up any language."]
     ]),
     {id:"e6u9-l5-x8", type:"explain", q:"A friend asks, “Is the spread of English a form of imperialism, yes or no?” Write a short answer that presents both sides and does not force a yes or no.", size:"4–6 sentences", prompt:"Scholars disagree, and the two main positions are …", hint:"Use Phillipson’s argument, one or two critics, and the middle view that power matters and speakers also make choices.", points:["States Phillipson’s argument: structural and cultural inequality keeps English dominant","States at least one criticism, such as that it is hard to test or that people choose English for practical reasons","Says that many scholars accept that power matters and that speakers make real choices","Does not insult either side and does not claim certainty"], model:"Scholars disagree, and the two main positions are these. Phillipson (1992) argued that structural and cultural inequalities between English and other languages keep English dominant. Critics such as Davies and Bisong reply that the claim is hard to test and that people often choose English for practical reasons. Other scholars, such as Pennycook and Canagarajah, say that power matters, and that speakers also use English in their own ways. A fair answer says that history and power shaped the spread of English, and that people make real choices inside that history."}
    ],
@@ -747,297 +747,297 @@ ICA.addUnit({
   ],
   cpBank:[
    Q("e6u9-cp01","e6u9-l1",1,"In the matched-guise technique, what is a guise?",2,[
-     ["A kind of listener who rates the voices in the study","A guise belongs to the speaker’s recording, not to the listener."],
-     ["A rating scale","A rating scale is a separate part of the study."],
-     ["One way the same speaker presents themselves","Right. A guise can be one language or one accent. The same person appears in two guises."],
-     ["A test of memory","The listeners rate traits, and they do not take a memory test."]]),
+     ["A kind of listener who rates the voices in the study","A guise belongs to the recording of the speaker, not to the listener."],
+     ["A rating scale","The rating scale is another part of the study. Listeners use it to give their ratings."],
+     ["One way the same speaker presents themselves","A guise can be one language or one accent. The same person appears in two guises."],
+     ["A test of memory","The listeners rate traits. They don’t take a memory test."]]),
    Q("e6u9-cp02","e6u9-l1",3,"A radio host says, “A study found that people rated one accent as less intelligent, so we should not put speakers of that accent on the air.” What is the best reply?",1,[
-     ["“That is correct, because ratings from listeners show the truth about speakers.”","Ratings show listener attitudes and not the speakers’ ability."],
-     ["“The ratings show listener attitudes, not speakers’ ability.”","Right. The plan would act on a stereotype. The reply separates the attitude from the evidence."],
-     ["“Nothing in the study matters.”","The study matters as evidence about attitudes."],
-     ["“We should rate more accents and then choose.”","This would repeat the problem, because ratings are not a test of skill."]]),
+     ["“That is correct, because ratings from listeners show the truth about speakers.”","Ratings show the attitudes of listeners, not what the speakers can do."],
+     ["“The ratings show listener attitudes, not speakers’ ability.”","The host wants to keep people off the air because of a stereotype. This reply explains what the ratings really show."],
+     ["“Nothing in the study matters.”","The study does matter, because it gives us evidence about attitudes."],
+     ["“We should rate more accents and then choose.”","More ratings would bring the same problem again, because ratings don’t test skill."]]),
    Q("e6u9-cp03","e6u9-l2",2,"Which result would best show that accent and understanding are different things?",0,[
-     ["A sample rated as strongly accented is still written down correctly","Right. This is the kind of result that Munro and Derwing (1995) report."],
-     ["Listeners say that they dislike a voice","A dislike is an attitude, and it does not separate accent from understanding."],
-     ["A speaker talks very fast in a noisy room, and nobody understands the message","This is a speed problem, not a test of accent versus understanding."],
-     ["Two listeners give different ratings","A difference between listeners does not separate the three ideas."]]),
+     ["A sample rated as strongly accented is still written down correctly","Munro and Derwing (1995) report results like this one. The listeners heard a strong accent but still understood the words."],
+     ["Listeners say that they dislike a voice","Disliking a voice is an attitude. It tells you nothing about how accent and understanding are related."],
+     ["A speaker talks very fast in a noisy room, and nobody understands the message","Here the speed and the noise cause the problem, so this doesn’t test accent against understanding."],
+     ["Two listeners give different ratings","Two people can disagree about any rating, so this result doesn’t separate accent from understanding."]]),
    Q("e6u9-cp04","e6u9-l2",3,"Hana is a listener who often finds a colleague hard to follow. She has not yet asked what the difficulty is. Which step fits Lesson 2 best?",3,[
-     ["Wait until the colleague changes his accent","This assumes that the accent is the cause."],
-     ["Tell the colleague to speak like a newsreader","This asks him to change his identity and it does not find the problem."],
-     ["Say nothing and avoid him","This avoids the shared work of understanding."],
-     ["Name the missing part and ask for it again","Right. For example, she can ask for the last number again. The step is specific and friendly, and it deals with the real difficulty."]]),
+     ["Wait until the colleague changes his accent","Hana would be assuming that the accent is the cause."],
+     ["Tell the colleague to speak like a newsreader","Hana would be asking him to change part of his identity, and she still wouldn’t know what the problem is."],
+     ["Say nothing and avoid him","Understanding is work that both people share, and Hana would be avoiding her part of it."],
+     ["Name the missing part and ask for it again","Hana could ask for the last number again, for example. A question like that is friendly and specific, and it deals with the real difficulty."]]),
    Q("e6u9-cp05","e6u9-l3",1,"According to the lesson, what is a repertoire?",1,[
-     ["A list of correct words","A repertoire is not a list of words."],
-     ["The set of languages and varieties that a person can use","Right. A speaker chooses from it for different audiences."],
-     ["A poem that people memorize","This is a different everyday meaning."],
-     ["A style that only experts use","Everyone has a repertoire."]]),
+     ["A list of correct words","A repertoire isn’t a list of words, and it isn’t about which words are correct."],
+     ["The set of languages and varieties that a person can use","A speaker chooses from this set, depending on the audience."],
+     ["A poem that people memorize","The lesson uses the word in a different sense. It isn’t about something you learn by heart."],
+     ["A style that only experts use","Everyone has a repertoire, not just experts."]]),
    Q("e6u9-cp06","e6u9-l3",3,"A teacher tells a student, “Your accent is part of you, so never change anything.” Which comment fits Lesson 3 best?",2,[
      ["“Right. Identity means that no change to pronunciation is ever useful.”","The lesson says that a learner can keep an accent and still change one feature."],
-     ["“Wrong. Everyone must change to a reference accent.”","The lesson says that no accent goal is required."],
-     ["“The choice is the student’s, and one feature can still change.”","Right. The student can keep the accent and still work on a feature that blocks understanding. The comment respects identity and clear communication."],
-     ["“Accents have no link to identity.”","Labov’s study shows a link between sound and belonging."]]),
+     ["“Wrong. Everyone must change to a reference accent.”","The lesson says that nobody is required to aim for a particular accent."],
+     ["“The choice is the student’s, and one feature can still change.”","The student can keep the accent and still work on a feature that blocks understanding. This comment respects both identity and clear communication."],
+     ["“Accents have no link to identity.”","Labov’s study shows that a sound can be linked to a feeling of belonging."]]),
    Q("e6u9-cp07","e6u9-l4",1,"Which word did Holliday (2006) use for the belief that “native-speaker” teachers carry the best English and methods?",3,[
-     ["Linguicism","Linguicism means unequal treatment based on language. It is a different idea."],
-     ["The matched-guise technique","This is a research method."],
-     ["Covert prestige","This is the hidden value of a local form."],
-     ["Native-speakerism","Right. Holliday named it in an article in the *ELT Journal*."]]),
+     ["Linguicism","Linguicism is a different idea. It means unequal treatment based on language."],
+     ["The matched-guise technique","The matched-guise technique is a research method, not a belief."],
+     ["Covert prestige","Covert prestige is the hidden value of a local form."],
+     ["Native-speakerism","Holliday used this name in an article in the *ELT Journal*."]]),
    Q("e6u9-cp08","e6u9-l4",2,"Which statement about studies of hiring in English teaching is the most accurate?",1,[
-     ["They prove why every hire was made","They cannot show why one person was hired."],
-     ["They use several methods, and they cannot show each decision","Right. They report that the label is common in hiring. They use surveys and analyses of ads, and each method has limits."],
-     ["They show that employers never have reasons for what they ask","Employers do give reasons, such as student expectations."],
-     ["They have all used the same method","They use surveys and ad analyses, among other methods."]]),
+     ["They prove why every hire was made","The studies can’t show why one particular person was hired."],
+     ["They use several methods, and they cannot show each decision","The studies use surveys and analyses of ads, and each method has its limits. They do report that the label “native speaker” is common in hiring."],
+     ["They show that employers never have reasons for what they ask","Employers do give reasons, such as what students expect."],
+     ["They have all used the same method","The studies use different methods, including surveys and analyses of ads."]]),
    Q("e6u9-cp09","e6u9-l4",3,"A job ad says, “Teacher wanted. Native speaker preferred.” Which change makes the requirement fairer?",0,[
-     ["“English at level C1 or higher, a teaching qualification and a sample lesson”","Right. It names skills that can be checked."],
-     ["“Native speaker required, no exceptions”","This makes the label stricter."],
-     ["“Native speaker, and a nice accent”","This adds another label."],
-     ["“Teacher wanted. Applicants must be from our country”","This adds a different label of origin."]]),
+     ["“English at level C1 or higher, a teaching qualification and a sample lesson”","The school can check all of these skills, whatever the person’s first language is."],
+     ["“Native speaker required, no exceptions”","The label is still there, and now the rule is even stricter."],
+     ["“Native speaker, and a nice accent”","The old label is still there, and *a nice accent* is another one."],
+     ["“Teacher wanted. Applicants must be from our country”","*Our country* is just a different label about where people come from."]]),
    Q("e6u9-cp10","e6u9-l5",1,"Which sentence best describes the idea of English as a gate?",2,[
-     ["English has a difficult spelling","Spelling is a different topic."],
-     ["English is the oldest language in the world, so others are kept out","This is not true, and it is not the idea."],
-     ["A requirement for English can keep out people who lack it","Right. It can keep them out even if they have other strong skills. A gate decides who may enter."],
-     ["English words begin with a capital letter","This is not the idea."]]),
+     ["English has a difficult spelling","The idea of a gate isn’t about spelling."],
+     ["English is the oldest language in the world, so others are kept out","This isn’t true, and the age of a language has nothing to do with the idea of a gate."],
+     ["A requirement for English can keep out people who lack it","A gate decides who may enter. English can keep people out even if they have other strong skills."],
+     ["English words begin with a capital letter","The idea of a gate isn’t about how English is written."]]),
    Q("e6u9-cp11","e6u9-l5",2,"Which pair correctly matches a scholar with a position described in Lesson 5?",3,[
-     ["Davies: English dominance has no history","Davies argued that parts of the claim are hard to test."],
-     ["Bisong: only structures matter","Bisong stressed practical choices in Nigeria."],
+     ["Davies: English dominance has no history","Davies didn’t say this. He argued that parts of the claim are hard to test."],
+     ["Bisong: only structures matter","Bisong stressed the practical choices that people make in Nigeria."],
      ["Phillipson: English never spread through power","Phillipson argued the opposite."],
-     ["Canagarajah: learners and teachers can resist and reshape English","Right. He described creative strategies of teachers and students in formerly colonized communities."]]),
+     ["Canagarajah: learners and teachers can resist and reshape English","Canagarajah described creative strategies that teachers and students use in formerly colonized communities."]]),
    Q("e6u9-cp12","e6u9-l5",3,"Dmitri is told, “Choose a side: is English imperialism or is it just a useful tool?” Which reply fits the lesson best?",1,[
-     ["“It is only imperialism, so nobody really chooses English.”","This leaves out the evidence on speakers’ choices."],
-     ["“Scholars disagree, and both power and choice matter.”","Right. History and power shaped the spread, and many people also choose English for reasons of their own. The reply gives both sides and does not force a choice."],
-     ["“It is only a useful tool.”","This leaves out the evidence on inequality and power."],
-     ["“Nobody has studied it.”","Many scholars have studied it."]])
+     ["“It is only imperialism, so nobody really chooses English.”","This reply leaves out the evidence about the choices that speakers make."],
+     ["“Scholars disagree, and both power and choice matter.”","History and power shaped the spread of English, and many people also choose it for reasons of their own. Dmitri doesn’t have to pick one side."],
+     ["“It is only a useful tool.”","This reply leaves out the evidence about inequality and power."],
+     ["“Nobody has studied it.”","Many scholars have studied this question."]])
   ],
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u9-q01","e6u9-l1",1,"What is a language attitude?",1,[
-     ["A rule about which grammar is correct","That is a prescriptive rule, which is a different idea."],
-     ["A feeling or opinion that a person holds about a variety","Right. It can be about a language, a variety or an accent, and it belongs to the listener."],
-     ["A feature of the sound system of a variety, such as its vowels","Attitudes belong to listeners, and not to the sound system."],
-     ["A test score that proves ability","A score is not an attitude, and attitudes do not prove ability."]]),
+     ["A rule about which grammar is correct","A rule about correct grammar is a prescriptive rule, and that’s a different idea."],
+     ["A feeling or opinion that a person holds about a variety","People can have attitudes about a language, a variety or an accent. An attitude belongs to the listener."],
+     ["A feature of the sound system of a variety, such as its vowels","Listeners have attitudes. The vowels of a variety are part of its sound system."],
+     ["A test score that proves ability","A score isn’t an attitude, and an attitude doesn’t prove anyone’s ability."]]),
    Q("e6u9-q02","e6u9-l1",1,"Who published the matched-guise technique in 1960?",2,[
-     ["Labov and colleagues in New York","Labov’s department-store study came in 1966 and had a different design."],
-     ["Milroy and Milroy in Belfast","The Milroys’ book *Authority in Language* came in 1985."],
-     ["Lambert and colleagues in Montreal","Right. The study compared French and English guises."],
-     ["Giles in Britain","Giles (1970) studied British accents ten years later."]]),
+     ["Labov and colleagues in New York","Labov’s department-store study came later, in 1966, and it had a different design."],
+     ["Milroy and Milroy in Belfast","The Milroys’ book *Authority in Language* came later, in 1985."],
+     ["Lambert and colleagues in Montreal","Lambert and his colleagues compared French and English guises."],
+     ["Giles in Britain","Giles studied British accents ten years later, in 1970."]]),
    Q("e6u9-q03","e6u9-l1",2,"In a matched-guise study, what do the listeners believe about the voices?",0,[
-     ["That they belong to different people","Right. The same person reads twice, but the recordings are mixed so that the voices seem different."],
-     ["That the same person reads twice","If listeners knew this, the design would not hide its aim."],
-     ["That all the speakers are famous","Nothing in the design says this."],
-     ["That they will take a memory test","They rate traits, and they do not take a memory test."]]),
+     ["That they belong to different people","The same person reads twice, but the recordings are mixed, so the listeners think they’re hearing different people."],
+     ["That the same person reads twice","If the listeners knew this, they could guess what the study is about."],
+     ["That all the speakers are famous","Nobody tells the listeners that the speakers are famous."],
+     ["That they will take a memory test","The listeners rate traits. They don’t take a memory test."]]),
    Q("e6u9-q04","e6u9-l1",2,"In a matched-guise study, listeners rate one guise of a speaker as more intelligent than the other guise of the same speaker. What does this show?",3,[
-     ["That one guise belongs to a more intelligent person","The person is the same in both guises."],
-     ["That one accent is clearer","Clarity is not what the ratings measure."],
-     ["That the recordings were different lengths","The design controls for this, so it is not the explanation."],
-     ["That listeners link one guise with a trait","Right. The result points to attitudes, since the speaker did not change."]]),
+     ["That one guise belongs to a more intelligent person","The same person speaks in both guises, so one can’t be more intelligent than the other."],
+     ["That one accent is clearer","The listeners rated intelligence here, not how clear the voice was."],
+     ["That the recordings were different lengths","The design makes sure that the recordings are comparable, so the length can’t explain the result."],
+     ["That listeners link one guise with a trait","The speaker didn’t change, so the result points to the listeners’ attitudes."]]),
    Q("e6u9-q05","e6u9-l1",1,"Which pair of traits belongs to the solidarity scale?",2,[
-     ["Educated and successful","These are status traits."],
-     ["Intelligent and competent","These are status traits."],
-     ["Friendly and trustworthy","Right. They describe warmth and closeness."],
-     ["Powerful and wealthy","These are not solidarity traits."]]),
+     ["Educated and successful","*Educated* and *successful* belong to the status scale."],
+     ["Intelligent and competent","*Intelligent* and *competent* belong to the status scale."],
+     ["Friendly and trustworthy","Solidarity is about warmth and closeness, and these two traits describe that."],
+     ["Powerful and wealthy","*Powerful* and *wealthy* don’t say anything about solidarity."]]),
    Q("e6u9-q06","e6u9-l1",2,"What is covert prestige?",1,[
-     ["Open praise for the standard form in school and the news","That is overt prestige."],
-     ["Hidden value of a local form inside a group","Right. The form is a sign of belonging. It helps to explain why people keep a local accent."],
-     ["A rule printed in dictionaries","Dictionaries do not define covert prestige."],
-     ["An accent that nobody uses","Covert prestige is about forms that people do use."]]),
+     ["Open praise for the standard form in school and the news","Open praise for the standard form is called overt prestige."],
+     ["Hidden value of a local form inside a group","The form shows that someone belongs to the group. This helps to explain why people keep a local accent."],
+     ["A rule printed in dictionaries","You won’t find covert prestige in the rules of a dictionary."],
+     ["An accent that nobody uses","Covert prestige is about forms that people really use."]]),
    Q("e6u9-q07","e6u9-l1",2,"What do Milroy and Milroy call the repeated public complaints that standards of language are falling?",3,[
-     ["The matched-guise technique","This is a research method."],
-     ["Language subordination","This is Lippi-Green’s term for a process that treats some speakers as inferior."],
-     ["Covert prestige","This is the hidden value of a local form."],
-     ["The complaint tradition","Right. It appears in letters, articles and speeches over many years."]]),
+     ["The matched-guise technique","The matched-guise technique is a research method."],
+     ["Language subordination","Lippi-Green uses this term for a process that treats some speakers as inferior."],
+     ["Covert prestige","Covert prestige is the hidden value of a local form."],
+     ["The complaint tradition","People have made these complaints in letters, articles and speeches over many years."]]),
    Q("e6u9-q08","e6u9-l1",3,"Aiko reads about standard language ideology and says, “So linguists want to remove the standard.” Which reply fits Lesson 1 best?",2,[
-     ["“Yes. A standard is always harmful.”","The lesson says that a standard does useful work."],
-     ["“No. Linguists never study standards.”","They do study standards and the beliefs about them."],
-     ["“Not exactly. The problem is the belief that a standard is better.”","Right. A standard is a useful tool. The problem is the belief that it is better and that other speakers are less able."],
-     ["“Yes, and everyone must use a local variety in school and at work instead.”","This replaces one rule with another."]]),
+     ["“Yes. A standard is always harmful.”","The lesson says that a standard is useful."],
+     ["“No. Linguists never study standards.”","Linguists do study standards and what people believe about them."],
+     ["“Not exactly. The problem is the belief that a standard is better.”","A standard is a useful tool. It becomes a problem when people believe that it’s better and that other speakers are less able."],
+     ["“Yes, and everyone must use a local variety in school and at work instead.”","This reply only replaces one rule with another."]]),
    Q("e6u9-q09","e6u9-l1",3,"A news site reports, “Listeners rated Accent X as less educated, so speakers of Accent X are less educated.” What is wrong with the claim?",1,[
-     ["Nothing. The ratings prove it for every speaker.","The ratings show attitudes and not the speakers’ education."],
-     ["It treats a rating as a fact about speakers","Right. Ratings show what listeners think, and they say nothing about the speakers’ education."],
-     ["It uses a rating scale","Rating scales are normal in this research."],
-     ["It names an accent","Naming an accent is not the problem."]]),
+     ["Nothing. The ratings prove it for every speaker.","Ratings show the listeners’ attitudes. They don’t prove anything about the speakers’ education."],
+     ["It treats a rating as a fact about speakers","Ratings show what listeners think. They say nothing about how educated the speakers are."],
+     ["It uses a rating scale","Researchers often use rating scales in this field, so that isn’t the problem."],
+     ["It names an accent","A report can name an accent. The mistake is somewhere else."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u9-q10","e6u9-l2",1,"In the sense of Munro and Derwing, what is intelligibility?",2,[
-     ["How different a voice sounds from the local accent","This is accentedness."],
-     ["How hard the speech felt to follow","This is comprehensibility, a rating."],
-     ["How much of the message the listener actually understood","Right. It is often measured by what listeners write down."],
-     ["How pleasant a voice is","Pleasantness is a separate attitude."]]),
+     ["How different a voice sounds from the local accent","How different a voice sounds is called accentedness."],
+     ["How hard the speech felt to follow","How hard speech felt to follow is called comprehensibility, and it’s a rating."],
+     ["How much of the message the listener actually understood","Researchers often measure this by what the listeners write down."],
+     ["How pleasant a voice is","Finding a voice pleasant is an attitude, and that’s a separate thing."]]),
    Q("e6u9-q11","e6u9-l2",1,"Which term means how different a voice sounds from the accent that a listener expects?",0,[
-     ["Accentedness","Right. It is a feeling about the sound."],
-     ["Intelligibility","This is how much was actually understood."],
-     ["Comprehensibility","This is how hard the speech felt to follow."],
-     ["Audience design","This is a way that speakers shape their speech for listeners."]]),
+     ["Accentedness","Accentedness is only a feeling about the sound of a voice."],
+     ["Intelligibility","Intelligibility is how much the listener actually understood."],
+     ["Comprehensibility","Comprehensibility is how hard the speech felt to follow."],
+     ["Audience design","Audience design is a way that speakers shape their speech for their listeners."]]),
    Q("e6u9-q12","e6u9-l2",2,"What was the main finding of Munro and Derwing (1995) described in this lesson?",3,[
      ["Strongly accented speech is always hard to understand","The study reports the opposite."],
-     ["Accent, comprehensibility and intelligibility are the same thing","They are related but not the same."],
-     ["Native listeners cannot rate accent","Native listeners did rate accent in the study."],
-     ["The three measures were linked but partly independent.","Right. Some strongly accented speech was still highly intelligible. A strong accent did not always mean a loss of understanding."]]),
+     ["Accent, comprehensibility and intelligibility are the same thing","The three are related, but they aren’t the same."],
+     ["Native listeners cannot rate accent","Native listeners did rate accents in this study."],
+     ["The three measures were linked but partly independent.","Listeners could still understand some strongly accented speech very well. A strong accent didn’t always make it harder to understand."]]),
    Q("e6u9-q13","e6u9-l2",2,"In the photo design that this lesson describes for Rubin (1992), what stayed the same for the two groups?",1,[
-     ["The photo of the instructor","The photos were the part that changed."],
-     ["The recorded lecture","Right. Because the recording was the same, the difference points to listener expectations."],
-     ["The test scores","The scores were the result that was compared."],
-     ["The listeners’ attitudes","Attitudes were the thing that could differ."]]),
+     ["The photo of the instructor","The two groups saw different photos."],
+     ["The recorded lecture","Both groups heard the same recording, so a difference in the results points to what the listeners expected."],
+     ["The test scores","The researcher compared the scores of the two groups, so they were the result of the study."],
+     ["The listeners’ attitudes","The attitudes of the listeners could differ, so the study didn’t keep them the same."]]),
    Q("e6u9-q14","e6u9-l2",2,"What does reverse linguistic stereotyping mean?",2,[
-     ["A listener hears an accent first and then guesses the speaker’s group","This is ordinary linguistic stereotyping."],
-     ["A speaker copies another speaker’s accent","This is accommodation or imitation."],
-     ["Expectations about a speaker’s group change how speech is judged","Right. Kang and Rubin (2009) use this name for the effect."],
-     ["A speaker changes the topic","This is not related."]]),
+     ["A listener hears an accent first and then guesses the speaker’s group","Here the listener starts with the accent. That’s ordinary linguistic stereotyping."],
+     ["A speaker copies another speaker’s accent","Copying another person’s accent is called accommodation or imitation."],
+     ["Expectations about a speaker’s group change how speech is judged","Kang and Rubin (2009) use this name for the effect."],
+     ["A speaker changes the topic","Changing the topic has nothing to do with stereotypes."]]),
    Q("e6u9-q15","e6u9-l2",3,"Priya finds her classmate Tomás hard to follow in a presentation. What is the best first step?",0,[
-     ["Note which part was hard, and ask him to repeat or rephrase it","Right. The hard part may be a word or the speed. The step is specific, friendly and deals with the real difficulty."],
-     ["Tell the teacher that Tomás has a bad accent and should practice","This blames his accent without checking the cause."],
-     ["Guess what he meant and move on","Guessing can lead to a second misunderstanding."],
-     ["Ask where he is from","The question is about the person, and it does not help to find the message."]]),
+     ["Note which part was hard, and ask him to repeat or rephrase it","The hard part may be one word or the speed. If Priya asks about that part in a friendly way, Tomás can help her quickly."],
+     ["Tell the teacher that Tomás has a bad accent and should practice","Priya would be blaming his accent without checking what the cause is."],
+     ["Guess what he meant and move on","If Priya guesses wrong, there will be a second misunderstanding."],
+     ["Ask where he is from","This question is about Tomás himself. It doesn’t help Priya to understand what he said."]]),
    Q("e6u9-q16","e6u9-l2",3,"Which description of Lindemann’s (2002) study fits this lesson?",2,[
      ["Attitudes had no link with how the listeners felt about the conversation","The lesson says that attitudes were linked with how successful the listeners felt the conversation was."],
      ["The Korean speakers always failed the task","The lesson says that all the pairs completed the task fairly well, except where the English speaker avoided the difficult parts."],
-     ["Attitudes were linked with how well listeners felt the task went","Right. Some listeners with negative attitudes also avoided the hard parts. Her point is that attitudes can become part of the problem."],
-     ["Every listener with negative attitudes failed the task","Most pairs completed the task fairly well. Only some listeners with negative attitudes used unhelpful strategies."]]),
+     ["Attitudes were linked with how well listeners felt the task went","Some listeners with negative attitudes also avoided the hard parts. Lindemann’s point is that attitudes can become part of the problem."],
+     ["Every listener with negative attitudes failed the task","Most pairs completed the task fairly well. Only some of the listeners with negative attitudes used unhelpful strategies."]]),
    Q("e6u9-q17","e6u9-l2",2,"Which request names a problem without blaming the speaker?",1,[
-     ["“Your accent is too strong.”","This blames the speaker’s accent."],
-     ["“I missed the last number. Could you say it again?”","Right. It names the missing part."],
-     ["“Speak like a native speaker.”","This asks for a different accent and does not name a problem."],
-     ["“I cannot understand people like you.”","This puts the speaker in a group and blames them."]]),
+     ["“Your accent is too strong.”","This sentence blames the speaker’s accent."],
+     ["“I missed the last number. Could you say it again?”","The listener says which part is missing, so the speaker knows what to repeat."],
+     ["“Speak like a native speaker.”","The listener is asking for a different accent and doesn’t say what the problem is."],
+     ["“I cannot understand people like you.”","This sentence puts the speaker in a group and blames the whole group."]]),
    Q("e6u9-q18","e6u9-l2",3,"A student says, “Rubin’s study proves that all undergraduates are biased.” Which reply is the most careful?",2,[
-     ["“Yes. It proves it for everyone.”","One experiment cannot show this."],
-     ["“No. The study found nothing, because the recording was the same.”","The abstract reports that Study 1 tested instructor ethnicity, and the same recording is the point of the design."],
-     ["“It was one experiment, so it does not describe every listener.”","Right. It was done at one university, and it shows that expectations can change perception. This matches the warning in the lesson."],
-     ["“We should not read the study.”","Reading it carefully is better."]]),
+     ["“Yes. It proves it for everyone.”","One experiment can’t show this for everyone."],
+     ["“No. The study found nothing, because the recording was the same.”","The study did test something. The abstract says that Study 1 looked at the instructor’s ethnicity, and the recording was the same on purpose."],
+     ["“It was one experiment, so it does not describe every listener.”","The experiment took place at one university. It shows that expectations can change what people perceive, but not that everyone is biased, and the lesson warns about this too."],
+     ["“We should not read the study.”","The study is worth reading. You just have to read it carefully."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u9-q19","e6u9-l3",1,"Who studied vowels on Martha’s Vineyard in 1963?",0,[
-     ["Labov","Right. He linked a vowel pattern with loyalty to the island."],
+     ["Labov","Labov linked a vowel pattern with loyalty to the island."],
      ["Bell","Bell studied radio newsreaders in New Zealand in 1984."],
      ["Trudgill","Trudgill studied Norwich in 1972."],
-     ["Jenkins","Jenkins (2007) studied users of English as a lingua franca."]]),
+     ["Jenkins","Jenkins studied users of English as a lingua franca in 2007."]]),
    Q("e6u9-q20","e6u9-l3",1,"What is audience design?",2,[
-     ["A way of drawing a room","This is not a language idea."],
-     ["A rule that every speaker must follow","Audience design describes what speakers do, and it is not a rule."],
-     ["Speakers shape their speech for the people they are talking to","Right. Bell (1984) described it."],
-     ["A plan for a television studio","This is not the sense used in the lesson."]]),
+     ["A way of drawing a room","Audience design is an idea about language, not about rooms."],
+     ["A rule that every speaker must follow","Audience design describes what speakers do. Nobody has to follow it as a rule."],
+     ["Speakers shape their speech for the people they are talking to","Bell described this idea in 1984."],
+     ["A plan for a television studio","The lesson uses this term for something that speakers do, not for a studio."]]),
    Q("e6u9-q21","e6u9-l3",2,"What did McKenzie (2008) find when Japanese university students rated recordings of six varieties of English?",1,[
-     ["They rated the Japanese-accented speaker highest on every trait","The UK and US speakers were rated highest for status."],
-     ["Status ratings favored UK and US speakers, and solidarity favored the Japanese speaker","Right. The students felt more solidarity with a strongly Japanese-accented speaker. The two scales pointed in different directions."],
-     ["They could not tell the varieties apart, so they gave every speaker the very same rating","The ratings differed between varieties and between the two scales."],
+     ["They rated the Japanese-accented speaker highest on every trait","For status, the students gave the UK and US speakers the highest ratings."],
+     ["Status ratings favored UK and US speakers, and solidarity favored the Japanese speaker","The students felt more solidarity with a speaker who had a strong Japanese accent. The two scales gave different results."],
+     ["They could not tell the varieties apart, so they gave every speaker the very same rating","The students gave different ratings to the varieties, and the two scales gave different results too."],
      ["They rated the Japanese-accented speaker lowest on every trait","For solidarity, the students felt closer to the Japanese-accented speaker."]]),
    Q("e6u9-q22","e6u9-l3",2,"Which statement about Singlish fits the lesson best?",3,[
-     ["All Singaporeans dislike it","Attitudes differ."],
-     ["All Singaporeans love it","Attitudes differ."],
-     ["It is not a regular system, so it has no grammar","Researchers describe it as a regular system."],
-     ["Many use both, and views about Singlish differ","Right. Many Singaporeans use both Singlish and standard English. Supporters and critics of the Speak Good English Movement both have reasons."]]),
+     ["All Singaporeans dislike it","Singaporeans have different attitudes to Singlish, so *all* is too broad."],
+     ["All Singaporeans love it","Not every Singaporean feels this way, because attitudes to Singlish differ."],
+     ["It is not a regular system, so it has no grammar","Researchers describe Singlish as a regular system."],
+     ["Many use both, and views about Singlish differ","Many Singaporeans use both Singlish and standard English. Supporters and critics of the Speak Good English Movement both have their reasons."]]),
    Q("e6u9-q23","e6u9-l3",2,"What does the lesson say about “pride” in local Englishes?",0,[
-     ["It does not mean that every speaker feels the same, and each person decides","Right. Attitudes inside a community differ."],
-     ["Every speaker must feel it","The lesson says that no speaker must feel it."],
-     ["It is a mistake","The lesson does not call it a mistake."],
-     ["It applies only to Singapore","The lesson also names Jamaica and the Philippines."]]),
+     ["It does not mean that every speaker feels the same, and each person decides","People in one community can have different attitudes."],
+     ["Every speaker must feel it","The lesson says that no speaker has to feel pride."],
+     ["It is a mistake","The lesson doesn’t say that pride is a mistake."],
+     ["It applies only to Singapore","The lesson also talks about Jamaica and the Philippines."]]),
    Q("e6u9-q24","e6u9-l3",3,"Hana speaks one way at home and another way at her workplace. A colleague calls her “two-faced”. Which reply fits Lesson 3 best?",2,[
-     ["“Yes. She should use one way everywhere, so people can trust her.”","The lesson calls style shifting a normal skill."],
-     ["“Yes. Home speech is wrong at work.”","No variety is wrong, and the lesson does not say this."],
-     ["“No. Shaping speech for an audience is a skill.”","Right. It is audience design or code-switching."],
-     ["“Nobody changes how they speak.”","The lesson describes the opposite."]]),
+     ["“Yes. She should use one way everywhere, so people can trust her.”","The lesson says that style shifting is a normal skill."],
+     ["“Yes. Home speech is wrong at work.”","The lesson doesn’t say this. No variety is wrong."],
+     ["“No. Shaping speech for an audience is a skill.”","Hana adapts to the people she’s talking to. This is called audience design or code-switching."],
+     ["“Nobody changes how they speak.”","The lesson describes the opposite. People do change how they speak."]]),
    Q("e6u9-q25","e6u9-l3",3,"Kenji, an engineer in Japan, is understood well in meetings, though one sound sometimes confuses a listener. Someone tells him to “fix his accent”. What plan fits the lesson best?",1,[
-     ["Change everything to match a chosen accent before the next meeting","The lesson says that no accent goal is required."],
-     ["Keep his accent, and work on that one sound if he chooses","Right. He can keep speaking with confidence. The plan treats identity and clarity as compatible."],
-     ["Stop speaking in meetings","This gives up, and nothing supports it."],
-     ["Ask the listener to change","This ignores the shared nature of understanding, and the one sound can be a small, fair goal."]]),
+     ["Change everything to match a chosen accent before the next meeting","The lesson says that nobody is required to aim for a particular accent."],
+     ["Keep his accent, and work on that one sound if he chooses","Kenji can keep speaking with confidence. He doesn’t have to choose between his identity and being clear."],
+     ["Stop speaking in meetings","Kenji would be giving up, and there’s no reason for that, because people understand him well."],
+     ["Ask the listener to change","Speakers and listeners share the work of understanding. Working on one sound can be a small, fair goal for Kenji."]]),
    Q("e6u9-q26","e6u9-l3",1,"Which mistake does the lesson name?",3,[
-     ["Choosing a small goal for pronunciation and practicing it each week","This is a normal and useful thing to do."],
-     ["Keeping an accent that is clear","This is a legitimate choice."],
-     ["Asking a listener to repeat","Asking is a helpful move."],
-     ["Believing everyone must sound like one reference accent","Right. The lesson says that this is a common mistake."]]),
+     ["Choosing a small goal for pronunciation and practicing it each week","A small goal that you practice each week is normal and useful."],
+     ["Keeping an accent that is clear","It’s perfectly fine to keep an accent that’s clear."],
+     ["Asking a listener to repeat","Asking someone to repeat something is helpful, so it isn’t a mistake."],
+     ["Believing everyone must sound like one reference accent","The lesson says that many people make this mistake."]]),
    Q("e6u9-q27","e6u9-l3",2,"What does Labov’s Martha’s Vineyard study suggest about sounds?",2,[
-     ["That sounds change without any link to people","The study linked a sound with attitudes."],
-     ["That tourists decide how islanders speak","The study found a link with the islanders’ own loyalty."],
-     ["That a sound can be a sign of belonging","Right. The pattern was strongest among islanders who felt loyal to the island."],
-     ["That all vowels are the same","The study looked at particular vowels."]]),
+     ["That sounds change without any link to people","The study did find a link to people, because it connected a sound with their attitudes."],
+     ["That tourists decide how islanders speak","The study found a link with the islanders’ own loyalty, not with the tourists."],
+     ["That a sound can be a sign of belonging","The pattern was strongest among islanders who felt loyal to the island."],
+     ["That all vowels are the same","The study looked at particular vowels, and people didn’t all say them the same way."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u9-q28","e6u9-l4",1,"Who named native-speakerism in the *ELT Journal* in 2006?",1,[
-     ["Phillipson","Phillipson named the native-speaker fallacy in 1992."],
-     ["Holliday","Right. He described a widespread ideology in English teaching."],
-     ["Lippi-Green","She wrote about standard language ideology in the United States."],
-     ["Medgyes","He wrote about native and non-native teachers in 1992."]]),
+     ["Phillipson","Phillipson named the native-speaker fallacy, and that was in 1992."],
+     ["Holliday","Holliday described native-speakerism as a widespread ideology in English teaching."],
+     ["Lippi-Green","Lippi-Green wrote about standard language ideology in the United States."],
+     ["Medgyes","Medgyes wrote about native and non-native teachers in 1992."]]),
    Q("e6u9-q29","e6u9-l4",1,"What is the native-speaker fallacy, according to Phillipson (1992)?",3,[
-     ["The idea that native speakers cannot teach their own language well","This is also a mistaken idea, and it is not Phillipson’s fallacy."],
-     ["The idea that English has no native speakers","This is not the fallacy."],
-     ["The idea that all teachers need training","This is a sound idea."],
-     ["The belief that the ideal teacher is a native speaker","Right. Being a native speaker does not make someone a better teacher."]]),
+     ["The idea that native speakers cannot teach their own language well","This idea is wrong too, but it isn’t the one that Phillipson described."],
+     ["The idea that English has no native speakers","Phillipson’s fallacy isn’t about whether native speakers exist."],
+     ["The idea that all teachers need training","It’s a good idea for teachers to have training, so this isn’t a fallacy."],
+     ["The belief that the ideal teacher is a native speaker","Being a native speaker doesn’t make someone a better teacher."]]),
    Q("e6u9-q30","e6u9-l4",2,"What three things does Rampton (1990) argue that “native speaker” mixes up?",0,[
-     ["Inheritance, expertise and affiliation","Right. These are family and birth, skill and feeling about the language."],
-     ["Grammar, vocabulary and spelling","These are parts of a language, not the three things."],
-     ["Status, solidarity and prestige","These are attitude terms from Lesson 1."],
-     ["Accent, dialect and variety","These are terms from earlier units."]]),
+     ["Inheritance, expertise and affiliation","*Inheritance* is about family and birth, *expertise* is about skill, and *affiliation* is about how you feel about the language."],
+     ["Grammar, vocabulary and spelling","These are parts of a language, not the three things that Rampton names."],
+     ["Status, solidarity and prestige","These terms come from Lesson 1, and they’re about attitudes."],
+     ["Accent, dialect and variety","These terms come from earlier units."]]),
    Q("e6u9-q31","e6u9-l4",2,"What can an analysis of job advertisements show?",2,[
-     ["Why one person was hired","Ads do not show individual decisions."],
-     ["How well every teacher teaches","Ads say nothing about teaching quality."],
-     ["What ads ask for and how they describe the ideal applicant","Right. The table says this."],
-     ["What every employer in the world thinks","An analysis covers the ads in its sample only."]]),
+     ["Why one person was hired","An ad doesn’t tell you why the employer chose one person."],
+     ["How well every teacher teaches","An ad says nothing about how well people teach."],
+     ["What ads ask for and how they describe the ideal applicant","You can read the ads and see this directly. The table in the lesson says so too."],
+     ["What every employer in the world thinks","An analysis only covers the ads in its sample."]]),
    Q("e6u9-q32","e6u9-l4",2,"Why must a reader be careful with a survey of employers?",1,[
-     ["Surveys never show anything","Surveys do show what employers say."],
-     ["It shows what employers say, not why one person was hired","Right. This is a limit of the method."],
-     ["Employers always tell the truth, so the survey shows every decision","This is not claimed, and a survey cannot show every decision."],
+     ["Surveys never show anything","Surveys do show something. They show what employers say."],
+     ["It shows what employers say, not why one person was hired","This is a limit of the method. An answer in a survey doesn’t explain one real decision."],
+     ["Employers always tell the truth, so the survey shows every decision","The lesson doesn’t claim this, and no survey can show every decision."],
      ["A survey has no sample","Every survey has a sample."]]),
    Q("e6u9-q33","e6u9-l4",3,"An ad says, “Native speaker of English required.” Which rewrite is the fairest?",3,[
-     ["“Native speaker, and polite”","This keeps the label and adds another."],
-     ["“Native speaker required, and from a named country with a good school system”","This adds a second label of origin."],
-     ["“Must sound like a native speaker”","This requires one accent."],
-     ["“English at level C1, a teaching certificate and a sample lesson”","Right. It names skills that can be checked."]]),
+     ["“Native speaker, and polite”","The label *native speaker* is still there, and now there’s another one."],
+     ["“Native speaker required, and from a named country with a good school system”","The label is still there, and now the ad also asks where people come from."],
+     ["“Must sound like a native speaker”","The ad now requires one kind of accent, and that isn’t fair either."],
+     ["“English at level C1, a teaching certificate and a sample lesson”","The employer can check all of these skills."]]),
    Q("e6u9-q34","e6u9-l4",3,"A director says, “Research proves that native-speaker teachers are better.” Which reply is the most accurate, given Lesson 4?",2,[
-     ["“Yes. The research is clear.”","The lesson says that the research does not show this."],
-     ["“Research proves that non-native teachers are better.”","This is also too strong."],
-     ["“Reviews describe mixed findings.”","Right. Teaching quality depends on training, experience and care for learners. The reply stays within the evidence."],
-     ["“Research is never useful.”","The lesson uses research carefully."]]),
+     ["“Yes. The research is clear.”","The lesson says that research doesn’t show this."],
+     ["“Research proves that non-native teachers are better.”","This claim is too strong as well."],
+     ["“Reviews describe mixed findings.”","Good teaching depends on training, experience and care for learners. This reply doesn’t claim more than the evidence shows."],
+     ["“Research is never useful.”","Research can be useful, and the lesson uses it carefully."]]),
    Q("e6u9-q35","e6u9-l4",2,"What did Medgyes (1992) argue about native and non-native English teachers?",0,[
-     ["They have different strengths","Right. He asked who is worth more, and he answered with differences, not a ranking."],
-     ["Only native teachers can teach well","This is not his argument."],
-     ["Only non-native teachers can teach well","This is not his argument either."],
-     ["Teachers do not matter","This is not his argument."]]),
+     ["They have different strengths","Medgyes asked who is worth more. He answered by describing the differences, and he didn’t rank the teachers."],
+     ["Only native teachers can teach well","Medgyes didn’t argue this."],
+     ["Only non-native teachers can teach well","Medgyes didn’t argue this, because he didn’t rank one group above the other."],
+     ["Teachers do not matter","Medgyes never said that teachers don’t matter."]]),
    Q("e6u9-q36","e6u9-l4",3,"Which statement fits the idea that native-speakerism is an ideology?",1,[
-     ["Only unkind people hold it, so it is easy to see in a person","The lesson says that a person can hold the belief without meaning harm."],
-     ["A person can hold the belief without meaning harm","Right. The belief can still shape hiring. An ideology is widely held and often unnoticed."],
-     ["It is a law","It is a belief and not a law."],
-     ["It is a test for teachers","It is not a test."]]),
+     ["Only unkind people hold it, so it is easy to see in a person","The lesson says that a person can hold this belief without meaning any harm, so it isn’t always easy to see."],
+     ["A person can hold the belief without meaning harm","An ideology is widely held, and people often don’t notice it. The belief can still shape hiring."],
+     ["It is a law","Native-speakerism is a belief, not a law."],
+     ["It is a test for teachers","Native-speakerism is a belief. Nobody takes it as a test."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u9-q37","e6u9-l5",1,"Which sentence describes English as a door?",0,[
-     ["English gives access to study, work and information","Right. This is the opportunity side."],
-     ["English keeps some people out of jobs","This is the gate side."],
-     ["English is hard to learn","This is not the door image."],
-     ["English belongs only to some countries","This is not what the image means."]]),
+     ["English gives access to study, work and information","A door lets you in, so this image is about the opportunities that English gives people."],
+     ["English keeps some people out of jobs","When English keeps people out, the lesson calls it a gate."],
+     ["English is hard to learn","The image of the door isn’t about how hard English is."],
+     ["English belongs only to some countries","The image of the door isn’t about which countries English belongs to."]]),
    Q("e6u9-q38","e6u9-l5",1,"How did Phillipson (1992) define English linguistic imperialism, in the lesson’s words?",2,[
-     ["A plan to teach English to everyone","The definition is about inequality."],
-     ["The spread of English because people like it and choose it","This is closer to what some critics say."],
-     ["Unequal institutions and beliefs keep English dominant","Right. It is a claim about power."],
-     ["A rule that bans other languages","Phillipson did not define it in this way."]]),
+     ["A plan to teach English to everyone","Phillipson’s definition is about inequality, not about a teaching plan."],
+     ["The spread of English because people like it and choose it","Some of his critics say something closer to this."],
+     ["Unequal institutions and beliefs keep English dominant","Phillipson is making a claim about power."],
+     ["A rule that bans other languages","Phillipson didn’t define it as a rule or a ban."]]),
    Q("e6u9-q39","e6u9-l5",2,"Which of these is **not** one of Phillipson’s five fallacies?",3,[
-     ["The monolingual fallacy","It is one of the five."],
-     ["The early-start fallacy","It is one of the five."],
-     ["The subtractive fallacy","It is one of the five."],
-     ["The “grammar first” fallacy","Right. This is not on his list. His five are the monolingual, native-speaker, early-start, maximum-exposure and subtractive fallacies."]]),
+     ["The monolingual fallacy","The monolingual fallacy is one of the five."],
+     ["The early-start fallacy","The early-start fallacy is one of the five."],
+     ["The subtractive fallacy","The subtractive fallacy is one of the five."],
+     ["The “grammar first” fallacy","Phillipson’s five are the monolingual, native-speaker, early-start, maximum-exposure and subtractive fallacies."]]),
    Q("e6u9-q40","e6u9-l5",2,"Which critic argued, with Nigeria as an example, that people often choose English for practical reasons?",1,[
-     ["Phillipson","He is the author of the claim that critics discuss."],
-     ["Bisong","Right. He gave the example of parents who choose English-medium schools so that their children grow up multilingual."],
-     ["Lippi-Green","She wrote about accent and discrimination in the United States."],
-     ["Holliday","He named native-speakerism."]]),
+     ["Phillipson","Phillipson made the claim that these critics discuss."],
+     ["Bisong","Bisong gave the example of parents who choose English-medium schools so that their children grow up multilingual."],
+     ["Lippi-Green","Lippi-Green wrote about accent and discrimination in the United States."],
+     ["Holliday","Holliday is the scholar who named native-speakerism."]]),
    Q("e6u9-q41","e6u9-l5",2,"According to the lesson, what is the 1996 Barcelona declaration on linguistic rights?",2,[
-     ["A treaty that binds every country","The lesson says that it is not a treaty."],
-     ["A law of Spain","The lesson does not say this."],
-     ["A statement by PEN International and others, not a treaty","Right. It was signed by PEN International and nongovernmental organizations. Read the exact text before quoting it."],
-     ["A declaration adopted by UNESCO and signed by every member state","It was presented to UNESCO, but UNESCO did not adopt it."]]),
+     ["A treaty that binds every country","The lesson says that the declaration isn’t a treaty."],
+     ["A law of Spain","The lesson doesn’t say that the declaration is a law of Spain."],
+     ["A statement by PEN International and others, not a treaty","PEN International and nongovernmental organizations signed it. If you want to quote it, read the exact text first."],
+     ["A declaration adopted by UNESCO and signed by every member state","The declaration was presented to UNESCO, but UNESCO didn’t adopt it."]]),
    Q("e6u9-q42","e6u9-l5",3,"A neighbor tells Ana that she is “betraying her language” because she chose an English-medium school for her child. Which reply fits Lesson 5 best?",1,[
-     ["“You are right. English is the enemy of our home language and every other one.”","The lesson avoids treating English as the enemy."],
-     ["“It is a personal choice, and the community can keep its language.”","Right. It respects both the family and the community."],
-     ["“Home languages are a problem.”","The lesson avoids this shortcut."],
-     ["“Nobody should choose.”","This ignores real family decisions."]]),
+     ["“You are right. English is the enemy of our home language and every other one.”","The lesson doesn’t treat English as an enemy."],
+     ["“It is a personal choice, and the community can keep its language.”","This reply respects both Ana’s family and the community."],
+     ["“Home languages are a problem.”","The lesson doesn’t treat home languages as a problem."],
+     ["“Nobody should choose.”","Families have to make real decisions about schools, and this reply ignores that."]]),
    Q("e6u9-q43","e6u9-l5",3,"Which habit belongs to an employer or school that wants to reduce gatekeeping?",0,[
-     ["Name the language skill that the task needs and check it directly","Right. This is in the table of fair habits."],
-     ["Require one accent for every job","The lesson says that clarity is the goal, and one accent is not required."],
-     ["Use only one variety in listening practice","The lesson suggests many varieties."],
-     ["Avoid describing the skill","The lesson says to name skills."]]),
+     ["Name the language skill that the task needs and check it directly","The lesson lists this in its table of fair habits."],
+     ["Require one accent for every job","The lesson says that the goal is to be clear. Nobody has to have one particular accent."],
+     ["Use only one variety in listening practice","The lesson suggests using many varieties."],
+     ["Avoid describing the skill","The lesson says the opposite: employers and schools should name the skills they need."]]),
    Q("e6u9-q44","e6u9-l5",3,"A student says, “The debate on linguistic imperialism is simple: Phillipson was either completely right or completely wrong.” What is the best reply?",2,[
-     ["“Yes. There is nothing in between.”","The lesson describes middle positions."],
-     ["“He was completely wrong, so ignore him and read only his critics.”","This ignores the scholars who add to his argument."],
-     ["“Scholars agree that power matters and disagree about the rest.”","Right. They disagree about how to describe power, so a fair view gives each side."],
-     ["“Only English teachers can judge.”","The lesson does not say this."]]),
+     ["“Yes. There is nothing in between.”","The lesson describes positions in the middle."],
+     ["“He was completely wrong, so ignore him and read only his critics.”","Some scholars agree with parts of his argument and add to it, and this reply ignores them."],
+     ["“Scholars agree that power matters and disagree about the rest.”","Scholars disagree about how to describe power, so a fair view gives each side."],
+     ["“Only English teachers can judge.”","The lesson doesn’t say that only teachers can judge this."]]),
    Q("e6u9-q45","e6u9-l5",2,"Which habit fits fair listening for a teacher, according to the lesson?",3,[
-     ["Use only one accent in listening practice","The lesson says to use many varieties."],
-     ["Correct each learner’s accent in every sentence","The lesson does not recommend this."],
-     ["Grade learners by how closely they imitate one speaker","This rewards imitation, and it does not measure understanding."],
-     ["Use many varieties in listening practice","Right. Include outer-circle and expanding-circle speakers. This builds fair listening."]])
+     ["Use only one accent in listening practice","The lesson says that teachers should use many varieties."],
+     ["Correct each learner’s accent in every sentence","The lesson doesn’t recommend correcting accents all the time."],
+     ["Grade learners by how closely they imitate one speaker","This grade would reward imitation. It wouldn’t show how well learners understand."],
+     ["Use many varieties in listening practice","Teachers can include outer-circle and expanding-circle speakers. Their learners then get used to listening fairly."]])
   ]
 });
 })();

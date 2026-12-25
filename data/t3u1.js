@@ -132,25 +132,25 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l1-x8", after:1, type:"number", q:"A choir has 60 members. 27 of them came to the last practice. What percentage of the members came?", answer:45, tol:0.1, unit:"%", why:"Part ÷ whole: 27 ÷ 60 = 0.45. Multiply by 100: 45%.", wrongs:[
-      {v:0.45, tol:0.001, why:"0.45 is the share as a decimal. Multiply by 100 to write it as a percentage: 45%."},
+    {id:"t3u1-l1-x8", after:1, type:"number", q:"A choir has 60 members. 27 of them came to the last practice. What percentage of the members came?", answer:45, tol:0.1, unit:"%", why:"Divide the part by the whole: 27 ÷ 60 = 0.45. Then multiply by 100 to get 45%.", wrongs:[
+      {v:0.45, tol:0.001, why:"You found the share as a decimal, 0.45. Multiply it by 100 to write it as a percentage: 45%."},
       {v:222.2, tol:0.5, why:"You divided the whole by the part (60 ÷ 27). Divide the part by the whole: 27 ÷ 60."},
-      {v:33, tol:0.1, why:"33 is the number who didn’t come (60 − 27). The question asks what share came: 27 ÷ 60 = 45%."}
+      {v:33, tol:0.1, why:"You found how many people didn’t come (60 − 27 = 33). The question asks what share came: 27 ÷ 60 = 45%."}
     ]},
     {id:"t3u1-l1-x1", after:1, type:"mcq", q:"A survey finds that 45% of people who answered prefer evening classes. Which piece of information do you most need before you can judge this claim?", options:[
-      {t:"Who answered and how many: the denominator", ok:true, why:"Right. 45% of 20 volunteers who saw a poster is very different from 45% of 2,000 randomly chosen residents. The percentage only means something once you know what it is a percentage of."},
-      {t:"Whether 45% is rounded", why:"Rounding changes the figure by less than one point. It matters far less than knowing who the 45% are 45% of."},
-      {t:"Whether the result is written as 45% or 0.45", why:"These are the same number written two ways. The format doesn’t affect whether the claim is meaningful."},
-      {t:"Nothing: 45% is close to half, so the claim is clear", why:"A percentage without its denominator can describe 9 people or 900,000. Being close to half doesn’t tell you who was asked."}
+      {t:"Who answered and how many: the denominator", ok:true, why:"You need to know what the 45% is a percentage of. 45% of 20 volunteers who saw a poster tells you much less than 45% of 2,000 randomly chosen residents."},
+      {t:"Whether 45% is rounded", why:"Rounding changes the figure by less than one point. It matters far more to know which people the 45% is taken from."},
+      {t:"Whether the result is written as 45% or 0.45", why:"45% and 0.45 are the same number written in two ways, so the format doesn’t tell you whether the claim means much."},
+      {t:"Nothing: 45% is close to half, so the claim is clear", why:"Without its denominator, a percentage could describe 9 people or 900,000. Being close to half doesn’t tell you who was asked."}
     ]},
-    {id:"t3u1-l1-x9", after:2, type:"number", q:"A monthly phone plan goes up from 25 to 30. By what **percent** did the price rise?", answer:20, tol:0.1, unit:"%", why:"The change is 30 − 25 = 5. Divide by the old price: 5 ÷ 25 = 0.2. Multiply by 100: a 20% rise.", wrongs:[
-      {v:5, tol:0.01, why:"5 is the change in money (the absolute change). The question asks for the percent change: 5 ÷ 25 = 20%."},
-      {v:16.7, tol:0.1, why:"You divided by the new price (5 ÷ 30). Percent change divides by the starting price: 5 ÷ 25 = 20%."},
-      {v:120, tol:0.1, why:"30 is 120% *of* 25. The **rise** is the part above 100%: 20%."}
+    {id:"t3u1-l1-x9", after:2, type:"number", q:"A monthly phone plan goes up from 25 to 30. By what **percent** did the price rise?", answer:20, tol:0.1, unit:"%", why:"The price went up by 30 − 25 = 5. Divide that by the old price: 5 ÷ 25 = 0.2. Multiply by 100, and you get a 20% rise.", wrongs:[
+      {v:5, tol:0.01, why:"You found the change in money, which is 5 (the absolute change). The question asks for the percent change: 5 ÷ 25 = 20%."},
+      {v:16.7, tol:0.1, why:"You divided by the new price (5 ÷ 30). For a percent change, divide by the starting price: 5 ÷ 25 = 20%."},
+      {v:120, tol:0.1, why:"The new price, 30, is 120% *of* 25. The **rise** is only the part above 100%, so it’s 20%."}
     ]},
-    {id:"t3u1-l1-x2", after:4, type:"number", q:"A country’s youth unemployment rate falls from 8% to 6%. By what **percent** did the rate fall? (Give a positive number.)", answer:25, tol:0.1, unit:"%", why:"Relative change = (new − old) ÷ old = (6 − 8) ÷ 8 = −0.25, a fall of 25%. The gap itself is 2 percentage points; the percent change compares that gap with the starting value of 8.", wrongs:[
-      {v:2, tol:0.1, why:"2 is the change in **percentage points** (8 − 6). The question asks for the percent change, which divides the 2-point fall by the starting rate of 8."},
-      {v:33.3, tol:0.5, why:"You divided by the new value (2 ÷ 6). Percent change always divides by the **starting** value: 2 ÷ 8."},
+    {id:"t3u1-l1-x2", after:4, type:"number", q:"A country’s youth unemployment rate falls from 8% to 6%. By what **percent** did the rate fall? (Give a positive number.)", answer:25, tol:0.1, unit:"%", why:"Subtract the old rate from the new one, then divide by the old one: (6 − 8) ÷ 8 = −0.25, a fall of 25%. The gap itself is 2 percentage points. The percent change compares that gap with the starting value of 8.", wrongs:[
+      {v:2, tol:0.1, why:"You found the change in **percentage points** (8 − 6 = 2). For the percent change, divide that 2-point fall by the starting rate of 8."},
+      {v:33.3, tol:0.5, why:"You divided by the new value (2 ÷ 6). For a percent change, always divide by the **starting** value: 2 ÷ 8."},
       {v:75, tol:0.1, why:"6 is 75% *of* 8, so the rate is now three-quarters of what it was. The **fall** is the other quarter: 25%."}
     ]},
     {id:"t3u1-l1-x7", after:4, type:"explain", q:"A news site says a party’s vote share “rose 5%” when it went from 20% to 25%. Explain why that wording is unclear, and give the two honest ways to describe the change.", hint:"One way subtracts; the other divides by where it started.", model:"From 20% to 25% the gap is 25 − 20 = **5 percentage points**: points measure the difference between two percentages. The relative change is that gap divided by the starting value, 5 ÷ 20 = 0.25, a **25% rise**. “Rose 5%” could mean either reading, and as a percent change it’s wrong. A careful writer says “up 5 percentage points” or “up 25%”, so readers know which denominator is meant.", points:["Gives the 5 percentage-point gap (25 − 20)", "Gives the 25% relative change (5 ÷ 20)", "Explains that points subtract, while percent divides by the starting value", "Suggests clear wording that says which one is meant"]},
@@ -244,27 +244,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u1-l6-x3", after:0, type:"match", q:"Match each change to its multiplier.", pairs:[
-      ["Up 30%","1.3","Keep the whole (1) and add 0.3."],
-      ["Down 30%","0.7","Keep the whole (1) and take away 0.3."],
-      ["Up 3%","1.03","3% is 0.03, so 1 + 0.03."],
-      ["Down 3%","0.97","1 − 0.03 = 0.97."],
-      ["Doubles","2","Doubling is a 100% rise: 1 + 1 = 2."]
+      ["Up 30%","1.3","You keep the whole amount (1) and add 30% of it (0.3), which makes 1.3."],
+      ["Down 30%","0.7","You keep the whole amount (1) and take away 30% of it (0.3), which leaves 0.7."],
+      ["Up 3%","1.03","3% is 0.03 as a decimal, so a 3% rise is 1 + 0.03 = 1.03."],
+      ["Down 3%","0.97","3% is 0.03 as a decimal, so a 3% fall is 1 − 0.03 = 0.97."],
+      ["Doubles","2","When something doubles, it rises by 100%, so the multiplier is 1 + 1 = 2."]
     ]},
     {id:"t3u1-l1-x3", after:2, type:"mcq", q:"Kenji’s rent rose 10% last year and another 10% this year. Altogether it rose by…", options:[
-      {t:"21%", ok:true, why:"Correct. 1.10 × 1.10 = 1.21. The second rise is 10% of the already higher rent, so it adds a little more than the first. A rent of 1,000 becomes 1,100, then 1,210."},
-      {t:"20%", why:"Adding 10 + 10 ignores that the second rise is taken on a bigger number. Changes multiply: 1.10 × 1.10 = 1.21."},
-      {t:"11%", why:"That would mean the second rise added only 1% of the original rent. The second rise is 10% of the new, higher rent, so two 10% rises compound to 21%."},
-      {t:"It depends on how high the rent was", why:"Percent changes work the same for any rent. Every rent ends up 1.10 × 1.10 = 1.21 times as high: a 21% rise."}
+      {t:"21%", ok:true, why:"Multiply the two changes: 1.10 × 1.10 = 1.21. The second rise is 10% of a rent that’s already higher, so it adds a little more than the first. A rent of 1,000 becomes 1,100, then 1,210."},
+      {t:"20%", why:"If you add 10 + 10, you miss that the second rise is taken on a bigger number. Multiply the changes instead: 1.10 × 1.10 = 1.21."},
+      {t:"11%", why:"For 11%, the second rise would have to add only 1% of the original rent. It’s 10% of the new, higher rent, so the two rises together make 21%."},
+      {t:"It depends on how high the rent was", why:"Percent changes work the same way for any rent. Whatever Kenji paid at first, the rent is now 1.10 × 1.10 = 1.21 times as high, a 21% rise."}
     ]},
-    {id:"t3u1-l6-x1", after:2, type:"number", q:"After a 15% discount, a lamp costs 68. What was its price before the discount?", answer:80, tol:0.01, unit:"", why:"15% off means × 0.85. To go back, divide: 68 ÷ 0.85 = 80. Check: 15% of 80 is 12, and 80 − 12 = 68.", wrongs:[
-      {v:78.2, tol:0.05, why:"68 × 1.15 adds 15% of the **sale** price. The discount was 15% of the original price, so divide by 0.85 instead."},
-      {v:83, tol:0.01, why:"Adding 15 treats the percent as an amount of money. Divide by the multiplier: 68 ÷ 0.85 = 80."},
-      {v:57.8, tol:0.05, why:"That takes another 15% off. To undo a discount, divide by its multiplier: 68 ÷ 0.85 = 80."}
+    {id:"t3u1-l6-x1", after:2, type:"number", q:"After a 15% discount, a lamp costs 68. What was its price before the discount?", answer:80, tol:0.01, unit:"", why:"Taking 15% off means multiplying by 0.85. To go back, divide: 68 ÷ 0.85 = 80. You can check it: 15% of 80 is 12, and 80 − 12 = 68.", wrongs:[
+      {v:78.2, tol:0.05, why:"You added 15% of the **sale** price (68 × 1.15). The discount was 15% of the original price, so divide by 0.85 instead."},
+      {v:83, tol:0.01, why:"You added 15 as if it were an amount of money, but it’s a percentage. Divide by the multiplier: 68 ÷ 0.85 = 80."},
+      {v:57.8, tol:0.05, why:"You took another 15% off the sale price. To undo a discount, divide by its multiplier: 68 ÷ 0.85 = 80."}
     ]},
-    {id:"t3u1-l6-x2", after:2, type:"number", q:"A walking club had 150 members. Membership rose 20% one year and fell 20% the next. How many members does it have now?", answer:144, tol:0, unit:"members", why:"Multiply the multipliers: 1.20 × 0.80 = 0.96. Then 150 × 0.96 = 144. Step by step: 150 × 1.2 = 180, and 180 × 0.8 = 144.", wrongs:[
+    {id:"t3u1-l6-x2", after:2, type:"number", q:"A walking club had 150 members. Membership rose 20% one year and fell 20% the next. How many members does it have now?", answer:144, tol:0, unit:"members", why:"Combine the two changes first: 1.20 × 0.80 = 0.96. Then 150 × 0.96 = 144. You can also go step by step: 150 × 1.2 = 180, and 180 × 0.8 = 144.", wrongs:[
       {v:150, tol:0, why:"The two changes don’t cancel. The fall is 20% of the **bigger** number (180), so it takes off 36 members, more than the 30 that were added."},
-      {v:6, tol:0, why:"6 is how many members were lost overall (150 − 144). The question asks how many are left: 144."},
-      {v:96, tol:0, why:"96 is the result as a percent of the start (0.96). Multiply it by 150: 144 members."}
+      {v:6, tol:0, why:"You found how many members the club lost overall (150 − 144 = 6). The question asks how many it has now, which is 144."},
+      {v:96, tol:0, why:"You found the result as a percentage of the start (0.96 is 96%). Take 96% of the 150 members to get 144."}
     ]}
    ],
    apply:{intro:"Follow a price through several changes.", tasks:[
@@ -355,22 +355,22 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l1-x4", after:0, type:"number", q:"A region recorded 1,250 cases of an illness in a year and has 500,000 residents. What is its rate **per 100,000** residents?", answer:250, tol:0, unit:"per 100,000", why:"1,250 ÷ 500,000 = 0.0025 cases per person. Multiply by 100,000: 0.0025 × 100,000 = 250 per 100,000.", wrongs:[
-      {v:2.5, tol:0, why:"2.5 is the rate **per 1,000** (0.0025 × 1,000). Multiply by 100,000 instead."},
-      {v:0.0025, tol:0, why:"That’s the rate per **person**. To get a rate per 100,000, multiply by 100,000."},
-      {v:400, tol:0, why:"You divided the population by the cases (500,000 ÷ 1,250 = 400), which means “1 case per 400 people”. That’s a valid way to say it, but the rate per 100,000 is cases ÷ population × 100,000 = 250."}
+    {id:"t3u1-l1-x4", after:0, type:"number", q:"A region recorded 1,250 cases of an illness in a year and has 500,000 residents. What is its rate **per 100,000** residents?", answer:250, tol:0, unit:"per 100,000", why:"Divide the cases by the residents: 1,250 ÷ 500,000 = 0.0025 cases per person. Then multiply by 100,000 to get 250 per 100,000.", wrongs:[
+      {v:2.5, tol:0, why:"You found the rate **per 1,000** residents (0.0025 × 1,000 = 2.5). Multiply by 100,000 instead."},
+      {v:0.0025, tol:0, why:"You found the rate per **person**. Multiply it by 100,000 to get the rate per 100,000."},
+      {v:400, tol:0, why:"You divided the residents by the cases (500,000 ÷ 1,250 = 400), which means “1 case per 400 people”. You can say it that way, but the rate per 100,000 is cases ÷ population × 100,000 = 250."}
     ]},
-    {id:"t3u1-l7-x1", after:2, type:"number", q:"A road guide says the risk of a serious crash on one route is 1 in 500 trips. What is that **per 100,000 trips**?", answer:200, tol:0, unit:"per 100,000", why:"Divide 100,000 by 500: 200 per 100,000 trips. Check: 1 ÷ 500 = 0.002, and 0.002 × 100,000 = 200.", wrongs:[
-      {v:0.2, tol:0, why:"0.2 is the risk as a **percent** (1 ÷ 500 × 100). The question asks per 100,000: 100,000 ÷ 500 = 200."},
-      {v:0.002, tol:0, why:"That is the risk per single trip. Multiply by 100,000: 200."},
-      {v:500, tol:0, why:"500 is the X in “1 in X”, not the rate. Divide 100,000 by it: 200."}
+    {id:"t3u1-l7-x1", after:2, type:"number", q:"A road guide says the risk of a serious crash on one route is 1 in 500 trips. What is that **per 100,000 trips**?", answer:200, tol:0, unit:"per 100,000", why:"Divide 100,000 by 500, and you get 200 per 100,000 trips. You can check it: 1 ÷ 500 = 0.002, and 0.002 × 100,000 = 200.", wrongs:[
+      {v:0.2, tol:0, why:"You found the risk as a **percent** (1 ÷ 500 × 100 = 0.2). The question asks for the risk per 100,000 trips: 100,000 ÷ 500 = 200."},
+      {v:0.002, tol:0, why:"You found the risk for a single trip. Multiply it by 100,000 to get 200."},
+      {v:500, tol:0, why:"500 is the number of trips for one crash (the X in “1 in X”), so it isn’t the rate yet. Divide 100,000 by it to get 200."}
     ]},
-    {id:"t3u1-l1-x6", after:3, type:"number", q:"Two branches of a library ran a reading challenge. Branch A: 30 of 40 children finished (75%). Branch B: 12 of 60 children finished (20%). What percentage of **all** the children finished?", answer:42, tol:0.1, unit:"%", why:"Rebuild the counts: (30 + 12) ÷ (40 + 60) = 42 ÷ 100 = 42%. Branch B is bigger, so it pulls the overall figure toward its 20%.", wrongs:[
-      {v:47.5, tol:0.1, why:"That’s the average of 75% and 20%. Averaging percentages treats the two branches as equal in size, but Branch B has 60 children and Branch A only 40."},
-      {v:95, tol:0.1, why:"You added the two percentages. Percentages from different groups can’t be added; combine the counts instead."}
+    {id:"t3u1-l1-x6", after:3, type:"number", q:"Two branches of a library ran a reading challenge. Branch A: 30 of 40 children finished (75%). Branch B: 12 of 60 children finished (20%). What percentage of **all** the children finished?", answer:42, tol:0.1, unit:"%", why:"Go back to the counts: (30 + 12) ÷ (40 + 60) = 42 ÷ 100 = 42%. Branch B is bigger, so it pulls the overall figure toward its 20%.", wrongs:[
+      {v:47.5, tol:0.1, why:"You took the average of 75% and 20%. This treats the two branches as if they were the same size, but Branch B has 60 children and Branch A only 40."},
+      {v:95, tol:0.1, why:"You added the two percentages. You can’t add percentages from different groups, so combine the numbers of children instead."}
     ]},
     {id:"t3u1-l1-x5", after:3, type:"spot", q:"A local newsletter writes about a youth club. Tap the phrases that could mislead a reader.", ask:"could mislead", parts:[
-      "“",{t:"Membership is up 100%", flag:true, why:"Up from what? The club in fact grew from 4 members to 8. A 100% rise in a tiny group sounds dramatic; give the counts."}," this year, and ",{t:"the attendance rate fell 10%", flag:true, why:"Unclear. The attendance rate is a percentage (say 70% of members came). Does it mean 10 percentage points (to 60%) or 10 percent (to 63%)? Say which."}," ",{t:"as some members moved away", flag:false, why:"This gives a reason, not a number. Nothing here misleads."},". The club’s ",{t:"rate of 2 members per 1,000 young people", flag:false, why:"A rate with a stated denominator is a fair way to compare with other towns."}," is ",{t:"higher than the city’s, which has 900 members", flag:true, why:"This compares a rate with a raw count. To compare fairly, you need the city’s rate per 1,000 young people too."},".”"
+      "“",{t:"Membership is up 100%", flag:true, why:"The reader can’t tell what membership is up from. The club grew from 4 members to 8, and in such a tiny group a 100% rise sounds dramatic. The newsletter should give the counts."}," this year, and ",{t:"the attendance rate fell 10%", flag:true, why:"The attendance rate is already a percentage, so “fell 10%” is unclear. If 70% of members came before, it could mean 10 percentage points (down to 60%) or 10 percent (down to 63%). The newsletter should say which."}," ",{t:"as some members moved away", flag:false, why:"These words give a reason and don’t contain a number, so they don’t mislead anyone about the figures."},". The club’s ",{t:"rate of 2 members per 1,000 young people", flag:false, why:"This rate says clearly what it’s measured against (1,000 young people), so it’s a fair way to compare with other towns."}," is ",{t:"higher than the city’s, which has 900 members", flag:true, why:"The newsletter compares a rate with a raw count here. For a fair comparison, you’d need the city’s rate per 1,000 young people too."},".”"
     ]},
    ],
    apply:{intro:"Use the sheet from Your turn 1.", tasks:[
@@ -477,41 +477,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u1-l2-x1", after:1, type:"mcq", q:"A city’s population rises from 2,000,000 to 2,040,000. A village grows from 500 to 600. Which statement is correct?", options:[
-      {t:"The city grew more in absolute terms, the village in relative terms", ok:true, why:"Right. 2,040,000 − 2,000,000 = 40,000, and 40,000 ÷ 2,000,000 = 2%. The village added 100 people, and 100 ÷ 500 = 20%. Each lens gives a different winner."},
-      {t:"The village grew more in every sense, because 20% is far bigger than 2%", why:"20% is the bigger relative change, but the village added only 100 people against the city’s 40,000. In absolute terms, the city grew far more."},
+      {t:"The city grew more in absolute terms, the village in relative terms", ok:true, why:"The city added 2,040,000 − 2,000,000 = 40,000 people, and 40,000 ÷ 2,000,000 = 2%. The village added 100 people, and 100 ÷ 500 = 20%. So the city grew by more people, and the village grew by a bigger share."},
+      {t:"The village grew more in every sense, because 20% is far bigger than 2%", why:"20% is the bigger relative change, but the village added only 100 people and the city added 40,000. In absolute terms, the city grew far more."},
       {t:"The city grew more in every sense, because 40,000 is bigger than 100", why:"40,000 is the bigger absolute change, but compared with its size the city grew only 2%, while the village grew 20%."},
-      {t:"They can’t be compared, because they are different sizes", why:"They can be compared: that’s exactly what relative change is for. You just need to say which kind of comparison you are making."}
+      {t:"They can’t be compared, because they are different sizes", why:"You can compare places of different sizes, and relative change helps you do it. You just need to say which kind of comparison you’re making."}
     ]},
     {id:"t3u1-l2-x4", after:1, type:"sort", q:"Sort each claim: does it give an absolute or a relative figure?", buckets:["Absolute","Relative"], items:[
-      {t:"“Cuts the risk of flu by 40%”", b:1, why:"A percentage of the starting risk, so it’s relative. Without the starting risk you can’t tell how many people are protected."},
-      {t:"“3 fewer cases for every 1,000 people vaccinated”", b:0, why:"A plain difference in counts per 1,000: absolute."},
-      {t:"“Twice as likely to be late”", b:1, why:"A ratio of two risks (a risk ratio of 2): relative."},
-      {t:"“Prices rose by 12 cents a liter”", b:0, why:"A difference in real units (cents): absolute."},
-      {t:"“Unemployment rose 1.5 percentage points”", b:0, why:"Percentage points are the plain gap between two percentages: absolute."},
-      {t:"“Unemployment rose 30%”", b:1, why:"30% of the starting rate: relative. From 5% to 6.5% is +1.5 points and +30%."}
+      {t:"“Cuts the risk of flu by 40%”", b:1, why:"The 40% is a percentage of the starting risk, so the claim is relative. Without the starting risk, you can’t tell how many people are protected."},
+      {t:"“3 fewer cases for every 1,000 people vaccinated”", b:0, why:"The claim tells you how many fewer cases there are per 1,000 people, so it gives an absolute difference."},
+      {t:"“Twice as likely to be late”", b:1, why:"“Twice as likely” compares two risks by dividing one by the other (a risk ratio of 2), so it’s a relative figure."},
+      {t:"“Prices rose by 12 cents a liter”", b:0, why:"The claim gives the difference in real money, 12 cents, so it’s absolute."},
+      {t:"“Unemployment rose 1.5 percentage points”", b:0, why:"Percentage points measure the plain gap between two percentages, so this figure is absolute."},
+      {t:"“Unemployment rose 30%”", b:1, why:"The 30% is a share of the starting rate, so it’s relative. For example, going from 5% to 6.5% is +1.5 points and also +30%."}
     ]},
-    {id:"t3u1-l2-x2", after:2, type:"number", q:"Suppose that in a trial, 8 in every 1,000 people given a dummy pill had a fracture over three years, against 6 in every 1,000 given a real medicine. What is the **number needed to treat** for three years to prevent one fracture?", answer:500, tol:0, unit:"people", why:"The absolute difference is 8 − 6 = 2 per 1,000. NNT = 1,000 ÷ 2 = 500. Five hundred people take the medicine for three years for one of them to avoid a fracture.", wrongs:[
-      {v:25, tol:0, why:"25 is the relative risk reduction as a percentage (2 ÷ 8 = 25%). The NNT comes from the **absolute** difference: 1,000 ÷ 2."},
-      {v:4, tol:0, why:"That’s 1 ÷ 0.25, using the relative reduction. The NNT uses the absolute difference, 2 in 1,000, so 1,000 ÷ 2 = 500."},
-      {v:2, tol:0, why:"2 is the absolute difference per 1,000 people. NNT is its reciprocal: 1,000 ÷ 2 = 500."}
+    {id:"t3u1-l2-x2", after:2, type:"number", q:"Suppose that in a trial, 8 in every 1,000 people given a dummy pill had a fracture over three years, against 6 in every 1,000 given a real medicine. What is the **number needed to treat** for three years to prevent one fracture?", answer:500, tol:0, unit:"people", why:"The absolute difference is 8 − 6 = 2 per 1,000, so the NNT is 1,000 ÷ 2 = 500. That means 500 people take the medicine for three years for one of them to avoid a fracture.", wrongs:[
+      {v:25, tol:0, why:"You found the relative risk reduction as a percentage (2 ÷ 8 = 25%). For the NNT, you need the **absolute** difference: 1,000 ÷ 2."},
+      {v:4, tol:0, why:"You used the relative reduction (1 ÷ 0.25 = 4). The NNT uses the absolute difference, which is 2 in 1,000, so 1,000 ÷ 2 = 500."},
+      {v:2, tol:0, why:"You found the absolute difference, 2 per 1,000 people. The NNT is its reciprocal: 1,000 ÷ 2 = 500."}
     ]},
     {id:"t3u1-l2-x3", after:2, type:"match", q:"Using the same trial (8 in 1,000 untreated, 6 in 1,000 treated), match each measure to its value.", pairs:[
-      ["Absolute risk difference","0.2 percentage points","2 in 1,000 is 0.2% of people: 0.8% − 0.6% = 0.2 percentage points."],
-      ["Risk ratio","0.75","6 ÷ 8 = 0.75: the treated group’s risk is three-quarters of the untreated group’s."],
-      ["Relative risk reduction","25%","2 ÷ 8 = 0.25, or 1 − 0.75. The risk fell by a quarter of its starting size."],
-      ["Number needed to treat","500","1,000 ÷ 2 = 500 people treated for one fracture prevented."]
+      ["Absolute risk difference","0.2 percentage points","The risk is 0.8% without treatment and 0.6% with it. The difference is 0.2 percentage points, or 2 in 1,000 people."],
+      ["Risk ratio","0.75","Divide the treated risk by the untreated risk: 6 ÷ 8 = 0.75. The treated group’s risk is three-quarters of the untreated group’s."],
+      ["Relative risk reduction","25%","The risk fell by 2 from a starting risk of 8, and 2 ÷ 8 = 0.25. You can also work out 1 − 0.75. Either way, it fell by a quarter."],
+      ["Number needed to treat","500","There are 2 fewer fractures per 1,000 people, so 1,000 ÷ 2 = 500 people are treated for each fracture prevented."]
     ]},
     {id:"t3u1-l2-x5", after:5, type:"mcq", q:"A study reports that a habit makes a condition “three times as likely”. Without the habit, 2 in 10,000 people develop the condition each year. Which description is accurate?", options:[
-      {t:"With the habit, 6 in 10,000 a year: 4 more cases per 10,000, a 200% increase", ok:true, why:"Correct. A risk ratio of 3 triples 2 to 6. The absolute increase is 6 − 2 = 4 per 10,000, and as a relative change (6 − 2) ÷ 2 = 200%."},
-      {t:"With the habit, 6 in 10,000 a year: a 300% increase", why:"“Three times as likely” is 3 times the risk, which is 200% *more*. A 300% increase would mean four times the risk (2 to 8)."},
-      {t:"With the habit, 3 in 10,000 a year", why:"That adds one rather than multiplying by three. Three times 2 in 10,000 is 6 in 10,000."},
-      {t:"Three in every ten people with the habit get the condition", why:"“Three times as likely” multiplies the existing risk (2 in 10,000). It doesn’t turn into 3 in 10."}
+      {t:"With the habit, 6 in 10,000 a year: 4 more cases per 10,000, a 200% increase", ok:true, why:"A risk ratio of 3 turns 2 cases into 6. The absolute increase is 6 − 2 = 4 per 10,000, and the relative increase is (6 − 2) ÷ 2 = 200%."},
+      {t:"With the habit, 6 in 10,000 a year: a 300% increase", why:"“Three times as likely” means 3 times the risk, which is 200% *more*. With a 300% increase, the risk would be four times as high (from 2 to 8)."},
+      {t:"With the habit, 3 in 10,000 a year", why:"You added one, but “three times” means you multiply by three. Three times 2 in 10,000 is 6 in 10,000."},
+      {t:"Three in every ten people with the habit get the condition", why:"“Three times as likely” multiplies the risk that was already there, 2 in 10,000. That risk is tiny, so it doesn’t turn into 3 in 10."}
     ]},
     {id:"t3u1-l2-x6", after:5, type:"mcq", q:"An ad for a supplement says: “Reduces the risk of a cold by 50%! Side effects in only 2% of users.” What is the main problem with comparing these two figures?", options:[
-      {t:"The benefit is relative but the harm is absolute", ok:true, why:"Right. They can’t be compared until both are in the same form. Say 4 in 100 people would get a cold in the period, and the supplement makes it 2 in 100. The benefit is 2 in 100, the same as the 2 in 100 who get side effects. Put both as natural frequencies before you weigh them."},
-      {t:"There is no problem: 50% is much bigger than 2%", why:"That compares a relative change with an absolute risk. The 50% might mean only a small number of colds prevented."},
-      {t:"The side-effect figure must be wrong, because side effects can’t be a percentage", why:"Side effects can be described as a percentage of users. The problem is the mismatch in framing, not the use of percentages."},
-      {t:"The cold figure should be given in percentage points instead of percent", why:"Points would help only if we knew the starting risk. The core problem is that one figure is relative and the other absolute."}
+      {t:"The benefit is relative but the harm is absolute", ok:true, why:"You can’t compare the two figures until they’re in the same form. Say 4 in 100 people would get a cold, and the supplement makes it 2 in 100. Then 2 in 100 people benefit, and 2 in 100 get side effects. Put both as natural frequencies like these before you weigh them."},
+      {t:"There is no problem: 50% is much bigger than 2%", why:"The 50% is a relative change and the 2% is an absolute risk, so you can’t compare them directly. The 50% might mean only a small number of colds prevented."},
+      {t:"The side-effect figure must be wrong, because side effects can’t be a percentage", why:"You can describe side effects as a percentage of users. The problem is that the two figures are framed in different ways."},
+      {t:"The cold figure should be given in percentage points instead of percent", why:"Percentage points would help only if we knew the starting risk. The main problem is that one figure is relative and the other is absolute."}
     ]},
     {id:"t3u1-l2-x7", after:5, type:"explain", q:"A medicine cuts the risk of a heart attack over five years by 25% (a relative reduction). Without it, 8 in 1,000 people in one group would have a heart attack, and 80 in 1,000 in another. Explain why the medicine matters far more to the second group.", hint:"Turn the 25% into people per 1,000 for each group.", model:"A 25% cut is a relative figure, so how many heart attacks it prevents depends on the starting risk. In the first group it prevents 25% of 8 = **2 per 1,000**, so about 500 people must take it for one to benefit. In the second it prevents 25% of 80 = **20 per 1,000**, a number needed to treat of 50. The relative effect is the same, but the absolute benefit is ten times larger for the higher-risk group.", points:["Says 25% is a relative change that depends on the starting risk", "Works out the absolute benefit for each group (2 and 20 per 1,000)", "Uses the number needed to treat (500 and 50) or a similar absolute comparison", "Concludes the absolute benefit is ten times larger for the higher-risk group"]},
    ],
@@ -594,29 +594,29 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l3-x8", after:1, type:"number", q:"Eight bus journeys took 22, 18, 25, 40, 19, 21, 23 and 20 minutes. What is the **median** journey time?", answer:21.5, tol:0.01, unit:"minutes", hint2:"Sort the times first. With eight values, the median is halfway between the 4th and the 5th.", why:"Sorted: 18, 19, 20, 21, 22, 23, 25, 40. With eight values the two middle ones are the 4th and 5th: 21 and 22. The median is (21 + 22) ÷ 2 = 21.5 minutes.", wrongs:[
-      {v:23.5, tol:0.01, why:"23.5 is the **mean** (188 ÷ 8). The median is the middle of the sorted list: (21 + 22) ÷ 2 = 21.5."},
-      {v:29.5, tol:0.01, why:"You took the middle of the list without sorting it (40 and 19). Sort first: 18, 19, 20, 21, 22, 23, 25, 40."},
-      {v:22, tol:0.01, why:"22 is only the 5th value. With an even count, the median is halfway between the two middle values: (21 + 22) ÷ 2."}
+    {id:"t3u1-l3-x8", after:1, type:"number", q:"Eight bus journeys took 22, 18, 25, 40, 19, 21, 23 and 20 minutes. What is the **median** journey time?", answer:21.5, tol:0.01, unit:"minutes", hint2:"Sort the times first. With eight values, the median is halfway between the 4th and the 5th.", why:"Sort the times first: 18, 19, 20, 21, 22, 23, 25, 40. With eight values, the 4th and 5th are in the middle: 21 and 22. The median is (21 + 22) ÷ 2 = 21.5 minutes.", wrongs:[
+      {v:23.5, tol:0.01, why:"You found the **mean** (188 ÷ 8 = 23.5). The median is the middle of the sorted list: (21 + 22) ÷ 2 = 21.5."},
+      {v:29.5, tol:0.01, why:"You took the middle of the list before sorting it (40 and 19). Sort it first: 18, 19, 20, 21, 22, 23, 25, 40."},
+      {v:22, tol:0.01, why:"You chose the 5th value, but eight values have two in the middle. The median is halfway between them: (21 + 22) ÷ 2."}
     ]},
     {id:"t3u1-l3-x1", after:1, type:"mcq", q:"The asking prices of nine homes on a street (in thousands) are 150, 160, 170, 175, 180, 190, 200, 210 and 1,500. A real estate agent’s flyer says “average price on this street: 326 thousand”. What is the best response?", options:[
-      {t:"It’s the mean, pulled up by one mansion; the median is 180 thousand", ok:true, why:"Right. The mean is 2,935 ÷ 9 ≈ 326, but eight of the nine homes cost 210 thousand or less. The middle value of the sorted list is 180, which describes a typical home here much better."},
-      {t:"The flyer must have made an arithmetic error", why:"The arithmetic is correct: the nine prices add up to 2,935, and 2,935 ÷ 9 ≈ 326. The issue is the choice of average, not the sum."},
-      {t:"Use the mode instead, because it is always the fairest average", why:"Here every price is different, so there is no single mode. The median is the useful summary for typical prices."},
-      {t:"Remove the 1,500 price, because a price that high must be a typing mistake", why:"A very high value isn’t automatically an error; mansions exist. Keep it and choose a summary that isn’t dragged by it, or report both."}
+      {t:"It’s the mean, pulled up by one mansion; the median is 180 thousand", ok:true, why:"The mean is 2,935 ÷ 9 ≈ 326, but eight of the nine homes cost 210 thousand or less. The middle value of the sorted list is 180, which describes a typical home here much better."},
+      {t:"The flyer must have made an arithmetic error", why:"The agent’s arithmetic is correct: the nine prices add up to 2,935, and 2,935 ÷ 9 ≈ 326. The problem is the kind of average the agent chose."},
+      {t:"Use the mode instead, because it is always the fairest average", why:"Every price here is different, so there’s no single mode. The median is the useful summary for typical prices."},
+      {t:"Remove the 1,500 price, because a price that high must be a typing mistake", why:"A very high value isn’t always an error, because mansions do exist. Keep it, and choose a summary that it doesn’t pull up, or report both."}
     ]},
     {id:"t3u1-l3-x6", after:1, type:"sort", q:"Sort each data set: is its mean likely to be well above its median (skewed to the right), or close to its median (roughly symmetric)?", buckets:["Mean well above median","Mean close to median"], items:[
-      {t:"Annual incomes of everyone in a country", b:0, why:"A small number of very high incomes stretch the right-hand tail, pulling the mean above the median."},
-      {t:"Heights of adult women in one country", b:1, why:"Heights cluster around the middle with roughly equal tails on both sides, so mean and median are close."},
-      {t:"Number of followers of social media accounts", b:0, why:"Most accounts have few followers; a handful have millions. Extreme right skew."},
-      {t:"Times to wait for a doctor’s appointment", b:0, why:"Waiting times can’t go below zero but can be very long, so a long right tail pulls the mean up."},
-      {t:"Scores on a well-designed test where most people score in the middle", b:1, why:"If scores spread fairly evenly either side of the middle, mean and median nearly coincide."}
+      {t:"Annual incomes of everyone in a country", b:0, why:"A small number of people have very high incomes. They stretch the tail on the right and pull the mean above the median."},
+      {t:"Heights of adult women in one country", b:1, why:"Most heights are near the middle, and the tails on both sides are about equal, so the mean and the median are close."},
+      {t:"Number of followers of social media accounts", b:0, why:"Most accounts have few followers, but a handful have millions. Those few pull the mean far above the median, which is an extreme right skew."},
+      {t:"Times to wait for a doctor’s appointment", b:0, why:"A wait can’t be shorter than zero, but it can be very long. The long tail on the right pulls the mean up."},
+      {t:"Scores on a well-designed test where most people score in the middle", b:1, why:"When scores spread fairly evenly on both sides of the middle, the mean and the median are almost the same."}
     ]},
     {id:"t3u1-l3-x3", after:3, type:"match", q:"Match each question to the summary that answers it best.", pairs:[
-      ["What does a typical home in this town cost?","The median price","House prices are skewed by a few expensive homes; the median shows the middle of the market."],
-      ["How much water will the whole village use?","The mean use per household","Mean × number of households = total, which is what the supply must meet."],
-      ["Which shoe size should a store stock most of?","The mode","The most common size is the one most customers need."],
-      ["Do the students’ scores vary a lot?","The range (highest minus lowest)","The range describes spread, which no average shows."]
+      ["What does a typical home in this town cost?","The median price","A few expensive homes skew house prices, so the median is better at showing the middle of the market."],
+      ["How much water will the whole village use?","The mean use per household","If you multiply the mean by the number of households, you get the total, and the supply has to meet that total."],
+      ["Which shoe size should a store stock most of?","The mode","The mode is the most common size, so it’s the one that most customers need."],
+      ["Do the students’ scores vary a lot?","The range (highest minus lowest)","The range tells you how spread out the scores are, and an average can’t show you that."]
     ]},
     {id:"t3u1-l3-x7", after:3, type:"explain", q:"A town council reports that the average (mean) household income in its town is 52,000, but most households a resident knows earn well below that. Explain how both can be true, and which figure you would ask for.", prompt:"Incomes are…", model:"Incomes are skewed: most households earn modest amounts and a few earn very large ones. Those few big values drag the mean upwards, while the median, the income of the middle household, barely moves. So the mean can be above what most households earn, and most can earn “less than the average” without any contradiction. For a question about a typical household, I’d ask for the median, and ideally for both figures and the spread.", points:["Says income data are skewed (a long tail of high values)", "Explains that a few large values pull the mean up", "Says the median is the middle value and barely moves", "Recommends the median for a “typical household” question"]},
    ],
@@ -694,26 +694,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l3-x2", after:0, type:"number", q:"A school has two classes. Class A has 25 students with a mean score of 72. Class B has 15 students with a mean score of 80. What is the mean score of **all 40 students**?", answer:75, tol:0.01, unit:"points", why:"Weight by size: (25 × 72 + 15 × 80) ÷ 40 = (1,800 + 1,200) ÷ 40 = 3,000 ÷ 40 = 75.", wrongs:[
-      {v:76, tol:0.01, why:"76 is the simple average of 72 and 80. It treats both classes as equal in size, but Class A has 25 students and Class B only 15."},
-      {v:152, tol:0.01, why:"You added the two means. Means from groups can’t be added; multiply each by its group size, add, and divide by the total number of students."}
+    {id:"t3u1-l3-x2", after:0, type:"number", q:"A school has two classes. Class A has 25 students with a mean score of 72. Class B has 15 students with a mean score of 80. What is the mean score of **all 40 students**?", answer:75, tol:0.01, unit:"points", why:"Give each class its real weight: (25 × 72 + 15 × 80) ÷ 40 = (1,800 + 1,200) ÷ 40 = 3,000 ÷ 40 = 75.", wrongs:[
+      {v:76, tol:0.01, why:"You took the simple average of 72 and 80. This treats both classes as equal in size, but Class A has 25 students and Class B only 15."},
+      {v:152, tol:0.01, why:"You added the two means, but means from different groups can’t be added. Multiply each one by its class size, add the results, and divide by the total number of students."}
     ]},
     {id:"t3u1-l8-x1", after:2, type:"number", q:"A school has two exam rooms. In Room 1, 27 of 30 students passed. In Room 2, 33 of 60 passed. What percentage of **all** the students passed? (Round to one decimal place.)", answer:66.7, tol:0.1, unit:"%", why:"Add the counts: (27 + 33) ÷ (30 + 60) = 60 ÷ 90 = 0.667, so about 66.7%. Room 2 is twice as big, so it pulls the overall figure toward its 55%.", wrongs:[
-      {v:72.5, tol:0.1, why:"72.5% is the average of 90% and 55%. That treats the rooms as the same size, but Room 2 has twice as many students. Add the counts instead."},
-      {v:145, tol:0.1, why:"You added the two percentages. Percentages from different groups can’t be added; add the counts and divide."},
-      {v:60, tol:0.1, why:"60 is the number of students who passed. Divide it by all 90 students: 66.7%."}
+      {v:72.5, tol:0.1, why:"You took the average of 90% and 55%. This treats the rooms as the same size, but Room 2 has twice as many students. Add the counts instead."},
+      {v:145, tol:0.1, why:"You added the two percentages, but percentages from different groups can’t be added. Add the counts, then divide."},
+      {v:60, tol:0.1, why:"You found the number of students who passed, 60. Divide it by all 90 students to get 66.7%."}
     ]},
     {id:"t3u1-l3-x4", after:2, type:"mcq", q:"Imagine a study in which Hospital X has a lower survival rate than Hospital Y overall. But Hospital X has a higher survival rate for patients admitted in a mild condition, and also for patients admitted in a severe condition. What is the most likely explanation?", options:[
-      {t:"Hospital X treats a much larger share of severe patients", ok:true, why:"Severe patients are less likely to survive anywhere. That is Simpson’s paradox. Severity affects both which hospital patients go to and their chances, so the combined rate mostly reflects the mix of patients. Within each severity group, X does better."},
-      {t:"The figures must contain an error, because this is mathematically impossible", why:"It is entirely possible, as the kidney stone study shows. It can happen whenever the two hospitals treat very different mixes of patients, and the mix also affects survival."},
-      {t:"Hospital Y is better, because the overall figure is the one that counts", why:"The overall figure mixes in a difference in patients. For someone with a given condition, the within-group comparison shows X doing better."},
-      {t:"The two hospitals must have exactly the same quality of care", why:"The within-group rates differ, with X higher in both. Nothing here suggests equal quality."}
+      {t:"Hospital X treats a much larger share of severe patients", ok:true, why:"Severe patients are less likely to survive in any hospital. Severity affects both which hospital patients go to and their chances, so the combined rate mostly reflects the mix of patients. Within each group, X does better. This is Simpson’s paradox."},
+      {t:"The figures must contain an error, because this is mathematically impossible", why:"This really can happen, as the kidney stone study shows. It’s possible whenever two hospitals treat very different mixes of patients and the mix also affects survival."},
+      {t:"Hospital Y is better, because the overall figure is the one that counts", why:"The two hospitals treat different kinds of patients, and the overall figure mixes that in. If you compare patients with the same condition, X does better."},
+      {t:"The two hospitals must have exactly the same quality of care", why:"The survival rates within each group are different, and X’s are higher in both. The figures don’t suggest equal care."}
     ]},
     {id:"t3u1-l3-x5", after:4, type:"mcq", q:"A report says “average earnings at the company rose 8% this year” in a year when the company laid off many of its lowest-paid workers. What should you ask first?", options:[
-      {t:"Did people’s pay rise, or did the average rise because lower-paid workers left?", ok:true, why:"Right. Removing lower values from a group raises its mean even if nobody’s pay changes: a composition effect. Ask for the change in pay for people who stayed."},
-      {t:"Was the 8% calculated with the correct formula?", why:"The arithmetic may be perfect. The issue is that the group itself changed, so the average compares different sets of people."},
-      {t:"Is the median also up 8%?", why:"A good second question, but not the first: the median can rise for the same reason, when lower-paid workers leave. First ask whether the pay of the people who stayed changed."},
-      {t:"Nothing: an 8% rise in average earnings is clearly good news for staff", why:"Not necessarily. If the rise comes from lower-paid staff leaving, the people still there may have had no rise at all, and the people who left lost their jobs."}
+      {t:"Did people’s pay rise, or did the average rise because lower-paid workers left?", ok:true, why:"When the lowest-paid people leave, the average goes up even if nobody’s pay changes. This is called a composition effect. Ask how much pay changed for the people who stayed."},
+      {t:"Was the 8% calculated with the correct formula?", why:"The arithmetic may be fine. The problem is that the group itself changed, so the two averages describe different sets of people."},
+      {t:"Is the median also up 8%?", why:"This is a good second question. The median can rise for the same reason, when lower-paid workers leave, so first ask whether the pay of the people who stayed changed."},
+      {t:"Nothing: an 8% rise in average earnings is clearly good news for staff", why:"If the rise comes from lower-paid staff leaving, the people still there may have had no raise at all, and the people who left lost their jobs."}
     ]},
    ],
    apply:{intro:"Combine groups correctly with your own numbers.", tasks:[
@@ -788,23 +788,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u1-l4-x2", after:1, type:"sort", q:"For the smoke alarm, “positive” means the alarm sounds. For the spam filter, “positive” means the filter puts an email in the spam folder. Sort each event into the right outcome.", buckets:["True positive","False positive","False negative","True negative"], items:[
-      {t:"A pan of oil catches fire on the stove, and the alarm sounds", b:0, why:"There really is a fire and the alarm sounded: a true positive."},
-      {t:"The alarm sounds because steam from a shower drifted under it", b:1, why:"No smoke, but the alarm went off: a false alarm, which is a false positive."},
-      {t:"A fire starts in the room and the alarm stays silent because its battery is dead", b:2, why:"There was smoke but the alarm missed it: a false negative, the dangerous kind of error here."},
-      {t:"A quiet night, no smoke, no alarm", b:3, why:"Nothing happened and the alarm correctly stayed silent: a true negative."},
-      {t:"A spam filter puts a real message from your doctor into the spam folder", b:1, why:"The filter said “spam” (a positive) about a real email: a false positive."},
-      {t:"A spam filter lets a scam email into your inbox", b:2, why:"It was spam, but the filter said “not spam” (a negative): a false negative."}
+      {t:"A pan of oil catches fire on the stove, and the alarm sounds", b:0, why:"There really is a fire and the alarm sounded, so this is a true positive."},
+      {t:"The alarm sounds because steam from a shower drifted under it", b:1, why:"There was no smoke, but the alarm went off anyway. A false alarm like this is a false positive."},
+      {t:"A fire starts in the room and the alarm stays silent because its battery is dead", b:2, why:"There was smoke, but the alarm missed it, so this is a false negative. With a smoke alarm, that’s the dangerous kind of error."},
+      {t:"A quiet night, no smoke, no alarm", b:3, why:"There was no smoke, and the alarm correctly stayed silent, so this is a true negative."},
+      {t:"A spam filter puts a real message from your doctor into the spam folder", b:1, why:"The filter said “spam” (a positive) about a real email, so this is a false positive."},
+      {t:"A spam filter lets a scam email into your inbox", b:2, why:"The email was spam, but the filter said “not spam” (a negative), so this is a false negative."}
     ]},
-    {id:"t3u1-l4-x3", after:3, type:"number", q:"A screening test is used on 1,000 people. 2% have the condition. The test catches 95% of people who have it and wrongly flags 10% of people who don’t. **How many people test positive in total?**", answer:117, tol:0, unit:"people", why:"Have it: 2% of 1,000 = 20; 95% of 20 = 19 true positives. Don’t have it: 980; 10% of 980 = 98 false positives. Total positives: 19 + 98 = 117.", wrongs:[
-      {v:19, tol:0, why:"19 is the true positives only. Add the false positives: 10% of the 980 people without the condition, which is 98."},
-      {v:98, tol:0, why:"98 is the false positives only. Add the 19 true positives (95% of the 20 who have it)."},
-      {v:119, tol:0, why:"You took 10% of all 1,000 (100) instead of 10% of the 980 who don’t have it. False positives can only come from people without the condition: 98, plus 19 true positives = 117."},
-      {v:118, tol:0, why:"You counted all 20 people with the condition as positives. The test catches 95% of them, so 19 test positive: 19 + 98 = 117."}
+    {id:"t3u1-l4-x3", after:3, type:"number", q:"A screening test is used on 1,000 people. 2% have the condition. The test catches 95% of people who have it and wrongly flags 10% of people who don’t. **How many people test positive in total?**", answer:117, tol:0, unit:"people", why:"2% of 1,000 people have the condition, so 20 people. 95% of 20 = 19 true positives. The other 980 don’t have it, and 10% of 980 = 98 false positives. Together, 19 + 98 = 117 people test positive.", wrongs:[
+      {v:19, tol:0, why:"You counted only the true positives. Add the false positives too: 10% of the 980 people without the condition, which is 98."},
+      {v:98, tol:0, why:"You counted only the false positives. Add the 19 true positives too (95% of the 20 people who have the condition)."},
+      {v:119, tol:0, why:"You took 10% of all 1,000 people (100), but only the 980 without the condition can be false positives. 10% of 980 is 98, and with the 19 true positives that makes 117."},
+      {v:118, tol:0, why:"You counted all 20 people with the condition as positives. The test catches 95% of them, so 19 test positive, and 19 + 98 = 117."}
     ]},
-    {id:"t3u1-l4-x4", after:3, type:"number", q:"Same test and group as before (19 true positives, 98 false positives). If someone in this group tests positive, what is the chance they have the condition? Give a percentage to one decimal place.", answer:16.2, tol:0.15, unit:"%", hint2:"Divide the true positives by all positives.", why:"19 ÷ 117 ≈ 0.162, so about 16.2%. Roughly 1 positive in 6 is a real case: the false positives from the large healthy group outnumber the true positives five to one.", wrongs:[
-      {v:95, tol:0.5, why:"95% is the sensitivity: the chance of a positive **given** the condition. The question asks the reverse: the chance of the condition **given** a positive, 19 ÷ 117."},
-      {v:19.4, tol:0.15, why:"You divided 19 by 98 (the false positives). Divide by all positives: 19 + 98 = 117."},
-      {v:90, tol:0.5, why:"90% is the specificity (the share of healthy people correctly cleared). It doesn’t tell you what a positive means without the base rate."}
+    {id:"t3u1-l4-x4", after:3, type:"number", q:"Same test and group as before (19 true positives, 98 false positives). If someone in this group tests positive, what is the chance they have the condition? Give a percentage to one decimal place.", answer:16.2, tol:0.15, unit:"%", hint2:"Divide the true positives by all positives.", why:"Divide the true positives by all positives: 19 ÷ 117 ≈ 0.162, or about 16.2%. Only about 1 positive in 6 is a real case, because the large healthy group produces about five times as many false positives as there are true ones.", wrongs:[
+      {v:95, tol:0.5, why:"95% is the sensitivity, the chance of a positive test **given** the condition. The question asks the reverse, the chance of the condition **given** a positive test: 19 ÷ 117."},
+      {v:19.4, tol:0.15, why:"You divided 19 by the 98 false positives. Divide it by all the positives instead: 19 + 98 = 117."},
+      {v:90, tol:0.5, why:"90% is the specificity, the share of healthy people the test correctly clears. Without the base rate, it can’t tell you what a positive result means."}
     ]},
     {id:"t3u1-l4-x7", after:3, type:"explain", q:"A screening test catches 90% of people with a condition and gives a false alarm to 5% of people without it. The condition affects 1 in 200 people with no symptoms. Explain to a friend why a positive result for such a person is still probably a false alarm.", hint:"Imagine 20,000 people and count both kinds of positive result.", model:"Picture 20,000 people. Only 1 in 200, so **100**, have the condition, and the test catches 90 of them. But 19,900 don’t have it, and 5% of them, **995** people, get a false alarm. That makes 1,085 positives, of whom only 90 really have it: about **8%**. The test is good, but healthy people far outnumber sick ones, so false alarms swamp the true cases. That’s why a positive screen is followed by a more accurate test.", points:["Starts from a round number of people and applies the base rate", "Counts the true positives (90) and the false positives (995)", "Works out that only about 8% of positives have the condition", "Explains that the low base rate is why false alarms dominate"]},
    ],
@@ -882,27 +882,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u1-l4-x1", after:1, type:"mcq", q:"Imagine a news story that says: “70% of people in the hospital with the illness were unvaccinated.” Which conclusion follows from this figure alone?", options:[
-      {t:"None yet: you also need the share of everyone who is unvaccinated", ok:true, why:"Right. The 70% is “unvaccinated, given in the hospital”. To judge the vaccine, compare the chance of a hospital stay in each group. Picture 100 patients from a town of 1,000. If only 10% of the town (100 people) were unvaccinated, they supply 70 patients and the other 900 supply 30: the unvaccinated were far more at risk. If 90% of the town (900 people) were unvaccinated, they supply 70 patients and the 100 vaccinated people supply 30: then the vaccinated were more at risk. The base rate decides."},
-      {t:"An unvaccinated person has a 70% chance of going to the hospital with the illness", why:"That swaps the conditional probability. 70% describes people who are already in the hospital. It is not the chance that an unvaccinated person ends up there, which is far smaller."},
-      {t:"The vaccine prevents 70% of hospital stays", why:"A share of patients isn’t an effectiveness figure. You would need hospital rates in both vaccinated and unvaccinated groups."},
-      {t:"Vaccinated people make up 30% of the population", why:"The 30% describes patients, not the population. The population share could be quite different."}
+      {t:"None yet: you also need the share of everyone who is unvaccinated", ok:true, why:"The 70% tells you how many hospital patients were unvaccinated. To judge the vaccine, compare the chance of a hospital stay in each group. Picture 100 patients from a town of 1,000. If only 100 people in town (10%) were unvaccinated, 70 of them are in the hospital, but only 30 of the other 900, so the unvaccinated were far more at risk. If 900 people (90%) were unvaccinated, it’s 70 of those 900 and 30 of the 100 vaccinated people, so the vaccinated were more at risk. You can’t tell without the base rate."},
+      {t:"An unvaccinated person has a 70% chance of going to the hospital with the illness", why:"This turns the figure around. The 70% describes people who are already in the hospital. The chance that an unvaccinated person ends up there is a different number, and it’s far smaller."},
+      {t:"The vaccine prevents 70% of hospital stays", why:"The 70% is a share of patients, and it doesn’t tell you how well the vaccine works. For that, you’d need the hospital rates for both vaccinated and unvaccinated people."},
+      {t:"Vaccinated people make up 30% of the population", why:"The other 30% are patients, so the figure doesn’t describe the whole population. The share of vaccinated people there could be quite different."}
     ]},
-    {id:"t3u1-l10-x1", after:1, type:"number", q:"A store’s security gate wrongly beeps for 0.5% of shoppers who have paid. In one week, 3,000 shoppers who have paid walk through it. About how many false alarms should the store expect?", answer:15, tol:0, unit:"false alarms", why:"0.5% as a decimal is 0.005. 3,000 × 0.005 = 15. A small rate times many people still gives real false alarms.", wrongs:[
-      {v:150, tol:0, why:"150 would be 5% of 3,000. 0.5% is ten times smaller: 3,000 × 0.005 = 15."},
-      {v:1.5, tol:0, why:"1.5 would be 0.05%. 0.5% of 3,000 is 3,000 × 0.005 = 15."},
-      {v:0, tol:0, why:"0.5% is small but not zero. Across 3,000 shoppers it adds up to about 15 false alarms."}
+    {id:"t3u1-l10-x1", after:1, type:"number", q:"A store’s security gate wrongly beeps for 0.5% of shoppers who have paid. In one week, 3,000 shoppers who have paid walk through it. About how many false alarms should the store expect?", answer:15, tol:0, unit:"false alarms", why:"0.5% as a decimal is 0.005, and 3,000 × 0.005 = 15. Even a small rate gives a fair number of false alarms when so many people walk through.", wrongs:[
+      {v:150, tol:0, why:"You found 5% of 3,000. 0.5% is ten times smaller: 3,000 × 0.005 = 15."},
+      {v:1.5, tol:0, why:"You found 0.05% of 3,000. 0.5% is ten times bigger: 3,000 × 0.005 = 15."},
+      {v:0, tol:0, why:"0.5% is small, but it isn’t zero. With 3,000 shoppers, it adds up to about 15 false alarms."}
     ]},
     {id:"t3u1-l4-x5", after:3, type:"mcq", q:"Fatima’s bank texts her about a “suspicious payment”. The bank’s system flags about 2% of genuine payments, and fraud is rare. What is the most sensible reading of the alert?", options:[
-      {t:"It could well be a false alarm; check the payment through the bank’s app or official number, then confirm or report it", ok:true, why:"Right. When fraud is rare, most alerts are false positives, but some are real, so she should check it. She should use the bank’s app or the number on her card, not a link or number in the message. This also protects her from scam texts that pretend to be the bank."},
-      {t:"It is almost certainly fraud, because the system is very accurate", why:"Accurate at what? With rare fraud, even a 2% false alarm rate on genuine payments produces many more false alerts than real ones."},
-      {t:"It can be ignored, because most alerts are false alarms", why:"Most may be false, but a real fraud is costly. The alert is a reason to check, not to panic or ignore."},
-      {t:"She should reply to the text with her card details so the bank can check", why:"Never send card details by text. Contact the bank through a route you already trust."}
+      {t:"It could well be a false alarm; check the payment through the bank’s app or official number, then confirm or report it", ok:true, why:"When fraud is rare, most alerts are false positives, but some are real, so Fatima should check. She should use the bank’s app or the number on her card, and not a link or number in the message. This also protects her from scam texts that pretend to be the bank."},
+      {t:"It is almost certainly fraud, because the system is very accurate", why:"“Very accurate” doesn’t tell you enough. Fraud is rare, so even a 2% false alarm rate on genuine payments produces many more false alerts than real ones."},
+      {t:"It can be ignored, because most alerts are false alarms", why:"Most alerts may be false, but a real fraud can cost Fatima a lot. She doesn’t need to panic, but she should check."},
+      {t:"She should reply to the text with her card details so the bank can check", why:"Fatima should never send card details by text. She can contact the bank in a way she already trusts."}
     ]},
     {id:"t3u1-l4-x6", after:3, type:"mcq", q:"An expert tells a jury: “The chance that an innocent person would match this sample is 1 in 50,000.” A juror concludes: “So there’s only a 1 in 50,000 chance the defendant is innocent.” What is wrong with the juror’s reasoning?", options:[
-      {t:"It swaps “match given innocent” for “innocent given match”", ok:true, why:"Right: the prosecutor’s fallacy. In a large population, several innocent people would match too. In a city of 1,000,000 possible suspects, about 20 innocent people would match by chance. The match alone puts the defendant in a group of about 21, not near certainty."},
-      {t:"Nothing: the two statements mean the same thing", why:"They have different denominators. One is about innocent people; the other is about people who match."},
-      {t:"The chance should be 1 in 25,000, because there are two possibilities", why:"Two possible outcomes don’t make them equally likely. The real issue is swapping the conditional probability."},
-      {t:"Forensic matches are never meaningful evidence", why:"They can be strong evidence, especially combined with other evidence. The problem is how the number is read."}
+      {t:"It swaps “match given innocent” for “innocent given match”", ok:true, why:"The juror makes a mistake called the prosecutor’s fallacy. In a city of 1,000,000 possible suspects, about 20 innocent people would match by chance. So the match alone only puts the defendant in a group of about 21 people, which is far from certain guilt."},
+      {t:"Nothing: the two statements mean the same thing", why:"The two statements have different denominators. One is about innocent people, and the other is about people who match."},
+      {t:"The chance should be 1 in 25,000, because there are two possibilities", why:"Two possible outcomes aren’t always equally likely. The juror’s real mistake is swapping the conditional probability."},
+      {t:"Forensic matches are never meaningful evidence", why:"Forensic matches can be strong evidence, especially together with other evidence. The problem here is how the juror reads the number."}
     ]},
    ],
    apply:{intro:"Use the counting method on situations from your own life.", tasks:[
@@ -975,25 +975,25 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l5-x1", after:1, type:"number", q:"A government plans to spend 1.2 trillion over ten years. The country has 60 million people. How much is that **per person, over the ten years**?", answer:20000, tol:0, unit:"per person", why:"1.2 trillion = 1,200,000,000,000. Divide by 60,000,000: 1,200,000,000,000 ÷ 60,000,000 = 20,000 per person over ten years, which is 2,000 per person per year.", wrongs:[
-      {v:2000, tol:0, why:"2,000 is per person **per year**. The question asks for the whole ten years: 20,000."},
-      {v:20, tol:0, why:"That would be 1.2 **billion** ÷ 60 million. A trillion is a thousand billion, so the answer is 1,000 times larger: 20,000."},
-      {v:20000000, tol:0, why:"That would need 1.2 quadrillion, a thousand times more. Check the zeros: 1,200,000,000,000 ÷ 60,000,000 = 20,000. A quick way: cross out 7 zeros from each number, which leaves 120,000 ÷ 6 = 20,000."}
+    {id:"t3u1-l5-x1", after:1, type:"number", q:"A government plans to spend 1.2 trillion over ten years. The country has 60 million people. How much is that **per person, over the ten years**?", answer:20000, tol:0, unit:"per person", why:"1.2 trillion is 1,200,000,000,000, and 1,200,000,000,000 ÷ 60,000,000 = 20,000 per person over ten years. That’s 2,000 per person per year.", wrongs:[
+      {v:2000, tol:0, why:"You found the amount per person **per year**. The question asks for the whole ten years, which is 20,000."},
+      {v:20, tol:0, why:"You worked with 1.2 **billion** ÷ 60 million. A trillion is a thousand billion, so the answer is 1,000 times larger: 20,000."},
+      {v:20000000, tol:0, why:"Your answer is a thousand times too big, so check the zeros: 1,200,000,000,000 ÷ 60,000,000 = 20,000. Here’s a quick way: cross out 7 zeros from each number, which leaves 120,000 ÷ 6 = 20,000."}
     ]},
     {id:"t3u1-l5-x2", after:1, type:"mcq", q:"Lucía is translating a Spanish news report that says a project will cost “2 billones de euros”. What should the English say?", options:[
-      {t:"2 trillion euros", ok:true, why:"Right. In Spanish, un billón is a million million (10¹²), which is an English trillion. An English billion is mil millones in Spanish."},
-      {t:"2 billion euros", why:"That’s the classic false friend. Spanish billón means 10¹², a thousand times more than an English billion (10⁹)."},
-      {t:"2 million euros", why:"Far too small: billón means a million million."},
-      {t:"200 million euros", why:"No reading of billón gives this. Spanish billón is 10¹², an English trillion."}
+      {t:"2 trillion euros", ok:true, why:"In Spanish, un billón is a million million (10¹²), which is a trillion in English. An English billion is mil millones in Spanish."},
+      {t:"2 billion euros", why:"Billón and billion look the same, but they’re false friends. Spanish billón means 10¹², a thousand times more than an English billion (10⁹)."},
+      {t:"2 million euros", why:"2 million is far too small, because billón means a million million."},
+      {t:"200 million euros", why:"Billón never means a hundred million. Spanish billón is 10¹², which is a trillion in English."}
     ]},
-    {id:"t3u1-l5-x3", after:2, type:"number", q:"Rent on an apartment was 800 a month in 2018 and 950 in 2025. Suppose a price index was 110 in 2018 and 140 in 2025. What was the 2018 rent worth **in 2025 money**? (Round to the nearest whole number.)", answer:1018, tol:1, unit:"per month", hint2:"Multiply by the later index and divide by the earlier one.", why:"800 × 140 ÷ 110 ≈ 1,018.18, so about 1,018 a month in 2025 money. The actual 2025 rent, 950, is lower than that: in real terms the rent fell, even though it rose by 150 in nominal terms.", wrongs:[
+    {id:"t3u1-l5-x3", after:2, type:"number", q:"Rent on an apartment was 800 a month in 2018 and 950 in 2025. Suppose a price index was 110 in 2018 and 140 in 2025. What was the 2018 rent worth **in 2025 money**? (Round to the nearest whole number.)", answer:1018, tol:1, unit:"per month", hint2:"Multiply by the later index and divide by the earlier one.", why:"Multiply by the new index and divide by the old one: 800 × 140 ÷ 110 ≈ 1,018.18, so about 1,018 a month in 2025 money. The actual 2025 rent is lower, 950. In real terms the rent fell, even though it rose by 150 in nominal terms.", wrongs:[
       {v:629, tol:1, why:"You divided by the later index and multiplied by the earlier one (800 × 110 ÷ 140). To bring an old amount forward, multiply by the newer index and divide by the older one."},
-      {v:950, tol:1, why:"950 is the actual 2025 rent. The question asks what 800 in 2018 would be worth in 2025 prices: 800 × 140 ÷ 110."},
-      {v:830, tol:1, why:"You added the 30-point index difference to the rent. Indexes work by ratio: multiply by 140 ÷ 110."}
+      {v:950, tol:1, why:"You gave the actual 2025 rent. The question asks what 800 in 2018 would be worth in 2025 prices: 800 × 140 ÷ 110."},
+      {v:830, tol:1, why:"You added the difference between the indexes (30) to the rent. An index works by ratio, so multiply by 140 ÷ 110."}
     ]},
-    {id:"t3u1-l5-x8", after:2, type:"number", q:"Over five years, Ana’s pay rose from 20 to 23 an hour. Over the same years, prices rose 10%. By about what percent did her pay rise **in real terms**? (Round to one decimal place.)", answer:4.5, tol:0.1, unit:"%", hint2:"Pay multiplier ÷ price multiplier, then subtract 1.", why:"Pay multiplier: 23 ÷ 20 = 1.15. Price multiplier: 1.10. Real: 1.15 ÷ 1.10 ≈ 1.045, a real rise of about 4.5%.", wrongs:[
-      {v:5, tol:0.05, why:"15 − 10 = 5 subtracts the percentages. Changes multiply, so divide the multipliers: 1.15 ÷ 1.10 ≈ 1.045, about 4.5%."},
-      {v:15, tol:0.1, why:"15% is the **nominal** rise (3 ÷ 20). Adjust it for the 10% rise in prices: 1.15 ÷ 1.10 ≈ 1.045."},
+    {id:"t3u1-l5-x8", after:2, type:"number", q:"Over five years, Ana’s pay rose from 20 to 23 an hour. Over the same years, prices rose 10%. By about what percent did her pay rise **in real terms**? (Round to one decimal place.)", answer:4.5, tol:0.1, unit:"%", hint2:"Pay multiplier ÷ price multiplier, then subtract 1.", why:"Ana’s pay went up by a factor of 23 ÷ 20 = 1.15, and prices went up by a factor of 1.10. Divide the two: 1.15 ÷ 1.10 ≈ 1.045, a real rise of about 4.5%.", wrongs:[
+      {v:5, tol:0.05, why:"You subtracted the percentages (15 − 10 = 5). Percent changes multiply, so divide the multipliers: 1.15 ÷ 1.10 ≈ 1.045, about 4.5%."},
+      {v:15, tol:0.1, why:"You found the **nominal** rise (3 ÷ 20 = 15%). Now adjust it for the 10% rise in prices: 1.15 ÷ 1.10 ≈ 1.045."},
       {v:26.5, tol:0.1, why:"You multiplied the multipliers (1.15 × 1.10). To remove inflation, divide by the price multiplier instead."}
     ]}
    ],
@@ -1078,29 +1078,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u1-l5-x4", after:1, type:"mcq", q:"The US jobs report says employment rose by 60,000 last month. Take the 90% confidence interval for a monthly change to be ±120,000, as in the lesson. Which statement is best?", options:[
-      {t:"We can’t be confident jobs rose at all: the interval runs from −60,000 to +180,000, and the figure may be revised", ok:true, why:"Right. 60,000 − 120,000 = −60,000 and 60,000 + 120,000 = 180,000. Because the range includes values below zero, the survey can’t show with confidence that employment increased. The figure will also be revised in the next two monthly reports."},
-      {t:"Exactly 60,000 more people have jobs than a month ago", why:"60,000 is an estimate from a survey of employers. The real change could be quite different, and BLS revises it as more responses arrive."},
-      {t:"Employment fell, because the margin is bigger than the rise", why:"The interval includes falls, but also rises up to 180,000. The data can’t tell us the direction confidently, which is different from showing a fall."},
-      {t:"The survey is unreliable and should be ignored", why:"A survey of more than 100,000 employers gives useful estimates; it just can’t pin down small monthly changes. Larger changes, and trends over several months, are much clearer."}
+      {t:"We can’t be confident jobs rose at all: the interval runs from −60,000 to +180,000, and the figure may be revised", ok:true, why:"The interval runs from 60,000 − 120,000 = −60,000 to 60,000 + 120,000 = 180,000. It includes values below zero, so the survey can’t show with confidence that employment rose. The figure will also be revised in the next two monthly reports."},
+      {t:"Exactly 60,000 more people have jobs than a month ago", why:"60,000 is an estimate from a survey of employers. The real change could be quite different, and BLS revises the figure as more responses arrive."},
+      {t:"Employment fell, because the margin is bigger than the rise", why:"The interval includes falls, but also rises up to 180,000. The data can’t tell us the direction with confidence, so they don’t show a fall either."},
+      {t:"The survey is unreliable and should be ignored", why:"A survey of more than 100,000 employers gives useful estimates, but it can’t pin down small monthly changes. Larger changes, and trends over several months, are much clearer."}
     ]},
-    {id:"t3u1-l9-x1", after:1, type:"number", q:"A monthly jobs estimate says jobs rose by 90,000. The 90% confidence interval is ±120,000. The range runs from below zero up to 210,000. **How far below zero** does its low end go?", answer:30000, tol:0, unit:"jobs below zero", why:"Low end: 90,000 − 120,000 = −30,000, which is 30,000 below zero. The range runs from −30,000 to +210,000. It includes zero, so we can’t be confident jobs rose.", wrongs:[
-      {v:210000, tol:0, why:"210,000 is the **high** end (90,000 + 120,000). The low end is 90,000 − 120,000 = −30,000: 30,000 below zero."},
-      {v:90000, tol:0, why:"90,000 is the central estimate. Subtract the 120,000 to find the low end: −30,000."},
-      {v:120000, tol:0, why:"120,000 is the size of the interval on each side. The low end is 90,000 − 120,000 = −30,000: 30,000 below zero."}
+    {id:"t3u1-l9-x1", after:1, type:"number", q:"A monthly jobs estimate says jobs rose by 90,000. The 90% confidence interval is ±120,000. The range runs from below zero up to 210,000. **How far below zero** does its low end go?", answer:30000, tol:0, unit:"jobs below zero", why:"The low end is 90,000 − 120,000 = −30,000, which is 30,000 below zero. The range runs from −30,000 to +210,000. It includes zero, so we can’t be confident that jobs rose.", wrongs:[
+      {v:210000, tol:0, why:"You found the **high** end (90,000 + 120,000 = 210,000). The low end is 90,000 − 120,000 = −30,000, which is 30,000 below zero."},
+      {v:90000, tol:0, why:"90,000 is the estimate in the middle of the range. Subtract 120,000 from it to find the low end: −30,000."},
+      {v:120000, tol:0, why:"120,000 is how far the interval reaches on each side. The low end is 90,000 − 120,000 = −30,000, which is 30,000 below zero."}
     ]},
     {id:"t3u1-l5-x6", after:4, type:"match", q:"Match each claim to the most useful first question.", pairs:[
-      ["“Record box-office takings for this year’s top movie”","Is that adjusted for inflation?","Box-office totals are usually nominal. With rising prices, nominal records are broken easily."],
-      ["“Jobs up 40,000 last month”","Is that bigger than the uncertainty, and will it be revised?","Monthly survey estimates have wide intervals and are revised as more data arrive."],
-      ["“Every graduate we surveyed says the course changed their life”","Who dropped out or wasn’t asked?","Only satisfied survivors may have been surveyed."],
-      ["“The plan will cost 300 million”","How much is that per person, and out of what total?","A big number needs a denominator: per person, per year, or as a share of the budget."]
+      ["“Record box-office takings for this year’s top movie”","Is that adjusted for inflation?","Box-office totals are usually nominal. When prices keep rising, it’s easy for a new movie to break a nominal record."],
+      ["“Jobs up 40,000 last month”","Is that bigger than the uncertainty, and will it be revised?","Monthly survey estimates have wide intervals, and they’re revised as more data arrive."],
+      ["“Every graduate we surveyed says the course changed their life”","Who dropped out or wasn’t asked?","The survey may have reached only the people who stayed to the end and were satisfied."],
+      ["“The plan will cost 300 million”","How much is that per person, and out of what total?","You can’t judge a big number like 300 million without a denominator, such as the amount per person, per year, or as a share of the budget."]
     ]},
     {id:"t3u1-l5-x5", after:4, type:"sort", q:"Which of these are likely to suffer from survivorship bias?", buckets:["Survivorship bias likely","Survivorship bias unlikely"], items:[
-      {t:"Studying the habits of companies still in business after 30 years to find the “secrets of success”", b:0, why:"Companies with the same habits that went out of business aren’t in the sample, so you can’t tell whether the habits made any difference."},
-      {t:"Judging a fitness program by the before-and-after photos of people who finished it", b:0, why:"People who dropped out, perhaps because it didn’t work for them, are missing."},
-      {t:"Following up everyone who enrolled in a course, including those who left, to see how it went", b:1, why:"Including everyone who started, dropouts too, is exactly how to avoid survivorship bias."},
-      {t:"Average past returns of the investment funds that are still open today", b:0, why:"Funds that did badly were often closed or merged and have dropped out of the list, so the average looks better than investors’ experience."},
-      {t:"Concluding that old songs were better because the old songs you still hear are great", b:0, why:"The forgettable songs from the past have been forgotten; today’s forgettable ones are still on the radio."},
-      {t:"A health study that randomly samples residents from the population register", b:1, why:"A random sample from a full list includes people whatever their outcome. Nobody is filtered out by success or failure. (Non-response is still worth checking.)"}
+      {t:"Studying the habits of companies still in business after 30 years to find the “secrets of success”", b:0, why:"Other companies may have had the same habits and gone out of business, but they aren’t in the sample. So you can’t tell whether the habits made any difference."},
+      {t:"Judging a fitness program by the before-and-after photos of people who finished it", b:0, why:"The photos leave out everyone who dropped out, perhaps because the program didn’t work for them."},
+      {t:"Following up everyone who enrolled in a course, including those who left, to see how it went", b:1, why:"This study includes everyone who started, even the people who left, so nobody’s result is missing."},
+      {t:"Average past returns of the investment funds that are still open today", b:0, why:"Funds that did badly were often closed or merged, so they’ve dropped out of the list. The average looks better than what investors really got."},
+      {t:"Concluding that old songs were better because the old songs you still hear are great", b:0, why:"People have forgotten the forgettable songs from the past, but today’s forgettable ones are still on the radio."},
+      {t:"A health study that randomly samples residents from the population register", b:1, why:"A random sample from a full list includes people whatever happened to them, so nobody is filtered out by success or failure. (You should still check how many people didn’t respond.)"}
     ]},
     {id:"t3u1-l5-x7", after:4, type:"explain", q:"A gym advertises: “Members who have been with us for three years have lost an average of 8 kg.” Explain what is wrong with judging the gym from this figure.", model:"This is survivorship bias. Only people who stayed for three years are counted, and they’re likely to be the ones it worked for. Members who joined, didn’t lose weight and quit are missing, so the data were filtered by the very outcome being measured. The survivors look better than a typical new member would do. A fair figure would follow everyone who joined over the same period, including those who left.", points:["Names survivorship bias (or selection bias)", "Says who is missing: members who quit", "Explains why the missing people would probably change the result", "Suggests a fairer comparison, such as following everyone who joined"]},
    ],
@@ -1125,65 +1125,65 @@ ICA.addUnit({
   checkpoint:["t3u1-q02","t3u1-q06","t3u1-q11","t3u1-q15","t3u1-q20","t3u1-q24","t3u1-q29","t3u1-q32","t3u1-q34","t3u1-q38","t3u1-q41","t3u1-q44"],
   cpBank:[
    {id:"t3u1-cp01", lesson:"t3u1-l1", level:1, q:"The share of a choir’s members who are under 25 falls from 40% to 30%. A newsletter says it “fell 10%”. What is the clearest accurate description?", options:[
-     {t:"It fell 10%, so the share is now 36%", why:"That reads “10%” as a relative fall: 40% × 0.90 = 36%. But the share actually went to 30%, which is a 10-point gap."},
-     {t:"It fell by 10 percentage points, which is a 25% relative fall", ok:true, why:"The gap is 40 − 30 = 10 points. Relative to the start it is 10 ÷ 40 = 25%. Saying both removes the doubt."},
-     {t:"It fell by 25 percentage points", why:"25 is the relative change in percent, not a gap in points. The gap between 40% and 30% is 10 points."},
-     {t:"It fell by about 33%, because 10 ÷ 30 is one third", why:"Percent change divides by the starting value (40), not the new value (30): 10 ÷ 40 = 25%."}]},
+     {t:"It fell 10%, so the share is now 36%", why:"If “10%” were a relative fall, the share would be 40% × 0.90 = 36%. But it really went down to 30%, which is a 10-point gap."},
+     {t:"It fell by 10 percentage points, which is a 25% relative fall", ok:true, why:"The gap is 40 − 30 = 10 points. Compared with the starting share, that’s 10 ÷ 40 = 25%. If you give both figures, nobody has to guess which one you mean."},
+     {t:"It fell by 25 percentage points", why:"25 is the relative change in percent, so it isn’t a gap in points. The gap between 40% and 30% is 10 points."},
+     {t:"It fell by about 33%, because 10 ÷ 30 is one third", why:"For a percent change, divide by the starting value (40) and not by the new value (30): 10 ÷ 40 = 25%."}]},
    {id:"t3u1-cp02", lesson:"t3u1-l7", level:2, q:"Over one season, a youth soccer league had 18 injuries among its 120 players, and an adult league had 45 injuries among its 500 players. Which league was riskier for a player?", options:[
-     {t:"The adult league, because it had more than twice as many injuries", why:"A raw count ignores group size. The adult league had more players, so more injuries are expected even at the same risk."},
-     {t:"They are equally risky, because both are soccer leagues", why:"The same sport can still have different injury rates. Divide each count by its number of players to compare."},
-     {t:"You can’t compare them, because the leagues are different sizes", why:"Different sizes are exactly what a rate fixes. Count ÷ group size puts both on the same scale."},
-     {t:"The youth league: 15 injuries per 100 players, against 9 per 100", ok:true, why:"18 ÷ 120 × 100 = 15 and 45 ÷ 500 × 100 = 9. Per player, the youth league had the higher injury rate."}]},
+     {t:"The adult league, because it had more than twice as many injuries", why:"A raw count ignores the size of the group. The adult league had more players, so you’d expect more injuries there even at the same risk."},
+     {t:"They are equally risky, because both are soccer leagues", why:"Leagues in the same sport can still have different injury rates. To compare them, divide each count by its number of players."},
+     {t:"You can’t compare them, because the leagues are different sizes", why:"You can compare leagues of different sizes if you use a rate. Divide each count by the group size, and both are on the same scale."},
+     {t:"The youth league: 15 injuries per 100 players, against 9 per 100", ok:true, why:"Work out the injuries per 100 players: 18 ÷ 120 × 100 = 15 and 45 ÷ 500 × 100 = 9. The youth league had the higher injury rate."}]},
    {id:"t3u1-cp03", lesson:"t3u1-l6", level:2, q:"A cycling club’s membership grows 20% in its first year and 25% in its second year. By how much has it grown over the two years?", options:[
-     {t:"45%", why:"Percentage changes multiply; they don’t add. Adding 20 and 25 ignores that the second rise applies to a bigger number."},
-     {t:"50%", ok:true, why:"1.20 × 1.25 = 1.50, so membership is 50% higher. For example, 100 members become 120, then 150."},
-     {t:"22.5%, the average of the two rises", why:"Averaging the yearly changes gives a typical yearly rise, not the total. The total comes from multiplying 1.20 × 1.25."},
-     {t:"5%, the gap between the two rises", why:"The gap between 20% and 25% says how the years compare, not how much the club grew overall."}]},
+     {t:"45%", why:"Percentage changes multiply, so you can’t just add 20 and 25. The second rise applies to a number that’s already bigger."},
+     {t:"50%", ok:true, why:"Multiply the two rises: 1.20 × 1.25 = 1.50, so membership is 50% higher. For example, 100 members become 120, and then 150."},
+     {t:"22.5%, the average of the two rises", why:"The average of the yearly changes tells you about a typical year, but not about the total. For the total, multiply 1.20 × 1.25."},
+     {t:"5%, the gap between the two rises", why:"The gap between 20% and 25% tells you how the two years compare. It doesn’t tell you how much the club grew overall."}]},
    {id:"t3u1-cp04", lesson:"t3u1-l2", level:1, q:"Ravi’s doctor tells him his risk of a heart problem is “about 1 in 50”. Which extra detail does Ravi most need before he can compare it with other risks?", options:[
-     {t:"The same figure written as a percentage (2%)", why:"1 in 50 and 2% are the same number in two formats. Changing the format adds no information."},
-     {t:"How many people were in the study behind the figure", why:"Study size affects how sure the estimate is, but even a precise risk can’t be compared without knowing its time period."},
-     {t:"The time period, such as “over the next ten years”", ok:true, why:"A risk is a count out of a group over a time. 1 in 50 per year and 1 in 50 over ten years are very different."},
-     {t:"A relative figure, such as “30% higher than average”", why:"A relative figure needs a baseline to make sense. Ravi’s absolute risk is more useful once its time period is known."}]},
+     {t:"The same figure written as a percentage (2%)", why:"1 in 50 and 2% are the same number in two formats, so the percentage wouldn’t tell Ravi anything new."},
+     {t:"How many people were in the study behind the figure", why:"The size of the study affects how sure the estimate is. But Ravi can’t compare even a precise risk without knowing its time period."},
+     {t:"The time period, such as “over the next ten years”", ok:true, why:"A risk always belongs to a period of time. 1 in 50 per year and 1 in 50 over ten years are very different."},
+     {t:"A relative figure, such as “30% higher than average”", why:"A relative figure only makes sense if you know the baseline. Ravi’s absolute risk is more useful once he knows its time period."}]},
    {id:"t3u1-cp05", lesson:"t3u1-l2", level:2, q:"Suppose that in a three-year study, 50 in 1,000 people without a vaccine caught an illness, against 40 in 1,000 people with it. Which pair of figures describes this same result?", options:[
-     {t:"A 20% relative risk reduction, and 10 fewer cases per 1,000", ok:true, why:"10 ÷ 50 = 20% relative reduction; 50 − 40 = 10 fewer per 1,000 (1 percentage point). Both describe the same counts."},
-     {t:"A 10% relative risk reduction, and 10 fewer cases per 1,000", why:"10% treats the 10-case gap as if it were relative. Relative reduction divides by the untreated risk: 10 ÷ 50 = 20%."},
-     {t:"A 20% relative risk reduction, and 20 fewer cases per 1,000", why:"20% is relative; it can’t be turned straight into 20 people. The plain gap is 50 − 40 = 10 per 1,000."},
-     {t:"A 25% relative risk reduction, and a number needed to treat of 10", why:"25% divides by the treated risk (10 ÷ 40). The NNT is 1,000 ÷ 10 = 100, not 10."}]},
+     {t:"A 20% relative risk reduction, and 10 fewer cases per 1,000", ok:true, why:"The relative reduction is 10 ÷ 50 = 20%, and the plain gap is 50 − 40 = 10 fewer cases per 1,000 (1 percentage point). Both figures describe the same counts."},
+     {t:"A 10% relative risk reduction, and 10 fewer cases per 1,000", why:"The gap is 10 cases, but that doesn’t make it a 10% relative reduction. For the relative figure, divide by the risk without the vaccine: 10 ÷ 50 = 20%."},
+     {t:"A 20% relative risk reduction, and 20 fewer cases per 1,000", why:"The 20% is a relative figure, so you can’t turn it straight into 20 people. The plain gap is 50 − 40 = 10 per 1,000."},
+     {t:"A 25% relative risk reduction, and a number needed to treat of 10", why:"You’d get 25% by dividing by the risk with the vaccine (10 ÷ 40), but you need the risk without it. The NNT is 1,000 ÷ 10 = 100, not 10."}]},
    {id:"t3u1-cp06", lesson:"t3u1-l2", level:3, q:"Imagine a study where a night-shift pattern is linked to a sleep disorder: the risk goes from 2 in 1,000 to 5 in 1,000 workers over five years. Which description is correct?", options:[
-     {t:"It makes the disorder 250% more likely", why:"5 ÷ 2 = 2.5 is the ratio. “More likely” compares with the start: (5 − 2) ÷ 2 = 150% more."},
-     {t:"It raises the risk by 3 percentage points", why:"3 in 1,000 is 0.3%, so the gap is 0.3 percentage points, not 3."},
-     {t:"It raises the risk by 3%", why:"The absolute gap is 3 in 1,000 (0.3 points); the relative rise is 150%. “3%” is neither."},
-     {t:"It makes the disorder 2.5 times as likely, or 150% more likely", ok:true, why:"Risk ratio 5 ÷ 2 = 2.5. Relative change (5 − 2) ÷ 2 = 1.5, so 150% more. In counts, 3 more cases per 1,000 workers."}]},
+     {t:"It makes the disorder 250% more likely", why:"The risk is 5 ÷ 2 = 2.5 times as high, but “more likely” counts only the increase over the start: (5 − 2) ÷ 2 = 150% more."},
+     {t:"It raises the risk by 3 percentage points", why:"3 in 1,000 is 0.3%, so the gap is 0.3 percentage points and not 3."},
+     {t:"It raises the risk by 3%", why:"The absolute gap is 3 in 1,000 (0.3 points), and the relative rise is 150%. Neither of them is 3%."},
+     {t:"It makes the disorder 2.5 times as likely, or 150% more likely", ok:true, why:"The risk ratio is 5 ÷ 2 = 2.5. The relative change is (5 − 2) ÷ 2 = 1.5, so the disorder is 150% more likely. In counts, that’s 3 more cases per 1,000 workers."}]},
    {id:"t3u1-cp07", lesson:"t3u1-l3", level:2, q:"A creator’s nine videos got these views, in thousands: 2, 3, 3, 3, 4, 5, 6, 7 and 120. A sponsor asks how many views a typical video gets. Which figure is the fairest answer?", options:[
-     {t:"17 thousand, the mean, because it uses every video", why:"The mean is right for totals, but the one 120-thousand video pulls it far above eight of the nine videos."},
-     {t:"4 thousand, the median", ok:true, why:"Sorted, the middle (5th) value is 4. One huge video barely moves the median, so it describes a typical video."},
-     {t:"61 thousand, halfway between the lowest and highest", why:"The midpoint of the range depends only on the two extremes. Here it is higher than eight of the nine videos."},
-     {t:"120 thousand, because it shows what a video can reach", why:"That is the best case, not the typical case. Only one video in nine got near it."}]},
+     {t:"17 thousand, the mean, because it uses every video", why:"The mean is good for totals, but the one video with 120 thousand views pulls it far above eight of the nine videos."},
+     {t:"4 thousand, the median", ok:true, why:"When you sort the views, the middle (5th) value is 4. One huge video barely moves the median, so it describes a typical video."},
+     {t:"61 thousand, halfway between the lowest and highest", why:"This midpoint depends only on the lowest and the highest video. Here it’s higher than eight of the nine videos."},
+     {t:"120 thousand, because it shows what a video can reach", why:"120 thousand is the creator’s best result, and only one of the nine videos got near it. The sponsor asked about a typical video."}]},
    {id:"t3u1-cp08", lesson:"t3u1-l8", level:3, q:"Courier P delivered on time on 45 of 50 city routes and 120 of 200 rural routes. Courier Q managed 170 of 200 city and 25 of 50 rural. Which conclusion is fairest?", options:[
-     {t:"Q is better: 78% on time overall, against P’s 66%", why:"The overall figures are right, but P beats Q on each type of route. Q’s lead comes from doing mostly easier city routes."},
-     {t:"They are equal, because each did 250 deliveries", why:"Equal totals don’t make equal performance. On-time rates differ in both route types and overall."},
-     {t:"P is better on both route types; it simply did more of the hard rural routes", ok:true, why:"P: 90% city, 60% rural. Q: 85% city, 50% rural. Route type is a confounder, so this is Simpson’s paradox."},
-     {t:"P is better, because its average of 90% and 60% is 75%, above Q’s 67.5%", why:"Averaging percentages from groups of different sizes is the wrong method. Compare within each route type instead."}]},
+     {t:"Q is better: 78% on time overall, against P’s 66%", why:"The overall figures are right, but P beats Q on each type of route. Q is ahead overall because it drove mostly city routes, which are easier."},
+     {t:"They are equal, because each did 250 deliveries", why:"Both couriers made the same number of deliveries, but they weren’t equally good. Their on-time rates differ on both route types and overall."},
+     {t:"P is better on both route types; it simply did more of the hard rural routes", ok:true, why:"P was on time on 90% of city routes and 60% of rural ones. Q managed 85% and 50%. The route type is a confounder here, so this is Simpson’s paradox."},
+     {t:"P is better, because its average of 90% and 60% is 75%, above Q’s 67.5%", why:"You can’t just average percentages from groups of different sizes. Compare the couriers within each route type instead."}]},
    {id:"t3u1-cp09", lesson:"t3u1-l4", level:2, q:"A screening test is used on 20,000 people. 0.5% have the condition. The test catches 80% of cases and wrongly flags 2% of people without it. Roughly what share of positives really have the condition?", options:[
-     {t:"About 80%, the share of cases the test catches", why:"80% is the sensitivity: of people with the condition, how many test positive. The question asks the reverse."},
-     {t:"About 98%, because only 2% of results are false alarms", why:"2% of the 19,900 people without the condition is 398 false alarms, which is far more than the 80 true positives."},
-     {t:"About 17%: 80 of the 478 positives", ok:true, why:"100 have it; 80 test positive. 2% of 19,900 = 398 false positives. 80 ÷ (80 + 398) ≈ 16.7%."},
-     {t:"About 0.5%, the base rate", why:"A positive result does change the chance. Among positives it rises from 0.5% to about 17%."}]},
+     {t:"About 80%, the share of cases the test catches", why:"80% is the sensitivity. It tells you how many people with the condition test positive, but the question asks the reverse."},
+     {t:"About 98%, because only 2% of results are false alarms", why:"The test wrongly flags 2% of the 19,900 people without the condition. That’s 398 false alarms, far more than the 80 true positives."},
+     {t:"About 17%: 80 of the 478 positives", ok:true, why:"100 people have the condition, and 80 of them test positive. There are also 2% of 19,900 = 398 false positives. So the share is 80 ÷ (80 + 398) ≈ 16.7%."},
+     {t:"About 0.5%, the base rate", why:"A positive result does change the chance. Among the people who test positive, it rises from 0.5% to about 17%."}]},
    {id:"t3u1-cp10", lesson:"t3u1-l10", level:3, q:"Imagine a city report that says: “80% of cyclists hurt in crashes wore no bright clothing.” Does bright clothing protect cyclists? What do you most need to know first?", options:[
-     {t:"What share of **all** cyclists in the city ride without bright clothing", ok:true, why:"That is the base rate. If about 80% of all cyclists ride without it, the figure shows no link at all."},
-     {t:"How many crashes there were in total", why:"The total sets the scale, but the 80% would mean the same thing for 100 or 1,000 crashes. The comparison group is missing."},
-     {t:"Whether the 80% is in percent or percentage points", why:"80% here is a simple share of injured cyclists. The real gap is that it has no comparison with cyclists in general."},
-     {t:"Nothing more: 80% is a large majority, so the link is clear", why:"This is base-rate neglect. A large share among the injured means little if the same share of all cyclists dress that way."}]},
+     {t:"What share of **all** cyclists in the city ride without bright clothing", ok:true, why:"This share is the base rate. If about 80% of all cyclists ride without bright clothing, the figure shows no link at all."},
+     {t:"How many crashes there were in total", why:"The total tells you how big the problem is, but the 80% would mean the same with 100 or 1,000 crashes. You still have no group to compare with."},
+     {t:"Whether the 80% is in percent or percentage points", why:"The 80% is just a share of the injured cyclists. The bigger problem is that the report doesn’t compare them with cyclists in general."},
+     {t:"Nothing more: 80% is a large majority, so the link is clear", why:"This mistake is called base-rate neglect. A large share among the injured means little if the same share of all cyclists dress that way."}]},
    {id:"t3u1-cp11", lesson:"t3u1-l5", level:1, q:"A spreadsheet cell showing a country’s yearly spending displays `2.4E+09`. How would you read this out in English?", options:[
-     {t:"2.4 million", why:"A million is 10⁶ (E+06). E+09 is three orders of magnitude bigger."},
-     {t:"24 billion", why:"2.4 × 10⁹ keeps the 2.4; it is 2.4 billion, not 24 billion."},
-     {t:"2.4 trillion", why:"A trillion is 10¹² (E+12). E+09 is a thousand times smaller."},
-     {t:"2.4 billion", ok:true, why:"E+09 means × 10⁹, and in English a billion is a thousand million (10⁹)."}]},
+     {t:"2.4 million", why:"A million is 10⁶ (E+06), and E+09 is a thousand times bigger."},
+     {t:"24 billion", why:"The 2.4 stays as it is, so 2.4 × 10⁹ is 2.4 billion and not 24 billion."},
+     {t:"2.4 trillion", why:"A trillion is 10¹² (E+12), and E+09 is a thousand times smaller."},
+     {t:"2.4 billion", ok:true, why:"E+09 means × 10⁹, and in English 10⁹ is a billion (a thousand million)."}]},
    {id:"t3u1-cp12", lesson:"t3u1-l5", level:3, q:"Suppose that from 2016 to 2026, a library’s budget rose 26% and a price index rose 40%. A council member says the budget “fell 14% in real terms”. What is the real change?", options:[
-     {t:"It rose 26%, because real terms means the actual money received", why:"26% is the nominal rise. “Real” means adjusted for prices, and prices rose faster than the budget, so its real value fell."},
-     {t:"It fell about 10%, because 1.26 ÷ 1.40 = 0.90", ok:true, why:"Divide by the price change: 1.26 ÷ 1.40 = 0.90. For example, 50,000 becomes 63,000, which is worth 63,000 × 100 ÷ 140 = 45,000 in 2016 money."},
-     {t:"It fell 14%, as the council member says, because 40 − 26 = 14", why:"Changes multiply; they don’t subtract. Turning the budget into 2016 money means dividing by the price rise: 1.26 ÷ 1.40 = 0.90, a 10% fall."},
-     {t:"It fell about 11%, because 1.40 ÷ 1.26 is about 1.11", why:"That division is upside down. What the budget buys now is budget growth ÷ price growth: 1.26 ÷ 1.40 = 0.90, a 10% fall."}]},
+     {t:"It rose 26%, because real terms means the actual money received", why:"26% is the nominal rise. “Real” means adjusted for prices. They rose faster than the budget, so its real value fell."},
+     {t:"It fell about 10%, because 1.26 ÷ 1.40 = 0.90", ok:true, why:"Divide the budget growth by the price growth: 1.26 ÷ 1.40 = 0.90. For example, 50,000 becomes 63,000, which is worth 63,000 × 100 ÷ 140 = 45,000 in 2016 money."},
+     {t:"It fell 14%, as the council member says, because 40 − 26 = 14", why:"You can’t subtract percent changes, because they multiply. To turn the budget into 2016 money, divide by the price rise: 1.26 ÷ 1.40 = 0.90, a 10% fall."},
+     {t:"It fell about 11%, because 1.40 ÷ 1.26 is about 1.11", why:"This division is upside down. To see what the budget can buy now, divide budget growth by price growth: 1.26 ÷ 1.40 = 0.90, a 10% fall."}]},
   ],
   codex:[
    {id:"percentages-rates", title:"Percentages, percentage points and rates", aka:["percent change","percentage points","rate per 100,000","per capita","denominator"], tags:["numbers","data literacy","statistics"],
@@ -1397,391 +1397,391 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · Percent of what? ---- */
    {id:"t3u1-q01", lesson:"t3u1-l1", level:1, q:"A share rises from 30% to 33%. Which description is correct?", options:[
-     {t:"A rise of 3 percentage points, which is a 10% rise", ok:true, why:"33 − 30 = 3 points, and 3 ÷ 30 = 0.10, so 10% relative to the start. Both descriptions are true."},
-     {t:"A rise of 3%", why:"It rose 3 percentage points. As a percent change it rose 3 ÷ 30 = 10%. “3%” mixes the two up."},
-     {t:"A rise of 10 percentage points", why:"The gap between 30% and 33% is 3 points. 10 is the percent change, not the points change."},
-     {t:"A rise of 33%", why:"33% is the new level, not the change."}
+     {t:"A rise of 3 percentage points, which is a 10% rise", ok:true, why:"The gap is 33 − 30 = 3 points. Compared with the start, that’s 3 ÷ 30 = 0.10, or 10%. Both descriptions are true."},
+     {t:"A rise of 3%", why:"The share rose by 3 percentage points. As a percent change, it rose by 3 ÷ 30 = 10%. “3%” mixes the two up."},
+     {t:"A rise of 10 percentage points", why:"The gap between 30% and 33% is 3 points. The 10 is the percent change, so it can’t be the change in points."},
+     {t:"A rise of 33%", why:"33% is the new level of the share, so it doesn’t tell you how much the share changed."}
    ]},
    {id:"t3u1-q02", lesson:"t3u1-l1", level:2, q:"Amara reads that a savings rate rose from 2% to 3%, “a 50% rise”. Is the headline right?", options:[
-     {t:"Yes: 1 point is 50% of the starting 2%", ok:true, why:"(3 − 2) ÷ 2 = 0.5, a 50% relative rise. It would be clearer to say “up 1 point, from 2% to 3%”."},
-     {t:"No: it rose by 1%, which is 3% minus 2%", why:"It rose by 1 percentage point. As a percent change, it rose 50%."},
-     {t:"No: it rose by 33%, since 1 ÷ 3 ≈ 0.33", why:"33% comes from dividing by the new value (1 ÷ 3). Percent change divides by the starting value: 1 ÷ 2 = 50%."},
+     {t:"Yes: 1 point is 50% of the starting 2%", ok:true, why:"The relative rise is (3 − 2) ÷ 2 = 0.5, or 50%. It would be clearer to say “up 1 point, from 2% to 3%”."},
+     {t:"No: it rose by 1%, which is 3% minus 2%", why:"The rate rose by 1 percentage point. As a percent change, it rose 50%."},
+     {t:"No: it rose by 33%, since 1 ÷ 3 ≈ 0.33", why:"You get 33% if you divide by the new value (1 ÷ 3). For a percent change, divide by the starting value: 1 ÷ 2 = 50%."},
      {t:"No: it rose by 150%, since 3% is 150% of 2%", why:"3% is 150% *of* 2%, but the *rise* is 50%."}
    ]},
    {id:"t3u1-q03", lesson:"t3u1-l1", level:1, q:"In “12 of the club’s 48 members voted yes (25%)”, what is the denominator?", options:[
-     {t:"48, the number of members", ok:true, why:"The denominator is what you divide by: 12 ÷ 48 = 0.25."},
-     {t:"12, the number who voted yes", why:"12 is the part (the numerator). The whole it is divided by is 48."},
-     {t:"25, the percentage", why:"25% is the result of the division, not the denominator."},
-     {t:"100, because it’s a percentage", why:"Percentages are scaled to 100, but the real denominator of this claim is the 48 members."}
+     {t:"48, the number of members", ok:true, why:"The denominator is the number you divide by. Here you divide by all 48 members: 12 ÷ 48 = 0.25."},
+     {t:"12, the number who voted yes", why:"12 is the part, which is called the numerator. You divide it by the whole, which is 48."},
+     {t:"25, the percentage", why:"25% is what you get when you do the division, so it isn’t the denominator."},
+     {t:"100, because it’s a percentage", why:"Percentages are scaled to 100, but this claim is really about the club’s 48 members, so they’re the denominator."}
    ]},
    {id:"t3u1-q06", lesson:"t3u1-l1", level:3, q:"A community group’s survey report says 60% of members want more events and 55% want lower fees. A member writes in: “That adds up to 115%, so the survey is wrong.” What is the most likely explanation?", options:[
-     {t:"Members could choose more than one option", ok:true, why:"With choose-all-that-apply questions, the shares can add up to more than 100%. Each percentage is out of all members separately, and one person can be counted in both."},
-     {t:"The survey must have counted some members twice by mistake", why:"That’s possible but unnecessary as an explanation. Choose-all-that-apply questions add up to more than 100% when everything is correct."},
+     {t:"Members could choose more than one option", ok:true, why:"When people can choose all the answers that apply, the shares can add up to more than 100%. Each percentage is out of all members, and one person can be counted in both."},
+     {t:"The survey must have counted some members twice by mistake", why:"This is possible, but there’s an easier explanation. If people can choose all the answers that apply, the shares can add up to more than 100% even when everything is correct."},
      {t:"The figures were rounded badly", why:"Rounding can shift a total by a point or two, not by 15 points."},
-     {t:"Percentages in a report must always add up to 100%", why:"Only shares of a single whole, where each person is in exactly one category, must add to 100%."}
+     {t:"Percentages in a report must always add up to 100%", why:"Percentages must add up to 100% only when they’re shares of a single whole and each person is in exactly one category."}
    ]},
    {id:"t3u1-q46", lesson:"t3u1-l1", level:2, q:"A gym’s monthly fee goes from 40 to 50. Hana says it rose 20%, because 10 ÷ 50 = 0.2. What is the correct percent change?", options:[
-     {t:"25%, because the rise of 10 is divided by the old fee of 40", ok:true, why:"Percent change divides by the starting value: 10 ÷ 40 = 0.25, so 25%."},
-     {t:"20%, as Hana says", why:"Hana divided by the new fee (50). Percent change always divides by the old value: 10 ÷ 40 = 25%."},
-     {t:"10%, because the fee went up by 10", why:"10 is the rise in money (the absolute change), not a percentage. As a percent of the old fee it is 10 ÷ 40 = 25%."},
-     {t:"125%, because 50 ÷ 40 = 1.25", why:"The new fee is 125% *of* the old one. The **rise** is the part above 100%: 25%."}
+     {t:"25%, because the rise of 10 is divided by the old fee of 40", ok:true, why:"For a percent change, divide by the starting value: 10 ÷ 40 = 0.25, so 25%."},
+     {t:"20%, as Hana says", why:"Hana divided by the new fee (50). For a percent change, always divide by the old value: 10 ÷ 40 = 25%."},
+     {t:"10%, because the fee went up by 10", why:"The fee went up by 10 in money, which is the absolute change. As a percentage of the old fee, that’s 10 ÷ 40 = 25%."},
+     {t:"125%, because 50 ÷ 40 = 1.25", why:"The new fee is 125% *of* the old one. The **rise** is only the part above 100%, so it’s 25%."}
    ]},
    {id:"t3u1-q47", lesson:"t3u1-l1", level:3, q:"Kofi has an old value in B2 (200) and a new value in C2 (250). He types `=C2-B2/B2` to get the percent change and sees 249. What went wrong?", options:[
-     {t:"The spreadsheet divided B2 by B2 first; he needs `=(C2-B2)/B2`", ok:true, why:"Spreadsheets divide before they subtract. `B2/B2` is 1, so the formula gave 250 − 1 = 249. With parentheses, (250 − 200) ÷ 200 = 0.25, a 25% rise."},
-     {t:"He should divide by C2 instead of B2", why:"Percent change divides by the old value (B2). The real problem is the order: without parentheses, the division happens before the subtraction."},
-     {t:"The spreadsheet has a bug, because 249 is impossible", why:"The spreadsheet did exactly what the formula says: B2/B2 first (1), then 250 − 1. Parentheses fix it."},
-     {t:"He needs to multiply by 100 before dividing", why:"Multiplying by 100 only changes 0.25 into 25. The wrong answer comes from the missing parentheses."}
+     {t:"The spreadsheet divided B2 by B2 first; he needs `=(C2-B2)/B2`", ok:true, why:"Spreadsheets divide before they subtract. `B2/B2` is 1, so Kofi’s formula gave 250 − 1 = 249. With parentheses, he gets (250 − 200) ÷ 200 = 0.25, a 25% rise."},
+     {t:"He should divide by C2 instead of B2", why:"Kofi is right to divide by the old value (B2). The problem is the order: without parentheses, the spreadsheet divides before it subtracts."},
+     {t:"The spreadsheet has a bug, because 249 is impossible", why:"The spreadsheet did what Kofi’s formula says. It worked out B2/B2 first, which is 1, and then 250 − 1. Parentheses will fix it."},
+     {t:"He needs to multiply by 100 before dividing", why:"Multiplying by 100 would only turn 0.25 into 25. Kofi’s wrong answer comes from the missing parentheses."}
    ]},
    /* ---- Lesson 2 · Chaining and reversing ---- */
    {id:"t3u1-q04", lesson:"t3u1-l6", level:2, q:"A ticket price rises 25%, then the new price is cut by 20%. Compared with the original price, it is now…", options:[
-     {t:"The same as the original price", ok:true, why:"1.25 × 0.80 = 1.00. A 20% cut of the higher price takes off exactly the 25% that was added."},
-     {t:"5% higher", why:"Subtracting 20 from 25 assumes changes add. They multiply: 1.25 × 0.80 = 1.00."},
-     {t:"5% lower", why:"The changes multiply to exactly 1.00, so the price is back where it started."},
-     {t:"It depends on the original price", why:"Multipliers work the same for every price: any price × 1.25 × 0.80 is back where it started."}
+     {t:"The same as the original price", ok:true, why:"Multiply the two changes: 1.25 × 0.80 = 1.00. The 20% cut is taken from the higher price, so it takes off the same amount that the 25% rise added."},
+     {t:"5% higher", why:"You can’t subtract 20 from 25, because percent changes multiply: 1.25 × 0.80 = 1.00."},
+     {t:"5% lower", why:"If you multiply the changes, you get exactly 1.00, so the price is back where it started."},
+     {t:"It depends on the original price", why:"Multipliers work the same way for every price. Any price × 1.25 × 0.80 is back where it started."}
    ]},
    {id:"t3u1-q07", lesson:"t3u1-l6", level:2, q:"After a 25% discount, a pair of shoes costs 60. What was the original price?", options:[
-     {t:"80", ok:true, why:"The sale price is 75% of the original, so original = 60 ÷ 0.75 = 80. Check: 25% of 80 is 20, and 80 − 20 = 60."},
-     {t:"75", why:"60 × 1.25 adds 25% of the *sale* price, but the discount was 25% of the *original*. Divide by 0.75 instead."},
-     {t:"85", why:"Adding 25 to 60 treats the percentage as an amount of money."},
-     {t:"45", why:"That takes another 25% off. To undo a discount, divide by the multiplier (0.75)."}
+     {t:"80", ok:true, why:"The sale price is 75% of the original, so divide: 60 ÷ 0.75 = 80. You can check it: 25% of 80 is 20, and 80 − 20 = 60."},
+     {t:"75", why:"60 × 1.25 adds 25% of the *sale* price, but the store took off 25% of the *original* price. Divide by 0.75 instead."},
+     {t:"85", why:"If you add 25 to 60, you treat the percentage as an amount of money."},
+     {t:"45", why:"45 is what you get if you take another 25% off. To undo a discount, divide by the multiplier (0.75)."}
    ]},
    {id:"t3u1-q48", lesson:"t3u1-l6", level:1, q:"Which multiplier applies a 6% rise?", options:[
-     {t:"1.06", ok:true, why:"6% is 0.06. Keep the whole (1) and add 0.06: 1.06."},
-     {t:"0.06", why:"Multiplying by 0.06 gives only the 6% part (the size of the rise). Keep the whole too: 1 + 0.06 = 1.06."},
-     {t:"1.6", why:"1.6 would be a 60% rise. 6% is 0.06, so the multiplier is 1.06."},
+     {t:"1.06", ok:true, why:"6% is 0.06 as a decimal. Keep the whole amount (1) and add 0.06, and you get 1.06."},
+     {t:"0.06", why:"If you multiply by 0.06, you get only the 6% that was added. You need to keep the whole amount too: 1 + 0.06 = 1.06."},
+     {t:"1.6", why:"1.6 is the multiplier for a 60% rise. 6% is 0.06, so you need 1.06."},
      {t:"0.94", why:"0.94 is the multiplier for a 6% **fall** (1 − 0.06)."}
    ]},
    {id:"t3u1-q49", lesson:"t3u1-l6", level:2, q:"A restaurant bill of 90 already includes a 20% service charge. What was the bill before the charge?", options:[
-     {t:"75", ok:true, why:"Adding 20% means × 1.20. To go back, divide: 90 ÷ 1.20 = 75. Check: 20% of 75 is 15, and 75 + 15 = 90."},
-     {t:"72", why:"90 × 0.80 takes 20% of the **final** bill. The charge was 20% of the bill before it, so divide by 1.20."},
-     {t:"70", why:"Subtracting 20 treats the percentage as an amount of money. Divide by the multiplier: 90 ÷ 1.20 = 75."},
-     {t:"108", why:"90 × 1.20 adds the charge a second time. To undo it, divide by 1.20."}
+     {t:"75", ok:true, why:"Adding 20% means multiplying by 1.20. To go back, divide: 90 ÷ 1.20 = 75. You can check it: 20% of 75 is 15, and 75 + 15 = 90."},
+     {t:"72", why:"90 × 0.80 takes off 20% of the **final** bill. The charge was 20% of the bill before it was added, so divide by 1.20."},
+     {t:"70", why:"If you subtract 20, you treat the percentage as an amount of money. Divide by the multiplier: 90 ÷ 1.20 = 75."},
+     {t:"108", why:"90 × 1.20 adds the service charge a second time. To undo the charge, divide by 1.20."}
    ]},
    {id:"t3u1-q50", lesson:"t3u1-l6", level:2, q:"A savings account grows 4% a year for three years. Mei says that is 12% in total. Which is right?", options:[
-     {t:"A little more than 12%: 1.04 × 1.04 × 1.04 ≈ 1.125, so about 12.5%", ok:true, why:"Each year’s 4% is taken on a bigger amount, so the changes multiply. 1.04³ ≈ 1.1249."},
-     {t:"Exactly 12%, because 3 × 4 = 12", why:"Adding assumes each year’s 4% is taken on the starting amount. It is taken on the new, higher amount, so the total is a little more."},
-     {t:"Less than 12%, because each year’s growth is smaller", why:"Each year’s growth is 4% of a **bigger** amount, so it is a little larger, not smaller."},
-     {t:"64%, because 4 × 4 × 4 = 64", why:"Multiply the multipliers (1.04), not the percentages (4)."}
+     {t:"A little more than 12%: 1.04 × 1.04 × 1.04 ≈ 1.125, so about 12.5%", ok:true, why:"Each year, the 4% is taken on a bigger amount, so you multiply the changes: 1.04³ ≈ 1.1249."},
+     {t:"Exactly 12%, because 3 × 4 = 12", why:"This would be right if each year’s 4% were taken on the starting amount. But it’s taken on the new, higher amount, so the total is a little more."},
+     {t:"Less than 12%, because each year’s growth is smaller", why:"Each year, the account grows by 4% of a **bigger** amount, so the growth gets a little larger every time."},
+     {t:"64%, because 4 × 4 × 4 = 64", why:"You need to multiply the multipliers (1.04), not the percentages (4)."}
    ]},
    {id:"t3u1-q51", lesson:"t3u1-l6", level:3, q:"A store raises every price by 25%. Later it wants to go back to the old prices. By what percent must it cut the new prices?", options:[
-     {t:"20%", ok:true, why:"To undo × 1.25, divide by 1.25, which is the same as × 0.80. A multiplier of 0.80 is a 20% cut. Check: 100 → 125 → 125 × 0.80 = 100."},
-     {t:"25%", why:"A 25% cut of the higher price goes too far: 1.25 × 0.75 = 0.9375, about 6% below the old price."},
-     {t:"80%", why:"0.80 is the multiplier. The cut is what it takes away: 1 − 0.80 = 0.20, so 20%."},
-     {t:"It depends on the price of each item", why:"Multipliers work the same for every price. Any price × 1.25 × 0.80 is back where it started."}
+     {t:"20%", ok:true, why:"To undo × 1.25, divide by 1.25, which is the same as × 0.80. That’s a 20% cut. You can check it: 100 goes up to 125, and 125 × 0.80 = 100."},
+     {t:"25%", why:"A 25% cut of the higher price takes off too much: 1.25 × 0.75 = 0.9375, which is about 6% below the old price."},
+     {t:"80%", why:"0.80 is the multiplier, so 80% is what’s left of the price. The cut is the part that goes away: 1 − 0.80 = 0.20, or 20%."},
+     {t:"It depends on the price of each item", why:"Multipliers work the same way for every price. Whatever an item costs, × 1.25 × 0.80 brings it back to where it started."}
    ]},
    /* ---- Lesson 3 · Rates ---- */
    {id:"t3u1-q05", lesson:"t3u1-l7", level:3, q:"Town A (population 6,000) had 30 burglaries last year. City B (population 200,000) had 600. A resident of which place was more likely to be burgled?", options:[
-     {t:"Town A: 500 per 100,000 residents, against City B’s 300", ok:true, why:"30 ÷ 6,000 × 100,000 = 500; 600 ÷ 200,000 × 100,000 = 300. The rate, not the count, tells you the chance for a resident (assuming one burglary per victim)."},
-     {t:"City B, because it had 20 times as many burglaries", why:"City B is over 33 times bigger, so more burglaries are expected. Compare rates, not counts."},
-     {t:"They are equally likely, because both are small percentages", why:"Small percentages can still differ: 0.5% against 0.3% of residents."},
-     {t:"It can’t be compared, because the populations are different", why:"Different populations are exactly what rates fix. Divide each count by its population."}
+     {t:"Town A: 500 per 100,000 residents, against City B’s 300", ok:true, why:"Town A’s rate is 30 ÷ 6,000 × 100,000 = 500, and City B’s is 600 ÷ 200,000 × 100,000 = 300. To find a resident’s chance, you need the rate and not the count (assuming one burglary per victim)."},
+     {t:"City B, because it had 20 times as many burglaries", why:"City B is over 33 times bigger, so you’d expect more burglaries there. Compare the rates instead of the counts."},
+     {t:"They are equally likely, because both are small percentages", why:"Two small percentages can still be different. Here it’s 0.5% of residents against 0.3%."},
+     {t:"It can’t be compared, because the populations are different", why:"You can compare places with different populations if you use rates. Divide each count by its population."}
    ]},
    {id:"t3u1-q08", lesson:"t3u1-l7", level:3, q:"Priya combines results from two sites. Site 1: 45 of 50 people improved (90%). Site 2: 30 of 150 improved (20%). What share of all participants improved?", options:[
-     {t:"37.5%", ok:true, why:"(45 + 30) ÷ (50 + 150) = 75 ÷ 200 = 37.5%. Site 2 is three times bigger, so it pulls the overall figure toward 20%."},
-     {t:"55%", why:"That’s the average of 90% and 20%, which treats both sites as the same size."},
-     {t:"110%", why:"Percentages from different groups can’t be added. Combine the counts."},
-     {t:"20%", why:"That’s Site 2 alone. Site 1’s 45 improvers also count."}
+     {t:"37.5%", ok:true, why:"Add the counts: (45 + 30) ÷ (50 + 150) = 75 ÷ 200 = 37.5%. Site 2 is three times bigger, so it pulls the overall figure toward 20%."},
+     {t:"55%", why:"55% is the average of 90% and 20%. It treats both sites as if they were the same size."},
+     {t:"110%", why:"You can’t add percentages from different groups. Combine the numbers of people instead."},
+     {t:"20%", why:"20% is the result for Site 2 alone. The 45 people who improved at Site 1 count too."}
    ]},
    {id:"t3u1-q09", lesson:"t3u1-l7", level:1, q:"What does “per capita” mean?", options:[
-     {t:"Per person", ok:true, why:"From Latin for “by heads”: a total divided by the number of people."},
-     {t:"Per household", why:"Per capita means per single person, not per household. A household can have several people."},
-     {t:"Per 100 people", why:"That would be a percentage. Per capita means per single person."},
-     {t:"In total", why:"Per capita is the opposite: a total divided among people."}
+     {t:"Per person", ok:true, why:"“Per capita” comes from the Latin for “by heads”. You divide a total by the number of people."},
+     {t:"Per household", why:"Per capita means for each person. A household can have several people, so a figure per household would be different."},
+     {t:"Per 100 people", why:"A figure per 100 people is a percentage. Per capita means for each single person."},
+     {t:"In total", why:"A total isn’t shared out yet. For a per capita figure, you divide the total by the number of people."}
    ]},
    {id:"t3u1-q52", lesson:"t3u1-l7", level:2, q:"A risk is given as 1 in 2,500. What is that per 100,000 people?", options:[
-     {t:"40", ok:true, why:"100,000 ÷ 2,500 = 40. Check: 1 ÷ 2,500 = 0.0004, and 0.0004 × 100,000 = 40."},
-     {t:"2,500", why:"2,500 is the X in “1 in X”, not the rate. Divide 100,000 by it."},
-     {t:"0.04", why:"0.04 is the risk as a **percent** (1 ÷ 2,500 × 100). Per 100,000 it is 40."},
-     {t:"250", why:"250 per 100,000 would be 1 in 400. Divide 100,000 by 2,500: 40."}
+     {t:"40", ok:true, why:"Divide 100,000 by 2,500 to get 40. You can check it: 1 ÷ 2,500 = 0.0004, and 0.0004 × 100,000 = 40."},
+     {t:"2,500", why:"2,500 is the X in “1 in X”, so it isn’t the rate yet. Divide 100,000 by it."},
+     {t:"0.04", why:"0.04 is the risk as a **percent** (1 ÷ 2,500 × 100). Per 100,000 people, it’s 40."},
+     {t:"250", why:"250 per 100,000 would be a risk of 1 in 400. Divide 100,000 by 2,500 to get 40."}
    ]},
    {id:"t3u1-q53", lesson:"t3u1-l7", level:3, q:"In a village of 1,500 people, cases of an illness go from 2 one year to 4 the next. A headline says the village’s rate “doubled”. What is the fairest comment?", options:[
-     {t:"With such small counts, a change of 2 cases could easily be chance", ok:true, why:"Rates from small groups jump around. The rate did go from about 133 to about 267 per 100,000, but that is only 2 extra cases."},
-     {t:"The village clearly has a serious new problem", why:"Doubling sounds dramatic, but it is 2 extra cases. In a small group, that can easily happen by chance."},
-     {t:"A rate can’t be worked out for a village", why:"It can: 2 ÷ 1,500 × 100,000 ≈ 133 per 100,000. The problem is how much small counts jump around."},
-     {t:"The rate rose by 2 percentage points", why:"2 extra cases out of 1,500 is about 0.13 percentage points, not 2."}
+     {t:"With such small counts, a change of 2 cases could easily be chance", ok:true, why:"Rates from small groups jump around a lot. The village’s rate did go from about 133 to about 267 per 100,000, but that’s only 2 extra cases."},
+     {t:"The village clearly has a serious new problem", why:"“Doubled” sounds dramatic, but there are only 2 extra cases. In a small group, that can easily happen by chance."},
+     {t:"A rate can’t be worked out for a village", why:"You can work out a rate for a village: 2 ÷ 1,500 × 100,000 ≈ 133 per 100,000. The problem is that small counts jump around so much."},
+     {t:"The rate rose by 2 percentage points", why:"2 extra cases among 1,500 people is a rise of about 0.13 percentage points, not 2."}
    ]},
    {id:"t3u1-q54", lesson:"t3u1-l7", level:3, q:"Country A has more road deaths per person than Country B, but fewer road deaths per kilometer driven. How can both be true?", options:[
-     {t:"People in Country A drive much further each year", ok:true, why:"More kilometers per person means more deaths per person, even if each kilometer is safer. The two denominators answer different questions."},
-     {t:"One of the two figures must be wrong", why:"Both can be right. Per person and per kilometer are different denominators, and they can rank countries differently."},
-     {t:"Country A has more people", why:"Rates per person already allow for the number of people. The difference comes from how far people drive."},
-     {t:"Figures per kilometer are always lower than figures per person", why:"The size of the numbers doesn’t matter here. The point is that each denominator answers a different question."}
+     {t:"People in Country A drive much further each year", ok:true, why:"If people drive more kilometers, there are more deaths per person, even if each kilometer is safer. The two figures have different denominators, so they answer different questions."},
+     {t:"One of the two figures must be wrong", why:"Both figures can be right. One counts deaths per person and the other per kilometer, and the two can rank countries differently."},
+     {t:"Country A has more people", why:"A rate per person already allows for the number of people in the country. The difference comes from how far they drive."},
+     {t:"Figures per kilometer are always lower than figures per person", why:"It doesn’t matter which number is lower. The two figures have different denominators, so each one answers a different question."}
    ]},
    /* ---- Lesson 4 · Absolute and relative risk ---- */
    {id:"t3u1-q10", lesson:"t3u1-l2", level:1, q:"What is an absolute risk difference?", options:[
-     {t:"One risk minus the other, such as 20 minus 15 in 1,000", ok:true, why:"Here the gap is 5 in 1,000. It tells you how many people per 1,000 (or per 100) are affected by the difference."},
-     {t:"The risk in one group divided by the risk in another", why:"That’s the risk ratio, a relative measure."},
-     {t:"The percentage by which the risk fell from its starting level", why:"That’s the relative risk reduction, the gap divided by the starting risk."},
-     {t:"A risk that is certain to happen, with no chance involved", why:"“Absolute” here means a plain difference, not certainty."}
+     {t:"One risk minus the other, such as 20 minus 15 in 1,000", ok:true, why:"In this example, the gap is 5 in 1,000. An absolute risk difference tells you how many people per 1,000 (or per 100) are affected."},
+     {t:"The risk in one group divided by the risk in another", why:"When you divide one risk by another, you get the risk ratio, which is a relative measure."},
+     {t:"The percentage by which the risk fell from its starting level", why:"The gap divided by the starting risk is called the relative risk reduction."},
+     {t:"A risk that is certain to happen, with no chance involved", why:"“Absolute” doesn’t mean certain here. It means the plain difference between two risks."}
    ]},
    {id:"t3u1-q11", lesson:"t3u1-l2", level:2, q:"Mei reads that a treatment “halves the risk” of a condition. In people like her, 4 in 1,000 would get it over ten years without treatment. How many fewer people per 1,000 would get it with treatment?", options:[
-     {t:"2 fewer per 1,000", ok:true, why:"Half of 4 is 2, so the risk goes from 4 to 2 in 1,000: an absolute difference of 2 per 1,000 (an NNT of 500 over ten years)."},
-     {t:"500 fewer per 1,000", why:"500 is the number needed to treat, not the number of cases prevented. Only 4 in 1,000 would get the condition in the first place."},
-     {t:"50 fewer per 1,000", why:"“Halves” is a relative change of 50%. Applied to 4 in 1,000, it means 2 fewer."},
-     {t:"4 fewer per 1,000", why:"That would mean the treatment prevents every case. Halving 4 leaves 2."}
+     {t:"2 fewer per 1,000", ok:true, why:"Half of 4 is 2, so the risk goes from 4 to 2 in 1,000. The absolute difference is 2 per 1,000 (an NNT of 500 over ten years)."},
+     {t:"500 fewer per 1,000", why:"500 is the number needed to treat. It can’t be the number of cases prevented, because only 4 in 1,000 people would get the condition in the first place."},
+     {t:"50 fewer per 1,000", why:"“Halves” is a relative change of 50%, not 50 people. Half of 4 in 1,000 is 2 fewer."},
+     {t:"4 fewer per 1,000", why:"If there were 4 fewer cases, the treatment would prevent every single one. Halving 4 leaves 2."}
    ]},
    {id:"t3u1-q12", lesson:"t3u1-l2", level:2, q:"Over two years, 30 in 1,000 untreated people and 20 in 1,000 treated people had a fall. What is the number needed to treat for two years to prevent one fall?", options:[
-     {t:"100", ok:true, why:"The absolute difference is 10 per 1,000, so 1,000 ÷ 10 = 100."},
-     {t:"33", why:"10 ÷ 30 = a 33% relative reduction. NNT uses the absolute difference: 1,000 ÷ 10."},
-     {t:"10", why:"10 is the absolute difference per 1,000. Its reciprocal, 1,000 ÷ 10, gives the NNT."},
-     {t:"50", why:"1,000 ÷ 20 uses the treated group’s risk instead of the difference between the groups."}
+     {t:"100", ok:true, why:"The absolute difference is 30 − 20 = 10 per 1,000, so the NNT is 1,000 ÷ 10 = 100."},
+     {t:"33", why:"33 comes from the relative reduction (10 ÷ 30 = 33%). For the NNT, use the absolute difference: 1,000 ÷ 10."},
+     {t:"10", why:"10 is the absolute difference per 1,000. To get the NNT, divide 1,000 by it."},
+     {t:"50", why:"1,000 ÷ 20 uses the risk in the treated group. You need the difference between the two groups instead."}
    ]},
    {id:"t3u1-q13", lesson:"t3u1-l2", level:1, q:"“Twice as likely” means the same as…", options:[
-     {t:"A risk ratio of 2, which is a 100% increase", ok:true, why:"Twice the risk is the risk plus 100% of itself: from 5 in 1,000 to 10 in 1,000, for example."},
-     {t:"A 200% increase", why:"A 200% increase is three times the risk. Twice as likely is 100% more."},
-     {t:"A 2 percentage point increase", why:"Doubling 5 in 1,000 (0.5%) to 10 in 1,000 (1%) is only 0.5 points. A ratio doesn’t tell you the points."},
-     {t:"A 50% chance", why:"“Twice as likely” multiplies an existing risk; it doesn’t set the risk to 50%."}
+     {t:"A risk ratio of 2, which is a 100% increase", ok:true, why:"If something is twice as likely, the original risk is still there and another 100% of it is added. For example, it goes from 5 in 1,000 to 10 in 1,000."},
+     {t:"A 200% increase", why:"With a 200% increase, the risk would be three times as high. Twice as likely is 100% more."},
+     {t:"A 2 percentage point increase", why:"If 5 in 1,000 (0.5%) doubles to 10 in 1,000 (1%), that’s only 0.5 points. A ratio can’t tell you the change in points."},
+     {t:"A 50% chance", why:"“Twice as likely” multiplies a risk that’s already there. It doesn’t set the risk to 50%."}
    ]},
    {id:"t3u1-q14", lesson:"t3u1-l2", level:3, q:"Drug A cuts the risk of a rare condition by 50% (from 2 to 1 in 1,000). Drug B cuts the risk of a common condition by 20% (from 100 to 80 in 1,000). Which prevents more cases per 1,000 people treated?", options:[
-     {t:"Drug B: 20 fewer cases per 1,000, against Drug A’s 1", ok:true, why:"The absolute differences are 100 − 80 = 20 and 2 − 1 = 1. Drug B has the smaller relative effect but the bigger absolute benefit, because its condition is far more common."},
-     {t:"Drug A, because 50% is more than 20%", why:"50% of a tiny risk is still tiny: one case per 1,000. Compare absolute differences."},
-     {t:"They are the same, because both cut the risk", why:"They cut it by very different amounts in absolute terms: 1 against 20 per 1,000."},
-     {t:"It can’t be worked out without the risk ratios", why:"You have everything you need: subtract the treated risk from the untreated risk for each drug."}
+     {t:"Drug B: 20 fewer cases per 1,000, against Drug A’s 1", ok:true, why:"The absolute differences are 100 − 80 = 20 for Drug B and 2 − 1 = 1 for Drug A. Drug B has the smaller relative effect, but it prevents more cases because its condition is far more common."},
+     {t:"Drug A, because 50% is more than 20%", why:"Half of a tiny risk is still tiny. Here it’s one case per 1,000. Compare the absolute differences."},
+     {t:"They are the same, because both cut the risk", why:"In absolute terms, the two drugs cut the risk by very different amounts: 1 against 20 per 1,000."},
+     {t:"It can’t be worked out without the risk ratios", why:"You already have all the numbers you need. For each drug, subtract the treated risk from the untreated risk."}
    ]},
    {id:"t3u1-q15", lesson:"t3u1-l2", level:3, q:"An information sheet for a medicine says: “Reduces hip fractures by 40%. Serious side effects in 1 in 200 users.” Before Dmitri can weigh the benefit against the harm, what does he most need?", options:[
-     {t:"His starting risk of a hip fracture over the same period", ok:true, why:"He needs it to turn 40% into a number per 1,000 people. The benefit is relative and the harm absolute. With a baseline of, say, 10 in 1,000, a 40% cut prevents 4 per 1,000, while side effects affect 5 per 1,000 (1 in 200). The baseline decides which is bigger."},
-     {t:"Nothing more: a 40% cut is clearly bigger than a 1 in 200 risk", why:"That compares a relative change with an absolute risk. Put both in the same form first."},
-     {t:"The side-effect rate given as a relative figure, like the benefit", why:"Converting the harm to relative terms would keep them comparable but still hide how many people are affected. The missing piece is the baseline fracture risk."},
-     {t:"The price of the medicine", why:"Cost matters for decisions, but it doesn’t fix the mismatched framing of the benefit and harm."}
+     {t:"His starting risk of a hip fracture over the same period", ok:true, why:"Dmitri needs his starting risk to turn the 40% into a number of people. With a starting risk of, say, 10 in 1,000, a 40% cut prevents 4 fractures per 1,000, while serious side effects hit 5 per 1,000 (1 in 200). With a different starting risk, the benefit could be bigger than the harm."},
+     {t:"Nothing more: a 40% cut is clearly bigger than a 1 in 200 risk", why:"The 40% is a relative change and the 1 in 200 is an absolute risk, so you can’t compare them yet. Put both in the same form first."},
+     {t:"The side-effect rate given as a relative figure, like the benefit", why:"If both figures were relative, Dmitri could compare them, but he still wouldn’t see how many people are affected. He’s missing the starting risk of a fracture."},
+     {t:"The price of the medicine", why:"The price matters when you make a decision, but it doesn’t help here. The benefit and the harm would still be framed in different ways."}
    ]},
    {id:"t3u1-q16", lesson:"t3u1-l2", level:2, q:"A headline says cases of an infection “rose 300%” in a town, from 5 cases. How many cases are there now?", options:[
-     {t:"20", ok:true, why:"A 300% rise adds three times the starting value: 5 + 15 = 20, which is four times the original."},
-     {t:"15", why:"15 is the increase (300% of 5). Add it to the starting 5."},
-     {t:"305", why:"300% is a percentage of the starting value, not 300 extra cases."},
-     {t:"8", why:"That adds 3, as if 300% meant 3 cases. 300% of 5 is 15."}
+     {t:"20", ok:true, why:"A 300% rise adds three times the starting value: 5 + 15 = 20. That’s four times the original number."},
+     {t:"15", why:"15 is only the increase (300% of 5). Add it to the 5 cases at the start."},
+     {t:"305", why:"The 300% is a percentage of the starting value. It doesn’t mean 300 extra cases."},
+     {t:"8", why:"You get 8 if you add 3, as if 300% meant 3 cases. 300% of 5 is 15."}
    ]},
    {id:"t3u1-q17", lesson:"t3u1-l2", level:1, q:"What is the main drawback of reporting **only** a relative change in risk?", options:[
-     {t:"It hides how many people are actually affected", ok:true, why:"A 50% cut could mean 500 fewer cases per 1,000 or 1 fewer per 10,000. That number depends on the starting risk, so without the baseline you can’t tell."},
-     {t:"Relative changes are always calculated wrongly", why:"They can be calculated perfectly. The problem is what they leave out."},
-     {t:"Relative changes can’t be compared between studies", why:"They are often easier to compare between studies. The drawback is for judging practical impact."},
-     {t:"Relative changes are only used for money", why:"They are used for risks, prices, populations and more."}
+     {t:"It hides how many people are actually affected", ok:true, why:"A 50% cut could mean 500 fewer cases per 1,000 or 1 fewer per 10,000. It depends on the starting risk, so you can’t tell without the baseline."},
+     {t:"Relative changes are always calculated wrongly", why:"Relative changes can be calculated without any mistake. The problem is what they leave out."},
+     {t:"Relative changes can’t be compared between studies", why:"Relative changes are often easier to compare between studies. They’re less useful when you want to judge the practical impact."},
+     {t:"Relative changes are only used for money", why:"People use relative changes for risks, prices, populations and more."}
    ]},
    {id:"t3u1-q18", lesson:"t3u1-l2", level:3, q:"A study of a common outcome reports an odds ratio of 3. A journalist writes that the exposure makes the outcome “three times as likely”. Why might this overstate it?", options:[
-     {t:"For common outcomes, odds ratios are further from 1 than risk ratios", ok:true, why:"For example, risks of 50% and 25% give an odds ratio of 3 but a risk ratio of 2. Odds are with ÷ without: 50% gives odds of 1, 25% gives odds of 1/3, and 1 ÷ (1/3) = 3. The risk is only twice as high. The two ratios are close only for rare outcomes."},
-     {t:"Odds ratios are always smaller than risk ratios", why:"For a harmful exposure, the odds ratio is further from 1, so it is larger than the risk ratio, not smaller."},
-     {t:"An odds ratio of 3 means 3 extra cases per 100 people", why:"An odds ratio is relative; it doesn’t give extra cases directly."},
-     {t:"There’s no difference, because “odds” and “risk” are two words for the same thing", why:"Odds compare people with the outcome to people without it; risk compares them to everyone. They differ, especially when the outcome is common."}
+     {t:"For common outcomes, odds ratios are further from 1 than risk ratios", ok:true, why:"For example, risks of 50% and 25% give an odds ratio of 3 but a risk ratio of 2. Odds are the people with the outcome ÷ the people without it, so 50% gives odds of 1 and 25% gives odds of 1/3, and 1 ÷ (1/3) = 3. But the risk is only twice as high. The two ratios are close only for rare outcomes."},
+     {t:"Odds ratios are always smaller than risk ratios", why:"For a harmful exposure, the odds ratio is further from 1 than the risk ratio, so it’s the larger of the two."},
+     {t:"An odds ratio of 3 means 3 extra cases per 100 people", why:"An odds ratio is a relative measure, so it doesn’t tell you directly how many extra cases there are."},
+     {t:"There’s no difference, because “odds” and “risk” are two words for the same thing", why:"Odds compare the people with the outcome to the people without it, and risk compares them to everyone. The two differ, especially when the outcome is common."}
    ]},
    /* ---- Lesson 5 · Mean, median and mode ---- */
    {id:"t3u1-q19", lesson:"t3u1-l3", level:1, q:"Why is the median often preferred to the mean for describing typical incomes?", options:[
-     {t:"A few very high incomes pull the mean up", ok:true, why:"Incomes are right-skewed. The median stays at the middle person and is little affected by extreme values, so it describes the typical case better."},
-     {t:"The median is always larger than the mean", why:"For incomes the median is usually smaller than the mean, because the high values pull the mean up."},
-     {t:"The mean can’t be calculated for money", why:"It can. It just gives a misleading picture of a typical person when the data are skewed."},
-     {t:"The median includes everyone’s income and the mean doesn’t", why:"Both use everyone’s data. The mean adds every value; the median finds the middle one."}
+     {t:"A few very high incomes pull the mean up", ok:true, why:"Incomes are right-skewed. The median stays with the person in the middle and hardly moves when a few people earn a lot, so it describes a typical income better."},
+     {t:"The median is always larger than the mean", why:"With incomes, the median is usually smaller than the mean, because the high values pull the mean up."},
+     {t:"The mean can’t be calculated for money", why:"You can calculate the mean for money. But when the data are skewed, it gives a misleading picture of a typical person."},
+     {t:"The median includes everyone’s income and the mean doesn’t", why:"Both of them use everyone’s income. The mean adds up all the values, and the median finds the middle one."}
    ]},
    {id:"t3u1-q20", lesson:"t3u1-l3", level:2, q:"Seven patients waited 2, 3, 3, 4, 5, 6 and 40 days for an appointment. Which figure best describes a typical wait?", options:[
-     {t:"The median, 4 days", ok:true, why:"Sorted, the middle (4th) value is 4. The mean, 63 ÷ 7 = 9 days, is pulled up by one 40-day wait and is longer than six of the seven waits."},
-     {t:"The mean, 9 days", why:"The mean is correct arithmetic but describes almost nobody: six of seven people waited 6 days or less."},
-     {t:"The mode, 40 days", why:"The mode is the most common value, which here is 3 (it appears twice), not 40."},
-     {t:"The total, 63 days", why:"The total doesn’t describe a typical patient’s wait."}
+     {t:"The median, 4 days", ok:true, why:"When you sort the waits, the middle (4th) value is 4. The mean is 63 ÷ 7 = 9 days, but one 40-day wait pulls it up, so it’s longer than six of the seven waits."},
+     {t:"The mean, 9 days", why:"The mean is calculated correctly, but it describes almost nobody here. Six of the seven people waited 6 days or less."},
+     {t:"The mode, 40 days", why:"The mode is the most common value. Here that’s 3, which appears twice, and not 40."},
+     {t:"The total, 63 days", why:"63 days is all the waits added together, so it doesn’t tell you how long a typical patient waited."}
    ]},
    {id:"t3u1-q21", lesson:"t3u1-l3", level:1, q:"In data skewed to the right (a long tail of high values), how do the mean and median usually compare?", options:[
-     {t:"The mean is higher than the median", ok:true, why:"The high values in the tail pull the mean toward them; the median stays near the middle of the bulk."},
-     {t:"The median is higher than the mean", why:"That is usual for left-skewed data, with a long tail of low values."},
-     {t:"They are always equal", why:"They are close only for roughly symmetric data."},
-     {t:"It is impossible to say anything in general", why:"Right skew has a typical, though not universal, signature: mean above median."}
+     {t:"The mean is higher than the median", ok:true, why:"The high values in the tail pull the mean toward them, while the median stays near the middle, where most of the values are."},
+     {t:"The median is higher than the mean", why:"The median is usually higher in left-skewed data, which have a long tail of low values."},
+     {t:"They are always equal", why:"The mean and the median are close only when the data are roughly symmetric."},
+     {t:"It is impossible to say anything in general", why:"There is a typical pattern, even if it doesn’t hold every time: with right skew, the mean is above the median."}
    ]},
    {id:"t3u1-q25", lesson:"t3u1-l3", level:2, q:"A festival organizer wants to estimate the total amount of food needed for 5,000 visitors. Which summary of past visitors’ food purchases should she use?", options:[
-     {t:"The mean amount per visitor, because mean × number of visitors = total", ok:true, why:"For totals, the mean is the right average: it includes the big eaters, who really do need food."},
-     {t:"The median, because it isn’t affected by extremes", why:"The median ignores how much the big eaters buy. So median × 5,000 would underestimate the total if purchases are right-skewed."},
-     {t:"The mode, because it’s the most common amount", why:"The most common purchase doesn’t tell you the total."},
-     {t:"The largest purchase, to be safe", why:"Largest × 5,000 would hugely overestimate. The mean gives the expected total."}
+     {t:"The mean amount per visitor, because mean × number of visitors = total", ok:true, why:"To get a total, you need the mean. It includes the big eaters, and they really do need food."},
+     {t:"The median, because it isn’t affected by extremes", why:"The median ignores how much the big eaters buy. If purchases are right-skewed, median × 5,000 would be less food than she needs."},
+     {t:"The mode, because it’s the most common amount", why:"The most common purchase doesn’t tell the organizer how much food all the visitors need together."},
+     {t:"The largest purchase, to be safe", why:"If she planned the largest purchase for all 5,000 visitors, she’d have far too much food. The mean gives the expected total."}
    ]},
    {id:"t3u1-q26", lesson:"t3u1-l3", level:1, q:"Two towns both have an average yearly temperature of 15 °C. What does this tell you about their weather?", options:[
-     {t:"Only the center: one town could stay mild all year while the other has cold winters and hot summers", ok:true, why:"An average says nothing about spread. You need the range or another measure of spread to compare."},
-     {t:"Their weather is the same", why:"Same average, possibly very different spread: 11 to 20 °C in one town and 1 to 30 °C in another."},
-     {t:"Both towns have mild weather all year", why:"A 15 °C average can come from extreme seasons that average out."},
-     {t:"Their coldest months are the same", why:"The average doesn’t tell you the coldest or warmest month."}
+     {t:"Only the center: one town could stay mild all year while the other has cold winters and hot summers", ok:true, why:"An average doesn’t tell you how far the temperatures spread. To compare the towns, you need the range or another measure of spread."},
+     {t:"Their weather is the same", why:"Two towns can have the same average and a very different spread, such as 11 to 20 °C in one and 1 to 30 °C in the other."},
+     {t:"Both towns have mild weather all year", why:"A town with very cold winters and very hot summers can also have an average of 15 °C."},
+     {t:"Their coldest months are the same", why:"The average doesn’t tell you how cold the coldest month is or how warm the warmest one is."}
    ]},
    {id:"t3u1-q27", lesson:"t3u1-l3", level:3, q:"Hana is house-hunting with a budget of 250,000. A website says the average home price in a neighborhood is 400,000, so she rules it out. What should she check first?", options:[
-     {t:"The median and range of prices for homes like the one she wants", ok:true, why:"A few expensive homes can make the mean high, because house prices are right-skewed. Many homes may cost far less than the mean. The median and the prices of similar homes answer her real question."},
-     {t:"Nothing: if the average is 400,000, nothing costs 250,000", why:"An average doesn’t tell you the lowest prices. Many homes could be well below it."},
-     {t:"Whether the average includes homes for rent", why:"Possibly useful, but the bigger issue is that the mean may be pulled up by a few expensive homes."},
-     {t:"The mode, because it is always the most reliable kind of average for prices", why:"No average is always the most reliable, and with prices that are all different there may be no useful mode. The median and similar homes matter more."}
+     {t:"The median and range of prices for homes like the one she wants", ok:true, why:"House prices are right-skewed, so a few expensive homes can make the mean high while many homes cost far less. The median and the prices of similar homes tell Hana whether she can afford one."},
+     {t:"Nothing: if the average is 400,000, nothing costs 250,000", why:"An average doesn’t tell Hana the lowest prices. Many homes could cost much less than 400,000."},
+     {t:"Whether the average includes homes for rent", why:"This might be useful to know, but there’s a bigger issue: a few expensive homes may be pulling the mean up."},
+     {t:"The mode, because it is always the most reliable kind of average for prices", why:"No average is always the most reliable. If all the prices are different, there may be no useful mode. The median and the prices of similar homes will help Hana more."}
    ]},
    /* ---- Lesson 6 · Averages of groups ---- */
    {id:"t3u1-q22", lesson:"t3u1-l8", level:2, q:"A library has two branches. Branch 1: 300 visitors with a mean visit of 20 minutes. Branch 2: 100 visitors with a mean of 40 minutes. What is the mean visit length across all 400 visitors?", options:[
-     {t:"25 minutes", ok:true, why:"(300 × 20 + 100 × 40) ÷ 400 = (6,000 + 4,000) ÷ 400 = 25."},
-     {t:"30 minutes", why:"That’s the unweighted average of 20 and 40, which treats both branches as equal in size."},
-     {t:"60 minutes", why:"Means can’t be added; weight each by its number of visitors."},
-     {t:"20 minutes", why:"That’s Branch 1 alone. Branch 2’s longer visits pull the overall mean up to 25."}
+     {t:"25 minutes", ok:true, why:"Give each branch its real weight: (300 × 20 + 100 × 40) ÷ 400 = (6,000 + 4,000) ÷ 400 = 25."},
+     {t:"30 minutes", why:"30 is the simple average of 20 and 40. It treats both branches as if they had the same number of visitors."},
+     {t:"60 minutes", why:"You can’t add means together. Multiply each one by its number of visitors, and divide the sum by all the visitors."},
+     {t:"20 minutes", why:"20 minutes is the mean for Branch 1 alone. The longer visits at Branch 2 pull the overall mean up to 25."}
    ]},
    {id:"t3u1-q23", lesson:"t3u1-l8", level:3, q:"In the 1986 kidney stone study, open surgery had a higher success rate than keyhole surgery for small stones and for large stones, but a lower rate overall. Why?", options:[
-     {t:"Open surgery was used for many more of the large, harder stones", ok:true, why:"This pulled its overall rate down: 263 of its 350 patients had large stones, against 80 of 350 keyhole patients. Stone size affected both which treatment was chosen and the chance of success: a confounder."},
-     {t:"The study made an arithmetic mistake when adding up the results", why:"The figures are consistent: 81 + 192 = 273 of 350 and 234 + 55 = 289 of 350. This is Simpson’s paradox, not an error."},
-     {t:"Keyhole surgery was better for every type of stone", why:"Within each stone size, open surgery had the higher success rate."},
-     {t:"The two groups had different numbers of patients", why:"Both groups had 350 patients. The issue is how each group’s patients were split between small and large stones."}
+     {t:"Open surgery was used for many more of the large, harder stones", ok:true, why:"Large stones were harder to treat, and 263 of the 350 open surgery patients had them, against 80 of 350 keyhole patients. This pulled the overall rate for open surgery down. Stone size affected both the choice of treatment and the chance of success, so it’s a confounder."},
+     {t:"The study made an arithmetic mistake when adding up the results", why:"The figures add up: 81 + 192 = 273 of 350 and 234 + 55 = 289 of 350. The study shows Simpson’s paradox, and there’s no error in it."},
+     {t:"Keyhole surgery was better for every type of stone", why:"For small stones and for large stones, open surgery had the higher success rate."},
+     {t:"The two groups had different numbers of patients", why:"Both groups had 350 patients. The difference is how many patients in each group had small stones and how many had large ones."}
    ]},
    {id:"t3u1-q24", lesson:"t3u1-l8", level:3, q:"A school’s average exam score rose this year. Ana learns that the school encouraged students expected to do badly not to take the exam. What is the best conclusion?", options:[
-     {t:"The rise may be a composition effect: a different group took the exam", ok:true, why:"The average can rise without anyone doing better: removing lower scorers raises the mean on its own. To judge teaching, you’d compare students like-for-like, or include everyone who would normally have taken it."},
-     {t:"The teaching must have improved, because the school’s average score rose", why:"The average rose, but the group being averaged changed. That alone can explain the rise."},
-     {t:"The average must have been calculated wrongly", why:"The arithmetic may be fine. The problem is which students were included."},
-     {t:"Averages are meaningless and should never be used for schools", why:"Averages are useful when the groups compared are similar. Here, they aren’t."}
+     {t:"The rise may be a composition effect: a different group took the exam", ok:true, why:"If the lower scorers don’t take the exam, the mean goes up even if nobody does better. To judge the teaching, Ana would have to compare similar students, or include everyone who would normally have taken the exam."},
+     {t:"The teaching must have improved, because the school’s average score rose", why:"The average rose, but a different group of students took the exam. This alone can explain the rise."},
+     {t:"The average must have been calculated wrongly", why:"The arithmetic may be fine. The problem is which students took the exam."},
+     {t:"Averages are meaningless and should never be used for schools", why:"Averages are useful when you compare similar groups. The groups here aren’t similar."}
    ]},
    {id:"t3u1-q55", lesson:"t3u1-l8", level:2, q:"Town A has 10,000 people and an unemployment rate of 4%. Town B has 40,000 people and a rate of 9%. What is the rate for both towns together?", options:[
-     {t:"8%", ok:true, why:"Rebuild the counts: 400 + 3,600 = 4,000 unemployed out of 50,000 people, and 4,000 ÷ 50,000 = 8%. Town B is four times bigger, so it pulls the figure toward 9%."},
-     {t:"6.5%", why:"6.5% is the plain average of 4% and 9%. That treats both towns as the same size."},
-     {t:"13%", why:"Rates from different groups can’t be added. Add the counts and divide by all the people."},
-     {t:"9%", why:"9% is Town B alone. Town A’s lower rate still counts, for 10,000 of the 50,000 people."}
+     {t:"8%", ok:true, why:"Go back to the counts: 400 + 3,600 = 4,000 unemployed out of 50,000 people, and 4,000 ÷ 50,000 = 8%. Town B is four times bigger, so it pulls the figure toward 9%."},
+     {t:"6.5%", why:"6.5% is the simple average of 4% and 9%. It treats both towns as if they were the same size."},
+     {t:"13%", why:"You can’t add rates from different groups. Add the counts, then divide by the number of people in both towns."},
+     {t:"9%", why:"9% is the rate for Town B alone. Town A has 10,000 of the 50,000 people, and its lower rate counts too."}
    ]},
    {id:"t3u1-q56", lesson:"t3u1-l8", level:1, q:"In Simpson’s paradox, what is the confounder?", options:[
      {t:"A third factor that affects both which group a case is in and the outcome", ok:true, why:"In the kidney stone study, stone size affected both which surgery patients got and how likely success was."},
-     {t:"An arithmetic mistake in the combined figures", why:"Simpson’s paradox happens with correct arithmetic. The reversal comes from a hidden third factor."},
-     {t:"The group with the most cases", why:"Group size matters, but the confounder is a factor linked to both the grouping and the outcome."},
-     {t:"The overall average of all the groups", why:"The overall figure is where the paradox shows up. The confounder is what causes it."}
+     {t:"An arithmetic mistake in the combined figures", why:"Simpson’s paradox happens even when all the arithmetic is correct. A hidden third factor causes the reversal."},
+     {t:"The group with the most cases", why:"The size of the groups matters, but a confounder is a factor that’s linked to both the grouping and the outcome."},
+     {t:"The overall average of all the groups", why:"You notice the paradox when you look at the overall figure, but the confounder is what causes it."}
    ]},
    {id:"t3u1-q57", lesson:"t3u1-l8", level:3, q:"A hospital’s average patient age falls from 60 to 52 in one year. Lan wonders whether the local population got younger. What should she check first?", options:[
-     {t:"Whether the mix of patients changed, for example a new children’s ward opened", ok:true, why:"An average can move because the group changed: a composition effect. A new group of young patients lowers the mean without anyone getting younger."},
-     {t:"Whether the average was calculated with the right formula", why:"The arithmetic may be fine. The bigger question is whether the same kinds of patients are being averaged."},
-     {t:"Nothing: the average fell, so the patients are younger people from the same population", why:"The patients may be younger, but because a different group is now counted, not because the population changed."},
-     {t:"Whether the median also fell to 52", why:"The median can shift with a changing group too. The first question is whether the group itself changed."}
+     {t:"Whether the mix of patients changed, for example a new children’s ward opened", ok:true, why:"An average can move because the group has changed, which is called a composition effect. If many young patients are added, the mean goes down without anyone getting younger."},
+     {t:"Whether the average was calculated with the right formula", why:"The arithmetic may be fine. It’s more important to ask whether the average still covers the same kinds of patients."},
+     {t:"Nothing: the average fell, so the patients are younger people from the same population", why:"The patients may be younger only because a different group is being counted now. The local population could be the same as before."},
+     {t:"Whether the median also fell to 52", why:"The median can move too when the group changes. Lan should first ask whether the group itself changed."}
    ]},
    /* ---- Lesson 7 · Tests and false alarms ---- */
    {id:"t3u1-q28", lesson:"t3u1-l4", level:1, q:"What is a false positive?", options:[
-     {t:"A test says “yes”, but the true answer is “no”", ok:true, why:"A false alarm: for example, a healthy person whose test says they have a condition."},
-     {t:"A test says “no”, but the true answer is “yes”", why:"That’s a false negative, a miss."},
-     {t:"A test result that is good news", why:"“Positive” here means the test detected something, not that the news is good."},
-     {t:"A positive result that a second test has confirmed", why:"A second test is a way to sort out false positives. A false positive is a positive result that is wrong."}
+     {t:"A test says “yes”, but the true answer is “no”", ok:true, why:"A false positive is a false alarm. For example, a healthy person gets a test result that says they have a condition."},
+     {t:"A test says “no”, but the true answer is “yes”", why:"If the test misses something that’s really there, it’s called a false negative."},
+     {t:"A test result that is good news", why:"“Positive” here means that the test detected something. It doesn’t mean that the news is good."},
+     {t:"A positive result that a second test has confirmed", why:"A second test can help you find the false positives. A false positive is a positive result that’s wrong."}
    ]},
    {id:"t3u1-q29", lesson:"t3u1-l4", level:2, q:"10,000 people are tested. 2% have a condition. The test catches 80% of cases and wrongly flags 10% of people without it. How many **false positives** are there?", options:[
-     {t:"980", ok:true, why:"9,800 people don’t have the condition, and 10% of 9,800 = 980. (There are also 160 true positives, so only 160 of 1,140 positives, about 14%, are real.)"},
-     {t:"1,000", why:"That’s 10% of all 10,000. False positives can only come from the 9,800 who don’t have the condition."},
-     {t:"160", why:"160 is the number of true positives (80% of 200)."},
-     {t:"40", why:"40 is the number of false negatives: the 20% of the 200 cases that the test misses."}
+     {t:"980", ok:true, why:"9,800 people don’t have the condition, and 10% of 9,800 = 980. (There are also 160 true positives. So only 160 of the 1,140 positives, about 14%, are real.)"},
+     {t:"1,000", why:"1,000 is 10% of all 10,000 people. Only the 9,800 people who don’t have the condition can be false positives."},
+     {t:"160", why:"160 is the number of true positives. 200 people have the condition, and the test catches 80% of them."},
+     {t:"40", why:"40 is the number of false negatives. The test misses 20% of the 200 people who have the condition."}
    ]},
    {id:"t3u1-q30", lesson:"t3u1-l4", level:1, q:"A test’s sensitivity is 90%. What does that mean?", options:[
-     {t:"Of people who have the condition, 90% test positive", ok:true, why:"Sensitivity is about people who really have it: the share the test catches."},
-     {t:"Of people who test positive, 90% have the condition", why:"That’s the positive predictive value, which depends on the base rate as well as the test."},
-     {t:"Of people without the condition, 90% test negative", why:"That’s specificity."},
-     {t:"The test is right 90% of the time for everyone", why:"Sensitivity describes only people with the condition. Accuracy for others is a separate figure."}
+     {t:"Of people who have the condition, 90% test positive", ok:true, why:"Sensitivity is only about people who really have the condition. It tells you what share of them the test catches."},
+     {t:"Of people who test positive, 90% have the condition", why:"The share of positive results that are right is called the positive predictive value. It depends on the base rate as well as on the test."},
+     {t:"Of people without the condition, 90% test negative", why:"The share of people without the condition who test negative is called the specificity."},
+     {t:"The test is right 90% of the time for everyone", why:"Sensitivity describes only the people with the condition. There’s a separate figure for how well the test does with everyone else."}
    ]},
    {id:"t3u1-q36", lesson:"t3u1-l4", level:1, q:"Which of these is a natural frequency?", options:[
-     {t:"“15 in every 1,000 people”", ok:true, why:"A count out of a round number of people: easy to picture and to combine with other counts."},
-     {t:"“A probability of 0.015”", why:"Same value, but as a probability. Natural frequencies are counts of people."},
-     {t:"“1.5%”", why:"A percentage. Natural frequencies are counts out of a round number."},
-     {t:"“A risk ratio of 1.5”", why:"A ratio compares two risks; it isn’t a count of people."}
+     {t:"“15 in every 1,000 people”", ok:true, why:"A natural frequency counts people out of a round number, here 15 out of 1,000. You can picture it easily and combine it with other counts."},
+     {t:"“A probability of 0.015”", why:"0.015 has the same value as 15 in 1,000, but it’s written as a probability. Natural frequencies are counts of people."},
+     {t:"“1.5%”", why:"1.5% is a percentage. Natural frequencies are counts out of a round number."},
+     {t:"“A risk ratio of 1.5”", why:"A risk ratio compares two risks, so it isn’t a count of people."}
    ]},
    {id:"t3u1-q58", lesson:"t3u1-l4", level:1, q:"A test’s specificity is 97%. What is its false positive rate?", options:[
-     {t:"3%", ok:true, why:"Specificity is the share of people without the condition who are correctly cleared. The rest get a false alarm: 100% − 97% = 3%."},
-     {t:"97%", why:"97% is the specificity itself: the share correctly cleared. The false positive rate is the rest: 3%."},
-     {t:"0.97%", why:"Take 97% away from 100%, not from 1%: the false positive rate is 3%."},
-     {t:"It can’t be known without the base rate", why:"The false positive rate comes from the specificity alone. The base rate is needed for a different question: how many positives are right."}
+     {t:"3%", ok:true, why:"The specificity is the share of people without the condition who are correctly cleared. All the others get a false alarm: 100% − 97% = 3%."},
+     {t:"97%", why:"97% is the specificity itself, the share of people correctly cleared. The false positive rate is the rest, which is 3%."},
+     {t:"0.97%", why:"You need to take 97% away from 100%, not from 1%. The false positive rate is 3%."},
+     {t:"It can’t be known without the base rate", why:"You can work out the false positive rate from the specificity alone. You’d need the base rate for a different question: how many of the positives are right."}
    ]},
    {id:"t3u1-q59", lesson:"t3u1-l4", level:2, q:"Out of 5,000 people, 100 have a condition. A test catches 80 of them and gives false alarms to 245 of the others. What share of the positive results are right?", options:[
-     {t:"About 25%: 80 of 325 positives", ok:true, why:"All positives: 80 + 245 = 325. Real ones: 80. 80 ÷ 325 ≈ 0.246, so about 25%."},
-     {t:"80%", why:"80% is the sensitivity (80 of the 100 people with the condition). The question asks what share of **positives** are right: 80 ÷ 325."},
-     {t:"About 2%", why:"2% is the base rate (100 of 5,000). Among the positives, the share is much higher: 80 ÷ 325 ≈ 25%."},
-     {t:"About 5%", why:"That is 245 ÷ 5,000, the false alarms as a share of everyone. Divide the true positives by all positives instead."}
+     {t:"About 25%: 80 of 325 positives", ok:true, why:"There are 80 + 245 = 325 positives altogether, and 80 of them are real. 80 ÷ 325 ≈ 0.246, so about 25%."},
+     {t:"80%", why:"80% is the sensitivity (80 of the 100 people with the condition). The question asks what share of the **positives** are right: 80 ÷ 325."},
+     {t:"About 2%", why:"2% is the base rate (100 of 5,000 people). Among the positives, the share is much higher: 80 ÷ 325 ≈ 25%."},
+     {t:"About 5%", why:"5% is 245 ÷ 5,000, the false alarms as a share of everyone. Divide the true positives by all the positives instead."}
    ]},
    /* ---- Lesson 8 · The base rate ---- */
    {id:"t3u1-q31", lesson:"t3u1-l10", level:2, q:"The same test is used in two groups: one where a condition is rare and one where it is common. In which group is a positive result more likely to be correct?", options:[
-     {t:"The group where the condition is common", ok:true, why:"With more real cases, true positives make up a larger share of all positives. With a 20% base rate the lesson’s test is right about 82% of the time; at 1%, about 15%."},
-     {t:"The group where it is rare", why:"When it’s rare, false alarms from the large healthy group outnumber true positives."},
-     {t:"It’s the same in both, because the test is the same", why:"Sensitivity and specificity are the same, but the meaning of a positive depends on the base rate."},
-     {t:"It can’t be known without testing everyone twice", why:"A natural-frequency calculation with the base rate gives the answer."}
+     {t:"The group where the condition is common", ok:true, why:"When there are more real cases, more of the positives are true ones. With a 20% base rate, the lesson’s test is right about 82% of the time. At 1%, it’s about 15%."},
+     {t:"The group where it is rare", why:"When the condition is rare, most people are healthy, and the false alarms from this large group outnumber the true positives."},
+     {t:"It’s the same in both, because the test is the same", why:"The sensitivity and specificity are the same in both groups, but what a positive means depends on the base rate."},
+     {t:"It can’t be known without testing everyone twice", why:"You don’t have to test anyone twice. If you know the base rate, you can work it out with natural frequencies."}
    ]},
    {id:"t3u1-q32", lesson:"t3u1-l10", level:3, q:"Oluwaseun, who has no symptoms, gets a positive result from a screening test described as “95% accurate” for a condition that is rare in people like him. What is the most sensible interpretation?", options:[
-     {t:"It needs a follow-up test: it could well be a false alarm", ok:true, why:"With a rare condition, many positives are false alarms, whatever the accuracy figure. When the base rate is low, false positives from the large healthy group can outnumber true positives. That’s why positive screening results lead to diagnostic tests."},
-     {t:"There is a 95% chance he has the condition, since the test is 95% accurate", why:"That confuses the test’s accuracy with the chance a positive is right. The base rate matters."},
-     {t:"The result is meaningless and can be ignored", why:"A positive does raise the chance he has it. It just doesn’t settle it."},
-     {t:"There is only a 5% chance he has the condition, the test’s error rate", why:"5% is the error rate, not the chance he has it. You need the base rate to work that out."}
+     {t:"It needs a follow-up test: it could well be a false alarm", ok:true, why:"When a condition is rare, false positives from the large healthy group can outnumber the true positives, even with a test called “95% accurate”. This is why people with a positive screening result get a diagnostic test next."},
+     {t:"There is a 95% chance he has the condition, since the test is 95% accurate", why:"The accuracy of the test isn’t the same as the chance that a positive result is right. The base rate matters too."},
+     {t:"The result is meaningless and can be ignored", why:"A positive result does make it more likely that Oluwaseun has the condition. It just doesn’t settle the question."},
+     {t:"There is only a 5% chance he has the condition, the test’s error rate", why:"5% is the test’s error rate, and it doesn’t tell you the chance that Oluwaseun has the condition. You need the base rate to work that out."}
    ]},
    {id:"t3u1-q33", lesson:"t3u1-l10", level:3, q:"A face-recognition camera wrongly matches a random innocent face to a wanted person’s photo 1 time in 10,000. It scans 500,000 faces at a festival. Roughly how many innocent people would it wrongly match?", options:[
-     {t:"About 50", ok:true, why:"500,000 ÷ 10,000 = 50. So a person it matches is one of about 50 innocent matches (plus the wanted person, if they were there), which is why a match alone proves nothing."},
-     {t:"About 1", why:"That assumes the 1 in 10,000 applies to the whole case. It applies to each innocent person, and there are 500,000 of them."},
-     {t:"None, because the chance is so small", why:"A small chance repeated across many people adds up."},
-     {t:"About 10,000", why:"10,000 is the size of the odds, not the number of matches. Divide the population by 10,000."}
+     {t:"About 50", ok:true, why:"500,000 ÷ 10,000 = 50. So a person the camera matches could be any of about 50 innocent people (or the wanted person, if they were there). This is why a match alone proves nothing."},
+     {t:"About 1", why:"The 1 in 10,000 isn’t for the whole festival. It applies to each innocent person, and there are 500,000 of them."},
+     {t:"None, because the chance is so small", why:"The chance is small for one person, but it adds up across many people."},
+     {t:"About 10,000", why:"10,000 comes from the odds (1 in 10,000), so it isn’t the number of matches. Divide the number of faces by 10,000."}
    ]},
    {id:"t3u1-q34", lesson:"t3u1-l10", level:3, q:"A college runs 4,000 honestly written assignments through a copying checker that wrongly flags 0.25% of honest work. How many false accusations should staff expect, and what follows?", options:[
-     {t:"About 10, so a flag should prompt a conversation and other evidence, not a penalty on its own", ok:true, why:"0.25% of 4,000 = 4,000 × 0.0025 = 10. Even a checker that is usually right produces false flags when it checks many assignments."},
-     {t:"None, because 0.25% is so small", why:"A small rate times a large number gives real people: about 10 here."},
-     {t:"About 100", why:"0.25% of 4,000 is 10. 100 would be 2.5%."},
-     {t:"It can’t be estimated without knowing how many assignments were copied", why:"For **honest** essays, the false positive rate alone gives the number of false flags. You’d need the share of copied work only to work out what share of all flags are false."}
+     {t:"About 10, so a flag should prompt a conversation and other evidence, not a penalty on its own", ok:true, why:"0.25% of 4,000 is 4,000 × 0.0025 = 10. Even a checker that’s usually right produces false flags when it checks many assignments."},
+     {t:"None, because 0.25% is so small", why:"The rate is small, but there are 4,000 assignments. About 10 real students would be wrongly flagged."},
+     {t:"About 100", why:"0.25% of 4,000 is 10. You’d get 100 if the rate were 2.5%."},
+     {t:"It can’t be estimated without knowing how many assignments were copied", why:"For **honest** work, the false positive rate is enough to tell you the number of false flags. You’d need the share of copied work only to work out what share of all flags are false."}
    ]},
    {id:"t3u1-q35", lesson:"t3u1-l10", level:2, q:"Suppose a report says most car crashes happen within 10 km of home. Someone concludes that long trips are safer. What’s wrong with this?", options:[
-     {t:"Most driving happens near home, so most crashes would too", ok:true, why:"That would be true even if every kilometer were equally risky. The base rate of driving near home is high. To compare safety, you need crashes per kilometer (or per hour) driven in each setting."},
-     {t:"Nothing: if most crashes are near home, home is more dangerous", why:"That ignores how much driving happens near home. Raw counts follow exposure."},
-     {t:"The report must be wrong, because crashes are random", why:"The report may be accurate. The problem is the conclusion drawn from it."},
-     {t:"Long trips involve faster roads, so the report is irrelevant", why:"Road type may matter, but the main flaw is ignoring exposure: how much driving happens where."}
+     {t:"Most driving happens near home, so most crashes would too", ok:true, why:"People drive a lot near home, so most crashes would happen there even if every kilometer were equally risky. To compare safety, you need the crashes per kilometer (or per hour) driven near home and on long trips."},
+     {t:"Nothing: if most crashes are near home, home is more dangerous", why:"This ignores how much people drive near home. Where there’s more driving, there are more crashes."},
+     {t:"The report must be wrong, because crashes are random", why:"The report may be accurate. The problem is the conclusion that someone drew from it."},
+     {t:"Long trips involve faster roads, so the report is irrelevant", why:"The type of road may matter, but the main mistake is ignoring exposure, which means how much driving happens in each place."}
    ]},
    {id:"t3u1-q60", lesson:"t3u1-l10", level:2, q:"In Lan’s inbox, 60% of emails are spam. In Kenji’s, 1% are. They use the same spam filter. Whose filter warnings are more likely to be right?", options:[
-     {t:"Lan’s, because spam is common in her inbox", ok:true, why:"With a high base rate, true flags far outnumber false alarms. In Kenji’s inbox there are so few spam emails that false alarms make up a bigger share of the flags."},
-     {t:"Kenji’s, because his inbox is cleaner", why:"A clean inbox means few spam emails to catch, so false alarms on real emails make up a bigger share of the warnings."},
-     {t:"Both the same, because it is the same filter", why:"Sensitivity and false positive rate are the same, but the share of right warnings depends on the base rate."},
-     {t:"Neither: spam filters are never right", why:"Filters are often right. How often a warning is right depends on how common spam is."}
+     {t:"Lan’s, because spam is common in her inbox", ok:true, why:"In Lan’s inbox, there’s so much spam that the correct warnings far outnumber the false alarms. Kenji gets so few spam emails that false alarms make up a bigger share of his warnings."},
+     {t:"Kenji’s, because his inbox is cleaner", why:"Kenji’s clean inbox has few spam emails to catch, so false alarms on real emails make up a bigger share of his warnings."},
+     {t:"Both the same, because it is the same filter", why:"The sensitivity and the false positive rate are the same, but the share of warnings that are right depends on the base rate."},
+     {t:"Neither: spam filters are never right", why:"Spam filters are often right. How often a warning is right depends on how common spam is."}
    ]},
    /* ---- Lesson 9 · Big numbers and real money ---- */
    {id:"t3u1-q37", lesson:"t3u1-l5", level:1, q:"In English today, a billion is…", options:[
-     {t:"A thousand million (10⁹)", ok:true, why:"1,000,000,000. A trillion is a thousand billion (10¹²)."},
-     {t:"A million million (10¹²)", why:"That’s an English trillion, and the meaning of Spanish billón or German Billion."},
-     {t:"A hundred million (10⁸)", why:"Too small by a factor of ten."},
-     {t:"Ten million (10⁷)", why:"Too small by a factor of a hundred."}
+     {t:"A thousand million (10⁹)", ok:true, why:"A billion is 1,000,000,000. A trillion is a thousand times bigger (10¹²)."},
+     {t:"A million million (10¹²)", why:"A million million is a trillion in English. It’s also what Spanish billón and German Billion mean."},
+     {t:"A hundred million (10⁸)", why:"A hundred million is ten times too small."},
+     {t:"Ten million (10⁷)", why:"Ten million is a hundred times too small."}
    ]},
    {id:"t3u1-q38", lesson:"t3u1-l5", level:2, q:"A country of 40 million people announces a 2 billion program for one year. How much is that per person?", options:[
-     {t:"50", ok:true, why:"2,000,000,000 ÷ 40,000,000 = 50 per person for the year."},
-     {t:"5", why:"Check the zeros: 2 billion has nine zeros, 40 million has seven. (2 × 10⁹) ÷ (4 × 10⁷) = 50."},
-     {t:"500", why:"Too large by ten times. 2,000,000,000 ÷ 40,000,000 = 50."},
-     {t:"50,000", why:"That would need 2 trillion. 2 billion ÷ 40 million is 50."}
+     {t:"50", ok:true, why:"Divide the cost by the number of people: 2,000,000,000 ÷ 40,000,000 = 50 per person for the year."},
+     {t:"5", why:"Check the zeros: 2 billion has nine, and 40 million has seven. (2 × 10⁹) ÷ (4 × 10⁷) = 50."},
+     {t:"500", why:"500 is ten times too large. 2,000,000,000 ÷ 40,000,000 = 50."},
+     {t:"50,000", why:"For 50,000 per person, the program would have to cost 2 trillion. 2 billion ÷ 40 million is 50."}
    ]},
    {id:"t3u1-q39", lesson:"t3u1-l5", level:2, q:"A price index was 120 in one year and 150 now. What is 1,000 from that year worth in today’s money?", options:[
-     {t:"1,250", ok:true, why:"1,000 × 150 ÷ 120 = 1,250. Prices rose by a quarter, so you need 1,250 today to buy what 1,000 bought then."},
-     {t:"800", why:"That divides by the new index and multiplies by the old one (1,000 × 120 ÷ 150), which converts in the wrong direction."},
-     {t:"1,030", why:"Adding the 30-point difference treats index points as money. Use the ratio 150 ÷ 120."},
-     {t:"1,500", why:"That multiplies by 1.5 (150 ÷ 100), assuming the old index was 100. It was 120."}
+     {t:"1,250", ok:true, why:"Multiply by the new index and divide by the old one: 1,000 × 150 ÷ 120 = 1,250. Prices rose by a quarter, so today you need 1,250 to buy what 1,000 bought then."},
+     {t:"800", why:"You get 800 if you divide by the new index and multiply by the old one (1,000 × 120 ÷ 150). This converts the money in the wrong direction."},
+     {t:"1,030", why:"You get 1,030 if you add the 30-point difference, but index points aren’t money. Use the ratio 150 ÷ 120."},
+     {t:"1,500", why:"You get 1,500 if you multiply by 1.5 (150 ÷ 100), as if the old index were 100. It was 120."}
    ]},
    {id:"t3u1-q40", lesson:"t3u1-l5", level:1, q:"What is the difference between a nominal and a real amount of money?", options:[
-     {t:"Nominal is the amount at the time; real is adjusted for inflation", ok:true, why:"Adjusting lets you compare different years. Real amounts are expressed in the money of one chosen year, using a price index."},
-     {t:"Nominal is cash in your hand; real is money held in a bank account", why:"Both terms can apply to any money. The difference is inflation adjustment."},
-     {t:"Nominal is an estimated amount; real is an exact count of money", why:"Both can be exact or estimated. Real means inflation-adjusted."},
-     {t:"Real is the amount after tax", why:"After-tax amounts are “net”. Real means adjusted for price changes."}
+     {t:"Nominal is the amount at the time; real is adjusted for inflation", ok:true, why:"A nominal amount is the one that was paid at the time. A real amount uses a price index to show the value in the money of one chosen year, so you can compare different years."},
+     {t:"Nominal is cash in your hand; real is money held in a bank account", why:"You can use both terms for cash and for money in the bank. The difference is whether the amount is adjusted for inflation."},
+     {t:"Nominal is an estimated amount; real is an exact count of money", why:"Both kinds of amount can be exact or estimated. “Real” means adjusted for inflation."},
+     {t:"Real is the amount after tax", why:"An amount after tax is called “net”. “Real” means adjusted for price changes."}
    ]},
    {id:"t3u1-q44", lesson:"t3u1-l5", level:3, q:"Sione earned 25,000 when a price index was 80. Now he earns 35,000 and the index is 120. How has his pay changed in real terms?", options:[
-     {t:"It fell: 25,000 then is worth 37,500 in today’s money, so 35,000 buys about 6.7% less", ok:true, why:"25,000 × 120 ÷ 80 = 37,500. (35,000 − 37,500) ÷ 37,500 ≈ −6.7%. A 40% nominal rise didn’t keep up with 50% inflation."},
-     {t:"It rose by 40%", why:"That’s the nominal rise (10,000 ÷ 25,000). Prices rose 50% (120 ÷ 80), so in real terms his pay fell."},
-     {t:"It rose by 10,000", why:"That’s the nominal difference. Adjusting for inflation shows a real fall."},
-     {t:"It stayed the same in real terms", why:"His pay would need to be 37,500 to keep the same buying power."}
+     {t:"It fell: 25,000 then is worth 37,500 in today’s money, so 35,000 buys about 6.7% less", ok:true, why:"Convert the old pay first: 25,000 × 120 ÷ 80 = 37,500. Then (35,000 − 37,500) ÷ 37,500 ≈ −6.7%. Sione’s pay rose 40% in nominal terms, but prices rose 50%."},
+     {t:"It rose by 40%", why:"40% is the nominal rise (10,000 ÷ 25,000). Prices rose 50% (120 ÷ 80), so in real terms Sione’s pay fell."},
+     {t:"It rose by 10,000", why:"10,000 is the nominal difference. If you adjust for inflation, Sione’s pay fell."},
+     {t:"It stayed the same in real terms", why:"To buy as much as before, Sione would have to earn 37,500 now."}
    ]},
    {id:"t3u1-q45", lesson:"t3u1-l5", level:2, q:"A German report says a project costs “3 Milliarden Euro”. How should it be translated into English?", options:[
-     {t:"3 billion euros", ok:true, why:"German Milliarde means 10⁹, an English billion."},
-     {t:"3 million euros", why:"Milliarde is a thousand million, not a million (Million in German)."},
-     {t:"3 trillion euros", why:"That would be German Billionen (10¹²)."},
-     {t:"300 million euros", why:"No reading of Milliarde gives this; it’s 10⁹."}
+     {t:"3 billion euros", ok:true, why:"The German word Milliarde means 10⁹, which is a billion in English."},
+     {t:"3 million euros", why:"A Milliarde is a thousand million. The German word for a million is Million."},
+     {t:"3 trillion euros", why:"3 trillion would be 3 Billionen in German (10¹²)."},
+     {t:"300 million euros", why:"Milliarde never means a hundred million. It’s 10⁹."}
    ]},
    /* ---- Lesson 10 · How sure, who is missing ---- */
    {id:"t3u1-q41", lesson:"t3u1-l9", level:3, q:"Kenji sees a headline: “Support for the plan jumps from 38% to 40%.” Each poll had a margin of error of about ±3 points. What is the fairest summary?", options:[
-     {t:"Support may be unchanged: 2 points is within the margin of error", ok:true, why:"Each poll could be about 3 points off by chance alone, and the uncertainty of a change between two polls is even larger. A 2-point change can easily be noise."},
-     {t:"Support has definitely risen by 2 points", why:"The change is smaller than either poll’s margin of error, so chance can explain it."},
-     {t:"Support has risen by 5%", why:"2 ÷ 38 ≈ 5% relative, but the bigger point is that the change may not be real at all."},
-     {t:"The polls are useless, because their margin of error is bigger than the change", why:"They give useful ranges. They just can’t detect a change this small."}
+     {t:"Support may be unchanged: 2 points is within the margin of error", ok:true, why:"Each poll could be about 3 points off by chance alone, and a change between two polls is even less certain. A 2-point change can easily be noise."},
+     {t:"Support has definitely risen by 2 points", why:"The change is smaller than the margin of error of either poll, so chance can explain it."},
+     {t:"Support has risen by 5%", why:"The relative change is 2 ÷ 38 ≈ 5%, but there’s a bigger problem: support may not have changed at all."},
+     {t:"The polls are useless, because their margin of error is bigger than the change", why:"The polls still give a useful range. They just can’t detect a change this small."}
    ]},
    {id:"t3u1-q42", lesson:"t3u1-l9", level:2, q:"The US monthly jobs estimate has a 90% confidence interval of about ±120,000 for the monthly change. One month it reports a rise of 300,000. What can you say?", options:[
-     {t:"Jobs very likely rose: the interval, 180,000 to 420,000, is entirely above zero", ok:true, why:"300,000 − 120,000 = 180,000 and 300,000 + 120,000 = 420,000. The exact size is uncertain and may be revised, but a rise is clear."},
-     {t:"Exactly 300,000 jobs were added", why:"300,000 is the central estimate; the true change could be anywhere in a wide range, and it will be revised."},
-     {t:"Nothing can be said, because a survey estimate this uncertain can’t show a rise", why:"A change this large is well outside the uncertainty. The survey can’t pin the exact number, but it can show the direction."},
-     {t:"Jobs could have fallen", why:"The whole interval is above zero, so the data don’t fit a fall."}
+     {t:"Jobs very likely rose: the interval, 180,000 to 420,000, is entirely above zero", ok:true, why:"The interval runs from 300,000 − 120,000 = 180,000 to 300,000 + 120,000 = 420,000. We don’t know the exact size of the rise, and it may be revised, but jobs clearly rose."},
+     {t:"Exactly 300,000 jobs were added", why:"300,000 is the estimate in the middle. The true change could be anywhere in a wide range, and the figure will be revised."},
+     {t:"Nothing can be said, because a survey estimate this uncertain can’t show a rise", why:"This change is much larger than the uncertainty. The survey can’t give the exact number, but it can show the direction."},
+     {t:"Jobs could have fallen", why:"The whole interval is above zero, so a fall doesn’t fit the data."}
    ]},
    {id:"t3u1-q43", lesson:"t3u1-l9", level:3, q:"Tomás reads: “90% of the restaurants on this street have been open more than ten years, so restaurants here rarely fail.” What’s the flaw?", options:[
-     {t:"Survivorship bias: failed restaurants aren’t there to be counted", ok:true, why:"Only survivors are visible. To know the failure rate, you’d count all restaurants that opened there, including those that closed."},
-     {t:"90% is too high to be believable", why:"The figure may be accurate. The problem is what it’s used to conclude."},
-     {t:"Ten years is too short a period", why:"Any period has the same problem: failed restaurants are missing from the count."},
-     {t:"There is no flaw; long-lasting restaurants show the street is a safe bet", why:"The street could see many openings fail within a year; those wouldn’t be in today’s count."}
+     {t:"Survivorship bias: failed restaurants aren’t there to be counted", ok:true, why:"On this street, you see only the restaurants that survived. To know how many fail, Tomás would have to count all the restaurants that opened there, including those that closed."},
+     {t:"90% is too high to be believable", why:"The 90% may be accurate. The problem is the conclusion that restaurants here rarely fail."},
+     {t:"Ten years is too short a period", why:"The problem is the same with any period: the restaurants that failed are missing from the count."},
+     {t:"There is no flaw; long-lasting restaurants show the street is a safe bet", why:"Many restaurants on this street could open and fail within a year, and they wouldn’t be in today’s count."}
    ]},
    {id:"t3u1-q61", lesson:"t3u1-l9", level:1, q:"A poll has a margin of error of ±3 points. What does that margin cover?", options:[
-     {t:"Only chance in which people happened to be picked for the sample", ok:true, why:"It measures sampling chance. It doesn’t cover refusals, badly worded questions or people who were never on the list."},
-     {t:"Every possible kind of error in the poll", why:"Errors from refusals, wording or missing groups are not included, and they can be bigger."},
-     {t:"People who refused to answer", why:"Refusals are a separate problem that the margin of error doesn’t include."},
-     {t:"How much opinion will change before the vote", why:"The margin describes the poll at the time it was taken, not future changes."}
+     {t:"Only chance in which people happened to be picked for the sample", ok:true, why:"The margin of error covers only the luck of which people were picked. It doesn’t include people who refused, badly worded questions, or people who were never on the list."},
+     {t:"Every possible kind of error in the poll", why:"The margin doesn’t include errors from refusals, wording or missing groups, and those errors can be bigger."},
+     {t:"People who refused to answer", why:"When people refuse to answer, that’s a separate problem, and the margin of error doesn’t include it."},
+     {t:"How much opinion will change before the vote", why:"The margin describes the poll at the time it was taken. It can’t tell you how opinions will change later."}
    ]},
    {id:"t3u1-q62", lesson:"t3u1-l9", level:3, q:"A city council says: “Litter fines up 50% since last year!” Over the last five years the fines were 200, 180, 120, 100 and 150. What is the fairest comment?", options:[
-     {t:"It rose from the lowest year, and is still below the first year’s 200", ok:true, why:"From 100 to 150 is a 50% rise, but 150 is below the 200 of the first year. Comparing with the lowest year makes the rise look bigger."},
-     {t:"The claim is false, because going from 100 to 150 is a rise of 50 fines, not of 50%", why:"(150 − 100) ÷ 100 = 0.5, so “up 50%” is correct arithmetic. The problem is the choice of starting year."},
-     {t:"Fines are clearly rising fast", why:"One rise from an unusually low year doesn’t make a trend. Over five years, fines fell."},
-     {t:"Nothing can be said without the population", why:"A population would help, but the series already shows the claim leaves out the longer picture."}
+     {t:"It rose from the lowest year, and is still below the first year’s 200", ok:true, why:"Going from 100 to 150 is a 50% rise, but 150 is still below the first year’s 200. The rise looks bigger because the council compares with the lowest year."},
+     {t:"The claim is false, because going from 100 to 150 is a rise of 50 fines, not of 50%", why:"(150 − 100) ÷ 100 = 0.5, so “up 50%” is calculated correctly. The problem is which year the council chose to start from."},
+     {t:"Fines are clearly rising fast", why:"One rise after an unusually low year isn’t a trend. Over the five years, fines fell."},
+     {t:"Nothing can be said without the population", why:"The population would help, but the five numbers already show that the claim leaves out the longer picture."}
    ]},
    {id:"t3u1-q63", lesson:"t3u1-l9", level:3, q:"A course website shows reviews only from students who finished the course. 9 of its 10 reviews give 5 stars. What should Fatima ask before she signs up?", options:[
-     {t:"How many students started the course and didn’t finish", ok:true, why:"Only the students who finished are in the reviews. If many people dropped out, the 5-star reviews describe the survivors, not a typical new student."},
-     {t:"Whether 9 of 10 is a good score", why:"9 of 10 sounds good, but it describes only the survivors. The missing group is the students who quit."},
-     {t:"Whether the reviews are written in good English", why:"How the reviews are written doesn’t tell her who is missing from them."},
-     {t:"Nothing: reviews from real students can be trusted", why:"They may be honest, but they come only from people who finished. That is survivorship bias."}
+     {t:"How many students started the course and didn’t finish", ok:true, why:"The website shows only students who finished. If many people dropped out, the 5-star reviews don’t tell Fatima what a typical new student can expect."},
+     {t:"Whether 9 of 10 is a good score", why:"9 of 10 sounds good, but it describes only the students who finished. The ones who quit are missing."},
+     {t:"Whether the reviews are written in good English", why:"The language of the reviews doesn’t tell Fatima which students are missing from them."},
+     {t:"Nothing: reviews from real students can be trusted", why:"The reviews may be honest, but they come only from people who finished the course. This is survivorship bias."}
    ]},
   ]
 });

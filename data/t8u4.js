@@ -37,12 +37,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "A language that is spoken only in poor countries",
-     "why": "The word is about data, not about countries. Rich countries have such languages too."
+     "why": "The word is about data and not about countries. Rich countries have low-resource languages too."
     },
     {
      "t": "One for which little data has been collected",
      "ok": true,
-     "why": "It describes collections, and not the language or its speakers."
+     "why": "The word describes the collections of data. It doesn’t describe the language or its speakers."
     },
     {
      "t": "A language with a small number of words",
@@ -50,7 +50,7 @@ ICA.addUnit({
     },
     {
      "t": "A language that no school teaches any more",
-     "why": "It may be taught and still have little data."
+     "why": "Schools may teach a language even when there’s little data for it."
     }
    ]
   },
@@ -63,11 +63,11 @@ ICA.addUnit({
     {
      "t": "It tells visitors how a community wants its material to be treated",
      "ok": true,
-     "why": "The label speaks where copyright has nothing to say."
+     "why": "Copyright often doesn’t cover this material, so the label says what the community wants."
     },
     {
      "t": "It shows the price of a recording in a museum shop",
-     "why": "Labels are about respect and use, not about sales."
+     "why": "The labels are about respect and use. They have nothing to do with prices."
     },
     {
      "t": "It makes a museum give the material back",
@@ -75,7 +75,7 @@ ICA.addUnit({
     },
     {
      "t": "It proves that a story is older than a hundred years",
-     "why": "Age isn’t its subject."
+     "why": "A label doesn’t say anything about how old a story is."
     }
    ]
   },
@@ -91,16 +91,16 @@ ICA.addUnit({
     },
     {
      "t": "Selling it in several countries at the same time",
-     "why": "That’s business. It says nothing about how the page is built."
+     "why": "Selling is business. It doesn’t say anything about how the page is built."
     },
     {
      "t": "Building it so that it can be adapted later",
      "ok": true,
-     "why": "It leaves room for longer text, other dates and other scripts."
+     "why": "A page that’s built this way has room for longer text, other dates and other scripts."
     },
     {
      "t": "Using English words that people everywhere understand",
-     "why": "It would leave many readers out."
+     "why": "Many people can’t read English words, so the page would leave them out."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The melody of the song",
-     "why": "It’s in the recording itself."
+     "why": "You can hear the melody in the recording itself."
     },
     {
      "t": "The noise of the rain outside",
-     "why": "You can hear it. It’s part of the sound."
+     "why": "You can hear the rain, because it’s part of the sound."
     },
     {
      "t": "The exact words of the refrain",
-     "why": "They’re in the recording, and a transcript can be a file of its own."
+     "why": "You can hear the words in the recording, and a transcript can be a file of its own."
     },
     {
      "t": "Who may listen to it",
      "ok": true,
-     "why": "Nobody can guess this later, so it has to be written down."
+     "why": "Nobody can guess this later, so somebody has to write it down."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "The Telugu message costs 1.9 times as much",
      "ok": true,
-     "why": "380 ÷ 200 = 1.9. The price per piece is equal, and the number of pieces isn’t."
+     "why": "380 ÷ 200 = 1.9. Each token costs the same, but the Telugu message needs more of them."
     },
     {
      "t": "Both messages cost the same",
-     "why": "That would be true only if both took the same number of tokens."
+     "why": "They’d cost the same only if both took the same number of tokens."
     },
     {
      "t": "The Telugu message is 180 times more expensive",
-     "why": "180 is the difference in tokens, and not how many times as many."
+     "why": "180 is the difference in tokens. The question is how many times as much the message costs, so divide."
     },
     {
      "t": "The English message is longer",
-     "why": "It may look longer or shorter. The system needs fewer pieces for it."
+     "why": "The English message may look longer or shorter. The system just needs fewer tokens for it."
     }
    ]
   },
@@ -162,7 +162,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Greenlandic isn’t an official language",
-     "why": "It is the official language of Greenland."
+     "why": "Greenlandic is the official language of Greenland."
     },
     {
      "t": "The project cost more money than the English one",
@@ -171,11 +171,11 @@ ICA.addUnit({
     {
      "t": "There was no active community, and wrong machine text could harm the language",
      "ok": true,
-     "why": "Hardly any speakers took part, and bad text kept coming."
+     "why": "Hardly any speakers took part, and bad text kept coming in."
     },
     {
      "t": "The government of Greenland had started an encyclopedia of its own on the same day",
-     "why": "Nothing like this was reported."
+     "why": "Nobody reported anything like this."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You have borrowed 1 book(s).”",
-     "why": "Many languages change the word in more than one way."
+     "why": "Many languages change a word in more than one way, so “(s)” doesn’t help their translators."
     },
     {
      "t": "“Books borrowed: 1”",
      "ok": true,
-     "why": "No word depends on the number any more."
+     "why": "In this version, no word depends on the number any more."
     },
     {
      "t": "“You have borrowed one books.”",
-     "why": "The number is now a word, and the sentence is still wrong."
+     "why": "The number is a word now, but the sentence is still wrong."
     },
     {
      "t": "“You have borrowed some books.”",
-     "why": "It’s correct, but the member wanted to know how many."
+     "why": "The sentence is correct, but the member wanted to know how many books they have."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Publish it, because the translator surely checked it",
-     "why": "Everybody makes slips, and phone numbers are easy to mix up."
+     "why": "Everybody makes small mistakes, and phone numbers are easy to mix up."
     },
     {
      "t": "Ask the translator to do it once more from the beginning",
-     "why": "There’s no reason for that yet."
+     "why": "You don’t know yet whether anything is wrong, so there’s no reason to ask for that."
     },
     {
      "t": "Shorten it until it’s as long as the English text",
-     "why": "A different length is normal, and you’d cut something that you can’t read."
+     "why": "A translation often has a different length. You’d also cut something that you can’t read."
     },
     {
      "t": "Compare the numbers, names and lines with your own text",
      "ok": true,
-     "why": "You can do this in any language, before a reader spends time on it."
+     "why": "You can do this in any language, and it saves your reader time."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add 3,000 more words to the app",
-     "why": "The words aren’t what’s missing."
+     "why": "The app has enough words. The teenagers don’t need more of them to start talking."
     },
     {
      "t": "Send all teenagers a weekly test from the app",
-     "why": "It may raise the number of clicks. It doesn’t start a conversation."
+     "why": "A test may bring more clicks, but it doesn’t start a conversation."
     },
     {
      "t": "Ask teenagers what they do together, and start a music or game group in the language",
      "ok": true,
-     "why": "It begins with people who talk to each other. A tool can follow."
+     "why": "This plan begins with people who talk to each other. A tool can follow later."
     },
     {
      "t": "Translate the app’s menu into English, so that more people around the world can download it",
-     "why": "That would bring other users, and not more talk among these teenagers."
+     "why": "The app would get other users, but these teenagers wouldn’t talk more with each other."
     }
    ]
   },
@@ -263,19 +263,19 @@ ICA.addUnit({
     {
      "t": "What the recordings are for, who controls them, and whether parents agree",
      "ok": true,
-     "why": "Voices of children are data about children. The tablets don’t change that."
+     "why": "Children’s voices are data about children, and free tablets don’t change that."
     },
     {
      "t": "Which color the tablets have, and how fast they are",
-     "why": "Useful for the tablets, but not for the main question."
+     "why": "It’s useful to know this about the tablets, but it doesn’t answer the main question."
     },
     {
      "t": "Whether the pupils speak clearly enough for the company",
-     "why": "It looks at the matter from the company’s side only."
+     "why": "This question looks at the matter only from the company’s side."
     },
     {
      "t": "How to say thank you, because refusing a free gift would be rude",
-     "why": "A kind “not yet” is always allowed."
+     "why": "The school can always say a kind “not yet”."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A photo of the team, with people from 15 countries",
-     "why": "It’s good to see, and it doesn’t show how the system works."
+     "why": "The photo is nice to see, but it doesn’t show how the system works."
     },
     {
      "t": "Token counts and quality scores for the same texts in many languages",
      "ok": true,
-     "why": "It compares the same content, so differences can’t hide."
+     "why": "These numbers compare the same content in many languages, so you’d see any differences."
     },
     {
      "t": "The number of languages in the menu",
-     "why": "A menu says nothing about cost or quality."
+     "why": "A menu doesn’t tell you anything about cost or quality."
     },
     {
      "t": "A letter from a happy customer who writes in English every day",
-     "why": "It’s one language, and the one that usually works best."
+     "why": "The letter is about only one language, and English usually works best."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Thank the reader and publish, since the translation is correct",
-     "why": "The page would turn people away with correct sentences."
+     "why": "The sentences are correct, but the page would still turn people away."
     },
     {
      "t": "Tell the reader that this isn’t what the text says",
-     "why": "The reader has just told you what it says to them."
+     "why": "The reader has just told you what the text says to them, so take it seriously."
     },
     {
      "t": "Ask ten more people until most of them would come",
-     "why": "More readers are welcome, but you already know what to fix."
+     "why": "You can ask more readers, but you already know what to fix."
     },
     {
      "t": "Add “Open to everybody” to both pages, and ask again",
      "ok": true,
-     "why": "The gap is in the message, so both languages need the line."
+     "why": "Your message doesn’t say who can come, so both languages need this line."
     }
    ]
   }
@@ -534,22 +534,22 @@ ICA.addUnit({
       [
        "A phone line that writes down what callers say",
        "Recordings with their written text",
-       "That’s labeled speech. Somebody listened and typed."
+       "For labeled speech, somebody listened to the recordings and typed what they heard."
       ],
       [
        "A tool that turns the notice into another language",
        "The same texts in both languages, lined up",
-       "Translation systems learn from pairs of sentences."
+       "Translation systems learn from pairs of sentences that mean the same."
       ],
       [
        "A keyboard that finishes words",
        "A lot of plain text",
-       "Prediction counts what usually follows what."
+       "To finish a word, the keyboard counts what usually comes next in real text."
       ],
       [
        "A spelling list for a language class",
        "A dictionary made with speakers",
-       "It needs care more than size."
+       "The list doesn’t have to be big, but the words must be right."
       ]
      ]
     },
@@ -566,17 +566,17 @@ ICA.addUnit({
       {
        "v": 88,
        "tol": 0.6,
-       "why": "That’s the percentage in Group 0. The question asks for the number of languages in the other groups."
+       "why": "88 is the percentage in Group 0. The question asks for the number of languages in the other groups."
       },
       {
        "v": 2191,
        "tol": 0.5,
-       "why": "That’s Group 0 itself. Take it away from the total."
+       "why": "2,191 is Group 0 itself. Take it away from the total."
       },
       {
        "v": 12,
        "tol": 0.6,
-       "why": "That’s close to the percentage of the other groups. The question asks for the number of languages."
+       "why": "12 is close to the percentage of the other groups. The question asks for the number of languages."
       }
      ]
     },
@@ -593,32 +593,32 @@ ICA.addUnit({
       {
        "t": "For 70 years, schools allowed only another language",
        "b": 0,
-       "why": "People who never learned to write their language leave little text."
+       "why": "If people never learned to write their language, they leave little text in it."
       },
       {
        "t": "Its grammar has many word endings",
        "b": 1,
-       "why": "Finnish has many endings too, and a lot of data. Grammar doesn’t stop people from writing."
+       "why": "Finnish has many endings too, and it has a lot of data. Grammar doesn’t stop people from writing."
       },
       {
        "t": "No phone had a keyboard for it until recently",
        "b": 0,
-       "why": "Without a keyboard, messages were written in another language."
+       "why": "Without a keyboard, people wrote their messages in another language."
       },
       {
        "t": "Its script looks unusual to outsiders",
        "b": 1,
-       "why": "Every script looks unusual to somebody. What counts is whether devices support it."
+       "why": "Every script looks unusual to somebody. But it does matter whether devices support it."
       },
       {
        "t": "Courts and offices never used it",
        "b": 0,
-       "why": "Official use creates a lot of text, year after year."
+       "why": "Courts and offices write a lot of text, year after year. This language never had that."
       },
       {
        "t": "It is an old language",
        "b": 1,
-       "why": "Age says nothing about data. Hebrew is old, and it’s in Group 3."
+       "why": "Old languages can have a lot of data. Hebrew is old, and it’s in Group 3."
       }
      ]
     },
@@ -630,20 +630,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Good idea, since 50 more articles give future tools more to learn from",
-       "why": "They may learn the mistakes. Nobody in this plan can see them."
+       "why": "The tools may learn the mistakes, because nobody in this plan can see them."
       },
       {
        "t": "Kind, but nobody in this plan can tell if the text is wrong",
        "ok": true,
-       "why": "That was the trouble in the real case. Good will can’t replace a reader."
+       "why": "The real case had the same trouble. The volunteer means well, but somebody who can read the language has to check the text."
       },
       {
        "t": "It’s fine, as long as each article is short",
-       "why": "The sentence about Canada was short, and it was wrong."
+       "why": "The sentence about Canada was short too, and it was wrong."
       },
       {
        "t": "Articles in small languages should always be written by professors",
-       "why": "Speakers of any age and job can write. They only have to know the language."
+       "why": "Speakers of any age and with any job can write articles. They only have to know the language."
       }
      ]
     },
@@ -655,15 +655,15 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether 2,769 is an even or an odd number of hours",
-       "why": "It makes no difference to the quality."
+       "why": "An even or odd number makes no difference to the quality."
       },
       {
        "t": "Whether Dutch still has more recordings",
-       "why": "It’s interesting, but it doesn’t tell you if a Pashto tool will work."
+       "why": "The comparison is interesting, but it doesn’t tell you if a Pashto tool will work."
       },
       {
        "t": "Whether the collection has a famous sponsor",
-       "why": "A name doesn’t show whose voices are in it."
+       "why": "A famous name doesn’t tell you whose voices are in the collection."
       },
       {
        "t": "Whose voices are in it, and which regions and ages",
@@ -683,37 +683,37 @@ ICA.addUnit({
       {
        "t": "supports 180 languages.",
        "flag": true,
-       "why": "Supports how? Text, voice, or only a menu?"
+       "why": "The ad doesn’t say what “supports” means. Ask if it means text, voice, or only a menu."
       },
       " ",
       {
        "t": "It works on phones from 2019 and later.",
        "flag": false,
-       "why": "This is clear, and you can check it."
+       "why": "This sentence is clear, and you can check it."
       },
       " ",
       {
        "t": "Quality is excellent in all of them.",
        "flag": true,
-       "why": "Who tested it, with which speakers? Equal quality in 180 languages would be surprising."
+       "why": "Ask who tested the quality, and with which speakers. It would be surprising if it were equal in 180 languages."
       },
       " ",
       {
        "t": "In Swahili, twelve teachers scored 400 sentences, and we publish the scores.",
        "flag": false,
-       "why": "This is the kind of answer that you want: who, how many, and where to read it."
+       "why": "You learn who tested it, how many sentences they scored, and where you can read the results. Every claim should be like this."
       },
       " ",
       {
        "t": "Speech is available in 23 languages.",
        "flag": false,
-       "why": "It’s a plain fact, and it helps you. Now you know that 157 have no speech."
+       "why": "This is a plain fact, and it helps you. Now you know that 157 languages have no speech."
       },
       " ",
       {
        "t": "We collect new languages automatically from the web.",
        "flag": true,
-       "why": "Ask who reads the collection. Some web collections held no usable text."
+       "why": "Ask who reads the collection. Some web collections had no usable text at all."
       },
       "”"
      ]
@@ -960,7 +960,7 @@ ICA.addUnit({
       {
        "v": 63,
        "tol": 0.5,
-       "why": "That’s the difference, 90 − 27. The question asks how many times as many, so divide."
+       "why": "63 is the difference, 90 − 27. The question asks how many times as many, so divide."
       },
       {
        "v": 0.3,
@@ -970,7 +970,7 @@ ICA.addUnit({
       {
        "v": 1.3,
        "tol": 0.05,
-       "why": "That’s the new system: 31 ÷ 24. The question is about the older one."
+       "why": "You used the new system: 31 ÷ 24. The question is about the older one."
       }
      ]
     },
@@ -987,12 +987,12 @@ ICA.addUnit({
       {
        "v": 4,
        "tol": 0.05,
-       "why": "That’s the number of millions of tokens. Multiply it by the price for one million."
+       "why": "4 is the number of millions of tokens. Multiply it by the price for one million."
       },
       {
        "v": 0.0032,
        "tol": 0.0002,
-       "why": "That’s one chat. There are 5,000 of them."
+       "why": "You calculated the price of one chat, but there are 5,000 of them."
       },
       {
        "v": 16000,
@@ -1009,20 +1009,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Why some languages have more speakers than others",
-       "why": "The picture is about cutting and paying, not about people."
+       "why": "The picture is about cutting ribbon and paying for it. It doesn’t show how many people there are."
       },
       {
        "t": "Why the same message costs more in some languages",
        "ok": true,
-       "why": "The price per piece is equal. The number of pieces for the same length isn’t."
+       "why": "Each piece costs the same, but the same length can be cut into more pieces. Tokens work the same way."
       },
       {
        "t": "Why AI companies earn more money when they have more customers",
-       "why": "The number of customers isn’t in the picture."
+       "why": "The picture doesn’t show how many customers there are."
       },
       {
        "t": "Why blue is a more difficult color to produce",
-       "why": "The machine’s setting makes the difference, and not the ribbon."
+       "why": "The ribbon isn’t the reason. The machine is set to cut the colors differently."
       }
      ]
     },
@@ -1039,27 +1039,27 @@ ICA.addUnit({
       {
        "t": "In tests from 2023, some languages cost several times as much as English for the same task",
        "b": 0,
-       "why": "Ahia and colleagues measured it for 22 languages."
+       "why": "Ahia and colleagues measured this for 22 languages."
       },
       {
        "t": "AI systems will always be more expensive in Telugu",
        "b": 1,
-       "why": "The gap shrank from 5.9 to 1.9 times in one published comparison."
+       "why": "In one published comparison, the gap shrank from 5.9 to 1.9 times, so “always” goes too far."
       },
       {
        "t": "Languages that were cut into more pieces tended to have more wrong answers",
        "b": 0,
-       "why": "That’s what the 2026 study of African languages found."
+       "why": "The 2026 study of African languages found this."
       },
       {
        "t": "Many tokens are the only cause of wrong answers",
        "b": 1,
-       "why": "The studies show that the two go together. Little training data may cause both."
+       "why": "The studies show that the two go together. But another cause, such as little training data, may lead to both."
       },
       {
        "t": "A newer list of pieces can make the gap smaller",
        "b": 0,
-       "why": "The table of 2024 shows it for 20 languages."
+       "why": "The 2024 table shows this for 20 languages."
       },
       {
        "t": "All languages now cost the same",
@@ -1076,23 +1076,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "A company collects text, much of it in English",
-       "why": "It starts with the examples."
+       "why": "The path begins with the examples that the company collects."
       },
       {
        "t": "A program makes a list of frequent pieces from that text",
-       "why": "Frequent English words get a place as whole pieces."
+       "why": "Frequent English words get a place in the list as whole pieces."
       },
       {
        "t": "A reader writes a question in Telugu",
-       "why": "Now the list is used on a text that was rare in the examples."
+       "why": "Now the list is used on a language that was rare in the examples."
       },
       {
        "t": "The question is cut into many small pieces",
-       "why": "Few of its words are in the list, so they fall into parts."
+       "why": "Few of the Telugu words are in the list, so they’re cut into parts."
       },
       {
        "t": "The bill counts the pieces",
-       "why": "The price per piece is the same, and the total is higher."
+       "why": "Each piece costs the same, but there are more of them, so the total is higher."
       }
      ]
     },
@@ -1104,20 +1104,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Yes, because Hindi is harder than most other languages",
-       "why": "No language is simply harder. The tool’s data differ from language to language."
+       "why": "No language is simply harder than the others. The tool has different data for each language."
       },
       {
        "t": "Yes, as long as the price per token stays the same",
-       "why": "The price says nothing about quality."
+       "why": "The price doesn’t tell you anything about the quality."
       },
       {
        "t": "No, because an AI helper can never give good answers in Hindi",
-       "why": "The answer was good in this small test."
+       "why": "The helper did give a good answer in Hindi in this small test."
       },
       {
        "t": "No. It should test each language, with more than one question",
        "ok": true,
-       "why": "Good results in one language tell you little about another, and one question is a tiny test."
+       "why": "A good result in one language tells you little about another, and one question is a very small test."
       }
      ]
     },
@@ -1367,27 +1367,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find a document in an archive",
-       "why": "Some records had been waiting for centuries."
+       "why": "You need a document first. Some of these records had been waiting for centuries."
       },
       {
        "t": "Take a good photo of the page",
-       "why": "The original stays in the archive."
+       "why": "The original stays in the archive, so people work from a photo."
       },
       {
        "t": "Type the handwriting exactly as it is",
-       "why": "Now the text can be searched and studied."
+       "why": "Once the text is typed, people can search it and study it."
       },
       {
        "t": "Study the meaning and the grammar",
-       "why": "Experts compare the word with others."
+       "why": "Experts compare the word with other words to find out what it means."
       },
       {
        "t": "Decide with the community how to use it today",
-       "why": "This decision needs people who live with the language."
+       "why": "This decision needs people who live with the language today."
       },
       {
        "t": "Add it to the online dictionary",
-       "why": "Now everybody in the community can find it."
+       "why": "Now everybody in the community can find the word."
       }
      ]
     },
@@ -1399,12 +1399,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Languages are in danger mainly because they meet other languages",
-       "why": "The study found the opposite: contact by itself wasn’t the danger."
+       "why": "The study found the opposite. Contact with other languages wasn’t a danger by itself."
       },
       {
        "t": "More schooling went together with more danger for local languages",
        "ok": true,
-       "why": "Many schools teach only in a larger language. The authors ask for bilingual schools."
+       "why": "Many schools teach only in a larger language, so the authors ask for bilingual schools."
       },
       {
        "t": "Schools should be closed so that languages survive",
@@ -1412,7 +1412,7 @@ ICA.addUnit({
       },
       {
        "t": "Roads are the only cause of language loss",
-       "why": "They were one factor among several, and a link isn’t yet a cause."
+       "why": "Roads were one factor among several. And if two things go together, one doesn’t have to cause the other."
       }
      ]
     },
@@ -1425,22 +1425,22 @@ ICA.addUnit({
       [
        "“How do I say *river*, and how does it sound?”",
        "A dictionary with recordings",
-       "You can look up a word and hear it."
+       "In a dictionary with recordings, you can look up a word and hear it."
       ],
       [
        "“These ceremony songs are only for some of us.”",
        "An archive with rules of access",
-       "The community sets who may open what."
+       "With rules of access, the community decides who may open what."
       ],
       [
        "“I want to text my cousin in our script.”",
        "A keyboard and a font",
-       "Without them, no message gets written."
+       "Without a keyboard and a font for the script, you can’t write the message."
       ],
       [
        "“I understand it, but I never speak it.”",
        "A weekly circle with speakers",
-       "Speaking grows with company."
+       "If you meet speakers every week, you get used to speaking."
       ]
      ]
     },
@@ -1454,43 +1454,43 @@ ICA.addUnit({
       {
        "t": "Title: Song about the harvest.",
        "flag": false,
-       "why": "Short and clear."
+       "why": "The title is short and clear."
       },
       " ",
       {
        "t": "Speaker: my neighbor.",
        "flag": true,
-       "why": "Whose neighbor? Write the name, or note that the person didn’t want to be named."
+       "why": "Nobody will know whose neighbor it was. Write the name, or note that the person didn’t want to be named."
       },
       " ",
       {
        "t": "Language: Quechua, as spoken in Cusco, Peru.",
        "flag": false,
-       "why": "Good. Quechua has many varieties, and the place tells you which one."
+       "why": "Quechua has many varieties, and the place tells you which one this is."
       },
       " ",
       {
        "t": "Date: last Tuesday.",
        "flag": true,
-       "why": "In twenty years, nobody knows which Tuesday it was."
+       "why": "In twenty years, nobody will know which Tuesday it was."
       },
       " ",
       {
        "t": "Recorded by: the student, with a phone number and an email address of the school.",
        "flag": false,
-       "why": "The school will probably still be there."
+       "why": "The student may move away, but the school will probably still be there."
       },
       " ",
       {
        "t": "Who may hear it: should be OK for everyone.",
        "flag": true,
-       "why": "“Should be” is a guess. Ask the singer, and write down the answer."
+       "why": "“Should be” is only a guess. Ask the singer, and write down the answer."
       },
       " ",
       {
        "t": "Files: one original, one copy in the school library.",
        "flag": false,
-       "why": "Two places are better than one."
+       "why": "The files are in two places. If one gets lost, there’s still the other."
       }
      ]
     },
@@ -1506,16 +1506,16 @@ ICA.addUnit({
       },
       {
        "t": "A website about the history of the language",
-       "why": "It’s good for adults who like to read. It gives children nothing to say."
+       "why": "A website is good for adults who like to read, but it doesn’t help small children speak."
       },
       {
        "t": "Paid hours for older speakers in the kindergarten",
        "ok": true,
-       "why": "It puts speakers and children into the same room, every day."
+       "why": "The older speakers and the children are in the same room every day, so the children hear the language and answer in it."
       },
       {
        "t": "New signs in the language on every street in the village",
-       "why": "Signs give a language respect. They don’t talk with children."
+       "why": "Signs show respect for a language, but they don’t talk with children."
       }
      ]
     },
@@ -1532,27 +1532,27 @@ ICA.addUnit({
       {
        "t": "The date and the village",
        "b": 0,
-       "why": "People seldom say the date aloud in a story."
+       "why": "People seldom say the date aloud in a story, so write it on the card."
       },
       {
        "t": "The way the speaker laughs at the end",
        "b": 1,
-       "why": "That’s in the sound, and no card can replace it."
+       "why": "You hear the laugh in the recording, and no card can replace it."
       },
       {
        "t": "Who may listen to it",
        "b": 0,
-       "why": "It’s a decision about the recording."
+       "why": "Somebody has to decide this, and you can’t hear the decision in the recording."
       },
       {
        "t": "The words of the story",
        "b": 1,
-       "why": "They’re what was recorded. A written version can be a second file."
+       "why": "The recording contains the words of the story. A written version can be a second file."
       },
       {
        "t": "Who can change the rules later",
        "b": 0,
-       "why": "Somebody has to know whom to ask."
+       "why": "If somebody wants to change the rules later, they have to know whom to ask."
       }
      ]
     },
@@ -1834,22 +1834,22 @@ ICA.addUnit({
       [
        "“May I teach my children to speak it?”",
        "The language itself",
-       "Nobody can forbid that, and nobody needs a license."
+       "Nobody can forbid this, and nobody needs a license for it."
       ],
       [
        "“May this tale be told in summer?”",
        "A story, and the customs of a community",
-       "The law seldom asks this. The community does."
+       "The law seldom asks this question, but the community does."
       ],
       [
        "“May I print the photos from this textbook?”",
        "A book, with a copyright",
-       "The publisher or the author can say."
+       "Ask the publisher or the author, because they can give you permission."
       ],
       [
        "“May a company train its speech system with these 900 voices?”",
        "A data set",
-       "Each voice, and the group, has a stake in the answer."
+       "The answer matters to each person who gave their voice, and also to the group."
       ]
      ]
     },
@@ -1866,22 +1866,22 @@ ICA.addUnit({
       {
        "t": "Recordings of elders should come back to the people",
        "b": 0,
-       "why": "The tribe went to court for them."
+       "why": "The tribe went to court for these recordings."
       },
       {
        "t": "The data will be stored and owned by the tribes",
        "b": 1,
-       "why": "Its website says so."
+       "why": "The organization says this on its website."
       },
       {
        "t": "I shouldn’t need permission to share lessons in my own language",
        "b": 0,
-       "why": "The teacher posted lessons of his own, and got a notice about copyright."
+       "why": "The teacher posted his own lessons and got a notice about copyright."
       },
       {
        "t": "Each speaker may decide about their own recordings",
        "b": 1,
-       "why": "This is one of its reasons in the statement of May 2026."
+       "why": "The organization gives this as one of its reasons in the statement of May 2026."
       },
       {
        "t": "This organization may no longer work on our land",
@@ -1898,20 +1898,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Because open licenses are against the law in New Zealand",
-       "why": "They’re legal and widely used there."
+       "why": "Open licenses are legal in New Zealand, and many people use them there."
       },
       {
        "t": "Because it wants to stop people from learning Māori",
-       "why": "The whole project exists to bring the language into more lives."
+       "why": "Te Hiku Media wants the opposite. The whole project exists to bring the language into more lives."
       },
       {
        "t": "Because its recordings are of poor quality",
-       "why": "Experts select them with care."
+       "why": "Experts select the recordings with care."
       },
       {
        "t": "Because companies with more resources would gain more than the community",
        "ok": true,
-       "why": "It asks for a conversation first, so that the benefit comes home."
+       "why": "Te Hiku Media wants a conversation first, so that the community gets the benefit."
       }
      ]
     },
@@ -1923,20 +1923,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Move the copyright from the museum to the community",
-       "why": "A label doesn’t change the owner."
+       "why": "A label doesn’t change who owns the copyright."
       },
       {
        "t": "Tell every visitor about the community’s wish",
        "ok": true,
-       "why": "It adds the community’s voice where the law gives it none."
+       "why": "The law gives the community no say here, but the label lets visitors know what it wants."
       },
       {
        "t": "Switch the recording off from spring to fall",
-       "why": "The museum could do that, out of respect. The label itself can’t."
+       "why": "The museum could do that out of respect, but the label itself can’t."
       },
       {
        "t": "Prove that the recording was made without permission in 1931",
-       "why": "It says how to treat the song, and not how it was made."
+       "why": "The label says how to treat the song. It doesn’t say how the recording was made."
       }
      ]
     },
@@ -1948,19 +1948,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Anybody may use it, and must name the source",
-       "why": "One small condition, and no question to anyone."
+       "why": "There’s only one small condition, and nobody has to ask first."
       },
       {
        "t": "Free for people in developing countries, while others give something back",
-       "why": "Open to all, with different conditions."
+       "why": "Everybody can use it, but the conditions are different for different people."
       },
       {
        "t": "People must ask, and the community says yes or no",
-       "why": "Every use needs an answer."
+       "why": "Here, people need an answer before every use."
       },
       {
        "t": "Only the family may hear it",
-       "why": "It isn’t shared at all, and that’s a respectable choice."
+       "why": "The family doesn’t share it with anybody else, and that’s a choice to respect."
       }
      ]
     },
@@ -1974,37 +1974,37 @@ ICA.addUnit({
       {
        "t": "We record your story for the library’s listening corner.",
        "flag": false,
-       "why": "One clear purpose."
+       "why": "The sentence names one clear purpose."
       },
       " ",
       {
        "t": "We may also use it for other purposes.",
        "flag": true,
-       "why": "Which ones? A speaker can’t agree to something unknown."
+       "why": "The agreement doesn’t say which purposes, and a speaker can’t agree to something unknown."
       },
       " ",
       {
        "t": "You’ll get a copy on a USB stick within two weeks.",
        "flag": false,
-       "why": "The speaker comes first, and there’s a date."
+       "why": "The speaker gets something back, and there’s a date for it."
       },
       " ",
       {
        "t": "You can ask us to remove it from the listening corner at any time.",
        "flag": false,
-       "why": "There’s an exit, and it’s honest about where it works."
+       "why": "The speaker can change their mind, and the sentence says clearly where that works."
       },
       " ",
       {
        "t": "By speaking, you agree to all of this.",
        "flag": true,
-       "why": "People must agree before they speak, and with a clear yes."
+       "why": "People must agree before they speak, and they must say a clear yes."
       },
       " ",
       {
        "t": "This paper is available in English only.",
        "flag": true,
-       "why": "The library has guests in many languages. They should be able to read what they sign."
+       "why": "The library has guests who speak many languages. They should be able to read what they sign."
       }
      ]
     },
@@ -2351,12 +2351,12 @@ ICA.addUnit({
       {
        "v": 10.4,
        "tol": 0.5,
-       "why": "That’s 1.3 times, the rule for texts over 70 characters."
+       "why": "You used 1.3 times, the rule for texts over 70 characters."
       },
       {
        "v": 16,
        "tol": 0.4,
-       "why": "That’s twice the length. Plan for the larger end, three times."
+       "why": "16 is twice the length. Plan for the larger end, three times."
       }
      ]
     },
@@ -2373,32 +2373,32 @@ ICA.addUnit({
       {
        "t": "31",
        "b": 0,
-       "why": "It ends in 1, and it isn’t 11."
+       "why": "31 ends in 1, and it isn’t 11."
       },
       {
        "t": "11",
        "b": 1,
-       "why": "This is the exception in the rule."
+       "why": "11 is the exception in the rule."
       },
       {
        "t": "101",
        "b": 0,
-       "why": "It ends in 01, so it behaves like 1."
+       "why": "101 ends in 01, so it behaves like 1."
       },
       {
        "t": "4",
        "b": 1,
-       "why": "It takes страницы, the form for 2, 3 and 4."
+       "why": "4 takes страницы, the form for 2, 3 and 4."
       },
       {
        "t": "61",
        "b": 0,
-       "why": "The last digit is 1."
+       "why": "The last digit of 61 is 1."
       },
       {
        "t": "17",
        "b": 1,
-       "why": "It takes страниц, as 5 does."
+       "why": "17 takes страниц, as 5 does."
       }
      ]
     },
@@ -2410,20 +2410,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“You have [5] new message(s).”",
-       "why": "The (s) works only for languages that add one ending."
+       "why": "The (s) works only for languages that add just one ending."
       },
       {
        "t": "“New messages: [5]”",
        "ok": true,
-       "why": "The topic comes first, and no word has to change with the number."
+       "why": "The topic comes first here, and no word has to change with the number."
       },
       {
        "t": "“[5] of your friends have written to you today!”",
-       "why": "With 1, the verb changes, and in many languages other words too."
+       "why": "With 1, the verb has to change, and in many languages other words change too."
       },
       {
        "t": "“A message, or [5], is waiting for you.”",
-       "why": "It’s hard to follow, even before anybody translates it."
+       "why": "This sentence is hard to follow, even before anybody translates it."
       }
      ]
     },
@@ -2436,22 +2436,22 @@ ICA.addUnit({
       [
        "2/5/27",
        "United States",
-       "Month, day, year: February 5."
+       "Americans write the month first, then the day and the year. This is February 5."
       ],
       [
        "05/02/2027",
        "United Kingdom",
-       "Day, month, year."
+       "In the United Kingdom, people write the day first, then the month and the year."
       ],
       [
        "2027-02-05",
        "Sweden",
-       "From the largest unit to the smallest."
+       "Swedes start with the largest unit, the year, and end with the smallest, the day."
       ],
       [
        "5/2/70",
        "Thailand",
-       "Day and month as in the UK, and the year 2570 cut short."
+       "Day and month are in the same order as in the UK, and 70 is short for the year 2570."
       ]
      ]
     },
@@ -2468,32 +2468,32 @@ ICA.addUnit({
       {
        "t": "Make buttons that grow with their text",
        "b": 0,
-       "why": "It helps every language, so it’s done once, at the start."
+       "why": "This helps every language, so you do it once, at the start."
       },
       {
        "t": "Choose the polite or the familiar “you” in Spanish",
        "b": 1,
-       "why": "It’s a decision for one language and its readers."
+       "why": "Each language and its readers need their own decision."
       },
       {
        "t": "Keep all texts in a separate file, not inside the pictures",
        "b": 0,
-       "why": "Then each language only needs a new file."
+       "why": "If the texts are in a file of their own, each new language only needs a new file."
       },
       {
        "t": "Replace a photo of snow for readers in Nairobi",
        "b": 1,
-       "why": "It fits the page to one place."
+       "why": "A different photo makes the page fit one place."
       },
       {
        "t": "Store the date as data, so that it can be shown in any format",
        "b": 0,
-       "why": "One stored date, many ways to show it."
+       "why": "You store the date once, and then you can show it in many ways."
       },
       {
        "t": "Replace a pun with a joke that works in Turkish",
        "b": 1,
-       "why": "Only somebody who knows Turkish readers can do that."
+       "why": "Only somebody who knows Turkish readers can choose this joke."
       }
      ]
     },
@@ -2505,20 +2505,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The translators should find six idioms about the weather",
-       "why": "Why the weather? The readers need to know about the printer."
+       "why": "The weather isn’t important here. Readers need to know about the printer."
       },
       {
        "t": "A picture of a bear and a cloud should explain the joke",
-       "why": "Now there are two riddles."
+       "why": "With the picture, readers have two riddles to solve."
       },
       {
        "t": "The writer should say it plainly: “The printer isn’t working today”",
        "ok": true,
-       "why": "A clear source text helps six translators at once, and English readers as well."
+       "why": "A clear text helps all six translators at once, and it also helps people who read it in English."
       },
       {
        "t": "The notice should stay in English, because humor can’t be translated",
-       "why": "The message isn’t the humor. It can be translated easily."
+       "why": "The joke isn’t the message. The message itself is easy to translate."
       }
      ]
     },
@@ -2794,22 +2794,22 @@ ICA.addUnit({
       [
        "“It’s on us!”",
        "“It is free.”",
-       "The idiom has nothing to do with *on*."
+       "“On us” is an idiom here. It means that readers don’t have to pay."
       ],
       [
        "“Swing by!”",
        "“Come to the library.”",
-       "It names the place, and nobody has to swing."
+       "This version names the place, and nobody can misunderstand “swing.”"
       ],
       [
        "“ASAP, at the latest 3/4”",
        "“Before March 4, 2027”",
-       "The month is a word, so nobody mixes up the day."
+       "The month is written as a word, so nobody mixes up the day and the month."
       ],
       [
        "“We’ll take a crack at it.”",
        "“We will try to repair it.”",
-       "It says that success isn’t certain, in plain words."
+       "The plain words also tell readers that the repair may not work."
       ]
      ]
     },
@@ -2823,7 +2823,7 @@ ICA.addUnit({
       {
        "t": "Début du cours : lundi 1er mars 2027,",
        "flag": false,
-       "why": "1 and 2027 match, and there’s one month word between them."
+       "why": "The 1 and the 2027 match, and the month is written as a word."
       },
       " ",
       {
@@ -2835,19 +2835,19 @@ ICA.addUnit({
       {
        "t": "salle 14.",
        "flag": false,
-       "why": "The room number is the same."
+       "why": "The room number is the same in both texts."
       },
       " ",
       {
        "t": "Apportez 2 crayons.",
        "flag": false,
-       "why": "The number 2 is there."
+       "why": "The number 2 is there in both texts."
       },
       " ",
       {
        "t": "Appelez le 555-0117.",
        "flag": true,
-       "why": "The English says 0177. Compare phone numbers digit by digit."
+       "why": "The English text says 0177. Compare phone numbers digit by digit."
       }
      ]
     },
@@ -2859,27 +2859,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Remove idioms, and write out the date",
-       "why": "A clear text is the base for all that follows."
+       "why": "All the later steps need a clear text."
       },
       {
        "t": "Write a note about the readers, the purpose and the fixed parts",
-       "why": "The translator needs it before starting."
+       "why": "The translator needs this note before starting."
       },
       {
        "t": "Receive the translation",
-       "why": "From a person, or from a tool with a person who checks."
+       "why": "You get it from a person, or from a tool with a person who checks it."
       },
       {
        "t": "Compare numbers, names and lines",
-       "why": "It catches slips before a reader spends time on the page."
+       "why": "You find small mistakes here, before a reader spends time on the page."
       },
       {
        "t": "Ask a reader what they would do",
-       "why": "It shows what the page says to a real person."
+       "why": "The answer shows you what the page says to a real person."
       },
       {
        "t": "Publish it, with a date and a responsible person",
-       "why": "Now the page can stay correct."
+       "why": "Now somebody can keep the page correct."
       }
      ]
     },
@@ -2891,20 +2891,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“So may I write that you approved it?”",
-       "why": "A polite answer isn’t a check yet."
+       "why": "That’s a polite answer, but it isn’t a check yet. You still don’t know what the reader understood."
       },
       {
        "t": "“Is the grammar correct, too?”",
-       "why": "It turns the reader into a teacher, and it won’t show a misunderstanding."
+       "why": "With this question, you make the reader a teacher, and you won’t find out about a misunderstanding."
       },
       {
        "t": "“Great! And what would you do on February 5?”",
        "ok": true,
-       "why": "The answer shows whether time, place and purpose got through."
+       "why": "The answer shows whether the reader understood the time, the place and the purpose."
       },
       {
        "t": "“Could you read it again, more slowly this time?”",
-       "why": "The reader isn’t the problem. You want to test the page."
+       "why": "The reader did nothing wrong. You want to test the page."
       }
      ]
     },
@@ -2921,32 +2921,32 @@ ICA.addUnit({
       {
        "t": "Readers: parents of new pupils, on their phones",
        "b": 0,
-       "why": "The translator can choose words that these readers use."
+       "why": "If translators know this, they can choose words that these readers use."
       },
       {
        "t": "Keep the street name as it is",
        "b": 0,
-       "why": "People have to find it on a sign."
+       "why": "People have to find the street name on a sign."
       },
       {
        "t": "The complete history of our library since 1954",
        "b": 1,
-       "why": "It doesn’t help with this notice."
+       "why": "The history of the library doesn’t help anybody translate this notice."
       },
       {
        "t": "Use the polite “you”",
        "b": 0,
-       "why": "It’s a decision, and somebody has to make it once for the whole page."
+       "why": "Somebody has to decide this once for the whole page."
       },
       {
        "t": "The private phone numbers of three visitors",
        "b": 1,
-       "why": "Personal details of others don’t belong in a brief."
+       "why": "The translator doesn’t need these numbers, and they’re private."
       },
       {
        "t": "The button has room for 20 characters",
        "b": 0,
-       "why": "Short texts grow, and the translator can plan for it."
+       "why": "Short texts get longer in translation, and the translator can plan for it."
       }
      ]
     },
@@ -2958,20 +2958,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Nobody. Spanish readers can look at the English page",
-       "why": "They came to the Spanish page because they prefer it."
+       "why": "These readers came to the Spanish page because they prefer it."
       },
       {
        "t": "The visitor who noticed that the lamp would be left at the desk",
-       "why": "That person helped once. It isn’t their job."
+       "why": "That person helped once. It isn’t their job to look after the page."
       },
       {
        "t": "The person who’s responsible for both pages, on the same day",
        "ok": true,
-       "why": "The date has a line of its own, so the change is easy: 5 becomes 12, and the weekday stays Friday."
+       "why": "The date has its own line, so the change is easy: 5 becomes 12, and the weekday stays Friday."
       },
       {
        "t": "The translator, who should have expected the change",
-       "why": "Nobody can plan for that. A new date doesn’t need a new translation."
+       "why": "Nobody can expect a change like that, and a new date doesn’t need a new translation."
       }
      ]
     },
@@ -3560,19 +3560,19 @@ ICA.addUnit({
     {
      "t": "The same text in two languages, lined up",
      "ok": true,
-     "why": "Translation systems learn from such pairs."
+     "why": "Translation systems learn from pairs of sentences like these."
     },
     {
      "t": "Two texts about the same topic by different writers",
-     "why": "They aren’t translations of each other, so sentences can’t be paired."
+     "why": "These texts aren’t translations of each other, so you can’t pair their sentences."
     },
     {
      "t": "A text that is printed in two columns to save paper",
-     "why": "That’s layout. The content could be in one language."
+     "why": "Two columns are only layout. Both could be in the same language."
     },
     {
      "t": "A text that two programs read at the same time",
-     "why": "It’s about languages, not about two programs."
+     "why": "The word is about languages. It doesn’t matter how many programs read the text."
     }
    ]
   },
@@ -3584,15 +3584,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only a few of them",
-     "why": "It was the largest group by far."
+     "why": "These languages were the largest group by far."
     },
     {
      "t": "About a quarter",
-     "why": "The share was much larger."
+     "why": "The share was much larger than a quarter."
     },
     {
      "t": "About half",
-     "why": "The share was larger still."
+     "why": "The share was even larger than half."
     },
     {
      "t": "Almost nine in ten",
@@ -3609,12 +3609,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because people speak less than they write",
-     "why": "Most people speak far more. The recordings are what’s missing."
+     "why": "Most people speak far more than they write. But there aren’t enough recordings."
     },
     {
      "t": "Because someone must type what each recording says",
      "ok": true,
-     "why": "Labeled data takes people, time and money. Plain text can be collected by a program."
+     "why": "It takes people, time and money to label data. A program can collect plain text."
     },
     {
      "t": "Because phones have had good keyboards for longer than microphones",
@@ -3622,7 +3622,7 @@ ICA.addUnit({
     },
     {
      "t": "Because speech tools work only with the Latin alphabet",
-     "why": "They work with sound, and there are speech tools for many scripts."
+     "why": "Speech tools work with sound, and there are tools for languages with many scripts."
     }
    ]
   },
@@ -3634,20 +3634,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "All of them were good enough to train a translator",
-     "why": "Many weren’t. Some had no usable text."
+     "why": "Many weren’t good enough. Some had no usable text at all."
     },
     {
      "t": "The collections for small languages were the cleanest",
-     "why": "It was the other way round: they had the most trouble."
+     "why": "The small languages had the most trouble."
     },
     {
      "t": "Several held no usable text, and some had the wrong language",
      "ok": true,
-     "why": "At least 15 had nothing usable. Labels were wrong in others."
+     "why": "At least 15 collections had nothing usable, and others had the wrong label."
     },
     {
      "t": "Only professional translators could see that anything was wrong with the text",
-     "why": "The checkers often noticed problems without speaking the language."
+     "why": "The people who checked often noticed problems without speaking the language."
     }
    ]
   },
@@ -3659,20 +3659,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Choose A, because five times as many languages means a stronger system",
-     "why": "The total says nothing about the twelve that the city needs."
+     "why": "The total doesn’t tell you anything about the twelve languages that the city needs."
     },
     {
      "t": "Look at B’s scores for the 12, and ask A for the same",
      "ok": true,
-     "why": "Now you compare quality where it matters."
+     "why": "Now the city can compare the quality for the languages it needs."
     },
     {
      "t": "Choose B without looking, since a shorter list must be better",
-     "why": "Its scores for some of the twelve may still be low."
+     "why": "Tool B may still have low scores for some of the twelve languages."
     },
     {
      "t": "Use A for large languages and B for small ones",
-     "why": "There’s no evidence yet for either half of this plan."
+     "why": "The city hasn’t compared the tools yet, so it can’t know if either half of this plan is right."
     }
    ]
   },
@@ -3684,20 +3684,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The web becomes full, and no space is left for other languages",
-     "why": "Space isn’t the problem. Trust in the text is."
+     "why": "The web has enough space. The problem is that people can’t trust the text."
     },
     {
      "t": "Speakers of the language will stop using their phones",
-     "why": "Nothing here suggests that."
+     "why": "Nothing in the question suggests this. The danger is in the text."
     },
     {
      "t": "The new tool will refuse text that was written by a machine",
-     "why": "It often can’t tell the difference, and that’s part of the danger."
+     "why": "The tool often can’t tell the difference, and that’s part of the danger."
     },
     {
      "t": "The tool learns from its own mistakes, as if people wrote them",
      "ok": true,
-     "why": "Errors go around in a circle, and in a small language they may outnumber good text."
+     "why": "The same mistakes come back again and again. In a small language, there may be more bad text than good text."
     }
    ]
   },
@@ -3709,20 +3709,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cost of one token in two companies",
-     "why": "That’s the price per token. It leaves out how many you need."
+     "why": "This is the price per token. It leaves out how many tokens you need."
     },
     {
      "t": "What the same content costs in different languages",
      "ok": true,
-     "why": "It includes the number of pieces, so it shows the real difference."
+     "why": "This price includes the number of pieces, so it shows the real difference."
     },
     {
      "t": "The price of a message today and a year ago",
-     "why": "That compares two dates, not two languages."
+     "why": "This compares two dates and not two languages."
     },
     {
      "t": "The cost of a human translator and a machine for the same page",
-     "why": "It’s a useful comparison, but it isn’t this one."
+     "why": "This comparison is useful too, but it’s a different one."
     }
    ]
   },
@@ -3734,11 +3734,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "English words are always shorter than other words",
-     "why": "Many languages have short words. Frequency in the examples is what counted."
+     "why": "Many languages have short words. The list depends on how often a word is in the examples."
     },
     {
      "t": "English doesn’t use any special letters or marks",
-     "why": "That isn’t the reason. A frequent word with marks could get its own token too."
+     "why": "Special marks aren’t the reason. A frequent word with marks could get its own token too."
     },
     {
      "t": "A law says that English must come first",
@@ -3747,7 +3747,7 @@ ICA.addUnit({
     {
      "t": "The list was made from text with a lot of English in it",
      "ok": true,
-     "why": "Frequent pieces get a place in the list."
+     "why": "The list keeps the pieces that are frequent in its examples, and many of the examples were in English."
     }
    ]
   },
@@ -3760,19 +3760,19 @@ ICA.addUnit({
     {
      "t": "The English report fits, and the other one has to be shortened or split",
      "ok": true,
-     "why": "The limit is the same for everybody, and it’s counted in tokens."
+     "why": "The limit is the same for everybody, but it’s counted in tokens. 6,000 is under 8,000, and 11,000 is over it."
     },
     {
      "t": "Both fit, because they have the same content",
-     "why": "The system counts pieces, and not content."
+     "why": "The system counts tokens, and the same content can take more of them."
     },
     {
      "t": "Neither fits, since the limit is for both reports together",
-     "why": "The limit counts what is read at one time. Each report can be read by itself."
+     "why": "The limit is for what the system reads at one time, and it can read each report by itself."
     },
     {
      "t": "The other report fits if the font is made smaller",
-     "why": "The size of the letters changes nothing about the text."
+     "why": "A smaller font doesn’t change the text, so it has just as many tokens."
     }
    ]
   },
@@ -3784,11 +3784,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Vietnamese is now cheaper than English",
-     "why": "30 is still more than 24."
+     "why": "Vietnamese still needs 30 tokens, and English needs 24."
     },
     {
      "t": "The gap between the two stayed the same",
-     "why": "It was 1.7 times, and then 1.25 times."
+     "why": "Vietnamese needed 1.7 times as many tokens before, and now it’s 1.25 times."
     },
     {
      "t": "The gap became smaller, and it’s still there",
@@ -3797,7 +3797,7 @@ ICA.addUnit({
     },
     {
      "t": "English lost quality, because it now has fewer tokens than before",
-     "why": "Fewer tokens for the same text is an advantage, and it says nothing about quality."
+     "why": "If the same text needs fewer tokens, that’s an advantage. It doesn’t say anything about quality."
     }
    ]
   },
@@ -3809,16 +3809,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Divide the money by four, and give each language $75",
-     "why": "Equal amounts would pay for fewer chats in some languages."
+     "why": "With the same amount of money, some languages would get fewer chats."
     },
     {
      "t": "Count tokens for ten typical chats in each language, and plan from that",
      "ok": true,
-     "why": "The budget then follows real use, and nobody is cut off by surprise."
+     "why": "The budget then fits what people really use, and the service won’t suddenly stop for anybody."
     },
     {
      "t": "Offer only English, since it uses the fewest tokens",
-     "why": "It saves money by leaving out the people that the service is for."
+     "why": "This saves money, but it leaves out the people that the service is for."
     },
     {
      "t": "Use the seller’s average number of tokens for all four languages",
@@ -3834,20 +3834,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Token numbers and accuracy have nothing to do with each other",
-     "why": "They did go together."
+     "why": "The study found that they did go together."
     },
     {
      "t": "African languages can’t be used with AI systems at all",
-     "why": "Some systems did quite well."
+     "why": "Some systems did quite well in African languages."
     },
     {
      "t": "All 11 systems had the same accuracy in all languages",
-     "why": "They differed, and the best ones had the smallest gap."
+     "why": "The systems had different accuracy, and the best ones had the smallest gap."
     },
     {
      "t": "More tokens per word went together with lower accuracy",
      "ok": true,
-     "why": "It’s a link between two things. It doesn’t show that one causes the other."
+     "why": "The study found a link between the two. It doesn’t show that one causes the other."
     }
    ]
   },
@@ -3859,16 +3859,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s spoken only at home, and mostly in the evening before bed",
-     "why": "That would be a language with a limited use, but with speakers."
+     "why": "A language like this is used only in some situations, but it still has speakers."
     },
     {
      "t": "Nobody speaks it now, and it could be woken again",
      "ok": true,
-     "why": "Many communities prefer this word, because it leaves the door open."
+     "why": "Many communities prefer this word, because a sleeping language can come back."
     },
     {
      "t": "It has no written form",
-     "why": "Many languages without a script are wide awake."
+     "why": "Many languages have no script, and people speak them every day."
     },
     {
      "t": "It’s spoken by people who no longer live in their country",
@@ -3884,20 +3884,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sound after noise has been removed",
-     "why": "That’s an edited copy of the sound."
+     "why": "This is an edited copy of the sound."
     },
     {
      "t": "A second recording that is kept as a safety copy",
-     "why": "That’s a backup. It’s important, and it’s something else."
+     "why": "This is a backup. You need one too, but metadata is something else."
     },
     {
      "t": "Facts about it, such as who, when, where and who may listen",
      "ok": true,
-     "why": "They’re the card that travels with the recording."
+     "why": "These facts are like a card that travels with the recording."
     },
     {
      "t": "The written version of every word",
-     "why": "That’s a transcript, which can be a file of its own."
+     "why": "This is a transcript, which can be a file of its own."
     }
    ]
   },
@@ -3909,20 +3909,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because the archives ask for a signature on each page",
-     "why": "Nothing like this is reported. The reason lies in the language."
+     "why": "Nobody has reported anything like this. The reason has to do with the language."
     },
     {
      "t": "Because old handwriting can’t be read by linguists",
-     "why": "Reading and typing is an earlier step, and a specialist does it."
+     "why": "Reading and typing the handwriting is an earlier step, and a specialist does it."
     },
     {
      "t": "Because computers aren’t able to store such old words",
-     "why": "They’re stored without trouble. Use is the question."
+     "why": "Computers store these words without trouble. The question is how to use them."
     },
     {
      "t": "Because a record shows an old use, and the people live with the word now",
      "ok": true,
-     "why": "This step connects history with the living community."
+     "why": "The old record belongs to history. In this step, the living community decides how the word fits today."
     }
    ]
   },
@@ -3935,15 +3935,15 @@ ICA.addUnit({
     {
      "t": "Estimates of today’s rate are slower, about one in one to three months",
      "ok": true,
-     "why": "That’s what the authors of the 2022 study report, and it’s serious enough."
+     "why": "The authors of the 2022 study report this rate, and it’s serious enough."
     },
     {
      "t": "It’s wrong, because languages don’t disappear any more",
-     "why": "They do, and many are in danger."
+     "why": "Languages do disappear, and many are in danger."
     },
     {
      "t": "It’s right, and there’s nothing that anybody can do about it",
-     "why": "The number is too high, and communities are doing a lot."
+     "why": "The number is too high, and communities are doing a lot for their languages."
     },
     {
      "t": "It’s true only for languages with a script",
@@ -3963,16 +3963,16 @@ ICA.addUnit({
     },
     {
      "t": "“No, thank you. Recordings always harm a language.”",
-     "why": "Recordings helped many communities. It depends on the conditions."
+     "why": "Recordings have helped many communities. It depends on the conditions."
     },
     {
      "t": "“Gladly, once we’ve agreed on who may hear them and who keeps them.”",
      "ok": true,
-     "why": "Speed matters, and so do these answers. They fit on one page."
+     "why": "It’s good to be quick, but the village needs these answers first. They fit on one page."
     },
     {
      "t": "“Only if the recordings are published on the web on the same day, so that nobody can lose them.”",
-     "why": "Publishing can’t be undone, and some stories may not be for everyone."
+     "why": "You can’t undo it when something is on the web, and some stories may not be for everyone."
     }
    ]
   },
@@ -3984,20 +3984,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of words in the app",
-     "why": "More words don’t mean more talk."
+     "why": "If an app gets more words, people don’t automatically talk more."
     },
     {
      "t": "The hours a week that families speak the language together",
      "ok": true,
-     "why": "It’s harder to count, and it’s the goal itself."
+     "why": "This is harder to count, but it measures the goal itself."
     },
     {
      "t": "The number of countries from which it was downloaded",
-     "why": "Curious visitors aren’t speakers in the community."
+     "why": "People from many countries may be curious about the app, but they don’t belong to this community."
     },
     {
      "t": "The average rating that people from all over the world gave the app",
-     "why": "People can like an app and never speak to anybody."
+     "why": "People can like an app and still never speak the language with anybody."
     }
    ]
   },
@@ -4009,20 +4009,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A language, for as long as it has speakers",
-     "why": "No. Everybody may speak and teach a language."
+     "why": "Copyright doesn’t protect a language. Everybody may speak it and teach it."
     },
     {
      "t": "A work, such as a recording, a book or a dictionary",
      "ok": true,
-     "why": "That’s why a dictionary can have an owner, and its language can’t."
+     "why": "A dictionary is a work, so it can have an owner. Its language can’t."
     },
     {
      "t": "Every word that a person says in daily life",
-     "why": "Ordinary talk isn’t a protected work."
+     "why": "The things people say in daily life aren’t a protected work."
     },
     {
      "t": "Only works that are written in an official language",
-     "why": "The language of a work doesn’t matter."
+     "why": "It doesn’t matter which language a work is in."
     }
    ]
   },
@@ -4034,20 +4034,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A fee for each hour of speech",
-     "why": "Money isn’t the center of this word."
+     "why": "The word isn’t about money."
     },
     {
      "t": "A secret that nobody may know",
-     "why": "The material can be used, after a conversation."
+     "why": "People can use the material after a conversation."
     },
     {
      "t": "Guardianship: caring for something and passing it on",
      "ok": true,
-     "why": "A guardian looks after something without simply owning it."
+     "why": "A guardian looks after something, and that’s different from just owning it."
     },
     {
      "t": "Free use for everybody in the whole world",
-     "why": "That would be an open license, which Te Hiku decided against."
+     "why": "This would be an open license, and Te Hiku decided against one."
     }
    ]
   },
@@ -4059,15 +4059,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "It treats every user in exactly the same way",
-     "why": "That’s how most open licenses work."
+     "why": "Most open licenses work this way, but a tiered license doesn’t."
     },
     {
      "t": "It allows use only on paper, not in software",
-     "why": "It was written with data for software in mind."
+     "why": "The people who wrote it were thinking of data for software too."
     },
     {
      "t": "It ends after one year for everybody",
-     "why": "Its idea isn’t about time."
+     "why": "The special idea of this license has nothing to do with time."
     },
     {
      "t": "What you owe depends on where you are",
@@ -4085,19 +4085,19 @@ ICA.addUnit({
     {
      "t": "The others may need to be asked too, before it’s shared",
      "ok": true,
-     "why": "The singer can decide about a voice. The song has more guardians."
+     "why": "The singer can decide about their own voice. But the song also belongs to the other families."
     },
     {
      "t": "The recording is illegal, whatever the singer says",
-     "why": "Law and custom are different layers. The recording may be legal and still cause pain."
+     "why": "Law and custom are different layers. The recording may be legal and still hurt people."
     },
     {
      "t": "Nothing. One signature is always enough for a song",
-     "why": "It may be enough for the law, and not for the community."
+     "why": "One signature may be enough for the law, but it may not be enough for the community."
     },
     {
      "t": "The song has to be translated before anybody may decide about it",
-     "why": "A translation doesn’t answer the question of who decides."
+     "why": "If you translate the song, you still don’t know who may decide about it."
     }
    ]
   },
@@ -4109,20 +4109,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Put everything online without conditions, and hope for the best",
-     "why": "The second wish would be lost on the first day."
+     "why": "Companies could use the stories without asking from the first day, so the second wish would be lost."
     },
     {
      "t": "Keep all recordings in a locked drawer",
-     "why": "Then nobody learns from them."
+     "why": "If the recordings stay in a drawer, nobody can learn from them."
     },
     {
      "t": "Open the everyday stories for learning, and give the raw data only on request",
      "ok": true,
-     "why": "Different material can have different doors."
+     "why": "The group can have different rules for different material, and that way it can have both."
     },
     {
      "t": "Sell the whole collection to the company that offers most, and use the money for classes",
-     "why": "It pays for classes once, and the group gives up its say forever."
+     "why": "The money pays for classes once, but the group can never decide about its stories again."
     }
    ]
   },
@@ -4134,20 +4134,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true in every case, so communities should give up control",
-     "why": "Te Hiku built speech technology and kept control."
+     "why": "Te Hiku built speech technology and still kept control of its data."
     },
     {
      "t": "It’s a real worry, but control can also mean building it themselves",
      "ok": true,
-     "why": "The Māori case shows one way. It takes money and trained people, so it isn’t easy."
+     "why": "The Māori case shows one way to do it. It takes money and trained people, so it isn’t easy."
     },
     {
      "t": "It’s false, because AI companies never use data without permission",
-     "why": "Many disputes exist about exactly that."
+     "why": "There are many disputes about AI companies using data without permission."
     },
     {
      "t": "It doesn’t matter, since small languages don’t need any technology",
-     "why": "Many speakers want tools in their language. They should choose."
+     "why": "Many speakers want tools in their language, and they should be able to choose."
     }
    ]
   },
@@ -4159,16 +4159,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the correction of spelling mistakes",
-     "why": "That’s proofreading."
+     "why": "This is called proofreading."
     },
     {
      "t": "Dates, money, pictures and tone that fit a place",
      "ok": true,
-     "why": "Words are one part of it. The rest has to fit as well."
+     "why": "Words are only one part of localization. The rest of the page has to fit the place too."
     },
     {
      "t": "A second translation back into the first language",
-     "why": "That’s back-translation, one way of checking."
+     "why": "This is called back-translation, and it’s one way to check a translation."
     },
     {
      "t": "The choice of a font that every computer in the world has",
@@ -4188,16 +4188,16 @@ ICA.addUnit({
     },
     {
      "t": "Texts with many numbers in them",
-     "why": "Digits don’t grow. The words around them do."
+     "why": "Numbers don’t get longer. The words around them do."
     },
     {
      "t": "Very short ones, such as buttons",
      "ok": true,
-     "why": "Up to 10 characters can become two or three times as long."
+     "why": "By the rule of thumb, a text of up to 10 characters can become two or three times as long."
     },
     {
      "t": "Texts that have already been translated once",
-     "why": "That isn’t what decides about the length."
+     "why": "The length doesn’t depend on this."
     }
    ]
   },
@@ -4209,20 +4209,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s shorter, and short texts never grow",
-     "why": "Short texts often grow. The reason lies in the grammar."
+     "why": "Short texts often get longer. The reason has to do with grammar."
     },
     {
      "t": "Numbers must always stand at the end of a sentence",
-     "why": "There’s no such rule. The point is that no word depends on the number."
+     "why": "There’s no such rule. A number can stand in other places too."
     },
     {
      "t": "It uses fewer tokens in every language",
-     "why": "That may or may not be true, and it isn’t the reason here."
+     "why": "This may or may not be true, but it isn’t the reason here."
     },
     {
      "t": "No word has to change when the number changes",
      "ok": true,
-     "why": "In Russian or Arabic, the word for “pages” would otherwise have several forms."
+     "why": "In Russian or Arabic, the word for “pages” has several forms. In this version, it can always stay the same."
     }
    ]
   },
@@ -4235,19 +4235,19 @@ ICA.addUnit({
     {
      "t": "Some come on June 7, and others on July 6",
      "ok": true,
-     "why": "Month first or day first: the date can be read both ways. Spell out the month."
+     "why": "Some people read the month first, and others read the day first. Write the month as a word."
     },
     {
      "t": "Everybody comes on the same day, since numbers are international",
-     "why": "The digits are the same. Their order isn’t."
+     "why": "The digits are international, but their order isn’t."
     },
     {
      "t": "Nobody comes, because the year is missing",
-     "why": "The missing year is a small problem. The order is the bigger one."
+     "why": "The missing year is only a small problem. The order of day and month is a bigger one."
     },
     {
      "t": "The phones of the members correct the date by themselves",
-     "why": "A date typed into a sentence is only text for the phone."
+     "why": "If you type a date into a sentence, it’s only text for the phone."
     }
    ]
   },
@@ -4264,15 +4264,15 @@ ICA.addUnit({
     {
      "t": "Keep text and picture apart, with room for longer text",
      "ok": true,
-     "why": "Each language then needs only a new text, and nobody has to draw again."
+     "why": "Then each language only needs a new text, and nobody has to draw the picture again."
     },
     {
      "t": "Make the picture larger, so that it has more detail",
-     "why": "The words are still part of the picture."
+     "why": "Even in a larger picture, the words are still part of the drawing."
     },
     {
      "t": "Choose languages with short words first, and leave the others for later",
-     "why": "It puts off the problem and makes some readers wait."
+     "why": "The problem is still there, and some readers have to wait."
     }
    ]
   },
@@ -4285,19 +4285,19 @@ ICA.addUnit({
     {
      "t": "Write “Hello!” and leave out time and name",
      "ok": true,
-     "why": "It’s right at every hour, and there’s no name that changes the sentence."
+     "why": "“Hello!” is right at every hour, and there’s no name that could change the sentence."
     },
     {
      "t": "Add a small moon next to the greeting",
-     "why": "It’s still wrong at noon."
+     "why": "Even with a moon, “Good evening” is still wrong at noon."
     },
     {
      "t": "Greet everybody in English, since it’s only a greeting",
-     "why": "The greeting is the first thing that readers see. It should be in their language."
+     "why": "Readers see the greeting first, so it should be in their language."
     },
     {
      "t": "Ask all members to type their time zone before they can read anything",
-     "why": "That’s a lot of work for one friendly word."
+     "why": "Your members would have a lot of work for one friendly word."
     }
    ]
   },
@@ -4309,20 +4309,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A shorter version of the text for readers in a hurry",
-     "why": "That’s a summary."
+     "why": "This is a summary."
     },
     {
      "t": "A list of mistakes that the translator has made",
-     "why": "That would be a review, and it comes later."
+     "why": "This would be a review, and it comes later."
     },
     {
      "t": "A contract that says who has the copyright",
-     "why": "It may be needed too, but it’s a legal paper."
+     "why": "You may need a contract too, but it’s a legal paper."
     },
     {
      "t": "A note on readers, purpose, tone and fixed parts",
      "ok": true,
-     "why": "It tells the translator what the text itself can’t say."
+     "why": "The brief tells the translator things that aren’t in the text itself."
     }
    ]
   },
@@ -4335,19 +4335,19 @@ ICA.addUnit({
     {
      "t": "“What would you do after reading this?”",
      "ok": true,
-     "why": "The answer shows what the page said to this person."
+     "why": "The answer shows you what the page said to this person."
     },
     {
      "t": "“Which school did you go to?”",
-     "why": "It’s private, and it doesn’t test the page."
+     "why": "This question is private, and it doesn’t test the page."
     },
     {
      "t": "“Do you agree that this is an excellent translation?”",
-     "why": "It pushes the reader toward a yes."
+     "why": "This question pushes the reader toward a yes."
     },
     {
      "t": "“How many words does the text have?”",
-     "why": "A program can count. Use the reader’s time for meaning."
+     "why": "A program can count words. Ask your reader about the meaning."
     }
    ]
   },
@@ -4359,20 +4359,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Explain it to this reader, and leave the page as it is",
-     "why": "The next hundred readers won’t get the explanation."
+     "why": "If the page stays as it is, the next hundred readers won’t get the explanation."
     },
     {
      "t": "Fix the Spanish headline, and add a sentence in both languages",
      "ok": true,
-     "why": "The gap was in the first text too, so both pages became better."
+     "why": "The information was missing in the first text too, so both pages got better."
     },
     {
      "t": "Look for a reader who understands the page as it is",
-     "why": "Then you choose the answer that you like, and learn nothing."
+     "why": "You’d only look for the answer that you like, and you’d learn nothing."
     },
     {
      "t": "Replace the translator, since the Spanish word was wrong",
-     "why": "The word is correct. It has more than one meaning."
+     "why": "The Spanish word is correct, but it has more than one meaning."
     }
    ]
   },
@@ -4384,20 +4384,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whether the tone is polite enough",
-     "why": "For that, you need somebody who reads Thai."
+     "why": "Only somebody who reads Thai can tell you this."
     },
     {
      "t": "Whether an idiom has been replaced with a good one",
-     "why": "You can’t judge that without the language."
+     "why": "You can’t judge this if you don’t know the language."
     },
     {
      "t": "Whether phone number, address and all the lines are there",
      "ok": true,
-     "why": "You can compare them sign by sign. Thai texts may also use Thai digits, so ask if you don’t see a number."
+     "why": "You can compare these sign by sign. Thai texts may also use Thai digits, so ask if you don’t see a number."
     },
     {
      "t": "Nothing at all, because the script is different",
-     "why": "Numbers, names and the number of lines are visible in any script."
+     "why": "You can see numbers, names and the number of lines in any script."
     }
    ]
   },
@@ -4414,15 +4414,15 @@ ICA.addUnit({
     {
      "t": "Change the address on all eight pages today, and name one person for them",
      "ok": true,
-     "why": "An address needs no translator, and next time it’s clear who acts."
+     "why": "You don’t need a translator to change an address. And next time, everybody knows who has to do it."
     },
     {
      "t": "Delete all the pages except the English one",
-     "why": "It stops wrong information, and right information as well."
+     "why": "Readers wouldn’t see the wrong address any more, but they’d also lose the right information."
     },
     {
      "t": "Ask for eight new translations of the complete page before changing anything",
-     "why": "One line has changed. Waiting for eight texts leaves the wrong address online."
+     "why": "Only one line has changed. If they wait for eight texts, the wrong address stays online."
     }
    ]
   },
@@ -4434,20 +4434,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine, as long as the neighbor reads the page twice",
-     "why": "A second look by the same person can miss the same mistake."
+     "why": "If the same person looks twice, they can miss the same mistake again."
     },
     {
      "t": "It’s fine if all the numbers match",
-     "why": "Numbers can match while “before meals” has become “after meals.”"
+     "why": "All the numbers can match even when “before meals” has become “after meals” in the translation."
     },
     {
      "t": "It should leave the page in English, to be on the safe side",
-     "why": "Then many patients can’t use it, and that isn’t safe."
+     "why": "Many patients couldn’t use the page, and that isn’t safe."
     },
     {
      "t": "For doses, it needs qualified translators as well as readers",
      "ok": true,
-     "why": "A reader shows whether a page is clear. A professional has to make sure that it’s correct."
+     "why": "A reader shows you whether a page is clear. A professional has to make sure that it’s correct."
     }
    ]
   }

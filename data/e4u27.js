@@ -109,52 +109,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u27-l1-x1", type:"match", q:"Match each region name to the history behind it.", pairs:[
-      ["The Middle East","Spread after Alfred Thayer Mahan’s 1902 article on the Persian Gulf","Mahan was a US naval strategist; the term named the region from a European and British Indian viewpoint."],
+      ["The Middle East","Spread after Alfred Thayer Mahan’s 1902 article on the Persian Gulf","Mahan was a US naval strategist. His term named the region as it looked from Europe and British India."],
       ["Latin America","Used by Francisco Bilbao in a Paris speech in 1856","Bilbao and Torres Caicedo used it to call for unity against outside intervention."],
-      ["Sub-Saharan Africa","A statistical grouping used by the World Bank and others","It separates North Africa and treats the Sahara as a divide."],
-      ["MENA","Groups the Middle East with North Africa","A common analytic grouping, used by many scholars and international agencies."]
+      ["Sub-Saharan Africa","A statistical grouping used by the World Bank and others","This grouping separates North Africa from the rest and treats the Sahara as a divide."],
+      ["MENA","Groups the Middle East with North Africa","Many scholars and international agencies use this grouping in their analyses."]
     ]},
     {id:"e4u27-l1-x2", type:"mcq", q:"A student writes: “Latin America is a natural region defined by geography.” What is the best correction?", options:[
-      {t:"The term was coined in the 1850s, and its borders vary by definition", ok:true, why:"Right. The name has a history (Bilbao, Torres Caicedo, French pan-Latinism) and political meanings, and whether it includes the English-speaking Caribbean depends on the definition."},
-      {t:"Latin America is defined by the Andes mountains", why:"Geography alone does not define it: Mexico, Cuba and Brazil’s Amazon are all included."},
-      {t:"The UN defined Latin America in its Charter in 1945", why:"The Charter does not define regions; the name is far older."},
-      {t:"It means every country in the Americas south of Canada, by definition", why:"That would include the United States. Most definitions center on Spanish- and Portuguese-speaking states."}
+      {t:"The term was coined in the 1850s, and its borders vary by definition", ok:true, why:"The name has a history (Bilbao, Torres Caicedo, French pan-Latinism) and political meanings. Whether it includes the English-speaking Caribbean depends on the definition."},
+      {t:"Latin America is defined by the Andes mountains", why:"Geography alone doesn’t define Latin America. Mexico, Cuba and Brazil’s Amazon all belong to it, and none of them is in the Andes."},
+      {t:"The UN defined Latin America in its Charter in 1945", why:"The UN Charter doesn’t define regions, and the name is far older than the UN."},
+      {t:"It means every country in the Americas south of Canada, by definition", why:"This definition would include the United States. Most definitions center on Spanish- and Portuguese-speaking states."}
     ]},
     {id:"e4u27-l1-x3", type:"sort", q:"Which comparative area studies design does each project use?", buckets:["Intra-regional","Inter-regional","Cross-regional"], items:[
-      {t:"Why did Ghana and Côte d’Ivoire follow different economic paths after independence?", b:0, why:"Two cases within one region, West Africa."},
-      {t:"How do the African Union and the Organization of American States respond to coups?", b:1, why:"Two regional bodies compared as wholes."},
-      {t:"Do oil-funded monarchies in the Gulf and Brunei manage dissent in similar ways?", b:2, why:"Cases from different regions sharing a feature: oil rents and monarchy."},
-      {t:"Compare left-wing governments in Bolivia and Ecuador in the 2000s", b:0, why:"Two Andean cases within Latin America."},
-      {t:"Compare populist leaders in Latin America and Southeast Asia", b:2, why:"Cases from two regions, chosen for a shared phenomenon."},
-      {t:"How does Mercosur compare with ASEAN as a trade project?", b:1, why:"Regional organizations compared as wholes."}
+      {t:"Why did Ghana and Côte d’Ivoire follow different economic paths after independence?", b:0, why:"Ghana and Côte d’Ivoire are both in West Africa, so the comparison stays within one region."},
+      {t:"How do the African Union and the Organization of American States respond to coups?", b:1, why:"The project compares two regional bodies as wholes."},
+      {t:"Do oil-funded monarchies in the Gulf and Brunei manage dissent in similar ways?", b:2, why:"The cases come from different regions but share a feature: they’re monarchies with oil rents."},
+      {t:"Compare left-wing governments in Bolivia and Ecuador in the 2000s", b:0, why:"Bolivia and Ecuador are two Andean cases within Latin America."},
+      {t:"Compare populist leaders in Latin America and Southeast Asia", b:2, why:"The leaders come from two different regions and were chosen because they share a phenomenon, populism."},
+      {t:"How does Mercosur compare with ASEAN as a trade project?", b:1, why:"Mercosur and ASEAN are regional organizations, and the project compares them as wholes."}
     ]},
     {id:"e4u27-l1-x4", type:"mcq", q:"Which statement about regional scholarship is accurate?", options:[
-      {t:"Dependency theory grew largely from Latin American economists’ work", ok:true, why:"Right: dependency theory and structuralist economics came from Prebisch and the ECLA/CEPAL school, which was linked to the UN’s regional commission. Cardoso, Faletto and others followed."},
-      {t:"African universities have produced no social theory of their own", why:"Wrong: CODESRIA, Mamdani, Mkandawire and many others are widely cited."},
-      {t:"Area knowledge about the Middle East comes only from Western universities", why:"Large scholarships exist in Arabic, Persian, Turkish and Hebrew, among others."},
-      {t:"Citing one scholar from a region means you know what the region thinks", why:"Scholars from the same region disagree; one voice is not a region."}
+      {t:"Dependency theory grew largely from Latin American economists’ work", ok:true, why:"Dependency theory and structuralist economics came from Prebisch and the ECLA/CEPAL school, which was linked to the UN’s regional commission. Cardoso, Faletto and others followed."},
+      {t:"African universities have produced no social theory of their own", why:"African scholarship has produced a lot of social theory. The work of CODESRIA, Mamdani, Mkandawire and many others is widely cited."},
+      {t:"Area knowledge about the Middle East comes only from Western universities", why:"There’s also a large body of scholarship in Arabic, Persian, Turkish and Hebrew, among other languages."},
+      {t:"Citing one scholar from a region means you know what the region thinks", why:"Scholars from the same region disagree with each other, so one of them can’t speak for the whole region."}
     ]},
     {id:"e4u27-l1-x5", type:"mcq", q:"A team flies into a country for two weeks, collects interviews, and publishes in a foreign journal with no local co-authors and no report back to participants. What is this usually called?", options:[
-      {t:"Parachute (or extractive) research", ok:true, why:"Right: research that takes data from a place without fair partnership or return."},
-      {t:"Comparative area studies", why:"CAS is a research design, not a description of unequal partnerships."},
-      {t:"Process tracing", why:"Process tracing is a method of within-case causal analysis."},
-      {t:"Self-orientalism", why:"That describes a society presenting itself in exotic terms."}
+      {t:"Parachute (or extractive) research", ok:true, why:"The team takes data from a place without a fair partnership and without giving anything back."},
+      {t:"Comparative area studies", why:"Comparative area studies is a research design. It doesn’t describe unequal partnerships."},
+      {t:"Process tracing", why:"Process tracing is a method for analyzing causes within a single case."},
+      {t:"Self-orientalism", why:"Self-orientalism means that a society presents itself in exotic terms."}
     ]},
     {id:"e4u27-l1-x6", type:"match", q:"Match each survey to its feature.", pairs:[
-      ["Afrobarometer","Face-to-face interviews in the respondent’s chosen language in 30+ African countries","Its methods page describes nationally representative samples of 1,200–2,400 adults."],
-      ["Latinobarómetro","An annual series since 1995 across 18 countries","One of the longest-running series on attitudes to democracy."],
-      ["Arab Barometer","Surveys since 2006, in nine waves","Its data are publicly available."]
+      ["Afrobarometer","Face-to-face interviews in the respondent’s chosen language in 30+ African countries","Afrobarometer’s methods page describes nationally representative samples of 1,200–2,400 adults."],
+      ["Latinobarómetro","An annual series since 1995 across 18 countries","Latinobarómetro is one of the longest-running series on attitudes to democracy."],
+      ["Arab Barometer","Surveys since 2006, in nine waves","Anyone can use the Arab Barometer’s data, because they’re publicly available."]
     ]},
     {id:"e4u27-l1-x7", type:"spot", q:"A draft introduction to a seminar paper. Tap each sentence that falls into a **framing trap**.", ask:"falls into a framing trap", parts:[
-      {t:"This paper compares how Senegal and Kenya regulate mobile money.", flag:false, why:"A clear, specific comparison."},
+      {t:"This paper compares how Senegal and Kenya regulate mobile money.", flag:false, why:"This sentence makes a clear and specific comparison, so there’s no trap in it."},
       " ",
-      {t:"Like the rest of Africa, both countries are defined by poverty and conflict.", flag:true, why:"A single story: it erases variety and treats a continent of 54 states as one."},
+      {t:"Like the rest of Africa, both countries are defined by poverty and conflict.", flag:true, why:"This sentence tells a single story. It erases variety and treats a continent of 54 states as if it were one place."},
       " ",
-      {t:"I draw on central bank reports, local newspapers and Afrobarometer data.", flag:false, why:"Good: several kinds of source, including local voices."},
+      {t:"I draw on central bank reports, local newspapers and Afrobarometer data.", flag:false, why:"The writer uses several kinds of source, including local voices, which is good practice."},
       " ",
-      {t:"The real decisions were made by foreign donors, so local regulators are not discussed.", flag:true, why:"Outsiders as the only actors: regulators’ choices are exactly what needs explaining."},
+      {t:"The real decisions were made by foreign donors, so local regulators are not discussed.", flag:true, why:"This sentence treats outsiders as the only actors. The regulators made choices too, and the paper needs to explain them."},
       " ",
-      {t:"I note what my sources leave out and how my position shapes my reading.", flag:false, why:"Good reflexive practice."}
+      {t:"I note what my sources leave out and how my position shapes my reading.", flag:false, why:"The writer thinks openly about gaps in the sources and about their own position, which is good practice."}
     ]},
     {id:"e4u27-l1-x8", type:"explain", q:"Explain why a seminar paper should define the region it studies, using “the Middle East” or “Latin America” as your example. What does a good regional frame do?", size:"3–5 sentences", hint:"Ask where the name came from, and how official bodies draw the lines differently.", model:"Region names have histories. “The Middle East” names the region from the viewpoint of Europe and British India. It spread after Mahan’s 1902 article, and some writers in the region have called it Eurocentric. “Latin America” was used in 1856 by Central and South Americans protesting US expansion. Yet France also used the idea of a “Latin race” to justify intervening in Mexico. Official bodies draw the lines differently too. The African Union treats all of Africa as one. UN statisticians group Northern Africa with Western Asia. So a good paper chooses a frame to fit its question, states it, gives a reason and notes what it hides.", points:["Explains where one region name came from", "Notes that the name carries a viewpoint or more than one meaning", "Shows that official bodies draw regional lines differently", "Says a frame should fit the question and be stated with a reason", "Says a good frame notes what it leaves out"]}
    ],
@@ -234,55 +234,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u27-l2-x1", type:"match", q:"Match each concept to the scholar or scholars most associated with it.", pairs:[
-      ["Juridical versus empirical statehood","Robert Jackson and Carl Rosberg","*World Politics* (1982), developed in Jackson’s *Quasi-States* (1990)."],
-      ["Decentralized despotism","Mahmood Mamdani","*Citizen and Subject* (1996)."],
-      ["The politics of the belly","Jean-François Bayart","*L’État en Afrique* (1989), English translation 1993."],
-      ["Power over distance and low population density","Jeffrey Herbst","*States and Power in Africa* (2000)."],
-      ["Neopatrimonialism as a catch-all label","Thandika Mkandawire’s critique","*World Politics* (2015)."]
+      ["Juridical versus empirical statehood","Robert Jackson and Carl Rosberg","Jackson and Rosberg introduced the distinction in *World Politics* (1982), and Jackson developed it in *Quasi-States* (1990)."],
+      ["Decentralized despotism","Mahmood Mamdani","Mamdani uses this term in *Citizen and Subject* (1996)."],
+      ["The politics of the belly","Jean-François Bayart","Bayart’s book is *L’État en Afrique* (1989). The English translation came out in 1993."],
+      ["Power over distance and low population density","Jeffrey Herbst","Herbst makes this argument in *States and Power in Africa* (2000)."],
+      ["Neopatrimonialism as a catch-all label","Thandika Mkandawire’s critique","Mkandawire published his critique in *World Politics* (2015)."]
     ]},
     {id:"e4u27-l2-x2", type:"mcq", q:"Why, in Jeffrey Herbst’s account, did many African states struggle to project power across their territory?", options:[
-      {t:"Sparse populations made control costly, and fixed borders removed war’s pressure", ok:true, why:"Right: low population densities made it costly to extend control, and fixed borders removed the pressure of interstate war that built states elsewhere. His argument turns on geography, population and the international guarantee of borders."},
-      {t:"African cultures reject central authority", why:"Herbst makes a structural argument, not a cultural one; cultural explanations of this kind are widely rejected."},
-      {t:"The OAU redrew all colonial borders in 1964", why:"The opposite: the OAU resolved to keep the borders existing at independence."},
-      {t:"Colonial powers left behind strong bureaucracies everywhere, which then collapsed", why:"Herbst argues colonial states were mostly thin outside capitals."}
+      {t:"Sparse populations made control costly, and fixed borders removed war’s pressure", ok:true, why:"It was costly to extend control over areas where few people lived. Fixed borders also removed the pressure of interstate war, which built states elsewhere. Herbst’s argument rests on geography, population and the international guarantee of borders."},
+      {t:"African cultures reject central authority", why:"Herbst’s argument is about structures, not culture. Cultural explanations of this kind are widely rejected."},
+      {t:"The OAU redrew all colonial borders in 1964", why:"The OAU did the opposite in 1964. It resolved to keep the borders that existed at independence."},
+      {t:"Colonial powers left behind strong bureaucracies everywhere, which then collapsed", why:"Herbst argues that colonial states were mostly thin outside the capitals."}
     ]},
     {id:"e4u27-l2-x3", type:"sort", q:"Is each body one of APSA’s four pillars, another part of the architecture, or outside APSA?", buckets:["One of the four pillars","Other part of APSA","Outside APSA"], items:[
-      {t:"Panel of the Wise", b:0, why:"A pillar: eminent persons who support preventive diplomacy."},
-      {t:"Continental Early Warning System", b:0, why:"A pillar: it monitors and analyzes emerging crises."},
-      {t:"African Standby Force", b:0, why:"A pillar: multinational standby units for peace support operations."},
-      {t:"Peace Fund", b:0, why:"A pillar: the AU’s fund for peace and security activities."},
-      {t:"Military Staff Committee", b:1, why:"A subsidiary body that advises the Peace and Security Council."},
-      {t:"ECOWAS", b:1, why:"A regional economic community: one of APSA’s building blocks."},
-      {t:"The UN Security Council", b:2, why:"A UN organ; it cooperates with the AU but is not part of APSA."}
+      {t:"Panel of the Wise", b:0, why:"The Panel of the Wise is one of the four pillars. Its members are eminent persons who support preventive diplomacy."},
+      {t:"Continental Early Warning System", b:0, why:"The early warning system is one of the four pillars. It monitors and analyzes emerging crises."},
+      {t:"African Standby Force", b:0, why:"The Standby Force is one of the four pillars. It consists of multinational units that stand ready for peace support operations."},
+      {t:"Peace Fund", b:0, why:"The Peace Fund is one of the four pillars. The AU uses it to pay for peace and security activities."},
+      {t:"Military Staff Committee", b:1, why:"The Military Staff Committee is a subsidiary body that advises the Peace and Security Council."},
+      {t:"ECOWAS", b:1, why:"ECOWAS is a regional economic community. These communities are building blocks of APSA, but they aren’t pillars."},
+      {t:"The UN Security Council", b:2, why:"The Security Council belongs to the UN. It cooperates with the AU but isn’t part of APSA."}
     ]},
     {id:"e4u27-l2-x4", type:"mcq", q:"What did UN Security Council Resolution 2719 (December 2023) decide?", options:[
-      {t:"To consider UN funding for AU-led operations case by case, capped at 75%", ok:true, why:"Right: AU requests for UN assessed contributions are considered case by case, up to 75 percent of each budget. It opened a route to predictable funding."},
-      {t:"To fund all African peace operations in full from the UN’s regular budget", why:"Funding is neither automatic nor full; it is capped at 75 percent."},
-      {t:"To give the AU a permanent seat on the Security Council", why:"Council membership is set by the Charter; 2719 concerns financing."},
-      {t:"To end all UN peacekeeping in Africa", why:"It says nothing of the kind; it is about AU-led operations."}
+      {t:"To consider UN funding for AU-led operations case by case, capped at 75%", ok:true, why:"The Council looks at each AU request for UN assessed contributions separately, and they can cover up to 75 percent of a mission’s budget. The resolution opened a route to predictable funding."},
+      {t:"To fund all African peace operations in full from the UN’s regular budget", why:"The funding isn’t automatic, and it isn’t full either. It’s capped at 75 percent."},
+      {t:"To give the AU a permanent seat on the Security Council", why:"The UN Charter decides who sits on the Council. Resolution 2719 is about financing."},
+      {t:"To end all UN peacekeeping in Africa", why:"The resolution doesn’t end any UN peacekeeping. It’s about operations led by the AU."}
     ]},
-    {id:"e4u27-l2-x5", type:"number", q:"At the 2024 FOCAC summit China pledged RMB 360 billion: RMB 210 billion in credit lines, RMB 80 billion in assistance and at least RMB 70 billion in investment by Chinese companies. What percentage of the total was credit lines? (Round to the nearest whole number.)", answer:58, tol:1, unit:"%", why:"210 ÷ 360 = 0.583, so about 58 percent. Credit lines are loans, which is why the debt debate matters in reading the pledge.", wrongs:[
-      {v:42, tol:1, why:"That is the share that is not credit lines (150 ÷ 360)."},
-      {v:22, tol:1, why:"That is the assistance share (80 ÷ 360)."},
-      {v:171, tol:2, why:"That is 360 ÷ 210 × 100: the fraction is upside down."}
+    {id:"e4u27-l2-x5", type:"number", q:"At the 2024 FOCAC summit China pledged RMB 360 billion: RMB 210 billion in credit lines, RMB 80 billion in assistance and at least RMB 70 billion in investment by Chinese companies. What percentage of the total was credit lines? (Round to the nearest whole number.)", answer:58, tol:1, unit:"%", why:"210 ÷ 360 = 0.583, so about 58 percent. Credit lines are loans, so the debate about debt matters when you read this pledge.", wrongs:[
+      {v:42, tol:1, why:"You found the share that is not credit lines (150 ÷ 360)."},
+      {v:22, tol:1, why:"You found the share for assistance (80 ÷ 360)."},
+      {v:171, tol:2, why:"You calculated 360 ÷ 210 × 100, so your fraction is upside down."}
     ]},
     {id:"e4u27-l2-x6", type:"sort", q:"Would each claim more likely come from a proponent of the “Africa rising” narrative or from one of its critics?", buckets:["Proponent","Critic"], items:[
-      {t:"Mobile money and a growing consumer market show lasting change", b:0, why:"A typical argument behind the 2011 “Africa rising” story."},
+      {t:"Mobile money and a growing consumer market show lasting change", b:0, why:"This is a typical argument from the 2011 “Africa rising” story."},
       {t:"Growth rested on commodity exports and did not transform economies", b:1, why:"Ian Taylor and others made this point after commodity prices fell."},
-      {t:"GDP figures are too unreliable to support big claims", b:1, why:"Morten Jerven’s *Poor Numbers* (2013)."},
-      {t:"A young population can bring a demographic dividend", b:0, why:"An argument for optimism, though it depends on jobs and education."},
-      {t:"The middle class is smaller than headline estimates suggest", b:1, why:"A common critique of broad middle-class definitions."}
+      {t:"GDP figures are too unreliable to support big claims", b:1, why:"Morten Jerven argued this in *Poor Numbers* (2013)."},
+      {t:"A young population can bring a demographic dividend", b:0, why:"Optimists often use this argument, though the dividend depends on jobs and education."},
+      {t:"The middle class is smaller than headline estimates suggest", b:1, why:"Critics often say that the definitions of the middle class are too broad."}
     ]},
     {id:"e4u27-l2-x7", type:"spot", q:"A study note on Africa–Asia relations. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"Japan has led TICAD since 1993, co-organized with the UN, UNDP, the World Bank and the AU Commission.", flag:false, why:"Correct."},
+      {t:"Japan has led TICAD since 1993, co-organized with the UN, UNDP, the World Bank and the AU Commission.", flag:false, why:"Japan started TICAD in 1993, and all of these co-organizers are right."},
       " ",
-      {t:"FOCAC was founded by Japan in 2000.", flag:true, why:"Wrong: FOCAC is China’s Forum on China–Africa Cooperation, begun in 2000."},
+      {t:"FOCAC was founded by Japan in 2000.", flag:true, why:"FOCAC is China’s forum, not Japan’s. The Forum on China–Africa Cooperation began in 2000."},
       " ",
-      {t:"At the 2024 Beijing summit China pledged RMB 360 billion over three years.", flag:false, why:"Correct."},
+      {t:"At the 2024 Beijing summit China pledged RMB 360 billion over three years.", flag:false, why:"The amount and the period are both right."},
       " ",
-      {t:"The first India–Africa Forum Summit met in 2008.", flag:false, why:"Correct, in New Delhi."},
+      {t:"The first India–Africa Forum Summit met in 2008.", flag:false, why:"The summit took place in New Delhi in 2008."},
       " ",
-      {t:"African governments are passive recipients with no say in these forums.", flag:true, why:"Wrong: the literature on African agency shows governments and the AU negotiating, choosing and playing partners against each other."}
+      {t:"African governments are passive recipients with no say in these forums.", flag:true, why:"Research on African agency shows that governments and the AU negotiate, choose partners and play them against each other."}
     ]},
     {id:"e4u27-l2-x8", type:"explain", q:"Explain Jackson and Rosberg’s distinction between juridical and empirical statehood, and Herbst’s “power over distance” argument. Then explain why Botswana is a useful test case for Herbst.", size:"3–5 sentences", hint:"What does Herbst predict for a large, thinly populated state with inherited borders and no interstate war?", model:"Jackson and Rosberg argued that many African states survived because international law recognized them (juridical statehood), even where they lacked full control on the ground (empirical statehood). Herbst argued that population densities were low, so rulers rarely extended power far from the center. He also argued that fixed borders removed the war pressures that built states in Europe. Botswana meets his conditions. It is large and thinly populated, kept its colonial borders and has fought no interstate war. Yet it built capable institutions, and in 2024 its ruling party of 58 years handed over power peacefully. One case cannot refute a general tendency. But it shows the conditions are not enough to cause weakness.", points:["Defines juridical statehood (legal recognition)", "Defines empirical statehood (control on the ground)", "Explains Herbst’s argument about population density, borders and war", "Shows that Botswana meets Herbst’s conditions but built a capable state", "Says what one case can and cannot show"]}
    ],
@@ -362,53 +362,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u27-l3-x1", type:"order", q:"Put these events in chronological order.", items:[
-      {t:"Military coup in Brazil, the first of O’Donnell’s bureaucratic-authoritarian cases", why:"1964."},
-      {t:"Portugal’s revolution, which Huntington took as the start of the third wave", why:"April 1974."},
-      {t:"Mexico announces it cannot service its debt", why:"August 1982, the start of the regional debt crisis."},
-      {t:"Hugo Chávez wins Venezuela’s presidential election", why:"1998: often taken as the start of the pink tide."},
-      {t:"CELAC is founded", why:"2011."},
-      {t:"Lula wins Brazil’s run-off against Flávio Bolsonaro", why:"October 25, 2026."}
+      {t:"Military coup in Brazil, the first of O’Donnell’s bureaucratic-authoritarian cases", why:"The coup in Brazil took place in 1964."},
+      {t:"Portugal’s revolution, which Huntington took as the start of the third wave", why:"The revolution in Portugal took place in April 1974."},
+      {t:"Mexico announces it cannot service its debt", why:"Mexico’s announcement in August 1982 was the start of the regional debt crisis."},
+      {t:"Hugo Chávez wins Venezuela’s presidential election", why:"Chávez won in 1998, which is often taken as the start of the pink tide."},
+      {t:"CELAC is founded", why:"CELAC was founded in 2011."},
+      {t:"Lula wins Brazil’s run-off against Flávio Bolsonaro", why:"Lula won the run-off on October 25, 2026."}
     ]},
     {id:"e4u27-l3-x2", type:"match", q:"Match each definition of populism to its main author.", pairs:[
-      ["A thin-centered ideology opposing a pure people to a corrupt elite","Cas Mudde (2004)","The ideational approach, the most used in comparative research today."],
-      ["A strategy by which a personalist leader seeks direct, unmediated support","Kurt Weyland (2001)","The strategic or political-institutional approach."],
-      ["A logic that builds “the people” by linking unmet demands against an enemy","Ernesto Laclau (2005)","The discursive approach, influential in political theory."]
+      ["A thin-centered ideology opposing a pure people to a corrupt elite","Cas Mudde (2004)","Mudde’s definition is called the ideational approach. It’s the most used one in comparative research today."],
+      ["A strategy by which a personalist leader seeks direct, unmediated support","Kurt Weyland (2001)","Weyland’s definition is called the strategic or political-institutional approach."],
+      ["A logic that builds “the people” by linking unmet demands against an enemy","Ernesto Laclau (2005)","Laclau’s definition is called the discursive approach, and it’s influential in political theory."]
     ]},
     {id:"e4u27-l3-x3", type:"mcq", q:"An elected president governs by decree and treats congress and courts as obstacles. He says his election gives him a mandate to act as he sees fit until the next vote. Which concept fits best?", options:[
-      {t:"Delegative democracy (O’Donnell, 1994)", ok:true, why:"Right: democratic elections with weak horizontal accountability between them."},
-      {t:"Bureaucratic authoritarianism", why:"That describes military-technocratic regimes that took power by coups, not elected presidents."},
-      {t:"A pacted transition", why:"That describes a negotiated exit from authoritarian rule."},
-      {t:"Consociational democracy", why:"That describes power-sharing among groups, the opposite of one person’s mandate."}
+      {t:"Delegative democracy (O’Donnell, 1994)", ok:true, why:"In a delegative democracy, elections are democratic but horizontal accountability is weak, so little holds the president back until the next vote."},
+      {t:"Bureaucratic authoritarianism", why:"Bureaucratic authoritarianism describes military-technocratic regimes that took power by coups. This president was elected."},
+      {t:"A pacted transition", why:"A pacted transition is a negotiated exit from authoritarian rule."},
+      {t:"Consociational democracy", why:"In a consociational democracy, groups share power. This president claims the mandate for one person."}
     ]},
     {id:"e4u27-l3-x4", type:"sort", q:"Sort each leader into the wave of populism scholars usually place them in.", buckets:["Classical (1930s–50s)","Neoliberal (1990s)","Radical left (from 1998)"], items:[
-      {t:"Juan Perón (Argentina)", b:0, why:"Mobilized urban workers from the 1940s."},
-      {t:"Getúlio Vargas (Brazil)", b:0, why:"A classical populist of the 1930s–50s."},
-      {t:"Alberto Fujimori (Peru)", b:1, why:"Combined personalist appeals with market reforms in the 1990s."},
-      {t:"Carlos Menem (Argentina)", b:1, why:"A Peronist who carried out market reforms in the 1990s."},
-      {t:"Hugo Chávez (Venezuela)", b:2, why:"Elected in 1998 on an anti-establishment, left-wing platform."},
-      {t:"Rafael Correa (Ecuador)", b:2, why:"Elected in 2006; often grouped with Chávez and Morales."}
+      {t:"Juan Perón (Argentina)", b:0, why:"Perón mobilized urban workers from the 1940s."},
+      {t:"Getúlio Vargas (Brazil)", b:0, why:"Vargas belongs to the classical populists of the 1930s–50s."},
+      {t:"Alberto Fujimori (Peru)", b:1, why:"Fujimori combined personalist appeals with market reforms in the 1990s."},
+      {t:"Carlos Menem (Argentina)", b:1, why:"Menem was a Peronist, but he carried out market reforms in the 1990s."},
+      {t:"Hugo Chávez (Venezuela)", b:2, why:"Chávez was elected in 1998 on an anti-establishment, left-wing platform."},
+      {t:"Rafael Correa (Ecuador)", b:2, why:"Correa was elected in 2006, and scholars often group him with Chávez and Morales."}
     ]},
     {id:"e4u27-l3-x5", type:"mcq", q:"Which explanation of the pink tide do most scholars treat as **one important factor among several**?", options:[
-      {t:"The commodity boom, which paid for new social programs", ok:true, why:"Right: widely cited alongside reaction against inequality and democratic consolidation."},
-      {t:"A secret coordination plan among all left parties", why:"There is no evidence of this; the governments differed greatly."},
-      {t:"The end of elections in the region", why:"The opposite: left parties won elections."},
-      {t:"US encouragement of left-wing governments", why:"US policy did not promote these governments; several had tense relations with Washington."}
+      {t:"The commodity boom, which paid for new social programs", ok:true, why:"Scholars often cite the boom together with two other factors: a reaction against inequality and the consolidation of democracy."},
+      {t:"A secret coordination plan among all left parties", why:"There’s no evidence of a secret plan, and these governments differed greatly from each other."},
+      {t:"The end of elections in the region", why:"Elections didn’t end. Left parties came to power by winning them."},
+      {t:"US encouragement of left-wing governments", why:"US policy didn’t promote these governments, and several of them had tense relations with Washington."}
     ]},
     {id:"e4u27-l3-x6", type:"number", q:"In Brazil’s run-off of October 25, 2026, Lula won 51.8 percent of the vote and Flávio Bolsonaro 48.2 percent. What was the winning margin in percentage points?", answer:3.6, tol:0.05, unit:"points", why:"51.8 − 48.2 = 3.6 percentage points. A margin is the difference between the two shares.", wrongs:[
-      {v:7.5, tol:0.2, why:"That is the margin divided by Bolsonaro’s share (3.6 ÷ 48.2 × 100): a relative difference, not percentage points."},
-      {v:100, tol:0.5, why:"That is the sum of the two shares, not the difference."},
-      {v:1.8, tol:0.05, why:"That is how far Lula was above 50 percent, half of the margin."}
+      {v:7.5, tol:0.2, why:"You divided the margin by Bolsonaro’s share (3.6 ÷ 48.2 × 100). This gives a relative difference, not percentage points."},
+      {v:100, tol:0.5, why:"You added the two shares. The margin is the difference between them."},
+      {v:1.8, tol:0.05, why:"You found how far Lula was above 50 percent, which is only half of the margin."}
     ]},
     {id:"e4u27-l3-x7", type:"spot", q:"A study note on regional bodies. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"CELAC brings together all 33 states of Latin America and the Caribbean.", flag:false, why:"Correct."},
+      {t:"CELAC brings together all 33 states of Latin America and the Caribbean.", flag:false, why:"All 33 states are members of CELAC."},
       " ",
-      {t:"The United States and Canada are full members of CELAC.", flag:true, why:"Wrong: CELAC deliberately excludes them, unlike the OAS."},
+      {t:"The United States and Canada are full members of CELAC.", flag:true, why:"CELAC deliberately leaves out the United States and Canada. The OAS includes them."},
       " ",
-      {t:"The Pacific Alliance’s members are Chile, Colombia, Mexico and Peru.", flag:false, why:"Correct."},
+      {t:"The Pacific Alliance’s members are Chile, Colombia, Mexico and Peru.", flag:false, why:"These four countries are the members of the Pacific Alliance."},
       " ",
-      {t:"The EU and Mercosur signed a trade agreement in January 2026.", flag:false, why:"Correct: signed on January 17, 2026."},
+      {t:"The EU and Mercosur signed a trade agreement in January 2026.", flag:false, why:"The agreement was signed on January 17, 2026."},
       " ",
-      {t:"UNASUR has grown steadily stronger since 2008, with no withdrawals.", flag:true, why:"Wrong: several members suspended participation in 2018 and many left; Brazil rejoined only in 2023."}
+      {t:"UNASUR has grown steadily stronger since 2008, with no withdrawals.", flag:true, why:"UNASUR got weaker. Several members suspended their participation in 2018 and many left. Brazil rejoined only in 2023."}
     ]},
     {id:"e4u27-l3-x8", type:"explain", q:"Explain why scholars insist that you define “populism” before calling a leader populist. Compare the ideational and strategic definitions, and explain why a leader’s economic policy does not settle the question.", size:"3–5 sentences", hint:"Mudde looks at what a leader says about “the people”; Weyland looks at how a leader wins and keeps power.", model:"The word is used loosely, often for a politician someone dislikes. Mudde’s ideational definition sees a thin-centered ideology that divides society into “the pure people” and “the corrupt elite”, with politics as the people’s general will. Weyland’s strategic definition sees a way of winning power: a personalist leader appealing directly to large, weakly organized followings. A leader can meet one definition and not the other, so the answer depends on which you use. Economic policy does not settle it: Perón backed state-led growth, while Fujimori and Menem combined personalist appeals with market reforms. Under the ideational definition, leaders of both left and right can be populist.", points:["Explains that the word is often used loosely or as an insult", "Explains Mudde’s ideational definition", "Explains Weyland’s strategic definition", "Says the answer depends on which definition is used", "Explains, with examples, that populists have backed different economic policies"]}
    ],
@@ -483,17 +483,17 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u27-l4-x1", type:"mcq", q:"A classmate says: “The Sykes–Picot Agreement drew today’s borders of Iraq and Syria.” What is the best reply?", options:[
-      {t:"It set out zones in 1916, but later agreements drew the actual borders", ok:true, why:"Right: the actual borders came from later agreements such as San Remo (1920), Lausanne (1923) and boundary commissions. Historians separate the 1916 plan from the borders that emerged after the war."},
-      {t:"It is correct: today’s borders follow the 1916 lines exactly, mile by mile", why:"The post-war borders differ substantially from the 1916 zones."},
-      {t:"Sykes–Picot was signed by the Ottoman Empire", why:"It was a secret Anglo-French agreement; the Ottomans were not party to it."},
-      {t:"The borders were drawn by the UN in 1945", why:"The mandates and borders predate the UN."}
+      {t:"It set out zones in 1916, but later agreements drew the actual borders", ok:true, why:"The borders came from later agreements such as San Remo (1920) and Lausanne (1923), and from boundary commissions. Historians separate the 1916 plan from the borders that emerged after the war."},
+      {t:"It is correct: today’s borders follow the 1916 lines exactly, mile by mile", why:"The post-war borders are quite different from the 1916 zones."},
+      {t:"Sykes–Picot was signed by the Ottoman Empire", why:"Britain and France made this agreement in secret, and the Ottomans were not party to it."},
+      {t:"The borders were drawn by the UN in 1945", why:"The mandates and the borders are older than the UN."}
     ]},
     {id:"e4u27-l4-x2", type:"match", q:"Match each idea to its author.", pairs:[
-      ["The term “rentier state” (1970)","Hossein Mahdavy","Writing about Iran’s economy."],
-      ["*The Rentier State* (1987), an edited volume","Hazem Beblawi and Giacomo Luciani","It turned the idea into a theory."],
-      ["“Does Oil Hinder Democracy?” (2001)","Michael Ross","A statistical test across many countries."],
-      ["Late rentierism (2011)","Matthew Gray","How Gulf states adapted rentierism to globalization."],
-      ["*Revolution without Revolutionaries* (2017)","Asef Bayat","On why the Arab uprisings did not take power."]
+      ["The term “rentier state” (1970)","Hossein Mahdavy","Mahdavy used the term when he wrote about Iran’s economy."],
+      ["*The Rentier State* (1987), an edited volume","Hazem Beblawi and Giacomo Luciani","Beblawi and Luciani’s book turned the idea into a theory."],
+      ["“Does Oil Hinder Democracy?” (2001)","Michael Ross","Ross tested the question with statistics from many countries."],
+      ["Late rentierism (2011)","Matthew Gray","Gray describes how Gulf states adapted rentierism to globalization."],
+      ["*Revolution without Revolutionaries* (2017)","Asef Bayat","Bayat’s book explains why the Arab uprisings did not take power."]
     ]},
     {id:"e4u27-l4-x3", type:"sort", q:"In 2011, did the ruler of each country leave office, or did the regime survive the uprisings of that year?", buckets:["Ruler left office in 2011","Regime survived 2011"], items:[
       {t:"Tunisia", b:0, why:"Ben Ali fled on January 14, 2011."},
@@ -504,35 +504,35 @@ ICA.addUnit({
       {t:"Morocco", b:1, why:"The king announced constitutional reforms and the monarchy remained."}
     ]},
     {id:"e4u27-l4-x4", type:"order", q:"Put these events in chronological order.", items:[
-      {t:"The Balfour Declaration", why:"November 1917."},
-      {t:"The UN General Assembly recommends partition of Palestine", why:"November 1947."},
-      {t:"The June war; Security Council Resolution 242", why:"1967."},
-      {t:"Egypt–Israel peace treaty", why:"1979."},
-      {t:"The Oslo Accords", why:"1993 (and a second agreement in 1995)."},
-      {t:"The Abraham Accords", why:"September 2020."},
-      {t:"A ceasefire in Gaza under a US-brokered plan", why:"October 2025."}
+      {t:"The Balfour Declaration", why:"Britain issued the declaration in November 1917."},
+      {t:"The UN General Assembly recommends partition of Palestine", why:"The General Assembly voted for this in November 1947."},
+      {t:"The June war; Security Council Resolution 242", why:"Both the war and the resolution date from 1967."},
+      {t:"Egypt–Israel peace treaty", why:"Egypt and Israel signed the treaty in 1979."},
+      {t:"The Oslo Accords", why:"The first agreement was signed in 1993, and a second one followed in 1995."},
+      {t:"The Abraham Accords", why:"The Accords were signed in September 2020."},
+      {t:"A ceasefire in Gaza under a US-brokered plan", why:"The ceasefire began in October 2025."}
     ]},
     {id:"e4u27-l4-x5", type:"mcq", q:"Which sentence is written in the neutral, attributed style expected in a seminar paper?", options:[
-      {t:"“Israel’s government opposes a Palestinian state, citing security; the PA seeks one on the 1967 lines.”", ok:true, why:"Right: each position is attributed to its holder and stated in their terms. The Palestinian Authority seeks a state on the 1967 lines with East Jerusalem as its capital."},
-      {t:"“Everyone knows the two-state solution is dead, since Israel’s government now opposes a Palestinian state.”", why:"An unattributed opinion presented as fact."},
-      {t:"“The Nakba is a myth.”", why:"Denies a documented history; the UN records the mass displacement of 1948."},
-      {t:"“Israel’s independence was simply a colonial plot.”", why:"A one-sided claim presented as fact; it ignores the other narrative and the history."}
+      {t:"“Israel’s government opposes a Palestinian state, citing security; the PA seeks one on the 1967 lines.”", ok:true, why:"The sentence says who holds each position and puts it in their own terms. The Palestinian Authority seeks a state on the 1967 lines with East Jerusalem as its capital."},
+      {t:"“Everyone knows the two-state solution is dead, since Israel’s government now opposes a Palestinian state.”", why:"This sentence presents an opinion as a fact and doesn’t say whose opinion it is."},
+      {t:"“The Nakba is a myth.”", why:"This sentence denies a documented history. The UN records the mass displacement of 1948."},
+      {t:"“Israel’s independence was simply a colonial plot.”", why:"This sentence presents a one-sided claim as a fact. It ignores the other narrative and the history."}
     ]},
-    {id:"e4u27-l4-x6", type:"number", q:"UN News reported that before the 2026 war about 150 vessels a day passed through the Strait of Hormuz, falling to about five a day. By what percentage did daily traffic fall? (Round to the nearest whole number.)", answer:97, tol:1, unit:"%", why:"(150 − 5) ÷ 150 = 145 ÷ 150 ≈ 0.967, so about 97 percent.", wrongs:[
-      {v:3, tol:1, why:"That is the share of traffic that remained (5 ÷ 150), not the fall."},
-      {v:145, tol:1, why:"That is the fall in ships per day, not a percentage."},
-      {v:2900, tol:50, why:"That divides by the new figure (145 ÷ 5): the base for a fall is the starting value."}
+    {id:"e4u27-l4-x6", type:"number", q:"UN News reported that before the 2026 war about 150 vessels a day passed through the Strait of Hormuz, falling to about five a day. By what percentage did daily traffic fall? (Round to the nearest whole number.)", answer:97, tol:1, unit:"%", why:"(150 − 5) ÷ 150 = 145 ÷ 150 ≈ 0.967, so traffic fell by about 97 percent.", wrongs:[
+      {v:3, tol:1, why:"You found the share of traffic that was left (5 ÷ 150). The question asks how much it fell."},
+      {v:145, tol:1, why:"You found how many fewer ships pass each day. Now turn this number into a percentage."},
+      {v:2900, tol:50, why:"You divided by the new figure (145 ÷ 5). To find a fall in percent, divide by the starting value."}
     ]},
     {id:"e4u27-l4-x7", type:"spot", q:"A draft paragraph on the Gulf states. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"The Gulf Cooperation Council was founded in 1981.", flag:false, why:"Correct."},
+      {t:"The Gulf Cooperation Council was founded in 1981.", flag:false, why:"The six Gulf states set up the GCC in 1981."},
       " ",
-      {t:"Iran is a founding member of the GCC.", flag:true, why:"Wrong: the six members are Saudi Arabia, Kuwait, Bahrain, Qatar, the UAE and Oman."},
+      {t:"Iran is a founding member of the GCC.", flag:true, why:"Iran isn’t a member. The six members are Saudi Arabia, Kuwait, Bahrain, Qatar, the UAE and Oman."},
       " ",
-      {t:"The rift with Qatar that began in 2017 ended with the Al-Ula Declaration in January 2021.", flag:false, why:"Correct."},
+      {t:"The rift with Qatar that began in 2017 ended with the Al-Ula Declaration in January 2021.", flag:false, why:"The dates and the name of the declaration are all right."},
       " ",
-      {t:"Saudi Arabia and Iran restored relations in an agreement brokered in Beijing in 2023.", flag:false, why:"Correct: March 2023."},
+      {t:"Saudi Arabia and Iran restored relations in an agreement brokered in Beijing in 2023.", flag:false, why:"The two countries reached this agreement in March 2023."},
       " ",
-      {t:"Rentier state theory predicts that oil wealth makes citizens demand more representation.", flag:true, why:"Wrong: it predicts weaker demands, because the state does not need to tax citizens."}
+      {t:"Rentier state theory predicts that oil wealth makes citizens demand more representation.", flag:true, why:"The theory predicts weaker demands for representation, because the state doesn’t need to tax its citizens."}
     ]},
     {id:"e4u27-l4-x8", type:"explain", q:"Explain rentier state theory and its central prediction. Then explain how comparing Kuwait and the United Arab Emirates challenges the simplest version of the theory.", size:"3–5 sentences", hint:"If the cause (oil rents) is the same in both states, is the outcome the same?", model:"Rentier state theory, from Mahdavy (1970) and Beblawi and Luciani (1987), holds that a state living on external rents, such as oil revenue paid by foreigners, need not tax its citizens. Instead it hands out the money as public jobs, subsidies and services. The theory predicts that this weakens demands for representation. Kuwait and the UAE both live largely on oil rents and tax citizens lightly, so the theory predicts weak demands in both. Yet Kuwait kept an assertive elected parliament from 1963 until its suspension in May 2024. The UAE’s council stayed advisory. As Herb argues, rents shape politics through institutions. They do not decide it alone.", points:["Defines a rentier state: living on external rents rather than taxes", "Explains the mechanism: rents spent on jobs, subsidies and services", "States the prediction of weaker demands for representation", "Shows that Kuwait and the UAE share the cause but differ in outcome", "Concludes, with Herb, that institutions shape how rents work"]}
    ],
@@ -648,56 +648,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u27-l5-x1", type:"sort", q:"Which part of the field does each unit belong to?", buckets:["Foundations","Culture, society and media","Global governance","Sustainable development"], items:[
-      {t:"Research methods for international studies", b:0, why:"Unit 3, part of the foundations."},
-      {t:"Soft power, public diplomacy and cultural diplomacy", b:1, why:"Unit 8."},
-      {t:"International law in depth", b:2, why:"Unit 10."},
-      {t:"Environment and climate governance", b:3, why:"Unit 17."},
-      {t:"Identity, nation and race", b:1, why:"Unit 6."},
-      {t:"Security, conflict and peacebuilding", b:2, why:"Unit 12."},
-      {t:"International political economy", b:3, why:"Unit 15."}
+      {t:"Research methods for international studies", b:0, why:"Research methods are covered in Unit 3, which is part of the foundations."},
+      {t:"Soft power, public diplomacy and cultural diplomacy", b:1, why:"These topics are covered in Unit 8."},
+      {t:"International law in depth", b:2, why:"International law is covered in Unit 10."},
+      {t:"Environment and climate governance", b:3, why:"Environment and climate governance is the topic of Unit 17."},
+      {t:"Identity, nation and race", b:1, why:"Unit 6 covers identity, nation and race."},
+      {t:"Security, conflict and peacebuilding", b:2, why:"Unit 12 covers security, conflict and peacebuilding."},
+      {t:"International political economy", b:3, why:"International political economy is the topic of Unit 15."}
     ]},
     {id:"e4u27-l5-x2", type:"match", q:"Match each seminar question to the cross-cutting debate it belongs to.", pairs:[
-      ["Is the liberal international order ending?","Order and change","A question about how the post-1945 order is changing."],
-      ["Did oil revenue or national identity shape Gulf foreign policy more?","Material and ideational","Interests and resources versus ideas and identity."],
-      ["Do African governments shape their deals with Asian partners?","Structure and agency","Whether structures or actors drive outcomes."],
-      ["Does “democracy” mean the same in every region?","Universal and particular","Whether concepts travel across contexts."],
-      ["Who decides what counts as knowledge about the Middle East?","Knowledge and power","The politics of knowledge production."]
+      ["Is the liberal international order ending?","Order and change","The question asks how the order built after 1945 is changing."],
+      ["Did oil revenue or national identity shape Gulf foreign policy more?","Material and ideational","Oil revenue stands for interests and resources, and national identity stands for ideas."],
+      ["Do African governments shape their deals with Asian partners?","Structure and agency","This debate asks whether structures or actors drive what happens."],
+      ["Does “democracy” mean the same in every region?","Universal and particular","This debate asks whether a concept still fits when you use it in another context."],
+      ["Who decides what counts as knowledge about the Middle East?","Knowledge and power","This debate is about the politics of producing knowledge."]
     ]},
     {id:"e4u27-l5-x3", type:"mcq", q:"In the lithium example, which question belongs mainly to **international political economy**?", options:[
-      {t:"Can exporters move into refining and battery-making?", ok:true, why:"Right: can exporting countries move from mining into refining and battery-making? This is a value-chain upgrading question (Unit 15)."},
-      {t:"Do Indigenous communities have a right to be consulted?", why:"Mainly a rights and identity question (Units 6 and 11)."},
-      {t:"How do salt-flat ecosystems respond to water extraction?", why:"Mainly an environmental question (Unit 17)."},
-      {t:"Which survey best measures attitudes to democracy?", why:"A methods and area studies question, unrelated to lithium’s political economy."}
+      {t:"Can exporters move into refining and battery-making?", ok:true, why:"The question is whether countries that export lithium can move up the value chain, from mining to refining and battery-making (Unit 15)."},
+      {t:"Do Indigenous communities have a right to be consulted?", why:"This question is mainly about rights and identity (Units 6 and 11)."},
+      {t:"How do salt-flat ecosystems respond to water extraction?", why:"This question is mainly about the environment (Unit 17)."},
+      {t:"Which survey best measures attitudes to democracy?", why:"This question is about methods and area studies. It has nothing to do with lithium."}
     ]},
     {id:"e4u27-l5-x4", type:"order", q:"Put the steps of a strong seminar argument in a sensible order.", items:[
-      {t:"State the question and define key terms", why:"Readers need to know what you mean before you argue."},
-      {t:"Give your position in one sentence", why:"A clear claim guides the rest."},
-      {t:"Present evidence from comparable cases", why:"Comparison tests the claim."},
-      {t:"Present the strongest counter-argument", why:"Fairly, in its best form."},
-      {t:"Reply, and say what your argument implies", why:"Ends with why it matters."}
+      {t:"State the question and define key terms", why:"Readers need to know what you mean before you start to argue."},
+      {t:"Give your position in one sentence", why:"Once readers know your claim, they can follow the rest."},
+      {t:"Present evidence from comparable cases", why:"When you compare cases, you test your claim."},
+      {t:"Present the strongest counter-argument", why:"Present it fairly and in its best form."},
+      {t:"Reply, and say what your argument implies", why:"At the end, readers find out why your argument matters."}
     ]},
     {id:"e4u27-l5-x5", type:"mcq", q:"Which of these was confirmed in November 2026 to be a fully open-access journal?", options:[
-      {t:"*Global Studies Quarterly*", ok:true, why:"Right: published by the International Studies Association; its site describes it as the ISA’s fully open-access journal."},
-      {t:"Every journal on Google Scholar", why:"Many listed articles are behind paywalls."},
-      {t:"Any journal that emails you an invitation to publish", why:"Unsolicited invitations are a warning sign of predatory journals (Track 4)."},
-      {t:"No journal in international studies is free", why:"Several are, including those named in this lesson."}
+      {t:"*Global Studies Quarterly*", ok:true, why:"The journal is published by the International Studies Association. Its site describes it as the ISA’s fully open-access journal."},
+      {t:"Every journal on Google Scholar", why:"Google Scholar also lists many articles that are behind paywalls."},
+      {t:"Any journal that emails you an invitation to publish", why:"If a journal you don’t know invites you to publish, it may be a predatory journal (Track 4)."},
+      {t:"No journal in international studies is free", why:"Several journals in the field are free, and this lesson names some of them."}
     ]},
     {id:"e4u27-l5-x6", type:"mcq", q:"A student wants to compare lithium policy in Chile with nickel policy in Indonesia. What kind of design is this?", options:[
-      {t:"Cross-regional comparative area studies", ok:true, why:"Right: two cases from different regions that share a feature, here resource policy for transition minerals."},
-      {t:"Intra-regional comparison", why:"That would compare cases within one region, such as Chile and Bolivia."},
-      {t:"Inter-regional comparison", why:"That compares regions as wholes, such as Mercosur and ASEAN."},
-      {t:"A single-case study", why:"There are two cases."}
+      {t:"Cross-regional comparative area studies", ok:true, why:"Chile and Indonesia are in different regions but share a feature. Here it’s resource policy for transition minerals."},
+      {t:"Intra-regional comparison", why:"An intra-regional design compares cases within one region, such as Chile and Bolivia."},
+      {t:"Inter-regional comparison", why:"An inter-regional design compares regions as wholes, such as Mercosur and ASEAN."},
+      {t:"A single-case study", why:"The student looks at two cases, Chile and Indonesia."}
     ]},
     {id:"e4u27-l5-x7", type:"spot", q:"A learner’s plan for continuing study. Tap each step that is **weak**.", ask:"is weak", parts:[
-      {t:"Each week I will read one open-access article and one UN or AU document.", flag:false, why:"A sound, free habit."},
+      {t:"Each week I will read one open-access article and one UN or AU document.", flag:false, why:"This is a good habit, and it doesn’t cost anything."},
       " ",
-      {t:"I will follow only one news outlet, from one country, for all regions.", flag:true, why:"Weak: compare outlets from different countries and regions."},
+      {t:"I will follow only one news outlet, from one country, for all regions.", flag:true, why:"One outlet from one country gives you only one viewpoint. Compare outlets from different countries and regions."},
       " ",
-      {t:"I will check figures against the issuing body’s own data.", flag:false, why:"Good practice."},
+      {t:"I will check figures against the issuing body’s own data.", flag:false, why:"It’s good practice to check figures at their source."},
       " ",
-      {t:"I will read only scholars from outside the regions I study, because they are more objective.", flag:true, why:"Weak: position shapes every view; read scholars from the region too."},
+      {t:"I will read only scholars from outside the regions I study, because they are more objective.", flag:true, why:"Everyone’s position shapes their view, including that of scholars from outside. Read scholars from the region too."},
       " ",
-      {t:"I will write a short paragraph on each reading: claim, evidence, debate, my view.", flag:false, why:"Good: it builds seminar skills."}
+      {t:"I will write a short paragraph on each reading: claim, evidence, debate, my view.", flag:false, why:"These short paragraphs train the skills you need in a seminar."}
     ]},
     {id:"e4u27-l5-x8", type:"explain", q:"Take the “material and ideational” debate. Explain what it asks, then show how rentier state theory and an argument from monarchical legitimacy would answer the question “Why have Gulf monarchies lasted?” in different ways.", size:"3–5 sentences", hint:"One answer is about money and what it buys; the other is about beliefs about who has the right to rule.", model:"The debate asks whether interests and power drive outcomes, or ideas, norms and identities. Rentier state theory gives a material answer: rulers spend oil income on public jobs, subsidies and services and tax citizens lightly, which weakens demands for representation. An argument from monarchical legitimacy gives an ideational answer: people may accept their rulers because of shared beliefs about who has the right to rule. The two can be combined, and Herb’s work on how institutions shape the use of rents suggests that a material story alone is incomplete. Before a seminar, I would place each reading in this debate and find one on the other side.", points:["States the question of the material and ideational debate", "Gives the material answer from rentier state theory", "Gives the ideational answer from monarchical legitimacy", "Notes that the answers can be combined, or that one alone is incomplete", "Explains the habit of placing a reading in a debate and finding the other side"]}
    ],
@@ -717,63 +717,63 @@ ICA.addUnit({
    {id:"e4u27-cp01", lesson:"e4u27-l1", level:1, q:"A student compares Mercosur as a whole with the Gulf Cooperation Council as a whole, asking how each regional body handles disputes among its members. Which comparative area studies design is this?", options:[
      {t:"Intra-regional", why:"An intra-regional design compares cases within one region. Mercosur and the GCC belong to different regions."},
      {t:"Cross-regional", why:"A cross-regional design compares cases (often countries) from different regions that share a feature, not two regional bodies as wholes."},
-     {t:"Inter-regional", ok:true, why:"Yes. Comparing regions or regional institutions as wholes, like the AU and ASEAN, is inter-regional."},
-     {t:"A single case study", why:"Two bodies are being compared, so it is not a single case."}]},
+     {t:"Inter-regional", ok:true, why:"The student compares regional institutions as wholes, as you could do with the AU and ASEAN. This design is inter-regional."},
+     {t:"A single case study", why:"The student compares two bodies, so this isn’t a single case."}]},
    {id:"e4u27-cp02", lesson:"e4u27-l1", level:2, q:"A paper says: “Populism is simply part of the Argentine national character.” Drawing on Lessons 1 and 3, which critique is strongest?", options:[
-     {t:"It is correct, because every Argentine president since the 1940s has been a populist", why:"Not every president has been populist, and even a long list of populists would show a pattern, not a fixed national character."},
-     {t:"It treats a pattern as an essence; Perón and Menem show populism changes form", ok:true, why:"Right. Lesson 1 calls this the exceptionalism trap. Lesson 3 shows that Argentina’s classical (Perón) and neoliberal (Menem) populists differed sharply, so populism is a pattern to compare, not a fixed trait."},
+     {t:"It is correct, because every Argentine president since the 1940s has been a populist", why:"Not every president has been a populist. Even a long list of populists would show a pattern, not a fixed national character."},
+     {t:"It treats a pattern as an essence; Perón and Menem show populism changes form", ok:true, why:"Lesson 1 calls this the exceptionalism trap. Lesson 3 shows that Argentina’s classical (Perón) and neoliberal (Menem) populists differed sharply. So populism is a pattern that you can compare, not a fixed trait."},
      {t:"Populism has only ever existed in Europe, so the claim cannot be true", why:"Populism has been studied in Latin America for decades, from Perón and Vargas onward."},
-     {t:"The claim is fine as long as it cites one famous populist leader, such as Perón, as proof", why:"One case cannot support a claim about a whole nation’s “nature”."}]},
+     {t:"The claim is fine as long as it cites one famous populist leader, such as Perón, as proof", why:"One case can’t support a claim about the “nature” of a whole nation."}]},
    {id:"e4u27-cp03", lesson:"e4u27-l1", level:2, q:"Suppose a regional survey in a country with harsh limits on free speech finds that 90% of respondents say they fully trust the government. How should a careful researcher use this result?", options:[
      {t:"Treat it as proof that the government is very popular with almost all its citizens", why:"Under repression, people may not answer political questions honestly, so the figure may overstate trust."},
-     {t:"Discard all surveys from the region as useless for any research", why:"The surveys are valuable; the lesson asks you to use them with care and alongside other evidence."},
-     {t:"Assume the opposite: about 90% must secretly distrust the government", why:"That is a guess, not evidence. The point is uncertainty, not reversal."},
-     {t:"Note that repression can bias answers, and check the survey against other evidence", ok:true, why:"Yes. Repression, translation and conflict all limit surveys, so they should be checked against other sources."}]},
+     {t:"Discard all surveys from the region as useless for any research", why:"These surveys are valuable. The lesson asks you to use them with care and together with other evidence."},
+     {t:"Assume the opposite: about 90% must secretly distrust the government", why:"This is only a guess. The survey result is uncertain, but that doesn’t mean the opposite is true."},
+     {t:"Note that repression can bias answers, and check the survey against other evidence", ok:true, why:"Repression, translation and conflict all limit what surveys can tell you, so check them against other sources."}]},
    {id:"e4u27-cp04", lesson:"e4u27-l2", level:1, q:"A government keeps its UN seat, its embassies and its international loans, although armed groups control half of its territory. Which idea describes this situation?", options:[
-     {t:"Juridical statehood without full empirical statehood", ok:true, why:"Right. Jackson and Rosberg argued many states survived through international recognition even without full control on the ground."},
-     {t:"Bayart’s politics of the belly", why:"Bayart’s phrase describes the scramble for state resources through patronage, not recognition without control."},
-     {t:"The principle of uti possidetis applied to colonial borders", why:"Uti possidetis is the principle of keeping borders at independence; it does not describe loss of control inside them."},
-     {t:"A demographic dividend at work", why:"That is a growth boost from a rising working-age share."}]},
+     {t:"Juridical statehood without full empirical statehood", ok:true, why:"Jackson and Rosberg argued that many states survived through international recognition, even without full control on the ground."},
+     {t:"Bayart’s politics of the belly", why:"Bayart’s phrase describes how people scramble for state resources through patronage. It isn’t about states that are recognized but lack control."},
+     {t:"The principle of uti possidetis applied to colonial borders", why:"Uti possidetis is the principle of keeping the borders that existed at independence. It doesn’t describe a loss of control inside them."},
+     {t:"A demographic dividend at work", why:"A demographic dividend is a boost to growth when the share of working-age people rises."}]},
    {id:"e4u27-cp05", lesson:"e4u27-l2", level:2, q:"Colonial rulers governed town residents under civil law, but ruled rural people through appointed chiefs applying “customary” law. After independence the pattern persisted. Which argument describes this?", options:[
-     {t:"Herbst’s argument about power over distance", why:"Herbst explains weak state reach through low population density and fixed borders, not two systems of law."},
-     {t:"Mamdani’s bifurcated state: a “decentralized despotism”", ok:true, why:"Yes. In *Citizen and Subject* Mamdani described citizens ruled by civil law and subjects ruled through customary chiefs."},
-     {t:"Neopatrimonialism, as Bratton and van de Walle used the term", why:"Neopatrimonialism describes personal patronage networks beside formal bureaucracy."},
+     {t:"Herbst’s argument about power over distance", why:"Herbst explains the weak reach of states through low population density and fixed borders. He doesn’t write about two systems of law."},
+     {t:"Mamdani’s bifurcated state: a “decentralized despotism”", ok:true, why:"In *Citizen and Subject*, Mamdani described citizens ruled by civil law and subjects ruled through customary chiefs."},
+     {t:"Neopatrimonialism, as Bratton and van de Walle used the term", why:"Neopatrimonialism describes personal patronage networks that exist beside a formal bureaucracy."},
      {t:"Gray’s theory of late rentierism", why:"Gray’s late rentierism describes how Gulf states adapted to globalization."}]},
    {id:"e4u27-cp06", lesson:"e4u27-l2", level:3, q:"A briefing lists wars in Sudan, the eastern DRC and the Sahel, then concludes: “Africa is a continent at war.” Which correction is best?", options:[
      {t:"The briefing is accurate, because those conflicts are real", why:"The conflicts are real, but the conclusion generalizes from them to 54 states."},
-     {t:"Africa has no armed conflicts, so the briefing is false", why:"The lesson treats these conflicts as serious; the problem is the overgeneralization, not the facts listed."},
-     {t:"Describe the conflicts accurately, with peace-making and the many states at peace", ok:true, why:"Right. Avoiding the single story means accuracy: Ethiopia–Eritrea (2018) and the Pretoria agreement (2022) belong in the picture too."},
-     {t:"Only outside powers can explain African conflicts, so the briefing should focus on them", why:"This repeats another framing trap: outsiders as the only actors."}]},
+     {t:"Africa has no armed conflicts, so the briefing is false", why:"The lesson treats these conflicts as serious. The facts in the briefing are right, but its conclusion generalizes too much."},
+     {t:"Describe the conflicts accurately, with peace-making and the many states at peace", ok:true, why:"To avoid a single story, you have to be accurate. The peace between Ethiopia and Eritrea (2018) and the Pretoria agreement (2022) belong in the picture too."},
+     {t:"Only outside powers can explain African conflicts, so the briefing should focus on them", why:"This answer falls into another framing trap, because it treats outsiders as the only actors."}]},
    {id:"e4u27-cp07", lesson:"e4u27-l3", level:1, q:"In a presidential system, the president and congress both claim a popular mandate. When they deadlock, there is no easy way to resolve it before the president’s fixed term ends. Whose argument is this?", options:[
-     {t:"O’Donnell’s bureaucratic authoritarianism", why:"That concept describes military-technocratic regimes, not deadlock in democratic presidential systems."},
-     {t:"Huntington’s third wave", why:"Huntington described the global spread of democracy from 1974."},
+     {t:"O’Donnell’s bureaucratic authoritarianism", why:"O’Donnell’s concept describes military-technocratic regimes. It isn’t about deadlock in democratic presidential systems."},
+     {t:"Huntington’s third wave", why:"Huntington described how democracy spread around the world from 1974."},
      {t:"Mudde’s populist zeitgeist", why:"Mudde defined populism as a thin-centered ideology."},
-     {t:"Linz’s “The Perils of Presidentialism”", ok:true, why:"Yes. Linz argued that fixed terms and dual legitimacy make crises harder to resolve."}]},
+     {t:"Linz’s “The Perils of Presidentialism”", ok:true, why:"Linz argued that fixed terms and dual legitimacy make crises harder to resolve, because both sides can say that the people elected them."}]},
    {id:"e4u27-cp08", lesson:"e4u27-l3", level:2, q:"A regional body built by like-minded left-of-center governments loses most of its members after elections bring different governments to power. Which critique does this support?", options:[
-     {t:"Bodies built around like-minded governments decline when governments change", ok:true, why:"Right. Critics of “post-hegemonic” regionalism make this point, citing UNASUR."},
-     {t:"Customs unions always collapse", why:"Mercosur, a customs union, has lasted since 1991, and the scenario is not about a customs union."},
+     {t:"Bodies built around like-minded governments decline when governments change", ok:true, why:"Critics of “post-hegemonic” regionalism make this point, and they cite UNASUR as an example."},
+     {t:"Customs unions always collapse", why:"Mercosur is a customs union, and it has lasted since 1991. The regional body in the question isn’t a customs union anyway."},
      {t:"Regional bodies cannot be created or survive without the United States as a member", why:"CELAC and ALBA were created without the United States."},
-     {t:"Democracy clauses prevent any change of members", why:"Democracy clauses concern unconstitutional changes of government, not members leaving after elections."}]},
+     {t:"Democracy clauses prevent any change of members", why:"Democracy clauses deal with unconstitutional changes of government. They don’t stop members from leaving after elections."}]},
    {id:"e4u27-cp09", lesson:"e4u27-l3", level:3, q:"A populist government extends voting access to excluded rural Indigenous communities. It also attacks judges and journalists as “enemies of the people”. How would Mudde and Rovira Kaltwasser assess this?", options:[
-     {t:"Purely positive, because more excluded people can now vote", why:"They warn that attacks on courts and media as enemies of the people threaten democracy."},
-     {t:"Purely negative, because every form of populism, left or right, destroys democracy", why:"They argue populism can also be a corrective that brings excluded groups into politics."},
-     {t:"Both: a corrective that includes the excluded, and a threat to courts and media", ok:true, why:"Yes. Their argument is that populism can be both, as this mixed case shows."},
+     {t:"Purely positive, because more excluded people can now vote", why:"Mudde and Rovira Kaltwasser warn that attacks on courts and media as “enemies of the people” threaten democracy."},
+     {t:"Purely negative, because every form of populism, left or right, destroys democracy", why:"Mudde and Rovira Kaltwasser argue that populism can also be a corrective that brings excluded groups into politics."},
+     {t:"Both: a corrective that includes the excluded, and a threat to courts and media", ok:true, why:"Mudde and Rovira Kaltwasser argue that populism can be both, and this mixed case shows it."},
      {t:"Neither, because only right-wing leaders can be populist", why:"Under the ideational definition, leaders of the left and right can both be populist."}]},
    {id:"e4u27-cp10", lesson:"e4u27-l4", level:2, q:"In an oil-rich state with no income tax, an opposition movement grows in one region, complaining that oil revenue is shared unfairly between regions. Which argument does this support?", options:[
-     {t:"Mahdavy’s original claim that rentier states face no political demands from citizens", why:"The scenario shows demands arising despite oil rents, which challenges the simple version of the theory."},
-     {t:"The Sykes–Picot myth", why:"That debate concerns the origins of borders, not oil and opposition."},
-     {t:"Okruhlik’s critique: opposition can arise from the unequal way rents are shared", ok:true, why:"Right. Okruhlik (1999) showed opposition emerging in Saudi Arabia for exactly this reason."},
-     {t:"Bayat’s revolution without revolutionaries", why:"Bayat analyzed the 2011 uprisings’ lack of a program for power, not regional grievances over rents."}]},
+     {t:"Mahdavy’s original claim that rentier states face no political demands from citizens", why:"In this state, people do make demands despite the oil rents. This challenges the simple version of the theory."},
+     {t:"The Sykes–Picot myth", why:"The debate on Sykes–Picot is about where borders came from, not about oil and opposition."},
+     {t:"Okruhlik’s critique: opposition can arise from the unequal way rents are shared", ok:true, why:"Okruhlik (1999) showed that opposition in Saudi Arabia emerged for this reason."},
+     {t:"Bayat’s revolution without revolutionaries", why:"Bayat wrote about the 2011 uprisings, which had no program for taking power. He didn’t write about regional complaints over oil money."}]},
    {id:"e4u27-cp11", lesson:"e4u27-l4", level:3, q:"Suppose that in Country A, the army splits, refuses to fire on protesters, and the ruler falls. In Country B, an oil-rich monarchy with foreign allies survives. Which arguments explain these best?", options:[
-     {t:"Rentier theory for A, and the legacy of Sykes–Picot for B", why:"A’s outcome turns on the army’s choice, and Sykes–Picot concerns borders, not survival in 2011."},
-     {t:"Bellin on the army’s will to repress (A); Yom and Gause on monarchies’ assets (B)", ok:true, why:"Yes. Bellin stresses whether the security forces are willing and able to repress; Yom and Gause explain monarchical survival."},
-     {t:"Linz on the perils of presidential deadlock for A, and Mamdani’s bifurcated state for B", why:"Linz concerns presidential deadlock and Mamdani the colonial African state; neither explains these outcomes."},
-     {t:"Gray’s late rentierism for both countries’ outcomes", why:"Late rentierism describes Gulf states adapting to globalization, not why an army split in A."}]},
+     {t:"Rentier theory for A, and the legacy of Sykes–Picot for B", why:"In Country A, the army’s choice decided the outcome. Sykes–Picot is about borders, not about who survived in 2011."},
+     {t:"Bellin on the army’s will to repress (A); Yom and Gause on monarchies’ assets (B)", ok:true, why:"Bellin asks whether the security forces are willing and able to repress. Yom and Gause explain why monarchies survive."},
+     {t:"Linz on the perils of presidential deadlock for A, and Mamdani’s bifurcated state for B", why:"Linz writes about presidential deadlock and Mamdani about the colonial African state. Neither explains these outcomes."},
+     {t:"Gray’s late rentierism for both countries’ outcomes", why:"Late rentierism describes how Gulf states adapt to globalization. It doesn’t explain why the army split in Country A."}]},
    {id:"e4u27-cp12", lesson:"e4u27-l5", level:3, q:"A student applies a model drawn from East Asia to one African country and concludes that “developmental states are impossible in Africa”. Drawing on Lessons 2 and 5, which response is best?", options:[
-     {t:"Agree, because theories from one region never apply to another", why:"Concepts can travel; whether they do is the question to test, not to assume either way."},
-     {t:"Agree, because neopatrimonialism explains the economic performance of all African states", why:"Mkandawire criticized neopatrimonialism as a catch-all idea that cannot explain why some economies grew fast."},
+     {t:"Agree, because theories from one region never apply to another", why:"Concepts can travel from one region to another. Test whether they do, and don’t assume either answer."},
+     {t:"Agree, because neopatrimonialism explains the economic performance of all African states", why:"Mkandawire criticized neopatrimonialism as a catch-all idea. It can’t explain why some economies grew fast."},
      {t:"Reject the question, because development is not part of international studies", why:"Development is one of the track’s four clusters."},
-     {t:"One case cannot settle it, and Mkandawire (Unit 16) cited Botswana and Mauritius", ok:true, why:"Right. Unit 16 records Mkandawire’s (2001) case against calling developmental states impossible in Africa. Lesson 2 adds capable states such as Botswana, built inside inherited borders. Lesson 5 frames this as the universal–particular debate."}]}
+     {t:"One case cannot settle it, and Mkandawire (Unit 16) cited Botswana and Mauritius", ok:true, why:"Unit 16 records Mkandawire’s (2001) case against calling developmental states impossible in Africa. Lesson 2 adds capable states such as Botswana, which were built inside inherited borders. In Lesson 5, this is part of the debate about the universal and the particular."}]}
   ],
   codex:[
    {id:"comparative-area-studies", title:"Studying regions: area studies, comparison and comparative area studies", aka:["CAS","cross-regional comparison","regional surveys","Global Barometer Surveys"], tags:["methods","area studies","regions"],
@@ -1258,237 +1258,237 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u27-q01", lesson:"e4u27-l1", level:1, q:"Which statement about the name “Middle East” is accurate?", options:[
-     {t:"It spread after Mahan used it in 1902; some in the region find it Eurocentric", ok:true, why:"Right: it spread after Alfred Thayer Mahan’s 1902 article, and it names the region from a European and British Indian viewpoint."},
-     {t:"It is the region’s own ancient name for itself", why:"It is a modern term from outside the region."},
-     {t:"The UN’s Charter defines it", why:"The Charter defines no regions."},
-     {t:"It has always included Pakistan and Afghanistan in every definition since 1902", why:"Definitions vary; most do not include them."}]},
+     {t:"It spread after Mahan used it in 1902; some in the region find it Eurocentric", ok:true, why:"The term spread after Alfred Thayer Mahan’s 1902 article. It names the region as seen from Europe and British India."},
+     {t:"It is the region’s own ancient name for itself", why:"“Middle East” is a modern term, and it came from outside the region."},
+     {t:"The UN’s Charter defines it", why:"The UN Charter doesn’t define any regions."},
+     {t:"It has always included Pakistan and Afghanistan in every definition since 1902", why:"There are different definitions, and most of them don’t include Pakistan and Afghanistan."}]},
    {id:"e4u27-q02", lesson:"e4u27-l1", level:1, q:"Who is usually credited with first putting “Latin America” into print, and when?", options:[
-     {t:"Francisco Bilbao, a Chilean writer, in Paris in 1856", ok:true, why:"Right; José María Torres Caicedo used it the following year."},
+     {t:"Francisco Bilbao, a Chilean writer, in Paris in 1856", ok:true, why:"Bilbao came first, and José María Torres Caicedo used the name the following year."},
      {t:"Simón Bolívar in 1819", why:"Bolívar did not use the term; it dates from the 1850s."},
-     {t:"The US Congress in 1898", why:"The term predates that by four decades and came from the region’s own writers."},
-     {t:"The United Nations in 1948", why:"It was in use about a century earlier."}]},
+     {t:"The US Congress in 1898", why:"The name was already in use four decades before 1898, and it came from the region’s own writers."},
+     {t:"The United Nations in 1948", why:"By 1948, people had already used the name for about a century."}]},
    {id:"e4u27-q03", lesson:"e4u27-l1", level:2, q:"Amara wants to know whether oil-funded monarchies handle protest in similar ways, comparing Kuwait with Brunei. Which design is she using?", options:[
-     {t:"Cross-regional comparative area studies", ok:true, why:"Right: cases from different regions chosen for a shared feature."},
+     {t:"Cross-regional comparative area studies", ok:true, why:"Kuwait and Brunei are in different regions, and Amara chose them because they share a feature."},
      {t:"Intra-regional comparison", why:"Kuwait and Brunei are in different regions."},
-     {t:"Inter-regional comparison", why:"That compares regions as wholes, not individual states."},
-     {t:"A single-case study", why:"There are two cases."}]},
+     {t:"Inter-regional comparison", why:"An inter-regional design compares regions as wholes. Kuwait and Brunei are individual states."},
+     {t:"A single-case study", why:"Amara compares two cases, Kuwait and Brunei."}]},
    {id:"e4u27-q04", lesson:"e4u27-l1", level:2, q:"Kenji is writing about public trust in courts in five Latin American countries and cannot read Spanish or Portuguese yet. What is the most defensible approach?", options:[
-     {t:"Use surveys, translations and a bilingual partner, and state the limits", ok:true, why:"Right: use Latinobarómetro data and translated sources, work with a colleague who reads the languages, and state the limitation in his methods section."},
-     {t:"Rely only on English-language news from outside the region, and say nothing about it", why:"This hides a major limitation and misses local voices."},
-     {t:"Assume all five countries are the same", why:"That is exactly the single-story trap."},
-     {t:"Abandon the topic because only native speakers can study it", why:"Position shapes what you see, but careful outsiders can contribute."}]},
+     {t:"Use surveys, translations and a bilingual partner, and state the limits", ok:true, why:"Kenji can use Latinobarómetro data and translated sources and work with a colleague who reads the languages. He should also state the limitation in his methods section."},
+     {t:"Rely only on English-language news from outside the region, and say nothing about it", why:"With this approach, Kenji would hide a major limitation and miss local voices."},
+     {t:"Assume all five countries are the same", why:"This is the single-story trap. Five countries can be very different from each other."},
+     {t:"Abandon the topic because only native speakers can study it", why:"Kenji’s position shapes what he sees, but careful outsiders can contribute too."}]},
    {id:"e4u27-q05", lesson:"e4u27-l1", level:1, q:"Which survey interviews people face to face in the language of their choice in more than 30 African countries?", options:[
-     {t:"Afrobarometer", ok:true, why:"Right: with nationally representative samples of 1,200–2,400 adults."},
-     {t:"Latinobarómetro", why:"That covers 18 Latin American countries."},
-     {t:"Arab Barometer", why:"That covers Arab states of the Middle East and North Africa."},
-     {t:"The World Values Survey only", why:"That is a separate global survey, not the African regional barometer."}]},
+     {t:"Afrobarometer", ok:true, why:"Afrobarometer uses nationally representative samples of 1,200–2,400 adults."},
+     {t:"Latinobarómetro", why:"Latinobarómetro covers 18 Latin American countries."},
+     {t:"Arab Barometer", why:"Arab Barometer covers Arab states of the Middle East and North Africa."},
+     {t:"The World Values Survey only", why:"The World Values Survey is a separate, global survey. It isn’t the regional barometer for Africa."}]},
    {id:"e4u27-q06", lesson:"e4u27-l1", level:3, q:"A paper argues: “The Middle East is uniquely resistant to democracy because of its culture.” Which critique applies most directly?", options:[
-     {t:"It treats a pattern as an essence, without comparative testing", ok:true, why:"Right: claims that a region is exceptional (essentialist claims) should be tested comparatively, with attention to institutions and history."},
-     {t:"It uses too many statistics", why:"The problem is an untested cultural generalization, not statistics."},
-     {t:"It should have said “Latin America” instead", why:"Swapping regions does not fix the reasoning."},
-     {t:"It is correct because some countries in the region are not democracies", why:"Some cases do not establish a cultural cause."}]},
+     {t:"It treats a pattern as an essence, without comparative testing", ok:true, why:"Claims that a region is exceptional are called essentialist. They should be tested by comparison, with attention to institutions and history."},
+     {t:"It uses too many statistics", why:"Statistics aren’t the problem. The paper makes a general claim about culture and doesn’t test it."},
+     {t:"It should have said “Latin America” instead", why:"The reasoning would have the same mistake with any other region."},
+     {t:"It is correct because some countries in the region are not democracies", why:"A few examples don’t prove that culture is the cause."}]},
    {id:"e4u27-q07", lesson:"e4u27-l1", level:2, q:"Imagine a research team that publishes interview data from a Kenyan town with no Kenyan co-authors and never shares results with participants. Which concern does this raise?", options:[
-     {t:"Parachute or extractive research", ok:true, why:"Right: taking data without fair partnership or return."},
-     {t:"Conceptual stretching", why:"That concerns applying concepts to cases they do not fit."},
-     {t:"Selecting on the dependent variable", why:"That concerns case selection, not partnership."},
-     {t:"Self-orientalism", why:"That concerns how a society presents itself."}]},
+     {t:"Parachute or extractive research", ok:true, why:"The team takes data without a fair partnership and gives nothing back."},
+     {t:"Conceptual stretching", why:"Conceptual stretching means applying a concept to cases it doesn’t fit."},
+     {t:"Selecting on the dependent variable", why:"Selecting on the dependent variable is a mistake in choosing cases. It has nothing to do with partnership."},
+     {t:"Self-orientalism", why:"Self-orientalism is about how a society presents itself."}]},
    {id:"e4u27-q08", lesson:"e4u27-l1", level:1, q:"How does the African Union define its membership area?", options:[
-     {t:"The whole continent, north and south of the Sahara", ok:true, why:"Right: its 55 members include all 54 of Africa’s UN member states, unlike “sub-Saharan” statistical groupings."},
-     {t:"Only sub-Saharan Africa", why:"North African states such as Egypt and Algeria are members."},
-     {t:"Africa plus the Arab states of Western Asia and the Gulf", why:"Western Asian states are not AU members."},
-     {t:"Only states that were never colonized", why:"Almost all members were colonized."}]},
+     {t:"The whole continent, north and south of the Sahara", ok:true, why:"The AU’s 55 members include all 54 of Africa’s UN member states. The statistical grouping “sub-Saharan Africa” leaves some of them out."},
+     {t:"Only sub-Saharan Africa", why:"North African states such as Egypt and Algeria are members too."},
+     {t:"Africa plus the Arab states of Western Asia and the Gulf", why:"The Arab states of Western Asia aren’t AU members."},
+     {t:"Only states that were never colonized", why:"Almost all of the AU’s members were once colonized."}]},
    {id:"e4u27-q09", lesson:"e4u27-l1", level:3, q:"Priya’s draft on Senegal mentions only donors, foreign peacekeepers and international NGOs as actors. What is the best advice?", options:[
-     {t:"Add what Senegalese actors decided and why, from local sources", ok:true, why:"Right: add what Senegalese governments, movements and businesses decided and why. It fixes the “outsiders as the only actors” trap."},
-     {t:"Remove all mention of donors", why:"Donors matter; the problem is that local actors are missing."},
-     {t:"Generalize the findings to all of West Africa", why:"That adds a single-story problem."},
-     {t:"Switch to a purely statistical study so the actors do not matter", why:"Methods do not remove the need to identify actors."}]},
+     {t:"Add what Senegalese actors decided and why, from local sources", ok:true, why:"Priya should add what Senegalese governments, movements and businesses decided and why. Then outsiders are no longer the only actors in her draft."},
+     {t:"Remove all mention of donors", why:"Donors do matter. The problem is that local actors are missing."},
+     {t:"Generalize the findings to all of West Africa", why:"With this change, Priya’s draft would also tell a single story about a whole region."},
+     {t:"Switch to a purely statistical study so the actors do not matter", why:"Priya has to identify the actors whichever method she uses."}]},
 
    /* ---- Lesson 2 ---- */
    {id:"e4u27-q10", lesson:"e4u27-l2", level:1, q:"What did Jackson and Rosberg (1982) mean by “juridical statehood”?", options:[
-     {t:"Statehood secured by international recognition, not control", ok:true, why:"Right: statehood secured by international legal recognition, even where control on the ground is weak. It is contrasted with empirical statehood (actual capacity)."},
-     {t:"A state run by judges", why:"It concerns recognition, not who governs."},
-     {t:"A state with a written constitution", why:"Constitutions are not the point of the distinction."},
-     {t:"A state that has signed and ratified every human rights treaty", why:"Treaty ratification is a different matter."}]},
+     {t:"Statehood secured by international recognition, not control", ok:true, why:"A state like this has international legal recognition, even where its control on the ground is weak. The opposite term is empirical statehood, which means actual capacity."},
+     {t:"A state run by judges", why:"The term is about recognition, not about who governs."},
+     {t:"A state with a written constitution", why:"The distinction doesn’t depend on whether a state has a constitution."},
+     {t:"A state that has signed and ratified every human rights treaty", why:"Ratifying treaties is a different matter."}]},
    {id:"e4u27-q11", lesson:"e4u27-l2", level:1, q:"Which book argued that colonial rule created a “bifurcated state” of citizens and subjects?", options:[
-     {t:"Mahmood Mamdani, *Citizen and Subject* (1996)", ok:true, why:"Right: he called rural rule through chiefs “decentralized despotism”."},
+     {t:"Mahmood Mamdani, *Citizen and Subject* (1996)", ok:true, why:"Mamdani called rule through chiefs in rural areas “decentralized despotism”."},
      {t:"Jeffrey Herbst, *States and Power in Africa* (2000)", why:"Herbst focused on population density and power over distance."},
-     {t:"Morten Jerven, *Poor Numbers* (2013)", why:"Jerven wrote about economic statistics."},
+     {t:"Morten Jerven, *Poor Numbers* (2013)", why:"Jerven wrote about economic statistics, not about colonial rule."},
      {t:"Robert Jackson, *Quasi-States* (1990)", why:"Jackson wrote on juridical statehood."}]},
    {id:"e4u27-q12", lesson:"e4u27-l2", level:2, q:"Tomás says: “Neopatrimonialism explains all of Africa’s economic performance.” Which scholar’s critique would you cite in reply?", options:[
-     {t:"Thandika Mkandawire (2015)", ok:true, why:"Right: in *World Politics* (2015), Mkandawire argued the concept cannot explain why performance varies across countries and time. A catch-all label cannot explain differences."},
-     {t:"Jean-François Bayart, who invented the term", why:"Bayart wrote of the “politics of the belly”; he did not make this critique."},
-     {t:"Samuel Huntington", why:"Huntington wrote on democratization waves, not this debate."},
-     {t:"Hossein Mahdavy", why:"Mahdavy wrote on rentier states."}]},
+     {t:"Thandika Mkandawire (2015)", ok:true, why:"Mkandawire argued in *World Politics* (2015) that the concept can’t explain why performance varies across countries and over time. If one label fits every country, it can’t tell you why they differ."},
+     {t:"Jean-François Bayart, who invented the term", why:"Bayart wrote about the “politics of the belly”. He didn’t make this critique."},
+     {t:"Samuel Huntington", why:"Huntington wrote about waves of democratization, not about this debate."},
+     {t:"Hossein Mahdavy", why:"Mahdavy wrote about rentier states."}]},
    {id:"e4u27-q13", lesson:"e4u27-l2", level:1, q:"Which is **not** one of APSA’s four pillars?", options:[
-     {t:"The Alliance of Sahel States", ok:true, why:"Right: it is a confederation that Mali, Burkina Faso and Niger formed after leaving ECOWAS, outside the AU’s architecture. The four pillars are the Panel of the Wise, the early warning system, the Standby Force and the Peace Fund."},
-     {t:"The Panel of the Wise", why:"This is a pillar."},
-     {t:"The African Standby Force", why:"This is a pillar."},
-     {t:"The Peace Fund", why:"This is a pillar."}]},
+     {t:"The Alliance of Sahel States", ok:true, why:"Mali, Burkina Faso and Niger formed this confederation, and they left ECOWAS in January 2025. It’s outside the AU’s architecture. The four pillars are the Panel of the Wise, the early warning system, the Standby Force and the Peace Fund."},
+     {t:"The Panel of the Wise", why:"The Panel of the Wise is one of the four pillars."},
+     {t:"The African Standby Force", why:"The Standby Force is one of the four pillars."},
+     {t:"The Peace Fund", why:"The Peace Fund is one of the four pillars."}]},
    {id:"e4u27-q14", lesson:"e4u27-l2", level:1, q:"How is the AU Peace and Security Council composed?", options:[
-     {t:"15 members with equal votes, five elected for three years and ten for two, with no permanent members", ok:true, why:"Right, according to the AU."},
-     {t:"Five permanent members with vetoes and ten elected members", why:"That describes the UN Security Council."},
-     {t:"All 55 AU members", why:"That is the Assembly."},
-     {t:"The heads of the eight RECs", why:"The RECs are building blocks, not the Council’s members."}]},
+     {t:"15 members with equal votes, five elected for three years and ten for two, with no permanent members", ok:true, why:"The AU describes its Council this way."},
+     {t:"Five permanent members with vetoes and ten elected members", why:"The UN Security Council is composed like this."},
+     {t:"All 55 AU members", why:"All 55 members sit together in the AU’s Assembly."},
+     {t:"The heads of the eight RECs", why:"The RECs are building blocks of the architecture. Their heads aren’t the members of the Council."}]},
    {id:"e4u27-q15", lesson:"e4u27-l2", level:2, q:"An AU-led peace support operation needs predictable funding. Under Resolution 2719 (2023), what can it hope for?", options:[
-     {t:"Case-by-case access to UN funds, up to 75 percent", ok:true, why:"Right: case-by-case access to UN assessed contributions, up to 75 percent of its budget, with the rest raised jointly. Neither automatic nor full funding."},
-     {t:"Full funding from the UN budget, automatically and at once", why:"It is case by case and capped."},
-     {t:"Funding only from the AU’s own levy", why:"2719 opened a UN route."},
-     {t:"Nothing: 2719 concerns sanctions on Sudan", why:"2719 is about financing AU-led operations."}]},
+     {t:"Case-by-case access to UN funds, up to 75 percent", ok:true, why:"The operation can ask for UN assessed contributions, which can cover up to 75 percent of its budget. The rest is raised jointly. The funding isn’t automatic, and it’s never full."},
+     {t:"Full funding from the UN budget, automatically and at once", why:"Each case is decided separately, and the funding is capped."},
+     {t:"Funding only from the AU’s own levy", why:"Resolution 2719 opened a way to UN money as well."},
+     {t:"Nothing: 2719 concerns sanctions on Sudan", why:"Resolution 2719 is about financing operations led by the AU."}]},
    {id:"e4u27-q16", lesson:"e4u27-l2", level:3, q:"A government comes to power in a military takeover. The AU suspends it; the regional community imposes sanctions; the new rulers then form an alliance with two neighbors under similar governments and leave the community. Which real case does this most resemble?", options:[
-     {t:"Mali, Burkina Faso and Niger leaving ECOWAS", ok:true, why:"Right: they formed the Alliance of Sahel States and left ECOWAS in January 2025; the sequence matches."},
-     {t:"Egypt and Jordan making peace with Israel after wars", why:"Unrelated to coups and regional communities."},
-     {t:"The founding of the Pacific Alliance", why:"A trade grouping of elected governments in Latin America."},
-     {t:"The founding of the GCC in 1981", why:"A Gulf organization unrelated to coups and sanctions."}]},
+     {t:"Mali, Burkina Faso and Niger leaving ECOWAS", ok:true, why:"The three countries formed the Alliance of Sahel States and left ECOWAS in January 2025. Their story has the same steps as the one in the question."},
+     {t:"Egypt and Jordan making peace with Israel after wars", why:"These peace treaties had nothing to do with coups or regional communities."},
+     {t:"The founding of the Pacific Alliance", why:"The Pacific Alliance is a trade grouping of elected governments in Latin America."},
+     {t:"The founding of the GCC in 1981", why:"The GCC is an organization of Gulf states. Its founding had nothing to do with coups or sanctions."}]},
    {id:"e4u27-q17", lesson:"e4u27-l2", level:2, q:"Why does Morten Jerven’s *Poor Numbers* (2013) matter for the “Africa rising” debate?", options:[
-     {t:"It showed weak statistics make GDP figures unreliable", ok:true, why:"Right: weak statistical systems make growth figures unreliable, so big claims need caution. Ghana’s 2010 revision raised measured GDP by about 60 percent."},
-     {t:"It proved that African growth was invented", why:"He showed the figures were unreliable, not invented."},
-     {t:"It was the 2011 magazine cover that coined “Africa rising”", why:"That was *The Economist*."},
-     {t:"It is a study of population projections", why:"It concerns economic statistics."}]},
+     {t:"It showed weak statistics make GDP figures unreliable", ok:true, why:"Where statistical systems are weak, growth figures are unreliable, so be careful with big claims. When Ghana revised its figures in 2010, measured GDP rose by about 60 percent."},
+     {t:"It proved that African growth was invented", why:"Jerven showed that the figures were unreliable. He didn’t say they were invented."},
+     {t:"It was the 2011 magazine cover that coined “Africa rising”", why:"The cover was from *The Economist*, not from Jerven."},
+     {t:"It is a study of population projections", why:"Jerven’s book is about economic statistics, not population."}]},
    {id:"e4u27-q18", lesson:"e4u27-l2", level:3, q:"Fatima reads that “Africa’s young population guarantees fast growth.” What is the most accurate response?", options:[
-     {t:"A dividend is possible but depends on policy, not age alone", ok:true, why:"Right: a demographic dividend depends on fertility decline, education, health and jobs; it is a policy question, not a guarantee."},
-     {t:"Young populations always reduce growth, whatever governments do", why:"Not always: with jobs and education, a rising working-age share can boost growth."},
-     {t:"Africa’s median age is about 40", why:"It is about 19 (UN data via Pew, 2026)."},
-     {t:"Demography has no link to growth", why:"The age structure affects labor supply and saving."}]},
+     {t:"A dividend is possible but depends on policy, not age alone", ok:true, why:"A demographic dividend depends on falling fertility, education, health and jobs. All of this takes the right policies, so growth isn’t guaranteed."},
+     {t:"Young populations always reduce growth, whatever governments do", why:"This isn’t always true. With jobs and education, a rising share of working-age people can boost growth."},
+     {t:"Africa’s median age is about 40", why:"Africa’s median age is about 19 (UN data via Pew, 2026)."},
+     {t:"Demography has no link to growth", why:"The age structure affects how many people can work and how much is saved."}]},
 
    /* ---- Lesson 3 ---- */
    {id:"e4u27-q19", lesson:"e4u27-l3", level:1, q:"What did Guillermo O’Donnell call the military-technocratic regimes of Brazil after 1964 and Argentina after 1966?", options:[
-     {t:"Bureaucratic-authoritarian", ok:true, why:"Right: from *Modernization and Bureaucratic-Authoritarianism* (1973)."},
-     {t:"Delegative democracies", why:"That 1994 concept describes elected presidents with weak checks."},
-     {t:"Rentier states", why:"That concept concerns states living on external rents."},
-     {t:"Pink-tide governments", why:"That label applies to left governments from 1998."}]},
+     {t:"Bureaucratic-authoritarian", ok:true, why:"The term comes from O’Donnell’s *Modernization and Bureaucratic-Authoritarianism* (1973)."},
+     {t:"Delegative democracies", why:"O’Donnell introduced this concept in 1994 for elected presidents with weak checks on their power."},
+     {t:"Rentier states", why:"Rentier states live on external rents, such as oil income."},
+     {t:"Pink-tide governments", why:"“Pink tide” is a label for left governments from 1998 on."}]},
    {id:"e4u27-q20", lesson:"e4u27-l3", level:2, q:"A dictatorship ends after regime moderates and opposition moderates agree on elections, with guarantees for the outgoing military. What is this called?", options:[
-     {t:"A pacted transition", ok:true, why:"Right: a negotiated exit (O’Donnell & Schmitter, 1986)."},
-     {t:"A revolution", why:"A revolution overthrows a regime rather than negotiating its exit."},
-     {t:"Delegative democracy", why:"That describes how some democracies work after transition."},
-     {t:"Neoliberal populism", why:"That combines populist appeals with market reform."}]},
+     {t:"A pacted transition", ok:true, why:"The two sides negotiate the end of the regime (O’Donnell & Schmitter, 1986)."},
+     {t:"A revolution", why:"In a revolution, a regime is overthrown. It doesn’t negotiate its exit."},
+     {t:"Delegative democracy", why:"Delegative democracy describes how some democracies work after a transition."},
+     {t:"Neoliberal populism", why:"Neoliberal populism combines populist appeals with market reform."}]},
    {id:"e4u27-q21", lesson:"e4u27-l3", level:1, q:"When did Huntington date the start of the third wave of democratization?", options:[
-     {t:"Portugal’s revolution of April 1974", ok:true, why:"Right: *The Third Wave* (1991)."},
-     {t:"The fall of the Berlin Wall in 1989", why:"That came well into the wave."},
+     {t:"Portugal’s revolution of April 1974", ok:true, why:"Huntington gave this date in *The Third Wave* (1991)."},
+     {t:"The fall of the Berlin Wall in 1989", why:"By 1989, the third wave had already been going on for years."},
      {t:"The end of the Second World War in 1945", why:"Huntington placed a second wave after 1945."},
-     {t:"Chávez’s election in 1998", why:"That is the conventional start of the pink tide."}]},
+     {t:"Chávez’s election in 1998", why:"Chávez’s election is usually seen as the start of the pink tide."}]},
    {id:"e4u27-q22", lesson:"e4u27-l3", level:2, q:"Under Cas Mudde’s ideational definition, which statement is most clearly populist?", options:[
-     {t:"“The corrupt elite has stolen power from the pure people; only we express the people’s will.”", ok:true, why:"Right: it sets a pure people against a corrupt elite and claims the general will."},
-     {t:"“We will cut fuel subsidies to balance the budget.”", why:"A policy statement, not a people-versus-elite claim."},
-     {t:"“Our party will negotiate with the opposition on a new tax.”", why:"Pluralist bargaining, the opposite of populist logic."},
-     {t:"“Independent courts should review this law.”", why:"Supports horizontal accountability rather than attacking it."}]},
+     {t:"“The corrupt elite has stolen power from the pure people; only we express the people’s will.”", ok:true, why:"The speaker sets a pure people against a corrupt elite and claims to express the general will."},
+     {t:"“We will cut fuel subsidies to balance the budget.”", why:"This sentence announces a policy. It doesn’t set the people against an elite."},
+     {t:"“Our party will negotiate with the opposition on a new tax.”", why:"A party that bargains with its opponents accepts pluralism, which is the opposite of populist logic."},
+     {t:"“Independent courts should review this law.”", why:"The speaker supports horizontal accountability. A populist would be more likely to attack it."}]},
    {id:"e4u27-q23", lesson:"e4u27-l3", level:1, q:"Which pair of leaders do scholars usually cite as examples of **neoliberal populism** in the 1990s?", options:[
-     {t:"Alberto Fujimori and Carlos Menem", ok:true, why:"Right: personalist appeals combined with market reforms."},
-     {t:"Juan Perón and Getúlio Vargas", why:"They are classical populists of the 1930s–50s."},
-     {t:"Hugo Chávez and Evo Morales", why:"They are usually placed in the radical-left wave."},
-     {t:"Guillermo O’Donnell and Philippe Schmitter", why:"They are political scientists, not leaders."}]},
+     {t:"Alberto Fujimori and Carlos Menem", ok:true, why:"Fujimori and Menem both combined personalist appeals with market reforms."},
+     {t:"Juan Perón and Getúlio Vargas", why:"Perón and Vargas are classical populists of the 1930s–50s."},
+     {t:"Hugo Chávez and Evo Morales", why:"Scholars usually place Chávez and Morales in the radical-left wave."},
+     {t:"Guillermo O’Donnell and Philippe Schmitter", why:"O’Donnell and Schmitter are political scientists, not leaders."}]},
    {id:"e4u27-q24", lesson:"e4u27-l3", level:2, q:"Which set of factors do scholars commonly use to explain the first pink tide?", options:[
-     {t:"Reaction to inequality, democratic consolidation and the commodity boom", ok:true, why:"Right: a reaction against inequality left by 1990s reforms, democratic consolidation, and the commodity boom. These are usually combined, not treated one by one."},
+     {t:"Reaction to inequality, democratic consolidation and the commodity boom", ok:true, why:"The reforms of the 1990s left inequality behind, and many voters reacted against it. Democracy had also become more stable, and the commodity boom brought in money. Scholars usually combine these factors."},
      {t:"US promotion of left governments", why:"Several pink-tide governments had tense relations with Washington."},
-     {t:"The end of elections in the region", why:"Left parties came to power through elections."},
-     {t:"A sharp fall in world commodity prices in the 2000s that hurt the incumbents", why:"Prices rose in the 2000s; their fall came later."}]},
+     {t:"The end of elections in the region", why:"Elections didn’t end. They brought the left parties to power."},
+     {t:"A sharp fall in world commodity prices in the 2000s that hurt the incumbents", why:"Commodity prices rose in the 2000s and fell only later."}]},
    {id:"e4u27-q25", lesson:"e4u27-l3", level:3, q:"Suppose a commentator writes after Lula’s re-election on October 25, 2026: “This proves Latin America has turned left again.” Which response is most careful?", options:[
-     {t:"One result ended a run of conservative wins; swings may be anti-incumbent", ok:true, why:"Right: dated, attributed and cautious about trends. It ended a run of seven conservative victories (AP); many scholars read such swings as anti-incumbent voting, so the claim needs more evidence."},
-     {t:"It is proven: Brazil is the largest country, so it decides the whole region", why:"One country’s election cannot show a regional trend."},
+     {t:"One result ended a run of conservative wins; swings may be anti-incumbent", ok:true, why:"This reply is careful about trends and doesn’t build too much on one result. Lula’s win ended a run of seven conservative victories (AP). Many scholars read swings like this as anti-incumbent voting, so the commentator’s claim needs more evidence."},
+     {t:"It is proven: Brazil is the largest country, so it decides the whole region", why:"One country’s election can’t show a trend for the whole region."},
      {t:"Lula lost, so the claim is false", why:"Lula won the run-off, 51.8 to 48.2 percent."},
-     {t:"Elections tell us nothing about politics", why:"They tell us a lot; the issue is how far to generalize."}]},
+     {t:"Elections tell us nothing about politics", why:"Elections tell us a lot. The question is how far we can generalize from one of them."}]},
    {id:"e4u27-q26", lesson:"e4u27-l3", level:1, q:"Which regional body includes all 33 states of Latin America and the Caribbean but excludes the United States and Canada?", options:[
-     {t:"CELAC", ok:true, why:"Right: founded in 2011."},
+     {t:"CELAC", ok:true, why:"CELAC was founded in 2011."},
      {t:"The OAS", why:"The OAS includes the United States and Canada."},
      {t:"Mercosur", why:"Mercosur is a smaller customs union."},
-     {t:"The Pacific Alliance", why:"It has four members: Chile, Colombia, Mexico and Peru."}]},
+     {t:"The Pacific Alliance", why:"The Pacific Alliance has only four members: Chile, Colombia, Mexico and Peru."}]},
    {id:"e4u27-q27", lesson:"e4u27-l3", level:2, q:"Which statement about the EU–Mercosur trade agreement is accurate as of November 2026?", options:[
-     {t:"Signed in January 2026, it has applied provisionally since May 2026", ok:true, why:"Right, according to AP and Euronews: it was signed on January 17, 2026, and applied provisionally from May 1, 2026. Legal challenges by EU lawmakers were pending at the EU’s Court of Justice."},
-     {t:"It was rejected and never signed", why:"It was signed in January 2026."},
-     {t:"It has been fully ratified by every EU member state and Mercosur country", why:"Provisional application is not full ratification."},
-     {t:"It includes the United States", why:"It is between the EU and Mercosur only."}]},
+     {t:"Signed in January 2026, it has applied provisionally since May 2026", ok:true, why:"According to AP and Euronews, the agreement was signed on January 17, 2026, and applied provisionally from May 1, 2026. Legal challenges by EU lawmakers were pending at the EU’s Court of Justice."},
+     {t:"It was rejected and never signed", why:"The two sides did sign the agreement, in January 2026."},
+     {t:"It has been fully ratified by every EU member state and Mercosur country", why:"An agreement can apply provisionally before everyone has ratified it, and this is the case here."},
+     {t:"It includes the United States", why:"The agreement is only between the EU and Mercosur."}]},
 
    /* ---- Lesson 4 ---- */
    {id:"e4u27-q28", lesson:"e4u27-l4", level:1, q:"What was the Sykes–Picot Agreement?", options:[
-     {t:"A secret 1916 Anglo-French plan to divide Ottoman lands", ok:true, why:"Right: a plan for zones of control over Ottoman Arab lands; the later borders came from other agreements."},
-     {t:"The 1923 treaty that founded the modern Turkish Republic", why:"That was the Treaty of Lausanne."},
-     {t:"A 1947 UN plan to partition Palestine", why:"That was a General Assembly recommendation of November 1947."},
-     {t:"The founding charter of the Arab League", why:"The Arab League was founded in 1945."}]},
+     {t:"A secret 1916 Anglo-French plan to divide Ottoman lands", ok:true, why:"Britain and France planned zones of control over Ottoman Arab lands. The later borders came from other agreements."},
+     {t:"The 1923 treaty that founded the modern Turkish Republic", why:"The 1923 treaty was the Treaty of Lausanne."},
+     {t:"A 1947 UN plan to partition Palestine", why:"The partition plan was a recommendation of the UN General Assembly in November 1947."},
+     {t:"The founding charter of the Arab League", why:"The Arab League was founded in 1945, much later than Sykes–Picot."}]},
    {id:"e4u27-q29", lesson:"e4u27-l4", level:1, q:"According to rentier state theory, why might an oil-rich state face weaker demands for democracy?", options:[
-     {t:"It need not tax citizens and can buy support with oil income", ok:true, why:"Right: it can distribute oil income as jobs and subsidies: “no taxation, no representation”."},
-     {t:"Oil makes citizens uninterested in politics by their very nature", why:"The theory is about fiscal bargains, not human nature."},
+     {t:"It need not tax citizens and can buy support with oil income", ok:true, why:"The state can hand out its oil income as jobs and subsidies. The idea is often summed up as “no taxation, no representation”."},
+     {t:"Oil makes citizens uninterested in politics by their very nature", why:"The theory is about a bargain over money between the state and its citizens, not about human nature."},
      {t:"Oil states always hold free elections", why:"The theory predicts the opposite tendency."},
-     {t:"Foreign oil buyers vote in its elections", why:"Buyers pay the state; they do not vote."}]},
+     {t:"Foreign oil buyers vote in its elections", why:"Foreign buyers pay the state for oil, but they don’t vote there."}]},
    {id:"e4u27-q30", lesson:"e4u27-l4", level:2, q:"A Gulf state invests abroad through a sovereign wealth fund, brands itself through sport and culture, and has become more responsive to citizens without democratizing. Which concept fits best?", options:[
-     {t:"Late rentierism (Gray, 2011)", ok:true, why:"Right: rentierism adapted to globalization."},
-     {t:"Bureaucratic authoritarianism", why:"That describes South American military regimes."},
-     {t:"Juridical statehood", why:"That concerns recognition of weak states."},
-     {t:"Delegative democracy", why:"That describes elected presidents with weak checks."}]},
+     {t:"Late rentierism (Gray, 2011)", ok:true, why:"Gray describes how Gulf states adapted rentierism to globalization."},
+     {t:"Bureaucratic authoritarianism", why:"Bureaucratic authoritarianism describes military regimes in South America."},
+     {t:"Juridical statehood", why:"Juridical statehood is about the international recognition of weak states."},
+     {t:"Delegative democracy", why:"Delegative democracy describes elected presidents with weak checks on their power."}]},
    {id:"e4u27-q31", lesson:"e4u27-l4", level:2, q:"Hana compares Egypt’s and Tunisia’s paths after 2011 and focuses on whether each army was willing to repress protesters. Whose argument is she applying?", options:[
-     {t:"Eva Bellin’s on the robustness of the coercive apparatus", ok:true, why:"Right: Bellin (2004, 2012)."},
-     {t:"Hossein Mahdavy’s on rentier states", why:"Mahdavy wrote on oil revenue."},
-     {t:"Cas Mudde’s on populism", why:"Mudde defined populism."},
-     {t:"Jeffrey Herbst’s on African states", why:"Herbst wrote on power over distance in Africa."}]},
+     {t:"Eva Bellin’s on the robustness of the coercive apparatus", ok:true, why:"Bellin made this argument in 2004 and again in 2012."},
+     {t:"Hossein Mahdavy’s on rentier states", why:"Mahdavy wrote about oil revenue, not about armies."},
+     {t:"Cas Mudde’s on populism", why:"Mudde is known for his definition of populism."},
+     {t:"Jeffrey Herbst’s on African states", why:"Herbst wrote about power over distance in Africa."}]},
    {id:"e4u27-q32", lesson:"e4u27-l4", level:1, q:"Which states are members of the Gulf Cooperation Council?", options:[
-     {t:"Saudi Arabia, Kuwait, Bahrain, Qatar, the UAE and Oman", ok:true, why:"Right: its six founding members (1981)."},
-     {t:"Saudi Arabia, Iran, Iraq, Kuwait, Qatar, the UAE and Oman", why:"Iran and Iraq are not members."},
+     {t:"Saudi Arabia, Kuwait, Bahrain, Qatar, the UAE and Oman", ok:true, why:"These six states founded the GCC in 1981."},
+     {t:"Saudi Arabia, Iran, Iraq, Kuwait, Qatar, the UAE and Oman", why:"Iran and Iraq aren’t members of the GCC."},
      {t:"All Arab League members", why:"The GCC has only six members."},
      {t:"Egypt, Jordan and Saudi Arabia", why:"Egypt and Jordan are not members."}]},
    {id:"e4u27-q33", lesson:"e4u27-l4", level:3, q:"Which sentence about 1948 is written in the neutral, attributed style a seminar paper needs?", options:[
-     {t:"“Israel declared independence in May 1948; over half of Palestinians were displaced in the war (UN), an event they call the Nakba.”", ok:true, why:"Right: dated, sourced, and naming each memory. The UN records that more than half of the Palestinian population was permanently displaced in the war after May 14, 1948."},
-     {t:"“1948 was simply a victory for one side, which the other side has never accepted.”", why:"One-sided and unsourced."},
-     {t:"“Nothing important happened to Palestinians in 1948.”", why:"Denies documented displacement."},
-     {t:"“Israel was created illegitimately in May 1948, as everyone in the region agrees, and Palestinians rightly call that year the Nakba.”", why:"Presents a contested view as universal fact."}]},
+     {t:"“Israel declared independence in May 1948; over half of Palestinians were displaced in the war (UN), an event they call the Nakba.”", ok:true, why:"The sentence gives a date and a source, and it names how each side remembers the event. The UN records that more than half of the Palestinian population was permanently displaced in the war after May 14, 1948."},
+     {t:"“1948 was simply a victory for one side, which the other side has never accepted.”", why:"This sentence tells only one side and gives no source."},
+     {t:"“Nothing important happened to Palestinians in 1948.”", why:"This sentence denies a displacement that is documented."},
+     {t:"“Israel was created illegitimately in May 1948, as everyone in the region agrees, and Palestinians rightly call that year the Nakba.”", why:"This sentence presents a contested view as if everyone agreed."}]},
    {id:"e4u27-q34", lesson:"e4u27-l4", level:2, q:"Which statement about the Gaza ceasefire is accurate as of November 2026?", options:[
-     {t:"It began in October 2025; it had not been formally ended, but strikes continued", ok:true, why:"Right, as reported by the UN and AP: it began in October 2025 under a US-brokered plan endorsed by Resolution 2803. Israeli strikes continued and the stabilization force had not deployed."},
-     {t:"It collapsed in November 2025 and full-scale war resumed", why:"AP reported in October 2026 that it was fragile but had not been formally ended."},
-     {t:"It ended with a final peace treaty and a Palestinian state", why:"No final-status agreement has been reached."},
-     {t:"The International Stabilization Force had fully deployed across Gaza by mid-2026", why:"AP reported in October 2026 that it had not deployed."}]},
+     {t:"It began in October 2025; it had not been formally ended, but strikes continued", ok:true, why:"The UN and AP report that the ceasefire began in October 2025 under a US-brokered plan endorsed by Resolution 2803. Israeli strikes continued, and the stabilization force had not deployed."},
+     {t:"It collapsed in November 2025 and full-scale war resumed", why:"AP reported in October 2026 that the ceasefire was fragile but had not been formally ended."},
+     {t:"It ended with a final peace treaty and a Palestinian state", why:"The two sides haven’t reached a final-status agreement."},
+     {t:"The International Stabilization Force had fully deployed across Gaza by mid-2026", why:"AP reported in October 2026 that the force had not deployed."}]},
    {id:"e4u27-q35", lesson:"e4u27-l4", level:1, q:"Which states signed the Abraham Accords with Israel in September 2020?", options:[
-     {t:"The United Arab Emirates and Bahrain", ok:true, why:"Right; Morocco and Sudan followed."},
-     {t:"Egypt and Jordan", why:"They made peace with Israel in 1979 and 1994."},
-     {t:"Saudi Arabia and Qatar", why:"Neither has normalized relations with Israel."},
-     {t:"Iran and Iraq", why:"Neither has done so."}]},
+     {t:"The United Arab Emirates and Bahrain", ok:true, why:"Morocco and Sudan followed later."},
+     {t:"Egypt and Jordan", why:"Egypt and Jordan made peace with Israel much earlier, in 1979 and 1994."},
+     {t:"Saudi Arabia and Qatar", why:"Saudi Arabia and Qatar haven’t normalized relations with Israel."},
+     {t:"Iran and Iraq", why:"Iran and Iraq haven’t normalized relations with Israel."}]},
    {id:"e4u27-q36", lesson:"e4u27-l4", level:2, q:"Why is Gulf security described as an Asian concern in energy terms?", options:[
-     {t:"Most of the oil through Hormuz goes to Asian markets", ok:true, why:"Right (US EIA): in 2024, 84 percent of the crude oil and condensate through Hormuz went to Asian markets; China, India, Japan and South Korea alone took 69 percent."},
+     {t:"Most of the oil through Hormuz goes to Asian markets", ok:true, why:"In 2024, 84 percent of the crude oil and condensate through Hormuz went to Asian markets (US EIA). China, India, Japan and South Korea alone took 69 percent."},
      {t:"Asian navies own the Strait of Hormuz", why:"No outside state owns the strait."},
-     {t:"Asia exports most of its oil to the Gulf through Hormuz", why:"The flow runs the other way."},
-     {t:"Hormuz carries little oil", why:"About 20 million barrels a day passed through in 2024."}]},
+     {t:"Asia exports most of its oil to the Gulf through Hormuz", why:"The oil flows in the other direction."},
+     {t:"Hormuz carries little oil", why:"About 20 million barrels a day passed through Hormuz in 2024."}]},
 
    /* ---- Lesson 5 ---- */
    {id:"e4u27-q37", lesson:"e4u27-l5", level:1, q:"Which of these is one of the four clusters of the track, alongside its foundations?", options:[
-     {t:"Global governance", ok:true, why:"Right: Units 9–13."},
-     {t:"Computer science", why:"Not part of this track."},
+     {t:"Global governance", ok:true, why:"Global governance covers Units 9–13."},
+     {t:"Computer science", why:"Computer science isn’t part of this track."},
      {t:"Military history only", why:"History is part of the foundations, not a cluster on its own."},
-     {t:"Accounting", why:"Not part of this track."}]},
+     {t:"Accounting", why:"Accounting isn’t part of this track."}]},
    {id:"e4u27-q38", lesson:"e4u27-l5", level:2, q:"A reading asks whether oil wealth or national identity better explains a Gulf state’s foreign policy. Which cross-cutting debate is it in?", options:[
-     {t:"Material and ideational", ok:true, why:"Right: resources and interests versus ideas and identity."},
-     {t:"State and beyond", why:"That concerns whether non-state actors govern."},
-     {t:"Order and change", why:"That concerns the international order’s transformation."},
-     {t:"Knowledge and power", why:"That concerns who produces knowledge."}]},
+     {t:"Material and ideational", ok:true, why:"Oil wealth stands for resources and interests, and national identity stands for ideas."},
+     {t:"State and beyond", why:"The debate on the state and beyond asks whether non-state actors govern."},
+     {t:"Order and change", why:"The debate on order and change asks how the international order is being transformed."},
+     {t:"Knowledge and power", why:"The debate on knowledge and power asks who produces knowledge."}]},
    {id:"e4u27-q39", lesson:"e4u27-l5", level:2, q:"Oluwaseun asks whether Nigerian and Ghanaian governments shape their deals with Chinese lenders or are constrained by global finance. Which debate is this?", options:[
-     {t:"Structure and agency", ok:true, why:"Right: actors’ choices versus structural limits."},
-     {t:"Universal and particular", why:"That concerns whether concepts travel."},
-     {t:"Material and ideational", why:"That concerns interests versus ideas."},
-     {t:"State and beyond", why:"That concerns the centrality of the state."}]},
+     {t:"Structure and agency", ok:true, why:"Oluwaseun asks how much the governments can choose and how much global structures limit them."},
+     {t:"Universal and particular", why:"This debate asks whether concepts travel from one region to another."},
+     {t:"Material and ideational", why:"This debate is about whether interests or ideas matter more."},
+     {t:"State and beyond", why:"This debate asks how central the state still is."}]},
    {id:"e4u27-q40", lesson:"e4u27-l5", level:1, q:"Which resource was confirmed in November 2026 as fully open access?", options:[
-     {t:"*Global Studies Quarterly*", ok:true, why:"Right: the International Studies Association’s journal; its site describes it as fully open access."},
-     {t:"Every peer-reviewed IR journal", why:"Many are behind paywalls."},
-     {t:"Any journal that invites you to publish for a fee by email", why:"Unsolicited invitations are a warning sign of predatory journals."},
+     {t:"*Global Studies Quarterly*", ok:true, why:"The International Studies Association publishes this journal, and its site describes it as fully open access."},
+     {t:"Every peer-reviewed IR journal", why:"Many of these journals are behind paywalls."},
+     {t:"Any journal that invites you to publish for a fee by email", why:"If a journal you don’t know sends you an invitation, it may be a predatory journal."},
      {t:"None: all IR journals charge readers", why:"Several are free, including *Africa Spectrum*."}]},
    {id:"e4u27-q41", lesson:"e4u27-l5", level:3, q:"Mei wants a research puzzle that crosses two clusters. Which is the strongest?", options:[
-     {t:"Why did Chile and Bolivia govern lithium differently, with what effect on consultation?", ok:true, why:"Right: a concrete comparative puzzle that links political economy and rights in real places. It asks about different mixes of state and private control, and what they meant for Indigenous communities’ consultation rights."},
-     {t:"Lithium in general", why:"A topic, not a puzzle."},
-     {t:"Is the world getting better?", why:"Too broad to research."},
-     {t:"List every regional body in Latin America, from Mercosur to the Pacific Alliance, and describe each one", why:"A description task, not a puzzle."}]},
+     {t:"Why did Chile and Bolivia govern lithium differently, with what effect on consultation?", ok:true, why:"Mei’s question compares two real places and links political economy with rights. It asks about different mixes of state and private control, and what they meant for Indigenous communities’ right to be consulted."},
+     {t:"Lithium in general", why:"Lithium is only a topic. A puzzle needs a question that asks for an explanation."},
+     {t:"Is the world getting better?", why:"This question is too broad to research."},
+     {t:"List every regional body in Latin America, from Mercosur to the Pacific Alliance, and describe each one", why:"This task only asks for a description. A puzzle asks for an explanation."}]},
    {id:"e4u27-q42", lesson:"e4u27-l5", level:2, q:"Which theory was **developed largely from research in Latin America**?", options:[
-     {t:"Dependency theory", ok:true, why:"Right: dependency theory and structuralist economics (Prebisch, ECLA/CEPAL, Cardoso and Faletto)."},
-     {t:"Rentier state theory", why:"That came mainly from research on Iran and the Arab Gulf."},
-     {t:"Juridical statehood", why:"That came from research on African states."},
-     {t:"Securitization theory", why:"That came from the Copenhagen School in Europe."}]},
+     {t:"Dependency theory", ok:true, why:"Dependency theory and structuralist economics both grew from work in Latin America. The main names are Prebisch, ECLA/CEPAL, and Cardoso and Faletto."},
+     {t:"Rentier state theory", why:"Rentier state theory came mainly from research on Iran and the Arab Gulf."},
+     {t:"Juridical statehood", why:"The idea of juridical statehood came from research on African states."},
+     {t:"Securitization theory", why:"Securitization theory came from the Copenhagen School in Europe."}]},
    {id:"e4u27-q43", lesson:"e4u27-l5", level:3, q:"A classmate says: “Neutral writing means I shouldn’t have any view.” What is the best reply?", options:[
-     {t:"Neutrality means attributing positions fairly; you can still argue", ok:true, why:"Right: represent each position fairly and attribute it; you can still argue your own view with evidence. Seminar writing combines fair description with a supported argument."},
-     {t:"Neutral writing means always splitting the difference between the sides", why:"Evidence may support one side more; neutrality is about fairness, not false balance."},
-     {t:"Neutral writing means avoiding contested topics", why:"Contested topics can be written about neutrally."},
-     {t:"Neutral writing means quoting only one source", why:"Fair representation needs several."}]},
+     {t:"Neutrality means attributing positions fairly; you can still argue", ok:true, why:"Say fairly what each side thinks and who thinks it. Then you can still argue for your own view with evidence. Good seminar writing does both."},
+     {t:"Neutral writing means always splitting the difference between the sides", why:"The evidence may support one side more. Being neutral means being fair, not giving both sides the same weight every time."},
+     {t:"Neutral writing means avoiding contested topics", why:"You can write about contested topics in a neutral way."},
+     {t:"Neutral writing means quoting only one source", why:"You need several sources to represent all sides fairly."}]},
    {id:"e4u27-q44", lesson:"e4u27-l5", level:1, q:"Which tool gives a monthly update on more than 70 conflicts and crises, searchable back to 2003?", options:[
-     {t:"*CrisisWatch*", ok:true, why:"Right: International Crisis Group’s *CrisisWatch*, an early-warning tracker that is free to read."},
-     {t:"Latinobarómetro", why:"An opinion survey, not a conflict tracker."},
-     {t:"The CPTPP", why:"A trade agreement."},
-     {t:"The Global Studies Quarterly", why:"A journal of research articles."}]},
+     {t:"*CrisisWatch*", ok:true, why:"*CrisisWatch* comes from the International Crisis Group. It’s an early-warning tracker, and it’s free to read."},
+     {t:"Latinobarómetro", why:"Latinobarómetro is an opinion survey. It doesn’t track conflicts."},
+     {t:"The CPTPP", why:"The CPTPP is a trade agreement."},
+     {t:"The Global Studies Quarterly", why:"This journal publishes research articles."}]},
    {id:"e4u27-q45", lesson:"e4u27-l5", level:2, q:"Why did the UN’s membership grow from 51 in 1945 to 193 today, with Africa supplying the most new members?", options:[
-     {t:"Decolonization created many new states, and only four African states were founding members", ok:true, why:"Right: Egypt, Ethiopia, Liberia and South Africa were founders; today all 54 African states are members."},
-     {t:"African states were expelled in 1945 and readmitted later", why:"No such expulsion happened."},
-     {t:"The UN merged with the African Union", why:"They are separate organizations."},
-     {t:"Membership rules required every country to have a population over 50 million", why:"There is no such rule."}]}
+     {t:"Decolonization created many new states, and only four African states were founding members", ok:true, why:"The four founding members were Egypt, Ethiopia, Liberia and South Africa. Today all 54 African states are members."},
+     {t:"African states were expelled in 1945 and readmitted later", why:"African states were never expelled like this."},
+     {t:"The UN merged with the African Union", why:"The UN and the African Union are separate organizations."},
+     {t:"Membership rules required every country to have a population over 50 million", why:"The UN has no such rule."}]}
   ]
 });

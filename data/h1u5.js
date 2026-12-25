@@ -310,11 +310,11 @@ ICA.addUnit({
      "items": [
       {
        "t": "Two proteins lie apart in dry flour",
-       "why": "In the bag there’s no gluten yet."
+       "why": "The flour in the bag is dry, so there’s no gluten yet."
       },
       {
        "t": "Water makes them join",
-       "why": "Gluten starts as soon as the flour is wet."
+       "why": "The two proteins join as soon as the flour gets wet, and that’s how gluten starts."
       },
       {
        "t": "The new gluten is a messy tangle",
@@ -322,11 +322,11 @@ ICA.addUnit({
       },
       {
        "t": "Kneading and resting turn it into a net",
-       "why": "Hands and time both help."
+       "why": "Your hands help the net to form, and so does time."
       },
       {
        "t": "The net stretches and holds gas",
-       "why": "Now the dough can grow."
+       "why": "Now the net can hold gas, so the dough can grow."
       }
      ]
     },
@@ -342,11 +342,11 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 154,
-       "why": "You divided the flour by the water. The flour goes at the bottom."
+       "why": "You divided the flour by the water. Do it the other way around and divide by the flour."
       },
       {
        "v": 39,
-       "why": "You divided the water by the whole dough (660 g). Bakers compare it with the flour only."
+       "why": "You divided the water by the whole dough (660 g). Bakers compare the water with the flour only."
       }
      ],
      "hint2": "Water ÷ flour × 100."
@@ -359,12 +359,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Add more flour, and knead it hard",
-       "why": "That makes a tight dough even tighter."
+       "why": "The dough is already tight, and more flour makes it even tighter."
       },
       {
        "t": "Cover it, and wait for 10 minutes",
        "ok": true,
-       "why": "The net relaxes while it rests."
+       "why": "The gluten net relaxes while the dough rests."
       },
       {
        "t": "Add yeast, so that it gets softer",
@@ -372,7 +372,7 @@ ICA.addUnit({
       },
       {
        "t": "Throw it away, and start again with new flour",
-       "why": "Nothing is wrong with it. It only needs a rest."
+       "why": "The dough is fine. It only needs a rest."
       }
      ]
     },
@@ -389,27 +389,27 @@ ICA.addUnit({
       {
        "t": "A tall loaf of bread",
        "b": 0,
-       "why": "The net has to hold a lot of gas."
+       "why": "A tall loaf needs a net that can hold a lot of gas."
       },
       {
        "t": "A soft birthday cake",
        "b": 1,
-       "why": "A strong net would make it chewy."
+       "why": "A strong net would make the cake chewy."
       },
       {
        "t": "Hand-pulled noodles",
        "b": 0,
-       "why": "They have to stretch without breaking."
+       "why": "The noodles have to stretch without breaking."
       },
       {
        "t": "Crumbly butter cookies",
        "b": 1,
-       "why": "They should break apart in your mouth."
+       "why": "These cookies should break apart in your mouth."
       },
       {
        "t": "Pizza dough, pulled thin",
        "b": 0,
-       "why": "It needs to stretch without holes."
+       "why": "The dough needs to stretch without getting holes."
       }
      ]
     },
@@ -423,31 +423,31 @@ ICA.addUnit({
       {
        "t": "We washed our hands first.",
        "flag": false,
-       "why": "A good start."
+       "why": "Clean hands are a good start for any baking."
       },
       " ",
       {
        "t": "I tasted the raw dough to check the salt.",
        "flag": true,
-       "why": "Raw flour can carry germs. Taste after baking."
+       "why": "Raw flour can carry germs, so don’t taste the dough before it’s baked."
       },
       " ",
       {
        "t": "The kids made animals from the leftover dough and licked their fingers.",
        "flag": true,
-       "why": "Raw dough isn’t a toy for children."
+       "why": "Children shouldn’t play with raw dough, because they may get it into their mouths."
       },
       " ",
       {
        "t": "Then we baked everything until it was done.",
        "flag": false,
-       "why": "Cooking makes flour safe."
+       "why": "Flour is safe to eat once it’s cooked."
       },
       " ",
       {
        "t": "We wiped the flour off the table with a dry cloth, and cut fruit there.",
        "flag": true,
-       "why": "Flour spreads easily. Use soap and warm water before you put ready-to-eat food there."
+       "why": "Flour spreads easily, and a dry cloth doesn’t get it all. Use soap and warm water before you put ready-to-eat food on the table."
       }
      ]
     },
@@ -465,17 +465,17 @@ ICA.addUnit({
       [
        "Tall wheat loaf",
        "A strong net holds the gas",
-       "Wheat flour with a lot of protein is good at this."
+       "Wheat flour with a lot of protein makes a strong net, so the loaf can grow tall."
       ],
       [
        "Wheat flatbread that shrinks back",
        "The net is tight and needs a rest",
-       "Ten minutes under a cloth usually helps."
+       "The dough usually stops shrinking after a rest of ten minutes under a cloth."
       ],
       [
        "Tough cake",
        "The batter was mixed too long",
-       "Too much mixing builds a net that a cake doesn’t want."
+       "If you mix the batter too long, a gluten net forms, and that makes a cake tough."
       ]
      ]
     },
@@ -884,22 +884,22 @@ ICA.addUnit({
       [
        "Pancakes with yogurt and baking soda",
        "Gas from soda and an acid",
-       "The yogurt brings the acid."
+       "The yogurt brings the acid that the baking soda needs."
       ],
       [
        "Plain vanilla cake with milk",
        "Gas from baking powder",
-       "There’s no strong acid, so the powder brings its own."
+       "There’s no strong acid in this cake, so you need baking powder, which brings its own."
       ],
       [
        "Thin chapati on a very hot pan",
        "Steam",
-       "Water in the dough turns to steam in seconds."
+       "On a very hot pan, the water in the dough turns to steam in seconds."
       ],
       [
        "Steamed buns after an hour in a warm place",
        "Gas from yeast",
-       "The waiting time is the clue."
+       "The hour in a warm place is the clue, because yeast needs time to make gas."
       ]
      ]
     },
@@ -911,12 +911,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bake it now, because the hour is over",
-       "why": "The dough isn’t ready, and the bread would be dense."
+       "why": "The dough isn’t ready after this hour, so the bread would be dense."
       },
       {
        "t": "Give it more time, and look for “doubled”",
        "ok": true,
-       "why": "Yeast works slowly at 17 °C. The dough decides."
+       "why": "Yeast works slowly at 17 °C. Watch the dough, not the clock."
       },
       {
        "t": "Pour hot water over it to wake up the yeast",
@@ -924,7 +924,7 @@ ICA.addUnit({
       },
       {
        "t": "Add a spoon of baking soda to help",
-       "why": "Without acid it does little, and it tastes soapy."
+       "why": "There’s no acid in the dough, so baking soda does little, and it tastes soapy."
       }
      ]
     },
@@ -941,27 +941,27 @@ ICA.addUnit({
       {
        "t": "Pancakes with buttermilk",
        "b": 0,
-       "why": "Buttermilk is sour."
+       "why": "Buttermilk is sour, so it brings the acid."
       },
       {
        "t": "Honey cake",
        "b": 0,
-       "why": "Honey is slightly acidic."
+       "why": "Honey is slightly acidic, and that’s enough here."
       },
       {
        "t": "Sponge cake with butter, sugar, eggs and milk",
        "b": 1,
-       "why": "Nothing in it is acidic enough. It needs baking powder."
+       "why": "None of these ingredients is acidic enough, so this cake needs baking powder."
       },
       {
        "t": "Muffins with yogurt and lemon",
        "b": 0,
-       "why": "Both bring acid."
+       "why": "Yogurt and lemon both bring acid."
       },
       {
        "t": "Plain flatbread with flour, water and salt",
        "b": 1,
-       "why": "There’s nothing sour in the bowl."
+       "why": "Flour, water and salt aren’t sour, so there’s no acid for the soda."
       }
      ]
     },
@@ -977,15 +977,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 120,
-       "why": "That’s 50%. Move the decimal point one place."
+       "why": "120 g is 50% of the flour. Move the decimal point one place."
       },
       {
        "v": 5,
-       "why": "5 g is right for 100 g of flour. You have more."
+       "why": "5 g would be right for 100 g of flour, but you have more flour than that."
       },
       {
        "v": 48,
-       "why": "You divided 240 by 5. For 5%, multiply by 0.05."
+       "why": "You divided 240 by 5. To find 5%, multiply by 0.05."
       }
      ],
      "hint2": "5% means 5 g for every 100 g of flour."
@@ -1000,31 +1000,31 @@ ICA.addUnit({
       {
        "t": "It smells sour, a bit like yogurt.",
        "flag": false,
-       "why": "That’s the acid from friendly bacteria."
+       "why": "The sour smell comes from the acid that friendly bacteria make."
       },
       " ",
       {
        "t": "There’s a thin layer of liquid on top that smells of alcohol.",
        "flag": false,
-       "why": "It’s hungry. Pour the liquid off or stir it in, and feed the jar."
+       "why": "The sourdough is hungry. Pour the liquid off or stir it in, and then feed the jar."
       },
       " ",
       {
        "t": "There’s a fuzzy pink spot near the edge.",
        "flag": true,
-       "why": "Fuzz and color mean mold. Throw it all away."
+       "why": "A fuzzy, colored spot is mold. Throw everything in the jar away."
       },
       " ",
       {
        "t": "I closed the lid as tightly as I could.",
        "flag": true,
-       "why": "The gas has to get out. Cover it loosely."
+       "why": "The gas has to get out, so only cover the jar loosely."
       },
       " ",
       {
        "t": "It doubled in six hours after I fed it.",
        "flag": false,
-       "why": "It’s strong and ready to bake with."
+       "why": "A sourdough that doubles in six hours is strong, and you can bake with it."
       }
      ]
     },
@@ -1036,23 +1036,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Milk wets the powder, and a little gas forms",
-       "why": "About 15% of the gas comes in the bowl."
+       "why": "About 15% of the gas forms in the bowl, when the powder gets wet."
       },
       {
        "t": "The batter warms up to about 40 °C in the oven",
-       "why": "Now the second acid wakes up."
+       "why": "At about 40 °C, the second acid in the powder starts to work."
       },
       {
        "t": "A lot of gas makes the bubbles grow",
-       "why": "About 85% comes in the oven."
+       "why": "About 85% of the gas forms in the oven, and the bubbles grow."
       },
       {
        "t": "Between 60 and 75 °C the walls set",
-       "why": "Starch and egg turn firm."
+       "why": "The starch and the egg turn firm, so the walls can’t stretch anymore."
       },
       {
        "t": "Any late gas leaves through the holes",
-       "why": "The shape is fixed, so it can’t grow anymore."
+       "why": "The walls are already firm, so the cake can’t grow anymore."
       }
      ]
     },
@@ -1433,27 +1433,27 @@ ICA.addUnit({
       {
        "t": "Flour",
        "b": 0,
-       "why": "Its starch and proteins make the walls."
+       "why": "The starch and the proteins in flour make the walls of the cake."
       },
       {
        "t": "Butter",
        "b": 1,
-       "why": "It keeps gluten short and the crumb tender."
+       "why": "Butter keeps the gluten short and the crumb tender."
       },
       {
        "t": "Egg white",
        "b": 0,
-       "why": "It sets firm in the heat."
+       "why": "Egg white turns firm in the heat, so it helps to build the cake."
       },
       {
        "t": "Sugar",
        "b": 1,
-       "why": "It holds water and slows down gluten."
+       "why": "Sugar holds water and slows down the gluten."
       },
       {
        "t": "Egg yolk",
        "b": 1,
-       "why": "Its fat makes the crumb tender."
+       "why": "The fat in the yolk makes the crumb tender."
       }
      ]
     },
@@ -1465,19 +1465,19 @@ ICA.addUnit({
      "answer": 156,
      "tol": 6,
      "unit": "g",
-     "why": "The same weight as the eggs: about 156 g. Anything close to that works well.",
+     "why": "You need the same weight of butter as eggs, so take about 156 g. Anything close to that works well.",
      "wrongs": [
       {
        "v": 100,
-       "why": "100 g belongs to two eggs. You have three."
+       "why": "100 g is right for two eggs, but you have three."
       },
       {
        "v": 52,
-       "why": "That’s the weight of one egg."
+       "why": "52 g is the weight of one egg."
       },
       {
        "v": 468,
-       "why": "You multiplied by 3 again. 156 g is already the weight of all three."
+       "why": "You multiplied by 3 again, but 156 g is already the weight of all three eggs."
       }
      ],
      "hint2": "Weigh the eggs, and match the weight."
@@ -1490,20 +1490,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "To melt the sugar, so that the cake is sweeter",
-       "why": "The sugar doesn’t melt here, and the sweetness stays the same."
+       "why": "The sugar doesn’t melt in this step, and the cake doesn’t get sweeter."
       },
       {
        "t": "To trap tiny pockets of air",
        "ok": true,
-       "why": "Baking powder and heat make these pockets bigger later."
+       "why": "You beat air into the butter. Later, baking powder and heat make the air pockets bigger."
       },
       {
        "t": "To build gluten, so that the cake can stand",
-       "why": "There’s no flour in the bowl yet."
+       "why": "There’s no flour in the bowl yet, so no gluten can form."
       },
       {
        "t": "To warm the butter for the oven",
-       "why": "The oven can do that alone."
+       "why": "The oven can warm the butter without your help."
       }
      ]
     },
@@ -1516,22 +1516,22 @@ ICA.addUnit({
       [
        "A steamed bun stays white",
        "The surface is wet and never gets much hotter than 100 °C",
-       "Browning needs dry heat."
+       "Food only browns in dry heat, and a steamed bun stays wet."
       ],
       [
        "A loaf gets a brown, tasty crust",
        "Sugars and proteins react on the hot surface",
-       "That’s the Maillard reaction."
+       "This is called the Maillard reaction."
       ],
       [
        "A pan of plain sugar turns amber",
        "Sugar alone breaks down in strong heat",
-       "That’s caramelization."
+       "This is called caramelization."
       ],
       [
        "Cookies with honey get dark quickly",
        "Honey has sugars that brown easily",
-       "Watch them near the end."
+       "The sugars in honey brown easily, so watch these cookies near the end."
       ]
      ]
     },
@@ -1543,23 +1543,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Beat butter and sugar until pale",
-       "why": "Air goes in first."
+       "why": "You start with butter and sugar, because this step brings in the air."
       },
       {
        "t": "Beat in the eggs, one at a time",
-       "why": "Slowly, so that the mixture stays smooth."
+       "why": "Add the eggs slowly, so that the mixture stays smooth."
       },
       {
        "t": "Fold in flour and baking powder",
-       "why": "Gently, because now gluten can form."
+       "why": "Fold gently, because now there’s flour in the bowl and gluten can form."
       },
       {
        "t": "Bake in the middle of the oven",
-       "why": "Soon after mixing, while the powder is fresh."
+       "why": "Bake the cake soon after you mix it, while the powder still makes gas."
       },
       {
        "t": "Test the center with a thin stick",
-       "why": "Clean means ready."
+       "why": "If the stick comes out clean, the cake is ready."
       }
      ]
     },
@@ -1573,31 +1573,31 @@ ICA.addUnit({
       {
        "t": "I took the eggs out early, so that they weren’t ice-cold.",
        "flag": false,
-       "why": "A short time on the counter before baking is normal."
+       "why": "It’s normal to leave eggs on the counter for a short time before you bake."
       },
       " ",
       {
        "t": "My nephew licked the batter from the spoon.",
        "flag": true,
-       "why": "The batter has raw egg and raw flour."
+       "why": "The batter has raw egg and raw flour in it, so nobody should lick it."
       },
       " ",
       {
        "t": "I baked it until the stick came out clean.",
        "flag": false,
-       "why": "The middle is cooked."
+       "why": "A clean stick shows that the middle is cooked."
       },
       " ",
       {
        "t": "With egg still on my hands, I cut the fruit for the plate.",
        "flag": true,
-       "why": "The fruit won’t be cooked. Wash your hands first."
+       "why": "Nobody will cook the fruit, so germs from the raw egg stay on it. Wash your hands before you cut it."
       },
       " ",
       {
        "t": "I washed the bowl with hot, soapy water.",
        "flag": false,
-       "why": "Just right."
+       "why": "Hot, soapy water is the right way to clean the bowl."
       }
      ]
     },
@@ -2074,15 +2074,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 50,
-       "why": "You divided the flour by the salt."
+       "why": "You divided the flour by the salt. Do it the other way around."
       },
       {
        "v": 0.02,
-       "why": "That’s the right division. Multiply by 100 for percent."
+       "why": "Your division is right. Now multiply by 100 to get a percentage."
       },
       {
        "v": 20,
-       "why": "The decimal point moved by one place."
+       "why": "Your decimal point is one place too far to the right."
       }
      ],
      "hint2": "Ingredient ÷ flour × 100."
@@ -2099,15 +2099,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 110,
-       "why": "You took away 150 g because you have 150 g less flour. Multiply by the scaling factor instead."
+       "why": "You took away 150 g because you have 150 g less flour. Use the scaling factor and multiply instead."
       },
       {
        "v": 416,
-       "why": "You divided 400 by 250. For less flour, the factor must be smaller than 1."
+       "why": "You divided 400 by 250. You have less flour than the recipe, so the factor must be smaller than 1."
       },
       {
        "v": 260,
-       "why": "That’s the water for the full recipe. It would be a very wet dough."
+       "why": "260 g is the water for the full recipe. With only 250 g of flour, the dough would be very wet."
       }
      ],
      "hint2": "First find new flour ÷ old flour."
@@ -2120,20 +2120,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Use 2½ cups, to make the loaf bigger",
-       "why": "More flour makes it even drier."
+       "why": "Your bread was already dry, and more flour makes it even drier."
       },
       {
        "t": "Weigh about 240 g of flour, and see how the dough feels",
        "ok": true,
-       "why": "That’s two spooned cups. Your old cups were probably packed."
+       "why": "Two spooned cups weigh about 240 g. You probably packed the flour in your cups last time, so you used more."
       },
       {
        "t": "Bake it at a lower temperature for twice as long",
-       "why": "A long, slow bake dries bread out."
+       "why": "Bread dries out when you bake it slowly for a long time."
       },
       {
        "t": "Leave out the salt, because salt dries the dough",
-       "why": "Two percent of salt isn’t the reason, and the bread would taste flat."
+       "why": "Bread with 2% salt doesn’t get dry because of it, and without salt it would taste flat."
       }
      ]
     },
@@ -2147,37 +2147,37 @@ ICA.addUnit({
       {
        "t": "600 g flour",
        "flag": false,
-       "why": "300 × 2 = 600."
+       "why": "300 × 2 = 600, so the flour is right."
       },
       ", ",
       {
        "t": "400 g water",
        "flag": false,
-       "why": "200 × 2 = 400."
+       "why": "200 × 2 = 400, so the water is right."
       },
       ", ",
       {
        "t": "60 g salt",
        "flag": true,
-       "why": "6 × 2 = 12 g. This would be 10% salt."
+       "why": "6 × 2 = 12, so it should be 12 g. With 60 g, the bread would have 10% salt."
       },
       ", ",
       {
        "t": "6 g yeast",
        "flag": false,
-       "why": "3 × 2 = 6."
+       "why": "3 × 2 = 6, so the yeast is right."
       },
       ", ",
       {
        "t": "baked at 460 °C",
        "flag": true,
-       "why": "Temperature never doubles. It stays about the same."
+       "why": "You never double the temperature. It stays about the same."
       },
       ", ",
       {
        "t": "shaped into two loaves",
        "flag": false,
-       "why": "Two loaves of the old size keep the old baking time. Smart."
+       "why": "It’s smart to make two loaves of the old size, because the baking time stays the same."
       }
      ]
     },
@@ -2189,27 +2189,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Mix flour, salt, yeast and water",
-       "why": "Until there’s no dry flour."
+       "why": "You mix until you can’t see any dry flour."
       },
       {
        "t": "Knead for about 6 minutes",
-       "why": "Now the net gets strong."
+       "why": "When you knead the dough, the gluten net gets strong."
       },
       {
        "t": "Let it rise until doubled",
-       "why": "Yeast fills the net with gas."
+       "why": "The yeast makes gas, and the gas fills the net."
       },
       {
        "t": "Shape it, and let it rise again",
-       "why": "Shaping presses gas out, and the second rise brings it back."
+       "why": "You press gas out when you shape the dough. The second rise brings it back."
       },
       {
        "t": "Cook it, and check the inside",
-       "why": "No wet line, or 88 °C in a loaf."
+       "why": "The bread is done when you see no wet line inside. A loaf should reach 88 °C."
       },
       {
        "t": "Let a loaf cool before you cut it",
-       "why": "The crumb still sets while it cools."
+       "why": "The crumb is still getting firm while the loaf cools."
       }
      ]
     },
@@ -2226,22 +2226,22 @@ ICA.addUnit({
       {
        "t": "1 cup of water",
        "b": 0,
-       "why": "Water can’t be packed."
+       "why": "You can’t pack water, so a cup always holds the same amount."
       },
       {
        "t": "1 cup of flour, scooped from the bag",
        "b": 1,
-       "why": "Anything from 120 to 160 g is possible."
+       "why": "A scooped cup of flour can weigh anything from 120 to 160 g."
       },
       {
        "t": "½ cup of white sugar",
        "b": 0,
-       "why": "Sugar doesn’t pack much."
+       "why": "White sugar doesn’t pack much, so the weight stays about the same."
       },
       {
        "t": "1 cup of butter, cut from a marked block",
        "b": 0,
-       "why": "Solid, with no air."
+       "why": "A block of butter is solid and has no air in it."
       },
       {
        "t": "1 cup of flour from a recipe with no country or method",
@@ -2609,22 +2609,22 @@ ICA.addUnit({
       [
        "Cake with a crater, big holes and a bitter taste",
        "Too much baking powder",
-       "The bubbles grew until they burst."
+       "With so much gas, the bubbles grew until they burst."
       ],
       [
        "Cookies in one flat sheet",
        "The butter was melted before baking",
-       "The dough flowed before the edges could set."
+       "The butter was already liquid, so the dough flowed before the edges could set."
       ],
       [
        "Small loaf with a tight, dry crumb",
        "Too much flour",
-       "The dough was too stiff to grow."
+       "With so much flour, the dough was too stiff to grow."
       ],
       [
        "Cake with a cracked peak and dark edges",
        "The oven was too hot",
-       "The outside set first, and the middle pushed through."
+       "The outside set first, and then the middle pushed through the top."
       ]
      ]
     },
@@ -2636,20 +2636,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Knead it again for 6 minutes",
-       "why": "You’d press out all the gas that you waited for."
+       "why": "If you knead the dough now, you press out all the gas that you waited for."
       },
       {
        "t": "Let it rise for one more hour",
-       "why": "It’s ready now, and it could collapse."
+       "why": "The dough is ready now. If you wait another hour, it could collapse."
       },
       {
        "t": "Bake it",
        "ok": true,
-       "why": "A dent that stays means that it’s ready."
+       "why": "If the dent stays, the dough is ready for the oven."
       },
       {
        "t": "Add more yeast on top",
-       "why": "Yeast on the outside can’t help."
+       "why": "Yeast on the outside of the dough can’t help."
       }
      ]
     },
@@ -2666,27 +2666,27 @@ ICA.addUnit({
       {
        "t": "Chill the shaped dough for an hour",
        "b": 0,
-       "why": "Cold butter melts later."
+       "why": "Cold butter takes longer to melt, so the cookies hold their shape for longer."
       },
       {
        "t": "Melt the butter first",
        "b": 1,
-       "why": "The dough is runny from the start."
+       "why": "With melted butter, the dough is runny from the start."
       },
       {
        "t": "Add two tablespoons of flour",
        "b": 0,
-       "why": "More flour holds the shape."
+       "why": "More flour helps the dough to hold its shape."
       },
       {
        "t": "Put the dough on a hot tray",
        "b": 1,
-       "why": "The bottom melts before you close the oven."
+       "why": "The bottom of the cookies melts before you’ve even closed the oven."
       },
       {
        "t": "Add extra sugar",
        "b": 1,
-       "why": "Sugar melts and flows."
+       "why": "Sugar melts in the oven and flows, so the cookies spread more."
       }
      ]
     },
@@ -2702,15 +2702,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 16,
-       "why": "That would be 4 teaspoons."
+       "why": "4 teaspoons would weigh 16 g, but the baker used tablespoons."
       },
       {
        "v": 12,
-       "why": "That’s the number of teaspoons. Multiply by 4 g."
+       "why": "12 is the number of teaspoons. Now multiply it by 4 g."
       },
       {
        "v": 9,
-       "why": "That’s the right amount for this cake, but the question asks what the baker used."
+       "why": "9 g is the right amount for this cake, but the question asks how much the baker used."
       }
      ],
      "hint2": "First change tablespoons into teaspoons."
@@ -2725,37 +2725,37 @@ ICA.addUnit({
       {
        "t": "I weighed the flour and the sugar.",
        "flag": false,
-       "why": "That’s good practice."
+       "why": "It’s good to weigh the ingredients, because then you know the amounts are right."
       },
       " ",
       {
        "t": "I filled the tin right up to the edge.",
        "flag": true,
-       "why": "Two thirds is enough. A deep center sets too late."
+       "why": "Fill the tin only two thirds full. If the cake is too deep, the center sets too late."
       },
       " ",
       {
        "t": "I put it in a hot oven.",
        "flag": false,
-       "why": "The oven should be at the right temperature first."
+       "why": "It’s right to heat the oven before you put the cake in."
       },
       " ",
       {
        "t": "After ten minutes I opened the door and moved the tin.",
        "flag": true,
-       "why": "The center was still liquid."
+       "why": "After ten minutes, the center was still liquid, so the cake could easily fall."
       },
       " ",
       {
        "t": "The top was brown, so I took it out without a test.",
        "flag": true,
-       "why": "The top browns before the middle is done."
+       "why": "The top gets brown before the middle is done, so you should test it."
       },
       " ",
       {
        "t": "I let it cool in the tin.",
        "flag": false,
-       "why": "Ten minutes in the tin is fine."
+       "why": "It’s fine to leave a cake in the tin for ten minutes."
       }
      ]
     },
@@ -2767,23 +2767,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Cut the loaf, and look at the crumb",
-       "why": "Collect the evidence first."
+       "why": "A detective collects the evidence first, and here that’s the crumb."
       },
       {
        "t": "Remember what was different this time",
-       "why": "The answer is often in here."
+       "why": "You often find the answer when you think about what was different."
       },
       {
        "t": "Compare the amounts with the usual range",
-       "why": "Numbers show what memory misses."
+       "why": "The numbers can show you something that you don’t remember."
       },
       {
        "t": "Choose the most likely cause",
-       "why": "One, not four."
+       "why": "Choose only one cause, not four."
       },
       {
        "t": "Change that one thing, and bake again",
-       "why": "Then you’ll know."
+       "why": "If the bread is better after one change, you know what the problem was."
       }
      ]
     },
@@ -3132,23 +3132,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look at the result, and find a clue",
-       "why": "The crumb tells you where to search."
+       "why": "The crumb tells you where to look for the cause."
       },
       {
        "t": "Turn the amounts into percentages",
-       "why": "Now you can compare recipes of any size."
+       "why": "With percentages, you can compare recipes of any size."
       },
       {
        "t": "Compare them with the usual ranges",
-       "why": "A strange number stands out."
+       "why": "If a number is far from the usual range, you’ll notice it now."
       },
       {
        "t": "Read the story for time and temperature",
-       "why": "Not every cause is in the ingredients."
+       "why": "The ingredients aren’t always the cause. It can also be the time or the heat."
       },
       {
        "t": "Change one thing, and write it down",
-       "why": "The next bake is your proof."
+       "why": "Your next bake will show if you were right."
       }
      ]
     },
@@ -3160,19 +3160,19 @@ ICA.addUnit({
      "answer": 72,
      "tol": 1.5,
      "unit": "g",
-     "why": "450 × 0.66 = 297 g in total. 297 − 225 = 72 g more.",
+     "why": "The dough needs 450 × 0.66 = 297 g of water in total. It already has 225 g, so add 297 − 225 = 72 g.",
      "wrongs": [
       {
        "v": 297,
-       "why": "That’s the total water. Part of it is already in the bowl."
+       "why": "297 g is the total amount of water, but part of it is already in the bowl."
       },
       {
        "v": 148.5,
-       "why": "You took 66% of 225 g. Take 66% of the flour."
+       "why": "You calculated 66% of 225 g. Calculate 66% of the flour instead."
       },
       {
        "v": 16,
-       "why": "66% − 50% = 16%, and that’s right, but it’s 16% **of 450 g**."
+       "why": "66% − 50% = 16% is right, but you need 16% **of 450 g**."
       }
      ],
      "hint2": "First find the total water, and then subtract what’s there."
@@ -3187,31 +3187,31 @@ ICA.addUnit({
       {
        "t": "500 g flour",
        "flag": false,
-       "why": "That’s the 100%."
+       "why": "The flour is always the 100%, so this amount is fine."
       },
       ", ",
       {
        "t": "330 g water",
        "flag": false,
-       "why": "66%. A normal soft dough."
+       "why": "330 g is 66% of the flour, and that’s normal for a soft dough."
       },
       ", ",
       {
        "t": "50 g salt",
        "flag": true,
-       "why": "10%. Usual is about 2%, so 10 g. Somebody added a zero."
+       "why": "50 g is 10% of the flour. About 2% is usual, so it should be 10 g. Somebody probably typed a zero too many."
       },
       ", ",
       {
        "t": "5 g instant yeast",
        "flag": false,
-       "why": "1%. Just right."
+       "why": "5 g is 1% of the flour, and that’s the usual amount."
       },
       ", ",
       {
        "t": "baked at 23 °C",
        "flag": true,
-       "why": "That’s room temperature. It probably should say 230 °C."
+       "why": "23 °C is room temperature. The recipe probably should say 230 °C."
       }
      ]
     },
@@ -3223,20 +3223,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Because butter never makes cookies spread",
-       "why": "It does, when it melts too early."
+       "why": "Butter does make cookies spread when it melts too early."
       },
       {
        "t": "Because the notes say that it was cool, and the flour was clearly wrong",
        "ok": true,
-       "why": "Check the story and the numbers before you guess."
+       "why": "Check the story and the numbers before you guess. The notes say the butter was cool, but the amount of flour was clearly wrong."
       },
       {
        "t": "Because cookies with soda can’t spread",
-       "why": "They spread very well."
+       "why": "Cookies with soda can spread very well."
       },
       {
        "t": "Because eggs stop all spreading",
-       "why": "They help the cookie to set, but they can’t hold twice as much butter."
+       "why": "Eggs help the cookies to set, but they can’t hold twice as much butter."
       }
      ]
     },
@@ -3249,22 +3249,22 @@ ICA.addUnit({
       [
        "“Crumb tight, 52% water”",
        "Weigh the flour, or add water up to about 65%",
-       "The number is below the usual range."
+       "52% water is below the usual range, so the dough was probably too dry."
       ],
       [
        "“Crater, 11% baking powder”",
        "Use about 5% of the flour",
-       "Twice too much gas."
+       "11% is about twice as much baking powder as the cake needs, so there was too much gas."
       ],
       [
        "“Small loaf, 66% water, one hour at 16 °C”",
        "Wait until it has doubled",
-       "The recipe is fine. The room is cold."
+       "The recipe is fine, but the room is cold, so the dough needs more time."
       ],
       [
        "“Center raw, edges fine, all numbers normal”",
        "Bake for longer, and test the middle",
-       "The clue is in the time, and not in the amounts."
+       "All the amounts are normal, so the problem is the baking time."
       ]
      ]
     },
@@ -3281,32 +3281,32 @@ ICA.addUnit({
       {
        "t": "9% salt in a bread",
        "b": 0,
-       "why": "The amount is wrong."
+       "why": "9% is far too much salt, so the amount is wrong."
       },
       {
        "t": "The oven door was opened after ten minutes",
        "b": 1,
-       "why": "The recipe can’t show that."
+       "why": "A recipe can’t show you that somebody opened the door."
       },
       {
        "t": "125% butter in a cookie dough that usually has 63%",
        "b": 0,
-       "why": "One line was scaled, and another one wasn’t."
+       "why": "Somebody scaled one ingredient and forgot to scale another one."
       },
       {
        "t": "The water came straight from a boiling kettle",
        "b": 1,
-       "why": "The amount can be right and the heat wrong."
+       "why": "The amount of water can be right even when the water is too hot."
       },
       {
        "t": "45% water in a loaf",
        "b": 0,
-       "why": "That’s a very dry dough."
+       "why": "45% is very little water, so the dough is very dry."
       },
       {
        "t": "The dough stood next to a cold window",
        "b": 1,
-       "why": "Yeast is slow there."
+       "why": "Yeast works slowly in a cold place, and the amounts can’t show you that."
       }
      ]
     },
@@ -3391,19 +3391,19 @@ ICA.addUnit({
     {
      "t": "Two flour proteins, water and mixing",
      "ok": true,
-     "why": "They join when the flour gets wet."
+     "why": "The two proteins join when the flour gets wet."
     },
     {
      "t": "Yeast that eats the sugar in the dough",
-     "why": "Yeast makes gas. The net forms without it."
+     "why": "Yeast makes gas, but the gluten net forms without it."
     },
     {
      "t": "Starch that melts in the heat of the oven",
-     "why": "Gluten forms in the bowl, before any heat."
+     "why": "Gluten forms in the bowl, before the dough gets hot."
     },
     {
      "t": "Salt that dries the flour a little",
-     "why": "Salt adds flavor. It doesn’t make gluten."
+     "why": "Salt adds flavor, but it doesn’t make gluten."
     }
    ]
   },
@@ -3415,20 +3415,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The yeast could grow in your stomach",
-     "why": "That isn’t the reason that food agencies give."
+     "why": "Food agencies don’t give this as the reason."
     },
     {
      "t": "Raw flour can carry germs",
      "ok": true,
-     "why": "Milling doesn’t kill them, but cooking does."
+     "why": "Milling doesn’t kill the germs in flour, but cooking does."
     },
     {
      "t": "The gluten is too strong to swallow",
-     "why": "Gluten isn’t the problem here."
+     "why": "Gluten isn’t dangerous here. There’s another reason."
     },
     {
      "t": "It spoils the taste of the finished bread",
-     "why": "The worry is about germs."
+     "why": "The taste of the bread isn’t the problem. Food agencies worry about germs."
     }
    ]
   },
@@ -3440,20 +3440,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "55% hydration, firm and dry",
-     "why": "350 ÷ 500 is more than that."
+     "why": "350 ÷ 500 is more than 55%."
     },
     {
      "t": "70% hydration, soft",
      "ok": true,
-     "why": "350 ÷ 500 = 0.70."
+     "why": "350 ÷ 500 = 0.70, so the hydration is 70%, and the dough is soft."
     },
     {
      "t": "85% hydration, loose and wet",
-     "why": "That would need 425 g of water."
+     "why": "For 85% hydration, you’d need 425 g of water."
     },
     {
      "t": "143% hydration, like a soup",
-     "why": "You divided the flour by the water."
+     "why": "You divided the flour by the water. Do it the other way around."
     }
    ]
   },
@@ -3466,19 +3466,19 @@ ICA.addUnit({
     {
      "t": "Stirring for longer builds a tough net",
      "ok": true,
-     "why": "Muffins should be tender."
+     "why": "Muffins should be tender, and a strong gluten net would make them tough."
     },
     {
      "t": "Too much stirring kills the baking powder at once",
-     "why": "Some gas is lost with time, but the main reason is another one."
+     "why": "The batter does lose some gas with time, but that isn’t the main reason."
     },
     {
      "t": "The flour needs to stay dry in the middle",
-     "why": "You don’t want dry pockets. You just stop when they’re gone."
+     "why": "You don’t want any dry pockets in the batter. You stop as soon as they’re gone."
     },
     {
      "t": "The batter gets too cold if you stir it too long",
-     "why": "Stirring doesn’t cool it in a way that matters."
+     "why": "The batter doesn’t get much colder when you stir it."
     }
    ]
   },
@@ -3490,20 +3490,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The second baker’s flour had more protein",
-     "why": "It was the same flour."
+     "why": "Both bakers used the same flour, so the protein was the same."
     },
     {
      "t": "Kneading does nothing, and it’s only tradition",
-     "why": "It works, and it’s faster than waiting."
+     "why": "Kneading does work, and it’s faster than waiting."
     },
     {
      "t": "Wet flour builds gluten with time as well as with work",
      "ok": true,
-     "why": "Hands speed up something that also happens slowly."
+     "why": "Gluten also builds slowly in wet flour if you wait. Kneading makes it happen faster."
     },
     {
      "t": "The windowpane test only measures the water",
-     "why": "It shows how well the net stretches."
+     "why": "The windowpane test shows how well the gluten net stretches."
     }
    ]
   },
@@ -3515,20 +3515,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The loaf rises higher, because rice is lighter",
-     "why": "Lightness doesn’t hold gas. A net does."
+     "why": "It doesn’t matter that rice is lighter. The dough needs a net that holds the gas."
     },
     {
      "t": "The loaf is the same, because all flour is starch",
-     "why": "The proteins are different."
+     "why": "Flour also contains proteins, and rice has different ones from wheat."
     },
     {
      "t": "The dough gets too elastic to shape",
-     "why": "Rice has no gluten, so it can’t become elastic like that."
+     "why": "Rice has no gluten, so the dough can’t become elastic like that."
     },
     {
      "t": "The loaf stays low, because the gas escapes",
      "ok": true,
-     "why": "Without gluten, something else has to hold the bubbles."
+     "why": "Rice has no gluten, so there’s no net to hold the bubbles."
     }
    ]
   },
@@ -3541,19 +3541,19 @@ ICA.addUnit({
     {
      "t": "An acid, such as yogurt or lemon juice",
      "ok": true,
-     "why": "With enough acid it makes twice as much gas."
+     "why": "If there’s enough acid, the soda makes twice as much gas."
     },
     {
      "t": "An hour in a warm place, like yeast dough",
-     "why": "Soda isn’t alive, and it starts at once."
+     "why": "Baking soda isn’t alive like yeast. It starts to work at once."
     },
     {
      "t": "Plenty of sugar, so that it has food",
-     "why": "It’s a mineral. It doesn’t eat."
+     "why": "Baking soda is a mineral, so it doesn’t need food."
     },
     {
      "t": "A night in the refrigerator before baking",
-     "why": "The gas would be gone by then."
+     "why": "After a night in the refrigerator, the gas would be gone."
     }
    ]
   },
@@ -3569,16 +3569,16 @@ ICA.addUnit({
     },
     {
      "t": "Steam",
-     "why": "That comes from water in strong heat."
+     "why": "Steam comes from water in strong heat, not from yeast."
     },
     {
      "t": "Carbon dioxide",
      "ok": true,
-     "why": "It makes it from the sugars in the flour."
+     "why": "The yeast makes this gas from the sugars in the flour."
     },
     {
      "t": "Nitrogen from the air",
-     "why": "Yeast doesn’t make it."
+     "why": "Yeast doesn’t put nitrogen into the dough."
     }
    ]
   },
@@ -3590,20 +3590,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A higher cake, because soda is stronger",
-     "why": "Strength doesn’t help without an acid."
+     "why": "Baking soda is stronger, but that doesn’t help if there’s no acid."
     },
     {
      "t": "A flat cake that tastes of soap",
      "ok": true,
-     "why": "There’s no acid, and there’s far too much soda."
+     "why": "There’s no acid for the soda to work with, and you’ve used far too much of it. That’s why the cake tastes of soap."
     },
     {
      "t": "The same cake, because both are bicarbonate",
-     "why": "Powder also contains the acid."
+     "why": "Baking powder also contains the acid, but baking soda doesn’t."
     },
     {
      "t": "A cake that needs an hour to rise first",
-     "why": "Neither box works like yeast."
+     "why": "Baking soda and baking powder don’t need an hour to rise, as yeast does."
     }
    ]
   },
@@ -3615,20 +3615,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The yeast ate all the sugar too fast",
-     "why": "It didn’t get the chance."
+     "why": "The yeast didn’t get the chance to eat any sugar."
     },
     {
      "t": "The hot water killed the yeast",
      "ok": true,
-     "why": "It dies at about 59 °C."
+     "why": "Yeast dies at about 59 °C, and your water was at 80 °C."
     },
     {
      "t": "The water made too much gluten",
-     "why": "That wouldn’t stop the gas."
+     "why": "Even with more gluten, the yeast could still make gas."
     },
     {
      "t": "The hot dough turned into steam",
-     "why": "Steam would need 100 °C."
+     "why": "The dough would have to reach 100 °C to make steam."
     }
    ]
   },
@@ -3640,20 +3640,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The yeast in pan A woke up and worked faster",
-     "why": "There are only seconds, and this dough may have no yeast."
+     "why": "The bread is on the pan for only a few seconds, and this dough may have no yeast."
     },
     {
      "t": "Pan B was too small for the bread to grow",
-     "why": "The size of the pan isn’t the clue here."
+     "why": "The question doesn’t say that the pans had different sizes."
     },
     {
      "t": "On pan B, the acid didn’t meet the soda",
-     "why": "The dough is the same on both pans."
+     "why": "Both breads use the same dough, so this can’t be the difference."
     },
     {
      "t": "On pan A, water turned to steam faster than it could leak out",
      "ok": true,
-     "why": "Strong heat fills the pocket at once."
+     "why": "On a very hot pan, the steam fills the pocket at once, so the bread puffs up."
     }
    ]
   },
@@ -3665,20 +3665,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leave the dough next to the warm oven all night",
-     "why": "It would rise too far, and it’s too long at room temperature."
+     "why": "The dough would rise too far, and it would be at room temperature for too long."
     },
     {
      "t": "Leave out the yeast, and add it at 7 a.m.",
-     "why": "Then the dough needs hours before it’s ready."
+     "why": "If you add the yeast at 7 a.m., the dough needs hours before it’s ready."
     },
     {
      "t": "Let it rise in the refrigerator overnight",
      "ok": true,
-     "why": "Cold slows the yeast and keeps the dough safe."
+     "why": "The cold slows down the yeast and keeps the dough safe all night."
     },
     {
      "t": "Use three times as much yeast, so that it lasts",
-     "why": "It would only rise faster."
+     "why": "More yeast doesn’t last longer. The dough would only rise faster."
     }
    ]
   },
@@ -3691,19 +3691,19 @@ ICA.addUnit({
     {
      "t": "It keeps the strands short, so the result is tender",
      "ok": true,
-     "why": "That’s why it’s called shortening."
+     "why": "Fat makes the strands short, and that’s why it’s called shortening."
     },
     {
      "t": "It makes the strands longer and stronger",
-     "why": "Work and water do that. Fat gets in the way."
+     "why": "Work and water make the strands longer and stronger. Fat gets in the way."
     },
     {
      "t": "It turns gluten into starch in the oven",
-     "why": "One can’t turn into the other."
+     "why": "Gluten can’t turn into starch."
     },
     {
      "t": "It has no effect until the food cools down",
-     "why": "It works from the first minute in the bowl."
+     "why": "Fat has an effect from the first minute in the bowl."
     }
    ]
   },
@@ -3715,20 +3715,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Two parts of flour to one part of everything else",
-     "why": "That would be dry and heavy."
+     "why": "With so much flour, the cake would be dry and heavy."
     },
     {
      "t": "The same weight of eggs, butter, sugar and flour",
      "ok": true,
-     "why": "Weigh the eggs, and match them."
+     "why": "You weigh the eggs and then take the same weight of everything else."
     },
     {
      "t": "One egg for each cup of flour and sugar",
-     "why": "Cups differ too much, and the balance is another one."
+     "why": "Cups aren’t exact enough, and a sponge uses other amounts."
     },
     {
      "t": "The same weight of flour and water, plus yeast",
-     "why": "That’s a very wet bread dough."
+     "why": "Flour and water in equal weights, plus yeast, make a very wet bread dough."
     }
    ]
   },
@@ -3740,20 +3740,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The inside contains less sugar than the crust does",
-     "why": "The dough is the same everywhere."
+     "why": "The dough has the same amount of sugar everywhere."
     },
     {
      "t": "The inside is wet and stays near 100 °C",
      "ok": true,
-     "why": "Browning needs a hotter, drier place."
+     "why": "Bread only browns where it’s hotter and drier, and that’s on the outside."
     },
     {
      "t": "The crust contains more yeast",
-     "why": "The yeast is spread evenly."
+     "why": "The yeast is the same everywhere in the dough."
     },
     {
      "t": "Light can’t reach the inside",
-     "why": "Heat makes the color, not light."
+     "why": "The color comes from heat, not from light."
     }
    ]
   },
@@ -3765,20 +3765,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "100 g",
-     "why": "That’s for two eggs."
+     "why": "100 g of flour is right for two eggs."
     },
     {
      "t": "About 208 g",
      "ok": true,
-     "why": "The same weight as the eggs."
+     "why": "In a classic sponge, the flour weighs the same as the eggs."
     },
     {
      "t": "About 416 g",
-     "why": "That’s twice as much as you need."
+     "why": "416 g is twice as much flour as you need."
     },
     {
      "t": "About 52 g",
-     "why": "That’s the weight of one egg."
+     "why": "52 g is the weight of one egg."
     }
    ]
   },
@@ -3790,20 +3790,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It will be dry and tough",
-     "why": "That comes from too many builders."
+     "why": "A cake gets dry and tough when it has too many builders."
     },
     {
      "t": "It won’t brown at all",
-     "why": "There’s plenty of sugar to brown."
+     "why": "The cake has plenty of sugar, so it can brown."
     },
     {
      "t": "It will rise too high and crack",
-     "why": "Heavy fat and sugar hold a cake down."
+     "why": "Fat and sugar are heavy, so they hold a cake down."
     },
     {
      "t": "It will be too weak and sink",
      "ok": true,
-     "why": "There are many softeners and few builders."
+     "why": "This recipe has a lot of softeners (butter and sugar) and too few builders (flour and eggs)."
     }
    ]
   },
@@ -3815,20 +3815,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sweetener killed the baking powder",
-     "why": "Nothing here suggests that."
+     "why": "The question doesn’t give us any reason to think so."
     },
     {
      "t": "The oven was cooler because there was less in it",
-     "why": "A few grams don’t cool an oven like this."
+     "why": "A few grams more or less don’t change the heat of the oven like this."
     },
     {
      "t": "Sugar also held water and helped with browning",
      "ok": true,
-     "why": "The sweetener copied only one of sugar’s jobs."
+     "why": "The sweetener makes the cake sweet, but it doesn’t do the other things that sugar does."
     },
     {
      "t": "The eggs can’t set without sugar",
-     "why": "They set with heat, and sugar even slows them down."
+     "why": "Eggs set in the heat, and sugar even slows them down."
     }
    ]
   },
@@ -3840,20 +3840,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The water",
-     "why": "Water is compared with something else."
+     "why": "Bakers compare the water with something else."
     },
     {
      "t": "The flour",
      "ok": true,
-     "why": "Everything is compared with it."
+     "why": "Bakers compare every other ingredient with the flour."
     },
     {
      "t": "The whole dough",
-     "why": "That’s how a pie chart works, but bakers do it another way."
+     "why": "In a pie chart, everything together is 100%, but bakers calculate in another way."
     },
     {
      "t": "The yeast",
-     "why": "It’s usually only about 1%."
+     "why": "A dough usually has only about 1% yeast."
     }
    ]
   },
@@ -3865,20 +3865,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It turns the scale off",
-     "why": "That’s another button."
+     "why": "Scales have another button for that."
     },
     {
      "t": "It changes grams into cups",
-     "why": "A scale can’t know which ingredient you use."
+     "why": "A cup of flour and a cup of sugar have different weights, and the scale can’t know which one you’re using."
     },
     {
      "t": "It sets the display back to zero",
      "ok": true,
-     "why": "Then you can weigh the next ingredient in the same bowl."
+     "why": "After that, you can weigh the next ingredient in the same bowl."
     },
     {
      "t": "It locks the bowl, so that it can’t slip",
-     "why": "There’s no lid."
+     "why": "The tare button doesn’t hold the bowl. It only changes the number on the display."
     }
    ]
   },
@@ -3890,20 +3890,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "10 g",
-     "why": "That’s for 500 g of flour."
+     "why": "10 g of salt is right for 500 g of flour."
     },
     {
      "t": "20 g",
      "ok": true,
-     "why": "The factor is 4, and 5 × 4 = 20."
+     "why": "You have 4 times as much flour, so you need 4 times as much salt: 5 × 4 = 20."
     },
     {
      "t": "40 g",
-     "why": "That would be 4% salt."
+     "why": "40 g would be 4% salt."
     },
     {
      "t": "5 g",
-     "why": "The salt has to grow with the flour."
+     "why": "If you use more flour, you need more salt too."
     }
    ]
   },
@@ -3915,20 +3915,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "About 12 g",
-     "why": "The gap for a single cup is already bigger."
+     "why": "Even one cup can differ by more than 12 g."
     },
     {
      "t": "About 40 g",
-     "why": "That’s the gap for one cup."
+     "why": "40 g is the difference for one cup."
     },
     {
      "t": "About 120 g",
      "ok": true,
-     "why": "3 × 40 g: as much as a whole extra cup."
+     "why": "One cup can differ by 40 g, and 3 × 40 = 120. That’s as much as a whole extra cup."
     },
     {
      "t": "About 480 g",
-     "why": "That’s all the flour in three packed cups."
+     "why": "480 g is all the flour in three packed cups."
     }
    ]
   },
@@ -3940,20 +3940,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "546 g",
-     "why": "That’s 65% of 840. It isn’t the flour."
+     "why": "546 g is 65% of 840 g, so you calculated with the percentage for the water."
     },
     {
      "t": "840 g",
-     "why": "Then the finished dough would be much heavier."
+     "why": "840 g is the weight of the whole dough. If you use that much flour, the dough will be much heavier."
     },
     {
      "t": "420 g",
-     "why": "The flour is more than half of this dough."
+     "why": "420 g is half of the dough, but the flour is more than half."
     },
     {
      "t": "500 g",
      "ok": true,
-     "why": "The total is 168%, and 840 ÷ 1.68 = 500."
+     "why": "All the percentages together are 168%, and 840 ÷ 1.68 = 500."
     }
    ]
   },
@@ -3965,20 +3965,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1.4, because 25 ÷ 18 is about 1.4",
-     "why": "That compares the widths. Batter fills an area."
+     "why": "You compared the widths of the tins, but the batter has to fill an area."
     },
     {
      "t": "1.9, because (25 ÷ 18)² is about 1.9",
      "ok": true,
-     "why": "The area grows with the square of the width."
+     "why": "The area of a tin grows with the square of its width."
     },
     {
      "t": "2.7, because the cake grows in every direction",
-     "why": "The depth stays the same here."
+     "why": "The cake has the same depth in both tins, so it doesn’t grow in every direction."
     },
     {
      "t": "7, because 25 − 18 is 7",
-     "why": "A difference isn’t a factor."
+     "why": "25 − 18 gives you the difference between the tins. For a factor, you have to divide."
     }
    ]
   },
@@ -3990,20 +3990,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The yeast in it wakes up",
-     "why": "Ordinary cookies have no yeast."
+     "why": "Ordinary cookies don’t have any yeast."
     },
     {
      "t": "The butter melts",
      "ok": true,
-     "why": "The ball loses its shape and flows outward."
+     "why": "When the butter melts, the ball of dough loses its shape and flows outward."
     },
     {
      "t": "The flour turns into sugar",
-     "why": "That doesn’t happen here."
+     "why": "Flour doesn’t turn into sugar in the oven."
     },
     {
      "t": "The tray gets wider",
-     "why": "Metal grows only a tiny bit in heat."
+     "why": "Metal does grow in heat, but only a tiny bit."
     }
    ]
   },
@@ -4016,19 +4016,19 @@ ICA.addUnit({
     {
      "t": "Push a thin stick into the middle",
      "ok": true,
-     "why": "Wet batter would stick to it."
+     "why": "If the batter is still wet, some of it stays on the stick."
     },
     {
      "t": "Wait until the top is brown, and then take it out",
-     "why": "The top browns before the middle is ready."
+     "why": "The top gets brown before the middle is ready."
     },
     {
      "t": "Shake the tin hard, and listen for a hollow sound",
-     "why": "Knocking is for bread, and shaking can make a cake fall."
+     "why": "You can knock on bread to test it, but a cake can fall if you shake it."
     },
     {
      "t": "Count 30 minutes for every cake, whatever its size",
-     "why": "Tins and ovens are too different for that."
+     "why": "Every tin and every oven is different, so one time can’t fit every cake."
     }
    ]
   },
@@ -4040,20 +4040,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It had too little time to rise",
-     "why": "Then it would be small and spring back."
+     "why": "With too little time, the loaf would be small, and the dough would spring back."
     },
     {
      "t": "It had too much salt",
-     "why": "Salt slows yeast down."
+     "why": "Salt slows yeast down, so the dough would rise less."
     },
     {
      "t": "It rose for too long",
      "ok": true,
-     "why": "The net stretched until it couldn’t hold the gas."
+     "why": "The gluten net stretched until it couldn’t hold the gas anymore."
     },
     {
      "t": "It was kneaded too little",
-     "why": "That doesn’t explain the smell of beer."
+     "why": "Too little kneading doesn’t explain why the loaf smells of beer."
     }
    ]
   },
@@ -4065,20 +4065,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add an extra spoon of baking powder",
-     "why": "That could make the crater worse."
+     "why": "More baking powder could make the crater even worse."
     },
     {
      "t": "Bake it for longer, and test the center",
      "ok": true,
-     "why": "The middle simply wasn’t done."
+     "why": "The edges are perfect, but the middle needed more time."
     },
     {
      "t": "Use a smaller and deeper tin",
-     "why": "A deeper center needs even more time."
+     "why": "In a deeper tin, the center needs even more time."
     },
     {
      "t": "Leave out one of the eggs",
-     "why": "That takes away a builder."
+     "why": "Eggs are builders, so the cake would be weaker without one."
     }
    ]
   },
@@ -4090,20 +4090,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The dough ran out of baking soda between the trays",
-     "why": "The amount in the dough didn’t change."
+     "why": "Both trays came from the same dough, so the amount of soda was the same."
     },
     {
      "t": "The second tray had more flour in each ball",
-     "why": "Then they’d spread less."
+     "why": "With more flour, the cookies would spread less."
     },
     {
      "t": "The oven forgot its temperature",
-     "why": "It may change a little, but there’s a better clue."
+     "why": "The temperature in an oven can change a little, but there’s a better clue in the question."
     },
     {
      "t": "The second batch went onto a hot tray",
      "ok": true,
-     "why": "The dough also got softer while it waited."
+     "why": "The butter started to melt on the hot tray. The dough also got softer while it waited."
     }
    ]
   },
@@ -4115,20 +4115,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The old yeast was the problem",
-     "why": "Maybe, but the other three changes could explain it too."
+     "why": "The old yeast may have been the problem, but the other three changes could explain it too."
     },
     {
      "t": "A hotter oven makes any bread light",
-     "why": "One loaf with four changes can’t show that."
+     "why": "The baker changed four things, so one loaf can’t show that the oven was the reason."
     },
     {
      "t": "Something in the four changes helped, but not which one",
      "ok": true,
-     "why": "To find out, change one thing at a time."
+     "why": "If you want to know what helped, change one thing at a time."
     },
     {
      "t": "All four changes are always necessary",
-     "why": "Perhaps one of them would have been enough."
+     "why": "Perhaps only one of the changes was needed."
     }
    ]
   },
@@ -4140,20 +4140,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Buy a more expensive flour",
-     "why": "You don’t know yet if flour is the problem."
+     "why": "You don’t know yet if the flour is the problem."
     },
     {
      "t": "Look for clues in the result",
      "ok": true,
-     "why": "The crumb, the shape and the color come first."
+     "why": "Look at the crumb, the shape and the color before you change anything."
     },
     {
      "t": "Double the baking powder next time",
-     "why": "That’s a guess, and often a bad one."
+     "why": "More baking powder is only a guess, and it’s often a bad one."
     },
     {
      "t": "Throw the recipe away",
-     "why": "It may be innocent."
+     "why": "The recipe may be fine, so don’t throw it away yet."
     }
    ]
   },
@@ -4166,19 +4166,19 @@ ICA.addUnit({
     {
      "t": "So that you can compare recipes of different sizes",
      "ok": true,
-     "why": "300 g and 3 kg of flour become the same 100%."
+     "why": "The flour is always 100%, whether the recipe uses 300 g or 3 kg."
     },
     {
      "t": "So that the numbers always add up to 100",
-     "why": "Baker’s percentages add up to more than 100."
+     "why": "The flour alone is 100%, so all the percentages together are more than 100."
     },
     {
      "t": "So that you don’t need a scale anymore",
-     "why": "You still have to weigh."
+     "why": "You still have to weigh your ingredients."
     },
     {
      "t": "So that the recipe becomes healthier",
-     "why": "It’s only arithmetic."
+     "why": "You only calculate the amounts in another way. The ingredients stay the same."
     }
    ]
   },
@@ -4190,20 +4190,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because 24 g is a normal amount",
-     "why": "It depends on the flour."
+     "why": "You can’t say if 24 g is normal until you compare it with the flour."
     },
     {
      "t": "It’s 5%, just as it should be",
-     "why": "5% of 160 g is 8 g."
+     "why": "5% of 160 g is only 8 g."
     },
     {
      "t": "It’s 15%, three times too much",
      "ok": true,
-     "why": "24 ÷ 160 = 0.15."
+     "why": "24 ÷ 160 = 0.15, so it’s 15%. About 5% is usual."
     },
     {
      "t": "It’s 24%, so it’s five times too much",
-     "why": "You read the grams as percent."
+     "why": "You read the 24 grams as 24 percent. Compare them with the flour."
     }
    ]
   },
@@ -4215,20 +4215,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The water: it should be 260 g",
-     "why": "130 × 3 = 390."
+     "why": "130 × 3 = 390, so the water is right."
     },
     {
      "t": "The salt: it should be 12 g",
      "ok": true,
-     "why": "4 × 3 = 12. It was forgotten."
+     "why": "4 × 3 = 12. The baker forgot to triple the salt."
     },
     {
      "t": "The yeast: it should be 2 g",
-     "why": "The recipe has 2 g, and 2 × 3 = 6."
+     "why": "The recipe has 2 g, and 2 × 3 = 6, so the yeast is right."
     },
     {
      "t": "The flour: it should be 800 g",
-     "why": "200 × 3 = 600."
+     "why": "200 × 3 = 600, so the flour is right."
     }
    ]
   },
@@ -4240,20 +4240,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "390 g",
-     "why": "That’s the total for 600 g. Some is already there."
+     "why": "390 g is all the water for 600 g of flour, but some of it is already in the dough."
     },
     {
      "t": "65 g",
      "ok": true,
-     "why": "600 × 0.65 = 390, and 390 − 325 = 65."
+     "why": "The dough needs 600 × 0.65 = 390 g of water. It already has 325 g, and 390 − 325 = 65."
     },
     {
      "t": "100 g",
-     "why": "That’s the extra flour, not the missing water."
+     "why": "100 g is the extra flour, not the missing water."
     },
     {
      "t": "15 g",
-     "why": "15 g would hardly change anything."
+     "why": "15 g of water would hardly change the dough."
     }
    ]
   },
@@ -4265,20 +4265,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add more yeast and more water, and use new flour",
-     "why": "That’s three changes, and the numbers are fine."
+     "why": "You’d change three things at once, and the numbers are fine."
     },
     {
      "t": "Use less salt, because it stopped the yeast",
-     "why": "2% is normal."
+     "why": "2% is a normal amount of salt, so it didn’t stop the yeast."
     },
     {
      "t": "Let the dough double before you bake it",
      "ok": true,
-     "why": "The numbers are normal, but the time was short for a cold dough."
+     "why": "The numbers are normal, but 60 minutes was too short for such a cold dough."
     },
     {
      "t": "Bake it at a lower temperature",
-     "why": "Nothing in the notes points to the oven."
+     "why": "The notes don’t mention any problem with the oven."
     }
    ]
   }
@@ -4293,7 +4293,7 @@ ICA.addUnit({
     {
      "t": "Wheat",
      "ok": true,
-     "why": "It has both gliadin and glutenin."
+     "why": "Wheat has both gliadin and glutenin, the two proteins that make gluten."
     },
     {
      "t": "Rice",
@@ -4301,7 +4301,7 @@ ICA.addUnit({
     },
     {
      "t": "Corn",
-     "why": "Corn tortillas hold together in another way."
+     "why": "Corn has no gluten. Corn tortillas hold together in another way."
     },
     {
      "t": "Teff",
@@ -4317,20 +4317,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yeast",
-     "why": "It needs an hour or more."
+     "why": "Yeast needs an hour or more, and you want bubbles at once."
     },
     {
      "t": "Baking soda",
      "ok": true,
-     "why": "The yogurt brings the acid."
+     "why": "The yogurt brings the acid, so the soda starts to make gas at once."
     },
     {
      "t": "A pinch of salt",
-     "why": "Salt makes no gas."
+     "why": "Salt doesn’t make any gas."
     },
     {
      "t": "More flour",
-     "why": "That makes it heavier."
+     "why": "More flour makes the batter heavier, but it doesn’t make bubbles."
     }
    ]
   },
@@ -4347,15 +4347,15 @@ ICA.addUnit({
     {
      "t": "65%",
      "ok": true,
-     "why": "130 ÷ 200 = 0.65."
+     "why": "130 ÷ 200 = 0.65, so the hydration is 65%."
     },
     {
      "t": "70%",
-     "why": "That would be 140 g of water."
+     "why": "For 70%, you’d need 140 g of water."
     },
     {
      "t": "154%",
-     "why": "You divided the flour by the water."
+     "why": "You divided the flour by the water. Do it the other way around."
     }
    ]
   },
@@ -4367,20 +4367,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "About 52 g",
-     "why": "That matches only one egg."
+     "why": "52 g is right for only one egg."
     },
     {
      "t": "About 208 g",
-     "why": "That’s twice as much."
+     "why": "208 g is twice as much sugar as you need."
     },
     {
      "t": "About 104 g",
      "ok": true,
-     "why": "The same weight as the eggs."
+     "why": "In a Victoria sponge, the sugar weighs the same as the eggs."
     },
     {
      "t": "About 10 g",
-     "why": "That’s closer to the baking powder."
+     "why": "10 g would be far too little sugar. It’s closer to the amount of baking powder."
     }
    ]
   },
@@ -4393,19 +4393,19 @@ ICA.addUnit({
     {
      "t": "It comes while the walls are soft",
      "ok": true,
-     "why": "Then the bubbles can grow before the batter sets."
+     "why": "The walls are still soft, so the bubbles can grow before the batter sets."
     },
     {
      "t": "The gas cools the oven, so nothing burns",
-     "why": "It’s far too little for that."
+     "why": "There’s far too little gas to cool an oven."
     },
     {
      "t": "The gas turns into sugar and browns the top",
-     "why": "Carbon dioxide doesn’t brown anything."
+     "why": "The gas is carbon dioxide, and it doesn’t brown anything."
     },
     {
      "t": "The gas kills the germs in raw flour",
-     "why": "Heat does that."
+     "why": "Heat kills the germs, not the gas."
     }
    ]
   },
@@ -4417,20 +4417,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Rolling harder and faster until it gives up",
-     "why": "It fights back even more."
+     "why": "If you roll harder, the dough pulls back even more."
     },
     {
      "t": "A hotter pan",
-     "why": "The dough isn’t in the pan yet."
+     "why": "The dough shrinks while you roll it, before it gets to the pan."
     },
     {
      "t": "Another spoon of yeast",
-     "why": "Gas isn’t the problem."
+     "why": "The dough doesn’t need more gas."
     },
     {
      "t": "Ten minutes of rest under a cloth",
      "ok": true,
-     "why": "The gluten relaxes."
+     "why": "The gluten relaxes while the dough rests, and then you can roll it out."
     }
    ]
   },
@@ -4442,20 +4442,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Honey contains water, and water browns",
-     "why": "Water slows browning."
+     "why": "Water doesn’t brown. It even slows browning."
     },
     {
      "t": "Honey’s sugars brown more easily",
      "ok": true,
-     "why": "They react sooner with proteins."
+     "why": "The sugars in honey react sooner with the proteins in the dough."
     },
     {
      "t": "Honey stops the butter in the dough from melting",
-     "why": "Butter melts either way."
+     "why": "The butter melts with or without honey."
     },
     {
      "t": "Honey makes the oven hotter",
-     "why": "The oven doesn’t know what’s in the cookie."
+     "why": "The honey can’t change the temperature of the oven."
     }
    ]
   },
@@ -4467,20 +4467,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The baking powder escaped through the door",
-     "why": "The gas was inside the batter."
+     "why": "The gas was inside the batter, so it couldn’t leave through the oven door."
     },
     {
      "t": "The turn mixed the layers of the cake",
-     "why": "There are no layers to mix."
+     "why": "The cake doesn’t have any layers to mix."
     },
     {
      "t": "The center was still liquid",
      "ok": true,
-     "why": "Movement and cool air made it fall."
+     "why": "The cake fell because the tin moved and cool air came in."
     },
     {
      "t": "The tin was made of the wrong metal",
-     "why": "Nothing here points to the tin."
+     "why": "The question doesn’t say anything about a problem with the tin."
     }
    ]
   },
@@ -4492,20 +4492,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The amount of water",
-     "why": "It grows with the flour."
+     "why": "You use more flour, so you need more water too."
     },
     {
      "t": "The salt",
-     "why": "It grows with the flour."
+     "why": "The salt has to grow with the flour, so multiply it as well."
     },
     {
      "t": "The yeast",
-     "why": "It grows with the flour."
+     "why": "The yeast grows with the flour, like the other ingredients."
     },
     {
      "t": "The oven heat",
      "ok": true,
-     "why": "It stays about the same."
+     "why": "The temperature stays about the same for a bigger loaf."
     }
    ]
   },
@@ -4518,19 +4518,19 @@ ICA.addUnit({
     {
      "t": "A is probably denser, because it had risen for less time",
      "ok": true,
-     "why": "A dent that jumps back means “not yet.”"
+     "why": "If the dent jumps back at once, the dough isn’t ready yet."
     },
     {
      "t": "A is probably flatter, because it had risen for too long",
-     "why": "That would be a dent that makes the loaf sink."
+     "why": "If loaf A had risen for too long, the dough would sink when you touched it."
     },
     {
      "t": "B has more salt, because it waited longer",
-     "why": "Salt doesn’t grow with time."
+     "why": "The amount of salt doesn’t change while the dough waits."
     },
     {
      "t": "They’re the same, because the dough is the same",
-     "why": "Time changes a living dough."
+     "why": "The yeast in the dough is alive, so the dough changes with time."
     }
    ]
   },
@@ -4542,20 +4542,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Too little water",
-     "why": "63% is a normal dough."
+     "why": "The water is 63% of the flour, and that’s normal."
     },
     {
      "t": "Too much salt",
-     "why": "2% is normal."
+     "why": "The salt is 2% of the flour, and that’s normal."
     },
     {
      "t": "The heat killed the yeast",
      "ok": true,
-     "why": "Yeast dies at about 59 °C."
+     "why": "Yeast dies at about 59 °C, and the water was at 75 °C."
     },
     {
      "t": "Too short a time for the dough to rise",
-     "why": "Three hours would have shown something."
+     "why": "After three hours, you’d see at least a small change."
     }
    ]
   },
@@ -4567,20 +4567,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sugar, because 100% is far too much",
-     "why": "100% is normal for a sponge."
+     "why": "In a sponge, 100% sugar is normal."
     },
     {
      "t": "The baking powder, because 2.4% is only half of the usual amount",
      "ok": true,
-     "why": "5% of 250 g would be 12.5 g."
+     "why": "5% of 250 g would be 12.5 g, and this cake has only 6 g."
     },
     {
      "t": "The eggs, because five is an odd number",
-     "why": "The weight matters, and it fits."
+     "why": "Only the weight of the eggs matters, and 250 g is right."
     },
     {
      "t": "The flour, because 250 g doesn’t fill a cup",
-     "why": "It’s a bit more than two cups, and cups don’t matter here."
+     "why": "250 g is a bit more than two cups of flour, and the cups don’t matter here anyway."
     }
    ]
   }

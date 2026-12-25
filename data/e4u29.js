@@ -112,42 +112,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l1-x1", after:1, type:"mcq", q:"Before 2004, the EU could make a candidate country change its laws. After 2004, this became much harder. Why?", options:[
-      {t:"The EU’s courts closed after 2004.", why:"No. The Court of Justice went on, and it ruled against Hungary and Poland."},
-      {t:"The main reward, membership, had already been given.", ok:true, why:"Right. Conditionality works best while the country is still waiting for something."},
-      {t:"New members left the single market, so EU law no longer applied to them.", why:"They stayed in it, and EU law applies to every member."},
-      {t:"The new members had more votes than the old ones.", why:"They didn’t, and that isn’t what made the pressure weaker."}
+      {t:"The EU’s courts closed after 2004.", why:"The EU’s Court of Justice kept working after 2004. It even ruled against Hungary and Poland."},
+      {t:"The main reward, membership, had already been given.", ok:true, why:"A candidate country changes its laws because it wants to join. Conditionality works best while the country is still waiting for something."},
+      {t:"New members left the single market, so EU law no longer applied to them.", why:"The new members stayed in the single market, and EU law applies to every member."},
+      {t:"The new members had more votes than the old ones.", why:"The new members didn’t have more votes than the old ones, and votes aren’t the reason why the pressure got weaker."}
     ]},
-    {id:"e4u29-l1-x2", after:2, type:"number", q:"In Hungary’s election of 2014, Fidesz and its partner won 133 of the 199 seats in the new, smaller parliament. What percent of the seats was that? Round to a whole number.", answer:67, tol:0.5, unit:"%", why:"133 ÷ 199 = 0.668, and 0.668 × 100 ≈ **67%**. That is just above two thirds, with about 45% of the party-list vote.", wrongs:[
-      {v:45, tol:1, why:"That is close to their share of the party-list votes. The question asks about seats."},
-      {v:33, tol:1, why:"That is the share of seats that other parties won. Use 133, not 66."}
+    {id:"e4u29-l1-x2", after:2, type:"number", q:"In Hungary’s election of 2014, Fidesz and its partner won 133 of the 199 seats in the new, smaller parliament. What percent of the seats was that? Round to a whole number.", answer:67, tol:0.5, unit:"%", why:"133 ÷ 199 = 0.668, and 0.668 × 100 ≈ **67%**. Fidesz and its partner got just over two thirds of the seats with about 45% of the party-list vote.", wrongs:[
+      {v:45, tol:1, why:"They got about 45% of the party-list votes. The question asks about seats."},
+      {v:33, tol:1, why:"You found the share of seats that the other parties won. Use 133 instead of 66."}
     ], hint2:"Divide the seats they won by all the seats."},
     {id:"e4u29-l1-x3", after:3, type:"order", q:"Put these steps in Poland’s story in order.", items:[
-      {t:"Poland joins the European Union.", why:"May 1, 2004."},
-      {t:"Law and Justice (PiS) wins a majority and begins to change the courts.", why:"The election was in October 2015."},
-      {t:"The EU’s Court of Justice rules against the system for disciplining judges.", why:"July 2021."},
-      {t:"Voters in Jagodno wait in line until almost three in the morning.", why:"The election of October 15, 2023."},
-      {t:"Karol Nawrocki becomes president.", why:"August 2025. He used the veto, as Andrzej Duda had done."}
+      {t:"Poland joins the European Union.", why:"Poland became a member on May 1, 2004."},
+      {t:"Law and Justice (PiS) wins a majority and begins to change the courts.", why:"PiS won this election in October 2015."},
+      {t:"The EU’s Court of Justice rules against the system for disciplining judges.", why:"The Court of Justice made this ruling in July 2021."},
+      {t:"Voters in Jagodno wait in line until almost three in the morning.", why:"The long line in Jagodno was on election day, October 15, 2023."},
+      {t:"Karol Nawrocki becomes president.", why:"Nawrocki took office in August 2025. He used the veto, as Andrzej Duda had done before him."}
     ]},
     {id:"e4u29-l1-x4", after:4, type:"sort", q:"Which country does each sentence describe?", buckets:["Hungary","Poland","Romania"], items:[
-      {t:"The winners could change the constitution without any other party.", b:0, why:"Fidesz had 263 of 386 seats in 2010."},
-      {t:"A court canceled a vote because of a hidden online campaign.", b:2, why:"The Constitutional Court did this on December 6, 2024."},
-      {t:"The new government must pass ordinary laws, and a president can veto them.", b:1, why:"PiS lost its majority in 2023, but presidents close to it kept the veto."},
-      {t:"The retirement age of judges was lowered to 62.", b:0, why:"The EU’s Court of Justice ruled against this in 2012."},
-      {t:"The EU’s Court ordered payments of €1 million a day.", b:1, why:"In October 2021, because an earlier order had not been obeyed."},
-      {t:"A mathematician won the second attempt.", b:2, why:"Nicușor Dan, in May 2025."}
+      {t:"The winners could change the constitution without any other party.", b:0, why:"In Hungary, Fidesz had 263 of 386 seats in 2010. That was more than the two thirds it needed."},
+      {t:"A court canceled a vote because of a hidden online campaign.", b:2, why:"Romania’s Constitutional Court canceled the vote on December 6, 2024."},
+      {t:"The new government must pass ordinary laws, and a president can veto them.", b:1, why:"In Poland, PiS lost its majority in 2023, but the presidents were close to the party and still had the veto."},
+      {t:"The retirement age of judges was lowered to 62.", b:0, why:"Hungary lowered the retirement age, and the EU’s Court of Justice ruled against this in 2012."},
+      {t:"The EU’s Court ordered payments of €1 million a day.", b:1, why:"Poland had not obeyed an earlier order, so the Court ordered these payments in October 2021."},
+      {t:"A mathematician won the second attempt.", b:2, why:"Nicușor Dan, a mathematician, won Romania’s new election in May 2025."}
     ]},
     {id:"e4u29-l1-x5", after:4, type:"spot", q:"A student’s notes on the Romanian case. Tap the sentences that are **wrong**.", ask:"wrong", parts:[
-      {t:"The court canceled the election before the second round was held.", flag:false, why:"Correct. The second round was two days away."}, " ",
-      {t:"The Venice Commission said that a court may never cancel an election.", flag:true, why:"Wrong. It said that this is possible in exceptional cases, with clear reasons and evidence."}, " ",
-      {t:"The papers described coordinated accounts on TikTok.", flag:false, why:"Correct."}, " ",
-      {t:"Călin Georgescu won the new election in May 2025.", flag:true, why:"Wrong. Nicușor Dan won it against George Simion."}, " ",
-      {t:"People still disagree about whether the court was right.", flag:false, why:"Correct. Both sides have serious arguments."}
+      {t:"The court canceled the election before the second round was held.", flag:false, why:"The court made its decision two days before the second round."}, " ",
+      {t:"The Venice Commission said that a court may never cancel an election.", flag:true, why:"The Commission said that a court may cancel an election in exceptional cases, if there are clear reasons and evidence."}, " ",
+      {t:"The papers described coordinated accounts on TikTok.", flag:false, why:"The papers did describe TikTok accounts that worked together."}, " ",
+      {t:"Călin Georgescu won the new election in May 2025.", flag:true, why:"Nicușor Dan won the new election against George Simion."}, " ",
+      {t:"People still disagree about whether the court was right.", flag:false, why:"Both sides have serious arguments, so the debate goes on."}
     ]},
     {id:"e4u29-l1-x6", after:5, type:"match", q:"Match each explanation to the scholar or scholars.", pairs:[
-      ["Leaders win by saying that “the real nation” is under attack","Milada Anna Vachudova","Her article of 2020 is about party strategy."],
-      ["EU money and party friends helped such governments to survive","R. Daniel Kelemen","He looks at the EU’s own part in the problem."],
-      ["Is it a lasting turn, or only a swerve?","Lenka Buštíková and Petra Guasti","They saw only Hungary close to a lasting turn."],
-      ["Don’t use Hungary and Poland as a model for the whole region","Licia Cianetti, James Dawson and Seán Hanley","They ask readers to look at other countries’ own problems."]
+      ["Leaders win by saying that “the real nation” is under attack","Milada Anna Vachudova","Vachudova’s article of 2020 looks at the strategies that parties use to win."],
+      ["EU money and party friends helped such governments to survive","R. Daniel Kelemen","Kelemen looks at how the EU itself was part of the problem."],
+      ["Is it a lasting turn, or only a swerve?","Lenka Buštíková and Petra Guasti","Buštíková and Guasti thought that only Hungary was close to a lasting turn."],
+      ["Don’t use Hungary and Poland as a model for the whole region","Licia Cianetti, James Dawson and Seán Hanley","These three ask readers to look at the problems that other countries have of their own."]
     ]},
     {id:"e4u29-l1-x7", after:5, type:"explain", q:"Explain to a friend why it can be hard to repair courts after an election, even when the new government has good intentions. Use Poland, and compare it with Hungary.", size:"3–5 sentences", hint:"What can each new government do with its share of seats? What happens to judges who are already in office?", model:"Judges who were appointed under the disputed rules stay in office, and they have decided many ordinary cases. If the new government ignores the rules to remove them, it does what it criticized. In Poland, the new majority can only pass ordinary laws, and the president can veto them. In Hungary, the new majority has two thirds of the seats, so it can change the constitution itself. Its problem is different: nothing stops it from writing rules that help only its own side.", points:["Says that judges and laws stay after an election","Explains the dilemma: obeying the rules changes little, and ignoring them repeats the harm","Mentions the president’s veto in Poland","Mentions the two-thirds majority in Hungary and its risk"]}
    ],
@@ -259,42 +259,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l2-x1", after:1, type:"match", q:"Match each country to the fact about it.", pairs:[
-      ["Croatia","It has used the euro since January 2023","It joined the EU in 2013."],
-      ["Montenegro","A referendum in 2006 ended its union with Serbia","55.5% voted yes."],
-      ["North Macedonia","It joined NATO in 2020, after it had changed its name","The Prespa Agreement removed Greece’s objection."],
-      ["Serbia","It is an EU candidate, but it has chosen not to join NATO","NATO bombed it in 1999, and most people there oppose joining."],
-      ["Slovenia","It joined both the EU and NATO in 2004","It was the first of the seven to do so."]
+      ["Croatia","It has used the euro since January 2023","Croatia joined the EU in 2013 and started using the euro ten years later."],
+      ["Montenegro","A referendum in 2006 ended its union with Serbia","In Montenegro’s referendum, 55.5% voted to leave the union."],
+      ["North Macedonia","It joined NATO in 2020, after it had changed its name","Greece had objected to the old name. The Prespa Agreement solved this, so the country could join."],
+      ["Serbia","It is an EU candidate, but it has chosen not to join NATO","NATO bombed Serbia in 1999, and most people there are against joining."],
+      ["Slovenia","It joined both the EU and NATO in 2004","Slovenia was the first of the seven countries to join them."]
     ]},
-    {id:"e4u29-l2-x2", after:2, type:"number", q:"The chair of Bosnia’s presidency passes to the next member every eight months. A term is four years. How many times does **each** of the three members chair the presidency in one full term?", answer:2, tol:0, unit:"times", why:"Four years are 48 months. 48 ÷ 8 = 6 turns, and 6 turns ÷ 3 members = **2** each.", wrongs:[
-      {v:6, tol:0, why:"That is the number of turns for all three members together. Divide by three."},
-      {v:16, tol:0, why:"That is 48 ÷ 3, the number of months that each member spends in the chair. The question asks how many times."}
+    {id:"e4u29-l2-x2", after:2, type:"number", q:"The chair of Bosnia’s presidency passes to the next member every eight months. A term is four years. How many times does **each** of the three members chair the presidency in one full term?", answer:2, tol:0, unit:"times", why:"Four years are 48 months, and 48 ÷ 8 = 6 turns. With three members, that makes 6 ÷ 3 = **2** turns each.", wrongs:[
+      {v:6, tol:0, why:"There are 6 turns for all three members together. Divide them by three."},
+      {v:16, tol:0, why:"You worked out 48 ÷ 3, which is how many months each member spends in the chair. The question asks how many times."}
     ], hint2:"First find how many turns of eight months fit into four years."},
     {id:"e4u29-l2-x3", after:3, type:"mcq", q:"Ana was born in Sarajevo. Her mother is Bosniak and her father is Jewish. She refuses to choose one group and registers as one of the “Others”. What can’t she do under the constitution, as of December 2026?", options:[
-      {t:"Vote in national elections", why:"She can vote. The limit concerns who can be elected to some offices."},
-      {t:"Own a home in Republika Srpska", why:"The constitution protects property and the right to choose where to live."},
-      {t:"Take a case to a European court", why:"Sejdić and Finci did exactly that."},
-      {t:"Stand for the state presidency", ok:true, why:"Right. The three seats are for a Bosniak, a Croat and a Serb. The court ruled against this in 2009."}
+      {t:"Vote in national elections", why:"Ana can vote. The limit is about who can be elected to some offices."},
+      {t:"Own a home in Republika Srpska", why:"Ana may own a home there. The constitution protects property and the right to choose where to live."},
+      {t:"Take a case to a European court", why:"Ana could go to a European court. Sejdić and Finci did, and they won."},
+      {t:"Stand for the state presidency", ok:true, why:"The three seats are reserved for a Bosniak, a Croat and a Serb, so Ana can’t run as one of the “Others”. A European court ruled against this in 2009."}
     ]},
     {id:"e4u29-l2-x4", after:3, type:"sort", q:"Who is most likely to say it?", buckets:["A leader of Republika Srpska","A civic party","A large Croat party"], items:[
-      {t:"“A foreign official has taken powers that were promised to us in 1995.”", b:0, why:"This is the usual argument against the High Representative."},
-      {t:"“Voters from another group are choosing our member of the presidency.”", b:2, why:"Bosniaks and Croats vote together in the Federation, and Bosniaks are more numerous."},
-      {t:"“A form shouldn’t ask me for my ethnic group before I can run for office.”", b:1, why:"Civic parties put the citizen first, as Sejdić and Finci did."},
-      {t:"“If the state takes more from our entity, we may leave it.”", b:0, why:"Some leaders of the entity have said this. Most states reject it."},
-      {t:"“The election law has to be changed so that our votes count as ours.”", b:2, why:"This is the main demand of the largest Croat parties."}
+      {t:"“A foreign official has taken powers that were promised to us in 1995.”", b:0, why:"Leaders of Republika Srpska often use this argument against the High Representative, a foreign official."},
+      {t:"“Voters from another group are choosing our member of the presidency.”", b:2, why:"Bosniaks and Croats vote together in the Federation. There are more Bosniaks, so some Croats feel that others choose their member."},
+      {t:"“A form shouldn’t ask me for my ethnic group before I can run for office.”", b:1, why:"Civic parties put the citizen before the ethnic group, as Sejdić and Finci did in their case."},
+      {t:"“If the state takes more from our entity, we may leave it.”", b:0, why:"Some leaders of Republika Srpska have threatened to leave the state. Most countries reject this idea."},
+      {t:"“The election law has to be changed so that our votes count as ours.”", b:2, why:"The largest Croat parties want a new election law more than anything else."}
     ]},
     {id:"e4u29-l2-x5", after:4, type:"spot", q:"A news app published this summary. Tap the sentences that are **wrong**.", ask:"wrong", parts:[
-      {t:"Kosovo’s parliament declared independence in February 2008.", flag:false, why:"Correct: February 17, 2008."}, " ",
-      {t:"In 2010, the International Court of Justice confirmed that Kosovo is a state.", flag:true, why:"Wrong. It said only that the declaration did not violate international law."}, " ",
-      {t:"All EU members recognize Kosovo.", flag:true, why:"Wrong. Five don’t: Cyprus, Greece, Romania, Slovakia and Spain."}, " ",
-      {t:"Serbia’s government refers to Security Council Resolution 1244.", flag:false, why:"Correct. It says that the resolution protects its borders."}, " ",
-      {t:"The two sides have held talks led by the EU.", flag:false, why:"Correct, since 2011."}
+      {t:"Kosovo’s parliament declared independence in February 2008.", flag:false, why:"The parliament declared independence on February 17, 2008."}, " ",
+      {t:"In 2010, the International Court of Justice confirmed that Kosovo is a state.", flag:true, why:"The Court said only that the declaration did not violate international law. It didn’t say whether Kosovo is a state."}, " ",
+      {t:"All EU members recognize Kosovo.", flag:true, why:"Five EU members don’t recognize Kosovo: Cyprus, Greece, Romania, Slovakia and Spain."}, " ",
+      {t:"Serbia’s government refers to Security Council Resolution 1244.", flag:false, why:"Serbia’s government says that this resolution protects its borders."}, " ",
+      {t:"The two sides have held talks led by the EU.", flag:false, why:"The EU has led talks between the two sides since 2011."}
     ]},
     {id:"e4u29-l2-x6", after:5, type:"order", q:"Put these steps in North Macedonia’s story in order.", items:[
-      {t:"The country leaves Yugoslavia, and Greece objects to its name.", why:"1991."},
-      {t:"It becomes a candidate for the EU.", why:"2005."},
-      {t:"Two governments sign an agreement at Lake Prespa.", why:"June 17, 2018."},
-      {t:"It joins NATO under its new name.", why:"March 2020."},
-      {t:"Parliament accepts a plan about Bulgarians and the constitution.", why:"July 2022."}
+      {t:"The country leaves Yugoslavia, and Greece objects to its name.", why:"The country left Yugoslavia in 1991, and the argument about its name began."},
+      {t:"It becomes a candidate for the EU.", why:"The EU made it a candidate in 2005, but the dispute over the name wasn’t solved yet."},
+      {t:"Two governments sign an agreement at Lake Prespa.", why:"The Prespa Agreement was signed on June 17, 2018."},
+      {t:"It joins NATO under its new name.", why:"The country joined NATO in March 2020, after the name was settled."},
+      {t:"Parliament accepts a plan about Bulgarians and the constitution.", why:"Parliament voted for this plan in July 2022."}
     ]},
     {id:"e4u29-l2-x7", after:5, type:"explain", q:"Choose one dispute from this lesson: the presidency of Bosnia and Herzegovina, Kosovo’s status or the Macedonian language. Explain it so that people on **both** sides would say, “Yes, that’s our view.”", size:"4–6 sentences", hint:"Name each side exactly. Use “says that” for claims. Add one fact that both sides accept.", model:"Kosovo’s parliament declared independence in 2008, and both sides accept that date. Kosovo’s government says that its people were oppressed and driven out by Serbia’s forces, and that they then chose their own state. It points to the many states that recognize it, among them the United States and most EU members. Serbia’s government says that Kosovo is still its province, and that Security Council Resolution 1244 confirms Serbia’s borders. It points out that Kosovo isn’t a UN member. The International Court of Justice said that the declaration didn’t violate international law, but it didn’t decide whether Kosovo is a state.", points:["Names who holds each view, not whole peoples","Gives each side’s best argument","Uses “says that” or similar words for claims","Includes a fact, a date or a document that both sides accept"]}
    ],
@@ -399,41 +399,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l3-x1", after:1, type:"mcq", q:"What does the vote of December 1991 tell us about the idea that eastern Ukraine never wanted independence?", options:[
-      {t:"It supports the idea, because the east voted no.", why:"In Donetsk and Luhansk, about 84% voted yes."},
-      {t:"It goes against it, because large majorities there said yes.", ok:true, why:"Right. Opinions can change later, but “never” is wrong."},
-      {t:"It tells us nothing, because the east could not vote.", why:"People in every region voted."},
-      {t:"It proves that everyone in the east has always held the same opinion about every question since 1991.", why:"One vote can’t show that. People and opinions change."}
+      {t:"It supports the idea, because the east voted no.", why:"The east voted yes. In Donetsk and Luhansk, it was about 84%."},
+      {t:"It goes against it, because large majorities there said yes.", ok:true, why:"People may change their minds later, but in 1991 large majorities in the east wanted independence. So “never” is wrong."},
+      {t:"It tells us nothing, because the east could not vote.", why:"People in every region voted, and that includes the east."},
+      {t:"It proves that everyone in the east has always held the same opinion about every question since 1991.", why:"One vote can’t show that everyone agrees, or that they always will. People and their opinions change."}
     ]},
     {id:"e4u29-l3-x2", after:2, type:"order", q:"Put these moments in order.", items:[
-      {t:"Students on hunger strike camp on the square in Kyiv.", why:"October 1990, before independence."},
-      {t:"Voters confirm independence.", why:"December 1, 1991."},
-      {t:"The Supreme Court orders a new presidential vote.", why:"December 2004, during the Orange Revolution."},
-      {t:"The government stops an agreement with the EU, and people gather on the square.", why:"November 2013."},
-      {t:"Voters choose a former comedian as president.", why:"April 2019."}
+      {t:"Students on hunger strike camp on the square in Kyiv.", why:"The students camped there in October 1990, before Ukraine was independent."},
+      {t:"Voters confirm independence.", why:"The referendum was on December 1, 1991."},
+      {t:"The Supreme Court orders a new presidential vote.", why:"The court made this decision in December 2004, during the Orange Revolution."},
+      {t:"The government stops an agreement with the EU, and people gather on the square.", why:"The government stopped the agreement in November 2013, and the protests began."},
+      {t:"Voters choose a former comedian as president.", why:"Volodymyr Zelenskyy was elected in April 2019."}
     ]},
     {id:"e4u29-l3-x3", after:3, type:"spot", q:"Tap the sentences that are **not accurate**.", ask:"not accurate", parts:[
-      {t:"The Crimean Tatars were deported from Crimea in 1944.", flag:false, why:"Accurate. Stalin’s government deported the whole people."}, " ",
-      {t:"Most states recognize Crimea as part of Russia.", flag:true, why:"Not accurate. The UN General Assembly said that the vote of March 2014 had no validity, and most states see Crimea as part of Ukraine."}, " ",
-      {t:"In 2024, a European court found repeated violations of rights in Crimea.", flag:false, why:"Accurate. The European Court of Human Rights ruled on this on June 25, 2024."}, " ",
-      {t:"The Mejlis is a kind of Crimean Tatar food.", flag:true, why:"Not accurate. It’s the elected council of the Crimean Tatars, which Russia’s authorities banned in 2016."}, " ",
-      {t:"Jamala’s song “1944” has a chorus in Crimean Tatar.", flag:false, why:"Accurate. It won the Eurovision Song Contest in 2016."}
+      {t:"The Crimean Tatars were deported from Crimea in 1944.", flag:false, why:"Stalin’s government deported the whole people from Crimea."}, " ",
+      {t:"Most states recognize Crimea as part of Russia.", flag:true, why:"Most states see Crimea as part of Ukraine. The UN General Assembly said that the vote of March 2014 had no validity."}, " ",
+      {t:"In 2024, a European court found repeated violations of rights in Crimea.", flag:false, why:"The European Court of Human Rights ruled on this on June 25, 2024."}, " ",
+      {t:"The Mejlis is a kind of Crimean Tatar food.", flag:true, why:"The Mejlis is the elected council of the Crimean Tatars. Russia’s authorities banned it in 2016."}, " ",
+      {t:"Jamala’s song “1944” has a chorus in Crimean Tatar.", flag:false, why:"Jamala won the Eurovision Song Contest with this song in 2016."}
     ]},
-    {id:"e4u29-l3-x4", after:4, type:"number", q:"People in one *hromada* pay 50 million hryvnias of income tax in a year. Under the rule in this lesson, how many million hryvnias stay in the community?", answer:30, tol:0, unit:"million hryvnias", why:"60% of 50 million is 0.60 × 50 = **30** million.", wrongs:[
-      {v:20, tol:0, why:"That is the 40% that goes elsewhere. The question asks what stays."},
-      {v:60, tol:0, why:"60 is the percentage. Take 60% of 50 million."}
+    {id:"e4u29-l3-x4", after:4, type:"number", q:"People in one *hromada* pay 50 million hryvnias of income tax in a year. Under the rule in this lesson, how many million hryvnias stay in the community?", answer:30, tol:0, unit:"million hryvnias", why:"The community keeps 60% of the tax, and 60% of 50 million is 0.60 × 50 = **30** million.", wrongs:[
+      {v:20, tol:0, why:"You found the 40% that goes elsewhere. The question asks how much stays."},
+      {v:60, tol:0, why:"You wrote down the percentage. Now work out 60% of 50 million."}
     ], hint2:"The share that stays is 60%."},
     {id:"e4u29-l3-x5", after:5, type:"sort", q:"Which idea of a nation does each sentence show?", buckets:["Civic: belonging to the country","Ethnic: ancestry or language"], items:[
-      {t:"“My parents spoke Hungarian, and I’m a Ukrainian citizen like everyone else here.”", b:0, why:"Citizenship is what counts, whatever the family language."},
-      {t:"“You’re only one of us if your grandparents were.”", b:1, why:"This makes ancestry the condition."},
-      {t:"“We come from many families, and we chose this country together.”", b:0, why:"Shared choice is the center of a civic identity."},
-      {t:"“Someone with that accent can’t really belong.”", b:1, why:"It uses language to decide who belongs."},
-      {t:"“Everyone who votes, works and cares for this place is part of it.”", b:0, why:"Taking part is what counts here."}
+      {t:"“My parents spoke Hungarian, and I’m a Ukrainian citizen like everyone else here.”", b:0, why:"The speaker belongs because of citizenship, whatever language the family speaks."},
+      {t:"“You’re only one of us if your grandparents were.”", b:1, why:"This speaker accepts only people with the right ancestors."},
+      {t:"“We come from many families, and we chose this country together.”", b:0, why:"The speaker says that people chose the country together. That kind of choice is central to a civic identity."},
+      {t:"“Someone with that accent can’t really belong.”", b:1, why:"The speaker uses language, here an accent, to decide who belongs."},
+      {t:"“Everyone who votes, works and cares for this place is part of it.”", b:0, why:"The speaker cares about what people do for the place. Their family or language doesn’t matter."}
     ]},
     {id:"e4u29-l3-x6", after:5, type:"mcq", q:"Volodymyr Kulyk put “say that they” in brackets in his title. Why?", options:[
-      {t:"He believes that nobody in Ukraine speaks Ukrainian.", why:"No. He describes a real change toward Ukrainian."},
-      {t:"He wanted the title to be as long as possible.", why:"The brackets have a meaning for the reader."},
-      {t:"The survey asked only teachers and journalists.", why:"The research is about people across the country."},
-      {t:"A survey shows what people report, not exactly what they do.", ok:true, why:"Right. People may report the language that they want to speak. That is interesting in itself."}
+      {t:"He believes that nobody in Ukraine speaks Ukrainian.", why:"Kulyk describes a real change toward Ukrainian, so he doesn’t believe this."},
+      {t:"He wanted the title to be as long as possible.", why:"The words in brackets add something important for the reader. Length wasn’t the goal."},
+      {t:"The survey asked only teachers and journalists.", why:"The research is about people across the whole country."},
+      {t:"A survey shows what people report, not exactly what they do.", ok:true, why:"In a survey, people may name the language that they’d like to speak. Their answers may differ from what they do every day, and that’s interesting in itself."}
     ]},
     {id:"e4u29-l3-x7", after:4, type:"explain", q:"Explain why giving money and decisions to local communities could help people to trust their government more. Use one example of something that residents could see.", size:"3–4 sentences", hint:"What changed for a village head after 2015? What could a resident check with their own eyes?", model:"Before the reform, a village council had almost no money and had to ask a higher office for everything. After 2015, communities could join together and keep 60% of the income tax paid there. Residents could see the result, for example a warm kindergarten or a new bus. If something went wrong, they knew whom to ask. Neighbors also had to come together and decide. Researchers found that trust in local government did grow, and they think that deciding together was the main reason.", points:["Says how little money or power small councils had before","Mentions the 60% of income tax or the joining of communities","Gives a visible example","Links deciding together, or what people can check, to trust"]}
    ],
@@ -538,41 +538,41 @@ ICA.addUnit({
    try:[
     {id:"e4u29-l4-x1", after:1, type:"sort", q:"Belarus or Moldova?", buckets:["Belarus","Moldova"], items:[
       {t:"The constitution says that the country is neutral.", b:1, why:"Moldova’s constitution of 1994 says this. Belarus has a military alliance with Russia."},
-      {t:"The same president has been in office since 1994.", b:0, why:"Alyaksandr Lukashenka."},
-      {t:"Governments have lost elections and left.", b:1, why:"This has happened several times in Moldova."},
-      {t:"It is linked to Russia in the Union State.", b:0, why:"The two remain separate states, but they are tied by a treaty."},
-      {t:"It has been an EU candidate since June 2022.", b:1, why:"It received this status on the same day as Ukraine."},
-      {t:"Large state companies make tractors and fertilizer.", b:0, why:"The state owns much of industry in Belarus."}
+      {t:"The same president has been in office since 1994.", b:0, why:"Alyaksandr Lukashenka has been president of Belarus since 1994."},
+      {t:"Governments have lost elections and left.", b:1, why:"In Moldova, this has happened several times."},
+      {t:"It is linked to Russia in the Union State.", b:0, why:"Belarus and Russia are still separate states, but a treaty ties them together."},
+      {t:"It has been an EU candidate since June 2022.", b:1, why:"Moldova became a candidate on the same day as Ukraine."},
+      {t:"Large state companies make tractors and fertilizer.", b:0, why:"In Belarus, the state owns much of the industry."}
     ]},
     {id:"e4u29-l4-x2", after:2, type:"mcq", q:"What did people get, and what did they give, in the “unwritten bargain” that researchers describe in Belarus?", options:[
-      {t:"They got free elections and gave up their pensions.", why:"Pensions were part of what the state offered, and elections weren’t free."},
-      {t:"They got EU membership and gave up their currency.", why:"Belarus isn’t an EU member."},
-      {t:"They got steady jobs and pay, and stayed out of politics.", ok:true, why:"Right. When wages stood still and the state looked careless in the pandemic, the bargain weakened."},
-      {t:"They got the right to private factories and in return paid no taxes at all to the state for ten years.", why:"The opposite is closer: the state kept control of large factories."}
+      {t:"They got free elections and gave up their pensions.", why:"The state offered pensions as part of the bargain, so people didn’t give them up. And the elections weren’t free."},
+      {t:"They got EU membership and gave up their currency.", why:"Belarus isn’t a member of the EU."},
+      {t:"They got steady jobs and pay, and stayed out of politics.", ok:true, why:"People accepted this as long as the state looked after them. When wages stopped growing and the state seemed careless in the pandemic, the bargain got weaker."},
+      {t:"They got the right to private factories and in return paid no taxes at all to the state for ten years.", why:"The state kept control of the large factories, so this is nearly the opposite of what happened."}
     ]},
     {id:"e4u29-l4-x3", after:3, type:"order", q:"Put these events in Belarus in order.", items:[
-      {t:"Lukashenka wins a free presidential election.", why:"July 1994."},
-      {t:"A referendum ends the limit on terms.", why:"October 2004."},
-      {t:"Sviatlana Tsikhanouskaya runs in place of her husband.", why:"Summer 2020."},
-      {t:"Russian troops enter Ukraine from Belarus.", why:"February 2022."},
-      {t:"Ales Bialiatski is freed.", why:"December 2025, after more than four years in prison."}
+      {t:"Lukashenka wins a free presidential election.", why:"Lukashenka won this election in July 1994."},
+      {t:"A referendum ends the limit on terms.", why:"The referendum was in October 2004. After it, the president could run again and again."},
+      {t:"Sviatlana Tsikhanouskaya runs in place of her husband.", why:"Tsikhanouskaya ran for president in the summer of 2020."},
+      {t:"Russian troops enter Ukraine from Belarus.", why:"The troops crossed the border in February 2022."},
+      {t:"Ales Bialiatski is freed.", why:"Bialiatski was freed in December 2025, after more than four years in prison."}
     ]},
-    {id:"e4u29-l4-x4", after:4, type:"number", q:"In Moldova’s parliamentary election of 2025, PAS won 55 of 101 seats. How many seats more than the smallest possible majority is that?", answer:4, tol:0, unit:"seats", why:"The smallest majority of 101 seats is 51. 55 − 51 = **4**.", wrongs:[
-      {v:9, tol:0, why:"That is the difference between PAS (55) and all other parties together (46)."},
-      {v:5, tol:0, why:"You may have used 50 as the majority. Half of 101 is 50.5, so a majority needs 51."}
+    {id:"e4u29-l4-x4", after:4, type:"number", q:"In Moldova’s parliamentary election of 2025, PAS won 55 of 101 seats. How many seats more than the smallest possible majority is that?", answer:4, tol:0, unit:"seats", why:"The smallest majority of 101 seats is 51, and 55 − 51 = **4**.", wrongs:[
+      {v:9, tol:0, why:"You compared PAS (55) with all the other parties together (46). Compare it with the smallest majority instead."},
+      {v:5, tol:0, why:"You may have used 50 as the majority. Half of 101 is 50.5, so a majority needs 51 seats."}
     ], hint2:"More than half of 101 seats is 51."},
     {id:"e4u29-l4-x5", after:5, type:"match", q:"Match each group or place to the best description.", pairs:[
-      ["The Gagauz","Orthodox Christians with a Turkic language and autonomy by law","Their autonomy dates from 1994."],
-      ["Transnistria","A region that runs itself, with Russian troops and no recognition","It broke away in the early 1990s."],
-      ["Viasna","A human rights center that counts political prisoners","Ales Bialiatski founded it."],
-      ["PAS","A party that wants Moldova to join the EU","It won 55 seats in 2025."]
+      ["The Gagauz","Orthodox Christians with a Turkic language and autonomy by law","The Gagauz have had this autonomy in Moldova since 1994."],
+      ["Transnistria","A region that runs itself, with Russian troops and no recognition","Transnistria broke away from Moldova in the early 1990s."],
+      ["Viasna","A human rights center that counts political prisoners","Ales Bialiatski founded Viasna."],
+      ["PAS","A party that wants Moldova to join the EU","PAS won 55 seats in the election of 2025."]
     ]},
     {id:"e4u29-l4-x6", after:6, type:"spot", q:"Tap the parts of this post that are **wrong or unfair**.", ask:"wrong or unfair", parts:[
-      {t:"Tiraspol is the main city of Transnistria.", flag:false, why:"Correct."}, " ",
-      {t:"Russia recognizes Transnistria as a state.", flag:true, why:"Wrong. No UN member does, and that includes Russia, although Russia keeps troops there."}, " ",
-      {t:"The people there are all trapped in the past.", flag:true, why:"Unfair. It judges hundreds of thousands of people, and many work, trade and travel in several countries."}, " ",
-      {t:"The end of free gas in January 2025 meant weeks without central heating.", flag:false, why:"Correct."}, " ",
-      {t:"Its best-known football club plays in Moldova’s league.", flag:false, why:"Correct. Sheriff Tiraspol does."}
+      {t:"Tiraspol is the main city of Transnistria.", flag:false, why:"Tiraspol really is the main city there, so this sentence is fine."}, " ",
+      {t:"Russia recognizes Transnistria as a state.", flag:true, why:"Russia keeps troops in Transnistria, but it doesn’t recognize it as a state. No UN member does."}, " ",
+      {t:"The people there are all trapped in the past.", flag:true, why:"The post judges hundreds of thousands of people at once. Many of them work, trade and travel in several countries."}, " ",
+      {t:"The end of free gas in January 2025 meant weeks without central heating.", flag:false, why:"The free gas ended in January 2025, and many homes had no central heating for weeks."}, " ",
+      {t:"Its best-known football club plays in Moldova’s league.", flag:false, why:"The club is Sheriff Tiraspol, and it plays in Moldova’s league."}
     ]},
     {id:"e4u29-l4-x7", after:4, type:"explain", q:"In 2024, voters abroad decided two votes in Moldova. Give one argument for letting people abroad vote, and one concern. Then suggest a rule that takes both seriously.", size:"4–5 sentences", hint:"Who sends money home? Who has to live with the result? How many polling stations open, and where?", model:"People who work abroad are citizens, and many send money home and plan to return, so they have a real interest in the result. On the other hand, people at home live with the consequences every day, and some feel that others decide for them. There is also a question of fairness between countries: many polling stations opened in the EU and only a few in Russia. One rule could be to publish, long before the vote, how the number of polling stations in each country is decided. Then every side can check it.", points:["Gives a good reason for voting from abroad","Gives a concern that people at home may have","Mentions equal access, for example the number of polling stations","Suggests a clear rule that others could check"]}
    ],
@@ -684,40 +684,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l5-x1", after:1, type:"mcq", q:"Why do Russian law and most other states give different numbers of federal subjects?", options:[
-      {t:"Russia counts its time zones as subjects.", why:"Time zones have nothing to do with it."},
-      {t:"Russia has closed six of its poorer republics since 2018.", why:"No republic was closed. The list became longer, not shorter."},
-      {t:"Russia counts six regions of Ukraine that it has annexed.", ok:true, why:"Right: Crimea, Sevastopol and four others. The UN General Assembly calls these annexations invalid."},
-      {t:"Other states count only regions where most people speak Russian.", why:"Language isn’t the reason."}
+      {t:"Russia counts its time zones as subjects.", why:"Time zones have nothing to do with the number of federal subjects."},
+      {t:"Russia has closed six of its poorer republics since 2018.", why:"No republic was closed. Russia’s list got longer."},
+      {t:"Russia counts six regions of Ukraine that it has annexed.", ok:true, why:"The six are Crimea, Sevastopol and four other regions. The UN General Assembly calls these annexations invalid, so most states don’t count them."},
+      {t:"Other states count only regions where most people speak Russian.", why:"The difference has nothing to do with the language that people speak."}
     ]},
     {id:"e4u29-l5-x2", after:2, type:"match", q:"Match each person to one of Zubarevich’s four Russias.", pairs:[
-      ["A designer in Moscow who works for clients in three countries","The first Russia","Large cities, services and contacts abroad."],
-      ["A steelworker in a city with one enormous plant","The second Russia","Middle-sized industrial cities."],
-      ["A retired teacher in a village, who grows potatoes and has a pension","The third Russia","Villages and small towns."],
-      ["A clerk in Tuva whose office is paid for by the federal budget","The fourth Russia","Poorer republics that depend on federal money."]
+      ["A designer in Moscow who works for clients in three countries","The first Russia","The first Russia is made up of large cities with many services and contacts abroad."],
+      ["A steelworker in a city with one enormous plant","The second Russia","The second Russia is made up of middle-sized industrial cities."],
+      ["A retired teacher in a village, who grows potatoes and has a pension","The third Russia","The third Russia is made up of villages and small towns."],
+      ["A clerk in Tuva whose office is paid for by the federal budget","The fourth Russia","The fourth Russia is made up of poorer republics that depend on federal money."]
     ]},
     {id:"e4u29-l5-x3", after:3, type:"sort", q:"Is this the rule **on paper**, or how it works **in practice**?", buckets:["On paper","In practice"], items:[
-      {t:"The courts are independent.", b:0, why:"The constitution says so. In political cases, judges almost never go against the state."},
-      {t:"Candidates for governor need signatures that the ruling party can refuse.", b:1, why:"This rule keeps many opponents off the ballot."},
-      {t:"A president may serve two terms.", b:0, why:"But in 2020 the earlier terms of the man in office were set to zero."},
-      {t:"Parties in the Duma rarely oppose the president’s main policies.", b:1, why:"There are several parties, but no real opposition among them."},
-      {t:"Governors are chosen by voters.", b:0, why:"There are elections, but the choice is limited before the vote."}
+      {t:"The courts are independent.", b:0, why:"The constitution says this. But in political cases, judges almost never go against the state."},
+      {t:"Candidates for governor need signatures that the ruling party can refuse.", b:1, why:"The ruling party can refuse to sign, and that keeps many opponents off the ballot."},
+      {t:"A president may serve two terms.", b:0, why:"The constitution has this limit. But in 2020, the earlier terms of the man in office were set to zero."},
+      {t:"Parties in the Duma rarely oppose the president’s main policies.", b:1, why:"There are several parties in the Duma, but they don’t form a real opposition."},
+      {t:"Governors are chosen by voters.", b:0, why:"The law says that voters choose. But the choice is already limited before the vote."}
     ]},
     {id:"e4u29-l5-x4", after:4, type:"spot", q:"Tap the sentences that are **not accurate**.", ask:"not accurate", parts:[
-      {t:"Only organizations, never single people, can be called foreign agents in Russia.", flag:true, why:"Not accurate. Later laws added media and individuals."}, " ",
-      {t:"Officials compare the law with one in the United States.", flag:false, why:"Accurate. They point to a US law of 1938."}, " ",
-      {t:"The European Court of Human Rights ruled against the law in 2024.", flag:false, why:"Accurate, in October 2024."}, " ",
-      {t:"Memorial collected information about Stalin’s victims.", flag:false, why:"Accurate. A court closed it in December 2021."}, " ",
-      {t:"Russia is still a member of the Council of Europe.", flag:true, why:"Not accurate. It left in March 2022, when it was also being expelled."}
+      {t:"Only organizations, never single people, can be called foreign agents in Russia.", flag:true, why:"Later laws also covered media and single people."}, " ",
+      {t:"Officials compare the law with one in the United States.", flag:false, why:"Officials point to a US law of 1938."}, " ",
+      {t:"The European Court of Human Rights ruled against the law in 2024.", flag:false, why:"The Court made this ruling in October 2024."}, " ",
+      {t:"Memorial collected information about Stalin’s victims.", flag:false, why:"Memorial did this work until a court closed it in December 2021."}, " ",
+      {t:"Russia is still a member of the Council of Europe.", flag:true, why:"Russia left the Council of Europe in March 2022, when it was also being expelled."}
     ]},
-    {id:"e4u29-l5-x5", after:5, type:"number", q:"In a list experiment, group A (three harmless statements) has an average of 1.6. Group B (the same three and one sensitive statement) has an average of 2.0. About what percent of people agree with the sensitive statement?", answer:40, tol:0.5, unit:"%", why:"2.0 − 1.6 = 0.4, and 0.4 is **40%**.", wrongs:[
-      {v:20, tol:1, why:"Don’t divide the difference by two. The difference between the averages is already the share."},
-      {v:50, tol:1, why:"You may have divided 2.0 by four statements. Compare the two averages instead."}
+    {id:"e4u29-l5-x5", after:5, type:"number", q:"In a list experiment, group A (three harmless statements) has an average of 1.6. Group B (the same three and one sensitive statement) has an average of 2.0. About what percent of people agree with the sensitive statement?", answer:40, tol:0.5, unit:"%", why:"Subtract the averages: 2.0 − 1.6 = 0.4, and 0.4 is **40%**.", wrongs:[
+      {v:20, tol:1, why:"You divided the difference by two. The difference between the averages is already the share, so you can use it as it is."},
+      {v:50, tol:1, why:"You may have divided 2.0 by the four statements. Compare the two averages instead."}
     ], hint2:"Subtract the averages. The fourth statement is the only difference between the groups."},
     {id:"e4u29-l5-x6", after:5, type:"mcq", q:"In a study of 2022, 71% said directly that they supported the war, and the list experiment gave 61%. Which conclusion is most careful?", options:[
-      {t:"Some people probably hid their real view, but many did support the war.", ok:true, why:"Right. The gap suggests hidden doubt, and 61% is still more than half. The method has limits, too."},
-      {t:"Nobody supported the war.", why:"The list experiment itself found that more than half did."},
-      {t:"Exactly 10% of all Russians were afraid of the police on that day.", why:"The gap of 10 points can have several causes. It doesn’t measure fear."},
-      {t:"The direct question was right, because more people answered yes to it.", why:"A higher number isn’t a truer number."}
+      {t:"Some people probably hid their real view, but many did support the war.", ok:true, why:"The gap of 10 points suggests that some people hid their doubts. But 61% is still more than half, and the method has its limits, too."},
+      {t:"Nobody supported the war.", why:"Even in the list experiment, more than half supported the war."},
+      {t:"Exactly 10% of all Russians were afraid of the police on that day.", why:"The gap of 10 points can have several causes. It doesn’t measure how many people were afraid."},
+      {t:"The direct question was right, because more people answered yes to it.", why:"A higher number isn’t necessarily closer to the truth."}
     ]},
     {id:"e4u29-l5-x7", after:6, type:"explain", q:"“Russia is ruled by one strong man, so institutions there don’t matter.” Use one or two ideas from the table of scholars to improve this sentence.", size:"4–5 sentences", hint:"What does Frye say about limits? What does Sakwa say about laws that exist beside informal power?", model:"One man does hold great power in Russia. But Timothy Frye argues that this makes him weak in one way: he has few institutions to rely on, so he must keep both the elite and the public content. Richard Sakwa describes a “dual state”: ordinary courts and laws handle many everyday cases, while officials step outside the rules when politics is involved. So institutions matter in some areas and are bent in others. A better sentence would be: “Power in Russia is concentrated in one leader, but he depends on others, and institutions work differently in political and ordinary cases.”", points:["Accepts that power is concentrated","Uses at least one named scholar correctly","Explains a limit on the leader or a place where institutions work","Ends with a better sentence"]}
    ],
@@ -817,42 +817,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l6-x1", after:1, type:"order", q:"Put these steps in the history of the republic in order.", items:[
-      {t:"The caliphate is abolished.", why:"In the 1920s, soon after the republic began."},
-      {t:"Women win the right to vote in national elections.", why:"December 1934."},
-      {t:"The party of the republic’s founders loses an election and leaves office.", why:"May 1950."},
-      {t:"The AK Party wins its first national election.", why:"November 2002."},
-      {t:"Part of the army tries to take power and fails.", why:"July 15, 2016."},
-      {t:"Voters accept a presidential system.", why:"April 16, 2017."}
+      {t:"The caliphate is abolished.", why:"The caliphate was abolished in the 1920s, soon after the republic began."},
+      {t:"Women win the right to vote in national elections.", why:"Women won this right in December 1934."},
+      {t:"The party of the republic’s founders loses an election and leaves office.", why:"The founders’ party lost the election in May 1950."},
+      {t:"The AK Party wins its first national election.", why:"The AK Party won this election in November 2002."},
+      {t:"Part of the army tries to take power and fails.", why:"The attempt to take power failed on July 15, 2016."},
+      {t:"Voters accept a presidential system.", why:"The referendum took place on April 16, 2017."}
     ]},
     {id:"e4u29-l6-x2", after:2, type:"match", q:"Match each word to its meaning.", pairs:[
-      ["*Laik*","Secular, in the constitution’s sense","The word comes from the French *laïc*."],
-      ["Diyanet","The state office that pays imams","It serves Sunni Islam."],
-      ["*Cemevi*","A gathering house of the Alevis","Men and women take part together."],
-      ["*Kayyum*","A trustee whom the state puts in place of a mayor","Often used in Kurdish cities."]
+      ["*Laik*","Secular, in the constitution’s sense","Turkish took the word from the French *laïc*."],
+      ["Diyanet","The state office that pays imams","The Diyanet serves Sunni Islam."],
+      ["*Cemevi*","A gathering house of the Alevis","At a *cemevi*, men and women take part in the ceremony together."],
+      ["*Kayyum*","A trustee whom the state puts in place of a mayor","The state has often used this in Kurdish cities."]
     ]},
     {id:"e4u29-l6-x3", after:2, type:"mcq", q:"In 2016, the European Court of Human Rights ruled in favor of Alevis from Türkiye. What was the main point?", options:[
-      {t:"The state must close the Diyanet.", why:"The Court didn’t ask for this."},
-      {t:"Alevis have to be registered as Christians.", why:"No one asked for that. Alevis have a faith of their own."},
-      {t:"The state gave public religious services to one group and not to the other.", ok:true, why:"Right. The Court found that Alevis were treated unequally."},
-      {t:"Women and men may not pray together in a public building in any member state.", why:"The Court said nothing like this."}
+      {t:"The state must close the Diyanet.", why:"The Court didn’t ask Türkiye to close the Diyanet."},
+      {t:"Alevis have to be registered as Christians.", why:"Alevis have a faith of their own, and nobody asked for this."},
+      {t:"The state gave public religious services to one group and not to the other.", ok:true, why:"Sunni Muslims got public religious services from the state, and Alevis didn’t. The Court found that this was unequal treatment."},
+      {t:"Women and men may not pray together in a public building in any member state.", why:"The Court didn’t say anything about men and women praying together."}
     ]},
     {id:"e4u29-l6-x4", after:3, type:"spot", q:"Tap the sentences that are **wrong or unfair**.", ask:"wrong or unfair", parts:[
-      {t:"Kurds are perhaps 15–20% of Türkiye’s population.", flag:false, why:"This is the usual range of estimates. The census doesn’t ask."}, " ",
-      {t:"All Kurds supported the PKK.", flag:true, why:"Wrong and unfair. Most never joined it, and they vote for many parties."}, " ",
-      {t:"The PKK is listed as a terrorist organization by Türkiye, the US and the EU.", flag:false, why:"Correct."}, " ",
-      {t:"The treaty of 1923 protected the Kurds as a minority.", flag:true, why:"Wrong. It named non-Muslim minorities only."}, " ",
-      {t:"In 2025, the PKK announced that it would dissolve.", flag:false, why:"Correct, in May 2025, after a call by Abdullah Öcalan."}
+      {t:"Kurds are perhaps 15–20% of Türkiye’s population.", flag:false, why:"Most estimates are in this range. The census doesn’t ask, so nobody has an exact number."}, " ",
+      {t:"All Kurds supported the PKK.", flag:true, why:"Most Kurds never joined the PKK, and they vote for many different parties."}, " ",
+      {t:"The PKK is listed as a terrorist organization by Türkiye, the US and the EU.", flag:false, why:"All three have the PKK on their lists of terrorist organizations."}, " ",
+      {t:"The treaty of 1923 protected the Kurds as a minority.", flag:true, why:"The treaty of 1923 named only non-Muslim minorities, so the Kurds weren’t included."}, " ",
+      {t:"In 2025, the PKK announced that it would dissolve.", flag:false, why:"The PKK announced this in May 2025, after Abdullah Öcalan had called for it."}
     ]},
-    {id:"e4u29-l6-x5", after:4, type:"number", q:"In the referendum of April 2017, 51.4% voted yes and 48.6% voted no. By how many percentage points did “yes” win?", answer:2.8, tol:0.05, unit:"percentage points", why:"51.4 − 48.6 = **2.8** percentage points.", wrongs:[
-      {v:1.4, tol:0.05, why:"That is the distance from 50%. The question asks for the gap between yes and no."},
-      {v:100, tol:0.1, why:"You added the two numbers. Subtract them."}
+    {id:"e4u29-l6-x5", after:4, type:"number", q:"In the referendum of April 2017, 51.4% voted yes and 48.6% voted no. By how many percentage points did “yes” win?", answer:2.8, tol:0.05, unit:"percentage points", why:"The gap is 51.4 − 48.6 = **2.8** percentage points.", wrongs:[
+      {v:1.4, tol:0.05, why:"You measured the distance from 50%. The question asks for the gap between yes and no."},
+      {v:100, tol:0.1, why:"You added the two numbers. Subtract them instead."}
     ], hint2:"Subtract the smaller share from the larger one."},
     {id:"e4u29-l6-x6", after:5, type:"sort", q:"What kind of statement is it?", buckets:["A decision or fact on record","A side’s claim","A scholar’s judgment"], items:[
-      {t:"“Voters accepted the new system in April 2017.”", b:0, why:"The official result can be looked up."},
-      {t:"“The courts are being used to remove a rival.”", b:1, why:"This is the opposition’s view of the case."},
-      {t:"“Türkiye fits the definition of competitive authoritarianism.”", b:2, why:"Esen and Gümüşçü argued this, based on a definition."},
-      {t:"“Our courts are independent, and nobody is above the law.”", b:1, why:"This is what the government says."},
-      {t:"“A court canceled the party congress of 2023.”", b:0, why:"The ruling of May 2026 is on record. Whether it was right is another question."}
+      {t:"“Voters accepted the new system in April 2017.”", b:0, why:"You can look up the official result of the referendum."},
+      {t:"“The courts are being used to remove a rival.”", b:1, why:"The opposition says this about the case. The government sees it differently."},
+      {t:"“Türkiye fits the definition of competitive authoritarianism.”", b:2, why:"Esen and Gümüşçü argued this. They started from a definition and checked whether Türkiye fits it."},
+      {t:"“Our courts are independent, and nobody is above the law.”", b:1, why:"The government says this about the courts. The opposition disagrees."},
+      {t:"“A court canceled the party congress of 2023.”", b:0, why:"The ruling of May 2026 is on record. People can still disagree about whether it was right."}
     ]},
     {id:"e4u29-l6-x7", after:4, type:"explain", q:"Choose one of the three arguments. Write the strongest version of **both** sides so that a reader can’t tell which one you prefer.", size:"4–6 sentences", hint:"Use about the same number of words for each side. Avoid words such as “claim” for one side and “show” for the other.", model:"Supporters of the presidential system say that voters now choose directly who governs. They remember the 1990s, when weak coalitions fell one after another, and they say that a country with difficult neighbors must decide quickly. They add that the people approved the system. Opponents say that powers that used to be shared are now held by one person. They point out that parliament can control the government less, and that the president can lead a party and choose many judges. They also say that a vote held in a state of emergency wasn’t fair.", points:["Gives at least two reasons for each side","Uses similar space for both","Uses equal verbs, such as “say” for both","Adds no verdict of your own"]}
    ],
@@ -967,43 +967,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u29-l7-x1", after:1, type:"match", q:"Match each article to a case.", pairs:[
-      ["Article 2","A container ship passes on a normal day in peacetime","Merchant ships pass freely."],
-      ["Article 13","A navy sends Türkiye a message a week or more before its ship arrives","States must give notice."],
-      ["Article 18","A visiting warship leaves the Black Sea after 20 days","The limit for states without a coast there is 21 days."],
-      ["Article 19","A warship of a country at war is turned back","Türkiye isn’t in the war, and the ship isn’t going home."]
+      ["Article 2","A container ship passes on a normal day in peacetime","In peacetime, merchant ships can pass freely."],
+      ["Article 13","A navy sends Türkiye a message a week or more before its ship arrives","A state has to tell Türkiye in advance when it wants to send a warship."],
+      ["Article 18","A visiting warship leaves the Black Sea after 20 days","Warships of states without a coast on the Black Sea can stay there for 21 days at most, so this ship leaves in time."],
+      ["Article 19","A warship of a country at war is turned back","Türkiye isn’t in the war, and the ship isn’t going home to its base. So it can’t pass."]
     ]},
-    {id:"e4u29-l7-x2", after:1, type:"number", q:"A country without a Black Sea coast wants to send warships of 6,000 tons each. Foreign warships in the Straits at the same time may weigh no more than 15,000 tons together. How many of these ships can be in the Straits at once?", answer:2, tol:0, unit:"ships", why:"Two ships weigh 12,000 tons, which is under 15,000. Three weigh 18,000, which is too much. So **2**.", wrongs:[
-      {v:2.5, tol:0.01, why:"15,000 ÷ 6,000 = 2.5, but there are no half ships. Round down."},
-      {v:3, tol:0, why:"3 × 6,000 = 18,000 tons. That is over the limit."},
-      {v:5, tol:0, why:"You used 30,000 tons, the limit for the Black Sea itself (Article 18)."}
+    {id:"e4u29-l7-x2", after:1, type:"number", q:"A country without a Black Sea coast wants to send warships of 6,000 tons each. Foreign warships in the Straits at the same time may weigh no more than 15,000 tons together. How many of these ships can be in the Straits at once?", answer:2, tol:0, unit:"ships", why:"Two ships weigh 12,000 tons, which is under 15,000. Three ships would weigh 18,000 tons, which is too much. So the answer is **2**.", wrongs:[
+      {v:2.5, tol:0.01, why:"You divided 15,000 by 6,000 and got 2.5, but there are no half ships. Round down."},
+      {v:3, tol:0, why:"Three ships would weigh 3 × 6,000 = 18,000 tons, and that’s over the limit."},
+      {v:5, tol:0, why:"You used 30,000 tons, which is the limit for the Black Sea itself (Article 18). The question is about the Straits."}
     ], hint2:"Divide the limit by the weight of one ship, and round down."},
     {id:"e4u29-l7-x3", after:2, type:"sort", q:"During the war in Ukraine, was each step closer to Ukraine and NATO, or closer to Russia?", buckets:["Closer to Ukraine and NATO","Closer to Russia"], items:[
-      {t:"Selling drones to Ukraine", b:0, why:"Ukraine’s army used them from the first weeks."},
-      {t:"Not joining the sanctions", b:1, why:"Trade with Russia went on and grew."},
-      {t:"Supporting Ukraine’s borders at the UN, Crimea included", b:0, why:"Türkiye has never recognized the annexation."},
-      {t:"Letting a Russian state company build a nuclear power plant", b:1, why:"This ties the two countries together for decades."},
-      {t:"Voting to accept Sweden into NATO, after a long delay", b:0, why:"Parliament approved it in January 2024."}
+      {t:"Selling drones to Ukraine", b:0, why:"The drones helped Ukraine’s army from the first weeks of the war."},
+      {t:"Not joining the sanctions", b:1, why:"Türkiye kept trading with Russia, and that trade grew."},
+      {t:"Supporting Ukraine’s borders at the UN, Crimea included", b:0, why:"Türkiye has never recognized Russia’s annexation of Crimea."},
+      {t:"Letting a Russian state company build a nuclear power plant", b:1, why:"The power plant ties Türkiye and Russia together for decades."},
+      {t:"Voting to accept Sweden into NATO, after a long delay", b:0, why:"Sweden wanted to join NATO, and Türkiye’s parliament approved it in January 2024."}
     ]},
     {id:"e4u29-l7-x4", after:2, type:"mcq", q:"What do Kutlay and Öniş add to the idea of strategic autonomy?", options:[
-      {t:"They prove that Türkiye has no allies left.", why:"They don’t say this. Türkiye is still in NATO."},
-      {t:"They show that treaties such as Montreux no longer matter in the Black Sea.", why:"Their article isn’t about this treaty."},
-      {t:"They argue that foreign trade is always bad for a country.", why:"Their question is about dependence, not about trade as such."},
-      {t:"They ask whether it can become a new kind of dependence.", ok:true, why:"Right. Freedom from one partner can mean needing another one more."}
+      {t:"They prove that Türkiye has no allies left.", why:"Kutlay and Öniş don’t say this, and Türkiye is still in NATO."},
+      {t:"They show that treaties such as Montreux no longer matter in the Black Sea.", why:"Their article isn’t about the Montreux treaty."},
+      {t:"They argue that foreign trade is always bad for a country.", why:"They ask about dependence. They don’t say that trade itself is bad."},
+      {t:"They ask whether it can become a new kind of dependence.", ok:true, why:"A country that wants to be free from one partner may end up needing another one more. Kutlay and Öniş ask whether this is happening to Türkiye."}
     ]},
     {id:"e4u29-l7-x5", after:4, type:"order", q:"Put these events in the story of Cyprus in order.", items:[
-      {t:"Cyprus becomes independent, with shared power.", why:"1960."},
-      {t:"Shared government breaks down in violence.", why:"December 1963."},
-      {t:"Officers backed by Athens seize power, and Turkish troops land.", why:"July 1974."},
-      {t:"A state is declared in the north, and only Türkiye recognizes it.", why:"November 1983."},
-      {t:"Voters in the north accept a UN plan, and voters in the south reject it.", why:"April 24, 2004."},
-      {t:"The EU protects one cheese with two names.", why:"April 2021."}
+      {t:"Cyprus becomes independent, with shared power.", why:"Cyprus became independent in 1960."},
+      {t:"Shared government breaks down in violence.", why:"The violence began in December 1963, only three years after independence."},
+      {t:"Officers backed by Athens seize power, and Turkish troops land.", why:"Both of these events happened in July 1974."},
+      {t:"A state is declared in the north, and only Türkiye recognizes it.", why:"The state in the north was declared in November 1983."},
+      {t:"Voters in the north accept a UN plan, and voters in the south reject it.", why:"Both sides voted on April 24, 2004."},
+      {t:"The EU protects one cheese with two names.", why:"The EU protected the cheese under both of its names in April 2021."}
     ]},
     {id:"e4u29-l7-x6", after:4, type:"spot", q:"A travel guide wants to be neutral. Tap the sentences that take a side or are **wrong**.", ask:"takes a side or is wrong", parts:[
-      {t:"Cyprus has been divided since 1974, and the UN keeps a buffer zone between the two sides.", flag:false, why:"Neutral and correct."}, " ",
-      {t:"The Turkish army saved the island, as everyone knows.", flag:true, why:"It takes one side’s view and says that everybody shares it."}, " ",
-      {t:"Turkish Cypriots had no problems before 1974.", flag:true, why:"Wrong. Many fled into protected areas after the violence of 1963."}, " ",
-      {t:"In 2004, a UN plan was accepted in the north and rejected in the south.", flag:false, why:"Correct."}, " ",
-      {t:"The state declared in the north is recognized only by Türkiye.", flag:false, why:"Correct, and it’s useful for travelers to know."}
+      {t:"Cyprus has been divided since 1974, and the UN keeps a buffer zone between the two sides.", flag:false, why:"The sentence gives only facts, and both sides can accept them."}, " ",
+      {t:"The Turkish army saved the island, as everyone knows.", flag:true, why:"The guide takes one side’s view here. With “as everyone knows”, it also claims that everybody shares this view."}, " ",
+      {t:"Turkish Cypriots had no problems before 1974.", flag:true, why:"After the violence of 1963, many Turkish Cypriots had to flee into protected areas."}, " ",
+      {t:"In 2004, a UN plan was accepted in the north and rejected in the south.", flag:false, why:"The sentence gives the results of the vote and doesn’t judge them."}, " ",
+      {t:"The state declared in the north is recognized only by Türkiye.", flag:false, why:"No other state recognizes the one in the north, and it’s useful for travelers to know this."}
     ]},
     {id:"e4u29-l7-x7", after:2, type:"explain", q:"A classmate says, “Türkiye must finally choose: NATO or Russia.” Explain why its government may not want to choose, and what the policy may cost.", size:"4–5 sentences", hint:"Think of energy, the Straits, the grain deal, sanctions and trust.", model:"Türkiye’s government gains from working with both sides. It gets gas from Russia and security from NATO, and it could help to arrange the grain exports of 2022 because both sides talked to it. As the state that controls the Straits, it also wants to avoid a wider war in the Black Sea. But the policy has a price. After it bought Russian missiles, the United States removed it from the F-35 program and added sanctions, and allies trust it less. Kutlay and Öniş also warn that freedom from one partner can become dependence on another.", points:["Gives at least one gain, such as energy or a role as a mediator","Links the Straits or the Black Sea to the policy","Gives at least one cost, such as sanctions or lost trust","Doesn’t say that the choice is simple"]}
    ],
@@ -1229,65 +1229,65 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"e4u29-cp01", lesson:"e4u29-l1", level:2, q:"A new EU member stops a reform that it had promised before joining. Which idea explains best why the EU has less influence now?", options:[
-     {t:"The two-thirds rule for changing constitutions", why:"That rule concerns parliaments at home."},
-     {t:"Conditionality is weaker once the reward has been given", ok:true, why:"Yes. Membership was the main reward."},
-     {t:"The country is now outside EU law", why:"The opposite is true. EU law applies fully to members."},
-     {t:"The swerve that Buštíková and Guasti describe", why:"Their idea is about changes at home being interrupted, not about the EU’s pressure."}]},
+     {t:"The two-thirds rule for changing constitutions", why:"The two-thirds rule is about parliaments at home. It doesn’t affect the EU’s influence."},
+     {t:"Conditionality is weaker once the reward has been given", ok:true, why:"Membership was the main reward. The country has it now, so it has less reason to do what the EU asks."},
+     {t:"The country is now outside EU law", why:"EU law applies fully to every member, so the country isn’t outside it."},
+     {t:"The swerve that Buštíková and Guasti describe", why:"Buštíková and Guasti write about changes at home that get interrupted. Their idea isn’t about pressure from the EU."}]},
    {id:"e4u29-cp02", lesson:"e4u29-l1", level:3, q:"A party wins 45% of the votes and 67% of the seats. It then writes a new election law without other parties. An observer calls the next election “competitive, but not on a level playing field”. What does the observer mean?", options:[
-     {t:"The votes were counted wrongly on election day", why:"The observer didn’t say that. The count can be correct."},
-     {t:"Only one party was allowed to take part", why:"Then the election wouldn’t be “competitive”."},
-     {t:"There was a real choice, but one side had unfair advantages", ok:true, why:"Right. Rules, media or money can favor one side while people still have a choice."},
-     {t:"The result must be canceled by a court", why:"Unfair conditions are criticized in a report. That doesn’t cancel a result."}]},
+     {t:"The votes were counted wrongly on election day", why:"The observer didn’t say this. The votes may have been counted correctly."},
+     {t:"Only one party was allowed to take part", why:"If only one party could take part, the election wouldn’t be “competitive”."},
+     {t:"There was a real choice, but one side had unfair advantages", ok:true, why:"People still had a choice. But rules, media or money can help one side, and that makes the competition unfair."},
+     {t:"The result must be canceled by a court", why:"Observers criticize unfair conditions in a report. That alone doesn’t cancel a result."}]},
    {id:"e4u29-cp03", lesson:"e4u29-l2", level:1, q:"A foreign diplomat in Sarajevo cancels a law passed by an entity’s parliament. Which office does the diplomat hold?", options:[
-     {t:"Chair of the presidency", why:"The chair is one of three elected members from the country."},
-     {t:"Judge at the European Court of Human Rights", why:"That court is in Strasbourg, and it rules on cases about rights."},
-     {t:"High Representative", ok:true, why:"Yes. Since 1997, the office has been able to impose or cancel laws."},
-     {t:"Commander of NATO’s force in Kosovo", why:"That is a military post in another place."}]},
+     {t:"Chair of the presidency", why:"The chair is one of the three elected members, and they come from the country itself."},
+     {t:"Judge at the European Court of Human Rights", why:"That court is in Strasbourg, and it rules on cases about people’s rights."},
+     {t:"High Representative", ok:true, why:"Since 1997, the High Representative has been able to impose or cancel laws."},
+     {t:"Commander of NATO’s force in Kosovo", why:"The commander has a military job, and it’s in Kosovo."}]},
    {id:"e4u29-cp04", lesson:"e4u29-l2", level:2, q:"Two governments accept a plan at a meeting, but neither signs it. One year later, each says that the other has broken it. Which case from the unit is this most like?", options:[
-     {t:"The Dayton agreement of 1995", why:"That was signed, and it became the basis of a state."},
-     {t:"The Prespa Agreement of 2018", why:"That was signed and carried out."},
-     {t:"Montenegro’s referendum of 2006", why:"That was a vote, and its result was accepted."},
-     {t:"The Ohrid plan of 2023", ok:true, why:"Right. Kosovo and Serbia both accepted it, and neither signed."}]},
+     {t:"The Dayton agreement of 1995", why:"The Dayton agreement was signed, and it became the basis of a state."},
+     {t:"The Prespa Agreement of 2018", why:"Both governments signed the Prespa Agreement and carried it out."},
+     {t:"Montenegro’s referendum of 2006", why:"In Montenegro, people voted, and the result was accepted."},
+     {t:"The Ohrid plan of 2023", ok:true, why:"Kosovo and Serbia both accepted the Ohrid plan, but neither of them signed it."}]},
    {id:"e4u29-cp05", lesson:"e4u29-l3", level:2, q:"A small town joins with its neighbors, keeps most of its income tax and repairs its own school. Two years later, more residents say that they trust the council. Which reform in this unit does this describe?", options:[
-     {t:"The Dayton agreement", why:"That divided power between groups after a war."},
-     {t:"Ukraine’s decentralization", ok:true, why:"Yes. *Hromadas* kept 60% of the income tax, and trust grew."},
-     {t:"Hungary’s new constitution", why:"That concerned national institutions."},
-     {t:"The Prespa Agreement", why:"That settled a name."}]},
+     {t:"The Dayton agreement", why:"The Dayton agreement divided power between ethnic groups after a war."},
+     {t:"Ukraine’s decentralization", ok:true, why:"In Ukraine, *hromadas* kept 60% of the income tax, and people’s trust grew."},
+     {t:"Hungary’s new constitution", why:"Hungary’s new constitution was about national institutions, not small towns."},
+     {t:"The Prespa Agreement", why:"The Prespa Agreement settled the name of a country."}]},
    {id:"e4u29-cp06", lesson:"e4u29-l3", level:1, q:"Which people did Stalin’s government deport from Crimea in 1944?", options:[
-     {t:"The Gagauz", why:"They live mainly in southern Moldova."},
-     {t:"The Bosniaks", why:"They live mainly in Bosnia and Herzegovina."},
-     {t:"The Crimean Tatars", ok:true, why:"Right. Many could return only from the late 1980s."},
-     {t:"The Alevis", why:"They are a religious community in Türkiye."}]},
+     {t:"The Gagauz", why:"The Gagauz live mainly in the south of Moldova."},
+     {t:"The Bosniaks", why:"The Bosniaks live mainly in Bosnia and Herzegovina."},
+     {t:"The Crimean Tatars", ok:true, why:"Stalin’s government deported the whole people. Many could return only from the late 1980s."},
+     {t:"The Alevis", why:"The Alevis are a religious community in Türkiye."}]},
    {id:"e4u29-cp07", lesson:"e4u29-l4", level:2, q:"A family has Moldovan and Russian passports, uses money that banks abroad won’t change, and watches its local club play in Moldova’s league. Where is its home most likely to be?", options:[
-     {t:"Gagauzia", why:"Gagauzia uses Moldova’s own money, the leu."},
-     {t:"Minsk", why:"Clubs from Minsk play in the league of Belarus."},
-     {t:"Tiraspol", ok:true, why:"Yes. This describes daily life in Transnistria."},
-     {t:"Kryvyi Rih", why:"That is a city in Ukraine."}]},
+     {t:"Gagauzia", why:"People in Gagauzia use the leu, Moldova’s own money."},
+     {t:"Minsk", why:"Football clubs from Minsk play in the league of Belarus."},
+     {t:"Tiraspol", ok:true, why:"Many people in Transnistria live like this, and Tiraspol is its main city."},
+     {t:"Kryvyi Rih", why:"Kryvyi Rih is a city in Ukraine."}]},
    {id:"e4u29-cp08", lesson:"e4u29-l4", level:3, q:"A government keeps factories open and pensions safe, and expects silence in return. Then wages stop growing. According to Lesson 4, what is the risk for this government?", options:[
-     {t:"People may feel that the bargain is broken and speak up", ok:true, why:"Right. This helps to explain the summer of 2020 in Belarus."},
-     {t:"The EU will offer it membership", why:"Nothing in the bargain leads to that."},
-     {t:"Its constitution will become invalid", why:"The bargain is unwritten. It isn’t a law."},
-     {t:"People will ask for longer working hours and lower pensions", why:"That doesn’t follow from falling trust."}]},
+     {t:"People may feel that the bargain is broken and speak up", ok:true, why:"People stay silent because they get something for it. When they no longer do, they may protest, and this helps to explain the summer of 2020 in Belarus."},
+     {t:"The EU will offer it membership", why:"The bargain is between a government and its own people. It doesn’t lead to EU membership."},
+     {t:"Its constitution will become invalid", why:"The bargain is unwritten. It isn’t a law, so the constitution stays the same."},
+     {t:"People will ask for longer working hours and lower pensions", why:"People who trust the government less have no reason to ask for worse conditions."}]},
    {id:"e4u29-cp09", lesson:"e4u29-l5", level:3, q:"In a country where criticism is risky, 75% say in a direct question that they trust the leader. In a list experiment, group A has an average of 2.1 and group B 2.7. What do the two results suggest?", options:[
-     {t:"About 60% trust the leader, so some people may hide doubts", ok:true, why:"Yes: 2.7 − 2.1 = 0.6. The gap suggests hidden doubts, but the method has limits."},
-     {t:"About 27% trust the leader, so almost everyone who answered was lying", why:"2.7 is an average number of statements, not a percentage."},
-     {t:"Exactly 75% trust the leader, because direct questions are always better", why:"Direct questions can be affected by fear or politeness."},
-     {t:"Nothing at all, because both groups saw different lists", why:"The difference between the lists is what makes the method work."}]},
+     {t:"About 60% trust the leader, so some people may hide doubts", ok:true, why:"Subtract the averages: 2.7 − 2.1 = 0.6, or about 60%. That’s less than 75%, so some people may be hiding doubts, but the method has its limits."},
+     {t:"About 27% trust the leader, so almost everyone who answered was lying", why:"The 2.7 is an average number of statements. It isn’t a percentage."},
+     {t:"Exactly 75% trust the leader, because direct questions are always better", why:"When people are asked directly, fear or politeness can change their answers."},
+     {t:"Nothing at all, because both groups saw different lists", why:"The two groups get different lists on purpose. The method works by comparing them."}]},
    {id:"e4u29-cp10", lesson:"e4u29-l6", level:2, q:"A city elects a mayor from a Kurdish party. A few months later, the interior ministry puts an official in the mayor’s place. What is this official called?", options:[
      {t:"An imam", why:"An imam leads prayers in a mosque."},
-     {t:"A High Representative", why:"That office is in Bosnia and Herzegovina."},
-     {t:"A *kayyum*", ok:true, why:"Yes, a trustee. The government cites security, and critics say that voters are ignored."},
-     {t:"A *hromada*", why:"That is a local community in Ukraine."}]},
+     {t:"A High Representative", why:"The High Representative works in Bosnia and Herzegovina."},
+     {t:"A *kayyum*", ok:true, why:"A *kayyum* is a trustee. The government gives security as the reason, and critics say that the voters are ignored."},
+     {t:"A *hromada*", why:"A *hromada* is a local community in Ukraine."}]},
    {id:"e4u29-cp11", lesson:"e4u29-l7", level:1, q:"A cargo ship with sunflower oil leaves Odesa while Russia and Ukraine are at war. Türkiye isn’t in the war. What do the rules for the Straits say?", options:[
-     {t:"It may pass, because merchant ships stay free to pass", ok:true, why:"Yes, under Article 4. The danger at sea is another question."},
-     {t:"It must wait until the war has ended", why:"This isn’t in the treaty."},
-     {t:"It may pass only within 21 days after it has asked Türkiye", why:"The 21 days are about visiting warships in the Black Sea."},
-     {t:"It must first return to its base", why:"This exception is for warships of states at war."}]},
+     {t:"It may pass, because merchant ships stay free to pass", ok:true, why:"Article 4 allows merchant ships to pass when Türkiye isn’t in the war. The trip can still be dangerous, but the treaty can’t change that."},
+     {t:"It must wait until the war has ended", why:"The treaty doesn’t say that merchant ships have to wait."},
+     {t:"It may pass only within 21 days after it has asked Türkiye", why:"The 21 days are the limit for visiting warships in the Black Sea."},
+     {t:"It must first return to its base", why:"The rule about returning to a base is for warships of states at war."}]},
    {id:"e4u29-cp12", lesson:"e4u29-l7", level:3, q:"Compare Lessons 1 and 7. Hungary under Orbán and Türkiye both had reasons to disagree with “Brussels”. Which difference matters most for the EU’s influence?", options:[
-     {t:"Hungary was already a member; Türkiye had been told to wait", ok:true, why:"Right. The EU has courts and money inside, and only a promise outside. In both cases, the promise or the money lost some of its power."},
-     {t:"Hungary has a sea, and Türkiye doesn’t", why:"It’s the other way around, and it isn’t the point."},
-     {t:"Türkiye belongs to the euro area, and Hungary doesn’t", why:"Neither uses the euro."},
-     {t:"Türkiye has never signed any agreement with European countries", why:"It signed one in 1963 and has had a customs union since 1996."}]}
+     {t:"Hungary was already a member; Türkiye had been told to wait", ok:true, why:"The EU can use courts and money with a member, but to a country outside it can only offer a promise. In both cases, the money or the promise lost some of its power."},
+     {t:"Hungary has a sea, and Türkiye doesn’t", why:"It’s the other way around: Türkiye has a sea and Hungary doesn’t. That isn’t what matters for the EU’s influence, either."},
+     {t:"Türkiye belongs to the euro area, and Hungary doesn’t", why:"Neither country uses the euro."},
+     {t:"Türkiye has never signed any agreement with European countries", why:"Türkiye signed an agreement in 1963 and has had a customs union with the EU since 1996."}]}
   ],
   terms:[
    {id:"eura-disproportional-win", term:"Disproportional win", def:"An election result in which a party’s share of the seats is much larger than its share of the votes. In Hungary in 2010, about 53% of the list vote brought 68% of the seats.", codex:"eura-repairing-democracy"},
@@ -1315,249 +1315,249 @@ ICA.addUnit({
   ],
   bank:[
    {id:"e4u29-q01", lesson:"e4u29-l1", level:1, q:"Which EU country’s Constitutional Court canceled a presidential election in December 2024?", options:[
-     {t:"Bulgaria", why:"Bulgaria held many elections in these years, but no presidential vote was canceled there."},
-     {t:"Romania", ok:true, why:"Yes. It canceled the election two days before the second round."},
-     {t:"Hungary", why:"Hungary’s president is chosen by parliament, not in a public vote."},
-     {t:"Estonia", why:"Estonia’s president is elected by members of parliament or a special assembly."}]},
+     {t:"Bulgaria", why:"Bulgaria held many elections in these years, but no court canceled a presidential vote there."},
+     {t:"Romania", ok:true, why:"Romania’s court canceled the election two days before the second round."},
+     {t:"Hungary", why:"Hungary’s parliament chooses the president, so there’s no public vote to cancel."},
+     {t:"Estonia", why:"In Estonia, members of parliament or a special assembly elect the president."}]},
    {id:"e4u29-q02", lesson:"e4u29-l1", level:1, q:"In 2010, Fidesz and its partner won about 53% of the party-list vote and 68% of the seats. Why was 68% so important?", options:[
-     {t:"It let them join the euro without a referendum", why:"Hungary has not joined the euro, and a seat share doesn’t decide that."},
-     {t:"It gave them the right to govern for 16 years", why:"No. They had to win three more elections."},
-     {t:"It was enough to change the constitution alone", ok:true, why:"Right. Two thirds of the seats were needed, and they had more."},
-     {t:"It meant that a majority of voters had stayed at home", why:"The share of seats says nothing about how many people voted."}]},
+     {t:"It let them join the euro without a referendum", why:"Hungary hasn’t joined the euro, and the share of seats doesn’t decide that."},
+     {t:"It gave them the right to govern for 16 years", why:"Fidesz still had to win three more elections to govern that long."},
+     {t:"It was enough to change the constitution alone", ok:true, why:"They needed two thirds of the seats to change the constitution, and 68% is a little more than that."},
+     {t:"It meant that a majority of voters had stayed at home", why:"The share of seats doesn’t tell you how many people voted."}]},
    {id:"e4u29-q03", lesson:"e4u29-l1", level:2, q:"Poland and Hungary both changed governments after a long period under one party. Why is legal repair slower in Poland?", options:[
-     {t:"Poland has already left the EU’s court system", why:"Poland is a member, and EU court rulings apply to it."},
-     {t:"Polish voters rejected any change in 2023", why:"The opposition won a majority in 2023 after promising changes."},
+     {t:"Poland has already left the EU’s court system", why:"Poland is still a member of the EU, and the rulings of the EU’s court apply to it."},
+     {t:"Polish voters rejected any change in 2023", why:"The opposition promised changes, and it won a majority in 2023."},
      {t:"Poland has no constitution, so every rule must be written again", why:"Poland has had a constitution since 1997."},
-     {t:"The new majority can’t override the president’s veto", ok:true, why:"Yes. It lacks the votes to override a veto or to change the constitution."}]},
+     {t:"The new majority can’t override the president’s veto", ok:true, why:"The new majority doesn’t have enough votes to override a veto or to change the constitution."}]},
    {id:"e4u29-q04", lesson:"e4u29-l1", level:2, q:"What did the Venice Commission say in January 2025 about canceling elections?", options:[
-     {t:"It is possible in exceptional cases, with clear reasons and open evidence", ok:true, why:"Right. Secret intelligence alone isn’t enough."},
+     {t:"It is possible in exceptional cases, with clear reasons and open evidence", ok:true, why:"The Commission also said that secret intelligence alone isn’t enough."},
      {t:"It is always wrong, because the count is the only thing that matters in a vote", why:"The Commission accepted that serious problems in a campaign can matter, too."},
-     {t:"It should be decided by the secret services", why:"It warned against relying on secret intelligence alone."},
-     {t:"It is the job of the EU’s Court of Justice", why:"The report is about constitutional courts at home."}]},
+     {t:"It should be decided by the secret services", why:"The Commission warned against relying only on secret intelligence."},
+     {t:"It is the job of the EU’s Court of Justice", why:"The report is about the constitutional courts of the countries themselves."}]},
    {id:"e4u29-q05", lesson:"e4u29-l1", level:2, q:"Which finding did Levitz and Pop-Eleches publish in 2010 about the new EU members?", options:[
-     {t:"Most of them had returned to one-party rule", why:"They found no such thing."},
-     {t:"Reforms had slowed after entry, but they had not been reversed", ok:true, why:"Yes. EU money, trade and travel still gave people reasons to keep them."},
+     {t:"Most of them had returned to one-party rule", why:"Levitz and Pop-Eleches didn’t find a return to one-party rule."},
+     {t:"Reforms had slowed after entry, but they had not been reversed", ok:true, why:"EU money, trade and travel still gave people reasons to keep the reforms."},
      {t:"Joining the EU had made no difference at all", why:"They found that membership still had an effect."},
-     {t:"Only the countries with the euro had kept their reforms", why:"The euro wasn’t their explanation."}]},
+     {t:"Only the countries with the euro had kept their reforms", why:"Levitz and Pop-Eleches didn’t explain their results with the euro."}]},
    {id:"e4u29-q06", lesson:"e4u29-l1", level:3, q:"A minister says, “The last government filled the court unlawfully. So we’ll remove all its judges today, without a law.” What is the main problem with this plan?", options:[
-     {t:"Judges can never lose their jobs in a democracy", why:"They can, through lawful procedures and for good reasons."},
-     {t:"Only the EU may appoint judges in member states", why:"Member states appoint their own judges, within EU rules on independence."},
-     {t:"A court can work well without any judges for several years", why:"It can’t, and this isn’t the minister’s problem."},
-     {t:"It breaks the same rule that it is meant to defend", ok:true, why:"Right. This is the restoration dilemma: the next government could do the same."}]},
+     {t:"Judges can never lose their jobs in a democracy", why:"Judges can lose their jobs, but only through lawful procedures and for good reasons."},
+     {t:"Only the EU may appoint judges in member states", why:"Member states appoint their own judges. They have to follow EU rules on independence when they do."},
+     {t:"A court can work well without any judges for several years", why:"A court needs judges to work. But that isn’t the main problem with the minister’s plan."},
+     {t:"It breaks the same rule that it is meant to defend", ok:true, why:"The minister wants to defend the law by ignoring it. This is the restoration dilemma: the next government could do the same."}]},
    {id:"e4u29-q07", lesson:"e4u29-l1", level:3, q:"Which evidence would best support the idea of a “swerve, not a turn”?", options:[
-     {t:"A party that weakened the courts later loses an election and leaves office", ok:true, why:"Yes. It shows that the change was not permanent, and that is what Buštíková and Guasti mean by a swerve."},
-     {t:"A party stays in power for twenty years and faces no real opponent in any election", why:"That would support the idea of a lasting turn."},
-     {t:"A country’s economy grows faster than its neighbor’s", why:"Growth alone says nothing about checks on power."},
-     {t:"A government promises that it respects judges", why:"A promise is weaker evidence than what happens."}]},
+     {t:"A party that weakened the courts later loses an election and leaves office", ok:true, why:"If the party can lose and leave, the change wasn’t permanent. Buštíková and Guasti call that kind of change a swerve."},
+     {t:"A party stays in power for twenty years and faces no real opponent in any election", why:"If a party stays that long without a real opponent, that supports the idea of a lasting turn."},
+     {t:"A country’s economy grows faster than its neighbor’s", why:"A growing economy doesn’t tell you whether courts and other checks on power are working."},
+     {t:"A government promises that it respects judges", why:"It’s easy to make a promise. What a government does is stronger evidence."}]},
    {id:"e4u29-q08", lesson:"e4u29-l2", level:1, q:"Where can you find the constitution of Bosnia and Herzegovina?", options:[
-     {t:"In a law passed by the EU in 2009", why:"The EU didn’t write it. In 2009 a court ruled on part of it."},
-     {t:"In the old constitution of Yugoslavia", why:"That state ended in the early 1990s."},
-     {t:"In Annex 4 of the Dayton agreement", ok:true, why:"Yes. It was part of the peace agreement of 1995."},
-     {t:"In a resolution of the UN General Assembly", why:"The Assembly didn’t write it."}]},
+     {t:"In a law passed by the EU in 2009", why:"The EU didn’t write the constitution. In 2009, a European court ruled on part of it."},
+     {t:"In the old constitution of Yugoslavia", why:"Yugoslavia ended in the early 1990s, and its constitution ended with it."},
+     {t:"In Annex 4 of the Dayton agreement", ok:true, why:"The constitution was part of the peace agreement of 1995."},
+     {t:"In a resolution of the UN General Assembly", why:"The UN General Assembly didn’t write this constitution."}]},
    {id:"e4u29-q09", lesson:"e4u29-l2", level:1, q:"What did the Prespa Agreement of 2018 settle?", options:[
-     {t:"The name of North Macedonia", ok:true, why:"Yes, between Greece and its northern neighbor."},
-     {t:"The border between Serbia and Kosovo", why:"That is still disputed."},
-     {t:"The number of entities in Bosnia and Herzegovina, and their powers", why:"The Dayton agreement did that in 1995."},
-     {t:"Croatia’s entry into the euro", why:"That was an EU decision, and it took effect in 2023."}]},
+     {t:"The name of North Macedonia", ok:true, why:"Greece and its northern neighbor agreed on the new name, North Macedonia."},
+     {t:"The border between Serbia and Kosovo", why:"Serbia and Kosovo still disagree about the border."},
+     {t:"The number of entities in Bosnia and Herzegovina, and their powers", why:"The Dayton agreement settled this in 1995."},
+     {t:"Croatia’s entry into the euro", why:"The EU decided this, and Croatia got the euro in 2023."}]},
    {id:"e4u29-q10", lesson:"e4u29-l2", level:2, q:"Which sentence about the International Court of Justice and Kosovo is accurate?", options:[
-     {t:"The Court ordered Serbia to recognize Kosovo", why:"An advisory opinion orders nothing, and the Court didn’t suggest this."},
-     {t:"The Court said that the declaration of 2008 did not violate international law", ok:true, why:"Right. It didn’t decide whether Kosovo is a state."},
-     {t:"The Court decided that Kosovo is a province of Serbia and must return to its rule", why:"It didn’t say this."},
-     {t:"The Court refused to answer the question", why:"It answered in July 2010."}]},
+     {t:"The Court ordered Serbia to recognize Kosovo", why:"The Court gave an advisory opinion, and an advisory opinion can’t order anything. The Court didn’t suggest this, either."},
+     {t:"The Court said that the declaration of 2008 did not violate international law", ok:true, why:"The Court looked only at the declaration. It didn’t decide whether Kosovo is a state."},
+     {t:"The Court decided that Kosovo is a province of Serbia and must return to its rule", why:"The Court didn’t say that Kosovo must return to Serbian rule."},
+     {t:"The Court refused to answer the question", why:"The Court did answer the question, in July 2010."}]},
    {id:"e4u29-q11", lesson:"e4u29-l2", level:2, q:"In 2009, a European court ruled in favor of Dervo Sejdić and Jakob Finci. What was unfair, according to the court?", options:[
-     {t:"They weren’t allowed to vote in local elections", why:"The case was about being elected to top offices."},
-     {t:"Their school taught only one of three languages", why:"Divided schools are a real problem, but not this case."},
-     {t:"They had lost their homes during the war", why:"The case was not about property."},
-     {t:"Only members of three groups could be elected president", ok:true, why:"Yes. As a Roma man and a Jewish man, they were shut out."}]},
+     {t:"They weren’t allowed to vote in local elections", why:"Voting wasn’t the problem. The case was about who could be elected to the top offices."},
+     {t:"Their school taught only one of three languages", why:"Divided schools are a real problem in the country, but this case was about something else."},
+     {t:"They had lost their homes during the war", why:"The case wasn’t about homes or property."},
+     {t:"Only members of three groups could be elected president", ok:true, why:"Sejdić is Roma and Finci is Jewish, so neither of them could run for these offices."}]},
    {id:"e4u29-q12", lesson:"e4u29-l2", level:2, q:"What does power-sharing in Bosnia and Herzegovina make easier, and what does it make harder?", options:[
-     {t:"Easier: quick reforms. Harder: protecting each group from the others", why:"It’s the other way around. Reforms are slow because groups can block them."},
-     {t:"Easier: joining NATO. Harder: holding elections", why:"Elections are held regularly, and NATO membership is disputed at home."},
-     {t:"Easier: protecting groups. Harder: changing anything", ok:true, why:"Right. No group can take over the state, but each can block decisions."},
-     {t:"Easier: having one government. Harder: having cantons", why:"The country has fourteen governments, ten of them in cantons."}]},
+     {t:"Easier: quick reforms. Harder: protecting each group from the others", why:"It’s the other way around. Each group can block decisions, so reforms are slow."},
+     {t:"Easier: joining NATO. Harder: holding elections", why:"Elections are held regularly, and people at home disagree about joining NATO."},
+     {t:"Easier: protecting groups. Harder: changing anything", ok:true, why:"No group can take over the state, but each one can block decisions."},
+     {t:"Easier: having one government. Harder: having cantons", why:"The country has fourteen governments, and ten of them are in cantons."}]},
    {id:"e4u29-q13", lesson:"e4u29-l2", level:3, q:"Bulgaria’s government and most Macedonians disagree about the Macedonian language. Which sentence reports the dispute fairly?", options:[
-     {t:"Bulgaria’s governments link it to Bulgarian; most Macedonians call it their own", ok:true, why:"Yes. It names both sides and gives each view without a verdict."},
+     {t:"Bulgaria’s governments link it to Bulgarian; most Macedonians call it their own", ok:true, why:"The sentence names both sides and says what each one thinks. It doesn’t decide who’s right."},
      {t:"Macedonian is a real language, so Bulgaria’s view needs no mention", why:"A fair report also says what the other side claims."},
-     {t:"Macedonian is a dialect, and scholars everywhere have agreed on this for many years", why:"This presents one side’s claim as a fact, and it isn’t true that all agree."},
-     {t:"Balkan nations always argue about language", why:"This judges whole peoples and explains nothing."}]},
+     {t:"Macedonian is a dialect, and scholars everywhere have agreed on this for many years", why:"The sentence presents one side’s claim as a fact. It also isn’t true that all scholars agree."},
+     {t:"Balkan nations always argue about language", why:"The sentence judges whole peoples, and it doesn’t explain what the dispute is about."}]},
    {id:"e4u29-q14", lesson:"e4u29-l2", level:3, q:"A country has held elections for twenty years, but its courts are weak and joining the EU looks far away. What would Florian Bieber’s article of 2018 lead you to expect?", options:[
-     {t:"That the elections will soon be abolished by law", why:"He writes about systems in which elections go on, but not on fair terms."},
-     {t:"That a government may find it easier to bend the rules", ok:true, why:"Yes. Weak institutions at home and a weaker EU are his two reasons. So look at courts, media and elections."},
+     {t:"That the elections will soon be abolished by law", why:"Bieber writes about systems that keep holding elections, but not on fair terms."},
+     {t:"That a government may find it easier to bend the rules", ok:true, why:"Bieber gives two reasons: weak institutions at home and an EU with less influence. So watch the courts, the media and the elections."},
      {t:"That democracy is safe, because the country has voted so often", why:"Voting often isn’t enough when the institutions are weak."},
-     {t:"That a new war can’t be avoided", why:"He doesn’t argue that."}]},
+     {t:"That a new war can’t be avoided", why:"Bieber doesn’t say that a war has to come."}]},
    {id:"e4u29-q15", lesson:"e4u29-l3", level:1, q:"What is a *hromada* in Ukraine today?", options:[
-     {t:"A regional court for election cases", why:"Courts are something else. The Supreme Court ordered the new vote in 2004."},
-     {t:"A local community with its own council and budget", ok:true, why:"Yes. There are about 1,470 of them since 2020."},
-     {t:"A protest camp that stays on the main square for weeks", why:"That is a newer meaning of *maidan*."},
-     {t:"A school built underground", why:"Such schools exist in Kharkiv, but the word means a community."}]},
+     {t:"A regional court for election cases", why:"A *hromada* isn’t a court. The Supreme Court dealt with the election case in 2004."},
+     {t:"A local community with its own council and budget", ok:true, why:"There have been about 1,470 *hromadas* in Ukraine since 2020."},
+     {t:"A protest camp that stays on the main square for weeks", why:"The word *maidan* has taken on this newer meaning."},
+     {t:"A school built underground", why:"Kharkiv does have schools underground, but that isn’t what the word means."}]},
    {id:"e4u29-q16", lesson:"e4u29-l3", level:1, q:"Which body ordered a new presidential vote during the Orange Revolution?", options:[
-     {t:"The Supreme Court of Ukraine", ok:true, why:"Yes, in December 2004, after reports of serious fraud."},
-     {t:"The European Court of Human Rights", why:"It ruled on Crimea in 2024, not on this election."},
-     {t:"The UN General Assembly", why:"The Assembly voted on Crimea in 2014."},
-     {t:"The outgoing president’s own party leaders", why:"The decision came from judges."}]},
+     {t:"The Supreme Court of Ukraine", ok:true, why:"The court ordered the new vote in December 2004, after reports of serious fraud."},
+     {t:"The European Court of Human Rights", why:"The European Court of Human Rights ruled on Crimea in 2024. It didn’t rule on this election."},
+     {t:"The UN General Assembly", why:"The UN General Assembly voted on Crimea in 2014."},
+     {t:"The outgoing president’s own party leaders", why:"Judges made this decision, not the leaders of the president’s party."}]},
    {id:"e4u29-q17", lesson:"e4u29-l3", level:2, q:"Which description of Crimea’s status is accurate?", options:[
-     {t:"It has been an independent state since 2014", why:"Neither Ukraine, Russia nor the UN says this."},
-     {t:"Its status was settled by the vote of March 2014, which the UN accepted", why:"The General Assembly said that the vote had no validity."},
-     {t:"It is occupied by Russia and recognized as part of Ukraine", ok:true, why:"Right, since 2014. Russia’s government claims it as its own."},
-     {t:"It is governed by the United Nations", why:"The UN doesn’t govern Crimea."}]},
+     {t:"It has been an independent state since 2014", why:"Ukraine, Russia and the UN all disagree with this description."},
+     {t:"Its status was settled by the vote of March 2014, which the UN accepted", why:"The UN didn’t accept the vote. The General Assembly said that it had no validity."},
+     {t:"It is occupied by Russia and recognized as part of Ukraine", ok:true, why:"Russia has occupied Crimea since 2014, and its government claims the region as its own."},
+     {t:"It is governed by the United Nations", why:"The UN voted about Crimea, but it doesn’t govern it."}]},
    {id:"e4u29-q18", lesson:"e4u29-l3", level:2, q:"Onuch and Hale write about a “civic” identity in Ukraine. Who fits it best?", options:[
-     {t:"Someone who has only Ukrainian ancestors", why:"That is an ethnic idea of the nation."},
-     {t:"Someone who has never spoken Russian at home, at work or with friends", why:"A civic identity doesn’t depend on a first language."},
-     {t:"Someone who was born in Kyiv", why:"One’s city isn’t the point."},
-     {t:"Someone who feels part of the country, whatever their language", ok:true, why:"Yes. Belonging to the country is what counts."}]},
+     {t:"Someone who has only Ukrainian ancestors", why:"If only ancestry matters, that’s an ethnic idea of the nation."},
+     {t:"Someone who has never spoken Russian at home, at work or with friends", why:"A civic identity doesn’t depend on someone’s first language."},
+     {t:"Someone who was born in Kyiv", why:"It doesn’t matter which city someone was born in."},
+     {t:"Someone who feels part of the country, whatever their language", ok:true, why:"In a civic identity, what matters is that people feel they belong to the country."}]},
    {id:"e4u29-q19", lesson:"e4u29-l3", level:2, q:"Why did people protest with cardboard signs in Ukraine in July 2025?", options:[
-     {t:"A law had taken away the independence of anti-corruption bodies", ok:true, why:"Right. Parliament restored it nine days later."},
-     {t:"The government had stopped an agreement with the EU at the last minute", why:"That was in November 2013."},
-     {t:"The village councils had been closed", why:"Communities had been joined years before."},
-     {t:"An election result had been changed", why:"That was in 2004."}]},
+     {t:"A law had taken away the independence of anti-corruption bodies", ok:true, why:"The bodies that fight corruption had lost their independence. After the protests, parliament gave it back nine days later."},
+     {t:"The government had stopped an agreement with the EU at the last minute", why:"The government stopped the agreement with the EU in November 2013."},
+     {t:"The village councils had been closed", why:"Communities had been joined together years before these protests."},
+     {t:"An election result had been changed", why:"The protests about a changed election result were in 2004."}]},
    {id:"e4u29-q20", lesson:"e4u29-l3", level:3, q:"Researchers compared communities that joined together early with others that joined later. Why was this better than only asking whether trust rose in the whole country?", options:[
-     {t:"It cost less than a survey", why:"They still needed survey answers, and cost isn’t the reason."},
-     {t:"It made sure that everyone gave the same answer in every community", why:"No study can do that."},
-     {t:"Other changes touched both groups, so the difference points to the reform", ok:true, why:"Yes. A comparison group helps to separate the reform from everything else."},
-     {t:"It showed that national politics doesn’t matter", why:"The study doesn’t show that."}]},
+     {t:"It cost less than a survey", why:"The researchers still needed survey answers, and the cost wasn’t the reason."},
+     {t:"It made sure that everyone gave the same answer in every community", why:"No study can make everyone give the same answer."},
+     {t:"Other changes touched both groups, so the difference points to the reform", ok:true, why:"If something else had changed people’s trust, it would have affected both groups. So a difference between the groups points to the reform."},
+     {t:"It showed that national politics doesn’t matter", why:"The study doesn’t show this. National politics can still matter."}]},
    {id:"e4u29-q21", lesson:"e4u29-l3", level:3, q:"Which sentence about February 2014 keeps facts and claims apart best?", options:[
-     {t:"The Ukrainian people finally removed a dictator", why:"“Dictator” and “the people” are judgments."},
-     {t:"An illegal coup took place in Kyiv, and everyone knows who was behind it", why:"This states a disputed claim as a fact."},
-     {t:"Nobody can know what happened in Kyiv", why:"Many facts are well documented."},
-     {t:"Parliament voted to remove the president; Russia’s government calls it a coup", ok:true, why:"Right. The vote is a fact, and the claim has a name beside it."}]},
+     {t:"The Ukrainian people finally removed a dictator", why:"The words “dictator” and “the people” are judgments, so this sentence mixes them with facts."},
+     {t:"An illegal coup took place in Kyiv, and everyone knows who was behind it", why:"People disagree about this claim, but the sentence states it as a fact."},
+     {t:"Nobody can know what happened in Kyiv", why:"Many facts about these days are well documented."},
+     {t:"Parliament voted to remove the president; Russia’s government calls it a coup", ok:true, why:"The vote is a fact. The word “coup” is a claim, and the sentence says who makes it."}]},
    {id:"e4u29-q22", lesson:"e4u29-l4", level:1, q:"Which statement about Transnistria is correct, as of December 2026?", options:[
-     {t:"It joined Russia after a vote in 2024", why:"It hasn’t joined Russia."},
-     {t:"No UN member recognizes it as a state", ok:true, why:"Right. In law it’s part of Moldova, but it runs itself."},
-     {t:"It is an EU candidate of its own", why:"Moldova is the candidate."},
-     {t:"Romania has governed it since the war of 1992, together with Ukraine", why:"Neither Romania nor Ukraine governs it."}]},
+     {t:"It joined Russia after a vote in 2024", why:"Transnistria hasn’t joined Russia."},
+     {t:"No UN member recognizes it as a state", ok:true, why:"Under the law it’s part of Moldova, but in practice it runs itself."},
+     {t:"It is an EU candidate of its own", why:"Moldova is the EU candidate."},
+     {t:"Romania has governed it since the war of 1992, together with Ukraine", why:"Romania and Ukraine don’t govern Transnistria."}]},
    {id:"e4u29-q23", lesson:"e4u29-l4", level:1, q:"What is Gagauzia?", options:[
-     {t:"An autonomous region in the south of Moldova", ok:true, why:"Yes, since a law of 1994."},
-     {t:"A protest courtyard in Minsk", why:"That was the Square of Changes."},
-     {t:"A military alliance between Russia and Belarus", why:"The two are linked by the Union State and a wider alliance."},
-     {t:"A wine region that was closed by Russia", why:"Russia stopped wine imports from Moldova, but it closed no region."}]},
+     {t:"An autonomous region in the south of Moldova", ok:true, why:"A law of 1994 gave the region its autonomy."},
+     {t:"A protest courtyard in Minsk", why:"The courtyard in Minsk was called the Square of Changes."},
+     {t:"A military alliance between Russia and Belarus", why:"Russia and Belarus are linked by the Union State and a wider alliance."},
+     {t:"A wine region that was closed by Russia", why:"Russia stopped importing wine from Moldova, but it didn’t close a region."}]},
    {id:"e4u29-q24", lesson:"e4u29-l4", level:2, q:"The OSCE report of November 2020 on Belarus was written by one independent expert. The government didn’t cooperate and denied abuses. How should you use the report?", options:[
-     {t:"Ignore it, because one side did not take part", why:"A government could then stop any report by staying silent."},
-     {t:"Treat it as a court judgment that ends every question about that year", why:"It’s an investigation, not a judgment by a court."},
+     {t:"Ignore it, because one side did not take part", why:"If we did that, a government could stop any report by staying silent."},
+     {t:"Treat it as a court judgment that ends every question about that year", why:"One expert investigated and wrote the report. A court didn’t make a judgment here."},
      {t:"Use only the parts that the government accepted", why:"The government didn’t take part in the report at all."},
-     {t:"Use its findings, name the author, and add that the government didn’t cooperate", ok:true, why:"Right. That tells readers what was found, by whom, and who disagrees."}]},
+     {t:"Use its findings, name the author, and add that the government didn’t cooperate", ok:true, why:"Your readers then know what was found, who found it and who disagrees."}]},
    {id:"e4u29-q25", lesson:"e4u29-l4", level:2, q:"Why did the votes of Moldovans abroad matter so much in the referendum of 2024?", options:[
-     {t:"Each vote from abroad was counted twice", why:"Every vote counts once."},
-     {t:"Only people abroad were allowed to vote", why:"Most votes came from inside the country."},
-     {t:"Inside the country, “no” was slightly ahead", ok:true, why:"Yes. “Yes” won by only about 10,000 votes in all."},
-     {t:"People at home had already voted on the same question in 2020", why:"The vote of 2020 was for president."}]},
+     {t:"Each vote from abroad was counted twice", why:"Every vote was counted once."},
+     {t:"Only people abroad were allowed to vote", why:"Most of the votes came from inside the country."},
+     {t:"Inside the country, “no” was slightly ahead", ok:true, why:"“Yes” won by only about 10,000 votes in all, so the votes from abroad made the difference."},
+     {t:"People at home had already voted on the same question in 2020", why:"In 2020, Moldovans voted for a president. The question about the EU came later."}]},
    {id:"e4u29-q26", lesson:"e4u29-l4", level:2, q:"In the 2019 census, more than half of the people in Belarus called Belarusian their native language, but about a quarter spoke it at home. What can explain this?", options:[
      {t:"The census asked only people in Minsk", why:"A census covers the whole country."},
-     {t:"“Native language” can express identity as well as daily use", ok:true, why:"Right. People may name the language that they feel is theirs."},
-     {t:"Belarusian and Russian are the same language with two names", why:"They’re related but different languages."},
+     {t:"“Native language” can express identity as well as daily use", ok:true, why:"Some people name the language that they feel is theirs, even if they speak another one every day."},
+     {t:"Belarusian and Russian are the same language with two names", why:"Belarusian and Russian are related, but they’re different languages."},
      {t:"People aren’t allowed to speak Belarusian at home", why:"There’s no such ban, although Russian dominates public life."}]},
    {id:"e4u29-q27", lesson:"e4u29-l4", level:3, q:"Belarus and Moldova were both Soviet republics that depended on Russian energy. Their politics are now very different. What does this comparison suggest?", options:[
-     {t:"Energy never influences politics", why:"The gas crisis of 2025 shows that it can."},
-     {t:"Small countries always become democracies, and larger ones almost never do", why:"Two cases can’t show a rule like that, and size isn’t the only difference."},
-     {t:"Soviet history explains everything", why:"If it did, the two should look the same."},
-     {t:"A shared past leaves room for different institutions and choices", ok:true, why:"Yes. Similar starting points can lead to different roads."}]},
+     {t:"Energy never influences politics", why:"The gas crisis of 2025 shows that energy can influence politics."},
+     {t:"Small countries always become democracies, and larger ones almost never do", why:"Two cases aren’t enough to show a rule like that. Belarus and Moldova also differ in more than size."},
+     {t:"Soviet history explains everything", why:"If Soviet history explained everything, the two countries would look the same today."},
+     {t:"A shared past leaves room for different institutions and choices", ok:true, why:"Belarus and Moldova started from a similar point, but their institutions and choices took them in different directions."}]},
    {id:"e4u29-q28", lesson:"e4u29-l4", level:3, q:"Which sentence about Belarus’s political prisoners is written most carefully?", options:[
-     {t:"Rights groups count hundreds of political prisoners; officials say there are none", ok:true, why:"Right. It says who counts and who disagrees."},
-     {t:"There are no political prisoners, as officials in Minsk have explained many times", why:"It repeats one side’s claim as a fact."},
-     {t:"Everybody in Belarus is a prisoner", why:"This is a slogan, not information."},
-     {t:"All political prisoners were freed in 2025", why:"Many were freed in 2025 and 2026, but not all."}]},
+     {t:"Rights groups count hundreds of political prisoners; officials say there are none", ok:true, why:"The sentence tells you who counts the prisoners and who disagrees."},
+     {t:"There are no political prisoners, as officials in Minsk have explained many times", why:"The sentence repeats what one side claims as if it were a fact."},
+     {t:"Everybody in Belarus is a prisoner", why:"A sentence like this is a slogan. It doesn’t give you any information."},
+     {t:"All political prisoners were freed in 2025", why:"Many were freed in 2025 and 2026, but not all of them."}]},
    {id:"e4u29-q29", lesson:"e4u29-l5", level:1, q:"What are Tatarstan, Sakha and Tuva?", options:[
-     {t:"Political parties in the State Duma", why:"They are places, not parties."},
-     {t:"Independent states since 1991", why:"They are part of the Russian Federation."},
-     {t:"Republics within the Russian Federation", ok:true, why:"Yes. Each may have a state language of its own beside Russian."},
-     {t:"Regions of Ukraine that were annexed by Russia’s government in 2022", why:"Those are other regions. These three are in Russia."}]},
+     {t:"Political parties in the State Duma", why:"Tatarstan, Sakha and Tuva are places, not parties."},
+     {t:"Independent states since 1991", why:"All three are part of the Russian Federation."},
+     {t:"Republics within the Russian Federation", ok:true, why:"Each republic may have a state language of its own beside Russian."},
+     {t:"Regions of Ukraine that were annexed by Russia’s government in 2022", why:"Russia’s government annexed other regions in 2022. These three are in Russia."}]},
    {id:"e4u29-q30", lesson:"e4u29-l5", level:1, q:"What did the change to Russia’s constitution in 2020 do about the president’s terms?", options:[
-     {t:"It allowed only one term", why:"The limit is two terms."},
-     {t:"It set the earlier terms of the president in office to zero", ok:true, why:"Right. So Vladimir Putin may stay until 2036."},
-     {t:"It ended elections for president", why:"Elections are still held."},
+     {t:"It allowed only one term", why:"The constitution allows two terms."},
+     {t:"It set the earlier terms of the president in office to zero", ok:true, why:"Vladimir Putin’s earlier terms no longer count, so he may stay until 2036."},
+     {t:"It ended elections for president", why:"Russia still holds presidential elections."},
      {t:"It gave the choice of president to the governors of all the regions", why:"Voters still elect the president, although real opponents can’t run."}]},
    {id:"e4u29-q31", lesson:"e4u29-l5", level:2, q:"In a list experiment, why does nobody have to reveal their view on the sensitive statement?", options:[
-     {t:"They give only the number of true statements, not which ones", ok:true, why:"Yes. The researcher learns about the group, not about one person."},
-     {t:"The interviewer promises to destroy all of the answers after one week", why:"The protection comes from the design, not from a promise."},
-     {t:"Only people without political views are asked", why:"People are chosen at random."},
-     {t:"The sensitive statement is written in another language", why:"All statements are in the same language."}]},
+     {t:"They give only the number of true statements, not which ones", ok:true, why:"The researcher sees only a number, so nobody knows what one person thinks. The averages still show something about the whole group."},
+     {t:"The interviewer promises to destroy all of the answers after one week", why:"The design of the experiment protects people. They don’t need a promise."},
+     {t:"Only people without political views are asked", why:"The people who take part are chosen at random."},
+     {t:"The sensitive statement is written in another language", why:"All the statements are in the same language."}]},
    {id:"e4u29-q32", lesson:"e4u29-l5", level:2, q:"What is the government’s argument for making lessons in languages such as Tatar voluntary, and what do critics answer?", options:[
-     {t:"Lessons cost too much; critics say that they are free", why:"Cost wasn’t the argument in the lesson."},
-     {t:"The languages have no alphabets; critics say that they do", why:"These languages have long written traditions, and nobody claimed otherwise here."},
-     {t:"Republics no longer exist; critics say that they do", why:"The republics exist."},
-     {t:"No child should be forced; critics say that hours and speakers are lost", ok:true, why:"Right. Russian stays compulsory, so the other language is the one that loses."}]},
+     {t:"Lessons cost too much; critics say that they are free", why:"In the lesson, the government didn’t talk about the cost."},
+     {t:"The languages have no alphabets; critics say that they do", why:"These languages have long written traditions, and nobody in the lesson said otherwise."},
+     {t:"Republics no longer exist; critics say that they do", why:"The republics still exist, and nobody in the lesson says that they don’t."},
+     {t:"No child should be forced; critics say that hours and speakers are lost", ok:true, why:"Russian stays compulsory, so critics worry that the other language is the one that loses."}]},
    {id:"e4u29-q33", lesson:"e4u29-l5", level:2, q:"Which statement about Russia’s “foreign agent” laws is accurate?", options:[
-     {t:"They have applied only to spies who were convicted in court", why:"No conviction is needed, and the list includes musicians and scientists."},
-     {t:"They began with organizations and later reached single people", ok:true, why:"Yes, from 2012 on, step by step."},
-     {t:"They were approved by the European Court of Human Rights", why:"The Court ruled against them in 2024."},
+     {t:"They have applied only to spies who were convicted in court", why:"Nobody has to be convicted first. The list includes musicians and scientists."},
+     {t:"They began with organizations and later reached single people", ok:true, why:"The first law came in 2012, and later laws covered more and more people."},
+     {t:"They were approved by the European Court of Human Rights", why:"The European Court of Human Rights ruled against these laws in 2024."},
      {t:"They were written in 1938 and copied by the United States", why:"The US law is from 1938. Russia’s first one is from 2012."}]},
    {id:"e4u29-q34", lesson:"e4u29-l5", level:3, q:"Guriev and Treisman describe “informational autocrats”. Which step fits their idea best?", options:[
-     {t:"Mass executions are shown on public squares", why:"That is rule by terror, which they contrast with the newer style."},
-     {t:"The leader gives up control of the television channels", why:"Control of information is the center of the idea."},
-     {t:"A government buys the main TV channel and shows how well the leader works", ok:true, why:"Right. People should believe that the leader is competent."},
-     {t:"All elections are canceled, and the leader says openly that he rules by force", why:"Such leaders usually keep elections and hide force."}]},
+     {t:"Mass executions are shown on public squares", why:"Guriev and Treisman call that rule by terror, and they contrast it with the newer style."},
+     {t:"The leader gives up control of the television channels", why:"Informational autocrats want to control information, so they wouldn’t give up the television channels."},
+     {t:"A government buys the main TV channel and shows how well the leader works", ok:true, why:"An informational autocrat wants people to believe that the leader is competent, and television is a good way to do that."},
+     {t:"All elections are canceled, and the leader says openly that he rules by force", why:"Informational autocrats usually keep elections and hide the force that they use."}]},
    {id:"e4u29-q35", lesson:"e4u29-l5", level:3, q:"Why did Frye and his colleagues warn in 2023 about their own method?", options:[
-     {t:"A longer list can lower the answers by itself, even without fear", ok:true, why:"Yes. So a gap isn’t automatically proof that people are hiding something."},
-     {t:"Their first study had asked only members of the government", why:"It used samples of the population."},
-     {t:"List experiments are illegal in most countries of the world", why:"They are a normal research tool."},
-     {t:"They had found that nobody in Russia ever tells the truth in surveys", why:"They found nothing like that. In 2015, most answers looked honest."}]},
+     {t:"A longer list can lower the answers by itself, even without fear", ok:true, why:"The longer list alone may cause a gap. So when researchers find one, they can’t be sure that people are hiding something."},
+     {t:"Their first study had asked only members of the government", why:"The first study used samples of the population."},
+     {t:"List experiments are illegal in most countries of the world", why:"List experiments are a normal research tool."},
+     {t:"They had found that nobody in Russia ever tells the truth in surveys", why:"They didn’t find that. In 2015, most answers looked honest."}]},
    {id:"e4u29-q36", lesson:"e4u29-l6", level:1, q:"What does the Diyanet do?", options:[
-     {t:"It runs the national elections", why:"An election board does this."},
-     {t:"It represents the Alevis in parliament", why:"Many Alevis complain that it serves only Sunni Islam."},
-     {t:"It chooses trustees for cities whose mayors have been removed from office", why:"The interior ministry does this."},
-     {t:"It pays imams and looks after mosques for the state", ok:true, why:"Yes. It serves Sunni Islam."}]},
+     {t:"It runs the national elections", why:"An election board runs the elections."},
+     {t:"It represents the Alevis in parliament", why:"The Diyanet doesn’t speak for the Alevis. Many of them complain that it serves only Sunni Islam."},
+     {t:"It chooses trustees for cities whose mayors have been removed from office", why:"The interior ministry chooses these trustees."},
+     {t:"It pays imams and looks after mosques for the state", ok:true, why:"The Diyanet is a state office, and it serves Sunni Islam."}]},
    {id:"e4u29-q37", lesson:"e4u29-l6", level:1, q:"What changed in Türkiye after the referendum of April 2017?", options:[
-     {t:"Parliament was closed for good", why:"Parliament still exists, with less control over the government."},
-     {t:"The office of prime minister ended, and the president leads the government", ok:true, why:"Right. The new system took full effect in 2018."},
-     {t:"The country became a kingdom again", why:"It’s still a republic."},
-     {t:"Voters lost the right to elect a president, who is now chosen by a group of judges", why:"They elect the president directly."}]},
+     {t:"Parliament was closed for good", why:"Parliament still exists, but it has less control over the government."},
+     {t:"The office of prime minister ended, and the president leads the government", ok:true, why:"The new system took full effect in 2018."},
+     {t:"The country became a kingdom again", why:"Türkiye is still a republic."},
+     {t:"Voters lost the right to elect a president, who is now chosen by a group of judges", why:"Voters still elect the president directly."}]},
    {id:"e4u29-q38", lesson:"e4u29-l6", level:2, q:"Why did the AK Party’s end to headscarf bans please some citizens and worry others?", options:[
-     {t:"Some saw equal access; others feared pressure on secular life", ok:true, why:"Yes. Both were talking about freedom, but each thought of a different danger."},
-     {t:"Some wanted higher taxes; others wanted lower ones", why:"The argument wasn’t about taxes."},
-     {t:"Some wanted to join the EU; others wanted to leave NATO and start a new alliance", why:"Foreign policy is another debate."},
-     {t:"Some had never heard of the bans", why:"The bans were widely known and debated for decades."}]},
+     {t:"Some saw equal access; others feared pressure on secular life", ok:true, why:"Both groups were talking about freedom, but each of them feared something different."},
+     {t:"Some wanted higher taxes; others wanted lower ones", why:"The debate about headscarves had nothing to do with taxes."},
+     {t:"Some wanted to join the EU; others wanted to leave NATO and start a new alliance", why:"People do argue about foreign policy, but that’s another debate."},
+     {t:"Some had never heard of the bans", why:"Almost everybody knew about the bans, and people debated them for decades."}]},
    {id:"e4u29-q39", lesson:"e4u29-l6", level:2, q:"Which sentence about the Kurdish question is fair and accurate?", options:[
-     {t:"It’s only a problem of terrorism", why:"It’s also about language, equality and local power."},
-     {t:"It ended on the day when the PKK announced that it would dissolve, in May 2025", why:"The weapons are one part. Rights and justice are still debated."},
-     {t:"It’s about language, equality and local power, and it included a long war", ok:true, why:"Right. It keeps the people and the armed group apart."},
-     {t:"It’s about a religion that the state has banned", why:"Most Kurds are Muslims, like most citizens."}]},
+     {t:"It’s only a problem of terrorism", why:"There was a long war, but the question is also about language, equality and local power."},
+     {t:"It ended on the day when the PKK announced that it would dissolve, in May 2025", why:"The end of the PKK would settle only the question of weapons. People are still debating rights and justice."},
+     {t:"It’s about language, equality and local power, and it included a long war", ok:true, why:"The sentence doesn’t treat all Kurds as if they were part of the armed group."},
+     {t:"It’s about a religion that the state has banned", why:"Most Kurds are Muslims, like most citizens of Türkiye."}]},
    {id:"e4u29-q40", lesson:"e4u29-l6", level:2, q:"In 2022, the government opened an office for *cemevis* in the Ministry of Culture. Why did several Alevi groups protest against it?", options:[
-     {t:"They wanted to be recognized as a faith, not as culture", ok:true, why:"Yes. For them, the ministry’s name was part of the problem."},
-     {t:"They wanted the Ministry of Defense to be responsible", why:"Nobody asked for this."},
-     {t:"They had asked the state to close all *cemevis*", why:"They want them to be recognized."},
-     {t:"They said that Alevis no longer exist as a group in modern Türkiye", why:"They speak for a living community."}]},
+     {t:"They wanted to be recognized as a faith, not as culture", ok:true, why:"An office in the Ministry of Culture treats their faith as culture, so even the ministry’s name was part of the problem."},
+     {t:"They wanted the Ministry of Defense to be responsible", why:"Nobody asked for the Ministry of Defense."},
+     {t:"They had asked the state to close all *cemevis*", why:"The Alevi groups want the state to recognize *cemevis*, not close them."},
+     {t:"They said that Alevis no longer exist as a group in modern Türkiye", why:"The Alevi groups speak for a community that’s very much alive."}]},
    {id:"e4u29-q41", lesson:"e4u29-l6", level:3, q:"Esen and Gümüşçü called Türkiye a case of competitive authoritarianism in 2016. In 2024, the opposition won the local elections. Does this prove them wrong?", options:[
-     {t:"Yes: in such a regime, the opposition can never win anything", why:"The word “competitive” means that it can win."},
-     {t:"No: the opposition didn’t really win", why:"It did. The CHP came first across the country."},
-     {t:"Yes: political science articles are valid for only five years", why:"Age alone doesn’t make an argument wrong."},
-     {t:"No: the idea is that elections are real but the field is unfair", ok:true, why:"Right. An upset is possible in such a system. What follows afterward is also evidence."}]},
+     {t:"Yes: in such a regime, the opposition can never win anything", why:"The word “competitive” means that the opposition can win."},
+     {t:"No: the opposition didn’t really win", why:"The opposition did win. The CHP came first across the country."},
+     {t:"Yes: political science articles are valid for only five years", why:"An argument isn’t wrong just because it’s a few years old."},
+     {t:"No: the idea is that elections are real but the field is unfair", ok:true, why:"The opposition can win a real election even when the conditions are unfair. What happens after such a win is also evidence."}]},
    {id:"e4u29-q42", lesson:"e4u29-l6", level:3, q:"A reporter writes, “The mayor was convicted, so the case was fair.” What is wrong with the reasoning?", options:[
-     {t:"Nothing: courts are fair by definition", why:"Whether courts are independent is exactly the question."},
-     {t:"A conviction shows the result, not whether the court was independent", ok:true, why:"Yes. One needs to look at the evidence, the process and the judges."},
-     {t:"Mayors can’t be convicted in Türkiye", why:"They can. The question is how the court worked."},
-     {t:"Only a referendum of all citizens could ever decide whether a case was fair", why:"Fairness is judged by legal standards, not by a vote."}]},
+     {t:"Nothing: courts are fair by definition", why:"We can’t take this for granted. People disagree about whether the courts are independent."},
+     {t:"A conviction shows the result, not whether the court was independent", ok:true, why:"To judge whether the court was independent, you’d have to look at the evidence, the process and the judges."},
+     {t:"Mayors can’t be convicted in Türkiye", why:"Mayors can be convicted in Türkiye. The question is whether the court worked fairly."},
+     {t:"Only a referendum of all citizens could ever decide whether a case was fair", why:"Legal standards tell us whether a case was fair. A vote can’t decide that."}]},
    {id:"e4u29-q43", lesson:"e4u29-l7", level:1, q:"What does the Montreux Convention of 1936 regulate?", options:[
-     {t:"Who may pass the Turkish Straits, and under which conditions", ok:true, why:"Yes, with different rules for merchant ships and warships."},
-     {t:"The border between Greece and Türkiye on land and in the Aegean Sea", why:"Other treaties concern that, and parts are disputed."},
-     {t:"The return of Syrian refugees to their homes", why:"The treaty is much older, and it’s about ships."},
-     {t:"Türkiye’s membership in NATO", why:"NATO was founded in 1949."}]},
+     {t:"Who may pass the Turkish Straits, and under which conditions", ok:true, why:"The treaty has different rules for merchant ships and warships."},
+     {t:"The border between Greece and Türkiye on land and in the Aegean Sea", why:"Other treaties deal with this border, and parts of it are disputed."},
+     {t:"The return of Syrian refugees to their homes", why:"The treaty is from 1936, so it’s much older than this problem, and it’s about ships."},
+     {t:"Türkiye’s membership in NATO", why:"NATO didn’t exist in 1936. It was founded in 1949."}]},
    {id:"e4u29-q44", lesson:"e4u29-l7", level:1, q:"Which event of 2019 led to Türkiye’s removal from the F-35 program?", options:[
-     {t:"It closed the Straits to Russian and Ukrainian warships", why:"That was in 2022."},
-     {t:"It stopped the membership talks with the EU", why:"The EU said that these talks were at a standstill, and planes weren’t the reason."},
-     {t:"It received S-400 missiles from Russia", ok:true, why:"Right. The US said that they were a risk for the plane’s secrets."},
-     {t:"It accepted Sweden into NATO", why:"That was in January 2024."}]},
+     {t:"It closed the Straits to Russian and Ukrainian warships", why:"Türkiye closed the Straits to these warships in 2022."},
+     {t:"It stopped the membership talks with the EU", why:"The EU did say that the talks were at a standstill, but that had nothing to do with the planes."},
+     {t:"It received S-400 missiles from Russia", ok:true, why:"The US said that the Russian missiles could put the plane’s secrets at risk."},
+     {t:"It accepted Sweden into NATO", why:"Türkiye accepted Sweden into NATO in January 2024."}]},
    {id:"e4u29-q45", lesson:"e4u29-l7", level:2, q:"A war begins between two Black Sea states. Türkiye isn’t in it. A warship of one of them is in the Atlantic, and its base is in the Black Sea. May it pass?", options:[
-     {t:"No, because all warships are stopped in any war", why:"Article 19 makes an exception."},
-     {t:"Yes, because it’s returning to its base", ok:true, why:"Right. This is the exception in Article 19."},
-     {t:"Only if NATO’s members all agree in a vote", why:"NATO has no role in the treaty."},
-     {t:"Yes, but only if it carries grain", why:"Cargo isn’t the point for a warship."}]},
+     {t:"No, because all warships are stopped in any war", why:"Article 19 has an exception, so not every warship is stopped."},
+     {t:"Yes, because it’s returning to its base", ok:true, why:"Article 19 allows a warship to pass if it’s returning to its base."},
+     {t:"Only if NATO’s members all agree in a vote", why:"NATO doesn’t decide anything under this treaty."},
+     {t:"Yes, but only if it carries grain", why:"The ship is a warship, so its cargo doesn’t matter."}]},
    {id:"e4u29-q46", lesson:"e4u29-l7", level:2, q:"In April 2004, Cypriots voted on a UN plan to reunite the island. What happened?", options:[
-     {t:"Both sides said no, so Cyprus couldn’t join the EU", why:"The north said yes, and Cyprus joined a week later."},
-     {t:"Both sides said yes, but Greece and Türkiye stopped the plan", why:"The south rejected it."},
+     {t:"Both sides said no, so Cyprus couldn’t join the EU", why:"The north said yes, and Cyprus joined the EU a week later."},
+     {t:"Both sides said yes, but Greece and Türkiye stopped the plan", why:"The plan failed because the south rejected it."},
      {t:"The south said yes and the north said no", why:"It was the other way around."},
-     {t:"The north said yes, and the south said no", ok:true, why:"Yes: 65% for in the north, and 76% against in the south."}]},
+     {t:"The north said yes, and the south said no", ok:true, why:"In the north, 65% voted for the plan. In the south, 76% voted against it."}]},
    {id:"e4u29-q47", lesson:"e4u29-l7", level:2, q:"What does the customs union of 1996 explain best?", options:[
-     {t:"Why Turkish-made cars and machines are common in EU shops", ok:true, why:"Right. Industrial goods pass without customs duties."},
-     {t:"Why Turkish citizens can move to any EU country without a visa or a job", why:"The customs union is about goods, not people."},
-     {t:"Why Türkiye uses the euro", why:"It uses the lira."},
-     {t:"Why Türkiye votes in the EU’s Council", why:"Only members vote there."}]},
+     {t:"Why Turkish-made cars and machines are common in EU shops", ok:true, why:"In the customs union, industrial goods cross the border without customs duties."},
+     {t:"Why Turkish citizens can move to any EU country without a visa or a job", why:"The customs union is about goods. It doesn’t give people the right to move."},
+     {t:"Why Türkiye uses the euro", why:"Türkiye uses the lira."},
+     {t:"Why Türkiye votes in the EU’s Council", why:"Only EU members can vote in the Council."}]},
    {id:"e4u29-q48", lesson:"e4u29-l7", level:3, q:"A state works with two rival powers. It buys energy from one and gets security from the other. Which question would Kutlay and Öniş ask first?", options:[
-     {t:"Which of the two powers has the longer history?", why:"History isn’t the center of their argument."},
-     {t:"How many ships does the state own?", why:"This wouldn’t tell us about dependence."},
-     {t:"Has freedom from one partner become dependence on the other?", ok:true, why:"Yes. They ask whether autonomy hides a new dependence."},
-     {t:"Why doesn’t the state end all trade with both powers at once?", why:"They don’t suggest that."}]},
+     {t:"Which of the two powers has the longer history?", why:"Kutlay and Öniş aren’t mainly interested in history."},
+     {t:"How many ships does the state own?", why:"The number of ships doesn’t tell you how much the state depends on others."},
+     {t:"Has freedom from one partner become dependence on the other?", ok:true, why:"A state may think that it has become more independent, when it only depends on somebody new."},
+     {t:"Why doesn’t the state end all trade with both powers at once?", why:"Kutlay and Öniş don’t suggest ending all trade."}]},
    {id:"e4u29-q49", lesson:"e4u29-l7", level:3, q:"In February 2022, Türkiye asked all states, even those not at war, to send no warships through the Straits. Why did lawyers discuss this?", options:[
      {t:"The treaty has no rules at all for wartime", why:"Articles 19 to 21 are about wartime."},
-     {t:"Article 19 stops only the states at war, so the wider request goes further", ok:true, why:"Right. Officials said that it helped to keep the sea calm."},
-     {t:"Türkiye had left the treaty a week earlier", why:"It has never left it."},
-     {t:"Only the United States may close the Straits, because it wrote the treaty", why:"The US isn’t a party to the treaty."}]}
+     {t:"Article 19 stops only the states at war, so the wider request goes further", ok:true, why:"Türkiye also asked states that weren’t in the war, and Article 19 doesn’t cover them. Officials said that the request helped to keep the sea calm."},
+     {t:"Türkiye had left the treaty a week earlier", why:"Türkiye has never left the treaty."},
+     {t:"Only the United States may close the Straits, because it wrote the treaty", why:"The United States isn’t a party to the treaty, so it can’t close the Straits."}]}
   ]
 });

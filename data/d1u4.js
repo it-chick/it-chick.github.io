@@ -130,51 +130,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l1-x1", after:0, type:"order", q:"Put the color event in order, from start to finish.", items:[
-      {t:"A light source gives off light of many wavelengths", why:"Without light there is no color."},
-      {t:"An object absorbs some wavelengths and sends others back", why:"The object changes the light."},
-      {t:"Cone cells in the eye respond to the light", why:"The eye collects the light that reaches it."},
-      {t:"The brain compares the signals and you see a color", why:"The experience of color is made in the brain."}
+      {t:"A light source gives off light of many wavelengths", why:"Everything starts with a light source, because there’s no color without light."},
+      {t:"An object absorbs some wavelengths and sends others back", why:"When the light hits an object, the object changes it by absorbing some of the wavelengths."},
+      {t:"Cone cells in the eye respond to the light", why:"The light that the object sends back reaches your eye, and the cone cells respond to it."},
+      {t:"The brain compares the signals and you see a color", why:"Your brain compares the signals from the eye. Only then do you see a color."}
     ]},
     {id:"d1u4-l1-x2", after:2, type:"mcq", q:"A ripe lemon looks yellow in daylight. What is its surface doing?", options:[
-      {t:"Sending back mostly yellow wavelengths", ok:true, why:"An object’s color comes from the light it sends back."},
-      {t:"Producing its own yellow light", why:"A lemon doesn’t glow; it changes the light that falls on it."},
-      {t:"Absorbing all the yellow light", why:"Absorbed light doesn’t reach your eye, so it can’t make the lemon look yellow."},
-      {t:"Changing the color of the sunlight into pure yellow", why:"Sunlight stays a mix; the lemon sends back only part of it."}
+      {t:"Sending back mostly yellow wavelengths", ok:true, why:"You see an object in the color of the light it sends back, and the lemon sends back mostly yellow."},
+      {t:"Producing its own yellow light", why:"A lemon doesn’t give off light. It changes the light that falls on it."},
+      {t:"Absorbing all the yellow light", why:"If the lemon absorbed the yellow light, that light wouldn’t reach your eye, and the lemon couldn’t look yellow."},
+      {t:"Changing the color of the sunlight into pure yellow", why:"The sunlight itself is still a mix of wavelengths. The lemon only sends back part of it."}
     ]},
     {id:"d1u4-l1-x3", after:2, type:"mcq", q:"Why can a phone screen show thousands of colors with only red, green and blue lights?", options:[
-      {t:"Because three cone types respond to mixes of three lights", ok:true, why:"This is trichromacy: three receptors, so three lights are enough for most colors."},
-      {t:"Because red, green and blue are the only colors in sunlight", why:"Sunlight contains all visible wavelengths."},
-      {t:"Because the screen secretly has hundreds of colored lights", why:"Each pixel usually has just three: red, green and blue."},
-      {t:"Because the brain cannot see yellow or orange", why:"We see them; a screen makes them by mixing red and green light."}
+      {t:"Because three cone types respond to mixes of three lights", ok:true, why:"Your eyes have three types of cones, so three lights are enough to make most colors. This is called trichromacy."},
+      {t:"Because red, green and blue are the only colors in sunlight", why:"Sunlight contains all the visible wavelengths, not only red, green and blue."},
+      {t:"Because the screen secretly has hundreds of colored lights", why:"A pixel usually has only three lights: red, green and blue."},
+      {t:"Because the brain cannot see yellow or orange", why:"We can see yellow and orange. A screen makes them by mixing red and green light."}
     ]},
     {id:"d1u4-l1-x4", after:4, type:"mcq", q:"You stare at a bright yellow square for 30 seconds, then look at a white wall. Which color is the afterimage most likely to be?", options:[
-      {t:"Pale blue", ok:true, why:"Opponent channels pair blue with yellow, so the tired yellow signal lets blue win for a moment."},
-      {t:"Pale yellow", why:"An afterimage shows the opposite color, not the same one."},
-      {t:"Pale green", why:"Green pairs with red in the opponent channels, not with yellow."},
-      {t:"There is never an afterimage after yellow", why:"Any strong color can leave an afterimage."}
+      {t:"Pale blue", ok:true, why:"Your eyes pair blue with yellow in the opponent channels. After 30 seconds the yellow signal is tired, so blue wins for a moment."},
+      {t:"Pale yellow", why:"An afterimage shows the opposite color, so you wouldn’t see yellow again."},
+      {t:"Pale green", why:"In the opponent channels, green is paired with red. Yellow has a different partner."},
+      {t:"There is never an afterimage after yellow", why:"Any strong color can leave an afterimage, and yellow is no exception."}
     ]},
     {id:"d1u4-l1-x5", after:5, type:"mcq", q:"The small squares A and B have exactly the same color code. Which looks lighter to most people?", fig:'<svg viewBox="0 0 340 150"><rect x="6" y="6" width="158" height="120" fill="#ffffff" stroke="#999999" stroke-width="1"/><rect x="176" y="6" width="158" height="120" fill="#1a1a1a"/><rect x="61" y="42" width="48" height="48" fill="#7a7a7a"/><rect x="231" y="42" width="48" height="48" fill="#7a7a7a"/><text x="85" y="144" text-anchor="middle" font-weight="bold">A</text><text x="255" y="144" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Square A: a mid-gray square on a white background. Square B: the same mid-gray square on a near-black background.", cap:"Both small squares are #7A7A7A.", options:[
-      {t:"A", why:"A light surround makes a gray look darker, so A tends to look darker."},
-      {t:"B", ok:true, why:"A dark surround makes the gray look lighter. This is simultaneous contrast."},
-      {t:"They look exactly the same", why:"They have the same code, but most people see B as lighter because of its surround."}
+      {t:"A", why:"A light surround makes a gray look darker, so A looks darker to most people."},
+      {t:"B", ok:true, why:"The dark surround makes the gray in B look lighter. This effect is called simultaneous contrast."},
+      {t:"They look exactly the same", why:"The two squares do have the same code, but most people see B as lighter because of the dark color around it."}
     ]},
     {id:"d1u4-l1-x8", after:5, type:"mcq", q:"Squares A and B have the same color code. Which one looks bluer and cooler to most people?", fig:'<svg viewBox="0 0 340 130"><rect x="6" y="6" width="158" height="100" fill="#f28a1b"/><rect x="176" y="6" width="158" height="100" fill="#2b6fe0"/><rect x="61" y="32" width="48" height="48" fill="#a89c8c"/><rect x="231" y="32" width="48" height="48" fill="#a89c8c"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a grayish-beige square on orange. B: the same square on blue.", options:[
-      {t:"A", ok:true, why:"The orange surround pushes the beige toward its opposite, blue."},
-      {t:"B", why:"On blue, the beige is pushed toward orange, so it looks warmer."},
-      {t:"They look the same", why:"The code is the same, but the surrounds change how the squares look."}
+      {t:"A", ok:true, why:"The orange around A pushes the beige toward blue, which is the opposite of orange."},
+      {t:"B", why:"The blue around B pushes the beige toward orange, so B looks warmer."},
+      {t:"They look the same", why:"The two squares do have the same code, but the colors around them change how they look."}
     ]},
     {id:"d1u4-l1-x6", after:9, type:"sort", q:"Which effect explains each situation?", buckets:["Simultaneous contrast","Color constancy"], items:[
-      {t:"A beige button looks bluish on an orange web page", b:0, why:"The orange surround pushes the beige toward its opposite."},
-      {t:"A white shirt still looks white to you under a yellow lamp", b:1, why:"The brain removes much of the lamp’s color."},
-      {t:"Gray text looks lighter on a black slide than on a white one", b:0, why:"The surround changes how light it looks."},
-      {t:"Your friend’s face looks normal at sunset and at noon", b:1, why:"The brain adjusts for the changing light."},
-      {t:"The same green looks brighter beside dark navy than beside pale mint", b:0, why:"Its neighbors change how it looks."}
+      {t:"A beige button looks bluish on an orange web page", b:0, why:"The orange page pushes the beige toward blue, the opposite of orange."},
+      {t:"A white shirt still looks white to you under a yellow lamp", b:1, why:"Your brain removes much of the lamp’s yellow color, so you still see a white shirt."},
+      {t:"Gray text looks lighter on a black slide than on a white one", b:0, why:"The gray is the same on both slides. The color around it changes how light it looks."},
+      {t:"Your friend’s face looks normal at sunset and at noon", b:1, why:"The light at sunset is very different from the light at noon, but your brain adjusts for that."},
+      {t:"The same green looks brighter beside dark navy than beside pale mint", b:0, why:"The green doesn’t change. The colors next to it change how bright it looks."}
     ]},
     {id:"d1u4-l1-x7", after:11, type:"mcq", q:"Amara chose a soft blue for a café menu by looking at a small swatch on her white laptop screen. The printed menus will hang on a dark wooden wall under warm lamps. What should she do before printing them all?", options:[
-      {t:"Print one test menu and look at it on that wall, under those lamps", ok:true, why:"Light and neighboring colors both change how the blue looks."},
-      {t:"Nothing, because a color code always looks the same everywhere", why:"Both simultaneous contrast and the lamps can change the look."},
-      {t:"Turn her laptop screen brighter and check the same small swatch again", why:"A brighter screen doesn’t show the wall or the lamps."},
-      {t:"Choose the color again from a bigger swatch on the same screen", why:"A bigger swatch helps a little, but it still isn’t the real setting."}
+      {t:"Print one test menu and look at it on that wall, under those lamps", ok:true, why:"The warm lamps and the dark wall both change how the blue looks, so Amara should test it there."},
+      {t:"Nothing, because a color code always looks the same everywhere", why:"The code stays the same, but the color can look different because of the lamps and the dark wall around it."},
+      {t:"Turn her laptop screen brighter and check the same small swatch again", why:"A brighter screen still doesn’t show Amara the dark wall or the warm lamps."},
+      {t:"Choose the color again from a bigger swatch on the same screen", why:"A bigger swatch helps a little, but Amara still can’t see the blue on the wall and under the lamps."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -300,44 +300,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l2-x1", after:0, type:"match", q:"Match each request to the dimension it changes.", pairs:[
-      ["“Make it more orange than red.”","Hue","Moving between color families changes hue."],
-      ["“Make it darker so the text is easier to read.”","Value","Light and dark is value."],
-      ["“Make it less loud and more grayish.”","Saturation","Vivid versus grayish is saturation."]
+      ["“Make it more orange than red.”","Hue","When you move from one color family toward another, you change the hue."],
+      ["“Make it darker so the text is easier to read.”","Value","Value tells you how light or dark a color is."],
+      ["“Make it less loud and more grayish.”","Saturation","Saturation tells you how vivid or grayish a color is."]
     ]},
     {id:"d1u4-l2-x2", after:4, type:"mcq", q:"Which text color is easiest to read on white?", fig:'<svg viewBox="0 0 340 120"><rect x="4" y="4" width="332" height="112" fill="#ffffff" stroke="#999999" stroke-width="1"/><text x="20" y="36" font-weight="bold" style="fill:#e6d200">A  Open today</text><text x="20" y="68" font-weight="bold" style="fill:#33cc33">B  Open today</text><text x="20" y="100" font-weight="bold" style="fill:#1f3a93">C  Open today</text></svg>', alt:"Three lines on white: A in bright yellow, B in bright green, C in dark blue.", options:[
-      {t:"A", why:"Yellow is naturally very light, so it has little value contrast with white."},
-      {t:"B", why:"Bright green is also light; the contrast with white is weak."},
-      {t:"C", ok:true, why:"Dark blue is far darker than white: strong value contrast."}
+      {t:"A", why:"Yellow is naturally very light, so there’s little value contrast between yellow and white."},
+      {t:"B", why:"Bright green is light too, so its contrast with white is weak."},
+      {t:"C", ok:true, why:"Dark blue is far darker than white, so the value contrast is strong."}
     ]},
     {id:"d1u4-l2-x3", after:4, type:"mcq", q:"Two colors have very different hues but almost the same value. What is likely if one is used for text on the other?", options:[
-      {t:"The text will be hard to read", ok:true, why:"Readability depends mostly on value contrast, not hue."},
-      {t:"The text will be very easy to read, because different hues always contrast", why:"Different hues with the same value can blur together."},
-      {t:"Nothing changes, because value doesn’t matter for text", why:"Value is the main thing that makes text readable."},
-      {t:"It depends only on the font", why:"The font matters too, but low value contrast makes any font harder to read."}
+      {t:"The text will be hard to read", ok:true, why:"The hue doesn’t help much here. Readability depends mostly on value contrast, and these colors have almost none."},
+      {t:"The text will be very easy to read, because different hues always contrast", why:"If two colors have the same value, they can blur together even when their hues are different."},
+      {t:"Nothing changes, because value doesn’t matter for text", why:"Value matters more than anything else when you want text to be readable."},
+      {t:"It depends only on the font", why:"The font matters too, but every font is harder to read when the value contrast is low."}
     ]},
     {id:"d1u4-l2-x4", after:6, type:"sort", q:"Is each color a tint, a tone or a shade of the original teal?", buckets:["Tint","Tone","Shade"], items:[
-      {t:"Teal mixed with a lot of white: pale aqua", b:0, why:"Adding white makes a tint."},
-      {t:"Teal mixed with black: deep sea green", b:2, why:"Adding black makes a shade."},
-      {t:"Teal mixed with mid-gray: dusty teal", b:1, why:"Adding gray makes a tone."},
-      {t:"Teal mixed with a little white: soft teal", b:0, why:"Any amount of white makes a tint."},
-      {t:"Teal mixed with a lot of black: almost black teal", b:2, why:"More black makes a darker shade."}
+      {t:"Teal mixed with a lot of white: pale aqua", b:0, why:"When you add white to a color, you get a tint."},
+      {t:"Teal mixed with black: deep sea green", b:2, why:"When you add black to a color, you get a shade."},
+      {t:"Teal mixed with mid-gray: dusty teal", b:1, why:"When you add gray to a color, you get a tone."},
+      {t:"Teal mixed with a little white: soft teal", b:0, why:"Even a little white makes a tint."},
+      {t:"Teal mixed with a lot of black: almost black teal", b:2, why:"This is still a shade. It’s darker because there’s more black in it."}
     ]},
     {id:"d1u4-l2-x5", after:9, type:"mcq", q:"A brand’s main color is HSL 210°, 70%, 45%. The designer needs a much paler version of the same color for a background. Which change is best?", options:[
-      {t:"Keep H and S, raise L to about 92%", ok:true, why:"Raising lightness makes a pale tint of the same hue."},
-      {t:"Change H to 30°", why:"That changes the hue to orange."},
-      {t:"Lower S to 0% and keep the other two numbers", why:"That makes gray, not a pale version of the blue."},
-      {t:"Lower L to 20%", why:"That makes a dark shade, not a pale background."}
+      {t:"Keep H and S, raise L to about 92%", ok:true, why:"If you raise only the lightness, you get a pale tint, and the hue stays the same."},
+      {t:"Change H to 30°", why:"A hue of 30° is orange, so this wouldn’t be the brand’s blue anymore."},
+      {t:"Lower S to 0% and keep the other two numbers", why:"With no saturation, the color turns gray, so you lose the blue."},
+      {t:"Lower L to 20%", why:"With 20% lightness, you get a dark shade. The background should be pale."}
     ]},
     {id:"d1u4-l2-x6", after:9, type:"mcq", q:"Pure yellow and pure blue both have HSL lightness 50%. What does this show?", options:[
-      {t:"HSL lightness isn’t what our eyes see", ok:true, why:"Yellow looks far lighter than blue; check with a contrast checker or grayscale."},
-      {t:"Yellow and blue look equally light", why:"They don’t: yellow looks much lighter."},
-      {t:"Both colors will give the same contrast on white", why:"Blue gives far more contrast on white than yellow."},
-      {t:"The HSL numbers must be wrong", why:"The numbers are right; L is a formula, not a measure of perception."}
+      {t:"HSL lightness isn’t what our eyes see", ok:true, why:"Yellow looks far lighter than blue, even though the numbers are the same. Use a contrast checker or grayscale to check how light a color looks."},
+      {t:"Yellow and blue look equally light", why:"The number is the same, but yellow looks much lighter to us than blue."},
+      {t:"Both colors will give the same contrast on white", why:"On white, blue has far more contrast than yellow."},
+      {t:"The HSL numbers must be wrong", why:"The numbers are right. L comes from a formula, and the formula doesn’t measure how light a color looks to us."}
     ]},
     {id:"d1u4-l2-x7", after:5, type:"mcq", q:"Which poster is likely to be easier to look at for a long time?", fig:'<svg viewBox="0 0 340 150"><rect x="20" y="6" width="130" height="120" fill="#ff00aa"/><rect x="34" y="20" width="102" height="16" fill="#00ff22"/><rect x="34" y="44" width="70" height="8" fill="#ffee00"/><rect x="34" y="58" width="80" height="8" fill="#ffee00"/><circle cx="85" cy="98" r="18" fill="#0022ff"/><rect x="190" y="6" width="130" height="120" fill="#e9e2d6"/><rect x="204" y="20" width="102" height="16" fill="#2f4858"/><rect x="204" y="44" width="70" height="8" fill="#5e6b73"/><rect x="204" y="58" width="80" height="8" fill="#5e6b73"/><circle cx="255" cy="98" r="18" fill="#e4572e"/><text x="85" y="144" text-anchor="middle" font-weight="bold">A</text><text x="255" y="144" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Poster A: bright magenta background, bright green title bar, yellow text lines and a bright blue circle. Poster B: a muted cream background, a dark slate title bar, gray-blue text lines and one orange circle.", options:[
-      {t:"A", why:"Several fully saturated colors in large areas compete and tire the eye."},
-      {t:"B", ok:true, why:"Muted large areas with one saturated accent are calmer, and the orange circle still stands out."},
-      {t:"Both equally", why:"Large areas of strong saturation are harder to look at."}
+      {t:"A", why:"In A, several fully saturated colors cover large areas. They compete with each other and tire your eyes."},
+      {t:"B", ok:true, why:"The large areas in B are muted, so the poster feels calmer. The orange circle still stands out."},
+      {t:"Both equally", why:"The two posters aren’t equal, because large areas of strong saturation are harder to look at."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -455,47 +455,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l3-x1", after:1, type:"mcq", q:"In the Color Studio, which color is opposite red on the wheel?", options:[
-      {t:"Cyan", ok:true, why:"The Color Studio uses the light wheel, where red is opposite cyan."},
-      {t:"Green", why:"Green is opposite red on the traditional painter’s wheel, not on the light wheel."},
-      {t:"Yellow", why:"Yellow is a neighbor of red’s side of the wheel, not its opposite."},
-      {t:"Black", why:"Black is not a hue on the wheel."}
+      {t:"Cyan", ok:true, why:"The Color Studio uses the light wheel. On that wheel, cyan is opposite red."},
+      {t:"Green", why:"Green is opposite red on the traditional painter’s wheel, but the Color Studio uses the light wheel."},
+      {t:"Yellow", why:"Yellow is on the same side of the wheel as red, so it can’t be its opposite."},
+      {t:"Black", why:"Black isn’t a hue, so you won’t find it on the wheel."}
     ]},
     {id:"d1u4-l3-x2", after:2, type:"match", q:"Match each palette to its harmony.", pairs:[
-      ["Orange, red-orange and yellow-orange","Analogous","They are three neighbors on the wheel."],
-      ["Red and cyan","Complementary","They are opposites on the light wheel, the wheel the Color Studio uses."],
-      ["Red, green and blue, evenly spaced","Triadic","They are three hues, each a third of the circle apart."],
-      ["Navy, mid blue and pale blue","Monochrome","One hue in different values."]
+      ["Orange, red-orange and yellow-orange","Analogous","These three colors are neighbors on the wheel, so they’re analogous."],
+      ["Red and cyan","Complementary","Red and cyan are opposites on the light wheel, and that’s the wheel the Color Studio uses."],
+      ["Red, green and blue, evenly spaced","Triadic","A triadic palette has three hues, and each one is a third of the circle away from the next."],
+      ["Navy, mid blue and pale blue","Monochrome","All three colors are blue, so there’s one hue in different values."]
     ]},
     {id:"d1u4-l3-x3", after:2, type:"mcq", q:"Which harmony is this palette?", fig:'<svg viewBox="0 0 340 70"><rect x="10" y="10" width="100" height="50" fill="#2b72d6"/><rect x="120" y="10" width="100" height="50" fill="#d6a12b"/><rect x="230" y="10" width="100" height="50" fill="#d64a2b"/></svg>', alt:"Three swatches: a blue, a yellow-orange and a red-orange.", cap:"A blue, plus the two neighbors of orange, its opposite.", options:[
-      {t:"Split complementary", ok:true, why:"One hue plus the two neighbors of its opposite."},
-      {t:"Analogous, because all three are neighbors", why:"Blue isn’t a neighbor of the oranges."},
-      {t:"Monochrome", why:"There are three different hues."},
-      {t:"Tetradic", why:"Tetradic uses four colors in two opposite pairs."}
+      {t:"Split complementary", ok:true, why:"This palette has one hue plus the two neighbors of its opposite."},
+      {t:"Analogous, because all three are neighbors", why:"The oranges are neighbors, but blue is on another part of the wheel."},
+      {t:"Monochrome", why:"A monochrome palette has only one hue, and this one has three."},
+      {t:"Tetradic", why:"A tetradic palette has four colors, in two pairs of opposites."}
     ]},
     {id:"d1u4-l3-x4", after:5, type:"mcq", q:"What is wrong with this headline?", fig:'<svg viewBox="0 0 340 110"><rect x="40" y="6" width="260" height="96" fill="#2f9e44"/><text x="170" y="60" text-anchor="middle" font-weight="bold" style="fill:#e8402a">FRESH FRUIT</text></svg>', alt:"Red text, FRESH FRUIT, on a green background of almost the same lightness.", options:[
-      {t:"The two colors have almost the same value", ok:true, why:"Opposite hues need a value difference too."},
-      {t:"Red and green are not a real harmony", why:"They are complementary on the painter’s wheel; the problem is value."},
-      {t:"The text should be in italic", why:"The style doesn’t fix the missing value contrast."},
-      {t:"Nothing: complementary colors are always easy to read", why:"With the same value, complements vibrate and blur."}
+      {t:"The two colors have almost the same value", ok:true, why:"The hues are opposites, but text also needs a difference in value."},
+      {t:"Red and green are not a real harmony", why:"Red and green are complementary on the painter’s wheel, so they are a real harmony. The problem is their value."},
+      {t:"The text should be in italic", why:"Italic letters would still have too little value contrast."},
+      {t:"Nothing: complementary colors are always easy to read", why:"When complementary colors have the same value, their edges seem to vibrate and blur."}
     ]},
     {id:"d1u4-l3-x5", after:5, type:"mcq", q:"What did Schloss and Palmer (2011) find about color pairs?", options:[
-      {t:"Similar hues looked harmonious; lightness contrast mattered for liking", ok:true, why:"Harmony and preference were related, but not the same thing in their studies."},
-      {t:"Only complementary pairs, opposite each other on the wheel, were liked", why:"That was not their finding; similar hues were rated more harmonious."},
-      {t:"Color preferences are random", why:"They found clear patterns in what people liked."},
-      {t:"Every wheel pattern is liked equally", why:"Preferences varied with hue similarity, lightness contrast and the individual colors."}
+      {t:"Similar hues looked harmonious; lightness contrast mattered for liking", ok:true, why:"People rated similar hues as harmonious, but they liked pairs more or less for other reasons too, such as lightness contrast. Harmony and liking were related but not the same."},
+      {t:"Only complementary pairs, opposite each other on the wheel, were liked", why:"The study didn’t find this. People rated similar hues as more harmonious."},
+      {t:"Color preferences are random", why:"The researchers found clear patterns in what people liked, so it isn’t random."},
+      {t:"Every wheel pattern is liked equally", why:"People liked some pairs more than others. It depended on how similar the hues were, on the lightness contrast and on the individual colors."}
     ]},
     {id:"d1u4-l3-x6", after:8, type:"mcq", q:"A triadic palette of blue, red and yellow feels chaotic on a flyer. Which change usually helps most?", options:[
-      {t:"Let blue lead and keep red and yellow small", ok:true, why:"One leading color with small accents feels planned."},
-      {t:"Add a fourth bright color", why:"That adds more competition."},
-      {t:"Make all three colors cover exactly equal areas, so none of them dominates", why:"Equal areas often feel chaotic."},
-      {t:"Swap red for an even brighter red", why:"More saturation makes it louder, not calmer."}
+      {t:"Let blue lead and keep red and yellow small", ok:true, why:"When one color leads and the others are small accents, the flyer looks planned."},
+      {t:"Add a fourth bright color", why:"A fourth bright color would compete with the other three and make the flyer even busier."},
+      {t:"Make all three colors cover exactly equal areas, so none of them dominates", why:"Three colors with equal areas often feel chaotic, because no color leads."},
+      {t:"Swap red for an even brighter red", why:"A brighter red would make the flyer louder, and you want it to feel calmer."}
     ]},
     {id:"d1u4-l3-x7", after:8, type:"sort", q:"Does each change mainly fix value, saturation or proportion?", buckets:["Value","Saturation","Proportion"], items:[
-      {t:"Making the text color much darker than the background", b:0, why:"Light versus dark is value."},
-      {t:"Using the accent orange only for the button", b:2, why:"How much area a color covers is proportion."},
-      {t:"Muting a neon green to a sage green", b:1, why:"Less vivid is lower saturation."},
-      {t:"Letting navy cover most of the page", b:2, why:"Choosing a leading color is proportion."},
-      {t:"Changing pale yellow text to deep brown", b:0, why:"This mainly changes lightness."}
+      {t:"Making the text color much darker than the background", b:0, why:"Value is about light and dark, and this change makes the text darker."},
+      {t:"Using the accent orange only for the button", b:2, why:"Proportion is about how much area a color covers. Here the orange covers only the button."},
+      {t:"Muting a neon green to a sage green", b:1, why:"A sage green is less vivid than a neon green, so its saturation is lower."},
+      {t:"Letting navy cover most of the page", b:2, why:"Navy gets the most space here, so this is a change in proportion."},
+      {t:"Changing pale yellow text to deep brown", b:0, why:"The text goes from very light to dark, so its value changes most."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -617,53 +617,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l4-x1", after:1, type:"order", q:"Order these kinds of evidence from weakest to strongest.", items:[
-      {t:"A color chart on a blog, with no sources", why:"An opinion or chart without a study is the weakest."},
-      {t:"One small study", why:"A single study is a start, but it may not repeat."},
-      {t:"Several studies by different labs with the same result", why:"Independent repeats make a result more trustworthy."},
-      {t:"A meta-analysis of many studies, checked for publication bias", why:"Combining many studies and checking for bias is strongest."}
+      {t:"A color chart on a blog, with no sources", why:"The blog doesn’t name any study, so this could just be someone’s opinion. It’s the weakest evidence."},
+      {t:"One small study", why:"One study is a start, but other researchers may not get the same result."},
+      {t:"Several studies by different labs with the same result", why:"If several labs get the same result on their own, you can trust it more."},
+      {t:"A meta-analysis of many studies, checked for publication bias", why:"A meta-analysis combines many studies. When it also checks for publication bias, it’s the strongest evidence on this list."}
     ]},
     {id:"d1u4-l4-x2", after:2, type:"mcq", q:"What did the 2015 study of pink prison cells in Switzerland find?", options:[
-      {t:"No difference in aggression between pink and white cells", ok:true, why:"Aggression fell in both kinds of cell, by the same amount."},
-      {t:"Prisoners in pink cells became much calmer within three days", why:"That was the popular claim; this study didn’t support it."},
-      {t:"Prisoners in pink cells became more aggressive", why:"The study found no difference between the colors."},
-      {t:"Only the original 1970s studies were repeated exactly", why:"It was a new randomized study, not an exact repeat."}
+      {t:"No difference in aggression between pink and white cells", ok:true, why:"Aggression went down in both kinds of cells, and by the same amount."},
+      {t:"Prisoners in pink cells became much calmer within three days", why:"People often repeat this claim about pink cells, but the 2015 study didn’t support it."},
+      {t:"Prisoners in pink cells became more aggressive", why:"The study didn’t find a difference between pink and white cells."},
+      {t:"Only the original 1970s studies were repeated exactly", why:"The researchers ran a new randomized study. They didn’t repeat the old ones step by step."}
     ]},
     {id:"d1u4-l4-x3", after:2, type:"mcq", q:"A client says: “Red makes people hungry, so our café logo must be red.” What is the most accurate reply?", options:[
-      {t:"The evidence is weak, but red may still suit you because it is bold", ok:true, why:"It is honest about the evidence and still gives a useful reason."},
-      {t:"Yes, science proves that red makes people hungry", why:"The evidence is weak and mixed."},
-      {t:"Red actually makes people lose their appetite, so it should never be used for food", why:"That overclaims in the other direction."},
-      {t:"Color never affects anything, so any color is fine", why:"Colors carry associations and affect visibility; that matters."}
+      {t:"The evidence is weak, but red may still suit you because it is bold", ok:true, why:"This reply tells the truth about the evidence and still gives the client a useful reason to choose red."},
+      {t:"Yes, science proves that red makes people hungry", why:"Science hasn’t proved this. The evidence is weak and mixed."},
+      {t:"Red actually makes people lose their appetite, so it should never be used for food", why:"There’s no good evidence for this claim either. It goes too far in the other direction."},
+      {t:"Color never affects anything, so any color is fine", why:"Color does matter. People associate things with colors, and colors make things easier or harder to see."}
     ]},
     {id:"d1u4-l4-x4", after:6, type:"sort", q:"Is each statement supported by the research in this lesson, or an overclaim?", buckets:["Supported","Overclaim"], items:[
-      {t:"People in many countries link black with sadness", b:0, why:"Found across 30 countries in the 2020 study."},
-      {t:"Pink walls will calm any angry person", b:1, why:"A careful 2015 study found no effect on prisoners."},
-      {t:"Red reliably lowers test scores", b:1, why:"A 2020 meta-analysis found no reliable effect after correcting for publication bias."},
-      {t:"Color associations differ somewhat between countries", b:0, why:"The 2020 study found differences, for example for purple, white and red."},
-      {t:"A red logo increases restaurant sales", b:1, why:"No reliable evidence shows this."}
+      {t:"People in many countries link black with sadness", b:0, why:"The 2020 study found this link across 30 countries."},
+      {t:"Pink walls will calm any angry person", b:1, why:"A careful study from 2015 found that pink cells had no effect on prisoners’ aggression."},
+      {t:"Red reliably lowers test scores", b:1, why:"A meta-analysis from 2020 corrected for publication bias and then found no reliable effect."},
+      {t:"Color associations differ somewhat between countries", b:0, why:"The 2020 study found differences between countries, for example for purple, white and red."},
+      {t:"A red logo increases restaurant sales", b:1, why:"There’s no reliable evidence that a red logo increases sales."}
     ]},
     {id:"d1u4-l4-x5", after:6, type:"mcq", q:"In Jonauskaite and colleagues’ 2020 study of 30 countries, which color showed the least agreement between countries?", options:[
-      {t:"Purple", ok:true, why:"Purple had the lowest similarity; for example, people in Greece linked it with sadness."},
-      {t:"Black", why:"Black was linked with sadness and fear in most countries."},
-      {t:"Pink", why:"Pink was linked with love and joy fairly consistently."},
-      {t:"Red", why:"Red was linked with love and anger in most countries, though some added other links."}
+      {t:"Purple", ok:true, why:"Countries agreed least about purple. In Greece, for example, people linked it with sadness."},
+      {t:"Black", why:"People in most countries linked black with sadness and fear, so there was a lot of agreement."},
+      {t:"Pink", why:"People in different countries linked pink with love and joy fairly consistently."},
+      {t:"Red", why:"In most countries, people linked red with love and anger, though some added other links."}
     ]},
     {id:"d1u4-l4-x6", after:7, type:"mcq", q:"These three signs use the same red. Why do people read three different meanings?", fig:'<svg viewBox="0 0 340 110"><path d="M37 8 H73 L96 31 V67 L73 90 H37 L14 67 V31 Z" fill="#c8102e"/><text x="55" y="54" text-anchor="middle" font-weight="bold" style="fill:#ffffff">STOP</text><path d="M170 86 C130 60 132 24 154 22 C164 21 170 30 170 36 C170 30 176 21 186 22 C208 24 210 60 170 86 Z" fill="#c8102e"/><path d="M252 20 H322 V80 H252 L236 50 Z" fill="#c8102e"/><text x="284" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">−30%</text></svg>', alt:"A red octagon with STOP, a red heart, and a red price tag with minus 30 percent.", options:[
-      {t:"Because the shape, words and setting differ", ok:true, why:"The meaning of a color depends on its context: the shape, the words and the setting around it."},
-      {t:"Because they are three slightly different reds", why:"They are the same red."},
-      {t:"Because red has no meaning at all", why:"Red carries associations, but which one depends on context."},
-      {t:"Because people see red differently in each shape", why:"The color looks the same; the context changes what it means."}
+      {t:"Because the shape, words and setting differ", ok:true, why:"People don’t read the color alone. They also look at the shape, the words and the place around the sign."},
+      {t:"Because they are three slightly different reds", why:"All three signs have the same red."},
+      {t:"Because red has no meaning at all", why:"People do associate things with red, but the context decides which meaning they think of."},
+      {t:"Because people see red differently in each shape", why:"The red looks the same in each shape. The context changes what it means."}
     ]},
     {id:"d1u4-l4-x7", after:10, type:"mcq", q:"Which sentence is the most honest way to explain a color choice to a client?", options:[
-      {t:"“Many people link soft greens with calm, and four of five testers chose them.”", ok:true, why:"It names the association and the test, without promising an effect."},
-      {t:"“This green is scientifically proven to lower stress and blood pressure in waiting rooms.”", why:"That overclaims."},
-      {t:"“Green always means health in every culture.”", why:"No color means the same thing everywhere."},
-      {t:"“I like green.”", why:"It is honest, but it gives no reason linked to the audience."}
+      {t:"“Many people link soft greens with calm, and four of five testers chose them.”", ok:true, why:"The sentence names an association and a test, and it doesn’t promise an effect."},
+      {t:"“This green is scientifically proven to lower stress and blood pressure in waiting rooms.”", why:"The sentence promises a medical effect that the designer can’t prove."},
+      {t:"“Green always means health in every culture.”", why:"No color means the same thing in every culture."},
+      {t:"“I like green.”", why:"The sentence is honest, but the client doesn’t learn why the color suits the audience."}
     ]},
     {id:"d1u4-l4-x8", after:3, type:"mcq", q:"What is the main problem with this chart from a design blog?", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="6" y="6" width="328" height="138" rx="6" stroke-width="1"/><rect x="20" y="20" width="40" height="30" fill="#c8102e"/><text x="72" y="41">Red: makes you hungry</text><rect x="20" y="60" width="40" height="30" fill="#1f5fae"/><text x="72" y="81">Blue: builds trust</text><rect x="20" y="100" width="40" height="30" fill="#e98bb3"/><text x="72" y="121">Pink: calms anger</text></svg>', alt:"A chart with three swatches: red, makes you hungry; blue, builds trust; pink, calms anger. No sources are shown.", options:[
-      {t:"It states effects as facts, with no sources", ok:true, why:"These claims are weak or unsupported by research."},
-      {t:"The swatches are the wrong size", why:"Size isn’t the problem; the claims are."},
-      {t:"It should list more colors so it covers every situation", why:"More unsupported claims wouldn’t help."},
-      {t:"Pink should be listed first", why:"Order doesn’t matter; the claims lack evidence."}
+      {t:"It states effects as facts, with no sources", ok:true, why:"The chart sounds sure, but research supports these claims only weakly or not at all."},
+      {t:"The swatches are the wrong size", why:"The size of the swatches isn’t the problem. Look at what the chart claims."},
+      {t:"It should list more colors so it covers every situation", why:"More colors would only add more claims without support."},
+      {t:"Pink should be listed first", why:"The order of the colors doesn’t matter. The claims lack evidence."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -791,51 +791,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l5-x1", after:0, type:"mcq", q:"Why are color meaning charts that list “what each color means in each country” misleading?", options:[
-      {t:"Because they oversimplify cultures, mix kinds of meaning and go out of date", ok:true, why:"These three problems make the charts unreliable."},
-      {t:"Because colors have no meanings at all", why:"Colors do carry meanings; the problem is that they vary."},
-      {t:"Because they always use the wrong color codes", why:"The problem is the meanings, not the codes."},
-      {t:"Because only designers in one country are allowed to make them, so they are biased", why:"Anyone can make them; the problem is how they simplify."}
+      {t:"Because they oversimplify cultures, mix kinds of meaning and go out of date", ok:true, why:"A chart like this makes a whole culture look simple, treats different kinds of meaning as the same, and gets old. You can’t rely on it."},
+      {t:"Because colors have no meanings at all", why:"Colors do have meanings for people, but the meanings vary."},
+      {t:"Because they always use the wrong color codes", why:"The color codes aren’t the problem. The meanings next to them are."},
+      {t:"Because only designers in one country are allowed to make them, so they are biased", why:"Anyone can make a chart like this. The problem is that it makes things too simple."}
     ]},
     {id:"d1u4-l5-x2", after:2, type:"sort", q:"Is each one a convention, a tradition or an association?", buckets:["Convention","Tradition","Association"], items:[
-      {t:"Red means stop at traffic lights", b:0, why:"It is a learned rule in a specific setting."},
-      {t:"Many brides in India wear red", b:1, why:"It is a ceremonial tradition in a community."},
-      {t:"Many people feel blue is calm", b:2, why:"It is a loose feeling that varies between people."},
-      {t:"A low phone battery shows in red", b:0, why:"It is a rule of the interface that users learn."},
-      {t:"Gold decorations for a New Year festival", b:1, why:"It is a tradition for a celebration."}
+      {t:"Red means stop at traffic lights", b:0, why:"Drivers learn this rule, and it applies in one specific setting."},
+      {t:"Many brides in India wear red", b:1, why:"Red is part of the wedding ceremony in many communities, so it’s a tradition."},
+      {t:"Many people feel blue is calm", b:2, why:"This is a loose feeling, and it varies from person to person."},
+      {t:"A low phone battery shows in red", b:0, why:"Phone users learn this rule from the interface."},
+      {t:"Gold decorations for a New Year festival", b:1, why:"Gold decorations belong to the celebration, so they’re a tradition."}
     ]},
     {id:"d1u4-l5-x3", after:3, type:"mcq", q:"A finance app made in the US will launch in mainland China. Rising prices are shown in green with no arrow. What is the best change?", options:[
-      {t:"Add arrows and signs, and follow local colors", ok:true, why:"Local conventions differ; arrows and signs work everywhere."},
+      {t:"Add arrows and signs, and follow local colors", ok:true, why:"Color conventions for prices differ between markets, but people everywhere can read arrows and signs."},
       {t:"Keep green, because green means rising prices in every market", why:"In mainland China, red usually marks rising prices."},
-      {t:"Use only gray so nobody is confused", why:"That removes a useful signal; better to follow the local convention and add signs."},
-      {t:"Use purple for rising prices", why:"Inventing a new convention would confuse everyone."}
+      {t:"Use only gray so nobody is confused", why:"Color is a useful signal, so don’t remove it. Follow the local convention and add signs."},
+      {t:"Use purple for rising prices", why:"Nobody knows purple as a color for prices, so a new convention would confuse everyone."}
     ]},
     {id:"d1u4-l5-x4", after:3, type:"mcq", q:"Which version of this alert still works if the reader’s color convention is different from yours?", fig:'<svg viewBox="0 0 340 120"><rect x="6" y="6" width="158" height="90" rx="6" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/><text x="85" y="58" text-anchor="middle" font-weight="bold" style="fill:#c8102e">1,250.40</text><rect x="176" y="6" width="158" height="90" rx="6" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/><text x="255" y="48" text-anchor="middle" font-weight="bold" style="fill:#c8102e">1,250.40</text><text x="255" y="74" text-anchor="middle" font-weight="bold" style="fill:#c8102e">▼ −3.1%</text><text x="85" y="114" text-anchor="middle" font-weight="bold">A</text><text x="255" y="114" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a price, 1,250.40, in red only. B: the same red price with a down arrow and minus 3.1 percent below it.", options:[
-      {t:"A", why:"Red alone can mean up or down, depending on the convention."},
-      {t:"B", ok:true, why:"The down arrow and the minus sign carry the meaning in any convention."},
-      {t:"Both work equally", why:"A depends entirely on the reader’s color convention."}
+      {t:"A", why:"A has only the color red, and that can mean up or down, depending on the convention."},
+      {t:"B", ok:true, why:"B has a down arrow and a minus sign, so readers understand it with any color convention."},
+      {t:"Both work equally", why:"A doesn’t work as well, because readers have to know which color convention it follows."}
     ]},
     {id:"d1u4-l5-x5", after:7, type:"mcq", q:"What did Winawer and colleagues (2007) find about Russian speakers and blues?", options:[
-      {t:"They were slightly faster at telling apart blues across their two-word boundary", ok:true, why:"They found a small effect of language on color judgments."},
-      {t:"They could not see light blue", why:"Everyone saw the colors; the effect was on speed of telling them apart."},
-      {t:"They saw blue and green as the same color", why:"The study was about light and dark blues."},
-      {t:"English speakers showed exactly the same effect at the same boundary between the two blues", why:"English speakers showed no such effect."}
+      {t:"They were slightly faster at telling apart blues across their two-word boundary", ok:true, why:"Russian has two basic words for light and dark blue. The study found that this had a small effect on how fast people judged the colors."},
+      {t:"They could not see light blue", why:"Everyone in the study could see the colors. Russian speakers only differed in how fast they told them apart."},
+      {t:"They saw blue and green as the same color", why:"The study compared light and dark blues. It wasn’t about green."},
+      {t:"English speakers showed exactly the same effect at the same boundary between the two blues", why:"The English speakers didn’t show this effect."}
     ]},
     {id:"d1u4-l5-x6", after:10, type:"order", q:"Put these research steps in a sensible order for choosing colors for a community event.", items:[
-      {t:"Ask a few people from the audience what feels welcoming", why:"Start with the people the design is for."},
-      {t:"Check local conventions and what nearby organizations use", why:"Then look at the setting."},
-      {t:"Choose a palette and back up the meaning with words and symbols", why:"Design using what you learned."},
-      {t:"Test the finished design with real people and adjust it", why:"Testing comes last, and may send you back to change things."}
+      {t:"Ask a few people from the audience what feels welcoming", why:"Start with the people you’re designing for, and ask them."},
+      {t:"Check local conventions and what nearby organizations use", why:"Next, find out about the place: its color conventions and the colors that nearby organizations use."},
+      {t:"Choose a palette and back up the meaning with words and symbols", why:"Now you know enough to choose colors, so you can start the design."},
+      {t:"Test the finished design with real people and adjust it", why:"You need a finished design before you can test it. The test may send you back to change things."}
     ]},
     {id:"d1u4-l5-x7", after:10, type:"mcq", q:"Which sentence describes the audience in the most useful way for choosing colors?", options:[
-      {t:"“Families who use the Eastside food bank. We will ask some of them.”", ok:true, why:"It names a specific group and plans to ask them."},
-      {t:"“Asian families”", why:"It treats a huge, varied region as one culture."},
-      {t:"“Western people”", why:"It is too broad to tell you anything about colors."},
-      {t:"“Everyone in the world, because good design should work for every person”", why:"No design can be checked against everyone; name the real audience."}
+      {t:"“Families who use the Eastside food bank. We will ask some of them.”", ok:true, why:"The sentence names a specific group, and the designer plans to ask them."},
+      {t:"“Asian families”", why:"Asia is a huge region with many cultures, and this description treats it as one."},
+      {t:"“Western people”", why:"“Western people” is so broad that it doesn’t tell you anything about colors."},
+      {t:"“Everyone in the world, because good design should work for every person”", why:"You can’t check a design with everyone in the world. Name the people who will really use it."}
     ]},
     {id:"d1u4-l5-x8", after:5, type:"mcq", q:"Recycling bin colors differ from town to town. Which set of bins works for visitors from anywhere?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="90" y="10" width="70" height="80" rx="6" fill="#f2c230"/><rect x="180" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="260" y="10" width="70" height="80" rx="6" fill="#f2c230"/><text x="215" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Paper</text><text x="295" y="56" text-anchor="middle" font-weight="bold" style="fill:#1a1a1a">Plastic</text><text x="85" y="118" text-anchor="middle" font-weight="bold">A</text><text x="255" y="118" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a blue bin and a yellow bin with no words. B: the same blue and yellow bins labeled Paper and Plastic.", options:[
-      {t:"A", why:"Visitors may know a different color system."},
-      {t:"B", ok:true, why:"The words work whatever color system people know."},
-      {t:"Both", why:"A depends on knowing the local colors."}
+      {t:"A", why:"A has only colors, and visitors may know a different color system from home."},
+      {t:"B", ok:true, why:"B has words on the bins, so visitors understand them with any color system."},
+      {t:"Both", why:"The bins in A only work for people who know the local colors."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -953,44 +953,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l6-x1", after:0, type:"sort", q:"Which color system does each job mainly use?", buckets:["RGB (light)","CMYK (ink)"], items:[
-      {t:"A post for a social media app", b:0, why:"Phone screens make color with light."},
-      {t:"A printed menu", b:1, why:"Printing uses ink on paper."},
-      {t:"Slides shown on a projector", b:0, why:"Projectors make color with light."},
-      {t:"A cereal box", b:1, why:"Packaging is printed."},
-      {t:"A website button", b:0, why:"Web pages are shown on screens."}
+      {t:"A post for a social media app", b:0, why:"People will see the post on phone screens, and screens make color with light."},
+      {t:"A printed menu", b:1, why:"A printer makes the menu with ink on paper."},
+      {t:"Slides shown on a projector", b:0, why:"A projector makes color with light."},
+      {t:"A cereal box", b:1, why:"A cereal box is printed, so its colors are made with ink."},
+      {t:"A website button", b:0, why:"People see web pages on screens, so the button’s color is made with light."}
     ]},
     {id:"d1u4-l6-x2", after:1, type:"mcq", q:"Which swatch is RGB 200, 200, 200?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="100" height="60" fill="#c8c8c8"/><rect x="120" y="8" width="100" height="60" fill="#323232"/><rect x="230" y="8" width="100" height="60" fill="#c83232"/><text x="60" y="90" text-anchor="middle" font-weight="bold">A</text><text x="170" y="90" text-anchor="middle" font-weight="bold">B</text><text x="280" y="90" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three swatches: A light gray, B very dark gray, C a strong red.", options:[
-      {t:"A", ok:true, why:"Three equal, high values make a light gray."},
-      {t:"B", why:"B is a gray too, but a dark one: about 50, 50, 50."},
-      {t:"C", why:"C has a high red and low green and blue: about 200, 50, 50."}
+      {t:"A", ok:true, why:"All three numbers are the same and fairly high, so you get a light gray."},
+      {t:"B", why:"B is a gray too, but it’s dark. Its values are about 50, 50, 50."},
+      {t:"C", why:"C has a high red value, while green and blue are low: about 200, 50, 50."}
     ]},
-    {id:"d1u4-l6-x3", after:2, type:"number", q:"What is the red value of #C84B31? Convert the first pair, C8, to a number from 0 to 255.", answer:200, tol:0, unit:"", why:"C is 12. 12 × 16 + 8 = 192 + 8 = 200.", wrongs:[
-      {v:128, tol:0, why:"That is 80 in HEX. C8 starts with C, which is 12, not 8."},
-      {v:20, tol:0, why:"You added 12 + 8. Multiply the first digit by 16 first: 12 × 16 = 192, then add 8."},
-      {v:96, tol:0, why:"You multiplied 12 × 8. The rule is first digit × 16, plus the second digit."}
+    {id:"d1u4-l6-x3", after:2, type:"number", q:"What is the red value of #C84B31? Convert the first pair, C8, to a number from 0 to 255.", answer:200, tol:0, unit:"", why:"C stands for 12, so you get 12 × 16 + 8 = 192 + 8 = 200.", wrongs:[
+      {v:128, tol:0, why:"128 would be 80 in HEX. The first digit here is C, and C stands for 12, not 8."},
+      {v:20, tol:0, why:"You added 12 + 8. First multiply the first digit by 16: 12 × 16 = 192. Then add 8."},
+      {v:96, tol:0, why:"You multiplied 12 × 8. Multiply the first digit by 16 and then add the second digit."}
     ]},
     {id:"d1u4-l6-x4", after:2, type:"mcq", q:"Which swatch is #0000FF?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="100" height="60" fill="#ff0000"/><rect x="120" y="8" width="100" height="60" fill="#ffffff" stroke="#999999" stroke-width="1"/><rect x="230" y="8" width="100" height="60" fill="#0000ff"/><text x="60" y="90" text-anchor="middle" font-weight="bold">A</text><text x="170" y="90" text-anchor="middle" font-weight="bold">B</text><text x="280" y="90" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three swatches: A pure red, B white, C pure blue.", options:[
-      {t:"A", why:"Red would be #FF0000: the first pair is red."},
-      {t:"B", why:"White is #FFFFFF: all three lights at full strength."},
-      {t:"C", ok:true, why:"Red is 00, green is 00 and blue is FF (255), so it is pure blue."}
+      {t:"A", why:"A is red, and that would be #FF0000. In a HEX code, the first pair is red."},
+      {t:"B", why:"B is white, and that would be #FFFFFF, with all three lights at full strength."},
+      {t:"C", ok:true, why:"In this code, red is 00, green is 00 and blue is FF (255), so you get pure blue."}
     ]},
     {id:"d1u4-l6-x5", after:6, type:"mcq", q:"A vivid screen orange prints as a duller orange. What is the best explanation?", options:[
-      {t:"The orange is outside the printer’s gamut", ok:true, why:"Ink on paper can’t make every screen color."},
-      {t:"The HEX code was typed wrong", why:"A wrong code would give a different color, not the same color duller."},
-      {t:"Paper always makes colors brighter, because it reflects extra light back", why:"Paper and ink usually make vivid colors duller, not brighter."},
-      {t:"Printers can only print gray", why:"Color printers mix cyan, magenta, yellow and black."}
+      {t:"The orange is outside the printer’s gamut", ok:true, why:"Ink on paper can’t make every color that a screen can show. This orange is one that it can’t make."},
+      {t:"The HEX code was typed wrong", why:"With a wrong code, you’d probably get a different color, not a duller version of the same orange."},
+      {t:"Paper always makes colors brighter, because it reflects extra light back", why:"It’s usually the other way around. Vivid colors look duller in ink on paper."},
+      {t:"Printers can only print gray", why:"Color printers don’t only print gray. They mix cyan, magenta, yellow and black."}
     ]},
     {id:"d1u4-l6-x6", after:7, type:"mcq", q:"Kofi is saving photos for a website. Which color profile is the safest choice for most viewers?", options:[
-      {t:"sRGB", ok:true, why:"sRGB is the standard for the web and most screens."},
-      {t:"A CMYK print profile", why:"CMYK profiles are for printing, not for web pages."},
-      {t:"No profile and the brightest colors his camera can capture", why:"Most browsers treat images without a profile as sRGB, so wide colors may look wrong."},
-      {t:"Any profile, because profiles change nothing", why:"Profiles change how numbers become colors."}
+      {t:"sRGB", ok:true, why:"sRGB is the standard for the web and for most screens."},
+      {t:"A CMYK print profile", why:"CMYK profiles are made for printing, not for web pages."},
+      {t:"No profile and the brightest colors his camera can capture", why:"Most browsers treat an image without a profile as sRGB, so very bright colors may look wrong."},
+      {t:"Any profile, because profiles change nothing", why:"A profile does change something. It tells the device how to turn the numbers into colors."}
     ]},
     {id:"d1u4-l6-x7", after:5, type:"mcq", q:"Why do printers use a separate black ink (K) as well as cyan, magenta and yellow?", options:[
-      {t:"Because CMY together make a muddy dark brown", ok:true, why:"K gives crisp text and deep shadows with less ink."},
-      {t:"Because black is a primary color of light", why:"The primaries of light are red, green and blue."},
-      {t:"Because screens need it", why:"Screens make black by turning lights off."},
-      {t:"Because CMY can’t make any dark colors at all", why:"They can make dark colors, just not a clean black."}
+      {t:"Because CMY together make a muddy dark brown", ok:true, why:"With black ink, text is crisp and shadows are deep, and the printer needs less ink."},
+      {t:"Because black is a primary color of light", why:"Black isn’t a primary color of light. Those are red, green and blue."},
+      {t:"Because screens need it", why:"A screen doesn’t need ink. It makes black by turning its lights off."},
+      {t:"Because CMY can’t make any dark colors at all", why:"The three inks can make dark colors, but they can’t make a clean black."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1121,49 +1121,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l7-x1", after:1, type:"match", q:"Match each element to the minimum contrast WCAG 2.2 level AA asks for.", pairs:[
-      ["Body text at 16 px","4.5 : 1","Normal-size text needs 4.5 : 1."],
-      ["A bold heading at 24 px","3 : 1","Large text needs 3 : 1."],
-      ["The border of a text input box","3 : 1 against its neighbors","Non-text contrast: 3 : 1 for parts of controls people need to see."]
+      ["Body text at 16 px","4.5 : 1","Body text at 16 px counts as normal-size text, so it needs 4.5 : 1."],
+      ["A bold heading at 24 px","3 : 1","A bold heading at 24 px counts as large text, so 3 : 1 is enough."],
+      ["The border of a text input box","3 : 1 against its neighbors","People need to see where the box is. Parts of controls like this border need 3 : 1."]
     ]},
     {id:"d1u4-l7-x2", after:1, type:"mcq", q:"A checker shows 4.49 : 1 for body text. Does it pass level AA?", options:[
-      {t:"No: ratios are never rounded", ok:true, why:"WCAG says values are not rounded."},
-      {t:"Yes, because it rounds to 4.5", why:"The W3C says not to round: 4.49 fails."},
-      {t:"Yes, because body text only needs 3 : 1", why:"3 : 1 is for large text."},
-      {t:"It depends on the color of the text, not on the ratio", why:"The rule is based on the ratio."}
+      {t:"No: ratios are never rounded", ok:true, why:"WCAG says that you don’t round contrast ratios, so 4.49 isn’t enough."},
+      {t:"Yes, because it rounds to 4.5", why:"The W3C says that you mustn’t round the ratio, so 4.49 : 1 fails."},
+      {t:"Yes, because body text only needs 3 : 1", why:"A ratio of 3 : 1 is enough for large text, but this is body text."},
+      {t:"It depends on the color of the text, not on the ratio", why:"The rule only looks at the ratio. The text can have any color."}
     ]},
     {id:"d1u4-l7-x3", after:2, type:"mcq", q:"Why does green count most in the relative luminance formula?", options:[
-      {t:"Because our eyes are most sensitive to green light", ok:true, why:"The weights (0.2126, 0.7152, 0.0722) follow how bright each light looks to us."},
-      {t:"Because green is the most popular color", why:"Popularity has nothing to do with the formula."},
-      {t:"Because screens have more green lights than red or blue ones", why:"Each pixel usually has one of each; the weights are about our eyes."},
-      {t:"Because green is the opposite of red", why:"Opposites don’t decide the weights."}
+      {t:"Because our eyes are most sensitive to green light", ok:true, why:"The weights (0.2126, 0.7152, 0.0722) show how bright each light looks to us, and green looks brightest."},
+      {t:"Because green is the most popular color", why:"It doesn’t matter for the formula which colors people like."},
+      {t:"Because screens have more green lights than red or blue ones", why:"A pixel usually has one light of each color. The weights come from the way our eyes work."},
+      {t:"Because green is the opposite of red", why:"The weights have nothing to do with opposite colors."}
     ]},
     {id:"d1u4-l7-x4", after:4, type:"mcq", q:"Which button label passes WCAG AA for normal-size text?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="10" width="150" height="54" rx="27" fill="#e07a4d"/><text x="85" y="42" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Book now</text><rect x="180" y="10" width="150" height="54" rx="27" fill="#e07a4d"/><text x="255" y="42" text-anchor="middle" font-weight="bold" style="fill:#1d1d1d">Book now</text><text x="85" y="88" text-anchor="middle" font-weight="bold">A</text><text x="255" y="88" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two orange buttons that say Book now. A has white text. B has near-black text.", options:[
-      {t:"A", why:"White on this orange is about 2.97 : 1, which fails."},
-      {t:"B", ok:true, why:"Near-black on this orange is about 5.7 : 1, which passes."},
-      {t:"Both pass", why:"White on mid-tone orange fails."},
-      {t:"Neither passes", why:"The dark text passes."}
+      {t:"A", why:"White on this orange has a ratio of about 2.97 : 1, so A fails."},
+      {t:"B", ok:true, why:"Near-black on this orange has a ratio of about 5.7 : 1, so B passes."},
+      {t:"Both pass", why:"They don’t both pass. White on this mid-tone orange doesn’t have enough contrast."},
+      {t:"Neither passes", why:"One of them does pass: the button with the dark text."}
     ]},
     {id:"d1u4-l7-x5", after:5, type:"mcq", q:"Which of these must meet WCAG’s 3 : 1 non-text contrast rule?", options:[
-      {t:"An icon-only “search” button that people need to find", ok:true, why:"Graphics and controls that people need to see must reach 3 : 1."},
-      {t:"A company logo", why:"Logos have no contrast requirement."},
-      {t:"A decorative pattern in the background", why:"Pure decoration is not covered."},
-      {t:"A button that is switched off and can’t be used", why:"Inactive controls are excluded."}
+      {t:"An icon-only “search” button that people need to find", ok:true, why:"If people need to see an icon or a control to use the page, it must reach 3 : 1."},
+      {t:"A company logo", why:"WCAG has no contrast requirement for logos."},
+      {t:"A decorative pattern in the background", why:"The rule doesn’t cover pure decoration."},
+      {t:"A button that is switched off and can’t be used", why:"The rule leaves out controls that are switched off."}
     ]},
     {id:"d1u4-l7-x6", after:6, type:"mcq", q:"White text on a photo of a beach passes 4.5 : 1 over the dark rocks but not over the pale sand. What is the best fix?", options:[
-      {t:"Put the text on a solid panel", ok:true, why:"Text over photos must pass at its weakest spot."},
-      {t:"Measure only over the rocks and call it a pass", why:"Readers see all of the text, including the parts over sand."},
-      {t:"Make the text thinner", why:"Thin text is harder to read, not easier."},
-      {t:"Add more colors to the photo", why:"That makes the background busier."}
+      {t:"Put the text on a solid panel", ok:true, why:"Text has to pass at its weakest spot, too. A solid panel gives the same contrast everywhere."},
+      {t:"Measure only over the rocks and call it a pass", why:"People have to read all of the text, including the parts over the pale sand."},
+      {t:"Make the text thinner", why:"Thin letters are even harder to read on a photo."},
+      {t:"Add more colors to the photo", why:"More colors would make the background busier, and the text would be harder to read."}
     ]},
-    {id:"d1u4-l7-x7", after:2, type:"number", q:"Text has relative luminance 0.10 and its background 0.90. What is the contrast ratio? Give one decimal place.", answer:6.3, tol:0.05, unit:": 1", why:"(0.90 + 0.05) ÷ (0.10 + 0.05) = 0.95 ÷ 0.15 = 6.33, so about 6.3 : 1.", wrongs:[
-      {v:9, tol:0.05, why:"You divided 0.90 by 0.10. Add 0.05 to both first."},
-      {v:0.2, tol:0.05, why:"You divided the darker by the lighter. Put the lighter on top."},
-      {v:6.4, tol:0.04, why:"Check your rounding: 6.33 rounds to 6.3."}
+    {id:"d1u4-l7-x7", after:2, type:"number", q:"Text has relative luminance 0.10 and its background 0.90. What is the contrast ratio? Give one decimal place.", answer:6.3, tol:0.05, unit:": 1", why:"Add 0.05 to both values and divide: (0.90 + 0.05) ÷ (0.10 + 0.05) = 0.95 ÷ 0.15 = 6.33, so about 6.3 : 1.", wrongs:[
+      {v:9, tol:0.05, why:"You divided 0.90 by 0.10. Add 0.05 to both numbers before you divide."},
+      {v:0.2, tol:0.05, why:"You divided the darker value by the lighter one. The lighter value goes first."},
+      {v:6.4, tol:0.04, why:"You’re very close. 6.33 rounds down to 6.3."}
     ], hint2:"Ratio = (lighter + 0.05) ÷ (darker + 0.05)."},
     {id:"d1u4-l7-x8", after:4, type:"mcq", q:"Which line of gray text passes AA for normal text on white?", fig:'<svg viewBox="0 0 340 96"><rect x="4" y="4" width="332" height="88" fill="#ffffff" stroke="#999999" stroke-width="1"/><text x="18" y="38" style="fill:#777777">A  Opening hours: 9 to 5</text><text x="18" y="72" style="fill:#767676">B  Opening hours: 9 to 5</text></svg>', alt:"Two lines of gray text on white that look identical. A is #777777 and B is #767676.", cap:"A is #777777. B is #767676.", options:[
-      {t:"A", why:"#777777 on white is 4.48 : 1, just below 4.5."},
-      {t:"B", ok:true, why:"#767676 on white is 4.54 : 1, just above 4.5."},
-      {t:"Both", why:"They look the same, but A is 4.48 : 1 and fails."}
+      {t:"A", why:"A is #777777. On white it has a ratio of 4.48 : 1, just below 4.5."},
+      {t:"B", ok:true, why:"B is #767676. On white it has a ratio of 4.54 : 1, just above 4.5."},
+      {t:"Both", why:"The two grays look the same to us, but A only has 4.48 : 1, so it fails."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1289,46 +1289,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l8-x1", after:0, type:"mcq", q:"How common is red–green CVD in people of Northern European ancestry, according to MedlinePlus?", options:[
-      {t:"About 1 in 12 men and 1 in 200 women", ok:true, why:"These are the figures given by the US National Library of Medicine."},
-      {t:"About 1 in 12 people, men and women equally", why:"It is far more common in men, because it is inherited on the X chromosome."},
-      {t:"About 1 in 10,000 people", why:"That is the rate for the rare blue–yellow type."},
-      {t:"About half of all men in every country of the world", why:"It is much rarer, and rates differ between populations."}
+      {t:"About 1 in 12 men and 1 in 200 women", ok:true, why:"MedlinePlus, from the US National Library of Medicine, gives these figures."},
+      {t:"About 1 in 12 people, men and women equally", why:"Red–green CVD is far more common in men, because it’s inherited on the X chromosome."},
+      {t:"About 1 in 10,000 people", why:"1 in 10,000 is the rate for blue–yellow CVD, which is rare."},
+      {t:"About half of all men in every country of the world", why:"Red–green CVD is much rarer than that, and the rates differ between populations."}
     ]},
     {id:"d1u4-l8-x2", after:0, type:"mcq", q:"Why is red–green color vision deficiency much more common in men than in women?", options:[
-      {t:"It is inherited on the X chromosome", ok:true, why:"Women have two X chromosomes, so both copies would need the change."},
-      {t:"Men look at screens more often", why:"Screen time doesn’t cause inherited CVD."},
-      {t:"Women have four types of cone cells", why:"That doesn’t explain the difference; the cause is X-linked inheritance."},
-      {t:"It is caused by working in bright light", why:"Inherited CVD is present from birth."}
+      {t:"It is inherited on the X chromosome", ok:true, why:"Women have two X chromosomes, so they’d usually need the change on both. Men have only one X chromosome."},
+      {t:"Men look at screens more often", why:"People inherit this kind of CVD, so looking at screens doesn’t cause it."},
+      {t:"Women have four types of cone cells", why:"The number of cone types doesn’t explain the difference. Look at how CVD is inherited."},
+      {t:"It is caused by working in bright light", why:"Inherited CVD is there from birth, so bright light at work can’t cause it."}
     ]},
     {id:"d1u4-l8-x3", after:1, type:"match", q:"Match each type to what is different.", pairs:[
-      ["Protanopia","Red-sensitive cones missing","A red–green type in which reds also look darker."],
-      ["Deuteranopia","Green-sensitive cones missing","It belongs to the deutan family, the most common kind of CVD."],
-      ["Tritanopia","Blue-sensitive cones missing","It is rare. People with it confuse blue with green, and yellow with pink."],
-      ["Achromatopsia","No color vision at all","It is very rare. Only lightness is left."]
+      ["Protanopia","Red-sensitive cones missing","Protanopia is a red–green type of CVD, and reds also look darker."],
+      ["Deuteranopia","Green-sensitive cones missing","Deuteranopia belongs to the deutan family, which is the most common kind of CVD."],
+      ["Tritanopia","Blue-sensitive cones missing","Tritanopia is rare. People with it confuse blue with green, and yellow with pink."],
+      ["Achromatopsia","No color vision at all","Achromatopsia is very rare. People with it only see how light or dark things are."]
     ]},
     {id:"d1u4-l8-x4", after:2, type:"mcq", q:"Which pair is most likely to be confused by someone with red–green CVD?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="45" height="56" fill="#c62828"/><rect x="57" y="8" width="45" height="56" fill="#2e7d32"/><rect x="120" y="8" width="45" height="56" fill="#0d2a66"/><rect x="167" y="8" width="45" height="56" fill="#ffe08a"/><rect x="230" y="8" width="45" height="56" fill="#1a1a1a"/><rect x="277" y="8" width="45" height="56" fill="#ffffff" stroke="#999999" stroke-width="1"/><text x="56" y="88" text-anchor="middle" font-weight="bold">A</text><text x="166" y="88" text-anchor="middle" font-weight="bold">B</text><text x="276" y="88" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three pairs of swatches. A: a red and a green of similar lightness. B: dark navy and pale yellow. C: near-black and white.", options:[
-      {t:"A", ok:true, why:"Red and green of similar value are the classic problem pair."},
-      {t:"B", why:"Navy and pale yellow differ greatly in value, so they stay distinct."},
-      {t:"C", why:"Black and white differ only in value, which CVD doesn’t affect."}
+      {t:"A", ok:true, why:"Red and green with a similar value are the pair that people with red–green CVD typically confuse."},
+      {t:"B", why:"Navy is very dark and pale yellow is very light, so people can still tell them apart."},
+      {t:"C", why:"Black and white only differ in value, and CVD doesn’t change how people see that."}
     ]},
     {id:"d1u4-l8-x5", after:6, type:"sort", q:"Does each design rely on color alone, or does it back color up?", buckets:["Color alone","Backed up"], items:[
-      {t:"Required form fields shown only with red labels", b:0, why:"Nothing but color marks them."},
-      {t:"Required fields with red labels and the word “(required)”", b:1, why:"The word carries the meaning without color."},
-      {t:"Links in text shown in blue and underlined", b:1, why:"The underline marks them too."},
-      {t:"A map where only line colors tell the bus routes apart", b:0, why:"Color is the only clue."},
-      {t:"A chart with a solid line and a dashed line, each labeled", b:1, why:"Line style and labels carry the meaning."},
-      {t:"A battery icon that only turns red when low", b:0, why:"Unless the fill level or a number also changes, color is the only clue."}
+      {t:"Required form fields shown only with red labels", b:0, why:"Only the red color shows which fields people have to fill in."},
+      {t:"Required fields with red labels and the word “(required)”", b:1, why:"People can read the word “(required)” even if they don’t see the red."},
+      {t:"Links in text shown in blue and underlined", b:1, why:"The underline shows where the links are, even without the blue."},
+      {t:"A map where only line colors tell the bus routes apart", b:0, why:"People can only tell the routes apart by the color of the lines."},
+      {t:"A chart with a solid line and a dashed line, each labeled", b:1, why:"The line styles and the labels show which line is which, even without color."},
+      {t:"A battery icon that only turns red when low", b:0, why:"The color is the only clue here, unless the fill level or a number changes too."}
     ]},
     {id:"d1u4-l8-x6", after:6, type:"mcq", q:"Which line chart can be read without color?", fig:'<svg viewBox="0 0 340 130"><rect x="4" y="4" width="160" height="100" fill="#ffffff" stroke="#bbbbbb" stroke-width="1"/><path d="M14 86 L54 64 L94 70 L154 30" fill="none" stroke="#c62828" stroke-width="3"/><path d="M14 74 L54 80 L94 52 L154 58" fill="none" stroke="#2e7d32" stroke-width="3"/><rect x="176" y="4" width="160" height="100" fill="#ffffff" stroke="#bbbbbb" stroke-width="1"/><path d="M186 86 L226 64 L266 70 L326 30" fill="none" stroke="#c62828" stroke-width="3"/><path d="M186 74 L226 80 L266 52 L326 58" fill="none" stroke="#2e7d32" stroke-width="3" stroke-dasharray="7 5"/><circle cx="326" cy="30" r="4" fill="#c62828"/><text x="320" y="24" text-anchor="end" style="fill:#222222;font-size:12px">Rent</text><text x="320" y="72" text-anchor="end" style="fill:#222222;font-size:12px">Food</text><text x="84" y="122" text-anchor="middle" font-weight="bold">A</text><text x="256" y="122" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Chart A: a red line and a green line with no labels. Chart B: the same lines, but one is solid and one is dashed, and each has its name, Rent or Food, written next to it.", options:[
-      {t:"A", why:"Only color separates the two lines."},
-      {t:"B", ok:true, why:"Line style and direct labels carry the meaning without color."},
-      {t:"Both", why:"In A, nothing but color tells the lines apart."}
+      {t:"A", why:"In A, you can only tell the two lines apart by their color."},
+      {t:"B", ok:true, why:"In B, the line styles and the labels tell you which line is which."},
+      {t:"Both", why:"A doesn’t work without color, because the two lines have no other difference."}
     ]},
     {id:"d1u4-l8-x7", after:9, type:"mcq", q:"Hyun-woo’s palette passes every simulation in the Color Studio. What else should he still do?", options:[
-      {t:"Check text contrast and ask people with CVD", ok:true, why:"Simulations are approximate and don’t check readability or real use."},
-      {t:"Nothing: passing simulations proves the design is accessible", why:"Simulations show the strongest form only, and don’t check contrast or real use."},
-      {t:"Remove all color from the design to be completely safe", why:"Color helps many people; the goal is not to rely on it alone."},
-      {t:"Use only red and green, because they passed", why:"Red and green are the riskiest pair; passing once is no reason to choose them."}
+      {t:"Check text contrast and ask people with CVD", ok:true, why:"A simulation is only approximate. It doesn’t check if text is readable or how real people use the design."},
+      {t:"Nothing: passing simulations proves the design is accessible", why:"A simulation only shows the strongest form of CVD. It doesn’t check contrast or real use, so it can’t prove that."},
+      {t:"Remove all color from the design to be completely safe", why:"Color helps many people, so Hyun-woo should keep it. He just shouldn’t use it as the only clue."},
+      {t:"Use only red and green, because they passed", why:"Red and green are the riskiest pair. Passing once isn’t a good reason to choose them."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1453,46 +1453,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l9-x1", after:1, type:"match", q:"Match each color to its most likely role in a palette.", pairs:[
-      ["Very pale warm gray, covering most of the page","Background","Light neutrals usually cover the most area."],
-      ["Near-black blue","Text","Very dark colors give strong contrast for text."],
-      ["Small bright coral, only on the “Buy” button","Accent","A small strong color points to what matters."],
-      ["Deep green, used for the top bar and headings","Main color","The main color is the one people remember, used for big shapes and headings."]
+      ["Very pale warm gray, covering most of the page","Background","A very light neutral color usually covers most of the page."],
+      ["Near-black blue","Text","Very dark colors have strong contrast with a light background, so they work well for text."],
+      ["Small bright coral, only on the “Buy” button","Accent","A small spot of strong color shows people what matters."],
+      ["Deep green, used for the top bar and headings","Main color","People remember the main color, so it’s used for big shapes and headings."]
     ]},
     {id:"d1u4-l9-x2", after:2, type:"mcq", q:"An accent yellow has a 1.8 : 1 ratio on the off-white background. How should the palette use it?", fig:'<svg viewBox="0 0 340 100"><rect x="4" y="4" width="332" height="92" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><text x="18" y="40" font-weight="bold" style="fill:#e8b04a">New this week</text><rect x="18" y="56" width="130" height="28" rx="14" fill="#e8b04a"/><text x="83" y="75" text-anchor="middle" font-weight="bold" style="fill:#2a2522">New this week</text></svg>', alt:"On an off-white background: the words New this week in yellow, hard to read; below, a yellow badge with the same words in dark brown, easy to read.", options:[
-      {t:"For shapes and highlights, not text", ok:true, why:"It fails as text, but shapes don’t need 4.5 : 1."},
-      {t:"For body text, because yellow stands out", why:"1.8 : 1 is far below 4.5 : 1."},
-      {t:"For headings only, because headings are large", why:"Large text still needs 3 : 1."},
-      {t:"Not at all, because every color in a palette must pass as text", why:"Accents can be used for shapes and highlights."}
+      {t:"For shapes and highlights, not text", ok:true, why:"The yellow doesn’t have enough contrast for text, but shapes don’t need 4.5 : 1."},
+      {t:"For body text, because yellow stands out", why:"Body text needs 4.5 : 1, and this yellow only has 1.8 : 1."},
+      {t:"For headings only, because headings are large", why:"Headings are large, but large text still needs 3 : 1, and this yellow only has 1.8 : 1."},
+      {t:"Not at all, because every color in a palette must pass as text", why:"The yellow can stay in the palette. An accent can be used for shapes and highlights."}
     ]},
     {id:"d1u4-l9-x3", after:3, type:"mcq", q:"Why do palettes taken from photos often need adjusting?", options:[
-      {t:"Photo colors are often muted and close in value, so text pairs may fail", ok:true, why:"Real light and shadow give soft, similar colors."},
-      {t:"Photos never contain real colors", why:"They do, though cameras guess the light."},
-      {t:"Photo palettes always have exactly the right number of colors for every design", why:"The number is a choice; values usually still need work."},
-      {t:"Palette tools always change the colors to random ones", why:"The tool groups real pixels from the photo."}
+      {t:"Photo colors are often muted and close in value, so text pairs may fail", ok:true, why:"Real light and shadow make the colors in a photo soft and similar to each other."},
+      {t:"Photos never contain real colors", why:"Photos do contain real colors, though a camera has to guess the color of the light."},
+      {t:"Photo palettes always have exactly the right number of colors for every design", why:"You choose how many colors you want, and you usually still have to adjust their values."},
+      {t:"Palette tools always change the colors to random ones", why:"The tool doesn’t invent colors. It groups the real pixels in your photo."}
     ]},
     {id:"d1u4-l9-x4", after:6, type:"mcq", q:"Which layout follows a rough 60–30–10 split?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="6" width="96" height="100" fill="#e8b04a"/><rect x="10" y="6" width="32" height="100" fill="#1f5f6b"/><rect x="74" y="6" width="32" height="100" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><rect x="122" y="6" width="96" height="100" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><rect x="122" y="6" width="96" height="28" fill="#1f5f6b"/><rect x="134" y="84" width="34" height="12" rx="6" fill="#e8b04a"/><rect x="234" y="6" width="96" height="100" fill="#1f5f6b"/><rect x="234" y="40" width="96" height="34" fill="#e8b04a"/><rect x="234" y="74" width="96" height="32" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><text x="58" y="124" text-anchor="middle" font-weight="bold">A</text><text x="170" y="124" text-anchor="middle" font-weight="bold">B</text><text x="282" y="124" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"A: three vertical stripes, teal, gold and off-white, each about a third. B: mostly off-white, a teal top band, and a small gold button. C: about equal bands of teal, gold and off-white.", options:[
-      {t:"A", why:"The three colors take about equal areas."},
-      {t:"B", ok:true, why:"It is mostly off-white, with a teal band and a small gold accent."},
-      {t:"C", why:"The three colors take about equal areas, so none leads."}
+      {t:"A", why:"In A, the three colors cover about equal areas."},
+      {t:"B", ok:true, why:"Most of B is off-white. It has a teal band and a small gold accent."},
+      {t:"C", why:"In C, the three colors cover about equal areas, so no color leads."}
     ]},
     {id:"d1u4-l9-x5", after:6, type:"mcq", q:"What is the 60–30–10 rule?", options:[
-      {t:"A rule of thumb from interior design", ok:true, why:"It is a habit designers share, not a law. Use it as a starting point and adjust by eye."},
-      {t:"A WCAG rule for color amounts", why:"WCAG has no rule about color amounts."},
-      {t:"A scientific law of color harmony proven by many studies", why:"It is a habit designers share, not a research finding."},
-      {t:"The minimum contrast ratio for large text", why:"Large text needs 3 : 1; 60–30–10 is about area."}
+      {t:"A rule of thumb from interior design", ok:true, why:"Many designers use this split out of habit. You can start with it and then adjust the areas by eye."},
+      {t:"A WCAG rule for color amounts", why:"WCAG doesn’t have a rule about how much of each color you use."},
+      {t:"A scientific law of color harmony proven by many studies", why:"The rule doesn’t come from research. Designers share it as a habit."},
+      {t:"The minimum contrast ratio for large text", why:"60–30–10 is about area. The minimum contrast for large text is 3 : 1."}
     ]},
     {id:"d1u4-l9-x6", after:7, type:"order", q:"Put these palette steps in a sensible order.", items:[
-      {t:"Start from a harmony or a photo", why:"You need candidate colors first."},
-      {t:"Give each color a role", why:"Roles decide how each color will be used."},
-      {t:"Adjust values so every text pair passes contrast", why:"Fix readability once roles are clear."},
-      {t:"Test in grayscale and the simulator, then with real people", why:"Testing comes last, and may send you back."}
+      {t:"Start from a harmony or a photo", why:"You need some colors to work with before you can do anything else."},
+      {t:"Give each color a role", why:"The roles tell you how you’ll use each color."},
+      {t:"Adjust values so every text pair passes contrast", why:"Once you know which colors are for text, you can make sure that people can read it."},
+      {t:"Test in grayscale and the simulator, then with real people", why:"You test when the palette is ready. The results may send you back to an earlier step."}
     ]},
     {id:"d1u4-l9-x7", after:7, type:"sort", q:"Is each one part of testing a palette, or not?", buckets:["A real test","Not a real test"], items:[
-      {t:"Checking every text pair in a contrast checker", b:0, why:"Contrast is the first check."},
-      {t:"Looking at the design in grayscale", b:0, why:"It shows whether value carries the hierarchy."},
-      {t:"Asking a few people from the audience", b:0, why:"Real people catch surprises."},
-      {t:"Checking that the colors are popular this year", b:1, why:"Trends say nothing about whether the palette works."},
-      {t:"Making sure every color in the palette is used in equal amounts", b:1, why:"Equal amounts usually make a design weaker, not stronger."}
+      {t:"Checking every text pair in a contrast checker", b:0, why:"Contrast is the first thing to check in a palette."},
+      {t:"Looking at the design in grayscale", b:0, why:"In grayscale, you can see if the most important things still stand out by their value."},
+      {t:"Asking a few people from the audience", b:0, why:"Real people notice problems that you didn’t expect."},
+      {t:"Checking that the colors are popular this year", b:1, why:"A color can be popular and still not work in your palette."},
+      {t:"Making sure every color in the palette is used in equal amounts", b:1, why:"Equal amounts usually make a design weaker, because no color leads."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1589,39 +1589,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l10-x1", after:1, type:"mcq", q:"A 1080-pixel social post has a date line at 34 px. Why aim for 4.5 : 1, not just the 3 : 1 for large text?", options:[
-      {t:"Because phones show the post much smaller", ok:true, why:"On many phones the post appears at about a third of its size, and small text needs more contrast."},
-      {t:"Because 34 px is not large text under any rule", why:"In the file it counts as large; the problem is how small it appears on a phone."},
-      {t:"Because social media apps change all colors", why:"Apps don’t recolor posts; the problem is size."},
-      {t:"Because 3 : 1 is only for printed posters", why:"The 3 : 1 rule is for large text on screens too."}
+      {t:"Because phones show the post much smaller", ok:true, why:"On many phones the post is only about a third of its size, and small text needs more contrast."},
+      {t:"Because 34 px is not large text under any rule", why:"In the file, the line does count as large text. The problem is how small it looks on a phone."},
+      {t:"Because social media apps change all colors", why:"Apps don’t change the colors of your post. The problem is the size."},
+      {t:"Because 3 : 1 is only for printed posters", why:"The 3 : 1 rule is for large text on screens too, not only for posters."}
     ]},
     {id:"d1u4-l10-x2", after:1, type:"mcq", q:"Which set of three versions is the best color study?", options:[
-      {t:"Calm, bold, and one from a photo", ok:true, why:"Three clearly different directions teach you most."},
-      {t:"Three blues that are only slightly different", why:"The versions are too similar to compare."},
-      {t:"Three versions with different words and layouts as well as different colors", why:"Then you can’t tell what the color changed."},
-      {t:"Three random harmonies without roles or checks", why:"Random palettes without roles often fail contrast."}
+      {t:"Calm, bold, and one from a photo", ok:true, why:"You learn most when the three versions go in clearly different directions."},
+      {t:"Three blues that are only slightly different", why:"These three blues are too similar, so you can’t learn much from comparing them."},
+      {t:"Three versions with different words and layouts as well as different colors", why:"If the words and layouts change too, you can’t tell what the color changed."},
+      {t:"Three random harmonies without roles or checks", why:"Random palettes without roles often have too little contrast."}
     ]},
     {id:"d1u4-l10-x9", after:4, type:"mcq", q:"This is one version’s palette, first as most people see it, then simulated for deuteranopia. Which two colors become hard to tell apart?", fig:'<svg viewBox="0 0 340 136"><text class="s" x="10" y="16">Typical</text><rect x="10" y="22" width="76" height="36" fill="#fff7ec" stroke="#999999" stroke-width="1"/><rect x="92" y="22" width="76" height="36" fill="#1d3b3a"/><rect x="174" y="22" width="76" height="36" fill="#c62828"/><rect x="256" y="22" width="76" height="36" fill="#2e7d32"/><text class="s" x="10" y="80">Deuteranopia</text><rect x="10" y="86" width="76" height="36" fill="#fcf9ec" stroke="#999999" stroke-width="1"/><rect x="92" y="86" width="76" height="36" fill="#33343a"/><rect x="174" y="86" width="76" height="36" fill="#817420"/><rect x="256" y="86" width="76" height="36" fill="#756b38"/></svg>', alt:"Two rows of four swatches. Top row, typical: cream, dark teal, red, green. Bottom row, deuteranopia: cream, dark gray, olive brown, and another olive brown that looks almost the same.", cap:"Cream, dark teal, red and green, simulated.", options:[
-      {t:"The red and the green", ok:true, why:"Both become olive brown, and their values are close too."},
-      {t:"The cream and the dark teal", why:"They differ hugely in value, so they stay distinct."},
-      {t:"The dark teal and the green", why:"The teal becomes a dark gray, much darker than the green’s olive."},
-      {t:"None of them", why:"The red and the green nearly match in the simulation."}
+      {t:"The red and the green", ok:true, why:"In the simulation, both colors turn olive brown, and their values are close too."},
+      {t:"The cream and the dark teal", why:"The cream is very light and the teal is very dark, so people can still tell them apart."},
+      {t:"The dark teal and the green", why:"In the simulation, the teal turns dark gray. That’s much darker than the olive of the green."},
+      {t:"None of them", why:"In the simulation, two of the colors nearly match: the red and the green."}
     ]},
     {id:"d1u4-l10-x10", after:4, type:"mcq", q:"Two versions of the post, turned to grayscale. In which one is the title still the first thing you see?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="6" width="150" height="100" fill="#efefef" stroke="#999999" stroke-width="1"/><rect x="22" y="22" width="110" height="14" fill="#b4b4b4"/><rect x="22" y="44" width="126" height="6" fill="#7a7a7a"/><rect x="22" y="80" width="120" height="10" fill="#3a3a3a"/><rect x="180" y="6" width="150" height="100" fill="#f4f4f4" stroke="#999999" stroke-width="1"/><rect x="192" y="22" width="110" height="14" fill="#2e2e2e"/><rect x="192" y="44" width="126" height="6" fill="#6a6a6a"/><rect x="192" y="80" width="120" height="10" fill="#5a5a5a"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two gray thumbnails. In A, the title bar is a pale gray and the date bar at the bottom is the darkest thing. In B, the title bar is the darkest thing, and the line and date are mid grays.", options:[
-      {t:"A", why:"In A the pale title is weaker than the dark date, so the eye goes to the date first."},
-      {t:"B", ok:true, why:"The title is the darkest and largest, so it still leads without color."},
-      {t:"Both equally", why:"In A the title is much paler than the date."}
+      {t:"A", why:"In A, the title is pale and the date is dark, so you look at the date first."},
+      {t:"B", ok:true, why:"In B, the title is the darkest and largest text, so you still see it first without color."},
+      {t:"Both equally", why:"The two versions aren’t equal. In A, the title is much paler than the date."}
     ]},
     {id:"d1u4-l10-x3", after:6, type:"order", q:"Put the testing and choosing steps in order.", items:[
-      {t:"Check every text line’s contrast", why:"Readability first: a version that fails can be fixed or dropped early."},
-      {t:"Look at each version in grayscale and in the simulator", why:"Then check value and color vision."},
-      {t:"Show the versions to a few people for five seconds", why:"Real viewers come after the technical checks."},
-      {t:"Choose one and write your reasons", why:"The choice comes last, based on the results."}
+      {t:"Check every text line’s contrast", why:"Check the contrast first. If a version fails, you can fix it or drop it early."},
+      {t:"Look at each version in grayscale and in the simulator", why:"Next, check the values and how the colors look to people with CVD."},
+      {t:"Show the versions to a few people for five seconds", why:"Show the versions to real people after you’ve done the technical checks."},
+      {t:"Choose one and write your reasons", why:"Choose at the end, when you have all the results."}
     ]},
     {id:"d1u4-l10-x4", after:6, type:"mcq", q:"Version A passes every check but one tester missed the date. Version C passes every check and all testers found the date. Which choice is best supported?", options:[
-      {t:"C, because more testers found the date", ok:true, why:"The test shows a real difference in finding the key fact."},
-      {t:"A, because it was made first", why:"The order of making doesn’t matter."},
-      {t:"Neither, because one tester proves nothing", why:"Small tests can’t prove much, but they give useful evidence for a choice."},
-      {t:"A, because calm colors are always better for events", why:"No color mood is always better; it depends on the brief."}
+      {t:"C, because more testers found the date", ok:true, why:"The date is the key fact, and more testers found it in version C."},
+      {t:"A, because it was made first", why:"It doesn’t matter which version you made first."},
+      {t:"Neither, because one tester proves nothing", why:"A small test can’t prove much, but it still gives you useful evidence for your choice."},
+      {t:"A, because calm colors are always better for events", why:"Calm colors aren’t always better. It depends on the brief."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1710,39 +1710,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l11-x1", after:1, type:"mcq", q:"In your final post, you want the date to stand out more. Which change keeps it a fair color study?", options:[
-      {t:"Use a darker date color", ok:true, why:"Only the color changes, so you still learn what color does."},
-      {t:"Make the date bigger", why:"Size is a layout change; the brief keeps words, sizes and positions."},
-      {t:"Make the date bold", why:"Weight changes the type, not the color."},
-      {t:"Move the date to the top of the post", why:"That changes the layout."}
+      {t:"Use a darker date color", ok:true, why:"Only the color changes, so you still learn what color can do."},
+      {t:"Make the date bigger", why:"The size is part of the layout. The brief says that words, sizes and positions stay the same."},
+      {t:"Make the date bold", why:"Bold is a change in the type, so it’s no longer a study of color only."},
+      {t:"Move the date to the top of the post", why:"Moving the date changes the layout, so it’s no longer a study of color only."}
     ]},
     {id:"d1u4-l10-x5", after:2, type:"mcq", q:"Why did the date in the original Repair Café post fail?", fig:'<svg viewBox="0 0 340 120"><rect x="10" y="6" width="320" height="100" fill="#fbf7f0" stroke="#999999" stroke-width="1"/><text x="26" y="44" font-weight="bold" style="fill:#1d3b3a">Repair Café</text><text x="26" y="80" font-weight="bold" style="fill:#e07a4d">Sunday, June 7 · 1 to 4 p.m.</text></svg>', alt:"On a cream background, Repair Café in dark teal, and the date in orange.", options:[
-      {t:"Its contrast is only 2.79 : 1", ok:true, why:"The orange is too close in value to the cream."},
-      {t:"Orange is a bad color for dates", why:"Orange can work as a background or in a darker version; the problem is value contrast."},
-      {t:"The date is too long", why:"Length isn’t the problem."},
-      {t:"Cream backgrounds never work", why:"Cream works well with dark text."}
+      {t:"Its contrast is only 2.79 : 1", ok:true, why:"The orange and the cream are too close in value, so the date is hard to see."},
+      {t:"Orange is a bad color for dates", why:"Orange can work as a background, or as text if you make it darker. The problem here is the value contrast."},
+      {t:"The date is too long", why:"The length of the date isn’t the problem."},
+      {t:"Cream backgrounds never work", why:"A cream background works well with dark text."}
     ]},
     {id:"d1u4-l10-x8", after:2, type:"mcq", q:"These are the starting and final Repair Café posts turned to grayscale. In which one is the date easier to find?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="6" width="150" height="100" fill="#f7f7f7" stroke="#999999" stroke-width="1"/><rect x="22" y="22" width="110" height="14" fill="#363636"/><rect x="22" y="44" width="126" height="6" fill="#363636"/><rect x="22" y="80" width="120" height="10" fill="#969696"/><rect x="180" y="6" width="150" height="100" fill="#f8f8f8" stroke="#999999" stroke-width="1"/><rect x="192" y="22" width="110" height="14" fill="#373737"/><rect x="192" y="44" width="126" height="6" fill="#5c5c5c"/><rect x="192" y="80" width="120" height="10" fill="#6b6b6b"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two gray thumbnails. In A, the date bar is pale gray on near-white. In B, the date bar is a darker gray.", options:[
-      {t:"A", why:"The orange date became a pale gray: about 2.8 : 1."},
-      {t:"B", ok:true, why:"The rust date stays a clear mid-dark gray: about 5 : 1."},
-      {t:"No difference", why:"In A the date almost disappears."}
+      {t:"A", why:"In A, the orange date turned into a pale gray. Its ratio is only about 2.8 : 1."},
+      {t:"B", ok:true, why:"In B, the rust date is still a clear, fairly dark gray. Its ratio is about 5 : 1."},
+      {t:"No difference", why:"There is a difference. In A, the date almost disappears."}
     ]},
     {id:"d1u4-l10-x6", after:4, type:"sort", q:"In the critique of your before and after, is each sentence describing, analyzing or judging?", buckets:["Describe","Analyze","Judge"], items:[
-      {t:"“The date is rust orange on cream, 5.03 : 1.”", b:0, why:"It reports what is there, without opinion."},
-      {t:"“The title is the darkest and largest, so people see it first.”", b:1, why:"It explains how the design works."},
-      {t:"“The final version does the job better for people scrolling on a phone.”", b:2, why:"It gives a verdict against the job."},
-      {t:"“Every color has a role, and the accent marks the date.”", b:1, why:"It explains how the parts work together."}
+      {t:"“The date is rust orange on cream, 5.03 : 1.”", b:0, why:"The sentence says what’s there and doesn’t give an opinion."},
+      {t:"“The title is the darkest and largest, so people see it first.”", b:1, why:"The sentence explains how the design guides the reader’s eye."},
+      {t:"“The final version does the job better for people scrolling on a phone.”", b:2, why:"The sentence says how well the design does its job for its audience."},
+      {t:"“Every color has a role, and the accent marks the date.”", b:1, why:"The sentence explains how the parts work together."}
     ]},
     {id:"d1u4-l11-x2", after:7, type:"mcq", q:"Dara’s post again. Which change should come first?", fig:'<svg viewBox="0 0 340 212"><rect x="70" y="6" width="200" height="200" fill="#c62828"/><text x="86" y="52" font-weight="bold" style="fill:#ffffff;font-size:24px">Repair</text><text x="86" y="80" font-weight="bold" style="fill:#ffffff;font-size:24px">Café</text><path d="M206 30 H236 L250 72 H192 Z" fill="#7b1fa2"/><rect x="217" y="72" width="8" height="40" fill="#fdd835"/><rect x="199" y="112" width="44" height="8" fill="#fdd835"/><text x="86" y="146" style="fill:#f4a6a6;font-size:13px">Bring something broken.</text><text x="86" y="163" style="fill:#f4a6a6;font-size:13px">We fix it together.</text><text x="86" y="190" font-weight="bold" style="fill:#43a047;font-size:13px">Sun, June 7 · 1–4 p.m.</text></svg>', alt:"A square post on a strong red background. Top left: Repair Café in large white letters. Top right: a lamp with a purple shade and a yellow stand. Below: two lines in pale pink, Bring something broken. We fix it together. At the bottom: the date in bold green, which is hard to see on the red.", cap:"Dara’s recolor.", options:[
-      {t:"Fix the date’s contrast", ok:true, why:"The date is the key fact, and at 1.70 : 1 it can’t be read. Readability comes first."},
-      {t:"Recolor the lamp in the palette’s colors", why:"That helps harmony, but the date still can’t be read."},
-      {t:"Swap the red background for blue", why:"Red can work; the problem is the date on it."},
-      {t:"Make the title pink to match the line", why:"The pink is 2.91 : 1 on the red, so the title would fail too."}
+      {t:"Fix the date’s contrast", ok:true, why:"People need the date, and they can’t read it at 1.70 : 1. Fix what people can’t read first."},
+      {t:"Recolor the lamp in the palette’s colors", why:"A lamp in the palette’s colors would look better, but people still couldn’t read the date."},
+      {t:"Swap the red background for blue", why:"A red background can work. The problem is the date on it."},
+      {t:"Make the title pink to match the line", why:"The pink only has 2.91 : 1 on the red, so the title would fail too."}
     ]},
     {id:"d1u4-l10-x7", after:8, type:"mcq", q:"Which habit from this unit protects people with color vision deficiency most directly?", options:[
-      {t:"Never letting color alone carry a meaning", ok:true, why:"Words, icons, shapes and value carry the meaning for everyone."},
-      {t:"Using the 60–30–10 rule", why:"That helps proportion, not access."},
-      {t:"Choosing a complementary harmony", why:"A harmony says nothing about access. On a painter’s wheel, complementary red and green are a classic problem pair."},
-      {t:"Picking colors from a famous painting", why:"That doesn’t make information accessible."}
+      {t:"Never letting color alone carry a meaning", ok:true, why:"If words, icons, shapes and value also carry the meaning, everyone can understand it."},
+      {t:"Using the 60–30–10 rule", why:"The 60–30–10 rule helps with proportion, but it doesn’t make a design more accessible."},
+      {t:"Choosing a complementary harmony", why:"A harmony doesn’t make a design accessible. Red and green, for example, are complementary on the painter’s wheel, but people with red–green CVD often confuse them."},
+      {t:"Picking colors from a famous painting", why:"Beautiful colors from a painting don’t make information accessible."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1759,76 +1759,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u4-cp01", lesson:"d1u4-l1", level:2, q:"A designer picks a mid-gray for text on a dark slide and on a white slide. On the dark slide the gray looks lighter. Why?", options:[
-     {t:"Simultaneous contrast", ok:true, why:"The brain judges each color against its neighbors."},
-     {t:"The projector changes the gray’s code on dark slides", why:"The code is the same; the surround changes how it looks."},
-     {t:"Color constancy removes the gray", why:"Color constancy is about the light in a scene, not the surround."},
-     {t:"Grays are not real colors, so they change at random", why:"Grays are colors with no saturation; the change has a clear cause."}
+     {t:"Simultaneous contrast", ok:true, why:"The brain judges a color by comparing it with the colors around it."},
+     {t:"The projector changes the gray’s code on dark slides", why:"The gray has the same code on both slides. The color around it changes how it looks."},
+     {t:"Color constancy removes the gray", why:"Color constancy is about the light in a scene, not about the colors next to each other."},
+     {t:"Grays are not real colors, so they change at random", why:"A gray is a color without saturation, and this change isn’t random. It has a clear cause."}
    ]},
    {id:"d1u4-cp02", lesson:"d1u4-l2", level:2, q:"Light green text on a white background is hard to read. Which change is most likely to fix it?", options:[
-     {t:"Make the green much darker", ok:true, why:"Readability depends mostly on value contrast."},
-     {t:"Change it to light blue", why:"A different hue with the same light value is just as hard to read."},
-     {t:"Make the green more saturated but keep it light", why:"Saturation doesn’t fix a missing value difference."},
-     {t:"Add a light green shadow behind the letters to make them stand out more", why:"A light shadow on white adds little contrast."}
+     {t:"Make the green much darker", ok:true, why:"Readability depends mostly on value contrast, and a dark green has much more of it on white."},
+     {t:"Change it to light blue", why:"Light blue is a different hue, but it’s just as light, so it’s just as hard to read."},
+     {t:"Make the green more saturated but keep it light", why:"A more vivid green is still a light green, so the difference in value is still missing."},
+     {t:"Add a light green shadow behind the letters to make them stand out more", why:"A light shadow hardly stands out on white, so it adds little contrast."}
    ]},
    {id:"d1u4-cp03", lesson:"d1u4-l3", level:2, q:"A poster uses a red and a green of the same value, in equal areas. What is the best first fix?", options:[
-     {t:"Let one lead and change one value", ok:true, why:"Proportion and value are where harmonies usually go wrong."},
-     {t:"Swap the red for an orange of the same value", why:"Same value still gives weak contrast."},
-     {t:"Add a third equally bright color", why:"That adds more competition."},
-     {t:"Nothing: complements always look good", why:"Same-value complements vibrate and blur."}
+     {t:"Let one lead and change one value", ok:true, why:"When a harmony doesn’t work, the problem is usually the proportion or the value."},
+     {t:"Swap the red for an orange of the same value", why:"The orange has the same value as the red, so the contrast would still be weak."},
+     {t:"Add a third equally bright color", why:"A third bright color would compete with the other two."},
+     {t:"Nothing: complements always look good", why:"Complementary colors with the same value seem to vibrate and blur."}
    ]},
    {id:"d1u4-cp04", lesson:"d1u4-l4", level:3, q:"A pitch says: “Our blue logo makes customers trust us 30% more.” No source is given. What is the best response?", options:[
-     {t:"Ask for the study, and test with customers", ok:true, why:"Claims about behavior need evidence; associations can be tested."},
-     {t:"Accept it, because blue is the color of trust", why:"That is a common association, not proof of a 30% effect."},
-     {t:"Reject blue completely", why:"Blue may still be a good choice; the problem is the claim."},
-     {t:"Change the logo to red, which is known to work better", why:"There is no evidence for that either."}
+     {t:"Ask for the study, and test with customers", ok:true, why:"A claim about what customers do needs evidence. You can also test what they associate with the logo."},
+     {t:"Accept it, because blue is the color of trust", why:"Many people associate blue with trust, but that doesn’t prove an effect of 30%."},
+     {t:"Reject blue completely", why:"Blue may still be a good choice. The problem is the claim about 30%."},
+     {t:"Change the logo to red, which is known to work better", why:"There’s no evidence that red works better either."}
    ]},
    {id:"d1u4-cp05", lesson:"d1u4-l5", level:3, q:"An app shows price changes only as red or green numbers. It will be used in several countries. What is the best design?", options:[
-     {t:"Add arrows and signs, and follow local colors", ok:true, why:"Conventions differ; signs work everywhere."},
-     {t:"Use green for rising prices everywhere, because that is the rule", why:"In mainland China, red usually marks rising prices."},
-     {t:"Remove color entirely", why:"Color helps when it follows the local convention."},
-     {t:"Let each user guess", why:"Guessing causes costly mistakes."}
+     {t:"Add arrows and signs, and follow local colors", ok:true, why:"Color conventions differ between countries, but people everywhere can read arrows and signs."},
+     {t:"Use green for rising prices everywhere, because that is the rule", why:"Green doesn’t mean rising prices everywhere. In mainland China, red usually marks them."},
+     {t:"Remove color entirely", why:"Color is helpful when it follows the local convention, so you don’t need to remove it."},
+     {t:"Let each user guess", why:"If users guess wrong, the mistake can cost them money."}
    ]},
    {id:"d1u4-cp06", lesson:"d1u4-l6", level:2, q:"What is #808080?", options:[
-     {t:"A middle gray: red, green and blue are all 128", ok:true, why:"80 in HEX is 8 × 16 + 0 = 128, and equal values make gray."},
-     {t:"Pure red", why:"Pure red is #FF0000."},
-     {t:"Black", why:"Black is #000000."},
-     {t:"A bright green at 80% strength", why:"All three pairs are equal, so it is a gray."}
+     {t:"A middle gray: red, green and blue are all 128", ok:true, why:"In HEX, 80 is 8 × 16 + 0 = 128. When all three values are equal, you get gray."},
+     {t:"Pure red", why:"The code for pure red is #FF0000."},
+     {t:"Black", why:"The code for black is #000000."},
+     {t:"A bright green at 80% strength", why:"All three pairs are the same, so no color is stronger than the others. That makes a gray."}
    ]},
    {id:"d1u4-cp07", lesson:"d1u4-l7", level:2, q:"Body text at 16 px has a contrast ratio of 3.8 : 1. Does it meet WCAG 2.2 level AA?", options:[
-     {t:"No, normal text needs 4.5 : 1", ok:true, why:"3.8 is below 4.5."},
-     {t:"Yes, because 3 : 1 is enough for all text", why:"3 : 1 is only for large text."},
-     {t:"Yes, if the font is bold", why:"Bold counts as large only from 18.66 px."},
-     {t:"Only if the text is in a logo", why:"Logos are exempt, but this is body text."}
+     {t:"No, normal text needs 4.5 : 1", ok:true, why:"The ratio of 3.8 : 1 is below 4.5 : 1, so the text fails."},
+     {t:"Yes, because 3 : 1 is enough for all text", why:"A ratio of 3 : 1 is only enough for large text."},
+     {t:"Yes, if the font is bold", why:"Bold text only counts as large from 18.66 px, and this text has 16 px."},
+     {t:"Only if the text is in a logo", why:"Logos don’t need to meet the rule, but this is body text."}
    ]},
    {id:"d1u4-cp08", lesson:"d1u4-l7", level:3, q:"Which button label passes AA for normal text?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="10" width="150" height="54" rx="27" fill="#2e7d32"/><text x="85" y="42" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Send</text><rect x="180" y="10" width="150" height="54" rx="27" fill="#8bc34a"/><text x="255" y="42" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Send</text><text x="85" y="88" text-anchor="middle" font-weight="bold">A</text><text x="255" y="88" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: white text on a dark green button. B: white text on a light lime green button.", options:[
-     {t:"A", ok:true, why:"White on dark green is about 5.1 : 1."},
-     {t:"B", why:"White on light lime green is about 2.1 : 1, which fails."},
-     {t:"Both", why:"B fails: the lime is too light for white text."},
-     {t:"Neither", why:"A passes at about 5.1 : 1."}
+     {t:"A", ok:true, why:"White on dark green has a ratio of about 5.1 : 1, so A passes."},
+     {t:"B", why:"White on light lime green has a ratio of about 2.1 : 1, so B fails."},
+     {t:"Both", why:"B fails, because the lime green is too light for white text."},
+     {t:"Neither", why:"One of them passes: A has a ratio of about 5.1 : 1."}
    ]},
    {id:"d1u4-cp09", lesson:"d1u4-l8", level:2, q:"A chart uses red and green lines with a color key and no other labels. What is the best fix?", options:[
-     {t:"Label each line directly and make one dashed", ok:true, why:"Labels and line styles carry the meaning without color."},
-     {t:"Make the red brighter", why:"The lines are still told apart by color alone."},
-     {t:"Add a third line in brown", why:"Brown adds another hard pair for red–green CVD."},
-     {t:"Move the key to the top", why:"The key still relies on color alone."}
+     {t:"Label each line directly and make one dashed", ok:true, why:"With the labels and the dashed line, people can read the chart without seeing the colors."},
+     {t:"Make the red brighter", why:"With a brighter red, people would still have to tell the lines apart by color alone."},
+     {t:"Add a third line in brown", why:"Brown is also hard to tell from red and green for people with red–green CVD."},
+     {t:"Move the key to the top", why:"It doesn’t matter where the key is. People still need to see the colors to use it."}
    ]},
    {id:"d1u4-cp11", lesson:"d1u4-l9", level:2, q:"A palette has a light yellow accent that is 1.6 : 1 on the white background. Where should the palette say to use it?", options:[
-     {t:"For shapes and highlights only, never as text on white", ok:true, why:"It fails as text but works as a small shape."},
-     {t:"For body text", why:"1.6 : 1 is far too low."},
-     {t:"For headings", why:"Even large text needs 3 : 1."},
-     {t:"For the background of the whole page, with the same white text on it", why:"White on that yellow would also fail."}
+     {t:"For shapes and highlights only, never as text on white", ok:true, why:"The yellow is too light for text on white, but it can work as a small shape."},
+     {t:"For body text", why:"Body text needs much more contrast than 1.6 : 1."},
+     {t:"For headings", why:"Headings are large, but even large text needs 3 : 1."},
+     {t:"For the background of the whole page, with the same white text on it", why:"White text on the yellow background would have the same low contrast."}
    ]},
    {id:"d1u4-cp12", lesson:"d1u4-l10", level:3, q:"Three recolored versions of a poster all pass contrast. How should you choose one?", options:[
-     {t:"Test further and choose by the brief", ok:true, why:"Evidence plus the brief gives a choice you can explain."},
-     {t:"Choose the most colorful", why:"Colorful isn’t the same as right for the job."},
-     {t:"Choose the one you made last", why:"Order doesn’t matter."},
-     {t:"Choose at random, because they all pass", why:"Passing contrast is the minimum, not the whole job."}
+     {t:"Test further and choose by the brief", ok:true, why:"If you use test results and the brief, you can explain your choice."},
+     {t:"Choose the most colorful", why:"The most colorful version isn’t always the one that does the job best."},
+     {t:"Choose the one you made last", why:"It doesn’t matter which version you made last."},
+     {t:"Choose at random, because they all pass", why:"Passing contrast is only the minimum. The poster also has to do its job."}
    ]},
    {id:"d1u4-cp13", lesson:"d1u4-l11", level:3, q:"A classmate’s post has a green date on a red background. She says it is easy for her to read. What is the strongest feedback?", options:[
-     {t:"Check the ratio and the simulator first", ok:true, why:"Red and green of similar value often fail contrast and collapse in red–green CVD, whatever one person sees."},
-     {t:"It’s fine, because she can read it", why:"One person’s eyes and screen don’t show what others see."},
-     {t:"Make the date bigger", why:"Size can’t fix a ratio far below 3 : 1, and it changes the layout."},
-     {t:"Change the red to pink", why:"Without a check, pink and green may still be too close in value."}
+     {t:"Check the ratio and the simulator first", ok:true, why:"A red and a green with similar values often don’t have enough contrast, and people with red–green CVD may not be able to tell them apart."},
+     {t:"It’s fine, because she can read it", why:"She can read it with her eyes on her screen, but that doesn’t tell you what other people see."},
+     {t:"Make the date bigger", why:"A bigger date can’t fix a ratio far below 3 : 1, and it would change the layout."},
+     {t:"Change the red to pink", why:"Pink and green may still be too close in value. You can’t know without a check."}
    ]}
   ],
   codex:[
@@ -2109,409 +2109,409 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u4-q01", lesson:"d1u4-l1", level:1, q:"What three things does a color event need?", options:[
-     {t:"A light source, an object and an observer", ok:true, why:"Change any one of them and the color you see changes."},
-     {t:"Paint, a brush and paper", why:"Those make pictures; the color event is about light, objects and viewers."},
-     {t:"Red, green and blue paint mixed together on a white surface", why:"Those are primaries of light, and paint mixing is another topic."},
-     {t:"A screen, a printer and a camera", why:"These are devices, not the parts of seeing color."}
+     {t:"A light source, an object and an observer", ok:true, why:"If you change any one of the three, the color you see changes too."},
+     {t:"Paint, a brush and paper", why:"You need these things to make a picture. A color event is about light, objects and the person who sees them."},
+     {t:"Red, green and blue paint mixed together on a white surface", why:"Red, green and blue are the primaries of light. Mixing paint is a different topic."},
+     {t:"A screen, a printer and a camera", why:"These are devices. You can see color without any of them."}
    ]},
    {id:"d1u4-q02", lesson:"d1u4-l1", level:1, q:"What do cone cells do?", options:[
-     {t:"Give us color vision in good light", ok:true, why:"Cone cells work in good light and give us color. Most people have three types."},
-     {t:"Let us see in the dark", why:"Other cells, called rods, work in dim light."},
-     {t:"Focus light like the lens of a camera", why:"The lens focuses; cones sense the light."},
-     {t:"Store memories of colors", why:"Cones sense light; memory is in the brain."}
+     {t:"Give us color vision in good light", ok:true, why:"Cone cells work in good light and let us see color. Most people have three types."},
+     {t:"Let us see in the dark", why:"Other cells, called rods, help us see in dim light."},
+     {t:"Focus light like the lens of a camera", why:"The lens of the eye focuses the light. Cone cells sense it."},
+     {t:"Store memories of colors", why:"Cone cells only sense light. Memories are stored in the brain."}
    ]},
    {id:"d1u4-q03", lesson:"d1u4-l1", level:2, q:"Mateo stares at a bright red poster for a minute, then looks at a white wall. Which afterimage color is most likely?", options:[
-     {t:"Greenish blue", ok:true, why:"Red and green are opponent pairs, so a tired red signal lets green-blue win briefly."},
-     {t:"Red", why:"An afterimage usually shows the opposite."},
-     {t:"Yellow", why:"Yellow pairs with blue in the opponent channels."},
-     {t:"Black, because the eye is tired of all light", why:"The afterimage is colored, in the opposite of what you stared at."}
+     {t:"Greenish blue", ok:true, why:"Red and green are an opponent pair. After a minute the red signal is tired, so green-blue wins for a moment."},
+     {t:"Red", why:"An afterimage usually shows the opposite color, so Mateo wouldn’t see red again."},
+     {t:"Yellow", why:"In the opponent channels, yellow is paired with blue, not with red."},
+     {t:"Black, because the eye is tired of all light", why:"The afterimage does have a color. It’s the opposite of the color he stared at."}
    ]},
    {id:"d1u4-q04", lesson:"d1u4-l1", level:2, q:"A phone photo of a white wall taken under a warm lamp looks orange, but the wall looked white to Aiko. Why?", options:[
-     {t:"Her brain corrected for the lamp; the camera didn’t fully", ok:true, why:"Color constancy is stronger in people than in cameras."},
-     {t:"The wall really changed color", why:"The wall’s surface didn’t change; the light did."},
-     {t:"Phone cameras can only see orange light", why:"Cameras capture all visible colors."},
-     {t:"It is simultaneous contrast", why:"Simultaneous contrast is about neighboring colors, not the light in a scene."}
+     {t:"Her brain corrected for the lamp; the camera didn’t fully", ok:true, why:"People have stronger color constancy than cameras, so Aiko still saw a white wall."},
+     {t:"The wall really changed color", why:"The wall itself didn’t change. Only the light on it was different."},
+     {t:"Phone cameras can only see orange light", why:"Phone cameras can record all the visible colors, not only orange."},
+     {t:"It is simultaneous contrast", why:"Simultaneous contrast is about colors next to each other. Here the light in the room makes the difference."}
    ]},
    {id:"d1u4-q05", lesson:"d1u4-l1", level:3, q:"A store owner chose a soft green for signs by looking at a swatch on her laptop. The signs will hang on a bright red brick wall. What is the main risk?", options:[
-     {t:"The red wall may change how the green looks", ok:true, why:"This is simultaneous contrast: neighboring colors change how a color looks."},
-     {t:"Green signs are against the law", why:"There is no such rule."},
-     {t:"Laptops show only gray", why:"Laptops show color; the issue is the real setting."},
-     {t:"There is no risk, because a color looks the same everywhere", why:"Light and neighbors change how a color looks."}
+     {t:"The red wall may change how the green looks", ok:true, why:"Neighboring colors change how a color looks. This is called simultaneous contrast."},
+     {t:"Green signs are against the law", why:"There’s no rule like that. The risk is in how the green will look."},
+     {t:"Laptops show only gray", why:"Laptops do show color. The problem is that the laptop doesn’t show the real place."},
+     {t:"There is no risk, because a color looks the same everywhere", why:"The light and the colors nearby both change how a color looks."}
    ]},
    {id:"d1u4-q06", lesson:"d1u4-l1", level:1, q:"Who wrote a book in 1839 about how neighboring colors change each other, after working with tapestry dyes?", options:[
-     {t:"Michel-Eugène Chevreul", ok:true, why:"He ran the dye works at the Gobelins tapestry factory in Paris."},
-     {t:"Isaac Newton", why:"Newton split sunlight with a prism in the 1660s."},
-     {t:"Josef Albers", why:"Albers wrote Interaction of Color in 1963."},
-     {t:"Albert Munsell", why:"Munsell published his color system in 1905."}
+     {t:"Michel-Eugène Chevreul", ok:true, why:"Chevreul ran the dye works at the Gobelins tapestry factory in Paris."},
+     {t:"Isaac Newton", why:"Newton lived much earlier. He split sunlight with a prism in the 1660s."},
+     {t:"Josef Albers", why:"Albers wrote his book, *Interaction of Color*, much later, in 1963."},
+     {t:"Albert Munsell", why:"Munsell published his color system later, in 1905."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u4-q07", lesson:"d1u4-l2", level:1, q:"Which dimension of color describes how light or dark it is?", options:[
-     {t:"Value", ok:true, why:"Value is lightness."},
-     {t:"Hue", why:"Hue is the color family."},
-     {t:"Saturation", why:"Saturation is how vivid or grayish a color is."},
-     {t:"Temperature, which describes whether a color feels warm or cool", why:"Warm and cool are associations, not lightness."}
+     {t:"Value", ok:true, why:"Value is the word for how light or dark a color is."},
+     {t:"Hue", why:"Hue is the color family, such as red or blue."},
+     {t:"Saturation", why:"Saturation tells you how vivid or grayish a color is."},
+     {t:"Temperature, which describes whether a color feels warm or cool", why:"“Warm” and “cool” are things people associate with colors. They don’t tell you how light a color is."}
    ]},
    {id:"d1u4-q08", lesson:"d1u4-l2", level:2, q:"Which is a tone of red?", options:[
-     {t:"Red mixed with gray: a dusty red", ok:true, why:"Adding gray makes a tone."},
-     {t:"Red mixed with white: pink", why:"That is a tint."},
-     {t:"Red mixed with black: maroon", why:"That is a shade."},
-     {t:"Red mixed with yellow", why:"That changes the hue toward orange."}
+     {t:"Red mixed with gray: a dusty red", ok:true, why:"When you add gray to a color, you get a tone."},
+     {t:"Red mixed with white: pink", why:"Pink is red with white in it, so it’s a tint."},
+     {t:"Red mixed with black: maroon", why:"Maroon is red with black in it, so it’s a shade."},
+     {t:"Red mixed with yellow", why:"Yellow moves the red toward orange, so the hue changes."}
    ]},
    {id:"d1u4-q09", lesson:"d1u4-l2", level:2, q:"In HSL, a color is 30°, 90%, 50%. You want a calmer version of the same hue and lightness. What do you change?", options:[
-     {t:"Lower the saturation", ok:true, why:"Lower S makes it less vivid and keeps H and L."},
-     {t:"Raise the lightness to 90%", why:"That makes a pale tint, not a calmer color of the same lightness."},
-     {t:"Change the hue to 200°", why:"That changes orange to blue."},
-     {t:"Raise the saturation to 100%", why:"That makes it louder."}
+     {t:"Lower the saturation", ok:true, why:"A lower S makes the color less vivid, and H and L stay the same."},
+     {t:"Raise the lightness to 90%", why:"A lightness of 90% gives you a pale tint, but you wanted to keep the same lightness."},
+     {t:"Change the hue to 200°", why:"At 30° the color is orange, and at 200° it’s blue. You wanted to keep the hue."},
+     {t:"Raise the saturation to 100%", why:"A higher saturation makes the color louder, not calmer."}
    ]},
    {id:"d1u4-q10", lesson:"d1u4-l2", level:3, q:"Chidi designs a poster with large areas of bright magenta, lime and electric blue. Testers say it is tiring to look at. What should he change first?", options:[
-     {t:"Mute the large areas", ok:true, why:"Large areas of strong saturation tire the eye."},
-     {t:"Add more bright colors for balance", why:"That makes it louder."},
-     {t:"Make the text smaller", why:"Text size doesn’t fix the saturation problem."},
-     {t:"Change all the hues but keep them fully saturated", why:"The problem is saturation and area, not which hues."}
+     {t:"Mute the large areas", ok:true, why:"Large areas of strong saturation tire the eye, so Chidi should make them less vivid."},
+     {t:"Add more bright colors for balance", why:"More bright colors would make the poster even louder."},
+     {t:"Make the text smaller", why:"The size of the text doesn’t change the saturated colors around it."},
+     {t:"Change all the hues but keep them fully saturated", why:"New hues won’t help if they’re just as vivid. The problem is strong saturation over large areas."}
    ]},
    {id:"d1u4-q11", lesson:"d1u4-l2", level:2, q:"Which full-strength hue is the lightest?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="100" height="56" fill="#0055ff"/><rect x="120" y="8" width="100" height="56" fill="#ffff00"/><rect x="230" y="8" width="100" height="56" fill="#8000ff"/><text x="60" y="88" text-anchor="middle" font-weight="bold">A</text><text x="170" y="88" text-anchor="middle" font-weight="bold">B</text><text x="280" y="88" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three swatches: A pure blue, B pure yellow, C pure violet.", options:[
-     {t:"A", why:"Blue at full strength is dark."},
-     {t:"B", ok:true, why:"Yellow at full strength is almost as light as white."},
-     {t:"C", why:"Violet at full strength is dark."},
-     {t:"All three are equally light", why:"Hues have different natural values."}
+     {t:"A", why:"Blue is quite dark, even at full strength."},
+     {t:"B", ok:true, why:"At full strength, yellow is almost as light as white."},
+     {t:"C", why:"Violet is dark, even at full strength."},
+     {t:"All three are equally light", why:"Hues have different natural values, so some are lighter than others at full strength."}
    ]},
    {id:"d1u4-q12", lesson:"d1u4-l2", level:1, q:"What does the Munsell system describe each color by?", options:[
-     {t:"Hue, value and chroma", ok:true, why:"These are Munsell’s three dimensions. Chroma is close to saturation."},
-     {t:"Red, green and blue light", why:"That is RGB."},
-     {t:"Cyan, magenta, yellow and black ink", why:"That is CMYK."},
-     {t:"Its name in English and its price in paint stores", why:"Munsell uses numbers for three dimensions."}
+     {t:"Hue, value and chroma", ok:true, why:"These are Munsell’s three dimensions. Chroma is close to what we call saturation."},
+     {t:"Red, green and blue light", why:"Red, green and blue light belong to the RGB system."},
+     {t:"Cyan, magenta, yellow and black ink", why:"The four inks belong to the CMYK system."},
+     {t:"Its name in English and its price in paint stores", why:"Munsell didn’t use names or prices. His system gives numbers for three dimensions."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u4-q13", lesson:"d1u4-l3", level:1, q:"Which pair is complementary on the light (RGB) wheel used by the Color Studio?", options:[
-     {t:"Blue and yellow", ok:true, why:"On the light wheel, blue is opposite yellow."},
-     {t:"Blue and green", why:"They are fairly close on the wheel."},
-     {t:"Red and orange", why:"They are neighbors."},
-     {t:"Yellow and orange", why:"They are neighbors."}
+     {t:"Blue and yellow", ok:true, why:"On the light wheel, yellow is opposite blue."},
+     {t:"Blue and green", why:"Blue and green are fairly close to each other on the wheel, so they aren’t opposites."},
+     {t:"Red and orange", why:"Red and orange are neighbors on the wheel."},
+     {t:"Yellow and orange", why:"Yellow and orange are neighbors on the wheel."}
    ]},
    {id:"d1u4-q14", lesson:"d1u4-l3", level:2, q:"A tea shop wants a calm, natural feel. Which harmony is the most likely starting point?", options:[
-     {t:"Analogous greens and yellow-greens with a neutral", ok:true, why:"Neighbors feel calm and natural."},
-     {t:"Tetradic with four strong hues", why:"Four strong hues are rich and hard to balance, so they don’t feel calm."},
-     {t:"Triadic red, blue and yellow at full strength", why:"It feels lively, not calm."},
-     {t:"Complementary purple and yellow in equal areas, both at full strength", why:"It feels strong and energetic, not calm."}
+     {t:"Analogous greens and yellow-greens with a neutral", ok:true, why:"Colors that are neighbors on the wheel feel calm and natural together."},
+     {t:"Tetradic with four strong hues", why:"Four strong hues look rich and are hard to balance, so they don’t feel calm."},
+     {t:"Triadic red, blue and yellow at full strength", why:"These three strong colors feel lively, but the shop wants to feel calm."},
+     {t:"Complementary purple and yellow in equal areas, both at full strength", why:"Strong opposites in equal areas feel energetic, but the shop wants to feel calm."}
    ]},
    {id:"d1u4-q15", lesson:"d1u4-l3", level:1, q:"Which harmony uses one hue plus the two hues beside its opposite?", options:[
-     {t:"Split complementary", ok:true, why:"That is its definition."},
-     {t:"Analogous", why:"Analogous uses neighbors of one hue."},
-     {t:"Triadic", why:"Triadic uses three evenly spaced hues."},
-     {t:"Monochrome", why:"Monochrome uses one hue."}
+     {t:"Split complementary", ok:true, why:"The name fits: you split the complement and take the two hues beside it."},
+     {t:"Analogous", why:"An analogous harmony uses a hue and its neighbors."},
+     {t:"Triadic", why:"A triadic harmony uses three hues that are evenly spaced on the wheel."},
+     {t:"Monochrome", why:"A monochrome palette uses only one hue."}
    ]},
    {id:"d1u4-q16", lesson:"d1u4-l3", level:3, q:"Selin’s triadic palette follows the wheel exactly, but her headline is unreadable. What is the most likely cause?", options:[
-     {t:"The headline and background colors have similar values", ok:true, why:"A harmony picks hues; it doesn’t make values different."},
-     {t:"Triadic palettes can never be used for text", why:"They can, with a value difference."},
-     {t:"She used the wrong wheel", why:"Either wheel can give a readable palette if the values differ."},
-     {t:"The palette has too few colors", why:"More colors won’t fix a value problem."}
+     {t:"The headline and background colors have similar values", ok:true, why:"The wheel helps Selin choose hues, but it doesn’t give them different values. Text needs that difference."},
+     {t:"Triadic palettes can never be used for text", why:"Triadic palettes can be used for text if the values are different enough."},
+     {t:"She used the wrong wheel", why:"Selin can get a readable palette from either wheel if the values are different enough."},
+     {t:"The palette has too few colors", why:"More colors won’t help if the headline and the background still have similar values."}
    ]},
    {id:"d1u4-q17", lesson:"d1u4-l3", level:2, q:"Which version uses its accent best?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="6" width="150" height="100" fill="#1f3a5f"/><rect x="22" y="18" width="126" height="40" fill="#f28c28"/><rect x="22" y="64" width="126" height="34" fill="#f28c28"/><rect x="180" y="6" width="150" height="100" fill="#1f3a5f"/><rect x="192" y="18" width="100" height="10" fill="#ffffff"/><rect x="192" y="36" width="120" height="6" fill="#c9d6e3"/><rect x="192" y="48" width="110" height="6" fill="#c9d6e3"/><rect x="192" y="78" width="60" height="18" rx="9" fill="#f28c28"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a navy card where two large orange blocks cover most of the area. B: a navy card with white and pale blue text lines and one small orange button.", options:[
-     {t:"A", why:"The orange covers most of the card, so it is no longer an accent."},
-     {t:"B", ok:true, why:"A small orange button draws the eye to the action."},
-     {t:"Both equally", why:"In A, the accent takes over."},
-     {t:"Neither, because orange and navy clash", why:"Orange and navy are near-complements and can work well."}
+     {t:"A", why:"In A, the orange covers most of the card, so it isn’t an accent anymore."},
+     {t:"B", ok:true, why:"In B, the orange is only on a small button, so people look at the action."},
+     {t:"Both equally", why:"The versions aren’t equal. In A, the accent color takes over the card."},
+     {t:"Neither, because orange and navy clash", why:"Orange and navy are almost complementary, and they can work well together."}
    ]},
    {id:"d1u4-q18", lesson:"d1u4-l3", level:1, q:"Who taught a 12-part red–yellow–blue color wheel at the Bauhaus?", options:[
-     {t:"Johannes Itten", ok:true, why:"His book The Art of Color (1961) made the wheel famous."},
-     {t:"Thomas Young", why:"Young proposed three color receptors in 1802."},
-     {t:"Ewald Hering", why:"Hering described opponent channels."},
-     {t:"Brent Berlin", why:"Berlin studied color words across languages."}
+     {t:"Johannes Itten", ok:true, why:"Itten’s book *The Art of Color* (1961) made this wheel famous."},
+     {t:"Thomas Young", why:"Young suggested in 1802 that we have three color receptors."},
+     {t:"Ewald Hering", why:"Hering described the opponent channels."},
+     {t:"Brent Berlin", why:"Berlin studied color words in different languages."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u4-q19", lesson:"d1u4-l4", level:1, q:"Which kind of color finding is best supported by research?", options:[
-     {t:"That people link colors with emotions", ok:true, why:"A 30-country study found very similar patterns."},
-     {t:"That red makes people hungry", why:"The evidence is weak and mixed."},
-     {t:"That pink calms aggressive people", why:"A careful 2015 study found no effect."},
-     {t:"That blue increases sales", why:"No reliable evidence supports this."}
+     {t:"That people link colors with emotions", ok:true, why:"A study in 30 countries found that people’s answers were very similar."},
+     {t:"That red makes people hungry", why:"The evidence about red and hunger is weak and mixed."},
+     {t:"That pink calms aggressive people", why:"A careful study from 2015 didn’t find any calming effect."},
+     {t:"That blue increases sales", why:"There’s no reliable evidence that blue increases sales."}
    ]},
    {id:"d1u4-q20", lesson:"d1u4-l4", level:2, q:"What did the 2020 meta-analysis on red and intellectual performance conclude?", options:[
-     {t:"No reliable effect remained after correcting for publication bias", ok:true, why:"It cast doubt on a reliable effect."},
-     {t:"Red always lowers test scores by a lot", why:"The meta-analysis didn’t support this."},
-     {t:"Red raises test scores", why:"That wasn’t found either."},
-     {t:"Only one study had ever been done, so nothing could be combined", why:"It combined 67 results."}
+     {t:"No reliable effect remained after correcting for publication bias", ok:true, why:"After the correction for publication bias, the researchers doubted that there’s a reliable effect."},
+     {t:"Red always lowers test scores by a lot", why:"The meta-analysis didn’t support the claim that red lowers scores."},
+     {t:"Red raises test scores", why:"The meta-analysis didn’t find that red raises scores either."},
+     {t:"Only one study had ever been done, so nothing could be combined", why:"There were many studies. The meta-analysis combined 67 results."}
    ]},
    {id:"d1u4-q21", lesson:"d1u4-l4", level:1, q:"What is publication bias?", options:[
-     {t:"Exciting results get published more often", ok:true, why:"This can make effects look bigger than they are."},
-     {t:"Journals only publish studies about color", why:"It applies to all fields."},
-     {t:"Researchers prefer certain colors", why:"It is about which results get published."},
-     {t:"Every study is published exactly once, in the order it was done", why:"That would remove the bias, not describe it."}
+     {t:"Exciting results get published more often", ok:true, why:"If boring results stay unpublished, an effect can look bigger than it really is."},
+     {t:"Journals only publish studies about color", why:"Publication bias happens in all fields, not only in color research."},
+     {t:"Researchers prefer certain colors", why:"Publication bias is about which results get published. The researchers’ taste has nothing to do with it."},
+     {t:"Every study is published exactly once, in the order it was done", why:"If every study were published, there wouldn’t be any publication bias."}
    ]},
    {id:"d1u4-q22", lesson:"d1u4-l4", level:3, q:"Ravi’s client wants “the color that reduces stress” for a clinic waiting room. What is the most honest and useful plan?", options:[
-     {t:"Test calm-looking colors with patients", ok:true, why:"It starts from common associations, tests them with real people and describes the result honestly."},
-     {t:"Paint it pink, which is proven to calm people", why:"A careful study found no calming effect."},
-     {t:"Use any color, since color has no meaning", why:"Colors carry associations worth using."},
-     {t:"Copy the colors of a famous spa", why:"That ignores this audience and setting."}
+     {t:"Test calm-looking colors with patients", ok:true, why:"Ravi can start with colors that people often link with calm, test them with patients and tell the client honestly what he found."},
+     {t:"Paint it pink, which is proven to calm people", why:"A careful study found that pink didn’t calm people."},
+     {t:"Use any color, since color has no meaning", why:"People do associate things with colors, and Ravi can use that."},
+     {t:"Copy the colors of a famous spa", why:"The colors of a spa may not suit these patients or this waiting room."}
    ]},
    {id:"d1u4-q23", lesson:"d1u4-l4", level:2, q:"What does the idea of “color-in-context” say?", options:[
-     {t:"Meaning depends on the setting", ok:true, why:"The same red means stop, love or sale in different settings."},
-     {t:"Each color has one fixed meaning", why:"That is what the idea rejects."},
-     {t:"Context changes the color code", why:"The code stays the same."},
-     {t:"Only background colors matter", why:"The idea is about settings and expectations."}
+     {t:"Meaning depends on the setting", ok:true, why:"The same red can mean stop, love or a sale. It depends on where you see it."},
+     {t:"Each color has one fixed meaning", why:"The idea of color-in-context says the opposite: the meaning isn’t fixed."},
+     {t:"Context changes the color code", why:"The color code stays the same in every context. Only the meaning changes."},
+     {t:"Only background colors matter", why:"The word “context” means more than the background here. It includes the setting and what people expect."}
    ]},
    {id:"d1u4-q24", lesson:"d1u4-l4", level:2, q:"Which sentence describes warm and cool colors accurately?", options:[
-     {t:"Many people link warm with lively and cool with calm", ok:true, why:"This is an association, not a fixed physical effect."},
-     {t:"Warm colors raise the temperature of a room by several degrees", why:"There is no such reliable effect."},
-     {t:"Cool colors always make people sad", why:"That overclaims."},
-     {t:"Warm and cool are scientific measurements in nanometers", why:"They are descriptive words."}
+     {t:"Many people link warm with lively and cool with calm", ok:true, why:"People often link colors with moods like this. It’s an association and not a fixed physical effect."},
+     {t:"Warm colors raise the temperature of a room by several degrees", why:"No reliable evidence shows that colors change the temperature of a room."},
+     {t:"Cool colors always make people sad", why:"The word “always” goes too far. Cool colors don’t make everyone sad."},
+     {t:"Warm and cool are scientific measurements in nanometers", why:"“Warm” and “cool” are words that describe colors. You can’t measure them in nanometers."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u4-q25", lesson:"d1u4-l5", level:1, q:"Which is a color convention?", options:[
-     {t:"Red for stop on traffic lights", ok:true, why:"It is a learned rule in a specific setting."},
-     {t:"Feeling calm when you see blue", why:"That is an association."},
-     {t:"Wearing red at a wedding", why:"That is a tradition."},
-     {t:"Liking green more than yellow, as your favorite color since childhood", why:"That is a personal preference."}
+     {t:"Red for stop on traffic lights", ok:true, why:"Drivers learn this rule, and it applies in one specific setting."},
+     {t:"Feeling calm when you see blue", why:"Feeling calm when you see a color is an association."},
+     {t:"Wearing red at a wedding", why:"Wearing a certain color at a wedding is a tradition."},
+     {t:"Liking green more than yellow, as your favorite color since childhood", why:"A favorite color is a personal preference."}
    ]},
    {id:"d1u4-q26", lesson:"d1u4-l5", level:2, q:"In which place do share price apps usually show rising prices in red?", options:[
-     {t:"Mainland China", ok:true, why:"Red marks rising prices there."},
-     {t:"The United States", why:"Rising prices are usually green there."},
-     {t:"Hong Kong", why:"Rising prices are usually green there too."},
-     {t:"Everywhere in the world, because red is a universal color for gains", why:"The convention differs between markets."}
+     {t:"Mainland China", ok:true, why:"In mainland China, share price apps usually show rising prices in red."},
+     {t:"The United States", why:"In the United States, rising prices are usually green."},
+     {t:"Hong Kong", why:"In Hong Kong, rising prices are usually green too."},
+     {t:"Everywhere in the world, because red is a universal color for gains", why:"Red isn’t the color for gains everywhere. The convention differs between markets."}
    ]},
    {id:"d1u4-q27", lesson:"d1u4-l5", level:2, q:"In the 30-country study, which finding shows that associations can differ?", options:[
-     {t:"Chinese participants also linked white with sadness", ok:true, why:"Most others linked white mainly with relief."},
-     {t:"Everyone linked black with sadness", why:"That shows a shared association."},
-     {t:"All 30 countries gave the same answers for every color", why:"They didn’t; there were differences."},
-     {t:"Nobody linked red with love", why:"Red with love was widely shared."}
+     {t:"Chinese participants also linked white with sadness", ok:true, why:"People in most other countries linked white mainly with relief."},
+     {t:"Everyone linked black with sadness", why:"This would show that people share an association, not that associations differ."},
+     {t:"All 30 countries gave the same answers for every color", why:"The answers weren’t the same in all 30 countries. The study found differences."},
+     {t:"Nobody linked red with love", why:"People in many countries linked red with love."}
    ]},
    {id:"d1u4-q28", lesson:"d1u4-l5", level:3, q:"Daniel’s team makes a poster for a festival run by a community none of them belong to. What should they do about colors?", options:[
-     {t:"Ask people from that community first", ok:true, why:"Ceremonial colors belong to communities and vary."},
-     {t:"Copy a chart of colors by continent", why:"Charts treat huge areas as one culture."},
-     {t:"Use the team’s favorite colors", why:"That ignores the audience."},
-     {t:"Use only black and white to be safe", why:"That avoids research instead of doing it, and may itself carry meaning."}
+     {t:"Ask people from that community first", ok:true, why:"Each community has its own ceremonial colors, so the best way to learn about them is to ask."},
+     {t:"Copy a chart of colors by continent", why:"A chart like this treats a whole continent as one culture."},
+     {t:"Use the team’s favorite colors", why:"The poster is for the community, so the team’s favorite colors don’t help."},
+     {t:"Use only black and white to be safe", why:"Black and white can have a meaning in the community too, so the team still has to ask."}
    ]},
    {id:"d1u4-q29", lesson:"d1u4-l5", level:1, q:"What did Berlin and Kay compare in 1969?", options:[
-     {t:"Basic color terms in many languages", ok:true, why:"They found languages differ in how many basic color words they have."},
-     {t:"Paint prices in many countries", why:"Their work was about words."},
-     {t:"Cone cells in many animals", why:"They studied language, not eyes."},
-     {t:"The colors of national flags in many countries", why:"They studied color words."}
+     {t:"Basic color terms in many languages", ok:true, why:"Berlin and Kay found that languages differ in how many basic color words they have."},
+     {t:"Paint prices in many countries", why:"Berlin and Kay studied words, not prices."},
+     {t:"Cone cells in many animals", why:"Berlin and Kay studied language, not eyes."},
+     {t:"The colors of national flags in many countries", why:"Berlin and Kay studied words for colors, not flags."}
    ]},
    {id:"d1u4-q30", lesson:"d1u4-l5", level:2, q:"Why should you send color codes, not just color names, to a printer in another country?", options:[
-     {t:"Color names don’t translate exactly", ok:true, why:"A name can cover different colors in different languages, but a code is exact."},
-     {t:"Printers can’t read color names", why:"They can; names are just not precise."},
-     {t:"Codes are required by law in most countries", why:"There is no such law; codes are simply clearer."},
-     {t:"Names are always spelled wrong", why:"The problem is meaning, not spelling."}
+     {t:"Color names don’t translate exactly", ok:true, why:"One name can cover different colors in different languages. A code always means the same color."},
+     {t:"Printers can’t read color names", why:"Printers can read the names, but a name isn’t precise enough."},
+     {t:"Codes are required by law in most countries", why:"No law says this. Codes are just clearer than names."},
+     {t:"Names are always spelled wrong", why:"Even a name with the right spelling can mean a different color to someone else."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u4-q31", lesson:"d1u4-l6", level:1, q:"What do red, green and blue light make together at full strength?", options:[
-     {t:"White", ok:true, why:"This is additive color: all three lights together make white."},
-     {t:"Black", why:"Black is no light at all."},
-     {t:"Brown", why:"That is closer to what inks make together."},
-     {t:"Gray", why:"Full strength makes white; equal lower values make gray."}
+     {t:"White", ok:true, why:"In additive color, all three lights at full strength make white."},
+     {t:"Black", why:"You see black when there’s no light at all."},
+     {t:"Brown", why:"Brown is closer to what you get when you mix inks."},
+     {t:"Gray", why:"You get gray when the three lights are equal but weaker. At full strength they make white."}
    ]},
    {id:"d1u4-q32", lesson:"d1u4-l6", level:2, q:"What are the RGB numbers of #3366CC?", options:[
-     {t:"51, 102, 204", ok:true, why:"33 = 3 × 16 + 3 = 51; 66 = 102; CC = 12 × 16 + 12 = 204."},
-     {t:"33, 66, 204", why:"33 and 66 are HEX; they must be converted too."},
-     {t:"51, 102, 1212", why:"Each pair goes only up to 255; CC is 204."},
-     {t:"204, 102, 51", why:"The order is red, green, blue: 33 is red."}
+     {t:"51, 102, 204", ok:true, why:"Convert each pair: 33 = 3 × 16 + 3 = 51, 66 = 6 × 16 + 6 = 102 and CC = 12 × 16 + 12 = 204."},
+     {t:"33, 66, 204", why:"You only converted the last pair. 33 and 66 are HEX too, so you have to convert them as well."},
+     {t:"51, 102, 1212", why:"A pair can’t be higher than 255. CC is 12 × 16 + 12 = 204."},
+     {t:"204, 102, 51", why:"The numbers are right, but the order is red, green, blue. The first pair, 33, is red."}
    ]},
    {id:"d1u4-q33", lesson:"d1u4-l6", level:2, q:"Why do printers add black (K) ink to cyan, magenta and yellow?", options:[
-     {t:"For sharp text and deep shadows with less ink", ok:true, why:"CMY together give a muddy dark brown."},
-     {t:"Because screens need black ink", why:"Screens use light, not ink."},
-     {t:"Because paper is black", why:"Paper is usually white."},
-     {t:"Because the law requires black in all printing", why:"It is a practical choice."}
+     {t:"For sharp text and deep shadows with less ink", ok:true, why:"Cyan, magenta and yellow together only make a muddy dark brown."},
+     {t:"Because screens need black ink", why:"Screens make color with light, so they don’t need ink."},
+     {t:"Because paper is black", why:"Paper is usually white, so this can’t be the reason."},
+     {t:"Because the law requires black in all printing", why:"No law requires black ink. Printers use it for practical reasons."}
    ]},
    {id:"d1u4-q34", lesson:"d1u4-l6", level:3, q:"Juma designs a poster for print with a glowing screen green as the main color. What should he do first?", options:[
-     {t:"Test-print the key colors early", ok:true, why:"Bright screen greens are often outside the CMYK gamut."},
-     {t:"Nothing: printers can print any screen color", why:"Inks have a smaller gamut than screens."},
-     {t:"Make the green brighter still", why:"That moves it further out of gamut."},
-     {t:"Save the file as a phone screenshot", why:"That doesn’t solve the gamut problem."}
+     {t:"Test-print the key colors early", ok:true, why:"Bright screen greens are often outside the CMYK gamut, so Juma should see early how they print."},
+     {t:"Nothing: printers can print any screen color", why:"Inks have a smaller gamut than screens, so printers can’t print every screen color."},
+     {t:"Make the green brighter still", why:"A brighter green would be even further outside the gamut of the inks."},
+     {t:"Save the file as a phone screenshot", why:"A screenshot doesn’t change which colors the inks can print."}
    ]},
    {id:"d1u4-q35", lesson:"d1u4-l6", level:1, q:"What is sRGB?", options:[
-     {t:"The standard color space for most screens and the web", ok:true, why:"Published in 1999 as IEC 61966-2-1."},
-     {t:"A printing ink", why:"It is a screen color space."},
-     {t:"A kind of color blindness", why:"It is a color standard."},
-     {t:"A file format for photos, like JPEG or PNG", why:"It is a color space that files can use."}
+     {t:"The standard color space for most screens and the web", ok:true, why:"sRGB was published in 1999 as IEC 61966-2-1."},
+     {t:"A printing ink", why:"sRGB is a color space for screens, not an ink."},
+     {t:"A kind of color blindness", why:"sRGB has nothing to do with color vision. It’s a standard for colors."},
+     {t:"A file format for photos, like JPEG or PNG", why:"sRGB isn’t a file format. JPEG and PNG files can use it as their color space."}
    ]},
    {id:"d1u4-q36", lesson:"d1u4-l6", level:2, q:"What does a color profile do?", options:[
-     {t:"Tells software how numbers become colors", ok:true, why:"Software uses profiles to keep colors similar between devices."},
-     {t:"Makes every screen show exactly the same color", why:"It helps, but screens still differ."},
-     {t:"Stores a list of the designer’s favorite colors", why:"That would be a palette."},
-     {t:"Changes CMYK into HEX automatically and perfectly", why:"Conversion depends on many factors and is never perfect."}
+     {t:"Tells software how numbers become colors", ok:true, why:"Software uses profiles to keep the colors similar on different devices."},
+     {t:"Makes every screen show exactly the same color", why:"A profile helps, but screens still differ."},
+     {t:"Stores a list of the designer’s favorite colors", why:"A list of favorite colors would be a palette."},
+     {t:"Changes CMYK into HEX automatically and perfectly", why:"Converting colors depends on many things, and the result is never perfect."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u4-q37", lesson:"d1u4-l7", level:1, q:"What contrast does WCAG 2.2 level AA ask for normal-size text?", options:[
-     {t:"4.5 : 1", ok:true, why:"This is success criterion 1.4.3, Contrast (Minimum)."},
-     {t:"3 : 1", why:"That is for large text and non-text elements."},
-     {t:"7 : 1", why:"That is level AAA."},
-     {t:"21 : 1, the contrast of black text on a white background", why:"That is the maximum, not the minimum."}
+     {t:"4.5 : 1", ok:true, why:"You’ll find this rule in success criterion 1.4.3, Contrast (Minimum)."},
+     {t:"3 : 1", why:"A ratio of 3 : 1 is for large text and for things that aren’t text, such as icons."},
+     {t:"7 : 1", why:"A ratio of 7 : 1 is for the stricter level AAA."},
+     {t:"21 : 1, the contrast of black text on a white background", why:"21 : 1 is the highest contrast possible, not the minimum."}
    ]},
    {id:"d1u4-q38", lesson:"d1u4-l7", level:2, q:"Which counts as large text under WCAG?", options:[
-     {t:"Bold text at 19 px", ok:true, why:"14 point bold is 18.66 px, so 19 px bold counts as large."},
+     {t:"Bold text at 19 px", ok:true, why:"For bold text, large starts at 14 points. That’s 18.66 px, so 19 px is enough."},
      {t:"Regular text at 18 px", why:"Regular text needs about 24 px to count as large."},
-     {t:"Any heading", why:"It depends on size and weight, not on being a heading."},
-     {t:"Italic text at 16 px", why:"Italic doesn’t make text large."}
+     {t:"Any heading", why:"The rule looks at size and weight. A small heading doesn’t count as large text."},
+     {t:"Italic text at 16 px", why:"Italic letters aren’t any larger, so the text still counts as normal."}
    ]},
    {id:"d1u4-q39", lesson:"d1u4-l7", level:2, q:"In the relative luminance formula, which light counts most?", options:[
-     {t:"Green", ok:true, why:"Its weight is 0.7152."},
-     {t:"Red", why:"Red’s weight is 0.2126."},
-     {t:"Blue", why:"Blue counts least: 0.0722."},
-     {t:"All three count equally", why:"They have very different weights."}
+     {t:"Green", ok:true, why:"Green has a weight of 0.7152, the highest of the three."},
+     {t:"Red", why:"Red has a weight of 0.2126, so it doesn’t count most."},
+     {t:"Blue", why:"Blue has a weight of 0.0722, so it counts least."},
+     {t:"All three count equally", why:"The three lights have very different weights in the formula."}
    ]},
    {id:"d1u4-q40", lesson:"d1u4-l7", level:3, q:"Laila’s website uses white text on a mid-orange button. The ratio is 2.97 : 1. Which fix keeps the orange and passes AA?", options:[
      {t:"Use near-black text on the orange", ok:true, why:"Dark text on this orange is well above 4.5 : 1."},
-     {t:"Make the white text bold", why:"Bold at this size doesn’t make it large text, and 2.97 fails 3 : 1 anyway."},
-     {t:"Add a white outline to the button", why:"The text contrast doesn’t change."},
-     {t:"Make the orange brighter and keep white text", why:"A lighter orange makes white text worse."}
+     {t:"Make the white text bold", why:"Bold text at this size still isn’t large text. And 2.97 : 1 isn’t even enough for large text, which needs 3 : 1."},
+     {t:"Add a white outline to the button", why:"An outline around the button doesn’t change the contrast between the text and the orange."},
+     {t:"Make the orange brighter and keep white text", why:"White on a lighter orange has even less contrast."}
    ]},
    {id:"d1u4-q41", lesson:"d1u4-l7", level:2, q:"Which needs at least 3 : 1 under the non-text contrast rule?", options:[
-     {t:"The border of a text input box", ok:true, why:"People need it to find the field."},
-     {t:"A company logo", why:"Logos are exempt."},
-     {t:"A decorative background pattern", why:"Pure decoration is exempt."},
-     {t:"A switched-off button", why:"Inactive controls are exempt."}
+     {t:"The border of a text input box", ok:true, why:"People need to see the border to find the field."},
+     {t:"A company logo", why:"Logos don’t have to meet this rule."},
+     {t:"A decorative background pattern", why:"A pattern that’s pure decoration doesn’t have to meet this rule."},
+     {t:"A switched-off button", why:"Controls that are switched off don’t have to meet this rule."}
    ]},
    {id:"d1u4-q42", lesson:"d1u4-l7", level:2, q:"Two colors have luminance 0.20 and 0.05. What is their contrast ratio?", options:[
-     {t:"2.5 : 1", ok:true, why:"(0.20 + 0.05) ÷ (0.05 + 0.05) = 0.25 ÷ 0.10 = 2.5."},
-     {t:"4 : 1", why:"You divided 0.20 by 0.05 without adding 0.05 to each."},
-     {t:"0.4 : 1", why:"The lighter color goes on top."},
-     {t:"5 : 1", why:"Check the formula: (lighter + 0.05) ÷ (darker + 0.05)."}
+     {t:"2.5 : 1", ok:true, why:"Add 0.05 to both and divide: (0.20 + 0.05) ÷ (0.05 + 0.05) = 0.25 ÷ 0.10 = 2.5."},
+     {t:"4 : 1", why:"You divided 0.20 by 0.05. Add 0.05 to both numbers before you divide."},
+     {t:"0.4 : 1", why:"You divided the darker color by the lighter one. The lighter color goes on top."},
+     {t:"5 : 1", why:"Check your numbers with the formula: (lighter + 0.05) ÷ (darker + 0.05)."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u4-q43", lesson:"d1u4-l8", level:1, q:"Why is red–green color vision deficiency more common in men?", options:[
-     {t:"It is inherited on the X chromosome", ok:true, why:"One changed copy is enough in men."},
-     {t:"Men spend more time outdoors", why:"Inherited CVD is present from birth."},
-     {t:"Men have fewer cone cells in total", why:"The cause is genetic, on the X chromosome."},
-     {t:"It is caused by screens", why:"Inherited CVD isn’t caused by screens."}
+     {t:"It is inherited on the X chromosome", ok:true, why:"Men have only one X chromosome, so one changed copy is enough to cause it."},
+     {t:"Men spend more time outdoors", why:"Inherited CVD is there from birth, so time outdoors doesn’t cause it."},
+     {t:"Men have fewer cone cells in total", why:"The number of cones isn’t the reason. The cause is genetic, on the X chromosome."},
+     {t:"It is caused by screens", why:"People are born with inherited CVD, so screens can’t cause it."}
    ]},
    {id:"d1u4-q44", lesson:"d1u4-l8", level:2, q:"Which status display works for people with any type of CVD?", fig:'<svg viewBox="0 0 340 120"><rect x="6" y="6" width="158" height="84" rx="6" fill="#ffffff" stroke="#bbbbbb" stroke-width="1"/><circle cx="30" cy="30" r="9" fill="#2e7d32"/><circle cx="30" cy="62" r="9" fill="#c62828"/><text x="48" y="35" style="fill:#222222">Printer 1</text><text x="48" y="67" style="fill:#222222">Printer 2</text><rect x="176" y="6" width="158" height="84" rx="6" fill="#ffffff" stroke="#bbbbbb" stroke-width="1"/><text x="192" y="35" font-weight="bold" style="fill:#2e7d32">✓ Printer 1: ready</text><text x="192" y="67" font-weight="bold" style="fill:#c62828">✗ Printer 2: jammed</text><text x="85" y="112" text-anchor="middle" font-weight="bold">A</text><text x="255" y="112" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a green dot next to Printer 1 and a red dot next to Printer 2. B: a check mark with Printer 1: ready, and a cross with Printer 2: jammed.", options:[
-     {t:"A", why:"Only the dot colors show the status."},
-     {t:"B", ok:true, why:"Marks and words carry the status for everyone."},
-     {t:"Both", why:"A relies on color alone."},
-     {t:"Neither", why:"B works without color."}
+     {t:"A", why:"In A, only the color of the dots shows the status."},
+     {t:"B", ok:true, why:"In B, marks and words show the status, so everyone can understand it."},
+     {t:"Both", why:"A doesn’t work for everyone, because it relies on color alone."},
+     {t:"Neither", why:"One of them does work: B can be understood without color."}
    ]},
    {id:"d1u4-q45", lesson:"d1u4-l8", level:2, q:"Which pair is safest to tell apart for most types of CVD?", options:[
-     {t:"Dark navy and pale yellow", ok:true, why:"They differ strongly in value, which CVD doesn’t affect."},
-     {t:"Mid red and mid green", why:"This is the classic problem pair for red–green CVD."},
-     {t:"Pink and light gray", why:"These are often confused in red–green CVD."},
-     {t:"Blue and purple of the same lightness", why:"Often confused when the red signal is weak."}
+     {t:"Dark navy and pale yellow", ok:true, why:"One is very dark and the other is very light. CVD doesn’t change how people see that."},
+     {t:"Mid red and mid green", why:"People with red–green CVD often confuse this pair."},
+     {t:"Pink and light gray", why:"People with red–green CVD often confuse pink with light gray."},
+     {t:"Blue and purple of the same lightness", why:"People often confuse blue and purple when their eyes don’t respond well to red."}
    ]},
    {id:"d1u4-q46", lesson:"d1u4-l8", level:3, q:"Mei’s map passes all four simulations in the Color Studio. Her manager says it is now “fully accessible”. What is the most accurate reply?", options:[
-     {t:"A good sign, but not proof", ok:true, why:"Simulations are approximate and don’t test readability or real use."},
-     {t:"Yes, simulations prove accessibility", why:"They show the strongest forms only, and don’t check contrast."},
-     {t:"No, maps can never be accessible", why:"They can, with good design."},
-     {t:"Only if the map is printed", why:"Printing doesn’t decide accessibility."}
+     {t:"A good sign, but not proof", ok:true, why:"Simulations are only approximate. They don’t test if text is readable or how real people use the map."},
+     {t:"Yes, simulations prove accessibility", why:"Simulations only show the strongest forms of CVD, and they don’t check contrast."},
+     {t:"No, maps can never be accessible", why:"A map can be accessible if it’s designed well."},
+     {t:"Only if the map is printed", why:"Printing the map doesn’t make it accessible."}
    ]},
    {id:"d1u4-q47", lesson:"d1u4-l8", level:1, q:"What does WCAG 1.4.1 “Use of Color” require?", options:[
-     {t:"Color must not be the only way to show information", ok:true, why:"Back color up with words, shapes or patterns."},
-     {t:"Every page must use at least three colors", why:"There is no such rule."},
-     {t:"Red must never be used", why:"Red is fine with a backup."},
-     {t:"All text must be black", why:"The rule is about not relying on color alone."}
+     {t:"Color must not be the only way to show information", ok:true, why:"Use words, shapes or patterns as well, so people don’t need the color to understand."},
+     {t:"Every page must use at least three colors", why:"WCAG doesn’t say how many colors a page needs."},
+     {t:"Red must never be used", why:"You can use red, as long as something else shows the same information."},
+     {t:"All text must be black", why:"Text can have other colors. The rule is about not relying on color alone."}
    ]},
    {id:"d1u4-q48", lesson:"d1u4-l8", level:2, q:"Which is true about most men with red–green color vision deficiency?", options:[
-     {t:"They have a milder, shifted-cone form", ok:true, why:"Only about 1% of men have a missing cone type."},
-     {t:"They see no colors at all", why:"That is achromatopsia, which is very rare."},
-     {t:"They see only red and green", why:"They see many colors but confuse some pairs."},
-     {t:"They were all born in Northern Europe", why:"It occurs in all populations, at different rates."}
+     {t:"They have a milder, shifted-cone form", ok:true, why:"Only about 1% of men are missing a type of cone."},
+     {t:"They see no colors at all", why:"People who see no colors have achromatopsia, and that’s very rare."},
+     {t:"They see only red and green", why:"Men with this kind of CVD see many colors, but they confuse some pairs."},
+     {t:"They were all born in Northern Europe", why:"Red–green CVD exists in all populations, but the rates are different."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u4-q49", lesson:"d1u4-l9", level:1, q:"What is an accent color?", options:[
-     {t:"A strong color used in small amounts to draw the eye", ok:true, why:"You might use it for a button, a date or a price."},
-     {t:"The color that covers most of the page", why:"That is usually the background or dominant color."},
-     {t:"The color of body text", why:"Text needs strong contrast, usually a very dark or light color."},
-     {t:"Any color with a foreign name, like sienna or ochre", why:"Accent is a role, not a name."}
+     {t:"A strong color used in small amounts to draw the eye", ok:true, why:"You might use an accent color for a button, a date or a price."},
+     {t:"The color that covers most of the page", why:"The color that covers most of the page is usually the background or the dominant color."},
+     {t:"The color of body text", why:"Body text needs strong contrast, so its color is usually very dark or very light."},
+     {t:"Any color with a foreign name, like sienna or ochre", why:"The name doesn’t matter. “Accent” describes the role that a color has in a design."}
    ]},
    {id:"d1u4-q50", lesson:"d1u4-l9", level:2, q:"A palette has no very dark color. What problem is most likely?", options:[
-     {t:"Text may not reach enough contrast", ok:true, why:"A working palette needs a very light and a very dark color."},
-     {t:"It will have too much contrast", why:"Without a dark color, contrast is usually too low."},
-     {t:"It can’t be printed", why:"Printing isn’t the problem."},
-     {t:"It will fail the 60–30–10 rule", why:"That rule is about area, not value."}
+     {t:"Text may not reach enough contrast", ok:true, why:"Text needs a big difference in lightness, so a palette should have a very light and a very dark color."},
+     {t:"It will have too much contrast", why:"Without a dark color, there’s usually too little contrast, not too much."},
+     {t:"It can’t be printed", why:"You can print a palette without a dark color."},
+     {t:"It will fail the 60–30–10 rule", why:"The 60–30–10 rule is about area. It doesn’t say how dark a color should be."}
    ]},
    {id:"d1u4-q51", lesson:"d1u4-l9", level:2, q:"Why do colors from a photo often need adjusting before use?", options:[
-     {t:"They tend to be muted and close in value", ok:true, why:"Real light and shadow give soft, similar colors."},
-     {t:"Photos never contain usable colors", why:"They do; they just need work."},
-     {t:"The tool always makes them brighter", why:"The tool averages real pixels."},
-     {t:"They are always too saturated to use for anything at all", why:"Usually the opposite: muted."}
+     {t:"They tend to be muted and close in value", ok:true, why:"Real light and shadow make the colors in a photo soft and similar to each other."},
+     {t:"Photos never contain usable colors", why:"You can use colors from a photo, but they often need some work first."},
+     {t:"The tool always makes them brighter", why:"The tool doesn’t make colors brighter. It averages the real pixels in the photo."},
+     {t:"They are always too saturated to use for anything at all", why:"Photo colors are usually muted, not too saturated."}
    ]},
    {id:"d1u4-q52", lesson:"d1u4-l9", level:3, q:"Ines builds a palette for a bakery: cream, brown, rose and gold, each used in equal amounts on the flyer. It feels busy. What should she change?", options:[
-     {t:"Let cream lead and keep accents small", ok:true, why:"When one color leads and the accents stay small, the flyer feels planned instead of busy."},
-     {t:"Add a fifth color", why:"More colors add busyness."},
-     {t:"Make all four colors brighter and more saturated", why:"That makes it louder."},
-     {t:"Use only gold", why:"One color can’t give text contrast and roles."}
+     {t:"Let cream lead and keep accents small", ok:true, why:"When cream leads and the accents stay small, the flyer looks planned and less busy."},
+     {t:"Add a fifth color", why:"A fifth color would make the flyer even busier."},
+     {t:"Make all four colors brighter and more saturated", why:"Brighter colors would make the flyer louder."},
+     {t:"Use only gold", why:"With only gold, Ines wouldn’t have enough contrast for text, and she couldn’t give colors different roles."}
    ]},
    {id:"d1u4-q53", lesson:"d1u4-l9", level:1, q:"Where does the 60–30–10 rule come from?", options:[
-     {t:"It is a rule of thumb from interior design", ok:true, why:"It is not a research finding. It is a starting point."},
-     {t:"It is part of WCAG 2.2", why:"WCAG has no rule about color amounts."},
-     {t:"It was proven in a large meta-analysis", why:"It is a habit, not a research finding."},
-     {t:"It is the official standard for CMYK printing", why:"CMYK uses ink percentages for each color, not area shares."}
+     {t:"It is a rule of thumb from interior design", ok:true, why:"Designers use this rule as a starting point. It doesn’t come from research."},
+     {t:"It is part of WCAG 2.2", why:"WCAG doesn’t have a rule about how much of each color you use."},
+     {t:"It was proven in a large meta-analysis", why:"No study has proved this rule. Designers share it as a habit."},
+     {t:"It is the official standard for CMYK printing", why:"CMYK uses percentages of ink for each color. It doesn’t tell you how much area a color should cover."}
    ]},
    {id:"d1u4-q54", lesson:"d1u4-l9", level:2, q:"Which is NOT one of the five palette tests in this lesson?", options:[
-     {t:"Checking whether the colors are this year’s trend", ok:true, why:"Trends say nothing about whether a palette works."},
-     {t:"Checking every text pair’s contrast", why:"That is a key test."},
-     {t:"Looking at the design in grayscale", why:"That is a key test."},
-     {t:"Showing it to a few people from the audience", why:"That is a key test."}
+     {t:"Checking whether the colors are this year’s trend", ok:true, why:"A trend doesn’t tell you if the palette works, so it isn’t one of the tests."},
+     {t:"Checking every text pair’s contrast", why:"The contrast check is one of the five tests."},
+     {t:"Looking at the design in grayscale", why:"The grayscale check is one of the five tests."},
+     {t:"Showing it to a few people from the audience", why:"Showing the design to people from the audience is one of the five tests."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u4-q55", lesson:"d1u4-l10", level:1, q:"In a color study, what should change between versions?", options:[
-     {t:"Only the colors", ok:true, why:"Then you can see what color does."},
-     {t:"Colors, words and layout", why:"Too many changes make it hard to learn from."},
-     {t:"Only the words", why:"That would be a writing study."},
-     {t:"The format of the page", why:"Keep the format the same to compare colors."}
+     {t:"Only the colors", ok:true, why:"If only the colors change, you can see what difference they make."},
+     {t:"Colors, words and layout", why:"If everything changes, you can’t tell what made the difference."},
+     {t:"Only the words", why:"If only the words change, you’re studying the writing, not the color."},
+     {t:"The format of the page", why:"Keep the same format, or you can’t compare the colors fairly."}
    ]},
    {id:"d1u4-q56", lesson:"d1u4-l10", level:2, q:"Why should a 1080-pixel social post aim for 4.5 : 1 even on its large text?", options:[
-     {t:"Phones show it scaled down", ok:true, why:"34 px text appears only about 11 px tall on many phones."},
-     {t:"Social media requires 7 : 1", why:"There is no such rule."},
-     {t:"Large text always needs 4.5 : 1", why:"WCAG asks 3 : 1 for large text; the reason here is scaling."},
-     {t:"Square posts have no large text at all", why:"They can, but it appears smaller on phones."}
+     {t:"Phones show it scaled down", ok:true, why:"On many phones, text at 34 px only looks about 11 px tall."},
+     {t:"Social media requires 7 : 1", why:"Social media has no rule like that."},
+     {t:"Large text always needs 4.5 : 1", why:"WCAG only asks for 3 : 1 on large text. The reason here is that phones show the post much smaller."},
+     {t:"Square posts have no large text at all", why:"Square posts can have large text, but it looks smaller on a phone."}
    ]},
    {id:"d1u4-q57", lesson:"d1u4-l10", level:2, q:"Which is the best order for a color study?", options:[
-     {t:"Recolor, test, choose, compare", ok:true, why:"You explore first, then test, choose and compare."},
-     {t:"Choose first, then make versions to support the choice", why:"That skips honest testing."},
-     {t:"Test first, then recolor", why:"You need versions to test."},
-     {t:"Compare with the start, then stop", why:"You need to explore and test too."}
+     {t:"Recolor, test, choose, compare", ok:true, why:"First you explore different colors. Then you test the versions, choose one and compare it with the start."},
+     {t:"Choose first, then make versions to support the choice", why:"If you choose first, your test isn’t fair anymore, because you’ve already decided."},
+     {t:"Test first, then recolor", why:"You need the recolored versions before you can test anything."},
+     {t:"Compare with the start, then stop", why:"You also need to explore different colors and test them."}
    ]},
    {id:"d1u4-q58", lesson:"d1u4-l10", level:3, q:"Version A won the five-second test, but one line is 4.2 : 1. Version B passes everything but testers found it dull. What is the best next step?", options:[
-     {t:"Fix A’s weak line so it passes, then check it again", ok:true, why:"Keep what works and fix what fails."},
-     {t:"Choose A as it is, because people liked it", why:"A failing line excludes some readers."},
-     {t:"Choose B, because passing is all that matters", why:"B also has to do the job; A may be fixable."},
-     {t:"Start again with random colors", why:"You would lose what you learned."}
+     {t:"Fix A’s weak line so it passes, then check it again", ok:true, why:"Keep what works in A and fix only the line that fails."},
+     {t:"Choose A as it is, because people liked it", why:"Some people can’t read a line that fails, even if others like the version."},
+     {t:"Choose B, because passing is all that matters", why:"B passes, but it also has to do its job. You may be able to fix A."},
+     {t:"Start again with random colors", why:"If you start again, you lose what you learned from the test."}
    ]},
    {id:"d1u4-q59", lesson:"d1u4-l11", level:2, q:"In the before-and-after critique, which sentence is a judgment?", options:[
-     {t:"“The final version works better for people scrolling past on a phone.”", ok:true, why:"It gives a verdict against the job."},
-     {t:"“The background is cream.”", why:"That sentence describes."},
-     {t:"“The date is the accent, so it stands out after the title.”", why:"That sentence analyzes."},
-     {t:"“The lowest ratio is 5.03 : 1.”", why:"That sentence describes."}
+     {t:"“The final version works better for people scrolling past on a phone.”", ok:true, why:"The sentence says how well the design does its job."},
+     {t:"“The background is cream.”", why:"The sentence describes the background and doesn’t judge anything."},
+     {t:"“The date is the accent, so it stands out after the title.”", why:"The sentence analyzes how the date and the title work together."},
+     {t:"“The lowest ratio is 5.03 : 1.”", why:"The sentence describes a number and doesn’t judge anything."}
    ]},
    {id:"d1u4-q60", lesson:"d1u4-l11", level:1, q:"Which habit from this unit should you use every time you choose colors?", options:[
-     {t:"Check text contrast with a tool", ok:true, why:"Judging by eye misses failures like 4.48 : 1."},
-     {t:"Copy a color meaning chart", why:"Charts mislead; ask your audience."},
-     {t:"Use as many colors as possible", why:"Fewer colors with roles work better."},
-     {t:"Always use complementary colors", why:"Choose the harmony that fits the job."}
+     {t:"Check text contrast with a tool", ok:true, why:"You can’t see by eye that a ratio is only 4.48 : 1, but a tool can tell you."},
+     {t:"Copy a color meaning chart", why:"Color meaning charts can mislead you. Ask your audience instead."},
+     {t:"Use as many colors as possible", why:"A few colors with clear roles work better than many."},
+     {t:"Always use complementary colors", why:"Complementary colors don’t suit every design. Choose the harmony that fits the job."}
    ]},
    {id:"d1u4-q61", lesson:"d1u4-l10", level:2, q:"In the grayscale check of a recolored post, what are you looking for?", options:[
-     {t:"Whether the title and the key fact still stand out", ok:true, why:"Grayscale shows value only, so it tests whether the order of importance survives without hue."},
-     {t:"Whether the colors still look pretty", why:"Grayscale removes hue; the check is about what stands out."},
-     {t:"Whether every color turned the same gray", why:"That would be a problem, not the goal."},
-     {t:"Whether the file got smaller", why:"File size has nothing to do with this check."}
+     {t:"Whether the title and the key fact still stand out", ok:true, why:"Grayscale only shows value. If the title and the key fact still stand out, their importance doesn’t depend on hue."},
+     {t:"Whether the colors still look pretty", why:"In grayscale you can’t judge the colors anymore. You want to know what stands out."},
+     {t:"Whether every color turned the same gray", why:"If every color turned the same gray, you’d have a problem."},
+     {t:"Whether the file got smaller", why:"The size of the file doesn’t matter for this check."}
    ]},
    {id:"d1u4-q62", lesson:"d1u4-l10", level:3, q:"Version B has the highest contrast of your three versions, but two of three people missed the date in the five-second test. What does this tell you?", options:[
-     {t:"Passing contrast doesn’t guarantee people find the key fact", ok:true, why:"Contrast is a minimum. Competing colors and roles also decide what people see."},
-     {t:"The contrast checker must have made an error", why:"The ratio can be right and people can still miss the date."},
-     {t:"Small tests mean nothing, so ignore the result", why:"Small tests can’t prove much, but they are useful evidence."},
-     {t:"Version B needs more colors to be noticed", why:"More colors usually compete more, not less."}
+     {t:"Passing contrast doesn’t guarantee people find the key fact", ok:true, why:"Good contrast is only the minimum. If colors compete or their roles aren’t clear, people can still miss the date."},
+     {t:"The contrast checker must have made an error", why:"The ratio can be right, and people can still miss the date."},
+     {t:"Small tests mean nothing, so ignore the result", why:"A small test can’t prove much, but it still gives you useful evidence."},
+     {t:"Version B needs more colors to be noticed", why:"More colors would usually compete with the date and make it harder to find."}
    ]},
    {id:"d1u4-q63", lesson:"d1u4-l11", level:1, q:"You open the final task and want to continue from the version you chose in lesson 10. What is the quickest way?", options:[
-     {t:"Choose it under Start from a saved version…", ok:true, why:"It opens your saved version in this task, with all its colors."},
-     {t:"Retype every code from your notes", why:"That works, but the lab can open the saved version for you."},
-     {t:"Tap ↺ Use the wheel again", why:"That button is in the Color Studio, and it goes back to the wheel."},
-     {t:"Choose a screenshot under Palette from a photo", why:"That gives you colors, not your post."}
+     {t:"Choose it under Start from a saved version…", ok:true, why:"The lab opens the version you saved in this task, with all its colors."},
+     {t:"Retype every code from your notes", why:"You could do that, but it’s faster to let the lab open your saved version."},
+     {t:"Tap ↺ Use the wheel again", why:"You’ll find that button in the Color Studio, and it takes you back to the wheel."},
+     {t:"Choose a screenshot under Palette from a photo", why:"A screenshot gives you the colors, but it doesn’t bring back your post."}
    ]},
    {id:"d1u4-q64", lesson:"d1u4-l11", level:2, q:"In a before-and-after comparison, which sentence describes rather than judges?", options:[
-     {t:"“The date went from 2.79 : 1 to 5.03 : 1.”", ok:true, why:"It reports what is there, with numbers."},
-     {t:"“The final post is much better.”", why:"That is a judgment."},
-     {t:"“The new colors look much more professional now.”", why:"That is a judgment."},
-     {t:"“The starting post was a mistake.”", why:"That is a judgment, and not a helpful one."}
+     {t:"“The date went from 2.79 : 1 to 5.03 : 1.”", ok:true, why:"The sentence gives the numbers and leaves out any opinion."},
+     {t:"“The final post is much better.”", why:"“Much better” is a judgment."},
+     {t:"“The new colors look much more professional now.”", why:"“Much more professional” is a judgment."},
+     {t:"“The starting post was a mistake.”", why:"“A mistake” is a judgment, and it doesn’t help you improve the post."}
    ]},
    {id:"d1u4-q65", lesson:"d1u4-l11", level:2, q:"You give feedback on a friend’s poster. Which comment is the most useful?", options:[
-     {t:"“The date is 1.70 : 1 on the red, so it’s hard to read. White would give 5.62 : 1.”", ok:true, why:"It names the problem, the evidence and a fix."},
-     {t:"“I don’t like red.”", why:"That is taste, with no reason or fix."},
-     {t:"“It’s great, don’t change anything.”", why:"Kind, but it misses a real problem."},
-     {t:"“Use blue, because blue is the color of trust.”", why:"That overclaims what research shows (lesson 4) and ignores the brief."}
+     {t:"“The date is 1.70 : 1 on the red, so it’s hard to read. White would give 5.62 : 1.”", ok:true, why:"The comment names the problem, gives numbers as evidence and suggests a fix."},
+     {t:"“I don’t like red.”", why:"The comment only tells your friend about your taste. It gives no reason and no fix."},
+     {t:"“It’s great, don’t change anything.”", why:"The comment is kind, but your friend doesn’t learn about a real problem."},
+     {t:"“Use blue, because blue is the color of trust.”", why:"Research doesn’t support such a strong claim about blue (lesson 4), and the comment ignores the brief."}
    ]},
    {id:"d1u4-q66", lesson:"d1u4-l11", level:3, q:"Your final post passes every check, but to you it looks less exciting than your starting one. What is the best response?", options:[
-     {t:"Check it against the brief and ask a few people", ok:true, why:"The brief asks for friendly, welcoming and readable; people can tell you if it feels that way."},
-     {t:"Go back to the starting colors", why:"The starting date failed contrast."},
-     {t:"Add more bright colors until it feels exciting", why:"More colors usually compete and weaken the roles."},
-     {t:"Lower the contrast to make it softer", why:"Every line should stay at 4.5 : 1 or more."}
+     {t:"Check it against the brief and ask a few people", ok:true, why:"The brief asks for a post that’s friendly, welcoming and readable. Other people can tell you if it feels that way."},
+     {t:"Go back to the starting colors", why:"The date failed the contrast check in the starting colors."},
+     {t:"Add more bright colors until it feels exciting", why:"More bright colors usually compete with each other and make the roles less clear."},
+     {t:"Lower the contrast to make it softer", why:"With lower contrast, some lines may fail. Every line should stay at 4.5 : 1 or more."}
    ]}
   ]
 });

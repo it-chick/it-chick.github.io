@@ -27,9 +27,9 @@ ICA.addUnit({
    q:"A football club’s treasurer gets a message: the company that cuts the grass has a new bank account. What should the treasurer do first?",
    options:[
     {t:"Pay a small amount to the new account, and see if the company says thank you", why:"If the account is false, the money is gone, and a false “thank you” is easy to write."},
-    {t:"Answer the message and ask if the new account is really correct", why:"If the message is false, the attacker answers: “Yes, it is.”"},
-    {t:"Call the company on the number from last year’s contract", ok:true, why:"This is a callback check. The number comes from the club’s own records."},
-    {t:"Ask the other club members if they have heard about a new account", why:"They can’t know the company’s bank account."}
+    {t:"Answer the message and ask if the new account is really correct", why:"If the message is false, the attacker will just answer: “Yes, it is.”"},
+    {t:"Call the company on the number from last year’s contract", ok:true, why:"The number comes from the club’s own records, so the treasurer really talks to the company. This is a callback check."},
+    {t:"Ask the other club members if they have heard about a new account", why:"The other members can’t know the company’s bank account."}
    ]
   },
   {
@@ -38,10 +38,10 @@ ICA.addUnit({
    level:1,
    q:"A swimming pool’s office did these four things. Which one belongs to the job “Detect”?",
    options:[
-    {t:"It wrote a list of all its computers and online services", why:"This is Identify."},
-    {t:"It turned on a message for sign-ins from new devices", ok:true, why:"The message helps someone notice a stranger."},
-    {t:"It gave each lifeguard an own account with few rights", why:"This is Protect."},
-    {t:"It decided that the manager may close the pool’s website in an emergency", why:"This is Govern: a decision about who may act."}
+    {t:"It wrote a list of all its computers and online services", why:"A list of computers and services shows what the pool has. This belongs to Identify."},
+    {t:"It turned on a message for sign-ins from new devices", ok:true, why:"The message helps someone notice when a stranger signs in."},
+    {t:"It gave each lifeguard their own account with few rights", why:"If each account can do only a little, an attacker can do less harm. This belongs to Protect."},
+    {t:"It decided that the manager may close the pool’s website in an emergency", why:"This is a decision about who may act, so it belongs to Govern."}
    ]
   },
   {
@@ -51,9 +51,9 @@ ICA.addUnit({
    q:"Imagine that a newspaper writes: “The attack on the company began on Sunday, when the files were locked.” What would a security person add?",
    options:[
     {t:"“It probably began earlier. Locking the files is the last step.”", ok:true, why:"Attackers often spend days or weeks inside before that."},
-    {t:"“It began when the newspaper wrote about it for the first time.”", why:"The report comes after the event."},
+    {t:"“It began when the newspaper wrote about it for the first time.”", why:"The newspaper wrote its report after the attack had already happened."},
     {t:"“It will begin again next Sunday, because attackers like weekends.”", why:"Nobody can know this."},
-    {t:"“It began when the company bought its first computer many years ago.”", why:"This doesn’t help anyone to understand the attack."}
+    {t:"“It began when the company bought its first computer many years ago.”", why:"The date of the first computer doesn’t help anyone understand the attack."}
    ]
   },
   {
@@ -62,10 +62,10 @@ ICA.addUnit({
    level:2,
    q:"A bakery’s order program works. But since this morning, every order for “10” is shown as “100”. What should the team do first?",
    options:[
-    {t:"Bake what the screen says, because the program is running normally", why:"It runs, but the numbers are wrong. That is an integrity problem."},
-    {t:"Close the bakery’s website, because customers may read the wrong orders", why:"The orders aren’t public. This doesn’t correct a number."},
-    {t:"Change all the passwords, and then continue with the list", why:"This may be useful later. The wrong list would still be in use."},
-    {t:"Stop using the list, and confirm today’s orders another way", ok:true, why:"Wrong data must not be used. Call the customers, or look at yesterday’s copy."}
+    {t:"Bake what the screen says, because the program is running normally", why:"The program runs, but the numbers are wrong. That is an integrity problem."},
+    {t:"Close the bakery’s website, because customers may read the wrong orders", why:"Customers can’t see the orders on the website, and closing it doesn’t correct a number."},
+    {t:"Change all the passwords, and then continue with the list", why:"New passwords may be useful later, but the team would still be using the wrong list."},
+    {t:"Stop using the list, and confirm today’s orders another way", ok:true, why:"The team must not use wrong data. They can call the customers or look at yesterday’s copy."}
    ]
   },
   {
@@ -74,10 +74,10 @@ ICA.addUnit({
    level:2,
    q:"An office worker typed a password into a false page at 9:00. The worker is ashamed and thinks about telling IT after lunch. Which argument for calling now is the strongest?",
    options:[
-    {t:"IT will find out in any case, and then there’ll be trouble", why:"This uses fear, and fear is what makes people wait."},
-    {t:"Each hour gives a stranger more time in the account", ok:true, why:"The time until the report decides how much can happen."},
+    {t:"IT will find out in any case, and then there’ll be trouble", why:"This argument uses fear, and people who are afraid often wait longer."},
+    {t:"Each hour gives a stranger more time in the account", ok:true, why:"The longer the worker waits to report it, the more a stranger can do in the account."},
     {t:"The rules of the company say that reports must be sent before noon", why:"Even without a rule, waiting would be harmful."},
-    {t:"After lunch, the help desk is often very busy with other calls", why:"This may be true, but it isn’t the main reason."}
+    {t:"After lunch, the help desk is often very busy with other calls", why:"The help desk may really be busy, but that isn’t the main reason."}
    ]
   },
   {
@@ -87,9 +87,9 @@ ICA.addUnit({
    q:"A bicycle rental shop hires a helper for the summer. Which plan follows least privilege?",
    options:[
     {t:"The helper uses the owner’s account, because the job lasts only three months", why:"Then the helper can do everything, and nobody sees who did what."},
-    {t:"The helper gets all rights, and the owner takes them back one by one if there are problems", why:"This starts at the wrong end. Start with little, then add."},
-    {t:"The helper gets an account for rentals that stops on August 31", ok:true, why:"It has what the job needs, and it ends without anyone remembering."},
-    {t:"The helper gets no account, and asks a coworker to type everything", why:"The helper can’t do the job, and people will share passwords."}
+    {t:"The helper gets all rights, and the owner takes them back one by one if there are problems", why:"This plan starts with too many rights. Give the helper only a few, and add more if the job needs them."},
+    {t:"The helper gets an account for rentals that stops on August 31", ok:true, why:"The account can do what the job needs, and it stops even if nobody remembers to close it."},
+    {t:"The helper gets no account, and asks a coworker to type everything", why:"The helper can’t do the job this way, and people will start to share passwords."}
    ]
   },
   {
@@ -98,10 +98,10 @@ ICA.addUnit({
    level:2,
    q:"Suppose that the news reports a weakness in a small PDF tool, **versions 1.4 to 1.8**; version 1.9 fixes it. The parts list of a school’s report program says: “print module 3.2 (contains PDF tool 1.9)”. What does the school do?",
    options:[
-    {t:"Notes that it checked, and that this program has the fixed version", ok:true, why:"1.9 has the fix. Writing it down saves the next person the same search."},
-    {t:"Removes the program at once, because the PDF tool is in the news", why:"The weak versions are 1.4 to 1.8. The school has 1.9."},
-    {t:"Asks for a new report program, because parts inside parts can never be fixed", why:"This part is already fixed."},
-    {t:"Ignores the news, because schools don’t have software parts", why:"Every program has parts. This time the answer is good."}
+    {t:"Notes that it checked, and that this program has the fixed version", ok:true, why:"Version 1.9 has the fix. If the school writes this down, the next person doesn’t have to search again."},
+    {t:"Removes the program at once, because the PDF tool is in the news", why:"The weak versions are 1.4 to 1.8, but the school has 1.9."},
+    {t:"Asks for a new report program, because parts inside parts can never be fixed", why:"The PDF tool inside this program is already fixed."},
+    {t:"Ignores the news, because schools don’t have software parts", why:"Every program has parts, and a school’s programs do too. This time, the check shows that the part is safe."}
    ]
   },
   {
@@ -110,10 +110,10 @@ ICA.addUnit({
    level:2,
    q:"A travel agency’s plan says, “Write an email to all staff, then open the contact list on the server.” An attack stops the network. What is the main weakness of the plan?",
    options:[
-    {t:"It is too short, and a good plan has at least twenty pages", why:"Short is good. In the first hour, nobody reads twenty pages."},
-    {t:"It doesn’t say which color the email should have", why:"This makes no difference."},
-    {t:"It should tell staff to switch off every computer in the building first", why:"Disconnecting is better. Switching off can destroy traces."},
-    {t:"Each step needs something that the attack has taken away", ok:true, why:"The plan needs phone numbers on paper and a way to talk without email."}
+    {t:"It is too short, and a good plan has at least twenty pages", why:"A short plan is good. In the first hour, nobody reads twenty pages."},
+    {t:"It doesn’t say which color the email should have", why:"The color of the email makes no difference."},
+    {t:"It should tell staff to switch off every computer in the building first", why:"It’s better to disconnect the computers. If you switch them off, you can destroy traces."},
+    {t:"Each step needs something that the attack has taken away", ok:true, why:"The network is down, so nobody can send an email or open the list. The plan needs phone numbers on paper and a way to talk without email."}
    ]
   },
   {
@@ -122,9 +122,9 @@ ICA.addUnit({
    level:3,
    q:"8:15 a.m. A strange note is on one screen in a dental clinic. The plan says that the receptionist may disconnect the network. The dentist arrives at 8:30. What is the best order?",
    options:[
-    {t:"Wait for the dentist, disconnect together, then call the support company", why:"Fifteen minutes can be enough to lock every computer. The plan gives permission now."},
-    {t:"Call the support company, wait for its visit, then disconnect if it agrees", why:"Help is good, but the damage can spread while everyone waits."},
-    {t:"Disconnect, call the dentist and the support company, write down the times", ok:true, why:"First limit the damage, then bring in people who can decide and help, and keep a log."},
+    {t:"Wait for the dentist, disconnect together, then call the support company", why:"Fifteen minutes can be enough to lock every computer. The plan already lets the receptionist act now."},
+    {t:"Call the support company, wait for its visit, then disconnect if it agrees", why:"The support company can help, but the damage can spread while everyone waits."},
+    {t:"Disconnect, call the dentist and the support company, write down the times", ok:true, why:"The receptionist limits the damage first, then calls people who can decide and help, and keeps a log."},
     {t:"Take a photo, send it to a friend who knows computers, then restart the screen", why:"A friend isn’t part of the plan, and a restart can remove traces."}
    ]
   },
@@ -134,10 +134,10 @@ ICA.addUnit({
    level:3,
    q:"Company A counts who clicks on false messages and writes their names on a list. Company B counts the minutes until the first report. In which one would a real attack probably be found sooner, and why?",
    options:[
-    {t:"In A, because people are afraid of the list and never click", why:"Some people will always click, and in A they have a reason to hide it."},
-    {t:"In A, because the list shows the managers whom they should watch", why:"Watching a few people doesn’t find a new message in all the inboxes."},
-    {t:"In both at the same time, because both companies count something", why:"What you count changes what people do."},
-    {t:"In B, because people there have a reason to report quickly", ok:true, why:"B praises speed and doesn’t punish. The first report starts the response."}
+    {t:"In A, because people are afraid of the list and never click", why:"Some people will always click, and in Company A they have a reason to hide it."},
+    {t:"In A, because the list shows the managers whom they should watch", why:"A false message can arrive in any inbox, so it doesn’t help to watch only a few people."},
+    {t:"In both at the same time, because both companies count something", why:"Both companies count something, but people act differently because of what is counted."},
+    {t:"In B, because people there have a reason to report quickly", ok:true, why:"Company B praises people who report quickly, and it doesn’t punish anyone. The team can act as soon as the first report comes in."}
    ]
   },
   {
@@ -147,9 +147,9 @@ ICA.addUnit({
    q:"An attacker steals the account of a gardener at a large hotel. An hour later, the prices of all rooms have changed. Which **pair** of findings explains this best?",
    options:[
     {t:"The gardener’s phone was old, and the hotel had too many rooms", why:"Neither one explains how a gardener’s account could change prices."},
-    {t:"The account had rights that the job doesn’t need, and nothing checked the request again", ok:true, why:"Least privilege and a new check for each request would both have stopped this."},
-    {t:"The hotel had no plan on paper, and its guests booked online", why:"A plan helps after the event. Online booking isn’t the cause."},
-    {t:"The prices were public, and the attacker could read them on the website", why:"Reading a price isn’t the same as changing it."}
+    {t:"The account had rights that the job doesn’t need, and nothing checked the request again", ok:true, why:"With least privilege, the gardener’s account couldn’t change prices. A new check for each request would also have stopped the attacker."},
+    {t:"The hotel had no plan on paper, and its guests booked online", why:"A plan on paper helps after an attack. Online booking didn’t cause this one."},
+    {t:"The prices were public, and the attacker could read them on the website", why:"The attacker could read the prices on the website, but that doesn’t let anyone change them."}
    ]
   },
   {
@@ -158,10 +158,10 @@ ICA.addUnit({
    level:3,
    q:"After an attack, an online shop can bring back only one system per day. Customers can’t order, staff can’t read email, and the photo archive is locked. What should the team use to decide the order?",
    options:[
-    {t:"What was decided on a quiet day about the most important work", ok:true, why:"The plan names what returns first, based on how long the shop can work without each system."},
+    {t:"What was decided on a quiet day about the most important work", ok:true, why:"The plan says what comes back first. It depends on how long the shop can work without each system."},
     {t:"The size of each system, from the smallest to the largest", why:"A small system can be unimportant, and a large one can be urgent."},
-    {t:"The wishes of the person who calls the help desk most often", why:"The loudest person isn’t always the one with the biggest need."},
-    {t:"The age of each system, because the oldest one has waited longest", why:"Age doesn’t show how much the shop needs it."}
+    {t:"The wishes of the person who calls the help desk most often", why:"The person who calls most often doesn’t always have the biggest need."},
+    {t:"The age of each system, because the oldest one has waited longest", why:"The age of a system doesn’t show how much the shop needs it."}
    ]
   }
  ],
@@ -338,10 +338,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why did the false invoices in the court case work so well?",
      options:[
-      {t:"The companies had no security team and no rules for payments", why:"The court case doesn’t say this. Large companies have both, and a believable request can still pass."},
+      {t:"The companies had no security team and no rules for payments", why:"The court case doesn’t say this. Large companies have both, and they can still believe a false request."},
       {t:"They looked like bills that the companies expected to pay", ok:true, why:"The supplier was real and was often paid millions. Only the bank account was new."},
-      {t:"The attacker controlled the computers that sent the payments", why:"He didn’t need to. Employees and banks made the transfers, because the papers looked right."},
-      {t:"The invoices were very small, so that nobody looked at them", why:"The opposite is true: the total was more than $120 million."}
+      {t:"The attacker controlled the computers that sent the payments", why:"He didn’t need to control the computers. Employees and banks made the transfers, because the papers looked right."},
+      {t:"The invoices were very small, so that nobody looked at them", why:"The invoices weren’t small. The total was more than $120 million."}
      ]
     },
     {
@@ -350,10 +350,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each event with what the attacker most likely wants.",
      pairs:[
-      ["A “supplier” asks a school to pay into a new account", "Money", "The payment goes straight to the attacker."],
-      ["Someone copies a gym’s list of members and birth dates", "Data", "A list like this can be sold, or used to make tricks more believable."],
-      ["Someone signs in to a travel agent’s email and writes to its partners", "Access", "The partners trust that address, so it is a road to them."],
-      ["A bakery’s order system is locked the day before a big holiday", "A stop that hurts", "The bakery loses the most on that day, so the pressure to pay is highest."]
+      ["A “supplier” asks a school to pay into a new account", "Money", "If the school pays, the money goes straight to the attacker."],
+      ["Someone copies a gym’s list of members and birth dates", "Data", "An attacker can sell a list like this, or use it to make tricks more believable."],
+      ["Someone signs in to a travel agent’s email and writes to its partners", "Access", "The partners trust the travel agent’s address, so the attacker can use it to reach them."],
+      ["A bakery’s order system is locked the day before a big holiday", "A stop that hurts", "The bakery would lose the most on that day, so it feels the strongest pressure to pay."]
      ]
     },
     {
@@ -362,10 +362,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A village sports club with 80 members is attacked. What is the most likely reason?",
      options:[
-      {t:"Another club paid a professional to damage it", why:"This is possible in a film. Planned attacks on a small club are rare."},
-      {t:"The attackers studied the club for months, because clubs are rich", why:"Long preparation costs time. It happens to chosen, valuable victims."},
-      {t:"An attempt went to thousands of places, and it worked there", ok:true, why:"Most attacks start without a name. The club had a door that opened."},
-      {t:"Its members did something careless, and this always leads to an attack", why:"“Always” is wrong, and blaming members doesn’t help. The question is which door was open."}
+      {t:"Another club paid a professional to damage it", why:"This happens in films, but planned attacks on a small club are rare."},
+      {t:"The attackers studied the club for months, because clubs are rich", why:"A long preparation costs time, so attackers do it only for valuable victims that they have chosen."},
+      {t:"An attempt went to thousands of places, and it worked there", ok:true, why:"Most attackers don’t choose a victim by name. They try everywhere, and at this club one attempt worked."},
+      {t:"Its members did something careless, and this always leads to an attack", why:"A careless moment doesn’t always lead to an attack, and it doesn’t help to blame the members. Ask how the attacker got in."}
      ]
     },
     {
@@ -375,17 +375,17 @@ ICA.addUnit({
      q:"You work in a finance office and get this message about a supplier. Tap the parts that should make you do a callback check.",
      ask:"calls for a check",
      parts:[
-      {t:"The message is about the chairs we ordered in May.", flag:false, why:"The order is real. A real detail doesn’t prove who wrote the message, but it isn’t a reason to check by itself."},
+      {t:"The message is about the chairs we ordered in May.", flag:false, why:"You really ordered the chairs. This doesn’t prove who wrote the message, but it isn’t a reason to check by itself."},
       " ",
-      {t:"It says that the supplier has changed banks.", flag:true, why:"New bank details are the classic sign. Always confirm them another way."},
+      {t:"It says that the supplier has changed banks.", flag:true, why:"New bank details are the classic sign of a false invoice. Always confirm them another way."},
       " ",
-      {t:"The amount is the same as on the order.", flag:false, why:"This matches the records."},
+      {t:"The amount is the same as on the order.", flag:false, why:"The amount matches your records, so it isn’t a warning sign."},
       " ",
       {t:"It gives a new phone number for questions.", flag:true, why:"If the message is false, this number belongs to the attacker. Use the number from your own records."},
       " ",
-      {t:"It asks you to pay today, before the office closes.", flag:true, why:"Time pressure makes people skip checks. A real supplier can wait for a phone call."},
+      {t:"It asks you to pay today, before the office closes.", flag:true, why:"When people feel time pressure, they skip checks. A real supplier can wait for a phone call."},
       " ",
-      {t:"It is signed by the usual contact person.", flag:false, why:"Anyone can type a name. It isn’t proof, but it isn’t strange either."}
+      {t:"It is signed by the usual contact person.", flag:false, why:"Anyone can type a name, so it proves nothing. But it isn’t strange either."}
      ]
     },
     {
@@ -396,8 +396,8 @@ ICA.addUnit({
      answer:6,
      tol:0,
      unit:"points",
-     why:"3 × 2 = **6**. Changing the password and removing the note takes minutes, so it should go near the top of the list.",
-     wrongs:[{v:5, tol:0, why:"That is 3 + 2. Multiply the two numbers, so that a problem that is both likely and bad stands out."}, {v:9, tol:0, why:"That is 3 × 3. The “How bad?” number here is 2."}],
+     why:"3 × 2 = **6**. It takes only minutes to change the password and remove the note, so this should go near the top of the list.",
+     wrongs:[{v:5, tol:0, why:"You added 3 + 2. Multiply the two numbers, so that a problem that is both likely and bad stands out."}, {v:9, tol:0, why:"You multiplied 3 × 3. The “How bad?” number here is 2."}],
      hint2:"Multiply the two numbers."
     },
     {
@@ -407,12 +407,12 @@ ICA.addUnit({
      q:"An IT manager has one hour. Which jobs belong in this first hour, and which can wait?",
      buckets:["First hour", "Can wait"],
      items:[
-      {t:"Close the accounts of three people who left last year", b:0, why:"It is quick, and an old open account is an easy way in."},
-      {t:"Start the rule “call before you change bank details”", b:0, why:"It costs one sentence, and it protects real money from today."},
-      {t:"Turn on two-step sign-in for the finance program", b:0, why:"It takes minutes, and it protects the place where the money moves."},
-      {t:"Choose a new color for the staff cards", b:1, why:"This changes nothing about any risk."},
-      {t:"Buy a camera for the room with the old chairs", b:1, why:"The chance is small, and so is the harm."},
-      {t:"Compare the prices of ten large security products", b:1, why:"This may be useful one day. The cheap, clear jobs come first."}
+      {t:"Close the accounts of three people who left last year", b:0, why:"The manager can do this quickly, and an old open account is an easy way in."},
+      {t:"Start the rule “call before you change bank details”", b:0, why:"One sentence to the staff is enough, and it protects real money from today."},
+      {t:"Turn on two-step sign-in for the finance program", b:0, why:"This takes minutes, and it protects the place where the money moves."},
+      {t:"Choose a new color for the staff cards", b:1, why:"The color of the staff cards doesn’t change any risk."},
+      {t:"Buy a camera for the room with the old chairs", b:1, why:"Probably nobody will steal the old chairs, and the harm would be small if they did."},
+      {t:"Compare the prices of ten large security products", b:1, why:"The manager may need this one day. The cheap, clear jobs come first."}
      ]
     },
     {
@@ -634,11 +634,11 @@ ICA.addUnit({
      answer:4900,
      tol:50,
      unit:"machines a day",
-     why:"4,000 + 45,000 = 49,000 machines. 49,000 ÷ 10 = **4,900 a day**. It was possible because the whole company worked on one goal: getting back to work.",
+     why:"4,000 + 45,000 = 49,000 machines, and 49,000 ÷ 10 = **4,900 a day**. This was possible because the whole company worked on one goal: getting back to work.",
      wrongs:[
-      {v:4500, tol:1, why:"That counts only the PCs. Add the 4,000 servers."},
-      {v:49000, tol:1, why:"That is the total. Divide it by the ten days."},
-      {v:400, tol:1, why:"That counts only the servers."}
+      {v:4500, tol:1, why:"You counted only the PCs. Add the 4,000 servers."},
+      {v:49000, tol:1, why:"49,000 is the total. Divide it by the ten days."},
+      {v:400, tol:1, why:"You counted only the servers. Add the 45,000 PCs."}
      ],
      hint2:"Add the two numbers first. Then divide by ten."
     },
@@ -649,12 +649,12 @@ ICA.addUnit({
      q:"Which goal is broken in each case?",
      buckets:["Confidentiality", "Integrity", "Availability"],
      items:[
-      {t:"A coach reads messages that were meant for the school nurse", b:0, why:"The wrong person saw them."},
-      {t:"A price on a hotel’s website is changed from 90 to 9", b:1, why:"The information is wrong, and guests will use it."},
-      {t:"A library’s catalog doesn’t open on exam day", b:2, why:"The information is safe and correct, but nobody can use it."},
+      {t:"A coach reads messages that were meant for the school nurse", b:0, why:"The coach saw messages that only the nurse should read, so they didn’t stay secret."},
+      {t:"A price on a hotel’s website is changed from 90 to 9", b:1, why:"The price is wrong now, and guests will use it."},
+      {t:"A library’s catalog doesn’t open on exam day", b:2, why:"The catalog is safe and correct, but nobody can use it."},
       {t:"A photo of a staff list with home addresses is shared in a public group", b:0, why:"People who shouldn’t see the addresses can see them."},
       {t:"Someone deletes one line from a list of allergies", b:1, why:"The list still opens, but it is no longer correct."},
-      {t:"A flood in the basement stops the phone system", b:2, why:"No attacker is needed. The phones can’t be used."}
+      {t:"A flood in the basement stops the phone system", b:2, why:"Nobody attacked the building, but the phones can’t be used."}
      ]
     },
     {
@@ -663,10 +663,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why are integrity problems often found late?",
      options:[
-      {t:"They happen only in very old systems that nobody uses", why:"Any system can hold wrong data, new ones too."},
+      {t:"They happen only in very old systems that nobody uses", why:"Any system can hold wrong data, and new ones can too."},
       {t:"Attackers prefer to steal data, so nobody needs to look for changes", why:"The false bank account in Lesson 1 was a change, and it cost $120 million."},
-      {t:"Everything still opens and looks normal", ok:true, why:"Wrong data gives no signal. Someone has to compare it with another source."},
-      {t:"The law says that companies must keep them secret at first", why:"There is no such general rule. People simply don’t see the problem."}
+      {t:"Everything still opens and looks normal", ok:true, why:"Wrong data doesn’t send a warning. Someone has to compare it with another source."},
+      {t:"The law says that companies must keep them secret at first", why:"No general law says this. The problem stays secret because people just don’t see it."}
      ]
     },
     {
@@ -675,10 +675,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each system with the protection it needs most.",
      pairs:[
-      ["A radio station’s live program", "A second way to broadcast", "Silence is the worst result, so availability comes first."],
+      ["A radio station’s live program", "A second way to broadcast", "If the radio station goes silent, nobody can listen. That’s the worst result, so availability comes first."],
       ["Exam results before they are published", "Few people who can read them", "Until the publishing date, confidentiality matters most."],
       ["The dose table in a hospital kitchen for special diets", "A second person who checks each change", "A wrong number can hurt someone, so integrity comes first."],
-      ["Photos from a public festival", "Ordinary care, and one copy elsewhere", "Everyone may see them, and nobody needs them in the next minute."]
+      ["Photos from a public festival", "Ordinary care, and one copy elsewhere", "Everyone may see the photos, and nobody needs them in the next minute."]
      ]
     },
     {
@@ -687,10 +687,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A nursing home locks its medicine list so well that the night staff can’t open it. What is the best way to describe this?",
      options:[
-      {t:"Good security, because the list is now as private as possible", why:"It is private, but the people who need it at night can’t do their work safely."},
+      {t:"Good security, because the list is now as private as possible", why:"The list is private now, but the people who need it at night can’t do their work safely."},
       {t:"One goal is protected, and another is broken", ok:true, why:"Confidentiality went up and availability went down. The night leader should be able to open it, with a record."},
-      {t:"An integrity problem, because the medicines on the list are now wrong", why:"Nothing on the list has changed. The staff can’t reach it."},
-      {t:"A problem of training: the night staff should learn the list by heart", why:"Memory isn’t safe for medicines, and the list changes."}
+      {t:"An integrity problem, because the medicines on the list are now wrong", why:"The medicines on the list haven’t changed. The staff just can’t open it."},
+      {t:"A problem of training: the night staff should learn the list by heart", why:"If people work from memory, they can make mistakes with medicines, and the list changes."}
      ]
     },
     {
@@ -700,10 +700,10 @@ ICA.addUnit({
      q:"The front desk sees that three phone numbers in the members’ list belong to other people. Put the actions in a sensible order.",
      items:[
       {t:"Stop using the list for calls today", why:"A wrong list can cause new mistakes every minute."},
-      {t:"Tell the person who looks after the list, and say what you saw", why:"They can stop others from using it, and they know where the copies are."},
+      {t:"Tell the person who looks after the list, and say what you saw", why:"This person can stop others from using the list, and knows where the copies are."},
       {t:"Find out when the list was last correct", why:"The change history or an older copy shows this."},
-      {t:"Bring back the good version, and add the real changes since then", why:"You need the date from the step before."},
-      {t:"Find out how the change happened, and close that way", why:"Without this step, it can happen again next week."}
+      {t:"Bring back the good version, and add the real changes since then", why:"The step before gives you the date you need to find the good version."},
+      {t:"Find out how the change happened, and close that way", why:"If you skip this step, the same thing can happen again next week."}
      ]
     },
     {
@@ -939,9 +939,9 @@ ICA.addUnit({
      q:"Why did the warning about the weak web program not help Equifax?",
      options:[
       {t:"The mailing list was out of date, so the right people didn’t get it", ok:true, why:"GAO found that the people who should install the fix never received the message."},
-      {t:"The warning came from outside, and the company had a rule against such warnings", why:"There was no such rule. The company passed the warning on to its own staff."},
-      {t:"The warning was published only after the data had been taken", why:"It was published in March. The attackers began to take data in May."},
-      {t:"The staff read the warning and decided that the fix was too expensive", why:"GAO doesn’t say this. The message didn’t reach the people who could act."}
+      {t:"The warning came from outside, and the company had a rule against such warnings", why:"The company had no rule like that. It passed the warning on to its own staff."},
+      {t:"The warning was published only after the data had been taken", why:"The warning was published in March. The attackers began to take data in May."},
+      {t:"The staff read the warning and decided that the fix was too expensive", why:"GAO doesn’t say this. The people who could install the fix never got the message."}
      ]
     },
     {
@@ -950,12 +950,12 @@ ICA.addUnit({
      type:"match",
      q:"A museum asks six questions. Match each one with its job.",
      pairs:[
-      ["Who may decide to close the ticket system?", "Govern", "It is about who decides."],
+      ["Who may decide to close the ticket system?", "Govern", "The museum is asking who may decide. Decisions like this belong to Govern."],
       ["Which computers and apps do we have?", "Identify", "You can’t look after things that you don’t know about."],
-      ["Does everyone have their own sign-in?", "Protect", "This makes a problem less likely, and smaller."],
-      ["Who reads the warnings each morning?", "Detect", "A warning that nobody reads detects nothing."],
-      ["Whom do we call in the first ten minutes?", "Respond", "This is about acting right away."],
-      ["Which system do we bring back first?", "Recover", "This is about returning to normal in a good order."]
+      ["Does everyone have their own sign-in?", "Protect", "With their own sign-ins, people don’t share passwords. A problem is less likely then, and smaller."],
+      ["Who reads the warnings each morning?", "Detect", "The warnings only help if somebody reads them. Then the museum notices a problem."],
+      ["Whom do we call in the first ten minutes?", "Respond", "The museum wants to know what to do right away when something happens."],
+      ["Which system do we bring back first?", "Recover", "The museum wants to return to normal, and it needs a good order for that."]
      ]
     },
     {
@@ -964,10 +964,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A shop’s warning system has sent no messages for three months. What should the owner do first?",
      options:[
-      {t:"Celebrate, because three months without a warning proves that nothing happened", why:"Silence can also mean that the tool is broken, as it was at Equifax."},
-      {t:"Buy a second warning system from another company, and compare the two", why:"This costs money before anyone has checked the first one."},
-      {t:"Make a harmless test, to see if a warning arrives", ok:true, why:"For example, sign in from a new device. If no message comes, the tool or the mailbox needs attention."},
-      {t:"Turn it off, because it uses power and doesn’t find anything", why:"Then the shop would have no way to notice a problem."}
+      {t:"Celebrate, because three months without a warning proves that nothing happened", why:"The warning system could also be broken, as it was at Equifax."},
+      {t:"Buy a second warning system from another company, and compare the two", why:"A second system costs money, and nobody has checked the first one yet."},
+      {t:"Make a harmless test, to see if a warning arrives", ok:true, why:"For example, the owner can sign in from a new device. If no message comes, something is wrong with the tool or the mailbox."},
+      {t:"Turn it off, because it uses power and doesn’t find anything", why:"Without the system, the shop would have no way to notice a problem."}
      ]
     },
     {
@@ -976,10 +976,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why does NIST put Govern in the center of the wheel?",
      options:[
-      {t:"It must be finished completely before any of the other jobs can begin", why:"The jobs go on at the same time. The center doesn’t mean “first”."},
-      {t:"It is the most technical job, so experts should do it", why:"It is the least technical. It is about decisions, people and money."},
+      {t:"It must be finished completely before any of the other jobs can begin", why:"All six jobs go on at the same time. The center of the wheel doesn’t mean “first”."},
+      {t:"It is the most technical job, so experts should do it", why:"Govern is the least technical job. It is about decisions, people and money."},
       {t:"It guides how the other five are done", ok:true, why:"Someone has to say what matters, who is responsible and how much risk is acceptable."},
-      {t:"It is the only one that small organizations need", why:"Small organizations need all six, in a small form."}
+      {t:"It is the only one that small organizations need", why:"Small organizations need all six jobs, in a small form."}
      ]
     },
     {
@@ -989,12 +989,12 @@ ICA.addUnit({
      q:"Sort these small actions for a dance school.",
      buckets:["Protect", "Detect", "Recover"],
      items:[
-      {t:"Install updates on the office computer every week", b:0, why:"Updates close known weaknesses."},
-      {t:"Get a message when someone signs in from a new device", b:1, why:"The message helps you notice."},
+      {t:"Install updates on the office computer every week", b:0, why:"Updates close known weaknesses, so they protect the computer."},
+      {t:"Get a message when someone signs in from a new device", b:1, why:"The message helps the school notice a stranger."},
       {t:"Try to open last night’s copy of the student list", b:2, why:"A copy helps only if you can bring it back."},
-      {t:"Look at the list of recent sign-ins every Monday", b:1, why:"A person who looks is a kind of detector."},
-      {t:"Give each teacher their own account", b:0, why:"One stolen password then opens less."},
-      {t:"Decide which class list to bring back first after a problem", b:2, why:"This is a plan for getting back to normal."}
+      {t:"Look at the list of recent sign-ins every Monday", b:1, why:"If you look at the list every week, you can notice a sign-in that shouldn’t be there."},
+      {t:"Give each teacher their own account", b:0, why:"If someone steals one password, it opens less."},
+      {t:"Decide which class list to bring back first after a problem", b:2, why:"The school is planning how to get back to normal."}
      ]
     },
     {
@@ -1004,17 +1004,17 @@ ICA.addUnit({
      q:"A gym describes its security. Tap the parts that show a gap.",
      ask:"shows a gap",
      parts:[
-      {t:"Every trainer has their own sign-in.", flag:false, why:"This is a good Protect habit."},
+      {t:"Every trainer has their own sign-in.", flag:false, why:"It’s a good Protect habit that every trainer has their own sign-in."},
       " ",
-      {t:"Warnings go to the email address of a trainer who left in spring.", flag:true, why:"This is a Detect gap. Nobody reads the warnings."},
+      {t:"Warnings go to the email address of a trainer who left in spring.", flag:true, why:"The trainer has left, so nobody reads the warnings. This is a Detect gap."},
       " ",
-      {t:"We copy the member list every night.", flag:false, why:"This is a good start for Recover."},
+      {t:"We copy the member list every night.", flag:false, why:"A nightly copy is a good start for Recover."},
       " ",
-      {t:"We have never tried to bring it back.", flag:true, why:"This is a Recover gap. An untested copy may not work."},
+      {t:"We have never tried to bring it back.", flag:true, why:"Nobody has tested the copy, so it may not work. This is a Recover gap."},
       " ",
-      {t:"The owner and the manager meet twice a year to talk about risks.", flag:false, why:"This is Govern, and it suits a small gym."},
+      {t:"The owner and the manager meet twice a year to talk about risks.", flag:false, why:"These meetings belong to Govern, and twice a year is fine for a small gym."},
       " ",
-      {t:"If something happens, someone will know what to do.", flag:true, why:"This is a Respond gap. “Someone” has no name and no phone number."}
+      {t:"If something happens, someone will know what to do.", flag:true, why:"The gym doesn’t say who “someone” is or how to call them. This is a Respond gap."}
      ]
     },
     {
@@ -1250,9 +1250,9 @@ ICA.addUnit({
      type:"mcq",
      q:"Three real passwords were stolen. Why couldn’t the attackers sign in?",
      options:[
-      {t:"The three employees changed their passwords in the same second", why:"Nobody is that fast. The security team reset the passwords afterward."},
-      {t:"Sign-in also needed a key that works only on the real site", ok:true, why:"The key checks the address of the website. The copy had a different address."},
-      {t:"The attackers were stopped by the police before they could try", why:"The story doesn’t say this. The protection was in the sign-in itself."},
+      {t:"The three employees changed their passwords in the same second", why:"Nobody can change a password that fast. The security team reset the passwords afterward."},
+      {t:"Sign-in also needed a key that works only on the real site", ok:true, why:"The key checks the address of the website, and the copy had a different address."},
+      {t:"The attackers were stopped by the police before they could try", why:"The story doesn’t mention the police. The sign-in itself stopped the attackers."},
       {t:"The passwords were long enough to be useless to other people", why:"A stolen password works for anyone who has it, however long it is."}
      ]
     },
@@ -1263,10 +1263,10 @@ ICA.addUnit({
      q:"A false message reaches a town library. Put the five layers in the order in which they can stop it.",
      items:[
       {t:"The email service moves most copies to the junk folder", why:"The filter works before any person sees the message."},
-      {t:"A librarian notices something strange, or doesn’t", why:"A person is the second chance, and not a perfect one."},
-      {t:"A passkey refuses to work on the false page", why:"The sign-in is the third layer. It works even if the person was tricked."},
-      {t:"Another librarian presses “Report”", why:"Now the IT team knows, and can protect the others."},
-      {t:"IT blocks the page and thanks both people", why:"The response comes last, and it prepares the next report."}
+      {t:"A librarian notices something strange, or doesn’t", why:"A person gives the library a second chance to stop the message, but people miss things too."},
+      {t:"A passkey refuses to work on the false page", why:"The passkey is the third layer. It works even if the librarian believed the false page."},
+      {t:"Another librarian presses “Report”", why:"Now the IT team knows about the message and can protect the others."},
+      {t:"IT blocks the page and thanks both people", why:"The team responds last. And because IT says thank you, people will report the next message too."}
      ]
     },
     {
@@ -1275,10 +1275,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which sentence describes the Zurich study fairly?",
      options:[
-      {t:"It proves that all security training in the world is useless", why:"It tested one kind of training in one company. That can’t prove a thing about all training."},
-      {t:"It shows that employees shouldn’t be asked about false messages", why:"The opposite: their reports found new attacks quickly."},
+      {t:"It proves that all security training in the world is useless", why:"The study tested one kind of training in one company. That can’t prove anything about all training."},
+      {t:"It shows that employees shouldn’t be asked about false messages", why:"The employees’ reports found new attacks quickly, so it’s useful to ask them."},
       {t:"It shows that people who click once will always click again", why:"The study doesn’t say “always”, and nobody can."},
-      {t:"In one company, reports worked well and training after a click didn’t", ok:true, why:"This names the place and says what was found, without making it bigger."}
+      {t:"In one company, reports worked well and training after a click didn’t", ok:true, why:"This sentence names the place and says what was found. It doesn’t make the result bigger than it was."}
      ]
     },
     {
@@ -1289,11 +1289,11 @@ ICA.addUnit({
      buckets:["Helps right away", "Can be left out"],
      items:[
       {t:"“It was at about 2:15.”", b:0, why:"The time helps them find the message and any sign-ins after it."},
-      {t:"“I typed my password.”", b:0, why:"This decides what they do first."},
-      {t:"“I’m usually very careful, you can ask anyone.”", b:1, why:"No one doubts it. The report isn’t a test of character."},
-      {t:"“The email is still in my inbox.”", b:0, why:"They can study it and look for other copies."},
-      {t:"“I think a coworker clicked something last year too.”", b:1, why:"This is blame, and it doesn’t help with today’s message."},
-      {t:"“I’m on the laptop from the meeting room.”", b:0, why:"They know which device to check."}
+      {t:"“I typed my password.”", b:0, why:"The team must know this first, because it decides what they do next."},
+      {t:"“I’m usually very careful, you can ask anyone.”", b:1, why:"The IT team doesn’t doubt it. They only need to know what happened today."},
+      {t:"“The email is still in my inbox.”", b:0, why:"The team can study the email and look for other copies."},
+      {t:"“I think a coworker clicked something last year too.”", b:1, why:"This only blames a coworker. It doesn’t help with today’s message."},
+      {t:"“I’m on the laptop from the meeting room.”", b:0, why:"With this detail, the team knows which device to check."}
      ]
     },
     {
@@ -1304,11 +1304,11 @@ ICA.addUnit({
      answer:180,
      tol:0,
      unit:"minutes",
-     why:"The first day took 19 minutes. The other day took 3 hours and 19 minutes, or 199 minutes. 199 − 19 = **180 minutes**. One person’s tap gave everyone three hours of safety.",
+     why:"The first day took 19 minutes. The other day took 3 hours and 19 minutes, or 199 minutes. 199 − 19 = **180 minutes**. One person’s report gave everyone three more hours of safety.",
      wrongs:[
-      {v:199, tol:0, why:"That is the whole time on the second day. Take away the 19 minutes of the first day."},
-      {v:195, tol:0, why:"That compares with the time of the first report, 10:04. The message was removed at 10:19."},
-      {v:3, tol:0, why:"That is the number of hours. The question asks for minutes."}
+      {v:199, tol:0, why:"199 is the whole time on the second day. Take away the 19 minutes of the first day."},
+      {v:195, tol:0, why:"You compared with the time of the first report, 10:04. The message was removed at 10:19."},
+      {v:3, tol:0, why:"3 is the number of hours. The question asks for minutes."}
      ],
      hint2:"Find how long the message stayed in the inboxes on each day. Then subtract."
     },
@@ -1318,10 +1318,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A new employee reports four harmless messages in one week. What is the best answer?",
      options:[
-      {t:"“Please report only messages that you’re completely sure about.”", why:"Then they will wait, or stop. Judging is the IT team’s job."},
-      {t:"“Thank you. Here is one sign that helps with the next one.”", ok:true, why:"It keeps the reports coming and teaches one small thing."},
-      {t:"“You’ll have to take the training again before you may use email.”", why:"This feels like a punishment for doing the right thing."},
-      {t:"No answer, because the messages were harmless and the team is busy", why:"Silence makes people think that nobody reads the reports."}
+      {t:"“Please report only messages that you’re completely sure about.”", why:"If people have to be sure, they’ll wait or stop reporting. The IT team decides whether a message is dangerous."},
+      {t:"“Thank you. Here is one sign that helps with the next one.”", ok:true, why:"This answer teaches one small thing, and the employee will keep reporting."},
+      {t:"“You’ll have to take the training again before you may use email.”", why:"The employee did the right thing, and this feels like a punishment."},
+      {t:"No answer, because the messages were harmless and the team is busy", why:"If nobody answers, people think that nobody reads the reports."}
      ]
     },
     {
@@ -1553,10 +1553,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which situation follows least privilege?",
      options:[
-      {t:"Everyone in a small bakery knows the owner’s password, because they trust each other", why:"Trust is good, but one shared password opens everything, and no one can see who used it."},
-      {t:"A new cook gets the same rights as the cook who left, to save time", why:"The old rights may have grown for years. Start from what the new job needs."},
-      {t:"A babysitter gets a house key for one evening, but no alarm master code", ok:true, why:"It is enough for the job, and it ends."},
-      {t:"A manager gets all rights, because managers have more responsibility", why:"Responsibility isn’t the same as access. The job decides what is needed."}
+      {t:"Everyone in a small bakery knows the owner’s password, because they trust each other", why:"It’s good that they trust each other. But one shared password opens everything, and no one can see who used it."},
+      {t:"A new cook gets the same rights as the cook who left, to save time", why:"The old cook’s rights may have grown for years. Start from what the new job needs."},
+      {t:"A babysitter gets a house key for one evening, but no alarm master code", ok:true, why:"The key is enough for the job, and the babysitter has it for only one evening."},
+      {t:"A manager gets all rights, because managers have more responsibility", why:"A manager with more responsibility doesn’t need access to everything. The job decides what is needed."}
      ]
     },
     {
@@ -1568,7 +1568,7 @@ ICA.addUnit({
      tol:0,
      unit:"databases",
      why:"3 + 48 = **51**. If the other 48 had asked again “Who are you?”, the theft could have stopped at 3.",
-     wrongs:[{v:48, tol:0, why:"The 48 were extra. Add the 3 that belonged to the page."}, {v:45, tol:0, why:"You subtracted. The 48 came on top of the 3."}],
+     wrongs:[{v:48, tol:0, why:"The 48 databases were extra. Add the 3 that the page needed."}, {v:45, tol:0, why:"You subtracted 3 from 48. Add them, because the 48 came on top of the 3."}],
      hint2:"“More” means that you add."
     },
     {
@@ -1577,10 +1577,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each habit with the damage it limits.",
      pairs:[
-      ["A separate admin account", "A bad link in the daily email doesn’t open the systems", "The thief gets the normal account only."],
-      ["An end date for extra rights", "A helper from last year can’t still get in", "The right stops by itself, even if everyone forgets."],
-      ["Groups in the network", "A problem with a guest’s phone doesn’t reach the tills", "There is a guard between the groups."],
-      ["A yearly look at all rights", "Six years of small favors don’t add up to one big key", "Rights that no longer fit are removed."]
+      ["A separate admin account", "A bad link in the daily email doesn’t open the systems", "After a bad link in an email, the thief gets only the normal account."],
+      ["An end date for extra rights", "A helper from last year can’t still get in", "The extra right stops by itself, even if everyone forgets about it."],
+      ["Groups in the network", "A problem with a guest’s phone doesn’t reach the tills", "There is a guard between the groups, so the problem stays in the guests’ group."],
+      ["A yearly look at all rights", "Six years of small favors don’t add up to one big key", "Once a year, somebody removes the rights that no longer fit."]
      ]
     },
     {
@@ -1589,10 +1589,10 @@ ICA.addUnit({
      type:"mcq",
      q:"An office worker is in the building, on the office network. What does zero trust say about her request to open the salary files?",
      options:[
-      {t:"Check it like any other request: who, with what, for what", ok:true, why:"Being in the building is no proof. The job and the device decide."},
-      {t:"Allow it, because she has passed the guard at the entrance", why:"That is the castle idea. A thief on the network would be trusted too."},
-      {t:"Refuse it, because zero trust means that nobody can open anything", why:"People can open what their job needs, after a check."},
-      {t:"Allow it if her manager sits near her and can watch the screen", why:"A person nearby doesn’t check the account, the device or the need."}
+      {t:"Check it like any other request: who, with what, for what", ok:true, why:"It proves nothing that she’s in the building. Her job and her device decide."},
+      {t:"Allow it, because she has passed the guard at the entrance", why:"This is the castle idea: whoever is inside is trusted. Then a thief on the network would be trusted too."},
+      {t:"Refuse it, because zero trust means that nobody can open anything", why:"With zero trust, people can open what their job needs after a check."},
+      {t:"Allow it if her manager sits near her and can watch the screen", why:"The manager can’t check the account, the device or the need just by sitting nearby."}
      ]
     },
     {
@@ -1602,12 +1602,12 @@ ICA.addUnit({
      q:"Is each account too wide, about right, or too tight?",
      buckets:["Too wide", "About right", "Too tight"],
      items:[
-      {t:"An intern can delete the whole customer list", b:0, why:"One tired moment could destroy it, and no intern needs that."},
-      {t:"A receptionist can see today’s appointments and add new ones", b:1, why:"It is what the desk needs."},
-      {t:"A night nurse must wake a doctor to see a patient’s allergies", b:2, why:"The nurse needs this for safe work, and waiting is dangerous."},
-      {t:"A gardener’s card opens every office", b:0, why:"The job needs the gate and the shed."},
-      {t:"An accountant can read last year’s invoices until the end of the audit", b:1, why:"It fits the job, and it ends."},
-      {t:"A teacher needs three signatures to print a page", b:2, why:"People will find a way around this rule by Tuesday."}
+      {t:"An intern can delete the whole customer list", b:0, why:"If the intern is tired for one moment, the whole list could be gone. No intern needs this right."},
+      {t:"A receptionist can see today’s appointments and add new ones", b:1, why:"The front desk needs this right and no more."},
+      {t:"A night nurse must wake a doctor to see a patient’s allergies", b:2, why:"The nurse needs to see the allergies to work safely, and it’s dangerous to wait."},
+      {t:"A gardener’s card opens every office", b:0, why:"A gardener needs to open only the gate and the shed."},
+      {t:"An accountant can read last year’s invoices until the end of the audit", b:1, why:"The accountant needs the invoices for the audit, and the right ends after it."},
+      {t:"A teacher needs three signatures to print a page", b:2, why:"Three signatures for one page are too many. People will find a way around this rule by Tuesday."}
      ]
     },
     {
@@ -1616,10 +1616,10 @@ ICA.addUnit({
      type:"mcq",
      q:"An IT manager hears that four people share one account for the order form. What should the manager do first?",
      options:[
-      {t:"Punish the person who gave the password to the others", why:"Then the sharing goes on in secret, and the form is still closed to the people who need it."},
-      {t:"Give all four people admin rights, so that this never happens again", why:"This solves a small problem with a very big key."},
+      {t:"Punish the person who gave the password to the others", why:"After a punishment, people would share the password in secret. The others still couldn’t use the form with their own accounts."},
+      {t:"Give all four people admin rights, so that this never happens again", why:"The four people need one small right, and admin rights open far more than that."},
       {t:"Leave it, because the orders are arriving on time", why:"No one can see who ordered what, and the shared password will spread."},
-      {t:"Ask what they need, and give each one that right", ok:true, why:"The sharing shows that the rule didn’t fit. Own accounts with one small right fix both problems."}
+      {t:"Ask what they need, and give each one that right", ok:true, why:"The four people shared an account because the rule didn’t fit. If each of them gets their own account with one small right, both problems are fixed."}
      ]
     },
     {
@@ -1844,9 +1844,9 @@ ICA.addUnit({
      answer:57,
      tol:0,
      unit:"days",
-     why:"From March 18 to March 31 is 13 days. April has 30. Then 14 days in May. 13 + 30 + 14 = **57 days**, about eight weeks of dwell time.",
+     why:"March 18 to March 31 is 13 days, April has 30, and then there are 14 days in May. 13 + 30 + 14 = **57 days**, about eight weeks of dwell time.",
      wrongs:[
-      {v:56, tol:0, why:"Very close. March has 31 days, so there are 13 days left after the 18th."},
+      {v:56, tol:0, why:"You’re very close. March has 31 days, so there are 13 days left after the 18th."},
       {v:26, tol:0, why:"You may have forgotten April or part of March. Count each month on its own."},
       {v:44, tol:0, why:"You counted April and May. Add the 13 days that were left in March."}
      ],
@@ -1858,12 +1858,12 @@ ICA.addUnit({
      type:"order",
      q:"Put the events in Ireland in order.",
      items:[
-      {t:"A harmful spreadsheet is opened on one computer", why:"March 18."},
-      {t:"The first HSE servers are reached", why:"May 7, about seven weeks later."},
-      {t:"A hospital warns the HSE’s IT office", why:"May 12."},
-      {t:"Files are locked, and all IT systems are switched off", why:"May 14, in the early morning."},
+      {t:"A harmful spreadsheet is opened on one computer", why:"This happened on March 18."},
+      {t:"The first HSE servers are reached", why:"The attackers reached them on May 7, about seven weeks later."},
+      {t:"A hospital warns the HSE’s IT office", why:"The warning came on May 12."},
+      {t:"Files are locked, and all IT systems are switched off", why:"This happened on May 14, in the early morning."},
       {t:"A key to unlock the files is tested", why:"The attackers put it online on May 20, and it was checked by the next day."},
-      {t:"The last servers are unlocked", why:"September 21."}
+      {t:"The last servers are unlocked", why:"This happened on September 21."}
      ]
     },
     {
@@ -1872,9 +1872,9 @@ ICA.addUnit({
      type:"mcq",
      q:"What do the events of May 13 show?",
      options:[
-      {t:"The attack couldn’t have been stopped by anyone at that time", why:"Two organizations blocked it on that very day."},
-      {t:"Antivirus companies are responsible for all attacks they notice", why:"The company sent a warning. Acting on it is the customer’s job."},
-      {t:"Hospitals with more computers are always better protected", why:"The report doesn’t compare sizes in this way."},
+      {t:"The attack couldn’t have been stopped by anyone at that time", why:"Two organizations blocked the attack on that very day."},
+      {t:"Antivirus companies are responsible for all attacks they notice", why:"The company did send a warning. The customer has to act on it."},
+      {t:"Hospitals with more computers are always better protected", why:"The report doesn’t compare large and small hospitals in this way."},
       {t:"The same attack could be stopped where someone noticed and acted", ok:true, why:"One hospital and the Department of Health blocked it on their networks."}
      ]
     },
@@ -1884,9 +1884,9 @@ ICA.addUnit({
      type:"mcq",
      q:"Why did the HSE switch off all its systems, although many still worked?",
      options:[
-      {t:"To save electricity until the experts arrived in the morning", why:"The reason was safety. The decision cost hospitals a great deal."},
-      {t:"To stop the attack from reaching more machines", ok:true, why:"This is containment: you accept damage now to prevent greater damage."},
-      {t:"To punish the hospitals that hadn’t installed updates", why:"This wasn’t a punishment. The health service was protecting its systems and patients’ data."},
+      {t:"To save electricity until the experts arrived in the morning", why:"They did it for safety and not to save electricity. The decision cost hospitals a great deal."},
+      {t:"To stop the attack from reaching more machines", ok:true, why:"This is called containment. You accept some damage now to prevent greater damage."},
+      {t:"To punish the hospitals that hadn’t installed updates", why:"Nobody was being punished. The health service was protecting its systems and patients’ data."},
       {t:"To show the attackers that it was ready to pay the money", why:"The government and the HSE said that they would not pay."}
      ]
     },
@@ -1896,10 +1896,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each protection with the stage it works on best.",
      pairs:[
-      ["A sign-in that refuses false websites", "Getting in", "A stolen password alone doesn’t open the door."],
-      ["Walls between groups of machines", "Moving to other machines", "One infected computer can’t reach all the others."],
-      ["A warning when a lot of data leaves at night", "Copying data", "It gives someone the chance to stop it."],
-      ["A copy that the network can’t change", "Locking the files", "There is something to go back to."]
+      ["A sign-in that refuses false websites", "Getting in", "With a sign-in like this, attackers can’t get in with only a stolen password."],
+      ["Walls between groups of machines", "Moving to other machines", "Because of the walls, one infected computer can’t reach all the others."],
+      ["A warning when a lot of data leaves at night", "Copying data", "The warning gives someone the chance to stop the copying."],
+      ["A copy that the network can’t change", "Locking the files", "If the files are locked, the company can go back to this copy."]
      ]
     },
     {
@@ -1909,15 +1909,15 @@ ICA.addUnit({
      q:"A company’s director makes a statement about ransomware. Tap the parts that are wrong.",
      ask:"is wrong",
      parts:[
-      {t:"“We have copies of our files.", flag:false, why:"This is a good start."},
+      {t:"“We have copies of our files.", flag:false, why:"It’s good that the company has copies of its files."},
       " ",
       {t:"So no one can ever publish our customers’ data.", flag:true, why:"Copies bring files back. They don’t stop someone from publishing stolen data."},
       " ",
-      {t:"We’d talk to the police before any decision.", flag:false, why:"This is what authorities ask for."},
+      {t:"We’d talk to the police before any decision.", flag:false, why:"The authorities ask companies to do this."},
       " ",
       {t:"If we paid, we would get everything back the same day.", flag:true, why:"A key may not work, and repair takes much longer. Ireland needed four months with a key."},
       " ",
-      {t:"And we’d see an attack at once, because the files would be locked.”", flag:true, why:"Locking is the last step. Intruders may be inside for weeks before that."}
+      {t:"And we’d see an attack at once, because the files would be locked.”", flag:true, why:"Attackers lock the files at the end. They may have been inside for weeks before that."}
      ]
     },
     {
@@ -2122,8 +2122,8 @@ ICA.addUnit({
      q:"One department needed 33,000 hours for one weakness. What took most of the work, according to this lesson?",
      options:[
       {t:"Writing a new logging program to replace the old one", why:"The volunteers had already published a fix."},
-      {t:"Finding every place where the small part was hidden", ok:true, why:"It was often several levels down, inside products that didn’t mention it."},
-      {t:"Waiting for the volunteers to answer the phone every day", why:"The fix was public. The work was inside the department’s own networks."},
+      {t:"Finding every place where the small part was hidden", ok:true, why:"The part was often several levels down, inside products that didn’t mention it."},
+      {t:"Waiting for the volunteers to answer the phone every day", why:"The fix was public, so nobody had to call. The department did the work inside its own networks."},
       {t:"Teaching all the staff to read the programming language Java", why:"Most staff never needed to see the code."}
      ]
     },
@@ -2133,11 +2133,11 @@ ICA.addUnit({
      type:"order",
      q:"Put the Log4j events in order.",
      items:[
-      {t:"An engineer reports the weakness to the volunteers in private", why:"November 24, 2021."},
-      {t:"The volunteers prepare a fix", why:"They worked on it in late November and early December."},
-      {t:"People begin to talk about the weakness in public", why:"December 9."},
-      {t:"Organizations everywhere search their systems", why:"This began when the news spread on December 10."},
-      {t:"A US government board publishes a report on the event", why:"July 2022."}
+      {t:"An engineer reports the weakness to the volunteers in private", why:"The engineer reported it on November 24, 2021."},
+      {t:"The volunteers prepare a fix", why:"The volunteers worked on the fix in late November and early December."},
+      {t:"People begin to talk about the weakness in public", why:"This happened on December 9."},
+      {t:"Organizations everywhere search their systems", why:"The search began when the news spread on December 10."},
+      {t:"A US government board publishes a report on the event", why:"The report came out in July 2022."}
      ]
     },
     {
@@ -2146,10 +2146,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A new weakness is in the **page printer, versions 2.5 to 3.0**. Which product from the sports center needs action?",
      options:[
-      {t:"The door system, because it contains chart maker 4.1", why:"The chart maker is a different part."},
-      {t:"The café till, because its parts are the oldest on the list", why:"It has no page printer. Old parts deserve a question, but this news isn’t about them."},
-      {t:"The class bookings", ok:true, why:"It contains page printer 3.0, and the weak versions go up to 3.0."},
-      {t:"None of them, because the page printer isn’t the main product", why:"A part inside a product can be used by an attacker as well."}
+      {t:"The door system, because it contains chart maker 4.1", why:"The door system contains the chart maker, and that’s a different part."},
+      {t:"The café till, because its parts are the oldest on the list", why:"The till has no page printer. You should ask about its old parts, but this news isn’t about them."},
+      {t:"The class bookings", ok:true, why:"The class bookings contain page printer 3.0, and the weak versions go up to 3.0."},
+      {t:"None of them, because the page printer isn’t the main product", why:"Attackers can also use a weak part that sits inside another product."}
      ]
     },
     {
@@ -2158,8 +2158,8 @@ ICA.addUnit({
      type:"mcq",
      q:"After reading about NotPetya, a shop owner wants to turn off all updates. What is the best advice?",
      options:[
-      {t:"Good idea, because an update has carried an attack before", why:"This happened, and it is rare. Programs without fixes are attacked all the time."},
-      {t:"Turn them off, but only for the programs that you use every day", why:"Those are the programs an attacker is most likely to try."},
+      {t:"Good idea, because an update has carried an attack before", why:"An update did carry an attack once, but this is rare. Programs without fixes are attacked all the time."},
+      {t:"Turn them off, but only for the programs that you use every day", why:"Attackers are most likely to try the programs that you use every day."},
       {t:"Install updates only after a year, when everyone else has tested them", why:"Attackers often use a known weakness within days. A year is far too long."},
       {t:"Leave them on, and keep a copy of your data that they can’t reach", ok:true, why:"Updates close known weaknesses, and the copy helps if something goes wrong."}
      ]
@@ -2171,12 +2171,12 @@ ICA.addUnit({
      q:"Is each supplier’s answer useful or empty?",
      buckets:["Useful", "Empty"],
      items:[
-      {t:"“We’ll call you within a day, and this is the person you’ll talk to.”", b:0, why:"It has a time and a name."},
-      {t:"“Security is our highest priority.”", b:1, why:"It sounds good, and it says nothing you could check."},
-      {t:"“We had a problem last spring. Here is what we changed.”", b:0, why:"An honest answer with an action is a very good sign."},
-      {t:"“We use the best technology in the world.”", b:1, why:"There is no fact in it."},
-      {t:"“I don’t know. I’ll send you the answer by Wednesday.”", b:0, why:"It is honest and has a date. Check that it arrives."},
-      {t:"“Nobody has ever asked us that.”", b:1, why:"It may be true, but it isn’t an answer."}
+      {t:"“We’ll call you within a day, and this is the person you’ll talk to.”", b:0, why:"This answer gives a time and says who will help."},
+      {t:"“Security is our highest priority.”", b:1, why:"This sounds good, but there’s nothing in it that you could check."},
+      {t:"“We had a problem last spring. Here is what we changed.”", b:0, why:"The supplier admits a problem and says what changed. That’s a very good sign."},
+      {t:"“We use the best technology in the world.”", b:1, why:"This answer doesn’t contain any fact."},
+      {t:"“I don’t know. I’ll send you the answer by Wednesday.”", b:0, why:"The supplier is honest and gives a date. Check that the answer arrives."},
+      {t:"“Nobody has ever asked us that.”", b:1, why:"This may be true, but it doesn’t answer your question."}
      ]
     },
     {
@@ -2188,7 +2188,7 @@ ICA.addUnit({
      tol:0,
      unit:"suppliers",
      why:"The **laboratory** and the **records program** have both points: private data, and work that stops. The other three can wait a little.",
-     wrongs:[{v:4, tol:0, why:"That counts everyone with at least one point. Start with those who have both."}, {v:6, tol:0, why:"That is the sum of all points. Count the suppliers with a score of 2."}],
+     wrongs:[{v:4, tol:0, why:"You counted everyone with at least one point. Start with those who have both."}, {v:6, tol:0, why:"You added all the points. Count the suppliers with a score of 2."}],
      hint2:"Count the names that have the number 2."
     },
     {
@@ -2436,9 +2436,9 @@ ICA.addUnit({
      q:"Why did the ring binder in Belgium help so much?",
      options:[
       {t:"The orders for the week could be read without a computer", ok:true, why:"The factory knew what to make and for whom, although the network was off."},
-      {t:"It contained the password that unlocked the files", why:"There was no such password in it. It held printed orders."},
-      {t:"It was part of an expensive security program from headquarters", why:"A sales manager had printed the orders as a normal habit."},
-      {t:"It proved to the police who had started the attack in Norway", why:"It held orders, not evidence."}
+      {t:"It contained the password that unlocked the files", why:"The ring binder had no password in it. It held printed orders."},
+      {t:"It was part of an expensive security program from headquarters", why:"The binder didn’t come from headquarters. A sales manager had the habit of printing the orders."},
+      {t:"It proved to the police who had started the attack in Norway", why:"The binder held orders and no evidence about the attack."}
      ]
     },
     {
@@ -2447,11 +2447,11 @@ ICA.addUnit({
      type:"match",
      q:"Match each line of a plan with its part.",
      pairs:[
-      ["“A strange note on a screen, or files with odd names”", "When do we use this?", "These are the signs."],
-      ["“Unplug the blue cable behind the desk”", "First 15 minutes", "It is an action that limits the damage."],
-      ["“Closing the shop: the owner. If away: the shop manager”", "Who decides?", "One person and a backup."],
-      ["“Write orders in the yellow notebook”", "How do we keep working?", "This is the paper way."],
-      ["“First message by 11, next one at 5”", "What do we tell people?", "It gives times for information."]
+      ["“A strange note on a screen, or files with odd names”", "When do we use this?", "These are the signs that tell you to use the plan."],
+      ["“Unplug the blue cable behind the desk”", "First 15 minutes", "If you unplug the cable, you limit the damage right away."],
+      ["“Closing the shop: the owner. If away: the shop manager”", "Who decides?", "This line names one person who decides, and a backup."],
+      ["“Write orders in the yellow notebook”", "How do we keep working?", "With a notebook, people can keep working on paper."],
+      ["“First message by 11, next one at 5”", "What do we tell people?", "This line says when people will get information."]
      ]
     },
     {
@@ -2461,12 +2461,12 @@ ICA.addUnit({
      q:"Can a worried person follow this line at 6 a.m., or is it too vague?",
      buckets:["Can follow it", "Too vague"],
      items:[
-      {t:"“Call the owner. No answer in five minutes? Call the office manager.”", b:0, why:"There is a person, a time and a backup."},
-      {t:"“Take appropriate action.”", b:1, why:"Which action? The reader has to invent the plan."},
-      {t:"“Take a photo of the screen, with the time.”", b:0, why:"It is one clear action."},
-      {t:"“Inform all relevant persons.”", b:1, why:"Nobody knows who is meant."},
-      {t:"“Put the sign from the red folder on the front door.”", b:0, why:"The place, the thing and the action are all there."},
-      {t:"“Handle customer data carefully.”", b:1, why:"It is a good wish, but there is nothing to do."}
+      {t:"“Call the owner. No answer in five minutes? Call the office manager.”", b:0, why:"This line gives you a person, a time and a backup."},
+      {t:"“Take appropriate action.”", b:1, why:"The line doesn’t say which action. The worried person has to invent the plan."},
+      {t:"“Take a photo of the screen, with the time.”", b:0, why:"This line asks for one clear action."},
+      {t:"“Inform all relevant persons.”", b:1, why:"Nobody knows who the “relevant persons” are."},
+      {t:"“Put the sign from the red folder on the front door.”", b:0, why:"The line says what to take, where to find it and what to do with it."},
+      {t:"“Handle customer data carefully.”", b:1, why:"This is a good wish, but it doesn’t tell anyone what to do."}
      ]
     },
     {
@@ -2475,10 +2475,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A computer in a travel agency shows a note that asks for money. What should happen to this computer first?",
      options:[
-      {t:"Switch it off at the wall, so that it can’t do anything else", why:"This may destroy traces in its memory. Do it only if you can’t disconnect it."},
+      {t:"Switch it off at the wall, so that it can’t do anything else", why:"If you switch the computer off, you may destroy traces in its memory. Do it only if you can’t disconnect it."},
       {t:"Restart it, to see if the note is still there afterward", why:"A restart can remove traces and may let the attack go on."},
-      {t:"Unplug its network cable or turn off its Wi-Fi, and leave it on", ok:true, why:"The problem can’t travel, and experts can still look at it."},
-      {t:"Leave everything as it is until the owner is back from lunch", why:"Each minute on the network gives the attack more machines."}
+      {t:"Unplug its network cable or turn off its Wi-Fi, and leave it on", ok:true, why:"The problem can’t reach other computers now, and experts can still look at this one."},
+      {t:"Leave everything as it is until the owner is back from lunch", why:"With each minute on the network, the attacker can reach more machines."}
      ]
     },
     {
@@ -2488,15 +2488,15 @@ ICA.addUnit({
      q:"Tap the parts of this first message that should change.",
      ask:"should change",
      parts:[
-      {t:"“Last night, our booking system was attacked.", flag:false, why:"It is short, clear and true."},
+      {t:"“Last night, our booking system was attacked.", flag:false, why:"This sentence is short, clear and true."},
       " ",
-      {t:"All your data is completely safe.", flag:true, why:"Nobody can know this after a few hours. Say that you don’t know yet."},
+      {t:"All your data is completely safe.", flag:true, why:"Nobody can know this after a few hours. The agency should say that it doesn’t know yet."},
       " ",
-      {t:"You can still visit us today, and we’ll check names on paper.", flag:false, why:"It tells people what the problem means for them."},
+      {t:"You can still visit us today, and we’ll check names on paper.", flag:false, why:"This sentence tells people what the problem means for them."},
       " ",
-      {t:"An employee was careless and opened a bad file.", flag:true, why:"This blames a person in public. It doesn’t help the reader."},
+      {t:"An employee was careless and opened a bad file.", flag:true, why:"This sentence blames a person in public, and it doesn’t help the reader."},
       " ",
-      {t:"We’ll write again at 5 p.m.", flag:false, why:"A fixed time stops rumors."},
+      {t:"We’ll write again at 5 p.m.", flag:false, why:"If people know when the next message comes, there are fewer rumors."},
       " ",
       {t:"Please don’t contact us before that.”", flag:true, why:"People may have important information or urgent questions. Give them one number."}
      ]
@@ -2509,11 +2509,11 @@ ICA.addUnit({
      answer:13,
      tol:0,
      unit:"(day of the month)",
-     why:"72 hours are exactly 3 days: Saturday the 11th, Sunday the 12th, Monday the **13th**, at 4 p.m. The weekend counts, so the plan needs a phone number that works on Saturday.",
+     why:"72 hours are 3 days: Saturday the 11th, Sunday the 12th, Monday the **13th**, at 4 p.m. The weekend counts, so the plan needs a phone number that works on Saturday.",
      wrongs:[
       {v:15, tol:0, why:"You may have skipped the weekend. The hours continue on Saturday and Sunday."},
-      {v:12, tol:0, why:"That is only 48 hours. 72 hours are 3 days."},
-      {v:14, tol:0, why:"That is 96 hours. Divide 72 by 24."}
+      {v:12, tol:0, why:"The 12th is only 48 hours later. 72 hours are 3 days."},
+      {v:14, tol:0, why:"The 14th is 96 hours later. Divide 72 by 24."}
      ],
      hint2:"72 ÷ 24 = 3 days. Do weekends stop the clock?"
     },
@@ -2833,10 +2833,10 @@ ICA.addUnit({
      type:"mcq",
      q:"What made it possible for the supervisor at Colonial Pipeline to act so fast?",
      options:[
-      {t:"The supervisor knew exactly how far the attack had reached", why:"Nobody knew. The order was given because it wasn’t clear."},
-      {t:"Everyone in the company already had the right to stop work", ok:true, why:"The permission existed already. Nobody had to look for the president at 5 a.m."},
+      {t:"The supervisor knew exactly how far the attack had reached", why:"Nobody knew how far the attack had reached. The supervisor gave the order because it wasn’t clear."},
+      {t:"Everyone in the company already had the right to stop work", ok:true, why:"The supervisor already had permission, so nobody had to look for the president at 5 a.m."},
       {t:"The attackers had told the company to shut down the pipelines by 6:10 that morning", why:"The company chose to stop, to keep the attack away from the pipes’ control systems."},
-      {t:"Stopping the pipelines cost nothing, so there was little to think about", why:"It had a high price, and fuel ran short on the East Coast."}
+      {t:"Stopping the pipelines cost nothing, so there was little to think about", why:"The stop had a high price, and fuel ran short on the East Coast."}
      ]
     },
     {
@@ -2845,9 +2845,9 @@ ICA.addUnit({
      type:"mcq",
      q:"A new card: it’s 8:50, and the red cables are out. The front desk says, “We need the internet for the visitors’ list. Can you plug in only our computer?” It looks normal. What do you answer?",
      options:[
-      {t:"“Yes, because it looks normal and it’s only one computer.”", why:"A computer can look normal and still carry the problem. One is enough to start again."},
-      {t:"“Yes, but only for ten minutes, and please be careful with it.”", why:"Being careful doesn’t stop a harmful program. Ten minutes is a long time."},
-      {t:"“Not yet. Use the paper folder, or a phone with its own connection.”", ok:true, why:"The phone isn’t on the staff network, so the visitors’ list opens and the cables stay out."},
+      {t:"“Yes, because it looks normal and it’s only one computer.”", why:"A computer can look normal and still carry the problem. The attack can start again from just one."},
+      {t:"“Yes, but only for ten minutes, and please be careful with it.”", why:"The front desk can’t stop a harmful program by being careful, and ten minutes is a long time."},
+      {t:"“Not yet. Use the paper folder, or a phone with its own connection.”", ok:true, why:"The phone isn’t on the staff network. The front desk can open the visitors’ list, and the cables stay out."},
       {t:"“No. And please don’t ask again, I’m really busy here.”", why:"The decision is right, but the person still has no way to work and may solve it alone, like the finance officer on card 2."}
      ]
     },
@@ -2859,11 +2859,11 @@ ICA.addUnit({
      answer:10,
      tol:0,
      unit:"repair days",
-     why:"3 + 2 + 0 + 2 + 0 + 3 = **10**. Three choices made the difference: the restart, the payment and the fast restore. All three felt quick.",
+     why:"3 + 2 + 0 + 2 + 0 + 3 = **10**. The restart, the payment and the fast restore cost the extra days. All three felt quick.",
      wrongs:[
-      {v:7, tol:0, why:"You left out the 3 days at the start."},
+      {v:7, tol:0, why:"You left out the 3 days at the start. Add them."},
       {v:8, tol:0, why:"Check cards 1 and 3 again. Each of the choices there cost 2 days."},
-      {v:14, tol:0, why:"That is the highest possible result. The choices on cards 2 and 4 cost nothing here."}
+      {v:14, tol:0, why:"14 is the highest possible result. The choices on cards 2 and 4 cost nothing here."}
      ],
      hint2:"Start with 3. Then look up the choice in each table and add."
     },
@@ -2873,9 +2873,9 @@ ICA.addUnit({
      type:"order",
      q:"You’re the IT support person again. Put your first hour in a good order.",
      items:[
-      {t:"Hear what the volunteer leader sees, and look at one screen", why:"Half a minute of looking tells you that this isn’t one slow computer."},
-      {t:"Unplug the two red cables", why:"It limits the damage, and you may do it without asking."},
-      {t:"Put a sign on the basement door: “Don’t reconnect!”", why:"Otherwise someone helpful will plug a cable in again."},
+      {t:"Hear what the volunteer leader sees, and look at one screen", why:"You look for half a minute, and you can tell that this isn’t one slow computer."},
+      {t:"Unplug the two red cables", why:"If you unplug the cables, you limit the damage, and you may do it without asking."},
+      {t:"Put a sign on the basement door: “Don’t reconnect!”", why:"Without a sign, someone who wants to help will plug a cable in again."},
       {t:"Call the director and the security company from the paper list", why:"Now others can decide and help, while you stay with the machines."},
       {t:"Take photos of the notes, and complete your log", why:"The experts and the police will ask for them."}
      ]
@@ -2887,12 +2887,12 @@ ICA.addUnit({
      q:"It’s 10 a.m. Sort these sentences for the director’s message.",
      buckets:["We know it: say it", "We don’t know: say that we don’t", "Rumor or blame: leave it out"],
      items:[
-      {t:"The old file server in the main building is locked", b:0, why:"You have seen it."},
-      {t:"The Open Day starts at 11, with paper lists", b:0, why:"It is decided, and people need it."},
-      {t:"Whether the attackers copied the scanned forms", b:1, why:"It matters to people, so say openly that you’re still finding out."},
-      {t:"When the old files will be back", b:1, why:"Any date would be a guess. Say when you’ll write again."},
-      {t:"A volunteer probably clicked on something", b:2, why:"“Probably” isn’t a fact, and it points at people."},
-      {t:"Someone online says that the health room was attacked", b:2, why:"It is a rumor. If people ask, say what you know: the health room is working normally."}
+      {t:"The old file server in the main building is locked", b:0, why:"You have seen the locked server yourself."},
+      {t:"The Open Day starts at 11, with paper lists", b:0, why:"This is already decided, and people need the information."},
+      {t:"Whether the attackers copied the scanned forms", b:1, why:"This matters to people, so say openly that you’re still finding out."},
+      {t:"When the old files will be back", b:1, why:"You could only guess a date. Say when you’ll write again."},
+      {t:"A volunteer probably clicked on something", b:2, why:"“Probably” means that you don’t know it, and the sentence blames a person."},
+      {t:"Someone online says that the health room was attacked", b:2, why:"This is a rumor. If people ask, say what you know: the health room is working normally."}
      ]
     },
     {
@@ -2902,17 +2902,17 @@ ICA.addUnit({
      q:"Your log must help someone who wasn’t there. Tap the lines that don’t help.",
      ask:"doesn’t help the reader",
      parts:[
-      {t:"8:41 Volunteer leader reports: 3 front desk PCs show a note.", flag:false, why:"A time, a person and a fact."},
+      {t:"8:41 Volunteer leader reports: 3 front desk PCs show a note.", flag:false, why:"This line gives a time, a person and a fact."},
       " ",
-      {t:"8:46 Both red cables unplugged (IT support).", flag:false, why:"It shows what was done, when and by whom."},
+      {t:"8:46 Both red cables unplugged (IT support).", flag:false, why:"This line shows what was done, when and by whom."},
       " ",
-      {t:"Later Called some people.", flag:true, why:"When, and whom? Write “8:55 IT manager, no answer. 8:57 Director, answered.”"},
+      {t:"Later Called some people.", flag:true, why:"The line doesn’t say when, or who was called. Write “8:55 IT manager, no answer. 8:57 Director, answered.”"},
       " ",
-      {t:"9:20 Director arrives.", flag:false, why:"Short and exact."},
+      {t:"9:20 Director arrives.", flag:false, why:"This line is short, and it gives the time and what happened."},
       " ",
-      {t:"9:25 It was surely that new printer again.", flag:true, why:"This is a guess. Write what you see. Causes come later."},
+      {t:"9:25 It was surely that new printer again.", flag:true, why:"The line is only a guess. Write what you see, and look for causes later."},
       " ",
-      {t:"9:34 Photo of the note taken, police called.", flag:false, why:"The experts and the police will look for exactly this line."}
+      {t:"9:34 Photo of the note taken, police called.", flag:false, why:"The experts and the police will look for a line like this."}
      ]
     },
     {
@@ -2921,10 +2921,10 @@ ICA.addUnit({
      type:"mcq",
      q:"In the talk afterward, which question is most likely to improve next time?",
      options:[
-      {t:"“Who should have noticed this earlier?”", why:"People will defend themselves, and the hole in the system stays open."},
-      {t:"“Why wasn’t everybody more careful?”", why:"“More careful” isn’t something you can put in a plan."},
-      {t:"“Does everyone agree that we were simply unlucky this time?”", why:"Bad luck can’t be repaired. Something here can."},
-      {t:"“Where did we have to guess?”", ok:true, why:"Each guess shows a missing line in the plan, and nobody has to feel ashamed."}
+      {t:"“Who should have noticed this earlier?”", why:"People will defend themselves, and nobody will fix the problem in the system."},
+      {t:"“Why wasn’t everybody more careful?”", why:"You can’t write “more careful” into a plan. Nobody would know what to do."},
+      {t:"“Does everyone agree that we were simply unlucky this time?”", why:"If you call it bad luck, you don’t look for the things that you can improve."},
+      {t:"“Where did we have to guess?”", ok:true, why:"When people had to guess, a line was missing in the plan. And nobody has to feel ashamed of the answer."}
      ]
     },
     {
@@ -2979,9 +2979,9 @@ ICA.addUnit({
    q:"What is invoice fraud?",
    options:[
     {t:"Sending a bill twice because of a mistake in the finance program", why:"A mistake like this isn’t fraud. Invoice fraud is done on purpose."},
-    {t:"A false request to pay a real bill into the attacker’s account", ok:true, why:"The bill often looks normal. The bank account is the false part."},
-    {t:"Refusing to pay a supplier because the work was bad", why:"This is a business problem between two companies, not a trick."},
-    {t:"Stealing paper invoices from an office to learn what a company buys", why:"This could help a thief prepare, but the fraud is the false request for money."}
+    {t:"A false request to pay a real bill into the attacker’s account", ok:true, why:"The bill often looks normal, but the bank account is false."},
+    {t:"Refusing to pay a supplier because the work was bad", why:"The two companies disagree about the work, but nobody is tricking anyone."},
+    {t:"Stealing paper invoices from an office to learn what a company buys", why:"A thief could prepare with these papers, but invoice fraud is the false request for money."}
    ]
   },
   {
@@ -2990,10 +2990,10 @@ ICA.addUnit({
    level:1,
    q:"Which of these is a callback check?",
    options:[
-    {t:"Answering an email and asking the sender to confirm that it’s real", why:"The answer goes to the same person who sent the message, who may be the attacker."},
+    {t:"Answering an email and asking the sender to confirm that it’s real", why:"Your question goes to the same person who sent the message, and that may be the attacker."},
     {t:"Calling the phone number at the bottom of the message", why:"If the message is false, this number is false too."},
-    {t:"Calling the supplier on a number from your own records", ok:true, why:"You choose the way of contact, so the attacker isn’t in the middle."},
-    {t:"Waiting a day to see if the sender writes again", why:"Waiting may help you think, but it doesn’t show who sent the message."}
+    {t:"Calling the supplier on a number from your own records", ok:true, why:"You choose how to contact the supplier, so the attacker can’t answer you."},
+    {t:"Waiting a day to see if the sender writes again", why:"If you wait, you may think more clearly, but you still don’t know who sent the message."}
    ]
   },
   {
@@ -3003,9 +3003,9 @@ ICA.addUnit({
    q:"A driving school has 4 employees. The owner says, “We’re too small for attackers.” What is the best answer?",
    options:[
     {t:"“True. Attackers choose large companies, because only they have enough money.”", why:"Most attempts go to thousands of places of every size."},
-    {t:"“They don’t need to choose us. They try thousands of places and see where it works.”", ok:true, why:"An easy way in matters more to them than size."},
+    {t:"“They don’t need to choose us. They try thousands of places and see where it works.”", ok:true, why:"Attackers care more about an easy way in than about size."},
     {t:"“True, as long as we don’t have a website with our address on it.”", why:"Email accounts, payments and customer lists can be attacked without a website."},
-    {t:"“No, small schools are attacked more often than banks are.”", why:"This lesson gives no such number. The point is that size alone doesn’t protect you."}
+    {t:"“No, small schools are attacked more often than banks are.”", why:"This lesson gives no such number. A small company isn’t safe just because it’s small."}
    ]
   },
   {
@@ -3014,10 +3014,10 @@ ICA.addUnit({
    level:2,
    q:"A choir gives “The website shows an old photo” a 3 for likely and a 1 for how bad. “A former member can still open the members’ list” gets 3 and 2. What follows?",
    options:[
-    {t:"Fix the photo first, because both problems are equally likely", why:"How likely is only half of the score. The list is worse if something happens."},
-    {t:"Fix the photo first, since visitors see it every day", why:"It looks bad, but nobody is harmed. Its score is 3."},
-    {t:"Give both problems to an expert, because the scores are so close to each other", why:"Closing an old account needs no expert, and the scores are 3 and 6."},
-    {t:"Close the old access first, because 6 is more than 3", ok:true, why:"3 × 2 = 6 and 3 × 1 = 3. It is also quick to do."}
+    {t:"Fix the photo first, because both problems are equally likely", why:"The two problems are equally likely, but that’s only half of the score. The list is worse if something happens."},
+    {t:"Fix the photo first, since visitors see it every day", why:"The old photo looks bad, but it harms nobody. Its score is 3."},
+    {t:"Give both problems to an expert, because the scores are so close to each other", why:"You don’t need an expert to close an old account, and the scores are 3 and 6."},
+    {t:"Close the old access first, because 6 is more than 3", ok:true, why:"The old access has 3 × 2 = 6, and the photo has 3 × 1 = 3. The choir can also close the access quickly."}
    ]
   },
   {
@@ -3026,10 +3026,10 @@ ICA.addUnit({
    level:3,
    q:"A hospital’s small laundry company is attacked. The attackers take nothing from it. What is the most likely reason that they were there?",
    options:[
-    {t:"They wanted a road to the hospital, which trusts the laundry’s email address", ok:true, why:"The laundry may have a sign-in or a trusted email address there. Access was the prize."},
-    {t:"They made a mistake and looked for a bank", why:"It’s possible, but there is a clear and common reason: the laundry’s big customer."},
+    {t:"They wanted a road to the hospital, which trusts the laundry’s email address", ok:true, why:"The laundry may have a sign-in at the hospital, or an email address that the hospital trusts. The attackers wanted that access."},
+    {t:"They made a mistake and looked for a bank", why:"This is possible, but a more common reason is the laundry’s big customer."},
     {t:"They wanted to show that laundries should buy better computers", why:"Attackers rarely give free advice."},
-    {t:"They planned to stop the washing machines during the busiest week", why:"Then something would have stopped. Nothing did."}
+    {t:"They planned to stop the washing machines during the busiest week", why:"If they had wanted this, the machines would have stopped. But nothing stopped."}
    ]
   },
   {
@@ -3038,10 +3038,10 @@ ICA.addUnit({
    level:3,
    q:"Two problems have the same risk score. Fixing A needs a new building. Fixing B needs one phone call. What should the IT manager do?",
    options:[
-    {t:"Start with A, because expensive problems are more serious", why:"The score already says how serious they are, and it is the same."},
-    {t:"Do nothing until there is money for both of them", why:"Then a problem that needs one call stays open for no reason."},
-    {t:"Start with B, and make a plan for A", ok:true, why:"With equal scores, the cheap fix comes first. It lowers the risk today."},
-    {t:"Score both again until one of them gets a higher number", why:"The numbers are for talking and choosing. Changing them until they fit helps nobody."}
+    {t:"Start with A, because expensive problems are more serious", why:"The score already says how serious the problems are, and it is the same for both."},
+    {t:"Do nothing until there is money for both of them", why:"One call would fix problem B. If nobody makes it, B stays open for no reason."},
+    {t:"Start with B, and make a plan for A", ok:true, why:"When the scores are equal, do the cheap fix first. It lowers the risk today."},
+    {t:"Score both again until one of them gets a higher number", why:"The numbers help you talk and choose. If you change them until they fit, they help nobody."}
    ]
   },
   {
@@ -3050,8 +3050,8 @@ ICA.addUnit({
    level:1,
    q:"Which question belongs to integrity?",
    options:[
-    {t:"Who is allowed to see this information?", why:"This is confidentiality."},
-    {t:"How long can we work without this system?", why:"This is availability."},
+    {t:"Who is allowed to see this information?", why:"If you ask who may see something, you’re asking about confidentiality."},
+    {t:"How long can we work without this system?", why:"If you ask how long you can work without a system, you’re asking about availability."},
     {t:"How much did the system cost when we bought it?", why:"The price isn’t one of the three goals."},
     {t:"What happens if this information is wrong?", ok:true, why:"Integrity means that information is correct and unchanged."}
    ]
@@ -3062,10 +3062,10 @@ ICA.addUnit({
    level:1,
    q:"What is an impact rating?",
    options:[
-    {t:"A grade for employees who follow the security rules", why:"It rates systems and information, not people."},
+    {t:"A grade for employees who follow the security rules", why:"An impact rating is about systems and information, and it doesn’t grade people."},
     {t:"How bad it would be if one goal failed for a system", ok:true, why:"You use low, medium or high for each of the three goals."},
-    {t:"The number of attacks on a system in the last year", why:"That is a count of events. The rating asks how bad a failure would be."},
-    {t:"A score that customers give to a company’s website", why:"This is customer feedback, which is something else."}
+    {t:"The number of attacks on a system in the last year", why:"This number counts events. The rating asks how bad a failure would be."},
+    {t:"A score that customers give to a company’s website", why:"The customers’ scores are feedback about the website, and that’s something else."}
    ]
   },
   {
@@ -3074,10 +3074,10 @@ ICA.addUnit({
    level:2,
    q:"The timetable on a bus station’s screen shows last year’s times. The screen works perfectly. Which goal has failed?",
    options:[
-    {t:"Availability, because passengers can’t catch the right bus", why:"The screen can be used. The problem is what it says."},
-    {t:"Confidentiality, because the old times weren’t meant for the public", why:"Nobody saw a secret. Bus times are public."},
-    {t:"Integrity, because the information is wrong although the screen works", ok:true, why:"It looks normal. People trust it and miss the bus."},
-    {t:"None of them, because no attacker was involved", why:"Mistakes break these goals too. No attacker is needed."}
+    {t:"Availability, because passengers can’t catch the right bus", why:"Passengers can use the screen, so it is available. The problem is what it says."},
+    {t:"Confidentiality, because the old times weren’t meant for the public", why:"Bus times are public, so nobody saw a secret."},
+    {t:"Integrity, because the information is wrong although the screen works", ok:true, why:"The screen looks normal, so people trust it and miss the bus."},
+    {t:"None of them, because no attacker was involved", why:"A mistake can break these goals too, without any attacker."}
    ]
   },
   {
@@ -3086,9 +3086,9 @@ ICA.addUnit({
    level:2,
    q:"A summer camp keeps notes about children’s medicines. Which rule fits all three goals best?",
    options:[
-    {t:"Leaders on duty can read them, the nurse changes them, and a paper copy is in a locked box", ok:true, why:"Few readers, one careful writer, and a way to use the notes if the computer stops."},
-    {t:"Everyone at the camp can read and change them, so that help is always fast", why:"Available, but neither private nor protected from wrong changes."},
-    {t:"Only the director can open them, and nobody may make a copy", why:"Private, but what happens when the director is asleep or away?"},
+    {t:"Leaders on duty can read them, the nurse changes them, and a paper copy is in a locked box", ok:true, why:"Few people can read the notes, and one careful person changes them. If the computer stops, there is still the paper copy."},
+    {t:"Everyone at the camp can read and change them, so that help is always fast", why:"The notes are always available this way, but they aren’t private, and anyone can make a wrong change."},
+    {t:"Only the director can open them, and nobody may make a copy", why:"The notes are private this way, but nobody can open them when the director is asleep or away."},
     {t:"They are on the camp’s website, so that parents can correct them", why:"Anyone could read or change private medical notes."}
    ]
   },
@@ -3098,10 +3098,10 @@ ICA.addUnit({
    level:3,
    q:"A thief copies a clinic’s patient list and then locks the original. The clinic brings the list back from a backup within an hour. Which statement is right?",
    options:[
-    {t:"The problem is solved, because the clinic has its list again", why:"It can work again, but the copy is still in someone else’s hands."},
+    {t:"The problem is solved, because the clinic has its list again", why:"The clinic can work again, but someone else still has the copy."},
     {t:"Nothing was lost, so the clinic doesn’t need to tell anyone", why:"Other people’s private data was taken. There may be a duty to tell them and an authority."},
-    {t:"The list can’t be used now, because its integrity is always lost", why:"The backup is a good copy. It should be checked, but it isn’t automatically wrong."},
-    {t:"Availability is back, but confidentiality isn’t", ok:true, why:"The backup repairs the first problem and does nothing about the stolen copy."}
+    {t:"The list can’t be used now, because its integrity is always lost", why:"The backup is a good copy. The clinic should check it, but it isn’t automatically wrong."},
+    {t:"Availability is back, but confidentiality isn’t", ok:true, why:"The backup brings the list back, but the thief still has the stolen copy."}
    ]
   },
   {
@@ -3110,10 +3110,10 @@ ICA.addUnit({
    level:3,
    q:"After an attack, a warehouse asks for four passwords before anyone can print a delivery note. A week later, notes are written by hand and get lost. What went wrong?",
    options:[
-    {t:"The workers are lazy and need a lesson about security rules", why:"They found a way to do their job. The rule didn’t fit the work."},
-    {t:"One goal got so much protection that another one failed", ok:true, why:"The notes can’t be printed when they are needed, so people go around the rule."},
-    {t:"Four passwords are too few, and a fifth one would solve it", why:"More of the same makes the problem bigger."},
-    {t:"Delivery notes have no value, so they need no protection", why:"They matter: goods get lost without them. They need a protection that fits."}
+    {t:"The workers are lazy and need a lesson about security rules", why:"The workers found a way to do their job, because the rule didn’t fit the work."},
+    {t:"One goal got so much protection that another one failed", ok:true, why:"The workers can’t print the notes when they need them, so they go around the rule."},
+    {t:"Four passwords are too few, and a fifth one would solve it", why:"Four passwords are already too many. A fifth one makes the problem bigger."},
+    {t:"Delivery notes have no value, so they need no protection", why:"Without the notes, goods get lost. They do need protection, but it has to fit the work."}
    ]
   },
   {
@@ -3122,10 +3122,10 @@ ICA.addUnit({
    level:1,
    q:"Which list has the six jobs of NIST’s Cybersecurity Framework 2.0?",
    options:[
-    {t:"Plan, buy, install, update, repair, replace", why:"These are steps in the life of a device."},
-    {t:"Govern, identify, protect, detect, respond, recover", ok:true, why:"These are the six. Govern is in the center of the wheel."},
-    {t:"Prevent, punish, report, repeat, repair, review", why:"Punishing is not a security job in the framework."},
-    {t:"Lock, watch, call, copy, clean, close, in this order every time", why:"These are actions, and the framework doesn’t give a fixed order."}
+    {t:"Plan, buy, install, update, repair, replace", why:"These are steps in the life of a device. They aren’t the six jobs."},
+    {t:"Govern, identify, protect, detect, respond, recover", ok:true, why:"NIST names these six jobs, and Govern is in the center of the wheel."},
+    {t:"Prevent, punish, report, repeat, repair, review", why:"The framework doesn’t have a job for punishing people."},
+    {t:"Lock, watch, call, copy, clean, close, in this order every time", why:"These are single actions, and the framework doesn’t give a fixed order."}
    ]
   },
   {
@@ -3134,10 +3134,10 @@ ICA.addUnit({
    level:1,
    q:"What does the job “Identify” mean?",
    options:[
-    {t:"Checking the ID card of each visitor", why:"That could be part of Protect. Identify is about knowing what you have."},
-    {t:"Finding the person who made a mistake, so that it can be written down", why:"The framework isn’t about blame."},
-    {t:"Knowing what you have, and what could go wrong with it", ok:true, why:"A list of devices, apps, data and suppliers is a typical result."},
-    {t:"Finding out the name of the attacker after a break-in", why:"That is work for the police and experts, after something has happened."}
+    {t:"Checking the ID card of each visitor", why:"This could be part of Protect. Identify is about knowing what you have."},
+    {t:"Finding the person who made a mistake, so that it can be written down", why:"The framework doesn’t look for someone to blame."},
+    {t:"Knowing what you have, and what could go wrong with it", ok:true, why:"At the end, you often have a list of devices, apps, data and suppliers."},
+    {t:"Finding out the name of the attacker after a break-in", why:"The police and experts do that work after something has happened."}
    ]
   },
   {
@@ -3146,10 +3146,10 @@ ICA.addUnit({
    level:2,
    q:"A zoo writes down which three people may decide to close the ticket system in an emergency. Which job is this?",
    options:[
-    {t:"Govern", ok:true, why:"It decides who has the right to act, before anything happens."},
-    {t:"Detect", why:"Nothing is being noticed here."},
-    {t:"Recover, because the tickets will come back later", why:"Recover is about getting back to normal. This is a decision about roles."},
-    {t:"Protect, because a closed system can’t be attacked", why:"The zoo isn’t closing the system now. It is deciding who may."}
+    {t:"Govern", ok:true, why:"The zoo decides who has the right to act, before anything happens."},
+    {t:"Detect", why:"The zoo isn’t noticing a problem here. It is making a decision."},
+    {t:"Recover, because the tickets will come back later", why:"Recover is about getting back to normal. The zoo is deciding who has which role."},
+    {t:"Protect, because a closed system can’t be attacked", why:"The zoo isn’t closing the system now. It is deciding who may close it."}
    ]
   },
   {
@@ -3158,10 +3158,10 @@ ICA.addUnit({
    level:2,
    q:"A bookstore brings its order list back after a computer failure. Then it finds that the last copy is five weeks old. Which job needs work?",
    options:[
-    {t:"Detect, because nobody saw the failure coming", why:"The failure was noticed. The problem is what they had for the way back."},
-    {t:"Govern, because the owner didn’t choose the computer", why:"Nothing in the story is about who chose it."},
+    {t:"Detect, because nobody saw the failure coming", why:"The bookstore noticed the failure. The problem is the old copy."},
+    {t:"Govern, because the owner didn’t choose the computer", why:"The story doesn’t say anything about who chose the computer."},
     {t:"Respond, because they should have called someone faster", why:"A faster call wouldn’t make the copy newer."},
-    {t:"Recover, because the way back leads five weeks into the past", ok:true, why:"The way back exists, but it is far too old. Copies must be made and tested regularly."}
+    {t:"Recover, because the way back leads five weeks into the past", ok:true, why:"The bookstore can bring back its list, but it is far too old. It must make and test copies regularly."}
    ]
   },
   {
@@ -3170,10 +3170,10 @@ ICA.addUnit({
    level:3,
    q:"A company has a camera at every door, warnings on every account and a team that watches day and night. It has no list of its cloud apps. What is the most serious result?",
    options:[
-    {t:"The team will have too little work during the night", why:"The amount of work isn’t the risk here."},
-    {t:"The team can’t watch what nobody has told it about", ok:true, why:"Detect depends on Identify. An unknown app can be attacked in silence."},
-    {t:"The cameras will stop recording after some months", why:"Nothing in the story suggests this."},
-    {t:"The company breaks NIST’s law about lists of apps", why:"The framework isn’t a law. The problem is a practical one."}
+    {t:"The team will have too little work during the night", why:"The question is about security, and a quiet night isn’t a risk."},
+    {t:"The team can’t watch what nobody has told it about", ok:true, why:"Detect depends on Identify. If nobody knows about an app, someone can attack it and the team won’t see it."},
+    {t:"The cameras will stop recording after some months", why:"The story doesn’t say that anything is wrong with the cameras."},
+    {t:"The company breaks NIST’s law about lists of apps", why:"The framework isn’t a law, so the company can’t break it. The missing list is a practical problem."}
    ]
   },
   {
@@ -3182,10 +3182,10 @@ ICA.addUnit({
    level:3,
    q:"In the Equifax story, several small jobs weren’t done. Which change would most directly prevent this kind of failure?",
    options:[
-    {t:"Buying a second device that inspects traffic, from a different company", why:"It could go blind in the same way if nobody looks after it."},
-    {t:"Asking all employees to be more careful with warnings", why:"A wish has no owner. The next warning could be missed too."},
-    {t:"Giving each small job an owner, who checks on a fixed date that it was done", ok:true, why:"The mailing list and the certificate both failed because nobody checked them."},
-    {t:"Publishing every weakness on the company’s own website first", why:"This would inform attackers before the fix is installed."}
+    {t:"Buying a second device that inspects traffic, from a different company", why:"The second device could fail in the same way if nobody looks after it."},
+    {t:"Asking all employees to be more careful with warnings", why:"If you ask everyone, nobody feels responsible. People could miss the next warning too."},
+    {t:"Giving each small job an owner, who checks on a fixed date that it was done", ok:true, why:"Nobody checked the mailing list or the certificate, and so both failed."},
+    {t:"Publishing every weakness on the company’s own website first", why:"Attackers would read about the weakness before the fix is installed."}
    ]
   },
   {
@@ -3194,10 +3194,10 @@ ICA.addUnit({
    level:1,
    q:"What makes a security key “phishing-resistant”?",
    options:[
-    {t:"It works only with the real website’s address", ok:true, why:"On a copy with another address, the key does nothing."},
-    {t:"It makes passwords longer every month", why:"It doesn’t change passwords. It is a second proof."},
-    {t:"It deletes suspicious emails before people can open them", why:"That is the job of the filter."},
-    {t:"It rings loudly when someone types a wrong password", why:"It has no alarm. It checks the website."}
+    {t:"It works only with the real website’s address", ok:true, why:"On a copy with another address, the key doesn’t work."},
+    {t:"It makes passwords longer every month", why:"The key doesn’t change your password. It is a second proof."},
+    {t:"It deletes suspicious emails before people can open them", why:"The filter deletes suspicious emails."},
+    {t:"It rings loudly when someone types a wrong password", why:"A security key has no alarm. It checks the website."}
    ]
   },
   {
@@ -3206,10 +3206,10 @@ ICA.addUnit({
    level:1,
    q:"What does blame-free reporting mean?",
    options:[
-    {t:"Reports are written without any facts, so nobody feels bad", why:"Facts are necessary. What is missing is the punishment."},
+    {t:"Reports are written without any facts, so nobody feels bad", why:"The team needs the facts. It only leaves out the punishment."},
     {t:"Nobody checks what happened after a click", why:"The team checks everything: the account, the message and the cause."},
     {t:"Only people who made no mistake may report a problem", why:"The most useful report often comes from the person who clicked."},
-    {t:"People can report a mistake without being punished for it", ok:true, why:"Then they report fast, and the team can limit the damage."}
+    {t:"People can report a mistake without being punished for it", ok:true, why:"If people aren’t afraid, they report fast, and the team can limit the damage."}
    ]
   },
   {
@@ -3218,9 +3218,9 @@ ICA.addUnit({
    level:2,
    q:"You clicked a link in a strange email, but you didn’t type anything. What should you do?",
    options:[
-    {t:"Forward the email to all your coworkers as a warning, with the link in it", why:"This spreads the dangerous link."},
-    {t:"Report it now, with the time and what you clicked", ok:true, why:"A click alone can matter, and the report protects the others."},
-    {t:"Wait a few days, and report it if your computer becomes slow", why:"If something is wrong, waiting gives it time."},
+    {t:"Forward the email to all your coworkers as a warning, with the link in it", why:"If you forward the email, you spread the dangerous link."},
+    {t:"Report it now, with the time and what you clicked", ok:true, why:"A click alone can cause harm, and your report protects the others."},
+    {t:"Wait a few days, and report it if your computer becomes slow", why:"If something is wrong, the attacker gets more time while you wait."},
     {t:"Delete the email, and say nothing because nothing happened", why:"The team can’t protect others from a message that it doesn’t know about."}
    ]
   },
@@ -3230,10 +3230,10 @@ ICA.addUnit({
    level:2,
    q:"Which first sentence at the help desk makes the next report more likely?",
    options:[
-    {t:"“Did you really not see that the address was wrong?”", why:"This sounds like an exam. The next person will keep quiet."},
+    {t:"“Did you really not see that the address was wrong?”", why:"This question sounds like an exam, and the next person will keep quiet."},
     {t:"“I’ll have to tell your manager about this first.”", why:"People will think about their manager and not about the problem."},
-    {t:"“Please fill in the long form, and we’ll look at it next week.”", why:"It is slow, and it shows that reports aren’t important."},
-    {t:"“Thanks for calling. What do you see on the screen now?”", ok:true, why:"It is kind, and it gets the first useful fact."}
+    {t:"“Please fill in the long form, and we’ll look at it next week.”", why:"This answer is slow, and people will think that reports aren’t important."},
+    {t:"“Thanks for calling. What do you see on the screen now?”", ok:true, why:"The sentence is kind, and the help desk learns the first useful fact."}
    ]
   },
   {
@@ -3242,10 +3242,10 @@ ICA.addUnit({
    level:3,
    q:"A bank sends test messages to its staff. In March, 8% click and 5% report. In September, 7% click and 40% report. What is the best reading?",
    options:[
-    {t:"Little has changed, because almost the same number of people clicked", why:"The clicks are similar. The reports are eight times as high, and that changes how fast the bank can act."},
+    {t:"Little has changed, because almost the same number of people clicked", why:"The clicks are similar, but there are eight times as many reports. The bank can act much faster now."},
     {t:"The bank is safe now, because 40% is a high number", why:"No number makes a bank safe. Some people still click."},
     {t:"The bank would now find a real attack much sooner", ok:true, why:"With so many reports, the first one probably comes within minutes."},
-    {t:"The staff became less careful, because they press the button too often", why:"False alarms are cheap. Silence is expensive."}
+    {t:"The staff became less careful, because they press the button too often", why:"A false alarm costs very little. It costs much more if nobody reports a real attack."}
    ]
   },
   {
@@ -3254,9 +3254,9 @@ ICA.addUnit({
    level:3,
    q:"A company does yearly training and has a filter. Its passwords can be used from anywhere, without a second step. After one click, an account is lost. Which change helps most?",
    options:[
-    {t:"Phishing-resistant sign-in for every account, so that a password alone isn’t enough", ok:true, why:"A stolen password would then open nothing. The missing layer is the sign-in."},
-    {t:"The same training twice a year, with a longer test at the end", why:"Studies found small effects from common training, and one click would still be enough."},
-    {t:"A letter to the person who clicked, with a copy to the manager", why:"It hides the next click and adds no protection."},
+    {t:"Phishing-resistant sign-in for every account, so that a password alone isn’t enough", ok:true, why:"With only a stolen password, the attacker couldn’t sign in any more. The company has no such protection yet."},
+    {t:"The same training twice a year, with a longer test at the end", why:"Studies found that common training has small effects, and one click would still be enough."},
+    {t:"A letter to the person who clicked, with a copy to the manager", why:"People would hide the next click, and the accounts wouldn’t be safer."},
     {t:"A rule that employees may open only ten emails a day", why:"People couldn’t do their work, and one of the ten could be the false one."}
    ]
   },
@@ -3266,10 +3266,10 @@ ICA.addUnit({
    level:1,
    q:"What does least privilege mean?",
    options:[
-    {t:"The newest employee gets the fewest rights", why:"It depends on the job, not on how long someone has worked there."},
+    {t:"The newest employee gets the fewest rights", why:"Rights depend on the job. It doesn’t matter how long someone has worked there."},
     {t:"Everyone has the same small number of rights", why:"Different jobs need different rights."},
-    {t:"Everyone has the rights that their job needs, and no more", ok:true, why:"“Least” and “enough” both count."},
-    {t:"Rights are given only to people who have earned trust over many years", why:"Trust isn’t the measure. The need is."}
+    {t:"Everyone has the rights that their job needs, and no more", ok:true, why:"People need enough rights to do their job. They don’t need any others."},
+    {t:"Rights are given only to people who have earned trust over many years", why:"Rights depend on what a person needs for the job, even if everyone trusts that person."}
    ]
   },
   {
@@ -3278,10 +3278,10 @@ ICA.addUnit({
    level:1,
    q:"What is a privileged account?",
    options:[
-    {t:"An account that can change systems or other people’s rights", ok:true, why:"This is why it is used only for admin work and protected with care."},
-    {t:"An account for customers who pay for a better service", why:"That is a premium customer, which is a business idea."},
-    {t:"Any account that belongs to a manager or a director", why:"A director may need only a normal account."},
-    {t:"An account with a very long password that never changes", why:"The password doesn’t decide it. The rights do."}
+    {t:"An account that can change systems or other people’s rights", ok:true, why:"The account can do a lot of harm, so people use it only for admin work and protect it with care."},
+    {t:"An account for customers who pay for a better service", why:"These customers are premium customers. The word “privileged” is about rights in a system."},
+    {t:"Any account that belongs to a manager or a director", why:"A director may need only a normal account. The title doesn’t matter."},
+    {t:"An account with a very long password that never changes", why:"A long password doesn’t make an account privileged. It depends on the rights."}
    ]
   },
   {
@@ -3290,9 +3290,9 @@ ICA.addUnit({
    level:2,
    q:"An employee worked in the shop and now works in the design team. What should happen to the employee’s rights in the shop system?",
    options:[
-    {t:"Keep them, because the employee may want to help on a busy day", why:"Then rights grow with every move. They can be given again when there is a need."},
-    {t:"Remove them on the day of the move, and explain why", ok:true, why:"The new job doesn’t need them. A short explanation keeps it friendly."},
-    {t:"Remove all rights in all systems until the employee asks for each one", why:"Nobody could start a new job like that. Remove what no longer fits, and add what is needed."},
+    {t:"Keep them, because the employee may want to help on a busy day", why:"If people keep all their old rights, they get more with every move. The shop can give this right again when there is a need."},
+    {t:"Remove them on the day of the move, and explain why", ok:true, why:"The new job doesn’t need these rights. If you explain it briefly, the employee won’t feel bad about it."},
+    {t:"Remove all rights in all systems until the employee asks for each one", why:"Nobody could start a new job like that. Remove the rights that no longer fit, and add the ones that are needed."},
     {t:"Let the employee decide, since they know the shop system best", why:"The owner of the system should decide. The employee may not see the risk."}
    ]
   },
@@ -3302,10 +3302,10 @@ ICA.addUnit({
    level:2,
    q:"A photographer needs to upload pictures to a festival’s website for three days. What is the best solution?",
    options:[
-    {t:"Give the photographer the admin password, and change it after the festival", why:"For three days, one more person could change the whole site."},
-    {t:"Let the photographer use the account of an employee who is on vacation", why:"Nobody could see who did what."},
-    {t:"Ask the photographer to come back when there is a rule for guests", why:"The festival needs the pictures now, and a small right is easy to give."},
-    {t:"An own account that can add pictures and ends after three days", ok:true, why:"It is enough for the job, and it stops by itself."}
+    {t:"Give the photographer the admin password, and change it after the festival", why:"One more person could change the whole site for three days."},
+    {t:"Let the photographer use the account of an employee who is on vacation", why:"If two people use one account, nobody can see who did what."},
+    {t:"Ask the photographer to come back when there is a rule for guests", why:"The festival needs the pictures now, and it’s easy to give the photographer a small right."},
+    {t:"An own account that can add pictures and ends after three days", ok:true, why:"The account is enough for the job, and it stops by itself."}
    ]
   },
   {
@@ -3314,10 +3314,10 @@ ICA.addUnit({
    level:3,
    q:"A company says, “We have zero trust now. We bought it last week.” What is the best question to ask?",
    options:[
-    {t:"“How much did it cost, and was there a discount?”", why:"The price doesn’t show if requests are being checked."},
-    {t:"“Which requests are checked now that weren’t checked before?”", ok:true, why:"Zero trust is a way to plan. The answer shows if anything changed."},
-    {t:"“Did you remove the passwords of everyone who works from home?”", why:"People at home aren’t the problem. All requests should be checked."},
-    {t:"“So you don’t trust your employees any more, after all these years?”", why:"This mixes up two meanings. It is about proof for each request, not about people’s characters."}
+    {t:"“How much did it cost, and was there a discount?”", why:"The price doesn’t tell you whether requests are checked."},
+    {t:"“Which requests are checked now that weren’t checked before?”", ok:true, why:"Zero trust is a way to plan, and you can’t just buy it. The answer shows whether anything has changed."},
+    {t:"“Did you remove the passwords of everyone who works from home?”", why:"The people at home aren’t the problem. The company should check all requests."},
+    {t:"“So you don’t trust your employees any more, after all these years?”", why:"In zero trust, each request needs a proof. The word doesn’t say anything about people’s characters."}
    ]
   },
   {
@@ -3326,10 +3326,10 @@ ICA.addUnit({
    level:3,
    q:"In a school, one stolen teacher account led to all exam papers, all addresses and the heating system. Which finding explains this best?",
    options:[
-    {t:"The teacher’s password had no special characters in it", why:"It may explain the theft, but not how far the thief could go."},
-    {t:"The heating system was too old to be connected to a computer", why:"It could be part of the problem, but it doesn’t explain the exams and the addresses."},
-    {t:"The school’s network was too slow for modern security programs", why:"Speed isn’t the reason that one account opens everything."},
-    {t:"One account could reach far more than a teacher needs", ok:true, why:"The rights were too wide, and there were no new checks between the systems."}
+    {t:"The teacher’s password had no special characters in it", why:"A weak password may explain the theft, but it doesn’t explain how far the thief could go."},
+    {t:"The heating system was too old to be connected to a computer", why:"The old system could be part of the problem, but it doesn’t explain the exams and the addresses."},
+    {t:"The school’s network was too slow for modern security programs", why:"One account doesn’t open everything just because the network is slow."},
+    {t:"One account could reach far more than a teacher needs", ok:true, why:"The teacher’s account had too many rights, and there were no new checks between the systems."}
    ]
   },
   {
@@ -3338,10 +3338,10 @@ ICA.addUnit({
    level:1,
    q:"What is dwell time?",
    options:[
-    {t:"The time that a computer needs to start in the morning", why:"This has nothing to do with attacks."},
+    {t:"The time that a computer needs to start in the morning", why:"The time to start a computer has nothing to do with attacks."},
     {t:"The time between a break-in and its discovery", ok:true, why:"In Ireland, attackers were inside for about eight weeks before the files were locked."},
-    {t:"The time that a victim gets to pay the money", why:"The note may name a time limit, but it isn’t called dwell time."},
-    {t:"The time that experts need to repair all the systems", why:"That is the recovery time. In Ireland, it took about four months."}
+    {t:"The time that a victim gets to pay the money", why:"The note may name a time limit, but people don’t call it dwell time."},
+    {t:"The time that experts need to repair all the systems", why:"This is called the recovery time. In Ireland, it took about four months."}
    ]
   },
   {
@@ -3350,10 +3350,10 @@ ICA.addUnit({
    level:1,
    q:"In a typical ransomware attack, what usually happens last?",
    options:[
-    {t:"The attackers get into one computer", why:"This is the first stage."},
-    {t:"The attackers look for stronger accounts", why:"This happens in the middle, while nobody notices."},
+    {t:"The attackers get into one computer", why:"The attackers have to get in first, so this is the first stage."},
+    {t:"The attackers look for stronger accounts", why:"The attackers do this in the middle of the attack, while nobody notices."},
     {t:"Data is copied to another place", why:"Many groups do this before they lock the files."},
-    {t:"The files are locked, and a note appears", ok:true, why:"Victims often think that this is the start."}
+    {t:"The files are locked, and a note appears", ok:true, why:"Victims see the note and often think that the attack has just started."}
    ]
   },
   {
@@ -3362,10 +3362,10 @@ ICA.addUnit({
    level:2,
    q:"A factory’s antivirus reports the same threat on three machines in one evening. What should the night team do?",
    options:[
-    {t:"Close the messages, because the program is already handling the problem", why:"It reported the same threat three times. Something may still be there."},
+    {t:"Close the messages, because the program is already handling the problem", why:"The antivirus reported the same threat three times, so something may still be there."},
     {t:"Restart the three machines, and look again in the morning", why:"A restart can remove traces, and the night gives an intruder time."},
-    {t:"Treat them as one event, and call the person who can decide", ok:true, why:"Three signs in one evening are a pattern. Someone must connect them and act."},
-    {t:"Write an email to the maker of the antivirus, and wait for an answer", why:"The maker can’t disconnect your machines."}
+    {t:"Treat them as one event, and call the person who can decide", ok:true, why:"The three signs in one evening may belong together. Someone must connect them and act."},
+    {t:"Write an email to the maker of the antivirus, and wait for an answer", why:"The maker of the antivirus can’t disconnect the factory’s machines."}
    ]
   },
   {
@@ -3375,9 +3375,9 @@ ICA.addUnit({
    q:"Which protection works best against the stage “They move to other machines”?",
    options:[
     {t:"Walls inside the network, with a guard between the groups", ok:true, why:"One infected machine then can’t reach all the others."},
-    {t:"A longer note about passwords on the office wall", why:"A note doesn’t limit what an infected machine can reach."},
-    {t:"A copy of all files in the same room", why:"It may be reached and locked as well. It also doesn’t stop the movement."},
-    {t:"A new contract with the internet company", why:"The movement happens inside the network."}
+    {t:"A longer note about passwords on the office wall", why:"A note on the wall doesn’t limit what an infected machine can reach."},
+    {t:"A copy of all files in the same room", why:"The attackers may reach this copy and lock it too. And it doesn’t stop them from moving."},
+    {t:"A new contract with the internet company", why:"The attackers move inside the network, so the internet company can’t stop them."}
    ]
   },
   {
@@ -3386,10 +3386,10 @@ ICA.addUnit({
    level:3,
    q:"A town pays a ransom and gets a working key on the same day. Why are its services still closed a week later?",
    options:[
-    {t:"Keys always need seven days before they start to work", why:"There is no such rule. The key may work quickly."},
-    {t:"The town wants to show the attackers that it isn’t afraid", why:"Services stay closed for a practical reason."},
+    {t:"Keys always need seven days before they start to work", why:"No rule says this. The key may work quickly."},
+    {t:"The town wants to show the attackers that it isn’t afraid", why:"The town doesn’t do this for show. It keeps the services closed for a practical reason."},
     {t:"Paying isn’t legal anywhere, so the police have taken the computers", why:"The law differs from place to place, and the story doesn’t say this."},
-    {t:"Every machine has to be checked and cleaned before use", ok:true, why:"The key opens files. It doesn’t remove the intruder or repair systems."}
+    {t:"Every machine has to be checked and cleaned before use", ok:true, why:"The key opens the files, but it doesn’t remove the intruder or repair the systems."}
    ]
   },
   {
@@ -3398,9 +3398,9 @@ ICA.addUnit({
    level:3,
    q:"Two hospitals get the same strange signs. A calls everyone it works with. B decides to watch for a few days. What does the case in this lesson suggest?",
    options:[
-    {t:"B is right, because one sign is never enough to act on", why:"Acting can be small: ask others, collect facts, tell someone who can decide."},
+    {t:"B is right, because one sign is never enough to act on", why:"You can do something small after one sign: ask others, collect facts, and tell someone who can decide."},
     {t:"A may help others see the pattern in time", ok:true, why:"In Ireland, the signs were in different places, and nobody put them together."},
-    {t:"Both are right, since the result was decided on the first day", why:"Two organizations blocked the attack on the last day. Late action still counted."},
+    {t:"Both are right, since the result was decided on the first day", why:"Two organizations blocked the attack on the last day, so it helped to act even then."},
     {t:"Neither can do anything without the help of the government", why:"The two that blocked the attack acted on their own networks."}
    ]
   },
@@ -3410,10 +3410,10 @@ ICA.addUnit({
    level:1,
    q:"What is a software bill of materials (SBOM)?",
    options:[
-    {t:"The price list of a software company", why:"A bill of materials is a list of parts, not of prices."},
-    {t:"A contract between a customer and a supplier", why:"A contract may ask for an SBOM, but it is something else."},
-    {t:"A list of the parts inside a program, with versions", ok:true, why:"It works like the list of ingredients on food."},
-    {t:"A report about all the attacks on a program in one year", why:"It says what the program contains, not what happened to it."}
+    {t:"The price list of a software company", why:"A bill of materials is a list of parts, and it has no prices."},
+    {t:"A contract between a customer and a supplier", why:"A contract may ask for an SBOM, but the SBOM is a different document."},
+    {t:"A list of the parts inside a program, with versions", ok:true, why:"An SBOM works like the list of ingredients on food."},
+    {t:"A report about all the attacks on a program in one year", why:"An SBOM says what a program contains. It doesn’t say what happened to the program."}
    ]
   },
   {
@@ -3422,10 +3422,10 @@ ICA.addUnit({
    level:1,
    q:"What does Log4j do?",
    options:[
-    {t:"It writes a log of what a program does", ok:true, why:"It is a small helper inside many Java programs."},
-    {t:"It locks files and asks for money", why:"That is ransomware. Log4j is a useful tool that had a weakness."},
-    {t:"It checks passwords for people who work in shops", why:"It has nothing to do with checking passwords."},
-    {t:"It sends security updates to all the computers in a company network", why:"It only writes a kind of diary for a program."}
+    {t:"It writes a log of what a program does", ok:true, why:"Log4j is a small helper inside many Java programs."},
+    {t:"It locks files and asks for money", why:"A program that does this is ransomware. Log4j is a useful tool that had a weakness."},
+    {t:"It checks passwords for people who work in shops", why:"Log4j has nothing to do with checking passwords."},
+    {t:"It sends security updates to all the computers in a company network", why:"Log4j doesn’t send updates. It writes a kind of diary for a program."}
    ]
   },
   {
@@ -3434,10 +3434,10 @@ ICA.addUnit({
    level:2,
    q:"A weakness is found in a map tool, **versions 5.0 to 5.3**. A taxi company’s app contains route planner 2.1, and the route planner contains map tool 5.2. Is the app affected?",
    options:[
-    {t:"No, because the map tool isn’t on the first level of the list", why:"Parts inside parts count as well."},
-    {t:"No, because the company bought the route planner and not the map tool", why:"The contract doesn’t change what is inside."},
-    {t:"Only if a customer has already complained about the maps", why:"A weakness can be there without any sign."},
-    {t:"Yes: 5.2 is between 5.0 and 5.3", ok:true, why:"The weak part is one level down, and its version is in the range."}
+    {t:"No, because the map tool isn’t on the first level of the list", why:"A part inside another part counts as well."},
+    {t:"No, because the company bought the route planner and not the map tool", why:"The map tool is inside the route planner, whatever the company thinks it bought."},
+    {t:"Only if a customer has already complained about the maps", why:"A weakness can be there even if nobody has noticed anything."},
+    {t:"Yes: 5.2 is between 5.0 and 5.3", ok:true, why:"The map tool is inside the route planner, and its version 5.2 is one of the weak ones."}
    ]
   },
   {
@@ -3446,10 +3446,10 @@ ICA.addUnit({
    level:2,
    q:"A supplier says, “We can’t tell you which parts are in our product.” What is the most useful next step?",
    options:[
-    {t:"Stop using everything from this supplier today, whatever it costs", why:"Perhaps later. First find out what the product can reach, and ask again."},
-    {t:"Ask how they would tell you about a weakness, and limit what the product can reach", ok:true, why:"You get information and lower the risk at the same time."},
+    {t:"Stop using everything from this supplier today, whatever it costs", why:"You may have to do this later. First find out what the product can reach, and ask again."},
+    {t:"Ask how they would tell you about a weakness, and limit what the product can reach", ok:true, why:"You learn something about the supplier, and you lower the risk at the same time."},
     {t:"Accept it, because parts are a secret in every industry", why:"Many suppliers do give this information."},
-    {t:"Look for the parts yourself by taking the program to pieces", why:"This needs experts and may break the contract. It isn’t a job for an office."}
+    {t:"Look for the parts yourself by taking the program to pieces", why:"You need experts for this, and you may break the contract. An office shouldn’t try it."}
    ]
   },
   {
@@ -3458,10 +3458,10 @@ ICA.addUnit({
    level:3,
    q:"A shop turned off updates after reading about NotPetya. Six months later, it is attacked through an old, known weakness. Which statement is fair?",
    options:[
-    {t:"The shop was unlucky, because no one could have known about the weakness", why:"It was known, and a fix existed."},
+    {t:"The shop was unlucky, because no one could have known about the weakness", why:"The weakness was already known, and there was a fix for it."},
     {t:"Updates are dangerous, so the shop had no good choice at all", why:"Attacks through updates are rare. Attacks on old weaknesses are common."},
-    {t:"It protected itself from a rare danger and opened the door to a common one", ok:true, why:"A better way is to update, and to limit what each program can reach."},
-    {t:"The volunteers who wrote the old program must pay for the damage", why:"The shop decided not to install the fix."}
+    {t:"It protected itself from a rare danger and opened the door to a common one", ok:true, why:"The shop should install updates and limit what each program can reach."},
+    {t:"The volunteers who wrote the old program must pay for the damage", why:"The volunteers aren’t responsible. The shop decided not to install the fix."}
    ]
   },
   {
@@ -3470,10 +3470,10 @@ ICA.addUnit({
    level:3,
    q:"A library must choose where to spend one hour on supplier risk. Which supplier comes first?",
    options:[
-    {t:"The company that hosts the catalog and all readers’ data", ok:true, why:"It holds private data, and the library can’t work without it."},
-    {t:"The company that sells chairs, because it sends the largest invoices", why:"Its invoices deserve a callback check, but it can reach no data."},
-    {t:"The bakery that brings cakes to readings, because it is new", why:"It has no data and no sign-in."},
-    {t:"The company whose name most employees have heard before", why:"How well known a company is says nothing about what it can reach."}
+    {t:"The company that hosts the catalog and all readers’ data", ok:true, why:"This company holds private data, and the library can’t work without the catalog."},
+    {t:"The company that sells chairs, because it sends the largest invoices", why:"The library should do a callback check for these invoices, but the company can’t reach any data."},
+    {t:"The bakery that brings cakes to readings, because it is new", why:"The bakery has no data and no sign-in, so it can wait."},
+    {t:"The company whose name most employees have heard before", why:"A company can be well known or unknown. This doesn’t tell you what it can reach."}
    ]
   },
   {
@@ -3482,10 +3482,10 @@ ICA.addUnit({
    level:1,
    q:"Why should an incident plan be on paper too?",
    options:[
-    {t:"Paper looks more serious to the police and to visitors", why:"It isn’t about how it looks."},
-    {t:"The law in every country says that plans must be printed", why:"There is no such worldwide law."},
-    {t:"Paper can’t be copied, so the plan stays completely secret", why:"Paper can be copied. You print the plan so that you can read it."},
-    {t:"The computers may be the thing that has stopped", ok:true, why:"A plan on a locked server is locked too."}
+    {t:"Paper looks more serious to the police and to visitors", why:"It doesn’t matter whether the plan looks serious. People have to be able to use it."},
+    {t:"The law in every country says that plans must be printed", why:"There is no law like this for the whole world."},
+    {t:"Paper can’t be copied, so the plan stays completely secret", why:"People can copy paper too. You print the plan so that you can still read it in an emergency."},
+    {t:"The computers may be the thing that has stopped", ok:true, why:"If the plan is on a locked server, you can’t open it."}
    ]
   },
   {
@@ -3494,10 +3494,10 @@ ICA.addUnit({
    level:1,
    q:"What is containment?",
    options:[
-    {t:"Limiting a problem so that it can’t spread", ok:true, why:"Pulling a network cable is a simple example."},
-    {t:"Collecting all the data in one safe container", why:"The word means limiting damage, not storing data."},
-    {t:"Keeping the news about an attack secret from customers", why:"This is silence, and it often makes trust worse."},
-    {t:"Counting how many computers a company owns", why:"That is an inventory, part of Identify."}
+    {t:"Limiting a problem so that it can’t spread", ok:true, why:"For example, you pull a network cable, and the problem stays where it is."},
+    {t:"Collecting all the data in one safe container", why:"The word has nothing to do with storing data. It means that you limit the damage."},
+    {t:"Keeping the news about an attack secret from customers", why:"If the company keeps the attack secret, customers often trust it less later."},
+    {t:"Counting how many computers a company owns", why:"This list is called an inventory, and it is part of Identify."}
    ]
   },
   {
@@ -3506,10 +3506,10 @@ ICA.addUnit({
    level:2,
    q:"Which line works best in a plan?",
    options:[
-    {t:"“React quickly and professionally.”", why:"It names no action and no person."},
-    {t:"“Call the owner, then the office. Numbers below.”", ok:true, why:"It names people, an order and a place to look."},
-    {t:"“Management should be informed when this is appropriate.”", why:"Who, when, and who decides what is appropriate?"},
-    {t:"“Use the usual contacts from the shared address book.”", why:"The address book may be on the system that has stopped."}
+    {t:"“React quickly and professionally.”", why:"This line doesn’t say what to do or who should do it."},
+    {t:"“Call the owner, then the office. Numbers below.”", ok:true, why:"This line says whom to call, in which order, and where to find the numbers."},
+    {t:"“Management should be informed when this is appropriate.”", why:"The line doesn’t say who should call or when. It also doesn’t say who decides what is appropriate."},
+    {t:"“Use the usual contacts from the shared address book.”", why:"The shared address book may be on the system that has stopped."}
    ]
   },
   {
@@ -3518,10 +3518,10 @@ ICA.addUnit({
    level:2,
    q:"A hotel’s first message says, “No guest data was stolen.” The attack was found an hour ago. What is wrong with it?",
    options:[
-    {t:"It should name the employee who found the attack", why:"A name doesn’t help guests, and it can hurt the person."},
-    {t:"It is too short for guests who are worried about their data", why:"Short is good. The problem is the content."},
+    {t:"It should name the employee who found the attack", why:"The name doesn’t help guests, and the message can hurt the employee."},
+    {t:"It is too short for guests who are worried about their data", why:"It’s good that the message is short. The problem is what it says."},
     {t:"The hotel can’t know this yet", ok:true, why:"If it turns out to be false, guests won’t believe the next message."},
-    {t:"A hotel should wait a week before it says anything at all", why:"Silence leads to rumors. Say what you know and when you’ll write again."}
+    {t:"A hotel should wait a week before it says anything at all", why:"If the hotel says nothing, people start rumors. It should say what it knows and when it will write again."}
    ]
   },
   {
@@ -3530,10 +3530,10 @@ ICA.addUnit({
    level:3,
    q:"A plan says: “Only the IT manager may disconnect the network.” The IT manager works from 9 to 5. What is the most serious problem?",
    options:[
-    {t:"The IT manager may feel too important and ask for more money", why:"This isn’t about anyone’s character."},
-    {t:"The plan should give the IT manager a second phone", why:"The IT manager could still be asleep or on a plane."},
-    {t:"Disconnecting is dangerous, so two people should do it together", why:"A network cable can be plugged in again. Waiting is the bigger danger."},
-    {t:"At 6 a.m., nobody is allowed to stop the damage", ok:true, why:"The permission must reach whoever is there, or at least a backup person."}
+    {t:"The IT manager may feel too important and ask for more money", why:"The manager’s character doesn’t matter here. Look at the rule."},
+    {t:"The plan should give the IT manager a second phone", why:"Even with a second phone, the IT manager could be asleep or on a plane."},
+    {t:"Disconnecting is dangerous, so two people should do it together", why:"You can plug a network cable in again. It’s more dangerous to wait."},
+    {t:"At 6 a.m., nobody is allowed to stop the damage", ok:true, why:"The person who is there needs the permission, or at least a backup person does."}
    ]
   },
   {
@@ -3542,9 +3542,9 @@ ICA.addUnit({
    level:3,
    q:"Hydro’s factory in Belgium kept working with a printed binder. What is the best general lesson?",
    options:[
-    {t:"Every company should go back to paper for all its work", why:"Computers are useful. You need paper for a short time and for the most important work."},
-    {t:"Know which information you need for a week of work, and keep it reachable without a computer", ok:true, why:"The binder held one week of orders. That was enough to go on."},
-    {t:"Sales managers are better at security than IT managers are", why:"One good habit doesn’t show this. Everyone can prepare something."},
+    {t:"Every company should go back to paper for all its work", why:"Computers are useful. You need paper only for a short time and for the most important work."},
+    {t:"Know which information you need for a week of work, and keep it reachable without a computer", ok:true, why:"The binder held one week of orders, and the factory could go on with them."},
+    {t:"Sales managers are better at security than IT managers are", why:"One sales manager had a good habit, but that doesn’t prove this. Everyone can prepare something."},
     {t:"Factories in Belgium are never attacked, so orders are safe there", why:"The company’s network was attacked. The orders were safe because they were on paper."}
    ]
   },
@@ -3554,10 +3554,10 @@ ICA.addUnit({
    level:1,
    q:"What is a tabletop exercise?",
    options:[
-    {t:"A team talks through a practice emergency", ok:true, why:"No real system is touched, so mistakes are cheap."},
-    {t:"A test in which experts attack the company’s real computers at night", why:"This is a different, technical kind of test."},
-    {t:"A course where people learn to repair broken computers", why:"It is about decisions, not about repairs."},
-    {t:"A meeting where the boss reads the plan aloud to all employees", why:"Listening isn’t practice. People have to decide."}
+    {t:"A team talks through a practice emergency", ok:true, why:"The team doesn’t touch any real system, so nothing bad happens if someone makes a mistake."},
+    {t:"A test in which experts attack the company’s real computers at night", why:"This test is a different, technical one. A tabletop exercise doesn’t touch real computers."},
+    {t:"A course where people learn to repair broken computers", why:"In a tabletop exercise, people practice decisions and not repairs."},
+    {t:"A meeting where the boss reads the plan aloud to all employees", why:"People only listen in this meeting. To practice, they have to decide something themselves."}
    ]
   },
   {
@@ -3566,10 +3566,10 @@ ICA.addUnit({
    level:1,
    q:"What is “stop-work authority”?",
    options:[
-    {t:"The right of the police to close a company after an attack", why:"It belongs to workers, not to the police."},
-    {t:"A rule that employees must stop work at the same time every day", why:"It is about danger, not about working hours."},
+    {t:"The right of the police to close a company after an attack", why:"The workers have this right, and it doesn’t come from the police."},
+    {t:"A rule that employees must stop work at the same time every day", why:"The right is for dangerous moments, and it has nothing to do with working hours."},
     {t:"The right to stop work when you think safety is at risk", ok:true, why:"At Colonial Pipeline, everyone in the company had it."},
-    {t:"A letter that the director signs after an emergency has ended", why:"It must exist before the emergency."}
+    {t:"A letter that the director signs after an emergency has ended", why:"People need this right before the emergency, or they can’t use it in time."}
    ]
   },
   {
@@ -3578,10 +3578,10 @@ ICA.addUnit({
    level:2,
    q:"During an exercise, a receptionist unplugs a cable, and later it turns out that it was a false alarm. What should the manager say?",
    options:[
-    {t:"“Next time, please wait until you’re completely sure.”", why:"Next time, waiting may cost much more than one cable."},
-    {t:"“Good decision. We plugged it in again, and it took two minutes.”", ok:true, why:"The step was cheap and could be undone. The receptionist should do it again next time."},
-    {t:"“This shows that the alarm system should be turned off.”", why:"The alarm needs to be checked, not removed."},
-    {t:"“You should have asked everyone in the building before you did it.”", why:"That takes time, and the plan already gives this right."}
+    {t:"“Next time, please wait until you’re completely sure.”", why:"If the receptionist waits next time, it may cost much more than one cable."},
+    {t:"“Good decision. We plugged it in again, and it took two minutes.”", ok:true, why:"The step cost only two minutes, and it was easy to undo. The receptionist should do the same next time."},
+    {t:"“This shows that the alarm system should be turned off.”", why:"Someone should check the alarm. If you turn it off, you won’t notice a real attack."},
+    {t:"“You should have asked everyone in the building before you did it.”", why:"It takes too long to ask everyone, and the plan already gives the receptionist this right."}
    ]
   },
   {
@@ -3590,10 +3590,10 @@ ICA.addUnit({
    level:2,
    q:"Why does a good log contain the time of each step?",
    options:[
-    {t:"So that the manager can see who was working too slowly", why:"Then people would stop writing honest logs."},
-    {t:"Because computers can only read notes that have a time", why:"The log is for people."},
-    {t:"So that the team can prove that nobody made any mistake", why:"A log records what happened, with the mistakes in it."},
-    {t:"So that experts can compare it with what the machines recorded", ok:true, why:"Then they can see what came first, and what caused what."}
+    {t:"So that the manager can see who was working too slowly", why:"If the log were used like this, people wouldn’t write down what really happened."},
+    {t:"Because computers can only read notes that have a time", why:"People read the log, and they need the times."},
+    {t:"So that the team can prove that nobody made any mistake", why:"A log records what happened, and the mistakes belong in it too."},
+    {t:"So that experts can compare it with what the machines recorded", ok:true, why:"With the times, the experts can see what came first, and what caused what."}
    ]
   },
   {
@@ -3602,10 +3602,10 @@ ICA.addUnit({
    level:3,
    q:"A museum restores its files on the first evening. Two days later, they are locked again. What was most likely missing?",
    options:[
-    {t:"A faster network for copying the files back", why:"The files came back fast. That wasn’t the problem."},
-    {t:"A second note from the attackers with better instructions", why:"The museum doesn’t need the attackers’ help to restore a copy."},
-    {t:"Closing the way in, and cleaning the machines, before the restore", ok:true, why:"The intruder could simply come back. Clean first, then restore."},
-    {t:"A message to visitors that everything was fine again", why:"A message doesn’t change what an intruder can do."}
+    {t:"A faster network for copying the files back", why:"The files came back on the first evening, so the network was fast enough."},
+    {t:"A second note from the attackers with better instructions", why:"The museum has its own copy, so it doesn’t need the attackers’ help."},
+    {t:"Closing the way in, and cleaning the machines, before the restore", ok:true, why:"The intruder could come back, because the way in was still open. Clean the machines first, then restore."},
+    {t:"A message to visitors that everything was fine again", why:"A message to visitors doesn’t change what an intruder can do."}
    ]
   },
   {
@@ -3614,10 +3614,10 @@ ICA.addUnit({
    level:3,
    q:"A team’s practice went perfectly. The same three experts decided everything in 20 minutes. What should they change next time?",
    options:[
-    {t:"Let the three experts be “away”, and give others their roles", ok:true, why:"Real emergencies don’t wait for the experts. Now the others learn, and gaps in the plan appear."},
-    {t:"Nothing, because a perfect result shows that the plan is finished", why:"It shows that three people know the plan. What about the others?"},
-    {t:"Do it again with the same people, but in ten minutes", why:"They would get faster at something they already know."},
-    {t:"Stop practicing for some years, and save the time for real work", why:"People, phone numbers and systems change. The plan gets old."}
+    {t:"Let the three experts be “away”, and give others their roles", ok:true, why:"The experts may not be there in a real emergency. Now the others learn, and the team sees what is missing in the plan."},
+    {t:"Nothing, because a perfect result shows that the plan is finished", why:"The result shows only that three people know the plan. The others haven’t shown it yet."},
+    {t:"Do it again with the same people, but in ten minutes", why:"The three experts would only get faster at something they already know."},
+    {t:"Stop practicing for some years, and save the time for real work", why:"People, phone numbers and systems change, so the plan gets old."}
    ]
   }
  ],

@@ -50,19 +50,19 @@ ICA.addUnit({
     {
      "t": "Moved: 20",
      "ok": true,
-     "why": "It left the wallet, but it’s still yours."
+     "why": "The 20 units left your wallet, but they’re still yours."
     },
     {
      "t": "Out: 20",
-     "why": "You haven’t spent it yet."
+     "why": "You’ve only put the money aside for the trip. You haven’t spent it yet."
     },
     {
      "t": "In: 20",
-     "why": "No new money came in."
+     "why": "You already had these 20 units, so no new money came in."
     },
     {
      "t": "Unknown: 20",
-     "why": "You know exactly where it is."
+     "why": "You know that the 20 units are in the tin, so nothing is unknown."
     }
    ]
   },
@@ -74,20 +74,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The best month",
-     "why": "Most months will bring less."
+     "why": "Most months will bring less than your best one."
     },
     {
      "t": "The month of your birthday",
-     "why": "The date has nothing to do with the income."
+     "why": "Your birthday has nothing to do with your income."
     },
     {
      "t": "An average month, with nothing in reserve",
-     "why": "Some months will be below the average."
+     "why": "Some months will be below the average, and then you’d have nothing in reserve."
     },
     {
      "t": "A low month",
      "ok": true,
-     "why": "If the plan works then, it works in better months too."
+     "why": "If the plan works in a low month, it works in better months too."
     }
    ]
   },
@@ -99,20 +99,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The members change in every round",
-     "why": "The same people should stay until the end."
+     "why": "The same people should stay in the group until the end."
     },
     {
      "t": "In each round, a different member takes the pot",
      "ok": true,
-     "why": "The turn goes around the group."
+     "why": "Each member gets a turn to take the pot, and the turn goes around the group."
     },
     {
      "t": "The payment gets bigger in each round",
-     "why": "Everyone normally pays the same amount each time."
+     "why": "Everyone normally pays the same amount in each round."
     },
     {
      "t": "The money moves to a new bank each month",
-     "why": "A group may not use a bank at all."
+     "why": "A savings group may not use a bank at all."
     }
    ]
   },
@@ -124,20 +124,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A debit card",
-     "why": "It uses your own account when you buy."
+     "why": "A debit card takes the money from your own account when you buy."
     },
     {
      "t": "A prepaid card",
-     "why": "You load it before you buy."
+     "why": "You load a prepaid card with your own money before you buy."
     },
     {
      "t": "A credit card",
      "ok": true,
-     "why": "The card company pays first."
+     "why": "The card company pays first, and you owe it the money until you pay the bill."
     },
     {
      "t": "A library card",
-     "why": "It lends you books, and that’s a different kind of debt."
+     "why": "With a library card you borrow books, and that’s a different kind of debt."
     }
    ]
   },
@@ -150,19 +150,19 @@ ICA.addUnit({
     {
      "t": "Everything matches",
      "ok": true,
-     "why": "35 + 150 − 118 − 12 = 55."
+     "why": "The wallet should have 35 + 150 − 118 − 12 = 55, and that’s what you counted."
     },
     {
      "t": "12 units are missing",
-     "why": "You counted the moved money as if it should still be in the wallet."
+     "why": "You counted the 12 moved units as if they should still be in the wallet."
     },
     {
      "t": "35 units are missing",
-     "why": "The start of the week belongs in the calculation too."
+     "why": "You left out the 35 units from the start of the week. They belong in the calculation too."
     },
     {
      "t": "There are 20 units too many",
-     "why": "Check again: the calculation gives 55."
+     "why": "Check the calculation again. It gives 55, the same as the count."
     }
    ]
   },
@@ -174,20 +174,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "100 units",
-     "why": "That’s after the first month. The second one takes 40 out."
+     "why": "You stopped after the first month. The second month takes 40 out of the pot."
     },
     {
      "t": "140 units",
-     "why": "380 is below the level, so the pot gets smaller."
+     "why": "You added 40 for the second month, but 380 is below the level, so the pot gets smaller."
     },
     {
      "t": "10 units",
-     "why": "You forgot the 50 that the pot had at the start."
+     "why": "You forgot the 50 units that were in the pot at the start."
     },
     {
      "t": "60 units",
      "ok": true,
-     "why": "50 + 50 = 100, and 100 − 40 = 60."
+     "why": "The first month adds 50, so 50 + 50 = 100. The second takes 40 out, so 100 − 40 = 60."
     }
    ]
   },
@@ -199,20 +199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first one costs less for each month",
-     "why": "1.50 is more than 1."
+     "why": "The first kettle costs 1.50 for each month and the second costs 1, so the first one costs more."
     },
     {
      "t": "The second one costs 0.50 less for each month",
      "ok": true,
-     "why": "18 ÷ 12 = 1.50, and 40 ÷ 40 = 1."
+     "why": "The first kettle costs 18 ÷ 12 = 1.50 for each month, and the second costs 40 ÷ 40 = 1."
     },
     {
      "t": "The second one costs 22 units more for each month",
-     "why": "22 is the difference between the prices."
+     "why": "You found the difference between the two prices. Divide each price by the months first."
     },
     {
      "t": "They cost the same for each month",
-     "why": "1.50 and 1 aren’t the same."
+     "why": "The first kettle costs 1.50 for each month and the second costs 1."
     }
    ]
   },
@@ -224,20 +224,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1.50 units",
-     "why": "Check the zeros: 1% of 1,000 is 10."
+     "why": "Check the zeros. 1% of 1,000 is 10, not 1."
     },
     {
      "t": "20 units",
-     "why": "That’s the whole fee of the second friend."
+     "why": "20 units is the whole fee of the second friend. Subtract the first friend’s fee."
     },
     {
      "t": "15 units",
      "ok": true,
-     "why": "2% is 20 units, and 0.5% is 5 units."
+     "why": "One friend pays 2%, which is 20 units. The other pays 0.5%, which is 5 units."
     },
     {
      "t": "150 units",
-     "why": "That would be 15% of 1,000."
+     "why": "150 units would be 15% of 1,000."
     }
    ]
   },
@@ -250,19 +250,19 @@ ICA.addUnit({
     {
      "t": "A: 95 units, B: 97 units",
      "ok": true,
-     "why": "A’s cost is inside the rate."
+     "why": "A has no fee, but its rate costs you 5 units. B takes 3 units and then gives you the full rate."
     },
     {
      "t": "A: 100 units, B: 97 units",
-     "why": "A’s poor rate costs 5 units."
+     "why": "A has no fee, but its poor rate costs you 5 units."
     },
     {
      "t": "A: 95 units, B: 100 units",
-     "why": "B takes 3 units first."
+     "why": "B gives you the market rate, but it takes 3 units first."
     },
     {
      "t": "A: 105 units, B: 103 units",
-     "why": "Costs make the amount smaller, not bigger."
+     "why": "You added the costs, but they make the amount smaller."
     }
    ]
   },
@@ -274,20 +274,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The last cost was left out",
-     "why": "The range does reach B10."
+     "why": "The range goes up to B10, so the last cost is included."
     },
     {
      "t": "The sheet can’t add nine cells",
-     "why": "It can add thousands."
+     "why": "A sheet can add thousands of cells."
     },
     {
      "t": "The costs were subtracted twice",
-     "why": "SUM adds each cell once."
+     "why": "SUM adds each cell once. It doesn’t subtract anything."
     },
     {
      "t": "The income was added to the costs",
      "ok": true,
-     "why": "The range should start at B3."
+     "why": "B2 is the income, so the range should start at B3."
     }
    ]
   },
@@ -299,20 +299,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The member who leaves, because they paid the most",
-     "why": "They paid 5 times and received the worth of 10 payments."
+     "why": "This member paid only 5 times but received as much as 10 payments, so they don’t lose."
     },
     {
      "t": "The members with later turns, because their pots will be smaller",
      "ok": true,
-     "why": "Each later pot misses one payment."
+     "why": "One payment is missing from each later pot, so those members get less than they paid in."
     },
     {
      "t": "Nobody, because an insurance pays for the rest of the rounds",
-     "why": "A simple group usually has no insurance."
+     "why": "A simple group usually has no insurance, so nobody pays for the missing rounds."
     },
     {
      "t": "The member with turn 1, because the first pot is taken back",
-     "why": "The first member keeps the pot, and still pays."
+     "why": "The first member keeps the pot and goes on paying."
     }
    ]
   },
@@ -324,20 +324,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both should stop, because coffee is always a want",
-     "why": "A want can be something that you value and plan for."
+     "why": "Coffee may be a want, but you can value a want and plan for it."
     },
     {
      "t": "Both should continue, because small amounts don’t matter",
-     "why": "They can add up, so it’s good to choose."
+     "why": "Small amounts can add up, so it’s good to choose what you spend them on."
     },
     {
      "t": "The same cost can be worth keeping for one person and not for the other",
      "ok": true,
-     "why": "Look at what the money does in each life."
+     "why": "For one reader, the coffee means time with a friend. The other doesn’t even enjoy it."
     },
     {
      "t": "The first reader should stop, because friends are free",
-     "why": "The meeting matters to this person, and the coffee is part of it."
+     "why": "The weekly meeting matters to this reader, and the coffee is part of it."
     }
    ]
   }
@@ -678,32 +678,32 @@ ICA.addUnit({
       {
        "t": "A tip from a customer",
        "b": 0,
-       "why": "It’s new money for you."
+       "why": "A tip is new money for you."
       },
       {
        "t": "30 units into your own savings account",
        "b": 2,
-       "why": "It changed its place, and it’s still yours."
+       "why": "The 30 units are in a different place now, but they’re still yours."
       },
       {
        "t": "A bus ticket",
        "b": 1,
-       "why": "The money has left you."
+       "why": "You paid for the ticket, so the money has left you."
       },
       {
        "t": "25 units sent to a grandparent",
        "b": 1,
-       "why": "It has left your wallet for someone else to use."
+       "why": "The money has left your wallet, and now someone else can use it."
       },
       {
        "t": "Cash from selling an old chair",
        "b": 0,
-       "why": "The chair is gone, but money came in."
+       "why": "The chair is gone, but new money came in."
       },
       {
        "t": "10 units from your wallet into the school-fee tin",
        "b": 2,
-       "why": "The tin is yours too."
+       "why": "The tin is yours too, so the 10 units still belong to you."
       }
      ]
     },
@@ -715,19 +715,19 @@ ICA.addUnit({
      "answer": 40,
      "tol": 0,
      "unit": "units",
-     "why": "30 + 120 − 95 − 15 = 40.",
+     "why": "Start with 30, add what came in, and subtract what went out and what moved: 30 + 120 − 95 − 15 = 40.",
      "wrongs": [
       {
        "v": 55,
-       "why": "You left out the 15 that went into the tin. It isn’t in the wallet now."
+       "why": "You left out the 15 units that went into the tin. They aren’t in the wallet now."
       },
       {
        "v": 10,
-       "why": "You left out the 30 from the start of the week."
+       "why": "You left out the 30 units from the start of the week."
       },
       {
        "v": 70,
-       "why": "Money that moved to the tin has left the wallet, so subtract it."
+       "why": "You added the 15 units, but they left the wallet when they moved to the tin. Subtract them."
       }
      ],
      "hint2": "Use the line: start + in − out − moved."
@@ -740,20 +740,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Wait for the bank statement that arrives at the end of each month",
-       "why": "Cash sales and cash payments won’t be on it."
+       "why": "Cash sales and cash payments won’t be on the bank statement."
       },
       {
        "t": "Write a full table with thirty groups after each sale",
-       "why": "It would stop the work, and thirty groups are hard to keep up."
+       "why": "Writing after each sale would stop the work, and it’s hard to keep up thirty groups."
       },
       {
        "t": "Record a short voice note after each payment, and add up on Sunday",
        "ok": true,
-       "why": "It needs one hand and a few seconds."
+       "why": "The seller needs only one hand and a few seconds for a voice note."
       },
       {
        "t": "Remember the day, and write it all down on Sunday evening",
-       "why": "Small payments are easy to forget after one day, and much easier after six."
+       "why": "You can easily forget small payments after one day, and even more easily after six."
       }
      ]
     },
@@ -767,37 +767,37 @@ ICA.addUnit({
       {
        "t": "I earned 80 on Monday.",
        "flag": false,
-       "why": "Money in, with a day. Good."
+       "why": "The note says how much came in and on which day, so it’s fine."
       },
       " ",
       {
        "t": "I borrowed 50 and wrote it down as pay.",
        "flag": true,
-       "why": "It came in, but it has to be paid back. Write “borrowed”."
+       "why": "The 50 came in, but it has to be paid back, so it isn’t pay. Write “borrowed”."
       },
       " ",
       {
        "t": "I rounded 4.80 to 5.",
        "flag": false,
-       "why": "Whole units are close enough for a weekly picture."
+       "why": "Rounding is fine here. Whole units are close enough for a weekly picture."
       },
       " ",
       {
        "t": "I put 20 into my tin and wrote it under food.",
        "flag": true,
-       "why": "It’s still yours. Write it under “moved”."
+       "why": "The 20 units are still yours, so write them under “moved”."
       },
       " ",
       {
        "t": "I gave my brother 15, so I didn’t write it.",
        "flag": true,
-       "why": "It left your wallet, so the Sunday count won’t match."
+       "why": "The 15 units left your wallet. If you don’t write them down, the Sunday count won’t match."
       },
       " ",
       {
        "t": "I don’t know where 2 units went, so I wrote “unknown: 2”.",
        "flag": false,
-       "why": "A small unknown line is normal."
+       "why": "It’s normal to have a small amount that you can’t explain."
       }
      ]
     },
@@ -809,7 +809,7 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write down what was in the wallet at the start of the week",
-       "why": "Everything else is added to or taken from this number."
+       "why": "Start with this number, because you add everything else to it or subtract it."
       },
       {
        "t": "Add the money that came in",
@@ -817,15 +817,15 @@ ICA.addUnit({
       },
       {
        "t": "Subtract what went out and what you moved",
-       "why": "The result is what should be there."
+       "why": "The result tells you how much should be in the wallet."
       },
       {
        "t": "Count the money that is really there",
-       "why": "Do this after the calculation, so that the count can check it."
+       "why": "Count after you’ve done the calculation, so that you can compare the two."
       },
       {
        "t": "Write the difference as “unknown”",
-       "why": "It closes the week, and you can start fresh."
+       "why": "With this last step the week is closed, and you can start fresh."
       }
      ]
     },
@@ -837,19 +837,19 @@ ICA.addUnit({
      "answer": 22,
      "tol": 0,
      "unit": "units",
-     "why": "180 + 84 = 264, and 264 ÷ 12 = 22.",
+     "why": "Add the two yearly costs: 180 + 84 = 264. Then divide by 12 months: 264 ÷ 12 = 22.",
      "wrongs": [
       {
        "v": 264,
-       "why": "That’s the whole year. Divide by 12 months."
+       "why": "You found the cost for the whole year. Divide it by 12 months."
       },
       {
        "v": 15,
-       "why": "That’s only the school cost: 180 ÷ 12. Add the festival."
+       "why": "You divided only the school cost: 180 ÷ 12. Add the festival too."
       },
       {
        "v": 132,
-       "why": "You divided by 2. A year has 12 months."
+       "why": "You divided by 2, but a year has 12 months."
       }
      ]
     },
@@ -1225,20 +1225,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "500",
-       "why": "Two of the five months were far below 500."
+       "why": "In two of the five months, the driver earned far less than 500."
       },
       {
        "t": "380",
        "ok": true,
-       "why": "If the plan works in the weakest month, it works in all of them."
+       "why": "If the plan works in the weakest month, it works in all the others too."
       },
       {
        "t": "610",
-       "why": "Only one month was that good."
+       "why": "The driver earned this much in only one month."
       },
       {
        "t": "570",
-       "why": "The last month doesn’t tell you about the next one."
+       "why": "The last month doesn’t tell you what the next one will bring."
       }
      ]
     },
@@ -1250,19 +1250,19 @@ ICA.addUnit({
      "answer": 40,
      "tol": 0,
      "unit": "units",
-     "why": "400 − 350 = 50 comes out of the pot, and 90 − 50 = 40.",
+     "why": "The household needs 400 − 350 = 50 from the pot, so 90 − 50 = 40 are left.",
      "wrongs": [
       {
        "v": 140,
-       "why": "The income was below the level, so the pot gets smaller, not bigger."
+       "why": "You added the 50, but the income was below the level, so the pot gets smaller."
       },
       {
        "v": 50,
-       "why": "That’s the amount that leaves the pot. What’s left?"
+       "why": "You found the amount that leaves the pot. Now work out what’s left in it."
       },
       {
        "v": 90,
-       "why": "The pot has to fill the gap between 350 and 400."
+       "why": "The income is only 350, so the pot has to fill the gap up to 400."
       }
      ],
      "hint2": "How far is the income below the level?"
@@ -1280,12 +1280,12 @@ ICA.addUnit({
       {
        "t": "Medicine that a family member takes daily",
        "b": 0,
-       "why": "Health can’t wait for the next payday."
+       "why": "The family member’s health can’t wait for the next payday."
       },
       {
        "t": "Rent that is due tomorrow",
        "b": 0,
-       "why": "Being late can put your home at risk."
+       "why": "If the rent is late, you could lose your home."
       },
       {
        "t": "A new cover for a phone that works",
@@ -1295,17 +1295,17 @@ ICA.addUnit({
       {
        "t": "The bus pass that gets you to work",
        "b": 0,
-       "why": "Without it, the next income is at risk."
+       "why": "Without the bus pass, you can’t get to work, and you may lose your next income."
       },
       {
        "t": "A video subscription",
        "b": 1,
-       "why": "You may lose a few evenings of shows, but nothing you need to live."
+       "why": "If this payment is late, you may miss a few evenings of shows, but nothing you need to live."
       },
       {
        "t": "Food for the week",
        "b": 0,
-       "why": "It comes first in every plan."
+       "why": "Everyone has to eat, so food comes first in every plan."
       }
      ]
     },
@@ -1321,19 +1321,19 @@ ICA.addUnit({
       },
       {
        "t": "Decide what you can really pay on the 25th",
-       "why": "An offer is easier to accept than a problem."
+       "why": "It’s easier for people to say yes when you bring an offer, not only a problem."
       },
       {
        "t": "Call before the 25th, and offer a part now and a part later",
-       "why": "Early calls leave more choices open."
+       "why": "If you call early, you still have more choices."
       },
       {
        "t": "Ask for the new agreement in writing",
-       "why": "A message or a letter protects both sides."
+       "why": "With a message or a letter, both sides can prove what they agreed."
       },
       {
        "t": "Put the new date and amount into your plan",
-       "why": "Now the second part won’t surprise you."
+       "why": "When the second part is in your plan, it won’t surprise you."
       }
      ]
     },
@@ -1345,7 +1345,7 @@ ICA.addUnit({
      "answer": 68,
      "tol": 0,
      "unit": "%",
-     "why": "340 ÷ 500 × 100 = 68.",
+     "why": "Divide the must-pays by the income: 340 ÷ 500 × 100 = 68.",
      "wrongs": [
       {
        "v": 147,
@@ -1353,11 +1353,11 @@ ICA.addUnit({
       },
       {
        "v": 32,
-       "why": "That’s the share that is left. The question asks about the must-pays."
+       "why": "You found the share that’s left. The question asks about the must-pays."
       },
       {
        "v": 50,
-       "why": "That’s the number in the 50/30/20 rule, not this person’s real share."
+       "why": "50 is the number in the 50/30/20 rule. This person’s real share is different."
       }
      ]
     },
@@ -1371,31 +1371,31 @@ ICA.addUnit({
       {
        "t": "The rule divides income after tax into three parts.",
        "flag": false,
-       "why": "That’s what the rule does."
+       "why": "The sentence describes the rule correctly."
       },
       " ",
       {
        "t": "It’s easy to remember.",
        "flag": false,
-       "why": "Yes. That’s why many people know it."
+       "why": "The rule really is easy to remember, so many people know it."
       },
       " ",
       {
        "t": "It works for every income in every country.",
        "flag": true,
-       "why": "With a low income or high rents, must-pays can take far more than half."
+       "why": "If your income is low or rents are high, must-pays can take far more than half."
       },
       " ",
       {
        "t": "If your needs take more than half, you’re spending badly.",
        "flag": true,
-       "why": "Rent and food have a price. A high share may simply mean a low income or high prices."
+       "why": "You can’t choose the price of rent and food. A high share may only mean that the income is low or that prices are high."
       },
       " ",
       {
        "t": "You can use it to start thinking about your own numbers.",
        "flag": false,
-       "why": "That’s a fair use of the rule."
+       "why": "The rule is useful as a starting point, so this sentence is fine."
       }
      ]
     },
@@ -1714,19 +1714,19 @@ ICA.addUnit({
      "answer": 1.5,
      "tol": 0,
      "unit": "units",
-     "why": "54 ÷ 36 = 1.50.",
+     "why": "Divide the price by the months of use: 54 ÷ 36 = 1.50.",
      "wrongs": [
       {
        "v": 18,
-       "why": "You subtracted. Divide the price by the months."
+       "why": "You subtracted the months. Divide the price by the months."
       },
       {
        "v": 0.67,
-       "why": "You divided the wrong way around. It’s price ÷ months."
+       "why": "You divided the wrong way around. Divide the price by the months."
       },
       {
        "v": 4.5,
-       "why": "That would be right for 12 months. The backpack lasts 36."
+       "why": "You divided by 12 months, but the backpack lasts 36."
       }
      ]
     },
@@ -1738,20 +1738,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Pot A costs less for each month, because its price is lower",
-       "why": "20 ÷ 10 = 2, and 54 ÷ 36 = 1.50."
+       "why": "Pot A costs 20 ÷ 10 = 2 for each month, but pot B costs only 54 ÷ 36 = 1.50."
       },
       {
        "t": "Buying pot A shows that this person is bad with money and never plans ahead",
-       "why": "It’s the pot that 25 units can buy."
+       "why": "This person has only 25 units, and pot A is the one they can pay for."
       },
       {
        "t": "Both pots cost the same if you use them each day",
-       "why": "The use is the same, but the monthly costs are 2 and 1.50."
+       "why": "You can use both in the same way, but they cost 2 and 1.50 for each month."
       },
       {
        "t": "Pot B costs less for each month, but pot A may be the sensible choice today",
        "ok": true,
-       "why": "2 units a month against 1.50. But dinner needs a pot tonight."
+       "why": "Pot A costs 2 units a month and pot B only 1.50. But this person has 25 units and needs a pot for dinner tonight."
       }
      ]
     },
@@ -1764,22 +1764,22 @@ ICA.addUnit({
       [
        "What stops working without it?",
        "How much of a need it is",
-       "A strong need stops something important."
+       "If something important stops without it, you need it very much."
       ],
       [
        "Is there a simpler version for the same job?",
        "Which part is a want",
-       "The part above the simple version is usually the want."
+       "What you pay above the simple version is usually the want."
       ],
       [
        "How do I feel about it a month later?",
        "Whether you value it",
-       "Value lasts longer than the moment of buying."
+       "If you value a thing, you’re still happy with it long after you bought it."
       ],
       [
        "What else could these units do?",
        "What you give up",
-       "That’s the opportunity cost."
+       "The other things you could do with the money are called the opportunity cost."
       ]
      ]
     },
@@ -1796,32 +1796,32 @@ ICA.addUnit({
       {
        "t": "“I can’t get to work without it.”",
        "b": 0,
-       "why": "Income depends on it."
+       "why": "This person’s income depends on getting to work."
       },
       {
        "t": "“The blue one matches my curtains.”",
        "b": 1,
-       "why": "Color is a nice extra."
+       "why": "A color that matches the curtains is a nice extra."
       },
       {
        "t": "“The doctor says that I have to take it daily.”",
        "b": 0,
-       "why": "Health depends on it."
+       "why": "This person’s health depends on it."
       },
       {
        "t": "“Everyone in my class has the new model.”",
        "b": 1,
-       "why": "The old one still does its job. The wish to belong is real too, but it’s not the phone that is needed."
+       "why": "The old phone still works. It’s natural to want to belong, but the new model isn’t needed for that."
       },
       {
        "t": "“We have to cook somewhere.”",
        "b": 0,
-       "why": "Food keeps life going."
+       "why": "People have to eat, so they need a place to cook."
       },
       {
        "t": "“I’d love a second one for the weekend.”",
        "b": 1,
-       "why": "The first one already does the job."
+       "why": "This person already has one that works."
       }
      ]
     },
@@ -1835,31 +1835,31 @@ ICA.addUnit({
       {
        "t": "I looked at last year and counted four weddings.",
        "flag": false,
-       "why": "Last year is a good guide."
+       "why": "It’s a good idea to look at last year, because this year will probably be similar."
       },
       " ",
       {
        "t": "I gave them a line in my budget.",
        "flag": false,
-       "why": "Now they won’t surprise the plan."
+       "why": "The events have their own line now, so they won’t surprise the plan."
       },
       " ",
       {
        "t": "For the next one I borrowed 200, because my cousin gave 200.",
        "flag": true,
-       "why": "Another person’s amount doesn’t know your income. The loan stays after the party."
+       "why": "The cousin’s gift has nothing to do with your income, and you’ll still have the loan after the party."
       },
       " ",
       {
        "t": "I helped with the cooking too.",
        "flag": false,
-       "why": "Time and work are gifts as well."
+       "why": "Time and work are gifts too, so this part is fine."
       },
       " ",
       {
        "t": "I’ll think about the next wedding when it comes.",
        "flag": true,
-       "why": "It has a date. A few units a month make it easier."
+       "why": "A wedding has a date, so you can plan for it. It’s easier if you save a few units a month."
       }
      ]
     },
@@ -1871,23 +1871,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write the lamp, its price and today’s date on your list",
-       "why": "The wish is safe there, and you can go home."
+       "why": "You won’t forget the lamp when it’s on your list, so you can go home."
       },
       {
        "t": "Wait about a week",
-       "why": "The strongest feeling has time to pass."
+       "why": "After about a week, the strongest feeling has had time to pass."
       },
       {
        "t": "Look at the list again: do you still want it?",
-       "why": "Some wishes stay, and some don’t."
+       "why": "You may still want the lamp, or you may have lost interest."
       },
       {
        "t": "Ask what else the money could do",
-       "why": "Now you compare two real choices."
+       "why": "Now you can compare the lamp with other things that you could do with the money."
       },
       {
        "t": "Buy it and enjoy it, or cross it out",
-       "why": "Both endings are fine, because you chose."
+       "why": "You can be happy with both decisions, because you chose calmly."
       }
      ]
     },
@@ -2243,19 +2243,19 @@ ICA.addUnit({
      "answer": 30,
      "tol": 0,
      "unit": "weeks",
-     "why": "180 ÷ 6 = 30.",
+     "why": "Divide the price by what you save each week: 180 ÷ 6 = 30.",
      "wrongs": [
       {
        "v": 174,
-       "why": "You subtracted 6 once. Find out how many sixes fit into 180."
+       "why": "You subtracted 6 only once. Find out how many sixes fit into 180."
       },
       {
        "v": 1080,
-       "why": "You multiplied. That would be a very expensive guitar."
+       "why": "You multiplied, but you need to divide the price by the weekly amount."
       },
       {
        "v": 3,
-       "why": "Check the zero: 6 × 3 is only 18."
+       "why": "Check the zero, because 6 × 3 is only 18."
       }
      ]
     },
@@ -2267,19 +2267,19 @@ ICA.addUnit({
      "answer": 150,
      "tol": 0,
      "unit": "units",
-     "why": "10 × 15 = 150. The person who takes the pot pays too.",
+     "why": "All ten members pay, including the one who takes the pot: 10 × 15 = 150.",
      "wrongs": [
       {
        "v": 135,
-       "why": "You left out one member. The one who receives the pot usually pays in as well."
+       "why": "You left out one member. The person who receives the pot usually pays in as well."
       },
       {
        "v": 25,
-       "why": "You added. Every one of the 10 members pays 15."
+       "why": "You added 10 and 15, but each of the 10 members pays 15."
       },
       {
        "v": 1500,
-       "why": "That’s all ten rounds together. The question asks about one round."
+       "why": "You added up all ten rounds. The question asks about only one."
       }
      ]
     },
@@ -2292,19 +2292,19 @@ ICA.addUnit({
       {
        "t": "A savings box that opens at the end",
        "ok": true,
-       "why": "You pay first and receive last."
+       "why": "You pay in every round and get everything back at the end, like money in a savings box."
       },
       {
        "t": "A loan that you pay back later",
-       "why": "That’s true for the member with the first turn."
+       "why": "The group is like a loan for the member with the first turn, who gets the money before paying it all."
       },
       {
        "t": "An investment that brings you a small profit",
-       "why": "You get back exactly what you paid."
+       "why": "You don’t make a profit, because you get back the same amount that you paid."
       },
       {
        "t": "An insurance against accidents",
-       "why": "The date is fixed. It doesn’t move for an accident."
+       "why": "Your turn has a fixed date. It doesn’t come earlier if you have an accident."
       }
      ]
     },
@@ -2321,32 +2321,32 @@ ICA.addUnit({
       {
        "t": "Everyone pays the same amount in each round",
        "b": 0,
-       "why": "That’s the basic rule."
+       "why": "In a rotating group, everyone normally pays the same amount."
       },
       {
        "t": "“Pay 100 now, and get 300 back in a month”",
        "b": 1,
-       "why": "The group only has what its members pay in. Where would the other 200 come from?"
+       "why": "The group has only the money that its members pay in, so ask where the other 200 would come from."
       },
       {
        "t": "The order was drawn from a bowl in front of everyone",
        "b": 0,
-       "why": "An open draw is one fair way to choose."
+       "why": "When everyone can see the draw, it’s a fair way to choose the order."
       },
       {
        "t": "You earn more if you bring in new people",
        "b": 1,
-       "why": "Money from new people isn’t profit. It ends when nobody new comes."
+       "why": "Money from new people isn’t profit, and it ends when nobody new comes."
       },
       {
        "t": "The notes are open to all members",
        "b": 0,
-       "why": "Open notes build trust."
+       "why": "When everyone can read the notes, the members can trust each other more."
       },
       {
        "t": "Nobody can tell you who keeps the money",
        "b": 1,
-       "why": "Never pay before you know this."
+       "why": "Never pay before you know who keeps the money."
       }
      ]
     },
@@ -2359,22 +2359,22 @@ ICA.addUnit({
       [
        "The last surprise was a taxi to a clinic",
        "The price of that ride",
-       "It covers a surprise that has really happened."
+       "This surprise has really happened, so it makes sense to save for one like it."
       ],
       [
        "The old bicycle breaks each winter",
        "The price of a normal repair",
-       "This cost will probably return."
+       "The bicycle will probably break again, so save enough for one repair."
       ],
       [
        "Work stops when it rains for days",
        "Food for one rainy week",
-       "It covers the days without pay."
+       "With this money, you can still buy food on the days without pay."
       ],
       [
        "The first small target is reached",
        "One month of rent",
-       "The next step can be bigger."
+       "You’ve reached the small target, so the next one can be bigger."
       ]
      ]
     },
@@ -2386,23 +2386,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Choose a picture: “the night train to my sister”",
-       "why": "A picture keeps you interested."
+       "why": "When you have a clear picture, you stay interested in the plan."
       },
       {
        "t": "Find out the price",
-       "why": "Without a price you can’t plan."
+       "why": "You can’t plan until you know the price."
       },
       {
        "t": "Choose a date",
-       "why": "Now you know how many weeks you have."
+       "why": "With a date, you know how many weeks you have."
       },
       {
        "t": "Divide the price by the number of weeks",
-       "why": "This gives the amount for each week."
+       "why": "The result is the amount that you need to put aside each week."
       },
       {
        "t": "Too much for one week? Move the date or make the plan smaller",
-       "why": "The plan should fit your life, not the other way around."
+       "why": "If the amount is too high, change the plan until it fits your life."
       }
      ]
     },
@@ -2771,20 +2771,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The balance shrinks from 100 units to 98, because prices went up",
-       "why": "The account shows 104. Only the buying power falls."
+       "why": "The account grows from 100 to 104 units. You only lose buying power."
       },
       {
        "t": "The balance and the buying power both grow",
-       "why": "Prices grew faster than the balance."
+       "why": "The balance grew, but prices grew faster, so the buying power fell."
       },
       {
        "t": "The balance grows, but it buys a little less than before",
        "ok": true,
-       "why": "104 units, while the same shopping now costs 106."
+       "why": "You now have 104 units, but the same shopping costs 106."
       },
       {
        "t": "Nothing changes, because the bank adjusts for prices",
-       "why": "Banks don’t usually do that for you."
+       "why": "Banks don’t usually adjust your balance when prices go up."
       }
      ]
     },
@@ -2796,19 +2796,19 @@ ICA.addUnit({
      "answer": 150,
      "tol": 0,
      "unit": "units",
-     "why": "200 − 100 = 100, and 100 + 50 = 150.",
+     "why": "The pot first falls by 100: 200 − 100 = 100. Then it rises by half of that: 100 + 50 = 150.",
      "wrongs": [
       {
        "v": 200,
-       "why": "The rise is 50% of the smaller pot, so it brings back only 50."
+       "why": "The rise is 50% of the smaller pot, so it brings back only 50 units."
       },
       {
        "v": 100,
-       "why": "That’s the pot after the fall. Now add the rise."
+       "why": "You found the pot after the fall. Now add the rise."
       },
       {
        "v": 250,
-       "why": "First the pot falls, and only then does it rise."
+       "why": "You forgot that the pot falls first. It rises only after that."
       }
      ]
     },
@@ -2825,27 +2825,27 @@ ICA.addUnit({
       {
        "t": "Rent for next month",
        "b": 0,
-       "why": "You need the full amount on one day."
+       "why": "You need the full amount on one day, so it can’t go down before then."
       },
       {
        "t": "Money for a life after work, in 30 years",
        "b": 1,
-       "why": "There may be time to recover from bad years. It’s still a risk."
+       "why": "In 30 years, there may be time to recover from bad years, but there’s still a risk."
       },
       {
        "t": "An emergency fund",
        "b": 0,
-       "why": "A surprise doesn’t wait for a good market."
+       "why": "You may need the money on any day, even when the market is down."
       },
       {
        "t": "A school fee in four months",
        "b": 0,
-       "why": "Four months is too short to wait for a recovery."
+       "why": "If the money loses value, four months may be too short for it to recover."
       },
       {
        "t": "A gift for a newborn that will be opened at age 20",
        "b": 1,
-       "why": "Twenty years is a long time. Losses are still possible."
+       "why": "Twenty years is a long time, but losses are still possible."
       }
      ]
     },
@@ -2857,19 +2857,19 @@ ICA.addUnit({
      "answer": 100,
      "tol": 0,
      "unit": "units",
-     "why": "2% of 5,000 is 5,000 ÷ 100 × 2 = 100.",
+     "why": "Find 1% first and then double it: 5,000 ÷ 100 × 2 = 100.",
      "wrongs": [
       {
        "v": 10,
-       "why": "Check the zeros: 1% of 5,000 is 50."
+       "why": "Check the zeros. 1% of 5,000 is already 50."
       },
       {
        "v": 1000,
-       "why": "That would be 20%."
+       "why": "1,000 units would be 20% of the fund."
       },
       {
        "v": 2,
-       "why": "The 2 is a percent, not an amount in units."
+       "why": "The 2 is a percentage. Work out how many units 2% of 5,000 is."
       }
      ]
     },
@@ -2882,22 +2882,22 @@ ICA.addUnit({
       [
        "A public pension for all older residents, whatever work they did",
        "From taxes",
-       "No work history is needed."
+       "All older residents get this pension, even if they’ve never had a paid job."
       ],
       [
        "This month’s contributions from workers pay this month’s pensioners",
        "From today’s workers",
-       "It’s a promise between generations."
+       "Workers pay for today’s pensioners, and later, younger workers will pay for them."
       ],
       [
        "An employer and a worker both pay into the worker’s fund",
        "From your job",
-       "The fund grows or falls with its investments."
+       "The money in the fund is invested, so it grows or falls with those investments."
       ],
       [
        "A daughter cooks for her father and gives him a room",
        "From family and community",
-       "Support isn’t always money."
+       "The daughter gives her father food and a room, so support isn’t always money."
       ]
      ]
     },
@@ -2911,37 +2911,37 @@ ICA.addUnit({
       {
        "t": "Our office is open from Monday to Friday.",
        "flag": false,
-       "why": "Opening hours tell you nothing bad or good."
+       "why": "The opening hours don’t tell you anything good or bad about the offer."
       },
       " ",
       {
        "t": "You will earn 10% every month, guaranteed.",
        "flag": true,
-       "why": "Nobody can guarantee growth like this."
+       "why": "Nobody can guarantee that your money will grow like this."
       },
       " ",
       {
        "t": "Prices can go down as well as up.",
        "flag": false,
-       "why": "A true and useful sentence."
+       "why": "The sentence is true, and it’s useful to know."
       },
       " ",
       {
        "t": "There is absolutely no risk.",
        "flag": true,
-       "why": "High profit without risk doesn’t exist."
+       "why": "If an offer promises a high profit, there’s always a risk."
       },
       " ",
       {
        "t": "The total fee is 0.6% a year, and you’ll get it in writing.",
        "flag": false,
-       "why": "A clear answer about fees is a good sign. You still need to check the company."
+       "why": "It’s a good sign when a company answers clearly about fees. You still need to check the company."
       },
       " ",
       {
        "t": "The offer ends tonight, so don’t wait to ask your family.",
        "flag": true,
-       "why": "Hurry and secrecy keep you from checking."
+       "why": "They want you to hurry and not ask anyone, so that you don’t check the offer."
       }
      ]
     },
@@ -3338,22 +3338,22 @@ ICA.addUnit({
       [
        "A prepaid card",
        "Before you buy",
-       "You load it first."
+       "You load money onto the card first, and then you can use it."
       ],
       [
        "A debit card",
        "When you buy, or soon after",
-       "It comes out of your own account."
+       "The money comes out of your own account."
       ],
       [
        "A credit card",
        "Later, when you pay the bill",
-       "Until then, you owe the card company."
+       "You owe the card company the money until you pay the bill."
       ],
       [
        "Buy now, pay later in four parts",
        "A little at each of four dates",
-       "It’s a loan, cut into pieces."
+       "You’re taking a loan and paying it back in four parts."
       ]
      ]
     },
@@ -3365,19 +3365,19 @@ ICA.addUnit({
      "answer": 2880,
      "tol": 0,
      "unit": "pesos",
-     "why": "100 − 4 = 96, and 96 × 30 = 2,880.",
+     "why": "Take the fee off first: 100 − 4 = 96. Then exchange the rest: 96 × 30 = 2,880.",
      "wrongs": [
       {
        "v": 3000,
-       "why": "You forgot the fee. Only 96 units are exchanged."
+       "why": "You forgot the fee. The service exchanges only 96 units."
       },
       {
        "v": 2996,
-       "why": "The fee is in units, so take it off before you exchange."
+       "why": "The fee is in units, so take it off before you exchange the money."
       },
       {
        "v": 3120,
-       "why": "The fee makes the amount smaller. Subtract it."
+       "why": "You added the fee, but it makes the amount smaller. Subtract it."
       }
      ]
     },
@@ -3389,20 +3389,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Is there a fee, yes or no?",
-       "why": "A service without a fee can hide its cost in the rate."
+       "why": "A service without a fee can still hide its cost in the exchange rate."
       },
       {
        "t": "If I pay 200 today, how much arrives?",
        "ok": true,
-       "why": "The answer includes the fee and the exchange rate."
+       "why": "The answer includes both the fee and the exchange rate."
       },
       {
        "t": "How many customers do you have?",
-       "why": "Many customers don’t make your transfer cheaper."
+       "why": "Your transfer doesn’t get cheaper when a service has many customers."
       },
       {
        "t": "Is the app free to download from the store?",
-       "why": "The app’s price isn’t the price of a transfer."
+       "why": "A free app can still charge you for a transfer."
       }
      ]
     },
@@ -3414,23 +3414,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask the seller for the number, and type it in",
-       "why": "Take the number from the person, and not from a random message."
+       "why": "Take the number from the seller, not from a message that someone sent you."
       },
       {
        "t": "Read the name and amount on the screen",
-       "why": "This is your last chance to see a mistake."
+       "why": "This is your last chance to notice a mistake."
       },
       {
        "t": "Enter your PIN, and cover the keys",
-       "why": "Only you should know it."
+       "why": "Cover the keys, because only you should know your PIN."
       },
       {
        "t": "Wait until the seller says that the money is there",
-       "why": "The seller should look at the balance."
+       "why": "The seller should look at the balance to be sure."
       },
       {
        "t": "Take your shopping, and keep the receipt",
-       "why": "The payment is complete. The receipt helps if there’s a problem later."
+       "why": "The payment is complete now. Keep the receipt in case there’s a problem later."
       }
      ]
     },
@@ -3447,32 +3447,32 @@ ICA.addUnit({
       {
        "t": "1 unit for each withdrawal",
        "b": 0,
-       "why": "You pay it every time."
+       "why": "You pay this fee every time you take out money."
       },
       {
        "t": "The balance is insured up to a limit if the bank fails",
        "b": 1,
-       "why": "That’s deposit insurance."
+       "why": "If the bank fails, deposit insurance pays your money back up to the limit."
       },
       {
        "t": "3 units a month if the balance is below 100",
        "b": 0,
-       "why": "A minimum-balance fee hits people with little money."
+       "why": "This is a minimum-balance fee, and people with little money have to pay it most often."
       },
       {
        "t": "A number that you can call at night to block a lost card",
        "b": 1,
-       "why": "It can stop a thief quickly."
+       "why": "If you block a lost card quickly, a thief can’t use it for long."
       },
       {
        "t": "2% extra for payments in another currency",
        "b": 0,
-       "why": "It makes a trip or an online order more expensive."
+       "why": "With this fee, you pay more on a trip or for an online order."
       },
       {
        "t": "The central bank’s website lists the company as licensed",
        "b": 1,
-       "why": "Someone checks its rules."
+       "why": "When a company is licensed, someone checks that it follows the rules."
       }
      ]
     },
@@ -3486,31 +3486,31 @@ ICA.addUnit({
       {
        "t": "I’m happy that I can help.",
        "flag": false,
-       "why": "Warm and true."
+       "why": "The sentence is warm and true, and it doesn’t promise anything."
       },
       " ",
       {
        "t": "I’ll always send 100, whatever happens.",
        "flag": true,
-       "why": "A weak month will come. Name an amount for that month too."
+       "why": "There will be a weak month some day. Name an amount for that month too."
       },
       " ",
       {
        "t": "In a normal month, I can send 40.",
        "flag": false,
-       "why": "A clear amount."
+       "why": "The relatives learn a clear amount, and it’s only for a normal month."
       },
       " ",
       {
        "t": "If I earn less, I’ll send 20 and tell you by the 25th.",
        "flag": false,
-       "why": "Now everyone can plan."
+       "why": "The relatives know the smaller amount and the date, so everyone can plan."
       },
       " ",
       {
        "t": "Of course I’ll also pay for the new roof.",
        "flag": true,
-       "why": "That’s a big cost without a number or a date. Talk about it first."
+       "why": "A roof is a big cost, and there’s no number or date here. Talk about it first."
       }
      ]
     },
@@ -3931,19 +3931,19 @@ ICA.addUnit({
      "answer": 460,
      "tol": 0,
      "unit": "units",
-     "why": "200 + 140 + 30 + 25 + 50 + 15 = 460.",
+     "why": "Add all six costs: 200 + 140 + 30 + 25 + 50 + 15 = 460.",
      "wrongs": [
       {
        "v": 445,
-       "why": "The 15 for fun is missing."
+       "why": "You left out the 15 for fun."
       },
       {
        "v": 410,
-       "why": "The 50 that is sent home is missing. It’s part of the plan."
+       "why": "You left out the 50 that is sent home. It’s part of the plan too."
       },
       {
        "v": 435,
-       "why": "The 25 for transport is missing."
+       "why": "You left out the 25 for transport."
       }
      ]
     },
@@ -3955,20 +3955,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "`=SUM(B2:B10)`",
-       "why": "This adds the income to the costs."
+       "why": "The range starts at B2, so the formula adds the income to the costs."
       },
       {
        "t": "`=SUM(B3-B10)`",
-       "why": "A minus sign subtracts one cell from another. You need a colon."
+       "why": "With a minus sign, the sheet subtracts one cell from another. You need a colon."
       },
       {
        "t": "`=B3+B10`",
-       "why": "This adds only two of the eight costs."
+       "why": "The formula adds only two of the eight costs."
       },
       {
        "t": "`=SUM(B3:B10)`",
        "ok": true,
-       "why": "It starts at the first cost and ends at the last one."
+       "why": "The range starts at the first cost and ends at the last one."
       }
      ]
     },
@@ -3980,19 +3980,19 @@ ICA.addUnit({
      "answer": -16,
      "tol": 0,
      "unit": "units",
-     "why": "104 − 120 = −16. You spent 16 less than planned.",
+     "why": "104 − 120 = −16, so you spent 16 units less than you planned.",
      "wrongs": [
       {
        "v": 16,
-       "why": "The size is right, but check the direction: actual minus plan is negative here."
+       "why": "The number is right, but check the direction. Here, actual minus plan is negative."
       },
       {
        "v": 224,
-       "why": "You added the two numbers. The difference needs a minus."
+       "why": "You added the two numbers, but you need to subtract."
       },
       {
        "v": -24,
-       "why": "Check the subtraction: from 104 to 120, it’s 16."
+       "why": "Check the subtraction. From 104 to 120, it’s 16."
       }
      ]
     },
@@ -4004,23 +4004,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Draw the columns and write the names of the lines",
-       "why": "First you need a place for each number."
+       "why": "You need a place for each number before you can write any."
       },
       {
        "t": "Fill in the plan column at the start of the month",
-       "why": "The plan comes before the spending."
+       "why": "Write the plan before you start spending."
       },
       {
        "t": "Add up the plan, and find out what’s left",
-       "why": "If it’s below zero, you can still change something."
+       "why": "If the result is below zero, you can still change something."
       },
       {
        "t": "Write the real numbers from your money log",
-       "why": "That happens during the month or at the end of it."
+       "why": "You do this during the month or at the end of it."
       },
       {
        "t": "Work out the differences, and choose one thing to change",
-       "why": "Now the old month helps the new one."
+       "why": "Now you can use what you learned from the old month in the new one."
       }
      ]
     },
@@ -4037,32 +4037,32 @@ ICA.addUnit({
       {
        "t": "Money in: +30",
        "b": 0,
-       "why": "More came in."
+       "why": "You received 30 more than you planned."
       },
       {
        "t": "Energy: +14",
        "b": 1,
-       "why": "The cost was higher than planned."
+       "why": "Energy cost more than you planned, so less money is left."
       },
       {
        "t": "Food: −9",
        "b": 0,
-       "why": "The cost was lower than planned."
+       "why": "Food cost less than you planned, so more money is left."
       },
       {
        "t": "Money in: −25",
        "b": 1,
-       "why": "Less came in than planned."
+       "why": "You received 25 less than you planned."
       },
       {
        "t": "Transport: +6",
        "b": 1,
-       "why": "A higher cost leaves less."
+       "why": "Transport cost more than you planned, so less money is left."
       },
       {
        "t": "Fun and gifts: −4",
        "b": 0,
-       "why": "You spent 4 less. Perhaps you’ll use them next month."
+       "why": "You spent 4 less than you planned. Perhaps you’ll use them next month."
       }
      ]
     },
@@ -4076,31 +4076,31 @@ ICA.addUnit({
       {
        "t": "I made the fun line 12 units smaller.",
        "flag": false,
-       "why": "That’s a real change of 12."
+       "why": "The plan really costs 12 units less now, so this step helps."
       },
       " ",
       {
        "t": "I wrote a higher income, so that the table shows 0.",
        "flag": true,
-       "why": "The table looks fine, but the money won’t come."
+       "why": "The table looks fine now, but the money won’t come."
       },
       " ",
       {
        "t": "I asked if the school fee can be paid in two parts.",
        "flag": false,
-       "why": "It moves a cost, and it’s agreed."
+       "why": "Part of the fee moves to a later date, and the school knows about it, so this is fine."
       },
       " ",
       {
        "t": "I left out the electricity bill.",
        "flag": true,
-       "why": "The bill will come even if it isn’t in the table."
+       "why": "The electricity bill will still come, even if it isn’t in the table."
       },
       " ",
       {
        "t": "I took 18 units from the pot that I filled in a good month.",
        "flag": false,
-       "why": "That’s what the pot is for. 12 + 18 = 30."
+       "why": "The pot is there for weak months. Together with the 12 units from the fun line, 12 + 18 = 30."
       }
      ]
     },
@@ -4175,19 +4175,19 @@ ICA.addUnit({
     {
      "t": "Your money changed its place, and it’s still yours",
      "ok": true,
-     "why": "For example, from your wallet to your savings tin."
+     "why": "For example, you put money from your wallet into your savings tin."
     },
     {
      "t": "You paid for a bus, a train or a taxi",
-     "why": "That’s money out."
+     "why": "You’ve spent this money, so it’s “out”."
     },
     {
      "t": "You changed the date of a payment",
-     "why": "The date doesn’t change who the money belongs to."
+     "why": "The money still belongs to the same person if you only change the date."
     },
     {
      "t": "You gave money to a relative who lives far away",
-     "why": "It has left you, so it’s money out."
+     "why": "The money has left you, so it’s “out”."
     }
    ]
   },
@@ -4199,20 +4199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut your spending on food by half",
-     "why": "Then you’d see an unusual week."
+     "why": "If you changed your spending now, you’d see an unusual week."
     },
     {
      "t": "Write only what costs more than 20 units",
-     "why": "Small costs repeat, and they can add up."
+     "why": "You pay small costs again and again, and they can add up."
     },
     {
      "t": "Look for all your receipts from last year",
-     "why": "That’s a lot of work before you’ve even started."
+     "why": "You’d have a lot of work before you’ve even started your log."
     },
     {
      "t": "Spend as usual, and write it down",
      "ok": true,
-     "why": "A normal week gives you a true picture."
+     "why": "When you spend as usual, the log gives you a true picture."
     }
    ]
   },
@@ -4224,20 +4224,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "25 units",
-     "why": "You forgot to subtract the 20 that moved."
+     "why": "You forgot to subtract the 20 units that moved."
     },
     {
      "t": "5 units",
      "ok": true,
-     "why": "50 + 200 − 170 − 20 = 60, and 60 − 55 = 5."
+     "why": "There should be 50 + 200 − 170 − 20 = 60 in the wallet. You counted 55, so 60 − 55 = 5 are unknown."
     },
     {
      "t": "45 units",
-     "why": "You left out part of the money. Add the 50 from the start."
+     "why": "You left out part of the money. Add the 50 units from the start."
     },
     {
      "t": "0 units",
-     "why": "The calculation gives 60, but the count gives 55."
+     "why": "The two numbers don’t match. The calculation gives 60, but you counted 55."
     }
    ]
   },
@@ -4249,20 +4249,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Banks don’t write the correct amount",
-     "why": "The amount is normally right. The purpose is missing."
+     "why": "The amount is normally right, but the history doesn’t say what the money was for."
     },
     {
      "t": "Cash isn’t real spending until the next month",
-     "why": "Cash counts on the day you spend it."
+     "why": "You write down cash on the day when you spend it."
     },
     {
      "t": "It doesn’t show what the cash paid for",
      "ok": true,
-     "why": "The 60 could be food, a gift or a repair."
+     "why": "The person may have spent the 60 on food, a gift or a repair."
     },
     {
      "t": "Taking out cash means that the money is lost",
-     "why": "It only moved from the bank to your wallet."
+     "why": "The money isn’t lost. It only moved from the bank to the wallet."
     }
    ]
   },
@@ -4275,19 +4275,19 @@ ICA.addUnit({
     {
      "t": "What was different in April?",
      "ok": true,
-     "why": "Guests, a festival, higher prices or a mistake could all explain it."
+     "why": "Perhaps there were guests or a festival, prices went up, or somebody made a mistake."
     },
     {
      "t": "How can I get back to 90 as fast as possible?",
-     "why": "First find out why it changed. The 150 may make sense."
+     "why": "First find out why the number changed. There may be a good reason for the 150."
     },
     {
      "t": "Which day should I stop writing?",
-     "why": "The surprise is a good reason to continue."
+     "why": "The surprise is a good reason to go on writing."
     },
     {
      "t": "Why is my log always wrong?",
-     "why": "Nothing shows that it’s wrong. Costs change."
+     "why": "The log may be right, because costs change from month to month."
     }
    ]
   },
@@ -4299,20 +4299,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Small coins that fall out of a pocket",
-     "why": "These would show in the weekly count."
+     "why": "The family would notice missing coins in the weekly count."
     },
     {
      "t": "Money that moved to a tin",
-     "why": "The log balances, so moved money is counted."
+     "why": "The log balances, so the family has already counted the moved money."
     },
     {
      "t": "The bus fares for one day in each week",
-     "why": "A missing fare would show as unknown."
+     "why": "A missing fare would show up as an unknown amount."
     },
     {
      "t": "A lumpy cost, such as school fees",
      "ok": true,
-     "why": "A normal week doesn’t show costs that come once a year."
+     "why": "School fees come only once a year, so the family doesn’t see them in a normal week."
     }
    ]
   },
@@ -4324,7 +4324,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Low numbers are easier to add",
-     "why": "That may be true, but it isn’t the reason."
+     "why": "Low numbers may be easier to add, but the plan isn’t safer because of that."
     },
     {
      "t": "An average is always calculated wrongly",
@@ -4333,11 +4333,11 @@ ICA.addUnit({
     {
      "t": "In a weak month, the plan still works",
      "ok": true,
-     "why": "And in a better month, you have something extra."
+     "why": "The plan works even when little money comes in. In a better month, you have something extra."
     },
     {
      "t": "Banks only accept plans that use the lowest month",
-     "why": "Your budget is for you. A bank doesn’t have to accept it."
+     "why": "You make the budget for yourself, so a bank doesn’t have to accept it."
     }
    ]
   },
@@ -4350,19 +4350,19 @@ ICA.addUnit({
     {
      "t": "The extra from good months",
      "ok": true,
-     "why": "It fills the gap when a weak month comes."
+     "why": "You put the extra money into the pot, and it fills the gap when a weak month comes."
     },
     {
      "t": "The money for the most urgent bills",
-     "why": "Those are paid first, from this month’s money."
+     "why": "You pay urgent bills first, from this month’s money."
     },
     {
      "t": "Everything that is left after a weak month",
-     "why": "A weak month takes money out of the pot."
+     "why": "In a weak month, you take money out of the pot."
     },
     {
      "t": "A fixed 20% of your income",
-     "why": "That’s from the 50/30/20 rule. The pot follows your income."
+     "why": "The 20% comes from the 50/30/20 rule. What you put in the pot depends on what you earn that month."
     }
    ]
   },
@@ -4374,20 +4374,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The household is 70 short",
-     "why": "The pot got 60 and 20 in the first two months, so it can help."
+     "why": "The household put 60 and 20 into the pot in the first two months, so the pot can help."
     },
     {
      "t": "The pot pays 70, and 10 are left in it",
      "ok": true,
-     "why": "60 + 20 = 80, and 80 − 70 = 10."
+     "why": "The pot has 60 + 20 = 80 after two months. It pays the missing 70, so 80 − 70 = 10 are left."
     },
     {
      "t": "The pot grows from 80 to 150 units",
-     "why": "Month three is below the level, so the pot gets smaller."
+     "why": "The income in month three is below the level, so the pot gets smaller."
     },
     {
      "t": "The pot pays 80 and is empty again",
-     "why": "The gap is only 500 − 430 = 70."
+     "why": "The pot doesn’t have to pay all 80, because only 500 − 430 = 70 are missing."
     }
    ]
   },
@@ -4399,20 +4399,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "25 units",
-     "why": "That’s the number of days."
+     "why": "25 is the number of working days. Divide the must-pays by it."
     },
     {
      "t": "14 units",
      "ok": true,
-     "why": "350 ÷ 25 = 14."
+     "why": "Divide the must-pays by the working days: 350 ÷ 25 = 14."
     },
     {
      "t": "About 12 units",
-     "why": "That’s 350 ÷ 30. The cook is paid on 25 days."
+     "why": "You divided 350 by 30, but the cook is paid on only 25 days."
     },
     {
      "t": "17.50 units",
-     "why": "That would be 350 ÷ 20."
+     "why": "You’d get 17.50 with 20 working days, but the cook has 25."
     }
    ]
   },
@@ -4424,20 +4424,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The family should cut its must-pays to 50% this month",
-     "why": "Rent and food can’t shrink on command."
+     "why": "The family can’t make rent and food cheaper just because an app says so."
     },
     {
      "t": "The app proves that the family wastes money",
-     "why": "A share says nothing about waste."
+     "why": "The percentage doesn’t show whether the family wastes anything."
     },
     {
      "t": "The app’s rule may not fit this family’s income and prices",
      "ok": true,
-     "why": "Look at the family’s own numbers and how they change."
+     "why": "It’s more useful to look at the family’s own numbers and how they change."
     },
     {
      "t": "The family should stop using any kind of budget",
-     "why": "Its own share is useful. Only the red label isn’t."
+     "why": "The family can still learn from its own percentage, even if the red label doesn’t help."
     }
    ]
   },
@@ -4450,7 +4450,7 @@ ICA.addUnit({
     {
      "t": "Its pot can grow before a weak month comes",
      "ok": true,
-     "why": "A lower level leaves more in the pot in the good months."
+     "why": "With a lower level, more money goes into the pot in the good months."
     },
     {
      "t": "It brings in more income in a year",
@@ -4462,7 +4462,7 @@ ICA.addUnit({
     },
     {
      "t": "It makes all weak months disappear",
-     "why": "Weak months still come. The pot makes them easier."
+     "why": "Weak months will still come, but they’re easier with money in the pot."
     }
    ]
   },
@@ -4474,20 +4474,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Price × months of use",
-     "why": "That makes the number bigger the longer it lasts."
+     "why": "If you multiply, the number gets bigger the longer the thing lasts."
     },
     {
      "t": "Price ÷ months of use",
      "ok": true,
-     "why": "A 60-unit coat worn for 30 months costs 2 a month."
+     "why": "For example, a coat for 60 units that you wear for 30 months costs 2 a month."
     },
     {
      "t": "Months of use ÷ price",
-     "why": "That gives months for each unit of money."
+     "why": "You’d find out how many months you get for each unit of money."
     },
     {
      "t": "Price − months of use",
-     "why": "You can’t subtract months from money."
+     "why": "You can’t subtract months from an amount of money."
     }
    ]
   },
@@ -4499,20 +4499,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The fee for paying late",
-     "why": "That’s a late fee."
+     "why": "What you pay for being late is called a late fee."
     },
     {
      "t": "The discount that you get on the last day of a sale",
-     "why": "That’s a lower price, not a cost."
+     "why": "A discount makes the price lower, so it isn’t a cost."
     },
     {
      "t": "The best thing that you give up when you choose something",
      "ok": true,
-     "why": "20 units for a ticket can’t also buy a book."
+     "why": "If you spend 20 units on a ticket, you can’t also buy a book with them."
     },
     {
      "t": "The price of a job interview",
-     "why": "The word isn’t about jobs."
+     "why": "“Opportunity” here means another way to use your money. It has nothing to do with jobs."
     }
    ]
   },
@@ -4525,19 +4525,19 @@ ICA.addUnit({
     {
      "t": "1 unit",
      "ok": true,
-     "why": "45 ÷ 15 = 3, and 80 ÷ 40 = 2."
+     "why": "Jacket A costs 45 ÷ 15 = 3 for each month, and jacket B costs 80 ÷ 40 = 2."
     },
     {
      "t": "2 units",
-     "why": "That’s the monthly cost of B, not the difference."
+     "why": "You found the monthly cost of B. The question asks for the difference."
     },
     {
      "t": "35 units",
-     "why": "That’s the difference between the two prices."
+     "why": "You found the difference between the two prices. Divide each price by the months first."
     },
     {
      "t": "3 units",
-     "why": "That’s the monthly cost of A."
+     "why": "You found the monthly cost of A. The question asks for the difference."
     }
    ]
   },
@@ -4549,20 +4549,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "0 units",
-     "why": "The price is inside the monthly payments."
+     "why": "You do pay for the phone, but the price is hidden in the monthly payments."
     },
     {
      "t": "600 units",
-     "why": "That’s the whole contract: 25 × 24. Part of it is the plan."
+     "why": "You found the cost of the whole contract: 25 × 24. Part of that pays for the plan."
     },
     {
      "t": "10 units",
-     "why": "That’s the extra for one month only."
+     "why": "You found the extra cost for only one month."
     },
     {
      "t": "240 units",
      "ok": true,
-     "why": "10 more a month × 24 months = 240."
+     "why": "You pay 10 more each month, and 10 × 24 months = 240."
     }
    ]
   },
@@ -4574,20 +4574,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A choir is always a need, and a subscription is always a want",
-     "why": "It depends on the person. The words aren’t fixed to things."
+     "why": "The same thing can be a need for one person and a want for another."
     },
     {
      "t": "The cut costs no joy, and the fee pays for something they value",
      "ok": true,
-     "why": "They looked at what each unit does for them."
+     "why": "The person never uses the subscription, but the choir is important to them."
     },
     {
      "t": "Small amounts never matter in a budget",
-     "why": "They can add up. The reason here is value."
+     "why": "Small amounts can add up. This person keeps the choir fee because they value the choir."
     },
     {
      "t": "Fees are cheaper than subscriptions for all people",
-     "why": "Nothing here says so."
+     "why": "The text doesn’t say this, and it isn’t true for everybody."
     }
    ]
   },
@@ -4599,20 +4599,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You waste money every single week.”",
-     "why": "They may not have 22 units on one day."
+     "why": "The family may not have 22 units on one day."
     },
     {
      "t": "“The small packet is cheaper, because 3 is less than 22.”",
-     "why": "Compare the price for 1 kg: 3 against 2.20."
+     "why": "Compare the price for 1 kg. It’s 3 for the small packet, but only 2.20 for the bag."
     },
     {
      "t": "“The bag is cheaper for each kilo. Could you share one with a neighbor?”",
      "ok": true,
-     "why": "It gives a fact and a way around the 22 units."
+     "why": "The family learns a fact and also gets an idea for how to pay the 22 units."
     },
     {
      "t": "“Rice is a want, so buy less of it.”",
-     "why": "Food is a need, and nobody asked about eating less."
+     "why": "Food is a need, and the family didn’t ask how to eat less."
     }
    ]
   },
@@ -4624,20 +4624,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Birthday gifts for family and friends",
-     "why": "A birthday has a date, so it can have its own line."
+     "why": "You know the date of a birthday, so gifts can have their own line in the budget."
     },
     {
      "t": "The rent that is due on the first day of each month",
-     "why": "Rent is a normal monthly cost."
+     "why": "You pay rent every month, so it’s a normal cost that you can plan."
     },
     {
      "t": "Buying shares when the price falls",
-     "why": "Money for emergencies should be ready and safe."
+     "why": "Money for emergencies should be ready and safe, and shares can lose value."
     },
     {
      "t": "Costs that you couldn’t plan",
      "ok": true,
-     "why": "For example, a sudden repair or a week without work."
+     "why": "The fund could pay for a sudden repair or help you through a week without work."
     }
    ]
   },
@@ -4649,20 +4649,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "All members share the pot equally",
-     "why": "Then everyone would only get their own payment back."
+     "why": "If all members shared the pot, everyone would only get their own payment back."
     },
     {
      "t": "One member takes the whole pot",
      "ok": true,
-     "why": "The turn moves on until everyone has had it."
+     "why": "In the next round another member takes the pot, until everyone has had it."
     },
     {
      "t": "The oldest member keeps it until the end",
-     "why": "Each round has its own receiver."
+     "why": "A different member receives the pot in each round."
     },
     {
      "t": "A bank pays out the interest",
-     "why": "A simple rotating group has no interest."
+     "why": "A simple rotating group doesn’t pay any interest."
     }
    ]
   },
@@ -4674,20 +4674,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Paid 120, and nothing to come",
-     "why": "That’s the total after all twelve months."
+     "why": "You’ll have paid 120 only after all twelve months."
     },
     {
      "t": "Paid 30, and nothing to come",
-     "why": "You received the pot early, so the others still count on you."
+     "why": "You received the pot early, but the others still count on your payments."
     },
     {
      "t": "Paid 30, and 90 to come",
      "ok": true,
-     "why": "3 × 10 = 30, and the 9 other rounds cost 90."
+     "why": "By month 3 you’ve paid 3 × 10 = 30, and the 9 other rounds cost another 90."
     },
     {
      "t": "Paid 10, and 110 to come",
-     "why": "By month 3, you’ve paid three times."
+     "why": "You counted only one payment, but by month 3 you’ve paid three times."
     }
    ]
   },
@@ -4700,19 +4700,19 @@ ICA.addUnit({
     {
      "t": "Go 12 weeks later",
      "ok": true,
-     "why": "42 weeks × 5 = 210."
+     "why": "You’d have 42 weeks, and 42 × 5 = 210."
     },
     {
      "t": "Go 5 weeks later",
-     "why": "35 weeks × 5 = 175. That’s not enough yet."
+     "why": "You’d have 35 weeks, but 35 × 5 = 175 isn’t enough yet."
     },
     {
      "t": "Find a trip for 180 units",
-     "why": "30 weeks × 5 = 150, so 180 is still too much."
+     "why": "In 30 weeks you save 30 × 5 = 150, so 180 is still too much."
     },
     {
      "t": "Put aside 6 units a week",
-     "why": "30 weeks × 6 = 180. You’d need 7."
+     "why": "In 30 weeks you’d save 30 × 6 = 180. You’d need to put aside 7 a week."
     }
    ]
   },
@@ -4724,20 +4724,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You’re right. I should have waited with the tooth.”",
-     "why": "Pain and health are good reasons to use it."
+     "why": "Pain and health are good reasons to use the fund."
     },
     {
      "t": "“Next time, I’ll save only for nice things.”",
-     "why": "Then the next surprise could become a loan."
+     "why": "Without an emergency fund, you might have to borrow money for the next surprise."
     },
     {
      "t": "“I’ll only start again when I can save 60 at once.”",
-     "why": "Small steps worked the first time too."
+     "why": "You saved the first 60 units in small steps, and you can do that again."
     },
     {
      "t": "“It did its job. The tooth didn’t become a debt.”",
      "ok": true,
-     "why": "The fund is meant to be used."
+     "why": "You saved this money for a surprise like the tooth, so it’s right to use it."
     }
    ]
   },
@@ -4749,7 +4749,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Why does it take two whole weeks?",
-     "why": "The time isn’t the problem. The promise is."
+     "why": "Two weeks isn’t the problem. Look at what they promise you."
     },
     {
      "t": "Where do the extra 30 units come from?",
@@ -4758,11 +4758,11 @@ ICA.addUnit({
     },
     {
      "t": "Can I pay with a different card?",
-     "why": "The way of paying doesn’t explain the profit."
+     "why": "You still wouldn’t know how they can pay you a profit."
     },
     {
      "t": "Is “tanda” spelled correctly on the page?",
-     "why": "A correct word can still be used for a trick."
+     "why": "People can spell a word correctly and still use it for a trick."
     }
    ]
   },
@@ -4775,19 +4775,19 @@ ICA.addUnit({
     {
      "t": "The amount stays the same, but it buys less",
      "ok": true,
-     "why": "Prices rise around it."
+     "why": "The same money is still in the tin, but prices have gone up."
     },
     {
      "t": "The amount in the tin gets smaller each year",
-     "why": "The coins are all still there."
+     "why": "All the coins are still in the tin."
     },
     {
      "t": "It has no effect on cash, only on bank accounts",
-     "why": "Cash loses buying power too."
+     "why": "Cash loses buying power too when prices rise."
     },
     {
      "t": "It makes the money worth more after some years",
-     "why": "Rising prices do the opposite."
+     "why": "When prices rise, you can buy less with the same money."
     }
    ]
   },
@@ -4799,20 +4799,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Moving all your money to the thing that grew most",
-     "why": "That’s one basket, chosen by looking backward."
+     "why": "You’d put everything in one basket, and you’d choose it by looking at the past."
     },
     {
      "t": "Paying a company to remove all risk",
-     "why": "Nobody can remove all risk."
+     "why": "No company can remove all risk."
     },
     {
      "t": "Checking the price of your shares every day",
-     "why": "Looking doesn’t change the risk."
+     "why": "You can look every day, but the risk stays the same."
     },
     {
      "t": "Spreading money over different things",
      "ok": true,
-     "why": "Then one bad event can’t take it all."
+     "why": "If you spread your money, one bad event can’t take it all."
     }
    ]
   },
@@ -4824,20 +4824,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "240 units",
-     "why": "You took off 20%. To compare prices, divide by 1.20."
+     "why": "You took 20% off 300. To compare the prices, divide by 1.20."
     },
     {
      "t": "250 units",
      "ok": true,
-     "why": "300 ÷ 1.20 = 250."
+     "why": "Prices are now 1.20 times as high, so divide: 300 ÷ 1.20 = 250."
     },
     {
      "t": "360 units",
-     "why": "That’s what last year’s 300-unit shopping costs now."
+     "why": "360 units is what you now pay for shopping that cost 300 last year."
     },
     {
      "t": "300 units",
-     "why": "That’s the amount in the tin, not what it can buy."
+     "why": "You still have 300 units in the tin, but they buy less than last year."
     }
    ]
   },
@@ -4849,20 +4849,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "10 units",
-     "why": "That would be 0.1% of 10,000."
+     "why": "10 units would be 0.1% of 10,000."
     },
     {
      "t": "140 units",
-     "why": "That’s the whole fee of the second fund."
+     "why": "You found the whole fee of the second fund. Subtract the fee of the first one."
     },
     {
      "t": "100 units",
      "ok": true,
-     "why": "1.4% − 0.4% = 1 point, and 1% of 10,000 is 100."
+     "why": "The fees differ by 1.4% − 0.4% = 1 point, and 1% of 10,000 is 100."
     },
     {
      "t": "1 unit",
-     "why": "The difference is 1 percentage point, not 1 unit."
+     "why": "The difference is 1 percentage point, not 1 unit. Work out 1% of 10,000."
     }
    ]
   },
@@ -4875,19 +4875,19 @@ ICA.addUnit({
     {
      "t": "Many companies can still share one risk",
      "ok": true,
-     "why": "All six depend on the same visitors."
+     "why": "All six companies need the same visitors, so the storm hurts them all."
     },
     {
      "t": "Six companies are always enough to be safe",
-     "why": "The number alone doesn’t help if the risk is the same."
+     "why": "It doesn’t help to have six companies if they all have the same risk."
     },
     {
      "t": "Diversification never helps anybody",
-     "why": "Other kinds of companies might have had a normal year."
+     "why": "If the person also had shares in other kinds of companies, those might have had a normal year."
     },
     {
      "t": "Hotels are a worse investment than banks",
-     "why": "One storm can’t tell us that."
+     "why": "You can’t compare hotels and banks because of one storm."
     }
    ]
   },
@@ -4899,20 +4899,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Every country gives a full pension to all older people",
-     "why": "Many don’t, and the amounts differ a lot."
+     "why": "Many countries don’t pay a full pension to everyone, and the amounts differ a lot."
     },
     {
      "t": "You’re right. Only people with a contract can ever get one",
-     "why": "Tax-funded pensions don’t need a contract, where they exist."
+     "why": "Some countries pay pensions from taxes, and you don’t need a contract for those."
     },
     {
      "t": "Buy shares with all your savings instead",
-     "why": "That’s risky advice, and it doesn’t answer the question."
+     "why": "It’s risky to put all your savings into shares, and the advice doesn’t answer the question."
     },
     {
      "t": "Some countries pay a pension from taxes, so let’s ask what exists here",
      "ok": true,
-     "why": "It doesn’t promise anything, and it gives a next step."
+     "why": "The answer doesn’t promise anything, and the person knows what to do next."
     }
    ]
   },
@@ -4924,20 +4924,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Before you buy, when you load the card",
-     "why": "That’s a prepaid card."
+     "why": "You load a prepaid card before you buy, but a debit card works differently."
     },
     {
      "t": "Once a month, when you pay the bill",
-     "why": "That’s a credit card."
+     "why": "You pay a bill once a month with a credit card."
     },
     {
      "t": "When you buy, or soon after",
      "ok": true,
-     "why": "It comes from your own account."
+     "why": "The money comes from your own account."
     },
     {
      "t": "Only when you take out cash at a machine",
-     "why": "Buying in a shop uses the account too."
+     "why": "When you pay in a shop, the money comes out of your account too."
     }
    ]
   },
@@ -4950,19 +4950,19 @@ ICA.addUnit({
     {
      "t": "Only you",
      "ok": true,
-     "why": "No agent or company needs it."
+     "why": "No agent or company needs to know your PIN."
     },
     {
      "t": "You and the agent",
-     "why": "The agent can work without your PIN."
+     "why": "The agent can do their work without your PIN."
     },
     {
      "t": "You and customer service",
-     "why": "A real company doesn’t ask for it."
+     "why": "A real company doesn’t ask you for your PIN."
     },
     {
      "t": "Anyone who sends you money",
-     "why": "They need your number, never your PIN."
+     "why": "People who send you money need your number, but never your PIN."
     }
    ]
   },
@@ -4974,20 +4974,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "160 pesos",
-     "why": "You forgot B’s fee: only 78 units are exchanged."
+     "why": "You forgot B’s fee. B exchanges only 78 units."
     },
     {
      "t": "2 pesos",
-     "why": "That’s the difference between the two rates for 1 unit."
+     "why": "You found the difference between the two rates for only 1 unit."
     },
     {
      "t": "94 pesos",
-     "why": "That’s the fee turned into pesos: 2 × 47."
+     "why": "You turned the fee into pesos: 2 × 47. Work out how much arrives with each service."
     },
     {
      "t": "66 pesos",
      "ok": true,
-     "why": "A: 80 × 45 = 3,600. B: 78 × 47 = 3,666."
+     "why": "With A, 80 × 45 = 3,600 arrive. With B, it’s 78 × 47 = 3,666."
     }
    ]
   },
@@ -4999,20 +4999,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "12 units",
-     "why": "That’s what the six withdrawals cost now."
+     "why": "You found what the six withdrawals cost now. Subtract the cost of the two new ones."
     },
     {
      "t": "8 units",
      "ok": true,
-     "why": "6 × 2 = 12, and 2 × 2 = 4. 12 − 4 = 8."
+     "why": "Now the person pays 6 × 2 = 12. With two withdrawals it’s 2 × 2 = 4, and 12 − 4 = 8."
     },
     {
      "t": "4 units",
-     "why": "That’s the cost of the two new withdrawals."
+     "why": "You found the cost of the two new withdrawals. Subtract it from the cost now."
     },
     {
      "t": "2 units",
-     "why": "That’s the fee for one withdrawal."
+     "why": "You found the fee for only one withdrawal."
     }
    ]
   },
@@ -5024,20 +5024,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Send back 50, because the message looks real",
-     "why": "Messages are easy to copy. Check the balance."
+     "why": "Anyone can copy a message, so check your balance."
     },
     {
      "t": "Send back half, to be fair to both sides",
-     "why": "You could lose 25 units that way."
+     "why": "If the message is false, you’d lose 25 units."
     },
     {
      "t": "Look at the balance in your own account",
      "ok": true,
-     "why": "If nothing came in, the message was false. If something did, ask the company before you send anything."
+     "why": "If nothing came in, the message was false. If something did come in, ask the company before you send anything."
     },
     {
      "t": "Give the caller your PIN, so they can take it",
-     "why": "Then they could take everything."
+     "why": "With your PIN, the caller could take everything."
     }
    ]
   },
@@ -5050,15 +5050,15 @@ ICA.addUnit({
     {
      "t": "Protection rules can differ between banks and wallets",
      "ok": true,
-     "why": "Check the rules on an official website."
+     "why": "You can check the rules on an official website."
     },
     {
      "t": "Banks never fail, but companies with an app sometimes do",
-     "why": "Banks can fail. That’s why deposit insurance exists."
+     "why": "Banks can fail too, so there’s deposit insurance."
     },
     {
      "t": "Money in a phone is always lost when the phone breaks",
-     "why": "The balance is on the company’s computers."
+     "why": "The balance is stored on the company’s computers, not in your phone."
     },
     {
      "t": "A bank balance is made of cash with your name on it",
@@ -5074,20 +5074,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Total out minus money in",
-     "why": "That’s the wrong way around."
+     "why": "This subtracts the wrong way around. Start with the money in."
     },
     {
      "t": "Money in minus total out",
      "ok": true,
-     "why": "Below zero means that something is missing."
+     "why": "If the result is below zero, you don’t have enough money for the plan."
     },
     {
      "t": "The money that you saved last year",
-     "why": "The line is only about this month."
+     "why": "The line shows only this month."
     },
     {
      "t": "Everything that you spent on fun",
-     "why": "Fun is one of the cost lines."
+     "why": "Fun has its own line, with the other costs."
     }
    ]
   },
@@ -5099,20 +5099,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sheet doesn’t accept typed numbers",
-     "why": "It does. They just don’t update."
+     "why": "The sheet does accept typed numbers, but they don’t update."
     },
     {
      "t": "It makes the total smaller",
-     "why": "The total is the same if the adding is right."
+     "why": "The total is the same if you add correctly yourself."
     },
     {
      "t": "The total updates when a number changes",
      "ok": true,
-     "why": "You change one line, and the sheet does the rest."
+     "why": "When you change one line, the sheet works out the new total for you."
     },
     {
      "t": "It hides the numbers from other people",
-     "why": "Everybody can still see them."
+     "why": "Everybody who opens the sheet can still see the numbers."
     }
    ]
   },
@@ -5125,15 +5125,15 @@ ICA.addUnit({
     {
      "t": "10 units",
      "ok": true,
-     "why": "The costs are 370, and 380 − 370 = 10."
+     "why": "The costs add up to 370, and 380 − 370 = 10."
     },
     {
      "t": "30 units",
-     "why": "You left out the last cost, 20."
+     "why": "You left out the last cost, which is 20."
     },
     {
      "t": "−10 units",
-     "why": "It’s money in minus costs, so the result is above zero."
+     "why": "You subtracted the wrong way around. Start with the money in and take away the costs."
     },
     {
      "t": "20 units",
@@ -5149,20 +5149,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "−28 units",
-     "why": "You forgot the 15 that you no longer pay."
+     "why": "You forgot the 15 units that you no longer have to pay."
     },
     {
      "t": "−43 units",
-     "why": "A cancelled cost gives you 15 back. Don’t subtract it."
+     "why": "You subtracted the cancelled cost, but you get those 15 units back."
     },
     {
      "t": "13 units",
-     "why": "Check the sign: 40 is more than 12 + 15."
+     "why": "Check the sign, because 40 is more than 12 + 15."
     },
     {
      "t": "−13 units",
      "ok": true,
-     "why": "12 − 40 + 15 = −13."
+     "why": "You lose 40 and get 15 back: 12 − 40 + 15 = −13."
     }
    ]
   },
@@ -5174,20 +5174,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Keep the plan and hope for a better month",
-     "why": "Three similar results are a pattern."
+     "why": "The result was nearly the same three times, so next month will probably be similar."
     },
     {
      "t": "Raise the food line by about 13",
      "ok": true,
-     "why": "The plan was a guess. Three months show a pattern."
+     "why": "The plan was only a guess. After three months, you can see what food really costs."
     },
     {
      "t": "Delete the food line from the table",
-     "why": "The cost would still be there."
+     "why": "You’d still have to pay for food, even without the line."
     },
     {
      "t": "Lower the food line, to try harder",
-     "why": "The gap would only get bigger."
+     "why": "If you plan even less for food, you’ll be even further over the plan."
     }
    ]
   },
@@ -5199,20 +5199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "At the color of the table",
-     "why": "Colors don’t change a result."
+     "why": "The colors of the table don’t change a result."
     },
     {
      "t": "At next month’s plan",
-     "why": "This month’s numbers don’t depend on it."
+     "why": "This month’s numbers don’t depend on next month’s plan."
     },
     {
      "t": "At the range of the SUM formula",
      "ok": true,
-     "why": "It may miss a cost, for example the last row."
+     "why": "The range may leave out a cost, for example the one in the last row."
     },
     {
      "t": "At the names of the lines",
-     "why": "A wrong name doesn’t change the sum."
+     "why": "The sum stays the same even if a line has the wrong name."
     }
    ]
   }

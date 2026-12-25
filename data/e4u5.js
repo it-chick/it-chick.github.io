@@ -92,47 +92,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u5-l1-x1", type:"sort", q:"Which of Williams’s three senses of “culture” is each sentence using?", buckets:["Process of development","A way of life","Works and arts"], items:[
-      {t:"“Reading widely made her a more cultured person.”", b:0, why:"Culture as personal intellectual and aesthetic development is Williams’s first sense."},
-      {t:"“Start-up culture in Nairobi rewards fast decisions.”", b:1, why:"The shared practices of a group are the “way of life” sense."},
-      {t:"“The city’s culture budget funds two museums and a theater.”", b:2, why:"Museums and theaters are cultural works and institutions."},
-      {t:"“Tea-drinking habits differ across the culture of rural Turkey.”", b:1, why:"Everyday customs of a people are the way-of-life sense."},
-      {t:"“The festival presents Pacific culture: film, dance and poetry.”", b:2, why:"Here “culture” means artistic works and performances."},
-      {t:"“Colonial officials claimed to bring culture to ‘backward’ peoples.”", b:0, why:"This uses culture as a ladder of development, the first sense, in its imperial form."}
+      {t:"“Reading widely made her a more cultured person.”", b:0, why:"The sentence is about one person’s intellectual and aesthetic development, which is Williams’s first sense."},
+      {t:"“Start-up culture in Nairobi rewards fast decisions.”", b:1, why:"The sentence describes the shared practices of a group. Williams calls this “a way of life”."},
+      {t:"“The city’s culture budget funds two museums and a theater.”", b:2, why:"Museums and theaters show or produce cultural works, so the sentence uses the “works and arts” sense."},
+      {t:"“Tea-drinking habits differ across the culture of rural Turkey.”", b:1, why:"Drinking tea is an everyday custom, so the sentence is about a way of life."},
+      {t:"“The festival presents Pacific culture: film, dance and poetry.”", b:2, why:"Film, dance and poetry are artistic works and performances."},
+      {t:"“Colonial officials claimed to bring culture to ‘backward’ peoples.”", b:0, why:"The officials imagined culture as a ladder of development with themselves at the top. This is the first sense in its imperial form."}
     ]},
     {id:"e4u5-l1-x2", type:"mcq", q:"Two researchers watch the same wedding in Accra. One writes: “Guests stood, clapped and pressed banknotes on the dancers’ foreheads for four minutes.” The other explains what the money-spraying means, who is honored by it and what guests expect in return. What is the difference?", options:[
-      {t:"The first is thin description; the second is thick", ok:true, why:"Right. The second describes the meanings involved: thick description adds the shared codes that make the action meaningful to the people involved."},
-      {t:"The first is objective and the second is biased, so only the first is science", why:"Geertz argued that interpretation is not bias but the task: the meaning is part of what happened."},
-      {t:"Both are thick, because both are detailed", why:"Detail about movements is still thin. Thickness comes from meanings and context, not length."},
-      {t:"The second is a survey and the first is an ethnography", why:"Neither is a survey; both are observations. They differ in how much meaning they record."}
+      {t:"The first is thin description; the second is thick", ok:true, why:"The first researcher records only movements. The second adds the shared codes that make the action meaningful to the people at the wedding, which is thick description."},
+      {t:"The first is objective and the second is biased, so only the first is science", why:"For Geertz, interpretation isn’t bias. It’s the researcher’s task, because the meaning is part of what happened."},
+      {t:"Both are thick, because both are detailed", why:"A detailed list of movements is still thin. A description becomes thick through meanings and context, not through length."},
+      {t:"The second is a survey and the first is an ethnography", why:"Neither text is a survey. Both researchers observed the wedding, but they recorded different amounts of meaning."}
     ]},
     {id:"e4u5-l1-x3", type:"match", q:"Match each thinker to their idea about culture.", pairs:[
       ["Matthew Arnold (1869)","“The best which has been thought and said”","Arnold saw culture as a standard of excellence."],
-      ["Edward Tylor (1871)","“That complex whole” acquired in society","Tylor’s anthropological definition: everyone has culture."],
-      ["Raymond Williams (1958)","Culture is ordinary","Williams insisted on working people’s culture."],
-      ["Clifford Geertz (1973)","Webs of significance, read by interpretation","Geertz’s semiotic, interpretive definition."],
-      ["Ann Swidler (1986)","A toolkit for strategies of action","Swidler treats culture as resources people use."]
+      ["Edward Tylor (1871)","“That complex whole” acquired in society","Tylor gave an anthropological definition, in which everyone has culture."],
+      ["Raymond Williams (1958)","Culture is ordinary","Williams insisted that working people have a culture too."],
+      ["Clifford Geertz (1973)","Webs of significance, read by interpretation","Geertz gave a semiotic definition, in which culture has to be interpreted."],
+      ["Ann Swidler (1986)","A toolkit for strategies of action","For Swidler, culture is a set of resources that people use."]
     ]},
     {id:"e4u5-l1-x4", type:"sort", q:"Does each statement treat culture as an essence or as a practice?", buckets:["Essence","Practice"], items:[
-      {t:"“Being a Bedouin people, they will always value honor over profit.”", b:0, why:"A fixed, uniform nature that directly determines behavior is the essence view."},
-      {t:"“Young Filipinos mix church, K-pop and local slang in how they talk about dating.”", b:1, why:"People combine and borrow resources in context: culture as practice."},
-      {t:"“Some Japanese firms invoke ‘harmony’ to resist unions, while union leaders invoke it too.”", b:1, why:"The same cultural idea is used by different actors for different ends."},
-      {t:"“Latin Americans are naturally more emotional than Northern Europeans.”", b:0, why:"A sweeping national-character claim treats culture as essence."},
-      {t:"“What counts as ‘traditional dress’ in Ghana has changed with trade and fashion.”", b:1, why:"Culture changes, borrows and is argued about over time."}
+      {t:"“Being a Bedouin people, they will always value honor over profit.”", b:0, why:"The sentence gives a whole people one fixed nature that decides how they behave, which is the essence view."},
+      {t:"“Young Filipinos mix church, K-pop and local slang in how they talk about dating.”", b:1, why:"These young people combine and borrow what they need in different situations, so culture is something they do."},
+      {t:"“Some Japanese firms invoke ‘harmony’ to resist unions, while union leaders invoke it too.”", b:1, why:"The firms and the union leaders use the same cultural idea for different goals, so its meaning depends on how people use it."},
+      {t:"“Latin Americans are naturally more emotional than Northern Europeans.”", b:0, why:"The sentence makes a sweeping claim about national character, as if everyone were born that way. It treats culture as an essence."},
+      {t:"“What counts as ‘traditional dress’ in Ghana has changed with trade and fashion.”", b:1, why:"The sentence shows that culture changes and borrows over time, and that people argue about it."}
     ]},
     {id:"e4u5-l1-x5", type:"mcq", q:"What did Johnston’s *Cultural Realism* (1995) find about Ming China’s strategic culture?", options:[
-      {t:"Texts praising restraint hid a practical culture of force", ok:true, why:"Right. Confucian texts praising restraint coexisted with a practical culture that favored force when China was strong. Johnston found a “parabellum” strategic culture close to realism behind the idealized texts."},
-      {t:"China always avoided force because Confucian culture forbade it", why:"That is the idealized picture Johnston tested and found incomplete."},
-      {t:"Culture had no effect at all, so the concept should be dropped", why:"He argued culture did matter, but that its content was more realist than the classics suggest."},
-      {t:"Ming policy copied European strategic thinking", why:"His case is about Chinese texts and decisions, with no European model."}
+      {t:"Texts praising restraint hid a practical culture of force", ok:true, why:"Confucian texts praised restraint, but in practice, the Ming favored force when China was strong. Behind the idealized texts, Johnston found a “parabellum” strategic culture close to realism."},
+      {t:"China always avoided force because Confucian culture forbade it", why:"Johnston tested this idealized picture and found that it was incomplete."},
+      {t:"Culture had no effect at all, so the concept should be dropped", why:"Johnston argued that culture did matter, but that its content was more realist than the classics suggest."},
+      {t:"Ming policy copied European strategic thinking", why:"Johnston’s case is about Chinese texts and decisions, and there’s no European model in it."}
     ]},
     {id:"e4u5-l1-x6", type:"mcq", q:"In the Asian values debate, what was Kim Dae-jung’s main reply to Lee Kuan Yew (1994)?", options:[
-      {t:"Asian traditions contain democratic ideas too", ok:true, why:"Right. In his view, culture does not rule out democracy in Asia. His article’s title asked “Is Culture Destiny?” and argued that the anti-democratic reading of Asia was a myth."},
-      {t:"Asian cultures are uniform, so they should adopt one regional government", why:"He argued against treating Asia as culturally uniform in an anti-democratic way."},
-      {t:"Culture is irrelevant to politics everywhere", why:"He drew on Asian traditions; his claim was about their content, not their irrelevance."},
-      {t:"Only economic growth matters, so values debates are pointless", why:"His reply was about values and democracy, not growth alone."}
+      {t:"Asian traditions contain democratic ideas too", ok:true, why:"Kim’s article asked “Is Culture Destiny?” He argued that the anti-democratic picture of Asia was a myth and that culture doesn’t rule out democracy there."},
+      {t:"Asian cultures are uniform, so they should adopt one regional government", why:"Kim argued against treating all of Asia as one culture that opposes democracy."},
+      {t:"Culture is irrelevant to politics everywhere", why:"Kim drew on Asian traditions himself. He disagreed about what they contain and didn’t say that they’re irrelevant."},
+      {t:"Only economic growth matters, so values debates are pointless", why:"Kim replied about values and democracy, not only about growth."}
     ]},
     {id:"e4u5-l1-x7", type:"spot", q:"Tap the problems in this practice opinion column about “culture”.", ask:"essentializes culture", parts:[
-      "“",{t:"Country Z’s 5,000-year-old culture",flag:true,why:"Treats a culture as one unchanging thing across millennia: the essence view."}," means ",{t:"its people will always accept strong leaders",flag:true,why:"A cultural claim is used as a direct, permanent prediction of behavior."},". ",{t:"A 2024 national survey found that 58% of respondents favored stronger courts",flag:false,why:"A specific, dated piece of evidence is fine (and actually complicates the column’s claim)."},", but ",{t:"surveys cannot capture the true national soul",flag:true,why:"Dismissing evidence by appeal to a hidden essence makes the claim impossible to test."},". ",{t:"Of course, urban and rural voters differ on many issues",flag:false,why:"Recognizing variation inside a society is the practice view, and is fine."},"”"
+      "“",{t:"Country Z’s 5,000-year-old culture",flag:true,why:"The column treats a culture as one thing that hasn’t changed for thousands of years, which is the essence view."}," means ",{t:"its people will always accept strong leaders",flag:true,why:"The column uses culture to predict directly and forever how people will behave."},". ",{t:"A 2024 national survey found that 58% of respondents favored stronger courts",flag:false,why:"The survey is a specific piece of evidence with a date, so it’s fine. It even makes the column’s claim more complicated."},", but ",{t:"surveys cannot capture the true national soul",flag:true,why:"If a hidden “national soul” counts more than evidence, nobody can test the claim."},". ",{t:"Of course, urban and rural voters differ on many issues",flag:false,why:"This sentence recognizes that people inside a society differ, as the practice view does, so it’s fine."},"”"
     ]},
     {id:"e4u5-l1-x8", type:"explain", q:"Using the difference between culture as an essence and culture as a practice, explain how an analyst should approach the 1990s Asian values debate without taking sides.", size:"3–5 sentences", hint:"Is culture something a group has, or something people use and argue about?", model:"Treating culture as an essence means giving a group a fixed, uniform nature that explains its behavior. Abu-Lughod and Swidler argue instead that culture is something people do and argue about, varied and changing. The Asian values debate shows culture used as an argument. Lee Kuan Yew claimed that values such as family and order suited a path different from Western liberal democracy. Kim Dae-jung pointed to democratic ideas in Asian traditions. Sen called Asia too diverse for one set of values. Supporters saw a defense of diversity. Critics saw a justification for limiting rights. The analyst asks who speaks for “a culture”, and which versions are left out.", points:["Contrasts culture as a fixed essence with culture as practice", "Describes the Asian values claim, attributed to a leader such as Lee Kuan Yew", "Gives a reply, such as Kim Dae-jung’s or Sen’s", "States both sides’ view of the debate without choosing one", "Asks who speaks for a culture and what is left out"]}
    ],
@@ -219,43 +219,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u5-l2-x1", type:"match", q:"Match each statement to Hall’s approach to representation.", pairs:[
-      ["“A photo of a mountain simply shows the mountain as it is.”","Reflective","Meaning is assumed to lie in the object and to be mirrored."],
-      ["“The poem means whatever its author meant by it.”","Intentional","Meaning is located in the author’s intention."],
-      ["“A white dress signals a wedding in some places and mourning in others.”","Constructionist","Meaning depends on shared, changeable codes."]
+      ["“A photo of a mountain simply shows the mountain as it is.”","Reflective","The sentence assumes that the meaning is in the mountain and that the photo only mirrors it."],
+      ["“The poem means whatever its author meant by it.”","Intentional","The sentence puts the meaning in the author’s intention."],
+      ["“A white dress signals a wedding in some places and mourning in others.”","Constructionist","The meaning of the dress depends on shared codes, and these can change."]
     ]},
     {id:"e4u5-l2-x2", type:"mcq", q:"An airline ad shows a smiling flight attendant in national dress bowing to a passenger. In Barthes’ terms, which is the connotation, or myth?", options:[
-      {t:"That the nation offers timeless, gracious hospitality", ok:true, why:"Right. The second-order meaning, felt as natural, is about the nation’s character and the brand."},
-      {t:"That a woman in a dress is bowing", why:"That is the denotation, the first-level meaning of the image."},
-      {t:"That the photo is made of pixels or ink", why:"That is the material signifier, not a meaning at either level."},
-      {t:"That the ad is false advertising meant to fool tourists", why:"A myth in Barthes’ sense is not a lie; it is a meaning that hides its history."}
+      {t:"That the nation offers timeless, gracious hospitality", ok:true, why:"This second-level meaning is about the nation’s character and the brand, and it feels natural to the viewer."},
+      {t:"That a woman in a dress is bowing", why:"This is what the image literally shows. Barthes calls this first level the denotation."},
+      {t:"That the photo is made of pixels or ink", why:"Pixels and ink are the material signifier. They aren’t a meaning at either level."},
+      {t:"That the ad is false advertising meant to fool tourists", why:"A myth in Barthes’ sense isn’t a lie. It’s a meaning that hides its history."}
     ]},
     {id:"e4u5-l2-x3", type:"sort", q:"A state broadcaster’s report presents a new dam as national progress. Which reading position does each viewer take?", buckets:["Dominant","Negotiated","Oppositional"], items:[
-      {t:"Ana feels proud: the dam proves the country is modernizing.", b:0, why:"She takes the preferred meaning as intended."},
-      {t:"Kenji agrees it is progress but thinks his village should get more of the electricity.", b:1, why:"He accepts the frame but adapts it to his own situation."},
-      {t:"Fatima sees the report as propaganda that hides the families displaced by the reservoir.", b:2, why:"She understands the frame and rejects it from another position."},
-      {t:"Sione supports the dam but says the fishing villages downstream were not consulted and should be compensated.", b:1, why:"He accepts the frame of progress but adapts it to his community’s situation: a negotiated reading."},
-      {t:"Mei, an environmental campaigner, calls the report spin and argues the country should never have built the dam.", b:2, why:"She rejects the frame of progress and reads the report within an alternative framework."}
+      {t:"Ana feels proud: the dam proves the country is modernizing.", b:0, why:"Ana takes the meaning that the broadcaster intended."},
+      {t:"Kenji agrees it is progress but thinks his village should get more of the electricity.", b:1, why:"Kenji accepts that the dam is progress, but he adapts this to his own situation."},
+      {t:"Fatima sees the report as propaganda that hides the families displaced by the reservoir.", b:2, why:"Fatima understands how the report presents the dam, and she rejects it from another position."},
+      {t:"Sione supports the dam but says the fishing villages downstream were not consulted and should be compensated.", b:1, why:"Sione accepts that the dam is progress but adapts this to the situation of his community, so it’s a negotiated reading."},
+      {t:"Mei, an environmental campaigner, calls the report spin and argues the country should never have built the dam.", b:2, why:"Mei doesn’t accept that the dam is progress. She reads the report within a different framework."}
     ]},
     {id:"e4u5-l2-x4", type:"mcq", q:"What did Liebes and Katz’s study of *Dallas* (1990) most directly challenge?", options:[
-      {t:"The belief that imported TV automatically spreads its values", ok:true, why:"Right. Imported television does not automatically spread the exporter’s values: viewers from different groups negotiated and reworked the show’s meanings."},
-      {t:"The idea that people watch television at all", why:"Their groups watched closely; the issue was how they read it."},
-      {t:"The claim that American shows were exported", why:"Export was the starting fact; the question was what it did."},
-      {t:"Hall’s idea that audiences decode from social positions", why:"Their findings support Hall’s point that decoding depends on position."}
+      {t:"The belief that imported TV automatically spreads its values", ok:true, why:"Viewers from different groups negotiated the show’s meanings and changed them. So imported television doesn’t automatically spread the values of the country that exports it."},
+      {t:"The idea that people watch television at all", why:"The groups in the study watched closely. Liebes and Katz wanted to know how they read the show."},
+      {t:"The claim that American shows were exported", why:"The study started from the fact that the show was exported and asked what it did to viewers."},
+      {t:"Hall’s idea that audiences decode from social positions", why:"The findings support Hall’s point that the way people decode depends on their position."}
     ]},
     {id:"e4u5-l2-x5", type:"match", q:"Match each critic of *Orientalism* to their objection.", pairs:[
-      ["Sadiq Jalal al-Azm","An “Orientalism in reverse” that essentializes the West","Al-Azm (1981) warned that Said’s critique can flip into a mirror-image binary."],
-      ["Bernard Lewis","Scholars were driven by curiosity, not empire","Lewis (1982) defended the intentions and quality of Orientalist scholarship."],
+      ["Sadiq Jalal al-Azm","An “Orientalism in reverse” that essentializes the West","Al-Azm (1981) warned that Said’s critique can turn into the same binary the other way around."],
+      ["Bernard Lewis","Scholars were driven by curiosity, not empire","Lewis (1982) defended the intentions of Orientalist scholars and the quality of their work."],
       ["Aijaz Ahmad","Too little political economy, unfair to Marx","Ahmad (1992) criticized Said from a Marxist position."],
-      ["Robert Irwin","German and Hungarian scholars are missing","Irwin (2006) noted that leading scholars came from states with no empire in the region."]
+      ["Robert Irwin","German and Hungarian scholars are missing","Irwin (2006) pointed out that leading scholars came from states that had no empire in the region."]
     ]},
     {id:"e4u5-l2-x6", type:"spot", q:"Tap the Orientalist moves in this practice travel-magazine paragraph about a market city.", ask:"Orientalist trope", parts:[
-      "“",{t:"Time stands still",flag:true,why:"Presents the place as timeless and outside history, a classic Orientalist move."}," in the old souk, where ",{t:"the mysterious East",flag:true,why:"A vague, exotic “East” replaces a real city with a type."}," reveals itself to the traveler. ",{t:"The market is open daily from 8 a.m.",flag:false,why:"A practical, checkable fact is fine."},", and ",{t:"its veiled women seem to belong to another century",flag:true,why:"Treats local people as relics, exotic and unchanged, rather than as contemporaries."},". ",{t:"Traders now take mobile payments",flag:false,why:"A specific, current detail treats the city as part of the present."},".”"
+      "“",{t:"Time stands still",flag:true,why:"The phrase makes the city look timeless, as if it stood outside history. This is a classic Orientalist move."}," in the old souk, where ",{t:"the mysterious East",flag:true,why:"A vague, exotic “East” takes the place of a real city."}," reveals itself to the traveler. ",{t:"The market is open daily from 8 a.m.",flag:false,why:"Opening hours are a practical fact that readers can check, so this is fine."},", and ",{t:"its veiled women seem to belong to another century",flag:true,why:"The sentence shows local people as exotic relics that never change, although they live at the same time as the writer."},". ",{t:"Traders now take mobile payments",flag:false,why:"Mobile payments are a specific, current detail and show the city as part of the present."},".”"
     ]},
     {id:"e4u5-l2-x7", type:"mcq", q:"In Xiaomei Chen’s sense of Occidentalism (1995), what were images of “the West” used for in post-Mao China?", options:[
-      {t:"Domestic political arguments, by the state and by its critics", ok:true, why:"Right. The official version warned of Western decadence; critics used the West as a model for change."},
-      {t:"Accurate scientific descriptions of Western societies", why:"Her point is that these were images serving home politics, not neutral descriptions."},
-      {t:"Only advertising foreign products", why:"Her study is about politics and literature, not mainly advertising."},
-      {t:"Planning military campaigns", why:"The images worked in domestic cultural politics, not war planning."}
+      {t:"Domestic political arguments, by the state and by its critics", ok:true, why:"The state warned of Western decadence, and its critics used the West as a model for change. Both were arguing about politics at home."},
+      {t:"Accurate scientific descriptions of Western societies", why:"Chen argues that these images served politics at home. They weren’t neutral descriptions."},
+      {t:"Only advertising foreign products", why:"Chen’s study is about politics and literature, not mainly about advertising."},
+      {t:"Planning military campaigns", why:"The images were used in cultural politics at home, not in planning a war."}
     ]},
     {id:"e4u5-l2-x8", type:"explain", q:"A classmate says: “Hall’s model shows that a text can mean anything, so what the producer intended doesn’t matter.” Explain what is wrong with this, and what the *Dallas* study and Hall’s critics add.", size:"3–5 sentences", hint:"Hall said readings are free, but are they all equally easy?", model:"Hall argued that producers encode a message with a preferred reading, using professional and political codes. Viewers decode it from their own social position: dominant, negotiated or oppositional. But he insisted the preferred reading carries weight. Readings are free, but not equally easy, so the producer’s message still matters. Liebes and Katz showed how far real readings can vary. Groups in Israel and Los Angeles read *Dallas* as a moral lesson, as capitalist propaganda or as an industry formula. Critics add that the three positions are neater than real viewing, which can be distracted, playful or mixed. So readings have to be studied with evidence from real audiences.", points:["Explains encoding with a preferred reading and decoding from social position", "Corrects the classmate: the preferred reading carries weight, and readings are not equally easy", "Uses Liebes and Katz to show that real readings vary", "Gives the critics’ point that the three positions are neater than real viewing", "Says readings must be studied with evidence from real audiences"]}
    ],
@@ -339,46 +339,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u5-l3-x1", type:"sort", q:"Which of Pieterse’s three paradigms does each claim belong to?", buckets:["Lasting difference","Convergence","Hybridization"], items:[
-      {t:"“Global brands and formats are making shopping streets look the same everywhere.”", b:1, why:"Growing sameness is the convergence story."},
-      {t:"“Religious civilizations will remain distinct blocs, and their borders are where conflict happens.”", b:0, why:"Durable, separate civilizations is Huntington’s lasting-difference view."},
-      {t:"“Afrobeats mixes West African rhythms, hip-hop and Caribbean dancehall into something new.”", b:2, why:"Mixing that produces a new form is hybridization."},
-      {t:"“Fast-food principles of efficiency and control are spreading into schools and hospitals.”", b:1, why:"Ritzer’s McDonaldization predicts convergence."},
-      {t:"“Mexican border cities produce art that is neither simply Mexican nor American.”", b:2, why:"This is García Canclini’s idea of hybrid cultures."}
+      {t:"“Global brands and formats are making shopping streets look the same everywhere.”", b:1, why:"The sentence says that places are becoming more and more alike, which is the convergence view."},
+      {t:"“Religious civilizations will remain distinct blocs, and their borders are where conflict happens.”", b:0, why:"Huntington saw lasting, separate civilizations. This is the lasting-difference view."},
+      {t:"“Afrobeats mixes West African rhythms, hip-hop and Caribbean dancehall into something new.”", b:2, why:"Afrobeats mixes several styles and becomes a new form, which is hybridization."},
+      {t:"“Fast-food principles of efficiency and control are spreading into schools and hospitals.”", b:1, why:"Ritzer calls this McDonaldization, and it predicts convergence."},
+      {t:"“Mexican border cities produce art that is neither simply Mexican nor American.”", b:2, why:"This art mixes both sides into something new. García Canclini calls such cultures hybrid."}
     ]},
     {id:"e4u5-l3-x2", type:"mcq", q:"Which point is part of Tomlinson’s critique of the cultural imperialism argument (1991)?", options:[
-      {t:"It assumes passive audiences and pure national cultures", ok:true, why:"Right. Tomlinson questioned both the passive audience and the idea of a pure national culture."},
-      {t:"It exaggerates how many American films are exported", why:"His critique was conceptual, about what the flows mean, not mainly about the size of exports."},
-      {t:"It ignores the power of military alliances behind culture", why:"The argument already stressed links to US power; Tomlinson’s concern was culture and audiences."},
-      {t:"It proves that culture never travels", why:"Tomlinson accepted that culture travels; he questioned what that does."}
+      {t:"It assumes passive audiences and pure national cultures", ok:true, why:"Tomlinson questioned both ideas. He doubted that audiences are passive and that there’s such a thing as a pure national culture."},
+      {t:"It exaggerates how many American films are exported", why:"Tomlinson’s critique was about ideas. He asked what these flows mean, not mainly how large the exports are."},
+      {t:"It ignores the power of military alliances behind culture", why:"The argument already stressed links to US power. Tomlinson was concerned with culture and audiences."},
+      {t:"It proves that culture never travels", why:"Tomlinson accepted that culture travels. He questioned what it does when it arrives."}
     ]},
     {id:"e4u5-l3-x3", type:"match", q:"Match each example to Appadurai’s scape.", pairs:[
-      ["Filipino nurses working in hospitals in the Gulf","Ethnoscape","Flows of people."],
-      ["A Turkish drama dubbed into Arabic and Spanish","Mediascape","Flows of images and stories."],
-      ["Cell-phone networks and apps reaching remote villages","Technoscape","Flows of technology."],
-      ["Money sent home to families in Tajikistan","Financescape","Flows of money."],
-      ["Protest movements borrowing the language of “human rights”","Ideoscape","Flows of political ideas."]
+      ["Filipino nurses working in hospitals in the Gulf","Ethnoscape","The nurses are people who move between countries, and Appadurai calls flows of people ethnoscapes."],
+      ["A Turkish drama dubbed into Arabic and Spanish","Mediascape","A drama brings images and stories to other countries, so it’s part of the mediascape."],
+      ["Cell-phone networks and apps reaching remote villages","Technoscape","Networks and apps are technology that spreads around the world."],
+      ["Money sent home to families in Tajikistan","Financescape","Money moves here from one country to another, so it’s part of the financescape."],
+      ["Protest movements borrowing the language of “human rights”","Ideoscape","“Human rights” is a political idea that travels between movements in different countries."]
     ]},
     {id:"e4u5-l3-x4", type:"mcq", q:"Suppose a streaming service finds that viewers in Chile watch Chilean series most, then Argentine and Mexican series, and US series least. Which idea fits best?", options:[
-      {t:"Cultural proximity (Straubhaar)", ok:true, why:"Right. Audiences tend to prefer national, then regional or same-language content."},
-      {t:"Media imperialism (Schiller)", why:"Media imperialism would predict US content dominating viewing."},
-      {t:"Colonial mimicry (Bhabha)", why:"Mimicry concerns the colonized copying the colonizer, not viewing preferences."},
-      {t:"Grobalization (Ritzer)", why:"Grobalization stresses large organizations imposing themselves, not audience preference for nearby content."}
+      {t:"Cultural proximity (Straubhaar)", ok:true, why:"Audiences tend to prefer national content first, and then regional content or content in their own language."},
+      {t:"Media imperialism (Schiller)", why:"With media imperialism, you’d expect US content to dominate, but viewers here watch it least."},
+      {t:"Colonial mimicry (Bhabha)", why:"Mimicry is about colonized people copying the colonizer, not about what viewers prefer."},
+      {t:"Grobalization (Ritzer)", why:"Grobalization is about large organizations imposing themselves. It isn’t about audiences who prefer content from nearby."}
     ]},
     {id:"e4u5-l3-x5", type:"mcq", q:"Watson’s *Golden Arches East* (1997) found Hong Kong teenagers using McDonald’s as an after-school club. What did Watson conclude?", options:[
-      {t:"Local customers reshaped McDonald’s as much as it reshaped them", ok:true, why:"Right. Watson stressed localization, a two-way process."},
-      {t:"McDonald’s had erased Hong Kong food culture", why:"That is the homogenization claim his evidence complicated."},
-      {t:"Fast food was rejected in East Asia", why:"The restaurants were popular; the point is how they were used."},
-      {t:"Only the menu changed, never the use of space", why:"His key examples were about how people used the space, not only food."}
+      {t:"Local customers reshaped McDonald’s as much as it reshaped them", ok:true, why:"Watson stressed localization, a process that works in both directions."},
+      {t:"McDonald’s had erased Hong Kong food culture", why:"This is the homogenization claim, and Watson’s evidence made it look too simple."},
+      {t:"Fast food was rejected in East Asia", why:"The restaurants were popular. Watson was interested in how people used them."},
+      {t:"Only the menu changed, never the use of space", why:"Watson’s most important examples were about how people used the space, not only about food."}
     ]},
     {id:"e4u5-l3-x6", type:"order", q:"Put these moments in the Korean Wave in chronological order.", items:[
       {t:"Korean TV dramas broadcast in China win large audiences", why:"The wave started in China in the late 1990s."},
-      {t:"Chinese newspapers use the term “Korean Wave”", why:"The first known use usually cited is in November 1999."},
-      {t:"*Winter Sonata* airs in Japan", why:"It aired in 2003–04."},
-      {t:"“Gangnam Style” becomes the first YouTube video with a billion views", why:"This happened in December 2012."},
-      {t:"*Parasite* wins the Oscar for Best Picture", why:"In February 2020 it became the first non-English-language film to win it."}
+      {t:"Chinese newspapers use the term “Korean Wave”", why:"Most accounts give November 1999 as the first known use of the term."},
+      {t:"*Winter Sonata* airs in Japan", why:"*Winter Sonata* aired in Japan in 2003–04."},
+      {t:"“Gangnam Style” becomes the first YouTube video with a billion views", why:"The video reached a billion views in December 2012."},
+      {t:"*Parasite* wins the Oscar for Best Picture", why:"In February 2020, *Parasite* became the first non-English-language film to win this award."}
     ]},
     {id:"e4u5-l3-x7", type:"spot", q:"Tap the weak claims in this student paragraph on global culture.", ask:"unsupported or one-sided", parts:[
-      "“",{t:"Globalization is simply Americanization",flag:true,why:"It ignores contra-flows such as K-pop, Nollywood and telenovelas."},". ",{t:"Watson’s study (1997) found McDonald’s localized in five East Asian cities",flag:false,why:"A correctly cited finding is fine."},", but ",{t:"this proves that local cultures always win",flag:true,why:"Overgeneralizes from one study and ignores Ritzer’s grobalization reply."},". ",{t:"Appadurai (1990) describes five scapes that move at different speeds",flag:false,why:"This is an accurate summary."},", so ",{t:"in a few decades there will be no national cultures left",flag:true,why:"A confident prediction that Appadurai’s idea of disjuncture does not support."},".”"
+      "“",{t:"Globalization is simply Americanization",flag:true,why:"The claim ignores flows in the other direction (contra-flows), such as K-pop, Nollywood and telenovelas."},". ",{t:"Watson’s study (1997) found McDonald’s localized in five East Asian cities",flag:false,why:"The student reports a real finding and cites it correctly, so this is fine."},", but ",{t:"this proves that local cultures always win",flag:true,why:"One study can’t prove what always happens. The claim also ignores Ritzer’s reply about grobalization."},". ",{t:"Appadurai (1990) describes five scapes that move at different speeds",flag:false,why:"The student summarizes Appadurai accurately here."},", so ",{t:"in a few decades there will be no national cultures left",flag:true,why:"The student sounds very sure about the future, but Appadurai’s idea of disjuncture doesn’t support this prediction."},".”"
     ]},
     {id:"e4u5-l3-x8", type:"explain", q:"Explain the media imperialism argument and how Tomlinson and later research challenged it. Then say how Dal Yong Jin’s idea of “platform imperialism” moves the debate on.", size:"3–5 sentences", hint:"Ask what the argument assumed about audiences, and where the money and rules flow today.", model:"The media imperialism argument comes from writers such as Schiller and Dorfman and Mattelart. It argues that US media and advertising spread a commercial culture that serves American power, making cultures more alike. Tomlinson replied that it assumes audiences simply absorb what they watch. He said it assumes each nation has one authentic culture to lose. And he said it blames “America” for the spread of capitalism and modernity. Research supported him. Straubhaar found audiences prefer national, then regional programs. Watson showed local customers changing McDonald’s in East Asia. Jin argues the issue is now platforms. Content may come from Seoul or Lagos, but data, revenue and rules flow to a few platform companies.", points:["States the media imperialism argument, naming at least one author", "Gives one of Tomlinson’s criticisms", "Uses evidence such as cultural proximity or Watson’s McDonald’s study", "Explains Jin’s point that power now lies in who controls the platforms"]}
    ],
@@ -457,47 +457,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u5-l4-x1", type:"sort", q:"Which kind of capital is each resource, in Bourdieu’s terms?", buckets:["Economic","Cultural","Social","Symbolic"], items:[
-      {t:"A family’s rental apartments in Jakarta", b:0, why:"Property and income are economic capital."},
-      {t:"Ease in discussing classical music and art", b:1, why:"Embodied knowledge and taste are cultural capital."},
-      {t:"A doctorate from a well-known university", b:1, why:"Diplomas are institutionalized cultural capital."},
-      {t:"Friends from school who now work in ministries", b:2, why:"Useful networks are social capital."},
-      {t:"A national honor that makes people defer to you", b:3, why:"Recognized prestige is symbolic capital."},
-      {t:"Membership of an exclusive club that hosts deal-making dinners", b:2, why:"Memberships that give access to others are social capital."}
+      {t:"A family’s rental apartments in Jakarta", b:0, why:"Apartments bring in rent, and property and income are economic capital."},
+      {t:"Ease in discussing classical music and art", b:1, why:"This knowledge and taste have become part of the person, so they’re cultural capital."},
+      {t:"A doctorate from a well-known university", b:1, why:"A diploma is cultural capital in its institutionalized form."},
+      {t:"Friends from school who now work in ministries", b:2, why:"These friends are a useful network, which is social capital."},
+      {t:"A national honor that makes people defer to you", b:3, why:"The honor brings recognized prestige, and Bourdieu calls this symbolic capital."},
+      {t:"Membership of an exclusive club that hosts deal-making dinners", b:2, why:"The membership gives access to other people, so it’s social capital."}
     ]},
     {id:"e4u5-l4-x2", type:"sort", q:"In which state is each form of cultural capital?", buckets:["Embodied","Objectified","Institutionalized"], items:[
-      {t:"A confident, “neutral” accent in meetings", b:0, why:"It is built into the body over years, so it is embodied capital."},
-      {t:"A grand piano and a shelf of art books at home", b:1, why:"Cultural goods are objectified capital."},
-      {t:"A certified language exam result", b:2, why:"Official certificates institutionalize capital."},
-      {t:"A habit of reading long novels for pleasure", b:0, why:"A lasting disposition is embodied capital."},
-      {t:"A university degree", b:2, why:"Degrees are the classic institutionalized form."}
+      {t:"A confident, “neutral” accent in meetings", b:0, why:"An accent becomes part of the body over many years, so it’s embodied."},
+      {t:"A grand piano and a shelf of art books at home", b:1, why:"A piano and books are cultural goods that you can own, so this is objectified capital."},
+      {t:"A certified language exam result", b:2, why:"An official certificate confirms the skill, so this is institutionalized capital."},
+      {t:"A habit of reading long novels for pleasure", b:0, why:"A lasting habit is part of the person, so it’s embodied."},
+      {t:"A university degree", b:2, why:"A degree is the classic example of the institutionalized form."}
     ]},
     {id:"e4u5-l4-x3", type:"mcq", q:"Tomás grew up on a farm and wins a scholarship to a city university. He gets top grades but feels awkward at seminars and dinners, and decides he is “not the academic type”. Which concepts fit best?", options:[
-      {t:"Habitus and symbolic violence", ok:true, why:"Right. His dispositions fit the field poorly, and he accepts a judgment that turns social difference into personal inadequacy."},
-      {t:"Economic capital and cultural omnivores", why:"His problem is not money or broad taste; it is the fit between habitus and field."},
-      {t:"Cosmopolitan right and hospitality", why:"Kant’s idea concerns strangers arriving in foreign territory, not class in a university."},
-      {t:"Methodological nationalism", why:"That is a research habit, not an experience of class in a field."}
+      {t:"Habitus and symbolic violence", ok:true, why:"Tomás’s dispositions don’t fit this field well. He also accepts a judgment that turns a social difference into a personal weakness."},
+      {t:"Economic capital and cultural omnivores", why:"Tomás doesn’t have a problem with money or with broad taste. His habitus doesn’t fit the field."},
+      {t:"Cosmopolitan right and hospitality", why:"Kant’s idea is about strangers who arrive in foreign territory, not about class at a university."},
+      {t:"Methodological nationalism", why:"Methodological nationalism is a habit in research. It doesn’t describe how someone experiences class in a field."}
     ]},
     {id:"e4u5-l4-x4", type:"mcq", q:"What did Peterson and Kern (1996) find about taste among high-status Americans?", options:[
-      {t:"They had become omnivores, liking many genres", ok:true, why:"Right. Distinction lay in breadth. The cultural omnivore challenged the snob-versus-mass picture of taste."},
-      {t:"They liked only opera and classical music", why:"That is the older “snob” picture their findings questioned."},
-      {t:"Taste no longer had any link to status", why:"They found a new link: breadth, rather than exclusive highbrow taste."},
-      {t:"Their tastes were identical to those of French elites in the 1960s", why:"Their point was that patterns had changed."}
+      {t:"They had become omnivores, liking many genres", ok:true, why:"Peterson and Kern called these people cultural omnivores. High status now showed in broad taste, which challenged the older picture of snobs on one side and mass taste on the other."},
+      {t:"They liked only opera and classical music", why:"This is the older picture of the “snob”, and the findings questioned it."},
+      {t:"Taste no longer had any link to status", why:"Peterson and Kern found a new link between taste and status."},
+      {t:"Their tastes were identical to those of French elites in the 1960s", why:"Peterson and Kern showed that the patterns had changed."}
     ]},
     {id:"e4u5-l4-x5", type:"mcq", q:"Pouliot (2010) used Bourdieu to study NATO–Russia relations. What did habitus help him explain?", options:[
-      {t:"How diplomats’ sense of rank limited cooperation", ok:true, why:"Right. Diplomats’ taken-for-granted sense of rank and status shaped which kinds of cooperation seemed possible. Practices and dispositions limited cooperation even when interests overlapped."},
-      {t:"Why military budgets rose", why:"His focus was on diplomatic practice and dispositions, not budgets."},
-      {t:"How differences in taste in music divided the two sides", why:"Habitus is broader than taste; his case is about diplomatic practice."},
-      {t:"Why Russia joined the European Union", why:"Russia has not joined the EU; the option is false."}
+      {t:"How diplomats’ sense of rank limited cooperation", ok:true, why:"Diplomats took their sense of rank and status for granted, and this shaped which kinds of cooperation seemed possible to them. It limited cooperation even when interests overlapped."},
+      {t:"Why military budgets rose", why:"Pouliot focused on diplomatic practice and dispositions, not on budgets."},
+      {t:"How differences in taste in music divided the two sides", why:"Habitus is broader than taste, and Pouliot’s case is about diplomatic practice."},
+      {t:"Why Russia joined the European Union", why:"Russia hasn’t joined the EU, so this can’t be right."}
     ]},
     {id:"e4u5-l4-x6", type:"match", q:"Match each thinker to their idea about cosmopolitanism.", pairs:[
-      ["Kant (1795)","A right to hospitality for peaceful strangers","Cosmopolitan right in *Perpetual Peace*."],
-      ["Ulrich Beck","Cosmopolitanization as a fact, and the critique of methodological nationalism","Beck’s sociological cosmopolitanism."],
-      ["Kwame Anthony Appiah","Rooted cosmopolitanism and conversation across difference","Appiah combines universal concern with local loyalty."],
-      ["Craig Calhoun","The class consciousness of frequent travelers","Calhoun’s critique of elite cosmopolitanism."],
-      ["James Clifford","Discrepant cosmopolitanisms","Clifford stressed many, unequal forms of worldliness."]
+      ["Kant (1795)","A right to hospitality for peaceful strangers","Kant wrote about this cosmopolitan right in *Perpetual Peace*."],
+      ["Ulrich Beck","Cosmopolitanization as a fact, and the critique of methodological nationalism","Beck looked at cosmopolitanism as a sociologist."],
+      ["Kwame Anthony Appiah","Rooted cosmopolitanism and conversation across difference","Appiah combines a concern for all people with loyalty to local communities."],
+      ["Craig Calhoun","The class consciousness of frequent travelers","Calhoun criticized the cosmopolitanism of the elites."],
+      ["James Clifford","Discrepant cosmopolitanisms","Clifford stressed that people are worldly in many different and unequal ways."]
     ]},
     {id:"e4u5-l4-x7", type:"spot", q:"Tap the weak points in this practice summary of a study of taste.", ask:"weak point", parts:[
-      "“",{t:"A survey of 1,200 adults in one country",flag:false,why:"Stating the sample is good practice."}," found that classical music fans were more likely to hold university degrees. ",{t:"This proves that degrees cause people to love classical music",flag:true,why:"A correlation is read as causation; family background could shape both."},". ",{t:"The same pattern must hold in every country",flag:true,why:"Lamont’s comparison shows patterns of taste and boundaries differ between societies."},". ",{t:"The authors note that younger respondents liked a wider range of genres",flag:false,why:"Reporting a nuance from the data is fine, and fits the omnivore finding."},". ",{t:"Taste is clearly something people are born with",flag:true,why:"Contradicts the study itself, which links taste to education, not birth."},".”"
+      "“",{t:"A survey of 1,200 adults in one country",flag:false,why:"It’s good practice to say how many people took part and where, so this is fine."}," found that classical music fans were more likely to hold university degrees. ",{t:"This proves that degrees cause people to love classical music",flag:true,why:"The summary turns a correlation into a cause. Family background could shape both the degrees and the taste."},". ",{t:"The same pattern must hold in every country",flag:true,why:"Lamont’s comparison shows that patterns of taste and boundaries differ between societies."},". ",{t:"The authors note that younger respondents liked a wider range of genres",flag:false,why:"The authors report a detail from their data, so this is fine. It also fits the omnivore finding."},". ",{t:"Taste is clearly something people are born with",flag:true,why:"This contradicts the study itself, which links taste to education, not to birth."},".”"
     ]},
     {id:"e4u5-l4-x8", type:"explain", q:"Bourdieu wrote: “Taste classifies, and it classifies the classifier.” Explain what he meant, and how taste, as a form of cultural capital, can help advantage pass from one generation to the next.", size:"3–5 sentences", hint:"What did his surveys find, and what can cultural capital be converted into?", model:"Bourdieu’s surveys found that preferences lined up with class and education. People with long schooling favored “difficult” music and abstract art. Others valued what was useful, generous or fun. So taste isn’t only personal. When you judge a dish or a song you place yourself, and others place you. Taste is embodied cultural capital, built over years, like an accent or ease with ideas. Capitals can be converted. So that ease can turn into degrees, contacts and jobs, and the field rewards it as if it were personal merit. That is how advantage passes between generations without anyone handing over money.", points:["Says Bourdieu found that taste lined up with class and education", "Explains the line: judging others’ taste places you too", "Identifies taste as embodied cultural capital", "Explains conversion into degrees, contacts or jobs", "Notes that the field treats this inherited advantage as personal merit"]}
    ],
@@ -584,46 +584,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u5-l5-x1", type:"sort", q:"Which role of popular culture does each study illustrate?", buckets:["Teaching mirror","Evidence of beliefs","Constitutive","Site of action"], items:[
-      {t:"A lecturer uses a zombie outbreak story to explain how realists and liberals differ.", b:0, why:"The text is used to illustrate theory, as a mirror."},
-      {t:"A researcher codes 50 years of superhero comics to see how enemies change with foreign policy.", b:1, why:"The texts are read as evidence of changing public views. This is popular geopolitics."},
-      {t:"A scholar argues that space-opera series make military intervention feel like common sense.", b:2, why:"Texts help produce the common sense of policy: the constitutive view."},
-      {t:"A study follows fans who turn a film gesture into a protest symbol.", b:3, why:"Fans act politically with popular culture: a site of action."}
+      {t:"A lecturer uses a zombie outbreak story to explain how realists and liberals differ.", b:0, why:"The lecturer uses the story to illustrate theories, so it works like a mirror."},
+      {t:"A researcher codes 50 years of superhero comics to see how enemies change with foreign policy.", b:1, why:"The researcher reads the comics as evidence of how public views change. This is popular geopolitics."},
+      {t:"A scholar argues that space-opera series make military intervention feel like common sense.", b:2, why:"In the constitutive view, popular texts help to produce the common sense behind policy."},
+      {t:"A study follows fans who turn a film gesture into a protest symbol.", b:3, why:"The fans act politically with something from popular culture, so it’s a site of action."}
     ]},
     {id:"e4u5-l5-x2", type:"mcq", q:"What is the main claim of Grayson, Davies and Philpott’s “Pop Goes IR?” (2009)?", options:[
-      {t:"Popular culture and world politics form a continuum", ok:true, why:"Right. They are bound together rather than separate: meanings and practices flow both ways between them."},
-      {t:"Popular culture has no political content", why:"The article argues the opposite."},
-      {t:"Only state-funded films matter for IR", why:"The continuum includes all kinds of popular culture."},
-      {t:"IR should replace its theories with film and TV criticism", why:"They propose studying the link, not abandoning IR theory."}
+      {t:"Popular culture and world politics form a continuum", ok:true, why:"In a continuum, the two are bound together. Meanings and practices flow both ways between them."},
+      {t:"Popular culture has no political content", why:"Grayson, Davies and Philpott argue the opposite."},
+      {t:"Only state-funded films matter for IR", why:"The authors include all kinds of popular culture, not only state-funded films."},
+      {t:"IR should replace its theories with film and TV criticism", why:"The authors want IR to study the link. They don’t want to give up IR theory."}
     ]},
     {id:"e4u5-l5-x3", type:"mcq", q:"The 1956 American version of *Godzilla* cut or trimmed many of the 1954 film’s political themes. In circuit-of-culture terms, what does this show?", options:[
-      {t:"Production and regulation for a new market changed what the text represented", ok:true, why:"Right. A new production context reshaped the representation that audiences received."},
-      {t:"Consumption has no effect on meaning", why:"The example is about production, but the circuit says every moment matters."},
-      {t:"The two versions are the same text", why:"Cuts and new scenes made a different text with different politics."},
+      {t:"Production and regulation for a new market changed what the text represented", ok:true, why:"The film was produced again for a different audience, and this changed the representation that American viewers received."},
+      {t:"Consumption has no effect on meaning", why:"The example is about production, but in the circuit of culture, every moment matters."},
+      {t:"The two versions are the same text", why:"Because of the cuts and new scenes, the 1956 version is a different text with different politics."},
       {t:"Godzilla had no link to nuclear testing", why:"The 1954 film clearly echoed the Lucky Dragon incident and the bombings."}
     ]},
     {id:"e4u5-l5-x4", type:"match", q:"Match each moment of the circuit of culture to a question you might ask about a K-pop music video.", pairs:[
-      ["Production","Which company made it, with what budget and training system?","Production asks who makes the text and how."],
-      ["Representation","How are gender, nation and modernity shown on screen?","Representation asks what meanings the text offers."],
-      ["Consumption","How do fans in Brazil and Indonesia use and remix it?","Consumption asks what audiences do with it."],
-      ["Regulation","Was it censored, rated or restricted anywhere?","Regulation covers rules, censorship and platform policy."],
-      ["Identity","Which identities does it invite viewers to adopt?","Identity asks who the text invites us to be."]
+      ["Production","Which company made it, with what budget and training system?","When you study production, you ask who makes the text and how."],
+      ["Representation","How are gender, nation and modernity shown on screen?","When you study representation, you ask what meanings the text offers."],
+      ["Consumption","How do fans in Brazil and Indonesia use and remix it?","When you study consumption, you ask what audiences do with the text."],
+      ["Regulation","Was it censored, rated or restricted anywhere?","Regulation includes rules, censorship and the policies of platforms."],
+      ["Identity","Which identities does it invite viewers to adopt?","When you study identity, you ask who the text invites us to be."]
     ]},
     {id:"e4u5-l5-x5", type:"order", q:"Put the steps of a seminar analysis of a cultural text in the order this lesson recommends.", items:[
-      {t:"Choose the text and say what it is a case of", why:"Start by justifying the choice."},
-      {t:"Research its production and regulation", why:"Context comes before close reading so you know what shaped it."},
-      {t:"Read it closely: story, characters, who speaks, settings", why:"Textual analysis is the core."},
-      {t:"Trace its borrowings from other texts and histories", why:"Intertextuality widens the reading."},
-      {t:"Gather evidence of reception: reviews, sales, fan responses", why:"Reception tests whether readings were taken up."},
-      {t:"Link the findings to theory and state your argument", why:"Theory and argument come last, built on evidence."}
+      {t:"Choose the text and say what it is a case of", why:"First explain why this text is worth studying."},
+      {t:"Research its production and regulation", why:"Learn about the context before you read closely, so that you know what shaped the text."},
+      {t:"Read it closely: story, characters, who speaks, settings", why:"This textual analysis is the core of the seminar paper."},
+      {t:"Trace its borrowings from other texts and histories", why:"By looking at intertextuality, you can see more in the text than you found in the close reading."},
+      {t:"Gather evidence of reception: reviews, sales, fan responses", why:"Reception shows whether audiences really read the text in the ways you suggest."},
+      {t:"Link the findings to theory and state your argument", why:"Theory and argument come last, because they need to be built on your evidence."}
     ]},
     {id:"e4u5-l5-x6", type:"spot", q:"Tap the overclaims in this draft paragraph from a seminar paper.", ask:"overclaim", parts:[
-      "“",{t:"The film was the highest-grossing domestic release of its year",flag:false,why:"A checkable fact about reception is fine, if sourced."},". ",{t:"It therefore caused a wave of nationalism",flag:true,why:"Box-office success is not evidence of effects on attitudes; you need audience research."},". ",{t:"Its villains are foreign mercenaries, and the hero rescues fellow citizens abroad",flag:false,why:"An accurate description from close reading is fine."},". ",{t:"Every viewer understood it as a message about the government’s foreign policy",flag:true,why:"It ignores polysemy and Hall’s reading positions."},". ",{t:"Clearly the director intended this, so the case is closed",flag:true,why:"Intention does not settle meaning, and the claim is not supported."},".”"
+      "“",{t:"The film was the highest-grossing domestic release of its year",flag:false,why:"This is a fact about reception that readers can check, so it’s fine if the writer gives a source."},". ",{t:"It therefore caused a wave of nationalism",flag:true,why:"Success at the box office doesn’t show that a film changed people’s attitudes. The writer needs audience research for that."},". ",{t:"Its villains are foreign mercenaries, and the hero rescues fellow citizens abroad",flag:false,why:"This is an accurate description from a close reading, so it’s fine."},". ",{t:"Every viewer understood it as a message about the government’s foreign policy",flag:true,why:"The claim ignores polysemy and Hall’s reading positions, because viewers can understand the same film differently."},". ",{t:"Clearly the director intended this, so the case is closed",flag:true,why:"The director’s intention doesn’t settle what a film means, and the writer gives no support for the claim."},".”"
     ]},
     {id:"e4u5-l5-x7", type:"mcq", q:"After the 2014 coup in Thailand, protesters used the three-finger salute from *The Hunger Games*. What does the case best show?", options:[
-      {t:"Users can give a pop-culture sign new political meaning", ok:true, why:"Right. Fans and protesters turned a fictional gesture into a real political symbol."},
-      {t:"The film’s makers planned the Thai protests", why:"There is no evidence of that; meaning was made by the users."},
-      {t:"Popular culture only matters politically in Western democracies", why:"The case is from Southeast Asia and spread across the region."},
-      {t:"Governments ignore popular culture", why:"The military government warned that displaying the salute could lead to arrest."}
+      {t:"Users can give a pop-culture sign new political meaning", ok:true, why:"Fans and protesters turned a gesture from a story into a real political symbol."},
+      {t:"The film’s makers planned the Thai protests", why:"The case doesn’t show any such plan. The people who used the salute gave it this meaning."},
+      {t:"Popular culture only matters politically in Western democracies", why:"The case is from Southeast Asia, and the salute spread across the region."},
+      {t:"Governments ignore popular culture", why:"The military government warned that people who showed the salute could be arrested, so it did pay attention."}
     ]},
     {id:"e4u5-l5-x8", type:"explain", q:"A classmate says films and games are just entertainment and don’t belong in IR. Explain how Weldes and the “popular culture–world politics continuum” answer this, with one example from the lesson.", size:"3–4 sentences", hint:"Where do most people first learn what “the enemy” looks like?", model:"Weldes argued that television and film help build the common sense that makes foreign policy seem natural. A series in which a powerful federation brings order to lawless frontiers rehearses ideas about intervention that viewers then recognize in the news. Grayson, Davies and Philpott add that popular culture and world politics aren’t separate worlds but a continuum, with meanings flowing both ways. So popular culture can be a teaching mirror, evidence of beliefs, a maker of identities, or a site of action. Dittmer, for example, traced how Captain America’s enemies changed with US foreign policy, from Nazis to communists to terrorists.", points:["Explains Weldes’ point that popular culture builds foreign-policy common sense", "Explains the continuum: meanings flow both ways", "Names at least one other role, such as evidence of beliefs or a site of action", "Gives an example from the lesson"]}
    ],
@@ -642,65 +642,65 @@ ICA.addUnit({
   checkpoint:["e4u5-q02","e4u5-q06","e4u5-q11","e4u5-q15","e4u5-q19","e4u5-q22","e4u5-q26","e4u5-q30","e4u5-q33","e4u5-q37","e4u5-q41","e4u5-q44"],
   cpBank:[
    {id:"e4u5-cp01", lesson:"e4u5-l1", level:1, q:"Before a project in Bangkok, a manager reads Thailand’s Hofstede score for power distance and decides his new colleague, Niran, will never question a boss. What is the main problem?", options:[
-     {t:"Hofstede’s scores came from fieldwork in Thai street markets rather than in offices", why:"The data came from surveys of employees of one multinational company, IBM, around 1967–73, not from market fieldwork."},
-     {t:"The scores are national averages of survey answers and can’t predict one person", ok:true, why:"Right. Hofstede himself warned that the scores describe national averages, not individuals. Using them to predict one colleague treats culture as a fixed essence."},
-     {t:"Power distance measures income inequality in a country, not attitudes to authority", why:"Power distance is a dimension of survey answers about authority, not an income measure. The problem is applying an average to one person."},
-     {t:"Nothing: national scores predict individual behavior well", why:"That is exactly the move Hofstede warned against, and critics such as McSweeney add that even national uniformity is doubtful."}]},
+     {t:"Hofstede’s scores came from fieldwork in Thai street markets rather than in offices", why:"The data came from surveys of employees at one multinational company, IBM, around 1967–73, not from fieldwork in markets."},
+     {t:"The scores are national averages of survey answers and can’t predict one person", ok:true, why:"Hofstede himself warned that the scores describe national averages, not individuals. When the manager uses them to predict what Niran will do, he treats culture as a fixed essence."},
+     {t:"Power distance measures income inequality in a country, not attitudes to authority", why:"Power distance is based on survey answers about authority and doesn’t measure income. The problem is that the manager applies an average to one person."},
+     {t:"Nothing: national scores predict individual behavior well", why:"Hofstede himself warned against this. Critics such as McSweeney add that people may not even be uniform within one nation."}]},
    {id:"e4u5-cp02", lesson:"e4u5-l1", level:2, q:"Reza reads a royal festival’s symbols as a shared story the whole society tells about itself. He never asks who decides what the symbols mean, or what happens to people who reject them. Which critique fits?", options:[
-     {t:"Ryle’s point that a thin description records only bodily movements", why:"Reza’s reading is about meanings, so it is thick, not thin. The gap is power, not depth of description."},
-     {t:"Swidler’s point that culture is a toolkit people draw on for action", why:"The toolkit idea is about how people pick cultural tools for action. It is not mainly a critique of reading symbols without power."},
-     {t:"Williams’s point that culture is ordinary, not only for the elite", why:"Williams argued working people’s culture is as real as the elite’s. Reza’s problem is ignoring authority and punishment, a different issue."},
-     {t:"Asad’s critique of Geertz: symbols read as free of power and history", ok:true, why:"Right. Asad asked who authorizes a meaning and who is punished for rejecting it, which is exactly what Reza leaves out."}]},
+     {t:"Ryle’s point that a thin description records only bodily movements", why:"Reza interprets meanings, so his description is thick, not thin. He leaves out power."},
+     {t:"Swidler’s point that culture is a toolkit people draw on for action", why:"The toolkit idea is about how people choose cultural tools when they act. It isn’t mainly a critique of people who read symbols without thinking of power."},
+     {t:"Williams’s point that culture is ordinary, not only for the elite", why:"Williams argued that working people’s culture is as real as the elite’s. Reza’s problem is a different one, because he ignores authority and punishment."},
+     {t:"Asad’s critique of Geertz: symbols read as free of power and history", ok:true, why:"Asad asked who has the authority to decide a meaning and who is punished for rejecting it. Reza leaves out both questions."}]},
    {id:"e4u5-cp03", lesson:"e4u5-l2", level:2, q:"A travel guide says: “The people of this island are naturally gentle, spiritual and never in a hurry.” A reader says this is harmless because the traits are positive. What is the best reply?", options:[
-     {t:"It still essentializes: it fixes a whole people into a few traits, and can be used to judge those who don’t fit", ok:true, why:"Right. This combines Lesson 1 (essentialism, culture as a fixed inner nature) with Lesson 2 (Hall: stereotyping reduces, exaggerates and fixes). Positive stereotypes do this too."},
-     {t:"It is harmless, because only negative images count as stereotypes", why:"A stereotype is any fixed picture applied to individuals. “Hard-working” or “spiritual” still reduce people to a type."},
-     {t:"It is fine if most islanders like the description", why:"Liking a description doesn’t make it accurate for every person. Societies sometimes present themselves in exotic terms (self-Orientalism)."},
+     {t:"It still essentializes: it fixes a whole people into a few traits, and can be used to judge those who don’t fit", ok:true, why:"The guide treats culture as a fixed inner nature, which is essentialism (Lesson 1). Hall also showed that stereotyping reduces, exaggerates and fixes people (Lesson 2), and positive stereotypes do this too."},
+     {t:"It is harmless, because only negative images count as stereotypes", why:"A stereotype is any fixed picture that people apply to individuals. “Hard-working” or “spiritual” also reduces people to a type."},
+     {t:"It is fine if most islanders like the description", why:"Even if people like a description, it may not be accurate for every person. Societies sometimes describe themselves in exotic terms too (self-Orientalism)."},
      {t:"It is a problem only because it is untrue, as Adichie says", why:"Adichie says the problem with stereotypes is not that they are untrue “but that they are incomplete”."}]},
    {id:"e4u5-cp04", lesson:"e4u5-l2", level:1, q:"White clothing signals mourning at funerals in some societies and celebration at weddings in others. What does this illustrate in Saussure’s terms?", options:[
-     {t:"Meaning lies in the object itself, and words and images simply mirror it", why:"That is the reflective view, which Hall rejected. The same object carries different meanings in different codes."},
-     {t:"Meaning is whatever the person wearing white intends", why:"That is the intentional view. Meaning comes from shared codes, not one person’s intention."},
-     {t:"The link between signifier and signified is arbitrary, set by shared codes", ok:true, why:"Right. Saussure showed that the link between a sound or image and a concept is arbitrary, just as red means luck in one setting and danger in another."},
-     {t:"White clothing here is a myth in Barthes’ sense, which means a deliberate lie", why:"Barthes’ myth is a second-level meaning that feels natural, not a lie. And the point here is simpler: the basic sign is arbitrary."}]},
+     {t:"Meaning lies in the object itself, and words and images simply mirror it", why:"In this reflective view, which Hall rejected, meaning lies in the object. But the same white clothing has different meanings in different codes."},
+     {t:"Meaning is whatever the person wearing white intends", why:"This is the intentional view. Meaning comes from shared codes, not from one person’s intention."},
+     {t:"The link between signifier and signified is arbitrary, set by shared codes", ok:true, why:"Saussure showed that nothing natural connects a sound or an image to a concept. In the same way, red means luck in one setting and danger in another."},
+     {t:"White clothing here is a myth in Barthes’ sense, which means a deliberate lie", why:"Barthes’ myth is a second-level meaning that feels natural, not a lie. This example is simpler, because it’s about the basic sign."}]},
    {id:"e4u5-cp05", lesson:"e4u5-l2", level:2, q:"Suppose Sofía studies a 1950s Belgian radio comedy about a happy Brussels family. She reads it alongside records of the Congo mining firm that pays the father’s salary, which the program barely mentions. What is she doing?", options:[
-     {t:"Studying imaginative geography", why:"Imaginative geography is dividing the world into “our” and “their” space. Sofía is reading a text together with the colonial world it keeps offstage."},
-     {t:"Contrapuntal reading", ok:true, why:"Right. In *Culture and Imperialism* Said read *Mansfield Park* alongside the Antigua plantation that funds the house. Sofía applies the same method to a radio program and the colony behind it."},
-     {t:"Testing Hall’s decoding positions", why:"Decoding positions are about how audiences read a media message. Sofía is reading the program against historical records, not studying audiences."},
-     {t:"Writing a thick description", why:"Thick description reconstructs the meanings of an action for the people involved. Sofía is uncovering the empire behind a text."}]},
+     {t:"Studying imaginative geography", why:"Imaginative geography means dividing the world into “our” space and “their” space. Sofía reads a text together with the colonial world that it hardly mentions."},
+     {t:"Contrapuntal reading", ok:true, why:"In *Culture and Imperialism*, Said read *Mansfield Park* alongside the Antigua plantation that pays for the house. Sofía does the same with a radio program and the colony behind it."},
+     {t:"Testing Hall’s decoding positions", why:"Decoding positions are about how audiences read a media message. Sofía compares the program with historical records and doesn’t study audiences."},
+     {t:"Writing a thick description", why:"A thick description explains what an action means to the people involved. Sofía is uncovering the empire behind a text."}]},
    {id:"e4u5-cp06", lesson:"e4u5-l2", level:3, q:"Western European travel writers describe a nearby European region as half-civilized: European, but not fully. Kenji calls this simply Orientalism. Which refinement does Maria Todorova offer?", options:[
-     {t:"Occidentalism: the region’s own stereotyped and simplified images of the West", why:"Occidentalism is about images of “the West”. Here Western writers are picturing their eastern neighbors."},
-     {t:"Techno-Orientalism: the region shown as futuristic, high-tech but inhuman", why:"Techno-Orientalism describes images of Japan as futuristic and cold. The writers here picture the region as backward, not futuristic."},
-     {t:"It is identical to Orientalism, so no refinement is needed", why:"Todorova argued it differs, which is why she gave it its own name."},
-     {t:"Balkanism: the region seen as an incomplete self, not an opposite other", ok:true, why:"Right. Todorova argued that Western Europe pictured the Balkans as a half-civilized version of itself, which is different from Orientalism’s distant, opposite “Orient”."}]},
+     {t:"Occidentalism: the region’s own stereotyped and simplified images of the West", why:"Occidentalism is about images of “the West”. Here Western writers are describing their eastern neighbors."},
+     {t:"Techno-Orientalism: the region shown as futuristic, high-tech but inhuman", why:"Techno-Orientalism is about images of Japan as futuristic and cold. These writers describe the region as backward."},
+     {t:"It is identical to Orientalism, so no refinement is needed", why:"Todorova argued that it’s different from Orientalism, so she gave it a name of its own."},
+     {t:"Balkanism: the region seen as an incomplete self, not an opposite other", ok:true, why:"Todorova argued that Western Europe saw the Balkans as a half-civilized version of itself. Orientalism is different, because it imagines a distant and opposite “Orient”."}]},
    {id:"e4u5-cp07", lesson:"e4u5-l3", level:3, q:"A Nigerian singer’s songs top charts worldwide on a US-owned streaming platform, which keeps the listening data and much of the advertising revenue. Amina says this proves global cultural inequality is over. What is the best response?", options:[
-     {t:"She is right: contra-flows end inequality in global media", why:"The lesson lists this as a misconception. Hits from Lagos or Seoul still often travel through platforms owned elsewhere."},
-     {t:"It is Schiller’s media imperialism, because the songs spread American values around the world", why:"The content is Nigerian, so this isn’t American values spreading. The inequality lies in who owns the channel."},
-     {t:"A contra-flow, but in Jin’s “platform imperialism” data and revenue go to the owner", ok:true, why:"Right. Content can come from anywhere, but a few platform companies control the channels and gain the data and advertising revenue."},
-     {t:"It shows cultural proximity, because listeners prefer foreign songs", why:"Cultural proximity means audiences prefer national, then regional, content first. A global hit doesn’t show that, and it isn’t the point here."}]},
+     {t:"She is right: contra-flows end inequality in global media", why:"This is one of the misconceptions in the lesson. Hits from Lagos or Seoul often still travel through platforms that are owned elsewhere."},
+     {t:"It is Schiller’s media imperialism, because the songs spread American values around the world", why:"The songs are Nigerian, so they aren’t spreading American values. The inequality comes from who owns the channel."},
+     {t:"A contra-flow, but in Jin’s “platform imperialism” data and revenue go to the owner", ok:true, why:"Content can come from anywhere, but a few platform companies control the channels. They also get the data and the advertising revenue."},
+     {t:"It shows cultural proximity, because listeners prefer foreign songs", why:"With cultural proximity, audiences prefer national content first and then regional content. A global hit doesn’t show this."}]},
    {id:"e4u5-cp08", lesson:"e4u5-l3", level:2, q:"A luxury hotel chain markets its “fusion” menus as proof that its guests are open, worldly people. Which reading combines two of the unit’s critiques?", options:[
-     {t:"It is colonial mimicry, “almost the same, but not quite”, as Bhabha described", why:"Bhabha’s mimicry is about colonized subjects copying colonizers. A hotel’s menu marketing is a different situation."},
-     {t:"Hybridity sold by marketers, with “cosmopolitan” taste used as cultural capital", ok:true, why:"Right. This combines Lesson 3 (Kraidy: hybridity can be marketed and hide who profits) with Lesson 4 (Igarashi and Saito: cosmopolitan openness works as cultural capital)."},
-     {t:"It is cultural homogenization, because every national cuisine is becoming the same", why:"Fusion menus mix cuisines rather than replace them with one. The critique is about selling mixture as status."},
-     {t:"It is methodological nationalism, treating the nation as a container", why:"Methodological nationalism treats the nation-state as society’s natural container. It doesn’t describe marketing a fusion menu."}]},
+     {t:"It is colonial mimicry, “almost the same, but not quite”, as Bhabha described", why:"Bhabha’s mimicry is about colonized people copying colonizers. A hotel that advertises its menus is a different situation."},
+     {t:"Hybridity sold by marketers, with “cosmopolitan” taste used as cultural capital", ok:true, why:"Kraidy warned that hybridity can be marketed and can hide who profits (Lesson 3). Igarashi and Saito showed that cosmopolitan openness works as cultural capital (Lesson 4)."},
+     {t:"It is cultural homogenization, because every national cuisine is becoming the same", why:"Fusion menus mix cuisines and don’t replace them all with one. The critique is about using this mixture to sell status."},
+     {t:"It is methodological nationalism, treating the nation as a container", why:"Methodological nationalism treats the nation-state as society’s natural container. It doesn’t describe how a hotel sells a fusion menu."}]},
    {id:"e4u5-cp09", lesson:"e4u5-l4", level:2, q:"A family in Kathmandu sells land to pay for their son’s master’s degree abroad. Years later, the degree helps him win a well-paid job. How would Bourdieu describe this?", options:[
-     {t:"Social capital turned into symbolic capital", why:"No network or prestige is the main resource here. The family spends money on a qualification."},
-     {t:"Embodied cultural capital turned into objectified cultural capital", why:"Objectified capital is things such as books or instruments. The key resource here is a degree, which is institutionalized."},
-     {t:"No conversion, because a degree is a form of economic capital", why:"A degree is institutionalized cultural capital. Its value comes from recognition by schools and employers, not from being money."},
-     {t:"Economic capital converted into institutionalized cultural capital, then back into economic capital", ok:true, why:"Right. Money buys schooling (economic to cultural), and the diploma opens a job (cultural to economic). Conversion takes time and money, which is how advantage passes on."}]},
+     {t:"Social capital turned into symbolic capital", why:"Networks and prestige aren’t the main resources here. The family spends money on a qualification."},
+     {t:"Embodied cultural capital turned into objectified cultural capital", why:"Objectified capital means things such as books or instruments. The most important resource here is a degree, which is institutionalized."},
+     {t:"No conversion, because a degree is a form of economic capital", why:"A degree is institutionalized cultural capital. It isn’t money, and it has value because schools and employers recognize it."},
+     {t:"Economic capital converted into institutionalized cultural capital, then back into economic capital", ok:true, why:"First, money buys schooling (economic to cultural), and then the diploma leads to a job (cultural to economic). This conversion takes time and money, so families who have both can pass on their advantage."}]},
    {id:"e4u5-cp10", lesson:"e4u5-l4", level:3, q:"Kai studies “the culture of Manila” using only national statistics, treating the Philippines as a sealed container. He ignores remittances from workers abroad and the foreign dramas residents stream. Which pair of ideas names what he misses?", options:[
-     {t:"Beck’s warning against methodological nationalism, and Appadurai’s ethnoscapes, financescapes and mediascapes", ok:true, why:"Right. This combines Lesson 4 and Lesson 3: Beck criticized treating the nation as society’s natural container, and Appadurai’s scapes name the flows of people, money and images Kai leaves out."},
-     {t:"Bourdieu’s habitus and Lamont’s symbolic boundaries", why:"These are about class dispositions and how groups draw lines. They don’t address treating the nation as a sealed container."},
-     {t:"Ritzer’s McDonaldization and Schiller’s media imperialism", why:"These predict homogenization. Kai’s problem is ignoring cross-border flows altogether, not predicting sameness."},
-     {t:"Geertz’s thick description and Ryle’s wink", why:"These are about interpreting meanings in detail. Kai’s gap is about scale and flows across borders."}]},
+     {t:"Beck’s warning against methodological nationalism, and Appadurai’s ethnoscapes, financescapes and mediascapes", ok:true, why:"Beck criticized researchers who treat the nation as society’s natural container (Lesson 4). Appadurai’s scapes give names to the flows of people, money and images that Kai leaves out (Lesson 3)."},
+     {t:"Bourdieu’s habitus and Lamont’s symbolic boundaries", why:"These ideas are about class dispositions and how groups draw lines. They don’t say anything about treating a nation as a sealed container."},
+     {t:"Ritzer’s McDonaldization and Schiller’s media imperialism", why:"These ideas predict homogenization. Kai doesn’t predict that everything will be the same. He ignores flows across borders altogether."},
+     {t:"Geertz’s thick description and Ryle’s wink", why:"These ideas are about interpreting meanings in detail. Kai’s problem is that he misses the larger scale and the flows across borders."}]},
    {id:"e4u5-cp11", lesson:"e4u5-l5", level:1, q:"A researcher studies contracts in which a defense ministry lends jets and advisers to a film studio and asks for script changes in return. Which idea fits this research best?", options:[
-     {t:"Peterson and Kern’s idea of the cultural omnivore", why:"The omnivore argument is about high-status people liking many genres. It says nothing about deals between armed forces and studios."},
-     {t:"Der Derian’s MIME-NET of defense, media and entertainment", ok:true, why:"Right. Der Derian called the links between defense, media and entertainment the military–industrial–media–entertainment network (MIME-NET). The contracts are exactly such links."},
-     {t:"Dittmer’s popular geopolitics of friends, enemies and danger", why:"Popular geopolitics reads the texts themselves for how they map the world. This study looks at the institutional deals behind a film, not at its map of enemies."},
-     {t:"Glocalization: the global adapted to local tastes", why:"Glocalization is about global products adapted to local settings. The contracts are about armed forces shaping entertainment."}]},
+     {t:"Peterson and Kern’s idea of the cultural omnivore", why:"The omnivore argument is about high-status people who like many genres. It says nothing about deals between armed forces and studios."},
+     {t:"Der Derian’s MIME-NET of defense, media and entertainment", ok:true, why:"Der Derian wrote about the military–industrial–media–entertainment network (MIME-NET). A contract between a ministry and a film studio is one of the links in it."},
+     {t:"Dittmer’s popular geopolitics of friends, enemies and danger", why:"Popular geopolitics looks at how the texts themselves map the world. This study looks at the deals behind a film, not at who the enemies in it are."},
+     {t:"Glocalization: the global adapted to local tastes", why:"Glocalization is about global products that are adapted to local settings. These contracts are about armed forces that influence entertainment."}]},
    {id:"e4u5-cp12", lesson:"e4u5-l5", level:3, q:"A state-funded war film’s makers intended a patriotic message. Viewers abroad mock it as propaganda. Viewers at home accept its patriotism but say it ignores soldiers from their own region. Which conclusion fits the unit?", options:[
-     {t:"The film’s meaning is what its makers intended, so every audience reads it as patriotic", why:"Hall showed that encoding doesn’t fix decoding. The makers’ intention is one moment in the circuit, not the meaning."},
-     {t:"Because a state funded it, it is propaganda and nothing else, whatever viewers do", why:"The lesson lists this as a misconception: funded texts can be ambiguous, popular for other reasons, or read against the grain."},
-     {t:"Audiences can make a text mean anything, so the preferred reading has no weight at all", why:"Hall insisted that the preferred reading carries weight: readings are free, but not equally easy."},
-     {t:"Decoding varies: viewers abroad read it oppositionally, and home viewers negotiate it", ok:true, why:"Right. This combines Lesson 2 (encoding/decoding) with Lesson 5 (reception research). Mocking it as propaganda rejects its frame (oppositional). Accepting the patriotism but adapting it to local experience is a negotiated reading. Claims about the film’s effects need this kind of audience evidence."}]},
+     {t:"The film’s meaning is what its makers intended, so every audience reads it as patriotic", why:"Hall showed that encoding doesn’t fix decoding. The makers’ intention is only one moment in the circuit."},
+     {t:"Because a state funded it, it is propaganda and nothing else, whatever viewers do", why:"This is one of the misconceptions in the lesson. A funded text can be ambiguous, popular for other reasons or read against the grain."},
+     {t:"Audiences can make a text mean anything, so the preferred reading has no weight at all", why:"Hall insisted that the preferred reading carries weight. Audiences are free to read a text differently, but some readings are easier than others."},
+     {t:"Decoding varies: viewers abroad read it oppositionally, and home viewers negotiate it", ok:true, why:"Viewers who mock the film as propaganda reject its frame, so their reading is oppositional. Viewers who accept its patriotism but compare it with their local experience make a negotiated reading (Lesson 2). You need audience evidence like this for any claim about a film’s effects (Lesson 5)."}]},
   ],
   codex:[
    {id:"cultural-turn-ir", title:"The cultural turn in IR", aka:["Culture in international relations","Return of culture and identity"], tags:["international relations","culture","theory"],
@@ -1121,278 +1121,278 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u5-q01", lesson:"e4u5-l1", level:1, q:"Which book called “culture” “one of the two or three most complicated words in the English language”?", options:[
-     {t:"Raymond Williams, *Keywords* (1976)", ok:true, why:"Correct. Williams traced the history of the word and its three modern senses."},
-     {t:"Edward Tylor, *Primitive Culture* (1871)", why:"Tylor gave the anthropological “complex whole” definition, not this remark."},
-     {t:"Clifford Geertz, *The Interpretation of Cultures* (1973)", why:"Geertz defined culture as webs of significance; the remark is Williams’s."},
+     {t:"Raymond Williams, *Keywords* (1976)", ok:true, why:"In *Keywords*, Williams traced the history of the word and its three modern senses."},
+     {t:"Edward Tylor, *Primitive Culture* (1871)", why:"Tylor gave the anthropological definition of culture as a “complex whole”. He didn’t make this remark."},
+     {t:"Clifford Geertz, *The Interpretation of Cultures* (1973)", why:"Geertz defined culture as webs of significance. The remark comes from someone else."},
      {t:"Matthew Arnold, *Culture and Anarchy* (1869)", why:"Arnold defined culture as “the best which has been thought and said”."}
    ]},
    {id:"e4u5-q02", lesson:"e4u5-l1", level:2, q:"A minister says: “Our culture means we will never accept foreign-style elections.” Which critique from this lesson applies most directly?", options:[
-     {t:"It treats culture as a fixed essence and speaks for a whole people, leaving out internal debate", ok:true, why:"Correct. Abu-Lughod and the practice view warn against bounded, uniform, timeless cultures; the analyst asks who speaks for a culture."},
-     {t:"It confuses culture with the arts sense of the word", why:"The minister uses the way-of-life sense; the problem is essentialism, not the wrong sense."},
-     {t:"It is a thick description and therefore reliable", why:"It is a sweeping claim, not a description of meanings in context."},
-     {t:"It proves that culture determines politics", why:"A political claim about culture is evidence of how culture is used, not proof of determination."}
+     {t:"It treats culture as a fixed essence and speaks for a whole people, leaving out internal debate", ok:true, why:"The minister speaks as if everyone in the country agreed. Abu-Lughod and the practice view warn against seeing cultures as bounded, uniform and timeless, so always ask who speaks for a culture."},
+     {t:"It confuses culture with the arts sense of the word", why:"The minister means a way of life, not the arts. The problem is essentialism."},
+     {t:"It is a thick description and therefore reliable", why:"The minister makes a sweeping claim and doesn’t describe any meanings in context."},
+     {t:"It proves that culture determines politics", why:"The sentence shows how a politician uses culture. It doesn’t prove that culture determines politics."}
    ]},
    {id:"e4u5-q03", lesson:"e4u5-l1", level:1, q:"Geertz borrowed the example of the twitch and the wink from which philosopher?", options:[
-     {t:"Gilbert Ryle", ok:true, why:"Correct. Geertz took the example from Ryle to explain thick description."},
-     {t:"Max Weber", why:"Geertz cited Weber for the “webs of significance” idea, not the wink."},
-     {t:"Ferdinand de Saussure", why:"Saussure is the linguist of signifier and signified."},
-     {t:"Michel Foucault", why:"Foucault is linked to discourse and power, not the wink example."}
+     {t:"Gilbert Ryle", ok:true, why:"Geertz took the example from Ryle to explain thick description."},
+     {t:"Max Weber", why:"Geertz cited Weber for the idea of “webs of significance”, not for the wink."},
+     {t:"Ferdinand de Saussure", why:"Saussure was a linguist who wrote about the signifier and the signified."},
+     {t:"Michel Foucault", why:"Foucault is known for his work on discourse and power, not for the wink example."}
    ]},
    {id:"e4u5-q04", lesson:"e4u5-l1", level:2, q:"Amara writes that people in her city use religious, national and global ideas differently at work, at home and online, depending on what they need. Which idea best fits?", options:[
-     {t:"Swidler’s cultural toolkit", ok:true, why:"Correct. People draw different tools from a repertoire for different strategies of action."},
-     {t:"Hofstede’s national dimensions", why:"Hofstede assigns one score per nation, the opposite of situational use."},
-     {t:"Arnold’s “best which has been thought and said”", why:"That defines culture as a standard of excellence, not as tools in use."},
-     {t:"Strategic culture", why:"Strategic culture concerns ideas about the use of force, not everyday repertoires."}
+     {t:"Swidler’s cultural toolkit", ok:true, why:"In Swidler’s view, people have a repertoire of cultural tools and choose different ones for different strategies of action."},
+     {t:"Hofstede’s national dimensions", why:"Hofstede gives each nation one score, but the people in Amara’s city choose different ideas in different situations."},
+     {t:"Arnold’s “best which has been thought and said”", why:"Arnold’s phrase defines culture as a standard of excellence, not as tools that people use."},
+     {t:"Strategic culture", why:"Strategic culture is about ideas on the use of force, not about everyday life."}
    ]},
    {id:"e4u5-q05", lesson:"e4u5-l1", level:1, q:"Who coined the term “strategic culture”, in a 1977 RAND report on the Soviet Union?", options:[
-     {t:"Jack Snyder", ok:true, why:"Correct. Snyder’s report introduced the term."},
-     {t:"Alastair Iain Johnston", why:"Johnston tested the concept on Ming China in 1995."},
-     {t:"Colin Gray", why:"Gray debated Johnston about it in 1999."},
-     {t:"Gabriel Almond", why:"Almond, with Verba, studied political culture in 1963."}
+     {t:"Jack Snyder", ok:true, why:"Snyder introduced the term in this report."},
+     {t:"Alastair Iain Johnston", why:"Johnston tested the concept on Ming China later, in 1995."},
+     {t:"Colin Gray", why:"Gray debated the concept with Johnston in 1999."},
+     {t:"Gabriel Almond", why:"Almond studied political culture with Verba in 1963."}
    ]},
    {id:"e4u5-q06", lesson:"e4u5-l1", level:3, q:"Kenji’s research paper argues that a country’s defense policy follows its “culture of restraint”. A reviewer asks whether culture is a cause, a context or a resource in his argument. Why does the question matter?", options:[
-     {t:"Each role needs different evidence to test the claim", ok:true, why:"Correct. A cause must be shown to push choices; a context to shape what is thinkable; a resource to be invoked by actors. Saying which role culture plays tells the reader what evidence will test the claim."},
-     {t:"It does not matter, because culture explains everything", why:"An argument that explains everything cannot be tested."},
-     {t:"Only causes count in IR, so the other roles are irrelevant", why:"Interpretive scholars stress context and constitution; all three roles appear in good research."},
-     {t:"Because culture can only be a resource, never a cause", why:"Scholars disagree; the point is to say which claim you make."}
+     {t:"Each role needs different evidence to test the claim", ok:true, why:"If culture is a cause, Kenji has to show that it pushes choices. If it’s a context, he has to show that it shapes what is thinkable, and if it’s a resource, that people invoke it. Readers need to know which claim he’s making."},
+     {t:"It does not matter, because culture explains everything", why:"If an argument explains everything, nobody can test it."},
+     {t:"Only causes count in IR, so the other roles are irrelevant", why:"Interpretive scholars stress context and constitution, and all three roles appear in good research."},
+     {t:"Because culture can only be a resource, never a cause", why:"Scholars disagree about this. Kenji needs to say which claim he’s making."}
    ]},
    {id:"e4u5-q07", lesson:"e4u5-l1", level:2, q:"What did Johnston’s *Cultural Realism* (1995) conclude about Ming China?", options:[
-     {t:"A culture favoring force when strong", ok:true, why:"Correct. This practical “parabellum” strategic culture lay behind texts praising restraint. Johnston found culture mattered, but its content was close to realism."},
-     {t:"Confucian pacifism prevented any use of force", why:"Johnston found the opposite in practice."},
-     {t:"Strategic culture does not exist", why:"He found a distinct strategic culture; its content surprised readers."},
-     {t:"Ming China copied Mongol strategy unchanged", why:"That was not his finding."}
+     {t:"A culture favoring force when strong", ok:true, why:"Johnston called this a “parabellum” strategic culture, and it lay behind texts that praised restraint. He found that culture mattered, but its content was close to realism."},
+     {t:"Confucian pacifism prevented any use of force", why:"In practice, Johnston found the opposite."},
+     {t:"Strategic culture does not exist", why:"Johnston did find a distinct strategic culture. Its content surprised readers."},
+     {t:"Ming China copied Mongol strategy unchanged", why:"Johnston didn’t find this."}
    ]},
    {id:"e4u5-q08", lesson:"e4u5-l1", level:2, q:"Which statement about the Asian values debate is accurate and neutral?", options:[
-     {t:"Some Asian leaders promoted it; other Asian voices rejected it", ok:true, why:"Correct. Leaders promoted the idea in the 1990s, and others, such as Kim Dae-jung, rejected it. The debate was internal to Asia as well as between Asia and the West."},
-     {t:"All Asian governments agreed that democracy is foreign to Asia", why:"Asian governments and leaders disagreed sharply."},
-     {t:"The debate proved that culture is destiny", why:"Whether culture is destiny was the very point in dispute."},
-     {t:"It was only an argument among Western scholars", why:"Asian leaders and thinkers led both sides."}
+     {t:"Some Asian leaders promoted it; other Asian voices rejected it", ok:true, why:"Leaders promoted the idea in the 1990s, and others, such as Kim Dae-jung, rejected it. People argued about it within Asia as well as between Asia and the West."},
+     {t:"All Asian governments agreed that democracy is foreign to Asia", why:"Asian governments and leaders disagreed sharply about this."},
+     {t:"The debate proved that culture is destiny", why:"The two sides disagreed about whether culture is destiny, and the debate didn’t prove it."},
+     {t:"It was only an argument among Western scholars", why:"Asian leaders and thinkers led both sides of the debate."}
    ]},
    {id:"e4u5-q09", lesson:"e4u5-l1", level:1, q:"What was the main point of Lila Abu-Lughod’s “Writing against Culture” (1991)?", options:[
-     {t:"Talk of “a culture” can freeze people into bounded, uniform, timeless groups", ok:true, why:"Correct. She criticized the essentializing use of the culture concept."},
-     {t:"Culture should be measured with national scores", why:"She criticized exactly that kind of bounded, uniform picture."},
-     {t:"Anthropologists should stop doing fieldwork", why:"She argued for different ways of writing about people, not for ending fieldwork."},
-     {t:"Only high culture deserves study", why:"Her argument had nothing to do with high culture."}
+     {t:"Talk of “a culture” can freeze people into bounded, uniform, timeless groups", ok:true, why:"Abu-Lughod criticized the way people use the word “culture” to give groups a fixed essence."},
+     {t:"Culture should be measured with national scores", why:"Scores like these give a bounded, uniform picture of a culture, and Abu-Lughod criticized such pictures."},
+     {t:"Anthropologists should stop doing fieldwork", why:"Abu-Lughod wanted people to write about others differently. She didn’t want to end fieldwork."},
+     {t:"Only high culture deserves study", why:"Abu-Lughod’s argument had nothing to do with high culture."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e4u5-q10", lesson:"e4u5-l2", level:1, q:"In Hall’s constructionist approach, where does meaning come from?", options:[
-     {t:"Shared, changeable systems of signs and codes", ok:true, why:"Correct. Meaning is produced through representation, not found in objects or authors alone."},
-     {t:"The object itself, which words mirror", why:"That is the reflective approach Hall criticized."},
-     {t:"Only the author’s intention", why:"That is the intentional approach."},
-     {t:"Biology", why:"Hall’s point is that meaning is cultural, not biological."}
+     {t:"Shared, changeable systems of signs and codes", ok:true, why:"For Hall, people produce meaning through representation. They don’t just find it in objects or authors."},
+     {t:"The object itself, which words mirror", why:"This is the reflective approach, which Hall criticized."},
+     {t:"Only the author’s intention", why:"This is the intentional approach."},
+     {t:"Biology", why:"Hall argues that meaning is cultural, not biological."}
    ]},
    {id:"e4u5-q11", lesson:"e4u5-l2", level:2, q:"A tourism poster shows a smiling farmer in a rice field at sunrise, with the slogan “Timeless hospitality”. In Barthes’ terms, which is the myth?", options:[
-     {t:"That the country is gentle and welcoming by nature", ok:true, why:"Correct. The second-order meaning presents a historical image as natural and timeless."},
-     {t:"That a farmer is standing in a rice field at sunrise", why:"That is the denotation, the first-level meaning."},
-     {t:"That the poster uses color ink", why:"That is the material signifier."},
-     {t:"That the poster is lying", why:"Barthes’ myth is not a lie but a naturalized meaning."}
+     {t:"That the country is gentle and welcoming by nature", ok:true, why:"The poster takes an image with a history and presents it as natural and timeless. Barthes calls this second-order meaning a myth."},
+     {t:"That a farmer is standing in a rice field at sunrise", why:"This is what the picture literally shows. Barthes calls this first-level meaning the denotation."},
+     {t:"That the poster uses color ink", why:"The ink is only the material signifier."},
+     {t:"That the poster is lying", why:"For Barthes, a myth isn’t a lie. It’s a meaning that has come to seem natural."}
    ]},
    {id:"e4u5-q12", lesson:"e4u5-l2", level:1, q:"Which are Hall’s three decoding positions?", options:[
-     {t:"Dominant-hegemonic, negotiated and oppositional", ok:true, why:"Correct. These are the positions in Encoding/Decoding."},
-     {t:"Reflective, intentional and constructionist", why:"These are Hall’s three approaches to representation, not decoding positions."},
-     {t:"Denotation, connotation and myth", why:"These are Barthes’ levels of meaning."},
-     {t:"Production, consumption and regulation", why:"These are moments in the circuit of culture."}
+     {t:"Dominant-hegemonic, negotiated and oppositional", ok:true, why:"Hall described these three positions in “Encoding/Decoding”."},
+     {t:"Reflective, intentional and constructionist", why:"These are Hall’s three approaches to representation, not his decoding positions."},
+     {t:"Denotation, connotation and myth", why:"These terms come from Barthes, who used them for levels of meaning."},
+     {t:"Production, consumption and regulation", why:"These are three of the moments in the circuit of culture."}
    ]},
    {id:"e4u5-q13", lesson:"e4u5-l2", level:3, q:"Priya studies how viewers in three countries discuss an international news channel’s coverage of a summit. Some accept its framing, some accept it but complain about their country’s portrayal, and some call it propaganda. What does this pattern most support?", options:[
-     {t:"Hall’s point that decoding depends on social position", ok:true, why:"Correct. Viewers’ social and national positions shape their readings. The three responses map onto dominant, negotiated and oppositional readings."},
-     {t:"The media imperialism argument that audiences absorb what they see", why:"The variety of readings challenges passive absorption."},
-     {t:"Barthes’ claim that all images are lies", why:"Barthes did not say that, and the study is about reception."},
-     {t:"That the channel encoded no preferred reading", why:"Viewers recognized a framing; they reacted to it differently."}
+     {t:"Hall’s point that decoding depends on social position", ok:true, why:"Viewers’ social and national positions shape how they read the news. The three responses match the dominant, negotiated and oppositional readings."},
+     {t:"The media imperialism argument that audiences absorb what they see", why:"Viewers read the coverage in several different ways, so they don’t just absorb it."},
+     {t:"Barthes’ claim that all images are lies", why:"Barthes didn’t say this, and Priya is studying how audiences respond."},
+     {t:"That the channel encoded no preferred reading", why:"The viewers recognized how the channel framed the summit, but they reacted to it differently."}
    ]},
    {id:"e4u5-q14", lesson:"e4u5-l2", level:2, q:"What did Liebes and Katz’s *The Export of Meaning* (1990) study?", options:[
-     {t:"Different groups’ readings of *Dallas*", ok:true, why:"Correct. Groups in Israel and the United States retold and judged the soap differently. The study found active, negotiated readings of an exported show."},
-     {t:"The share of US films in world box offices", why:"Their study was about audiences’ readings, not market share."},
-     {t:"Hollywood images of Arabs", why:"That was Jack Shaheen’s *Reel Bad Arabs*."},
-     {t:"Paris Match covers", why:"That was Barthes’ subject."}
+     {t:"Different groups’ readings of *Dallas*", ok:true, why:"Groups in Israel and the United States retold the soap and judged it in different ways. The study found that viewers of an exported show read it actively and negotiate its meanings."},
+     {t:"The share of US films in world box offices", why:"Liebes and Katz studied how audiences read a show, not market shares."},
+     {t:"Hollywood images of Arabs", why:"Jack Shaheen studied this in *Reel Bad Arabs*."},
+     {t:"Paris Match covers", why:"Barthes wrote about the covers of this magazine."}
    ]},
    {id:"e4u5-q15", lesson:"e4u5-l2", level:2, q:"Which is one of Said’s three senses of “Orientalism”?", options:[
-     {t:"A corporate institution for dealing with the Orient", ok:true, why:"Correct. It described, taught, settled and ruled the Orient. The other two senses are an academic field and a style of thought."},
-     {t:"Any Western interest in Asian art", why:"Said criticized a style of thought bound up with power, not interest as such."},
-     {t:"A school of Asian philosophy", why:"Orientalism in Said’s sense is about Western representations."},
-     {t:"An economic theory of Western trade and investment in Asia", why:"Said’s concept is cultural and political, not a trade theory."}
+     {t:"A corporate institution for dealing with the Orient", ok:true, why:"In this sense, the institution described, taught, settled and ruled the Orient. Said’s other two senses are an academic field and a style of thought."},
+     {t:"Any Western interest in Asian art", why:"Said didn’t criticize every interest in Asia. He criticized a style of thought that was bound up with power."},
+     {t:"A school of Asian philosophy", why:"In Said’s sense, Orientalism is about how the West represents the Orient."},
+     {t:"An economic theory of Western trade and investment in Asia", why:"Said’s concept is about culture and politics. It isn’t a theory of trade."}
    ]},
    {id:"e4u5-q16", lesson:"e4u5-l2", level:2, q:"Sadiq Jalal al-Azm (1981) warned of “Orientalism in reverse”. What did he mean?", options:[
-     {t:"Critiques can essentialize “the West” in turn", ok:true, why:"Correct. Critiques of Orientalism can simply reverse the binary. Al-Azm feared a mirror-image essentialism."},
-     {t:"Western scholars should stop studying Asia and the Middle East", why:"That was not his argument."},
-     {t:"Orientalism was a German invention", why:"Irwin discussed German scholars; al-Azm’s point was about essentialism."},
-     {t:"Said was right in every respect", why:"Al-Azm was a critic of parts of Said’s argument."}
+     {t:"Critiques can essentialize “the West” in turn", ok:true, why:"A critique of Orientalism can just turn the binary around. Al-Azm feared that it would then give “the West” a fixed essence."},
+     {t:"Western scholars should stop studying Asia and the Middle East", why:"Al-Azm didn’t argue this."},
+     {t:"Orientalism was a German invention", why:"Irwin was the one who discussed German scholars. Al-Azm wrote about essentialism."},
+     {t:"Said was right in every respect", why:"Al-Azm criticized parts of Said’s argument."}
    ]},
    {id:"e4u5-q17", lesson:"e4u5-l2", level:3, q:"Dmitri notices that a government’s media portray “the West” as morally decadent, while opposition writers in the same country portray it as a model of freedom. Which idea best describes this?", options:[
-     {t:"Occidentalism in Xiaomei Chen’s sense", ok:true, why:"Correct. Images of the West are used for domestic political purposes: both the state and its critics use images of the West to argue about home politics."},
-     {t:"Orientalism in Edward Said’s sense of the term", why:"Said’s Orientalism concerns Western images of the Orient."},
-     {t:"Techno-Orientalism", why:"That concerns images of East Asia as hyper-technological."},
-     {t:"Cultural proximity", why:"That is about audience preferences for nearby content."}
+     {t:"Occidentalism in Xiaomei Chen’s sense", ok:true, why:"Both the state and its critics use images of the West to argue about politics at home. Chen described this in her study of China."},
+     {t:"Orientalism in Edward Said’s sense of the term", why:"Said’s Orientalism is about Western images of the Orient, but here the images show the West."},
+     {t:"Techno-Orientalism", why:"Techno-Orientalism is about images of East Asia as hyper-technological."},
+     {t:"Cultural proximity", why:"Cultural proximity is about audiences who prefer content from nearby."}
    ]},
    {id:"e4u5-q18", lesson:"e4u5-l2", level:1, q:"According to Hall’s “The Spectacle of the ‘Other’” (1997), what does stereotyping do?", options:[
-     {t:"Reduces and fixes people, and marks them as “other”", ok:true, why:"Correct. It reduces people to a few traits and draws a boundary between “normal” and “other”. Hall linked stereotyping to power and boundary-making."},
-     {t:"Gives an accurate summary of a group’s average traits", why:"Stereotypes simplify and fix; they are not accurate averages."},
-     {t:"Only happens in advertising", why:"Hall found it across media, science and politics."},
-     {t:"Is harmless when positive", why:"Positive stereotypes still reduce and fix people."}
+     {t:"Reduces and fixes people, and marks them as “other”", ok:true, why:"A stereotype draws a line between people who count as “normal” and people who count as “other”. Hall linked this to power."},
+     {t:"Gives an accurate summary of a group’s average traits", why:"Stereotypes simplify and fix people. They aren’t accurate averages."},
+     {t:"Only happens in advertising", why:"Hall found stereotyping in media, science and politics."},
+     {t:"Is harmless when positive", why:"A positive stereotype still reduces people to a few traits and fixes them there."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e4u5-q19", lesson:"e4u5-l3", level:1, q:"Which three paradigms of cultural globalization did Pieterse (2004) distinguish?", options:[
-     {t:"Lasting difference, convergence and hybridization", ok:true, why:"Correct. In short, these are clash, McDonaldization and mixing."},
+     {t:"Lasting difference, convergence and hybridization", ok:true, why:"You can remember them as clash, McDonaldization and mixing."},
      {t:"Realism, liberalism and constructivism", why:"These are IR theories, not paradigms of cultural globalization."},
-     {t:"Ethnoscapes, mediascapes and ideoscapes", why:"These are three of Appadurai’s scapes."},
-     {t:"Dominant, negotiated and oppositional", why:"These are Hall’s reading positions."}
+     {t:"Ethnoscapes, mediascapes and ideoscapes", why:"Appadurai described these, and they’re three of his scapes."},
+     {t:"Dominant, negotiated and oppositional", why:"Hall described these as positions for reading a text."}
    ]},
    {id:"e4u5-q20", lesson:"e4u5-l3", level:2, q:"Which work read Disney comics as teaching Latin American children consumer and colonial values?", options:[
-     {t:"Dorfman and Mattelart, *Para leer al Pato Donald* (1971)", ok:true, why:"Correct. It was written in Chile and translated as *How to Read Donald Duck* (1975)."},
+     {t:"Dorfman and Mattelart, *Para leer al Pato Donald* (1971)", ok:true, why:"Dorfman and Mattelart wrote the book in Chile. It was translated as *How to Read Donald Duck* (1975)."},
      {t:"Tomlinson, *Cultural Imperialism* (1991)", why:"Tomlinson criticized the cultural imperialism argument."},
      {t:"Watson, *Golden Arches East* (1997)", why:"Watson studied McDonald’s in East Asia."},
      {t:"Appadurai, *Modernity at Large* (1996)", why:"Appadurai proposed the scapes."}
    ]},
    {id:"e4u5-q21", lesson:"e4u5-l3", level:2, q:"Which is NOT one of Tomlinson’s criticisms of the cultural imperialism argument?", options:[
-     {t:"It overstates how much culture travels at all", ok:true, why:"Correct: this is not his criticism. Tomlinson accepted that culture travels widely; he questioned what that does."},
-     {t:"It assumes passive audiences", why:"This is one of his criticisms."},
-     {t:"It assumes authentic national cultures to be lost", why:"This is one of his criticisms."},
-     {t:"It blames America for the spread of capitalism and modernity", why:"This is one of his criticisms."}
+     {t:"It overstates how much culture travels at all", ok:true, why:"Tomlinson accepted that culture travels widely, so this isn’t one of his criticisms. He questioned what culture does when it travels."},
+     {t:"It assumes passive audiences", why:"Tomlinson does make this criticism, so it isn’t the one you’re looking for."},
+     {t:"It assumes authentic national cultures to be lost", why:"Tomlinson does question the idea of authentic national cultures, so this is one of his criticisms."},
+     {t:"It blames America for the spread of capitalism and modernity", why:"Tomlinson does object to this, so it’s one of his criticisms."}
    ]},
    {id:"e4u5-q22", lesson:"e4u5-l3", level:3, q:"Ana compares a global coffee chain’s menus. In Japan it sells seasonal sakura drinks. In India it offers locally inspired snacks. But its logo, store design and loyalty app are identical everywhere. How would Robertson and Ritzer each read this?", options:[
-     {t:"Robertson sees glocalization; Ritzer stresses grobalization", ok:true, why:"Correct. Glocalization is global and local together; grobalization is the standard core imposed everywhere. The same case supports both readings; the debate is about which matters more."},
-     {t:"Both see pure homogenization", why:"Robertson’s glocalization stresses the local adaptations."},
-     {t:"Both see hybridity in the colonial sense used by Homi Bhabha", why:"Bhabha’s concept concerns colonial culture, not menu adaptation."},
-     {t:"Neither would discuss a company", why:"Both used companies as key examples."}
+     {t:"Robertson sees glocalization; Ritzer stresses grobalization", ok:true, why:"In glocalization, the global and the local come together, as in the local drinks and snacks. In grobalization, the same standard core is imposed everywhere. The case supports both readings, and the debate is about which one matters more."},
+     {t:"Both see pure homogenization", why:"Robertson would stress the local adaptations, so he wouldn’t see pure homogenization."},
+     {t:"Both see hybridity in the colonial sense used by Homi Bhabha", why:"Bhabha’s concept is about colonial culture, not about adapting a menu."},
+     {t:"Neither would discuss a company", why:"Both Robertson and Ritzer used companies as important examples."}
    ]},
    {id:"e4u5-q23", lesson:"e4u5-l3", level:2, q:"Remittances sent from Gulf states to families in Kerala are, in Appadurai’s terms, part of which scape?", options:[
-     {t:"Financescape", ok:true, why:"Correct. Remittances are flows of money."},
+     {t:"Financescape", ok:true, why:"Remittances are money that people send home, so they’re a flow of money."},
      {t:"Mediascape", why:"Mediascapes are flows of images and stories."},
      {t:"Ideoscape", why:"Ideoscapes are flows of political ideas."},
      {t:"Technoscape", why:"Technoscapes are flows of technology."}
    ]},
    {id:"e4u5-q24", lesson:"e4u5-l3", level:1, q:"What did Watson’s *Golden Arches East* (1997) find?", options:[
-     {t:"Customers reshaped how McDonald’s was used", ok:true, why:"Correct. Customers in East Asian cities reshaped McDonald’s as much as it reshaped them. Watson stressed localization."},
-     {t:"McDonald’s failed in every East Asian city", why:"The restaurants were popular."},
-     {t:"Fast food erased local food cultures entirely", why:"That is the homogenization claim his study complicated."},
-     {t:"Only prices differed between cities", why:"Uses of space and meaning differed widely."}
+     {t:"Customers reshaped how McDonald’s was used", ok:true, why:"Watson stressed localization. Customers in East Asian cities changed McDonald’s as much as it changed them."},
+     {t:"McDonald’s failed in every East Asian city", why:"The restaurants were popular in these cities."},
+     {t:"Fast food erased local food cultures entirely", why:"This is the homogenization claim, and Watson’s study made it look too simple."},
+     {t:"Only prices differed between cities", why:"The cities differed much more in how people used the space and what it meant to them."}
    ]},
    {id:"e4u5-q25", lesson:"e4u5-l3", level:2, q:"What did Bhabha mean by colonial mimicry being “almost the same, but not quite”?", options:[
-     {t:"The copying exposes a gap that unsettles colonial authority", ok:true, why:"Correct. When the colonized copy the colonizer, the gap unsettles and mocks colonial authority. Mimicry produces ambivalence, not simple obedience."},
-     {t:"Colonized people always failed to learn the colonizer’s language", why:"The point is the unsettling gap, not failure."},
-     {t:"Copying is always a form of cultural imperialism", why:"Bhabha stressed the subversive ambivalence of mimicry."},
+     {t:"The copying exposes a gap that unsettles colonial authority", ok:true, why:"When colonized people copy the colonizer, the small difference that remains unsettles and mocks colonial authority. So mimicry produces ambivalence, not simple obedience."},
+     {t:"Colonized people always failed to learn the colonizer’s language", why:"Bhabha wasn’t writing about failure. He was interested in how the gap unsettles people."},
+     {t:"Copying is always a form of cultural imperialism", why:"Bhabha stressed that mimicry is ambivalent and can be subversive."},
      {t:"Colonial cultures were pure", why:"Bhabha argued the opposite."}
    ]},
    {id:"e4u5-q26", lesson:"e4u5-l3", level:3, q:"Oluwaseun argues: “Nollywood and K-pop prove cultural imperialism is over.” Which response is strongest?", options:[
-     {t:"Contra-flows are real, but ask who controls them", ok:true, why:"Correct. Distribution and platforms are often owned elsewhere, so ask who controls which part of the flow. Thussu’s contra-flows coexist with concentrated ownership (Jin’s platform argument)."},
-     {t:"Nollywood and K-pop are not popular abroad", why:"Both have large international audiences."},
-     {t:"Cultural imperialism was never discussed by scholars", why:"It was a major argument (Schiller and others)."},
-     {t:"Popularity proves political influence", why:"Popularity does not by itself show influence."}
+     {t:"Contra-flows are real, but ask who controls them", ok:true, why:"Distribution and platforms are often owned elsewhere, so ask who controls which part of the flow. Thussu’s contra-flows exist at the same time as concentrated ownership (Jin’s platform argument)."},
+     {t:"Nollywood and K-pop are not popular abroad", why:"Nollywood and K-pop both have large international audiences."},
+     {t:"Cultural imperialism was never discussed by scholars", why:"Schiller and others made this a major argument."},
+     {t:"Popularity proves political influence", why:"A product can be popular without having political influence."}
    ]},
    {id:"e4u5-q27", lesson:"e4u5-l3", level:1, q:"Where is the term “Korean Wave” usually said to have first appeared?", options:[
-     {t:"In Chinese newspapers in 1999", ok:true, why:"Correct. The first known use usually cited is in the *Beijing Youth Daily* of November 19, 1999."},
-     {t:"In a Seoul government campaign in 2008", why:"The term predates that; it came from China."},
-     {t:"On Japanese television in 2004", why:"*Winter Sonata* spread the wave in Japan, but the term began in China."},
-     {t:"In an American magazine in 2012", why:"That was the “Gangnam Style” year, long after the term appeared."}
+     {t:"In Chinese newspapers in 1999", ok:true, why:"The first known use that people usually cite is in the *Beijing Youth Daily* of November 19, 1999."},
+     {t:"In a Seoul government campaign in 2008", why:"The term is older than 2008, and it didn’t start in Korea."},
+     {t:"On Japanese television in 2004", why:"*Winter Sonata* spread the wave in Japan, but people were already using the term by then."},
+     {t:"In an American magazine in 2012", why:"“Gangnam Style” came out in 2012, long after the term first appeared."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e4u5-q28", lesson:"e4u5-l4", level:1, q:"Which line comes from Bourdieu’s *Distinction*?", options:[
-     {t:"“Taste classifies, and it classifies the classifier.”", ok:true, why:"Correct. Judging taste places the judge in social space."},
-     {t:"“Culture is ordinary.”", why:"That is Raymond Williams."},
-     {t:"“The danger of a single story.”", why:"That is Chimamanda Ngozi Adichie."},
-     {t:"“Almost the same, but not quite.”", why:"That is Homi Bhabha on mimicry."}
+     {t:"“Taste classifies, and it classifies the classifier.”", ok:true, why:"When you judge other people’s taste, you also show your own place in social space."},
+     {t:"“Culture is ordinary.”", why:"Raymond Williams wrote this."},
+     {t:"“The danger of a single story.”", why:"Chimamanda Ngozi Adichie said this."},
+     {t:"“Almost the same, but not quite.”", why:"Homi Bhabha wrote this about mimicry."}
    ]},
    {id:"e4u5-q29", lesson:"e4u5-l4", level:2, q:"A diploma from a well-known university is which form of capital?", options:[
-     {t:"Institutionalized cultural capital", ok:true, why:"Correct. A diploma is official certification of cultural capital."},
-     {t:"Embodied cultural capital", why:"Embodied capital is in the person: accent, manners, ease."},
-     {t:"Social capital", why:"Social capital is networks, though a degree may open them."},
-     {t:"Objectified cultural capital", why:"Objectified capital is cultural goods such as books or art."}
+     {t:"Institutionalized cultural capital", ok:true, why:"A diploma officially certifies someone’s cultural capital."},
+     {t:"Embodied cultural capital", why:"Embodied capital is in the person, for example an accent, manners or ease."},
+     {t:"Social capital", why:"Social capital means networks. A degree may help you build them, but it’s a different form of capital."},
+     {t:"Objectified cultural capital", why:"Objectified capital means cultural goods such as books or art."}
    ]},
    {id:"e4u5-q30", lesson:"e4u5-l4", level:3, q:"Mei, a first-generation student from a rural area, joins a diplomacy training program. She scores well on exams but struggles with the informal style of receptions, and colleagues describe her as “not a natural”. Which analysis is most Bourdieusian?", options:[
-     {t:"The field rewards a habitus others learned at home", ok:true, why:"Correct. Calling it “natural” is symbolic violence: learned dispositions are misrecognized as innate talent."},
-     {t:"She lacks economic capital, so nothing else matters", why:"The case is about habitus and recognition, not money alone."},
-     {t:"Receptions are irrelevant to diplomacy", why:"In this field they are where capital is displayed and judged."},
-     {t:"She is a cultural omnivore", why:"Omnivorousness concerns broad taste, not fit with a field."}
+     {t:"The field rewards a habitus others learned at home", ok:true, why:"People learn these manners, but her colleagues call them “natural” and mistake them for talent. Bourdieu calls this symbolic violence."},
+     {t:"She lacks economic capital, so nothing else matters", why:"The case is about habitus and recognition, not only about money."},
+     {t:"Receptions are irrelevant to diplomacy", why:"In diplomacy, people display their capital at receptions and judge the capital of others."},
+     {t:"She is a cultural omnivore", why:"Being an omnivore is about having broad taste, not about fitting into a field."}
    ]},
    {id:"e4u5-q31", lesson:"e4u5-l4", level:2, q:"How did Pouliot (2010) use Bourdieu in IR?", options:[
-     {t:"To show how diplomats’ habitus shaped NATO–Russia ties", ok:true, why:"Correct. Their habitus and sense of rank shaped NATO–Russia cooperation. It is a key work of the practice turn."},
-     {t:"To measure GDP growth in Russia", why:"His study is about diplomatic practice."},
-     {t:"To study French taste in music", why:"That was Bourdieu’s own *Distinction*."},
-     {t:"To prove that habitus does not exist in diplomacy at all", why:"He argued it mattered."}
+     {t:"To show how diplomats’ habitus shaped NATO–Russia ties", ok:true, why:"The diplomats’ habitus included a sense of rank, and it affected how well NATO and Russia cooperated. The study is a key work of the practice turn."},
+     {t:"To measure GDP growth in Russia", why:"Pouliot studied what diplomats do, not economic growth."},
+     {t:"To study French taste in music", why:"Bourdieu studied French taste himself, in *Distinction*."},
+     {t:"To prove that habitus does not exist in diplomacy at all", why:"Pouliot argued that habitus does matter in diplomacy."}
    ]},
    {id:"e4u5-q32", lesson:"e4u5-l4", level:2, q:"What did Michèle Lamont’s *Money, Morals, and Manners* (1992) find?", options:[
-     {t:"US elite men stressed moral more than cultural lines", ok:true, why:"Correct. American upper-middle-class men drew moral and economic boundaries more than cultural ones, unlike their French counterparts. Bourdieu’s France was not everywhere."},
-     {t:"Taste is identical among elites in France and the US", why:"She found important differences."},
-     {t:"Cultural capital does not exist", why:"She argued its weight varies between societies."},
-     {t:"Only economic capital matters in France", why:"Cultural boundaries were stronger in her French sample."}
+     {t:"US elite men stressed moral more than cultural lines", ok:true, why:"American upper-middle-class men drew moral and economic boundaries more than cultural ones, unlike the French men she studied. So Bourdieu’s findings about France don’t fit everywhere."},
+     {t:"Taste is identical among elites in France and the US", why:"Lamont found important differences between the two countries."},
+     {t:"Cultural capital does not exist", why:"Lamont argued that cultural capital counts more in some societies than in others."},
+     {t:"Only economic capital matters in France", why:"Cultural boundaries were stronger among the French men in Lamont’s study."}
    ]},
    {id:"e4u5-q33", lesson:"e4u5-l4", level:3, q:"Fatima argues that “being a global citizen” is mostly available to those with passports, money and international schooling. Which thinker’s critique is closest?", options:[
-     {t:"Craig Calhoun, on “frequent travelers”", ok:true, why:"Correct. Calhoun argued that much cosmopolitan theory reflects the outlook of mobile elites. He wrote of “the class consciousness of frequent travelers”."},
-     {t:"Immanuel Kant, on hospitality", why:"Kant defended a cosmopolitan right; he is not this critic."},
+     {t:"Craig Calhoun, on “frequent travelers”", ok:true, why:"Calhoun argued that much cosmopolitan theory shows how mobile elites see the world. He called this “the class consciousness of frequent travelers”."},
+     {t:"Immanuel Kant, on hospitality", why:"Kant defended a cosmopolitan right. He didn’t make this criticism."},
      {t:"Martha Nussbaum, on moral cosmopolitanism and world citizenship", why:"Nussbaum defended cosmopolitanism."},
-     {t:"Arjun Appadurai, on the scapes", why:"Appadurai described flows, not this class critique."}
+     {t:"Arjun Appadurai, on the scapes", why:"Appadurai described flows. He didn’t make this criticism about class."}
    ]},
    {id:"e4u5-q34", lesson:"e4u5-l4", level:1, q:"What did Ulrich Beck mean by “methodological nationalism”?", options:[
-     {t:"Treating the nation-state as society’s natural container", ok:true, why:"Correct. It is a habit of research. Beck urged social science to look beyond it."},
-     {t:"A research method for building national identity in schools", why:"It is a critique of research habits, not a nation-building method."},
-     {t:"A nationalist political party program", why:"It is not a political program."},
-     {t:"The study of national anthems", why:"It concerns how research frames society."}
+     {t:"Treating the nation-state as society’s natural container", ok:true, why:"Beck saw this as a habit in research. He urged social scientists to look beyond the nation-state."},
+     {t:"A research method for building national identity in schools", why:"Beck was criticizing a habit in research, not describing a way to build a nation."},
+     {t:"A nationalist political party program", why:"The term isn’t about any party or political program."},
+     {t:"The study of national anthems", why:"The term is about how researchers think of society."}
    ]},
    {id:"e4u5-q35", lesson:"e4u5-l4", level:2, q:"Which best summarizes Appiah’s rooted cosmopolitanism?", options:[
-     {t:"Concern for all humanity alongside local loyalty", ok:true, why:"Correct. It adds respect for legitimate difference. Appiah combines universal concern with local attachment."},
+     {t:"Concern for all humanity alongside local loyalty", ok:true, why:"Appiah combines concern for everyone with attachment to local places and people. He also respects legitimate differences."},
      {t:"Rejecting all local loyalties", why:"Appiah explicitly keeps local loyalties."},
-     {t:"A world government replacing states", why:"That is closer to strong political cosmopolitanism."},
-     {t:"Keeping cultures separate to avoid contact and conflict", why:"Appiah stresses conversation across difference."}
+     {t:"A world government replacing states", why:"This is closer to a strong form of political cosmopolitanism."},
+     {t:"Keeping cultures separate to avoid contact and conflict", why:"Appiah wants people to talk to each other across their differences."}
    ]},
    {id:"e4u5-q36", lesson:"e4u5-l4", level:2, q:"Peterson and Kern’s “cultural omnivore” (1996) challenged which picture of taste?", options:[
-     {t:"That high status means liking only highbrow forms", ok:true, why:"Correct. High-status Americans liked many genres; distinction lay in breadth."},
-     {t:"That taste is linked to social status at all, in any way", why:"They found a new link, not no link."},
-     {t:"That people have any musical taste", why:"Their study measured taste in detail."},
-     {t:"That habitus exists", why:"Their focus was the content of taste, not rejecting habitus."}
+     {t:"That high status means liking only highbrow forms", ok:true, why:"High-status Americans liked many genres, and their broad taste was what set them apart."},
+     {t:"That taste is linked to social status at all, in any way", why:"Peterson and Kern did find a link between taste and status, but a new one."},
+     {t:"That people have any musical taste", why:"The study measured musical taste in detail, so it didn’t doubt that people have it."},
+     {t:"That habitus exists", why:"Peterson and Kern looked at what people like. They didn’t reject habitus."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e4u5-q37", lesson:"e4u5-l5", level:1, q:"Which article proposed a “popular culture–world politics continuum”?", options:[
-     {t:"Grayson, Davies and Philpott, “Pop Goes IR?” (2009)", ok:true, why:"Correct. It was published in *Politics* 29(3)."},
-     {t:"Weldes, “Going Cultural” (1999)", why:"Weldes studied *Star Trek* and state action; the continuum is Grayson, Davies and Philpott."},
-     {t:"Hall, “Encoding/Decoding” (1980)", why:"Hall’s model concerns media reception."},
+     {t:"Grayson, Davies and Philpott, “Pop Goes IR?” (2009)", ok:true, why:"The article was published in *Politics* 29(3)."},
+     {t:"Weldes, “Going Cultural” (1999)", why:"Weldes studied *Star Trek* and state action. The idea of the continuum comes from other authors."},
+     {t:"Hall, “Encoding/Decoding” (1980)", why:"Hall’s model is about how audiences receive media."},
      {t:"Said, “The Clash of Ignorance” (2001)", why:"Said’s essay criticized Huntington."}
    ]},
    {id:"e4u5-q38", lesson:"e4u5-l5", level:2, q:"Why did Weldes argue that *Star Trek* matters for IR?", options:[
-     {t:"It builds common sense about foreign policy", ok:true, why:"Correct. Popular texts help build the common sense that makes foreign policy seem natural. This is the constitutive view."},
-     {t:"It accurately predicts future wars", why:"Her claim is about meaning and common sense, not prediction."},
-     {t:"It was made with help from the State Department", why:"It was a commercial series."},
-     {t:"Only science fiction is political", why:"She used science fiction as one case."}
+     {t:"It builds common sense about foreign policy", ok:true, why:"Popular texts help to build the common sense that makes a foreign policy seem natural. This is the constitutive view."},
+     {t:"It accurately predicts future wars", why:"Weldes writes about meaning and common sense. She doesn’t claim that the series can predict anything."},
+     {t:"It was made with help from the State Department", why:"*Star Trek* was a commercial series."},
+     {t:"Only science fiction is political", why:"Science fiction was only one case that Weldes used."}
    ]},
    {id:"e4u5-q39", lesson:"e4u5-l5", level:2, q:"Why do scholars compare the 1954 Japanese *Godzilla* with its 1956 US version?", options:[
-     {t:"The re-edit trimmed political themes for a new market", ok:true, why:"Correct. It also added new scenes, showing how production for a new market changes a text. Same monster, two texts, two politics."},
-     {t:"The two versions are identical", why:"They differ substantially."},
-     {t:"The 1956 version added more criticism of nuclear testing", why:"Many political themes were trimmed, not added."},
+     {t:"The re-edit trimmed political themes for a new market", ok:true, why:"The 1956 version also added new scenes. It shows how a text changes when it’s produced for a new market, because the two films have the same monster but different politics."},
+     {t:"The two versions are identical", why:"The two versions are very different from each other."},
+     {t:"The 1956 version added more criticism of nuclear testing", why:"The 1956 version trimmed many of the political themes."},
      {t:"Neither version mentions nuclear weapons", why:"The 1954 film clearly echoed nuclear testing."}
    ]},
    {id:"e4u5-q40", lesson:"e4u5-l5", level:1, q:"What does James Der Derian’s MIME-NET (2001) refer to?", options:[
-     {t:"The military–industrial–media–entertainment network", ok:true, why:"Correct. The term names the links between defense, media and entertainment."},
-     {t:"A UN media monitoring network", why:"It is an analytic term, not an organization."},
-     {t:"A video-game engine", why:"It is not software."},
-     {t:"An encryption standard", why:"It has nothing to do with encryption."}
+     {t:"The military–industrial–media–entertainment network", ok:true, why:"Der Derian used this term for the links between defense, media and entertainment."},
+     {t:"A UN media monitoring network", why:"Der Derian uses the term to analyze how these fields are connected. It isn’t the name of an organization."},
+     {t:"A video-game engine", why:"MIME-NET isn’t software."},
+     {t:"An encryption standard", why:"MIME-NET has nothing to do with encryption."}
    ]},
    {id:"e4u5-q41", lesson:"e4u5-l5", level:3, q:"Sione’s draft says: “The film topped the box office, so it caused a rise in nationalism.” What is the best advice?", options:[
-     {t:"Add audience evidence before claiming influence", ok:true, why:"Correct. Box office shows popularity, not effects; surveys, reviews or fan discussion are reception evidence, which claims about effects need."},
-     {t:"Box office is enough evidence of any effect", why:"Popularity does not show how people interpreted a film."},
-     {t:"Remove the box-office figure", why:"It is useful evidence of reach; the problem is the causal leap."},
-     {t:"Quote the director’s stated intention instead of figures", why:"Intention does not settle meaning or effects."}
+     {t:"Add audience evidence before claiming influence", ok:true, why:"The box office shows that a film was popular, not what it did to viewers. For a claim about effects, Sione needs reception evidence such as surveys, reviews or fan discussions."},
+     {t:"Box office is enough evidence of any effect", why:"A film’s popularity doesn’t show how people interpreted it."},
+     {t:"Remove the box-office figure", why:"The figure is useful because it shows how many people the film reached. The problem is the jump to a cause."},
+     {t:"Quote the director’s stated intention instead of figures", why:"A director’s intention doesn’t settle what a film means or what effects it has."}
    ]},
    {id:"e4u5-q42", lesson:"e4u5-l5", level:2, q:"In the circuit of culture, censorship rules and age ratings belong to which moment?", options:[
-     {t:"Regulation", ok:true, why:"Correct. Regulation covers rules, censorship and platform policies."},
-     {t:"Identity", why:"Identity concerns who the text invites us to be."},
-     {t:"Consumption", why:"Consumption is what audiences do with the text."},
-     {t:"Representation", why:"Representation is the meanings the text offers."}
+     {t:"Regulation", ok:true, why:"Regulation includes rules, censorship and the policies of platforms."},
+     {t:"Identity", why:"Identity is about who the text invites us to be."},
+     {t:"Consumption", why:"Consumption is about what audiences do with the text."},
+     {t:"Representation", why:"Representation is about the meanings that the text offers."}
    ]},
    {id:"e4u5-q43", lesson:"e4u5-l5", level:2, q:"After the 2014 coup, Thai protesters used the three-finger salute from *The Hunger Games*. What does the case illustrate?", options:[
-     {t:"Users can give a film’s sign new political meaning", ok:true, why:"Correct. Fans and protesters took up a sign from popular culture: popular culture as a site of action."},
-     {t:"The films were made to support Thai protesters", why:"The meaning was made by users, not the makers."},
-     {t:"Popular culture has no political effects", why:"The authorities’ warnings show they took it seriously."},
-     {t:"The salute was invented by the Thai military government", why:"It came from the films."}
+     {t:"Users can give a film’s sign new political meaning", ok:true, why:"Fans and protesters took a sign from popular culture and acted with it, so popular culture became a site of action."},
+     {t:"The films were made to support Thai protesters", why:"The people who used the salute gave it this meaning, not the makers of the films."},
+     {t:"Popular culture has no political effects", why:"The authorities warned people about the salute, so they took it seriously."},
+     {t:"The salute was invented by the Thai military government", why:"The salute comes from the films."}
    ]},
    {id:"e4u5-q44", lesson:"e4u5-l5", level:3, q:"Hana wants to quote individual fans’ posts from a public forum in her seminar paper. What is the most ethical approach?", options:[
-     {t:"Paraphrase patterns and avoid identifying individuals", ok:true, why:"Correct. This follows online research ethics guidance: public posts may still carry an expectation of privacy."},
-     {t:"Quote usernames and posts exactly, because everything public is fair to use", why:"Public is not the same as consenting to be quoted in research."},
-     {t:"Contact fans pretending to be another fan to get more quotes", why:"Deception is unethical and not needed."},
-     {t:"Screenshot profiles to prove the posts are real", why:"This increases identifiability and risk."}
+     {t:"Paraphrase patterns and avoid identifying individuals", ok:true, why:"Even if a post is public, the person who wrote it may still expect some privacy. This approach follows the guidance on ethics in online research."},
+     {t:"Quote usernames and posts exactly, because everything public is fair to use", why:"People who post in public haven’t agreed to be quoted in research."},
+     {t:"Contact fans pretending to be another fan to get more quotes", why:"Deceiving people is unethical, and Hana doesn’t need to do it."},
+     {t:"Screenshot profiles to prove the posts are real", why:"Screenshots make it easier to identify the fans, and this puts them at greater risk."}
    ]},
    {id:"e4u5-q45", lesson:"e4u5-l5", level:1, q:"Which book uses a zombie outbreak to explain IR theories?", options:[
-     {t:"Daniel Drezner, *Theories of International Politics and Zombies* (2011)", ok:true, why:"Correct. It uses zombies as a teaching mirror for realism, liberalism and more."},
-     {t:"Jason Dittmer, *Captain America and the Nationalist Superhero* (2013)", why:"Dittmer studied a comic hero."},
-     {t:"Nexon and Neumann, *Harry Potter and International Relations* (2006)", why:"That uses Harry Potter."},
-     {t:"Der Derian, *Virtuous War* (2001)", why:"Der Derian studied the military–media network."}
+     {t:"Daniel Drezner, *Theories of International Politics and Zombies* (2011)", ok:true, why:"Drezner uses zombies as a teaching mirror for realism, liberalism and other theories."},
+     {t:"Jason Dittmer, *Captain America and the Nationalist Superhero* (2013)", why:"Dittmer studied a comic book hero."},
+     {t:"Nexon and Neumann, *Harry Potter and International Relations* (2006)", why:"This book uses Harry Potter."},
+     {t:"Der Derian, *Virtuous War* (2001)", why:"Der Derian studied the network between the military and the media."}
    ]}
   ]
 });

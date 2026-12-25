@@ -97,43 +97,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u6-l1-x1", type:"match", q:"Match each kind of text to its description.", pairs:[
-      ["新書","A short paperback by a specialist for general readers","新書 are published in series and written to be readable: a good first step into a topic."],
-      ["白書","A government report on a policy area, with statistics","白書 are official reports from ministries and agencies, such as the 厚生労働白書."],
-      ["紀要","A bulletin of papers published by a university or institute","紀要 collect papers by an institution’s researchers. Review practices vary."],
-      ["学会誌","A journal published by an academic society","Society journals usually peer-review (査読) the papers they publish."],
-      ["レポート","A student’s written assignment","レポート are coursework. You will learn to write them in Unit 7."]
+      ["新書","A short paperback by a specialist for general readers","Publishers bring out 新書 in series, and they’re written to be easy to read. That makes them a good first step into a topic."],
+      ["白書","A government report on a policy area, with statistics","Ministries and agencies publish 白書 as official reports. One example is the 厚生労働白書."],
+      ["紀要","A bulletin of papers published by a university or institute","A 紀要 collects papers by an institution’s own researchers. Review practices vary from one to another."],
+      ["学会誌","A journal published by an academic society","Academic societies usually have papers peer-reviewed (査読) before they publish them in their journals."],
+      ["レポート","A student’s written assignment","Students write レポート as coursework. You’ll learn to write them in Unit 7."]
     ]},
     {id:"e1u6-l1-x2", type:"mcq", q:"Aoi, a master’s student in regional disaster and community studies, is writing a report on Japan’s policies for older workers. She needs official national statistics and the government’s own account of its policy. Which kind of text should she look for first?", options:[
-      {t:"A 白書 from the relevant ministry", ok:true, why:"白書 are government reports on a policy area with official data. They are the right place for statistics and the government’s view, which Aoi should present as the government’s view."},
-      {t:"A 新書 on aging in Japan", why:"A 新書 is a good overview, but it is one author’s account. For official statistics she should go to the source, often a 白書."},
-      {t:"A 紀要 paper by a graduate student", why:"A bulletin paper may discuss the policy, but it is not where official national statistics are published."},
-      {t:"A model レポート from last year", why:"A student report is not a source of official data and is rarely cited as evidence."}
+      {t:"A 白書 from the relevant ministry", ok:true, why:"白書 are government reports on a policy area, with official data. Aoi will find both the statistics and the government’s view there, and she should present that view as the government’s."},
+      {t:"A 新書 on aging in Japan", why:"A 新書 gives a good overview, but it’s one author’s account. For official statistics, she should go to the source, which is often a 白書."},
+      {t:"A 紀要 paper by a graduate student", why:"A bulletin paper may discuss the policy, but official national statistics aren’t published there."},
+      {t:"A model レポート from last year", why:"Another student’s report isn’t a source of official data, and people rarely cite one as evidence."}
     ]},
     {id:"e1u6-l1-x3", type:"sort", q:"Sort these texts: are they **usually peer-reviewed (査読あり)** or **not peer-reviewed**?", buckets:["Usually peer-reviewed","Not peer-reviewed"], items:[
-      {t:"A 査読付き論文 in a society journal", b:0, why:"査読付き literally means “with peer review”."},
-      {t:"A 新書", b:1, why:"新書 are edited by the publisher but not peer-reviewed by other researchers."},
-      {t:"A 白書", b:1, why:"白書 are prepared by the government. They are official, but not peer-reviewed."},
-      {t:"A student’s 卒業論文", b:1, why:"A graduation thesis is marked by teachers, which is not the same as peer review before publication."},
-      {t:"An original research paper (原著論文) in a journal that uses 査読", b:0, why:"Papers published in a refereed journal have passed peer review."},
-      {t:"A newspaper article about a new study", b:1, why:"News articles are edited by the newspaper, not reviewed by researchers. Look for the study itself."}
+      {t:"A 査読付き論文 in a society journal", b:0, why:"The word 査読付き literally means “with peer review”."},
+      {t:"A 新書", b:1, why:"The publisher edits a 新書, but other researchers don’t peer-review it."},
+      {t:"A 白書", b:1, why:"The government prepares its 白書. They’re official, but they aren’t peer-reviewed."},
+      {t:"A student’s 卒業論文", b:1, why:"Teachers mark a graduation thesis. That’s not the same as peer review before publication."},
+      {t:"An original research paper (原著論文) in a journal that uses 査読", b:0, why:"This journal uses 査読, so its papers have passed peer review before they’re published."},
+      {t:"A newspaper article about a new study", b:1, why:"The newspaper edits its articles, but researchers don’t review them. Look for the study itself."}
     ]},
     {id:"e1u6-l1-x4", type:"match", q:"Match each service to the job it does best.", pairs:[
-      ["CiNii Research","One search across Japanese papers, books, theses and research projects","CiNii Research, from NII, brings many kinds of research record together and links to full text where it exists."],
-      ["J-STAGE","Reading journals published by Japanese academic societies","J-STAGE, run by JST, is the platform many Japanese societies use to publish their journals online."],
-      ["IRDB","Finding material in Japanese university repositories, such as 紀要 papers","IRDB searches institutional repositories, where many bulletins and theses are free to read."],
-      ["NDL Search","Finding books and digitized material at the National Diet Library and other libraries","NDL Search covers the NDL’s holdings and many other Japanese libraries."]
+      ["CiNii Research","One search across Japanese papers, books, theses and research projects","NII runs CiNii Research. It brings many kinds of research record together and links to the full text where there is one."],
+      ["J-STAGE","Reading journals published by Japanese academic societies","J-STAGE is run by JST. Many Japanese societies use it to publish their journals online."],
+      ["IRDB","Finding material in Japanese university repositories, such as 紀要 papers","IRDB searches the repositories of universities and other institutions, where many bulletins and theses are free to read."],
+      ["NDL Search","Finding books and digitized material at the National Diet Library and other libraries","With NDL Search, you can search the NDL’s own holdings and many other Japanese libraries."]
     ]},
     {id:"e1u6-l1-x5", type:"mcq", q:"Kenji searched CiNii Research for 留学生 就職活動 and found only a few results. What is the most useful next step?", options:[
-      {t:"Try related and wider words, such as 外国人留学生, 就職, 就労 or キャリア支援", ok:true, why:"Japanese writers use different words for the same idea. Trying synonyms and wider terms is the usual way to find more."},
-      {t:"Give up: there is no research on the topic", why:"A few results from one pair of words says little. Different wording usually finds much more."},
-      {t:"Add more words, such as 留学生 就職活動 日本 大学 問題", why:"Each extra word joined by a space must also appear, so adding words usually finds fewer results, not more."},
-      {t:"Search in English only", why:"An English search can find papers with English titles and abstracts. But many Japanese papers can only be found with Japanese words."}
+      {t:"Try related and wider words, such as 外国人留学生, 就職, 就労 or キャリア支援", ok:true, why:"Japanese writers use different words for the same idea, so people usually find more by trying synonyms and wider terms."},
+      {t:"Give up: there is no research on the topic", why:"Kenji has only tried one pair of words, so a few results don’t tell him much. He’ll usually find much more with different wording."},
+      {t:"Add more words, such as 留学生 就職活動 日本 大学 問題", why:"Each extra word after a space must also appear in the results. Adding words usually gives you fewer results, not more."},
+      {t:"Search in English only", why:"An English search can find papers with English titles and abstracts, but many Japanese papers only turn up when you search with Japanese words."}
     ]},
     {id:"e1u6-l1-x6", type:"mcq", q:"In NDL Search, a digitized book is marked 「送信サービスで閲覧可能」. What does this mean?", options:[
-      {t:"It can be read through the NDL’s transmission service: online after logging in as a registered user, or at a participating library", ok:true, why:"The NDL’s transmission services (送信サービス) send digitized material to participating libraries and to fully registered users. At present, only people living in Japan can be fully registered. Items anyone can read are marked as readable without login (ログインなしで閲覧可能)."},
-      {t:"Anyone can read it online without logging in", why:"Items anyone can read are marked ログインなしで閲覧可能 (readable without login). 送信サービス items need a login or a participating library."},
-      {t:"It can only be read inside the National Diet Library", why:"Items limited to the NDL buildings are marked 国立国会図書館内限定."},
-      {t:"It must be bought from a bookstore", why:"The marking is about the NDL’s digital services, not about buying the book."}
+      {t:"It can be read through the NDL’s transmission service: online after logging in as a registered user, or at a participating library", ok:true, why:"The NDL’s transmission services (送信サービス) send digitized material to participating libraries and to fully registered users. At present, only people living in Japan can be fully registered. If anyone can read an item, it’s marked as readable without login (ログインなしで閲覧可能)."},
+      {t:"Anyone can read it online without logging in", why:"If anyone can read an item, it’s marked ログインなしで閲覧可能 (readable without login). For 送信サービス items, you need a login or a participating library."},
+      {t:"It can only be read inside the National Diet Library", why:"Items that you can only read in the NDL buildings are marked 国立国会図書館内限定."},
+      {t:"It must be bought from a bookstore", why:"The note tells you how you can read the book through the NDL’s digital services. It says nothing about buying it."}
     ]}
    ],
    apply:{intro:"You need a phone or computer with internet access. Everything here is free.", tasks:[
@@ -236,53 +236,53 @@ ICA.addUnit({
    try:[
     {id:"e1u6-l2-x1", type:"order", q:"Put the parts of a typical empirical social-science 論文 in order, from first to last.", items:[
       {t:"要旨 (abstract)", why:"The abstract comes first, before the main text, so readers can decide whether to read on."},
-      {t:"はじめに (introduction)", why:"The main text opens with background, the gap and the purpose."},
-      {t:"先行研究 (earlier studies)", why:"Earlier research is reviewed after the introduction, or inside it, before the new study is described."},
-      {t:"方法 (method)", why:"The method explains how the study was done, before its results."},
-      {t:"結果 (results)", why:"Results report what was found."},
-      {t:"考察 (discussion)", why:"The discussion interprets the results, so it comes after them."},
-      {t:"おわりに (conclusion)", why:"The conclusion closes the main text."},
-      {t:"参考文献 (references)", why:"The list of works cited comes at the end."}
+      {t:"はじめに (introduction)", why:"The introduction opens the main text. It gives the background, the gap in the research and the purpose."},
+      {t:"先行研究 (earlier studies)", why:"Writers review earlier research after the introduction, or inside it, before they describe their own study."},
+      {t:"方法 (method)", why:"Readers need to know how the study was done before they see its results, so the method comes first."},
+      {t:"結果 (results)", why:"The results section reports what the researchers found."},
+      {t:"考察 (discussion)", why:"The discussion interprets the results, so it has to come after them."},
+      {t:"おわりに (conclusion)", why:"The conclusion closes the main text, so it comes after the discussion."},
+      {t:"参考文献 (references)", why:"The list of works cited goes at the end of the paper."}
     ]},
     {id:"e1u6-l2-x2", type:"match", q:"Match each sentence to the section of a 論文 where you would most expect it.", pairs:[
-      ["近年、オンライン授業が注目されている。","はじめに","“Recently, ～ has attracted attention” is a typical opening of the background."],
-      ["大学生200名を対象に、質問紙調査を実施した。","方法","Who was studied (対象) and how (質問紙調査) belong to the method."],
-      ["表2に示すように、回答者の約6割が～と答えた。","結果","Reporting figures from a table is the job of the results section."],
-      ["この結果は、先行研究の指摘と一致すると考えられる。","考察","Comparing results with earlier studies and using a hedge (と考えられる) is interpretation: discussion."],
-      ["今後の課題としたい。","おわりに","Leaving something for future work is a typical last line of the conclusion."]
+      ["近年、オンライン授業が注目されている。","はじめに","Many papers open their background with a sentence like “Recently, ～ has attracted attention”."],
+      ["大学生200名を対象に、質問紙調査を実施した。","方法","This sentence says who was studied (対象) and how (質問紙調査), and you’d expect both in the method."],
+      ["表2に示すように、回答者の約6割が～と答えた。","結果","The sentence reports figures from a table, so you’d expect it in the results section."],
+      ["この結果は、先行研究の指摘と一致すると考えられる。","考察","The writer compares the results with earlier studies and uses a hedge (と考えられる). That’s interpretation, so it belongs in the discussion."],
+      ["今後の課題としたい。","おわりに","Authors often end the conclusion by leaving something for future work."]
     ]},
     {id:"e1u6-l2-x3", type:"spot", q:"This is a practice 要旨. Tap every sentence that reports **a result** (not the purpose, method or conclusion).", ask:"reports a result", parts:[
-      {t:"本研究の目的は、大学生の睡眠時間と学業成績の関係を明らかにすることである。", flag:false, why:"本研究の目的は… states the purpose."},
-      {t:"B大学の学生300名を対象に、オンラインで質問紙調査を行った。", flag:false, why:"…を対象に…調査を行った describes the method."},
-      {t:"その結果、平日の睡眠時間が6時間未満の学生は、成績が低い傾向にあった。", flag:true, why:"その結果 introduces a finding: shorter sleep went with lower grades."},
-      {t:"また、睡眠時間と授業の欠席回数には関連が見られた。", flag:true, why:"また adds a second finding (関連が見られた, a relationship was observed)."},
-      {t:"以上から、学生の睡眠に関する支援が必要であると考えられる。", flag:false, why:"以上から…と考えられる draws a hedged conclusion from the results; it is not itself a result."}
+      {t:"本研究の目的は、大学生の睡眠時間と学業成績の関係を明らかにすることである。", flag:false, why:"The words 本研究の目的は… tell you that this sentence states the purpose."},
+      {t:"B大学の学生300名を対象に、オンラインで質問紙調査を行った。", flag:false, why:"The pattern …を対象に…調査を行った describes the method."},
+      {t:"その結果、平日の睡眠時間が6時間未満の学生は、成績が低い傾向にあった。", flag:true, why:"The words その結果 introduce a finding. Here, students who slept less tended to have lower grades."},
+      {t:"また、睡眠時間と授業の欠席回数には関連が見られた。", flag:true, why:"The word また adds a second finding: a relationship was observed (関連が見られた)."},
+      {t:"以上から、学生の睡眠に関する支援が必要であると考えられる。", flag:false, why:"With 以上から…と考えられる, the writer draws a careful conclusion from the results. The sentence isn’t a result itself."}
     ]},
     {id:"e1u6-l2-x4", type:"mcq", q:"Which sentence belongs in 考察 (discussion) rather than 結果 (results)?", options:[
-      {t:"この差は、調査時期が試験期間と重なったためだと考えられる。", ok:true, why:"It explains *why* a difference appeared and is hedged with だと考えられる. Explaining and interpreting is the job of 考察."},
-      {t:"回答者の45%が「毎日利用する」と答えた。", why:"A percentage of respondents is a plain finding: 結果."},
-      {t:"表3は、学年別の利用時間を示したものである。", why:"Describing what a table shows belongs with the results."},
-      {t:"男女間で有意な差は見られなかった。", why:"Reporting that no significant difference was found is still reporting a result."}
+      {t:"この差は、調査時期が試験期間と重なったためだと考えられる。", ok:true, why:"The sentence explains *why* there was a difference, and it’s hedged with だと考えられる. Writers explain and interpret in the 考察."},
+      {t:"回答者の45%が「毎日利用する」と答えた。", why:"This sentence just reports a percentage of respondents, so it belongs in the 結果."},
+      {t:"表3は、学年別の利用時間を示したものである。", why:"The sentence describes what a table shows, so it belongs with the results."},
+      {t:"男女間で有意な差は見られなかった。", why:"“We found no significant difference” is still a result, so it’s reported in the 結果."}
     ]},
     {id:"e1u6-l2-x5", type:"mcq", q:"In a paper, you read 「本稿では、～について検討する」. What does 本稿 refer to?", options:[
-      {t:"The paper you are reading", ok:true, why:"本稿 means “this paper”: the writer refers to their own text. 本論文 means the same."},
-      {t:"The author of the paper", why:"The author is 筆者. 本稿 is the text, not the person."},
-      {t:"A book the author is quoting", why:"Other people’s works are named with their author and year, not 本稿."},
-      {t:"The main body, as opposed to the introduction", why:"The main body of a report is 本論. 本稿 is the whole paper."}
+      {t:"The paper you are reading", ok:true, why:"Writers use 本稿 (“this paper”) for their own text. 本論文 means the same."},
+      {t:"The author of the paper", why:"The author is called 筆者. 本稿 means the text, not the person who wrote it."},
+      {t:"A book the author is quoting", why:"Writers name other people’s works by author and year. They don’t call them 本稿."},
+      {t:"The main body, as opposed to the introduction", why:"The main body of a report is called 本論. 本稿 means the whole paper."}
     ]},
     {id:"e1u6-l2-x6", type:"mcq", q:"Toby, a master’s student in Japanese linguistics, has 20 minutes to decide which of six papers to read closely for his report. What should he read in each paper?", options:[
-      {t:"The title and 要旨, then the purpose at the end of はじめに and the conclusion", ok:true, why:"These parts show what each paper asks and concludes, which is exactly what he needs to choose. Detail can wait."},
-      {t:"The first two pages of each paper", why:"The first pages are mostly background. He may never reach the purpose or the conclusion."},
-      {t:"The 方法 section of each paper", why:"The method matters for judging a study he has already chosen, not for choosing which to read."},
-      {t:"The 参考文献 of each paper", why:"References help him find more sources, but don’t show what each paper argues."}
+      {t:"The title and 要旨, then the purpose at the end of はじめに and the conclusion", ok:true, why:"These parts tell Toby what each paper asks and what it concludes, and that’s enough to choose. He can read the details later."},
+      {t:"The first two pages of each paper", why:"The first pages are mostly background. Toby may never get to the purpose or the conclusion."},
+      {t:"The 方法 section of each paper", why:"Toby needs the method when he judges a study he has already chosen. It won’t help him much with choosing."},
+      {t:"The 参考文献 of each paper", why:"The references can lead Toby to more sources, but they don’t show him what each paper argues."}
     ]},
     {id:"e1u6-l2-x7", type:"sort", q:"Sort these sentences from a practice paper: **結果 (reporting a finding)** or **考察 (interpreting it)**?", buckets:["結果","考察"], items:[
-      {t:"図1に示すように、利用者数は2年間で約2倍に増加した。", b:0, why:"A figure and a number: a plain report of what happened."},
-      {t:"増加の背景には、手続きの簡素化があると考えられる。", b:1, why:"Suggesting a reason (背景には…がある) with a hedge is interpretation."},
-      {t:"自由記述では、「使いやすい」という回答が最も多かった。", b:0, why:"Reporting what respondents wrote most often is a finding."},
-      {t:"この点は、先行研究の結果とは異なっている。", b:1, why:"Comparing with earlier studies is a typical job of 考察."},
-      {t:"ただし、本調査の対象は一つの大学に限られている。", b:1, why:"Admitting a limit of the study (限界) belongs in the discussion."},
-      {t:"4年生の利用時間は、1年生の約半分であった。", b:0, why:"Comparing two groups’ figures, without explaining them, is reporting a result."}
+      {t:"図1に示すように、利用者数は2年間で約2倍に増加した。", b:0, why:"The sentence gives a number from a figure and only reports what happened."},
+      {t:"増加の背景には、手続きの簡素化があると考えられる。", b:1, why:"The writer suggests a reason (背景には…がある) and hedges it, so this is interpretation."},
+      {t:"自由記述では、「使いやすい」という回答が最も多かった。", b:0, why:"The sentence reports what respondents wrote most often, and that’s a finding."},
+      {t:"この点は、先行研究の結果とは異なっている。", b:1, why:"Here the writer compares the finding with earlier studies, which is typical of the 考察."},
+      {t:"ただし、本調査の対象は一つの大学に限られている。", b:1, why:"The writer admits a limit of the study (限界), and limits belong in the discussion."},
+      {t:"4年生の利用時間は、1年生の約半分であった。", b:0, why:"The sentence compares the figures of two groups but doesn’t explain them, so it’s reporting a result."}
     ]}
    ],
    apply:{intro:"Use the J-STAGE article you found in lesson 1, or any free Japanese research paper in your field.", tasks:[
@@ -379,56 +379,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u6-l3-x1", type:"sort", q:"Sort each connective by what it signals.", buckets:["Adds more (添加)","Goes against (逆接)","Leads to a result (因果)"], items:[
-      {t:"また", b:0, why:"また adds another point in the same direction."},
-      {t:"さらに", b:0, why:"さらに (“furthermore”) adds a further point, often a stronger one."},
-      {t:"加えて", b:0, why:"加えて (“in addition”) adds a point."},
-      {t:"しかし", b:1, why:"しかし is the standard written “however”."},
-      {t:"ところが", b:1, why:"ところが introduces a fact that turned out against expectation."},
-      {t:"そのため", b:2, why:"そのため (“for that reason”) introduces a result."},
-      {t:"したがって", b:2, why:"したがって (“therefore”) introduces a conclusion."},
+      {t:"また", b:0, why:"With また, you add another point that goes in the same direction."},
+      {t:"さらに", b:0, why:"Writers use さらに (“furthermore”) to add a further point, often a stronger one."},
+      {t:"加えて", b:0, why:"加えて means “in addition”, so it adds a point."},
+      {t:"しかし", b:1, why:"しかし is the standard word for “however” in writing."},
+      {t:"ところが", b:1, why:"After ところが comes a fact that turned out differently from what people expected."},
+      {t:"そのため", b:2, why:"そのため means “for that reason”, so a result comes next."},
+      {t:"したがって", b:2, why:"したがって means “therefore”, so a conclusion comes next."},
       {t:"よって", b:2, why:"よって (“thus”) is a formal way to draw a conclusion."}
     ]},
     {id:"e1u6-l3-x2", type:"match", q:"Match each connective to what usually comes after it.", pairs:[
-      ["たとえば","A concrete case","たとえば introduces an example (例示)."],
-      ["つまり","The same idea, put more simply","つまり restates or sums up (言い換え)."],
-      ["一方","A second thing compared with the first","一方 sets two things side by side (対比)."],
-      ["では","The next question in the argument","In papers, では often opens a new question: 「では、なぜ…のだろうか。」"],
-      ["なお","A side note or extra detail","なお adds a supplementary note (補足)."]
+      ["たとえば","A concrete case","After たとえば, you can expect an example (例示)."],
+      ["つまり","The same idea, put more simply","Writers use つまり to say something again in other words or to sum it up (言い換え)."],
+      ["一方","A second thing compared with the first","一方 puts two things side by side so that you can compare them (対比)."],
+      ["では","The next question in the argument","In papers, では often opens a new question, as in 「では、なぜ…のだろうか。」"],
+      ["なお","A side note or extra detail","Writers use なお to add an extra note (補足)."]
     ]},
     {id:"e1u6-l3-x3", type:"mcq", q:"Choose the best connective for the gap: 「都市部では人口が増加している。（　）、農村部では減少が続いている。」", options:[
-      {t:"一方", ok:true, why:"The sentences compare two areas side by side, which is what 一方 (対比) does."},
-      {t:"したがって", why:"したがって would mean the rural decline is a result of urban growth. The sentences only compare; they don’t claim one causes the other."},
-      {t:"つまり", why:"つまり restates the same idea. A rural decline is a different fact, not the urban growth said again."},
-      {t:"たとえば", why:"たとえば introduces an example of the previous point. Rural decline is not an example of urban growth."}
+      {t:"一方", ok:true, why:"The two sentences compare cities and rural areas side by side. You use 一方 for a comparison like this (対比)."},
+      {t:"したがって", why:"With したがって, the rural decline would be a result of urban growth. The sentences only compare the two and don’t claim that one causes the other."},
+      {t:"つまり", why:"You use つまり to say the same idea again. The rural decline is a different fact, so it doesn’t repeat the point about urban growth."},
+      {t:"たとえば", why:"After たとえば, you’d expect an example of the point before it. Rural decline isn’t an example of urban growth."}
     ]},
     {id:"e1u6-l3-x4", type:"mcq", q:"In which sentence is ところが used naturally?", options:[
-      {t:"予算は増えた。ところが、利用者は減少した。", ok:true, why:"ところが introduces a fact that went against expectation: more money, yet fewer users. This is its typical use."},
-      {t:"先行研究の多くは都市部を対象としてきた。ところが、本稿では農村部を対象としたい。", why:"ところが reports a fact that turned out against expectation. It isn’t used to introduce the writer’s own intention (対象としたい). しかし would be natural."},
-      {t:"大雨が降った。ところが、試合は中止になった。", why:"Canceling a match after heavy rain is the expected result, so there is nothing surprising to mark. そのため fits."},
-      {t:"調査の方法を説明した。ところが、次に結果を述べる。", why:"Moving on to the next section is not a surprise. 次に or では would be natural."}
+      {t:"予算は増えた。ところが、利用者は減少した。", ok:true, why:"You’d expect more users when there’s more money, but there were fewer. ところが is typically used to introduce a surprising fact like this."},
+      {t:"先行研究の多くは都市部を対象としてきた。ところが、本稿では農村部を対象としたい。", why:"ところが reports a fact that turned out against expectation. You can’t use it to introduce what the writer wants to do (対象としたい). しかし would be natural here."},
+      {t:"大雨が降った。ところが、試合は中止になった。", why:"You’d expect a match to be canceled after heavy rain, so there’s no surprise for ところが to mark. そのため fits here."},
+      {t:"調査の方法を説明した。ところが、次に結果を述べる。", why:"The writer is only moving on to the next section, and that isn’t a surprise. 次に or では would be natural here."}
     ]},
     {id:"e1u6-l3-x5", type:"spot", q:"Read this practice paragraph. Tap every sentence that gives **根拠** (a reason or evidence) for the writer’s claim.", ask:"gives 根拠", parts:[
-      {t:"地方では、高齢者の移動手段の確保が課題となっている。", flag:false, why:"Background: it introduces the problem, but gives no reason for the claim."},
+      {t:"地方では、高齢者の移動手段の確保が課題となっている。", flag:false, why:"This sentence gives the background. It introduces the problem but doesn’t give a reason for the claim."},
       " ",
-      {t:"こうした地域では、路線バスだけでなく、予約制の乗り合いタクシーなどを組み合わせる必要がある。", flag:false, why:"This is the claim itself (～必要がある), not a reason for it."},
+      {t:"こうした地域では、路線バスだけでなく、予約制の乗り合いタクシーなどを組み合わせる必要がある。", flag:false, why:"The ending ～必要がある shows that this is the claim itself, not a reason for it."},
       " ",
-      {t:"なぜなら、利用者の少ない地域では、決まった時刻に走る路線バスを維持する費用が大きいからである。", flag:true, why:"なぜなら～からである gives a reason: a 根拠."},
+      {t:"なぜなら、利用者の少ない地域では、決まった時刻に走る路線バスを維持する費用が大きいからである。", flag:true, why:"The pattern なぜなら～からである gives a reason, so this sentence is a 根拠."},
       " ",
-      {t:"実際、C県の調査では、予約制の交通を導入した地域で高齢者の外出回数が増えたと報告されている。", flag:true, why:"実際 introduces evidence from a survey: a 根拠."},
+      {t:"実際、C県の調査では、予約制の交通を導入した地域で高齢者の外出回数が増えたと報告されている。", flag:true, why:"The word 実際 introduces evidence from a survey, so this sentence is a 根拠."},
       " ",
-      {t:"したがって、地域の実情に合わせて交通手段を組み合わせるべきである。", flag:false, why:"したがって…べきである restates the claim as a conclusion."}
+      {t:"したがって、地域の実情に合わせて交通手段を組み合わせるべきである。", flag:false, why:"With したがって…べきである, the writer states the claim again as a conclusion."}
     ]},
     {id:"e1u6-l3-x6", type:"mcq", q:"「大学の授業で、学生の発言を成績に含める教員は多い。たしかに、発言を評価すれば、授業への参加を促すことができる。しかし、発言の回数だけで評価すると、考えてから話したい学生が不利になるおそれがある。したがって、発言を評価する場合には、回数ではなく内容を重視すべきである。」 Which sentence states the writer’s main claim?", options:[
-      {t:"したがって、発言を評価する場合には、回数ではなく内容を重視すべきである。", ok:true, why:"したがって and ～べきである together mark the writer’s conclusion: what they want readers to accept."},
-      {t:"たしかに、発言を評価すれば、授業への参加を促すことができる。", why:"たしかに marks a concession: a point the writer accepts and then sets aside."},
-      {t:"大学の授業で、学生の発言を成績に含める教員は多い。", why:"This is background: it describes the situation, not the writer’s view."},
-      {t:"しかし、発言の回数だけで評価すると、考えてから話したい学生が不利になるおそれがある。", why:"This raises the problem that supports the claim. The claim itself is the solution after したがって."}
+      {t:"したがって、発言を評価する場合には、回数ではなく内容を重視すべきである。", ok:true, why:"したがって and ～べきである together show you the writer’s conclusion, the point that readers are supposed to accept."},
+      {t:"たしかに、発言を評価すれば、授業への参加を促すことができる。", why:"たしかに marks a concession. The writer accepts this point, then sets it aside."},
+      {t:"大学の授業で、学生の発言を成績に含める教員は多い。", why:"This sentence is background. It describes the situation and doesn’t give the writer’s view."},
+      {t:"しかし、発言の回数だけで評価すると、考えてから話したい学生が不利になるおそれがある。", why:"This sentence raises the problem that supports the claim. The claim itself is the solution, and it comes after したがって."}
     ]},
     {id:"e1u6-l3-x7", type:"order", q:"The connectives give this practice paragraph away. Put its sentences in order.", items:[
-      {t:"近年、多くの大学でレポートの提出が電子化されている。", why:"近年 sets the background, so it opens the paragraph."},
-      {t:"たしかに、電子提出には紙を節約できるという利点がある。", why:"たしかに concedes a point about the situation just described."},
-      {t:"しかし、画面上だけで読み直すと、誤字を見落としやすいという指摘もある。", why:"しかし turns against the concession, so it must follow it."},
-      {t:"したがって、提出前に一度は印刷して読み直すことが望ましい。", why:"したがって draws the conclusion from the problem, so it comes last."}
+      {t:"近年、多くの大学でレポートの提出が電子化されている。", why:"近年 sets the background, so this sentence opens the paragraph."},
+      {t:"たしかに、電子提出には紙を節約できるという利点がある。", why:"With たしかに, the writer admits a good point about the situation. The situation has to be described first."},
+      {t:"しかし、画面上だけで読み直すと、誤字を見落としやすいという指摘もある。", why:"しかし turns against the point that the writer has just admitted, so it has to come right after it."},
+      {t:"したがって、提出前に一度は印刷して読み直すことが望ましい。", why:"したがって draws the conclusion from the problem, so this sentence comes last."}
     ]}
    ],
    apply:{intro:"Use a Japanese paper or a chapter of a 新書. Any field works.", tasks:[
@@ -530,52 +530,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u6-l4-x1", type:"match", q:"Match each piece to its meaning.", pairs:[
-      ["〜化 (都市化, 高齢化)","becoming, making into","化 turns a word into a process: 都市化 is “becoming urban”, urbanization."],
-      ["〜性 (可能性, 重要性)","quality, nature","性 makes an abstract noun of quality: possibility, importance."],
-      ["〜率 (失業率, 回答率)","rate, ratio","率 (りつ) means rate: the unemployment rate, the response rate."],
-      ["〜者 (研究者, 回答者)","person who…","者 (しゃ) marks a person: a researcher, a respondent."],
-      ["未〜 (未解決, 未発表)","not yet","未 means something hasn’t happened yet: unsolved, unpublished."],
-      ["再〜 (再検討, 再評価)","again","再 means doing something again: re-examining, reassessing."]
+      ["〜化 (都市化, 高齢化)","becoming, making into","Adding 化 turns a word into a process. 都市化 is “becoming urban”, or urbanization."],
+      ["〜性 (可能性, 重要性)","quality, nature","Adding 性 makes an abstract noun for a quality, such as possibility or importance."],
+      ["〜率 (失業率, 回答率)","rate, ratio","率 (りつ) means rate, as in the unemployment rate or the response rate."],
+      ["〜者 (研究者, 回答者)","person who…","者 (しゃ) stands for a person, such as a researcher or a respondent."],
+      ["未〜 (未解決, 未発表)","not yet","未 means that something hasn’t happened yet, as in unsolved or unpublished."],
+      ["再〜 (再検討, 再評価)","again","再 means doing something again, as in re-examining or reassessing."]
     ]},
     {id:"e1u6-l4-x2", type:"mcq", q:"In a method section you read: 「未回答の項目は分析から除外した。」 What were removed from the analysis?", options:[
-      {t:"Questions the respondents left unanswered", ok:true, why:"未 (not yet) + 回答 (answer): items that were not answered. 除外した means they were left out of the analysis."},
-      {t:"Questions with wrong answers", why:"未 means “not yet”, not “wrong”. Wrong answers would be something like 誤答."},
-      {t:"Respondents who refused to take part in the survey", why:"項目 means items or questions, not people. People who answered are 回答者."},
-      {t:"Answers that have not been analyzed yet", why:"The sentence says the items were *excluded from* the analysis (分析から除外), not that analysis is still to come."}
+      {t:"Questions the respondents left unanswered", ok:true, why:"未 (not yet) + 回答 (answer) means that these items weren’t answered. 除外した says they were left out of the analysis."},
+      {t:"Questions with wrong answers", why:"未 means “not yet”. It doesn’t mean “wrong”. Wrong answers would be called something like 誤答."},
+      {t:"Respondents who refused to take part in the survey", why:"項目 are items or questions, not people. People who answered are called 回答者."},
+      {t:"Answers that have not been analyzed yet", why:"The sentence says that the items were *excluded from* the analysis (分析から除外). It doesn’t say that the analysis is still to come."}
     ]},
     {id:"e1u6-l4-x3", type:"mcq", q:"How is 回答率 (response rate) read?", options:[
-      {t:"かいとうりつ", ok:true, why:"率 meaning “rate” is read りつ: 回答率, 失業率, 進学率."},
-      {t:"かいとうそつ", why:"そつ is the reading of 率 in words about leading or haste, such as 引率 and 軽率, not in “rate” words."},
-      {t:"かいとうりち", why:"りち is not a reading of 率."},
-      {t:"かいとうらつ", why:"らつ is not a reading of 率."}
+      {t:"かいとうりつ", ok:true, why:"When 率 means “rate”, you read it りつ, as in 回答率, 失業率 and 進学率."},
+      {t:"かいとうそつ", why:"率 is read そつ in words about leading or haste, such as 引率 and 軽率, but not in words for a rate."},
+      {t:"かいとうりち", why:"The kanji 率 is never read りち."},
+      {t:"かいとうらつ", why:"The kanji 率 is never read らつ."}
     ]},
     {id:"e1u6-l4-x4", type:"sort", q:"Which of these words can become a verb by adding **する** directly?", buckets:["Can take する","Cannot take する"], items:[
-      {t:"調査", b:0, why:"調査する (investigate) is a 漢語 + する verb."},
-      {t:"分析", b:0, why:"分析する (analyze) is a 漢語 + する verb."},
-      {t:"比較", b:0, why:"比較する (compare) is a 漢語 + する verb."},
-      {t:"減少", b:0, why:"減少する (decrease) is a 漢語 + する verb."},
-      {t:"可能性", b:1, why:"〜性 words are nouns of quality. You say 可能性がある, not ✗可能性する."},
-      {t:"経済的", b:1, why:"〜的 words work like な-adjectives: 経済的な, 経済的に. They don’t take する."},
-      {t:"回答者", b:1, why:"〜者 words name people. A person can’t be turned into a verb with する; the action is 回答する."},
-      {t:"失業率", b:1, why:"〜率 words name a rate, which is a quantity, not an action."}
+      {t:"調査", b:0, why:"調査 is a 漢語 that takes する, so 調査する means “investigate”."},
+      {t:"分析", b:0, why:"You can say 分析する (analyze), because 分析 is a 漢語 that works with する."},
+      {t:"比較", b:0, why:"比較 is a 漢語, and with する it becomes the verb 比較する (compare)."},
+      {t:"減少", b:0, why:"The 漢語 減少 becomes a verb with する: 減少する means “decrease”."},
+      {t:"可能性", b:1, why:"Words with 〜性 are nouns for a quality. You say 可能性がある, not ✗可能性する."},
+      {t:"経済的", b:1, why:"Words with 〜的 work like な-adjectives, as in 経済的な and 経済的に. They don’t take する."},
+      {t:"回答者", b:1, why:"Words with 〜者 name people, and you can’t turn a person into a verb with する. The action is 回答する."},
+      {t:"失業率", b:1, why:"Words with 〜率 name a rate. A rate is a quantity, not an action, so する doesn’t fit."}
     ]},
     {id:"e1u6-l4-x5", type:"mcq", q:"Which is the best English translation of the paper title 「日本語学習者における敬語使用に関する研究」?", options:[
-      {t:"A study on the use of keigo among learners of Japanese", ok:true, why:"The head noun is 研究 (study). に関する (on, concerning) links 敬語使用 (keigo use), and における (among, in) links 日本語学習者 (learners of Japanese)."},
-      {t:"Learners of Japanese study keigo", why:"The title has no verb: 研究 is a noun at the end, the head of the phrase. It names a study, not an action of learners."},
-      {t:"Research on learners of Japanese as users of keigo", why:"における means “among, in” and attaches to 敬語使用, not “as users of”. The study is about keigo use."},
-      {t:"Keigo research carried out in Japanese language schools", why:"日本語学習者 means learners of Japanese, not schools, and the title doesn’t mention schools."}
+      {t:"A study on the use of keigo among learners of Japanese", ok:true, why:"The head noun is 研究 (study). に関する (on, concerning) links it to 敬語使用 (keigo use), and における (among, in) links that to 日本語学習者 (learners of Japanese)."},
+      {t:"Learners of Japanese study keigo", why:"The title has no verb. 研究 at the end is a noun and the head of the phrase, so the title names a study. It doesn’t say what learners do."},
+      {t:"Research on learners of Japanese as users of keigo", why:"における means “among, in” and links the learners to 敬語使用. It doesn’t mean “as users of”. The study is about keigo use."},
+      {t:"Keigo research carried out in Japanese language schools", why:"日本語学習者 are learners of Japanese. The title doesn’t mention any schools."}
     ]},
     {id:"e1u6-l4-x6", type:"mcq", q:"What is the head noun of 「地方の大学に進学した留学生が卒業後に直面する問題」?", options:[
-      {t:"問題", ok:true, why:"In Japanese, describing words come before the noun, so the head is at the end: 問題 (problems). Everything before it says which problems."},
-      {t:"留学生", why:"留学生 is the subject inside the description (the students who face the problems), not the head of the whole phrase."},
-      {t:"大学", why:"大学 is part of the description of the students (who entered regional universities)."},
-      {t:"卒業後", why:"卒業後 (after graduating) says when the problems are faced; it describes, it isn’t the head."}
+      {t:"問題", ok:true, why:"In Japanese, the words that describe a noun come before it, so the head is at the end. Here it’s 問題 (problems), and everything before it says which problems."},
+      {t:"留学生", why:"留学生 is the subject inside the description, because the students are the ones who face the problems. It isn’t the head of the whole phrase."},
+      {t:"大学", why:"大学 belongs to the description of the students, who entered regional universities."},
+      {t:"卒業後", why:"卒業後 (after graduating) tells you when the students face the problems. It’s part of the description, not the head."}
     ]},
     {id:"e1u6-l4-x7", type:"mcq", q:"Cheska, a master’s student in regional disaster and community studies, uses a pop-up dictionary while reading. It shows しゅっせいりつ for 出生率, but her lecturer said しゅっしょうりつ. What should she conclude?", options:[
-      {t:"Both readings are accepted; she can follow her lecturer’s usage", ok:true, why:"Right. Dictionaries list both readings for 出生率. When a word has two accepted readings, follow the usage of your teacher and field."},
-      {t:"The pop-up dictionary is broken and shouldn’t be used for reading", why:"The tool isn’t wrong here: it has shown one of two accepted readings. Tools are still very useful; just check readings that matter."},
-      {t:"Her lecturer made a mistake", why:"しゅっしょうりつ is an accepted reading, and it is widely used in population statistics."},
-      {t:"出生率 must mean two different things", why:"The two readings have the same meaning, the birth rate."}
+      {t:"Both readings are accepted; she can follow her lecturer’s usage", ok:true, why:"Dictionaries list both readings for 出生率. When a word has two accepted readings, use the one that your teacher and your field use."},
+      {t:"The pop-up dictionary is broken and shouldn’t be used for reading", why:"The dictionary isn’t wrong here, because it shows one of two accepted readings. These tools are still very useful. Just check the readings that matter."},
+      {t:"Her lecturer made a mistake", why:"しゅっしょうりつ is an accepted reading, and it’s widely used in population statistics."},
+      {t:"出生率 must mean two different things", why:"Both readings mean the same thing, the birth rate."}
     ]}
    ],
    apply:{intro:"You need a Japanese text in your field (a paper from lesson 1 works well) and a phone or computer.", tasks:[
@@ -688,55 +688,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u6-l5-x1", type:"sort", q:"You are summarizing a paper. Sort each element: **usually keep** or **usually cut**?", buckets:["Usually keep","Usually cut"], items:[
-      {t:"The author’s main claim", b:0, why:"The 主張 is the heart of any summary."},
+      {t:"The author’s main claim", b:0, why:"A summary has to tell readers what the author claims, so keep the 主張."},
       {t:"The main reasons given for the claim", b:0, why:"The 根拠 show why the author believes the claim. Keep the main ones."},
-      {t:"The author’s conclusion", b:0, why:"The conclusion (often after したがって or 以上から) belongs in the summary."},
-      {t:"An example introduced with たとえば", b:1, why:"Examples illustrate. They help the original reader, but a summary keeps the point, not the illustration."},
-      {t:"A personal story used to illustrate a point", b:1, why:"An anecdote is a kind of example. Cut it unless it is the evidence itself."},
-      {t:"A sentence that restates an earlier point", b:1, why:"Repetition adds nothing to a summary."},
+      {t:"The author’s conclusion", b:0, why:"The author’s conclusion belongs in the summary. You’ll often find it after したがって or 以上から."},
+      {t:"An example introduced with たとえば", b:1, why:"An example helps readers of the original text to picture the point. In a summary, you keep the point and leave the example out."},
+      {t:"A personal story used to illustrate a point", b:1, why:"A personal story is a kind of example. Cut it unless it’s the evidence itself."},
+      {t:"A sentence that restates an earlier point", b:1, why:"Readers of a summary only need each point once, so you can cut the repetition."},
       {t:"Your own view of the author’s argument", b:1, why:"A 要約 reports the author’s view. If the task asks for your opinion, write it separately."}
     ]},
     {id:"e1u6-l5-x2", type:"mcq", q:"The source says: 「この結果から、睡眠時間の短さが成績の低下につながっている可能性が考えられる。」 Which summary sentence is the most accurate?", options:[
-      {t:"筆者は、睡眠時間の短さが成績の低下につながっている可能性を指摘している。", ok:true, why:"It keeps the hedge (可能性) and reports it with a suitable verb (指摘している), in である style."},
+      {t:"筆者は、睡眠時間の短さが成績の低下につながっている可能性を指摘している。", ok:true, why:"This sentence keeps the hedge (可能性), reports it with a suitable verb (指摘している) and stays in である style."},
       {t:"筆者は、睡眠不足が成績低下の原因であることを証明した。", why:"The source only suggests a possibility. “Proved that sleep loss is the cause” is far stronger than what the author said."},
-      {t:"睡眠時間が短いと成績が下がるので、学生はもっと寝るべきだと思う。", why:"It drops the hedge, adds advice the author didn’t give, and expresses the summarizer’s own opinion (と思う)."},
-      {t:"この結果から、睡眠時間の短さが成績の低下につながっている可能性が考えられます。", why:"It copies the sentence and switches to です・ます style. It shows no understanding and breaks the summary’s style."}
+      {t:"睡眠時間が短いと成績が下がるので、学生はもっと寝るべきだと思う。", why:"This version drops the hedge and adds advice that the author didn’t give. It also ends with the summarizer’s own opinion (と思う)."},
+      {t:"この結果から、睡眠時間の短さが成績の低下につながっている可能性が考えられます。", why:"This version copies the source and only switches to です・ます, which doesn’t fit the style of a summary. It also doesn’t show that the writer understood the text."}
     ]},
     {id:"e1u6-l5-x3", type:"spot", q:"A student’s 要約 of the library text in this lesson. Tap every part that is a **problem** in a である-style summary.", ask:"is a problem", parts:[
-      {t:"筆者によれば、多くの大学図書館は話し合いながら学ぶ場へと変わりつつあります。", flag:true, why:"変わりつつあります is です・ます style. A である-style summary needs 変わりつつある."},
+      {t:"筆者によれば、多くの大学図書館は話し合いながら学ぶ場へと変わりつつあります。", flag:true, why:"変わりつつあります is in です・ます style. In a である-style summary, you’d write 変わりつつある."},
       " ",
-      {t:"たとえば、可動式の机やホワイトボードを備えた「ラーニング・コモンズ」を設ける大学が増えている。", flag:true, why:"This is an example, copied word for word. A summary cuts examples and doesn’t copy sentences."},
+      {t:"たとえば、可動式の机やホワイトボードを備えた「ラーニング・コモンズ」を設ける大学が増えている。", flag:true, why:"This is an example, and the student copied it word for word. Leave examples out of a summary, and don’t copy sentences."},
       " ",
-      {t:"しかし、静かに集中したい学生が利用しにくくなったという声もある。", flag:false, why:"This is the problem the author raises, with its hedge (という声もある) kept. It belongs in the summary."},
+      {t:"しかし、静かに集中したい学生が利用しにくくなったという声もある。", flag:false, why:"The author raises this problem, and the student kept the hedge (という声もある). It belongs in the summary."},
       " ",
-      {t:"私も、静かに勉強できる場所は必要だと思う。", flag:true, why:"This is the student’s own opinion. It has no place in the 要約 itself."},
+      {t:"私も、静かに勉強できる場所は必要だと思う。", flag:true, why:"The student is giving their own opinion here. It doesn’t belong in the 要約 itself."},
       " ",
-      {t:"そのため筆者は、話し合う場と静かに学ぶ場を分けて設計する必要があると主張している。", flag:false, why:"The author’s claim, reported with 主張している in である style: exactly what a summary needs."}
+      {t:"そのため筆者は、話し合う場と静かに学ぶ場を分けて設計する必要があると主張している。", flag:false, why:"The student reports the author’s claim with 主張している and stays in である style. A summary needs this sentence."}
     ]},
     {id:"e1u6-l5-x4", type:"mcq", q:"Which is the correct である-style version of 「筆者は、制度の見直しが必要だと述べています。」?", options:[
-      {t:"筆者は、制度の見直しが必要だと述べている。", ok:true, why:"述べています becomes 述べている: the plain form of ている, as である style requires."},
-      {t:"筆者は、制度の見直しが必要だと述べてる。", why:"述べてる drops the い of ている. That is a spoken contraction (話し言葉) and doesn’t belong in written reports."},
-      {t:"筆者は、制度の見直しが必要だと述べているである。", why:"である attaches to nouns and な-adjectives (or to の, as in ～のである), not directly to a verb. The plain verb form 述べている already ends the sentence."},
-      {t:"筆者は、制度の見直しが必要だと述べております。", why:"述べております uses おる, a courteous form (丁重語, also called 謙譲語Ⅱ), plus ます. It is still です・ます style, suited to formal speech and letters, not to a である summary."}
+      {t:"筆者は、制度の見直しが必要だと述べている。", ok:true, why:"In である style, ている stays in its plain form, so 述べています becomes 述べている."},
+      {t:"筆者は、制度の見直しが必要だと述べてる。", why:"述べてる drops the い of ている. People shorten it like this when they speak (話し言葉), but it doesn’t belong in a written report."},
+      {t:"筆者は、制度の見直しが必要だと述べているである。", why:"である goes after nouns and な-adjectives (or after の, as in ～のである), not directly after a verb. The plain verb 述べている is already a complete ending."},
+      {t:"筆者は、制度の見直しが必要だと述べております。", why:"述べております uses おる, a courteous form (丁重語, also called 謙譲語Ⅱ), plus ます. It’s still です・ます style. It suits formal speech and letters, but not a である summary."}
     ]},
     {id:"e1u6-l5-x5", type:"order", q:"Put the steps for writing a 要約 in order.", items:[
-      {t:"Read the whole text and find its question and 主張", why:"You can’t choose what to keep until you know the main point."},
-      {t:"Mark the main sentence of each paragraph or section", why:"This turns a long text into a short list of points."},
-      {t:"Decide what to keep (主張, 根拠) and what to cut (examples, repetition)", why:"Choosing comes before writing."},
-      {t:"Write in your own words in である style, without looking at the text", why:"Writing from your notes, not the original, keeps the wording your own."},
-      {t:"Check accuracy, hedges, style and 字数 against the original", why:"Checking comes last, when there is a full draft to compare."}
+      {t:"Read the whole text and find its question and 主張", why:"Until you know the main point, you can’t choose what to keep."},
+      {t:"Mark the main sentence of each paragraph or section", why:"Marking the main sentences turns a long text into a short list of points."},
+      {t:"Decide what to keep (主張, 根拠) and what to cut (examples, repetition)", why:"Choose what to keep before you start to write."},
+      {t:"Write in your own words in である style, without looking at the text", why:"If you write from your notes and don’t look at the original, the wording will be your own."},
+      {t:"Check accuracy, hedges, style and 字数 against the original", why:"Check at the end, when you have a full draft to compare with the original."}
     ]},
     {id:"e1u6-l5-x6", type:"match", q:"Match each reporting verb to its meaning.", pairs:[
-      ["述べている","states, says (neutral)","述べる is the neutral verb for what a text says."],
-      ["主張している","argues, claims","主張する reports the author’s main point."],
-      ["指摘している","points out","指摘する is used for drawing attention to a problem or fact."],
-      ["論じている","discusses at length","論じる means to discuss or argue a topic in depth."],
-      ["結論づけている","concludes","結論づける reports the conclusion the author reaches."]
+      ["述べている","states, says (neutral)","述べる is a neutral verb for what a text says."],
+      ["主張している","argues, claims","Use 主張する to report the author’s main point."],
+      ["指摘している","points out","Use 指摘する when the author draws attention to a problem or a fact."],
+      ["論じている","discusses at length","論じる means that the author discusses or argues a topic in depth."],
+      ["結論づけている","concludes","Use 結論づける to report the conclusion that the author reaches."]
     ]},
-    {id:"e1u6-l5-x7", type:"number", q:"Your teacher asks for a summary of 400字以内 (400 characters or fewer) and says it must be at least 90% of the limit. What is the smallest number of characters your summary can have?", answer:360, tol:0, unit:"字", why:"90% of 400 = 0.9 × 400 = 360. So the summary must be between 360 and 400 characters, counting punctuation such as 、 and 。 as characters.", wrongs:[
-      {v:40, tol:0, why:"40 is 10% of 400: the part you are allowed to leave unused, not the minimum length."},
-      {v:400, tol:0, why:"400 is the maximum (以内 means “within”), not the minimum."},
-      {v:440, tol:0, why:"440 is 110% of 400. 以内 means the summary must not go over 400."}
+    {id:"e1u6-l5-x7", type:"number", q:"Your teacher asks for a summary of 400字以内 (400 characters or fewer) and says it must be at least 90% of the limit. What is the smallest number of characters your summary can have?", answer:360, tol:0, unit:"字", why:"90% of 400 is 0.9 × 400 = 360. So the summary must have between 360 and 400 characters, and punctuation such as 、 and 。 counts too.", wrongs:[
+      {v:40, tol:0, why:"You worked out 10% of 400. Those 40 characters are the part you’re allowed to leave unused, not the minimum length."},
+      {v:400, tol:0, why:"400 is the maximum, because 以内 means “within”. The question asks for the minimum."},
+      {v:440, tol:0, why:"440 is 110% of 400. 以内 means that the summary must not go over 400."}
     ]}
    ],
    apply:{intro:"Use any Japanese text of 1,500–4,000 characters: a section of a paper, a chapter of a 新書, or an article from your course.", tasks:[
@@ -752,65 +752,65 @@ ICA.addUnit({
   checkpoint:["e1u6-q02","e1u6-q05","e1u6-q11","e1u6-q14","e1u6-q20","e1u6-q23","e1u6-q29","e1u6-q32","e1u6-q35","e1u6-q38","e1u6-q42","e1u6-q44"],
   cpBank:[
    {id:"e1u6-cp01", lesson:"e1u6-l1", level:1, q:"Dmitri searches CiNii Research for コンピューター教育 and finds fewer papers than he expected. Which extra search is most likely to help?", options:[
-     {t:"コンピュータ教育, without the final long-vowel mark", ok:true, why:"Katakana words are often written with or without a final ー. Many papers write コンピュータ, so search both spellings."},
-     {t:"コンピューター教育 again, later in the day", why:"The same search gives the same results. Try spelling variants, synonyms or wider words instead."},
-     {t:"コンピューター教育の歴史と未来, as a longer phrase", why:"Adding words narrows a search. When results are too few, try variants or wider words."},
-     {t:"English words only, because Japanese titles can’t be searched", why:"English words can help, since many papers have English titles, but Japanese titles are searchable. Try the spelling variant first."}]},
+     {t:"コンピュータ教育, without the final long-vowel mark", ok:true, why:"Katakana words are often written with or without a final ー. Many papers use コンピュータ, so Dmitri should search for both spellings."},
+     {t:"コンピューター教育 again, later in the day", why:"The same search will give Dmitri the same results. He should try spelling variants, synonyms or wider words instead."},
+     {t:"コンピューター教育の歴史と未来, as a longer phrase", why:"Extra words narrow a search. When you get too few results, try variants or wider words."},
+     {t:"English words only, because Japanese titles can’t be searched", why:"English words can help, since many papers have English titles. But you can search Japanese titles too, so try the spelling variant first."}]},
    {id:"e1u6-cp02", lesson:"e1u6-l1", level:2, q:"Priya finds a useful paper in a university faculty’s 紀要. Before using it as her main evidence, what should she do?", options:[
-     {t:"Nothing: every 紀要 paper is peer-reviewed, like a society journal", why:"Review varies: some bulletins review papers, but many only edit them."},
-     {t:"Reject it: 紀要 papers are always unreliable", why:"Some 紀要 papers are excellent. An unreviewed text is not automatically bad."},
-     {t:"Check the bulletin’s review policy, then read it critically", ok:true, why:"Checking varies between 紀要, so look at the policy and read critically. Peer review is a sign of weight, not a guarantee of truth."},
-     {t:"Look for a 新書 on the topic instead, because 新書 are peer-reviewed", why:"新書 are edited by the publisher, not peer-reviewed. They are good for background, not as main evidence."}]},
+     {t:"Nothing: every 紀要 paper is peer-reviewed, like a society journal", why:"Review practices vary. Some bulletins review their papers, but many only edit them."},
+     {t:"Reject it: 紀要 papers are always unreliable", why:"Some 紀要 papers are excellent. A text isn’t automatically bad because nobody peer-reviewed it."},
+     {t:"Check the bulletin’s review policy, then read it critically", ok:true, why:"How papers are checked varies between 紀要, so Priya should look at the policy and read critically. Peer review gives a paper more weight, but it doesn’t guarantee that the paper is true."},
+     {t:"Look for a 新書 on the topic instead, because 新書 are peer-reviewed", why:"The publisher edits a 新書, but nobody peer-reviews it. Priya can use one for background, but not as her main evidence."}]},
    {id:"e1u6-cp03", lesson:"e1u6-l2", level:1, q:"In which section of a 論文 would you most expect this sentence? 「本研究の[限界]{げんかい}として、[対象者]{たいしょうしゃ}が一つの大学の学生に限られていた点が挙げられる。」 (“One limitation of this study is that the participants were all students at one university.”)", options:[
-     {t:"方法", why:"方法 says who was studied and how. Admitting that this is a weakness belongs where the results are interpreted."},
-     {t:"結果", why:"結果 reports what was found. This sentence judges the study; it doesn’t report a finding."},
-     {t:"キーワード", why:"キーワード lists three to five search terms, not full sentences."},
-     {t:"考察", ok:true, why:"考察 interprets the results, compares them with earlier studies and admits limits, such as a narrow group of participants."}]},
+     {t:"方法", why:"方法 says who was studied and how. When authors admit that this is a weakness, they do it where they interpret the results."},
+     {t:"結果", why:"結果 reports what was found. This sentence judges the study and doesn’t report a finding."},
+     {t:"キーワード", why:"キーワード lists three to five search terms. You won’t find full sentences there."},
+     {t:"考察", ok:true, why:"In the 考察, authors interpret the results and compare them with earlier studies. They also admit limits, such as a narrow group of participants."}]},
    {id:"e1u6-cp04", lesson:"e1u6-l2", level:2, q:"These four sentences come from the はじめに of a practice paper. Which one states the paper’s purpose?", options:[
-     {t:"近年、高齢者のSNS利用が増えている。", why:"This is background (近年…), the first step of はじめに."},
-     {t:"しかし、地方に住む高齢者の利用の[実態]{じったい}は、十分に明らかにされていない。", why:"This shows the gap in research (しかし…されていない). The purpose comes next."},
-     {t:"佐藤（2020）は、高齢者の利用が都市部に[偏]{かたよ}っていると指摘している。", why:"This reports an earlier study, so it is 先行研究."},
-     {t:"そこで本稿では、B県の高齢者がSNSを何に利用しているかを明らかにすることを目的とする。", ok:true, why:"そこで本稿では…目的とする is the purpose sentence: the single most useful sentence in a paper."}]},
+     {t:"近年、高齢者のSNS利用が増えている。", why:"The word 近年 shows that this is background, the first step of はじめに."},
+     {t:"しかし、地方に住む高齢者の利用の[実態]{じったい}は、十分に明らかにされていない。", why:"With しかし…されていない, the author shows a gap in the research. The purpose comes next."},
+     {t:"佐藤（2020）は、高齢者の利用が都市部に[偏]{かたよ}っていると指摘している。", why:"This sentence reports an earlier study, so it’s 先行研究."},
+     {t:"そこで本稿では、B県の高齢者がSNSを何に利用しているかを明らかにすることを目的とする。", ok:true, why:"The pattern そこで本稿では…目的とする states the purpose. No other sentence in a paper is as useful to you as this one."}]},
    {id:"e1u6-cp05", lesson:"e1u6-l2", level:3, q:"A paper’s 結果 says 「A群の得点はB群より高かった。」 Its 考察 says 「この差は、A群の練習時間が長かったためである可能性がある。」 Lucía’s report says 「この研究は、練習時間が長いと得点が上がることを示した。」 What is the main problem?", options:[
-     {t:"There is no problem, because 結果 and 考察 say the same thing here", why:"結果 reports what was found; 考察 interprets it. Here the 考察 offers only a possible explanation."},
-     {t:"She reports a possible explanation (可能性がある) as a proven fact", ok:true, why:"The study found a difference; the cause was only suggested. Keep the author’s level of certainty when you report a paper."},
-     {t:"She should have written her sentence in です・ます style instead", why:"Reports are normally in である style. The problem is what she claims, not the style."},
-     {t:"She should have reported the 方法 section, not the 考察", why:"方法 describes how the study was done. The problem is turning a hedged interpretation into a fact."}]},
+     {t:"There is no problem, because 結果 and 考察 say the same thing here", why:"結果 reports what was found, and 考察 interprets it. In this paper, the 考察 only offers a possible explanation."},
+     {t:"She reports a possible explanation (可能性がある) as a proven fact", ok:true, why:"The study found a difference, but the author only suggested the cause. When you report a paper, sound as certain as the author does, and no more."},
+     {t:"She should have written her sentence in です・ます style instead", why:"Reports are normally written in である style, so her style is fine. The problem is what she claims."},
+     {t:"She should have reported the 方法 section, not the 考察", why:"方法 describes how the study was done, so it wouldn’t help here. The problem is that Lucía turned a careful interpretation into a fact."}]},
    {id:"e1u6-cp06", lesson:"e1u6-l3", level:1, q:"Which connective fits best? 「調査は2023年5月に実施した。（　）、回答者の[氏名]{しめい}は記録していない。」 (“The survey was carried out in May 2023. ( ), respondents’ names were not recorded.”)", options:[
-     {t:"したがって", why:"したがって leads to a result or conclusion. Not recording names doesn’t follow from the date of the survey."},
-     {t:"たとえば", why:"たとえば introduces an example, and the second sentence is not an example of the first."},
-     {t:"なお", ok:true, why:"なお adds a side note or detail (“note that…”), which is exactly what the second sentence does."},
-     {t:"つまり", why:"つまり restates the same idea, but the second sentence gives new information."}]},
+     {t:"したがって", why:"After したがって, you’d expect a result or a conclusion. The date of the survey isn’t a reason for not recording names."},
+     {t:"たとえば", why:"After たとえば, you’d expect an example, but the second sentence isn’t an example of the first."},
+     {t:"なお", ok:true, why:"The second sentence adds a detail on the side, and that’s how writers use なお (“note that…”)."},
+     {t:"つまり", why:"With つまり, the second sentence would repeat the same idea, but it gives new information."}]},
    {id:"e1u6-cp07", lesson:"e1u6-l3", level:2, q:"Hana is summarizing this paragraph: 「A市では、駅前の[駐輪場]{ちゅうりんじょう}が毎朝[満車]{まんしゃ}になる。たとえば、平日の8時には空きがほとんどない。市の調査によると、利用者の約6割が通学の高校生である。したがって、市は高校と協力して駐輪場を増やす必要がある。」 Which sentence would she usually cut?", options:[
-     {t:"「A市では、駅前の駐輪場が毎朝満車になる。」", why:"This is the problem the paragraph answers, which a summary usually keeps."},
-     {t:"「たとえば、平日の8時には空きがほとんどない。」", ok:true, why:"After たとえば comes an example that illustrates the point. A summary usually cuts examples and keeps the 根拠."},
-     {t:"「市の調査によると、利用者の約6割が通学の高校生である。」", why:"This is 根拠 from data (調査によると), the evidence for working with high schools. Keep it."},
-     {t:"「したがって、市は高校と協力して駐輪場を増やす必要がある。」", why:"This is the 主張 (したがって…必要がある), the most important thing to keep."}]},
+     {t:"「A市では、駅前の駐輪場が毎朝満車になる。」", why:"The whole paragraph is an answer to this problem, so a summary usually keeps it."},
+     {t:"「たとえば、平日の8時には空きがほとんどない。」", ok:true, why:"After たとえば comes an example that illustrates the point. In a summary, you usually cut the examples and keep the 根拠."},
+     {t:"「市の調査によると、利用者の約6割が通学の高校生である。」", why:"調査によると shows that this is 根拠 from data. It’s the evidence for working with high schools, so Hana should keep it."},
+     {t:"「したがって、市は高校と協力して駐輪場を増やす必要がある。」", why:"The pattern したがって…必要がある shows that this is the 主張, the most important thing to keep."}]},
    {id:"e1u6-cp08", lesson:"e1u6-l3", level:3, q:"Suppose a paper surveyed one class of 30 students. It ends: 「したがって、すべての大学で授業を[録画]{ろくが}すべきではないだろうか。」 How should a careful reader take this sentence?", options:[
-     {t:"As a softened claim, and ask whether one class of 30 supports it", ok:true, why:"The writer is making a claim, softly. Careful reading also asks whether the evidence justifies the link that したがって announces."},
-     {t:"As a real question: the author doesn’t know the answer and is asking readers", why:"～のではないだろうか is not a real question. It is a softened claim."},
-     {t:"As a proven conclusion, because したがって shows that the conclusion follows", why:"A connective shows the link the writer intends. It doesn’t by itself make a conclusion follow."},
-     {t:"As background information that a summary can cut", why:"A claim after したがって is the main point, which a summary keeps."}]},
+     {t:"As a softened claim, and ask whether one class of 30 supports it", ok:true, why:"The writer is making a claim in a soft way. A careful reader also asks whether the evidence is good enough for the link that したがって announces."},
+     {t:"As a real question: the author doesn’t know the answer and is asking readers", why:"The author isn’t really asking with ～のではないだろうか. It’s a softened claim."},
+     {t:"As a proven conclusion, because したがって shows that the conclusion follows", why:"A connective shows you the link that the writer has in mind. It doesn’t prove that the conclusion really follows."},
+     {t:"As background information that a summary can cut", why:"A claim after したがって is the main point, so a summary keeps it."}]},
    {id:"e1u6-cp09", lesson:"e1u6-l4", level:2, q:"Which sentence is correct?", options:[
-     {t:"経済的な理由で、進学をあきらめる学生もいる。", ok:true, why:"〜的 words work like な-adjectives: 経済的な + noun."},
-     {t:"経済的の理由で、進学をあきらめる学生もいる。", why:"Before a noun, 〜的 words take な, like な-adjectives, not の."},
-     {t:"経済的する理由で、進学をあきらめる学生もいる。", why:"Words ending in 〜的 can’t become verbs with する."},
-     {t:"経済性な理由で、進学をあきらめる学生もいる。", why:"〜性 makes a noun (a quality or nature), so it can’t take な. The adjective form is 経済的な."}]},
+     {t:"経済的な理由で、進学をあきらめる学生もいる。", ok:true, why:"Words with 〜的 work like な-adjectives, so you say 経済的な before a noun."},
+     {t:"経済的の理由で、進学をあきらめる学生もいる。", why:"Words with 〜的 work like な-adjectives. Before a noun they take な, not の."},
+     {t:"経済的する理由で、進学をあきらめる学生もいる。", why:"You can’t turn words that end in 〜的 into verbs with する."},
+     {t:"経済性な理由で、進学をあきらめる学生もいる。", why:"Adding 〜性 makes a noun for a quality or nature, and it can’t take な. The adjective form is 経済的な."}]},
    {id:"e1u6-cp10", lesson:"e1u6-l4", level:3, q:"Mei reads in a 方法 section: 「本研究では、無作為に選んだ300名を対象とした。」 She splits 無作為 into 無 (without) + 作為 and guesses that the 300 people “did nothing”. What is the best response?", options:[
-     {t:"Her guess is right: a word always means the sum of its parts", why:"A word is not always the sum of its parts (compare 非常口, an emergency exit). If a guess doesn’t fit, look it up."},
-     {t:"無作為 means “random”; she should check key method words like this", ok:true, why:"無作為 is the “random” of random sampling. Guess to keep reading, but confirm the words that matter, such as those describing the method."},
-     {t:"無作為 means “carefully selected”, the opposite of random", why:"It means random: chosen without the researcher picking particular people."},
-     {t:"She can skip it, because words in the 方法 section never affect the meaning", why:"How participants were chosen matters when you judge a study. Words that matter should be checked."}]},
+     {t:"Her guess is right: a word always means the sum of its parts", why:"You can’t always add up the parts of a word to get its meaning. For example, 非常口 is an emergency exit. If your guess doesn’t fit, look the word up."},
+     {t:"無作為 means “random”; she should check key method words like this", ok:true, why:"無作為 is the “random” in random sampling. Mei can guess so that she can keep reading, but she should check the words that matter, such as those that describe the method."},
+     {t:"無作為 means “carefully selected”, the opposite of random", why:"無作為 means random. The researcher didn’t pick particular people."},
+     {t:"She can skip it, because words in the 方法 section never affect the meaning", why:"When you judge a study, it matters how the participants were chosen. Mei should check important words like this one."}]},
    {id:"e1u6-cp11", lesson:"e1u6-l5", level:2, q:"Tomás is writing a long report. In one section he summarizes a paper by 田中 (2021); elsewhere he writes about his own research. How should he refer to Tanaka and Tanaka’s paper?", options:[
-     {t:"As 筆者 and 本稿, as in a 要約 exercise", why:"In a longer report, 筆者 can mean Tomás himself and 本稿 means his own report, so these would confuse readers."},
-     {t:"By name: 「田中（2021）は、～と述べている」, then 田中は…", ok:true, why:"Naming the author avoids confusion, because in his own writing 筆者 and 本稿 refer to him and his report."},
+     {t:"As 筆者 and 本稿, as in a 要約 exercise", why:"In a longer report, 筆者 can mean Tomás himself, and 本稿 means his own report. Readers would get confused."},
+     {t:"By name: 「田中（2021）は、～と述べている」, then 田中は…", ok:true, why:"When Tomás names the author, nobody gets confused. In his own writing, 筆者 and 本稿 refer to him and his report."},
      {t:"As 私 and 本研究", why:"Japanese papers rarely use 私, and 本研究 would mean Tomás’s own study, not Tanaka’s."},
-     {t:"He shouldn’t name Tanaka at all, to keep the summary short", why:"A summary of a named source names the author and year, at least once at the start."}]},
+     {t:"He shouldn’t name Tanaka at all, to keep the summary short", why:"When you summarize a named source, give the author and year at least once, at the start."}]},
    {id:"e1u6-cp12", lesson:"e1u6-l5", level:3, q:"Source text: 「近年、自転車で通学する大学生が増えている。たとえば、B大学では[駐輪場]{ちゅうりんじょう}を2倍に広げた。自転車通学は、[運動不足]{うんどうぶそく}の[解消]{かいしょう}につながる可能性がある。しかし、事故も増えているため、大学は安全教育を行う必要がある。」 Which 要約 is best?", options:[
-     {t:"近年、自転車で通学する大学生が増えている。たとえば、B大学では駐輪場を2倍に広げた。", why:"It copies the source’s sentences, keeps the example and loses the author’s claim."},
-     {t:"自転車通学は運動不足を解消する。しかし、事故が増えているため、大学は安全教育を行う必要があると筆者は主張しています。私も賛成です。", why:"It turns 可能性がある into a fact, mixes in です・ます, and adds the writer’s own opinion."},
-     {t:"筆者によれば、B大学は駐輪場を2倍に広げた。そのため筆者は、すべての大学が駐輪場を広げるべきだと主張している。", why:"It keeps only the example and invents a claim that the text doesn’t make."},
-     {t:"筆者によれば、自転車で通学する大学生が増えており、運動不足の解消につながる可能性がある一方、事故も増えている。そのため筆者は、大学が安全教育を行う必要があると主張している。", ok:true, why:"It keeps the trend, the hedged benefit, the problem and the claim, cuts the example, and uses new sentences in である style."}]}
+     {t:"近年、自転車で通学する大学生が増えている。たとえば、B大学では駐輪場を2倍に広げた。", why:"This version copies the source’s sentences. It keeps the example but loses the author’s claim."},
+     {t:"自転車通学は運動不足を解消する。しかし、事故が増えているため、大学は安全教育を行う必要があると筆者は主張しています。私も賛成です。", why:"This version turns 可能性がある into a fact and mixes in です・ます. It also adds the writer’s own opinion."},
+     {t:"筆者によれば、B大学は駐輪場を2倍に広げた。そのため筆者は、すべての大学が駐輪場を広げるべきだと主張している。", why:"This version keeps only the example. It also invents a claim that the text doesn’t make."},
+     {t:"筆者によれば、自転車で通学する大学生が増えており、運動不足の解消につながる可能性がある一方、事故も増えている。そのため筆者は、大学が安全教育を行う必要があると主張している。", ok:true, why:"This version has the trend, the possible benefit with its hedge, the problem and the claim. The example is gone, and the sentences are new and in である style."}]}
   ],
   codex:[
    {id:"reading-japanese-papers", title:"Japanese academic texts and how to read them", aka:["論文","新書","白書","紀要","学術雑誌","査読","reading academic Japanese"], tags:["academic Japanese","reading"],
@@ -1159,278 +1159,278 @@ ICA.addUnit({
   bank:[
    /* ---------- Lesson 1 ---------- */
    {id:"e1u6-q01", lesson:"e1u6-l1", level:1, q:"What is a 紀要 (kiyō)?", options:[
-     {t:"A bulletin of papers published by a university or institute", ok:true, why:"紀要 collect papers by the researchers of a university, faculty or institute. Review practices vary between bulletins."},
-     {t:"A government report on a policy area", why:"That is a 白書 (white paper)."},
-     {t:"A short paperback book that explains a topic for general readers", why:"That is a 新書."},
-     {t:"A student’s graduation thesis", why:"That is a 卒業論文."}
+     {t:"A bulletin of papers published by a university or institute", ok:true, why:"A 紀要 collects papers by the researchers of a university, faculty or institute. Review practices vary between bulletins."},
+     {t:"A government report on a policy area", why:"A government report on a policy area is called a 白書 (white paper)."},
+     {t:"A short paperback book that explains a topic for general readers", why:"A short paperback for general readers is called a 新書."},
+     {t:"A student’s graduation thesis", why:"A graduation thesis is called a 卒業論文."}
    ]},
    {id:"e1u6-q02", lesson:"e1u6-l1", level:2, q:"Sione is starting a report on a topic he knows nothing about. He wants a readable overview, written by an expert, before tackling papers. What should he look for?", options:[
-     {t:"A 新書 on the topic", ok:true, why:"新書 are short books by specialists for general readers: a common and recommended first step."},
-     {t:"A 博士論文 on the topic", why:"A doctoral thesis is the most specialized kind of text, hard going as a first read."},
-     {t:"The 参考文献 list of a journal paper", why:"A reference list helps find more sources, but gives no overview."},
-     {t:"A 白書, whatever the topic", why:"白書 are about government policy areas. They are useful for data, not a general overview of any topic."}
+     {t:"A 新書 on the topic", ok:true, why:"Specialists write 新書 as short books for general readers. Many people start with one, and it’s often recommended as a first step."},
+     {t:"A 博士論文 on the topic", why:"A doctoral thesis is the most specialized kind of text, so it would be very hard for Sione as a first read."},
+     {t:"The 参考文献 list of a journal paper", why:"A reference list helps you find more sources, but it doesn’t give you an overview."},
+     {t:"A 白書, whatever the topic", why:"白書 cover government policy areas. They’re useful for data, but you won’t find a general overview of any topic you like."}
    ]},
    {id:"e1u6-q03", lesson:"e1u6-l1", level:1, q:"What does 査読 (sadoku) mean?", options:[
-     {t:"Peer review: checking by other researchers before publication", ok:true, why:"A paper that has passed it is a 査読付き論文 (refereed paper)."},
-     {t:"Reading a text quickly for its main points", why:"That is skimming. 査読 is a review process before publication."},
-     {t:"Checking the reading of kanji", why:"Readings are 読み方. 査読 is peer review."},
-     {t:"A teacher reading and marking a student’s report before giving it back", why:"Marking is assessment, not peer review before publication."}
+     {t:"Peer review: checking by other researchers before publication", ok:true, why:"A paper that has passed 査読 is called a 査読付き論文 (refereed paper)."},
+     {t:"Reading a text quickly for its main points", why:"Reading quickly for the main points is called skimming. 査読 is a review process before publication."},
+     {t:"Checking the reading of kanji", why:"The readings of kanji are called 読み方. 査読 means peer review."},
+     {t:"A teacher reading and marking a student’s report before giving it back", why:"When a teacher marks a report, that’s assessment. Peer review happens before a text is published."}
    ]},
    {id:"e1u6-q04", lesson:"e1u6-l1", level:3, q:"Lucía finds two papers with different findings: one in a 紀要, one a 査読付き論文 in a society journal. What is the most sensible approach?", options:[
-     {t:"Compare their methods and evidence, noting that only one was peer-reviewed", ok:true, why:"Peer review is a useful signal but not a verdict. Judging the methods and evidence, with the review status in mind, is how researchers weigh conflicting studies."},
-     {t:"Ignore the 紀要 paper, because bulletins are never reliable", why:"Some 紀要 papers are excellent, and some bulletins do use review. Dismissing them all is too simple."},
-     {t:"Trust whichever paper is newer", why:"A newer paper is not automatically better. The quality of the evidence matters."},
-     {t:"Leave both out of her report", why:"Conflicting findings are worth discussing. Leaving them out hides something important."}
+     {t:"Compare their methods and evidence, noting that only one was peer-reviewed", ok:true, why:"Peer review is a useful signal, but it doesn’t settle the question. When studies conflict, researchers judge the methods and the evidence and keep the review status in mind."},
+     {t:"Ignore the 紀要 paper, because bulletins are never reliable", why:"Some 紀要 papers are excellent, and some bulletins do review their papers. It’s too simple to dismiss them all."},
+     {t:"Trust whichever paper is newer", why:"A newer paper isn’t automatically better. The quality of the evidence matters."},
+     {t:"Leave both out of her report", why:"It’s worth discussing findings that conflict. If Lucía leaves both out, she hides something important from her readers."}
    ]},
    {id:"e1u6-q05", lesson:"e1u6-l1", level:2, q:"Which service is the best first stop for one search across Japanese papers, books and theses?", options:[
-     {t:"CiNii Research", ok:true, why:"CiNii Research, from NII, brings many kinds of Japanese research record together and links to full text where it exists."},
-     {t:"Jisho.org", why:"Jisho.org is a dictionary, not a research database."},
-     {t:"Word’s Phonetic Guide", why:"That adds furigana in Word. It doesn’t search for research."},
-     {t:"J-STAGE", why:"J-STAGE hosts journals published by academic societies. It doesn’t search books, or theses held in university repositories."}
+     {t:"CiNii Research", ok:true, why:"NII’s CiNii Research brings many kinds of Japanese research record together and links to the full text where there is one."},
+     {t:"Jisho.org", why:"Jisho.org is a dictionary. You can’t search for research there."},
+     {t:"Word’s Phonetic Guide", why:"Word’s Phonetic Guide adds furigana to a text in Word. It doesn’t search for research."},
+     {t:"J-STAGE", why:"J-STAGE has journals published by academic societies. You can’t search for books there, or for theses in university repositories."}
    ]},
    {id:"e1u6-q06", lesson:"e1u6-l1", level:1, q:"What is J-STAGE?", options:[
-     {t:"A platform where many Japanese academic societies publish journals", ok:true, why:"J-STAGE is run by the Japan Science and Technology Agency and hosts society journals online. Most articles are free to read."},
-     {t:"The National Diet Library’s catalog", why:"That is NDL Search."},
+     {t:"A platform where many Japanese academic societies publish journals", ok:true, why:"The Japan Science and Technology Agency runs J-STAGE, which hosts society journals online. Most articles are free to read."},
+     {t:"The National Diet Library’s catalog", why:"The National Diet Library’s catalog is called NDL Search."},
      {t:"A free pop-up dictionary for reading Japanese web pages in a browser", why:"Pop-up dictionaries are tools such as 10ten Japanese Reader or Yomitan."},
-     {t:"A list of approved textbooks", why:"J-STAGE publishes journals, not textbook lists."}
+     {t:"A list of approved textbooks", why:"J-STAGE publishes journals. It doesn’t list textbooks."}
    ]},
    {id:"e1u6-q07", lesson:"e1u6-l1", level:2, q:"Dmitri needs the full text of a paper from a university’s 紀要. Where is he most likely to find it free?", options:[
-     {t:"In that university’s institutional repository", ok:true, why:"Many bulletin papers are deposited in university repositories, which you can find through IRDB or CiNii Research. IRDB searches them and CiNii Research links to them."},
-     {t:"In a 白書", why:"白書 are government reports; they don’t reprint bulletin papers."},
-     {t:"In a 新書 series", why:"新書 are books from commercial publishers, not bulletin archives."},
-     {t:"Nowhere: bulletin papers are never put online for free", why:"Many are online, often free, through repositories."}
+     {t:"In that university’s institutional repository", ok:true, why:"Many bulletin papers are stored in university repositories. You can search these with IRDB, and CiNii Research links to them too."},
+     {t:"In a 白書", why:"白書 are government reports, and they don’t reprint bulletin papers."},
+     {t:"In a 新書 series", why:"Commercial publishers sell 新書 as books. They aren’t archives for bulletins."},
+     {t:"Nowhere: bulletin papers are never put online for free", why:"Many bulletin papers are online in repositories, and you can often read them for free."}
    ]},
    {id:"e1u6-q08", lesson:"e1u6-l1", level:3, q:"Hana searches CiNii Research for 子育て支援 and gets fewer results than she expected. Which next step is most likely to help?", options:[
-     {t:"Add searches with related words and variants, such as 育児支援, 子ども, 子供", ok:true, why:"Japanese writers use different words and spellings for the same idea. Searching for synonyms and variants is the standard fix."},
-     {t:"Add more words to the same search, such as 子育て支援 日本 問題 研究", why:"Words separated by spaces usually must all appear, so more words usually means fewer results."},
-     {t:"Conclude that the topic has not been studied", why:"One search term can miss much of the research. Try other wording first."},
-     {t:"Switch to a dictionary site", why:"A dictionary may suggest synonyms, but it won’t find research."}
+     {t:"Add searches with related words and variants, such as 育児支援, 子ども, 子供", ok:true, why:"Japanese writers use different words and spellings for the same idea. When you get too few results, searching for synonyms and variants usually helps."},
+     {t:"Add more words to the same search, such as 子育て支援 日本 問題 研究", why:"When you separate words with spaces, they usually must all appear. So more words usually means fewer results."},
+     {t:"Conclude that the topic has not been studied", why:"With only one search term, Hana can miss much of the research. She should try other wording first."},
+     {t:"Switch to a dictionary site", why:"A dictionary may suggest synonyms, but it won’t find any research for Hana."}
    ]},
    {id:"e1u6-q09", lesson:"e1u6-l1", level:2, q:"Kenji cites a 白書 in his report. What should he keep in mind?", options:[
-     {t:"It has official data, but it presents the government’s own view", ok:true, why:"白書 are official and data-rich, but they present the government’s view of its own policy, so report their interpretations as that view."},
-     {t:"It has been peer-reviewed by independent researchers before publication", why:"白書 are prepared by government bodies; they are not peer-reviewed."},
-     {t:"It can’t be cited in academic writing", why:"白書 are widely cited, especially for statistics."},
-     {t:"It is a student report and carries little weight", why:"白書 are government publications, not student work."}
+     {t:"It has official data, but it presents the government’s own view", ok:true, why:"白書 are official and full of data, but they present the government’s view of its own policy. When Kenji reports their interpretations, he should say that this is the government’s view."},
+     {t:"It has been peer-reviewed by independent researchers before publication", why:"Government bodies prepare the 白書, and they aren’t peer-reviewed."},
+     {t:"It can’t be cited in academic writing", why:"People cite 白書 widely in academic writing, especially for statistics."},
+     {t:"It is a student report and carries little weight", why:"The government publishes 白書. Students don’t write them."}
    ]},
    /* ---------- Lesson 2 ---------- */
    {id:"e1u6-q10", lesson:"e1u6-l2", level:1, q:"Which section of a 論文 interprets the results and compares them with earlier studies?", options:[
-     {t:"考察", ok:true, why:"考察 (discussion) says what the findings mean."},
-     {t:"結果", why:"結果 reports the findings without interpreting them."},
+     {t:"考察", ok:true, why:"In the 考察 (discussion), the author says what the findings mean."},
+     {t:"結果", why:"結果 reports the findings but doesn’t interpret them."},
      {t:"方法", why:"方法 explains how the study was done."},
-     {t:"要旨", why:"要旨 summarizes the whole paper briefly."}
+     {t:"要旨", why:"要旨 is a short summary of the whole paper."}
    ]},
    {id:"e1u6-q11", lesson:"e1u6-l2", level:2, q:"In which section would you most expect 「大学院生15名を対象に、半構造化インタビューを実施した。」?", options:[
-     {t:"方法", ok:true, why:"It says who was studied (対象) and how (an interview), which is the method."},
-     {t:"考察", why:"考察 interprets results; this sentence describes data collection."},
-     {t:"おわりに", why:"The conclusion sums up findings and future tasks, not data collection."},
-     {t:"参考文献", why:"参考文献 is a list of sources, not sentences about the study."}
+     {t:"方法", ok:true, why:"The sentence says who was studied (対象) and how (with an interview), and that’s the method."},
+     {t:"考察", why:"考察 interprets the results, but this sentence describes how the data was collected."},
+     {t:"おわりに", why:"The conclusion sums up the findings and names future tasks. It doesn’t describe how the data was collected."},
+     {t:"参考文献", why:"参考文献 is a list of sources. It doesn’t have sentences about the study."}
    ]},
    {id:"e1u6-q12", lesson:"e1u6-l2", level:1, q:"In a Japanese paper, who is 筆者?", options:[
-     {t:"The author of the paper", ok:true, why:"筆者 is how authors usually refer to themselves in papers."},
-     {t:"The editor of the journal", why:"Editors are 編集者. 筆者 is the writer."},
-     {t:"An earlier researcher being cited", why:"Cited researchers are named with author and year."},
-     {t:"The paper itself", why:"The paper is 本稿 or 本論文."}
+     {t:"The author of the paper", ok:true, why:"In Japanese papers, authors usually call themselves 筆者."},
+     {t:"The editor of the journal", why:"An editor is called 編集者. 筆者 is the person who wrote the text."},
+     {t:"An earlier researcher being cited", why:"When a paper cites other researchers, it gives their name and the year."},
+     {t:"The paper itself", why:"The paper itself is called 本稿 or 本論文."}
    ]},
    {id:"e1u6-q13", lesson:"e1u6-l2", level:2, q:"Priya has ten minutes to decide whether a paper is relevant. What should she read first?", options:[
-     {t:"The title and the 要旨", ok:true, why:"The abstract gives purpose, method, results and conclusion in a few sentences: the fastest way to judge relevance."},
-     {t:"The 方法 section", why:"Method detail matters later, once she knows the paper is relevant."},
-     {t:"The first page of はじめに", why:"The opening is usually broad background; the purpose comes at the end of はじめに."},
-     {t:"The 注 (notes)", why:"Notes hold sources and side points, not the main point."}
+     {t:"The title and the 要旨", ok:true, why:"In a few sentences, the abstract gives Priya the purpose, method, results and conclusion. It’s the fastest way to see whether the paper is relevant."},
+     {t:"The 方法 section", why:"The details of the method matter later, once Priya knows that the paper is relevant."},
+     {t:"The first page of はじめに", why:"Papers usually open with broad background. The purpose comes at the end of はじめに."},
+     {t:"The 注 (notes)", why:"Notes give sources and side points. Priya won’t find the main point there."}
    ]},
    {id:"e1u6-q14", lesson:"e1u6-l2", level:3, q:"Amara is reading a history paper with はじめに, four numbered sections with content titles, おわりに and many notes, but no 方法 or 結果. What is the best conclusion?", options:[
-     {t:"This is normal for argument-based humanities papers", ok:true, why:"Many humanities papers are organized around an argument, not an experiment, so they have no 方法 or 結果 headings. She should find the purpose in はじめに and the conclusion in おわりに."},
-     {t:"The paper is badly organized and shouldn’t be cited at all", why:"Its shape is standard for its field. Judge it by its argument and sources."},
-     {t:"The 方法 and 結果 must be hidden in the notes", why:"Notes hold sources and side discussions; the paper simply follows a different structure."},
-     {t:"It must be a 新書, not a paper", why:"新書 are books. A paper with numbered sections and notes is still a 論文."}
+     {t:"This is normal for argument-based humanities papers", ok:true, why:"Many humanities papers are organized around an argument, not an experiment, so they have no 方法 or 結果 headings. Amara should find the purpose in はじめに and the conclusion in おわりに."},
+     {t:"The paper is badly organized and shouldn’t be cited at all", why:"This structure is standard in the paper’s field. Judge the paper by its argument and its sources."},
+     {t:"The 方法 and 結果 must be hidden in the notes", why:"Notes hold sources and side discussions. This paper just has a different structure."},
+     {t:"It must be a 新書, not a paper", why:"A 新書 is a book. A paper with numbered sections and notes is still a 論文."}
    ]},
    {id:"e1u6-q15", lesson:"e1u6-l2", level:1, q:"What does 先行研究 refer to?", options:[
-     {t:"Earlier research on the topic", ok:true, why:"先行 means going before: 先行研究 are previous studies, reviewed early in the paper."},
-     {t:"Research planned for the future", why:"Future work is 今後の課題."},
-     {t:"The author’s pilot study", why:"A pilot study is 予備調査. 先行研究 is earlier published work on the topic, usually by other researchers."},
-     {t:"The most advanced research in the world", why:"先行 here means “earlier”, not “leading”."}
+     {t:"Earlier research on the topic", ok:true, why:"先行 means “going before”, so 先行研究 are previous studies. Authors review them early in the paper."},
+     {t:"Research planned for the future", why:"Research for the future is called 今後の課題."},
+     {t:"The author’s pilot study", why:"A pilot study is called 予備調査. 先行研究 is earlier published work on the topic, usually by other researchers."},
+     {t:"The most advanced research in the world", why:"In this word, 先行 means “earlier”. It doesn’t mean “leading”."}
    ]},
    {id:"e1u6-q16", lesson:"e1u6-l2", level:2, q:"A paper ends: 「この点については、今後の課題としたい。」 What is the author doing?", options:[
-     {t:"Leaving the point as a task for future research", ok:true, why:"今後の課題 means future tasks: a typical closing in おわりに."},
-     {t:"Admitting the study failed", why:"Naming a future task is normal and doesn’t mean the study failed."},
-     {t:"Setting homework for readers", why:"課題 can mean homework in class, but here it means a research task."},
-     {t:"Summarizing the results", why:"The results are summarized earlier; this sentence looks ahead."}
+     {t:"Leaving the point as a task for future research", ok:true, why:"今後の課題 means “future tasks”. Authors often close the おわりに with a sentence like this."},
+     {t:"Admitting the study failed", why:"It’s normal to name a task for the future. It doesn’t mean that the study failed."},
+     {t:"Setting homework for readers", why:"In class, 課題 can mean homework, but here it means a research task."},
+     {t:"Summarizing the results", why:"The results are summarized earlier in the paper. This sentence looks ahead."}
    ]},
    {id:"e1u6-q17", lesson:"e1u6-l2", level:3, q:"Fatima’s notes say “結果 = 結論”. Which correction is accurate?", options:[
-     {t:"結果 reports what one study found; 結論 states what the author concludes from the whole paper", ok:true, why:"The results are data; the conclusion is the author’s overall answer, built on results and discussion."},
-     {t:"They are the same, but 結論 is the formal word", why:"They are different parts with different jobs, not formal and informal names."},
-     {t:"結論 comes before 結果 in Japanese papers", why:"The conclusion comes last, after results and discussion."},
-     {t:"結果 is only used in the sciences and 結論 only in the humanities", why:"Both words are used across fields."}
+     {t:"結果 reports what one study found; 結論 states what the author concludes from the whole paper", ok:true, why:"The results are data. The conclusion is the author’s overall answer, and it builds on the results and the discussion."},
+     {t:"They are the same, but 結論 is the formal word", why:"結果 and 結論 are different parts of a paper, and each has its own purpose. One isn’t a formal name for the other."},
+     {t:"結論 comes before 結果 in Japanese papers", why:"The conclusion comes last, after the results and the discussion."},
+     {t:"結果 is only used in the sciences and 結論 only in the humanities", why:"Papers in all kinds of fields use both words."}
    ]},
    {id:"e1u6-q18", lesson:"e1u6-l2", level:2, q:"In IMRaD terms, which Japanese section is the D (Discussion)?", options:[
-     {t:"考察", ok:true, why:"序論 (I), 方法 (M), 結果 (R), 考察 (D)."},
-     {t:"結論", why:"結論 is a separate, usually short conclusion."},
-     {t:"要旨", why:"要旨 is the abstract, which is not part of IMRaD."},
-     {t:"先行研究", why:"先行研究 belongs to the introduction part (I)."}
+     {t:"考察", ok:true, why:"The four letters stand for 序論 (I), 方法 (M), 結果 (R) and 考察 (D)."},
+     {t:"結論", why:"結論 is a separate conclusion, and it’s usually short."},
+     {t:"要旨", why:"要旨 is the abstract, and IMRaD doesn’t include the abstract."},
+     {t:"先行研究", why:"先行研究 belongs to the introduction, which is the I in IMRaD."}
    ]},
    /* ---------- Lesson 3 ---------- */
    {id:"e1u6-q19", lesson:"e1u6-l3", level:1, q:"Which function does しかし signal?", options:[
-     {t:"逆接: something against what came before or what you would expect", ok:true, why:"しかし is the standard written “however”."},
-     {t:"添加: adding more of the same", why:"Adding is また or さらに."},
-     {t:"例示: giving an example", why:"Examples come after たとえば."},
-     {t:"言い換え: restating", why:"Restating is つまり or すなわち."}
+     {t:"逆接: something against what came before or what you would expect", ok:true, why:"しかし is the standard word for “however” in writing."},
+     {t:"添加: adding more of the same", why:"To add something, you’d use また or さらに."},
+     {t:"例示: giving an example", why:"To give an example, you’d use たとえば."},
+     {t:"言い換え: restating", why:"To say something again in other words, you’d use つまり or すなわち."}
    ]},
    {id:"e1u6-q20", lesson:"e1u6-l3", level:2, q:"Choose the connective for the gap: 「この制度には多くの利点がある。（　）、費用が高いという問題もある。」", options:[
-     {t:"しかし", ok:true, why:"The second sentence goes against the first (benefits, but a problem), which is 逆接."},
-     {t:"したがって", why:"A high cost is not a result of the benefits."},
-     {t:"たとえば", why:"The cost problem is not an example of the benefits."},
-     {t:"つまり", why:"The cost problem is not a restatement of the benefits."}
+     {t:"しかし", ok:true, why:"First you read about benefits, then about a problem. The second sentence goes against the first, and that’s 逆接."},
+     {t:"したがって", why:"The benefits don’t cause the high cost, so you can’t present it as a result."},
+     {t:"たとえば", why:"The high cost is a problem, so it can’t be an example of the benefits."},
+     {t:"つまり", why:"The second sentence brings up a problem. It doesn’t say the benefits again in other words."}
    ]},
    {id:"e1u6-q21", lesson:"e1u6-l3", level:1, q:"What usually comes after たとえば?", options:[
-     {t:"A concrete example", ok:true, why:"たとえば (例えば) introduces an example (例示)."},
-     {t:"The writer’s conclusion", why:"Conclusions follow したがって or このように."},
-     {t:"A change of topic", why:"Changes of topic follow では or さて."},
-     {t:"An exception", why:"Exceptions follow ただし."}
+     {t:"A concrete example", ok:true, why:"An example (例示) comes after たとえば, which can also be written 例えば."},
+     {t:"The writer’s conclusion", why:"Conclusions come after したがって or このように."},
+     {t:"A change of topic", why:"When the topic changes, writers use では or さて."},
+     {t:"An exception", why:"Exceptions come after ただし."}
    ]},
    {id:"e1u6-q22", lesson:"e1u6-l3", level:2, q:"Ana reads 「なぜなら、～からである。」 What is this sentence doing?", options:[
-     {t:"Giving a reason: a 根拠 for the previous claim", ok:true, why:"なぜなら～からである is a standard way to give a reason."},
-     {t:"Stating the main claim of the whole paragraph", why:"The claim usually comes before the reason here; this sentence supports it."},
-     {t:"Giving an example", why:"Examples follow たとえば."},
-     {t:"Asking a question", why:"なぜなら means “because”, not “why?”."}
+     {t:"Giving a reason: a 根拠 for the previous claim", ok:true, why:"Writers often use the pattern なぜなら～からである to give a reason."},
+     {t:"Stating the main claim of the whole paragraph", why:"With this pattern, the claim usually comes first. Ana’s sentence supports it."},
+     {t:"Giving an example", why:"Examples come after たとえば."},
+     {t:"Asking a question", why:"なぜなら means “because”. It doesn’t ask “why?”."}
    ]},
    {id:"e1u6-q23", lesson:"e1u6-l3", level:3, q:"「確かに、留学には費用がかかる。しかし、短期の留学でも、学生の進路に大きな影響を与えることがある。したがって、大学は短期留学への支援を広げるべきである。」 Which sentence is the writer’s main claim?", options:[
-     {t:"したがって、大学は短期留学への支援を広げるべきである。", ok:true, why:"したがって and ～べきである mark the conclusion the writer wants readers to accept."},
-     {t:"確かに、留学には費用がかかる。", why:"確かに marks a concession: a point admitted and set aside."},
-     {t:"しかし、短期の留学でも、学生の進路に大きな影響を与えることがある。", why:"This is the reason the claim rests on, not the claim itself."},
-     {t:"There is no claim: the paragraph only describes", why:"～べきである is a clear claim."}
+     {t:"したがって、大学は短期留学への支援を広げるべきである。", ok:true, why:"したがって and ～べきである show you the conclusion that the writer wants readers to accept."},
+     {t:"確かに、留学には費用がかかる。", why:"確かに marks a concession. The writer admits this point, then sets it aside."},
+     {t:"しかし、短期の留学でも、学生の進路に大きな影響を与えることがある。", why:"This sentence gives the reason for the claim. It isn’t the claim itself."},
+     {t:"There is no claim: the paragraph only describes", why:"The ending ～べきである shows that the writer makes a clear claim."}
    ]},
    {id:"e1u6-q24", lesson:"e1u6-l3", level:2, q:"A paper says 「この方法には改善の余地があるのではないだろうか。」 How should you read it?", options:[
-     {t:"As a softened claim that the method can be improved", ok:true, why:"～のではないだろうか presents the writer’s view politely; it isn’t a real question."},
-     {t:"As a genuine question that the writer wants readers to answer", why:"In papers, this ending is a soft way of claiming, not asking."},
-     {t:"As a sign the writer has no opinion", why:"The writer does have a view; they are presenting it cautiously."},
-     {t:"As a quotation from another study", why:"Nothing marks it as a quotation."}
+     {t:"As a softened claim that the method can be improved", ok:true, why:"With ～のではないだろうか, the writer gives an opinion politely. It isn’t a real question."},
+     {t:"As a genuine question that the writer wants readers to answer", why:"In papers, writers use this ending to make a claim softly. They aren’t asking the reader."},
+     {t:"As a sign the writer has no opinion", why:"The writer does have a view and is just presenting it cautiously."},
+     {t:"As a quotation from another study", why:"The sentence doesn’t have anything that marks it as a quotation."}
    ]},
    {id:"e1u6-q25", lesson:"e1u6-l3", level:3, q:"Which sentence uses its connective unnaturally?", options:[
-     {t:"先行研究は少ない。ところが、本稿ではこの問題を取り上げたい。", ok:true, why:"ところが reports a fact that turned out against expectation; it isn’t used before the writer’s own intention (取り上げたい). そこで would be natural."},
-     {t:"新制度に期待が集まった。ところが、利用者はほとんど増えなかった。", why:"A natural use: the result went against the expectation."},
-     {t:"都市部では人口が増えている。一方、農村部では減っている。", why:"A natural use: 一方 compares two areas."},
-     {t:"調査は二回行った。なお、二回目は対象者を変更した。", why:"A natural use: なお adds a side detail."}
+     {t:"先行研究は少ない。ところが、本稿ではこの問題を取り上げたい。", ok:true, why:"ところが reports a fact that turned out against expectation. You don’t use it before the writer’s own intention (取り上げたい). そこで would be natural here."},
+     {t:"新制度に期待が集まった。ところが、利用者はほとんど増えなかった。", why:"This sentence is natural. People expected a lot, but the result was different."},
+     {t:"都市部では人口が増えている。一方、農村部では減っている。", why:"This sentence is natural, because 一方 compares two areas."},
+     {t:"調査は二回行った。なお、二回目は対象者を変更した。", why:"This sentence is natural, because なお adds a detail on the side."}
    ]},
    {id:"e1u6-q26", lesson:"e1u6-l3", level:1, q:"What is a 主張 (shuchō)?", options:[
-     {t:"The writer’s claim: the main point they want readers to accept", ok:true, why:"The 主張 is supported by 根拠 (reasons and evidence)."},
-     {t:"A reason or a piece of evidence that the writer gives for a point", why:"That is a 根拠."},
-     {t:"An example", why:"Examples illustrate; they are 例."},
-     {t:"A section heading", why:"Headings name sections; 主張 is the content of the argument."}
+     {t:"The writer’s claim: the main point they want readers to accept", ok:true, why:"The writer supports the 主張 with 根拠 (reasons and evidence)."},
+     {t:"A reason or a piece of evidence that the writer gives for a point", why:"A reason or a piece of evidence is called a 根拠."},
+     {t:"An example", why:"Examples are called 例, and they illustrate a point."},
+     {t:"A section heading", why:"A heading names a section. The 主張 is part of the argument itself."}
    ]},
    {id:"e1u6-q27", lesson:"e1u6-l3", level:2, q:"How is 一方 usually different from しかし?", options:[
-     {t:"一方 sets two things side by side; しかし goes against an expectation", ok:true, why:"一方 compares (対比), しかし contrasts against what came before (逆接)."},
-     {t:"一方 is spoken and しかし is written", why:"Both are normal in written academic Japanese."},
+     {t:"一方 sets two things side by side; しかし goes against an expectation", ok:true, why:"Use 一方 to compare two things (対比). しかし goes against what came before (逆接)."},
+     {t:"一方 is spoken and しかし is written", why:"Both words are normal in academic Japanese writing."},
      {t:"一方 introduces an example", why:"Examples come after たとえば."},
-     {t:"They are always interchangeable", why:"They overlap sometimes, but 一方 doesn’t imply that one thing cancels the other."}
+     {t:"They are always interchangeable", why:"Sometimes you can use either word, but 一方 doesn’t suggest that one thing cancels the other."}
    ]},
    /* ---------- Lesson 4 ---------- */
    {id:"e1u6-q28", lesson:"e1u6-l4", level:1, q:"What does the suffix 〜化 usually mean, as in 都市化 and 高齢化?", options:[
-     {t:"Becoming or making into", ok:true, why:"都市化 is urbanization (becoming urban); 高齢化 is population aging."},
-     {t:"A person who does something", why:"That is 〜者, as in 研究者."},
-     {t:"A rate or ratio", why:"That is 〜率, as in 失業率."},
-     {t:"Not yet", why:"That is the prefix 未〜, as in 未解決."}
+     {t:"Becoming or making into", ok:true, why:"都市化 is urbanization (becoming urban), and 高齢化 is population aging."},
+     {t:"A person who does something", why:"For a person, you’d use 〜者, as in 研究者."},
+     {t:"A rate or ratio", why:"For a rate, you’d use 〜率, as in 失業率."},
+     {t:"Not yet", why:"For “not yet”, you’d use the prefix 未〜, as in 未解決."}
    ]},
    {id:"e1u6-q29", lesson:"e1u6-l4", level:2, q:"Using the parts, what does 非営利団体 most likely mean? (営利 = making profit, 団体 = organization)", options:[
-     {t:"A non-profit organization", ok:true, why:"非 (non-) + 営利 (profit-making) + 団体 (organization)."},
-     {t:"An organization that has not yet made a profit", why:"“Not yet” would be 未. 非 means “non-”."},
-     {t:"An organization that makes profit again", why:"“Again” would be 再."},
-     {t:"A very profitable organization", why:"非 is a negative prefix, not an intensifier."}
+     {t:"A non-profit organization", ok:true, why:"Put the parts together: 非 (non-) + 営利 (profit-making) + 団体 (organization)."},
+     {t:"An organization that has not yet made a profit", why:"For “not yet”, the word would start with 未. 非 means “non-”."},
+     {t:"An organization that makes profit again", why:"For “again”, the word would start with 再."},
+     {t:"A very profitable organization", why:"非 is a negative prefix. It doesn’t make the meaning stronger."}
    ]},
    {id:"e1u6-q30", lesson:"e1u6-l4", level:2, q:"A paper says 「この理論は再検討する必要がある」. What does 再検討 mean?", options:[
-     {t:"Re-examination: considering again", ok:true, why:"再 (again) + 検討 (examination, consideration)."},
-     {t:"Rejection", why:"再 means again, not refusal."},
-     {t:"First examination", why:"再 marks a repeat, not a first time."},
-     {t:"Examination not yet done", why:"“Not yet” is 未."}
+     {t:"Re-examination: considering again", ok:true, why:"Put the parts together: 再 (again) + 検討 (examination, consideration)."},
+     {t:"Rejection", why:"再 means “again”. It has nothing to do with refusing something."},
+     {t:"First examination", why:"再 shows that something is repeated, so it can’t be the first time."},
+     {t:"Examination not yet done", why:"For “not yet”, the word would start with 未."}
    ]},
    {id:"e1u6-q31", lesson:"e1u6-l4", level:1, q:"In a long Japanese noun phrase, where is the head noun?", options:[
-     {t:"At the end", ok:true, why:"Everything describing a noun comes before it, so the head comes last."},
-     {t:"At the start", why:"Japanese puts modifiers before the noun, so the start is description."},
-     {t:"Right after the first の", why:"の links parts of the description; the head is the last noun."},
-     {t:"Wherever there is a kanji compound", why:"Many compounds are in the description; the head is the final one."}
+     {t:"At the end", ok:true, why:"In Japanese, everything that describes a noun comes before it, so the head comes last."},
+     {t:"At the start", why:"Japanese puts the describing words before the noun, so a long phrase starts with description."},
+     {t:"Right after the first の", why:"の links parts of the description. The head is the last noun."},
+     {t:"Wherever there is a kanji compound", why:"The description can have many kanji compounds too. The head is the last one."}
    ]},
    {id:"e1u6-q32", lesson:"e1u6-l4", level:2, q:"What does 「留学生に対する支援」 mean?", options:[
      {t:"Support for international students", ok:true, why:"に対する means “toward, for”, and the head noun is 支援 (support)."},
-     {t:"Support from international students", why:"“From” would be 留学生による or 留学生からの."},
-     {t:"International students opposed to support", why:"Here に対する marks the target of support, not opposition, and the head noun is 支援."},
-     {t:"Research on international students", why:"支援 means support, not research."}
+     {t:"Support from international students", why:"Support “from” the students would be 留学生による支援 or 留学生からの支援."},
+     {t:"International students opposed to support", why:"Here に対する shows who the support is for. It doesn’t mean opposition, and the head noun is 支援."},
+     {t:"Research on international students", why:"支援 means support. It doesn’t mean research."}
    ]},
    {id:"e1u6-q33", lesson:"e1u6-l4", level:3, q:"Tomás splits 非常口 into 非 (non-) + 常口 and guesses “an unusual exit”, but it doesn’t fit the sentence about a fire drill. What is the best lesson?", options:[
-     {t:"The split was wrong: it is 非常 (emergency) + 口 (exit). When a guess doesn’t fit, check a dictionary", ok:true, why:"Words aren’t always split where a prefix seems to be. 非常口 means emergency exit."},
-     {t:"Guessing from parts never works", why:"It works often; it just needs checking when the result doesn’t fit."},
-     {t:"非 always means “emergency”", why:"非 usually means “non-”; 非常 as a whole word means emergency."},
-     {t:"The sentence must contain a mistake", why:"The sentence is fine; the guess was wrong."}
+     {t:"The split was wrong: it is 非常 (emergency) + 口 (exit). When a guess doesn’t fit, check a dictionary", ok:true, why:"A word doesn’t always split where you seem to see a prefix. 非常口 means “emergency exit”."},
+     {t:"Guessing from parts never works", why:"Guessing from the parts often works. You just need to check when the result doesn’t fit."},
+     {t:"非 always means “emergency”", why:"非 usually means “non-”. Only the whole word 非常 means “emergency”."},
+     {t:"The sentence must contain a mistake", why:"The sentence is fine. The mistake was in Tomás’s guess."}
    ]},
    {id:"e1u6-q34", lesson:"e1u6-l4", level:2, q:"Which word can become a verb by adding する?", options:[
-     {t:"検討", ok:true, why:"検討する (to examine, consider) is a 漢語 + する verb."},
-     {t:"重要性", why:"〜性 words are nouns of quality; you say 重要性が高い, not ✗重要性する."},
-     {t:"社会的", why:"〜的 words work like な-adjectives (社会的な), not verbs."},
-     {t:"高齢者", why:"〜者 words name people, not actions."}
+     {t:"検討", ok:true, why:"検討 is a 漢語 that takes する, and 検討する means “to examine, consider”."},
+     {t:"重要性", why:"Words with 〜性 are nouns for a quality. You say 重要性が高い, not ✗重要性する."},
+     {t:"社会的", why:"Words with 〜的 work like な-adjectives (社会的な), so they don’t become verbs."},
+     {t:"高齢者", why:"Words with 〜者 name people, and a person isn’t an action."}
    ]},
    {id:"e1u6-q35", lesson:"e1u6-l4", level:3, q:"Mei puts 「この方法は学習の継続につながらない可能性がある。」 into a machine translator and gets “This method does not lead to continued learning.” What has gone wrong?", options:[
-     {t:"The hedge (可能性がある, “may”) has been lost, so the claim sounds certain", ok:true, why:"Machine translation often flattens hedges. The original says the method *may not* lead to continued learning."},
-     {t:"Nothing: the translation is accurate", why:"可能性がある means “there is a possibility”. Dropping it changes the strength of the claim."},
-     {t:"The subject is wrong", why:"この方法 (this method) is translated correctly."},
-     {t:"継続 has been mistranslated", why:"継続 (continuation) is translated acceptably; the problem is the missing hedge."}
+     {t:"The hedge (可能性がある, “may”) has been lost, so the claim sounds certain", ok:true, why:"Machine translation often loses hedges. The original says that the method *may not* lead to continued learning."},
+     {t:"Nothing: the translation is accurate", why:"可能性がある means “there is a possibility”. If you drop it, you change how strong the claim is."},
+     {t:"The subject is wrong", why:"The translator got この方法 (this method) right."},
+     {t:"継続 has been mistranslated", why:"The translation of 継続 (continuation) is acceptable. The problem is the missing hedge."}
    ]},
    {id:"e1u6-q36", lesson:"e1u6-l4", level:1, q:"What do 10ten Japanese Reader and Yomitan do?", options:[
-     {t:"Show a Japanese word’s reading and meaning when you point at it", ok:true, why:"Both are free, open-source pop-up dictionary extensions for web browsers."},
-     {t:"Search for Japanese research papers", why:"That is CiNii Research or J-STAGE."},
-     {t:"Translate whole documents or web pages into English automatically", why:"They are dictionaries for single words and phrases, not document translators."},
-     {t:"Add furigana to Word documents", why:"That is Word’s Phonetic Guide."}
+     {t:"Show a Japanese word’s reading and meaning when you point at it", ok:true, why:"Both are free, open-source extensions for web browsers. They work as pop-up dictionaries."},
+     {t:"Search for Japanese research papers", why:"To search for research papers, you’d use CiNii Research or J-STAGE."},
+     {t:"Translate whole documents or web pages into English automatically", why:"Both tools are dictionaries for single words and phrases. They don’t translate whole documents."},
+     {t:"Add furigana to Word documents", why:"To add furigana in Word, you’d use Word’s Phonetic Guide."}
    ]},
    /* ---------- Lesson 5 ---------- */
    {id:"e1u6-q37", lesson:"e1u6-l5", level:1, q:"What is a 要約 (yōyaku)?", options:[
-     {t:"The main points of a text, restated briefly in your own words", ok:true, why:"A summary reports what the text says, without your own opinion."},
-     {t:"Your impressions of a text", why:"Impressions are 感想."},
-     {t:"Your critique of a text", why:"Critique is 批評 or 意見, written separately if asked."},
-     {t:"A collection of the best quotations, copied exactly from the text", why:"A summary is in your own words, not a set of quotations."}
+     {t:"The main points of a text, restated briefly in your own words", ok:true, why:"A summary reports what the text says and leaves out your own opinion."},
+     {t:"Your impressions of a text", why:"Your impressions of a text are called 感想."},
+     {t:"Your critique of a text", why:"A critique is called 批評 or 意見. You write it separately if the task asks for it."},
+     {t:"A collection of the best quotations, copied exactly from the text", why:"You write a summary in your own words. A set of quotations uses the author’s words."}
    ]},
    {id:"e1u6-q38", lesson:"e1u6-l5", level:2, q:"Which of these belongs in a 要約?", options:[
-     {t:"The main reasons the author gives for the claim", ok:true, why:"The 根拠 show why the author holds the claim and belong in a summary."},
-     {t:"An example introduced with たとえば", why:"Examples illustrate; summaries usually cut them."},
-     {t:"Your own opinion of whether the author’s argument works", why:"Opinion goes in a separate part, if the task asks for it."},
-     {t:"A side note introduced with なお", why:"Side notes are usually cut."}
+     {t:"The main reasons the author gives for the claim", ok:true, why:"The 根拠 show why the author holds the claim, so they belong in a summary."},
+     {t:"An example introduced with たとえば", why:"Examples only illustrate a point, so summaries usually leave them out."},
+     {t:"Your own opinion of whether the author’s argument works", why:"If the task asks for your opinion, write it in a separate part."},
+     {t:"A side note introduced with なお", why:"A side note isn’t a main point, so you’d usually cut it."}
    ]},
    {id:"e1u6-q39", lesson:"e1u6-l5", level:2, q:"What is the である-style form of 「～ことが明らかになりました。」?", options:[
-     {t:"～ことが明らかになった。", ok:true, why:"なりました becomes the plain past なった."},
-     {t:"～ことが明らかになったです。", why:"です after a plain past verb is not standard written Japanese, and it isn’t である style."},
-     {t:"～ことが明らかになったである。", why:"である attaches to nouns and な-adjectives, not directly to a verb."},
-     {t:"～ことが明らかになっちゃった。", why:"～ちゃった is a casual spoken contraction."}
+     {t:"～ことが明らかになった。", ok:true, why:"なりました becomes なった, the plain past form."},
+     {t:"～ことが明らかになったです。", why:"In standard written Japanese, you don’t put です after a plain past verb. It isn’t である style either."},
+     {t:"～ことが明らかになったである。", why:"である goes after nouns and な-adjectives, not directly after a verb."},
+     {t:"～ことが明らかになっちゃった。", why:"People say ～ちゃった in casual conversation. It’s a contraction that doesn’t fit である style."}
    ]},
    {id:"e1u6-q40", lesson:"e1u6-l5", level:3, q:"The source says 「～が原因である可能性がある」. Fatima’s summary says 「筆者は、～が原因であることを示した」. What is the problem?", options:[
-     {t:"She has turned a possibility into a fact, misrepresenting the author", ok:true, why:"可能性がある (“may be”) is a hedge. A summary must keep the author’s level of certainty."},
-     {t:"示した is too informal", why:"示した is fine in である style. The problem is what it claims."},
-     {t:"She should have used です・ます style", why:"である style is right for a report summary."},
-     {t:"There is no problem", why:"The summary claims much more than the source does."}
+     {t:"She has turned a possibility into a fact, misrepresenting the author", ok:true, why:"可能性がある (“may be”) is a hedge. A summary has to stay as certain, or as careful, as the author was."},
+     {t:"示した is too informal", why:"示した is fine in である style. The problem is what the sentence claims."},
+     {t:"She should have used です・ます style", why:"である style is right for a summary in a report."},
+     {t:"There is no problem", why:"Fatima’s summary claims much more than the source does."}
    ]},
    {id:"e1u6-q41", lesson:"e1u6-l5", level:1, q:"Which English verb best matches 指摘している in a summary?", options:[
-     {t:"points out", ok:true, why:"指摘する is used for drawing attention to a problem or fact."},
-     {t:"concludes", why:"“Concludes” is 結論づけている."},
-     {t:"denies", why:"“Denies” is 否定している."},
-     {t:"quotes", why:"“Quotes” is 引用している."}
+     {t:"points out", ok:true, why:"Use 指摘する when the author draws attention to a problem or a fact."},
+     {t:"concludes", why:"For “concludes”, you’d write 結論づけている."},
+     {t:"denies", why:"For “denies”, you’d write 否定している."},
+     {t:"quotes", why:"For “quotes”, you’d write 引用している."}
    ]},
    {id:"e1u6-q42", lesson:"e1u6-l5", level:3, q:"An exam task says 「本文を要約したうえで、あなたの意見を述べよ。」 How should Oluwaseun structure his answer?", options:[
-     {t:"A summary first, then a separate paragraph with his opinion", ok:true, why:"したうえで means “after doing”: summarize first, then give your view, clearly separated."},
-     {t:"Mix his opinion into each summary sentence", why:"Mixing them makes it impossible to tell the author’s view from his."},
-     {t:"Only give his opinion; the summary is optional", why:"The task asks for both."},
-     {t:"Copy the main sentences of the text, then add one opinion sentence", why:"A summary must be in his own words; copied sentences don’t show understanding."}
+     {t:"A summary first, then a separate paragraph with his opinion", ok:true, why:"したうえで means “after doing”. Oluwaseun should summarize first, then give his view and keep the two clearly apart."},
+     {t:"Mix his opinion into each summary sentence", why:"If he mixes them, nobody can tell which view is the author’s and which is his."},
+     {t:"Only give his opinion; the summary is optional", why:"The task asks for both the summary and his opinion."},
+     {t:"Copy the main sentences of the text, then add one opinion sentence", why:"Oluwaseun must write the summary in his own words. If he copies sentences, he doesn’t show that he understood the text."}
    ]},
    {id:"e1u6-q43", lesson:"e1u6-l5", level:2, q:"In a 400字以内 summary, how are 、 and 。 usually counted?", options:[
-     {t:"As one character each", ok:true, why:"Japanese character counts usually include punctuation and brackets; check if your teacher says otherwise."},
-     {t:"They are not counted", why:"They usually are counted, so leaving them out of your count can push you over the limit."},
-     {t:"As half a character each", why:"Japanese punctuation normally counts as a full character."},
-     {t:"As two characters each", why:"Each mark normally counts as one character."}
+     {t:"As one character each", ok:true, why:"Japanese character counts usually include punctuation and brackets. Check whether your teacher says otherwise."},
+     {t:"They are not counted", why:"They usually do count. If you leave them out of your count, you can go over the limit."},
+     {t:"As half a character each", why:"In Japanese, a punctuation mark normally counts as a full character."},
+     {t:"As two characters each", why:"Normally, each mark counts as one character."}
    ]},
    {id:"e1u6-q44", lesson:"e1u6-l5", level:2, q:"What is the most reliable way to keep a summary in your own words?", options:[
-     {t:"Plan from notes, then write with the source closed", ok:true, why:"Writing without looking stops you copying sentences with small changes (patchwriting)."},
-     {t:"Copy sentences and change a few words", why:"That is patchwriting, not your own words."},
-     {t:"Replace every kanji word with a synonym", why:"Swapping words one by one keeps the original’s sentences, and key terms should usually stay."},
-     {t:"Translate the text into English and then back into Japanese", why:"Back-translation often produces odd Japanese and is not your own writing."}
+     {t:"Plan from notes, then write with the source closed", ok:true, why:"If you can’t see the source, you can’t copy its sentences and make small changes (patchwriting)."},
+     {t:"Copy sentences and change a few words", why:"Changing a few words in a copied sentence is called patchwriting. The words still aren’t your own."},
+     {t:"Replace every kanji word with a synonym", why:"If you swap the words one by one, you still have the original’s sentences. Key terms should usually stay as they are anyway."},
+     {t:"Translate the text into English and then back into Japanese", why:"Translating back often gives you odd Japanese, and the result isn’t your own writing."}
    ]},
    {id:"e1u6-q45", lesson:"e1u6-l5", level:3, q:"Ana is short of time and considers using an AI tool to summarize a Japanese article for her assignment. What is the best approach?", options:[
-     {t:"Follow her course’s rules and hand in only a summary she wrote", ok:true, why:"AI summaries can drop hedges and invent claims, so she must check any output against the original. Submitting an AI summary as her own breaks academic integrity rules."},
-     {t:"Submit the AI summary, since the content is the article’s anyway", why:"The wording would be the tool’s, not hers. Presenting it as her own is dishonest."},
-     {t:"Use the AI summary without checking, because AI is reliable for Japanese", why:"AI tools make errors with hedges and long arguments, in any language."},
-     {t:"Translate the AI summary into English and back to change the wording", why:"Disguising machine output doesn’t make it her own writing."}
+     {t:"Follow her course’s rules and hand in only a summary she wrote", ok:true, why:"AI summaries can drop hedges and invent claims, so Ana must check any output against the original. If she hands in an AI summary as her own, she breaks academic integrity rules."},
+     {t:"Submit the AI summary, since the content is the article’s anyway", why:"The wording would be the tool’s, not Ana’s. It’s dishonest to present it as her own."},
+     {t:"Use the AI summary without checking, because AI is reliable for Japanese", why:"AI tools make mistakes with hedges and long arguments in any language."},
+     {t:"Translate the AI summary into English and back to change the wording", why:"If Ana disguises a machine’s text, it still isn’t her own writing."}
    ]}
   ]
 });

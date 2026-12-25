@@ -242,11 +242,11 @@ ICA.addUnit({
             {
               t:"The small bookstore near the station",
               ok:true,
-              why:"The skeleton is 本屋は…人気がある. Everything before 本屋 describes which bookstore, and 〜ので gives the reason."
+              why:"The skeleton of the sentence is 本屋は…人気がある. Everything before 本屋 tells you which bookstore it is, and 〜ので gives the reason."
             },
-            {t:"The station", why:"駅 is only part of the description 駅の近くに (near the station). The topic marked by は is 本屋."},
-            {t:"Coffee", why:"Coffee is part of the reason (〜ので), not the thing that is popular. Find the topic with は and the verb at the end."},
-            {t:"Reading books", why:"本を読みながら (while reading) is inside the reason. The sentence says the bookstore is popular."}
+            {t:"The station", why:"駅 only belongs to the description 駅の近くに (near the station). は marks the topic, and that’s 本屋."},
+            {t:"Coffee", why:"Coffee belongs to the reason (〜ので), but it isn’t the thing that’s popular. Look for the topic with は and the verb at the end."},
+            {t:"Reading books", why:"本を読みながら (while reading) is inside the reason. The sentence says that the bookstore is popular."}
           ]
         },
         {
@@ -255,9 +255,9 @@ ICA.addUnit({
           type:"match",
           q:"Match each shape to where the writer’s main point is.",
           pairs:[
-            ["[頭括型]{とうかつがた}", "At the start", "[頭]{とう} is “head”: the point comes first, as in many news articles."],
-            ["[尾括型]{びかつがた}", "At the end", "[尾]{び} is “tail”: the point comes last, as in many essays and JLPT passages."],
-            ["[双括型]{そうかつがた}", "At the start and again at the end", "[双]{そう} is “both”: the point is given first and repeated at the end."]
+            ["[頭括型]{とうかつがた}", "At the start", "[頭]{とう} means “head”. The point comes first, as in many news articles."],
+            ["[尾括型]{びかつがた}", "At the end", "[尾]{び} means “tail”. The point comes last, as in many essays and JLPT passages."],
+            ["[双括型]{そうかつがた}", "At the start and again at the end", "[双]{そう} means “both”. The writer gives the point first and repeats it at the end."]
           ]
         },
         {
@@ -267,12 +267,12 @@ ICA.addUnit({
           q:"In an essay, is each sentence the writer’s own view, or a view the writer reports?",
           buckets:["The writer’s own view", "A reported view"],
           items:[
-            {t:"子どもの意見も聞くべきだ。", b:0, why:"〜べきだ is the writer saying what should be done."},
+            {t:"子どもの意見も聞くべきだ。", b:0, why:"With 〜べきだ, the writer says what people should do."},
             {t:"[言葉]{ことば}は、一生かけて学ぶものなのではないだろうか。", b:0, why:"〜のではないだろうか is a soft way of giving the writer’s own view."},
-            {t:"大切なのは、[続]{つづ}けることだ。", b:0, why:"大切なのは〜だ names the writer’s key point."},
-            {t:"朝ごはんを食べると集中できると言われている。", b:1, why:"〜と言われている (it is said) reports a general view. The writer may agree or not."},
+            {t:"大切なのは、[続]{つづ}けることだ。", b:0, why:"With 大切なのは〜だ, the writer names their key point."},
+            {t:"朝ごはんを食べると集中できると言われている。", b:1, why:"〜と言われている (it is said) reports a general view. The writer may agree with it or not."},
             {t:"[一人]{ひとり}で食べるのはさびしいという人もいる。", b:1, why:"〜という人もいる reports what some people say."},
-            {t:"紙の[手帳]{てちょう}を使う[若]{わか}い人が[増]{ふ}えているそうだ。", b:1, why:"〜そうだ after a plain form is hearsay: the writer heard or read it."}
+            {t:"紙の[手帳]{てちょう}を使う[若]{わか}い人が[増]{ふ}えているそうだ。", b:1, why:"〜そうだ after a plain form shows hearsay. The writer heard or read this somewhere."}
           ]
         },
         {
@@ -282,21 +282,21 @@ ICA.addUnit({
           q:"Tap the two sentences that report other people’s views. The rest is the writer’s own experience and opinion.",
           ask:"reported views",
           parts:[
-            {t:"[最近]{さいきん}、家で[働]{はたら}く人が[増]{ふ}えているそうだ。", flag:true, why:"〜そうだ is hearsay: the writer is reporting a trend, not giving a view."},
+            {t:"[最近]{さいきん}、家で[働]{はたら}く人が[増]{ふ}えているそうだ。", flag:true, why:"〜そうだ shows hearsay. The writer is reporting a trend and doesn’t give their own view of it."},
             " ",
             {t:"[通勤]{つうきん}がなくて楽だという人も多い。", flag:true, why:"〜という人も多い reports what many people say."},
             " ",
-            {t:"私も週に[二日]{ふつか}は家で[働]{はたら}いている。", flag:false, why:"This is the writer’s own experience (〜ている), not a reported view."},
+            {t:"私も週に[二日]{ふつか}は家で[働]{はたら}いている。", flag:false, why:"The writer talks about their own life here (〜ている), so nobody else’s view is reported."},
             " ",
-            {t:"たしかに[便利]{べんり}だ。", flag:false, why:"たしかに is the writer’s own concession: they agree it is convenient before turning."},
+            {t:"たしかに[便利]{べんり}だ。", flag:false, why:"With たしかに, the writer agrees that working at home is convenient, before turning to a problem."},
             " ",
             {
               t:"しかし、[一人]{ひとり}で[働]{はたら}いていると、[相談]{そうだん}できる[相手]{あいて}がいなくて[困]{こま}ることもある。",
               flag:false,
-              why:"After しかし the writer gives their own experience of the downside."
+              why:"After しかし, the writer describes a downside that they know from their own experience."
             },
             " ",
-            {t:"週に一度は会社に行くほうがいいのではないだろうか。", flag:false, why:"This is the writer’s point, given softly with 〜のではないだろうか."}
+            {t:"週に一度は会社に行くほうがいいのではないだろうか。", flag:false, why:"The writer gives their main point here, softly, with 〜のではないだろうか."}
           ]
         },
         {
@@ -305,10 +305,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Choose the connector for the gap: 「たしかに、[辞書]{じしょ}を使えば早く分かる。（　）、すぐに[辞書]{じしょ}を[引]{ひ}くと、話の[流]{なが}れを[忘]{わす}れてしまうことも多い。」",
           options:[
-            {t:"しかし", ok:true, why:"たしかに concedes a point, and しかし turns to the problem. The two sentences point in opposite directions."},
+            {t:"しかし", ok:true, why:"たしかに admits that something is true, and しかし turns to the problem. The two sentences point in opposite directions."},
             {t:"たとえば", why:"たとえば introduces an example of the same idea, but the second sentence goes against the first."},
             {t:"つまり", why:"つまり restates the same idea in other words. Here the second sentence says the opposite."},
-            {t:"そのため", why:"そのため introduces a result. Forgetting the flow is not a result of a dictionary being quick; it is a contrast."}
+            {t:"そのため", why:"そのため introduces a result. But you don’t forget the flow because a dictionary is quick. The two sentences contrast."}
           ]
         },
         {
@@ -325,13 +325,13 @@ ICA.addUnit({
             },
             {
               t:"The writer isn’t sure, and asks the reader",
-              why:"It looks like a question, but in writing 〜のではないだろうか is a polite way of stating a view."
+              why:"The sentence looks like a question, but in writing 〜のではないだろうか is a polite way of stating a view."
             },
             {
               t:"Other people say a little every day is enough",
-              why:"Nothing here reports other people. A reported view would end in 〜と言われている or 〜そうだ."
+              why:"The writer doesn’t report anybody else’s view. That would end in 〜と言われている or 〜そうだ."
             },
-            {t:"Doing a little every day is not important", why:"ではない here is part of the soft view ending, not a plain negative."}
+            {t:"Doing a little every day is not important", why:"ではない is part of the soft ending here. It doesn’t make the sentence negative."}
           ],
           why:"You heard: やはり、[毎日]{まいにち}[少]{すこ}しずつ[続]{つづ}けることが[大切]{たいせつ}なのではないだろうか。 (After all, isn’t it important to keep going a little every day?)",
           book:"In the app you hear: やはり、毎日少しずつ続けることが大切なのではないだろうか。(やはり、まいにちすこしずつつづけることがたいせつなのではないだろうか。) What does the writer think?"
@@ -346,12 +346,12 @@ ICA.addUnit({
           hint:"と + the passive of 言う + ている.",
           hint2:"言う → 言われる (passive) → 言われている.",
           wrongs:[
-            {v:"いわれている", why:"Add the quoting と before it: 時間に厳しいと言われている."},
-            {v:"といわれてる", why:"てる is the casual spoken form of ている (Lesson 8). A written statement keeps the full と言われている."},
-            {v:"といっている", why:"と言っている means a particular person is saying it. “It is said” (by people in general) uses the passive: と言われている."},
-            {v:"といわれた", why:"と言われた means someone said it to you once. A general, ongoing view is と言われている."}
+            {v:"いわれている", why:"You need the quoting と before it: 時間に厳しいと言われている."},
+            {v:"といわれてる", why:"てる is the casual spoken form of ている (Lesson 8). In a written statement, use the full と言われている."},
+            {v:"といっている", why:"と言っている means that a particular person is saying it. For “it is said” (by people in general), use the passive: と言われている."},
+            {v:"といわれた", why:"と言われた means that someone said it to you once. For a general view that people still hold, use と言われている."}
           ],
-          why:"〜と言われている reports a common view. The writer may agree or not; often the essay goes on to question it.",
+          why:"〜と言われている reports a common view. The writer may agree or not, and often the essay goes on to question it.",
           book:"Write the ending that reports a view, using 言う: 日本人は時間に厳（きび）しい（　）。"
         },
         {
@@ -364,12 +364,12 @@ ICA.addUnit({
           hint2:"The の is already printed before the gap: start after it, with では.",
           hint:"では + ない + だろう + か.",
           wrongs:[
-            {v:"のではないでしょうか", why:"Right ending, but the の is already printed before the gap. Type only what follows it: ではないでしょうか."},
-            {v:"のではないだろうか", why:"Right ending, but the の is already printed before the gap. Type only what follows it: ではないだろうか."},
-            {v:"だろう", why:"のだろう only guesses (“probably”). The soft view ending is のではないだろうか."},
-            {v:"ではない", why:"のではない is a plain negative: “it isn’t that…”. Add だろうか for the soft view."}
+            {v:"のではないでしょうか", why:"The ending is right, but the の is already printed before the gap. Type only what follows it: ではないでしょうか."},
+            {v:"のではないだろうか", why:"The ending is right, but the の is already printed before the gap. Type only what follows it: ではないだろうか."},
+            {v:"だろう", why:"のだろう is only a guess (“probably”). The soft ending for a view is のではないだろうか."},
+            {v:"ではない", why:"のではない is a plain negative: “it isn’t that…”. Add だろうか to give a soft view."}
           ],
-          why:"〜のではないだろうか (politely 〜のではないでしょうか) states the writer’s view gently. It looks like a question but works as an opinion.",
+          why:"〜のではないだろうか (politely 〜のではないでしょうか) states the writer’s view gently. It looks like a question, but it gives an opinion.",
           book:"Write the soft view ending: もっと休む必要（ひつよう）があるの（　）。"
         },
         {
@@ -380,9 +380,9 @@ ICA.addUnit({
           q:"Listen. Whose view is this?",
           options:[
             {t:"A common view that the writer reports", ok:true, why:"〜と言われている (it is said) reports what people generally say."},
-            {t:"The writer’s own strong opinion", why:"A strong opinion would end in 〜べきだ or 〜と思う."},
-            {t:"A rule for the reader to follow", why:"Nothing tells the reader what to do."},
-            {t:"Something the writer saw yesterday", why:"There is no past experience here; 〜ている describes a trend."}
+            {t:"The writer’s own strong opinion", why:"If this were the writer’s strong opinion, the sentence would end in 〜べきだ or 〜と思う."},
+            {t:"A rule for the reader to follow", why:"The sentence doesn’t tell the reader to do anything."},
+            {t:"Something the writer saw yesterday", why:"The writer doesn’t talk about a past experience. 〜ている describes a trend."}
           ],
           why:"You heard: [最近]{さいきん}は、[朝]{あさ}ごはんにパンを[食]{た}べる[人]{ひと}が[増]{ふ}えていると[言]{い}われている。 (These days, it is said that more people eat bread for breakfast.)",
           book:"In the app you hear: 最近は、朝ごはんにパンを食べる人が増えていると言われている。(さいきんは、あさごはんにパンをたべるひとがふえているといわれている。) Whose view is this?"
@@ -590,11 +590,11 @@ ICA.addUnit({
             {
               t:"The fact that more young people are using paper planners",
               ok:true,
-              why:"それは〜からだ gives the reason for something just mentioned: the increase. Put it in place of それ and the sentence makes sense."
+              why:"それは〜からだ gives the reason for something that was just mentioned, and here that’s the increase. Put the increase in place of それ, and the sentence makes sense."
             },
-            {t:"Writing by hand", why:"手で書く is inside the reason, after それは. A word cannot refer to part of its own explanation."},
-            {t:"Remembering plans", why:"[予定]{よてい}を[覚]{おぼ}えやすい is also part of the reason, not what それ points back to."},
-            {t:"Smartphones", why:"Smartphones are not mentioned. それ points back to something in the text, usually just before."}
+            {t:"Writing by hand", why:"手で書く comes after それは, inside the reason. A word can’t refer to part of its own explanation."},
+            {t:"Remembering plans", why:"[予定]{よてい}を[覚]{おぼ}えやすい is also part of the reason, so それ doesn’t point back to it."},
+            {t:"Smartphones", why:"The text doesn’t mention smartphones. それ points back to something in the text, usually just before."}
           ]
         },
         {
@@ -603,10 +603,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the sentences in order to make a short paragraph.",
           items:[
-            {t:"日本語の新聞を読むのは、むずかしい。", why:"The topic sentence comes first: reading Japanese newspapers is hard."},
-            {t:"たとえば、一つの[記事]{きじ}に知らない漢字がたくさん出てくる。", why:"たとえば gives an example of the difficulty, so it follows the topic."},
-            {t:"しかし、毎日一つずつ読んでいると、同じ[言葉]{ことば}が何度も出てくることに気がつく。", why:"しかし turns from the difficulty to the hopeful side."},
-            {t:"つまり、読めば読むほど、楽に読めるようになるのだ。", why:"つまり sums up the turn: the more you read, the easier it gets. It is the point, so it comes last."}
+            {t:"日本語の新聞を読むのは、むずかしい。", why:"The topic sentence comes first. It says that reading Japanese newspapers is hard."},
+            {t:"たとえば、一つの[記事]{きじ}に知らない漢字がたくさん出てくる。", why:"たとえば gives an example of the difficulty, so this sentence follows the topic."},
+            {t:"しかし、毎日一つずつ読んでいると、同じ[言葉]{ことば}が何度も出てくることに気がつく。", why:"しかし turns from the difficulty to something more hopeful."},
+            {t:"つまり、読めば読むほど、楽に読めるようになるのだ。", why:"つまり sums everything up: the more you read, the easier it gets. This is the main point, so it comes last."}
           ]
         },
         {
@@ -618,17 +618,17 @@ ICA.addUnit({
             {
               t:"You can choose to eat alone or with others to suit the day",
               ok:true,
-              why:"大切なのは、どちらか一つに[決]{き}めることではない。その日の気分や[予定]{よてい}に[合]{あ}わせて[選]{えら}べばいいのだ。 This is the point at the end of a [尾括型]{びかつがた} essay."
+              why:"大切なのは、どちらか一つに[決]{き}めることではない。その日の気分や[予定]{よてい}に[合]{あ}わせて[選]{えら}べばいいのだ。 The essay is [尾括型]{びかつがた}, so the writer makes this point at the end."
             },
             {
               t:"Eating alone is better than eating with colleagues",
-              why:"Paragraph 2 gives the good points of eating alone, but paragraph 3 says lunch with colleagues is good too. Stopping halfway gives this wrong answer."
+              why:"Paragraph 2 gives the good points of eating alone, but paragraph 3 says that lunch with colleagues is good too. You get this wrong answer if you stop reading halfway."
             },
             {
               t:"If you don’t eat with colleagues, you can’t join the group",
-              why:"That is what the writer used to feel when they joined the company (〜ような気がしていた), not their view now."
+              why:"The writer used to feel this way when they joined the company (〜ような気がしていた), but they don’t think so now."
             },
-            {t:"More and more people eat lunch alone", why:"That is the reported trend at the start (〜そうだ), the topic, not the writer’s point."}
+            {t:"More and more people eat lunch alone", why:"The writer reports this trend at the start (〜そうだ). It’s the topic of the essay, but not the writer’s point."}
           ]
         },
         {
@@ -641,10 +641,10 @@ ICA.addUnit({
           hint2:"It means “for example”, and starts with た.",
           hint:"The second sentence gives one case of the first.",
           wrongs:[
-            {v:"つまり", why:"つまり restates the same idea in other words. Here the second sentence gives one example, so たとえば."},
-            {v:"しかし", why:"しかし brings a contrast. Nothing here goes against the first sentence."}
+            {v:"つまり", why:"つまり restates the same idea in other words. The second sentence here gives one example, so use たとえば."},
+            {v:"しかし", why:"しかし brings a contrast, but the second sentence doesn’t go against the first."}
           ],
-          why:"たとえば introduces an example: パン is one of the many loanwords.",
+          why:"たとえば introduces an example, and パン is one of the many loanwords.",
           book:"Write the connector: 日本語には外来語が多い。（　）、「パン」はポルトガル語から来たことばだ。"
         },
         {
@@ -657,11 +657,11 @@ ICA.addUnit({
           hint2:"Three kana, the written “however (only if)”: た…し.",
           hint:"It is the connector from paragraph 3 of 「[打]{う}ち水」.",
           wrongs:[
-            {v:"でも", why:"でも is a spoken contrast. A notice adding a condition uses ただし."},
-            {v:"ただ", why:"Close: ただ adds a small drawback (“but”). A rule or condition on a notice takes the longer ただし."},
-            {v:"そのため", why:"そのため gives a result. A booking is not a result of being allowed to barbecue; it is a condition."}
+            {v:"でも", why:"でも shows a contrast in spoken Japanese. When a notice adds a condition, it uses ただし."},
+            {v:"ただ", why:"You’re close. ただ adds a small drawback (“but”). For a rule or condition on a notice, use the longer ただし."},
+            {v:"そのため", why:"そのため gives a result. You don’t need a booking because barbecues are allowed. The booking is a condition."}
           ],
-          why:"ただし adds a condition or an exception: you can, but only with a booking.",
+          why:"ただし adds a condition or an exception. You can have a barbecue, but only with a booking.",
           book:"Write the connector: この公園（こうえん）ではバーベキューができます。（　）、予約（よやく）が必要（ひつよう）です。"
         },
         {
@@ -672,9 +672,9 @@ ICA.addUnit({
           q:"Listen. What happened because of the rain?",
           options:[
             {t:"The trains were late", ok:true, why:"そのため introduces the result of the sentence before it."},
-            {t:"It stopped raining", why:"Nothing says the rain stopped."},
-            {t:"The trains were on time", why:"The trains were late: [遅]{おく}れました."},
-            {t:"Nobody took the train", why:"The result is about the trains, not the passengers."}
+            {t:"It stopped raining", why:"The speaker doesn’t say that the rain stopped."},
+            {t:"The trains were on time", why:"The speaker says that the trains were late: [遅]{おく}れました."},
+            {t:"Nobody took the train", why:"The result is about the trains. The speaker doesn’t say anything about the passengers."}
           ],
           why:"You heard: [雨]{あめ}がたくさん[降]{ふ}りました。そのため、[電車]{でんしゃ}が[遅]{おく}れました。 (It rained a lot. Because of that, the trains were late.)",
           book:"In the app you hear: 雨がたくさん降りました。そのため、電車が遅れました。(あめがたくさんふりました。そのため、でんしゃがおくれました。) What happened because of the rain?"
@@ -686,10 +686,10 @@ ICA.addUnit({
           say:"大切なのは、たくさん読むことではなく、毎日読むことだと思います。",
           q:"Listen. What does the speaker think matters?",
           options:[
-            {t:"Reading every day", ok:true, why:"大切なのは、AではなくBだ: B is the point."},
-            {t:"Reading a lot", why:"That is the A in AではなくB: the speaker sets it aside."},
-            {t:"Reading only easy books", why:"The level of the books isn’t mentioned."},
-            {t:"Not reading at all", why:"ではなく only sets aside “a lot”; reading itself is the point."}
+            {t:"Reading every day", ok:true, why:"In 大切なのは、AではなくBだ, B is the speaker’s point."},
+            {t:"Reading a lot", why:"“Reading a lot” is the A in AではなくB, so the speaker says that it’s not what matters."},
+            {t:"Reading only easy books", why:"The speaker doesn’t mention how hard the books are."},
+            {t:"Not reading at all", why:"ではなく only sets aside “a lot”. The speaker still wants you to read."}
           ],
           why:"You heard: [大切]{たいせつ}なのは、たくさん[読]{よ}むことではなく、[毎日]{まいにち}[読]{よ}むことだと[思]{おも}います。 (What matters is not reading a lot, but reading every day.)",
           book:"In the app you hear: 大切なのは、たくさん読むことではなく、毎日読むことだと思います。(たいせつなのは、たくさんよむことではなく、まいにちよむことだとおもいます。) What does the speaker think matters?"
@@ -893,10 +893,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Using the brochure, which class can Hiroyuki-san take? (Free on weekends after 12 noon; 2,500 yen or less in total; not studying Japanese.)",
           options:[
-            {t:"③, the photo class", ok:true, why:"Sunday 14:00–16:00 is after noon, and 2,000 yen for the whole course is under 2,500 yen."},
+            {t:"③, the photo class", ok:true, why:"The class is on Sunday, 14:00–16:00, so it’s after noon. The whole course costs 2,000 yen, which is under 2,500 yen."},
             {t:"①, the cooking class", why:"① is on Saturday morning (10:00–12:00), before noon, and costs 3,000 yen."},
-            {t:"②, the yoga class", why:"② is on Wednesday evening, and Hiroyuki-san works on weekdays until 7 p.m."},
-            {t:"④, the Japanese conversation class", why:"④ is on Saturday afternoon and free, but the note says 日本語を勉強している方のみ: only people studying Japanese."}
+            {t:"②, the yoga class", why:"② is on Wednesday evening, but Hiroyuki-san works until 7 p.m. on weekdays."},
+            {t:"④, the Japanese conversation class", why:"④ is on Saturday afternoon and free, but the note says 日本語を勉強している方のみ, so only people studying Japanese can join."}
           ]
         },
         {
@@ -907,15 +907,15 @@ ICA.addUnit({
           answer:5000,
           tol:0,
           unit:"yen",
-          why:"The note says 料金は[全]{ぜん}[回]{かい}分です: the price is for the whole course. ① is 3,000 yen and ③ is 2,000 yen, so 3,000 + 2,000 = 5,000 yen.",
+          why:"The note says 料金は[全]{ぜん}[回]{かい}分です, so the price is for the whole course. ① is 3,000 yen and ③ is 2,000 yen: 3,000 + 2,000 = 5,000 yen.",
           wrongs:[
             {
               v:20000,
               tol:0,
-              why:"You multiplied by the number of sessions (3,000 × 4 + 2,000 × 4). The note [全]{ぜん}[回]{かい}分 says each price already covers all sessions."
+              why:"You multiplied by the number of sessions (3,000 × 4 + 2,000 × 4). The note [全]{ぜん}[回]{かい}分 says that each price already covers all the sessions."
             },
-            {v:3000, tol:0, why:"That is only ①. Add ③ (2,000 yen) as well."},
-            {v:7400, tol:0, why:"You may have added ② (2,400 yen). Cheska chose ① and ③ only."}
+            {v:3000, tol:0, why:"You’ve only counted ①. Add ③ (2,000 yen) as well."},
+            {v:7400, tol:0, why:"You may have added ② (2,400 yen). Cheska only chose ① and ③."}
           ],
           hint2:"Read the first ※ note, then add the two prices."
         },
@@ -928,11 +928,11 @@ ICA.addUnit({
             {
               t:"Applications close as soon as the class is full",
               ok:true,
-              why:"[定員]{ていいん} is the number of places, 〜[次第]{しだい} is “as soon as”, and [締]{し}め切る is to close applications."
+              why:"[定員]{ていいん} is the number of places, 〜[次第]{しだい} means “as soon as”, and [締]{し}め切る means to close applications."
             },
-            {t:"The class starts as soon as enough people apply", why:"[締]{し}め切ります is about closing applications, not starting the class."},
-            {t:"You must apply by a fixed deadline", why:"No date is given. 〜[次第]{しだい} links the closing to the class becoming full."},
-            {t:"Late arrivals are not allowed in", why:"[定員]{ていいん} is about the number of places, not arriving late."}
+            {t:"The class starts as soon as enough people apply", why:"[締]{し}め切ります is about closing applications. It doesn’t say when the class starts."},
+            {t:"You must apply by a fixed deadline", why:"The note doesn’t give a date. With 〜[次第]{しだい}, applications close when the class becomes full."},
+            {t:"Late arrivals are not allowed in", why:"[定員]{ていいん} is about the number of places. The note doesn’t mention people who arrive late."}
           ]
         },
         {
@@ -941,11 +941,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each notice word to its meaning.",
           pairs:[
-            ["[定員]{ていいん}", "The number of places", "[定員]{ていいん}20名: twenty places."],
-            ["[締]{し}め切り", "The deadline, or closing", "5日[締]{し}め切り: applications close on the 5th."],
-            ["[先着順]{せんちゃくじゅん}", "First come, first served", "[先着順]{せんちゃくじゅん}で[受]{う}け[付]{つ}けます: places go in order of arrival or application."],
-            ["[要]{よう}[予約]{よやく}", "Booking needed", "[要]{よう} (needed) + [予約]{よやく} (booking)."],
-            ["[雨天]{うてん}中止", "Canceled if it rains", "[雨天]{うてん} (rainy weather) + 中止 (cancellation)."]
+            ["[定員]{ていいん}", "The number of places", "[定員]{ていいん}20名 means that there are twenty places."],
+            ["[締]{し}め切り", "The deadline, or closing", "5日[締]{し}め切り means that applications close on the 5th."],
+            ["[先着順]{せんちゃくじゅん}", "First come, first served", "[先着順]{せんちゃくじゅん}で[受]{う}け[付]{つ}けます means that people get places in the order in which they arrive or apply."],
+            ["[要]{よう}[予約]{よやく}", "Booking needed", "[要]{よう} means “needed”, and [予約]{よやく} means “booking”."],
+            ["[雨天]{うてん}中止", "Canceled if it rains", "[雨天]{うてん} means “rainy weather”, and 中止 means “cancellation”."]
           ]
         },
         {
@@ -957,7 +957,7 @@ ICA.addUnit({
           hint:"Three on-readings in a row.",
           hint2:"It starts with せん.",
           wrongs:[{v:"せんちゃくしゅん", why:"The last part is read じゅん, with the voiced じ."}, {v:"さきちゃくじゅん", why:"In this word 先 uses its on-reading, せん."}],
-          why:"[先着順]{せんちゃくじゅん}: in order of arrival (or of application).",
+          why:"[先着順]{せんちゃくじゅん} means in order of arrival (or of application).",
           book:"Write the reading of 先着順 in hiragana."
         },
         {
@@ -969,7 +969,7 @@ ICA.addUnit({
           hint2:"Not だけ: the written word, two kana starting with の.",
           hint:"Two hiragana, used in writing.",
           wrongs:[{v:"だけ", why:"だけ also means “only”, but it belongs to everyday speech. Notices and brochures use のみ."}],
-          why:"〜のみ is the written “only”: 会員のみ, 日本語を勉強している方のみ.",
+          why:"〜のみ is the written word for “only”, as in 会員のみ and 日本語を勉強している方のみ.",
           book:"Write the notice word for “only”: 会員（　）"
         },
         {
@@ -978,10 +978,10 @@ ICA.addUnit({
           type:"mcq",
           q:"At the pool, an adult comes with a child in the second grade of elementary school. How much do they pay together?",
           options:[
-            {t:"600 yen", ok:true, why:"The adult pays 400 yen and the child 200 yen (中学生以下): 400 + 200."},
-            {t:"800 yen", why:"The child doesn’t pay the adult price. 中学生以下 is 200 yen."},
-            {t:"400 yen", why:"The child pays too: 200 yen."},
-            {t:"200 yen", why:"The adult pays 400 yen as well."}
+            {t:"600 yen", ok:true, why:"The adult pays 400 yen, and the child pays 200 yen (中学生以下): 400 + 200 = 600."},
+            {t:"800 yen", why:"The child doesn’t pay the adult price. 中学生以下 costs 200 yen."},
+            {t:"400 yen", why:"You’ve only counted the adult. The child pays 200 yen too."},
+            {t:"200 yen", why:"You’ve only counted the child. The adult pays 400 yen as well."}
           ]
         },
         {
@@ -990,10 +990,10 @@ ICA.addUnit({
           type:"mcq",
           q:"It is raining, with no thunder, on a Saturday in July. Is the pool open?",
           options:[
-            {t:"Yes, it is open", ok:true, why:"雨の日も[営業]{えいぎょう}します: it opens on rainy days. Only thunder ([雷]{かみなり}) stops it for a while."},
+            {t:"Yes, it is open", ok:true, why:"雨の日も[営業]{えいぎょう}します means that the pool is open on rainy days too. It only closes for a while if there’s thunder ([雷]{かみなり})."},
             {t:"No, it is closed when it rains", why:"The first note says the opposite: 雨の日も[営業]{えいぎょう}します."},
-            {t:"Only for children", why:"Nothing limits rainy days to children."},
-            {t:"Only in the afternoon", why:"The hours don’t change with the weather."}
+            {t:"Only for children", why:"The notes don’t say that rainy days are only for children."},
+            {t:"Only in the afternoon", why:"The pool’s hours don’t change with the weather."}
           ]
         },
         {
@@ -1003,10 +1003,10 @@ ICA.addUnit({
           say:"この教室は、日本語を勉強している方のみ参加できます。",
           q:"Listen. Who can join the class?",
           options:[
-            {t:"Only people who are studying Japanese", ok:true, why:"〜のみ is “only”: 日本語を勉強している方のみ."},
-            {t:"Anyone except people studying Japanese", why:"のみ limits the class to them; it doesn’t keep them out."},
-            {t:"Japanese teachers", why:"The class is for people studying Japanese, not teaching it."},
-            {t:"Everyone, for free", why:"The line says who may join, not the price."}
+            {t:"Only people who are studying Japanese", ok:true, why:"〜のみ means “only”, so 日本語を勉強している方のみ means “only people who are studying Japanese”."},
+            {t:"Anyone except people studying Japanese", why:"のみ means that only these people can join. It doesn’t keep them out."},
+            {t:"Japanese teachers", why:"The class is for people who study Japanese, not for people who teach it."},
+            {t:"Everyone, for free", why:"The speaker says who may join, but doesn’t mention the price."}
           ],
           why:"You heard: この[教室]{きょうしつ}は、[日本語]{にほんご}を[勉強]{べんきょう}している[方]{かた}のみ[参加]{さんか}できます。 (Only people studying Japanese can join this class.)",
           book:"In the app you hear: この教室は、日本語を勉強している方のみ参加できます。(このきょうしつは、にほんごをべんきょうしているかたのみさんかできます。) Who can join the class?"
@@ -1019,9 +1019,9 @@ ICA.addUnit({
           q:"Listen. What happens if it rains?",
           options:[
             {t:"The event is canceled", ok:true, why:"〜の[場合]{ばあい}は means “in the case of”, and 中止 means canceled."},
-            {t:"The event moves indoors", why:"Nothing about moving is said."},
-            {t:"The event starts later", why:"The line says canceled, not delayed."},
-            {t:"Bring an umbrella", why:"No advice is given, only the rule."}
+            {t:"The event moves indoors", why:"The speaker doesn’t say anything about moving the event."},
+            {t:"The event starts later", why:"The speaker says that it’ll be canceled, not that it’ll be delayed."},
+            {t:"Bring an umbrella", why:"The speaker doesn’t give any advice about umbrellas, only the rule."}
           ],
           why:"You heard: [雨]{あめ}の[場合]{ばあい}は、[中止]{ちゅうし}になります。 (If it rains, it will be canceled.)",
           book:"In the app you hear: 雨の場合は、中止になります。(あめのばあいは、ちゅうしになります。) What happens if it rains?"
@@ -1244,11 +1244,11 @@ ICA.addUnit({
             {
               t:"Reply to the email, saying whether they can attend",
               ok:true,
-              why:"[参加]{さんか}できるかどうか、4月5日（月）までにこのメールにご[返信]{へんしん}いただけますでしょうか is the request, with its deadline."
+              why:"Hiroyuki-san asks them for a reply and gives the deadline: [参加]{さんか}できるかどうか、4月5日（月）までにこのメールにご[返信]{へんしん}いただけますでしょうか."
             },
-            {t:"Come to the training", why:"The training is on April 9. The April 5 deadline is for the reply."},
-            {t:"Book the meeting room", why:"The room stays the same (会場は[変]{か}わらず). Nobody is asked to book it."},
-            {t:"Order lunch from Hiroyuki-san", why:"昼食は[各自]{かくじ}でご用意ください: each person arranges their own lunch."}
+            {t:"Come to the training", why:"The training is on April 9. By April 5, they only have to reply."},
+            {t:"Book the meeting room", why:"The room stays the same (会場は[変]{か}わらず), and nobody is asked to book it."},
+            {t:"Order lunch from Hiroyuki-san", why:"昼食は[各自]{かくじ}でご用意ください means that each person brings or arranges their own lunch."}
           ]
         },
         {
@@ -1258,11 +1258,11 @@ ICA.addUnit({
           q:"In the email, which details changed and which stayed the same?",
           buckets:["Changed", "Stayed the same"],
           items:[
-            {t:"The day of the training", b:0, why:"Thursday, April 8 became Friday, April 9."},
-            {t:"The start time", b:0, why:"13:00 became 10:00."},
-            {t:"The finishing time", b:0, why:"17:00 became 15:00."},
-            {t:"The meeting room", b:1, why:"会場は[変]{か}わらず: the place has not changed."},
-            {t:"The building and floor (the third floor of the head office)", b:1, why:"本社[3階]{さんがい}の[会議室]{かいぎしつ} is part of the unchanged place."}
+            {t:"The day of the training", b:0, why:"The training moved from Thursday, April 8 to Friday, April 9."},
+            {t:"The start time", b:0, why:"The training now starts at 10:00 instead of 13:00."},
+            {t:"The finishing time", b:0, why:"The training now ends at 15:00 instead of 17:00."},
+            {t:"The meeting room", b:1, why:"会場は[変]{か}わらず means that the place hasn’t changed."},
+            {t:"The building and floor (the third floor of the head office)", b:1, why:"本社[3階]{さんがい}の[会議室]{かいぎしつ} is part of the place, and the place hasn’t changed."}
           ]
         },
         {
@@ -1275,7 +1275,7 @@ ICA.addUnit({
           hint:"It means “trouble”.",
           wrongs:[
             {v:"てかず", why:"In this phrase the word is read てすう."},
-            {v:"つかれさま", why:"お[疲]{つか}れさまです is the greeting at the start. The phrase before a request is お[手数]{てすう}ですが."}
+            {v:"つかれさま", why:"お[疲]{つか}れさまです is the greeting at the start. Before a request, you say お[手数]{てすう}ですが."}
           ],
           why:"お[手数]{てすう}ですが (“sorry to trouble you, but”) comes just before the request in a polite email.",
           book:"Write the missing word in hiragana: お（　）ですが、…"
@@ -1288,9 +1288,9 @@ ICA.addUnit({
           q:"Listen. What are you asked to do?",
           options:[
             {t:"Reply by Friday", ok:true, why:"ご[返信]{へんしん}ください asks for a reply, and までに sets the deadline: Friday."},
-            {t:"Reply on Friday, not before", why:"までに means “by”: any time before Friday is fine."},
-            {t:"Come to the office on Friday", why:"Nothing asks you to come in."},
-            {t:"Check the email, with no reply", why:"ご[返信]{へんしん} is a reply, and you are asked for one."}
+            {t:"Reply on Friday, not before", why:"までに means “by”, so you can reply at any time up to Friday."},
+            {t:"Come to the office on Friday", why:"The speaker doesn’t ask you to come to the office."},
+            {t:"Check the email, with no reply", why:"ご[返信]{へんしん} means a reply, and the speaker asks you for one."}
           ],
           why:"You heard: お[手数]{てすう}ですが、[金曜日]{きんようび}までにご[返信]{へんしん}ください。 (Sorry to trouble you, but please reply by Friday.)",
           book:"In the app you hear: お手数ですが、金曜日までにご返信ください。(おてすうですが、きんようびまでにごへんしんください。) What are you asked to do?"
@@ -1304,17 +1304,17 @@ ICA.addUnit({
             {
               t:"So she can give the boy’s umbrella back if she meets him",
               ok:true,
-              why:"[返]{かえ}したくても、名前も知らない: she wants to return it but can’t contact him, so she carries it every day. The text leaves you to infer the purpose."
+              why:"[返]{かえ}したくても、名前も知らない tells you that she wants to return it but can’t contact him. The text doesn’t say why she carries it every day, so you have to work it out."
             },
             {
               t:"Because the weather forecast said it would rain all week",
-              why:"The story mentions no forecast. The habit begins because of the boy’s umbrella."
+              why:"The story doesn’t mention a forecast. She starts doing this because of the boy’s umbrella."
             },
             {
               t:"Because she keeps forgetting her own umbrella on the train",
-              why:"She forgot it once. She now carries her own umbrella too, plus his."
+              why:"She only forgot it once. Now she carries her own umbrella and his."
             },
-            {t:"So she can lend one to a colleague", why:"No colleague appears. The second umbrella is the boy’s."}
+            {t:"So she can lend one to a colleague", why:"The story doesn’t mention a colleague. The second umbrella is the boy’s."}
           ]
         },
         {
@@ -1326,14 +1326,14 @@ ICA.addUnit({
             {
               t:"This time it’s my turn to help you",
               ok:true,
-              why:"[番]{ばん} is a turn, and 今度は is “this time”. He lent her an umbrella; now she lends it back to him."
+              why:"[番]{ばん} means a turn, and 今度は means “this time”. He lent her an umbrella, and now she lends it back to him."
             },
-            {t:"This time it’s my turn to wait", why:"Nobody is waiting in turn. She takes the umbrella out of her bag for him."},
+            {t:"This time it’s my turn to wait", why:"Nobody is waiting in line. She’s taking the umbrella out of her bag for him."},
             {
               t:"Next time I will bring my own umbrella",
-              why:"今度 can mean “next time”, but here she is acting now, in the rain, and [番]{ばん} is about whose turn it is."
+              why:"今度 can mean “next time”, but here she’s doing something now, in the rain, and [番]{ばん} is about whose turn it is."
             },
-            {t:"It’s my number in line", why:"[番]{ばん} can be a number in some words ([番号]{ばんごう}), but 私の[番]{ばん} here is “my turn”."}
+            {t:"It’s my number in line", why:"[番]{ばん} can mean a number in some words ([番号]{ばんごう}), but here 私の[番]{ばん} means “my turn”."}
           ]
         },
         {
@@ -1344,8 +1344,8 @@ ICA.addUnit({
           answer:["ないことはない", "ないこともない"],
           hint2:"Can + ない + ことはない: “it’s not that I can’t”.",
           hint:"A double negative: not + it’s not that.",
-          wrongs:[{v:"ないことがない", why:"The pattern takes は: ないことはない."}, {v:"ることはない", why:"行けることはない is not a pattern. You need the negative 行けない + ことはない."}],
-          why:"行けないことはない: “it’s not that I can’t go”, a weak yes. 行けないこともない (with も) means almost the same and is accepted too.",
+          wrongs:[{v:"ないことがない", why:"This pattern takes は: ないことはない."}, {v:"ることはない", why:"行けることはない isn’t a pattern. You need the negative 行けない + ことはない."}],
+          why:"行けないことはない means “it’s not that I can’t go”, which is a weak yes. 行けないこともない (with も) means almost the same and is accepted too.",
           book:"Write the ending: 行け（　）けど……。"
         },
         {
@@ -1355,10 +1355,10 @@ ICA.addUnit({
           say:"高い店がおいしいとは限りません。",
           q:"Listen. What does the speaker mean?",
           options:[
-            {t:"Expensive places aren’t always good", ok:true, why:"〜とは[限]{かぎ}らない limits a claim: “not necessarily”."},
-            {t:"Expensive places are never good", why:"Too strong: とは[限]{かぎ}らない means not always, not never."},
-            {t:"Expensive places are always good", why:"That is the idea the sentence denies."},
-            {t:"Cheap places are never good", why:"Cheap places aren’t mentioned."}
+            {t:"Expensive places aren’t always good", ok:true, why:"〜とは[限]{かぎ}らない limits a claim. It means “not necessarily”."},
+            {t:"Expensive places are never good", why:"“Never” is too strong. とは[限]{かぎ}らない means “not always”."},
+            {t:"Expensive places are always good", why:"The speaker says that this idea isn’t always true."},
+            {t:"Cheap places are never good", why:"The speaker doesn’t mention cheap places."}
           ],
           why:"You heard: [高]{たか}い[店]{みせ}がおいしいとは[限]{かぎ}りません。 (Expensive restaurants aren’t necessarily good.)",
           book:"In the app you hear: 高い店がおいしいとは限りません。(たかいみせがおいしいとはかぎりません。) What does the speaker mean?"
@@ -1565,16 +1565,16 @@ ICA.addUnit({
             [
               "[課題]{かだい}[理解]{りかい}",
               "Decide what the person will do next to solve a task",
-              "[課題]{かだい} is a task: you catch what is needed and the next action."
+              "[課題]{かだい} means a task. You listen for what’s needed and what the person does next."
             ],
             [
               "ポイント[理解]{りかい}",
               "Hear the question first, then catch one point such as a reason",
-              "ポイント is the key point; the question comes before the conversation."
+              "ポイント is the key point. You hear the question before the conversation."
             ],
-            ["[概要]{がいよう}[理解]{りかい}", "Understand the speaker’s idea from the whole talk", "[概要]{がいよう} is the outline: gist, not one detail."],
-            ["発話[表現]{ひょうげん}", "Choose what to say in the situation shown in a picture", "発話 is an utterance: what you would say."],
-            ["[即時]{そくじ}[応答]{おうとう}", "Choose the right reply to a short remark", "[即時]{そくじ} is immediate: a quick, natural response."]
+            ["[概要]{がいよう}[理解]{りかい}", "Understand the speaker’s idea from the whole talk", "[概要]{がいよう} means an outline, so you listen for the gist and not for one detail."],
+            ["発話[表現]{ひょうげん}", "Choose what to say in the situation shown in a picture", "発話 means an utterance, so you choose what you would say."],
+            ["[即時]{そくじ}[応答]{おうとう}", "Choose the right reply to a short remark", "[即時]{そくじ} means immediate. You need a quick, natural response."]
           ]
         },
         {
@@ -1584,12 +1584,12 @@ ICA.addUnit({
           q:"Does each question ask you to listen for the gist or for a detail?",
           buckets:["Gist", "Detail"],
           items:[
-            {t:"何について話していますか。", b:0, why:"“What are they talking about?” asks for the topic of the whole conversation."},
-            {t:"話している人はどう思っていますか。", b:0, why:"“What does the speaker think?” asks for their overall view."},
+            {t:"何について話していますか。", b:0, why:"“What are they talking about?” asks for the topic of the whole conversation, so listen for the gist."},
+            {t:"話している人はどう思っていますか。", b:0, why:"“What does the speaker think?” asks for the speaker’s overall view."},
             {t:"この人が[一番]{いちばん}言いたいことは何ですか。", b:0, why:"“What does this person most want to say?” is the classic [概要]{がいよう}[理解]{りかい} gist question."},
-            {t:"[二人]{ふたり}は何時に会いますか。", b:1, why:"A time is a single fact: a detail."},
-            {t:"女の人はいくら[払]{はら}いますか。", b:1, why:"A price is a detail, often after a change or a discount."},
-            {t:"男の人はどうして[遅]{おく}れましたか。", b:1, why:"A reason is one point: listen for から, ので or [実]{じつ}は."}
+            {t:"[二人]{ふたり}は何時に会いますか。", b:1, why:"A time is a single fact, so it’s a detail."},
+            {t:"女の人はいくら[払]{はら}いますか。", b:1, why:"A price is a detail. You often hear it after a change or a discount."},
+            {t:"男の人はどうして[遅]{おく}れましたか。", b:1, why:"A reason is one point in the conversation. Listen for から, ので or [実]{じつ}は."}
           ]
         },
         {
@@ -1600,13 +1600,13 @@ ICA.addUnit({
           items:[
             {
               t:"Read the question and decide what kind of detail it asks for",
-              why:"In ポイント[理解]{りかい} the question comes first, so start by deciding: a reason, a time, an action?"
+              why:"In ポイント[理解]{りかい} the question comes first, so start by deciding what it asks for: a reason, a time or an action?"
             },
             {t:"Look at the options and predict key words", why:"With the question in mind, the options tell you what words to listen for."},
-            {t:"Listen to the end, noting changes and ruled-out ideas", why:"The first match is often ruled out later with でも or [実]{じつ}は."},
+            {t:"Listen to the end, noting changes and ruled-out ideas", why:"The first idea that seems to match is often ruled out later with でも or [実]{じつ}は."},
             {
               t:"Choose, and check against the last reason or decision you heard",
-              why:"The real reason or the final decision is usually near the end."
+              why:"You usually hear the real reason or the final decision near the end."
             }
           ]
         },
@@ -1617,10 +1617,10 @@ ICA.addUnit({
           say:"やっぱり、明日じゃなくて、あさってにしよう。",
           q:"Listen. When will they do it?",
           options:[
-            {t:"The day after tomorrow", ok:true, why:"やっぱり changes the plan, and 〜にしよう gives the decision: あさって."},
-            {t:"Tomorrow", why:"Tomorrow was the old plan: [明日]{あした}じゃなくて rules it out."},
-            {t:"Today", why:"Today isn’t mentioned."},
-            {t:"They haven’t decided", why:"〜にしよう is a decision."}
+            {t:"The day after tomorrow", ok:true, why:"やっぱり changes the plan, and 〜にしよう gives the decision, あさって."},
+            {t:"Tomorrow", why:"Tomorrow was the old plan, but [明日]{あした}じゃなくて rules it out."},
+            {t:"Today", why:"The speaker doesn’t mention today."},
+            {t:"They haven’t decided", why:"With 〜にしよう, the speaker has made a decision."}
           ],
           why:"You heard: やっぱり、[明日]{あした}じゃなくて、あさってにしよう。 (On second thought, let’s make it the day after tomorrow, not tomorrow.)",
           book:"In the app you hear: やっぱり、明日じゃなくて、あさってにしよう。(やっぱり、あしたじゃなくて、あさってにしよう。) When will they do it?"
@@ -1634,11 +1634,11 @@ ICA.addUnit({
             {
               t:"He checks the projector in the meeting room",
               ok:true,
-              why:"After the copying is moved to the afternoon, she asks him to check that the projector works ([確認]{かくにん}しておいてくれる？), and he goes at once."
+              why:"The copying moves to the afternoon. Then she asks him to check that the projector works ([確認]{かくにん}しておいてくれる？), and he goes at once."
             },
-            {t:"He copies 20 sets of the documents", why:"That was the first plan, but でも… コピーは午後にしよう moved it to the afternoon."},
-            {t:"He shows the documents to the manager", why:"The woman says the manager hasn’t seen them yet, but nobody asks the man to take them."},
-            {t:"He corrects the documents", why:"[直]{なお}すところがあるかもしれない is why the copying waits. The man is not asked to correct anything."}
+            {t:"He copies 20 sets of the documents", why:"They planned that first, but でも… コピーは午後にしよう moved it to the afternoon."},
+            {t:"He shows the documents to the manager", why:"The woman says that the manager hasn’t seen them yet, but nobody asks the man to take them there."},
+            {t:"He corrects the documents", why:"[直]{なお}すところがあるかもしれない is why the copying waits. Nobody asks the man to correct anything."}
           ]
         },
         {
@@ -1648,10 +1648,10 @@ ICA.addUnit({
           say:"実は、昨日から風邪をひいていて、声があまり出ないんです。",
           q:"Listen. What is the speaker’s situation?",
           options:[
-            {t:"They have had a cold since yesterday", ok:true, why:"[実]{じつ}は brings the real situation: [風邪]{かぜ}をひいていて."},
-            {t:"They will catch a cold tomorrow", why:"から with [昨日]{きのう} means since yesterday."},
-            {t:"They talked too much yesterday", why:"No reason like that is given. The cold is the cause."},
-            {t:"They have lost their voice for good", why:"あまり出ない means hardly, for now, because of a cold."}
+            {t:"They have had a cold since yesterday", ok:true, why:"[実]{じつ}は introduces the real situation, [風邪]{かぜ}をひいていて."},
+            {t:"They will catch a cold tomorrow", why:"から after [昨日]{きのう} means “since”, so the cold started yesterday."},
+            {t:"They talked too much yesterday", why:"The speaker doesn’t say that. They can hardly use their voice because of a cold."},
+            {t:"They have lost their voice for good", why:"あまり出ない means that the voice hardly comes out for now, because of the cold."}
           ],
           why:"You heard: [実]{じつ}は、[昨日]{きのう}から[風邪]{かぜ}をひいていて、[声]{こえ}があまり[出]{で}ないんです。 (Actually, I’ve had a cold since yesterday, and I can hardly use my voice.)",
           book:"In the app you hear: 実は、昨日から風邪をひいていて、声があまり出ないんです。(じつは、きのうからかぜをひいていて、こえがあまりでないんです。) What is the speaker’s situation?"
@@ -1665,10 +1665,10 @@ ICA.addUnit({
           hint2:"It changes back to an earlier idea: “after all”. It has a small っ.",
           hint:"It starts with や.",
           wrongs:[
-            {v:"でも", why:"でも signals a problem with the first idea, not a change of mind itself."},
-            {v:"じつは", why:"[実]{じつ}は brings the real reason or situation."}
+            {v:"でも", why:"でも shows a problem with the first idea. It doesn’t show a change of mind by itself."},
+            {v:"じつは", why:"[実]{じつ}は introduces the real reason or situation."}
           ],
-          why:"やっぱり (written やはり) marks a change of mind: やっぱり、カフェにしよう.",
+          why:"やっぱり (written やはり) shows that someone has changed their mind, as in やっぱり、カフェにしよう.",
           book:"Write the spoken word that signals a change of mind."
         },
         {
@@ -1681,8 +1681,8 @@ ICA.addUnit({
           hint2:"“In fact”: じつ + the topic particle.",
           hint:"Two kana plus the particle は.",
           wrongs:[
-            {v:"やっぱり", why:"やっぱり is a change of mind. “Actually”, before a confession or the real reason, is [実]{じつ}は."},
-            {v:"でも", why:"でも turns against the last idea. The real reason comes after [実]{じつ}は."}
+            {v:"やっぱり", why:"やっぱり shows a change of mind. For “actually”, before a confession or the real reason, use [実]{じつ}は."},
+            {v:"でも", why:"でも turns against the last idea. To introduce the real reason, use [実]{じつ}は."}
           ],
           why:"[実]{じつ}は (actually, to tell the truth) introduces the real situation.",
           book:"Write the word: （　）、寝坊（ねぼう）しちゃったんだ。"
@@ -1851,14 +1851,14 @@ ICA.addUnit({
             {
               t:"Her company is moving far away",
               ok:true,
-              why:"[実]{じつ}は introduces the real reason: the company moves to the next prefecture, and it would be nearly two hours each way."
+              why:"[実]{じつ}は introduces the real reason. The company is moving to the next prefecture, and it would take her nearly two hours each way."
             },
-            {t:"The neighbors are noisy", why:"She mentions the noise, then says でも、それはがまんできた: she could put up with it."},
+            {t:"The neighbors are noisy", why:"She does mention the noise, but then she says でも、それはがまんできた, so she could put up with it."},
             {
               t:"Her apartment is far from the station",
-              why:"The man says it is close to the station and convenient. That is why he is surprised she is moving."
+              why:"The man says that it’s close to the station and convenient. That’s why he’s surprised that she’s moving."
             },
-            {t:"She wants a bigger apartment", why:"Size is never mentioned. Answer only from what you hear."}
+            {t:"She wants a bigger apartment", why:"They never mention the size. Only choose something that you heard."}
           ]
         },
         {
@@ -1870,11 +1870,11 @@ ICA.addUnit({
             {
               t:"でも、それはがまんできたんだよね",
               ok:true,
-              why:"でも turns against what she just said, and がまんできた means she could bear it, so the noise is ruled out."
+              why:"でも turns against what she just said, and がまんできた means that she could bear it. So the noise isn’t the reason."
             },
-            {t:"となりの[部屋]{へや}の音がけっこううるさくて", why:"This introduces the noise. On its own it sounds like a reason; the next sentence rules it out."},
-            {t:"今の[部屋]{へや}からだと", why:"This is part of the real reason: the trip from her current apartment."},
-            {t:"それは[遠]{とお}いね", why:"The man reacts to the real reason. It says nothing about the noise."}
+            {t:"となりの[部屋]{へや}の音がけっこううるさくて", why:"With these words, she introduces the noise. On its own it sounds like a reason, but the next sentence rules it out."},
+            {t:"今の[部屋]{へや}からだと", why:"These words are part of the real reason. They’re about the trip from her current apartment."},
+            {t:"それは[遠]{とお}いね", why:"The man is reacting to the real reason. He doesn’t say anything about the noise."}
           ]
         },
         {
@@ -1884,24 +1884,24 @@ ICA.addUnit({
           q:"Transcript 3: tap the sentences that give the speaker’s present view. The others are about the past or set up the topic.",
           ask:"present view",
           parts:[
-            {t:"[皆]{みな}さんは、旅行のとき、[荷物]{にもつ}が多いほうですか。", flag:false, why:"An opening question: the topic."},
+            {t:"[皆]{みな}さんは、旅行のとき、[荷物]{にもつ}が多いほうですか。", flag:false, why:"The speaker opens with this question to introduce the topic."},
             " ",
-            {t:"私は以前、何があっても[困]{こま}らないように、服も本も、たくさんかばんに入れて出かけていました。", flag:false, why:"以前…ていました: the old habit."},
+            {t:"私は以前、何があっても[困]{こま}らないように、服も本も、たくさんかばんに入れて出かけていました。", flag:false, why:"以前…ていました tells you that this was the speaker’s old habit."},
             " ",
-            {t:"でも、重いかばんを持って歩いていると、すぐに[疲]{つか}れてしまって、旅行を楽しめませんでした。", flag:false, why:"Still the past: why the old habit failed."},
+            {t:"でも、重いかばんを持って歩いていると、すぐに[疲]{つか}れてしまって、旅行を楽しめませんでした。", flag:false, why:"The speaker is still talking about the past and says why the old habit didn’t work."},
             " ",
             {
               t:"それで、[最近]{さいきん}は、[本当]{ほんとう}に[必要]{ひつよう}なものだけを持っていくことにしています。",
               flag:true,
-              why:"[最近]{さいきん}は…ことにしています: the present choice, and the main point."
+              why:"[最近]{さいきん}は…ことにしています tells you what the speaker does now. It’s also the main point."
             },
             " ",
-            {t:"足りないものがあれば、旅行先で買えばいいんです。", flag:true, why:"〜ばいいんです is the speaker’s present advice."},
+            {t:"足りないものがあれば、旅行先で買えばいいんです。", flag:true, why:"With 〜ばいいんです, the speaker gives their present advice."},
             " ",
             {
               t:"[荷物]{にもつ}が[軽]{かる}いと、行きたいところに[気軽]{きがる}に行けますし、新しい発見も多くなります。",
               flag:true,
-              why:"Present reasons: traveling light is freer."
+              why:"The speaker gives the reasons why they like traveling light now."
             }
           ]
         },
@@ -1915,11 +1915,11 @@ ICA.addUnit({
             {
               t:"It is better to travel with only what you really need",
               ok:true,
-              why:"それで、[最近]{さいきん}は、[本当]{ほんとう}に[必要]{ひつよう}なものだけを持っていくことにしています is the conclusion, and the rest supports it."
+              why:"The speaker’s conclusion is それで、[最近]{さいきん}は、[本当]{ほんとう}に[必要]{ひつよう}なものだけを持っていくことにしています. The rest of the talk supports it."
             },
-            {t:"You should pack for every situation so you are never stuck", why:"That was the speaker’s old way (以前…ていました), which they gave up."},
-            {t:"You should buy everything you need at your destination", why:"The speaker buys what is missing (足りないもの), not everything."},
-            {t:"Heavy bags make you tired", why:"True, but it is the reason for the change, not the main point."}
+            {t:"You should pack for every situation so you are never stuck", why:"The speaker used to do this (以前…ていました), but they gave it up."},
+            {t:"You should buy everything you need at your destination", why:"The speaker only buys what’s missing (足りないもの), not everything."},
+            {t:"Heavy bags make you tired", why:"The speaker does say this, but it’s the reason for the change and not the main point."}
           ],
           why:"You heard: [皆]{みな}さんは、旅行のとき、[荷物]{にもつ}が多いほうですか。私は以前、何があっても[困]{こま}らないように、服も本も、たくさんかばんに入れて出かけていました。でも、重いかばんを持って歩いていると、すぐに[疲]{つか}れてしまって、旅行を楽しめませんでした。それで、[最近]{さいきん}は、[本当]{ほんとう}に[必要]{ひつよう}なものだけを持っていくことにしています。足りないものがあれば、旅行先で買えばいいんです。[荷物]{にもつ}が[軽]{かる}いと、行きたいところに[気軽]{きがる}に行けますし、新しい発見も多くなります。 (Do you tend to take a lot of luggage when you travel? I used to pack lots of clothes and books so I’d be ready for anything. But carrying a heavy bag tired me out, and I couldn’t enjoy the trip. So these days I take only what I really need. If something is missing, I can buy it there. With light luggage I can go wherever I like, and I discover more.)",
           book:"In the app you hear Transcript 3 of this lesson (a short radio talk), played once. この人が一番言いたいことは何ですか。"
@@ -1931,10 +1931,10 @@ ICA.addUnit({
           say:"前は毎日コーヒーを飲んでいました。でも、今はお茶にしています。",
           q:"Listen. What does the speaker drink now?",
           options:[
-            {t:"Tea", ok:true, why:"でも turns from the past habit to the present: 今はお[茶]{ちゃ}にしています."},
-            {t:"Coffee", why:"Coffee was the old habit (前は…ていました)."},
-            {t:"Both, every day", why:"でも marks a change: the coffee stopped."},
-            {t:"Nothing", why:"お[茶]{ちゃ}にしています means tea is their choice now."}
+            {t:"Tea", ok:true, why:"でも turns from the old habit to what the speaker does now: 今はお[茶]{ちゃ}にしています."},
+            {t:"Coffee", why:"Coffee was the speaker’s old habit (前は…ていました)."},
+            {t:"Both, every day", why:"でも shows a change. The speaker has stopped drinking coffee every day."},
+            {t:"Nothing", why:"お[茶]{ちゃ}にしています means that the speaker chooses tea now."}
           ],
           why:"You heard: [前]{まえ}は[毎日]{まいにち}コーヒーを[飲]{の}んでいました。でも、[今]{いま}はお[茶]{ちゃ}にしています。 (I used to drink coffee every day. But now I have tea.)",
           book:"In the app you hear: 前は毎日コーヒーを飲んでいました。でも、今はお茶にしています。(まえはまいにちコーヒーをのんでいました。でも、いまはおちゃにしています。) What does the speaker drink now?"
@@ -1946,10 +1946,10 @@ ICA.addUnit({
           say:"窓、開けてもいいですか。",
           q:"Listen. Which reply fits?",
           options:[
-            {t:"ええ、どうぞ。", ok:true, why:"The speaker asks permission, and ええ、どうぞ gives it."},
-            {t:"はい、開けましょうか。", why:"That offers to open it yourself. The speaker asked to open it themselves."},
-            {t:"[窓]{まど}を開けてもらいました。", why:"This reports a past favor; it doesn’t answer the question."},
-            {t:"いいえ、開きません。", why:"That says the window doesn’t open, which isn’t a reply to asking permission."}
+            {t:"ええ、どうぞ。", ok:true, why:"The speaker asks for permission, and ええ、どうぞ gives it."},
+            {t:"はい、開けましょうか。", why:"With this reply, you’d offer to open it yourself. The speaker wants to open it themselves."},
+            {t:"[窓]{まど}を開けてもらいました。", why:"This reply says that someone opened the window for you before. It doesn’t answer the question."},
+            {t:"いいえ、開きません。", why:"This reply says that the window doesn’t open. The speaker asked for permission."}
           ],
           why:"You heard: [窓]{まど}、[開]{あ}けてもいいですか。 (May I open the window?)",
           book:"In the app you hear: 窓、開けてもいいですか。(まど、あけてもいいですか。) Which reply fits?"
@@ -1964,12 +1964,12 @@ ICA.addUnit({
           hint2:"The everyday work phrase for “thank you for your hard work”, in the past: おつかれさま + でした.",
           hint:"The same word as the greeting in a work email, in the past.",
           wrongs:[
-            {v:"おつかれ", why:"おつかれ is casual, for friends. To a colleague: おつかれさまでした."},
-            {v:"おつかれさま", why:"Almost. At work, add でした (or です): おつかれさまでした. Plain おつかれさま is for friends."},
-            {v:"いってらっしゃい", why:"いってらっしゃい is for someone who will come back, such as a family member leaving home."},
-            {v:"ありがとうございました", why:"She is leaving, not thanking you. The reply is お[疲]{つか}れさまでした."}
+            {v:"おつかれ", why:"おつかれ is casual, so you’d use it with friends. To a colleague, say おつかれさまでした."},
+            {v:"おつかれさま", why:"You’re almost there. At work, add でした (or です): おつかれさまでした. Plain おつかれさま is for friends."},
+            {v:"いってらっしゃい", why:"You say いってらっしゃい to someone who will come back, such as a family member leaving home."},
+            {v:"ありがとうございました", why:"She’s leaving, and she hasn’t done you a favor. The usual reply is お[疲]{つか}れさまでした."}
           ],
-          why:"お[疲]{つか}れさまでした answers お先に[失礼]{しつれい}します at work.",
+          why:"At work, you answer お先に[失礼]{しつれい}します with お[疲]{つか}れさまでした.",
           book:"Write the usual reply to お先に失礼（しつれい）します。"
         },
         {
@@ -1979,10 +1979,10 @@ ICA.addUnit({
           say:"明日の会議、何時からでしたっけ？",
           q:"Listen. Which reply fits?",
           options:[
-            {t:"10時からですよ。", ok:true, why:"〜でしたっけ checks something the speaker has forgotten: give the time."},
-            {t:"はい、そうでした。", why:"That doesn’t answer “what time?”."},
-            {t:"[会議]{かいぎ}に行きましょう。", why:"An invitation doesn’t answer the question."},
-            {t:"[明日]{あした}は雨でしたね。", why:"This repeats [明日]{あした} but talks about the weather."}
+            {t:"10時からですよ。", ok:true, why:"With 〜でしたっけ, the speaker checks something that they’ve forgotten, so tell them the time."},
+            {t:"はい、そうでした。", why:"The speaker asked “what time?”, and this reply doesn’t say."},
+            {t:"[会議]{かいぎ}に行きましょう。", why:"The speaker asked about the time, and this reply is an invitation."},
+            {t:"[明日]{あした}は雨でしたね。", why:"This reply repeats [明日]{あした}, but it’s about the weather."}
           ],
           why:"You heard: [明日]{あした}の[会議]{かいぎ}、[何時]{なんじ}からでしたっけ？ (What time does tomorrow’s meeting start again?)",
           book:"In the app you hear: 明日の会議、何時からでしたっけ？(あしたのかいぎ、なんじからでしたっけ？) Which reply fits?"
@@ -1997,10 +1997,10 @@ ICA.addUnit({
           hint2:"The verb for lending is 貸す (かす). Make its て-form.",
           hint:"The other person lends: 貸す.",
           wrongs:[
-            {v:"かりて", why:"借りていただけますか asks the other person to borrow something. They lend: [貸]{か}して."},
-            {v:"かしてあげて", why:"あげる would make it a favor to a third person. Just [貸]{か}していただけますか."}
+            {v:"かりて", why:"借りていただけますか asks the other person to borrow something. But they’re going to lend you the pen, so use [貸]{か}して."},
+            {v:"かしてあげて", why:"With あげる, it would be a favor to a third person. Just say [貸]{か}していただけますか."}
           ],
-          why:"〜ていただけますか asks a favor, and the favor is lending: [貸]{か}していただけますか.",
+          why:"〜ていただけますか asks for a favor. You want the other person to lend you a pen, so it’s [貸]{か}していただけますか.",
           book:"Write the missing word: すみません、ペンを（　）いただけますか。"
         }
       ],
@@ -2202,11 +2202,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each filler to what it usually signals.",
           pairs:[
-            ["えーと", "Thinking, searching for an answer", "えーと is the classic “let me see”."],
-            ["あのう", "Polite hesitation, often before a request", "あのう、すみません… opens a request or a question politely."],
-            ["まあ", "Softening a judgment: “well, more or less”", "まあ、悪くはない is a mild, hedged opinion."],
-            ["なんか", "Vague and casual: “kind of”", "なんか、急に… makes what follows less definite."],
-            ["ほら", "Pointing to something both people know", "ほら、駅前の新しい店 reminds the listener of a shared memory."]
+            ["えーと", "Thinking, searching for an answer", "People say えーと while they think, like “let me see” in English."],
+            ["あのう", "Polite hesitation, often before a request", "あのう、すみません… is a polite way to start a request or a question."],
+            ["まあ", "Softening a judgment: “well, more or less”", "まあ、悪くはない is a mild, careful opinion."],
+            ["なんか", "Vague and casual: “kind of”", "なんか、急に… makes the words after it sound less definite."],
+            ["ほら", "Pointing to something both people know", "With ほら、駅前の新しい店, the speaker reminds the listener of something they both know."]
           ]
         },
         {
@@ -2219,11 +2219,11 @@ ICA.addUnit({
             {
               t:"The speaker is thinking before giving directions",
               ok:true,
-              why:"えーと fills a pause while the speaker thinks. The content comes after it."
+              why:"えーと fills a pause while the speaker thinks. The directions come after it."
             },
-            {t:"The speaker doesn’t know the way", why:"The speaker goes on to give clear directions."},
-            {t:"The speaker is angry", why:"えーと is neutral thinking time."},
-            {t:"The speaker is saying “no”", why:"えーと carries no yes or no."}
+            {t:"The speaker doesn’t know the way", why:"The speaker does know the way, because clear directions follow."},
+            {t:"The speaker is angry", why:"えーと is neutral. It only shows that the speaker is thinking."},
+            {t:"The speaker is saying “no”", why:"えーと doesn’t mean yes or no."}
           ],
           why:"You heard: えーと、[駅]{えき}の[北口]{きたぐち}を[出]{で}て、まっすぐです。 (Um, go out of the north exit of the station, and go straight.)",
           book:"In the app you hear: えーと、駅の北口を出て、まっすぐです。(えーと、えきのきたぐちをでて、まっすぐです。) What does えーと tell you here?"
@@ -2234,13 +2234,13 @@ ICA.addUnit({
           type:"mcq",
           q:"You ask a colleague to help on Saturday. She says: 「土曜日ですか。うーん、それはちょっと……。」 What does she mean?",
           options:[
-            {t:"A polite no", ok:true, why:"うーん shows hesitation, and それはちょっと…… left unfinished is a common soft refusal."},
-            {t:"Yes, for a short time (ちょっと = a little)", why:"ちょっと does mean “a little”, but それはちょっと…… left unfinished is a set way of declining."},
+            {t:"A polite no", ok:true, why:"うーん shows that she’s hesitating, and an unfinished それはちょっと…… is a common soft refusal."},
+            {t:"Yes, for a short time (ちょっと = a little)", why:"ちょっと does mean “a little”, but an unfinished それはちょっと…… is a set way of saying no."},
             {
               t:"She needs a moment to check her calendar, then she will say yes",
-              why:"Nothing promises a yes. A request to check would be something like [確認]{かくにん}してみます."
+              why:"She doesn’t promise a yes. If she wanted to check first, she might say [確認]{かくにん}してみます."
             },
-            {t:"She is asking which Saturday you mean", why:"土曜日ですか repeats your words to buy time; she doesn’t ask a new question."}
+            {t:"She is asking which Saturday you mean", why:"With 土曜日ですか, she repeats your words to buy time. She isn’t asking you a new question."}
           ]
         },
         {
@@ -2250,10 +2250,10 @@ ICA.addUnit({
           say:"すみません、土曜日はちょっと用事があって……。",
           q:"Listen. You invited this person to dinner. What is the answer?",
           options:[
-            {t:"A polite no", ok:true, why:"A reason left unfinished, with ちょっと, usually means no."},
-            {t:"Yes, but a little late", why:"ちょっと here softens the refusal; it doesn’t mean “a little late”."},
-            {t:"Yes, on Saturday", why:"Saturday is exactly the day she can’t come."},
-            {t:"She will answer later", why:"She has given her answer, softly."}
+            {t:"A polite no", ok:true, why:"If someone leaves a reason unfinished and adds ちょっと, it usually means no."},
+            {t:"Yes, but a little late", why:"ちょっと makes the refusal softer here. It doesn’t mean “a little late”."},
+            {t:"Yes, on Saturday", why:"Saturday is the day when the speaker can’t come."},
+            {t:"She will answer later", why:"The speaker has already given you an answer, in a soft way."}
           ],
           why:"You heard: すみません、[土曜日]{どようび}はちょっと[用事]{ようじ}があって……。 (Sorry, on Saturday I have something to do…)",
           book:"In the app you hear: すみません、土曜日はちょっと用事があって……。(すみません、どようびはちょっとようじがあって……。) You invited this person to dinner. What is the answer?"
@@ -2268,10 +2268,10 @@ ICA.addUnit({
           hint2:"The everyday word for “a little”: four kana with a small っ, starting with ち.",
           hint:"It means “a little”.",
           wrongs:[
-            {v:"だめ", why:"それはだめ is a clear, strong no. The soft refusal is それはちょっと……."},
-            {v:"すこし", why:"すこし means “a little” in amount; in refusals people use ちょっと."}
+            {v:"だめ", why:"それはだめ is a clear, strong no. For a soft refusal, say それはちょっと……."},
+            {v:"すこし", why:"すこし means “a little” in amount. In refusals, people use ちょっと."}
           ],
-          why:"それはちょっと…… is the classic soft no: the listener completes it.",
+          why:"それはちょっと…… is a very common soft no. You leave it unfinished, and the listener understands the rest.",
           book:"Write the softening word: それは（　）……。"
         },
         {
@@ -2282,8 +2282,8 @@ ICA.addUnit({
           answer:["そうなんですね", "そうですか"],
           hint:"It is polite, so it ends in です…",
           hint2:"そう + なん + ですね: “Oh, so that’s how it is.”",
-          wrongs:[{v:"なるほど", why:"なるほど is fine with friends and colleagues, but to a teacher many people hear it as judging what they said. Use そうなんですね."}, {v:"なるほどですね", why:"なるほどですね sounds polite but is still なるほど; many people find it odd to a teacher. Use そうなんですね."}, {v:"へえ", why:"へえ shows surprise, and it is casual."}, {v:"うん", why:"うん is casual: “yeah, I’m following”. With a teacher, use そうなんですね."}],
-          why:"そうなんですね (or そうですか) shows politely that something is new and now clear to you. Keep なるほど for friends and colleagues of your own level.",
+          wrongs:[{v:"なるほど", why:"なるほど is fine with friends and colleagues. But if you say it to a teacher, many people feel that you’re judging what they said. Use そうなんですね."}, {v:"なるほどですね", why:"なるほどですね sounds polite, but it’s still なるほど, and many people find it odd with a teacher. Use そうなんですね."}, {v:"へえ", why:"へえ is casual and shows surprise, so it isn’t the safe choice with a teacher."}, {v:"うん", why:"うん is casual, like “yeah, I’m following”. With a teacher, use そうなんですね."}],
+          why:"そうなんですね (or そうですか) politely shows that you’ve learned something new and understand it. Keep なるほど for friends and colleagues of your own level.",
           book:"Write the polite aizuchi for “I see” to use with a teacher."
         }
       ],
@@ -2476,11 +2476,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each casual form to its full form.",
           pairs:[
-            ["書いてた", "書いていた", "〜てた is 〜ていた with い dropped."],
-            ["入れちゃった", "入れてしまった", "〜ちゃった is 〜てしまった."],
-            ["[調]{しら}べとく", "しらべておく", "〜とく is 〜ておく: [調]{しら}べておく, do something in advance."],
-            ["帰らなきゃ", "帰らなければ", "〜なきゃ is 〜なければ; ならない (must) is left unsaid."],
-            ["わかんない", "わからない", "ら becomes ん before な in fast casual speech."]
+            ["書いてた", "書いていた", "In 〜てた, the い of 〜ていた is dropped."],
+            ["入れちゃった", "入れてしまった", "〜ちゃった is the casual form of 〜てしまった."],
+            ["[調]{しら}べとく", "しらべておく", "〜とく is the casual form of 〜ておく. [調]{しら}べておく means to look something up in advance."],
+            ["帰らなきゃ", "帰らなければ", "〜なきゃ is the casual form of 〜なければ. People leave ならない (must) unsaid."],
+            ["わかんない", "わからない", "In fast casual speech, ら becomes ん before な."]
           ]
         },
         {
@@ -2490,7 +2490,7 @@ ICA.addUnit({
           q:"Read what Aoi says, and tap the casual contractions (the shortened forms of longer grammar forms).",
           ask:"casual contractions",
           parts:[
-            {t:"土曜は", flag:false, why:"土曜 is a normal short word for 土曜日, and は is a normal particle. Not a grammar contraction."},
+            {t:"土曜は", flag:false, why:"土曜 is a normal short word for 土曜日, and は is a normal particle. Neither is a shortened grammar form."},
             {t:"ずっと", flag:false, why:"ずっと (all the time) is an ordinary adverb."},
             "家でレポート",
             {t:"書いてた", flag:true, why:"書いてた is the contraction of 書いていた."},
@@ -2514,11 +2514,11 @@ ICA.addUnit({
             {
               t:"The week after next",
               ok:true,
-              why:"Kaito has a shift next week (バイト入れちゃった), says [再来週]{さらいしゅう}なら[大丈夫]{だいじょうぶ}かも, and Aoi confirms: じゃ、[再来週]{さらいしゅう}ね."
+              why:"Kaito has a shift next week (バイト入れちゃった), so he says [再来週]{さらいしゅう}なら[大丈夫]{だいじょうぶ}かも. Aoi confirms it: じゃ、[再来週]{さらいしゅう}ね."
             },
-            {t:"Next week", why:"来週 is ruled out by でも: Kaito already has a shift then."},
-            {t:"This Sunday", why:"Sunday is when Aoi went alone. The joint trip is planned for later."},
-            {t:"They haven’t decided", why:"じゃ、[再来週]{さらいしゅう}ね settles it, and Aoi offers to check the trains."}
+            {t:"Next week", why:"They talk about 来週, but でも rules it out. Kaito already has a shift then."},
+            {t:"This Sunday", why:"Aoi went alone on Sunday. They’re planning the trip together for later."},
+            {t:"They haven’t decided", why:"They do decide: じゃ、[再来週]{さらいしゅう}ね. Aoi even offers to check the trains."}
           ]
         },
         {
@@ -2528,8 +2528,8 @@ ICA.addUnit({
           q:"Transcript 4: 電車の時間はだれが[調]{しら}べますか。",
           options:[
             {t:"Aoi", ok:true, why:"Aoi says 電車の時間、[調]{しら}べとく: “I’ll look up the train times.” 〜とく is 〜ておく."},
-            {t:"Kaito", why:"Kaito speaks before; the last line, with [調]{しら}べとく, is Aoi’s."},
-            {t:"Both of them together", why:"Aoi offers to do it herself. Nothing says they will do it together."},
+            {t:"Kaito", why:"Kaito speaks before that. The last line, with [調]{しら}べとく, is Aoi’s."},
+            {t:"Both of them together", why:"Aoi offers to do it herself. They don’t say that they’ll do it together."},
             {t:"Nobody: they will drive", why:"They talk about the train times, so they plan to go by train."}
           ]
         },
@@ -2542,7 +2542,7 @@ ICA.addUnit({
           hint2:"〜ておく shortens to 〜とく, so 調べておく becomes 調べ + two kana.",
           hint:"〜ておく shortens to two kana.",
           wrongs:[{v:"ちゃう", why:"ちゃう is the contraction of 〜てしまう. 〜ておく becomes 〜とく."}, {v:"てる", why:"てる is the contraction of 〜ている. 〜ておく becomes 〜とく."}],
-          why:"〜ておく → 〜とく: [調]{しら}べとく, “I’ll look it up (in advance)”.",
+          why:"〜ておく becomes 〜とく in casual speech. [調]{しら}べとく means “I’ll look it up (in advance)”.",
           book:"Write the contraction: 電車の時間、調（しら）べ（　）。"
         },
         {
@@ -2552,10 +2552,10 @@ ICA.addUnit({
           say:"ごめん、宿題、家に忘れてきちゃった。",
           q:"Listen. What happened?",
           options:[
-            {t:"The speaker left the homework at home by mistake", ok:true, why:"〜ちゃった is 〜てしまった: something went wrong, with regret."},
-            {t:"The speaker finished the homework at home", why:"[忘]{わす}れて means forgot (to bring it), not finished."},
-            {t:"The speaker is going home to do the homework", why:"The line is about what already happened."},
-            {t:"There is no homework today", why:"There is homework: it is at home."}
+            {t:"The speaker left the homework at home by mistake", ok:true, why:"〜ちゃった is the casual form of 〜てしまった. It shows that something went wrong and that the speaker regrets it."},
+            {t:"The speaker finished the homework at home", why:"[忘]{わす}れて means that the speaker forgot (to bring it), not that they finished it."},
+            {t:"The speaker is going home to do the homework", why:"The speaker is talking about something that has already happened."},
+            {t:"There is no homework today", why:"The speaker does have homework, but it’s at home."}
           ],
           why:"You heard: ごめん、[宿題]{しゅくだい}、[家]{いえ}に[忘]{わす}れてきちゃった。 (Sorry, I left my homework at home.)",
           book:"In the app you hear: ごめん、宿題、家に忘れてきちゃった。(ごめん、しゅくだい、いえにわすれてきちゃった。) What happened?"
@@ -2566,14 +2566,14 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of a shadowing session in order.",
           items:[
-            {t:"Listen two or three times without the script", why:"First get the gist, so you know what you will be repeating."},
-            {t:"Read the script and check the words you missed", why:"Understand every word before you try to copy it."},
+            {t:"Listen two or three times without the script", why:"Get the gist first, so that you know what you’ll be repeating."},
+            {t:"Read the script and check the words you missed", why:"Make sure that you understand every word before you try to copy it."},
             {
               t:"Read aloud along with the recording, looking at the script",
-              why:"Reading along (overlapping) links the written words to the sounds and the speed."
+              why:"Reading along (overlapping) helps you to link the written words to the sounds and the speed."
             },
-            {t:"Shadow without the script, a little behind the voice", why:"This is shadowing itself: copying the sound as you hear it."},
-            {t:"Record yourself privately and compare with the original", why:"Comparing shows you one thing to fix next time."}
+            {t:"Shadow without the script, a little behind the voice", why:"In this step you’re really shadowing. You copy the sound as you hear it."},
+            {t:"Record yourself privately and compare with the original", why:"When you compare the two, you find one thing to fix next time."}
           ]
         },
         {
@@ -2585,16 +2585,16 @@ ICA.addUnit({
             {
               t:"It seems to help, but the evidence has limits",
               ok:true,
-              why:"That matches the evidence: it seems to help listening and the rhythm and fluency of speech, with limits. A 2024 review found the effect on individual sounds inconclusive, and the 2025 study had no control group."
+              why:"Shadowing seems to help with listening and with the rhythm and fluency of speech, but there are limits. A 2024 review found the effect on individual sounds inconclusive, and the 2025 study had no control group."
             },
             {
               t:"It has been proven to fix every part of pronunciation",
-              why:"Too strong. The 2024 review called the effect on individual sounds inconclusive."
+              why:"“Proven” and “every part” are too strong. The 2024 review called the effect on individual sounds inconclusive."
             },
-            {t:"There is no research on shadowing at all", why:"There are many studies, including a 2024 systematic review of 44 of them."},
+            {t:"There is no research on shadowing at all", why:"Researchers have done many studies, and a 2024 systematic review looked at 44 of them."},
             {
               t:"It only works for professional interpreters",
-              why:"It came into language teaching from interpreter training, and most studies are with ordinary language learners."
+              why:"Shadowing came into language teaching from interpreter training, but most studies are with ordinary language learners."
             }
           ]
         },
@@ -2605,10 +2605,10 @@ ICA.addUnit({
           say:"え、それ、まだ聞いてないんだけど。だれが決めたの？",
           q:"Listen. What does the speaker mean?",
           options:[
-            {t:"Nobody told the speaker yet", ok:true, why:"聞いてない is the casual form of 聞いていない: “I haven’t heard”."},
-            {t:"The speaker isn’t listening", why:"聞いてない here means “haven’t been told”, not “not listening now”."},
-            {t:"The speaker decided it", why:"The speaker asks who decided it."},
-            {t:"The speaker already knew", why:"まだ…ない means “not yet”."}
+            {t:"Nobody told the speaker yet", ok:true, why:"聞いてない is the casual form of 聞いていない, “I haven’t heard”."},
+            {t:"The speaker isn’t listening", why:"聞いてない means “I haven’t been told” here. It doesn’t mean “I’m not listening”."},
+            {t:"The speaker decided it", why:"The speaker asks who decided it, so it must have been someone else."},
+            {t:"The speaker already knew", why:"まだ…ない means “not yet”, so this is news to the speaker."}
           ],
           why:"You heard: え、それ、まだ[聞]{き}いてないんだけど。だれが[決]{き}めたの？ (What? I haven’t heard about that yet. Who decided it?)",
           book:"In the app you hear: え、それ、まだ聞いてないんだけど。だれが決めたの？(え、それ、まだきいてないんだけど。だれがきめたの？) What does the speaker mean?"
@@ -2623,10 +2623,10 @@ ICA.addUnit({
           hint2:"In casual speech ん replaces ら: わか(ら)ない.",
           hint:"ん replaces one kana before な.",
           wrongs:[
-            {v:"わかない", why:"The negative of わかる is わからない; ん stands for the ら."},
-            {v:"わかった", why:"わかった is the past, “I understood”. わかんない is negative."}
+            {v:"わかない", why:"わかる becomes わからない in the negative, and ん stands for the ら."},
+            {v:"わかった", why:"わかった is the past, “I understood”. But わかんない is negative."}
           ],
-          why:"In fast casual speech ら before な often becomes ん: わからない → わかんない.",
+          why:"In fast casual speech, ら often becomes ん before な: わからない → わかんない.",
           book:"Write the full form of わかんない."
         }
       ],
@@ -2816,23 +2816,23 @@ ICA.addUnit({
             [
               "夕ごはん、いらないって。",
               "A missing subject",
-              "There is no subject: the person comes from the context, so the tool has to guess “I”, “she” or “they”."
+              "The sentence has no subject. You only know the person from the context, so the tool has to guess “I”, “she” or “they”."
             ],
-            ["[平川]{ひらかわ}さんから電話がありました。", "A name", "[平川]{ひらかわ} is Aoi’s family name. さん shows no gender, so a tool may guess “Mr. Hirakawa” for her."],
+            ["[平川]{ひらかわ}さんから電話がありました。", "A name", "[平川]{ひらかわ} is Aoi’s family name. さん doesn’t show gender, so a tool may guess “Mr. Hirakawa” for her."],
             [
               "[袋]{ふくろ}は[結構]{けっこう}です。",
               "A set phrase with two meanings",
-              "[結構]{けっこう}です can mean “that’s fine” or “no, thank you”. At a store counter it is a polite no."
+              "[結構]{けっこう}です can mean “that’s fine” or “no, thank you”. At a store counter, it’s a polite no."
             ],
             [
               "ぜひご[覧]{らん}ください。",
               "Keigo direction",
-              "ご[覧]{らん}ください is respectful: the other person does the looking. In English it is just “please look”, so the respect disappears."
+              "ご[覧]{らん}ください is respectful, because the other person does the looking. In English it’s just “please look”, so the respect disappears."
             ],
             [
               "金曜日までに送るね。",
               "Politeness level",
-              "送るね is casual, for a friend. In English it is just “I’ll send it by Friday”, the same as お送りします, so the level is lost."
+              "送るね is casual, so you’d say it to a friend. In English it’s just “I’ll send it by Friday”, the same as お送りします, so the politeness level is lost."
             ]
           ]
         },
@@ -2846,11 +2846,11 @@ ICA.addUnit({
             {
               t:"Someone the speaker is quoting",
               ok:true,
-              why:"〜って at the end reports what someone else said. The person is clear from the context, not from the sentence."
+              why:"〜って at the end reports what someone else said. You know who it is from the context, not from the sentence."
             },
-            {t:"The speaker", why:"The speaker is passing on someone else’s words: って reports them."},
-            {t:"The listener", why:"The listener is being told the news, not refusing dinner."},
-            {t:"Nobody: dinner is canceled", why:"いらない is about one person not needing it."}
+            {t:"The speaker", why:"The speaker is passing on someone else’s words, and って shows it."},
+            {t:"The listener", why:"The listener is only hearing the news. They aren’t refusing dinner themselves."},
+            {t:"Nobody: dinner is canceled", why:"いらない only means that one person doesn’t need dinner."}
           ],
           why:"You heard: [夕]{ゆう}ごはん、いらないって。 (They say they don’t need dinner.)",
           book:"In the app you hear: 夕ごはん、いらないって。(ゆうごはん、いらないって。) Who doesn’t need dinner?"
@@ -2864,17 +2864,17 @@ ICA.addUnit({
             {
               t:"Looking up [拝見]{はいけん} and reading its tags",
               ok:true,
-              why:"Jisho marks [拝見]{はいけん} as humble (kenjougo): it is for your own looking, so it can’t describe Ms. Fujiwara’s. The respectful request is ご[覧]{らん}ください."
+              why:"Jisho marks [拝見]{はいけん} as humble (kenjougo). You use it for your own looking, so it can’t describe Ms. Fujiwara’s. The respectful request is ご[覧]{らん}ください."
             },
             {
               t:"Back-translating it again with a second translation tool",
-              why:"Any tool brings [拝見]{はいけん} back as “see” or “look”. Back-translation checks the meaning, and the meaning is fine; the keigo isn’t."
+              why:"Any tool will turn [拝見]{はいけん} back into “see” or “look”. Back-translation only checks the meaning, and the meaning is fine. The keigo is wrong."
             },
             {
               t:"Asking the same app to translate his English again",
-              why:"The app will make the same kind of choice. It doesn’t know who Ms. Fujiwara is, and it doesn’t explain keigo."
+              why:"The app will make the same kind of choice again. It doesn’t know who Ms. Fujiwara is, and it doesn’t explain keigo."
             },
-            {t:"Counting the characters in the email", why:"Length has nothing to do with it. The problem is the direction of the keigo verb."}
+            {t:"Counting the characters in the email", why:"The length doesn’t matter. The problem is who the keigo verb is for."}
           ]
         },
         {
@@ -2885,9 +2885,9 @@ ICA.addUnit({
           hint2:"The ご is already printed before the gap. Type only the second half of ご覧ください, in hiragana.",
           answer:"らん",
           wrongs:[
-            {v:"ごらん", why:"Right word, but the ご is already printed before the gap. Type only らん."},
-            {v:"はいけん", why:"[拝見]{はいけん} is humble, for your own looking, and it doesn’t take ご in front. Asking her to [拝見]{はいけん}する would lower her."},
-            {v:"みて", why:"見てください is grammatical, but ご is not used with 見て, and in a first business email the respectful ご[覧]{らん}ください fits better."}
+            {v:"ごらん", why:"You have the right word, but the ご is already printed before the gap. Type only らん."},
+            {v:"はいけん", why:"[拝見]{はいけん} is humble, so it’s for your own looking, and it doesn’t take ご in front. Asking her to [拝見]{はいけん}する would lower her."},
+            {v:"みて", why:"見てください is grammatical, but you can’t put ご in front of 見て. In a first business email, the respectful ご[覧]{らん}ください also fits better."}
           ],
           why:"ご[覧]{らん}になる is the respectful verb for “see”. As a request it becomes ご[覧]{らん}ください (Unit 10, Lesson 10).",
           book:"Write the respectful word in hiragana: ぜひ私の絵（え）をご（　）ください。"
@@ -2902,10 +2902,10 @@ ICA.addUnit({
           hint2:"Humble “look” or “read”: four kana, starting with はい.",
           hint:"It is the verb that must never go on the other person.",
           wrongs:[
-            {v:"ごらん", why:"ご[覧]{らん} is respectful: it is for the other person’s looking. For your own, use [拝見]{はいけん}."},
-            {v:"み", why:"見ました is correct but plain polite. The humble verb is [拝見]{はいけん}しました."}
+            {v:"ごらん", why:"ご[覧]{らん} is respectful, so you use it when the other person looks. For your own looking, use [拝見]{はいけん}."},
+            {v:"み", why:"見ました is correct, but it’s only ordinary polite speech. The humble verb is [拝見]{はいけん}しました."}
           ],
-          why:"[拝見]{はいけん}する is humble ([[kenjougo]]): メールを[拝見]{はいけん}しました lowers your own action politely.",
+          why:"[拝見]{はいけん}する is humble ([[kenjougo]]). With メールを[拝見]{はいけん}しました, you politely lower your own action.",
           book:"Write the humble verb: メールを（　）しました。"
         },
         {
@@ -2916,9 +2916,9 @@ ICA.addUnit({
           q:"Listen. What does the student ask?",
           options:[
             {t:"That the teacher look at the report", ok:true, why:"ご[覧]{らん}いただけますか is a respectful request for the other person to look."},
-            {t:"Whether the student may look at the teacher’s report", why:"That would use the humble [拝見]{はいけん}してもいいですか."},
+            {t:"Whether the student may look at the teacher’s report", why:"To ask this, the student would use the humble verb: [拝見]{はいけん}してもいいですか."},
             {t:"That the teacher write a report", why:"ご[覧]{らん} is about looking, not writing."},
-            {t:"Whether the teacher has finished reading it", why:"It is a request, not a question about the past."}
+            {t:"Whether the teacher has finished reading it", why:"The student is making a request. They aren’t asking about the past."}
           ],
           why:"You heard: [先生]{せんせい}、このレポート、ご[覧]{らん}いただけますか。 (Professor, could you please look at this report?)",
           book:"In the app you hear: 先生、このレポート、ご覧いただけますか。(せんせい、このレポート、ごらんいただけますか。) What does the student ask?"
@@ -3122,33 +3122,33 @@ ICA.addUnit({
             {
               t:"「一日」 is always read いちにち.",
               flag:true,
-              why:"The first day of the month is ついたち (Unit 3, Lesson 10); いちにち means “one day”. A confident “always” is a warning sign."
+              why:"The first day of the month is ついたち (Unit 3, Lesson 10), while いちにち means “one day”. Be careful when a chatbot says “always” so confidently."
             },
             " ",
             {
               t:"〜てしまう can show that an action is finished, or that the speaker regrets it.",
               flag:false,
-              why:"No mistake: both uses are standard (Unit 6, Lesson 11)."
+              why:"The chatbot is right. Both uses are standard (Unit 6, Lesson 11)."
             },
             " ",
             {
               t:"あなた is the polite way to say “you” to a teacher.",
               flag:true,
-              why:"To a teacher, use their name and title (〜先生) or no word at all. あなた can sound distant or rude."
+              why:"With a teacher, use their name and title (〜先生) or no word at all. あなた can sound distant or rude."
             },
             " ",
-            {t:"In 「[熱]{ねつ}があるんだって」, って reports what someone said.", flag:false, why:"No mistake: って is a casual way of quoting (Lesson 8)."},
+            {t:"In 「[熱]{ねつ}があるんだって」, って reports what someone said.", flag:false, why:"The chatbot is right. って is a casual way of quoting (Lesson 8)."},
             " ",
             {
               t:"です・ます is a safe choice with someone you have just met.",
               flag:false,
-              why:"No mistake: polite speech is the safe default with people you don’t know well (Unit 5, Lesson 3)."
+              why:"The chatbot is right. Polite speech is the safe choice with people you don’t know well (Unit 5, Lesson 3)."
             },
             " ",
             {
               t:"ご[覧]{らん}になる is the humble verb for “see”.",
               flag:true,
-              why:"ご[覧]{らん}になる is respectful, for the other person’s looking. The humble verb is [拝見]{はいけん}する."
+              why:"ご[覧]{らん}になる is respectful, so it’s for the other person’s looking. The humble verb is [拝見]{はいけん}する."
             }
           ]
         },
@@ -3162,25 +3162,25 @@ ICA.addUnit({
             {
               t:"Write your diary first, then ask which sentences have mistakes",
               b:0,
-              why:"You produce the Japanese, and the tool only points to where to look."
+              why:"You write the Japanese yourself, and the tool only shows you where to look."
             },
-            {t:"Ask what kind of mistake it is, then fix it yourself", b:0, why:"A hint leaves the fixing to you, which is the part you learn from."},
+            {t:"Ask what kind of mistake it is, then fix it yourself", b:0, why:"With a hint, you still fix the mistake yourself, and you learn from doing that."},
             {
               t:"Ask for an explanation of ために and ように, then check it in Unit 9, Lesson 1",
               b:0,
-              why:"You use the explanation, and you check it against a reliable source."
+              why:"You use the explanation, but you also check it against a reliable source."
             },
             {
               t:"Paste an English diary and hand in the Japanese version",
               b:1,
-              why:"The tool writes the Japanese, so you practice nothing, and many courses forbid it."
+              why:"The tool writes the Japanese, so you don’t practice anything. Many courses also forbid it."
             },
             {
               t:"Copy every correction without reading the explanations",
               b:1,
-              why:"You see the right answer once and never work it out, like the students who used the plain chatbot in the 2025 study."
+              why:"You see the right answer once but never work it out yourself, like the students who used the plain chatbot in the 2025 study."
             },
-            {t:"Let it write your lines in a role-play to save time", b:1, why:"In conversation practice, your lines are the practice."}
+            {t:"Let it write your lines in a role-play to save time", b:1, why:"Saying your own lines is how you practice conversation, so you’d lose the practice."}
           ]
         },
         {
@@ -3193,11 +3193,11 @@ ICA.addUnit({
           hint:"Use the person’s title.",
           hint2:"Japanese uses a name or a title instead of “you”. For your professor, that title is 先生.",
           wrongs:[
-            {v:"おおにしさん", why:"Name + さん is polite for most people, but your own professor gets 先生: [大西]{おおにし}先生, or just 先生."},
-            {v:"きみ", why:"きみ is casual, for close friends or juniors. To a teacher, use 先生."},
-            {v:"あなたさま", why:"あなた[様]{さま} sounds stiff and odd in speech. Japanese uses the title: 先生."}
+            {v:"おおにしさん", why:"Name + さん is polite for most people, but call your own professor 先生: [大西]{おおにし}先生, or just 先生."},
+            {v:"きみ", why:"きみ is casual, and you’d say it to close friends or juniors. To a teacher, use 先生."},
+            {v:"あなたさま", why:"あなた[様]{さま} sounds stiff and odd in speech. In Japanese, you’d use the title: 先生."}
           ],
-          why:"Japanese uses a name or a title instead of “you”: 先生は[週末]{しゅうまつ}、何をなさいましたか。 [大西]{おおにし}先生は… works too.",
+          why:"In Japanese, you use a name or a title instead of “you”: 先生は[週末]{しゅうまつ}、何をなさいましたか。 [大西]{おおにし}先生は… works too.",
           book:"Write the word to use instead of あなた when speaking to a teacher."
         },
         {
@@ -3208,12 +3208,12 @@ ICA.addUnit({
           answer:["なさいました", "されました"],
           hint:"The respectful verb for する is なさる.",
           wrongs:[
-            {v:"いたしました", why:"いたす is humble, for your own actions. For the teacher’s action, use なさいました."},
-            {v:"しました", why:"しました is polite but not respectful. With a teacher’s action, なさいました is better."},
-            {v:"なさりました", why:"Close! なさる is irregular: its ます-form is なさいます (not なさります), so the past is なさいました."}
+            {v:"いたしました", why:"いたす is humble, so you use it for your own actions. For the teacher’s action, use なさいました."},
+            {v:"しました", why:"しました is polite, but it isn’t respectful. When you talk about a teacher’s action, なさいました is better."},
+            {v:"なさりました", why:"You’re close! なさる is irregular. Its ます-form is なさいます (not なさります), so the past is なさいました."}
           ],
           hint2:"なさる → なさいます (irregular: い, not り) → past.",
-          why:"なさる is the respectful verb for する: 何をなさいましたか. (されましたか is also respectful.)",
+          why:"なさる is the respectful verb for する, so you ask 何をなさいましたか. (されましたか is also respectful.)",
           book:"Write the respectful past of する: 先生は週末（しゅうまつ）、何を（　）か。"
         },
         {
@@ -3226,24 +3226,24 @@ ICA.addUnit({
             {
               t:"A sentence from an easy news article you are reading",
               b:0,
-              why:"A public sentence with no one’s personal details is fine to ask about."
+              why:"The sentence is public and has nobody’s personal details in it, so you can ask about it."
             },
-            {t:"Your own diary sentences about a walk on the beach", b:0, why:"Your own words, with nothing private in them."},
-            {t:"A grammar question about 〜ように", b:0, why:"A question about the language shares nothing personal."},
+            {t:"Your own diary sentences about a walk on the beach", b:0, why:"You wrote these sentences yourself, and there’s nothing private in them."},
+            {t:"A grammar question about 〜ように", b:0, why:"You’re only asking about the language, so you don’t share anything personal."},
             {
               t:"A photo of a letter from the city office showing your address and residence card number",
               b:1,
-              why:"Cover or crop your ID details, or type only the sentence you need."
+              why:"Cover or crop your ID details, or only type the sentence that you need."
             },
             {
               t:"A message from Mariya that includes her phone number",
               b:1,
-              why:"It was written for you. Ask her, or remove her details and paste only the sentence you need."
+              why:"Mariya wrote the message for you. Ask her first, or remove her details and paste only the sentence you need."
             },
             {
               t:"Another student’s essay that you are helping to check",
               b:1,
-              why:"It isn’t yours to share. Ask the writer, and follow the course’s rules."
+              why:"The essay belongs to the other student. Ask them first, and follow the rules of the course."
             }
           ]
         },
@@ -3254,10 +3254,10 @@ ICA.addUnit({
           say:"スマホの写真に、住所が写っていますよ。",
           q:"Listen. What is the speaker warning you about?",
           options:[
-            {t:"Your address can be seen in the photo", ok:true, why:"[住所]{じゅうしょ}が[写]{うつ}っています: the address appears in the picture."},
-            {t:"Your phone’s camera is broken", why:"Nothing is said about the camera working."},
-            {t:"You took a photo of the wrong house", why:"The warning is about the address showing, not the house."},
-            {t:"The photo is too dark", why:"Light isn’t mentioned."}
+            {t:"Your address can be seen in the photo", ok:true, why:"[住所]{じゅうしょ}が[写]{うつ}っています means that the address appears in the picture."},
+            {t:"Your phone’s camera is broken", why:"The speaker doesn’t say anything about whether the camera works."},
+            {t:"You took a photo of the wrong house", why:"The speaker is worried because the address is showing. They don’t say that it’s the wrong house."},
+            {t:"The photo is too dark", why:"The speaker doesn’t mention the light."}
           ],
           why:"You heard: スマホの[写真]{しゃしん}に、[住所]{じゅうしょ}が[写]{うつ}っていますよ。 (Your address is showing in the photo on your phone.)",
           book:"In the app you hear: スマホの写真に、住所が写っていますよ。(スマホのしゃしんに、じゅうしょがうつっていますよ。) What is the speaker warning you about?"
@@ -3268,14 +3268,14 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of the routine in order.",
           items:[
-            {t:"Try it yourself first", why:"Your own attempt is what you learn from, so it comes before any tool."},
-            {t:"Ask the tool for a hint, not the answer", why:"The tool points to the problem but leaves the fixing to you."},
-            {t:"Fix it yourself, then compare with the tool’s version", why:"Comparing shows the differences you need to understand."},
+            {t:"Try it yourself first", why:"You learn from your own attempt, so try it before you use any tool."},
+            {t:"Ask the tool for a hint, not the answer", why:"The tool shows you where the problem is, and you still fix it yourself."},
+            {t:"Fix it yourself, then compare with the tool’s version", why:"When you compare the two versions, you see the differences that you need to understand."},
             {
               t:"Check what you are still unsure of in a dictionary or textbook",
-              why:"Tools can be confidently wrong, so check the differences in a reliable source."
+              why:"Tools can sound confident and still be wrong, so check the differences in a reliable source."
             },
-            {t:"Add it to your error list and use it again the next day", why:"Writing it again from memory, and using it, is what makes it stick."}
+            {t:"Add it to your error list and use it again the next day", why:"You’ll remember it better if you write it again from memory and use it."}
           ]
         },
         {
@@ -3285,10 +3285,10 @@ ICA.addUnit({
           say:"まず自分で書いてから、AIに聞いてみます。",
           q:"Listen. What does the speaker do first?",
           options:[
-            {t:"Writes it themselves", ok:true, why:"まず…てから: first they write, then they ask."},
-            {t:"Asks the AI", why:"The AI comes second: 〜てから means “after”."},
-            {t:"Asks a teacher", why:"No teacher is mentioned."},
-            {t:"Nothing: they only read", why:"まず[自分]{じぶん}で[書]{か}いて is the first step."}
+            {t:"Writes it themselves", ok:true, why:"まず…てから tells you the order. They write first, and then they ask."},
+            {t:"Asks the AI", why:"The speaker asks the AI second, because 〜てから means “after”."},
+            {t:"Asks a teacher", why:"The speaker doesn’t mention a teacher."},
+            {t:"Nothing: they only read", why:"The speaker does write something. まず[自分]{じぶん}で[書]{か}いて is their first step."}
           ],
           why:"You heard: まず[自分]{じぶん}で[書]{か}いてから、AIに[聞]{き}いてみます。 (First I write it myself, then I try asking the AI.)",
           book:"In the app you hear: まず自分で書いてから、AIに聞いてみます。(まずじぶんでかいてから、AIにきいてみます。) What does the speaker do first?"
@@ -3454,15 +3454,15 @@ ICA.addUnit({
           type:"mcq",
           q:"In the practice article, why did the city make the old train into a library?",
           options:[
-            {t:"Many people asked for the train to be kept", ok:true, why:"「電車を[残]{のこ}してほしい」という[声]{こえ}がたくさんあったため: 〜ため gives the reason."},
+            {t:"Many people asked for the train to be kept", ok:true, why:"The reason comes with 〜ため: 「電車を[残]{のこ}してほしい」という[声]{こえ}がたくさんあったため."},
             {
               t:"The city needed a new library",
-              why:"The article doesn’t say the city needed one. The reason given is people’s wish to keep the train."
+              why:"The article doesn’t say that the city needed a library. It says that people wanted to keep the train."
             },
-            {t:"Children asked for more books", why:"The children’s comment comes after the library opened: 楽しいです."},
+            {t:"Children asked for more books", why:"The children only comment after the library has opened: 楽しいです."},
             {
               t:"The train was too old to run",
-              why:"It was replaced by a new train, but the article gives people’s wish as the reason for the library."
+              why:"A new train did replace it, but the article gives a different reason for the library: people’s wish."
             }
           ]
         },
@@ -3472,10 +3472,10 @@ ICA.addUnit({
           type:"mcq",
           q:"「[市]{し}によると、この電車は40年ぐらい町の中を走っていました。」 What does 〜によると show?",
           options:[
-            {t:"The source of the information", ok:true, why:"〜によると means “according to”. News uses it to name the source: here, the city."},
-            {t:"That the city drove the train", why:"によると is about information, not who did something."},
-            {t:"That the writer doubts the city", why:"It names a source neutrally. It doesn’t show doubt."},
-            {t:"A reason, like 〜ため", why:"A reason would be 〜ため or 〜ので. 〜によると introduces a source."}
+            {t:"The source of the information", ok:true, why:"〜によると means “according to”. In the news, it names the source, and here that’s the city."},
+            {t:"That the city drove the train", why:"によると tells you where information comes from. It doesn’t tell you who did something."},
+            {t:"That the writer doubts the city", why:"によると just names the source. It doesn’t show any doubt."},
+            {t:"A reason, like 〜ため", why:"For a reason, the writer would use 〜ため or 〜ので. 〜によると introduces a source."}
           ]
         },
         {
@@ -3488,11 +3488,11 @@ ICA.addUnit({
           hint2:"に + よる + と: “according to”.",
           hint:"に + よる + と.",
           wrongs:[
-            {v:"によれば", why:"によれば also means “according to”, but the news phrase this lesson teaches is によると."},
-            {v:"について", why:"について means “about”. The source is named with によると."},
-            {v:"によって", why:"によって means “by” or “depending on”. “According to” is によると."}
+            {v:"によれば", why:"によれば also means “according to”, but this lesson teaches the news phrase によると."},
+            {v:"について", why:"について means “about”. To name the source, use によると."},
+            {v:"によって", why:"によって means “by” or “depending on”. For “according to”, use によると."}
           ],
-          why:"〜によると names where the information comes from: the police.",
+          why:"〜によると tells you where the information comes from, and here it’s the police.",
           book:"Write the words that name the source: 警察（けいさつ）（　）、けがをした人はいないということです。"
         },
         {
@@ -3504,10 +3504,10 @@ ICA.addUnit({
           hint2:"と + いう + ことです: “it is said that”.",
           hint:"とい… (the form NHK news uses most).",
           wrongs:[
-            {v:"とはなしていました", why:"と話していました reports one person’s comment. A reported fact ends in ということです."},
-            {v:"でしょう", why:"でしょう is a guess. News reports a fact with ということです or そうです."}
+            {v:"とはなしていました", why:"と話していました reports what one person said. For a reported fact, use ということです."},
+            {v:"でしょう", why:"でしょう shows a guess. When the news reports a fact, it uses ということです or そうです."}
           ],
-          why:"〜ということです marks information as reported, not seen by the writer.",
+          why:"〜ということです shows that the writer is reporting information and didn’t see it themselves.",
           book:"Write the reporting ending: けがをした人はいない（　）。"
         },
         {
@@ -3517,10 +3517,10 @@ ICA.addUnit({
           say:"市によると、図書館は土曜日と日曜日に開いているということです。",
           q:"Listen. Where does this information come from?",
           options:[
-            {t:"The city", ok:true, why:"[市]{し}によると: according to the city."},
-            {t:"A student", why:"No student speaks here."},
-            {t:"The library staff", why:"The source named is the city."},
-            {t:"The reporter saw it", why:"ということです marks it as reported, not seen."}
+            {t:"The city", ok:true, why:"[市]{し}によると means “according to the city”."},
+            {t:"A student", why:"You don’t hear anything from a student here."},
+            {t:"The library staff", why:"The speaker names the city as the source, not the library staff."},
+            {t:"The reporter saw it", why:"ということです shows that the information is reported. The reporter didn’t see it."}
           ],
           why:"You heard: [市]{し}によると、[図書館]{としょかん}は[土曜日]{どようび}と[日曜日]{にちようび}に[開]{あ}いているということです。 (According to the city, the library is open on Saturdays and Sundays.)",
           book:"In the app you hear: 市によると、図書館は土曜日と日曜日に開いているということです。(しによると、としょかんはどようびとにちようびにあいているということです。) Where does this information come from?"
@@ -3534,19 +3534,19 @@ ICA.addUnit({
             {
               t:"Choose an easier book and read on",
               ok:true,
-              why:"Extensive reading means easy books, read quickly for meaning, guessing or skipping unknown words."
+              why:"In extensive reading, you choose easy books and read quickly for the meaning. You guess or skip the words you don’t know."
             },
             {
               t:"Keep going with the dictionary: slow reading is how you learn",
-              why:"That is intensive reading, useful sometimes, but not the extensive-reading approach."
+              why:"Looking up every word is intensive reading. It’s useful sometimes, but extensive reading works differently."
             },
             {
               t:"Move up to a harder book to learn more words",
-              why:"Harder books would slow him down more. Extensive reading needs books where you know almost every word."
+              why:"A harder book would slow him down even more. For extensive reading, he needs books where he knows almost every word."
             },
             {
               t:"Stop reading and study word lists until books are easy",
-              why:"Reading itself builds vocabulary and speed. The fix is an easier book, not stopping."
+              why:"Reading itself builds vocabulary and speed, so he shouldn’t stop. He just needs an easier book."
             }
           ]
         },
@@ -3557,10 +3557,10 @@ ICA.addUnit({
           say:"辞書を使わないで、楽しく読める本を選びましょう。",
           q:"Listen. Which books does the speaker recommend?",
           options:[
-            {t:"Books you can enjoy without a dictionary", ok:true, why:"That is the extensive-reading advice: easy, enjoyable, no dictionary."},
+            {t:"Books you can enjoy without a dictionary", ok:true, why:"The speaker gives the usual advice for extensive reading: choose easy books that you enjoy, and don’t use a dictionary."},
             {t:"Hard books, with a dictionary", why:"[辞書]{じしょ}を[使]{つか}わないで means without a dictionary."},
-            {t:"Only textbooks", why:"Nothing limits it to textbooks."},
-            {t:"Books for the JLPT", why:"The test isn’t mentioned."}
+            {t:"Only textbooks", why:"The speaker doesn’t say that they have to be textbooks."},
+            {t:"Books for the JLPT", why:"The speaker doesn’t mention the test."}
           ],
           why:"You heard: [辞書]{じしょ}を[使]{つか}わないで、[楽]{たの}しく[読]{よ}める[本]{ほん}を[選]{えら}びましょう。 (Choose books you can enjoy reading without a dictionary.)",
           book:"In the app you hear: 辞書を使わないで、楽しく読める本を選びましょう。(じしょをつかわないで、たのしくよめるほんをえらびましょう。) Which books does the speaker recommend?"
@@ -3571,11 +3571,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each free resource to what it is best for.",
           pairs:[
-            ["Tadoku free graded readers", "Extensive reading at a controlled level", "Short books for learners, as PDFs, some with audio."],
-            ["NHKやさしいことばニュース", "Current news in easy Japanese", "Real news, rewritten in easy Japanese."],
-            ["JLPT sample questions on jlpt.jp", "Seeing each test item type once", "One free sample question for each item type at every level."],
-            ["IRODORI Pre-Intermediate", "A free A2/B1 course with audio", "The Japan Foundation’s new level, with 18 lessons and audio."],
-            ["The Kanji Lab", "Daily review of kanji and words", "Spaced review of the N5–N3 kanji and words decks."]
+            ["Tadoku free graded readers", "Extensive reading at a controlled level", "Tadoku offers short books for learners as PDFs, and some have audio."],
+            ["NHKやさしいことばニュース", "Current news in easy Japanese", "This site rewrites real news in easy Japanese."],
+            ["JLPT sample questions on jlpt.jp", "Seeing each test item type once", "You get one free sample question for each item type at every level."],
+            ["IRODORI Pre-Intermediate", "A free A2/B1 course with audio", "This is the Japan Foundation’s new level of IRODORI, with 18 lessons and audio."],
+            ["The Kanji Lab", "Daily review of kanji and words", "The Kanji Lab gives you spaced review of the N5–N3 kanji and words decks."]
           ]
         }
       ],
@@ -3794,14 +3794,14 @@ ICA.addUnit({
           q:"In which section of the JLPT N3 is each item type?",
           buckets:["Vocabulary (30 min)", "Grammar・Reading (70 min)", "Listening (40 min)"],
           items:[
-            {t:"Kanji reading", b:0, why:"Kanji reading is the first item in Language Knowledge (Vocabulary)."},
-            {t:"Paraphrases", b:0, why:"Choosing a word with a similar meaning is in Vocabulary."},
-            {t:"Usage", b:0, why:"Usage (how a word is used in sentences) is the last Vocabulary item."},
+            {t:"Kanji reading", b:0, why:"Kanji reading is the first item type in Language Knowledge (Vocabulary)."},
+            {t:"Paraphrases", b:0, why:"In a paraphrase item, you choose a word with a similar meaning, so it’s in Vocabulary."},
+            {t:"Usage", b:0, why:"Usage items ask how a word is used in sentences. They come last in Vocabulary."},
             {t:"Sentential grammar", b:1, why:"At N3, the grammar items are in the 70-minute Grammar・Reading section."},
-            {t:"Information retrieval", b:1, why:"Finding information in a brochure or an advertisement is part of Reading."},
-            {t:"Comprehension (long passages)", b:1, why:"The 550-character passage is in Reading."},
-            {t:"Comprehension of general outline", b:2, why:"Understanding a speaker’s idea from the whole talk is in Listening."},
-            {t:"Quick response", b:2, why:"Choosing a reply to a short remark is in Listening."}
+            {t:"Information retrieval", b:1, why:"You look for information in a brochure or an advertisement, so it’s part of Reading."},
+            {t:"Comprehension (long passages)", b:1, why:"You read a passage of about 550 characters, so it’s in Reading."},
+            {t:"Comprehension of general outline", b:2, why:"You listen to a whole talk and understand the speaker’s idea, so it’s in Listening."},
+            {t:"Quick response", b:2, why:"You hear a short remark and choose a reply, so it’s in Listening."}
           ]
         },
         {
@@ -3813,13 +3813,13 @@ ICA.addUnit({
             {
               t:"Yes: he reaches every passing score",
               ok:true,
-              why:"30 + 33 + 32 = 95, which reaches the passing score, and all three sections are 19 or more."
+              why:"30 + 33 + 32 = 95, so he reaches the passing score, and he has 19 or more in all three sections."
             },
-            {t:"No: the total must be more than 95", why:"The passing score is 95: a total of 95 or more passes, if every section reaches 19."},
-            {t:"No: each section needs at least 32", why:"The minimum for each section is 19, not 32."},
+            {t:"No: the total must be more than 95", why:"He doesn’t need more than 95. A total of 95 is enough to pass, as long as every section reaches 19."},
+            {t:"No: each section needs at least 32", why:"Each section needs at least 19, not 32."},
             {
               t:"It depends on the CEFR level",
-              why:"The CEFR level is reference information on the report. Passing depends only on the total and the section minimums."
+              why:"The report only gives the CEFR level as extra information. To pass, you need the total and the section minimums."
             }
           ]
         },
@@ -3830,10 +3830,10 @@ ICA.addUnit({
           say:"合格するには、全部で九十五点と、それぞれ十九点以上が必要です。",
           q:"Listen. What do you need to pass?",
           options:[
-            {t:"95 in total and at least 19 in each section", ok:true, why:"Both conditions: [全部]{ぜんぶ}で95[点]{てん} and それぞれ19[点]{てん}以上."},
-            {t:"95 in total, whatever the sections", why:"それぞれ19[点]{てん}以上 adds a minimum for each section."},
-            {t:"19 in total", why:"19 is the minimum for each section, not the total."},
-            {t:"At least 95 in each section", why:"Each section is out of 60. 95 is the total."}
+            {t:"95 in total and at least 19 in each section", ok:true, why:"You need both: [全部]{ぜんぶ}で95[点]{てん} and それぞれ19[点]{てん}以上."},
+            {t:"95 in total, whatever the sections", why:"The sections matter too. それぞれ19[点]{てん}以上 gives a minimum for each one."},
+            {t:"19 in total", why:"19 is the minimum for each section, and the total has to be higher."},
+            {t:"At least 95 in each section", why:"Each section only has 60 points. 95 is the total that you need."}
           ],
           why:"You heard: [合格]{ごうかく}するには、[全部]{ぜんぶ}で[九十五点]{きゅうじゅうごてん}と、それぞれ[十九点]{じゅうきゅうてん}[以上]{いじょう}が[必要]{ひつよう}です。 (To pass, you need 95 points in total and at least 19 in each.)",
           book:"In the app you hear: 合格するには、全部で九十五点と、それぞれ十九点以上が必要です。(ごうかくするには、ぜんぶできゅうじゅうごてんと、それぞれじゅうきゅうてんいじょうがひつようです。) What do you need to pass?"
@@ -3846,11 +3846,11 @@ ICA.addUnit({
           answer:35,
           tol:0,
           unit:"points",
-          why:"She needs 95 in total: 95 − 40 − 20 = 35. 35 is also above the section minimum of 19, so 35 is the answer.",
+          why:"She needs 95 in total: 95 − 40 − 20 = 35. She also needs at least 19 in Reading, and 35 is above that.",
           wrongs:[
-            {v:19, tol:0, why:"19 is the section minimum, but with 19 her total would be 79, below 95. She needs 35."},
-            {v:55, tol:0, why:"95 − 40 = 55 forgets her 20 points in Listening. Subtract both: 95 − 40 − 20 = 35."},
-            {v:75, tol:0, why:"95 − 20 = 75 forgets her 40 in Language Knowledge. Subtract both scores."}
+            {v:19, tol:0, why:"19 is the minimum for a section, but with 19 her total would only be 79, and she needs 95. The lowest score that works is 35."},
+            {v:55, tol:0, why:"95 − 40 = 55 leaves out her 20 points in Listening. Subtract both: 95 − 40 − 20 = 35."},
+            {v:75, tol:0, why:"95 − 20 = 75 leaves out her 40 points in Language Knowledge. Subtract both scores."}
           ],
           hint2:"Subtract her two scores from 95, then check the section minimum."
         },
@@ -3862,8 +3862,8 @@ ICA.addUnit({
           answer:"ちょうかい",
           hint2:"The first part is ちょう, with a long vowel; the second is the かい of [理解]{りかい}.",
           hint:"Two on-readings: listen + understand.",
-          wrongs:[{v:"ちょかい", why:"The first part has a long vowel: ちょう."}, {v:"ちょうげ", why:"The second kanji is read かい here, as in [理解]{りかい}."}],
-          why:"[聴解]{ちょうかい}: listening comprehension. Reading is [読解]{どっかい}.",
+          wrongs:[{v:"ちょかい", why:"The first part has a long vowel: ちょう."}, {v:"ちょうげ", why:"You read the second kanji as かい here, as in [理解]{りかい}."}],
+          why:"[聴解]{ちょうかい} means listening comprehension. The word for reading comprehension is [読解]{どっかい}.",
           book:"Write the reading of 聴解 (listening) in hiragana."
         },
         {
@@ -3875,14 +3875,14 @@ ICA.addUnit({
             {
               t:"Unit 5, Styles and words",
               ok:true,
-              why:"Unit 5 covers the two sentence styles, written and spoken words, [漢語]{かんご} and [和語]{わご}, and endings and connectors. It is the place to start."
+              why:"Unit 5 covers the two sentence styles, written and spoken words, [漢語]{かんご} and [和語]{わご}, and endings and connectors. It’s the place to start."
             },
             {
               t:"Unit 6, Reading academic Japanese",
-              why:"Unit 6 is about reading research papers, signposts and summarizing. It uses である but doesn’t teach the choice."
+              why:"Unit 6 is about reading research papers, signposts and summarizing. It uses である but doesn’t teach you when to choose it."
             },
-            {t:"Unit 7, Writing reports", why:"Unit 7 is about structure, sources and references. The styles come first, in Unit 5."},
-            {t:"Unit 8, Presentations, seminars and keigo", why:"Unit 8 is about speaking: presentations, discussion and keigo."}
+            {t:"Unit 7, Writing reports", why:"Unit 7 is about structure, sources and references. You learn the two styles before that, in Unit 5."},
+            {t:"Unit 8, Presentations, seminars and keigo", why:"Unit 8 is about speaking, with presentations, discussion and keigo."}
           ]
         },
         {
@@ -3894,10 +3894,10 @@ ICA.addUnit({
           hint2:"The potential form, then ように + なる, in the past.",
           hint:"Unit 9, Lesson 2: a change that has happened.",
           wrongs:[
-            {v:"ことになった", why:"ことになった reports a decision made for you. A change in ability is ようになった."},
-            {v:"ようにした", why:"ようにした means you made an effort to. “Have become able” is ようになった."}
+            {v:"ことになった", why:"ことになった reports a decision, often one that others made. For a change in ability, use ようになった."},
+            {v:"ようにした", why:"ようにした means that you made an effort to do something. For “have become able to”, use ようになった."}
           ],
-          why:"Potential form + ようになった: something you can now do that you couldn’t before.",
+          why:"The potential form + ようになった describes something that you can do now but couldn’t do before.",
           book:"Write the ending: 日本語のニュースが読める（　）。"
         },
         {
@@ -3907,10 +3907,10 @@ ICA.addUnit({
           say:"わからないことがあったら、いつでもこのレッスンに戻ってきてください。",
           q:"Listen. What does the speaker invite you to do?",
           options:[
-            {t:"Come back to the lessons any time", ok:true, why:"いつでも…[戻]{もど}ってきてください: come back whenever you need to."},
-            {t:"Never look at the lessons again", why:"The speaker invites you back."},
-            {t:"Take the test again", why:"The test isn’t mentioned."},
-            {t:"Ask a teacher every question", why:"The invitation is to come back to the lessons."}
+            {t:"Come back to the lessons any time", ok:true, why:"With いつでも…[戻]{もど}ってきてください, the speaker invites you to come back whenever you need to."},
+            {t:"Never look at the lessons again", why:"The speaker says the opposite and invites you to come back."},
+            {t:"Take the test again", why:"The speaker doesn’t mention the test."},
+            {t:"Ask a teacher every question", why:"The speaker doesn’t mention a teacher. They invite you to come back to the lessons."}
           ],
           why:"You heard: わからないことがあったら、いつでもこのレッスンに[戻]{もど}ってきてください。 (If there is anything you don’t understand, come back to these lessons any time.)",
           book:"In the app you hear: わからないことがあったら、いつでもこのレッスンに戻ってきてください。(わからないことがあったら、いつでもこのレッスンにもどってきてください。) What does the speaker invite you to do?"
@@ -3963,14 +3963,14 @@ ICA.addUnit({
       level:1,
       q:"In an explanation, a new sentence starts with ただし. What does it usually bring?",
       options:[
-        {t:"The same idea again, in other words", why:"A restatement usually starts with つまり."},
-        {t:"An example of what was just said", why:"An example usually starts with たとえば."},
+        {t:"The same idea again, in other words", why:"If a sentence says the same idea again, it usually starts with つまり."},
+        {t:"An example of what was just said", why:"If a sentence gives an example, it usually starts with たとえば."},
         {
           t:"A condition or exception to what was said",
           ok:true,
-          why:"ただし adds a condition or an exception: “however, only if…”. Notes and explanations put important limits here."
+          why:"ただし adds a condition or an exception, like “however, only if…”. In notes and explanations, important limits often come after it."
         },
-        {t:"The result of what was just said", why:"A result usually starts with そのため or だから."}
+        {t:"The result of what was just said", why:"If a sentence gives a result, it usually starts with そのため or だから."}
       ]
     },
     {
@@ -3979,15 +3979,15 @@ ICA.addUnit({
       level:2,
       q:"「日曜日にトビーさんが[市民]{しみん}センターで開いた英語の会には、子どもからお[年寄]{としよ}りまで、五十人ぐらいが来た。」 What is the main point of this sentence?",
       options:[
-        {t:"Toby held fifty English events at the center", why:"五十人 counts people (人), not events. They are the ones who came (来た)."},
+        {t:"Toby held fifty English events at the center", why:"五十人 counts people (人), not events. These are the people who came (来た)."},
         {
           t:"About fifty people came to Toby’s English event",
           ok:true,
-          why:"Find the skeleton: the topic (英語の会には), the subject (五十人ぐらいが) and the main verb at the end (来た)."
+          why:"Look for the skeleton of the sentence: the topic (英語の会には), the subject (五十人ぐらいが) and the main verb at the end (来た)."
         },
         {
           t:"Fifty children held an English event for Toby",
-          why:"Toby held the event (トビーさんが開いた). 子どもからお[年寄]{としよ}りまで says who came: people of all ages."
+          why:"Toby held the event (トビーさんが開いた). 子どもからお[年寄]{としよ}りまで tells you who came, and it was people of all ages."
         },
         {
           t:"Toby came to the center with about fifty people",
@@ -4001,16 +4001,16 @@ ICA.addUnit({
       level:3,
       q:"「電車の中で本を読む人が[減]{へ}ったと言われている。たしかに、スマホを見ている人は多い。しかし、スマホで[小説]{しょうせつ}を読んでいる人も少なくない。大切なのは、何で読むかではなく、読む時間があるかどうかではないだろうか。」 What does the writer most want to say?",
       options:[
-        {t:"Fewer people read books on trains than before", why:"〜と言われている reports what people say. The writer brings it up and then questions it."},
-        {t:"Many people on trains are looking at their phones", why:"This is the たしかに part: the writer accepts it and then turns with しかし."},
+        {t:"Fewer people read books on trains than before", why:"〜と言われている reports what people say. The writer mentions this view first and then questions it."},
+        {t:"Many people on trains are looking at their phones", why:"The writer agrees with this in the たしかに part, but then turns with しかし."},
         {
           t:"Reading on a phone is better than reading books",
-          why:"The writer never compares which is better. The point is that the device doesn’t matter."
+          why:"The writer doesn’t say that one is better. In their view, it doesn’t matter what you read on."
         },
         {
           t:"What matters is time to read, not what you read on",
           ok:true,
-          why:"The point comes at the end ([尾括型]{びかつがた}): 大切なのは… ではないだろうか is the writer’s own view."
+          why:"The writer gives their own view at the end ([尾括型]{びかつがた}): 大切なのは… ではないだろうか."
         }
       ]
     },
@@ -4020,10 +4020,10 @@ ICA.addUnit({
       level:1,
       q:"An ad for an apartment says 「ペット[不可]{ふか}」. What does it tell you?",
       options:[
-        {t:"Pets are welcome in the apartment", why:"That would be ペット[可]{か}. 不 makes the opposite: [不可]{ふか} means “not allowed”."},
-        {t:"Pets need a booking first", why:"A booking would be [要予約]{ようよやく}. [不可]{ふか} says something is not allowed."},
-        {t:"Only people with pets may apply", why:"“Only” is 〜のみ, as in [会員]{かいいん}のみ. [不可]{ふか} means not allowed."},
-        {t:"Pets are not allowed", ok:true, why:"[可]{か} means allowed, and [不可]{ふか} means not allowed: no pets in this apartment."}
+        {t:"Pets are welcome in the apartment", why:"For this, the ad would say ペット[可]{か}. 不 makes the opposite, so [不可]{ふか} means “not allowed”."},
+        {t:"Pets need a booking first", why:"If you needed a booking, the ad would say [要予約]{ようよやく}. [不可]{ふか} means that something isn’t allowed."},
+        {t:"Only people with pets may apply", why:"“Only” would be 〜のみ, as in [会員]{かいいん}のみ. [不可]{ふか} means that something isn’t allowed."},
+        {t:"Pets are not allowed", ok:true, why:"[可]{か} means “allowed”, and [不可]{ふか} means “not allowed”, so you can’t have pets in this apartment."}
       ]
     },
     {
@@ -4032,14 +4032,14 @@ ICA.addUnit({
       level:2,
       q:"A ferry sign says 「[潮島]{しおじま}行き　[片道]{かたみち}800円　※[平日]{へいじつ}に[限]{かぎ}り、学生は[半額]{はんがく}」. Rodrigo, a student, goes on Saturday and comes back the same day. How much does he pay?",
       options:[
-        {t:"800円", why:"That is half price both ways, or the full fare one way. On a Saturday there is no discount, and he pays each way."},
+        {t:"800円", why:"You’ve counted half price both ways, or the full fare for one way. There’s no discount on a Saturday, and he pays each way."},
         {
           t:"1,600円",
           ok:true,
-          why:"〜に[限]{かぎ}り limits the student price to weekdays ([平日]{へいじつ}). On a Saturday he pays the full 800 yen each way: 800 × 2."
+          why:"With 〜に[限]{かぎ}り, students only get the lower price on weekdays ([平日]{へいじつ}). On a Saturday, he pays the full 800 yen each way: 800 × 2."
         },
-        {t:"400円", why:"That is the half-price fare for one way. The discount is for weekdays only, and he also has to come back."},
-        {t:"1,200円", why:"That gives the discount on one of the two trips. On a Saturday neither trip is discounted: 800 × 2."}
+        {t:"400円", why:"You’ve found the half-price fare for one way. The discount is only for weekdays, and he also has to come back."},
+        {t:"1,200円", why:"You’ve used the discount for one of the two trips. On a Saturday, he gets no discount on either trip: 800 × 2."}
       ]
     },
     {
@@ -4051,14 +4051,14 @@ ICA.addUnit({
         {
           t:"Disappointed and worried: her friend hasn’t come",
           ok:true,
-          why:"The story doesn’t name the feeling. Her actions show it: she checks the time again, nobody answers, and she sighs."
+          why:"The story doesn’t name the feeling, but you can see it in what she does. She checks the time again, nobody answers her call, and she sighs."
         },
         {
           t:"Pleased, because the cake looks so good",
-          why:"The cake box is there, but the sigh (ため[息]{いき}) and the unanswered call don’t fit a happy moment."
+          why:"The story does mention a cake box, but a sigh (ため[息]{いき}) and an unanswered call don’t fit a happy moment."
         },
-        {t:"Angry with the store because of the cake", why:"Nothing in the story is about the store. The problem is the person who hasn’t come."},
-        {t:"Relieved, because her friend has just called", why:"She calls and nobody answers (だれも出ない). Nobody has called her."}
+        {t:"Angry with the store because of the cake", why:"The story doesn’t say anything about the store. The problem is that someone hasn’t come."},
+        {t:"Relieved, because her friend has just called", why:"Yến makes the call, and nobody answers (だれも出ない). Nobody has called her."}
       ]
     },
     {
@@ -4067,10 +4067,10 @@ ICA.addUnit({
       level:1,
       q:"At midnight, Kaito says 「もう[寝]{ね}なきゃ。」 What does he mean?",
       options:[
-        {t:"“I don’t want to go to bed yet.”", why:"なきゃ is not “don’t want”. It is the casual form of なければ (ならない): “must”."},
-        {t:"“I have to go to bed now.”", ok:true, why:"〜なきゃ is casual for 〜なければならない: [寝]{ね}なきゃ = [寝]{ね}なければならない, “I must go to bed”."},
-        {t:"“I can’t get to sleep.”", why:"“Can’t sleep” would be [眠]{ねむ}れない. [寝]{ね}なきゃ is about having to go to bed."},
-        {t:"“Let’s go to bed now.”", why:"“Let’s” is the volitional [寝]{ね}よう. なきゃ is about what you must do."}
+        {t:"“I don’t want to go to bed yet.”", why:"なきゃ doesn’t mean “don’t want to”. It’s the casual form of なければ (ならない), “must”."},
+        {t:"“I have to go to bed now.”", ok:true, why:"〜なきゃ is casual for 〜なければならない, so [寝]{ね}なきゃ means [寝]{ね}なければならない, “I must go to bed”."},
+        {t:"“I can’t get to sleep.”", why:"“I can’t sleep” would be [眠]{ねむ}れない. With [寝]{ね}なきゃ, he says that he has to go to bed."},
+        {t:"“Let’s go to bed now.”", why:"For “let’s”, he’d use the volitional [寝]{ね}よう. なきゃ is about something that you must do."}
       ]
     },
     {
@@ -4079,10 +4079,10 @@ ICA.addUnit({
       level:2,
       q:"A friend arrives and says 「ごめん、[遅]{おく}れちゃった。電車が[遅]{おく}れて…って言いたいとこだけど、[実]{じつ}は[寝坊]{ねぼう}しちゃったんだ。」 Why is he late?",
       options:[
-        {t:"His train was late", why:"He only says he would like to say that (〜って言いたいとこだけど). [実]{じつ}は then gives the real reason."},
-        {t:"He overslept", ok:true, why:"[実]{じつ}は (actually) brings the real reason: [寝坊]{ねぼう}しちゃった, “I overslept”. ちゃった is casual for てしまった."},
-        {t:"He had to finish some work", why:"Work isn’t mentioned. Listen for what comes after [実]{じつ}は."},
-        {t:"He forgot what time they were meeting", why:"He never says he forgot the time. [寝坊]{ねぼう} means sleeping too long."}
+        {t:"His train was late", why:"He only says that he’d like to give this reason (〜って言いたいとこだけど). After [実]{じつ}は, he tells you the real one."},
+        {t:"He overslept", ok:true, why:"[実]{じつ}は (actually) introduces the real reason: [寝坊]{ねぼう}しちゃった, “I overslept”. ちゃった is casual for てしまった."},
+        {t:"He had to finish some work", why:"He doesn’t mention any work. Listen for what comes after [実]{じつ}は."},
+        {t:"He forgot what time they were meeting", why:"He doesn’t say that he forgot the time. [寝坊]{ねぼう} means sleeping too long."}
       ]
     },
     {
@@ -4093,18 +4093,18 @@ ICA.addUnit({
       options:[
         {
           t:"As a child, the speaker hated cooking",
-          why:"This is the set-up, in the past. でも turns the story, and the speaker’s present view comes at the end."
+          why:"The speaker starts with this past feeling. Then でも turns the story, and their present view comes at the end."
         },
         {
           t:"Cooking is a way of taking care of yourself",
           ok:true,
-          why:"In a long talk the point usually comes at the end, as the present view: 今は… と思っています."
+          why:"In a long talk, the main point often comes at the end, as the speaker’s present view: 今は… と思っています."
         },
         {
           t:"Meals from convenience stores are bad for you",
-          why:"This is the cause of the change in the story, not the idea the speaker wants to share."
+          why:"In the story, this is why the speaker changed. It isn’t the idea that they most want to share."
         },
-        {t:"Beginners should start with simple dishes", why:"That is what the speaker did (〜ようにしました), a detail on the way to the point."}
+        {t:"Beginners should start with simple dishes", why:"The speaker did this (〜ようにしました), but it’s only a detail on the way to the main point."}
       ]
     },
     {
@@ -4117,13 +4117,13 @@ ICA.addUnit({
           t:"Yes: she said なるほど, so she agrees with the plan",
           why:"Aizuchi such as ええ and なるほど mean “I’m following”, not “I agree”. Listen to what comes after them."
         },
-        {t:"Yes: ちょっと means she wants only a small change", why:"An unfinished ちょっと…… usually signals a problem or a soft no, not “a little”."},
+        {t:"Yes: ちょっと means she wants only a small change", why:"An unfinished ちょっと…… usually shows a problem or a soft no. It doesn’t mean “a little” here."},
         {
           t:"Not yet: she followed it, but the budget worries her",
           ok:true,
-          why:"She showed she was listening, then ただ and an unfinished ちょっと…… point to a problem with the budget."
+          why:"She showed that she was listening. Then ただ and an unfinished ちょっと…… point to a problem with the budget."
         },
-        {t:"No answer: she wasn’t listening to Yến", why:"Her aizuchi show that she was following the plan closely."}
+        {t:"No answer: she wasn’t listening to Yến", why:"Her aizuchi show that she was following Yến’s plan closely."}
       ]
     },
     {
@@ -4135,19 +4135,19 @@ ICA.addUnit({
         {
           t:"Learn the formats, then read real texts and keep speaking",
           ok:true,
-          why:"Practice the formats once, then build the real skills, and keep speaking and writing alive, for example by shadowing."
+          why:"She should practice the formats once and then build her real skills. She should also keep speaking and writing, for example by shadowing."
         },
         {
           t:"Good plan: more practice tests always mean a higher score",
-          why:"Too many practice tests make you good at practice tests. Real reading and listening build the skills the test measures."
+          why:"If she only does practice tests, she gets good at practice tests. The JLPT measures reading and listening skills, and she builds those with real texts and real speech."
         },
         {
           t:"Skip the listening practice, because the test is mainly reading",
-          why:"Listening is one of the three scoring sections, and each needs at least 19."
+          why:"Listening is one of the three scoring sections, and she needs at least 19 in each of them."
         },
         {
           t:"Stop all speaking practice until after the test",
-          why:"The JLPT doesn’t test speaking, but the unit says to keep speaking and writing alive anyway."
+          why:"The JLPT doesn’t test speaking, but this unit says that you should keep speaking and writing anyway."
         }
       ]
     },
@@ -4159,20 +4159,20 @@ ICA.addUnit({
       options:[
         {
           t:"He fails, but his report shows the two scores he got",
-          why:"When you miss a section, the score report shows no scores at all, even for the sections you took."
+          why:"If you miss a section, the score report doesn’t show any scores, even for the sections you took."
         },
         {
           t:"He passes if his two sections add up to 95 or more",
-          why:"You need a total of 95 **and** at least 19 in every section, and missing one is a fail."
+          why:"You need a total of 95 **and** at least 19 in every section, so you fail if you miss one."
         },
         {
           t:"He fails, and his score report shows no scores at all",
           ok:true,
-          why:"Missing a section means a fail, and the report then shows no scores, even for the sections he took."
+          why:"If you miss a section, you fail. The report then shows no scores, even for the sections you took."
         },
         {
           t:"He can take only the Listening section at the next test",
-          why:"Nothing in the rules lets you take one section on its own. He would register for the whole test again."
+          why:"The rules don’t let you take one section on its own. He’d have to register for the whole test again."
         }
       ]
     }
@@ -4656,9 +4656,9 @@ ICA.addUnit({
       q:"About how long is the long passage in the JLPT N3 reading section?",
       options:[
         {t:"About 550 characters", ok:true, why:"The official guide gives about 550 characters for comprehension of long passages."},
-        {t:"About 150–200 characters", why:"That is the length of the short passages."},
-        {t:"About 350 characters", why:"That is the mid-size passage."},
-        {t:"About 2,000 characters", why:"Far too long for N3. The longest N3 text, the information-retrieval one, is about 600 characters."}
+        {t:"About 150–200 characters", why:"The short passages have about 150–200 characters."},
+        {t:"About 350 characters", why:"The mid-size passages have about 350 characters."},
+        {t:"About 2,000 characters", why:"2,000 characters is far too long for N3. The longest N3 text, the one for information retrieval, has about 600."}
       ]
     },
     {
@@ -4667,10 +4667,10 @@ ICA.addUnit({
       level:1,
       q:"In a [尾括型]{びかつがた} essay, where is the writer’s main point?",
       options:[
-        {t:"At the end", ok:true, why:"[尾]{び} is “tail”: the point comes last, as in many essays and JLPT passages."},
-        {t:"At the start", why:"That is [頭括型]{とうかつがた} ([頭]{とう}, “head”)."},
-        {t:"At the start and again at the end", why:"That is [双括型]{そうかつがた} ([双]{そう}, “both”)."},
-        {t:"In the title only", why:"None of the shapes is about the title. [尾括型]{びかつがた} puts the point in the last part of the text."}
+        {t:"At the end", ok:true, why:"[尾]{び} means “tail”. The point comes last, as in many essays and JLPT passages."},
+        {t:"At the start", why:"An essay with the point at the start is [頭括型]{とうかつがた} ([頭]{とう} means “head”)."},
+        {t:"At the start and again at the end", why:"An essay with the point in both places is [双括型]{そうかつがた} ([双]{そう} means “both”)."},
+        {t:"In the title only", why:"The names of these shapes don’t say anything about the title. In [尾括型]{びかつがた}, the point is in the last part of the text."}
       ]
     },
     {
@@ -4682,11 +4682,11 @@ ICA.addUnit({
         {
           t:"That students talk less with friends",
           ok:true,
-          why:"たしかに concedes the convenience; after しかし comes what the writer wants to stress: online classes reduce time to talk with friends."
+          why:"With たしかに, the writer agrees that online classes are convenient. After しかし comes what they want to stress: students have less time to talk with friends."
         },
-        {t:"That online classes are very convenient", why:"That is the たしかに part: accepted, then put aside."},
+        {t:"That online classes are very convenient", why:"The writer agrees with this in the たしかに part, but then moves on."},
         {t:"That friends prefer online classes", why:"The text doesn’t say what friends prefer."},
-        {t:"That classes should be shorter", why:"Length is never mentioned."}
+        {t:"That classes should be shorter", why:"The writer doesn’t mention how long classes should be."}
       ]
     },
     {
@@ -4695,10 +4695,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence reports someone else’s view rather than giving the writer’s own?",
       options:[
-        {t:"毎日歩くと、よく[眠]{ねむ}れると言われている。", ok:true, why:"〜と言われている (it is said) reports a common view; the writer may not share it."},
-        {t:"毎日少しずつ歩くべきだ。", why:"〜べきだ gives the writer’s own view of what should be done."},
-        {t:"大切なのは、[無理]{むり}をしないことだ。", why:"大切なのは〜だ names the writer’s key point."},
-        {t:"歩くことは、だれにでもできる運動なのではないだろうか。", why:"〜のではないだろうか is the writer’s view, given softly."}
+        {t:"毎日歩くと、よく[眠]{ねむ}れると言われている。", ok:true, why:"〜と言われている (it is said) reports a common view. The writer may not share it."},
+        {t:"毎日少しずつ歩くべきだ。", why:"With 〜べきだ, the writer gives their own view of what people should do."},
+        {t:"大切なのは、[無理]{むり}をしないことだ。", why:"With 大切なのは〜だ, the writer names their key point."},
+        {t:"歩くことは、だれにでもできる運動なのではないだろうか。", why:"With 〜のではないだろうか, the writer gives their own view softly."}
       ]
     },
     {
@@ -4707,7 +4707,7 @@ ICA.addUnit({
       level:1,
       q:"Which connector usually introduces a restatement, which is often the writer’s point?",
       options:[
-        {t:"つまり", ok:true, why:"つまり says the same thing again in other words, and the restatement often carries the point."},
+        {t:"つまり", ok:true, why:"つまり says the same thing again in other words, and that’s often where you find the writer’s point."},
         {t:"たとえば", why:"たとえば introduces an example."},
         {t:"また", why:"また adds another point of the same kind."},
         {t:"ただし", why:"ただし adds an exception or a condition."}
@@ -4722,11 +4722,11 @@ ICA.addUnit({
         {
           t:"The new park",
           ok:true,
-          why:"Pointing words usually refer to something just before: そこ (there) points to 新しい[公園]{こうえん}."
+          why:"Pointing words usually refer to something just before them. そこ (there) points to 新しい[公園]{こうえん}."
         },
-        {t:"The station", why:"駅 is part of the description 駅の近くに. The place that is bright at night is the park."},
-        {t:"The night", why:"そこ points to a place, not a time."},
-        {t:"The writer’s home", why:"The writer’s home isn’t mentioned."}
+        {t:"The station", why:"駅 is only part of the description 駅の近くに. The park is the place that’s bright at night."},
+        {t:"The night", why:"そこ points to a place, and the night is a time."},
+        {t:"The writer’s home", why:"The text doesn’t mention the writer’s home."}
       ]
     },
     {
@@ -4738,16 +4738,16 @@ ICA.addUnit({
         {
           t:"She stopped before the real point in paragraph 3",
           ok:true,
-          why:"Paragraph 3 says both have good points and you can choose. The essay is [尾括型]{びかつがた}: もちろん concedes the good side of eating with colleagues, and 大切なのは… gives the real point."
+          why:"Paragraph 3 says that both have good points and you can choose. The essay is [尾括型]{びかつがた}. With もちろん, the writer admits the good side of eating with colleagues, and 大切なのは… gives the real point."
         },
         {
           t:"Nothing: paragraph 2 lists only good points of eating alone",
-          why:"Paragraph 2 does, but the essay’s point comes at the end and includes both sides."
+          why:"Paragraph 2 does only list good points of eating alone. But the essay’s point comes at the end and includes both sides."
         },
-        {t:"She misread 〜そうだ as the writer’s view", why:"〜そうだ is in the first sentence, about a trend. Her answer comes from paragraph 2."},
+        {t:"She misread 〜そうだ as the writer’s view", why:"〜そうだ is in the first sentence, which is about a trend. Cheska’s answer comes from paragraph 2."},
         {
           t:"She confused [一人]{ひとり} with [二人]{ふたり}",
-          why:"Her answer is about eating alone, which the essay does discuss. The problem is the paragraph she relied on."
+          why:"Cheska understood that it’s about eating alone, and the essay does discuss that. The problem is which paragraph she relied on."
         }
       ]
     },
@@ -4760,11 +4760,11 @@ ICA.addUnit({
         {
           t:"The water evaporates fast, and it feels more humid",
           ok:true,
-          why:"[日差]{ひざ}しが強い昼に水をまくと、水がすぐに[蒸発]{じょうはつ}して、かえってむし[暑]{あつ}く[感]{かん}じることがある."
+          why:"The text gives the reason: [日差]{ひざ}しが強い昼に水をまくと、水がすぐに[蒸発]{じょうはつ}して、かえってむし[暑]{あつ}く[感]{かん}じることがある."
         },
-        {t:"The water gets too hot in the midday sun", why:"The text says nothing about the water’s temperature."},
-        {t:"Stores are busy, and the water gets in the way", why:"Stores are not mentioned in the paragraph about timing."},
-        {t:"It wastes too much water on a hot day", why:"The reason given is about evaporation and humidity, not waste."}
+        {t:"The water gets too hot in the midday sun", why:"The text doesn’t say anything about how warm the water is."},
+        {t:"Stores are busy, and the water gets in the way", why:"The paragraph about the best time doesn’t mention stores."},
+        {t:"It wastes too much water on a hot day", why:"The text gives a different reason. It’s about evaporation and humidity, not about wasting water."}
       ]
     },
     {
@@ -4776,11 +4776,11 @@ ICA.addUnit({
         {
           t:"It is a view the writer has given up",
           ok:true,
-          why:"Same words, different meaning: copied words can hide a changed time or person. The writer’s point is their view now."
+          why:"The words are the same, but the writer’s point is their view now. When an option copies the text, check whose view it is and when they held it."
         },
-        {t:"Options that copy the text are always wrong", why:"Not always: a correct option can repeat the text. Check whose view it is, and when."},
-        {t:"It is too long", why:"Length doesn’t decide the answer; meaning does."},
-        {t:"Old views are never mentioned in essays", why:"They often are, as the starting point the writer moves away from."}
+        {t:"Options that copy the text are always wrong", why:"A correct option can repeat the text too. Check whose view it is, and when they held it."},
+        {t:"It is too long", why:"The length of an option doesn’t matter. Look at what it means."},
+        {t:"Old views are never mentioned in essays", why:"Essays often mention an old view. The writer starts from it and then moves away from it."}
       ]
     },
     {
@@ -4789,10 +4789,10 @@ ICA.addUnit({
       level:1,
       q:"What does 〜のみ mean in 「会員のみ」?",
       options:[
-        {t:"Members only", ok:true, why:"〜のみ is a written word for “only”."},
+        {t:"Members only", ok:true, why:"〜のみ is a written word for “only”, so 会員のみ means “members only”."},
         {t:"Members first", why:"“First” would be [優先]{ゆうせん} or 先着. のみ limits who can join."},
-        {t:"Members free", why:"Free is [無料]{むりょう}."},
-        {t:"No members", why:"のみ means only, not none."}
+        {t:"Members free", why:"For “free”, the notice would say [無料]{むりょう}."},
+        {t:"No members", why:"のみ means “only”, so members are the ones who can join."}
       ]
     },
     {
@@ -4801,7 +4801,7 @@ ICA.addUnit({
       level:2,
       q:"Dewi is studying Japanese and wants a free class on a Saturday afternoon. Using the community center brochure, which one?",
       options:[
-        {t:"④ 日本語で話そう", ok:true, why:"Saturday 14:00–15:30, [無料]{むりょう}, and she is studying Japanese, so the のみ note allows her."},
+        {t:"④ 日本語で話そう", ok:true, why:"The class is on Saturday, 14:00–15:30, and it’s [無料]{むりょう}. The のみ note says that it’s only for people studying Japanese, and Dewi is."},
         {t:"① はじめての料理教室", why:"① is on Saturday morning and costs 3,000 yen."},
         {t:"③ 写真の[撮]{と}り方[入門]{にゅうもん}", why:"③ is on Sunday and costs 2,000 yen."},
         {t:"② やさしいヨガ", why:"② is on Wednesday and costs 2,400 yen."}
@@ -4813,10 +4813,10 @@ ICA.addUnit({
       level:2,
       q:"A brochure says 「1[回]{かい} 800円・[全]{ぜん}5[回]{かい}」. You join all five sessions. How much do you pay?",
       options:[
-        {t:"4,000 yen", ok:true, why:"1[回]{かい} is per session: 800 × 5 = 4,000 yen."},
-        {t:"800 yen", why:"800 yen is for one session (1[回]{かい}). There are five ([全]{ぜん}5[回]{かい})."},
-        {t:"160 yen", why:"That divides instead of multiplying. 1[回]{かい} 800円 is the price of each session."},
-        {t:"3,200 yen", why:"That is four sessions. [全]{ぜん}5[回]{かい} means five sessions in all: 800 × 5."}
+        {t:"4,000 yen", ok:true, why:"1[回]{かい} means “per session”, so it’s 800 × 5 = 4,000 yen."},
+        {t:"800 yen", why:"800 yen is the price of one session (1[回]{かい}). You’re joining five ([全]{ぜん}5[回]{かい})."},
+        {t:"160 yen", why:"You divided, but you need to multiply. 1[回]{かい} 800円 is the price of each session."},
+        {t:"3,200 yen", why:"You’ve counted four sessions. [全]{ぜん}5[回]{かい} means five sessions in all: 800 × 5."}
       ]
     },
     {
@@ -4825,10 +4825,10 @@ ICA.addUnit({
       level:1,
       q:"In a work email, what does 「お[手数]{てすう}ですが」 usually signal?",
       options:[
-        {t:"A request is coming", ok:true, why:"お[手数]{てすう}ですが apologizes for the trouble before asking for something: “Sorry to trouble you, but…”"},
-        {t:"Thanks for something already done", why:"Thanks would be ありがとうございました or お世話になりました."},
-        {t:"The end of the email", why:"The usual closing is よろしくお[願]{ねが}いいたします."},
-        {t:"An apology for a mistake", why:"A mistake would be [申]{もう}し[訳]{わけ}ありません. お[手数]{てすう}ですが prepares a request."}
+        {t:"A request is coming", ok:true, why:"With お[手数]{てすう}ですが, the writer apologizes for the trouble before asking for something: “Sorry to trouble you, but…”"},
+        {t:"Thanks for something already done", why:"To say thanks, the writer would use ありがとうございました or お世話になりました."},
+        {t:"The end of the email", why:"At the end of an email, you usually see よろしくお[願]{ねが}いいたします."},
+        {t:"An apology for a mistake", why:"To apologize for a mistake, the writer would use [申]{もう}し[訳]{わけ}ありません. お[手数]{てすう}ですが prepares a request."}
       ]
     },
     {
@@ -4840,11 +4840,11 @@ ICA.addUnit({
         {
           t:"Each person should arrange their own lunch",
           ok:true,
-          why:"なお adds a piece of information, [各自]{かくじ}で means each person, and ご用意ください asks them to prepare it."
+          why:"なお adds a piece of information, [各自]{かくじ}で means “each person”, and ご用意ください asks them to prepare it."
         },
-        {t:"Lunch will be provided for everyone", why:"It is the opposite: each person ([各自]{かくじ}) arranges it."},
-        {t:"There is no lunch break", why:"The new times include a lunch break (昼休みを[含]{ふく}みます)."},
-        {t:"They must tell Hiroyuki-san what they want for lunch", why:"No order is asked for; they prepare their own."}
+        {t:"Lunch will be provided for everyone", why:"The email says the opposite. Each person ([各自]{かくじ}) arranges their own lunch."},
+        {t:"There is no lunch break", why:"There’s a lunch break, because the new times include it (昼休みを[含]{ふく}みます)."},
+        {t:"They must tell Hiroyuki-san what they want for lunch", why:"The email doesn’t ask for lunch orders. Everyone prepares their own."}
       ]
     },
     {
@@ -4856,11 +4856,11 @@ ICA.addUnit({
         {
           t:"Check the content, then reply by the 10th",
           ok:true,
-          why:"ご[確認]{かくにん}のうえ is “after checking”, and ご[返信]{へんしん}いただけますでしょうか politely asks for a reply, by the 10th (までに)."
+          why:"ご[確認]{かくにん}のうえ means “after checking”. With ご[返信]{へんしん}いただけますでしょうか, the writer politely asks for a reply by the 10th (までに)."
         },
-        {t:"Wait until the 10th, then reply", why:"までに is “by”, a deadline. He can reply any time before it."},
-        {t:"Only check it; no reply is needed", why:"ご[返信]{へんしん} is a reply, and he is asked for one."},
-        {t:"Come to the office on the 10th", why:"Nothing asks him to come in. The request is a reply."}
+        {t:"Wait until the 10th, then reply", why:"までに means “by”, so the 10th is a deadline. He can reply any time before it."},
+        {t:"Only check it; no reply is needed", why:"ご[返信]{へんしん} means a reply, and the writer asks him for one."},
+        {t:"Come to the office on the 10th", why:"The email doesn’t ask him to come in. It only asks for a reply."}
       ]
     },
     {
@@ -4869,10 +4869,10 @@ ICA.addUnit({
       level:2,
       q:"In the story 「[傘]{かさ}」, why does the boy say 「走れば[大丈夫]{だいじょうぶ}です」?",
       options:[
-        {t:"His school is very close", ok:true, why:"ぼくの学校、すぐそこなので: his school is just there, so he can run there without an umbrella."},
-        {t:"He has another umbrella at school", why:"He doesn’t say so. The reason he gives is that the school is close."},
-        {t:"The rain is about to stop", why:"It has rained since the morning, and nothing says it will stop."},
-        {t:"He is late for a train", why:"He is going to school on foot, not catching a train."}
+        {t:"His school is very close", ok:true, why:"He says ぼくの学校、すぐそこなので. His school is so close that he can run there without an umbrella."},
+        {t:"He has another umbrella at school", why:"The boy doesn’t say that. He says that the school is close."},
+        {t:"The rain is about to stop", why:"It’s been raining since the morning, and the story doesn’t say that it’ll stop."},
+        {t:"He is late for a train", why:"He’s going to school on foot, so he doesn’t have to catch a train."}
       ]
     },
     {
@@ -4884,11 +4884,11 @@ ICA.addUnit({
         {
           t:"I could go, but I’m not keen",
           ok:true,
-          why:"〜ないことはない is a double negative: it’s not that I can’t, so I can, with some doubt."
+          why:"〜ないことはない is a double negative. It’s not that the speaker can’t go, so they can, but they have some doubts."
         },
-        {t:"I can’t go, however much I want to", why:"The double negative cancels out: 行けない + ことはない means it is possible."},
+        {t:"I can’t go, however much I want to", why:"The two negatives cancel each other out. 行けない + ことはない means that it’s possible to go."},
         {t:"I must go, whether I want to or not", why:"“Must” would be 行かなければならない."},
-        {t:"I have already been, so I won’t go", why:"Nothing here is past: 行けない is a present potential form."}
+        {t:"I have already been, so I won’t go", why:"The sentence isn’t about the past. 行けない is a present potential form."}
       ]
     },
     {
@@ -4900,11 +4900,11 @@ ICA.addUnit({
         {
           t:"Expensive medicine doesn’t always work better",
           ok:true,
-          why:"〜とは[限]{かぎ}らない is “not necessarily”. It limits the claim; it doesn’t reverse it."
+          why:"〜とは[限]{かぎ}らない means “not necessarily”. It limits the claim, but it doesn’t turn it into the opposite."
         },
-        {t:"Expensive medicine never works", why:"Too strong: 〜とは[限]{かぎ}らない means not always, not never."},
-        {t:"Expensive medicine always works better than cheap medicine", why:"That is the idea the sentence denies."},
-        {t:"You must not buy expensive medicine", why:"No rule is given. The sentence is about whether price means quality."}
+        {t:"Expensive medicine never works", why:"“Never” is too strong. 〜とは[限]{かぎ}らない means “not always”."},
+        {t:"Expensive medicine always works better than cheap medicine", why:"The notice says that this idea isn’t always true."},
+        {t:"You must not buy expensive medicine", why:"The notice doesn’t forbid anything. It’s about whether a higher price means better medicine."}
       ]
     },
     {
@@ -4916,11 +4916,11 @@ ICA.addUnit({
         {
           t:"Listening for the big picture",
           ok:true,
-          why:"Gist is the overall idea (who, about what, and what they think or decide), not one detail."
+          why:"The gist is the overall idea (who, about what, and what they think or decide), not one detail."
         },
-        {t:"Catching every word", why:"Nobody does that, even in their first language. Gist means the main idea."},
-        {t:"Listening only for numbers and dates", why:"Numbers are details. Gist is the overall picture."},
-        {t:"Repeating what you hear", why:"That is shadowing (Lesson 8)."}
+        {t:"Catching every word", why:"Nobody catches every word, even in their first language. The gist is the main idea."},
+        {t:"Listening only for numbers and dates", why:"Numbers and dates are details. The gist is the overall picture."},
+        {t:"Repeating what you hear", why:"Repeating what you hear is called shadowing (Lesson 8)."}
       ]
     },
     {
@@ -4929,7 +4929,7 @@ ICA.addUnit({
       level:1,
       q:"In the JLPT N3, which listening item type gives you the question before the conversation, for one key point such as a reason?",
       options:[
-        {t:"ポイント[理解]{りかい} (comprehension of key points)", ok:true, why:"You hear the question first and then narrow down to the point it asks for."},
+        {t:"ポイント[理解]{りかい} (comprehension of key points)", ok:true, why:"You hear the question first, so you can listen for the one point that it asks about."},
         {
           t:"[概要]{がいよう}[理解]{りかい} (comprehension of general outline)",
           why:"[概要]{がいよう}[理解]{りかい} asks about the speaker’s idea from the whole talk, not one point."
@@ -4949,9 +4949,9 @@ ICA.addUnit({
           ok:true,
           why:"[実]{じつ}は (actually, in fact) introduces something new and true, often the real reason."
         },
-        {t:"A joke", why:"[実]{じつ}は is not a sign of a joke; it introduces a fact."},
-        {t:"A change back to an earlier idea", why:"That is やっぱり."},
-        {t:"An example", why:"An example is introduced by たとえば."}
+        {t:"A joke", why:"[実]{じつ}は doesn’t tell you that a joke is coming. It introduces a fact."},
+        {t:"A change back to an earlier idea", why:"For a change back to an earlier idea, the speaker would say やっぱり."},
+        {t:"An example", why:"To give an example, the speaker would say たとえば."}
       ]
     },
     {
@@ -4960,10 +4960,10 @@ ICA.addUnit({
       level:3,
       q:"「じゃあ、3時に駅で。……あ、やっぱり、雨が[降]{ふ}りそうだから、駅の中のカフェにしよう。」 Where will they meet?",
       options:[
-        {t:"At the café inside the station", ok:true, why:"やっぱり changes the plan: because rain looks likely, they will meet in the station café."},
-        {t:"At the station entrance", why:"That was the first plan, changed by やっぱり."},
-        {t:"At a café outside the station", why:"駅の中の means inside the station."},
-        {t:"They don’t decide", why:"〜にしよう is a decision: let’s make it the café."}
+        {t:"At the café inside the station", ok:true, why:"やっぱり changes the plan. It looks like rain, so they’ll meet in the station café."},
+        {t:"At the station entrance", why:"They first planned to meet at the station (3時に駅で), but やっぱり changed that."},
+        {t:"At a café outside the station", why:"駅の中の means “inside the station”."},
+        {t:"They don’t decide", why:"With 〜にしよう, the speaker does decide: let’s make it the café."}
       ]
     },
     {
@@ -4975,11 +4975,11 @@ ICA.addUnit({
         {
           t:"To test whether you catch the final plan",
           ok:true,
-          why:"Task-based items test whether you can catch what is needed and the next action, and real plans change."
+          why:"In real life, plans change. These items test whether you can catch what’s needed and what the person will do next."
         },
-        {t:"To make the recordings longer", why:"The aim is to test understanding, not to fill time."},
-        {t:"Because the speakers made mistakes", why:"The changes are part of the conversation, not errors."},
-        {t:"So that the first option is always the answer", why:"The opposite: the first idea is often changed."}
+        {t:"To make the recordings longer", why:"The changes are there to test your understanding, not to fill time."},
+        {t:"Because the speakers made mistakes", why:"The speakers didn’t make mistakes. The changes are a planned part of the conversation."},
+        {t:"So that the first option is always the answer", why:"The first idea is often changed, so be careful with the first option that you hear."}
       ]
     },
     {
@@ -4988,10 +4988,10 @@ ICA.addUnit({
       level:2,
       q:"In Transcript 2, why is the man surprised that his friend is moving?",
       options:[
-        {t:"She had said her apartment was convenient", ok:true, why:"駅から近くて[便利]{べんり}だって言ってたのに: you said it was convenient, so why move?"},
-        {t:"She had just bought her apartment", why:"Buying is not mentioned."},
-        {t:"She had said she would never leave the town", why:"She said nothing like that."},
-        {t:"Her company had told her to stay", why:"The company is moving; it didn’t tell her to stay."}
+        {t:"She had said her apartment was convenient", ok:true, why:"He says 駅から近くて[便利]{べんり}だって言ってたのに. She told him that it was convenient, so he wonders why she’s moving."},
+        {t:"She had just bought her apartment", why:"They don’t mention buying an apartment."},
+        {t:"She had said she would never leave the town", why:"She didn’t say anything like that in the conversation."},
+        {t:"Her company had told her to stay", why:"Her company is moving. It didn’t tell her to stay."}
       ]
     },
     {
@@ -5000,10 +5000,10 @@ ICA.addUnit({
       level:2,
       q:"In a monologue, where is the speaker’s main point most often found?",
       options:[
-        {t:"Near the end, after それで, だから or つまり", ok:true, why:"Many talks describe an old habit or common view first, then turn and conclude."},
+        {t:"Near the end, after それで, だから or つまり", ok:true, why:"Many speakers first describe an old habit or a common view. Then they turn away from it and give their conclusion."},
         {t:"In the first sentence", why:"The first sentence often only introduces the topic, sometimes as a question."},
-        {t:"In the fillers", why:"Fillers carry no content."},
-        {t:"In the middle, in the example", why:"Examples support the point; they are rarely the point."}
+        {t:"In the fillers", why:"Fillers don’t carry any content."},
+        {t:"In the middle, in the example", why:"An example supports the main point, but it’s rarely the point itself."}
       ]
     },
     {
@@ -5017,9 +5017,9 @@ ICA.addUnit({
           ok:true,
           why:"The arrow shows a change, the cross rules out Friday, and the check mark shows the final decision."
         },
-        {t:"Friday at 10", why:"The ✗ next to the arrow shows Friday was ruled out."},
-        {t:"Either Friday or Saturday", why:"The ✓ marks one final choice: Saturday."},
-        {t:"Saturday, time not decided", why:"10時 is written next to Saturday with the check mark."}
+        {t:"Friday at 10", why:"Cheska put a ✗ next to the arrow, so Friday was ruled out."},
+        {t:"Either Friday or Saturday", why:"The ✓ marks only one final choice, Saturday."},
+        {t:"Saturday, time not decided", why:"Cheska wrote 10時 next to Saturday, with the check mark."}
       ]
     },
     {
@@ -5028,10 +5028,10 @@ ICA.addUnit({
       level:1,
       q:"How long is the JLPT N3 Listening section?",
       options:[
-        {t:"40 minutes", ok:true, why:"The time can vary slightly with the length of the recordings."},
-        {t:"30 minutes", why:"30 minutes is the N3 Vocabulary section."},
-        {t:"35 minutes", why:"35 minutes is the N4 Listening time."},
-        {t:"50 minutes", why:"50 minutes is the N2 Listening time."}
+        {t:"40 minutes", ok:true, why:"The section takes 40 minutes, but the time can vary slightly with the length of the recordings."},
+        {t:"30 minutes", why:"The N3 Vocabulary section takes 30 minutes."},
+        {t:"35 minutes", why:"The N4 Listening section takes 35 minutes."},
+        {t:"50 minutes", why:"The N2 Listening section takes 50 minutes."}
       ]
     },
     {
@@ -5043,11 +5043,11 @@ ICA.addUnit({
         {
           t:"A sound that fills a pause",
           ok:true,
-          why:"A filler has no content: it fills a pause while the speaker thinks or hesitates, and signals thinking or politeness; the content comes after it."
+          why:"A filler has no content. It fills a pause while the speaker thinks or hesitates, and it can also sound polite. The content comes after it."
         },
-        {t:"A polite word that means “yes”", why:"That would be はい or ええ. えーと means nothing on its own."},
-        {t:"A casual contraction", why:"Contractions shorten real grammar, such as 〜ている → 〜てる. Fillers are pauses."},
-        {t:"A rude word to avoid", why:"Fillers are normal in all kinds of speech, polite speech included."}
+        {t:"A polite word that means “yes”", why:"For “yes”, people say はい or ええ. えーと doesn’t mean anything on its own."},
+        {t:"A casual contraction", why:"A contraction shortens a real grammar form, such as 〜ている → 〜てる. A filler only fills a pause."},
+        {t:"A rude word to avoid", why:"People use fillers in all kinds of speech, and in polite speech too."}
       ]
     },
     {
@@ -5059,11 +5059,11 @@ ICA.addUnit({
         {
           t:"That the customer is following, not necessarily agreeing",
           ok:true,
-          why:"These are aizuchi: listening signals. Agreement is shown by what the person says next."
+          why:"With はい、はい, the customer shows that they’re listening. This is called aizuchi. You’ll only know if they agree from what they say next."
         },
-        {t:"That the customer agrees to buy the plan", why:"Aizuchi don’t mean “yes, I’ll buy it”. Wait for the customer’s actual answer."},
-        {t:"That the customer is angry", why:"はい as aizuchi is neutral and polite."},
-        {t:"That the customer wants the salesclerk to stop", why:"That would need words like もう[結構]{けっこう}です."}
+        {t:"That the customer agrees to buy the plan", why:"Aizuchi don’t mean “yes, I’ll buy it”. Wait for the customer’s real answer."},
+        {t:"That the customer is angry", why:"As aizuchi, はい is neutral and polite."},
+        {t:"That the customer wants the salesclerk to stop", why:"To stop the salesclerk, the customer would need words like もう[結構]{けっこう}です."}
       ]
     },
     {
@@ -5072,10 +5072,10 @@ ICA.addUnit({
       level:1,
       q:"What is the full form of 「[調]{しら}べとく」?",
       options:[
-        {t:"[調]{しら}べておく", ok:true, why:"〜とく is the casual contraction of 〜ておく: do something in advance."},
-        {t:"[調]{しら}べてしまう", why:"The contraction of 〜てしまう is 〜ちゃう: [調]{しら}べちゃう."},
-        {t:"[調]{しら}べている", why:"The contraction of 〜ている is 〜てる: [調]{しら}べてる."},
-        {t:"[調]{しら}べなければ", why:"The contraction of 〜なければ is 〜なきゃ: [調]{しら}べなきゃ."}
+        {t:"[調]{しら}べておく", ok:true, why:"〜とく is the casual form of 〜ておく, which means to do something in advance."},
+        {t:"[調]{しら}べてしまう", why:"〜てしまう becomes 〜ちゃう: [調]{しら}べちゃう."},
+        {t:"[調]{しら}べている", why:"〜ている becomes 〜てる: [調]{しら}べてる."},
+        {t:"[調]{しら}べなければ", why:"〜なければ becomes 〜なきゃ: [調]{しら}べなきゃ."}
       ]
     },
     {
@@ -5084,10 +5084,10 @@ ICA.addUnit({
       level:2,
       q:"A friend says 「[明日]{あした}、何時だったっけ？」 What is she doing?",
       options:[
-        {t:"Checking something she forgot", ok:true, why:"〜っけ asks to confirm something you knew but can’t remember."},
-        {t:"Telling you what time it is", why:"It ends with ？ and っけ: she is asking."},
-        {t:"Complaining that it is late", why:"〜っけ is not a complaint; it checks a memory."},
-        {t:"Asking what time it is now", why:"だった refers to an arrangement already made, not the present time."}
+        {t:"Checking something she forgot", ok:true, why:"With 〜っけ, you ask someone to confirm something that you knew but can’t remember."},
+        {t:"Telling you what time it is", why:"The sentence ends in っけ and ？, so she’s asking you something."},
+        {t:"Complaining that it is late", why:"〜っけ doesn’t show a complaint. She’s checking something that she can’t remember."},
+        {t:"Asking what time it is now", why:"だった refers to something that you’ve already arranged, not to the time now."}
       ]
     },
     {
@@ -5096,10 +5096,10 @@ ICA.addUnit({
       level:2,
       q:"You invite a colleague to dinner. She says 「すみません、その日はちょっと用事があって……。」 What is the best reply?",
       options:[
-        {t:"「そうですか。じゃあ、また今度。」", ok:true, why:"A reason left unfinished usually means no, and this reply accepts it kindly."},
-        {t:"「よかったです。何時にしましょうか。」", why:"That treats her answer as a yes. ちょっと用事があって…… is a polite refusal."},
-        {t:"「どんな用事ですか。」", why:"Asking for details puts her on the spot. The unfinished reason is enough."},
-        {t:"「ちょっとなら[大丈夫]{だいじょうぶ}ですね。」", why:"ちょっと here softens the refusal; it doesn’t mean she has a little time."}
+        {t:"「そうですか。じゃあ、また今度。」", ok:true, why:"If someone leaves a reason unfinished, it usually means no. This reply accepts it kindly."},
+        {t:"「よかったです。何時にしましょうか。」", why:"With this reply, you’d treat her answer as a yes. But ちょっと用事があって…… is a polite refusal."},
+        {t:"「どんな用事ですか。」", why:"If you ask for details, you put her on the spot. The unfinished reason is enough."},
+        {t:"「ちょっとなら[大丈夫]{だいじょうぶ}ですね。」", why:"ちょっと makes the refusal softer here. It doesn’t mean that she has a little time."}
       ]
     },
     {
@@ -5109,9 +5109,9 @@ ICA.addUnit({
       q:"What is shadowing?",
       options:[
         {t:"Repeating a recording aloud, just behind it", ok:true, why:"You follow the voice like a shadow, copying its sounds and rhythm."},
-        {t:"Reading a text silently many times", why:"That is rereading. Shadowing is spoken, with audio."},
-        {t:"Writing down everything you hear in a recording", why:"That is dictation."},
-        {t:"Listening while asleep", why:"Shadowing needs active attention and speaking."}
+        {t:"Reading a text silently many times", why:"Reading a text again and again is rereading. In shadowing, you speak along with a recording."},
+        {t:"Writing down everything you hear in a recording", why:"Writing down what you hear is called dictation."},
+        {t:"Listening while asleep", why:"You have to pay attention and speak when you shadow, so you can’t do it asleep."}
       ]
     },
     {
@@ -5123,11 +5123,11 @@ ICA.addUnit({
         {
           t:"Use an easier clip with a script",
           ok:true,
-          why:"Shadowing works best with material a little easy for you, after you understand it, and reading along first helps."
+          why:"Shadowing works best if the material is a little easy for you and you already understand it. It also helps to read along first."
         },
-        {t:"Keep trying the same clip for an hour", why:"Long sessions of mumbling don’t help. Make the task easier instead."},
-        {t:"Give up: shadowing doesn’t work", why:"The method needs suitable material; the problem is the clip, not shadowing."},
-        {t:"Shadow it at double speed", why:"Faster makes it harder. Slow it down or choose easier audio."}
+        {t:"Keep trying the same clip for an hour", why:"Mumbling along for a long time doesn’t help. Rodrigo should make the task easier instead."},
+        {t:"Give up: shadowing doesn’t work", why:"Shadowing needs suitable material. The clip is the problem here, not the method."},
+        {t:"Shadow it at double speed", why:"A faster clip would be even harder. He could slow it down or choose easier audio."}
       ]
     },
     {
@@ -5139,11 +5139,11 @@ ICA.addUnit({
         {
           t:"It is promising, but the evidence has limits",
           ok:true,
-          why:"Studies are promising for listening and fluency, but the effect on individual sounds is unclear. That is how the 2024 review and the 2025 study describe it."
+          why:"Studies are promising for listening and fluency, but the effect on individual sounds is unclear. The 2024 review and the 2025 study both describe it this way."
         },
-        {t:"It is proven to give native-like pronunciation", why:"No study shows that. The evidence on individual sounds is inconclusive."},
-        {t:"It works only for children", why:"Studies include adult learners, such as the university students in the 2025 study."},
-        {t:"Research shows it harms listening", why:"The studies point to benefits for listening, with limits."}
+        {t:"It is proven to give native-like pronunciation", why:"No study shows that, and the evidence on individual sounds is inconclusive."},
+        {t:"It works only for children", why:"Some studies are with adults, such as the university students in the 2025 study."},
+        {t:"Research shows it harms listening", why:"The studies suggest that shadowing helps listening, with some limits."}
       ]
     },
     {
@@ -5152,9 +5152,9 @@ ICA.addUnit({
       level:2,
       q:"「わかんない」 is a casual form of which phrase?",
       options:[
-        {t:"わからない", ok:true, why:"In fast casual speech ら becomes ん before な: わからない → わかんない."},
-        {t:"わかった", why:"わかった is the plain past, “I understood”. わかんない is negative."},
-        {t:"わかります", why:"わかります is polite and positive."},
+        {t:"わからない", ok:true, why:"In fast casual speech, ら becomes ん before な: わからない → わかんない."},
+        {t:"わかった", why:"わかった is the plain past, “I understood”. But わかんない is negative."},
+        {t:"わかります", why:"わかります is polite and means “I understand”. But わかんない is negative."},
         {t:"わけない", why:"わけない is a different expression. わかんない comes from わからない."}
       ]
     },
@@ -5164,10 +5164,10 @@ ICA.addUnit({
       level:1,
       q:"What is the total passing score for the JLPT N3?",
       options:[
-        {t:"95 out of 180", ok:true, why:"You also need at least 19 in each scoring section."},
-        {t:"90 out of 180", why:"90 is the N4 passing score."},
-        {t:"80 out of 180", why:"80 is the N5 passing score."},
-        {t:"100 out of 180", why:"The N3 passing score is 95."}
+        {t:"95 out of 180", ok:true, why:"A total of 95 is enough, but you also need at least 19 in each scoring section."},
+        {t:"90 out of 180", why:"For N4, the passing score is 90."},
+        {t:"80 out of 180", why:"For N5, the passing score is 80."},
+        {t:"100 out of 180", why:"You don’t need 100. The N3 passing score is 95."}
       ]
     },
     {
@@ -5176,10 +5176,10 @@ ICA.addUnit({
       level:1,
       q:"How many scoring sections does the N3 have?",
       options:[
-        {t:"Three, each 0–60: Language Knowledge, Reading, Listening", ok:true, why:"At N3, Reading is scored on its own."},
-        {t:"Two: Language Knowledge・Reading (0–120) and Listening (0–60)", why:"That is how N4 and N5 are scored."},
-        {t:"Four: Vocabulary, Grammar, Reading and Listening", why:"Vocabulary and Grammar are scored together at N3."},
-        {t:"One: the total score only, with no sections", why:"There are section minimums, so the sections are scored separately."}
+        {t:"Three, each 0–60: Language Knowledge, Reading, Listening", ok:true, why:"At N3, Reading has its own score, so there are three sections."},
+        {t:"Two: Language Knowledge・Reading (0–120) and Listening (0–60)", why:"N4 and N5 are scored in this way."},
+        {t:"Four: Vocabulary, Grammar, Reading and Listening", why:"At N3, Vocabulary and Grammar are scored together."},
+        {t:"One: the total score only, with no sections", why:"Each section has a minimum score, so the sections are scored separately."}
       ]
     },
     {
@@ -5188,12 +5188,12 @@ ICA.addUnit({
       level:3,
       q:"Cheska passes the N3 with a total of 106. What CEFR level does her score report show for reference?",
       options:[
-        {t:"B1", ok:true, why:"For N3, a total of 104 or more is shown as B1."},
-        {t:"A2", why:"A2 is shown for N3 totals of 95–103."},
-        {t:"B2", why:"B2 is not shown for N3. N3 passes are shown as A2 or B1."},
+        {t:"B1", ok:true, why:"For N3, the report shows B1 if the total is 104 or more."},
+        {t:"A2", why:"For N3, the report shows A2 for totals of 95–103."},
+        {t:"B2", why:"The report never shows B2 for N3. If you pass N3, it shows A2 or B1."},
         {
           t:"No CEFR level: it is only for N1 and N2",
-          why:"Since the December 2025 test, passing score reports at every level show a CEFR level for reference."
+          why:"Since the December 2025 test, score reports for passes at every level show a CEFR level for reference."
         }
       ]
     },
@@ -5206,11 +5206,11 @@ ICA.addUnit({
         {
           t:"Free news in easy Japanese",
           ok:true,
-          why:"It is for foreign residents and children, with no login asked for. Since NHK ONE began in 2025, the site also shows a confirmation screen."
+          why:"The site is for foreign residents and children, and it doesn’t ask you to log in. Since NHK ONE began in 2025, it also shows a confirmation screen."
         },
-        {t:"A paid course for the JLPT", why:"It is a free news site, not a test course."},
-        {t:"Regular news with no furigana", why:"That would be regular news. The easy site rewrites news in easy Japanese."},
-        {t:"Only video, with no text", why:"It is a text news site; reviews describe audio and furigana as well."}
+        {t:"A paid course for the JLPT", why:"This is a free news site. It isn’t a course for a test."},
+        {t:"Regular news with no furigana", why:"You’d find that on a regular news site. This one rewrites the news in easy Japanese."},
+        {t:"Only video, with no text", why:"The site has news texts, and reviews say that it also has audio and furigana."}
       ]
     },
     {
@@ -5219,10 +5219,10 @@ ICA.addUnit({
       level:2,
       q:"A news sentence reads 「[警察]{けいさつ}によると、けがをした人はいないということです。」 Which part shows the source?",
       options:[
-        {t:"[警察]{けいさつ}によると", ok:true, why:"〜によると names where the information comes from: the police."},
-        {t:"けがをした人は", why:"That is the topic of the report, not the source."},
+        {t:"[警察]{けいさつ}によると", ok:true, why:"〜によると tells you where the information comes from, and here it’s the police."},
+        {t:"けがをした人は", why:"けがをした人は is the topic of the report. It doesn’t tell you the source."},
         {t:"いない", why:"いない gives the fact itself: nobody was hurt."},
-        {t:"ということです", why:"ということです marks the sentence as reported, but the source itself is named by 〜によると."}
+        {t:"ということです", why:"ということです shows that the information is reported, but 〜によると names the source."}
       ]
     },
     {
@@ -5231,10 +5231,10 @@ ICA.addUnit({
       level:1,
       q:"What is extensive reading (多読)?",
       options:[
-        {t:"Reading many easy texts, for meaning and pleasure", ok:true, why:"Easy books, a lot of them, without stopping for every word."},
-        {t:"Reading one hard text slowly, word by word", why:"That is intensive reading."},
-        {t:"Reading aloud along with a recording", why:"That is close to reading along or shadowing."},
-        {t:"Reading only the official JLPT sample questions", why:"Sample questions show formats; extensive reading is about volume."}
+        {t:"Reading many easy texts, for meaning and pleasure", ok:true, why:"In extensive reading, you read a lot of easy books and don’t stop for every word."},
+        {t:"Reading one hard text slowly, word by word", why:"Reading slowly, word by word, is intensive reading."},
+        {t:"Reading aloud along with a recording", why:"If you read aloud with a recording, you’re reading along or almost shadowing."},
+        {t:"Reading only the official JLPT sample questions", why:"Sample questions show you the formats. For extensive reading, you need to read a lot."}
       ]
     },
     {
@@ -5246,11 +5246,11 @@ ICA.addUnit({
         {
           t:"You can read them online or as PDFs",
           ok:true,
-          why:"They can be read online or downloaded, and some have audio. Before you share or copy one, check the notice in that book."
+          why:"You can read them online or download them, and some have audio. Before you share or copy one, check the notice in that book."
         },
-        {t:"You must buy a membership to read them", why:"The free books are free to read; no purchase is needed."},
-        {t:"They exist only at N1 level", why:"They start at the starter level, with many easy books."},
-        {t:"They are only sold as printed books in stores", why:"The free books are on the website, to read online or download as PDFs."}
+        {t:"You must buy a membership to read them", why:"The free books don’t cost anything, so you don’t have to buy a membership."},
+        {t:"They exist only at N1 level", why:"The books begin at the starter level, and many of them are easy."},
+        {t:"They are only sold as printed books in stores", why:"You can find the free books on the website and read them online or download them as PDFs."}
       ]
     },
     {
@@ -5262,14 +5262,14 @@ ICA.addUnit({
         {
           t:"Start Academic Japanese, Unit 5, and keep reviewing",
           ok:true,
-          why:"The Academic Japanese units assume about N3–N2, and Unit 5 starts with the styles used in reports. Daily review and reading keep what she has learned."
+          why:"The Academic Japanese units are for people at about N3–N2, and Unit 5 starts with the styles used in reports. With daily review and reading, she’ll also keep what she’s learned."
         },
         {
           t:"Wait until she passes N1 before any academic Japanese",
-          why:"Not needed: the units assume roughly N3–N2, and academic Japanese is a register, not a JLPT level."
+          why:"She doesn’t need N1 for this. The units are for people at roughly N3–N2, and academic Japanese is a register, not a JLPT level."
         },
-        {t:"Stop reviewing kanji, since she passed N3", why:"Spaced review keeps what she has learned; stopping lets it fade."},
-        {t:"Only take practice tests", why:"Practice tests show formats, but they don’t teach report writing."}
+        {t:"Stop reviewing kanji, since she passed N3", why:"Spaced review helps her to keep what she’s learned. If she stops, she’ll slowly forget it."},
+        {t:"Only take practice tests", why:"Practice tests show her the formats, but they don’t teach her to write reports."}
       ]
     },
     {
@@ -5278,10 +5278,10 @@ ICA.addUnit({
       level:2,
       q:"How long is the N3 Language Knowledge (Grammar)・Reading section?",
       options:[
-        {t:"70 minutes", ok:true, why:"It holds the grammar items and all four reading item types."},
-        {t:"30 minutes", why:"30 minutes is the Vocabulary section."},
-        {t:"55 minutes", why:"55 minutes is the N4 Grammar・Reading section."},
-        {t:"105 minutes", why:"105 minutes is the combined N2 Language Knowledge・Reading section."}
+        {t:"70 minutes", ok:true, why:"The section has the grammar items and all four types of reading items."},
+        {t:"30 minutes", why:"The Vocabulary section takes 30 minutes."},
+        {t:"55 minutes", why:"The N4 Grammar・Reading section takes 55 minutes."},
+        {t:"105 minutes", why:"At N2, Language Knowledge and Reading are one section, and it takes 105 minutes."}
       ]
     },
     {
@@ -5290,16 +5290,16 @@ ICA.addUnit({
       level:2,
       q:"Ms. Fujiwara will look at Rodrigo’s drawings. Which request should his email use?",
       options:[
-        {t:"ぜひご[覧]{らん}ください。", ok:true, why:"ご[覧]{らん}になる is respectful, for the other person’s looking, and ご[覧]{らん}ください is its request form."},
+        {t:"ぜひご[覧]{らん}ください。", ok:true, why:"ご[覧]{らん}になる is respectful, so it’s for the other person’s looking. To make a request, use ご[覧]{らん}ください."},
         {
           t:"ぜひ[拝見]{はいけん}してください。",
-          why:"✗ Wrong keigo. [拝見]{はいけん}する is humble, for your own looking. Asking her to [拝見]{はいけん}する lowers her, though a back-translation would look fine."
+          why:"[拝見]{はいけん}する is humble, so it’s for your own looking. Asking her to [拝見]{はいけん}する lowers her, though a back-translation would look fine."
         },
         {
           t:"ぜひ[拝見]{はいけん}になってください。",
-          why:"✗ Not a real form. 〜になる is a respectful pattern, but it can’t be added to the humble [拝見]{はいけん}. The respectful verb is ご[覧]{らん}になる."
+          why:"This form doesn’t exist. 〜になる is a respectful pattern, but you can’t add it to the humble [拝見]{はいけん}. The respectful verb is ご[覧]{らん}になる."
         },
-        {t:"ぜひ見てくれ。", why:"見てくれ is a blunt casual command, used only with close friends or juniors, never in a business email."}
+        {t:"ぜひ見てくれ。", why:"見てくれ is a blunt, casual command. You’d only say it to close friends or juniors, never in a business email."}
       ]
     },
     {
@@ -5311,14 +5311,14 @@ ICA.addUnit({
         {
           t:"さん shows no gender, so the app guessed “Mr.”",
           ok:true,
-          why:"さん is used for men and women, and English needs “Mr.” or “Ms.”, so the app had to guess."
+          why:"People use さん for men and women. English needs “Mr.” or “Ms.”, so the app had to guess."
         },
         {
           t:"The app read the name [平川]{ひらかわ} with the wrong sounds",
-          why:"“Hirakawa” is the right reading here. The problem is the gender the app added."
+          why:"“Hirakawa” is the right reading here. The app’s mistake is the gender that it added."
         },
-        {t:"から means “to”, so Aoi was the one called", why:"から marks where the call came from: Hirakawa-san called."},
-        {t:"電話がありました means “there is a phone”", why:"電話がありました means a call came: someone called."}
+        {t:"から means “to”, so Aoi was the one called", why:"から tells you who the call came from. Hirakawa-san was the one who called."},
+        {t:"電話がありました means “there is a phone”", why:"電話がありました means that a call came, so someone called."}
       ]
     },
     {
@@ -5327,13 +5327,13 @@ ICA.addUnit({
       level:2,
       q:"At a convenience store, the clerk asks 「[袋]{ふくろ}はご[利用]{りよう}ですか。」 Cheska answers 「[結構]{けっこう}です。」 What has she said?",
       options:[
-        {t:"No, thank you", ok:true, why:"As an answer to an offer, [結構]{けっこう}です is a polite no: she doesn’t want a bag."},
+        {t:"No, thank you", ok:true, why:"When someone offers you something, [結構]{けっこう}です is a polite no. She doesn’t want a bag."},
         {
           t:"Yes, that would be fine",
-          why:"[結構]{けっこう}です can mean “that’s fine”, but as an answer to an offer it is a polite no. The situation decides, which is why tools get it wrong."
+          why:"[結構]{けっこう}です can mean “that’s fine”, but as an answer to an offer, it’s a polite no. The meaning depends on the situation, so tools often get it wrong."
         },
-        {t:"A large one, please", why:"Nothing about size is said. [結構]{けっこう}です declines the bag."},
-        {t:"She will decide after paying", why:"[結構]{けっこう}です is a clear answer, not a delay: no bag."}
+        {t:"A large one, please", why:"Cheska doesn’t say anything about the size. With [結構]{けっこう}です, she says that she doesn’t want a bag."},
+        {t:"She will decide after paying", why:"Cheska has already decided. [結構]{けっこう}です is a clear answer, and it means no bag."}
       ]
     },
     {
@@ -5345,19 +5345,19 @@ ICA.addUnit({
         {
           t:"It catches a changed meaning, but misses politeness and keigo",
           ok:true,
-          why:"Politeness and keigo disappear on the way back into English, so a wrong level can come back looking fine."
+          why:"Politeness and keigo disappear on the way back into English, so the level can be wrong and still come back looking fine."
         },
         {
           t:"It catches every error, as long as you use two different tools",
-          why:"Even with two tools, a bad translation can come back looking good (Somers, 2005). It is a rough check of meaning."
+          why:"Even with two tools, a bad translation can come back looking good (Somers, 2005). You can only use it as a rough check of the meaning."
         },
         {
           t:"It catches keigo errors, but it can’t catch changes in meaning",
-          why:"The opposite: it can show a changed meaning, but keigo is lost in English, so it can’t catch keigo errors."
+          why:"Back-translation can show you that the meaning has changed. But keigo gets lost in English, so you won’t see keigo errors."
         },
         {
           t:"It catches spelling mistakes only, not grammar or meaning",
-          why:"Comparing meanings is exactly what it does. Spelling is a different check."
+          why:"Back-translation lets you compare meanings. You need a different check for spelling."
         }
       ]
     },
@@ -5370,19 +5370,19 @@ ICA.addUnit({
         {
           t:"He may do well with the tool and worse without it",
           ok:true,
-          why:"He practices accepting corrections, not writing. Hints, then fixing it himself, would help."
+          why:"Rodrigo practices accepting corrections, but he doesn’t practice writing. It would help him to get hints and then fix the mistakes himself."
         },
         {
           t:"The chatbot may stop helping once it notices the copying",
-          why:"Chatbots don’t refuse for that. The risk is to his learning, not to the tool."
+          why:"Chatbots don’t stop helping because of that. Rodrigo should think about his own learning."
         },
         {
           t:"His diary entries will become too short to be useful",
-          why:"Length isn’t the problem. Copying means he never works out the corrections himself."
+          why:"The length of his diary isn’t the problem. If he copies, he never works out the corrections himself."
         },
         {
           t:"None, since corrected sentences are learned by reading them",
-          why:"Seeing a right answer once is not the same as producing it. That is why the routine starts with trying first."
+          why:"If you see a right answer once, you can’t always produce it yourself. So the routine starts with trying first."
         }
       ]
     },
@@ -5395,19 +5395,19 @@ ICA.addUnit({
         {
           t:"“Tell me which sentences have mistakes, but don’t fix them.”",
           ok:true,
-          why:"The tool points to the problems, and the learner does the fixing, which is where the learning happens."
+          why:"The tool points to the problems, and the learner fixes them. Fixing the mistakes yourself is the part you learn from."
         },
         {
           t:"“Rewrite my paragraph in natural, polite Japanese for me.”",
-          why:"The tool does all the writing. The learner sees a good version but practices nothing."
+          why:"The tool does all the writing. The learner sees a good version but doesn’t practice anything."
         },
         {
           t:"“Translate my English email into polite business Japanese.”",
-          why:"The tool writes the Japanese. Useful for the gist, but the learner hasn’t produced anything."
+          why:"The tool writes the Japanese. That can help with the gist, but the learner hasn’t produced anything."
         },
         {
           t:"“Write five sentences about my weekend for me to learn by heart.”",
-          why:"Learning someone else’s sentences about your weekend skips the step of making your own."
+          why:"If learners memorize someone else’s sentences about their weekend, they never get to make their own."
         }
       ]
     },
@@ -5420,17 +5420,17 @@ ICA.addUnit({
         {
           t:"Cover or crop her details, or type only the sentences she needs",
           ok:true,
-          why:"She gets her explanation without sending her ID details to the company."
+          why:"Cheska gets her explanation, and the company doesn’t get her ID details."
         },
         {
           t:"Send the photo as it is, because chatbots delete images at once",
-          why:"Whether uploads are kept, reviewed or used for training depends on the service and settings. Don’t assume they vanish."
+          why:"The service and its settings decide whether uploads are kept, reviewed or used for training. Don’t assume that they disappear."
         },
         {
           t:"Send it as it is, because the letter is about her and nobody else",
-          why:"Her own ID details still need protecting. Japan’s privacy commission advised users to weigh the risk before entering personal information."
+          why:"Cheska should protect her own ID details too. Japan’s privacy commission advised users to weigh the risk before they enter personal information."
         },
-        {t:"Translate it into English first, then paste the whole letter", why:"A translation still contains her name, address and card number."}
+        {t:"Translate it into English first, then paste the whole letter", why:"The translation would still contain her name, address and card number."}
       ]
     },
     {
@@ -5442,13 +5442,13 @@ ICA.addUnit({
         {
           t:"あなた can sound rude to a teacher; use 先生 or no word",
           ok:true,
-          why:"Japanese uses the person’s name and title, or leaves “you” out. For example: 先生は[週末]{しゅうまつ}、何をなさいましたか。"
+          why:"In Japanese, you use the person’s name and title, or you leave “you” out. For example: 先生は[週末]{しゅうまつ}、何をなさいましたか。"
         },
-        {t:"[週末]{しゅうまつ} is too formal a word to use with a teacher", why:"[週末]{しゅうまつ} is an ordinary word, fine with anyone. The problem is あなた."},
-        {t:"The verb must be in plain form when you ask a teacher", why:"The opposite: with a teacher, polite or respectful forms are right."},
+        {t:"[週末]{しゅうまつ} is too formal a word to use with a teacher", why:"[週末]{しゅうまつ} is an ordinary word that you can use with anyone. The problem is あなた."},
+        {t:"The verb must be in plain form when you ask a teacher", why:"With a teacher, you need polite or respectful forms, so the plain form would be wrong."},
         {
           t:"Nothing: あなた is the most polite word for “you”",
-          why:"あなた sounds distant, and to a teacher it can sound rude. This is a common translated-sounding error."
+          why:"あなた sounds distant, and it can sound rude to a teacher. You often see this mistake in translated sentences."
         }
       ]
     },
@@ -5461,19 +5461,19 @@ ICA.addUnit({
         {
           t:"It sees only the sentence, not who will read it",
           ok:true,
-          why:"The level depends on the relationship (a friend, a landlord, a company), which the tool can’t see."
+          why:"The right level depends on who will read it (a friend, a landlord, a company), and the tool can’t see that."
         },
         {
           t:"Japanese has only one polite level for all readers",
-          why:"Japanese has several levels: casual, です・ます and keigo. Choosing between them is the problem."
+          why:"Japanese has several levels: casual, です・ます and keigo. The tool’s problem is choosing between them."
         },
         {
           t:"Polite Japanese can’t be translated into English",
-          why:"It can be translated, but the politeness mostly disappears in English, which is a different problem."
+          why:"You can translate it, but most of the politeness disappears in English. That’s a different problem."
         },
         {
           t:"Translation tools only ever produce casual Japanese",
-          why:"Tools produce different levels. The trouble is that they can’t know which one fits."
+          why:"Tools can produce different levels, but they can’t know which one fits."
         }
       ]
     },
@@ -5486,19 +5486,19 @@ ICA.addUnit({
         {
           t:"Only that it understood him, not that his pronunciation was right",
           ok:true,
-          why:"Speech recognition can understand speech with errors in it. Comparing himself with real recordings gives him real feedback."
+          why:"Speech recognition can understand you even if you make mistakes. Rodrigo can get better feedback by comparing himself with real recordings."
         },
         {
           t:"His pronunciation is now good enough for any Japanese listener",
-          why:"Being understood by a machine is not the same as sounding natural to people."
+          why:"A machine can understand him even if he doesn’t sound natural to people."
         },
         {
           t:"He no longer needs to compare himself with real recordings",
-          why:"Comparing with real recordings, as in shadowing, is still the best feedback he has."
+          why:"Rodrigo still gets the best feedback when he compares himself with real recordings, as in shadowing."
         },
         {
           t:"Voice mode corrects pronunciation, so any mistakes were fixed",
-          why:"Understanding him is not correcting him. Unless he asks, it may not mention his pronunciation at all."
+          why:"The chatbot understood him, but it didn’t correct him. Unless he asks, it may not mention his pronunciation at all."
         }
       ]
     },
@@ -5508,10 +5508,10 @@ ICA.addUnit({
       level:1,
       q:"Which ending gives the writer’s own view in the softest way?",
       options:[
-        {t:"〜のではないだろうか", ok:true, why:"It looks like a question, but in an essay it states the writer’s view gently."},
-        {t:"〜と言われている", why:"This reports what people in general say, not the writer’s own view."},
-        {t:"〜べきだ", why:"This is the writer’s view, but a strong one: “should”."},
-        {t:"〜という人もいる", why:"This reports what some people say."}
+        {t:"〜のではないだろうか", ok:true, why:"〜のではないだろうか looks like a question, but in an essay it states the writer’s view gently."},
+        {t:"〜と言われている", why:"〜と言われている reports what people in general say, not the writer’s own view."},
+        {t:"〜べきだ", why:"〜べきだ does give the writer’s view, but it’s a strong one: “should”."},
+        {t:"〜という人もいる", why:"〜という人もいる reports what some people say."}
       ]
     },
     {
@@ -5523,11 +5523,11 @@ ICA.addUnit({
         {
           t:"パン屋は…[閉]{し}めるそうだ (The bakery will close, I hear.)",
           ok:true,
-          why:"The topic is パン屋は and the main verb is at the end. Everything before パン屋 describes which bakery."
+          why:"The topic is パン屋は, and the main verb is at the end. Everything before パン屋 tells you which bakery it is."
         },
-        {t:"[祖母]{そぼ}が…[通]{かよ}っている (My grandmother goes there.)", why:"That clause describes the bakery. It is not the main statement."},
-        {t:"[祖母]{そぼ}は…[閉]{し}める (My grandmother will close it.)", why:"The grandmother is not the one closing the store. が goes with [通]{かよ}っている."},
-        {t:"[近所]{きんじょ}の…パン屋 (A bakery nearby.)", why:"That is only the topic, without the main verb."}
+        {t:"[祖母]{そぼ}が…[通]{かよ}っている (My grandmother goes there.)", why:"These words only describe the bakery. They aren’t the main statement."},
+        {t:"[祖母]{そぼ}は…[閉]{し}める (My grandmother will close it.)", why:"The grandmother isn’t closing the store. Her が goes with [通]{かよ}っている."},
+        {t:"[近所]{きんじょ}の…パン屋 (A bakery nearby.)", why:"You’ve found only the topic. The skeleton needs the main verb too."}
       ]
     },
     {
@@ -5536,10 +5536,10 @@ ICA.addUnit({
       level:2,
       q:"「この[辞書]{じしょ}は[便利]{べんり}だ。（　）、少し重い。」 Which connector fits?",
       options:[
-        {t:"ただ", ok:true, why:"ただ (but, only) adds a small drawback: handy, but a little heavy. ただし would bring a rule or condition instead."},
-        {t:"たとえば", why:"たとえば introduces an example, and “heavy” is not an example of “handy”."},
-        {t:"そのため", why:"そのため gives a result. Being handy doesn’t make it heavy."},
-        {t:"つまり", why:"つまり restates the same idea; “heavy” is a different point."}
+        {t:"ただ", ok:true, why:"ただ (but, only) adds a small drawback. The dictionary is handy, but a little heavy. ただし would add a rule or a condition instead."},
+        {t:"たとえば", why:"たとえば introduces an example, but “heavy” isn’t an example of “handy”."},
+        {t:"そのため", why:"そのため gives a result, but the dictionary isn’t heavy because it’s handy."},
+        {t:"つまり", why:"つまり restates the same idea, but “heavy” is a different point."}
       ]
     },
     {
@@ -5548,10 +5548,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「[要]{よう}[予約]{よやく}」 on a notice mean?",
       options:[
-        {t:"You need to book", ok:true, why:"[要]{よう} means “needed”: a booking is needed."},
-        {t:"No booking needed", why:"That would be [予約]{よやく}[不要]{ふよう}."},
-        {t:"Bookings are full", why:"Full would be [満員]{まんいん} or [定員]{ていいん}に[達]{たっ}しました."},
-        {t:"Booking by phone only", why:"The way to book isn’t given; only that you must."}
+        {t:"You need to book", ok:true, why:"[要]{よう} means “needed”, so you need a booking."},
+        {t:"No booking needed", why:"If you didn’t need a booking, the notice would say [予約]{よやく}[不要]{ふよう}."},
+        {t:"Bookings are full", why:"If it were full, the notice would say [満員]{まんいん} or [定員]{ていいん}に[達]{たっ}しました."},
+        {t:"Booking by phone only", why:"The notice doesn’t tell you how to book. It only says that you must."}
       ]
     },
     {
@@ -5560,10 +5560,10 @@ ICA.addUnit({
       level:2,
       q:"A notice says 「料金：[大人]{おとな}500円　中学生以下300円」. A father comes with his son, who is in junior high school. How much do they pay?",
       options:[
-        {t:"800 yen", ok:true, why:"以下 includes the level named: junior high school students pay 300 yen. 500 + 300 = 800."},
+        {t:"800 yen", ok:true, why:"以下 includes the level that it names, so junior high school students pay 300 yen: 500 + 300 = 800."},
         {t:"1,000 yen", why:"The son pays the 中学生以下 price, not the adult price."},
-        {t:"500 yen", why:"Both pay: the son’s 300 yen too."},
-        {t:"600 yen", why:"That would be two children. The father pays 500 yen."}
+        {t:"500 yen", why:"You’ve only counted the father. The son pays 300 yen too."},
+        {t:"600 yen", why:"You’ve counted two children. The father pays 500 yen."}
       ]
     },
     {
@@ -5572,10 +5572,10 @@ ICA.addUnit({
       level:2,
       q:"In a brochure, where does the deciding information usually hide?",
       options:[
-        {t:"In the notes marked ※", ok:true, why:"The table gives the candidates; the notes (※, のみ, ただし) often decide between them."},
-        {t:"In the title at the top", why:"The title names the brochure, not the conditions."},
-        {t:"In the first line of text", why:"The first line usually gives the sign-up information, not the conditions that decide."},
-        {t:"In the pictures and photos", why:"Pictures rarely hold the conditions a question asks about."}
+        {t:"In the notes marked ※", ok:true, why:"The table shows you which options are possible, and the notes (※, のみ, ただし) often decide between them."},
+        {t:"In the title at the top", why:"The title names the brochure. It doesn’t give the conditions."},
+        {t:"In the first line of text", why:"The first line usually tells you how to sign up. The conditions that decide are somewhere else."},
+        {t:"In the pictures and photos", why:"Pictures rarely show the conditions that a question asks about."}
       ]
     },
     {
@@ -5584,10 +5584,10 @@ ICA.addUnit({
       level:2,
       q:"Before a listening item, you read the question 「男の人はどうして[遅]{おく}れましたか」. What are you listening for?",
       options:[
-        {t:"A reason, which may come after [実]{じつ}は", ok:true, why:"どうして asks for a reason, and the real one often follows [実]{じつ}は or でも."},
-        {t:"A time", why:"A time would be asked with 何時."},
-        {t:"A place", why:"A place would be asked with どこ."},
-        {t:"The man’s opinion of the meeting", why:"That would be a gist question about his view."}
+        {t:"A reason, which may come after [実]{じつ}は", ok:true, why:"どうして asks for a reason, and you often hear the real one after [実]{じつ}は or でも."},
+        {t:"A time", why:"For a time, the question would use 何時."},
+        {t:"A place", why:"For a place, the question would use どこ."},
+        {t:"The man’s opinion of the meeting", why:"A question about the man’s opinion would be a gist question. This one asks どうして."}
       ]
     },
     {
@@ -5596,10 +5596,10 @@ ICA.addUnit({
       level:2,
       q:"A colleague says 「お先に[失礼]{しつれい}します。」 as she leaves. Which reply fits?",
       options:[
-        {t:"お[疲]{つか}れさまでした。", ok:true, why:"This is the usual reply when a colleague leaves work before you."},
-        {t:"いただきます。", why:"That is said before eating."},
-        {t:"いらっしゃいませ。", why:"That welcomes customers into a store."},
-        {t:"はい、[失礼]{しつれい}しました。", why:"That repeats her words and sounds like an apology."}
+        {t:"お[疲]{つか}れさまでした。", ok:true, why:"You usually say this when a colleague leaves work before you."},
+        {t:"いただきます。", why:"You say いただきます before you eat."},
+        {t:"いらっしゃいませ。", why:"Store staff say いらっしゃいませ to welcome customers."},
+        {t:"はい、[失礼]{しつれい}しました。", why:"With this reply, you’d repeat her words, and it would sound like an apology."}
       ]
     },
     {
@@ -5608,10 +5608,10 @@ ICA.addUnit({
       level:3,
       q:"In a quick-response item you hear 「この[資料]{しりょう}、コピーしておきましょうか。」 Which reply fits?",
       options:[
-        {t:"あ、お[願]{ねが}いします。", ok:true, why:"It is an offer, and this accepts it."},
-        {t:"はい、コピーしておきました。", why:"That says you already did it; the speaker is offering to do it."},
-        {t:"コピーしておいてあげます。", why:"That offers to do it yourself: the direction is wrong."},
-        {t:"コピーは[資料]{しりょう}です。", why:"This repeats words from the remark but means nothing here."}
+        {t:"あ、お[願]{ねが}いします。", ok:true, why:"The speaker offers to copy the documents, and this reply accepts the offer."},
+        {t:"はい、コピーしておきました。", why:"This reply says that you’ve already copied them. But the speaker is offering to do it."},
+        {t:"コピーしておいてあげます。", why:"With this reply, you’d offer to do it yourself. But the speaker is the one who’s offering."},
+        {t:"コピーは[資料]{しりょう}です。", why:"This reply repeats words from the remark, but it doesn’t make sense here."}
       ]
     },
     {
@@ -5620,10 +5620,10 @@ ICA.addUnit({
       level:1,
       q:"Which filler points to something the speaker and listener both know (“you know”)?",
       options:[
-        {t:"ほら", ok:true, why:"ほら、駅前の新しい店: “you know, the new store by the station”."},
-        {t:"えーと", why:"えーと is thinking time."},
-        {t:"あのう", why:"あのう is polite hesitation, often before a request."},
-        {t:"まあ", why:"まあ softens: “well, more or less”."}
+        {t:"ほら", ok:true, why:"ほら、駅前の新しい店 means “you know, the new store by the station”."},
+        {t:"えーと", why:"えーと shows that the speaker is thinking."},
+        {t:"あのう", why:"あのう shows polite hesitation, often before a request."},
+        {t:"まあ", why:"まあ makes an opinion softer, like “well, more or less”."}
       ]
     },
     {
@@ -5633,9 +5633,9 @@ ICA.addUnit({
       q:"A friend tells you a long story, and you say 「うん、うん」 many times. What do you show?",
       options:[
         {t:"That you are following", ok:true, why:"うん as aizuchi means “I’m listening”, not “I agree”."},
-        {t:"That you agree with everything", why:"Aizuchi show attention; agreement comes from what you say next."},
-        {t:"That you want her to stop", why:"That would need different words, or silence."},
-        {t:"That you didn’t understand", why:"Not understanding would be ん？ or え？ with a rising voice."}
+        {t:"That you agree with everything", why:"Aizuchi show that you’re paying attention. What you say next shows whether you agree."},
+        {t:"That you want her to stop", why:"To stop her, you’d need different words, or silence."},
+        {t:"That you didn’t understand", why:"If you didn’t understand, you’d say ん？ or え？ with a rising voice."}
       ]
     },
     {
@@ -5644,10 +5644,10 @@ ICA.addUnit({
       level:2,
       q:"A colleague asks you to work on Sunday. Which answer is the softest refusal?",
       options:[
-        {t:"すみません、日曜日はちょっと……。", ok:true, why:"ちょっと with an unfinished sentence is the usual soft no."},
-        {t:"日曜日は、いやです。", why:"いや is a strong, personal refusal."},
+        {t:"すみません、日曜日はちょっと……。", ok:true, why:"ちょっと in an unfinished sentence is the usual soft no."},
+        {t:"日曜日は、いやです。", why:"With いや, you’d refuse in a strong, personal way."},
         {t:"いいえ、日曜日は[働]{はたら}きません。", why:"A plain いいえ to a request can sound cold."},
-        {t:"はい、日曜日は[大丈夫]{だいじょうぶ}です。", why:"That is a yes."}
+        {t:"はい、日曜日は[大丈夫]{だいじょうぶ}です。", why:"This answer says yes, so you’d have to work on Sunday."}
       ]
     },
     {
@@ -5656,10 +5656,10 @@ ICA.addUnit({
       level:2,
       q:"Why is it safer to write short, simple English before you use a translation tool?",
       options:[
-        {t:"The tool has to guess less", ok:true, why:"Short sentences with clear subjects and no idioms leave fewer gaps to guess."},
-        {t:"Tools can’t translate long sentences at all", why:"They can; they just make more wrong guesses."},
+        {t:"The tool has to guess less", ok:true, why:"If your sentences are short, with clear subjects and no idioms, the tool doesn’t have to guess so much."},
+        {t:"Tools can’t translate long sentences at all", why:"Tools can translate long sentences, but they make more wrong guesses."},
         {t:"Japanese has no long sentences", why:"Japanese has long sentences too."},
-        {t:"Short sentences are always more polite", why:"Length doesn’t decide politeness."}
+        {t:"Short sentences are always more polite", why:"Short sentences aren’t always more polite. The length doesn’t decide that."}
       ]
     },
     {
@@ -5668,10 +5668,10 @@ ICA.addUnit({
       level:2,
       q:"A chatbot says: “The only reading of 生物 is せいぶつ.” What is the best next step?",
       options:[
-        {t:"Look it up in a dictionary", ok:true, why:"A dictionary shows both せいぶつ and なまもの. “Only” is a sign to check."},
-        {t:"Ask the chatbot “Are you sure?”", why:"Asking again is not a check: it may simply repeat or change its answer."},
-        {t:"Accept it, because chatbots are trained on a lot of text", why:"Confident errors happen; that is why you check."},
-        {t:"Ask a second chatbot and take the majority", why:"Two tools can share the same error. A dictionary is the real check."}
+        {t:"Look it up in a dictionary", ok:true, why:"A dictionary shows both せいぶつ and なまもの. When a chatbot says “only”, it’s a good idea to check."},
+        {t:"Ask the chatbot “Are you sure?”", why:"Asking again doesn’t check anything. The chatbot may just repeat its answer or change it."},
+        {t:"Accept it, because chatbots are trained on a lot of text", why:"Chatbots can make mistakes and still sound confident, so you have to check."},
+        {t:"Ask a second chatbot and take the majority", why:"Two tools can make the same mistake. You need a dictionary to be sure."}
       ]
     },
     {
@@ -5680,10 +5680,10 @@ ICA.addUnit({
       level:1,
       q:"In an easy-news article, where are the main facts (who, what, where) usually found?",
       options:[
-        {t:"In the headline and first sentence", ok:true, why:"News puts the main facts first, then details and a comment."},
-        {t:"In the last sentence or two", why:"The end usually holds a comment or extra detail."},
-        {t:"Only in the photo caption under it", why:"The text itself gives the facts first."},
-        {t:"In a comment from someone interviewed", why:"The comment comes after the facts."}
+        {t:"In the headline and first sentence", ok:true, why:"News articles put the main facts first. Details and a comment come after that."},
+        {t:"In the last sentence or two", why:"At the end, you usually find a comment or an extra detail."},
+        {t:"Only in the photo caption under it", why:"You don’t need the photo caption for this, because the text itself gives the facts first."},
+        {t:"In a comment from someone interviewed", why:"The comment comes later, after the facts."}
       ]
     },
     {
@@ -5693,9 +5693,9 @@ ICA.addUnit({
       q:"「図書館に来た小学生は「楽しいです」と話していました。」 What does this sentence give?",
       options:[
         {t:"A comment from a person", ok:true, why:"〜と話していました reports what someone said."},
-        {t:"The source of the facts", why:"A source is named with 〜によると."},
-        {t:"The writer’s opinion", why:"News reports comments; it doesn’t give the writer’s view."},
-        {t:"A rule for readers", why:"No rule is given."}
+        {t:"The source of the facts", why:"To name a source, the news uses 〜によると."},
+        {t:"The writer’s opinion", why:"The news reports what other people say. It doesn’t give the writer’s own view."},
+        {t:"A rule for readers", why:"The sentence doesn’t tell readers to do anything."}
       ]
     },
     {
@@ -5704,10 +5704,10 @@ ICA.addUnit({
       level:2,
       q:"Toby passes the N3 with a total of 98. What CEFR level does his score report show for reference?",
       options:[
-        {t:"A2", ok:true, why:"For N3, a total of 95–103 is shown as A2."},
-        {t:"B1", why:"B1 needs 104 or more at N3."},
-        {t:"B2", why:"B2 is not shown for N3."},
-        {t:"None: he passed only just", why:"Every pass at N3 shows a CEFR level for reference."}
+        {t:"A2", ok:true, why:"For N3, the report shows A2 if the total is 95–103."},
+        {t:"B1", why:"For B1 at N3, Toby would need 104 or more."},
+        {t:"B2", why:"The report never shows B2 for N3."},
+        {t:"None: he passed only just", why:"Even with a low passing score, the N3 report shows a CEFR level for reference."}
       ]
     }
   ]

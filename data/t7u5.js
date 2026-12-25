@@ -211,15 +211,15 @@ ICA.addUnit({
           options:[
             {
               t:"The app had secretly recorded which of its users were soldiers",
-              why:"Nothing suggests this. The pattern came from the places, not from a list of jobs."
+              why:"Nothing suggests that the app had a list of jobs. The pattern came from the places on the map."
             },
             {
               t:"The combined routes stood out where few others exercised",
               ok:true,
-              why:"Yes. In a dark area, a few bright lines stand out. The routes together said what no single run said."
+              why:"In a dark area, a few bright lines stand out. All the routes together showed something that no single run could show."
             },
-            {t:"Hackers had broken into the app and published the routes", why:"The company published the map itself."},
-            {t:"The bases had put their own addresses on the map", why:"The shapes appeared because people ran there with trackers."}
+            {t:"Hackers had broken into the app and published the routes", why:"Nobody broke in. The company published the map itself."},
+            {t:"The bases had put their own addresses on the map", why:"The bases gave no addresses. Their shapes appeared because people ran there with trackers."}
           ]
         },
         {
@@ -229,15 +229,15 @@ ICA.addUnit({
           q:"Is this watching, recording or predicting?",
           buckets:["Watching", "Recording", "Predicting"],
           items:[
-            {t:"A teacher looks around the room during a test", b:0, why:"The teacher sees, and nothing is saved."},
-            {t:"A parking garage keeps photos of license plates for a month", b:1, why:"The photos are saved and can be searched later."},
+            {t:"A teacher looks around the room during a test", b:0, why:"The teacher sees the students, but nothing is saved."},
+            {t:"A parking garage keeps photos of license plates for a month", b:1, why:"The garage saves the photos, so someone can search them later."},
             {
               t:"An online store shows baby clothes to someone it thinks is pregnant",
               b:2,
               why:"The store acts on a guess about something the customer never told it."
             },
-            {t:"A neighbor waves when you leave for work", b:0, why:"The neighbor sees you, and no file exists."},
-            {t:"A phone saves a list of the places you visited", b:1, why:"It is a history of what happened."},
+            {t:"A neighbor waves when you leave for work", b:0, why:"The neighbor sees you, but there’s no file about it."},
+            {t:"A phone saves a list of the places you visited", b:1, why:"The list is a history of where you’ve been."},
             {t:"An insurer’s system gives a driver a “likely to crash” score", b:2, why:"The score is about the future, so it can only be a guess."}
           ]
         },
@@ -249,14 +249,14 @@ ICA.addUnit({
           options:[
             {
               t:"Computers can now read the private thoughts of anyone who clicks on pages",
-              why:"The model made guesses that were sometimes wrong. That is far from reading thoughts."
+              why:"The model made guesses, and some of them were wrong. That’s far from reading thoughts."
             },
             {
               t:"The volunteers had published their religion by mistake",
-              why:"The point is that the model worked from likes, which say nothing direct about religion."
+              why:"The model worked only from likes, which say nothing direct about religion."
             },
-            {t:"Likes are the only online record that says anything about you", why:"The study tested likes. Other records can be used to make guesses too."},
-            {t:"A model could guess some private facts from likes, not all equally well", ok:true, why:"Yes. It keeps the finding and its limits."}
+            {t:"Likes are the only online record that says anything about you", why:"The study tested only likes, but other records can be used to make guesses too."},
+            {t:"A model could guess some private facts from likes, not all equally well", ok:true, why:"This sentence gives the result and also says that some guesses worked better than others."}
           ]
         },
         {
@@ -266,18 +266,18 @@ ICA.addUnit({
           q:"Imagine a student wrote this summary of the Wikipedia study. Tap the parts that go further than the study does.",
           ask:"goes too far",
           parts:[
-            {t:"Visits to articles about terrorism fell after June 2013.", flag:false, why:"This is what the study measured."},
+            {t:"Visits to articles about terrorism fell after June 2013.", flag:false, why:"The study measured these visits, so the student can say this."},
             " ",
-            {t:"The author sees this as a possible chilling effect.", flag:false, why:"This reports his explanation as his."},
+            {t:"The author sees this as a possible chilling effect.", flag:false, why:"The student says clearly that this is the author’s explanation."},
             " ",
             {t:"The readers told him that they were afraid of the police.", flag:true, why:"The study counted visits. It didn’t interview the readers."},
             " ",
-            {t:"Reading these articles is legal.", flag:false, why:"True, and it’s what makes the drop interesting."},
+            {t:"Reading these articles is legal.", flag:false, why:"Reading these articles is legal, and that’s why the drop is so interesting."},
             " ",
             {
               t:"This proves that nobody reads about terrorism anymore.",
               flag:true,
-              why:"Visits fell. They didn’t stop, and one study of one website can’t show what everyone reads."
+              why:"Visits fell, but they didn’t stop. One study of one website can’t show what everyone reads."
             }
           ]
         },
@@ -287,10 +287,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each fact with the question it helps to answer.",
           pairs:[
-            ["The store deletes video after 72 hours", "What is kept?", "A time limit is about keeping."],
-            ["The cameras are there to stop theft from the storeroom", "What for?", "This is the purpose in one sentence."],
-            ["Customers with a high “risk” score are followed by a guard", "What is guessed?", "The score is a guess, and following is what happens next."],
-            ["You can write to the manager and get a reply within 14 days", "Who can say no, or complain?", "It names a way to object."]
+            ["The store deletes video after 72 hours", "What is kept?", "The 72 hours tell you how long the store keeps the video."],
+            ["The cameras are there to stop theft from the storeroom", "What for?", "The sentence tells you the purpose of the cameras."],
+            ["Customers with a high “risk” score are followed by a guard", "What is guessed?", "The “risk” score is only a guess about a customer, and then a guard acts on it."],
+            ["You can write to the manager and get a reply within 14 days", "Who can say no, or complain?", "Customers learn how they can object, and when they’ll get a reply."]
           ]
         },
         {
@@ -301,11 +301,11 @@ ICA.addUnit({
           answer:288,
           tol:0.5,
           unit:"locations",
-          why:"A day has 24 × 60 = 1,440 minutes. 1,440 ÷ 5 = **288** locations. In a year that is more than 100,000, which is why a “small” record can say so much.",
+          why:"A day has 24 × 60 = 1,440 minutes, and 1,440 ÷ 5 = **288** locations. In a year, that’s more than 100,000, so even a “small” record can say a lot about you.",
           wrongs:[
-            {v:12, tol:0.5, why:"That is one hour (60 ÷ 5). Multiply by 24 hours."},
-            {v:1440, tol:0.5, why:"That is the number of minutes in a day. The app saves one location every 5 minutes, so divide by 5."},
-            {v:120, tol:0.5, why:"That is 24 × 5. You need the number of 5-minute steps in a day."}
+            {v:12, tol:0.5, why:"You found the number for one hour (60 ÷ 5). Multiply it by 24 hours."},
+            {v:1440, tol:0.5, why:"You found the number of minutes in a day. The app saves one location every 5 minutes, so divide by 5."},
+            {v:120, tol:0.5, why:"You multiplied 24 × 5. You need to know how many 5-minute steps there are in a day."}
           ],
           hint2:"First find the number of minutes in a day."
         },
@@ -562,10 +562,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What did the judge decide in the Ohio case?",
           options:[
-            {t:"All online exams are against the US Constitution", why:"The case was about room scans. Online exams continue."},
+            {t:"All online exams are against the US Constitution", why:"The case was only about room scans. Universities can still give online exams."},
             {t:"Universities have no good reason to try to stop students from cheating", why:"The judge accepted that fair exams are a good reason."},
-            {t:"This university’s room scans were an unreasonable search", ok:true, why:"Yes. The decision was about this practice, with these facts."},
-            {t:"Students may refuse any rule that they find unpleasant", why:"Nothing in the case says this."}
+            {t:"This university’s room scans were an unreasonable search", ok:true, why:"The judge looked at this university’s room scans and at the facts of this case, so the decision doesn’t cover all online exams."},
+            {t:"Students may refuse any rule that they find unpleasant", why:"The case doesn’t say anything about other rules that students may dislike."}
           ]
         },
         {
@@ -575,12 +575,12 @@ ICA.addUnit({
           q:"Which check does each sentence belong to?",
           buckets:["Need", "Choice", "Limits", "Honesty"],
           items:[
-            {t:"“Only the school nurse can see the messages.”", b:2, why:"It says who can see them."},
-            {t:"“You can take the test on campus if you prefer.”", b:1, why:"A real alternative makes “no” possible."},
-            {t:"“Last year, nobody reported a problem here.”", b:0, why:"If there’s no problem, the need is in doubt."},
-            {t:"“There’s a sign at the door and a letter to parents.”", b:3, why:"People are told."},
-            {t:"“The sensor is switched off on June 30.”", b:2, why:"It gives an end."},
-            {t:"“Changing the lock would solve this too.”", b:0, why:"It points to a gentler way."}
+            {t:"“Only the school nurse can see the messages.”", b:2, why:"This sentence limits who can see the messages."},
+            {t:"“You can take the test on campus if you prefer.”", b:1, why:"If students can really take the test somewhere else, they’re able to say no."},
+            {t:"“Last year, nobody reported a problem here.”", b:0, why:"If there was no problem last year, the school may not need the system at all."},
+            {t:"“There’s a sign at the door and a letter to parents.”", b:3, why:"The sign and the letter tell people about the system openly."},
+            {t:"“The sensor is switched off on June 30.”", b:2, why:"The sensor has a fixed end date."},
+            {t:"“Changing the lock would solve this too.”", b:0, why:"If a new lock solves the problem, the school doesn’t need to watch anyone."}
           ]
         },
         {
@@ -592,11 +592,11 @@ ICA.addUnit({
             {
               t:"The choice wasn’t really free, and simpler ways exist",
               ok:true,
-              why:"Yes. Students depend on their school, and there are easier ways to count them."
+              why:"Students depend on their school, so it’s hard for them to say no. There are also easier ways to count them."
             },
-            {t:"The parents had been paid to sign the form", why:"The problem wasn’t money. It was the unequal position of students and school."},
-            {t:"Face recognition of any kind is always forbidden in Europe", why:"It isn’t. The law sets strict conditions, and this school didn’t meet them."},
-            {t:"The software had confused two students", why:"The decision was about whether the school should use it at all."}
+            {t:"The parents had been paid to sign the form", why:"The case wasn’t about money. The students depended on the school, so the two sides weren’t equal."},
+            {t:"Face recognition of any kind is always forbidden in Europe", why:"European law doesn’t forbid it completely. It sets strict conditions, and this school didn’t meet them."},
+            {t:"The software had confused two students", why:"The case wasn’t about a mix-up. The authority decided whether the school should use the software at all."}
           ]
         },
         {
@@ -608,14 +608,14 @@ ICA.addUnit({
             [
               "“Warnings reach students in danger earlier.”",
               "Similar schools with and without the software, compared over time",
-              "A comparison shows whether help really came sooner."
+              "If you compare similar schools, you can see whether help really came sooner."
             ],
-            ["“Most warnings are mistakes.”", "A count of all warnings, with the number that were real", "This needs every warning, not a few stories."],
-            ["“Students write less when they’re read.”", "A survey and a count of student writing before and after", "It tests a change in what students do."],
+            ["“Most warnings are mistakes.”", "A count of all warnings, with the number that were real", "You have to count every warning. A few stories aren’t enough."],
+            ["“Students write less when they’re read.”", "A survey and a count of student writing before and after", "You’d see whether students really write less after the software starts."],
             [
               "“Poorer students are watched more.”",
               "A list of who uses a school device at home and who uses their own",
-              "It shows whether some groups have no private choice."
+              "The list would show whether some groups have no private device to use."
             ]
           ]
         },
@@ -626,15 +626,15 @@ ICA.addUnit({
           q:"Imagine this message from a parent to a 15-year-old. Tap the parts that don’t fit the honesty or limits checks.",
           ask:"breaks a check",
           parts:[
-            {t:"I worry when you come home late.", flag:false, why:"It gives an honest reason."},
+            {t:"I worry when you come home late.", flag:false, why:"The parent gives an honest reason."},
             " ",
-            {t:"Let’s share locations on Friday and Saturday evenings.", flag:false, why:"It has a clear limit."},
+            {t:"Let’s share locations on Friday and Saturday evenings.", flag:false, why:"The parent asks for only two evenings a week, so there’s a clear limit."},
             " ",
-            {t:"I’ve also been reading your messages since March.", flag:true, why:"It was secret, so it fails the honesty check."},
+            {t:"I’ve also been reading your messages since March.", flag:true, why:"The parent did this in secret, so it fails the honesty check."},
             " ",
-            {t:"You can see my location too.", flag:false, why:"Sharing in both directions is open and fair."},
+            {t:"You can see my location too.", flag:false, why:"Both of them can see each other’s location, so it’s open and fair."},
             " ",
-            {t:"I’ll keep doing this for as long as I like.", flag:true, why:"There’s no end and no review, so it fails the limits check."}
+            {t:"I’ll keep doing this for as long as I like.", flag:true, why:"There’s no end and no date to talk about it again, so it fails the limits check."}
           ]
         },
         {
@@ -645,11 +645,11 @@ ICA.addUnit({
           answer:75,
           tol:0.5,
           unit:"%",
-          why:"240 − 60 = 180 false alarms. 180 ÷ 240 = 0.75, or **75%**. Whether 60 real warnings are worth 180 false ones is a question about values, and the number can’t answer it.",
+          why:"240 − 60 = 180 false alarms, and 180 ÷ 240 = 0.75, or **75%**. Are 60 real warnings worth 180 false ones? That’s a question about values, and the number can’t answer it.",
           wrongs:[
-            {v:25, tol:0.5, why:"That is the share of real warnings (60 ÷ 240). The question asks about false alarms."},
-            {v:180, tol:0.5, why:"That is the number of false alarms. Divide it by 240 to get a percentage."},
-            {v:300, tol:0.5, why:"That is 180 ÷ 60. A percentage of all warnings can’t be more than 100."}
+            {v:25, tol:0.5, why:"You found the share of real warnings (60 ÷ 240). The question asks about false alarms."},
+            {v:180, tol:0.5, why:"You found the number of false alarms. Now divide it by 240 to get a percentage."},
+            {v:300, tol:0.5, why:"You divided 180 by 60. A share of all the warnings can’t be more than 100%."}
           ],
           hint2:"First find how many warnings were false."
         },
@@ -950,11 +950,11 @@ ICA.addUnit({
           q:"Is this checking (one to one) or searching (one to many)?",
           buckets:["Checking", "Searching"],
           items:[
-            {t:"Your phone unlocks when it sees you", b:0, why:"It compares you with one face: yours."},
-            {t:"A stadium compares every visitor with a list of banned fans", b:1, why:"Each face is compared with many."},
-            {t:"A passport gate compares you with the photo in your passport", b:0, why:"One face, one photo."},
-            {t:"Police compare a photo from a robbery with a large store of pictures", b:1, why:"One picture is compared with many people."},
-            {t:"A bank app asks you to look at the camera before a payment", b:0, why:"It checks that you are the customer."}
+            {t:"Your phone unlocks when it sees you", b:0, why:"Your phone compares you with only one face, which is yours."},
+            {t:"A stadium compares every visitor with a list of banned fans", b:1, why:"The stadium compares each face with many others on the list."},
+            {t:"A passport gate compares you with the photo in your passport", b:0, why:"The gate compares your face with one photo."},
+            {t:"Police compare a photo from a robbery with a large store of pictures", b:1, why:"The police have one picture and compare it with many people."},
+            {t:"A bank app asks you to look at the camera before a payment", b:0, why:"The bank only wants to know if you’re the customer."}
           ]
         },
         {
@@ -965,10 +965,10 @@ ICA.addUnit({
           options:[
             {
               t:"Fewer wrong alerts, and more wanted people are found",
-              why:"Both can’t improve by moving the dial. That would need better software or better pictures."
+              why:"If they change only the threshold, both can’t get better. For that, they’d need better software or better pictures."
             },
-            {t:"The watchlist gets shorter", why:"People choose the list. The threshold only decides when there’s an alert."},
-            {t:"Fewer wrong alerts, and more missed people", ok:true, why:"Yes. A higher threshold trades one kind of error for the other."},
+            {t:"The watchlist gets shorter", why:"People choose who is on the list. The threshold only decides when there’s an alert."},
+            {t:"Fewer wrong alerts, and more missed people", ok:true, why:"A higher threshold makes one kind of error rarer and the other more common."},
             {t:"More wrong alerts, because the software works harder", why:"A stricter threshold gives fewer alerts of every kind."}
           ]
         },
@@ -980,11 +980,11 @@ ICA.addUnit({
           answer:10,
           tol:0.5,
           unit:"alerts",
-          why:"50,000 ÷ 10,000 = about 5 wrong alerts. 5 + 5 = about **10** alerts, so about half of the people stopped would be the wrong person.",
+          why:"50,000 ÷ 10,000 is about 5 wrong alerts, and 5 + 5 is about **10** alerts. So about half of the people stopped would be the wrong person.",
           wrongs:[
-            {v:5, tol:0.5, why:"That counts only one kind of alert. Add the correct ones and the wrong ones."},
-            {v:55, tol:0.5, why:"Check the division: 50,000 ÷ 10,000 is 5, not 50."},
-            {v:50005, tol:0.5, why:"That would give an alert for everyone. Only 1 in 10,000 gets a wrong one."}
+            {v:5, tol:0.5, why:"You counted only one kind of alert. Add the correct ones and the wrong ones."},
+            {v:55, tol:0.5, why:"Check your division: 50,000 ÷ 10,000 is 5, not 50."},
+            {v:50005, tol:0.5, why:"Your answer would mean an alert for almost every visitor. Only 1 in 10,000 gets a wrong one."}
           ],
           hint2:"Find the wrong alerts first. Then add the 5 correct ones."
         },
@@ -997,19 +997,19 @@ ICA.addUnit({
             {
               t:"The share looks high, the numbers are small, and it needs study",
               ok:true,
-              why:"Yes. It uses a comparison, admits the limit and doesn’t hide the concern."
+              why:"A careful reader compares the share, says that 16 is a small number and still takes the concern seriously."
             },
             {
               t:"Sixteen is so few that the question has no importance",
-              why:"Small numbers call for caution, and more evidence is needed. That’s different from “no importance.”"
+              why:"With small numbers, you have to be careful and look for more evidence. The question can still be important."
             },
             {
               t:"This proves that the software was designed to be unfair",
-              why:"The figure shows a result. It says nothing about anyone’s intention, or about the cause."
+              why:"The figure shows only a result. It doesn’t tell you the cause or what anyone intended."
             },
             {
               t:"More than half is normal, because every group makes up about half",
-              why:"It doesn’t. You need each group’s share, for example on the watchlist."
+              why:"Not every group makes up half. You need to know each group’s share, for example on the watchlist."
             }
           ]
         },
@@ -1019,10 +1019,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each decision with the question at its center.",
           pairs:[
-            ["Wales, 2020", "Are the rules clear about who and where?", "The rules left too much to the police."],
-            ["Buenos Aires, 2022", "Is anyone overseeing it, and is the list correct?", "Oversight was missing, and the list had errors."],
-            ["San Francisco, 2019", "Should city departments use it at all?", "The city chose a ban."],
-            ["Australia, 2026", "When may a private store use it?", "The case was about a hardware chain."]
+            ["Wales, 2020", "Are the rules clear about who and where?", "The rules let the police decide too much about who was on the list and where they used it."],
+            ["Buenos Aires, 2022", "Is anyone overseeing it, and is the list correct?", "Nobody was overseeing the system as they should, and the list had errors."],
+            ["San Francisco, 2019", "Should city departments use it at all?", "San Francisco decided that its departments shouldn’t use it, and banned it."],
+            ["Australia, 2026", "When may a private store use it?", "This case was about a chain of hardware stores."]
           ]
         },
         {
@@ -1032,11 +1032,11 @@ ICA.addUnit({
           q:"Is this mainly a question about facts or about values?",
           buckets:["Facts: research could answer it", "Values: people must decide"],
           items:[
-            {t:"Did robberies fall more here than in similar towns without cameras?", b:0, why:"A comparison of towns can be studied."},
-            {t:"Is it worth being scanned to live in a safer city?", b:1, why:"This weighs two good things."},
-            {t:"Do wrong alerts happen more often in poor light?", b:0, why:"This can be tested."},
-            {t:"Should people be able to walk through a city unknown?", b:1, why:"It asks what kind of city we want."},
-            {t:"How many of last year’s stops led to a charge?", b:0, why:"This can be counted."}
+            {t:"Did robberies fall more here than in similar towns without cameras?", b:0, why:"Researchers can compare the towns and find out."},
+            {t:"Is it worth being scanned to live in a safer city?", b:1, why:"Safety and privacy are both good things, and people have to decide which matters more here."},
+            {t:"Do wrong alerts happen more often in poor light?", b:0, why:"You can test the system in good light and in poor light."},
+            {t:"Should people be able to walk through a city unknown?", b:1, why:"The answer depends on what kind of city we want to live in."},
+            {t:"How many of last year’s stops led to a charge?", b:0, why:"You can count the stops and the charges."}
           ]
         },
         {
@@ -1331,13 +1331,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Which part of the TraceTogether story is function creep?",
           options:[
-            {t:"Virus-tracing data could also be used by police", ok:true, why:"Yes. The same data got a second purpose."},
+            {t:"Virus-tracing data could also be used by police", ok:true, why:"The data was collected for virus tracing, and then the police got a second use for it."},
             {
               t:"Most of the people in the country used the system",
-              why:"Wide use isn’t function creep. The number of users and the number of purposes are different things."
+              why:"It doesn’t matter how many people used the system. Function creep is about how many purposes the data has."
             },
             {t:"Parliament passed a law with a list of crimes", why:"The law put a limit on the change."},
-            {t:"The data was deleted when the system ended", why:"Deletion is a protection against function creep."}
+            {t:"The data was deleted when the system ended", why:"When data is deleted, nobody can find a new use for it. That protects people against function creep."}
           ]
         },
         {
@@ -1347,11 +1347,11 @@ ICA.addUnit({
           q:"Targeted or bulk?",
           buckets:["Targeted", "Bulk"],
           items:[
-            {t:"A judge allows police to read one suspect’s emails for 30 days", b:0, why:"One person, with a suspicion and an end date."},
-            {t:"An agency stores records of all calls that leave a country", b:1, why:"Almost all callers are unsuspected."},
-            {t:"Police follow the car of a suspected kidnapper", b:0, why:"One car, one reason."},
-            {t:"A system keeps the plate number of every car on every highway", b:1, why:"Everyone who drives is recorded."},
-            {t:"Investigators ask a bank for the payments of one company", b:0, why:"One company is under investigation."}
+            {t:"A judge allows police to read one suspect’s emails for 30 days", b:0, why:"The police may read the emails of one person. There’s a suspicion and an end date."},
+            {t:"An agency stores records of all calls that leave a country", b:1, why:"Nearly all of these callers aren’t suspected of anything."},
+            {t:"Police follow the car of a suspected kidnapper", b:0, why:"The police follow only one car, and they have a reason."},
+            {t:"A system keeps the plate number of every car on every highway", b:1, why:"The system records everyone who drives there."},
+            {t:"Investigators ask a bank for the payments of one company", b:0, why:"The investigators ask about only one company, and it’s under investigation."}
           ]
         },
         {
@@ -1360,13 +1360,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each body with what it said.",
           pairs:[
-            ["US oversight board, 2014, on phone records", "No case where the records made a real difference", "It also doubted the legal basis."],
-            ["US oversight board, 2014, on Section 702", "Valuable, but Americans need stronger protection", "It judged the two programs differently."],
-            ["US appeals court, 2020", "The collection of phone records broke the law", "This came seven years after the disclosures."],
+            ["US oversight board, 2014, on phone records", "No case where the records made a real difference", "The board also doubted that the program had a legal basis."],
+            ["US oversight board, 2014, on Section 702", "Valuable, but Americans need stronger protection", "The board didn’t judge its two programs in the same way."],
+            ["US appeals court, 2020", "The collection of phone records broke the law", "The decision came seven years after the disclosures."],
             [
               "European Court of Human Rights, 2021",
               "Bulk collection can be allowed, with safeguards from beginning to end",
-              "The earlier UK system didn’t have them."
+              "The earlier UK system didn’t have these safeguards."
             ]
           ]
         },
@@ -1376,10 +1376,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What was the South African court’s point about telling people?",
           options:[
-            {t:"Police must warn suspects before they listen to their calls", why:"That would make surveillance useless, and the court didn’t ask for it."},
-            {t:"Telling people afterward is a check on abuse", ok:true, why:"Yes, once it can’t harm the investigation. Secrecy forever is the problem."},
-            {t:"Journalists may never be watched, whatever they do", why:"The court asked for better protection. It didn’t say “never.”"},
-            {t:"All surveillance must be shown to the public each month", why:"The case was about telling the person concerned."}
+            {t:"Police must warn suspects before they listen to their calls", why:"If suspects were warned first, the surveillance would be useless. The court didn’t ask for that."},
+            {t:"Telling people afterward is a check on abuse", ok:true, why:"People should be told once it can’t harm the investigation. If they never find out, nobody can stop the abuse."},
+            {t:"Journalists may never be watched, whatever they do", why:"The court asked for better protection for journalists. It didn’t say “never.”"},
+            {t:"All surveillance must be shown to the public each month", why:"The case was about telling the person who was watched, not the whole public."}
           ]
         },
         {
@@ -1388,11 +1388,11 @@ ICA.addUnit({
           type:"order",
           q:"Put these events about Section 702 in order.",
           items:[
-            {t:"The law behind the program expires", why:"This was in June 2026."},
-            {t:"Collection continues under certificates that were already approved", why:"This kept the program going after June."},
-            {t:"The House and the Senate vote for a short extension", why:"Both votes were in December 2026."},
-            {t:"The government publishes the secret court’s opinion, with some parts hidden", why:"This is one of the conditions that come after the votes."},
-            {t:"The extension ends, unless there is a new law", why:"The date in the bill is June 17, 2027."}
+            {t:"The law behind the program expires", why:"The law expired in June 2026."},
+            {t:"Collection continues under certificates that were already approved", why:"Because of these certificates, the program could go on after June."},
+            {t:"The House and the Senate vote for a short extension", why:"Both the House and the Senate voted in December 2026."},
+            {t:"The government publishes the secret court’s opinion, with some parts hidden", why:"The government has to do this after the votes. It’s one of the conditions."},
+            {t:"The extension ends, unless there is a new law", why:"The bill gives June 17, 2027, as the end date."}
           ]
         },
         {
@@ -1402,17 +1402,17 @@ ICA.addUnit({
           q:"Imagine this draft law. Tap the parts that fail one of the six questions.",
           ask:"fails a question",
           parts:[
-            {t:"Police may collect phone data to investigate murder and kidnapping,", flag:false, why:"The purpose is serious and exact."},
+            {t:"Police may collect phone data to investigate murder and kidnapping,", flag:false, why:"These crimes are serious, and the purpose is clearly named."},
             " ",
-            {t:"and for any other purpose that the minister finds useful.", flag:true, why:"This opens the door to function creep."},
+            {t:"and for any other purpose that the minister finds useful.", flag:true, why:"“Any other purpose” allows function creep, because the minister can keep adding new uses."},
             " ",
-            {t:"A judge must approve each request.", flag:false, why:"This is independent approval."},
+            {t:"A judge must approve each request.", flag:false, why:"The judge is independent of the police."},
             " ",
             {t:"These rules are secret.", flag:true, why:"A law must be public, so that people can know when it applies."},
             " ",
-            {t:"The data is deleted after 60 days.", flag:false, why:"This is a clear limit."},
+            {t:"The data is deleted after 60 days.", flag:false, why:"There’s a clear limit on how long the police keep the data."},
             " ",
-            {t:"Nobody will ever be told that they were watched.", flag:true, why:"Then nobody can complain, even when the case is over."}
+            {t:"Nobody will ever be told that they were watched.", flag:true, why:"If people never find out, they can’t complain, even when the case is over."}
           ]
         },
         {
@@ -1696,17 +1696,17 @@ ICA.addUnit({
           type:"mcq",
           q:"How do the Indian decisions of 2017 and 2018 fit together?",
           options:[
-            {t:"The second decision removed the basic right that the first one had created", why:"The right stayed. The second decision used it to set limits."},
+            {t:"The second decision removed the basic right that the first one had created", why:"The right stayed. In the second decision, the court used it to set limits."},
             {
               t:"Privacy is a basic right that can be weighed against other goals",
               ok:true,
-              why:"Yes. The right was confirmed first, and then used to judge the system."
+              why:"First the court confirmed the right. Then it used this right to judge the identity system."
             },
             {
               t:"The court decided that the poor have no right to privacy",
-              why:"The majority said that helping people receive support was a strong reason for the system."
+              why:"The court didn’t say this. The majority thought that helping people receive support was a strong reason for the system."
             },
-            {t:"The two decisions were made in different countries", why:"Both came from India’s Supreme Court. A Jamaican court referred to the case later."}
+            {t:"The two decisions were made in different countries", why:"Both decisions came from India’s Supreme Court. A court in Jamaica referred to the case later."}
           ]
         },
         {
@@ -1715,14 +1715,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each scholar with the main point.",
           pairs:[
-            ["Altman, 1977", "The need is widespread, but the ways to protect it differ", "He compared studies of many societies."],
+            ["Altman, 1977", "The need is widespread, but the ways to protect it differ", "Altman compared studies of many societies."],
             [
               "Adams, Murata and Orito, 2009",
               "Japan has a strong sense of information privacy of its own",
-              "They answered the claim that privacy is foreign to Japan."
+              "The three authors were answering the claim that privacy is foreign to Japan."
             ],
-            ["Makulilo, 2016", "Culture alone doesn’t explain why privacy laws came late in Africa", "He points to politics and economics too."],
-            ["Whitman, 2004", "Europe stresses dignity, and the United States stresses liberty", "He compared two Western traditions."]
+            ["Makulilo, 2016", "Culture alone doesn’t explain why privacy laws came late in Africa", "Makulilo says that politics and economics matter too."],
+            ["Whitman, 2004", "Europe stresses dignity, and the United States stresses liberty", "Whitman compared two Western traditions."]
           ]
         },
         {
@@ -1732,11 +1732,11 @@ ICA.addUnit({
           q:"Does each situation concern mainly one person’s data, or also a group’s?",
           buckets:["Mainly one person", "Also a group"],
           items:[
-            {t:"Your password for a bank account", b:0, why:"It concerns only you."},
-            {t:"A DNA test that shows a family illness", b:1, why:"Your relatives share part of the result."},
-            {t:"A recording of a community’s sacred song", b:1, why:"The song belongs to more people than the singer."},
-            {t:"Your shoe size in a store’s records", b:0, why:"It’s about you, and it says little about others."},
-            {t:"A list of phone contacts that you upload to an app", b:1, why:"It contains other people’s names and numbers."}
+            {t:"Your password for a bank account", b:0, why:"The password is only about you and your account."},
+            {t:"A DNA test that shows a family illness", b:1, why:"Your relatives share part of the result, because the illness runs in the family."},
+            {t:"A recording of a community’s sacred song", b:1, why:"The song belongs to the whole community, not only to the singer."},
+            {t:"Your shoe size in a store’s records", b:0, why:"Your shoe size is about you, and it says little about other people."},
+            {t:"A list of phone contacts that you upload to an app", b:1, why:"You’d also be giving the app other people’s names and numbers."}
           ]
         },
         {
@@ -1746,19 +1746,19 @@ ICA.addUnit({
           q:"This is practice text for a travel blog. Tap the sentences that make a claim about a whole culture without evidence.",
           ask:"is a claim without evidence",
           parts:[
-            {t:"My host family in the village had one large room.", flag:false, why:"This is something the writer saw."},
+            {t:"My host family in the village had one large room.", flag:false, why:"The writer saw the room, so this is an observation."},
             " ",
-            {t:"These people have no idea of privacy.", flag:true, why:"It judges a whole group. The writer may have missed other signals."},
+            {t:"These people have no idea of privacy.", flag:true, why:"The writer judges a whole group here, and may have missed other signals."},
             " ",
             {
               t:"When my host turned to face the wall, everyone stopped talking to him.",
               flag:false,
-              why:"This is an observation, and a good clue about a privacy rule."
+              why:"The writer saw this happen, and it’s a good clue about a privacy rule."
             },
             " ",
-            {t:"In my country, of course, everybody respects privacy.", flag:true, why:"“Everybody” is a large claim, and no evidence is given."},
+            {t:"In my country, of course, everybody respects privacy.", flag:true, why:"“Everybody” is a large claim, and the writer gives no evidence for it."},
             " ",
-            {t:"I asked before I took photos, and two people said no.", flag:false, why:"A fact, and a respectful habit."}
+            {t:"I asked before I took photos, and two people said no.", flag:false, why:"The writer tells us what happened. Asking first is also a respectful habit."}
           ]
         },
         {
@@ -1767,10 +1767,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A European newspaper is stopped from printing holiday photos of a private person. In Whitman’s comparison, which idea is at work?",
           options:[
-            {t:"Liberty: keeping the government out of the home", why:"That is the idea he links with American law. Here, the problem is a newspaper."},
-            {t:"Dignity: control over how you are shown to the public", ok:true, why:"Yes. He sees this as the center of European privacy law."},
-            {t:"Ownership: the person owns the beach in the photo", why:"Ownership of the place isn’t part of his comparison."},
-            {t:"Safety: photos can help thieves", why:"This may be true, but it isn’t what he compares."}
+            {t:"Liberty: keeping the government out of the home", why:"Whitman links this idea with American law. The problem in this case is a newspaper, not the government."},
+            {t:"Dignity: control over how you are shown to the public", ok:true, why:"Whitman sees this kind of control as the center of European privacy law."},
+            {t:"Ownership: the person owns the beach in the photo", why:"Whitman’s comparison isn’t about who owns the place in a photo."},
+            {t:"Safety: photos can help thieves", why:"This may be true, but Whitman doesn’t compare it."}
           ]
         },
         {
@@ -1780,10 +1780,10 @@ ICA.addUnit({
           q:"Which side does each argument support?",
           buckets:["Privacy is universal at its center", "Be careful with “universal”"],
           items:[
-            {t:"Every society that was studied has ways to be left alone", b:0, why:"It points to a shared need."},
-            {t:"A rule for single persons can overlook families", b:1, why:"It says that one model doesn’t fit all."},
-            {t:"Almost every country has joined a treaty that protects it", b:0, why:"It uses wide agreement as evidence."},
-            {t:"Researchers may see their own idea everywhere", b:1, why:"It warns about the method of looking."}
+            {t:"Every society that was studied has ways to be left alone", b:0, why:"If every society has ways to be alone, people everywhere seem to share this need."},
+            {t:"A rule for single persons can overlook families", b:1, why:"A rule for single persons is one model, and it doesn’t fit everyone."},
+            {t:"Almost every country has joined a treaty that protects it", b:0, why:"If almost every country agrees, that’s evidence for a shared idea."},
+            {t:"Researchers may see their own idea everywhere", b:1, why:"The warning is about researchers and how they look at other societies."}
           ]
         },
         {
@@ -2070,11 +2070,11 @@ ICA.addUnit({
           q:"As of December 2026: in force, or not in force yet?",
           buckets:["In force", "Not in force yet"],
           items:[
-            {t:"The GDPR’s main rules in the EU", b:0, why:"They have applied since 2018."},
-            {t:"China’s Personal Information Protection Law", b:0, why:"It has been in force since November 1, 2021."},
-            {t:"The Digital Omnibus changes to the GDPR", b:1, why:"Governments have a position. The Parliament hasn’t agreed."},
-            {t:"Most duties for companies in India’s 2023 law", b:1, why:"They start in May 2027."},
-            {t:"Brazil’s LGPD", b:0, why:"It has been in force since 2020."}
+            {t:"The GDPR’s main rules in the EU", b:0, why:"The main rules have applied since 2018."},
+            {t:"China’s Personal Information Protection Law", b:0, why:"This law has been in force since November 1, 2021."},
+            {t:"The Digital Omnibus changes to the GDPR", b:1, why:"The governments have agreed on their position, but the Parliament hasn’t."},
+            {t:"Most duties for companies in India’s 2023 law", b:1, why:"Most of these duties start in May 2027."},
+            {t:"Brazil’s LGPD", b:0, why:"The LGPD has been in force since 2020."}
           ]
         },
         {
@@ -2084,9 +2084,9 @@ ICA.addUnit({
           q:"A new app may collect your browsing history until you tell it to stop. Which kind of system is this?",
           options:[
             {t:"Opt-in", why:"In an opt-in system, the company needs a legal reason first, such as your agreement."},
-            {t:"Opt-out", ok:true, why:"Yes. The company starts, and you have to act to stop it."},
-            {t:"Adequacy", why:"This word is about whether another country protects data well enough."},
-            {t:"Self-regulation without any law", why:"The right to say stop may come from a law, as in many US states."}
+            {t:"Opt-out", ok:true, why:"The company starts without asking, and you have to do something to stop it."},
+            {t:"Adequacy", why:"Adequacy is about whether another country protects data well enough."},
+            {t:"Self-regulation without any law", why:"There may be a law behind this. In many US states, a law gives you the right to say stop."}
           ]
         },
         {
@@ -2095,10 +2095,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each place with a special feature from the table.",
           pairs:[
-            ["United States", "No general national law, but broad laws in 24 states", "This was the count in October 2026."],
-            ["India", "Passed in 2023, with most duties starting in 2027", "The rules were published in November 2025."],
-            ["Nigeria", "A data commission, and an active consumer agency", "Both took action against Meta."],
-            ["Brazil", "Protection recognized by the EU in 2026, in both directions", "This makes sending data easier."]
+            ["United States", "No general national law, but broad laws in 24 states", "There were 24 of these states in October 2026."],
+            ["India", "Passed in 2023, with most duties starting in 2027", "India published the rules for this law in November 2025."],
+            ["Nigeria", "A data commission, and an active consumer agency", "The commission and the consumer agency both took action against Meta."],
+            ["Brazil", "Protection recognized by the EU in 2026, in both directions", "It’s now easier to send data between Brazil and the EU."]
           ]
         },
         {
@@ -2107,13 +2107,13 @@ ICA.addUnit({
           type:"mcq",
           q:"What does the 2022 study of the app store let you say?",
           options:[
-            {t:"The GDPR made people’s data less safe", why:"The study counted apps. It didn’t measure safety."},
-            {t:"All the apps that left had been misusing data", why:"Some may have been. The number doesn’t tell us."},
-            {t:"Strict laws always harm small companies everywhere", why:"It’s one study of one law and one store."},
+            {t:"The GDPR made people’s data less safe", why:"The study counted apps. It didn’t measure how safe people’s data was."},
+            {t:"All the apps that left had been misusing data", why:"Some of these apps may have misused data, but the number doesn’t tell us."},
+            {t:"Strict laws always harm small companies everywhere", why:"This was one study of one law and one store, so “always” and “everywhere” go too far."},
             {
               t:"The start of the GDPR was linked to many apps leaving and fewer new ones",
               ok:true,
-              why:"Yes. It reports the link and doesn’t judge the lost apps."
+              why:"This sentence reports the link, and it doesn’t say whether the lost apps were good or bad."
             }
           ]
         },
@@ -2124,13 +2124,13 @@ ICA.addUnit({
           q:"This is practice text for a news summary, dated December 2026. Tap the parts that are wrong or too early.",
           ask:"is wrong or too early",
           parts:[
-            {t:"The European Commission proposed changes to the GDPR in November 2025.", flag:false, why:"This is right."},
+            {t:"The European Commission proposed changes to the GDPR in November 2025.", flag:false, why:"The Commission did propose changes in November 2025."},
             " ",
             {t:"The new GDPR has applied since October 2026.", flag:true, why:"In October, the governments only agreed on their position."},
             " ",
-            {t:"The European Parliament has not agreed on its position yet.", flag:false, why:"This is right as of December 2026."},
+            {t:"The European Parliament has not agreed on its position yet.", flag:false, why:"The Parliament still hadn’t agreed on a position in December 2026."},
             " ",
-            {t:"So companies can already ignore the old rules.", flag:true, why:"The old rules still apply until a new law starts."}
+            {t:"So companies can already ignore the old rules.", flag:true, why:"Companies have to follow the old rules until a new law starts."}
           ]
         },
         {
@@ -2139,12 +2139,12 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps in the life of a law in order.",
           items:[
-            {t:"Someone proposes a text", why:"At this point nobody has to follow it."},
-            {t:"Lawmakers discuss it and change it", why:"Many parts can disappear here."},
-            {t:"Lawmakers pass it", why:"Now it’s a law, but it may start later."},
-            {t:"It comes into force, sometimes in steps", why:"From now on, people must obey."},
-            {t:"An office investigates and may order a fine", why:"Enforcement needs a law that is in force."},
-            {t:"A court confirms, changes or cancels the decision", why:"A fine in the news may still change."}
+            {t:"Someone proposes a text", why:"The text is only a proposal, so nobody has to follow it yet."},
+            {t:"Lawmakers discuss it and change it", why:"Lawmakers can take out many parts of the text at this point."},
+            {t:"Lawmakers pass it", why:"The text is a law now, but it may start later."},
+            {t:"It comes into force, sometimes in steps", why:"From now on, people have to obey the law."},
+            {t:"An office investigates and may order a fine", why:"The office can only do this when the law is in force."},
+            {t:"A court confirms, changes or cancels the decision", why:"A court can still change or cancel the fine, so one that you read about in the news may not be final."}
           ]
         },
         {
@@ -2459,13 +2459,13 @@ ICA.addUnit({
           type:"mcq",
           q:"What does the CalMatters analysis allow us to say?",
           options:[
-            {t:"Data brokers have now deleted all the data of Californians", why:"The reports covered 59 people, and some companies did nothing."},
+            {t:"Data brokers have now deleted all the data of Californians", why:"The reports covered only 59 people, and some companies did nothing."},
             {
               t:"The platform has failed, because 154 companies broke the rules",
-              why:"These companies missed about 5% of the checked requests. “Failed” goes too far."
+              why:"These companies missed about 5% of the checked requests, so “failed” goes too far."
             },
-            {t:"Anyone in the world can use the platform to delete their data", why:"It’s for residents of California."},
-            {t:"Most of this group’s requests were handled in time", ok:true, why:"Yes. It describes this group of volunteers and doesn’t claim more."}
+            {t:"Anyone in the world can use the platform to delete their data", why:"Only residents of California can use the platform."},
+            {t:"Most of this group’s requests were handled in time", ok:true, why:"This sentence talks only about the group of volunteers and doesn’t claim more."}
           ]
         },
         {
@@ -2475,11 +2475,11 @@ ICA.addUnit({
           q:"Which way of saying no is this?",
           buckets:["Alone", "By signal", "Together", "By rule"],
           items:[
-            {t:"You buy a paper ticket instead of using the app", b:0, why:"It’s your own choice, and it helps you."},
-            {t:"Your browser tells every site not to sell your data", b:1, why:"One setting speaks to many sites."},
-            {t:"Forty riders write to the company and ask for a person they can call", b:2, why:"They act as a group."},
-            {t:"A new law says that “reject” must be as easy as “accept”", b:3, why:"Everyone is protected without doing anything."},
-            {t:"A rights group takes a company to court for its members", b:2, why:"It’s joint action. If it wins, it may also change a rule."}
+            {t:"You buy a paper ticket instead of using the app", b:0, why:"You make this choice for yourself, and it helps only you."},
+            {t:"Your browser tells every site not to sell your data", b:1, why:"You change one setting, and it tells many sites what you want."},
+            {t:"Forty riders write to the company and ask for a person they can call", b:2, why:"The forty riders act as a group."},
+            {t:"A new law says that “reject” must be as easy as “accept”", b:3, why:"The law protects everyone, and nobody has to do anything for it."},
+            {t:"A rights group takes a company to court for its members", b:2, why:"The members act through their group. If they win, a rule may change too."}
           ]
         },
         {
@@ -2488,10 +2488,10 @@ ICA.addUnit({
           type:"mcq",
           q:"In the 2020 study, more people agreed when the “reject” button was missing from the first page. What does this suggest?",
           options:[
-            {t:"People on those sites cared less about privacy", why:"What changed was the design. The study gives no sign that they cared less."},
-            {t:"The design of a question can change the answer", ok:true, why:"Yes. This is why some laws make rules for the design."},
-            {t:"Everyone who accepts has read the text", why:"The result points the other way."},
-            {t:"Consent windows should have more pages", why:"A longer way to “no” is the problem that they found."}
+            {t:"People on those sites cared less about privacy", why:"The design was different, not the people. The study gives no sign that they cared less."},
+            {t:"The design of a question can change the answer", ok:true, why:"The people got the same question, but more of them agreed when “reject” was harder to find. That’s why some laws have rules for the design."},
+            {t:"Everyone who accepts has read the text", why:"The result suggests that many people don’t read it."},
+            {t:"Consent windows should have more pages", why:"More pages would make it even harder to say no, and the study showed that this is a problem."}
           ]
         },
         {
@@ -2500,14 +2500,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each person with a change that would help.",
           pairs:[
-            ["A father who must scan his finger to get rice", "Another way to prove who he is, such as a card", "He then has a real alternative."],
+            ["A father who must scan his finger to get rice", "Another way to prove who he is, such as a card", "With a card, the father has a real choice."],
             [
               "An employee with a tracking app on a work phone",
               "A rule that it’s off outside working hours",
-              "A single worker can’t easily ask for this alone."
+              "It’s hard for a single worker to ask for this alone, so a rule helps."
             ],
-            ["A person whose number is in a friend’s contact list", "A law that covers people who aren’t users", "They have no button to press."],
-            ["A student who can’t pay for the version without ads", "A free version that doesn’t follow them", "Then privacy doesn’t depend on money."]
+            ["A person whose number is in a friend’s contact list", "A law that covers people who aren’t users", "These people don’t use the app, so they have no button to press."],
+            ["A student who can’t pay for the version without ads", "A free version that doesn’t follow them", "The student would have privacy without paying for it."]
           ]
         },
         {
@@ -2518,11 +2518,11 @@ ICA.addUnit({
           answer:1.3,
           tol:0.05,
           unit:"%",
-          why:"500,000 ÷ 39,000,000 = 0.0128…, so about **1.3%**. Children and new arrivals are in the total too, so the share of adults is a little higher.",
+          why:"500,000 ÷ 39,000,000 = 0.0128…, so it’s about **1.3%**. The 39 million include children and new arrivals, so the share of adults is a little higher.",
           wrongs:[
-            {v:13, tol:0.05, why:"Move the decimal point: 500,000 ÷ 39,000,000 is about 0.013, which is 1.3%."},
-            {v:0.013, tol:0.05, why:"That is the decimal. Multiply by 100 to get a percentage."},
-            {v:78, tol:0.05, why:"That is 39,000,000 ÷ 500,000: about one person in 78."}
+            {v:13, tol:0.05, why:"Check the decimal point: 500,000 ÷ 39,000,000 is about 0.013, which is 1.3%."},
+            {v:0.013, tol:0.05, why:"You found the decimal. Multiply it by 100 to get a percentage."},
+            {v:78, tol:0.05, why:"You divided 39,000,000 by 500,000. That tells you that about one person in 78 signed up."}
           ],
           hint2:"Divide the smaller number by the larger one, and multiply by 100."
         },
@@ -2533,21 +2533,21 @@ ICA.addUnit({
           q:"This is practice text for a camera policy. Tap the parts that are too vague or have no limit.",
           ask:"is vague or has no limit",
           parts:[
-            {t:"The cameras are there to reduce theft at the bicycle racks.", flag:false, why:"One exact purpose."},
+            {t:"The cameras are there to reduce theft at the bicycle racks.", flag:false, why:"This sentence names one clear purpose."},
             " ",
             {
               t:"Videos may also be used for other important reasons.",
               flag:true,
-              why:"“Other important reasons” can mean anything. This is how function creep begins."
+              why:"“Other important reasons” can mean anything. Function creep often begins with words like these."
             },
             " ",
-            {t:"They are deleted after seven days.", flag:false, why:"A clear limit."},
+            {t:"They are deleted after seven days.", flag:false, why:"Seven days is a clear limit."},
             " ",
-            {t:"Some staff can watch them.", flag:true, why:"Which staff? Name the roles."},
+            {t:"Some staff can watch them.", flag:true, why:"The policy doesn’t say which staff. It should name their roles."},
             " ",
-            {t:"The council will vote again in 12 months.", flag:false, why:"It has an end and a review."},
+            {t:"The council will vote again in 12 months.", flag:false, why:"The council has to look at the cameras again, so there’s a date for a review."},
             " ",
-            {t:"Complaints are welcome.", flag:true, why:"To whom, and when will there be an answer?"}
+            {t:"Complaints are welcome.", flag:true, why:"The policy doesn’t say who gets the complaints or when people will have an answer."}
           ]
         },
         {
@@ -2636,10 +2636,10 @@ ICA.addUnit({
       level:1,
       q:"A museum counts how many people pass a sensor at the door. It saves only the total for each hour. What is saved about you?",
       options:[
-        {t:"A prediction about your next visit", why:"No record of you exists, so there’s nothing to predict from."},
-        {t:"Your path through the museum", why:"The sensor is only at the door."},
-        {t:"Almost nothing", ok:true, why:"Yes. The purpose is met without any personal record."},
-        {t:"Your face and the time", why:"The museum saves a total and no picture."}
+        {t:"A prediction about your next visit", why:"The museum has no record of you, so it can’t predict anything about you."},
+        {t:"Your path through the museum", why:"The only sensor is at the door, so it can’t follow you through the museum."},
+        {t:"Almost nothing", ok:true, why:"The museum gets the total it needs without saving anything personal."},
+        {t:"Your face and the time", why:"The museum saves only a total. It doesn’t take a picture."}
       ]
     },
     {
@@ -2648,10 +2648,10 @@ ICA.addUnit({
       level:1,
       q:"Imagine a new security law that says, “These powers end on March 1, 2030, unless parliament renews them.” What is this?",
       options:[
-        {t:"Function creep", why:"That would be a growing purpose."},
-        {t:"A sunset clause", ok:true, why:"Yes. It has an end date."},
-        {t:"A watchlist", why:"That’s a list of people."},
-        {t:"An opt-out signal", why:"That comes from a browser."}
+        {t:"Function creep", why:"Function creep means that data or a system gets more and more purposes. This law talks about its end."},
+        {t:"A sunset clause", ok:true, why:"The law has an end date, and parliament has to vote if it wants to keep the powers."},
+        {t:"A watchlist", why:"A watchlist is a list of people that a system searches for."},
+        {t:"An opt-out signal", why:"An opt-out signal comes from your browser."}
       ]
     },
     {
@@ -2660,10 +2660,10 @@ ICA.addUnit({
       level:1,
       q:"A website shows a large green “Accept” button. “Reject” is behind three more pages. What is the main effect?",
       options:[
-        {t:"More people will agree", ok:true, why:"Yes. The design pushes people to one answer."},
-        {t:"Fewer people will visit the page", why:"Nothing here tells us that."},
-        {t:"Everyone will read the privacy text", why:"A quick “accept” makes reading less likely."},
-        {t:"The site can no longer use cookies", why:"It may use them as soon as people accept."}
+        {t:"More people will agree", ok:true, why:"“Accept” is quick and “Reject” is slow, so the design pushes people to agree."},
+        {t:"Fewer people will visit the page", why:"We don’t know anything about the number of visitors."},
+        {t:"Everyone will read the privacy text", why:"A quick “Accept” button makes it less likely that people read the text."},
+        {t:"The site can no longer use cookies", why:"The site may use cookies as soon as people accept."}
       ]
     },
     {
@@ -2672,10 +2672,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine that an airport tests a system with 200,000 travelers. Twenty are on the list, and it finds all of them. It’s also wrong about 1 in every 10,000 others. About what share of alerts is correct?",
       options:[
-        {t:"Nearly all", why:"200,000 ÷ 10,000 gives about 20 wrong alerts."},
-        {t:"About one in ten", why:"That would need about 180 wrong alerts."},
-        {t:"None", why:"It finds all 20 people on the list."},
-        {t:"About half", ok:true, why:"Yes. There are about 20 wrong alerts and 20 correct ones."}
+        {t:"Nearly all", why:"The system also makes mistakes: 200,000 ÷ 10,000 gives about 20 wrong alerts."},
+        {t:"About one in ten", why:"For one in ten, there would have to be about 180 wrong alerts."},
+        {t:"None", why:"The system finds all 20 people on the list, so some alerts are correct."},
+        {t:"About half", ok:true, why:"There are about 20 wrong alerts and 20 correct ones."}
       ]
     },
     {
@@ -2684,10 +2684,10 @@ ICA.addUnit({
       level:2,
       q:"A care home wants cameras in the bedrooms because two residents fell at night. Which plan fits the four checks best?",
       options:[
-        {t:"Install the cameras now, and tell the families if something happens", why:"The residents themselves wouldn’t know. This fails honesty."},
-        {t:"Install cameras in every room, because safety comes first", why:"It skips choice, limits and gentler ways."},
-        {t:"Offer each resident a sensor, a camera or nightly visits", ok:true, why:"Yes. It meets the need and gives a real choice, including gentler ways."},
-        {t:"Do nothing, because cameras are always wrong", why:"The falls are a real problem that needs an answer."}
+        {t:"Install the cameras now, and tell the families if something happens", why:"The residents themselves wouldn’t know about the cameras, so this plan fails the honesty check."},
+        {t:"Install cameras in every room, because safety comes first", why:"This plan has no choice and no limits, and nobody has looked for a gentler way."},
+        {t:"Offer each resident a sensor, a camera or nightly visits", ok:true, why:"This plan deals with the falls, and each resident can choose. Some of the choices are gentler than a camera."},
+        {t:"Do nothing, because cameras are always wrong", why:"Two residents fell, and that’s a real problem. The home has to do something about it."}
       ]
     },
     {
@@ -2700,9 +2700,9 @@ ICA.addUnit({
         {
           t:"Ask what people wouldn’t want a neighbor, a boss or an office to know",
           ok:true,
-          why:"Yes. It asks about real situations, and different habits can appear."
+          why:"You’d be asking about real situations, so you can find out what people protect in each country."
         },
-        {t:"Repeat the same question with more people", why:"A larger number doesn’t repair an unclear question."},
+        {t:"Repeat the same question with more people", why:"The question is unclear, and it stays unclear if you ask more people."},
         {t:"Remove the privacy page for that country", why:"People there may care about things that you didn’t ask about."}
       ]
     },
@@ -2715,11 +2715,11 @@ ICA.addUnit({
         {
           t:"The two articles are from different years",
           ok:true,
-          why:"Yes. India passed its law in 2023, after the first article, so a change over time may look like a difference between countries."
+          why:"India passed its law in 2023, after the first article. A change over time may look like a difference between the countries."
         },
-        {t:"Countries on different continents can’t be compared", why:"They can, with the same questions and the same date."},
-        {t:"Articles about laws are never reliable", why:"Good ones are useful. The date is the problem."},
-        {t:"Brazil and India have the same law", why:"They have different laws."}
+        {t:"Countries on different continents can’t be compared", why:"You can compare them if you use the same questions and the same date."},
+        {t:"Articles about laws are never reliable", why:"Good articles are useful. You just have to look at the date."},
+        {t:"Brazil and India have the same law", why:"Brazil and India have different laws."}
       ]
     },
     {
@@ -2728,10 +2728,10 @@ ICA.addUnit({
       level:2,
       q:"A health app’s data is requested by a tax office. The app’s first privacy page mentioned only health. Which two ideas from this unit fit best?",
       options:[
-        {t:"Threshold, and one-to-one checking", why:"These are about face recognition."},
-        {t:"Adequacy, and group privacy", why:"These are about countries and communities."},
-        {t:"Room scan, and duty of care", why:"These are about schools and people who depend on others."},
-        {t:"Function creep, and less trust in the next health app", ok:true, why:"Yes. The purpose grows, and people may stay away next time."}
+        {t:"Threshold, and one-to-one checking", why:"Both of these ideas are about face recognition."},
+        {t:"Adequacy, and group privacy", why:"Adequacy is about countries, and group privacy is about families and communities."},
+        {t:"Room scan, and duty of care", why:"These ideas are about schools and about people who depend on others."},
+        {t:"Function creep, and less trust in the next health app", ok:true, why:"The data now has a second purpose. People who hear about it may not want to use the next health app."}
       ]
     },
     {
@@ -2740,10 +2740,10 @@ ICA.addUnit({
       level:3,
       q:"A town may use face recognition only to find missing children. After a year, the mayor adds people with unpaid fines to the list. The software hasn’t changed. What has?",
       options:[
-        {t:"The threshold, so there are more errors", why:"Nothing says that the score was changed."},
-        {t:"Nothing, because the software is the same", why:"The people who are searched for are different, and that’s an important change."},
-        {t:"The watchlist, and so the purpose", ok:true, why:"Yes. It’s function creep, done by changing the list."},
-        {t:"The system now checks one to one", why:"It still searches a crowd."}
+        {t:"The threshold, so there are more errors", why:"Nothing in the question says that the town changed the threshold."},
+        {t:"Nothing, because the software is the same", why:"The software is the same, but it now searches for different people. That’s an important change."},
+        {t:"The watchlist, and so the purpose", ok:true, why:"The mayor only changed the list, but now the system has a new purpose. This is function creep."},
+        {t:"The system now checks one to one", why:"The system still searches a whole crowd."}
       ]
     },
     {
@@ -2752,10 +2752,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine a bank that offers free accounts to customers who share their location. An account without tracking costs 8 a month. The bank says, “Everyone has a free choice.” What is the strongest criticism?",
       options:[
-        {t:"For people with little money, saying no may be too expensive", ok:true, why:"Yes. A choice that some can’t pay for isn’t equally free."},
+        {t:"For people with little money, saying no may be too expensive", ok:true, why:"Some customers can’t pay 8 a month, so their choice isn’t as free as other people’s."},
         {t:"Banks are never allowed to charge money for accounts", why:"Many banks charge a monthly fee."},
-        {t:"Location data has no value for a bank", why:"The offer suggests that it has."},
-        {t:"Customers can’t understand what a location is", why:"They probably can. The price is the problem."}
+        {t:"Location data has no value for a bank", why:"The bank gives something for the data, so it probably has some value."},
+        {t:"Customers can’t understand what a location is", why:"Customers probably do understand it. The price is the problem."}
       ]
     },
     {
@@ -2764,13 +2764,13 @@ ICA.addUnit({
       level:3,
       q:"A company gives European users a “delete my data” button and hides it from users elsewhere. It says, “We obey every law.” Which reply is fair?",
       options:[
-        {t:"“That must be false, because all countries have the same law.”", why:"Laws differ, and that’s why the button differs."},
-        {t:"“Then European users should lose the button too.”", why:"This makes things equal by taking a right away."},
+        {t:"“That must be false, because all countries have the same law.”", why:"Laws differ from country to country, and that’s why only some users see the button."},
+        {t:"“Then European users should lose the button too.”", why:"Then everyone would be equal, but only because some people lost a right."},
         {t:"“Users elsewhere don’t care, or they would complain.”", why:"They may not know that the button exists."},
         {
           t:"“That may be true, and you could still choose to offer it to everyone.”",
           ok:true,
-          why:"Yes. Obeying the law and doing more are two separate questions."
+          why:"A company can obey the law and still choose to do more than it has to."
         }
       ]
     },
@@ -2780,10 +2780,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine that a school’s software reads students’ messages. In a survey, 90% of teachers say that it makes students safer. What is the most important missing evidence?",
       options:[
-        {t:"Whether the teachers have used it for more than one school year", why:"This may help a little, but it’s still opinion."},
-        {t:"Whether 90% is higher than in the year before", why:"A growing opinion is still an opinion."},
-        {t:"Whether help came sooner than in similar schools", ok:true, why:"Yes. It compares results, and doesn’t rely on opinions."},
-        {t:"Whether the software is popular in other countries", why:"Popular tools can fail."}
+        {t:"Whether the teachers have used it for more than one school year", why:"This may help a little, but you’d still have only the teachers’ opinions."},
+        {t:"Whether 90% is higher than in the year before", why:"Even if more teachers think so now, it’s still an opinion."},
+        {t:"Whether help came sooner than in similar schools", ok:true, why:"If you compare similar schools, you can look at results and don’t have to rely on opinions."},
+        {t:"Whether the software is popular in other countries", why:"A tool can be popular and still fail."}
       ]
     }
   ],
@@ -3161,9 +3161,9 @@ ICA.addUnit({
       level:1,
       q:"What is the difference between recording and predicting?",
       options:[
-        {t:"Recording saves what happened; predicting guesses", ok:true, why:"Yes. That’s why a prediction is harder to check."},
-        {t:"Recording is done by people, and predicting is done by cameras", why:"Both can involve people and machines."},
-        {t:"Recording is always legal, and predicting is always illegal", why:"Neither is true. It depends on the law and the use."},
+        {t:"Recording saves what happened; predicting guesses", ok:true, why:"You can check a recording against what happened. That’s harder with a prediction, because it’s only a guess."},
+        {t:"Recording is done by people, and predicting is done by cameras", why:"People and machines can do both."},
+        {t:"Recording is always legal, and predicting is always illegal", why:"Neither is always legal or illegal. It depends on the law and on the use."},
         {t:"There is no difference: both save information about the past", why:"A prediction adds a guess to the saved information."}
       ]
     },
@@ -3173,10 +3173,10 @@ ICA.addUnit({
       level:1,
       q:"What is a chilling effect?",
       options:[
-        {t:"A computer slows down when it stores too many videos", why:"The word describes people’s behavior, not machines."},
-        {t:"People stop breaking the law because the punishment is high", why:"That’s deterrence. A chilling effect is about lawful actions."},
-        {t:"A company deletes data after a fixed number of days", why:"That’s a time limit for keeping data."},
-        {t:"People avoid something lawful because they may be watched", ok:true, why:"Yes. They stay away, although nothing forbids it."}
+        {t:"A computer slows down when it stores too many videos", why:"A chilling effect is about how people behave, not about machines."},
+        {t:"People stop breaking the law because the punishment is high", why:"This is called deterrence. A chilling effect is about lawful actions."},
+        {t:"A company deletes data after a fixed number of days", why:"This is a time limit for keeping data."},
+        {t:"People avoid something lawful because they may be watched", ok:true, why:"People stay away from something, although nothing forbids it."}
       ]
     },
     {
@@ -3185,10 +3185,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine that a supermarket sells its “anonymous” shopping lists. One list shows gluten-free bread, baby food and a rare medicine, bought every Friday in a village of 200 people. What is the problem?",
       options:[
-        {t:"Shopping lists are always secret by law in every country", why:"Laws differ. The problem here is that a family can be recognized."},
-        {t:"The list doesn’t include enough products to be useful", why:"It’s useful enough to recognize someone."},
-        {t:"Together, the facts may point to one family", ok:true, why:"Yes. This is the aggregation effect in a small group."},
-        {t:"There’s no problem, because no name is on the list", why:"The Strava map had no names either."}
+        {t:"Shopping lists are always secret by law in every country", why:"Laws differ from country to country. The problem in this village is that someone could recognize a family."},
+        {t:"The list doesn’t include enough products to be useful", why:"The list has enough products for someone to recognize the buyer."},
+        {t:"Together, the facts may point to one family", ok:true, why:"Each fact says little, but in a small village all of them together can fit just one family. This is the aggregation effect."},
+        {t:"There’s no problem, because no name is on the list", why:"There were no names on the Strava map either, and it still revealed something."}
       ]
     },
     {
@@ -3197,10 +3197,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine that a city says: “Our new sensors make the park safer.” Which of the five questions is still completely open?",
       options:[
-        {t:"Is the park in a city?", why:"The sentence already says so."},
-        {t:"What is kept, and for how long?", ok:true, why:"Yes. The sentence says nothing about records."},
-        {t:"What is the purpose, in general?", why:"It gives one: safety. You may still ask for more detail."},
-        {t:"Are the sensors new?", why:"The sentence says that they are."}
+        {t:"Is the park in a city?", why:"The sentence already says that the park is in a city."},
+        {t:"What is kept, and for how long?", ok:true, why:"The city doesn’t say anything about records."},
+        {t:"What is the purpose, in general?", why:"The city gives a general purpose, which is safety. You may still ask for more detail."},
+        {t:"Are the sensors new?", why:"The sentence already says that the sensors are new."}
       ]
     },
     {
@@ -3209,9 +3209,9 @@ ICA.addUnit({
       level:3,
       q:"A review finds that street cameras reduce theft in parking lots. A town uses this to support a system that scores people as “likely thieves.” What is wrong with the argument?",
       options:[
-        {t:"The evidence is about recording, not predicting", ok:true, why:"Yes. A different step needs its own evidence."},
+        {t:"The evidence is about recording, not predicting", ok:true, why:"The review looked at cameras that record. A system that predicts is a different step, so it needs its own evidence."},
         {t:"Reviews of many studies are weaker than a single study", why:"A good review is usually stronger than one study."},
-        {t:"Parking lots are private places, so research about them doesn’t count", why:"Research there counts, for parking lots."},
+        {t:"Parking lots are private places, so research about them doesn’t count", why:"The research does count, but only for parking lots."},
         {t:"Theft can’t be measured, so no study of it is useful", why:"Theft can be measured, with some error."}
       ]
     },
@@ -3221,10 +3221,10 @@ ICA.addUnit({
       level:3,
       q:"Suppose that after a law on phone surveillance, calls to a health advice line fall by a fifth. What is the most careful conclusion?",
       options:[
-        {t:"The law made people healthier, so they call less", why:"Nothing here measures health."},
-        {t:"The callers told researchers that they were afraid of being recorded", why:"The data counts calls. It gives no reasons."},
-        {t:"The law can’t matter, because calling the line is legal", why:"A chilling effect is about lawful things."},
-        {t:"It may be a chilling effect, or something else", ok:true, why:"Yes. A drop fits the idea and doesn’t prove it."}
+        {t:"The law made people healthier, so they call less", why:"Nobody measured people’s health here."},
+        {t:"The callers told researchers that they were afraid of being recorded", why:"The data only counts the calls. It doesn’t give any reasons."},
+        {t:"The law can’t matter, because calling the line is legal", why:"A chilling effect is about lawful things, so the law could still matter."},
+        {t:"It may be a chilling effect, or something else", ok:true, why:"A chilling effect could explain the drop, but the drop alone doesn’t prove it."}
       ]
     },
     {
@@ -3233,10 +3233,10 @@ ICA.addUnit({
       level:1,
       q:"What did the judge in Ohio decide in 2022?",
       options:[
-        {t:"Universities may not give tests on a computer", why:"Online tests are still allowed."},
-        {t:"Students must pay for their own test supervisors", why:"Cost wasn’t the question."},
-        {t:"The room scans were an unreasonable search", ok:true, why:"Yes. The decision was about this practice."},
-        {t:"Teachers may enter a student’s home before a test", why:"The case made it harder to look into a home."}
+        {t:"Universities may not give tests on a computer", why:"Universities may still give online tests."},
+        {t:"Students must pay for their own test supervisors", why:"The case wasn’t about who pays for a test."},
+        {t:"The room scans were an unreasonable search", ok:true, why:"The judge decided only about this practice, not about every online exam."},
+        {t:"Teachers may enter a student’s home before a test", why:"The case made it harder to look into a student’s home."}
       ]
     },
     {
@@ -3245,10 +3245,10 @@ ICA.addUnit({
       level:1,
       q:"Which question belongs to the “choice” check?",
       options:[
-        {t:"Is there really a problem to solve?", why:"That’s the need check."},
-        {t:"Can the person say no without a real loss?", ok:true, why:"Yes. Without that, agreement means little."},
-        {t:"When will the video be deleted?", why:"That’s part of the limits check."},
-        {t:"Has everyone been told clearly that there is a camera?", why:"That’s the honesty check."}
+        {t:"Is there really a problem to solve?", why:"This question belongs to the need check."},
+        {t:"Can the person say no without a real loss?", ok:true, why:"If people lose something when they say no, their agreement means little."},
+        {t:"When will the video be deleted?", why:"This question is part of the limits check."},
+        {t:"Has everyone been told clearly that there is a camera?", why:"This question belongs to the honesty check."}
       ]
     },
     {
@@ -3257,10 +3257,10 @@ ICA.addUnit({
       level:2,
       q:"A school asks parents to sign a form for face recognition at the lunch counter. Students who don’t sign must wait at the end of the line. Which check is weakest?",
       options:[
-        {t:"Choice", ok:true, why:"Yes. Saying no brings a daily punishment."},
-        {t:"Honesty", why:"The parents have been told, so honesty is better than choice here."},
+        {t:"Choice", ok:true, why:"Students who don’t sign have to wait longer every day, so it’s hard for a family to say no."},
+        {t:"Honesty", why:"The school has told the parents, so honesty isn’t the weakest check."},
         {t:"Need, because schools never have long lines", why:"The line may be a real problem. We don’t know."},
-        {t:"None, because a signed form settles everything", why:"In Sweden, signed agreement wasn’t enough."}
+        {t:"None, because a signed form settles everything", why:"The parents in the Swedish case had agreed too, and it wasn’t enough."}
       ]
     },
     {
@@ -3269,9 +3269,9 @@ ICA.addUnit({
       level:2,
       q:"Your cousin shares her location with her parents on weekends, and she can see theirs. They agreed to talk about it again in June. Why is this close to the “care” side?",
       options:[
-        {t:"Location apps never make mistakes", why:"They do. That isn’t what makes it feel like care."},
-        {t:"Parents are always allowed to do what they like", why:"Laws and good sense both set limits."},
-        {t:"It’s open, limited and shared", ok:true, why:"Yes. It passes honesty, limits and choice better than a secret app."},
+        {t:"Location apps never make mistakes", why:"Location apps do make mistakes. Your cousin’s plan feels like care for a different reason."},
+        {t:"Parents are always allowed to do what they like", why:"Laws and good sense both set limits for parents."},
+        {t:"It’s open, limited and shared", ok:true, why:"Your cousin knows about it, it’s only on weekends, and they’ll talk about it again. A secret app would fail these checks."},
         {t:"It costs nothing", why:"A free app can also be used for control."}
       ]
     },
@@ -3281,9 +3281,9 @@ ICA.addUnit({
       level:3,
       q:"Imagine a software company that says its school program “prevented 300 tragedies.” Which question would test this best?",
       options:[
-        {t:"How many schools use your program?", why:"This tells you about sales."},
-        {t:"How did you decide that a tragedy would have happened?", ok:true, why:"Yes. The number depends on a guess about what didn’t happen."},
-        {t:"Which programming language do you use?", why:"This has nothing to do with the claim."},
+        {t:"How many schools use your program?", why:"The answer would tell you about sales, not about tragedies."},
+        {t:"How did you decide that a tragedy would have happened?", ok:true, why:"To get the number 300, somebody had to guess what would have happened without the software."},
+        {t:"Which programming language do you use?", why:"The programming language has nothing to do with the claim."},
         {t:"Do the school principals like it?", why:"People can like a tool that doesn’t work."}
       ]
     },
@@ -3293,9 +3293,9 @@ ICA.addUnit({
       level:3,
       q:"What do the Swedish school case and the Ohio case have in common?",
       options:[
-        {t:"In both, a good goal didn’t excuse the method", ok:true, why:"Yes. Both decisions accepted the goal and looked at the method."},
+        {t:"In both, a good goal didn’t excuse the method", ok:true, why:"Both decisions accepted the goal, but they didn’t accept the way the school tried to reach it."},
         {t:"In both, a machine confused one student with another", why:"Neither case was about this kind of mistake."},
-        {t:"In both, the students had never been told", why:"The Swedish parents had agreed, and the Ohio student got an email."},
+        {t:"In both, the students had never been told", why:"The Swedish parents had agreed, and the student in Ohio got an email."},
         {t:"In both, a court closed the school for a time", why:"Neither school was closed."}
       ]
     },
@@ -3305,10 +3305,10 @@ ICA.addUnit({
       level:1,
       q:"What is a watchlist?",
       options:[
-        {t:"A list of places where cameras are installed", why:"That would be a camera map."},
-        {t:"A list of police officers on duty", why:"This has nothing to do with face recognition."},
-        {t:"The scores that the software gives to each face", why:"Scores are compared with the threshold."},
-        {t:"The list of people that a system searches for", ok:true, why:"Yes. People decide who is on it."}
+        {t:"A list of places where cameras are installed", why:"A list of places with cameras would be more like a camera map."},
+        {t:"A list of police officers on duty", why:"A list of officers has nothing to do with face recognition."},
+        {t:"The scores that the software gives to each face", why:"The software gives these scores and compares them with the threshold."},
+        {t:"The list of people that a system searches for", ok:true, why:"People decide who is on this list, and the system then searches for them."}
       ]
     },
     {
@@ -3317,10 +3317,10 @@ ICA.addUnit({
       level:1,
       q:"Which example is searching (one to many)?",
       options:[
-        {t:"Your laptop unlocks when you look at it", why:"It compares you with one face."},
-        {t:"A bank app checks that you’re the owner of the account", why:"One person, one picture."},
-        {t:"A gate camera looks for banned visitors", ok:true, why:"Yes. Each face is compared with many."},
-        {t:"An officer compares you with your passport photo", why:"This is checking, done by a person."}
+        {t:"Your laptop unlocks when you look at it", why:"Your laptop compares you with only one face."},
+        {t:"A bank app checks that you’re the owner of the account", why:"The bank compares one person with one picture."},
+        {t:"A gate camera looks for banned visitors", ok:true, why:"The camera compares each visitor with everyone on the list."},
+        {t:"An officer compares you with your passport photo", why:"The officer compares one person with one photo, so this is checking."}
       ]
     },
     {
@@ -3329,10 +3329,10 @@ ICA.addUnit({
       level:2,
       q:"A shop’s system gives 20 alerts in a month. The staff find that 15 were about the wrong person. The shop wants fewer mistakes. What happens if it raises the threshold?",
       options:[
-        {t:"Fewer wrong alerts, and it won’t miss anyone", why:"Moving the dial can’t improve both."},
-        {t:"Fewer wrong alerts, and more missed people", ok:true, why:"Yes. That’s the trade between the two errors."},
+        {t:"Fewer wrong alerts, and it won’t miss anyone", why:"The shop is only moving the threshold, and that can’t improve both kinds of error."},
+        {t:"Fewer wrong alerts, and more missed people", ok:true, why:"If the shop wants fewer wrong alerts, it has to accept that the system will miss more people."},
         {t:"The list becomes shorter", why:"Only people can shorten the list."},
-        {t:"The same number of alerts, but faster", why:"A stricter score changes the number."}
+        {t:"The same number of alerts, but faster", why:"With a stricter score, the number of alerts changes."}
       ]
     },
     {
@@ -3341,10 +3341,10 @@ ICA.addUnit({
       level:2,
       q:"What was the main problem in the Welsh case of 2020?",
       options:[
-        {t:"The rules left “who” and “where” too open", ok:true, why:"Yes. A later London policy was judged clear enough."},
-        {t:"Face recognition had been banned by Parliament", why:"There was no such ban."},
-        {t:"The cameras had been bought from the wrong company, without a contract", why:"The case wasn’t about the seller."},
-        {t:"The software recognized every single face correctly", why:"It didn’t, and this wasn’t the problem."}
+        {t:"The rules left “who” and “where” too open", ok:true, why:"The rules didn’t say clearly who could be on the list and where the police could use it. A later London policy was judged clear enough."},
+        {t:"Face recognition had been banned by Parliament", why:"Parliament hadn’t banned it."},
+        {t:"The cameras had been bought from the wrong company, without a contract", why:"The case wasn’t about the company that sold the cameras."},
+        {t:"The software recognized every single face correctly", why:"The software did make mistakes, and the case wasn’t about perfect results."}
       ]
     },
     {
@@ -3354,9 +3354,9 @@ ICA.addUnit({
       q:"Imagine that a police force says, “Only 0.01% of the people we scan get a wrong alert.” It scanned 2 million people, and 100 alerts were correct. What should you add?",
       options:[
         {t:"That means about 20 wrong alerts, so the system is excellent", why:"Check the calculation: 0.01% of 2 million is 200."},
-        {t:"The percentage must be wrong, because it’s so small", why:"It can be right. The crowd is large."},
-        {t:"Nothing: a small percentage settles the question", why:"In a large crowd, a small percentage can be many people."},
-        {t:"That means about 200 wrong alerts, twice as many as correct ones", ok:true, why:"Yes. 0.01% of 2 million is 200."}
+        {t:"The percentage must be wrong, because it’s so small", why:"The percentage can be right. The crowd is very large."},
+        {t:"Nothing: a small percentage settles the question", why:"In a large crowd, even a small percentage can be many people."},
+        {t:"That means about 200 wrong alerts, twice as many as correct ones", ok:true, why:"0.01% of 2 million is 200, and only 100 alerts were correct."}
       ]
     },
     {
@@ -3365,10 +3365,10 @@ ICA.addUnit({
       level:3,
       q:"Which statement about face recognition can be settled by evidence?",
       options:[
-        {t:"Safety matters more than being unknown in a crowd", why:"This is a judgment about values."},
-        {t:"A free society shouldn’t scan people’s faces", why:"This is a value, and people disagree about it."},
-        {t:"The system makes more mistakes at night", ok:true, why:"Yes. This can be tested."},
-        {t:"Wanted people have no right to complain", why:"This is a question of rights and values."}
+        {t:"Safety matters more than being unknown in a crowd", why:"“Matters more” is a judgment about values."},
+        {t:"A free society shouldn’t scan people’s faces", why:"“Shouldn’t” shows that this is about values, and people disagree about it."},
+        {t:"The system makes more mistakes at night", ok:true, why:"You can test the system during the day and at night and count the mistakes."},
+        {t:"Wanted people have no right to complain", why:"This is a question about rights and values."}
       ]
     },
     {
@@ -3377,10 +3377,10 @@ ICA.addUnit({
       level:1,
       q:"What is function creep?",
       options:[
-        {t:"A program gets slower as it gets older", why:"That’s about speed."},
-        {t:"Data gets more and more uses", ok:true, why:"Yes. The purpose grows while the data stays the same."},
-        {t:"A law ends on a fixed date", why:"That’s a sunset clause."},
-        {t:"Someone secretly enters a computer system", why:"That’s an attack from outside. Function creep is done by the owners."}
+        {t:"A program gets slower as it gets older", why:"Function creep has nothing to do with speed."},
+        {t:"Data gets more and more uses", ok:true, why:"The data stays the same, but people find more and more purposes for it."},
+        {t:"A law ends on a fixed date", why:"An end date like this is called a sunset clause."},
+        {t:"Someone secretly enters a computer system", why:"This is an attack from outside. With function creep, the owners of the data are the ones who do it."}
       ]
     },
     {
@@ -3389,10 +3389,10 @@ ICA.addUnit({
       level:1,
       q:"What does a sunset clause do?",
       options:[
-        {t:"It limits surveillance to daylight hours", why:"The “sunset” is only a picture for the end of the law."},
-        {t:"It hides a law from the public for a time", why:"It does nothing secret."},
-        {t:"It allows a court to change the text of a law", why:"It’s about time, not about courts."},
-        {t:"It ends a law on a date, unless lawmakers vote again", ok:true, why:"Yes. It forces a new debate."}
+        {t:"It limits surveillance to daylight hours", why:"The word “sunset” is only a picture for the end of the law."},
+        {t:"It hides a law from the public for a time", why:"The clause doesn’t make anything secret."},
+        {t:"It allows a court to change the text of a law", why:"A sunset clause is about time, not about courts."},
+        {t:"It ends a law on a date, unless lawmakers vote again", ok:true, why:"If lawmakers want to keep the law, they have to debate it again."}
       ]
     },
     {
@@ -3401,10 +3401,10 @@ ICA.addUnit({
       level:2,
       q:"A city’s parking cameras were bought to find unpaid parking. Now an office wants to use them to see who attends political meetings. Which protection would have helped most?",
       options:[
-        {t:"Better cameras with a higher resolution", why:"They would make the new use easier."},
-        {t:"A longer time before the videos are deleted", why:"More data makes function creep more likely."},
-        {t:"A public list of permitted uses", ok:true, why:"Yes. It stops the purpose from growing."},
-        {t:"A smaller parking fee for people who live there", why:"The price has nothing to do with it."}
+        {t:"Better cameras with a higher resolution", why:"Better cameras would make the new use even easier."},
+        {t:"A longer time before the videos are deleted", why:"If there’s more data, function creep is more likely."},
+        {t:"A public list of permitted uses", ok:true, why:"With a public list, people can see that the cameras are only for parking. The office couldn’t just add a new purpose."},
+        {t:"A smaller parking fee for people who live there", why:"The price of parking has nothing to do with the new use."}
       ]
     },
     {
@@ -3414,8 +3414,8 @@ ICA.addUnit({
       q:"What did the European Court of Human Rights say in 2021 about bulk collection?",
       options:[
         {t:"It’s always forbidden, whatever the safeguards are", why:"The court didn’t say this."},
-        {t:"It can be allowed, with full safeguards", ok:true, why:"Yes. The UK’s earlier system didn’t have them."},
-        {t:"It’s always allowed when a government says that it needs it", why:"The court found a violation, so this can’t be right."},
+        {t:"It can be allowed, with full safeguards", ok:true, why:"The court wants safeguards from beginning to end. The UK’s earlier system didn’t have them."},
+        {t:"It’s always allowed when a government says that it needs it", why:"The court found a violation in this case, so a government can’t just decide it alone."},
         {t:"It’s a question that only national parliaments may discuss", why:"The court did decide about it."}
       ]
     },
@@ -3425,10 +3425,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine that a minister says, “Trust us. This government will never misuse the data.” What is the best reply?",
       options:[
-        {t:"“Which rule will bind the next government?”", ok:true, why:"Yes. Limits should work whoever is in power."},
+        {t:"“Which rule will bind the next government?”", ok:true, why:"The minister can’t promise anything for the next government. A rule still works when other people are in power."},
         {t:"“Then we don’t need a law, because you’ve promised.”", why:"A promise ends when the person leaves."},
-        {t:"“All governments lie, so nothing can be done.”", why:"This gives up on limits that have worked."},
-        {t:"“If the data is safe from hackers, that’s enough.”", why:"Misuse by the owner is a different danger."}
+        {t:"“All governments lie, so nothing can be done.”", why:"Some limits have worked, so it’s too early to give up."},
+        {t:"“If the data is safe from hackers, that’s enough.”", why:"Safety from hackers is good, but the owner of the data could misuse it too."}
       ]
     },
     {
@@ -3437,10 +3437,10 @@ ICA.addUnit({
       level:3,
       q:"Which sentence describes the state of Section 702 on December 23, 2026 most carefully?",
       options:[
-        {t:"The program had ended for good in June 2026", why:"The law expired, but collection continued under earlier approvals."},
+        {t:"The program had ended for good in June 2026", why:"The law expired in June, but collection continued under earlier approvals."},
         {t:"A warrant was now needed for each search about an American", why:"The extension didn’t include this rule."},
-        {t:"A court had closed the program in December", why:"The December news was about votes in Congress."},
-        {t:"Congress had voted to extend it, with conditions", ok:true, why:"Yes. It says what had happened, and that conditions remained."}
+        {t:"A court had closed the program in December", why:"The news in December was about votes in Congress, not about a court."},
+        {t:"Congress had voted to extend it, with conditions", ok:true, why:"This sentence says what had already happened, and it also mentions the conditions."}
       ]
     },
     {
@@ -3449,9 +3449,9 @@ ICA.addUnit({
       level:1,
       q:"What did nine judges in India agree on in 2017?",
       options:[
-        {t:"The identity system Aadhaar must be closed", why:"Another decision, in 2018, allowed it with limits."},
+        {t:"The identity system Aadhaar must be closed", why:"The court decided about Aadhaar later, in 2018, and allowed it with limits."},
         {t:"Privacy matters only to rich people", why:"The judges rejected the idea that privacy isn’t a basic right."},
-        {t:"Privacy is a basic right under the constitution", ok:true, why:"Yes. The decision was unanimous."},
+        {t:"Privacy is a basic right under the constitution", ok:true, why:"All nine judges agreed that the constitution protects privacy."},
         {t:"Every citizen must have a smartphone", why:"The case wasn’t about phones."}
       ]
     },
@@ -3461,10 +3461,10 @@ ICA.addUnit({
       level:1,
       q:"What does “group privacy” mean?",
       options:[
-        {t:"A chat group can have only a few members", why:"That’s a setting in an app."},
-        {t:"A family or community should have a say about some information", ok:true, why:"Yes. A DNA test is an example."},
-        {t:"Everyone in a group must share a password", why:"That would be bad security."},
-        {t:"A company may share data within its own group", why:"That’s about companies, and it isn’t the idea here."}
+        {t:"A chat group can have only a few members", why:"The number of members is only a setting in an app."},
+        {t:"A family or community should have a say about some information", ok:true, why:"A DNA test is a good example, because it also says something about your relatives."},
+        {t:"Everyone in a group must share a password", why:"It would be bad security to share a password like this."},
+        {t:"A company may share data within its own group", why:"Here, “group” means several companies. Group privacy is about something else."}
       ]
     },
     {
@@ -3473,10 +3473,10 @@ ICA.addUnit({
       level:2,
       q:"You visit a home where everyone sleeps in one room. Which conclusion is best supported?",
       options:[
-        {t:"They may protect privacy in other ways", ok:true, why:"Yes. Look for other signals, such as looking away."},
-        {t:"They have no sense of privacy", why:"Few walls don’t mean no rules."},
-        {t:"They would be happy to be photographed with their things", why:"Nothing you’ve seen tells you this."},
-        {t:"They must want a house with more rooms", why:"Perhaps, but you’d have to ask."}
+        {t:"They may protect privacy in other ways", ok:true, why:"Look for other signals, such as people looking away."},
+        {t:"They have no sense of privacy", why:"A home can have few walls and still have rules about privacy."},
+        {t:"They would be happy to be photographed with their things", why:"You haven’t seen anything that tells you this."},
+        {t:"They must want a house with more rooms", why:"They may want one, but you’d have to ask."}
       ]
     },
     {
@@ -3485,10 +3485,10 @@ ICA.addUnit({
       level:2,
       q:"Which question is best when you plan a photo page with a partner organization abroad?",
       options:[
-        {t:"“You don’t mind photos in your culture, do you?”", why:"It guesses the answer and makes “no” difficult."},
-        {t:"“Is privacy important in your country?”", why:"This is too general, and it may sound like a test."},
-        {t:"“Our rules are strict. Can you follow them?”", why:"It assumes that only your rules matter."},
-        {t:"“What would people there be comfortable with?”", ok:true, why:"Yes. It asks, and it doesn’t guess."}
+        {t:"“You don’t mind photos in your culture, do you?”", why:"You’ve already guessed the answer, and it’s hard for your partner to say no."},
+        {t:"“Is privacy important in your country?”", why:"This question is too general, and it may sound like a test."},
+        {t:"“Our rules are strict. Can you follow them?”", why:"This question assumes that only your rules matter."},
+        {t:"“What would people there be comfortable with?”", ok:true, why:"You’re asking your partner and not guessing the answer."}
       ]
     },
     {
@@ -3497,10 +3497,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine that a minister says, “Privacy isn’t part of our culture.” What does this lesson suggest you ask first?",
       options:[
-        {t:"Which other minister has said the same thing?", why:"Two ministers may share the same interest."},
-        {t:"When was the country’s first telephone installed?", why:"This doesn’t test the claim."},
-        {t:"What do the people who are watched say?", ok:true, why:"Yes. People with power may gain from this claim."},
-        {t:"How can we teach them our idea of privacy?", why:"It accepts the claim without checking it."}
+        {t:"Which other minister has said the same thing?", why:"Two ministers may share the same interest, so a second one doesn’t prove much."},
+        {t:"When was the country’s first telephone installed?", why:"The date of the first telephone doesn’t tell you if the claim is true."},
+        {t:"What do the people who are watched say?", ok:true, why:"The minister may gain from this claim, so ask the people it affects."},
+        {t:"How can we teach them our idea of privacy?", why:"With this question, you accept the claim without checking it."}
       ]
     },
     {
@@ -3509,10 +3509,10 @@ ICA.addUnit({
       level:3,
       q:"Which finding would most weaken the claim “privacy is universal at its center”?",
       options:[
-        {t:"A society with no rules about what may be seen or asked", ok:true, why:"Yes. One clear case like this would count against it."},
-        {t:"A country without a privacy law", why:"People can have strong rules without a law."},
-        {t:"A society where families share one large room", why:"They may protect privacy by other means."},
-        {t:"A language that borrowed its word for privacy from another language", why:"An idea can exist before its modern word."}
+        {t:"A society with no rules about what may be seen or asked", ok:true, why:"The claim is about all societies, so one clear case like this would count against it."},
+        {t:"A country without a privacy law", why:"People can have strong rules about privacy without a law."},
+        {t:"A society where families share one large room", why:"These families may protect their privacy in other ways."},
+        {t:"A language that borrowed its word for privacy from another language", why:"People can have an idea before they have a modern word for it."}
       ]
     },
     {
@@ -3521,10 +3521,10 @@ ICA.addUnit({
       level:1,
       q:"What is an opt-out system?",
       options:[
-        {t:"Data may be used only after you agree", why:"That’s closer to opt-in."},
-        {t:"Data may never leave the country", why:"That’s a rule about location."},
+        {t:"Data may be used only after you agree", why:"This rule is closer to opt-in."},
+        {t:"Data may never leave the country", why:"This rule is about where the data is stored."},
         {t:"Data may be used only by the state", why:"Opt-out rules are usually about companies."},
-        {t:"Data may be used until you tell the company to stop", ok:true, why:"Yes. You have to act."}
+        {t:"Data may be used until you tell the company to stop", ok:true, why:"The company can start without asking, and you have to do something to stop it."}
       ]
     },
     {
@@ -3533,10 +3533,10 @@ ICA.addUnit({
       level:1,
       q:"Which place had no general national data protection law in December 2026?",
       options:[
-        {t:"Brazil", why:"Its LGPD is a national law."},
-        {t:"Nigeria", why:"It passed a national law in 2023."},
-        {t:"The United States", ok:true, why:"Yes. It has special laws, and 24 states had broad ones."},
-        {t:"China", why:"Its national law has been in force since 2021."}
+        {t:"Brazil", why:"Brazil has a national law, the LGPD."},
+        {t:"Nigeria", why:"Nigeria passed a national law in 2023."},
+        {t:"The United States", ok:true, why:"The United States has national laws only for special areas. There were also broad laws in 24 states."},
+        {t:"China", why:"China’s national law has been in force since 2021."}
       ]
     },
     {
@@ -3545,10 +3545,10 @@ ICA.addUnit({
       level:2,
       q:"A company moves customer data from Portugal to Brazil in late 2026. Why has this become easier?",
       options:[
-        {t:"Portugal has left the European Union", why:"It’s still a member of the EU."},
-        {t:"The EU has recognized Brazil’s protection", ok:true, why:"Yes. This is an adequacy decision."},
-        {t:"Brazil has copied the GDPR word for word", why:"The laws are similar, but not the same."},
-        {t:"Data protection doesn’t apply to companies", why:"It applies to them in both places."}
+        {t:"Portugal has left the European Union", why:"Portugal is still a member of the EU."},
+        {t:"The EU has recognized Brazil’s protection", ok:true, why:"The EU decided that Brazil protects data well enough. This is called an adequacy decision."},
+        {t:"Brazil has copied the GDPR word for word", why:"The two laws are similar, but not the same."},
+        {t:"Data protection doesn’t apply to companies", why:"Companies have to follow data protection rules in both places."}
       ]
     },
     {
@@ -3557,10 +3557,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine this headline: “New GDPR now in force,” dated December 2026. What should you do?",
       options:[
-        {t:"Check whether the text was adopted", ok:true, why:"Yes. At that time, the talks weren’t finished."},
-        {t:"Share it at once, because laws change fast", why:"Speed doesn’t make it correct."},
-        {t:"Ignore all news about laws until 2030", why:"You’d miss real changes."},
-        {t:"Assume that your own country has adopted it too", why:"The EU’s law doesn’t change every other law."}
+        {t:"Check whether the text was adopted", ok:true, why:"The talks about the changes weren’t finished in December 2026, so the headline can’t be right."},
+        {t:"Share it at once, because laws change fast", why:"Laws can change fast, but the headline may still be wrong."},
+        {t:"Ignore all news about laws until 2030", why:"You’d miss the changes that are real."},
+        {t:"Assume that your own country has adopted it too", why:"When the EU changes its law, other countries keep their own."}
       ]
     },
     {
@@ -3570,9 +3570,9 @@ ICA.addUnit({
       q:"Imagine two countries. Country X has a long, strict law and an office with six employees. Country Y has a shorter law and an office with 300. What can you say about protection?",
       options:[
         {t:"X protects people better, because its law is stricter", why:"Six people can’t check many companies."},
-        {t:"Y protects people better, because short laws are clearer", why:"The length alone doesn’t show this."},
-        {t:"Both protect people equally, because both have a law", why:"A law can exist and have little effect."},
-        {t:"You can’t rank them from these facts alone", ok:true, why:"Yes. Text and enforcement both matter."}
+        {t:"Y protects people better, because short laws are clearer", why:"The length of a law alone doesn’t show how well it protects people."},
+        {t:"Both protect people equally, because both have a law", why:"A country can have a law that has little effect."},
+        {t:"You can’t rank them from these facts alone", ok:true, why:"You’d need to know what the laws say and also how well they’re enforced."}
       ]
     },
     {
@@ -3581,10 +3581,10 @@ ICA.addUnit({
       level:3,
       q:"Someone says, “A study shows that the GDPR killed innovation.” They mean the 2022 app store study. What is the fairest reply?",
       options:[
-        {t:"“The study is wrong, because privacy is a human right.”", why:"A value can’t show that a count is wrong."},
+        {t:"“The study is wrong, because privacy is a human right.”", why:"Your values can’t show that a count is wrong."},
         {t:"“It’s true, so all privacy laws should end.”", why:"The study didn’t look at the benefits, or at other laws."},
-        {t:"“It found fewer apps, but not how useful they were.”", ok:true, why:"Yes. It keeps the finding and its limit."},
-        {t:"“Apps aren’t innovation, so the study says nothing.”", why:"New apps can be a sign of innovation."}
+        {t:"“It found fewer apps, but not how useful they were.”", ok:true, why:"This reply accepts the result, and it also says what the study didn’t find out."},
+        {t:"“Apps aren’t innovation, so the study says nothing.”", why:"New apps can be a sign of innovation, so the study does say something."}
       ]
     },
     {
@@ -3593,10 +3593,10 @@ ICA.addUnit({
       level:1,
       q:"What is consent fatigue?",
       options:[
-        {t:"Being too tired in the evening to sign a long contract", why:"It’s about the number of questions, not the time of day."},
-        {t:"Being asked so often that you stop reading", ok:true, why:"Yes. The questions lose their meaning."},
-        {t:"A law that ends consent after one year", why:"It isn’t a law."},
-        {t:"A company that refuses to ask for permission", why:"This is a different problem."}
+        {t:"Being too tired in the evening to sign a long contract", why:"Consent fatigue comes from the number of questions, not from the time of day."},
+        {t:"Being asked so often that you stop reading", ok:true, why:"If you see the same questions all the time, they lose their meaning and you just click."},
+        {t:"A law that ends consent after one year", why:"Consent fatigue is something that happens to people. It isn’t a law."},
+        {t:"A company that refuses to ask for permission", why:"A company that doesn’t ask at all is a different problem."}
       ]
     },
     {
@@ -3605,10 +3605,10 @@ ICA.addUnit({
       level:1,
       q:"What does an opt-out signal such as Global Privacy Control do?",
       options:[
-        {t:"It tells each website that you don’t want your data sold", ok:true, why:"Yes. Whether the site must obey depends on the law."},
+        {t:"It tells each website that you don’t want your data sold", ok:true, why:"The signal says what you want. Whether the site must obey it depends on the law."},
         {t:"It makes you invisible on the internet", why:"Sites can still see your visit."},
-        {t:"It deletes the data that companies already have", why:"A deletion request does that."},
-        {t:"It blocks every advertisement on the page", why:"That’s an ad blocker."}
+        {t:"It deletes the data that companies already have", why:"For that, you’d have to send a deletion request."},
+        {t:"It blocks every advertisement on the page", why:"You’d need an ad blocker for that."}
       ]
     },
     {
@@ -3617,10 +3617,10 @@ ICA.addUnit({
       level:2,
       q:"A cleaner must use an app that tracks her location all day, or lose her job. A friend says, “Just don’t install it.” What does the friend miss?",
       options:[
-        {t:"Location apps can’t be deleted from a phone", why:"They usually can. The problem is the job."},
-        {t:"She could simply buy a second phone", why:"This doesn’t remove the employer’s rule."},
-        {t:"Tracking is always forbidden at work", why:"It isn’t. Many laws allow it, with limits."},
-        {t:"Saying no would cost her the job", ok:true, why:"Yes. Ask what happens to the person who refuses."}
+        {t:"Location apps can’t be deleted from a phone", why:"You can usually delete them. The problem is her job."},
+        {t:"She could simply buy a second phone", why:"A second phone doesn’t change the employer’s rule."},
+        {t:"Tracking is always forbidden at work", why:"Many laws allow tracking at work, with limits."},
+        {t:"Saying no would cost her the job", ok:true, why:"When you hear “just say no,” ask what happens to the person who refuses."}
       ]
     },
     {
@@ -3630,8 +3630,8 @@ ICA.addUnit({
       q:"In the Kenyan case about eye scans, why wasn’t the people’s “yes” enough?",
       options:[
         {t:"Kenya doesn’t allow anyone to use the internet for payments", why:"The case wasn’t about payments."},
-        {t:"They had been offered tokens for the scan", ok:true, why:"Yes. The court found that this wasn’t proper consent."},
-        {t:"The scans had been of poor quality", why:"Quality wasn’t the reason."},
+        {t:"They had been offered tokens for the scan", ok:true, why:"The court found that people hadn’t given proper consent, because they were offered tokens for it."},
+        {t:"The scans had been of poor quality", why:"The case wasn’t about how good the scans were."},
         {t:"Only a doctor may look at a person’s eyes", why:"The case was about data and consent."}
       ]
     },
@@ -3641,10 +3641,10 @@ ICA.addUnit({
       level:3,
       q:"Two camera policies have the same purpose. Policy A says, “Videos are kept for a reasonable time.” Policy B says, “Videos are kept for 14 days.” Why is B better, even for people who want longer storage?",
       options:[
-        {t:"Everyone can see the limit, check it and argue about it", ok:true, why:"Yes. A clear number makes a fair debate possible."},
-        {t:"Fourteen days is the correct number in every country", why:"There’s no such number for all countries."},
-        {t:"B will prevent more thefts than A", why:"The time limit alone doesn’t show this."},
-        {t:"A is always against the law", why:"It may be allowed in some places. It’s vague."}
+        {t:"Everyone can see the limit, check it and argue about it", ok:true, why:"“14 days” is a clear number, so people can check it. They can also say that it’s too short."},
+        {t:"Fourteen days is the correct number in every country", why:"No number is right for every country."},
+        {t:"B will prevent more thefts than A", why:"The time limit alone doesn’t show how many thefts there will be."},
+        {t:"A is always against the law", why:"Policy A may be allowed in some places. Its problem is that it’s vague."}
       ]
     },
     {
@@ -3653,10 +3653,10 @@ ICA.addUnit({
       level:3,
       q:"Why does this unit call a change of rule stronger than opting out alone?",
       options:[
-        {t:"A rule is always written faster than a setting is changed", why:"It usually takes much longer."},
-        {t:"People who opt out alone are doing something wrong", why:"It’s a good step, and it helps them."},
-        {t:"Rules never have costs or side effects", why:"They do. Lesson 6 looks at some of them."},
-        {t:"It also protects people who have no time, money or choice", ok:true, why:"Yes. Nobody has to act one by one."}
+        {t:"A rule is always written faster than a setting is changed", why:"It usually takes much longer to write a rule."},
+        {t:"People who opt out alone are doing something wrong", why:"Opting out is a good step, and it helps the people who do it."},
+        {t:"Rules never have costs or side effects", why:"Rules do have costs and side effects. Lesson 6 looks at some of them."},
+        {t:"It also protects people who have no time, money or choice", ok:true, why:"A rule covers everyone at the same time, so people don’t have to act one by one."}
       ]
     }
   ]

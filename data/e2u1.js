@@ -111,53 +111,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l1-x4", after:0, type:"mcq", q:"Dmitri says: “Sociology is just common sense with long words.” What is the best response?", options:[
-      {t:"Common sense can contradict itself; sociology tests claims with systematic evidence.", ok:true, why:"Yes. “Birds of a feather flock together” and “opposites attract” can’t both be the rule. Research checks which is true, for whom and when."},
-      {t:"He’s right: sociology only describes what everyone already knows.", why:"Research often finds results that surprise people. One example is Durkheim showing that suicide, a seemingly private act, follows stable social patterns."},
-      {t:"Sociology avoids common sense by relying only on theory, never on evidence.", why:"The opposite is true. Sociology is strong because it gathers evidence carefully. Theories are tested against data."},
-      {t:"Sociology is about opinions, so there’s no way to say whether it’s more than common sense.", why:"Sociology isn’t a collection of opinions. It uses methods such as surveys, observation and experiments that others can check."}
+      {t:"Common sense can contradict itself; sociology tests claims with systematic evidence.", ok:true, why:"“Birds of a feather flock together” and “opposites attract” can’t both be the rule. Research checks which one is true, for whom and when."},
+      {t:"He’s right: sociology only describes what everyone already knows.", why:"Research often finds things that surprise people. For example, Durkheim showed that suicide, which seems like a very private act, follows stable social patterns."},
+      {t:"Sociology avoids common sense by relying only on theory, never on evidence.", why:"Sociology does the opposite. Its strength is that researchers gather evidence carefully and test their theories against data."},
+      {t:"Sociology is about opinions, so there’s no way to say whether it’s more than common sense.", why:"Sociology is more than a collection of opinions. It uses methods such as surveys, observation and experiments, and other people can check the results."}
     ]},
     {id:"e2u1-l1-x1", after:3, type:"sort", q:"Each situation is described in a particular way. Sort it by whether the description treats it as a personal trouble or a public issue.", buckets:["Personal trouble","Public issue"], items:[
-      {t:"Kenji oversleeps, misses an important exam and has to retake the course.", b:0, why:"The cause and the fix are within Kenji’s own life: his alarm, his sleep, his course. Nothing here points to a wider pattern."},
-      {t:"Across a country, young graduates in every region struggle to find jobs that match their training after a recession.", b:1, why:"Many people in different places are affected at once, and the cause named is the economy. That is a public issue in Mills’s sense."},
-      {t:"Ana argues with her sister about who should host a family dinner.", b:0, why:"A disagreement inside one family, with no wider social cause described, is a personal trouble."},
-      {t:"Rents in a fast-growing city rise so quickly that nurses, teachers and cleaners can no longer afford to live near where they work.", b:1, why:"Many people across several jobs face the same problem because of how the housing market works. That is structural, so it’s a public issue."},
-      {t:"Tomás’s bicycle is stolen after he forgets to lock it one evening.", b:0, why:"One event with a cause in one person’s situation is described here. (If thefts were soaring across the city, the description would be different.)"},
-      {t:"In many countries, women are much more likely than men to leave paid work to care for young children or older relatives.", b:1, why:"A difference between whole groups, repeated across many countries, points to social arrangements. Examples are expectations, pay gaps and childcare. It is not just individual preferences."}
+      {t:"Kenji oversleeps, misses an important exam and has to retake the course.", b:0, why:"The cause and the fix are both in Kenji’s own life: his alarm, his sleep and his course. The description doesn’t mention a wider pattern."},
+      {t:"Across a country, young graduates in every region struggle to find jobs that match their training after a recession.", b:1, why:"Many people in different places are affected at once, and the cause is the economy. Mills would call that a public issue."},
+      {t:"Ana argues with her sister about who should host a family dinner.", b:0, why:"Ana and her sister disagree inside one family, and the description doesn’t mention a wider social cause. That makes it a personal trouble."},
+      {t:"Rents in a fast-growing city rise so quickly that nurses, teachers and cleaners can no longer afford to live near where they work.", b:1, why:"People in several different jobs face the same problem because of how the housing market works. The cause is structural, so it’s a public issue."},
+      {t:"Tomás’s bicycle is stolen after he forgets to lock it one evening.", b:0, why:"This was one theft, and it happened because Tomás forgot to lock his bicycle. If thefts were soaring across the city, we’d describe it differently."},
+      {t:"In many countries, women are much more likely than men to leave paid work to care for young children or older relatives.", b:1, why:"The same difference between whole groups shows up in many countries. That points to social arrangements such as expectations, pay gaps and childcare, and not just to individual preferences."}
     ]},
     {id:"e2u1-l1-x2", after:3, type:"mcq", q:"Priya is researching why so many people in her town commute more than two hours a day. Which question shows the sociological imagination most clearly?", options:[
-      {t:"How have housing costs, job locations and transport policy changed here?", ok:true, why:"Right. Ask how these have changed, and who has been pushed farthest from work. This links many individual commutes to history and social structure. Examples are the housing market, where jobs are, and public decisions about transport."},
-      {t:"Why don’t these people just get up earlier and plan their journeys better?", why:"This treats a widespread pattern as a matter of individual effort only. It ignores why so many people face the same problem at once."},
-      {t:"Which podcast would make a long commute more enjoyable?", why:"That may help one person cope, but it doesn’t explain anything about why long commutes are common."},
-      {t:"Is commuting good or bad?", why:"This asks for a judgment, not an explanation. The sociological imagination asks how personal experience connects to wider social forces."}
+      {t:"How have housing costs, job locations and transport policy changed here?", ok:true, why:"This question asks what has changed in the town and connects many people’s commutes to history and social structure. The housing market, the location of jobs and public decisions about transport all play a part."},
+      {t:"Why don’t these people just get up earlier and plan their journeys better?", why:"This question treats a widespread pattern as if it only depended on individual effort. It ignores why so many people face the same problem at once."},
+      {t:"Which podcast would make a long commute more enjoyable?", why:"A good podcast may help one person cope, but it doesn’t explain why long commutes are so common."},
+      {t:"Is commuting good or bad?", why:"This question asks for a judgment, and Priya needs an explanation. The sociological imagination asks how personal experience connects to wider social forces."}
     ]},
     {id:"e2u1-l1-x6", after:4, type:"mcq", q:"Sione notices that most of his relatives in a Pacific island village have family members working abroad. These family members send money home. Which explanation best uses the sociological imagination?", options:[
-      {t:"Few local jobs and demand for workers abroad shape many families’ choices.", ok:true, why:"Right. Limited local jobs, overseas labor demand, migration schemes and family obligations together shape many families’ decisions in the same way. This explains a shared pattern through economic and social structures. It still leaves room for each family’s own choices."},
-      {t:"His relatives simply prefer living abroad to living at home.", why:"Personal preference alone can’t explain why the same choice is so common across a whole community."},
-      {t:"It’s a coincidence that so many families made the same choice.", why:"When the same choice repeats across many families, sociologists look for social causes, not luck."},
-      {t:"Because it’s a pattern, every family member there will eventually move abroad.", why:"A pattern describes a tendency, not a certainty about each person. Many people stay."}
+      {t:"Few local jobs and demand for workers abroad shape many families’ choices.", ok:true, why:"Many families face the same conditions: few local jobs, demand for workers overseas, migration schemes and family obligations. These economic and social structures explain the shared pattern, and each family can still make its own choices."},
+      {t:"His relatives simply prefer living abroad to living at home.", why:"Personal preference alone can’t explain why so many people across a whole community make the same choice."},
+      {t:"It’s a coincidence that so many families made the same choice.", why:"When many families make the same choice, sociologists look for social causes and don’t put it down to luck."},
+      {t:"Because it’s a pattern, every family member there will eventually move abroad.", why:"A pattern shows what tends to happen. It can’t tell you for certain what each person will do, and many people stay."}
     ]},
     {id:"e2u1-l1-x7", after:4, type:"explain", q:"In one city, rents have doubled in five years, and thousands of families have moved far from their jobs. Explain how the sociological imagination turns this from a set of personal troubles into a public issue, and why that doesn’t erase personal choice.", size:"3–5 sentences", hint:"Mills’s two terms: a trouble lies within one life; an issue comes from how society is organized.", model:"Seen as a personal trouble, each family’s move is about its own life: its income, budget or choices. Mills’s sociological imagination links biography to history and society. Suppose thousands of families face the same problem at the same time. Then the cause is likely to lie in how society is organized, such as the housing market, wages or city planning. So it is a public issue. Seeing the issue doesn’t erase personal choice. It adds a second layer of explanation. And the pattern describes the group, not what any one family will do.", points:["Describes the personal-trouble view, looking at one family’s life", "Explains that a problem shared by many points to how society is organized", "Names a possible social cause, such as housing, wages or planning", "Says that seeing the public issue adds to personal choice rather than erasing it"]},
     {id:"e2u1-l1-x3", after:5, type:"match", q:"Match each idea to the example that best shows it.", pairs:[
-      ["Society","Everyone living in Ghana, linked by laws, markets, schools and media","A society is a group of people living in an area, interacting and sharing a culture."],
-      ["Culture","The shared foods, languages, festivals and values of a group","Culture is a group’s shared practices, values and beliefs."],
-      ["Sociological imagination","Seeing that one person’s job loss is part of a wave of factory closures","This links a single life (biography) to wider social change (history)."],
-      ["Social fact","A legal rule about the minimum age for marriage that applies to everyone","Durkheim’s social facts are rules, customs and values that exist outside individuals and shape them."],
-      ["Micro-level study","Observing how strangers share seats on a crowded train","A face-to-face interaction in a small setting is micro-level."],
-      ["Macro-level study","Comparing how school systems in 30 countries sort students","Large structures compared across whole countries are macro-level."]
+      ["Society","Everyone living in Ghana, linked by laws, markets, schools and media","Everyone living in Ghana shares an area, interacts and has a culture in common, so together they’re a society."],
+      ["Culture","The shared foods, languages, festivals and values of a group","Culture means a group’s shared practices, values and beliefs. Its foods, languages and festivals are part of that."],
+      ["Sociological imagination","Seeing that one person’s job loss is part of a wave of factory closures","One person’s job loss is part of their biography, and the wave of factory closures is part of history. The sociological imagination connects the two."],
+      ["Social fact","A legal rule about the minimum age for marriage that applies to everyone","Durkheim used “social facts” for rules, customs and values that exist outside individuals and shape them. A law about the minimum age for marriage is one of these."],
+      ["Micro-level study","Observing how strangers share seats on a crowded train","Strangers sharing seats on a train are interacting face to face in a small setting, so this is a micro-level study."],
+      ["Macro-level study","Comparing how school systems in 30 countries sort students","School systems are large structures, and this study compares them across 30 countries. That makes it macro-level."]
     ]},
     {id:"e2u1-l1-x5", after:6, type:"spot", q:"Mei wrote this summary for a study group. Tap each claim that **misunderstands** sociology.", ask:"misunderstands sociology", parts:[
       "Sociology is ",
-      {t:"the systematic study of society and social interaction.", flag:false, why:"This is accurate: it matches the textbook definition."},
+      {t:"the systematic study of society and social interaction.", flag:false, why:"Mei got this part right. It matches the textbook definition of sociology."},
       " It studies ",
-      {t:"everything from small groups to whole countries,", flag:false, why:"Correct. Sociology works at micro and macro levels."},
+      {t:"everything from small groups to whole countries,", flag:false, why:"Mei is right about this. Sociologists work at both the micro level and the macro level."},
       " and ",
-      {t:"its patterns tell you exactly what each individual will do.", flag:true, why:"Patterns describe groups and averages. They never predict an individual’s behavior with certainty."},
+      {t:"its patterns tell you exactly what each individual will do.", flag:true, why:"Patterns describe groups and averages. They can never predict with certainty what one individual will do."},
       " The sociological imagination ",
-      {t:"links personal experience to wider social forces and history.", flag:false, why:"That is exactly Mills’s idea: connecting biography and history."},
+      {t:"links personal experience to wider social forces and history.", flag:false, why:"Mei describes Mills’s idea well here. He wanted to connect biography with history."},
       " So ",
-      {t:"sociologists believe people have no real choices at all.", flag:true, why:"Sociologists study how structures shape and limit choices, not how they remove them. People’s agency is part of the picture."},
+      {t:"sociologists believe people have no real choices at all.", flag:true, why:"Sociologists study how structures shape and limit people’s choices, but they don’t say the choices disappear. People’s agency is part of the picture."},
       " ",
-      {t:"It is basically the same thing as social work.", flag:true, why:"Social work is a helping profession that may draw on sociology. Sociology itself is a research discipline."}
+      {t:"It is basically the same thing as social work.", flag:true, why:"Social work is a helping profession, and it may draw on sociology. Sociology itself is a research discipline."}
     ]}
    ],
    apply:{intro:"Practice the sociological imagination on your own life and surroundings. Keep notes private unless you choose to share them, and don’t record or photograph anyone.", tasks:[
@@ -259,36 +259,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l2-x4", after:1, type:"mcq", q:"Why did sociology begin as a discipline in 19th-century Europe in particular?", options:[
-      {t:"Industrialization, cities and revolutions disrupted traditional life.", ok:true, why:"Right. Rapid industrialization, the growth of cities and political revolutions raised new questions about order and change. Familiar communities, work and authority were changed. The success of natural science also suggested that society could be studied in a planned way."},
-      {t:"Nobody had ever thought about society before that time.", why:"Thinkers such as Confucius, Plato, Aristotle, Ma Duanlin and Ibn Khaldun reflected on social life much earlier. What was new was a named, organized discipline."},
-      {t:"Governments ordered universities to create a new subject.", why:"Sociology grew from thinkers responding to social change, not from a government order."},
-      {t:"Societies had become stable, so people finally had time to study them.", why:"The reverse: it was rapid, unsettling change that made understanding society feel urgent."}
+      {t:"Industrialization, cities and revolutions disrupted traditional life.", ok:true, why:"Rapid industrialization, growing cities and political revolutions changed communities, work and authority, so people had new questions about order and change. The success of natural science also suggested that society could be studied in a planned way."},
+      {t:"Nobody had ever thought about society before that time.", why:"Thinkers such as Confucius, Plato, Aristotle, Ma Duanlin and Ibn Khaldun wrote about social life much earlier. The new thing in the 19th century was an organized discipline with a name."},
+      {t:"Governments ordered universities to create a new subject.", why:"Sociology didn’t come from a government order. It grew because thinkers were responding to the social changes around them."},
+      {t:"Societies had become stable, so people finally had time to study them.", why:"Societies at that time were changing fast, and that was unsettling. This is why it felt so urgent to understand them."}
     ]},
     {id:"e2u1-l2-x9", after:1, type:"sort", q:"Which of the three big changes does each scene from the 1800s show most clearly?", buckets:["Industrialization","Urbanization","Political revolution"], items:[
-      {t:"A weaver stops working at home and takes a wage job in a mill with 300 machines.", b:0, why:"Work moving from the home into a factory, for a wage, is industrialization."},
-      {t:"A port town of 20,000 people grows to 200,000 in fifty years.", b:1, why:"Fast growth of a city as people move in from the countryside is urbanization."},
-      {t:"Citizens remove a king and write a constitution that limits the power of rulers.", b:2, why:"Challenging the old authority of kings is a political revolution."},
-      {t:"Families from many villages crowd into the same few streets, where nobody knows their neighbors.", b:1, why:"Crowded city life among strangers is a result of urbanization."},
-      {t:"A factory owner sets work hours by the clock instead of by daylight and the seasons.", b:0, why:"Clock-based wage work is part of industrialization."},
-      {t:"People who once obeyed the local lord now demand the right to vote.", b:2, why:"New demands about who holds power belong to the political revolutions of the period."}
+      {t:"A weaver stops working at home and takes a wage job in a mill with 300 machines.", b:0, why:"The weaver’s work moves from the home into a mill, where it’s paid with a wage. That change is part of industrialization."},
+      {t:"A port town of 20,000 people grows to 200,000 in fifty years.", b:1, why:"Urbanization means that people move in from the countryside and cities grow. This town grew to ten times its size in fifty years."},
+      {t:"Citizens remove a king and write a constitution that limits the power of rulers.", b:2, why:"These citizens are challenging the old authority of kings, so this is a political revolution."},
+      {t:"Families from many villages crowd into the same few streets, where nobody knows their neighbors.", b:1, why:"When many people move to the city, they end up living close together among strangers. This crowding is a result of urbanization."},
+      {t:"A factory owner sets work hours by the clock instead of by daylight and the seasons.", b:0, why:"Working for a wage by the clock, and no longer by the seasons, came with industrialization."},
+      {t:"People who once obeyed the local lord now demand the right to vote.", b:2, why:"People are making new demands about who holds power, which was part of the political revolutions of the period."}
     ]},
     {id:"e2u1-l2-x11", after:2, type:"mcq", q:"Which research plan would Auguste Comte most clearly call positivist?", options:[
-      {t:"Count how often passers-by help a stranger in a city and a small town, with the same method.", ok:true, why:"Right. It looks for a general pattern in evidence that anyone can observe and check, as natural science does. That is positivism."},
-      {t:"Ask a famous writer what he believes city people are like.", why:"One person’s opinion isn’t observed evidence. Positivism tests claims by observation."},
-      {t:"Decide that city people are unkind, because the researcher had a bad experience on a visit there.", why:"One bad day is not careful observation. Positivism needs evidence that others can check."},
-      {t:"Look for laws of society in old proverbs about cities.", why:"Proverbs are common sense, and they often contradict each other. Positivism checks claims against observation."}
+      {t:"Count how often passers-by help a stranger in a city and a small town, with the same method.", ok:true, why:"This plan looks for a general pattern in evidence that anyone can observe and check, the way natural science does. Comte called this approach positivism."},
+      {t:"Ask a famous writer what he believes city people are like.", why:"The writer can only give one person’s opinion, and that isn’t observed evidence. Positivists test claims by observation."},
+      {t:"Decide that city people are unkind, because the researcher had a bad experience on a visit there.", why:"The researcher had one bad day, and that doesn’t count as careful observation. Positivism needs evidence that others can check."},
+      {t:"Look for laws of society in old proverbs about cities.", why:"Proverbs are common sense, and they often contradict each other. A positivist would check their claims against observation."}
     ]},
     {id:"e2u1-l2-x10", after:3, type:"mcq", q:"A clothing company owns a factory and its sewing machines. Two hundred workers sew shirts there for a wage. In Marx’s terms, which statement is accurate?", options:[
-      {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"Right. The bourgeoisie own the means of production (the factory and machines). The proletariat own none and sell their labor for a wage."},
-      {t:"The workers are the bourgeoisie, because they make the shirts.", why:"Making the goods doesn’t make you an owner. In Marx’s terms, the workers are the proletariat."},
-      {t:"Both are the proletariat, because both earn money from the shirts.", why:"Marx divided them by ownership. The owner profits from owning; the workers earn wages."},
-      {t:"Marx’s terms only apply to farms, not factories.", why:"Marx wrote mainly about factories and industrial capitalism."}
+      {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"The bourgeoisie own the means of production, which here are the factory and the machines. The proletariat don’t own any, so they sell their labor for a wage."},
+      {t:"The workers are the bourgeoisie, because they make the shirts.", why:"The workers make the shirts, but they don’t own the factory or the machines. In Marx’s terms, that makes them the proletariat."},
+      {t:"Both are the proletariat, because both earn money from the shirts.", why:"Marx divided the two classes by ownership. The owner makes a profit from owning the factory, while the workers earn wages."},
+      {t:"Marx’s terms only apply to farms, not factories.", why:"Marx wrote mainly about factories and industrial capitalism, so his terms fit this company well."}
     ]},
     {id:"e2u1-l2-x12", after:4, type:"mcq", q:"In the late 1800s, a writer argued that poor families were poor because they were “less fit”, so helping them would weaken society. What is this idea called, and how does sociology see it today?", options:[
-      {t:"Social Darwinism. Sociology rejects it: poverty comes from history and how society is set up.", ok:true, why:"Right. Others built social Darwinism from Spencer’s ideas. Sociology rejects it: poverty and power have social causes, and the idea was used to defend cruelty."},
-      {t:"Positivism; sociology still accepts it as Comte’s main idea.", why:"Positivism is a method: studying society through observation. It isn’t a claim about who is “fit”."},
-      {t:"Urbanization; sociology sees it as the main cause of poverty.", why:"Urbanization is the growth of cities, one of the three big changes. It isn’t a claim about who is “fit”."},
-      {t:"Social Darwinism; sociology accepts it, because Spencer was a founder.", why:"Being early doesn’t make an idea right. Sociology rejects social Darwinism."}
+      {t:"Social Darwinism. Sociology rejects it: poverty comes from history and how society is set up.", ok:true, why:"Other people built social Darwinism from Spencer’s ideas, and it was used to defend cruelty. Sociology rejects it because poverty and power have social causes."},
+      {t:"Positivism; sociology still accepts it as Comte’s main idea.", why:"Positivism is a method that studies society through observation. It doesn’t claim that some people are more “fit” than others."},
+      {t:"Urbanization; sociology sees it as the main cause of poverty.", why:"Urbanization is the growth of cities, and it’s one of the three big changes. It doesn’t claim that some people are more “fit” than others."},
+      {t:"Social Darwinism; sociology accepts it, because Spencer was a founder.", why:"Spencer was an early sociologist, but that doesn’t make the idea right. Sociology rejects social Darwinism."}
     ]}
    ],
    apply:{intro:"Connect the start of sociology to your world. Use reliable sources, such as a library, an encyclopedia or a university website.", tasks:[
@@ -372,54 +372,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l2-x6", after:2, type:"mcq", q:"Hana wants to understand why young people in her city spend so much time in internet cafés. A Weberian researcher would most likely start by…", options:[
-      {t:"talking with the young people to learn what the cafés mean to them.", ok:true, why:"Yes. The cafés might mean friendship, escape, gaming or a place of their own. Weber’s verstehen means grasping the meaning of an action from the actor’s point of view."},
-      {t:"counting café visits and ignoring what the visitors say about them.", why:"Counting can be useful, but a Weberian approach insists on understanding meaning too."},
-      {t:"assuming the cafés exist because they serve a function for society as a whole.", why:"That asks what the cafés do for society as a whole. Weber would start with what they mean to the young people."},
-      {t:"deciding in advance that the young people are wasting their time.", why:"That’s a value judgment, which Weber argued researchers should keep out of their analysis."}
+      {t:"talking with the young people to learn what the cafés mean to them.", ok:true, why:"For the young people, the cafés might mean friendship, escape, gaming or a place of their own. Weber’s *verstehen* means understanding an action from the point of view of the person doing it."},
+      {t:"counting café visits and ignoring what the visitors say about them.", why:"Counting visits can be useful, but a Weberian researcher would also want to understand what they mean to the visitors."},
+      {t:"assuming the cafés exist because they serve a function for society as a whole.", why:"This asks what the cafés do for society as a whole. Weber would start with what they mean to the young people."},
+      {t:"deciding in advance that the young people are wasting their time.", why:"Calling it a waste of time is a value judgment. Weber argued that researchers should keep those out of their analysis."}
     ]},
     {id:"e2u1-l2-x1", after:3, type:"match", q:"Match each thinker to the idea most associated with them.", pairs:[
-      ["Ibn Khaldun","ʿAsabiyyah: group cohesion that helps groups gain power","Ibn Khaldun’s Muqaddimah linked the rise and fall of dynasties to social cohesion."],
-      ["Auguste Comte","Positivism: studying society with the methods of natural science","Comte reintroduced the word sociology and named the positivist approach."],
-      ["Karl Marx","History driven by conflict between classes over the means of production","Marx saw class conflict, especially between owners and workers, as the engine of change."],
-      ["Émile Durkheim","Social facts that exist outside individuals and shape them","Durkheim argued sociology should study social facts, as he did in Suicide."],
-      ["Max Weber","Verstehen: understanding action from the actor’s point of view","Weber argued that to explain an action, you must understand what it means to the people involved."],
-      ["W. E. B. Du Bois","A door-to-door empirical study of a Black neighborhood in Philadelphia","The Philadelphia Negro (1899) was one of the first major empirical community studies in the US."]
+      ["Ibn Khaldun","ʿAsabiyyah: group cohesion that helps groups gain power","In his Muqaddimah, Ibn Khaldun linked the rise and fall of dynasties to how strongly a group holds together."],
+      ["Auguste Comte","Positivism: studying society with the methods of natural science","Comte reintroduced the word sociology and gave the positivist approach its name."],
+      ["Karl Marx","History driven by conflict between classes over the means of production","Marx thought that class conflict, especially between owners and workers, is what drives change in history."],
+      ["Émile Durkheim","Social facts that exist outside individuals and shape them","Durkheim argued that sociology should study social facts, and he did this himself in his book Suicide."],
+      ["Max Weber","Verstehen: understanding action from the actor’s point of view","Weber argued that you can only explain an action if you understand what it means to the people involved."],
+      ["W. E. B. Du Bois","A door-to-door empirical study of a Black neighborhood in Philadelphia","Du Bois published this study as The Philadelphia Negro in 1899. It was one of the first major empirical community studies in the US."]
     ]},
     {id:"e2u1-l2-x2", after:3, type:"order", q:"Put these works in the order they were written or published, earliest first.", items:[
-      {t:"Ibn Khaldun completes the first draft of the Muqaddimah", why:"Late 1370s: centuries before the European founders."},
-      {t:"Comte’s Course in Positive Philosophy begins to appear", why:"Its volumes appeared from 1830 to 1842."},
-      {t:"Marx and Engels publish The Communist Manifesto", why:"1848."},
-      {t:"Martineau publishes her translation of Comte", why:"1853, bringing Comte to English-speaking readers."},
-      {t:"Durkheim publishes Suicide", why:"1897."},
-      {t:"Weber publishes The Protestant Ethic and the Spirit of Capitalism", why:"1904–05, in two parts."},
-      {t:"Mills publishes The Sociological Imagination", why:"1959, the most recent of these."}
+      {t:"Ibn Khaldun completes the first draft of the Muqaddimah", why:"Ibn Khaldun finished this draft in the late 1370s, centuries before the European founders were writing."},
+      {t:"Comte’s Course in Positive Philosophy begins to appear", why:"The volumes of Comte’s Course came out between 1830 and 1842."},
+      {t:"Marx and Engels publish The Communist Manifesto", why:"Marx and Engels published the Manifesto in 1848."},
+      {t:"Martineau publishes her translation of Comte", why:"Martineau’s translation came out in 1853 and brought Comte to English-speaking readers."},
+      {t:"Durkheim publishes Suicide", why:"Durkheim’s Suicide came out in 1897."},
+      {t:"Weber publishes The Protestant Ethic and the Spirit of Capitalism", why:"Weber published this work in two parts, in 1904 and 1905."},
+      {t:"Mills publishes The Sociological Imagination", why:"Mills’s book came out in 1959, so it’s the most recent one here."}
     ]},
     {id:"e2u1-l2-x5", after:3, type:"spot", q:"A student wrote this paragraph about sociology’s founders. Tap each statement that is **historically wrong**.", ask:"historically wrong", parts:[
-      {t:"Auguste Comte invented the word “sociology” for the very first time.", flag:true, why:"Sieyès used it in an unpublished manuscript around 1780. Comte reintroduced and popularized it in 1838."},
+      {t:"Auguste Comte invented the word “sociology” for the very first time.", flag:true, why:"Sieyès had already used the word around 1780 in a manuscript that was never published. Comte reintroduced it in 1838 and made it popular."},
       " ",
-      {t:"Harriet Martineau translated Comte’s work into English.", flag:false, why:"True: her condensed translation appeared in 1853."},
+      {t:"Harriet Martineau translated Comte’s work into English.", flag:false, why:"The student is right about this. Martineau’s condensed translation came out in 1853."},
       " ",
-      {t:"Karl Marx described himself as the first sociologist.", flag:true, why:"Marx never called himself a sociologist. His ideas were later taken up within sociology."},
+      {t:"Karl Marx described himself as the first sociologist.", flag:true, why:"Marx never called himself a sociologist. Sociologists took up his ideas later."},
       " ",
-      {t:"Durkheim argued that suicide rates are shaped by social integration.", flag:false, why:"True: that is the central argument of Suicide (1897)."},
+      {t:"Durkheim argued that suicide rates are shaped by social integration.", flag:false, why:"This statement is right too. It’s the central argument of Durkheim’s Suicide (1897)."},
       " ",
-      {t:"Weber explained capitalism’s rise only through money and machines, ignoring beliefs.", flag:true, why:"The reverse: The Protestant Ethic stressed religious beliefs and meanings."},
+      {t:"Weber explained capitalism’s rise only through money and machines, ignoring beliefs.", flag:true, why:"Weber did the opposite. In The Protestant Ethic, he stressed religious beliefs and what they meant to people."},
       " ",
-      {t:"Du Bois carried out door-to-door research in Philadelphia.", flag:false, why:"True: his 1896–97 fieldwork led to The Philadelphia Negro (1899)."}
+      {t:"Du Bois carried out door-to-door research in Philadelphia.", flag:false, why:"The student is right about this. Du Bois did the fieldwork in 1896–97, and it led to The Philadelphia Negro (1899)."}
     ]},
     {id:"e2u1-l2-x7", after:3, type:"mcq", q:"Why were Harriet Martineau and W. E. B. Du Bois long left out of standard histories of sociology?", options:[
-      {t:"Academic life and its gatekeepers shut out or ignored women and Black scholars, whatever the quality of their work.", ok:true, why:"Right. Their research was rigorous and pioneering; exclusion based on gender and race kept it out of the mainstream story for decades."},
-      {t:"They didn’t do any empirical research.", why:"Both did: Martineau wrote an early guide to observing society, and Du Bois led major empirical studies."},
-      {t:"They lived after the discipline was already complete.", why:"Martineau was contemporary with Comte, and Du Bois with Weber. They helped build the discipline."},
-      {t:"They wrote only fiction.", why:"Martineau did write fiction, but also major non-fiction social analysis. Du Bois wrote extensive social research."}
+      {t:"Academic life and its gatekeepers shut out or ignored women and Black scholars, whatever the quality of their work.", ok:true, why:"Their research was careful and pioneering. Even so, they were excluded because of gender and race, and that kept them out of the usual story for decades."},
+      {t:"They didn’t do any empirical research.", why:"They both did empirical research. Martineau wrote an early guide to observing society, and Du Bois led major empirical studies."},
+      {t:"They lived after the discipline was already complete.", why:"Martineau lived at the same time as Comte, and Du Bois at the same time as Weber. They helped to build the discipline."},
+      {t:"They wrote only fiction.", why:"Martineau did write fiction, but she also wrote major non-fiction works that analyzed society. Du Bois wrote a great deal of social research."}
     ]},
     {id:"e2u1-l2-x3", after:5, type:"sort", q:"Sort each research plan by the approach it mainly follows.", buckets:["Positivist (patterns, numbers, causes)","Interpretive (meanings, from the inside)"], items:[
-      {t:"Compare official divorce rates across 40 countries and test whether they rise with women’s employment.", b:0, why:"Large-scale statistics used to test a general relationship between variables: positivist."},
-      {t:"Spend six months with a youth football club to understand what the club means to its players.", b:1, why:"Immersion to understand meaning from the insiders’ point of view: interpretive."},
-      {t:"Interview ten night-shift workers in depth about how they experience time and family life.", b:1, why:"In-depth interviews about lived experience aim at verstehen: interpretive."},
-      {t:"Survey 3,000 randomly chosen adults to measure how often they volunteer and how much they trust neighbors.", b:0, why:"A large random survey producing numbers to compare and relate: positivist."},
-      {t:"Read migrants’ letters home to understand how they describe success and failure.", b:1, why:"Interpreting the meanings in people’s own words: interpretive."},
-      {t:"Use census data to measure how average household size has changed over 50 years.", b:0, why:"Counting and comparing measurable patterns over time: positivist."}
+      {t:"Compare official divorce rates across 40 countries and test whether they rise with women’s employment.", b:0, why:"This plan uses large-scale statistics to test how two variables are related, so it’s positivist."},
+      {t:"Spend six months with a youth football club to understand what the club means to its players.", b:1, why:"The researcher joins the club’s life for months to see what it means to the players themselves. That’s an interpretive approach."},
+      {t:"Interview ten night-shift workers in depth about how they experience time and family life.", b:1, why:"In-depth interviews let people describe what their lives are like. The goal is *verstehen*, so this plan is interpretive."},
+      {t:"Survey 3,000 randomly chosen adults to measure how often they volunteer and how much they trust neighbors.", b:0, why:"A large random survey gives you numbers that you can compare and relate to each other. That’s a positivist approach."},
+      {t:"Read migrants’ letters home to understand how they describe success and failure.", b:1, why:"The researcher looks for meaning in what the migrants wrote in their own words, so this plan is interpretive."},
+      {t:"Use census data to measure how average household size has changed over 50 years.", b:0, why:"Household size can be measured and compared over time. A plan built on numbers like these is positivist."}
     ]},
     {id:"e2u1-l2-x8", after:5, type:"explain", q:"A researcher wants to know why young people in one region are leaving farming. Compare how a positivist approach (like Durkheim’s) and an interpretive approach (like Weber’s verstehen) would study this, and explain why most sociologists today use both.", size:"3–5 sentences", model:"A positivist approach looks for patterns and causes, usually with quantitative data. Durkheim used official statistics in *Suicide*. In the same way, a researcher might use census figures or a large survey. These could show which young people leave, and how leaving links to farm income or schooling. An interpretive approach builds on Weber’s idea that people act on meanings. So it seeks verstehen, an insider’s understanding, through interviews or observation. It asks what farming means to these young people and their families. Most sociologists combine the two. Numbers show how common a pattern is. Meanings help explain why it happens.", points:["Says the positivist approach looks for patterns and causes with quantitative data", "Says the interpretive approach looks for meanings from the inside (verstehen), using qualitative data", "Gives a fitting method for each, such as a survey and interviews", "Explains that the two answer different parts of the question, so they are combined"]}
    ],
@@ -504,30 +504,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l3-x9", after:2, type:"sort", q:"A city opens a big public swimming pool. Sort each effect into Merton’s three kinds.", buckets:["Manifest function","Latent function","Dysfunction"], items:[
-      {t:"Children learn to swim.", b:0, why:"Teaching swimming is the planned, recognized purpose of a public pool."},
-      {t:"People get exercise and cool off in summer.", b:0, why:"Exercise and relief from heat are also intended, recognized purposes."},
-      {t:"Teenagers from different schools become friends there.", b:1, why:"New friendships are a real result that nobody planned."},
-      {t:"Local cafés near the pool earn more.", b:1, why:"An unplanned side effect for local businesses is a latent function."},
-      {t:"Entry fees are too high for low-income families, so their children never learn to swim.", b:2, why:"A harmful effect that leaves some people out is a dysfunction."},
-      {t:"Parking near the pool blocks an ambulance route on busy days.", b:2, why:"An effect that harms how the city works is a dysfunction."}
+      {t:"Children learn to swim.", b:0, why:"A public pool is planned so that people can learn to swim there. Everyone recognizes that purpose, so it’s a manifest function."},
+      {t:"People get exercise and cool off in summer.", b:0, why:"The city also wants people to exercise and cool off, so these are intended and recognized purposes too."},
+      {t:"Teenagers from different schools become friends there.", b:1, why:"New friendships are a real result of the pool, but nobody planned them."},
+      {t:"Local cafés near the pool earn more.", b:1, why:"The city didn’t build the pool to help the cafés. An unplanned side effect like this is a latent function."},
+      {t:"Entry fees are too high for low-income families, so their children never learn to swim.", b:2, why:"The high fees leave some families out, and that does harm. A harmful effect is a dysfunction."},
+      {t:"Parking near the pool blocks an ambulance route on busy days.", b:2, why:"Blocking an ambulance route harms the way the city works, so it’s a dysfunction."}
     ]},
     {id:"e2u1-l3-x4", after:3, type:"mcq", q:"Which critique is most often made of structural functionalism?", options:[
-      {t:"It struggles to explain change and can make inequality look necessary.", ok:true, why:"Right. By focusing on stability and function, it can miss conflict and change, and treat inequality as if it served everyone."},
-      {t:"It focuses so much on conflict that it ignores stability.", why:"That is the usual critique of conflict theory, the opposite perspective."},
-      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective (Lesson 1). It looks at whole societies and large structures."},
-      {t:"It refuses to consider institutions such as schools, families or religion.", why:"Institutions are exactly what functionalism analyzes."}
+      {t:"It struggles to explain change and can make inequality look necessary.", ok:true, why:"Functionalism focuses on stability and on what each part does for society. It can miss conflict and change, and it can treat inequality as if it were good for everyone."},
+      {t:"It focuses so much on conflict that it ignores stability.", why:"People usually make this criticism of conflict theory, which is the opposite perspective."},
+      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective (Lesson 1), so it looks at whole societies and large structures."},
+      {t:"It refuses to consider institutions such as schools, families or religion.", why:"Functionalists study institutions all the time. Schools, families and religion are central to their work."}
     ]},
     {id:"e2u1-l3-x10", after:4, type:"mcq", q:"A government plans to move a city’s main bus station from the center to the edge of the city, to free land for offices. Which question shows conflict theory most clearly?", options:[
-      {t:"Who gains from the new land, and who pays with longer, costlier trips?", ok:true, why:"Right. Asking who benefits and who pays in a competition for space and money is conflict theory’s central question."},
-      {t:"How does a bus station help the city run smoothly?", why:"That is a functionalist question about how a part serves the whole."},
-      {t:"What does the old bus station mean to people who meet there?", why:"That is a question about meanings, like Weber’s verstehen (Lesson 3). It doesn’t ask who gains and who pays."},
-      {t:"How many buses leave the station each hour?", why:"That is a useful fact, but it doesn’t ask who gains and who loses."}
+      {t:"Who gains from the new land, and who pays with longer, costlier trips?", ok:true, why:"The move sets off a competition for space and money. Conflict theorists always ask who benefits from that and who pays."},
+      {t:"How does a bus station help the city run smoothly?", why:"A functionalist would ask this, because it’s about how one part serves the whole city."},
+      {t:"What does the old bus station mean to people who meet there?", why:"This question is about meanings, like Weber’s *verstehen* (Lesson 3). It doesn’t ask who gains and who pays."},
+      {t:"How many buses leave the station each hour?", why:"The number of buses is useful to know, but it doesn’t tell you who gains and who loses."}
     ]},
     {id:"e2u1-l3-x7", after:5, type:"mcq", q:"A town’s annual music festival brings in tourists, but some long-time residents complain they’ve been priced out of the town center. Which pair of lenses fits this description best?", options:[
-      {t:"Functionalism for the festival’s benefits to the town, and conflict theory for who is being priced out", ok:true, why:"Right. The benefits to the economy and community are functionalist observations; the question of who gains and who loses is conflict theory."},
-      {t:"Conflict theory for both parts", why:"Conflict theory fits the complaint about prices. But the festival’s benefits to the whole town are a functionalist point."},
-      {t:"Positivism for the tourism, and verstehen for the prices", why:"These are ways of doing research (Lessons 2 and 3), not lenses on society. Neither asks what the festival does for the town or who is priced out."},
-      {t:"No sociological lens applies to festivals", why:"Every perspective can analyze festivals; they’re rich social events."}
+      {t:"Functionalism for the festival’s benefits to the town, and conflict theory for who is being priced out", ok:true, why:"A functionalist would point out how the festival helps the town’s economy and community. A conflict theorist would ask who gains and who loses when prices go up."},
+      {t:"Conflict theory for both parts", why:"Conflict theory fits the complaint about prices. But a functionalist would be the one to point out how the festival helps the whole town."},
+      {t:"Positivism for the tourism, and verstehen for the prices", why:"Positivism and *verstehen* are ways of doing research (Lessons 2 and 3). They aren’t lenses that ask what the festival does for the town or who is priced out."},
+      {t:"No sociological lens applies to festivals", why:"You can study a festival from every perspective, because so much social life happens there."}
     ]}
    ],
    apply:{intro:"Use the two lenses on things in your own life. These are observation and reflection tasks; keep them respectful and don’t record anyone.", tasks:[
@@ -626,53 +626,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l3-x3", after:0, type:"sort", q:"Is each study mainly macro-level or micro-level?", buckets:["Macro-level","Micro-level"], items:[
-      {t:"Comparing how welfare systems in 20 countries affect child poverty", b:0, why:"Whole national systems compared across countries: macro."},
-      {t:"Observing how strangers negotiate space at a busy bus stop", b:1, why:"Face-to-face interaction between a few people: micro."},
-      {t:"Tracing how the share of people living in cities changed over a century", b:0, why:"A long-term, society-wide trend: macro."},
-      {t:"Recording how a family decides who washes the dishes", b:1, why:"Interaction within a small group: micro."},
-      {t:"Analyzing how global trade rules affect farmers in different regions", b:0, why:"Large structures operating across countries: macro."},
-      {t:"Studying how friends use humor to settle an argument in a group chat", b:1, why:"Small-group interaction and meaning: micro."}
+      {t:"Comparing how welfare systems in 20 countries affect child poverty", b:0, why:"The study compares whole national systems across 20 countries, so it’s macro-level."},
+      {t:"Observing how strangers negotiate space at a busy bus stop", b:1, why:"A few people are dealing with each other face to face at the bus stop, so this is micro-level."},
+      {t:"Tracing how the share of people living in cities changed over a century", b:0, why:"This is a long-term trend across a whole society, so the study is macro-level."},
+      {t:"Recording how a family decides who washes the dishes", b:1, why:"The study looks at how the members of one small group interact, so it’s micro-level."},
+      {t:"Analyzing how global trade rules affect farmers in different regions", b:0, why:"Global trade rules are large structures that work across many countries, so this is macro-level."},
+      {t:"Studying how friends use humor to settle an argument in a group chat", b:1, why:"A few friends are interacting in a small group, and the study asks what their humor means. That’s micro-level."}
     ]},
     {id:"e2u1-l3-x1", after:2, type:"sort", q:"Which of this lesson’s lenses does each research question come from most clearly?", buckets:["Symbolic interactionism","Feminist theory"], items:[
-      {t:"How do new members of a gaming group learn what each emoji means there?", b:0, why:"Studying how meanings are learned through everyday interaction is symbolic interactionism."},
-      {t:"Why do women spend more hours on unpaid care than men, even when both work full time?", b:1, why:"Putting gender and the division of care work at the center is a feminist question."},
-      {t:"How do job applicants manage the impression they give in a video interview?", b:0, why:"Managing the impression you give on a “front stage” is Goffman’s dramaturgy. It is part of symbolic interactionism."},
-      {t:"How do school textbooks show men and women at work, and what might children learn from that?", b:1, why:"Looking at how gender roles are shown and taught is a feminist analysis."}
+      {t:"How do new members of a gaming group learn what each emoji means there?", b:0, why:"The group members learn what each emoji means by using them with each other. Symbolic interactionists study this kind of everyday interaction."},
+      {t:"Why do women spend more hours on unpaid care than men, even when both work full time?", b:1, why:"The question is about gender and about who does the care work. Feminist theory puts both at the center."},
+      {t:"How do job applicants manage the impression they give in a video interview?", b:0, why:"Goffman’s dramaturgy looks at how people manage the impression they give on a “front stage”, like a video interview. It’s part of symbolic interactionism."},
+      {t:"How do school textbooks show men and women at work, and what might children learn from that?", b:1, why:"The question asks how schoolbooks show gender roles and teach them to children, so it’s a feminist one."}
     ]},
     {id:"e2u1-l3-x11", after:2, type:"sort", q:"Review from Lesson 4: which lens does each research question come from most clearly?", buckets:["Functionalism","Conflict theory"], items:[
-      {t:"How do national holidays help bind a diverse population together?", b:0, why:"Asking how a practice helps society stay stable and united is a functionalist question."},
-      {t:"Who gains and who loses when a public market becomes a shopping mall?", b:1, why:"Asking who benefits and who pays in a competition for space and resources is conflict theory."},
-      {t:"How does grandparents’ help with children keep households running?", b:0, why:"Asking how an arrangement serves the needs of the wider system is a functionalist question."},
-      {t:"How do employers keep wages low when there are far more applicants than jobs?", b:1, why:"Focusing on power and competition between groups over money is conflict theory."}
+      {t:"How do national holidays help bind a diverse population together?", b:0, why:"Functionalists ask how a practice such as a holiday helps a society stay stable and united."},
+      {t:"Who gains and who loses when a public market becomes a shopping mall?", b:1, why:"The market and the mall compete for the same space and resources. Conflict theorists ask who benefits from that and who pays."},
+      {t:"How does grandparents’ help with children keep households running?", b:0, why:"The question asks how the grandparents’ help meets the needs of a wider system. That’s a functionalist way of looking at it."},
+      {t:"How do employers keep wages low when there are far more applicants than jobs?", b:1, why:"Employers and applicants are competing over money, and the employers have more power. Conflict theory focuses on struggles like this."}
     ]},
     {id:"e2u1-l3-x5", after:4, type:"mcq", q:"Lucía studies a hospital’s promotion data. Women are well represented among senior doctors, and so are doctors from minority ethnic groups, but almost no senior doctors are women from minority ethnic groups. Which concept best explains why she needed to look at the categories together?", options:[
-      {t:"Intersectionality", ok:true, why:"Yes. Looking at gender and ethnicity separately hid a gap that only appears where they combine. This mirrors the problem Crenshaw identified in 1989."},
-      {t:"Latent function", why:"A latent function is an unintended consequence of a social pattern. It doesn’t explain why categories must be combined."},
-      {t:"Dramaturgy", why:"Dramaturgy is about acting for an audience. It is not about combined categories in data."},
-      {t:"Dynamic equilibrium", why:"That functionalist idea is about society staying stable while adjusting. It doesn’t address hidden gaps between categories."}
+      {t:"Intersectionality", ok:true, why:"When you look at gender and ethnicity separately, you miss a gap that only appears where they combine. Crenshaw identified the same kind of problem in 1989."},
+      {t:"Latent function", why:"A latent function is a result of a social pattern that nobody intended. It doesn’t explain why Lucía had to combine the categories."},
+      {t:"Dramaturgy", why:"Dramaturgy is about how people act for an audience. It doesn’t tell you anything about combining categories in data."},
+      {t:"Dynamic equilibrium", why:"Functionalists use this idea for a society that stays stable while it adjusts. It doesn’t help you find hidden gaps between categories."}
     ]},
     {id:"e2u1-l3-x2", after:4, type:"match", q:"Match each concept to the example that shows it.", pairs:[
-      ["Manifest function","A university’s stated aim of teaching students a profession","It is the intended, recognized purpose."],
-      ["Latent function","Students meet their future business partners in college","It’s a real but unintended consequence."],
-      ["Dysfunction","A strict exam system leads many students to drop out and leaves them without qualifications","It has undesirable consequences for how society works."],
-      ["Front stage","A salesclerk’s cheerful greeting to customers","Goffman’s front stage is where we perform for an audience."],
-      ["Backstage","Staff relaxing and joking in the break room","Backstage is out of the audience’s view, where people drop the performance."],
-      ["Intersectionality","Discovering that older migrant women face barriers that older people, migrants or women as a whole don’t face","It reveals experiences produced by the combination of categories."]
+      ["Manifest function","A university’s stated aim of teaching students a profession","The university intends to teach a profession, and everyone recognizes that purpose. So it’s a manifest function."],
+      ["Latent function","Students meet their future business partners in college","Meeting a business partner is a real result of going to college, but nobody planned it."],
+      ["Dysfunction","A strict exam system leads many students to drop out and leaves them without qualifications","When many students drop out without qualifications, that’s bad for how society works. Harmful consequences like this are dysfunctions."],
+      ["Front stage","A salesclerk’s cheerful greeting to customers","The salesclerk is performing for an audience, the customers. Goffman called that the front stage."],
+      ["Backstage","Staff relaxing and joking in the break room","No customers can see the staff in the break room, so they can stop performing there."],
+      ["Intersectionality","Discovering that older migrant women face barriers that older people, migrants or women as a whole don’t face","These barriers come from being older, a migrant and a woman all at once. You’d miss them if you looked at each category alone."]
     ]},
     {id:"e2u1-l3-x6", after:4, type:"spot", q:"Oluwaseun wrote these notes before an exam. Tap each statement that is **wrong**.", ask:"wrong", parts:[
-      {t:"Functionalism asks how parts of society contribute to stability.", flag:false, why:"Correct: that is its central question."},
+      {t:"Functionalism asks how parts of society contribute to stability.", flag:false, why:"Oluwaseun is right. This is the central question that functionalists ask."},
       " ",
-      {t:"Conflict theory asks who benefits and who pays.", flag:false, why:"Correct: competition for limited resources is its focus."},
+      {t:"Conflict theory asks who benefits and who pays.", flag:false, why:"Oluwaseun got this right too. Conflict theory focuses on competition for limited resources."},
       " ",
-      {t:"Symbolic interactionism mostly studies how the global economy shares wealth between classes.", flag:true, why:"That is a macro, conflict-style question. Symbolic interactionism looks at meaning in everyday interaction."},
+      {t:"Symbolic interactionism mostly studies how the global economy shares wealth between classes.", flag:true, why:"A question about wealth and classes in the global economy is a macro question, and it fits conflict theory better. Symbolic interactionism looks at meaning in everyday interaction."},
       " ",
-      {t:"Goffman compared social life to theater.", flag:false, why:"Correct: that is dramaturgical analysis."},
+      {t:"Goffman compared social life to theater.", flag:false, why:"This note is correct. Goffman’s approach is called dramaturgical analysis."},
       " ",
-      {t:"Intersectionality was introduced by Karl Marx.", flag:true, why:"The term was introduced by Kimberlé Crenshaw in 1989."},
+      {t:"Intersectionality was introduced by Karl Marx.", flag:true, why:"Kimberlé Crenshaw introduced the term in 1989."},
       " ",
-      {t:"Feminist theory works only at the micro level.", flag:true, why:"Feminist theory works at both levels: laws and pay gaps (macro) as well as everyday interaction (micro)."},
+      {t:"Feminist theory works only at the micro level.", flag:true, why:"Feminist theory works at both levels. It studies laws and pay gaps (macro) as well as everyday interaction (micro)."},
       " ",
-      {t:"Each perspective notices different things, so they are often used together.", flag:false, why:"Correct. The perspectives complement each other."}
+      {t:"Each perspective notices different things, so they are often used together.", flag:false, why:"This note is correct. The perspectives complement each other, because each one notices something different."}
     ]},
     {id:"e2u1-l3-x8", after:6, type:"explain", q:"Choose a new example: a city’s football stadium. Explain what a functionalist, a conflict theorist and a symbolic interactionist would each ask about it, and why sociologists combine lenses instead of choosing one ‘true’ view.", size:"3–4 sentences", model:"A functionalist would ask what the stadium does for the city as a whole. It has manifest functions such as entertainment and jobs, and latent ones such as giving strangers a shared identity. A conflict theorist would ask who benefits and who pays: who can afford tickets, who profits, and whose homes or taxes made way for it. A symbolic interactionist would study the meanings people make in interaction. One example is what the team’s colors and chants mean to fans. Each lens shows something the others hide, so researchers combine them.", points:["Gives a functionalist question about what the stadium does for the whole", "Gives a conflict question about who benefits and who pays", "Gives an interactionist question about meanings made in interaction", "Explains that each lens shows something the others miss"]}
    ],
@@ -764,32 +764,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l4-x1", after:0, type:"order", q:"Put the steps of the scientific method, as your textbook lists them, in order.", items:[
-      {t:"Ask a question or find a research topic", why:"Research starts with a question that evidence can answer."},
-      {t:"Review the literature", why:"Next, find out what is already known so you can build on it."},
-      {t:"Formulate a hypothesis", why:"With the literature in mind, state a testable prediction."},
-      {t:"Design and conduct a study", why:"Then choose a method and collect the data."},
-      {t:"Draw conclusions", why:"Analyze the data to see whether it supports the hypothesis."},
-      {t:"Report results", why:"Finally, share findings and methods so others can check and build on them."}
+      {t:"Ask a question or find a research topic", why:"Research starts with a question that you can answer with evidence."},
+      {t:"Review the literature", why:"Next, you find out what other researchers already know, so that you can build on it."},
+      {t:"Formulate a hypothesis", why:"Once you know the literature, you can make a prediction that can be tested."},
+      {t:"Design and conduct a study", why:"Now you choose a method and collect the data to test your hypothesis."},
+      {t:"Draw conclusions", why:"You analyze the data to see whether it supports your hypothesis."},
+      {t:"Report results", why:"At the end, you share your findings and your methods so that others can check them and build on them."}
     ]},
     {id:"e2u1-l4-x2", after:1, type:"match", q:"Match each hypothesis to its **independent** variable (the presumed cause).", pairs:[
-      ["Workers on night shifts report more health problems than day workers.","Shift type (night or day)","Shift type is what differs between the groups and is presumed to cause the health differences."],
-      ["The more languages a city’s schools teach, the more tolerant its students are of other cultures.","Number of languages taught","The number of languages is thought to affect tolerance, the dependent variable."],
-      ["People who live closer to a park visit it more often.","Distance from the park","Distance is presumed to affect how often people visit."],
-      ["Households with fast internet are more likely to have someone working from home.","Internet speed","Internet speed is the presumed cause; working from home is the effect."]
+      ["Workers on night shifts report more health problems than day workers.","Shift type (night or day)","The two groups of workers differ in their shift type. The hypothesis presumes that this causes the difference in health."],
+      ["The more languages a city’s schools teach, the more tolerant its students are of other cultures.","Number of languages taught","The number of languages is thought to affect tolerance, so tolerance is the dependent variable."],
+      ["People who live closer to a park visit it more often.","Distance from the park","The hypothesis presumes that distance affects how often people visit the park."],
+      ["Households with fast internet are more likely to have someone working from home.","Internet speed","In this hypothesis, internet speed is the presumed cause and working from home is the effect."]
     ]},
     {id:"e2u1-l4-x7", after:2, type:"mcq", q:"Megumi, a nurse, wants to study whether “social isolation” affects the health of older adults. Which is the best operational definition of social isolation?", options:[
-      {t:"The number of conversations a person had with family, friends or neighbors in the past week", ok:true, why:"Yes. Conversations can be in person or by phone. The measure is concrete, countable and repeatable, so others can use the same measure and compare results."},
-      {t:"Feeling isolated", why:"That just repeats the concept without saying how to measure it."},
-      {t:"Being old", why:"Age is a different variable. Many older people are not isolated."},
-      {t:"Whatever the interviewer decides after meeting the person and talking with them for a while", why:"That depends on each interviewer’s judgment, so it wouldn’t be reliable or easy to repeat."}
+      {t:"The number of conversations a person had with family, friends or neighbors in the past week", ok:true, why:"You can count conversations, in person or by phone, and you can count them the same way every time. Other researchers can use the same measure and compare their results."},
+      {t:"Feeling isolated", why:"“Feeling isolated” only repeats the concept in other words. It doesn’t say how Megumi should measure it."},
+      {t:"Being old", why:"Age is a different variable. Many older people aren’t isolated at all."},
+      {t:"Whatever the interviewer decides after meeting the person and talking with them for a while", why:"Each interviewer would judge people differently, so this measure wouldn’t be reliable or easy to repeat."}
     ]},
     {id:"e2u1-l4-x5", after:3, type:"sort", q:"Is each problem mainly about reliability or about validity?", buckets:["Reliability problem (inconsistent results)","Validity problem (measures the wrong thing)"], items:[
-      {t:"Two researchers code the same interviews and disagree about half of the codes.", b:0, why:"The measurement isn’t consistent between coders, so results wouldn’t replicate: reliability."},
-      {t:"A study measures “health” only by counting doctor visits, although people who can’t afford a doctor visit less.", b:1, why:"Doctor visits show access and money as well as health. So the measure doesn’t capture health accurately. This is a validity problem."},
-      {t:"A question’s wording is so vague that people give different answers to it on Monday and Friday.", b:0, why:"The same people give inconsistent answers to the same question: reliability."},
-      {t:"A test of “intelligence” uses words that are familiar mostly to children from one region.", b:1, why:"It partly measures how well a child knows a dialect or culture, not intelligence. This is a validity problem."},
-      {t:"A survey measures “happiness at work” by asking about salary.", b:1, why:"Salary isn’t the same thing as happiness at work: validity."},
-      {t:"A counting tool gives different totals each time it processes the same files.", b:0, why:"Inconsistent results from identical input: reliability."}
+      {t:"Two researchers code the same interviews and disagree about half of the codes.", b:0, why:"The two researchers don’t code the interviews consistently, so other people wouldn’t get the same results. That’s a reliability problem."},
+      {t:"A study measures “health” only by counting doctor visits, although people who can’t afford a doctor visit less.", b:1, why:"The number of doctor visits depends on access and money as well as on health. The study doesn’t measure health accurately, so this is a validity problem."},
+      {t:"A question’s wording is so vague that people give different answers to it on Monday and Friday.", b:0, why:"The same people answer the same question differently on two days. Inconsistent answers mean that the question isn’t reliable."},
+      {t:"A test of “intelligence” uses words that are familiar mostly to children from one region.", b:1, why:"The test partly measures how well a child knows one region’s dialect or culture. It’s supposed to measure intelligence, so this is a validity problem."},
+      {t:"A survey measures “happiness at work” by asking about salary.", b:1, why:"Someone can earn a good salary and still be unhappy at work. The survey measures the wrong thing, so this is a validity problem."},
+      {t:"A counting tool gives different totals each time it processes the same files.", b:0, why:"The files stay the same, but the totals keep changing. Inconsistent results like these are a reliability problem."}
     ]}
    ],
    apply:{intro:"Practice thinking like a researcher with material from everyday life.", tasks:[
@@ -878,31 +878,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l4-x6", after:1, type:"mcq", q:"Suppose a study finds that neighborhoods with more cafés have lower crime rates. Ana concludes that opening cafés reduces crime. What is the most important thing she has overlooked?", options:[
-      {t:"A third variable, such as neighborhood wealth, may explain both.", ok:true, why:"Right. Wealthier areas may attract cafés and also have lower recorded crime for many other reasons. The correlation may be spurious."},
-      {t:"The sample of neighborhoods was too large.", why:"A larger sample generally makes a correlation more trustworthy, not less. The problem is reading it as cause."},
-      {t:"Correlations can never tell researchers anything useful about crime.", why:"Correlations are useful evidence and often the first step. They just don’t prove cause on their own."},
-      {t:"Crime and cafés can’t be measured.", why:"Both can be measured, with care. Measurement isn’t the main issue here."}
+      {t:"A third variable, such as neighborhood wealth, may explain both.", ok:true, why:"Wealthier areas may attract cafés, and they may also have lower recorded crime for many other reasons. The correlation could be spurious."},
+      {t:"The sample of neighborhoods was too large.", why:"A larger sample usually makes a correlation more trustworthy. Ana’s mistake is that she treats the correlation as a cause."},
+      {t:"Correlations can never tell researchers anything useful about crime.", why:"Correlations are useful evidence, and research often starts with them. They just can’t prove a cause on their own."},
+      {t:"Crime and cafés can’t be measured.", why:"Researchers can measure both if they’re careful, so measurement isn’t the main issue here."}
     ]},
     {id:"e2u1-l4-x8", after:1, type:"explain", q:"A school finds that students who eat breakfast get higher grades, and announces that ‘breakfast causes better grades’. Explain why this correlation doesn’t prove cause, using the three things needed to claim causation.", size:"3–5 sentences", hint:"Association, time order, and no better explanation.", model:"The finding shows a correlation: breakfast and grades change together. To claim cause, you need three things. The first, association, is there. The second is time order: did students’ grades rise after they started eating breakfast, or were they already higher before? The third is no better explanation. A hidden third variable, such as family income or a stable home routine, could drive both breakfast and grades, which would make the link spurious. Until these are ruled out, the school should say breakfast is linked to higher grades, not that it causes them.", points:["Calls the finding a correlation", "Raises time order or reverse direction", "Names a possible third variable that could drive both", "Says what claim the evidence does support"]},
-    {id:"e2u1-l4-x4", after:3, type:"number", q:"Town A has 12 reported bicycle thefts a year and 40,000 residents. Town B has 30 thefts and 150,000 residents. What is Town A’s rate of bicycle theft **per 100,000 residents**?", answer:30, tol:0.5, unit:"per 100,000", why:"Rate = (events ÷ population) × 100,000 = (12 ÷ 40,000) × 100,000 = 0.0003 × 100,000 = 30 per 100,000. (Town B: 30 ÷ 150,000 × 100,000 = 20 per 100,000.) So although Town B has more thefts in total, Town A has the higher rate. This is why Durkheim compared rates, not raw numbers.", wrongs:[
-      {v:0.0003, tol:0.00005, why:"That’s 12 ÷ 40,000, the rate per person. Multiply by 100,000 to express it per 100,000 residents."},
-      {v:3, tol:0.1, why:"That’s the rate per 10,000 residents. The question asks per 100,000, which is ten times bigger."},
-      {v:3333, tol:2, why:"You divided the population by the number of thefts (40,000 ÷ 12). Divide thefts by population instead."},
-      {v:20, tol:0.5, why:"That’s Town B’s rate. Town A’s rate uses 12 thefts and 40,000 residents."}
+    {id:"e2u1-l4-x4", after:3, type:"number", q:"Town A has 12 reported bicycle thefts a year and 40,000 residents. Town B has 30 thefts and 150,000 residents. What is Town A’s rate of bicycle theft **per 100,000 residents**?", answer:30, tol:0.5, unit:"per 100,000", why:"Divide the thefts by the residents and multiply by 100,000: (12 ÷ 40,000) × 100,000 = 0.0003 × 100,000 = 30 per 100,000. For Town B, it’s 30 ÷ 150,000 × 100,000 = 20 per 100,000. Town B has more thefts in total, but Town A has the higher rate. This is why Durkheim compared rates and not raw numbers.", wrongs:[
+      {v:0.0003, tol:0.00005, why:"You divided 12 by 40,000, which gives the rate per person. Multiply it by 100,000 to get the rate per 100,000 residents."},
+      {v:3, tol:0.1, why:"You found the rate per 10,000 residents. The question asks for the rate per 100,000, which is ten times bigger."},
+      {v:3333, tol:2, why:"You divided the population by the number of thefts (40,000 ÷ 12). Divide the thefts by the population instead."},
+      {v:20, tol:0.5, why:"You worked out Town B’s rate. For Town A, use 12 thefts and 40,000 residents."}
     ], hint2:"Divide the number of thefts by the population, then multiply by 100,000."},
     {id:"e2u1-l4-x3", after:4, type:"spot", q:"Read this practice news report. Tap each part that contains a **reasoning or research flaw**.", ask:"contains a reasoning or research flaw", parts:[
       "“A new study shows that ",
-      {t:"people who own pets are happier.", flag:false, why:"Reporting that the study found an association is fine in itself. The problems come in how it was gathered and interpreted."},
+      {t:"people who own pets are happier.", flag:false, why:"It’s fine to report that the study found this link. The problems are in how the data were gathered and interpreted."},
       " Researchers asked ",
-      {t:"2,000 people who answered an online poll on a pet-care website", flag:true, why:"A biased sample: visitors to a pet-care website who choose to answer are not representative of the population. They are likely to be keen pet owners."},
+      {t:"2,000 people who answered an online poll on a pet-care website", flag:true, why:"People who visit a pet-care website and choose to answer are probably keen pet owners. This sample is biased because they don’t represent the whole population."},
       " to rate their happiness ",
-      {t:"on a standard 0–10 life-satisfaction scale.", flag:false, why:"Using a standard measure that many people use is good practice. It helps reliability and comparison."},
+      {t:"on a standard 0–10 life-satisfaction scale.", flag:false, why:"Many researchers use the same standard scale, which is good practice. It makes the results more reliable and easier to compare."},
       " Pet owners scored higher on average. ",
-      {t:"So getting a pet will make you happier.", flag:true, why:"Correlation read as causation. Happier or wealthier people may be more likely to get pets (reverse causation or a third variable such as income or having a garden)."},
+      {t:"So getting a pet will make you happier.", flag:true, why:"The report treats a correlation as a cause. Maybe happier people are more likely to get pets (reverse causation), or a third variable such as income or having a garden explains both."},
       " ",
-      {t:"The researchers published their full questionnaire online.", flag:false, why:"Transparency is good practice: others can check the questions."},
+      {t:"The researchers published their full questionnaire online.", flag:false, why:"Publishing the questionnaire is good practice, because other people can check the questions."},
       " ",
-      {t:"This proves that pets make everyone everywhere happier.”", flag:true, why:"This is an overgeneralization. One study with one non-random sample can’t “prove” anything about everyone everywhere."}
+      {t:"This proves that pets make everyone everywhere happier.”", flag:true, why:"The report overgeneralizes here. One study with one non-random sample can’t “prove” anything about everyone everywhere."}
     ]}
    ],
    apply:{intro:"Practice reading claims about society carefully, with material from everyday life.", tasks:[
@@ -992,32 +992,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l5-x7", after:1, type:"mcq", q:"Suppose a website asks visitors, “Do you support the new cycling lanes?” and receives 50,000 votes, 80% saying no. Why is this weak evidence of what the city’s population thinks?", options:[
-      {t:"Visitors chose themselves. So the sample may have too many people with strong views or special interests.", ok:true, why:"Yes. A self-selected sample isn’t random; however large it is, it may not reflect the population."},
-      {t:"50,000 is too small a number to mean anything.", why:"50,000 is a large number. The problem is who answered, not how many."},
-      {t:"Online surveys can never be useful.", why:"Online surveys with properly drawn samples can be very useful. The issue is the self-selection."},
-      {t:"The question uses jargon nobody understands.", why:"The question is simple and clear. The weakness lies in the sample."}
+      {t:"Visitors chose themselves. So the sample may have too many people with strong views or special interests.", ok:true, why:"The visitors decided for themselves whether to vote, so the sample isn’t random. Even a very large self-selected sample may not reflect the population."},
+      {t:"50,000 is too small a number to mean anything.", why:"50,000 is a large number of votes. The problem is who voted, and more votes wouldn’t fix that."},
+      {t:"Online surveys can never be useful.", why:"Online surveys can be very useful if the sample is drawn properly. Here, the visitors selected themselves, and that’s the problem."},
+      {t:"The question uses jargon nobody understands.", why:"The question is short and clear. The weakness is in the sample."}
     ]},
     {id:"e2u1-l5-x8", after:1, type:"explain", q:"Suppose a radio station invites listeners to text in, and 20,000 say they support a new tax. A research team asks 1,000 randomly chosen adults, and only 35% support it. Explain which result you would trust more, and why.", size:"3–4 sentences", model:"I would trust the random sample more. In a random sample, everyone in the population has the same chance of being picked, so the sample tends to keep the population’s mix. The radio poll is self-selected. Only people who listen to that station and feel strongly enough to text take part. So whole groups may be missing, however many replies there are. How people are chosen matters more than how many. I would still check the response rate, because non-response can bias even a random sample.", points:["Chooses the random sample", "Explains that everyone has the same chance of being picked", "Explains why a self-selected sample can miss whole groups", "States that how people are chosen matters more than how many"]},
-    {id:"e2u1-l5-x3", after:2, type:"number", q:"Aoi, a graduate student, sends a questionnaire to 1,200 randomly chosen households. 300 complete it. What is the **response rate**, as a percentage?", answer:25, tol:0.1, unit:"%", why:"Response rate = completed ÷ invited × 100 = 300 ÷ 1,200 × 100 = 25%. A low response rate is a warning sign. Suppose the 900 who didn’t reply differ from those who did. Then the results may be biased, even though the original sample was random.", wrongs:[
-      {v:0.25, tol:0.001, why:"That’s the proportion (300 ÷ 1,200). Multiply by 100 to get a percentage."},
-      {v:400, tol:0.5, why:"You divided 1,200 by 300. The response rate is completed questionnaires divided by questionnaires sent."},
-      {v:75, tol:0.1, why:"That’s the non-response rate (900 of 1,200 didn’t reply). The response rate is the share who did."},
-      {v:4, tol:0.01, why:"That’s 1,200 ÷ 300. Divide the completed questionnaires by those sent, then multiply by 100."}
+    {id:"e2u1-l5-x3", after:2, type:"number", q:"Aoi, a graduate student, sends a questionnaire to 1,200 randomly chosen households. 300 complete it. What is the **response rate**, as a percentage?", answer:25, tol:0.1, unit:"%", why:"Divide the completed questionnaires by the ones sent, then multiply by 100: 300 ÷ 1,200 × 100 = 25%. A low response rate is a warning sign. If the 900 people who didn’t reply differ from those who did, the results may be biased, even though the original sample was random.", wrongs:[
+      {v:0.25, tol:0.001, why:"You found the proportion (300 ÷ 1,200). Multiply it by 100 to get a percentage."},
+      {v:400, tol:0.5, why:"A response rate can’t be higher than 100%. Divide the number of completed questionnaires by the number sent, then multiply by 100."},
+      {v:75, tol:0.1, why:"You found the non-response rate, because 900 of the 1,200 households didn’t reply. The response rate is the share that did."},
+      {v:4, tol:0.01, why:"You divided 1,200 by 300. Divide the completed questionnaires by those sent, then multiply by 100."}
     ], hint2:"Divide the number who completed it by the number invited, then multiply by 100."},
     {id:"e2u1-l5-x2", after:3, type:"spot", q:"Amara drafted this questionnaire for her neighborhood association. Tap each question with a **wording problem**.", ask:"has a wording problem", parts:[
-      {t:"1. How many years have you lived in this neighborhood?", flag:false, why:"Clear, neutral and answerable."},
+      {t:"1. How many years have you lived in this neighborhood?", flag:false, why:"This question is clear and neutral, and everyone can answer it."},
       "\n",
-      {t:"2. Don’t you agree that the council has neglected our streets?", flag:true, why:"A leading question: it pushes people toward “yes”. Better: “How would you rate the condition of the streets?”"},
+      {t:"2. Don’t you agree that the council has neglected our streets?", flag:true, why:"“Don’t you agree” pushes people toward “yes”, so this is a leading question. “How would you rate the condition of the streets?” would be better."},
       "\n",
-      {t:"3. How satisfied are you with street lighting and garbage collection?", flag:true, why:"Double-barreled: someone could be happy with one and unhappy with the other. Ask two separate questions."},
+      {t:"3. How satisfied are you with street lighting and garbage collection?", flag:true, why:"This question is double-barreled. Someone could be happy with the lighting and unhappy with the garbage collection, so Amara should ask two separate questions."},
       "\n",
-      {t:"4. How often do you walk in the neighborhood after dark? (Never / Rarely / Sometimes / Often)", flag:false, why:"Clear, neutral, with balanced answer options."},
+      {t:"4. How often do you walk in the neighborhood after dark? (Never / Rarely / Sometimes / Often)", flag:false, why:"The wording is clear and neutral, and the answer options are balanced."},
       "\n",
-      {t:"5. How often do you park your car on the street?", flag:true, why:"It assumes everyone has a car. Add a filter question first, or a “I don’t have a car” option."},
+      {t:"5. How often do you park your car on the street?", flag:true, why:"This question assumes that everyone has a car. Amara could ask a filter question first or add an “I don’t have a car” option."},
       "\n",
-      {t:"6. Should the lazy bureaucrats at the council finally do their jobs?", flag:true, why:"Loaded, emotional words (“lazy bureaucrats”) bias the answer and may offend respondents."},
+      {t:"6. Should the lazy bureaucrats at the council finally do their jobs?", flag:true, why:"Words like “lazy bureaucrats” are loaded and emotional. They bias the answer, and they may offend people."},
       "\n",
-      {t:"7. Is there anything else you would like to tell us about living here?", flag:false, why:"A good open-ended question that invites qualitative answers without steering them."}
+      {t:"7. Is there anything else you would like to tell us about living here?", flag:false, why:"This is a good open-ended question. People can answer in their own words, and it doesn’t steer them."}
     ]}
    ],
    apply:{intro:"Try a small, safe version of a survey. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
@@ -1105,34 +1105,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l5-x6", after:0, type:"mcq", q:"Workers in a call center become noticeably more polite and productive during the two weeks a researcher sits in their office taking notes. Which problem does this show?", options:[
-      {t:"The Hawthorne effect", ok:true, why:"Right. People change their behavior because they know they are being studied, so the observation doesn’t show normal behavior."},
-      {t:"A spurious correlation", why:"A spurious correlation involves a third variable behind two others. Here the researcher’s presence is itself changing behavior."},
-      {t:"A double-barreled question", why:"That’s a survey wording problem. No questions were asked here."},
-      {t:"A latent function", why:"A latent function is an unintended consequence of a social pattern, not a research bias caused by being observed."}
+      {t:"The Hawthorne effect", ok:true, why:"The workers know that they’re being studied, so they change their behavior. The researcher doesn’t get to see what a normal day is like."},
+      {t:"A spurious correlation", why:"In a spurious correlation, a third variable is behind two others. Here, the researcher’s presence is what changes the workers’ behavior."},
+      {t:"A double-barreled question", why:"A double-barreled question is a wording problem in a survey. This researcher didn’t ask any questions."},
+      {t:"A latent function", why:"A latent function is an unintended consequence of a social pattern. The problem here is a research bias, because the workers are being observed."}
     ]},
     {id:"e2u1-l5-x9", after:2, type:"mcq", q:"Researchers want to know whether a free homework club raises children’s reading scores. Which design best tests cause?", options:[
-      {t:"Randomly assign 200 volunteer children: half join now, half next year. Then compare reading scores.", ok:true, why:"Right. After six months, compare the two groups. Random assignment makes the two groups alike on average, so a difference in scores can be credited to the club. The control group joins later, which is fair."},
-      {t:"Let children choose whether to join, then compare the reading scores of those who joined with those who didn’t.", why:"Children who choose to join may already be keener readers. Without random assignment, that is a possible third variable."},
-      {t:"Ask parents whether they think the club helped.", why:"Opinions can be useful, but they don’t isolate the club’s effect."},
-      {t:"Measure the reading scores of club members only, before and after.", why:"Without a control group you can’t tell whether scores would have risen anyway, for example with age."}
+      {t:"Randomly assign 200 volunteer children: half join now, half next year. Then compare reading scores.", ok:true, why:"Random assignment makes the two groups alike on average. If their scores differ after six months, the club is the likely reason. The control group can join later, which is fair."},
+      {t:"Let children choose whether to join, then compare the reading scores of those who joined with those who didn’t.", why:"Children who choose to join may already like reading more than the others. Without random assignment, that’s a possible third variable."},
+      {t:"Ask parents whether they think the club helped.", why:"The parents’ opinions can be useful, but they can’t show what effect the club itself had."},
+      {t:"Measure the reading scores of club members only, before and after.", why:"The scores might have gone up anyway, for example because the children got older. You can’t tell without a control group."}
     ]},
     {id:"e2u1-l5-x1", after:4, type:"sort", q:"Which method fits each research question best: asking many people, or going where people are?", buckets:["Survey","Field research"], items:[
-      {t:"What percentage of adults in a country trust the national news?", b:0, why:"“What percentage” of a large population calls for a survey of a representative sample."},
-      {t:"How do new nurses learn the unwritten rules of a hospital ward?", b:1, why:"Unwritten rules in a real setting are best seen through participant observation or ethnography."},
-      {t:"What does a weekly community meal mean to the people who attend it?", b:1, why:"Meaning in a real setting calls for observation and in-depth conversation."},
-      {t:"How many hours a week do students in a region spend on paid work?", b:0, why:"Measuring how common something is across a population is a survey question."}
+      {t:"What percentage of adults in a country trust the national news?", b:0, why:"The question asks for a percentage of a large population. To find that out, survey a representative sample."},
+      {t:"How do new nurses learn the unwritten rules of a hospital ward?", b:1, why:"Nobody writes these rules down, so you need to be on the ward to notice them. Participant observation or ethnography works best."},
+      {t:"What does a weekly community meal mean to the people who attend it?", b:1, why:"To learn what the meal means to people, you need to be there, watch and talk with them in depth."},
+      {t:"How many hours a week do students in a region spend on paid work?", b:0, why:"This question asks how common something is across a whole population, and a survey can measure that."}
     ]},
     {id:"e2u1-l5-x12", after:4, type:"sort", q:"Which method fits each research question best: changing one thing, or using data that already exist?", buckets:["Experiment","Secondary data or content analysis"], items:[
-      {t:"Does a reminder text raise attendance at free health checks?", b:0, why:"A cause-and-effect question: compare a randomly assigned group that gets the text with a control group that doesn’t."},
-      {t:"How has the share of people living alone changed since 1980?", b:1, why:"A long-term trend is best measured with existing census and official statistics."},
-      {t:"How often are older people shown in TV ads, and in what roles?", b:1, why:"Systematically coding existing ads is content analysis."},
-      {t:"Do employers reply less to identical job applications with different names?", b:0, why:"A field experiment changes only the name and compares the replies. This isolates the effect of the name."}
+      {t:"Does a reminder text raise attendance at free health checks?", b:0, why:"This is a question about cause and effect. You can randomly assign people to get the text or not, and then compare the two groups."},
+      {t:"How has the share of people living alone changed since 1980?", b:1, why:"The census and other official statistics already cover many years, so they’re the best way to measure a long-term trend."},
+      {t:"How often are older people shown in TV ads, and in what roles?", b:1, why:"The ads already exist, and you can code them systematically. This is called content analysis."},
+      {t:"Do employers reply less to identical job applications with different names?", b:0, why:"In a field experiment, you change only the name on the application and compare the replies. That way you can see the effect of the name on its own."}
     ]},
     {id:"e2u1-l5-x10", after:4, type:"match", q:"Match each method to its main weak spot.", pairs:[
-      ["Survey with a self-selected sample","People with strong views may be overrepresented","Who answers decides how well the sample reflects the population."],
-      ["Participant observation","People may act differently because they know they are watched","That is the Hawthorne effect."],
-      ["Experiment","Many questions can’t ethically be tested by changing people’s lives","Researchers can’t make people poor or sick to see what happens."],
-      ["Secondary data","The data were collected for another purpose, with other definitions","They may not measure exactly what the researcher needs."]
+      ["Survey with a self-selected sample","People with strong views may be overrepresented","If people choose themselves, the ones with strong views are more likely to answer. Then the sample may not reflect the population well."],
+      ["Participant observation","People may act differently because they know they are watched","When people change their behavior because someone is watching, it’s called the Hawthorne effect."],
+      ["Experiment","Many questions can’t ethically be tested by changing people’s lives","Researchers can’t make people poor or sick just to see what happens."],
+      ["Secondary data","The data were collected for another purpose, with other definitions","Someone else collected the data for their own purpose, so the data may not measure exactly what the researcher needs."]
     ]}
    ],
    apply:{intro:"Try small, safe versions of these methods. Only involve people who agree, and keep what they say private.", tasks:[
@@ -1224,26 +1224,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u1-l5-x11", after:2, type:"mcq", q:"Ana has notes from five interviews, with names and workplaces. She wants a free online AI tool to summarize them. What should she do first?", options:[
-      {t:"Remove names and identifying details, and check what the tool does with what she types.", ok:true, why:"Right. Confidentiality still applies. Some online tools keep what users type or use it to train their systems, so identifying details must come out first."},
-      {t:"Paste the notes as they are, because the tool is only a computer.", why:"She promised to keep identities secret. Pasting names into an outside tool can break that promise."},
-      {t:"Nothing: the interviews are over, so ethics rules no longer apply.", why:"Ethics rules cover how data are stored and used after collection too."},
-      {t:"Post the notes publicly first, so the tool can find them.", why:"That would expose the participants. It breaks confidentiality completely."}
+      {t:"Remove names and identifying details, and check what the tool does with what she types.", ok:true, why:"Ana still has to protect confidentiality. Some online tools keep what users type or use it to train their systems, so she needs to take identifying details out first."},
+      {t:"Paste the notes as they are, because the tool is only a computer.", why:"Ana promised to keep people’s identities secret. If she pastes their names into an outside tool, she could break that promise."},
+      {t:"Nothing: the interviews are over, so ethics rules no longer apply.", why:"Ethics rules also cover how data are stored and used after the interviews are over."},
+      {t:"Post the notes publicly first, so the tool can find them.", why:"If Ana posted the notes publicly, everyone could see who said what. She would break confidentiality completely."}
     ]},
     {id:"e2u1-l5-x5", after:3, type:"match", q:"Match each ethics term to what it means in practice.", pairs:[
-      ["Informed consent","Participants agree after being told what the study involves and its risks","Consent only counts if it is informed and voluntary."],
-      ["Confidentiality","The researcher knows who said what but never reveals it","Identities are known to the researcher but protected."],
-      ["Anonymity","Even the researcher can’t link answers to any person","No identifying information is collected at all."],
-      ["Right to withdraw","Participants can stop taking part at any point without penalty","Consent is ongoing, not a one-time signature."],
-      ["Debriefing","Explaining a study’s true purpose to participants afterwards","Required when any part of a study was concealed."],
-      ["Ethics review","A committee checks a study’s risks before data collection starts","Called an IRB in the US and a research ethics committee or board in many countries."]
+      ["Informed consent","Participants agree after being told what the study involves and its risks","Consent only counts if people know what they’re agreeing to and agree freely."],
+      ["Confidentiality","The researcher knows who said what but never reveals it","The researcher knows who the participants are but protects their identities."],
+      ["Anonymity","Even the researcher can’t link answers to any person","The researcher never collects any information that could identify a person."],
+      ["Right to withdraw","Participants can stop taking part at any point without penalty","Signing a form once isn’t enough. Participants keep the right to change their mind for as long as the study runs."],
+      ["Debriefing","Explaining a study’s true purpose to participants afterwards","Researchers have to do this whenever they concealed any part of a study."],
+      ["Ethics review","A committee checks a study’s risks before data collection starts","This committee is called an IRB in the US and a research ethics committee or board in many other countries."]
     ]},
     {id:"e2u1-l5-x4", after:3, type:"sort", q:"Is each research plan ethically acceptable as described, or does it need to change?", buckets:["Acceptable as described","Needs to change"], items:[
-      {t:"Participants read a plain information sheet, sign a consent form and are told they can stop at any time.", b:0, why:"This is standard informed consent with a clear right to withdraw."},
-      {t:"A researcher secretly records conversations in a staff room to study workplace gossip.", b:1, why:"Secretly recording private talks without consent breaks privacy and informed consent."},
-      {t:"Quotes are published with names changed and identifying details, such as exact job titles, removed.", b:0, why:"This protects confidentiality, as ethics codes require."},
-      {t:"A study collects data from 15-year-olds without asking their parents, against local rules.", b:1, why:"Research with minors usually needs guardian permission as well as the young person’s agreement. Local law and ethics rules apply."},
-      {t:"An online study says it is about “memory” when it is really about racial attitudes, with no ethics review or debriefing.", b:1, why:"Deception is only allowed in rare cases with ethics approval and debriefing. Here there is neither."},
-      {t:"A researcher uses a published government dataset with no names or identifying details.", b:0, why:"Analyzing properly anonymized public data is generally low risk and acceptable. This holds as long as no one tries to re-identify people."}
+      {t:"Participants read a plain information sheet, sign a consent form and are told they can stop at any time.", b:0, why:"The participants know what the study involves and can stop whenever they like. This is standard informed consent."},
+      {t:"A researcher secretly records conversations in a staff room to study workplace gossip.", b:1, why:"The staff haven’t agreed to be recorded, and their talks are private. Recording them secretly breaks both privacy and informed consent."},
+      {t:"Quotes are published with names changed and identifying details, such as exact job titles, removed.", b:0, why:"Readers can’t tell who said what, so confidentiality is protected, as ethics codes require."},
+      {t:"A study collects data from 15-year-olds without asking their parents, against local rules.", b:1, why:"Research with minors usually needs permission from a guardian as well as the young person’s agreement. Local law and ethics rules also apply."},
+      {t:"An online study says it is about “memory” when it is really about racial attitudes, with no ethics review or debriefing.", b:1, why:"Researchers may only deceive people in rare cases, with ethics approval and a debriefing. This study has neither."},
+      {t:"A researcher uses a published government dataset with no names or identifying details.", b:0, why:"Using properly anonymized public data is generally low risk and acceptable, as long as no one tries to work out who the people are."}
     ]}
    ],
    apply:{intro:"Try a short, consented interview, following this lesson’s rules. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
@@ -1258,65 +1258,65 @@ ICA.addUnit({
   checkpoint:["e2u1-q04","e2u1-q07","e2u1-q11","e2u1-q14","e2u1-q18","e2u1-q20","e2u1-q24","e2u1-q26","e2u1-q29","e2u1-q31","e2u1-q38","e2u1-q42"],
   cpBank:[
    {id:"e2u1-cp01", lesson:"e2u1-l1", level:1, q:"Which of these is the best example of a **social fact** in Durkheim’s sense?", options:[
-     {t:"Mira’s private habit of reading for an hour in bed every night", why:"A private habit belongs to one person. Social facts are shared rules, customs and values that exist outside any one individual."},
-     {t:"One student’s nervous feeling in the hour before a math exam", why:"A feeling inside one person is not a social fact. Durkheim meant patterns of rules, customs and beliefs that exist beyond any individual."},
-     {t:"A shared custom of taking off shoes before entering a home", ok:true, why:"A custom like this exists before any one person is born, applies to everyone in the group and shapes how they act. That is a social fact."},
-     {t:"The color of a person’s eyes, which is passed on by parents", why:"Eye color is biological, not social. Social facts are laws, morals, customs, fashions and rituals that shape behavior."}]},
+     {t:"Mira’s private habit of reading for an hour in bed every night", why:"This habit belongs only to Mira. Social facts are shared rules, customs and values that exist outside any one individual."},
+     {t:"One student’s nervous feeling in the hour before a math exam", why:"The nervous feeling is inside one person. Durkheim meant patterns of rules, customs and beliefs that exist beyond any individual."},
+     {t:"A shared custom of taking off shoes before entering a home", ok:true, why:"This custom was there before any one person was born. It applies to everyone in the group and shapes how they act, so it’s a social fact."},
+     {t:"The color of a person’s eyes, which is passed on by parents", why:"Eye color is biological. Social facts are things like laws, morals, customs, fashions and rituals that shape people’s behavior."}]},
    {id:"e2u1-cp02", lesson:"e2u1-l2", level:1, q:"A history quiz app says: “Auguste Comte was the first person ever to write the word *sociology*.” Which correction fits what you learned?", options:[
-     {t:"Ibn Khaldun first wrote it in the *Muqaddimah*, and Comte translated it into French", why:"Ibn Khaldun is seen as a forerunner of sociology, but he did not coin the word. Sieyès first wrote it, around 1780."},
-     {t:"Durkheim first wrote it in *Suicide*, and Comte copied it from him later", why:"Comte lived before *Suicide* (1897) appeared. The word was first written by Sieyès around 1780 and made famous by Comte from 1838."},
-     {t:"Marx first wrote it in *The Communist Manifesto*", why:"Marx never even called himself a sociologist. The word comes from Sieyès’s unpublished manuscript of around 1780."},
-     {t:"Sieyès wrote it first, around 1780; Comte reintroduced and popularized it", ok:true, why:"Correct. Sieyès used the word in an unpublished manuscript. Comte brought it back decades later and made it widely known."}]},
+     {t:"Ibn Khaldun first wrote it in the *Muqaddimah*, and Comte translated it into French", why:"Ibn Khaldun is seen as a forerunner of sociology, but he didn’t come up with the word. Sieyès first wrote it, around 1780."},
+     {t:"Durkheim first wrote it in *Suicide*, and Comte copied it from him later", why:"Comte lived before *Suicide* (1897) appeared, so he couldn’t have copied it. Sieyès first wrote the word around 1780, and Comte made it famous from 1838."},
+     {t:"Marx first wrote it in *The Communist Manifesto*", why:"Marx never even called himself a sociologist. The word comes from a manuscript that Sieyès wrote around 1780 and never published."},
+     {t:"Sieyès wrote it first, around 1780; Comte reintroduced and popularized it", ok:true, why:"Sieyès used the word in an unpublished manuscript. Comte brought it back decades later and made it widely known."}]},
    {id:"e2u1-cp03", lesson:"e2u1-l3", level:1, q:"A city installs free wifi in its parks so that residents can get online. Soon, groups of teenagers start meeting in the parks to do homework together. In Merton’s terms, the homework meetings are a…", options:[
-     {t:"manifest function", why:"A manifest function is the intended purpose. The city intended to give residents internet access, not to create study groups."},
-     {t:"latent function", ok:true, why:"Yes. The study groups are a real, useful result that nobody planned. Unintended positive consequences are latent functions."},
-     {t:"dysfunction", why:"A dysfunction is a harmful consequence. Teenagers studying together is helpful, so it is not a dysfunction."},
+     {t:"manifest function", why:"A manifest function is the intended purpose. The city wanted residents to get online and didn’t plan any study groups."},
+     {t:"latent function", ok:true, why:"The study groups are real and useful, but nobody planned them. Merton called unintended positive consequences latent functions."},
+     {t:"dysfunction", why:"A dysfunction is a harmful consequence. It’s helpful when teenagers study together, so this isn’t one."},
      {t:"social fact", why:"A social fact is a shared rule or custom that shapes behavior. Merton’s terms describe the consequences of a practice, and this one was unintended."}]},
    {id:"e2u1-cp04", lesson:"e2u1-l8", level:2, q:"A town grew from 50,000 to 80,000 residents. Yearly burglaries rose from 20 to 24. A headline says “Burglary up 20%”. What happened to the **burglary rate** per 100,000?", options:[
-     {t:"It rose by 20%, from 40 to 48, just as the headline says", why:"48 comes from dividing this year’s 24 burglaries by last year’s population. Use each year’s own population: 24 ÷ 80,000 × 100,000 = 30."},
-     {t:"It fell from 40 to 30, because the population grew faster than burglaries", ok:true, why:"Correct. 20 ÷ 50,000 × 100,000 = 40, and 24 ÷ 80,000 × 100,000 = 30. The count rose, but each resident’s risk fell. Rates, not raw counts, show this."},
-     {t:"It stayed the same, because burglaries and population both went up", why:"Both rose, but not by the same share: burglaries by 20%, population by 60%. So the rate fell from 40 to 30 per 100,000."},
-     {t:"It can’t be calculated, because the town’s population changed between years", why:"That is exactly why we use rates. Dividing each year’s count by that year’s population (× 100,000) makes the two years comparable."}]},
+     {t:"It rose by 20%, from 40 to 48, just as the headline says", why:"You get 48 if you divide this year’s 24 burglaries by last year’s population. Use each year’s own population: 24 ÷ 80,000 × 100,000 = 30."},
+     {t:"It fell from 40 to 30, because the population grew faster than burglaries", ok:true, why:"The rate was 20 ÷ 50,000 × 100,000 = 40, and now it’s 24 ÷ 80,000 × 100,000 = 30. There were more burglaries in total, but each resident’s risk went down. You can only see this from the rates."},
+     {t:"It stayed the same, because burglaries and population both went up", why:"Both went up, but not by the same share. Burglaries rose by 20% and the population by 60%, so the rate fell from 40 to 30 per 100,000."},
+     {t:"It can’t be calculated, because the town’s population changed between years", why:"A changing population is the reason to use rates. Divide each year’s count by that year’s population and multiply by 100,000, and then you can compare the two years."}]},
    {id:"e2u1-cp05", lesson:"e2u1-l9", level:2, q:"Ikaika wants to know whether newspapers in his country have described climate change differently since the 1990s. He can use a digital archive of old articles. Which method fits best?", options:[
-     {t:"An experiment that shows readers different articles", why:"An experiment could test how articles affect readers today. But it cannot show how newspaper coverage changed over 30 years."},
-     {t:"Participant observation in a newsroom for six months", why:"This shows how journalists work now. It cannot show how articles from the 1990s were written."},
-     {t:"A survey asking readers what they remember about past coverage", why:"Memories are unreliable and show readers’ views, not what the articles actually said. The archive holds the real evidence."},
-     {t:"Content analysis of archived articles from each period", ok:true, why:"Right. Systematically coding texts across time shows how coverage changed, and it is nonreactive: old articles can’t change because they are studied."}]},
+     {t:"An experiment that shows readers different articles", why:"An experiment could test how articles affect readers today. But it can’t show how newspaper coverage changed over 30 years."},
+     {t:"Participant observation in a newsroom for six months", why:"Ikaika would see how journalists work now. He couldn’t find out how articles were written in the 1990s."},
+     {t:"A survey asking readers what they remember about past coverage", why:"People’s memories are unreliable, and they show what readers think, not what the articles really said. Ikaika can check the articles themselves in the archive."},
+     {t:"Content analysis of archived articles from each period", ok:true, why:"Ikaika can code articles from each period systematically and see how the coverage changed. The method is also nonreactive, because old articles can’t change when someone studies them."}]},
    {id:"e2u1-cp06", lesson:"e2u1-l5", level:2, q:"Hyun-woo emails a wellbeing survey to all 5,000 staff in a hospital network. 400 complete it. What is the response rate, and why does it matter?", options:[
-     {t:"8%; the staff who replied may differ from those who did not, so the results could be biased", ok:true, why:"Correct: 400 ÷ 5,000 × 100 = 8%. Non-response can bias results. For example, the most overworked staff may have had no time to reply."},
-     {t:"80%; that is high enough to trust the results", why:"Check the calculation: 400 ÷ 5,000 × 100 = 8%, not 80%. Only a small share of staff replied."},
-     {t:"8%; but 400 replies is a large number, so the results represent all staff", why:"How people end up in a sample matters more than how many. A low response rate can leave out whole groups, however many replies there are."},
-     {t:"12.5%; low, but normal for online surveys", why:"12.5 is 5,000 ÷ 400. The response rate is completed ÷ invited × 100, which is 8%."}]},
+     {t:"8%; the staff who replied may differ from those who did not, so the results could be biased", ok:true, why:"The response rate is 400 ÷ 5,000 × 100 = 8%. Non-response can bias the results. For example, the most overworked staff may not have had time to reply."},
+     {t:"80%; that is high enough to trust the results", why:"Check the calculation again: 400 ÷ 5,000 × 100 = 8%, not 80%. Only a small share of the staff replied."},
+     {t:"8%; but 400 replies is a large number, so the results represent all staff", why:"How people end up in a sample matters more than how many there are. Even with 400 replies, a low response rate can leave out whole groups."},
+     {t:"12.5%; low, but normal for online surveys", why:"You get 12.5 if you divide 5,000 by 400. For the response rate, divide completed by invited and multiply by 100, which gives 8%."}]},
    {id:"e2u1-cp07", lesson:"e2u1-l9", level:2, q:"Two students do a content analysis of 200 TV ads. They code whether each ad shows a woman “in a position of authority”, but they disagree on a third of the ads. What is the problem, and the best fix?", options:[
-     {t:"A Hawthorne effect; the ads changed because they were being studied", why:"Content analysis is nonreactive: ads can’t change their behavior when studied. The problem is the coders’ inconsistency."},
-     {t:"Weak reliability; agree on a precise operational definition, then recode", ok:true, why:"Right. Coders who disagree produce inconsistent results that wouldn’t replicate. A clear operational definition (for example, giving orders, or a job title such as manager) makes coding consistent."},
-     {t:"A sample that is too small; code 2,000 ads instead", why:"More ads would not fix the disagreement. Unless the definition is clearer, the coders will still disagree on a third of them."},
-     {t:"Weak validity; they should replace the ads with a survey of viewers", why:"Disagreement between coders is a consistency (reliability) problem. A survey would answer a different question: what viewers think, not what ads show."}]},
+     {t:"A Hawthorne effect; the ads changed because they were being studied", why:"Content analysis is nonreactive, because ads can’t change when someone studies them. The problem here is that the coders aren’t consistent."},
+     {t:"Weak reliability; agree on a precise operational definition, then recode", ok:true, why:"If the coders disagree, other people wouldn’t get the same results. They need a clear operational definition of authority, for example giving orders or having a job title such as manager. Then they can code the ads consistently."},
+     {t:"A sample that is too small; code 2,000 ads instead", why:"More ads wouldn’t fix the disagreement. Without a clearer definition, the coders will still disagree on a third of them."},
+     {t:"Weak validity; they should replace the ads with a survey of viewers", why:"When coders disagree, the problem is consistency (reliability). A survey would answer a different question, because it asks what viewers think and not what the ads show."}]},
    {id:"e2u1-cp08", lesson:"e2u1-l7", level:2, q:"Nadia asks: “In households where both partners work full time, why do cooking and caring for older relatives still fall mostly on women?” Which lens frames her question most directly?", options:[
-     {t:"Structural functionalism", why:"Functionalism asks how a practice helps keep society stable. Nadia’s question asks why work is divided unequally by gender."},
-     {t:"Symbolic interactionism", why:"Interactionism could explore what housework means to each partner. But Nadia’s question is about gender inequality."},
-     {t:"Feminist theory", ok:true, why:"Yes. Feminist theory puts gender at the center and studies how inequality is produced, including who does unpaid care at home."},
-     {t:"Positivism", why:"Positivism is an approach to evidence (finding laws through observation), not a lens that focuses on gender."}]},
+     {t:"Structural functionalism", why:"Functionalism asks how a practice helps to keep society stable. Nadia asks why the work is divided unequally by gender."},
+     {t:"Symbolic interactionism", why:"An interactionist could explore what housework means to each partner. But Nadia’s question is about gender inequality."},
+     {t:"Feminist theory", ok:true, why:"Feminist theory puts gender at the center. It studies how inequality is produced, and that includes who does the unpaid care at home."},
+     {t:"Positivism", why:"Positivism is an approach to evidence that looks for laws through observation. It isn’t a lens that focuses on gender."}]},
    {id:"e2u1-cp09", lesson:"e2u1-l8", level:3, q:"Suppose a report finds that, across 300 towns, those with more public parks have lower rates of heart disease. An official says: “Kwame lives in a town with many parks, so his heart is healthy. And building parks will cut heart disease.” What is the best criticism?", options:[
-     {t:"Nothing is wrong: a pattern across 300 towns proves both claims", why:"A pattern across many towns shows an association. It doesn’t prove cause, and it never tells you about one person."},
-     {t:"The claim about Kwame is fair, but the claim about building parks is not", why:"Group rates describe averages; they never predict what is true of one individual, so the claim about Kwame is not fair either."},
-     {t:"The only problem is the sample: 300 towns is too few to show a pattern", why:"300 towns is plenty to show a pattern. The real problems are applying a group rate to one person and treating correlation as cause."},
-     {t:"Town rates say nothing certain about Kwame, and a third variable, such as town wealth, could explain both", ok:true, why:"Right. Patterns describe groups, not individuals. And wealthier towns may have more parks and less heart disease for other reasons, so the link may be spurious."}]},
+     {t:"Nothing is wrong: a pattern across 300 towns proves both claims", why:"A pattern across many towns shows that two things are linked. It doesn’t prove a cause, and it can’t tell you anything certain about one person."},
+     {t:"The claim about Kwame is fair, but the claim about building parks is not", why:"Group rates describe averages and can’t predict what’s true of one individual. That means the claim about Kwame isn’t fair either."},
+     {t:"The only problem is the sample: 300 towns is too few to show a pattern", why:"300 towns are plenty to show a pattern. The real problems are that the official applies a group rate to one person and treats a correlation as a cause."},
+     {t:"Town rates say nothing certain about Kwame, and a third variable, such as town wealth, could explain both", ok:true, why:"The pattern describes groups of people, not Kwame. Wealthier towns may also have more parks and less heart disease for other reasons, so the link may be spurious."}]},
    {id:"e2u1-cp10", lesson:"e2u1-l6", level:3, q:"Lerato plans a study of how families cope with rising food prices. First she analyzes census figures on household income by neighborhood. Then she interviews 20 families about how they get by. How does her design relate to sociology’s two ways of knowing?", options:[
-     {t:"It is purely positivist, because it includes statistics", why:"The interviews seek meanings from the inside, which is interpretive. A study with some statistics can still use both approaches."},
-     {t:"It combines a positivist, quantitative strand with an interpretive one", ok:true, why:"Yes. Census figures show patterns; interviews show meanings and experiences. Most sociologists today use both, and combining them covers each one’s weak spots."},
-     {t:"It mixes two approaches that cannot be combined in one study", why:"Positivist and interpretive research are often combined. This unit says most sociologists today use both, and mixed methods is common."},
-     {t:"It is purely interpretive, because the census figures don’t count as evidence", why:"Census figures are secondary data and are real evidence. They give the quantitative, positivist side of the study."}]},
+     {t:"It is purely positivist, because it includes statistics", why:"Lerato’s interviews look for meanings from the inside, which is interpretive. A study can include statistics and still use both approaches."},
+     {t:"It combines a positivist, quantitative strand with an interpretive one", ok:true, why:"The census figures show patterns, and the interviews show meanings and experiences. Most sociologists today use both, because each one covers the other’s weak spots."},
+     {t:"It mixes two approaches that cannot be combined in one study", why:"Researchers often combine the two approaches. As this unit says, most sociologists today use both, and mixed methods are common."},
+     {t:"It is purely interpretive, because the census figures don’t count as evidence", why:"Census figures are secondary data, and they’re real evidence. They’re the quantitative, positivist side of Lerato’s study."}]},
    {id:"e2u1-cp11", lesson:"e2u1-l4", level:3, q:"Ji-ho uses conflict theory to study a national university entrance exam. Which is a **testable hypothesis** that fits his lens?", options:[
-     {t:"The exam is deeply unfair and should be abolished.", why:"This is a value judgment, not a testable statement about how variables are related. Evidence alone can’t show it is right or wrong."},
-     {t:"The exam helps society by sorting people into suitable jobs.", why:"This is a functionalist claim about stability, and as worded it is too vague to test. Conflict theory asks who benefits and who pays."},
-     {t:"Students from richer families score higher than poorer students with similar school grades.", ok:true, why:"Right. It asks who benefits from the exam (the conflict question), and it relates two measurable variables, family income and exam score, so evidence could prove it wrong."},
-     {t:"For many students, taking the exam feels like an important rite of passage from childhood into adult life.", why:"This is about meanings, which fits symbolic interactionism or interpretive research. It doesn’t ask who gains and who loses."}]},
+     {t:"The exam is deeply unfair and should be abolished.", why:"This sentence is a value judgment and doesn’t say how two variables are related. Evidence alone can’t show whether it’s right or wrong."},
+     {t:"The exam helps society by sorting people into suitable jobs.", why:"A functionalist might say this, because it’s about stability. It’s also too vague to test. Conflict theory asks who benefits and who pays."},
+     {t:"Students from richer families score higher than poorer students with similar school grades.", ok:true, why:"This hypothesis asks who benefits from the exam, and that’s the question conflict theorists care about. It also relates two variables you can measure, family income and exam score, so evidence could prove it wrong."},
+     {t:"For many students, taking the exam feels like an important rite of passage from childhood into adult life.", why:"This is about what the exam means to students, which fits symbolic interactionism or interpretive research. It doesn’t ask who gains and who loses."}]},
    {id:"e2u1-cp12", lesson:"e2u1-l10", level:3, q:"Selin wants to study how staff in a fast-food restaurant deal with rude customers. She fears staff will act differently if they know they are being studied. She plans to take a job there and observe secretly. What is the best advice?", options:[
-     {t:"Go ahead without approval: avoiding the Hawthorne effect is enough reason on its own", why:"The Hawthorne effect is a real problem, but it doesn’t remove the need for ethical review. Deception needs approval and strict conditions."},
-     {t:"Get ethics review approval first. Secret observation is allowed only if risk is minimal, there is no other way, and staff are debriefed", ok:true, why:"Correct. Deception is acceptable only under these conditions, and the ethics review must happen before any data is collected."},
-     {t:"Start now and ask an ethics committee for approval later, once she knows the data is useful", why:"Ethics review happens before any data is collected, not after. Approval cannot be given to research that has already been done."},
-     {t:"Drop the project, because any study where people know they are observed is worthless", why:"The Hawthorne effect is a risk to manage, not a reason to give up. Mixed methods or triangulation can help cover it."}]}
+     {t:"Go ahead without approval: avoiding the Hawthorne effect is enough reason on its own", why:"Selin is right to worry about the Hawthorne effect, but she still needs an ethics review. Deceiving people requires approval and strict conditions."},
+     {t:"Get ethics review approval first. Secret observation is allowed only if risk is minimal, there is no other way, and staff are debriefed", ok:true, why:"Deception is only acceptable if Selin meets all of these conditions. The ethics review also has to happen before she collects any data."},
+     {t:"Start now and ask an ethics committee for approval later, once she knows the data is useful", why:"Ethics review happens before any data is collected. A committee can’t approve research that has already been done."},
+     {t:"Drop the project, because any study where people know they are observed is worthless", why:"Selin can manage the risk of a Hawthorne effect, so she doesn’t have to give up. Mixed methods or triangulation can help."}]}
   ],
   codex:[
    {id:"sociology", title:"Sociology", aka:["the study of society","social science"], tags:["sociology","basics"],
@@ -2068,387 +2068,387 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e2u1-q01", lesson:"e2u1-l1", level:1, q:"Which is the best definition of sociology?", options:[
-     {t:"The systematic study of society and social interaction", ok:true, why:"That is the textbook definition. Sociology studies how people live together, using careful methods that others can check."},
-     {t:"The study of individual minds and emotions", why:"That describes psychology. Sociology focuses on groups, interaction and social structures."},
-     {t:"A collection of opinions about how society should be run", why:"Sociology is a research discipline based on evidence, not a set of opinions."},
-     {t:"The study of ancient civilizations through their objects", why:"That is closer to archaeology."}
+     {t:"The systematic study of society and social interaction", ok:true, why:"This is the textbook definition. Sociologists study how people live together, and they use careful methods that others can check."},
+     {t:"The study of individual minds and emotions", why:"Psychology studies individual minds and emotions. Sociology focuses on groups, interaction and social structures."},
+     {t:"A collection of opinions about how society should be run", why:"Sociology is a research discipline, so it’s based on evidence and not on opinions."},
+     {t:"The study of ancient civilizations through their objects", why:"Studying ancient civilizations through their objects is closer to archaeology."}
    ]},
    {id:"e2u1-q02", lesson:"e2u1-l1", level:1, q:"What is the difference between a society and a culture?", options:[
-     {t:"A society is people who interact; culture is their shared way of life.", ok:true, why:"Society is the people who interact in an area, and their relationships. Culture is their shared practices, values and beliefs."},
-     {t:"They mean the same thing: both name a group of people who share one way of life.", why:"They are closely linked but distinct. One society can contain many cultures."},
-     {t:"Culture refers only to art, music and literature.", why:"In sociology culture means a group’s whole way of life, not only the arts."},
-     {t:"A society is always one country, and a culture is always one religion.", why:"Neither is true. Cultures can cross borders, and societies can contain many religions."}
+     {t:"A society is people who interact; culture is their shared way of life.", ok:true, why:"The people who interact in an area, together with their relationships, make up a society. Their shared practices, values and beliefs are their culture."},
+     {t:"They mean the same thing: both name a group of people who share one way of life.", why:"Society and culture are closely linked, but they aren’t the same. One society can contain many cultures."},
+     {t:"Culture refers only to art, music and literature.", why:"In sociology, culture means a group’s whole way of life. The arts are only one part of it."},
+     {t:"A society is always one country, and a culture is always one religion.", why:"Both halves of this are wrong. Cultures can cross borders, and one society can contain many religions."}
    ]},
    {id:"e2u1-q03", lesson:"e2u1-l1", level:1, q:"Who introduced the term “the sociological imagination”, and in which book?", options:[
-     {t:"C. Wright Mills, in The Sociological Imagination (1959)", ok:true, why:"Mills named the idea in his 1959 book."},
-     {t:"Émile Durkheim, in Suicide (1897)", why:"Durkheim showed social patterns in suicide rates, but the term is Mills’s."},
-     {t:"Karl Marx, in The Communist Manifesto (1848)", why:"Marx wrote about class conflict; the term came a century later."},
-     {t:"Max Weber, in The Protestant Ethic (1904–05)", why:"Weber is known for verstehen, not the sociological imagination."}
+     {t:"C. Wright Mills, in The Sociological Imagination (1959)", ok:true, why:"C. Wright Mills named the idea in his 1959 book, which has the same title."},
+     {t:"Émile Durkheim, in Suicide (1897)", why:"Durkheim showed that suicide rates follow social patterns, but this term comes from Mills."},
+     {t:"Karl Marx, in The Communist Manifesto (1848)", why:"Marx wrote about class conflict. The term only came along a century later."},
+     {t:"Max Weber, in The Protestant Ethic (1904–05)", why:"Weber is known for *verstehen*, not for the sociological imagination."}
    ]},
    {id:"e2u1-q04", lesson:"e2u1-l1", level:2, q:"Which situation is best described as a public issue rather than a personal trouble?", options:[
-     {t:"Across a country, many small farmers lose land after trade rules change.", ok:true, why:"Many people are affected at once by a structural cause, the trade rules. That is a public issue."},
-     {t:"Lucía loses her phone on a bus.", why:"One event within one person’s life is a personal trouble."},
-     {t:"Kenji and his roommate argue for the third time this week about the dishes.", why:"A disagreement in one household, with no wider cause described, is a personal trouble."},
-     {t:"Amara catches a cold after walking home in the rain.", why:"A one-off personal event with an individual cause is a personal trouble."}
+     {t:"Across a country, many small farmers lose land after trade rules change.", ok:true, why:"The new trade rules affect many farmers at once, and they’re a structural cause. That makes it a public issue."},
+     {t:"Lucía loses her phone on a bus.", why:"Lucía lost her phone once, and it only affects her own life. That’s a personal trouble."},
+     {t:"Kenji and his roommate argue for the third time this week about the dishes.", why:"Kenji and his roommate disagree inside one household, and no wider cause is described. That’s a personal trouble."},
+     {t:"Amara catches a cold after walking home in the rain.", why:"Amara’s cold is a one-off event with an individual cause, so it’s a personal trouble."}
    ]},
    {id:"e2u1-q05", lesson:"e2u1-l1", level:3, q:"Dmitri says: “Durkheim showed suicide follows social patterns, so I can predict which of my neighbors will take their own life.” What is wrong with his reasoning?", options:[
-     {t:"Patterns describe group rates, not what one person will do.", ok:true, why:"Group rates show tendencies. Using them to predict or judge one person is a basic error."},
-     {t:"Durkheim actually found suicide has no social patterns.", why:"He found the opposite: rates differed steadily between groups."},
-     {t:"Nothing: social patterns let you predict individuals exactly.", why:"Social patterns are probabilities across groups. They never determine one person’s actions."},
-     {t:"Durkheim only studied one person in depth.", why:"Durkheim compared statistics for whole populations, not one person."}
+     {t:"Patterns describe group rates, not what one person will do.", ok:true, why:"Group rates show what tends to happen. It’s a basic error to use them to predict or judge one person."},
+     {t:"Durkheim actually found suicide has no social patterns.", why:"Durkheim found the opposite. Suicide rates differed steadily from group to group."},
+     {t:"Nothing: social patterns let you predict individuals exactly.", why:"Social patterns are probabilities across groups. They never decide what one person will do."},
+     {t:"Durkheim only studied one person in depth.", why:"Durkheim compared statistics for whole populations. He didn’t study one person in depth."}
    ]},
    {id:"e2u1-q06", lesson:"e2u1-l1", level:2, q:"Which is an example of a micro-level study?", options:[
-     {t:"Observing how customers and staff negotiate prices at a market stall", ok:true, why:"Face-to-face interaction in a small setting is micro-level."},
-     {t:"Comparing pension systems across 30 countries", why:"Whole national systems are macro-level."},
-     {t:"Tracing how a language spread over three centuries", why:"Long-term, society-wide change is macro-level."},
-     {t:"Measuring the growth of cities worldwide since 1950", why:"Global urbanization is a macro-level trend."}
+     {t:"Observing how customers and staff negotiate prices at a market stall", ok:true, why:"The customers and staff are talking face to face at one market stall. A small setting like this is micro-level."},
+     {t:"Comparing pension systems across 30 countries", why:"Pension systems are whole national systems, so this study is macro-level."},
+     {t:"Tracing how a language spread over three centuries", why:"A language that spreads over three centuries is a long-term change across whole societies. That’s macro-level."},
+     {t:"Measuring the growth of cities worldwide since 1950", why:"The growth of cities worldwide is a global trend, so this study is macro-level."}
    ]},
    {id:"e2u1-q07", lesson:"e2u1-l1", level:3, q:"Ana notices that in her extended family, women who moved to the city in the 1990s mostly trained as nurses. Their brothers became drivers or mechanics. Which response best uses the sociological imagination?", options:[
-     {t:"Ask how jobs, training and gender ideas then shaped each sibling’s options.", ok:true, why:"Ask how the job market, training opportunities and ideas about gender at that time shaped the choices open to each sibling. This links individual biographies to the history and structure of their society. It still allows for personal choice."},
-     {t:"Conclude that women naturally prefer caring work, and men prefer work with machines.", why:"That assumes a fixed, natural explanation. It does not look at the social forces that shaped the choices."},
-     {t:"Assume it’s a coincidence.", why:"A pattern that repeats across a family and across generations needs a social explanation, not luck."},
-     {t:"Decide which sibling made the better choice.", why:"That is a value judgment, not an explanation of the pattern."}
+     {t:"Ask how jobs, training and gender ideas then shaped each sibling’s options.", ok:true, why:"The job market, the training on offer and ideas about gender at that time all shaped the choices each sibling had. This question connects their biographies to the history and structure of their society, and it still leaves room for personal choice."},
+     {t:"Conclude that women naturally prefer caring work, and men prefer work with machines.", why:"This answer assumes that the difference is natural and fixed. It doesn’t look at the social forces that shaped the siblings’ choices."},
+     {t:"Assume it’s a coincidence.", why:"The same pattern repeats across a whole family and across generations. It needs a social explanation, and luck isn’t enough."},
+     {t:"Decide which sibling made the better choice.", why:"Saying who chose better is a value judgment. It doesn’t explain the pattern."}
    ]},
    {id:"e2u1-q08", lesson:"e2u1-l1", level:2, q:"Someone claims that people mostly marry partners with a similar level of schooling. Which way of checking this is the most systematic?", options:[
-     {t:"Compare the schooling of both partners in a large set of marriage records or survey data", ok:true, why:"Right. Systematic means evidence gathered in a planned way that others can check, across many cases, not a few memorable ones."},
-     {t:"Ask three married friends what they think", why:"Three friends are a tiny, hand-picked group, and their views are opinions, not records of who married whom."},
-     {t:"Decide by which proverb sounds truer, “birds of a feather” or “opposites attract”", why:"Proverbs are common sense, and they contradict each other. Research is needed to decide."},
-     {t:"Read one famous couple’s life story", why:"One case, chosen because it is famous, can’t show what is common."}
+     {t:"Compare the schooling of both partners in a large set of marriage records or survey data", ok:true, why:"Systematic evidence is gathered in a planned way that others can check. It also covers many cases, not just a few that you happen to remember."},
+     {t:"Ask three married friends what they think", why:"Three friends are a tiny, hand-picked group. They can also only give opinions, and those aren’t records of who married whom."},
+     {t:"Decide by which proverb sounds truer, “birds of a feather” or “opposites attract”", why:"Proverbs are common sense, and these two contradict each other. You need research to decide."},
+     {t:"Read one famous couple’s life story", why:"One couple, picked because they’re famous, can’t show what’s common among everyone else."}
    ]},
    {id:"e2u1-q09", lesson:"e2u1-l1", level:2, q:"Which job most directly uses the sociological skill of designing surveys and interviews?", options:[
-     {t:"A user researcher studying how people use an app", ok:true, why:"Finding out how different people use, say, a public transport app is social research. Planning questions, choosing whom to ask and analyzing answers are core research skills from sociology."},
-     {t:"A pilot flying a passenger plane between two cities", why:"Piloting relies on technical flight skills, not survey design."},
-     {t:"A chef creating a new menu", why:"Cooking skills are central here, not social research methods."},
-     {t:"A plumber repairing a leak", why:"Plumbing is a technical trade that doesn’t center on survey design."}
+     {t:"A user researcher studying how people use an app", ok:true, why:"Finding out how different people use an app, say for public transport, is social research. User researchers plan questions, choose whom to ask and analyze the answers, and sociology teaches all of these skills."},
+     {t:"A pilot flying a passenger plane between two cities", why:"Pilots rely on technical flight skills, and they don’t design surveys for their work."},
+     {t:"A chef creating a new menu", why:"A chef mainly needs cooking skills to create a menu, not social research methods."},
+     {t:"A plumber repairing a leak", why:"Plumbing is a technical trade, and survey design isn’t a central part of it."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e2u1-q10", lesson:"e2u1-l2", level:1, q:"Which changes formed the main backdrop to the rise of sociology in 19th-century Europe?", options:[
-     {t:"Industrialization, city growth and revolutions", ok:true, why:"Industrialization, urbanization and political revolutions. Factories, fast-growing cities and revolutions changed everyday life. They raised new questions about order and change."},
-     {t:"The invention of the internet and social media", why:"Those came more than a century later."},
-     {t:"The end of all religious belief in Europe", why:"Religion changed and its authority was challenged, but it didn’t end, and that wasn’t the main backdrop."},
-     {t:"A long period of social stability with little change", why:"The opposite: rapid change made understanding society feel urgent."}
+     {t:"Industrialization, city growth and revolutions", ok:true, why:"Factories, fast-growing cities and political revolutions changed everyday life. People had new questions about order and change, and sociology tried to answer them."},
+     {t:"The invention of the internet and social media", why:"The internet and social media came more than a century later."},
+     {t:"The end of all religious belief in Europe", why:"Religion changed and its authority was challenged, but religious belief didn’t end. It also wasn’t the main backdrop."},
+     {t:"A long period of social stability with little change", why:"Europe went through rapid change in this period. That’s why it felt urgent to understand society."}
    ]},
    {id:"e2u1-q11", lesson:"e2u1-l2", level:1, q:"What is Ibn Khaldun best known for in the history of sociology?", options:[
-     {t:"Proposing a science of society based on ʿasabiyyah", ok:true, why:"In his 14th-century Muqaddimah he proposed a science of society built on ʿasabiyyah (social cohesion). He linked group cohesion to the rise and fall of dynasties. He is often seen as a forerunner of sociology."},
-     {t:"Inventing positivism in the 1830s", why:"Positivism was named by Comte in the 19th century."},
-     {t:"Founding the American Sociological Association in 1905", why:"The ASA was founded in 1905 in the United States, centuries after Ibn Khaldun."},
-     {t:"Writing The Philadelphia Negro", why:"That was W. E. B. Du Bois, in 1899."}
+     {t:"Proposing a science of society based on ʿasabiyyah", ok:true, why:"In his 14th-century Muqaddimah, he proposed a science of society built on ʿasabiyyah (social cohesion). He linked it to the rise and fall of dynasties, and he’s often seen as a forerunner of sociology."},
+     {t:"Inventing positivism in the 1830s", why:"Comte gave positivism its name in the 19th century, long after Ibn Khaldun’s time."},
+     {t:"Founding the American Sociological Association in 1905", why:"The ASA was founded in the United States in 1905, centuries after Ibn Khaldun’s time."},
+     {t:"Writing The Philadelphia Negro", why:"W. E. B. Du Bois wrote The Philadelphia Negro, and it came out in 1899."}
    ]},
    {id:"e2u1-q12", lesson:"e2u1-l2", level:1, q:"What did Auguste Comte mean by positivism?", options:[
-     {t:"Studying society with the methods of natural science to discover its laws", ok:true, why:"Comte believed society follows laws that observation and science could uncover."},
-     {t:"Always looking on the bright side of social problems", why:"Positivism has nothing to do with optimism; it’s about scientific method."},
-     {t:"Understanding action only through people’s inner meanings", why:"That is closer to Weber’s verstehen, the interpretive approach."},
-     {t:"Rejecting all numbers in research", why:"Positivism relies heavily on observable, often numerical, evidence."}
+     {t:"Studying society with the methods of natural science to discover its laws", ok:true, why:"Comte believed that society follows laws, and that people could find them through observation and science."},
+     {t:"Always looking on the bright side of social problems", why:"Positivism sounds like “positive thinking”, but it has nothing to do with optimism. It’s about scientific method."},
+     {t:"Understanding action only through people’s inner meanings", why:"Understanding people’s inner meanings is closer to Weber’s *verstehen*, the interpretive approach."},
+     {t:"Rejecting all numbers in research", why:"Positivists rely heavily on evidence they can observe, and that often means numbers."}
    ]},
    {id:"e2u1-q13", lesson:"e2u1-l2", level:2, q:"Harriet Martineau is important to sociology because she…", options:[
-     {t:"translated Comte and wrote early systematic studies of society", ok:true, why:"She brought Comte to English readers (1853). She also wrote early systematic studies such as Society in America (1837), which analyzed slavery and women’s position in the US."},
-     {t:"was the first person ever to use the word sociology, before Comte", why:"Sieyès used it around 1780 and Comte popularized it in 1838."},
-     {t:"founded conflict theory", why:"Conflict theory grew mainly from Marx."},
-     {t:"invented the survey experiment", why:"That isn’t one of her contributions."}
+     {t:"translated Comte and wrote early systematic studies of society", ok:true, why:"Martineau brought Comte’s work to English readers in 1853. She also wrote early systematic studies such as Society in America (1837), which analyzed slavery and women’s position in the US."},
+     {t:"was the first person ever to use the word sociology, before Comte", why:"Sieyès used the word around 1780, and Comte made it popular in 1838."},
+     {t:"founded conflict theory", why:"Conflict theory grew mainly from the work of Marx."},
+     {t:"invented the survey experiment", why:"Martineau made important contributions, but the survey experiment isn’t one of them."}
    ]},
    {id:"e2u1-q14", lesson:"e2u1-l6", level:2, q:"In Suicide (1897), what did Durkheim argue explains differences in suicide rates between groups?", options:[
-     {t:"How strongly groups integrate and regulate their members", ok:true, why:"He linked suicide rates to social integration and regulation. This showed a social cause behind an act that seems private."},
+     {t:"How strongly groups integrate and regulate their members", ok:true, why:"Durkheim linked suicide rates to social integration and regulation. He showed that an act that seems private has social causes too."},
      {t:"Differences in the weather between countries", why:"Durkheim looked at explanations like climate and rejected them. He preferred social explanations."},
-     {t:"Purely individual psychology, with no social pattern", why:"His point was the opposite: rates followed stable social patterns."},
-     {t:"How wealthy each individual was, and nothing else about their lives", why:"Wealth wasn’t his central explanation; integration and regulation were."}
+     {t:"Purely individual psychology, with no social pattern", why:"Durkheim argued the opposite. He showed that suicide rates follow stable social patterns."},
+     {t:"How wealthy each individual was, and nothing else about their lives", why:"Durkheim’s central explanation wasn’t wealth. It was integration and regulation."}
    ]},
    {id:"e2u1-q15", lesson:"e2u1-l6", level:2, q:"Which statement best captures Weber’s idea of verstehen?", options:[
-     {t:"Researchers must understand what an action means to those doing it.", ok:true, why:"Verstehen is understanding action from the actor’s point of view."},
-     {t:"Researchers should count behaviors and ignore the reasons people give.", why:"That is the opposite of verstehen."},
-     {t:"Society is a body whose organs each have a function.", why:"That is Spencer’s organic analogy, part of functionalism."},
-     {t:"History is driven only by class conflict.", why:"That is Marx’s view; Weber added the role of beliefs and meanings."}
+     {t:"Researchers must understand what an action means to those doing it.", ok:true, why:"*Verstehen* means understanding an action from the point of view of the person who does it."},
+     {t:"Researchers should count behaviors and ignore the reasons people give.", why:"Weber wanted researchers to take people’s reasons seriously, so ignoring them is the opposite of *verstehen*."},
+     {t:"Society is a body whose organs each have a function.", why:"Spencer compared society to a body with organs. His organic analogy became part of functionalism."},
+     {t:"History is driven only by class conflict.", why:"Marx saw history this way. Weber added the role of beliefs and meanings."}
    ]},
    {id:"e2u1-q16", lesson:"e2u1-l6", level:3, q:"A researcher compares unemployment rates across 50 countries and tests whether they are linked to the share of jobs in manufacturing. What kind of data, and which tradition, does this mainly use?", options:[
-     {t:"Quantitative data, in the positivist tradition", ok:true, why:"It compares numbers across many cases to test a general pattern. That is quantitative, positivist research, like Durkheim’s Suicide."},
-     {t:"Qualitative data, in the interpretive tradition", why:"Nothing here explores how people understand their situation in their own words. It compares statistics."},
+     {t:"Quantitative data, in the positivist tradition", ok:true, why:"The researcher compares numbers from many countries to test a general pattern. That’s quantitative research in the positivist tradition, like Durkheim’s Suicide."},
+     {t:"Qualitative data, in the interpretive tradition", why:"The researcher compares statistics. Qualitative, interpretive research would explore how people understand their situation in their own words."},
      {t:"Qualitative data, in the positivist tradition", why:"Unemployment rates and job shares are numbers, so the data are quantitative."},
-     {t:"No data: it is a theory only", why:"It uses statistics from 50 countries to test a relationship. That is empirical research."}
+     {t:"No data: it is a theory only", why:"The researcher uses statistics from 50 countries to test a relationship, so this is empirical research with real data."}
    ]},
    {id:"e2u1-q17", lesson:"e2u1-l6", level:2, q:"What did W. E. B. Du Bois show in The Philadelphia Negro (1899)?", options:[
-     {t:"That problems blamed on character came from discrimination and poverty", ok:true, why:"People often blamed the character of Black residents for their problems. Du Bois showed that the causes were discrimination, poverty and history. His door-to-door study of 1896–97 used evidence to challenge explanations based on character or biology."},
-     {t:"That cities have no effect on people’s lives", why:"His study showed how urban conditions and discrimination shaped life chances."},
-     {t:"That positivist methods can never be used to study race", why:"He used systematic empirical methods to study race."},
-     {t:"That the Industrial Revolution never reached cities in the United States", why:"That’s untrue and not his topic."}
+     {t:"That problems blamed on character came from discrimination and poverty", ok:true, why:"People often blamed the character of Black residents for their problems. Du Bois went door to door in 1896–97 and used evidence to challenge explanations based on character or biology. He showed that the causes were discrimination, poverty and history."},
+     {t:"That cities have no effect on people’s lives", why:"Du Bois showed that urban conditions and discrimination did shape people’s chances in life."},
+     {t:"That positivist methods can never be used to study race", why:"Du Bois himself used systematic empirical methods to study race."},
+     {t:"That the Industrial Revolution never reached cities in the United States", why:"The Industrial Revolution did reach cities in the United States, and Du Bois’s study was about something else."}
    ]},
    {id:"e2u1-q18", lesson:"e2u1-l6", level:3, q:"Tomás reads a textbook timeline that lists only Comte, Marx, Durkheim and Weber as sociology’s founders. What is the strongest criticism of this list?", options:[
-     {t:"It leaves out figures such as Martineau, Du Bois and Ibn Khaldun.", ok:true, why:"These figures were overlooked largely because of gender, race or region. Historians of sociology now recognize that the standard canon excluded important contributors. The reasons were unrelated to the quality of their work."},
-     {t:"Marx should be removed from the list because he lived in London.", why:"Where Marx lived is irrelevant to his influence on the discipline."},
-     {t:"Weber shouldn’t be included because he used interpretive methods.", why:"Interpretive sociology is a core tradition, and Weber was central to it."},
-     {t:"There’s nothing wrong; only European men made contributions.", why:"That ignores well-documented work by women, Black scholars and thinkers outside Europe."}
+     {t:"It leaves out figures such as Martineau, Du Bois and Ibn Khaldun.", ok:true, why:"These three were overlooked largely because of gender, race or region, and not because of the quality of their work. Historians of sociology now recognize that the standard canon excluded important contributors."},
+     {t:"Marx should be removed from the list because he lived in London.", why:"It doesn’t matter where Marx lived. His influence on the discipline is the same."},
+     {t:"Weber shouldn’t be included because he used interpretive methods.", why:"Interpretive sociology is one of the core traditions, and Weber was central to it."},
+     {t:"There’s nothing wrong; only European men made contributions.", why:"Women, Black scholars and thinkers outside Europe also made contributions, and their work is well documented."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e2u1-q19", lesson:"e2u1-l3", level:1, q:"What is a latent function?", options:[
-     {t:"An unintended or unrecognized consequence of a social pattern", ok:true, why:"Merton used “latent” for results that aren’t planned or noticed, such as friendships made at school."},
-     {t:"The official, intended purpose of an institution", why:"That is a manifest function."},
-     {t:"A pattern that harms the way society works", why:"That is a dysfunction (though a latent function can sometimes be harmful)."},
-     {t:"A hidden conflict between social classes", why:"That describes a conflict-theory idea, not Merton’s term."}
+     {t:"An unintended or unrecognized consequence of a social pattern", ok:true, why:"Merton used “latent” for results that people don’t plan or notice, such as friendships made at school."},
+     {t:"The official, intended purpose of an institution", why:"Merton called the official, intended purpose of an institution a manifest function."},
+     {t:"A pattern that harms the way society works", why:"A pattern that harms society is called a dysfunction, though a latent function can sometimes be harmful too."},
+     {t:"A hidden conflict between social classes", why:"A hidden conflict between classes is an idea from conflict theory. Merton’s term means something else."}
    ]},
    {id:"e2u1-q20", lesson:"e2u1-l3", level:1, q:"Which question is most typical of conflict theory?", options:[
-     {t:"Who benefits from this arrangement, and who pays?", ok:true, why:"Conflict theory sees society as a fight over limited resources. It asks whose interests are served."},
-     {t:"How does this institution help society stay stable?", why:"That is the functionalist question."},
-     {t:"What does this symbol mean to the people using it?", why:"That asks about meanings, like Weber’s verstehen. It doesn’t ask who gains and who pays."},
-     {t:"How is the self formed through interaction?", why:"That is a close-up, micro question about everyday life. Conflict theory looks at groups competing for resources."}
+     {t:"Who benefits from this arrangement, and who pays?", ok:true, why:"Conflict theory sees society as a fight over limited resources, so it asks whose interests are served."},
+     {t:"How does this institution help society stay stable?", why:"Functionalists ask how institutions help society stay stable."},
+     {t:"What does this symbol mean to the people using it?", why:"This question is about meanings, like Weber’s *verstehen*. It doesn’t ask who gains and who pays."},
+     {t:"How is the self formed through interaction?", why:"This is a close-up, micro question about everyday life. Conflict theory looks at groups that compete for resources."}
    ]},
    {id:"e2u1-q21", lesson:"e2u1-l7", level:2, q:"Mei studies how strangers in a hospital waiting room decide whether to start a conversation, using glances, posture and small talk. Which perspective fits best?", options:[
-     {t:"Symbolic interactionism", ok:true, why:"Face-to-face interaction is the core of symbolic interactionism. So are the meanings of glances and gestures."},
-     {t:"Structural functionalism", why:"Functionalism looks at how large structures help keep society stable. It does not look at the details of small interactions."},
-     {t:"Conflict theory", why:"Nothing in this study focuses on competition for resources or power."},
-     {t:"Positivism", why:"Positivism is a research approach. It is not one of the theoretical perspectives, and this study is about meanings."}
+     {t:"Symbolic interactionism", ok:true, why:"The strangers are interacting face to face, and their glances and gestures have meanings. Symbolic interactionism studies both of these things."},
+     {t:"Structural functionalism", why:"Functionalism looks at how large structures help to keep society stable. It doesn’t look at the details of small interactions."},
+     {t:"Conflict theory", why:"Mei isn’t looking at power or at competition for resources, so conflict theory doesn’t fit well."},
+     {t:"Positivism", why:"Positivism is a research approach, so it isn’t one of the theoretical perspectives. Mei’s study is also about meanings."}
    ]},
    {id:"e2u1-q22", lesson:"e2u1-l7", level:2, q:"In Goffman’s dramaturgy, which is an example of “backstage”?", options:[
-     {t:"Teachers chatting informally in the staff room between classes", ok:true, why:"Backstage is out of the audience’s view, where people drop their public performance."},
-     {t:"A teacher presenting a lesson to a class", why:"Performing for an audience is front stage."},
-     {t:"A politician giving a televised speech", why:"That is a very public front-stage performance."},
-     {t:"A receptionist greeting visitors", why:"Greeting the public is front stage."}
+     {t:"Teachers chatting informally in the staff room between classes", ok:true, why:"The students can’t see the teachers in the staff room, so the teachers can drop their public performance there."},
+     {t:"A teacher presenting a lesson to a class", why:"The class is an audience, and the teacher is performing for it. That’s front stage."},
+     {t:"A politician giving a televised speech", why:"A televised speech is a very public performance, so the politician is on the front stage."},
+     {t:"A receptionist greeting visitors", why:"The receptionist is greeting the public, and that happens on the front stage."}
    ]},
    {id:"e2u1-q23", lesson:"e2u1-l7", level:1, q:"Who introduced the term intersectionality, and when?", options:[
-     {t:"Kimberlé Crenshaw, in a 1989 article", ok:true, why:"The American legal scholar first used it in a 1989 article in the University of Chicago Legal Forum."},
-     {t:"Karl Marx, in 1848", why:"Marx focused on class; the term came much later."},
-     {t:"Erving Goffman, in 1959", why:"Goffman developed dramaturgy, not intersectionality."},
-     {t:"Auguste Comte, in 1838", why:"Comte popularized the word sociology, not intersectionality."}
+     {t:"Kimberlé Crenshaw, in a 1989 article", ok:true, why:"Crenshaw is an American legal scholar. She first used the term in a 1989 article in the University of Chicago Legal Forum."},
+     {t:"Karl Marx, in 1848", why:"Marx focused on class, and the term came much later."},
+     {t:"Erving Goffman, in 1959", why:"Goffman developed dramaturgy. Someone else introduced intersectionality."},
+     {t:"Auguste Comte, in 1838", why:"Comte made the word sociology popular. He didn’t introduce intersectionality."}
    ]},
    {id:"e2u1-q24", lesson:"e2u1-l7", level:3, q:"Suppose a city survey finds that, on average, women feel as safe on night buses as men do, and older riders feel as safe as younger riders. Fatima suspects a problem is still hidden. What analysis would best test her suspicion?", options:[
-     {t:"Compare combined groups, such as older women, with other riders.", ok:true, why:"Comparing combined groups is an intersectional analysis. A gap can hide where categories combine, even when each category looks equal on its own."},
-     {t:"Look only at the average for all riders.", why:"An overall average would hide even more than the separate comparisons."},
-     {t:"Ask one bus driver whether there is a problem.", why:"One person’s opinion can’t test whether a gap exists in the data."},
-     {t:"Accept the survey, because averages can’t hide anything.", why:"Averages for single categories can hide gaps at their intersections. That was Crenshaw’s point."}
+     {t:"Compare combined groups, such as older women, with other riders.", ok:true, why:"Fatima needs an intersectional analysis, which compares combined groups. A gap can hide where categories combine, even if each category looks equal on its own."},
+     {t:"Look only at the average for all riders.", why:"An overall average would hide even more than the separate comparisons do."},
+     {t:"Ask one bus driver whether there is a problem.", why:"One driver can only give an opinion, and that can’t test whether there’s a gap in the data."},
+     {t:"Accept the survey, because averages can’t hide anything.", why:"An average for one category can hide a gap at the point where categories combine. Crenshaw pointed this out."}
    ]},
    {id:"e2u1-q25", lesson:"e2u1-l7", level:2, q:"Which critique is most often made of symbolic interactionism?", options:[
-     {t:"It tends to neglect large structures and power.", ok:true, why:"It can neglect the large structures and power differences that shape interactions. Its micro focus is both its strength and its main weakness."},
-     {t:"It ignores what things mean to people.", why:"Meaning is precisely what it studies."},
-     {t:"It tends to explain everything through economic class.", why:"That critique is aimed at some versions of conflict theory."},
-     {t:"It assumes society is always stable and harmonious.", why:"That critique is aimed at functionalism."}
+     {t:"It tends to neglect large structures and power.", ok:true, why:"Symbolic interactionism looks at everyday life close up. This is its strength, but it can miss the large structures and power differences that shape people’s interactions."},
+     {t:"It ignores what things mean to people.", why:"Symbolic interactionists study what things mean to people, so this critique doesn’t fit."},
+     {t:"It tends to explain everything through economic class.", why:"Critics say this about some versions of conflict theory."},
+     {t:"It assumes society is always stable and harmonious.", why:"Critics usually say this about functionalism."}
    ]},
    {id:"e2u1-q26", lesson:"e2u1-l3", level:3, q:"A city introduces a congestion charge for driving into the center. Which statement correctly applies a perspective?", options:[
-     {t:"A conflict theorist asks if poorer drivers pay a bigger share of their income.", ok:true, why:"Lower-income drivers may have fewer alternatives. Asking who bears the costs and who gains is the conflict perspective applied correctly."},
-     {t:"A conflict theorist asks only how the charge helps traffic flow smoothly.", why:"How one part helps the whole system run is a functionalist question. Conflict theory asks who gains and who pays."},
-     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Personal meanings are closer to Weber’s verstehen (Lesson 3). A functionalist would ask how the charge affects the city as a system, such as traffic flow and public transport."},
-     {t:"Neither lens can say anything about transport.", why:"Both can. Functionalism asks what transport does for the city as a whole; conflict theory asks who gains and who pays."}
+     {t:"A conflict theorist asks if poorer drivers pay a bigger share of their income.", ok:true, why:"Conflict theory asks who bears the costs and who gains. Here, drivers with lower incomes may have fewer alternatives to paying the charge."},
+     {t:"A conflict theorist asks only how the charge helps traffic flow smoothly.", why:"A functionalist asks how one part helps the whole system run. Conflict theory asks who gains and who pays."},
+     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Personal meanings are closer to Weber’s *verstehen* (Lesson 3). A functionalist would ask how the charge affects the city as a system, for example its traffic flow and public transport."},
+     {t:"Neither lens can say anything about transport.", why:"Both lenses can help here. Functionalism asks what transport does for the whole city, and conflict theory asks who gains and who pays."}
    ]},
    {id:"e2u1-q27", lesson:"e2u1-l7", level:2, q:"Why do sociologists often use several theoretical perspectives together?", options:[
-     {t:"Each asks different questions, so together they give a fuller picture.", ok:true, why:"Each perspective notices different things. Like different maps of one city, each perspective shows something the others leave out."},
-     {t:"Because all the perspectives are wrong.", why:"They aren’t wrong; each is partial, which is why combining them helps."},
-     {t:"Because the perspectives always agree, so using more makes a study longer.", why:"They often disagree. Their different questions are what make combining them useful."},
-     {t:"Because a study must use exactly five perspectives.", why:"There’s no such rule. Researchers choose what fits the question."}
+     {t:"Each asks different questions, so together they give a fuller picture.", ok:true, why:"Each perspective notices different things, a bit like different maps of the same city. If you use several, you see what a single one leaves out."},
+     {t:"Because all the perspectives are wrong.", why:"The perspectives aren’t wrong. Each one only shows part of the picture, so it helps to combine them."},
+     {t:"Because the perspectives always agree, so using more makes a study longer.", why:"The perspectives often disagree. It’s useful to combine them because they ask different questions."},
+     {t:"Because a study must use exactly five perspectives.", why:"There’s no such rule. Researchers choose the perspectives that fit their question."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e2u1-q28", lesson:"e2u1-l4", level:1, q:"Juma has chosen his research question and read what earlier studies found. In the textbook’s six steps, what does he do next?", options:[
-     {t:"Form a hypothesis", ok:true, why:"The steps are: ask a question, review the literature, form a hypothesis, design and carry out a study, draw conclusions, report results. Juma has done the first two."},
-     {t:"Report his results", why:"That is the sixth and final step. He has no results yet."},
-     {t:"Draw conclusions", why:"That is the fifth step, after collecting data."},
-     {t:"Ask a research question", why:"He has already done that. It is the first step."}
+     {t:"Form a hypothesis", ok:true, why:"The six steps are: ask a question, review the literature, form a hypothesis, design and carry out a study, draw conclusions, and report results. Juma has finished the first two."},
+     {t:"Report his results", why:"Reporting is the sixth and last step, and Juma doesn’t have any results yet."},
+     {t:"Draw conclusions", why:"Drawing conclusions is the fifth step. Juma has to collect data first."},
+     {t:"Ask a research question", why:"Juma has already done this, because it’s the first step."}
    ]},
    {id:"e2u1-q29", lesson:"e2u1-l4", level:2, q:"In the hypothesis “Workers who can work from home some days report higher job satisfaction”, what is the dependent variable?", options:[
-     {t:"Job satisfaction", ok:true, why:"Job satisfaction is the presumed effect that changes in response to working from home."},
-     {t:"Working from home some days", why:"That is the independent variable, the presumed cause."},
-     {t:"The number of workers in the study", why:"That is the sample size, not a variable in the hypothesis."},
-     {t:"The company’s location", why:"Location isn’t mentioned in the hypothesis."}
+     {t:"Job satisfaction", ok:true, why:"The hypothesis says that job satisfaction changes when people can work from home. It’s the presumed effect, so it’s the dependent variable."},
+     {t:"Working from home some days", why:"Working from home is the presumed cause here, so it’s the independent variable."},
+     {t:"The number of workers in the study", why:"The number of workers is the sample size. It isn’t a variable in the hypothesis."},
+     {t:"The company’s location", why:"The hypothesis doesn’t mention the company’s location."}
    ]},
    {id:"e2u1-q30", lesson:"e2u1-l4", level:1, q:"What is an operational definition?", options:[
-     {t:"A definition stating exactly how a concept will be measured", ok:true, why:"It defines a concept by the concrete steps used to measure it. For example, it measures “isolation” as the number of conversations in the past week."},
-     {t:"The dictionary meaning of a word, as used in everyday speech", why:"A dictionary meaning doesn’t say how to measure the concept."},
-     {t:"A definition used only by surgeons", why:"In research, “operational” means how a concept is put into practice as a measure."},
-     {t:"A summary of a study’s results", why:"Results come after measurement. An operational definition is set before."}
+     {t:"A definition stating exactly how a concept will be measured", ok:true, why:"An operational definition names the concrete steps you use to measure a concept. For example, you could measure “isolation” as the number of conversations in the past week."},
+     {t:"The dictionary meaning of a word, as used in everyday speech", why:"A dictionary tells you what a word means, but it doesn’t say how to measure the concept."},
+     {t:"A definition used only by surgeons", why:"In research, “operational” has nothing to do with surgery. It’s about how you turn a concept into something you can measure."},
+     {t:"A summary of a study’s results", why:"Researchers write an operational definition before they measure anything. The results come afterwards."}
    ]},
    {id:"e2u1-q31", lesson:"e2u1-l8", level:3, q:"Suppose a study finds that cities with more public libraries have lower crime rates. Which headline reports this most accurately?", options:[
-     {t:"“Cities with more libraries have lower crime rates, study finds”", ok:true, why:"Right. It reports the correlation without claiming cause. City wealth or public spending could explain both."},
-     {t:"“Libraries cut crime”", why:"That claims cause. A correlation alone can’t show that libraries cause lower crime."},
-     {t:"“Build libraries to stop crime, study proves”", why:"One correlational study can’t prove cause, and “proves” overstates any single study."},
-     {t:"“Crime keeps people away from libraries”", why:"That claims cause in the other direction. The study found only that the two are linked."}
+     {t:"“Cities with more libraries have lower crime rates, study finds”", ok:true, why:"This headline reports the correlation and doesn’t claim a cause. City wealth or public spending could explain both."},
+     {t:"“Libraries cut crime”", why:"This headline claims a cause. A correlation alone can’t show that libraries lead to less crime."},
+     {t:"“Build libraries to stop crime, study proves”", why:"One correlational study can’t prove a cause. No single study should be reported with the word “proves”."},
+     {t:"“Crime keeps people away from libraries”", why:"This headline claims a cause in the other direction. The study only found that the two are linked."}
    ]},
    {id:"e2u1-q32", lesson:"e2u1-l4", level:2, q:"A bathroom scale always shows a weight exactly 2 kg too high. Its readings are…", options:[
-     {t:"reliable but not valid", ok:true, why:"It’s consistent (reliable) but consistently wrong (not valid)."},
-     {t:"valid but not reliable", why:"An instrument that’s always wrong in the same way is consistent, so it is reliable; it’s the accuracy (validity) that fails."},
-     {t:"both reliable and valid", why:"It doesn’t measure the true weight, so it isn’t valid."},
-     {t:"neither reliable nor valid", why:"It gives the same reading every time, so it is reliable."}
+     {t:"reliable but not valid", ok:true, why:"The scale gives the same result every time, so it’s reliable. But the result is always wrong, so it isn’t valid."},
+     {t:"valid but not reliable", why:"The scale is always wrong in the same way, so it’s consistent, and that makes it reliable. Its problem is accuracy, which means validity."},
+     {t:"both reliable and valid", why:"The scale doesn’t show the true weight, so it isn’t valid."},
+     {t:"neither reliable nor valid", why:"The scale is always wrong by the same amount. Because it’s that consistent, it’s reliable."}
    ]},
    {id:"e2u1-q33", lesson:"e2u1-l4", level:3, q:"Priya measures how religious people are in her country by counting attendance at weekly services. Several faith communities there don’t hold weekly gatherings. What is the main problem?", options:[
-     {t:"Validity: it misses traditions that don’t hold weekly services.", ok:true, why:"The measure counts too few religious people in traditions that don’t center on weekly services. The operational definition doesn’t capture the concept equally for everyone. So it doesn’t measure what it claims to."},
-     {t:"Reliability: people won’t remember how many services they attended.", why:"Recall could be an issue, but the central problem is that the measure misses whole ways of being religious."},
-     {t:"There’s no problem, because attendance can be counted precisely.", why:"Being countable doesn’t make a measure valid."},
-     {t:"Her hypothesis has no dependent variable.", why:"The problem isn’t the hypothesis. It is that the measure misses whole ways of being religious."}
+     {t:"Validity: it misses traditions that don’t hold weekly services.", ok:true, why:"Some traditions don’t center on weekly services, so Priya would count too few religious people there. Her operational definition doesn’t work equally well for everyone, and it doesn’t measure what it claims to measure."},
+     {t:"Reliability: people won’t remember how many services they attended.", why:"Some people might misremember. But the central problem is that the measure misses whole ways of being religious."},
+     {t:"There’s no problem, because attendance can be counted precisely.", why:"It’s true that Priya can count attendance, but that alone doesn’t make it a valid measure."},
+     {t:"Her hypothesis has no dependent variable.", why:"Priya’s hypothesis isn’t the problem here. Her measure misses whole ways of being religious."}
    ]},
    {id:"e2u1-q34", lesson:"e2u1-l6", level:1, q:"What does the interpretive framework in sociological research aim to do?", options:[
-     {t:"Understand social worlds from the point of view of the participants", ok:true, why:"It seeks in-depth understanding of how people experience and interpret their situations."},
-     {t:"Test a fixed hypothesis using only statistics", why:"That describes a positivist, hypothesis-testing approach."},
-     {t:"Avoid talking to participants", why:"The interpretive framework relies on close contact with participants."},
-     {t:"Prove that one theoretical perspective is correct", why:"It aims at understanding, not at proving a perspective right."}
+     {t:"Understand social worlds from the point of view of the participants", ok:true, why:"Interpretive researchers want to understand in depth how people experience their own situation and make sense of it."},
+     {t:"Test a fixed hypothesis using only statistics", why:"Testing a fixed hypothesis with statistics is a positivist approach."},
+     {t:"Avoid talking to participants", why:"Interpretive researchers do the opposite. They rely on close contact with the participants."},
+     {t:"Prove that one theoretical perspective is correct", why:"Interpretive researchers want to understand people. They don’t set out to prove that one perspective is right."}
    ]},
    {id:"e2u1-q35", lesson:"e2u1-l10", level:2, q:"Which action best follows Weber’s principle of value neutrality?", options:[
-     {t:"Reporting all findings, even those against the researcher’s own views", ok:true, why:"Value neutrality means not letting personal values bend what is collected or reported."},
-     {t:"Leaving out results the researcher finds politically uncomfortable", why:"That is exactly what value neutrality forbids."},
-     {t:"Choosing only participants who share the researcher’s opinions", why:"That would bias the study."},
-     {t:"Changing the hypothesis after seeing the data so it always looks confirmed", why:"That undermines honest testing."}
+     {t:"Reporting all findings, even those against the researcher’s own views", ok:true, why:"Value neutrality means that your own values don’t change what you collect or report."},
+     {t:"Leaving out results the researcher finds politically uncomfortable", why:"Value neutrality forbids this. Researchers have to report uncomfortable results too."},
+     {t:"Choosing only participants who share the researcher’s opinions", why:"If all the participants share the researcher’s opinions, the study is biased."},
+     {t:"Changing the hypothesis after seeing the data so it always looks confirmed", why:"If you change the hypothesis to fit the data, you never really test it."}
    ]},
    {id:"e2u1-q36", lesson:"e2u1-l8", level:3, q:"Suppose a study finds that people who volunteer report higher happiness. Kenji concludes, “Volunteering makes people happy.” Which alternative explanation shows a problem of time order?", options:[
-     {t:"Happier people may be more likely to start volunteering in the first place.", ok:true, why:"This is reverse causation: without knowing which came first, the direction of cause is unclear."},
-     {t:"The study may have measured happiness with a standard scale.", why:"Using a standard scale is good practice, not a time-order problem."},
-     {t:"Volunteering and happiness are both variables.", why:"That’s true but doesn’t challenge the causal claim."},
-     {t:"Some volunteers are older than others.", why:"Age differences alone don’t address which came first, volunteering or happiness."}
+     {t:"Happier people may be more likely to start volunteering in the first place.", ok:true, why:"Maybe the happiness came first and the volunteering second, which is called reverse causation. If you don’t know which came first, you can’t tell which one is the cause."},
+     {t:"The study may have measured happiness with a standard scale.", why:"Using a standard scale is good practice, and it has nothing to do with time order."},
+     {t:"Volunteering and happiness are both variables.", why:"Both are variables, but that doesn’t challenge Kenji’s claim about the cause."},
+     {t:"Some volunteers are older than others.", why:"The volunteers’ ages don’t tell you which came first, the volunteering or the happiness."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e2u1-q37", lesson:"e2u1-l5", level:1, q:"In a random sample, …", options:[
-     {t:"every member of the population has the same chance of being chosen", ok:true, why:"Equal chance of selection is what makes a sample random and lets it mirror the population."},
-     {t:"the researcher chooses whichever people are easiest to reach on the day", why:"That is a convenience sample, which can be biased."},
-     {t:"people volunteer by answering an online poll", why:"Self-selected samples aren’t random."},
-     {t:"everyone in the population takes part", why:"That would be a census, not a sample."}
+     {t:"every member of the population has the same chance of being chosen", ok:true, why:"A sample is random when everyone has an equal chance of being selected. That lets it mirror the population."},
+     {t:"the researcher chooses whichever people are easiest to reach on the day", why:"If the researcher picks whoever is easiest to reach, it’s a convenience sample, and that can be biased."},
+     {t:"people volunteer by answering an online poll", why:"People who answer an online poll have selected themselves, so the sample isn’t random."},
+     {t:"everyone in the population takes part", why:"A study that includes everyone is a census. A sample is only part of the population."}
    ]},
    {id:"e2u1-q38", lesson:"e2u1-l5", level:2, q:"“Do you agree that the new road has made the neighborhood dangerous and noisy?” What are the two main problems with this survey question?", options:[
-     {t:"It is leading and double-barreled.", ok:true, why:"“Do you agree that…” pushes toward yes, and “dangerous and noisy” asks about two things at once."},
-     {t:"It is too short and uses no jargon.", why:"Short, jargon-free questions are good. The problems are the leading wording and the double question."},
-     {t:"It is open-ended and anonymous.", why:"It’s actually a closed question, and anonymity isn’t a wording problem."},
-     {t:"It has no problems.", why:"It both pushes toward an answer and combines two separate issues."}
+     {t:"It is leading and double-barreled.", ok:true, why:"“Do you agree that…” pushes people toward yes, and “dangerous and noisy” asks about two things at once."},
+     {t:"It is too short and uses no jargon.", why:"It’s good when a question is short and has no jargon. The problems here are the leading wording and the double question."},
+     {t:"It is open-ended and anonymous.", why:"People can only agree or disagree, so it’s a closed question. Anonymity isn’t a wording problem either."},
+     {t:"It has no problems.", why:"The question pushes people toward one answer, and it also combines two separate issues."}
    ]},
    {id:"e2u1-q39", lesson:"e2u1-l9", level:2, q:"Oluwaseun wants to understand how street vendors decide where to set up each morning and what their pitches mean to them. Which method fits best?", options:[
-     {t:"Field research, observing and talking with vendors", ok:true, why:"Field research, such as participant observation and conversations, suits this. Decisions and meanings in a real setting are best studied in the field."},
-     {t:"A laboratory experiment", why:"A lab can’t reproduce the street setting, and the question isn’t about cause and effect."},
-     {t:"Analysis of national census tables", why:"Census data can’t show how vendors make daily decisions or what pitches mean to them."},
-     {t:"A large online poll of the general public about street markets", why:"The general public isn’t the group being studied, and a poll can’t capture these meanings well."}
+     {t:"Field research, observing and talking with vendors", ok:true, why:"Oluwaseun wants to know how vendors decide and what their pitches mean to them. The best way to learn that is to go there, watch and talk with them, for example through participant observation."},
+     {t:"A laboratory experiment", why:"You can’t recreate the street in a lab, and Oluwaseun isn’t asking about cause and effect."},
+     {t:"Analysis of national census tables", why:"Census tables can’t show how vendors make their daily decisions or what their pitches mean to them."},
+     {t:"A large online poll of the general public about street markets", why:"Oluwaseun is studying the vendors, not the general public. A poll also can’t capture these meanings well."}
    ]},
    {id:"e2u1-q40", lesson:"e2u1-l9", level:1, q:"What is the Hawthorne effect?", options:[
-     {t:"People changing their behavior because they know they are being studied", ok:true, why:"Named after workplace studies at the Hawthorne Works near Chicago in the 1920s and 1930s."},
-     {t:"A correlation caused by a hidden third variable", why:"That is a spurious correlation."},
-     {t:"A survey question that asks two things at once", why:"That is a double-barreled question."},
-     {t:"The rise of sociology in the industrial era", why:"That is unrelated to the Hawthorne effect."}
+     {t:"People changing their behavior because they know they are being studied", ok:true, why:"The effect is named after studies of workers at the Hawthorne Works near Chicago in the 1920s and 1930s."},
+     {t:"A correlation caused by a hidden third variable", why:"If a hidden third variable causes a correlation, the correlation is called spurious."},
+     {t:"A survey question that asks two things at once", why:"A survey question that asks two things at once is called double-barreled."},
+     {t:"The rise of sociology in the industrial era", why:"Sociology did rise in the industrial era, but the Hawthorne effect is about something else."}
    ]},
    {id:"e2u1-q41", lesson:"e2u1-l9", level:2, q:"What is the key feature of an experiment that lets it test cause and effect?", options:[
-     {t:"Random assignment to experimental and control groups", ok:true, why:"Random assignment makes the groups alike on average. So any difference in outcome can be credited to the independent variable."},
-     {t:"Asking participants what they think caused their behavior", why:"People’s own explanations can be useful, but they don’t isolate cause."},
-     {t:"Studying a single case in great depth", why:"That is a case study, which can’t isolate cause in the same way."},
-     {t:"Using data someone else collected", why:"That is secondary data analysis."}
+     {t:"Random assignment to experimental and control groups", ok:true, why:"Random assignment makes the groups alike on average. If their outcomes differ, you can credit the independent variable."},
+     {t:"Asking participants what they think caused their behavior", why:"People’s own explanations can be useful, but they can’t show what really caused the behavior."},
+     {t:"Studying a single case in great depth", why:"Studying one case in great depth is a case study. It can’t isolate a cause in the same way."},
+     {t:"Using data someone else collected", why:"Working with data that someone else collected is called secondary data analysis."}
    ]},
    {id:"e2u1-q42", lesson:"e2u1-l10", level:3, q:"Hana interviews people about their experiences of debt. She knows who each person is, but in her report she uses invented names and removes details like exact job titles. Which principle is she following?", options:[
-     {t:"Confidentiality", ok:true, why:"She knows identities but protects them in what she publishes. (Anonymity would mean even she couldn’t link answers to people.)"},
-     {t:"Anonymity", why:"Anonymity means the researcher can’t link answers to individuals. Hana can, so this is confidentiality."},
-     {t:"Deception", why:"She isn’t misleading participants about the study; she’s protecting them."},
-     {t:"Value neutrality", why:"Value neutrality is about impartial analysis, not protecting identities."}
+     {t:"Confidentiality", ok:true, why:"Hana knows who the people are, but she protects them in what she publishes. If the interviews were anonymous, even she couldn’t link the answers to people."},
+     {t:"Anonymity", why:"In an anonymous study, the researcher can’t link answers to individuals. Hana can, so this is confidentiality."},
+     {t:"Deception", why:"Hana isn’t misleading anyone about the study. She’s protecting the people she interviewed."},
+     {t:"Value neutrality", why:"Value neutrality is about analyzing data impartially. It doesn’t cover how you protect people’s identities."}
    ]},
    {id:"e2u1-q43", lesson:"e2u1-l10", level:3, q:"A student plans to join an online support group for people with a health condition. The student will pretend to be a member and quote posts in a class project without telling anyone. What is the best advice?", options:[
-     {t:"Don’t do it: it deceives members and lacks their consent.", ok:true, why:"Quotes could also identify vulnerable people, and any such study would need ethics review. Covert research with vulnerable people raises serious risks of harm. Ethics codes allow deception only rarely, with review and debriefing."},
-     {t:"It’s fine because the posts are online.", why:"Being online doesn’t make posts free to use. Members may reasonably expect privacy, and quotes can be traced."},
-     {t:"It’s fine as long as the student changes the group’s name.", why:"Changing one name doesn’t address deception, consent or traceable quotes."},
-     {t:"It’s fine because class projects don’t involve real people.", why:"The posts come from real people who could be harmed."}
+     {t:"Don’t do it: it deceives members and lacks their consent.", ok:true, why:"The members are vulnerable, and quotes could show who they are, so covert research here could do serious harm. Ethics codes only rarely allow deception, and then with a review and a debriefing."},
+     {t:"It’s fine because the posts are online.", why:"Posts aren’t free to use just because they’re online. Members may reasonably expect privacy, and people can trace quotes back to them."},
+     {t:"It’s fine as long as the student changes the group’s name.", why:"Changing the group’s name doesn’t solve the real problems. The student would still deceive the members, use their posts without consent and publish quotes that can be traced."},
+     {t:"It’s fine because class projects don’t involve real people.", why:"Real people wrote these posts, and the project could harm them."}
    ]},
    {id:"e2u1-q44", lesson:"e2u1-l9", level:2, q:"Bongani wants to compare the average age at first marriage in 40 countries over the past 30 years. He has no money for travel. Which method fits best?", options:[
-     {t:"Secondary data analysis of national and UN statistics", ok:true, why:"Right. Existing official statistics cover many countries and years. Collecting this himself would be impossible."},
-     {t:"An ethnography in each of the 40 countries", why:"Ethnography takes months in one place. It can’t cover 40 countries and 30 years, and he can’t travel."},
-     {t:"An experiment that assigns people to marry at different ages", why:"That would be impossible and unethical."},
-     {t:"In-depth interviews with ten married friends", why:"Ten friends can’t show national averages across 40 countries."}
+     {t:"Secondary data analysis of national and UN statistics", ok:true, why:"Official statistics already exist for many countries and years. Bongani could never collect all of that himself."},
+     {t:"An ethnography in each of the 40 countries", why:"An ethnography takes months in just one place. Bongani can’t cover 40 countries and 30 years that way, and he can’t travel."},
+     {t:"An experiment that assigns people to marry at different ages", why:"Nobody could assign people an age to marry. It would be impossible, and it would also be unethical."},
+     {t:"In-depth interviews with ten married friends", why:"Ten friends can’t tell Bongani the national averages for 40 countries."}
    ]},
    {id:"e2u1-q45", lesson:"e2u1-l10", level:1, q:"What must happen for consent to research to count as informed consent?", options:[
-     {t:"The person agrees freely after learning about the study and its risks.", ok:true, why:"They must also know they can stop at any time. Consent must be both informed and voluntary, and it continues throughout the study."},
-     {t:"The person signs a form, even if they weren’t told what the study is about.", why:"A signature without information isn’t informed consent."},
-     {t:"The researcher decides the person would probably agree.", why:"Consent must come from the person, not be assumed."},
-     {t:"The person’s employer agrees on their behalf.", why:"An employer can’t consent for an adult employee."}
+     {t:"The person agrees freely after learning about the study and its risks.", ok:true, why:"Consent has to be informed and voluntary, and it continues for the whole study. That’s why people must also know that they can stop at any time."},
+     {t:"The person signs a form, even if they weren’t told what the study is about.", why:"If the person doesn’t know what the study is about, a signature isn’t informed consent."},
+     {t:"The researcher decides the person would probably agree.", why:"The researcher can’t just assume that someone agrees. Consent has to come from the person."},
+     {t:"The person’s employer agrees on their behalf.", why:"An employer can’t give consent for an adult employee."}
    ]},
    /* ---- Added in the December 2026 redo ---- */
    {id:"e2u1-q46", lesson:"e2u1-l2", level:2, q:"A farm is owned by a company. Seasonal workers own no land or machines and are paid by the day. Which Marxist terms fit?", options:[
-     {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"Right. The company owns the means of production (land and machines). The workers sell their labor for a wage."},
-     {t:"The workers are the bourgeoisie, because they do the farming.", why:"Doing the work doesn’t make someone an owner. The workers are the proletariat."},
-     {t:"Both are the proletariat, because both depend on the harvest.", why:"Marx divided classes by ownership of the means of production, not by who depends on what."},
-     {t:"Marx’s terms can’t apply, because the workers are seasonal.", why:"Seasonal or not, the workers own no means of production and sell their labor."}
+     {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"The company owns the means of production, which are the land and the machines. The workers sell their labor for a wage."},
+     {t:"The workers are the bourgeoisie, because they do the farming.", why:"The workers do the farming, but that doesn’t make them owners. They’re the proletariat."},
+     {t:"Both are the proletariat, because both depend on the harvest.", why:"Marx divided the classes by who owns the means of production. It doesn’t matter who depends on the harvest."},
+     {t:"Marx’s terms can’t apply, because the workers are seasonal.", why:"Even seasonal workers fit Marx’s terms. They own no means of production, and they sell their labor."}
    ]},
    {id:"e2u1-q47", lesson:"e2u1-l2", level:2, q:"Which part of Herbert Spencer’s thinking does sociology reject today?", options:[
-     {t:"Social Darwinism, the claim that poor people were “less fit”", ok:true, why:"Sociology rejects the idea that the poor or colonized were “less fit” and shouldn’t be helped. Evidence shows poverty and power come from history and social arrangements, and the idea was used to defend cruelty."},
-     {t:"The idea that a society has connected parts, like the organs of a body", why:"That idea survived in functionalism, which is still used."},
-     {t:"The idea that societies change over time", why:"Sociologists agree that societies change. What they reject is the claim that the poor are naturally “unfit”."},
-     {t:"Writing a book called The Study of Sociology", why:"Writing about sociology isn’t an idea to reject. The rejected idea is social Darwinism."}
+     {t:"Social Darwinism, the claim that poor people were “less fit”", ok:true, why:"Social Darwinism said that poor or colonized people were “less fit” and shouldn’t be helped, and people used it to defend cruelty. Evidence shows that poverty and power come from history and social arrangements."},
+     {t:"The idea that a society has connected parts, like the organs of a body", why:"This idea survived in functionalism, which people still use."},
+     {t:"The idea that societies change over time", why:"Sociologists agree that societies change. They reject the claim that poor people are naturally “unfit”."},
+     {t:"Writing a book called The Study of Sociology", why:"Spencer’s book isn’t an idea that you could reject. The rejected idea is social Darwinism."}
    ]},
    {id:"e2u1-q48", lesson:"e2u1-l3", level:1, q:"How is a paradigm different from a single theory?", options:[
-     {t:"A paradigm is a broad framework of questions; a theory is one testable explanation.", ok:true, why:"Right. A paradigm is a broad set of questions and assumptions. A theory is one explanation, tested against evidence. A paradigm, such as functionalism, guides which theories researchers build and test."},
-     {t:"A paradigm has already been proven true by evidence, while a theory is still only a guess.", why:"Neither is simply true or a guess. A theory is tested against evidence, and a paradigm is a way of asking questions."},
-     {t:"They mean exactly the same thing.", why:"A paradigm is broader. Many theories can fit inside one paradigm."},
+     {t:"A paradigm is a broad framework of questions; a theory is one testable explanation.", ok:true, why:"A paradigm is a broad set of questions and assumptions, such as functionalism. It guides which theories researchers build. Each theory is one explanation, and researchers test it against evidence."},
+     {t:"A paradigm has already been proven true by evidence, while a theory is still only a guess.", why:"Paradigms aren’t proven, and theories aren’t just guesses. A theory is tested against evidence, and a paradigm is a way of asking questions."},
+     {t:"They mean exactly the same thing.", why:"A paradigm is broader, and many theories can fit inside one."},
      {t:"A paradigm is a research method, such as a survey.", why:"A survey is a method for collecting data. A paradigm is a framework of questions and assumptions."}
    ]},
    {id:"e2u1-q49", lesson:"e2u1-l3", level:2, q:"Which critique is most often made of conflict theory?", options:[
-     {t:"It can overlook the cooperation and shared values that also hold society together.", ok:true, why:"Right. By focusing on competition, it can miss the stability and cooperation that are also real."},
-     {t:"It ignores inequality between groups.", why:"Inequality is exactly what conflict theory studies."},
-     {t:"It only studies small face-to-face interactions.", why:"Conflict theory is a macro perspective (Lesson 1). It looks at whole groups and large structures."},
-     {t:"It assumes every social pattern helps society stay stable.", why:"That is the usual critique of functionalism."}
+     {t:"It can overlook the cooperation and shared values that also hold society together.", ok:true, why:"Conflict theory focuses on competition. Stability and cooperation are real too, and it can miss them."},
+     {t:"It ignores inequality between groups.", why:"Inequality between groups is the main thing that conflict theorists study."},
+     {t:"It only studies small face-to-face interactions.", why:"Conflict theory is a macro perspective (Lesson 1), so it looks at whole groups and large structures."},
+     {t:"It assumes every social pattern helps society stay stable.", why:"People usually make this criticism of functionalism."}
    ]},
    {id:"e2u1-q50", lesson:"e2u1-l3", level:2, q:"A country makes university entrance depend on a single exam. Many students who fail it leave education with no qualification at all. In Merton’s terms, this effect is a…", options:[
-     {t:"dysfunction", ok:true, why:"Right. It is a harmful effect on how society works: many young people are left without qualifications."},
-     {t:"manifest function", why:"A manifest function is the intended purpose, such as choosing students for university. Pushing students out of education isn’t the aim."},
-     {t:"latent function", why:"A latent function is an unintended result, usually neutral or helpful. Merton called harmful effects dysfunctions."},
-     {t:"social fact", why:"The exam rule could be a social fact, but Merton’s terms describe its consequences, and this one is harmful."}
+     {t:"dysfunction", ok:true, why:"Many young people are left without qualifications, and that harms the way society works. Merton called harmful effects dysfunctions."},
+     {t:"manifest function", why:"A manifest function is the intended purpose, such as choosing students for university. The exam isn’t meant to push students out of education."},
+     {t:"latent function", why:"A latent function is an unintended result that’s usually neutral or helpful. Merton called harmful effects dysfunctions."},
+     {t:"social fact", why:"The exam rule itself could be a social fact. But Merton’s terms describe its consequences, and this one is harmful."}
    ]},
    {id:"e2u1-q51", lesson:"e2u1-l4", level:2, q:"Which statement is a testable hypothesis?", options:[
-     {t:"Long-time residents of a street know more neighbors by name than newer residents.", ok:true, why:"Right. It relates two measurable variables (years on the street and neighbors known by name), and evidence could show it is wrong."},
-     {t:"Neighborhoods should be friendlier.", why:"That is a value judgment. No evidence could show it is true or false."},
-     {t:"Some people are friendly and some are not.", why:"This can’t be shown wrong, and it doesn’t relate two variables."},
-     {t:"Community matters more to a good life than money, a career or anything else a person can have.", why:"That is an opinion about values, not a testable statement about variables."}
+     {t:"Long-time residents of a street know more neighbors by name than newer residents.", ok:true, why:"This statement relates two variables you can measure: years on the street and the number of neighbors known by name. Evidence could show that it’s wrong."},
+     {t:"Neighborhoods should be friendlier.", why:"“Should” makes this a value judgment. No evidence could show whether it’s true or false."},
+     {t:"Some people are friendly and some are not.", why:"You could never show that this is wrong, and it doesn’t relate two variables."},
+     {t:"Community matters more to a good life than money, a career or anything else a person can have.", why:"This is an opinion about what matters in life. You can’t test it, because it isn’t about variables you can measure."}
    ]},
    {id:"e2u1-q52", lesson:"e2u1-l8", level:2, q:"District A had 18 road accidents and 60,000 residents. District B had 40 road accidents and 200,000 residents. Which statement is correct?", options:[
-     {t:"A’s rate is 30 per 100,000 and B’s is 20, so A’s risk is higher.", ok:true, why:"Right. 18 ÷ 60,000 × 100,000 = 30, and 40 ÷ 200,000 × 100,000 = 20. B has more accidents, but A has the higher rate."},
-     {t:"B has the higher risk, because it had more than twice as many accidents as A.", why:"That compares counts. B is much bigger, so divide by population first."},
-     {t:"Both rates are the same, because both districts had accidents.", why:"The rates are 30 and 20 per 100,000, so they differ."},
-     {t:"A’s rate is 3 per 100,000 and B’s is 2.", why:"Those are the rates per 10,000. Per 100,000 they are ten times bigger: 30 and 20."}
+     {t:"A’s rate is 30 per 100,000 and B’s is 20, so A’s risk is higher.", ok:true, why:"A’s rate is 18 ÷ 60,000 × 100,000 = 30, and B’s is 40 ÷ 200,000 × 100,000 = 20. B has more accidents in total, but A has the higher rate."},
+     {t:"B has the higher risk, because it had more than twice as many accidents as A.", why:"You compared the number of accidents. B is much bigger, so divide by the population first."},
+     {t:"Both rates are the same, because both districts had accidents.", why:"The rates are 30 and 20 per 100,000, so they aren’t the same."},
+     {t:"A’s rate is 3 per 100,000 and B’s is 2.", why:"You found the rates per 10,000. The rates per 100,000 are ten times bigger, so they’re 30 and 20."}
    ]},
    {id:"e2u1-q53", lesson:"e2u1-l8", level:1, q:"Suppose that across many towns, the more hours people spend commuting, the fewer hours they spend on hobbies. What kind of correlation is this?", options:[
-     {t:"Negative: one goes up as the other goes down", ok:true, why:"Right. Commuting hours and hobby hours move in opposite directions."},
-     {t:"Positive: both go up together", why:"In a positive correlation both rise together. Here one rises while the other falls."},
-     {t:"Spurious: it must be caused by a third variable", why:"A correlation may or may not be spurious. The question asks about its direction, which is negative."},
-     {t:"No correlation, because the two never change", why:"They do change, in opposite directions. That is a correlation."}
+     {t:"Negative: one goes up as the other goes down", ok:true, why:"When commuting hours go up, hobby hours go down. They move in opposite directions, so the correlation is negative."},
+     {t:"Positive: both go up together", why:"In a positive correlation, both go up together. Here, one goes up while the other goes down."},
+     {t:"Spurious: it must be caused by a third variable", why:"A correlation may or may not be spurious, and you can’t tell from this. The question asks about the direction, which is negative."},
+     {t:"No correlation, because the two never change", why:"Both numbers do change, and they move in opposite directions. That’s a correlation."}
    ]},
    {id:"e2u1-q54", lesson:"e2u1-l8", level:3, q:"Imagine a report that says: “Our online poll of 5,000 readers proves that everyone everywhere prefers working from home.” Which two problems does this claim have?", options:[
-     {t:"A self-selected sample, and overgeneralization", ok:true, why:"Right. Readers who chose to answer may not represent anyone else, and one poll can’t prove anything about “everyone everywhere”."},
-     {t:"Too small a sample, and a spurious correlation", why:"5,000 is not small, and the claim isn’t about two variables moving together. The problems are who answered and how far the claim reaches."},
-     {t:"Low reliability, and a double-barreled question", why:"Nothing here shows inconsistent measurement or a question that asks two things."},
-     {t:"No problems, because 5,000 answers is a lot", why:"How people are chosen matters more than how many, and “everyone everywhere” goes far beyond the data."}
+     {t:"A self-selected sample, and overgeneralization", ok:true, why:"The readers chose to answer, so they may not represent anyone else. And one poll can’t prove anything about “everyone everywhere”."},
+     {t:"Too small a sample, and a spurious correlation", why:"5,000 answers aren’t few, and the claim isn’t about two variables moving together. Think about who answered and how far the claim reaches."},
+     {t:"Low reliability, and a double-barreled question", why:"The report doesn’t mention inconsistent measurements or a question that asks two things."},
+     {t:"No problems, because 5,000 answers is a lot", why:"How people are chosen matters more than how many there are. The words “everyone everywhere” also go far beyond the data."}
    ]},
    {id:"e2u1-q55", lesson:"e2u1-l8", level:3, q:"Suppose that in one country, towns with more hospitals also have more deaths each year. Which explanation is most likely?", options:[
-     {t:"Town size: bigger towns have both more hospitals and more deaths.", ok:true, why:"Right. Population size is a third variable that drives both counts. Comparing death rates, not counts, would remove most of this effect."},
-     {t:"Hospitals cause the deaths, so towns with more of them are less safe.", why:"That reads a correlation as cause and ignores the obvious third variable: how many people live there."},
-     {t:"Deaths cause hospitals to be built.", why:"That reverses the direction, but it still ignores the third variable: town size."},
+     {t:"Town size: bigger towns have both more hospitals and more deaths.", ok:true, why:"Population size is a third variable that raises both numbers. If you compared death rates and not counts, most of this effect would disappear."},
+     {t:"Hospitals cause the deaths, so towns with more of them are less safe.", why:"This answer treats a correlation as a cause. It ignores an obvious third variable, which is how many people live in each town."},
+     {t:"Deaths cause hospitals to be built.", why:"This answer turns the cause around, but it still ignores the third variable, town size."},
      {t:"It is pure coincidence.", why:"The link has a clear explanation. Bigger towns have more of almost everything."}
    ]},
    {id:"e2u1-q56", lesson:"e2u1-l5", level:2, q:"A university invites 2,000 randomly chosen students to a survey. 500 complete it. What is the response rate, and why does it matter?", options:[
-     {t:"25%; the students who replied may differ from those who didn’t, so results could be biased.", ok:true, why:"Right. 500 ÷ 2,000 × 100 = 25%. Non-response can bias even a random sample."},
-     {t:"4%; too low to use at all.", why:"4 is 2,000 ÷ 500. The response rate is completed ÷ invited × 100 = 25%."},
-     {t:"25%; but the sample was random, so non-response doesn’t matter.", why:"A random sample can still be biased if the people who don’t reply differ from those who do."},
-     {t:"75%; most students replied.", why:"75% is the share who did not reply. The response rate is 25%."}
+     {t:"25%; the students who replied may differ from those who didn’t, so results could be biased.", ok:true, why:"The response rate is 500 ÷ 2,000 × 100 = 25%. Even a random sample can be biased if many people don’t reply."},
+     {t:"4%; too low to use at all.", why:"You get 4 if you divide 2,000 by 500. For the response rate, divide completed by invited and multiply by 100, which gives 25%."},
+     {t:"25%; but the sample was random, so non-response doesn’t matter.", why:"A random sample can still be biased if the people who don’t reply differ from the people who do."},
+     {t:"75%; most students replied.", why:"75% of the students did not reply. The response rate is the share who did, which is 25%."}
    ]},
    {id:"e2u1-q57", lesson:"e2u1-l5", level:2, q:"A researcher studying shopping habits stands outside one supermarket on weekday mornings and asks whoever walks past. What kind of sample is this?", options:[
-     {t:"A convenience sample, which may miss whole groups", ok:true, why:"Right. People who shop elsewhere, online, or at other times are missed. Being easy to reach isn’t the same as being representative."},
-     {t:"A random sample, because the passers-by weren’t chosen in advance", why:"Random means every member of the population had the same chance. Many shoppers had no chance of passing that door."},
-     {t:"A self-selected sample, because people chose to walk past", why:"In a self-selected sample, people choose to take part, as in a website poll. Here the researcher simply asks whoever is easy to reach."},
-     {t:"A good sample, as long as enough people are asked", why:"Size doesn’t fix who is missing. People who shop elsewhere, online or at other times had no chance to be asked."}
+     {t:"A convenience sample, which may miss whole groups", ok:true, why:"The researcher misses people who shop elsewhere, online or at other times. The passers-by are easy to reach, but that doesn’t make them representative."},
+     {t:"A random sample, because the passers-by weren’t chosen in advance", why:"In a random sample, every member of the population has the same chance of being chosen. Many shoppers had no chance of passing that door."},
+     {t:"A self-selected sample, because people chose to walk past", why:"In a self-selected sample, people choose to take part, as in a website poll. This researcher just asks whoever is easy to reach."},
+     {t:"A good sample, as long as enough people are asked", why:"Asking more people doesn’t help if some groups are missing. People who shop elsewhere, online or at other times had no chance to be asked."}
    ]},
    {id:"e2u1-q58", lesson:"e2u1-l5", level:2, q:"What is the main problem with the survey question “How many hours a week do you spend helping your children with homework?”", options:[
-     {t:"It assumes everyone has school-age children.", ok:true, why:"Right. Add a filter question first (“Do you have children at school?”), and ask the hours question only of people who say yes."},
-     {t:"It is double-barreled.", why:"It asks about one thing: hours of homework help."},
-     {t:"It uses loaded, emotional words.", why:"The wording is neutral. The problem is the assumption."},
-     {t:"It is an open question.", why:"It asks for a number, and open questions aren’t a problem anyway."}
+     {t:"It assumes everyone has school-age children.", ok:true, why:"It’s better to start with a filter question (“Do you have children at school?”). Then ask only the people who say yes about the hours."},
+     {t:"It is double-barreled.", why:"The question asks about only one thing, the hours spent helping with homework."},
+     {t:"It uses loaded, emotional words.", why:"The words are neutral. The problem is what the question assumes."},
+     {t:"It is an open question.", why:"The question asks for a number, so it isn’t open. Open questions aren’t a problem anyway."}
    ]},
    {id:"e2u1-q59", lesson:"e2u1-l5", level:1, q:"A study is about all nurses in one country. The researchers survey 800 of them. Which statement is correct?", options:[
-     {t:"All nurses in the country are the population; the 800 are the sample.", ok:true, why:"Right. The population is everyone the study is about; the sample is the group actually asked."},
-     {t:"The 800 are the population; all nurses are the sample.", why:"That is reversed. The sample is the smaller group drawn from the population."},
-     {t:"The 800 are a census.", why:"A census includes everyone in the population, not 800 of them."},
-     {t:"There is no population here, because only 800 of the nurses were actually asked.", why:"The population is defined by the study’s topic, whether or not everyone is asked."}
+     {t:"All nurses in the country are the population; the 800 are the sample.", ok:true, why:"The population is everyone the study is about, and the sample is the group that the researchers really ask."},
+     {t:"The 800 are the population; all nurses are the sample.", why:"This answer has the two terms the wrong way around. The sample is the smaller group taken from the population."},
+     {t:"The 800 are a census.", why:"A census would include every nurse in the country, not just 800 of them."},
+     {t:"There is no population here, because only 800 of the nurses were actually asked.", why:"The population depends on what the study is about. It doesn’t matter whether the researchers ask everyone."}
    ]},
    {id:"e2u1-q60", lesson:"e2u1-l9", level:2, q:"Why is content analysis of old school textbooks called nonreactive?", options:[
-     {t:"The textbooks can’t change because someone is studying them.", ok:true, why:"Right. The material already exists, so studying it can’t change what it says. There is no Hawthorne effect."},
-     {t:"The researcher never reacts to what the books say.", why:"Researchers do interpret what they read. Nonreactive is about the data, which can’t change in response to being studied."},
-     {t:"It never gives any results.", why:"Content analysis gives counts and patterns. Nonreactive describes the data, not the results."},
-     {t:"It is always more accurate than any survey.", why:"It has its own weak spots: the books were written for another purpose."}
+     {t:"The textbooks can’t change because someone is studying them.", ok:true, why:"The textbooks already exist, so studying them can’t change what they say. That means there’s no Hawthorne effect."},
+     {t:"The researcher never reacts to what the books say.", why:"Researchers do interpret what they read. “Nonreactive” describes the data, which can’t change when someone studies them."},
+     {t:"It never gives any results.", why:"Content analysis does give results, such as counts and patterns. The word “nonreactive” describes the data."},
+     {t:"It is always more accurate than any survey.", why:"Content analysis has weak spots too. For example, the books were written for another purpose."}
    ]},
    {id:"e2u1-q61", lesson:"e2u1-l9", level:2, q:"A researcher studies a town’s water shortage with a survey, interviews and city records, and checks whether all three tell the same story. What is this called?", options:[
-     {t:"Triangulation", ok:true, why:"Right. Checking one source against others covers each method’s weak spots. If they agree, the finding is stronger."},
-     {t:"The Hawthorne effect", why:"That is people changing their behavior because they are studied."},
-     {t:"Random assignment", why:"That is how people are put into groups in an experiment."},
-     {t:"Operational definition", why:"That is how one idea is measured, not how sources are compared."}
+     {t:"Triangulation", ok:true, why:"The researcher checks each source against the others, so one method can cover another’s weak spots. If all three agree, the finding is stronger."},
+     {t:"The Hawthorne effect", why:"In the Hawthorne effect, people change their behavior because they’re being studied."},
+     {t:"Random assignment", why:"Random assignment is how people are put into groups in an experiment."},
+     {t:"Operational definition", why:"An operational definition says how one idea is measured. It isn’t about comparing sources."}
    ]},
    {id:"e2u1-q62", lesson:"e2u1-l10", level:2, q:"An approved study told participants it was about “memory” when it was really about how people judge strangers. What must happen at the end?", options:[
-     {t:"A debriefing that explains the study’s true purpose", ok:true, why:"Right. When any part of a study was hidden, participants must be told the truth afterwards, and can usually ask for their data to be removed."},
-     {t:"Nothing, because the study was approved", why:"Approval for deception always comes with a duty to debrief."},
-     {t:"Publishing participants’ names so they get credit", why:"That would break confidentiality."},
-     {t:"Repeating the study with the same people", why:"That doesn’t correct the deception. A debriefing does."}
+     {t:"A debriefing that explains the study’s true purpose", ok:true, why:"If any part of a study was hidden, participants must be told the truth afterwards. They can usually also ask for their data to be removed."},
+     {t:"Nothing, because the study was approved", why:"Even an approved study has to debrief its participants if it deceived them."},
+     {t:"Publishing participants’ names so they get credit", why:"Publishing the names would break confidentiality."},
+     {t:"Repeating the study with the same people", why:"The participants would still believe the wrong story. A debriefing corrects that."}
    ]},
    {id:"e2u1-q63", lesson:"e2u1-l10", level:2, q:"A study of a sugary drink is paid for by the company that makes it. Which practice best supports honest research?", options:[
-     {t:"State the funder in the report, and publish the methods so others can check them", ok:true, why:"Right. Disclosing funding and methods lets readers judge the study and lets other researchers repeat it."},
-     {t:"Hide the funder, so readers aren’t distracted", why:"Ethics codes require disclosure of funding. Hiding it damages trust."},
-     {t:"Report only the results the company likes", why:"Value neutrality means reporting all important findings, including unwelcome ones."},
-     {t:"Let the company write the conclusions", why:"The researchers must draw their own conclusions from the data."}
+     {t:"State the funder in the report, and publish the methods so others can check them", ok:true, why:"If readers know who paid and how the study was done, they can judge it for themselves. Other researchers can also repeat it."},
+     {t:"Hide the funder, so readers aren’t distracted", why:"Ethics codes require researchers to say who funded a study. If they hide it, people lose trust."},
+     {t:"Report only the results the company likes", why:"Value neutrality means that you report all the important findings, including the unwelcome ones."},
+     {t:"Let the company write the conclusions", why:"The researchers have to draw their own conclusions from the data."}
    ]}
   ]
 });

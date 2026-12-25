@@ -147,53 +147,53 @@ ICA.addUnit({
    try:[
     {id:"d1u3-l1-x1", after:0, type:"mcq", q:"Which of these is a **principle** (a way of arranging), not an element?", options:[
       {t:"Line", why:"A line is something you can see and place on the page, so it is an element."},
-      {t:"Value (light and dark)", why:"Value is an element: how light or dark something is."},
+      {t:"Value (light and dark)", why:"Value means how light or dark something is. You can see it on the page, so it’s an element."},
       {t:"Balance", ok:true, why:"Balance describes how elements are arranged, so it is a principle."},
-      {t:"Shape", why:"A shape is an area with an edge, one of the basic elements."}
+      {t:"Shape", why:"A shape is an area with an edge. It’s one of the basic elements."}
     ]},
     {id:"d1u3-l1-x2", after:2, type:"mcq", q:"A white poster is completely empty except for one small red dot near the top right corner. What will most people do first?", options:[
-      {t:"Look at the dot, because one point on an empty page pulls the eye", ok:true, why:"With nothing else to look at, a single point becomes the focus."},
-      {t:"Miss the dot completely, because something that small can’t be seen on a large sheet", why:"Small things stand out strongly when the space around them is empty."},
-      {t:"See the dot as a line", why:"One dot alone reads as a point. Several in a row would read as a line."},
-      {t:"See the dot as a texture", why:"Texture needs many small marks repeated over an area."}
+      {t:"Look at the dot, because one point on an empty page pulls the eye", ok:true, why:"There’s nothing else to look at, so the single dot becomes the focus."},
+      {t:"Miss the dot completely, because something that small can’t be seen on a large sheet", why:"Even a small thing stands out strongly when the space around it is empty."},
+      {t:"See the dot as a line", why:"One dot alone looks like a point. You’d need several in a row to see a line."},
+      {t:"See the dot as a texture", why:"You only see a texture when many small marks repeat over an area."}
     ]},
     {id:"d1u3-l1-x3", after:3, type:"match", q:"Match each line to the job it does.", pairs:[
-      ["A thin rule between the starters and the main dishes on a menu","Separates","It divides one group from the next."],
-      ["A line from a label to part of a diagram","Connects","It joins the name to the thing it names."],
-      ["A row of dots from a dish name to its price","Leads the eye","The eye follows the dots across to the price."],
-      ["A thick, sharp zigzag behind the word SALE","Expresses a feeling","The sharp angles add energy and urgency."]
+      ["A thin rule between the starters and the main dishes on a menu","Separates","The thin rule divides the starters from the main dishes, so you see two groups."],
+      ["A line from a label to part of a diagram","Connects","The line joins the label to the part of the diagram that it names."],
+      ["A row of dots from a dish name to its price","Leads the eye","Your eye follows the dots across the menu to the price."],
+      ["A thick, sharp zigzag behind the word SALE","Expresses a feeling","The sharp angles of the zigzag add energy and urgency."]
     ]},
     {id:"d1u3-l1-x4", after:3, type:"mcq", q:"In a photo on a poster, a girl is looking toward the right edge, where the event name is. No line is drawn. Why might people’s eyes move toward the name?", options:[
-      {t:"Her gaze makes an implied line that the eye follows", ok:true, why:"The direction of a look is a classic implied line."},
-      {t:"Because people always read from right to left on a poster, whatever language it is in", why:"Reading direction depends on the language, and that is not the reason here."},
-      {t:"The photo contains a hidden drawn line", why:"No line is drawn; the eye creates the connection."},
-      {t:"The name must be the biggest thing on the poster", why:"The question gives no size; the gaze alone can lead the eye."}
+      {t:"Her gaze makes an implied line that the eye follows", ok:true, why:"When a person in a picture looks somewhere, our eyes tend to go there too. It’s a classic implied line."},
+      {t:"Because people always read from right to left on a poster, whatever language it is in", why:"Reading direction depends on the language, and it isn’t the reason here."},
+      {t:"The photo contains a hidden drawn line", why:"No line is drawn in the photo. People’s eyes make the connection themselves."},
+      {t:"The name must be the biggest thing on the poster", why:"The question doesn’t say how big the name is. The girl’s gaze can lead the eye without any help from size."}
     ]},
     {id:"d1u3-l1-x5", after:6, type:"sort", q:"Is each shape geometric or organic?", buckets:["Geometric","Organic"], items:[
       {t:"A perfectly round badge", b:0, why:"A circle has an exact, regular edge."},
-      {t:"A leaf outline", b:1, why:"Leaves are natural, irregular shapes."},
-      {t:"An ink splash", b:1, why:"Splashes are free and irregular."},
-      {t:"A square app icon", b:0, why:"Squares are regular and exact."},
+      {t:"A leaf outline", b:1, why:"Leaves grow in nature, and their shapes are irregular."},
+      {t:"An ink splash", b:1, why:"A splash of ink spreads freely, so its shape is irregular."},
+      {t:"A square app icon", b:0, why:"A square is regular, with exact sides and corners."},
       {t:"A triangle on a warning sign", b:0, why:"A triangle with straight, equal sides is geometric."},
-      {t:"A puddle-shaped speech bubble", b:1, why:"Its soft, uneven edge is organic."}
+      {t:"A puddle-shaped speech bubble", b:1, why:"The speech bubble has a soft, uneven edge like a puddle, so it’s organic."}
     ]},
     {id:"d1u3-l1-x6", after:6, type:"order", q:"Put these in order, from the simplest element to what is built from it.", items:[
-      {t:"A single point", why:"The point is the simplest element: a position."},
-      {t:"A point that moves, making a line", why:"A moving point traces a line."},
-      {t:"A line that closes, making a shape", why:"When a line closes, it encloses an area: a shape."},
-      {t:"Several shapes arranged on a page", why:"Arranging shapes with principles makes a composition."}
+      {t:"A single point", why:"A point is the simplest element because it only marks a position."},
+      {t:"A point that moves, making a line", why:"When a point moves, it leaves a line behind it."},
+      {t:"A line that closes, making a shape", why:"When a line closes, it encloses an area, and that area is a shape."},
+      {t:"Several shapes arranged on a page", why:"When you arrange several shapes using the principles, you get a composition."}
     ]},
     {id:"d1u3-l1-x7", after:7, type:"mcq", q:"What did the 2022 bouba/kiki study with speakers of 25 languages find?", options:[
-      {t:"Every person in every language matched the shapes in exactly the same way, with no exceptions", why:"The effect was strong but not universal; some groups didn’t show it clearly."},
+      {t:"Every person in every language matched the shapes in exactly the same way, with no exceptions", why:"The effect was strong but not universal. Some groups didn’t show it clearly."},
       {t:"Most matched the spiky shape with “kiki”, but the effect was not clear in every language", ok:true, why:"The effect was clear in 17 of the 25 languages."},
-      {t:"Only English speakers showed the effect", why:"The study tested many languages and writing systems, and found the effect widely."},
-      {t:"The effect disappeared when people were tested carefully", why:"The study found the effect held up across cultures."}
+      {t:"Only English speakers showed the effect", why:"The study tested many languages and writing systems, and it found the effect in most of them."},
+      {t:"The effect disappeared when people were tested carefully", why:"The effect didn’t disappear. The study found that it held up across cultures."}
     ]},
     {id:"d1u3-l1-x8", after:9, type:"mcq", q:"You need an icon for “bicycle parking” that must work at a small size on a sign. Which drawing is best?", options:[
-      {t:"A detailed bicycle with spokes, a chain, pedals and a bell", why:"Fine details disappear at small sizes and make the icon harder to read."},
-      {t:"A photo of a real bicycle against a busy street", why:"A busy photo is hard to read at a small size."},
-      {t:"Two circles and a few thick straight lines", ok:true, why:"The fewest shapes that make the thing recognizable read best when small."},
-      {t:"The word “Bicycle” in a curly script", why:"A script word is harder to read quickly, and isn’t an icon."}
+      {t:"A detailed bicycle with spokes, a chain, pedals and a bell", why:"The spokes and the chain disappear at a small size, and they make the icon harder to read."},
+      {t:"A photo of a real bicycle against a busy street", why:"With a busy street behind it, the bicycle is hard to make out at a small size."},
+      {t:"Two circles and a few thick straight lines", ok:true, why:"A small icon is easiest to read when it has only the few shapes you need to recognize the thing."},
+      {t:"The word “Bicycle” in a curly script", why:"Curly script takes longer to read, and a word isn’t an icon."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -315,54 +315,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l2-x1", after:1, type:"mcq", q:"What is negative space?", options:[
-      {t:"The shapes, text and pictures you place on a page", why:"That is positive space."},
-      {t:"The area around and between the things on the page", ok:true, why:"Negative space is the leftover area, and it has a shape too."},
-      {t:"Any dark area of a design", why:"Negative space can be any color; it is about what is empty, not how dark it is."},
-      {t:"A mistake that should always be filled with text or pictures", why:"Empty space is a design tool, not a mistake."}
+      {t:"The shapes, text and pictures you place on a page", why:"The things you place on a page are called positive space."},
+      {t:"The area around and between the things on the page", ok:true, why:"Negative space is the area left over around and between things, and it has a shape too."},
+      {t:"Any dark area of a design", why:"Negative space can be any color. What matters is that the area is empty, not how dark it is."},
+      {t:"A mistake that should always be filled with text or pictures", why:"Empty space isn’t a mistake. Designers use it as a tool."}
     ]},
     {id:"d1u3-l2-x2", after:1, type:"mcq", q:"A poster has a dark navy background. The title and facts take up the left half, and the right half is empty navy. Is the right half white space?", options:[
-      {t:"No, because white space must be white", why:"The name comes from white paper, but any empty area counts."},
-      {t:"Yes: white space means unused space of any color", ok:true, why:"The empty navy area does the same job as empty white paper."},
-      {t:"No, because only space between letters counts", why:"Space between letters is one kind, but large empty areas count too."},
+      {t:"No, because white space must be white", why:"The name comes from white paper, but any empty area counts, whatever its color."},
+      {t:"Yes: white space means unused space of any color", ok:true, why:"The empty navy area works in the same way as empty white paper."},
+      {t:"No, because only space between letters counts", why:"The space between letters is one kind of white space, but large empty areas count too."},
       {t:"Only if the poster is printed rather than shown on a screen", why:"White space works the same way on screens and on paper."}
     ]},
     {id:"d1u3-l2-x3", after:3, type:"sort", q:"Does each change help the space in a crowded notice, or make it worse?", buckets:["Helps","Makes it worse"], items:[
-      {t:"Adding margins on all four sides", b:0, why:"Margins frame the content and stop it touching the edges."},
-      {t:"More space between groups than inside them", b:0, why:"Unequal gaps show which things belong together."},
-      {t:"Filling the empty corners with stars and clip art", b:1, why:"Decoration in every gap makes the page busier."},
+      {t:"Adding margins on all four sides", b:0, why:"Margins frame the content and stop it from touching the edges."},
+      {t:"More space between groups than inside them", b:0, why:"When the gaps between groups are bigger, people can see which things belong together."},
+      {t:"Filling the empty corners with stars and clip art", b:1, why:"If every gap is filled with decoration, the page looks even busier."},
       {t:"Moving the phone number right against the bottom edge", b:1, why:"Text against an edge looks cramped and may be cut off."},
-      {t:"Leaving one calm area beside the photo", b:0, why:"A calm area lets the photo and title stand out."},
-      {t:"Making every gap the same tiny size", b:1, why:"Equal small gaps hide the structure."}
+      {t:"Leaving one calm area beside the photo", b:0, why:"With a calm area beside them, the photo and the title stand out."},
+      {t:"Making every gap the same tiny size", b:1, why:"If all the gaps are equally small, people can’t see how the notice is organized."}
     ]},
     {id:"d1u3-l2-x4", after:5, type:"match", q:"Match each kind of figure–ground to an example.", pairs:[
-      ["Stable","Black text on a plain white page","One thing is clearly the figure."],
-      ["Reversible","A shape that is a vase, or two faces, depending on how you look","Figure and ground can swap."],
-      ["Ambiguous","A checkerboard of equal light and dark squares","Neither color is clearly the figure."]
+      ["Stable","Black text on a plain white page","The black text is clearly the figure, and the white page is clearly the ground."],
+      ["Reversible","A shape that is a vase, or two faces, depending on how you look","You can see the vase as the figure or the two faces, so figure and ground can swap."],
+      ["Ambiguous","A checkerboard of equal light and dark squares","There’s as much light as dark on the checkerboard, so neither color is clearly the figure."]
     ]},
     {id:"d1u3-l2-x5", after:5, type:"mcq", q:"White text is placed over a busy photo of a crowded market, and it is hard to read. In figure–ground terms, what is wrong?", options:[
-      {t:"The text and the busy background compete to be the figure", ok:true, why:"The text needs a calm ground behind it to read as a stable figure."},
-      {t:"The text has become the ground", why:"The text is still meant to be the figure; the problem is the busy ground."},
-      {t:"There is too much negative space around the text", why:"The problem is a busy background, not empty space."},
-      {t:"White text never works on any kind of photo, however calm it is", why:"It can work on a calm, dark area of a photo."}
+      {t:"The text and the busy background compete to be the figure", ok:true, why:"The text needs a calm ground behind it. Then people see it as a stable figure."},
+      {t:"The text has become the ground", why:"The text is still meant to be the figure. The trouble comes from the busy ground behind it."},
+      {t:"There is too much negative space around the text", why:"The area around the text isn’t empty. It’s full of a busy photo."},
+      {t:"White text never works on any kind of photo, however calm it is", why:"White text can work well on a calm, dark area of a photo."}
     ]},
     {id:"d1u3-l2-x6", after:7, type:"mcq", q:"Where is a reversible figure, like the vase and faces, a good choice?", options:[
-      {t:"On a fire exit sign", why:"An emergency sign must be read instantly, with no puzzle."},
-      {t:"On a medicine label", why:"Labels must be clear; a hidden second image could confuse."},
-      {t:"In a logo or poster where people may enjoy discovering two images", ok:true, why:"A second image rewards a longer look and helps people remember."},
-      {t:"Behind the text of a long article, as a background pattern", why:"A flipping background would distract from reading."}
+      {t:"On a fire exit sign", why:"People must understand an emergency sign instantly, so it can’t be a puzzle."},
+      {t:"On a medicine label", why:"A medicine label must be clear, and a hidden second image could confuse people."},
+      {t:"In a logo or poster where people may enjoy discovering two images", ok:true, why:"People can take a longer look at a logo or a poster. Finding the second image is a small reward, and it helps them remember."},
+      {t:"Behind the text of a long article, as a background pattern", why:"A background that keeps flipping would distract people from reading the article."}
     ]},
     {id:"d1u3-l2-x7", after:8, type:"mcq", q:"A blog says: “Japanese design is always minimal because of the idea of ma.” What is the most accurate response?", options:[
-      {t:"Agree: Japanese designers always leave most of the page empty, whatever the job", why:"Japan also has dense, busy and colorful design traditions."},
-      {t:"Ma is a real idea, but one word can’t explain a whole culture’s design", ok:true, why:"Ma is often linked with empty space, but the claim turns it into a stereotype."},
-      {t:"Ma is a modern marketing word with no history", why:"Ma is an older Japanese word for gap or interval."},
-      {t:"Only Japanese designers can use empty space well", why:"Designers in every culture use space."}
+      {t:"Agree: Japanese designers always leave most of the page empty, whatever the job", why:"Not all Japanese design is empty. Japan also has dense, busy and colorful design traditions."},
+      {t:"Ma is a real idea, but one word can’t explain a whole culture’s design", ok:true, why:"Ma is often linked with empty space, but the blog’s claim turns the idea into a stereotype."},
+      {t:"Ma is a modern marketing word with no history", why:"Ma isn’t a modern invention. It’s an older Japanese word for a gap or an interval."},
+      {t:"Only Japanese designers can use empty space well", why:"Designers in every culture use empty space."}
     ]},
     {id:"d1u3-l2-x8", after:10, type:"spot", q:"Tap the parts of this flyer description that show a problem with space.", ask:"a space problem", parts:[
-      "The title is ",{t:"pressed against the top edge", flag:true, why:"Text needs a margin from the edge."},
-      ". The photo has ",{t:"a clear gap around it", flag:false, why:"A gap around a photo is good."},
-      ". The day and the place are ",{t:"at opposite corners", flag:true, why:"Facts that belong together should be close."},
-      ", and the details are ",{t:"grouped in one paragraph", flag:false, why:"Grouping the details is good."},
-      ". Every gap is ",{t:"the same small size", flag:true, why:"Equal small gaps hide which things belong together."},
+      "The title is ",{t:"pressed against the top edge", flag:true, why:"Text needs a margin, so it shouldn’t be pressed against the top edge."},
+      ". The photo has ",{t:"a clear gap around it", flag:false, why:"A clear gap around a photo helps it, so there’s no problem here."},
+      ". The day and the place are ",{t:"at opposite corners", flag:true, why:"Facts that belong together should be close, not in opposite corners."},
+      ", and the details are ",{t:"grouped in one paragraph", flag:false, why:"It helps people when the details are grouped in one place."},
+      ". Every gap is ",{t:"the same small size", flag:true, why:"If all the gaps are equally small, people can’t see which things belong together."},
       "."
     ]}
    ],
@@ -485,48 +485,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l3-x1", after:0, type:"mcq", q:"In design, what does **value** mean?", options:[
-      {t:"How much a design costs to print", why:"In design and art, value means lightness, not price."},
-      {t:"How light or dark a color or area is", ok:true, why:"Value is lightness, from near white to near black."},
-      {t:"How bright and strong a color is", why:"That is saturation, which Unit 4 covers."},
-      {t:"Which color family a color belongs to, such as red or blue", why:"That is hue."}
+      {t:"How much a design costs to print", why:"In design and art, value has nothing to do with price. It’s about how something looks."},
+      {t:"How light or dark a color or area is", ok:true, why:"Value is lightness, and it runs from near white to near black."},
+      {t:"How bright and strong a color is", why:"How bright and strong a color is, is called saturation. You’ll meet it in Unit 4."},
+      {t:"Which color family a color belongs to, such as red or blue", why:"The color family, such as red or blue, is called hue."}
     ]},
     {id:"d1u3-l3-x2", after:1, type:"mcq", q:"A poster has red text on a green background, and both colors are about equally dark. Who is likely to have trouble reading it?", options:[
-      {t:"Only people reading it in a hurry", why:"The problem is the colors’ values, not the reader’s speed."},
+      {t:"Only people reading it in a hurry", why:"The trouble comes from the values of the two colors, not from how fast somebody reads."},
       {t:"People with red–green color blindness, and anyone with a gray copy", ok:true, why:"A gray copy shows only value, and people with red–green color blindness must rely mostly on value to tell these colors apart. Here the two values are almost the same."},
       {t:"Nobody, because red and green are opposite colors on the color wheel", why:"Different hues can still have the same value, and then the contrast is weak."},
-      {t:"Only people who read it on a phone screen", why:"The problem appears in print and on screens."}
+      {t:"Only people who read it on a phone screen", why:"The two colors cause the same trouble in print and on screens."}
     ]},
     {id:"d1u3-l3-x3", after:1, type:"mcq", q:"Four gray text colors are tested on a white background for normal-size body text. Which one meets WCAG level AA?", options:[
-      {t:"A gray with a ratio of 4.6:1", ok:true, why:"Normal text needs at least 4.5:1."},
-      {t:"A gray with a ratio of 3.2:1", why:"3:1 is enough only for large text, not normal body text."},
-      {t:"A light gray with a ratio of 2.8:1", why:"This is below both limits."},
-      {t:"A very pale gray with a ratio of 1.6:1", why:"This is close to no contrast at all."}
+      {t:"A gray with a ratio of 4.6:1", ok:true, why:"WCAG level AA asks for at least 4.5:1 for normal text, and 4.6:1 is just above that."},
+      {t:"A gray with a ratio of 3.2:1", why:"A ratio of 3:1 is enough only for large text, not for normal body text."},
+      {t:"A light gray with a ratio of 2.8:1", why:"A ratio of 2.8:1 is too low both for normal text and for large text."},
+      {t:"A very pale gray with a ratio of 1.6:1", why:"At 1.6:1 there’s hardly any contrast at all."}
     ]},
     {id:"d1u3-l3-x4", after:3, type:"sort", q:"Sort each pair by its value contrast.", buckets:["Strong value contrast","Weak value contrast"], items:[
-      {t:"Black text on white", b:0, why:"These are the darkest and the lightest values."},
+      {t:"Black text on white", b:0, why:"Black is the darkest value and white is the lightest, so the contrast is as strong as it can be."},
       {t:"Yellow text on white", b:1, why:"Yellow is a very light color, close to white."},
-      {t:"White text on dark green", b:0, why:"It puts very light text on a very dark color."},
-      {t:"Red text on a green of the same darkness", b:1, why:"The hues are different, but the value is the same."},
-      {t:"Mid-gray text on a slightly darker gray", b:1, why:"The two values are close."},
-      {t:"Navy text on pale cream", b:0, why:"It puts dark text on a light color."}
+      {t:"White text on dark green", b:0, why:"White is very light and dark green is very dark, so the text stands out."},
+      {t:"Red text on a green of the same darkness", b:1, why:"Red and green are different hues, but these two have the same value."},
+      {t:"Mid-gray text on a slightly darker gray", b:1, why:"The text is only a little lighter than its background, so the two values are close."},
+      {t:"Navy text on pale cream", b:0, why:"Navy is dark and pale cream is light, so the text stands out."}
     ]},
     {id:"d1u3-l3-x5", after:6, type:"mcq", q:"What is a notan sketch for?", options:[
-      {t:"Choosing the exact colors and inks for a print job at the shop", why:"A notan sketch uses only two or three values, before any colors."},
-      {t:"Planning where the big light and dark shapes go", ok:true, why:"It shows the value plan and whether the design reads at a distance."},
-      {t:"Writing the words of the poster", why:"A notan sketch shows shapes, not words."},
-      {t:"Measuring the contrast ratio of text", why:"A contrast checker does that."}
+      {t:"Choosing the exact colors and inks for a print job at the shop", why:"A notan sketch uses only two or three values, and you make it before you think about colors."},
+      {t:"Planning where the big light and dark shapes go", ok:true, why:"A notan sketch shows you the value plan, and whether people could read the design from a distance."},
+      {t:"Writing the words of the poster", why:"A notan sketch is made of shapes, not words."},
+      {t:"Measuring the contrast ratio of text", why:"To measure a contrast ratio, you use a contrast checker."}
     ]},
     {id:"d1u3-l3-x6", after:7, type:"match", q:"Match each example to the kind of texture.", pairs:[
-      ["Raised letters you can feel on an invitation","Tactile texture","You can touch it."],
-      ["A photo of rough stone shown on a phone","Visual texture","You only see it; the screen is smooth."],
-      ["Thin diagonal lines repeated to shade an area","Texture built from lines","Repeated lines make a surface."],
-      ["Small text printed over a busy wood-grain pattern","Texture that hurts reading","The texture competes with the letters."]
+      ["Raised letters you can feel on an invitation","Tactile texture","You can feel the raised letters with your fingers, so the texture is tactile."],
+      ["A photo of rough stone shown on a phone","Visual texture","The phone screen is smooth. You can see the rough stone, but you can’t feel it."],
+      ["Thin diagonal lines repeated to shade an area","Texture built from lines","When thin lines are repeated, the area starts to look like a surface."],
+      ["Small text printed over a busy wood-grain pattern","Texture that hurts reading","The wood grain competes with the small letters, so they’re hard to read."]
     ]},
     {id:"d1u3-l3-x7", after:8, type:"mcq", q:"You want a poster for a pottery class to feel hand-made. Where should the clay texture go?", options:[
-      {t:"Behind the date, time and address", why:"Texture behind small facts makes them hard to read."},
-      {t:"In a large band or shape, away from the small text", ok:true, why:"Texture adds the feeling where it doesn’t compete with reading."},
-      {t:"Inside the letters of the small print at the bottom", why:"Small letters need solid, calm color."},
-      {t:"Nowhere, because texture always looks unprofessional", why:"Texture is a useful element when it is placed well."}
+      {t:"Behind the date, time and address", why:"If there’s texture behind the date, time and address, these small facts are hard to read."},
+      {t:"In a large band or shape, away from the small text", ok:true, why:"In a large shape, the clay texture adds the hand-made feeling and doesn’t get in the way of the text."},
+      {t:"Inside the letters of the small print at the bottom", why:"Small letters are easier to read in a calm, solid color."},
+      {t:"Nowhere, because texture always looks unprofessional", why:"Texture is useful when it’s in the right place, and it can look very professional."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -642,47 +642,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l4-x1", after:0, type:"mcq", q:"What is visual weight?", options:[
-      {t:"How much the printed poster weighs", why:"Visual weight is about how things look, not real weight."},
-      {t:"How strongly an element pulls the eye on the page", ok:true, why:"That is what designers balance."},
-      {t:"The thickness and weight of the paper the design is printed on", why:"Paper thickness is a print choice, not visual weight."},
-      {t:"The number of words in a block of text", why:"Word count alone doesn’t decide how heavy a block looks."}
+      {t:"How much the printed poster weighs", why:"Visual weight is about how things look on the page, not about what they weigh on a scale."},
+      {t:"How strongly an element pulls the eye on the page", ok:true, why:"The more strongly something pulls the eye, the more visual weight it has. Designers balance these weights."},
+      {t:"The thickness and weight of the paper the design is printed on", why:"Paper thickness is something you choose for printing. It has nothing to do with visual weight."},
+      {t:"The number of words in a block of text", why:"The number of words alone doesn’t decide how heavy a block looks."}
     ]},
     {id:"d1u3-l4-x2", after:1, type:"sort", q:"Does each change usually make a shape look heavier or lighter?", buckets:["Heavier","Lighter"], items:[
-      {t:"Making it darker", b:0, why:"Darker things carry more weight."},
-      {t:"Making it smaller", b:1, why:"Smaller things weigh less."},
-      {t:"Giving it a strong, saturated red", b:0, why:"Strong color pulls the eye."},
-      {t:"Placing it alone in empty space", b:0, why:"Isolation makes an element stand out."},
-      {t:"Making it pale and close to the background color", b:1, why:"Low contrast reduces weight."},
-      {t:"Filling it with fine detail", b:0, why:"Busy areas attract the eye."}
+      {t:"Making it darker", b:0, why:"Dark things usually look heavier than light ones."},
+      {t:"Making it smaller", b:1, why:"A smaller shape usually looks lighter than a big one."},
+      {t:"Giving it a strong, saturated red", b:0, why:"A strong, saturated red pulls the eye, so the shape looks heavier."},
+      {t:"Placing it alone in empty space", b:0, why:"A shape that stands alone gets all the attention, so it looks heavier."},
+      {t:"Making it pale and close to the background color", b:1, why:"The shape hardly differs from the background, so it looks lighter."},
+      {t:"Filling it with fine detail", b:0, why:"Areas with a lot of detail attract the eye, so they look heavier."}
     ]},
     {id:"d1u3-l4-x3", after:3, type:"mcq", q:"A poster has a large, pale photo on the left half. The right half feels empty and the poster tips to the left. What is the best fix?", options:[
-      {t:"Add a smaller, darker block of text on the right, toward the edge", ok:true, why:"A smaller dark element far from the center can balance a big pale one."},
-      {t:"Make the photo even larger", why:"That adds more weight to the heavy side."},
-      {t:"Add a pale, thin line on the right", why:"A thin pale line has too little weight."},
-      {t:"Move the photo to the right half of the poster and leave the left side completely empty", why:"That only moves the problem to the other side."}
+      {t:"Add a smaller, darker block of text on the right, toward the edge", ok:true, why:"A small, dark element far from the center can balance a big, pale one."},
+      {t:"Make the photo even larger", why:"A larger photo makes the left side even heavier, and that side is too heavy already."},
+      {t:"Add a pale, thin line on the right", why:"A thin, pale line has too little weight to balance the photo."},
+      {t:"Move the photo to the right half of the poster and leave the left side completely empty", why:"The poster would tip to the right instead, so you’d have the same problem on the other side."}
     ]},
     {id:"d1u3-l4-x4", after:4, type:"match", q:"Match each design to its kind of balance.", pairs:[
-      ["A wedding invitation with everything centered","Symmetrical","Each side mirrors the other."],
-      ["A poster with a big photo on the left and a small dark text block on the right","Asymmetrical","Different sides, balanced weights."],
-      ["A round seal with stars spaced evenly around a center","Radial","Elements spread out from the center."]
+      ["A wedding invitation with everything centered","Symmetrical","With everything centered, the left side mirrors the right side."],
+      ["A poster with a big photo on the left and a small dark text block on the right","Asymmetrical","The two sides are different, but the small dark text balances the big photo."],
+      ["A round seal with stars spaced evenly around a center","Radial","The stars are spread out around the center of the seal, so the balance is radial."]
     ]},
     {id:"d1u3-l4-x5", after:5, type:"mcq", q:"Which kind of balance is usually the best starting point for a notice about a memorial gathering?", options:[
-      {t:"Symmetrical, because it feels calm, formal and respectful", ok:true, why:"The feeling suits the occasion."},
-      {t:"Off-balance, with everything in one corner", why:"Deliberate tension would feel wrong for most memorial notices."},
-      {t:"Radial, with words spinning around a center", why:"Radial balance feels celebratory and busy for this job."},
-      {t:"Asymmetrical with diagonal shapes, to feel energetic and full of movement", why:"Energy and movement don’t suit most memorial notices."}
+      {t:"Symmetrical, because it feels calm, formal and respectful", ok:true, why:"A memorial is a calm and serious occasion, and a symmetrical design feels like that too."},
+      {t:"Off-balance, with everything in one corner", why:"An off-balance design feels tense, and that would be wrong for most memorial notices."},
+      {t:"Radial, with words spinning around a center", why:"Radial balance would feel busy and festive on a memorial notice."},
+      {t:"Asymmetrical with diagonal shapes, to feel energetic and full of movement", why:"Most memorial notices should feel quiet, so energy and movement don’t suit them."}
     ]},
     {id:"d1u3-l4-x6", after:6, type:"mcq", q:"What is the most accurate description of the rule of thirds?", options:[
-      {t:"A scientific law that every good picture follows", why:"Many good pictures ignore it."},
-      {t:"A useful habit for placing a focal point off-center", ok:true, why:"It is a guideline from painting and photography."},
-      {t:"A rule that text must take up exactly one third of the page", why:"It is about where to place things, not how much space text takes."},
-      {t:"A printing rule about cutting paper into three equal parts", why:"It is a composition guide, not a printing rule."}
+      {t:"A scientific law that every good picture follows", why:"The rule of thirds isn’t a law. Many good pictures ignore it."},
+      {t:"A useful habit for placing a focal point off-center", ok:true, why:"The rule of thirds is a guideline from painting and photography, and you can break it."},
+      {t:"A rule that text must take up exactly one third of the page", why:"The rule of thirds tells you where to place things, not how much space the text takes."},
+      {t:"A printing rule about cutting paper into three equal parts", why:"The rule of thirds helps you compose a picture. It has nothing to do with cutting paper."}
     ]},
     {id:"d1u3-l4-x7", after:8, type:"mcq", q:"When does putting all the weight in one corner on purpose make sense?", options:[
-      {t:"For a clear, calm bus schedule", why:"A schedule needs calm and order."},
-      {t:"When the design should feel tense, as in a poster about stress", ok:true, why:"Imbalance can express the message when the feeling is part of it."},
-      {t:"Whenever the designer runs out of time", why:"Imbalance should be a choice, not an accident."},
-      {t:"Never, because every design must be perfectly balanced, whatever its message", why:"Deliberate imbalance is a valid tool when it fits the message."}
+      {t:"For a clear, calm bus schedule", why:"People need to find a time quickly, so a bus schedule should be calm and orderly."},
+      {t:"When the design should feel tense, as in a poster about stress", ok:true, why:"A poster about stress should feel tense, and an off-balance design helps people feel it."},
+      {t:"Whenever the designer runs out of time", why:"Imbalance only makes sense if you choose it for a reason, not if it happens by accident."},
+      {t:"Never, because every design must be perfectly balanced, whatever its message", why:"A design can be off balance on purpose if that fits its message."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -797,55 +797,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l5-x1", after:0, type:"mcq", q:"In this lesson, what does **contrast** mean?", options:[
-      {t:"Only the brightness difference between text and its background", why:"That is value contrast, one kind. Here contrast means any clear difference."},
-      {t:"Any clear difference between elements, such as size or shape", ok:true, why:"Contrast is difference of any kind."},
-      {t:"Making every element on the page the same, so the design looks tidy", why:"That is the opposite of contrast."},
-      {t:"A setting on a computer screen", why:"Screens have a contrast setting, but that is not the design principle."}
+      {t:"Only the brightness difference between text and its background", why:"The brightness difference is called value contrast, and it’s only one kind. In this lesson, contrast is wider than that."},
+      {t:"Any clear difference between elements, such as size or shape", ok:true, why:"Two elements can differ in size, shape, color or anything else you can see, and all of that is contrast."},
+      {t:"Making every element on the page the same, so the design looks tidy", why:"If every element looks the same, there’s no contrast at all."},
+      {t:"A setting on a computer screen", why:"Many screens do have a contrast setting, but the lesson is about a design principle."}
     ]},
     {id:"d1u3-l5-x2", after:1, type:"match", q:"Match each example to its kind of contrast.", pairs:[
-      ["One orange button on a gray-blue screen","Color","The hue is different."],
-      ["A word set in bold inside a normal paragraph","Weight","The letter strokes are thicker."],
-      ["One line of text alone in a big empty area","Isolation","Empty space around it makes it stand out."],
-      ["A tilted word among level lines of text","Direction","Its angle is different."],
-      ["A huge title over small body text","Size","The scale is very different."]
+      ["One orange button on a gray-blue screen","Color","The orange button has a different hue from the gray-blue screen."],
+      ["A word set in bold inside a normal paragraph","Weight","Bold letters have thicker strokes than the rest of the paragraph."],
+      ["One line of text alone in a big empty area","Isolation","The line of text stands out because there’s only empty space around it."],
+      ["A tilted word among level lines of text","Direction","The tilted word sits at a different angle from the level lines."],
+      ["A huge title over small body text","Size","The title is much bigger than the body text."]
     ]},
     {id:"d1u3-l5-x3", after:2, type:"mcq", q:"A flyer puts the title, the date, the price, the address, the phone number and the website all in bold red capitals. What is the result?", options:[
-      {t:"Every fact stands out equally well", why:"When all are emphasized, none stands out."},
-      {t:"There is no focal point, and readers don’t know where to look", ok:true, why:"Emphasis works only by difference."},
-      {t:"The flyer becomes calm, orderly and easy to scan from far away", why:"Six loud lines make it noisy, not calm."},
-      {t:"The website becomes the focal point", why:"Nothing makes the website different from the rest."}
+      {t:"Every fact stands out equally well", why:"When everything is emphasized, nothing stands out."},
+      {t:"There is no focal point, and readers don’t know where to look", ok:true, why:"Emphasis only works when something is different from the rest, and here all six facts look the same."},
+      {t:"The flyer becomes calm, orderly and easy to scan from far away", why:"Six lines in bold red capitals make the flyer loud, not calm."},
+      {t:"The website becomes the focal point", why:"The website looks just like the other facts, so nobody’s eye goes there first."}
     ]},
     {id:"d1u3-l5-x4", after:4, type:"mcq", q:"In the odd-one-out test, a tester took a long time to find a square that was only slightly larger than the others. What is the lesson?", options:[
-      {t:"Size contrast never works", why:"Size works well when the difference is large."},
-      {t:"Small differences are weak; make the difference large and clear", ok:true, why:"A timid difference is easy to miss."},
-      {t:"The tester wasn’t paying attention, so the result tells you nothing", why:"Slow finding is a common, useful result."},
-      {t:"Use a different shape for every item in the grid", why:"Then nothing would stand out at all."}
+      {t:"Size contrast never works", why:"Size contrast works well when the difference is large."},
+      {t:"Small differences are weak; make the difference large and clear", ok:true, why:"A square that’s only slightly larger is easy to miss."},
+      {t:"The tester wasn’t paying attention, so the result tells you nothing", why:"The slow search does tell you something. Testers often take long, and that’s a useful result."},
+      {t:"Use a different shape for every item in the grid", why:"If every item had a different shape, nothing would stand out at all."}
     ]},
     {id:"d1u3-l5-x5", after:5, type:"mcq", q:"A report’s headings are 13 pt and its body text is 12 pt, in the same weight and color. What is the best change?", options:[
-      {t:"Make the headings clearly larger and bolder, and add space above them", ok:true, why:"Strong contrast in two or three ways makes headings obvious."},
-      {t:"Make the headings 12.5 pt", why:"That makes the difference even smaller."},
-      {t:"Underline every heading and color it red, and also put it in italic capital letters", why:"Piling on emphasis looks like shouting."},
-      {t:"Keep it as it is, because subtle is always elegant", why:"A one-point difference looks like a mistake, not a choice."}
+      {t:"Make the headings clearly larger and bolder, and add space above them", ok:true, why:"With a strong contrast in two or three ways, anyone can see what is a heading."},
+      {t:"Make the headings 12.5 pt", why:"At 12.5 pt, the headings would be even closer to the 12 pt body text."},
+      {t:"Underline every heading and color it red, and also put it in italic capital letters", why:"So much emphasis at once looks like shouting."},
+      {t:"Keep it as it is, because subtle is always elegant", why:"With only one point of difference, the headings look like a mistake, not a choice."}
     ]},
     {id:"d1u3-l5-x6", after:6, type:"mcq", q:"An online form shows required fields only by making their labels red. What does WCAG 2.2 say about this?", options:[
-      {t:"It is fine if the red is bright enough", why:"The problem is using color as the only signal, however bright."},
-      {t:"Color can’t be the only signal; add a word or a symbol", ok:true, why:"This is Success Criterion 1.4.1, Use of Color. Add a word or a symbol, such as “required” or a star with a note."},
-      {t:"Required fields must always be green", why:"WCAG doesn’t set colors for this."},
-      {t:"WCAG has no rules about forms", why:"Several WCAG rules apply to forms, including this one."}
+      {t:"It is fine if the red is bright enough", why:"Even a very bright red is still only a color, and here color is the only signal."},
+      {t:"Color can’t be the only signal; add a word or a symbol", ok:true, why:"This rule is Success Criterion 1.4.1, Use of Color. You could add the word “required”, or a star with a note."},
+      {t:"Required fields must always be green", why:"WCAG doesn’t say which colors you must use for required fields."},
+      {t:"WCAG has no rules about forms", why:"Several WCAG rules apply to forms, and one of them is about this problem."}
     ]},
     {id:"d1u3-l5-x7", after:6, type:"sort", q:"Is each one good emphasis, or too much?", buckets:["Good emphasis","Too much"], items:[
-      {t:"One key date in bold", b:0, why:"One clear emphasis does its job."},
+      {t:"One key date in bold", b:0, why:"Only one thing is in bold, so the date is easy to find."},
       {t:"A whole paragraph in capital letters", b:1, why:"Long text in capitals is hard to read and feels like shouting."},
-      {t:"One word in bold, italic, underlined and red", b:1, why:"Four signals at once is shouting."},
-      {t:"One strong color for the main button only", b:0, why:"The color marks the main action."},
-      {t:"Three different highlight colors on one page", b:1, why:"Readers can’t tell which color matters."},
-      {t:"A larger size for the title only", b:0, why:"It uses size contrast on the most important element only."}
+      {t:"One word in bold, italic, underlined and red", b:1, why:"Bold, italic, underlined and red are four signals for one word, and that feels like shouting."},
+      {t:"One strong color for the main button only", b:0, why:"Only the main button has the strong color, so people see the main action at once."},
+      {t:"Three different highlight colors on one page", b:1, why:"With three highlight colors, readers can’t tell which one matters."},
+      {t:"A larger size for the title only", b:0, why:"The title is the most important element, and it’s the only one that is larger."}
     ]},
     {id:"d1u3-l5-x8", after:10, type:"mcq", q:"A dark teal button with white text is on a white page. Which two contrast checks are most useful?", options:[
-      {t:"The text on the button (4.5:1), and the button on the page (3:1)", ok:true, why:"WCAG requires 4.5:1 for the text. A 3:1 button shape is not always required, but it helps people see the button."},
-      {t:"Only the white text against the white page around the button", why:"The text is on the button, not on the page."},
-      {t:"The button’s color must be red or green", why:"WCAG doesn’t require any particular colors."},
-      {t:"None, because buttons are images", why:"Buttons are parts of the interface, and contrast rules apply to them."}
+      {t:"The text on the button (4.5:1), and the button on the page (3:1)", ok:true, why:"WCAG requires 4.5:1 for the text on the button. It doesn’t always require 3:1 for the button’s shape, but that contrast helps people see the button."},
+      {t:"Only the white text against the white page around the button", why:"The white text sits on the button, so its contrast with the page doesn’t matter."},
+      {t:"The button’s color must be red or green", why:"WCAG doesn’t require any particular colors for buttons."},
+      {t:"None, because buttons are images", why:"A button is part of the interface, and contrast rules apply to it."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -954,54 +954,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l6-x1", after:0, type:"mcq", q:"What is visual hierarchy?", options:[
-      {t:"A list of the most famous designers", why:"Hierarchy is about a design’s order of reading, not about people."},
-      {t:"The order in which people notice and read the parts of a design", ok:true, why:"The designer decides the order and makes it visible."},
-      {t:"Putting the most important text at the very bottom of the page, where it is read last", why:"Position helps, but hierarchy means a clear order, usually most important first."},
-      {t:"Using as many font sizes as possible", why:"Too many sizes blur the order."}
+      {t:"A list of the most famous designers", why:"Visual hierarchy is about the parts of a design, not about people."},
+      {t:"The order in which people notice and read the parts of a design", ok:true, why:"The designer decides what people should see first, second and third, and makes that order visible."},
+      {t:"Putting the most important text at the very bottom of the page, where it is read last", why:"Text at the very bottom is easy to miss. A design usually starts with the most important part."},
+      {t:"Using as many font sizes as possible", why:"With too many sizes, people can’t see which part comes first."}
     ]},
     {id:"d1u3-l6-x2", after:0, type:"order", q:"For a typical concert poster, put these in a sensible order of hierarchy, from first seen to last.", items:[
-      {t:"The band’s name", why:"It is what most people decide on."},
-      {t:"The date and the place", why:"People who are interested need these next."},
-      {t:"Ticket price and website", why:"These are useful for people who stop and read."},
-      {t:"Sponsors’ logos", why:"They are usually the least important part for the reader."}
+      {t:"The band’s name", why:"Most people decide by the band whether the concert interests them."},
+      {t:"The date and the place", why:"If you like the band, you next want to know when and where it plays."},
+      {t:"Ticket price and website", why:"The price and the website are useful for people who have stopped to read more."},
+      {t:"Sponsors’ logos", why:"The logos are usually the least important part for the reader."}
     ]},
     {id:"d1u3-l6-x3", after:1, type:"mcq", q:"On a poster, the date is lost among the small details. You want it at level 2, but not bigger than the title. What is the best change?", options:[
-      {t:"Make it bold, a bit larger, and move it under the title", ok:true, why:"Weight, size, position and space together lift it one level."},
-      {t:"Make it larger than the title", why:"That would make it level 1, not level 2."},
-      {t:"Put it in a new decorative typeface", why:"A new typeface adds noise without making the order clear."},
-      {t:"Underline it, put it in red italic, and add a star", why:"Piling on emphasis looks like shouting."}
+      {t:"Make it bold, a bit larger, and move it under the title", ok:true, why:"Weight, size, position and space work together here, and they lift the date by one level."},
+      {t:"Make it larger than the title", why:"If the date is larger than the title, it moves up to level 1, and you want it at level 2."},
+      {t:"Put it in a new decorative typeface", why:"A new typeface adds noise, and people still can’t see how important the date is."},
+      {t:"Underline it, put it in red italic, and add a star", why:"So much emphasis on one line looks like shouting."}
     ]},
     {id:"d1u3-l6-x4", after:2, type:"mcq", q:"What does the squint test show you?", options:[
-      {t:"Whether the spelling is correct", why:"When you squint, you can’t read the words."},
-      {t:"Which shapes and areas stand out when the words can’t be read", ok:true, why:"It reveals the real entry point and levels."},
-      {t:"The exact contrast ratio of the text", why:"Use a contrast checker for exact numbers."},
-      {t:"Whether the poster will print well on the paper you have chosen", why:"Printing needs other checks, such as resolution and bleed."}
+      {t:"Whether the spelling is correct", why:"When you squint, the letters blur, so you can’t check the spelling."},
+      {t:"Which shapes and areas stand out when the words can’t be read", ok:true, why:"With blurred words, you see where the eye really enters the design and which levels it has."},
+      {t:"The exact contrast ratio of the text", why:"Squinting can’t give you a number. For the exact ratio, use a contrast checker."},
+      {t:"Whether the poster will print well on the paper you have chosen", why:"For printing, you need other checks, such as resolution and bleed."}
     ]},
     {id:"d1u3-l6-x5", after:5, type:"mcq", q:"Which statement about the F-pattern is most accurate?", options:[
-      {t:"It is the best layout, so every web page should be designed in an F shape", why:"The F-pattern is a scanning habit, not a layout to copy."},
-      {t:"A scanning habit, seen mainly on pages without clear headings", ok:true, why:"It appears mostly on poorly formatted text that people skim in a hurry. Good hierarchy gives scanners better paths."},
-      {t:"It is a rule of Swiss Style typography", why:"It comes from eye-tracking studies of web pages."},
-      {t:"It shows that nobody reads anything online", why:"People do read, especially once something catches them."}
+      {t:"It is the best layout, so every web page should be designed in an F shape", why:"The F-pattern describes how some people scan a page. It isn’t a layout to copy."},
+      {t:"A scanning habit, seen mainly on pages without clear headings", ok:true, why:"You mostly see it when people skim poorly formatted text in a hurry. A good hierarchy gives them better paths."},
+      {t:"It is a rule of Swiss Style typography", why:"The F-pattern wasn’t invented by a design style. Researchers found it in eye-tracking studies of web pages."},
+      {t:"It shows that nobody reads anything online", why:"People do read online, especially once something has caught their attention."}
     ]},
     {id:"d1u3-l6-x6", after:5, type:"mcq", q:"A poster is entirely in Arabic. Where is the reader’s entry point most likely to be, if nothing else stands out?", options:[
       {t:"Near the top right", ok:true, why:"Arabic is read from right to left, so readers usually start at the right."},
-      {t:"Near the bottom left", why:"That is usually where readers finish, not start."},
-      {t:"Always in the exact center", why:"The center works only if something there stands out."},
-      {t:"Near the top left, as in every language in the world", why:"Reading direction depends on the language."}
+      {t:"Near the bottom left", why:"The bottom left is usually where readers of Arabic finish, not where they start."},
+      {t:"Always in the exact center", why:"The center is the entry point only if something there stands out, and here nothing does."},
+      {t:"Near the top left, as in every language in the world", why:"Not every language starts at the top left. Reading direction depends on the language."}
     ]},
     {id:"d1u3-l6-x7", after:7, type:"sort", q:"For the Riverside Clean-up Day poster, which level does each fact belong to?", buckets:["Level 1","Level 2","Level 3"], items:[
-      {t:"Riverside Clean-up Day", b:0, why:"It says what the event is."},
-      {t:"Saturday, September 19 · 9 a.m. to noon", b:1, why:"People need the when to come."},
-      {t:"Meet at the boathouse, River Road", b:1, why:"People need the where to come."},
-      {t:"Gloves, bags and grabbers provided", b:2, why:"A useful detail for people who stop."},
-      {t:"Organized by Friends of the River", b:2, why:"It gives credit to the organizer, and credit is rarely above level 3."},
-      {t:"Children welcome with an adult", b:2, why:"A detail for people who are already interested."}
+      {t:"Riverside Clean-up Day", b:0, why:"The name tells people what the event is, so it comes first."},
+      {t:"Saturday, September 19 · 9 a.m. to noon", b:1, why:"People can only come if they know when it is."},
+      {t:"Meet at the boathouse, River Road", b:1, why:"People can only come if they know where to meet."},
+      {t:"Gloves, bags and grabbers provided", b:2, why:"It’s a useful detail for people who have already stopped to read."},
+      {t:"Organized by Friends of the River", b:2, why:"This line gives credit to the organizer, and a credit is rarely above level 3."},
+      {t:"Children welcome with an adult", b:2, why:"Families who are already interested will look for this detail."}
     ]},
     {id:"d1u3-l6-x8", after:9, type:"mcq", q:"Your poster uses six different text sizes, and testers remember different things. What should you try first?", options:[
-      {t:"Reduce to three sizes, with clear steps between them", ok:true, why:"Fewer, clearer levels make the order obvious."},
-      {t:"Add a seventh size for the most important line", why:"More sizes make the order harder to see."},
-      {t:"Make all the text the same size", why:"Then there would be no hierarchy at all."},
-      {t:"Ask different testers until someone remembers the right things", why:"The design should work for most people, not a lucky few."}
+      {t:"Reduce to three sizes, with clear steps between them", ok:true, why:"When there are fewer sizes and the steps between them are clear, the order is easy to see."},
+      {t:"Add a seventh size for the most important line", why:"Another size would make the order even harder to see."},
+      {t:"Make all the text the same size", why:"If all the text had the same size, there would be no hierarchy at all."},
+      {t:"Ask different testers until someone remembers the right things", why:"Your design should work for most people, not only for a few lucky testers."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1124,56 +1124,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l7-x1", after:0, type:"mcq", q:"What does alignment do in a design?", options:[
-      {t:"It makes every element the same size", why:"Alignment is about position, not size."},
-      {t:"It lines up edges or centers on shared lines", ok:true, why:"Shared lines make a layout look planned."},
-      {t:"It puts everything in the exact center of the page", why:"Centering is one kind of alignment, but not the only one."},
-      {t:"It adds a frame or border around each element", why:"Frames are lines or shapes, not alignment."}
+      {t:"It makes every element the same size", why:"Alignment is about where things are, not how big they are."},
+      {t:"It lines up edges or centers on shared lines", ok:true, why:"When edges or centers share a line, a layout looks planned."},
+      {t:"It puts everything in the exact center of the page", why:"Centering is one kind of alignment, but there are others."},
+      {t:"It adds a frame or border around each element", why:"A frame is made of lines or shapes. It isn’t alignment."}
     ]},
     {id:"d1u3-l7-x2", after:2, type:"mcq", q:"A flyer has a centered title, a left-aligned paragraph, a right-aligned date and a logo placed in the middle of the right side. What is the main problem?", options:[
-      {t:"Too many alignments, so nothing shares a line", ok:true, why:"Each choice may be fine alone, but together there is no order."},
-      {t:"The title should be in capital letters so that people can see it from far away", why:"Capitals don’t fix scattered alignment."},
-      {t:"The logo should be bigger", why:"Size isn’t the problem; position is."},
-      {t:"Nothing: mixing alignments always looks lively", why:"Mixing by accident looks messy, not lively."}
+      {t:"Too many alignments, so nothing shares a line", ok:true, why:"Each choice might be fine alone, but together they leave the flyer without any order."},
+      {t:"The title should be in capital letters so that people can see it from far away", why:"Capitals might be easier to see, but the parts of the flyer would still be scattered."},
+      {t:"The logo should be bigger", why:"The logo’s size isn’t the problem. Look at where things are placed."},
+      {t:"Nothing: mixing alignments always looks lively", why:"When alignments are mixed by accident, the flyer looks messy, not lively."}
     ]},
     {id:"d1u3-l7-x3", after:1, type:"mcq", q:"For a long paragraph in English, which alignment usually gives the easiest reading?", options:[
-      {t:"Centered", why:"Each line starts in a different place, so the eye must search."},
-      {t:"Flush left", ok:true, why:"Every line starts on the same edge, so the eye returns easily."},
-      {t:"Flush right", why:"Each line starts in a different place in a left-to-right language."},
-      {t:"Each line aligned differently, for interest", why:"That makes reading very hard."}
+      {t:"Centered", why:"In centered text, each line starts in a different place, so your eye has to search for it."},
+      {t:"Flush left", ok:true, why:"Every line starts at the same edge, so your eye finds the next one easily."},
+      {t:"Flush right", why:"English is read from left to right. In flush right text, each line starts in a different place."},
+      {t:"Each line aligned differently, for interest", why:"If every line is aligned differently, the paragraph is very hard to read."}
     ]},
     {id:"d1u3-l7-x4", after:3, type:"mcq", q:"A play triangle is centered in a round button by its box, but it looks too far to the left. What should you do?", options:[
       {t:"Nudge it a little to the right, toward its point", ok:true, why:"This is optical alignment. Most of the triangle’s area is near its flat side, so centering its box makes it look too far left."},
-      {t:"Leave it, because the numbers say it is centered", why:"People see the design, not the numbers."},
-      {t:"Make the button square instead of round", why:"The triangle would still look off-center."},
-      {t:"Replace the triangle with the word “Play”", why:"The symbol is fine; it just needs nudging."}
+      {t:"Leave it, because the numbers say it is centered", why:"The numbers may be right, but people see the button, and to them it looks wrong."},
+      {t:"Make the button square instead of round", why:"In a square button, the triangle would still look off-center."},
+      {t:"Replace the triangle with the word “Play”", why:"The triangle is a good symbol for “play”. Only its position looks wrong."}
     ]},
     {id:"d1u3-l7-x5", after:6, type:"mcq", q:"On a paper form, the label “Phone” is exactly halfway between the phone box and the email box. What is the problem?", options:[
-      {t:"People can’t tell which box the label belongs to", ok:true, why:"This breaks proximity. A label must be clearly closer to its own box than to any other."},
-      {t:"The label should be in capital letters so that it stands out more clearly from the boxes", why:"Capitals don’t solve the grouping problem."},
-      {t:"The boxes should be larger", why:"Box size doesn’t fix which label belongs where."},
-      {t:"There is no problem, because people can guess", why:"Guessing causes errors on forms."}
+      {t:"People can’t tell which box the label belongs to", ok:true, why:"The spacing breaks the rule of proximity. A label must be clearly closer to its own box than to any other."},
+      {t:"The label should be in capital letters so that it stands out more clearly from the boxes", why:"Even in capitals, the label would still be halfway between the two boxes."},
+      {t:"The boxes should be larger", why:"With larger boxes, people still couldn’t tell where the label belongs."},
+      {t:"There is no problem, because people can guess", why:"When people have to guess on a form, they make mistakes."}
     ]},
     {id:"d1u3-l7-x6", after:7, type:"mcq", q:"How should the space around a heading be set?", options:[
-      {t:"Equal space above and below it", why:"Then the heading floats between two paragraphs."},
-      {t:"More space above it than below it", ok:true, why:"The heading then joins the text it introduces."},
-      {t:"More space below it than above it", why:"That attaches the heading to the paragraph before it."},
-      {t:"No space at all on either side, so the page holds more text", why:"Without space the heading doesn’t stand out as a heading."}
+      {t:"Equal space above and below it", why:"With equal space, the heading floats between two paragraphs."},
+      {t:"More space above it than below it", ok:true, why:"The heading is then close to the text that it introduces."},
+      {t:"More space below it than above it", why:"With more space below, the heading looks as if it belonged to the paragraph before it."},
+      {t:"No space at all on either side, so the page holds more text", why:"Without any space, people don’t see at once that the line is a heading."}
     ]},
     {id:"d1u3-l7-x7", after:7, type:"spot", q:"Tap the parts of this business card description that break alignment or proximity.", ask:"a problem", parts:[
-      "The name and job title are ",{t:"close together at the top left", flag:false, why:"That is a good group."},
-      ". The phone number is ",{t:"at the top right, away from the email", flag:true, why:"Contact details belong together."},
-      ". The address ",{t:"starts on the same left edge as the name", flag:false, why:"A shared edge is good."},
-      ", but the email is ",{t:"centered at the bottom", flag:true, why:"A centered line breaks the left alignment."},
-      ". There is ",{t:"a clear gap between the two groups", flag:false, why:"That gap shows the groups."},
+      "The name and job title are ",{t:"close together at the top left", flag:false, why:"These parts are close together, so they make a good group."},
+      ". The phone number is ",{t:"at the top right, away from the email", flag:true, why:"The phone number and the email are both contact details, so they belong together."},
+      ". The address ",{t:"starts on the same left edge as the name", flag:false, why:"It’s good when two parts of the card start on the same edge."},
+      ", but the email is ",{t:"centered at the bottom", flag:true, why:"The rest of the card is aligned on the left, and a centered line breaks that."},
+      ". There is ",{t:"a clear gap between the two groups", flag:false, why:"The clear gap helps people see that there are two groups."},
       "."
     ]},
     {id:"d1u3-l7-x8", after:9, type:"sort", q:"Does each one use proximity well or badly?", buckets:["Well","Badly"], items:[
-      {t:"A caption right under its photo", b:0, why:"The caption clearly belongs to the photo."},
-      {t:"An event’s date in one corner and its time in another", b:1, why:"Facts that belong together are split."},
-      {t:"Phone and email in one block", b:0, why:"All the contact details are together."},
-      {t:"Every item on a long menu the same distance apart", b:1, why:"Equal gaps hide the groups."},
-      {t:"The ingredients of a recipe in one list", b:0, why:"Related items form one group."},
-      {t:"A price at the far side of the page with nothing leading to it", b:1, why:"The price is far from its dish; a line of dots would help."}
+      {t:"A caption right under its photo", b:0, why:"The caption is close to its photo, so it’s clear that they belong together."},
+      {t:"An event’s date in one corner and its time in another", b:1, why:"The date and the time belong together, but here they’re in different corners."},
+      {t:"Phone and email in one block", b:0, why:"All the contact details are in one place, so they’re easy to find."},
+      {t:"Every item on a long menu the same distance apart", b:1, why:"If all the gaps are equal, people can’t see which dishes form a group."},
+      {t:"The ingredients of a recipe in one list", b:0, why:"The ingredients belong together, and one list shows them as a group."},
+      {t:"A price at the far side of the page with nothing leading to it", b:1, why:"The price is far from its dish. A line of dots between them would help."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1292,48 +1292,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l8-x1", after:0, type:"mcq", q:"Why does a transit company use the same colors, typeface and shapes on every sign?", options:[
-      {t:"To save money on paint", why:"Cost isn’t the main reason; recognition is."},
-      {t:"So people recognize every sign as part of one system", ok:true, why:"Repetition connects separate things and helps people learn."},
-      {t:"Because laws require every sign in the world to look the same", why:"Sign systems differ between companies and countries."},
-      {t:"So the signs are harder to copy", why:"Repetition is about recognition and learning, not copying."}
+      {t:"To save money on paint", why:"Saving money isn’t the main reason. Think about what the signs do for passengers."},
+      {t:"So people recognize every sign as part of one system", ok:true, why:"When signs repeat the same look, people see that they belong together, and they learn the system faster."},
+      {t:"Because laws require every sign in the world to look the same", why:"There’s no such law. Sign systems differ between companies and countries."},
+      {t:"So the signs are harder to copy", why:"The company repeats its design to help passengers, not to stop people from copying the signs."}
     ]},
     {id:"d1u3-l8-x2", after:1, type:"match", q:"Match each rhythm to an example.", pairs:[
-      ["Regular","Fence posts the same distance apart","The same element repeats with the same spacing."],
-      ["Alternating","A striped awning in two colors","Two elements take turns."],
-      ["Progressive","Circles that grow from small to large across a poster","Each step grows."],
-      ["Flowing","Dots that follow the curve of a wave","The repeats follow a curve."]
+      ["Regular","Fence posts the same distance apart","The same post repeats, and the space between the posts never changes."],
+      ["Alternating","A striped awning in two colors","The two colors take turns across the awning."],
+      ["Progressive","Circles that grow from small to large across a poster","Each circle is bigger than the one before it."],
+      ["Flowing","Dots that follow the curve of a wave","The dots repeat along the curve of the wave."]
     ]},
     {id:"d1u3-l8-x3", after:1, type:"mcq", q:"In kente cloth, narrow woven strips with blocks of pattern are sewn side by side. Which principles does this show most clearly?", options:[
-      {t:"Repetition and rhythm", ok:true, why:"Repeated blocks across the strips create a rhythm over the whole cloth."},
-      {t:"Figure–ground reversal, like a vase that can also be seen as two faces", why:"Kente is not mainly about figure and ground swapping."},
-      {t:"Radial balance", why:"The pattern runs in strips, not out from a center."},
-      {t:"Optical alignment", why:"Optical alignment is about small adjustments by eye."}
+      {t:"Repetition and rhythm", ok:true, why:"The blocks of pattern repeat from strip to strip, and that creates a rhythm over the whole cloth."},
+      {t:"Figure–ground reversal, like a vase that can also be seen as two faces", why:"Kente isn’t mainly about figure and ground trading places. Look at what happens from strip to strip."},
+      {t:"Radial balance", why:"In kente, the pattern runs in strips. It doesn’t spread out from a center."},
+      {t:"Optical alignment", why:"Optical alignment means moving something a little until it looks right to the eye."}
     ]},
     {id:"d1u3-l8-x4", after:4, type:"mcq", q:"Which description fits “unity with variety”?", options:[
-      {t:"Nine identical squares in a grid", why:"That is unity with no variety: monotony."},
-      {t:"Circles of several sizes in one color, with one accent", ok:true, why:"It is one family of shapes, varied in size, with one break."},
-      {t:"A circle, a triangle, a wavy line and a star, each in a different color and at a different angle", why:"Nothing is shared, so it is chaotic."},
-      {t:"A blank page", why:"A blank page has neither unity nor variety to judge."}
+      {t:"Nine identical squares in a grid", why:"Nine identical squares have unity but no variety, so the result is monotony."},
+      {t:"Circles of several sizes in one color, with one accent", ok:true, why:"All the circles belong to one family, their sizes vary, and one accent breaks the pattern."},
+      {t:"A circle, a triangle, a wavy line and a star, each in a different color and at a different angle", why:"These four shapes have nothing in common, so together they look chaotic."},
+      {t:"A blank page", why:"A blank page has nothing on it, so you can’t judge its unity or its variety."}
     ]},
     {id:"d1u3-l8-x5", after:5, type:"sort", q:"Does each choice help a slide deck feel unified, or break its unity?", buckets:["Helps unity","Breaks unity"], items:[
-      {t:"The same typeface for every heading", b:0, why:"Repeated type ties the slides together."},
-      {t:"A new color for each slide’s title", b:1, why:"Changing color every time removes a shared feature."},
-      {t:"The same margins on every slide", b:0, why:"Consistent spacing is a quiet kind of repetition."},
-      {t:"Photos in three different filter styles", b:1, why:"Mixed image styles look like different sources."},
-      {t:"Rounded corners on every box and button", b:0, why:"A repeated shape detail unifies."},
-      {t:"Five different typefaces", b:1, why:"Too many typefaces look chaotic."}
+      {t:"The same typeface for every heading", b:0, why:"When every heading has the same typeface, the slides look like one family."},
+      {t:"A new color for each slide’s title", b:1, why:"If the title color changes on each slide, the slides have one less thing in common."},
+      {t:"The same margins on every slide", b:0, why:"The margins are repeated on every slide too, and that holds the deck together."},
+      {t:"Photos in three different filter styles", b:1, why:"With three filter styles, the photos look as if they came from different sources."},
+      {t:"Rounded corners on every box and button", b:0, why:"The rounded corners are a small detail, but they repeat everywhere and tie the slides together."},
+      {t:"Five different typefaces", b:1, why:"A deck with five typefaces looks chaotic."}
     ]},
     {id:"d1u3-l8-x6", after:5, type:"mcq", q:"In an app’s menu bar, four icons are gray and one is orange, showing the page you are on. Which idea is this?", options:[
-      {t:"Breaking a repetition to emphasize one item", ok:true, why:"The repeated gray makes the one orange icon stand out."},
-      {t:"Radial balance", why:"The icons are in a row, not around a center."},
-      {t:"Progressive rhythm", why:"Nothing grows or shrinks across the row."},
-      {t:"A mistake in the design system that should be fixed in the next update", why:"It is a deliberate signal, used in many apps."}
+      {t:"Breaking a repetition to emphasize one item", ok:true, why:"Four icons repeat the same gray, so the single orange one stands out."},
+      {t:"Radial balance", why:"The icons are in a row. They aren’t arranged around a center."},
+      {t:"Progressive rhythm", why:"Nothing grows or shrinks from one icon to the next."},
+      {t:"A mistake in the design system that should be fixed in the next update", why:"The orange icon is there on purpose. Many apps use this signal."}
     ]},
     {id:"d1u3-l8-x7", after:7, type:"mcq", q:"While studying a café’s cup, bag and menu, you find that the menu uses a different typeface from everything else, for no clear reason. What is the most useful way to describe this?", options:[
-      {t:"An accidental break that weakens the system", ok:true, why:"It doesn’t point at anything; it just breaks the repetition."},
-      {t:"A clever use of emphasis", why:"Emphasis would point at something important; this doesn’t."},
-      {t:"Proof that the café has no design at all, so the cup and bag must be accidents too", why:"The other items show a system; one break doesn’t erase it."},
-      {t:"Progressive rhythm", why:"Rhythm is about repeated elements and spacing, not one odd typeface."}
+      {t:"An accidental break that weakens the system", ok:true, why:"The different typeface doesn’t point to anything. It only breaks the repetition."},
+      {t:"A clever use of emphasis", why:"Emphasis would point to something important, and the menu’s typeface doesn’t."},
+      {t:"Proof that the café has no design at all, so the cup and bag must be accidents too", why:"The cup and the bag clearly share a system, and one break doesn’t erase it."},
+      {t:"Progressive rhythm", why:"Rhythm comes from repeated elements and spacing. One odd typeface doesn’t make a rhythm."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1457,41 +1457,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l9-x1", after:0, type:"mcq", q:"Which sentence is about **proportion** rather than scale?", options:[
-      {t:"The title is twice as wide as the photo below it", ok:true, why:"Proportion compares the parts of one design with each other."},
-      {t:"The poster must be readable from across the street", why:"That is about scale compared with the viewer and distance."},
-      {t:"The logo is too small to see on a phone icon", why:"That is about scale at a real viewing size."},
-      {t:"The billboard is six meters wide", why:"That is the real size of the whole, not a relationship between parts."}
+      {t:"The title is twice as wide as the photo below it", ok:true, why:"The sentence compares two parts of the same design, and that’s what proportion means."},
+      {t:"The poster must be readable from across the street", why:"The sentence compares the poster with the viewer and the distance, so it’s about scale."},
+      {t:"The logo is too small to see on a phone icon", why:"The sentence is about how big the logo looks when it’s used, so it’s about scale."},
+      {t:"The billboard is six meters wide", why:"Six meters is the real size of the whole billboard. The sentence doesn’t compare its parts."}
     ]},
     {id:"d1u3-l9-x2", after:1, type:"mcq", q:"An advertisement for hiking boots shows a mountain with a tiny hiker on the path. Why add the hiker?", options:[
-      {t:"To fill an empty part of the photo", why:"The hiker does a job beyond filling space."},
-      {t:"As a scale reference, so viewers feel how huge the mountain is", ok:true, why:"We judge size against things we know, like a person."},
-      {t:"Because the rule of thirds requires a person in every landscape", why:"No such rule exists."},
-      {t:"To make the mountain look smaller and less frightening to people who might want to buy the boots", why:"A tiny person makes the mountain look bigger, not smaller."}
+      {t:"To fill an empty part of the photo", why:"The hiker does more than fill space. Think about what changes when you see a person there."},
+      {t:"As a scale reference, so viewers feel how huge the mountain is", ok:true, why:"We judge size against things we know, and everybody knows how big a person is."},
+      {t:"Because the rule of thirds requires a person in every landscape", why:"The rule of thirds doesn’t require a person in a picture."},
+      {t:"To make the mountain look smaller and less frightening to people who might want to buy the boots", why:"Next to a tiny person, the mountain looks bigger, not smaller."}
     ]},
     {id:"d1u3-l9-x3", after:2, type:"mcq", q:"A logo made of thin, detailed lines looks beautiful on a poster but turns into a blur as a phone app icon. What is the main lesson?", options:[
-      {t:"Check it at its real size, and simplify for small sizes", ok:true, why:"Fine details disappear when small."},
-      {t:"Phone screens can’t show logos", why:"They can, if the shapes are simple enough."},
-      {t:"Make the lines even thinner", why:"That makes the problem worse."},
-      {t:"Use more colors in the logo so that people notice it on the screen", why:"Color doesn’t bring back details that are too small to see."}
+      {t:"Check it at its real size, and simplify for small sizes", ok:true, why:"Thin details disappear when a logo is small, so test it at its real size."},
+      {t:"Phone screens can’t show logos", why:"Phone screens can show logos if the shapes are simple enough."},
+      {t:"Make the lines even thinner", why:"Even thinner lines would disappear sooner, so the blur would get worse."},
+      {t:"Use more colors in the logo so that people notice it on the screen", why:"More color can’t bring back details that are too small to see."}
     ]},
-    {id:"d1u3-l9-x4", after:5, type:"number", q:"Your body text is 16 px and you use a ratio of 1.25. What size is the heading **two steps** up? Give the number of pixels.", answer:25, tol:0.1, unit:"px", why:"Step 1: 16 × 1.25 = 20. Step 2: 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"That is only one step up."},{v:24, tol:0.1, why:"You added 4 twice instead of multiplying by 1.25 twice."},{v:36, tol:0.1, why:"That uses a ratio of 1.5, not 1.25."}]},
+    {id:"d1u3-l9-x4", after:5, type:"number", q:"Your body text is 16 px and you use a ratio of 1.25. What size is the heading **two steps** up? Give the number of pixels.", answer:25, tol:0.1, unit:"px", why:"Step 1: 16 × 1.25 = 20. Step 2: 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"You went only one step up. Multiply by 1.25 again."},{v:24, tol:0.1, why:"You added 4 twice. Multiply by 1.25 twice instead."},{v:36, tol:0.1, why:"You used a ratio of 1.5. The ratio here is 1.25."}]},
     {id:"d1u3-l9-x5", after:6, type:"mcq", q:"A poster compares two towns’ recycling. Town B recycles twice as much as town A, so the designer drew B’s bin twice as tall **and** twice as wide. What is the problem?", options:[
-      {t:"B’s bin has four times the area, so it looks like four times as much", ok:true, why:"The eye judges area; doubling both sides quadruples it."},
-      {t:"There is no problem, because twice as tall shows twice as much", why:"Doubling the width too makes the picture exaggerate."},
-      {t:"The bins should be different colors", why:"Color doesn’t fix the exaggerated size."},
-      {t:"Town A’s bin should also be made larger so the two bins look more alike", why:"That would hide the real difference."}
+      {t:"B’s bin has four times the area, so it looks like four times as much", ok:true, why:"The eye judges area, and if you double both sides, the area is four times as big."},
+      {t:"There is no problem, because twice as tall shows twice as much", why:"The bin is also twice as wide, so the picture exaggerates the difference."},
+      {t:"The bins should be different colors", why:"Different colors don’t change the size, and the size is what exaggerates."},
+      {t:"Town A’s bin should also be made larger so the two bins look more alike", why:"Town B really does recycle twice as much, and a larger bin for town A would hide that."}
     ]},
     {id:"d1u3-l9-x6", after:6, type:"mcq", q:"A colleague says your text sizes must follow the golden ratio, 1.618, or they won’t look good. What is the best answer?", options:[
-      {t:"It is one ratio among many; choose clear steps for the job", ok:true, why:"No single ratio is required; many claims about the golden ratio fail when measured."},
-      {t:"Agree, because all good designs in history have used the golden ratio", why:"Many good designs don’t, and many claims don’t survive measurement."},
-      {t:"Never use any ratio for text sizes", why:"A ratio is a helpful way to make clear steps."},
-      {t:"Use 1.618 for print and 1.0 for screens", why:"A ratio of 1.0 would make every size the same."}
+      {t:"It is one ratio among many; choose clear steps for the job", ok:true, why:"You don’t need any special ratio. Many claims about the golden ratio fail when somebody measures."},
+      {t:"Agree, because all good designs in history have used the golden ratio", why:"Many good designs don’t use the golden ratio, and many claims about it fail when somebody measures."},
+      {t:"Never use any ratio for text sizes", why:"A ratio is helpful because it gives you clear steps between sizes."},
+      {t:"Use 1.618 for print and 1.0 for screens", why:"With a ratio of 1.0, every size would be the same."}
     ]},
     {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what its size and distance call for.", pairs:[
-      ["A billboard seen from a moving car","Very few words, very large","People have only seconds, from far away."],
-      ["A poster on a bulletin board","A title readable from a few steps away","People pass at walking distance."],
-      ["A phone app icon","One simple shape with no fine detail","It is tiny on the screen."],
-      ["A museum label read up close","Longer text at a normal reading size","People stand close and read."]
+      ["A billboard seen from a moving car","Very few words, very large","The people in the car are far away and have only a few seconds to read."],
+      ["A poster on a bulletin board","A title readable from a few steps away","People walk past a bulletin board a few steps away."],
+      ["A phone app icon","One simple shape with no fine detail","The icon is tiny on the screen, so fine details would disappear."],
+      ["A museum label read up close","Longer text at a normal reading size","Visitors stand close to the label and have time to read."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1612,46 +1612,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l10-x1", after:0, type:"mcq", q:"What does the German word **Gestalt** mean?", options:[
-      {t:"Shape or form: the way something is put together", ok:true, why:"English has no exact word for it, so it borrows the German one."},
+      {t:"Shape or form: the way something is put together", ok:true, why:"No English word means quite the same, so English borrows the German one."},
       {t:"Color", why:"The German word for color is “Farbe”."},
-      {t:"A school of art from the 1920s", why:"Gestalt psychology is a school of psychology, not of art."},
-      {t:"Simple and minimal design with lots of white space", why:"Gestalt is about wholes and groups, not a style."}
+      {t:"A school of art from the 1920s", why:"Gestalt psychology is a school of psychology, not a school of art."},
+      {t:"Simple and minimal design with lots of white space", why:"Gestalt isn’t a style. The word is used for wholes and groups."}
     ]},
     {id:"d1u3-l10-x2", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"Wertheimer’s study of apparent movement", why:"This happened in 1912, in Frankfurt."},
-      {t:"Rubin’s study of figure and ground", why:"This happened in 1915, in Copenhagen."},
-      {t:"Wertheimer’s paper on grouping", why:"This happened in 1923."},
-      {t:"Koffka’s book Principles of Gestalt Psychology", why:"This happened in 1935."},
-      {t:"Arnheim’s Art and Visual Perception", why:"This happened in 1954."}
+      {t:"Wertheimer’s study of apparent movement", why:"Wertheimer did this study in Frankfurt in 1912."},
+      {t:"Rubin’s study of figure and ground", why:"Rubin’s study appeared in Copenhagen in 1915."},
+      {t:"Wertheimer’s paper on grouping", why:"Wertheimer’s paper on grouping came out in 1923."},
+      {t:"Koffka’s book Principles of Gestalt Psychology", why:"Koffka’s book came out in 1935."},
+      {t:"Arnheim’s Art and Visual Perception", why:"Arnheim’s book came out in 1954."}
     ]},
     {id:"d1u3-l10-x3", after:2, type:"mcq", q:"Which three psychologists are usually named as the founders of Gestalt psychology?", options:[
-      {t:"Max Wertheimer, Wolfgang Köhler and Kurt Koffka", ok:true, why:"The 1912 study on apparent movement brought the three together."},
-      {t:"Wassily Kandinsky, Paul Klee and Johannes Itten of the Bauhaus", why:"They were artists and teachers at the Bauhaus."},
-      {t:"Edgar Rubin, Rudolf Arnheim and György Kepes", why:"They used or spread Gestalt ideas but did not found the school."},
-      {t:"Sigmund Freud, Carl Jung and Alfred Adler", why:"They are known for psychoanalysis, a different field."}
+      {t:"Max Wertheimer, Wolfgang Köhler and Kurt Koffka", ok:true, why:"They came together through the 1912 study on apparent movement."},
+      {t:"Wassily Kandinsky, Paul Klee and Johannes Itten of the Bauhaus", why:"Kandinsky, Klee and Itten were artists who taught at the Bauhaus."},
+      {t:"Edgar Rubin, Rudolf Arnheim and György Kepes", why:"These three used Gestalt ideas or spread them, but they didn’t found the school."},
+      {t:"Sigmund Freud, Carl Jung and Alfred Adler", why:"Freud, Jung and Adler are known for psychoanalysis, which is a different field."}
     ]},
     {id:"d1u3-l10-x4", after:4, type:"match", q:"Match each principle to an example.", pairs:[
-      ["Similarity","Every link on a page is blue and underlined","Things that look alike are seen as one family."],
-      ["Closure","A logo of a circle drawn with three gaps still reads as a circle","The viewer completes the missing parts."],
-      ["Continuity","On a transit map, you follow your line smoothly through a crossing","The eye prefers smooth paths."],
-      ["Common region","Each day in a weather app is on its own card","Things inside one boundary form a group."],
-      ["Common fate","Three menu items slide in together when you tap","Things that move together are seen as a group."]
+      ["Similarity","Every link on a page is blue and underlined","The links look alike, so people see them as one family."],
+      ["Closure","A logo of a circle drawn with three gaps still reads as a circle","The circle has gaps, but the viewer fills in the missing parts."],
+      ["Continuity","On a transit map, you follow your line smoothly through a crossing","The eye prefers smooth paths, so you stay on your line where another one crosses it."],
+      ["Common region","Each day in a weather app is on its own card","Each card has a boundary, and people see the things inside it as a group."],
+      ["Common fate","Three menu items slide in together when you tap","The three items move together, so people see them as a group."]
     ]},
     {id:"d1u3-l10-x5", after:4, type:"mcq", q:"On a sign-up form, the name, email and phone boxes are inside one pale panel, and the payment boxes inside another. Which principle is used most directly?", options:[
-      {t:"Common region", ok:true, why:"Each panel is a boundary that groups what is inside it."},
-      {t:"Closure", why:"Nothing incomplete is being completed."},
-      {t:"Common fate", why:"Nothing is moving together."},
-      {t:"Continuity, because the eye follows the boxes in a smooth line down the page", why:"The panels group the boxes; that is common region."}
+      {t:"Common region", ok:true, why:"Each panel has an edge, and people see the boxes inside it as a group."},
+      {t:"Closure", why:"Closure is when you complete something unfinished in your mind, and these shapes are all complete."},
+      {t:"Common fate", why:"Common fate is about things that move together, and nothing on this form is moving."},
+      {t:"Continuity, because the eye follows the boxes in a smooth line down the page", why:"The boxes may be in a line, but the panels do more here to group them."}
     ]},
     {id:"d1u3-l10-x9", after:8, type:"mcq", q:"In which panel do most people see a square that isn’t drawn?", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="8" width="130" height="110" rx="4" stroke-width="2"/><path class="d-ink" d="M50 48 V30 H68 M102 30 H120 V48 M120 78 V96 H102 M68 96 H50 V78" stroke-width="4" stroke-linecap="round"/><rect class="d-panel" x="190" y="8" width="130" height="110" rx="4" stroke-width="2"/><path class="d-ink" d="M212 40 L228 26 M290 30 H306 V46 M236 98 L254 86 M282 76 L296 96" stroke-width="4" stroke-linecap="round"/><text x="85" y="140" text-anchor="middle" font-weight="bold">A</text><text x="255" y="140" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Panel A: four right-angle corner pieces placed at the corners of an imaginary square. Panel B: four short lines at random angles in random places.", cap:"Two sets of four short lines.", options:[
-      {t:"A", ok:true, why:"The corners keep the direction of each side, so the eye completes a square: closure."},
-      {t:"B", why:"The lines point in random directions, so there is no shape to complete."}
+      {t:"A", ok:true, why:"The corners keep the direction of each side, so your eye completes the square. The principle is called closure."},
+      {t:"B", why:"The lines in panel B point in random directions, so there’s no shape for the eye to complete."}
     ]},
     {id:"d1u3-l10-x10", after:10, type:"match", q:"On the flat night market poster, match each change to the principle it uses.", pairs:[
-      ["A big gap above and below the date and place","Proximity","Distance shows which lines belong together."],
-      ["The when-and-where lines are all bold","Similarity","Lines that look alike read as one group."],
-      ["A pale panel behind the date and place","Common region","A shared boundary makes a group."],
-      ["A thin line joins the moon symbol to the name","Connectedness","Things joined by a line are seen together."]
+      ["A big gap above and below the date and place","Proximity","The distance shows people which lines belong together."],
+      ["The when-and-where lines are all bold","Similarity","The bold lines look alike, so people read them as one group."],
+      ["A pale panel behind the date and place","Common region","The panel puts one boundary around both lines, so they look like a group."],
+      ["A thin line joins the moon symbol to the name","Connectedness","A line joins the moon to the name, so people see the two together."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1741,40 +1741,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l10-x6", after:0, type:"mcq", q:"Which statement about the saying “The whole is greater than the sum of its parts” is most accurate?", options:[
-      {t:"Koffka corrected it: the whole is “something else”", ok:true, why:"He corrected the popular saying in his 1935 book."},
-      {t:"It is an exact quote from Wertheimer’s 1912 paper", why:"It is a popular saying, not a quote from that paper."},
-      {t:"It means a design should always have more parts", why:"The idea is about how parts relate, not how many there are."},
-      {t:"Gestalt psychologists believed only the parts matter", why:"They argued the opposite: wholes have their own character."}
+      {t:"Koffka corrected it: the whole is “something else”", ok:true, why:"Koffka corrected the popular saying in his 1935 book."},
+      {t:"It is an exact quote from Wertheimer’s 1912 paper", why:"The saying is popular, but it isn’t a quote from Wertheimer’s 1912 paper."},
+      {t:"It means a design should always have more parts", why:"The saying is about how the parts relate to each other, not about how many there are."},
+      {t:"Gestalt psychologists believed only the parts matter", why:"They argued the opposite. For them, a whole has its own character."}
     ]},
     {id:"d1u3-l10-x7", after:0, type:"mcq", q:"Which statement about the Gestalt principles is most accurate today?", options:[
-      {t:"They are exact laws that predict what every person will see", why:"They are tendencies that compete and vary between people."},
-      {t:"They were all disproved by brain experiments in the 1950s", why:"Köhler’s brain-field theory was not supported, but the grouping effects are still well supported."},
-      {t:"They are well-supported tendencies that can compete", ok:true, why:"That is how researchers describe them now."},
-      {t:"They come from Gestalt therapy", why:"Gestalt therapy is a different field that borrowed the word."}
+      {t:"They are exact laws that predict what every person will see", why:"They aren’t laws. They can compete with each other, and people differ."},
+      {t:"They were all disproved by brain experiments in the 1950s", why:"The evidence didn’t support Köhler’s brain-field theory, but it still supports the grouping effects well."},
+      {t:"They are well-supported tendencies that can compete", ok:true, why:"Researchers today describe the principles in this way."},
+      {t:"They come from Gestalt therapy", why:"Gestalt therapy is a different field that only borrowed the word."}
     ]},
     {id:"d1u3-l12-x1", after:0, type:"mcq", q:"Here the rows differ strongly in color, and the extra gap between the two pairs of columns is small. Following this lesson, which grouping is most likely to win?", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="70" y="8" width="200" height="116" stroke-width="2"/><g class="d-inkf"><circle cx="124" cy="30" r="8"/><circle cx="150" cy="30" r="8"/><circle cx="190" cy="30" r="8"/><circle cx="216" cy="30" r="8"/><circle cx="124" cy="82" r="8"/><circle cx="150" cy="82" r="8"/><circle cx="190" cy="82" r="8"/><circle cx="216" cy="82" r="8"/></g><g class="d-gold"><circle cx="124" cy="56" r="8" stroke-width="2"/><circle cx="150" cy="56" r="8" stroke-width="2"/><circle cx="190" cy="56" r="8" stroke-width="2"/><circle cx="216" cy="56" r="8" stroke-width="2"/><circle cx="124" cy="108" r="8" stroke-width="2"/><circle cx="150" cy="108" r="8" stroke-width="2"/><circle cx="190" cy="108" r="8" stroke-width="2"/><circle cx="216" cy="108" r="8" stroke-width="2"/></g><text class="s" x="170" y="144" text-anchor="middle">dark and gold rows, columns in pairs</text></svg>', alt:"Sixteen dots in four rows. The columns are in two pairs, and the gap between the pairs is only a little wider than the other gaps. Rows one and three are solid dark, rows two and four are gold outlines.", cap:"Proximity and similarity point different ways.", options:[
-      {t:"Rows, because the color difference is the stronger one", ok:true, why:"When one difference is strong and the other is weak, the strong one usually wins. Here that is similarity."},
+      {t:"Rows, because the color difference is the stronger one", ok:true, why:"When one difference is strong and the other is weak, the strong one usually wins. Here the strong one is color, so similarity wins."},
       {t:"Pairs of columns, because spacing always wins", why:"Spacing wins only when the other difference is weaker, and here the extra gap is small."},
-      {t:"Nothing at all, because the two principles cancel out", why:"People still see a grouping; usually the stronger difference wins."},
+      {t:"Nothing at all, because the two principles cancel out", why:"People still see groups, because the stronger difference usually wins."},
       {t:"Diagonal lines running from corner to corner", why:"Nothing in the figure lines up on a diagonal."}
     ]},
     {id:"d1u3-l12-x2", after:2, type:"mcq", q:"Which corrected sentence about Gestalt is the most accurate?", options:[
-      {t:"The principles describe how most people tend to group what they see", ok:true, why:"Researchers describe them as tendencies, not guarantees."},
-      {t:"The principles were proven wrong, so designers shouldn’t use them", why:"Only Köhler’s brain-field theory was not supported; the grouping effects are."},
-      {t:"The principles work the same way for every person, every time", why:"They vary between people and compete with each other."},
-      {t:"The principles come from Gestalt therapy in the 1950s", why:"They come from perception research that began in 1912."}
+      {t:"The principles describe how most people tend to group what they see", ok:true, why:"Researchers see the principles as tendencies. They don’t work for everyone every time."},
+      {t:"The principles were proven wrong, so designers shouldn’t use them", why:"Only Köhler’s brain-field theory was not supported. The grouping effects still are."},
+      {t:"The principles work the same way for every person, every time", why:"People differ, and the principles can compete with each other."},
+      {t:"The principles come from Gestalt therapy in the 1950s", why:"The principles come from research on perception, and that began in 1912."}
     ]},
     {id:"d1u3-l10-x8", after:4, type:"mcq", q:"In a price table, you want people to read across the **rows**, but the columns are close together and the rows are far apart, so people read down the columns. What is the best fix?", options:[
-      {t:"Bring the rows closer together, or put each row in a pale band", ok:true, why:"Strengthen the grouping you want with proximity or common region."},
-      {t:"Make the columns even closer together so the table looks tidier", why:"That strengthens the grouping you don’t want."},
-      {t:"Add more colors to every cell so that the table looks more lively", why:"Random colors add noise without fixing the grouping."},
-      {t:"Write “read across” at the top of the table in large letters", why:"An instruction can’t fix a layout that groups the wrong way."}
+      {t:"Bring the rows closer together, or put each row in a pale band", ok:true, why:"Use proximity or common region to make the rows stronger than the columns."},
+      {t:"Make the columns even closer together so the table looks tidier", why:"People already read down the columns, and this would make it worse."},
+      {t:"Add more colors to every cell so that the table looks more lively", why:"Extra colors add noise, and people would still read down the columns."},
+      {t:"Write “read across” at the top of the table in large letters", why:"A line of instructions can’t fix a layout that groups things the wrong way."}
     ]},
     {id:"d1u3-l12-x3", after:6, type:"match", q:"On the program poster, match each choice to the principle it uses.", pairs:[
-      ["A pale panel behind all the morning sessions","Common region","One boundary makes one group."],
-      ["A thin line with a dot at each session","Connectedness","Things joined by a line are seen together."],
-      ["Every time in the same bold blue","Similarity","Things that look alike are read as one kind."],
-      ["A big gap between morning and afternoon","Proximity","Distance separates the groups."]
+      ["A pale panel behind all the morning sessions","Common region","The panel puts one boundary around the morning sessions, so they look like a group."],
+      ["A thin line with a dot at each session","Connectedness","The thin line joins the sessions, so people see them together."],
+      ["Every time in the same bold blue","Similarity","The times look alike, so people see that they’re the same kind of information."],
+      ["A big gap between morning and afternoon","Proximity","The big gap separates the morning from the afternoon, so people see two groups."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1876,17 +1876,17 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l11-x1", after:0, type:"match", q:"Match each problem to the principle that most directly fixes it.", pairs:[
-      ["Everything touches the edges and feels cramped","Space","Margins and gaps let the design breathe."],
-      ["Nothing stands out; every line is the same","Contrast and emphasis","Make one thing clearly different."],
-      ["Every block starts at a different place on the left","Alignment","Line edges up on shared lines."],
-      ["The date is at the top and the time at the bottom","Proximity","Facts that belong together should appear together."],
-      ["The slides in a deck don’t look related","Repetition","Repeating type, colors and layout makes the slides look related."]
+      ["Everything touches the edges and feels cramped","Space","With margins and gaps, the design has room to breathe."],
+      ["Nothing stands out; every line is the same","Contrast and emphasis","Make one line clearly different, and it will stand out."],
+      ["Every block starts at a different place on the left","Alignment","Line up the left edges of the blocks on one shared line."],
+      ["The date is at the top and the time at the bottom","Proximity","The date and the time belong together, so put them next to each other."],
+      ["The slides in a deck don’t look related","Repetition","When type, colors and layout repeat, the slides look related."]
     ]},
     {id:"d1u3-l11-x2", after:1, type:"mcq", q:"Why make three different compositions before choosing one?", options:[
-      {t:"To compare real options instead of polishing the first idea", ok:true, why:"Comparing different versions usually leads to a stronger design."},
-      {t:"Because clients always want three designs", why:"The habit helps the designer, whatever the client asks for."},
-      {t:"To make sure every principle appears in every single version", why:"Each version is led by different principles."},
-      {t:"So the final poster can combine all three versions on one page", why:"You choose and improve one; you don’t paste three together."}
+      {t:"To compare real options instead of polishing the first idea", ok:true, why:"When you compare different versions, you usually end up with a stronger design."},
+      {t:"Because clients always want three designs", why:"Clients don’t always want three designs. The habit helps you as the designer, whatever the client asks for."},
+      {t:"To make sure every principle appears in every single version", why:"Each version is led by different principles, so no version has to show them all."},
+      {t:"So the final poster can combine all three versions on one page", why:"You choose one version and improve it. You don’t paste all three together."}
     ]},
     {id:"d1u3-l11-x3", after:1, type:"sort", q:"Review: is each one an element or a principle?", buckets:["Element","Principle"], items:[
       {t:"Texture", b:0, why:"Texture is a surface quality you can see or feel, so it is an element."},
@@ -1897,28 +1897,28 @@ ICA.addUnit({
       {t:"Rhythm", b:1, why:"Rhythm is repetition with timing that arranges elements, so it is a principle."}
     ]},
     {id:"d1u3-l11-x4", after:3, type:"mcq", q:"A library needs a notice about its new rules. Which kind of composition usually suits it best?", options:[
-      {t:"Calm and symmetrical, with clear hierarchy", ok:true, why:"Rules need a calm, trustworthy, readable layout."},
-      {t:"Bold scale, with a huge shape cut off by the edge so that the notice feels exciting", why:"Drama is not what a rules notice needs."},
-      {t:"Type only, with words in four colors at different angles", why:"Mixed angles and colors make rules hard to read."},
-      {t:"None: rules notices don’t need composition", why:"Every design has a composition, planned or not."}
+      {t:"Calm and symmetrical, with clear hierarchy", ok:true, why:"People need to read rules easily and trust them, and a calm layout helps with both."},
+      {t:"Bold scale, with a huge shape cut off by the edge so that the notice feels exciting", why:"People come to a rules notice for information, so it doesn’t need drama."},
+      {t:"Type only, with words in four colors at different angles", why:"With mixed angles and four colors, the rules would be hard to read."},
+      {t:"None: rules notices don’t need composition", why:"Every design has a composition, whether somebody planned it or not."}
     ]},
     {id:"d1u3-l11-x5", after:5, type:"order", q:"Put these steps for comparing your three versions in a sensible order.", items:[
-      {t:"Squint test each version", why:"It is a quick check of what stands out, and you need no one else for it."},
-      {t:"Five-second test with another person", why:"Then check what real people remember."},
-      {t:"Go through the rubric and the toolbox table", why:"This is a detailed check, row by row."},
-      {t:"Star the strongest and write why", why:"You judge last, against the job, and give a reason."}
+      {t:"Squint test each version", why:"You can do the squint test quickly and alone, and it shows you what stands out."},
+      {t:"Five-second test with another person", why:"Next, find out what another person really remembers."},
+      {t:"Go through the rubric and the toolbox table", why:"Now you check the details, row by row."},
+      {t:"Star the strongest and write why", why:"You judge last. Think about the job of the design, and give a reason for your choice."}
     ]},
     {id:"d1u3-l11-x6", after:5, type:"mcq", q:"In a five-second test, your tester remembers “Community Fridge” but not “Take what you need”, which you meant as level 1. What should you do?", options:[
-      {t:"Make the slogan clearly bigger or stronger than the name, then test again", ok:true, why:"Fix the hierarchy so level 1 is seen first, then retest."},
-      {t:"Nothing; the tester read it wrong", why:"The test shows what people really notice."},
-      {t:"Add a third typeface to the slogan, and also an underline and a star, to make it special", why:"Extra styles add noise; size and value are clearer tools."},
-      {t:"Remove the name completely", why:"The name is useful at level 2; fix the order instead."}
+      {t:"Make the slogan clearly bigger or stronger than the name, then test again", ok:true, why:"The slogan is level 1, so people should see it first. Fix the hierarchy, then test again."},
+      {t:"Nothing; the tester read it wrong", why:"The tester didn’t do anything wrong. The test shows what people really notice."},
+      {t:"Add a third typeface to the slogan, and also an underline and a star, to make it special", why:"Extra styles add noise. Size and value are clearer tools."},
+      {t:"Remove the name completely", why:"The name is still useful at level 2. Only the order needs fixing."}
     ]},
     {id:"d1u3-l11-x8", after:8, type:"mcq", q:"Six lines of text are the same size, weight and color, centered, with equal gaps. What is the main problem?", options:[
-      {t:"There is no hierarchy, so the eye has no entry point", ok:true, why:"When everything is equal, nothing comes first."},
-      {t:"Centered text can never be used on a poster", why:"Centering can work; the problem is that every line is equal."},
-      {t:"Six lines is too few for a poster", why:"Few lines can work well with clear levels."},
-      {t:"The gray color should be replaced with a texture", why:"Texture behind text hurts reading; the real problem is equal levels."}
+      {t:"There is no hierarchy, so the eye has no entry point", ok:true, why:"All six lines look equally important, so the eye doesn’t know where to start."},
+      {t:"Centered text can never be used on a poster", why:"Centered text can work on a poster. The trouble here is that all the lines are equal."},
+      {t:"Six lines is too few for a poster", why:"A poster can work well with only a few lines if their levels are clear."},
+      {t:"The gray color should be replaced with a texture", why:"Texture behind the text would make it harder to read, and the lines would still all be equal."}
     ]}
    ],
    apply:{intro:"Use this practice in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2002,39 +2002,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u3-l13-x1", after:0, type:"order", q:"Put the steps of this lesson in a sensible order.", items:[
-      {t:"Rank the facts into three levels", why:"Decide what matters before you draw."},
-      {t:"Sketch two or three thumbnails", why:"Try options on paper, where it is quick."},
-      {t:"Build the starred thumbnail in the lab", why:"Build only the option you chose."},
-      {t:"Compare with your first poster", why:"Judge last, with both versions in front of you."}
+      {t:"Rank the facts into three levels", why:"Before you draw anything, decide which facts matter most."},
+      {t:"Sketch two or three thumbnails", why:"Sketching on paper is quick, so you can try several ideas."},
+      {t:"Build the starred thumbnail in the lab", why:"You only build the option that you chose."},
+      {t:"Compare with your first poster", why:"You judge at the end, when you can see both versions side by side."}
     ]},
     {id:"d1u3-l13-x2", after:2, type:"mcq", q:"Which fact from the night market brief belongs at level 1?", options:[
-      {t:"Night Market", ok:true, why:"It says what the event is in two words, so people notice the poster."},
-      {t:"Free entry · Bring your own cup", why:"Useful, but people need to know what the event is first."},
-      {t:"Harbor Square, by the old ferry pier", why:"The place is level 2, grouped with the day and time."},
-      {t:"Street food, live music and local crafts", why:"This explains the event; it supports the title."}
+      {t:"Night Market", ok:true, why:"These two words say what the event is, so people notice the poster."},
+      {t:"Free entry · Bring your own cup", why:"These facts are useful, but first people need to know what the event is."},
+      {t:"Harbor Square, by the old ferry pier", why:"The place belongs at level 2, together with the day and the time."},
+      {t:"Street food, live music and local crafts", why:"This line explains what happens at the event, so it supports the title."}
     ]},
     {id:"d1u3-l13-x3", after:2, type:"mcq", q:"Which poster thumbnail has a clear entry point?", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="40" y="8" width="104" height="134" stroke-width="2"/><path class="d-softf" d="M56 26 H128 V32 H56 Z M60 46 H124 V52 H60 Z M54 66 H130 V72 H54 Z M62 86 H122 V92 H62 Z M58 106 H126 V112 H58 Z"/><rect class="d-panel" x="196" y="8" width="104" height="134" stroke-width="2"/><rect class="d-inkf" x="208" y="22" width="80" height="22"/><rect class="d-inkf" x="208" y="48" width="56" height="22"/><path class="d-inkf" d="M208 88 H276 V94 H208 Z M208 100 H264 V106 H208 Z"/><path class="d-softf" d="M208 122 H270 V125 H208 Z M208 130 H254 V133 H208 Z"/><text x="92" y="162" text-anchor="middle" font-weight="bold">A</text><text x="248" y="162" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two poster thumbnails. A: five centered gray lines of the same size. B: a very large dark title on two lines, two bold medium lines below it, and two small light lines at the bottom, all flush left.", cap:"Two plans for the night market poster.", options:[
-      {t:"A", why:"Every line is equal, so nothing comes first."},
-      {t:"B", ok:true, why:"The large title is level 1, so the eye enters there, then moves to the bold facts."}
+      {t:"A", why:"All the lines in A are equal, so nothing comes first."},
+      {t:"B", ok:true, why:"The large title is level 1. The eye starts there and then moves to the bold facts."}
     ]},
     {id:"d1u3-l13-x4", after:4, type:"mcq", q:"In the model poster, gold lanterns grow in size along a row, and the biggest is cut off by the edge. Which two ideas from this unit does that use?", options:[
-      {t:"Progressive rhythm and scale", ok:true, why:"The steady growth is a progressive rhythm, and the huge cut-off lantern uses scale."},
-      {t:"Closure and common fate", why:"Nothing is incomplete or moving."},
-      {t:"Symmetrical balance and figure–ground", why:"The row is asymmetrical, and the figure is not the point here."},
-      {t:"Texture and optical alignment", why:"The lanterns are shapes, not a texture."}
+      {t:"Progressive rhythm and scale", ok:true, why:"The lanterns grow step by step, which is a progressive rhythm. The huge lantern that is cut off uses scale."},
+      {t:"Closure and common fate", why:"The lanterns don’t move, and you don’t have to complete a shape in your mind."},
+      {t:"Symmetrical balance and figure–ground", why:"The row gets bigger toward one end, so it’s asymmetrical. Figure and ground aren’t the main idea here either."},
+      {t:"Texture and optical alignment", why:"The lanterns are separate shapes, so you don’t see them as a texture."}
     ]},
     {id:"d1u3-l11-x7", after:6, type:"mcq", q:"Which sentence from a before-and-after comparison is a judgment linked to the job?", options:[
-      {t:"“I like the navy one more, because navy has always been my favorite color of all.”", why:"That is taste, without a reason linked to the job."},
-      {t:"“The final version uses a navy background.”", why:"That describes; it doesn’t judge."},
-      {t:"“In the final one, people find the day and place first, as the job needs.”", ok:true, why:"It links what people see to the poster’s purpose."},
-      {t:"“The first one is bad.”", why:"A judgment without a reason helps nobody."}
+      {t:"“I like the navy one more, because navy has always been my favorite color of all.”", why:"The sentence is only about taste. It gives no reason linked to the job."},
+      {t:"“The final version uses a navy background.”", why:"The sentence describes the poster, but it doesn’t judge it."},
+      {t:"“In the final one, people find the day and place first, as the job needs.”", ok:true, why:"The sentence links what people see to the purpose of the poster."},
+      {t:"“The first one is bad.”", why:"The sentence is a judgment, but it gives no reason, so nobody can learn from it."}
     ]},
     {id:"d1u3-l13-x5", after:6, type:"sort", q:"Sort these comparison sentences: describe, analyze or judge?", buckets:["Describe","Analyze","Judge"], items:[
-      {t:"“The first poster has a centered title in medium size.”", b:0, why:"It says what is there."},
-      {t:"“In the new one, the eye goes to the title, then to the date.”", b:1, why:"It says how the design works on the viewer."},
-      {t:"“The new one does the job better: people find the day and place at once.”", b:2, why:"It judges against the job, with a reason."},
-      {t:"“The new poster has a navy background and gold lanterns.”", b:0, why:"It lists what you see."},
-      {t:"“With the Squint test on, the first poster is one gray block.”", b:1, why:"It explains why nothing stands out."}
+      {t:"“The first poster has a centered title in medium size.”", b:0, why:"The sentence only says what is on the poster."},
+      {t:"“In the new one, the eye goes to the title, then to the date.”", b:1, why:"The sentence says how the design guides the viewer’s eye."},
+      {t:"“The new one does the job better: people find the day and place at once.”", b:2, why:"The sentence says which poster does the job better, and it gives a reason."},
+      {t:"“The new poster has a navy background and gold lanterns.”", b:0, why:"The sentence lists what you can see."},
+      {t:"“With the Squint test on, the first poster is one gray block.”", b:1, why:"The sentence explains why nothing on the first poster stands out."}
     ]}
    ],
    apply:{intro:"Use this practice in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2050,82 +2050,82 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u3-cp01", lesson:"d1u3-l1", level:2, q:"A menu lists dishes on the left and prices on the right, far apart. Which small addition helps the eye travel from each dish to its price?", options:[
-     {t:"A row of dots between each dish and its price", ok:true, why:"The dots make a line that leads the eye across."},
-     {t:"A thick box around the whole menu", why:"A box frames the menu but doesn’t lead from dish to price."},
-     {t:"A large organic shape behind the prices", why:"A shape adds weight but doesn’t connect each pair."},
-     {t:"A bigger title at the top", why:"The title doesn’t help with reading across each row."}
+     {t:"A row of dots between each dish and its price", ok:true, why:"The dots make a line, and the eye follows it from the dish to the price."},
+     {t:"A thick box around the whole menu", why:"A box frames the whole menu, but it doesn’t lead from a dish to its price."},
+     {t:"A large organic shape behind the prices", why:"A shape makes the prices look heavier, but it doesn’t connect each one to its dish."},
+     {t:"A bigger title at the top", why:"A bigger title doesn’t help anyone read across a row."}
    ]},
    {id:"d1u3-cp02", lesson:"d1u3-l2", level:2, q:"White text is hard to read on a busy photo of a crowded street. Which fix uses figure–ground best?", options:[
-     {t:"Put the text on a plain panel or a calm, dark part of the photo", ok:true, why:"A calm ground lets the text become a stable figure."},
-     {t:"Make the letters thinner and lighter so they look more elegant", why:"Thin letters get lost even more easily."},
-     {t:"Add a second busy photo behind the first one", why:"That makes the ground even busier."},
-     {t:"Use five colors for the letters", why:"Mixed colors make the letters harder to separate from the ground."}
+     {t:"Put the text on a plain panel or a calm, dark part of the photo", ok:true, why:"On a calm ground, the text becomes a stable figure."},
+     {t:"Make the letters thinner and lighter so they look more elegant", why:"Thin letters get lost on a busy photo even more easily."},
+     {t:"Add a second busy photo behind the first one", why:"A second photo makes the ground even busier."},
+     {t:"Use five colors for the letters", why:"Letters in many colors are harder to separate from the photo."}
    ]},
    {id:"d1u3-cp03", lesson:"d1u3-l3", level:2, q:"Orange text on a red background looks bold on screen, but nearly disappears on a black-and-white copy. What is the cause?", options:[
-     {t:"The two colors have almost the same value", ok:true, why:"Gray keeps only value, so similar values merge."},
-     {t:"Orange is not a real color", why:"It is; the problem is value, not hue."},
-     {t:"The copier is broken", why:"Any gray copy shows the same problem."},
-     {t:"The text is too large", why:"Size isn’t the problem; value contrast is."}
+     {t:"The two colors have almost the same value", ok:true, why:"A gray copy keeps only the values. If two values are almost the same, the text and the background merge."},
+     {t:"Orange is not a real color", why:"Orange is a real color. Think about what a gray copy keeps and what it loses."},
+     {t:"The copier is broken", why:"The copier works fine. Any gray copy would show the same problem."},
+     {t:"The text is too large", why:"Large text can disappear too if there’s too little value contrast."}
    ]},
    {id:"d1u3-cp04", lesson:"d1u3-l4", level:3, q:"A poster has a large photo on the left and nothing on the right, so it tips left. The photo must stay on the left, and the designer can’t add another photo. What is a good fix?", options:[
      {t:"Place a compact, dark block of text toward the right edge", ok:true, why:"A smaller dark element far from the center can balance a big pale one."},
-     {t:"Make the photo bigger so that it fills more of the left side", why:"That adds weight to the heavy side."},
-     {t:"Add a thin pale line on the right", why:"It is too light to balance the photo."},
-     {t:"Center the photo and leave both sides empty", why:"The photo must stay on the left, so this breaks the brief."}
+     {t:"Make the photo bigger so that it fills more of the left side", why:"A bigger photo makes the left side even heavier, and it’s too heavy already."},
+     {t:"Add a thin pale line on the right", why:"A thin, pale line is too light to balance the photo."},
+     {t:"Center the photo and leave both sides empty", why:"The brief says that the photo must stay on the left."}
    ]},
    {id:"d1u3-cp05", lesson:"d1u3-l5", level:2, q:"An app screen has a gray “Pay now” button that looks just like the gray “Back” button. What should change first?", options:[
-     {t:"Make “Pay now” stronger in several ways, and “Back” quieter", ok:true, why:"The main action should be the focal point, with more than one kind of contrast."},
-     {t:"Make both buttons bright red so that people notice them quickly", why:"If both shout, neither stands out."},
-     {t:"Make “Pay now” a slightly darker gray", why:"A timid difference is easy to miss."},
-     {t:"Remove the “Back” button", why:"People may still need it; make it quieter instead."}
+     {t:"Make “Pay now” stronger in several ways, and “Back” quieter", ok:true, why:"“Pay now” is the main action, so it should be the focal point. Use more than one kind of contrast."},
+     {t:"Make both buttons bright red so that people notice them quickly", why:"If both buttons are bright red, neither one stands out."},
+     {t:"Make “Pay now” a slightly darker gray", why:"A slightly darker gray is easy to miss."},
+     {t:"Remove the “Back” button", why:"Some people may still need to go back, so keep the button."}
    ]},
    {id:"d1u3-cp06", lesson:"d1u3-l6", level:2, q:"In a five-second test, people remember the sponsor’s logo but not the event name. What does this tell you?", options:[
-     {t:"The hierarchy is wrong: the logo is acting as level 1", ok:true, why:"The test shows what people really see first."},
-     {t:"The test failed and should be ignored", why:"The result is useful information."},
-     {t:"The event name should be removed", why:"The event name should be raised, not removed."},
-     {t:"The poster needs more text so the event name is explained", why:"More text makes the order less clear."}
+     {t:"The hierarchy is wrong: the logo is acting as level 1", ok:true, why:"The test shows what people really see first, and here that’s the logo."},
+     {t:"The test failed and should be ignored", why:"The test didn’t fail. It told you something useful about your poster."},
+     {t:"The event name should be removed", why:"People need the event name, so make it stronger. Don’t remove it."},
+     {t:"The poster needs more text so the event name is explained", why:"With more text, the order would be even less clear."}
    ]},
    {id:"d1u3-cp07", lesson:"d1u3-l7", level:2, q:"In a report, each heading is exactly halfway between two paragraphs. What is the simplest improvement?", options:[
-     {t:"Put more space above each heading than below it", ok:true, why:"The heading then joins the text it introduces."},
-     {t:"Center all the headings", why:"Centering doesn’t fix which paragraph the heading belongs to."},
-     {t:"Make the headings red", why:"Color doesn’t fix spacing."},
-     {t:"Remove all the space above and below each heading", why:"Then they no longer stand out."}
+     {t:"Put more space above each heading than below it", ok:true, why:"The heading is then close to the text that it introduces."},
+     {t:"Center all the headings", why:"A centered heading is still halfway between the two paragraphs, so people can’t tell where it belongs."},
+     {t:"Make the headings red", why:"A red heading is still halfway between the two paragraphs."},
+     {t:"Remove all the space above and below each heading", why:"Without any space around them, the headings no longer stand out."}
    ]},
    {id:"d1u3-cp08", lesson:"d1u3-l8", level:2, q:"A club’s posters each use a different typeface, color and layout, and people don’t recognize them as the club’s. What would help most?", options:[
-     {t:"Repeat a few features on every poster", ok:true, why:"Repetition makes a series recognizable."},
-     {t:"Make each poster even more different", why:"More variety makes them harder to recognize."},
-     {t:"Add more decoration to every poster", why:"Decoration doesn’t create a family by itself."},
-     {t:"Use a new symbol and a new slogan for every poster", why:"Changing everything prevents recognition."}
+     {t:"Repeat a few features on every poster", ok:true, why:"When a few features repeat, people recognize the posters as one series."},
+     {t:"Make each poster even more different", why:"If the posters differ even more, they’re harder to recognize."},
+     {t:"Add more decoration to every poster", why:"Decoration alone doesn’t make the posters look like a family."},
+     {t:"Use a new symbol and a new slogan for every poster", why:"If everything changes each time, people have nothing to recognize."}
    ]},
    {id:"d1u3-cp09", lesson:"d1u3-l9", level:2, q:"Town B has twice as many trees as town A. Which picture is honest?", options:[
-     {t:"Two bars of the same width, B’s twice as tall as A’s", ok:true, why:"Only the height changes, so the area doubles."},
-     {t:"A tree for B drawn twice as tall and twice as wide as A’s", why:"That has four times the area and exaggerates."},
-     {t:"A tree for B three times as tall as A’s", why:"Three times is not the true difference."},
-     {t:"Two trees the same size, labeled with different numbers", why:"The picture then hides the difference."}
+     {t:"Two bars of the same width, B’s twice as tall as A’s", ok:true, why:"The bars have the same width, so the bar for B has twice the height and twice the area."},
+     {t:"A tree for B drawn twice as tall and twice as wide as A’s", why:"A tree twice as tall and twice as wide has four times the area, so it exaggerates."},
+     {t:"A tree for B three times as tall as A’s", why:"Town B has twice as many trees, not three times as many."},
+     {t:"Two trees the same size, labeled with different numbers", why:"If the trees are the same size, the picture hides the difference."}
    ]},
    {id:"d1u3-cp10", lesson:"d1u3-l10", level:2, q:"On a form, each section is on its own pale card. Which Gestalt principle makes the sections read as groups?", options:[
-     {t:"Common region", ok:true, why:"Things inside one boundary are seen as a group."},
-     {t:"Closure", why:"Nothing incomplete is being completed."},
-     {t:"Common fate", why:"Nothing is moving together."},
-     {t:"Apparent movement", why:"That is about seeing motion, not grouping."}
+     {t:"Common region", ok:true, why:"Each card has an edge around it, and people see the things inside as a group."},
+     {t:"Closure", why:"Closure is when you complete something unfinished in your mind, and the cards are complete."},
+     {t:"Common fate", why:"Common fate is about things that move together, and nothing here is moving."},
+     {t:"Apparent movement", why:"Apparent movement is about seeing motion, not about seeing groups."}
    ]},
    {id:"d1u3-cp11", lesson:"d1u3-l12", level:3, q:"A blog says: “Gestalt laws prove that every viewer will see your logo exactly the way you intend.” What is the best response?", options:[
-     {t:"They are tendencies that vary between people; test with viewers", ok:true, why:"That is how researchers describe them today."},
-     {t:"Agree: the laws are exact", why:"They don’t predict exactly what each person sees."},
-     {t:"Gestalt ideas were completely disproved by brain research in the 1950s", why:"Only Köhler’s brain-field theory was not supported; grouping effects are well supported."},
-     {t:"Gestalt principles only apply to therapy", why:"Gestalt therapy is a different field that borrowed the word."}
+     {t:"They are tendencies that vary between people; test with viewers", ok:true, why:"Researchers today describe the principles as tendencies."},
+     {t:"Agree: the laws are exact", why:"The principles can’t predict exactly what each person will see."},
+     {t:"Gestalt ideas were completely disproved by brain research in the 1950s", why:"Only Köhler’s brain-field theory was not supported. The grouping effects are well supported."},
+     {t:"Gestalt principles only apply to therapy", why:"Gestalt therapy is a different field that only borrowed the word."}
    ]},
    {id:"d1u3-cp12", lesson:"d1u3-l11", level:2, q:"You made three compositions of one message. How should you choose?", options:[
-     {t:"Test them and choose the best for the job, with a reason", ok:true, why:"Judge against the job, and use evidence."},
-     {t:"Choose the one you made last", why:"The order you made them in says nothing about quality."},
-     {t:"Choose the one with the most colors", why:"More colors don’t make a stronger design."},
-     {t:"Combine the best parts of all three versions into one new page", why:"Pasting versions together usually weakens the design."}
+     {t:"Test them and choose the best for the job, with a reason", ok:true, why:"Think about the job of the design, and use what your tests showed."},
+     {t:"Choose the one you made last", why:"The version you made last isn’t better just because it’s the last one."},
+     {t:"Choose the one with the most colors", why:"A design doesn’t get stronger just because it has more colors."},
+     {t:"Combine the best parts of all three versions into one new page", why:"If you paste parts of three versions together, the design usually gets weaker."}
    ]},
    {id:"d1u3-cp13", lesson:"d1u3-l13", level:2, q:"You compare your first and final posters. Which sentence is a judgment linked to the job?", options:[
-     {t:"“In the final one, people find the day and place first, as the job needs.”", ok:true, why:"It links what people see to the poster’s purpose."},
-     {t:"“The final one has a navy background.”", why:"That describes; it doesn’t judge."},
-     {t:"“I like the final one more.”", why:"That is taste, without a reason."},
-     {t:"“The first one uses four lines of text.”", why:"That describes; it doesn’t judge."}
+     {t:"“In the final one, people find the day and place first, as the job needs.”", ok:true, why:"The sentence links what people see to the purpose of the poster."},
+     {t:"“The final one has a navy background.”", why:"The sentence describes the poster, but it doesn’t judge it."},
+     {t:"“I like the final one more.”", why:"The sentence is only about taste, and it gives no reason."},
+     {t:"“The first one uses four lines of text.”", why:"The sentence describes the poster, but it doesn’t judge it."}
    ]}
   ],
   codex:[
@@ -2421,482 +2421,482 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u3-q01", lesson:"d1u3-l1", level:1, q:"Which list contains only elements of design?", options:[
-     {t:"Point, line, shape, texture", ok:true, why:"These are all things you can see and place."},
-     {t:"Balance, contrast, hierarchy, scale", why:"These are principles: ways of arranging."},
-     {t:"Point, balance, shape, alignment", why:"Balance and alignment are principles."},
-     {t:"Brief, audience, message, deadline", why:"These belong to planning, not to the visual elements."}
+     {t:"Point, line, shape, texture", ok:true, why:"You can see all four of these and place them on a page."},
+     {t:"Balance, contrast, hierarchy, scale", why:"All four of these are ways of arranging things, so they’re principles."},
+     {t:"Point, balance, shape, alignment", why:"Point and shape are elements, but balance and alignment are principles."},
+     {t:"Brief, audience, message, deadline", why:"You need these four when you plan a design, but they aren’t visual elements."}
    ]},
    {id:"d1u3-q02", lesson:"d1u3-l1", level:2, q:"Several small circles are placed one after another in a gentle curve across a poster. What will most viewers see?", options:[
-     {t:"A curved line that leads the eye", ok:true, why:"Points in a row are read as a line."},
-     {t:"A random scatter with no direction", why:"Points in an ordered row form a line, not a scatter."},
-     {t:"A large solid shape", why:"They would need to be much closer and filled in to read as one shape."},
-     {t:"Nothing, because small circles are invisible from a distance", why:"Small points are still seen, especially in a row."}
+     {t:"A curved line that leads the eye", ok:true, why:"When points are in a row, people see them as a line."},
+     {t:"A random scatter with no direction", why:"The circles follow each other in order, so people don’t see a random scatter."},
+     {t:"A large solid shape", why:"To look like one shape, the circles would have to be much closer together and filled in."},
+     {t:"Nothing, because small circles are invisible from a distance", why:"People still see small points, especially when they’re in a row."}
    ]},
    {id:"d1u3-q03", lesson:"d1u3-l1", level:1, q:"What is an implied line?", options:[
-     {t:"A line the eye sees though none is drawn", ok:true, why:"The eye joins things that line up or point the same way."},
-     {t:"A very thin line drawn with a fine pen or brush", why:"A thin line is still drawn."},
-     {t:"A dashed line", why:"A dashed line is drawn in pieces."},
-     {t:"A line made only with a ruler", why:"How it is drawn doesn’t make it implied."}
+     {t:"A line the eye sees though none is drawn", ok:true, why:"When things line up or point the same way, your eye joins them into a line."},
+     {t:"A very thin line drawn with a fine pen or brush", why:"However thin the line is, somebody has drawn it."},
+     {t:"A dashed line", why:"A dashed line is drawn too, only in pieces."},
+     {t:"A line made only with a ruler", why:"A line made with a ruler is still a drawn line."}
    ]},
    {id:"d1u3-q04", lesson:"d1u3-l1", level:2, q:"A children’s nursery wants its sign to feel soft and friendly. Which shapes are the better starting point?", options:[
      {t:"Organic, rounded shapes like clouds and leaves", ok:true, why:"Round, organic shapes tend to feel soft and natural."},
-     {t:"Sharp zigzags and spiky stars", why:"Sharp shapes tend to feel tense or energetic."},
-     {t:"Thin, exact squares in a strict grid", why:"These feel ordered and precise rather than soft."},
-     {t:"Shape doesn’t affect feeling at all", why:"Shapes carry feeling, as the bouba/kiki test shows."}
+     {t:"Sharp zigzags and spiky stars", why:"Sharp shapes tend to feel tense or energetic, not soft."},
+     {t:"Thin, exact squares in a strict grid", why:"Exact squares in a grid feel ordered and precise, not soft."},
+     {t:"Shape doesn’t affect feeling at all", why:"Shapes do carry feeling, as the bouba/kiki test shows."}
    ]},
    {id:"d1u3-q05", lesson:"d1u3-l1", level:3, q:"Joon designs an icon for “recycling bin” that must work at 24 pixels on a phone. His first version has a bin with handles, a lid hinge, ribbed sides and three arrows. What is the best advice?", options:[
-     {t:"Keep only the few shapes that make it recognizable", ok:true, why:"Fine details vanish at small sizes; simple shapes read best."},
-     {t:"Add a drop shadow so the details stand out", why:"A shadow adds more detail, which blurs at small sizes."},
-     {t:"Make the lines thinner so that all of the details still fit in", why:"Thinner lines disappear even faster when small."},
-     {t:"Replace it with a photo of a real bin", why:"Photos are hard to read at tiny sizes."}
+     {t:"Keep only the few shapes that make it recognizable", ok:true, why:"Fine details vanish at a small size, so simple shapes are easiest to read."},
+     {t:"Add a drop shadow so the details stand out", why:"A shadow is one more detail, and it blurs at a small size."},
+     {t:"Make the lines thinner so that all of the details still fit in", why:"Thinner lines disappear even sooner when the icon is small."},
+     {t:"Replace it with a photo of a real bin", why:"Photos are hard to read when they’re tiny."}
    ]},
    {id:"d1u3-q06", lesson:"d1u3-l1", level:2, q:"Someone says a triangle always means danger. What is the most accurate reply?", options:[
-     {t:"Shapes carry feelings, but context decides meaning", ok:true, why:"Meaning depends on where and how a shape is used."},
-     {t:"Agree: every culture reads triangles as a sign of danger or warning", why:"Meanings depend on context and culture."},
-     {t:"Shapes have no feeling or meaning at all", why:"Sharp and round shapes reliably feel different."},
-     {t:"Only circles have fixed meanings", why:"No shape has one fixed meaning everywhere."}
+     {t:"Shapes carry feelings, but context decides meaning", ok:true, why:"The meaning of a shape depends on where and how somebody uses it."},
+     {t:"Agree: every culture reads triangles as a sign of danger or warning", why:"A shape can mean different things in different places and cultures."},
+     {t:"Shapes have no feeling or meaning at all", why:"Shapes do carry feeling. Sharp and round shapes reliably feel different."},
+     {t:"Only circles have fixed meanings", why:"No shape has one meaning that is the same everywhere, and that includes circles."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u3-q07", lesson:"d1u3-l2", level:1, q:"What is positive space?", options:[
-     {t:"The shapes, text and pictures placed on the page", ok:true, why:"Positive space is what you put down."},
-     {t:"The empty area around everything", why:"That is negative space."},
-     {t:"Any bright, cheerful color used anywhere in the design", why:"Positive space is about placement, not mood or color."},
-     {t:"The margins only", why:"Margins are part of the negative space."}
+     {t:"The shapes, text and pictures placed on the page", ok:true, why:"Everything that you put on the page is positive space."},
+     {t:"The empty area around everything", why:"The empty area is called negative space."},
+     {t:"Any bright, cheerful color used anywhere in the design", why:"Positive space has nothing to do with mood or color. Think about what is placed on the page."},
+     {t:"The margins only", why:"The margins are empty, so they’re part of the negative space."}
    ]},
    {id:"d1u3-q08", lesson:"d1u3-l2", level:2, q:"A notice has every line the same small distance apart, and text right up to the edges. Which change helps most, without removing any words?", options:[
-     {t:"Add margins and put bigger gaps between groups than inside them", ok:true, why:"Unequal space shows structure and lets the page breathe."},
-     {t:"Make all the gaps even smaller", why:"That makes the crowding worse."},
-     {t:"Add a thick, dark border around the edge to hold everything together", why:"A border doesn’t create space between groups."},
-     {t:"Fill the corners with pictures", why:"That makes the page busier."}
+     {t:"Add margins and put bigger gaps between groups than inside them", ok:true, why:"Bigger gaps between groups show how the notice is organized, and margins let the page breathe."},
+     {t:"Make all the gaps even smaller", why:"With smaller gaps, the notice would be even more crowded."},
+     {t:"Add a thick, dark border around the edge to hold everything together", why:"A border goes around the page, but it doesn’t put any space between the groups."},
+     {t:"Fill the corners with pictures", why:"Pictures in the corners make the page even busier."}
    ]},
    {id:"d1u3-q09", lesson:"d1u3-l2", level:1, q:"Who studied figure–ground and made the vase-or-faces example famous?", options:[
      {t:"Edgar Rubin, a Danish psychologist, in 1915", ok:true, why:"Rubin’s work on figure and ground dates from 1915."},
-     {t:"William Morris, in the 1890s", why:"Morris was a designer of the Arts and Crafts movement."},
-     {t:"Josef Müller-Brockmann, in 1960", why:"He was a Swiss graphic designer known for grids."},
+     {t:"William Morris, in the 1890s", why:"Morris was a designer in the Arts and Crafts movement."},
+     {t:"Josef Müller-Brockmann, in 1960", why:"Müller-Brockmann was a Swiss graphic designer who is known for grids."},
      {t:"Max Wertheimer, in 1912", why:"Wertheimer’s 1912 study was about apparent movement."}
    ]},
    {id:"d1u3-q10", lesson:"d1u3-l2", level:2, q:"Which design should have a stable figure–ground, not a reversible one?", options:[
-     {t:"A fire exit sign", ok:true, why:"Emergency signs must be read instantly, with no puzzle."},
-     {t:"A logo for a puzzle café", why:"A reversible figure could suit a puzzle café."},
-     {t:"A poster for an art show about illusions", why:"A reversible figure fits the subject."},
-     {t:"A pattern for wrapping paper", why:"Patterns may be ambiguous on purpose."}
+     {t:"A fire exit sign", ok:true, why:"People must understand an emergency sign instantly, so it can’t be a puzzle."},
+     {t:"A logo for a puzzle café", why:"People who like puzzles might enjoy a reversible figure, so it could suit this café."},
+     {t:"A poster for an art show about illusions", why:"The show is about illusions, so a reversible figure fits the subject."},
+     {t:"A pattern for wrapping paper", why:"A pattern may be ambiguous on purpose, because nobody has to read it."}
    ]},
    {id:"d1u3-q11", lesson:"d1u3-l2", level:3, q:"Amaru says empty space is wasted money on a printed flyer and wants to fill it. What is the best reply?", options:[
-     {t:"Space helps people find the important parts, so the flyer works better", ok:true, why:"Empty space is part of the design, not waste."},
-     {t:"Agree, and add as much text and as many pictures as will fit on the page", why:"A crowded flyer is harder to read and easier to ignore."},
-     {t:"Space only matters on screens", why:"Space works the same way in print."},
-     {t:"Fill the space with a background photo instead", why:"A busy background can hurt readability."}
+     {t:"Space helps people find the important parts, so the flyer works better", ok:true, why:"Empty space isn’t wasted. It’s part of the design."},
+     {t:"Agree, and add as much text and as many pictures as will fit on the page", why:"A crowded flyer is harder to read, and people ignore it more easily."},
+     {t:"Space only matters on screens", why:"Space works in the same way in print and on screens."},
+     {t:"Fill the space with a background photo instead", why:"A busy photo behind the text can make the flyer hard to read."}
    ]},
    {id:"d1u3-q12", lesson:"d1u3-l2", level:2, q:"Which statement about cultures and empty space is most accurate?", options:[
-     {t:"Many traditions value emptiness; no culture is minimal by nature", ok:true, why:"Every tradition also has busy and colorful work."},
-     {t:"Only Japanese designers use empty space", why:"Designers everywhere use space."},
-     {t:"Chinese painting never leaves paper blank", why:"Leaving areas blank (“leaving white”) is a known practice."},
-     {t:"Empty space is a modern Western invention", why:"Uses of empty space are much older and widespread."}
+     {t:"Many traditions value emptiness; no culture is minimal by nature", ok:true, why:"Traditions that value empty space have busy, colorful work too."},
+     {t:"Only Japanese designers use empty space", why:"Designers everywhere use empty space, not only in Japan."},
+     {t:"Chinese painting never leaves paper blank", why:"Leaving areas of the paper blank is a known practice, and it’s called “leaving white”."},
+     {t:"Empty space is a modern Western invention", why:"People used empty space long before that, in many parts of the world."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u3-q13", lesson:"d1u3-l3", level:1, q:"What is value contrast?", options:[
-     {t:"The difference in lightness between two things", ok:true, why:"One example is the difference between text and its background."},
-     {t:"The difference in price between two print jobs", why:"Value here means lightness."},
-     {t:"The difference between two hues of the same lightness", why:"Those have hue contrast but little value contrast."},
-     {t:"How shiny a surface is", why:"Shine is closer to texture."}
+     {t:"The difference in lightness between two things", ok:true, why:"You can see value contrast between text and its background, for example."},
+     {t:"The difference in price between two print jobs", why:"In design, value means lightness. It has nothing to do with price."},
+     {t:"The difference between two hues of the same lightness", why:"Two hues of the same lightness have hue contrast, but little value contrast."},
+     {t:"How shiny a surface is", why:"How shiny a surface is belongs more to texture."}
    ]},
    {id:"d1u3-q14", lesson:"d1u3-l3", level:2, q:"Light gray body text on a white page measures 2.9:1. Does it meet WCAG 2.2 level AA for normal text?", options:[
-     {t:"No: normal text needs at least 4.5:1", ok:true, why:"2.9:1 is below the minimum."},
-     {t:"Yes: anything above 2:1 passes", why:"The minimum for normal text is 4.5:1."},
-     {t:"Yes, because gray on white always passes", why:"Light grays often fail."},
-     {t:"It passes if the text is in italics", why:"Italics don’t change the contrast requirement."}
+     {t:"No: normal text needs at least 4.5:1", ok:true, why:"At 2.9:1, the text is below the minimum for normal text."},
+     {t:"Yes: anything above 2:1 passes", why:"A ratio of 2:1 isn’t enough. The minimum for normal text is 4.5:1."},
+     {t:"Yes, because gray on white always passes", why:"Gray on white doesn’t always pass. Light grays often fail."},
+     {t:"It passes if the text is in italics", why:"Text in italics needs the same contrast as other text."}
    ]},
    {id:"d1u3-q15", lesson:"d1u3-l3", level:2, q:"What does a grayscale test help you find?", options:[
-     {t:"Colors that differ in hue but are close in value", ok:true, why:"Removing color shows value only."},
-     {t:"Spelling mistakes", why:"A gray version doesn’t check spelling."},
-     {t:"The exact print cost", why:"It is a visual check, not a cost check."},
-     {t:"Which typeface and which font size are used in the design", why:"It shows lightness, not typefaces."}
+     {t:"Colors that differ in hue but are close in value", ok:true, why:"Without color, you see only the values. Colors that looked different can turn out to be almost the same."},
+     {t:"Spelling mistakes", why:"A gray version doesn’t help you check the spelling."},
+     {t:"The exact print cost", why:"You use the test to check how the design looks, not what it costs."},
+     {t:"Which typeface and which font size are used in the design", why:"The test shows how light or dark things are. It doesn’t tell you about typefaces."}
    ]},
    {id:"d1u3-q16", lesson:"d1u3-l3", level:1, q:"Which is an example of tactile texture?", options:[
-     {t:"Raised letters on a wedding invitation", ok:true, why:"You can feel them with your fingers."},
-     {t:"A photo of tree bark on a website", why:"On a screen, it is only visual texture."},
-     {t:"A dot pattern printed flat on smooth paper", why:"You see it but can’t feel it."},
-     {t:"A gradient from light to dark", why:"A gradient is a change of value, not texture you can feel."}
+     {t:"Raised letters on a wedding invitation", ok:true, why:"You can feel the raised letters with your fingers."},
+     {t:"A photo of tree bark on a website", why:"You can see the bark on the screen, but you can’t feel it, so it’s only visual texture."},
+     {t:"A dot pattern printed flat on smooth paper", why:"You can see the dots, but the paper feels smooth."},
+     {t:"A gradient from light to dark", why:"In a gradient, the value changes. There’s no texture that you can feel."}
    ]},
    {id:"d1u3-q17", lesson:"d1u3-l3", level:3, q:"Priya’s café menu prints the prices over a photo of rough wood grain, and customers ask her to read prices aloud. What should she change?", options:[
-     {t:"Put the prices on a calm, plain area and keep the wood for a border", ok:true, why:"Texture lowers contrast; keep it away from small text."},
-     {t:"Make the wood grain darker so the prices look more serious and stand out", why:"A darker, busy texture still fights with the text."},
-     {t:"Print the prices in a thinner font", why:"Thin letters are even harder to read on texture."},
-     {t:"Add more texture to the rest of the menu", why:"That makes the whole menu harder to read."}
+     {t:"Put the prices on a calm, plain area and keep the wood for a border", ok:true, why:"Texture lowers the contrast, so keep it away from small text."},
+     {t:"Make the wood grain darker so the prices look more serious and stand out", why:"Dark wood grain is still busy, and it still fights with the prices."},
+     {t:"Print the prices in a thinner font", why:"Thin letters are even harder to read on a texture."},
+     {t:"Add more texture to the rest of the menu", why:"With more texture, the whole menu would be harder to read."}
    ]},
    {id:"d1u3-q18", lesson:"d1u3-l3", level:2, q:"What is a notan sketch?", options:[
-     {t:"A plan in two or three values, made before choosing colors", ok:true, why:"It shows where the big light and dark shapes go."},
-     {t:"A Japanese typeface", why:"Notan means “dark–light”; it is a way of planning."},
-     {t:"A finished color poster", why:"A notan sketch comes before color."},
-     {t:"A tool that measures the exact contrast ratio between two colors", why:"A checker measures ratios; a notan sketch plans shapes."}
+     {t:"A plan in two or three values, made before choosing colors", ok:true, why:"The sketch shows you where the big light and dark shapes go."},
+     {t:"A Japanese typeface", why:"Notan means “dark–light”. It’s a way of planning, not a typeface."},
+     {t:"A finished color poster", why:"You make a notan sketch before you add any color."},
+     {t:"A tool that measures the exact contrast ratio between two colors", why:"A contrast checker measures ratios. A notan sketch helps you plan shapes."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u3-q19", lesson:"d1u3-l4", level:1, q:"Which kind of balance mirrors one side of a design on the other?", options:[
-     {t:"Symmetrical", ok:true, why:"Each side is a mirror of the other."},
-     {t:"Asymmetrical", why:"Asymmetrical balance uses different sides with equal weights."},
-     {t:"Radial", why:"Radial balance spreads from a center."},
-     {t:"Progressive", why:"Progressive describes a kind of rhythm, not balance."}
+     {t:"Symmetrical", ok:true, why:"In symmetrical balance, one side is a mirror image of the other."},
+     {t:"Asymmetrical", why:"In asymmetrical balance, the two sides are different but have equal weight."},
+     {t:"Radial", why:"In radial balance, things spread out from a center."},
+     {t:"Progressive", why:"“Progressive” describes a kind of rhythm, not a kind of balance."}
    ]},
    {id:"d1u3-q20", lesson:"d1u3-l4", level:2, q:"Which element would usually carry the most visual weight on a white poster?", options:[
-     {t:"A small photo of a smiling face", ok:true, why:"Faces attract attention strongly, even when small."},
-     {t:"A large, very pale gray rectangle", why:"Pale things close to the background feel light."},
-     {t:"A thin light line", why:"Thin, pale lines carry little weight."},
-     {t:"A wide empty margin", why:"Empty space carries no weight of its own."}
+     {t:"A small photo of a smiling face", ok:true, why:"Faces attract a lot of attention, even when they’re small."},
+     {t:"A large, very pale gray rectangle", why:"The rectangle is large, but it’s almost as pale as the background, so it feels light."},
+     {t:"A thin light line", why:"A thin, pale line has little visual weight."},
+     {t:"A wide empty margin", why:"An empty margin has no visual weight of its own."}
    ]},
    {id:"d1u3-q21", lesson:"d1u3-l4", level:2, q:"A badge for a 25th anniversary places “25” in the center with stars evenly spaced around the edge. What kind of balance is this?", options:[
-     {t:"Radial", ok:true, why:"Elements spread out evenly from a center."},
-     {t:"Asymmetrical", why:"Nothing is weighted differently on each side."},
-     {t:"Off-balance on purpose", why:"The even spacing makes it very stable."},
-     {t:"No balance at all", why:"It is clearly balanced around its center."}
+     {t:"Radial", ok:true, why:"The stars are spread out evenly around the center."},
+     {t:"Asymmetrical", why:"The stars go evenly all around, so no side is different from the others."},
+     {t:"Off-balance on purpose", why:"The stars are evenly spaced, so the badge looks very stable."},
+     {t:"No balance at all", why:"The badge does have balance. Everything is arranged around its center."}
    ]},
    {id:"d1u3-q22", lesson:"d1u3-l4", level:3, q:"Diego is designing a poster for a youth skateboarding contest. His centered, symmetrical draft feels too calm. What should he try?", options:[
-     {t:"Asymmetry: a big diagonal image balanced by a small dark text block", ok:true, why:"Asymmetry feels active and suits the subject."},
-     {t:"Make everything smaller and add more space", why:"That makes it calmer, not more active."},
-     {t:"A radial layout like a seal", why:"Radial balance feels complete and focused, not energetic."},
-     {t:"Keep it symmetrical but change the text to a lighter gray so it feels softer", why:"Lighter colors make it even quieter."}
+     {t:"Asymmetry: a big diagonal image balanced by a small dark text block", ok:true, why:"An asymmetrical layout feels active, and that suits a skateboarding contest."},
+     {t:"Make everything smaller and add more space", why:"Smaller elements and more space would make the poster even calmer."},
+     {t:"A radial layout like a seal", why:"A radial layout feels complete and focused, not energetic."},
+     {t:"Keep it symmetrical but change the text to a lighter gray so it feels softer", why:"Lighter text would make the poster even quieter."}
    ]},
    {id:"d1u3-q23", lesson:"d1u3-l4", level:1, q:"You are placing one large photo of a singer on an asymmetrical poster. How can the rule of thirds help?", options:[
-     {t:"Put the singer’s face near where a third-line crosses another, off-center", ok:true, why:"It is a quick starting habit for an off-center focal point."},
-     {t:"Put the face exactly in the center, because thirds only apply to landscapes", why:"Centering gives symmetry; the rule of thirds is for off-center placement, in any kind of picture."},
-     {t:"Cut the photo into three equal strips and spread them across the page", why:"The rule divides the frame with lines; it doesn’t cut the picture up."},
-     {t:"Make the photo exactly one third of the page wide", why:"The rule is about where things go, not their size."}
+     {t:"Put the singer’s face near where a third-line crosses another, off-center", ok:true, why:"The rule of thirds is a quick way to start when you want an off-center focal point."},
+     {t:"Put the face exactly in the center, because thirds only apply to landscapes", why:"In the center, the face would make the poster symmetrical. The rule of thirds is for off-center placement, in any kind of picture."},
+     {t:"Cut the photo into three equal strips and spread them across the page", why:"You only imagine the lines on the picture. You don’t cut the photo up."},
+     {t:"Make the photo exactly one third of the page wide", why:"The rule of thirds helps you decide where things go, not how big they are."}
    ]},
    {id:"d1u3-q24", lesson:"d1u3-l4", level:2, q:"How do two small dark squares far from the center balance one big pale square near it?", options:[
-     {t:"Darkness and distance from the center add weight, as on a seesaw", ok:true, why:"Weight and position both count."},
-     {t:"They can’t; only shapes of exactly equal size can ever balance each other", why:"Visual weight is more than size."},
-     {t:"Two of anything always outweigh one, whatever its size or value", why:"Number alone doesn’t decide weight; darkness, size and position do."},
-     {t:"Because the eye ignores pale shapes completely", why:"Pale shapes still have some weight."}
+     {t:"Darkness and distance from the center add weight, as on a seesaw", ok:true, why:"Dark things look heavier, and things far from the center count for more, as on a seesaw."},
+     {t:"They can’t; only shapes of exactly equal size can ever balance each other", why:"Visual weight depends on more than size, so different shapes can balance each other."},
+     {t:"Two of anything always outweigh one, whatever its size or value", why:"The number of shapes alone doesn’t decide it. Darkness, size and position count too."},
+     {t:"Because the eye ignores pale shapes completely", why:"Pale shapes are lighter, but they still have some weight."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u3-q25", lesson:"d1u3-l5", level:1, q:"What is a focal point?", options:[
-     {t:"The place in a design where the eye goes first", ok:true, why:"Emphasis creates it."},
-     {t:"The exact center of the page", why:"A focal point can be anywhere."},
-     {t:"The camera lens setting used for a photo", why:"In design, it means where the eye goes first."},
-     {t:"The last thing people read", why:"It is the first, not the last."}
+     {t:"The place in a design where the eye goes first", ok:true, why:"You create a focal point with emphasis."},
+     {t:"The exact center of the page", why:"A focal point can be anywhere on the page."},
+     {t:"The camera lens setting used for a photo", why:"A lens setting belongs to photography. In design, a focal point is where the eye goes first."},
+     {t:"The last thing people read", why:"People see the focal point first, not last."}
    ]},
    {id:"d1u3-q26", lesson:"d1u3-l5", level:2, q:"A poster’s title is 18 pt and its text is 16 pt, same weight and color. Why does the title not stand out?", options:[
-     {t:"The difference is too small; timid contrast looks like a mistake", ok:true, why:"Make the difference large and clear, often in two ways."},
-     {t:"Titles should always be smaller than the text, so they don’t distract readers", why:"Titles are usually larger."},
-     {t:"Titles need a different typeface from the text before they can stand out", why:"A new typeface can help, but a big step in size or weight works alone."},
-     {t:"Because the poster needs a border", why:"A border doesn’t create contrast between title and text."}
+     {t:"The difference is too small; timid contrast looks like a mistake", ok:true, why:"The difference should be large and clear, and it often helps to use two kinds of contrast."},
+     {t:"Titles should always be smaller than the text, so they don’t distract readers", why:"Titles are usually larger than the text, not smaller."},
+     {t:"Titles need a different typeface from the text before they can stand out", why:"A new typeface can help, but you don’t need one. A big step in size or weight is enough."},
+     {t:"Because the poster needs a border", why:"A border doesn’t make the title look different from the text."}
    ]},
    {id:"d1u3-q27", lesson:"d1u3-l5", level:1, q:"Which is an example of contrast by isolation?", options:[
-     {t:"One short line of text alone in a large empty area", ok:true, why:"Empty space around it makes it stand out."},
-     {t:"A word in bold in a paragraph", why:"That is contrast of weight."},
-     {t:"A single red button on a gray screen in a shopping app", why:"That is contrast of color."},
-     {t:"A huge title over small text", why:"That is contrast of size."}
+     {t:"One short line of text alone in a large empty area", ok:true, why:"The line stands out because there’s empty space all around it."},
+     {t:"A word in bold in a paragraph", why:"The bold word differs in weight."},
+     {t:"A single red button on a gray screen in a shopping app", why:"The button stands out by its color."},
+     {t:"A huge title over small text", why:"The title stands out by its size."}
    ]},
    {id:"d1u3-q28", lesson:"d1u3-l5", level:3, q:"A school’s online form marks errors only by turning the field border red. A parent with red–green color vision deficiency can’t find the errors. What is the best fix?", options:[
-     {t:"Add an error message in words and an icon next to each field", ok:true, why:"Color must not be the only signal (WCAG 1.4.1)."},
-     {t:"Use a brighter, more saturated red for the borders of fields with errors", why:"Any red alone still relies on color only."},
-     {t:"Turn the whole page red when there is an error", why:"That still relies on color and doesn’t show which field."},
-     {t:"Ask the parent to use another device", why:"The design should work for everyone."}
+     {t:"Add an error message in words and an icon next to each field", ok:true, why:"Color must not be the only signal (WCAG 1.4.1). Words and an icon work for the parent too."},
+     {t:"Use a brighter, more saturated red for the borders of fields with errors", why:"Even a brighter red is still only a color, so the parent might miss it."},
+     {t:"Turn the whole page red when there is an error", why:"A red page is still only a color signal, and it doesn’t show which field has the error."},
+     {t:"Ask the parent to use another device", why:"A new device won’t help. The form should work for everyone."}
    ]},
    {id:"d1u3-q29", lesson:"d1u3-l5", level:2, q:"Which emphasis plan is best for a short notice?", options:[
-     {t:"One line very large and bold; one line medium bold; the rest plain", ok:true, why:"It gives clear levels, with one focal point."},
-     {t:"Every line in bold capitals", why:"When everything shouts, nothing stands out."},
-     {t:"Bold, italic, underline and red on the most important line", why:"Piling up signals looks like shouting."},
-     {t:"No emphasis at all, so it looks calm", why:"Without emphasis, readers don’t know where to start."}
+     {t:"One line very large and bold; one line medium bold; the rest plain", ok:true, why:"The notice has clear levels and one focal point."},
+     {t:"Every line in bold capitals", why:"If every line is loud, nothing stands out."},
+     {t:"Bold, italic, underline and red on the most important line", why:"Four signals on one line look like shouting."},
+     {t:"No emphasis at all, so it looks calm", why:"Without any emphasis, readers don’t know where to start."}
    ]},
    {id:"d1u3-q30", lesson:"d1u3-l5", level:2, q:"What does WCAG 2.2 say about flashing content?", options:[
-     {t:"Nothing should flash more than three times in any one second", ok:true, why:"Flashing can trigger seizures in some people (SC 2.3.1)."},
-     {t:"Flashing is the best way to show emphasis", why:"Flashing can be dangerous and is limited."},
-     {t:"Flashing is allowed as long as the flashing color is red or orange", why:"Red flashes are a particular risk, not an exception."},
-     {t:"WCAG has no rules about flashing", why:"It has a specific rule about it."}
+     {t:"Nothing should flash more than three times in any one second", ok:true, why:"Flashing can cause seizures in some people, so WCAG limits it (SC 2.3.1)."},
+     {t:"Flashing is the best way to show emphasis", why:"Flashing can be dangerous, so WCAG limits it."},
+     {t:"Flashing is allowed as long as the flashing color is red or orange", why:"Red flashes aren’t an exception. They’re a particular risk."},
+     {t:"WCAG has no rules about flashing", why:"WCAG does have a rule about flashing."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u3-q31", lesson:"d1u3-l6", level:1, q:"How many levels of hierarchy does the BCcampus textbook suggest for most text?", options:[
-     {t:"Three: title, a middle level, and the text block", ok:true, why:"Three clear levels suit most jobs."},
-     {t:"One: everything the same", why:"That has no hierarchy."},
-     {t:"Seven, one for each day", why:"Too many levels blur the order."},
-     {t:"As many as there are lines of text", why:"Each line can’t be its own level."}
+     {t:"Three: title, a middle level, and the text block", ok:true, why:"Three clear levels are enough for most jobs."},
+     {t:"One: everything the same", why:"If everything looks the same, there’s no hierarchy."},
+     {t:"Seven, one for each day", why:"With so many levels, people can’t see which part comes first."},
+     {t:"As many as there are lines of text", why:"Not every line can have a level of its own."}
    ]},
    {id:"d1u3-q32", lesson:"d1u3-l6", level:2, q:"Before choosing any sizes for a poster, what should you do first?", options:[
-     {t:"Rank the facts into levels 1, 2 and 3", ok:true, why:"Decide the order, then make it visible."},
-     {t:"Choose the background color", why:"Color comes after you know the order."},
-     {t:"Pick the most decorative typeface", why:"Typefaces come later and should serve the order."},
-     {t:"Add a border", why:"A border doesn’t decide what is most important."}
+     {t:"Rank the facts into levels 1, 2 and 3", ok:true, why:"First decide on the order, and then make it visible with sizes."},
+     {t:"Choose the background color", why:"You can choose colors later, when you know the order."},
+     {t:"Pick the most decorative typeface", why:"Choose the typeface later. It should help people see the order."},
+     {t:"Add a border", why:"A border doesn’t help you decide what is most important."}
    ]},
    {id:"d1u3-q33", lesson:"d1u3-l6", level:2, q:"With the squint test on, your poster looks like an even gray block. What does that mean?", options:[
-     {t:"There is no clear entry point; the levels are too similar", ok:true, why:"Strong hierarchy survives blurring."},
-     {t:"The poster is perfectly balanced, so nothing needs to change", why:"Even gray means nothing stands out, not good balance."},
-     {t:"The text is too large", why:"Large text would show as a dark shape when blurred."},
-     {t:"The squint test only works on photos", why:"It works on any design."}
+     {t:"There is no clear entry point; the levels are too similar", ok:true, why:"If the hierarchy is strong, you still see it when the poster is blurred."},
+     {t:"The poster is perfectly balanced, so nothing needs to change", why:"An even gray block doesn’t show good balance. It shows that nothing stands out."},
+     {t:"The text is too large", why:"Large text would show up as a dark shape in the blur."},
+     {t:"The squint test only works on photos", why:"You can use the squint test on any design."}
    ]},
    {id:"d1u3-q34", lesson:"d1u3-l6", level:3, q:"Fatima’s cereal box shows a large bowl photo, the brand name and a small, bright yellow “NEW” starburst. Testers see the photo, then the starburst, then the brand. She wants the brand second. What should she do?", options:[
-     {t:"Make the starburst calmer or smaller, and the brand name stronger", ok:true, why:"Small, bright, isolated elements jump the hierarchy."},
-     {t:"Remove the photo", why:"The photo works well as level 1 for food."},
-     {t:"Make the starburst even brighter", why:"That pushes the brand further down."},
-     {t:"Move the brand name to the bottom of the box, away from the photo", why:"That would lower it, not raise it."}
+     {t:"Make the starburst calmer or smaller, and the brand name stronger", ok:true, why:"The starburst is small, but it’s bright and stands alone, so it jumps ahead of the brand."},
+     {t:"Remove the photo", why:"A photo of the food works well as level 1 on a cereal box."},
+     {t:"Make the starburst even brighter", why:"A brighter starburst would push the brand even further down."},
+     {t:"Move the brand name to the bottom of the box, away from the photo", why:"At the bottom of the box, people would notice the brand even later."}
    ]},
    {id:"d1u3-q35", lesson:"d1u3-l6", level:2, q:"Where do readers of a Hebrew poster usually start, if nothing else stands out?", options:[
      {t:"Near the top right", ok:true, why:"Hebrew is read from right to left."},
-     {t:"Near the top left", why:"That is typical for left-to-right languages."},
-     {t:"At the bottom", why:"Readers rarely start at the bottom."},
-     {t:"In the middle, always", why:"Only if something there stands out."}
+     {t:"Near the top left", why:"The top left is where readers usually start in languages that are read from left to right."},
+     {t:"At the bottom", why:"Readers rarely start at the bottom of a poster."},
+     {t:"In the middle, always", why:"Readers start in the middle only if something there stands out."}
    ]},
    {id:"d1u3-q36", lesson:"d1u3-l6", level:2, q:"A web page has long paragraphs with no headings, and eye-tracking shows people only scan the top and the left side. What is the best response?", options:[
-     {t:"Add clear headings, short groups and key words at the start of lines", ok:true, why:"Good hierarchy gives scanners something to hold on to."},
-     {t:"Put all the text in one even longer paragraph", why:"That makes scanning harder."},
-     {t:"Copy the F shape as the page layout, since that is how people read anyway", why:"The F-pattern is a warning sign, not a layout."},
-     {t:"Make all the text bold", why:"When everything is bold, nothing stands out."}
+     {t:"Add clear headings, short groups and key words at the start of lines", ok:true, why:"With a good hierarchy, people who scan can quickly find what they need."},
+     {t:"Put all the text in one even longer paragraph", why:"One long paragraph is even harder to scan."},
+     {t:"Copy the F shape as the page layout, since that is how people read anyway", why:"The F-pattern is a warning sign that the page is hard to scan. It isn’t a layout to copy."},
+     {t:"Make all the text bold", why:"When all the text is bold, nothing stands out."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u3-q37", lesson:"d1u3-l7", level:1, q:"Which alignment usually works best for a long paragraph in English?", options:[
-     {t:"Flush left", ok:true, why:"Every line starts at the same edge."},
-     {t:"Centered", why:"Centered lines start in different places."},
-     {t:"Flush right", why:"In English, a ragged left edge is hard to read."},
+     {t:"Flush left", ok:true, why:"Every line starts at the same edge, so the eye finds it easily."},
+     {t:"Centered", why:"In centered text, each line starts in a different place."},
+     {t:"Flush right", why:"In flush right text, the left edge is ragged, and that makes English hard to read."},
      {t:"Each line on a slant", why:"Slanted lines are very hard to read."}
    ]},
    {id:"d1u3-q38", lesson:"d1u3-l7", level:2, q:"On a paper form, each label is placed halfway between two boxes. What principle is being broken?", options:[
-     {t:"Proximity: a label should be clearly closer to its own box", ok:true, why:"Near means related."},
-     {t:"Radial balance, because the form has no clear center point", why:"Balance isn’t the issue here."},
-     {t:"Texture", why:"Texture isn’t involved."},
-     {t:"Scale", why:"The sizes are not the problem."}
+     {t:"Proximity: a label should be clearly closer to its own box", ok:true, why:"When things are near each other, people think that they’re related."},
+     {t:"Radial balance, because the form has no clear center point", why:"The form’s balance may be fine. Look at where the labels are."},
+     {t:"Texture", why:"The problem has nothing to do with texture."},
+     {t:"Scale", why:"The labels and boxes may have good sizes. Look at where they are."}
    ]},
    {id:"d1u3-q39", lesson:"d1u3-l7", level:1, q:"What is optical alignment?", options:[
-     {t:"Adjusting by eye where measured alignment looks wrong", ok:true, why:"For example, you nudge a triangle or make a circle slightly larger."},
-     {t:"Aligning text and images by looking at them through a camera", why:"It is about how things look, not about cameras."},
-     {t:"Centering everything on the page", why:"Centering is one alignment; optical alignment is a correction."},
-     {t:"Lining up things only on screens", why:"It applies to print too."}
+     {t:"Adjusting by eye where measured alignment looks wrong", ok:true, why:"You might nudge a triangle a little, for example, or make a circle slightly larger."},
+     {t:"Aligning text and images by looking at them through a camera", why:"“Optical” means how things look to the eye. You don’t need a camera."},
+     {t:"Centering everything on the page", why:"Centering is one kind of alignment. Optical alignment is a correction that you add."},
+     {t:"Lining up things only on screens", why:"You can use optical alignment in print too."}
    ]},
    {id:"d1u3-q40", lesson:"d1u3-l7", level:3, q:"Kenji’s club newsletter has a centered title, a left-aligned article, a right-aligned date and a photo placed in the middle of the page. It looks messy. What is the best first step?", options:[
-     {t:"Choose one main alignment, such as left, and move every block to it", ok:true, why:"Shared edges create order."},
-     {t:"Add a decorative border around each block so that they look like a set", why:"Borders don’t fix scattered edges."},
-     {t:"Use a different typeface for each block", why:"That adds more chaos."},
-     {t:"Make the photo smaller", why:"Size isn’t the main problem."}
+     {t:"Choose one main alignment, such as left, and move every block to it", ok:true, why:"When the blocks share an edge, the page looks orderly."},
+     {t:"Add a decorative border around each block so that they look like a set", why:"With borders, the edges of the blocks would still be scattered."},
+     {t:"Use a different typeface for each block", why:"Different typefaces would make the page look even messier."},
+     {t:"Make the photo smaller", why:"The page would still look messy with a smaller photo, because size isn’t the main problem."}
    ]},
    {id:"d1u3-q41", lesson:"d1u3-l7", level:2, q:"A round logo and a square logo of the same measured height are side by side, and the round one looks smaller. Why?", options:[
-     {t:"Round shapes look smaller than squares of the same height", ok:true, why:"This is a classic optical effect."},
-     {t:"The measurements must be wrong", why:"The numbers can be equal and the look still differ."},
-     {t:"Circles always print smaller", why:"Printing doesn’t shrink circles."},
-     {t:"The square must be printed in a darker color than the circle", why:"Even in the same color, the circle looks smaller."}
+     {t:"Round shapes look smaller than squares of the same height", ok:true, why:"It’s a classic optical effect: at the same height, a circle looks smaller than a square."},
+     {t:"The measurements must be wrong", why:"The two heights can be equal, and the logos can still look different."},
+     {t:"Circles always print smaller", why:"Circles don’t shrink when they’re printed."},
+     {t:"The square must be printed in a darker color than the circle", why:"The circle looks smaller even if both logos have the same color."}
    ]},
    {id:"d1u3-q42", lesson:"d1u3-l7", level:2, q:"Which use of space best groups a café menu?", options:[
-     {t:"Small gaps inside a group, and about twice as big between groups", ok:true, why:"The difference in gaps shows the groups."},
-     {t:"The same gap between every item", why:"Equal gaps hide the groups."},
-     {t:"No gaps at all", why:"With no gaps, everything runs together."},
-     {t:"Random gaps of different sizes, so the menu looks relaxed and friendly", why:"Random gaps suggest groups that don’t exist."}
+     {t:"Small gaps inside a group, and about twice as big between groups", ok:true, why:"The gaps have different sizes, so people can see the groups."},
+     {t:"The same gap between every item", why:"If all the gaps are equal, people can’t see the groups."},
+     {t:"No gaps at all", why:"Without any gaps, everything runs together."},
+     {t:"Random gaps of different sizes, so the menu looks relaxed and friendly", why:"With random gaps, people see groups that don’t exist."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u3-q43", lesson:"d1u3-l8", level:1, q:"What is rhythm in design?", options:[
-     {t:"Repetition with timing: the spacing and size of repeated elements", ok:true, why:"It works like beats in music."},
-     {t:"Music played with a design", why:"Visual rhythm is about repeated elements."},
-     {t:"Using each element only once, so that nothing on the page ever repeats", why:"Rhythm needs repetition."},
-     {t:"A random scatter of shapes", why:"Rhythm is organized, not random."}
+     {t:"Repetition with timing: the spacing and size of repeated elements", ok:true, why:"Repeated elements work like beats in music."},
+     {t:"Music played with a design", why:"Visual rhythm comes from elements that repeat, so you don’t need any music."},
+     {t:"Using each element only once, so that nothing on the page ever repeats", why:"There’s no rhythm if nothing repeats."},
+     {t:"A random scatter of shapes", why:"Rhythm is organized, and a random scatter isn’t."}
    ]},
    {id:"d1u3-q44", lesson:"d1u3-l8", level:2, q:"Circles grow steadily from small to large across a poster. Which rhythm is this?", options:[
-     {t:"Progressive", ok:true, why:"Each step grows."},
-     {t:"Regular", why:"Regular rhythm repeats the same size."},
-     {t:"Alternating", why:"Alternating rhythm switches between two elements."},
-     {t:"Flowing", why:"Flowing rhythm follows a curve."}
+     {t:"Progressive", ok:true, why:"Each circle is bigger than the one before it."},
+     {t:"Regular", why:"In a regular rhythm, the elements all have the same size."},
+     {t:"Alternating", why:"An alternating rhythm switches between two elements."},
+     {t:"Flowing", why:"A flowing rhythm follows a curve."}
    ]},
    {id:"d1u3-q45", lesson:"d1u3-l8", level:2, q:"A slide deck uses one typeface, one color for headings and the same margins on every slide. What does this create?", options:[
-     {t:"Unity", ok:true, why:"Repeated features make the slides one family."},
-     {t:"Chaos", why:"Chaos comes from nothing being shared."},
-     {t:"Radial balance", why:"Balance is about weight, not consistency."},
-     {t:"Closure", why:"Closure is about completing incomplete shapes."}
+     {t:"Unity", ok:true, why:"The repeated features make the slides look like one family."},
+     {t:"Chaos", why:"A deck looks chaotic when the slides share nothing, and these share a lot."},
+     {t:"Radial balance", why:"Balance is about visual weight, not about consistency."},
+     {t:"Closure", why:"Closure is about completing shapes that have missing parts."}
    ]},
    {id:"d1u3-q46", lesson:"d1u3-l8", level:3, q:"Lucía makes a weekly post series. Every post is identical except the date, and followers say they scroll past without noticing a new one. What should she change?", options:[
-     {t:"Keep the template, but vary one strong feature each week", ok:true, why:"Unity needs some variety to stay interesting."},
-     {t:"Change the typeface, the layout and all the colors every single week", why:"That breaks the series completely."},
-     {t:"Make the date smaller", why:"That makes new posts even harder to notice."},
-     {t:"Stop using a template", why:"The template is good; it needs variety, not removal."}
+     {t:"Keep the template, but vary one strong feature each week", ok:true, why:"A series needs unity, but also some variety, or people lose interest."},
+     {t:"Change the typeface, the layout and all the colors every single week", why:"If everything changes every week, people no longer see a series."},
+     {t:"Make the date smaller", why:"With a smaller date, new posts would be even harder to notice."},
+     {t:"Stop using a template", why:"The template is good, so she should keep it."}
    ]},
    {id:"d1u3-q47", lesson:"d1u3-l8", level:2, q:"In a row of five gray icons, one is orange to show where you are. Why does it work?", options:[
-     {t:"The repetition of gray makes the one break stand out", ok:true, why:"Breaking a pattern is a strong form of emphasis."},
-     {t:"Orange is always the most important color in any interface", why:"It works because it differs from the others, not because of the hue itself."},
-     {t:"Five is a lucky number", why:"The number of icons isn’t the reason."},
-     {t:"Gray icons are invisible", why:"They are visible; they are just calmer."}
+     {t:"The repetition of gray makes the one break stand out", ok:true, why:"When one thing breaks a pattern, it gets a lot of emphasis."},
+     {t:"Orange is always the most important color in any interface", why:"Orange isn’t special. The icon stands out because it’s different from the others."},
+     {t:"Five is a lucky number", why:"The effect has nothing to do with the number of icons."},
+     {t:"Gray icons are invisible", why:"People can see the gray icons too. They’re just calmer."}
    ]},
    {id:"d1u3-q48", lesson:"d1u3-l8", level:1, q:"Which pair describes the two dangers of unity and variety?", options:[
-     {t:"Too little variety is monotony; too much is chaos", ok:true, why:"Good designs balance the two."},
-     {t:"Too much unity is chaos; too much variety is monotony", why:"It is the other way around."},
-     {t:"Unity and variety can’t both exist in one design", why:"Good designs have both."},
+     {t:"Too little variety is monotony; too much is chaos", ok:true, why:"A good design has some of both, so it’s neither boring nor chaotic."},
+     {t:"Too much unity is chaos; too much variety is monotony", why:"You’ve mixed them up. Try them the other way around."},
+     {t:"Unity and variety can’t both exist in one design", why:"Good designs have both unity and variety."},
      {t:"Only variety matters", why:"Without unity, a design falls apart."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u3-q49", lesson:"d1u3-l9", level:1, q:"What is a scale reference?", options:[
-     {t:"Something of known size that helps viewers judge other sizes", ok:true, why:"A person, a hand or a coin often does this."},
-     {t:"A ruler printed on the edge of a poster", why:"It is about familiar objects in the picture."},
-     {t:"The list of text sizes in a type scale, such as 12, 18 and 27 pt", why:"That is a size scale, not a scale reference."},
-     {t:"The largest element on the page", why:"Large isn’t the point; known size is."}
+     {t:"Something of known size that helps viewers judge other sizes", ok:true, why:"Designers often use a person, a hand or a coin for this."},
+     {t:"A ruler printed on the edge of a poster", why:"A scale reference is something familiar in the picture, not a ruler."},
+     {t:"The list of text sizes in a type scale, such as 12, 18 and 27 pt", why:"A list of text sizes is a size scale. A scale reference is something else."},
+     {t:"The largest element on the page", why:"A scale reference doesn’t have to be large. People just have to know how big it is."}
    ]},
    {id:"d1u3-q50", lesson:"d1u3-l9", level:2, q:"Small text is 12 pt and you use a ratio of 1.5. What is the next size up?", options:[
      {t:"18 pt", ok:true, why:"12 × 1.5 = 18."},
-     {t:"13.5 pt", why:"That adds 1.5 instead of multiplying."},
-     {t:"24 pt", why:"That doubles; the ratio is 1.5."},
-     {t:"15 pt", why:"That uses a ratio of 1.25."}
+     {t:"13.5 pt", why:"You added 1.5. A ratio means that you multiply."},
+     {t:"24 pt", why:"You doubled the size, but the ratio is only 1.5."},
+     {t:"15 pt", why:"You used a ratio of 1.25. The ratio here is 1.5."}
    ]},
    {id:"d1u3-q51", lesson:"d1u3-l9", level:2, q:"A poster looked great zoomed in on a laptop, but from three steps away its date can’t be read. What habit would have caught this?", options:[
-     {t:"Checking at real size and real viewing distance", ok:true, why:"Zoomed-in screens hide size problems."},
-     {t:"Adding more colors", why:"Color doesn’t fix text that is too small."},
-     {t:"Using the golden ratio", why:"No ratio replaces checking real size."},
-     {t:"Making the title smaller", why:"That doesn’t help the date."}
+     {t:"Checking at real size and real viewing distance", ok:true, why:"When you’re zoomed in, you don’t notice that something is too small."},
+     {t:"Adding more colors", why:"If the text is too small, more colors won’t fix it."},
+     {t:"Using the golden ratio", why:"No ratio can tell you whether people can read the date from three steps away."},
+     {t:"Making the title smaller", why:"A smaller title doesn’t make the date easier to read."}
    ]},
    {id:"d1u3-q52", lesson:"d1u3-l9", level:3, q:"Tomás draws coins to show that savings tripled. He makes the second coin three times as wide and three times as tall. What is wrong?", options:[
-     {t:"Its area is nine times bigger, so it exaggerates the change", ok:true, why:"The eye judges area; scaling both sides by 3 multiplies area by 9."},
-     {t:"Nothing: three times wider and taller simply means three times more", why:"Width and height both grew, so area grew ninefold."},
-     {t:"Coins should never be used in pictures", why:"They can be used if sized honestly."},
-     {t:"It should be four times as wide", why:"That would exaggerate even more."}
+     {t:"Its area is nine times bigger, so it exaggerates the change", ok:true, why:"The eye judges area. If both sides are 3 times as long, the area is 9 times as big."},
+     {t:"Nothing: three times wider and taller simply means three times more", why:"The coin grew in width and in height, so its area is nine times as big."},
+     {t:"Coins should never be used in pictures", why:"Coins are fine in a picture if their sizes show the true difference."},
+     {t:"It should be four times as wide", why:"A coin four times as wide would exaggerate even more."}
    ]},
    {id:"d1u3-q53", lesson:"d1u3-l9", level:1, q:"Which describes proportion?", options:[
-     {t:"The size relationship between parts of one whole", ok:true, why:"For example, a title’s width compared with the page."},
-     {t:"The total size of a printed poster", why:"That is the format or real size."},
-     {t:"How fast a viewer reads", why:"Proportion is about sizes, not reading speed."},
-     {t:"The number of colors used", why:"Proportion is about size relationships."}
+     {t:"The size relationship between parts of one whole", ok:true, why:"You can compare the width of a title with the width of the page, for example."},
+     {t:"The total size of a printed poster", why:"The total size of a poster is its format, or its real size."},
+     {t:"How fast a viewer reads", why:"Proportion is about sizes, not about how fast somebody reads."},
+     {t:"The number of colors used", why:"Proportion is about how sizes relate to each other, not about colors."}
    ]},
    {id:"d1u3-q54", lesson:"d1u3-l9", level:2, q:"A huge strawberry beside a tiny bus appears on a fruit festival poster. What is this an example of?", options:[
-     {t:"Unexpected scale, used to surprise and be remembered", ok:true, why:"It suits a playful fruit festival."},
-     {t:"Symmetrical balance", why:"The point here is the size surprise, not mirror balance."},
-     {t:"Optical alignment", why:"Nothing is being adjusted to look aligned."},
-     {t:"A printing error where one image was enlarged by mistake", why:"It is a deliberate choice."}
+     {t:"Unexpected scale, used to surprise and be remembered", ok:true, why:"The surprise suits a playful fruit festival."},
+     {t:"Symmetrical balance", why:"The poster doesn’t depend on two mirrored sides. What surprises you is the size."},
+     {t:"Optical alignment", why:"Optical alignment moves things a little so that they look lined up, and here nothing is adjusted like that."},
+     {t:"A printing error where one image was enlarged by mistake", why:"The designer chose these sizes on purpose."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u3-q55", lesson:"d1u3-l10", level:1, q:"What did Wertheimer’s 1912 study of apparent movement show?", options:[
-     {t:"Two lights flashing one after the other are seen as one moving light", ok:true, why:"The mind builds a whole (movement) that isn’t in the pieces."},
-     {t:"People always look at the top left of a page first", why:"That is about reading paths, not this study."},
-     {t:"Sharp shapes are matched with the word “kiki”", why:"That is Köhler’s later bouba/kiki test."},
-     {t:"A vase and two faces can’t be seen at the same time", why:"That is Rubin’s figure–ground work."}
+     {t:"Two lights flashing one after the other are seen as one moving light", ok:true, why:"The lights don’t move. The mind builds a whole, the movement, that isn’t in the pieces."},
+     {t:"People always look at the top left of a page first", why:"The 1912 study wasn’t about how people read a page."},
+     {t:"Sharp shapes are matched with the word “kiki”", why:"“Kiki” comes from Köhler’s bouba/kiki test, and that was later."},
+     {t:"A vase and two faces can’t be seen at the same time", why:"The vase and the faces come from Rubin’s work on figure and ground."}
    ]},
    {id:"d1u3-q56", lesson:"d1u3-l10", level:2, q:"A circle is drawn with three small gaps, yet everyone reads it as a circle. Which principle explains this?", options:[
-     {t:"Closure", ok:true, why:"People complete shapes with missing parts."},
-     {t:"Common fate", why:"Nothing is moving."},
-     {t:"Proximity", why:"The point is the missing parts, not distance."},
-     {t:"Common region", why:"There is no shared boundary around separate items."}
+     {t:"Closure", ok:true, why:"When a shape has missing parts, people complete it in their minds."},
+     {t:"Common fate", why:"Common fate is about things that move together, and the circle isn’t moving."},
+     {t:"Proximity", why:"Proximity is about the distance between things. Here, parts of one shape are missing."},
+     {t:"Common region", why:"Common region needs a boundary around separate items, and there isn’t one here."}
    ]},
    {id:"d1u3-q57", lesson:"d1u3-l10", level:2, q:"On a transit map, you can follow your line through a busy crossing because it keeps one color and runs in smooth curves. Which two principles help?", options:[
-     {t:"Similarity and continuity", ok:true, why:"Same color groups the line; smooth paths are easy to follow."},
-     {t:"Closure and common fate", why:"Nothing is incomplete or moving."},
-     {t:"Radial balance and scale", why:"These are not grouping principles."},
-     {t:"Figure–ground and texture", why:"They don’t explain following one line."}
+     {t:"Similarity and continuity", ok:true, why:"The same color holds your line together, and a smooth path is easy to follow."},
+     {t:"Closure and common fate", why:"Your line isn’t broken, and nothing on the map is moving."},
+     {t:"Radial balance and scale", why:"Radial balance and scale don’t explain how we group things."},
+     {t:"Figure–ground and texture", why:"Figure–ground and texture don’t explain how you can follow one line."}
    ]},
    {id:"d1u3-q58", lesson:"d1u3-l10", level:1, q:"Which principles did Stephen Palmer and colleagues add in the 1990s?", options:[
      {t:"Common region and connectedness", ok:true, why:"Palmer described common region in 1992, and Palmer and Rock described connectedness in 1994."},
-     {t:"Proximity and similarity", why:"Those were described by Wertheimer in 1923."},
-     {t:"Figure and ground", why:"Rubin studied that in 1915."},
-     {t:"Balance and rhythm", why:"These are design principles, not grouping principles."}
+     {t:"Proximity and similarity", why:"Wertheimer had already described proximity and similarity in 1923."},
+     {t:"Figure and ground", why:"Rubin had already studied figure and ground in 1915."},
+     {t:"Balance and rhythm", why:"Balance and rhythm are design principles, but they don’t explain how we group things."}
    ]},
    {id:"d1u3-q59", lesson:"d1u3-l12", level:3, q:"Mei’s price table has columns close together and rows far apart, but she wants people to read across rows. Which fix uses the Gestalt principles best?", options:[
-     {t:"Put each row on a pale band and reduce the gaps between rows", ok:true, why:"Common region and proximity both strengthen the row grouping you want."},
-     {t:"Move the columns even closer", why:"That strengthens the wrong grouping."},
-     {t:"Use a different color for every cell", why:"Random colors add noise."},
-     {t:"Center all the text in every cell so that the rows look more even", why:"Alignment alone won’t fix the grouping."}
+     {t:"Put each row on a pale band and reduce the gaps between rows", ok:true, why:"Common region and proximity both strengthen the rows, so Mei’s customers will read across."},
+     {t:"Move the columns even closer", why:"People already read down the columns, and this would make it worse."},
+     {t:"Use a different color for every cell", why:"Random colors only add noise to the table."},
+     {t:"Center all the text in every cell so that the rows look more even", why:"The rows would still be far apart, so people would still read down."}
    ]},
    {id:"d1u3-q60", lesson:"d1u3-l12", level:2, q:"Which statement about Köhler’s idea that the brain works like an electrical field is accurate?", options:[
-     {t:"1950s experiments didn’t support it, but grouping effects hold up", ok:true, why:"The theory failed; the observations held up."},
-     {t:"It was proved true in the 1950s", why:"Experiments by Lashley and Sperry did not support it."},
-     {t:"It is the basis of every design rule today", why:"Design principles don’t depend on that theory."},
-     {t:"Köhler never worked on perception; he studied only animal learning", why:"He was one of the founders of Gestalt psychology."}
+     {t:"1950s experiments didn’t support it, but grouping effects hold up", ok:true, why:"The theory failed, but the things that Köhler and others observed are still well supported."},
+     {t:"It was proved true in the 1950s", why:"The experiments by Lashley and Sperry did not support the theory."},
+     {t:"It is the basis of every design rule today", why:"The design principles don’t depend on this theory."},
+     {t:"Köhler never worked on perception; he studied only animal learning", why:"Köhler did work on perception. He was one of the founders of Gestalt psychology."}
    ]},
    /* ---- Lesson 11 ---- */
    {id:"d1u3-q61", lesson:"d1u3-l11", level:1, q:"What is a composition?", options:[
-     {t:"The arrangement of all the elements in a design", ok:true, why:"The same content can make many compositions."},
-     {t:"A piece of music", why:"In design, it means the arrangement."},
-     {t:"The written text of the brief that the client sends", why:"The brief describes the job; the composition is the arrangement."},
-     {t:"The printing paper", why:"Paper is a material, not the arrangement."}
+     {t:"The arrangement of all the elements in a design", ok:true, why:"You can arrange the same content in many different compositions."},
+     {t:"A piece of music", why:"In music, a composition is a piece. In design, the word has another meaning."},
+     {t:"The written text of the brief that the client sends", why:"The brief describes the job. It doesn’t show how things are placed on the page."},
+     {t:"The printing paper", why:"Paper is a material that you print the design on."}
    ]},
    {id:"d1u3-q62", lesson:"d1u3-l11", level:2, q:"Your three compositions of one message should differ in what way?", options:[
-     {t:"Each is led by different principles, with the same hierarchy", ok:true, why:"They are different arrangements of the same order of importance."},
-     {t:"Each has a different message", why:"The message stays the same."},
-     {t:"Each uses a different brief", why:"It is one brief, arranged three ways."},
-     {t:"Only the colors change, so that each version has its own palette", why:"Color alone rarely makes three real options."}
+     {t:"Each is led by different principles, with the same hierarchy", ok:true, why:"The arrangement changes each time, but the order of importance stays the same."},
+     {t:"Each has a different message", why:"The message stays the same in all three compositions."},
+     {t:"Each uses a different brief", why:"There’s only one brief, and you arrange it in three ways."},
+     {t:"Only the colors change, so that each version has its own palette", why:"If only the colors change, you rarely get three real options."}
    ]},
    {id:"d1u3-q63", lesson:"d1u3-l11", level:2, q:"A design “feels wrong” but you don’t know why. What is a good method?", options:[
-     {t:"Check it against the toolbox, one principle at a time", ok:true, why:"A checklist turns a vague feeling into a fix."},
-     {t:"Start again from the beginning with a completely new typeface", why:"That may not address the real problem."},
-     {t:"Add more decoration", why:"Decoration rarely fixes structure."},
-     {t:"Make everything bigger", why:"Bigger everything removes contrast."}
+     {t:"Check it against the toolbox, one principle at a time", ok:true, why:"With a checklist, you can turn a vague feeling into something that you can fix."},
+     {t:"Start again from the beginning with a completely new typeface", why:"A new typeface may not solve the real problem, and you’d have to start again."},
+     {t:"Add more decoration", why:"If the structure is weak, decoration rarely helps."},
+     {t:"Make everything bigger", why:"If everything is bigger, there’s less contrast between the parts."}
    ]},
    {id:"d1u3-q64", lesson:"d1u3-l11", level:3, q:"Oluwaseun’s three compositions for a community fridge look almost the same. What should he do?", options:[
-     {t:"Push them apart, leading each with a different principle", ok:true, why:"Leading each with a different principle makes real options."},
-     {t:"Choose any one, since they are the same", why:"He would miss better options."},
-     {t:"Change the hierarchy in each one so that a different fact comes first", why:"The hierarchy should stay the same."},
-     {t:"Add a fourth version that is also similar", why:"More similar versions don’t help."}
+     {t:"Push them apart, leading each with a different principle", ok:true, why:"If a different principle leads each version, he has three real options."},
+     {t:"Choose any one, since they are the same", why:"If he stops here, he may miss better options."},
+     {t:"Change the hierarchy in each one so that a different fact comes first", why:"The order of the facts should stay the same in all the versions."},
+     {t:"Add a fourth version that is also similar", why:"One more similar version doesn’t give him a new option."}
    ]},
    {id:"d1u3-q65", lesson:"d1u3-l11", level:2, q:"Which is the strongest reason for starring one version?", options:[
-     {t:"“People remembered the slogan and the place, which the job needs.”", ok:true, why:"It links evidence to the job."},
-     {t:"“It was the quickest to make.”", why:"Speed of making doesn’t show it works."},
-     {t:"“It uses my favorite color.”", why:"Taste isn’t a reason linked to the job."},
-     {t:"“It has the most elements, colors and shapes of the three versions.”", why:"More elements don’t mean a better design."}
+     {t:"“People remembered the slogan and the place, which the job needs.”", ok:true, why:"The reason uses what people remembered, and links it to the job."},
+     {t:"“It was the quickest to make.”", why:"A design that was quick to make may still not work."},
+     {t:"“It uses my favorite color.”", why:"A favorite color is a matter of taste. It isn’t linked to the job."},
+     {t:"“It has the most elements, colors and shapes of the three versions.”", why:"A design isn’t better just because it has more in it."}
    ]},
    {id:"d1u3-q66", lesson:"d1u3-l13", level:1, q:"In the before-and-after comparison, what does “describe” mean?", options:[
-     {t:"Say what you see, without judging", ok:true, why:"Describe comes before analyze and judge."},
-     {t:"Say which one you like", why:"That is judging, and it comes last."},
-     {t:"Explain why one version is better than the other", why:"That is analysis and judgment."},
-     {t:"Redesign it", why:"Describing is looking, not changing."}
+     {t:"Say what you see, without judging", ok:true, why:"You describe first. Analyzing and judging come later."},
+     {t:"Say which one you like", why:"When you say which one you like, you’re judging, and that comes last."},
+     {t:"Explain why one version is better than the other", why:"When you explain why one is better, you’re already analyzing and judging."},
+     {t:"Redesign it", why:"To describe a poster, you only look at it. You don’t change it."}
    ]},
    {id:"d1u3-q67", lesson:"d1u3-l10", level:2, q:"You draw a house with gaps at every corner, and it still reads as a house. Which principle is at work?", options:[
      {t:"Closure", ok:true, why:"The eye completes the missing parts of a familiar shape."},
-     {t:"Common region", why:"Nothing is inside a shared boundary."},
-     {t:"Common fate", why:"Nothing moves together."},
-     {t:"Proximity", why:"Proximity groups separate things by distance; here one shape is completed."}
+     {t:"Common region", why:"Common region needs a boundary around several things, and there isn’t one here."},
+     {t:"Common fate", why:"Common fate is about things that move together, and the house isn’t moving."},
+     {t:"Proximity", why:"Proximity groups separate things that are close together. Here you complete a single shape."}
    ]},
    {id:"d1u3-q68", lesson:"d1u3-l10", level:3, q:"Every line of a poster is the same size, and you may not change sizes. How can you still show three groups?", options:[
-     {t:"Use gaps, shared styles and a panel behind one group", ok:true, why:"Proximity, similarity and common region work without any size change."},
-     {t:"You can’t; only size can show groups", why:"Grouping principles work without size changes."},
-     {t:"Put every line in a different color", why:"Random colors break groups apart instead of making them."},
-     {t:"Add a box around every single line", why:"A box per line makes seven groups, not three."}
+     {t:"Use gaps, shared styles and a panel behind one group", ok:true, why:"Proximity, similarity and common region all work without any change of size."},
+     {t:"You can’t; only size can show groups", why:"Size isn’t the only way. The grouping principles work without it."},
+     {t:"Put every line in a different color", why:"Random colors break groups apart, so people wouldn’t see three groups."},
+     {t:"Add a box around every single line", why:"With a box around every line, each line becomes a group of its own, so you’d have more than three."}
    ]},
    {id:"d1u3-q69", lesson:"d1u3-l12", level:2, q:"Two principles point in different directions in your layout. Which one usually wins?", options:[
-     {t:"The one with the stronger difference", ok:true, why:"A strong color difference can beat a weak spacing difference, and the other way round."},
+     {t:"The one with the stronger difference", ok:true, why:"A strong color difference can beat a weak spacing difference, and it also works the other way round."},
      {t:"Always proximity", why:"Proximity wins only when the other difference is weaker."},
      {t:"Always similarity", why:"Similarity wins only when its difference is stronger."},
-     {t:"The one that was described first, in 1923", why:"The date a principle was described has no effect on what people see."}
+     {t:"The one that was described first, in 1923", why:"It doesn’t matter when a principle was described. That has no effect on what people see."}
    ]},
    {id:"d1u3-q70", lesson:"d1u3-l12", level:2, q:"A blog says: “Koffka said the whole is greater than the sum of its parts.” What is the best correction?", options:[
-     {t:"Koffka wrote that the whole is “something else” than the sum of its parts", ok:true, why:"He corrected the popular saying in his 1935 book."},
-     {t:"Koffka said the parts are greater than the whole", why:"He said nothing like that."},
-     {t:"The saying is an exact quote from Wertheimer instead", why:"It is a popular saying, not a quote from Wertheimer."},
-     {t:"No correction is needed", why:"Koffka’s actual words were different."}
+     {t:"Koffka wrote that the whole is “something else” than the sum of its parts", ok:true, why:"Koffka corrected the popular saying in his 1935 book."},
+     {t:"Koffka said the parts are greater than the whole", why:"Koffka didn’t say anything like that."},
+     {t:"The saying is an exact quote from Wertheimer instead", why:"The saying is popular, but it isn’t a quote from Wertheimer."},
+     {t:"No correction is needed", why:"The blog needs a correction, because Koffka used different words."}
    ]},
    {id:"d1u3-q71", lesson:"d1u3-l12", level:2, q:"In a program poster, a thin line with a dot at each session joins them in time order. Which principles does the line use?", options:[
-     {t:"Connectedness and continuity", ok:true, why:"Things joined by a line group together, and the eye follows the smooth path."},
-     {t:"Closure and figure–ground", why:"Nothing incomplete is being completed."},
-     {t:"Common fate and apparent movement", why:"Nothing moves on a printed poster."},
+     {t:"Connectedness and continuity", ok:true, why:"The line joins the sessions into a group, and the eye follows its smooth path."},
+     {t:"Closure and figure–ground", why:"Closure is about shapes with missing parts, and nothing is missing here."},
+     {t:"Common fate and apparent movement", why:"Both of these are about movement, and nothing moves on a printed poster."},
      {t:"Symmetrical balance", why:"Balance is about visual weight, not about joining things."}
    ]},
    {id:"d1u3-q72", lesson:"d1u3-l12", level:3, q:"A photo app shows one row of photos per day, but all the gaps are equal, so people can’t see where one day ends. Which change shows the days best?", options:[
-     {t:"A bigger gap between days, with a small date label above each row", ok:true, why:"Proximity separates the days, and the label names each group."},
-     {t:"A thin frame around every single photo", why:"A frame per photo makes many small groups, not one per day."},
-     {t:"Smaller gaps everywhere, so more photos fit on the screen", why:"Equal gaps still don’t show where a day ends."},
-     {t:"A different color frame for every photo", why:"Random colors break groups apart instead of making them."}
+     {t:"A bigger gap between days, with a small date label above each row", ok:true, why:"The bigger gap separates the days by proximity, and the label names each group."},
+     {t:"A thin frame around every single photo", why:"A frame around every photo makes many small groups, not one group per day."},
+     {t:"Smaller gaps everywhere, so more photos fit on the screen", why:"The gaps would be smaller but still equal, so people still couldn’t see where a day ends."},
+     {t:"A different color frame for every photo", why:"With random colors, the photos of one day no longer look like a group."}
    ]},
    {id:"d1u3-q73", lesson:"d1u3-l11", level:2, q:"When you judge three compositions of one poster, what should your judgment be based on?", options:[
-     {t:"What people see first, and whether that fits the job", ok:true, why:"Judge against the job, and give a reason."},
-     {t:"Which colors you personally like best", why:"Taste alone doesn’t say whether the design works."},
-     {t:"Which version took the longest to make", why:"Effort doesn’t decide what works."},
-     {t:"Which version uses the most principles", why:"More principles don’t make a design better."}
+     {t:"What people see first, and whether that fits the job", ok:true, why:"Think about what the poster has to do, and give a reason for your judgment."},
+     {t:"Which colors you personally like best", why:"Your taste alone doesn’t tell you whether the poster works."},
+     {t:"Which version took the longest to make", why:"A version that took a lot of work may still not be the best one."},
+     {t:"Which version uses the most principles", why:"A design isn’t better just because it uses more principles."}
    ]},
    {id:"d1u3-q74", lesson:"d1u3-l13", level:2, q:"You are about to redo a poster you made weeks ago. What should you do first?", options:[
-     {t:"Rank the facts into levels and sketch a few thumbnails", ok:true, why:"Plan first; build only the option you chose."},
-     {t:"Open the old poster and polish it", why:"Start fresh, then compare."},
-     {t:"Choose the colors before anything else", why:"Hierarchy and composition come first."},
-     {t:"Add every principle from the unit at once", why:"Use the tools the job needs."}
+     {t:"Rank the facts into levels and sketch a few thumbnails", ok:true, why:"Plan first, and then build only the option you chose."},
+     {t:"Open the old poster and polish it", why:"Start fresh, and compare the new poster with the old one later."},
+     {t:"Choose the colors before anything else", why:"Hierarchy and composition come before colors."},
+     {t:"Add every principle from the unit at once", why:"You don’t need every principle. Use the ones that help with this job."}
    ]},
    {id:"d1u3-q75", lesson:"d1u3-l13", level:1, q:"In a before-and-after comparison, what does “judge” mean?", options:[
-     {t:"Say which version does the job better, and why", ok:true, why:"A judgment links what people see to the purpose."},
-     {t:"List what is on each poster", why:"That is describing."},
-     {t:"Explain what the eye sees first", why:"That is analyzing."},
-     {t:"Say which version you like more", why:"A judgment needs a reason linked to the job."}
+     {t:"Say which version does the job better, and why", ok:true, why:"A judgment links what people see to the purpose of the poster."},
+     {t:"List what is on each poster", why:"When you list what is there, you’re describing."},
+     {t:"Explain what the eye sees first", why:"When you explain what the eye sees first, you’re analyzing."},
+     {t:"Say which version you like more", why:"Liking a version isn’t enough. A judgment needs a reason linked to the job."}
    ]},
    {id:"d1u3-q76", lesson:"d1u3-l13", level:2, q:"With the Squint test on, your first poster is one even gray block. What does this show?", options:[
-     {t:"It has no clear hierarchy or groups", ok:true, why:"Strong levels and groups survive blurring; an even block means everything is equal."},
-     {t:"Its colors are too bright", why:"The Squint test shows light, dark and shapes, not brightness of color."},
-     {t:"It has too much empty space", why:"Empty space would show as clear gaps."},
-     {t:"The Squint test is not working", why:"An even gray block is a real result."}
+     {t:"It has no clear hierarchy or groups", ok:true, why:"Strong levels and groups are still visible when a poster is blurred. In an even block, everything is equal."},
+     {t:"Its colors are too bright", why:"The Squint test shows light, dark and shapes. It doesn’t show how bright the colors are."},
+     {t:"It has too much empty space", why:"If there were a lot of empty space, you’d see clear gaps in the blur."},
+     {t:"The Squint test is not working", why:"The test is working. An even gray block is a real result."}
    ]},
    {id:"d1u3-q77", lesson:"d1u3-l13", level:2, q:"In your final night market poster, the day, time and place are right under the title, close together. Which principle groups them?", options:[
      {t:"Proximity", ok:true, why:"Things placed close together are seen as a group."},
-     {t:"Closure", why:"Nothing incomplete is completed."},
-     {t:"Radial balance", why:"Nothing spreads from a center."},
-     {t:"Texture", why:"Texture is a surface quality, not a way of grouping."}
+     {t:"Closure", why:"Closure is about shapes with missing parts, and nothing is missing here."},
+     {t:"Radial balance", why:"The lines don’t spread out from a center."},
+     {t:"Texture", why:"Texture is a quality of a surface. It doesn’t group things."}
    ]},
    {id:"d1u3-q78", lesson:"d1u3-l13", level:3, q:"Your final poster has light gold text on deep navy, with a contrast of about 10:1. What can you say?", options:[
      {t:"It passes the 4.5:1 that WCAG asks for normal text", ok:true, why:"10:1 is well above 4.5:1."},
-     {t:"It fails, because gold and navy are different hues", why:"Contrast depends on lightness, not hue."},
-     {t:"It passes only if the text is very large", why:"10:1 passes for text of any size."},
-     {t:"Contrast numbers don’t apply to posters", why:"They are useful for print too."}
+     {t:"It fails, because gold and navy are different hues", why:"Contrast depends on how light or dark the colors are, not on their hues."},
+     {t:"It passes only if the text is very large", why:"A ratio of 10:1 is high enough for text of any size."},
+     {t:"Contrast numbers don’t apply to posters", why:"Contrast numbers are useful for print too."}
    ]}
   ]
 });

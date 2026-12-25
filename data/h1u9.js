@@ -43,20 +43,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Silk",
-     "why": "Silk comes from a cocoon."
+     "why": "Silk comes from a silkworm’s cocoon, not from flax."
     },
     {
      "t": "Linen",
      "ok": true,
-     "why": "Flax is the plant, and linen is the cloth."
+     "why": "Flax is the plant, and the cloth that people make from it is called linen."
     },
     {
      "t": "Viscose",
-     "why": "It’s made from wood or other plants in a factory."
+     "why": "Viscose is made in a factory from wood or other plants."
     },
     {
      "t": "Fleece",
-     "why": "Fleece is usually polyester."
+     "why": "Fleece is usually made of polyester."
     }
    ]
   },
@@ -68,20 +68,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wash it by hand",
-     "why": "Washing is the tub."
+     "why": "A tub is the sign for washing."
     },
     {
      "t": "Dry it in the sun",
-     "why": "Drying is the square."
+     "why": "A square is the sign for drying."
     },
     {
      "t": "Iron it with steam",
-     "why": "Ironing is the iron."
+     "why": "The sign for ironing looks like an iron."
     },
     {
      "t": "Bleach it",
      "ok": true,
-     "why": "The triangle is the sign for bleach."
+     "why": "The triangle is the sign for bleach, and the cross means that you must not use it."
     }
    ]
   },
@@ -94,19 +94,19 @@ ICA.addUnit({
     {
      "t": "Woven",
      "ok": true,
-     "why": "Straight yarns can slide out of the grid."
+     "why": "In woven cloth, straight yarns cross in a grid, so single yarns can slide out of a cut edge."
     },
     {
      "t": "Knitted",
-     "why": "The edge would curl, or loops would run."
+     "why": "If you cut knitted cloth, the edge curls or the loops start to run."
     },
     {
      "t": "Felt",
-     "why": "Its fibers are locked, so nothing falls out."
+     "why": "The fibers in felt are locked together, so nothing falls out."
     },
     {
      "t": "Plastic film",
-     "why": "It has no threads."
+     "why": "Plastic film doesn’t have any threads."
     }
    ]
   },
@@ -118,20 +118,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A tight, thick cotton T-shirt and jeans",
-     "why": "Thick, wet cloth clings, and no air moves."
+     "why": "Thick, wet cloth clings to your skin, and no air can move under it."
     },
     {
      "t": "A windproof jacket, open at the front",
-     "why": "It stops the little air that there is."
+     "why": "A windproof jacket stops the little air that there is."
     },
     {
      "t": "A wide, thin shirt with an open weave, and loose pants",
      "ok": true,
-     "why": "Every bit of moving air counts."
+     "why": "With hardly any wind, you want to feel every bit of moving air. It can pass through an open weave and under loose clothes."
     },
     {
      "t": "Two thin wool layers, close to the skin, and thick wool socks",
-     "why": "Layers hold still air, and that’s for the cold."
+     "why": "Layers hold still air around you, and you want that in the cold, not in the heat."
     }
    ]
   },
@@ -143,20 +143,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Polyester, because it’s stronger",
-     "why": "Strength doesn’t dry your back."
+     "why": "Polyester may be strong, but that doesn’t help to dry your back."
     },
     {
      "t": "Cotton, because its fibers take in water",
      "ok": true,
-     "why": "Polyester fibers hardly do."
+     "why": "A towel dries you by taking in water. Cotton fibers do that, and polyester fibers hardly do."
     },
     {
      "t": "Polyester, because it dries faster itself",
-     "why": "It dries fast because it takes in so little."
+     "why": "The polyester towel dries fast because it takes in so little water."
     },
     {
      "t": "Both the same, because the loops are the same",
-     "why": "The loops help, but the fiber counts too."
+     "why": "The loops help, but it also matters which fiber they’re made of."
     }
    ]
   },
@@ -168,20 +168,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Hot iron first, then dish soap",
-     "why": "Heat sets the color, and any milk protein in the chocolate."
+     "why": "Heat sets the color of the chocolate, and any milk protein in it too."
     },
     {
      "t": "Rub it hard with a towel, then use the dryer",
-     "why": "Rubbing pushes the stain in, and heat locks it there."
+     "why": "Rubbing pushes the stain into the cloth, and the heat of the dryer locks it there."
     },
     {
      "t": "Bleach first, then vinegar",
-     "why": "They must never meet."
+     "why": "Never let bleach and vinegar meet."
     },
     {
      "t": "Scrape, cool rinse from the back, dish soap, then wash",
      "ok": true,
-     "why": "Remove the lump, loosen the rest, and lift the fat."
+     "why": "First you take off the lump. The cool water loosens more of the stain, and the dish soap lifts the fat."
     }
    ]
   },
@@ -193,16 +193,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both can be pulled back while they’re damp",
-     "why": "Felt can’t be pulled back."
+     "why": "Your friend’s vest is felt now, and you can’t pull felt back."
     },
     {
      "t": "Neither can be changed at all",
-     "why": "The T-shirt can be, while it’s damp."
+     "why": "You can still change the T-shirt while it’s damp."
     },
     {
      "t": "The T-shirt can often be pulled back, and the vest can’t",
      "ok": true,
-     "why": "Relaxed loops move, and locked fibers don’t."
+     "why": "The loops of the T-shirt have only relaxed, so they can still move. The wool fibers are locked, so the vest stays small."
     },
     {
      "t": "The vest can be pulled back, and the T-shirt can’t",
@@ -218,12 +218,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wash it in cold water without soap",
-     "why": "Water alone doesn’t lift oil."
+     "why": "The spot is probably oil, and water alone doesn’t lift oil."
     },
     {
      "t": "Put dish soap on the dry spot, wait, and wash it",
      "ok": true,
-     "why": "The soap takes hold of the oil."
+     "why": "Dish soap takes hold of the oil, so the water can wash it out."
     },
     {
      "t": "Iron it on high heat, so that the oil can dry out completely",
@@ -231,7 +231,7 @@ ICA.addUnit({
     },
     {
      "t": "Use softener, because the cloth feels stiff",
-     "why": "Softener adds another film."
+     "why": "Softener would only add another film to the cloth."
     }
    ]
   },
@@ -243,20 +243,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The shop made a mistake of 12 cm",
-     "why": "Both numbers can be right."
+     "why": "Both numbers can be right, because one is for the body and the other is for the shirt."
     },
     {
      "t": "The shirt will shrink by 12 cm",
-     "why": "Nobody plans for that much."
+     "why": "A shirt shouldn’t shrink that much, and nobody plans for it."
     },
     {
      "t": "Your chest should be 112 cm",
-     "why": "The body number is 100."
+     "why": "The shop gives 100 cm as the chest of the body. 112 cm is the chest of the shirt."
     },
     {
      "t": "The shirt has 12 cm of ease",
      "ok": true,
-     "why": "It’s extra room to move and breathe."
+     "why": "Ease is the extra room in a garment, so that you can move and breathe."
     }
    ]
   },
@@ -268,20 +268,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "60 °C, normal program",
-     "why": "B and C could be harmed."
+     "why": "60 °C is fine for A, but it could harm B and C."
     },
     {
      "t": "40 °C, normal program",
-     "why": "It’s too warm and too rough for B."
+     "why": "This program is too warm and too rough for B."
     },
     {
      "t": "30 °C, very gentle program",
      "ok": true,
-     "why": "B is the most delicate, so B decides."
+     "why": "B is the most delicate of the three, so its label decides for the whole load."
     },
     {
      "t": "30 °C, normal program",
-     "why": "The heat is right, but the two bars ask for less movement."
+     "why": "The temperature is right, but the two bars on B’s label ask for less movement."
     }
    ]
   },
@@ -293,20 +293,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Right. Only plastic clothes lose fibers.”",
-     "why": "Cotton loses fibers too."
+     "why": "Cotton clothes lose fibers too."
     },
     {
      "t": "“Cotton loses fibers as well, so cool, short washes still help.”",
      "ok": true,
-     "why": "Sea water studies have found many natural fibers."
+     "why": "When scientists studied sea water, they found many natural fibers in it."
     },
     {
      "t": "“Wrong. Cotton is worse than anything else.”",
-     "why": "The studies in this unit don’t say that."
+     "why": "The studies in this unit don’t say that cotton is the worst."
     },
     {
      "t": "“It doesn’t matter, because washing removes no fibers.”",
-     "why": "Each wash rubs some off."
+     "why": "Every wash rubs some fibers off the cloth."
     }
    ]
   },
@@ -318,20 +318,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One: the water was too warm for everything in the load",
-     "why": "Heat alone doesn’t turn a T-shirt gray."
+     "why": "The heat may explain the hat, but it doesn’t turn a T-shirt gray."
     },
     {
      "t": "One: the detergent was too strong",
-     "why": "It doesn’t explain a tiny hat."
+     "why": "A strong detergent doesn’t explain why the hat is tiny."
     },
     {
      "t": "Two: the wool felted, and the jeans lost dye",
      "ok": true,
-     "why": "Each clue has its own cause."
+     "why": "The hat is tiny because wool felts in a warm wash. The T-shirt is gray because new black jeans lose dye."
     },
     {
      "t": "None: these things happen by chance",
-     "why": "The clues fit very well together."
+     "why": "You can explain this, because the clues fit together very well."
     }
    ]
   }
@@ -631,22 +631,22 @@ ICA.addUnit({
       [
        "Cotton",
        "Hair around a seed",
-       "It helps the seeds travel, and people borrow it."
+       "In nature, the hairs help the seeds travel. People pick them and spin them into yarn."
       ],
       [
        "Linen",
        "The stem of a plant",
-       "Flax stems hold long, strong fibers."
+       "Linen comes from flax, a plant with long, strong fibers in its stem."
       ],
       [
        "Silk",
        "A cocoon",
-       "One silkworm makes one very long thread."
+       "One silkworm makes its cocoon from one very long thread."
       ],
       [
        "Polyester",
        "A factory that uses oil or gas",
-       "It’s a plastic, pulled into threads."
+       "Polyester is a plastic that a factory pulls into threads."
       ]
      ]
     },
@@ -664,32 +664,32 @@ ICA.addUnit({
       {
        "t": "Linen",
        "b": 0,
-       "why": "It comes from the flax stem."
+       "why": "Linen comes from the stem of the flax plant."
       },
       {
        "t": "Alpaca",
        "b": 1,
-       "why": "It’s hair, so it’s protein, like wool."
+       "why": "Alpaca is an animal’s hair, so it’s made of protein, like wool."
       },
       {
        "t": "Nylon",
        "b": 2,
-       "why": "It’s synthetic, and it’s also called polyamide."
+       "why": "Nylon is synthetic. It’s also called polyamide."
       },
       {
        "t": "Viscose",
        "b": 0,
-       "why": "A factory shapes it, but it begins as a plant."
+       "why": "A factory makes the fiber, but it starts with a plant."
       },
       {
        "t": "Silk",
        "b": 1,
-       "why": "The silkworm makes it from protein."
+       "why": "The silkworm makes its thread from protein."
       },
       {
        "t": "Polyester",
        "b": 2,
-       "why": "Most of it is PET, like a drink bottle."
+       "why": "Most polyester is PET, the same plastic as in a drink bottle."
       }
      ]
     },
@@ -701,20 +701,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The dress is made of silk, because satin always is silk",
-       "why": "Satin is a way to weave. Many fibers can do it."
+       "why": "Satin is a way to weave, and you can do it with many different fibers."
       },
       {
        "t": "It’s a shiny weave, made of a synthetic fiber",
        "ok": true,
-       "why": "“Satin” is the cloth, and “polyester” is the fiber."
+       "why": "“Satin” tells you how the cloth is woven, and “polyester” tells you the fiber."
       },
       {
        "t": "The label is wrong, because it names two fibers",
-       "why": "It names one fiber and one kind of cloth."
+       "why": "The label names only one fiber, polyester. Satin is a kind of cloth."
       },
       {
        "t": "The dress will drink up water like a towel",
-       "why": "Polyester takes in very little water."
+       "why": "The dress is polyester, and polyester takes in very little water."
       }
      ]
     },
@@ -726,19 +726,19 @@ ICA.addUnit({
      "answer": 12,
      "tol": 0,
      "unit": "g",
-     "why": "2% of 600 g is 600 × 0.02 = 12 g. So little, and it changes how they bend.",
+     "why": "2% of 600 g is 600 × 0.02 = 12 g. It’s only a little, but it changes how the jeans bend.",
      "wrongs": [
       {
        "v": 2,
-       "why": "That’s the percentage. Now take 2% of 600 g."
+       "why": "2 is the percentage. Now take 2% of 600 g."
       },
       {
        "v": 588,
-       "why": "That’s the cotton. The question asks for the elastane."
+       "why": "588 g is the weight of the cotton. The question asks for the elastane."
       },
       {
        "v": 120,
-       "why": "That’s 20%. Check the place of the decimal point."
+       "why": "120 g would be 20%. Check the place of the decimal point."
       }
      ],
      "hint2": "First find 1% of 600 g."
@@ -753,25 +753,25 @@ ICA.addUnit({
       {
        "t": "The blanket is 130 by 170 cm.",
        "flag": false,
-       "why": "You can measure that yourself."
+       "why": "You can measure the blanket yourself."
       },
       " ",
       {
        "t": "It’s real silk, because it shines.",
        "flag": true,
-       "why": "Polyester satin shines too."
+       "why": "Shine doesn’t prove that it’s silk, because polyester satin shines too."
       },
       " ",
       {
        "t": "It’s dark green.",
        "flag": false,
-       "why": "You can see that."
+       "why": "You can see the color yourself."
       },
       " ",
       {
        "t": "It’s soft, so it must be wool.",
        "flag": true,
-       "why": "Many fibers can feel soft, and some wool is scratchy."
+       "why": "Many fibers can feel soft, and some wool is even scratchy."
       }
      ]
     },
@@ -783,20 +783,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A thin wool shirt",
-       "why": "Wool stays fairly warm when it’s damp."
+       "why": "Wool still keeps you fairly warm when it’s damp."
       },
       {
        "t": "A polyester sports shirt",
-       "why": "It holds little water and dries fast."
+       "why": "A polyester shirt holds little water and dries fast, so it helps in the rain."
       },
       {
        "t": "A thick cotton T-shirt",
        "ok": true,
-       "why": "It soaks up water, dries slowly and pulls heat from your skin."
+       "why": "Thick cotton soaks up water and dries slowly, and the wet cloth pulls heat from your skin."
       },
       {
        "t": "A shirt of half wool, half polyester",
-       "why": "Both parts handle damp weather well."
+       "why": "Wool and polyester both handle damp weather well."
       }
      ]
     },
@@ -1134,17 +1134,17 @@ ICA.addUnit({
       {
        "t": "A sock that stretches over your heel",
        "b": 1,
-       "why": "Loops change their shape."
+       "why": "A sock is made of loops, and they change their shape when you pull."
       },
       {
        "t": "A bedsheet with a tiny grid",
        "b": 0,
-       "why": "Two sets of yarns cross."
+       "why": "You see a grid because two sets of yarns cross each other."
       },
       {
        "t": "Jeans with diagonal lines",
        "b": 0,
-       "why": "That’s twill, a kind of weaving."
+       "why": "The diagonal lines show that this is twill, a kind of weaving."
       },
       {
        "t": "A T-shirt with small V shapes",
@@ -1154,12 +1154,12 @@ ICA.addUnit({
       {
        "t": "A handkerchief that gives only from corner to corner",
        "b": 0,
-       "why": "It’s firm along the yarns, and it stretches on the bias."
+       "why": "Woven cloth is firm along the yarns. It gives only on the bias, from corner to corner."
       },
       {
        "t": "A sweater that pulls apart into loops when a thread breaks",
        "b": 1,
-       "why": "One yarn runs through many loops."
+       "why": "In a sweater, one yarn runs through many loops. When it breaks, the loops come apart."
       }
      ]
     },
@@ -1171,20 +1171,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "From top to bottom",
-       "why": "The yarns run straight that way, so it’s firm."
+       "why": "The yarns run straight from top to bottom, so the napkin is firm that way."
       },
       {
        "t": "From left to right",
-       "why": "Yarns run straight here too."
+       "why": "The yarns run straight from side to side too, so there’s little stretch."
       },
       {
        "t": "From corner to corner",
        "ok": true,
-       "why": "The squares of the grid can turn into diamonds."
+       "why": "When you pull from corner to corner, the squares of the grid can turn into diamonds."
       },
       {
        "t": "The same in all directions",
-       "why": "Woven cloth is firm in two directions and soft in the third."
+       "why": "Woven cloth is firm in two of these directions, and it gives in the third."
       }
      ]
     },
@@ -1196,23 +1196,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "The wool gets wet, warm and soapy",
-       "why": "Now the fibers can bend and slide."
+       "why": "Warm, soapy water lets the fibers bend and slide."
       },
       {
        "t": "Rubbing pushes the fibers again and again",
-       "why": "Movement does most of the work."
+       "why": "The rubbing matters most, because it keeps the fibers moving."
       },
       {
        "t": "The fibers creep in one direction",
-       "why": "Their scales let them go one way only."
+       "why": "Wool fibers have scales, so they can move only one way."
       },
       {
        "t": "They tangle and lock together",
-       "why": "They can’t creep back."
+       "why": "The scales catch on each other, so the fibers can’t creep back."
       },
       {
        "t": "The cloth is small, thick and firm",
-       "why": "That’s felt."
+       "why": "The sweater has turned into felt."
       }
      ]
     },
@@ -1228,15 +1228,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 5,
-       "why": "That’s the percentage. Now take 5% of 70 cm."
+       "why": "5 is the percentage. Now take 5% of 70 cm."
       },
       {
        "v": 66.5,
-       "why": "That’s the new length. The question asks what it lost."
+       "why": "66.5 cm is the new length. The question asks how much the shirt lost."
       },
       {
        "v": 7,
-       "why": "That’s 10%. Take half of it."
+       "why": "7 cm would be 10%. Take half of it."
       }
      ],
      "hint2": "First find 10% of 70 cm, and then take half."
@@ -1251,31 +1251,31 @@ ICA.addUnit({
       {
        "t": "Cotton shrinks most in its first few washes.",
        "flag": false,
-       "why": "Right. After that, there’s little tension left in the cloth."
+       "why": "This part is right. After the first few washes, there’s little tension left in the cloth."
       },
       " ",
       {
        "t": "Cotton shrinks because its fibers have scales.",
        "flag": true,
-       "why": "Wool has scales. Cotton is a smooth, twisted ribbon."
+       "why": "Wool fibers have scales. A cotton fiber looks like a smooth, twisted ribbon."
       },
       " ",
       {
        "t": "Wool felts when it’s rubbed in warm, soapy water.",
        "flag": false,
-       "why": "Right. Movement, warmth and soap all help."
+       "why": "This part is right, because movement, warmth and soap all help wool to felt."
       },
       " ",
       {
        "t": "Once wool has felted, a good soak makes it new again.",
        "flag": true,
-       "why": "Felted fibers are locked. You can’t bring the stitches back."
+       "why": "The fibers in felted wool are locked, so you can’t bring the stitches back."
       },
       " ",
       {
        "t": "A dryer can make cotton knits even shorter.",
        "flag": false,
-       "why": "Right. The tumbling packs the loops closer together."
+       "why": "This part is right. When the shirt tumbles, its loops get packed closer together."
       }
      ]
     },
@@ -1287,20 +1287,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "On a hanger, near the window",
-       "why": "The wet weight pulls the shoulders and sleeves long."
+       "why": "The wet wool is heavy, so it pulls the shoulders and sleeves long."
       },
       {
        "t": "In a dryer, on a short program",
-       "why": "Tumbling can felt it."
+       "why": "A dryer tumbles the wool around, and that can felt it."
       },
       {
        "t": "Over the line, held by two pins",
-       "why": "It’ll grow long, and the pins will leave marks."
+       "why": "The sweater will get longer on the line, and the pins will leave marks."
       },
       {
        "t": "Flat on a towel, pulled into shape",
        "ok": true,
-       "why": "Nothing hangs, so the loops keep their size."
+       "why": "When the sweater lies flat, no weight pulls on it, so the loops keep their size."
       }
      ]
     },
@@ -1664,22 +1664,22 @@ ICA.addUnit({
       [
        "Hot and dry",
        "A loose, long, light robe and a hat",
-       "It gives shade, and air can move under it."
+       "The robe and the hat give you shade, and air can move under the loose cloth."
       ],
       [
        "Hot and humid",
        "A thin, open shirt, and a spare one",
-       "Sweat dries slowly here, so change when it’s wet."
+       "Sweat dries slowly in humid air, so it helps to change when your shirt is wet."
       ],
       [
        "A dust storm",
        "A close weave, shut cuffs and a scarf",
-       "It keeps the sand outside."
+       "Sand can’t get in easily through a close weave and shut cuffs."
       ],
       [
        "Cold and windy",
        "Thin layers under a windproof jacket",
-       "The jacket protects the still air inside."
+       "The jacket keeps the wind away from the still, warm air in the layers."
       ]
      ]
     },
@@ -1691,19 +1691,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "A thin wool or polyester shirt",
-       "why": "It moves sweat away from the skin."
+       "why": "The thin shirt moves sweat away from your skin."
       },
       {
        "t": "A light sweater",
-       "why": "It holds a first layer of still air."
+       "why": "The sweater holds a first layer of still air."
       },
       {
        "t": "A fleece or a padded vest",
-       "why": "It holds more air, and you can take it off."
+       "why": "A fleece or vest holds more still air, and you can take it off when you get warm."
       },
       {
        "t": "A roomy windproof jacket",
-       "why": "It keeps the wind out without squeezing the layers."
+       "why": "The jacket keeps the wind out. It’s roomy, so it doesn’t squeeze the layers under it."
       }
      ]
     },
@@ -1715,20 +1715,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Your back is too wide for shirts",
-       "why": "The shirt is wrong for you, and never the other way around."
+       "why": "The shirt is wrong for you. Your back is fine."
       },
       {
        "t": "The shirt needs more room at the back",
        "ok": true,
-       "why": "Try another cut, a larger size or a stretchy knit."
+       "why": "The lines show that the cloth is too tight there. Try another cut, a larger size or a stretchy knit."
       },
       {
        "t": "The shirt needs a hot iron and a little steam",
-       "why": "These lines come from tension, so ironing won’t help."
+       "why": "The lines appear because the cloth is under tension, so ironing won’t help."
       },
       {
        "t": "You should reach less at work",
-       "why": "Clothes should follow your movements."
+       "why": "Your clothes should follow your movements, so you don’t have to move less."
       }
      ]
     },
@@ -1744,15 +1744,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 49,
-       "why": "That’s only the front. Add the back."
+       "why": "49 cm is only the front. Add the back."
       },
       {
        "v": 196,
-       "why": "You doubled it twice. Once is enough."
+       "why": "You doubled the number twice, but you only need to do it once."
       },
       {
        "v": 24.5,
-       "why": "You halved it. Double it instead."
+       "why": "You halved the number, but you need to double it."
       }
      ],
      "hint2": "A shirt has a front and a back."
@@ -1770,27 +1770,27 @@ ICA.addUnit({
       {
        "t": "A fluffy wool sweater",
        "b": 0,
-       "why": "Still air hides between the fibers."
+       "why": "A fluffy sweater holds still air between its fibers."
       },
       {
        "t": "A wide robe with open sleeves",
        "b": 1,
-       "why": "Air can come in low and leave at the neck."
+       "why": "Air can come in at the bottom of the robe and leave at the neck."
       },
       {
        "t": "A windproof jacket over fleece",
        "b": 0,
-       "why": "The wind can’t disturb the warm air."
+       "why": "The jacket keeps the wind away from the warm air in the fleece."
       },
       {
        "t": "An open-weave linen shirt",
        "b": 1,
-       "why": "The gaps let air pass."
+       "why": "Air can pass through the gaps in the weave."
       },
       {
        "t": "A closed collar and tight cuffs",
        "b": 0,
-       "why": "They shut the openings, so warm air stays."
+       "why": "A closed collar and tight cuffs shut the openings, so the warm air stays in."
       }
      ]
     },
@@ -1804,31 +1804,31 @@ ICA.addUnit({
       {
        "t": "“Sit down in them before you decide.”",
        "flag": false,
-       "why": "Good advice. You’ll sit a lot in real life."
+       "why": "This is good advice, because you’ll sit in these pants a lot."
       },
       " ",
       {
        "t": "“You’ll get used to the pinching.”",
        "flag": true,
-       "why": "Clothes should fit you today. Pinching is a sign of the wrong cut or size."
+       "why": "Clothes should fit you today. If they pinch, they have the wrong cut or size."
       },
       " ",
       {
        "t": "“This brand is cut small, so let’s try two sizes.”",
        "flag": false,
-       "why": "Good advice. Numbers differ between brands."
+       "why": "This is good advice, because sizes differ between brands."
       },
       " ",
       {
        "t": "“A 40 is a 40, everywhere in the world.”",
        "flag": true,
-       "why": "Countries and brands count differently."
+       "why": "Countries and brands count sizes differently, so a 40 isn’t the same everywhere."
       },
       " ",
       {
        "t": "“We can move this button for you.”",
        "flag": false,
-       "why": "Good advice. Small changes make a big difference."
+       "why": "This is good advice, because small changes can make a big difference."
       }
      ]
     },
@@ -2227,22 +2227,22 @@ ICA.addUnit({
       [
        "A washtub",
        "Washing",
-       "The wavy line is the water."
+       "The wavy line in the tub stands for the water."
       ],
       [
        "A triangle",
        "Bleaching",
-       "This is the one to learn by heart."
+       "Try to learn the triangle by heart. It’s about bleach."
       ],
       [
        "A square",
        "Drying",
-       "A circle inside it means a dryer."
+       "A square is about drying. If there’s a circle inside it, it means a dryer."
       ],
       [
        "A circle alone",
        "Professional cleaning",
-       "The letters inside are for the cleaner."
+       "A circle alone is for professional cleaning, and the letters inside it are for the cleaner."
       ]
      ]
     },
@@ -2254,23 +2254,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Washing",
-       "why": "The label begins with the water."
+       "why": "A label starts with washing."
       },
       {
        "t": "Bleaching",
-       "why": "It happens in the wash."
+       "why": "If you use bleach, you use it in the wash, so its sign comes right after washing."
       },
       {
        "t": "Drying",
-       "why": "Next comes the dryer, the line or the flat towel."
+       "why": "After the wash, the clothes go in the dryer, on the line or flat on a towel."
       },
       {
        "t": "Ironing",
-       "why": "You iron dry or damp clothes."
+       "why": "You iron clothes when they’re dry or still a little damp."
       },
       {
        "t": "Professional care",
-       "why": "The last sign is for the shop."
+       "why": "The last sign is for the professional cleaner."
       }
      ]
     },
@@ -2282,20 +2282,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Wash two times at 40 °C",
-       "why": "Bars don’t count washes."
+       "why": "The bars don’t tell you how many times to wash."
       },
       {
        "t": "Wash at up to 40 °C, on a very gentle program",
        "ok": true,
-       "why": "The bars ask for less movement."
+       "why": "The number gives the highest temperature, and the two bars ask for less movement."
       },
       {
        "t": "Wash at 40 °C or hotter",
-       "why": "The number is the upper limit."
+       "why": "The number in the tub is the upper limit, so hotter water isn’t allowed."
       },
       {
        "t": "Wash at 40 °C, and iron it hot",
-       "why": "Heat for the iron is shown by dots in the iron."
+       "why": "The tub is only about washing. For ironing, look for dots inside an iron."
       }
      ]
     },
@@ -2312,27 +2312,27 @@ ICA.addUnit({
       {
        "t": "Washing it cold",
        "b": 0,
-       "why": "Cooler is gentler, so it’s fine."
+       "why": "Cooler water is gentler, so you may use it."
       },
       {
        "t": "Adding chlorine bleach",
        "b": 1,
-       "why": "“Do not bleach” is clear."
+       "why": "The label says clearly, “Do not bleach.”"
       },
       {
        "t": "Drying it on a rack",
        "b": 0,
-       "why": "The label allows a dryer. It doesn’t demand one."
+       "why": "The label allows a dryer, but you don’t have to use one."
       },
       {
        "t": "Drying it on high heat",
        "b": 1,
-       "why": "“Low” is the limit."
+       "why": "“Tumble dry low” means that low heat is the limit."
       },
       {
        "t": "Not ironing it at all",
        "b": 0,
-       "why": "Nobody has to iron."
+       "why": "The label tells you how warm the iron may be, but you don’t have to iron at all."
       }
      ]
     },
@@ -2344,19 +2344,19 @@ ICA.addUnit({
      "answer": 30,
      "tol": 0,
      "unit": "°C",
-     "why": "The most delicate thing decides, and its limit is 30 °C.",
+     "why": "The most delicate thing in the load decides, and its limit is 30 °C.",
      "wrongs": [
       {
        "v": 60,
-       "why": "That’s fine for one garment and too hot for three."
+       "why": "60 °C is fine for one garment, but it’s too hot for the other three."
       },
       {
        "v": 40,
-       "why": "The 30 °C garment could be harmed."
+       "why": "At 40 °C, you could harm the garment with 30 on its label."
       },
       {
        "v": 42.5,
-       "why": "That’s the average. The lowest limit counts here."
+       "why": "42.5 °C is the average of the four numbers, but you need the lowest limit here."
       }
      ],
      "hint2": "Which garment would be harmed first?"
@@ -2371,31 +2371,31 @@ ICA.addUnit({
       {
        "t": "“One dot in the iron means low heat.”",
        "flag": false,
-       "why": "Right. More dots mean more heat."
+       "why": "This sentence is right. More dots mean more heat."
       },
       " ",
       {
        "t": "“The crossed triangle means that I can’t iron it.”",
        "flag": true,
-       "why": "The triangle is about bleach."
+       "why": "The triangle is about bleach, not about ironing."
       },
       " ",
       {
        "t": "“The hand in the tub means hand-washing.”",
        "flag": false,
-       "why": "Right."
+       "why": "This sentence is right. The hand tells you to wash the garment by hand."
       },
       " ",
       {
        "t": "“It says 40, so cold water isn’t allowed.”",
        "flag": true,
-       "why": "Cooler is always allowed."
+       "why": "40 is the highest temperature, so cooler water is always allowed."
       },
       " ",
       {
        "t": "“One flat line in the square means that I dry it flat.”",
        "flag": false,
-       "why": "Right. That’s common for knits."
+       "why": "This sentence is right. You often see this sign on knits."
       }
      ]
     },
@@ -2776,12 +2776,12 @@ ICA.addUnit({
       {
        "t": "Blood",
        "b": 0,
-       "why": "It’s full of protein. Use cool water."
+       "why": "Blood is full of protein, so use cool water."
       },
       {
        "t": "Butter",
        "b": 1,
-       "why": "It’s fat, so dish soap helps."
+       "why": "Butter is fat, so dish soap helps."
       },
       {
        "t": "Black tea",
@@ -2791,17 +2791,17 @@ ICA.addUnit({
       {
        "t": "Raw egg",
        "b": 0,
-       "why": "Heat makes it firm, in a pan and in a shirt."
+       "why": "Egg is a protein. Heat makes it firm, in a pan and in a shirt."
       },
       {
        "t": "Red wine",
        "b": 2,
-       "why": "The grape skins bring tannins and color."
+       "why": "The tannins and the color in red wine come from the grape skins."
       },
       {
        "t": "Salad dressing with olive oil",
        "b": 1,
-       "why": "The oil is what holds on. Start with dish soap."
+       "why": "The oil in the dressing holds on to the cloth, so start with dish soap."
       }
      ]
     },
@@ -2813,23 +2813,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Mix cool water with a little wool detergent",
-       "why": "Mix first, so that the soap doesn’t stay in one place."
+       "why": "If you mix the detergent in first, it doesn’t all stay in one place."
       },
       {
        "t": "Press the sweater gently under the water",
-       "why": "Press and don’t rub, or it may felt."
+       "why": "Press the sweater but don’t rub it, or it may felt."
       },
       {
        "t": "Rinse in water of the same temperature",
-       "why": "Keep going until the water is clear."
+       "why": "Keep rinsing until the water is clear."
       },
       {
        "t": "Roll it in a dry towel and press",
-       "why": "The towel takes the water without twisting."
+       "why": "The towel takes up the water, so you don’t have to twist the sweater."
       },
       {
        "t": "Lay it flat and pull it into shape",
-       "why": "Wet loops would stretch on a hanger."
+       "why": "On a hanger, the wet loops would stretch."
       }
      ]
     },
@@ -2841,20 +2841,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Put it in the dryer, and the heat will finish the job",
-       "why": "Heat can set the rest of the stain."
+       "why": "The heat of the dryer can set the rest of the stain."
       },
       {
        "t": "Iron over it, with a cloth in between",
-       "why": "That’s heat, too."
+       "why": "Even with a cloth in between, the iron is hot, and heat can set the stain."
       },
       {
        "t": "Treat it again, and wash it before it dries",
        "ok": true,
-       "why": "The stain is still loose, so this is a good moment."
+       "why": "The stain is still loose while the shirt is wet, so treat it again now."
       },
       {
        "t": "Pour bleach and vinegar on it",
-       "why": "They can make poisonous gas together. Never mix them."
+       "why": "Bleach and vinegar can make a poisonous gas together, so never mix them."
       }
      ]
     },
@@ -2867,22 +2867,22 @@ ICA.addUnit({
       [
        "Milk",
        "Cool water and a soak",
-       "It’s a protein, with some fat."
+       "Milk contains protein and some fat, and cool water doesn’t set the protein."
       ],
       [
        "Cooking oil",
        "Dish soap on the dry spot",
-       "Soap takes hold of the oil."
+       "Dish soap takes hold of the oil. Water alone can’t do that."
       ],
       [
        "Coffee without milk",
        "A cool rinse, then liquid detergent",
-       "Water takes out the fresh color, and detergent lifts the rest."
+       "The cool water takes out the fresh color, and the detergent lifts the rest."
       ],
       [
        "A pink stain from a red sock",
        "Keep it wet, and wash again at once",
-       "Dye is easier to remove before it dries."
+       "It’s easier to remove dye before it dries."
       ]
      ]
     },
@@ -2898,15 +2898,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 120,
-       "why": "That’s for two full loads. The small one needs only half."
+       "why": "120 ml is for two full loads, but the small load needs only half as much."
       },
       {
        "v": 30,
-       "why": "That’s only the small load."
+       "why": "30 ml is only for the small load. Add the full load."
       },
       {
        "v": 60,
-       "why": "That’s only the full load."
+       "why": "60 ml is only for the full load. Add the small one."
       }
      ],
      "hint2": "First find half of 60."
@@ -2921,37 +2921,37 @@ ICA.addUnit({
       {
        "t": "“I cleaned the lint filter first.”",
        "flag": false,
-       "why": "Good. Lint burns easily."
+       "why": "Cleaning the filter is a good habit, because lint burns easily."
       },
       " ",
       {
        "t": "“I put the cloths from the massage oil into the hot dryer, and I left them in a warm pile.”",
        "flag": true,
-       "why": "Oily cloths can heat up by themselves. Dry them on a line."
+       "why": "Cloths with oil on them can heat up by themselves, even after the dryer. Dry them on a line."
       },
       " ",
       {
        "t": "“I used cool water for the wool.”",
        "flag": false,
-       "why": "Good for the sweater, and there’s no danger."
+       "why": "Cool water is good for the wool, and there’s no danger in it."
       },
       " ",
       {
        "t": "“I steamed the shirt while I was wearing it.”",
        "flag": true,
-       "why": "Steam burns skin quickly. Take the shirt off first."
+       "why": "Steam burns skin quickly, so take the shirt off first."
       },
       " ",
       {
        "t": "“I added vinegar to the bleach, for a fresh smell.”",
        "flag": true,
-       "why": "That can make chlorine gas. Never mix them."
+       "why": "Vinegar and bleach can make chlorine gas, so never mix them."
       },
       " ",
       {
        "t": "“I dried the socks by the open window.”",
        "flag": false,
-       "why": "Good. The damp air can leave."
+       "why": "An open window is a good place, because the damp air can leave."
       }
      ]
     },
@@ -3268,22 +3268,22 @@ ICA.addUnit({
       [
        "All the white things are evenly pink",
        "Dye from another garment",
-       "An even color points to the water."
+       "The color is the same everywhere, so it probably came from the water."
       ],
       [
        "A see-through spot appears after drying",
        "Oil",
-       "Wet cloth hides it, and dry cloth shows it."
+       "You can’t see an oil spot while the cloth is wet, but it shows when the cloth is dry."
       ],
       [
        "Wool is thick, and the stitches are gone",
        "Felting",
-       "The fibers have locked."
+       "The wool fibers have locked together, so you can’t see the stitches anymore."
       ],
       [
        "Water rolls off a cotton towel",
        "A film of softener",
-       "It keeps water out of the loops."
+       "Softener leaves a film on the towel, and it keeps water out of the loops."
       ]
      ]
     },
@@ -3295,23 +3295,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Wear: sauce drips on the sleeve",
-       "why": "The story begins here."
+       "why": "The trail begins when the sauce drips on the sleeve."
       },
       {
        "t": "Sort: the shirt goes in with the towels",
-       "why": "Look at what was in the same load."
+       "why": "At this point, it matters what else is in the same load."
       },
       {
        "t": "Wash: a quick, cold program",
-       "why": "Oil may stay in the cloth."
+       "why": "A quick, cold wash may leave oil in the cloth."
       },
       {
        "t": "Dry: the spot shows on the rack",
-       "why": "Now somebody sees it for the first time."
+       "why": "The shirt is dry now, so somebody can see the spot for the first time."
       },
       {
        "t": "Iron: the heat fixes the spot",
-       "why": "That’s why you look before you heat."
+       "why": "The hot iron sets the spot, so always look at a shirt before you heat it."
       }
      ]
     },
@@ -3323,20 +3323,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "At the water, because it touched all five",
-       "why": "Then all five shirts would show something."
+       "why": "If the water were the cause, all five shirts would show something."
       },
       {
        "t": "At what touched this one shirt before the wash",
        "ok": true,
-       "why": "One spot on one garment points to one event."
+       "why": "Only one shirt has a mark, so something probably happened to this shirt alone."
       },
       {
        "t": "At the detergent, because it was new",
-       "why": "It touched all five as well."
+       "why": "The detergent touched all five shirts as well."
       },
       {
        "t": "At the weather on washing day",
-       "why": "It can’t choose one shirt."
+       "why": "The weather was the same for all five shirts."
       }
      ]
     },
@@ -3350,31 +3350,31 @@ ICA.addUnit({
       {
        "t": "I took the red T-shirt out.",
        "flag": false,
-       "why": "Good. That’s where the dye came from."
+       "why": "This was a good step, because the dye came from the red T-shirt."
       },
       " ",
       {
        "t": "I dried the pillowcases in a hot dryer to see the color better.",
        "flag": true,
-       "why": "Heat and drying make the dye harder to remove. Keep them wet."
+       "why": "Heat and drying make the dye harder to remove, so keep the pillowcases wet."
       },
       " ",
       {
        "t": "I washed them again right away.",
        "flag": false,
-       "why": "Good. Loose dye leaves more easily when it’s fresh."
+       "why": "This was a good step. Loose dye comes out more easily when it’s fresh."
       },
       " ",
       {
        "t": "Then I mixed chlorine bleach with vinegar.",
        "flag": true,
-       "why": "That can make poisonous gas. Use one product at a time."
+       "why": "Bleach and vinegar can make a poisonous gas. Use only one product at a time."
       },
       " ",
       {
        "t": "I read the label before I used oxygen bleach.",
        "flag": false,
-       "why": "Good. The label tells you if it’s allowed."
+       "why": "This was a good step, because the label tells you if oxygen bleach is allowed."
       }
      ]
     },
@@ -3391,27 +3391,27 @@ ICA.addUnit({
       {
        "t": "Waxy towels from too much softener",
        "b": 0,
-       "why": "A few washes without softener remove the film."
+       "why": "If you wash the towels a few times without softener, the film comes off."
       },
       {
        "t": "A sweater that is thick felt",
        "b": 1,
-       "why": "Locked fibers stay locked."
+       "why": "The wool fibers have locked together, and you can’t unlock them."
       },
       {
        "t": "A fresh oil spot on cotton",
        "b": 0,
-       "why": "Dish soap and a warm wash usually do it."
+       "why": "Dish soap and a warm wash usually take out a fresh oil spot."
       },
       {
        "t": "A melted patch on polyester",
        "b": 1,
-       "why": "Melted fibers have a new shape."
+       "why": "The fibers have melted into a new shape, and you can’t change that."
       },
       {
        "t": "A cotton T-shirt that’s 2 cm shorter",
        "b": 0,
-       "why": "Pull it gently while it’s damp."
+       "why": "You can gently pull the shirt longer while it’s damp."
       }
      ]
     },
@@ -3423,20 +3423,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Mix all the products that you have",
-       "why": "Mixing cleaners can be dangerous."
+       "why": "It can be dangerous to mix cleaning products."
       },
       {
        "t": "Use the hottest water, whatever the label says",
-       "why": "You may shrink or damage the shirt."
+       "why": "Water that’s too hot can shrink or damage the shirt."
       },
       {
        "t": "Never wear white clothes again",
-       "why": "One spot doesn’t have to change your style."
+       "why": "You don’t have to change your style because of one spot."
       },
       {
        "t": "Sew a small pocket or a patch over it",
        "ok": true,
-       "why": "The shirt stays in use, and it’s one of a kind."
+       "why": "You can keep wearing the shirt, and nobody else has one like it."
       }
      ]
     },
@@ -3506,20 +3506,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wool and silk",
-     "why": "Both come from animals."
+     "why": "Wool and silk both come from animals."
     },
     {
      "t": "Cotton and linen",
      "ok": true,
-     "why": "One comes from a seed, and one from a stem."
+     "why": "Cotton grows around a seed, and linen comes from a stem."
     },
     {
      "t": "Polyester and nylon",
-     "why": "Both are synthetic."
+     "why": "Polyester and nylon are both synthetic."
     },
     {
      "t": "Silk and cotton",
-     "why": "Silk comes from a cocoon."
+     "why": "Cotton comes from a plant, but silk comes from a silkworm’s cocoon."
     }
    ]
   },
@@ -3531,20 +3531,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Its fibers make heat all day long",
-     "why": "The heat comes from your body."
+     "why": "The heat comes from your body, not from the wool."
     },
     {
      "t": "It keeps all water out, like plastic",
-     "why": "Wool takes in water vapor."
+     "why": "Wool doesn’t keep all water out. It takes in water vapor."
     },
     {
      "t": "Its wavy fibers hold a lot of still air",
      "ok": true,
-     "why": "Still air slows down the heat that leaves you."
+     "why": "The still air between the fibers slows down the heat that leaves your body."
     },
     {
      "t": "It’s always thicker than any other cloth",
-     "why": "Thin wool exists too, and it’s still warm for its weight."
+     "why": "There’s thin wool too, and it’s still warm for its weight."
     }
    ]
   },
@@ -3556,20 +3556,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Rayon is a plastic, and viscose is a plant hair",
-     "why": "Both are made from plant cellulose."
+     "why": "Neither one is a plastic. Rayon and viscose are both made from plant cellulose."
     },
     {
      "t": "None: these are two names for one fiber",
      "ok": true,
-     "why": "Countries use different names."
+     "why": "It’s the same fiber, but different countries use different names for it."
     },
     {
      "t": "Rayon is for shirts, and viscose is for towels",
-     "why": "The name doesn’t depend on the garment."
+     "why": "The name doesn’t depend on what the garment is."
     },
     {
      "t": "Viscose is natural silk, and rayon is a copy of it",
-     "why": "Neither one is silk."
+     "why": "Neither of them is silk."
     }
    ]
   },
@@ -3581,20 +3581,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Like cotton, because most of the sweater is cotton",
-     "why": "The wool part can still shrink."
+     "why": "There’s only a little wool in the sweater, but that part can still shrink."
     },
     {
      "t": "Like polyester, because it’s a mix",
-     "why": "There’s no polyester in it."
+     "why": "There’s no polyester in this sweater."
     },
     {
      "t": "In any way, because blends are strong",
-     "why": "A blend keeps the weak points of its fibers."
+     "why": "A blend still has the weak points of each of its fibers."
     },
     {
      "t": "Like wool, with cool water and little movement",
      "ok": true,
-     "why": "Care for the most delicate fiber."
+     "why": "Wool is the more delicate of the two fibers, so wash the sweater the way wool needs it."
     }
    ]
   },
@@ -3607,19 +3607,19 @@ ICA.addUnit({
     {
      "t": "A finish from the factory is still on it",
      "ok": true,
-     "why": "Wash it once or twice, and it’ll drink better."
+     "why": "New towels often have a finish on them. Wash the towel once or twice, and it’ll take in water better."
     },
     {
      "t": "Cotton can’t take in water until it’s very old",
-     "why": "Cotton takes in water very well."
+     "why": "Cotton takes in water very well, and it doesn’t have to be old."
     },
     {
      "t": "The towel is too light in color",
-     "why": "Color doesn’t decide this."
+     "why": "The color of a towel doesn’t change how much water it takes in."
     },
     {
      "t": "The towel is too old",
-     "why": "It’s new, and old towels usually drink well."
+     "why": "The towel is new, and old towels usually take in water well."
     }
    ]
   },
@@ -3631,20 +3631,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "100% linen",
-     "why": "It’s lovely, but it wrinkles a lot."
+     "why": "Linen is lovely, but it wrinkles a lot."
     },
     {
      "t": "100% wool",
-     "why": "It needs gentle washing, and it’s slow to dry when thick."
+     "why": "Wool needs gentle washing, and thick wool dries slowly."
     },
     {
      "t": "100% polyester",
      "ok": true,
-     "why": "It holds its shape and very little water."
+     "why": "Polyester holds very little water, so it dries fast. It also keeps its shape, so you won’t need the iron."
     },
     {
      "t": "100% cotton, preshrunk",
-     "why": "It dries more slowly and wrinkles more."
+     "why": "Cotton wrinkles more and takes longer to dry."
     }
    ]
   },
@@ -3656,20 +3656,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Fibers pressed together with water",
-     "why": "That’s felt."
+     "why": "When fibers are wet and pressed together, you get felt."
     },
     {
      "t": "Two sets of straight yarns that cross each other",
-     "why": "That’s a woven fabric."
+     "why": "When two sets of straight yarns cross, the fabric is woven."
     },
     {
      "t": "Loops of yarn that hang in other loops",
      "ok": true,
-     "why": "That’s why it stretches."
+     "why": "The loops can change their shape, so knitted fabric stretches."
     },
     {
      "t": "One sheet of melted plastic",
-     "why": "Knitted cloth is made from yarn."
+     "why": "Knitted cloth is made from yarn, not from a sheet of plastic."
     }
    ]
   },
@@ -3682,7 +3682,7 @@ ICA.addUnit({
     {
      "t": "A bedsheet",
      "ok": true,
-     "why": "You can see the grid if you zoom in."
+     "why": "If you look very closely at a bedsheet, you can see a grid of yarns."
     },
     {
      "t": "A sock",
@@ -3694,7 +3694,7 @@ ICA.addUnit({
     },
     {
      "t": "A T-shirt",
-     "why": "T-shirts are knitted, with very fine loops."
+     "why": "T-shirts are knitted too, but the loops are very fine."
     }
    ]
   },
@@ -3706,20 +3706,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A quiet soak in a sink of lukewarm water",
-     "why": "Without movement, little happens."
+     "why": "The sweater hardly moves in a quiet soak, so not much happens to it."
     },
     {
      "t": "Rubbing and tumbling while it’s wet",
      "ok": true,
-     "why": "Movement makes the scaly fibers creep and lock."
+     "why": "The movement makes the scaly wool fibers creep along and lock together."
     },
     {
      "t": "Drying it flat on a towel",
-     "why": "That’s the safe way to dry it."
+     "why": "Drying it flat on a towel is the safe way to dry a wool sweater."
     },
     {
      "t": "Airing it at an open window",
-     "why": "Fresh air is kind to wool."
+     "why": "Fresh air is good for wool and doesn’t felt it."
     }
    ]
   },
@@ -3731,20 +3731,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It can’t shrink at all",
-     "why": "A small change is still possible."
+     "why": "A preshrunk shirt can still change a little."
     },
     {
      "t": "It’s one size smaller than the label says",
-     "why": "The label gives the size as sold."
+     "why": "The label gives the size of the shirt as you buy it."
     },
     {
      "t": "It contains a little wool that has been felted before",
-     "why": "It’s about cotton that has been relaxed."
+     "why": "The word doesn’t mean that there’s wool in the shirt. It’s about cotton that has already relaxed."
     },
     {
      "t": "Much of the shrinking has already happened",
      "ok": true,
-     "why": "The factory relaxed the cloth before it was sewn."
+     "why": "The factory relaxed the cloth before anyone sewed the shirt."
     }
    ]
   },
@@ -3756,20 +3756,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut it exactly to size, and wash it later",
-     "why": "It may then be too short."
+     "why": "If the cloth shrinks in the wash, your tablecloth may be too short."
     },
     {
      "t": "Cut it on the bias, so that it can’t shrink",
-     "why": "On the bias, it stretches, and it can still shrink."
+     "why": "Cloth that’s cut on the bias stretches, and it can still shrink."
     },
     {
      "t": "Wash and dry it, and measure after that",
      "ok": true,
-     "why": "Let the cloth relax before you measure."
+     "why": "The cloth relaxes in its first wash, so measure it after that."
     },
     {
      "t": "Iron it dry, and cut it larger than the table",
-     "why": "A guess may be too much or too little."
+     "why": "If you only guess, you may cut off too much or too little."
     }
    ]
   },
@@ -3781,20 +3781,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cotton fibers have scales, and they locked",
-     "why": "That’s wool."
+     "why": "Wool fibers have scales, but cotton fibers don’t."
     },
     {
      "t": "The loops relaxed into a shorter, wider shape",
      "ok": true,
-     "why": "This is normal in the first washes."
+     "why": "The dress got shorter and wider because its loops changed shape. This is normal in the first washes."
     },
     {
      "t": "The dress lost 4% of its fibers in the water",
-     "why": "Losing fibers doesn’t change the length like this."
+     "why": "A dress does lose some fibers in the wash, but it doesn’t get shorter from that."
     },
     {
      "t": "The dress was cut on the bias by mistake",
-     "why": "That would twist it or make it hang unevenly."
+     "why": "If the dress had been cut on the bias by mistake, it would twist or hang unevenly."
     }
    ]
   },
@@ -3806,20 +3806,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A windproof jacket",
-     "why": "That one goes on the outside."
+     "why": "A windproof jacket goes on the outside."
     },
     {
      "t": "A thick, stiff coat that shuts out the wind",
-     "why": "It holds sweat in, and it’s hard to adjust."
+     "why": "A thick, stiff coat holds sweat in, and you can’t adjust it easily."
     },
     {
      "t": "A wide shawl",
-     "why": "It’s a good extra layer on top."
+     "why": "A shawl is a good extra layer, but you wear it on top."
     },
     {
      "t": "A thin shirt that moves sweat away",
      "ok": true,
-     "why": "That’s the base layer."
+     "why": "The thin shirt is called the base layer, and it keeps your skin dry."
     }
    ]
   },
@@ -3831,20 +3831,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How easily the cloth can be washed",
-     "why": "That’s about care."
+     "why": "How to wash a garment is a question of care, not of ease."
     },
     {
      "t": "The extra room between the body and the cloth",
      "ok": true,
-     "why": "A woven shirt needs some of it to let you move."
+     "why": "A woven shirt doesn’t stretch much, so it needs some extra room to let you move."
     },
     {
      "t": "How quickly you can put the garment on",
-     "why": "That’s useful too, but it’s not the word’s meaning."
+     "why": "It’s nice if you can get dressed quickly, but that isn’t what the word means."
     },
     {
      "t": "The price that a tailor asks for a small change",
-     "why": "Ease is measured in centimeters."
+     "why": "Ease is a number of centimeters, not a price."
     }
    ]
   },
@@ -3856,7 +3856,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Black cloth takes in less heat from the sun",
-     "why": "It takes in more."
+     "why": "Black cloth takes in more heat from the sun, not less."
     },
     {
      "t": "Black dye cools the skin by itself",
@@ -3865,11 +3865,11 @@ ICA.addUnit({
     {
      "t": "Air moves under it and carries the heat away",
      "ok": true,
-     "why": "The extra heat leaves before it reaches the skin."
+     "why": "Black cloth gets hotter, but the moving air takes that heat away before it reaches your skin."
     },
     {
      "t": "The robe keeps the sweat from drying",
-     "why": "Drying sweat is what cools you."
+     "why": "You need the sweat to dry, because that cools you."
     }
    ]
   },
@@ -3881,20 +3881,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One of the brands made a mistake on its labels",
-     "why": "Both labels can be right for their own brand."
+     "why": "Both labels can be right, each for its own brand."
     },
     {
      "t": "Each brand cuts for its own model of a body",
      "ok": true,
-     "why": "The number has no fixed size behind it."
+     "why": "There’s no fixed size behind the number, so each brand decides what it means."
     },
     {
      "t": "Your body changed between the two shops",
-     "why": "It didn’t. The pants are different."
+     "why": "Your body is still the same. The pants are different."
     },
     {
      "t": "Numbers count only for woven cloth",
-     "why": "Knits use the same numbers."
+     "why": "Knitted clothes use the same numbers."
     }
    ]
   },
@@ -3906,20 +3906,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Thick back pockets with metal buttons",
-     "why": "They can press on the skin."
+     "why": "The pockets and buttons can press on the skin when someone sits on them all day."
     },
     {
      "t": "A higher back, smooth seams and no back pockets",
      "ok": true,
-     "why": "The back stays covered, and nothing presses."
+     "why": "The back stays covered when the person sits, and there’s nothing that presses on the skin."
     },
     {
      "t": "Longer, wider legs that touch the wheels",
-     "why": "Cloth can get caught."
+     "why": "Long, wide legs can get caught in the wheels."
     },
     {
      "t": "A stiff cloth without any stretch",
-     "why": "It bunches up at the front and pulls at the back."
+     "why": "When you sit, stiff cloth bunches up at the front and pulls at the back."
     }
    ]
   },
@@ -3932,19 +3932,19 @@ ICA.addUnit({
     {
      "t": "Open the jacket or take off a layer now",
      "ok": true,
-     "why": "You’ll stay dry, so you won’t freeze at the top."
+     "why": "If you cool down now, you stay dry, and you won’t freeze at the top."
     },
     {
      "t": "Wait until you’re wet, and then change",
-     "why": "Being wet in the cold is the thing to avoid."
+     "why": "You should avoid getting wet in the cold, so don’t wait for it."
     },
     {
      "t": "Drink something cold and keep everything closed",
-     "why": "The sweat still stays inside."
+     "why": "A cold drink doesn’t help the sweat to get out of your clothes."
     },
     {
      "t": "Pull all the layers tighter",
-     "why": "Then sweat can’t leave, and the air is squeezed out."
+     "why": "Sweat can’t leave through tight layers, and the warm air gets squeezed out."
     }
    ]
   },
@@ -3956,20 +3956,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Do it twice",
-     "why": "A cross never means “more”."
+     "why": "A cross on a label never means “more”."
     },
     {
      "t": "Don’t do it",
      "ok": true,
-     "why": "The cross forbids that treatment."
+     "why": "The cross forbids the treatment that the sign shows."
     },
     {
      "t": "Do it with great care",
-     "why": "Bars under the sign ask for care."
+     "why": "If a treatment needs care, you see bars under the sign."
     },
     {
      "t": "Ask a professional",
-     "why": "The circle is about professionals."
+     "why": "The sign for professional cleaning is a circle."
     }
    ]
   },
@@ -3981,20 +3981,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How many minutes it takes",
-     "why": "Labels don’t give the time."
+     "why": "Care labels don’t tell you how long something takes."
     },
     {
      "t": "How often you may do it",
-     "why": "There’s no limit like that."
+     "why": "Labels don’t limit how often you may iron or dry something."
     },
     {
      "t": "How hot it may be",
      "ok": true,
-     "why": "One dot is low, and more dots are hotter."
+     "why": "One dot means low heat, and more dots mean more heat."
     },
     {
      "t": "How gentle the movement must be",
-     "why": "Bars show that."
+     "why": "Bars under the sign show how gentle the movement must be."
     }
    ]
   },
@@ -4006,20 +4006,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Take it to a dry cleaner",
-     "why": "A circle *inside a square* is a dryer."
+     "why": "A circle alone is for the cleaner. A circle *inside a square* is a dryer."
     },
     {
      "t": "Dry it on a rack or a line",
      "ok": true,
-     "why": "Only the tumble dryer is forbidden."
+     "why": "The label forbids only the tumble dryer, so a rack or a line is fine."
     },
     {
      "t": "Leave it wet, and iron it dry",
-     "why": "The sign says nothing like that."
+     "why": "This sign doesn’t say anything about ironing."
     },
     {
      "t": "Dry it on low in the machine",
-     "why": "The cross forbids the machine."
+     "why": "The cross forbids the dryer, even on low."
     }
    ]
   },
@@ -4031,20 +4031,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "20 °C",
-     "why": "That’s cold. It’s allowed, but it isn’t the closest."
+     "why": "20 °C counts as cold. You may use it, but it isn’t the closest setting."
     },
     {
      "t": "60 °C",
-     "why": "That’s hot in US words."
+     "why": "In US words, 60 °C is hot."
     },
     {
      "t": "90 °C",
-     "why": "That’s far too hot."
+     "why": "90 °C is far too hot for a warm wash."
     },
     {
      "t": "40 °C",
      "ok": true,
-     "why": "In the US rule, warm goes up to about 44 °C."
+     "why": "In the US rule, warm goes up to about 44 °C, so 40 °C is the closest."
     }
    ]
   },
@@ -4056,20 +4056,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Water will certainly destroy it",
-     "why": "It doesn’t say so."
+     "why": "The label doesn’t say that water destroys the garment."
     },
     {
      "t": "Dry cleaning is forbidden",
-     "why": "It’s the method that is named as safe."
+     "why": "The label names dry cleaning as a safe method."
     },
     {
      "t": "It’s made of silk or wool",
-     "why": "A care word doesn’t name the fiber."
+     "why": "Care instructions don’t tell you the fiber."
     },
     {
      "t": "Dry cleaning is a safe way",
      "ok": true,
-     "why": "It doesn’t say what happens in water, so be careful."
+     "why": "The label tells you that dry cleaning is safe. It doesn’t say what happens in water, so be careful."
     }
    ]
   },
@@ -4081,20 +4081,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The shirt was made for a laundromat",
-     "why": "Labels aren’t made for one place."
+     "why": "Care labels aren’t made for one laundromat. They’re for everyone who washes the shirt."
     },
     {
      "t": "The sign is a fake",
-     "why": "Japan really had its own signs."
+     "why": "The sign is real, because Japan used to have its own signs."
     },
     {
      "t": "It was probably made before Japan changed its signs in 2016",
      "ok": true,
-     "why": "Older clothes keep their old labels."
+     "why": "Japan changed its signs in 2016, but older clothes keep their old labels."
     },
     {
      "t": "It’s the newest sign, from 2024",
-     "why": "The newest ones follow the international signs."
+     "why": "The newest signs in Japan follow the international ones."
     }
    ]
   },
@@ -4107,19 +4107,19 @@ ICA.addUnit({
     {
      "t": "Rinse it with cool water",
      "ok": true,
-     "why": "Heat makes protein firm."
+     "why": "Blood contains protein, and heat makes protein firm. Cool water rinses it out."
     },
     {
      "t": "Iron it dry",
-     "why": "The heat sets the stain."
+     "why": "The heat of the iron sets the stain."
     },
     {
      "t": "Pour boiling water over it",
-     "why": "This cooks the protein into the cloth."
+     "why": "Boiling water cooks the protein in the blood, and it stays in the cloth."
     },
     {
      "t": "Rub it with butter",
-     "why": "Then you have two stains."
+     "why": "Butter would only give you a second stain."
     }
    ]
   },
@@ -4131,20 +4131,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A closed window and a full rack",
-     "why": "The air gets damp, and drying stops."
+     "why": "With the window closed, the air in the room gets damp, and the clothes stop drying."
     },
     {
      "t": "Space between the clothes, and moving air",
      "ok": true,
-     "why": "Air carries the water away."
+     "why": "The air moves between the clothes and carries the water away."
     },
     {
      "t": "A thick pile of clothes that you turn once a day",
-     "why": "The inside stays wet and begins to smell."
+     "why": "The inside of the pile stays wet and begins to smell."
     },
     {
      "t": "More detergent in the wash",
-     "why": "It only stays in the cloth."
+     "why": "The extra detergent only stays in the cloth."
     }
    ]
   },
@@ -4156,20 +4156,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Water makes the oil dry out",
-     "why": "Oil doesn’t dry like that."
+     "why": "Oil doesn’t dry out in water."
     },
     {
      "t": "Dish soap is a strong kind of bleach",
-     "why": "It isn’t a bleach."
+     "why": "Dish soap isn’t a bleach."
     },
     {
      "t": "Soap takes hold of the oil, and water alone can’t",
      "ok": true,
-     "why": "Then the water can carry both away."
+     "why": "Oil and water don’t mix. The soap takes hold of the oil, and then the water can carry both away."
     },
     {
      "t": "The soap cools the cloth down",
-     "why": "Cooling isn’t what removes oil."
+     "why": "The oil doesn’t come out because the cloth is cooler."
     }
    ]
   },
@@ -4181,20 +4181,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cool water and gentle pressing",
-     "why": "That’s how you wash wool."
+     "why": "Cool water and gentle pressing are good for wool, and you wash it that way."
     },
     {
      "t": "Blotting with a clean white cloth",
-     "why": "It’s gentle, and it’s a good first move."
+     "why": "Blotting is gentle, and it’s a good first move on wool."
     },
     {
      "t": "A little wool detergent",
-     "why": "It’s made for this."
+     "why": "Wool detergent is made for wool, so it’s safe here."
     },
     {
      "t": "A soak in an enzyme detergent",
      "ok": true,
-     "why": "Its enzymes cut protein, and wool is protein."
+     "why": "The enzymes in this detergent break down protein, and wool is made of protein."
     }
    ]
   },
@@ -4206,12 +4206,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Hot water at once, and then the dryer on its highest heat",
-     "why": "Heat can set the milk protein."
+     "why": "Hot water and a hot dryer can set the milk protein."
     },
     {
      "t": "Cool rinse, detergent, then a wash that the label allows",
      "ok": true,
-     "why": "It deals with the protein first, and then with the rest."
+     "why": "The cool water takes care of the milk protein first, and the detergent and the wash remove the rest."
     },
     {
      "t": "Boiling water first, and detergent later",
@@ -4219,7 +4219,7 @@ ICA.addUnit({
     },
     {
      "t": "Bleach mixed with vinegar",
-     "why": "They can make poisonous gas. Never mix them."
+     "why": "Bleach and vinegar can make a poisonous gas, so never mix them."
     }
    ]
   },
@@ -4232,19 +4232,19 @@ ICA.addUnit({
     {
      "t": "Fibers of every kind leave our clothes",
      "ok": true,
-     "why": "So gentler washing makes sense for cotton as well."
+     "why": "Cotton clothes lose fibers too, so gentler washing makes sense for them as well."
     },
     {
      "t": "Synthetic clothes don’t lose any fibers",
-     "why": "Other studies measured that they do."
+     "why": "Other studies measured the fibers from synthetic clothes and found that they do lose some."
     },
     {
      "t": "Only cotton is a problem for the sea",
-     "why": "The study counted fibers. It didn’t measure harm like that."
+     "why": "The study only counted fibers. It didn’t measure how much harm they do."
     },
     {
      "t": "Washing has nothing to do with fibers in the sea",
-     "why": "Washing is one of the ways they get there."
+     "why": "Fibers come off in the wash, and this is one of the ways they get into the sea."
     }
    ]
   },
@@ -4256,20 +4256,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Scrub it hard with hot water",
-     "why": "You don’t know the stain yet, and heat may set it."
+     "why": "You don’t know yet what the stain is, and hot water may set it."
     },
     {
      "t": "Iron it, to see if it goes away",
-     "why": "Heat can fix a stain in the cloth."
+     "why": "The heat of the iron can fix a stain in the cloth."
     },
     {
      "t": "Collect clues: the fiber, the shape and the moment",
      "ok": true,
-     "why": "The cause tells you the right move."
+     "why": "When you know the cause of a stain, you know how to treat it."
     },
     {
      "t": "Wash it with everything else",
-     "why": "Then you lose the clues."
+     "why": "After another wash, you can’t see the clues anymore."
     }
    ]
   },
@@ -4281,20 +4281,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cloth dries very quickly",
-     "why": "It’s about color and not about speed."
+     "why": "“Colorfast” is about the color. It has nothing to do with drying."
     },
     {
      "t": "The color stays in the cloth in the wash",
      "ok": true,
-     "why": "It doesn’t run into other clothes."
+     "why": "If a cloth is colorfast, its color doesn’t run into other clothes."
     },
     {
      "t": "The color is dark",
-     "why": "Light colors can be colorfast, too."
+     "why": "Light colors can be colorfast too."
     },
     {
      "t": "The cloth was dyed by hand, in small batches",
-     "why": "Hand-dyed cloth may run or not."
+     "why": "Some hand-dyed cloth runs in the wash, and some doesn’t."
     }
    ]
   },
@@ -4306,20 +4306,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "More softener, so that they feel fresher",
-     "why": "More film makes it worse."
+     "why": "The towels already have a film of softener, and more of it makes the problem worse."
     },
     {
      "t": "A warm wash without softener, and an extra rinse",
      "ok": true,
-     "why": "It takes the film off the loops."
+     "why": "A warm wash and an extra rinse take the film of softener off the loops."
     },
     {
      "t": "A hot iron, on both sides",
-     "why": "It flattens the loops, and the film stays."
+     "why": "A hot iron flattens the loops, and the film is still there."
     },
     {
      "t": "A colder and shorter wash with more detergent",
-     "why": "More soap stays in the cloth."
+     "why": "With more detergent and a shorter wash, more soap stays in the towels."
     }
    ]
   },
@@ -4331,20 +4331,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Oil from the jeans",
-     "why": "Oil makes spots."
+     "why": "Oil leaves spots. It doesn’t color everything evenly."
     },
     {
      "t": "The white clothes have felted",
-     "why": "Cotton can’t felt like wool."
+     "why": "White cotton clothes can’t felt the way wool does."
     },
     {
      "t": "The water was too cold",
-     "why": "Cold water doesn’t bring color."
+     "why": "Cold water has no color, so it can’t turn clothes gray-blue."
     },
     {
      "t": "Loose dye from the new jeans",
      "ok": true,
-     "why": "An even color comes from the water."
+     "why": "New jeans lose dye, and it spreads through the water. That’s why the color is so even."
     }
    ]
   },
@@ -4357,11 +4357,11 @@ ICA.addUnit({
     {
      "t": "Treating collar and armpits before the last wash",
      "ok": true,
-     "why": "Then the invisible sweat and oil would be gone."
+     "why": "Old sweat and oil can turn yellow, even if you can’t see them at first. This treatment gets them out in time."
     },
     {
      "t": "Folding it in a different way",
-     "why": "The marks come from what’s in the cloth."
+     "why": "The marks come from something in the cloth, so folding doesn’t change them."
     },
     {
      "t": "Ironing it hotter before storing it",
@@ -4369,7 +4369,7 @@ ICA.addUnit({
     },
     {
      "t": "Adding a little perfume before it goes in the drawer",
-     "why": "Perfume brings new stains, not clean cloth."
+     "why": "Perfume doesn’t clean the shirt, and it can leave new stains."
     }
    ]
   },
@@ -4381,20 +4381,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Who wore the shirt last?”",
-     "why": "The dots are on everything, and not on one shirt."
+     "why": "All the clothes have dots, so it doesn’t matter who wore one of the shirts."
     },
     {
      "t": "“Is something greasy inside this machine?”",
      "ok": true,
-     "why": "The whole load shares the machine, so look there."
+     "why": "Everything in the load was in the same machine, so look for the grease there."
     },
     {
      "t": "“Were the socks made of wool?”",
-     "why": "The fiber doesn’t explain grease on everything."
+     "why": "Grease on everything can’t come from the fiber of the socks."
     },
     {
      "t": "“Was the water too hard?”",
-     "why": "Hard water leaves a white film, not dark grease."
+     "why": "Hard water leaves a white film, but these dots are dark and greasy."
     }
    ]
   }

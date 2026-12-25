@@ -83,45 +83,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u7-l1-x1", type:"sort", q:"Sort each sentence by the **tense of the verb form in capitals**, not by the time it talks about.", buckets:["Present tense form","Past tense form"], items:[
-      {t:"“The train LEAVES at six tomorrow.”", b:0, why:"*Leaves* has the present-tense *-s*. The time is future, but the form is present."},
+      {t:"“The train LEAVES at six tomorrow.”", b:0, why:"*Leaves* has the *-s* of the present tense. The sentence talks about the future, but the form is still present."},
       {t:"“If I KNEW the answer, I would tell you.”", b:1, why:"*Knew* is a past-tense form. It talks about an unreal situation now."},
       {t:"“COULD you open the window?”", b:1, why:"*Could* is the past form of *can*. It makes the request more polite."},
       {t:"“She SAYS she is tired.”", b:0, why:"*Says* is present tense, and it talks about now."},
-      {t:"“Water BOILS at 212 °F (100 °C) at sea level.”", b:0, why:"*Boils* is present tense. It states a general fact."},
+      {t:"“Water BOILS at 212 °F (100 °C) at sea level.”", b:0, why:"*Boils* is present tense. The sentence states a general fact."},
       {t:"“He WALKED home.”", b:1, why:"*Walked* is past tense and talks about the past."},
-      {t:"“I wish I HAD more time.”", b:1, why:"*Had* is a past-tense form. The wish is about now."}
+      {t:"“I wish I HAD more time.”", b:1, why:"*Had* is a past-tense form, even though the wish is about now."}
     ]},
     M("e5u7-l1-x2","Why do many descriptive grammars say that English has no future tense?",1,[
-      ["Because English speakers rarely need to talk about future events.","They do, all the time. The point is about the verb form, not about the ability to talk about the future."],
-      ["Because English has no future ending, and *will* has its own past form, *would*.","Right. Tense is a form of the verb. *Will* is an auxiliary verb with present and past forms, and the future in English is made with auxiliaries and other forms."],
-      ["Because *will* always refers to the present moment, never to future time.","*Will* often points to the future. It is also used for guesses about now, so its meaning is wider, but it is not always about the present."],
-      ["Because grammar books disagree, so nobody can say for sure.","Grammars agree on the facts. They differ in the labels they use."]
+      ["Because English speakers rarely need to talk about future events.","English speakers talk about the future all the time. The grammars only say that the verb has no special form for it."],
+      ["Because English has no future ending, and *will* has its own past form, *would*.","Tense is a form of the verb. *Will* is an auxiliary verb with present and past forms, and English uses auxiliaries and other forms to talk about the future."],
+      ["Because *will* always refers to the present moment, never to future time.","*Will* often points to the future. You can also use it for guesses about now, but it isn’t always about the present."],
+      ["Because grammar books disagree, so nobody can say for sure.","Grammar books agree on the facts. They only use different labels for them."]
     ]),
     {id:"e5u7-l1-x3", type:"match", q:"Match each sentence with what its verb form and time are.", pairs:[
-      ["*The film starts at nine tonight.*","Present tense, future time","The verb *starts* is a present-tense form. *Tonight* shows the time."],
-      ["*She walked home.*","Past tense, past time","Tense and time match here."],
-      ["*If I had a car, I would drive.*","Past tense, unreal situation now","*Had* is past tense, but the situation is not real."],
-      ["*Could you help me?*","Past tense form, polite request now","*Could* keeps distance, and that makes the request polite."]
+      ["*The film starts at nine tonight.*","Present tense, future time","*Starts* is a present-tense form. *Tonight* shows that the time is in the future."],
+      ["*She walked home.*","Past tense, past time","*Walked* is a past-tense form and the walk was in the past, so tense and time match here."],
+      ["*If I had a car, I would drive.*","Past tense, unreal situation now","*Had* is past tense, but the speaker is imagining the situation. They don’t have a car."],
+      ["*Could you help me?*","Past tense form, polite request now","*Could* keeps a little distance, and that makes the request polite."]
     ]},
     {id:"e5u7-l1-x4", type:"spot", q:"Tap each verb form that is in the **past tense**.", ask:"is a past-tense form", parts:[
-      "Priya ", {t:"asked", flag:true, why:"A regular past-tense form (*ask, asked*)."}, " whether anyone ", {t:"had", flag:true, why:"Past tense of *have*. It follows the past tense in the first clause."}, " a question. Tomás ", {t:"says", flag:false, why:"Present tense (*he says*). The change from past to present is allowed because he is speaking now."}, " he ", {t:"does", flag:false, why:"Present tense of *do*."}, ", and he ", {t:"will", flag:false, why:"Present tense. The past form is *would*."}, " ask it now."
+      "Priya ", {t:"asked", flag:true, why:"*Asked* is a regular past-tense form (*ask, asked*)."}, " whether anyone ", {t:"had", flag:true, why:"*Had* is the past tense of *have*. It follows the past tense in the first clause."}, " a question. Tomás ", {t:"says", flag:false, why:"*Says* is present tense. The change from past to present is allowed because he’s speaking now."}, " he ", {t:"does", flag:false, why:"*Does* is the present tense of *do*."}, ", and he ", {t:"will", flag:false, why:"*Will* is present tense. Its past form is *would*."}, " ask it now."
     ]},
-    {id:"e5u7-l1-x5", type:"number", q:"How many verb forms in this sentence are in the **past tense**? “She said she would call if she had time.”", answer:3, tol:0, unit:"forms", why:"*Said*, *would* and *had* are all past-tense forms. *Would* is the past form of *will*. *Call* is a base form. The sentence is about a possible future call, but the tense of the verbs is past, because the sentence reports what she said earlier: *will* and *have* shift back to *would* and *had*.", wrongs:[
-      {v:1, tol:0, why:"This counts only *said*, which talks about the past. *Would* and *had* are also past-tense forms, even though they do not point to a past time."},
-      {v:2, tol:0, why:"This leaves out *would*, because *will* seems to be a future word. *Would* is the past tense of *will*."}
+    {id:"e5u7-l1-x5", type:"number", q:"How many verb forms in this sentence are in the **past tense**? “She said she would call if she had time.”", answer:3, tol:0, unit:"forms", why:"*Said*, *would* and *had* are all past-tense forms, and *call* is a base form. The sentence is about a possible call in the future, but it reports what she said earlier. That’s why *will* and *have* shift back to *would* and *had*.", wrongs:[
+      {v:1, tol:0, why:"You probably counted only *said*, which talks about the past. *Would* and *had* are also past-tense forms, even though they don’t point to a past time."},
+      {v:2, tol:0, why:"You may have left out *would* because *will* seems to be a future word. *Would* is the past tense of *will*."}
     ], hint2:"Ask of each verb: is it a form like *walk* or *walks* (present), or a form like *walked* (past)? Time does not decide the answer."},
     {id:"e5u7-l1-x6", type:"order", q:"Put these steps in a sensible order when you decide the tense of a verb and the time of a sentence.", items:[
-      {t:"Find the first verb in the verb phrase (the one that can change for tense).", why:"Tense is marked on this verb. In *will have gone*, it is *will*."},
-      {t:"Look at its form: *walk(s)*, *can*, *will* (present) or *walked*, *could*, *would* (past).", why:"The form alone tells you the tense. Do not think about meaning yet."},
-      {t:"Name the tense from the form.", why:"It is present or past. There is no third choice for the verb form."},
-      {t:"Now ask separately what time the sentence points to.", why:"Time comes from the verb form together with the rest of the sentence, such as *tomorrow* or *if*."},
-      {t:"Compare the two. If they differ, name the pattern: schedule, general fact, unreal, polite.", why:"The mismatch is useful information. It tells you what the form is doing."}
+      {t:"Find the first verb in the verb phrase (the one that can change for tense).", why:"This verb is the one that shows the tense. In *will have gone*, it’s *will*."},
+      {t:"Look at its form: *walk(s)*, *can*, *will* (present) or *walked*, *could*, *would* (past).", why:"The form alone tells you the tense, so don’t think about the meaning yet."},
+      {t:"Name the tense from the form.", why:"The verb form is either present or past. There’s no third choice."},
+      {t:"Now ask separately what time the sentence points to.", why:"You find the time from the verb form together with the rest of the sentence, such as *tomorrow* or *if*."},
+      {t:"Compare the two. If they differ, name the pattern: schedule, general fact, unreal, polite.", why:"When tense and time don’t match, you learn what the form is doing in the sentence."}
     ]},
     M("e5u7-l1-x7","A student says: “In *I’m meeting Mei tomorrow*, *meeting* is the future tense.” What is the best reply?",2,[
-      ["“Correct. Any verb that talks about the future is in the future tense.”","This uses time to define tense. In descriptive grammar, tense is a verb form."],
-      ["“Wrong. *Meeting* is a past form, so the sentence is in the past.”","*Am* is present, so the sentence is not past."],
-      ["“*Am meeting* is present tense, progressive. The time is future.”","Right. This keeps the form and the time apart. *Tomorrow* and the plan show the time, and it is kind to the student’s idea."],
-      ["“Forget the grammar terms. They don’t matter here.”","The terms matter. They help you explain why a sentence works."]
+      ["“Correct. Any verb that talks about the future is in the future tense.”","This reply uses time to define tense. In descriptive grammar, tense is a verb form."],
+      ["“Wrong. *Meeting* is a past form, so the sentence is in the past.”","*Am* is a present form, so the sentence isn’t in the past."],
+      ["“*Am meeting* is present tense, progressive. The time is future.”","This reply keeps the form and the time apart. *Tomorrow* and the plan show the time, so the reply also takes the student’s idea about the future seriously."],
+      ["“Forget the grammar terms. They don’t matter here.”","Grammar terms do matter, because they help you explain why a sentence works."]
     ]),
     {id:"e5u7-l1-x8", type:"explain", q:"Hana says: “My textbook has twelve tenses, but my teacher says English has only two. Which one is right?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what each side means by “tense,” and show that they describe the same sentences.", model:"Both describe the same sentences with different words. The textbook uses “tense” to mean any way of showing time, so it counts past, present and future with simple, progressive, perfect and perfect progressive: 12 in all. Descriptive grammar uses “tense” only for the verb form, and English has two: present (*walk, walks*) and past (*walked*). The other things are aspects (the perfect and the progressive) and auxiliary verbs such as *will*. So *will walk* is not a third tense. It is the present tense of *will* plus a base form. The textbook list is useful for learning, and the two-tense view is more exact.", points:["Says that the two views use “tense” in different ways", "Names the two tenses in the descriptive view: present and past", "Explains that the other forms are aspects (perfect, progressive) or use auxiliaries such as *will*", "Is respectful to both: the textbook list is useful for learning"]}
    ],
@@ -215,43 +215,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u7-l2-x1", type:"sort", q:"Think about the verb in parentheses in each sentence. Is the **simple form** the normal choice here (a state), or is the **progressive** natural (an activity or event)?", buckets:["Simple form is normal","Progressive is natural"], items:[
-      {t:"She ___ two bikes. (own)", b:0, why:"*Own* is a state: *She owns two bikes.* *She is owning* is not standard English."},
-      {t:"They ___ lunch right now. (have)", b:1, why:"*Have lunch* means *eat*, which is an activity in progress: *They are having lunch.*"},
-      {t:"I ___ the rule now. (understand)", b:0, why:"A mental state: *I understand the rule now.* The progressive is unusual."},
-      {t:"He ___ about moving, but he hasn’t decided. (think)", b:1, why:"*Think about* is a process in the mind, and it can be in progress: *He is thinking about moving.*"},
-      {t:"The box ___ six cups. (contain)", b:0, why:"*Contain* is a state of the box: *The box contains six cups.*"},
-      {t:"Listen! Someone ___ at the door. (knock)", b:1, why:"An event happening now: *Someone is knocking at the door.*"}
+      {t:"She ___ two bikes. (own)", b:0, why:"Owning something is a state, so we say *She owns two bikes.* *She is owning* isn’t standard English."},
+      {t:"They ___ lunch right now. (have)", b:1, why:"*Have lunch* means *eat*, and eating is an activity in progress: *They are having lunch.*"},
+      {t:"I ___ the rule now. (understand)", b:0, why:"Understanding is a mental state, so *I understand the rule now* is normal. The progressive is unusual here."},
+      {t:"He ___ about moving, but he hasn’t decided. (think)", b:1, why:"*Think about* describes a process in the mind, and it can be in progress: *He is thinking about moving.*"},
+      {t:"The box ___ six cups. (contain)", b:0, why:"*Contain* describes a state of the box: *The box contains six cups.*"},
+      {t:"Listen! Someone ___ at the door. (knock)", b:1, why:"The knocking is happening now: *Someone is knocking at the door.*"}
     ]},
     M("e5u7-l2-x2","Which sentence is the most natural way to say that a person has a sister?",0,[
-      ["*I have a sister.*","Right. *Have* in the sense of possession or relation is a state, so it takes the simple form."],
-      ["*I’m having a sister.*","The progressive does not fit the state sense of *have*."],
-      ["*I am have a sister.*","This is not English. After *am*, the verb needs *-ing*, and *have* is a state here, so the simple form is right."],
-      ["*I had a sister now.*","The past tense does not suit a present situation, and *now* does not fit."]
+      ["*I have a sister.*","When *have* is about possession or a relation, it describes a state, so it takes the simple form."],
+      ["*I’m having a sister.*","*Have* describes a state here, and the progressive doesn’t fit that sense."],
+      ["*I am have a sister.*","*I am have* isn’t English, because the verb after *am* needs *-ing*. *Have* is also a state here, so you need the simple form."],
+      ["*I had a sister now.*","The past tense doesn’t suit a situation in the present, and it doesn’t go with *now* here."]
     ]),
     {id:"e5u7-l2-x3", type:"match", q:"Match each sentence with the meaning that the form gives.", pairs:[
-      ["*Tomás lives in Lima.*","Long-term situation","The simple present shows a permanent or long-term state."],
-      ["*Tomás is living in Osaka this year.*","Temporary situation","The progressive shows a situation that will end."],
-      ["*She was crossing the street when the bus came.*","Background to another event","The progressive gives the scene. The simple past gives the event."],
+      ["*Tomás lives in Lima.*","Long-term situation","The simple present shows that this situation is permanent or long-term."],
+      ["*Tomás is living in Osaka this year.*","Temporary situation","The progressive shows that this situation will end."],
+      ["*She was crossing the street when the bus came.*","Background to another event","The progressive describes the scene, and the simple past tells you what happened in it."],
       ["*He’s always losing his keys.*","Annoyance at a repeated event","*Always* with the progressive often shows feeling."]
     ]},
     {id:"e5u7-l2-x4", type:"spot", q:"Lucía writes to a friend. Tap each verb form that is **not** natural English.", ask:"is not natural", parts:[
-      "“Hi! I’m new in Osaka. ", {t:"I’m knowing", flag:true, why:"*Know* is a state. The natural form is *I know*."}, " a few people already. Right now ", {t:"I’m living", flag:false, why:"Natural. It shows a temporary situation (a few months or a year)."}, " with my cousin, and ", {t:"I’m having", flag:true, why:"In the sense of possession (*have a small room*) the simple form is needed: *I have*."}, " a small room. ", {t:"I think", flag:false, why:"Natural. *Think* in the sense of *have an opinion* is a state: *I think the area is lovely.*"}, " the area is lovely. ", {t:"I’m learning", flag:false, why:"Natural. *Learn* is an activity in progress."}, " Japanese too.”"
+      "“Hi! I’m new in Osaka. ", {t:"I’m knowing", flag:true, why:"Knowing is a state, so the natural form is *I know*."}, " a few people already. Right now ", {t:"I’m living", flag:false, why:"This is natural. It shows a temporary situation (a few months or a year)."}, " with my cousin, and ", {t:"I’m having", flag:true, why:"Here *have* means that Lucía possesses something (*have a small room*). With this meaning you need the simple form: *I have*."}, " a small room. ", {t:"I think", flag:false, why:"This is natural. When *think* means *have an opinion*, it’s a state: *I think the area is lovely.*"}, " the area is lovely. ", {t:"I’m learning", flag:false, why:"This is natural, because learning is an activity in progress."}, " Japanese too.”"
     ]},
-    {id:"e5u7-l2-x5", type:"number", q:"How many verb forms in this passage are in the **progressive**? “Aoi is reading. Her friends are talking in the kitchen. The soup tastes good. Someone was singing earlier. I know them.”", answer:3, tol:0, unit:"forms", why:"*Is reading*, *are talking* and *was singing* are progressive (be + *-ing*). *Tastes* and *know* are simple present forms and describe states.", wrongs:[
-      {v:2, tol:0, why:"This misses *was singing*. The progressive can be in the past tense."},
-      {v:4, tol:0, why:"This counts *tastes*, which looks active. Here *taste* is a state of the soup, so it is simple. *Is tasting* would mean someone is trying the soup."}
+    {id:"e5u7-l2-x5", type:"number", q:"How many verb forms in this passage are in the **progressive**? “Aoi is reading. Her friends are talking in the kitchen. The soup tastes good. Someone was singing earlier. I know them.”", answer:3, tol:0, unit:"forms", why:"*Is reading*, *are talking* and *was singing* are progressive (be + *-ing*). *Tastes* and *know* are simple present forms, and they describe states.", wrongs:[
+      {v:2, tol:0, why:"You probably missed *was singing*. The progressive can also be in the past tense."},
+      {v:4, tol:0, why:"You may have counted *tastes*, which looks active. Here *taste* is a state of the soup, so it’s simple. *Is tasting* would mean that someone is trying the soup."}
     ], hint2:"The progressive always has a form of *be* followed by a verb with *-ing*."},
     {id:"e5u7-l2-x6", type:"order", q:"Put these steps in a sensible order when you decide whether the progressive is natural with a verb.", items:[
-      {t:"Say what the verb means in this sentence, and not in general.", why:"The sense decides, because the same verb can have two senses."},
-      {t:"Ask whether it describes a state (something that just is) or an activity (something that goes on in steps).", why:"This is the main question."},
-      {t:"Choose the form: a state takes the simple form; an activity in progress takes the progressive.", why:"*I know* (state), *She is having lunch* (activity in progress)."},
-      {t:"If you chose the simple form for a state, check whether a special effect (change over time, strong feeling, or politeness) makes the progressive natural after all.", why:"This last check can only change a choice you have already made. These effects explain exceptions such as *I’m loving it* and *I was wondering*."}
+      {t:"Say what the verb means in this sentence, and not in general.", why:"The same verb can have two meanings, so you need to know which one it has in this sentence."},
+      {t:"Ask whether it describes a state (something that just is) or an activity (something that goes on in steps).", why:"This is the main question, because states and activities take different forms."},
+      {t:"Choose the form: a state takes the simple form; an activity in progress takes the progressive.", why:"*I know* describes a state, and *She is having lunch* describes an activity in progress."},
+      {t:"If you chose the simple form for a state, check whether a special effect (change over time, strong feeling, or politeness) makes the progressive natural after all.", why:"This check comes last because it can only change a choice that you’ve already made. The special effects explain exceptions such as *I’m loving it* and *I was wondering*."}
     ]},
     M("e5u7-l2-x7","Why is *I’m loving it* acceptable in informal English when *love* is normally stative?",3,[
-      ["Because it is a mistake that has become common in English advertising.","It is not a mistake. It follows a pattern that is used on purpose."],
-      ["Because *love* is not a real verb in this phrase.","*Love* is a verb. It is a state verb in most uses."],
-      ["Because the progressive always means “very much.”","The progressive does not always have this meaning. Most progressive uses have nothing to do with strength."],
-      ["Because it shows a fresh, in-the-moment feeling in informal speech.","Right. This is one of the reasons for an exception, along with a changed sense and politeness."]
+      ["Because it is a mistake that has become common in English advertising.","*I’m loving it* isn’t a mistake. Speakers use this pattern on purpose."],
+      ["Because *love* is not a real verb in this phrase.","*Love* is a real verb in this phrase. In most uses it’s a state verb."],
+      ["Because the progressive always means “very much.”","The progressive doesn’t always mean “very much.” Most of its uses have nothing to do with strength."],
+      ["Because it shows a fresh, in-the-moment feeling in informal speech.","A fresh feeling is one reason to use the progressive with a state verb. Two other reasons are a changed sense and politeness."]
     ]),
     {id:"e5u7-l2-x8", type:"explain", q:"Sione, a learner, asks: “Why can I say *I’m having lunch* but not *I’m having a car*? It is the same verb.” Explain what you would tell him.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that the sense is different, and give a short test.", model:"It is the same word but two different senses. In *I’m having lunch*, *have* means *eat*, which is an activity that goes on for some time. It can be in progress, so the progressive is natural. In *I have a car*, *have* means *own*, which is a state. A state is not an activity in progress, so we use the simple form: *I have a car*. A quick test is to replace *have* with a clearer verb. *I’m eating lunch* works, but *I’m owning a car* does not. English has many verbs like this: *think, see* and *taste* also have a state sense and an activity sense.", points:["Says that the two uses of *have* have different senses", "Explains that the first is an activity and the second is a state", "Gives a test, such as replacing *have* with *eat* or *own*", "Mentions that other verbs behave in the same way, or that the rule is about sense, not the word"]}
    ],
@@ -340,43 +340,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u7-l3-x1", type:"sort", q:"Which form does each sentence need? Look at the time word.", buckets:["Past simple","Present perfect"], items:[
-      {t:"“I ___ him yesterday.” (see)", b:0, why:"*Yesterday* is a finished time. Use *saw*."},
-      {t:"“We ___ here since 2019.” (live)", b:1, why:"*Since 2019* links the past with now. Use *have lived*."},
-      {t:"“She ___ two days ago.” (arrive)", b:0, why:"*Two days ago* is a finished time. Use *arrived*."},
-      {t:"“___ you ever ___ to Nara?” (be)", b:1, why:"*Ever* asks about your life up to now. Use *Have you ever been*."},
-      {t:"“I ___ two emails so far today.” (send)", b:1, why:"*So far today* includes now. Use *have sent*."},
-      {t:"“They moved to Osaka in 2018, and I ___ them there in 2019.” (visit)", b:0, why:"*In 2019* is finished. Use *visited*."}
+      {t:"“I ___ him yesterday.” (see)", b:0, why:"*Yesterday* is a finished time, so use *saw*."},
+      {t:"“We ___ here since 2019.” (live)", b:1, why:"*Since 2019* links the past with now, so use *have lived*."},
+      {t:"“She ___ two days ago.” (arrive)", b:0, why:"*Two days ago* is a finished time, so use *arrived*."},
+      {t:"“___ you ever ___ to Nara?” (be)", b:1, why:"*Ever* asks about your life up to now, so use *Have you ever been*."},
+      {t:"“I ___ two emails so far today.” (send)", b:1, why:"*So far today* includes now, so use *have sent*."},
+      {t:"“They moved to Osaka in 2018, and I ___ them there in 2019.” (visit)", b:0, why:"*In 2019* is a finished time, so use *visited*."}
     ]},
     M("e5u7-l3-x2","Aoi, a master’s student in regional disaster and community studies, writes: “I have visited Nara last year.” What is the best explanation of the error?",1,[
-      ["*Visited* is the wrong form here; it should be the base form *visit* instead.","The participle *visited* is correct. The problem is the combination with *last year*."],
-      ["*Last year* is a finished time, so use the simple past: *I visited Nara*.","Right. The present perfect links a situation with now, so it does not go with a finished time."],
-      ["*Have* must change to *has*, because the subject is one person.","*I have* is the correct form with *I*."],
-      ["*Nara* needs an article here, as in *the Nara last year*.","Names of cities do not take *the*."]
+      ["*Visited* is the wrong form here; it should be the base form *visit* instead.","The participle *visited* is correct. The problem is that Aoi combines the form with *last year*."],
+      ["*Last year* is a finished time, so use the simple past: *I visited Nara*.","The present perfect links a situation with now, so it doesn’t go with a finished time like *last year*."],
+      ["*Have* must change to *has*, because the subject is one person.","*Have* is correct here, because the subject is *I*."],
+      ["*Nara* needs an article here, as in *the Nara last year*.","Names of cities don’t take *the*, so *Nara* is fine as it is."]
     ]),
     {id:"e5u7-l3-x3", type:"match", q:"Match each sentence with the meaning the perfect gives.", pairs:[
       ["*I’ve lost my keys.*","A result that is true now","The keys are still lost."],
       ["*We’ve lived here for ten years.*","A situation that is not over","*For ten years* counts up to now."],
-      ["*Have you ever eaten natto* (fermented soybeans)?","Experience up to now","*Ever* asks about the whole of your life so far."],
+      ["*Have you ever eaten natto* (fermented soybeans)?","Experience up to now","*Ever* asks about your whole life so far."],
       ["*When I arrived, the film had started.*","Earlier than a past time","The past perfect looks back from the time of arrival."]
     ]},
     {id:"e5u7-l3-x4", type:"spot", q:"Tomás writes about himself. Tap each verb phrase that is **not** correct.", ask:"is not correct", parts:[
-      "“", {t:"I have lived", flag:false, why:"Correct. *Since 2019* links the situation with now."}, " in Lima since 2019. ", {t:"I have visited", flag:true, why:"Not correct with *last year*. Use *I visited Cusco last year*."}, " Cusco last year. ", {t:"I’ve never eaten", flag:false, why:"Correct. *Never* covers his life up to now."}, " sushi. ", {t:"I have lost", flag:true, why:"Not correct with *two days ago*. Use *I lost my keys two days ago*."}, " my keys two days ago, but ", {t:"I’ve found", flag:false, why:"Correct. A result that is true now: the keys are found."}, " them.”"
+      "“", {t:"I have lived", flag:false, why:"This is correct, because *since 2019* links the situation with now."}, " in Lima since 2019. ", {t:"I have visited", flag:true, why:"This isn’t correct with *last year*. Tomás should write *I visited Cusco last year*."}, " Cusco last year. ", {t:"I’ve never eaten", flag:false, why:"This is correct, because *never* covers his life up to now."}, " sushi. ", {t:"I have lost", flag:true, why:"This isn’t correct with *two days ago*. Tomás should write *I lost my keys two days ago*."}, " my keys two days ago, but ", {t:"I’ve found", flag:false, why:"This is correct. The perfect shows a result that’s true now: he has his keys back."}, " them.”"
     ]},
     {id:"e5u7-l3-x5", type:"number", q:"Mei started studying English in March 2019. It is now March 2026. How many years can she say she has studied English? “I’ve studied English for ___ years.”", answer:7, tol:0, unit:"years", why:"From March 2019 to March 2026 is seven years. *For* takes the length of time: *I’ve studied English for seven years.* With *since* she would say *since 2019*.", wrongs:[
-      {v:8, tol:0, why:"This counts both 2019 and 2026 as whole years. The length from March to March is seven years."},
-      {v:2019, tol:0, why:"2019 is the starting point, which goes with *since*. *For* needs a length."}
+      {v:8, tol:0, why:"You probably counted both 2019 and 2026 as whole years. From March to March it’s seven years."},
+      {v:2019, tol:0, why:"2019 is the starting point, and a starting point goes with *since*. After *for* you need a length of time."}
     ], hint2:"Subtract the starting year from the present year, and remember that *for* needs a length."},
     {id:"e5u7-l3-x6", type:"order", q:"Read the paragraph, then put the events in the order they happened. “Mei sat down at six. She had arrived at ten to six. She had taken the train from work, and before that she had finished her last email.”", items:[
-      {t:"Mei finished her last email.", why:"The earliest event: *before that she had finished*."},
-      {t:"Mei took the train from work.", why:"Next: *she had taken the train*."},
+      {t:"Mei finished her last email.", why:"This happened first of all: *before that she had finished*."},
+      {t:"Mei took the train from work.", why:"The train ride came after the email: *she had taken the train*."},
       {t:"Mei arrived at ten to six.", why:"The past perfect *had arrived* looks back from six o’clock."},
-      {t:"Mei sat down at six.", why:"The simple past *sat* is the main event on the time line. The past perfect clauses are all earlier."}
+      {t:"Mei sat down at six.", why:"The simple past *sat* is the main event of the story. Everything in the past perfect happened before it."}
     ]},
     M("e5u7-l3-x7","Mei, a student from Japan, visits New York. A friend asks her, “Did you eat yet?” What is the best description of this question?",2,[
-      ["It is a grammar mistake, and she should correct it.","It is common, standard American speech."],
+      ["It is a grammar mistake, and she should correct it.","“Did you eat yet?” is common in standard American speech, so there’s nothing to correct."],
       ["It is British English, not American.","British speakers more often say *Have you eaten yet?*"],
-      ["It is natural, everyday American English.","Right. The same speaker could also say *Have you eaten yet?* Both are standard in the US, and the simple past with *yet* is common in speech."],
-      ["It asks about the distant past.","It asks about a recent event, as *Have you eaten yet?* does."]
+      ["It is natural, everyday American English.","Mei’s friend could also say *Have you eaten yet?* Both are standard in the US, and the simple past with *yet* is common in speech."],
+      ["It asks about the distant past.","The friend is asking about a recent event, as in *Have you eaten yet?*"]
     ]),
     {id:"e5u7-l3-x8", type:"explain", q:"Aoi says: “In Japanese I can say *kyonen Nara ni itta* (去年奈良に行った, “I went to Nara last year”), so why is *I have visited Nara last year* wrong in English?” (In Japanese, the *-ta* form covers both a finished past event and a result that matters now.) Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what English forces the speaker to choose, and give a rule of thumb with an example.", model:"Japanese *-ta* covers both a finished past event and a result that matters now, so one form is enough. English splits them. The present perfect connects a situation with now, and it cannot be used with a finished time such as *last year*. A simple rule: if you say *when*, use the simple past (*I visited Nara last year*). If you do not name a time, but the experience matters now, use the perfect (*I’ve visited Nara twice*). The English rule is a choice that Japanese does not ask you to make, so the mistake is a normal transfer from her first language.", points:["Says that Japanese *-ta* covers both meanings and English separates them", "Says that the present perfect links with now and does not go with a finished time", "Gives a simple rule and an example for each form", "Is kind, and says the error is a normal result of her first language"]}
    ],
@@ -459,45 +459,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u7-l4-x1", type:"sort", q:"Sort each sentence by the main meaning it has.", buckets:["Offer or decision now","Plan or arrangement","Prediction","Schedule"], items:[
-      {t:"“I’ll carry that for you.”", b:0, why:"An offer made as the speaker sees the need. *Will* is typical."},
-      {t:"“I’ll have the soup, please.”", b:0, why:"A decision made as the speaker talks, in a restaurant."},
-      {t:"“We’re seeing the house on Friday.”", b:1, why:"A fixed arrangement. The present progressive is typical."},
-      {t:"“We’re going to move in June.”", b:1, why:"A plan that is already in the speaker’s mind."},
-      {t:"“I think prices will rise next year.”", b:2, why:"A prediction without a visible sign."},
-      {t:"“Look out! That shelf is going to fall.”", b:2, why:"A prediction based on evidence that you can see now."},
-      {t:"“The museum opens at ten tomorrow.”", b:3, why:"A schedule, fixed by an institution. The present simple is typical."},
-      {t:"“The last train leaves at 11:45.”", b:3, why:"A timetable (US: schedule). The present simple is typical."}
+      {t:"“I’ll carry that for you.”", b:0, why:"The speaker sees that you need help and makes an offer. *Will* is typical for this."},
+      {t:"“I’ll have the soup, please.”", b:0, why:"The speaker is in a restaurant and decides while talking."},
+      {t:"“We’re seeing the house on Friday.”", b:1, why:"The visit is a fixed arrangement, and the present progressive is typical for this."},
+      {t:"“We’re going to move in June.”", b:1, why:"The speakers already have this plan in mind."},
+      {t:"“I think prices will rise next year.”", b:2, why:"The speaker makes a prediction, but it isn’t based on something that you can see now."},
+      {t:"“Look out! That shelf is going to fall.”", b:2, why:"This prediction is based on something that you can see now."},
+      {t:"“The museum opens at ten tomorrow.”", b:3, why:"The museum fixes this schedule. The present simple is typical for this."},
+      {t:"“The last train leaves at 11:45.”", b:3, why:"The sentence comes from a timetable (US: schedule). The present simple is typical for this."}
     ]},
     M("e5u7-l4-x2","Which sentence is standard English?",0,[
-      ["*If it rains tomorrow, we’ll stay home.*","Right. In a clause with *if*, the present simple is used for future time. The main clause can have *will*."],
-      ["*If it will rain tomorrow, we’ll stay home.*","In this kind of *if* clause, standard English uses the present simple for future time, not *will*."],
-      ["*If it rain tomorrow, we’ll stay home.*","After *it*, the present simple needs *-s*: *it rains*. This is a form error, not a choice between tenses."],
-      ["*If it would rain tomorrow, we’ll stay home.*","*Would* in the *if* clause belongs to a different kind of sentence, an unreal one."]
+      ["*If it rains tomorrow, we’ll stay home.*","After *if*, you use the present simple to talk about the future. The main clause can have *will*."],
+      ["*If it will rain tomorrow, we’ll stay home.*","In this kind of *if* clause, standard English doesn’t use *will* for future time. It uses the present simple."],
+      ["*If it rain tomorrow, we’ll stay home.*","After *it*, the present simple needs *-s*: *it rains*. The tense is fine, but the form is wrong."],
+      ["*If it would rain tomorrow, we’ll stay home.*","*Would* in the *if* clause belongs to a different kind of sentence, one about something unreal."]
     ]),
     {id:"e5u7-l4-x3", type:"match", q:"Match each form with the meaning it most often leans toward.", pairs:[
-      ["*will*","An offer, a decision as you speak, or a prediction","The meanings of *will* are about willingness and prediction."],
-      ["*be going to*","A plan, or a prediction from evidence now","It links the future with the present."],
-      ["present progressive","A fixed arrangement","*I’m meeting Mei at six.* Someone has arranged it."],
-      ["present simple","A schedule or timetable","*The film starts at nine.* An institution or a calendar fixes it."]
+      ["*will*","An offer, a decision as you speak, or a prediction","We use *will* to show that somebody is willing to do something, or to make a prediction."],
+      ["*be going to*","A plan, or a prediction from evidence now","*Be going to* links the future with the present."],
+      ["present progressive","A fixed arrangement","In *I’m meeting Mei at six*, someone has arranged the meeting."],
+      ["present simple","A schedule or timetable","In *The film starts at nine*, an institution or a calendar fixes the time."]
     ]},
     {id:"e5u7-l4-x4", type:"spot", q:"Tap each verb form that talks about a time **after now**.", ask:"points to the future", parts:[
-      "Mei’s train ", {t:"leaves", flag:true, why:"A schedule: the present simple, with a future meaning (*at 7:10 tomorrow*)."}, " at 7:10 tomorrow. She ", {t:"is packing", flag:false, why:"This is happening now."}, " now, and she ", {t:"’s meeting", flag:true, why:"An arrangement for the future: the present progressive with a future meaning."}, " Aoi at the station. Aoi ", {t:"likes", flag:false, why:"A present state."}, " trains. Mei ", {t:"will call", flag:true, why:"A promise or prediction about the future."}, " her mother when she ", {t:"arrives", flag:true, why:"A clause of time. The verb is present simple, but it talks about a later time."}, "."
+      "Mei’s train ", {t:"leaves", flag:true, why:"This is a schedule. The present simple has a future meaning here (*at 7:10 tomorrow*)."}, " at 7:10 tomorrow. She ", {t:"is packing", flag:false, why:"The packing is happening now."}, " now, and she ", {t:"’s meeting", flag:true, why:"The meeting is arranged for the future, so the present progressive has a future meaning here."}, " Aoi at the station. Aoi ", {t:"likes", flag:false, why:"*Likes* describes a state in the present."}, " trains. Mei ", {t:"will call", flag:true, why:"*Will call* is a promise or a prediction about the future."}, " her mother when she ", {t:"arrives", flag:true, why:"The verb is in a clause of time. It’s present simple, but it talks about a later time."}, "."
     ]},
-    {id:"e5u7-l4-x5", type:"number", q:"A speaker says these five things at noon. In how many of them does the verb form talk about the **future**? (1) “The film starts at nine tonight.” (2) “She walks to work every day.” (3) “I’m flying to Osaka on Friday.” (4) “Water freezes at 32 °F (0 °C).” (5) “If you need help, I’ll be here.”", answer:3, tol:0, unit:"sentences", why:"Sentences 1, 3 and 5 talk about a time after now: a schedule, an arrangement, and a future offer. Sentence 2 is a habit and sentence 4 is a general fact.", wrongs:[
-      {v:2, tol:0, why:"This misses one of the three. Sentence 1 (a schedule) and sentence 3 (an arrangement) use present-tense forms, but both talk about the future, and so does sentence 5. Count the time, not the form."},
-      {v:1, tol:0, why:"This counts only sentence 5, which has *will*. Sentences 1 and 3 also talk about the future."}
+    {id:"e5u7-l4-x5", type:"number", q:"A speaker says these five things at noon. In how many of them does the verb form talk about the **future**? (1) “The film starts at nine tonight.” (2) “She walks to work every day.” (3) “I’m flying to Osaka on Friday.” (4) “Water freezes at 32 °F (0 °C).” (5) “If you need help, I’ll be here.”", answer:3, tol:0, unit:"sentences", why:"Sentences 1, 3 and 5 talk about a time after now: they’re a schedule, an arrangement and an offer for the future. Sentence 2 is a habit, and sentence 4 is a general fact.", wrongs:[
+      {v:2, tol:0, why:"You missed one of the three. Sentence 1 (a schedule) and sentence 3 (an arrangement) use present-tense forms, but both talk about the future, and so does sentence 5. Look at the time and not at the form."},
+      {v:1, tol:0, why:"You probably counted only sentence 5, which has *will*. Sentences 1 and 3 also talk about the future."}
     ], hint2:"Ask of each sentence: does it talk about a time after now? The verb form does not decide this."},
     M("e5u7-l4-x6","What does *This time tomorrow I’ll be flying to Osaka* say?",1,[
-      ["That the speaker will decide tomorrow whether to fly there or not.","*Will be flying* does not describe a decision. It describes the situation at a future time."],
-      ["That the flight will be in progress at the time mentioned tomorrow.","Right. *Will be + -ing* puts the speaker inside a future situation, in the same way as *was flying* puts the speaker inside a past one."],
-      ["That the speaker has already finished the flight.","That would be *will have flown*."],
-      ["That the speaker is flying now.","The sentence is about tomorrow, not now."]
+      ["That the speaker will decide tomorrow whether to fly there or not.","*Will be flying* doesn’t describe a decision. It describes the situation at a future time."],
+      ["That the flight will be in progress at the time mentioned tomorrow.","*Will be + -ing* puts the speaker inside a future situation, in the same way as *was flying* puts the speaker inside a past one."],
+      ["That the speaker has already finished the flight.","If the flight were finished by then, the speaker would say *will have flown*."],
+      ["That the speaker is flying now.","*This time tomorrow* tells you that the sentence is about tomorrow, not about now."]
     ]),
     M("e5u7-l4-x7","In the UK, someone might say *Shall I open the window?* An American is more likely to say…",2,[
-      ["*Will I open the window?*","This does not work as an offer. *Will I* asks a question about the future."],
-      ["*Do I open the window?*","This does not work as an offer in this form."],
-      ["*Should I open the window?*","Right. Americans tend to use *should*, or a phrase such as *Do you want me to open the window?*, for this offer. *Shall* is heard in the US but is less common in speech."],
-      ["*Did I open the window?*","This asks about the past."]
+      ["*Will I open the window?*","*Will I* asks a question about the future, so Americans don’t use it to make this offer."],
+      ["*Do I open the window?*","*Do I open the window?* doesn’t work as an offer."],
+      ["*Should I open the window?*","For this offer, Americans tend to use *should*, or a phrase such as *Do you want me to open the window?* You can hear *shall* in the US, but it’s less common in speech."],
+      ["*Did I open the window?*","*Did I open the window?* asks about the past, so it isn’t an offer."]
     ]),
     {id:"e5u7-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “I told my friend *I will go to the festival*, and she asked *Is that a promise?* I only wanted to say that I plan to go. What should I say?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what *will* often sounds like, and give her two other ways to say it.", model:"Your sentence is correct. But *will* often sounds like a decision or a promise, especially when you say it with feeling, so your friend heard a promise. To say it more lightly, you can say *I’m going to the festival* or *I’m planning to go*. These suggest a plan. In speech, *I’ll be there* sounds friendly and light, and a natural voice makes a big difference. This is a tendency and not a rule, so there is no need to worry about it.", points:["Says that her sentence is correct and kindly reassures her", "Says that *will* can sound like a promise or a firm decision", "Gives at least two other forms for a plan, such as *be going to* or the present progressive", "Says that this is a tendency, not a strict rule"]}
    ],
@@ -575,43 +575,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u7-l5-x1", type:"sort", q:"Which English form is the most natural for each meaning?", buckets:["Progressive (be + -ing)","Simple present","Past simple","Present perfect"], items:[
-      {t:"An action going on right now: “I ___ now.” (eat)", b:0, why:"An action in progress: *I’m eating now.* (Japanese uses *-te iru* here.)"},
-      {t:"A state after a change: “She ___ married.” (be)", b:1, why:"A resulting state: *She is married*, the simple present of *be*. *Is marrying* would mean the wedding is happening now."},
-      {t:"A past event at a finished time: “I ___ sushi yesterday.” (eat)", b:2, why:"A finished time: *I ate sushi yesterday.*"},
-      {t:"Experience up to now: “I ___ to Nara twice.” (be)", b:3, why:"Experience up to now: *I’ve been to Nara twice.*"},
-      {t:"A state after a change: “The window ___ open.” (be)", b:1, why:"A state after a change: *The window is open.*"},
-      {t:"A state of knowing: “I ___ the answer.” (know)", b:1, why:"The state of knowing: *I know the answer.* (Japanese uses *shitte iru*, which looks like a progressive.)"}
+      {t:"An action going on right now: “I ___ now.” (eat)", b:0, why:"The action is in progress: *I’m eating now.* (Japanese uses *-te iru* here.)"},
+      {t:"A state after a change: “She ___ married.” (be)", b:1, why:"Being married is the state after the wedding, so we use the simple present of *be*: *She is married.* *Is marrying* would mean that the wedding is happening now."},
+      {t:"A past event at a finished time: “I ___ sushi yesterday.” (eat)", b:2, why:"*Yesterday* is a finished time: *I ate sushi yesterday.*"},
+      {t:"Experience up to now: “I ___ to Nara twice.” (be)", b:3, why:"The speaker is talking about experience up to now: *I’ve been to Nara twice.*"},
+      {t:"A state after a change: “The window ___ open.” (be)", b:1, why:"Being open is the state of the window after a change: *The window is open.*"},
+      {t:"A state of knowing: “I ___ the answer.” (know)", b:1, why:"Knowing is a state: *I know the answer.* (Japanese uses *shitte iru*, which looks like a progressive.)"}
     ]},
     {id:"e5u7-l5-x2", type:"match", q:"Match each learner sentence with its natural English.", pairs:[
-      ["*I am knowing his sister.*","*I know his sister.*","*Know* is a state, so English uses the simple form. (Japanese *shitte iru* looks like a progressive.)"],
-      ["*My brother is marrying.* (about his status)","*My brother is married.*","A state after a change. English uses *be* + *married*."],
+      ["*I am knowing his sister.*","*I know his sister.*","Knowing is a state, so English uses the simple form. (Japanese *shitte iru* looks like a progressive.)"],
+      ["*My brother is marrying.* (about his status)","*My brother is married.*","Being married is a state after a change. English uses *be* + *married* for it."],
       ["*We live here since 2018.*","*We’ve lived here since 2018.*","A situation that began in the past and continues needs the present perfect."],
       ["*I have called her last night.*","*I called her last night.*","*Last night* is a finished time, so English uses the past simple."]
     ]},
     M("e5u7-l5-x3","A teacher draws a grid with three columns (past, present, future) and four rows (simple, progressive, perfect, perfect progressive). What is the main risk of teaching this grid first?",1,[
-      ["It has too few forms, so learners will miss some of them.","It has too many, not too few. The list of 12 is a common teaching tool."],
-      ["Learners may think tense is time, and miss *The train leaves tomorrow*.","Right. The grid is easy to remember, but it hides present forms that talk about the future and other mismatches."],
-      ["It can be used only with learners who already know English well.","It can be used at any level. It needs to be supplemented with the examples in this unit."],
-      ["The grid has errors in its traditional labels.","The labels are traditional. The problem is the idea that they all name times."]
+      ["It has too few forms, so learners will miss some of them.","The grid has too many forms, not too few. Its list of 12 is a common teaching tool."],
+      ["Learners may think tense is time, and miss *The train leaves tomorrow*.","The grid is easy to remember, but it hides mismatches between tense and time, such as present forms that talk about the future."],
+      ["It can be used only with learners who already know English well.","You can use the grid at any level, but learners also need examples like the ones in this unit."],
+      ["The grid has errors in its traditional labels.","These are the traditional labels, so they aren’t errors. The problem is the idea that they all name times."]
     ]),
     {id:"e5u7-l5-x4", type:"spot", q:"Takumi introduces himself. Tap each sentence part that has a tense or aspect error.", ask:"has an error", parts:[
-      "“Hello, I’m Takumi. ", {t:"I am living in Saitama since 2020.", flag:true, why:"A situation that began in the past and continues needs the present perfect: *I’ve lived in Saitama since 2020.*"}, " ", {t:"I have seen a movie yesterday.", flag:true, why:"*Yesterday* names a finished time. Use *I saw a movie yesterday.*"}, " ", {t:"I’m knowing many people here.", flag:true, why:"*Know* is a state. Use *I know many people here.*"}, " ", {t:"If it rains tomorrow, I’ll stay home.", flag:false, why:"Correct. The *if* clause uses the present simple for future time, and the main clause uses *will*."}, " ", {t:"I’m studying English.", flag:false, why:"Correct. It could mean a temporary activity or one that is in progress."}, "”"
+      "“Hello, I’m Takumi. ", {t:"I am living in Saitama since 2020.", flag:true, why:"Takumi’s situation began in the past and continues, so it needs the present perfect: *I’ve lived in Saitama since 2020.*"}, " ", {t:"I have seen a movie yesterday.", flag:true, why:"*Yesterday* names a finished time, so use *I saw a movie yesterday.*"}, " ", {t:"I’m knowing many people here.", flag:true, why:"Knowing people is a state, so use *I know many people here.*"}, " ", {t:"If it rains tomorrow, I’ll stay home.", flag:false, why:"This is correct. The *if* clause uses the present simple for future time, and the main clause uses *will*."}, " ", {t:"I’m studying English.", flag:false, why:"This is correct. It could mean a temporary activity or one that’s in progress."}, "”"
     ]},
-    {id:"e5u7-l5-x5", type:"number", q:"How many of these six sentences have a tense or aspect error? (1) I have seen him yesterday. (2) She is knowing the answer. (3) We’ve lived here since 2021. (4) If it will rain, we’ll stay in. (5) He’s been married for ten years. (6) I’m living here since 2020.", answer:4, tol:0, unit:"sentences", why:"Sentences 1, 2, 4 and 6 have errors: a finished time with the perfect, a state in the progressive, *will* in an *if* clause, and a progressive with *since*. Sentences 3 and 5 are correct.", wrongs:[
-      {v:3, tol:0, why:"This misses one of the four errors. Check each sentence again, including 4 (an *if* clause uses the present simple for future time) and 6 (a situation that continues up to now needs the perfect)."},
-      {v:5, tol:0, why:"This marks a correct sentence as wrong. Sentence 5 is a normal use of the present perfect with *for*, and sentence 3 is a normal use with *since*."}
+    {id:"e5u7-l5-x5", type:"number", q:"How many of these six sentences have a tense or aspect error? (1) I have seen him yesterday. (2) She is knowing the answer. (3) We’ve lived here since 2021. (4) If it will rain, we’ll stay in. (5) He’s been married for ten years. (6) I’m living here since 2020.", answer:4, tol:0, unit:"sentences", why:"Sentences 1, 2, 4 and 6 have errors. Sentence 1 uses the perfect with a finished time, and sentence 2 puts a state in the progressive. Sentence 4 has *will* in an *if* clause, and sentence 6 uses a progressive with *since*. Sentences 3 and 5 are correct.", wrongs:[
+      {v:3, tol:0, why:"You missed one of the four errors. Check each sentence again, including 4 (an *if* clause uses the present simple for future time) and 6 (a situation that continues up to now needs the perfect)."},
+      {v:5, tol:0, why:"You marked a correct sentence as wrong. Sentence 5 is a normal use of the present perfect with *for*, and sentence 3 is a normal use with *since*."}
     ], hint2:"Check each one for a finished time with the perfect, a state in the progressive, *will* in an *if* clause, or a situation that continues without the perfect."},
     {id:"e5u7-l5-x6", type:"order", q:"Put these steps in a sensible order when you explain a tense error to a learner.", items:[
-      {t:"Read the learner’s whole sentence and find what they meant.", why:"You explain best when you know the meaning that the learner intended."},
-      {t:"Ask what time frame it is: finished, or including now.", why:"This is the main question for the perfect and the past simple."},
-      {t:"Say the rule in one or two plain sentences, using the learner’s sentence.", why:"One short rule and a real example work better than a list. If you know the learner’s first language, you can add what it does."},
+      {t:"Read the learner’s whole sentence and find what they meant.", why:"You can explain best when you know what the learner wanted to say."},
+      {t:"Ask what time frame it is: finished, or including now.", why:"This is the main question when you choose between the perfect and the past simple."},
+      {t:"Say the rule in one or two plain sentences, using the learner’s sentence.", why:"One short rule with a real example works better than a list. If you know the learner’s first language, you can add what that language does."},
       {t:"Give the corrected sentence and ask for one new sentence.", why:"The learner practices the rule at once."}
     ]},
     M("e5u7-l5-x7","A learner writes “My sister is marrying.” She means that her sister has a husband now. What is the best explanation?",2,[
-      ["English has no way to say this, so she should use another verb.","English says it with *is married*."],
-      ["She should say *My sister has married* every time she means this status now.","*Has married* means the marriage is recent news. It is not the usual way to state a status."],
-      ["*Is marrying* means the wedding is now; for her status, say *is married*.","Right. The explanation says what English needs. (For a Japanese speaker, you can add that *kekkon shite iru* uses *-te iru* for the state after the change.)"],
-      ["She should use the past tense instead: *My sister married.*","This would mean that she married at some earlier time, and it does not describe her status now."]
+      ["English has no way to say this, so she should use another verb.","English does have a way to say this, with *is married*."],
+      ["She should say *My sister has married* every time she means this status now.","*Has married* gives the marriage as recent news. People don’t usually use it to state a status."],
+      ["*Is marrying* means the wedding is now; for her status, say *is married*.","The learner finds out what her sentence means and what to say. (For a Japanese speaker, you can add that *kekkon shite iru* uses *-te iru* for the state after the change.)"],
+      ["She should use the past tense instead: *My sister married.*","*My sister married* means that she married at some earlier time. It doesn’t describe her status now."]
     ]),
     {id:"e5u7-l5-x8", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a former student: “Is Japanese *-ta* the same as the English past tense?” (Japanese uses *-ta* for a past event, *kinō tabeta*, “I ate yesterday”; for completion, *mō tabeta*, “I’ve already eaten”; for experience, *Nara ni itta koto ga aru*, “I’ve been to Nara”; and for finding something, *A, atta!*, “Oh, here it is!”) Explain what Toby could say.", size:"4–6 sentences", prompt:"Toby could say: …", hint:"Give two or three uses of *-ta* with their English forms, and say why they differ.", model:"Not exactly. *-ta* often matches the English past simple: *kinō tabeta* is “I ate yesterday.” But it is also used for completion with a link to now, like *mō tabeta*, which is “I’ve already eaten” (or “I already ate” in American English). It is used for experience, as in *Nara ni itta koto ga aru*, “I’ve been to Nara.” It can even show finding something, as in *A, atta!*, “Oh, here it is!” with no past meaning. English separates these meanings with the past simple and the present perfect, so a Japanese speaker has to choose a form that Japanese does not ask for. It is a good idea to show a few real pairs and let the student find the rule.", points:["Says that *-ta* matches the English past simple in some uses, but not in all", "Gives at least one use that matches the present perfect (completion or experience)", "Mentions that English forces a choice that Japanese does not", "Gives examples with Japanese and English, or suggests showing pairs"]}
    ],
@@ -641,65 +641,65 @@ ICA.addUnit({
   checkpoint:["e5u7-q03","e5u7-q07","e5u7-q11","e5u7-q15","e5u7-q20","e5u7-q24","e5u7-q29","e5u7-q33","e5u7-q38","e5u7-q41","e5u7-q44","e5u7-q45"],
   cpBank:[
    Q("e5u7-cp01","e5u7-l1",1,"Which statement about English tense is correct in descriptive grammar?",2,[
-     ["English has three tenses: past, present and future.","This is the teaching label. Descriptive grammar counts only the forms of the verb, and English has no future form."],
-     ["Tense and time are the same thing.","They are different. Tense is a form, and time is when something happens."],
-     ["English marks two tenses on the verb: present and past.","Right. These are the two forms, such as *walk(s)* and *walked*."],
-     ["English has no way of talking about the future.","It has many ways, but they are not a tense."]]),
+     ["English has three tenses: past, present and future.","Many teachers use these three labels. Descriptive grammar counts only the forms of the verb, and English has no future form."],
+     ["Tense and time are the same thing.","Tense is a form of the verb, and time is when something happens, so they are different things."],
+     ["English marks two tenses on the verb: present and past.","The verb itself has two forms for tense, such as *walk(s)* and *walked*."],
+     ["English has no way of talking about the future.","English has many ways to talk about the future, but they aren’t a tense."]]),
    Q("e5u7-cp02","e5u7-l1",2,"Which sentence has a past-tense verb form that does **not** talk about the past?",1,[
-     ["She walked home yesterday.","Here the form and the time match."],
-     ["I wish I had more time.","Right. *Had* is a past-tense form, and the wish is about now."],
-     ["He says he is tired.","These are present-tense forms."],
-     ["The train leaves at six.","*Leaves* is present tense."]]),
+     ["She walked home yesterday.","*Walked* is a past form, and *yesterday* is a past time, so the form and the time match."],
+     ["I wish I had more time.","*Had* is a past-tense form, but the speaker is wishing for more time now."],
+     ["He says he is tired.","*Says* and *is* are present-tense forms."],
+     ["The train leaves at six.","*Leaves* is a present-tense form, not a past one."]]),
    Q("e5u7-cp03","e5u7-l2",1,"Which pair shows a difference of aspect?",0,[
-     ["*She wrote* and *She was writing*","Right. The first is simple, and the second is progressive."],
-     ["*She writes* and *She wrote*","This is a difference of tense."],
-     ["*She writes* and *They write*","This is a difference of agreement."],
-     ["*She writes* and *She will write*","This is a difference of the form used to talk about the future."]]),
+     ["*She wrote* and *She was writing*","*She wrote* is simple and *She was writing* is progressive, so the two sentences give a different view of the writing."],
+     ["*She writes* and *She wrote*","*Writes* is present and *wrote* is past, so this pair shows a difference of tense."],
+     ["*She writes* and *They write*","The verb changes from *writes* to *write* because the subject changes. This is a difference of agreement."],
+     ["*She writes* and *She will write*","The second sentence uses *will* to talk about the future. The pair doesn’t show a difference of aspect."]]),
    Q("e5u7-cp04","e5u7-l2",2,"Which sentence uses *have* in a stative sense?",3,[
-     ["*We had a great time.*","Here *have* means *experience*, an activity."],
-     ["*She had a bath.*","*Have a bath* is an activity."],
-     ["*They had lunch.*","*Have lunch* means *eat*, an activity."],
-     ["*She had two sisters.*","Right. This is a state of relation, and it takes the simple form."]]),
+     ["*We had a great time.*","In *had a great time*, *have* means *experience*, so it’s an activity."],
+     ["*She had a bath.*","*Have a bath* is something you do, so it’s an activity."],
+     ["*They had lunch.*","*Have lunch* means *eat*, so it’s an activity."],
+     ["*She had two sisters.*","Having two sisters is a relation between people. It’s a state, so *have* takes the simple form."]]),
    Q("e5u7-cp05","e5u7-l2",3,"Hana writes: “I’m wanting a coffee.” What is the best advice?",1,[
-     ["It is perfect English, and nothing needs to change.","It is not a typical form. *I want a coffee* is the standard form."],
-     ["*Want* is usually stative, so say *I want a coffee*.","Right. *I’m wanting* is rare and can sound odd. A few special uses of the progressive do exist, but not here."],
-     ["The progressive is always wrong with verbs of feeling or wanting.","There are real exceptions, such as *I’m loving it* and *I’m hoping you can help*."],
-     ["She should use the past tense: *I wanted a coffee*.","The sentence is about now, so the tense should stay present."]]),
+     ["It is perfect English, and nothing needs to change.","*I’m wanting a coffee* isn’t a typical form. The standard form is *I want a coffee*."],
+     ["*Want* is usually stative, so say *I want a coffee*.","*I’m wanting* is rare and can sound odd. The progressive has a few special uses with verbs like this, but Hana’s sentence isn’t one of them."],
+     ["The progressive is always wrong with verbs of feeling or wanting.","“Always” is too strong. There are real exceptions, such as *I’m loving it* and *I’m hoping you can help*."],
+     ["She should use the past tense: *I wanted a coffee*.","Hana is talking about now, so the tense should stay present."]]),
    Q("e5u7-cp06","e5u7-l3",1,"Which sentence is correct?",0,[
-     ["*I saw her yesterday.*","Right. *Yesterday* is a finished time, so the simple past is needed."],
-     ["*I have seen her yesterday.*","The present perfect does not go with a finished time."],
-     ["*I am seeing her yesterday.*","The progressive does not fit a finished time."],
-     ["*I see her yesterday.*","The present simple does not fit a finished time."]]),
+     ["*I saw her yesterday.*","*Yesterday* is a finished time, so you need the simple past."],
+     ["*I have seen her yesterday.*","*Yesterday* is a finished time, and the present perfect doesn’t go with it."],
+     ["*I am seeing her yesterday.*","*Yesterday* is a finished time, so the present progressive doesn’t fit."],
+     ["*I see her yesterday.*","*Yesterday* is a finished time, so the present simple doesn’t fit."]]),
    Q("e5u7-cp07","e5u7-l3",2,"At three in the afternoon, a speaker says *I’ve had two coffees today*. Why does the present perfect fit?",2,[
-     ["Because *today* is only used with the present perfect.","*Today* can also go with the past simple, for example *I had two coffees today*, when the speaker sees the day as over."],
-     ["Because the coffees are in the future.","The coffees were drunk before now."],
-     ["Because the day is not over, so the time frame includes now.","Right. The present perfect fits a time frame that includes now."],
-     ["Because the speaker is American.","British speakers say it too."]]),
+     ["Because *today* is only used with the present perfect.","*Today* can also go with the past simple. A speaker who sees the day as over could say *I had two coffees today*."],
+     ["Because the coffees are in the future.","The speaker has already drunk the coffees, so they aren’t in the future."],
+     ["Because the day is not over, so the time frame includes now.","It’s only three in the afternoon, so *today* still includes now. The present perfect fits a time frame like this."],
+     ["Because the speaker is American.","British speakers say *I’ve had two coffees today* too, so this isn’t the reason."]]),
    Q("e5u7-cp08","e5u7-l3",3,"An American teacher hears a student say “I already ate.” What is the best response?",3,[
-     ["It is wrong. Only *I have already eaten* is correct.","In American English, *I already ate* is common and standard in speech."],
-     ["It is wrong, because *already* only goes with the present perfect or past perfect.","*Already* goes with several forms."],
-     ["It is British, and it would be marked wrong in the US.","The pattern is more typical of the US than of the UK."],
-     ["It is normal American English; British speakers tend to prefer the perfect.","Right. These are tendencies and both forms are understood."]]),
+     ["It is wrong. Only *I have already eaten* is correct.","*I already ate* is common and standard in American speech."],
+     ["It is wrong, because *already* only goes with the present perfect or past perfect.","*Already* can go with several verb forms, not only with the perfect."],
+     ["It is British, and it would be marked wrong in the US.","*I already ate* is more typical of the US than of the UK."],
+     ["It is normal American English; British speakers tend to prefer the perfect.","These are only tendencies. People understand both forms."]]),
    Q("e5u7-cp09","e5u7-l4",1,"Which form is typical for a fixed arrangement, such as a meeting?",1,[
-     ["The past simple: *I met Mei at six.*","This talks about the past."],
-     ["The present progressive: *I’m meeting Mei at six.*","Right. It suggests that someone has arranged it."],
-     ["The past perfect: *I had met Mei at six.*","This looks back from a past time."],
-     ["The present perfect: *I’ve met Mei at six.*","The present perfect does not go with a clock time like this."]]),
+     ["The past simple: *I met Mei at six.*","*I met Mei at six* talks about the past, so it isn’t an arrangement for later."],
+     ["The present progressive: *I’m meeting Mei at six.*","*I’m meeting Mei at six* suggests that somebody has already arranged it."],
+     ["The past perfect: *I had met Mei at six.*","The past perfect looks back from a time in the past."],
+     ["The present perfect: *I’ve met Mei at six.*","The present perfect doesn’t go with a clock time like *at six*."]]),
    Q("e5u7-cp10","e5u7-l4",2,"Which sentence correctly uses *as soon as* for a future event?",0,[
-     ["*As soon as she arrives, I’ll tell her.*","Right. Clauses of time use the present simple for the future."],
-     ["*As soon as she will arrive, I’ll tell her.*","A clause with *as soon as* uses the present simple."],
-     ["*As soon as she arrived, I’ll tell her.*","The past tense does not fit a future meaning here."],
-     ["*As soon as she is arriving, I’ll tell her.*","This changes the meaning to *in the middle of arriving*."]]),
+     ["*As soon as she arrives, I’ll tell her.*","In time clauses with words like *as soon as*, English uses the present simple for the future."],
+     ["*As soon as she will arrive, I’ll tell her.*","The clause with *as soon as* can’t have *will* here. It uses the present simple."],
+     ["*As soon as she arrived, I’ll tell her.*","*Arrived* is past, so it doesn’t fit a sentence about the future here."],
+     ["*As soon as she is arriving, I’ll tell her.*","*Is arriving* changes the meaning to *in the middle of arriving*."]]),
    Q("e5u7-cp11","e5u7-l5",2,"Which sentence describes someone **in the process of** a change, not in the state after it?",2,[
-     ["*He is dead.*","This is the state after the change."],
-     ["*The door is open.*","This is the state after the door opened."],
-     ["*He is dying.*","Right. The progressive shows the process. (Japanese *shinde iru*, with *-te iru*, means the state: “is dead.”)"],
-     ["*She is married.*","This is the state after the wedding."]]),
+     ["*He is dead.*","*Dead* describes the state after the change."],
+     ["*The door is open.*","*Open* describes the state after somebody opened the door."],
+     ["*He is dying.*","The progressive shows the process, so the change isn’t complete yet. (Japanese *shinde iru*, with *-te iru*, means the state: “is dead.”)"],
+     ["*She is married.*","*Married* describes the state after the wedding."]]),
    Q("e5u7-cp12","e5u7-l5",3,"Which of these is a poor habit when you draw a timeline for the progressive?",1,[
-     ["Marking *now* and the time the speaker means","This is a good habit, because it shows the time frame."],
-     ["Drawing the progressive as a single point on the line","Right. A point hides that the situation is in progress around that time."],
-     ["Adding a sentence under each drawing","This is a good habit, because it ties the drawing to a real sentence."],
-     ["Asking learners to help draw it","This is a good habit, because learners have to think about the view as they draw."]])
+     ["Marking *now* and the time the speaker means","Marking both times is a good habit, because learners can see the time frame."],
+     ["Drawing the progressive as a single point on the line","A single point hides the fact that the situation is in progress around that time."],
+     ["Adding a sentence under each drawing","Adding a sentence is a good habit, because it connects the drawing to real language."],
+     ["Asking learners to help draw it","Asking learners to help is a good habit. They have to think about the view while they draw."]])
   ],
   codex:[
    {id:"tense-and-time-english", title:"Tense and time in English (and the “future tense”)", aka:["present and past tense","preterite","future tense","tense vs time"], tags:["grammar","tense","verbs"],
@@ -850,234 +850,234 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1: time is not tense ---- */
    Q("e5u7-q01","e5u7-l1",1,"In descriptive grammar, what is tense?",1,[
-     ["The time when a situation happens","This is time, not tense. The two are different things."],
-     ["A form of the verb, such as *walks* or *walked*","Right. Tense is a form marked on the verb."],
-     ["A word that shows the future","English has no single word or ending for this, and tense is not defined by time."],
-     ["The way a speaker views a situation","This describes aspect."]]),
+     ["The time when a situation happens","The moment when something happens is called time. Time and tense are two different things."],
+     ["A form of the verb, such as *walks* or *walked*","Tense is marked on the verb itself, so you can see it in the form."],
+     ["A word that shows the future","English has no single word or ending for the future, and time isn’t what defines tense."],
+     ["The way a speaker views a situation","The way a speaker views a situation is called aspect."]]),
    Q("e5u7-q02","e5u7-l1",1,"How many tenses does English mark on the verb, in the descriptive view?",0,[
-     ["Two: present and past","Right. *Walk(s)* and *walked*."],
-     ["Three: past, present and future","This is the teaching view. English has no future form."],
-     ["Four: simple, progressive, perfect and perfect progressive","These are combinations of tense and aspect."],
-     ["Twelve","This is the number in many textbooks. It counts forms of tense and aspect together with *will*."]]),
+     ["Two: present and past","You can see the two tenses in *walk(s)* and *walked*."],
+     ["Three: past, present and future","Many teachers count three tenses, but English has no future form of the verb."],
+     ["Four: simple, progressive, perfect and perfect progressive","These four names describe aspect. They combine with the tenses, but they aren’t tenses themselves."],
+     ["Twelve","Many textbooks give this number. They count the combinations of tense and aspect together with *will*."]]),
    Q("e5u7-q03","e5u7-l1",2,"In *The film starts at nine tonight*, which statement is correct?",2,[
-     ["*Starts* is the future tense, because the film is tonight.","English has no future form for the verb."],
-     ["*Starts* is the past tense, because the plan was made earlier.","*Starts* has the present-tense *-s*."],
-     ["*Starts* is present tense, and the time is future.","Right. The form is present, and *tonight* gives the time."],
-     ["The sentence has no tense, because it is a schedule.","Every finite verb in English has a tense."]]),
+     ["*Starts* is the future tense, because the film is tonight.","The film is in the future, but English verbs have no future form."],
+     ["*Starts* is the past tense, because the plan was made earlier.","*Starts* ends in the present-tense *-s*, so it isn’t a past form."],
+     ["*Starts* is present tense, and the time is future.","*Starts* is a present form, and *tonight* tells you that the time is in the future."],
+     ["The sentence has no tense, because it is a schedule.","Every finite verb in English has a tense, and *starts* is a finite verb."]]),
    Q("e5u7-q04","e5u7-l1",2,"Which fact is **not** a reason for saying that *will* is not a future-tense form?",3,[
-     ["It has no *-s* form, and it behaves like *can* and *must*.","This is a reason. It shows that it is an auxiliary verb."],
-     ["It has a past form, *would*.","This is a reason. A future tense would not have a separate past form."],
-     ["It can be used for guesses about now: *That will be the mail carrier*.","This is a reason. It shows that *will* can be about something other than the future."],
-     ["It is often used to talk about future time.","Right. This is true, but it is the reason people call it a future tense, not a reason against it."]]),
+     ["It has no *-s* form, and it behaves like *can* and *must*.","This is one of the reasons. It shows that *will* is an auxiliary verb."],
+     ["It has a past form, *would*.","This is one of the reasons, because a future tense wouldn’t have its own past form."],
+     ["It can be used for guesses about now: *That will be the mail carrier*.","This is one of the reasons. It shows that *will* can be about something other than the future."],
+     ["It is often used to talk about future time.","People do use *will* this way, but this fact is why they call it a future tense. It doesn’t speak against that name."]]),
    Q("e5u7-q05","e5u7-l1",2,"What does the past tense do in *If I knew the answer, I would tell you*?",1,[
-     ["It talks about a time before now, when the speaker knew.","The sentence is about a situation now."],
-     ["It shows distance from reality: the situation is not real.","Right. This is the unreal use of the past tense."],
-     ["It shows that the speaker is being very polite.","Politeness is another use of the past tense, but not this one."],
-     ["It shows that the answer will come in the future.","The past form does not show the future."]]),
+     ["It talks about a time before now, when the speaker knew.","The speaker is talking about a situation now, not about an earlier time."],
+     ["It shows distance from reality: the situation is not real.","The speaker doesn’t know the answer, so the situation isn’t real. The past tense shows this distance from reality."],
+     ["It shows that the speaker is being very polite.","The past tense can also make you sound more polite, but the speaker isn’t using it that way here."],
+     ["It shows that the answer will come in the future.","*Knew* is a past form, and it doesn’t show the future."]]),
    Q("e5u7-q06","e5u7-l1",2,"Which sentence has a present-tense form that talks about the past?",2,[
-     ["She walked home after the party.","This is a past form about the past."],
-     ["The train leaves at six tomorrow.","This is a present form about the future or a schedule."],
-     ["So she walks in and says hello…","Right. In telling a story, the present can be used for past events."],
-     ["Water boils at 212 °F (100 °C).","This is a general fact."]]),
+     ["She walked home after the party.","*Walked* is a past form, and it’s about the past."],
+     ["The train leaves at six tomorrow.","*Leaves* is a present form, but it’s about the future. The sentence describes a schedule."],
+     ["So she walks in and says hello…","When you tell a story, you can use present forms such as *walks* and *says* for past events."],
+     ["Water boils at 212 °F (100 °C).","The boiling point of water is a general fact, so the sentence isn’t about the past."]]),
    Q("e5u7-q07","e5u7-l1",3,"A student says, “My book calls *will + verb* the future tense. You said English has no future tense. Who is right?” What is the best reply?",3,[
-     ["The book is wrong, and you should ignore its labels.","The label is a common teaching term, and it is useful."],
-     ["You are right, and the book is wrong, because grammar is settled.","Different books use different labels for the same facts."],
-     ["Both can be right, because *will* is a present-tense verb.","This is true, but it leaves out the main point, which is that the two views use “tense” in different ways."],
-     ["Both describe the same facts, but use “tense” in different ways.","Right. The book uses “tense” for any way of showing time, and descriptive grammar uses it for the verb form only."]]),
+     ["The book is wrong, and you should ignore its labels.","“Future tense” is a common teaching term, and it’s useful, so don’t tell the student to ignore it."],
+     ["You are right, and the book is wrong, because grammar is settled.","Different books use different labels for the same facts, so you can’t say that the book is wrong."],
+     ["Both can be right, because *will* is a present-tense verb.","*Will* is a present-tense form, but this reply leaves out the main point. The two views use the word “tense” in different ways."],
+     ["Both describe the same facts, but use “tense” in different ways.","The student’s book uses “tense” for any way of showing time. Descriptive grammar uses it only for the verb form."]]),
    Q("e5u7-q08","e5u7-l1",2,"How many verb forms do you get when you combine 2 tenses with the perfect (yes or no) and the progressive (yes or no)?",2,[
-     ["4","This counts only the aspects."],
-     ["6","This leaves out some combinations."],
-     ["8","Right. 2 × 2 × 2 = 8, for example *has been walking*."],
-     ["12","The number 12 comes from the textbook list with a future row."]]),
+     ["4","You counted only the aspects. Each one can combine with both tenses."],
+     ["6","Some combinations are missing from your count."],
+     ["8","Each part gives you two choices, so 2 × 2 × 2 = 8. One of the eight is *has been walking*."],
+     ["12","The number 12 comes from the textbook list, which also has forms for the future."]]),
    Q("e5u7-q09","e5u7-l1",3,"French has a future ending on the verb (*mangera*, “will eat”). English does not. Which statement is accurate?",1,[
-     ["Without a future ending, a language cannot talk about the future.","English talks about the future in many ways."],
-     ["A language can talk about the future with or without a future ending.","Right. Languages differ, and none is “missing” something. (Japanese, for example, also has no future ending.)"],
-     ["French is more logical than English, because it has a future ending.","Neither language is more logical. They use different tools."],
-     ["English *will* is a future ending, just like French *-ra*.","*Will* is a separate auxiliary verb with its own past form, *would*."]]),
+     ["Without a future ending, a language cannot talk about the future.","English has no future ending, but it has many ways to talk about the future."],
+     ["A language can talk about the future with or without a future ending.","Languages use different tools, and none of them is “missing” something. (Japanese, for example, also has no future ending.)"],
+     ["French is more logical than English, because it has a future ending.","Neither language is more logical than the other. They use different tools."],
+     ["English *will* is a future ending, just like French *-ra*.","*Will* is a separate word, not an ending. It’s an auxiliary verb with its own past form, *would*."]]),
    /* ---- Lesson 2: simple and progressive ---- */
    Q("e5u7-q10","e5u7-l2",1,"What is aspect?",2,[
-     ["The time when a situation happens","This is time."],
-     ["The ending on a verb that shows whether it is past or present time","This is tense."],
-     ["How the speaker views a situation: as a whole or in progress","Right. The simple form and the progressive form give two views."],
-     ["The word *very* before an adjective","This describes a degree word."]]),
+     ["The time when a situation happens","The moment when a situation happens is called time."],
+     ["The ending on a verb that shows whether it is past or present time","Tense is what a verb form such as the past *-ed* shows you."],
+     ["How the speaker views a situation: as a whole or in progress","The simple form shows the situation as a whole, and the progressive shows it in progress."],
+     ["The word *very* before an adjective","*Very* is a degree word, so it has nothing to do with aspect."]]),
    Q("e5u7-q11","e5u7-l2",1,"What is the form of the progressive?",0,[
-     ["*be* + verb-*ing*","Right. For example *is walking, was writing*."],
-     ["*have* + past participle","This is the perfect."],
-     ["*will* + base form","This is a common way of talking about the future."],
-     ["the base form of the verb","This is the simple form."]]),
+     ["*be* + verb-*ing*","You can see this form in *is walking* and *was writing*."],
+     ["*have* + past participle","*Have* + past participle makes the perfect."],
+     ["*will* + base form","*Will* + base form is a common way to talk about the future."],
+     ["the base form of the verb","The base form without *be* or *-ing* is a simple form."]]),
    Q("e5u7-q12","e5u7-l2",2,"Which sentence most clearly shows a **temporary** situation?",1,[
-     ["*Tomás lives in Lima.*","This sounds long-term."],
-     ["*Tomás is living in Osaka this year.*","Right. The progressive and *this year* show a temporary situation."],
-     ["*Tomás lived in Lima.*","This shows a finished situation."],
-     ["*Tomás will live in Osaka next year.*","This is about the future."]]),
+     ["*Tomás lives in Lima.*","*Lives* sounds long-term here, as if Lima is Tomás’s home."],
+     ["*Tomás is living in Osaka this year.*","The progressive and *this year* both show that Tomás is in Osaka for a limited time."],
+     ["*Tomás lived in Lima.*","*Lived* shows that the situation is finished."],
+     ["*Tomás will live in Osaka next year.*","*Will live* and *next year* are about the future."]]),
    Q("e5u7-q13","e5u7-l2",2,"Why is *I’m knowing the answer* not standard English?",3,[
-     ["Because *know* is not used as a verb in this sentence.","*Know* is a common verb."],
-     ["Because the progressive is used only for the past.","It is also used in the present."],
-     ["Because *answer* is a mass noun with no plural.","*Answer* is a count noun, so this is not the reason."],
-     ["Because *know* is a state, and states take the simple form.","Right. The standard sentence is *I know the answer.*"]]),
+     ["Because *know* is not used as a verb in this sentence.","*Know* is a verb here, and a common one."],
+     ["Because the progressive is used only for the past.","You can also use the progressive in the present, as in *is walking*."],
+     ["Because *answer* is a mass noun with no plural.","*Answer* is a count noun with a plural, so this can’t be the reason."],
+     ["Because *know* is a state, and states take the simple form.","Knowing something is a state, so the standard sentence is *I know the answer.*"]]),
    Q("e5u7-q14","e5u7-l2",2,"In which sentence is *have* a dynamic (activity) sense?",2,[
-     ["*She had a sister and a brother.*","A relation: a state."],
-     ["*He had a cold.*","An illness: a state."],
-     ["*They had lunch at noon.*","Right. *Have lunch* means *eat*, an activity."],
-     ["*We had a car.*","Possession: a state."]]),
+     ["*She had a sister and a brother.*","Having a sister and a brother is a relation between people, so it’s a state."],
+     ["*He had a cold.*","Having a cold is an illness. You don’t do anything, so it’s a state."],
+     ["*They had lunch at noon.*","*Have lunch* means *eat*, so it’s an activity."],
+     ["*We had a car.*","Having a car means that you possess one, so it’s a state."]]),
    Q("e5u7-q15","e5u7-l2",3,"Mei writes to a colleague: “I’m hoping you can send the file today.” What does the progressive do here?",1,[
-     ["It shows that hoping takes a long time.","The effect is not about length."],
-     ["It makes the request softer and less direct.","Right. This is the politeness use of the progressive, like *I was wondering*."],
-     ["It makes the sentence about the past.","*Am* is present, so it is not about the past."],
-     ["It makes the sentence wrong, because *hope* is stative.","The sentence is natural. The progressive here softens a request."]]),
+     ["It shows that hoping takes a long time.","Mei isn’t saying anything about how long she has been hoping."],
+     ["It makes the request softer and less direct.","Mei sounds more polite with the progressive. *I was wondering* works in the same way."],
+     ["It makes the sentence about the past.","*Am* is a present form, so the sentence isn’t about the past."],
+     ["It makes the sentence wrong, because *hope* is stative.","Mei’s sentence is natural. English sometimes uses the progressive with a verb like *hope* for a special effect."]]),
    Q("e5u7-q16","e5u7-l2",2,"What does *She was crossing the street* tell us?",0,[
-     ["She was in the middle of crossing, not whether she reached the other side.","Right. The progressive looks inside the situation and does not say how it ended."],
-     ["She reached the other side of the street safely.","That would be *She crossed the street.*"],
-     ["She never crossed the street, because something stopped her.","The sentence does not say this."],
-     ["She crossed the street every day, as a habit.","That would be a habit, for example *She crossed the street every day.*"]]),
+     ["She was in the middle of crossing, not whether she reached the other side.","The progressive looks inside the situation and doesn’t tell you how it ended."],
+     ["She reached the other side of the street safely.","If she reached the other side, you would say *She crossed the street.*"],
+     ["She never crossed the street, because something stopped her.","The sentence doesn’t say that anything stopped her."],
+     ["She crossed the street every day, as a habit.","For a habit, you would say something like *She crossed the street every day.*"]]),
    Q("e5u7-q17","e5u7-l2",3,"A student says: “The simple form is for short events and the progressive is for long ones.” What is the best reply?",2,[
-     ["That is exactly right, and it is a good rule to teach.","Length is not what decides the form."],
-     ["That is wrong, and the opposite is true: simple is for long ones.","The opposite is not true either."],
-     ["Not quite. *The phone is ringing* is short, and the view decides.","Right. *She lived here for ten years* is simple and long. Simple shows a whole, and progressive shows a view from inside."],
-     ["Aspect has no meaning, so either form is fine anywhere.","Aspect has meaning, and it is a choice of view."]]),
+     ["That is exactly right, and it is a good rule to teach.","The length of an event doesn’t decide which form you use."],
+     ["That is wrong, and the opposite is true: simple is for long ones.","The opposite isn’t true, either."],
+     ["Not quite. *The phone is ringing* is short, and the view decides.","*She lived here for ten years* is simple, but it’s about a long time. The simple form shows the whole situation, and the progressive shows it from inside."],
+     ["Aspect has no meaning, so either form is fine anywhere.","Aspect does have meaning. You choose how you want to view the situation."]]),
    Q("e5u7-q18","e5u7-l2",3,"A learner writes *He is being kind today*. A teacher marks it wrong because *be* is stative. What is the best comment?",1,[
-     ["The teacher is right: *be* never takes the progressive.","It does, with a dynamic sense."],
-     ["It is correct: *be* here means *behave*, a dynamic sense.","Right. *He is being kind* is about behavior today, not about character."],
-     ["It is wrong, because *kind* is a noun in this sentence.","*Kind* is an adjective here."],
-     ["It needs the present perfect: *He has been kind today*.","The present progressive is the right form for behavior now."]]),
+     ["The teacher is right: *be* never takes the progressive.","*Be* can take the progressive when it has a dynamic sense."],
+     ["It is correct: *be* here means *behave*, a dynamic sense.","*He is being kind* tells you how he is behaving today. It doesn’t describe his character."],
+     ["It is wrong, because *kind* is a noun in this sentence.","*Kind* is an adjective in this sentence."],
+     ["It needs the present perfect: *He has been kind today*.","The learner is talking about behavior now, so the present progressive is the right form."]]),
    /* ---- Lesson 3: the perfect ---- */
    Q("e5u7-q19","e5u7-l3",1,"What is the form of the present perfect?",1,[
-     ["*be* + verb-*ing*","This is the progressive."],
-     ["*have* + past participle","Right. For example *has walked, have seen*."],
-     ["*had* + past participle","This is the past perfect."],
-     ["*will have* + past participle","This is a future perfect."]]),
+     ["*be* + verb-*ing*","*Be* + verb-*ing* makes the progressive."],
+     ["*have* + past participle","You can see this form in *has walked* and *have seen*."],
+     ["*had* + past participle","*Had* is a past form, so this makes the past perfect."],
+     ["*will have* + past participle","With *will have*, you get a future perfect."]]),
    Q("e5u7-q20","e5u7-l3",2,"Which time expression goes with the present perfect?",3,[
      ["yesterday","*Yesterday* names a finished time."],
      ["two days ago","*Ago* names a finished time."],
-     ["in 2018","A finished time."],
-     ["since 2018","Right. *Since* gives a starting point, and the time frame includes now."]]),
+     ["in 2018","*In 2018* names a finished time."],
+     ["since 2018","*Since* gives a starting point, and the time frame goes from there up to now."]]),
    Q("e5u7-q21","e5u7-l3",2,"Which sentence is **not** standard English?",2,[
-     ["*I’ve lived here for ten years.*","Standard. The situation is not over."],
-     ["*I saw her last week.*","Standard. *Last week* is a finished time."],
-     ["*I’ve seen her last week.*","Right. The present perfect does not go with a finished time."],
-     ["*Have you ever been to Nara?*","Standard. *Ever* asks about your life up to now."]]),
+     ["*I’ve lived here for ten years.*","This sentence is standard. The speaker still lives here, so the situation isn’t over."],
+     ["*I saw her last week.*","This sentence is standard. *Last week* is a finished time, so the simple past fits."],
+     ["*I’ve seen her last week.*","*Last week* is a finished time, and the present perfect doesn’t go with it."],
+     ["*Have you ever been to Nara?*","This sentence is standard. *Ever* asks about your life up to now."]]),
    Q("e5u7-q22","e5u7-l3",2,"In *When Mei arrived, the film had started*, which happened first?",0,[
-     ["The film started.","Right. The past perfect shows that it came before the arrival."],
-     ["Mei arrived.","The simple past *arrived* is the later point."],
-     ["They happened at the same time.","The past perfect shows an earlier event."],
-     ["We cannot tell.","The past perfect tells us the order."]]),
+     ["The film started.","The past perfect *had started* shows that the film started before Mei arrived."],
+     ["Mei arrived.","*Arrived* is in the simple past, and it’s the later event."],
+     ["They happened at the same time.","The past perfect shows that one event was earlier than the other."],
+     ["We cannot tell.","You can tell, because the past perfect shows you the order."]]),
    Q("e5u7-q23","e5u7-l3",2,"Which sentence uses *for* and *since* correctly?",1,[
-     ["*I’ve lived here since ten years, and I’ve known Priya for 2019.*","*Since* needs a starting point, and *for* needs a length. They are swapped."],
-     ["*I’ve lived here for ten years, and I’ve known Priya since 2019.*","Right. *For* goes with a length and *since* with a starting point."],
-     ["*I live here for ten years, and I know Priya since 2019.*","A situation that continues up to now needs the perfect."],
+     ["*I’ve lived here since ten years, and I’ve known Priya for 2019.*","*Since* needs a starting point, and *for* needs a length of time. In this sentence they’re swapped."],
+     ["*I’ve lived here for ten years, and I’ve known Priya since 2019.*","*Ten years* is a length of time, so it goes with *for*. *2019* is a starting point, so it goes with *since*."],
+     ["*I live here for ten years, and I know Priya since 2019.*","Both situations continue up to now, so they need the perfect."],
      ["*I’ve lived here for ten years, and I’ve known Priya for 2019.*","*2019* is a starting point, so it needs *since*."]]),
    Q("e5u7-q24","e5u7-l3",3,"In a US office, a coworker says, “I just saw her in the kitchen.” What is the best description?",2,[
-     ["It is a mistake: with *just*, only *I’ve just seen her* is correct.","In American English, the simple past with *just* is common and standard."],
+     ["It is a mistake: with *just*, only *I’ve just seen her* is correct.","The simple past with *just* is common and standard in American English."],
      ["It is typical British English, not American English.","British speakers more often say *I’ve just seen her.*"],
-     ["It is normal American English; *I’ve just seen her* is also fine.","Right. The simple past with *just* is common in the US."],
-     ["It is about a long time ago, because *saw* is past.","*Just* makes it a very recent event."]]),
+     ["It is normal American English; *I’ve just seen her* is also fine.","The simple past with *just* is common in the US, so your coworker’s sentence is standard."],
+     ["It is about a long time ago, because *saw* is past.","*Just* tells you that this happened very recently."]]),
    Q("e5u7-q25","e5u7-l3",3,"In a learner’s first language, one past form covers both *I saw him yesterday* and *I’ve seen him*. Why might she say *I have seen him yesterday*?",0,[
-     ["Her language does not make her choose between these two forms.","Right. English requires a choice that her language does not. (Japanese *-ta* is an example.)"],
-     ["She does not know the past participle *seen*.","She often knows it well. The problem is the choice of form."],
-     ["Her language has no way to talk about the past.","Her language has a past form. It just covers more than the English past."],
-     ["She is careless and needs to slow down.","The error follows a pattern, and it is reasonable."]]),
+     ["Her language does not make her choose between these two forms.","English makes her choose, but her own language doesn’t. (Japanese *-ta* is an example.)"],
+     ["She does not know the past participle *seen*.","Learners who make this error often know *seen* well. The problem is choosing between the two forms."],
+     ["Her language has no way to talk about the past.","Her language does have a past form. It covers more than the English past does."],
+     ["She is careless and needs to slow down.","The error isn’t careless. It follows a pattern, and it’s reasonable."]]),
    Q("e5u7-q26","e5u7-l3",2,"Why do we say *I’ve had two coffees today* but *I had two coffees this morning*?",1,[
-     ["*Today* is used only in the US, and *this morning* in the UK.","Both are used everywhere."],
-     ["The day is not over, but the morning is finished.","Right. The present perfect fits a time frame that includes now."],
-     ["The first sentence is about coffees in the future.","Neither sentence is about the future."],
-     ["There is no difference, so either form fits both.","There is a difference of time frame."]]),
+     ["*Today* is used only in the US, and *this morning* in the UK.","People use both expressions everywhere."],
+     ["The day is not over, but the morning is finished.","*Today* still includes now, so the present perfect fits. *This morning* is over, so you use the simple past."],
+     ["The first sentence is about coffees in the future.","Both sentences are about coffees that the speaker has already drunk."],
+     ["There is no difference, so either form fits both.","The two sentences have different time frames, so you can’t swap the forms."]]),
    Q("e5u7-q27","e5u7-l3",3,"A student says: “American English has no present perfect.” What is the best response?",3,[
      ["That is correct: Americans use the simple past instead.","Americans use the present perfect often."],
-     ["That is correct, but only in speech, not in writing.","The present perfect is used in speech and in writing."],
-     ["That is wrong, because Americans never use the simple past here.","This is not true either."],
-     ["That is a myth. It just uses the simple past more with *already, yet, just*.","Right. American English uses the same forms. The difference is a tendency, and both patterns are standard."]]),
+     ["That is correct, but only in speech, not in writing.","Americans use the present perfect in speech and in writing."],
+     ["That is wrong, because Americans never use the simple past here.","Americans do use the simple past here, so this reply is wrong too."],
+     ["That is a myth. It just uses the simple past more with *already, yet, just*.","American English has the same forms as British English. The difference is only a tendency, and both patterns are standard."]]),
    /* ---- Lesson 4: the future ---- */
    Q("e5u7-q28","e5u7-l4",1,"Which is **not** a common way to talk about the future in English?",3,[
-     ["*will* + base form","This is common."],
-     ["*be going to*","This is common."],
-     ["the present progressive with a time word","This is common."],
-     ["the past perfect with *tomorrow*","Right. The past perfect looks back from a past time."]]),
+     ["*will* + base form","*Will* + base form is a common way to talk about the future."],
+     ["*be going to*","*Be going to* is a common way to talk about the future."],
+     ["the present progressive with a time word","The present progressive with a time word is common, for example for arrangements."],
+     ["the past perfect with *tomorrow*","The past perfect looks back from a time in the past, so it doesn’t go with *tomorrow*."]]),
    Q("e5u7-q29","e5u7-l4",2,"Why is *The film starts at nine tonight* natural for a future event?",0,[
-     ["Because the present simple is used for schedules.","Right. A calendar or an institution fixes the time."],
-     ["Because *starts* is the future tense of *start*.","It is a present-tense form."],
-     ["Because *tonight* changes the verb form.","*Tonight* shows the time. It does not change the form."],
-     ["Because the speaker is unsure about the time.","The simple present for a schedule sounds certain."]]),
+     ["Because the present simple is used for schedules.","The movie theater fixes the time, so this is a schedule. English often uses the present simple for schedules."],
+     ["Because *starts* is the future tense of *start*.","*Starts* is a present-tense form."],
+     ["Because *tonight* changes the verb form.","*Tonight* tells you the time, but it doesn’t change the form of the verb."],
+     ["Because the speaker is unsure about the time.","A schedule in the present simple sounds certain."]]),
    Q("e5u7-q30","e5u7-l4",2,"Which sentence is standard English?",1,[
-     ["*When she will arrive, call me.*","A clause of time uses the present simple."],
-     ["*When she arrives, call me.*","Right. After *when*, the present simple gives future meaning."],
-     ["*When she arrived, call me.*","The past tense does not give a future meaning."],
+     ["*When she will arrive, call me.*","In a clause of time with *when*, English doesn’t use *will* here. It uses the present simple."],
+     ["*When she arrives, call me.*","After *when*, the present simple can talk about the future."],
+     ["*When she arrived, call me.*","*Arrived* is past, so it doesn’t give the sentence a future meaning."],
      ["*When she arrive, call me.*","With *she*, the verb needs *-s*: *arrives*."]]),
    Q("e5u7-q31","e5u7-l4",2,"What does *I’m meeting Mei at six* most often suggest?",2,[
-     ["A guess without evidence","This would more likely use *will*."],
-     ["A habit","The sentence is about one event."],
-     ["A fixed arrangement","Right. The present progressive for the future suggests an arrangement."],
-     ["A past event","*Am meeting* is a present form."]]),
+     ["A guess without evidence","For a guess without evidence, the speaker would be more likely to use *will*."],
+     ["A habit","The sentence is about one meeting, not about something that happens regularly."],
+     ["A fixed arrangement","When you use the present progressive for the future, it suggests that you’ve arranged something."],
+     ["A past event","*Am meeting* is a present form, so the meeting isn’t in the past."]]),
    Q("e5u7-q32","e5u7-l4",3,"A speaker looks at dark clouds and says, “It’s going to rain.” Why is *going to* a natural choice?",1,[
-     ["Because *will* can never be used for the weather.","*It will rain* is also natural."],
-     ["Because the speaker can see the evidence now.","Right. *Going to* links the future to the present."],
-     ["Because the speaker has made a plan for the day.","Rain is not a plan."],
-     ["Because *going to* is more polite.","Politeness is not the point."]]),
+     ["Because *will* can never be used for the weather.","*It will rain* is natural too, so you can use *will* for the weather."],
+     ["Because the speaker can see the evidence now.","The speaker can see the dark clouds. *Going to* links the future to what is there now."],
+     ["Because the speaker has made a plan for the day.","Nobody can plan the rain, so this can’t be the reason."],
+     ["Because *going to* is more polite.","*Going to* isn’t more polite, so politeness isn’t the reason."]]),
    Q("e5u7-q33","e5u7-l4",3,"In a restaurant a customer says, “I’ll have the soup, please.” Which statement fits best?",0,[
-     ["*Will* is typical for a decision as you speak and for an offer or request.","Right. The customer decides at that moment."],
-     ["*Will* is wrong, because the customer should say *I’m going to have the soup*.","*I’ll have* is the usual way to order."],
-     ["*I’ll* is a past form.","*’ll* is the short form of *will*, a present-tense form."],
-     ["The sentence is about the past.","It is about a choice that is being made now."]]),
+     ["*Will* is typical for a decision as you speak and for an offer or request.","The customer decides at that moment and orders with *I’ll*."],
+     ["*Will* is wrong, because the customer should say *I’m going to have the soup*.","*I’ll have* is the usual way to order food."],
+     ["*I’ll* is a past form.","*’ll* is short for *will*, and *will* is a present-tense form."],
+     ["The sentence is about the past.","The customer is making a choice now, so the sentence isn’t about the past."]]),
    Q("e5u7-q34","e5u7-l4",2,"Which sentence uses *will* for a guess about now?",3,[
-     ["*It will rain tomorrow afternoon.*","This is a prediction about the future."],
-     ["*I’ll call you tonight.*","This is a promise about the future."],
-     ["*I’ll carry that.*","This is an offer."],
-     ["*That’ll be the mail carrier.*","Right. It is a guess about the present."]]),
+     ["*It will rain tomorrow afternoon.*","This sentence is a prediction about the future."],
+     ["*I’ll call you tonight.*","The speaker is promising to do something in the future."],
+     ["*I’ll carry that.*","The speaker is offering to help."],
+     ["*That’ll be the mail carrier.*","The speaker thinks that the mail carrier is there now, so it’s a guess about the present."]]),
    Q("e5u7-q35","e5u7-l4",2,"What does *I was going to call you, but I forgot* mean?",2,[
-     ["The speaker called, but later.","The speaker did not call."],
-     ["The speaker will call later today.","The sentence is about a plan in the past."],
-     ["The speaker planned to call, but did not.","Right. *Was going to* shows a plan that was not carried out."],
-     ["The speaker is calling now.","The call is not in progress."]]),
+     ["The speaker called, but later.","The speaker forgot, so the call didn’t happen."],
+     ["The speaker will call later today.","The sentence is about a plan in the past, not about later today."],
+     ["The speaker planned to call, but did not.","*Was going to* shows a plan that the speaker didn’t carry out."],
+     ["The speaker is calling now.","No call is happening at the moment."]]),
    Q("e5u7-q36","e5u7-l4",3,"A teacher says: “Always use *will* for decisions and *going to* for plans, and never swap them.” What is the best comment?",1,[
-     ["It is a perfect rule, and learners should follow it strictly.","Real speakers swap the two often."],
-     ["It is a tendency, so it is better to say “usually.”","Right. Speakers use both forms in many places: *I’ll be there at six* works for a plan."],
-     ["It is wrong in all cases, so it should not be taught.","In many cases the tendency holds."],
-     ["It is true only for British English, not American.","The tendency is found in both varieties."]]),
+     ["It is a perfect rule, and learners should follow it strictly.","Real speakers often swap the two forms, so the rule isn’t perfect."],
+     ["It is a tendency, so it is better to say “usually.”","Speakers use both forms in many places. For example, *I’ll be there at six* works for a plan."],
+     ["It is wrong in all cases, so it should not be taught.","The tendency holds in many cases, so the rule isn’t completely wrong."],
+     ["It is true only for British English, not American.","You find this tendency in both British and American English."]]),
    /* ---- Lesson 5: explaining ---- */
    Q("e5u7-q37","e5u7-l5",1,"Which sentence describes a **state that follows a change**?",0,[
-     ["*The window is open.*","Right. The window opened, and now it is in the open state."],
-     ["*The window is opening.*","This is the change in progress."],
-     ["*She opens the window every day.*","This is a habit."],
-     ["*She opened the window at six.*","This is a past event."]]),
+     ["*The window is open.*","The window opened, and now it’s in the open state."],
+     ["*The window is opening.*","*Is opening* shows the change in progress."],
+     ["*She opens the window every day.*","*Every day* tells you that this is a habit."],
+     ["*She opened the window at six.*","*Opened* describes an event in the past."]]),
    Q("e5u7-q38","e5u7-l5",2,"A learner writes *The store is closing* and means that the store is not open now. What is the natural English?",2,[
-     ["*The store closes.*","This is a habit or a schedule."],
-     ["*The store was closing.*","This is a change in progress in the past."],
-     ["*The store is closed.*","Right. English names the state after the change with *be* + *closed*."],
-     ["*The store has closing.*","This is not a form of English."]]),
+     ["*The store closes.*","*The store closes* describes a habit or a schedule."],
+     ["*The store was closing.*","*Was closing* describes a change in progress in the past."],
+     ["*The store is closed.*","After the change, English names the state with *be* + *closed*."],
+     ["*The store has closing.*","English doesn’t have the form *has closing*."]]),
    Q("e5u7-q39","e5u7-l5",2,"A learner’s language uses one past form for *I ate yesterday* and for *I’ve already eaten*. What will this learner most likely find hard in English?",1,[
-     ["Choosing between *a* and *the* before nouns","This is a different area of grammar."],
-     ["Choosing between the past simple and the present perfect","Right. English splits what her language puts in one form. (Japanese *-ta* is an example.)"],
-     ["Forming the progressive with *be* + *-ing*","Nothing in the description points to the progressive."],
-     ["Putting *-s* on present verbs after *he* and *she*","Nothing in the description points to this."]]),
+     ["Choosing between *a* and *the* before nouns","*A* and *the* belong to a different area of grammar."],
+     ["Choosing between the past simple and the present perfect","English uses two forms where this learner’s language uses only one. (Japanese *-ta* is an example.)"],
+     ["Forming the progressive with *be* + *-ing*","The question doesn’t say anything about the progressive."],
+     ["Putting *-s* on present verbs after *he* and *she*","The question doesn’t say anything about present verbs with *he* and *she*."]]),
    Q("e5u7-q40","e5u7-l5",2,"Which timeline habit is most likely to teach a false rule?",3,[
-     ["Marking *now* and the time the speaker is talking about","This is a good habit. It shows the time frame."],
-     ["Adding an example sentence under the drawing","This is a good habit. A real sentence ties the picture to the form."],
-     ["Asking learners to help draw the timeline","This is a good habit. Learners notice the time frame as they draw."],
-     ["Drawing the present perfect only to the left of *now*","Right. It looks like a past tense and hides the link with now."]]),
+     ["Marking *now* and the time the speaker is talking about","Marking both times is a good habit, because learners can see the time frame."],
+     ["Adding an example sentence under the drawing","Adding a sentence is a good habit, because it connects the picture to the form."],
+     ["Asking learners to help draw the timeline","Asking learners to help is a good habit. They notice the time frame as they draw."],
+     ["Drawing the present perfect only to the left of *now*","On this drawing, the present perfect looks like a past tense. Learners can’t see its link with now."]]),
    Q("e5u7-q41","e5u7-l5",3,"A learner writes, “I live in Saitama since 2020.” What is the best explanation?",1,[
-     ["*Since* is wrong here, so it should be *for 2020*.","*Since 2020* gives a starting point, so *since* is right."],
-     ["It is still true, so use the present perfect: *I’ve lived…*","Right. The situation began in the past and continues: *I’ve lived in Saitama since 2020.*"],
-     ["Use the past tense instead: *I lived in Saitama since 2020*.","The past tense ends the situation."],
-     ["The sentence is correct, so nothing needs to change.","It is not standard."]]),
+     ["*Since* is wrong here, so it should be *for 2020*.","*2020* is a starting point, so *since* is right."],
+     ["It is still true, so use the present perfect: *I’ve lived…*","The situation began in the past and continues, so the learner should write *I’ve lived in Saitama since 2020.*"],
+     ["Use the past tense instead: *I lived in Saitama since 2020*.","With *I lived*, the situation sounds finished, but the learner still lives in Saitama."],
+     ["The sentence is correct, so nothing needs to change.","*I live in Saitama since 2020* isn’t standard English."]]),
    Q("e5u7-q42","e5u7-l5",3,"A learner writes, “I am knowing Mr. Tanaka.” Which explanation is best and kindest?",2,[
-     ["“That is wrong. Memorize that *know* has no *-ing* form.”","*Know* has an *-ing* form (*knowing*). The problem is the use of the progressive."],
-     ["“Your language has no progressive, so you cannot use it.”","This is a guess about her language, and it does not explain the English rule."],
-     ["“*Know* is a state in English, so we say *I know Mr. Tanaka*.”","Right. It explains the error and gives the correct sentence. (With a Japanese speaker, you could add that *shitte iru* looks like a progressive.)"],
-     ["“Just copy the correct sentence ten times.”","This does not explain anything."]]),
+     ["“That is wrong. Memorize that *know* has no *-ing* form.”","*Know* does have an *-ing* form, *knowing*. The problem is that the learner used it in the progressive."],
+     ["“Your language has no progressive, so you cannot use it.”","You’d be guessing about the learner’s language, and this doesn’t explain the English rule."],
+     ["“*Know* is a state in English, so we say *I know Mr. Tanaka*.”","The learner gets a reason and the correct sentence. (With a Japanese speaker, you could add that *shitte iru* looks like a progressive.)"],
+     ["“Just copy the correct sentence ten times.”","Copying the sentence doesn’t explain anything to the learner."]]),
    Q("e5u7-q43","e5u7-l5",2,"Which sentence talks about **experience up to now**?",1,[
-     ["*I went to Nara yesterday.*","This names a finished time."],
-     ["*I’ve been to Nara.*","Right. Experience up to now is a use of the present perfect."],
-     ["*I’m going to Nara.*","This is about the future."],
-     ["*I go to Nara.*","This is a habit."]]),
+     ["*I went to Nara yesterday.*","*Yesterday* names a finished time."],
+     ["*I’ve been to Nara.*","One use of the present perfect is to talk about experience up to now."],
+     ["*I’m going to Nara.*","*I’m going to Nara* is about the future."],
+     ["*I go to Nara.*","*I go to Nara* describes a habit."]]),
    Q("e5u7-q44","e5u7-l5",3,"A learner’s paragraph has five errors: *I have seen him yesterday; I am knowing him; I live here since 2020; If it will rain…;* and a missing article. You have only a short time. What is the best plan?",2,[
-     ["Correct all five at once, with a long grammar talk.","This overloads the learner."],
-     ["Say nothing, because errors in writing do not matter.","Some errors block understanding or happen often, and the learner needs help."],
-     ["Explain the one or two most frequent errors briefly.","Right. Short explanations with an example are easier to remember. Leave the rest for later."],
-     ["Give the learner a list of the 12 tenses to study.","The list does not match the learner’s errors."]]),
+     ["Correct all five at once, with a long grammar talk.","Five corrections and a long grammar talk would overload the learner."],
+     ["Say nothing, because errors in writing do not matter.","Some errors happen often or make a text hard to understand, so the learner needs help with them."],
+     ["Explain the one or two most frequent errors briefly.","Short explanations with an example are easier to remember. You can leave the rest for later."],
+     ["Give the learner a list of the 12 tenses to study.","A list of the 12 tenses doesn’t match the errors that the learner made."]]),
    Q("e5u7-q45","e5u7-l5",3,"A learner asks, “Why can’t I say *I have seen him yesterday*?” Which answer is the best short explanation?",0,[
-     ["“*Yesterday* is finished, so use the past: *I saw him*.”","Right. It is short, gives the reason (the present perfect links with now), and gives a corrected sentence."],
-     ["“That is the rule, and rules are rules.”","It gives no reason."],
-     ["“Because the present perfect is the future tense.”","This is not true."],
-     ["“American English forbids it, but British allows it.”","The rule applies to both varieties."]])
+     ["“*Yesterday* is finished, so use the past: *I saw him*.”","The answer is short and gives a corrected sentence. It also gives the reason: *yesterday* is finished, and the present perfect links with now."],
+     ["“That is the rule, and rules are rules.”","The learner asked why, and this answer doesn’t give a reason."],
+     ["“Because the present perfect is the future tense.”","The present perfect isn’t a future tense, so this answer isn’t true."],
+     ["“American English forbids it, but British allows it.”","The rule is the same in American and British English."]])
   ]
 });
 })();

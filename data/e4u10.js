@@ -79,55 +79,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u10-l1-x1", type:"mcq", q:"A treaty between two states says one thing; a later customary rule says another. What is the starting point for deciding which applies?", options:[
-      {t:"Neither automatically wins; lawyers use maxims.", ok:true, why:"Right. Maxims such as the more specific rule and the later rule apply. Article 38 is not a ranking. Hierarchy enters only through jus cogens and the Charter’s Article 103."},
-      {t:"The treaty always wins, because Article 38 lists treaties first.", why:"The order in Article 38 is not a ranking; treaties and custom have equal force."},
-      {t:"Custom always wins, because it binds all states.", why:"Custom’s wider reach does not make it superior; two states can agree a special treaty rule between themselves (unless it conflicts with jus cogens)."},
-      {t:"The writings of the most respected scholars decide.", why:"Court decisions and scholars’ writings are subsidiary means for identifying law, not a tiebreaker source."}
+      {t:"Neither automatically wins; lawyers use maxims.", ok:true, why:"Lawyers use maxims, such as preferring the more specific rule or the later one. Article 38 isn’t a ranking. A real hierarchy comes only from jus cogens and the Charter’s Article 103."},
+      {t:"The treaty always wins, because Article 38 lists treaties first.", why:"The order in Article 38 isn’t a ranking. Treaties and custom have equal force."},
+      {t:"Custom always wins, because it binds all states.", why:"Custom binds more states, but that doesn’t make it superior. Two states can agree on a special treaty rule between themselves, unless it conflicts with jus cogens."},
+      {t:"The writings of the most respected scholars decide.", why:"Court decisions and scholars’ writings are only subsidiary means for identifying law. They don’t decide between two rules in conflict."}
     ]},
     {id:"e4u10-l1-x2", type:"match", q:"Match each Vienna Convention rule to its article.", pairs:[
-      ["Treaties must be performed in good faith","Article 26","Pacta sunt servanda."],
-      ["Internal law is no excuse for breach","Article 27","A state’s own law cannot justify failing to perform a treaty."],
-      ["Ordinary meaning, context, object and purpose","Article 31","The general rule of interpretation."],
-      ["A treaty conflicting with a peremptory norm is void","Article 53","Jus cogens."],
-      ["A treaty procured by the threat or use of force is void","Article 52","Coercion of a state."]
+      ["Treaties must be performed in good faith","Article 26","Article 26 states the principle called pacta sunt servanda."],
+      ["Internal law is no excuse for breach","Article 27","Article 27 says that a state’s own law can’t justify failing to perform a treaty."],
+      ["Ordinary meaning, context, object and purpose","Article 31","Article 31 gives the general rule for interpreting treaties."],
+      ["A treaty conflicting with a peremptory norm is void","Article 53","Peremptory norms are also called jus cogens, and Article 53 deals with treaties that conflict with them."],
+      ["A treaty procured by the threat or use of force is void","Article 52","Article 52 deals with treaties that a state was forced into by the threat or use of force."]
     ]},
     {id:"e4u10-l1-x3", type:"sort", q:"Each statement describes a state’s conduct. Does it show **state practice**, **opinio juris**, or **both**?", buckets:["Practice only","Opinio juris only","Both"], items:[
-      {t:"Ships of several states regularly salute each other at sea, and every government calls it a courtesy.", b:0, why:"Regular conduct without any sense of legal obligation: practice, but no opinio juris, so no custom."},
-      {t:"A foreign ministry states in the UN that “international law requires” a certain rule, but no state has yet acted on it.", b:1, why:"A statement of legal belief with no supporting conduct yet."},
-      {t:"Many states release foreign diplomats arrested by mistake, and apologize because “immunity is owed under international law”.", b:2, why:"Consistent conduct plus an explicit sense that it is legally required."},
-      {t:"Neighboring states keep fishing quotas they say they follow only to stay on good terms.", b:0, why:"Conduct explained as goodwill, not legal duty."},
-      {t:"Coastal states claim rights over their continental shelf as rights, and others accept the claims as lawful.", b:2, why:"The Truman Proclamation pattern: conduct plus acceptance as law."}
+      {t:"Ships of several states regularly salute each other at sea, and every government calls it a courtesy.", b:0, why:"The ships behave in a regular way, but the governments don’t feel legally obliged to do so. There’s practice without opinio juris, so it isn’t custom."},
+      {t:"A foreign ministry states in the UN that “international law requires” a certain rule, but no state has yet acted on it.", b:1, why:"The ministry states a legal belief, but no state has acted on it yet."},
+      {t:"Many states release foreign diplomats arrested by mistake, and apologize because “immunity is owed under international law”.", b:2, why:"The states act consistently, and they say explicitly that the law requires it."},
+      {t:"Neighboring states keep fishing quotas they say they follow only to stay on good terms.", b:0, why:"The states explain their conduct as goodwill, not as a legal duty."},
+      {t:"Coastal states claim rights over their continental shelf as rights, and others accept the claims as lawful.", b:2, why:"The Truman Proclamation followed the same pattern. States claimed the rights in practice, and others accepted the claims as law."}
     ]},
     {id:"e4u10-l1-x4", type:"mcq", q:"State A joins a human rights treaty with a reservation excluding the treaty’s central non-discrimination article. Under the Vienna Convention, what is the main problem?", options:[
-      {t:"It is incompatible with the treaty’s object and purpose.", ok:true, why:"Yes. Article 19 bars reservations that defeat the treaty’s purpose, the test from the 1951 Genocide Convention opinion."},
-      {t:"Reservations are never allowed to multilateral treaties.", why:"Reservations are generally allowed unless the treaty forbids them or they defeat its purpose."},
-      {t:"The reservation needs the approval of the UN Secretary-General.", why:"The Secretary-General acts as depositary, which means circulating reservations to the parties, not approving them."},
-      {t:"Only the ICJ can decide whether any reservation is valid.", why:"Other parties can object, and treaty bodies have claimed a role; who finally decides is debated, but it is not only the ICJ."}
+      {t:"It is incompatible with the treaty’s object and purpose.", ok:true, why:"Article 19 bars reservations that defeat a treaty’s purpose. The test comes from the 1951 Genocide Convention opinion."},
+      {t:"Reservations are never allowed to multilateral treaties.", why:"States can generally make reservations, unless the treaty forbids them or they defeat its purpose."},
+      {t:"The reservation needs the approval of the UN Secretary-General.", why:"The Secretary-General acts as depositary. That means passing reservations on to the parties, not approving them."},
+      {t:"Only the ICJ can decide whether any reservation is valid.", why:"Other parties can object, and treaty bodies have claimed a role too. People debate who finally decides, but it isn’t only the ICJ."}
     ]},
     {id:"e4u10-l1-x5", type:"spot", q:"A student’s seminar notes on custom. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Custom needs both general state practice and opinio juris.", flag:false, why:"Correct: the two-element test, confirmed by the ILC in 2018."},
+      {t:"Custom needs both general state practice and opinio juris.", flag:false, why:"The student describes the two-element test well. The ILC confirmed it in 2018."},
       " ",
-      {t:"A rule cannot become custom unless the practice has lasted at least a century.", flag:true, why:"Wrong. *North Sea* (1969) said a short period is not a bar if practice is extensive and virtually uniform."},
+      {t:"A rule cannot become custom unless the practice has lasted at least a century.", flag:true, why:"In *North Sea* (1969), the ICJ said that a short period is no obstacle if the practice is extensive and virtually uniform."},
       " ",
-      {t:"A state that objected clearly and consistently from the start may not be bound by a new customary rule.", flag:false, why:"Correct: the persistent objector rule, usually traced to *Anglo-Norwegian Fisheries* (1951), though debated."},
+      {t:"A state that objected clearly and consistently from the start may not be bound by a new customary rule.", flag:false, why:"The student describes the persistent objector rule. It’s usually traced to *Anglo-Norwegian Fisheries* (1951), though it’s debated."},
       " ",
-      {t:"Every breach of a customary rule weakens it, so frequent violations end it.", flag:true, why:"Wrong. *Nicaragua* (1986) held that a breach justified by appeal to the rule’s exceptions tends to confirm the rule."},
+      {t:"Every breach of a customary rule weakens it, so frequent violations end it.", flag:true, why:"In *Nicaragua* (1986), the ICJ held that a state tends to confirm a rule if it breaks it but appeals to the rule’s exceptions."},
       " ",
-      {t:"Custom can exist among a group of states in one region.", flag:false, why:"Correct: regional custom is possible, as the *Asylum* case (1950) discussed, though Colombia failed to prove it."}
+      {t:"Custom can exist among a group of states in one region.", flag:false, why:"Regional custom is possible. The ICJ discussed it in the *Asylum* case (1950), though Colombia failed to prove it there."}
     ]},
     {id:"e4u10-l1-x6", type:"mcq", q:"Why could The Gambia bring a case against Myanmar about the Rohingya when it was not directly harmed?", options:[
-      {t:"The Convention’s duties are owed to all parties (erga omnes partes).", ok:true, why:"Right. So any party has standing. The ICJ accepted this common-interest reasoning in 2020."},
-      {t:"Because genocide is jus cogens, the ICJ automatically has jurisdiction over every case about it.", why:"The Court has said jus cogens does not by itself create jurisdiction (*Armed Activities*, 2006). Jurisdiction here came from the Convention’s Article IX."},
-      {t:"The Security Council referred the case to the ICJ.", why:"The Council did not refer it; states brought it, and the ICJ hears cases between states that consented."},
-      {t:"The Gambia is a neighbor of Myanmar.", why:"The Gambia is in West Africa. Its standing came from the treaty, not geography."}
+      {t:"The Convention’s duties are owed to all parties (erga omnes partes).", ok:true, why:"Any party to the Convention therefore has standing. The ICJ accepted this reasoning about a common interest in 2020."},
+      {t:"Because genocide is jus cogens, the ICJ automatically has jurisdiction over every case about it.", why:"The Court has said that jus cogens doesn’t create jurisdiction by itself (*Armed Activities*, 2006). Here, jurisdiction came from Article IX of the Convention."},
+      {t:"The Security Council referred the case to the ICJ.", why:"The Council didn’t refer the case. States brought it, and the ICJ hears cases between states that have consented."},
+      {t:"The Gambia is a neighbor of Myanmar.", why:"The Gambia is in West Africa, so it isn’t a neighbor. Its standing came from the treaty."}
     ]},
     {id:"e4u10-l1-x7", type:"sort", q:"Is each instrument hard law (binding) or soft law (non-binding)?", buckets:["Hard law","Soft law"], items:[
-      {t:"The Vienna Convention on the Law of Treaties (1969)", b:0, why:"A treaty, binding on its parties."},
-      {t:"The Helsinki Final Act (1975)", b:1, why:"A political commitment by the states at the conference, deliberately not a treaty."},
-      {t:"The UN Guiding Principles on Business and Human Rights (2011)", b:1, why:"Endorsed by the Human Rights Council but not a treaty."},
-      {t:"The Rome Statute of the ICC (1998)", b:0, why:"A treaty, binding on its states parties."},
-      {t:"The 2002 ASEAN–China Declaration on the Conduct of Parties in the South China Sea", b:1, why:"A declaration; the parties have long negotiated a separate code of conduct."},
-      {t:"The UN Convention on the Law of the Sea (1982)", b:0, why:"A treaty with compulsory dispute settlement."}
+      {t:"The Vienna Convention on the Law of Treaties (1969)", b:0, why:"The Vienna Convention is a treaty, so it’s binding on its parties."},
+      {t:"The Helsinki Final Act (1975)", b:1, why:"The states at the conference made a political commitment, and they deliberately didn’t make it a treaty."},
+      {t:"The UN Guiding Principles on Business and Human Rights (2011)", b:1, why:"The Human Rights Council endorsed these principles, but they aren’t a treaty."},
+      {t:"The Rome Statute of the ICC (1998)", b:0, why:"The Rome Statute is a treaty, so it’s binding on its states parties."},
+      {t:"The 2002 ASEAN–China Declaration on the Conduct of Parties in the South China Sea", b:1, why:"This is only a declaration. The parties have long been negotiating a separate code of conduct."},
+      {t:"The UN Convention on the Law of the Sea (1982)", b:0, why:"UNCLOS is a binding treaty, and it includes compulsory dispute settlement."}
     ]},
     {id:"e4u10-l1-x8", type:"explain", q:"Explain the two elements a rule of customary international law needs. Explain why practice without the second element gives only courtesy. Then use the two elements to explain two puzzles. First, why does a state that breaks a rule while claiming one of its exceptions confirm the rule? Second, why is a persistent objector not bound by a new rule?", size:"3–5 sentences", hint:"What states do, and what they believe they are legally bound to do.", model:"Custom needs a general practice and its acceptance as law (opinio juris); the ILC confirmed both elements in 2018. Practice without that belief is only courtesy or habit, and belief without practice is a claim. *North Sea* asked for practice that is extensive and virtually uniform, but *Nicaragua* added that it need not be perfect. So a state that breaks a rule but justifies itself by the rule’s own exceptions confirms the rule, because it still treats it as law. A persistent objector, a state that has clearly objected from the start, is not bound by a new rule, though some scholars doubt the doctrine has much practice behind it.", points:["Names general practice and opinio juris", "Explains that practice without a sense of legal obligation is only courtesy or habit", "Explains the *Nicaragua* point about justifying a breach by the rule’s exceptions", "Explains the persistent objector: clear objection from the start", "Notes the doubt about how much practice supports the doctrine"]}
    ],
@@ -223,53 +223,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u10-l2-x1", type:"sort", q:"Is each statement about **compliance**, **implementation** or **effectiveness**?", buckets:["Compliance","Implementation","Effectiveness"], items:[
-      {t:"A state’s parliament passes a law creating the offense of torture, as a treaty requires.", b:1, why:"Writing the rule into domestic law is implementation."},
-      {t:"A state’s catch stays under its treaty quota this year.", b:0, why:"Behavior matching the rule is compliance."},
-      {t:"Researchers ask whether the ozone layer is recovering because of the Montreal Protocol.", b:2, why:"Whether the rule solved the problem is effectiveness."},
-      {t:"A state reports on time to a treaty committee as required.", b:0, why:"Meeting a procedural obligation is compliance."},
-      {t:"An analyst asks whether emissions would have fallen anyway, without the treaty.", b:2, why:"Comparing with a counterfactual is an effectiveness question."}
+      {t:"A state’s parliament passes a law creating the offense of torture, as a treaty requires.", b:1, why:"The parliament is writing the treaty rule into domestic law, and that’s called implementation."},
+      {t:"A state’s catch stays under its treaty quota this year.", b:0, why:"The state’s behavior matches the rule, so it’s complying."},
+      {t:"Researchers ask whether the ozone layer is recovering because of the Montreal Protocol.", b:2, why:"The researchers want to know whether the rule solved the problem, so they’re asking about effectiveness."},
+      {t:"A state reports on time to a treaty committee as required.", b:0, why:"Reporting on time is a duty under the treaty. A state that meets a procedural duty is complying."},
+      {t:"An analyst asks whether emissions would have fallen anyway, without the treaty.", b:2, why:"The analyst compares reality with what would have happened without the treaty. This counterfactual question is about effectiveness."}
     ]},
     {id:"e4u10-l2-x2", type:"match", q:"Match each work to its argument.", pairs:[
-      ["Chayes & Chayes, *The New Sovereignty* (1995)","Non-compliance comes mainly from ambiguity, capacity and time lags; manage it","The managerial model."],
-      ["Downs, Rocke & Barsoom (1996)","High compliance may reflect shallow treaties; deep cooperation needs enforcement","The selection and depth critique."],
-      ["Franck, *The Power of Legitimacy Among Nations* (1990)","Legitimate rules exert a compliance pull","Determinacy, symbolic validation, coherence, adherence."],
-      ["Koh, “Why Do Nations Obey International Law?” (1997)","Interaction, interpretation and internalization build obedience","Transnational legal process."],
-      ["Goldsmith & Posner, *The Limits of International Law* (2005)","Apparent compliance is mostly explained by interests","Coincidence, coordination, cooperation, coercion."]
+      ["Chayes & Chayes, *The New Sovereignty* (1995)","Non-compliance comes mainly from ambiguity, capacity and time lags; manage it","This argument is known as the managerial model."],
+      ["Downs, Rocke & Barsoom (1996)","High compliance may reflect shallow treaties; deep cooperation needs enforcement","This critique is about selection and depth. States may mostly join treaties that don’t ask much of them."],
+      ["Franck, *The Power of Legitimacy Among Nations* (1990)","Legitimate rules exert a compliance pull","Franck named four indicators of legitimacy: determinacy, symbolic validation, coherence and adherence."],
+      ["Koh, “Why Do Nations Obey International Law?” (1997)","Interaction, interpretation and internalization build obedience","Koh calls this the transnational legal process."],
+      ["Goldsmith & Posner, *The Limits of International Law* (2005)","Apparent compliance is mostly explained by interests","Goldsmith and Posner explain state behavior with four patterns: coincidence, coordination, cooperation and coercion."]
     ]},
     {id:"e4u10-l2-x3", type:"mcq", q:"A small island state misses three reporting deadlines under an environmental treaty. Its ministry has two staff. Which response would the managerial model recommend?", options:[
-      {t:"Technical and financial help to build reporting capacity, with follow-up review.", ok:true, why:"Right. The model sees most non-compliance as a capacity problem, cured by assistance and dialogue."},
-      {t:"Trade sanctions until it reports.", why:"Punishment for a capacity problem is what the managerial model warns against; it may also deepen the problem."},
-      {t:"Expulsion from the treaty.", why:"Removing a willing but under-resourced state defeats the treaty’s aims."},
-      {t:"Nothing: reporting obligations do not matter.", why:"Reporting is central to managerial regimes; it creates transparency."}
+      {t:"Technical and financial help to build reporting capacity, with follow-up review.", ok:true, why:"In this model, most non-compliance is a capacity problem, so states need assistance and dialogue."},
+      {t:"Trade sanctions until it reports.", why:"The managerial model warns against punishing a state that lacks capacity. Sanctions may even make the problem worse."},
+      {t:"Expulsion from the treaty.", why:"The state is willing but has few resources. Removing it would defeat the treaty’s aims."},
+      {t:"Nothing: reporting obligations do not matter.", why:"Reporting is central to managerial regimes, because it creates transparency."}
     ]},
     {id:"e4u10-l2-x4", type:"mcq", q:"Downs, Rocke and Barsoom would be least impressed by which finding?", options:[
-      {t:"A treaty that asks states to keep pollution at current levels has 99% compliance.", ok:true, why:"Yes. A shallow treaty predicts high compliance whether or not law has any effect: the selection problem."},
-      {t:"A treaty that halves emissions is kept by most states that have inspections and penalties.", why:"Deep cooperation sustained by enforcement fits their theory well."},
-      {t:"Compliance falls as a treaty’s demands increase, unless penalties rise too.", why:"That is their prediction, so they would find it interesting, not unimpressive."},
-      {t:"States leave deep treaties that lack enforcement.", why:"Also consistent with their argument."}
+      {t:"A treaty that asks states to keep pollution at current levels has 99% compliance.", ok:true, why:"A shallow treaty will have high compliance whether or not law has any effect. This is the selection problem."},
+      {t:"A treaty that halves emissions is kept by most states that have inspections and penalties.", why:"This finding fits their theory well, because enforcement keeps up deep cooperation here."},
+      {t:"Compliance falls as a treaty’s demands increase, unless penalties rise too.", why:"They predicted this themselves, so they’d find it interesting."},
+      {t:"States leave deep treaties that lack enforcement.", why:"This finding fits their argument too, because they say that deep cooperation needs enforcement."}
     ]},
     {id:"e4u10-l2-x5", type:"order", q:"Put the stages of Koh’s transnational legal process in order.", items:[
-      {t:"Interaction: a state, NGOs and other actors meet in a forum or a court case", why:"The process begins with contact that forces a legal issue into the open."},
-      {t:"Interpretation: a court or body states what the norm means for the case", why:"Interaction produces an authoritative interpretation."},
-      {t:"Internalization: the state’s courts, laws and officials adopt that interpretation", why:"The norm is built into domestic structures."},
-      {t:"Obedience becomes habit, and the next interaction starts from a higher baseline", why:"Repetition deepens compliance: Koh’s distinction between mere compliance and obedience."}
+      {t:"Interaction: a state, NGOs and other actors meet in a forum or a court case", why:"The process begins when the actors meet and a legal issue has to be discussed openly."},
+      {t:"Interpretation: a court or body states what the norm means for the case", why:"The interaction leads to an authoritative interpretation of the norm."},
+      {t:"Internalization: the state’s courts, laws and officials adopt that interpretation", why:"In this stage, the norm becomes part of the state’s own structures."},
+      {t:"Obedience becomes habit, and the next interaction starts from a higher baseline", why:"Compliance gets deeper as the process repeats. Koh distinguishes between mere compliance and obedience."}
     ]},
     {id:"e4u10-l2-x6", type:"sort", q:"Which theory best fits each observation?", buckets:["Managerial","Enforcement","Legitimacy / process","Rational-choice skeptic"], items:[
-      {t:"Countries comply with shipping-lane rules because any agreed lane is better than collisions.", b:3, why:"A coordination case: Goldsmith and Posner say the law adds little beyond a focal point."},
-      {t:"A state’s supreme court starts citing a UN treaty body’s views, and officials change policy.", b:2, why:"Legal internalization in Koh’s sense."},
-      {t:"Compliance with a fishing pact holds only after inspection and quota cuts for cheaters are added.", b:1, why:"Deep cooperation sustained by credible punishment."},
-      {t:"A government falls behind on a treaty because its customs service has no laboratory to test chemicals.", b:0, why:"Capacity, one of the Chayeses’ three sources of non-compliance."}
+      {t:"Countries comply with shipping-lane rules because any agreed lane is better than collisions.", b:3, why:"This is a case of coordination. Goldsmith and Posner say that the law adds little here beyond giving everyone a focal point."},
+      {t:"A state’s supreme court starts citing a UN treaty body’s views, and officials change policy.", b:2, why:"Koh would call this legal internalization."},
+      {t:"Compliance with a fishing pact holds only after inspection and quota cuts for cheaters are added.", b:1, why:"The cooperation is deep, and it only holds because cheaters face credible punishment."},
+      {t:"A government falls behind on a treaty because its customs service has no laboratory to test chemicals.", b:0, why:"The government lacks capacity, which is one of the Chayeses’ three sources of non-compliance."}
     ]},
     {id:"e4u10-l2-x7", type:"spot", q:"Part of an essay on compliance. Tap each claim that **overreaches** the evidence.", ask:"overreaches", parts:[
-      {t:"Most ICJ judgments have been complied with, at least in large part.", flag:false, why:"Supported by studies such as Paulson (2004), with the caveat that some compliance was partial or slow."},
+      {t:"Most ICJ judgments have been complied with, at least in large part.", flag:false, why:"Studies such as Paulson (2004) support this, though some of the compliance was partial or slow."},
       " ",
-      {t:"This proves that international law changes state behavior.", flag:true, why:"Overreach. States that consent to a court may already be willing to comply: a selection effect."},
+      {t:"This proves that international law changes state behavior.", flag:true, why:"The word “proves” goes too far. States that consent to a court may already be willing to comply, which is a selection effect."},
       " ",
-      {t:"The United States did not comply with the 1986 *Nicaragua* judgment.", flag:false, why:"Accurate."},
+      {t:"The United States did not comply with the 1986 *Nicaragua* judgment.", flag:false, why:"The essay is right about this. The United States did not comply with the judgment."},
       " ",
-      {t:"Therefore powerful states never comply with international courts.", flag:true, why:"Overgeneralization from one case. Powerful states comply in many routine cases."},
+      {t:"Therefore powerful states never comply with international courts.", flag:true, why:"The essay generalizes from one case. Powerful states comply in many routine cases."},
       " ",
-      {t:"Domestic courts can shape compliance, as *Medellín v. Texas* (2008) showed.", flag:false, why:"A fair use of the case: the US Supreme Court held the *Avena* judgment was not directly enforceable domestically."}
+      {t:"Domestic courts can shape compliance, as *Medellín v. Texas* (2008) showed.", flag:false, why:"The essay uses the case fairly. The US Supreme Court held that the *Avena* judgment was not directly enforceable domestically."}
     ]},
     {id:"e4u10-l2-x8", type:"explain", q:"Compare the managerial model of Chayes and Chayes with the enforcement critique of Downs, Rocke and Barsoom. What does each say causes violations, and what does each say keeps states complying?", size:"3–5 sentences", hint:"The key word in the critique is “depth”.", model:"Chayes and Chayes argue that states generally tend to comply, and that most violations come from ambiguous treaty language, lack of capacity, or the time big changes take. So the cure is management: reporting, review, technical help and persuasion, as in the Montreal Protocol’s non-compliance procedure and its fund for developing countries’ costs of switching chemicals. Downs, Rocke and Barsoom reply that high compliance may mean little if states sign treaties that ask them to do what they would do anyway. The real test is depth. The more a treaty demands, the stronger the temptation to defect, so deep cooperation needs credible enforcement.", points:["States the managerial view that states tend to comply", "Names the managerial causes of violation: ambiguity, capacity or time lag", "Gives the managerial cure and an example such as the Montreal Protocol", "Explains the selection point: high compliance may reflect shallow treaties", "Explains that deep treaties need credible enforcement"]}
    ],
@@ -367,55 +367,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u10-l3-x1", type:"mcq", q:"Which of these uses of force fits one of the Charter’s two clear exceptions to Article 2(4)?", options:[
-      {t:"Force authorized by the Security Council under Chapter VII.", ok:true, why:"Right. Such resolutions use words like “all necessary measures”. Council authorization is one of the two clear exceptions; self-defense under Article 51 is the other."},
-      {t:"Force approved by a two-thirds vote of the General Assembly.", why:"The Assembly can recommend, including under Uniting for Peace, but it cannot authorize force with binding effect."},
-      {t:"Force by a regional organization without Council approval.", why:"Article 53 says regional enforcement action needs Council authorization."},
-      {t:"Force to recover territory lost in a war decades ago.", why:"No exception covers this. The 1970 Friendly Relations Declaration rejects force to settle territorial disputes."}
+      {t:"Force authorized by the Security Council under Chapter VII.", ok:true, why:"Such resolutions use words like “all necessary measures”. The other clear exception is self-defense under Article 51."},
+      {t:"Force approved by a two-thirds vote of the General Assembly.", why:"The Assembly can recommend measures, also under Uniting for Peace, but it can’t authorize force with binding effect."},
+      {t:"Force by a regional organization without Council approval.", why:"Under Article 53, regional organizations need Council authorization for enforcement action."},
+      {t:"Force to recover territory lost in a war decades ago.", why:"Neither exception covers this. The 1970 Friendly Relations Declaration rejects force as a way to settle territorial disputes."}
     ]},
     {id:"e4u10-l3-x2", type:"match", q:"Match each source to the rule it is used for.", pairs:[
-      ["*Caroline* (1837; Webster 1841)","Necessity that is “instant, overwhelming”","The classic anticipatory self-defense standard."],
-      ["*Nicaragua* (1986)","Only the gravest uses of force are armed attacks","The gravity threshold and the request requirement for collective self-defense."],
-      ["Resolution 487 (1981)","Council condemnation of the Osirak strike","Evidence against preventive self-defense."],
-      ["*Wall* advisory opinion (2004)","Article 51 concerns attacks by one state against another","The narrow reading on non-state actors."],
-      ["South Summit, Havana (2000)","Rejects a “right” of humanitarian intervention","The Group of 77’s position."]
+      ["*Caroline* (1837; Webster 1841)","Necessity that is “instant, overwhelming”","These words are the classic standard for anticipatory self-defense."],
+      ["*Nicaragua* (1986)","Only the gravest uses of force are armed attacks","The ICJ set a gravity threshold here. It also said that a state must ask for help before others can use collective self-defense."],
+      ["Resolution 487 (1981)","Council condemnation of the Osirak strike","Lawyers cite this resolution as evidence against preventive self-defense."],
+      ["*Wall* advisory opinion (2004)","Article 51 concerns attacks by one state against another","The ICJ read Article 51 narrowly here, which matters for attacks by non-state actors."],
+      ["South Summit, Havana (2000)","Rejects a “right” of humanitarian intervention","The Group of 77 stated this position at the summit."]
     ]},
     {id:"e4u10-l3-x3", type:"sort", q:"Place each scenario on the timing spectrum.", buckets:["Attack under way","Imminent attack","Not imminent"], items:[
-      {t:"Missiles from State B are striking State A’s cities.", b:0, why:"An armed attack is occurring: Article 51 applies directly."},
-      {t:"State B’s fleet is sailing toward A with launch orders already issued, according to reliable intelligence.", b:1, why:"An imminent attack: the anticipatory case, judged by the Caroline standard."},
-      {t:"State B might build a weapon in five years that could threaten A.", b:2, why:"A distant, uncertain threat: preventive force, widely rejected without Council approval."},
-      {t:"Troops of State B have crossed A’s border and are advancing.", b:0, why:"An ongoing armed attack."},
-      {t:"State B is enlarging its army but has made no threat.", b:2, why:"A capability, not an imminent attack."}
+      {t:"Missiles from State B are striking State A’s cities.", b:0, why:"An armed attack is already happening, so Article 51 applies directly."},
+      {t:"State B’s fleet is sailing toward A with launch orders already issued, according to reliable intelligence.", b:1, why:"The attack is about to happen, so this is a case of anticipatory self-defense. Lawyers would judge it by the Caroline standard."},
+      {t:"State B might build a weapon in five years that could threaten A.", b:2, why:"The threat is distant and uncertain. Using force now would be preventive, and that’s widely rejected without Council approval."},
+      {t:"Troops of State B have crossed A’s border and are advancing.", b:0, why:"The troops have already crossed the border, so the armed attack is under way."},
+      {t:"State B is enlarging its army but has made no threat.", b:2, why:"A larger army gives State B a capability, but it doesn’t mean that an attack is imminent."}
     ]},
     {id:"e4u10-l3-x4", type:"mcq", q:"An armed group based in State C launches attacks across the border into State D. C’s government condemns the group but has no control over that region. D strikes the group in C without C’s consent. Which argument is D most likely to make?", options:[
-      {t:"That C is “unwilling or unable” to stop the threat.", ok:true, why:"Right. D would claim it may act in self-defense on C’s territory. This is the doctrine invoked by the United States and some partners in Syria from 2014; it is contested."},
-      {t:"That the ICJ’s *Wall* opinion clearly allows it.", why:"The *Wall* opinion pointed the other way, describing Article 51 as about attacks by one state against another."},
-      {t:"That humanitarian intervention is clearly lawful here.", why:"The case is about self-defense against attacks, not protecting a population, and there is no agreed humanitarian right."},
-      {t:"That C consented.", why:"The scenario says C did not consent."}
+      {t:"That C is “unwilling or unable” to stop the threat.", ok:true, why:"D would claim that it may act in self-defense on C’s territory. The United States and some partners invoked this doctrine in Syria from 2014, but it’s contested."},
+      {t:"That the ICJ’s *Wall* opinion clearly allows it.", why:"The *Wall* opinion points the other way. It describes Article 51 as being about attacks by one state against another."},
+      {t:"That humanitarian intervention is clearly lawful here.", why:"D wants to defend itself against attacks, not to protect a population. There’s also no agreed right of humanitarian intervention."},
+      {t:"That C consented.", why:"The question says that D acted without C’s consent."}
     ]},
     {id:"e4u10-l3-x5", type:"spot", q:"A draft paragraph on humanitarian intervention. Tap each sentence that is **inaccurate or one-sided**.", ask:"inaccurate or one-sided", parts:[
-      {t:"India (1971), Vietnam (1978–79) and Tanzania (1979) all ended abusive governments by force.", flag:false, why:"Accurate as a description of outcomes."},
+      {t:"India (1971), Vietnam (1978–79) and Tanzania (1979) all ended abusive governments by force.", flag:false, why:"The sentence only describes how the interventions ended, and it’s accurate about that."},
       " ",
-      {t:"Each government openly claimed a legal right of humanitarian intervention.", flag:true, why:"Inaccurate. Each relied mainly on self-defense, which is why these cases are weak precedents for a humanitarian right."},
+      {t:"Each government openly claimed a legal right of humanitarian intervention.", flag:true, why:"Each government relied mainly on self-defense. So these cases are weak precedents for a humanitarian right."},
       " ",
-      {t:"The United Kingdom has argued that a limited right exists under strict conditions.", flag:false, why:"Accurate: its 2018 legal position on Syria."},
+      {t:"The United Kingdom has argued that a limited right exists under strict conditions.", flag:false, why:"The United Kingdom set out this position in 2018, in its legal position on Syria."},
       " ",
-      {t:"The Group of 77 rejected a “right” of humanitarian intervention in 2000.", flag:false, why:"Accurate: paragraph 54 of the Havana Declaration."},
+      {t:"The Group of 77 rejected a “right” of humanitarian intervention in 2000.", flag:false, why:"The Group of 77 said this in paragraph 54 of the Havana Declaration."},
       " ",
-      {t:"Today every state accepts that humanitarian intervention without the Council is lawful.", flag:true, why:"Inaccurate. Most states, including the large Group of 77, reject such a right; it is deeply contested."}
+      {t:"Today every state accepts that humanitarian intervention without the Council is lawful.", flag:true, why:"Most states reject such a right, including the large Group of 77. It’s deeply contested."}
     ]},
     {id:"e4u10-l3-x6", type:"mcq", q:"Which sentence describes Iraq 2003 most neutrally for a seminar paper?", options:[
-      {t:"Coalition states said earlier resolutions sufficed; others said not.", ok:true, why:"Yes. The US, UK and Australia argued that earlier resolutions authorized force. France, Germany, Russia and others argued they did not. Annan later said the war was not in conformity with the Charter. The summary attributes each position and the Secretary-General’s view, and uses no adjectives to argue."},
-      {t:"The illegal invasion of Iraq was condemned by everyone.", why:"It asserts a conclusion and overstates agreement; several governments argued it was lawful."},
-      {t:"The coalition clearly had Council authorization under Resolution 1441.", why:"That was one side’s argument, strongly disputed; 1441 did not expressly authorize force."},
-      {t:"International law had nothing to say about Iraq in 2003.", why:"Governments argued at length in legal terms; the debate shows law shaping justification."}
+      {t:"Coalition states said earlier resolutions sufficed; others said not.", ok:true, why:"The US, UK and Australia argued that earlier resolutions authorized force. France, Germany, Russia and others argued that they didn’t. Annan later said that the war was not in conformity with the Charter. The sentence says who held which view, and it uses no loaded adjectives."},
+      {t:"The illegal invasion of Iraq was condemned by everyone.", why:"The sentence states a conclusion as a fact and exaggerates how much people agreed. Several governments argued that the war was lawful."},
+      {t:"The coalition clearly had Council authorization under Resolution 1441.", why:"Only one side argued this, and others strongly disputed it. Resolution 1441 did not expressly authorize force."},
+      {t:"International law had nothing to say about Iraq in 2003.", why:"Governments argued at length in legal terms. The debate shows that law shapes how states justify what they do."}
     ]},
     {id:"e4u10-l3-x7", type:"order", q:"Put these events in the right order.", items:[
-      {t:"The Caroline incident on the Niagara River", why:"1837, with Webster’s formula following in 1841."},
-      {t:"The UN Charter signed in San Francisco", why:"June 26, 1945."},
-      {t:"Franck asks “Who Killed Article 2(4)?”", why:"1970, followed by Henkin’s reply in 1971."},
-      {t:"The Security Council condemns the Osirak strike", why:"Resolution 487, June 1981."},
-      {t:"The ICJ decides *Nicaragua v. United States* on the merits", why:"June 27, 1986."},
-      {t:"The ICC gains jurisdiction over the crime of aggression", why:"July 17, 2018."}
+      {t:"The Caroline incident on the Niagara River", why:"The incident happened in 1837, and Webster’s formula followed in 1841."},
+      {t:"The UN Charter signed in San Francisco", why:"The Charter was signed on June 26, 1945."},
+      {t:"Franck asks “Who Killed Article 2(4)?”", why:"Franck asked this in 1970, and Henkin replied in 1971."},
+      {t:"The Security Council condemns the Osirak strike", why:"The Council condemned the strike in Resolution 487, in June 1981."},
+      {t:"The ICJ decides *Nicaragua v. United States* on the merits", why:"The ICJ gave its judgment on June 27, 1986."},
+      {t:"The ICC gains jurisdiction over the crime of aggression", why:"The ICC has had this jurisdiction since July 17, 2018."}
     ]},
     {id:"e4u10-l3-x8", type:"explain", q:"Explain the difference between anticipatory and preventive self-defense. Explain why international lawyers treat them so differently. Use the 1981 Osirak strike or the 2002 US security strategy as an example.", size:"3–5 sentences", hint:"Must a state wait to be hit? How close must the threat be?", model:"Article 51 allows self-defense “if an armed attack occurs”, so the hard question is whether a state must wait to be hit. Anticipatory self-defense acts against an imminent attack. Many states and scholars accept it, using the *Caroline* standard of a necessity that is “instant, overwhelming”. Preventive force acts against a threat that isn’t imminent, and it is widely rejected: the Security Council unanimously condemned Israel’s 1981 strike on Iraq’s Osirak reactor. US officials called their 2002 doctrine “pre-emption”, but many lawyers call it preventive. The UN High-level Panel (2004) suggested acting alone only against imminent threats and taking others to the Council.", points:["Defines anticipatory self-defense as acting against an imminent attack", "Mentions the *Caroline* standard", "Defines preventive force as acting against a threat that isn’t imminent, and says it is widely rejected", "Uses Osirak or the 2002 strategy as an example", "Notes the vocabulary problem with “pre-emption” or the High-level Panel’s middle line"]}
    ],
@@ -502,53 +502,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u10-l4-x1", type:"match", q:"Match each zone to the main right it gives the coastal state.", pairs:[
-      ["Territorial sea (12 nm)","Sovereignty, subject to innocent passage","The nearest belt of sea is almost like land territory."],
-      ["Contiguous zone (24 nm)","Enforcing customs, fiscal, immigration and health laws","A policing zone, not sovereignty."],
-      ["Exclusive economic zone (200 nm)","Sovereign rights over living and non-living resources","Others keep navigation and overflight."],
-      ["Continental shelf","Rights over the seabed and subsoil","Can reach beyond 200 nm where the margin extends."],
-      ["High seas","None: open to all states","Freedoms of navigation, fishing and research, within rules."]
+      ["Territorial sea (12 nm)","Sovereignty, subject to innocent passage","The territorial sea is the belt nearest to the coast, and the law treats it almost like land territory."],
+      ["Contiguous zone (24 nm)","Enforcing customs, fiscal, immigration and health laws","The coastal state can police this zone, but it doesn’t have sovereignty over it."],
+      ["Exclusive economic zone (200 nm)","Sovereign rights over living and non-living resources","Other states keep the freedoms of navigation and overflight in this zone."],
+      ["Continental shelf","Rights over the seabed and subsoil","The shelf can reach beyond 200 nm where the continental margin extends that far."],
+      ["High seas","None: open to all states","All states have freedoms of navigation, fishing and research here, within certain rules."]
     ]},
-    {id:"e4u10-l4-x2", type:"number", q:"Two coasts face each other 300 nautical miles apart. If the boundary between their EEZs follows the median line, how far does each state’s EEZ extend from its coast?", answer:150, tol:0, unit:"nautical miles", why:"Each could claim 200 nm, but the claims overlap. A median line puts the boundary halfway: 300 ÷ 2 = 150 nm each. Courts often start from such a provisional line and then adjust it for relevant circumstances.", wrongs:[
-      {v:200, tol:0, why:"200 nm is the maximum EEZ, but the two claims overlap here, so neither can have the full 200 nm."},
-      {v:100, tol:0, why:"That is 300 − 200: one state taking its full 200 nm. A median line divides the distance equally."},
-      {v:300, tol:0, why:"That is the whole distance between the coasts, not one state’s share."}
+    {id:"e4u10-l4-x2", type:"number", q:"Two coasts face each other 300 nautical miles apart. If the boundary between their EEZs follows the median line, how far does each state’s EEZ extend from its coast?", answer:150, tol:0, unit:"nautical miles", why:"Each state could claim 200 nm, but the claims overlap. A median line puts the boundary halfway: 300 ÷ 2 = 150 nm each. Courts often start from such a provisional line and then adjust it for relevant circumstances.", wrongs:[
+      {v:200, tol:0, why:"An EEZ can reach 200 nm at most, but the two claims overlap here. Neither state can have the full 200 nm."},
+      {v:100, tol:0, why:"You calculated 300 − 200, as if one state could take its full 200 nm. A median line divides the distance equally."},
+      {v:300, tol:0, why:"300 nm is the whole distance between the coasts. The question asks for one state’s share."}
     ], hint2:"The median line is halfway between the two coasts."},
     {id:"e4u10-l4-x3", type:"sort", q:"Under Article 121 and the arbitration’s reading of it, what does each feature generate?", buckets:["Full zones (EEZ and shelf)","Territorial sea only","No zones of its own"], items:[
-      {t:"A large island with towns, farms and an economy of its own", b:0, why:"A full island under Article 121(2)."},
-      {t:"A bare high-tide rock that cannot sustain human habitation or economic life", b:1, why:"Article 121(3): a rock gets 12 nm only."},
-      {t:"A reef visible only at low tide, far from any other land", b:2, why:"A low-tide elevation outside any territorial sea generates no territorial sea of its own."},
-      {t:"Itu Aba, as classified by the 2016 tribunal", b:1, why:"The tribunal found it was legally a rock, despite its size and a garrison. The authorities in Taiwan, which administer it, and China rejected that finding."},
-      {t:"Mischief Reef in its natural state, as found by the tribunal", b:2, why:"A low-tide elevation; artificial building does not change its legal status."}
+      {t:"A large island with towns, farms and an economy of its own", b:0, why:"This is a full island under Article 121(2), so it has all the zones."},
+      {t:"A bare high-tide rock that cannot sustain human habitation or economic life", b:1, why:"Under Article 121(3), a rock like this gets only 12 nm."},
+      {t:"A reef visible only at low tide, far from any other land", b:2, why:"The reef is a low-tide elevation. Outside any territorial sea, it doesn’t generate a territorial sea of its own."},
+      {t:"Itu Aba, as classified by the 2016 tribunal", b:1, why:"The tribunal found that Itu Aba was legally a rock, despite its size and a garrison. The authorities in Taiwan, which administer it, and China rejected that finding."},
+      {t:"Mischief Reef in its natural state, as found by the tribunal", b:2, why:"The tribunal found that it was a low-tide elevation. Building on it doesn’t change its legal status."}
     ]},
     {id:"e4u10-l4-x4", type:"mcq", q:"What did the 2016 South China Sea award **not** decide?", options:[
-      {t:"Which state has sovereignty over the Spratly features.", ok:true, why:"Right. The tribunal said deciding sovereignty over land was outside its task; it ruled on maritime entitlements and conduct."},
-      {t:"Whether China had historic rights to resources within the nine-dash line beyond UNCLOS.", why:"It did decide this: it found no legal basis for such rights."},
-      {t:"Whether the high-tide Spratly features generate an EEZ.", why:"It did decide this: it found they are rocks with no EEZ."},
-      {t:"Whether island-building harmed the marine environment.", why:"It did decide this: it found severe harm to coral reefs."}
+      {t:"Which state has sovereignty over the Spratly features.", ok:true, why:"The tribunal said that sovereignty over land was outside its task. It ruled on maritime entitlements and conduct."},
+      {t:"Whether China had historic rights to resources within the nine-dash line beyond UNCLOS.", why:"The tribunal did decide this. It found no legal basis for such rights."},
+      {t:"Whether the high-tide Spratly features generate an EEZ.", why:"The tribunal did decide this. It found that they’re rocks with no EEZ."},
+      {t:"Whether island-building harmed the marine environment.", why:"The tribunal did decide this. It found severe harm to coral reefs."}
     ]},
     {id:"e4u10-l4-x5", type:"spot", q:"A practice news paragraph on the arbitration. Tap each sentence that is **inaccurate or not neutral**.", ask:"inaccurate or not neutral", parts:[
-      {t:"In 2016 an arbitral tribunal under UNCLOS ruled on a case brought by the Philippines.", flag:false, why:"Accurate and neutral."},
+      {t:"In 2016 an arbitral tribunal under UNCLOS ruled on a case brought by the Philippines.", flag:false, why:"The sentence gives the facts and doesn’t take a side."},
       " ",
-      {t:"The tribunal awarded the Spratly Islands to the Philippines.", flag:true, why:"Inaccurate. It made no ruling on sovereignty over any feature."},
+      {t:"The tribunal awarded the Spratly Islands to the Philippines.", flag:true, why:"The tribunal didn’t rule on sovereignty over any feature."},
       " ",
-      {t:"China said the award was null and void and did not take part in the proceedings.", flag:false, why:"Accurate attribution of China’s position."},
+      {t:"China said the award was null and void and did not take part in the proceedings.", flag:false, why:"The sentence makes clear that this is China’s position, so it’s accurate and neutral."},
       " ",
-      {t:"China’s rejection proves that international law is meaningless.", flag:true, why:"An opinion presented as fact, and an overgeneralization. Writers can argue this, but must attribute and support it."},
+      {t:"China’s rejection proves that international law is meaningless.", flag:true, why:"The sentence presents an opinion as a fact, and it generalizes too much. Writers can argue this, but they must say whose view it is and support it."},
       " ",
-      {t:"The Philippines says the award is final and binding under Article 296 of UNCLOS.", flag:false, why:"Accurate attribution."}
+      {t:"The Philippines says the award is final and binding under Article 296 of UNCLOS.", flag:false, why:"The sentence makes clear that this is the Philippines’ position, so it’s accurate and neutral."}
     ]},
     {id:"e4u10-l4-x6", type:"match", q:"Match each territorial case to the idea it is best known for.", pairs:[
-      ["*Island of Palmas* (1928)","Discovery gives only inchoate title; continuous display of authority wins","Max Huber’s classic award."],
-      ["*Temple of Preah Vihear* (1962)","Acceptance of a map by conduct","Thailand’s acquiescence."],
-      ["*Ligitan and Sipadan* (2002)","Effectivités: acts of administration","Turtle-egg licensing and lighthouses helped Malaysia."],
-      ["*Burkina Faso/Mali* (1986)","Uti possidetis as a general principle","Colonial boundaries become international ones."],
-      ["*Western Sahara* (1975)","Inhabited land was not terra nullius","A blow to a colonial doctrine."]
+      ["*Island of Palmas* (1928)","Discovery gives only inchoate title; continuous display of authority wins","Max Huber decided this in his classic award."],
+      ["*Temple of Preah Vihear* (1962)","Acceptance of a map by conduct","The Court found that Thailand had accepted the map by not protesting. Lawyers call this acquiescence."],
+      ["*Ligitan and Sipadan* (2002)","Effectivités: acts of administration","Malaysia had licensed the collection of turtle eggs and run lighthouses there, and that helped its case."],
+      ["*Burkina Faso/Mali* (1986)","Uti possidetis as a general principle","Under this principle, colonial boundaries become international ones."],
+      ["*Western Sahara* (1975)","Inhabited land was not terra nullius","The opinion was a blow to a colonial doctrine that had treated such land as belonging to nobody."]
     ]},
     {id:"e4u10-l4-x7", type:"mcq", q:"Why have several Northeast Asian territorial disputes never been decided by the ICJ?", options:[
-      {t:"The ICJ can hear a case only if both states have consented to its jurisdiction, and they have not.", ok:true, why:"Right. Consent is the foundation of the Court’s jurisdiction, through special agreement, a treaty clause or the optional clause."},
-      {t:"The ICJ is not allowed to hear cases about islands.", why:"It has decided many island cases, including *Pedra Branca* and *Ligitan and Sipadan*."},
-      {t:"Asian states are not members of the ICJ.", why:"All UN members are parties to the ICJ Statute; the issue is consent to a specific case."},
-      {t:"The Security Council has banned such cases.", why:"There is no such ban."}
+      {t:"The ICJ can hear a case only if both states have consented to its jurisdiction, and they have not.", ok:true, why:"The Court’s jurisdiction rests on consent. States can give it through a special agreement, a treaty clause or the optional clause."},
+      {t:"The ICJ is not allowed to hear cases about islands.", why:"The ICJ has decided many island cases, including *Pedra Branca* and *Ligitan and Sipadan*."},
+      {t:"Asian states are not members of the ICJ.", why:"All UN members are parties to the ICJ Statute, so Asian states are too. But they still have to consent to a specific case."},
+      {t:"The Security Council has banned such cases.", why:"The Security Council hasn’t banned such cases."}
     ]},
     {id:"e4u10-l4-x8", type:"explain", q:"Explain why a tiny feature at sea can matter so much under UNCLOS. Use the difference between an island, a rock and a low-tide elevation, and the disagreement over Okinotorishima.", size:"3–5 sentences", hint:"Maritime zones are measured from land.", model:"Maritime zones are measured from land, so a tiny feature can generate a huge area of sea. Under Article 121, land naturally above water at high tide is an island and gets full zones, including a 200 nm EEZ and shelf. But a rock that can’t sustain human habitation or economic life of its own gets only a 12 nm territorial sea. A low-tide elevation has no territorial sea of its own unless it lies within the territorial sea of other land. So classification decides control of fish, oil and seabed minerals. Japan treats Okinotorishima as an island with an EEZ; China and South Korea argue it is a rock.", points:["Explains that zones are measured from land", "Says an island gets full zones, including an EEZ", "Says a rock gets only a 12 nm territorial sea, using the habitation and economic life test", "Says a low-tide elevation generates no territorial sea of its own", "States both positions on Okinotorishima without taking sides"]}
    ],
@@ -640,53 +640,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u10-l5-x1", type:"order", q:"Put these institutions in the order they were created.", items:[
-      {t:"International Military Tribunal at Nuremberg", why:"Created by the London Charter of August 1945."},
-      {t:"International Military Tribunal for the Far East (Tokyo)", why:"Established in January 1946."},
-      {t:"International Criminal Tribunal for the former Yugoslavia", why:"Security Council Resolution 827, May 1993."},
-      {t:"International Criminal Tribunal for Rwanda", why:"Resolution 955, November 1994."},
-      {t:"International Criminal Court", why:"Rome Statute adopted 1998; in force July 1, 2002."},
-      {t:"Extraordinary African Chambers in Senegal", why:"Set up in 2013 to try Hissène Habré."}
+      {t:"International Military Tribunal at Nuremberg", why:"The London Charter of August 1945 created the Nuremberg tribunal."},
+      {t:"International Military Tribunal for the Far East (Tokyo)", why:"The Tokyo tribunal was established in January 1946."},
+      {t:"International Criminal Tribunal for the former Yugoslavia", why:"The Security Council created this tribunal with Resolution 827, in May 1993."},
+      {t:"International Criminal Tribunal for Rwanda", why:"The Security Council created this tribunal with Resolution 955, in November 1994."},
+      {t:"International Criminal Court", why:"The Rome Statute was adopted in 1998 and came into force on July 1, 2002."},
+      {t:"Extraordinary African Chambers in Senegal", why:"The Chambers were set up in 2013 to try Hissène Habré."}
     ]},
     {id:"e4u10-l5-x2", type:"mcq", q:"State X is not a party to the Rome Statute. Its soldiers are accused of war crimes on the territory of State Y, which is a party. Can the ICC act?", options:[
-      {t:"Yes: the crimes occurred on a state party’s territory, which meets Article 12, subject to complementarity.", ok:true, why:"Right. Territorial jurisdiction covers nationals of non-parties; that is the basis of the Myanmar/Bangladesh and other situations."},
-      {t:"No: the ICC can never try nationals of non-parties.", why:"It can, if the crime is on a state party’s territory or the Council refers. That is exactly why non-parties object."},
-      {t:"Only if State X consents.", why:"X’s consent is not required where Y’s territory provides jurisdiction."},
-      {t:"Only if the ICJ first finds State X responsible.", why:"The ICC and ICJ are separate; neither depends on the other."}
+      {t:"Yes: the crimes occurred on a state party’s territory, which meets Article 12, subject to complementarity.", ok:true, why:"Territorial jurisdiction covers nationals of non-parties too. The Myanmar/Bangladesh situation and others are based on this."},
+      {t:"No: the ICC can never try nationals of non-parties.", why:"The ICC can try them if the crime happened on a state party’s territory or if the Council refers the situation. Non-parties object to this rule for that reason."},
+      {t:"Only if State X consents.", why:"Y’s territory already gives the ICC jurisdiction, so X doesn’t have to consent."},
+      {t:"Only if the ICJ first finds State X responsible.", why:"The ICC and the ICJ are separate courts, and neither depends on the other."}
     ]},
     {id:"e4u10-l5-x3", type:"number", q:"Under Article 127 of the Rome Statute, a withdrawal takes effect one year after the UN Secretary-General receives notice. If a state gives notice on July 24, 2026, in which year does its withdrawal take effect?", answer:2027, tol:0, unit:"", why:"One year after July 24, 2026, is July 24, 2027. Until then the state remains a party, and the Court keeps jurisdiction over crimes committed while it was a party.", wrongs:[
-      {v:2026, tol:0, why:"Notice does not take effect immediately: there is a one-year delay."},
-      {v:2028, tol:0, why:"That would be two years; Article 127 provides one year."}
+      {v:2026, tol:0, why:"A notice doesn’t take effect immediately. There’s a one-year delay."},
+      {v:2028, tol:0, why:"You’ve counted two years, but Article 127 says one year."}
     ], hint2:"Add one year to the date of notice."},
     {id:"e4u10-l5-x4", type:"match", q:"Match each judgment to what it established.", pairs:[
-      ["*Tadić* (ICTY, 1995)","War crimes can occur in internal armed conflicts","A key jurisdiction decision."],
-      ["*Akayesu* (ICTR, 1998)","First international genocide conviction; rape can be genocide","A landmark for feminist lawyers."],
-      ["*Pinochet* (House of Lords, 1999)","No immunity from extradition for torture","Universal jurisdiction in a national court."],
-      ["*Habré* (Extraordinary African Chambers, 2016)","A former head of state convicted by an AU-backed court","An African-led hybrid model."],
-      ["*Ongwen* (ICC, 2021)","Conviction of a former child soldier turned commander, including for forced pregnancy","A hard case about victims who become perpetrators."]
+      ["*Tadić* (ICTY, 1995)","War crimes can occur in internal armed conflicts","The ICTY settled this in a key decision about its jurisdiction."],
+      ["*Akayesu* (ICTR, 1998)","First international genocide conviction; rape can be genocide","The judgment was a landmark for feminist lawyers."],
+      ["*Pinochet* (House of Lords, 1999)","No immunity from extradition for torture","The case shows how a national court can use universal jurisdiction."],
+      ["*Habré* (Extraordinary African Chambers, 2016)","A former head of state convicted by an AU-backed court","The case is an example of a hybrid court led by Africans."],
+      ["*Ongwen* (ICC, 2021)","Conviction of a former child soldier turned commander, including for forced pregnancy","The case was hard because Ongwen had been a victim himself before he became a perpetrator."]
     ]},
     {id:"e4u10-l5-x5", type:"sort", q:"Which approach does each argument come from?", buckets:["TWAIL","Feminist","Rational-choice skeptic"], items:[
-      {t:"International law was formed through a “dynamic of difference” between “civilized” and “uncivilized” peoples.", b:0, why:"Anghie’s central argument."},
-      {t:"Treating violence in the home as “private” left much harm to women outside international law’s concern.", b:1, why:"The critique of the public/private divide."},
-      {t:"States support international courts only when it suits their interests.", b:2, why:"The Goldsmith and Posner style of argument from Lesson 2."},
-      {t:"The same institutions that once ranked peoples now prosecute mostly leaders from the Global South.", b:0, why:"A TWAIL critique of selectivity."},
-      {t:"A focus on prosecuting sexual violence can crowd out other harms and remedies.", b:1, why:"Engle’s internal feminist critique (2020)."}
+      {t:"International law was formed through a “dynamic of difference” between “civilized” and “uncivilized” peoples.", b:0, why:"This is Anghie’s central argument."},
+      {t:"Treating violence in the home as “private” left much harm to women outside international law’s concern.", b:1, why:"Feminist scholars criticize this divide between public and private."},
+      {t:"States support international courts only when it suits their interests.", b:2, why:"Goldsmith and Posner argue in this way in Lesson 2."},
+      {t:"The same institutions that once ranked peoples now prosecute mostly leaders from the Global South.", b:0, why:"TWAIL scholars criticize the courts for choosing their cases selectively."},
+      {t:"A focus on prosecuting sexual violence can crowd out other harms and remedies.", b:1, why:"Engle made this critique in 2020, from inside feminism."}
     ]},
     {id:"e4u10-l5-x6", type:"spot", q:"A blog post about the ICC. Tap each sentence that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"The ICC is an independent court created by a treaty, not a UN organ.", flag:false, why:"Accurate: it was created by the Rome Statute and has its own Assembly of States Parties."},
+      {t:"The ICC is an independent court created by a treaty, not a UN organ.", flag:false, why:"The Rome Statute created the Court, and it has its own Assembly of States Parties."},
       " ",
-      {t:"The Security Council can refer situations to the Court and can defer investigations for 12 months.", flag:false, why:"Accurate: Articles 13(b) and 16."},
+      {t:"The Security Council can refer situations to the Court and can defer investigations for 12 months.", flag:false, why:"These powers come from Articles 13(b) and 16."},
       " ",
-      {t:"Once a state withdraws, the Court loses jurisdiction over everything that happened there.", flag:true, why:"Inaccurate. The Court keeps jurisdiction over crimes committed while the state was a party, as the Duterte case shows."},
+      {t:"Once a state withdraws, the Court loses jurisdiction over everything that happened there.", flag:true, why:"The Court keeps jurisdiction over crimes committed while the state was a party, as the Duterte case shows."},
       " ",
-      {t:"Every case the Court has opened was started by the Prosecutor against African governments’ wishes.", flag:true, why:"Inaccurate. Several African situations were referred by the governments concerned, for example Uganda and the Democratic Republic of the Congo."},
+      {t:"Every case the Court has opened was started by the Prosecutor against African governments’ wishes.", flag:true, why:"Some African governments referred situations to the Court themselves, for example Uganda and the Democratic Republic of the Congo."},
       " ",
-      {t:"The Court has no police and depends on states to make arrests.", flag:false, why:"Accurate."}
+      {t:"The Court has no police and depends on states to make arrests.", flag:false, why:"The post is right about this. The Court needs states to make arrests for it."}
     ]},
     {id:"e4u10-l5-x7", type:"mcq", q:"Which statement about the ECCC in Cambodia is most balanced?", options:[
-      {t:"It drew public interest but was slow, costly and criticized.", ok:true, why:"Yes. It drew large public attendance and built a lasting archive, but convicted only three people and faced allegations of political interference. It states both supporters’ and critics’ main points."},
-      {t:"It was a complete failure that achieved nothing.", why:"One-sided: it convicted senior leaders, including for genocide, and reached the public widely."},
-      {t:"It was a purely international court with no Cambodian judges.", why:"Inaccurate: it was a hybrid court with Cambodian and international judges."},
-      {t:"It tried hundreds of Khmer Rouge officials.", why:"Inaccurate: only three people were convicted."}
+      {t:"It drew public interest but was slow, costly and criticized.", ok:true, why:"The court drew large public attendance and built a lasting archive. But it convicted only three people and faced allegations of political interference. The statement gives the main points of both supporters and critics."},
+      {t:"It was a complete failure that achieved nothing.", why:"The statement is one-sided. The court convicted senior leaders, including for genocide, and it reached many people."},
+      {t:"It was a purely international court with no Cambodian judges.", why:"The ECCC was a hybrid court with both Cambodian and international judges."},
+      {t:"It tried hundreds of Khmer Rouge officials.", why:"The court convicted only three people."}
     ]},
     {id:"e4u10-l5-x8", type:"explain", q:"Myanmar has not joined the Rome Statute, yet in 2018 ICC judges held that the Court could act on deportations of Rohingya into Bangladesh. Explain why, and why this kind of jurisdiction is controversial.", size:"3–4 sentences", hint:"Look at Article 12: territory or nationality.", model:"Unless the Security Council refers a situation, Article 12 lets the ICC act if a crime happens on a state party’s territory or is committed by a party’s national. The 2018 decision is an example of the territorial rule: the deportations were from Myanmar, which is not a party, into Bangladesh, which is. That rule lets the Court reach nationals of states that haven’t joined. The United States, Russia, Israel and others argue that this threatens the sovereignty of states that never accepted the Court. Defenders reply that territorial jurisdiction is ordinary in criminal law. Even so, under complementarity, a genuine national investigation would take priority.", points:["Explains the Article 12 preconditions: territory or nationality", "Links the decision to the territorial rule, with Bangladesh as a state party", "Gives the sovereignty objection, attributed to the states that make it", "Gives the defenders’ reply", "Mentions complementarity"]}
    ],
@@ -722,65 +722,65 @@ ICA.addUnit({
   checkpoint:["e4u10-q02","e4u10-q05","e4u10-q08","e4u10-q12","e4u10-q15","e4u10-q20","e4u10-q23","e4u10-q27","e4u10-q31","e4u10-q35","e4u10-q39","e4u10-q43"],
   cpBank:[
    {id:"e4u10-cp01", lesson:"e4u10-l1", level:1, q:"A new agreement is legally binding and sets exact numerical limits, but it creates no court or panel to interpret it. In the legalization framework of Abbott and colleagues, how would you describe it?", options:[
-     {t:"Soft law, because it has no court", why:"Soft law means non-binding. This agreement is binding; lacking a court affects only one dimension."},
-     {t:"High obligation, high precision, low delegation", ok:true, why:"Right. Legalization has three dimensions: obligation (binding), precision (exact) and delegation (third parties interpret and apply). This agreement scores high, high and low."},
-     {t:"High delegation, because the states apply it themselves", why:"Delegation means handing interpretation to third parties such as courts. States applying it themselves is low delegation."},
-     {t:"Jus cogens, because it is binding and precise", why:"Jus cogens are a few peremptory norms, such as the ban on genocide, that no treaty can override. Being binding and precise doesn’t make a rule peremptory."}]},
+     {t:"Soft law, because it has no court", why:"Soft law isn’t binding, but this agreement is. The missing court affects only one of the three dimensions."},
+     {t:"High obligation, high precision, low delegation", ok:true, why:"Legalization has three dimensions: obligation (is it binding?), precision (is it exact?) and delegation (do third parties interpret and apply it?). This agreement is high on the first two and low on the third."},
+     {t:"High delegation, because the states apply it themselves", why:"Delegation means letting third parties, such as courts, interpret the rules. If states apply the rules themselves, delegation is low."},
+     {t:"Jus cogens, because it is binding and precise", why:"Jus cogens norms are a few peremptory norms, such as the ban on genocide, that no treaty can override. A rule can be binding and precise without being peremptory."}]},
    {id:"e4u10-cp02", lesson:"e4u10-l1", level:2, q:"After months of a crushing trade embargo, a small state signs a treaty giving fishing rights to the state that imposed the embargo. Later it claims the treaty is void under Article 52 of the VCLT. What is the best assessment?", options:[
-     {t:"The treaty is void, because Article 52 covers all coercion, including economic pressure of this kind", why:"Article 52 covers the threat or use of force. States that tried to add economic pressure failed."},
-     {t:"The treaty is void, because all unequal treaties were annulled in 1969", why:"The Vienna Convention annulled no existing treaties. It set rules for treaties, mostly applied to later ones."},
-     {t:"The treaty is valid only if the small state’s parliament approves it a second time", why:"Article 27 says a state can’t use its own law to escape an obligation. Domestic approval doesn’t decide validity here."},
-     {t:"The claim will probably fail: Article 52 covers force, and economic pressure was left out", ok:true, why:"Right. At Vienna, states from Asia, Africa and Latin America won only a non-binding declaration condemning economic and political coercion."}]},
+     {t:"The treaty is void, because Article 52 covers all coercion, including economic pressure of this kind", why:"Article 52 covers the threat or use of force. Some states tried to add economic pressure, but they failed."},
+     {t:"The treaty is void, because all unequal treaties were annulled in 1969", why:"The Vienna Convention didn’t annul any existing treaties. It set rules for treaties, and they mostly applied to later ones."},
+     {t:"The treaty is valid only if the small state’s parliament approves it a second time", why:"Article 27 says that a state can’t use its own law to escape an obligation. Domestic approval doesn’t decide whether this treaty is valid."},
+     {t:"The claim will probably fail: Article 52 covers force, and economic pressure was left out", ok:true, why:"At Vienna, states from Asia, Africa and Latin America won only a non-binding declaration that condemned economic and political coercion."}]},
    {id:"e4u10-cp03", lesson:"e4u10-l1", level:2, q:"When joining a treaty, a state files a statement titled “Interpretative understanding”. It says that one article “shall not apply” to that state. How will lawyers treat it?", options:[
-     {t:"As a reservation, because substance counts, not the label", ok:true, why:"Right. A statement that excludes a provision works as a reservation whatever it is called, and Article 19 forbids reservations that defeat the treaty’s object and purpose."},
-     {t:"As an interpretative declaration, because that is the title the state chose for it", why:"An interpretative declaration only explains how a party understands a clause. This one excludes the clause, so the title doesn’t decide."},
-     {t:"As void, because reservations to treaties are never allowed under the VCLT", why:"Reservations are allowed unless the treaty forbids them or they defeat its purpose."},
-     {t:"As a persistent objection to a customary rule, made at the moment of joining", why:"Persistent objection concerns customary law, not statements made on joining a treaty."}]},
+     {t:"As a reservation, because substance counts, not the label", ok:true, why:"A statement that excludes a provision works as a reservation, whatever its title is. Article 19 forbids reservations that defeat the treaty’s object and purpose."},
+     {t:"As an interpretative declaration, because that is the title the state chose for it", why:"An interpretative declaration only explains how a party understands a clause. This statement excludes the clause, so the title doesn’t decide."},
+     {t:"As void, because reservations to treaties are never allowed under the VCLT", why:"States can make reservations unless the treaty forbids them or they defeat its purpose."},
+     {t:"As a persistent objection to a customary rule, made at the moment of joining", why:"Persistent objection is about customary law. It has nothing to do with statements that a state makes when it joins a treaty."}]},
    {id:"e4u10-cp04", lesson:"e4u10-l1", level:3, q:"Two states sign a treaty in which they agree to invade a third state together and divide its territory. What is the treaty’s legal status?", options:[
-     {t:"Valid between the two parties, because treaties must be performed in good faith", why:"Pacta sunt servanda applies to valid treaties. A treaty that conflicts with a peremptory norm is void from the start."},
-     {t:"Valid unless the third state objects persistently", why:"Persistent objection is about forming custom. It has no role in deciding whether a treaty to commit aggression is valid."},
-     {t:"Void, because it conflicts with the prohibition of aggression, a jus cogens norm that no treaty may override", ok:true, why:"Right. This combines Lesson 1 (VCLT Article 53: treaties conflicting with jus cogens are void) with Lesson 3 (the ban on aggression, listed by the ILC as jus cogens)."},
-     {t:"Valid until the Security Council condemns it", why:"Validity doesn’t depend on a Council resolution. A treaty contrary to jus cogens is void whatever the Council does."}]},
+     {t:"Valid between the two parties, because treaties must be performed in good faith", why:"Pacta sunt servanda only applies to valid treaties. A treaty that conflicts with a peremptory norm is void from the start."},
+     {t:"Valid unless the third state objects persistently", why:"Persistent objection is about how custom forms. It doesn’t help to decide whether a treaty to commit aggression is valid."},
+     {t:"Void, because it conflicts with the prohibition of aggression, a jus cogens norm that no treaty may override", ok:true, why:"In Lesson 1, you learned that treaties conflicting with jus cogens are void (VCLT Article 53). In Lesson 3, you learned that the ILC lists the ban on aggression as jus cogens."},
+     {t:"Valid until the Security Council condemns it", why:"A treaty that conflicts with jus cogens is void whatever the Council does. Its validity doesn’t depend on a resolution."}]},
    {id:"e4u10-cp05", lesson:"e4u10-l2", level:1, q:"A state keeps a costly treaty promise, though breaking it would pay this year. Its officials say others would stop trusting its promises, might stop keeping their side, and could punish it. Whose account fits best?", options:[
-     {t:"The Chayeses’ managerial model of capacity and ambiguity", why:"The managerial model explains breaches by ambiguity, lack of capacity and time lags. The officials here weigh costs of breaking a promise."},
-     {t:"Franck’s compliance pull of legitimate rules", why:"Franck linked compliance to a rule’s legitimacy: clarity, symbolic validation, coherence and adherence. The officials talk about costs, not legitimacy."},
-     {t:"Goldsmith and Posner’s coincidence of interest", why:"Coincidence of interest means the state would act the same way without the treaty. Here breaking it would pay, so the treaty is doing work."},
-     {t:"Guzman’s reputation, reciprocity and retaliation", ok:true, why:"Right. Guzman argued that law matters because breaking a legal promise costs more, through reputation, reciprocity and retaliation."}]},
+     {t:"The Chayeses’ managerial model of capacity and ambiguity", why:"The managerial model explains breaches by ambiguity, lack of capacity and time lags. These officials are weighing the costs of breaking a promise."},
+     {t:"Franck’s compliance pull of legitimate rules", why:"Franck linked compliance to a rule’s legitimacy: clarity, symbolic validation, coherence and adherence. These officials talk about costs."},
+     {t:"Goldsmith and Posner’s coincidence of interest", why:"Coincidence of interest means that the state would act the same way without the treaty. Here the state would gain by breaking it, so the treaty makes a difference."},
+     {t:"Guzman’s reputation, reciprocity and retaliation", ok:true, why:"Guzman argued that law matters because it costs more to break a legal promise. The costs come from reputation, reciprocity and retaliation."}]},
    {id:"e4u10-cp06", lesson:"e4u10-l2", level:2, q:"A critic says a new rule was drafted to match exactly what the most powerful states already do, so it restrains no one. In Koskenniemi’s terms, the rule risks being what?", options:[
-     {t:"A utopia with no grip on reality", why:"That is the other pole: a rule so far from state behavior that it has no grip. This rule is too close to behavior."},
-     {t:"An apology for power", ok:true, why:"Right. Koskenniemi argued that legal argument swings between apology (too close to state behavior) and utopia (too far from it)."},
-     {t:"A jus cogens norm", why:"Jus cogens norms override other rules. A rule that just mirrors powerful states’ practice is the opposite of a strong constraint."},
-     {t:"A coordination focal point", why:"That is Goldsmith and Posner’s category for picking one convention, such as a shipping lane. The critic’s point is about power, not coordination."}]},
+     {t:"A utopia with no grip on reality", why:"A utopia is the other extreme, a rule so far from state behavior that it has no grip on it. This rule is too close to what states do."},
+     {t:"An apology for power", ok:true, why:"Koskenniemi argued that legal argument swings between apology (too close to state behavior) and utopia (too far from it)."},
+     {t:"A jus cogens norm", why:"Jus cogens norms override other rules, so they’re strong constraints. A rule that only copies what powerful states do doesn’t constrain them at all."},
+     {t:"A coordination focal point", why:"Goldsmith and Posner use this term when states pick one convention, such as a shipping lane. The critic is talking about power."}]},
    {id:"e4u10-cp07", lesson:"e4u10-l2", level:3, q:"Lina argues that debt conditions and non-proliferation demands fall heavily on weaker states, while breaches by powerful states cost little. She says the same pattern shapes which situations reach international criminal courts. Which tradition is she drawing on?", options:[
-     {t:"TWAIL (Third World Approaches to International Law)", ok:true, why:"Right. This combines Lesson 2 (TWAIL asks who is asked to comply) with Lesson 5 (TWAIL critiques of selectivity in international criminal justice)."},
-     {t:"The managerial model", why:"The managerial model explains breaches by ambiguity, capacity and time lags. It doesn’t focus on hierarchy between states."},
-     {t:"Hart’s view of international law as a “primitive” system", why:"Hart pointed to the lack of institutions to make and apply rules, not to unequal burdens on weaker states."},
-     {t:"Feminist critiques of the public/private divide", why:"Feminist approaches criticize how law left violence in homes outside international concern. Lina’s argument is about hierarchy between states."}]},
+     {t:"TWAIL (Third World Approaches to International Law)", ok:true, why:"In Lesson 2, TWAIL asks which states are expected to comply. In Lesson 5, it criticizes international criminal justice for being selective. Lina’s argument combines the two."},
+     {t:"The managerial model", why:"The managerial model explains breaches by ambiguity, capacity and time lags. It doesn’t focus on the hierarchy between states."},
+     {t:"Hart’s view of international law as a “primitive” system", why:"Hart pointed out that international law lacks institutions to make and apply rules. He wasn’t writing about unequal burdens on weaker states."},
+     {t:"Feminist critiques of the public/private divide", why:"Feminist approaches criticize how law left violence in homes outside international concern. Lina is talking about the hierarchy between states."}]},
    {id:"e4u10-cp08", lesson:"e4u10-l3", level:2, q:"State M is attacked. Its neighbor, State N, sends forces to help, citing collective self-defense, but M has said nothing. According to *Nicaragua* (1986), what is missing?", options:[
-     {t:"Security Council authorization, which all collective self-defense needs", why:"Self-defense, individual or collective, is an exception that doesn’t need prior Council authorization. The measures must still be reported."},
-     {t:"An armed attack on N itself", why:"Collective self-defense is about helping another state. N doesn’t need to be attacked itself."},
-     {t:"A declaration by M that it has been attacked, and a request for help", ok:true, why:"Right. *Nicaragua* held that collective self-defense requires the victim to declare it has been attacked and ask for help."},
-     {t:"A formal alliance treaty between M and N", why:"Alliance treaties are framed around Article 51. But the legal requirement in *Nicaragua* is the victim’s declaration and request, not a treaty."}]},
+     {t:"Security Council authorization, which all collective self-defense needs", why:"States can use individual or collective self-defense without prior Council authorization. But they still have to report the measures."},
+     {t:"An armed attack on N itself", why:"Collective self-defense means helping another state, so N doesn’t need to be attacked itself."},
+     {t:"A declaration by M that it has been attacked, and a request for help", ok:true, why:"In *Nicaragua*, the ICJ held that the victim must declare that it’s been attacked and ask for help. M has done neither."},
+     {t:"A formal alliance treaty between M and N", why:"Alliance treaties are built around Article 51. But *Nicaragua* doesn’t require a treaty. It requires the victim’s declaration and request."}]},
    {id:"e4u10-cp09", lesson:"e4u10-l4", level:1, q:"Coastguard officers stop a boat smuggling goods 20 nautical miles off State R’s coast. In which zone may R enforce its customs laws at that distance?", options:[
-     {t:"The territorial sea", why:"The territorial sea ends at 12 nautical miles. The boat is beyond it."},
-     {t:"None: beyond 12 nm only the high seas begin", why:"Beyond the territorial sea come the contiguous zone and the EEZ, where the coastal state keeps certain rights."},
-     {t:"The continental shelf", why:"The continental shelf gives seabed resource rights, not customs enforcement on the water."},
-     {t:"The contiguous zone", ok:true, why:"Right. The contiguous zone extends to 24 nautical miles and allows enforcement of customs, fiscal, immigration and health laws."}]},
+     {t:"The territorial sea", why:"The territorial sea ends at 12 nautical miles, so the boat is beyond it."},
+     {t:"None: beyond 12 nm only the high seas begin", why:"The contiguous zone and the EEZ come after the territorial sea, and the coastal state keeps certain rights there."},
+     {t:"The continental shelf", why:"The continental shelf gives a state rights to seabed resources. It doesn’t let it enforce customs laws on the water."},
+     {t:"The contiguous zone", ok:true, why:"The contiguous zone extends to 24 nautical miles. There, the state can enforce its customs, fiscal, immigration and health laws."}]},
    {id:"e4u10-cp10", lesson:"e4u10-l4", level:3, q:"State S has never joined UNCLOS, yet it lets foreign ships pass innocently through its territorial sea and claims a 200-nautical-mile EEZ. Other states treat these rules as binding on S. Why?", options:[
-     {t:"Because signing any treaty binds a state to all its rules even without ratification", why:"Signature alone doesn’t bind a state to a treaty’s rules. The binding force here comes from custom."},
-     {t:"Because many UNCLOS zone and navigation rules are also customary law, which binds states whether or not they ratify", ok:true, why:"Right. This combines Lesson 1 (custom binds independently of treaties, as with VCLT rules) with Lesson 4 (the US treats most UNCLOS navigation and zone rules as custom)."},
-     {t:"Because UNCLOS is a jus cogens treaty", why:"UNCLOS is not jus cogens. Its rules bind non-parties only where they are also customary law."},
-     {t:"Because customary law binds only states that consent in writing", why:"Custom rests on general practice and opinio juris, not written consent. Only a persistent objector can escape a new rule."}]},
+     {t:"Because signing any treaty binds a state to all its rules even without ratification", why:"A signature alone doesn’t bind a state to a treaty’s rules. S is bound here because of custom."},
+     {t:"Because many UNCLOS zone and navigation rules are also customary law, which binds states whether or not they ratify", ok:true, why:"In Lesson 1, you learned that custom binds states independently of treaties, as with the VCLT rules. In Lesson 4, you saw that the US treats most UNCLOS navigation and zone rules as custom."},
+     {t:"Because UNCLOS is a jus cogens treaty", why:"UNCLOS isn’t jus cogens. Its rules bind non-parties only where they’re also customary law."},
+     {t:"Because customary law binds only states that consent in writing", why:"Custom rests on general practice and opinio juris, and nobody has to consent in writing. Only a persistent objector can escape a new rule."}]},
    {id:"e4u10-cp11", lesson:"e4u10-l5", level:2, q:"Country T has not joined the Rome Statute. Its army is accused of crimes against humanity inside T. No state has accepted jurisdiction, and the Security Council has not acted. Can the Prosecutor investigate proprio motu?", options:[
-     {t:"No: without a Council referral, the crime needs a state party’s territory or national", ok:true, why:"Right. Proprio motu is only a trigger (Article 13). Unless the Council refers, Article 12 still requires a crime on a state party’s territory or by its national, or a state accepting jurisdiction. None applies here."},
-     {t:"Yes: universal jurisdiction lets the ICC try crimes against humanity wherever they happen", why:"Universal jurisdiction lets national courts try certain crimes wherever committed. The ICC’s reach is set by Article 12 of the Rome Statute."},
-     {t:"Yes: acting proprio motu, the Prosecutor needs no other link to the case at all", why:"Proprio motu means the Prosecutor opens an investigation on the Prosecutor’s own initiative, with judges’ approval. The Article 12 preconditions still apply."},
-     {t:"No: the ICC can open cases only when the Security Council refers a situation", why:"The answer is no, but not for this reason. A state party’s referral or the Prosecutor acting proprio motu can also trigger a case, if Article 12 is met."}]},
+     {t:"No: without a Council referral, the crime needs a state party’s territory or national", ok:true, why:"Proprio motu is only a trigger (Article 13). Unless the Council refers, Article 12 still requires a crime on a state party’s territory or by its national, or a state that accepts jurisdiction. T’s case has none of these."},
+     {t:"Yes: universal jurisdiction lets the ICC try crimes against humanity wherever they happen", why:"Universal jurisdiction lets national courts try certain crimes wherever they were committed. For the ICC, Article 12 of the Rome Statute sets the limits."},
+     {t:"Yes: acting proprio motu, the Prosecutor needs no other link to the case at all", why:"Proprio motu means that the Prosecutor opens an investigation on the Prosecutor’s own initiative, with the judges’ approval. The preconditions in Article 12 still apply."},
+     {t:"No: the ICC can open cases only when the Security Council refers a situation", why:"The answer is no, but for a different reason. A state party’s referral or the Prosecutor acting proprio motu can also trigger a case, if Article 12 is met."}]},
    {id:"e4u10-cp12", lesson:"e4u10-l5", level:3, q:"The leader of a state that is not party to the Rome Statute orders an invasion of a state party. Can the ICC try that leader for the crime of aggression?", options:[
-     {t:"Yes, because territorial jurisdiction reaches non-party nationals for every crime", why:"That is true for genocide, crimes against humanity and war crimes, but not for aggression, which has its own narrow rules."},
-     {t:"Yes, as long as the victim state refers the situation", why:"A state referral doesn’t open aggression jurisdiction over nationals of non-parties."},
-     {t:"Not unless the Security Council refers it, because aggression jurisdiction excludes nationals of states that are not parties", ok:true, why:"Right. This combines Lesson 3 (the crime of aggression) with Lesson 5: since 2018 the ICC can try aggression, but not over non-party nationals or territory, unless the Council refers."},
-     {t:"No, because aggression is not a crime under the Rome Statute", why:"It is: the ICC has been able to try aggression since July 17, 2018, within narrow limits."}]},
+     {t:"Yes, because territorial jurisdiction reaches non-party nationals for every crime", why:"Territorial jurisdiction does reach them for genocide, crimes against humanity and war crimes. But aggression has its own narrow rules."},
+     {t:"Yes, as long as the victim state refers the situation", why:"A referral by a state doesn’t give the ICC jurisdiction over nationals of non-parties for aggression."},
+     {t:"Not unless the Security Council refers it, because aggression jurisdiction excludes nationals of states that are not parties", ok:true, why:"You need Lesson 3 (the crime of aggression) and Lesson 5 here. Since 2018 the ICC can try aggression, but not when it involves nationals or territory of non-parties, unless the Council refers the situation."},
+     {t:"No, because aggression is not a crime under the Rome Statute", why:"Aggression is a crime under the Statute. The ICC has been able to try it since July 17, 2018, within narrow limits."}]},
   ],
   codex:[
    {id:"sources-of-international-law", title:"Sources of international law in depth", aka:["Article 38","formal sources","hierarchy of norms"], tags:["international law","sources","custom"],
@@ -1297,233 +1297,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u10-q01", lesson:"e4u10-l1", level:1, q:"Which statement about the sources in Article 38(1) of the ICJ Statute is correct?", options:[
-     {t:"Treaties and custom have equal force.", ok:true, why:"Right. Hierarchy comes only from jus cogens and Article 103 of the Charter. The list is not a ranking; conflicts are handled by maxims such as lex specialis."},
-     {t:"Treaties always prevail over custom because they are listed first.", why:"The order in Article 38 is not a hierarchy."},
-     {t:"Scholarly writings are a main source equal to treaties.", why:"They are subsidiary means for identifying law, not a source in their own right."},
-     {t:"General Assembly resolutions are listed as a binding source.", why:"They are not in Article 38; they can be evidence of opinio juris."}]},
+     {t:"Treaties and custom have equal force.", ok:true, why:"A hierarchy comes only from jus cogens and Article 103 of the Charter. The list isn’t a ranking, and lawyers handle conflicts with maxims such as lex specialis."},
+     {t:"Treaties always prevail over custom because they are listed first.", why:"The order in Article 38 isn’t a hierarchy."},
+     {t:"Scholarly writings are a main source equal to treaties.", why:"Scholars’ writings are subsidiary means for identifying law. They aren’t a source in their own right."},
+     {t:"General Assembly resolutions are listed as a binding source.", why:"Article 38 doesn’t mention these resolutions, but they can be evidence of opinio juris."}]},
    {id:"e4u10-q02", lesson:"e4u10-l1", level:2, q:"Ana argues that a rule has become custom because many states follow it. Her opponent replies that every state says it does so “as a courtesy”. What is missing from Ana’s case?", options:[
-     {t:"Opinio juris: a sense of legal obligation.", ok:true, why:"Yes. She needs evidence that states follow the practice because they believe it is legally required. Practice without a sense of legal obligation is courtesy or habit, not custom."},
-     {t:"A treaty that writes the rule down.", why:"Custom does not need a treaty; it is unwritten law."},
-     {t:"A century of consistent practice by every state.", why:"*North Sea* (1969) said a long time is not required if practice is extensive and virtually uniform."},
-     {t:"A Security Council resolution.", why:"Council resolutions are not required to form custom."}]},
+     {t:"Opinio juris: a sense of legal obligation.", ok:true, why:"Ana needs evidence that states follow the practice because they believe it’s legally required. Without that, the practice is only courtesy or habit."},
+     {t:"A treaty that writes the rule down.", why:"Custom is unwritten law, so Ana doesn’t need a treaty."},
+     {t:"A century of consistent practice by every state.", why:"In *North Sea* (1969), the ICJ said that a long time isn’t required if the practice is extensive and virtually uniform."},
+     {t:"A Security Council resolution.", why:"Custom can form without any Security Council resolution."}]},
    {id:"e4u10-q03", lesson:"e4u10-l1", level:1, q:"What did the ICJ’s 1951 opinion on *Reservations to the Genocide Convention* contribute to treaty law?", options:[
-     {t:"The test that a reservation must be compatible with the treaty’s object and purpose.", ok:true, why:"Right. The VCLT later adopted this test in Article 19."},
-     {t:"The rule that reservations are never allowed to human rights treaties.", why:"The opinion allowed compatible reservations; it did not ban them."},
-     {t:"The rule that every party must accept every reservation.", why:"That was the older unanimity view the Court moved away from."},
-     {t:"The definition of jus cogens.", why:"Jus cogens is defined in VCLT Article 53 (1969)."}]},
+     {t:"The test that a reservation must be compatible with the treaty’s object and purpose.", ok:true, why:"The VCLT later adopted this test in Article 19."},
+     {t:"The rule that reservations are never allowed to human rights treaties.", why:"The opinion allowed reservations that are compatible with the treaty. It didn’t ban them."},
+     {t:"The rule that every party must accept every reservation.", why:"The older view was that all parties had to agree, and the Court moved away from it."},
+     {t:"The definition of jus cogens.", why:"Jus cogens is defined later, in Article 53 of the VCLT (1969)."}]},
    {id:"e4u10-q04", lesson:"e4u10-l1", level:2, q:"A new government says it no longer needs to perform a treaty because its parliament has passed a law contradicting it. Under the VCLT, what is the answer?", options:[
-     {t:"Article 27: internal law is no excuse for not performing.", ok:true, why:"Yes. A state may not invoke its internal law to justify failing to perform a treaty. Domestic law does not change an international obligation."},
-     {t:"The new law automatically ends the treaty.", why:"Treaties end only under their own terms or the VCLT’s narrow grounds."},
-     {t:"Any change of government is a fundamental change of circumstances.", why:"Article 62 is narrow; courts have rejected such broad readings (*Gabčíkovo–Nagymaros*, 1997)."},
-     {t:"The treaty is void under Article 52.", why:"Article 52 concerns treaties procured by force, not later domestic laws."}]},
+     {t:"Article 27: internal law is no excuse for not performing.", ok:true, why:"A state may not use its internal law to justify failing to perform a treaty. Domestic law doesn’t change an international obligation."},
+     {t:"The new law automatically ends the treaty.", why:"Treaties end only under their own terms or on the VCLT’s narrow grounds."},
+     {t:"Any change of government is a fundamental change of circumstances.", why:"Article 62 is narrow, and courts have rejected such broad readings (*Gabčíkovo–Nagymaros*, 1997)."},
+     {t:"The treaty is void under Article 52.", why:"Article 52 is about treaties that were procured by force. It doesn’t cover domestic laws passed later."}]},
    {id:"e4u10-q05", lesson:"e4u10-l1", level:3, q:"State P has objected loudly and consistently since a new customary rule on fishing began to form. Ten years later, nearly all states follow the rule. State Q, which joined the UN last year, also says it objects. Which is most accurate?", options:[
-     {t:"P may be exempt as a persistent objector; Q, objecting only after the rule formed, is bound.", ok:true, why:"Right. The persistent objector rule requires objection during formation; late objectors are bound (and the doctrine itself is debated)."},
-     {t:"Both are exempt because custom requires unanimity.", why:"Custom requires general, not unanimous, practice."},
-     {t:"Neither is exempt because the persistent objector rule was abolished in 2018.", why:"The ILC’s 2018 conclusions include the persistent objector rule."},
-     {t:"Q is exempt because new states are never bound by existing custom.", why:"New states are generally bound by existing custom."}]},
+     {t:"P may be exempt as a persistent objector; Q, objecting only after the rule formed, is bound.", ok:true, why:"A persistent objector has to object while the rule is forming. States that object later are bound (and the doctrine itself is debated)."},
+     {t:"Both are exempt because custom requires unanimity.", why:"Custom needs general practice, but it doesn’t have to be unanimous."},
+     {t:"Neither is exempt because the persistent objector rule was abolished in 2018.", why:"The ILC didn’t abolish the rule. Its 2018 conclusions include it."},
+     {t:"Q is exempt because new states are never bound by existing custom.", why:"New states are generally bound by the custom that already exists."}]},
    {id:"e4u10-q06", lesson:"e4u10-l1", level:1, q:"What is the difference between jus cogens and erga omnes?", options:[
-     {t:"Jus cogens concerns hierarchy; erga omnes, who is owed.", ok:true, why:"Yes. Jus cogens is about which rules prevail; erga omnes is about to whom an obligation is owed, and so who may complain. The two often overlap but answer different questions."},
-     {t:"They are two names for the same thing.", why:"They overlap in examples, but the concepts differ."},
-     {t:"Erga omnes norms override treaties; jus cogens norms do not.", why:"It is the reverse: jus cogens voids conflicting treaties."},
-     {t:"Jus cogens applies only in human rights treaties.", why:"It is general international law; the ILC list includes the ban on aggression."}]},
+     {t:"Jus cogens concerns hierarchy; erga omnes, who is owed.", ok:true, why:"Jus cogens tells you which rules prevail. Erga omnes tells you to whom an obligation is owed, and so who may complain. The two often overlap but answer different questions."},
+     {t:"They are two names for the same thing.", why:"The same examples often come up for both, but the concepts are different."},
+     {t:"Erga omnes norms override treaties; jus cogens norms do not.", why:"The statement has the two terms the wrong way around. Jus cogens norms void treaties that conflict with them."},
+     {t:"Jus cogens applies only in human rights treaties.", why:"Jus cogens belongs to general international law. The ILC list includes the ban on aggression, for example."}]},
    {id:"e4u10-q07", lesson:"e4u10-l1", level:2, q:"Mei reads that the Helsinki Final Act “shaped Cold War diplomacy” though it was not a treaty. Which concept best describes it?", options:[
-     {t:"Soft law, which is non-binding.", ok:true, why:"Right. Soft law still shapes behavior. The Act was deliberately a political commitment, not a treaty."},
-     {t:"Jus cogens, a binding peremptory norm.", why:"Jus cogens norms are binding and peremptory; the Final Act was not binding."},
-     {t:"Customary international law.", why:"Custom requires general practice and opinio juris; the Act itself is a document, not custom."},
-     {t:"A reservation to a treaty.", why:"A reservation is a statement modifying a treaty obligation."}]},
+     {t:"Soft law, which is non-binding.", ok:true, why:"Soft law can still shape behavior. The states deliberately made the Act a political commitment and not a treaty."},
+     {t:"Jus cogens, a binding peremptory norm.", why:"Jus cogens norms are binding and peremptory, but the Final Act wasn’t binding."},
+     {t:"Customary international law.", why:"Custom requires general practice and opinio juris. The Act is a document that states agreed on."},
+     {t:"A reservation to a treaty.", why:"A reservation is a statement by a state that changes its own obligations under a treaty."}]},
    {id:"e4u10-q08", lesson:"e4u10-l1", level:3, q:"A government negotiator prefers a non-binding declaration to a treaty on a new technology because the science is uncertain and her parliament is wary. Which theory best supports her choice?", options:[
-     {t:"Abbott and Snidal on soft law.", ok:true, why:"Yes. They argue soft law lowers contracting and sovereignty costs and handles uncertainty. Their work on hard and soft law explains exactly this choice."},
-     {t:"Weil’s warning about relative normativity.", why:"Weil criticized soft law; he would not support the choice."},
-     {t:"The persistent objector rule.", why:"That concerns custom, not the choice of instrument."},
-     {t:"Pacta sunt servanda.", why:"That rule applies to binding treaties, which she is avoiding."}]},
+     {t:"Abbott and Snidal on soft law.", ok:true, why:"They argue that soft law lowers contracting and sovereignty costs and helps when things are uncertain. That fits both of her reasons."},
+     {t:"Weil’s warning about relative normativity.", why:"Weil criticized soft law, so he wouldn’t support her choice."},
+     {t:"The persistent objector rule.", why:"The persistent objector rule is about custom. It doesn’t help her to choose an instrument."},
+     {t:"Pacta sunt servanda.", why:"Pacta sunt servanda applies to binding treaties, and she wants to avoid one."}]},
    {id:"e4u10-q09", lesson:"e4u10-l1", level:2, q:"Why could The Gambia bring a Genocide Convention case against Myanmar?", options:[
-     {t:"Because Convention duties are owed to all its parties.", ok:true, why:"Right. That gives each party standing, and the Convention’s Article IX gives the ICJ jurisdiction. Standing came from erga omnes partes reasoning; jurisdiction from the treaty."},
-     {t:"Because jus cogens automatically gives the ICJ jurisdiction.", why:"The Court has said jus cogens does not by itself create jurisdiction."},
-     {t:"Because the Security Council ordered the case.", why:"The Council did not; one state sued another."},
-     {t:"Because The Gambia was directly injured.", why:"It was not; that is why the case mattered for standing."}]},
+     {t:"Because Convention duties are owed to all its parties.", ok:true, why:"Because the duties are owed to all parties (erga omnes partes), each party has standing. The ICJ’s jurisdiction comes from Article IX of the Convention."},
+     {t:"Because jus cogens automatically gives the ICJ jurisdiction.", why:"The Court has said that jus cogens doesn’t create jurisdiction by itself."},
+     {t:"Because the Security Council ordered the case.", why:"The Council didn’t order the case. One state sued another."},
+     {t:"Because The Gambia was directly injured.", why:"The Gambia wasn’t directly injured. That’s why the case was so important for the question of standing."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u10-q10", lesson:"e4u10-l2", level:1, q:"According to Chayes and Chayes, what causes most non-compliance?", options:[
-     {t:"Ambiguity in treaty language, limited capacity and time lags.", ok:true, why:"Right. Their managerial model sees non-compliance as mostly unintended."},
-     {t:"Deliberate cheating by self-interested states.", why:"That is closer to the enforcement view they argued against."},
-     {t:"The absence of a world government.", why:"They accepted that condition and still found a propensity to comply."},
-     {t:"Cultural differences between states.", why:"Not one of their three sources."}]},
+     {t:"Ambiguity in treaty language, limited capacity and time lags.", ok:true, why:"In their managerial model, states mostly don’t intend to break the rules."},
+     {t:"Deliberate cheating by self-interested states.", why:"They argued against this view, which is closer to the enforcement model."},
+     {t:"The absence of a world government.", why:"They accepted that there’s no world government, and they still found that states tend to comply."},
+     {t:"Cultural differences between states.", why:"Chayes and Chayes don’t name cultural differences among their three sources."}]},
    {id:"e4u10-q11", lesson:"e4u10-l2", level:1, q:"What was the main point of Downs, Rocke and Barsoom (1996)?", options:[
-     {t:"High compliance may just reflect shallow treaties.", ok:true, why:"Yes: the selection and depth critique. Deeper cooperation needs enforcement."},
-     {t:"States always comply with international law.", why:"They questioned what high compliance means."},
-     {t:"International law is illegitimate.", why:"Their argument was about incentives, not legitimacy."},
-     {t:"International courts should replace treaties entirely.", why:"Not their argument."}]},
+     {t:"High compliance may just reflect shallow treaties.", ok:true, why:"Their critique is about selection and depth. They argued that deeper cooperation needs enforcement."},
+     {t:"States always comply with international law.", why:"They didn’t claim this. They questioned what high compliance means."},
+     {t:"International law is illegitimate.", why:"They wrote about incentives, not about legitimacy."},
+     {t:"International courts should replace treaties entirely.", why:"They didn’t argue for replacing treaties with courts."}]},
    {id:"e4u10-q12", lesson:"e4u10-l2", level:3, q:"Imagine two treaties that both report 95% compliance. Treaty A asks states to keep emissions at current levels; Treaty B requires a 40% cut and has inspections. A researcher concludes “both treaties are equally effective.” What is the best critique?", options:[
-     {t:"Compliance is not effectiveness.", ok:true, why:"Right. Treaty A may ask for nothing states would not do anyway, so its figure shows little. This is the depth and selection point; effectiveness needs a counterfactual."},
-     {t:"Compliance figures are always fabricated.", why:"Too sweeping; the issue is interpretation, not fabrication."},
-     {t:"Treaty B must be less effective because it is harder.", why:"Harder treaties with 95% compliance are more impressive, not less."},
-     {t:"Inspections never matter.", why:"The enforcement model says they matter for deep treaties."}]},
+     {t:"Compliance is not effectiveness.", ok:true, why:"Treaty A may only ask for what states would do anyway, so its figure shows little. To judge effectiveness, you need to compare with what would have happened without the treaty."},
+     {t:"Compliance figures are always fabricated.", why:"This claim is too sweeping. The figures can be real, but the researcher interprets them badly."},
+     {t:"Treaty B must be less effective because it is harder.", why:"If a treaty is harder and still has 95% compliance, that’s more impressive, not less."},
+     {t:"Inspections never matter.", why:"According to the enforcement model, inspections do matter for deep treaties."}]},
    {id:"e4u10-q13", lesson:"e4u10-l2", level:1, q:"Which three stages make up Koh’s transnational legal process?", options:[
-     {t:"Interaction, interpretation, internalization", ok:true, why:"Right, from his 1997 *Yale Law Journal* essay."},
-     {t:"Negotiation, signature, ratification", why:"Those are treaty-making steps."},
-     {t:"Emergence, cascade, internalization", why:"That is Finnemore and Sikkink’s norm life cycle, a related but different model."},
-     {t:"Coincidence, coordination, coercion", why:"Those are among Goldsmith and Posner’s patterns."}]},
+     {t:"Interaction, interpretation, internalization", ok:true, why:"Koh described them in his 1997 essay in the *Yale Law Journal*."},
+     {t:"Negotiation, signature, ratification", why:"Negotiation, signature and ratification are the steps for making a treaty."},
+     {t:"Emergence, cascade, internalization", why:"These stages belong to Finnemore and Sikkink’s norm life cycle, a related but different model."},
+     {t:"Coincidence, coordination, coercion", why:"These are three of the patterns that Goldsmith and Posner describe."}]},
    {id:"e4u10-q14", lesson:"e4u10-l2", level:2, q:"Countries all follow one convention for radio frequencies because any agreed system is better than interference. How would Goldsmith and Posner classify this?", options:[
-     {t:"Coordination: the law is a focal point.", ok:true, why:"Yes. Interests drive behavior, and they argue such compliance says little about law’s independent force."},
-     {t:"Coercion.", why:"No stronger state is forcing others."},
-     {t:"Obedience in Koh’s sense.", why:"Koh’s obedience implies internalized norms, not convenience."},
-     {t:"A breach of international law by all of them.", why:"Following the convention is compliance."}]},
+     {t:"Coordination: the law is a focal point.", ok:true, why:"Everyone follows the convention out of interest. Goldsmith and Posner argue that such compliance says little about whether law has a force of its own."},
+     {t:"Coercion.", why:"In this example, no stronger state is forcing the others."},
+     {t:"Obedience in Koh’s sense.", why:"For Koh, obedience means that states have internalized a norm. These countries follow the convention because it’s convenient."},
+     {t:"A breach of international law by all of them.", why:"The countries all follow the convention, so they’re complying."}]},
    {id:"e4u10-q15", lesson:"e4u10-l2", level:3, q:"After an ICJ judgment against it, a state’s supreme court rules that the judgment cannot be enforced domestically without legislation, and the legislature does nothing. Which case does this resemble, and what does it show?", options:[
-     {t:"*Medellín v. Texas*: domestic limits on compliance.", ok:true, why:"Right. In *Medellín* (2008), after *Avena*, domestic institutions limited compliance even though the executive did not reject the judgment. Compliance runs through domestic law and politics."},
+     {t:"*Medellín v. Texas*: domestic limits on compliance.", ok:true, why:"In *Medellín* (2008), after *Avena*, domestic institutions limited compliance even though the executive didn’t reject the judgment. Compliance depends on domestic law and politics."},
      {t:"*Pedra Branca* (2008): a smooth implementation.", why:"Malaysia and Singapore implemented that judgment through a joint committee."},
-     {t:"*Whaling in the Antarctic* (2014): a state ignoring a ruling.", why:"Japan stopped the program concerned."},
-     {t:"*Gabčíkovo–Nagymaros* (1997): a treaty termination.", why:"That case was about ending a treaty, not domestic enforcement."}]},
+     {t:"*Whaling in the Antarctic* (2014): a state ignoring a ruling.", why:"Japan didn’t ignore the ruling. It stopped the program concerned."},
+     {t:"*Gabčíkovo–Nagymaros* (1997): a treaty termination.", why:"That case was about ending a treaty, not about enforcing a judgment at home."}]},
    {id:"e4u10-q16", lesson:"e4u10-l2", level:2, q:"Which feature of the Montreal Protocol best illustrates the managerial model?", options:[
-     {t:"Help for states that fall behind.", ok:true, why:"Yes. A non-compliance procedure and a Multilateral Fund offer assistance and review, rather than punishment."},
-     {t:"Automatic military sanctions against violators.", why:"The Protocol has no such provision."},
-     {t:"Its being a General Assembly resolution.", why:"It is a treaty."},
-     {t:"Its lack of any reporting.", why:"Reporting is central to it."}]},
+     {t:"Help for states that fall behind.", ok:true, why:"The Protocol has a non-compliance procedure and a Multilateral Fund. They offer assistance and review rather than punishment."},
+     {t:"Automatic military sanctions against violators.", why:"The Protocol doesn’t include military sanctions."},
+     {t:"Its being a General Assembly resolution.", why:"The Montreal Protocol is a treaty, not a resolution."},
+     {t:"Its lack of any reporting.", why:"The Protocol does require reporting, and it’s a central part of it."}]},
    {id:"e4u10-q17", lesson:"e4u10-l2", level:1, q:"Thomas Franck linked compliance pull to a rule’s legitimacy. Which is one of his four indicators?", options:[
-     {t:"Determinacy: how clear the rule is.", ok:true, why:"Right. The others are symbolic validation, coherence and adherence."},
-     {t:"The size of the state’s army.", why:"That is material power, not legitimacy."},
-     {t:"Whether the rule is written in English.", why:"Not one of his indicators."},
-     {t:"How old the treaty is.", why:"Age is not one of the four."}]},
+     {t:"Determinacy: how clear the rule is.", ok:true, why:"The other three indicators are symbolic validation, coherence and adherence."},
+     {t:"The size of the state’s army.", why:"An army is a sign of material power, not of a rule’s legitimacy."},
+     {t:"Whether the rule is written in English.", why:"Franck doesn’t name the language among his indicators."},
+     {t:"How old the treaty is.", why:"The age of a treaty isn’t one of his four indicators."}]},
    {id:"e4u10-q18", lesson:"e4u10-l2", level:3, q:"Kenji writes: “Most ICJ judgments are complied with, so international law clearly changes state behavior.” Which objection is strongest?", options:[
-     {t:"Selection: consenting states may comply anyway.", ok:true, why:"Yes. States that consent may already be willing to comply, so high compliance does not prove the law changed behavior. This is the methodological core of the enforcement critique."},
-     {t:"Most ICJ judgments are ignored.", why:"Studies find most are complied with in whole or part."},
-     {t:"The ICJ has no judges from Asia to hear such cases.", why:"Inaccurate: its President since 2025 is from Japan, and irrelevant to the logic."},
-     {t:"Compliance cannot be studied.", why:"It can, with care about selection and counterfactuals."}]},
+     {t:"Selection: consenting states may comply anyway.", ok:true, why:"States that consent may already be willing to comply, so high compliance doesn’t prove that the law changed their behavior. The enforcement critique is built on this problem of method."},
+     {t:"Most ICJ judgments are ignored.", why:"Studies find that states comply with most judgments, in whole or in part."},
+     {t:"The ICJ has no judges from Asia to hear such cases.", why:"The ICJ’s President since 2025 is from Japan. And even if there were no Asian judges, it wouldn’t affect Kenji’s logic."},
+     {t:"Compliance cannot be studied.", why:"Researchers can study compliance if they’re careful about selection and counterfactuals."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u10-q19", lesson:"e4u10-l3", level:1, q:"What are the two clear exceptions to the Charter’s prohibition of force?", options:[
-     {t:"Security Council authorization under Chapter VII, and self-defense under Article 51", ok:true, why:"Right. Consent is a third, widely accepted ground but not an exception to Article 2(4) in the same sense."},
-     {t:"General Assembly approval and regional organization approval", why:"Neither can authorize force by itself; regional enforcement needs Council authorization."},
+     {t:"Security Council authorization under Chapter VII, and self-defense under Article 51", ok:true, why:"Consent is a third, widely accepted ground, but it isn’t an exception to Article 2(4) in the same sense."},
+     {t:"General Assembly approval and regional organization approval", why:"Neither of these can authorize force alone. Regional enforcement needs Council authorization."},
      {t:"Humanitarian intervention and reprisals", why:"Both are contested or unlawful. Armed reprisals are widely regarded as prohibited."},
-     {t:"Recovering lost territory and protecting investments", why:"Neither is a lawful ground for force."}]},
+     {t:"Recovering lost territory and protecting investments", why:"A state can’t lawfully use force for either of these reasons."}]},
    {id:"e4u10-q20", lesson:"e4u10-l3", level:2, q:"Border guards of two states exchange a few shots in a brief incident. State A then bombs State B’s capital, citing self-defense. Which requirement is A most likely to fail?", options:[
-     {t:"Armed attack and proportionality.", ok:true, why:"Yes. A minor incident may not be an armed attack, and bombing a capital far exceeds it. *Nicaragua* set a gravity threshold; proportionality limits the response."},
-     {t:"Reporting: A forgot to tell the General Assembly.", why:"Reports go to the Security Council; and the bigger problems are gravity and proportionality."},
-     {t:"Consent: B did not agree to be bombed.", why:"Self-defense never requires the attacker’s consent; the issue is whether its conditions are met."},
-     {t:"Nothing: any use of force allows any response.", why:"Self-defense requires necessity and proportionality."}]},
+     {t:"Armed attack and proportionality.", ok:true, why:"A minor incident may not be an armed attack, and bombing a capital goes far beyond it. *Nicaragua* set a gravity threshold, and proportionality limits the response."},
+     {t:"Reporting: A forgot to tell the General Assembly.", why:"States report self-defense to the Security Council, not the General Assembly. And A has bigger problems with gravity and proportionality."},
+     {t:"Consent: B did not agree to be bombed.", why:"Self-defense never requires the attacker’s consent. You have to ask whether its conditions are met."},
+     {t:"Nothing: any use of force allows any response.", why:"Self-defense has limits. The response has to be necessary and proportionate."}]},
    {id:"e4u10-q21", lesson:"e4u10-l3", level:1, q:"Which incident gave rise to the classic standard for anticipatory self-defense?", options:[
-     {t:"The Caroline (1837)", ok:true, why:"Right, with Webster’s 1841 formula: “instant, overwhelming, leaving no choice of means, and no moment for deliberation.”"},
-     {t:"The Corfu Channel (1946)", why:"That was the ICJ’s first case, about mines in a strait."},
-     {t:"The Osirak strike (1981)", why:"Osirak is cited against preventive force, not as the origin of the standard."},
-     {t:"The Gulf of Tonkin (1964)", why:"Not the source of the test."}]},
+     {t:"The Caroline (1837)", ok:true, why:"Webster’s formula of 1841 describes the standard: “instant, overwhelming, leaving no choice of means, and no moment for deliberation.”"},
+     {t:"The Corfu Channel (1946)", why:"The Corfu Channel was the ICJ’s first case, and it was about mines in a strait."},
+     {t:"The Osirak strike (1981)", why:"Osirak came much later. Lawyers cite it against preventive force."},
+     {t:"The Gulf of Tonkin (1964)", why:"The standard doesn’t come from the Gulf of Tonkin. It’s much older."}]},
    {id:"e4u10-q22", lesson:"e4u10-l3", level:2, q:"A government argues it may strike another state’s research site because that state might build a dangerous weapon in a decade. What is this called, and how is it generally viewed?", options:[
-     {t:"Preventive force; widely rejected as self-defense without Security Council authorization.", ok:true, why:"Yes. The threat is not imminent, so the Caroline standard is not met."},
-     {t:"Anticipatory self-defense; universally accepted.", why:"Anticipatory self-defense concerns imminent attacks, and even it is contested."},
-     {t:"Collective self-defense; lawful if an ally agrees.", why:"Collective self-defense still requires an armed attack."},
-     {t:"Humanitarian intervention; lawful under R2P.", why:"Nothing humanitarian is claimed, and R2P does not authorize unilateral force."}]},
+     {t:"Preventive force; widely rejected as self-defense without Security Council authorization.", ok:true, why:"The threat isn’t imminent, so it doesn’t meet the Caroline standard."},
+     {t:"Anticipatory self-defense; universally accepted.", why:"Anticipatory self-defense is about imminent attacks, and even that is contested."},
+     {t:"Collective self-defense; lawful if an ally agrees.", why:"Collective self-defense still requires an armed attack, and there hasn’t been one."},
+     {t:"Humanitarian intervention; lawful under R2P.", why:"The government doesn’t claim any humanitarian reason, and R2P doesn’t authorize states to use force on their own."}]},
    {id:"e4u10-q23", lesson:"e4u10-l3", level:3, q:"Sione is drafting a seminar paper on force against an armed group in a neighboring state that cannot control its border regions. Which framing is most accurate and neutral?", options:[
-     {t:"Some states accept an “unwilling or unable” test; others reject it.", ok:true, why:"Right. The United States argued for the test in 2014; Russia and others reject it, and the ICJ’s *Wall* opinion read Article 51 narrowly. It attributes each position and notes the unsettled law."},
-     {t:"International law clearly permits such strikes.", why:"The law is contested; “clearly” overstates it."},
-     {t:"International law clearly forbids any force against non-state actors.", why:"Also overstated: the Council recognized self-defense after 9/11, and practice is divided."},
-     {t:"The question is purely political and has no legal dimension.", why:"States argue at length in legal terms."}]},
+     {t:"Some states accept an “unwilling or unable” test; others reject it.", ok:true, why:"The United States argued for the test in 2014. Russia and others reject it, and the ICJ’s *Wall* opinion read Article 51 narrowly. The sentence shows both sides and that the law is unsettled."},
+     {t:"International law clearly permits such strikes.", why:"The law is contested, so the word “clearly” goes too far."},
+     {t:"International law clearly forbids any force against non-state actors.", why:"The word “clearly” goes too far here as well. The Council recognized self-defense after 9/11, and state practice is divided."},
+     {t:"The question is purely political and has no legal dimension.", why:"States argue about this at length in legal terms, so it isn’t purely political."}]},
    {id:"e4u10-q24", lesson:"e4u10-l3", level:1, q:"How did the governments of India (1971), Vietnam (1978–79) and Tanzania (1979) mainly justify their interventions?", options:[
-     {t:"As self-defense", ok:true, why:"Right. This is why these cases are weak precedents for a humanitarian right."},
-     {t:"As humanitarian intervention under R2P", why:"R2P did not exist until 2001–05."},
-     {t:"As Security Council-authorized operations", why:"None was authorized by the Council."},
-     {t:"As consent from the governments they overthrew", why:"Those governments did not consent."}]},
+     {t:"As self-defense", ok:true, why:"Because they relied on self-defense, these cases are weak precedents for a humanitarian right."},
+     {t:"As humanitarian intervention under R2P", why:"R2P didn’t exist yet. It was developed in 2001–05."},
+     {t:"As Security Council-authorized operations", why:"The Council didn’t authorize any of these interventions."},
+     {t:"As consent from the governments they overthrew", why:"The overthrown governments never consented."}]},
    {id:"e4u10-q25", lesson:"e4u10-l3", level:2, q:"Which body rejected “the so-called ‘right’ of humanitarian intervention” as having no basis in the Charter?", options:[
-     {t:"The Group of 77, in 2000", ok:true, why:"Yes, at the South Summit in Havana, April 2000, in paragraph 54 of its Declaration."},
-     {t:"The NATO summit of 1999", why:"NATO states carried out the Kosovo campaign."},
-     {t:"The UK government in 2018", why:"The UK argued that a limited right exists."},
-     {t:"The ICJ in 1986", why:"*Nicaragua* rejected a right to intervene in support of rebels, but the quoted words are from the G77."}]},
+     {t:"The Group of 77, in 2000", ok:true, why:"The Group of 77 said this at the South Summit in Havana in April 2000, in paragraph 54 of its Declaration."},
+     {t:"The NATO summit of 1999", why:"NATO states had carried out the Kosovo campaign themselves."},
+     {t:"The UK government in 2018", why:"The UK took the opposite view and argued that a limited right exists."},
+     {t:"The ICJ in 1986", why:"In *Nicaragua*, the ICJ rejected a right to intervene in support of rebels. But the quoted words come from another body."}]},
    {id:"e4u10-q26", lesson:"e4u10-l3", level:2, q:"What did General Assembly Resolution ES-11/1 of March 2, 2022, do?", options:[
-     {t:"It deplored Russia’s aggression, by 141 votes to 5.", ok:true, why:"Right. There were 35 abstentions. Assembly resolutions are recommendations, but this one recorded a wide majority view."},
-     {t:"It authorized force against Russia.", why:"The Assembly cannot authorize force with binding effect, and it did not try to."},
-     {t:"It expelled Russia from the UN.", why:"No such step was taken."},
-     {t:"It referred the situation to the ICJ for an opinion.", why:"Ukraine itself brought a case to the ICJ."}]},
+     {t:"It deplored Russia’s aggression, by 141 votes to 5.", ok:true, why:"There were also 35 abstentions. Assembly resolutions are only recommendations, but this one showed what a wide majority thought."},
+     {t:"It authorized force against Russia.", why:"The Assembly can’t authorize force with binding effect, and it didn’t try to."},
+     {t:"It expelled Russia from the UN.", why:"The resolution didn’t expel Russia from the UN."},
+     {t:"It referred the situation to the ICJ for an opinion.", why:"The Assembly didn’t do this. Ukraine itself brought a case to the ICJ."}]},
    {id:"e4u10-q27", lesson:"e4u10-l3", level:3, q:"Fatima must summarize the legal debate over Iraq 2003 in one sentence for a neutral briefing. Which is best?", options:[
-     {t:"The coalition claimed authority; France and others disputed it.", ok:true, why:"Yes. The US, UK and Australia argued that Resolutions 678, 687 and 1441 together authorized force; France, Germany, Russia and others argued that a further Council decision was needed. It attributes both positions without loaded words."},
-     {t:"The war was an obvious crime that everyone in the world condemned.", why:"Loaded and inaccurate about the range of views."},
-     {t:"Resolution 1441 expressly authorized the invasion.", why:"It did not expressly authorize force; that was the core of the dispute."},
-     {t:"No one raised legal arguments about the war.", why:"Legal argument was central to the debate."}]},
+     {t:"The coalition claimed authority; France and others disputed it.", ok:true, why:"The US, UK and Australia argued that Resolutions 678, 687 and 1441 together authorized force. France, Germany, Russia and others argued that a further Council decision was needed. The sentence says who held which view and avoids loaded words."},
+     {t:"The war was an obvious crime that everyone in the world condemned.", why:"The language is loaded, and people’s views on the war were more divided than this."},
+     {t:"Resolution 1441 expressly authorized the invasion.", why:"Resolution 1441 did not expressly authorize force, and the dispute was mainly about that."},
+     {t:"No one raised legal arguments about the war.", why:"Governments did raise legal arguments, and these were central to the debate."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u10-q28", lesson:"e4u10-l4", level:1, q:"How far does the territorial sea extend?", options:[
-     {t:"Up to 12 nautical miles from the baseline", ok:true, why:"Right. Within it the coastal state has sovereignty, subject to innocent passage."},
-     {t:"Up to 24 nautical miles", why:"That is the outer limit of the contiguous zone."},
-     {t:"Up to 200 nautical miles", why:"That is the EEZ."},
-     {t:"Up to 350 nautical miles", why:"That is the maximum extended continental shelf, a seabed zone."}]},
+     {t:"Up to 12 nautical miles from the baseline", ok:true, why:"Within 12 nautical miles, the coastal state has sovereignty, subject to innocent passage."},
+     {t:"Up to 24 nautical miles", why:"The contiguous zone ends at 24 nautical miles."},
+     {t:"Up to 200 nautical miles", why:"The EEZ can extend up to 200 nautical miles."},
+     {t:"Up to 350 nautical miles", why:"An extended continental shelf can reach 350 nautical miles at most, and it’s a seabed zone."}]},
    {id:"e4u10-q29", lesson:"e4u10-l4", level:2, q:"A foreign fishing fleet operates 150 nautical miles off State R’s coast without permission. Which right of R is engaged?", options:[
-     {t:"Its sovereign rights over living resources in its exclusive economic zone", ok:true, why:"Yes. 150 nm is within the 200 nm EEZ."},
-     {t:"Its sovereignty over the territorial sea", why:"The territorial sea ends at 12 nm."},
-     {t:"Its customs powers in the contiguous zone", why:"The contiguous zone ends at 24 nm."},
-     {t:"No rights: this is the high seas", why:"The high seas begin beyond the EEZ."}]},
+     {t:"Its sovereign rights over living resources in its exclusive economic zone", ok:true, why:"The fleet is 150 nm from the coast, so it’s inside the EEZ, which extends to 200 nm."},
+     {t:"Its sovereignty over the territorial sea", why:"The territorial sea ends at 12 nm, so the fleet is far outside it."},
+     {t:"Its customs powers in the contiguous zone", why:"The contiguous zone ends at 24 nm, so the fleet is far outside it."},
+     {t:"No rights: this is the high seas", why:"The high seas only begin beyond the EEZ."}]},
    {id:"e4u10-q30", lesson:"e4u10-l4", level:1, q:"Under Article 121(3) of UNCLOS, what do rocks that cannot sustain human habitation or economic life of their own generate?", options:[
-     {t:"Only a territorial sea", ok:true, why:"Right. They get 12 nautical miles, with no EEZ or continental shelf. Article 121(3) limits such rocks to a territorial sea, which is why the 2016 tribunal’s classification of features mattered so much."},
-     {t:"A full EEZ and continental shelf", why:"That is for islands under Article 121(2)."},
-     {t:"Nothing at all", why:"That describes low-tide elevations outside a territorial sea, not rocks."},
-     {t:"A 24-nautical-mile territorial sea", why:"The territorial sea is 12 nm for any feature."}]},
+     {t:"Only a territorial sea", ok:true, why:"They get 12 nautical miles, but no EEZ or continental shelf. So it mattered a lot how the 2016 tribunal classified the features."},
+     {t:"A full EEZ and continental shelf", why:"Islands under Article 121(2) have these zones, but rocks like this don’t."},
+     {t:"Nothing at all", why:"A low-tide elevation outside a territorial sea generates nothing. Rocks do generate something."},
+     {t:"A 24-nautical-mile territorial sea", why:"A territorial sea is never wider than 12 nm, whatever the feature is."}]},
    {id:"e4u10-q31", lesson:"e4u10-l4", level:3, q:"A student writes: “In 2016 the tribunal gave the Spratly Islands to the Philippines, and China’s claims are therefore void.” What is wrong?", options:[
-     {t:"The tribunal did not rule on sovereignty.", ok:true, why:"Right. It ruled on maritime entitlements and conduct, and the conclusion should attribute positions. The award expressly avoided sovereignty and delimitation."},
-     {t:"Nothing: that is exactly what the 2016 award said.", why:"The award did not rule on sovereignty."},
-     {t:"The tribunal ruled for China.", why:"It found largely for the Philippines on the claims it heard."},
-     {t:"The case was decided by the ICJ.", why:"It was an UNCLOS Annex VII arbitral tribunal, with the PCA as registry."}]},
+     {t:"The tribunal did not rule on sovereignty.", ok:true, why:"The tribunal ruled on maritime entitlements and conduct, and it expressly avoided sovereignty and delimitation. The student should also say which side holds which position."},
+     {t:"Nothing: that is exactly what the 2016 award said.", why:"The award didn’t rule on sovereignty, so it can’t have given the islands to anyone."},
+     {t:"The tribunal ruled for China.", why:"The tribunal mostly found for the Philippines on the claims that it heard."},
+     {t:"The case was decided by the ICJ.", why:"An arbitral tribunal under Annex VII of UNCLOS decided the case, with the PCA as registry."}]},
    {id:"e4u10-q32", lesson:"e4u10-l4", level:2, q:"What was China’s main legal argument against the arbitration?", options:[
-     {t:"The tribunal lacked jurisdiction.", ok:true, why:"Yes. China argued the dispute concerned sovereignty and boundaries, excluded by UNCLOS and its 2006 Article 298 declaration, as set out in its 2014 Position Paper and later statements."},
-     {t:"China is not a party to UNCLOS.", why:"China is a party; that is why the case could be brought."},
-     {t:"The Philippines had no coastline on the South China Sea.", why:"Factually wrong."},
-     {t:"The tribunal had already ruled for China in 2015.", why:"The 2015 award found jurisdiction over several claims."}]},
+     {t:"The tribunal lacked jurisdiction.", ok:true, why:"China argued that the dispute was about sovereignty and boundaries. UNCLOS and China’s 2006 declaration under Article 298 exclude these. China set this out in its 2014 Position Paper and later statements."},
+     {t:"China is not a party to UNCLOS.", why:"China is a party to UNCLOS, and the case could only be brought for that reason."},
+     {t:"The Philippines had no coastline on the South China Sea.", why:"The Philippines does have a coastline on the South China Sea."},
+     {t:"The tribunal had already ruled for China in 2015.", why:"The tribunal didn’t rule for China in 2015. It found that it had jurisdiction over several claims."}]},
    {id:"e4u10-q33", lesson:"e4u10-l4", level:1, q:"What did Max Huber decide in *Island of Palmas* (1928)?", options:[
-     {t:"Effective display of authority beats discovery.", ok:true, why:"Right. Discovery gives only an inchoate title; continuous and peaceful display of state authority prevails. The Netherlands’ display of authority beat the US claim derived from Spain’s discovery."},
-     {t:"The first state to discover an island always owns it.", why:"Huber held the opposite."},
-     {t:"Islands near a continent belong to the nearest state.", why:"Proximity alone does not give title."},
-     {t:"The island should be shared.", why:"He awarded it to the Netherlands."}]},
+     {t:"Effective display of authority beats discovery.", ok:true, why:"Huber said that discovery gives only an inchoate title, while a continuous and peaceful display of state authority prevails. So the Netherlands won against the US claim, which came from Spain’s discovery."},
+     {t:"The first state to discover an island always owns it.", why:"Huber said the opposite. Discovery alone wasn’t enough."},
+     {t:"Islands near a continent belong to the nearest state.", why:"Being close to an island doesn’t give a state title to it."},
+     {t:"The island should be shared.", why:"Huber didn’t divide the island. He awarded it to the Netherlands."}]},
    {id:"e4u10-q34", lesson:"e4u10-l4", level:2, q:"State K ran a lighthouse on a disputed rock for 130 years; State L never protested until a dispute arose. Which concepts will a court weigh?", options:[
-     {t:"Effectivités and acquiescence", ok:true, why:"Yes, along with the critical date, as in *Pedra Branca* (2008), where Singapore’s conduct and Malaysia’s silence mattered."},
-     {t:"Uti possidetis only", why:"It concerns inherited colonial boundaries, which may not be at issue."},
-     {t:"Jus cogens", why:"No peremptory norm is engaged."},
-     {t:"Innocent passage", why:"That concerns navigation, not title to land."}]},
+     {t:"Effectivités and acquiescence", ok:true, why:"A court will also look at the critical date. In *Pedra Branca* (2008), Singapore’s conduct and Malaysia’s silence mattered in the same way."},
+     {t:"Uti possidetis only", why:"Uti possidetis is about inherited colonial boundaries, and these may not matter here."},
+     {t:"Jus cogens", why:"A dispute over a rock doesn’t involve a peremptory norm."},
+     {t:"Innocent passage", why:"Innocent passage is about ships passing through, not about who owns land."}]},
    {id:"e4u10-q35", lesson:"e4u10-l4", level:3, q:"Two new states emerge from a former colony and disagree over their border. One proposes redrawing it along ethnic lines; the other cites the old administrative line. Which principle supports the second, and what is the main critique?", options:[
-     {t:"Uti possidetis; critics cite its colonial origins.", ok:true, why:"Right. It was applied in *Burkina Faso/Mali* (1986). Its defenders say it prevents wars; its critics say it freezes lines drawn by empires."},
-     {t:"Terra nullius; critics say it is too recent.", why:"Terra nullius is a colonial doctrine for unclaimed land, not a border rule."},
-     {t:"The Caroline test; critics say it is too strict.", why:"That concerns self-defense."},
-     {t:"Historic rights; critics say UNCLOS replaced them.", why:"That concerns maritime claims."}]},
+     {t:"Uti possidetis; critics cite its colonial origins.", ok:true, why:"The ICJ applied it in *Burkina Faso/Mali* (1986). Its defenders say that it prevents wars. Its critics say that it freezes lines drawn by empires."},
+     {t:"Terra nullius; critics say it is too recent.", why:"Terra nullius is a colonial doctrine about unclaimed land. It doesn’t tell new states where their border is."},
+     {t:"The Caroline test; critics say it is too strict.", why:"The Caroline test is about self-defense, not about borders."},
+     {t:"Historic rights; critics say UNCLOS replaced them.", why:"Historic rights are about claims at sea, not about land borders."}]},
    {id:"e4u10-q36", lesson:"e4u10-l4", level:2, q:"Why might a long-running island dispute between two states never reach the ICJ?", options:[
-     {t:"Because the Court needs both parties’ consent.", ok:true, why:"Yes. Consent can come through a special agreement, a treaty clause or the optional clause. It is the foundation of its jurisdiction."},
-     {t:"Because the ICJ hears only human rights cases.", why:"It hears all kinds of interstate disputes."},
-     {t:"Because island disputes go only to ITLOS.", why:"Sovereignty over land is generally outside UNCLOS; the ICJ has decided many island cases."},
-     {t:"Because the Security Council must approve every case.", why:"No such approval is needed."}]},
+     {t:"Because the Court needs both parties’ consent.", ok:true, why:"States can consent through a special agreement, a treaty clause or the optional clause. Without consent, the Court has no jurisdiction."},
+     {t:"Because the ICJ hears only human rights cases.", why:"The ICJ hears all kinds of disputes between states."},
+     {t:"Because island disputes go only to ITLOS.", why:"Sovereignty over land is generally outside UNCLOS. The ICJ has decided many island cases."},
+     {t:"Because the Security Council must approve every case.", why:"The Security Council doesn’t have to approve ICJ cases."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u10-q37", lesson:"e4u10-l5", level:1, q:"Which principle did the Nuremberg tribunal establish?", options:[
-     {t:"Individuals can be criminally responsible.", ok:true, why:"Right. Individuals, including leaders, can be held responsible under international law: “crimes against international law are committed by men, not by abstract entities.”"},
-     {t:"Only states can violate international law.", why:"Nuremberg rejected this."},
-     {t:"Superior orders are a complete defense for soldiers.", why:"At most they can reduce punishment."},
-     {t:"Genocide is the gravest crime.", why:"Genocide was not charged; it was defined by treaty only in 1948."}]},
+     {t:"Individuals can be criminally responsible.", ok:true, why:"Even leaders can be held responsible under international law. The tribunal said that “crimes against international law are committed by men, not by abstract entities.”"},
+     {t:"Only states can violate international law.", why:"The tribunal rejected the idea that only states can violate international law."},
+     {t:"Superior orders are a complete defense for soldiers.", why:"Superior orders can only reduce a punishment, at most."},
+     {t:"Genocide is the gravest crime.", why:"Nobody was charged with genocide at Nuremberg. A treaty only defined it in 1948."}]},
    {id:"e4u10-q38", lesson:"e4u10-l5", level:1, q:"What was historic about the ICTR’s *Akayesu* judgment (1998)?", options:[
-     {t:"It was the first international conviction for genocide and held that rape could be an act of genocide.", ok:true, why:"Right. Nuremberg could not convict of genocide, and the ICJ judges states, not people."},
-     {t:"It was the first ICC judgment.", why:"The ICC did not exist until 2002."},
-     {t:"It convicted a former head of state.", why:"Akayesu was a former mayor."},
-     {t:"It was decided by the ICJ.", why:"The ICJ does not try individuals."}]},
+     {t:"It was the first international conviction for genocide and held that rape could be an act of genocide.", ok:true, why:"Nuremberg couldn’t convict anyone of genocide, and the ICJ judges states, not people."},
+     {t:"It was the first ICC judgment.", why:"The ICC didn’t exist until 2002, so this judgment came from another court."},
+     {t:"It convicted a former head of state.", why:"Akayesu wasn’t a head of state. He was a former mayor."},
+     {t:"It was decided by the ICJ.", why:"The ICJ doesn’t try individuals, so it can’t have decided this case."}]},
    {id:"e4u10-q39", lesson:"e4u10-l5", level:3, q:"Crimes are alleged against nationals of State M (not an ICC party) on the territory of State N (a party). M says the ICC cannot touch its nationals. Which response is most accurate?", options:[
-     {t:"The Court may act on crimes on a state party’s territory.", ok:true, why:"Right. Under Article 12 the suspect’s nationality does not matter; M’s objection is a political and legal argument some non-parties make. This is the basis of the Myanmar/Bangladesh and other situations; non-parties dispute it."},
-     {t:"M is right: the Court has no jurisdiction over non-party nationals in any circumstances.", why:"Territorial jurisdiction covers them."},
-     {t:"The Court needs the ICJ’s permission.", why:"The two courts are independent."},
-     {t:"Only the General Assembly can refer the case.", why:"Referrals come from states parties or the Security Council, or the Prosecutor acts proprio motu."}]},
+     {t:"The Court may act on crimes on a state party’s territory.", ok:true, why:"Under Article 12, the suspect’s nationality doesn’t matter if the crime happened on a state party’s territory. The Myanmar/Bangladesh situation and others are based on this. Some non-parties, like M here, dispute it with political and legal arguments."},
+     {t:"M is right: the Court has no jurisdiction over non-party nationals in any circumstances.", why:"The Court can have jurisdiction over non-party nationals, because its territorial jurisdiction covers them."},
+     {t:"The Court needs the ICJ’s permission.", why:"The ICC and the ICJ are independent, so the ICC doesn’t need permission."},
+     {t:"Only the General Assembly can refer the case.", why:"States parties or the Security Council can refer a situation, or the Prosecutor acts proprio motu."}]},
    {id:"e4u10-q40", lesson:"e4u10-l5", level:2, q:"Which describes a hybrid tribunal?", options:[
-     {t:"A court mixing national and international elements.", ok:true, why:"Yes. It mixes judges and law, often in the affected country, like the ECCC in Cambodia. Hybrids aim to combine international standards with closeness to the affected society."},
-     {t:"A UN court in The Hague with only international judges.", why:"That describes the ICTY."},
-     {t:"A national court using only domestic law.", why:"Hybrid courts mix national and international elements."},
-     {t:"An NGO-run people’s tribunal.", why:"People’s tribunals have no legal authority; hybrids are official courts."}]},
+     {t:"A court mixing national and international elements.", ok:true, why:"A hybrid tribunal mixes judges and law, often in the affected country, like the ECCC in Cambodia. Hybrids try to combine international standards with closeness to the affected society."},
+     {t:"A UN court in The Hague with only international judges.", why:"The ICTY was a court like this, but it wasn’t a hybrid."},
+     {t:"A national court using only domestic law.", why:"A hybrid court doesn’t use only national elements. It mixes them with international ones."},
+     {t:"An NGO-run people’s tribunal.", why:"A people’s tribunal has no legal authority, while a hybrid is an official court."}]},
    {id:"e4u10-q41", lesson:"e4u10-l5", level:2, q:"A state gives notice of withdrawal from the Rome Statute. What follows under Article 127?", options:[
-     {t:"It takes effect a year after notice.", ok:true, why:"Right. The Court keeps jurisdiction over crimes committed while the state was a party, as the Philippines case showed."},
-     {t:"Withdrawal is immediate and erases past jurisdiction.", why:"There is a one-year delay and no erasure."},
-     {t:"Withdrawal needs the Security Council’s approval.", why:"It is a unilateral treaty act."},
+     {t:"It takes effect a year after notice.", ok:true, why:"The Court keeps jurisdiction over crimes committed while the state was a party, as the Philippines case showed."},
+     {t:"Withdrawal is immediate and erases past jurisdiction.", why:"A withdrawal only takes effect after one year, and it doesn’t erase the Court’s jurisdiction over the past."},
+     {t:"Withdrawal needs the Security Council’s approval.", why:"A state can withdraw from the treaty on its own. It doesn’t need anybody’s approval."},
      {t:"Withdrawal is impossible.", why:"Several states have withdrawn, including Burundi and the Philippines."}]},
    {id:"e4u10-q42", lesson:"e4u10-l5", level:1, q:"As of November 2026, which statement about ICC membership is accurate?", options:[
-     {t:"There were 125 states parties.", ok:true, why:"Right. Burkina Faso, Mali, Niger, Venezuela and Chad had given notice of withdrawal taking effect in 2027, according to reports in 2026; Hungary reversed its planned withdrawal and remained a party."},
-     {t:"Every UN member was a party.", why:"China, India, Russia and the United States, among others, are not parties."},
-     {t:"Hungary had left the Court in 2026.", why:"Hungary reversed its planned withdrawal in 2026 and remained a party."},
+     {t:"There were 125 states parties.", ok:true, why:"According to reports in 2026, Burkina Faso, Mali, Niger, Venezuela and Chad had given notice of withdrawal taking effect in 2027. Hungary reversed its planned withdrawal and remained a party."},
+     {t:"Every UN member was a party.", why:"China, India, Russia and the United States, among others, aren’t parties."},
+     {t:"Hungary had left the Court in 2026.", why:"Hungary had planned to leave, but it reversed this in 2026 and remained a party."},
      {t:"The ICC had no states parties in Asia.", why:"Several Asia-Pacific states are parties, including Japan, South Korea and Bangladesh."}]},
    {id:"e4u10-q43", lesson:"e4u10-l5", level:3, q:"Amara writes: “The ICC is a neo-colonial court because it only prosecutes Africans.” What would a balanced seminar response include?", options:[
-     {t:"That the AU raised this critique, and that there are replies.", ok:true, why:"Yes. The African Union and others made this critique; several African cases were self-referrals, and the Court has since opened situations and issued warrants elsewhere. It attributes the critique and gives the main replies."},
-     {t:"That the claim is simply true and needs no discussion.", why:"Contested claims need attribution and counter-arguments."},
-     {t:"That the claim is simply false and was never made seriously.", why:"The critique was made seriously by the AU and scholars."},
-     {t:"That the ICC has never prosecuted anyone from Africa.", why:"Factually wrong."}]},
+     {t:"That the AU raised this critique, and that there are replies.", ok:true, why:"The African Union and others made this critique. But several African states referred their own cases, and the Court has since opened situations and issued warrants elsewhere. A balanced response says whose critique it is and gives the main replies."},
+     {t:"That the claim is simply true and needs no discussion.", why:"Amara’s claim is contested. A balanced response says who holds this view and also gives the counter-arguments."},
+     {t:"That the claim is simply false and was never made seriously.", why:"The AU and scholars did make this critique seriously."},
+     {t:"That the ICC has never prosecuted anyone from Africa.", why:"The ICC has prosecuted people from Africa, so this is factually wrong."}]},
    {id:"e4u10-q44", lesson:"e4u10-l5", level:1, q:"Which work is central to TWAIL?", options:[
-     {t:"Anghie, *Imperialism, Sovereignty and the Making of International Law* (2005)", ok:true, why:"Right: the “dynamic of difference” argument."},
-     {t:"Goldsmith and Posner, *The Limits of International Law* (2005)", why:"A rational-choice skeptic’s book."},
-     {t:"Charlesworth and Chinkin, *The Boundaries of International Law* (2000)", why:"A feminist classic."},
-     {t:"Henkin, *How Nations Behave* (1968)", why:"A classic on compliance."}]},
+     {t:"Anghie, *Imperialism, Sovereignty and the Making of International Law* (2005)", ok:true, why:"Anghie’s book argues that a “dynamic of difference” shaped international law."},
+     {t:"Goldsmith and Posner, *The Limits of International Law* (2005)", why:"Goldsmith and Posner are rational-choice skeptics, so their book belongs to a different approach."},
+     {t:"Charlesworth and Chinkin, *The Boundaries of International Law* (2000)", why:"Charlesworth and Chinkin’s book is a feminist classic."},
+     {t:"Henkin, *How Nations Behave* (1968)", why:"Henkin’s book is a classic on compliance."}]},
    {id:"e4u10-q45", lesson:"e4u10-l5", level:2, q:"Which idea is most associated with feminist approaches to international law?", options:[
-     {t:"The public/private divide hid harm to women.", ok:true, why:"Right. It kept much harm to women outside international concern: a core argument of Charlesworth, Chinkin and Wright (1991)."},
-     {t:"Colonialism shaped the concept of sovereignty.", why:"That is TWAIL’s central theme."},
-     {t:"States comply when compliance pays.", why:"A rational-choice argument."},
-     {t:"Islands generate maritime zones.", why:"A law of the sea rule."}]}
+     {t:"The public/private divide hid harm to women.", ok:true, why:"Because of this divide, much harm to women stayed outside international concern. This is a core argument of Charlesworth, Chinkin and Wright (1991)."},
+     {t:"Colonialism shaped the concept of sovereignty.", why:"This idea is the central theme of TWAIL."},
+     {t:"States comply when compliance pays.", why:"This argument comes from rational-choice theory."},
+     {t:"Islands generate maritime zones.", why:"This is a rule from the law of the sea."}]}
   ]
 });

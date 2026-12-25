@@ -118,60 +118,60 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u8-l1-x1", type:"mcq", q:"In Alejandro’s ゼミ, each member presents one chapter of a book that everyone is reading together. What is this kind of ゼミ activity called?", options:[
-      {t:"輪読", ok:true, why:"輪読 is reading a book together, with members taking turns to present its chapters."},
-      {t:"学会発表", why:"A 学会発表 is a talk at an academic society’s conference, not a chapter in a class reading."},
-      {t:"卒論中間発表", why:"That is an interim presentation of your own graduation thesis."},
-      {t:"履歴書", why:"A 履歴書 is a job résumé, not a presentation at all."}
+      {t:"輪読", ok:true, why:"In 輪読, a group reads a book together, and the members take turns presenting its chapters."},
+      {t:"学会発表", why:"A 学会発表 is a talk at an academic society’s conference. Alejandro is presenting a chapter in class."},
+      {t:"卒論中間発表", why:"At a 卒論中間発表, you give an interim report on your own graduation thesis. This group is presenting someone else’s book."},
+      {t:"履歴書", why:"A 履歴書 is the résumé you write when you apply for a job, so it has nothing to do with presenting."}
     ]},
     {id:"e1u8-l1-x2", type:"sort", q:"Following the usual convention, which lines belong on the written レジュメ and which would you say aloud in the talk?", buckets:["Written on the レジュメ","Said aloud in the talk"], items:[
-      {t:"1. 研究の背景と目的", b:0, why:"A numbered heading that ends on a noun (体言止め): typical レジュメ style."},
-      {t:"・学年が上がるにつれて、アルバイト時間は減少", b:0, why:"A short bullet with a noun ending: written summary style."},
-      {t:"参考文献", b:0, why:"The reference list belongs on the written handout."},
-      {t:"次に、調査の方法について説明します。", b:1, why:"A spoken signpost in です・ます: it guides listeners through the talk."},
-      {t:"こちらの表をご覧ください。", b:1, why:"You say this aloud to direct attention to a table."},
-      {t:"以上で発表を終わります。", b:1, why:"The spoken closing phrase."}
+      {t:"1. 研究の背景と目的", b:0, why:"This numbered heading ends on a noun (体言止め), which is typical レジュメ style."},
+      {t:"・学年が上がるにつれて、アルバイト時間は減少", b:0, why:"This short bullet ends on a noun, as written summaries often do."},
+      {t:"参考文献", b:0, why:"Listeners need to be able to look up your sources, so the reference list goes on the written handout."},
+      {t:"次に、調査の方法について説明します。", b:1, why:"This sentence is in です・ます and tells listeners which part of the talk comes next, so you say it aloud."},
+      {t:"こちらの表をご覧ください。", b:1, why:"You say this aloud when you want everyone to look at a table."},
+      {t:"以上で発表を終わります。", b:1, why:"This is what you say when you reach the end of your talk."}
     ]},
     {id:"e1u8-l1-x3", type:"order", q:"Put the stages of a ゼミ research presentation in order.", items:[
-      {t:"「経済学部3年の〇〇です。本日は〜について発表いたします。」", why:"First: name and topic."},
-      {t:"「本発表の構成は、次のとおりです。」", why:"Second: the outline, so listeners know the route."},
-      {t:"「まず、研究の背景と目的について述べます。」", why:"The content starts with background and aim."},
-      {t:"「次に、調査の結果について説明します。」", why:"Then method and results."},
-      {t:"「この結果から、〜と考えられます。」", why:"Then the discussion: your interpretation of the results."},
-      {t:"「以上で発表を終わります。ご清聴ありがとうございました。」", why:"Last: the closing phrase, before questions."}
+      {t:"「経済学部3年の〇〇です。本日は〜について発表いたします。」", why:"Start with your name and your topic, so everyone knows who is speaking and what about."},
+      {t:"「本発表の構成は、次のとおりです。」", why:"Give the outline second, so listeners know what’s coming."},
+      {t:"「まず、研究の背景と目的について述べます。」", why:"After the outline, the content itself starts with the background and aim."},
+      {t:"「次に、調査の結果について説明します。」", why:"Once the background is clear, you go on to the method and the results."},
+      {t:"「この結果から、〜と考えられます。」", why:"After the results comes the discussion, where you say how you interpret them."},
+      {t:"「以上で発表を終わります。ご清聴ありがとうございました。」", why:"The closing phrase comes last, just before the questions."}
     ]},
     {id:"e1u8-l1-x4", type:"match", q:"Match each phrase to its job in a 発表.", pairs:[
-      ["「本日は〜について発表いたします。」","Announce the topic","The opening line that states the topic, with polite いたします."],
-      ["「本発表の構成は、次のとおりです。」","Give the outline","It introduces the list of parts: まず…、次に…、最後に…"],
-      ["「レジュメの2ページをご覧ください。」","Point listeners to the handout","ご覧ください asks the audience to look, politely."],
-      ["「ここから、〜ことがわかります。」","State what a figure clearly shows","わかる reports what the data show, before any interpretation."],
-      ["「以上で発表を終わります。」","Close the talk","以上で marks the end of what you have to say."]
+      ["「本日は〜について発表いたします。」","Announce the topic","Speakers open with this line to state the topic, and いたします makes it polite."],
+      ["「本発表の構成は、次のとおりです。」","Give the outline","After this sentence, you list the parts of your talk: まず…、次に…、最後に…"],
+      ["「レジュメの2ページをご覧ください。」","Point listeners to the handout","ご覧ください is a polite way to ask the audience to look at something, here page 2 of the handout."],
+      ["「ここから、〜ことがわかります。」","State what a figure clearly shows","With わかる, you report what the data show, before you interpret anything."],
+      ["「以上で発表を終わります。」","Close the talk","以上で tells listeners that you’ve said everything you wanted to say."]
     ]},
     {id:"e1u8-l1-x5", type:"mcq", q:"Hana wants to introduce a graph in her ゼミ talk. Which sentence is the best first sentence?", options:[
-      {t:"「図2は、学年別の平均睡眠時間を示したものです。」", ok:true, why:"It says what the figure shows before any interpretation, in a clear です・ます sentence."},
-      {t:"「図2を見てください、めっちゃ減ってます。」", why:"めっちゃ is casual 話し言葉, and it jumps to a conclusion before saying what the graph shows."},
-      {t:"「図2から、学生は睡眠不足であると断定できます。」", why:"An interpretation stated far too strongly, before the listeners know what the axes are."},
-      {t:"「図2は、学年別の平均睡眠時間を示したものである。」", why:"Correct Japanese, but である体 is the written style; in a spoken 発表, です・ます is expected."}
+      {t:"「図2は、学年別の平均睡眠時間を示したものです。」", ok:true, why:"Hana first says what the figure shows and leaves the interpretation for later. The sentence is also in clear です・ます."},
+      {t:"「図2を見てください、めっちゃ減ってます。」", why:"めっちゃ is casual 話し言葉. The sentence also jumps to a conclusion before saying what the graph shows."},
+      {t:"「図2から、学生は睡眠不足であると断定できます。」", why:"This interpretation is far too strong, and it comes before the listeners even know what the axes are."},
+      {t:"「図2は、学年別の平均睡眠時間を示したものである。」", why:"The Japanese is correct, but である体 is the written style. In a spoken 発表, people expect です・ます."}
     ]},
     {id:"e1u8-l1-x6", type:"spot", q:"Tap every phrase in this practice script that is **too casual** for a ゼミ 発表.", ask:"is too casual", parts:[
-      {t:"えっと、じゃあ始めます。", flag:true, why:"Filler (えっと) and casual じゃあ. Use 「それでは、発表を始めます。」"},
+      {t:"えっと、じゃあ始めます。", flag:true, why:"えっと is a filler and じゃあ is casual. Use 「それでは、発表を始めます。」"},
       " ",
-      {t:"本日は、留学生の住まい探しについて発表いたします。", flag:false, why:"The standard polite opening."},
+      {t:"本日は、留学生の住まい探しについて発表いたします。", flag:false, why:"This is the standard polite way to open a talk."},
       " ",
-      {t:"まず、研究の背景について説明します。", flag:false, why:"A clear, polite signpost."},
+      {t:"まず、研究の背景について説明します。", flag:false, why:"This sentence is polite, and it tells listeners clearly which part comes next."},
       " ",
-      {t:"で、結果なんですけど、", flag:true, why:"「で、」 and 「〜なんですけど」 are conversational. Use 「次に、結果について説明します。」"},
+      {t:"で、結果なんですけど、", flag:true, why:"「で、」 and 「〜なんですけど」 belong in conversation. Use 「次に、結果について説明します。」"},
       " ",
-      {t:"こちらのグラフをご覧ください。", flag:false, why:"Polite and standard."},
+      {t:"こちらのグラフをご覧ください。", flag:false, why:"This is the standard polite way to point listeners to a graph."},
       " ",
-      {t:"家賃がめっちゃ上がってます。", flag:true, why:"めっちゃ and the shortened 〜てます are casual. Use 「家賃が大きく上昇しています。」"},
+      {t:"家賃がめっちゃ上がってます。", flag:true, why:"めっちゃ and the shortened 〜てます are both casual. Use 「家賃が大きく上昇しています。」"},
       " ",
-      {t:"以上で発表を終わります。", flag:false, why:"The standard closing."}
+      {t:"以上で発表を終わります。", flag:false, why:"Speakers normally close a 発表 with this polite sentence."}
     ]},
     {id:"e1u8-l1-x7", type:"mcq", q:"How do you read ご清聴 in 「ご清聴ありがとうございました」?", options:[
-      {t:"ごせいちょう", ok:true, why:"清 is せい and 聴 is ちょう here: ご清聴, “your attentive listening”."},
-      {t:"ごせいとう", why:"聴 is read ちょう, not とう."},
-      {t:"ごしんちょう", why:"清 is read せい here; しんちょう is a different word (慎重, careful)."},
-      {t:"ごせいきょう", why:"聴 is not read きょう."}
+      {t:"ごせいちょう", ok:true, why:"Here 清 is read せい and 聴 is read ちょう. ご清聴 means “your attentive listening”."},
+      {t:"ごせいとう", why:"The last kanji, 聴, is read ちょう, not とう."},
+      {t:"ごしんちょう", why:"Here 清 is read せい. しんちょう is a different word (慎重, careful)."},
+      {t:"ごせいきょう", why:"The last kanji, 聴, isn’t read きょう."}
     ]}
    ],
    apply:{intro:"The last task asks you to record yourself speaking. Your recordings are for you only.", tasks:[
@@ -279,56 +279,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u8-l2-x1", type:"order", q:"Put the moves of a good answer in 質疑応答 in order.", items:[
-      {t:"「ご質問ありがとうございます。」", why:"First, thank the questioner."},
-      {t:"「〜ということでしょうか。」", why:"Then check you understood the question."},
-      {t:"「結論から申し上げますと、〜です。」", why:"Answer with the conclusion first."},
-      {t:"「というのは、〜からです。」", why:"Then give the reason."},
-      {t:"「以上ですが、よろしいでしょうか。」", why:"Finally, check that you have answered what they asked."}
+      {t:"「ご質問ありがとうございます。」", why:"Thank the person for the question before you do anything else."},
+      {t:"「〜ということでしょうか。」", why:"Next, check that you’ve understood the question."},
+      {t:"「結論から申し上げますと、〜です。」", why:"When you answer, give your conclusion first."},
+      {t:"「というのは、〜からです。」", why:"Once they’ve heard your conclusion, explain the reason for it."},
+      {t:"「以上ですが、よろしいでしょうか。」", why:"At the end, check that you’ve answered what they asked."}
     ]},
     {id:"e1u8-l2-x2", type:"mcq", q:"In 質疑応答, a teacher asks Sione about a statistic he hasn’t checked. Which reply is best?", options:[
-      {t:"「勉強不足で申し訳ありませんが、その数字はまだ確認しておりません。調べて、後日ご報告いたします。」", ok:true, why:"Honest, polite and helpful: it admits the gap with the set phrase and offers to follow up."},
-      {t:"「たぶん30％ぐらいだと思います。」", why:"A guessed number presented as an answer. If it’s wrong, it misleads everyone, and たぶん…ぐらい is casual."},
-      {t:"「それは今日の発表とは関係ありません。」", why:"Rude, and it closes down a fair question."},
-      {t:"「わかりません。」", why:"Honest, but abrupt, and it offers nothing. Add the polite frame and an offer to check."}
+      {t:"「勉強不足で申し訳ありませんが、その数字はまだ確認しておりません。調べて、後日ご報告いたします。」", ok:true, why:"Sione admits politely, with a set phrase, that he hasn’t checked the number. He also offers to find out and report back."},
+      {t:"「たぶん30％ぐらいだと思います。」", why:"Sione would be presenting a guess as an answer, and a wrong number would mislead everyone. たぶん…ぐらい is also casual."},
+      {t:"「それは今日の発表とは関係ありません。」", why:"The teacher asked a fair question, and this rude reply shuts it down."},
+      {t:"「わかりません。」", why:"This is honest, but it sounds abrupt and offers no help. Add the polite set phrase and an offer to check."}
     ]},
     {id:"e1u8-l2-x3", type:"sort", q:"Sort these ゼミ comments by what they do.", buckets:["賛成 (agree)","反対 (disagree)","補足 (add a point)"], items:[
-      {t:"「ハサンさんの意見に賛成です。というのも、調査の結果とも一致するからです。」", b:0, why:"Agrees and gives a reason."},
-      {t:"「私も同じ考えです。」", b:0, why:"A short statement of agreement."},
-      {t:"「確かにその点はあると思います。ただ、別の見方もできるのではないでしょうか。」", b:1, why:"Concedes, then disagrees softly with ただ and 〜ではないでしょうか."},
-      {t:"「おっしゃることはわかるのですが、データが少し古いのではないでしょうか。」", b:1, why:"A cushioned disagreement about the data."},
-      {t:"「今の点に一つ補足すると、地方では状況が少し違います。」", b:2, why:"補足すると adds information to the point just made."},
-      {t:"「付け加えると、留学生の場合も同じ傾向があります。」", b:2, why:"付け加えると (to add) introduces extra support."}
+      {t:"「ハサンさんの意見に賛成です。というのも、調査の結果とも一致するからです。」", b:0, why:"The speaker says 賛成です and then gives a reason for agreeing."},
+      {t:"「私も同じ考えです。」", b:0, why:"「同じ考えです」 is a short way to say that you agree."},
+      {t:"「確かにその点はあると思います。ただ、別の見方もできるのではないでしょうか。」", b:1, why:"The speaker first admits that the point is partly right, then disagrees softly with ただ and 〜ではないでしょうか."},
+      {t:"「おっしゃることはわかるのですが、データが少し古いのではないでしょうか。」", b:1, why:"The speaker doubts the data, but softens the disagreement by first showing that they understand the point."},
+      {t:"「今の点に一つ補足すると、地方では状況が少し違います。」", b:2, why:"With 補足すると, you add information to the point that was just made."},
+      {t:"「付け加えると、留学生の場合も同じ傾向があります。」", b:2, why:"付け加えると means “to add”, and it introduces extra support."}
     ]},
     {id:"e1u8-l2-x4", type:"match", q:"Match each クッション言葉 to the situation it suits best.", pairs:[
-      ["恐れ入りますが","Asking a professor a question or a favor","A polite cushion for troubling someone senior."],
-      ["差し支えなければ","Asking for information they may prefer not to share","It means “if it’s no problem for you”, leaving room to say no."],
-      ["お手数をおかけしますが","Asking someone to do extra work for you","It acknowledges the trouble (手数) you are causing."],
-      ["せっかくですが","Declining a kind offer","It recognizes the kindness before saying no."]
+      ["恐れ入りますが","Asking a professor a question or a favor","恐れ入りますが is a polite phrase for when you have to trouble someone senior."],
+      ["差し支えなければ","Asking for information they may prefer not to share","差し支えなければ means “if it’s no problem for you”, so the other person can easily say no."],
+      ["お手数をおかけしますが","Asking someone to do extra work for you","With this phrase, you show that you know you’re causing the other person trouble (手数)."],
+      ["せっかくですが","Declining a kind offer","せっかくですが shows that you appreciate the kindness before you say no."]
     ]},
     {id:"e1u8-l2-x5", type:"mcq", q:"In a ゼミ discussion, Mei disagrees with a classmate who said remote classes suit all students. Which is the best way to say it?", options:[
-      {t:"「確かに、通学の時間が減るという利点はあると思います。ただ、通信環境が十分でない学生もいるのではないでしょうか。」", ok:true, why:"Concedes a real point, turns with ただ, and states the disagreement clearly but softly with 〜ではないでしょうか."},
-      {t:"「それは違います。」", why:"Blunt: it rejects the point without acknowledging it or giving a reason."},
-      {t:"「まあ、いろいろな考え方がありますよね。」", why:"So soft that no point is made; the discussion doesn’t move."},
-      {t:"「通信環境が十分でない学生もいるので、その意見は間違っています。」", why:"Gives a reason, but 間違っています is a strong judgment on a classmate’s view; the concession pattern is expected."}
+      {t:"「確かに、通学の時間が減るという利点はあると思います。ただ、通信環境が十分でない学生もいるのではないでしょうか。」", ok:true, why:"Mei first accepts a real advantage. Then she turns with ただ and disagrees clearly but softly with 〜ではないでしょうか."},
+      {t:"「それは違います。」", why:"This is blunt. It rejects the classmate’s point without recognizing anything in it or giving a reason."},
+      {t:"「まあ、いろいろな考え方がありますよね。」", why:"This is so soft that Mei doesn’t say what she thinks, and the discussion can’t move on."},
+      {t:"「通信環境が十分でない学生もいるので、その意見は間違っています。」", why:"Mei does give a reason, but 間違っています judges a classmate’s view harshly. She’s expected to accept part of the point first."}
     ]},
     {id:"e1u8-l2-x6", type:"spot", q:"Tap every reply in this 質疑応答 transcript that is **inappropriate**.", ask:"is inappropriate", parts:[
-      {t:"「ご質問ありがとうございます。」", flag:false, why:"The standard first move."},
+      {t:"「ご質問ありがとうございます。」", flag:false, why:"People normally start their answer by thanking the questioner."},
       " ",
       {t:"「は？　どういう意味ですか。」", flag:true, why:"「は？」 sounds rude. Use 「恐れ入りますが、もう一度おっしゃっていただけますか。」"},
       " ",
-      {t:"「サンプルの選び方について、ということでしょうか。」", flag:false, why:"A good check of the question."},
+      {t:"「サンプルの選び方について、ということでしょうか。」", flag:false, why:"The speaker makes sure they’ve understood the question before answering, which is a good idea."},
       " ",
-      {t:"「それは先生の勘違いだと思います。」", flag:true, why:"Telling a teacher they are mistaken (勘違い) is face-threatening. Thank them, then explain your reasoning."},
+      {t:"「それは先生の勘違いだと思います。」", flag:true, why:"If you tell a teacher that they’re mistaken (勘違い), they may lose face. Thank them, then explain your reasoning."},
       " ",
-      {t:"「確認して、後日ご報告いたします。」", flag:false, why:"A polite, honest offer to follow up."},
+      {t:"「確認して、後日ご報告いたします。」", flag:false, why:"The speaker is polite and honest, and offers to check and report back."},
       " ",
-      {t:"「知らないけど、たぶん大丈夫です。」", flag:true, why:"Casual and dismissive. Say 勉強不足で申し訳ありませんが… and offer to check."}
+      {t:"「知らないけど、たぶん大丈夫です。」", flag:true, why:"This sounds casual and dismissive. Say 勉強不足で申し訳ありませんが… and offer to check."}
     ]},
     {id:"e1u8-l2-x7", type:"mcq", q:"At a conference, Kofi wants to ask the speaker a question. How should he begin?", options:[
-      {t:"「〇〇大学のコフィ・メンサです。貴重なご発表、ありがとうございました。一点、質問させてください。」", ok:true, why:"Affiliation and name, thanks, and how many questions: the standard opening at a 学会."},
-      {t:"「質問です。サンプルが少なすぎませんか。」", why:"No name, no thanks, and a blunt challenge. The content may be fair, but the frame is missing."},
-      {t:"「すみません、ちょっといいですか。」", why:"Casual, and it doesn’t say who he is or what he wants to ask."},
-      {t:"「私は〇〇大学のコフィ・メンサと申します。私の研究について説明させてください。」", why:"The 質疑応答 is for questions to the speaker, not for presenting your own research."}
+      {t:"「〇〇大学のコフィ・メンサです。貴重なご発表、ありがとうございました。一点、質問させてください。」", ok:true, why:"Kofi gives his university and name, says thank you, and says how many questions he has. This is the standard opening at a 学会."},
+      {t:"「質問です。サンプルが少なすぎませんか。」", why:"Kofi doesn’t give his name or say thank you, and he challenges the speaker bluntly. His point may be fair, but he needs a polite opening first."},
+      {t:"「すみません、ちょっといいですか。」", why:"This is casual, and Kofi doesn’t say who he is or what he wants to ask."},
+      {t:"「私は〇〇大学のコフィ・メンサと申します。私の研究について説明させてください。」", why:"In the 質疑応答, people ask the speaker questions. Kofi shouldn’t use the time to present his own research."}
     ]}
    ],
    apply:{intro:"These tasks work best with a real ゼミ or study group, but you can do them on your own with a recorded talk.", tasks:[
@@ -452,55 +452,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u8-l3-x1", type:"sort", q:"Sort these verbs: which are 尊敬語 (for the professor’s actions) and which are 謙譲語 (for your own)?", buckets:["尊敬語","謙譲語 (Ⅰ or Ⅱ)"], items:[
-      {t:"いらっしゃる", b:0, why:"The 尊敬語 of いる, 行く and 来る."},
-      {t:"おっしゃる", b:0, why:"The 尊敬語 of 言う."},
-      {t:"ご覧になる", b:0, why:"The 尊敬語 of 見る."},
-      {t:"くださる", b:0, why:"The 尊敬語 of くれる: the professor gives to you."},
-      {t:"伺う", b:1, why:"謙譲語Ⅰ: you visit or ask the person you respect."},
-      {t:"拝見する", b:1, why:"謙譲語Ⅰ: you look at the respected person’s thing."},
-      {t:"申す", b:1, why:"謙譲語Ⅱ: you say, politely to your listener."},
-      {t:"参る", b:1, why:"謙譲語Ⅱ: you go or come, politely to your listener."}
+      {t:"いらっしゃる", b:0, why:"いらっしゃる is the 尊敬語 of いる, 行く and 来る."},
+      {t:"おっしゃる", b:0, why:"おっしゃる is the 尊敬語 of 言う."},
+      {t:"ご覧になる", b:0, why:"ご覧になる is the 尊敬語 of 見る."},
+      {t:"くださる", b:0, why:"くださる is the 尊敬語 of くれる. You use it when the professor gives something to you."},
+      {t:"伺う", b:1, why:"伺う is 謙譲語Ⅰ. You use it when you visit or ask the person you respect."},
+      {t:"拝見する", b:1, why:"拝見する is 謙譲語Ⅰ. You use it when you look at something that belongs to the person you respect."},
+      {t:"申す", b:1, why:"申す is 謙譲語Ⅱ. You use it for your own saying, to be polite to your listener."},
+      {t:"参る", b:1, why:"参る is 謙譲語Ⅱ. You use it for your own going or coming, to be polite to your listener."}
     ]},
     {id:"e1u8-l3-x2", type:"match", q:"Match each plain verb to its 尊敬語 form.", pairs:[
       ["言う","おっしゃる","おっしゃる is the special 尊敬語 verb for saying."],
       ["見る","ご覧になる","ご覧になる is the special 尊敬語 verb for seeing."],
       ["する","なさる","なさる is the 尊敬語 of する."],
-      ["くれる","くださる","くださる: someone respected gives to you."],
+      ["くれる","くださる","You use くださる when someone you respect gives something to you."],
       ["知っている","ご存じだ","ご存じだ (ご存じです) is the 尊敬語 of 知っている."]
     ]},
     {id:"e1u8-l3-x3", type:"match", q:"Match each plain verb to its special 謙譲語Ⅰ form.", pairs:[
-      ["見る (their paper)","拝見する","拝見する: you look at something belonging to the person you respect."],
-      ["もらう","いただく","いただく: you receive from someone you respect."],
-      ["会う","お目にかかる","お目にかかる: you meet the person you respect."],
-      ["読む (their book)","拝読する","拝読する: you read the respected person’s writing."]
+      ["見る (their paper)","拝見する","You use 拝見する when you look at something that belongs to the person you respect."],
+      ["もらう","いただく","You use いただく when you receive something from someone you respect."],
+      ["会う","お目にかかる","You use お目にかかる when you meet the person you respect."],
+      ["読む (their book)","拝読する","You use 拝読する when you read something that the person you respect has written."]
     ]},
     {id:"e1u8-l3-x4", type:"mcq", q:"You are telling your professor your plans. Choose the best verb: 「明日は、弟のところに（　）。」", options:[
-      {t:"参ります", ok:true, why:"謙譲語Ⅱ: polite to the professor you are talking to, without raising your brother."},
-      {t:"伺います", why:"伺う is 謙譲語Ⅰ: it would raise the person you visit, your own younger brother. Wrong direction."},
-      {t:"いらっしゃいます", why:"いらっしゃる is 尊敬語: it would raise yourself."},
-      {t:"お越しになります", why:"お越しになる is 尊敬語, for a respected person’s coming or going, not yours."}
+      {t:"参ります", ok:true, why:"参ります is 謙譲語Ⅱ. It’s polite to the professor you’re talking to, and it doesn’t raise your brother."},
+      {t:"伺います", why:"伺う is 謙譲語Ⅰ, so it raises the person you visit. Here that would be your own younger brother."},
+      {t:"いらっしゃいます", why:"いらっしゃる is 尊敬語, so you’d be raising yourself."},
+      {t:"お越しになります", why:"お越しになる is 尊敬語. You use it when a respected person comes or goes, not for yourself."}
     ]},
     {id:"e1u8-l3-x5", type:"sort", q:"Following 敬語の指針, sort these into 謙譲語Ⅰ, 謙譲語Ⅱ or 美化語.", buckets:["謙譲語Ⅰ","謙譲語Ⅱ (丁重語)","美化語"], items:[
-      {t:"伺う", b:0, why:"Raises the person you visit or ask."},
-      {t:"拝見する", b:0, why:"Raises the owner of what you look at."},
-      {t:"（先生に）お届けする", b:0, why:"お〜する raises the person who receives."},
-      {t:"参る", b:1, why:"Polite to the listener; raises nobody."},
-      {t:"申す", b:1, why:"Polite to the listener about your own saying."},
-      {t:"いたす", b:1, why:"Polite to the listener about your own doing."},
-      {t:"お茶", b:2, why:"A refined word; nobody is raised."},
-      {t:"ご飯", b:2, why:"A refined word; nobody is raised."}
+      {t:"伺う", b:0, why:"伺う raises the person you visit or ask."},
+      {t:"拝見する", b:0, why:"拝見する raises the person whose things you look at."},
+      {t:"（先生に）お届けする", b:0, why:"お〜する raises the person who receives something, here the teacher."},
+      {t:"参る", b:1, why:"参る is polite to the listener and doesn’t raise anybody."},
+      {t:"申す", b:1, why:"You use 申す for your own saying, and it’s polite to the listener."},
+      {t:"いたす", b:1, why:"You use いたす for something you do yourself, and it’s polite to the listener."},
+      {t:"お茶", b:2, why:"The お only makes the word 茶 sound more refined. It doesn’t raise anybody."},
+      {t:"ご飯", b:2, why:"The ご only makes the word sound more refined. It doesn’t raise anybody."}
     ]},
     {id:"e1u8-l3-x6", type:"mcq", q:"In 「先生のご研究について、お話を伺いたいと思っております」, what is the ご in ご研究?", options:[
-      {t:"尊敬語: it is the professor’s own research", ok:true, why:"お／ご on the respected person’s own things raises them."},
+      {t:"尊敬語: it is the professor’s own research", ok:true, why:"When you put お／ご on something that belongs to a respected person, you raise that person."},
       {t:"謙譲語Ⅰ: it is research going toward the professor", why:"The research belongs to the professor; it isn’t something you give them."},
-      {t:"謙譲語Ⅱ: it is polite to the listener", why:"謙譲語Ⅱ is for your own actions, such as 参ります and いたします."},
-      {t:"美化語: it just makes the word refined", why:"美化語 is for neutral things like お茶. Here the ご raises the professor as the owner."}
+      {t:"謙譲語Ⅱ: it is polite to the listener", why:"謙譲語Ⅱ is for things you do yourself, as in 参ります and いたします."},
+      {t:"美化語: it just makes the word refined", why:"美化語 is for neutral things like お茶. Here the ご raises the professor, because the research is theirs."}
     ]},
     {id:"e1u8-l3-x7", type:"mcq", q:"How is 謙譲語 read?", options:[
-      {t:"けんじょうご", ok:true, why:"謙 けん, 譲 じょう, 語 ご: けんじょうご (*kenjōgo*)."},
-      {t:"けんそんご", why:"謙遜 (けんそん, modesty) is a different word. 譲 is read じょう."},
-      {t:"けんじょご", why:"譲 has a long vowel: じょう, not じょ."},
-      {t:"けんしょうご", why:"譲 is じょう (voiced), not しょう."}
+      {t:"けんじょうご", ok:true, why:"謙 is read けん, 譲 is じょう and 語 is ご, so the word is けんじょうご (*kenjōgo*)."},
+      {t:"けんそんご", why:"けんそん (謙遜, modesty) is a different word. Here 譲 is read じょう."},
+      {t:"けんじょご", why:"The vowel in 譲 is long, so it’s じょう, not じょ."},
+      {t:"けんしょうご", why:"譲 starts with a voiced sound, so it’s じょう, not しょう."}
     ]}
    ],
    apply:{intro:"Keep the tables in this lesson open as you work.", tasks:[
@@ -609,57 +609,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u8-l4-x1", type:"mcq", q:"Fill the gap in a message to your supervisor: 「昨日のゼミで先生が（　）とおり、もう一度データを確認しました。」", options:[
-      {t:"おっしゃった", ok:true, why:"The professor’s saying takes the 尊敬語 おっしゃる, used once."},
-      {t:"おっしゃられた", why:"二重敬語: おっしゃる is already 尊敬語, so 〜れる doubles it."},
-      {t:"申された", why:"申す is 謙譲語Ⅱ, for your own saying; adding 〜れる doesn’t turn it into respect for the professor."},
-      {t:"申した", why:"申す is for your own saying. Used for the professor, it lowers them."}
+      {t:"おっしゃった", ok:true, why:"The professor is the one who said it, so you use the 尊敬語 おっしゃる, and one respectful form is enough."},
+      {t:"おっしゃられた", why:"This is 二重敬語. おっしゃる is already 尊敬語, so adding 〜れる doubles it."},
+      {t:"申された", why:"申す is 謙譲語Ⅱ, for your own saying. Adding 〜れる doesn’t make it respectful to the professor."},
+      {t:"申した", why:"申す is for your own saying. If you use it for the professor, you lower them."}
     ]},
     {id:"e1u8-l4-x2", type:"mcq", q:"According to 敬語の指針, which of these double forms is **accepted by custom**?", options:[
-      {t:"お召し上がりになる", ok:true, why:"The guidelines list お召し上がりになる (with お見えになる) as an established 尊敬語 form, even though it technically doubles."},
-      {t:"おっしゃられる", why:"A standard example of 二重敬語 that guides advise against."},
-      {t:"お読みになられる", why:"お〜になる plus 〜れる: the guidelines’ own example of 二重敬語."},
-      {t:"ご覧になられる", why:"ご覧になる plus 〜れる doubles 尊敬語; ご覧になる is enough."}
+      {t:"お召し上がりになる", ok:true, why:"お召し上がりになる is technically a double form, but the guidelines list it, together with お見えになる, as an established 尊敬語 form."},
+      {t:"おっしゃられる", why:"This is a standard example of 二重敬語, and guides advise against it."},
+      {t:"お読みになられる", why:"This combines お〜になる with 〜れる. The guidelines themselves use it as an example of 二重敬語."},
+      {t:"ご覧になられる", why:"ご覧になる is already 尊敬語, so it’s enough without 〜れる."}
     ]},
     {id:"e1u8-l4-x3", type:"spot", q:"Tap every **keigo error** in Dmitri’s message to his professor.", ask:"is a keigo error", parts:[
       "山田先生　",
-      {t:"お世話になっております。", flag:false, why:"The standard opening for a teacher you know."},
+      {t:"お世話になっております。", flag:false, why:"This is the standard way to begin when you write to a teacher you know."},
       " ",
-      {t:"先日、先生が申したように、", flag:true, why:"申す is for your own saying. The professor’s saying is おっしゃる: 「先生がおっしゃったように」."},
+      {t:"先日、先生が申したように、", flag:true, why:"申す is for your own saying. When the professor says something, use おっしゃる: 「先生がおっしゃったように」."},
       "調査の範囲を絞りました。",
-      {t:"先生のご論文を拝見しました。", flag:false, why:"Correct: 拝見する raises the professor whose paper you read."},
+      {t:"先生のご論文を拝見しました。", flag:false, why:"Dmitri read the professor’s paper, so 拝見する is right. It raises the professor."},
       " 来週の研究会には",
-      {t:"先生も参られますか。", flag:true, why:"参る is 謙譲語Ⅱ, for your own going. For the professor: 「いらっしゃいますか」."},
+      {t:"先生も参られますか。", flag:true, why:"参る is 謙譲語Ⅱ, for your own going. For the professor, use 「いらっしゃいますか」."},
       " また、",
-      {t:"資料はもうご覧になられましたか。", flag:true, why:"二重敬語: ご覧になる + 〜れる. Use 「ご覧になりましたか」."},
+      {t:"資料はもうご覧になられましたか。", flag:true, why:"This is 二重敬語, because it adds 〜れる to ご覧になる. Use 「ご覧になりましたか」."},
       " ",
-      {t:"お忙しいところ恐れ入りますが、", flag:false, why:"A suitable cushion."},
-      {t:"よろしくお願いいたします。", flag:false, why:"The standard closing."}
+      {t:"お忙しいところ恐れ入りますが、", flag:false, why:"This polite phrase suits a message to a busy professor."},
+      {t:"よろしくお願いいたします。", flag:false, why:"This is the standard way to close a message to a professor."}
     ]},
     {id:"e1u8-l4-x4", type:"mcq", q:"Ana has a part-time job in an office. A caller from another company asks for her manager, 田中部長, who is out. What should she say?", options:[
-      {t:"「申し訳ございません。田中はただいま席を外しております。」", ok:true, why:"ウチ・ソト: to an outsider, her own manager is ウチ, so no title and 謙譲語Ⅱ おります."},
-      {t:"「田中部長はただいまいらっしゃいません。」", why:"Raises her own manager to an outsider, with a title and 尊敬語."},
-      {t:"「田中さんは今いないです。」", why:"さん on an in-group member to an outsider, and casual いないです."},
-      {t:"「田中様は席を外していらっしゃいます。」", why:"様 and 尊敬語 for her own side: the reverse of ウチ・ソト."}
+      {t:"「申し訳ございません。田中はただいま席を外しております。」", ok:true, why:"This follows ウチ・ソト. To an outsider, Ana’s own manager is ウチ, so she leaves out the title and uses the 謙譲語Ⅱ おります."},
+      {t:"「田中部長はただいまいらっしゃいません。」", why:"With the title and 尊敬語, Ana would raise her own manager in front of an outsider."},
+      {t:"「田中さんは今いないです。」", why:"Ana shouldn’t use さん for a colleague when she talks to an outsider, and いないです is casual."},
+      {t:"「田中様は席を外していらっしゃいます。」", why:"Ana would be using 様 and 尊敬語 for her own side, which is the reverse of ウチ・ソト."}
     ]},
     {id:"e1u8-l4-x5", type:"mcq", q:"Fatima wants to pass on her mother’s greeting to her professor. Which is right?", options:[
-      {t:"「母が、先生によろしくと申しておりました。」", ok:true, why:"母 (not お母さん) and the 謙譲語Ⅱ 申しておりました: her mother is ウチ."},
-      {t:"「お母さんが、先生によろしくとおっしゃっていました。」", why:"お母さん and おっしゃる raise her own mother in front of an outsider."},
-      {t:"「母が、先生によろしくとおっしゃっていました。」", why:"母 is right, but おっしゃる is 尊敬語 and raises her mother."},
-      {t:"「お母様が、先生によろしくと申しておりました。」", why:"お母様 is for someone else’s mother, never your own."}
+      {t:"「母が、先生によろしくと申しておりました。」", ok:true, why:"Fatima’s mother is ウチ, so she says 母 (not お母さん) and uses the 謙譲語Ⅱ 申しておりました."},
+      {t:"「お母さんが、先生によろしくとおっしゃっていました。」", why:"With お母さん and おっしゃる, Fatima would raise her own mother in front of an outsider."},
+      {t:"「母が、先生によろしくとおっしゃっていました。」", why:"母 is right, but おっしゃる is 尊敬語, so it raises Fatima’s own mother."},
+      {t:"「お母様が、先生によろしくと申しておりました。」", why:"You use お母様 for someone else’s mother, never for your own."}
     ]},
     {id:"e1u8-l4-x6", type:"sort", q:"Business-etiquette and university guides commonly give advice on these phrases for speaking to a professor. Sort them the way most of those guides do.", buckets:["Usually advised","Usually advised against"], items:[
-      {t:"申し訳ございません (to apologize)", b:0, why:"The formal apology guides recommend to a teacher, rather than a casual すみません."},
-      {t:"承知いたしました", b:0, why:"The phrase most guides advise for accepting an instruction."},
-      {t:"勉強になりました", b:0, why:"A safe way to thank a teacher for advice."},
-      {t:"ご苦労さまです", b:1, why:"Felt to be said by seniors to juniors."},
-      {t:"了解っす", b:1, why:"Casual slang; not for teachers in any guide."},
-      {t:"参考になりました", b:1, why:"Many guides say it can sound as if you only partly used the advice."}
+      {t:"申し訳ございません (to apologize)", b:0, why:"Guides recommend this formal apology to a teacher, rather than a casual すみません."},
+      {t:"承知いたしました", b:0, why:"Most guides advise this phrase when you accept an instruction."},
+      {t:"勉強になりました", b:0, why:"This is a safe way to thank a teacher for advice."},
+      {t:"ご苦労さまです", b:1, why:"People feel that this is something seniors say to juniors."},
+      {t:"了解っす", b:1, why:"This is casual slang, and no guide recommends it for teachers."},
+      {t:"参考になりました", b:1, why:"Many guides say this can sound as if you only used part of the advice."}
     ]},
     {id:"e1u8-l4-x7", type:"match", q:"Match each mistake to its fix.", pairs:[
-      ["（先生に）「この資料を拝見してください。」","「この資料をご覧ください。」","The professor’s looking needs 尊敬語 ご覧, not your 拝見."],
-      ["（訪問者に）「受付で伺ってください。」","「受付でお尋ねください。」","伺う is your asking; for the visitor’s asking, use お尋ねください."],
-      ["「先生は研究室におりますか。」","「先生は研究室にいらっしゃいますか。」","おる is 謙譲語Ⅱ; the professor’s being there needs いらっしゃる."],
-      ["「論文を読まさせていただきました。」","「論文を読ませていただきました。」","さ入れ言葉: with 読む, the form is 読ませる."]
+      ["（先生に）「この資料を拝見してください。」","「この資料をご覧ください。」","The professor is the one looking, so you need the 尊敬語 ご覧. You use 拝見 for your own looking."],
+      ["（訪問者に）「受付で伺ってください。」","「受付でお尋ねください。」","You use 伺う when you ask something yourself. When the visitor asks, say お尋ねください."],
+      ["「先生は研究室におりますか。」","「先生は研究室にいらっしゃいますか。」","おる is 謙譲語Ⅱ, so it doesn’t suit the professor. Use いらっしゃる to say that the professor is there."],
+      ["「論文を読まさせていただきました。」","「論文を読ませていただきました。」","The extra さ is a mistake called さ入れ言葉. With 読む, the form is 読ませる."]
     ]}
    ],
    apply:{intro:"For these tasks, use some real Japanese you come across, such as emails, notices or announcements.", tasks:[
@@ -785,60 +785,60 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u8-l5-x1", type:"mcq", q:"Kenji needs to ask his ゼミ teacher whether he can submit a report late because of a family matter. Which 件名 is best?", options:[
-      {t:"「レポート提出期限についてのご相談（法学部3年　佐藤健司）」", ok:true, why:"Topic and sender in one line: the teacher knows what it is and who it’s from before opening it."},
-      {t:"「お願い」", why:"Too vague: it could be anything, and may be overlooked."},
-      {t:"「至急！！レポート」", why:"Demanding and unclear. Urgency is explained politely in the body."},
-      {t:"「佐藤です」", why:"Says who, but not what the email is about."}
+      {t:"「レポート提出期限についてのご相談（法学部3年　佐藤健司）」", ok:true, why:"The teacher can see what the email is about and who sent it before opening it."},
+      {t:"「お願い」", why:"This is too vague. It could be about anything, so the teacher may overlook it."},
+      {t:"「至急！！レポート」", why:"This sounds demanding, and it isn’t clear what Kenji wants. He should explain politely in the body why it’s urgent."},
+      {t:"「佐藤です」", why:"This says who is writing, but not what the email is about."}
     ]},
     {id:"e1u8-l5-x2", type:"order", q:"Put the parts of an email to a professor in order.", items:[
-      {t:"件名：〜についてのご相談（〇〇学部2年　〇〇）", why:"The subject line comes first; it is what the professor sees in the inbox."},
-      {t:"山田先生", why:"The 宛名 opens the body."},
-      {t:"お世話になっております。", why:"The greeting follows the addressee."},
-      {t:"〇〇学部2年の〇〇です。", why:"Then 名乗り: who you are."},
-      {t:"〜についてご相談したく、ご連絡いたしました。", why:"The 用件 comes early, before the details."},
-      {t:"お忙しいところ恐れ入りますが、よろしくお願いいたします。", why:"The closing phrase."},
-      {t:"Name, faculty and year, student number, email", why:"The 署名 comes last."}
+      {t:"件名：〜についてのご相談（〇〇学部2年　〇〇）", why:"The subject line comes first, because it’s what the professor sees in the inbox."},
+      {t:"山田先生", why:"The body of the email opens with the 宛名, the name of the person you’re writing to."},
+      {t:"お世話になっております。", why:"After the professor’s name, you write a greeting."},
+      {t:"〇〇学部2年の〇〇です。", why:"Next comes the 名乗り, where you say who you are."},
+      {t:"〜についてご相談したく、ご連絡いたしました。", why:"Give the 用件, your reason for writing, early on and before the details."},
+      {t:"お忙しいところ恐れ入りますが、よろしくお願いいたします。", why:"When you’ve said everything, finish with a polite closing phrase."},
+      {t:"Name, faculty and year, student number, email", why:"The 署名 with your contact details comes last."}
     ]},
     {id:"e1u8-l5-x3", type:"spot", q:"Tap every **problem** in Tomás’s email to a professor.", ask:"is a problem", parts:[
-      {t:"山田教授様", flag:true, why:"教授 is already a title; adding 様 doubles it. Write 「山田先生」."},
+      {t:"山田教授様", flag:true, why:"教授 is already a title, so adding 様 gives the professor two. Write 「山田先生」."},
       " ",
-      {t:"お世話になっております。", flag:false, why:"The usual opening."},
+      {t:"お世話になっております。", flag:false, why:"This is how emails to a professor usually open."},
       " ",
-      {t:"文学部2年のトマス・ロペスです。", flag:false, why:"A clear 名乗り."},
+      {t:"文学部2年のトマス・ロペスです。", flag:false, why:"Tomás says clearly who he is, so this is a good 名乗り."},
       " ",
-      {t:"レポートの書き方についてご相談したく、ご連絡いたしました。", flag:false, why:"A clear 用件, early, with correct keigo."},
+      {t:"レポートの書き方についてご相談したく、ご連絡いたしました。", flag:false, why:"Tomás gives his 用件 clearly and early, and the keigo is correct."},
       " ",
-      {t:"至急返信ください。", flag:true, why:"Demanding. Explain the timing politely: 「〇日までにご返信いただけますと幸いです。」"},
+      {t:"至急返信ください。", flag:true, why:"This sounds demanding. Explain the timing politely: 「〇日までにご返信いただけますと幸いです。」"},
       " ",
-      {t:"先生がおっしゃられた参考文献も読みました。", flag:true, why:"二重敬語: おっしゃる + 〜れる. Use 「先生がおっしゃった」."},
+      {t:"先生がおっしゃられた参考文献も読みました。", flag:true, why:"This is 二重敬語, because it adds 〜れる to おっしゃる. Use 「先生がおっしゃった」."},
       " ",
-      {t:"よろしくお願いいたします。", flag:false, why:"The standard closing."}
+      {t:"よろしくお願いいたします。", flag:false, why:"This is the standard way to close an email."}
     ]},
     {id:"e1u8-l5-x4", type:"mcq", q:"Professor Yamada replies: 「木曜の15時に研究室に来てください。」 What is the best reply from Priya?", options:[
-      {t:"「ご返信いただき、ありがとうございます。承知いたしました。木曜日の15時に研究室へ伺います。」", ok:true, why:"Thanks, accepts with 承知いたしました, and confirms the time and place with 伺う."},
-      {t:"「了解です。行きます。」", why:"Casual for a teacher; 「承知いたしました」 and 伺います are expected."},
-      {t:"「ありがとうございます。木曜日の15時に研究室へいらっしゃいます。」", why:"いらっしゃる is 尊敬語: it raises Priya’s own going. Use 伺います."},
-      {t:"No reply needed: she will simply turn up on Thursday as asked.", why:"A short confirmation tells the professor the time works. Without it, they can’t be sure."}
+      {t:"「ご返信いただき、ありがとうございます。承知いたしました。木曜日の15時に研究室へ伺います。」", ok:true, why:"Priya says thank you and accepts with 承知いたしました. She also confirms the time and place, using 伺う for her visit."},
+      {t:"「了解です。行きます。」", why:"This is too casual for a teacher, who would expect 「承知いたしました」 and 伺います."},
+      {t:"「ありがとうございます。木曜日の15時に研究室へいらっしゃいます。」", why:"いらっしゃる is 尊敬語, so Priya would be raising herself. She should use 伺います."},
+      {t:"No reply needed: she will simply turn up on Thursday as asked.", why:"Without a reply, the professor can’t be sure that the time works for Priya. A short confirmation is enough."}
     ]},
     {id:"e1u8-l5-x5", type:"mcq", q:"Oluwaseun emailed his supervisor a week ago about a non-urgent question and has had no reply. What is the best next step?", options:[
-      {t:"Reply in the same thread: 「先日お送りした〜の件で、再度ご連絡いたしました。お忙しいところ申し訳ありませんが、ご確認いただけますと幸いです。」", ok:true, why:"Polite, keeps the original message visible, and doesn’t blame the professor."},
-      {t:"Send a new email: 「なぜ返信がないのですか。」", why:"Blaming and abrupt. Professors miss emails for many ordinary reasons."},
-      {t:"Send the same email again every day, marked urgent, until the supervisor finally replies", why:"Repeated messages marked urgent are irritating and don’t explain anything."},
-      {t:"Give up: no reply means the answer is no", why:"Emails get missed. A polite reminder is normal."}
+      {t:"Reply in the same thread: 「先日お送りした〜の件で、再度ご連絡いたしました。お忙しいところ申し訳ありませんが、ご確認いただけますと幸いです。」", ok:true, why:"This is polite and doesn’t blame the professor, who can also see the original message in the thread."},
+      {t:"Send a new email: 「なぜ返信がないのですか。」", why:"This sounds abrupt and blames the professor, who may have missed the email for many ordinary reasons."},
+      {t:"Send the same email again every day, marked urgent, until the supervisor finally replies", why:"It’s irritating to get the same urgent message every day, and it doesn’t explain anything."},
+      {t:"Give up: no reply means the answer is no", why:"Professors sometimes miss emails, so it’s normal to send a polite reminder."}
     ]},
     {id:"e1u8-l5-x6", type:"order", q:"Put the steps of a visit to a professor’s 研究室 in order.", items:[
-      {t:"Knock and wait for 「どうぞ」", why:"First, knock and wait to be invited in."},
-      {t:"「失礼します。」 as you enter", why:"The set phrase for entering."},
-      {t:"「経済学部3年の〇〇です。本日はお時間をいただき、ありがとうございます。」", why:"Name and thanks."},
-      {t:"「卒業論文のテーマについて、ご相談に伺いました。」", why:"State your purpose."},
-      {t:"Discuss and take notes, checking your understanding", why:"The main part of the visit."},
-      {t:"「お忙しいところ、ありがとうございました。失礼いたします。」", why:"Thank them, and leave with 失礼いたします."}
+      {t:"Knock and wait for 「どうぞ」", why:"First, knock and wait until the professor invites you in."},
+      {t:"「失礼します。」 as you enter", why:"People say this set phrase as they enter a room."},
+      {t:"「経済学部3年の〇〇です。本日はお時間をいただき、ありがとうございます。」", why:"Once you’re inside, say who you are and thank the professor for their time."},
+      {t:"「卒業論文のテーマについて、ご相談に伺いました。」", why:"Now say why you’ve come."},
+      {t:"Discuss and take notes, checking your understanding", why:"This discussion is the main part of the visit."},
+      {t:"「お忙しいところ、ありがとうございました。失礼いたします。」", why:"At the end, thank the professor and leave with 失礼いたします."}
     ]},
     {id:"e1u8-l5-x7", type:"match", q:"Match each moment of a visit to the phrase that fits it.", pairs:[
-      ["Entering the room","「失礼します。」","The set phrase for coming into a teacher’s room."],
-      ["The door is open but the professor looks busy","「今、少しよろしいでしょうか。」","Checks whether this is a good moment before you start."],
-      ["Checking you understood advice","「〜ということでよろしいでしょうか。」","Repeats the point and asks for confirmation."],
-      ["Thanking for their time at the end","「お忙しいところ、ありがとうございました。」","Recognizes that their time is valuable."]
+      ["Entering the room","「失礼します。」","You say this set phrase when you go into a teacher’s room."],
+      ["The door is open but the professor looks busy","「今、少しよろしいでしょうか。」","With this question, you check whether it’s a good moment before you start."],
+      ["Checking you understood advice","「〜ということでよろしいでしょうか。」","You repeat the point in your own words and ask whether you’ve understood it correctly."],
+      ["Thanking for their time at the end","「お忙しいところ、ありがとうございました。」","This phrase shows that you know the professor is busy and gave you some of their time."]
     ]}
    ],
    apply:{intro:"These tasks bring the whole unit together. Write in Japanese; you don’t need to send anything unless you want to.", tasks:[
@@ -857,63 +857,63 @@ ICA.addUnit({
    {id:"e1u8-cp01", lesson:"e1u8-l1", level:1, q:"Kenji will tell his ゼミ how his own graduation research is going: what he has done so far and what he will do next. What kind of 発表 is this?", options:[
      {t:"輪読", why:"In 輪読, members take turns presenting chapters of a book that the ゼミ reads together."},
      {t:"文献紹介", why:"In a 文献紹介, you summarize and comment on one paper or book by someone else."},
-     {t:"進捗報告", ok:true, why:"A 進捗報告 reports how your own research is going."},
-     {t:"学会発表", why:"A 学会発表 is a talk at an academic society’s conference, not an update in a ゼミ."}]},
+     {t:"進捗報告", ok:true, why:"In a 進捗報告, you report how your own research is going, as Kenji will."},
+     {t:"学会発表", why:"A 学会発表 is a talk at an academic society’s conference. Kenji is giving an update in his ゼミ."}]},
    {id:"e1u8-cp02", lesson:"e1u8-l1", level:2, q:"In her 発表, Ana is moving on to the next part, where she will explain her method to the audience. Which sentence is correct?", options:[
-     {t:"「次に、調査の方法についてご説明になります。」", why:"ご〜になる is 尊敬語, so it would raise Ana’s own explaining. Her action toward the audience takes ご〜する."},
-     {t:"「次に、調査の方法についてご説明します。」", ok:true, why:"ご〜する is 謙譲語Ⅰ: Ana’s own explaining, which goes toward the audience. It is the standard light keigo of a 発表."},
-     {t:"「次に、調査の方法についてご説明ください。」", why:"お／ご〜ください is a request, so this asks the audience to do the explaining."},
-     {t:"「次に、調査の方法について説明しちゃいます。」", why:"～ちゃう is a casual spoken contraction. A 発表 uses です・ます with light keigo: ご説明します."}]},
+     {t:"「次に、調査の方法についてご説明になります。」", why:"ご〜になる is 尊敬語, so Ana would be raising herself. For something she does toward the audience, she needs ご〜する."},
+     {t:"「次に、調査の方法についてご説明します。」", ok:true, why:"ご〜する is 謙譲語Ⅰ. It fits because Ana is explaining something to the audience, and this light keigo is standard in a 発表."},
+     {t:"「次に、調査の方法についてご説明ください。」", why:"お／ご〜ください is a request, so Ana would be asking the audience to do the explaining."},
+     {t:"「次に、調査の方法について説明しちゃいます。」", why:"〜ちゃう is a casual spoken contraction. A 発表 uses です・ます with light keigo, as in ご説明します."}]},
    {id:"e1u8-cp03", lesson:"e1u8-l2", level:1, q:"While her professor explains a point, Hana keeps answering 「なるほど」. What do some etiquette guides advise?", options:[
-     {t:"Keep saying なるほど, because it is the most respectful 相槌", why:"Some etiquette guides advise against a bare なるほど to a senior person."},
-     {t:"Stay completely silent, because 相槌 interrupt the speaker", why:"相槌 are expected in Japanese conversation. They show that you are following."},
-     {t:"Say 「了解です」 after each point, to sound more formal", why:"了解 is felt by many to be casual, and a 相槌 is a short signal such as はい."},
-     {t:"Use はい or そうなんですね instead of a bare なるほど", ok:true, why:"A bare なるほど can sound as if she is judging the professor’s point. With teachers, はい and そうなんですね are safe 相槌."}]},
+     {t:"Keep saying なるほど, because it is the most respectful 相槌", why:"Some etiquette guides advise against a bare なるほど when you’re listening to someone senior."},
+     {t:"Stay completely silent, because 相槌 interrupt the speaker", why:"In a Japanese conversation, people expect 相槌, because they show that you’re following."},
+     {t:"Say 「了解です」 after each point, to sound more formal", why:"Many people feel that 了解 is casual. Also, 相槌 are short signals such as はい."},
+     {t:"Use はい or そうなんですね instead of a bare なるほど", ok:true, why:"A bare なるほど can sound as if Hana is judging the professor’s point. With teachers, はい and そうなんですね are safe 相槌."}]},
    {id:"e1u8-cp04", lesson:"e1u8-l2", level:2, q:"In 質疑応答, a teacher points out that Ana interviewed only eight people. Ana chose a small number on purpose, to interview each person in depth. Which reply is best?", options:[
-     {t:"「それは違います。8名で十分だと思います。」", why:"Blunt disagreement, with no thanks and no reason. Thank first, then explain your choice calmly."},
-     {t:"「勉強不足で申し訳ありませんが、まだ調べておりません。」", why:"That phrase is for something you don’t know yet. Ana knows why she chose eight people, so she should explain."},
-     {t:"「ご指摘ありがとうございます。ただ、本研究では一人ひとりに詳しく話を聞くため、対象者を8名としました。」", ok:true, why:"She thanks the teacher for the 指摘, then explains her choice calmly with ただ and a reason."},
-     {t:"「ご指摘ありがとうございます。その点は、今後の課題とさせていただきます。」", why:"That phrase is for points beyond the study. The number of interviews is part of her design, which she can explain."}]},
+     {t:"「それは違います。8名で十分だと思います。」", why:"Ana disagrees bluntly, without a thank-you or a reason. She should thank the teacher first, then explain her choice calmly."},
+     {t:"「勉強不足で申し訳ありませんが、まだ調べておりません。」", why:"You say this when you don’t know something yet. Ana knows why she chose eight people, so she should explain."},
+     {t:"「ご指摘ありがとうございます。ただ、本研究では一人ひとりに詳しく話を聞くため、対象者を8名としました。」", ok:true, why:"Ana thanks the teacher for the 指摘, then turns with ただ and calmly gives the reason for her choice."},
+     {t:"「ご指摘ありがとうございます。その点は、今後の課題とさせていただきます。」", why:"This phrase is for points that go beyond the study. The number of interviews is part of Ana’s own design, so she can explain it."}]},
    {id:"e1u8-cp05", lesson:"e1u8-l2", level:3, q:"In 質疑応答, Kofi is asked why scores fell in the second year. He didn’t study the cause, but he has a reasoned idea. Which reply is best?", options:[
-     {t:"「2年生はアルバイトが増えるからです。データでは約6割です。」", why:"This states a guess as fact and adds a figure he never checked. Never invent a number to fill a silence."},
-     {t:"「わかりません。」", why:"Too abrupt. If he really had no idea, 勉強不足で申し訳ありませんが… would be the polite way; here he can offer a labeled guess."},
-     {t:"「推測になりますが、2年生になるとアルバイトの時間が増えるためではないかと考えています。確認して、後日ご報告いたします。」", ok:true, why:"推測になりますが labels the guess clearly, and offering to check is honest and helpful."},
-     {t:"「その点は、今後の課題とさせていただきます。」", why:"This avoids the question. It suits points beyond the study, but a clearly labeled guess is more helpful here."}]},
+     {t:"「2年生はアルバイトが増えるからです。データでは約6割です。」", why:"Kofi states a guess as a fact and adds a figure he never checked. Never invent a number to fill a silence."},
+     {t:"「わかりません。」", why:"This is too abrupt. If he had no idea at all, 勉強不足で申し訳ありませんが… would be polite. Here he can offer a guess and say that it’s a guess."},
+     {t:"「推測になりますが、2年生になるとアルバイトの時間が増えるためではないかと考えています。確認して、後日ご報告いたします。」", ok:true, why:"With 推測になりますが, Kofi makes it clear that this is a guess. It’s also honest and helpful to offer to check."},
+     {t:"「その点は、今後の課題とさせていただきます。」", why:"Kofi avoids the question. This phrase suits points beyond the study, but here a guess, clearly labeled as one, would help more."}]},
    {id:"e1u8-cp06", lesson:"e1u8-l3", level:2, q:"Priya’s professor asks: 「金曜日は図書館が早く閉まるそうですが、知っていますか。」 Priya knows about it. Which reply is correct?", options:[
-     {t:"「はい、存じ上げております。」", why:"存じ上げる (謙譲語Ⅰ) is for knowing a respected person or something of theirs, such as their name. A library’s opening hours are neither."},
-     {t:"「はい、ご存じです。」", why:"ご存じ is 尊敬語, for the other person’s knowing, not Priya’s."},
-     {t:"「はい、存じております。」", ok:true, why:"存じる (謙譲語Ⅱ) is “know” said politely to the listener. What Priya knows is a plain fact, not a respected person."},
-     {t:"「はい、知っていらっしゃいます。」", why:"いらっしゃる is 尊敬語, so this would raise Priya herself."}]},
+     {t:"「はい、存じ上げております。」", why:"存じ上げる (謙譲語Ⅰ) is for knowing a respected person or something of theirs, such as their name. The library’s opening hours aren’t either of these."},
+     {t:"「はい、ご存じです。」", why:"ご存じ is 尊敬語. You use it for what the other person knows, so Priya can’t use it for herself."},
+     {t:"「はい、存じております。」", ok:true, why:"存じる (謙譲語Ⅱ) means “know” and is polite to the listener. It fits because Priya knows a plain fact, not a respected person."},
+     {t:"「はい、知っていらっしゃいます。」", why:"いらっしゃる is 尊敬語, so Priya would be raising herself."}]},
    {id:"e1u8-cp07", lesson:"e1u8-l3", level:3, q:"Kenji brings tea to a visiting professor and says 「お茶をお持ちしました。」 What do the two お do?", options:[
-     {t:"お茶 is 美化語; お持ちする is 謙譲語Ⅰ, raising the professor", ok:true, why:"Ask whose thing it is and who it is for: お茶 raises nobody, while お〜する raises the person the action goes toward."},
-     {t:"Both are 尊敬語, raising the professor", why:"お持ちする is お〜する, which is 謙譲語Ⅰ: Kenji’s own action. 尊敬語 would be お〜になる."},
-     {t:"お茶 is 尊敬語 because the tea is for the professor; お持ちする is 美化語", why:"お茶 is the standard example of 美化語, and お〜する is a 謙譲語Ⅰ verb pattern."},
-     {t:"Both are 美化語, so neither raises anyone", why:"お茶 is 美化語, but お持ちする raises the professor, who receives the action."}]},
+     {t:"お茶 is 美化語; お持ちする is 謙譲語Ⅰ, raising the professor", ok:true, why:"Ask whose thing it is and who it’s for. お茶 doesn’t raise anybody, while お〜する raises the person you do something for."},
+     {t:"Both are 尊敬語, raising the professor", why:"お持ちする follows the pattern お〜する, which is 謙譲語Ⅰ, because Kenji himself brings the tea. The 尊敬語 pattern would be お〜になる."},
+     {t:"お茶 is 尊敬語 because the tea is for the professor; お持ちする is 美化語", why:"お茶 is the standard example of 美化語, and お〜する is a 謙譲語Ⅰ pattern for verbs."},
+     {t:"Both are 美化語, so neither raises anyone", why:"お茶 is 美化語, but お持ちする does raise someone: the professor, who Kenji brings the tea to."}]},
    {id:"e1u8-cp08", lesson:"e1u8-l3", level:3, q:"In her private diary, written in plain style, Mei writes 「今日は午後から大学に参った。」 Why does 参った sound odd here?", options:[
      {t:"参る is 尊敬語, so Mei is raising herself", why:"参る is 謙譲語Ⅱ (丁重語), not 尊敬語."},
-     {t:"参る is 謙譲語Ⅱ, a courtesy to a listener or reader, and a private diary has none", ok:true, why:"謙譲語Ⅱ nearly always comes with ます, because it is politeness to the person addressed. With nobody addressed, it sounds odd."},
-     {t:"参る raises the university, which isn’t a person", why:"参る raises nobody in the sentence; that is how it differs from 伺う."},
-     {t:"Keigo verbs can never be used in the past tense", why:"Past forms are fine: 参りました, 伺いました. The problem is that there is no listener."}]},
+     {t:"参る is 謙譲語Ⅱ, a courtesy to a listener or reader, and a private diary has none", ok:true, why:"謙譲語Ⅱ is polite to the person you’re addressing, so it nearly always comes with ます. Mei isn’t addressing anyone in her diary, so it sounds odd."},
+     {t:"参る raises the university, which isn’t a person", why:"参る doesn’t raise anyone or anything in the sentence. That’s how it differs from 伺う."},
+     {t:"Keigo verbs can never be used in the past tense", why:"Past forms such as 参りました and 伺いました are fine. The problem is that Mei’s diary has no listener."}]},
    {id:"e1u8-cp09", lesson:"e1u8-l4", level:1, q:"Mei writes to her professor: 「先生はこの資料をお使いになられましたか。」 What should she change?", options:[
-     {t:"Remove られ: 「お使いになりましたか」", ok:true, why:"お〜になる + 〜れる doubles the 尊敬語 (二重敬語). One correct form is enough."},
-     {t:"Change it to 「お使いしましたか」", why:"お〜する is 謙譲語Ⅰ, for your own action. It would lower the professor."},
-     {t:"Change it to 「使わせていただきましたか」", why:"〜させていただく describes your own action, done with permission, not the professor’s."},
-     {t:"Nothing: double forms are always the most polite choice", why:"The guidelines say 二重敬語 is generally not appropriate, apart from a few forms accepted by custom."}]},
+     {t:"Remove られ: 「お使いになりましたか」", ok:true, why:"This adds 〜れる to お〜になる, so the 尊敬語 is doubled (二重敬語). One correct form is enough."},
+     {t:"Change it to 「お使いしましたか」", why:"お〜する is 謙譲語Ⅰ, for something you do yourself. Here it would lower the professor."},
+     {t:"Change it to 「使わせていただきましたか」", why:"You use 〜させていただく for something you do yourself with permission, not for what the professor does."},
+     {t:"Nothing: double forms are always the most polite choice", why:"The guidelines say that 二重敬語 is generally not appropriate, apart from a few forms accepted by custom."}]},
    {id:"e1u8-cp10", lesson:"e1u8-l4", level:2, q:"A professor visiting from another university asks Kofi whether she can use the 研究室’s Wi-Fi. Which reply is correct?", options:[
-     {t:"「はい、ご利用できます。」", why:"ご〜できる is the potential of ご〜する, which is 謙譲語Ⅰ, so it describes Kofi’s own action. Her using needs 尊敬語."},
-     {t:"「はい、ご利用になられます。」", why:"ご利用になる + 〜れる doubles the 尊敬語 (二重敬語). Make ご利用になる potential instead: ご利用になれます."},
-     {t:"「はい、利用させていただけます。」", why:"〜させていただく is for your own action, done with permission. Here the visitor is the one using the Wi-Fi."},
-     {t:"「はい、ご利用になれます。」", ok:true, why:"The 尊敬語 form first (ご利用になる), then its potential (ご利用になれる). ご利用いただけます is also accepted."}]},
+     {t:"「はい、ご利用できます。」", why:"ご〜できる is the potential of ご〜する (謙譲語Ⅰ), so it describes something Kofi does. The visitor is the one using the Wi-Fi, so he needs 尊敬語."},
+     {t:"「はい、ご利用になられます。」", why:"This adds 〜れる to ご利用になる, which doubles the 尊敬語 (二重敬語). Make ご利用になる potential instead: ご利用になれます."},
+     {t:"「はい、利用させていただけます。」", why:"You use 〜させていただく for something you do yourself with permission. Here the visitor is the one using the Wi-Fi."},
+     {t:"「はい、ご利用になれます。」", ok:true, why:"Start with the 尊敬語 form ご利用になる, then make it potential: ご利用になれる. ご利用いただけます is also accepted."}]},
    {id:"e1u8-cp11", lesson:"e1u8-l5", level:2, q:"Amara attaches the outline of her report to an email and wants her professor to look at it. Which sentence fits best?", options:[
-     {t:"「レポートの構成案を添付いたしましたので、ご確認してください。」", why:"ご〜する is 謙譲語Ⅰ, for your own action, so ご確認して points it at the professor by mistake."},
-     {t:"「レポートの構成案を添付しましたので、見ておいてください。」", why:"見ておいてください is an instruction, the way a teacher speaks to a student. Ask softly instead."},
-     {t:"「レポートの構成案を添付いたしましたので、ご確認いただけますと幸いです。」", ok:true, why:"添付いたしました says what she sent, and ご確認いただけますと幸いです is a standard soft request."},
-     {t:"「レポートの構成案を添付いたしました。以上、よろしく。」", why:"よろしく alone is casual, and she doesn’t say what she would like the professor to do."}]},
+     {t:"「レポートの構成案を添付いたしましたので、ご確認してください。」", why:"ご〜する is 謙譲語Ⅰ, for something you do yourself. ご確認して uses it by mistake for what the professor does."},
+     {t:"「レポートの構成案を添付しましたので、見ておいてください。」", why:"見ておいてください is an instruction, and it sounds like a teacher speaking to a student. Amara should ask more softly."},
+     {t:"「レポートの構成案を添付いたしましたので、ご確認いただけますと幸いです。」", ok:true, why:"With 添付いたしました, Amara says what she sent. ご確認いただけますと幸いです is a standard soft request."},
+     {t:"「レポートの構成案を添付いたしました。以上、よろしく。」", why:"よろしく alone is casual, and Amara doesn’t say what she’d like the professor to do."}]},
    {id:"e1u8-cp12", lesson:"e1u8-l5", level:3, q:"Amara is emailing her own ゼミ teacher, Professor Yamada, to ask about a report deadline. Which opening is best?", options:[
-     {t:"「山田教授様　お疲れさまです。レポートの締め切りについて質問です。」", why:"教授様 doubles the title, お疲れさまです is not the usual email opening to a professor, and there is no 名乗り."},
-     {t:"「山田先生　お世話になっております。至急返信ください。」", why:"至急返信ください sounds like a demand, and there is no 名乗り and no clear purpose."},
-     {t:"「山田先生　はじめてご連絡いたします。文学部2年のアマラ・オコロです。レポートの締め切りについて、ご相談したくご連絡いたしました。」", why:"はじめてご連絡いたします is for first contact, but her own teacher knows her, so お世話になっております fits."},
-     {t:"「山田先生　お世話になっております。文学部2年のアマラ・オコロです。レポートの締め切りについて、ご相談したくご連絡いたしました。」", ok:true, why:"先生 as the title, the usual greeting, a 名乗り, then the purpose in one sentence."}]}
+     {t:"「山田教授様　お疲れさまです。レポートの締め切りについて質問です。」", why:"教授様 doubles the title, and お疲れさまです isn’t the usual way to open an email to a professor. There’s also no 名乗り."},
+     {t:"「山田先生　お世話になっております。至急返信ください。」", why:"至急返信ください sounds like a demand. There’s also no 名乗り, and the purpose isn’t clear."},
+     {t:"「山田先生　はじめてご連絡いたします。文学部2年のアマラ・オコロです。レポートの締め切りについて、ご相談したくご連絡いたしました。」", why:"はじめてご連絡いたします is for someone you’ve never contacted before. Amara’s teacher knows her, so お世話になっております fits."},
+     {t:"「山田先生　お世話になっております。文学部2年のアマラ・オコロです。レポートの締め切りについて、ご相談したくご連絡いたしました。」", ok:true, why:"Amara uses the title 先生 and the usual greeting. Then she gives her 名乗り and explains her purpose in one sentence."}]}
   ],
   codex:[
    {id:"japanese-presentations", title:"Presentations in Japanese (発表)", aka:["happyō","ゼミ発表","学会発表","レジュメ","presenting in Japanese"], tags:["academic Japanese","speaking"],
@@ -1174,278 +1174,278 @@ ICA.addUnit({
   bank:[
    /* ---------- Lesson 1 ---------- */
    {id:"e1u8-q01", lesson:"e1u8-l1", level:1, q:"At a Japanese university, what is a レジュメ?", options:[
-     {t:"A handout that summarizes a presentation", ok:true, why:"In Japanese academic life, a レジュメ is the summary handout for a 発表."},
-     {t:"A résumé for job applications", why:"That is the English meaning of résumé; in Japanese a résumé is a 履歴書."},
-     {t:"The final version of a graduation thesis", why:"That is the 卒業論文 itself."},
-     {t:"An attendance sheet", why:"A レジュメ is about the content of a talk, not attendance."}
+     {t:"A handout that summarizes a presentation", ok:true, why:"At Japanese universities, people call the summary handout for a 発表 a レジュメ."},
+     {t:"A résumé for job applications", why:"The word looks like the English “résumé”, but in Japanese that kind of résumé is called a 履歴書."},
+     {t:"The final version of a graduation thesis", why:"The final version of a graduation thesis is called the 卒業論文."},
+     {t:"An attendance sheet", why:"A レジュメ is about the content of a talk. It has nothing to do with attendance."}
    ]},
    {id:"e1u8-q02", lesson:"e1u8-l1", level:2, q:"Which line fits best on a written レジュメ, following the usual convention?", options:[
-     {t:"・学年が上がるにつれて、アルバイト時間は減少", ok:true, why:"A short bullet ending on a noun (体言止め): typical written レジュメ style."},
-     {t:"「次に、調査の方法について説明します。」", why:"A spoken signpost for the talk, not a line for the handout."},
+     {t:"・学年が上がるにつれて、アルバイト時間は減少", ok:true, why:"This is a short bullet that ends on a noun (体言止め), which is typical レジュメ style."},
+     {t:"「次に、調査の方法について説明します。」", why:"You’d say this in the talk to lead into the next part, so it doesn’t go on the handout."},
      {t:"「こちらの図をご覧ください。」", why:"You say this aloud while presenting."},
-     {t:"「えっと、結果なんですけど…」", why:"Casual speech; it belongs neither on the レジュメ nor in the talk."}
+     {t:"「えっと、結果なんですけど…」", why:"This is casual speech, so it doesn’t fit the レジュメ or the talk."}
    ]},
    {id:"e1u8-q03", lesson:"e1u8-l1", level:1, q:"Which phrase is the standard way to close a 発表?", options:[
-     {t:"「以上で発表を終わります。ご清聴ありがとうございました。」", ok:true, why:"The set closing phrase, thanking the audience for listening."},
-     {t:"「じゃあ、これで終わりです。」", why:"Casual じゃあ is too informal for a 発表."},
-     {t:"「本日は〜について発表いたします。」", why:"That is the opening, not the closing."},
-     {t:"「本発表の構成は、次のとおりです。」", why:"That introduces the outline near the start."}
+     {t:"「以上で発表を終わります。ご清聴ありがとうございました。」", ok:true, why:"Speakers use this set phrase to close and to thank the audience for listening."},
+     {t:"「じゃあ、これで終わりです。」", why:"The casual じゃあ is too informal for a 発表."},
+     {t:"「本日は〜について発表いたします。」", why:"You say this at the opening, when you announce your topic."},
+     {t:"「本発表の構成は、次のとおりです。」", why:"You say this near the start, when you introduce the outline."}
    ]},
    {id:"e1u8-q04", lesson:"e1u8-l1", level:2, q:"Lucía shows a graph and wants to give her interpretation, with suitable caution. Which sentence is best?", options:[
-     {t:"「これは、就職活動の影響によるものと考えられます。」", ok:true, why:"〜と考えられます marks an interpretation with suitable caution."},
-     {t:"「これは、就職活動の影響です。」", why:"States an interpretation as fact; a questioner may challenge it."},
-     {t:"「これは、絶対に就職活動のせいです。」", why:"絶対に and せい are too strong and too casual for a 発表."},
-     {t:"「図1は、学年別のアルバイト時間を示したものです。」", why:"A good sentence, but it describes the figure, not her interpretation."}
+     {t:"「これは、就職活動の影響によるものと考えられます。」", ok:true, why:"With 〜と考えられます, Lucía makes it clear that this is her interpretation, and she sounds suitably careful."},
+     {t:"「これは、就職活動の影響です。」", why:"Lucía states her interpretation as a fact, so someone may challenge it in the questions."},
+     {t:"「これは、絶対に就職活動のせいです。」", why:"絶対に is too strong and せい is too casual for a 発表."},
+     {t:"「図1は、学年別のアルバイト時間を示したものです。」", why:"This is a good sentence, but it only describes the figure. Lucía wants to give her interpretation."}
    ]},
    {id:"e1u8-q05", lesson:"e1u8-l1", level:1, q:"In describing a graph, what does 縦軸 mean?", options:[
-     {t:"The vertical axis (y-axis)", ok:true, why:"縦 means vertical: 縦軸 (たてじく) is the y-axis."},
-     {t:"The horizontal axis (x-axis)", why:"That is 横軸 (よこじく)."},
-     {t:"The title of the graph", why:"A title is タイトル or 題."},
-     {t:"The legend", why:"A legend is 凡例 (はんれい)."}
+     {t:"The vertical axis (y-axis)", ok:true, why:"縦 means vertical, so 縦軸 (たてじく) is the y-axis."},
+     {t:"The horizontal axis (x-axis)", why:"The horizontal axis is called 横軸 (よこじく)."},
+     {t:"The title of the graph", why:"The title of a graph is called タイトル or 題."},
+     {t:"The legend", why:"The legend of a graph is called 凡例 (はんれい)."}
    ]},
    {id:"e1u8-q06", lesson:"e1u8-l1", level:3, q:"Mei’s practice talk starts: 「えっと、じゃあ始めます。で、テーマはバイトです。」 What is the best advice?", options:[
-     {t:"Use the set opening: 「それでは、発表を始めます。〇〇学部〇年の〇〇です。本日は、大学生のアルバイトについて発表いたします。」", ok:true, why:"It replaces fillers and casual words with the expected opening: start, name, topic."},
-     {t:"Add more keigo to every sentence", why:"The problem is casual speech and a missing frame, not too little keigo."},
-     {t:"Switch to である体 to sound academic", why:"である is the written style; a spoken 発表 uses です・ます."},
-     {t:"Keep it: a relaxed, casual style makes the audience feel comfortable and listen", why:"In a ゼミ or 学会, えっと, じゃあ, で and バイト sound unprepared."}
+     {t:"Use the set opening: 「それでは、発表を始めます。〇〇学部〇年の〇〇です。本日は、大学生のアルバイトについて発表いたします。」", ok:true, why:"Mei’s fillers and casual words are gone. The audience hears what they expect at the start: a clear beginning, her name and her topic."},
+     {t:"Add more keigo to every sentence", why:"Mei’s problem isn’t too little keigo. Her language is casual, and she skips the usual opening."},
+     {t:"Switch to である体 to sound academic", why:"である is the written style, and a spoken 発表 uses です・ます."},
+     {t:"Keep it: a relaxed, casual style makes the audience feel comfortable and listen", why:"In a ゼミ or at a 学会, Mei would sound unprepared with えっと, じゃあ, で and バイト."}
    ]},
    {id:"e1u8-q07", lesson:"e1u8-l1", level:1, q:"What is 輪読?", options:[
-     {t:"Reading a book together, taking turns to present chapters", ok:true, why:"A common ゼミ format, in which members take turns to present chapters."},
-     {t:"Reading your own thesis aloud to the teacher, chapter by chapter", why:"That isn’t what 輪読 means."},
-     {t:"A conference poster session", why:"That is ポスター発表."},
-     {t:"Proofreading a classmate’s report", why:"That would be 添削 or peer review, not 輪読."}
+     {t:"Reading a book together, taking turns to present chapters", ok:true, why:"輪読 is common in a ゼミ. The members read a book together and take turns presenting its chapters."},
+     {t:"Reading your own thesis aloud to the teacher, chapter by chapter", why:"The word 輪読 doesn’t mean reading your own thesis aloud."},
+     {t:"A conference poster session", why:"A poster session is called ポスター発表."},
+     {t:"Proofreading a classmate’s report", why:"Correcting a classmate’s report would be 添削 or peer review, not 輪読."}
    ]},
    {id:"e1u8-q08", lesson:"e1u8-l1", level:2, q:"Kofi’s slide says 「回答者の約3割」. What share of the respondents is that, roughly?", options:[
      {t:"About 30%", ok:true, why:"1割 is 10%, so 3割 is 30%."},
-     {t:"About 3%", why:"That would be 3パーセント; 割 is tenths."},
+     {t:"About 3%", why:"3% would be 3パーセント in Japanese. 割 means tenths."},
      {t:"About 0.3%", why:"割 means tenths of the whole, so 3割 is 30%, not 0.3%."},
-     {t:"Three people", why:"割 is a proportion, not a count."}
+     {t:"Three people", why:"割 tells you a share of the whole, not a number of people."}
    ]},
    {id:"e1u8-q09", lesson:"e1u8-l1", level:3, q:"Dmitri plans to read his whole レジュメ aloud, word for word, to avoid mistakes. What is the main problem?", options:[
-     {t:"Its written style doesn’t suit speech; he should talk through it instead", ok:true, why:"Listeners can read the handout themselves. Many teachers advise against reading it aloud; talking through it and pointing to sections keeps contact with listeners."},
-     {t:"レジュメ must never contain full sentences", why:"Some do; the issue is reading the handout aloud, not its sentences."},
-     {t:"It will make the talk too short", why:"Length isn’t the main issue; reading aloud loses the audience."},
-     {t:"Reading a handout aloud is against the rules at most Japanese universities", why:"There’s no such general rule; it’s advice about effective presenting."}
+     {t:"Its written style doesn’t suit speech; he should talk through it instead", ok:true, why:"Listeners can read the handout themselves, so many teachers advise against reading it aloud. If Dmitri talks it through and points to sections, he keeps contact with them."},
+     {t:"レジュメ must never contain full sentences", why:"Some レジュメ do have full sentences. Dmitri’s problem is that he wants to read the handout aloud."},
+     {t:"It will make the talk too short", why:"The length isn’t the main issue. Dmitri will lose the audience if he reads everything aloud."},
+     {t:"Reading a handout aloud is against the rules at most Japanese universities", why:"There’s no general rule like that. It’s advice about how to present well."}
    ]},
    /* ---------- Lesson 2 ---------- */
    {id:"e1u8-q10", lesson:"e1u8-l2", level:1, q:"What is 質疑応答?", options:[
-     {t:"The question-and-answer part after a presentation", ok:true, why:"質疑 (questions) + 応答 (answers)."},
-     {t:"The handout that the presenter gives out before a presentation", why:"That is the レジュメ."},
-     {t:"A written exam", why:"質疑応答 is spoken questions and answers after a talk."},
-     {t:"The chair of a session", why:"That is the 司会 or 座長."}
+     {t:"The question-and-answer part after a presentation", ok:true, why:"質疑 means questions and 応答 means answers."},
+     {t:"The handout that the presenter gives out before a presentation", why:"The handout for a presentation is called a レジュメ."},
+     {t:"A written exam", why:"In 質疑応答, people ask and answer questions aloud after a talk."},
+     {t:"The chair of a session", why:"The person who chairs a session is called the 司会 or 座長."}
    ]},
    {id:"e1u8-q11", lesson:"e1u8-l2", level:2, q:"Which is the best first move when answering a question?", options:[
-     {t:"「ご質問ありがとうございます。」", ok:true, why:"Thanking first is polite and gives you a moment to think."},
-     {t:"「それは違います。」", why:"Blunt, and it skips checking what was asked."},
-     {t:"「わかりません。」", why:"Even if you don’t know, thank and check the question first."},
-     {t:"Start answering immediately, before they finish", why:"You may misunderstand the question, and it is rude."}
+     {t:"「ご質問ありがとうございます。」", ok:true, why:"It’s polite to say thank you first, and it gives you a moment to think."},
+     {t:"「それは違います。」", why:"This is blunt, and you haven’t checked what the person was asking."},
+     {t:"「わかりません。」", why:"Even if you don’t know the answer, say thank you and check the question first."},
+     {t:"Start answering immediately, before they finish", why:"It’s rude to interrupt, and you may misunderstand the question."}
    ]},
    {id:"e1u8-q12", lesson:"e1u8-l2", level:2, q:"You aren’t sure you understood a long question. What should you say?", options:[
-     {t:"「〜ということでしょうか。」", ok:true, why:"Restating the question checks your understanding politely."},
-     {t:"「は？」", why:"Sounds rude."},
-     {t:"「今後の課題とさせていただきます。」", why:"That is for points beyond your study, not for checking a question."},
-     {t:"Answer whatever you think they meant", why:"You risk answering the wrong question."}
+     {t:"「〜ということでしょうか。」", ok:true, why:"If you repeat the question in your own words, you can check politely that you’ve understood it."},
+     {t:"「は？」", why:"「は？」 sounds rude to the person who asked."},
+     {t:"「今後の課題とさせていただきます。」", why:"You say this about points that go beyond your study. It doesn’t help you check a question."},
+     {t:"Answer whatever you think they meant", why:"If you guess what they meant, you may answer the wrong question."}
    ]},
    {id:"e1u8-q13", lesson:"e1u8-l2", level:1, q:"What does the set phrase 勉強不足で申し訳ありませんが… signal in 質疑応答?", options:[
-     {t:"That you don’t know the answer yet, said humbly", ok:true, why:"It politely admits a gap in your knowledge."},
-     {t:"That the question was badly asked or hard to understand", why:"It blames yourself, not the questioner."},
-     {t:"That you want to end the session", why:"It is about a gap in knowledge, not ending the session."},
-     {t:"That you disagree strongly", why:"Disagreement uses different phrases, such as 確かに〜。ただ、〜."}
+     {t:"That you don’t know the answer yet, said humbly", ok:true, why:"With this phrase, you politely admit that there’s something you don’t know yet."},
+     {t:"That the question was badly asked or hard to understand", why:"In this phrase, the speaker takes the blame and doesn’t criticize the questioner."},
+     {t:"That you want to end the session", why:"The phrase is about something you don’t know. It doesn’t end the session."},
+     {t:"That you disagree strongly", why:"To disagree, you’d use other phrases, such as 確かに〜。ただ、〜."}
    ]},
    {id:"e1u8-q14", lesson:"e1u8-l2", level:3, q:"At a 学会, Amara is asked about data she doesn’t have. Which answer is best?", options:[
-     {t:"「勉強不足で申し訳ありませんが、そのデータはまだ確認しておりません。確認して、後日ご報告いたします。」", ok:true, why:"Honest, humble and helpful, with a concrete offer."},
-     {t:"Give an approximate number that sounds plausible to the audience", why:"Inventing data damages trust and may mislead."},
-     {t:"「その質問は発表と関係ないと思います。」", why:"Dismissive of a fair question."},
-     {t:"Stay silent until the 座長 moves on", why:"Silence leaves the questioner without any answer; a polite admission is better."}
+     {t:"「勉強不足で申し訳ありませんが、そのデータはまだ確認しておりません。確認して、後日ご報告いたします。」", ok:true, why:"Amara honestly and humbly admits that she hasn’t checked the data. She also offers to do so and report back."},
+     {t:"Give an approximate number that sounds plausible to the audience", why:"If Amara makes up data, she may mislead people and lose their trust."},
+     {t:"「その質問は発表と関係ないと思います。」", why:"The question is fair, and this reply brushes it aside."},
+     {t:"Stay silent until the 座長 moves on", why:"If Amara stays silent, the questioner gets no answer at all. It’s better to admit politely that she doesn’t know."}
    ]},
    {id:"e1u8-q15", lesson:"e1u8-l2", level:2, q:"Which is the best way to disagree with a classmate in a ゼミ?", options:[
-     {t:"「確かにその点はあると思います。ただ、〜ではないでしょうか。」", ok:true, why:"Concede, turn, then a soft but clear claim."},
-     {t:"「それは間違いです。」", why:"Blunt; it shuts down the exchange."},
-     {t:"「まあ、人それぞれですね。」", why:"So soft that no point is made."},
-     {t:"Say nothing and disagree privately", why:"The discussion loses your point; disagreement, politely made, is useful."}
+     {t:"「確かにその点はあると思います。ただ、〜ではないでしょうか。」", ok:true, why:"You accept part of the point, turn with ただ, and then say what you think, softly but clearly."},
+     {t:"「それは間違いです。」", why:"This is so blunt that your classmate may not want to continue the discussion."},
+     {t:"「まあ、人それぞれですね。」", why:"This is so soft that nobody can tell what you think."},
+     {t:"Say nothing and disagree privately", why:"The others in the ゼミ never hear your point. Polite disagreement is useful in a discussion."}
    ]},
    {id:"e1u8-q16", lesson:"e1u8-l2", level:1, q:"Which of these is a クッション言葉?", options:[
-     {t:"恐れ入りますが", ok:true, why:"A cushion placed before a request or question to someone senior."},
-     {t:"したがって", why:"A connective meaning “therefore”, not a cushion."},
-     {t:"以上で", why:"Marks the end of what you say."},
-     {t:"ご清聴", why:"Part of the closing thanks for listening."}
+     {t:"恐れ入りますが", ok:true, why:"You put 恐れ入りますが before a request or a question to someone senior, to make it softer."},
+     {t:"したがって", why:"したがって is a connecting word that means “therefore”. It doesn’t make a request softer."},
+     {t:"以上で", why:"You use 以上で to show that you’ve finished speaking."},
+     {t:"ご清聴", why:"ご清聴 is part of the closing sentence that thanks people for listening."}
    ]},
    {id:"e1u8-q17", lesson:"e1u8-l2", level:3, q:"Hana wants to ask a professor for some data they might prefer not to share. Which opening is most suitable?", options:[
-     {t:"「差し支えなければ、そのデータを拝見してもよろしいでしょうか。」", ok:true, why:"差し支えなければ (“if it’s no problem”) leaves the professor room to say no; 拝見する is correct for looking at their data."},
-     {t:"「データを見せてください。」", why:"A direct request with no cushion; too abrupt to a professor."},
-     {t:"「せっかくですが、データを見せてください。」", why:"せっかくですが is for declining an offer, not for asking."},
-     {t:"「データをご覧ください。」", why:"ご覧ください asks the professor to look; Hana wants to look herself."}
+     {t:"「差し支えなければ、そのデータを拝見してもよろしいでしょうか。」", ok:true, why:"With 差し支えなければ (“if it’s no problem”), the professor can easily say no. 拝見する is correct for looking at their data."},
+     {t:"「データを見せてください。」", why:"Hana asks directly, with no polite phrase to soften it. That’s too abrupt for a professor."},
+     {t:"「せっかくですが、データを見せてください。」", why:"You use せっかくですが to decline an offer, not to ask for something."},
+     {t:"「データをご覧ください。」", why:"With ご覧ください, Hana would be asking the professor to look. She wants to look at the data herself."}
    ]},
    {id:"e1u8-q18", lesson:"e1u8-l2", level:2, q:"What does 相槌 (such as はい, ええ, nods) usually show?", options:[
-     {t:"That the listener is following", ok:true, why:"相槌 signal attention, not necessarily agreement."},
-     {t:"That the listener fully agrees", why:"A common misunderstanding: はい often just means “I’m listening”."},
-     {t:"That the listener wants to speak now", why:"相槌 support the speaker’s turn rather than take it."},
-     {t:"That the listener is bored", why:"Frequent 相槌 usually show engagement."}
+     {t:"That the listener is following", ok:true, why:"With 相槌, listeners show that they’re paying attention. They don’t necessarily agree."},
+     {t:"That the listener fully agrees", why:"This is a common misunderstanding. はい often just means “I’m listening”."},
+     {t:"That the listener wants to speak now", why:"With 相槌, listeners encourage the speaker to go on. They aren’t trying to take over."},
+     {t:"That the listener is bored", why:"When someone uses 相槌 often, it usually shows that they’re interested."}
    ]},
    /* ---------- Lesson 3 ---------- */
    {id:"e1u8-q19", lesson:"e1u8-l3", level:1, q:"How many categories of keigo does 敬語の指針 (2007) describe?", options:[
-     {t:"Five", ok:true, why:"尊敬語, 謙譲語Ⅰ, 謙譲語Ⅱ (丁重語), 丁寧語 and 美化語."},
-     {t:"Three", why:"Three is the traditional system; the 2007 guidelines split two of them."},
-     {t:"Four", why:"There are five."},
-     {t:"Seven", why:"There are five."}
+     {t:"Five", ok:true, why:"The five are 尊敬語, 謙譲語Ⅰ, 謙譲語Ⅱ (丁重語), 丁寧語 and 美化語."},
+     {t:"Three", why:"The traditional system has three categories. The 2007 guidelines split two of them."},
+     {t:"Four", why:"The guidelines describe five categories, so four is one too few."},
+     {t:"Seven", why:"The guidelines describe five categories, so seven is too many."}
    ]},
    {id:"e1u8-q20", lesson:"e1u8-l3", level:1, q:"What is the 尊敬語 of 言う?", options:[
-     {t:"おっしゃる", ok:true, why:"The special 尊敬語 verb for saying."},
+     {t:"おっしゃる", ok:true, why:"おっしゃる is the special 尊敬語 verb for saying."},
      {t:"申す", why:"申す is 謙譲語Ⅱ, for your own saying."},
-     {t:"申し上げる", why:"申し上げる is 謙譲語Ⅰ, for your saying to a respected person."},
-     {t:"伺う", why:"伺う is 謙譲語Ⅰ for asking, hearing or visiting."}
+     {t:"申し上げる", why:"申し上げる is 謙譲語Ⅰ. You use it when you say something to a respected person."},
+     {t:"伺う", why:"伺う is 謙譲語Ⅰ, and you use it for asking, hearing or visiting."}
    ]},
    {id:"e1u8-q21", lesson:"e1u8-l3", level:2, q:"Which sentence uses 謙譲語Ⅰ correctly?", options:[
-     {t:"「先生のご論文を拝見しました。」", ok:true, why:"Your looking at the professor’s paper: 拝見する raises the professor."},
-     {t:"「先生がご説明します。」", why:"ご〜する is 謙譲語Ⅰ; for the professor’s action use ご説明になる."},
-     {t:"「明日、弟のところに伺います。」", why:"伺う would raise your brother. Use 参ります."},
-     {t:"「先生、資料を拝見してください。」", why:"拝見する can’t be used for the professor’s looking; use ご覧ください."}
+     {t:"「先生のご論文を拝見しました。」", ok:true, why:"You looked at the professor’s paper, so 拝見する is right. It raises the professor."},
+     {t:"「先生がご説明します。」", why:"ご〜する is 謙譲語Ⅰ, for something you do yourself. When the professor explains, use ご説明になる."},
+     {t:"「明日、弟のところに伺います。」", why:"With 伺う, you’d raise your own brother. Use 参ります."},
+     {t:"「先生、資料を拝見してください。」", why:"You can’t use 拝見する when the professor is the one looking. Use ご覧ください."}
    ]},
    {id:"e1u8-q22", lesson:"e1u8-l3", level:2, q:"What is the difference between 伺う and 参る?", options:[
-     {t:"伺う raises the person you visit; 参る is polite to your listener and raises no one", ok:true, why:"謙譲語Ⅰ needs a respected person on the receiving end; 謙譲語Ⅱ needs only a listener."},
-     {t:"伺う is casual and 参る is formal", why:"Both are keigo; they differ in whom they respect."},
-     {t:"伺う is for the professor’s actions, 参る for yours", why:"Both are for your own actions."},
-     {t:"There is no difference", why:"「弟のところに伺います」 is wrong, but 「弟のところに参ります」 is fine."}
+     {t:"伺う raises the person you visit; 参る is polite to your listener and raises no one", ok:true, why:"With 謙譲語Ⅰ, there has to be a respected person your action goes to. With 謙譲語Ⅱ, you only need a listener."},
+     {t:"伺う is casual and 参る is formal", why:"Both verbs are keigo. The difference is who they show respect to."},
+     {t:"伺う is for the professor’s actions, 参る for yours", why:"You use both verbs for things that you do yourself."},
+     {t:"There is no difference", why:"There is a difference: 「弟のところに伺います」 is wrong, but 「弟のところに参ります」 is fine."}
    ]},
    {id:"e1u8-q23", lesson:"e1u8-l3", level:3, q:"Sione tells his professor: 「明日は図書館に（　）。」 Which fits best?", options:[
-     {t:"参ります", ok:true, why:"No one at the library to raise; 謙譲語Ⅱ is polite to the professor he is talking to."},
-     {t:"伺います", why:"伺う needs a respected person on the receiving end; there is none at the library."},
-     {t:"いらっしゃいます", why:"尊敬語: it would raise Sione himself."},
-     {t:"お越しになります", why:"尊敬語: for the professor’s going, not Sione’s."}
+     {t:"参ります", ok:true, why:"There’s nobody at the library to raise. 参ります is 謙譲語Ⅱ, so it’s polite to the professor Sione is talking to."},
+     {t:"伺います", why:"伺う needs a respected person that you’re visiting, and there’s nobody like that at the library."},
+     {t:"いらっしゃいます", why:"いらっしゃいます is 尊敬語, so Sione would be raising himself."},
+     {t:"お越しになります", why:"お越しになります is 尊敬語. Sione could use it for the professor’s going, but not for his own."}
    ]},
    {id:"e1u8-q24", lesson:"e1u8-l3", level:1, q:"Which is an example of 美化語?", options:[
-     {t:"お茶", ok:true, why:"A refined word that raises nobody."},
-     {t:"いらっしゃる", why:"That is 尊敬語."},
-     {t:"拝見する", why:"That is 謙譲語Ⅰ."},
-     {t:"申します", why:"That is 謙譲語Ⅱ."}
+     {t:"お茶", ok:true, why:"With お, the word for tea sounds more refined, and nobody is raised."},
+     {t:"いらっしゃる", why:"いらっしゃる is 尊敬語, because it raises the person who comes, goes or is there."},
+     {t:"拝見する", why:"拝見する is 謙譲語Ⅰ, because it raises the person whose things you look at."},
+     {t:"申します", why:"申します is 謙譲語Ⅱ, which is polite to the listener."}
    ]},
    {id:"e1u8-q25", lesson:"e1u8-l3", level:2, q:"What is the お in 先生へのお手紙 (your letter to the professor)?", options:[
-     {t:"謙譲語Ⅰ: your letter, going toward the professor", ok:true, why:"お on your thing directed to a respected person raises them."},
-     {t:"尊敬語: the professor’s letter", why:"The letter is yours, not the professor’s; 先生からのお手紙 would be 尊敬語."},
-     {t:"美化語: just a refined word", why:"Here the お raises the professor as the receiver."},
-     {t:"丁寧語", why:"丁寧語 is です・ます."}
+     {t:"謙譲語Ⅰ: your letter, going toward the professor", ok:true, why:"The letter is yours, but it goes to the professor, so this お raises them."},
+     {t:"尊敬語: the professor’s letter", why:"You wrote this letter, not the professor. In 先生からのお手紙, the お would be 尊敬語."},
+     {t:"美化語: just a refined word", why:"This お does more than make the word refined. It raises the professor, who receives the letter."},
+     {t:"丁寧語", why:"丁寧語 is the polite style with です・ます."}
    ]},
    {id:"e1u8-q26", lesson:"e1u8-l3", level:3, q:"Priya wants to say she will send the professor the documents. Which is correct?", options:[
-     {t:"「資料をお送りします。」", ok:true, why:"お〜する (謙譲語Ⅰ): her action, going toward the professor."},
-     {t:"「資料をお送りになります。」", why:"お〜になる is 尊敬語: it would raise Priya herself."},
-     {t:"「資料を送られます。」", why:"〜れる here would be 尊敬語 (or passive): wrong for her own action."},
-     {t:"「資料をお送りくださいます。」", why:"お〜くださる is 尊敬語: it would mean the professor does the sending."}
+     {t:"「資料をお送りします。」", ok:true, why:"お〜する is 謙譲語Ⅰ. It’s right here because Priya sends something to the professor."},
+     {t:"「資料をお送りになります。」", why:"お〜になる is 尊敬語, so Priya would be raising herself."},
+     {t:"「資料を送られます。」", why:"Here 〜れる would be 尊敬語 (or passive), so Priya can’t use it for something she does herself."},
+     {t:"「資料をお送りくださいます。」", why:"お〜くださる is 尊敬語, so this would mean that the professor sends the documents."}
    ]},
    {id:"e1u8-q27", lesson:"e1u8-l3", level:1, q:"Which is the 尊敬語 of 見る?", options:[
-     {t:"ご覧になる", ok:true, why:"The special 尊敬語 verb for seeing."},
-     {t:"拝見する", why:"謙譲語Ⅰ, for your own looking."},
-     {t:"見させていただく", why:"A humble form for your own action."},
-     {t:"お見えになる", why:"お見えになる is a 尊敬語 of 来る (to come), not 見る."}
+     {t:"ご覧になる", ok:true, why:"ご覧になる is the special 尊敬語 verb for seeing."},
+     {t:"拝見する", why:"拝見する is 謙譲語Ⅰ, and you use it for your own looking."},
+     {t:"見させていただく", why:"見させていただく is a humble form for something you do yourself."},
+     {t:"お見えになる", why:"お見えになる looks similar, but it’s a 尊敬語 of 来る (to come), not of 見る."}
    ]},
    /* ---------- Lesson 4 ---------- */
    {id:"e1u8-q28", lesson:"e1u8-l4", level:1, q:"What is 二重敬語?", options:[
-     {t:"The same kind of keigo used twice in one word, such as おっしゃられる", ok:true, why:"おっしゃる is already 尊敬語; 〜れる doubles it."},
-     {t:"Using keigo for two people at once", why:"That isn’t what the term means."},
-     {t:"Using 尊敬語 and 謙譲語 in the same sentence", why:"That is often correct: 「先生がおっしゃったので、拝見しました」."},
-     {t:"Repeating 「よろしくお願いいたします」 twice", why:"Repetitive, but not 二重敬語."}
+     {t:"The same kind of keigo used twice in one word, such as おっしゃられる", ok:true, why:"おっしゃる is already 尊敬語, so adding 〜れる doubles it."},
+     {t:"Using keigo for two people at once", why:"The term isn’t about how many people you’re being polite to."},
+     {t:"Using 尊敬語 and 謙譲語 in the same sentence", why:"It’s often correct to use both in one sentence, as in 「先生がおっしゃったので、拝見しました」."},
+     {t:"Repeating 「よろしくお願いいたします」 twice", why:"That may sound repetitive, but it isn’t 二重敬語."}
    ]},
    {id:"e1u8-q29", lesson:"e1u8-l4", level:2, q:"Which is correct for “Has the professor read it?”", options:[
-     {t:"「先生はもうお読みになりましたか。」", ok:true, why:"お〜になる, once: correct 尊敬語."},
-     {t:"「先生はもうお読みになられましたか。」", why:"二重敬語: お〜になる + 〜れる."},
-     {t:"「先生はもう拝読しましたか。」", why:"拝読する is 謙譲語Ⅰ, for your own reading."},
-     {t:"「先生はもうお読みしましたか。」", why:"お〜する is 謙譲語Ⅰ, for your own action."}
+     {t:"「先生はもうお読みになりましたか。」", ok:true, why:"お〜になる is used once here, so this is correct 尊敬語."},
+     {t:"「先生はもうお読みになられましたか。」", why:"This is 二重敬語, because it adds 〜れる to お〜になる."},
+     {t:"「先生はもう拝読しましたか。」", why:"拝読する is 謙譲語Ⅰ, so you use it for your own reading."},
+     {t:"「先生はもうお読みしましたか。」", why:"お〜する is 謙譲語Ⅰ, so you use it for something you do yourself."}
    ]},
    {id:"e1u8-q30", lesson:"e1u8-l4", level:3, q:"A visitor asks Kenji where to get a guest pass. Which is correct?", options:[
-     {t:"「受付でお尋ねください。」", ok:true, why:"尊敬語 for the visitor’s asking."},
-     {t:"「受付で伺ってください。」", why:"伺う is 謙譲語Ⅰ, for your own asking; it lowers the visitor."},
-     {t:"「受付で申してください。」", why:"申す is 謙譲語Ⅱ, for your own saying."},
-     {t:"「受付でお聞きしてください。」", why:"お〜する is 謙譲語Ⅰ, for your own action; it can’t describe the visitor’s asking."}
+     {t:"「受付でお尋ねください。」", ok:true, why:"The visitor is the one asking, so Kenji uses the 尊敬語 form お尋ねください."},
+     {t:"「受付で伺ってください。」", why:"伺う is 謙譲語Ⅰ, for your own asking. If Kenji uses it here, he lowers the visitor."},
+     {t:"「受付で申してください。」", why:"申す is 謙譲語Ⅱ, so you use it for your own saying."},
+     {t:"「受付でお聞きしてください。」", why:"お〜する is 謙譲語Ⅰ, for something you do yourself, so Kenji can’t use it when the visitor asks."}
    ]},
    {id:"e1u8-q31", lesson:"e1u8-l4", level:2, q:"According to 敬語の指針, which form is accepted by custom even though it technically doubles?", options:[
-     {t:"お伺いする", ok:true, why:"The guidelines list お伺いする (with お伺いいたす and お伺い申し上げる) as established."},
-     {t:"おっしゃられる", why:"A standard example of 二重敬語 to avoid."},
-     {t:"ご覧になられる", why:"Doubles 尊敬語; ご覧になる is enough."},
-     {t:"お帰りになられる", why:"Doubles 尊敬語; お帰りになる is enough."}
+     {t:"お伺いする", ok:true, why:"The guidelines list お伺いする as an established form, together with お伺いいたす and お伺い申し上げる."},
+     {t:"おっしゃられる", why:"This is a standard example of 二重敬語, and you should avoid it."},
+     {t:"ご覧になられる", why:"This doubles the 尊敬語. ご覧になる is enough."},
+     {t:"お帰りになられる", why:"This doubles the 尊敬語. お帰りになる is enough."}
    ]},
    {id:"e1u8-q32", lesson:"e1u8-l4", level:2, q:"When does 〜させていただく fit best, according to the guidelines?", options:[
-     {t:"When you act with permission and benefit from it", ok:true, why:"It fits your own actions done with the other person’s permission, which benefit you. For example 「録音させていただいてもよろしいでしょうか」."},
-     {t:"Whenever you want to sound extra polite to someone senior", why:"That leads to over-use, such as 在籍させていただいております."},
-     {t:"Only for the professor’s actions", why:"It is about your own actions."},
-     {t:"Never: it is always wrong", why:"It is correct where permission and benefit are involved."}
+     {t:"When you act with permission and benefit from it", ok:true, why:"It fits when you do something with the other person’s permission and benefit from it, for example 「録音させていただいてもよろしいでしょうか」."},
+     {t:"Whenever you want to sound extra polite to someone senior", why:"People who do this end up using it too much, as in 在籍させていただいております."},
+     {t:"Only for the professor’s actions", why:"You use 〜させていただく for things that you do yourself."},
+     {t:"Never: it is always wrong", why:"It’s correct when you have permission and benefit from what you do."}
    ]},
    {id:"e1u8-q33", lesson:"e1u8-l4", level:3, q:"Ana’s professor asks her to send the slides by Friday. Which reply do most etiquette guides advise?", options:[
-     {t:"「承知いたしました。金曜日までにお送りいたします。」", ok:true, why:"承知いたしました is the widely advised acceptance, and お送りいたします is correct for her action."},
-     {t:"「了解っす。」", why:"Casual slang; not suitable for a teacher."},
-     {t:"「ご苦労さまです。金曜日までに送ります。」", why:"ご苦労さま is felt to be said by seniors to juniors."},
-     {t:"「承知いたしました。金曜日までにお送りになります。」", why:"お〜になる is 尊敬語: it would raise Ana’s own sending."}
+     {t:"「承知いたしました。金曜日までにお送りいたします。」", ok:true, why:"Most guides advise 承知いたしました for accepting an instruction, and お送りいたします is correct for something Ana does herself."},
+     {t:"「了解っす。」", why:"This is casual slang, so it isn’t suitable for a teacher."},
+     {t:"「ご苦労さまです。金曜日までに送ります。」", why:"People feel that ご苦労さま is something seniors say to juniors."},
+     {t:"「承知いたしました。金曜日までにお送りになります。」", why:"お〜になる is 尊敬語, so Ana would be raising herself."}
    ]},
    {id:"e1u8-q34", lesson:"e1u8-l4", level:2, q:"What does ウチ・ソト mean for keigo?", options:[
-     {t:"To an outsider, you don’t use 尊敬語 or titles for people on your own side", ok:true, why:"Your family and colleagues are treated as part of “you”: 「母が申しておりました」."},
-     {t:"You use keigo only indoors", why:"ウチ・ソト is about groups, not places."},
-     {t:"You use more keigo for your family than for strangers", why:"The reverse: to outsiders, your own side is humbled."},
-     {t:"You always use 尊敬語 for anyone older than you", why:"Group membership can override age and rank."}
+     {t:"To an outsider, you don’t use 尊敬語 or titles for people on your own side", ok:true, why:"When you talk to an outsider, your family and colleagues count as part of “you”. That’s why you say 「母が申しておりました」."},
+     {t:"You use keigo only indoors", why:"ウチ and ソト here mean groups of people, not places."},
+     {t:"You use more keigo for your family than for strangers", why:"It’s the other way around. When you talk to outsiders, you’re humble about your own side."},
+     {t:"You always use 尊敬語 for anyone older than you", why:"Which group someone belongs to can matter more than their age or rank."}
    ]},
    {id:"e1u8-q35", lesson:"e1u8-l4", level:3, q:"Tomás tells his professor about his older brother’s visit. Which is correct?", options:[
-     {t:"「来週、兄が東京に参ります。」", ok:true, why:"兄 (not お兄さん) and 参ります: his brother is ウチ."},
-     {t:"「来週、お兄さんが東京にいらっしゃいます。」", why:"お兄さん and いらっしゃる raise his own brother to an outsider."},
-     {t:"「来週、兄が東京にいらっしゃいます。」", why:"兄 is right, but いらっしゃる is 尊敬語."},
-     {t:"「来週、お兄様が東京に参ります。」", why:"お兄様 is for someone else’s brother."}
+     {t:"「来週、兄が東京に参ります。」", ok:true, why:"Tomás’s brother is ウチ, so he says 兄 (not お兄さん) and uses 参ります."},
+     {t:"「来週、お兄さんが東京にいらっしゃいます。」", why:"With お兄さん and いらっしゃる, Tomás would raise his own brother in front of an outsider."},
+     {t:"「来週、兄が東京にいらっしゃいます。」", why:"兄 is right, but いらっしゃる is 尊敬語, so it raises Tomás’s own brother."},
+     {t:"「来週、お兄様が東京に参ります。」", why:"You use お兄様 for someone else’s brother, not for your own."}
    ]},
    {id:"e1u8-q36", lesson:"e1u8-l4", level:1, q:"Which is the standard form of “I read (your paper)” with させていただく?", options:[
-     {t:"読ませていただきました", ok:true, why:"読む is a godan verb: 読ませる + いただく."},
-     {t:"読まさせていただきました", why:"さ入れ言葉: an extra さ, widely regarded as non-standard."},
-     {t:"読みさせていただきました", why:"Not a correct form."},
-     {t:"読めさせていただきました", why:"Not a correct form: the causative of 読む is 読ませる."}
+     {t:"読ませていただきました", ok:true, why:"読む is a godan verb, so you combine 読ませる with いただく."},
+     {t:"読まさせていただきました", why:"This has an extra さ. It’s called さ入れ言葉, and it’s widely regarded as non-standard."},
+     {t:"読みさせていただきました", why:"This form doesn’t exist in correct Japanese."},
+     {t:"読めさせていただきました", why:"This form isn’t correct, because the causative of 読む is 読ませる."}
    ]},
    /* ---------- Lesson 5 ---------- */
    {id:"e1u8-q37", lesson:"e1u8-l5", level:1, q:"How should a student usually address a professor at the start of an email?", options:[
      {t:"「山田先生」", ok:true, why:"先生 is the usual title for teachers in student emails."},
-     {t:"「山田教授様」", why:"教授 is already a title; 様 on top doubles it."},
-     {t:"「山田さん」", why:"Too casual for a professor."},
-     {t:"「山田先生様」", why:"Doubles the title."}
+     {t:"「山田教授様」", why:"教授 is already a title, so with 様 the professor gets two."},
+     {t:"「山田さん」", why:"さん is too casual for a professor."},
+     {t:"「山田先生様」", why:"先生 is already a title, so adding 様 doubles it."}
    ]},
    {id:"e1u8-q38", lesson:"e1u8-l5", level:1, q:"Which opening greeting is usual in an email to a professor who knows you?", options:[
-     {t:"「お世話になっております。」", ok:true, why:"The standard opening in university and business emails."},
-     {t:"「やっほー。」", why:"Very casual."},
-     {t:"「ご苦労さまです。」", why:"Felt to be said by seniors to juniors."},
-     {t:"「はじめてご連絡いたします。」", why:"That is for a first contact, not someone who knows you."}
+     {t:"「お世話になっております。」", ok:true, why:"Emails at universities and in business usually open with this greeting."},
+     {t:"「やっほー。」", why:"This is a very casual way to say hi, so it doesn’t suit an email to a professor."},
+     {t:"「ご苦労さまです。」", why:"People feel that this is something seniors say to juniors."},
+     {t:"「はじめてご連絡いたします。」", why:"You write this when you contact someone for the first time, but this professor already knows you."}
    ]},
    {id:"e1u8-q39", lesson:"e1u8-l5", level:2, q:"What should come straight after the 名乗り in an email to a professor?", options:[
-     {t:"The 用件: why you are writing, in one sentence", ok:true, why:"Professors should know your purpose in the first lines."},
-     {t:"A long explanation of your background and studies so far", why:"Details come after the purpose, and briefly."},
-     {t:"Your signature", why:"The 署名 goes at the end."},
-     {t:"An apology for writing", why:"Not needed; state your purpose politely."}
+     {t:"The 用件: why you are writing, in one sentence", ok:true, why:"A professor should be able to see in the first lines why you’re writing."},
+     {t:"A long explanation of your background and studies so far", why:"Say why you’re writing first. Details come after that, and you should keep them brief."},
+     {t:"Your signature", why:"The 署名 goes at the end of the email."},
+     {t:"An apology for writing", why:"You don’t need to apologize for writing. State your purpose politely."}
    ]},
    {id:"e1u8-q40", lesson:"e1u8-l5", level:2, q:"Which request is the most suitable for asking a professor to choose a meeting time?", options:[
-     {t:"「ご都合のよい日時をお知らせいただけますと幸いです。」", ok:true, why:"A standard soft request with いただく."},
-     {t:"「都合のいい日を教えて。」", why:"Plain, casual form."},
-     {t:"「至急、日時を決めてください。」", why:"Demanding: it gives orders to the professor."},
-     {t:"「ご都合のよい日時をお知らせしてください。」", why:"お〜する is 謙譲語Ⅰ; it can’t describe the professor’s action."}
+     {t:"「ご都合のよい日時をお知らせいただけますと幸いです。」", ok:true, why:"This is a standard soft request with いただく."},
+     {t:"「都合のいい日を教えて。」", why:"This is the plain, casual form, so it doesn’t suit a professor."},
+     {t:"「至急、日時を決めてください。」", why:"This sounds demanding, as if you were giving the professor an order."},
+     {t:"「ご都合のよい日時をお知らせしてください。」", why:"お〜する is 謙譲語Ⅰ, so you can’t use it for something the professor does."}
    ]},
    {id:"e1u8-q41", lesson:"e1u8-l5", level:3, q:"Leila’s professor replies: 「水曜日の11時に研究室で話しましょう。」 Which reply is best?", options:[
-     {t:"「ご返信いただき、ありがとうございます。承知いたしました。水曜日の11時に研究室へ伺います。」", ok:true, why:"Thanks, accepts and confirms, with 伺う for her visit."},
-     {t:"「了解です。」", why:"Too casual, and doesn’t confirm the details."},
-     {t:"「水曜日の11時に研究室へいらっしゃいます。」", why:"いらっしゃる raises her own going."},
-     {t:"「水曜日の11時に研究室へ参られます。」", why:"参られる (参る with れる) is a confused form; use 伺います."}
+     {t:"「ご返信いただき、ありがとうございます。承知いたしました。水曜日の11時に研究室へ伺います。」", ok:true, why:"Leila says thank you, accepts and confirms the details. She uses 伺う for her own visit."},
+     {t:"「了解です。」", why:"This is too casual, and it doesn’t confirm the details."},
+     {t:"「水曜日の11時に研究室へいらっしゃいます。」", why:"いらっしゃる is 尊敬語, so Leila would be raising herself."},
+     {t:"「水曜日の11時に研究室へ参られます。」", why:"参られる adds れる to 参る, which mixes two kinds of keigo. Use 伺います."}
    ]},
    {id:"e1u8-q42", lesson:"e1u8-l5", level:2, q:"What does 研究室 mean?", options:[
-     {t:"A professor’s office, and also their research group or lab", ok:true, why:"Both meanings are common."},
-     {t:"The university library", why:"That is 図書館."},
-     {t:"A lecture hall", why:"That is 講義室 or 教室."},
-     {t:"The student affairs office, which helps with everyday student life", why:"That is 学生課 or a similar office."}
+     {t:"A professor’s office, and also their research group or lab", ok:true, why:"People often use the word in both of these meanings."},
+     {t:"The university library", why:"The university library is called 図書館."},
+     {t:"A lecture hall", why:"A lecture hall is called 講義室 or 教室."},
+     {t:"The student affairs office, which helps with everyday student life", why:"That office is called 学生課 or something similar."}
    ]},
    {id:"e1u8-q43", lesson:"e1u8-l5", level:1, q:"What do you say as you enter a professor’s office?", options:[
-     {t:"「失礼します。」", ok:true, why:"The set phrase for entering a teacher’s room."},
-     {t:"「ただいま。」", why:"Said when coming home."},
-     {t:"「いただきます。」", why:"Said before eating."},
-     {t:"「お疲れさまでした。」", why:"Said at the end of work, not when entering."}
+     {t:"「失礼します。」", ok:true, why:"People say this set phrase when they enter a teacher’s room."},
+     {t:"「ただいま。」", why:"You say ただいま when you come home."},
+     {t:"「いただきます。」", why:"You say いただきます before you eat."},
+     {t:"「お疲れさまでした。」", why:"You say this at the end of work, not when you enter a room."}
    ]},
    {id:"e1u8-q44", lesson:"e1u8-l5", level:3, q:"Fatima emailed her supervisor five working days ago about a non-urgent question and has no reply. What should she do?", options:[
-     {t:"Send a polite reminder in the same thread: 「先日お送りした〜の件で、再度ご連絡いたしました。」", ok:true, why:"Polite, keeps the original visible, and doesn’t blame."},
-     {t:"Write: 「なぜ返信しないのですか。」", why:"Accusing; emails are missed for ordinary reasons."},
-     {t:"Assume the answer is no", why:"A missed email is more likely; a reminder is normal."},
-     {t:"Go to the professor’s home", why:"Inappropriate; use the usual channels."}
+     {t:"Send a polite reminder in the same thread: 「先日お送りした〜の件で、再度ご連絡いたしました。」", ok:true, why:"This is polite and doesn’t blame the professor, who can also see the original email in the thread."},
+     {t:"Write: 「なぜ返信しないのですか。」", why:"This sounds like an accusation, and people miss emails for ordinary reasons."},
+     {t:"Assume the answer is no", why:"It’s more likely that the professor missed the email, so a reminder is normal."},
+     {t:"Go to the professor’s home", why:"It isn’t appropriate to visit a professor at home about this. Use the usual channels."}
    ]},
    {id:"e1u8-q45", lesson:"e1u8-l5", level:2, q:"The door to a professor’s room is open, but they are typing busily. What is best?", options:[
-     {t:"Knock and ask: 「今、少しよろしいでしょうか。」", ok:true, why:"Checks whether it’s a good moment before taking their time."},
-     {t:"Walk in and start talking", why:"Doesn’t give them the chance to say now isn’t good."},
-     {t:"Wait silently in the doorway until they notice", why:"Awkward for both; a short polite question is better."},
-     {t:"Leave a note on the door and never follow up", why:"A note may be fine, but follow up by email if you need a meeting."}
+     {t:"Knock and ask: 「今、少しよろしいでしょうか。」", ok:true, why:"You check whether it’s a good moment before you take up their time."},
+     {t:"Walk in and start talking", why:"The professor doesn’t get a chance to say that now isn’t a good time."},
+     {t:"Wait silently in the doorway until they notice", why:"This is awkward for both of you. It’s better to ask a short, polite question."},
+     {t:"Leave a note on the door and never follow up", why:"You can leave a note, but follow up by email if you need a meeting."}
    ]}
   ]
 });

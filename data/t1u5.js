@@ -117,23 +117,23 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l1-x6", after:1, type:"spot", q:"This is part of a free flashlight app’s privacy label. Tap the items a flashlight has no real need to collect.", ask:"not needed for a flashlight", parts:[
       "Data collected: ",
-      {t:"Precise location", flag:true, why:"A flashlight works the same anywhere. Precise location is valuable to advertisers and data brokers, not to the flashlight."},
+      {t:"Precise location", flag:true, why:"A flashlight works the same everywhere, so it doesn’t need to know where you are. Advertisers and data brokers are the ones who find your precise location valuable."},
       " · ",
-      {t:"Crash logs", flag:false, why:"Crash reports help the developer fix bugs. That’s a reasonable thing for almost any app to collect."},
+      {t:"Crash logs", flag:false, why:"Crash logs help the developer fix bugs. It’s reasonable for almost any app to collect them."},
       " · ",
-      {t:"Contacts", flag:true, why:"A flashlight has nothing to do with your contacts. This is a classic sign that an app collects too much."},
+      {t:"Contacts", flag:true, why:"A flashlight has nothing to do with your contacts. When an app asks for them without a reason, it’s probably collecting too much."},
       " · ",
       {t:"App version", flag:false, why:"Knowing which version you use helps with updates and bug fixes."},
       " · ",
-      {t:"Advertising ID", flag:true, why:"The flashlight doesn’t need it. Apps use it to link your activity in different apps, to choose ads for you."},
+      {t:"Advertising ID", flag:true, why:"The flashlight doesn’t need this ID. Apps use it to link what you do in different apps and to choose ads for you."},
       " · ",
-      {t:"Device model", flag:false, why:"Useful for making the light work properly on different phones, and for crash reports."}
+      {t:"Device model", flag:false, why:"The device model helps the developer make the light work on different phones, and it’s useful in crash reports."}
     ]},
     {id:"t1u5-l1-x10", after:2, type:"mcq", q:"Ana searches her name and finds her home address and phone number on a people-search site. She has never used that site. Where did it most likely get them?", options:[
-      {t:"From public records and other data brokers", ok:true, why:"Right. People-search sites are data brokers. They combine property, voter and court records, public profiles and data bought from other brokers."},
-      {t:"From her phone, which sent them to the site", why:"She never used the site, so her phone had no contact with it. Brokers collect from records and other companies."},
-      {t:"Ana must have signed up and forgotten", why:"Brokers don’t need you to sign up. Most have no direct relationship with the people they list."},
-      {t:"The site must have hacked her email", why:"There’s no need to hack anything. Addresses and phone numbers are often in public records and in data that brokers buy and sell."}
+      {t:"From public records and other data brokers", ok:true, why:"People-search sites are data brokers. They combine property, voter and court records, public profiles and data they buy from other brokers."},
+      {t:"From her phone, which sent them to the site", why:"Ana never used the site, so her phone had no contact with it. Brokers collect from records and other companies."},
+      {t:"Ana must have signed up and forgotten", why:"You don’t have to sign up for a broker to list you. Most brokers have no direct contact with the people on their lists."},
+      {t:"The site must have hacked her email", why:"The site doesn’t need to hack anything. Addresses and phone numbers are often in public records and in data that brokers buy and sell."}
     ]}
    ],
    apply:{intro:"Make your footprint a little smaller. Both tasks use your own accounts and need nothing new.", tasks:[
@@ -230,10 +230,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l6-x1", after:2, type:"mcq", q:"On a recipe site, a script runs `document.cookie = \"lang=es\";`. The next day, Lucía opens another page on the same site. That page runs `console.log(\"Cookies: \" + document.cookie);`. What appears in the Console?", options:[
-      {t:"Cookies: lang=es", ok:true, why:"Right. The browser kept the cookie from yesterday and gives it back to every page on the same site, just like `visits=1` in Your turn 1."},
-      {t:"Cookies: (with nothing after it)", why:"That would happen only if the cookie had been deleted, for example with `max-age=0`. A cookie stays until it expires."},
-      {t:"Cookies: document.cookie", why:"`document.cookie` isn’t in quotes, so JavaScript reads the cookies instead of showing the words."},
-      {t:"An error, because the page didn’t set the cookie itself", why:"Any page on the same site can read that site’s cookies, whichever page set them."}
+      {t:"Cookies: lang=es", ok:true, why:"The browser kept yesterday’s cookie and gives it to every page on the same site, just like `visits=1` in Your turn 1."},
+      {t:"Cookies: (with nothing after it)", why:"The list would only be empty if the cookie had been deleted, for example with `max-age=0`. A cookie stays until it expires."},
+      {t:"Cookies: document.cookie", why:"`document.cookie` isn’t in quotes, so JavaScript reads the cookies and doesn’t show the words themselves."},
+      {t:"An error, because the page didn’t set the cookie itself", why:"Any page on a site can read that site’s cookies, no matter which page set them."}
     ]},
     {id:"t1u5-l1-x2", after:3, type:"match", q:"Match each tracking technique to how it works.", pairs:[
       ["Third-party cookie","An ad company’s code on many sites stores an ID in your browser and reads it back on each site","The cookie belongs to the ad company and not to the site that you’re visiting. That’s how the company can follow you from site to site."],
@@ -242,10 +242,10 @@ ICA.addUnit({
       ["Signing in","You give your email address, so the company knows exactly who you are","After you sign in, the company can connect everything you do to your account, on all your devices."]
     ]},
     {id:"t1u5-l1-x4", after:3, type:"mcq", q:"Kenji clears all his cookies every evening. Next morning, an ad company still recognizes his laptop on a site he has never visited before. Which technique most likely explains this?", options:[
-      {t:"Device fingerprinting, which stores nothing on his laptop", ok:true, why:"It combines details his browser shares with every site. Fingerprinting doesn’t rely on stored data, so clearing cookies has no effect on it."},
-      {t:"A third-party cookie from yesterday", why:"He cleared his cookies, so yesterday’s cookies are gone."},
-      {t:"His laptop’s battery level", why:"Battery level alone isn’t used to recognize devices across sites in everyday tracking. The combination of many browser details is."},
-      {t:"The new site simply guessed at random that it was his laptop", why:"Recognition here isn’t a guess. It comes from a technique that links his device across sites."}
+      {t:"Device fingerprinting, which stores nothing on his laptop", ok:true, why:"Fingerprinting combines details that his browser shares with every site. It doesn’t need any stored data, so clearing cookies has no effect on it."},
+      {t:"A third-party cookie from yesterday", why:"Kenji cleared his cookies, so yesterday’s cookies are gone."},
+      {t:"His laptop’s battery level", why:"In everyday tracking, battery level alone isn’t used to recognize a device. It takes a combination of many browser details."},
+      {t:"The new site simply guessed at random that it was his laptop", why:"The company isn’t guessing. It uses a technique that links Kenji’s device across sites."}
     ]},
     {id:"t1u5-l1-x5", after:4, type:"order", q:"Put the steps of behavioral ad targeting in order, from the first visit to the ad.", items:[
       {t:"Ana reads an article about hiking on a news site", why:"First, Ana visits a site that uses an ad company’s code."},
@@ -355,16 +355,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l1-x3", after:0, type:"mcq", q:"As of late 2026, which statement about third-party cookies is accurate?", options:[
-      {t:"Safari blocks them by default, but Chrome still allows them.", ok:true, why:"Right. Safari blocks them by default. Chrome allows them in normal windows, blocks them in Incognito, and has a setting to block them everywhere."},
-      {t:"All major browsers removed third-party cookies in 2024.", why:"Chrome still allows them in normal windows by default."},
-      {t:"Chrome blocks them by default, but Safari still allows them.", why:"It’s the other way around: Safari blocks them; Chrome allows them unless you change the setting or use Incognito."},
-      {t:"Third-party cookies have never been used for tracking.", why:"Linking your visits across sites for advertising is their best-known use. That is exactly why browsers limit them."}
+      {t:"Safari blocks them by default, but Chrome still allows them.", ok:true, why:"Safari blocks them by default. Chrome allows them in normal windows, blocks them in Incognito, and has a setting to block them everywhere."},
+      {t:"All major browsers removed third-party cookies in 2024.", why:"Chrome still allows third-party cookies in normal windows by default."},
+      {t:"Chrome blocks them by default, but Safari still allows them.", why:"You have the two browsers the wrong way around. Safari blocks these cookies, and Chrome allows them unless you change the setting or use Incognito."},
+      {t:"Third-party cookies have never been used for tracking.", why:"Third-party cookies are best known for linking your visits across sites for advertising. Browsers limit them for this reason."}
     ]},
     {id:"t1u5-l7-x1", after:1, type:"mcq", q:"A cookie banner on a news site has a big blue **Accept all** button and a small gray **Manage** link. Kenji wants to read the article without advertising cookies. What should he do?", options:[
-      {t:"Tap Manage, turn off everything except necessary cookies, and save", ok:true, why:"Right. Necessary cookies let the site work. Turning off the rest refuses analytics and advertising cookies, and he can still read the article."},
-      {t:"Tap Accept all, because the site won’t work otherwise", why:"Sites normally work with necessary cookies only. Accept all lets in advertising and analytics cookies too."},
-      {t:"Close the banner with the ✕ and assume nothing is stored", why:"What ✕ does depends on the site. Making a clear choice is the only way to know what he agreed to."},
-      {t:"Open the article in a private window instead, so the banner doesn’t matter", why:"A private window still accepts cookies while it is open. It only forgets them afterwards, so trackers can still record this visit."}
+      {t:"Tap Manage, turn off everything except necessary cookies, and save", ok:true, why:"The site needs the necessary cookies to work. If Kenji turns off the rest, he refuses analytics and advertising cookies, and he can still read the article."},
+      {t:"Tap Accept all, because the site won’t work otherwise", why:"Sites normally work with only the necessary cookies. If Kenji taps Accept all, he also lets in advertising and analytics cookies."},
+      {t:"Close the banner with the ✕ and assume nothing is stored", why:"The ✕ does different things on different sites. Kenji only knows what he agreed to if he makes a clear choice."},
+      {t:"Open the article in a private window instead, so the banner doesn’t matter", why:"A private window still accepts cookies while it’s open and only forgets them afterwards. Trackers can still record this visit."}
     ]},
     {id:"t1u5-l2-x2", after:2, type:"sort", q:"Oluwaseun uses Chrome’s Incognito mode on his work laptop. Sort what it does and doesn’t do.", buckets:["Incognito does this","Incognito doesn’t do this"], items:[
       {t:"Stops Chrome keeping a history of the pages he visits in that window", b:0, why:"After he closes the Incognito window, Chrome doesn’t keep the history or the site data from it."},
@@ -495,36 +495,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l2-x1", after:0, type:"match", q:"Match each worry to the place this lesson says to fix it.", pairs:[
-      ["“Google keeps every place I search for in Maps.”","Privacy Checkup, in the Data & privacy section of a Google Account","Privacy Checkup shows which activity is saved, such as Web & App Activity, and lets you change it."],
+      ["“Google keeps every place I search for in Maps.”","Privacy Checkup, in the Data & privacy section of a Google Account","Privacy Checkup shows you which activity is saved, such as Web & App Activity, and lets you change it."],
       ["“Which iPhone apps used my microphone this week?”","App Privacy Report, in Settings → Privacy & Security","App Privacy Report shows how often each app used your location, camera, microphone and contacts."],
-      ["“My Bing searches are linked to my Microsoft account.”","The privacy dashboard at account.microsoft.com/privacy","The dashboard shows browsing, search, location and app activity linked to your Microsoft account, and lets you clear it."],
-      ["“Facebook shows me ads based on my interests.”","Ad preferences in Accounts Center","Accounts Center holds settings shared across Meta’s apps, including ad preferences."]
+      ["“My Bing searches are linked to my Microsoft account.”","The privacy dashboard at account.microsoft.com/privacy","On this dashboard you can see the browsing, search, location and app activity linked to your Microsoft account, and you can clear it."],
+      ["“Facebook shows me ads based on my interests.”","Ad preferences in Accounts Center","Accounts Center has the settings that Meta’s apps share, including your ad preferences."]
     ]},
     {id:"t1u5-l1-x7", after:2, type:"mcq", q:"Hana says: “I turned off personalized ads in my account, so I’m done with tracking.” What’s the most accurate reply?", options:[
-      {t:"That helps, but data is still collected, and ads still appear.", ok:true, why:"Ad personalization settings change how that company chooses ads, so they’re no longer chosen from her profile. They don’t stop all collection, and they don’t remove ads."},
-      {t:"She’s right: that setting stops all tracking on every site and app.", why:"It applies to that company’s ad choices, not to every tracker on every site or app."},
-      {t:"It has no effect at all.", why:"It does have an effect: ads from that company are no longer chosen from her profile."},
-      {t:"She’ll now see no ads at all.", why:"The number of ads stays about the same; they’re just less personal."}
+      {t:"That helps, but data is still collected, and ads still appear.", ok:true, why:"With this setting off, the company no longer uses Hana’s profile to choose her ads. It can still collect data, and she’ll still see ads."},
+      {t:"She’s right: that setting stops all tracking on every site and app.", why:"The setting only changes how that one company chooses ads. Trackers on other sites and apps aren’t affected."},
+      {t:"It has no effect at all.", why:"The setting does change something: that company no longer uses her profile to choose ads."},
+      {t:"She’ll now see no ads at all.", why:"Hana will see about as many ads as before. They’ll just be less personal."}
     ]},
     {id:"t1u5-l2-x7", after:2, type:"mcq", q:"Dmitri turns off the advertising ID setting on his Windows laptop. What changes?", options:[
-      {t:"Apps stop using that ID to personalize ads", ok:true, why:"Microsoft notes that turning it off won’t reduce the number of ads he sees; they just won’t be personalized using the ID."},
-      {t:"All ads disappear from Windows and every website", why:"It only affects apps’ use of the Windows advertising ID. Ads themselves remain."},
-      {t:"Websites can no longer use cookies", why:"Cookies are controlled in each browser (Lesson 3), not by this Windows setting."},
-      {t:"His Microsoft account history is deleted", why:"That’s done separately, in the Microsoft privacy dashboard."}
+      {t:"Apps stop using that ID to personalize ads", ok:true, why:"Microsoft says that Dmitri won’t see fewer ads. They just won’t be personalized with this ID."},
+      {t:"All ads disappear from Windows and every website", why:"The setting only stops apps from using the Windows advertising ID. The ads are still there."},
+      {t:"Websites can no longer use cookies", why:"You control cookies in each browser (Lesson 3), not with this Windows setting."},
+      {t:"His Microsoft account history is deleted", why:"Dmitri can delete that history separately, in the Microsoft privacy dashboard."}
     ]},
     {id:"t1u5-l2-x9", after:3, type:"sort", q:"Sione wants strangers to see as little as possible, but his friends and family to keep in touch easily. Sort each setting choice.", buckets:["Fits his goal","Shares more than he wants"], items:[
       {t:"WhatsApp profile photo: My contacts", b:0, why:"WhatsApp only shows the photo to people in his contacts. Strangers can’t see it."},
       {t:"Instagram: Private account turned on", b:0, why:"Only people that he accepts as followers can see his posts."},
       {t:"Phone number shown on his public Facebook profile: Everyone", b:1, why:"Anybody can see his number and copy it, and that includes scammers."},
       {t:"WhatsApp last seen: Everyone", b:1, why:"If a stranger has his number, they can see when he’s online."},
-      {t:"Facebook posts: Friends", b:0, why:"Only friends see what he posts."},
+      {t:"Facebook posts: Friends", b:0, why:"With this setting, only his friends can see what he posts."},
       {t:"Birth date on his public profile: Everyone", b:1, why:"With his full birth date, a stranger could guess security answers or pretend to be him."}
     ]},
     {id:"t1u5-l2-x6", after:4, type:"mcq", q:"Fatima has a little time this evening for her privacy. Which job should she do first, and why?", options:[
-      {t:"The privacy checkup on her main email account, because it holds the most and can reset her other accounts", ok:true, why:"Right. The main account connects to her phone, searches, maps and photos, and it can reset other passwords. That makes it the biggest single gain."},
-      {t:"Turning off ad personalization, because ads are the most visible part of tracking", why:"Useful, but it changes how ads are chosen, not what is collected. It comes after the main account."},
-      {t:"Deleting every app she hasn’t opened this week", why:"That may remove apps she needs, and it doesn’t touch the account that holds the most data."},
-      {t:"Reading the privacy policy of every app she uses", why:"That would take far longer than she has. The guided checkup in her main account does more in less time."}
+      {t:"The privacy checkup on her main email account, because it holds the most and can reset her other accounts", ok:true, why:"Fatima’s main account is connected to her phone, searches, maps and photos, and it can reset her other passwords. Protecting it helps her the most."},
+      {t:"Turning off ad personalization, because ads are the most visible part of tracking", why:"This is useful, but it only changes how ads are chosen. Companies still collect the same data, so her main account comes first."},
+      {t:"Deleting every app she hasn’t opened this week", why:"Fatima might delete apps that she needs, and the account that holds the most data wouldn’t change at all."},
+      {t:"Reading the privacy policy of every app she uses", why:"Reading every policy would take far longer than one evening. The guided checkup in her main account does more in less time."}
     ]}
    ],
    apply:{intro:"Repeat the most useful steps for your second account and your computer.", tasks:[
@@ -612,35 +612,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l2-x5", after:0, type:"mcq", q:"A weather app asks Sione for location access. Which choice gives the app what it needs with the least exposure?", options:[
-      {t:"Allow while using the app, with approximate location", ok:true, why:"Local weather needs your area, not your exact spot, and only when you open the app."},
-      {t:"Allow all the time, with precise location", why:"That lets the app record exactly where he is around the clock, which a forecast doesn’t need."},
-      {t:"Allow all the time, with approximate location", why:"Better than precise, but background access still lets the app build a history of his movements."},
-      {t:"Allow precise location only while using the app", why:"Reasonable for navigation, but more than a forecast needs. An approximate location is enough here."}
+      {t:"Allow while using the app, with approximate location", ok:true, why:"A weather app needs to know your area, not your exact spot, and it only needs it when you open the app."},
+      {t:"Allow all the time, with precise location", why:"With this choice, the app could record exactly where Sione is around the clock. A forecast doesn’t need that."},
+      {t:"Allow all the time, with approximate location", why:"Approximate is better than precise, but if the app can always see his location, it can still build a history of Sione’s movements."},
+      {t:"Allow precise location only while using the app", why:"Precise location makes sense for navigation. For a forecast, an approximate location is enough."}
     ]},
     {id:"t1u5-l8-x1", after:1, type:"mcq", q:"Two years ago Ana and her roommate turned on location sharing in Google Maps. They moved apart last year and rarely talk now. What should Ana do?", options:[
-      {t:"Open Location sharing in Google Maps and stop sharing with the old roommate", ok:true, why:"Right. Sharing with people keeps going until someone turns it off. The list in Google Maps shows who can still see her."},
-      {t:"Nothing: location sharing stops by itself after a year", why:"It doesn’t expire unless a time limit was set when sharing started. Ongoing sharing continues."},
-      {t:"Turn off Location Services on her phone for good", why:"That would stop maps and other useful apps working. Stopping sharing with one person is enough."},
+      {t:"Open Location sharing in Google Maps and stop sharing with the old roommate", ok:true, why:"When you share your location with someone, it goes on until somebody turns it off. The list in Google Maps shows Ana who can still see her."},
+      {t:"Nothing: location sharing stops by itself after a year", why:"Location sharing only stops by itself if you set a time limit at the start. Without one, it goes on."},
+      {t:"Turn off Location Services on her phone for good", why:"Then maps and other useful apps would stop working. Ana only needs to stop sharing with one person."},
       {t:"Turn on a private window in Chrome", why:"A private window only affects the browser. It has nothing to do with location sharing in Google Maps."}
     ]},
     {id:"t1u5-l2-x4", after:2, type:"spot", mono:true, q:"Lucía checks a photo’s details panel on her computer. Tap any detail that could reveal where she lives.", ask:"could reveal where she lives", parts:[
-      {t:"IMG_2041.jpg", flag:false, why:"The file name is just a number given by the camera."},
+      {t:"IMG_2041.jpg", flag:false, why:"The file name is only a number that the camera gave the photo."},
       " · ",
       {t:"4032 × 3024 pixels", flag:false, why:"The image size says nothing about a place."},
       " · ",
-      {t:"2.8 MB", flag:false, why:"File size reveals nothing about location."},
+      {t:"2.8 MB", flag:false, why:"The size of a file tells you nothing about where the photo was taken."},
       " · ",
-      {t:"Taken 2026-05-14 08:12", flag:false, why:"This shows when, not where. (A pattern of times could show a routine, but this one detail doesn’t reveal an address.)"},
+      {t:"Taken 2026-05-14 08:12", flag:false, why:"This detail tells you when the photo was taken, not where. (Many photos with times could show a routine, but one time doesn’t reveal an address.)"},
       " · ",
-      {t:"Camera: phone model", flag:false, why:"Thousands of people have the same phone model."},
+      {t:"Camera: phone model", flag:false, why:"Thousands of people have the same phone model, so this doesn’t point to Lucía’s home."},
       " · ",
-      {t:"GPS 51.5007, -0.1246", flag:true, why:"GPS coordinates mark the exact spot where the photo was taken. If that’s her home, anyone can put it on a map."}
+      {t:"GPS 51.5007, -0.1246", flag:true, why:"GPS coordinates mark the exact spot where the photo was taken. If Lucía took it at home, anyone can find her home on a map."}
     ]},
     {id:"t1u5-l2-x3", after:2, type:"mcq", q:"Lucía wants to send a photo of her new apartment’s balcony to a group chat of people she doesn’t know well, but doesn’t want to reveal the address. Her iPhone camera saves location. What’s the most effective step?", options:[
-      {t:"Turn off Location in the Share sheet, and check the picture", ok:true, why:"In the Share sheet, tap Options and turn off Location. This removes the GPS position from the shared copy. Checking that nothing in the picture shows the address deals with visual clues such as a street sign."},
-      {t:"Send it as normal, because group chats never include location", why:"Some apps remove metadata, but many ways of sharing send the original file with its GPS data. She can’t rely on it."},
-      {t:"Turn on private browsing first", why:"Private browsing is a browser feature. It has nothing to do with the metadata inside a photo file."},
-      {t:"Lower the photo’s brightness", why:"Editing the picture doesn’t change the hidden GPS position stored in the file."}
+      {t:"Turn off Location in the Share sheet, and check the picture", ok:true, why:"In the Share sheet, tap Options and turn off Location. The copy that Lucía sends then has no GPS position. She should also check the picture for clues such as a street sign."},
+      {t:"Send it as normal, because group chats never include location", why:"Some apps remove metadata, but others send the original file with its GPS data. Lucía can’t rely on it."},
+      {t:"Turn on private browsing first", why:"Private browsing is a browser feature, so it doesn’t change the metadata inside a photo file."},
+      {t:"Lower the photo’s brightness", why:"Making the picture darker doesn’t change the GPS position hidden in the file."}
     ]}
    ],
    apply:{intro:"Finish the location review on your computer, and make a lasting choice about your camera.", tasks:[
@@ -768,38 +768,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l3-x2", after:1, type:"sort", q:"Under the GDPR, which of these sign-up designs collect valid consent for marketing emails?", buckets:["Valid consent","Not valid consent"], items:[
-      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"It is a clear action by her, for one specific purpose, with no pressure, so it is valid."},
-      {t:"A box for marketing that is already checked when the page loads", b:1, why:"Pre-checked boxes aren’t a clear action by the person."},
-      {t:"“By using this site you agree to marketing emails”", b:1, why:"Simply using a service isn’t a clear, specific choice."},
-      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"It isn’t freely given: there’s a penalty (no account) for saying no to something unrelated."},
-      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"It is specific and informed, and it needs an action from the person, so it is valid."},
-      {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Putting different purposes into one box isn’t specific consent."}
+      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"Priya checks the box herself, for one specific purpose and without any pressure, so her consent is valid."},
+      {t:"A box for marketing that is already checked when the page loads", b:1, why:"The box was already checked, so the person didn’t do anything to agree. Consent needs a clear action."},
+      {t:"“By using this site you agree to marketing emails”", b:1, why:"When you use a site, you haven’t made a clear, specific choice about marketing emails."},
+      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"If you say no to the emails, you can’t have an account, even though the two have nothing to do with each other. Consent like this isn’t freely given."},
+      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"Each box has one purpose and a link that explains it, and the person has to check it. This makes the consent specific and informed."},
+      {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Marketing, profiling and selling data are different purposes. Consent has to be specific, so each one needs its own box."}
     ]},
     {id:"t1u5-l3-x8", after:1, type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you, not a choice made for you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]},
     {id:"t1u5-l3-x1", after:2, type:"match", q:"Match each situation to the GDPR right that fits it best.", pairs:[
-      ["Kenji wants to see everything a gym holds about him","Right of access","Access gives him a copy of his data and how it’s used."],
-      ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification is for correcting wrong data."],
-      ["Tomás wants an old account’s data deleted","Right to erasure","Erasure applies when data is no longer needed, among other grounds."],
-      ["Mei is tired of a store using her data for marketing emails","Right to object","Objection to direct marketing must always be respected."],
-      ["Hana wants her listening history moved to a new music service","Right to data portability","Portability covers the data she provided. She gets it in a reusable format, or it is sent to another provider."]
+      ["Kenji wants to see everything a gym holds about him","Right of access","With the right of access, Kenji can get a copy of his data and find out how it’s used."],
+      ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification means correcting wrong data, and Ana’s debt is already paid."],
+      ["Tomás wants an old account’s data deleted","Right to erasure","Tomás can ask for erasure when the data is no longer needed, among other reasons."],
+      ["Mei is tired of a store using her data for marketing emails","Right to object","When Mei objects to direct marketing, the store must always respect it."],
+      ["Hana wants her listening history moved to a new music service","Right to data portability","Portability covers the data that Hana provided herself. She can get it in a reusable format or have it sent to another provider."]
     ]},
     {id:"t1u5-l3-x5", after:2, type:"mcq", q:"Fatima asks a social network to erase all her data. It deletes her profile and posts but keeps her payment records for several years. Under the GDPR, is that allowed?", options:[
-      {t:"It can be: erasure has exceptions, such as legal obligations", ok:true, why:"Data needed to meet a legal obligation, such as tax records, can be kept. The GDPR lists exceptions to erasure, including legal obligations and legal claims. The company should explain this to her."},
-      {t:"No: the right to erasure means every piece of data must go immediately", why:"The right to erasure has exceptions. Records kept for a legal obligation are one."},
-      {t:"Yes, companies can keep anything they like after an erasure request", why:"They need a specific reason, such as a legal obligation. Otherwise data should be erased."},
-      {t:"No, because payment records aren’t personal data", why:"Payment records linked to her are personal data. The question is whether an exception applies."}
+      {t:"It can be: erasure has exceptions, such as legal obligations", ok:true, why:"The GDPR lists exceptions to erasure, including legal obligations and legal claims. The network may have to keep payment records for tax reasons, for example. It should explain this to Fatima."},
+      {t:"No: the right to erasure means every piece of data must go immediately", why:"The right to erasure has exceptions. A company can keep records that the law requires."},
+      {t:"Yes, companies can keep anything they like after an erasure request", why:"Companies need a specific reason to keep data, such as a legal obligation. Without one, they should erase it."},
+      {t:"No, because payment records aren’t personal data", why:"Fatima’s payment records are linked to her, so they are personal data. The question is whether there’s an exception for them."}
     ]},
     {id:"t1u5-l3-x7", after:3, type:"mcq", q:"Lucía lives in a country without a strong data-protection law. A large international app she uses has a “Download your data” button. What’s the best way to think about it?", options:[
-      {t:"She can use it: many services offer the same tools worldwide", ok:true, why:"Big services often build one set of tools for everyone, whatever local law requires. Using them costs nothing."},
-      {t:"It must be fake, because only people in the EU have data rights", why:"Many countries have data-protection laws. Many services also offer tools worldwide anyway."},
-      {t:"She must pay a lawyer before using it", why:"Built-in download tools are self-service and free."},
-      {t:"Downloading her data deletes it from the service", why:"Download and deletion are separate. Downloading gives her a copy."}
+      {t:"She can use it: many services offer the same tools worldwide", ok:true, why:"Big services often build one set of tools for everyone, whatever the local law says. Lucía can use them for free."},
+      {t:"It must be fake, because only people in the EU have data rights", why:"Many countries have data-protection laws, and many services offer these tools worldwide anyway."},
+      {t:"She must pay a lawyer before using it", why:"Lucía can use a built-in download tool by herself, and it’s free."},
+      {t:"Downloading her data deletes it from the service", why:"Downloading only gives Lucía a copy. Deleting her data is a separate step."}
     ]},
     {id:"t1u5-l3-x9", after:3, type:"mcq", q:"Kwame lives outside the EU and the UK. A store has ignored his request to delete his account for three months. Where should he look first for help?", options:[
-      {t:"The website of his country’s data-protection authority", ok:true, why:"Right. The authority enforces the law where he lives. Its site explains his rights, and many have a complaint form for organizations that ignore requests."},
-      {t:"The European Commission, because the GDPR covers everyone", why:"The GDPR covers people in the EU. Outside it, his own country’s law and authority apply, if there is one."},
-      {t:"The store’s Data Protection Officer, by paying a fee to speed things up", why:"Using rights is normally free. He has already asked the store; now he needs the office that enforces the law."},
-      {t:"A website that offers to delete his data for him for a fee", why:"Paid services aren’t needed to use your own rights, and some are scams."}
+      {t:"The website of his country’s data-protection authority", ok:true, why:"The authority enforces the law where Kwame lives. Its website explains his rights, and many have a complaint form for organizations that ignore requests."},
+      {t:"The European Commission, because the GDPR covers everyone", why:"The GDPR covers people in the EU. Outside it, Kwame’s own country may have a law and an authority of its own."},
+      {t:"The store’s Data Protection Officer, by paying a fee to speed things up", why:"Using your rights is normally free. Kwame has already asked the store, so now he needs the office that enforces the law."},
+      {t:"A website that offers to delete his data for him for a fee", why:"You don’t need a paid service to use your own rights, and some of these services are scams."}
     ]}
    ],
    apply:{intro:"Keep what you found today where you can find it again.", tasks:[
@@ -884,21 +884,21 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l3-x4", after:0, type:"spot", q:"Here are five sentences from a made-up app’s privacy policy. Tap the ones that deserve a closer look before you agree.", ask:"deserve a closer look", parts:[
-      {t:"“You can download or delete your data in Settings → Your data.”", flag:false, why:"This tells you exactly how to use your rights. That’s good practice."},
+      {t:"“You can download or delete your data in Settings → Your data.”", flag:false, why:"This sentence tells you how to use your rights, which is good practice."},
       " ",
-      {t:"“We may sell your information to partners.”", flag:true, why:"Selling data is a key thing to find. Check who the partners are and whether you can opt out."},
+      {t:"“We may sell your information to partners.”", flag:true, why:"It’s important to know if a company sells your data. Check who the partners are and whether you can opt out."},
       " ",
-      {t:"“We keep your data for as long as we consider useful.”", flag:true, why:"This retention period is vague. Under the GDPR, data should be kept no longer than necessary, and good policies give periods."},
+      {t:"“We keep your data for as long as we consider useful.”", flag:true, why:"“As long as we consider useful” could mean anything. Under the GDPR, data should be kept no longer than necessary, and good policies say how long."},
       " ",
-      {t:"“Our Data Protection Officer can be reached at privacy@example.com.”", flag:false, why:"A clear contact for rights requests is exactly what you want to find."},
+      {t:"“Our Data Protection Officer can be reached at privacy@example.com.”", flag:false, why:"A good policy tells you who to contact about your rights, and this one gives a clear address."},
       " ",
-      {t:"“By opening the app you consent to all processing in this policy.”", flag:true, why:"Using an app isn’t clear, specific consent. This is a sign the company may not take consent seriously."}
+      {t:"“By opening the app you consent to all processing in this policy.”", flag:true, why:"Opening an app isn’t clear, specific consent. The company may not take consent seriously."}
     ]},
     {id:"t1u5-l9-x1", after:2, type:"mcq", q:"Hiro wants a copy of his data from a small gym. He doesn’t know which data-protection law applies where he lives. Which opening sentence is the best choice?", options:[
-      {t:"“Under the data-protection law that applies to me, please send me a copy of the personal data you hold about me.”", ok:true, why:"Right. It asks clearly for a copy, and it works in any country, because it doesn’t name a law that may not apply."},
-      {t:"“Under Article 15 of the GDPR, send me my data.”", why:"The GDPR covers people in the EU. If Hiro lives elsewhere, the gym may reply that the law doesn’t apply. It also doesn’t say what “my data” includes."},
-      {t:"“Could you tell me roughly what kind of information you might have?”", why:"This is too vague. He should ask for a copy of the data itself, plus why it’s used, who got it, how long it’s kept and where it came from."},
-      {t:"“I will pay a fee if you send me my data quickly.”", why:"Using your rights is normally free. Offering money isn’t needed, and it doesn’t make the request clearer."}
+      {t:"“Under the data-protection law that applies to me, please send me a copy of the personal data you hold about me.”", ok:true, why:"This sentence clearly asks for a copy. It also works in any country, because it doesn’t name a law that may not apply."},
+      {t:"“Under Article 15 of the GDPR, send me my data.”", why:"The GDPR covers people in the EU. If Hiro lives elsewhere, the gym may answer that this law doesn’t apply. He also doesn’t say what “my data” includes."},
+      {t:"“Could you tell me roughly what kind of information you might have?”", why:"This question is too vague. Hiro should ask for a copy of the data itself, and also why it’s used, who got it, how long it’s kept and where it came from."},
+      {t:"“I will pay a fee if you send me my data quickly.”", why:"Using your rights is normally free, so Hiro doesn’t need to offer money. It also doesn’t make his request any clearer."}
     ]},
     {id:"t1u5-l3-x3", after:3, type:"number", q:"Amara sends a GDPR data access request. Within the first month, the company tells her that her request is complex and it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The normal deadline is one month. The company can extend it by two months if the request is complex or if there are many requests: 1 + 2 = 3 months in total.", wrongs:[
       {v:1, tol:0, why:"One month is the normal deadline. But the GDPR allows two more months if the company explains the reason within the first month."},
@@ -992,32 +992,32 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u5-l4-x10", after:2, type:"number", q:"A songwriter died in 1960. Her country protects works for the author’s life plus 70 years. In which year do her songs enter the public domain (on January 1)?", answer:2031, tol:0, unit:"", why:"1960 + 70 = 2030, so the songs are protected to the end of 2030. They enter the public domain on January 1 of the next year: 2031.", wrongs:[
-      {v:2030, tol:0, why:"2030 is the last year of protection. The work becomes free on January 1 of the year after: 2031."},
-      {v:2011, tol:0, why:"That is the answer for a life-plus-50 country. This country uses life plus 70."},
-      {v:2010, tol:0, why:"That uses 50 years instead of 70, and also forgets that the work becomes free on January 1 of the following year."}
+    {id:"t1u5-l4-x10", after:2, type:"number", q:"A songwriter died in 1960. Her country protects works for the author’s life plus 70 years. In which year do her songs enter the public domain (on January 1)?", answer:2031, tol:0, unit:"", why:"1960 + 70 = 2030, so the songs are protected until the end of 2030. They enter the public domain on January 1 of the next year, 2031.", wrongs:[
+      {v:2030, tol:0, why:"2030 is the last year of protection. The songs become free on January 1 of the year after, 2031."},
+      {v:2011, tol:0, why:"You added 50 years, which would be right in a life-plus-50 country. This country uses life plus 70."},
+      {v:2010, tol:0, why:"You added 50 years instead of 70. Remember too that the work only becomes free on January 1 of the following year."}
     ]},
     {id:"t1u5-l4-x4", after:2, type:"sort", q:"Sort each work: free for anyone to reuse, or does it still need permission (or a license or an exception)?", buckets:["Free to reuse (public domain or CC0)","Needs permission, a license or an exception"], items:[
-      {t:"A novel whose author died in 1850", b:0, why:"Copyright terms are counted from the author’s death and have long ended for this work in practically every country."},
-      {t:"A photo marked CC0 by its photographer", b:0, why:"CC0 gives up the creator’s rights as far as the law allows."},
-      {t:"A song released last year by a band", b:1, why:"It will be under copyright for many decades."},
-      {t:"A recipe blog’s photos, with no © symbol shown", b:1, why:"Copyright is automatic; no symbol is needed."},
-      {t:"A friend’s photo posted publicly on social media", b:1, why:"Public to view isn’t the same as free to reuse. Ask your friend."},
-      {t:"A report written by a US federal government agency, used in the United States", b:0, why:"Works by US federal government employees as part of their jobs aren’t protected by copyright in the US. (Other countries’ governments often keep copyright.)"}
+      {t:"A novel whose author died in 1850", b:0, why:"Copyright is counted from the author’s death. For a novel this old, it ended long ago in practically every country."},
+      {t:"A photo marked CC0 by its photographer", b:0, why:"With CC0, the photographer gives up their rights as far as the law allows."},
+      {t:"A song released last year by a band", b:1, why:"The song came out only last year, so it will be under copyright for many decades."},
+      {t:"A recipe blog’s photos, with no © symbol shown", b:1, why:"Copyright is automatic, so the photos are protected even without a © symbol."},
+      {t:"A friend’s photo posted publicly on social media", b:1, why:"Everyone can see the photo, but that doesn’t mean everyone can reuse it. Ask your friend."},
+      {t:"A report written by a US federal government agency, used in the United States", b:0, why:"In the US, works that federal government employees create as part of their jobs aren’t protected by copyright. (Other countries’ governments often keep copyright.)"}
     ]},
     {id:"t1u5-l4-x5", after:3, type:"mcq", q:"Kenji uses a 20-second clip from a film in his video and writes “all credit to the studio, no copyright infringement intended”. Is that enough to make the use lawful?", options:[
-      {t:"No. Credit and good intentions don’t give permission.", ok:true, why:"Whether it’s allowed depends on his country’s exceptions and the facts. Fair use, fair dealing and similar exceptions depend on purpose, amount, effect on the market and local law, not on a note in the description."},
-      {t:"Yes, crediting the owner always makes it fair use", why:"Credit is a separate matter. It doesn’t make a use fair or licensed."},
-      {t:"Yes, anything under 30 seconds is automatically allowed", why:"There’s no fixed length that is automatically fair; the US Copyright Office says there is no formula."},
-      {t:"No, using any part of a film is always illegal", why:"Exceptions such as fair use or fair dealing can allow limited use, for example for criticism or review, depending on the facts."}
+      {t:"No. Credit and good intentions don’t give permission.", ok:true, why:"A note in the description doesn’t decide this. Fair use, fair dealing and similar exceptions depend on the purpose, the amount, the effect on the market and the law in Kenji’s country."},
+      {t:"Yes, crediting the owner always makes it fair use", why:"It’s good to give credit, but it doesn’t make a use fair, and it doesn’t give Kenji a license."},
+      {t:"Yes, anything under 30 seconds is automatically allowed", why:"No length is automatically fair. The US Copyright Office says there is no formula."},
+      {t:"No, using any part of a film is always illegal", why:"Exceptions such as fair use or fair dealing can allow limited use, for example for criticism or a review. It depends on the facts."}
     ]},
     {id:"t1u5-l4-x9", after:4, type:"sort", q:"Sort each plan: fine as described, or not fine as described?", buckets:["Fine as described","Not fine as described"], items:[
-      {t:"A bakery uses an Unsplash photo on its menu, without a credit line", b:0, why:"The Unsplash license allows business use and doesn’t require credit."},
-      {t:"A store adds a hit song from the radio to its video ad, with the singer credited", b:1, why:"Credit isn’t permission. Music in an ad needs a license from the owners."},
-      {t:"Mei adds a track from a video app’s own sound library to a video she posts on that app", b:0, why:"The library’s music is licensed for use on that app."},
-      {t:"Tomás copies a photo from a news website into his club’s newsletter", b:1, why:"The photo is protected. He needs permission, or an image with a license that allows it."},
-      {t:"Ana hands in her friend’s essay as her own, with her friend’s permission", b:1, why:"Permission doesn’t fix plagiarism. Presenting someone else’s work as your own is dishonest, whatever the copyright position."},
-      {t:"Hana quotes two lines of a novel in her book review, with the author and title", b:0, why:"Short quotation for review, with credit, is a typical exception (fair dealing, fair use, or a quotation exception)."}
+      {t:"A bakery uses an Unsplash photo on its menu, without a credit line", b:0, why:"Businesses may use Unsplash photos, and the Unsplash license doesn’t require credit."},
+      {t:"A store adds a hit song from the radio to its video ad, with the singer credited", b:1, why:"Naming the singer doesn’t give the store permission. It needs a license from the owners to use the music in an ad."},
+      {t:"Mei adds a track from a video app’s own sound library to a video she posts on that app", b:0, why:"The music in the app’s library is licensed for use on that app, and Mei posts her video there."},
+      {t:"Tomás copies a photo from a news website into his club’s newsletter", b:1, why:"The photo is protected. Tomás needs permission, or a different image with a license that allows this."},
+      {t:"Ana hands in her friend’s essay as her own, with her friend’s permission", b:1, why:"Ana’s friend may agree, but handing in someone else’s work as your own is still plagiarism. It’s dishonest, whatever copyright law says about it."},
+      {t:"Hana quotes two lines of a novel in her book review, with the author and title", b:0, why:"A short quotation in a review, with credit, is a typical exception (fair dealing, fair use or a quotation exception)."}
     ]}
    ],
    apply:{intro:"Check the images you already use.", tasks:[
@@ -1109,27 +1109,27 @@ ICA.addUnit({
       ["CC0","No conditions at all, not even credit (though credit is still kind)","With CC0, creators give up their rights as far as the law allows."]
     ]},
     {id:"t1u5-l4-x2", after:1, type:"mcq", q:"Tomás runs a small bicycle repair business. He finds a perfect photo for his paid advertising flyer, licensed CC BY-NC 4.0. Can he use it under that license?", options:[
-      {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is aimed at making money. He can ask the photographer for separate permission, or find a CC BY or CC0 image."},
-      {t:"Yes, as long as he credits the photographer", why:"Every CC license requires credit, but credit doesn’t override the NC condition."},
-      {t:"Yes, because small businesses don’t count as commercial", why:"The license is about the purpose of the use, not the size of the business."},
-      {t:"Yes, if he changes the colors first", why:"Changing the photo doesn’t remove the NC condition. It makes a changed version, which is still limited to non-commercial use."}
+      {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is there to make money. Tomás can ask the photographer for separate permission, or find a CC BY or CC0 image."},
+      {t:"Yes, as long as he credits the photographer", why:"Every CC license requires credit. Tomás still has to follow the NC condition as well."},
+      {t:"Yes, because small businesses don’t count as commercial", why:"The license looks at what the photo is used for. The size of the business doesn’t matter."},
+      {t:"Yes, if he changes the colors first", why:"If Tomás changes the colors, he gets a changed version of the photo. The NC condition still applies to it."}
     ]},
     {id:"t1u5-l4-x7", after:2, type:"mcq", q:"Ana adds her community garden’s name and dates to a CC BY-SA 4.0 photo to make a poster. What does the license require when she shares the poster?", options:[
-      {t:"Credit the original (TASL), say she changed it, and share the poster under CC BY-SA or a compatible license", ok:true, why:"BY requires credit, and a change should be noted. SA requires changed versions to be shared under the same or a compatible license."},
-      {t:"Nothing, because adding text makes it her own work", why:"Adding text makes a changed version. The photographer’s rights and the license conditions still apply."},
-      {t:"She may not change it at all", why:"That would be ND. BY-SA allows changes."},
-      {t:"She must make the poster non-commercial only", why:"BY-SA has no NC condition, so commercial use is allowed (with credit and ShareAlike)."}
+      {t:"Credit the original (TASL), say she changed it, and share the poster under CC BY-SA or a compatible license", ok:true, why:"BY means that Ana gives credit and says what she changed. SA means that she shares her version under the same or a compatible license."},
+      {t:"Nothing, because adding text makes it her own work", why:"With added text, the poster is a changed version of the photo. The photographer’s rights and the license conditions still apply."},
+      {t:"She may not change it at all", why:"A license with ND would forbid sharing a changed version, but BY-SA allows changes."},
+      {t:"She must make the poster non-commercial only", why:"BY-SA has no NC condition, so commercial use is allowed too (with credit and ShareAlike)."}
     ]},
     {id:"t1u5-l4-x3", after:2, type:"spot", q:"Hana wrote this credit under a photo on her club’s website. Tap the parts that are wrong or missing information.", ask:"wrong or misleading", parts:[
-      {t:"“Morning market, Accra”", flag:false, why:"The title is a correct part of TASL."},
+      {t:"“Morning market, Accra”", flag:false, why:"The photo’s title belongs in the credit. It’s the T in TASL."},
       " ",
-      {t:"by A. Mensah", flag:false, why:"Naming the author is correct (ideally as the author asks to be named)."},
+      {t:"by A. Mensah", flag:false, why:"Hana names the author, and that’s correct. If the author asks to be named in a certain way, she should follow that."},
       " · Source: ",
-      {t:"Google Images", flag:true, why:"A search engine isn’t the source. The source is the photo’s own page, ideally linked."},
+      {t:"Google Images", flag:true, why:"Google Images only helped Hana find the photo. The source is the photo’s own page, and ideally she links to it."},
       " · License: ",
-      {t:"Creative Commons", flag:true, why:"Creative Commons is an organization with several licenses. She must name the license and version, such as CC BY 4.0."},
+      {t:"Creative Commons", flag:true, why:"Creative Commons is an organization with several licenses. Hana must name the license and its version, such as CC BY 4.0."},
       " · ",
-      {t:"free to use", flag:true, why:"This isn’t a license and may mislead others: some CC licenses forbid commercial use or changes."}
+      {t:"free to use", flag:true, why:"“Free to use” isn’t a license, and it may mislead people. Some CC licenses forbid commercial use or changes."}
     ]},
     {id:"t1u5-l4-x6", after:2, type:"order", q:"Mei crops a photo for her club’s website. The photo’s page says: title “Harbor at dawn”, by Mei Lin, license CC BY 4.0. Put the pieces of her credit in order, to make one correct sentence.", items:[
       {t:"“Harbor at dawn” (linked to the photo’s page)", why:"A credit starts with the title (T). The link to the photo’s page shows the source (S)."},
@@ -1251,21 +1251,21 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l5-x5", after:1, type:"spot", q:"Ana tries to cancel a streaming subscription. Tap the parts of this screen that are dark patterns.", ask:"dark patterns", parts:[
       "Cancel your plan? ",
-      {t:"Your price is locked in until June 30.", flag:false, why:"This is plain, useful information about her current price."},
+      {t:"Your price is locked in until June 30.", flag:false, why:"This sentence gives Ana plain, useful information about her current price."},
       " ",
-      {t:"[ Keep my plan ] (large, bright button)", flag:true, why:"Making the company’s preferred option big and bright, while the other is hard to see, is an unequal-choice pattern."},
+      {t:"[ Keep my plan ] (large, bright button)", flag:true, why:"This is an unequal choice. The company’s favorite option is big and bright, and the other one is hard to see."},
       " ",
-      {t:"(small gray link) I don’t care about my favorite shows, cancel anyway", flag:true, why:"This is confirmshaming: the option she actually wants is worded to make her feel guilty."},
+      {t:"(small gray link) I don’t care about my favorite shows, cancel anyway", flag:true, why:"This link is confirmshaming. The words are chosen to make Ana feel guilty about what she wants to do."},
       " ",
-      {t:"You can restart at any time.", flag:false, why:"This is a fair, true statement that helps her decide."},
+      {t:"You can restart at any time.", flag:false, why:"This sentence is fair and true, and it helps Ana decide."},
       " ",
-      {t:"To finish canceling, call us Monday–Friday, 9–5.", flag:true, why:"Making canceling harder than signing up online is a classic dark pattern, named in the EU’s Digital Services Act."}
+      {t:"To finish canceling, call us Monday–Friday, 9–5.", flag:true, why:"Canceling shouldn’t be harder than signing up online. The EU’s Digital Services Act names this as an example of a dark pattern."}
     ]},
     {id:"t1u5-l5-x6", after:2, type:"mcq", q:"Priya wants her Android phone to turn gray and go quiet at 11 pm so she stops scrolling in bed. Which built-in feature fits best?", options:[
-      {t:"Bedtime mode in Digital Wellbeing", ok:true, why:"Bedtime mode runs on a schedule and can turn the screen gray and silence the phone."},
-      {t:"Incognito mode in Chrome", why:"Incognito only stops the browser keeping history from a session; it doesn’t change the screen or silence anything."},
-      {t:"Google Play Protect", why:"Play Protect scans for harmful apps; it’s a security tool, not a wellbeing one."},
-      {t:"Deleting her advertising ID", why:"That affects ad personalization, not her screen or notifications at night."}
+      {t:"Bedtime mode in Digital Wellbeing", ok:true, why:"Bedtime mode follows a schedule. It can turn the screen gray and silence the phone."},
+      {t:"Incognito mode in Chrome", why:"Incognito only stops the browser from keeping a session’s history. It doesn’t change the screen or silence the phone."},
+      {t:"Google Play Protect", why:"Play Protect is a security tool that scans for harmful apps. It can’t change the screen or silence the phone."},
+      {t:"Deleting her advertising ID", why:"Without an advertising ID, Priya’s ads would be less personal. Her screen and notifications at night would stay the same."}
     ]},
     {id:"t1u5-l5-x8", after:3, type:"explain", q:"Explain to a friend why it is so hard to stop scrolling some apps, why that isn’t a personal failing, and one change that helps.", hint:"How do many free apps make money? What do infinite scroll and autoplay take away?", model:"Many free apps earn money from advertising, and advertising earns more the longer people look, so teams test designs that hold attention. Infinite scroll means the page never ends, so there is no natural place to stop. Autoplay starts the next video, so carrying on takes no action. Notifications and red dots pull you back in, and likes work like a slot machine’s random rewards. These designs work on everyone, so it isn’t about willpower. The fix is to put stopping points back, such as turning off autoplay or most notifications.", points:["Links the design to advertising and time spent", "Explains at least one design, such as infinite scroll or autoplay", "Says the designs work on everyone, so it isn’t a personal failing", "Suggests adding a stopping point, such as turning off autoplay or notifications"]}
    ],
@@ -1359,28 +1359,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l5-x3", after:1, type:"mcq", q:"After an online argument, someone posts Fatima’s home address and writes that people should “pay her a visit”. What should she do first?", options:[
-      {t:"Treat it as a safety threat: contact police and save evidence", ok:true, why:"An address together with a threat is a safety issue first. She should contact local police (the emergency number if she feels in immediate danger) and save screenshots with the date and link. Evidence helps police and the platform act."},
-      {t:"Reply publicly to correct the record", why:"Replying can make things worse and draw more attention to the post. Safety and evidence come first."},
-      {t:"Block the account right away, then delete her own profile too", why:"Blocking first can hide the evidence she needs, and the threat to her physical safety still needs dealing with."},
-      {t:"Ignore it; online threats are never serious", why:"Threats that include someone’s address must be taken seriously. Official guidance says to report threats of violence to police."}
+      {t:"Treat it as a safety threat: contact police and save evidence", ok:true, why:"Someone published her address together with a threat, so Fatima’s safety comes first. She should contact local police (the emergency number if she feels in immediate danger) and save screenshots with the date and link. The evidence helps the police and the platform act."},
+      {t:"Reply publicly to correct the record", why:"A reply can make things worse and draw more attention to the post. Safety and evidence come first."},
+      {t:"Block the account right away, then delete her own profile too", why:"If Fatima blocks the account first, she may lose the evidence she needs. She also still has to deal with the threat to her safety."},
+      {t:"Ignore it; online threats are never serious", why:"A threat that includes someone’s address must be taken seriously. Official guidance says to report threats of violence to the police."}
     ]},
     {id:"t1u5-l5-x4", after:1, type:"order", q:"Kenji is receiving abusive messages from an account in a gaming community. He is not in physical danger. Put his steps in the order this lesson recommends.", items:[
-      {t:"Don’t reply or forward the messages", why:"Not replying avoids making things worse and keeps the situation calmer."},
-      {t:"Take screenshots showing the messages, the account name and the dates", why:"Save evidence before you block, report or delete anything, because content can disappear."},
-      {t:"Report the account with the platform’s report tool, and block or mute it", why:"With evidence safe, he can report and cut off contact. Official guides differ on which of these comes first, and either works; his screenshots support the report."},
-      {t:"Tell a friend or someone he trusts how it’s affecting him", why:"Support matters, and he doesn’t have to deal with it alone. (He can reach out earlier too; this lesson lists it as the last step of the routine.)"}
+      {t:"Don’t reply or forward the messages", why:"If Kenji doesn’t reply, the situation stays calmer and he doesn’t make it worse."},
+      {t:"Take screenshots showing the messages, the account name and the dates", why:"Kenji should save the evidence before he blocks, reports or deletes anything, because content can disappear."},
+      {t:"Report the account with the platform’s report tool, and block or mute it", why:"Now that Kenji has the evidence, he can report the account and cut off contact. Official guides differ on which comes first, and either order works. His screenshots support the report."},
+      {t:"Tell a friend or someone he trusts how it’s affecting him", why:"Kenji doesn’t have to deal with this alone. (He can talk to someone earlier too. This lesson just lists it as the last step.)"}
     ]},
     {id:"t1u5-l11-x1", after:3, type:"mcq", q:"Someone Dmitri met online says they will send an intimate photo of him to his family unless he pays $500 today. What should he do?", options:[
-      {t:"Not pay, stop contact, keep the messages, and report to the platform and the police", ok:true, why:"Right. Official advice says paying usually leads to more demands. Blocking stops contact, the saved messages are evidence, and reports start the removal and the investigation."},
-      {t:"Pay quickly, because then the photo will be deleted", why:"There is no way to make sure it is deleted, and paying usually leads to more demands."},
-      {t:"Delete all his social media accounts at once", why:"That may lose evidence. eSafety suggests pausing (deactivating) accounts if needed, not deleting them."},
-      {t:"Reply and argue, so the person knows he isn’t scared", why:"Replying keeps contact open and gives the person more chances to pressure him."}
+      {t:"Not pay, stop contact, keep the messages, and report to the platform and the police", ok:true, why:"Official advice says that paying usually leads to more demands. Blocking stops the contact, and the saved messages are evidence. With his reports, the platform can start removing the photo and the police can investigate."},
+      {t:"Pay quickly, because then the photo will be deleted", why:"Dmitri can’t make sure that the photo is really deleted, and paying usually leads to more demands."},
+      {t:"Delete all his social media accounts at once", why:"If Dmitri deletes his accounts, he may lose evidence. eSafety suggests pausing (deactivating) them if needed."},
+      {t:"Reply and argue, so the person knows he isn’t scared", why:"If Dmitri replies, he stays in contact, and the person gets more chances to pressure him."}
     ]},
     {id:"t1u5-l5-x7", after:4, type:"mcq", q:"Sione’s friend says she’s being mocked in a group chat. What’s the most helpful first response?", options:[
-      {t:"Listen, believe her, and ask what would help", ok:true, why:"Support starts with believing her and letting her lead. Offering practical help to save evidence and use the report tools comes next."},
-      {t:"Post in the chat defending her loudly", why:"It is well meant, but replying can make things worse and spread the content further. Ask her first."},
-      {t:"Tell her to leave the internet for good", why:"That punishes the person being harmed. She can choose to step back, but it shouldn’t be the price of safety."},
-      {t:"Forward the messages to everyone so people see what’s happening", why:"Sharing the content spreads the harm further. Evidence should be saved, not passed around."}
+      {t:"Listen, believe her, and ask what would help", ok:true, why:"First, Sione’s friend needs someone who believes her and lets her decide what happens. After that, he can offer to help her save evidence and use the report tools."},
+      {t:"Post in the chat defending her loudly", why:"Sione would mean well, but a reply can make things worse and spread the messages further. He should ask her first."},
+      {t:"Tell her to leave the internet for good", why:"She didn’t do anything wrong, so she shouldn’t be the one who has to leave. She can take a break if she wants to."},
+      {t:"Forward the messages to everyone so people see what’s happening", why:"If Sione forwards the messages, even more people see them, and that hurts her more. He can help her save the evidence, but he shouldn’t pass it around."}
     ]}
    ],
    apply:{intro:"Prepare now, while things are calm, so you know where to go if you or a friend ever need help.", tasks:[
@@ -1394,76 +1394,76 @@ ICA.addUnit({
   checkpoint:["t1u5-q07","t1u5-q05","t1u5-q03","t1u5-q11","t1u5-q17","t1u5-q15","t1u5-q21","t1u5-q25","t1u5-q29","t1u5-q33","t1u5-q40","t1u5-q44"],
   cpBank:[
     {id:"t1u5-cp01", lesson:"t1u5-l1", level:1, q:"A grocery app notices that Wen buys diapers every week and labels her “likely a parent of a baby”. She never told the app this. What kind of data is that label?", options:[
-      {t:"Provided data", why:"Provided data is what you type or upload yourself. Wen never told the app she has a baby."},
-      {t:"Inferred data", ok:true, why:"Inferred data is calculated from what you provided and what was observed. The app guessed from her shopping pattern."},
-      {t:"Observed data", why:"Her weekly purchases are observed data. The label is a guess worked out from them, which makes it inferred."},
-      {t:"Public-domain data", why:"Public domain is a copyright idea about works anyone may reuse. It has nothing to do with this label."}
+      {t:"Provided data", why:"Provided data is what you type or upload yourself, and Wen never told the app that she has a baby."},
+      {t:"Inferred data", ok:true, why:"Inferred data is worked out from what you provided and what was observed. The app guessed from what Wen buys."},
+      {t:"Observed data", why:"Wen’s weekly purchases are observed data. The label is a guess that the app made from them."},
+      {t:"Public-domain data", why:"Public domain is about copyright. It means works that anyone may reuse, so it has nothing to do with this label."}
     ]},
     {id:"t1u5-cp02", lesson:"t1u5-l10", level:1, q:"A photo is licensed **CC BY-ND 4.0**. Kai wants to crop it, add text and share the result as a poster. Which part of the license stops him?", options:[
-      {t:"BY", why:"BY means he must credit the creator. It doesn’t stop adaptations on its own."},
-      {t:"SA", why:"This license has no SA. ShareAlike would allow adaptations under the same terms."},
-      {t:"NC", why:"This license has no NC. NonCommercial limits commercial use, not changes."},
-      {t:"ND", ok:true, why:"NoDerivatives means adapted versions may not be shared. He may share only unchanged copies."}
+      {t:"BY", why:"BY means that Kai must credit the creator. By itself, it doesn’t stop him from changing the photo."},
+      {t:"SA", why:"This license has no SA. ShareAlike would allow changes, as long as Kai shares his version under the same terms."},
+      {t:"NC", why:"This license has no NC. NonCommercial limits commercial use, but it doesn’t forbid changes."},
+      {t:"ND", ok:true, why:"ND stands for NoDerivatives. Kai may share unchanged copies, but no adapted versions."}
     ]},
     {id:"t1u5-cp03", lesson:"t1u5-l5", level:1, q:"A ticket site says “Your seats are held for 10:00”. Liang lets the timer run out, reloads the page, and the same seats are held for 10:00 again. Which dark pattern is this?", options:[
-      {t:"Hidden costs", why:"Hidden costs are fees that appear only at the last step of checkout. Nothing here is about extra fees."},
-      {t:"Nagging", why:"Nagging asks you again and again, with “Not now” instead of a real “No”. This timer pressures you instead."},
-      {t:"False urgency", ok:true, why:"A countdown that simply starts again shows the time limit was never real. It is there to rush you into paying."},
-      {t:"Confirmshaming", why:"Confirmshaming words the “no” option to make you feel guilty. Here the pressure comes from a fake time limit."}
+      {t:"Hidden costs", why:"Hidden costs are fees that only appear at the last step of checkout. Liang hasn’t seen any extra fees."},
+      {t:"Nagging", why:"Nagging means asking you again and again, with “Not now” instead of a real “No”. This timer puts pressure on Liang in a different way."},
+      {t:"False urgency", ok:true, why:"The countdown just starts again, so the time limit was never real. The site uses it to rush Liang into paying."},
+      {t:"Confirmshaming", why:"Confirmshaming means wording the “no” option so that you feel guilty. This site puts pressure on Liang with a fake time limit."}
     ]},
     {id:"t1u5-cp04", lesson:"t1u5-l7", level:2, q:"Lerato plans a surprise trip on the family’s shared laptop, in a private window. She downloads the booking PDF, then closes the window. What will her husband be able to find?", options:[
-      {t:"Nothing at all; private windows remove every trace", why:"Private browsing forgets history, cookies and site data from the session. Files you download stay on the device."},
-      {t:"Her full browsing history, because private windows still save it", why:"A private window doesn’t keep the history of that session after you close it."},
-      {t:"The booking PDF, but not the history from that window", ok:true, why:"Private browsing protects against other people using the same device, but downloaded files are kept. She should move or delete the PDF."},
-      {t:"Only the cookies from the travel site", why:"Cookies from the private session are deleted when the window closes. The downloaded file is what remains."}
+      {t:"Nothing at all; private windows remove every trace", why:"A private window forgets the history, cookies and site data from the session. Files that Lerato downloads stay on the laptop."},
+      {t:"Her full browsing history, because private windows still save it", why:"A private window doesn’t keep the session’s history after Lerato closes it."},
+      {t:"The booking PDF, but not the history from that window", ok:true, why:"Private browsing protects Lerato from other people who use the same laptop, but downloaded files are kept. She should move or delete the PDF."},
+      {t:"Only the cookies from the travel site", why:"The cookies from a private session are deleted when the window closes. The PDF that Lerato downloaded is still there."}
     ]},
     {id:"t1u5-cp05", lesson:"t1u5-l3", level:2, q:"Kerstin suspects a shopping site has guessed things about her that she never told it. Under the GDPR, which right lets her find out what it holds and how it uses it?", options:[
-      {t:"The right of access", ok:true, why:"Access gives her a copy of her personal data and information about how it is used. Self-service downloads may miss inferences, so a written request can help."},
-      {t:"The right to data portability", why:"Portability covers data she provided, in a reusable format. Guesses the site made about her are not data she provided."},
-      {t:"The right to object", why:"Objecting asks the site to stop some uses. First she wants to find out what it holds."},
-      {t:"The right to erasure", why:"Erasure asks for deletion in certain cases. Kerstin first wants to see what the site holds."}
+      {t:"The right of access", ok:true, why:"With the right of access, Kerstin gets a copy of her personal data and finds out how it’s used. Download tools may leave out guesses about her, so a written request can help."},
+      {t:"The right to data portability", why:"Portability covers data that Kerstin provided herself. The site’s guesses about her aren’t part of that."},
+      {t:"The right to object", why:"With an objection, Kerstin could ask the site to stop some uses. First she wants to find out what it holds."},
+      {t:"The right to erasure", why:"Erasure means asking for data to be deleted, which is possible in certain cases. Kerstin first wants to see what the site holds."}
     ]},
     {id:"t1u5-cp06", lesson:"t1u5-l6", level:2, q:"Esi opens a marketing email from a clothing store but doesn’t click anything. An hour later the store emails again: “Still thinking about it?” How did the store most likely know she opened the first email?", options:[
-      {t:"Her email provider sold the store a list of opened emails", why:"The store doesn’t need anyone’s help. Its own email can report back when it is opened."},
-      {t:"A hidden tracking pixel in the email loaded when she opened it", ok:true, why:"A tracking pixel is a tiny, usually invisible image. When it loads, it tells its owner the email was opened, on which device and when."},
-      {t:"Device fingerprinting read her inbox", why:"Fingerprinting combines details a browser reveals to recognize a device. It can’t read your inbox."},
-      {t:"A third-party cookie on her phone told the store", why:"Cookies are stored by websites in a browser. Opening an email is reported by a tracking pixel inside it."}
+      {t:"Her email provider sold the store a list of opened emails", why:"The store doesn’t need help from her email provider. Its own email can report back when someone opens it."},
+      {t:"A hidden tracking pixel in the email loaded when she opened it", ok:true, why:"A tracking pixel is a tiny image that you usually can’t see. When it loads, it tells its owner that the email was opened, on which device and when."},
+      {t:"Device fingerprinting read her inbox", why:"Fingerprinting recognizes a device from the details that its browser reveals. It can’t read an inbox."},
+      {t:"A third-party cookie on her phone told the store", why:"Websites store cookies in a browser. Here, something inside the email itself tells the store that Esi opened it."}
     ]},
     {id:"t1u5-cp07", lesson:"t1u5-l4", level:2, q:"Femi wants a piece by a composer who died over 200 years ago in his video. The only recording he likes was made last year by a modern orchestra. Which plan avoids a copyright problem?", options:[
-      {t:"Use last year’s recording, because the music is in the public domain", why:"The composition is old enough to be public domain, but a new recording of it can have its own copyright."},
-      {t:"Use last year’s recording, as long as he credits the orchestra", why:"Credit alone doesn’t give permission. He would need a license from whoever owns the recording."},
-      {t:"Find a recording of the piece that is openly licensed or in the public domain", ok:true, why:"The music itself is free to use, but each recording can be protected. A recording that is openly licensed (or old enough to be public domain) solves the problem."},
-      {t:"Choose different music, because old music is always still protected", why:"Copyright on the composition has expired, so the music itself is free to use. Only this particular recording is the problem."}
+      {t:"Use last year’s recording, because the music is in the public domain", why:"The music is old enough to be in the public domain, but a new recording of it can have its own copyright."},
+      {t:"Use last year’s recording, as long as he credits the orchestra", why:"Crediting the orchestra doesn’t give Femi permission. He would need a license from the owner of the recording."},
+      {t:"Find a recording of the piece that is openly licensed or in the public domain", ok:true, why:"The music itself is free to use, but each recording can be protected. With an openly licensed recording, or one old enough to be in the public domain, Femi has no problem."},
+      {t:"Choose different music, because old music is always still protected", why:"The copyright on this music has expired, so Femi can use the music itself. Only last year’s recording is a problem."}
     ]},
     {id:"t1u5-cp08", lesson:"t1u5-l5", level:2, q:"Tanvir keeps picking up his phone because of shopping alerts, red badges and “you might like” messages. He still needs to hear from his children’s school. Which change helps most?", options:[
-      {t:"Turn off notifications for shopping apps only", ok:true, why:"Per-app notification settings let him silence the shopping apps and keep alerts from people and the school. This removes most of the interruptions."},
-      {t:"Turn on airplane mode for the whole day", why:"Airplane mode cuts off everything, including the school. He needs a more selective change."},
-      {t:"Delete his phone’s advertising ID", why:"That changes how ads are personalized. It doesn’t stop apps sending notifications."},
-      {t:"Use private browsing for all of his online shopping", why:"Private browsing affects what the device keeps after a session. It doesn’t stop app notifications."}
+      {t:"Turn off notifications for shopping apps only", ok:true, why:"Tanvir can choose for each app whether it may send notifications. If he silences the shopping apps, most of the interruptions stop, and he still hears from people and the school."},
+      {t:"Turn on airplane mode for the whole day", why:"Airplane mode cuts off everything, including the school. Tanvir needs a change that only affects some apps."},
+      {t:"Delete his phone’s advertising ID", why:"Without the advertising ID, ads are personalized differently, but apps can still send notifications."},
+      {t:"Use private browsing for all of his online shopping", why:"Private browsing only affects what the phone keeps after a session. Apps can still send notifications."}
     ]},
     {id:"t1u5-cp09", lesson:"t1u5-l7", level:3, q:"Adwoa blocks third-party cookies and opens a private window. Then she signs in to her account on a shopping site and browses for an hour. Can the store link what she viewed to her?", options:[
-      {t:"No, because private browsing hides her from websites", why:"Private browsing only stops her device keeping the session. Websites still see what she does."},
-      {t:"No, because blocking third-party cookies stops all tracking", why:"Blocking third-party cookies closes one door. Signing in still tells the site exactly who she is."},
-      {t:"Only if she buys something", why:"Once she is signed in, the store can record what she views on its own site, whether she buys or not."},
-      {t:"Yes, because signing in tells the store who she is", ok:true, why:"Signing in identifies her on any device, so the store can record what she views on its own site. Private windows and cookie blocking don’t hide that."}
+      {t:"No, because private browsing hides her from websites", why:"Private browsing only stops Adwoa’s own device from keeping the session. Websites still see what she does."},
+      {t:"No, because blocking third-party cookies stops all tracking", why:"Blocking third-party cookies stops one kind of tracking. When Adwoa signs in, the site still knows who she is."},
+      {t:"Only if she buys something", why:"Once Adwoa is signed in, the store can record what she views on its site, even if she doesn’t buy anything."},
+      {t:"Yes, because signing in tells the store who she is", ok:true, why:"When Adwoa signs in, the store knows who she is on any device, so it can record what she views on its site. Private windows and cookie blocking don’t hide that."}
     ]},
     {id:"t1u5-cp10", lesson:"t1u5-l3", level:3, q:"Imani signs up to a pharmacy app. A marketing box is already checked and says: “You must accept marketing emails to get home delivery.” What is true under the GDPR?", options:[
-      {t:"This is valid consent, because she can uncheck the box", why:"Valid consent needs a clear action from her. A box checked in advance doesn’t count."},
-      {t:"Not valid: it is pre-checked, and delivery is tied to marketing", ok:true, why:"Consent must be unambiguous and freely given. These are also dark patterns: pre-checked boxes and pressure."},
-      {t:"It’s fine, because the pharmacy needs her address to deliver anyway", why:"Delivery can rely on the contract with her. Marketing is a separate purpose and needs its own freely given consent."},
-      {t:"It’s fine if the rule is written in the privacy policy", why:"Hiding a condition in a policy doesn’t make consent informed or freely given. Simply using a service isn’t valid consent to marketing."}
+      {t:"This is valid consent, because she can uncheck the box", why:"For valid consent, Imani has to do something clear to agree. A box that was checked in advance doesn’t count."},
+      {t:"Not valid: it is pre-checked, and delivery is tied to marketing", ok:true, why:"Consent must be clear and freely given. The pharmacy checked the box for Imani and pressures her to accept, and both of these are dark patterns."},
+      {t:"It’s fine, because the pharmacy needs her address to deliver anyway", why:"The pharmacy can use her address for delivery because of its contract with Imani. Marketing is a separate purpose, and it needs its own consent, freely given."},
+      {t:"It’s fine if the rule is written in the privacy policy", why:"A condition hidden in a policy doesn’t make consent informed or freely given. Using a service doesn’t count as consent to marketing either."}
     ]},
     {id:"t1u5-cp11", lesson:"t1u5-l10", level:3, q:"An infographic is licensed **CC BY-NC-ND 4.0**. Which use does the license allow?", options:[
-      {t:"Printing unchanged copies, with credit, for a free workshop", ok:true, why:"BY is met by the credit, NC by the free workshop, and ND by leaving it unchanged. All conditions are followed."},
-      {t:"Translating it and sharing the translation free of charge online", why:"A translation is an adaptation. ND means adapted versions may not be shared."},
-      {t:"Using it unchanged in a paid ad for a business", why:"An ad is commercial use, which NC doesn’t allow without the creator’s permission."},
-      {t:"Sharing it unchanged on a free website without any credit", why:"Every CC license includes BY, so credit is required. Use TASL: title, author, source and license."}
+      {t:"Printing unchanged copies, with credit, for a free workshop", ok:true, why:"The copies have a credit (BY), the workshop is free (NC), and nothing was changed (ND). All three conditions are met."},
+      {t:"Translating it and sharing the translation free of charge online", why:"A translation is an adaptation, and ND means that adapted versions may not be shared."},
+      {t:"Using it unchanged in a paid ad for a business", why:"An ad is commercial use. NC doesn’t allow that without the creator’s permission."},
+      {t:"Sharing it unchanged on a free website without any credit", why:"Every CC license includes BY, so you have to give credit. Use TASL: title, author, source and license."}
     ]},
     {id:"t1u5-cp12", lesson:"t1u5-l11", level:3, q:"After an online argument, someone posts Hiro’s home address. He is safe now, has saved evidence and reported the post. Where did his address probably come from, and what should he do next?", options:[
-      {t:"From his browser cookies; he should clear them every day", why:"Cookies don’t publish home addresses. Addresses are often found on people-search sites built from public records."},
-      {t:"From his phone’s Wi-Fi; he should change his router password", why:"Nothing suggests his network was involved. Data brokers and public profiles are the likely sources."},
-      {t:"From a people-search site; he should ask it to remove his data", ok:true, why:"Data brokers sell addresses gathered from public records. Removal requests (and taking his address off his own profiles) reduce what’s exposed, and may need repeating."},
-      {t:"It doesn’t matter; he should reply to the poster to explain himself", why:"Replying can make things worse. Guidance says don’t respond, keep evidence, report, and reduce what’s exposed."}
+      {t:"From his browser cookies; he should clear them every day", why:"Cookies don’t publish home addresses. Addresses often come from people-search sites, which use public records."},
+      {t:"From his phone’s Wi-Fi; he should change his router password", why:"There’s no sign that Hiro’s network was involved. Data brokers and public profiles are much more likely."},
+      {t:"From a people-search site; he should ask it to remove his data", ok:true, why:"Data brokers sell addresses that they collect from public records. Hiro can ask them to remove his, and take it off his own profiles. He may need to repeat the requests."},
+      {t:"It doesn’t matter; he should reply to the poster to explain himself", why:"Replying can make things worse. The guidance says not to respond, to keep the evidence, to report the post and to reduce what’s public."}
     ]},
   ],
   codex:[
@@ -2114,404 +2114,404 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t1u5-q01", lesson:"t1u5-l1", level:1, q:"Which of these is part of your passive digital footprint?", options:[
-     {t:"The record of which pages you visited on a shopping site", ok:true, why:"It was collected as a side effect of browsing, not shared deliberately."},
-     {t:"A review you wrote of a restaurant", why:"You chose to publish it, so it’s part of your active footprint."},
-     {t:"Your profile photo on a social network", why:"You uploaded it on purpose: active footprint."},
-     {t:"A comment you posted on a video", why:"A deliberate post is part of your active footprint."}
+     {t:"The record of which pages you visited on a shopping site", ok:true, why:"The site recorded these pages while you were browsing. You didn’t choose to share them."},
+     {t:"A review you wrote of a restaurant", why:"You chose to publish the review, so it’s part of your active footprint."},
+     {t:"Your profile photo on a social network", why:"You uploaded the photo on purpose, so it’s part of your active footprint."},
+     {t:"A comment you posted on a video", why:"You posted the comment on purpose, so it’s part of your active footprint."}
    ]},
    {id:"t1u5-q02", lesson:"t1u5-l6", level:1, q:"What makes a cookie “third-party”?", options:[
-     {t:"It’s set by a company other than the site you’re visiting", ok:true, why:"Its code is embedded in the page, but it isn’t the site in the address bar. That’s why one company can recognize you across many sites."},
-     {t:"It’s the third cookie a site sets", why:"The name refers to who sets it, not how many there are."},
-     {t:"It’s stored on a third device", why:"Cookies are stored in the browser on your device; “third-party” refers to the company setting it."},
-     {t:"It’s always a piece of malicious software hidden in a web page", why:"Third-party cookies are mostly used for advertising and analytics. They are a privacy concern, not malware."}
+     {t:"It’s set by a company other than the site you’re visiting", ok:true, why:"The company’s code is built into the page, but the address bar shows a different site. This lets one company recognize you across many sites."},
+     {t:"It’s the third cookie a site sets", why:"The name tells you who sets the cookie, not how many there are."},
+     {t:"It’s stored on a third device", why:"Cookies are stored in the browser on your own device. “Third-party” describes the company that sets them."},
+     {t:"It’s always a piece of malicious software hidden in a web page", why:"Third-party cookies are mostly used for advertising and analytics. They’re a privacy concern, but they aren’t malware."}
    ]},
    {id:"t1u5-q03", lesson:"t1u5-l7", level:2, q:"As of late 2026, what does Chrome do with third-party cookies by default in a normal (non-Incognito) window?", options:[
-     {t:"Allows them, unless you block them in Settings", ok:true, why:"Chrome allows them in normal windows, with a setting to block them. Incognito windows block them by default."},
-     {t:"Blocks them, like Safari", why:"Safari blocks them by default; Chrome doesn’t in normal windows."},
-     {t:"Asks you on every site whether to allow them", why:"Chrome doesn’t ask site by site. The choice is one setting, in Privacy and security."},
-     {t:"Deletes them every time you close a tab", why:"Cookies stay until they expire or you clear them, whichever tab set them."}
+     {t:"Allows them, unless you block them in Settings", ok:true, why:"Chrome allows them in normal windows, but you can block them in Settings. Incognito windows block them by default."},
+     {t:"Blocks them, like Safari", why:"Safari blocks them by default, but Chrome doesn’t in normal windows."},
+     {t:"Asks you on every site whether to allow them", why:"Chrome doesn’t ask you on each site. There’s one setting for all of them, in Privacy and security."},
+     {t:"Deletes them every time you close a tab", why:"Cookies stay until they expire or you clear them. Closing a tab doesn’t delete them."}
    ]},
    {id:"t1u5-q04", lesson:"t1u5-l1", level:1, q:"What is a data broker?", options:[
-     {t:"A company that collects data about people and sells it", ok:true, why:"It gathers information from many sources and sells or shares it. The FTC describes brokers compiling data from other brokers, social media and public records."},
-     {t:"A bank that stores your data securely", why:"Banks hold data, but brokers specifically trade information about people."},
-     {t:"A government office that protects your data", why:"That would be a data-protection authority, not a broker."},
-     {t:"A cable or device that connects your router to the internet", why:"That’s hardware; a data broker is a business."}
+     {t:"A company that collects data about people and sells it", ok:true, why:"A data broker collects information from many sources and sells or shares it. The FTC says that brokers get data from other brokers, social media and public records."},
+     {t:"A bank that stores your data securely", why:"Banks do hold data about you, but a data broker makes money by trading information about people."},
+     {t:"A government office that protects your data", why:"The office that protects your data is called a data-protection authority."},
+     {t:"A cable or device that connects your router to the internet", why:"A cable or a device is hardware. A data broker is a business."}
    ]},
    {id:"t1u5-q05", lesson:"t1u5-l6", level:3, q:"Tomás blocks third-party cookies and clears his cookies every evening. Yet a shopping site greets him with “Recommended for you, Tomás”, based on what he viewed last week. What explains it best?", options:[
-     {t:"He signs in to the site, so it links his visits to his account", ok:true, why:"Signing in tells the site exactly who he is, on any device, whatever happens to his cookies."},
-     {t:"A third-party cookie from last week", why:"He blocks third-party cookies and clears all cookies every evening, so last week’s cookies are gone."},
-     {t:"Device fingerprinting by an ad network", why:"Fingerprinting can recognize a device, but it can’t tell the site his name. His account can."},
-     {t:"The site worked out his name from his IP address", why:"An IP address gives a rough area, not a person’s name."}
+     {t:"He signs in to the site, so it links his visits to his account", ok:true, why:"When Tomás signs in, the site knows who he is on any device. It doesn’t matter that he deletes his cookies."},
+     {t:"A third-party cookie from last week", why:"Tomás blocks third-party cookies and clears all his cookies every evening, so last week’s cookies are gone."},
+     {t:"Device fingerprinting by an ad network", why:"Fingerprinting can recognize a device, but it can’t tell the site his name."},
+     {t:"The site worked out his name from his IP address", why:"An IP address shows roughly where someone is. It doesn’t show their name."}
    ]},
    {id:"t1u5-q06", lesson:"t1u5-l6", level:2, q:"Which example is contextual rather than behavioral advertising?", options:[
-     {t:"An ad for hiking boots on an article about mountain trails", ok:true, why:"The ad matches the page content, not a profile of the reader."},
-     {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"That uses your history, so it is behavioral."},
-     {t:"An ad based on a guess that you’re a new parent", why:"It is based on an inference from your profile, so it is behavioral."},
-     {t:"An ad shown because you visited a store yesterday", why:"It is based on your past behavior, so it is behavioral."}
+     {t:"An ad for hiking boots on an article about mountain trails", ok:true, why:"The ad fits what the page is about. It doesn’t use a profile of the reader."},
+     {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"The ad uses your browsing history, so it’s behavioral."},
+     {t:"An ad based on a guess that you’re a new parent", why:"The ad uses a guess from your profile, so it’s behavioral."},
+     {t:"An ad shown because you visited a store yesterday", why:"The ad uses what you did yesterday, so it’s behavioral."}
    ]},
    {id:"t1u5-q07", lesson:"t1u5-l1", level:3, q:"Amara never told a website she was pregnant, but she starts seeing baby-product ads after browsing vitamins and loose clothing. What does this show?", options:[
-     {t:"Companies can infer sensitive facts she never shared", ok:true, why:"They work them out from patterns of behavior. Inferred data is calculated from observed data; it can be sensitive and sometimes wrong."},
-     {t:"Someone at the company must have read her private messages", why:"No need: browsing patterns are enough to make the inference."},
-     {t:"It’s random; ads are never targeted", why:"Behavioral targeting uses exactly this kind of pattern."},
-     {t:"Her phone’s camera recognized her", why:"The more ordinary explanation is inference from her browsing and shopping."}
+     {t:"Companies can infer sensitive facts she never shared", ok:true, why:"Companies work out facts like this from what people do online. Such guesses can be sensitive, and they’re sometimes wrong."},
+     {t:"Someone at the company must have read her private messages", why:"Nobody had to read her messages. Amara’s browsing gave enough clues for a guess."},
+     {t:"It’s random; ads are never targeted", why:"Behavioral ads are targeted, and they use patterns like Amara’s."},
+     {t:"Her phone’s camera recognized her", why:"It’s much more likely that a company made a guess from what Amara browsed and shopped for."}
    ]},
    {id:"t1u5-q08", lesson:"t1u5-l1", level:2, q:"Ana asked a people-search site to remove her listing last year. Now her listing is back. What is the most likely reason?", options:[
-     {t:"New or updated public records added her details again", ok:true, why:"Brokers keep collecting from public records and other brokers, so listings can come back. That is why you should check again every few months."},
-     {t:"Opt-outs legally expire after one year in every country", why:"There’s no such general rule. The listing came back because new data arrived."},
-     {t:"Her request only removed the listing from search engines", why:"She asked the site itself, and the site removed it. The new listing was built from new records."},
-     {t:"Data brokers can’t remove listings, so it was never really gone", why:"Most people-search sites do remove listings on request. Hers was rebuilt from new data."}
+     {t:"New or updated public records added her details again", ok:true, why:"Brokers keep collecting from public records and other brokers, so a listing can come back. Check again every few months."},
+     {t:"Opt-outs legally expire after one year in every country", why:"There’s no general rule like this. Ana’s listing came back because new data arrived."},
+     {t:"Her request only removed the listing from search engines", why:"Ana asked the people-search site itself, and it removed her listing. The new one was made from new records."},
+     {t:"Data brokers can’t remove listings, so it was never really gone", why:"Most people-search sites do remove a listing when you ask. Ana’s was put together again from new data."}
    ]},
    {id:"t1u5-q09", lesson:"t1u5-l1", level:3, q:"Priya’s free running app publicly shares her route maps. Why is this a particular privacy risk?", options:[
-     {t:"Her routes reveal roughly where she lives and when she’s out", ok:true, why:"Routes that start and end at the same place point to her home. Location patterns reveal home, routine and times away: useful to stalkers and burglars."},
-     {t:"Running routes take up too much storage", why:"Storage isn’t the privacy issue."},
-     {t:"Maps make her phone battery drain", why:"Battery use isn’t a privacy risk."},
-     {t:"Route maps are too rough to identify anyone or where they live", why:"Repeated start and end points are highly identifying."}
+     {t:"Her routes reveal roughly where she lives and when she’s out", ok:true, why:"If Priya’s routes always start and end at the same place, that’s probably her home. The maps also show her routine and when she’s away, which is useful to stalkers and burglars."},
+     {t:"Running routes take up too much storage", why:"The maps may take up storage, but that has nothing to do with privacy."},
+     {t:"Maps make her phone battery drain", why:"A drained battery is annoying, but it isn’t a privacy risk."},
+     {t:"Route maps are too rough to identify anyone or where they live", why:"If many routes start and end at the same point, it’s easy to work out where someone lives."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t1u5-q10", lesson:"t1u5-l2", level:1, q:"Where do you start Google’s Privacy Checkup?", options:[
-     {t:"myaccount.google.com, in the Data & privacy section", ok:true, why:"Privacy Checkup is part of your Google Account, under Data & privacy."},
-     {t:"In Chrome’s Settings, under Privacy and security on a computer", why:"Those are settings for the browser on one device. Privacy Checkup reviews your Google Account itself."},
-     {t:"In the Play Store app’s settings", why:"The Play Store’s settings are about apps and downloads, not your account’s saved activity."},
-     {t:"At myadcenter.google.com", why:"My Ad Center covers ads only. Privacy Checkup covers saved activity, ads and what others can see."}
+     {t:"myaccount.google.com, in the Data & privacy section", ok:true, why:"Privacy Checkup is part of your Google Account, so you’ll find it there under Data & privacy."},
+     {t:"In Chrome’s Settings, under Privacy and security on a computer", why:"Chrome’s settings are for the browser on one device. Privacy Checkup looks at your Google Account itself."},
+     {t:"In the Play Store app’s settings", why:"The Play Store’s settings are for apps and downloads. They don’t cover the activity saved in your account."},
+     {t:"At myadcenter.google.com", why:"My Ad Center is only about ads. Privacy Checkup covers saved activity, ads and what others can see."}
    ]},
    {id:"t1u5-q11", lesson:"t1u5-l7", level:2, q:"What does private browsing (such as Chrome’s Incognito) actually protect against?", options:[
-     {t:"Others on the same device seeing that session’s history", ok:true, why:"It forgets your history and cookies from that session on the device. It doesn’t hide you from sites or networks."},
-     {t:"Websites recording your visit", why:"Websites still see your requests in private mode."},
-     {t:"Your employer’s or school’s network seeing your activity", why:"Google says organizations that manage the network can still see activity."},
-     {t:"Malware on the computer", why:"Private browsing has no effect on malware or keyloggers."}
+     {t:"Others on the same device seeing that session’s history", ok:true, why:"The device forgets the history and cookies from that session. Websites and networks can still see you."},
+     {t:"Websites recording your visit", why:"Websites still see your requests when you use a private window."},
+     {t:"Your employer’s or school’s network seeing your activity", why:"Google says that an organization that manages the network can still see your activity."},
+     {t:"Malware on the computer", why:"Private browsing does nothing against malware or keyloggers."}
    ]},
    {id:"t1u5-q12", lesson:"t1u5-l8", level:2, q:"On an iPhone, how can you send a photo without its GPS location?", options:[
-     {t:"In the Share sheet, tap Options and turn off Location", ok:true, why:"This removes the GPS position from the copy you send. The picture itself is unchanged."},
-     {t:"Turn on Airplane Mode before sharing so GPS is switched off", why:"Airplane Mode doesn’t change the location already stored in the photo file."},
-     {t:"Crop the photo", why:"Cropping changes the picture, not the hidden GPS metadata."},
-     {t:"Send it by email instead of a chat app", why:"Email sends the original file, with its location, unless you turn location off."}
+     {t:"In the Share sheet, tap Options and turn off Location", ok:true, why:"The copy that you send no longer has the GPS position. The picture itself stays the same."},
+     {t:"Turn on Airplane Mode before sharing so GPS is switched off", why:"The location is already stored in the photo file, and Airplane Mode doesn’t change that."},
+     {t:"Crop the photo", why:"Cropping only changes the picture. The hidden GPS data stays in the file."},
+     {t:"Send it by email instead of a chat app", why:"When you email a photo, you send the original file with its location, unless you turn location off."}
    ]},
    {id:"t1u5-q13", lesson:"t1u5-l2", level:1, q:"What does turning off “Allow Apps to Request to Track” on an iPhone do?", options:[
-     {t:"Apps that ask to track you across other apps are told no", ok:true, why:"App Tracking Transparency makes apps ask permission before they track you across other companies’ apps and websites. With this setting off, those requests are refused automatically."},
-     {t:"It switches off GPS", why:"Location is controlled separately in Location Services."},
-     {t:"It deletes all the data your apps have collected about you", why:"It doesn’t delete data; it controls cross-app tracking permission."},
-     {t:"It blocks all ads", why:"Ads still appear; they just can’t use cross-app tracking."}
+     {t:"Apps that ask to track you across other apps are told no", ok:true, why:"Apps have to ask before they track you across other companies’ apps and websites. This is called App Tracking Transparency. With this setting off, the iPhone says no for you."},
+     {t:"It switches off GPS", why:"You control location separately, in Location Services."},
+     {t:"It deletes all the data your apps have collected about you", why:"This setting decides whether apps may track you across other apps. It doesn’t delete any data they already have."},
+     {t:"It blocks all ads", why:"You’ll still see ads, but they can’t use tracking across apps."}
    ]},
    {id:"t1u5-q14", lesson:"t1u5-l8", level:2, q:"Lucía uses a navigation app for turn-by-turn directions when she drives. Which location setting fits it best?", options:[
-     {t:"While using the app, with precise location", ok:true, why:"Directions need her exact position, and only while she is using the app to navigate."},
-     {t:"Never", why:"The app couldn’t give directions without knowing where she is."},
-     {t:"While using the app, with approximate location", why:"A general area of a few kilometers can’t tell which turn she is at."},
-     {t:"Always, with precise location", why:"She needs it only while she is navigating. “Always” lets the app record her movements all day."}
+     {t:"While using the app, with precise location", ok:true, why:"The app needs Lucía’s exact position for directions, but only while she’s using it to navigate."},
+     {t:"Never", why:"If the app doesn’t know where Lucía is, it can’t give her directions."},
+     {t:"While using the app, with approximate location", why:"An approximate location only shows an area of a few kilometers. The app couldn’t tell which turn Lucía is at."},
+     {t:"Always, with precise location", why:"Lucía only needs directions while she’s navigating. With “Always”, the app could record her movements all day."}
    ]},
    {id:"t1u5-q15", lesson:"t1u5-l8", level:3, q:"Ana posts a photo of her child’s first school day, with location turned off when sharing. The photo shows the school’s name on the gate. What’s the remaining risk?", options:[
-     {t:"The school’s name still shows where her child goes", ok:true, why:"The background reveals the location, so strangers could still find the school. Visual clues can reveal as much as GPS. Check backgrounds before posting."},
-     {t:"None: removing GPS removes all location information", why:"GPS is only one clue; signs, uniforms and landmarks are others."},
-     {t:"The photo’s file size reveals the school", why:"File size reveals nothing about place."},
-     {t:"Turning off location also hides the picture", why:"The picture itself is unchanged; only GPS metadata is removed."}
+     {t:"The school’s name still shows where her child goes", ok:true, why:"Strangers could still find the school from the name on the gate. What’s in the background can reveal as much as GPS, so check it before you post."},
+     {t:"None: removing GPS removes all location information", why:"GPS is only one clue. Signs, uniforms and landmarks can also show where a photo was taken."},
+     {t:"The photo’s file size reveals the school", why:"The size of a file tells you nothing about a place."},
+     {t:"Turning off location also hides the picture", why:"Turning off location only removes the GPS data. The picture itself doesn’t change."}
    ]},
    {id:"t1u5-q16", lesson:"t1u5-l8", level:1, q:"Which Apple feature can immediately stop sharing your information with all people and apps?", options:[
-     {t:"Safety Check’s Emergency Reset", ok:true, why:"Emergency Reset is an immediate, universal reset of sharing and access."},
-     {t:"App Store Data safety", why:"Data safety is Google Play’s label, and it doesn’t change any sharing."},
-     {t:"Private Browsing in Safari", why:"Private browsing only affects one browser session."},
-     {t:"Low Power Mode", why:"Low Power Mode saves battery; it doesn’t change sharing."}
+     {t:"Safety Check’s Emergency Reset", ok:true, why:"Emergency Reset stops all sharing and access right away, for all people and apps."},
+     {t:"App Store Data safety", why:"Data safety is the label in Google Play, and it doesn’t change what you share."},
+     {t:"Private Browsing in Safari", why:"Private Browsing only affects one session in the browser."},
+     {t:"Low Power Mode", why:"Low Power Mode saves battery. It doesn’t change what you share."}
    ]},
    {id:"t1u5-q17", lesson:"t1u5-l2", level:2, q:"Mei turns off personalized ads in My Ad Center. What should she expect?", options:[
-     {t:"About as many ads, chosen without her profile", ok:true, why:"Personalization changes how ads are chosen, not how many there are. Her Google profile is no longer used to choose them."},
-     {t:"No more ads on any website", why:"Ads continue; they’re just less personalized."},
-     {t:"All her Google search and activity history is deleted", why:"Deleting data is done separately, in activity controls."},
-     {t:"Her account is closed", why:"Ad settings don’t close accounts."}
+     {t:"About as many ads, chosen without her profile", ok:true, why:"The setting changes how ads are chosen, not how many there are. Google no longer uses Mei’s profile to choose them."},
+     {t:"No more ads on any website", why:"Mei will still see ads. They’ll just be less personalized."},
+     {t:"All her Google search and activity history is deleted", why:"Mei can delete her history separately, in the activity controls."},
+     {t:"Her account is closed", why:"Changing the ad settings doesn’t close her account."}
    ]},
    {id:"t1u5-q18", lesson:"t1u5-l8", level:3, q:"Hana suspects her ex-partner, who once knew her passwords, can still see her location. What’s the most careful approach?", options:[
-     {t:"Check who she shares with, and plan with a support service", ok:true, why:"Checking sharing, for example with Safety Check on an iPhone, is the right step. But the other person may notice changes, so safety planning with a support service matters."},
-     {t:"Do nothing; location sharing always stops when a relationship ends", why:"Shared accounts and family-sharing features can continue indefinitely."},
-     {t:"Post publicly that she’s changing all her settings", why:"That could alert the person and increase risk."},
-     {t:"Turn on private browsing", why:"Private browsing doesn’t affect location sharing."}
+     {t:"Check who she shares with, and plan with a support service", ok:true, why:"It’s right to check who she shares with, for example with Safety Check on an iPhone. But her ex-partner may notice the changes, so Hana should plan them with a support service."},
+     {t:"Do nothing; location sharing always stops when a relationship ends", why:"Shared accounts and family-sharing features can keep going long after a relationship ends."},
+     {t:"Post publicly that she’s changing all her settings", why:"Her ex-partner could see the post, and that could put Hana at greater risk."},
+     {t:"Turn on private browsing", why:"Private browsing doesn’t affect location sharing at all."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t1u5-q19", lesson:"t1u5-l3", level:1, q:"Under the GDPR, which right lets you get a copy of the personal data an organization holds about you?", options:[
-     {t:"The right of access", ok:true, why:"Access gives you a copy, plus information about purposes, recipients and how long data is kept."},
-     {t:"The right to erasure", why:"Erasure is about deletion, not getting a copy."},
-     {t:"The right to restrict processing", why:"Restriction pauses use; it doesn’t give you a copy."},
-     {t:"The right to object", why:"Objection asks them to stop some uses."}
+     {t:"The right of access", ok:true, why:"With this right, you get a copy of your data. You also find out why it’s used, who receives it and how long it’s kept."},
+     {t:"The right to erasure", why:"Erasure is the right to have data deleted. You don’t get a copy."},
+     {t:"The right to restrict processing", why:"With this right, an organization has to pause how it uses your data. You don’t get a copy."},
+     {t:"The right to object", why:"With an objection, you ask an organization to stop some uses of your data."}
    ]},
    {id:"t1u5-q20", lesson:"t1u5-l9", level:1, q:"How long does an organization normally have to answer a GDPR access request?", options:[
-     {t:"One month, with a possible extension of two more months", ok:true, why:"Article 12(3) sets one month, extendable by two further months for complex requests, with the extension explained within the first month."},
-     {t:"Two weeks, with no extension", why:"The GDPR gives one month, and allows an extension for complex requests."},
-     {t:"Three months in every case", why:"Three months is the longest possible time, only for complex requests. The normal deadline is one month."},
-     {t:"As long as it needs, if it replies eventually", why:"There is a deadline: one month as a rule."}
+     {t:"One month, with a possible extension of two more months", ok:true, why:"Article 12(3) sets one month. For complex requests, the organization can take two more months, but it has to explain this within the first month."},
+     {t:"Two weeks, with no extension", why:"The GDPR gives the organization one month, and it allows more time for complex requests."},
+     {t:"Three months in every case", why:"Three months is the longest possible time, and only for complex requests. The normal deadline is one month."},
+     {t:"As long as it needs, if it replies eventually", why:"There’s a deadline. As a rule, the organization has one month."}
    ]},
    {id:"t1u5-q21", lesson:"t1u5-l3", level:2, q:"A sign-up form has a marketing box that is already checked. Under the GDPR, is that valid consent?", options:[
-     {t:"No: a pre-checked box isn’t a clear action", ok:true, why:"Valid consent must be unambiguous: a clear action by the person."},
-     {t:"Yes, as long as the user doesn’t uncheck it", why:"Doing nothing isn’t valid consent."},
-     {t:"Yes, if the privacy policy explains the marketing", why:"Explaining it doesn’t turn a box someone else checked into a clear action by the person."},
-     {t:"Only if the company is based inside the EU", why:"The GDPR can apply to companies outside the EU too, and a pre-checked box isn’t valid either way."}
+     {t:"No: a pre-checked box isn’t a clear action", ok:true, why:"For valid consent, the person has to do something clear to agree. Here the box was already checked."},
+     {t:"Yes, as long as the user doesn’t uncheck it", why:"If a person does nothing, they haven’t agreed. Valid consent needs an action."},
+     {t:"Yes, if the privacy policy explains the marketing", why:"Even with a good explanation, somebody else checked the box. Consent needs a clear action by the person."},
+     {t:"Only if the company is based inside the EU", why:"The GDPR can apply to companies outside the EU too. And a pre-checked box isn’t valid in either case."}
    ]},
    {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"A furniture store keeps Kenji’s address so it can deliver the sofa he bought. Which lawful basis is that?", options:[
-     {t:"Contract", ok:true, why:"The store needs his address to do what it agreed with him: deliver the sofa."},
-     {t:"Consent", why:"He didn’t need to check a box for this. Delivering what he bought is part of the contract."},
-     {t:"Vital interests", why:"Vital interests means protecting someone’s life, as in a medical emergency."},
-     {t:"Public task", why:"Public task is for public offices doing their official work, not a store’s delivery."}
+     {t:"Contract", ok:true, why:"The store agreed to deliver Kenji’s sofa, and it can’t do that without his address."},
+     {t:"Consent", why:"Kenji didn’t need to check a box for this. The delivery is part of what he bought."},
+     {t:"Vital interests", why:"Vital interests are about protecting someone’s life, for example in a medical emergency."},
+     {t:"Public task", why:"This basis is for public offices that do their official work. A furniture store isn’t one."}
    ]},
    {id:"t1u5-q23", lesson:"t1u5-l3", level:3, q:"Kenji objects to a store using his data for direct marketing. The store says it has a “legitimate interest” in marketing and will continue. Under the GDPR, who is right?", options:[
-     {t:"Kenji: objections to direct marketing must always be respected", ok:true, why:"Article 21(3) says once you object to direct marketing, the data must no longer be used for it."},
-     {t:"The store: legitimate interests always override objections to marketing", why:"For direct marketing, the objection is absolute."},
-     {t:"Neither; objections only apply to government bodies", why:"The right to object applies to companies too."},
-     {t:"The store, if it sends fewer emails", why:"Reducing marketing isn’t enough; it must stop for that purpose."}
+     {t:"Kenji: objections to direct marketing must always be respected", ok:true, why:"Article 21(3) says that once you object to direct marketing, your data must no longer be used for it."},
+     {t:"The store: legitimate interests always override objections to marketing", why:"For direct marketing, an objection always wins. The store can’t refuse it."},
+     {t:"Neither; objections only apply to government bodies", why:"You can object to how companies use your data too, not only government bodies."},
+     {t:"The store, if it sends fewer emails", why:"Sending fewer emails isn’t enough. The store has to stop using Kenji’s data for marketing."}
    ]},
    {id:"t1u5-q24", lesson:"t1u5-l9", level:2, q:"When skimming a privacy policy, which search word is most useful for finding out whether your data is sold?", options:[
-     {t:"sell", ok:true, why:"Searching for “sell” (and “share”) finds the sections on selling or sharing data."},
-     {t:"consent", why:"Consent sections explain what you agree to, but selling is usually described under selling or sharing."},
-     {t:"cookies", why:"Cookie sections describe trackers on the site, not whether the company sells your data."},
-     {t:"security", why:"Security sections say how data is protected, not who it is sold to."}
+     {t:"sell", ok:true, why:"If you search for “sell” (and also “share”), you’ll find the sections about selling or sharing data."},
+     {t:"consent", why:"Sections about consent explain what you agree to. Selling is usually described under selling or sharing."},
+     {t:"cookies", why:"Sections about cookies describe the trackers on the site. They don’t say whether the company sells your data."},
+     {t:"security", why:"Sections about security say how your data is protected. They don’t say who it’s sold to."}
    ]},
    {id:"t1u5-q25", lesson:"t1u5-l9", level:3, q:"Fatima receives an email offering to “recover all your data from Facebook” for a fee, asking for her password and ID. What should she do?", options:[
-     {t:"Ignore it and use Meta’s own free download tool", ok:true, why:"Meta’s Download your information tool is free. You never need to pay a third party or give your password to use your own rights."},
-     {t:"Pay the fee, since data requests always cost money", why:"Using your rights is normally free, and self-service downloads are free."},
-     {t:"Send her password but not her ID", why:"Sharing her password gives control of her account to a likely scammer."},
-     {t:"Forward it to all her contacts", why:"That spreads a probable scam."}
+     {t:"Ignore it and use Meta’s own free download tool", ok:true, why:"Meta’s Download your information tool is free. You never need to pay anyone or give them your password to use your own rights."},
+     {t:"Pay the fee, since data requests always cost money", why:"It’s normally free to use your rights, and download tools are free too."},
+     {t:"Send her password but not her ID", why:"If Fatima shares her password, a likely scammer gets control of her account."},
+     {t:"Forward it to all her contacts", why:"The email is probably a scam, so Fatima shouldn’t send it to anyone else."}
    ]},
    {id:"t1u5-q26", lesson:"t1u5-l3", level:2, q:"Which example shows that the right to erasure is not absolute?", options:[
-     {t:"After an account closes, a bank keeps records the law requires", ok:true, why:"The law requires it to keep some transaction records. Legal obligations are an exception to erasure."},
-     {t:"A gym deletes an unused account when the member asks", why:"That’s erasure working normally."},
-     {t:"A store sends a copy of a customer’s data", why:"That’s the right of access, not erasure."},
-     {t:"A company corrects a wrong address", why:"That’s rectification."}
+     {t:"After an account closes, a bank keeps records the law requires", ok:true, why:"By law, the bank has to keep some transaction records. Legal obligations are an exception to erasure."},
+     {t:"A gym deletes an unused account when the member asks", why:"The gym deletes the data as asked, so this shows the right to erasure working normally."},
+     {t:"A store sends a copy of a customer’s data", why:"Sending a copy belongs to the right of access."},
+     {t:"A company corrects a wrong address", why:"Correcting wrong data belongs to the right to rectification."}
    ]},
    {id:"t1u5-q27", lesson:"t1u5-l9", level:3, q:"Oluwaseun’s access request is ignored for two months with no extension notice. What’s the appropriate next step under the GDPR?", options:[
-     {t:"Complain to his national data protection authority", ok:true, why:"The one-month deadline passed without an extension; the regulator is the route for complaints."},
-     {t:"Send the same request again every day until it answers", why:"That isn’t necessary and may be treated as excessive; escalation to the regulator is the proper route."},
-     {t:"Assume he has no rights", why:"He does; the organization failed to meet its deadline."},
-     {t:"Pay a fee to speed it up", why:"Access requests are normally free; paying isn’t the remedy."}
+     {t:"Complain to his national data protection authority", ok:true, why:"The organization had one month and didn’t ask for more time. When that happens, you can complain to the regulator."},
+     {t:"Send the same request again every day until it answers", why:"Oluwaseun doesn’t need to do this, and so many requests may be seen as excessive. It’s better to go to the regulator."},
+     {t:"Assume he has no rights", why:"Oluwaseun does have rights. The organization missed its deadline."},
+     {t:"Pay a fee to speed it up", why:"Access requests are normally free, so paying isn’t the answer."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t1u5-q28", lesson:"t1u5-l4", level:1, q:"When does a photo you take become protected by copyright?", options:[
-     {t:"Automatically, as soon as you take it", ok:true, why:"Under the Berne Convention, protection can’t depend on formalities like registration."},
-     {t:"Only after you register it", why:"Registration isn’t required in Berne countries."},
-     {t:"Only if you add a © symbol", why:"No notice is needed."},
-     {t:"Only after it is published online or shared", why:"Publication isn’t required."}
+     {t:"Automatically, as soon as you take it", ok:true, why:"The Berne Convention says that protection can’t depend on formal steps like registration."},
+     {t:"Only after you register it", why:"You don’t have to register a work in Berne countries."},
+     {t:"Only if you add a © symbol", why:"A photo is protected even without a © symbol."},
+     {t:"Only after it is published online or shared", why:"A photo is protected even if you never publish it."}
    ]},
    {id:"t1u5-q29", lesson:"t1u5-l4", level:2, q:"Which statement about fair use (US) is accurate?", options:[
-     {t:"It’s judged case by case, with no fixed safe amount", ok:true, why:"The US Copyright Office says there is no formula; courts weigh four factors: purpose, nature, amount and market effect."},
-     {t:"Anything under 10% of a work is automatically fair use", why:"There’s no percentage rule."},
-     {t:"Giving credit makes any use fair", why:"Credit doesn’t by itself make a use fair."},
-     {t:"Fair use applies identically in every country", why:"It’s a US doctrine; other countries have fair dealing or listed exceptions."}
+     {t:"It’s judged case by case, with no fixed safe amount", ok:true, why:"The US Copyright Office says there is no formula. Courts look at four factors: the purpose, the nature of the work, the amount used and the effect on the market."},
+     {t:"Anything under 10% of a work is automatically fair use", why:"Fair use has no percentage rule."},
+     {t:"Giving credit makes any use fair", why:"Giving credit doesn’t make a use fair by itself."},
+     {t:"Fair use applies identically in every country", why:"Fair use is a US rule. Other countries have fair dealing or a list of exceptions."}
    ]},
    {id:"t1u5-q30", lesson:"t1u5-l10", level:1, q:"What does the “NC” element in a Creative Commons license mean?", options:[
-     {t:"Non-commercial use only", ok:true, why:"NC limits use to purposes not primarily intended for commercial advantage or money."},
+     {t:"Non-commercial use only", ok:true, why:"NC means that the main purpose can’t be a commercial advantage or money."},
      {t:"No credit needed", why:"Every CC license requires credit (BY)."},
-     {t:"No changes allowed", why:"That’s ND (NoDerivatives)."},
-     {t:"New copies must use the same license", why:"That’s SA (ShareAlike)."}
+     {t:"No changes allowed", why:"The element that forbids sharing changed versions is ND (NoDerivatives)."},
+     {t:"New copies must use the same license", why:"The element for sharing under the same license is SA (ShareAlike)."}
    ]},
    {id:"t1u5-q31", lesson:"t1u5-l10", level:1, q:"What does TASL stand for in attribution?", options:[
-     {t:"Title, Author, Source, License", ok:true, why:"These are the four parts of an attribution that Creative Commons recommends."},
-     {t:"Text, Audio, Software, Link", why:"These aren’t the parts of an attribution."},
-     {t:"Title, Address, Signature, Logo", why:"An attribution doesn’t need an address, signature or logo."},
-     {t:"Time, Author, Size, Location", why:"Size and time aren’t attribution elements."}
+     {t:"Title, Author, Source, License", ok:true, why:"Creative Commons recommends these four parts for every attribution."},
+     {t:"Text, Audio, Software, Link", why:"Text, audio, software and links are kinds of content. They don’t tell anyone who made the work."},
+     {t:"Title, Address, Signature, Logo", why:"You don’t need an address, a signature or a logo to credit someone."},
+     {t:"Time, Author, Size, Location", why:"The time and the size of a photo aren’t part of a credit."}
    ]},
    {id:"t1u5-q32", lesson:"t1u5-l10", level:2, q:"Which attribution is the most complete?", options:[
-     {t:"“Harbor at dawn” by Mei Lin is licensed under CC BY 4.0 (title linked to the photo’s page, license linked)", ok:true, why:"It includes title, author, source link and license with version."},
-     {t:"Photo: Creative Commons", why:"Creative Commons is an organization, not a license, and nothing else is given."},
-     {t:"Image from Google", why:"A search engine isn’t the source, and author and license are missing."},
-     {t:"Photo by Mei Lin", why:"It gives only the author: there is no title, source or license."}
+     {t:"“Harbor at dawn” by Mei Lin is licensed under CC BY 4.0 (title linked to the photo’s page, license linked)", ok:true, why:"This credit gives the title, the author, a link to the source, and the license with its version."},
+     {t:"Photo: Creative Commons", why:"Creative Commons is an organization, not a license. The title, the author and the source are missing too."},
+     {t:"Image from Google", why:"A search engine isn’t the source, and the author and the license are missing."},
+     {t:"Photo by Mei Lin", why:"This credit only gives the author. The title, the source and the license are missing."}
    ]},
    {id:"t1u5-q33", lesson:"t1u5-l10", level:3, q:"A charity wants to use a CC BY-NC photo on posters for its paid-ticket fundraising dinner. What is the safest plan?", options:[
-     {t:"Ask the photographer for permission, or choose a CC BY or CC0 photo", ok:true, why:"Selling tickets to raise money may count as commercial, which NC doesn’t allow. Asking, or picking a license without NC, removes the doubt."},
-     {t:"Use it: charities are always non-commercial", why:"NC is about the purpose of the use, not the kind of organization. A paid event can be commercial."},
-     {t:"Use it, as long as the poster credits the photographer", why:"Credit is required, but it doesn’t override the NC condition."},
-     {t:"Use it, if they change the photo slightly", why:"Changing it makes a new version, which is still limited by NC."}
+     {t:"Ask the photographer for permission, or choose a CC BY or CC0 photo", ok:true, why:"Selling tickets to raise money may count as commercial use, which NC doesn’t allow. If the charity asks first or picks a license without NC, it doesn’t have to worry."},
+     {t:"Use it: charities are always non-commercial", why:"NC looks at what the photo is used for, not at who uses it. A paid event can be commercial."},
+     {t:"Use it, as long as the poster credits the photographer", why:"The charity has to give credit, but it still has to follow the NC condition too."},
+     {t:"Use it, if they change the photo slightly", why:"A changed photo is a new version, and NC still applies to it."}
    ]},
    {id:"t1u5-q34", lesson:"t1u5-l4", level:2, q:"Which work is in the public domain in practically every country?", options:[
-     {t:"A play by an author who died more than 300 years ago", ok:true, why:"Copyright terms based on the author’s life have long expired for such works."},
-     {t:"A film released this year", why:"It’s protected for decades."},
-     {t:"A friend’s blog post from last week", why:"It is protected automatically."},
-     {t:"A song by a living musician", why:"Protected during the musician’s life and long after."}
+     {t:"A play by an author who died more than 300 years ago", ok:true, why:"Copyright based on the author’s life ended long ago for a play this old."},
+     {t:"A film released this year", why:"A new film is protected for decades."},
+     {t:"A friend’s blog post from last week", why:"Your friend’s blog post is protected automatically, even if it’s only a week old."},
+     {t:"A song by a living musician", why:"The song is protected during the musician’s life and for a long time after that."}
    ]},
    {id:"t1u5-q35", lesson:"t1u5-l10", level:2, q:"What does CC0 do?", options:[
-     {t:"Lets a creator give up their rights as far as the law allows", ok:true, why:"The work becomes as close to the public domain as the law allows. CC0 is a waiver, with a fallback license where a waiver isn’t effective."},
-     {t:"Means the work costs zero but can’t be changed", why:"CC0 imposes no conditions, including on changes."},
-     {t:"Means “credit zero times”, but only for non-commercial use of the work", why:"CC0 has no NC condition."},
-     {t:"Is the strictest CC license", why:"It’s the most permissive option."}
+     {t:"Lets a creator give up their rights as far as the law allows", ok:true, why:"With CC0, a work gets as close to the public domain as the law allows. The creator waives their rights. Where that isn’t possible, a fallback license applies."},
+     {t:"Means the work costs zero but can’t be changed", why:"CC0 has no conditions, so you may change the work too."},
+     {t:"Means “credit zero times”, but only for non-commercial use of the work", why:"CC0 has no NC condition, so you may use the work commercially too."},
+     {t:"Is the strictest CC license", why:"CC0 allows more than any other option from Creative Commons."}
    ]},
    {id:"t1u5-q36", lesson:"t1u5-l10", level:3, q:"Lucía translates a CC BY-SA 4.0 article into Spanish for a community website. What must she do?", options:[
-     {t:"Credit it, say it’s a translation, and share it under BY-SA", ok:true, why:"Credit the original (TASL) and note that it’s a translation. A translation is an adaptation, so SA requires CC BY-SA or a compatible license."},
-     {t:"Nothing; translations are new works with no conditions attached", why:"Translations are adaptations of the original and inherit its conditions."},
-     {t:"She can’t translate it, because SA forbids changes", why:"SA allows changes; ND is the condition that forbids sharing adaptations."},
-     {t:"Make it non-commercial only", why:"BY-SA has no NC condition."}
+     {t:"Credit it, say it’s a translation, and share it under BY-SA", ok:true, why:"Lucía has to credit the original (TASL) and say that it’s a translation. A translation is an adaptation, so SA requires CC BY-SA or a compatible license."},
+     {t:"Nothing; translations are new works with no conditions attached", why:"A translation is an adaptation of the original, so the original’s conditions still apply."},
+     {t:"She can’t translate it, because SA forbids changes", why:"SA allows changes. The condition that forbids sharing adaptations is ND."},
+     {t:"Make it non-commercial only", why:"BY-SA has no NC condition, so the translation doesn’t have to be non-commercial."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t1u5-q37", lesson:"t1u5-l5", level:1, q:"Why does infinite scroll make it hard to stop?", options:[
-     {t:"It removes the natural end of the page", ok:true, why:"New content keeps loading, so there is no stopping point. Stopping always needs a decision."},
-     {t:"The posts are chosen to match your interests", why:"That makes posts appealing, but the reason it is hard to stop is that the page never ends."},
-     {t:"It hides the phone’s clock while you scroll", why:"Infinite scroll doesn’t hide the clock. It removes the end of the page."},
-     {t:"It turns off notifications so nothing interrupts you", why:"Notifications are a different design. Infinite scroll is about the page never ending."}
+     {t:"It removes the natural end of the page", ok:true, why:"New posts keep loading, so you never reach a point where you’d naturally stop. You always have to decide to stop."},
+     {t:"The posts are chosen to match your interests", why:"Posts that match your interests are appealing. But it’s hard to stop because of how the page itself is built."},
+     {t:"It hides the phone’s clock while you scroll", why:"Infinite scroll doesn’t hide the clock. It changes how the page itself works."},
+     {t:"It turns off notifications so nothing interrupts you", why:"Infinite scroll has nothing to do with notifications. It changes how the page itself works."}
    ]},
    {id:"t1u5-q38", lesson:"t1u5-l5", level:2, q:"Which of these is a dark pattern?", options:[
-     {t:"A decline button saying “No, I don’t care about my health”", ok:true, why:"That’s confirmshaming: using guilt to push a choice."},
-     {t:"A reminder email three days before a free trial ends", why:"An honest reminder helps you decide. It doesn’t trick you."},
-     {t:"A “Sale ends Sunday” banner for a sale that really ends on Sunday", why:"A real deadline isn’t false urgency. False urgency is a deadline that isn’t true."},
-     {t:"An app asking once for notifications, with Allow and Don’t Allow", why:"One clear question with a real “no” isn’t nagging."}
+     {t:"A decline button saying “No, I don’t care about my health”", ok:true, why:"This button is confirmshaming. It uses guilt to push you into a choice."},
+     {t:"A reminder email three days before a free trial ends", why:"This reminder is honest and helps you decide in time."},
+     {t:"A “Sale ends Sunday” banner for a sale that really ends on Sunday", why:"The sale really ends on Sunday, so the banner is true. False urgency uses a deadline that isn’t real."},
+     {t:"An app asking once for notifications, with Allow and Don’t Allow", why:"The app asks one clear question and accepts a real “no”, so it isn’t nagging."}
    ]},
    {id:"t1u5-q39", lesson:"t1u5-l5", level:2, q:"In the EU, what does the Digital Services Act say about how online platforms design their screens?", options:[
-     {t:"They must not be designed to deceive or manipulate users", ok:true, why:"Article 25 names examples such as making canceling harder than subscribing."},
-     {t:"They may use any design, as long as the price is shown", why:"The law forbids deceptive designs even when prices are shown."},
-     {t:"They must let users turn off all ads for free", why:"That isn’t what this rule says. It is about deceptive and manipulative designs."},
-     {t:"The rules apply only to shopping sites, not social media", why:"The rule covers online platforms, which include social media."}
+     {t:"They must not be designed to deceive or manipulate users", ok:true, why:"Article 25 gives examples, such as making it harder to cancel than to subscribe."},
+     {t:"They may use any design, as long as the price is shown", why:"Deceptive designs are forbidden, even if the price is shown."},
+     {t:"They must let users turn off all ads for free", why:"This rule doesn’t say anything about turning off ads for free. It’s about designs that deceive or manipulate people."},
+     {t:"The rules apply only to shopping sites, not social media", why:"The rule covers online platforms, and social media is included."}
    ]},
    {id:"t1u5-q40", lesson:"t1u5-l5", level:2, q:"On an Android phone, which built-in tool sets a daily limit for one app?", options:[
-     {t:"App timers in Digital Wellbeing", ok:true, why:"App timers set a daily limit per app, resetting at midnight."},
-     {t:"Google Play Protect", why:"Play Protect is a security scanner, not a time limit."},
+     {t:"App timers in Digital Wellbeing", ok:true, why:"With app timers, you set a daily limit for each app. It starts again at midnight."},
+     {t:"Google Play Protect", why:"Play Protect scans for harmful apps. It doesn’t limit your time."},
      {t:"Chrome Incognito", why:"Incognito is a private browsing mode. It has nothing to do with app limits."},
-     {t:"Advertising ID settings", why:"These affect ad personalization."}
+     {t:"Advertising ID settings", why:"The advertising ID affects how ads are personalized. It doesn’t limit your time."}
    ]},
    {id:"t1u5-q41", lesson:"t1u5-l5", level:3, q:"Dmitri’s weekly report shows 6 hours a day and he feels ashamed. Which response best fits a healthy, nonjudgmental approach?", options:[
-     {t:"See which time he valued, and change one thing about the rest", ok:true, why:"Look at which time he valued and which left him feeling worse, then change one thing about the second. Not all screen time is equal; small targeted changes work better than guilt."},
-     {t:"Delete every app on his phone right away, so that he can’t use any of them", why:"That is drastic and likely to remove things he values, such as calls with family."},
-     {t:"Ignore the report forever", why:"The report is useful information when used without judgment."},
-     {t:"Assume he has no self-control", why:"These designs work on everyone; blame doesn’t help."}
+     {t:"See which time he valued, and change one thing about the rest", ok:true, why:"Dmitri can ask which time he valued and which time left him feeling worse, then change one thing about the second kind. Not all screen time is equal, and small changes work better than guilt."},
+     {t:"Delete every app on his phone right away, so that he can’t use any of them", why:"Deleting everything is drastic. Dmitri would probably lose things he values, such as calls with his family."},
+     {t:"Ignore the report forever", why:"The report gives Dmitri useful information, as long as he doesn’t judge himself for it."},
+     {t:"Assume he has no self-control", why:"These apps are designed to keep people using them, and that works on everyone. It doesn’t help to blame himself."}
    ]},
    {id:"t1u5-q42", lesson:"t1u5-l11", level:1, q:"What is doxxing?", options:[
-     {t:"Publishing someone’s personal information to harm them", ok:true, why:"Collecting someone’s personal information and publishing it to harm them fits the US DHS definition."},
-     {t:"Sending someone a large folder of documents by email at once", why:"The word sounds like “docs”, but it means exposing personal information maliciously."},
-     {t:"Blocking an account", why:"Blocking is a protective tool."},
-     {t:"Backing up your files", why:"Backing up is a protective habit, not a form of harassment."}
+     {t:"Publishing someone’s personal information to harm them", ok:true, why:"The US DHS describes doxxing in this way: someone collects a person’s private information and publishes it to harm them."},
+     {t:"Sending someone a large folder of documents by email at once", why:"The word sounds like “docs”, but doxxing means revealing someone’s personal information to hurt them."},
+     {t:"Blocking an account", why:"Blocking an account is a way to protect yourself."},
+     {t:"Backing up your files", why:"Backing up is a good habit that protects your files. It isn’t a kind of harassment."}
    ]},
    {id:"t1u5-q43", lesson:"t1u5-l11", level:2, q:"Why should you save evidence before blocking someone who is harassing you?", options:[
-     {t:"Blocking can hide the messages you need for a report", ok:true, why:"Evidence is needed for reports to platforms or police. Official guidance stresses keeping screenshots, links and dates."},
-     {t:"Blocking is illegal without evidence", why:"You can block anyone at any time; the point is preserving evidence."},
-     {t:"The platform deletes your own account if you block someone first", why:"Blocking doesn’t delete your account."},
-     {t:"Evidence isn’t needed at all", why:"Evidence makes reports far more effective."}
+     {t:"Blocking can hide the messages you need for a report", ok:true, why:"You need evidence when you report to a platform or the police. Official guidance says to keep screenshots, links and dates."},
+     {t:"Blocking is illegal without evidence", why:"You can block anyone at any time. You save the evidence first so that you don’t lose it."},
+     {t:"The platform deletes your own account if you block someone first", why:"Blocking someone doesn’t delete your own account."},
+     {t:"Evidence isn’t needed at all", why:"A report is far more effective when you have evidence."}
    ]},
    {id:"t1u5-q44", lesson:"t1u5-l11", level:2, q:"Which of these does official guidance say to report to the police, as well as to the platform?", options:[
-     {t:"A message saying “I know where you live and I’m coming tonight”", ok:true, why:"A threat of violence is a matter for the police. StopBullying.gov and DHS guidance both say so."},
-     {t:"Strangers leaving rude comments on a public post", why:"Report and block them on the platform. Rude comments alone usually aren’t a police matter."},
-     {t:"A friend posting an unflattering photo of you", why:"Ask your friend to remove it, or report it to the platform if needed."},
-     {t:"Spam messages selling sunglasses", why:"Report them as spam and block the account."}
+     {t:"A message saying “I know where you live and I’m coming tonight”", ok:true, why:"A threat of violence is a matter for the police. Both StopBullying.gov and DHS guidance say so."},
+     {t:"Strangers leaving rude comments on a public post", why:"You can report and block these people on the platform. Rude comments alone usually aren’t a police matter."},
+     {t:"A friend posting an unflattering photo of you", why:"Ask your friend to remove the photo. If they don’t, you can report it to the platform."},
+     {t:"Spam messages selling sunglasses", why:"You can report the messages as spam and block the account."}
    ]},
    {id:"t1u5-q45", lesson:"t1u5-l11", level:2, q:"Ana’s friend is being harassed and asks Ana to help with evidence. Which is the best help?", options:[
-     {t:"Help her take screenshots showing the messages, the account and the dates", ok:true, why:"Good evidence shows what was said, by whom and when. Keeping it safe lets her report it."},
-     {t:"Reply to the harasser from Ana’s own account to warn them", why:"Replying can make things worse. Saving evidence and reporting work better."},
-     {t:"Share the messages in a group so more people can report them", why:"Sharing spreads the harm further. Evidence should be saved, not passed around."},
-     {t:"Delete all the messages for her, so her friend doesn’t have to see them ever again", why:"Deleting loses the evidence she needs for a report."}
+     {t:"Help her take screenshots showing the messages, the account and the dates", ok:true, why:"Good evidence shows what was said, who said it and when. If Ana’s friend keeps it safe, she can use it in a report."},
+     {t:"Reply to the harasser from Ana’s own account to warn them", why:"A reply can make things worse. It helps more to save evidence and report the account."},
+     {t:"Share the messages in a group so more people can report them", why:"If Ana shares the messages, more people see them, and that hurts her friend more. Save the evidence, but don’t pass it around."},
+     {t:"Delete all the messages for her, so her friend doesn’t have to see them ever again", why:"If Ana deletes the messages, her friend loses the evidence for a report."}
    ]},
    {id:"t1u5-q46", lesson:"t1u5-l1", level:2, q:"Hiro still has an account on a forum he last used in 2015. Why does closing it help his privacy?", options:[
-     {t:"The forum still holds his details, which could leak if it is hacked", ok:true, why:"Old accounts keep his name, email and password. Closing them makes his footprint smaller."},
-     {t:"Closing it removes his name from search engines at once", why:"Search results can take time to update, and copies may exist elsewhere."},
-     {t:"Closing it deletes every copy of what he posted, everywhere online, at once", why:"Posts may already have been copied or archived elsewhere."},
-     {t:"Forums sell old accounts after five years by law", why:"There’s no such law. The risk is that the details are still stored."}
+     {t:"The forum still holds his details, which could leak if it is hacked", ok:true, why:"The forum still has Hiro’s name, email and password. If he closes the account, his footprint gets smaller."},
+     {t:"Closing it removes his name from search engines at once", why:"Search results can take time to update, and there may be copies elsewhere."},
+     {t:"Closing it deletes every copy of what he posted, everywhere online, at once", why:"Other sites may already have copied or archived his posts."},
+     {t:"Forums sell old accounts after five years by law", why:"There’s no such law. The risk is that the forum still stores his details."}
    ]},
    {id:"t1u5-q47", lesson:"t1u5-l6", level:2, q:"Esi wants stores to stop learning when she opens their marketing emails. Which setting helps most?", options:[
-     {t:"Make her email app ask before showing images from outside the email", ok:true, why:"Tracking pixels report back only when the image loads. If images don’t load, the pixel can’t report."},
-     {t:"Block third-party cookies in her browser", why:"The pixel loads in her email app, so a browser cookie setting doesn’t stop it."},
-     {t:"Delete her phone’s advertising ID", why:"That stops apps linking ad activity. It doesn’t stop an image in an email loading."},
-     {t:"Read her email in a private window", why:"The image still loads in a private window, and the store still learns that the email was opened."}
+     {t:"Make her email app ask before showing images from outside the email", ok:true, why:"A tracking pixel only reports back when its image loads. If the images don’t load, the store doesn’t find out."},
+     {t:"Block third-party cookies in her browser", why:"The pixel loads in Esi’s email app, so a cookie setting in her browser doesn’t stop it."},
+     {t:"Delete her phone’s advertising ID", why:"Without the advertising ID, apps can’t use it to link her ad activity. An image in an email still loads."},
+     {t:"Read her email in a private window", why:"The image still loads in a private window, so the store still learns that Esi opened the email."}
    ]},
    {id:"t1u5-q48", lesson:"t1u5-l6", level:1, q:"A script sets a cookie with `max-age=0`. What happens to that cookie?", options:[
-     {t:"The browser deletes it straight away", ok:true, why:"`max-age` is how many seconds to keep the cookie. Zero means remove it now."},
-     {t:"The browser keeps it forever", why:"Zero seconds means the opposite: the browser removes it now."},
-     {t:"It is kept until the phone restarts", why:"The browser removes it at once, without waiting for a restart."},
-     {t:"It is sent to every website you visit", why:"Cookies go back only to the site that set them. And this one is deleted at once."}
+     {t:"The browser deletes it straight away", ok:true, why:"`max-age` says how many seconds the browser keeps the cookie. With 0, the browser removes it now."},
+     {t:"The browser keeps it forever", why:"`max-age` counts seconds, so 0 means that the cookie isn’t kept at all."},
+     {t:"It is kept until the phone restarts", why:"The browser doesn’t wait for a restart. It removes the cookie right away."},
+     {t:"It is sent to every website you visit", why:"Cookies only go back to the site that set them, and this one is deleted right away."}
    ]},
    {id:"t1u5-q49", lesson:"t1u5-l6", level:1, q:"Which job is a typical use of a first-party cookie?", options:[
-     {t:"Keeping you signed in on the site you are using", ok:true, why:"First-party cookies belong to the site in the address bar and do jobs like sign-ins and carts."},
-     {t:"Letting an ad network recognize you on thousands of sites", why:"That is what a third-party cookie does."},
-     {t:"Reading your screen size and language", why:"That is fingerprinting, done by a script. It stores nothing."},
-     {t:"Reporting that you opened a marketing email", why:"That is a tracking pixel."}
+     {t:"Keeping you signed in on the site you are using", ok:true, why:"First-party cookies belong to the site in the address bar. They remember things like your sign-in and your cart."},
+     {t:"Letting an ad network recognize you on thousands of sites", why:"An ad network uses a third-party cookie to recognize you on many sites."},
+     {t:"Reading your screen size and language", why:"A script reads details like these for fingerprinting, and it stores nothing on your device."},
+     {t:"Reporting that you opened a marketing email", why:"A tracking pixel in the email tells the store that you opened it."}
    ]},
    {id:"t1u5-q50", lesson:"t1u5-l7", level:2, q:"Kenji taps **Reject all** on a cookie banner. What happens to the cookies the site needs to work, such as his cart?", options:[
-     {t:"They are still used, so the site keeps working", ok:true, why:"Reject all refuses the optional cookies. Strictly necessary cookies stay."},
-     {t:"They are all deleted, so his cart stops working", why:"Necessary cookies aren’t part of the choice. The cart keeps working."},
-     {t:"The site closes his account", why:"Refusing optional cookies doesn’t affect his account."},
-     {t:"Nothing changes, because Reject all only hides the banner", why:"It records his choice, and the site should then not set optional cookies."}
+     {t:"They are still used, so the site keeps working", ok:true, why:"With Reject all, Kenji refuses the optional cookies. The strictly necessary ones stay."},
+     {t:"They are all deleted, so his cart stops working", why:"Necessary cookies aren’t part of the choice, so Kenji’s cart keeps working."},
+     {t:"The site closes his account", why:"Kenji can refuse optional cookies without any effect on his account."},
+     {t:"Nothing changes, because Reject all only hides the banner", why:"The site saves Kenji’s choice, and after that it should not set any optional cookies."}
    ]},
    {id:"t1u5-q51", lesson:"t1u5-l7", level:1, q:"Which browser blocks third-party cookies by default, with a setting called Prevent cross-site tracking?", options:[
-     {t:"Safari", ok:true, why:"Safari blocks third-party cookies by default. The switch is Prevent cross-site tracking."},
-     {t:"Chrome", why:"Chrome allows them in normal windows unless you change the setting."},
-     {t:"Edge", why:"Edge’s default, Balanced, blocks some known trackers, not all third-party cookies."},
-     {t:"Firefox", why:"Firefox limits them with separate cookie “jars”. The Safari setting has this name."}
+     {t:"Safari", ok:true, why:"Safari blocks third-party cookies by default, and its switch is called Prevent cross-site tracking."},
+     {t:"Chrome", why:"In normal windows, Chrome allows them unless you change the setting."},
+     {t:"Edge", why:"Edge’s default setting, Balanced, blocks some known trackers, but not all third-party cookies."},
+     {t:"Firefox", why:"Firefox limits these cookies with separate cookie “jars”. The setting with this name is in another browser."}
    ]},
    {id:"t1u5-q52", lesson:"t1u5-l7", level:2, q:"In a private tab, Lucía opens a site she is normally signed in to. Why does it ask her to sign in?", options:[
-     {t:"The private tab starts without her cookies, so the site doesn’t know her", ok:true, why:"Her sign-in is kept in a cookie in her normal browser. The private tab starts with none."},
-     {t:"Private tabs block every cookie, even the site’s own, while they are open", why:"They accept cookies while open and forget them when closed."},
-     {t:"The site has deleted her account", why:"Her account is fine. Only her browser’s note (the cookie) is missing."},
-     {t:"Private tabs hide her visit from the site", why:"The site still sees the visit. It just has no cookie to tell it who she is."}
+     {t:"The private tab starts without her cookies, so the site doesn’t know her", ok:true, why:"Her sign-in is stored in a cookie in her normal browser, and the private tab starts without any cookies."},
+     {t:"Private tabs block every cookie, even the site’s own, while they are open", why:"Private tabs do accept cookies while they’re open. They forget them when you close them."},
+     {t:"The site has deleted her account", why:"Lucía’s account is fine. The private tab just doesn’t have the cookie that tells the site who she is."},
+     {t:"Private tabs hide her visit from the site", why:"The site still sees the visit. It just has no cookie that tells it who Lucía is."}
    ]},
    {id:"t1u5-q53", lesson:"t1u5-l7", level:3, q:"Sione blocks third-party cookies in Chrome. Which tracking can still work on him?", options:[
-     {t:"Fingerprinting, and anything he does while signed in", ok:true, why:"Blocking third-party cookies closes one door. Fingerprinting needs no cookies, and signing in identifies him."},
-     {t:"None: blocking them stops all tracking", why:"Pixels, fingerprinting and sign-ins still work."},
-     {t:"Only third-party cookies in Incognito windows", why:"Incognito blocks third-party cookies too."},
-     {t:"Only tracking by the sites he has never visited", why:"Sites he visits and signs in to can track him most easily."}
+     {t:"Fingerprinting, and anything he does while signed in", ok:true, why:"Fingerprinting works without cookies, and when Sione signs in, the site knows who he is."},
+     {t:"None: blocking them stops all tracking", why:"Pixels, fingerprinting and sign-ins still work without third-party cookies."},
+     {t:"Only third-party cookies in Incognito windows", why:"Incognito windows block third-party cookies too."},
+     {t:"Only tracking by the sites he has never visited", why:"It’s the other way around. The sites that Sione visits and signs in to can track him most easily."}
    ]},
    {id:"t1u5-q54", lesson:"t1u5-l2", level:2, q:"Amara pauses YouTube History in her Google Account. What happens to the videos she watched last year?", options:[
-     {t:"They stay in her history until she deletes them or auto-delete removes them", ok:true, why:"Pausing stops new saving. Old activity stays until it is deleted."},
-     {t:"They are deleted at once", why:"Deleting is a separate choice from pausing."},
-     {t:"They are moved to her phone", why:"Pausing doesn’t move anything. The history stays in her account."},
+     {t:"They stay in her history until she deletes them or auto-delete removes them", ok:true, why:"Pausing only stops YouTube from saving new videos. The old ones stay until they’re deleted."},
+     {t:"They are deleted at once", why:"Pausing doesn’t delete anything. Amara has to do that separately."},
+     {t:"They are moved to her phone", why:"Pausing doesn’t move anything. The history stays in Amara’s account."},
      {t:"They become visible to other people", why:"Pausing doesn’t change who can see her history."}
    ]},
    {id:"t1u5-q55", lesson:"t1u5-l2", level:2, q:"Kenji wants only people who have his number to see his WhatsApp profile photo. Which choice fits?", options:[
-     {t:"My contacts", ok:true, why:"Only people in his contacts can see it. Strangers can’t."},
-     {t:"Everyone", why:"Anyone who gets his number, including strangers, could see it."},
-     {t:"Nobody", why:"Then his contacts couldn’t see it either."},
-     {t:"Turn on a private window", why:"A private window is a browser feature. It has nothing to do with WhatsApp’s audience settings."}
+     {t:"My contacts", ok:true, why:"With this choice, only people in Kenji’s contacts can see the photo. Strangers can’t."},
+     {t:"Everyone", why:"Then anyone who gets his number could see the photo, including strangers."},
+     {t:"Nobody", why:"With Nobody, Kenji’s contacts couldn’t see the photo either."},
+     {t:"Turn on a private window", why:"A private window is a browser feature. It doesn’t change who can see things in WhatsApp."}
    ]},
    {id:"t1u5-q56", lesson:"t1u5-l2", level:2, q:"Before pasting text into an AI chat assistant, what should Priya remove?", options:[
-     {t:"Her bank account number and her friend’s home address", ok:true, why:"What you type is sent to the company that runs the assistant. Account numbers and other people’s details don’t belong there."},
-     {t:"The question she wants answered", why:"The assistant needs the question to help."},
-     {t:"The tone she wants, such as friendly and short", why:"Instructions about tone are useful and not personal."},
+     {t:"Her bank account number and her friend’s home address", ok:true, why:"Everything Priya types goes to the company that runs the assistant. She shouldn’t send it account numbers or other people’s details."},
+     {t:"The question she wants answered", why:"The assistant can’t help Priya without her question."},
+     {t:"The tone she wants, such as friendly and short", why:"It’s useful to tell the assistant which tone you want, and it isn’t personal information."},
      {t:"The general topic, such as “a birthday message”", why:"The topic isn’t personal data, and the assistant needs it."}
    ]},
    {id:"t1u5-q57", lesson:"t1u5-l8", level:2, q:"Hana’s camera app has location permission. She uploads the original photo file of her garden to a forum that keeps files unchanged. What can other people find?", options:[
-     {t:"The GPS position in the file, which points to her home", ok:true, why:"The original file keeps its location metadata, and anyone who downloads it can map it."},
-     {t:"Nothing, because forums always remove metadata", why:"Some sites remove it, but this forum keeps files unchanged."},
-     {t:"Only the date, not the place", why:"The camera had location permission, so the GPS position is stored too."},
-     {t:"Her phone number", why:"Photo metadata doesn’t include your phone number."}
+     {t:"The GPS position in the file, which points to her home", ok:true, why:"The original file still has its location data. Anyone who downloads it can find the spot on a map."},
+     {t:"Nothing, because forums always remove metadata", why:"Some sites remove metadata, but this forum keeps files unchanged."},
+     {t:"Only the date, not the place", why:"The camera app had location permission, so it stored the place too."},
+     {t:"Her phone number", why:"A photo’s metadata doesn’t include your phone number."}
    ]},
    {id:"t1u5-q58", lesson:"t1u5-l3", level:1, q:"What is a data-protection authority?", options:[
-     {t:"The public office that enforces the data-protection law and takes complaints", ok:true, why:"It answers the public’s questions and acts when organizations ignore people’s rights."},
-     {t:"The person inside a company who answers data questions", why:"That is a Data Protection Officer (DPO)."},
-     {t:"A company that sells reports about people", why:"That is a data broker."},
+     {t:"The public office that enforces the data-protection law and takes complaints", ok:true, why:"The authority answers questions from the public. It also acts when organizations ignore people’s rights."},
+     {t:"The person inside a company who answers data questions", why:"The person inside a company is called a Data Protection Officer (DPO)."},
+     {t:"A company that sells reports about people", why:"A company that sells reports about people is a data broker."},
      {t:"A court that hears only criminal cases", why:"The authority isn’t a criminal court. It enforces the data-protection law."}
    ]},
    {id:"t1u5-q59", lesson:"t1u5-l9", level:2, q:"Ana downloaded her data with a download tool. Why might she still write a data access request?", options:[
-     {t:"Download tools may leave out guesses about her and who got her data", ok:true, why:"A written request can ask for those too: why the data is used, who got it and where it came from."},
-     {t:"Download tools are illegal in some countries", why:"They aren’t illegal. They just may not include everything."},
-     {t:"A written request is the only way to get a free copy", why:"Download tools are free too."},
-     {t:"Download tools delete the data from the company after it is downloaded", why:"Downloading gives a copy and deletes nothing."}
+     {t:"Download tools may leave out guesses about her and who got her data", ok:true, why:"In a written request, Ana can ask for those guesses too. She can also ask why her data is used, who got it and where it came from."},
+     {t:"Download tools are illegal in some countries", why:"Download tools aren’t illegal. They just may not include everything."},
+     {t:"A written request is the only way to get a free copy", why:"Download tools give Ana a free copy too."},
+     {t:"Download tools delete the data from the company after it is downloaded", why:"Downloading gives Ana a copy. The company still has the data."}
    ]},
    {id:"t1u5-q60", lesson:"t1u5-l9", level:2, q:"Tomás writes a data access request. Which detail must he include so the organization can find his data?", options:[
-     {t:"His name and his account email or customer number", ok:true, why:"Enough detail to find him is all that’s needed."},
-     {t:"His reason for wanting the data", why:"No reason is needed, and the organization shouldn’t ask for one."},
-     {t:"A copy of his passport, sent before they ask", why:"Send ID only if they ask, through their official channel, and only as much as needed."},
-     {t:"The name of his lawyer", why:"No lawyer is needed to use your own rights."}
+     {t:"His name and his account email or customer number", ok:true, why:"The organization only needs enough details to find Tomás in its records."},
+     {t:"His reason for wanting the data", why:"Tomás doesn’t have to give a reason, and the organization shouldn’t ask for one."},
+     {t:"A copy of his passport, sent before they ask", why:"Tomás should send ID only if they ask, through their official channel, and only as much as they need."},
+     {t:"The name of his lawyer", why:"Tomás can use his rights without a lawyer."}
    ]},
    {id:"t1u5-q61", lesson:"t1u5-l4", level:2, q:"Kenji downloads a photo from a free stock photo site for his store’s website. What should he check?", options:[
-     {t:"That site’s own license page, because stock sites set their own rules", ok:true, why:"Many stock sites use their own license, not Creative Commons. It says what business use and credit it needs."},
-     {t:"Nothing: free stock photos are in the public domain", why:"Free to download isn’t public domain. The photos are licensed under the site’s rules."},
-     {t:"Only whether it shows a © symbol", why:"Copyright is automatic. A missing symbol tells him nothing."},
-     {t:"Whether it has a Creative Commons badge, because all stock sites use CC", why:"Many stock sites use their own licenses instead."}
+     {t:"That site’s own license page, because stock sites set their own rules", ok:true, why:"Many stock sites have their own license, not a Creative Commons one. It tells Kenji whether his store may use the photo and whether he has to give credit."},
+     {t:"Nothing: free stock photos are in the public domain", why:"A free photo isn’t automatically in the public domain. It’s licensed under the site’s own rules."},
+     {t:"Only whether it shows a © symbol", why:"Copyright is automatic, so a missing © symbol tells Kenji nothing."},
+     {t:"Whether it has a Creative Commons badge, because all stock sites use CC", why:"Not all stock sites use Creative Commons. Many have their own licenses."}
    ]},
    {id:"t1u5-q62", lesson:"t1u5-l4", level:2, q:"Lucía makes an image by typing one short prompt into an AI tool. What did the US Copyright Office say in January 2025 about material like this?", options:[
-     {t:"Purely AI-made material isn’t protected; prompts alone don’t make her the author", ok:true, why:"Only enough human creative input can be protected. Her own creative changes could be."},
-     {t:"Whoever types the prompt owns full copyright in the image the tool makes for them", why:"The Office said prompts alone aren’t enough for authorship."},
-     {t:"It is protected once she adds a © symbol", why:"A symbol never creates copyright. Protection depends on human authorship."},
-     {t:"It is protected only if she uses it commercially", why:"How she uses it doesn’t decide whether it is protected."}
+     {t:"Purely AI-made material isn’t protected; prompts alone don’t make her the author", ok:true, why:"Only what a person creates can be protected. If Lucía makes enough creative changes to the image herself, those could be."},
+     {t:"Whoever types the prompt owns full copyright in the image the tool makes for them", why:"The Office said that prompts alone aren’t enough to make someone the author."},
+     {t:"It is protected once she adds a © symbol", why:"A © symbol never creates copyright. Protection depends on having a human author."},
+     {t:"It is protected only if she uses it commercially", why:"The way Lucía uses the image doesn’t decide whether it’s protected."}
    ]},
    {id:"t1u5-q63", lesson:"t1u5-l4", level:2, q:"Amir copies a poem by a poet who died in 1850 into his essay, as if he wrote it himself. Which is true?", options:[
-     {t:"It is plagiarism, even though no copyright is broken", ok:true, why:"The poem is public domain, so copyright isn’t the problem. Presenting it as his own is dishonest."},
-     {t:"It breaks copyright, because all poems are protected", why:"Copyright on this poem ended long ago."},
-     {t:"It is fine, because the poem is in the public domain", why:"Public domain means no permission is needed, but he must still say who wrote it."},
-     {t:"It breaks copyright only if he publishes the essay online", why:"Copyright isn’t the issue here. Plagiarism is, wherever he hands it in."}
+     {t:"It is plagiarism, even though no copyright is broken", ok:true, why:"The poem is in the public domain, so copyright isn’t the problem. But Amir presents it as his own, and that’s dishonest."},
+     {t:"It breaks copyright, because all poems are protected", why:"The copyright on this poem ended long ago."},
+     {t:"It is fine, because the poem is in the public domain", why:"Amir doesn’t need permission for a poem in the public domain, but he must still say who wrote it."},
+     {t:"It breaks copyright only if he publishes the essay online", why:"The copyright on this poem ended long ago, so it doesn’t matter whether he publishes the essay. The problem is plagiarism, wherever he hands it in."}
    ]},
    {id:"t1u5-q64", lesson:"t1u5-l5", level:2, q:"Dmitri’s app timer for a video app runs out, and his phone offers to ignore the limit for today. What is the timer for?", options:[
-     {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"Timers for adults are gentle reminders, not locks. The point is a moment to choose."},
-     {t:"A lock that only a parent can open", why:"That is how parent-managed controls work, not an adult’s own app timer."},
-     {t:"A punishment for using the app too much", why:"The lesson treats timers as reminders you chose, not punishments."},
-     {t:"A way to make the app show fewer ads", why:"Timers limit time in the app. They don’t change the ads."}
+     {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"A timer for adults is a gentle reminder, not a lock. It gives Dmitri a moment to choose."},
+     {t:"A lock that only a parent can open", why:"Controls that a parent manages can work like that, but Dmitri set this timer for himself."},
+     {t:"A punishment for using the app too much", why:"The lesson describes a timer as a reminder that you chose for yourself. It isn’t a punishment."},
+     {t:"A way to make the app show fewer ads", why:"A timer limits your time in the app. It doesn’t change the ads."}
    ]},
    {id:"t1u5-q65", lesson:"t1u5-l11", level:2, q:"Someone makes a fake profile with Mei’s name and photos, and messages her friends asking for money. What should she do?", options:[
-     {t:"Save screenshots, report it as impersonation, and warn her friends", ok:true, why:"Evidence supports the report, the platform can remove the fake profile, and warning friends protects them."},
-     {t:"Message the fake profile and ask them to stop, then wait to see what happens", why:"Contacting the person rarely helps and gives them attention. Report instead."},
-     {t:"Delete her own real account", why:"That doesn’t remove the fake profile, and she may lose evidence."},
-     {t:"Pay a small amount so they go away", why:"Paying doesn’t stop impersonation and may lead to more demands."}
+     {t:"Save screenshots, report it as impersonation, and warn her friends", ok:true, why:"The screenshots support Mei’s report, and the platform can remove the fake profile. Her warning protects her friends."},
+     {t:"Message the fake profile and ask them to stop, then wait to see what happens", why:"Contacting the person rarely helps, and it gives them attention. Mei should report the profile instead."},
+     {t:"Delete her own real account", why:"The fake profile would still be there, and Mei might lose evidence."},
+     {t:"Pay a small amount so they go away", why:"Paying doesn’t stop someone from using her name, and it may lead to more demands."}
    ]},
    {id:"t1u5-q66", lesson:"t1u5-l11", level:1, q:"Which of these is sextortion?", options:[
-     {t:"Someone threatens to send intimate images to your family unless you pay", ok:true, why:"Sextortion is blackmail with intimate images, real or fake."},
-     {t:"A store pressures you to pay with a countdown timer that keeps restarting", why:"That is false urgency, a dark pattern."},
-     {t:"Someone posts your home address after an argument", why:"That is doxxing."},
-     {t:"A fake profile uses your photos and name", why:"That is impersonation."}
+     {t:"Someone threatens to send intimate images to your family unless you pay", ok:true, why:"Sextortion is blackmail with intimate images. The images can be real or fake."},
+     {t:"A store pressures you to pay with a countdown timer that keeps restarting", why:"A countdown that keeps restarting is false urgency, which is a dark pattern."},
+     {t:"Someone posts your home address after an argument", why:"Publishing someone’s home address like this is doxxing."},
+     {t:"A fake profile uses your photos and name", why:"Using someone else’s name and photos is impersonation."}
    ]}
   ]
 });

@@ -85,44 +85,44 @@ ICA.addUnit({
       {t:"the old bridge", b:0, why:"The head is the noun *bridge*."},
       {t:"after the meeting", b:4, why:"The head is the preposition *after*. The noun phrase *the meeting* is inside it."},
       {t:"extremely tired", b:2, why:"The head is the adjective *tired*. It can follow *be*: *She is extremely tired.*"},
-      {t:"quite slowly", b:3, why:"The head is the adverb *slowly*. *Quite* is a dependent that changes how slowly."},
+      {t:"quite slowly", b:3, why:"The head is the adverb *slowly*. *Quite* is a dependent that tells you how slowly."},
       {t:"gave her a book", b:1, why:"The head is the verb *gave*. The other words are its objects."},
       {t:"a box of chocolates", b:0, why:"The head is the noun *box*. *Of chocolates* is a dependent."},
-      {t:"in the garden", b:4, why:"The head is *in*. A preposition phrase is a preposition plus a noun phrase."},
-      {t:"very proud of her son", b:2, why:"The head is *proud*. *Of her son* is the thing that the pride is about."}
+      {t:"in the garden", b:4, why:"The head is the preposition *in*. A preposition phrase is a preposition plus a noun phrase."},
+      {t:"very proud of her son", b:2, why:"The head is *proud*. *Of her son* tells you who she is proud of."}
     ]},
     M("e5u6-l1-x2","What is the head of the noun phrase *the new key to the front doors*?",1,[
-      ["*new*","*New* is an adjective that describes the head. You can remove it and the phrase still works."],
-      ["*key*","Right. The phrase is a kind of key. The verb agrees with *key* (*The new key to the front doors is lost*), and you can reduce the phrase to *the key*."],
-      ["*doors*","It is closest to the verb, but it belongs to the dependent *to the front doors*. The phrase is not about the doors."],
-      ["*the*","*The* is a determiner. It starts the phrase but does not decide its type."]
+      ["*new*","*New* is an adjective that describes the head. You can take it out and the phrase still works."],
+      ["*key*","The phrase names a kind of key. The verb agrees with *key* (*The new key to the front doors is lost*), and you can shorten the phrase to *the key*."],
+      ["*doors*","*Doors* comes last in the phrase, but it belongs to the dependent *to the front doors*. The phrase isn’t about the doors."],
+      ["*the*","*The* is a determiner. It starts the phrase, but it doesn’t decide what type of phrase it is."]
     ]),
     {id:"e5u6-l1-x3", type:"match", q:"Match each phrase to its head.", pairs:[
       ["the tall man in the old hat","man","The noun *man* decides the type. *Tall* and *in the old hat* are dependents."],
       ["very proud of her son","proud","*Proud* is the adjective. It follows *be*, so the whole phrase is an adjective phrase."],
       ["in the old house","in","A preposition phrase has a preposition as its head. The noun phrase *the old house* is inside it."],
-      ["quite slowly","slowly","The adverb is the head. *Quite* only changes its degree."],
+      ["quite slowly","slowly","The head is the adverb *slowly*. *Quite* only tells you how slowly."],
       ["waiting for the bus","waiting","The main verb is the head of the verb phrase. *For the bus* depends on it."]
     ]},
     {id:"e5u6-l1-x4", type:"spot", q:"Tap each word that is the **head of a noun phrase**.", ask:"is the head of a noun phrase", parts:[
-      "The new ", {t:"teacher", flag:true, why:"The head of *the new teacher from Kenya*. The phrase is about a teacher."}, " from ", {t:"Kenya", flag:true, why:"A noun phrase of one word, inside the preposition phrase *from Kenya*. It is its own head."}, " gave the ", {t:"students", flag:true, why:"The head of *the students*, the indirect object."}, " a long ", {t:"list", flag:true, why:"The head of *a long list of rules*. The phrase is a kind of list."}, " of ", {t:"rules", flag:true, why:"The head of the small noun phrase *rules*, inside *of rules*."}, ". ", {t:"She", flag:true, why:"A pronoun is a noun phrase of one word, so it is its own head."}, " ", {t:"read", flag:false, why:"The head of a verb phrase, not a noun phrase."}, " ", {t:"them", flag:true, why:"A pronoun is a noun phrase of one word, so it is its own head."}, " ", {t:"quickly", flag:false, why:"An adverb. It is the head of an adverb phrase."}, "."
+      "The new ", {t:"teacher", flag:true, why:"*Teacher* is the head of *the new teacher from Kenya*, because the phrase is about a teacher."}, " from ", {t:"Kenya", flag:true, why:"*Kenya* is a noun phrase of one word, so it is its own head. It is inside the preposition phrase *from Kenya*."}, " gave the ", {t:"students", flag:true, why:"*Students* is the head of *the students*, which is the indirect object."}, " a long ", {t:"list", flag:true, why:"*List* is the head of *a long list of rules*. The phrase is about a kind of list."}, " of ", {t:"rules", flag:true, why:"*Rules* is a small noun phrase of one word inside *of rules*, so it is its own head."}, ". ", {t:"She", flag:true, why:"*She* is a pronoun. A pronoun is a noun phrase of one word, so it is its own head."}, " ", {t:"read", flag:false, why:"*Read* is the head of a verb phrase, not of a noun phrase."}, " ", {t:"them", flag:true, why:"*Them* is a pronoun. A pronoun is a noun phrase of one word, so it is its own head."}, " ", {t:"quickly", flag:false, why:"*Quickly* is an adverb, so it is the head of an adverb phrase."}, "."
     ]},
     {id:"e5u6-l1-x5", type:"number", q:"How many **preposition phrases** are in this sentence? “The woman in the red coat waited for the bus near the station.”", answer:3, tol:0, unit:"preposition phrases", why:"The three preposition phrases are *in the red coat*, *for the bus* and *near the station*. Each one has a preposition as its head and a noun phrase inside it.", wrongs:[
-      {v:2, tol:0, why:"This misses one phrase. *In the red coat* is easy to forget because it is inside the subject noun phrase. A preposition phrase can be inside another phrase."},
-      {v:6, tol:0, why:"This also counts the noun phrases inside each preposition phrase (*the red coat, the bus, the station*). Those are noun phrases, even though they are inside preposition phrases."}
+      {v:2, tol:0, why:"You missed one phrase. *In the red coat* is easy to forget because it is inside the subject noun phrase. A preposition phrase can be inside another phrase."},
+      {v:6, tol:0, why:"You also counted the noun phrases inside each preposition phrase (*the red coat, the bus, the station*). They are still noun phrases, even though they are inside preposition phrases."}
     ], hint2:"Find each preposition (*in, for, near*). Each one starts one preposition phrase."},
     {id:"e5u6-l1-x6", type:"order", q:"Put these steps in a sensible order for finding the head of a phrase.", items:[
       {t:"Decide where the phrase starts and stops, using the answer test or the pronoun test.", why:"You need to know what the phrase is before you look for its head."},
       {t:"Ask what kind of phrase it behaves like: can it follow *be* (adjective), can *she* or *it* take its place (noun), can it follow *will* in its base form (verb)?", why:"The type of the phrase points to the class of the head."},
-      {t:"For a noun, adjective or adverb phrase, cut the dependents one at a time and keep what still works.", why:"The omission test removes the dependents. It works best for these phrase types."},
+      {t:"For a noun, adjective or adverb phrase, cut the dependents one at a time and keep what still works.", why:"The omission test removes the dependents one by one. It works best for these phrase types."},
       {t:"Find the word you cannot remove: that is the head.", why:"Everything else could go, so this word is the head."},
-      {t:"For a noun phrase, check that the verb agrees with this word.", why:"Agreement confirms the head and catches the nearest-noun error."}
+      {t:"For a noun phrase, check that the verb agrees with this word.", why:"If the verb agrees with your word, you have found the head. This check also catches the nearest-noun error."}
     ]},
     M("e5u6-l1-x7","Priya writes: “The results of the survey is surprising.” What is the best correction and reason?",2,[
-      ["*The results of the survey are surprising*, because *survey* is plural.","*Survey* is singular here. The verb does not agree with it."],
-      ["No change. The verb should agree with the noun nearest to it.","That is a common habit in speech, but the rule uses the head, not the nearest noun."],
-      ["*The results of the survey are surprising*, because the head, *results*, is plural.","Right. The head decides agreement. *Of the survey* is a dependent."],
-      ["*The result of the survey is surprising*, because a subject with *of* can only be singular.","This changes the meaning. The writer meant several results, and the plural head is correct."]
+      ["*The results of the survey are surprising*, because *survey* is plural.","*Survey* is singular here, and the verb doesn’t agree with it anyway."],
+      ["No change. The verb should agree with the noun nearest to it.","People often do this when they speak, but the rule uses the head of the phrase, not the nearest noun."],
+      ["*The results of the survey are surprising*, because the head, *results*, is plural.","The verb agrees with the head, *results*. *Of the survey* is only a dependent."],
+      ["*The result of the survey is surprising*, because a subject with *of* can only be singular.","This correction changes the meaning. Priya meant several results, so she needs the plural head."]
     ]),
     {id:"e5u6-l1-x8", type:"explain", q:"Hana, a learner of English, writes: “The box of chocolates are open.” She asks: “Chocolates is plural and it is next to the verb. Why is *are* wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say which word is the head and what the head does to the verb.", model:"The verb agrees with the head of the subject, not with the nearest noun. In *the box of chocolates*, the head is *box*, because the phrase is about a box. *Of chocolates* is a dependent that describes what is in the box. *Box* is singular, so the verb is *is*: *The box of chocolates is open.* A quick test is to remove the dependent: *The box is open* sounds right, and *The box are open* does not.", points:["Says that the verb agrees with the head of the subject, not the nearest noun", "Names *box* as the head and *of chocolates* as a dependent", "Uses the omission test or gives the corrected sentence", "Keeps the tone kind and simple"]}
    ],
@@ -215,51 +215,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u6-l2-x1", type:"sort", q:"Sort each **marked part** by its job in the clause.", buckets:["Subject","Object","Complement","Adverbial"], items:[
-      {t:"“[The new teacher] smiled.”", b:0, why:"It comes before the verb, and you can replace it with *she* or *he*. Subject."},
-      {t:"“She bought [a red scarf].”", b:1, why:"It names the thing bought, and it could become the subject of a passive (*A red scarf was bought*). Object."},
-      {t:"“The soup tastes [delicious].”", b:2, why:"It describes the subject after the linking verb *tastes*. Subject complement."},
-      {t:"“We met [at the station].”", b:3, why:"It says where, and it is a preposition phrase. Adverbial."},
-      {t:"“[Heavy rain] closed the road.”", b:0, why:"It comes before the verb, and the verb agrees with it in the present: *Heavy rain closes the road.* Subject."},
-      {t:"“Mei called [her mother].”", b:1, why:"A different person from the subject, and it has a passive: *Her mother was called.* Object."},
-      {t:"“He became [a nurse].”", b:2, why:"It identifies the subject, *he*, after the linking verb *became*. No passive. Subject complement."},
-      {t:"“She works [every Saturday].”", b:3, why:"A noun phrase that says when. Adverbial: form and function are different."}
+      {t:"“[The new teacher] smiled.”", b:0, why:"The subject comes before the verb here, and you can replace it with *she* or *he*."},
+      {t:"“She bought [a red scarf].”", b:1, why:"The scarf is the thing she bought, and it could become the subject of a passive (*A red scarf was bought*), so it is the object."},
+      {t:"“The soup tastes [delicious].”", b:2, why:"*Delicious* describes the subject after the linking verb *tastes*, so it is a subject complement."},
+      {t:"“We met [at the station].”", b:3, why:"The preposition phrase says where they met, so it is an adverbial."},
+      {t:"“[Heavy rain] closed the road.”", b:0, why:"*Heavy rain* comes before the verb, and in the present the verb agrees with it: *Heavy rain closes the road.* It is the subject."},
+      {t:"“Mei called [her mother].”", b:1, why:"Her mother is a different person from the subject, and a passive is possible: *Her mother was called.* So this is the object."},
+      {t:"“He became [a nurse].”", b:2, why:"*A nurse* tells you what the subject, *he*, is after the linking verb *became*. You can’t make a passive, so it is a subject complement."},
+      {t:"“She works [every Saturday].”", b:3, why:"*Every Saturday* is a noun phrase in form, but it says when she works. Its function is adverbial."}
     ]},
     {id:"e5u6-l2-x2", type:"sort", q:"Name the clause pattern of each sentence.", buckets:["SV","SVO","SVC","SVA","SVOO","SVOC","SVOA"], items:[
-      {t:"The guests laughed.", b:0, why:"A subject and a verb, nothing required after the verb. SV."},
-      {t:"Kenji painted the fence.", b:1, why:"One object. SVO."},
-      {t:"The soup smelled strange.", b:2, why:"*Smelled* is a linking verb here, and *strange* describes the soup. SVC."},
-      {t:"The keys are in my bag.", b:3, why:"The preposition phrase is required: *The keys are* is incomplete. SVA."},
-      {t:"Lucía bought her brother a ticket.", b:4, why:"Two objects: the receiver and the thing bought. SVOO."},
-      {t:"The long walk made everyone tired.", b:5, why:"*Everyone* is the object, and *tired* describes it. SVOC."},
-      {t:"Dmitri hung his coat on the hook.", b:6, why:"An object and a required adverbial of place. SVOA."}
+      {t:"The guests laughed.", b:0, why:"The sentence has only a subject and a verb, and *laughed* needs nothing after it. The pattern is SV."},
+      {t:"Kenji painted the fence.", b:1, why:"*The fence* is the only object, so the pattern is SVO."},
+      {t:"The soup smelled strange.", b:2, why:"*Smelled* is a linking verb here, and *strange* describes the soup, so the pattern is SVC."},
+      {t:"The keys are in my bag.", b:3, why:"The verb needs the preposition phrase, because *The keys are* is incomplete. The pattern is SVA."},
+      {t:"Lucía bought her brother a ticket.", b:4, why:"There are two objects: her brother receives something, and the ticket is the thing she bought. The pattern is SVOO."},
+      {t:"The long walk made everyone tired.", b:5, why:"*Everyone* is the object, and *tired* describes it, so the pattern is SVOC."},
+      {t:"Dmitri hung his coat on the hook.", b:6, why:"*His coat* is the object, and *hung* also needs an adverbial that says where. The pattern is SVOA."}
     ]},
     M("e5u6-l2-x3","Compare *Mei hired a doctor* and *Mei became a doctor*. Which statement is correct?",2,[
-      ["Both sentences are SVO, because both have a noun phrase after the verb.","The form is the same, but the function is different. A noun phrase after a verb can be an object or a complement."],
-      ["Both sentences are SVC, because *doctor* describes *Mei* in both.","In the first sentence the doctor is a different person from Mei."],
-      ["The first is SVO (it has a passive); the second is SVC (*a doctor* is Mei).","Right. The passive test (*A doctor was hired*) and the “same person?” test separate the two."],
-      ["The first is SVC and the second is SVO, because *became* takes a direct object.","This reverses them. *Hired* is a normal action verb and *became* is a linking verb."]
+      ["Both sentences are SVO, because both have a noun phrase after the verb.","Both verbs are followed by a noun phrase, but its function is different. A noun phrase after a verb can be an object or a complement."],
+      ["Both sentences are SVC, because *doctor* describes *Mei* in both.","In the first sentence, the doctor and Mei are two different people."],
+      ["The first is SVO (it has a passive); the second is SVC (*a doctor* is Mei).","You can use two tests here. You can make a passive from the first sentence (*A doctor was hired*), and in the second one Mei and the doctor are the same person."],
+      ["The first is SVC and the second is SVO, because *became* takes a direct object.","This answer has the two patterns the wrong way around. *Hired* is a normal action verb, and *became* is a linking verb."]
     ]),
     {id:"e5u6-l2-x4", type:"spot", q:"Tap each part that is an **adverbial**.", ask:"is an adverbial", parts:[
-      {t:"Last year", flag:true, why:"A noun phrase that says when. Adverbial."}, ", ", {t:"Yuki", flag:false, why:"The subject of *moved*."}, " ", {t:"moved", flag:false, why:"The verb."}, " ", {t:"to Osaka", flag:true, why:"A preposition phrase that says where. Adverbial."}, ", and ", {t:"now", flag:true, why:"An adverb that says when. Adverbial."}, " she ", {t:"works", flag:false, why:"The verb of the second clause."}, " ", {t:"at a hospital", flag:true, why:"A preposition phrase that says where. Adverbial."}, " ", {t:"on weekends", flag:true, why:"A preposition phrase that says when. Adverbial."}, "."
+      {t:"Last year", flag:true, why:"*Last year* is a noun phrase in form, but it says when, so it is an adverbial."}, ", ", {t:"Yuki", flag:false, why:"*Yuki* is the subject of *moved*."}, " ", {t:"moved", flag:false, why:"*Moved* is the verb of the first clause."}, " ", {t:"to Osaka", flag:true, why:"*To Osaka* is a preposition phrase that says where, so it is an adverbial."}, ", and ", {t:"now", flag:true, why:"*Now* is an adverb that says when, so it is an adverbial."}, " she ", {t:"works", flag:false, why:"*Works* is the verb of the second clause."}, " ", {t:"at a hospital", flag:true, why:"*At a hospital* is a preposition phrase that says where, so it is an adverbial."}, " ", {t:"on weekends", flag:true, why:"*On weekends* is a preposition phrase that says when, so it is an adverbial."}, "."
     ]},
     {id:"e5u6-l2-x5", type:"number", q:"How many **adverbials** are in this sentence? “Yesterday Mei slowly left the office at five.”", answer:3, tol:0, unit:"adverbials", why:"The adverbials are *yesterday*, *slowly* and *at five*. *The office* is the object of *left*. *Mei* is the subject.", wrongs:[
-      {v:2, tol:0, why:"This counts only the two single words. A preposition phrase such as *at five* is also an adverbial, because it says when."},
-      {v:4, tol:0, why:"This counts *the office* as an adverbial. It is a noun phrase, but it is the object of *left*: you can replace it with *it* (*Mei left it at five*)."}
+      {v:2, tol:0, why:"You counted only the two single words. A preposition phrase such as *at five* is also an adverbial, because it says when."},
+      {v:4, tol:0, why:"You counted *the office* as an adverbial. It is the object of *left*, because you can replace it with *it* (*Mei left it at five*)."}
     ], hint2:"Ask: which parts say when, how or where, and can be left out?"},
     {id:"e5u6-l2-x6", type:"order", q:"Put these steps in a sensible order for analyzing a clause.", items:[
-      {t:"Find the verb group.", why:"Everything else is described in relation to the verb."},
+      {t:"Find the verb group.", why:"Start with the verb, because you describe all the other parts in relation to it."},
       {t:"Find the subject: ask *who or what* before the verb and check agreement.", why:"The subject is the easiest element to find once you have the verb."},
-      {t:"Check whether the verb is a linking verb: if a word describes the subject, it is a complement.", why:"This separates complements from objects."},
+      {t:"Check whether the verb is a linking verb: if a word describes the subject, it is a complement.", why:"This check separates complements from objects."},
       {t:"Look for an object: try the passive test and the pronoun test with *him*, *her* or *them*.", why:"Do this after the linking-verb check so that you do not call a complement an object."},
-      {t:"Mark the rest as adverbials, and delete each one to see whether it is required.", why:"Required ones count in the pattern, and optional ones do not."}
+      {t:"Mark the rest as adverbials, and delete each one to see whether it is required.", why:"Required adverbials count in the pattern, and optional ones do not."}
     ]},
     {id:"e5u6-l2-x7", type:"match", q:"Match each sentence with *get* to its clause pattern.", pairs:[
-      ["Kenji got a new job.","SVO","One object: the job."],
+      ["Kenji got a new job.","SVO","Kenji got one thing, the job, so there is one object."],
       ["The kids got bored.","SVC","*Bored* describes the subject after the linking verb *got*."],
-      ["Can you get me some water?","SVOO","*Me* is the receiver and *some water* is the thing."],
+      ["Can you get me some water?","SVOO","*Me* is the person who receives something, and *some water* is the thing."],
       ["They got into the taxi.","SVA","The preposition phrase is required: *They got* is incomplete in this meaning."],
       ["She got the kids ready.","SVOC","*Ready* describes the object, *the kids*."],
-      ["I got the boxes into the van.","SVOA","An object and a required adverbial of place."]
+      ["I got the boxes into the van.","SVOA","*The boxes* is the object, and *into the van* is a required adverbial that says where."]
     ]},
     {id:"e5u6-l2-x8", type:"explain", q:"A student you tutor says: “My teacher said that the subject is the one who does the action. But in *The window broke*, the window did nothing. Is *window* really the subject?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what really defines a subject, and give two tests.", model:"Yes, *window* is the subject. The rule about the doer is a rough guide that fits many sentences, but a subject is defined by its position and by what it does to the verb. The subject agrees with the verb (*The window breaks*, but *The windows break*), it comes after the auxiliary in a question (*Did the window break?*), and it can be replaced by *it*. In *The window broke*, the window is the thing that changed. The same is true in the passive: *The window was broken by the wind*. The subject still does not do the action.", points:["Says that *window* is the subject", "Says that the doer idea is a rough guide and not the definition", "Gives at least two tests (agreement, question order, tag, pronoun)", "Gives a second sentence, such as the passive, to support the point"]}
    ],
@@ -354,44 +354,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u6-l3-x1", type:"sort", q:"Is *it* in each sentence a **dummy** subject or an ordinary (referential) *it*?", buckets:["Dummy it","Ordinary it"], items:[
-      {t:"“It’s raining.”", b:0, why:"No thing is raining. The word fills the subject position."},
+      {t:"“It’s raining.”", b:0, why:"No thing is raining. *It* only fills the subject position."},
       {t:"“I bought a phone. It was cheap.”", b:1, why:"*It* points back to *phone*."},
       {t:"“It takes two hours to get there.”", b:0, why:"The real subject is *to get there*, moved to the end. *It* has no meaning."},
       {t:"“It is important to sleep.”", b:0, why:"The real subject is *to sleep*. *It* is a dummy placed first."},
       {t:"“Where is my bag? It is under the chair.”", b:1, why:"*It* points back to *bag*."},
-      {t:"“It’s nearly midnight.”", b:0, why:"A time expression. *It* has no meaning."},
-      {t:"“The dog barked, and it ran away.”", b:1, why:"*It* is the dog."}
+      {t:"“It’s nearly midnight.”", b:0, why:"This is a time expression, and *it* has no meaning in it."},
+      {t:"“The dog barked, and it ran away.”", b:1, why:"*It* refers to the dog."}
     ]},
     M("e5u6-l3-x2","Why do we say *It’s raining* and not *Is raining*?",2,[
-      ["Because rain is a thing, and *it* is the name English gives it.","*It* is not the name of the rain. It has no meaning here."],
-      ["Because English spelling rules add *it* before weather verbs.","This is not about spelling. It is about sentence structure."],
-      ["Because a finite clause needs a subject, and *it* fills the place.","Right. The rule is structural. When there is no real subject, English uses a dummy *it*."],
-      ["Because *rain* is a verb, and every verb must have *it* before it.","The verb *rain* does not need *it* by its meaning. The rule applies to all finite clauses."]
+      ["Because rain is a thing, and *it* is the name English gives it.","*It* isn’t a name for the rain. The word has no meaning here."],
+      ["Because English spelling rules add *it* before weather verbs.","Spelling has nothing to do with this. The reason is the structure of the sentence."],
+      ["Because a finite clause needs a subject, and *it* fills the place.","English needs a subject in a finite clause, even when there’s no real one. In that case, we use a dummy *it*."],
+      ["Because *rain* is a verb, and every verb must have *it* before it.","The meaning of *rain* doesn’t call for *it*. The rule is about all finite clauses, whatever the verb is."]
     ]),
     {id:"e5u6-l3-x3", type:"spot", q:"Kaito, a first-year undergraduate in information engineering, writes to a friend about his day. Tap each part that needs a subject in a normal written sentence. (A fixed friendly phrase may drop *I*.)", ask:"needs a subject", parts:[
-      "“Yesterday I went to the library. ", {t:"Is very quiet there", flag:true, why:"It needs a dummy subject: *It is very quiet there.*"}, ". I studied for three hours. At six, ", {t:"started raining", flag:true, why:"It needs a subject: *it started raining*."}, ", but ", {t:"there was a bus at ten past six", flag:false, why:"Correct. *There was* is the right way to say that a bus existed at that time."}, ". ", {t:"Hope you are well", flag:false, why:"Dropping *I* is acceptable in a friendly message. *Hope you are well* is a fixed informal pattern."}, ".”"
+      "“Yesterday I went to the library. ", {t:"Is very quiet there", flag:true, why:"This part needs a dummy subject: *It is very quiet there.*"}, ". I studied for three hours. At six, ", {t:"started raining", flag:true, why:"This part needs a subject: *it started raining*."}, ", but ", {t:"there was a bus at ten past six", flag:false, why:"This part is fine. *There was* is the right way to say that a bus existed at that time."}, ". ", {t:"Hope you are well", flag:false, why:"You can drop *I* in a friendly message. *Hope you are well* is a fixed informal pattern."}, ".”"
     ]},
     {id:"e5u6-l3-x4", type:"match", q:"Match each learner sentence to the best short explanation.", pairs:[
-      ["“Is raining today.”","English needs a subject. Use *it* when no real thing does the action.","The weather clause has no real subject, so *it* fills the place."],
+      ["“Is raining today.”","English needs a subject. Use *it* when no real thing does the action.","In a sentence about the weather, there is no real subject, so *it* fills the place."],
       ["“Have a bus at eight.”","To say that something exists, use *there is* or *there are*.","This is existential *there*: *There is a bus at eight.*"],
       ["“Went to Tokyo last week.”","Say who went. Some languages can leave this out, but English cannot.","The clause needs a real subject: *I went to Tokyo last week.*"],
-      ["“It is many people in the room.”","For things that exist, use *there*, and not *it*.","*There are many people in the room.* Here *it* cannot introduce a plural group."]
+      ["“It is many people in the room.”","For things that exist, use *there*, and not *it*.","The correct sentence is *There are many people in the room.* *It* cannot introduce a plural group here."]
     ]},
     {id:"e5u6-l3-x5", type:"number", q:"How many **dummy subjects** (dummy *it* or existential *there*) are in this text? “It is late, and there are two buses left. It takes an hour to get home, so I will call a taxi.”", answer:3, tol:0, unit:"dummy subjects", why:"The three dummy subjects are *It is late* (time), *there are two buses* (existential) and *It takes an hour* (duration). *I will call a taxi* has a real subject, *I*.", wrongs:[
-      {v:2, tol:0, why:"This counts only the two *it* words. Existential *there* is also a dummy subject, because it fills the subject position and means no place."},
-      {v:4, tol:0, why:"This counts *I* as well. *I* refers to a real person, so it is an ordinary subject."}
+      {v:2, tol:0, why:"You counted only the two *it* words. Existential *there* is also a dummy subject, because it fills the subject position and doesn’t name a place."},
+      {v:4, tol:0, why:"You counted *I* as well. *I* refers to a real person, so it is an ordinary subject."}
     ], hint2:"A dummy subject has no meaning and could not be replaced by a real noun phrase."},
     {id:"e5u6-l3-x6", type:"order", q:"Put these steps for explaining *Is raining* to a learner in the order from the card “Learner errors and short explanations.”", items:[
-      {t:"Say what is good: the learner’s meaning is clear.", why:"A kind explanation starts with what works."},
-      {t:"Give the corrected sentence: *It’s raining.*", why:"The learner needs the target form before the rule."},
-      {t:"Name the pattern: English needs a subject, and *it* here only fills that place.", why:"Now the learner sees why the correction is needed, and does not ask what *it* means."},
-      {t:"Give two more examples, such as *It’s late* and *It’s cold*, and ask for one of the learner’s own.", why:"Practice with a new example shows that the learner has the pattern."}
+      {t:"Say what is good: the learner’s meaning is clear.", why:"It is kind to start with what works."},
+      {t:"Give the corrected sentence: *It’s raining.*", why:"The learner should see the correct sentence before the rule."},
+      {t:"Name the pattern: English needs a subject, and *it* here only fills that place.", why:"Now the learner can see why the correction is needed, and won’t ask what *it* means."},
+      {t:"Give two more examples, such as *It’s late* and *It’s cold*, and ask for one of the learner’s own.", why:"If the learner can make a new example, you know that they understand the pattern."}
     ]},
     M("e5u6-l3-x7","Which result shows that existential *there* works as a subject?",1,[
-      ["It can be replaced by *here* in every sentence with no change in the meaning.","It cannot: *Here is a bus at eight* has a different meaning, and *there* names no place."],
-      ["It moves in a question and comes back in a tag: *Is there…? …isn’t there?*","Right. Those are the same tests used for subjects. A subject moves after the auxiliary and is repeated in the tag."],
-      ["It is always stressed in speech and means “at that place.”","That describes the place word. Existential *there* is usually weak and names no place."],
-      ["It always comes after the verb *be* in a statement.","It comes before *be*: *There is*. After the verb comes the notional subject."]
+      ["It can be replaced by *here* in every sentence with no change in the meaning.","*Here is a bus at eight* has a different meaning, so you can’t just swap the words. *There* doesn’t name a place in this use."],
+      ["It moves in a question and comes back in a tag: *Is there…? …isn’t there?*","Subjects pass both of these tests. They move after the auxiliary in a question, and the tag repeats them."],
+      ["It is always stressed in speech and means “at that place.”","This describes *there* as a place word. Existential *there* is usually weak and doesn’t name a place."],
+      ["It always comes after the verb *be* in a statement.","*There* comes before *be*, as in *There is*. The notional subject comes after the verb."]
     ]),
     {id:"e5u6-l3-x8", type:"explain", q:"Hana, a Japanese learner you tutor, asks: “In Japanese I can say *Samui desu ne* (“cold, isn’t it?”) with no word for “it.” So why must I say *It’s cold, isn’t it?* What is that *it*?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what it is, why English needs it, and what Japanese does instead.", model:"The *it* is a dummy subject. It has no meaning, and it does not point to the weather or to anything else. English has a strong rule that a finite clause needs a subject, so when nothing real can be the subject, English puts *it* in the place. Japanese does have subjects, but it can leave one out when the situation makes it clear, so *Samui desu ne* needs no extra word. I would tell her that the English speaker is not adding meaning: the word only meets the grammar rule.", points:["Says that *it* is a dummy subject with no meaning", "Says that English requires a subject in a finite clause", "Says that Japanese can leave out what the context makes clear (not that it has no subjects)", "Keeps the tone kind and gives a contrast with English"]}
    ],
@@ -486,38 +486,38 @@ ICA.addUnit({
       {t:"“She WALKS to work.”", b:1, why:"*Walks* is a main verb: *doesn’t walk*, *Does she walk?*."}
     ]},
     M("e5u6-l4-x2","Which sentence is the standard negative of *She likes tea*?",2,[
-      ["*She no likes tea.*","*No* is not used before a verb to make a negative in standard English."],
-      ["*She likes not tea.*","This is an older pattern. Modern English puts *not* after an auxiliary."],
-      ["*She doesn’t like tea.*","Right. *Does* carries the tense and the *-s*, and the main verb is the base form."],
-      ["*She doesn’t likes tea.*","The *-s* moved to *does*, so it must not stay on *likes*."]
+      ["*She no likes tea.*","Standard English doesn’t use *no* before a verb to make a negative."],
+      ["*She likes not tea.*","People used this pattern in older English. In modern English, *not* comes after an auxiliary."],
+      ["*She doesn’t like tea.*","*Does* carries the tense and the *-s*, so the main verb stays in the base form, *like*."],
+      ["*She doesn’t likes tea.*","*Does* already has the *-s*, so *likes* can’t keep it."]
     ]),
     {id:"e5u6-l4-x3", type:"match", q:"Match each statement to its yes/no question.", pairs:[
       ["She can swim.","Can she swim?","The modal moves before the subject. No *do* is needed."],
-      ["She swims.","Does she swim?","No auxiliary, so *do* is added in the present with *-es* for *she*. The main verb is the base form."],
+      ["She swims.","Does she swim?","There is no auxiliary, so you add *do*. It is in the present and takes *-es* for *she*, and the main verb is in the base form."],
       ["They have finished.","Have they finished?","The auxiliary *have* moves before the subject."],
       ["He was late.","Was he late?","*Be* moves before the subject, even as a main verb."],
-      ["You ate lunch.","Did you eat lunch?","No auxiliary, so *did* is added, and *ate* goes back to *eat*."]
+      ["You ate lunch.","Did you eat lunch?","There is no auxiliary, so you add *did*, and *ate* goes back to *eat*."]
     ]},
     {id:"e5u6-l4-x4", type:"spot", q:"Tomás is practicing questions in English. Tap each question or sentence that needs a change in standard English.", ask:"needs a change", parts:[
-      "Tomás says: “", {t:"What you want", flag:true, why:"A wh-question needs the helper and inversion: *What do you want?*"}, " to eat?” “", {t:"Do you like fish", flag:false, why:"Correct. *Do* + subject + base form."}, "?” “", {t:"Did she went", flag:true, why:"The past is marked twice. *Did she go?*"}, " home?” “", {t:"Can you help me", flag:false, why:"Correct. A modal moves before the subject."}, "?” “I wonder ", {t:"where is she", flag:true, why:"An embedded question keeps statement order: *where she is*."}, ".” “She asked me ", {t:"where he lives", flag:false, why:"Correct. Statement order in an embedded question."}, ".”"
+      "Tomás says: “", {t:"What you want", flag:true, why:"A wh-question needs the helper *do* and inversion: *What do you want?*"}, " to eat?” “", {t:"Do you like fish", flag:false, why:"This question is fine. It has *do*, the subject and the base form."}, "?” “", {t:"Did she went", flag:true, why:"The past is marked twice here. The correct question is *Did she go?*"}, " home?” “", {t:"Can you help me", flag:false, why:"This question is fine. A modal moves before the subject."}, "?” “I wonder ", {t:"where is she", flag:true, why:"A question inside another sentence keeps statement order: *where she is*."}, ".” “She asked me ", {t:"where he lives", flag:false, why:"This part is fine. An embedded question keeps statement order."}, ".”"
     ]},
     {id:"e5u6-l4-x5", type:"number", q:"How many **auxiliary verbs** are in this sentence? “She has been working, and she can’t stop, but she doesn’t mind.”", answer:4, tol:0, unit:"auxiliary verbs", why:"The auxiliaries are *has* and *been* (perfect progressive), *can* (modal) and *does* (in *doesn’t*). The main verbs are *working*, *stop* and *mind*.", wrongs:[
-      {v:3, tol:0, why:"This misses *been*, which is the auxiliary *be*. *Has been working* has two auxiliaries before the main verb."},
-      {v:7, tol:0, why:"This counts every verb. *Working*, *stop* and *mind* are main verbs, not auxiliaries."}
+      {v:3, tol:0, why:"You missed *been*, which is the auxiliary *be*. *Has been working* has two auxiliaries before the main verb."},
+      {v:7, tol:0, why:"You counted every verb. *Working*, *stop* and *mind* are main verbs, not auxiliaries."}
     ], hint2:"Count the helper verbs only. Look for *have, be, do* and modals that come before another verb."},
     {id:"e5u6-l4-x6", type:"order", q:"Put these steps in order to turn *She likes tea* into *Does she like tea?*", items:[
-      {t:"Check whether the statement has an auxiliary. It does not: only the main verb *likes*.", why:"This tells you that *do*-support is needed."},
+      {t:"Check whether the statement has an auxiliary. It does not: only the main verb *likes*.", why:"There is no auxiliary to move, so you will need *do*-support."},
       {t:"Add *do* in the same tense and person: *does*.", why:"The helper takes the present tense and the *-s*."},
-      {t:"Return the main verb to its base form: *like*.", why:"The tense is marked once, on the helper."},
-      {t:"Move *does* before the subject: *Does she like tea?*", why:"Inversion makes the question."},
+      {t:"Return the main verb to its base form: *like*.", why:"You mark the tense only once, on the helper."},
+      {t:"Move *does* before the subject: *Does she like tea?*", why:"Putting the helper before the subject (inversion) makes the sentence a question."},
       {t:"Say it with a rising tune.", why:"A yes/no question usually rises at the end (Unit 3)."}
     ]},
     {id:"e5u6-l4-x7", type:"match", q:"Match each statement to its tag.", pairs:[
-      ["She likes tea,","doesn’t she?","No auxiliary, so the tag uses *do*. Positive statement, negative tag."],
-      ["You can’t swim,","can you?","Negative statement, positive tag. Same auxiliary."],
-      ["They’ve left,","haven’t they?","*They’ve* is *they have*. The tag repeats *have* and reverses the polarity."],
-      ["I’m late,","aren’t I?","The standard tag for *I am*. *Amn’t I* is heard only in some Scottish and Irish English, and *ain’t I* is informal and nonstandard."],
-      ["Let’s go,","shall we?","*Let’s* has a special tag."]
+      ["She likes tea,","doesn’t she?","There is no auxiliary, so the tag uses *do*. A positive statement takes a negative tag."],
+      ["You can’t swim,","can you?","A negative statement takes a positive tag with the same auxiliary."],
+      ["They’ve left,","haven’t they?","*They’ve* means *they have*. The tag repeats *have* and changes positive to negative."],
+      ["I’m late,","aren’t I?","*Aren’t I* is the standard tag for *I am*. *Amn’t I* is heard only in some Scottish and Irish English, and *ain’t I* is informal and nonstandard."],
+      ["Let’s go,","shall we?","*Let’s* has its own special tag, *shall we*."]
     ]},
     {id:"e5u6-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “When I speak fast I say *Did you went?* Why does *did* need *go* and not *went*? I want a rule, not only a habit.” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what *did* already does, and what happens to the main verb.", model:"The rule is that the past tense is marked once. In a question with no auxiliary, English adds *do*, and the helper carries the tense: *did* is the past. The main verb then goes back to its base form, *go*. If you also say *went*, you mark the past twice. So the pattern is *Did + subject + base form*. I would add that even fluent speakers slip when they speak fast, and that the habit becomes automatic with practice.", points:["Says that *did* already marks the past tense", "Says that the main verb returns to the base form", "States the pattern *Did + subject + base form* or gives a correct example", "Reassures her kindly that speed slips are normal"]}
    ],
@@ -605,11 +605,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u6-l5-x1", type:"sort", q:"Is each **bracketed clause** a main clause or a subordinate clause?", buckets:["Main clause","Subordinate clause"], items:[
-      {t:"“Because it was raining, [we stayed home].”", b:0, why:"*We stayed home* can stand alone."},
-      {t:"“[Because it was raining], we stayed home.”", b:1, why:"It is attached to *we stayed home*, as an adverbial of reason."},
-      {t:"“[Mei called] when the train stopped.”", b:0, why:"*Mei called* is the main clause."},
-      {t:"“Mei called [when the train stopped].”", b:1, why:"It is an adverbial of time inside the main clause."},
-      {t:"“I know [that she left].”", b:1, why:"It is the object of *know*."},
+      {t:"“Because it was raining, [we stayed home].”", b:0, why:"*We stayed home* can stand alone as a sentence."},
+      {t:"“[Because it was raining], we stayed home.”", b:1, why:"This clause is attached to *we stayed home*. It is an adverbial of reason, because it says why."},
+      {t:"“[Mei called] when the train stopped.”", b:0, why:"*Mei called* can stand alone, so it is the main clause."},
+      {t:"“Mei called [when the train stopped].”", b:1, why:"This clause says when Mei called. It is an adverbial of time inside the main clause."},
+      {t:"“I know [that she left].”", b:1, why:"The *that*-clause is the object of *know*."},
       {t:"“[I know that she left].”", b:0, why:"The main clause is the whole sentence. The *that*-clause is inside it, as the object of *know*."}
     ]},
     {id:"e5u6-l5-x2", type:"sort", q:"Is the **capitalized verb form** finite or non-finite?", buckets:["Finite","Non-finite"], items:[
@@ -617,33 +617,33 @@ ICA.addUnit({
       {t:"“She wants TO LEAVE.”", b:1, why:"The infinitive does not show tense."},
       {t:"“They enjoyed SWIMMING.”", b:1, why:"The *-ing* form has no tense."},
       {t:"“They ENJOYED swimming.”", b:0, why:"*Enjoyed* shows the past tense."},
-      {t:"“The letter WRITTEN by Ana is long.”", b:1, why:"A past participle. It has no tense of its own."},
+      {t:"“The letter WRITTEN by Ana is long.”", b:1, why:"*Written* is a past participle, and it has no tense of its own."},
       {t:"“Ana WROTE a letter.”", b:0, why:"*Wrote* is the past tense."}
     ]},
     M("e5u6-l5-x3","In “She left early to catch the first train,” which part is a **non-finite clause**?",1,[
-      ["*She left early*","This has a finite verb, *left*, and it is the main clause."],
-      ["*to catch the first train*","Right. It has a *to*-infinitive and no tense. It gives the purpose of leaving."],
-      ["*early*","This is an adverb, and not a clause."],
-      ["*the first train*","This is a noun phrase, the object of *catch*."]
+      ["*She left early*","*She left early* has a finite verb, *left*, and it’s the main clause."],
+      ["*to catch the first train*","This part has a *to*-infinitive, which shows no tense. It tells you why she left early."],
+      ["*early*","*Early* is an adverb, so it isn’t a clause at all."],
+      ["*the first train*","*The first train* is a noun phrase. It’s the object of *catch*."]
     ]),
     {id:"e5u6-l5-x4", type:"spot", q:"Tap each **non-finite verb form** (an infinitive, an *-ing* form or an *-ed* form that works as a verb).", ask:"is a non-finite verb form", parts:[
-      "Tired of ", {t:"waiting", flag:true, why:"An *-ing* form after the preposition *of*. It has no tense."}, ", Priya ", {t:"decided", flag:false, why:"A finite verb in the past tense."}, " ", {t:"to leave", flag:true, why:"An infinitive. It has no tense."}, " the café. She ", {t:"hoped", flag:false, why:"A finite verb in the past tense."}, " ", {t:"to find", flag:true, why:"An infinitive."}, " a taxi ", {t:"waiting", flag:true, why:"An *-ing* form that describes the taxi. It starts a non-finite clause."}, " outside, but the street ", {t:"was", flag:false, why:"A finite verb in the past tense."}, " empty."
+      "Tired of ", {t:"waiting", flag:true, why:"This *-ing* form comes after the preposition *of*, and it has no tense."}, ", Priya ", {t:"decided", flag:false, why:"*Decided* is a finite verb in the past tense."}, " ", {t:"to leave", flag:true, why:"*To leave* is an infinitive, and it has no tense."}, " the café. She ", {t:"hoped", flag:false, why:"*Hoped* is a finite verb in the past tense."}, " ", {t:"to find", flag:true, why:"*To find* is an infinitive, so it does not show tense."}, " a taxi ", {t:"waiting", flag:true, why:"This *-ing* form describes the taxi, and it starts a non-finite clause."}, " outside, but the street ", {t:"was", flag:false, why:"*Was* is a finite verb in the past tense."}, " empty."
     ]},
     {id:"e5u6-l5-x5", type:"match", q:"Match each sentence with a non-finite clause to the job of that clause.", pairs:[
-      ["Kenji saved money [to buy a bike].","Purpose adverbial","It says why he saved money."],
+      ["Kenji saved money [to buy a bike].","Purpose adverbial","The clause says why he saved money."],
       ["They finished [painting the fence].","Object of the verb","The verb *finished* takes an *-ing* clause after it."],
-      ["The woman [sitting by the window] is a doctor.","Modifier of a noun","It describes *woman*, and it is part of the subject noun phrase."],
-      ["[Exhausted by the long trip], Ana went straight to bed.","Adverbial of reason","It explains why Ana went to bed."]
+      ["The woman [sitting by the window] is a doctor.","Modifier of a noun","The clause describes *woman*, and it is part of the subject noun phrase."],
+      ["[Exhausted by the long trip], Ana went straight to bed.","Adverbial of reason","The clause explains why Ana went straight to bed."]
     ]},
     {id:"e5u6-l5-x6", type:"number", q:"How many **clauses** are in this sentence? “When the rain stopped, Tomás said that he wanted to walk home.”", answer:4, tol:0, unit:"clauses", why:"The clauses are built around *said* (the main clause, which contains the others), *stopped* (finite, an adverbial of time), *wanted* (finite, the object of *said*) and *to walk* (non-finite). Each one is built around a verb.", wrongs:[
-      {v:3, tol:0, why:"This misses *to walk home*. A non-finite clause is still a clause: it has a verb and a job in the sentence."},
-      {v:2, tol:0, why:"This counts only two clauses. The *that*-clause and the *to*-infinitive clause are also clauses."}
+      {v:3, tol:0, why:"You missed *to walk home*. A non-finite clause is still a clause, because it has a verb and a job in the sentence."},
+      {v:2, tol:0, why:"You counted only two clauses. The *that*-clause and the *to*-infinitive clause are also clauses."}
     ], hint2:"Count the verbs: *stopped, said, wanted, walk*. Each one is the center of a clause."},
     M("e5u6-l5-x7","A student writes: “Walking home, the rain started.” What is the best comment?",1,[
-      ["It is correct, because *walking home* is a main clause and can stand alone.","*Walking home* is a non-finite clause. It cannot stand alone."],
-      ["It seems to say the rain was walking. Try *Walking home, I got wet*.","Right. The understood subject of a non-finite clause normally comes from the main clause, here *the rain*. This is a clarity and style issue."],
-      ["It is wrong, because an *-ing* clause must always follow the main clause.","They can come first or last. *Walking home, I got wet* is fine."],
-      ["It needs *that* before *the rain* to join the two clauses correctly.","*That* would make a different structure and does not fix the problem."]
+      ["It is correct, because *walking home* is a main clause and can stand alone.","*Walking home* is a non-finite clause, so it can’t stand alone."],
+      ["It seems to say the rain was walking. Try *Walking home, I got wet*.","A non-finite clause normally takes its understood subject from the main clause, and here that’s *the rain*. This is a question of clarity and style."],
+      ["It is wrong, because an *-ing* clause must always follow the main clause.","An *-ing* clause can come first or last. *Walking home, I got wet* is fine."],
+      ["It needs *that* before *the rain* to join the two clauses correctly.","*That* would make a different structure, and the problem would still be there."]
     ]),
     {id:"e5u6-l5-x8", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a former student: “*Want to swim* is correct, so *enjoy to swim* should be correct too. Why must I say *enjoy swimming*?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what decides the pattern, and how to learn it.", model:"There is no logical reason. Each verb chooses its own pattern for what can follow it. *Want* takes a *to*-infinitive, and *enjoy* takes an *-ing* form. It is like a collocation: you have to learn the verb together with its pattern. I would give her short lists (*want, decide, hope + to*; *enjoy, finish, avoid + -ing*) and tell her to check a learner dictionary, which shows the pattern.", points:["Says that each verb chooses its own complement pattern", "Says that there is no reason to work out and the pattern is learned", "Gives a pattern with *want* or *decide* and one with *enjoy* or *finish*", "Suggests a practical way to learn it, such as a dictionary or chunks"]}
    ],
@@ -676,65 +676,65 @@ ICA.addUnit({
   checkpoint:["e5u6-q03","e5u6-q07","e5u6-q12","e5u6-q16","e5u6-q21","e5u6-q25","e5u6-q29","e5u6-q34","e5u6-q35","e5u6-q39","e5u6-q42","e5u6-q44"],
   cpBank:[
    Q("e5u6-cp01","e5u6-l1",1,"Which statement helps you find the **head** of a noun phrase?",2,[
-     ["The first word of the phrase is always the head, as in *the box*.","The head can be anywhere. In *the old box of chocolates*, it is the third word."],
-     ["The longest word in the phrase is the head.","Length has nothing to do with it."],
-     ["The verb agrees with the head: *The box of chocolates is open.*","Right. *Is* agrees with *box*, so *box* is the head, even though *chocolates* is nearer the verb."],
-     ["The word nearest to the verb is the head.","This is the nearest-noun mistake. In *the box of chocolates*, *chocolates* is nearest, but *box* is the head."]]),
+     ["The first word of the phrase is always the head, as in *the box*.","The head can be anywhere in the phrase. In *the old box of chocolates*, it’s the third word."],
+     ["The longest word in the phrase is the head.","The length of a word doesn’t tell you whether it’s the head."],
+     ["The verb agrees with the head: *The box of chocolates is open.*","*Is* agrees with *box*, so *box* is the head, even though *chocolates* is closer to the verb."],
+     ["The word nearest to the verb is the head.","This is called the nearest-noun mistake. In *the box of chocolates*, *chocolates* is nearest to the verb, but *box* is the head."]]),
    Q("e5u6-cp02","e5u6-l1",3,"“The list of rules are long.” What is the best explanation of the error?",1,[
-     ["The verb should agree with *rules*, so *are* is correct.","*Rules* is inside a dependent, *of rules*. It is not the head."],
-     ["The head is *list*, which is singular, so the verb should be *is*.","Right. The verb agrees with the head, not with the nearest noun."],
-     ["The subject should be *rules*, so the whole sentence must be rewritten.","The subject is the whole noun phrase. The writer meant *list*."],
-     ["The word *long* needs an adverb.","*Long* is a correct adjective after *be*."]]),
+     ["The verb should agree with *rules*, so *are* is correct.","*Rules* is part of the dependent *of rules*, so it isn’t the head."],
+     ["The head is *list*, which is singular, so the verb should be *is*.","The verb agrees with *list*, even though *rules* is closer to it."],
+     ["The subject should be *rules*, so the whole sentence must be rewritten.","The whole noun phrase is the subject, and the writer meant the list. You don’t have to rewrite the sentence."],
+     ["The word *long* needs an adverb.","*Long* is an adjective, and an adjective is correct after *be*."]]),
    Q("e5u6-cp03","e5u6-l2",1,"Which statement about subjects is correct?",1,[
-     ["It is always the one who does the action, as in *Mei opened it*.","*The window broke* and *She received a letter* have subjects that do not act."],
-     ["It is the phrase the verb agrees with, before the verb in a statement.","Right. Agreement and position are the tests, and meaning is only a guide."],
-     ["It is always the first word, as in *Yesterday, Mei left*.","That sentence starts with an adverb. The subject is *Mei*."],
-     ["It is always a person or an animal, never a thing.","Subjects can be things (*The bus left*) or even clauses."]]),
+     ["It is always the one who does the action, as in *Mei opened it*.","In *The window broke* and *She received a letter*, the subjects don’t do anything."],
+     ["It is the phrase the verb agrees with, before the verb in a statement.","Agreement and position are the real tests for a subject. The meaning only gives you a hint."],
+     ["It is always the first word, as in *Yesterday, Mei left*.","*Yesterday* is an adverb. The subject of that sentence is *Mei*."],
+     ["It is always a person or an animal, never a thing.","Subjects can also be things (*The bus left*) or even clauses."]]),
    Q("e5u6-cp04","e5u6-l2",2,"What clause pattern is *Ana put the cake in the fridge*?",3,[
-     ["SVO","The adverbial *in the fridge* is required, so the pattern needs an A."],
-     ["SVOO","*In the fridge* is not a second object."],
-     ["SVOC","*In the fridge* does not describe *the cake*. It names a place."],
-     ["SVOA","Right. There is an object, *the cake*, and a required adverbial, *in the fridge*."]]),
+     ["SVO","The sentence needs the adverbial *in the fridge*, so the pattern must have an A."],
+     ["SVOO","*In the fridge* tells you where the cake is, so it isn’t a second object."],
+     ["SVOC","*In the fridge* names a place. It doesn’t describe *the cake*."],
+     ["SVOA","The sentence has an object, *the cake*, and an adverbial that it can’t do without, *in the fridge*."]]),
    Q("e5u6-cp05","e5u6-l2",3,"*The team elected Ana captain* and *Ana sent the team an email*. Which statement is correct?",0,[
-     ["The first is SVOC (*Ana is captain*), and the second is SVOO.","Right. The test is whether you can say *Ana is captain*: you can in the first sentence."],
-     ["Both are SVOO, because each has two parts after the verb.","In the first sentence, *captain* describes Ana. It is not a second object."],
-     ["Both are SVOC, because each one describes the first object.","In the second sentence, *an email* is a thing, not a description of the team."],
-     ["The first is SVO, and the second is SVC.","Both sentences have two parts after the verb."]]),
+     ["The first is SVOC (*Ana is captain*), and the second is SVOO.","Test the first sentence by saying *Ana is captain*. That works, so *captain* is a complement. In the second sentence, *the team* and *an email* are two objects."],
+     ["Both are SVOO, because each has two parts after the verb.","In the first sentence, *captain* describes Ana, so it isn’t a second object."],
+     ["Both are SVOC, because each one describes the first object.","In the second sentence, *an email* is something the team gets. It doesn’t describe the team."],
+     ["The first is SVO, and the second is SVC.","Both sentences have two parts after the verb, so these patterns are too short."]]),
    Q("e5u6-cp06","e5u6-l3",1,"In *It’s raining*, what is the status of *it*?",2,[
-     ["A pronoun that stands for the weather or the sky","*It* here does not stand for anything. There is no earlier noun to point to."],
-     ["An object, because it belongs to the verb *rain*","It comes before the verb, so it is the subject."],
-     ["A dummy subject; it only fills the subject place","Right. Grammars also call it an empty or expletive subject. English finite clauses need a subject."],
-     ["An adverb that shows when the rain is falling","*It* is a pronoun, and in this clause it is the subject."]]),
+     ["A pronoun that stands for the weather or the sky","*It* doesn’t stand for anything here. There’s no earlier noun that it could point to."],
+     ["An object, because it belongs to the verb *rain*","*It* comes before the verb, so it’s the subject."],
+     ["A dummy subject; it only fills the subject place","English finite clauses need a subject, so *it* fills the place. Some grammars call it an empty or expletive subject."],
+     ["An adverb that shows when the rain is falling","*It* is a pronoun, and in this clause it’s the subject."]]),
    Q("e5u6-cp07","e5u6-l3",3,"Which sentence is the best correction of *Have a bus at eight*, and why?",1,[
-     ["*It has a bus at eight*, because *it* is the usual dummy subject in English.","*It* is used for weather, time and moved subjects. Existence uses *there*."],
-     ["*There is a bus at eight*: existential *there* says that something exists.","Right. It is a dummy subject, and the bus is the notional subject."],
-     ["*A bus is at eight*, because the subject must come first.","This is a possible sentence, but it has a different meaning and is unusual here."],
-     ["*They have a bus at eight*, because *have* needs a subject.","This is a different sentence about *they*, not about the bus existing."]]),
+     ["*It has a bus at eight*, because *it* is the usual dummy subject in English.","English uses *it* for weather, time and moved subjects. To say that something exists, we use *there*."],
+     ["*There is a bus at eight*: existential *there* says that something exists.","*There* is a dummy subject here, and *a bus* is the notional subject."],
+     ["*A bus is at eight*, because the subject must come first.","You could say this sentence, but it means something different and sounds unusual here."],
+     ["*They have a bus at eight*, because *have* needs a subject.","This sentence says that some people have a bus. The learner wanted to say that there is one."]]),
    Q("e5u6-cp08","e5u6-l4",2,"Which verb passes all four NICE tests directly, with no *do*?",2,[
-     ["*need*, as in *I need a pen*","As a main verb, *need* takes *do*: *Do you need a pen? I don’t need a pen.*"],
-     ["*enjoy*","*Enjoy* is a main verb: *Do you enjoy it?*"],
-     ["*must*","Right. *Mustn’t*, *Must we?*, *so must he* and *You MUST come* all work with no *do*."],
-     ["*seem*","*Seem* is a main verb: *Does she seem tired?*"]]),
+     ["*need*, as in *I need a pen*","In this sentence, *need* is a main verb, so it takes *do*: *Do you need a pen? I don’t need a pen.*"],
+     ["*enjoy*","*Enjoy* is a main verb, so its questions need *do*: *Do you enjoy it?*"],
+     ["*must*","You can say *mustn’t*, *Must we?*, *so must he* and *You MUST come*, and none of them needs *do*."],
+     ["*seem*","*Seem* is a main verb, so its questions need *do*: *Does she seem tired?*"]]),
    Q("e5u6-cp09","e5u6-l4",3,"Mei asks: “Why is it *Did she go?* and not *Did she went?*” What is the best answer?",1,[
-     ["*Went* is wrong in every sentence, not only in questions.","*She went* is correct. The problem is in the question form."],
-     ["*Did* already shows the past, so the main verb is the base form.","Right. Tense is marked once, on the helper."],
-     ["It is a spelling rule: *did* and *went* look too similar.","It is a grammar rule."],
-     ["Questions in English never use the past tense.","Questions can use the past: *Did she go?*"]]),
+     ["*Went* is wrong in every sentence, not only in questions.","*She went* is a correct sentence. The problem here is the form of the question."],
+     ["*Did* already shows the past, so the main verb is the base form.","English marks the tense once, on the helper verb. *Did* has it already, so *go* stays in the base form."],
+     ["It is a spelling rule: *did* and *went* look too similar.","The reason is a grammar rule. It doesn’t matter how the words are spelled."],
+     ["Questions in English never use the past tense.","You can ask about the past in English. *Did she go?* is a past tense question."]]),
    Q("e5u6-cp10","e5u6-l4",2,"What is the correct tag? *They haven’t arrived, ___?*",0,[
-     ["*have they*","Right. A negative statement takes a positive tag, with the same auxiliary."],
-     ["*haven’t they*","The tag should reverse the polarity, so it must be positive."],
+     ["*have they*","The statement is negative, so the tag is positive. It uses the same auxiliary, *have*."],
+     ["*haven’t they*","The statement is already negative. The tag should do the opposite, so it must be positive."],
      ["*do they*","The statement already has the auxiliary *have*, so the tag repeats it."],
-     ["*aren’t they*","This uses a different auxiliary."]]),
+     ["*aren’t they*","*Aren’t* comes from *be*, but the statement has a different auxiliary."]]),
    Q("e5u6-cp11","e5u6-l5",1,"What makes a verb form **non-finite**?",3,[
-     ["It is in the simple past tense, like *wrote* or *went*","The past tense is finite."],
-     ["It ends in *-s*, like *writes*","The *-s* form is the present tense and is finite."],
-     ["It has no meaning of its own","Non-finite verbs have normal meanings."],
-     ["It shows no tense: *to write, writing, written*","Right. These forms need a finite verb or auxiliary nearby."]]),
+     ["It is in the simple past tense, like *wrote* or *went*","*Wrote* and *went* show the past tense, so they’re finite."],
+     ["It ends in *-s*, like *writes*","The *-s* form shows the present tense, so it’s finite."],
+     ["It has no meaning of its own","Non-finite verbs have normal meanings, just like other verbs."],
+     ["It shows no tense: *to write, writing, written*","Forms like these show no tense, so they need a finite verb or an auxiliary nearby."]]),
    Q("e5u6-cp12","e5u6-l5",3,"A learner writes “I avoid to eat late.” What is the best explanation?",2,[
-     ["The sentence is correct, because *to* can follow any verb.","*Avoid* takes an *-ing* form, not *to*."],
-     ["The word *eat* should be in the past: *I avoid to ate late*.","Tense is not the problem. The form after *avoid* is."],
-     ["*Avoid* takes *-ing*: *avoid eating*. Each verb has its own pattern.","Right. The pattern belongs to the verb and is learned with it."],
-     ["*Avoid* is a modal verb, so it needs the base form: *avoid eat*.","*Avoid* is a main verb, and it takes an *-ing* form."]])
+     ["The sentence is correct, because *to* can follow any verb.","Not every verb can take *to*. *Avoid* is followed by an *-ing* form."],
+     ["The word *eat* should be in the past: *I avoid to ate late*.","The tense is fine. The learner needs a different form after *avoid*."],
+     ["*Avoid* takes *-ing*: *avoid eating*. Each verb has its own pattern.","Each verb has its own pattern, so it’s best to learn the pattern together with the verb."],
+     ["*Avoid* is a modal verb, so it needs the base form: *avoid eat*.","*Avoid* is a main verb, and an *-ing* form follows it."]])
   ],
   codex:[
    {id:"phrases-and-heads-english", title:"Phrases and their heads", aka:["noun phrase","verb phrase","constituents","head and dependent"], tags:["grammar","syntax"],
@@ -902,234 +902,234 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1: phrases and heads ---- */
    Q("e5u6-q01","e5u6-l1",1,"What is a phrase?",1,[
-     ["Any group of words that has a verb in it","A group with a verb is usually a clause. Many phrases have no verb, such as *the old house*."],
-     ["A word or group of words that works as one unit in a sentence","Right. It can be replaced by one word, moved as a whole or given as an answer."],
-     ["A group of two or more words that belong together in a sentence","A single word can be a phrase when it does the job of one, such as *Mei* in *Mei left*."],
-     ["A complete sentence with a subject and a verb","A sentence has at least one clause. A phrase is smaller."]]),
+     ["Any group of words that has a verb in it","A group of words with a verb is usually a clause. Many phrases have no verb, such as *the old house*."],
+     ["A word or group of words that works as one unit in a sentence","You can replace a phrase with one word, move it as a whole or give it as an answer."],
+     ["A group of two or more words that belong together in a sentence","One word can be a phrase too if it works as one, such as *Mei* in *Mei left*."],
+     ["A complete sentence with a subject and a verb","A sentence has at least one clause, and a phrase is smaller than that."]]),
    Q("e5u6-q02","e5u6-l1",1,"What is the **head** of a phrase?",2,[
-     ["The first word, which starts the phrase","The head can be anywhere in the phrase."],
-     ["The longest word, which carries the most meaning in the phrase","Length does not decide the head."],
-     ["The word that decides the phrase type and cannot be removed","Right. The other words are dependents."],
-     ["The word that carries the main stress in speech","Stress is a sound feature. It does not define the head."]]),
+     ["The first word, which starts the phrase","The head can be anywhere in the phrase, not just at the start."],
+     ["The longest word, which carries the most meaning in the phrase","A long word isn’t always the head. Length doesn’t decide it."],
+     ["The word that decides the phrase type and cannot be removed","The phrase can’t work without its head. The other words are dependents."],
+     ["The word that carries the main stress in speech","Stress is about sound, so it doesn’t tell you which word is the head."]]),
    Q("e5u6-q03","e5u6-l1",2,"What is the head of *very proud of her son*?",0,[
-     ["*proud*","Right. The phrase can follow *be*, like an adjective, and *proud* cannot be removed."],
-     ["*very*","*Very* is a dependent that increases the degree."],
-     ["*son*","*Son* is the head of a noun phrase inside *of her son*, not of the whole phrase."],
-     ["*of*","*Of* is the head of the small phrase *of her son*."]]),
+     ["*proud*","The phrase can follow *be*, just as an adjective can, and you can’t remove *proud*."],
+     ["*very*","*Very* is a dependent. It only tells you how strong the feeling is."],
+     ["*son*","*Son* is the head of a smaller noun phrase inside *of her son*. It isn’t the head of the whole phrase."],
+     ["*of*","*Of* is only the head of the small phrase *of her son*."]]),
    Q("e5u6-q04","e5u6-l1",2,"Which phrase has a preposition as its head?",3,[
-     ["*the tall man*","The head is the noun *man*."],
-     ["*very slowly*","The head is the adverb *slowly*."],
-     ["*extremely tired of it*","The head is the adjective *tired*."],
-     ["*after the meeting*","Right. *After* is the head, and *the meeting* is a noun phrase inside it."]]),
+     ["*the tall man*","The head of this phrase is the noun *man*."],
+     ["*very slowly*","The head of this phrase is the adverb *slowly*."],
+     ["*extremely tired of it*","The head of this phrase is the adjective *tired*."],
+     ["*after the meeting*","*After* is a preposition and the head of the phrase. *The meeting* is a noun phrase inside it."]]),
    Q("e5u6-q05","e5u6-l1",2,"“The key to the cabinet doors is lost.” Why is *is* correct?",1,[
-     ["Because the verb always agrees with the nearest noun, *doors*.","The nearest noun is plural, so this rule would give *are*, which is wrong here."],
-     ["Because the head of the subject is *key*, which is singular.","Right. The verb agrees with the head, and *to the cabinet doors* is a dependent."],
-     ["Because *cabinet* is singular.","*Cabinet* is a modifier inside a dependent. It does not control agreement."],
-     ["Because *lost* needs a singular verb.","*Lost* has no effect on agreement."]]),
+     ["Because the verb always agrees with the nearest noun, *doors*.","*Doors* is plural, so this rule would give you *are*, and that’s wrong here."],
+     ["Because the head of the subject is *key*, which is singular.","The verb agrees with the head, *key*. *To the cabinet doors* is only a dependent."],
+     ["Because *cabinet* is singular.","*Cabinet* is a modifier inside a dependent, so the verb doesn’t agree with it."],
+     ["Because *lost* needs a singular verb.","*Lost* has no effect on whether the verb is singular or plural."]]),
    Q("e5u6-q06","e5u6-l1",2,"Which test shows that *the man with the telescope* can be a single unit?",2,[
-     ["The spelling test: each word is spelled correctly.","Spelling does not decide this."],
-     ["The stress test: the last word carries the stress.","Stress is not a constituency test."],
-     ["The pronoun test: *him* can replace the whole group.","Right. The answer test works too: it can answer *Who did you see?*"],
-     ["The length test: the group has more than three words.","Length does not decide structure."]]),
+     ["The spelling test: each word is spelled correctly.","Correct spelling doesn’t show you which words belong together."],
+     ["The stress test: the last word carries the stress.","Stress doesn’t show whether a group of words is a constituent."],
+     ["The pronoun test: *him* can replace the whole group.","You can say *I saw him* instead. The answer test works too, because the group can answer *Who did you see?*"],
+     ["The length test: the group has more than three words.","The number of words doesn’t tell you how a sentence is built."]]),
    Q("e5u6-q07","e5u6-l1",3,"*I saw the man with the telescope* has two meanings. What causes this?",1,[
-     ["The word *telescope* is rare, so readers have to guess its meaning.","The word is not the problem."],
-     ["*With the telescope* can attach to *the man* or to the verb phrase.","Right. This is structural ambiguity: one string, two structures."],
-     ["The sentence has no subject, so the reader must guess one.","*I* is the subject."],
-     ["*Man* can be singular or plural, so the number is unclear.","*Man* is singular. The ambiguity is in the structure."]]),
+     ["The word *telescope* is rare, so readers have to guess its meaning.","The two meanings don’t come from the word *telescope*. Its meaning is clear."],
+     ["*With the telescope* can attach to *the man* or to the verb phrase.","The words are the same, but they can be grouped in two ways. This is called structural ambiguity."],
+     ["The sentence has no subject, so the reader must guess one.","The sentence does have a subject. It’s *I*."],
+     ["*Man* can be singular or plural, so the number is unclear.","*Man* is always singular. The two meanings come from the structure."]]),
    Q("e5u6-q08","e5u6-l1",3,"Hana says: “The head is always the last noun before the verb.” Which sentence shows she is wrong?",0,[
-     ["*The box of chocolates is open*: the head is *box*.","Right. The last noun before the verb is *chocolates*, but the verb agrees with *box*."],
-     ["*The tall man left*: the head is *man*, the last noun.","Here the head is the last noun, so this example does not show an error."],
-     ["*Mei left early*: the head is *Mei*, the last noun.","Here too the head is the last noun."],
-     ["*The dog barked loudly*: the head is *dog*, the last noun.","Here the head is the last noun, so this example does not show an error."]]),
+     ["*The box of chocolates is open*: the head is *box*.","The last noun before the verb is *chocolates*, but the verb agrees with *box*. This shows that Hana’s rule is wrong."],
+     ["*The tall man left*: the head is *man*, the last noun.","Here the head really is the last noun before the verb, so this sentence fits Hana’s rule."],
+     ["*Mei left early*: the head is *Mei*, the last noun.","*Mei* is the last noun before the verb and also the head, so this sentence doesn’t show that Hana is wrong."],
+     ["*The dog barked loudly*: the head is *dog*, the last noun.","*Dog* is the head and the last noun before the verb, so Hana’s rule works here."]]),
    Q("e5u6-q09","e5u6-l1",3,"A learner writes “the in the hat man.” In her first language, every modifier comes before the head noun. What is the best explanation to give her?",2,[
-     ["The order is fine, but it needs hyphens to join it: *the in-the-hat man*.","Hyphens do not fix it. English puts a preposition phrase after the noun."],
-     ["The preposition is wrong. It should be *the with the hat man*.","The preposition is fine. The order is the problem."],
-     ["English puts a preposition phrase after the head: *the man in the hat*.","Right. Single adjectives come before the noun, but preposition phrases come after it."],
-     ["The noun should come first of all: *man the in the hat*.","The determiner *the* still comes first in English."]]),
+     ["The order is fine, but it needs hyphens to join it: *the in-the-hat man*.","Hyphens don’t solve the problem. In English, a preposition phrase comes after the noun."],
+     ["The preposition is wrong. It should be *the with the hat man*.","*In* is the right preposition. The problem is the order of the words."],
+     ["English puts a preposition phrase after the head: *the man in the hat*.","Single adjectives come before the noun in English, but preposition phrases come after it."],
+     ["The noun should come first of all: *man the in the hat*.","In English, the determiner *the* still comes first."]]),
    /* ---- Lesson 2: clause elements and patterns ---- */
    Q("e5u6-q10","e5u6-l2",1,"What is the difference between a phrase type and a clause element?",2,[
-     ["There is no difference: both name the same thing in two ways.","They are different. One is form, and the other is function."],
-     ["Phrase types are for verbs, and clause elements are for nouns.","Both labels apply to many kinds of phrase."],
-     ["A phrase type says what it is; a clause element says what job it does.","Right. One phrase type, such as a noun phrase, can do several jobs: subject, object and so on."],
-     ["Clause elements are used only in questions, not in statements.","They apply to all clauses."]]),
+     ["There is no difference: both name the same thing in two ways.","The two terms mean different things. One is about form, and the other is about function."],
+     ["Phrase types are for verbs, and clause elements are for nouns.","You can use both kinds of labels for many kinds of phrases."],
+     ["A phrase type says what it is; a clause element says what job it does.","One type of phrase can have several jobs. A noun phrase, for example, can be a subject or an object."],
+     ["Clause elements are used only in questions, not in statements.","Every clause has clause elements, not just questions."]]),
    Q("e5u6-q11","e5u6-l2",1,"Which is a reliable test for the subject of a clause?",1,[
-     ["It names the person or thing that does the action described by the verb.","This fails for *The window broke*."],
-     ["The verb agrees with it, and it moves after the auxiliary in a question.","Right. These are form tests that work for every kind of subject."],
-     ["It is the first word or phrase in the sentence.","*Yesterday, Mei left* starts with an adverb."],
-     ["It is always a noun, never a pronoun or a clause.","A subject can be a pronoun or a clause."]]),
+     ["It names the person or thing that does the action described by the verb.","This test fails for *The window broke*. The window is the subject, but it doesn’t do anything."],
+     ["The verb agrees with it, and it moves after the auxiliary in a question.","Both tests look at the form of the clause, so they work for every kind of subject."],
+     ["It is the first word or phrase in the sentence.","*Yesterday, Mei left* starts with an adverb, so the first word isn’t always the subject."],
+     ["It is always a noun, never a pronoun or a clause.","A subject can also be a pronoun or a clause."]]),
    Q("e5u6-q12","e5u6-l2",2,"In *Mei became a doctor*, what is *a doctor*?",3,[
-     ["The direct object, because it follows the verb","It does not behave like an object: there is no passive."],
-     ["The indirect object, because it names a person","There is no second object."],
-     ["An adverbial, because it says what Mei did","It does not say when, where or how."],
-     ["A subject complement: *became* links it to Mei","Right. *A doctor* identifies Mei, and it cannot become the subject of a passive."]]),
+     ["The direct object, because it follows the verb","*A doctor* doesn’t behave like an object, because you can’t make a passive from this sentence."],
+     ["The indirect object, because it names a person","An indirect object comes with a second object, and this sentence doesn’t have one."],
+     ["An adverbial, because it says what Mei did","*A doctor* doesn’t tell you when, where or how something happened."],
+     ["A subject complement: *became* links it to Mei","*A doctor* tells you who or what Mei is now. It can’t become the subject of a passive."]]),
    Q("e5u6-q13","e5u6-l2",2,"Which sentence has a **required** adverbial?",0,[
-     ["*Mei put the keys on the table.*","Right. *Mei put the keys* is incomplete without *on the table*."],
-     ["*Mei read the book yesterday.*","*Yesterday* can be deleted, so it is optional."],
-     ["*Mei slowly left.*","*Slowly* can be deleted."],
-     ["*Mei smiled at noon.*","*At noon* can be deleted."]]),
+     ["*Mei put the keys on the table.*","If you only say *Mei put the keys*, the sentence isn’t complete. It needs *on the table*."],
+     ["*Mei read the book yesterday.*","You can leave out *yesterday*, so it’s optional."],
+     ["*Mei slowly left.*","You can leave out *slowly*, and *Mei left* is still a complete sentence."],
+     ["*Mei smiled at noon.*","*At noon* is optional, because *Mei smiled* is complete without it."]]),
    Q("e5u6-q14","e5u6-l2",2,"What is the pattern of *Amara sent Dmitri a message*?",2,[
-     ["SVO","There are two objects, so SVO is too simple."],
-     ["SVC","There is no complement. *Dmitri* is not described."],
-     ["SVOO","Right. *Dmitri* is the indirect object and *a message* is the direct object."],
-     ["SVOA","There is no adverbial."]]),
+     ["SVO","This sentence has two objects, and SVO only has room for one."],
+     ["SVC","A complement would describe somebody, but nothing here describes *Dmitri* or *Amara*."],
+     ["SVOO","*Dmitri* is the indirect object, and *a message* is the direct object."],
+     ["SVOA","The sentence doesn’t say when, where or how, so there’s no adverbial."]]),
    Q("e5u6-q15","e5u6-l2",2,"Which sentence has the pattern **SVC**?",1,[
-     ["*The baby slept.*","This is SV: there is nothing after the verb."],
-     ["*The soup tastes delicious.*","Right. *Delicious* describes the subject after a linking verb."],
-     ["*Priya wrote a report.*","This is SVO."],
-     ["*The meeting is at noon.*","This is SVA. The preposition phrase is an adverbial of time."]]),
+     ["*The baby slept.*","There’s nothing after the verb *slept*, so the pattern is SV."],
+     ["*The soup tastes delicious.*","*Tastes* is a linking verb here, and *delicious* describes the subject, *the soup*."],
+     ["*Priya wrote a report.*","*A report* is a direct object, so the pattern is SVO."],
+     ["*The meeting is at noon.*","*At noon* is an adverbial of time, so the pattern is SVA."]]),
    Q("e5u6-q16","e5u6-l2",3,"Which pair shows the difference between SVOC and SVOO?",0,[
-     ["*The news made Sione happy.* and *Tomás made Sione a cake.*","Right. *Happy* describes Sione (SVOC), and *a cake* is a second object (SVOO)."],
-     ["*Mei hired a doctor.* and *Mei became a doctor.*","These are SVO and SVC."],
-     ["*Ana put the cake in the fridge.* and *The cake is in the fridge.*","These are SVOA and SVA."],
-     ["*She got a gift.* and *She got me a gift.*","These are SVO and SVOO."]]),
+     ["*The news made Sione happy.* and *Tomás made Sione a cake.*","*Happy* describes Sione, so the first sentence is SVOC. *A cake* is a second object, so the other one is SVOO."],
+     ["*Mei hired a doctor.* and *Mei became a doctor.*","The first sentence is SVO, and the second is SVC."],
+     ["*Ana put the cake in the fridge.* and *The cake is in the fridge.*","The first sentence is SVOA, and the second is SVA."],
+     ["*She got a gift.* and *She got me a gift.*","The first sentence is SVO, and the second is SVOO."]]),
    Q("e5u6-q17","e5u6-l2",3,"A teacher says: “English has exactly seven kinds of clauses.” What is the best response?",2,[
-     ["That is right: every English clause fits one of the seven patterns.","The patterns are a simplified teaching set. Real clauses add optional adverbials and other clauses."],
-     ["The claim is wrong, because English really has only three patterns.","There are more than three common patterns."],
-     ["They are a useful teaching tool, not a full description of English.","Right. Real clauses add optional adverbials and other clauses, and descriptive grammars use different terms."],
-     ["Patterns do not exist in English; each sentence is built freely.","Verbs do have patterns. They are an important part of grammar."]]),
+     ["That is right: every English clause fits one of the seven patterns.","The seven patterns are a simplified set for teaching. Real clauses also have optional adverbials and other clauses."],
+     ["The claim is wrong, because English really has only three patterns.","English has more than three common patterns."],
+     ["They are a useful teaching tool, not a full description of English.","Real clauses also have optional adverbials and other clauses, and descriptive grammars use different terms."],
+     ["Patterns do not exist in English; each sentence is built freely.","English verbs do have patterns, and they’re an important part of grammar."]]),
    Q("e5u6-q18","e5u6-l2",3,"Why does word order carry so much of the meaning in an English clause?",3,[
-     ["Every English noun has a case ending that shows its role.","Only pronouns change form (*she, her*). Nouns do not."],
-     ["English verbs agree with the object, so the order shows the subject.","English verbs agree with the subject, and only in the present."],
-     ["Roles depend only on meaning, so the order does not matter.","It matters a great deal: *Mei gave Tomás a book* and *Tomás gave Mei a book* differ."],
-     ["English marks roles mainly by position, not by endings or particles.","Right. Some languages mark roles with particles or endings, so their order can change. English mostly cannot."]]),
+     ["Every English noun has a case ending that shows its role.","In English, only pronouns change their form (*she, her*). Nouns don’t have case endings for this."],
+     ["English verbs agree with the object, so the order shows the subject.","English verbs agree with the subject, not with the object, and mostly just in the present."],
+     ["Roles depend only on meaning, so the order does not matter.","The order matters a lot. *Mei gave Tomás a book* and *Tomás gave Mei a book* mean different things."],
+     ["English marks roles mainly by position, not by endings or particles.","Some languages show the roles with particles or endings, so their word order can change. In English, it mostly can’t."]]),
    /* ---- Lesson 3: subject, dummy it and there ---- */
    Q("e5u6-q19","e5u6-l3",1,"Which sentence has a **dummy** subject?",2,[
-     ["*Mei bought a phone.*","*Mei* is a real subject."],
-     ["*The phone was cheap.*","*The phone* is a real subject."],
-     ["*It is raining.*","Right. *It* has no meaning here. It fills the subject place."],
-     ["*I like tea.*","*I* refers to a real person."]]),
+     ["*Mei bought a phone.*","*Mei* is a real person who bought something, so this is a real subject."],
+     ["*The phone was cheap.*","*The phone* names a real thing, so it’s a real subject."],
+     ["*It is raining.*","*It* doesn’t mean anything here. It only fills the place of the subject."],
+     ["*I like tea.*","*I* refers to a real person, so it isn’t a dummy subject."]]),
    Q("e5u6-q20","e5u6-l3",1,"What is existential *there*?",1,[
-     ["A place word that points to where something is","That describes the place word, as in *Put it there*."],
-     ["A dummy subject with *be* that says something exists","Right. *There is a bus at eight.* It names no place."],
-     ["A pronoun that replaces a noun mentioned earlier","It does not replace a noun."],
-     ["A conjunction that joins two clauses together","It does not join clauses."]]),
+     ["A place word that points to where something is","This describes *there* as a place word, as in *Put it there*."],
+     ["A dummy subject with *be* that says something exists","In *There is a bus at eight*, for example, *there* doesn’t name a place. It says that a bus exists."],
+     ["A pronoun that replaces a noun mentioned earlier","Existential *there* doesn’t replace an earlier noun."],
+     ["A conjunction that joins two clauses together","Existential *there* doesn’t join two clauses. You find it inside a single clause."]]),
    Q("e5u6-q21","e5u6-l3",2,"Which sentence is the best correction of *Is very hot here*?",3,[
-     ["*Very hot here.*","This is still missing a subject and a verb."],
-     ["*There is very hot here.*","*There* is for things that exist, not for temperature."],
-     ["*Here is very hot.*","*Here* is a place word, not a subject."],
-     ["*It is very hot here.*","Right. Temperature takes a dummy *it*."]]),
+     ["*Very hot here.*","This sentence still doesn’t have a subject, and now it has no verb either."],
+     ["*There is very hot here.*","We use *there* to say that something exists, not to talk about the temperature."],
+     ["*Here is very hot.*","*Here* is a place word, so it can’t be the subject of this sentence."],
+     ["*It is very hot here.*","When we talk about the temperature in English, we use the dummy subject *it*."]]),
    Q("e5u6-q22","e5u6-l3",2,"Which result shows that *there* in *There is a bus* is a subject?",0,[
-     ["It is repeated in a tag: *…, isn’t there?*","Right. A tag repeats the subject."],
-     ["It means a place, as in *Put it there*.","Existential *there* names no place."],
-     ["It is always stressed when it is spoken.","It is usually weak."],
-     ["It follows the verb, as an object does.","It comes before the verb."]]),
+     ["It is repeated in a tag: *…, isn’t there?*","A tag repeats the subject, and this tag repeats *there*."],
+     ["It means a place, as in *Put it there*.","Existential *there* doesn’t name a place."],
+     ["It is always stressed when it is spoken.","Existential *there* is usually weak in speech."],
+     ["It follows the verb, as an object does.","In *There is a bus*, *there* comes before the verb."]]),
    Q("e5u6-q23","e5u6-l3",2,"Which statement about leaving out the subject is accurate?",1,[
-     ["No language can leave out the subject of a clause with a tense.","Many languages can, when the context makes the subject clear."],
-     ["Many languages leave it out when it is clear. Standard English needs it.","Right. In a normal English finite clause, the subject must be there (with a few exceptions, such as commands)."],
-     ["English can leave out any subject that the listener already knows from context.","Only in limited cases, such as informal notes: *Hope you’re well.*"],
-     ["Languages that leave out subjects do not have subjects at all.","They have subjects. They just do not always say them."]]),
+     ["No language can leave out the subject of a clause with a tense.","Many languages can leave out the subject when the context makes it clear."],
+     ["Many languages leave it out when it is clear. Standard English needs it.","A normal finite clause in English must have its subject. There are a few exceptions, such as commands."],
+     ["English can leave out any subject that the listener already knows from context.","English only allows this in a few cases, such as informal notes: *Hope you’re well.*"],
+     ["Languages that leave out subjects do not have subjects at all.","These languages do have subjects. Speakers just don’t always say them."]]),
    Q("e5u6-q24","e5u6-l3",3,"Kaito, a first-year undergraduate, writes “Went to the library yesterday.” How would you correct it kindly?",2,[
-     ["Tell him the sentence is fine, because the meaning is clear.","In standard written English, the subject is needed."],
-     ["Write *Wrong: no subject* in the margin and move on.","This is correct but not kind, and it gives no model."],
-     ["Say the meaning is clear, give *I went…*, and say why.","Right. Give the corrected sentence (*I went to the library yesterday*) and explain that English needs a subject in a normal sentence."],
-     ["Give him a long list of rules about English subjects.","A long list is hard to use. One rule and one example help more."]]),
+     ["Tell him the sentence is fine, because the meaning is clear.","The meaning is clear, but standard written English needs the subject."],
+     ["Write *Wrong: no subject* in the margin and move on.","The comment is correct, but it isn’t kind, and Kaito doesn’t get to see a good sentence."],
+     ["Say the meaning is clear, give *I went…*, and say why.","Give him the corrected sentence (*I went to the library yesterday*) and explain that a normal English sentence needs a subject."],
+     ["Give him a long list of rules about English subjects.","It’s hard to learn from a long list. One rule and one example will help him more."]]),
    Q("e5u6-q25","e5u6-l3",3,"Which sentence is **informal but acceptable** in English, and not an error?",0,[
-     ["*Hope you’re well.* at the start of a message","Right. Dropping *I* at the start of an informal message is a normal register choice."],
-     ["*Is raining.* in a message to a friend about the weather","This drops a dummy subject, and it is not standard."],
-     ["*Have a bus at eight.* in a short note","This has no subject and no *there*, and it is not standard."],
-     ["*Here is very hot.* in a text message","This is not standard English. Say *It’s very hot here.*"]]),
+     ["*Hope you’re well.* at the start of a message","You can drop *I* at the start of an informal message. It’s a normal choice for that register."],
+     ["*Is raining.* in a message to a friend about the weather","The dummy subject is missing here, and that isn’t standard, even in a message to a friend."],
+     ["*Have a bus at eight.* in a short note","This note has no subject and no *there*, so it isn’t standard English."],
+     ["*Here is very hot.* in a text message","This isn’t standard English, even in a text message. Say *It’s very hot here.*"]]),
    Q("e5u6-q26","e5u6-l3",3,"*It takes two hours to get there.* What is the *it*?",1,[
-     ["A pronoun that refers to a place mentioned before","It does not refer to a place. It has no meaning."],
-     ["A dummy subject; the real subject is moved to the end","Right. The real subject is *to get there*. This is the moved-subject use, like *It is important to rest*."],
-     ["An object, because it is part of the verb phrase","It is before the verb, so it is a subject."],
-     ["An adverbial of time, because it is about hours","It is the subject of *takes*."]]),
+     ["A pronoun that refers to a place mentioned before","*It* doesn’t refer to a place here. The word has no meaning."],
+     ["A dummy subject; the real subject is moved to the end","The real subject is *to get there*, and it has moved to the end. *It is important to rest* works the same way."],
+     ["An object, because it is part of the verb phrase","*It* comes before the verb, so it’s a subject."],
+     ["An adverbial of time, because it is about hours","*It* is the subject of *takes*, so it can’t be an adverbial."]]),
    Q("e5u6-q27","e5u6-l3",3,"In careful writing, which is correct?",2,[
-     ["*There is two buses.*","The verb should agree with the notional subject, *buses*."],
-     ["*There was two buses.*","The same problem, in the past."],
-     ["*There are two buses.*","Right. Formal writing makes the verb agree with the thing that exists, though *There’s two buses* is common in speech."],
-     ["*It are two buses.*","This uses *it* where English needs *there*."]]),
+     ["*There is two buses.*","The notional subject, *buses*, is plural, so the verb should agree with it."],
+     ["*There was two buses.*","*Was* is singular, but the notional subject, *buses*, is plural."],
+     ["*There are two buses.*","In formal writing, the verb agrees with the thing that exists. In speech, though, *There’s two buses* is common."],
+     ["*It are two buses.*","English needs *there* in this sentence, not *it*."]]),
    /* ---- Lesson 4: NICE, do-support, questions, tags ---- */
    Q("e5u6-q28","e5u6-l4",1,"What does NICE stand for?",3,[
-     ["Noun, Infinitive, Clause, Element","These are not the NICE properties."],
-     ["Negation, Inflection, Clause, Emphasis","*Inflection* and *Clause* are not part of NICE."],
-     ["Negation, Inversion, Consonant, Emphasis","*Consonant* is not part of NICE."],
-     ["Negation, Inversion, Code, Emphasis","Right. These are the four tests for an auxiliary verb."]]),
+     ["Noun, Infinitive, Clause, Element","None of these words is one of the four NICE tests."],
+     ["Negation, Inflection, Clause, Emphasis","*Inflection* and *Clause* aren’t part of NICE."],
+     ["Negation, Inversion, Consonant, Emphasis","*Consonant* isn’t part of NICE."],
+     ["Negation, Inversion, Code, Emphasis","You can use these four tests to find out whether a verb is an auxiliary."]]),
    Q("e5u6-q29","e5u6-l4",1,"Which verb is an auxiliary?",2,[
-     ["*like*","It needs *do* for the NICE tests."],
-     ["*walk*","It needs *do*."],
-     ["*can*","Right. It passes the NICE tests with no *do*."],
-     ["*want*","It needs *do*."]]),
+     ["*like*","*Like* needs *do* to pass the NICE tests, as in *Do you like it?*"],
+     ["*walk*","*Walk* needs *do* in questions and negatives, so it’s a main verb."],
+     ["*can*","*Can* passes the NICE tests without any help from *do*."],
+     ["*want*","*Want* needs *do* in questions and negatives, so it’s a main verb."]]),
    Q("e5u6-q30","e5u6-l4",2,"What does *do*-support do?",1,[
-     ["It makes a main verb stronger and more polite.","It does not add strength. It adds a helper."],
-     ["It adds *do* when a question or negative has no other auxiliary.","Right. The helper carries the tense, and the main verb is the base form."],
-     ["It changes a noun into a verb, as in *a do*.","That is conversion."],
-     ["It replaces the subject when the subject is a pronoun such as *he*.","It does not touch the subject."]]),
+     ["It makes a main verb stronger and more polite.","*Do*-support doesn’t make the verb stronger. It adds a helper verb."],
+     ["It adds *do* when a question or negative has no other auxiliary.","The helper *do* carries the tense, and the main verb stays in the base form."],
+     ["It changes a noun into a verb, as in *a do*.","When a noun becomes a verb, or a verb becomes a noun, we call it conversion."],
+     ["It replaces the subject when the subject is a pronoun such as *he*.","The subject stays the same with *do*-support, even if it’s a pronoun."]]),
    Q("e5u6-q31","e5u6-l4",2,"Which sentence is correct?",0,[
-     ["*Does she like tea?*","Right. *Does* carries the *-s*, and *like* is the base form."],
-     ["*Does she likes tea?*","The *-s* moved to *does*, so *likes* is wrong."],
-     ["*Likes she tea?*","This was possible in older English, not now."],
-     ["*Do she like tea?*","*Do* must agree with *she*: *does*."]]),
+     ["*Does she like tea?*","*Does* carries the *-s*, so *like* stays in the base form."],
+     ["*Does she likes tea?*","*Does* already has the *-s*, so *likes* is wrong here."],
+     ["*Likes she tea?*","You could ask a question this way in older English, but not today."],
+     ["*Do she like tea?*","*Do* must agree with *she*, so it has to be *does*."]]),
    Q("e5u6-q32","e5u6-l4",2,"Which sentence is correct?",3,[
-     ["*I wonder where is she.*","Embedded questions keep statement order."],
-     ["*Can you tell me where is the station?*","The same problem."],
-     ["*What you want to eat?*","This lacks a helper and inversion."],
-     ["*I wonder where she is.*","Right. After *I wonder*, the order is subject then verb."]]),
+     ["*I wonder where is she.*","This is a question inside another sentence, so it keeps the word order of a statement."],
+     ["*Can you tell me where is the station?*","*Where is the station* is inside another question here, so it should have the word order of a statement."],
+     ["*What you want to eat?*","This question has no helper verb, and it needs one before the subject."],
+     ["*I wonder where she is.*","After *I wonder*, the subject comes first and then the verb: *she is*."]]),
    Q("e5u6-q33","e5u6-l4",2,"When is *do* **not** used in a question?",2,[
-     ["When the main verb is *like* or another verb of feeling","*Like* needs *do*: *Do you like it?*"],
-     ["When the question asks about something in the past","The past uses *did*."],
-     ["When there is another auxiliary, or the wh-word is the subject","Right. *Can she go?* and *Who called?* already have their structure."],
-     ["When the question is a polite request","Politeness does not change this: *Do you mind…?*"]]),
+     ["When the main verb is *like* or another verb of feeling","*Like* does need *do*, as in *Do you like it?*"],
+     ["When the question asks about something in the past","A question about the past usually needs the past form of *do*, which is *did*."],
+     ["When there is another auxiliary, or the wh-word is the subject","*Can she go?* already has an auxiliary, and in *Who called?* the wh-word is the subject. Neither question needs *do*."],
+     ["When the question is a polite request","Polite questions can use *do* as well, as in *Do you mind…?*"]]),
    Q("e5u6-q34","e5u6-l4",2,"What is the tag for *They’ve left*?",1,[
-     ["*don’t they?*","The tag should repeat the auxiliary *have*."],
-     ["*haven’t they?*","Right. The auxiliary is *have*, and the tag is negative after a positive statement."],
-     ["*have they?*","This would follow a negative statement."],
-     ["*aren’t they?*","This uses a different auxiliary."]]),
+     ["*don’t they?*","The statement has the auxiliary *have*, so the tag should repeat it."],
+     ["*haven’t they?*","*They’ve* is short for *they have*, so the tag uses *have*. The statement is positive, so the tag is negative."],
+     ["*have they?*","You’d use this tag after a negative statement."],
+     ["*aren’t they?*","*Aren’t* comes from *be*, but the statement has a different auxiliary."]]),
    Q("e5u6-q35","e5u6-l4",3,"Mei says “Do you can swim?” Which explanation is best?",3,[
-     ["*Swim* needs *do*, but *can* must come after the subject.","*Swim* does not need *do* here."],
-     ["Questions with *can* need *did*, not *do*, in English.","The question has no need for *did*."],
-     ["*Can* is a main verb here, so it needs *does*, not *do*.","*Can* is a modal auxiliary."],
-     ["*Can* is already an auxiliary, so it moves alone: *Can you swim?*","Right. *Do* is only used when there is no other auxiliary."]]),
+     ["*Swim* needs *do*, but *can* must come after the subject.","*Swim* doesn’t need *do* in this question."],
+     ["Questions with *can* need *did*, not *do*, in English.","Mei’s question doesn’t need *did* either."],
+     ["*Can* is a main verb here, so it needs *does*, not *do*.","*Can* isn’t a main verb. It’s a modal auxiliary."],
+     ["*Can* is already an auxiliary, so it moves alone: *Can you swim?*","We only use *do* when there’s no other auxiliary, and *can* is one."]]),
    Q("e5u6-q36","e5u6-l4",3,"A learner’s first language makes questions with a particle at the end and negatives with an ending on the verb. Why might English *do*-support be hard for her?",0,[
-     ["Her language has no separate helper verb, so the pattern is new.","Right. There is no direct match, so the pattern has to be learned from the start."],
-     ["Her language has no questions, so English questions are new.","Her language has questions. It just builds them another way."],
-     ["English uses *do* only in very formal speech, which she rarely hears.","*Do*-support is used in all registers."],
-     ["*Do* is irregular, so she must learn *did* and *done* first.","The irregular forms are not the main problem."]]),
+     ["Her language has no separate helper verb, so the pattern is new.","She can’t match the English pattern to anything in her own language, so she has to learn it from the beginning."],
+     ["Her language has no questions, so English questions are new.","Her language does have questions. It just builds them in another way."],
+     ["English uses *do* only in very formal speech, which she rarely hears.","English uses *do*-support in every register, so she’ll hear it all the time."],
+     ["*Do* is irregular, so she must learn *did* and *done* first.","*Did* and *done* are irregular, but they aren’t her main problem here."]]),
    /* ---- Lesson 5: clause types ---- */
    Q("e5u6-q37","e5u6-l5",1,"What is a **main clause**?",2,[
-     ["A clause that is longer than the other clauses","Length does not decide this."],
-     ["A clause that starts with *because* or *although* and has a verb","A *because*-clause is subordinate."],
-     ["A clause that is not part of another clause and can stand alone","Right. A subordinate clause is part of a larger clause."],
+     ["A clause that is longer than the other clauses","A main clause can be short or long. Length doesn’t decide it."],
+     ["A clause that starts with *because* or *although* and has a verb","A clause that starts with *because* or *although* is subordinate."],
+     ["A clause that is not part of another clause and can stand alone","A subordinate clause is different, because it’s part of a larger clause."],
      ["A clause that has no subject, only a verb","Every finite main clause has a subject."]]),
    Q("e5u6-q38","e5u6-l5",1,"Which is a **non-finite** verb form?",1,[
-     ["*wrote*","This is the past tense, so it is finite."],
-     ["*to write*","Right. The infinitive has no tense."],
-     ["*writes*","This is the present tense, so it is finite."],
-     ["*can write*","*Can* is finite."]]),
+     ["*wrote*","*Wrote* is in the past tense, so it’s finite."],
+     ["*to write*","*To write* is an infinitive, and infinitives don’t show tense."],
+     ["*writes*","*Writes* is in the present tense, so it’s finite."],
+     ["*can write*","*Can* is a finite verb, so *can write* is finite too."]]),
    Q("e5u6-q39","e5u6-l5",2,"In *I know that she left*, what is *that she left*?",0,[
-     ["A subordinate clause that is the object of *know*","Right. It does the job of an object."],
-     ["A main clause that can stand on its own as a sentence","It is part of the larger clause."],
-     ["A non-finite clause with no tense","*Left* is a past tense verb, so it is finite."],
-     ["An adverbial that says why she knew","It answers *what*, not *when* or *why*."]]),
+     ["A subordinate clause that is the object of *know*","The clause tells you what I know, so it works as an object."],
+     ["A main clause that can stand on its own as a sentence","*That she left* is part of the larger clause, so it can’t stand on its own."],
+     ["A non-finite clause with no tense","*Left* is a past tense verb, so the clause is finite."],
+     ["An adverbial that says why she knew","The clause tells you *what* I know. It doesn’t say *when* or *why*."]]),
    Q("e5u6-q40","e5u6-l5",2,"Which sentence contains a *to*-infinitive clause of **purpose**?",2,[
-     ["*She wants to leave before dinner.*","Here the clause is the object of *wants*."],
-     ["*To leave now would be rude.*","Here the clause is the subject."],
-     ["*She went to Osaka to see her aunt.*","Right. *To see her aunt* says why she went."],
-     ["*She likes swimming in the sea.*","This has an *-ing* clause."]]),
+     ["*She wants to leave before dinner.*","Here the *to*-infinitive clause is the object of *wants*."],
+     ["*To leave now would be rude.*","Here the *to*-infinitive clause is the subject of the sentence."],
+     ["*She went to Osaka to see her aunt.*","*To see her aunt* tells you why she went to Osaka."],
+     ["*She likes swimming in the sea.*","This sentence has an *-ing* clause, not a *to*-infinitive clause."]]),
    Q("e5u6-q41","e5u6-l5",2,"How many clauses are in *Because it rained, we stayed home*?",1,[
-     ["One","There are two verbs, so there are two clauses."],
-     ["Two","Right. *Because it rained* is subordinate, and *we stayed home* is the main clause."],
-     ["Three","Only two verbs appear."],
-     ["Four","Only two verbs appear."]]),
+     ["One","The sentence has two verbs, *rained* and *stayed*, so it has more than one clause."],
+     ["Two","*Because it rained* is a subordinate clause, and *we stayed home* is the main clause."],
+     ["Three","The sentence only has two verbs, so there can’t be three clauses."],
+     ["Four","Count the verbs. There are only two, *rained* and *stayed*, so four clauses is too many."]]),
    Q("e5u6-q42","e5u6-l5",2,"What do descriptive grammars call the *-ing* form that school grammars call a gerund or a present participle?",3,[
-     ["An infinitive","An infinitive is the base form."],
-     ["A past participle","This is the *-ed* form."],
-     ["A tense form","*-ing* does not show tense."],
-     ["A gerund-participle","Right. It is one form with two uses."]]),
+     ["An infinitive","The infinitive is the base form of the verb, not the *-ing* form."],
+     ["A past participle","A past participle is the *-ed* form of a verb."],
+     ["A tense form","The *-ing* form doesn’t show tense."],
+     ["A gerund-participle","*Gerund-participle* is one name for the form, because it’s the same form with two uses."]]),
    Q("e5u6-q43","e5u6-l5",3,"“Standing at the door, the guard checked the tickets.” What is the understood subject of *standing*?",0,[
-     ["*the guard*","Right. The understood subject of a non-finite clause comes from the main clause."],
-     ["*the tickets*","The tickets are the object of *checked*."],
-     ["*the door*","The door is part of a preposition phrase."],
-     ["*nobody*","A non-finite clause has an understood subject."]]),
+     ["*the guard*","The understood subject of a non-finite clause comes from the main clause, so the guard is the one standing at the door."],
+     ["*the tickets*","*The tickets* is the object of *checked*. The tickets aren’t standing at the door."],
+     ["*the door*","*The door* is part of the preposition phrase *at the door*."],
+     ["*nobody*","A non-finite clause does have an understood subject, even though you don’t see it."]]),
    Q("e5u6-q44","e5u6-l5",3,"A learner says “I enjoy to swim.” Which statement is the best explanation?",2,[
-     ["The sentence is correct; *enjoy to* is just less common than *enjoy -ing*.","*Enjoy* takes an *-ing* form."],
-     ["*Enjoy* is not a verb, so it cannot take *to*.","*Enjoy* is a verb."],
-     ["*Enjoy* takes *-ing* and *want* takes *to*: each verb has its pattern.","Right. A learner dictionary shows the pattern."],
-     ["*To* can never come after a verb in English.","*Want to swim* is correct."]]),
+     ["The sentence is correct; *enjoy to* is just less common than *enjoy -ing*.","*Enjoy to* isn’t a less common choice. *Enjoy* takes an *-ing* form."],
+     ["*Enjoy* is not a verb, so it cannot take *to*.","*Enjoy* is a verb. The problem is the form that comes after it."],
+     ["*Enjoy* takes *-ing* and *want* takes *to*: each verb has its pattern.","If you aren’t sure about the pattern of a verb, look it up in a learner dictionary."],
+     ["*To* can never come after a verb in English.","*To* can follow some verbs. *Want to swim* is correct, for example."]]),
    Q("e5u6-q45","e5u6-l5",3,"Which pair of sentences shows a verb that changes its meaning with the pattern?",1,[
-     ["*She enjoys swimming.* and *She likes swimming.*","These two verbs have similar meanings."],
-     ["*She stopped smoking.* and *She stopped to smoke.*","Right. The first means she quit, and the second means she paused in order to smoke."],
-     ["*She can swim.* and *She could swim.*","These show a change of tense, not of pattern."],
-     ["*She left.* and *She leaves.*","These show a change of tense, not of pattern."]])
+     ["*She enjoys swimming.* and *She likes swimming.*","Both verbs have the same pattern here, and their meanings are similar."],
+     ["*She stopped smoking.* and *She stopped to smoke.*","In the first sentence, she quit smoking. In the second, she paused what she was doing in order to smoke."],
+     ["*She can swim.* and *She could swim.*","These two sentences differ in tense. The pattern after the verb stays the same."],
+     ["*She left.* and *She leaves.*","*Left* is past and *leaves* is present, so only the tense changes."]])
   ]
 });
 })();

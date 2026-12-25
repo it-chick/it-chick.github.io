@@ -137,7 +137,7 @@ ICA.addUnit({
         {t:"USB flash drive", b:2, why:"A flash drive keeps files that you can carry to another computer. It doesn’t calculate or display anything."},
         {t:"Printer", b:3, why:"The printer puts the computer’s results onto paper."},
         {t:"Headphones", b:3, why:"The sound goes from the computer to you, so headphones are an output device."}
-      ], why:"Each part has a main job. Some parts (a touchscreen, a network connection) do two, but these seven each have one clear job."},
+      ], why:"A few computer parts, like a touchscreen or a network connection, do two jobs. These seven each have one main job."},
       {id:"t1u1-l1-x2", type:"sort", q:"Hardware or software?", buckets:["Hardware","Software"], items:[
         {t:"Web browser", b:1, why:"A web browser is a program. You can install and update it, but you can’t touch it."},
         {t:"Charging cable", b:0, why:"You can hold a charging cable in your hand, so it’s hardware."},
@@ -148,12 +148,12 @@ ICA.addUnit({
         {t:"A downloaded game", b:1, why:"A game is made of instructions and data on your storage. You can delete it and install it again."}
       ]},
       {id:"t1u1-l1-x3", after:3, type:"mcq", q:"Which of these are computers? Choose all that apply.", options:[
-        {t:"A smartwatch", ok:true, why:"It has a processor, memory, storage and an operating system, and it runs apps."},
-        {t:"A home Wi-Fi router", ok:true, why:"It runs software on a processor to direct network traffic. It has no screen, but it is a computer (and needs updates)."},
-        {t:"A smart TV", ok:true, why:"It runs an operating system and apps, and it receives software updates."},
-        {t:"A paper notebook", why:"It stores information, but it cannot process anything or follow instructions."},
-        {t:"A wind-up mechanical clock", why:"Gears keep time, but there is no program and no data processing. It can’t be programmed to do anything else."}
-      ], why:"A computer follows stored instructions to process data. Screens and keyboards are optional."},
+        {t:"A smartwatch", ok:true, why:"A smartwatch has a processor, memory, storage and an operating system, and it runs apps."},
+        {t:"A home Wi-Fi router", ok:true, why:"A router runs software on a processor to direct network traffic. There’s no screen, but it’s still a computer, and it needs updates like one."},
+        {t:"A smart TV", ok:true, why:"Smart TVs run an operating system and apps, and they receive software updates."},
+        {t:"A paper notebook", why:"A notebook stores information, but it can’t process anything or follow instructions."},
+        {t:"A wind-up mechanical clock", why:"The gears keep time, but the clock has no program and doesn’t process any data. You can’t program it to do anything else."}
+      ], why:"A computer follows stored instructions to process data. It doesn’t need a screen or a keyboard to do that."},
       {id:"t1u1-l1-x4", type:"order", q:"Priya sends a voice message to her community group. Put what happens in order.", items:[
         {t:"She holds the record button and speaks into the microphone", why:"Input comes first: the microphone turns the sound of her voice into a signal."},
         {t:"The processor turns the sound into digital data and makes it smaller", why:"This step is processing: the program converts the recording and makes it smaller."},
@@ -162,16 +162,16 @@ ICA.addUnit({
         {t:"A friend’s phone downloads it and plays it through the speaker", why:"The last step is output again: the friend’s phone turns the data back into sound."}
       ]},
       {id:"t1u1-l1-x5", type:"mcq", q:"Lucía taps “Back up photos to the cloud”. Physically, where do her photos end up?", options:[
-        {t:"On storage in servers in the company’s data centers", ok:true, why:"The cloud is other organizations’ computers that you reach over the internet. Her photos are real files on real drives."},
-        {t:"Floating in the internet itself, not on any particular machine", why:"Data always has to be stored on some physical hardware. The internet only carries data between computers."},
-        {t:"In a satellite orbiting the Earth", why:"Satellites can carry internet signals in some places. But cloud storage is in data centers on the ground."},
-        {t:"Only on her phone, with a link to it saved online", why:"That would not protect her photos if the phone were lost. A cloud backup copies the files onto the company’s servers."}
+        {t:"On storage in servers in the company’s data centers", ok:true, why:"The cloud is made of other organizations’ computers that you reach over the internet. Lucía’s photos are real files on real drives."},
+        {t:"Floating in the internet itself, not on any particular machine", why:"Data always has to be stored on some physical hardware. The internet only carries it between computers."},
+        {t:"In a satellite orbiting the Earth", why:"Satellites can carry internet signals in some places, but cloud storage is in data centers on the ground."},
+        {t:"Only on her phone, with a link to it saved online", why:"If the photos were only on her phone, Lucía would lose them if she lost the phone. A cloud backup copies the files onto the company’s servers."}
       ]},
       {id:"t1u1-l1-x6", type:"match", q:"Match each problem to the job that is most likely failing.", pairs:[
-        ["Letters you type don’t appear anywhere","Input","Nothing is getting into the computer. Check the keyboard connection or battery first."],
+        ["Letters you type don’t appear anywhere","Input","Your typing isn’t getting into the computer. Check the keyboard’s connection or battery first."],
         ["“Storage full: can’t save photo”","Storage","The camera and the processor still work, but there’s no room left to keep the photo."],
         ["Screen stays black but you hear the start-up sound","Output","You can hear the computer, so it’s running. Only the picture isn’t reaching you."],
-        ["Everything freezes when many apps are open","Processing","The processor and working memory are overloaded by too much running at once."]
+        ["Everything freezes when many apps are open","Processing","Too many apps are running at once, and the processor and working memory can’t keep up."]
       ]},
       {id:"t1u1-l1-x7", type:"explain", q:"Explain to a friend why asking “which of the four jobs is failing?” is a good first step when a device misbehaves. Use one example.", prompt:"Every device does four jobs…", hint:"Name the four jobs, then think about what a black screen with a working start-up sound tells you.", model:"Every device does four jobs. Input brings information in. Processing follows instructions to work on it. Storage keeps it for later. Output gives you the result. If you work out which job is failing, you know where to look first instead of guessing. For example, a laptop’s screen stays black, but you hear the start-up sound. Processing is clearly working, so the problem is output: check the screen, its brightness or the display cable.", points:["Names the four jobs: input, processing, storage, output", "Says it tells you where to look first instead of guessing", "Gives an example and matches it to the right job"]}
     ],
@@ -268,16 +268,16 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l2-x1", type:"mcq", q:"Tomás’s phone box says **8 GB RAM · 256 GB**. He tells a friend, “My phone has 256 GB of memory.” What is the 256 GB actually measuring?", options:[
-        {t:"Storage: the space for photos, apps and files", ok:true, why:"The big number on a phone box is storage, which stays when the phone is off. RAM is the 8 GB figure."},
-        {t:"RAM: the working memory that open apps use while they run", why:"The RAM here is 8 GB. Storage is usually many times larger than RAM, which is a good clue."},
-        {t:"The speed of the processor", why:"Processor speed is measured in GHz, not GB. GB measures an amount of data."},
-        {t:"How much mobile data he can use each month", why:"That depends on his phone plan, not on the phone itself."}
-      ], why:"In everyday speech people say “memory” for both, but on a spec sheet RAM and storage are different parts."},
+        {t:"Storage: the space for photos, apps and files", ok:true, why:"The big number on a phone box is the storage, which keeps your things when the phone is off. The RAM is the 8 GB."},
+        {t:"RAM: the working memory that open apps use while they run", why:"This phone has 8 GB of RAM. Phones usually have many times more storage than RAM, so the size of the number is a good clue."},
+        {t:"The speed of the processor", why:"Processor speed is measured in GHz. GB measures an amount of data."},
+        {t:"How much mobile data he can use each month", why:"How much mobile data he can use depends on his phone plan, not on the phone itself."}
+      ], why:"People often say “memory” for both, but on a spec sheet, RAM and storage are different parts."},
       {id:"t1u1-l2-x2", type:"sort", q:"Does each statement describe RAM or storage?", buckets:["RAM","Storage"], items:[
         {t:"Empties when the power goes off", b:0, why:"RAM needs power to hold data, so it’s empty after the power goes off."},
-        {t:"Still has your photos after a restart", b:1, why:"Storage keeps data without power."},
+        {t:"Still has your photos after a restart", b:1, why:"Your photos are still there after a restart because storage keeps data without power."},
         {t:"Holds the apps and tabs you have open right now", b:0, why:"The things you have open are in RAM, because the processor can reach them quickly there."},
-        {t:"Where the operating system is installed", b:1, why:"The OS is kept in storage and loaded into RAM when the device starts."},
+        {t:"Where the operating system is installed", b:1, why:"The operating system is kept in storage and loaded into RAM when the device starts."},
         {t:"Running short makes the device slow when many things are open", b:0, why:"When there isn’t enough RAM, the system has to keep moving data in and out, and that feels slow."},
         {t:"Running short gives “can’t install update” messages", b:1, why:"Updates have to be saved on the device, so they need free storage."}
       ]},
@@ -287,11 +287,11 @@ ICA.addUnit({
         {v:2, tol:0, why:"You multiplied 4 by 0.5. To find how many tabs fit, divide the room left by the size of one tab: 4 ÷ 0.5 = 8."}
       ], hint2:"First take away what the operating system and the music app use. Then divide what is left by 0.5."},
       {id:"t1u1-l2-x4", type:"mcq", q:"Hana’s laptop is very slow during video calls. A built-in tool that shows how busy the laptop is (Task Manager, which Lesson 10 shows you) says **Memory 95% used**. Her storage settings show the drive is only **40% full**. What is most likely to help right away?", options:[
-        {t:"Close browser tabs and apps she isn’t using during the call", ok:true, why:"Memory (RAM) is nearly full, so freeing RAM gives the call room to run."},
-        {t:"Delete old photos to free up storage", why:"Storage is only 40% full, which is plenty of room. Deleting files frees storage, not RAM."},
-        {t:"Buy a bigger external hard drive", why:"An external drive adds storage, which isn’t the problem here."},
-        {t:"Restart the video call with her camera turned off", why:"That might save a little, but the call is not the main problem. With memory at 95%, closing the tabs and apps she isn’t using frees far more."}
-      ], why:"Always look at which resource is full before deciding what to fix."},
+        {t:"Close browser tabs and apps she isn’t using during the call", ok:true, why:"Her memory (RAM) is nearly full. Closing tabs and apps frees some of it, so the video call has room to run."},
+        {t:"Delete old photos to free up storage", why:"Her storage is only 40% full, so there’s plenty of room. Deleting photos frees storage, but it doesn’t free any RAM."},
+        {t:"Buy a bigger external hard drive", why:"An external drive adds storage, and Hana already has enough of that."},
+        {t:"Restart the video call with her camera turned off", why:"Turning off the camera might save a little, but the call isn’t the main problem. With memory at 95%, closing the tabs and apps she isn’t using frees far more."}
+      ], why:"Before you decide what to fix, check which resource is full."},
       {id:"t1u1-l2-x8", type:"explain", q:"A salesperson says: “This laptop has 512 GB of memory, so it will never slow down, however many tabs you open.” Explain what is wrong with that.", hint:"Is 512 GB more likely to be RAM or storage? Which one holds what you have open?", model:"512 GB is almost certainly the storage (the SSD), not the memory. Storage is the pantry: it keeps files, apps and the operating system even when the power is off. RAM is the countertop: it holds whatever is open right now and empties when you switch off. The number of tabs and apps you can keep open smoothly depends mainly on RAM. RAM is usually a few to a few dozen GB, so you would need to check the RAM figure instead.", points:["Says 512 GB is storage, not RAM", "Explains that RAM holds what is open right now", "Explains that storage keeps things when the power is off", "Says lots of open tabs depend mainly on RAM"]}
     ],
     apply:{
@@ -383,9 +383,9 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l2-x3", type:"match", q:"Match each part to the kitchen job it is most like.", pairs:[
-        ["CPU","The cook who follows the recipe","The CPU carries out instructions, one tiny step at a time."],
-        ["RAM","The countertop where today’s ingredients are laid out","RAM holds what is in use right now. Like a countertop wiped at the end of the day, it is cleared when the power goes off."],
-        ["SSD or hard disk","The pantry that keeps food for later","Storage keeps things even when the power is off, like food kept in the pantry overnight."],
+        ["CPU","The cook who follows the recipe","The CPU carries out a program’s instructions one tiny step at a time, like a cook following a recipe."],
+        ["RAM","The countertop where today’s ingredients are laid out","RAM holds what you’re using right now. It’s cleared when the power goes off, like a countertop that’s wiped at the end of the day."],
+        ["SSD or hard disk","The pantry that keeps food for later","Storage keeps things even when the power is off, like food that stays in the pantry overnight."],
         ["Motherboard","The corridors and wiring that connect every room","The motherboard connects every part, so the parts can pass data and power to each other."],
         ["Fan and heat pipes","The kitchen’s ventilation","The fan and heat pipes carry heat away, so the processor doesn’t have to slow down."]
       ]},
@@ -393,7 +393,7 @@ ICA.addUnit({
         {t:"Stores data on spinning magnetic disks", b:1, why:"A hard disk keeps data on spinning disks, and a moving arm reads it."},
         {t:"No moving parts", b:0, why:"An SSD stores data on flash memory chips, so nothing inside it has to move."},
         {t:"Usually cheaper for the same space, so popular for big backup drives", b:1, why:"You still get the most space for your money with a hard disk."},
-        {t:"Makes a laptop start up and open apps much faster", b:0, why:"SSDs are many times faster than hard disks."},
+        {t:"Makes a laptop start up and open apps much faster", b:0, why:"SSDs are many times faster than hard disks, so the system and apps load much sooner."},
         {t:"More easily damaged if dropped while running", b:1, why:"A hard disk has a moving arm and spinning disks, and a knock can damage them."},
         {t:"Same family of technology as a USB stick", b:0, why:"SSDs and USB sticks both use flash memory."}
       ]},
@@ -404,10 +404,10 @@ ICA.addUnit({
         {v:8, tol:0, why:"You divided 512 by 64, which shows that the total is 8 times the free space. Divide 64 by 512 and multiply by 100 instead."}
       ], hint2:"Free ÷ total, then × 100."},
       {id:"t1u1-l6-x2", type:"mcq", q:"Fatima wants a laptop for writing, spreadsheets, video calls and watching movies. A salesperson says she needs a dedicated graphics card. Is that right?", options:[
-        {t:"No. Integrated graphics handle these tasks, and a dedicated GPU adds cost, heat and battery drain", ok:true, why:"Integrated graphics are built for everyday work and video. A dedicated GPU helps with games, 3D design and heavy video editing."},
-        {t:"Yes. Every laptop needs a dedicated GPU to show a picture on the screen", why:"Integrated graphics in the main chip draw the screen on most laptops and every phone."},
-        {t:"Yes. A dedicated GPU makes spreadsheets calculate faster", why:"Spreadsheets mainly use the CPU. A dedicated GPU doesn’t help ordinary spreadsheet work."},
-        {t:"No. GPUs are only used in phones, not in laptops", why:"Laptops have GPUs too, usually integrated into the main chip."}
+        {t:"No. Integrated graphics handle these tasks, and a dedicated GPU adds cost, heat and battery drain", ok:true, why:"Integrated graphics are made for everyday work and video, so they’re enough for Fatima. A dedicated GPU helps with games, 3D design and heavy video editing."},
+        {t:"Yes. Every laptop needs a dedicated GPU to show a picture on the screen", why:"On most laptops and every phone, the integrated graphics in the main chip draw the screen."},
+        {t:"Yes. A dedicated GPU makes spreadsheets calculate faster", why:"Spreadsheets mainly use the CPU, so a dedicated GPU doesn’t help with ordinary spreadsheet work."},
+        {t:"No. GPUs are only used in phones, not in laptops", why:"Laptops have GPUs too. They’re usually integrated into the main chip."}
       ]}
     ],
     apply:{
@@ -511,31 +511,31 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l7-x1", after:1, type:"match", q:"Match each connection to the job it is best known for.", pairs:[
-        ["HDMI","Sending picture and sound to a TV or monitor","HDMI carries video and audio to screens and projectors."],
-        ["Bluetooth","Connecting wireless headphones that you paired once","Bluetooth is short-range radio for nearby devices."],
+        ["HDMI","Sending picture and sound to a TV or monitor","An HDMI cable carries both video and audio to screens and projectors."],
+        ["Bluetooth","Connecting wireless headphones that you paired once","Bluetooth is a short-range radio connection for devices near you, such as headphones."],
         ["Ethernet","A wired network connection to a router","An Ethernet cable has a clip and plugs into the router, so the connection is steady."],
         ["USB-A","A flat USB stick or an older mouse","USB-A is the flat, rectangular plug that fits only one way up."],
-        ["Wi-Fi","Joining a wireless network and the internet","Wi-Fi connects you by radio to a nearby router."]
+        ["Wi-Fi","Joining a wireless network and the internet","Wi-Fi connects your device by radio to a nearby router."]
       ]},
       {id:"t1u1-l2-x6", after:1, type:"mcq", q:"Leo forgets his laptop charger. He plugs his laptop into his small USB-C phone charger instead. The plug fits, but the laptop charges very slowly. What is the most likely reason?", options:[
-        {t:"The phone charger gives less power than the laptop needs", ok:true, why:"It fits, but USB-C is only a shape. The same plug can carry small or large amounts of charging power, and a small phone charger gives less than most laptops use."},
-        {t:"USB-C can never charge a laptop", why:"Many laptops charge over USB-C. How fast depends on the charger, the cable and the laptop."},
-        {t:"The laptop needs more RAM to charge faster", why:"RAM has nothing to do with charging."},
-        {t:"The laptop’s battery must be broken, because the charger works with his phone", why:"A charger that is fine for a phone may simply be too small for a laptop. That says nothing about the battery."}
+        {t:"The phone charger gives less power than the laptop needs", ok:true, why:"USB-C is only the shape of the plug. The same plug can carry a little power or a lot, and a small phone charger gives less than most laptops use."},
+        {t:"USB-C can never charge a laptop", why:"Many laptops do charge over USB-C. How fast they charge depends on the charger, the cable and the laptop."},
+        {t:"The laptop needs more RAM to charge faster", why:"RAM has nothing to do with charging, so adding more wouldn’t change the speed."},
+        {t:"The laptop’s battery must be broken, because the charger works with his phone", why:"A charger that’s fine for a phone may be too small for a laptop. Slow charging here doesn’t tell you anything about the battery."}
       ]},
-      {id:"t1u1-l7-x2", after:3, type:"number", q:"A laptop screen is listed as **1920 × 1200**. How many pixels (dots) does it have in total? Use your calculator app. Type the answer with no spaces, for example 1,000,000 or 1000000.", answer:2304000, tol:0, unit:"pixels", why:"1920 dots across × 1200 dots down = **2,304,000 pixels**, about 2.3 million.", wrongs:[
-        {v:3120, tol:0, why:"That adds 1920 and 1200. The dots form a grid, so multiply across by down."},
-        {v:1920, tol:0, why:"That is only one row. There are 1200 rows of 1920 dots each."},
-        {v:230400, tol:0, why:"Check the zeros: 1920 × 1200 = 2,304,000."}
+      {id:"t1u1-l7-x2", after:3, type:"number", q:"A laptop screen is listed as **1920 × 1200**. How many pixels (dots) does it have in total? Use your calculator app. Type the answer with no spaces, for example 1,000,000 or 1000000.", answer:2304000, tol:0, unit:"pixels", why:"The screen has 1920 dots across and 1200 dots down, and 1920 × 1200 = **2,304,000 pixels**, or about 2.3 million.", wrongs:[
+        {v:3120, tol:0, why:"You added 1920 and 1200. The dots form a grid, so multiply the number across by the number down."},
+        {v:1920, tol:0, why:"You counted only one row. The screen has 1200 rows of 1920 dots each."},
+        {v:230400, tol:0, why:"You’re missing a zero: 1920 × 1200 = 2,304,000."}
       ], hint2:"The screen is a grid of dots: multiply the number across by the number down."},
       {id:"t1u1-l2-x5", after:3, type:"spot", q:"Oluwaseun is choosing a budget Windows 11 laptop for study. Tap the specs that are likely to make it frustrating for everyday work.", ask:"is a likely problem", mono:true, parts:[
-        "Processor: ",{t:"4-core, up to 3.4 GHz", flag:false, why:"Plenty for documents, browsing and video calls."},
-        "\nMemory: ",{t:"4 GB RAM", flag:true, why:"That is exactly Windows 11’s minimum (see the rule of thumb in this lesson). A browser with several tabs plus a video call will often feel slow."},
-        "\nStorage: ",{t:"64 GB eMMC", flag:true, why:"That is exactly Windows 11’s minimum storage, and Microsoft notes updates may need more over time. Little room is left for files, and it usually can’t be upgraded."},
-        "\nDisplay: ",{t:"14-inch, 1920 × 1080", flag:false, why:"A normal, sharp number of pixels for this size."},
-        "\nPorts: ",{t:"USB-C, USB-A, HDMI", flag:false, why:"A useful mix: chargers, USB sticks and an external monitor all fit."},
-        "\nWireless: ",{t:"Wi-Fi 6, Bluetooth 5", flag:false, why:"Recent enough; nothing to worry about. Wi-Fi 7 is newer, but Wi-Fi 6 is fine for study."}
-      ], why:"Meeting the bare minimum is not the same as being comfortable. RAM and storage at the minimum are the usual causes of a frustrating cheap laptop."}
+        "Processor: ",{t:"4-core, up to 3.4 GHz", flag:false, why:"A 4-core processor at this speed is plenty for documents, browsing and video calls."},
+        "\nMemory: ",{t:"4 GB RAM", flag:true, why:"4 GB is the minimum for Windows 11 (see the rule of thumb in this lesson). With several browser tabs and a video call open, the laptop will often feel slow."},
+        "\nStorage: ",{t:"64 GB eMMC", flag:true, why:"64 GB is Windows 11’s minimum storage, and Microsoft notes that updates may need more over time. That leaves little room for files, and eMMC storage usually can’t be upgraded."},
+        "\nDisplay: ",{t:"14-inch, 1920 × 1080", flag:false, why:"1920 × 1080 is a normal number of pixels for a 14-inch screen, and it looks sharp."},
+        "\nPorts: ",{t:"USB-C, USB-A, HDMI", flag:false, why:"This is a useful mix of ports. Chargers, USB sticks and an external monitor can all be plugged in."},
+        "\nWireless: ",{t:"Wi-Fi 6, Bluetooth 5", flag:false, why:"Wi-Fi 7 is newer, but Wi-Fi 6 and Bluetooth 5 are recent enough and work fine for study."}
+      ], why:"A laptop that only meets the minimum will run, but it may not be comfortable to use. Too little RAM and storage are the usual reasons a cheap laptop is frustrating."}
     ],
     apply:{
       intro:"Read one real spec sheet against your own needs.",
@@ -632,7 +632,7 @@ ICA.addUnit({
       ]}
     ],
     try:[
-      {id:"t1u1-l3-x9", type:"number", q:"What is binary **1010** as an ordinary number?", answer:10, tol:0, unit:"", why:"The places, from the right, are worth 1, 2, 4 and 8. The 1s are in the 8 place and the 2 place: 8 + 2 = **10**.", wrongs:[
+      {id:"t1u1-l3-x9", type:"number", q:"What is binary **1010** as an ordinary number?", answer:10, tol:0, unit:"", why:"From the right, the places are worth 1, 2, 4 and 8. This number has a 1 in the 8 place and in the 2 place, so it’s 8 + 2 = **10**.", wrongs:[
         {v:1010, tol:0, why:"You read the digits as an ordinary number. In binary, each place is worth twice as much as the place to its right: 8, 4, 2, 1."},
         {v:5, tol:0, why:"You read the places from the wrong end (1, 2, 4, 8 from the left). The place on the right is worth 1."},
         {v:2, tol:0, why:"You counted the 1s. Add the values of the places that have a 1 instead: 8 + 2."}
@@ -646,17 +646,17 @@ ICA.addUnit({
         {t:"terabyte (TB)", why:"A terabyte is 1,000 GB, or a trillion bytes."}
       ]},
       {id:"t1u1-l3-x10", type:"sort", q:"Is each number counting **bits** (small b) or **bytes** (big B)?", buckets:["Bits","Bytes"], items:[
-        {t:"“300 Mbps” on an internet plan", b:0, why:"The small b means bits. Internet speeds are sold in bits per second."},
-        {t:"“4.2 MB” next to a photo", b:1, why:"The big B means bytes. File sizes are counted in bytes."},
+        {t:"“300 Mbps” on an internet plan", b:0, why:"The small b means bits, and internet speeds are sold in bits per second."},
+        {t:"“4.2 MB” next to a photo", b:1, why:"The big B means bytes, and file sizes are counted in bytes."},
         {t:"“256 GB” on a phone box", b:1, why:"Storage is measured in bytes, so the B is a capital letter."},
         {t:"“1 Gbps” fiber plan", b:0, why:"Gbps means gigabits per second. It’s a speed, so it counts bits."},
         {t:"“12 kB” for a short email", b:1, why:"12 kB is a file size, and file sizes are counted in bytes."}
       ], why:"Look at the letter: a small b means bits, and a capital B means bytes. Speeds are given in bits, and sizes are given in bytes."},
       {id:"t1u1-l3-x1", type:"number", q:"Sione has **64 GB** free on his phone. His photos average **4 MB** each. Using decimal units (1 GB = 1,000 MB), about how many more photos fit?", answer:16000, tol:0, unit:"photos", why:"First, turn gigabytes into megabytes: 64 × 1,000 = 64,000 MB. Then divide by the size of one photo: 64,000 MB ÷ 4 MB = **16,000 photos**.", wrongs:[
         {v:16384, tol:0, why:"You used 1 GB = 1,024 MB. The question asks for decimal units, so use 1,000."},
-        {v:16, tol:0, why:"You divided 64 by 4 without converting GB to MB first. 64 GB is 64,000 MB."},
-        {v:128000, tol:0, why:"You multiplied by 8. That converts bytes to bits, which only matters for speeds. Both sizes here are already in bytes."},
-        {v:2000, tol:0, why:"You divided by 8. There is no bits-to-bytes step here: both sizes are in bytes."}
+        {v:16, tol:0, why:"You divided 64 by 4, but the 64 is in GB and the 4 is in MB. Convert first: 64 GB is 64,000 MB."},
+        {v:128000, tol:0, why:"You multiplied by 8, which turns bytes into bits. You only need that for speeds, and both sizes here are already in bytes."},
+        {v:2000, tol:0, why:"You divided by 8, which turns bits into bytes. Both sizes here are already in bytes, so you can skip that step."}
       ], hint2:"Convert 64 GB to MB first, then divide by the size of one photo."}
     ],
     apply:{
@@ -763,29 +763,29 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l3-x4", type:"number", q:"Mei’s internet plan is **200 Mbps**. What is the fastest a download could possibly show, in **MB/s**?", answer:25, tol:0, unit:"MB/s", why:"To turn megabits into megabytes, divide by 8: 200 ÷ 8 = **25 MB/s**. Real downloads are usually a little slower.", wrongs:[
-        {v:200, tol:0, why:"Mbps and MB/s aren’t the same unit. There are 8 bits in a byte, so divide by 8."},
-        {v:1600, tol:0, why:"You multiplied by 8. Going from bits to bytes gives a smaller number, because a byte is the bigger unit."}
+        {v:200, tol:0, why:"Mbps and MB/s are different units. A byte has 8 bits, so divide by 8."},
+        {v:1600, tol:0, why:"You multiplied by 8. A byte is bigger than a bit, so when you go from bits to bytes, the number gets smaller."}
       ]},
       {id:"t1u1-l3-x2", after:2, type:"number", q:"Kenji downloads a **3 GB** game update on a **100 Mbps** connection. At best, how many **minutes** will it take? (Use 1 GB = 1,000 MB.)", answer:4, tol:0.05, unit:"minutes", why:"3 GB is 3,000 MB, and 3,000 × 8 = 24,000 megabits. Now divide by the speed: 24,000 ÷ 100 Mbps = 240 seconds, or **4 minutes**.", wrongs:[
         {v:0.5, tol:0.01, why:"You forgot to multiply by 8. If you calculate 3,000 MB ÷ 100 = 30 seconds, you treat megabits as megabytes. A byte is 8 bits, so the download takes 8 times longer."},
-        {v:240, tol:0, why:"240 is right, but in **seconds**. The question asks for minutes: 240 ÷ 60 = 4."},
+        {v:240, tol:0, why:"You found the time in **seconds**. The question asks for minutes, so divide by 60: 240 ÷ 60 = 4."},
         {v:30, tol:0, why:"You calculated 3,000 ÷ 100, which gives seconds, and you left out the × 8. Turn the megabytes into megabits first."}
       ]},
-      {id:"t1u1-l3-x3", type:"number", q:"Dmitri buys a laptop with a **512 GB** SSD (as printed on the box, 512,000,000,000 bytes). Windows shows sizes in binary units (dividing by 1,024 three times) but labels them “GB”. About what total size will Windows show? Give one decimal place. (The shortcut × 0.93 gets you close.)", answer:476.8, tol:0.9, unit:"“GB”", why:"512,000,000,000 ÷ (1,024 × 1,024 × 1,024) = 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8**. The shortcut gives 512 × 0.93 ≈ 476.2, which is close. Windows shows about 476 GB. Nothing is missing: it is the same number of bytes on a different ruler.", wrongs:[
-        {v:512, tol:0, why:"That’s the box figure in decimal GB. Windows divides by 1,024 at each step, so the number comes out smaller."},
-        {v:500, tol:0.5, why:"You divided by 1.024 only once (512 × 1,000 ÷ 1,024). The bytes have to be divided by 1,024 three times: KiB, then MiB, then GiB."},
-        {v:549.8, tol:1, why:"You multiplied by 1.074 instead of dividing. Binary units are bigger, so the same bytes make **fewer** of them."}
+      {id:"t1u1-l3-x3", type:"number", q:"Dmitri buys a laptop with a **512 GB** SSD (as printed on the box, 512,000,000,000 bytes). Windows shows sizes in binary units (dividing by 1,024 three times) but labels them “GB”. About what total size will Windows show? Give one decimal place. (The shortcut × 0.93 gets you close.)", answer:476.8, tol:0.9, unit:"“GB”", why:"512,000,000,000 ÷ (1,024 × 1,024 × 1,024) = 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8**. The shortcut gives 512 × 0.93 ≈ 476.2, which is close. Windows shows about 476 GB, but nothing is missing. The number of bytes is the same, and Windows just counts them in bigger units.", wrongs:[
+        {v:512, tol:0, why:"512 is the number on the box, in decimal GB. Windows divides by 1,024 at each step, so it shows a smaller number."},
+        {v:500, tol:0.5, why:"You divided by 1.024 only once (512 × 1,000 ÷ 1,024). The bytes have to be divided by 1,024 three times: first to KiB, then to MiB, then to GiB."},
+        {v:549.8, tol:1, why:"You multiplied by 1.074 instead of dividing. Binary units are bigger, so you need **fewer** of them for the same number of bytes."}
       ]},
       {id:"t1u1-l3-x5", type:"mcq", q:"Ana pays for **50 Mbps** internet. While downloading a big file, her browser shows **6 MB/s**. What’s going on?", options:[
-        {t:"Nothing is wrong: 50 Mbps ÷ 8 is about 6.25 MB/s", ok:true, why:"Her internet company measures in megabits. Her browser measures in megabytes. 6 MB/s is almost exactly what 50 Mbps can deliver, so she is getting nearly the full speed."},
-        {t:"She’s getting only about an eighth of what she pays for", why:"That compares 6 megabytes with 50 megabits. Convert first: 6 MB/s × 8 = 48 Mbps, which is close to 50."},
-        {t:"Her browser is showing the wrong number", why:"The browser is right; it just uses a different unit (MB/s) from the plan (Mbps)."},
-        {t:"Her plan must really be 6 Mbps", why:"6 Mbps would give only about 0.75 MB/s. Her download is much faster than that."}
+        {t:"Nothing is wrong: 50 Mbps ÷ 8 is about 6.25 MB/s", ok:true, why:"Ana’s internet company measures in megabits, and her browser measures in megabytes. 50 Mbps can deliver about 6.25 MB/s at most, so at 6 MB/s she’s getting nearly the full speed."},
+        {t:"She’s getting only about an eighth of what she pays for", why:"You can’t compare 6 megabytes with 50 megabits directly. Convert first: 6 MB/s × 8 = 48 Mbps, which is close to 50."},
+        {t:"Her browser is showing the wrong number", why:"The browser’s number is right. It uses MB/s, while her plan is given in Mbps."},
+        {t:"Her plan must really be 6 Mbps", why:"A 6 Mbps plan would give her only about 0.75 MB/s, and her download is much faster than that."}
       ]},
       {id:"t1u1-l3-x6", type:"match", q:"Match each unit to what it means.", pairs:[
         ["bit","A single 0 or 1","A bit is the smallest unit of data. It’s one binary digit, 0 or 1."],
-        ["byte","8 bits","Bits are grouped in eights to make a byte."],
-        ["MB (megabyte, decimal)","1,000,000 bytes","Decimal SI prefixes go up by 1,000 at each step."],
+        ["byte","8 bits","A byte is a group of eight bits."],
+        ["MB (megabyte, decimal)","1,000,000 bytes","Decimal (SI) prefixes go up by 1,000 at each step. Mega is two steps up, so it’s 1,000 × 1,000 bytes."],
         ["GiB (gibibyte)","1,073,741,824 bytes","“Gi” is a binary prefix, so a gibibyte is 1,024 × 1,024 × 1,024 bytes."],
         ["Mbps","Millions of bits per second","Mbps is a speed, and the lowercase b means bits. Divide it by 8 to get MB/s."]
       ]},
@@ -793,9 +793,9 @@ ICA.addUnit({
         {t:"“1 TB” printed on an external drive’s box", b:0, why:"Companies that make drives use decimal units, so 1 TB is 1,000 GB."},
         {t:"A size shown as “GiB”", b:1, why:"The “i” in GiB shows that the unit is binary."},
         {t:"A file size shown in macOS Finder", b:0, why:"Current versions of macOS count in decimal units, so the size matches the one on the box."},
-        {t:"A drive size shown in Windows File Explorer", b:1, why:"Windows calculates in binary units, even though it labels them “GB”."},
+        {t:"A drive size shown in Windows File Explorer", b:1, why:"Windows calculates drive sizes in binary units, even though it labels them “GB”."},
         {t:"“16 GB” of RAM", b:1, why:"RAM sizes are counted in binary units, so 16 GB of RAM is really 16 GiB."},
-        {t:"“MiB” in a Linux disk tool", b:1, why:"MiB is the binary mebibyte, 1,048,576 bytes."}
+        {t:"“MiB” in a Linux disk tool", b:1, why:"MiB stands for mebibyte, a binary unit of 1,048,576 bytes."}
       ]},
       {id:"t1u1-l3-x8", type:"explain", q:"Sofia pays for a 200 Mbps internet plan, but a game download shows about 20 MB/s. She thinks she is being cheated. Explain why this is normal.", size:"2–3 sentences", hint:"Look closely at the letter case: b and B.", model:"Internet plans are sold in megabits per second (Mbps). Download screens show megabytes per second (MB/s). One byte is eight bits. So 200 Mbps ÷ 8 is at most about 25 MB/s. Real downloads are usually a little below that best case. The Wi-Fi signal, other people on the connection, the server and the network itself all take a share. So about 20 MB/s is close to what the plan can deliver.", points:["Says Mbps is bits and MB/s is bytes", "Divides by 8 to get a best case of about 25 MB/s", "Gives a reason real downloads are slower than the best case"]}
     ],
@@ -910,12 +910,12 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l4-x1", type:"match", q:"Match each operating system to the devices it typically runs on.", pairs:[
-        ["Windows","PCs and laptops from many different makers","Microsoft licenses Windows to many computer makers."],
-        ["macOS","Mac computers only","Apple makes macOS for its own computers."],
+        ["Windows","PCs and laptops from many different makers","Microsoft licenses Windows to many computer makers, so you’ll find it on lots of different brands."],
+        ["macOS","Mac computers only","Apple makes macOS only for its own computers."],
         ["ChromeOS","Chromebooks","ChromeOS is Google’s operating system. It’s built around the browser, and it runs on Chromebooks from several makers."],
         ["iOS","iPhone","iOS is the operating system that Apple makes for its phones."],
         ["Android","Phones and tablets from many makers","Google develops Android, and phone makers change it for their own devices."],
-        ["Linux","Most web servers, and PCs of people who install it","Linux is free and open source, and very common on servers."]
+        ["Linux","Most web servers, and PCs of people who install it","Linux is free and open source, and it’s very common on servers."]
       ]},
       {id:"t1u1-l4-x2", type:"sort", q:"Is each task done by the **operating system** or by an **app**?", buckets:["Operating system","App"], items:[
         {t:"Decides which program gets the processor next", b:0, why:"Many programs want to use the processor at the same time, and the operating system decides which one goes next."},
@@ -927,10 +927,10 @@ ICA.addUnit({
         {t:"Calculates totals in a budget spreadsheet", b:1, why:"The spreadsheet app does the calculating."}
       ]},
       {id:"t1u1-l4-x6", type:"mcq", q:"Dmitri uses an **administrator** account every day. He opens an email attachment that tries to install software for all users. If he had been using a **standard** account, what would most likely happen?", options:[
-        {t:"Windows would ask for an administrator password first", ok:true, why:"Standard accounts can’t make system-wide changes without an administrator’s password. An administrator only sees a box with Yes and No buttons, which is easy to click through. The password prompt gives him a real chance to stop."},
-        {t:"Nothing different: account type makes no difference to security", why:"Account type decides what programs running as you are allowed to change. That is exactly what limits harmful software."},
-        {t:"The attachment couldn’t have opened at all", why:"Standard accounts can open files normally. The protection applies to system-wide changes."},
-        {t:"He would be completely protected from all harm", why:"A standard account limits damage but isn’t a full shield. Harmful software could still reach his own files, which is why backups matter."}
+        {t:"Windows would ask for an administrator password first", ok:true, why:"A standard account can’t make system-wide changes without an administrator’s password. With an administrator account, Dmitri only sees a box with Yes and No buttons, which is easy to click through. Having to type a password gives him a real chance to stop."},
+        {t:"Nothing different: account type makes no difference to security", why:"A program that you run can only change what your account is allowed to change, so the account type limits what harmful software can do."},
+        {t:"The attachment couldn’t have opened at all", why:"Dmitri could still open files normally with a standard account. The protection applies to system-wide changes."},
+        {t:"He would be completely protected from all harm", why:"A standard account limits the damage, but it can’t stop everything. Harmful software could still reach his own files, so he needs backups too."}
       ]},
       {id:"t1u1-l4-x7", type:"explain", q:"Explain to a friend what the operating system is doing while a music app and a web browser are both open.", hint:"Think of the hotel manager: rooms, the elevator, keeping guests apart.", model:"The operating system is the main program that runs the device and lets every other program share it safely. With music and a browser open, it decides which one gets the processor next and shares out the memory. The apps don’t control the speakers or Wi-Fi chip themselves: they ask the OS, which uses drivers to talk to the hardware. It keeps track of any files they save, and it keeps the apps apart so one can’t read or break the other’s data.", points:["Says it runs the device and lets programs share it", "Mentions sharing the processor or memory between the apps", "Says apps reach the hardware through the OS (and drivers)", "Mentions keeping apps apart or protecting the system"]}
     ],
@@ -1029,23 +1029,23 @@ ICA.addUnit({
       {id:"t1u1-l9-x1", type:"sort", q:"Installed app or web app?", buckets:["Installed app","Web app"], items:[
         {t:"You open a web address and start typing a document, with nothing to download", b:1, why:"A web app runs in the browser and loads from a server, so you don’t install anything."},
         {t:"You tap Get in the App Store, and an icon appears on the Home Screen", b:0, why:"An app from the App Store is downloaded onto the device and runs from its storage."},
-        {t:"It keeps working on a plane with no internet", b:0, why:"Installed apps usually work offline. Web apps usually need a connection."},
+        {t:"It keeps working on a plane with no internet", b:0, why:"Installed apps usually work without internet. Web apps usually need a connection."},
         {t:"You always get the newest version, without installing updates", b:1, why:"A web app is updated on the server, so you get the newest version each time you open it."},
         {t:"It uses several hundred MB of your phone’s storage", b:0, why:"An installed app takes up space on your phone. A web app uses very little."}
       ]},
       {id:"t1u1-l4-x3", type:"mcq", q:"Oluwaseun wants a free PDF reader for his Windows laptop. Which is the safest way to get one?", options:[
-        {t:"Install it from the Microsoft Store, or from the developer’s official website reached by typing its address", ok:true, why:"Official stores and the developer’s own website are the trusted places. Typing the address yourself avoids look-alike sites."},
-        {t:"Click the first “Download Free PDF Reader” ad in the search results", why:"Search ads are sometimes bought by look-alike sites that bundle unwanted or harmful software."},
-        {t:"Install a file a stranger shared in a community group chat", why:"Files sent in chats can contain malware, and there’s no way to know where they came from."},
+        {t:"Install it from the Microsoft Store, or from the developer’s official website reached by typing its address", ok:true, why:"Official stores and the developer’s own website are the places you can trust. When you type the address yourself, you avoid look-alike sites."},
+        {t:"Click the first “Download Free PDF Reader” ad in the search results", why:"Search ads are sometimes bought by look-alike sites that add unwanted or harmful software to the download."},
+        {t:"Install a file a stranger shared in a community group chat", why:"Files sent in chats can contain malware, and Oluwaseun has no way to know where this one came from."},
         {t:"Download a “cracked” copy of a paid PDF editor", why:"Cracked software is a very common way to spread malware, and it’s illegal in most places."}
       ]},
       {id:"t1u1-l4-x4", type:"mcq", q:"A new photo-editing app, which also lets you take new photos from inside the app, asks for several permissions. Which ones fit its job? Choose all that apply.", options:[
-        {t:"Access to the photos you select", ok:true, why:"It needs your photos to edit them. Choosing selected photos only is even better."},
-        {t:"Camera", ok:true, why:"The app offers to take new photos, so camera access fits its job. You could still refuse and edit existing photos only."},
-        {t:"Your contacts", why:"Editing photos doesn’t need your address book. This is a warning sign that it wants to collect data."},
-        {t:"Your call history", why:"Nothing about photo editing needs to know who you phone."},
-        {t:"Your precise location, all the time", why:"A photo editor has no need to track you all the time."}
-      ], why:"For each request ask: does this app need it to do its job?"},
+        {t:"Access to the photos you select", ok:true, why:"The app needs your photos so it can edit them. It’s even better if you only give it the photos you select."},
+        {t:"Camera", ok:true, why:"The app lets you take new photos, so it makes sense that it asks for the camera. You could still refuse and only edit photos you already have."},
+        {t:"Your contacts", why:"An app doesn’t need your address book to edit photos. A request like this is a warning sign that it wants to collect data."},
+        {t:"Your call history", why:"The app doesn’t need to know who you phone to edit a photo."},
+        {t:"Your precise location, all the time", why:"A photo editor has no reason to track where you are all the time."}
+      ], why:"For each request, ask yourself if the app needs it to do its job."},
       {id:"t1u1-l4-x5", type:"order", q:"Put these steps for installing a new app safely in order.", items:[
         {t:"Decide what you need the app to do and check it supports your operating system", why:"First, know what you need. Then you won’t install an app that doesn’t run on your device."},
         {t:"Find it in the official app store or on the developer’s official site", why:"Choose a source that you can trust before you download anything."},
@@ -1167,7 +1167,7 @@ ICA.addUnit({
         {t:"Wait a minute in case it recovers, and note any message on screen", why:"An app sometimes starts working again by itself. If it doesn’t, the message on the screen will help you later."},
         {t:"Try to close the app normally", why:"Closing the app normally is the safest way, so try that first."},
         {t:"Force it to close (End task or Force Quit)", why:"If the app won’t close normally, force it to close. You may lose work that you haven’t saved in that app."},
-        {t:"Restart the device", why:"If the problem comes back, a restart clears memory and reloads everything."},
+        {t:"Restart the device", why:"If the problem comes back after the earlier steps, restart the device. A restart clears the memory and loads everything again."},
         {t:"Check for updates to the app and the operating system", why:"The problem may be a known bug that an update has already fixed."},
         {t:"Search the exact error message or contact the app’s support", why:"If the simple steps didn’t help, look for help with this exact problem."}
       ]},
@@ -1178,16 +1178,16 @@ ICA.addUnit({
         ["Windows laptop","Hold the power button until it turns off, then press it again","When you hold the power button, the laptop is forced to turn off. You lose any work that isn’t saved."]
       ]},
       {id:"t1u1-l5-x10", after:3, type:"mcq", q:"Mei’s Android phone was working, but now the screen ignores every touch, and the buttons inside apps do nothing. What should she do first?", options:[
-        {t:"Press and hold the power button until the phone restarts", ok:true, why:"A normal restart needs the screen. Holding the power button forces a restart without it. Google says it can take up to about a minute."},
-        {t:"Do a factory reset from the recovery menu", why:"A factory reset erases everything on the phone. It is a last step after a backup, never the first."},
-        {t:"Tap Restart in the power menu", why:"The screen doesn’t respond, so she can’t tap anything. That is exactly when a force restart is needed."},
-        {t:"Wait for the battery to run out completely, however long that takes", why:"That can take many hours. A force restart with the button does the same job in about a minute."}
+        {t:"Press and hold the power button until the phone restarts", ok:true, why:"Mei needs a working screen for a normal restart. Holding the power button forces the phone to restart without it. Google says this can take up to about a minute."},
+        {t:"Do a factory reset from the recovery menu", why:"A factory reset erases everything on the phone. Try it only as a last step, after making a backup."},
+        {t:"Tap Restart in the power menu", why:"Mei can’t tap Restart, because the screen doesn’t respond to touch. She needs a way to restart the phone without the screen."},
+        {t:"Wait for the battery to run out completely, however long that takes", why:"Waiting for an empty battery can take many hours. If she holds the button, the phone restarts in about a minute."}
       ]},
       {id:"t1u1-l5-x2", type:"mcq", q:"Fatima’s Windows laptop has a strange glitch. She chose **Shut down**, turned it on again, and the glitch is still there. A colleague says, “Choose **Restart** instead.” Why might that help?", options:[
-        {t:"With Fast Startup on, only Restart does a full fresh start", ok:true, why:"With Fast Startup on, Shut down saves the core of Windows to storage, like hibernating. Microsoft says Fast Startup doesn’t apply to Restart, so a stuck state can survive shut down but not restart."},
-        {t:"Restart is just a quicker way to do exactly the same thing", why:"On Windows with Fast Startup on, they really are different. That difference is why the advice works."},
-        {t:"Restart deletes temporary files and frees storage", why:"Restarting clears RAM, not storage. It doesn’t delete your files."},
-        {t:"Restart reinstalls Windows from scratch", why:"Restart only loads Windows again from storage. Reinstalling is a much bigger step."}
+        {t:"With Fast Startup on, only Restart does a full fresh start", ok:true, why:"With Fast Startup on, Shut down saves the core of Windows to storage, a bit like hibernating. A glitch can be saved along with it and come back. Microsoft says Fast Startup doesn’t apply to Restart, so Windows starts fresh."},
+        {t:"Restart is just a quicker way to do exactly the same thing", why:"When Fast Startup is on, Windows does different things for Restart and Shut down, so her colleague’s advice makes sense."},
+        {t:"Restart deletes temporary files and frees storage", why:"Restarting clears the RAM. It doesn’t delete files or free any storage."},
+        {t:"Restart reinstalls Windows from scratch", why:"Restart only loads Windows again from storage. Reinstalling Windows is a much bigger step."}
       ]},
       {id:"t1u1-l5-x8", type:"explain", q:"Why does restarting fix so many device problems? And why, on a Windows PC, is Restart better than Shut down for this?", hint:"What is in RAM after a device has been running for days? What does Fast Startup save?", model:"While a device runs, small problems pile up: an app gets stuck, memory isn’t handed back, a driver gets confused or an update is half-finished. A restart empties RAM, ends every program, loads the operating system and drivers again from storage and finishes updates, so you start again from a clean state. On Windows with Fast Startup on, Shut down saves the core of Windows to storage, like hibernating, so some stuck states survive it. Restart always does a full fresh start.", points:["Says small problems build up while a device runs", "Says a restart empties RAM and loads the system again from a clean state", "Explains that Fast Startup keeps the Windows core between shutdowns", "Concludes that Restart gives the full fresh start"]}
     ],
@@ -1321,7 +1321,7 @@ ICA.addUnit({
         {t:"Items already in the Recycle Bin or Trash", b:0, why:"She has already decided to delete these files. The space is only free after she empties the bin."},
         {t:"Apps she hasn’t used for a year", b:0, why:"She can install these apps again from the official store if she needs them later."},
         {t:"The only copy of her family videos", b:1, why:"If she deletes the only copy, the videos are gone. She should first copy them to an external drive or cloud storage."},
-        {t:"Unfamiliar files inside the Windows system folder", b:1, why:"System files keep Windows running. Deleting them can stop the computer from starting."},
+        {t:"Unfamiliar files inside the Windows system folder", b:1, why:"System files keep Windows running, and deleting them can stop the computer from starting."},
         {t:"Duplicate copies of photos already backed up elsewhere", b:0, why:"There’s already a safe copy somewhere else, so the duplicates only take up space."}
       ]},
       {id:"t1u1-l5-x4", type:"match", q:"Match each symptom to the best first tool or action.", pairs:[
@@ -1332,25 +1332,25 @@ ICA.addUnit({
         ["A burning smell from the charger","Unplug it if safe, stop using it and get help","A burning smell can mean danger. Stop trying to fix it yourself, and get professional help."]
       ]},
       {id:"t1u1-l5-x5", type:"spot", q:"Kenji sends this message to his workplace help desk. Tap the parts that actually help someone find the problem.", ask:"is a useful detail", parts:[
-        {t:"Hi, my computer is broken.", flag:false, why:"Too vague: it doesn’t say what is wrong."},
-        " ",{t:"It’s my Windows 11 laptop.", flag:true, why:"The device and operating system tell the helper which instructions apply."},
-        " ",{t:"Windows Update fails with error 0x80070070.", flag:true, why:"The exact error code is the most useful detail of all."},
-        " ",{t:"It started yesterday after I installed a printer app.", flag:true, why:"When it began and what changed just before are strong clues."},
-        " ",{t:"It’s really annoying.", flag:false, why:"Understandable, but it doesn’t help anyone find the cause."},
-        " ",{t:"I have already restarted twice.", flag:true, why:"Saying what you’ve tried saves the helper from repeating it."},
-        " ",{t:"Please fix it ASAP!!", flag:false, why:"Urgency is fine to mention, but on its own it gives no information about the problem."}
+        {t:"Hi, my computer is broken.", flag:false, why:"“My computer is broken” is too vague. The help desk still doesn’t know what’s wrong."},
+        " ",{t:"It’s my Windows 11 laptop.", flag:true, why:"When the helper knows the device and the operating system, they know which instructions to use."},
+        " ",{t:"Windows Update fails with error 0x80070070.", flag:true, why:"The exact error code is the most useful detail in the whole message."},
+        " ",{t:"It started yesterday after I installed a printer app.", flag:true, why:"Kenji says when the problem began and what changed just before it. Both are strong clues."},
+        " ",{t:"It’s really annoying.", flag:false, why:"It’s understandable that Kenji is annoyed, but this doesn’t help anyone find the cause."},
+        " ",{t:"I have already restarted twice.", flag:true, why:"If you say what you’ve already tried, the helper doesn’t have to repeat it."},
+        " ",{t:"Please fix it ASAP!!", flag:false, why:"It’s fine to say that something is urgent, but this sentence doesn’t tell the help desk anything about the problem."}
       ], why:"A helpful message names the device and its system, gives the exact error message, and says when the problem started and what you’ve already tried."},
       {id:"t1u1-l5-x6", type:"mcq", q:"While browsing, Fumiko sees a full-screen warning: “Your computer is infected! Call Microsoft Support now on this number.” What should she do?", options:[
-        {t:"Not call, and close the browser tab or window", ok:true, why:"She can use Task Manager if it won’t close, and run her normal security scan if she’s worried. Microsoft says its error and warning messages never include a phone number. This is a tech support scam page, not a real infection report."},
-        {t:"Call the number quickly before the infection spreads", why:"The number connects to scammers who try to get control of her computer or payment. Real Microsoft warnings don’t include phone numbers."},
-        {t:"Download the cleaning tool the page offers", why:"Tools offered by scam pages are often malware themselves."},
-        {t:"Turn off her antivirus so the page can fix the problem", why:"Never turn off protection because a web page tells you to. That is a classic scam instruction."}
+        {t:"Not call, and close the browser tab or window", ok:true, why:"This page is a tech support scam. Microsoft says its error and warning messages never include a phone number. If the page won’t close, Fumiko can use Task Manager, and she can run her normal security scan if she’s worried."},
+        {t:"Call the number quickly before the infection spreads", why:"Scammers answer this number, and they try to get control of her computer or her payment details. Real Microsoft warnings don’t include phone numbers."},
+        {t:"Download the cleaning tool the page offers", why:"The tools that scam pages offer are often malware themselves."},
+        {t:"Turn off her antivirus so the page can fix the problem", why:"Never turn off your protection because a web page tells you to. Scammers often ask for this."}
       ]},
       {id:"t1u1-l5-x7", type:"mcq", q:"Tomás notices his phone’s back is bulging and the screen is lifting at one edge. What is the right first step?", options:[
-        {t:"Stop using and charging it, and contact the maker or an authorized repair shop", ok:true, why:"A swollen battery is a physical safety risk. It is not a first-aid job for you to fix."},
-        {t:"Restart it to see if the problem goes away", why:"Restarting is for software problems. A swollen battery is physical damage, and restarting won’t help."},
-        {t:"Press the screen back into place", why:"Pressing on a swollen battery can damage it further and is dangerous."},
-        {t:"Install the latest software update", why:"Updates fix software, not a physically damaged battery. And an update needs charging, which you should avoid."}
+        {t:"Stop using and charging it, and contact the maker or an authorized repair shop", ok:true, why:"A swollen battery is a safety risk, and you shouldn’t try to fix it yourself. The maker or an authorized repair shop can deal with it safely."},
+        {t:"Restart it to see if the problem goes away", why:"Restarting helps with software problems. A swollen battery is physical damage, so a restart won’t change it."},
+        {t:"Press the screen back into place", why:"Pressing on a swollen battery is dangerous and can damage it even more."},
+        {t:"Install the latest software update", why:"Updates fix software, but this battery is physically damaged. Tomás would also have to charge the phone for an update, and he should avoid that."}
       ]}
     ],
     apply:{
@@ -1374,76 +1374,76 @@ ICA.addUnit({
   checkpoint:["t1u1-q02","t1u1-q07","t1u1-q11","t1u1-q14","t1u1-q17","t1u1-q20","t1u1-q23","t1u1-q26","t1u1-q30","t1u1-q34","t1u1-q38","t1u1-q43"],
   cpBank:[
     {id:"t1u1-cp01", lesson:"t1u1-l1", level:1, q:"A smart doorbell has a camera, a press button, a small chip running a program, a memory card and a chime. Which part does the **processing** job?", options:[
-      {t:"The camera that films visitors", why:"The camera captures images coming in, so it does the input job, not the processing."},
-      {t:"The memory card that keeps clips", why:"The memory card keeps video clips for later. That is the storage job."},
-      {t:"The chip that runs a program", ok:true, why:"Processing means following instructions to work on the data. The chip runs the doorbell’s program, so it does this job."},
-      {t:"The chime that rings inside the house", why:"The chime makes a sound for people in the house. That is output."}
+      {t:"The camera that films visitors", why:"The camera brings pictures into the doorbell, so its job is input."},
+      {t:"The memory card that keeps clips", why:"The memory card keeps video clips for later, so its job is storage."},
+      {t:"The chip that runs a program", ok:true, why:"Processing means following instructions to work on data. The chip runs the doorbell’s program, so this is its job."},
+      {t:"The chime that rings inside the house", why:"The chime makes a sound for the people in the house, so its job is output."}
     ]},
     {id:"t1u1-cp02", lesson:"t1u1-l3", level:1, q:"A podcast app says an episode is **40 MB**. Jamal’s friend writes it down as **40 Mb**. What is the difference?", options:[
-      {t:"40 MB is eight times more: B means bytes, b means bits", ok:true, why:"Capital B is bytes and lowercase b is bits. One byte is eight bits, so 40 MB is eight times more data than 40 Mb."},
-      {t:"There is no difference; letter case doesn’t matter in units", why:"Case matters here. Mb is megabits and MB is megabytes, and they differ by a factor of eight."},
-      {t:"40 Mb is bigger, because the lowercase b stands for binary", why:"The lowercase b stands for bits, not binary. Bits are smaller than bytes, so 40 Mb is the smaller amount."},
-      {t:"40 MB is 1,024 times bigger, because MB is a binary unit", why:"1,024 is the step between binary prefixes such as KiB and MiB. Bits and bytes differ by eight."}
+      {t:"40 MB is eight times more: B means bytes, b means bits", ok:true, why:"A capital B means bytes and a lowercase b means bits. One byte is eight bits, so 40 MB is eight times as much data as 40 Mb."},
+      {t:"There is no difference; letter case doesn’t matter in units", why:"With these units, capital and lowercase letters matter. Mb means megabits and MB means megabytes, and one is eight times the other."},
+      {t:"40 Mb is bigger, because the lowercase b stands for binary", why:"The lowercase b stands for bits. A bit is smaller than a byte, so 40 Mb is the smaller amount."},
+      {t:"40 MB is 1,024 times bigger, because MB is a binary unit", why:"You go up by 1,024 between binary units such as KiB and MiB. The step between bits and bytes is eight."}
     ]},
     {id:"t1u1-cp03", lesson:"t1u1-l9", level:1, q:"Rania’s college gives her a link. She opens it in her browser and writes essays there, with nothing installed on her laptop. What kind of software is she using?", options:[
-      {t:"A driver", why:"A driver lets the operating system talk to one piece of hardware, such as a printer. It isn’t something you write essays in."},
-      {t:"Firmware", why:"Firmware is software stored inside a piece of hardware, such as a router or the start-up program. It doesn’t open from a link in a browser."},
-      {t:"An installed app", why:"An installed app is downloaded onto the device and runs from its storage. Rania installed nothing."},
-      {t:"A web app", ok:true, why:"A web app runs inside the browser and loads from a server. You just visit the address, and your work is often saved online."}
+      {t:"A driver", why:"A driver lets the operating system talk to one piece of hardware, such as a printer. You couldn’t write an essay in it."},
+      {t:"Firmware", why:"Firmware is software stored inside a piece of hardware, such as a router, or a computer’s start-up program. You don’t open it from a link in a browser."},
+      {t:"An installed app", why:"You download an installed app onto your device, and it runs from the storage there. Rania didn’t install anything."},
+      {t:"A web app", ok:true, why:"A web app loads from a server and runs inside the browser. You just visit the address, and your work is often saved online."}
     ]},
     {id:"t1u1-cp04", lesson:"t1u1-l6", level:2, q:"Kwame edits videos on his laptop while it rests on a soft cushion. After about 15 minutes it gets very hot and suddenly becomes sluggish. What is the most likely explanation?", options:[
-      {t:"His storage is filling up with the large video files he is working on", why:"A full drive gives “storage full” messages. The heat and the soft cushion point to a cooling problem instead."},
-      {t:"The cushion blocks the vents, so the chip gets too hot and slows down", ok:true, why:"Processors turn electricity into heat. When a chip gets too hot, it slows down to protect itself. Keeping vents clear on a hard, flat surface helps."},
-      {t:"His internet connection is too slow for video editing", why:"Editing a video already on the laptop happens on the device. The internet speed has nothing to do with this slowdown."},
-      {t:"The laptop’s GPU has worn out and needs replacing", why:"Parts don’t usually fail after 15 minutes and then recover. The pattern (heat after a while on a cushion) points to blocked cooling."}
+      {t:"His storage is filling up with the large video files he is working on", why:"If his drive were full, Kwame would see “storage full” messages. The heat and the soft cushion point to a cooling problem."},
+      {t:"The cushion blocks the vents, so the chip gets too hot and slows down", ok:true, why:"Processors turn electricity into heat, and a chip that gets too hot slows down to protect itself. It helps to put the laptop on a hard, flat surface so the vents stay clear."},
+      {t:"His internet connection is too slow for video editing", why:"The video is already on his laptop, so the editing happens there. His internet speed doesn’t affect it."},
+      {t:"The laptop’s GPU has worn out and needs replacing", why:"A worn-out part doesn’t usually fail after 15 minutes and then recover. The laptop slows down after it has been getting hot on a cushion, so blocked cooling is more likely."}
     ]},
     {id:"t1u1-cp05", lesson:"t1u1-l3", level:2, q:"Leilani’s camera has a **128 GB** memory card. Her high-quality photos average **25 MB** each. Using decimal units (1 GB = 1,000 MB), about how many photos fit?", options:[
-      {t:"About 5", why:"This divides 128 by 25 without first turning 128 GB into 128,000 MB. A memory card holding five photos is not a sensible answer."},
-      {t:"About 640", why:"This divides by 8 as if bits were involved. There is no speed in this question, so no ×8 or ÷8 is needed."},
-      {t:"About 5,120", ok:true, why:"128 GB = 128,000 MB, and 128,000 ÷ 25 = 5,120. Real photos vary in size, so it is a rough count."},
-      {t:"About 3,200,000", why:"This multiplies 128,000 by 25 instead of dividing. To find how many fit, divide the space by the size of one photo."}
+      {t:"About 5", why:"You divided 128 by 25, but you need to turn 128 GB into 128,000 MB first. A memory card that holds only five photos doesn’t make sense."},
+      {t:"About 640", why:"You divided by 8, as if you had to change bits into bytes. There’s no speed in this question, so you don’t need × 8 or ÷ 8."},
+      {t:"About 5,120", ok:true, why:"128 GB is 128,000 MB, and 128,000 ÷ 25 = 5,120. Real photos vary in size, so this is a rough count."},
+      {t:"About 3,200,000", why:"You multiplied 128,000 by 25. To find out how many photos fit, divide the space by the size of one photo."}
     ]},
     {id:"t1u1-cp06", lesson:"t1u1-l1", level:2, q:"In a video call, Nadia can see and hear everyone, and they can see her. But nobody can hear her. Using the four jobs, where should she look first?", options:[
-      {t:"Input: check her microphone is on, selected and allowed for the app", ok:true, why:"Her sound is not getting into the computer, so this is an input problem. The app also needs the operating system’s microphone permission."},
-      {t:"Output: turn up her speaker volume", why:"She can hear the others, so her output works. The problem is her voice getting in, not sound coming out."},
-      {t:"Storage: delete files to make room for the call", why:"A call doesn’t need free storage to send her voice. Nothing points to a storage problem."},
-      {t:"Processing: her processor is too slow to send sound during a video call", why:"Her video and the others’ sound work fine, so the processor is coping. Only her voice is missing, which points to input."}
+      {t:"Input: check her microphone is on, selected and allowed for the app", ok:true, why:"Nadia’s sound isn’t getting into the computer, so this is an input problem. The app also needs the operating system’s permission to use the microphone."},
+      {t:"Output: turn up her speaker volume", why:"Nadia can hear the others, so her output works. The problem is that her own voice isn’t getting in."},
+      {t:"Storage: delete files to make room for the call", why:"The call doesn’t need free storage to send her voice, and there’s no sign of a storage problem."},
+      {t:"Processing: her processor is too slow to send sound during a video call", why:"Her video and the others’ sound work fine, so the processor is keeping up. Only her voice is missing, which points to input."}
     ]},
     {id:"t1u1-cp07", lesson:"t1u1-l4", level:2, q:"Chen’s home Wi-Fi router shows a notice: “New firmware available.” What should he understand about this?", options:[
-      {t:"Routers have no software, so the notice must be a scam", why:"A router is a computer with no screen. It runs firmware, and makers do release updates for it."},
-      {t:"Installing it will raise his internet plan’s speed", why:"Firmware updates fix bugs and security holes. They can’t change the speed his provider sells him."},
-      {t:"It is safe to unplug the router halfway through if the update is slow", why:"Interrupting a firmware update can leave a device unable to start. Keep it powered until the update finishes."},
-      {t:"The router is a small computer; updates fix its bugs and security holes", ok:true, why:"Anything that runs software can have bugs and security risks. Installing the router’s firmware update, and keeping it powered during it, is a good habit."}
+      {t:"Routers have no software, so the notice must be a scam", why:"A router is a computer without a screen. It runs firmware, and makers do release updates for it."},
+      {t:"Installing it will raise his internet plan’s speed", why:"Firmware updates fix bugs and security holes. They can’t change the speed that Chen’s provider sells him."},
+      {t:"It is safe to unplug the router halfway through if the update is slow", why:"If you interrupt a firmware update, the device may not be able to start again. Keep it plugged in until the update finishes."},
+      {t:"The router is a small computer; updates fix its bugs and security holes", ok:true, why:"Anything that runs software can have bugs and security risks, so it’s a good habit to install router updates. Keep the router powered until the update finishes."}
     ]},
     {id:"t1u1-cp08", lesson:"t1u1-l5", level:2, q:"Kofi’s laptop Wi-Fi kept dropping. In one evening he updated a driver, changed two network settings, reset his router and installed a new browser. It worked, but a week later the problem returns. What did his method cost him?", options:[
-      {t:"Nothing; doing many fixes at once is the fastest way to solve problems", why:"It can feel faster, but when the problem comes back he has no idea which change mattered."},
-      {t:"He can’t tell which change fixed it, so he can’t repeat the right fix later", ok:true, why:"Changing one thing at a time, and checking after each one, shows what actually fixed the problem, or what made it worse."},
-      {t:"He should have deleted files to free up storage first", why:"Nothing here points to a storage problem. The issue with his method is that he changed many things at once."},
-      {t:"He should have used a “driver updater” tool from a search ad", why:"Drivers should come from the maker’s official site, never from advertised updater tools. And the real problem was changing many things at once."}
+      {t:"Nothing; doing many fixes at once is the fastest way to solve problems", why:"It can feel faster to change everything at once. But when the problem comes back, Kofi has no idea which change helped."},
+      {t:"He can’t tell which change fixed it, so he can’t repeat the right fix later", ok:true, why:"If you change one thing at a time and check after each change, you can see what fixed the problem or made it worse."},
+      {t:"He should have deleted files to free up storage first", why:"There’s no sign of a storage problem. What went wrong is that Kofi changed so many things at once."},
+      {t:"He should have used a “driver updater” tool from a search ad", why:"Get drivers from the maker’s official site, never from an updater tool in an ad. Kofi’s real problem was that he changed many things at once."}
     ]},
     {id:"t1u1-cp09", lesson:"t1u1-l8", level:3, q:"Elif must upload a **1.5 GB** video for a class. Her plan is **200 Mbps** download and **20 Mbps** upload. At best, about how long will the upload take? (1 GB = 1,000 MB)", options:[
-      {t:"About 1 minute", why:"This uses the download speed. Sending a file uses the upload speed, which is much slower on her plan."},
-      {t:"About 75 seconds", why:"This divides 1,500 MB by 20 without changing bytes to bits. Multiply by 8 first, because speeds are in megabits."},
-      {t:"About 10 minutes", ok:true, why:"1.5 GB = 1,500 MB = 12,000 megabits. 12,000 ÷ 20 = 600 seconds, which is 10 minutes at best. Real life will be a little slower."},
-      {t:"About 7.5 seconds", why:"This makes two mistakes: it uses the download speed and forgets the ×8 from bytes to bits."}
+      {t:"About 1 minute", why:"You used the download speed. Elif is sending a file, so her upload speed counts, and it’s much slower on her plan."},
+      {t:"About 75 seconds", why:"You divided 1,500 MB by 20 without changing bytes to bits. Speeds are in megabits, so multiply by 8 first."},
+      {t:"About 10 minutes", ok:true, why:"1.5 GB = 1,500 MB = 12,000 megabits. 12,000 ÷ 20 = 600 seconds, which is 10 minutes at best. In real life it will take a little longer."},
+      {t:"About 7.5 seconds", why:"There are two mistakes here: you used the download speed, and you forgot to multiply by 8 to get from bytes to bits."}
     ]},
     {id:"t1u1-cp10", lesson:"t1u1-l8", level:3, q:"Rosa’s external drive says **2 TB** on the box. Her Windows PC shows its total size as about **1.8 TB**. What total will her brother’s Mac most likely show for it?", options:[
-      {t:"About 1.6 TB, because macOS also keeps a share of external drives", why:"The operating system’s share mostly reduces free space on the drive it runs from. It doesn’t shrink the total size of an external drive."},
-      {t:"About 1.8 TB, because every computer counts the same bytes the same way", why:"The bytes are the same, but the counting isn’t. Windows divides by 1,024 at each step and still writes “TB”; current macOS divides by 1,000."},
-      {t:"About 1.8 TB, but labeled “TiB” instead of “TB”", why:"Current macOS calculates in decimal, matching the box, so it shows about 2 TB. Honest binary names like “GiB” appear in some Linux tools and apps."},
-      {t:"About 2 TB, because current macOS divides by 1,000 like the box", ok:true, why:"2,000,000,000,000 bytes ÷ 1,000⁴ = 2 TB on the Mac. Windows divides by 1,024⁴ instead (≈ 1.82) but still writes “TB”. Same bytes, different counting."}
+      {t:"About 1.6 TB, because macOS also keeps a share of external drives", why:"The operating system mostly takes up free space on the drive it runs from. It doesn’t change the total size of an external drive."},
+      {t:"About 1.8 TB, because every computer counts the same bytes the same way", why:"The bytes are the same, but the two systems count them differently. Windows divides by 1,024 at each step and still writes “TB”, while current macOS divides by 1,000."},
+      {t:"About 1.8 TB, but labeled “TiB” instead of “TB”", why:"Current macOS calculates in decimal, like the box, so it shows about 2 TB. You’ll see binary names like “GiB” in some Linux tools and apps."},
+      {t:"About 2 TB, because current macOS divides by 1,000 like the box", ok:true, why:"The Mac calculates 2,000,000,000,000 bytes ÷ 1,000⁴ = 2 TB. Windows divides by 1,024⁴ instead (≈ 1.82) but still writes “TB”. Both are counting the same bytes."}
     ]},
     {id:"t1u1-cp11", lesson:"t1u1-l10", level:3, q:"Yusuf’s phone camera says it can’t save photos, and an app update failed yesterday. A salesclerk says, “You need a new phone with more RAM.” What is the best response?", options:[
-      {t:"Storage is full, not RAM: free space by removing unused apps or backed-up videos", ok:true, why:"Can’t save and failed updates are signs of full storage. RAM shortage makes a device slow with many things open. Freeing storage is the first-aid step."},
-      {t:"Agree, because RAM is where the phone keeps photos and app updates", why:"RAM empties when the power goes off, so photos can’t be kept there. Photos are kept in storage."},
-      {t:"Restart the phone, because restarting frees up room on its storage for new photos", why:"A restart clears RAM and finishes stuck tasks, but it doesn’t make room on a full drive."},
+      {t:"Storage is full, not RAM: free space by removing unused apps or backed-up videos", ok:true, why:"When photos can’t be saved and updates fail, the storage is probably full. Too little RAM makes a phone slow when many things are open. The first step is to free some storage."},
+      {t:"Agree, because RAM is where the phone keeps photos and app updates", why:"RAM empties when the power goes off, so a phone can’t keep photos there. It keeps them in storage."},
+      {t:"Restart the phone, because restarting frees up room on its storage for new photos", why:"A restart clears the RAM and ends stuck tasks, but it doesn’t make room in full storage."},
       {t:"Delete system files you don’t recognize, since they are the quickest space to free", why:"Never delete system files to make room. Remove things you recognize, such as unused apps or videos that are already backed up."}
     ]},
     {id:"t1u1-cp12", lesson:"t1u1-l7", level:3, q:"Ravi’s course needs a program that runs only on Windows. He compares a Chromebook (16 GB RAM, 512 GB SSD) with a Windows laptop (8 GB RAM, 256 GB SSD). Which one should he choose, and why?", options:[
-      {t:"The Chromebook, because more RAM and storage always matter most", why:"Bigger numbers don’t help if the program can’t run at all. The operating system decides which apps you can use."},
-      {t:"The Windows laptop, because its operating system can run the program", ok:true, why:"Check the operating system first. If the course needs a Windows program, that settles it, and 8 GB RAM with an SSD is fine for everyday study."},
-      {t:"The Chromebook, because any Windows program can run inside the Chrome browser", why:"ChromeOS runs web apps, and many models run Android and Linux apps. It doesn’t run Windows programs just because it has a browser."},
-      {t:"Either one, because the processor’s GHz is what decides which programs run", why:"GHz describes speed, not which programs a device can run. The operating system decides that."}
+      {t:"The Chromebook, because more RAM and storage always matter most", why:"Bigger numbers don’t help Ravi if the program can’t run at all. The operating system decides which apps he can use."},
+      {t:"The Windows laptop, because its operating system can run the program", ok:true, why:"Check the operating system first. Ravi’s course needs a Windows program, so he needs Windows, and 8 GB of RAM with an SSD is fine for everyday study."},
+      {t:"The Chromebook, because any Windows program can run inside the Chrome browser", why:"ChromeOS runs web apps, and many models also run Android and Linux apps. Having a browser doesn’t mean it can run Windows programs."},
+      {t:"Either one, because the processor’s GHz is what decides which programs run", why:"GHz tells you about speed. Which programs a device can run depends on its operating system."}
     ]},
   ],
   codex:[
@@ -2046,397 +2046,397 @@ ICA.addUnit({
   bank:[
     /* ---- Lesson 1 · What a computer is (t1u1-l1) ---- */
     {id:"t1u1-q01", lesson:"t1u1-l1", level:1, q:"Which list gives the four jobs every computer does?", options:[
-      {t:"Input, processing, storage, output", ok:true, why:"Information comes in, is worked on, is kept for later and goes out as a result."},
-      {t:"Typing, clicking, saving, printing", why:"These are examples of a few jobs, not the general model. Printing is just one kind of output."},
-      {t:"Hardware, software, internet, cloud", why:"These are categories of things, not the jobs a computer does."},
-      {t:"Downloading, uploading, streaming, sharing", why:"These are network activities, which are only part of input and output."}
+      {t:"Input, processing, storage, output", ok:true, why:"Information comes in, the computer works on it, keeps it for later and sends out a result."},
+      {t:"Typing, clicking, saving, printing", why:"Typing, clicking, saving and printing are only examples of the jobs. Printing, for example, is just one kind of output."},
+      {t:"Hardware, software, internet, cloud", why:"Hardware, software, the internet and the cloud are kinds of things. They aren’t jobs that a computer does."},
+      {t:"Downloading, uploading, streaming, sharing", why:"These are all things you do over a network, so they cover only part of input and output."}
     ]},
     {id:"t1u1-q02", lesson:"t1u1-l1", level:2, q:"Ana moves her wireless mouse, but the pointer on the screen doesn’t move. Everything else on the screen still updates. Which of the four jobs should she suspect first?", options:[
-      {t:"Input", ok:true, why:"The mouse’s movements aren’t getting in. Check its battery, its switch and its wireless connection first."},
-      {t:"Storage", why:"Storage keeps files for later. It isn’t involved in moving the pointer."},
-      {t:"Output", why:"The screen still updates, so output works. The mouse’s movements aren’t arriving."},
+      {t:"Input", ok:true, why:"The mouse’s movements aren’t getting into the computer. Check its battery, its switch and its wireless connection first."},
+      {t:"Storage", why:"Storage keeps files for later, and it isn’t involved in moving the pointer."},
+      {t:"Output", why:"The rest of the screen still updates, so output works. The mouse’s movements aren’t reaching the computer."},
       {t:"Processing", why:"If the processor were stuck, the whole screen would usually freeze, not only the pointer."}
     ]},
     {id:"t1u1-q03", lesson:"t1u1-l1", level:1, q:"Which of these is software?", options:[
-      {t:"A web browser", ok:true, why:"A browser is a program: instructions you install and update."},
-      {t:"A keyboard", why:"A keyboard is a physical device, so it is hardware."},
-      {t:"A Wi-Fi chip", why:"A chip is a physical part on the circuit board: hardware."},
-      {t:"A laptop charger", why:"A charger is a physical object: hardware."}
+      {t:"A web browser", ok:true, why:"A browser is a program, which means it’s a set of instructions that you install and update."},
+      {t:"A keyboard", why:"You can touch a keyboard and press its keys, so it’s hardware."},
+      {t:"A Wi-Fi chip", why:"A Wi-Fi chip is a physical part on the circuit board, so it’s hardware."},
+      {t:"A laptop charger", why:"You can hold a charger in your hand, so it’s hardware."}
     ]},
     {id:"t1u1-q05", lesson:"t1u1-l1", level:3, q:"Sione keeps his small business’s invoices in an online drive. His friend says, “Those files aren’t on any computer; they’re just on the internet.” What is the most accurate reply?", options:[
-      {t:"They are files in storage on the company’s servers, in its data centers", ok:true, why:"An online drive is cloud storage: real computers run by a company, which you reach over the internet."},
+      {t:"They are files in storage on the company’s servers, in its data centers", ok:true, why:"An online drive is cloud storage. Sione’s files are on real computers that a company runs, and he reaches them over the internet."},
       {t:"The friend is right: online files exist only as signals moving on the network", why:"Data always has to be stored on physical hardware somewhere. The network only carries it."},
-      {t:"They are kept inside his web browser", why:"The browser only shows the files. They are stored on the company’s servers."},
-      {t:"They are on his own laptop, and the online drive is only a shortcut", why:"An online drive copies files to the company’s servers, which is why he can open them from another device."}
+      {t:"They are kept inside his web browser", why:"The browser only shows Sione’s files. They’re stored on the company’s servers."},
+      {t:"They are on his own laptop, and the online drive is only a shortcut", why:"An online drive copies files to the company’s servers, so Sione can open them from another device too."}
     ]},
     {id:"t1u1-q06", lesson:"t1u1-l1", level:2, q:"Which of these does **not** count as a computer?", options:[
-      {t:"A hand-operated can opener", ok:true, why:"It works with gears and a blade. There is no program and no data processing."},
-      {t:"An e-book reader", why:"It runs an operating system, stores books and shows them on its screen, so it is a computer."},
-      {t:"A smart thermostat", why:"It runs a program on a small processor that reads a sensor and controls the heating, so it is a computer."},
-      {t:"A card reader at a store checkout", why:"It runs software that reads your card and talks to the bank, so it is a computer."}
+      {t:"A hand-operated can opener", ok:true, why:"A can opener works with gears and a blade. It has no program and doesn’t process any data."},
+      {t:"An e-book reader", why:"An e-book reader runs an operating system, stores books and shows them on its screen, so it’s a computer."},
+      {t:"A smart thermostat", why:"A smart thermostat has a small processor. It runs a program that reads a sensor and controls the heating, so it’s a computer."},
+      {t:"A card reader at a store checkout", why:"A card reader runs software that reads your card and talks to the bank, so it’s a computer."}
     ]},
     {id:"t1u1-q07", lesson:"t1u1-l1", level:3, q:"Oluwaseun’s desktop computer is on: its fan spins, its power light is on, and his keyboard lights up when he presses Caps Lock. But the monitor shows nothing. Where should he look first?", options:[
-      {t:"The output: the monitor’s power, its cable and its input setting", ok:true, why:"The fan, the light and the keyboard show the computer is running. The picture isn’t reaching him, so check the output path."},
-      {t:"The storage drive, because a full drive can stop the monitor working", why:"A full drive gives error messages. It doesn’t stop the monitor from showing anything at all."},
-      {t:"The keyboard, because input must be broken", why:"The Caps Lock light responds, so the keyboard is working."},
-      {t:"The processor, because the computer must be completely dead", why:"A dead computer wouldn’t spin its fan or answer the Caps Lock key. Something is running."}
+      {t:"The output: the monitor’s power, its cable and its input setting", ok:true, why:"The fan, the light and the keyboard show that the computer is running. The picture just isn’t reaching Oluwaseun, so he should check the monitor and its cable."},
+      {t:"The storage drive, because a full drive can stop the monitor working", why:"A full drive gives error messages, but the monitor would still show a picture."},
+      {t:"The keyboard, because input must be broken", why:"The Caps Lock light comes on when he presses the key, so the keyboard is working."},
+      {t:"The processor, because the computer must be completely dead", why:"If the computer were dead, the fan wouldn’t spin and the Caps Lock light wouldn’t come on."}
     ]},
     {id:"t1u1-q08", lesson:"t1u1-l1", level:2, q:"A touchscreen does which of the four jobs?", options:[
-      {t:"Input and output", ok:true, why:"It senses your touch (input) and displays the picture (output)."},
-      {t:"Only input", why:"It also shows the picture, which is output."},
-      {t:"Only output", why:"It also senses your finger, which is input."},
-      {t:"Storage", why:"A touchscreen doesn’t keep files."}
+      {t:"Input and output", ok:true, why:"A touchscreen senses your touch, which is input, and shows the picture, which is output."},
+      {t:"Only input", why:"A touchscreen also shows you the picture, and that’s output."},
+      {t:"Only output", why:"A touchscreen also senses your finger, and that’s input."},
+      {t:"Storage", why:"A touchscreen doesn’t keep any files."}
     ]},
     {id:"t1u1-q09", lesson:"t1u1-l1", level:1, q:"What is a server?", options:[
-      {t:"A computer that answers requests from other computers over a network", ok:true, why:"It provides services, such as web pages or email. Your device is the client that asks; the server answers."},
-      {t:"A special cable that connects a laptop or phone to the internet", why:"Cables carry data, but a server is a computer."},
+      {t:"A computer that answers requests from other computers over a network", ok:true, why:"A server provides services, such as web pages or email. Your device is the client: it asks, and the server answers."},
+      {t:"A special cable that connects a laptop or phone to the internet", why:"Cables only carry data. A server is a computer."},
       {t:"The Wi-Fi router in your home", why:"A router passes traffic between your devices and the internet. A server is a computer that provides services, such as web pages."},
-      {t:"A program that makes your web browser faster by saving pages in advance", why:"That isn’t what the word means. A server is a computer that serves others."}
+      {t:"A program that makes your web browser faster by saving pages in advance", why:"A server is a whole computer that provides things to other computers. It isn’t a program that speeds up your browser."}
     ]},
     /* ---- Lesson 2 · The processor and memory (t1u1-l2) ---- */
     {id:"t1u1-q10", lesson:"t1u1-l2", level:1, q:"What happens to the contents of RAM when the power goes off?", options:[
-      {t:"They are lost; RAM empties", ok:true, why:"RAM is volatile: it needs power to hold data. That’s why you save to storage."},
-      {t:"They are moved to the cloud automatically", why:"Nothing is sent anywhere. Unsaved work in RAM is simply lost."},
-      {t:"They stay until you delete them", why:"That describes storage, not RAM."},
-      {t:"They are compressed and kept", why:"RAM can’t keep anything without power."}
+      {t:"They are lost; RAM empties", ok:true, why:"RAM is volatile, which means it needs power to hold data. Save your work to storage if you want to keep it."},
+      {t:"They are moved to the cloud automatically", why:"The contents of RAM aren’t sent anywhere. If you haven’t saved your work, it’s lost."},
+      {t:"They stay until you delete them", why:"Files in storage stay until you delete them, but RAM is different: it needs power to hold anything."},
+      {t:"They are compressed and kept", why:"RAM can’t keep anything without power, compressed or not."}
     ]},
     {id:"t1u1-q11", lesson:"t1u1-l2", level:2, q:"A laptop listing says “12 GB RAM, 512 GB SSD”. How much storage does it have for files and apps?", options:[
-      {t:"512 GB", ok:true, why:"The SSD is the storage. RAM is working memory, not space for files."},
-      {t:"12 GB", why:"12 GB is the RAM, which holds what is open right now and empties at power-off."},
-      {t:"524 GB", why:"RAM and storage do different jobs; you can’t add them together."},
-      {t:"500 GB, because the RAM takes 12 GB of it", why:"RAM is a separate part. It doesn’t use up any of the storage."}
+      {t:"512 GB", ok:true, why:"The SSD is the storage, so it’s where files and apps go. RAM is only the working memory."},
+      {t:"12 GB", why:"12 GB is the RAM. It holds what’s open right now, and it empties when the power goes off."},
+      {t:"524 GB", why:"RAM and storage do different jobs, so you can’t add them together."},
+      {t:"500 GB, because the RAM takes 12 GB of it", why:"RAM is a separate part, so it doesn’t use up any of the storage."}
     ]},
     {id:"t1u1-q12", lesson:"t1u1-l2", level:1, q:"What does the CPU do?", options:[
-      {t:"Carries out the instructions of programs", ok:true, why:"It is the cook following the recipe."},
-      {t:"Keeps your files and apps when the power is off", why:"That’s the storage drive."},
-      {t:"Connects the computer to Wi-Fi", why:"That’s the job of the wireless chip."},
-      {t:"Supplies power to the other parts", why:"That’s the battery or power supply."}
+      {t:"Carries out the instructions of programs", ok:true, why:"The CPU follows a program’s instructions step by step, like a cook following a recipe."},
+      {t:"Keeps your files and apps when the power is off", why:"Your files and apps are kept on the storage drive, which doesn’t need power to hold them."},
+      {t:"Connects the computer to Wi-Fi", why:"The wireless chip connects the computer to Wi-Fi."},
+      {t:"Supplies power to the other parts", why:"The other parts get their power from the battery or the power supply."}
     ]},
     {id:"t1u1-q14", lesson:"t1u1-l2", level:3, q:"Lucía’s phone keeps restarting her apps: when she goes back to a map or a chat, it loads again from the beginning. Her storage screen shows 90 GB free out of 128 GB. What is the most likely reason?", options:[
-      {t:"Too little RAM for everything she keeps open, so the phone closes apps in the background", ok:true, why:"When RAM is full, a phone closes apps you aren’t using, so they start again when you go back. Her storage has plenty of room."},
-      {t:"Her storage is full, so apps can’t stay open", why:"90 GB of 128 GB is free, so storage isn’t the problem."},
-      {t:"Her apps are out of date, so they must reload each time", why:"Old app versions can have bugs, but reloading when you go back is the classic sign of full RAM."},
-      {t:"Her mobile data plan is running out", why:"Her plan affects internet use, not whether apps stay open on the phone."}
+      {t:"Too little RAM for everything she keeps open, so the phone closes apps in the background", ok:true, why:"When the RAM is full, a phone closes apps you aren’t using, so they have to start again when you go back. Lucía’s storage has plenty of room."},
+      {t:"Her storage is full, so apps can’t stay open", why:"Lucía still has 90 GB of her 128 GB free, so storage isn’t the problem."},
+      {t:"Her apps are out of date, so they must reload each time", why:"Old versions of apps can have bugs. But when apps load again each time you go back to them, the usual reason is full RAM."},
+      {t:"Her mobile data plan is running out", why:"Her data plan affects how she uses the internet. It doesn’t decide whether apps stay open on the phone."}
     ]},
     {id:"t1u1-q15", lesson:"t1u1-l2", level:2, q:"Why can’t you compare two processors by their GHz alone?", options:[
-      {t:"Chips differ in how much work they do in each step", ok:true, why:"Newer designs can do more in each step, so a lower-GHz chip can be faster. The number of cores matters too."},
-      {t:"GHz measures storage space on the chip, not processing speed", why:"GHz measures steps per second. Storage is measured in bytes."},
-      {t:"All modern processors run at the same GHz", why:"Clock speeds vary widely between processors."},
-      {t:"GHz only matters for phones, not for laptops", why:"Clock speed applies to processors in every kind of device."}
+      {t:"Chips differ in how much work they do in each step", ok:true, why:"Newer chips can do more in each step, so one with a lower GHz number can still be faster. The number of cores matters too."},
+      {t:"GHz measures storage space on the chip, not processing speed", why:"GHz measures a processor’s steps per second. Storage is measured in bytes."},
+      {t:"All modern processors run at the same GHz", why:"Clock speeds vary a lot from one processor to another."},
+      {t:"GHz only matters for phones, not for laptops", why:"Processors in every kind of device have a clock speed, including the ones in laptops."}
     ]},
     {id:"t1u1-q46", lesson:"t1u1-l2", level:2, q:"A spec sheet says a processor has **6 cores**. What does that mean?", options:[
-      {t:"It has six complete processing units that can work on different tasks at the same time", ok:true, why:"Each core is like one cook in the kitchen. Six cores can work on six streams of instructions at once."},
-      {t:"It runs at 6 GHz", why:"Speed is the clock speed, in GHz. The number of cores is a separate number."},
-      {t:"It has 6 GB of RAM built in", why:"RAM is measured in GB and is a separate part. Cores are inside the processor."},
+      {t:"It has six complete processing units that can work on different tasks at the same time", ok:true, why:"Each core is like one cook in a kitchen. With six cores, the processor can work on six streams of instructions at once."},
+      {t:"It runs at 6 GHz", why:"GHz is the clock speed. The number of cores is a separate number on the spec sheet."},
+      {t:"It has 6 GB of RAM built in", why:"RAM is a separate part, and it’s measured in GB. Cores are inside the processor."},
       {t:"It can only run six apps", why:"The operating system switches between programs many times a second, so far more than six can run."}
     ]},
     /* ---- Lesson 3 · Storage, graphics and cooling (t1u1-l6) ---- */
     {id:"t1u1-q13", lesson:"t1u1-l6", level:2, q:"Which upgrade usually makes the biggest difference to how fast an old laptop with a hard disk starts up and opens apps?", options:[
-      {t:"Replacing the hard disk with an SSD", ok:true, why:"SSDs are many times faster than hard disks at loading the system and apps."},
-      {t:"A faster processor fan", why:"A fan helps with cooling. It doesn’t make loading from a slow hard disk faster."},
-      {t:"A faster internet plan", why:"Starting up and opening installed apps happen on the device, not over the internet."},
-      {t:"A larger hard disk of the same type", why:"More space on the same slow technology doesn’t make loading faster."}
+      {t:"Replacing the hard disk with an SSD", ok:true, why:"An SSD loads the system and apps many times faster than a hard disk."},
+      {t:"A faster processor fan", why:"A fan helps with cooling, but the laptop would still have to load everything from a slow hard disk."},
+      {t:"A faster internet plan", why:"The laptop starts up and opens installed apps from its own drive, so the internet plan makes no difference."},
+      {t:"A larger hard disk of the same type", why:"A larger hard disk gives you more space, but it’s just as slow, so loading doesn’t get faster."}
     ]},
     {id:"t1u1-q17", lesson:"t1u1-l6", level:2, q:"What does a GPU mainly do?", options:[
-      {t:"Many simple calculations at once, for graphics, video and AI", ok:true, why:"GPUs are built to do many small jobs at the same time, like working out millions of pixels for the screen, video, games, editing and AI."},
-      {t:"Stores the photos and videos that you see on the screen", why:"That’s storage. The GPU processes images; it doesn’t keep them."},
-      {t:"Provides the Wi-Fi connection", why:"That’s the wireless chip."},
-      {t:"Holds the apps you have open so that you can switch between them", why:"That’s the job of RAM, the working memory."}
+      {t:"Many simple calculations at once, for graphics, video and AI", ok:true, why:"A GPU is built to do many small jobs at the same time, like working out millions of pixels for the screen. The same skill helps with video, games, editing and AI."},
+      {t:"Stores the photos and videos that you see on the screen", why:"Photos and videos are kept in storage. The GPU processes images, but it doesn’t keep them."},
+      {t:"Provides the Wi-Fi connection", why:"The wireless chip provides the Wi-Fi connection."},
+      {t:"Holds the apps you have open so that you can switch between them", why:"Open apps are held in RAM, the working memory."}
     ]},
     {id:"t1u1-q47", lesson:"t1u1-l6", level:2, q:"Kenji wants an external drive to keep a backup of many years of family videos, far more than his laptop can hold, as cheaply as possible. Speed doesn’t matter much. Which is the sensible choice?", options:[
-      {t:"A hard disk drive, because it gives the most space for the money", ok:true, why:"Hard disks are slower but cheaper for the same space, which suits a large backup drive."},
-      {t:"An SSD, because hard disks can’t store video", why:"Any drive can store video. The choice here is about cost for a lot of space."},
+      {t:"A hard disk drive, because it gives the most space for the money", ok:true, why:"Hard disks are slower than SSDs, but you pay less for the same space, so they’re a good choice for a large backup drive."},
+      {t:"An SSD, because hard disks can’t store video", why:"Both kinds of drive can store video. Here the question is how much a lot of space costs."},
       {t:"More RAM, because videos are kept in RAM", why:"RAM empties when the power goes off, so it can’t keep a backup."},
-      {t:"A dedicated graphics card, because the files are high-quality videos", why:"A GPU processes images; it doesn’t store files."}
+      {t:"A dedicated graphics card, because the files are high-quality videos", why:"A GPU processes images, but it doesn’t store files."}
     ]},
     {id:"t1u1-q48", lesson:"t1u1-l6", level:3, q:"Hana edits long, high-quality videos for her small business and plays 3D games. Fatima writes reports and joins video calls. Who is most likely to benefit from a dedicated GPU?", options:[
-      {t:"Hana, because video editing and 3D games need a lot of graphics power", ok:true, why:"A dedicated GPU adds power for heavy video and 3D work. Integrated graphics are fine for Fatima’s tasks."},
-      {t:"Fatima, because video calls need a dedicated GPU", why:"Integrated graphics handle video calls well."},
-      {t:"Both equally, because every laptop needs one to show a picture", why:"Integrated graphics draw the screen on most laptops."},
-      {t:"Neither, because GPUs are only for AI", why:"GPUs are used for the screen, video, games and editing as well as AI."}
+      {t:"Hana, because video editing and 3D games need a lot of graphics power", ok:true, why:"A dedicated GPU gives Hana extra power for heavy video and 3D work. Integrated graphics are fine for Fatima’s reports and calls."},
+      {t:"Fatima, because video calls need a dedicated GPU", why:"Integrated graphics handle video calls well, so Fatima doesn’t need a dedicated GPU."},
+      {t:"Both equally, because every laptop needs one to show a picture", why:"On most laptops, integrated graphics draw the picture on the screen."},
+      {t:"Neither, because GPUs are only for AI", why:"GPUs are used for AI, but also for the screen, video, games and editing."}
     ]},
     {id:"t1u1-q49", lesson:"t1u1-l6", level:3, q:"Ravi is choosing between two versions of the same phone: 128 GB or 256 GB. He films a lot of video. Why does the choice matter more on a phone than on many desktop PCs?", options:[
-      {t:"Phone storage is fixed to the main board, so it usually can’t be upgraded later", ok:true, why:"Phones, tablets and many thin laptops use flash storage fixed onto the main board. The size you buy is the size you keep."},
-      {t:"Phone storage is a hard disk, so it fills faster", why:"Phones use flash storage, not hard disks, and every kind of storage fills at the same rate."},
-      {t:"The bigger version also has a faster internet connection", why:"Storage size doesn’t change the internet speed."},
-      {t:"Videos are kept in RAM, so more storage gives more RAM", why:"RAM and storage are separate. Videos are kept in storage."}
+      {t:"Phone storage is fixed to the main board, so it usually can’t be upgraded later", ok:true, why:"Phones, tablets and many thin laptops have flash storage that’s fixed onto the main board. Ravi will have to live with the size he buys."},
+      {t:"Phone storage is a hard disk, so it fills faster", why:"Phones use flash storage, not hard disks, and the same videos fill every kind of storage at the same rate."},
+      {t:"The bigger version also has a faster internet connection", why:"The amount of storage doesn’t change how fast the internet connection is."},
+      {t:"Videos are kept in RAM, so more storage gives more RAM", why:"RAM and storage are separate, and videos are kept in storage."}
     ]},
     {id:"t1u1-q50", lesson:"t1u1-l6", level:1, q:"Why do most laptops have vents?", options:[
-      {t:"To let air carry heat away from the processor", ok:true, why:"Processors turn electricity into heat. Fans push warm air out through the vents so the chip doesn’t have to slow down."},
-      {t:"To let the speakers be heard", why:"Speakers have their own small holes. Vents are for air flow and cooling."},
-      {t:"To keep the Wi-Fi signal strong", why:"Wi-Fi uses antennas inside the case. Vents are for cooling."},
-      {t:"To make the laptop lighter", why:"Vents are there for air flow, not to save weight."}
+      {t:"To let air carry heat away from the processor", ok:true, why:"Processors turn electricity into heat. Fans push the warm air out through the vents so the chip doesn’t have to slow down."},
+      {t:"To let the speakers be heard", why:"Speakers have their own small holes. The vents let air through to cool the laptop."},
+      {t:"To keep the Wi-Fi signal strong", why:"The Wi-Fi antennas are inside the case. The vents are there for cooling."},
+      {t:"To make the laptop lighter", why:"The vents let air flow through. They aren’t there to save weight."}
     ]},
     /* ---- Lesson 4 · Ports, connections and spec sheets (t1u1-l7) ---- */
     {id:"t1u1-q16", lesson:"t1u1-l7", level:3, q:"Kwame connects his tablet to a TV with a USB-C to HDMI adapter. The adapter worked with his friend’s laptop, but with his tablet the TV says “No signal”. What is the most likely explanation?", options:[
-      {t:"His tablet’s USB-C port doesn’t send video", ok:true, why:"The plug fits, but USB-C is only a shape. Video needs support from the port as well as the cable or adapter."},
-      {t:"The adapter must be broken, since it doesn’t work with his tablet", why:"It worked with his friend’s laptop, so the adapter is fine. The tablet’s port is the likely limit."},
-      {t:"His tablet needs more storage to show a picture on a TV", why:"Storage has nothing to do with sending a video signal."},
+      {t:"His tablet’s USB-C port doesn’t send video", ok:true, why:"USB-C is only the shape of the plug. To send video, the port has to support it, and so does the cable or adapter."},
+      {t:"The adapter must be broken, since it doesn’t work with his tablet", why:"The adapter worked with his friend’s laptop, so it’s fine. The limit is probably in the tablet’s port."},
+      {t:"His tablet needs more storage to show a picture on a TV", why:"Storage has nothing to do with sending a video signal to a TV."},
       {t:"HDMI can only carry sound, not pictures", why:"HDMI carries both picture and sound."}
     ]},
     {id:"t1u1-q18", lesson:"t1u1-l7", level:3, q:"Sione wants a laptop for study: documents, browsing with many tabs and weekly video calls. Which spec matters most to check?", options:[
-      {t:"That it has enough RAM and an SSD with room to spare", ok:true, why:"For this kind of work, RAM and fast storage affect everyday comfort most."},
-      {t:"That it has the highest GHz processor available", why:"GHz alone says little, and almost any current processor handles this workload."},
+      {t:"That it has enough RAM and an SSD with room to spare", ok:true, why:"For documents, tabs and video calls, enough RAM and fast storage make the biggest difference to how comfortable the laptop feels."},
+      {t:"That it has the highest GHz processor available", why:"GHz alone doesn’t tell you much, and almost any current processor can handle this kind of work."},
       {t:"That it has a dedicated graphics card", why:"Integrated graphics are fine for documents, browsing and video calls."},
-      {t:"That it has the largest possible hard disk for storing files", why:"A big hard disk is slower than an SSD and isn’t what this workload needs."}
+      {t:"That it has the largest possible hard disk for storing files", why:"A big hard disk is slower than an SSD, and Sione doesn’t need that much space for study."}
     ]},
     {id:"t1u1-q51", lesson:"t1u1-l7", level:2, q:"Priya buys new wireless headphones. Her phone can’t find them in its Bluetooth list. What is usually the first step?", options:[
-      {t:"Put the headphones into pairing mode, as their instructions say, then look again", ok:true, why:"Bluetooth devices must be paired once. New headphones usually need a button held to make them visible."},
-      {t:"Connect them to Wi-Fi first", why:"Headphones like these use Bluetooth, not Wi-Fi."},
-      {t:"Free up storage on her phone", why:"Pairing doesn’t need free storage."},
-      {t:"Plug them into an HDMI port", why:"HDMI is for screens and TVs, not wireless headphones."}
+      {t:"Put the headphones into pairing mode, as their instructions say, then look again", ok:true, why:"You have to pair Bluetooth devices once before you can use them. On new headphones, you usually hold a button so that the phone can find them."},
+      {t:"Connect them to Wi-Fi first", why:"Headphones like these connect with Bluetooth and don’t use Wi-Fi."},
+      {t:"Free up storage on her phone", why:"Priya’s phone doesn’t need free storage to pair with headphones."},
+      {t:"Plug them into an HDMI port", why:"HDMI is for screens and TVs. Wireless headphones don’t connect that way."}
     ]},
     {id:"t1u1-q52", lesson:"t1u1-l7", level:2, q:"Tomás’s laptop has a USB-C port with a small lightning-bolt symbol. Can he plug an ordinary USB-C stick into it?", options:[
-      {t:"Yes. A Thunderbolt port has the same shape and also works with ordinary USB-C devices", ok:true, why:"Thunderbolt adds speed and features to the USB-C shape, and ordinary USB-C devices still work in it."},
-      {t:"No. The lightning bolt means the port is only for charging", why:"The lightning bolt marks Thunderbolt, a faster kind of USB-C port. It isn’t charging-only."},
-      {t:"No. It is a Lightning port for iPhones", why:"Lightning is a different, older iPhone plug. A lightning-bolt symbol next to USB-C means Thunderbolt."},
-      {t:"Only with a USB-A adapter", why:"The stick is USB-C and the port is USB-C, so no adapter is needed."}
+      {t:"Yes. A Thunderbolt port has the same shape and also works with ordinary USB-C devices", ok:true, why:"Thunderbolt uses the USB-C shape and adds speed and features. Ordinary USB-C devices still work in it."},
+      {t:"No. The lightning bolt means the port is only for charging", why:"The lightning bolt marks Thunderbolt, a faster kind of USB-C port. You can use it for more than charging."},
+      {t:"No. It is a Lightning port for iPhones", why:"Lightning is an older iPhone plug with a different shape. A lightning-bolt symbol next to a USB-C port means Thunderbolt."},
+      {t:"Only with a USB-A adapter", why:"The stick and the port are both USB-C, so Tomás doesn’t need an adapter."}
     ]},
     {id:"t1u1-q53", lesson:"t1u1-l7", level:2, q:"A spec sheet says “Battery: up to 15 hours (maker’s claim)”. What should a careful buyer expect?", options:[
-      {t:"Real everyday use is usually shorter, so check independent reviews", ok:true, why:"Battery figures are the maker’s best case under light use. Reviews measure real use."},
-      {t:"At least 15 hours in every situation, because the maker has printed it", why:"“Up to” means the best case. Video calls, a bright screen or many tabs use more power."},
-      {t:"15 hours of charging time", why:"The figure is how long the battery lasts, not how long it takes to charge."},
+      {t:"Real everyday use is usually shorter, so check independent reviews", ok:true, why:"Makers give the best result they get with light use. Independent reviews measure how long the battery lasts in real use."},
+      {t:"At least 15 hours in every situation, because the maker has printed it", why:"“Up to” means the best case. Video calls, a bright screen or many open tabs use more power."},
+      {t:"15 hours of charging time", why:"The battery lasts up to 15 hours on one charge. The number doesn’t tell you how long it takes to charge."},
       {t:"That the battery can never wear out", why:"All batteries slowly lose capacity over the years."}
     ]},
     {id:"t1u1-q54", lesson:"t1u1-l7", level:3, q:"Mei films her children’s school events and keeps every video. She is choosing a cheap phone with **64 GB** of storage that can’t be upgraded. What is the main problem?", options:[
-      {t:"Phone video takes a lot of space, so 64 GB with no upgrade will fill quickly", ok:true, why:"At high quality, a few minutes of phone video can take about 1 GB. The system and apps take a share too. 128 GB or 256 GB would suit her better."},
-      {t:"64 GB phones can’t record video at all", why:"They can record video. The issue is how quickly the space fills."},
-      {t:"Its screen will have too few pixels for video", why:"The storage size says nothing about the screen."},
-      {t:"There is no problem, because videos are kept in RAM", why:"Videos are kept in storage. RAM empties at power-off."}
+      {t:"Phone video takes a lot of space, so 64 GB with no upgrade will fill quickly", ok:true, why:"A few minutes of high-quality phone video can take about 1 GB, and the system and apps need a share of the space too. 128 GB or 256 GB would suit Mei better."},
+      {t:"64 GB phones can’t record video at all", why:"64 GB phones can record video. The trouble is how quickly the space fills up."},
+      {t:"Its screen will have too few pixels for video", why:"The amount of storage doesn’t tell you anything about the screen."},
+      {t:"There is no problem, because videos are kept in RAM", why:"Videos are kept in storage. RAM empties when the power goes off."}
     ]},
     /* ---- Lesson 5 · Bits and bytes (t1u1-l3) ---- */
     {id:"t1u1-q19", lesson:"t1u1-l3", level:1, q:"How many bits are in one byte?", options:[
-      {t:"8", ok:true, why:"Eight bits make a byte."},
-      {t:"2", why:"Two is the number of values one bit can have, not the bits in a byte."},
-      {t:"10", why:"There is no 10-bit byte; it’s 8."},
-      {t:"1,024", why:"1,024 is a binary step used for sizes like KiB, not the bits in a byte."}
+      {t:"8", ok:true, why:"A byte is a group of eight bits."},
+      {t:"2", why:"Two is the number of values that one bit can have: 0 or 1. A byte is made of more bits than that."},
+      {t:"10", why:"We often count in tens, but a byte has 8 bits."},
+      {t:"1,024", why:"1,024 is the step between binary sizes like KiB and MiB. It isn’t the number of bits in a byte."}
     ]},
     {id:"t1u1-q21", lesson:"t1u1-l3", level:1, q:"In decimal (SI) units, 1 GB equals…", options:[
       {t:"1,000 MB", ok:true, why:"Decimal prefixes go up by 1,000 at each step."},
-      {t:"1,024 MB", why:"That’s the binary relationship, 1 GiB = 1,024 MiB."},
-      {t:"100 MB", why:"That is ten times too small. Each decimal step is 1,000, so 1 GB is 1,000 MB."},
-      {t:"8 MB", why:"8 is the bits-per-byte factor, not a size prefix."}
+      {t:"1,024 MB", why:"1,024 is the binary step: 1 GiB = 1,024 MiB. The question asks about decimal units."},
+      {t:"100 MB", why:"100 MB is ten times too small. Each decimal step is 1,000, so 1 GB is 1,000 MB."},
+      {t:"8 MB", why:"There are 8 bits in a byte, but that number has nothing to do with the step from MB to GB."}
     ]},
     {id:"t1u1-q23", lesson:"t1u1-l3", level:3, q:"Mei has 32 GB free. Her videos average 500 MB each. Using decimal units, how many more fit?", options:[
-      {t:"64", ok:true, why:"32 GB = 32,000 MB; 32,000 ÷ 500 = 64."},
-      {t:"0.064", why:"That divides 32 by 500 without converting GB to MB first. 32 GB is 32,000 MB, and 32,000 ÷ 500 = 64."},
-      {t:"640", why:"That’s ten times too many; check the zeros: 32,000 ÷ 500 = 64."},
-      {t:"65", why:"That uses 1 GB = 1,024 MB (32,768 ÷ 500 ≈ 65.5). The question asks for decimal units, so use 1,000."}
+      {t:"64", ok:true, why:"32 GB is 32,000 MB, and 32,000 ÷ 500 = 64."},
+      {t:"0.064", why:"You divided 32 by 500 without converting GB to MB first. 32 GB is 32,000 MB, and 32,000 ÷ 500 = 64."},
+      {t:"640", why:"Your answer is ten times too big. Check the zeros: 32,000 ÷ 500 = 64."},
+      {t:"65", why:"You used 1 GB = 1,024 MB (32,768 ÷ 500 ≈ 65.5). The question asks for decimal units, so use 1,000."}
     ]},
     {id:"t1u1-q27", lesson:"t1u1-l3", level:2, q:"Which number of patterns can 8 bits represent?", options:[
-      {t:"256", ok:true, why:"Each bit doubles the patterns: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256."},
-      {t:"8", why:"That’s the number of bits, not the number of patterns they can make."},
-      {t:"16", why:"16 patterns need only 4 bits."},
-      {t:"1,000", why:"Binary doubles with each bit; 1,000 isn’t one of the doubling steps."}
+      {t:"256", ok:true, why:"Each extra bit doubles the number of patterns: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256."},
+      {t:"8", why:"8 is the number of bits. They can make many more patterns than that."},
+      {t:"16", why:"You only need 4 bits to make 16 patterns."},
+      {t:"1,000", why:"The number of patterns doubles with each bit (2, 4, 8, 16 and so on), and you never land on 1,000."}
     ]},
     {id:"t1u1-q55", lesson:"t1u1-l3", level:2, q:"What is binary **0111** as an ordinary number?", options:[
-      {t:"7", ok:true, why:"The places, from the right, are worth 1, 2, 4 and 8. The 1s are in the 4, 2 and 1 places: 4 + 2 + 1 = 7."},
-      {t:"111", why:"That reads the digits as an ordinary number. In binary, each place is worth twice the place to its right."},
-      {t:"3", why:"That counts the 1s. Add the values of the places that have a 1 instead."},
-      {t:"14", why:"That reads the places from the wrong end. The right-hand place is worth 1."}
+      {t:"7", ok:true, why:"From the right, the places are worth 1, 2, 4 and 8. This number has a 1 in the 4, 2 and 1 places, so it’s 4 + 2 + 1 = 7."},
+      {t:"111", why:"You read the digits as an ordinary number. In binary, each place is worth twice as much as the place to its right."},
+      {t:"3", why:"You counted the 1s. Add up the values of the places that have a 1 instead."},
+      {t:"14", why:"You read the places from the wrong end. The place on the right is worth 1."}
     ]},
     {id:"t1u1-q56", lesson:"t1u1-l3", level:2, q:"Dmitri’s external drive holds **2 TB**. In decimal units, how many GB is that?", options:[
-      {t:"2,000 GB", ok:true, why:"Each decimal step is ×1,000, so 1 TB = 1,000 GB and 2 TB = 2,000 GB."},
-      {t:"2,048 GB", why:"That uses 1,024, the binary step. In decimal units, use 1,000."},
-      {t:"200 GB", why:"That is ten times too small: 1 TB is 1,000 GB, not 100."},
-      {t:"16 GB", why:"That multiplies by 8, the bits-per-byte factor, which has nothing to do with GB and TB."}
+      {t:"2,000 GB", ok:true, why:"Each decimal step is × 1,000. 1 TB is 1,000 GB, so 2 TB is 2,000 GB."},
+      {t:"2,048 GB", why:"You used 1,024, which is the binary step. In decimal units, use 1,000."},
+      {t:"200 GB", why:"200 GB is ten times too small, because 1 TB is 1,000 GB, not 100."},
+      {t:"16 GB", why:"You multiplied by 8, the number of bits in a byte. You don’t need that to go from TB to GB."}
     ]},
     /* ---- Lesson 6 · Sizes on screen and internet speeds (t1u1-l8) ---- */
     {id:"t1u1-q20", lesson:"t1u1-l8", level:2, q:"An internet plan is 80 Mbps. What is the best-case download speed in MB/s?", options:[
-      {t:"10 MB/s", ok:true, why:"Divide megabits by 8 to get megabytes: 80 ÷ 8 = 10."},
-      {t:"80 MB/s", why:"Mbps (bits) and MB/s (bytes) aren’t the same unit; divide by 8."},
-      {t:"640 MB/s", why:"That multiplies by 8. Bytes are bigger than bits, so the number gets smaller."},
-      {t:"1 MB/s", why:"That divides by 80. The conversion factor is 8."}
+      {t:"10 MB/s", ok:true, why:"To turn megabits into megabytes, divide by 8: 80 ÷ 8 = 10."},
+      {t:"80 MB/s", why:"Mbps counts bits and MB/s counts bytes, so they aren’t the same unit. Divide by 8."},
+      {t:"640 MB/s", why:"You multiplied by 8. Bytes are bigger than bits, so the number should get smaller."},
+      {t:"1 MB/s", why:"You divided by 80. There are 8 bits in a byte, so divide by 8."}
     ]},
     {id:"t1u1-q22", lesson:"t1u1-l8", level:3, q:"Hana’s new external drive says **1 TB** on the box. Her Windows laptop shows its total as about **931 GB**. What explains most of the difference?", options:[
-      {t:"Windows divides by 1,024 at each step but still says “GB”", ok:true, why:"1,000,000,000,000 bytes ÷ 1,073,741,824 ≈ 931.3. It’s the same number of bytes on a different ruler."},
-      {t:"The store sold her a smaller drive than advertised", why:"The numbers match exactly once you convert units."},
-      {t:"Windows took 69 GB of the drive for its own system files and updates", why:"The system’s share reduces free space on the drive Windows runs from. It doesn’t shrink the total of an external drive."},
-      {t:"The drive’s formatting wastes about 7% of every drive", why:"Formatting uses very little space. The gap is the 1,000 versus 1,024 difference."}
+      {t:"Windows divides by 1,024 at each step but still says “GB”", ok:true, why:"1,000,000,000,000 bytes ÷ 1,073,741,824 ≈ 931.3. The drive has all its bytes, and Windows just counts them in bigger units."},
+      {t:"The store sold her a smaller drive than advertised", why:"Once you convert the units, the two numbers match, so Hana got the size she paid for."},
+      {t:"Windows took 69 GB of the drive for its own system files and updates", why:"The system takes up free space on the drive that Windows runs from. It doesn’t change the total size of an external drive."},
+      {t:"The drive’s formatting wastes about 7% of every drive", why:"Formatting uses very little space. The gap comes from counting in steps of 1,000 or 1,024."}
     ]},
     {id:"t1u1-q24", lesson:"t1u1-l8", level:2, q:"How long does a 2 GB download take at a steady 40 Mbps, at best? (1 GB = 1,000 MB)", options:[
-      {t:"400 seconds (about 6 minutes 40 seconds)", ok:true, why:"2,000 MB × 8 = 16,000 megabits; 16,000 ÷ 40 = 400 seconds."},
-      {t:"50 seconds", why:"That forgets the ×8 for bytes to bits: 2,000 ÷ 40 = 50."},
-      {t:"3,200 seconds", why:"That multiplies by 8 twice, or by 64 overall. 16,000 ÷ 40 = 400."},
-      {t:"6.25 seconds", why:"That divides by 8 instead of multiplying. Megabytes become more megabits, not fewer."}
+      {t:"400 seconds (about 6 minutes 40 seconds)", ok:true, why:"2,000 MB × 8 = 16,000 megabits, and 16,000 ÷ 40 = 400 seconds."},
+      {t:"50 seconds", why:"You divided 2,000 by 40, but the 2,000 is in megabytes and the speed is in megabits. Multiply by 8 first."},
+      {t:"3,200 seconds", why:"You multiplied by 8 twice, which is 64 in total. Once is enough: 16,000 ÷ 40 = 400."},
+      {t:"6.25 seconds", why:"You divided by 8, but here you need to multiply. When you turn megabytes into megabits, the number gets bigger."}
     ]},
     {id:"t1u1-q25", lesson:"t1u1-l8", level:1, q:"What does the “i” in GiB or MiB tell you?", options:[
-      {t:"It is a binary unit, counted in steps of 1,024", ok:true, why:"The IEC binary prefixes (kibi, mebi, gibi) were created so people don’t confuse them with decimal units."},
-      {t:"It means “internet” and is used for speeds", why:"GiB measures data amounts, not speeds; the i marks a binary prefix."},
-      {t:"It is a decimal unit, counted in steps of 1,000", why:"Decimal units have no i (kB, MB, GB)."},
-      {t:"It means the size includes the operating system’s share", why:"The i says how the bytes are counted (steps of 1,024). It says nothing about what is stored."}
+      {t:"It is a binary unit, counted in steps of 1,024", ok:true, why:"The IEC created the binary prefixes (kibi, mebi, gibi) so that people don’t confuse them with decimal units."},
+      {t:"It means “internet” and is used for speeds", why:"GiB measures an amount of data, not a speed. The i marks a binary prefix."},
+      {t:"It is a decimal unit, counted in steps of 1,000", why:"Decimal units are written without an i: kB, MB and GB."},
+      {t:"It means the size includes the operating system’s share", why:"The i tells you how the bytes are counted (in steps of 1,024). It doesn’t tell you what’s stored there."}
     ]},
     {id:"t1u1-q26", lesson:"t1u1-l8", level:3, q:"Kenji pays for **300 Mbps** internet. His game store shows a download at **35 MB/s**. What should he conclude?", options:[
-      {t:"He is getting close to his full speed, because 300 Mbps ÷ 8 = 37.5 MB/s", ok:true, why:"The plan is in bits and the store in bytes. 35 MB/s × 8 = 280 Mbps, which is near the best case."},
-      {t:"He is getting only about 12% of what he pays for", why:"That compares megabytes with megabits. 35 MB/s × 8 = 280 Mbps."},
-      {t:"The game store is showing the wrong number", why:"It is showing a correct number in a different unit."},
-      {t:"His plan must really be 35 Mbps", why:"35 Mbps would be only about 4.4 MB/s, far slower than he sees."}
+      {t:"He is getting close to his full speed, because 300 Mbps ÷ 8 = 37.5 MB/s", ok:true, why:"Kenji’s plan is in bits and the store shows bytes. 35 MB/s × 8 = 280 Mbps, which is close to the best he can get."},
+      {t:"He is getting only about 12% of what he pays for", why:"You can’t compare megabytes with megabits directly. Convert first: 35 MB/s × 8 = 280 Mbps."},
+      {t:"The game store is showing the wrong number", why:"The store’s number is correct. It’s just in a different unit from his plan."},
+      {t:"His plan must really be 35 Mbps", why:"A 35 Mbps plan would give only about 4.4 MB/s, and Kenji’s download is far faster than that."}
     ]},
     {id:"t1u1-q57", lesson:"t1u1-l8", level:3, q:"Ana’s plan is **200 Mbps download, 10 Mbps upload**. Her video calls freeze for the people she is talking to, but movies stream perfectly. What is the most likely limit?", options:[
-      {t:"Her upload speed, because her camera picture has to be sent out", ok:true, why:"Streaming a movie uses download. In a call, her video goes out over her much slower upload."},
-      {t:"Her download speed, because 200 Mbps is too slow for video calls", why:"200 Mbps download is plenty; movies stream fine, which proves it."},
-      {t:"Her storage, because calls are saved while they happen", why:"Calls are not normally saved. The video is sent live over the connection."},
-      {t:"The 1,024 rule, because Windows shows speeds in binary", why:"Speeds are measured in bits per second; the 1,000 or 1,024 question is about storage sizes."}
+      {t:"Her upload speed, because her camera picture has to be sent out", ok:true, why:"Streaming a movie uses download. In a call, Ana’s own video has to go out over her upload, which is much slower."},
+      {t:"Her download speed, because 200 Mbps is too slow for video calls", why:"200 Mbps is plenty for video calls. Ana’s movies stream perfectly, so her download is fine."},
+      {t:"Her storage, because calls are saved while they happen", why:"Calls aren’t normally saved. The video is sent live over the connection."},
+      {t:"The 1,024 rule, because Windows shows speeds in binary", why:"Speeds are measured in bits per second. The difference between 1,000 and 1,024 matters for storage sizes."}
     ]},
     /* ---- Lesson 7 · Operating systems (t1u1-l4) ---- */
     {id:"t1u1-q04", lesson:"t1u1-l4", level:1, q:"What is firmware?", options:[
-      {t:"Software built into a device that controls its hardware", ok:true, why:"It is stored inside the hardware and controls it at a low level. Examples are a computer’s start-up program or a router’s built-in software."},
-      {t:"Any hardware that is fixed firmly inside the case", why:"Firmware is software, not a physical part."},
-      {t:"Apps that a company installs on all of its work computers", why:"Those are ordinary apps. Firmware is stored inside the hardware itself."},
-      {t:"The operating system’s list of user accounts", why:"Accounts are managed by the operating system. Firmware is software stored inside a piece of hardware."}
+      {t:"Software built into a device that controls its hardware", ok:true, why:"Firmware is stored inside the hardware and controls it at a low level. Two examples are a computer’s start-up program and the software built into a router."},
+      {t:"Any hardware that is fixed firmly inside the case", why:"Firmware is a kind of software. It isn’t a physical part of the device."},
+      {t:"Apps that a company installs on all of its work computers", why:"Apps that a company installs are ordinary software. Firmware is stored inside the hardware itself."},
+      {t:"The operating system’s list of user accounts", why:"The operating system manages user accounts. Firmware is software stored inside a piece of hardware."}
     ]},
     {id:"t1u1-q28", lesson:"t1u1-l4", level:1, q:"Which of these is a job of the operating system?", options:[
-      {t:"Sharing the processor and memory between programs", ok:true, why:"Deciding which program gets the processor and how much memory each one uses is a core OS job."},
-      {t:"Writing your essay for you", why:"That’s what a writing app helps with; the OS runs the app."},
-      {t:"Supplying the internet connection that your apps use", why:"Your internet company and router do that; the OS just uses the connection."},
-      {t:"Editing the colors of your photos", why:"That is a photo app’s job. The OS runs the app and gives it access to the photos."}
+      {t:"Sharing the processor and memory between programs", ok:true, why:"The operating system decides which program gets the processor and how much memory each one can use. This is one of its main jobs."},
+      {t:"Writing your essay for you", why:"A writing app can help you with your essay. The operating system only runs the app."},
+      {t:"Supplying the internet connection that your apps use", why:"The connection comes from your internet company and your router. The operating system just uses it."},
+      {t:"Editing the colors of your photos", why:"A photo app edits the colors. The operating system runs the app and gives it access to the photos."}
     ]},
     {id:"t1u1-q29", lesson:"t1u1-l4", level:1, q:"Which operating system runs on Chromebooks?", options:[
-      {t:"ChromeOS", ok:true, why:"Google’s ChromeOS is built around the Chrome browser and web apps."},
+      {t:"ChromeOS", ok:true, why:"Google makes ChromeOS for Chromebooks and built it around the Chrome browser and web apps."},
       {t:"macOS", why:"macOS runs only on Apple’s Mac computers."},
       {t:"iOS", why:"iOS runs on iPhones."},
-      {t:"Windows", why:"Windows runs on PCs; Chromebooks come with ChromeOS."}
+      {t:"Windows", why:"Windows runs on PCs. Chromebooks come with ChromeOS."}
     ]},
     {id:"t1u1-q32", lesson:"t1u1-l4", level:1, q:"What is a driver?", options:[
       {t:"Software that lets the operating system control a device", ok:true, why:"A driver translates between the OS and a particular piece of hardware, such as a printer."},
-      {t:"An app that you use to print documents", why:"The app asks the operating system to print. The driver is the software the OS uses to control the printer."},
-      {t:"The main circuit board", why:"That’s the motherboard."},
-      {t:"A type of storage drive that holds the operating system files", why:"Storage drives are hardware; drivers are software."}
+      {t:"An app that you use to print documents", why:"The app only asks the operating system to print. The driver is the software that the system uses to control the printer."},
+      {t:"The main circuit board", why:"The main circuit board is called the motherboard, and it’s hardware."},
+      {t:"A type of storage drive that holds the operating system files", why:"The names sound alike, but a storage drive is hardware and a driver is software."}
     ]},
     {id:"t1u1-q34", lesson:"t1u1-l4", level:3, q:"Fatima uses an administrator account for everything. A friend suggests a standard account for daily work. What is the main benefit?", options:[
-      {t:"Harmful software running as her can’t make system changes", ok:true, why:"System changes need an admin password, so anything harmful that runs as her gets limited rights. Microsoft and government cybersecurity agencies in the US and Australia all recommend standard accounts for day-to-day use for this reason."},
-      {t:"Her computer will run faster", why:"Account type doesn’t change speed."},
-      {t:"She will never need to update anything", why:"Updates are still needed whatever the account type."},
-      {t:"It makes it impossible for any harmful software to reach her computer", why:"It limits damage but isn’t a complete shield; her own files can still be reached."}
+      {t:"Harmful software running as her can’t make system changes", ok:true, why:"System changes need an administrator’s password, so harmful software that runs as Fatima can do less. Microsoft and government cybersecurity agencies in the US and Australia all recommend standard accounts for day-to-day use for this reason."},
+      {t:"Her computer will run faster", why:"The type of account doesn’t change how fast the computer runs."},
+      {t:"She will never need to update anything", why:"Fatima still needs to install updates, whatever type of account she uses."},
+      {t:"It makes it impossible for any harmful software to reach her computer", why:"A standard account limits the damage, but it can’t keep everything out. Harmful software could still reach her own files."}
     ]},
     {id:"t1u1-q35", lesson:"t1u1-l4", level:3, q:"Hana wants to make her everyday Windows account a standard account. It is currently the **only** administrator. What should she do first?", options:[
-      {t:"Create a second administrator account and test it", ok:true, why:"She should check she can sign in to it. Otherwise she could be left with no account able to make system changes."},
-      {t:"Change her account to standard right away in Settings", why:"With no other administrator, she couldn’t install software or change settings afterwards."},
-      {t:"Delete her account and start again", why:"That would remove her files and settings for no reason."},
-      {t:"Turn off all security prompts", why:"Prompts are part of the protection; turning them off defeats the purpose."}
+      {t:"Create a second administrator account and test it", ok:true, why:"Hana should check that she can sign in to the new account. Otherwise she could end up with no account that can make system changes."},
+      {t:"Change her account to standard right away in Settings", why:"Without another administrator, Hana couldn’t install software or change system settings afterwards."},
+      {t:"Delete her account and start again", why:"Hana would lose her files and settings for no reason."},
+      {t:"Turn off all security prompts", why:"The prompts are part of the protection, so turning them off would make her computer less safe."}
     ]},
     {id:"t1u1-q36", lesson:"t1u1-l4", level:2, q:"Why should you keep a device plugged in during a firmware update?", options:[
-      {t:"Interrupting a firmware update can leave the device unable to start", ok:true, why:"Firmware controls start-up; a half-written update can break it."},
-      {t:"Firmware updates need extra internet speed", why:"Power, not internet speed, is the risk during installation."},
-      {t:"Firmware updates delete your files unless plugged in", why:"Firmware updates don’t normally touch your files; the risk is the device itself."},
-      {t:"Firmware can only be installed while the battery is charging", why:"Some devices refuse to start a firmware update on a low battery, but the real reason is the risk of the power running out halfway."}
+      {t:"Interrupting a firmware update can leave the device unable to start", ok:true, why:"A device needs its firmware to start. If the power goes off when the update is only half written, the device may not start again."},
+      {t:"Firmware updates need extra internet speed", why:"The danger during installation is losing power. Internet speed doesn’t matter at that point."},
+      {t:"Firmware updates delete your files unless plugged in", why:"Firmware updates don’t normally touch your files. The risk is that the device itself stops working."},
+      {t:"Firmware can only be installed while the battery is charging", why:"Some devices won’t start a firmware update when the battery is low. The reason is that the power could run out halfway."}
     ]},
     /* ---- Lesson 8 · Installing apps safely (t1u1-l9) ---- */
     {id:"t1u1-q30", lesson:"t1u1-l9", level:3, q:"Oluwaseun searches for a popular free video editor. The first result is an ad for “Free Video Editor Download” on a site he doesn’t recognize. What should he do?", options:[
       {t:"Skip the ad and use the official store or developer’s site", ok:true, why:"Get the app from the official store or the developer’s own website. Look-alike sites in search ads sometimes bundle unwanted or harmful software."},
-      {t:"Download from the ad, since ads are checked by the search engine", why:"Checks on ads aren’t perfect, and look-alike download sites do appear in them."},
-      {t:"Ask a friend to send him the installer file in a chat", why:"A file passed around in chats has no trustworthy source."},
-      {t:"Download it and turn off his antivirus if it complains", why:"Never turn off protection to install something; a warning is a reason to stop."}
+      {t:"Download from the ad, since ads are checked by the search engine", why:"Search engines don’t catch every bad ad, and look-alike download sites do appear in them."},
+      {t:"Ask a friend to send him the installer file in a chat", why:"When a file is passed around in chats, you can’t tell where it really came from."},
+      {t:"Download it and turn off his antivirus if it complains", why:"Never turn off your protection to install something. If the antivirus warns you, take it as a reason to stop."}
     ]},
     {id:"t1u1-q31", lesson:"t1u1-l9", level:2, q:"A simple flashlight app asks for access to your contacts. What does that suggest?", options:[
-      {t:"It wants data it doesn’t need, so refuse or pick another app", ok:true, why:"A flashlight app has no reason to read your contacts. It is asking for data it doesn’t need for its job."},
-      {t:"All apps need contacts access to work", why:"Most apps work fine without it; only apps that deal with contacts need it."},
-      {t:"It needs your contacts list so it can switch on the light", why:"The light doesn’t depend on your address book at all."},
-      {t:"It shows the app comes from an official store that checks apps", why:"Permission requests don’t show where an app came from."}
+      {t:"It wants data it doesn’t need, so refuse or pick another app", ok:true, why:"A flashlight app has no reason to read your contacts. It’s asking for data that it doesn’t need for its job."},
+      {t:"All apps need contacts access to work", why:"Most apps work fine without your contacts. Only apps that deal with contacts need them."},
+      {t:"It needs your contacts list so it can switch on the light", why:"The app can switch on the light without your address book."},
+      {t:"It shows the app comes from an official store that checks apps", why:"A permission request doesn’t tell you where an app came from."}
     ]},
     {id:"t1u1-q33", lesson:"t1u1-l9", level:2, q:"Which is a key difference between a web app and an installed app?", options:[
-      {t:"A web app runs in the browser; an installed app is on your device", ok:true, why:"Web apps load from a server each time, with nothing to install; installed apps are stored in your device’s storage."},
-      {t:"Web apps always work offline, but installed apps need the internet", why:"Web apps usually need a connection; installed apps more often work offline."},
-      {t:"Installed apps never need updates", why:"Installed apps need updates; web apps are updated on the server."},
-      {t:"Only phones can use web apps", why:"Any device with a modern browser can use web apps."}
+      {t:"A web app runs in the browser; an installed app is on your device", ok:true, why:"A web app loads from a server, so there’s nothing to install. An installed app is kept in your device’s storage."},
+      {t:"Web apps always work offline, but installed apps need the internet", why:"Web apps usually need a connection. Installed apps are more likely to work offline."},
+      {t:"Installed apps never need updates", why:"Installed apps do need updates. Web apps are updated on the server."},
+      {t:"Only phones can use web apps", why:"You can use web apps on any device with a modern browser."}
     ]},
     {id:"t1u1-q58", lesson:"t1u1-l9", level:3, q:"In Google Play, Tomás finds two apps with the same name and logo as his bank’s app. One is made by his bank. The other is made by “Mobile Money Tools”, with a few reviews. What should he do?", options:[
-      {t:"Install only the one whose developer is his bank", ok:true, why:"Look-alike apps exist even in official stores. The developer’s name is the strongest clue."},
-      {t:"Install the one with fewer reviews, because it is newer", why:"Few reviews and an unknown developer are warning signs, not reasons to choose it."},
-      {t:"Install both and keep whichever works better", why:"A fake banking app can steal his sign-in details. Never try an app you have doubts about."},
-      {t:"Either is fine, because Google Play checks every app perfectly", why:"Store checks catch a lot, but not everything. Checking the developer is still his job."}
+      {t:"Install only the one whose developer is his bank", ok:true, why:"Look-alike apps turn up even in official stores. The developer’s name is the strongest clue to which one is real."},
+      {t:"Install the one with fewer reviews, because it is newer", why:"An unknown developer and only a few reviews are warning signs, so they’re no reason to choose an app."},
+      {t:"Install both and keep whichever works better", why:"A fake banking app can steal Tomás’s sign-in details. Never try an app that you have doubts about."},
+      {t:"Either is fine, because Google Play checks every app perfectly", why:"The store’s checks catch a lot, but not everything. Tomás still needs to check who the developer is."}
     ]},
     {id:"t1u1-q59", lesson:"t1u1-l9", level:2, q:"Lucía wants to free space on her iPhone by removing a game she may play again, without losing her saved progress on the phone. Which option fits?", options:[
-      {t:"Offload the app, which removes it but keeps its documents and data", ok:true, why:"Offloading frees the app’s space. When she reinstalls it, her data is still there."},
+      {t:"Offload the app, which removes it but keeps its documents and data", ok:true, why:"Offloading frees the space the app takes up. When Lucía reinstalls the game, her data is still there."},
       {t:"Delete the app, which always keeps its data", why:"Deleting an app can remove the data stored with it on the phone."},
-      {t:"Close the app in the app switcher", why:"Closing an app doesn’t free any storage. It only stops it running."},
-      {t:"Restart the phone", why:"A restart clears RAM, not storage."}
+      {t:"Close the app in the app switcher", why:"Closing an app only stops it from running. It doesn’t free any storage."},
+      {t:"Restart the phone", why:"A restart clears the RAM, but it doesn’t free any storage."}
     ]},
     {id:"t1u1-q60", lesson:"t1u1-l9", level:2, q:"Mei will be on a long flight with no internet and wants to keep writing. Which kind of writing app is the safer choice?", options:[
       {t:"An installed app that saves files on her device", ok:true, why:"Installed apps usually work offline. Web apps usually need a connection."},
       {t:"A web app, because web apps don’t need the internet", why:"Web apps load from a server, so most need a connection."},
-      {t:"Either one, because they always work the same", why:"They differ: offline use is a key difference between them."},
-      {t:"An app installed from a link in an email", why:"Apps sent by link or file can be harmful. Use the official store, and choose one that works offline."}
+      {t:"Either one, because they always work the same", why:"The two kinds are different, and working offline is one of the main differences."},
+      {t:"An app installed from a link in an email", why:"Apps sent by link or as a file can be harmful. Use the official store, and choose an app that works offline."}
     ]},
     /* ---- Lesson 9 · First aid: close, restart, unfreeze (t1u1-l5) ---- */
     {id:"t1u1-q37", lesson:"t1u1-l5", level:1, q:"Why does restarting fix so many problems?", options:[
-      {t:"It clears memory and starts the system fresh", ok:true, why:"It clears memory, ends stuck programs and loads the system again from a clean state, so small problems that build up while a device runs are wiped away."},
-      {t:"It deletes temporary files and old caches from storage", why:"A restart clears RAM, not your stored files."},
-      {t:"It reinstalls the operating system", why:"A restart only loads the existing system again; reinstalling is much bigger."},
+      {t:"It clears memory and starts the system fresh", ok:true, why:"Small problems build up while a device runs. A restart clears the memory, ends stuck programs and loads the system again from a clean state, so those problems are gone."},
+      {t:"It deletes temporary files and old caches from storage", why:"A restart clears the RAM and leaves your stored files alone."},
+      {t:"It reinstalls the operating system", why:"A restart only loads the system that’s already there. Reinstalling it is a much bigger step."},
       {t:"It installs a newer version of every app", why:"App updates come from the app store. A restart only finishes updates that were already downloaded and waiting."}
     ]},
     {id:"t1u1-q38", lesson:"t1u1-l5", level:3, q:"Sione’s Windows laptop loses its Wi-Fi every morning. Each evening he chooses **Shut down**, and the problem returns the next day. A friend suggests trying **Restart** once. Why might that help?", options:[
-      {t:"With Fast Startup on, Shut down keeps the Windows core, but Restart gives a full fresh start", ok:true, why:"With Fast Startup on, Shut down saves the core of Windows (including drivers, such as the Wi-Fi driver) to storage. Microsoft says Fast Startup doesn’t apply to Restart."},
-      {t:"Restart is identical to Shut down, so it won’t help", why:"On Windows with Fast Startup on, they behave differently."},
-      {t:"Restart frees storage space", why:"Restart clears memory, not storage."},
-      {t:"Restart contacts Microsoft online so they can repair the PC", why:"Restart works on the laptop itself; nothing is sent for repair."}
+      {t:"With Fast Startup on, Shut down keeps the Windows core, but Restart gives a full fresh start", ok:true, why:"With Fast Startup on, Shut down saves the core of Windows to storage, including drivers such as the Wi-Fi driver. Microsoft says Fast Startup doesn’t apply to Restart, so everything is loaded fresh."},
+      {t:"Restart is identical to Shut down, so it won’t help", why:"When Fast Startup is on, Windows does different things for Restart and Shut down."},
+      {t:"Restart frees storage space", why:"Restart clears the memory. It doesn’t free any storage."},
+      {t:"Restart contacts Microsoft online so they can repair the PC", why:"Restart happens on the laptop itself, and nothing is sent to Microsoft for repair."}
     ]},
     {id:"t1u1-q61", lesson:"t1u1-l5", level:2, q:"Amara closes her laptop’s lid every evening and never restarts it. After two weeks it is slow and glitchy. Why?", options:[
-      {t:"Closing the lid only puts it to sleep, so small problems build up", ok:true, why:"Sleep keeps your apps in RAM. Only a restart (or shut down) clears it and starts fresh. A restart every few days helps."},
-      {t:"Sleep fills the storage drive a little more each night", why:"Sleep keeps things in RAM, not storage. The problem is what builds up in RAM."},
-      {t:"Closing the lid shuts the laptop down fully each time", why:"On most laptops, closing the lid means sleep, not shut down."},
-      {t:"Laptops always slow down after two weeks of use, whatever you do", why:"A restart usually brings the speed back. The cause is that it never got a fresh start."}
+      {t:"Closing the lid only puts it to sleep, so small problems build up", ok:true, why:"Sleep keeps Amara’s apps in RAM. Only a restart (or a shut down) clears it and starts fresh, so a restart every few days helps."},
+      {t:"Sleep fills the storage drive a little more each night", why:"Sleep keeps things in RAM and doesn’t fill the storage drive. The problems build up in the RAM."},
+      {t:"Closing the lid shuts the laptop down fully each time", why:"On most laptops, closing the lid only puts the computer to sleep."},
+      {t:"Laptops always slow down after two weeks of use, whatever you do", why:"A restart usually brings the speed back. Amara’s laptop is slow because it never got a fresh start."}
     ]},
     {id:"t1u1-q62", lesson:"t1u1-l5", level:2, q:"Kenji closes every app in his iPhone’s app switcher many times a day to save battery. What does Apple say about this?", options:[
-      {t:"You only need to close an app if it isn’t responding", ok:true, why:"Apple says closing apps you aren’t using doesn’t improve the phone’s overall performance. Close an app when it misbehaves."},
-      {t:"Closing all apps every hour doubles battery life", why:"Apple says it doesn’t improve overall performance. Apps in the background use little until they are active."},
-      {t:"Apps must be closed or the phone will run out of storage", why:"Open apps use RAM, not storage."},
+      {t:"You only need to close an app if it isn’t responding", ok:true, why:"Apple says that closing apps you aren’t using doesn’t improve the phone’s overall performance. Close an app when it stops responding."},
+      {t:"Closing all apps every hour doubles battery life", why:"Apple says that closing apps doesn’t improve overall performance. Apps in the background use little until they’re active."},
+      {t:"Apps must be closed or the phone will run out of storage", why:"Open apps use RAM. They don’t fill up your storage."},
       {t:"Closing apps deletes their data", why:"Closing an app doesn’t delete it or its saved data."}
     ]},
     {id:"t1u1-q63", lesson:"t1u1-l5", level:2, q:"Ravi forces his frozen Windows laptop to turn off by holding the power button. What should he expect?", options:[
-      {t:"Any work he hadn’t saved is lost, but his saved files are fine", ok:true, why:"A forced power-off ends everything at once, so unsaved work in RAM is lost. Files already saved in storage stay."},
-      {t:"All his files are deleted", why:"Saved files are kept in storage, which a power-off doesn’t erase."},
-      {t:"Windows will be reinstalled automatically", why:"A forced power-off just turns the computer off. It starts normally next time."},
+      {t:"Any work he hadn’t saved is lost, but his saved files are fine", ok:true, why:"When you force a computer off, everything stops at once, so unsaved work in RAM is lost. Files that Ravi already saved to storage are still there."},
+      {t:"All his files are deleted", why:"Saved files are kept in storage, and turning off the power doesn’t erase them."},
+      {t:"Windows will be reinstalled automatically", why:"Holding the power button just turns the computer off. Windows starts normally next time."},
       {t:"The laptop’s battery will be damaged", why:"Holding the power button is a normal way to force a frozen computer off."}
     ]},
     {id:"t1u1-q64", lesson:"t1u1-l5", level:3, q:"Fatima’s browser has frozen on her Mac, but other apps still work. What is the best first step?", options:[
-      {t:"Press Option + Cmd + Esc, select the browser and choose Force Quit", ok:true, why:"Only one app is frozen, so ending that app is enough. A restart of the whole Mac is not needed yet."},
-      {t:"Hold the power button for 10 seconds", why:"That forces the whole Mac off. It is for when the whole computer is frozen, not one app."},
-      {t:"Erase the Mac and reinstall macOS", why:"Far too drastic for one frozen app. Try the gentle steps first."},
-      {t:"Delete the browser’s files from the Applications folder at once, then restart", why:"Removing the app doesn’t unfreeze it. Force Quit first, then open it again."}
+      {t:"Press Option + Cmd + Esc, select the browser and choose Force Quit", ok:true, why:"Only the browser is frozen, so Fatima only needs to end that one app. She doesn’t have to restart the whole Mac yet."},
+      {t:"Hold the power button for 10 seconds", why:"Holding the power button turns the whole Mac off. Save that for when the whole computer is frozen."},
+      {t:"Erase the Mac and reinstall macOS", why:"Erasing the Mac is far too drastic for one frozen app. Try the gentle steps first."},
+      {t:"Delete the browser’s files from the Applications folder at once, then restart", why:"Deleting the browser doesn’t unfreeze it. Use Force Quit first, then open it again."}
     ]},
     /* ---- Lesson 10 · First aid: updates, space and help (t1u1-l10) ---- */
     {id:"t1u1-q39", lesson:"t1u1-l10", level:1, q:"On Windows, which keys open Task Manager directly?", options:[
-      {t:"Ctrl + Shift + Esc", ok:true, why:"That shortcut opens Task Manager right away."},
-      {t:"Ctrl + C", why:"That copies the selected item."},
-      {t:"Alt + F4", why:"That closes the current window."},
-      {t:"Windows key + L", why:"That locks the computer."}
+      {t:"Ctrl + Shift + Esc", ok:true, why:"This shortcut opens Task Manager right away."},
+      {t:"Ctrl + C", why:"Ctrl + C copies whatever you’ve selected."},
+      {t:"Alt + F4", why:"Alt + F4 closes the current window."},
+      {t:"Windows key + L", why:"Windows key + L locks the computer."}
     ]},
     {id:"t1u1-q40", lesson:"t1u1-l10", level:2, q:"An update keeps failing with “not enough space”. What should you check first?", options:[
-      {t:"Storage settings, to see what is using space", ok:true, why:"Updates need free storage to download and install, so find what is using space and free some."},
-      {t:"The battery screen, to see which app uses most power", why:"The battery screen helps with battery drain. The message is about space, so start with storage."},
-      {t:"The Wi-Fi settings, to connect to a faster network", why:"A faster network won’t make room. The update needs free space to install."},
-      {t:"How much RAM the open apps are using right now", why:"The message is about storage space, not working memory."}
+      {t:"Storage settings, to see what is using space", ok:true, why:"An update needs free storage to download and install. Find out what’s using the space, then free some of it."},
+      {t:"The battery screen, to see which app uses most power", why:"The battery screen helps when your battery drains too fast. This message is about space, so start with storage."},
+      {t:"The Wi-Fi settings, to connect to a faster network", why:"A faster network won’t make room for the update, and the update needs free space to install."},
+      {t:"How much RAM the open apps are using right now", why:"The message is about storage space. RAM is the working memory, so checking it won’t help here."}
     ]},
     {id:"t1u1-q41", lesson:"t1u1-l10", level:3, q:"Kwame needs space on his Windows PC. He finds a big folder of system files he doesn’t recognize inside the Windows folder. What should he do?", options:[
-      {t:"Leave them alone and use Storage settings instead", ok:true, why:"System files keep Windows running. Storage settings shows safe things to remove, such as downloads, unused apps and items in the Recycle Bin."},
-      {t:"Delete them, since he didn’t create them and doesn’t use them", why:"Deleting system files can stop Windows from starting."},
-      {t:"Move them to a USB stick", why:"Windows still needs them in place; moving them can break the system."},
-      {t:"Rename them so Windows ignores them", why:"Renaming system files can also break Windows."}
+      {t:"Leave them alone and use Storage settings instead", ok:true, why:"System files keep Windows running. Storage settings shows Kwame what’s safe to remove, such as downloads, unused apps and items in the Recycle Bin."},
+      {t:"Delete them, since he didn’t create them and doesn’t use them", why:"If Kwame deletes system files, Windows may not start anymore."},
+      {t:"Move them to a USB stick", why:"Windows needs these files where they are, and moving them can break the system."},
+      {t:"Rename them so Windows ignores them", why:"Renaming system files can break Windows too."}
     ]},
     {id:"t1u1-q42", lesson:"t1u1-l10", level:2, q:"Hana asks a friend for help. Which description gives the friend the most to work with?", options:[
-      {t:"“MacBook with macOS 27. Since Monday, Wi-Fi disconnects every few minutes, only at home. Restarted the Mac and the router.”", ok:true, why:"It has the device and system, what happens, when it started, where, and what was tried."},
-      {t:"“My Mac’s internet is bad. Can you help?”", why:"It doesn’t say what happens, since when, or what she has tried."},
-      {t:"“Wi-Fi problem again, same as before.”", why:"The friend may not remember “before”, and there is no device, system or detail."},
-      {t:"“It disconnects. I think the Mac is too old.”", why:"A guess at the cause is not a description. There is no system, no timing and nothing about what was tried."}
+      {t:"“MacBook with macOS 27. Since Monday, Wi-Fi disconnects every few minutes, only at home. Restarted the Mac and the router.”", ok:true, why:"Hana’s friend learns which device and system she has, what happens, when it started, where it happens and what she has tried."},
+      {t:"“My Mac’s internet is bad. Can you help?”", why:"Hana’s friend can’t tell what happens, since when, or what she has already tried."},
+      {t:"“Wi-Fi problem again, same as before.”", why:"The friend may not remember what happened “before”, and Hana doesn’t mention her device, her system or any details."},
+      {t:"“It disconnects. I think the Mac is too old.”", why:"Hana guesses at the cause, but she doesn’t say which system she has, when it happens or what she has tried."}
     ]},
     {id:"t1u1-q43", lesson:"t1u1-l10", level:3, q:"Dmitri’s browser suddenly shows a beeping page: “Windows Defender alert! Do not close this window. Call this number for help.” What should he do?", options:[
-      {t:"Not call, and close the tab or the browser", ok:true, why:"Use Task Manager if it won’t close. Microsoft says its error and warning messages never include a phone number. This is a tech support scam."},
-      {t:"Call quickly, because it says not to close the window", why:"The number reaches scammers who try to get control of the computer or payment. “Do not close” is part of the trick."},
-      {t:"Download the repair tool the page offers", why:"Tools from scam pages are often malware."},
-      {t:"Give them remote access so they can check", why:"Never let someone you didn’t contact yourself control your device."}
+      {t:"Not call, and close the tab or the browser", ok:true, why:"This page is a tech support scam. Microsoft says its error and warning messages never include a phone number. If the page won’t close, Dmitri can use Task Manager."},
+      {t:"Call quickly, because it says not to close the window", why:"Scammers answer this number, and they try to get control of the computer or a payment. Telling Dmitri not to close the window is part of the trick."},
+      {t:"Download the repair tool the page offers", why:"The tools that scam pages offer are often malware."},
+      {t:"Give them remote access so they can check", why:"Never let anyone control your device if you didn’t contact them yourself."}
     ]},
     {id:"t1u1-q44", lesson:"t1u1-l10", level:2, q:"Which situation means you should stop first aid and get professional help?", options:[
-      {t:"The battery is swollen and the case is bulging", ok:true, why:"A swollen battery is a physical safety risk; stop using and charging the device."},
-      {t:"An app froze once and then worked after a restart", why:"That is normal first aid: close and reopen the app, or restart the device."},
-      {t:"An update is waiting to install", why:"Install it; that’s routine maintenance."},
-      {t:"Storage is 80% full", why:"Tidying up storage is normal first aid."}
+      {t:"The battery is swollen and the case is bulging", ok:true, why:"A swollen battery is a safety risk. Stop using and charging the device, and get professional help."},
+      {t:"An app froze once and then worked after a restart", why:"You can deal with a frozen app yourself. Close it and open it again, or restart the device."},
+      {t:"An update is waiting to install", why:"Updates are routine maintenance, so you can install this one yourself."},
+      {t:"Storage is 80% full", why:"You can tidy up your storage yourself. It’s a normal first-aid step."}
     ]},
     {id:"t1u1-q45", lesson:"t1u1-l10", level:1, q:"What is the Mac’s equivalent of Windows Task Manager?", options:[
-      {t:"Activity Monitor", ok:true, why:"It shows CPU, memory, energy, disk and network use for each process."},
-      {t:"Finder", why:"Finder is for browsing files."},
-      {t:"System Settings", why:"System Settings changes preferences; it doesn’t list running processes."},
-      {t:"Spotlight", why:"Spotlight searches; you can use it to open Activity Monitor, but it isn’t the monitor itself."}
+      {t:"Activity Monitor", ok:true, why:"Activity Monitor shows how much CPU, memory, energy, disk and network each process uses."},
+      {t:"Finder", why:"Finder is the app you use to browse your files."},
+      {t:"System Settings", why:"You change your preferences in System Settings, but it doesn’t list the running processes."},
+      {t:"Spotlight", why:"Spotlight is for searching. You can use it to open Activity Monitor, but it doesn’t show you the processes itself."}
     ]}
   ]
 });

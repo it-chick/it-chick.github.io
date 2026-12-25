@@ -120,35 +120,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l1-x1", type:"mcq", after:0, q:"Fatima keeps `budget.xlsx`, `budget_old.xlsx`, `budget_final.xlsx` and `budget_final_fixed.xlsx`. Which question is version control specifically designed to answer that her file names can’t?", options:[
-      {t:"What exactly changed, who changed it and why", ok:true, why:"Right. Each commit records the changes, the author, the date and a message, so the history explains itself."},
-      {t:"How to make the spreadsheet calculate faster", why:"Version control records versions; it has nothing to do with how fast a spreadsheet calculates."},
-      {t:"How to stop anyone else from opening the file", why:"That’s about permissions and sharing, not version history."},
-      {t:"How to make the file smaller", why:"Git compresses its own storage, but making a file smaller isn’t its purpose."}
+      {t:"What exactly changed, who changed it and why", ok:true, why:"Each commit records the changes, the author, the date and a message. Fatima can read them later and see how the budget came to look the way it does."},
+      {t:"How to make the spreadsheet calculate faster", why:"Version control keeps track of versions. It can’t make a spreadsheet calculate any faster."},
+      {t:"How to stop anyone else from opening the file", why:"To keep other people out of a file, you use permissions and sharing settings. Version control doesn’t do that."},
+      {t:"How to make the file smaller", why:"Git does compress what it stores, but people don’t use it to make a file smaller."}
     ]},
     {id:"t2u7-l1-x2", type:"sort", after:1, q:"Git or GitHub? Sort each statement.", buckets:["Git (the program)","GitHub (the website)"], items:[
-      {t:"Installed on your computer and works without internet", b:0, why:"Git is a program that runs locally; it needs no connection."},
-      {t:"Has a web page for each project, with discussions and reviews", b:1, why:"Project pages, discussions and reviews are features of the hosting website."},
-      {t:"Keeps the project’s history in a hidden `.git` folder", b:0, why:"The `.git` folder is how Git stores history on your computer."},
-      {t:"Can publish a website with Pages", b:1, why:"GitHub Pages is a GitHub service, not part of Git."},
-      {t:"Created in 2005 to manage the Linux kernel", b:0, why:"Git was created in 2005 by Linus Torvalds."},
-      {t:"Needs an account before you can store your own projects there", b:1, why:"Git needs no account. GitHub, like GitLab or Codeberg, is a service you sign up for and sign in to."}
+      {t:"Installed on your computer and works without internet", b:0, why:"Git is a program that runs on your own computer, so it doesn’t need a connection."},
+      {t:"Has a web page for each project, with discussions and reviews", b:1, why:"GitHub is a hosting website, and it offers project pages, discussions and reviews."},
+      {t:"Keeps the project’s history in a hidden `.git` folder", b:0, why:"Git stores a project’s history on your computer, in the `.git` folder."},
+      {t:"Can publish a website with Pages", b:1, why:"GitHub Pages is a service that GitHub offers. It isn’t part of Git."},
+      {t:"Created in 2005 to manage the Linux kernel", b:0, why:"Linus Torvalds created Git in 2005."},
+      {t:"Needs an account before you can store your own projects there", b:1, why:"You don’t need an account for Git. GitHub is a service that you sign up for and sign in to, like GitLab or Codeberg."}
     ]},
     {id:"t2u7-l1-x3", type:"match", after:2, q:"Match each part of a commit with what it’s for.", pairs:[
-      ["The message","Says in words what changed and why","You write it, and it’s what you’ll read when you look back through the history."],
-      ["The hash, such as `1413f5f`","A unique ID for referring to exactly this commit","Worked out from the commit’s contents, so no two commits share one. Commands use it to point at a commit."],
-      ["The parent","Links the commit to the one before it, forming the history","Without parent links, commits would be unrelated snapshots rather than a history."],
-      ["The author","Records who made the change, with a name and email","Taken from your `user.name` and `user.email` settings."]
+      ["The message","Says in words what changed and why","You write the message yourself, and you’ll read it again when you look back through the history."],
+      ["The hash, such as `1413f5f`","A unique ID for referring to exactly this commit","Git works out the hash from what’s in the commit, so no two commits have the same one. You use it in commands to say which commit you mean."],
+      ["The parent","Links the commit to the one before it, forming the history","Without these links, you’d have a pile of unrelated snapshots instead of a history."],
+      ["The author","Records who made the change, with a name and email","Git takes the author from your `user.name` and `user.email` settings."]
     ]},
     {id:"t2u7-l1-x4", type:"mcq", after:2, q:"Kenji’s project has 40 files. He changes one line in one file and makes a commit. What does Git store for the 39 files he didn’t touch?", options:[
-      {t:"Nothing new: the commit points to the copies Git already has", ok:true, why:"Right. A commit is a snapshot of the whole project, but unchanged files are reused rather than stored again."},
-      {t:"A full new copy of each, which is why Git repositories grow quickly", why:"Git reuses unchanged content and compresses what it stores, so history stays small."},
-      {t:"Nothing at all: the commit only knows about the one changed file", why:"The commit does include all 40 files in its snapshot; it just reuses stored copies for the unchanged ones."},
-      {t:"A list of differences, so the old files must be rebuilt step by step", why:"Git’s model is snapshots, not chains of differences: every commit describes the complete project. Git can show differences, and it compresses its storage behind the scenes, but that never changes what a commit is."}
+      {t:"Nothing new: the commit points to the copies Git already has", ok:true, why:"A commit is a snapshot of the whole project. Git doesn’t store the 39 unchanged files again, because it can reuse the copies it already has."},
+      {t:"A full new copy of each, which is why Git repositories grow quickly", why:"Git reuses files that haven’t changed and compresses what it stores, so the history stays small."},
+      {t:"Nothing at all: the commit only knows about the one changed file", why:"All 40 files are in the commit’s snapshot. For the unchanged ones, Git reuses the copies it has already stored."},
+      {t:"A list of differences, so the old files must be rebuilt step by step", why:"Every Git commit describes the complete project, so nothing has to be rebuilt from a chain of differences. Git can show you differences, and it compresses its storage behind the scenes, but a commit is still a snapshot."}
     ]},
-    {id:"t2u7-l1-x9", type:"number", after:4, q:"Lucía creates a new repository on GitHub with **Add README** turned on. Then she edits the README and commits. Later she edits it again and commits again. How many commits does her history show?", answer:3, tol:0, unit:"commits", why:"Turning on **Add README** makes the first commit (GitHub calls it “Initial commit”). Each of her two edits adds one more: 1 + 2 = **3**.", wrongs:[
-      {v:2, tol:0, why:"Don’t forget the commit GitHub makes when it creates the repository with a README. That is the first one."},
-      {v:1, tol:0, why:"Each **Commit changes** makes a new commit. Git keeps every one; it doesn’t replace the old commit."},
-      {v:4, tol:0, why:"Creating the repository makes one commit, not two. Then her two edits make two more: 3 in all."}
+    {id:"t2u7-l1-x9", type:"number", after:4, q:"Lucía creates a new repository on GitHub with **Add README** turned on. Then she edits the README and commits. Later she edits it again and commits again. How many commits does her history show?", answer:3, tol:0, unit:"commits", why:"Turning on **Add README** makes the first commit (GitHub calls it “Initial commit”). Lucía’s two edits add one commit each, so there are 1 + 2 = **3**.", wrongs:[
+      {v:2, tol:0, why:"You counted Lucía’s two edits. GitHub also makes a commit when it creates the repository with a README, and that’s the first one."},
+      {v:1, tol:0, why:"Every time she taps **Commit changes**, Git makes a new commit. It keeps all of them and doesn’t replace the old one."},
+      {v:4, tol:0, why:"GitHub makes one commit when it creates the repository, not two. Lucía’s two edits add two more, so there are 3 in all."}
     ]},
     {id:"t2u7-l1-x8", type:"explain", after:4, q:"A classmate says: “I don’t want my project online, so I can’t use Git.” Explain why that is a misunderstanding.", hint:"Think of a camera and a photo-sharing website.", model:"Git and GitHub are different things. Git is a program you install on your own computer. It keeps your project’s history in a hidden `.git` folder inside the project. It records snapshots called commits, each with a message saying what changed. It works perfectly well offline and alone. GitHub is one website, run by a company. You can choose to store a copy of a Git project there to share it, back it up or work with others. There are other such sites. It is like a camera and a photo-sharing site: nothing goes online unless you send it there.", points:["Says Git is a program on your own computer", "Says Git keeps the history (commits) locally and works offline", "Says GitHub is one website for storing a copy online", "Says nothing goes online unless you choose to send it"]}
    ],
@@ -257,35 +257,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l6-x1", type:"mcq", after:0, q:"A lesson shows this output box:\n\n`$ git --version`\n`git version 2.43.0`\n\nWhat should Kofi type in his terminal?", options:[
-      {t:"`git --version`", ok:true, why:"Right. The `$` stands for the prompt, which the terminal shows by itself. The second line is what Git prints back."},
-      {t:"`$ git --version`", why:"The `$` is the prompt, shown by the terminal. If you type it, the terminal tries to run a command called `$`."},
+      {t:"`git --version`", ok:true, why:"The `$` stands for the prompt, which the terminal shows by itself. The second line is what Git prints back."},
+      {t:"`$ git --version`", why:"The `$` is the prompt, and the terminal already shows it. If Kofi types it too, the terminal tries to run a command called `$`."},
       {t:"Both lines, one after the other", why:"Only the first line is a command. The second line, `git version 2.43.0`, is Git’s answer."},
-      {t:"`git version 2.43.0`", why:"That is the output Git printed, not a command. Kofi’s own version number may also be different."}
+      {t:"`git version 2.43.0`", why:"Git printed this line as its answer, so it isn’t a command. Kofi may also see a different version number."}
     ]},
     {id:"t2u7-l1-x6", type:"mcq", after:2, q:"Lucía set `user.email` to her personal address and has made commits. She’s about to share the repository publicly. What should she know?", options:[
-      {t:"Her address is visible in those commits", ok:true, why:"Right. The email is stored in each commit. She should switch to her noreply address now; changing the setting only affects commits made afterwards."},
-      {t:"GitHub hides the author email in public repositories automatically", why:"Commit authors, including email addresses, can be read by anyone who looks at or downloads the history."},
-      {t:"Changing the setting now will update the email in all her old commits", why:"Settings apply to new commits only. Existing commits keep the email they were made with."},
-      {t:"The email doesn’t matter because Git never uses it", why:"Git records it in every commit, and GitHub uses it to link commits to accounts."}
+      {t:"Her address is visible in those commits", ok:true, why:"Git stores the email in each commit. Lucía should switch to her noreply address now, but the new setting only changes the commits she makes from then on."},
+      {t:"GitHub hides the author email in public repositories automatically", why:"Anyone who looks at the history or downloads it can see who made each commit, including the email address."},
+      {t:"Changing the setting now will update the email in all her old commits", why:"A new setting only applies to new commits. The old ones keep the email they were made with."},
+      {t:"The email doesn’t matter because Git never uses it", why:"Git records the email in every commit, and GitHub uses it to link commits to accounts."}
     ]},
     {id:"t2u7-l6-x2", type:"mcq", after:3, q:"Ivo ran `git config --global user.email \"ivo@example.com\"` and nothing was printed. What does that mean?", options:[
-      {t:"The setting was saved: `git config` prints nothing when it works", ok:true, why:"Right. Git prints a message only when something goes wrong. `git config --global --list` shows the saved value."},
-      {t:"It failed, because Git always confirms a change", why:"`git config` is silent on success. Errors are always printed, so silence is good news here."},
-      {t:"It saved the setting for one repository only", why:"`--global` saves it for every repository on this computer."},
-      {t:"It will be saved after he restarts the computer", why:"Settings are saved at once, in a settings file. No restart is needed."}
+      {t:"The setting was saved: `git config` prints nothing when it works", ok:true, why:"Git prints a message only when something goes wrong. To see the saved value, Ivo can run `git config --global --list`."},
+      {t:"It failed, because Git always confirms a change", why:"When `git config` works, it doesn’t print anything. Errors are always printed, so silence is good news here."},
+      {t:"It saved the setting for one repository only", why:"With `--global`, Git saves the setting for every repository on this computer."},
+      {t:"It will be saved after he restarts the computer", why:"Git writes the setting to a file right away, so Ivo doesn’t need to restart anything."}
     ]},
     {id:"t2u7-l1-x5", type:"order", after:3, q:"Lucía has already copied her GitHub noreply address. Put the rest of her first-time setup on a new laptop in order.", items:[
-      {t:"Install Git (or turn on Linux on a Chromebook, then install it)", why:"Nothing else works until Git is installed."},
-      {t:"Run `git --version` to check it’s installed", why:"A quick check before using Git for anything."},
-      {t:"Set `user.name`, and `user.email` to her noreply address, with `git config --global`", why:"Every commit records these, so they must be set before her first commit."},
-      {t:"Check the result with `git config --global --list`", why:"Confirms the settings are stored as she meant, before anything is recorded with them."},
-      {t:"Start her project and make her first commit", why:"Last: the commit will now carry her name and private email."}
+      {t:"Install Git (or turn on Linux on a Chromebook, then install it)", why:"Lucía can’t do any of the other steps until Git is installed."},
+      {t:"Run `git --version` to check it’s installed", why:"This quick check shows whether Git is ready before she uses it for anything."},
+      {t:"Set `user.name`, and `user.email` to her noreply address, with `git config --global`", why:"Git records the name and email in every commit, so she has to set them before her first one."},
+      {t:"Check the result with `git config --global --list`", why:"Lucía can see whether the settings are right before Git records anything with them."},
+      {t:"Start her project and make her first commit", why:"Now that everything is set up, her first commit will have her name and her private email."}
     ]},
     {id:"t2u7-l1-x7", type:"mcq", after:4, q:"Sione wants to use Git but is nervous about the command line. He uses a Windows laptop. Which statement is accurate?", options:[
-      {t:"GitHub Desktop can make commits and send them to GitHub with buttons", ok:true, why:"Right. It’s a free GitHub app for Windows and macOS, and it uses the same ideas as the commands. Understanding the commands still helps, because the buttons do the same things."},
-      {t:"Git can only ever be used by typing commands", why:"GitHub Desktop, code editors such as VS Code, and GitHub’s website all offer point-and-click Git."},
-      {t:"GitHub Desktop replaces Git with a different, simpler system", why:"It uses Git underneath: the repository it makes is an ordinary Git repository."},
-      {t:"He must install Linux first", why:"Git for Windows and GitHub Desktop both run on Windows directly."}
+      {t:"GitHub Desktop can make commits and send them to GitHub with buttons", ok:true, why:"GitHub Desktop is GitHub’s free app for Windows and macOS. Its buttons do the same things as the commands, so it still helps Sione to understand the commands."},
+      {t:"Git can only ever be used by typing commands", why:"You can also use Git by pointing and clicking, for example in GitHub Desktop, in code editors such as VS Code and on GitHub’s website."},
+      {t:"GitHub Desktop replaces Git with a different, simpler system", why:"GitHub Desktop uses Git underneath, so the repositories it makes are ordinary Git repositories."},
+      {t:"He must install Linux first", why:"Sione can stay on Windows. Git for Windows and GitHub Desktop both run on it directly."}
     ]}
    ],
    apply:{intro:"Finish your setup on the device you will use for Git. If you have no computer yet, the phone steps prepare everything for later.", tasks:[
@@ -434,43 +434,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l2-x9", type:"mcq", after:1, q:"Mei opens a new terminal, types `git status`, and sees `fatal: not a git repository (or any of the parent directories): .git`. What is the most likely reason?", options:[
-      {t:"She isn’t inside her project’s folder yet", ok:true, why:"Right. A new terminal usually starts in the home folder. Git found no `.git` folder there. `cd` into the project and run it again."},
-      {t:"Her repository has been deleted", why:"Nothing has been deleted. Git simply looked in the wrong folder: the one the terminal opened in."},
-      {t:"Git isn’t installed", why:"If Git weren’t installed, the terminal would say the command `git` was not found. Here Git ran and answered."},
-      {t:"She must run `git init` again in her project", why:"Her project already has a `.git` folder. Running `git init` in the wrong folder would make a second, unwanted repository."}
+      {t:"She isn’t inside her project’s folder yet", ok:true, why:"A new terminal usually starts in the home folder, and Git didn’t find a `.git` folder there. Mei should `cd` into her project and run the command again."},
+      {t:"Her repository has been deleted", why:"Nothing has been deleted. Git looked in the folder that the terminal opened in, and that’s the wrong one."},
+      {t:"Git isn’t installed", why:"If Git weren’t installed, the terminal would say that it can’t find the command `git`. Here, Git ran and gave Mei an answer."},
+      {t:"She must run `git init` again in her project", why:"Mei’s project already has a `.git` folder. If she ran `git init` in the wrong folder, she’d get a second repository that she doesn’t want."}
     ]},
     {id:"t2u7-l2-x2", type:"mcq", after:5, q:"Priya runs `git status` and sees `index.html` under **Changes to be committed** and also under **Changes not staged for commit**. What does that mean?", options:[
-      {t:"She staged the file, then edited it again", ok:true, why:"Right. The staged version and the newer edits are different. Staging copies the file at that moment. The second listing is the newer edits. `git add index.html` again would stage those too."},
-      {t:"Git is confused and the repository is damaged", why:"This is a normal state, and `git status` is describing it accurately."},
-      {t:"There are two different files called `index.html`", why:"It’s one file, in two states: the staged copy and the working tree copy."},
-      {t:"The commit will include both versions", why:"A commit takes only what’s staged. The later edits stay out until she adds them."}
+      {t:"She staged the file, then edited it again", ok:true, why:"When Priya staged the file, Git copied it as it was at that moment. The second listing shows the edits she made afterward. If she runs `git add index.html` again, those are staged too."},
+      {t:"Git is confused and the repository is damaged", why:"A file can be in both lists, and nothing is wrong. `git status` is describing the situation correctly."},
+      {t:"There are two different files called `index.html`", why:"There’s only one file, but it’s in two states: the staged copy and the copy in the working tree."},
+      {t:"The commit will include both versions", why:"A commit only takes what’s staged. The later edits stay out until Priya adds them."}
     ]},
     {id:"t2u7-l2-x3", type:"order", after:4, q:"Kenji wants to commit a new `menu.html` page. Put his steps in order.", items:[
-      {t:"Create and save `menu.html` in his editor", why:"The file must exist in the working tree first."},
-      {t:"Run `git status` and see `menu.html` listed as untracked", why:"A quick look confirms what Git sees before staging."},
-      {t:"Run `git add menu.html`", why:"Stages the file for the next commit."},
-      {t:"Run `git diff --staged` to check what will be committed", why:"A habit that catches surprises before they’re recorded."},
-      {t:"Run `git commit -m \"Add menu page\"`", why:"Records the staged snapshot with a clear message."}
+      {t:"Create and save `menu.html` in his editor", why:"Git can only work with the page once the file exists in the working tree."},
+      {t:"Run `git status` and see `menu.html` listed as untracked", why:"With a quick look, Kenji can check what Git sees before he stages anything."},
+      {t:"Run `git add menu.html`", why:"Now the file is staged for the next commit."},
+      {t:"Run `git diff --staged` to check what will be committed", why:"If you make a habit of this check, you’ll catch surprises before they’re recorded."},
+      {t:"Run `git commit -m \"Add menu page\"`", why:"Git records the staged snapshot, together with a clear message."}
     ]},
     {id:"t2u7-l2-x4", type:"sort", after:3, q:"Which commit messages follow good practice?", buckets:["Clear","Needs work"], items:[
-      {t:"Fix broken link to About page", b:0, why:"Short, says what changed, and reads as “this commit will fix…”."},
-      {t:"update", b:1, why:"Every commit is an update; this tells a future reader nothing."},
-      {t:"Add alt text to garden photos", b:0, why:"A clear, single change in the imperative mood."},
-      {t:"Changed lots of things in the CSS and also the menu and fixed a typo", b:1, why:"Several unrelated changes in one commit, and too long for a summary line. Split it into separate commits."},
-      {t:"asdf", b:1, why:"Meaningless. In a year nobody will know what this commit was for."},
-      {t:"Move meetings to Sunday", b:0, why:"Says exactly what changed, in under 50 characters."}
+      {t:"Fix broken link to About page", b:0, why:"This message is short and says what changed. You can read it as “this commit will fix…”."},
+      {t:"update", b:1, why:"Every commit is an update, so this word tells a future reader nothing."},
+      {t:"Add alt text to garden photos", b:0, why:"This message names one clear change, and it’s written like an instruction (the imperative mood)."},
+      {t:"Changed lots of things in the CSS and also the menu and fixed a typo", b:1, why:"This commit mixes several unrelated changes, and the message is too long for a summary line. It would be better to make separate commits."},
+      {t:"asdf", b:1, why:"These letters don’t mean anything. In a year, nobody will know what this commit was for."},
+      {t:"Move meetings to Sunday", b:0, why:"The message tells you what changed, and it’s under 50 characters long."}
     ]},
     {id:"t2u7-l2-x5", type:"spot", after:4, q:"Here is part of a `git diff`. Tap every line that shows a change (something added or removed).", ask:"a change", mono:true, parts:[
-      {t:"@@ -8,3 +8,3 @@", flag:false, why:"A hunk header: it says where in the file the change is, but it isn’t a change itself."}, "\n",
-      {t:"   <h1>Riverside Garden Club</h1>", flag:false, why:"Starts with a space: unchanged context, shown so you know where you are."}, "\n",
-      {t:"-  <p>Open 9:00 to 12:00.</p>", flag:true, why:"Starts with `-`: this line was removed (it’s the old version)."}, "\n",
-      {t:"+  <p>Open 8:30 to 12:00.</p>", flag:true, why:"Starts with `+`: this line was added (the new version). Together with the `-` line, it shows one changed line."}, "\n",
-      {t:"   <p><a href=\"about.html\">About</a></p>", flag:false, why:"Unchanged context after the change."}
+      {t:"@@ -8,3 +8,3 @@", flag:false, why:"This line is called a hunk header. It tells you where in the file the change is, but it isn’t a change itself."}, "\n",
+      {t:"   <h1>Riverside Garden Club</h1>", flag:false, why:"This line starts with a space, so it hasn’t changed. Git shows it to help you see where you are."}, "\n",
+      {t:"-  <p>Open 9:00 to 12:00.</p>", flag:true, why:"This line starts with `-`, so it was removed. It’s the old version."}, "\n",
+      {t:"+  <p>Open 8:30 to 12:00.</p>", flag:true, why:"This line starts with `+`, so it was added. It’s the new version, and together with the `-` line it shows that one line was changed."}, "\n",
+      {t:"   <p><a href=\"about.html\">About</a></p>", flag:false, why:"This line comes after the change and starts with a space, so it’s still the same as before."}
     ]},
-    {id:"t2u7-l2-x10", type:"number", after:5, q:"`git log --oneline` shows 5 lines. Kenji then makes 2 commits. After that he edits `menu.html` and runs `git add menu.html`, but doesn’t commit. How many lines does `git log --oneline` show now?", answer:7, tol:0, unit:"lines", why:"`git log` lists commits only, one line each. 5 + 2 = **7**. The staged change isn’t a commit yet, so it isn’t listed.", wrongs:[
-      {v:8, tol:0, why:"The last change was staged with `git add`, but not committed. Only commits appear in the log."},
-      {v:5, tol:0, why:"His two new commits are added to the history, newest first."},
-      {v:2, tol:0, why:"The log shows the whole history, not just today’s commits."}
+    {id:"t2u7-l2-x10", type:"number", after:5, q:"`git log --oneline` shows 5 lines. Kenji then makes 2 commits. After that he edits `menu.html` and runs `git add menu.html`, but doesn’t commit. How many lines does `git log --oneline` show now?", answer:7, tol:0, unit:"lines", why:"`git log` shows one line for each commit, and 5 + 2 = **7**. Kenji’s staged change isn’t a commit yet, so it isn’t in the list.", wrongs:[
+      {v:8, tol:0, why:"Kenji staged his last change with `git add`, but he didn’t commit it. Only commits appear in the log."},
+      {v:5, tol:0, why:"Kenji’s two new commits go into the history as well, at the top of the list."},
+      {v:2, tol:0, why:"You counted only the new commits, but the log shows the whole history."}
     ]},
     {id:"t2u7-l2-x8", type:"explain", after:5, q:"Rosa fixed a broken link in `about.html` and has also half-rewritten `contact.html`. Explain how Git’s staging area lets her commit just the link fix, and why that is useful.", hint:"Think of packing a box to mail: what goes in it before you close and label it?", model:"Git keeps work in three places. The working tree is the files she edits. The staging area is the contents of the next commit, like an open package. The repository is every commit made. Saving a file only changes the working tree. Rosa can run `git add about.html` to put just the link fix in the package and leave `contact.html` out. Then she runs `git commit -m \"Fix broken link on about page\"` to close and label it. Each commit then holds one sensible change with a clear message. This makes the history easy to read and to undo.", points:["Names the working tree, staging area and repository", "Says `git add` stages only the chosen file’s changes", "Says the unfinished file is left out of the commit", "Says this keeps one logical change per commit"]}
    ],
@@ -610,42 +610,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l2-x1", type:"match", after:2, q:"Match each command with where it moves your work.", pairs:[
-      ["`git add file`","From the working tree into the staging area","It copies the file’s current contents into the next commit."],
-      ["`git commit -m \"…\"`","From the staging area into the repository, as a new commit","It records exactly what’s staged, with your message."],
-      ["`git restore --staged file`","From the last commit back into the staging area (unstaging)","Your edits stay in the working tree; only the staged copy goes back."],
-      ["`git restore file`","From the staging area back into the working tree, discarding edits","Unstaged edits in that file are thrown away."]
+      ["`git add file`","From the working tree into the staging area","`git add` copies the file as it is now, ready for the next commit."],
+      ["`git commit -m \"…\"`","From the staging area into the repository, as a new commit","The commit contains what you’ve staged, along with your message."],
+      ["`git restore --staged file`","From the last commit back into the staging area (unstaging)","Your edits stay in the working tree. Only the staged copy changes back."],
+      ["`git restore file`","From the staging area back into the working tree, discarding edits","Be careful with this one, because it throws away your unstaged edits in that file."]
     ]},
     {id:"t2u7-l2-x7", type:"mcq", after:2, q:"Tomás edited `style.css`, didn’t stage it, and now wants the version from his last commit back. He runs `git diff style.css` and sees the edits he no longer wants. What should he run?", options:[
-      {t:"`git restore style.css`", ok:true, why:"Right. It replaces the file in the working tree with the staged version, which here is the last commit’s. The unwanted edits are discarded, so checking with `git diff` first was wise."},
-      {t:"`git restore --staged style.css`", why:"That only unstages. His edits aren’t staged, so nothing would change."},
-      {t:"`git revert HEAD`", why:"That undoes the last **commit**, which isn’t the problem. His unwanted changes aren’t committed."},
-      {t:"`git commit -m \"Undo\"`", why:"Nothing is staged, so there’s nothing to commit. And committing the edits would keep them, not remove them."}
+      {t:"`git restore style.css`", ok:true, why:"`git restore` replaces the file with the staged version, which here is the same as the last commit’s. Tomás loses the edits for good, so it was wise to check with `git diff` first."},
+      {t:"`git restore --staged style.css`", why:"With `--staged`, the command only unstages a file. Tomás hasn’t staged his edits, so nothing would change."},
+      {t:"`git revert HEAD`", why:"`git revert HEAD` undoes the last **commit**, and there’s nothing wrong with that one. The edits he doesn’t want aren’t committed."},
+      {t:"`git commit -m \"Undo\"`", why:"Tomás hasn’t staged anything, so there’s nothing to commit. And if he did commit the edits, he’d keep them."}
     ]},
     {id:"t2u7-l7-x1", type:"mcq", after:3, q:"`git log --oneline` shows:\n\n`7c1e2aa Add events page`\n`5d4ad43 Make headings green`\n`aa74433 Add About page`\n\nAmara is on the newest commit. Which commit is `HEAD~1`?", options:[
-      {t:"`5d4ad43 Make headings green`", ok:true, why:"Right. `HEAD` is the commit you’re on, `7c1e2aa`. `HEAD~1` is one commit before it."},
-      {t:"`7c1e2aa Add events page`", why:"That is `HEAD` itself, the commit she is on. `HEAD~1` is one step back."},
-      {t:"`aa74433 Add About page`", why:"That is two commits back: `HEAD~2`."},
-      {t:"The very first commit in the repository", why:"`HEAD~1` counts back from where you are now, not from the start of the history."}
+      {t:"`5d4ad43 Make headings green`", ok:true, why:"`HEAD` is the commit Amara is on, `7c1e2aa`. `HEAD~1` is the commit just before it."},
+      {t:"`7c1e2aa Add events page`", why:"Amara is on this commit, so it’s `HEAD` itself. `HEAD~1` is one step back."},
+      {t:"`aa74433 Add About page`", why:"This commit is two steps back, so it’s `HEAD~2`."},
+      {t:"The very first commit in the repository", why:"`HEAD~1` counts back from where you are now. It doesn’t count from the start of the history."}
     ]},
     {id:"t2u7-l2-x6", type:"mcq", after:3, q:"Mei committed “Add price list” an hour ago and already shared it with her team on GitHub. The prices were wrong. What’s the safest way to undo that commit?", options:[
-      {t:"`git revert` with that commit’s hash", ok:true, why:"Right. It adds a new commit undoing the old one. Revert keeps the history intact, so it’s safe even after others have the commit."},
-      {t:"`git reset --hard HEAD~1`", why:"That removes the commit from her branch and throws away uncommitted work. Rewriting shared history causes problems for everyone who already has it."},
-      {t:"Delete the `.git` folder and start again", why:"That deletes the entire history instead of one commit."},
-      {t:"`git restore price-list.html`", why:"`git restore` only discards uncommitted edits in the working tree. It doesn’t undo a commit."}
+      {t:"`git revert` with that commit’s hash", ok:true, why:"Revert adds a new commit that undoes the old one. The history stays as it was, so it’s safe even when other people already have the commit."},
+      {t:"`git reset --hard HEAD~1`", why:"This removes the commit from Mei’s branch and throws away uncommitted work. If you rewrite history that you’ve shared, you cause problems for everyone who already has it."},
+      {t:"Delete the `.git` folder and start again", why:"If Mei deletes `.git`, she loses the entire history, and she only wants to undo one commit."},
+      {t:"`git restore price-list.html`", why:"`git restore` only discards uncommitted edits in the working tree. It can’t undo a commit."}
     ]},
     {id:"t2u7-l7-x2", type:"sort", after:5, q:"Can this command throw away work that was never committed?", buckets:["Yes, it can","No, it can’t"], items:[
-      {t:"`git restore index.html`", b:0, why:"It replaces your unstaged edits in that file with the staged or committed version. The edits are gone for good."},
-      {t:"`git reset --hard HEAD`", b:0, why:"It throws away every staged and unstaged change to tracked files."},
-      {t:"`git restore --staged index.html`", b:1, why:"It only takes the file out of the staging area. Your edits stay in the file."},
-      {t:"`git revert --no-edit HEAD`", b:1, why:"It adds a new commit that undoes the last one. (Git refuses to revert while you have uncommitted changes in the way, so it never overwrites them.)"},
-      {t:"`git reset --soft HEAD~1`", b:1, why:"It removes the last commit from the history, but keeps its changes staged. Your folder isn’t touched."},
-      {t:"`git rm --cached notes.txt`", b:1, why:"It removes the file from the staging area only. The file stays in your folder."}
+      {t:"`git restore index.html`", b:0, why:"Git replaces your unstaged edits in that file with the staged or committed version, and you can’t get them back."},
+      {t:"`git reset --hard HEAD`", b:0, why:"Every change to a tracked file is thrown away, whether you’ve staged it or not."},
+      {t:"`git restore --staged index.html`", b:1, why:"The file only leaves the staging area. Your edits are still in it."},
+      {t:"`git revert --no-edit HEAD`", b:1, why:"Git adds a new commit that undoes the last one. If you have uncommitted changes in the way, Git refuses to revert, so they’re never overwritten."},
+      {t:"`git reset --soft HEAD~1`", b:1, why:"The last commit disappears from the history, but its changes stay staged. Your folder isn’t touched."},
+      {t:"`git rm --cached notes.txt`", b:1, why:"The file leaves the staging area, but it’s still in your folder."}
     ]},
     {id:"t2u7-l7-x3", type:"mcq", after:2, q:"Ana has just run `git init` and staged `diary.txt` by mistake. She hasn’t made any commit yet. Which command takes it out of the staging area and keeps the file?", options:[
-      {t:"`git rm --cached diary.txt`", ok:true, why:"Right. Before the first commit, this is the command `git status` suggests. `--cached` means only the staging area is changed."},
-      {t:"`git restore --staged diary.txt`", why:"In a repository with no commits, this fails with `fatal: could not resolve HEAD`. It works after the first commit."},
-      {t:"`git revert diary.txt`", why:"`git revert` undoes commits, and there are none yet. It also takes a commit, not a file name."},
-      {t:"`git reset --hard`", why:"That throws away uncommitted work. Far too strong, and not what she wants."}
+      {t:"`git rm --cached diary.txt`", ok:true, why:"Before the first commit, `git status` suggests this command itself. With `--cached`, only the staging area changes, so Ana keeps her file."},
+      {t:"`git restore --staged diary.txt`", why:"In a repository without any commits, this fails with `fatal: could not resolve HEAD`. It works after the first commit."},
+      {t:"`git revert diary.txt`", why:"`git revert` undoes commits, and Ana hasn’t made any yet. It also needs a commit, not a file name."},
+      {t:"`git reset --hard`", why:"`git reset --hard` throws away uncommitted work, which is far too strong for what Ana wants."}
     ]}
    ],
    apply:{intro:"Practice each undo on purpose, so you know what it does before you need it.", tasks:[
@@ -767,35 +767,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l3-x1", type:"mcq", after:0, q:"Which description of a Git branch is accurate?", options:[
-      {t:"A movable label that points at a commit", ok:true, why:"Right. It moves forward when you commit on it. That’s why branches are instant to create and take almost no space."},
-      {t:"A full copy of the project in a separate folder", why:"Git doesn’t copy files to make a branch. Your one folder changes to match whichever branch you switch to."},
-      {t:"A backup of the repository on GitHub", why:"Branches exist locally too, with or without GitHub. A backup copy elsewhere is a remote or a clone."},
-      {t:"A list of files that someone else is allowed to edit", why:"Branches aren’t about permissions; they’re separate lines of commits."}
+      {t:"A movable label that points at a commit", ok:true, why:"The label moves forward when you commit on the branch. Because a branch is only a label, you can create one in an instant, and it takes almost no space."},
+      {t:"A full copy of the project in a separate folder", why:"Git doesn’t copy your files to make a branch. You have one folder, and it changes to match the branch you switch to."},
+      {t:"A backup of the repository on GitHub", why:"You can have branches on your own computer, with or without GitHub. A backup copy somewhere else is a remote or a clone."},
+      {t:"A list of files that someone else is allowed to edit", why:"Branches are separate lines of commits. They don’t control who’s allowed to edit a file."}
     ]},
     {id:"t2u7-l3-x7", type:"mcq", after:1, q:"Lucía runs `git switch fix-menu` and gets “Your local changes to the following files would be overwritten by checkout”. What does it mean?", options:[
-      {t:"Switching would overwrite her uncommitted edits", ok:true, why:"Right. Git stopped to protect them. Commit them on the current branch, or undo them with `git restore`, then switch."},
-      {t:"The branch `fix-menu` doesn’t exist in her repository", why:"Then Git would say it can’t find that branch. This message is about uncommitted changes."},
-      {t:"Her repository is damaged", why:"Nothing is damaged. Git refused the switch precisely so nothing is lost."},
-      {t:"Git has already overwritten her changes", why:"No: “Aborting” means the switch didn’t happen, and her edits are untouched."}
+      {t:"Switching would overwrite her uncommitted edits", ok:true, why:"Git stopped to protect her edits. Lucía can commit them on the current branch, or undo them with `git restore`, and then switch."},
+      {t:"The branch `fix-menu` doesn’t exist in her repository", why:"If the branch didn’t exist, Git would say that it can’t find it. This message is about changes she hasn’t committed."},
+      {t:"Her repository is damaged", why:"Her repository is fine. Git refused to switch so that she wouldn’t lose anything."},
+      {t:"Git has already overwritten her changes", why:"Git also prints “Aborting”, which means that it didn’t switch. Her edits are still there."}
     ]},
     {id:"t2u7-l3-x2", type:"order", after:2, q:"Ana wants to build a gallery page on a branch and then bring it into `main`. Put her commands in order.", items:[
-      {t:"`git switch -c gallery`", why:"Creates the branch and moves onto it, so new commits go there."},
-      {t:"`git add gallery.html`", why:"Stages the new page on the gallery branch."},
-      {t:"`git commit -m \"Add photo gallery page\"`", why:"Records the work on the gallery branch."},
-      {t:"`git switch main`", why:"You merge **into** the branch you’re on, so switch to the receiving branch first."},
-      {t:"`git merge gallery`", why:"Brings the gallery commits into main."},
-      {t:"`git branch -d gallery`", why:"The work is merged, so the label can go. The commits stay in main’s history."}
+      {t:"`git switch -c gallery`", why:"This command creates the branch and moves Ana onto it, so her new commits go there."},
+      {t:"`git add gallery.html`", why:"The new page is now staged on the gallery branch."},
+      {t:"`git commit -m \"Add photo gallery page\"`", why:"Ana’s work is now recorded on the gallery branch."},
+      {t:"`git switch main`", why:"You merge **into** the branch you’re on, so Ana first switches to the branch that will receive the work."},
+      {t:"`git merge gallery`", why:"The merge brings the gallery commits into `main`."},
+      {t:"`git branch -d gallery`", why:"The work is merged, so Ana doesn’t need the label anymore. The commits stay in `main`’s history."}
     ]},
     {id:"t2u7-l3-x3", type:"mcq", after:2, q:"Dmitri makes a branch, commits twice on it, and nobody commits to `main` meanwhile. He switches to `main` and merges. What does Git do?", options:[
-      {t:"A fast-forward: it moves the `main` label to the branch’s latest commit, without a new commit", ok:true, why:"Right. With no new commits on `main`, there’s nothing to combine, so `main` just catches up."},
-      {t:"It creates a merge commit with two parents", why:"That happens when both branches have new commits. Here only one side moved."},
-      {t:"It reports a merge conflict", why:"Conflicts need both sides to have changed the same lines. `main` didn’t change at all."},
-      {t:"It copies the files and deletes the branch", why:"Merging doesn’t delete branches; you do that yourself with `git branch -d`."}
+      {t:"A fast-forward: it moves the `main` label to the branch’s latest commit, without a new commit", ok:true, why:"Nobody added commits to `main`, so there’s nothing to combine. Git moves `main` forward, and it catches up with the branch."},
+      {t:"It creates a merge commit with two parents", why:"Git makes a merge commit when both branches have new commits. Here, only one of them does."},
+      {t:"It reports a merge conflict", why:"For a conflict, both sides must have changed the same lines. `main` didn’t change at all."},
+      {t:"It copies the files and deletes the branch", why:"Git doesn’t delete a branch when you merge it. You do that yourself with `git branch -d`."}
     ]},
-    {id:"t2u7-l3-x9", type:"number", after:2, q:"`main` has 6 commits. Dmitri makes a branch from it and commits 3 times on the branch. Nobody commits on `main`. He switches to `main` and runs `git merge` with his branch. How many commits does `main`’s history have now?", answer:9, tol:0, unit:"commits", why:"`main` had no new commits, so this is a fast-forward: the `main` label moves to the branch’s newest commit. No merge commit is made. 6 + 3 = **9**.", wrongs:[
-      {v:10, tol:0, why:"A merge commit is made only when both branches have new commits. Here only the branch moved, so it is a fast-forward."},
-      {v:6, tol:0, why:"The merge brings the branch’s 3 commits into `main`’s history."},
-      {v:3, tol:0, why:"`main` keeps its own 6 commits; the branch’s 3 are added after them."}
+    {id:"t2u7-l3-x9", type:"number", after:2, q:"`main` has 6 commits. Dmitri makes a branch from it and commits 3 times on the branch. Nobody commits on `main`. He switches to `main` and runs `git merge` with his branch. How many commits does `main`’s history have now?", answer:9, tol:0, unit:"commits", why:"`main` had no new commits, so Git does a fast-forward. It moves the `main` label to the branch’s newest commit and doesn’t make a merge commit, so 6 + 3 = **9**.", wrongs:[
+      {v:10, tol:0, why:"You added a merge commit, but Git only makes one when both branches have new commits. Here, only Dmitri’s branch does, so it’s a fast-forward."},
+      {v:6, tol:0, why:"You left out the branch’s 3 commits. The merge brings them into `main`’s history."},
+      {v:3, tol:0, why:"You counted only the branch’s commits. `main` keeps its own 6, and the branch’s 3 come after them."}
     ]},
     {id:"t2u7-l3-x8", type:"explain", after:4, q:"The garden club’s site publishes from `main`. Explain why Amara should build a new events page on a separate branch, and what she does when it is ready.", hint:"What would go live if she committed a half-built page to `main`?", model:"Because the site publishes from `main`, anything committed there goes live. Suppose Amara built the events page on `main`. A half-finished page could be published along with any urgent fix, such as a typo on the home page. On a separate branch, `events-page`, the unfinished work stays off the live site. `main` keeps the working version. So she can still fix and publish the typo on `main` today. A branch is just a movable label on a commit, so it is cheap to make. When the page is ready, she switches to `main` and merges `events-page` into it.", points:["Says `main` holds the working, published site", "Says unfinished work on a branch doesn’t go live", "Says urgent fixes can still be made on `main`", "Says she merges the branch into `main` when it is ready"]}
    ],
@@ -928,43 +928,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l3-x5", type:"sort", after:0, q:"Will these merges conflict? Both branches started from the same commit.", buckets:["Merges automatically","Merge conflict"], items:[
-      {t:"One branch edits `about.html`, the other edits `style.css`", b:0, why:"Different files: Git combines them without asking."},
-      {t:"Both edit `index.html`: one changes the heading, the other changes the footer, far apart", b:0, why:"Same file but different lines. Git merges different parts of a file automatically."},
-      {t:"Both change the same sentence in `index.html` in different ways", b:1, why:"Same lines changed differently: Git can’t choose, so it asks you."},
-      {t:"One branch adds `events.html`; the other changes `index.html`", b:0, why:"A new file and an unrelated edit don’t clash."},
-      {t:"One branch deletes `menu.html`; the other edits `menu.html`", b:1, why:"Git can’t know whether you want the file deleted or kept with the edit: a modify/delete conflict."}
+      {t:"One branch edits `about.html`, the other edits `style.css`", b:0, why:"The branches edit two different files, so Git combines them without asking."},
+      {t:"Both edit `index.html`: one changes the heading, the other changes the footer, far apart", b:0, why:"Both branches edit the same file, but in different places. Git can merge those edits automatically."},
+      {t:"Both change the same sentence in `index.html` in different ways", b:1, why:"Both branches changed the same lines in different ways. Git can’t choose between them, so it asks you."},
+      {t:"One branch adds `events.html`; the other changes `index.html`", b:0, why:"A new file doesn’t get in the way of an edit to a different file."},
+      {t:"One branch deletes `menu.html`; the other edits `menu.html`", b:1, why:"Git can’t know whether you want to delete the file or keep it with the edit. This is called a modify/delete conflict."}
     ]},
     {id:"t2u7-l8-x1", type:"mcq", after:1, q:"Amara is on `main` and runs `git merge winter-hours`. In the conflicted file, which version comes between `=======` and `>>>>>>> winter-hours`?", options:[
-      {t:"The version from `winter-hours`, the branch she is merging in", ok:true, why:"Right. The incoming branch’s lines come after the divider, and its name follows `>>>>>>>`."},
-      {t:"The version from `main`, the branch she is on", why:"Her own branch (`HEAD`) comes first, between `<<<<<<< HEAD` and `=======`."},
-      {t:"The version from before either branch changed it", why:"Git’s usual markers show only the two sides. The older version isn’t shown."},
-      {t:"Git’s suggested answer", why:"Git doesn’t suggest an answer. It shows both versions and leaves the choice to you."}
+      {t:"The version from `winter-hours`, the branch she is merging in", ok:true, why:"The incoming branch’s lines come after the divider, and you can see its name after `>>>>>>>`."},
+      {t:"The version from `main`, the branch she is on", why:"Amara’s own branch (`HEAD`) comes first, between `<<<<<<< HEAD` and `=======`."},
+      {t:"The version from before either branch changed it", why:"Git’s usual markers show only the two sides. You don’t see the older version."},
+      {t:"Git’s suggested answer", why:"Git doesn’t suggest an answer. It shows you both versions, and you choose."}
     ]},
     {id:"t2u7-l3-x4", type:"spot", after:1, q:"This file is in the middle of a merge conflict. Tap every line that must be **deleted** before you commit.", ask:"must be deleted", mono:true, parts:[
-      {t:"<h2>Opening hours</h2>", flag:false, why:"Outside the conflict: both branches agree on this line, so keep it."}, "\n",
-      {t:"<<<<<<< HEAD", flag:true, why:"A conflict marker. All three markers must go."}, "\n",
-      {t:"<p>Monday to Friday, 9:00–17:00</p>", flag:false, why:"One side’s version. It might be kept, combined or deleted, depending on what’s right; it isn’t automatically wrong."}, "\n",
-      {t:"=======", flag:true, why:"The divider between the two versions: a marker, so delete it."}, "\n",
-      {t:"<p>Monday to Saturday, 9:00–17:00</p>", flag:false, why:"The other side’s version. You decide what to keep; it isn’t automatically wrong either."}, "\n",
-      {t:">>>>>>> new-hours", flag:true, why:"The end marker, with the incoming branch’s name. Delete it."}
+      {t:"<h2>Opening hours</h2>", flag:false, why:"This line is outside the conflict, because both branches agree on it. Keep it."}, "\n",
+      {t:"<<<<<<< HEAD", flag:true, why:"This is a conflict marker. All three markers have to go."}, "\n",
+      {t:"<p>Monday to Friday, 9:00–17:00</p>", flag:false, why:"This is one side’s version, and it isn’t automatically wrong. You might keep it, combine it with the other one or delete it, depending on what’s right."}, "\n",
+      {t:"=======", flag:true, why:"This marker divides the two versions, so delete it."}, "\n",
+      {t:"<p>Monday to Saturday, 9:00–17:00</p>", flag:false, why:"This is the other side’s version, and it isn’t automatically wrong either. You decide what to keep."}, "\n",
+      {t:">>>>>>> new-hours", flag:true, why:"This marker shows where the conflict ends and names the incoming branch. Delete it."}
     ]},
     {id:"t2u7-l8-x2", type:"order", after:2, q:"Put Kenji’s steps for resolving a conflict in `about.html` in order.", items:[
-      {t:"Read the CONFLICT message and run `git status`", why:"`git status` lists the conflicted files as “both modified”."},
-      {t:"Open `about.html` and search for `<<<<<<<`", why:"The markers show where the two versions are."},
-      {t:"Write the right text and delete all three marker lines, then save", why:"The file must contain only the final text, with no markers."},
-      {t:"Run `git add about.html`", why:"Adding the file tells Git that this conflict is resolved."},
-      {t:"Run `git commit --no-edit`", why:"The commit finishes the merge, with Git’s message “Merge branch '…'”."}
+      {t:"Read the CONFLICT message and run `git status`", why:"In `git status`, the conflicted files are listed as “both modified”."},
+      {t:"Open `about.html` and search for `<<<<<<<`", why:"The markers show Kenji where the two versions are."},
+      {t:"Write the right text and delete all three marker lines, then save", why:"When he’s done, the file should have only the final text in it and no markers."},
+      {t:"Run `git add about.html`", why:"When Kenji adds the file, he tells Git that this conflict is resolved."},
+      {t:"Run `git commit --no-edit`", why:"This commit finishes the merge. It uses Git’s own message, “Merge branch '…'”."}
     ]},
     {id:"t2u7-l8-x3", type:"number", after:2, q:"A merge stops with conflicts in two places in `index.html` and one place in `about.html`. Each conflict has the usual markers. How many marker lines must be deleted before committing?", answer:9, tol:0, unit:"lines", why:"Each conflict has three marker lines: `<<<<<<<`, `=======` and `>>>>>>>`. There are 3 conflicts, so 3 × 3 = **9**.", wrongs:[
-      {v:6, tol:0, why:"`about.html` has a conflict too, so there are three conflicts in all, not two."},
-      {v:3, tol:0, why:"Three marker lines belong to each conflict. With three conflicts, that is nine."},
-      {v:2, tol:0, why:"Each conflict has three markers, including the `=======` divider in the middle."}
+      {v:6, tol:0, why:"You counted only the two conflicts in `index.html`. There’s one in `about.html` too, so there are three in all."},
+      {v:3, tol:0, why:"You counted the markers of only one conflict. Each of the three conflicts has three marker lines, so there are nine."},
+      {v:2, tol:0, why:"Every conflict has three markers. Don’t forget the `=======` divider in the middle."}
     ]},
     {id:"t2u7-l3-x6", type:"mcq", after:3, q:"Halfway through resolving three conflicted files, Oluwaseun realizes he merged the wrong branch. What’s the cleanest way out?", options:[
-      {t:"`git merge --abort`, which returns everything to how it was before the merge", ok:true, why:"Right. Git suggests this in `git status` during a merge. Then he can merge the right branch."},
-      {t:"Delete the `.git` folder", why:"That destroys the entire history. Far too drastic: the merge can simply be aborted."},
-      {t:"Commit the files with the markers still in, then fix them later", why:"That records a broken merge with marker lines in the files. Abort instead."},
-      {t:"`git branch -d main`", why:"Deleting `main` isn’t possible while you’re on it, and wouldn’t undo the merge anyway."}
+      {t:"`git merge --abort`, which returns everything to how it was before the merge", ok:true, why:"During a merge, `git status` suggests this command itself. Afterward, Oluwaseun can merge the right branch."},
+      {t:"Delete the `.git` folder", why:"If he deletes `.git`, he loses the entire history. He only needs to cancel the merge."},
+      {t:"Commit the files with the markers still in, then fix them later", why:"The files would be recorded with the marker lines still in them, and the merge would still be the wrong one. He should cancel it instead."},
+      {t:"`git branch -d main`", why:"You can’t delete `main` while you’re on it, and it wouldn’t undo the merge anyway."}
     ]}
    ],
    apply:{intro:"Explain a conflict in your own words. You can do this on any device.", tasks:[
@@ -1070,44 +1070,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l4-x2", type:"mcq", after:0, q:"Fatima makes three commits on her laptop at a café with no Wi-Fi. Her colleague checks the GitHub repository. What does the colleague see?", options:[
-      {t:"None of them, until she pushes", ok:true, why:"Right. They exist only on Fatima’s laptop: committing is local. Pushing is the step that sends commits to GitHub."},
-      {t:"All three, because Git syncs automatically", why:"Git never syncs on its own. Nothing moves until a push or a pull."},
-      {t:"The commits, but not their messages", why:"Nothing has reached GitHub yet, messages or otherwise."},
-      {t:"An error saying Fatima is offline", why:"GitHub doesn’t know about her local repository at all until she pushes."}
+      {t:"None of them, until she pushes", ok:true, why:"When Fatima commits, the commits are saved only on her laptop. They reach GitHub when she pushes them."},
+      {t:"All three, because Git syncs automatically", why:"Git never syncs on its own. Nothing moves until somebody pushes or pulls."},
+      {t:"The commits, but not their messages", why:"Nothing has reached GitHub yet, so the colleague can’t see any part of the commits."},
+      {t:"An error saying Fatima is offline", why:"GitHub doesn’t know what’s happening in Fatima’s local repository until she pushes."}
     ]},
     {id:"t2u7-l4-x3", type:"sort", after:1, q:"Safe ways to let Git sign in to GitHub, or not?", buckets:["Safe","Not safe"], items:[
-      {t:"`gh auth login` and sign in through the browser", b:0, why:"GitHub’s own CLI signs you in on github.com and stores the credential securely."},
-      {t:"Git Credential Manager’s browser sign-in", b:0, why:"Included with Git for Windows; you sign in on GitHub itself and it stores the credential securely."},
-      {t:"Paste a token into a file in the repository so you don’t forget it", b:1, why:"Anything committed can end up public, and the history keeps it. Tokens must never go in a repository."},
-      {t:"An SSH key whose public half is added to your GitHub settings", b:0, why:"Only the public key is shared; the private key stays on your computer."},
-      {t:"Send your token to a friend in a chat so they can push for you", b:1, why:"A token acts as you. Add the friend as a collaborator on the repository instead."},
-      {t:"A fine-grained token with an expiry date, kept in a password manager", b:0, why:"Limited access, expiring, and stored safely: GitHub’s recommended kind of token."}
+      {t:"`gh auth login` and sign in through the browser", b:0, why:"GitHub’s own command-line tool lets you sign in on github.com and stores your credential securely."},
+      {t:"Git Credential Manager’s browser sign-in", b:0, why:"Git Credential Manager comes with Git for Windows. You sign in on GitHub itself, and it stores your credential securely."},
+      {t:"Paste a token into a file in the repository so you don’t forget it", b:1, why:"Anything you commit can end up public, and the history keeps it. Never put a token in a repository."},
+      {t:"An SSH key whose public half is added to your GitHub settings", b:0, why:"You share only the public key. The private key stays on your computer."},
+      {t:"Send your token to a friend in a chat so they can push for you", b:1, why:"Anyone who has your token can act as you. You can add your friend as a collaborator on the repository instead."},
+      {t:"A fine-grained token with an expiry date, kept in a password manager", b:0, why:"This token has limited access, it expires, and it’s stored safely. GitHub recommends this kind of token."}
     ]},
     {id:"t2u7-l4-x4", type:"order", after:2, q:"Put the steps to publish an existing local repository on GitHub in order.", items:[
-      {t:"Create an empty repository on GitHub (no README)", why:"The history is coming from your computer, so the GitHub side should start empty."},
-      {t:"Copy the repository’s address from the page GitHub shows next", why:"The address only exists once the repository has been created."},
-      {t:"`git remote add origin https://github.com/…/garden-club.git`", why:"Tells your local repository where the remote is, using the address you copied."},
-      {t:"`git push -u origin main`", why:"Needs `origin` to exist. Sends the commits and links `main` to `origin/main` for future pushes and pulls."},
-      {t:"Reload the repository page and check the commits arrived", why:"Confirms the push worked."}
+      {t:"Create an empty repository on GitHub (no README)", why:"The history will come from your computer, so the repository on GitHub should be empty at first."},
+      {t:"Copy the repository’s address from the page GitHub shows next", why:"There’s no address to copy until you’ve created the repository."},
+      {t:"`git remote add origin https://github.com/…/garden-club.git`", why:"This command tells your local repository where the remote is. It uses the address you just copied."},
+      {t:"`git push -u origin main`", why:"This step only works once `origin` exists. It sends your commits and links `main` to `origin/main`, so later pushes and pulls know where to go."},
+      {t:"Reload the repository page and check the commits arrived", why:"If you can see your commits on the page, the push worked."}
     ]},
     {id:"t2u7-l4-x9", type:"mcq", after:2, q:"Sione pushes `main` for the first time with `git push -u origin main`. What does the `-u` do?", options:[
-      {t:"It links his `main` to GitHub’s `main`, so later he can just type `git push`", ok:true, why:"Right. Git then prints `branch 'main' set up to track 'origin/main'`, and plain `git push` knows where to go."},
-      {t:"It uploads only the files he changed", why:"Git always sends only the commits GitHub doesn’t have yet. That is how every push works, with or without `-u`."},
-      {t:"It updates GitHub’s copy even if someone else pushed first", why:"No option of `-u` does that. Lesson 8 shows what happens when someone pushed first."},
-      {t:"It makes the repository public", why:"Visibility is chosen on GitHub, not by a Git command."}
+      {t:"It links his `main` to GitHub’s `main`, so later he can just type `git push`", ok:true, why:"Git prints `branch 'main' set up to track 'origin/main'`. From then on, a plain `git push` knows where to go."},
+      {t:"It uploads only the files he changed", why:"Every push sends only the commits that GitHub doesn’t have yet, with or without `-u`."},
+      {t:"It updates GitHub’s copy even if someone else pushed first", why:"The `-u` can’t do that. You’ll see in Lesson 8 what happens when someone else pushed first."},
+      {t:"It makes the repository public", why:"You choose on GitHub whether a repository is public. A Git command doesn’t change that."}
     ]},
     {id:"t2u7-l4-x10", type:"spot", after:3, q:"Ama ran some commands in her terminal. Tap every output that shows she is **inside** a repository, where she should **not** clone.", ask:"inside a repository", mono:true, parts:[
-      {t:"On branch main", flag:true, why:"`git status` named a branch, so this folder is inside a repository. Move out with `cd ..` before cloning."}, "\n",
-      {t:"fatal: not a git repository (or any of the parent directories): .git", flag:false, why:"This is the answer you want before cloning: Git found no repository here."}, "\n",
-      {t:"Your branch is up to date with 'origin/main'.", flag:true, why:"Only a repository has a branch linked to `origin`. She is inside one."}, "\n",
-      {t:"Initialized empty Git repository in /home/ama/notes/.git/", flag:true, why:"`git init` just made this folder a repository. Cloning inside it would put one repository inside another."}, "\n",
-      {t:"Cloning into 'garden-club'...", flag:false, why:"This is what `git clone` prints as it starts. It doesn’t say anything about the folder she was in."}
+      {t:"On branch main", flag:true, why:"`git status` named a branch, so this folder is inside a repository. Ama should move out with `cd ..` before she clones."}, "\n",
+      {t:"fatal: not a git repository (or any of the parent directories): .git", flag:false, why:"Git found no repository here, so this is the answer you want to see before you clone."}, "\n",
+      {t:"Your branch is up to date with 'origin/main'.", flag:true, why:"Only a repository can have a branch that’s linked to `origin`, so Ama is inside one."}, "\n",
+      {t:"Initialized empty Git repository in /home/ama/notes/.git/", flag:true, why:"`git init` has just turned this folder into a repository. If Ama cloned here, she’d have one repository inside another."}, "\n",
+      {t:"Cloning into 'garden-club'...", flag:false, why:"`git clone` prints this line when it starts. It doesn’t tell you anything about the folder she was in."}
     ]},
     {id:"t2u7-l4-x11", type:"mcq", after:2, q:"Lucía creates a **public** repository for her practice site. What can strangers see?", options:[
-      {t:"Every file, and every old commit with its message and author", ok:true, why:"Right. Public means everything in the repository can be read and copied by anyone, old commits included. That is why secrets must never be committed, and why a noreply email helps."},
-      {t:"Only the newest version of each file", why:"The whole history is public too. Anyone can open old commits."},
-      {t:"Only the README", why:"Every file in a public repository can be read."},
-      {t:"Nothing, unless she sends them the address", why:"Public repositories can be found through search and through her profile."}
+      {t:"Every file, and every old commit with its message and author", ok:true, why:"In a public repository, anyone can read and copy everything, old commits included. Never commit a secret, and use a noreply email to keep your own address private."},
+      {t:"Only the newest version of each file", why:"The whole history is public too, so anyone can open the old commits."},
+      {t:"Only the README", why:"People can read every file in a public repository, not only the README."},
+      {t:"Nothing, unless she sends them the address", why:"People can also find a public repository through search or on her profile."}
     ]}
    ],
    apply:{intro:"Put the repository you built on GitHub, and get a GitHub repository onto your computer. If you have only a phone, prepare the commands.", tasks:[
@@ -1218,34 +1218,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l4-x1", type:"match", after:0, q:"Match each command with what it does.", pairs:[
-      ["`git clone URL`","Copies a whole repository and its history into a new folder","It also sets up `origin` to point at the URL."],
-      ["`git push`","Sends your new local commits to the remote","Only commits the remote doesn’t have yet are sent."],
-      ["`git fetch`","Downloads new commits from the remote without changing your files","Safe at any time; your branch and working tree stay as they are."],
-      ["`git pull`","Downloads new commits and merges them into your current branch","A fetch plus a merge."]
+      ["`git clone URL`","Copies a whole repository and its history into a new folder","Git also sets up `origin` for you, so it points to the URL you cloned from."],
+      ["`git push`","Sends your new local commits to the remote","Git sends only the commits that the remote doesn’t have yet."],
+      ["`git fetch`","Downloads new commits from the remote without changing your files","You can fetch at any time without worrying, because your branch and your working tree stay as they are."],
+      ["`git pull`","Downloads new commits and merges them into your current branch","`git pull` does a fetch and then a merge."]
     ]},
     {id:"t2u7-l9-x1", type:"mcq", after:0, q:"Kenji runs `git status` and reads: “Your branch is behind 'origin/main' by 2 commits, and can be fast-forwarded.” What should he do?", options:[
-      {t:"Run `git pull` to get the 2 commits", ok:true, why:"Right. GitHub has 2 commits he doesn’t have, and he has none of his own to combine, so the pull is a simple fast-forward."},
-      {t:"Run `git push` to send his 2 commits", why:"“Behind” means GitHub has commits he lacks. “Ahead” would mean he has commits to push."},
-      {t:"Nothing: “behind” is an error he can ignore", why:"It isn’t an error. It tells him his copy is missing 2 commits from GitHub."},
-      {t:"Delete his folder and clone again", why:"Far too drastic. A pull brings in the 2 commits and keeps his own work."}
+      {t:"Run `git pull` to get the 2 commits", ok:true, why:"GitHub has 2 commits that Kenji doesn’t have. He has none of his own to combine with them, so the pull is a simple fast-forward."},
+      {t:"Run `git push` to send his 2 commits", why:"“Behind” means that GitHub has commits he doesn’t have. If he had commits to push, Git would say “ahead”."},
+      {t:"Nothing: “behind” is an error he can ignore", why:"“Behind” isn’t an error. Git is telling Kenji that his copy is missing 2 commits from GitHub."},
+      {t:"Delete his folder and clone again", why:"Kenji doesn’t need to do anything so drastic. He can get the 2 commits and keep his own work."}
     ]},
-    {id:"t2u7-l4-x5", type:"number", after:0, q:"Kenji’s `main` matched GitHub this morning. Since then he has made 4 commits and pushed after the first 2. He hasn’t pulled, and nobody else has pushed. `git status` says his branch is ahead of `origin/main` by how many commits?", answer:2, tol:0, unit:"commits", why:"He pushed after 2 commits, so GitHub has those. The 2 commits made after the push exist only on his laptop: ahead by 4 − 2 = 2.", wrongs:[
-      {v:4, why:"That counts every commit today, but the first 2 were already pushed, so GitHub has them."},
-      {v:0, why:"Only true if he had pushed after his last commit. The last 2 commits haven’t been pushed yet."},
-      {v:6, why:"Pushing doesn’t add commits; it copies the existing ones to GitHub. He made 4 in total."}
+    {id:"t2u7-l4-x5", type:"number", after:0, q:"Kenji’s `main` matched GitHub this morning. Since then he has made 4 commits and pushed after the first 2. He hasn’t pulled, and nobody else has pushed. `git status` says his branch is ahead of `origin/main` by how many commits?", answer:2, tol:0, unit:"commits", why:"Kenji pushed after 2 commits, so GitHub has those. The other 2 are only on his laptop, so he’s ahead by 4 − 2 = 2.", wrongs:[
+      {v:4, why:"You counted all of today’s commits, but GitHub already has the first 2, because he pushed them."},
+      {v:0, why:"He’d be ahead by 0 if he had pushed after his last commit. He hasn’t pushed the last 2 yet."},
+      {v:6, why:"You added the pushed commits to the 4, but a push doesn’t make new commits. It copies the ones he has to GitHub."}
     ]},
     {id:"t2u7-l4-x6", type:"mcq", after:1, q:"Priya’s `git push` is rejected: “Updates were rejected because the remote contains work that you do not have locally.” What should she do?", options:[
-      {t:"`git pull`, resolve any conflicts, then `git push` again", ok:true, why:"Right. Someone pushed first. Pulling brings their commits in and merges them with hers; then her push goes through."},
-      {t:"`git push --force`", why:"That would replace the remote branch with her history and delete the other person’s commits from it."},
-      {t:"Delete her local folder and clone again", why:"She’d lose her unpushed commits. Pulling keeps everyone’s work."},
-      {t:"Wait an hour and push again", why:"The rejection isn’t temporary. Until she has the other commits locally, it will keep happening."}
+      {t:"`git pull`, resolve any conflicts, then `git push` again", ok:true, why:"Someone else pushed first. When Priya pulls, Git brings in their commits and merges them with hers, and then her push goes through."},
+      {t:"`git push --force`", why:"With `--force`, her history would replace the remote branch, and the other person’s commits would be deleted from it."},
+      {t:"Delete her local folder and clone again", why:"Priya would lose the commits she hasn’t pushed yet. There’s a way to keep everyone’s work."},
+      {t:"Wait an hour and push again", why:"Waiting doesn’t help. Git will reject her push until she has the other commits on her computer."}
     ]},
     {id:"t2u7-l4-x8", type:"explain", after:1, q:"Amara’s `git push` is rejected because Kenji pushed a commit first. Explain what is happening, the right way to fix it, and why `git push --force` is the wrong fix.", hint:"What does GitHub have that Amara’s computer doesn’t?", model:"Commits stay on each person’s computer until they push. Kenji pushed a commit that Amara doesn’t have yet, so GitHub refuses her push rather than let it overwrite his work. Nothing is broken. The fix is to run `git pull`, which fetches Kenji’s commit and combines it with hers (often with a merge commit), then `git push` again. `git push --force` would replace the remote’s history with hers, deleting Kenji’s commit from the shared branch, so it should never be used on a branch other people use.", points:["Says the remote has a commit Amara doesn’t have", "Says GitHub refuses so her push doesn’t overwrite it", "Gives the fix: `git pull`, then `git push`", "Says `--force` would delete Kenji’s work from the shared branch"]},
     {id:"t2u7-l4-x7", type:"mcq", after:3, q:"Tomás pushes a commit to his GitHub Pages repository’s `main` branch, which is the publishing source. What happens next?", options:[
-      {t:"Pages starts a new deploy, and the live site updates", ok:true, why:"Right. When the run in the Actions tab gets a green check mark, the live site shows the new version. A push is a new commit on the publishing branch, exactly like a commit made on the website."},
-      {t:"Nothing until he presses Publish in Settings → Pages", why:"Once Pages is set up, every new commit on the publishing branch deploys automatically."},
-      {t:"The site updates instantly, with no deploy", why:"A deploy runs first. The live site changes only when that run finishes."},
-      {t:"Only files edited on the website are published; pushed files are ignored", why:"Pages doesn’t care how a commit was made. Pushed commits deploy the same way."}
+      {t:"Pages starts a new deploy, and the live site updates", ok:true, why:"Tomás can watch the run in the Actions tab. When it gets a green check mark, the live site shows the new version. For Pages, a push counts as a new commit on the publishing branch, like a commit made on the website."},
+      {t:"Nothing until he presses Publish in Settings → Pages", why:"Once Pages is set up, every new commit on the publishing branch is deployed automatically."},
+      {t:"The site updates instantly, with no deploy", why:"A deploy has to run first. The live site changes only when that run is finished."},
+      {t:"Only files edited on the website are published; pushed files are ignored", why:"It makes no difference to Pages how a commit was made. Pushed commits are deployed in the same way."}
     ]}
    ],
    apply:{intro:"Make the daily loop a habit on a real project.", tasks:[
@@ -1393,35 +1393,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l5-x9", type:"mcq", after:0, q:"Mei opens **New pull request** and sees **base: main ← compare: new-menu**. What will merging this PR do?", options:[
-      {t:"Bring the commits on `new-menu` into `main`", ok:true, why:"Right. **base** is where the work goes; **compare** is the branch with the work."},
-      {t:"Bring the commits on `main` into `new-menu`", why:"The arrow points from compare to base: `new-menu` flows into `main`."},
-      {t:"Delete `new-menu` and copy its files into a new repository", why:"Merging never creates a repository. Deleting the branch is a separate, optional button."},
-      {t:"Nothing, until she also runs `git merge` on her computer", why:"Merging the PR on GitHub does the merge. Afterwards she runs `git pull` to get it on her computer."}
+      {t:"Bring the commits on `new-menu` into `main`", ok:true, why:"**base** is the branch that receives the work, and **compare** is the branch that has the work."},
+      {t:"Bring the commits on `main` into `new-menu`", why:"Follow the arrow from compare to base. The work goes from `new-menu` into `main`."},
+      {t:"Delete `new-menu` and copy its files into a new repository", why:"A merge never creates a repository. There’s a separate button to delete the branch, and Mei can choose whether to use it."},
+      {t:"Nothing, until she also runs `git merge` on her computer", why:"When Mei merges the PR on GitHub, the merge is done. Afterward, she runs `git pull` to get it on her computer."}
     ]},
     {id:"t2u7-l5-x2", type:"order", after:2, q:"Put the life of a pull request in order.", items:[
-      {t:"Create a branch and commit the change", why:"The work happens on its own branch so `main` stays untouched."},
-      {t:"Push the branch to GitHub", why:"GitHub can only show a pull request for commits it has."},
-      {t:"Open a pull request with a clear title and description", why:"This is the proposal that reviewers will read."},
-      {t:"A reviewer requests changes; push more commits to the same branch", why:"New commits on the branch appear in the PR automatically."},
-      {t:"The reviewer approves and the PR is merged", why:"Merging brings the branch’s commits into `main`."},
-      {t:"Delete the branch, then `git switch main` and `git pull` locally", why:"Tidy up, and get the merged result onto your computer."}
+      {t:"Create a branch and commit the change", why:"You do the work on its own branch, so `main` stays untouched."},
+      {t:"Push the branch to GitHub", why:"GitHub can’t show a pull request for commits that it doesn’t have."},
+      {t:"Open a pull request with a clear title and description", why:"Now you have a proposal that reviewers can read."},
+      {t:"A reviewer requests changes; push more commits to the same branch", why:"When you push new commits to the branch, they appear in the PR automatically."},
+      {t:"The reviewer approves and the PR is merged", why:"The merge brings the branch’s commits into `main`."},
+      {t:"Delete the branch, then `git switch main` and `git pull` locally", why:"At the end, you tidy up and get the merged result onto your own computer."}
     ]},
     {id:"t2u7-l5-x1", type:"mcq", after:3, q:"Sione wants to fix a typo in a community recipe project on GitHub. He isn’t a collaborator. What’s the usual route?", options:[
-      {t:"Fork it, fix it on a branch, then open a pull request", ok:true, why:"Right. A fork gives him a copy he can push to. He commits the fix on a branch there. The pull request asks the owners of the original to merge it."},
-      {t:"Clone it and `git push` the fix directly to the original", why:"Without write access his push would be rejected. That’s exactly what forks and pull requests are for."},
-      {t:"Email the owners his password so they can add him", why:"Never share passwords. Owners can invite collaborators by username if they want to."},
-      {t:"Open an issue containing the whole corrected file", why:"An issue can report the typo, but a pull request is how a change is proposed and merged."}
+      {t:"Fork it, fix it on a branch, then open a pull request", ok:true, why:"A fork gives Sione his own copy, and he’s allowed to push to it. He commits the fix on a branch there. With the pull request, he asks the owners of the original to merge it."},
+      {t:"Clone it and `git push` the fix directly to the original", why:"Sione doesn’t have write access, so his push would be rejected. He needs another way to offer his fix."},
+      {t:"Email the owners his password so they can add him", why:"Never share your password. If the owners want to add him, they can invite him by his username."},
+      {t:"Open an issue containing the whole corrected file", why:"Sione can report the typo in an issue, but he needs a pull request to propose a change that can be merged."}
     ]},
     {id:"t2u7-l5-x6", type:"match", after:4, q:"Match each GitHub feature with its job.", pairs:[
-      ["Issue","Reports a bug or proposes an idea, as a numbered discussion","Issues are for describing problems and plans; they don’t contain code changes."],
-      ["Pull request","Proposes merging the commits on a branch, with review","The PR shows the diff and collects comments before merging."],
-      ["Fork","Your own copy of someone else’s repository, under your account","You can push to your fork, then open a PR to the original."],
-      ["`Fixes #12` in a PR description","Closes issue 12 automatically when the PR is merged","A closing keyword links the change to the problem it solves."]
+      ["Issue","Reports a bug or proposes an idea, as a numbered discussion","In an issue, you describe a problem or a plan. It doesn’t contain any code changes."],
+      ["Pull request","Proposes merging the commits on a branch, with review","On the PR’s page, people can see the diff and write comments before the merge."],
+      ["Fork","Your own copy of someone else’s repository, under your account","You can push to your fork and then open a PR to the original."],
+      ["`Fixes #12` in a PR description","Closes issue 12 automatically when the PR is merged","“Fixes” is a closing keyword, and it links the change to the problem it solves."]
     ]},
-    {id:"t2u7-l5-x10", type:"number", after:4, q:"Pull request #9 says in its description: `Fixes #3` and `Fixes #5`. It also mentions “see #7 for background”. How many issues are closed when #9 is merged into `main`?", answer:2, tol:0, unit:"issues", why:"Only numbers after a closing word such as **Fixes** are closed: #3 and #5. Mentioning #7 without a closing word just links to it. So **2** issues close.", wrongs:[
-      {v:3, tol:0, why:"“see #7” has no closing word such as Fixes, Closes or Resolves, so issue 7 stays open."},
-      {v:0, tol:0, why:"`Fixes #` followed by a number closes that issue when the PR is merged into the default branch."},
-      {v:1, tol:0, why:"Each `Fixes #` closes its own issue, so both #3 and #5 close."}
+    {id:"t2u7-l5-x10", type:"number", after:4, q:"Pull request #9 says in its description: `Fixes #3` and `Fixes #5`. It also mentions “see #7 for background”. How many issues are closed when #9 is merged into `main`?", answer:2, tol:0, unit:"issues", why:"GitHub closes an issue only when its number comes after a closing word such as **Fixes**. That’s true for #3 and #5, but #7 is only mentioned, so it just gets a link. **2** issues close.", wrongs:[
+      {v:3, tol:0, why:"There’s no closing word such as Fixes, Closes or Resolves in “see #7”, so issue 7 stays open."},
+      {v:0, tol:0, why:"If the description says `Fixes #` and a number, GitHub closes that issue when the PR is merged into the default branch."},
+      {v:1, tol:0, why:"Each `Fixes #` closes its own issue, so both #3 and #5 are closed."}
     ]},
     {id:"t2u7-l5-x8", type:"explain", after:5, q:"Explain what a pull request is, and why many teams, and even careful people working alone, merge every change through one.", hint:"Despite the name, who pulls what? What does the PR page let people do?", model:"A pull request is a proposal: “please merge the commits on this branch into that branch”. Despite the name, you don’t pull anything. You ask for your work to be pulled in. It is a page on GitHub. People can see the changes line by line on the Files changed tab. They can discuss, review and improve them. New commits pushed to the branch appear automatically. Finally, someone with write access merges it. Make every change on a branch and merge it through a pull request. This gives each change a second look. It also keeps a record of why it was made, while `main` stays working.", points:["Says a pull request proposes merging one branch into another", "Says the changes can be seen, discussed and reviewed before merging", "Says it gives a second look and a record of why, keeping `main` working"]}
    ],
@@ -1549,45 +1549,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u7-l5-x3", type:"sort", after:0, q:"Should it be committed, or listed in `.gitignore`?", buckets:["Commit it","Ignore it"], items:[
-      {t:"`index.html`", b:0, why:"Your site’s content: exactly what the repository is for."},
-      {t:"`.env` holding an API key", b:1, why:"Secrets never go in a repository. Ignore it, and commit a `.env.example` with placeholders instead."},
-      {t:"`.DS_Store` (made by macOS Finder)", b:1, why:"Operating-system clutter that changes constantly and means nothing to the project."},
-      {t:"`.gitignore` itself", b:0, why:"Commit it, so everyone working on the project ignores the same files."},
-      {t:"`README.md`", b:0, why:"The repository’s front page. Definitely commit it."},
-      {t:"`debug.log`, rewritten by a tool every time it runs", b:1, why:"Generated output that changes on every run and can be recreated at any time. Ignore it (a `*.log` pattern covers every log file)."}
+      {t:"`index.html`", b:0, why:"This page is part of your site’s content, so it belongs in the repository."},
+      {t:"`.env` holding an API key", b:1, why:"Never put secrets in a repository. Ignore this file, and commit a `.env.example` with placeholders instead."},
+      {t:"`.DS_Store` (made by macOS Finder)", b:1, why:"macOS makes this file for itself and changes it constantly. Your project doesn’t need it."},
+      {t:"`.gitignore` itself", b:0, why:"If you commit it, everyone who works on the project ignores the same files."},
+      {t:"`README.md`", b:0, why:"People see the README on the repository’s front page, so you should definitely commit it."},
+      {t:"`debug.log`, rewritten by a tool every time it runs", b:1, why:"The tool changes this file on every run and can make it again at any time, so you can ignore it. The pattern `*.log` covers every log file."}
     ]},
     {id:"t2u7-l10-x1", type:"mcq", after:0, q:"A tool in Kenji’s project writes `build.log`, `test.log` and `errors.log` every time it runs. Which **one** line in `.gitignore` ignores all three?", options:[
-      {t:"`*.log`", ok:true, why:"Right. `*` matches any characters, so `*.log` matches every file whose name ends in `.log`."},
-      {t:"`log/`", why:"A trailing `/` matches a **folder** called `log`. These are files, not a folder."},
-      {t:"`# .log`", why:"A line starting with `#` is a comment, so Git ignores the line itself, not the files."},
-      {t:"`build.log`", why:"That matches only `build.log`. The other two would still appear."}
+      {t:"`*.log`", ok:true, why:"The `*` stands for any characters, so `*.log` matches every file whose name ends in `.log`."},
+      {t:"`log/`", why:"With `/` at the end, the line matches a **folder** called `log`. Kenji wants to ignore files."},
+      {t:"`# .log`", why:"A line that starts with `#` is a comment. Git skips the line, so the files aren’t ignored."},
+      {t:"`build.log`", why:"This line matches only `build.log`, so the other two files would still show up."}
     ]},
     {id:"t2u7-l5-x4", type:"spot", after:2, q:"Mei is about to commit these files. Tap each one that should **not** be committed.", ask:"should not be committed", mono:true, parts:[
-      {t:"index.html", flag:false, why:"The home page: this belongs in the repository."}, "\n",
-      {t:"style.css", flag:false, why:"The stylesheet: part of the site."}, "\n",
-      {t:"config.js  (contains apiKey = \"sk_live_…\")", flag:true, why:"A live secret key. Remove it, keep it out of the repository, and if it was ever pushed, revoke it at the service."}, "\n",
-      {t:"images/logo.png", flag:false, why:"A site image: commit it."}, "\n",
-      {t:"Thumbs.db", flag:true, why:"Windows thumbnail clutter. Add it to `.gitignore`."}, "\n",
-      {t:"id_ed25519  (from ~/.ssh)", flag:true, why:"A **private** SSH key. It must never leave your computer. (The `.pub` file is the shareable half.)"}, "\n",
-      {t:".gitignore", flag:false, why:"Commit it so the ignore rules are shared."}
+      {t:"index.html", flag:false, why:"This is the site’s home page, so it belongs in the repository."}, "\n",
+      {t:"style.css", flag:false, why:"The stylesheet is part of the site, so Mei can commit it."}, "\n",
+      {t:"config.js  (contains apiKey = \"sk_live_…\")", flag:true, why:"This file has a live secret key in it. Mei should remove the key and keep it out of the repository. If it was ever pushed, she needs to revoke it at the service."}, "\n",
+      {t:"images/logo.png", flag:false, why:"The site uses this image, so Mei can commit it."}, "\n",
+      {t:"Thumbs.db", flag:true, why:"Windows makes this file for its thumbnails, and the site doesn’t need it. Mei can add it to `.gitignore`."}, "\n",
+      {t:"id_ed25519  (from ~/.ssh)", flag:true, why:"This is a **private** SSH key, and it must never leave your computer. (You can share the `.pub` file, which is the other half.)"}, "\n",
+      {t:".gitignore", flag:false, why:"If Mei commits this file, everyone gets the same ignore rules."}
     ]},
     {id:"t2u7-l5-x5", type:"mcq", after:2, q:"Kenji realizes a database password he pushed to a public repository last week is still in the history. What should he do **first**?", options:[
-      {t:"Change the password at the database (revoke or rotate it)", ok:true, why:"Right. GitHub’s guidance puts this first: once changed, the leaked one is useless. Cleaning the history is optional and comes after."},
-      {t:"Rewrite the history with `git-filter-repo`", why:"It may help later, but it doesn’t stop anyone who already copied the password, and forks and clones keep it."},
-      {t:"Make the repository private", why:"Anyone who saw or cloned it in the past week still has it. The password itself must change."},
-      {t:"Add the file to `.gitignore`", why:"That only affects untracked files in the future. It does nothing about the copy already pushed."}
+      {t:"Change the password at the database (revoke or rotate it)", ok:true, why:"GitHub’s guidance also says to do this first. Once Kenji has changed the password, nobody can use the leaked one. He can clean up the history afterward if he wants to."},
+      {t:"Rewrite the history with `git-filter-repo`", why:"This may help later. But anyone who has already copied the password can still use it, and it stays in forks and clones."},
+      {t:"Make the repository private", why:"Anyone who saw or cloned the repository in the past week still has the password, and it still works."},
+      {t:"Add the file to `.gitignore`", why:"`.gitignore` only affects files that aren’t tracked yet. The copy he has already pushed is still there."}
     ]},
     {id:"t2u7-l10-x2", type:"order", after:2, q:"Hana finds that a token for her photo service was pushed to her public repository in a file called `.env`. Put her steps in order.", items:[
-      {t:"Delete the token at the photo service and make a new one", why:"First, at once. Once it is canceled, the leaked token is useless to anyone who copied it."},
-      {t:"Check the service for any use she doesn’t recognize", why:"Someone may have used the token before she canceled it."},
-      {t:"Run `git rm --cached .env` and add `.env` to `.gitignore`", why:"Stops Git tracking the file, while keeping her copy with the new token."},
-      {t:"Commit and push", why:"Records the change. The old commits still hold the old token, which is why it had to be canceled first."}
+      {t:"Delete the token at the photo service and make a new one", why:"Hana should do this right away. Once the token is canceled, it’s useless to anyone who copied it."},
+      {t:"Check the service for any use she doesn’t recognize", why:"Someone may have used the token before Hana canceled it."},
+      {t:"Run `git rm --cached .env` and add `.env` to `.gitignore`", why:"Git stops tracking the file, but Hana keeps her own copy with the new token."},
+      {t:"Commit and push", why:"Now the change is recorded. The old token is still in the old commits, so she had to cancel it first."}
     ]},
     {id:"t2u7-l5-x7", type:"mcq", after:3, q:"Hana publishes a small JavaScript game in a public GitHub repository with no LICENSE file. Lucía wants to copy the code into her own project. What’s the position?", options:[
-      {t:"She can view and fork it, but not reuse the code", ok:true, why:"Right. GitHub’s terms let people view and fork public repositories, but reuse needs a license. Hana can add one, such as MIT, if she wants to allow it."},
-      {t:"Public means anyone can reuse it for anything", why:"Public means visible. Without a license, copyright still applies."},
-      {t:"No one, including Lucía, can even view it without a license", why:"Viewing and forking on GitHub are allowed for public repositories. The license is about reuse."},
-      {t:"Lucía may reuse it if she makes her copy private", why:"Making a copy private doesn’t create permission to reuse someone else’s code."}
+      {t:"She can view and fork it, but not reuse the code", ok:true, why:"GitHub’s terms let people view and fork public repositories, but they need a license to reuse the code. If Hana wants to allow that, she can add one, such as MIT."},
+      {t:"Public means anyone can reuse it for anything", why:"“Public” only means that people can see the code. Without a license, copyright still applies."},
+      {t:"No one, including Lucía, can even view it without a license", why:"On GitHub, people are allowed to view and fork public repositories. The license matters when they want to reuse the code."},
+      {t:"Lucía may reuse it if she makes her copy private", why:"Making a copy private doesn’t give Lucía permission to reuse someone else’s code."}
     ]}
    ],
    apply:{intro:"Check your own repositories for clutter and secrets, and give one of them a license and a README.", tasks:[
@@ -1602,18 +1602,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u7-q02","t2u7-q05","t2u7-q12","t2u7-q19","t2u7-q16","t2u7-q23","t2u7-q26","t2u7-q33","t2u7-q35","t2u7-q38","t2u7-q41","t2u7-q44"],
   cpBank:[
-    {id:"t2u7-cp01", lesson:"t2u7-l6", level:1, q:"Kofi has just installed Git on a new laptop. Which command sets the name shown on every commit he makes on it?", options:[{t:"None: Git uses his GitHub username automatically", why:"Git runs on his computer and doesn’t know about his GitHub account. He sets `user.name` himself, and it needn’t match his username."}, {t:"`git config --global user.email \"Kofi Boateng\"`", why:"`user.email` holds an email address, not a name. The name goes in `user.name`."}, {t:"`git config --global user.name \"Kofi Boateng\"`", ok:true, why:"`user.name` is the name recorded on your commits, and `--global` applies it to every repository on this computer."}, {t:"`git commit -m \"Kofi Boateng\"`", why:"`-m` sets a commit’s message, which describes the change. It doesn’t set the author."}]},
-    {id:"t2u7-cp02", lesson:"t2u7-l1", level:2, q:"Lucía wants version history for her research notes, which are plain text files. She doesn’t want them online anywhere. What does she need?", options:[{t:"Only Git on her computer; GitHub is optional", ok:true, why:"Git keeps the whole history inside her project folder, on her own computer. GitHub is just one place to share a copy."}, {t:"A GitHub account, because Git stores the history on GitHub", why:"The history is stored in her project, on her computer. GitHub is a separate website for sharing."}, {t:"A private GitHub repository, because Git can’t work without one", why:"Git works fully offline: committing, `git log` and `git diff` all happen on her own computer."}, {t:"Nothing: version control only works for program code", why:"Git suits any plain-text files, such as notes, web pages or data in CSV."}]},
-    {id:"t2u7-cp03", lesson:"t2u7-l2", level:1, q:"Which command lists, one line each, only the commits that changed `menu.html`?", options:[{t:"`git diff menu.html`", why:"That shows the unstaged changes in the file now, not its past commits."}, {t:"`git status menu.html`", why:"`git status` shows the current state of files, not their history."}, {t:"`git show menu.html`", why:"`git show` takes a commit, such as a hash, and shows that one commit in full."}, {t:"`git log --oneline -- menu.html`", ok:true, why:"`--oneline` gives one short line per commit, and `-- menu.html` limits the list to commits that changed that file."}]},
-    {id:"t2u7-cp04", lesson:"t2u7-l7", level:2, q:"Mia’s last commit has a typo in its message. She hasn’t pushed it, and she wants to redo the commit while keeping her changes. What fits best?", options:[{t:"`git reset --hard HEAD~1`", why:"`--hard` also throws away the changes in her files. She wants to keep them."}, {t:"`git reset --soft HEAD~1`, then commit again", ok:true, why:"For a last commit that isn’t shared, `reset --soft HEAD~1` moves back to the commit before (`HEAD~1`) and leaves the changes staged, ready to commit with a better message. (`git commit --amend` would also do the job.)"}, {t:"`git revert HEAD`", why:"Revert adds a new commit that undoes the changes, which suits shared commits. She wants to redo an unshared one and keep the changes."}, {t:"Delete the project’s hidden `.git` folder and start again", why:"That destroys the whole history. One unshared commit can be redone with `reset --soft`."}]},
-    {id:"t2u7-cp05", lesson:"t2u7-l7", level:3, q:"Omar wants `style.css` exactly as it was in commit `a1b2c3d`, without changing any other file. Which command does that?", options:[{t:"`git reset --hard a1b2c3d`", why:"That moves the whole branch back and throws away uncommitted work in every tracked file instead of one file."}, {t:"`git revert a1b2c3d`", why:"Revert undoes the changes that commit made. It doesn’t bring back the file as it was at that commit."}, {t:"`git restore --source a1b2c3d style.css`", ok:true, why:"It puts that old version of one file into the working tree. He then commits it if he wants to keep it."}, {t:"`git show a1b2c3d`", why:"`git show` only displays that commit. It changes no files."}]},
-    {id:"t2u7-cp06", lesson:"t2u7-l2", level:2, q:"Nadia created a new file, `contact.html`, and edited `index.html`, which Git already tracks. She runs `git commit -am \"Add contact page\"`. What goes into the commit?", options:[{t:"Both files", why:"`-a` skips new, untracked files, so `contact.html` is left out."}, {t:"Only `contact.html`", why:"It’s the other way round: tracked files are included, and new ones are skipped."}, {t:"Nothing, because `-a` needs a `git add` first", why:"`-a` does the staging itself for tracked files. It just skips new ones."}, {t:"Only the change to `index.html`", ok:true, why:"`-a` stages changes to files Git already tracks. New files are skipped and still need `git add`."}]},
-    {id:"t2u7-cp07", lesson:"t2u7-l3", level:2, q:"Ivo is on `main` and runs `git branch -d draft-menu`, but that branch has commits that aren’t merged into `main`. What happens?", options:[{t:"The branch and all its commits are deleted", why:"`-d` refuses in this case. When it does delete a merged branch, only the label goes; the commits stay."}, {t:"Git refuses, to protect the unmerged work", ok:true, why:"`-d` deletes only branches whose commits are merged into the branch you’re on, so you can’t lose unfinished work by mistake."}, {t:"Git merges it into `main` first, then deletes it", why:"Git never merges on its own. Merging is a separate command you choose to run."}, {t:"Git deletes the branch’s files from his folder but keeps the label", why:"Git refuses the delete, so nothing changes, neither the label nor his files."}]},
-    {id:"t2u7-cp08", lesson:"t2u7-l3", level:3, q:"Kenji edits `about.html` on `main` but doesn’t commit. Then he runs `git switch -c fix-typo`. Where are his edits now?", options:[{t:"They move with him to `fix-typo`, still uncommitted", ok:true, why:"Uncommitted edits belong to no branch yet. Switching here overwrites nothing, so the edits simply stay in his working tree."}, {t:"They stay behind on `main` and vanish from his folder", why:"Only committed work belongs to a branch. Uncommitted edits stay in the working tree when he switches."}, {t:"Git refuses to switch until he commits", why:"Git refuses only when switching would overwrite uncommitted changes. A new branch from the same commit overwrites nothing."}, {t:"Git commits them to `main` automatically first", why:"Git never commits for you. A commit happens only when you run `git commit`."}]},
-    {id:"t2u7-cp09", lesson:"t2u7-l4", level:1, q:"Ama cloned a repository last month. She wants to check which address `origin` points to. Which command shows it?", options:[{t:"`git status`", why:"`git status` says how your branch compares with the remote, but it doesn’t show the remote’s address."}, {t:"`git log --oneline`", why:"That lists commits, not remotes."}, {t:"`git remote -v`", ok:true, why:"`git remote -v` lists the repository’s remotes with their addresses. After a clone, `origin` is the address you cloned from."}, {t:"`git config --global --list`", why:"That shows your settings for every repository, such as your name and email. A remote belongs to one repository."}]},
-    {id:"t2u7-cp10", lesson:"t2u7-l9", level:3, q:"Amara’s `git pull` stops with a merge conflict in `index.html`: she and Kenji changed the same line. What should she do?", options:[{t:"Run `git push --force` so her version replaces his on GitHub", why:"That would delete Kenji’s commit from the remote’s history. Resolve the conflict instead."}, {t:"Delete her local repository and clone a fresh copy again", why:"That throws away her unpushed commits. Conflicts are normal and can be resolved."}, {t:"Push first, then pull again", why:"Her push is rejected until she has merged Kenji’s work. Resolve the conflict first."}, {t:"Resolve it: edit, remove markers, `git add`, commit, push", ok:true, why:"A pull merges, so its conflicts are resolved like any merge conflict. Once the merge is committed, her push will go through."}]},
-    {id:"t2u7-cp11", lesson:"t2u7-l5", level:3, q:"Kenji made a branch called `winter-hours` with two commits on his laptop. On GitHub, the branch isn’t listed and there’s no **Compare & pull request** banner. What did he miss?", options:[{t:"Pushing it: `git push -u origin winter-hours`", ok:true, why:"Branches and commits stay on his computer until he pushes them. Once the branch is on GitHub, he can open a pull request from it."}, {t:"Merging `winter-hours` into `main` on his laptop first", why:"A pull request is how a branch gets reviewed before it’s merged. Merging first skips that."}, {t:"Forking his own repository", why:"Forks are for projects you can’t push to. He can push his branch directly."}, {t:"Writing `Fixes #12` in a commit message", why:"That closes an issue when a pull request is merged. It doesn’t put his branch on GitHub."}]},
-    {id:"t2u7-cp12", lesson:"t2u7-l10", level:2, q:"Sara committed `settings.json` (no secrets in it) and later added it to `.gitignore`. Git still tracked it, so she ran `git rm --cached settings.json` and committed. What’s true now?", options:[{t:"It’s deleted from her computer and from every earlier commit", why:"`--cached` only stops tracking: her copy stays on disk. And earlier commits are never changed, so the old versions are still there."}, {t:"Git keeps tracking it until she pushes the change to GitHub", why:"Tracking happens in her own repository. The commit already stopped it; pushing only shares that commit."}, {t:"Her copy is kept, and old versions stay in the history", ok:true, why:"`git rm --cached` removes the file from Git’s tracking, not from her folder. Now `.gitignore` applies to it, and its earlier versions stay in the history."}, {t:"It’s gone from her folder, but Git still records her future edits", why:"It’s the other way round: the file stays in her folder, and because it’s untracked and ignored, Git no longer records her edits."}]}
+    {id:"t2u7-cp01", lesson:"t2u7-l6", level:1, q:"Kofi has just installed Git on a new laptop. Which command sets the name shown on every commit he makes on it?", options:[{t:"None: Git uses his GitHub username automatically", why:"Git runs on Kofi’s computer and knows nothing about his GitHub account. He sets the name himself, and it doesn’t have to match his username."}, {t:"`git config --global user.email \"Kofi Boateng\"`", why:"`user.email` is for an email address, and Kofi wants to set his name."}, {t:"`git config --global user.name \"Kofi Boateng\"`", ok:true, why:"Git records `user.name` as the name on your commits. With `--global`, the setting applies to every repository on this computer."}, {t:"`git commit -m \"Kofi Boateng\"`", why:"With `-m`, you write the commit’s message, which describes the change. It doesn’t set the author."}]},
+    {id:"t2u7-cp02", lesson:"t2u7-l1", level:2, q:"Lucía wants version history for her research notes, which are plain text files. She doesn’t want them online anywhere. What does she need?", options:[{t:"Only Git on her computer; GitHub is optional", ok:true, why:"Git keeps the whole history inside Lucía’s project folder, on her own computer. GitHub is only one place where she could share a copy."}, {t:"A GitHub account, because Git stores the history on GitHub", why:"Git stores the history in her project, on her own computer. GitHub is a separate website for sharing."}, {t:"A private GitHub repository, because Git can’t work without one", why:"Git works completely offline. Lucía can commit and use `git log` and `git diff` on her own computer."}, {t:"Nothing: version control only works for program code", why:"Git works well with any plain-text files, such as notes, web pages or data in CSV."}]},
+    {id:"t2u7-cp03", lesson:"t2u7-l2", level:1, q:"Which command lists, one line each, only the commits that changed `menu.html`?", options:[{t:"`git diff menu.html`", why:"`git diff` shows the unstaged changes in the file now. It doesn’t list past commits."}, {t:"`git status menu.html`", why:"`git status` shows how your files are right now, but not their history."}, {t:"`git show menu.html`", why:"`git show` needs a commit, such as a hash, and it shows you that one commit in full."}, {t:"`git log --oneline -- menu.html`", ok:true, why:"With `--oneline`, each commit gets one short line. With `-- menu.html`, you see only the commits that changed that file."}]},
+    {id:"t2u7-cp04", lesson:"t2u7-l7", level:2, q:"Mia’s last commit has a typo in its message. She hasn’t pushed it, and she wants to redo the commit while keeping her changes. What fits best?", options:[{t:"`git reset --hard HEAD~1`", why:"With `--hard`, Mia also loses the changes in her files, and she wants to keep them."}, {t:"`git reset --soft HEAD~1`, then commit again", ok:true, why:"Mia hasn’t shared this commit, so she can safely undo it. The command moves back to the commit before (`HEAD~1`) and leaves her changes staged, ready for a better message. (`git commit --amend` would also work.)"}, {t:"`git revert HEAD`", why:"Revert adds a new commit that undoes her changes, which is a good choice for shared commits. Mia hasn’t shared hers, and she wants to keep the changes."}, {t:"Delete the project’s hidden `.git` folder and start again", why:"Without `.git`, Mia loses the whole history. She can redo one unshared commit in a much gentler way."}]},
+    {id:"t2u7-cp05", lesson:"t2u7-l7", level:3, q:"Omar wants `style.css` exactly as it was in commit `a1b2c3d`, without changing any other file. Which command does that?", options:[{t:"`git reset --hard a1b2c3d`", why:"This moves the whole branch back. It also throws away uncommitted work in every tracked file, and Omar only wants to change one."}, {t:"`git revert a1b2c3d`", why:"Revert undoes the changes that this commit made. It doesn’t bring back the file as it was then."}, {t:"`git restore --source a1b2c3d style.css`", ok:true, why:"This command puts the old version of that one file into the working tree. If Omar wants to keep it, he then commits it."}, {t:"`git show a1b2c3d`", why:"`git show` only displays the commit. It doesn’t change any files."}]},
+    {id:"t2u7-cp06", lesson:"t2u7-l2", level:2, q:"Nadia created a new file, `contact.html`, and edited `index.html`, which Git already tracks. She runs `git commit -am \"Add contact page\"`. What goes into the commit?", options:[{t:"Both files", why:"The `-a` option skips new, untracked files, so `contact.html` isn’t in the commit."}, {t:"Only `contact.html`", why:"It’s the other way around. Git includes the tracked files and skips the new ones."}, {t:"Nothing, because `-a` needs a `git add` first", why:"With `-a`, Git stages the changes in tracked files by itself. It only skips new files."}, {t:"Only the change to `index.html`", ok:true, why:"With `-a`, Git stages the changes in files it already tracks. It skips new files, so Nadia still needs `git add` for `contact.html`."}]},
+    {id:"t2u7-cp07", lesson:"t2u7-l3", level:2, q:"Ivo is on `main` and runs `git branch -d draft-menu`, but that branch has commits that aren’t merged into `main`. What happens?", options:[{t:"The branch and all its commits are deleted", why:"In this case, `-d` doesn’t delete the branch. When it does delete a merged one, only the label goes and the commits stay."}, {t:"Git refuses, to protect the unmerged work", ok:true, why:"With `-d`, Git deletes a branch only if its commits are merged into the branch you’re on. That way, you can’t lose unfinished work by mistake."}, {t:"Git merges it into `main` first, then deletes it", why:"Git never merges on its own. If Ivo wants to merge, he has to run a separate command."}, {t:"Git deletes the branch’s files from his folder but keeps the label", why:"Nothing changes at all, so Ivo still has the label and his files."}]},
+    {id:"t2u7-cp08", lesson:"t2u7-l3", level:3, q:"Kenji edits `about.html` on `main` but doesn’t commit. Then he runs `git switch -c fix-typo`. Where are his edits now?", options:[{t:"They move with him to `fix-typo`, still uncommitted", ok:true, why:"Edits that aren’t committed don’t belong to a branch yet. The switch doesn’t overwrite anything here, so they stay in Kenji’s working tree."}, {t:"They stay behind on `main` and vanish from his folder", why:"Only committed work belongs to a branch. Uncommitted edits stay in the working tree when Kenji switches."}, {t:"Git refuses to switch until he commits", why:"Git only refuses when a switch would overwrite uncommitted changes. A new branch from the same commit doesn’t overwrite anything."}, {t:"Git commits them to `main` automatically first", why:"Git never commits for you. It only happens when you run `git commit`."}]},
+    {id:"t2u7-cp09", lesson:"t2u7-l4", level:1, q:"Ama cloned a repository last month. She wants to check which address `origin` points to. Which command shows it?", options:[{t:"`git status`", why:"`git status` tells you how your branch compares with the remote, but you don’t see the remote’s address."}, {t:"`git log --oneline`", why:"`git log` lists commits. It doesn’t show any remotes."}, {t:"`git remote -v`", ok:true, why:"`git remote -v` lists the repository’s remotes with their addresses. After a clone, `origin` is the address you cloned from."}, {t:"`git config --global --list`", why:"This shows the settings for all your repositories, such as your name and email. A remote belongs to only one repository."}]},
+    {id:"t2u7-cp10", lesson:"t2u7-l9", level:3, q:"Amara’s `git pull` stops with a merge conflict in `index.html`: she and Kenji changed the same line. What should she do?", options:[{t:"Run `git push --force` so her version replaces his on GitHub", why:"With `--force`, Amara would delete Kenji’s commit from the history on GitHub. She should resolve the conflict instead."}, {t:"Delete her local repository and clone a fresh copy again", why:"Amara would lose the commits she hasn’t pushed. Conflicts are normal, and she can resolve this one."}, {t:"Push first, then pull again", why:"Git will reject her push until she has merged Kenji’s work, so she needs to resolve the conflict first."}, {t:"Resolve it: edit, remove markers, `git add`, commit, push", ok:true, why:"A pull includes a merge, so Amara resolves the conflict in the same way as in any other merge. Once she’s committed the merge, her push will go through."}]},
+    {id:"t2u7-cp11", lesson:"t2u7-l5", level:3, q:"Kenji made a branch called `winter-hours` with two commits on his laptop. On GitHub, the branch isn’t listed and there’s no **Compare & pull request** banner. What did he miss?", options:[{t:"Pushing it: `git push -u origin winter-hours`", ok:true, why:"Branches and commits stay on Kenji’s computer until he pushes them. Once the branch is on GitHub, he can open a pull request from it."}, {t:"Merging `winter-hours` into `main` on his laptop first", why:"With a pull request, people can review a branch before it’s merged. If Kenji merges first, he skips the review."}, {t:"Forking his own repository", why:"You fork a project when you can’t push to it. Kenji can push to his own repository."}, {t:"Writing `Fixes #12` in a commit message", why:"`Fixes #12` closes an issue when a pull request is merged. It doesn’t put his branch on GitHub."}]},
+    {id:"t2u7-cp12", lesson:"t2u7-l10", level:2, q:"Sara committed `settings.json` (no secrets in it) and later added it to `.gitignore`. Git still tracked it, so she ran `git rm --cached settings.json` and committed. What’s true now?", options:[{t:"It’s deleted from her computer and from every earlier commit", why:"With `--cached`, Git only stops tracking the file, so Sara still has her copy. Git doesn’t change earlier commits either, so the old versions are still there."}, {t:"Git keeps tracking it until she pushes the change to GitHub", why:"Git tracks files in Sara’s own repository, and her commit has already stopped that. A push only shares the commit."}, {t:"Her copy is kept, and old versions stay in the history", ok:true, why:"`git rm --cached` tells Git to stop tracking the file, but it stays in her folder. From now on, `.gitignore` applies to it. The earlier versions are still in the history."}, {t:"It’s gone from her folder, but Git still records her future edits", why:"It’s the other way around. The file stays in her folder, but it’s now untracked and ignored, so Git doesn’t record her edits anymore."}]}
   ],
   codex:[
    {id:"why-version-control", title:"Version control, and why Git", aka:["version control","VCS","source control","revision control","Git vs GitHub","GitLab","Codeberg"], tags:["git","basics"],
@@ -1996,379 +1996,379 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · What version control is ---- */
    {id:"t2u7-q01", lesson:"t2u7-l1", level:1, q:"What is the main difference between Git and GitHub?", options:[
-     {t:"Git is a program; GitHub is a hosting website", ok:true, why:"Git keeps history on your computer and works locally without an account. GitHub is a website for sharing Git repositories. It is one hosting service among several."},
-     {t:"They are two names for the same thing", why:"They’re separate: you can use Git with no GitHub account at all."},
-     {t:"GitHub is the newer version of Git", why:"GitHub isn’t a version of Git; it’s a website that stores Git repositories."},
-     {t:"Git is for websites, and GitHub is for apps and games", why:"Both can hold any project made of files; the difference is program versus hosting service."}
+     {t:"Git is a program; GitHub is a hosting website", ok:true, why:"Git keeps the history on your computer, and you don’t need an account. GitHub is a website where you can share Git repositories, and it’s one of several hosting services."},
+     {t:"They are two names for the same thing", why:"They’re two separate things. You can use Git without having a GitHub account at all."},
+     {t:"GitHub is the newer version of Git", why:"GitHub isn’t a version of Git. It’s a website that stores Git repositories."},
+     {t:"Git is for websites, and GitHub is for apps and games", why:"Both work with any project that’s made of files. One is a program, and the other is a hosting service."}
    ]},
    {id:"t2u7-q02", lesson:"t2u7-l1", level:1, q:"What does a Git commit record?", options:[
-     {t:"A snapshot of the project, with its details", ok:true, why:"A commit is a snapshot of the whole project. It has a message, author, date, a link to its parent and a unique hash. This information makes it part of a history."},
-     {t:"Only the one file that you changed most recently", why:"A commit covers every tracked file; unchanged ones just reuse stored copies."},
-     {t:"An automatic save every few minutes", why:"Git never saves automatically. You choose when to commit."},
-     {t:"A backup copy on GitHub", why:"A commit is saved in the repository where you make it. It reaches GitHub only if you make it there, or send it there later."}
+     {t:"A snapshot of the project, with its details", ok:true, why:"A commit is a snapshot of the whole project. It also has a message, an author, a date, a unique hash and a link to its parent, so it’s part of a history."},
+     {t:"Only the one file that you changed most recently", why:"A commit covers every tracked file. For the unchanged ones, it reuses the copies Git has already stored."},
+     {t:"An automatic save every few minutes", why:"Git never saves anything automatically. You decide when to commit."},
+     {t:"A backup copy on GitHub", why:"A commit is saved in the repository where you make it. It’s only on GitHub if you make it there or send it there later."}
    ]},
    {id:"t2u7-q03", lesson:"t2u7-l1", level:1, q:"Where does Git keep a repository’s history?", options:[
-     {t:"In a hidden `.git` folder inside the project folder", ok:true, why:"Delete `.git` and the folder becomes an ordinary folder with no history."},
-     {t:"Only on GitHub’s servers", why:"Git stores history locally. GitHub can hold another copy, but it isn’t required."},
-     {t:"In a separate hidden file next to each file you edit", why:"Git keeps everything together in one `.git` folder, not file by file."},
-     {t:"In your computer’s recycle bin or trash", why:"The trash holds deleted files, not version history."}
+     {t:"In a hidden `.git` folder inside the project folder", ok:true, why:"If you delete `.git`, you have an ordinary folder without any history."},
+     {t:"Only on GitHub’s servers", why:"Git stores the history on your own computer. You can keep another copy on GitHub, but you don’t have to."},
+     {t:"In a separate hidden file next to each file you edit", why:"Git doesn’t make a hidden file for each of your files. It keeps everything together in one place."},
+     {t:"In your computer’s recycle bin or trash", why:"The trash holds files you’ve deleted. Git doesn’t keep any history there."}
    ]},
    {id:"t2u7-q08", lesson:"t2u7-l1", level:2, q:"Which of these projects suits Git best?", options:[
-     {t:"A website made of HTML, CSS and a few images", ok:true, why:"Text files are where Git shines: it can show exactly which lines changed."},
-     {t:"A folder of 400 GB of vacation videos", why:"Git struggles with large binary files: it can’t show what changed, and every version stays in every copy."},
-     {t:"A single photo you edit once a year", why:"Git can store it, but can’t show changes inside it; ordinary backups or cloud version history suit it better."},
-     {t:"A video game save file that changes every second", why:"Constant binary changes are a poor fit for deliberate, message-based commits."}
+     {t:"A website made of HTML, CSS and a few images", ok:true, why:"Git works best with text files, because it can show you which lines changed."},
+     {t:"A folder of 400 GB of vacation videos", why:"Git has trouble with large binary files. It can’t show what changed in them, and every version stays in every copy."},
+     {t:"A single photo you edit once a year", why:"Git can store a photo, but it can’t show what changed in it. Ordinary backups or cloud version history work better here."},
+     {t:"A video game save file that changes every second", why:"In Git, you decide when to commit and write a message each time. That doesn’t work well for a binary file that changes every second."}
    ]},
    {id:"t2u7-q09", lesson:"t2u7-l1", level:3, q:"Tomás’s website has 50 files. He has made 100 commits, most of them one-line changes. Which describes the size of his repository’s history best?", options:[
-     {t:"Small: each commit stores only new or changed content, and Git compresses it", ok:true, why:"Unchanged files are reused, not stored again, so 100 small commits add very little."},
-     {t:"About 100 full copies of the website", why:"Each commit is a snapshot of the whole project, but unchanged files point to copies Git already has."},
-     {t:"Only the newest version: Git throws older commits away", why:"Git keeps every commit. That is the point of a history."},
-     {t:"It depends on how often he visits GitHub", why:"Size depends on what changed, not on visits. Git works the same with or without GitHub."}
+     {t:"Small: each commit stores only new or changed content, and Git compresses it", ok:true, why:"Git reuses unchanged files and doesn’t store them again, so 100 small commits add very little."},
+     {t:"About 100 full copies of the website", why:"Each commit is a snapshot of the whole website. But for the unchanged files, it only points to copies that Git already has."},
+     {t:"Only the newest version: Git throws older commits away", why:"Git keeps every commit, so Tomás can always look back at the older ones."},
+     {t:"It depends on how often he visits GitHub", why:"The size depends on what he changed, and his visits don’t matter. Git works the same with or without GitHub."}
    ]},
    {id:"t2u7-q51", lesson:"t2u7-l1", level:1, q:"On a repository’s page on GitHub, where do you open its history of commits?", options:[
-     {t:"The clock icon with the word **Commits**, near the top of the file list", ok:true, why:"It opens the list of commits, newest first, with messages, authors and short hashes."},
-     {t:"The README file", why:"The README describes the project. It doesn’t list commits."},
-     {t:"The green **Code** button", why:"That button gives the address for cloning, among other things. The history is under **Commits**."},
-     {t:"The **Settings** tab", why:"Settings change how the repository works. The history is under **Commits**."}
+     {t:"The clock icon with the word **Commits**, near the top of the file list", ok:true, why:"You’ll see the list of commits, newest first, with their messages, authors and short hashes."},
+     {t:"The README file", why:"The README describes the project, but it doesn’t list the commits."},
+     {t:"The green **Code** button", why:"The **Code** button gives you the address for cloning, among other things. You’ll find the history under **Commits**."},
+     {t:"The **Settings** tab", why:"In the settings, you change how the repository works. You’ll find the history under **Commits**."}
    ]},
    /* ---- Lesson 2 · Installing and setting up Git ---- */
    {id:"t2u7-q04", lesson:"t2u7-l6", level:2, q:"Which command checks that Git is installed?", options:[
-     {t:"`git --version`", ok:true, why:"It prints the installed version, or an error if Git isn’t found. On a Mac it also offers to install the developer tools."},
-     {t:"`git install`", why:"There’s no such Git command; Git is installed with an installer or a package manager."},
-     {t:"`git status`", why:"That describes a repository. Outside one it just reports that this isn’t a repository."},
-     {t:"`git check`", why:"There is no `git check` command. Git answers “'check' is not a git command”."}
+     {t:"`git --version`", ok:true, why:"Git prints its version, or you get an error if Git isn’t found. On a Mac, you’re also offered the developer tools to install."},
+     {t:"`git install`", why:"Git doesn’t have this command. You install Git with an installer or a package manager."},
+     {t:"`git status`", why:"`git status` describes a repository. In any other folder, it only tells you that this isn’t a repository."},
+     {t:"`git check`", why:"There’s no `git check` command. Git would answer “'check' is not a git command”."}
    ]},
    {id:"t2u7-q05", lesson:"t2u7-l6", level:2, q:"Oluwaseun wants his commits to use his GitHub noreply address instead of his personal email. Where does he find that address?", options:[
-     {t:"On GitHub, under Settings → Emails, once the private option is on", ok:true, why:"GitHub shows the noreply address there. He then puts it in `git config --global user.email \"…\"`."},
-     {t:"In the output of `git --version`", why:"That only prints Git’s version number. Git on his computer doesn’t know his GitHub account."},
-     {t:"In the output of `git config --global --list`, which creates it for him", why:"That list shows the email he has set. Git can’t create a GitHub address; only GitHub gives it out."},
-     {t:"In the README of any of his repositories", why:"GitHub doesn’t put the address in READMEs. It is in his account’s email settings."}
+     {t:"On GitHub, under Settings → Emails, once the private option is on", ok:true, why:"GitHub shows Oluwaseun’s noreply address there. He then puts it in `git config --global user.email \"…\"`."},
+     {t:"In the output of `git --version`", why:"This prints only Git’s version number. The Git on his computer doesn’t know his GitHub account."},
+     {t:"In the output of `git config --global --list`, which creates it for him", why:"This list shows the email address he has set. Git can’t create a GitHub address for him, because only GitHub gives those out."},
+     {t:"In the README of any of his repositories", why:"GitHub doesn’t put this address in READMEs. He can find it in his account’s email settings."}
    ]},
    {id:"t2u7-q06", lesson:"t2u7-l6", level:2, q:"What does `git config --global init.defaultBranch main` do?", options:[
-     {t:"Names the first branch of new repositories `main`", ok:true, why:"This matches GitHub. Without it, many Git versions name the first branch `master` and print a hint."},
-     {t:"Renames every branch on GitHub to `main`", why:"It’s a local setting for new repositories only; it doesn’t touch GitHub."},
-     {t:"Prevents anyone from creating other branches", why:"It only names the first branch; you can still create any branches you like."},
-     {t:"Deletes the `master` branch in existing repositories", why:"It affects only repositories created afterwards with `git init`."}
+     {t:"Names the first branch of new repositories `main`", ok:true, why:"New repositories then use the same name as on GitHub. Without this setting, many Git versions call the first branch `master` and print a hint."},
+     {t:"Renames every branch on GitHub to `main`", why:"This setting is only for new repositories on your own computer. It doesn’t change anything on GitHub."},
+     {t:"Prevents anyone from creating other branches", why:"The setting only names the first branch. You can still create as many others as you like."},
+     {t:"Deletes the `master` branch in existing repositories", why:"The setting only affects repositories that you create with `git init` from now on."}
    ]},
    {id:"t2u7-q07", lesson:"t2u7-l6", level:3, q:"Mei uses a school Chromebook. The Linux development environment option is grayed out. What’s the realistic plan?", options:[
-     {t:"Learn on GitHub’s website and the exercises for now", ok:true, why:"Her administrator has turned Linux off, as managed Chromebooks often do. Everything in the unit can be learned by reading and through the website, and she can use Git on another computer later."},
-     {t:"Use `sudo` in Chrome’s address bar to force Linux on", why:"`sudo` is a Linux command; it doesn’t exist in the browser and can’t override administrator policy."},
-     {t:"Install Git for Windows on the Chromebook", why:"Windows installers don’t run on ChromeOS."},
-     {t:"Git can’t be learned without installing it", why:"The concepts, the website and the exercises all work without a local Git."}
+     {t:"Learn on GitHub’s website and the exercises for now", ok:true, why:"Mei’s administrator has turned Linux off, which is common on managed Chromebooks. She can learn everything in this unit by reading and on the website, and use Git on another computer later."},
+     {t:"Use `sudo` in Chrome’s address bar to force Linux on", why:"`sudo` is a Linux command, so it doesn’t work in a browser. Mei also can’t override what her administrator has set."},
+     {t:"Install Git for Windows on the Chromebook", why:"Programs for Windows don’t run on ChromeOS."},
+     {t:"Git can’t be learned without installing it", why:"Mei can learn the ideas, use the website and do the exercises without having Git on her computer."}
    ]},
    {id:"t2u7-q10", lesson:"t2u7-l6", level:1, q:"Which is a free GitHub app for Windows and macOS that does commits and pushes with buttons?", options:[
-     {t:"GitHub Desktop", ok:true, why:"It’s GitHub’s own app for Windows and macOS, using ordinary Git repositories."},
-     {t:"Git Bash", why:"Git Bash is a terminal that comes with Git for Windows; you type commands in it."},
-     {t:"GitHub Pages", why:"Pages publishes websites from a repository; it isn’t a Git app."},
-     {t:"Codeberg", why:"Codeberg is a hosting service like GitHub, not a desktop app."}
+     {t:"GitHub Desktop", ok:true, why:"GitHub makes this app itself, for Windows and macOS. It uses ordinary Git repositories."},
+     {t:"Git Bash", why:"Git Bash is a terminal that comes with Git for Windows. You type commands in it."},
+     {t:"GitHub Pages", why:"GitHub Pages publishes websites from a repository. You can’t use it to make commits."},
+     {t:"Codeberg", why:"Codeberg is a hosting service like GitHub. You don’t install it as an app on your computer."}
    ]},
    {id:"t2u7-q52", lesson:"t2u7-l6", level:1, q:"Which command lists your Git settings, such as your name and email?", options:[
-     {t:"`git config --global --list`", ok:true, why:"It prints one line per setting, such as `user.name=…` and `user.email=…`."},
-     {t:"`git --version`", why:"That prints only Git’s version number."},
-     {t:"`git log --oneline`", why:"That lists commits. Each commit shows an author, but this isn’t where your settings are listed."},
-     {t:"`git status`", why:"That describes the files in a repository, not your settings."}
+     {t:"`git config --global --list`", ok:true, why:"Git prints one line for each setting, such as `user.name=…` and `user.email=…`."},
+     {t:"`git --version`", why:"This prints only Git’s version number."},
+     {t:"`git log --oneline`", why:"`git log` lists commits. You can see an author on each one, but not your settings."},
+     {t:"`git status`", why:"`git status` describes the files in a repository. It doesn’t show your settings."}
    ]},
    /* ---- Lesson 3 · Your first commits ---- */
    {id:"t2u7-q11", lesson:"t2u7-l2", level:1, q:"What does `git add index.html` do?", options:[
-     {t:"Stages the file as it is now", ok:true, why:"It copies the file’s current contents into the staging area for the next commit."},
-     {t:"Makes a commit of `index.html`", why:"Only `git commit` makes a commit; `git add` prepares it."},
-     {t:"Uploads `index.html` to GitHub", why:"Nothing goes to GitHub until you push."},
-     {t:"Tells Git to save the file automatically from now on", why:"Git never saves automatically. If you edit again, you add again."}
+     {t:"Stages the file as it is now", ok:true, why:"Git copies the file as it is now into the staging area, ready for the next commit."},
+     {t:"Makes a commit of `index.html`", why:"`git add` only prepares a commit. To make one, you need `git commit`."},
+     {t:"Uploads `index.html` to GitHub", why:"GitHub doesn’t get anything until you push."},
+     {t:"Tells Git to save the file automatically from now on", why:"Git never saves automatically. If you edit the file again, you have to add it again."}
    ]},
    {id:"t2u7-q12", lesson:"t2u7-l2", level:3, q:"Kenji stages `menu.html`, then edits it again, then runs `git commit -m \"Update menu\"`. What does the commit contain?", options:[
-     {t:"The version of `menu.html` from when he ran `git add`", ok:true, why:"The commit takes what’s staged. The later edit stays uncommitted in the working tree."},
-     {t:"The latest version, including the second edit", why:"The second edit was never staged, so it isn’t in the commit."},
-     {t:"Nothing: the commit fails because the file changed", why:"Git commits the staged version without complaint and shows the newer edit as unstaged."},
-     {t:"Both versions as separate files", why:"A commit holds one version of each file: the staged one."}
+     {t:"The version of `menu.html` from when he ran `git add`", ok:true, why:"The commit takes what’s staged. Kenji’s later edit stays in the working tree, uncommitted."},
+     {t:"The latest version, including the second edit", why:"Kenji never staged his second edit, so it isn’t in the commit."},
+     {t:"Nothing: the commit fails because the file changed", why:"Git commits the staged version without any trouble and shows the newer edit as unstaged."},
+     {t:"Both versions as separate files", why:"A commit has only one version of each file, and it’s the staged one."}
    ]},
    {id:"t2u7-q13", lesson:"t2u7-l2", level:2, q:"In a diff, what does a line starting with `+` mean?", options:[
-     {t:"The line was added in the newer version", ok:true, why:"`+` lines are additions; `-` lines are removals; a changed line shows as one of each."},
-     {t:"The line is important", why:"Diffs don’t rate importance; `+` only means added."},
-     {t:"The line contains a number", why:"`+` is a marker at the start of the line, not about its content."},
-     {t:"The line is unchanged context", why:"Unchanged context lines start with a space."}
+     {t:"The line was added in the newer version", ok:true, why:"Lines with `+` were added, and lines with `-` were removed. When a line was changed, you see one of each."},
+     {t:"The line is important", why:"A diff doesn’t say how important a line is."},
+     {t:"The line contains a number", why:"The `+` is a marker at the start of the line. It tells you nothing about what the line contains."},
+     {t:"The line is unchanged context", why:"When a line hasn’t changed, it starts with a space."}
    ]},
    {id:"t2u7-q14", lesson:"t2u7-l2", level:2, q:"Hana runs `git diff` and sees nothing, but she knows she changed `style.css`. What’s the most likely reason?", options:[
-     {t:"She already staged the change", ok:true, why:"Plain `git diff` compares the working tree with the staging area, so staged changes don’t appear. `git diff --staged` will show it."},
-     {t:"Git lost her change", why:"Git doesn’t lose changes; `git status` would show the file under “Changes to be committed”."},
-     {t:"CSS files can’t be diffed, only HTML files", why:"CSS is text; Git diffs it like any other text file."},
-     {t:"She needs to push first", why:"Diffs are local and have nothing to do with pushing."}
+     {t:"She already staged the change", ok:true, why:"`git diff` on its own compares the working tree with the staging area, so you don’t see staged changes. Hana can use `git diff --staged` to see hers."},
+     {t:"Git lost her change", why:"Git doesn’t lose changes. If Hana runs `git status`, she’ll see the file under “Changes to be committed”."},
+     {t:"CSS files can’t be diffed, only HTML files", why:"CSS is text, so Git can show the changes in it, as with any other text file."},
+     {t:"She needs to push first", why:"`git diff` works on your own computer. You don’t need to push anything first."}
    ]},
    {id:"t2u7-q15", lesson:"t2u7-l2", level:1, q:"Which commit message is clearest?", options:[
-     {t:"Add opening hours to home page", ok:true, why:"Short, specific, and it completes “If applied, this commit will…”."},
-     {t:"update", why:"Says nothing about what changed."},
-     {t:"I changed some stuff in a few files today", why:"Vague, and in the past tense; the reader still doesn’t know what changed."},
-     {t:"Fixed the opening hours and menu and footer", why:"Three unrelated changes in one commit, in the past tense. Split them into three commits, each with its own message."}
+     {t:"Add opening hours to home page", ok:true, why:"The message is short and specific, and it completes the sentence “If applied, this commit will…”."},
+     {t:"update", why:"“Update” doesn’t say anything about what changed."},
+     {t:"I changed some stuff in a few files today", why:"This message is vague and in the past tense, and the reader still doesn’t know what changed."},
+     {t:"Fixed the opening hours and menu and footer", why:"There are three unrelated changes in this commit, and the message is in the past tense. It would be better to make three commits, each with its own message."}
    ]},
    {id:"t2u7-q19", lesson:"t2u7-l2", level:2, q:"Which command shows commits one per line, newest first?", options:[
-     {t:"`git log --oneline`", ok:true, why:"Each line shows a short hash and the message summary."},
-     {t:"`git status --short`", why:"That lists changed files briefly, not commits."},
-     {t:"`git diff --staged`", why:"That shows staged changes, not history."},
-     {t:"`git show --all`", why:"`git show` displays one object in detail; it doesn’t list history one per line."}
+     {t:"`git log --oneline`", ok:true, why:"On each line, you see a short hash and the first line of the message."},
+     {t:"`git status --short`", why:"This is a short list of changed files, so you don’t see any commits."},
+     {t:"`git diff --staged`", why:"This shows the changes you’ve staged. It doesn’t show the history."},
+     {t:"`git show --all`", why:"`git show` displays one thing in detail. It doesn’t list the history with one line for each commit."}
    ]},
    {id:"t2u7-q20", lesson:"t2u7-l2", level:3, q:"Dmitri runs `git init` in his home folder by mistake, and now `git status` lists thousands of untracked files. What’s the right fix?", options:[
-     {t:"Delete only the new `.git` folder", ok:true, why:"That’s the folder `git init` created in his home folder. Removing it turns the folder back into an ordinary one; his files are untouched. Then run `git init` in the project folder."},
-     {t:"Run `git add .` to tidy them up", why:"That would stage his entire home folder, the opposite of what he wants."},
-     {t:"Delete all the untracked files it lists", why:"Those are his real files. The problem is the misplaced `.git` folder, not the files."},
-     {t:"Run `git reset --hard`", why:"There are no commits yet, and reset would not remove the repository anyway."}
+     {t:"Delete only the new `.git` folder", ok:true, why:"`git init` created this folder in Dmitri’s home folder. When he removes it, he has an ordinary folder again, and his files are untouched. Then he can run `git init` in the project folder."},
+     {t:"Run `git add .` to tidy them up", why:"This would stage everything in his home folder, and he wants the opposite."},
+     {t:"Delete all the untracked files it lists", why:"These are Dmitri’s real files, and they’re fine. The only problem is the `.git` folder in the wrong place."},
+     {t:"Run `git reset --hard`", why:"Dmitri hasn’t made any commits yet, and a reset wouldn’t remove the repository anyway."}
    ]},
    /* ---- Lesson 4 · Undoing safely ---- */
    {id:"t2u7-q16", lesson:"t2u7-l7", level:3, q:"Priya accidentally staged `notes.txt` along with her real changes. She wants to keep the file and its contents but leave it out of this commit. What should she run?", options:[
-     {t:"`git restore --staged notes.txt`", ok:true, why:"It unstages the file and leaves its contents untouched in the working tree."},
-     {t:"`git restore notes.txt`", why:"That discards unstaged edits in the working tree, not what she wants, and leaves the staged copy in place."},
-     {t:"`git revert notes.txt`", why:"`git revert` undoes commits, not staging, and takes a commit, not a file name."},
-     {t:"Delete `notes.txt` from her folder", why:"She wants to keep the file. Unstaging is enough."}
+     {t:"`git restore --staged notes.txt`", ok:true, why:"This unstages the file, and its contents in the working tree stay the same."},
+     {t:"`git restore notes.txt`", why:"This throws away unstaged edits in the working tree, and Priya wants to keep the file as it is. The staged copy would also still be there."},
+     {t:"`git revert notes.txt`", why:"`git revert` undoes commits, so it doesn’t help with staging. It also needs a commit, not a file name."},
+     {t:"Delete `notes.txt` from her folder", why:"Priya wants to keep the file. She only needs to unstage it."}
    ]},
    {id:"t2u7-q17", lesson:"t2u7-l7", level:2, q:"Why is `git revert` safer than `git reset --hard` for undoing a commit that others already have?", options:[
-     {t:"Revert adds an undoing commit; reset rewrites history", ok:true, why:"Revert adds a new commit that reverses the change, and keeps history intact. Reset rewrites history and discards uncommitted work. Others’ copies stay consistent with a revert. Nothing uncommitted is thrown away."},
-     {t:"Revert is faster", why:"Speed isn’t the point; the difference is what happens to history and your work."},
-     {t:"Reset only works on GitHub", why:"Reset is a local Git command."},
-     {t:"Revert deletes the commit completely so nobody can see it", why:"The opposite: the original commit stays in history, followed by the revert."}
+     {t:"Revert adds an undoing commit; reset rewrites history", ok:true, why:"Revert adds a new commit that reverses the change, so everyone’s copies still fit together. Reset rewrites the history and also throws away uncommitted work."},
+     {t:"Revert is faster", why:"It doesn’t matter which one is faster. Think about what happens to the history and to your work."},
+     {t:"Reset only works on GitHub", why:"Reset is a Git command that you run on your own computer."},
+     {t:"Revert deletes the commit completely so nobody can see it", why:"It’s the opposite. The original commit stays in the history, and the revert comes after it."}
    ]},
    {id:"t2u7-q18", lesson:"t2u7-l7", level:3, q:"Amara has an hour of unstaged, uncommitted edits across five files. A forum answer tells her to run `git reset --hard` to fix an unrelated problem. What will happen to her edits?", options:[
-     {t:"They will be thrown away, with no undo", ok:true, why:"`--hard` makes the working tree and staging area match a commit; uncommitted work is lost. Commit or copy it first, or use a gentler command."},
-     {t:"They’ll be kept, because reset only affects commits", why:"`--hard` specifically resets the working tree and staging area too."},
-     {t:"Git will ask before deleting anything", why:"It doesn’t ask. That’s why it’s dangerous."},
-     {t:"They’ll be moved into a new branch", why:"Nothing is moved; uncommitted changes are discarded."}
+     {t:"They will be thrown away, with no undo", ok:true, why:"With `--hard`, Git makes the working tree and the staging area match a commit, so uncommitted work is lost. Amara should commit or copy her work first, or use a gentler command."},
+     {t:"They’ll be kept, because reset only affects commits", why:"With `--hard`, reset changes the working tree and the staging area too."},
+     {t:"Git will ask before deleting anything", why:"Git doesn’t ask first, so this command is dangerous."},
+     {t:"They’ll be moved into a new branch", why:"Git doesn’t move the uncommitted changes anywhere. It discards them."}
    ]},
    {id:"t2u7-q53", lesson:"t2u7-l7", level:2, q:"Priya’s newest commit, which she hasn’t shared, has the message “Fix teh menu”. What is the simplest way to correct the message?", options:[
-     {t:"`git commit --amend -m \"Fix the menu\"`", ok:true, why:"It replaces the last commit with one that has the corrected message. Fine for a commit nobody else has."},
-     {t:"`git revert HEAD`", why:"That adds a commit that undoes the menu fix itself. She wants to keep the fix and change only the message."},
-     {t:"`git reset --hard HEAD~1`", why:"That removes the commit and throws away its changes too."},
-     {t:"Delete the hidden `.git` folder and start again", why:"That destroys the whole history. One message can be fixed with `--amend`."}
+     {t:"`git commit --amend -m \"Fix the menu\"`", ok:true, why:"`--amend` replaces the last commit with one that has the corrected message. Nobody else has Priya’s commit yet, so that’s fine."},
+     {t:"`git revert HEAD`", why:"This adds a commit that undoes the fix to the menu. Priya wants to keep the fix and change only the message."},
+     {t:"`git reset --hard HEAD~1`", why:"This removes the commit, and the changes in it are thrown away too."},
+     {t:"Delete the hidden `.git` folder and start again", why:"Without `.git`, Priya loses the whole history. She only needs to fix one message."}
    ]},
    {id:"t2u7-q54", lesson:"t2u7-l7", level:1, q:"In `git revert HEAD`, what does `HEAD` mean?", options:[
-     {t:"The commit you are on now, usually the newest", ok:true, why:"`HEAD` is “where you are now”. `HEAD~1` is the commit before it."},
-     {t:"The very first commit in the repository", why:"`HEAD` counts from where you are now, not from the start."},
-     {t:"The top line of the file you changed", why:"`HEAD` refers to a commit, not a line in a file."},
+     {t:"The commit you are on now, usually the newest", ok:true, why:"`HEAD` means “where you are now”. The commit before it is `HEAD~1`."},
+     {t:"The very first commit in the repository", why:"`HEAD` depends on where you are now. It has nothing to do with the start of the history."},
+     {t:"The top line of the file you changed", why:"`HEAD` refers to a commit. It isn’t a line in a file."},
      {t:"The newest commit on GitHub", why:"`HEAD` is in your own repository. GitHub may have different commits until you pull or push."}
    ]},
    {id:"t2u7-q55", lesson:"t2u7-l7", level:2, q:"On GitHub’s website, Sione is halfway through editing `index.html` and wants to drop his edits. He hasn’t committed. What should he tap?", options:[
-     {t:"**Cancel changes**", ok:true, why:"It throws away the edits he hasn’t committed, like `git restore` on a computer. No commit is made."},
-     {t:"**Commit changes…**, with the message “Undo”", why:"That would save his unwanted edits as a commit, the opposite of what he wants."},
-     {t:"**Delete file** in the file’s menu", why:"That would delete the whole file in a new commit."},
-     {t:"**Revert**", why:"The Revert button is on merged pull requests. Here there is nothing committed to revert."}
+     {t:"**Cancel changes**", ok:true, why:"GitHub throws away the edits he hasn’t committed, like `git restore` on a computer. It doesn’t make a commit."},
+     {t:"**Commit changes…**, with the message “Undo”", why:"This would save the edits he doesn’t want as a commit, and he wants the opposite."},
+     {t:"**Delete file** in the file’s menu", why:"This would delete the whole file and make a new commit."},
+     {t:"**Revert**", why:"You’ll find the Revert button on merged pull requests. Sione hasn’t committed anything, so there’s nothing to revert."}
    ]},
    /* ---- Lesson 5 · Branches and merging ---- */
    {id:"t2u7-q21", lesson:"t2u7-l3", level:2, q:"Which statement about Git branches is **false**?", options:[
-     {t:"Creating a branch copies every file into a new folder", ok:true, why:"This is the false one. A branch is only a label on a commit; your one folder changes to match when you switch."},
-     {t:"A branch is a label that points at a commit", why:"This is true. That label is all a branch is."},
-     {t:"The label moves forward when you commit on that branch", why:"This is true. Each new commit moves the branch you’re on."},
-     {t:"A new branch takes only a few dozen bytes", why:"This is true. In a test, a branch was a 41-byte file holding one commit’s hash."}
+     {t:"Creating a branch copies every file into a new folder", ok:true, why:"This statement is false. A branch is only a label on a commit. You have one folder, and it changes to match when you switch."},
+     {t:"A branch is a label that points at a commit", why:"This statement is true. A branch is only a label."},
+     {t:"The label moves forward when you commit on that branch", why:"This statement is true. With each new commit, the branch you’re on moves forward."},
+     {t:"A new branch takes only a few dozen bytes", why:"This statement is true. In a test, a branch was a 41-byte file with one commit’s hash in it."}
    ]},
    {id:"t2u7-q22", lesson:"t2u7-l3", level:1, q:"Which command creates a branch called `gallery` and switches to it?", options:[
-     {t:"`git switch -c gallery`", ok:true, why:"`-c` creates the branch, and `switch` moves you onto it. (`git checkout -b gallery` is the older equivalent.)"},
-     {t:"`git branch -d gallery`", why:"`-d` deletes a branch."},
-     {t:"`git merge gallery`", why:"That merges an existing branch into the current one."},
-     {t:"`git init gallery`", why:"That would create a new repository in a folder called `gallery`."}
+     {t:"`git switch -c gallery`", ok:true, why:"With `-c`, Git creates the branch, and `switch` moves you onto it. (`git checkout -b gallery` is the older way to do the same.)"},
+     {t:"`git branch -d gallery`", why:"With `-d`, you delete a branch."},
+     {t:"`git merge gallery`", why:"This merges a branch that already exists into the one you’re on."},
+     {t:"`git init gallery`", why:"This would create a new repository in a folder called `gallery`."}
    ]},
    {id:"t2u7-q23", lesson:"t2u7-l3", level:3, q:"Ana is on `main` and runs `git merge events`. Which way does the work flow?", options:[
-     {t:"From `events` into `main`, the branch she’s on", ok:true, why:"`git merge name` brings the named branch into the current branch."},
-     {t:"From `main` into `events`", why:"It’s the other way round: you merge into the branch you’re on."},
-     {t:"Both branches are deleted and a new one is made", why:"Merging doesn’t delete or create branches."},
-     {t:"Only the file names are merged, not the contents", why:"A merge combines the actual changes in the commits."}
+     {t:"From `events` into `main`, the branch she’s on", ok:true, why:"`git merge name` brings the branch you name into the branch you’re on."},
+     {t:"From `main` into `events`", why:"It’s the other way around. You merge into the branch you’re on."},
+     {t:"Both branches are deleted and a new one is made", why:"A merge doesn’t delete or create any branches."},
+     {t:"Only the file names are merged, not the contents", why:"A merge combines the changes inside the files, not only their names."}
    ]},
    {id:"t2u7-q24", lesson:"t2u7-l3", level:2, q:"Amara runs `git merge new-colors` and Git prints `Merge made by the 'ort' strategy.` What does that tell her about the two branches?", options:[
-     {t:"Both had new commits since they split, so Git made a merge commit", ok:true, why:"When both sides moved on, Git combines them in a new commit with two parents."},
-     {t:"Only `new-colors` had new commits", why:"Then Git would print `Fast-forward` and make no new commit."},
-     {t:"There was a conflict that she must now resolve by hand before merging", why:"A conflict prints `CONFLICT` and `Automatic merge failed`. This merge finished."},
-     {t:"Git deleted `new-colors` after merging it", why:"Merging never deletes a branch. She deletes it herself with `git branch -d`."}
+     {t:"Both had new commits since they split, so Git made a merge commit", ok:true, why:"When both sides have moved on, Git combines them in a new commit with two parents."},
+     {t:"Only `new-colors` had new commits", why:"In that case, Git would print `Fast-forward` and wouldn’t make a new commit."},
+     {t:"There was a conflict that she must now resolve by hand before merging", why:"For a conflict, Git prints `CONFLICT` and `Automatic merge failed`. This merge is finished."},
+     {t:"Git deleted `new-colors` after merging it", why:"Git never deletes a branch when you merge it. Amara does that herself with `git branch -d`."}
    ]},
    {id:"t2u7-q29", lesson:"t2u7-l3", level:3, q:"Sione switches from `new-design` to `main` and `design.css` disappears from his folder. What happened?", options:[
-     {t:"It exists only on `new-design`", ok:true, why:"The file exists only in `new-design`’s commits, and switching makes the folder match the branch’s latest commit. Switching back will bring it back."},
-     {t:"Git deleted the file permanently", why:"It’s safely stored in the branch’s commits."},
-     {t:"The file moved to the trash", why:"Git doesn’t use the trash; the file is in the repository’s history."},
-     {t:"He must restore it from GitHub", why:"It’s in his local repository; `git switch new-design` is enough."}
+     {t:"It exists only on `new-design`", ok:true, why:"The file is only in the commits of `new-design`. When Sione switches, the folder changes to match the latest commit of the other branch. He’ll see the file again when he switches back."},
+     {t:"Git deleted the file permanently", why:"The file is safe in the branch’s commits."},
+     {t:"The file moved to the trash", why:"Git doesn’t use the trash. The file is still in the repository’s history."},
+     {t:"He must restore it from GitHub", why:"The file is in his own repository. He only needs to run `git switch new-design`."}
    ]},
    {id:"t2u7-q56", lesson:"t2u7-l3", level:3, q:"On GitHub’s website, Ana creates `gallery.html` on a branch called `gallery`. Then she switches the branch menu to `main`, and `gallery.html` isn’t listed. Why?", options:[
-     {t:"The file is only in the `gallery` branch’s commit until the branch is merged", ok:true, why:"Each branch shows the files of the commit it points at. After a merge into `main`, the file appears there too."},
-     {t:"GitHub deleted the file when she switched", why:"Nothing was deleted. Switch back to `gallery` and the file is there."},
-     {t:"New files take a day to appear on GitHub", why:"Commits appear at once. She is simply looking at another branch."},
-     {t:"Files can only be created on `main`", why:"You can create files on any branch. That is what branches are for."}
+     {t:"The file is only in the `gallery` branch’s commit until the branch is merged", ok:true, why:"On each branch, you see the files from the commit it points at. Once Ana merges `gallery` into `main`, the file appears there too."},
+     {t:"GitHub deleted the file when she switched", why:"GitHub hasn’t deleted anything. When Ana switches back to `gallery`, the file is there."},
+     {t:"New files take a day to appear on GitHub", why:"You can see a commit right away. Ana is just looking at another branch."},
+     {t:"Files can only be created on `main`", why:"You can create files on any branch."}
    ]},
    /* ---- Lesson 6 · Merge conflicts ---- */
    {id:"t2u7-q25", lesson:"t2u7-l8", level:2, q:"In a conflicted file, what is between `<<<<<<< HEAD` and `=======`?", options:[
      {t:"Your current branch’s version of those lines", ok:true, why:"`HEAD` is where you are. The incoming branch’s version comes after `=======`."},
-     {t:"The incoming branch’s version", why:"That’s between `=======` and `>>>>>>>`."},
-     {t:"Git’s recommended answer", why:"Git doesn’t recommend; it shows both versions and leaves the choice to you."},
-     {t:"Lines that are safe to delete", why:"They may be exactly what you want to keep. Only the marker lines must go."}
+     {t:"The incoming branch’s version", why:"You’ll find the incoming version between `=======` and `>>>>>>>`."},
+     {t:"Git’s recommended answer", why:"Git doesn’t recommend anything. It shows you both versions, and you choose."},
+     {t:"Lines that are safe to delete", why:"You may want to keep these lines. Only the marker lines have to go."}
    ]},
    {id:"t2u7-q26", lesson:"t2u7-l8", level:3, q:"Lucía resolved a conflict, saved the file and ran `git commit`, but forgot to delete the `=======` line. Her page is published from `main`. What will visitors see?", options:[
-     {t:"A line of equals signs appearing as text on the page", ok:true, why:"Git doesn’t check for leftover markers. Search for `<<<<<<<` and `=======` before committing."},
-     {t:"Nothing: browsers hide conflict markers from visitors", why:"To a browser, the markers are ordinary text."},
-     {t:"Git blocked the commit, so nothing changed", why:"Git doesn’t stop you committing files that contain markers."},
-     {t:"An error page instead of her site", why:"HTML is forgiving; the page loads with the stray text in it."}
+     {t:"A line of equals signs appearing as text on the page", ok:true, why:"Git doesn’t check for markers you’ve left behind. Before you commit, search for `<<<<<<<` and `=======`."},
+     {t:"Nothing: browsers hide conflict markers from visitors", why:"For a browser, the markers are ordinary text."},
+     {t:"Git blocked the commit, so nothing changed", why:"Git lets you commit files that still have markers in them."},
+     {t:"An error page instead of her site", why:"Browsers aren’t strict about HTML, so the page loads anyway, with the extra text in it."}
    ]},
    {id:"t2u7-q27", lesson:"t2u7-l8", level:3, q:"On two branches, Kenji and Hana each change line 12 of `style.css` from `color: green;` to `color: darkgreen;`. Exactly the same change. What happens at the merge?", options:[
-     {t:"Git merges without a conflict, because there is nothing to choose", ok:true, why:"Both sides made the identical change, so the result is clear. A conflict needs two **different** changes to the same lines."},
-     {t:"A conflict, because both changed the same line", why:"Same line, but the same change. Git sees that both sides agree, so it doesn’t ask."},
-     {t:"Git keeps two copies of the line", why:"The line appears once, with the change both made."},
-     {t:"Git refuses to merge two edits of the same file", why:"Git merges edits to the same file all the time. It asks only when the edits disagree."}
+     {t:"Git merges without a conflict, because there is nothing to choose", ok:true, why:"Both sides made the same change, so the result is clear. There’s only a conflict when two **different** changes are made to the same lines."},
+     {t:"A conflict, because both changed the same line", why:"Kenji and Hana changed the same line in the same way. Git sees that both sides agree, so it doesn’t ask."},
+     {t:"Git keeps two copies of the line", why:"The line appears only once, with the change that both of them made."},
+     {t:"Git refuses to merge two edits of the same file", why:"Git merges edits to the same file all the time. It only asks when the edits disagree."}
    ]},
    {id:"t2u7-q28", lesson:"t2u7-l8", level:2, q:"Halfway through a conflict, Ana has typed a new version of the line, but she hasn’t run `git add`. Then she runs `git merge --abort`. What happens to the text she typed?", options:[
-     {t:"It is thrown away: the files go back to how they were before", ok:true, why:"`git merge --abort` returns everything to the state before the merge started, including the conflicted files."},
-     {t:"It is kept, and the merge finishes", why:"Abort cancels the merge. Nothing is merged and her typed text is not kept."},
-     {t:"It is committed automatically", why:"Git never commits for you. Abort undoes the whole merge."},
-     {t:"Git refuses to abort, because she has already typed in the file", why:"Abort works at any point before the merge is committed."}
+     {t:"It is thrown away: the files go back to how they were before", ok:true, why:"`git merge --abort` puts everything back to how it was before the merge started, including the conflicted files."},
+     {t:"It is kept, and the merge finishes", why:"“Abort” cancels the merge, so nothing is merged. Ana’s text is lost as well."},
+     {t:"It is committed automatically", why:"Git never commits for you. With `--abort`, the whole merge is undone."},
+     {t:"Git refuses to abort, because she has already typed in the file", why:"You can abort at any time before the merge is committed."}
    ]},
    {id:"t2u7-q30", lesson:"t2u7-l8", level:2, q:"Which habit makes merge conflicts smaller and rarer?", options:[
-     {t:"Short-lived branches that merge `main` in often", ok:true, why:"Small, frequent merges meet small conflicts early."},
-     {t:"Reformatting every file before each commit", why:"Mass reformatting touches every line and causes conflicts with everyone."},
-     {t:"Working on one long branch for months", why:"The longer branches drift apart, the bigger the conflicts."},
-     {t:"Never telling teammates which files you’re editing", why:"Talking about who edits what prevents many conflicts."}
+     {t:"Short-lived branches that merge `main` in often", ok:true, why:"If you merge often and in small steps, you find conflicts early, while they’re still small."},
+     {t:"Reformatting every file before each commit", why:"If you reformat every file, you touch every line, and you get conflicts with everyone."},
+     {t:"Working on one long branch for months", why:"The longer two branches grow apart, the bigger the conflicts get."},
+     {t:"Never telling teammates which files you’re editing", why:"You can avoid many conflicts if you talk about who’s editing what."}
    ]},
    {id:"t2u7-q57", lesson:"t2u7-l8", level:2, q:"In GitHub’s conflict editor, Kenji has written the right text and deleted the three marker lines. What does he tap next?", options:[
-     {t:"**Mark as resolved**, then **Commit merge**", ok:true, why:"Marking each file resolved, then committing the merge, finishes the resolution. Then the pull request can be merged."},
-     {t:"**Delete branch**", why:"That removes the branch label. It doesn’t save his resolved text."},
-     {t:"**Close pull request**", why:"That gives up on the pull request without merging."},
-     {t:"Nothing: GitHub saves and merges the text automatically", why:"GitHub waits for him to mark the file resolved and commit the merge."}
+     {t:"**Mark as resolved**, then **Commit merge**", ok:true, why:"Kenji marks each file as resolved and then commits the merge. After that, the pull request can be merged."},
+     {t:"**Delete branch**", why:"This removes the branch’s label, but it doesn’t save the text he’s written."},
+     {t:"**Close pull request**", why:"If he closes the pull request, he gives up on it and nothing is merged."},
+     {t:"Nothing: GitHub saves and merges the text automatically", why:"GitHub doesn’t do this by itself. Kenji still has to tell it that he’s finished."}
    ]},
    /* ---- Lesson 7 · Connecting to GitHub ---- */
    {id:"t2u7-q31", lesson:"t2u7-l4", level:1, q:"What is `origin` in Git?", options:[
-     {t:"The usual name for the main remote", ok:true, why:"It’s often the repository you cloned from. It’s a conventional name, set automatically by `git clone`."},
-     {t:"The first commit in a repository", why:"That’s the root commit; `origin` names a remote."},
-     {t:"A special GitHub-only command", why:"It’s an ordinary remote name; any hosting service works."},
-     {t:"The original author of the project, who created it", why:"`origin` refers to a location, not a person."}
+     {t:"The usual name for the main remote", ok:true, why:"The name `origin` is a convention, and `git clone` sets it up automatically. It often means the repository you cloned from."},
+     {t:"The first commit in a repository", why:"The first commit is called the root commit. `origin` is the name of a remote."},
+     {t:"A special GitHub-only command", why:"`origin` is an ordinary name for a remote, and it works with any hosting service."},
+     {t:"The original author of the project, who created it", why:"`origin` tells Git where a repository is. It has nothing to do with a person."}
    ]},
    {id:"t2u7-q33", lesson:"t2u7-l4", level:3, q:"Git asks Fatima for a password when she pushes over HTTPS. She has no credential manager set up. What should she type?", options:[
-     {t:"A personal access token she created on GitHub", ok:true, why:"GitHub no longer accepts account passwords for Git; a token goes where the password prompt asks."},
-     {t:"Her GitHub account password", why:"Password sign-in for Git was removed; it will fail."},
-     {t:"Her email password", why:"Never type another service’s password there; it wouldn’t work and would expose it."},
-     {t:"Nothing: press Enter to skip", why:"The push would fail without credentials."}
+     {t:"A personal access token she created on GitHub", ok:true, why:"GitHub doesn’t accept account passwords for Git anymore. When Git asks for a password, Fatima enters her token."},
+     {t:"Her GitHub account password", why:"GitHub no longer lets you sign in to Git with your password, so this will fail."},
+     {t:"Her email password", why:"Never type the password of another service there. It wouldn’t work, and you’d give the password away."},
+     {t:"Nothing: press Enter to skip", why:"Without credentials, the push would fail."}
    ]},
    {id:"t2u7-q34", lesson:"t2u7-l4", level:2, q:"Which part of an SSH key pair do you add to your GitHub settings?", options:[
-     {t:"The public key, in the file ending `.pub`", ok:true, why:"The public half can be shared; GitHub uses it to recognize your private key."},
-     {t:"The private key", why:"The private key must never leave your computer."},
-     {t:"Both halves", why:"Only the public half goes to GitHub."},
-     {t:"Your passphrase", why:"The passphrase protects the private key on your computer; you never give it to GitHub."}
+     {t:"The public key, in the file ending `.pub`", ok:true, why:"You can share the public half. GitHub uses it to recognize your private key."},
+     {t:"The private key", why:"Your private key must never leave your computer."},
+     {t:"Both halves", why:"GitHub should only get one half of the pair. The other one stays with you."},
+     {t:"Your passphrase", why:"Your passphrase protects the private key on your own computer. You never give it to GitHub."}
    ]},
    {id:"t2u7-q36", lesson:"t2u7-l4", level:2, q:"Before pushing an existing local repository to a new GitHub repository, why should the GitHub repository be created empty (no README)?", options:[
-     {t:"Otherwise GitHub has a commit that your history lacks", ok:true, why:"Then the first push is rejected until you combine the two histories. An empty remote can simply receive your history."},
-     {t:"READMEs aren’t allowed on repositories that receive pushes", why:"You can add a README later; it just shouldn’t exist before the first push from a separate history."},
-     {t:"Empty repositories are faster", why:"Speed isn’t the issue; matching histories is."},
-     {t:"GitHub deletes the README when you push", why:"GitHub doesn’t delete it; the push is refused instead."}
+     {t:"Otherwise GitHub has a commit that your history lacks", ok:true, why:"With a README, your first push is rejected until you combine the two histories. If the repository is empty, it can take your history as it is."},
+     {t:"READMEs aren’t allowed on repositories that receive pushes", why:"You can add a README later. It just shouldn’t be there before the first push from a separate history."},
+     {t:"Empty repositories are faster", why:"Speed doesn’t matter here. The two histories need to match."},
+     {t:"GitHub deletes the README when you push", why:"GitHub doesn’t delete the README. It refuses the push instead."}
    ]},
    {id:"t2u7-q37", lesson:"t2u7-l4", level:1, q:"How do you open github.dev for a repository?", options:[
-     {t:"Press the period (.) key on its page", ok:true, why:"You can also change `github.com` to `github.dev` in the address. Both open the browser version of the VS Code editor."},
-     {t:"Install it from your phone’s or computer’s app store", why:"It runs in the browser; there’s nothing to install."},
-     {t:"Run `git dev` in a terminal", why:"There’s no such command."},
-     {t:"It only opens from GitHub Desktop", why:"It’s opened from the website."}
+     {t:"Press the period (.) key on its page", ok:true, why:"You can also change `github.com` to `github.dev` in the address. Either way, you get the browser version of the VS Code editor."},
+     {t:"Install it from your phone’s or computer’s app store", why:"github.dev runs in your browser, so you don’t have to install anything."},
+     {t:"Run `git dev` in a terminal", why:"Git doesn’t have a `dev` command."},
+     {t:"It only opens from GitHub Desktop", why:"You open github.dev from the website, not from the app."}
    ]},
    {id:"t2u7-q39", lesson:"t2u7-l4", level:2, q:"Which is the safest way to handle a personal access token?", options:[
-     {t:"Limit its access, give it an expiry date and store it safely", ok:true, why:"Give it only the access it needs and an expiry date, and keep it in a password manager. Limited, expiring tokens kept securely reduce the damage if one leaks."},
-     {t:"Save it in a text file in the repository so it’s always handy", why:"Anything in a repository can become public, and history keeps it."},
-     {t:"Share it with teammates so they can push", why:"A token acts as you. Add teammates as collaborators instead."},
-     {t:"Use one token with full access forever", why:"Unlimited, permanent tokens are the most dangerous if leaked."}
+     {t:"Limit its access, give it an expiry date and store it safely", ok:true, why:"Give the token only the access it needs, and keep it in a password manager. If a limited token leaks, it does less damage, and it stops working after the expiry date."},
+     {t:"Save it in a text file in the repository so it’s always handy", why:"Anything in a repository can become public, and it stays in the history."},
+     {t:"Share it with teammates so they can push", why:"Anyone who has your token can act as you. You can add your teammates as collaborators instead."},
+     {t:"Use one token with full access forever", why:"If a token like this leaks, it does the most damage, because it can do everything and never expires."}
    ]},
    /* ---- Lesson 8 · Pull, push and working together ---- */
    {id:"t2u7-q32", lesson:"t2u7-l9", level:2, q:"What’s the difference between `git fetch` and `git pull`?", options:[
-     {t:"`fetch` only downloads; `pull` also merges", ok:true, why:"`fetch` downloads new commits without changing your files; `pull` is a fetch followed by a merge into your branch."},
-     {t:"They are identical", why:"`fetch` never changes your branch or files; `pull` does."},
-     {t:"`fetch` uploads your commits and `pull` downloads them", why:"Uploading is `push`. Both `fetch` and `pull` download."},
-     {t:"`pull` only works on GitHub Desktop", why:"`git pull` is a standard Git command."}
+     {t:"`fetch` only downloads; `pull` also merges", ok:true, why:"`fetch` downloads new commits and doesn’t change your files. `pull` does a fetch and then merges the commits into your branch."},
+     {t:"They are identical", why:"`fetch` never changes your branch or your files, but `pull` does."},
+     {t:"`fetch` uploads your commits and `pull` downloads them", why:"To upload commits, you use `push`. `fetch` and `pull` both download."},
+     {t:"`pull` only works on GitHub Desktop", why:"`git pull` is a standard Git command, so you can also use it without GitHub Desktop."}
    ]},
    {id:"t2u7-q35", lesson:"t2u7-l9", level:3, q:"Amara’s push was rejected, so she ran `git pull` and then `git push`. On GitHub’s commit list, which commit now appears that neither she nor Kenji wrote a message for?", options:[
-     {t:"A merge commit, “Merge branch 'main' of …”", ok:true, why:"Her pull joined Kenji’s commit and hers with a merge commit, and Git wrote its message. Her push sent it to GitHub."},
-     {t:"A commit called “Rejected push”", why:"A rejected push doesn’t create anything. Nothing was sent."},
-     {t:"A copy of every commit, made by GitHub", why:"GitHub stores the commits it receives. It doesn’t copy them."},
-     {t:"None: a pull never makes a commit", why:"A pull makes a merge commit when both sides had new commits, as here."}
+     {t:"A merge commit, “Merge branch 'main' of …”", ok:true, why:"When Amara pulled, Git joined Kenji’s commit and hers with a merge commit and wrote the message itself. Her push then sent it to GitHub."},
+     {t:"A commit called “Rejected push”", why:"When a push is rejected, nothing is sent, so no commit is made."},
+     {t:"A copy of every commit, made by GitHub", why:"GitHub stores the commits it receives. It doesn’t make copies of them."},
+     {t:"None: a pull never makes a commit", why:"If both sides have new commits, as here, a pull makes a merge commit."}
    ]},
    {id:"t2u7-q38", lesson:"t2u7-l9", level:3, q:"Tomás made 5 commits to his Pages site on his laptop, previewing each locally, but the live site hasn’t changed. What did he most likely forget?", options:[
-     {t:"`git push`: commits stay on his laptop until he pushes them", ok:true, why:"Pages only sees commits that reach the publishing branch on GitHub."},
-     {t:"To turn Pages off and on again", why:"Pages is set up; it just hasn’t received any new commits."},
-     {t:"To delete the old site first", why:"Each deploy replaces the site; nothing needs deleting."},
-     {t:"To make the commits on GitHub’s website instead of on his laptop", why:"Pushed commits deploy exactly like website commits."}
+     {t:"`git push`: commits stay on his laptop until he pushes them", ok:true, why:"Pages only sees commits once they’re on the publishing branch on GitHub."},
+     {t:"To turn Pages off and on again", why:"Pages is set up and working. It just hasn’t received any new commits."},
+     {t:"To delete the old site first", why:"Every deploy replaces the old site, so Tomás doesn’t have to delete anything."},
+     {t:"To make the commits on GitHub’s website instead of on his laptop", why:"Commits from his laptop are deployed in the same way as commits from the website, once GitHub has them."}
    ]},
    {id:"t2u7-q40", lesson:"t2u7-l9", level:3, q:"Kenji’s `git pull` stops with “You have divergent branches and need to specify how to reconcile them.” What’s going on, and what’s a simple fix?", options:[
-     {t:"Both sides have new commits; tell Git to merge them", ok:true, why:"Git wants to know how to combine diverged histories. Setting `git config --global pull.rebase false` makes pulls merge them, the simplest choice for beginners."},
-     {t:"His repository is corrupted and must be cloned again", why:"Nothing is broken; Git is asking a question."},
-     {t:"He must `git push --force` first", why:"That would overwrite the remote’s commits."},
-     {t:"His internet connection dropped", why:"The fetch worked; the message is about combining histories."}
+     {t:"Both sides have new commits; tell Git to merge them", ok:true, why:"Git wants to know how to combine two histories that have grown apart. After `git config --global pull.rebase false`, a pull merges them. For beginners, that’s the simplest choice."},
+     {t:"His repository is corrupted and must be cloned again", why:"Nothing is broken. Git is only asking Kenji a question."},
+     {t:"He must `git push --force` first", why:"A forced push would overwrite the commits on GitHub."},
+     {t:"His internet connection dropped", why:"Git did download the new commits, so the connection was fine. The message is about combining the two histories."}
    ]},
    {id:"t2u7-q58", lesson:"t2u7-l9", level:1, q:"Kofi’s `git status` says: “Your branch is ahead of 'origin/main' by 3 commits.” What does it mean?", options:[
-     {t:"He has 3 commits that GitHub doesn’t have yet", ok:true, why:"“Ahead” means local commits waiting to be pushed. `git push` sends them."},
-     {t:"GitHub has 3 commits that he doesn’t have on his laptop yet", why:"That would be “behind”. Then he would pull."},
-     {t:"His branch has 3 merge conflicts", why:"Conflicts show as “both modified”. “Ahead” counts commits."},
-     {t:"He has 3 files that are staged", why:"Staged files are listed under “Changes to be committed”, not counted as “ahead”."}
+     {t:"He has 3 commits that GitHub doesn’t have yet", ok:true, why:"“Ahead” means that Kofi has commits waiting on his computer. He can send them with `git push`."},
+     {t:"GitHub has 3 commits that he doesn’t have on his laptop yet", why:"In that case, Git would say “behind”, and Kofi would pull."},
+     {t:"His branch has 3 merge conflicts", why:"Files with conflicts are listed as “both modified”. “Ahead” counts commits."},
+     {t:"He has 3 files that are staged", why:"You’ll find staged files under “Changes to be committed”. They don’t count as “ahead”."}
    ]},
    {id:"t2u7-q59", lesson:"t2u7-l9", level:3, q:"Kenji pushed a commit a minute ago. Amara runs `git status` without fetching, and it says “Your branch is up to date with 'origin/main'”. Why?", options:[
-     {t:"`git status` compares with what Git last fetched, not with GitHub right now", ok:true, why:"Her repository doesn’t know about Kenji’s push until she runs `git fetch` or `git pull`."},
-     {t:"Kenji’s push failed", why:"Not necessarily. Her `git status` can’t tell, because it doesn’t contact GitHub."},
-     {t:"Git ignores commits made by other people", why:"A pull brings everyone’s commits. She just hasn’t fetched them yet."},
-     {t:"Her copy updates itself every few minutes", why:"Git never updates by itself. Nothing moves until she fetches or pulls."}
+     {t:"`git status` compares with what Git last fetched, not with GitHub right now", ok:true, why:"Amara’s repository doesn’t know about Kenji’s push until she runs `git fetch` or `git pull`."},
+     {t:"Kenji’s push failed", why:"We can’t tell from this message. `git status` doesn’t contact GitHub, so it wouldn’t know."},
+     {t:"Git ignores commits made by other people", why:"When Amara pulls, she gets everyone’s commits. She just hasn’t fetched these yet."},
+     {t:"Her copy updates itself every few minutes", why:"Git never updates by itself. Nothing moves until Amara fetches or pulls."}
    ]},
    /* ---- Lesson 9 · Pull requests, reviews and issues ---- */
    {id:"t2u7-q41", lesson:"t2u7-l5", level:1, q:"What is a pull request?", options:[
-     {t:"A request to merge one branch into another", ok:true, why:"On GitHub, it proposes merging the commits on one branch into another, with a page where people can discuss and review it first."},
-     {t:"The `git pull` command, run on GitHub’s servers", why:"Despite the name, a PR isn’t a pull; it asks the owner to merge your work."},
-     {t:"A request to download a repository", why:"That’s cloning."},
-     {t:"A bug report", why:"That’s an issue. A PR contains changes."}
+     {t:"A request to merge one branch into another", ok:true, why:"On GitHub, you propose to merge the commits from one branch into another. The pull request has its own page, where people can discuss and review the work first."},
+     {t:"The `git pull` command, run on GitHub’s servers", why:"The name is a little confusing. With a PR, you ask the owner to merge your work."},
+     {t:"A request to download a repository", why:"If you want to download a repository, you clone it."},
+     {t:"A bug report", why:"You report a bug in an issue. A PR contains changes."}
    ]},
    {id:"t2u7-q42", lesson:"t2u7-l5", level:2, q:"When do you need a fork rather than just a branch?", options:[
-     {t:"When you can’t push to the repository", ok:true, why:"To contribute to a repository you don’t have permission to push to, you fork it. Your fork is a copy you can push to. Then you open a pull request to the original."},
-     {t:"Whenever you start work on any new feature", why:"In a repository you can push to, a branch is enough."},
-     {t:"When you want to work offline", why:"A clone handles offline work; forks are on GitHub."},
-     {t:"When you want to delete a repository", why:"Forking has nothing to do with deleting."}
+     {t:"When you can’t push to the repository", ok:true, why:"If you want to contribute but don’t have permission to push, you fork the repository. You can push to your own copy and then open a pull request to the original."},
+     {t:"Whenever you start work on any new feature", why:"If you’re allowed to push to the repository, a branch is enough."},
+     {t:"When you want to work offline", why:"To work offline, you need a clone. Forks are on GitHub."},
+     {t:"When you want to delete a repository", why:"A fork is a copy, so it won’t help you delete anything."}
    ]},
    {id:"t2u7-q43", lesson:"t2u7-l5", level:2, q:"A PR description says `Fixes #8`. What happens when the PR is merged into the default branch?", options:[
-     {t:"Issue 8 is closed automatically", ok:true, why:"Closing keywords link the PR to the issue and close it on merge."},
-     {t:"Commit number 8 is reverted", why:"`#8` refers to issue or PR number 8, not a commit."},
-     {t:"Eight files are fixed", why:"It’s a reference to issue 8, not a count."},
-     {t:"Nothing; it’s just a comment for people to read", why:"GitHub recognizes closing keywords such as “Fixes”."}
+     {t:"Issue 8 is closed automatically", ok:true, why:"“Fixes” is a closing keyword. It links the PR to the issue and closes the issue when you merge."},
+     {t:"Commit number 8 is reverted", why:"On GitHub, `#8` means issue or PR number 8. It doesn’t refer to a commit."},
+     {t:"Eight files are fixed", why:"The 8 is the number of an issue. It doesn’t count anything."},
+     {t:"Nothing; it’s just a comment for people to read", why:"People can read it, but GitHub reads it too. It recognizes closing keywords such as “Fixes”."}
    ]},
    {id:"t2u7-q46", lesson:"t2u7-l5", level:3, q:"A reviewer writes on Priya’s PR: “This is wrong.” Which rewrite would be most helpful?", options:[
-     {t:"“The link says `Events.html` but the file is `events.html`, so it gives a 404. Could you fix the E?”", ok:true, why:"It names the line, says why it matters, and suggests a fix, kindly."},
-     {t:"“This is very wrong, and I think it needs a lot more work before anyone can merge it.”", why:"It adds words but no help: it still doesn’t say what is wrong or why."},
-     {t:"“Did you even test this before you opened the pull request? Please be more careful.”", why:"Unkind and unspecific. Reviews are about the change, not the person."},
-     {t:"Approve it without comment, and fix the problem later yourself", why:"The problem would go live, and Priya wouldn’t learn what was wrong."}
+     {t:"“The link says `Events.html` but the file is `events.html`, so it gives a 404. Could you fix the E?”", ok:true, why:"This comment names the line, says why it matters and suggests a fix, and it’s kind."},
+     {t:"“This is very wrong, and I think it needs a lot more work before anyone can merge it.”", why:"There are more words now, but they don’t help Priya. She still doesn’t know what’s wrong or why."},
+     {t:"“Did you even test this before you opened the pull request? Please be more careful.”", why:"This comment is unkind, and it doesn’t say what’s wrong. A review should be about the change, not the person."},
+     {t:"Approve it without comment, and fix the problem later yourself", why:"The problem would go live, and Priya wouldn’t find out what was wrong."}
    ]},
    {id:"t2u7-q49", lesson:"t2u7-l5", level:2, q:"Mei opens an issue about a broken link. Which detail helps the maintainer most?", options:[
-     {t:"The steps to see the problem: “Open the home page on a phone and tap Events”", ok:true, why:"Steps let someone else see the bug for themselves, which is the fastest way to fix it."},
-     {t:"A note that the problem is very urgent", why:"Urgency doesn’t help anyone find the problem. Steps, expected and actual results do."},
-     {t:"A screenshot of a page that works correctly", why:"A screenshot helps when it shows the problem, such as the error page."},
-     {t:"Her guess at which file is wrong, without saying what she did", why:"A guess can help, but without steps the maintainer can’t check it."}
+     {t:"The steps to see the problem: “Open the home page on a phone and tap Events”", ok:true, why:"With these steps, other people can see the bug for themselves, and then it’s much faster to fix."},
+     {t:"A note that the problem is very urgent", why:"The maintainer can’t find the problem with a note like this. It helps more to know the steps, what Mei expected and what happened."},
+     {t:"A screenshot of a page that works correctly", why:"A screenshot is useful when it shows the problem, such as the error page."},
+     {t:"Her guess at which file is wrong, without saying what she did", why:"A guess can help, but the maintainer can’t check it without knowing the steps."}
    ]},
    {id:"t2u7-q60", lesson:"t2u7-l5", level:2, q:"A merged pull request broke the site’s menu. What does the **Revert** button on that pull request do?", options:[
-     {t:"It opens a new pull request that undoes the merge", ok:true, why:"Like `git revert`, it adds an undoing change and keeps the history."},
-     {t:"It deletes the merged commits from the history", why:"Nothing is deleted. The undo is a new change on top."},
-     {t:"It reopens the old pull request", why:"Revert makes a new pull request. The old one stays merged."},
-     {t:"It changes the live site back at once, with no review needed", why:"The revert is a pull request, so it can be checked before you merge it."}
+     {t:"It opens a new pull request that undoes the merge", ok:true, why:"Like `git revert`, the button adds a change that undoes the old one, and the history stays as it is."},
+     {t:"It deletes the merged commits from the history", why:"GitHub doesn’t delete anything here. It adds a new change on top that undoes the merge."},
+     {t:"It reopens the old pull request", why:"The old pull request stays merged. For the undo, GitHub makes a new one."},
+     {t:"It changes the live site back at once, with no review needed", why:"The undo is a pull request too, so people can check it before you merge it."}
    ]},
    /* ---- Lesson 10 · Keeping a repository clean and safe ---- */
    {id:"t2u7-q44", lesson:"t2u7-l10", level:3, q:"Ana committed `.env` with an API key last month, and only now adds `.env` to `.gitignore`. Is the key now protected?", options:[
-     {t:"No: it’s still in the history", ok:true, why:"`.gitignore` doesn’t affect already-tracked files, and the key is in the history. She must revoke the key, then `git rm --cached .env` and commit. Revocation stops misuse; untracking stops future commits of the file."},
-     {t:"Yes: ignoring the file removes it from history", why:"Ignoring never changes history. It doesn’t even stop tracking an already-tracked file."},
-     {t:"Yes, as long as the repository is private", why:"Anyone with access, and any clone, still has the key. It should be changed."},
-     {t:"No, but deleting the repository’s README fixes it", why:"The README is unrelated."}
+     {t:"No: it’s still in the history", ok:true, why:"The key is in the history, and `.gitignore` doesn’t affect files that Git already tracks. Ana must revoke the key so that nobody can misuse it. Then she should run `git rm --cached .env` and commit, so the file stays out of future commits."},
+     {t:"Yes: ignoring the file removes it from history", why:"Ignoring a file never changes the history. If Git already tracks the file, it even keeps tracking it."},
+     {t:"Yes, as long as the repository is private", why:"Everyone who has access still has the key, and it’s in every clone too. Ana should change it."},
+     {t:"No, but deleting the repository’s README fixes it", why:"The README has nothing to do with the key."}
    ]},
    {id:"t2u7-q45", lesson:"t2u7-l10", level:2, q:"Which `.gitignore` line ignores a whole folder called `drafts`?", options:[
-     {t:"`drafts/`", ok:true, why:"A trailing slash matches a folder (and everything in it)."},
-     {t:"`#drafts`", why:"`#` starts a comment, so this line does nothing."},
-     {t:"`!drafts`", why:"`!` re-includes a path that an earlier pattern excluded; it doesn’t ignore it."},
-     {t:"`drafts.txt`", why:"That matches a file named `drafts.txt`, not the folder."}
+     {t:"`drafts/`", ok:true, why:"With a slash at the end, the line matches a folder and everything in it."},
+     {t:"`#drafts`", why:"A line that starts with `#` is a comment, so it doesn’t do anything."},
+     {t:"`!drafts`", why:"With `!`, you bring back something that an earlier line excluded. It doesn’t ignore the folder."},
+     {t:"`drafts.txt`", why:"This line matches a file called `drafts.txt`, but not the folder."}
    ]},
    {id:"t2u7-q47", lesson:"t2u7-l10", level:3, q:"Dmitri pushed an access token to his public repository three months ago. Which step **may not be needed at all**?", options:[
-     {t:"Rewriting the history to remove the token", ok:true, why:"GitHub’s guidance: once the token is canceled, it is useless, and that may be enough. Rewriting history is hard and doesn’t reach copies others made."},
-     {t:"Canceling the token and making a new one", why:"This is always needed, and it comes first. After three months in public, assume it was copied."},
-     {t:"Checking the service for use he doesn’t recognize", why:"Needed: someone may have used the token while it was public."},
-     {t:"Removing the token from his files and committing", why:"Needed, so the next commits don’t carry a secret, even an old one."}
+     {t:"Rewriting the history to remove the token", ok:true, why:"According to GitHub’s guidance, a canceled token is useless, and that may be enough. It’s hard to rewrite the history, and you can’t change the copies that other people have made."},
+     {t:"Canceling the token and making a new one", why:"Dmitri always needs this step, and it comes first. After three months in public, he should assume that someone copied the token."},
+     {t:"Checking the service for use he doesn’t recognize", why:"He does need to check this, because someone may have used the token while it was public."},
+     {t:"Removing the token from his files and committing", why:"He does need this step, so that his next commits don’t contain a secret, even an old one."}
    ]},
    {id:"t2u7-q48", lesson:"t2u7-l10", level:2, q:"Hana wants anyone to reuse her game’s code freely, as long as they keep her name in the copyright notice. What should she add to her public repository?", options:[
-     {t:"A `LICENSE` file with a permissive license, such as MIT", ok:true, why:"The MIT license allows almost any reuse, as long as the copyright notice is kept. Without a license, normal copyright applies."},
-     {t:"Nothing: public repositories may be reused by anyone", why:"Public means visible. Without a license, others may view and fork it on GitHub, but not reuse the code."},
+     {t:"A `LICENSE` file with a permissive license, such as MIT", ok:true, why:"With the MIT license, people can reuse the code in almost any way, as long as they keep the copyright notice. Without a license, normal copyright applies."},
+     {t:"Nothing: public repositories may be reused by anyone", why:"“Public” only means that people can see the code. Without a license, they may view and fork it on GitHub, but they may not reuse it."},
      {t:"A `.gitignore` file that lists her code files", why:"`.gitignore` tells Git which files to leave out. It says nothing about who may reuse the code."},
-     {t:"Make the repository private", why:"That would stop others from seeing the code at all, the opposite of what she wants."}
+     {t:"Make the repository private", why:"Then other people couldn’t see the code at all, and Hana wants the opposite."}
    ]},
    {id:"t2u7-q50", lesson:"t2u7-l10", level:2, q:"Which file is best listed in `.gitignore`?", options:[
-     {t:"`Thumbs.db`, made automatically by Windows", ok:true, why:"Operating-system clutter means nothing to the project and changes constantly."},
-     {t:"`index.html`", why:"Your site’s home page belongs in the repository."},
-     {t:"`.gitignore`", why:"Commit it, so everyone shares the same ignore rules."},
-     {t:"`LICENSE`", why:"The license should be committed so everyone can read it."}
+     {t:"`Thumbs.db`, made automatically by Windows", ok:true, why:"Windows makes this file for itself and changes it constantly. Your project doesn’t need it."},
+     {t:"`index.html`", why:"This is your site’s home page, so it belongs in the repository."},
+     {t:"`.gitignore`", why:"Commit this file, so that everyone has the same ignore rules."},
+     {t:"`LICENSE`", why:"Commit the license, so that everyone can read it."}
    ]},
    {id:"t2u7-q61", lesson:"t2u7-l10", level:2, q:"Kenji keeps a real API key in `.env`, which is listed in `.gitignore`. Why does he also commit a file called `.env.example`?", options:[
-     {t:"It shows which settings others need, with made-up values", ok:true, why:"Teammates copy it to their own `.env` and add their own keys. No real secret is ever committed."},
-     {t:"It is a backup copy of the real key, in case he ever loses `.env`", why:"Then the real key would be in the repository. The example must hold made-up values only."},
-     {t:"Git needs it before `.gitignore` works", why:"`.gitignore` works on its own. The example file is for people."},
-     {t:"It hides `.env` from GitHub’s push protection", why:"It hides nothing. It is a harmless example file."}
+     {t:"It shows which settings others need, with made-up values", ok:true, why:"Kenji’s teammates copy the file to their own `.env` and add their own keys. That way, nobody ever commits a real secret."},
+     {t:"It is a backup copy of the real key, in case he ever loses `.env`", why:"If it were a copy of the real key, the key would be in the repository. The example file must have only made-up values."},
+     {t:"Git needs it before `.gitignore` works", why:"`.gitignore` works without it. The example file is for people to read."},
+     {t:"It hides `.env` from GitHub’s push protection", why:"The file doesn’t hide anything. It’s only a harmless example."}
    ]}
   ]
 });

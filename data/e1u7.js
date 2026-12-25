@@ -70,53 +70,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u7-l1-x1", type:"sort", q:"Each sentence comes from a student’s writing about a course. Does it belong to a **感想文** (impressions essay) or a **レポート** (report)?", buckets:["感想文","レポート"], items:[
-      {t:"この本を読んで、とても感動しました。", b:0, why:"A personal feeling (感動しました) in です・ます style: typical of an impressions essay."},
-      {t:"本レポートでは、大学生の睡眠時間と成績の関係を検討する。", b:1, why:"States what the report will examine, in である style, with 本レポートでは."},
-      {t:"私もこれから気をつけたいと思う。", b:0, why:"A personal resolution (～たいと思う). It tells the reader about the writer’s plans, not about the topic."},
-      {t:"調査の結果、回答者の約6割が朝食をとっていなかった。", b:1, why:"Reports a finding with a number: evidence, as in a 報告型 report."},
-      {t:"以上の点から、この制度には改善の余地があるといえる。", b:1, why:"Draws a conclusion from the points already made (以上の点から), with the report ending ～といえる."},
-      {t:"先生の話がおもしろくて、あっという間の90分でした。", b:0, why:"An impression of the class, in conversational です・ます style. Fine on a reaction sheet, not in a report."}
+      {t:"この本を読んで、とても感動しました。", b:0, why:"The writer says the book moved them (感動しました), in です・ます style. A personal feeling like this is typical of an impressions essay."},
+      {t:"本レポートでは、大学生の睡眠時間と成績の関係を検討する。", b:1, why:"本レポートでは announces what the report will examine, and the sentence is in である style. Both are typical of a report."},
+      {t:"私もこれから気をつけたいと思う。", b:0, why:"The writer makes a personal resolution with ～たいと思う. We learn about the writer’s plans, but nothing about the topic."},
+      {t:"調査の結果、回答者の約6割が朝食をとっていなかった。", b:1, why:"The sentence reports a finding with a number (約6割). That’s evidence, which you’d expect in a 報告型 report."},
+      {t:"以上の点から、この制度には改善の余地があるといえる。", b:1, why:"以上の点から draws a conclusion from the points already made, and ～といえる is a typical report ending."},
+      {t:"先生の話がおもしろくて、あっという間の90分でした。", b:0, why:"The writer gives an impression of the class in conversational です・ます style. That’s fine on a reaction sheet, but not in a report."}
     ]},
     {id:"e1u7-l1-x2", type:"match", q:"Match each task verb to what it asks you to do.", pairs:[
-      ["説明する","Explain accurately how or why something is","説明 is about understanding: clear, accurate explanation with sources, not your opinion."],
-      ["論じる","Take a position and argue for it","論じる means building an argument. A report that only lists facts doesn’t answer “論じなさい”."],
-      ["要約する","Shorten a text, keeping its main points","要約 keeps the author’s main points in fewer words; your own opinion is usually not added."],
-      ["比較する","Show similarities and differences","比較 means comparing; the best comparisons also say what the differences mean."],
-      ["考察する","Examine and interpret what facts or results mean","考察 is interpretation: why the results came out this way, what they suggest, what their limits are."]
+      ["説明する","Explain accurately how or why something is","説明する asks you to help the reader understand. Explain clearly and accurately, using sources, and leave out your opinion."],
+      ["論じる","Take a position and argue for it","論じる means building an argument. If a report only lists facts, it doesn’t answer “論じなさい”."],
+      ["要約する","Shorten a text, keeping its main points","When you write a 要約, you keep the author’s main points in fewer words. You usually don’t add your own opinion."],
+      ["比較する","Show similarities and differences","比較 means comparing. The best comparisons also say what the differences mean."],
+      ["考察する","Examine and interpret what facts or results mean","In the 考察, you interpret your results: why they came out this way, what they suggest and what their limits are."]
     ]},
     {id:"e1u7-l1-x3", type:"sort", q:"Which kind of report does each task most likely ask for?", buckets:["説明型","論証型","報告型"], items:[
-      {t:"「ジェンダー」という概念について、教科書の内容をもとに説明しなさい。", b:0, why:"説明しなさい, based on the textbook: explain the concept accurately."},
-      {t:"大学の授業をすべてオンラインにすることの是非を論じなさい。", b:1, why:"是非を論じなさい asks you to argue whether something is right or not: a position with support."},
-      {t:"実験の目的、方法、結果を報告し、結果について考察しなさい。", b:2, why:"A lab report: report what you did and found, then interpret it."},
-      {t:"博物館を見学し、展示の内容と気づいた点を報告しなさい。", b:2, why:"A report on a visit (見学): what you saw and noticed, presented in order."},
-      {t:"少子化の主な原因を三つ挙げ、それぞれ説明しなさい。", b:0, why:"List three causes and explain each: an explanatory task. You may still compare them, but the main job is explaining."},
-      {t:"地方の公共交通を維持すべきかについて、あなたの考えを論じなさい。", b:1, why:"～すべきか plus あなたの考えを論じなさい: a clear argumentative task."}
+      {t:"「ジェンダー」という概念について、教科書の内容をもとに説明しなさい。", b:0, why:"説明しなさい asks you to explain the concept accurately, and the task tells you to base it on the textbook."},
+      {t:"大学の授業をすべてオンラインにすることの是非を論じなさい。", b:1, why:"是非を論じなさい asks whether something is right or not. You have to take a position and support it."},
+      {t:"実験の目的、方法、結果を報告し、結果について考察しなさい。", b:2, why:"This is a lab report. You report what you did and found, and then you interpret it."},
+      {t:"博物館を見学し、展示の内容と気づいた点を報告しなさい。", b:2, why:"The task asks for a report on a visit (見学), so you present what you saw and noticed in order."},
+      {t:"少子化の主な原因を三つ挙げ、それぞれ説明しなさい。", b:0, why:"You list three causes and explain each one, so this is an explanatory task. You may still compare them, but the main job is explaining."},
+      {t:"地方の公共交通を維持すべきかについて、あなたの考えを論じなさい。", b:1, why:"Both ～すべきか and あなたの考えを論じなさい ask for your position, so this is clearly an argumentative task."}
     ]},
     {id:"e1u7-l1-x4", type:"mcq", q:"Kaito, a first-year student in information engineering, has chosen 「大学生とアルバイト」 as the topic for a 2,000-character report. Which is the best **問い**?", options:[
-      {t:"アルバイトについて", why:"This is a topic or a title, not a question. It doesn’t tell the reader (or Kaito) what he will find out."},
-      {t:"アルバイトは楽しいか", why:"“Is part-time work fun?” depends on personal feelings and can’t be answered with evidence in a report."},
-      {t:"週20時間を超えるアルバイトは、大学生の学業成績と関係があるのか", ok:true, why:"It is narrow, answerable with published surveys or studies, and open enough to need thinking about what the evidence shows."},
-      {t:"世界の若者の労働はどのように変化してきたか", why:"A real question, but far too broad for 2,000 characters: it would need a book."}
+      {t:"アルバイトについて", why:"アルバイトについて is a topic or a title, not a question. It doesn’t tell the reader (or Kaito) what he will find out."},
+      {t:"アルバイトは楽しいか", why:"The answer to “Is part-time work fun?” depends on personal feelings, so a report can’t answer it with evidence."},
+      {t:"週20時間を超えるアルバイトは、大学生の学業成績と関係があるのか", ok:true, why:"The question is narrow, and Kaito can answer it with published surveys or studies. It’s also open enough that he has to think about what the evidence shows."},
+      {t:"世界の若者の労働はどのように変化してきたか", why:"This is a real question, but it’s far too broad for 2,000 characters. Kaito would need a whole book to answer it."}
     ]},
     {id:"e1u7-l1-x5", type:"mcq", q:"Which sentence states a **主張** (claim) clearly, in a form suitable for a report?", options:[
-      {t:"本レポートでは、大学の授業開始時刻を遅らせるべきだと主張する。", ok:true, why:"A clear position, announced with 本レポートでは and the plain form 主張する. The reader knows what the report will argue."},
-      {t:"授業開始時刻については、いろいろな意見があると思う。", why:"No position, and ～と思う sounds like a private feeling. The reader still doesn’t know what the report argues."},
-      {t:"私は朝が苦手なので、授業はもっと遅く始まってほしい。", why:"A personal wish (～てほしい) based on the writer’s own habits, not a claim that evidence could support."},
-      {t:"授業開始時刻について調べてみた。", why:"This describes an activity, not a claim, and ～てみた is conversational. What did the writer find, and what do they argue?"}
+      {t:"本レポートでは、大学の授業開始時刻を遅らせるべきだと主張する。", ok:true, why:"The writer takes a clear position and announces it with 本レポートでは and the plain form 主張する. The reader knows what the report will argue."},
+      {t:"授業開始時刻については、いろいろな意見があると思う。", why:"The sentence takes no position, and ～と思う sounds like a private feeling. The reader still doesn’t know what the report argues."},
+      {t:"私は朝が苦手なので、授業はもっと遅く始まってほしい。", why:"～てほしい expresses a personal wish, and it’s based on the writer’s own habits. Evidence couldn’t support it the way it supports a claim."},
+      {t:"授業開始時刻について調べてみた。", why:"The writer describes an activity here instead of making a claim, and ～てみた is conversational. What did the writer find, and what do they argue?"}
     ]},
     {id:"e1u7-l1-x6", type:"spot", q:"Kim wrote the opening of a report. Tap each sentence that **doesn’t belong in a report** as written. Some sentences are fine.", ask:"doesn’t belong", parts:[
       "　",
-      {t:"近年、大学生の生活費に占めるアルバイト収入の割合が高まっているといわれる。", flag:false, why:"Neutral background in である style. (In the final report it would need a source.)"},
-      {t:"私も週に4日バイトをしていて、正直かなり疲れる。", flag:true, why:"Personal experience and feelings (正直, かなり疲れる), plus バイト, the clipped spoken form of アルバイト. One person’s tiredness is not evidence about students in general."},
-      {t:"そこで本レポートでは、アルバイトの時間と学業成績の関係を検討する。", flag:false, why:"States the aim clearly with 本レポートでは and 検討する: exactly what an introduction needs."},
-      {t:"アルバイトはやっぱり良くないと思う。", flag:true, why:"やっぱり is spoken, ～と思う is personal, and it announces a verdict before any evidence."},
-      {t:"まず先行研究を整理し、次に公開されている調査結果を分析する。", flag:false, why:"Previews the structure with まず…次に…, a standard move in a report introduction."}
+      {t:"近年、大学生の生活費に占めるアルバイト収入の割合が高まっているといわれる。", flag:false, why:"This sentence gives neutral background in である style, so it can stay. (In the final report it would need a source.)"},
+      {t:"私も週に4日バイトをしていて、正直かなり疲れる。", flag:true, why:"Kim describes personal experience and feelings (正直, かなり疲れる) and uses バイト, the short spoken form of アルバイト. One person’s tiredness isn’t evidence about students in general."},
+      {t:"そこで本レポートでは、アルバイトの時間と学業成績の関係を検討する。", flag:false, why:"An introduction needs a clear aim, and Kim states it here with 本レポートでは and 検討する."},
+      {t:"アルバイトはやっぱり良くないと思う。", flag:true, why:"やっぱり is spoken language and ～と思う is personal. Kim also gives a verdict before showing any evidence."},
+      {t:"まず先行研究を整理し、次に公開されている調査結果を分析する。", flag:false, why:"With まず…次に…, Kim tells the reader how the report is organized. Many report introductions do this."}
     ]},
     {id:"e1u7-l1-x7", type:"mcq", q:"A task says 「2000字以内」. Which draft is a problem?", options:[
-      {t:"A draft of 2,150 characters", ok:true, why:"以内 means “within”: 2,000 is the maximum, so 2,150 breaks the condition. Cut it before submitting."},
-      {t:"A draft of 1,950 characters", why:"Within the limit and close to it: a safe length."},
-      {t:"A draft of exactly 2,000 characters", why:"以内 includes the number itself, so exactly 2,000 is allowed."},
-      {t:"A draft of 1,880 characters", why:"Within the limit. Teachers expect you to use most of the space, and 1,880 does."}
+      {t:"A draft of 2,150 characters", ok:true, why:"以内 means “within”, so 2,000 is the maximum and 2,150 characters is too long. The draft has to be cut before it’s submitted."},
+      {t:"A draft of 1,950 characters", why:"1,950 characters is within the limit and close to it, so this length is safe."},
+      {t:"A draft of exactly 2,000 characters", why:"以内 includes the number itself, so a draft of 2,000 characters is still allowed."},
+      {t:"A draft of 1,880 characters", why:"1,880 characters is within the limit. Teachers expect you to use most of the space, and this draft does."}
     ]}
    ],
    apply:{
@@ -201,53 +201,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u7-l2-x1", type:"order", q:"Put these sentences into the usual order for a report’s はじめに.", items:[
-      {t:"近年、大学生のアルバイト時間が長くなっているといわれる。", why:"Background (背景) comes first: why the topic matters now."},
-      {t:"では、長時間のアルバイトは学業にどのような影響を与えるのだろうか。", why:"The question (問い) follows from the background; では signals the turn to the question."},
-      {t:"本レポートの目的は、アルバイト時間と学業成績の関係を明らかにすることである。", why:"The aim (目的) says what the report will do about the question."},
-      {t:"以下、第2節で先行研究を整理し、第3節で調査データを分析する。", why:"The preview of the structure (構成の予告) usually ends the introduction, leading into section 2."}
+      {t:"近年、大学生のアルバイト時間が長くなっているといわれる。", why:"The background (背景) comes first, because it shows the reader why the topic matters now."},
+      {t:"では、長時間のアルバイトは学業にどのような影響を与えるのだろうか。", why:"The question (問い) follows from the background. The word では signals that the writer is turning to the question."},
+      {t:"本レポートの目的は、アルバイト時間と学業成績の関係を明らかにすることである。", why:"After the question comes the aim (目的), which says what the report will do about it."},
+      {t:"以下、第2節で先行研究を整理し、第3節で調査データを分析する。", why:"The preview of the structure (構成の予告) usually ends the introduction and leads into section 2."}
     ]},
     {id:"e1u7-l2-x2", type:"match", q:"Match each stock phrase to the job it does in a report.", pairs:[
-      ["近年、～が注目されている。","Gives the background","近年 (in recent years) and 注目されている set the scene: why the topic matters now."],
-      ["本レポートの目的は、～を明らかにすることである。","States the aim","目的は…ことである is the standard frame for the aim."],
-      ["以下、まず～を整理し、次に～を検討する。","Previews the structure","以下 (below) plus まず…次に… tells the reader the order of what follows."],
-      ["以上、本レポートでは～について検討した。","Sums up at the end","以上 (the above) looks back over the whole report: a typical first sentence of おわりに."],
-      ["今後の課題として、～が挙げられる。","Names what remains to be done","今後の課題 (future issues) admits limits and points to further work, usually near the end."]
+      ["近年、～が注目されている。","Gives the background","近年 means “in recent years”. Together with 注目されている, it shows the reader why the topic matters now."],
+      ["本レポートの目的は、～を明らかにすることである。","States the aim","When you state the aim of a report, 目的は…ことである is the standard sentence frame."],
+      ["以下、まず～を整理し、次に～を検討する。","Previews the structure","以下 means “below”, and まず…次に… tells the reader the order of what follows."],
+      ["以上、本レポートでは～について検討した。","Sums up at the end","以上 means “the above”, so the sentence looks back over the whole report. It’s a typical first sentence of おわりに."],
+      ["今後の課題として、～が挙げられる。","Names what remains to be done","今後の課題 means “future issues”. Writers use it, usually near the end, to admit limits and point to further work."]
     ]},
     {id:"e1u7-l2-x3", type:"mcq", q:"These are the supporting sentences of a paragraph: 「図書館の利用者数は、開館時間を延長してからの2年間で約1.5倍に増えた。また、夜間の利用者の多くは、日中に授業やアルバイトがある学生であった。」 Which is the best **中心文** to start the paragraph?", options:[
-      {t:"開館時間の延長は、図書館の利用を促したと考えられる。", ok:true, why:"States the point that both supporting sentences prove (more users, and evening users who couldn’t come by day), with a suitable cautious ending."},
-      {t:"図書館は大学にとって大切な場所である。", why:"True, but far too general: it doesn’t tell the reader what this paragraph shows."},
-      {t:"夜の図書館は静かで、とても勉強しやすい。", why:"A personal impression, and off the point: the evidence is about numbers of users, not quietness."},
-      {t:"次に、図書館の歴史について述べる。", why:"This announces a different topic. The supporting sentences are not about history."}
+      {t:"開館時間の延長は、図書館の利用を促したと考えられる。", ok:true, why:"Both supporting sentences prove this point: there are more users, and many evening users couldn’t come by day. The cautious ending (と考えられる) also suits a report."},
+      {t:"図書館は大学にとって大切な場所である。", why:"It’s true that a library is important to a university, but that’s far too general. The reader can’t tell what this paragraph will show."},
+      {t:"夜の図書館は静かで、とても勉強しやすい。", why:"This is a personal impression, and it’s off the point. The evidence is about the number of users, not about how quiet the library is."},
+      {t:"次に、図書館の歴史について述べる。", why:"This sentence announces the history of the library, but the supporting sentences aren’t about history."}
     ]},
     {id:"e1u7-l2-x4", type:"spot", q:"Fatima’s paragraph should be about one topic: sleep and academic results. Tap each sentence that **breaks the paragraph’s unity or doesn’t belong in a report**. Some sentences are fine. (These are practice sources.)", ask:"doesn’t belong", parts:[
       "　",
-      {t:"睡眠不足は、学業成績の低下と関係している可能性がある。", flag:false, why:"A clear 中心文 stating the paragraph’s point, with a cautious ending."},
-      {t:"中村（2020）は、平均睡眠時間が6時間未満の学生は試験の得点が低い傾向にあると報告している。", flag:false, why:"Evidence with a citation, directly supporting the point."},
-      {t:"また、学食のメニューが少ないことも学生の不満となっている。", flag:true, why:"A different topic (the cafeteria menu). It belongs in another paragraph, or another report."},
-      {t:"私も徹夜した次の日は全然集中できなかった。", flag:true, why:"Personal experience, plus the spoken 全然. It doesn’t show anything about students in general."},
-      {t:"これらの結果から、睡眠時間の確保が学習を支える一つの条件であるといえる。", flag:false, why:"A closing sentence that draws the evidence together and returns to the point."}
+      {t:"睡眠不足は、学業成績の低下と関係している可能性がある。", flag:false, why:"This is a clear 中心文. It states the point of the paragraph and ends cautiously with 可能性がある."},
+      {t:"中村（2020）は、平均睡眠時間が6時間未満の学生は試験の得点が低い傾向にあると報告している。", flag:false, why:"Fatima gives evidence with a citation here, and it directly supports her point about sleep and results."},
+      {t:"また、学食のメニューが少ないことも学生の不満となっている。", flag:true, why:"The cafeteria menu is a different topic. It belongs in another paragraph, or in another report."},
+      {t:"私も徹夜した次の日は全然集中できなかった。", flag:true, why:"Fatima describes her own experience and uses the spoken word 全然. Her one bad day doesn’t show anything about students in general."},
+      {t:"これらの結果から、睡眠時間の確保が学習を支える一つの条件であるといえる。", flag:false, why:"This closing sentence draws the evidence together and returns to the point of the paragraph."}
     ]},
     {id:"e1u7-l2-x5", type:"sort", q:"Which part of a report does each sentence most likely come from?", buckets:["序論","本論","結論"], items:[
-      {t:"本レポートの目的は、地方の公共交通の課題を整理することである。", b:0, why:"States the aim: an introduction job."},
-      {t:"第一に、利用者数の減少により、運賃収入が減っている。", b:1, why:"A numbered point with evidence: the body."},
-      {t:"以上、本レポートでは地方の公共交通の課題について検討した。", b:2, why:"以上 + 検討した looks back over the report: conclusion."},
-      {t:"以下、まず現状を確認し、次に二つの自治体の事例を比較する。", b:0, why:"Previews the structure: introduction."},
-      {t:"A市の資料によると、市内を走る路線バスの本数は10年前より減っている。", b:1, why:"Evidence from a source, used to support a point: the body. (A real report would give the exact document and year.)"},
-      {t:"今後の課題として、利用者への聞き取り調査が挙げられる。", b:2, why:"Remaining issues come at the end, in the conclusion."}
+      {t:"本レポートの目的は、地方の公共交通の課題を整理することである。", b:0, why:"The sentence states the aim of the report, and that belongs in the introduction."},
+      {t:"第一に、利用者数の減少により、運賃収入が減っている。", b:1, why:"第一に introduces a numbered point, and the sentence backs it up with evidence. You find points like this in the body."},
+      {t:"以上、本レポートでは地方の公共交通の課題について検討した。", b:2, why:"以上 and 検討した look back over the whole report, so this sentence comes from the conclusion."},
+      {t:"以下、まず現状を確認し、次に二つの自治体の事例を比較する。", b:0, why:"The writer previews the structure with 以下, まず and 次に, which usually happens in the introduction."},
+      {t:"A市の資料によると、市内を走る路線バスの本数は10年前より減っている。", b:1, why:"Evidence from a source that supports a point belongs in the body. (A real report would give the exact document and year.)"},
+      {t:"今後の課題として、利用者への聞き取り調査が挙げられる。", b:2, why:"The writer names an issue that remains for later (今後の課題). This comes at the end, in the conclusion."}
     ]},
     {id:"e1u7-l2-x6", type:"mcq", q:"Hasan types his report the way he writes messages: he presses Enter after every sentence. What should he do instead?", options:[
-      {t:"Press Enter only to end a paragraph, and indent new paragraphs by one character", ok:true, why:"In Japanese reports, a new line means a new paragraph (a new topic), and paragraphs start with 一字下げ."},
-      {t:"Keep the line breaks after every sentence, but add a blank line after each one too", why:"That makes every sentence look like its own paragraph. The reader can no longer see where topics begin and end."},
-      {t:"Remove all line breaks so the report is one block", why:"Then there are no paragraphs at all. Each topic needs its own paragraph."},
-      {t:"Put one half-width space after each 「。」 instead", why:"Japanese text doesn’t use spaces after 「。」. The fix is about paragraphs, not spacing."}
+      {t:"Press Enter only to end a paragraph, and indent new paragraphs by one character", ok:true, why:"In Japanese reports, a new line means a new paragraph about a new topic. Paragraphs start with 一字下げ."},
+      {t:"Keep the line breaks after every sentence, but add a blank line after each one too", why:"Then every sentence would look like its own paragraph, and the reader could no longer see where topics begin and end."},
+      {t:"Remove all line breaks so the report is one block", why:"Then the report would have no paragraphs at all. Each topic needs its own paragraph."},
+      {t:"Put one half-width space after each 「。」 instead", why:"Japanese text doesn’t use spaces after 「。」. Hasan’s problem is with paragraphs, not with spacing."}
     ]},
     {id:"e1u7-l2-x7", type:"order", q:"Put the headings of this short report outline in the usual order.", items:[
-      {t:"1. はじめに", why:"The introduction always comes first: background, question, aim, preview."},
-      {t:"2. 先行研究", why:"What earlier studies found comes before your own analysis, so the reader sees the gap you address."},
-      {t:"3. 調査の方法と結果", why:"Then what you did and what you found."},
-      {t:"4. 考察", why:"Interpretation comes after the results: what they mean for the question."},
-      {t:"5. おわりに", why:"The closing section sums up and names remaining issues."},
-      {t:"参考文献", why:"The reference list comes last, after the text, usually without a section number."}
+      {t:"1. はじめに", why:"The introduction always comes first. It gives the background, the question, the aim and a preview."},
+      {t:"2. 先行研究", why:"Earlier studies come before your own analysis, so that the reader sees which gap you want to fill."},
+      {t:"3. 調査の方法と結果", why:"Once the reader knows the earlier studies, you describe what you did and what you found."},
+      {t:"4. 考察", why:"You can only interpret results after you’ve shown them. In the 考察, you say what they mean for your question."},
+      {t:"5. おわりに", why:"おわりに closes the report. It sums up and names the issues that remain."},
+      {t:"参考文献", why:"The reference list comes last, after the text. It usually has no section number."}
     ]}
    ],
    apply:{
@@ -336,50 +336,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u7-l3-x1", type:"mcq", q:"The original sentence in 山田（2020, p. 8） is: 学生は「正解」を探しすぎている。 Layla wants to quote it word for word inside her sentence. Which version follows the usual conventions?", options:[
-      {t:"山田（2020）は、「学生は『正解』を探しすぎている」（p. 8）と述べている。", ok:true, why:"The quotation is in 「」, the inner 「」 becomes 『』, the final 「。」 is dropped before と, and the page is given."},
-      {t:"山田（2020）は、「学生は「正解」を探しすぎている」（p. 8）と述べている。", why:"Brackets inside brackets of the same kind make it hard to see where the quotation ends. The inner pair becomes 『』."},
-      {t:"山田（2020）は、『学生は「正解」を探しすぎている』（p. 8）と述べている。", why:"『』 is for titles and for quotations inside quotations, not for the outer marks of a quotation."},
-      {t:"山田（2020）は、学生は正解を探しすぎていると述べている。", why:"These are the author’s exact words without quotation marks. Copying wording without 「」 hides that the words are not yours, even with the citation."}
+      {t:"山田（2020）は、「学生は『正解』を探しすぎている」（p. 8）と述べている。", ok:true, why:"Layla puts the quotation in 「」 and changes the inner 「」 to 『』. She also drops the final 「。」 before と and gives the page."},
+      {t:"山田（2020）は、「学生は「正解」を探しすぎている」（p. 8）と述べている。", why:"When the inner and outer brackets are the same, it’s hard to see where the quotation ends. The inner pair becomes 『』."},
+      {t:"山田（2020）は、『学生は「正解」を探しすぎている』（p. 8）と述べている。", why:"『』 is for titles and for quotations inside quotations. The outer marks of a quotation are different."},
+      {t:"山田（2020）は、学生は正解を探しすぎていると述べている。", why:"These are the author’s exact words, but they have no quotation marks. If Layla copies wording without 「」, she hides that the words aren’t hers, even with the citation."}
     ]},
     {id:"e1u7-l3-x2", type:"sort", q:"Is each sentence a **直接引用** (direct) or a **間接引用** (indirect)?", buckets:["直接引用","間接引用"], items:[
-      {t:"佐藤（2019）は、「地域の図書館は、情報の入り口である」（p. 42）と述べている。", b:0, why:"Exact words in 「」 with a page number."},
-      {t:"佐藤（2019）によると、地域の図書館は住民が情報に出会う場所だという。", b:1, why:"The idea in the writer’s words with ～によると…という, no 「」."},
-      {t:"地域の図書館の役割は、近年広がっていると指摘されている（佐藤 2019）。", b:1, why:"An idea reported with 指摘されている and a citation in parentheses, no exact words."},
-      {t:"佐藤（2019）が指摘するように、図書館は住民の学習を支えている。", b:1, why:"～が指摘するように introduces a reported idea, in the writer’s own words."},
-      {t:"佐藤（2019）は図書館を「まちの居間」（p. 45）と呼んでいる。", b:0, why:"A short phrase copied exactly in 「」 with its page: still a direct quotation."}
+      {t:"佐藤（2019）は、「地域の図書館は、情報の入り口である」（p. 42）と述べている。", b:0, why:"The writer copies the exact words in 「」 and gives the page number, so this is a direct quotation."},
+      {t:"佐藤（2019）によると、地域の図書館は住民が情報に出会う場所だという。", b:1, why:"The writer reports the idea in their own words with ～によると…という, and there’s no 「」."},
+      {t:"地域の図書館の役割は、近年広がっていると指摘されている（佐藤 2019）。", b:1, why:"The idea is reported with 指摘されている and a citation in parentheses. No exact words are copied."},
+      {t:"佐藤（2019）が指摘するように、図書館は住民の学習を支えている。", b:1, why:"～が指摘するように introduces an idea from the source, and the writer puts it in their own words."},
+      {t:"佐藤（2019）は図書館を「まちの居間」（p. 45）と呼んでいる。", b:0, why:"「まちの居間」 is only a short phrase, but it’s copied exactly and has its page number. That still makes it a direct quotation."}
     ]},
     {id:"e1u7-l3-x3", type:"match", q:"Match each reporting verb to what it usually tells the reader.", pairs:[
-      ["述べる","The source states something (neutral)","述べる is the neutral default: it reports without judging."],
-      ["指摘する","The source points out a problem or overlooked fact","指摘 suggests something worth noticing, often a problem; the writer treats it as valid."],
-      ["主張する","The source argues for a position others may dispute","主張 marks a claim as a position, keeping some distance."],
-      ["明らかにする","The source has shown something the writer accepts","明らかにした presents a finding as established. Don’t use it for claims you will reject."],
-      ["提唱する","The source proposed a new theory or concept","提唱 is for introducing ideas, terms or models."]
+      ["述べる","The source states something (neutral)","述べる is the neutral choice you can use by default. It reports what the source says without judging it."],
+      ["指摘する","The source points out a problem or overlooked fact","指摘 suggests that something is worth noticing, and often that it’s a problem. The writer treats the point as valid."],
+      ["主張する","The source argues for a position others may dispute","With 主張, you show that the claim is the author’s position, and you keep some distance from it."],
+      ["明らかにする","The source has shown something the writer accepts","明らかにした presents a finding as established. Don’t use it for claims that you’ll reject later."],
+      ["提唱する","The source proposed a new theory or concept","You use 提唱 when somebody introduces a new idea, term or model."]
     ]},
     {id:"e1u7-l3-x4", type:"mcq", q:"Lucía reads a study that noticed a problem other researchers had missed: survey questions were only in Japanese, so many international residents could not answer. Which sentence reports this best?", options:[
-      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと指摘している。", ok:true, why:"指摘している fits a problem that others overlooked, and the sentence is in written style."},
-      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと言っている。", why:"言っている sounds like speech. For written sources, use 述べている or a more precise verb."},
-      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと感じている。", why:"感じている reports a feeling. The study identified a problem; it didn’t describe an emotion."},
-      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと提唱している。", why:"提唱する is for proposing a theory or concept, not for pointing out a problem in a survey."}
+      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと指摘している。", ok:true, why:"指摘している fits here, because the study noticed a problem that others had overlooked. The sentence is also in written style."},
+      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと言っている。", why:"言っている sounds like speech. When you cite a written source, use 述べている or a more precise verb."},
+      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと感じている。", why:"感じている reports a feeling, but the study identified a problem. It didn’t describe an emotion."},
+      {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと提唱している。", why:"提唱する is for proposing a theory or concept. This study pointed out a problem in a survey."}
     ]},
     {id:"e1u7-l3-x5", type:"spot", q:"Aya has read only 田中（2018）. She found the 鈴木（1975） quotation inside 田中’s book. Tap each sentence with a **citing problem**. Some sentences are fine. (These are practice sources.)", ask:"citing problem", parts:[
       "　",
-      {t:"田中（2018）によると、大学生の読書時間は減少傾向にあるという。", flag:false, why:"An indirect quotation with ～によると…という and the source: fine."},
-      {t:"また、本を読まない学生は文章力が低いらしい。", flag:true, why:"らしい is spoken hearsay, and there is no source. Either cite where this comes from, with ～という or ～とされる, or leave it out."},
-      {t:"鈴木（1975）も「読書は思考の土台である」と述べている。", flag:true, why:"孫引き: Aya never read 鈴木（1975）. She should read the original, or show that she found it in 田中（2018）, e.g. （田中 2018: 34 より再引用）."},
-      {t:"一方、佐藤（2021）は、電子書籍やウェブ記事を含めると、学生の読む量はむしろ増えていると指摘している。", flag:false, why:"An indirect quotation with a suitable verb (指摘している) and the source: fine."},
-      {t:"この違いは、「読書」の定義の違いによると考えられる。", flag:false, why:"Aya’s own interpretation, clearly marked by ～と考えられる. 「読書」 is in 「」 to show she is discussing the word itself: fine."}
+      {t:"田中（2018）によると、大学生の読書時間は減少傾向にあるという。", flag:false, why:"Aya quotes indirectly with ～によると…という and names the source, so this sentence is fine."},
+      {t:"また、本を読まない学生は文章力が低いらしい。", flag:true, why:"らしい is spoken hearsay, and Aya gives no source. She should either cite where this comes from, with ～という or ～とされる, or leave it out."},
+      {t:"鈴木（1975）も「読書は思考の土台である」と述べている。", flag:true, why:"This is 孫引き, because Aya never read 鈴木（1975）. She should read the original, or show that she found it in 田中（2018）, e.g. （田中 2018: 34 より再引用）."},
+      {t:"一方、佐藤（2021）は、電子書籍やウェブ記事を含めると、学生の読む量はむしろ増えていると指摘している。", flag:false, why:"This indirect quotation has a suitable verb (指摘している) and names its source, so it’s fine."},
+      {t:"この違いは、「読書」の定義の違いによると考えられる。", flag:false, why:"Aya gives her own interpretation and marks it clearly with ～と考えられる. She puts 「読書」 in 「」 to show that she’s discussing the word itself, so this is fine."}
     ]},
     {id:"e1u7-l3-x6", type:"mcq", q:"Grace wants to quote six lines from a book. What do most Japanese writing guides recommend?", options:[
-      {t:"Set it apart as an indented block, without 「」, with the source", ok:true, why:"A long quotation is easier to read as a block, with blank lines before and after, and the layout itself shows it is quoted."},
-      {t:"Keep it in the paragraph inside 「」, just like a short quotation", why:"Six lines in running text make the paragraph hard to read and blur where the quotation ends. Guides recommend a block for long quotations."},
-      {t:"Put it in 『』 so it stands out", why:"『』 marks titles and quotations inside quotations, not long quotations."},
-      {t:"Rewrite it in your own words but keep it in 「」", why:"「」 means “these are the exact words”. Your own wording must not be in 「」."}
+      {t:"Set it apart as an indented block, without 「」, with the source", ok:true, why:"A long quotation is easier to read as a block with blank lines before and after. The layout itself shows that it’s quoted."},
+      {t:"Keep it in the paragraph inside 「」, just like a short quotation", why:"Six lines in running text make the paragraph hard to read, and it’s unclear where the quotation ends. Guides recommend a block for long quotations."},
+      {t:"Put it in 『』 so it stands out", why:"『』 marks titles and quotations inside quotations. It isn’t used for long quotations."},
+      {t:"Rewrite it in your own words but keep it in 「」", why:"「」 tells the reader “these are the exact words”, so you can’t put your own wording in it."}
     ]},
     {id:"e1u7-l3-x7", type:"mcq", q:"Which statement about 「山田（2020）は～と述べている」 and 「山田（2020）は～と述べた」 is correct?", options:[
-      {t:"Both are grammatical; the ている form is the usual default", ok:true, why:"ている presents the view as standing in the text, and it is the most common default for citing published work. The past form is also correct, often for a statement at a particular time."},
-      {t:"述べた is always wrong in reports and should never be used for a citation", why:"Not so. The past form is used, for example for a past statement or an earlier view."},
-      {t:"述べている means 山田 is speaking right now", why:"Here ている describes a state: the statement exists in the text. It doesn’t mean a speech in progress."},
-      {t:"Reports must use 述べています", why:"Reports are written in である style, so the plain form 述べている is used, not です・ます."}
+      {t:"Both are grammatical; the ている form is the usual default", ok:true, why:"ている presents the view as something that stands in the text, and it’s the most common default for citing published work. The past form is also correct, often for a statement at a particular time."},
+      {t:"述べた is always wrong in reports and should never be used for a citation", why:"The past form does appear in reports, for example for a past statement or an earlier view."},
+      {t:"述べている means 山田 is speaking right now", why:"Here ている describes a state: the statement exists in the text. It doesn’t mean that 山田 is speaking at this moment."},
+      {t:"Reports must use 述べています", why:"Reports are written in である style, so you use the plain form 述べている instead of です・ます."}
     ]}
    ],
    apply:{
@@ -471,53 +471,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u7-l4-x1", type:"order", q:"Put these authors into **五十音順** for a reference list. (Readings are shown above the names.)", items:[
-      {t:"[伊藤]{いとう}", why:"い comes first among these: あ、い、う、え、お."},
-      {t:"[小川]{おがわ}", why:"お comes after い."},
-      {t:"[木村]{きむら}", why:"き is in the か row, after the あ row."},
-      {t:"[中村]{なかむら}", why:"な comes after the か, さ and た rows."},
-      {t:"[長谷川]{はせがわ}", why:"Sorted by its reading は, after な. Sorting by the kanji 長 (ちょう) would wrongly put it in the た row."},
-      {t:"[渡辺]{わたなべ}", why:"わ is the last row of the 五十音."}
+      {t:"[伊藤]{いとう}", why:"伊藤 starts with い. In the order あ、い、う、え、お, that’s the earliest sound among these names."},
+      {t:"[小川]{おがわ}", why:"小川 starts with お, which comes after い."},
+      {t:"[木村]{きむら}", why:"木村 starts with き. That’s in the か row, which follows the あ row."},
+      {t:"[中村]{なかむら}", why:"中村 starts with な, which comes after the か, さ and た rows."},
+      {t:"[長谷川]{はせがわ}", why:"長谷川 is sorted by its reading, はせがわ, and は comes after な. If you sorted by the kanji 長 (ちょう), it would wrongly end up in the た row."},
+      {t:"[渡辺]{わたなべ}", why:"渡辺 starts with わ, and わ is in the last row of the 五十音."}
     ]},
     {id:"e1u7-l4-x2", type:"mcq", q:"In the common Japanese humanities and social-science pattern, which reference entry uses the brackets correctly? (These are practice sources.)", options:[
-      {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。", ok:true, why:"The article title is in 「」 and the journal name in 『』: articles in 「」, books and journals in 『』."},
-      {t:"佐藤健（2021）『大学生の学習時間とアルバイト』「〇〇大学教育研究紀要」第12号、45–60頁。", why:"The marks are swapped: the journal is the larger publication and takes 『』, the article inside it takes 「」."},
-      {t:"佐藤健（2021）『大学生の学習時間とアルバイト』『〇〇大学教育研究紀要』第12号、45–60頁。", why:"An article is not a book. With 『』 on both, the reader can’t tell the article from the journal."},
-      {t:"佐藤健（2021）“大学生の学習時間とアルバイト”〇〇大学教育研究紀要 第12号、45–60頁。", why:"English quotation marks are not used for Japanese titles, and the journal name is unmarked."}
+      {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。", ok:true, why:"Titles of articles go in 「」, and titles of books and journals go in 『』. This entry does both correctly."},
+      {t:"佐藤健（2021）『大学生の学習時間とアルバイト』「〇〇大学教育研究紀要」第12号、45–60頁。", why:"The marks are swapped. The journal is the larger publication and takes 『』, and the article inside it takes 「」."},
+      {t:"佐藤健（2021）『大学生の学習時間とアルバイト』『〇〇大学教育研究紀要』第12号、45–60頁。", why:"An article isn’t a book. When both titles are in 『』, the reader can’t tell the article from the journal."},
+      {t:"佐藤健（2021）“大学生の学習時間とアルバイト”〇〇大学教育研究紀要 第12号、45–60頁。", why:"Japanese titles don’t use English quotation marks. The journal name isn’t marked at all."}
     ]},
     {id:"e1u7-l4-x3", type:"sort", q:"Hana is checking her report. Is each choice **fine** (consistent with common rules) or a **problem**?", buckets:["Fine","Problem"], items:[
-      {t:"「、」and「。」 throughout the report", b:0, why:"The most common pair, used consistently."},
-      {t:"「，」and「．」 throughout the report, as her science department asks", b:0, why:"Common in science fields; fine when used consistently and when the department asks for it."},
-      {t:"「、」in chapter 1 and「，」in chapter 2", b:1, why:"Mixing commas within one document is exactly what guides warn against. Pick one."},
-      {t:"Half-width digits throughout: 2026年, 45%", b:0, why:"Consistent half-width digits, the choice many guides and journals prefer."},
-      {t:"２０２６年 in the text but 2026 in the tables", b:1, why:"Mixed widths for digits. Use one width everywhere, including tables and captions."},
-      {t:"Half-width katakana in a heading: ｱﾝｹｰﾄ調査", b:1, why:"Half-width katakana is not used in reports. Write アンケート in full-width katakana."}
+      {t:"「、」and「。」 throughout the report", b:0, why:"「、」 and 「。」 are the most common pair, and Hana uses them consistently."},
+      {t:"「，」and「．」 throughout the report, as her science department asks", b:0, why:"「，」 and 「．」 are common in science fields. They’re fine when the department asks for them and you use them consistently."},
+      {t:"「、」in chapter 1 and「，」in chapter 2", b:1, why:"Guides warn against mixing two kinds of comma in one document. Hana should pick one."},
+      {t:"Half-width digits throughout: 2026年, 45%", b:0, why:"Hana uses half-width digits consistently, and many guides and journals prefer them."},
+      {t:"２０２６年 in the text but 2026 in the tables", b:1, why:"The digits are full-width in the text but half-width in the tables. Hana should use one width everywhere, including tables and captions."},
+      {t:"Half-width katakana in a heading: ｱﾝｹｰﾄ調査", b:1, why:"Half-width katakana isn’t used in reports. Hana should write アンケート in full-width katakana."}
     ]},
     {id:"e1u7-l4-x4", type:"mcq", q:"What does 公用文作成の考え方 (2022) say about 「，」?", options:[
-      {t:"「、」 is the rule, but 「，」 may be used in horizontal writing, without mixing the two in one document", ok:true, why:"That is the guidance: 「、」 as the rule, 「，」 allowed in horizontal writing, and no mixing within a document."},
-      {t:"「，」 must be used in all horizontal writing", why:"That is closer to the older guideline, 公用文作成の要領 (1952), which said to use 「，」 in horizontal writing. The 2022 guidance makes 「、」 the rule and 「，」 an option."},
+      {t:"「、」 is the rule, but 「，」 may be used in horizontal writing, without mixing the two in one document", ok:true, why:"The 2022 guidance makes 「、」 the rule and allows 「，」 in horizontal writing. You mustn’t mix the two within one document."},
+      {t:"「，」 must be used in all horizontal writing", why:"This is closer to the older guideline, 公用文作成の要領 (1952), which said to use 「，」 in horizontal writing. The 2022 guidance makes 「、」 the rule and 「，」 an option."},
       {t:"「，」 is no longer allowed in any official writing", why:"The 2022 guidance explicitly allows 「，」 in horizontal writing."},
-      {t:"「，」 is for vertical writing only", why:"The reverse: vertical writing uses 「、」. The option of 「，」 is for horizontal writing."}
+      {t:"「，」 is for vertical writing only", why:"It’s the other way around. Vertical writing uses 「、」, and the option of 「，」 is for horizontal writing."}
     ]},
     {id:"e1u7-l4-x5", type:"match", q:"Match each mark to its main use in Japanese academic writing.", pairs:[
-      ["「」","Quotations, and titles of articles or chapters","「」 is the basic quotation mark, also used for shorter works such as articles."],
-      ["『』","Book and journal titles, and quotations inside quotations","『』 marks whole publications and replaces 「」 inside a quotation."],
-      ["（）","Notes and in-text citations such as （山田 2020）","Full-width parentheses hold supplementary information and citations."],
-      ["・","Separating parallel nouns or parts of a foreign name","中黒 separates items (日本・韓国・中国) and names (ジョン・スミス)."]
+      ["「」","Quotations, and titles of articles or chapters","「」 is the basic quotation mark. It’s also used for the titles of shorter works, such as articles."],
+      ["『』","Book and journal titles, and quotations inside quotations","『』 marks the titles of whole publications. It also replaces 「」 inside a quotation."],
+      ["（）","Notes and in-text citations such as （山田 2020）","Full-width parentheses hold extra information and citations."],
+      ["・","Separating parallel nouns or parts of a foreign name","The dot ・ is called 中黒. It separates items (日本・韓国・中国) and the parts of a name (ジョン・スミス)."]
     ]},
     {id:"e1u7-l4-x6", type:"mcq", q:"Raúl is writing a 横書き report and has to give a statistic. Which sentence follows the common advice for numbers?", options:[
-      {t:"2023年の調査では、回答者の38%がオンライン授業を希望した。", ok:true, why:"Half-width Arabic digits used consistently are the usual choice for data in horizontal writing."},
-      {t:"２０２３年の調査では、回答者の38%がオンライン授業を希望した。", why:"The year is full-width and the percentage half-width. Mixed widths in one sentence look uneven and break consistency."},
+      {t:"2023年の調査では、回答者の38%がオンライン授業を希望した。", ok:true, why:"For data in horizontal writing, half-width Arabic digits are the usual choice, and this sentence uses them consistently."},
+      {t:"２０２３年の調査では、回答者の38%がオンライン授業を希望した。", why:"The year is full-width and the percentage is half-width. Mixed widths in one sentence look uneven and inconsistent."},
       {t:"二〇二三年の調査では、回答者の三十八パーセントがオンライン授業を希望した。", why:"Kanji numerals are the usual choice in 縦書き. In horizontal writing, statistics are normally in Arabic digits."},
-      {t:"2023年の調査では、回答者の三十八%がオンライン授業を希望した。", why:"Kanji numerals mixed with Arabic digits and a % sign: inconsistent and hard to read."}
+      {t:"2023年の調査では、回答者の三十八%がオンライン授業を希望した。", why:"This sentence mixes kanji numerals with Arabic digits and a % sign, so it’s inconsistent and hard to read."}
     ]},
     {id:"e1u7-l4-x7", type:"spot", q:"Kofi’s teacher asked for the common humanities pattern with 、。 throughout. Tap each part of his reference list that **breaks the pattern or is inconsistent**. Some parts are fine. (These are practice sources.)", ask:"problem", parts:[
-      {t:"山田花子（2020）『大学で学ぶということ』〇〇出版。", flag:false, why:"Author, year in parentheses, book title in 『』, publisher, 。: fine."},
+      {t:"山田花子（2020）『大学で学ぶということ』〇〇出版。", flag:false, why:"This entry has the author, the year in parentheses, the book title in 『』, the publisher and a final 。, so it’s fine."},
       "\n",
-      {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号，45–60頁．", flag:true, why:"This entry uses ，． while the rest uses 、。. Use one pair throughout, here 、。."},
+      {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号，45–60頁．", flag:true, why:"This entry uses ，． while the rest of the list uses 、。. Kofi should use one pair throughout, here 、。."},
       "\n",
       {t:"田中一郎『地域の図書館とまちづくり』〇〇書房。", flag:true, why:"The year is missing. Every entry needs one, or the reader can’t match it to the citation in the text."},
       "\n",
-      {t:"〇〇市（2024）「外国人住民のための生活ガイド」https://www.example.jp/guide（2026年10月1日閲覧）", flag:false, why:"A web page with author, year, title, URL and the date viewed: fine."}
+      {t:"〇〇市（2024）「外国人住民のための生活ガイド」https://www.example.jp/guide（2026年10月1日閲覧）", flag:false, why:"For a web page, Kofi needs the author, year, title, URL and the date he viewed it. They’re all here, so this is fine."}
     ]}
    ],
    apply:{
@@ -596,50 +596,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u7-l5-x1", type:"match", q:"Match each item on 原稿用紙 to the rule for it.", pairs:[
-      ["The first line of a paragraph","Leave the first square blank","一字下げ applies on 原稿用紙 just as in typed reports."],
-      ["A small 「っ」","Give it a square of its own","Small kana take a full square, placed in a corner of it."],
-      ["A 「。」 that would start a new line","Put it at the end of the line above","Punctuation never starts a line; it goes with the last character of the previous line, or just outside the grid."],
-      ["「……」","Use two squares","The ellipsis (and the dash 「――」) is written across two squares."]
+      ["The first line of a paragraph","Leave the first square blank","You use 一字下げ on 原稿用紙 just as you do in typed reports."],
+      ["A small 「っ」","Give it a square of its own","Small kana take a full square, and you write them in one corner of it."],
+      ["A 「。」 that would start a new line","Put it at the end of the line above","Punctuation never starts a line. It goes with the last character of the line before, or just outside the grid."],
+      ["「……」","Use two squares","You write the ellipsis across two squares, and the dash 「――」 too."]
     ]},
-    {id:"e1u7-l5-x2", type:"number", q:"On 400字詰め原稿用紙 (20 squares per line), how many squares does this paragraph opening use, including the one-square indent at the start?\n\n　調査では、留学生の約半数が「日本語の授業が役に立った」と答えた。", answer:33, tol:0, unit:"squares", why:"1 square for the indent, plus 32 characters, each in its own square: 調・査・で・は・、・留・学・生・の・約・半・数・が・「・日・本・語・の・授・業・が・役・に・立・っ・た・」・と・答・え・た・。. That is 33. Line 2 starts with 業, so no punctuation has to move.", wrongs:[
-      {v:32, tol:0, why:"One short: either the indent was left out, or the small 「っ」 wasn’t counted. Both take a full square."},
-      {v:31, tol:0, why:"Two short: most likely the brackets 「 and 」 weren’t counted (or both the indent and the small 「っ」 were missed). Each bracket, the indent and small kana all take a full square."},
-      {v:29, tol:0, why:"Four short: punctuation and brackets (、「」。) weren’t counted. On 原稿用紙 every mark takes a square."}
+    {id:"e1u7-l5-x2", type:"number", q:"On 400字詰め原稿用紙 (20 squares per line), how many squares does this paragraph opening use, including the one-square indent at the start?\n\n　調査では、留学生の約半数が「日本語の授業が役に立った」と答えた。", answer:33, tol:0, unit:"squares", why:"The indent takes 1 square, and each of the 32 characters takes its own: 調・査・で・は・、・留・学・生・の・約・半・数・が・「・日・本・語・の・授・業・が・役・に・立・っ・た・」・と・答・え・た・。. That makes 33. Line 2 starts with 業, so no punctuation has to move.", wrongs:[
+      {v:32, tol:0, why:"You’re one short. You left out either the indent or the small 「っ」, and both take a full square."},
+      {v:31, tol:0, why:"You’re two short. You probably didn’t count the brackets 「 and 」 (or you missed both the indent and the small 「っ」). Each bracket, the indent and small kana all take a full square."},
+      {v:29, tol:0, why:"You’re four short, because you didn’t count the punctuation and brackets (、「」。). On 原稿用紙, every mark takes a square."}
     ]},
     {id:"e1u7-l5-x3", type:"sort", q:"Is each action **honest practice** or **plagiarism or dishonest**, in a course that has not allowed AI writing?", buckets:["Honest practice","Plagiarism or dishonest"], items:[
-      {t:"Quoting one sentence in 「」 with the author, year and page", b:0, why:"A correctly marked and cited direct quotation."},
-      {t:"Translating three sentences from an English article into Japanese with no citation", b:1, why:"The ideas and evidence are someone else’s. A translation needs a citation, like any paraphrase."},
-      {t:"Summarizing an article in your own words, with its source", b:0, why:"An indirect quotation with the source: the normal way to use sources."},
-      {t:"Taking a classmate’s report and changing the sentence endings", b:1, why:"Changing endings keeps someone else’s words and structure: plagiarism, and possibly collusion."},
-      {t:"Stating 「日本の首都は東京である」 without a source", b:0, why:"General knowledge that any reader can check needs no citation."},
-      {t:"Asking an AI tool to write the 考察 section and submitting it as written", b:1, why:"Submitting generated text as your own writing is dishonest, especially when the course hasn’t allowed it."}
+      {t:"Quoting one sentence in 「」 with the author, year and page", b:0, why:"The sentence is marked as a direct quotation and cited correctly, so the reader knows whose words these are."},
+      {t:"Translating three sentences from an English article into Japanese with no citation", b:1, why:"The ideas and evidence are someone else’s. A translation needs a citation, just like a paraphrase."},
+      {t:"Summarizing an article in your own words, with its source", b:0, why:"This is an indirect quotation with its source, which is the normal way to use sources."},
+      {t:"Taking a classmate’s report and changing the sentence endings", b:1, why:"With new sentence endings, the words and structure are still someone else’s. That’s plagiarism, and possibly collusion."},
+      {t:"Stating 「日本の首都は東京である」 without a source", b:0, why:"It’s general knowledge that Tokyo is the capital of Japan. Any reader can check it, so it needs no citation."},
+      {t:"Asking an AI tool to write the 考察 section and submitting it as written", b:1, why:"It’s dishonest to submit generated text as your own writing, especially when the course hasn’t allowed it."}
     ]},
     {id:"e1u7-l5-x4", type:"mcq", q:"Sione’s course policy says: “AI tools may be used to check language, not to write content. Say how you used them.” Which plan fits the policy?", options:[
-      {t:"Write the report himself, ask AI to flag 話し言葉, check each one, and disclose it", ok:true, why:"He uses it for language checking only. He judges each suggestion himself (checked in a dictionary). He adds a short note with the disclosure the policy asks for."},
-      {t:"Ask the tool to write the report in English, then translate it into Japanese himself", why:"The content was written by the tool. Translating it doesn’t make it his work, and the policy forbids AI-written content."},
-      {t:"Use the tool to check language, but leave out the note because the changes were small", why:"The policy asks for disclosure. Small or not, the use should be stated."},
-      {t:"Ask the tool for a reference list on his topic and copy it into his report", why:"That is content, not language checking, and AI tools often invent references that don’t exist. Find and read real sources."}
+      {t:"Write the report himself, ask AI to flag 話し言葉, check each one, and disclose it", ok:true, why:"Sione uses AI only to check his language, and he judges each suggestion himself, with a dictionary. He also adds a short note about how he used it, as the policy asks."},
+      {t:"Ask the tool to write the report in English, then translate it into Japanese himself", why:"The tool wrote the content. Translating it doesn’t make it Sione’s work, and the policy forbids AI-written content."},
+      {t:"Use the tool to check language, but leave out the note because the changes were small", why:"The policy asks students to say how they used AI. Sione should state it even if the changes were small."},
+      {t:"Ask the tool for a reference list on his topic and copy it into his report", why:"A reference list is content, so this goes beyond checking language. AI tools also often invent references that don’t exist. Sione should find and read real sources."}
     ]},
     {id:"e1u7-l5-x5", type:"spot", q:"Maria’s teacher asked for 、。 and である style. Tap each sentence that **needs fixing** before she submits. Some sentences are fine. (中村 2022 is a practice source.)", ask:"needs fixing", parts:[
       "　",
-      {t:"本レポートでは、大学図書館の夜間開館について検討する。", flag:false, why:"Clear aim, である style, 、。: fine."},
-      {t:"結論から言うと、夜間開館は必要だと思います。", flag:true, why:"です・ます (思います) in an である-style report, and ～と思う is personal. For example: 結論から述べると、夜間開館は必要であると考えられる。"},
-      {t:"第一に、開館時間を延長した後、夜間の利用者数は増加した（中村 2022）。", flag:false, why:"A point with evidence and a citation: fine."},
-      {t:"第二に、アルバイトをする学生にとって、夜は貴重な学習時間である．", flag:true, why:"The sentence ends with 「．」 while the rest of the report uses 「。」. Mixed punctuation must be made consistent."},
-      {t:"でも、人件費の問題もある。", flag:true, why:"でも is spoken. In a report, use しかし or 一方, and say what the cost problem is."},
-      {t:"以上のことから、夜間開館には一定の意義があると考えられる。", flag:false, why:"A cautious conclusion that follows from the points: fine."}
+      {t:"本レポートでは、大学図書館の夜間開館について検討する。", flag:false, why:"The aim is clear, and Maria uses である style and 、。, so this sentence is fine."},
+      {t:"結論から言うと、夜間開館は必要だと思います。", flag:true, why:"Maria uses です・ます (思います) in a report in である style, and ～と思う is personal. She could write: 結論から述べると、夜間開館は必要であると考えられる。"},
+      {t:"第一に、開館時間を延長した後、夜間の利用者数は増加した（中村 2022）。", flag:false, why:"Maria makes a point and supports it with evidence and a citation, so this sentence is fine."},
+      {t:"第二に、アルバイトをする学生にとって、夜は貴重な学習時間である．", flag:true, why:"The sentence ends with 「．」 while the rest of the report uses 「。」. Maria needs to use the same punctuation throughout."},
+      {t:"でも、人件費の問題もある。", flag:true, why:"でも is spoken language. In a report, Maria should use しかし or 一方, and she should say what the cost problem is."},
+      {t:"以上のことから、夜間開館には一定の意義があると考えられる。", flag:false, why:"This is a cautious conclusion that follows from Maria’s points, so it’s fine."}
     ]},
     {id:"e1u7-l5-x6", type:"mcq", q:"Dmitri writes his report in Russian, puts it through a translation tool, corrects a few words and submits the Japanese version. His course hasn’t said anything about translation tools. What is the best advice?", options:[
-      {t:"Ask the teacher before submitting anything like this", ok:true, why:"When rules are unclear, ask. In most courses, submitting machine-translated text as your own Japanese writing is not acceptable. The usual expectation is that the student writes a Japanese report in Japanese."},
-      {t:"It’s fine, because the ideas are his own", why:"His ideas, yes, but the Japanese text is the tool’s. Courses that assess Japanese writing assess the student’s own Japanese."},
-      {t:"It’s fine if he corrects enough words to change the style", why:"Editing a machine translation doesn’t make it his writing, and the problem isn’t the number of changes."},
-      {t:"It’s fine as long as he uses である style", why:"Style doesn’t decide honesty. The question is who wrote the text, and what the course allows."}
+      {t:"Ask the teacher before submitting anything like this", ok:true, why:"When the rules are unclear, ask. In most courses, you can’t submit machine-translated text as your own Japanese writing. Students are usually expected to write a Japanese report in Japanese."},
+      {t:"It’s fine, because the ideas are his own", why:"The ideas are Dmitri’s, but the Japanese text is the tool’s. Courses that assess Japanese writing want to see the student’s own Japanese."},
+      {t:"It’s fine if he corrects enough words to change the style", why:"If Dmitri edits a machine translation, it still isn’t his writing. The number of changes doesn’t matter."},
+      {t:"It’s fine as long as he uses である style", why:"である style doesn’t make a report honest. What matters is who wrote the text and what the course allows."}
     ]},
     {id:"e1u7-l5-x7", type:"mcq", q:"Which final-check habit catches **kanji conversion errors** (such as 以外 typed for 意外) best?", options:[
-      {t:"Reading the report aloud slowly, ideally the next day", ok:true, why:"Wrong kanji with the right reading pass spell-checkers, but reading slowly for meaning makes them stand out, especially after a break."},
+      {t:"Reading the report aloud slowly, ideally the next day", ok:true, why:"A spell-checker accepts a wrong kanji that has the right reading. When you read slowly for the meaning, it stands out, especially after a break."},
       {t:"Running the spell-checker once over the whole final report", why:"以外 and 意外 are both real words, so a spell-checker usually won’t flag them."},
-      {t:"Checking the character count", why:"The count is the same whichever kanji you chose."},
-      {t:"Looking only at the headings", why:"Conversion errors can appear anywhere in the text, so headings alone miss most of them."}
+      {t:"Checking the character count", why:"The character count stays the same whichever kanji you chose."},
+      {t:"Looking only at the headings", why:"Conversion errors can appear anywhere in the text. If you only look at the headings, you’ll miss most of them."}
     ]}
    ],
    apply:{
@@ -671,65 +671,65 @@ ICA.addUnit({
   checkpoint:["e1u7-q02","e1u7-q05","e1u7-q11","e1u7-q14","e1u7-q19","e1u7-q22","e1u7-q25","e1u7-q29","e1u7-q32","e1u7-q37","e1u7-q40","e1u7-q44"],
   cpBank:[
    {id:"e1u7-cp01", lesson:"e1u7-l1", level:2, q:"Aya’s task says 「次の文章を要約しなさい。」 She plans to summarize the text and then add a paragraph giving her own opinion. What is the best advice?", options:[
-     {t:"Keep to a summary: 要約する asks for the main points in fewer words, not her view", ok:true, why:"The task verb decides the job. If the teacher wanted an opinion as well, the task would ask for it (for example あなたの考えを述べなさい)."},
-     {t:"Add the opinion, because every レポート must contain the writer’s 主張", why:"Many reports do argue, but this task verb asks for a summary only. Follow the task."},
-     {t:"Write mainly her opinion, with a short summary at the end", why:"That answers a different task. 要約する asks for the main points of the text."},
+     {t:"Keep to a summary: 要約する asks for the main points in fewer words, not her view", ok:true, why:"The verb in the task tells Aya what to do. If the teacher also wanted an opinion, the task would ask for it (for example あなたの考えを述べなさい)."},
+     {t:"Add the opinion, because every レポート must contain the writer’s 主張", why:"Many reports do argue, but the verb in this task asks only for a summary. Aya should follow the task."},
+     {t:"Write mainly her opinion, with a short summary at the end", why:"With mostly opinion, Aya would be answering a different task. 要約する asks for the main points of the text."},
      {t:"Add her impressions (感想) instead, since impressions sound more polite than opinions", why:"A 要約 contains neither impressions nor opinions. It restates the text’s main points."}]},
    {id:"e1u7-cp02", lesson:"e1u7-l1", level:3, q:"A task says: 「A4・横書き、2000字程度。参考文献を3点以上挙げること。」 Which draft meets all the conditions?", options:[
-     {t:"A4, 横書き, 1,980 characters, two references", why:"Length and format are fine, but 3点以上 means at least three references."},
-     {t:"A4, 縦書き, 2,010 characters, four references", why:"The task asks for 横書き (horizontal writing), not 縦書き."},
-     {t:"A4, 横書き, 1,950 characters, three references", ok:true, why:"Close to “about 2,000” (程度), in the right format, with at least three references."},
-     {t:"A4, 横書き, 3,100 characters, eleven references", why:"程度 means about 2,000. Going far past the number can lose points, however good the content is."}]},
+     {t:"A4, 横書き, 1,980 characters, two references", why:"The length and format are fine, but 3点以上 means at least three references."},
+     {t:"A4, 縦書き, 2,010 characters, four references", why:"The task asks for 横書き (horizontal writing), but this draft is in 縦書き."},
+     {t:"A4, 横書き, 1,950 characters, three references", ok:true, why:"1,950 characters is close to “about 2,000” (程度). The format is right, and the draft has the three references it needs."},
+     {t:"A4, 横書き, 3,100 characters, eleven references", why:"程度 means “about”, so the draft should have about 2,000 characters. Going far past that can lose points, however good the content is."}]},
    {id:"e1u7-cp03", lesson:"e1u7-l2", level:1, q:"Hasan’s はじめに contains 「では、なぜ地方の大学で留学生が増えているのだろうか。」 A friend says questions are not allowed in a report. Who is right?", options:[
      {t:"The friend: a report must never contain a question", why:"A rhetorical question in the introduction is normal in Japanese academic writing."},
-     {t:"Hasan: a ～のだろうか question can set up what the report answers later", ok:true, why:"It presents the 問い. The answer must come later, in the 本論 and the conclusion."},
-     {t:"The friend: the question must be rewritten in です・ます", why:"Style isn’t the issue. ～のだろうか is plain style, which fits a である report."},
-     {t:"Hasan: questions are fine anywhere, even as the final sentence with no answer", why:"The question must be answered. A report that ends on an unanswered question has no claim."}]},
+     {t:"Hasan: a ～のだろうか question can set up what the report answers later", ok:true, why:"Hasan’s question presents the 問い. He has to answer it later, in the 本論 and the conclusion."},
+     {t:"The friend: the question must be rewritten in です・ます", why:"The style isn’t a problem here. ～のだろうか is plain style, which fits a である report."},
+     {t:"Hasan: questions are fine anywhere, even as the final sentence with no answer", why:"Hasan has to answer the question. If a report ends on an unanswered question, it has no claim."}]},
    {id:"e1u7-cp04", lesson:"e1u7-l2", level:2, q:"Kim’s 問い is 「大学生のアルバイト時間は学業成績と関係があるか」. Her reverse outline (the first sentence of each paragraph) reads: ① 近年、大学生のアルバイト時間が長くなっている。② 先行研究では、長時間のアルバイトが学習時間の減少につながると指摘されている。③ 大学の学生食堂は、周辺の飲食店より価格が安い。④ 公開データでは、週20時間以上働く学生の成績が低い傾向が見られる。 What does it show?", options:[
-     {t:"Paragraph ① is unnecessary, because background never belongs in a report", why:"Background belongs in はじめに: it sets up the question."},
-     {t:"The paragraphs are fine, because any true fact about students can go in", why:"One paragraph, one topic, and every paragraph must help answer the 問い."},
-     {t:"Paragraph ④ should come first, because data always opens a report", why:"Reports usually open with background, question and aim. Data supports the claim in the 本論."},
-     {t:"Paragraph ③ doesn’t help answer the 問い, so it should be cut or rewritten", ok:true, why:"A reverse outline shows each paragraph’s point. Canteen prices have nothing to do with work hours and grades."}]},
+     {t:"Paragraph ① is unnecessary, because background never belongs in a report", why:"Background does belong in a report. It goes in はじめに, where it sets up the question."},
+     {t:"The paragraphs are fine, because any true fact about students can go in", why:"Being true isn’t enough. Each paragraph should have one topic, and it must help answer the 問い."},
+     {t:"Paragraph ④ should come first, because data always opens a report", why:"Reports usually open with the background, question and aim. Data supports the claim later, in the 本論."},
+     {t:"Paragraph ③ doesn’t help answer the 問い, so it should be cut or rewritten", ok:true, why:"A reverse outline shows you the point of each paragraph. Canteen prices have nothing to do with work hours and grades."}]},
    {id:"e1u7-cp05", lesson:"e1u7-l3", level:2, q:"The original sentence in 小林（2019, p. 21） has a typing error (課 for 果): 「調査の結課、多くの学生が朝食をとっていなかった。」 Which direct quotation follows the usual conventions?", options:[
-     {t:"小林（2019）は、「調査の結果、多くの学生が朝食をとっていなかった」（p. 21）と述べている。", why:"A direct quotation copies exactly. Correcting it silently changes the source’s words: keep the error and add （ママ）."},
-     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった」（p. 21）と述べている。", ok:true, why:"It copies exactly, marks the error with （ママ）, drops the final 。 before と, and gives the page."},
-     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった。」（p. 21）と述べている。", why:"When the quotation is inside your sentence before と, drop the original’s final 。."},
-     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった」と述べている。", why:"A direct quotation needs the page number."}]},
+     {t:"小林（2019）は、「調査の結果、多くの学生が朝食をとっていなかった」（p. 21）と述べている。", why:"A direct quotation copies the source exactly. If you correct it without saying so, you change the source’s words. Keep the error and add （ママ）."},
+     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった」（p. 21）と述べている。", ok:true, why:"This quotation copies the original exactly and marks the error with （ママ）. It also drops the final 。 before と and gives the page."},
+     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった。」（p. 21）と述べている。", why:"When the quotation is inside your own sentence, before と, you drop the original’s final 。."},
+     {t:"小林（2019）は、「調査の結課（ママ）、多くの学生が朝食をとっていなかった」と述べている。", why:"The page number is missing, and a direct quotation needs one."}]},
    {id:"e1u7-cp06", lesson:"e1u7-l3", level:3, q:"Lucía wants to introduce the view of 山田（2020） and then argue against it. Which pair of sentences does this best?", options:[
-     {t:"山田（2020）は、留学生の孤立は語学力の問題であることを明らかにした。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", why:"明らかにした tells the reader she accepts the finding, which contradicts her next sentence. Don’t use 明らかにする for a claim you will reject."},
+     {t:"山田（2020）は、留学生の孤立は語学力の問題であることを明らかにした。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", why:"明らかにした tells the reader that Lucía accepts the finding, but her next sentence disagrees with it. Don’t use 明らかにする for a claim that you’ll reject."},
      {t:"山田（2020）は、留学生の孤立は語学力の問題だと言っている。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", why:"言う sounds like speech. For a written source, use 述べる or a more precise verb."},
-     {t:"山田（2020）は、留学生の孤立は語学力の問題であると主張している。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", ok:true, why:"主張する presents a position others might dispute, so the next sentence can disagree politely, with a reason."},
-     {t:"山田（2020）によると、留学生の孤立は語学力の問題らしい。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", why:"らしい is a spoken hearsay form that sounds like gossip. Use という or a reporting verb."}]},
+     {t:"山田（2020）は、留学生の孤立は語学力の問題であると主張している。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", ok:true, why:"主張する presents a position that others might dispute. That lets Lucía disagree politely in the next sentence and give a reason."},
+     {t:"山田（2020）によると、留学生の孤立は語学力の問題らしい。しかし、大学の支援体制を考えると、この主張には検討の余地がある。", why:"らしい is a spoken form for hearsay, and it sounds like gossip. Use という or a reporting verb."}]},
    {id:"e1u7-cp07", lesson:"e1u7-l5", level:2, q:"Ravi read an English article and translated its main argument into Japanese for his report. He gave no citation, because he chose all the Japanese words himself. What is the problem?", options:[
-     {t:"None: translating into Japanese makes the text his own work", why:"The ideas, structure and evidence are still the author’s. Translation feels like your own work, but it isn’t."},
-     {t:"It is fine as long as the Japanese is in である style", why:"The style of the Japanese doesn’t change whose ideas they are. The argument and its structure are still the author’s, so it needs a citation."},
-     {t:"He only needs a citation if he quotes the words in 「」", why:"Indirect quotations, in your own words, need a source too. Anything taken from a source must be cited."},
-     {t:"It is plagiarism: a translated passage needs a citation too", ok:true, why:"Translating without citing is one of the forms of 剽窃. He should report the idea with its source, as an indirect quotation."}]},
+     {t:"None: translating into Japanese makes the text his own work", why:"Translating may feel like doing your own work, but the ideas, structure and evidence are still the author’s."},
+     {t:"It is fine as long as the Japanese is in である style", why:"The style of the Japanese doesn’t change whose ideas they are. The argument and its structure are still the author’s, so Ravi needs a citation."},
+     {t:"He only needs a citation if he quotes the words in 「」", why:"Indirect quotations, in your own words, need a source too. You have to cite anything that you take from a source."},
+     {t:"It is plagiarism: a translated passage needs a citation too", ok:true, why:"Translating without citing is one of the forms of 剽窃. Ravi should report the idea with its source, as an indirect quotation."}]},
    {id:"e1u7-cp08", lesson:"e1u7-l4", level:1, q:"Hana cites a paper by three authors, 山田・佐藤・中村 (2018). In many Japanese author–year styles, how is it cited in the text?", options:[
-     {t:"山田ほか（2018）", ok:true, why:"In many styles, three or more authors become the first author’s family name + ほか, the Japanese equivalent of et al."},
+     {t:"山田ほか（2018）", ok:true, why:"In many styles, you cite three or more authors with the first author’s family name and ほか, the Japanese equivalent of et al."},
      {t:"山田 et al.（2018）", why:"In Japanese text, ほか replaces the English et al."},
-     {t:"中村ほか（2018）", why:"The citation starts with the first author’s name, in the order the paper lists them."},
-     {t:"山田・佐藤（2018）", why:"This drops the third author without showing it. Two authors are both named; three or more use ほか."}]},
+     {t:"中村ほか（2018）", why:"A citation starts with the first author’s name, in the order in which the paper lists them. Here that isn’t 中村."},
+     {t:"山田・佐藤（2018）", why:"This leaves out the third author without telling the reader. You name both authors when there are two, but for three or more you use ほか."}]},
    {id:"e1u7-cp09", lesson:"e1u7-l4", level:2, q:"Ravi must place 角田（2017） in a reference list ordered by 五十音順. He knows that 角田 can be read かくた or つのだ. What should he do?", options:[
-     {t:"Choose the more common reading, since either one is accepted", why:"五十音順 follows how this author’s name is actually read, and families differ."},
-     {t:"Order it by the number of strokes in the kanji instead", why:"五十音順 goes by reading (あいうえお order), not by how the name is written."},
-     {t:"Check its reading in the 奥付 or a library catalog", ok:true, why:"The order goes by reading, and names with the same kanji can be read differently, so check a reliable source."},
-     {t:"Put it at the end of the list, after all the English sources", why:"Japanese works go in 五十音順, then works in other languages. A Japanese author belongs in the Japanese part, by reading."}]},
+     {t:"Choose the more common reading, since either one is accepted", why:"五十音順 follows how this author’s name is actually read, and different families read 角田 differently."},
+     {t:"Order it by the number of strokes in the kanji instead", why:"五十音順 goes by the reading (あいうえお order), not by how the name is written."},
+     {t:"Check its reading in the 奥付 or a library catalog", ok:true, why:"The order goes by the reading, and names with the same kanji can be read differently. That’s why Ravi should check a reliable source."},
+     {t:"Put it at the end of the list, after all the English sources", why:"Japanese works come first, in 五十音順, and then works in other languages. A Japanese author belongs in the Japanese part, sorted by the reading."}]},
    {id:"e1u7-cp10", lesson:"e1u7-l4", level:3, q:"Sun-hee is handwriting an exam essay on 縦書き 原稿用紙. She plans to write 「2025年の調査では、45%の学生が回答した。」 What should she change?", options:[
-     {t:"Nothing: Arabic digits turn vertical by themselves in 縦書き", why:"Even word processors don’t convert digits, and on handwritten 原稿用紙 nobody does. In 縦書き, write kanji numerals."},
-     {t:"Write two Arabic digits in each square, as in 横書き", why:"Two digits per square is common advice for 横書き. In 縦書き, kanji numerals are used."},
-     {t:"Change 、 and 。 to ， and ． because the essay is academic", why:"In 縦書き, the punctuation pair is always 、。."},
-     {t:"Use kanji numerals: 二〇二五年 and 四五パーセント (or 四十五パーセント)", ok:true, why:"In 縦書き, numbers are usually written as kanji numerals, and 、。 stays as it is."}]},
+     {t:"Nothing: Arabic digits turn vertical by themselves in 縦書き", why:"Even word processors don’t convert digits, and on handwritten 原稿用紙 nobody does it for you. In 縦書き, Sun-hee should write kanji numerals."},
+     {t:"Write two Arabic digits in each square, as in 横書き", why:"Two digits per square is common advice for 横書き. In 縦書き, you use kanji numerals."},
+     {t:"Change 、 and 。 to ， and ． because the essay is academic", why:"In 縦書き, the punctuation pair is always 、。, even in an academic essay."},
+     {t:"Use kanji numerals: 二〇二五年 and 四五パーセント (or 四十五パーセント)", ok:true, why:"In 縦書き, you usually write numbers as kanji numerals. The punctuation 、。 stays as it is."}]},
    {id:"e1u7-cp11", lesson:"e1u7-l5", level:1, q:"On 原稿用紙, Sione’s sentence ends in the 20th square of a line, so its 。 would fall in the first square of the next line. What should he do?", options:[
      {t:"Write 。 in the first square of the next line", why:"A line must never start with 、 or 。."},
-     {t:"Write 。 in the last square with the final character", ok:true, why:"That is the standard rule (some guides write it just outside the grid instead), so that no line starts with 、 or 。."},
-     {t:"Leave out the 。 at the end of that sentence", why:"Every sentence still needs its 。; only its position changes."},
-     {t:"Rewrite the whole paragraph so that it ends earlier", why:"No rewriting is needed. The rule has a simple layout fix."}]},
+     {t:"Write 。 in the last square with the final character", ok:true, why:"This is the standard rule, so that no line starts with 、 or 。. (Some guides write it just outside the grid instead.)"},
+     {t:"Leave out the 。 at the end of that sentence", why:"Every sentence still needs its 。. Sione only has to change where he puts it."},
+     {t:"Rewrite the whole paragraph so that it ends earlier", why:"Sione doesn’t need to rewrite anything. There’s a simple rule for where the 。 goes."}]},
    {id:"e1u7-cp12", lesson:"e1u7-l5", level:3, q:"Kenji asks a chatbot for sources on his topic. It lists three Japanese papers with authors, years and journal names. He cites all three without opening them. What is the main problem?", options:[
-     {t:"AI tools can invent references; he should cite only what he has read", ok:true, why:"As with 孫引き, citing what you haven’t checked passes on errors. With AI, the paper may not exist at all."},
+     {t:"AI tools can invent references; he should cite only what he has read", ok:true, why:"This is like 孫引き: if you cite what you haven’t checked, you pass on errors. With AI, the paper may not exist at all."},
      {t:"Nothing: chatbots only list papers that exist in real databases", why:"AI tools can invent references that look completely real."},
-     {t:"He only needs to add the chatbot itself to his reference list as well", why:"Listing the tool doesn’t fix citing papers he hasn’t read, and the papers may not even exist."},
-     {t:"Nothing, as long as the papers are in Japanese", why:"The language doesn’t matter. Check that each source exists and says what you report."}]}
+     {t:"He only needs to add the chatbot itself to his reference list as well", why:"If Kenji lists the chatbot, he’s still citing papers that he hasn’t read. The papers may not even exist."},
+     {t:"Nothing, as long as the papers are in Japanese", why:"The language doesn’t matter. Kenji has to check that each source exists and says what he reports."}]}
   ],
   codex:[
    {id:"japanese-report-structure", title:"Japanese reports: kinds, questions and structure", aka:["レポートの書き方","序論・本論・結論","はじめに・おわりに","期末レポート","卒業論文"], tags:["academic Japanese","writing","reports"], summary:"What a レポート is (and how it differs from a 感想文), the three common kinds, reading the task, building a 問い and 主張, and the three-part structure with its stock phrases.",
@@ -921,278 +921,278 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e1u7-q01", lesson:"e1u7-l1", level:1, q:"What is the main difference between a レポート and a 感想文?", options:[
-     {t:"A レポート argues from evidence; a 感想文 describes personal impressions", ok:true, why:"It answers a question with evidence and reasoning. That is the core difference Japanese writing guides stress: 「レポートは感想文ではない」."},
-     {t:"A レポート is longer and more formal; otherwise the two are exactly the same", why:"A report is usually more formal, but length and style are not the main difference. A short report still needs a question, evidence and reasoning."},
-     {t:"A 感想文 uses sources; a レポート doesn’t", why:"It is the other way around. Reports rely on sources, and impressions essays rely on personal experience."},
-     {t:"A レポート is always about a book", why:"Reports can be about any topic. Writing about a book you read is typical of the school 読書感想文."}
+     {t:"A レポート argues from evidence; a 感想文 describes personal impressions", ok:true, why:"A レポート answers a question with evidence and reasoning. Japanese writing guides stress this core difference: 「レポートは感想文ではない」."},
+     {t:"A レポート is longer and more formal; otherwise the two are exactly the same", why:"A report is usually more formal, but length and style aren’t the main difference. Even a short report needs a question, evidence and reasoning."},
+     {t:"A 感想文 uses sources; a レポート doesn’t", why:"It’s the other way around. Reports rely on sources, and impressions essays rely on personal experience."},
+     {t:"A レポート is always about a book", why:"Reports can be about any topic. Writing about a book you’ve read is typical of the 読書感想文 at school."}
    ]},
    {id:"e1u7-q02", lesson:"e1u7-l1", level:2, q:"A task says: 「地方自治体は外国人住民向けの情報をやさしい日本語で発信すべきか。あなたの考えを論じなさい。」 What kind of report is this?", options:[
-     {t:"論証型: take a position and support it", ok:true, why:"～すべきか plus あなたの考えを論じなさい asks for an argued position."},
-     {t:"説明型: explain what やさしい日本語 is", why:"You may explain the term briefly, but the task asks whether something should be done, which needs an argument."},
-     {t:"報告型: report on a visit or experiment", why:"Nothing in the task asks you to report on something you did."},
-     {t:"感想文: say how you feel about the topic", why:"論じなさい asks for reasoning and evidence, not feelings."}
+     {t:"論証型: take a position and support it", ok:true, why:"～すべきか and あなたの考えを論じなさい show that the task wants you to argue for a position."},
+     {t:"説明型: explain what やさしい日本語 is", why:"You may explain the term briefly, but the task asks whether something should be done. For that you need an argument."},
+     {t:"報告型: report on a visit or experiment", why:"The task doesn’t ask you to report on something you did."},
+     {t:"感想文: say how you feel about the topic", why:"論じなさい asks for reasoning and evidence, not for feelings."}
    ]},
    {id:"e1u7-q03", lesson:"e1u7-l1", level:1, q:"What does 考察する ask you to do in a task or report?", options:[
-     {t:"Examine and interpret what results or facts mean", ok:true, why:"考察 is interpretation: why results came out this way, what they suggest, and their limits."},
-     {t:"Copy the results into a table", why:"Presenting results is 報告. 考察 comes after: interpreting them."},
-     {t:"Summarize a text in fewer words", why:"That is 要約する."},
-     {t:"Describe your own feelings about the topic in detail", why:"考察 is analytical, not emotional."}
+     {t:"Examine and interpret what results or facts mean", ok:true, why:"In a 考察, you interpret your results. You say why they came out this way, what they suggest and what their limits are."},
+     {t:"Copy the results into a table", why:"Presenting results is 報告. The 考察 comes after that, when you interpret them."},
+     {t:"Summarize a text in fewer words", why:"Summarizing a text in fewer words is 要約する."},
+     {t:"Describe your own feelings about the topic in detail", why:"A 考察 is an analysis. Your feelings about the topic don’t belong in it."}
    ]},
    {id:"e1u7-q04", lesson:"e1u7-l1", level:1, q:"A task says 「1600字以上」. What does this mean?", options:[
-     {t:"At least 1,600 characters", ok:true, why:"以上 means “or more”: 1,600 is the minimum."},
-     {t:"No more than 1,600 characters", why:"That would be 以内."},
-     {t:"About 1,600 characters, a little over or under", why:"That would be 程度."},
-     {t:"At least 1,600 words", why:"Japanese length is counted in characters (字), not words."}
+     {t:"At least 1,600 characters", ok:true, why:"以上 means “or more”, so 1,600 characters is the minimum."},
+     {t:"No more than 1,600 characters", why:"“No more than 1,600” would be 1600字以内."},
+     {t:"About 1,600 characters, a little over or under", why:"“About 1,600” would be 1600字程度."},
+     {t:"At least 1,600 words", why:"The length of a Japanese text is counted in characters (字), not in words."}
    ]},
    {id:"e1u7-q05", lesson:"e1u7-l1", level:3, q:"Tomás’s topic is 「日本の大学と留学生」. He has a 3,000-character report to write. Which is the strongest 問い?", options:[
-     {t:"地方の大学における留学生向けの日本語サポートは、留学生の学業継続にどう関わっているか", ok:true, why:"It is narrow (support in regional universities), answerable with studies and reports, and open enough to need analysis."},
-     {t:"日本の大学と留学生について", why:"A topic, not a question. It gives no direction for research or argument."},
-     {t:"留学生は日本が好きか", why:"Vague and about feelings; it can’t be answered with evidence in a report."},
-     {t:"世界の留学の歴史はどのように変化してきたか", why:"Far too broad for 3,000 characters, and it drifts away from Japanese universities."}
+     {t:"地方の大学における留学生向けの日本語サポートは、留学生の学業継続にどう関わっているか", ok:true, why:"The question is narrow (support in regional universities), and Tomás can answer it with studies and reports. It’s also open enough to need analysis."},
+     {t:"日本の大学と留学生について", why:"This is a topic, not a question. It doesn’t tell Tomás what to look for or what to argue."},
+     {t:"留学生は日本が好きか", why:"The question is vague and about feelings, so a report can’t answer it with evidence."},
+     {t:"世界の留学の歴史はどのように変化してきたか", why:"The history of studying abroad worldwide is far too broad for 3,000 characters. It also drifts away from Japanese universities."}
    ]},
    {id:"e1u7-q06", lesson:"e1u7-l1", level:2, q:"Which way of referring to the report and the writer is safest in a Japanese report?", options:[
-     {t:"本レポートでは、～を検討する。", ok:true, why:"本レポートでは is standard and widely accepted; it keeps the focus on the report."},
-     {t:"僕は、～を検討します。", why:"僕 is casual, and です・ます doesn’t fit an である-style report."},
-     {t:"自分的には、～を検討する。", why:"自分的には is very colloquial."},
-     {t:"私は～を検討したいと思います。", why:"Polite style plus ～たいと思います sounds like a speech or a plan, not a report."}
+     {t:"本レポートでは、～を検討する。", ok:true, why:"本レポートでは is standard and widely accepted, and it keeps the focus on the report."},
+     {t:"僕は、～を検討します。", why:"僕 is casual, and です・ます doesn’t fit a report in である style."},
+     {t:"自分的には、～を検討する。", why:"自分的には is very colloquial, so it doesn’t fit in a report."},
+     {t:"私は～を検討したいと思います。", why:"With polite style and ～たいと思います, this sounds like a speech or a plan instead of a report."}
    ]},
    {id:"e1u7-q07", lesson:"e1u7-l1", level:3, q:"Mei’s report argues that her university should extend library hours. Her only evidence is that she herself finds the library closes too early. What is the main problem?", options:[
-     {t:"One person’s experience isn’t evidence about all students", ok:true, why:"Personal experience is an example. A report’s 根拠 must support a general claim, so she needs data or sources: usage figures, a survey, studies from other universities."},
-     {t:"She should write in です・ます style", why:"Style isn’t the problem here; reports are usually in である style anyway."},
-     {t:"Her claim is too clear", why:"A clear claim is a strength. The weakness is the evidence."},
-     {t:"She should not mention the library or its opening hours at all", why:"The topic is fine. It needs better evidence."}
+     {t:"One person’s experience isn’t evidence about all students", ok:true, why:"Mei’s own experience is only one example. The 根拠 in a report must support a general claim, so she needs data or sources, such as usage figures, a survey or studies from other universities."},
+     {t:"She should write in です・ます style", why:"Mei’s problem isn’t the style, and reports are usually in である style anyway."},
+     {t:"Her claim is too clear", why:"A clear claim is a strength. Mei’s weak point is the evidence."},
+     {t:"She should not mention the library or its opening hours at all", why:"The topic is fine, but Mei needs better evidence for it."}
    ]},
    {id:"e1u7-q08", lesson:"e1u7-l1", level:2, q:"Which sentence best states a claim (主張) in a report?", options:[
-     {t:"本レポートでは、授業の録画公開は学生の復習を支える有効な手段であると主張する。", ok:true, why:"A clear, arguable position introduced with 本レポートでは and 主張する."},
-     {t:"授業の録画については、賛成の人も反対の人もいると思う。", why:"No position, and ～と思う is personal."},
-     {t:"録画があると、正直とても助かります。", why:"A personal feeling in conversational style (正直, です・ます)."},
-     {t:"授業の録画について、いろいろ調べてみた。", why:"Describes an activity, not a claim; ～てみた is conversational."}
+     {t:"本レポートでは、授業の録画公開は学生の復習を支える有効な手段であると主張する。", ok:true, why:"The writer takes a clear position that others could argue with, and introduces it with 本レポートでは and 主張する."},
+     {t:"授業の録画については、賛成の人も反対の人もいると思う。", why:"The writer doesn’t take a position here, and ～と思う is personal."},
+     {t:"録画があると、正直とても助かります。", why:"This is a personal feeling in conversational style (正直, です・ます)."},
+     {t:"授業の録画について、いろいろ調べてみた。", why:"The writer describes an activity and doesn’t make a claim. ～てみた is also conversational."}
    ]},
    {id:"e1u7-q09", lesson:"e1u7-l1", level:3, q:"Oluwaseun has to write a short reaction sheet (リアクションペーパー) after a lecture, and the teacher asks “What did you find interesting?” Which is true?", options:[
-     {t:"Personal reactions are appropriate, because the teacher asked for them", ok:true, why:"Reaction sheets and reflections are not reports. The teacher’s instructions decide what they contain."},
-     {t:"He must write a full 論証型 report with references", why:"That isn’t what the task asks. Answer the question you were given."},
-     {t:"Personal reactions are never acceptable in writing at a Japanese university", why:"They are fine where the task asks for them, as here."},
-     {t:"He must write in 原稿用紙 format", why:"Nothing in the task says so; the format follows the teacher’s instructions."}
+     {t:"Personal reactions are appropriate, because the teacher asked for them", ok:true, why:"Reaction sheets and reflections aren’t reports. The teacher’s instructions decide what goes into them, and this teacher asked what Oluwaseun found interesting."},
+     {t:"He must write a full 論証型 report with references", why:"The task doesn’t ask for a 論証型 report. Oluwaseun should answer the question that he was given."},
+     {t:"Personal reactions are never acceptable in writing at a Japanese university", why:"Personal reactions are fine when the task asks for them, and this one does."},
+     {t:"He must write in 原稿用紙 format", why:"The task doesn’t mention 原稿用紙. The format follows the teacher’s instructions."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e1u7-q10", lesson:"e1u7-l2", level:1, q:"What are the usual jobs of a report’s 序論 (はじめに)?", options:[
-     {t:"Background, question, aim and a preview of the structure", ok:true, why:"These four moves let the reader know why the topic matters, what is asked and how the report proceeds."},
-     {t:"All the evidence and data", why:"Evidence belongs in the 本論."},
-     {t:"A summary and remaining issues", why:"That is the job of the 結論 (おわりに)."},
-     {t:"Only the title, the writer’s name and their student number", why:"Those belong on the cover or header, not in the introduction."}
+     {t:"Background, question, aim and a preview of the structure", ok:true, why:"After these four parts, the reader knows why the topic matters, what you’re asking and how the report will proceed."},
+     {t:"All the evidence and data", why:"Evidence and data belong in the 本論."},
+     {t:"A summary and remaining issues", why:"You sum up and name the remaining issues in the 結論 (おわりに)."},
+     {t:"Only the title, the writer’s name and their student number", why:"The title, name and student number go on the cover or in the header, not in the introduction."}
    ]},
    {id:"e1u7-q11", lesson:"e1u7-l2", level:2, q:"Which sentence would most likely open a report’s おわりに?", options:[
-     {t:"以上、本レポートでは地方の公共交通の課題について検討した。", ok:true, why:"以上 and the past 検討した look back over the whole report: a standard opening for the conclusion."},
-     {t:"近年、地方の公共交通が注目されている。", why:"This sets out background: a typical introduction sentence."},
-     {t:"第一に、利用者数が減少している。", why:"A numbered point with evidence belongs in the body."},
-     {t:"以下、まず現状を確認し、次に事例を比較する。", why:"A preview of what follows belongs in the introduction."}
+     {t:"以上、本レポートでは地方の公共交通の課題について検討した。", ok:true, why:"以上 and the past form 検討した look back over the whole report. Many conclusions open this way."},
+     {t:"近年、地方の公共交通が注目されている。", why:"This sentence sets out the background, so you’d expect it in the introduction."},
+     {t:"第一に、利用者数が減少している。", why:"第一に introduces a numbered point with evidence, and that belongs in the body."},
+     {t:"以下、まず現状を確認し、次に事例を比較する。", why:"This sentence previews what follows, so it belongs in the introduction."}
    ]},
    {id:"e1u7-q12", lesson:"e1u7-l2", level:1, q:"How do you mark the start of a new paragraph in a Japanese report?", options:[
-     {t:"Start a new line and indent it by one character", ok:true, why:"一字下げ on a new line is the standard paragraph mark."},
-     {t:"Leave a blank line between paragraphs, with no indent", why:"Common online, but in reports the one-character indent is standard."},
-     {t:"Underline the first word", why:"Underlining doesn’t mark paragraphs."},
-     {t:"Continue on the same line after 「。」", why:"Then there is no paragraph break at all."}
+     {t:"Start a new line and indent it by one character", ok:true, why:"In Japanese reports, a new line with 一字下げ is the standard way to mark a paragraph."},
+     {t:"Leave a blank line between paragraphs, with no indent", why:"Blank lines are common online, but in reports the one-character indent is standard."},
+     {t:"Underline the first word", why:"Underlining a word doesn’t mark a new paragraph."},
+     {t:"Continue on the same line after 「。」", why:"If you continue on the same line, there’s no paragraph break at all."}
    ]},
    {id:"e1u7-q13", lesson:"e1u7-l2", level:2, q:"Where does the 中心文 usually go in a paragraph in a Japanese report?", options:[
-     {t:"At the start, so the reader knows the point first", ok:true, why:"Guides recommend point-first paragraphs in academic writing. Readers skim first sentences to follow the argument."},
-     {t:"Always at the very end, like a surprise", why:"Some essays build to the point, but report guides advise point first."},
-     {t:"In the middle, between two examples", why:"A point hidden in the middle is easy to miss."},
-     {t:"In a footnote", why:"The main point belongs in the paragraph itself."}
+     {t:"At the start, so the reader knows the point first", ok:true, why:"Guides recommend giving the point first in academic writing. Readers often skim the first sentences to follow the argument."},
+     {t:"Always at the very end, like a surprise", why:"Some essays build up to the point, but guides for reports advise you to give it first."},
+     {t:"In the middle, between two examples", why:"Readers can easily miss a point that’s hidden in the middle."},
+     {t:"In a footnote", why:"The main point belongs in the paragraph itself, where every reader will see it."}
    ]},
    {id:"e1u7-q14", lesson:"e1u7-l2", level:3, q:"Ahmed’s paragraph starts 「オンライン授業には、通学時間を節約できるという利点がある。」 Which sentence does **not** belong in this paragraph?", options:[
-     {t:"また、大学の学食は値段が安い。", ok:true, why:"A different topic (cafeteria prices). It breaks the one-topic rule."},
-     {t:"調査では、回答者の多くが片道1時間以上かけて通学していた。", why:"Supports the point by showing how much time commuting takes."},
-     {t:"オンライン授業では、その時間を学習や休息に充てることができる。", why:"Explains how the saved time can be used: supports the point."},
-     {t:"このように、通学時間の節約は学生にとって大きな利点といえる。", why:"A closing sentence that returns to the point."}
+     {t:"また、大学の学食は値段が安い。", ok:true, why:"Cafeteria prices are a different topic, so this sentence breaks the rule of one topic per paragraph."},
+     {t:"調査では、回答者の多くが片道1時間以上かけて通学していた。", why:"This sentence supports the point, because it shows how much time commuting takes."},
+     {t:"オンライン授業では、その時間を学習や休息に充てることができる。", why:"This sentence supports the point by explaining how students can use the time they save."},
+     {t:"このように、通学時間の節約は学生にとって大きな利点といえる。", why:"This closing sentence returns to the point of the paragraph, so it belongs there."}
    ]},
    {id:"e1u7-q15", lesson:"e1u7-l2", level:2, q:"Which connector is most suitable for opening a contrasting paragraph in a report?", options:[
-     {t:"一方、", ok:true, why:"一方 introduces the other side or a contrast, in written style."},
-     {t:"でも、", why:"でも is spoken; use しかし or 一方 in a report."},
-     {t:"なので、", why:"なので shows a cause, not a contrast, and at the start of a sentence it is avoided in formal reports."},
+     {t:"一方、", ok:true, why:"一方 introduces the other side or a contrast, and it’s written style."},
+     {t:"でも、", why:"でも is spoken language. In a report, use しかし or 一方."},
+     {t:"なので、", why:"なので shows a cause, not a contrast. Formal reports also avoid it at the start of a sentence."},
      {t:"あと、", why:"あと is a spoken way to add a point, and it doesn’t show contrast."}
    ]},
    {id:"e1u7-q16", lesson:"e1u7-l2", level:1, q:"In a thesis, what does 「第2章 第3節」 mean?", options:[
-     {t:"Chapter 2, section 3", ok:true, why:"章 is a chapter and 節 a section within it."},
-     {t:"Page 2, line 3", why:"Pages are 頁 or ページ; lines are 行."},
-     {t:"Section 2, paragraph 3", why:"章 is a chapter, not a section; paragraphs are 段落."},
-     {t:"Version 2, draft 3", why:"章 and 節 are parts of the text, not versions."}
+     {t:"Chapter 2, section 3", ok:true, why:"章 is a chapter, and 節 is a section within a chapter."},
+     {t:"Page 2, line 3", why:"A page would be 頁 or ページ, and a line would be 行."},
+     {t:"Section 2, paragraph 3", why:"章 means chapter, not section, and a paragraph would be 段落."},
+     {t:"Version 2, draft 3", why:"章 and 節 are parts of the text. They don’t refer to versions or drafts."}
    ]},
    {id:"e1u7-q17", lesson:"e1u7-l2", level:3, q:"Kenji’s conclusion ends: 「また、留学生の就職問題も重要である。」 His report never discussed employment. What is the best advice?", options:[
-     {t:"Remove it, move it to the body, or label it as a remaining issue", ok:true, why:"A conclusion shouldn’t open a new topic. If it matters, it belongs in the body, or clearly presented as a remaining issue (今後の課題)."},
-     {t:"Keep it: conclusions should end with a new idea", why:"New topics in the conclusion confuse the reader and suggest the report is unfinished."},
-     {t:"Expand it into three more paragraphs at the end of the conclusion", why:"That turns the conclusion into a second body on a new topic."},
-     {t:"Move it to the title", why:"The title should reflect what the report discusses, which this isn’t."}
+     {t:"Remove it, move it to the body, or label it as a remaining issue", ok:true, why:"A conclusion shouldn’t open a new topic. If employment matters, Kenji can discuss it in the body or clearly present it as a remaining issue (今後の課題)."},
+     {t:"Keep it: conclusions should end with a new idea", why:"A new topic in the conclusion confuses the reader and makes the report seem unfinished."},
+     {t:"Expand it into three more paragraphs at the end of the conclusion", why:"Then the conclusion would turn into a second body on a new topic."},
+     {t:"Move it to the title", why:"The title should reflect what the report discusses, and this report doesn’t discuss employment."}
    ]},
    {id:"e1u7-q18", lesson:"e1u7-l2", level:2, q:"What is a reverse outline used for?", options:[
-     {t:"Listing each paragraph’s first sentence to check the argument", ok:true, why:"If the list reads like a summary of your argument, the paragraphs work and the argument flows; gaps and repeats show up at once."},
-     {t:"Writing the conclusion first", why:"That is a drafting choice, not a reverse outline."},
-     {t:"Reversing the order of all paragraphs to see if it reads better", why:"A reverse outline checks the order; it doesn’t reverse it."},
-     {t:"Translating the outline into English", why:"Not what the term means."}
+     {t:"Listing each paragraph’s first sentence to check the argument", ok:true, why:"If the list reads like a summary of your argument, the paragraphs are in good order. You’ll also notice gaps and repeats right away."},
+     {t:"Writing the conclusion first", why:"Some people do write the conclusion first, but that’s a way of drafting. It isn’t a reverse outline."},
+     {t:"Reversing the order of all paragraphs to see if it reads better", why:"A reverse outline helps you check the order of the paragraphs. You don’t actually reverse them."},
+     {t:"Translating the outline into English", why:"A reverse outline has nothing to do with translation."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e1u7-q19", lesson:"e1u7-l3", level:1, q:"In a direct quotation, the original contains 「」. What happens to them inside your quotation?", options:[
      {t:"They become 『』", ok:true, why:"Quotations inside quotations use 『』, so the reader can see where your quotation ends."},
-     {t:"They stay as 「」", why:"Nested 「」 make it unclear where the quotation ends."},
-     {t:"They are removed", why:"A direct quotation copies the original exactly; the inner marks change form but stay."},
-     {t:"They become English quotation marks", why:"English marks are not used in Japanese text for this."}
+     {t:"They stay as 「」", why:"If you put 「」 inside 「」, it’s unclear where the quotation ends."},
+     {t:"They are removed", why:"A direct quotation copies the original exactly. The inner marks change their form, but they stay."},
+     {t:"They become English quotation marks", why:"Japanese text doesn’t use English quotation marks for this."}
    ]},
    {id:"e1u7-q20", lesson:"e1u7-l3", level:2, q:"Which is a correct **indirect** quotation?", options:[
-     {t:"佐藤（2019）によると、地域の図書館は住民が情報に出会う場所だという。", ok:true, why:"The idea is in the writer’s words, with ～によると…という and the source, and no 「」."},
-     {t:"佐藤（2019）によると、「地域の図書館は、情報の入り口である」。", why:"Exact words in 「」 make this a direct quotation, and the sentence has no reporting ending."},
-     {t:"地域の図書館は住民が情報に出会う場所らしい。", why:"No source, and らしい is spoken hearsay."},
-     {t:"佐藤さんが言うには、図書館は情報の入り口っぽい。", why:"Spoken (言うには, っぽい), no year, and さん is not used for cited authors."}
+     {t:"佐藤（2019）によると、地域の図書館は住民が情報に出会う場所だという。", ok:true, why:"The writer puts the idea in their own words, uses ～によると…という and names the source. There’s no 「」, because no exact words are copied."},
+     {t:"佐藤（2019）によると、「地域の図書館は、情報の入り口である」。", why:"The exact words in 「」 make this a direct quotation. The sentence also has no reporting ending."},
+     {t:"地域の図書館は住民が情報に出会う場所らしい。", why:"The sentence names no source, and らしい is spoken hearsay."},
+     {t:"佐藤さんが言うには、図書館は情報の入り口っぽい。", why:"言うには and っぽい are spoken language, and the year is missing. You also don’t use さん for authors you cite."}
    ]},
    {id:"e1u7-q21", lesson:"e1u7-l3", level:1, q:"What is 孫引き?", options:[
-     {t:"Citing a second-hand quotation as if you had read the original", ok:true, why:"孫 (grandchild) refers to taking the quotation second-hand: you only saw it quoted in another source."},
-     {t:"Quoting your own earlier work in a new report without saying so", why:"Reusing your own work without saying so is self-plagiarism, a different issue."},
-     {t:"Quoting more than three lines", why:"That is a long quotation, set as a block."},
+     {t:"Citing a second-hand quotation as if you had read the original", ok:true, why:"孫 means “grandchild”. The word refers to a second-hand quotation, one that you only saw quoted in another source."},
+     {t:"Quoting your own earlier work in a new report without saying so", why:"If you reuse your own work without saying so, that’s self-plagiarism, which is a different issue."},
+     {t:"Quoting more than three lines", why:"A quotation of more than three lines is a long quotation, and you set it as a block."},
      {t:"Citing a source by its page number instead of the author’s name", why:"Page numbers are a normal part of citing."}
    ]},
    {id:"e1u7-q22", lesson:"e1u7-l3", level:3, q:"Ana found a quotation from 鈴木（1985） in 山田（2020）, page 34. Her library doesn’t have 鈴木’s book. What should she do?", options:[
-     {t:"Show that she took it from 山田, for example （山田 2020: 34 より再引用）, and list 山田 2020 in her references", ok:true, why:"When the original can’t be read, showing both sources is honest and lets readers check."},
-     {t:"Cite only 鈴木（1985） as if she had read it", why:"That is 孫引き: it hides that she relies on 山田’s reading of 鈴木."},
-     {t:"Cite nothing, since the quotation is famous", why:"A quotation always needs a source."},
-     {t:"Change a few words so it doesn’t need a citation", why:"That would be patchwriting and still plagiarism."}
+     {t:"Show that she took it from 山田, for example （山田 2020: 34 より再引用）, and list 山田 2020 in her references", ok:true, why:"If you can’t read the original, it’s honest to show both sources. Readers can then check them."},
+     {t:"Cite only 鈴木（1985） as if she had read it", why:"This would be 孫引き. It hides that Ana relies on 山田’s reading of 鈴木."},
+     {t:"Cite nothing, since the quotation is famous", why:"A quotation always needs a source, even a famous one."},
+     {t:"Change a few words so it doesn’t need a citation", why:"Changing a few words is called patchwriting, and it’s still plagiarism."}
    ]},
    {id:"e1u7-q23", lesson:"e1u7-l3", level:2, q:"A study showed, with clear data, that a policy reduced waiting times, and you accept its finding. Which verb fits best?", options:[
-     {t:"明らかにした", ok:true, why:"明らかにする presents a finding as established, signaling that you accept it."},
-     {t:"主張している", why:"主張 frames the result as a position others might dispute, which undersells a finding you accept."},
-     {t:"感じている", why:"Studies don’t “feel”; the verb reports emotion."},
-     {t:"言っている", why:"Spoken style; not used for written sources in reports."}
+     {t:"明らかにした", ok:true, why:"明らかにする presents a finding as established, so it tells the reader that you accept it."},
+     {t:"主張している", why:"主張 presents the result as a position that others might dispute. That’s too weak for a finding you accept."},
+     {t:"感じている", why:"Studies don’t “feel” anything, and 感じる reports an emotion."},
+     {t:"言っている", why:"言っている is spoken style. Reports don’t use it for written sources."}
    ]},
    {id:"e1u7-q24", lesson:"e1u7-l3", level:1, q:"How do Japanese guides usually recommend presenting a long quotation?", options:[
-     {t:"As a separate block, indented, without 「」, with the source", ok:true, why:"Layout shows it is quoted, and the paragraph stays readable."},
-     {t:"Inside 「」 in the middle of a paragraph, however long the quotation is", why:"Long quotations in running text are hard to read; guides recommend a block."},
-     {t:"In 『』", why:"『』 is for titles and inner quotations."},
-     {t:"In bold type", why:"Bold doesn’t mark quotations."}
+     {t:"As a separate block, indented, without 「」, with the source", ok:true, why:"The layout shows that the text is quoted, and your paragraph stays easy to read."},
+     {t:"Inside 「」 in the middle of a paragraph, however long the quotation is", why:"Long quotations are hard to read in running text, so guides recommend a block."},
+     {t:"In 『』", why:"『』 is for titles and for quotations inside quotations."},
+     {t:"In bold type", why:"Bold type doesn’t mark a quotation."}
    ]},
    {id:"e1u7-q25", lesson:"e1u7-l3", level:3, q:"Which sentence quotes a source correctly in **direct** form? (Original in 田中 2018, p. 12: 「大学は、学び方を学ぶ場所である。」)", options:[
-     {t:"田中（2018）は、「大学は、学び方を学ぶ場所である」（p. 12）と述べている。", ok:true, why:"Exact words in 「」, final 「。」 dropped before と, page and citation given."},
-     {t:"田中（2018）は、「大学は、学び方を学ぶ場所である。」と述べている。", why:"The original’s final 「。」 is usually dropped before と, and the page is missing."},
-     {t:"田中（2018）は、「大学は学ぶ場所だ」（p. 12）と述べている。", why:"The wording has been changed. A direct quotation must copy exactly."},
-     {t:"田中は、大学は学び方を学ぶ場所であると言っている。", why:"Exact words without 「」, no year, and spoken 言っている."}
+     {t:"田中（2018）は、「大学は、学び方を学ぶ場所である」（p. 12）と述べている。", ok:true, why:"The exact words are in 「」, and the final 「。」 is dropped before と. The author, year and page are all given."},
+     {t:"田中（2018）は、「大学は、学び方を学ぶ場所である。」と述べている。", why:"You usually drop the original’s final 「。」 before と. The page number is also missing."},
+     {t:"田中（2018）は、「大学は学ぶ場所だ」（p. 12）と述べている。", why:"The wording has been changed. A direct quotation must copy the original exactly."},
+     {t:"田中は、大学は学び方を学ぶ場所であると言っている。", why:"The sentence uses the author’s exact words without 「」 and gives no year. 言っている is also spoken style."}
    ]},
    {id:"e1u7-q26", lesson:"e1u7-l3", level:2, q:"Which statement about 述べている and 述べた is correct?", options:[
-     {t:"Both are correct; 述べている is the usual default for citing published work", ok:true, why:"ている presents the view as standing in the text; the past form is also used, for example for a past statement."},
-     {t:"Only 述べた is correct in academic Japanese, because citations are in the past", why:"述べている is very common for published work."},
-     {t:"述べている is spoken style", why:"It is fully written style."},
-     {t:"Reports must use 述べています", why:"です・ます is not used in である-style reports."}
+     {t:"Both are correct; 述べている is the usual default for citing published work", ok:true, why:"ている presents the view as something that stands in the text. The past form is also used, for example for a past statement."},
+     {t:"Only 述べた is correct in academic Japanese, because citations are in the past", why:"述べている is very common when you cite published work."},
+     {t:"述べている is spoken style", why:"述べている is fully written style."},
+     {t:"Reports must use 述べています", why:"Reports in である style don’t use です・ます."}
    ]},
    {id:"e1u7-q27", lesson:"e1u7-l3", level:2, q:"Which ending is best for reporting a cited idea in a report?", options:[
-     {t:"～とされる", ok:true, why:"A written, neutral way to report a view, used with a source."},
-     {t:"～らしい", why:"Spoken hearsay; it sounds like passing on rumors."},
-     {t:"～とのことだ", why:"Conversational, typical of passing on a message."},
-     {t:"～って言われてる", why:"Very colloquial (って, contracted ている)."}
+     {t:"～とされる", ok:true, why:"～とされる is a neutral, written way to report a view. You use it together with a source."},
+     {t:"～らしい", why:"～らしい is spoken hearsay, so it sounds as if you’re passing on rumors."},
+     {t:"～とのことだ", why:"～とのことだ is conversational. You’d typically use it to pass on a message."},
+     {t:"～って言われてる", why:"って and the shortened ている (てる) make this very colloquial."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e1u7-q28", lesson:"e1u7-l4", level:1, q:"Who usually decides the reference format for a course report in Japan?", options:[
-     {t:"The instructor (or the department’s rules)", ok:true, why:"There is no single national standard, so the instructor’s or department’s format decides."},
-     {t:"A single national standard that every university must follow", why:"No such standard exists for university reports."},
-     {t:"Whatever the student prefers, changing between entries", why:"Whatever format you use must be consistent."},
-     {t:"SIST 02, which is updated every year", why:"SIST 02 was last revised in 2007 and the SIST project ended in fiscal year 2011."}
+     {t:"The instructor (or the department’s rules)", ok:true, why:"Japan has no single national standard, so you follow the format of your instructor or department."},
+     {t:"A single national standard that every university must follow", why:"There’s no national standard for university reports."},
+     {t:"Whatever the student prefers, changing between entries", why:"Your format has to be consistent, so it can’t change from entry to entry."},
+     {t:"SIST 02, which is updated every year", why:"SIST 02 was last revised in 2007, and the SIST project ended in fiscal year 2011."}
    ]},
    {id:"e1u7-q29", lesson:"e1u7-l4", level:2, q:"In the common humanities pattern, which marks go around a journal name and around an article title?", options:[
-     {t:"Journal 『』, article 「」", ok:true, why:"The larger publication (book, journal) takes 『』; the item inside it takes 「」."},
-     {t:"Journal 「」, article 『』", why:"Swapped: the journal is the larger publication and takes 『』."},
-     {t:"Both 「」", why:"Then readers can’t tell the article from the journal."},
-     {t:"Both in English quotation marks", why:"English marks aren’t used for Japanese titles."}
+     {t:"Journal 『』, article 「」", ok:true, why:"The larger publication (a book or journal) takes 『』, and the item inside it takes 「」."},
+     {t:"Journal 「」, article 『』", why:"The marks are swapped. The journal is the larger publication, so it takes 『』."},
+     {t:"Both 「」", why:"If both are in 「」, readers can’t tell the article from the journal."},
+     {t:"Both in English quotation marks", why:"Japanese titles don’t use English quotation marks."}
    ]},
    {id:"e1u7-q30", lesson:"e1u7-l4", level:2, q:"Which list is in correct 五十音順?", options:[
-     {t:"[石井]{いしい}、[加藤]{かとう}、[高橋]{たかはし}、[松本]{まつもと}", ok:true, why:"The kana readings start with い, か, た and ま, in that order."},
-     {t:"[加藤]{かとう}、[石井]{いしい}、[松本]{まつもと}、[高橋]{たかはし}", why:"か comes after い, and ま after た."},
-     {t:"[高橋]{たかはし}、[松本]{まつもと}、[石井]{いしい}、[加藤]{かとう}", why:"This ignores the あいうえお order of the readings."},
-     {t:"[松本]{まつもと}、[高橋]{たかはし}、[加藤]{かとう}、[石井]{いしい}", why:"This is the reverse order."}
+     {t:"[石井]{いしい}、[加藤]{かとう}、[高橋]{たかはし}、[松本]{まつもと}", ok:true, why:"The readings start with い, か, た and ま, and that’s their order in the 五十音."},
+     {t:"[加藤]{かとう}、[石井]{いしい}、[松本]{まつもと}、[高橋]{たかはし}", why:"In 五十音順, か comes after い, and ま comes after た."},
+     {t:"[高橋]{たかはし}、[松本]{まつもと}、[石井]{いしい}、[加藤]{かとう}", why:"This list doesn’t follow the あいうえお order of the readings."},
+     {t:"[松本]{まつもと}、[高橋]{たかはし}、[加藤]{かとう}、[石井]{いしい}", why:"This list is in reverse order."}
    ]},
    {id:"e1u7-q31", lesson:"e1u7-l4", level:1, q:"What does 公用文作成の考え方 (2022) say about using 「，」 as a comma?", options:[
-     {t:"It may be used in horizontal writing, but a document should not mix it with 「、」", ok:true, why:"「、」 is the rule; 「，」 is allowed in horizontal writing; no mixing."},
+     {t:"It may be used in horizontal writing, but a document should not mix it with 「、」", ok:true, why:"「、」 is the rule, but 「，」 is allowed in horizontal writing as long as you don’t mix the two."},
      {t:"It is required in all horizontal writing", why:"The 2022 guidance makes 「、」 the rule and 「，」 an option."},
-     {t:"It is banned", why:"It is explicitly allowed in horizontal writing."},
-     {t:"It should be mixed with 「、」 for variety", why:"The guidance warns against mixing."}
+     {t:"It is banned", why:"The guidance explicitly allows 「，」 in horizontal writing."},
+     {t:"It should be mixed with 「、」 for variety", why:"The guidance warns against mixing the two."}
    ]},
    {id:"e1u7-q32", lesson:"e1u7-l4", level:3, q:"Sun-hee’s draft uses 「、」 in the text but 「，」 in the figure captions. Her department doesn’t specify a pair. What should she do?", options:[
-     {t:"Choose one pair and use it everywhere, including captions", ok:true, why:"Consistency across the whole document is the rule every guide agrees on."},
-     {t:"Leave it: captions don’t count", why:"Captions are part of the document; mixed punctuation is visible there too."},
-     {t:"Use 「，」 in odd-numbered pages only", why:"Arbitrary variation is exactly what to avoid."},
-     {t:"Remove all commas from the captions so that nothing is mixed", why:"That can make captions hard to read; the fix is consistency, not removal."}
+     {t:"Choose one pair and use it everywhere, including captions", ok:true, why:"Every guide agrees that punctuation should be consistent across the whole document."},
+     {t:"Leave it: captions don’t count", why:"Captions are part of the document, and readers notice mixed punctuation there too."},
+     {t:"Use 「，」 in odd-numbered pages only", why:"Then the punctuation would change for no reason, and that’s what Sun-hee should avoid."},
+     {t:"Remove all commas from the captions so that nothing is mixed", why:"Captions without commas can be hard to read. Sun-hee needs to make the punctuation consistent, not remove it."}
    ]},
    {id:"e1u7-q33", lesson:"e1u7-l4", level:2, q:"Which is never appropriate in a Japanese report?", options:[
-     {t:"Half-width katakana such as ﾚﾎﾟｰﾄ", ok:true, why:"Half-width katakana is a leftover from old systems; reports use full-width katakana."},
-     {t:"Half-width digits such as 2026年", why:"Many guides and journals prefer half-width digits."},
+     {t:"Half-width katakana such as ﾚﾎﾟｰﾄ", ok:true, why:"Half-width katakana is left over from old systems. Reports use full-width katakana."},
+     {t:"Half-width digits such as 2026年", why:"Half-width digits are fine, and many guides and journals prefer them."},
      {t:"Full-width parentheses （） around a citation", why:"Full-width parentheses are normal in Japanese text."},
-     {t:"「」 around a short quotation", why:"That is the standard quotation mark."}
+     {t:"「」 around a short quotation", why:"「」 is the standard quotation mark in Japanese."}
    ]},
    {id:"e1u7-q34", lesson:"e1u7-l4", level:1, q:"In 縦書き (vertical writing), how are numbers usually written?", options:[
      {t:"In kanji numerals, such as 二〇二六年", ok:true, why:"Vertical text normally uses kanji numerals."},
-     {t:"In half-width Arabic digits only", why:"Arabic digits are the norm in horizontal writing; vertical text usually uses kanji."},
-     {t:"In Roman numerals", why:"Not used for ordinary numbers in Japanese text."},
-     {t:"Spelled out in katakana", why:"Numbers aren’t written in katakana."}
+     {t:"In half-width Arabic digits only", why:"Arabic digits are the norm in horizontal writing, but vertical text usually uses kanji."},
+     {t:"In Roman numerals", why:"Japanese text doesn’t use Roman numerals for ordinary numbers."},
+     {t:"Spelled out in katakana", why:"Japanese numbers aren’t written out in katakana."}
    ]},
    {id:"e1u7-q35", lesson:"e1u7-l4", level:3, q:"Ravi cites 「長谷川（2019）」 in his text. Where does 長谷川 go in a reference list ordered by 五十音順?", options:[
      {t:"Under は, by its reading はせがわ", ok:true, why:"五十音順 follows the reading, and 長谷川 is read はせがわ."},
-     {t:"Under ち, because 長 can be read ちょう", why:"Sorting goes by how the name is actually read, not by another reading of its first kanji."},
+     {t:"Under ち, because 長 can be read ちょう", why:"You sort by how the name is actually read. It doesn’t matter that its first kanji has another reading."},
      {t:"At the end, because it has three kanji", why:"The number of kanji doesn’t affect the order."},
      {t:"Under な, because 長 can be read なが", why:"The family name is read はせがわ, so it goes under は."}
    ]},
    {id:"e1u7-q36", lesson:"e1u7-l4", level:2, q:"What should a reference to a web page include in most Japanese styles?", options:[
-     {t:"Author or organization, year, page title, URL and the date you viewed it", ok:true, why:"Pages change, so the viewing date (閲覧日) matters, along with who published it and where."},
-     {t:"Only the URL", why:"A bare URL doesn’t tell the reader who wrote it or when you saw it."},
+     {t:"Author or organization, year, page title, URL and the date you viewed it", ok:true, why:"Web pages change, so the date you viewed it (閲覧日) matters. The reader also needs to know who published the page and where."},
+     {t:"Only the URL", why:"With only a URL, the reader doesn’t know who wrote the page or when you saw it."},
      {t:"Only the search words you used", why:"Search words don’t identify a source."},
-     {t:"The name of your browser", why:"Not part of a citation."}
+     {t:"The name of your browser", why:"It doesn’t matter to the reader which browser you used, so it isn’t part of a citation."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e1u7-q37", lesson:"e1u7-l5", level:1, q:"How many squares does a small 「ゃ」 take on 原稿用紙?", options:[
-     {t:"One full square", ok:true, why:"Small kana take a full square, placed in a corner of it."},
-     {t:"Half a square", why:"Small kana are smaller characters but still take a full square."},
-     {t:"None: it shares a square with the kana before it", why:"Small kana never share a square. Only punctuation shares one: a 「、」 or 「。」 that would start a line, or 。 written together with a closing 」."},
+     {t:"One full square", ok:true, why:"Small kana take a full square, and you write them in one corner of it."},
+     {t:"Half a square", why:"Small kana are smaller characters, but they still take a full square."},
+     {t:"None: it shares a square with the kana before it", why:"Small kana never share a square. Only punctuation can: a 「、」 or 「。」 that would start a line, or a 。 written together with a closing 」."},
      {t:"Two squares", why:"Two squares are for 「……」 and 「――」."}
    ]},
    {id:"e1u7-q38", lesson:"e1u7-l5", level:2, q:"On 400字詰め原稿用紙, how many lines and squares per line does one sheet have?", options:[
-     {t:"20 lines of 20 squares", ok:true, why:"20 × 20 = 400."},
-     {t:"40 lines of 10 squares", why:"That multiplies to 400 but isn’t the standard layout."},
-     {t:"10 lines of 40 squares", why:"Not the standard layout."},
-     {t:"25 lines of 16 squares", why:"Not the standard layout."}
+     {t:"20 lines of 20 squares", ok:true, why:"20 lines × 20 squares = 400 squares."},
+     {t:"40 lines of 10 squares", why:"40 × 10 is also 400, but it isn’t the standard layout."},
+     {t:"10 lines of 40 squares", why:"10 × 40 is also 400, but the sheets aren’t laid out this way."},
+     {t:"25 lines of 16 squares", why:"25 × 16 also makes 400, but standard sheets have a different layout."}
    ]},
    {id:"e1u7-q39", lesson:"e1u7-l5", level:2, q:"Which is plagiarism in a Japanese report?", options:[
-     {t:"Translating a paragraph from an English article into Japanese without citing it", ok:true, why:"The ideas and evidence belong to the original author; translation needs a citation."},
-     {t:"Quoting one sentence in 「」 with author, year and page", why:"A correctly marked and cited quotation."},
-     {t:"Summarizing an article in your own words with its source", why:"Normal, honest use of a source."},
-     {t:"Stating that Tokyo is Japan’s capital without a source", why:"General knowledge needs no citation."}
+     {t:"Translating a paragraph from an English article into Japanese without citing it", ok:true, why:"The ideas and evidence belong to the original author, so a translation needs a citation."},
+     {t:"Quoting one sentence in 「」 with author, year and page", why:"The quotation is marked and cited correctly, so this isn’t plagiarism."},
+     {t:"Summarizing an article in your own words with its source", why:"Summarizing in your own words and naming the source is a normal, honest way to use an article."},
+     {t:"Stating that Tokyo is Japan’s capital without a source", why:"It’s general knowledge that Tokyo is the capital, so you don’t need a citation."}
    ]},
    {id:"e1u7-q40", lesson:"e1u7-l5", level:3, q:"Priya’s course allows AI for checking language if students disclose it. She used an AI tool to flag spoken expressions in her own draft. What should she do?", options:[
-     {t:"Check each suggestion herself and say how she used the tool", ok:true, why:"That follows the policy: language checking only, her own judgment on each suggestion, and a short note disclosing the use."},
-     {t:"Nothing: small language checks never need disclosure", why:"This course asks for disclosure, so she should give it."},
-     {t:"Let the tool rewrite every paragraph, since language checking is allowed", why:"Rewriting paragraphs goes beyond checking; the text would no longer be hers."},
-     {t:"Delete her draft and start again without any tools", why:"Not necessary: her use was allowed. She just needs to check and disclose."}
+     {t:"Check each suggestion herself and say how she used the tool", ok:true, why:"This follows the policy. Priya uses the tool only to check her language, judges each suggestion herself and adds a short note about how she used it."},
+     {t:"Nothing: small language checks never need disclosure", why:"This course asks students to disclose how they used AI, so Priya should do that."},
+     {t:"Let the tool rewrite every paragraph, since language checking is allowed", why:"If the tool rewrites whole paragraphs, that goes beyond checking. The text would no longer be Priya’s."},
+     {t:"Delete her draft and start again without any tools", why:"Priya doesn’t have to start again, because the course allowed what she did. She only needs to check the suggestions and disclose the use."}
    ]},
    {id:"e1u7-q41", lesson:"e1u7-l5", level:1, q:"On 原稿用紙, what do you do at the start of each paragraph?", options:[
-     {t:"Leave the first square blank", ok:true, why:"One-square indent (一字下げ) marks every new paragraph, and the start of the text."},
-     {t:"Leave the first line blank", why:"A blank line isn’t the paragraph mark on 原稿用紙, and it wastes squares."},
-     {t:"Write a number in the first square", why:"Paragraphs aren’t numbered."},
+     {t:"Leave the first square blank", ok:true, why:"A one-square indent (一字下げ) marks every new paragraph, and also the start of the text."},
+     {t:"Leave the first line blank", why:"A blank line doesn’t mark a paragraph on 原稿用紙, and it wastes squares."},
+     {t:"Write a number in the first square", why:"Paragraphs aren’t numbered on 原稿用紙."},
      {t:"Start in the first square with a 「、」", why:"Punctuation never starts a line."}
    ]},
    {id:"e1u7-q42", lesson:"e1u7-l5", level:3, q:"Luis writes his report in Spanish, translates it with a tool, edits a few words and submits it. The course is a Japanese writing course and says nothing about tools. What is the main problem?", options:[
-     {t:"The Japanese isn’t his own writing, and that is what is assessed", ok:true, why:"A Japanese writing course assesses the student’s Japanese. A machine translation is not that, so he should ask the teacher before using a tool like this."},
-     {t:"There is no problem, because the ideas and the arguments are his own", why:"The ideas are, but the Japanese writing is the tool’s."},
-     {t:"The problem is only that he didn’t use である style", why:"Style is not the main issue; authorship is."},
-     {t:"The problem is that he edited a few words", why:"Editing isn’t the problem; submitting machine-translated text as his own is."}
+     {t:"The Japanese isn’t his own writing, and that is what is assessed", ok:true, why:"A Japanese writing course assesses the student’s own Japanese, and a machine translation isn’t that. Luis should ask the teacher before he uses a tool like this."},
+     {t:"There is no problem, because the ideas and the arguments are his own", why:"The ideas are Luis’s own, but the tool wrote the Japanese."},
+     {t:"The problem is only that he didn’t use である style", why:"The style isn’t the main problem here. What matters is who wrote the text."},
+     {t:"The problem is that he edited a few words", why:"Luis may edit his text. The problem is that he submits machine-translated text as his own."}
    ]},
    {id:"e1u7-q43", lesson:"e1u7-l5", level:2, q:"Why do kanji conversion errors (変換ミス) such as 機会 for 機械 survive spell-checking?", options:[
-     {t:"Both are real words, so the checker sees nothing wrong", ok:true, why:"The kanji are valid; only the meaning is wrong, which slow reading catches."},
-     {t:"Spell-checkers don’t work on Japanese at all", why:"They can flag some errors, but not a real word in the wrong place."},
-     {t:"Because they are always in katakana", why:"They are kanji words."},
-     {t:"Because they only appear in headings", why:"They can appear anywhere."}
+     {t:"Both are real words, so the checker sees nothing wrong", ok:true, why:"The checker only sees that 機会 is a real word. It doesn’t notice that the meaning is wrong, but you will if you read slowly."},
+     {t:"Spell-checkers don’t work on Japanese at all", why:"Spell-checkers can flag some errors in Japanese, but not a real word in the wrong place."},
+     {t:"Because they are always in katakana", why:"機会 and 機械 are written in kanji, not in katakana."},
+     {t:"Because they only appear in headings", why:"Conversion errors can appear anywhere in a text."}
    ]},
    {id:"e1u7-q44", lesson:"e1u7-l5", level:3, q:"Grace is checking her report before submitting. Which of these is **not** on a sensible final checklist?", options:[
-     {t:"Replacing every である with です to sound more polite", ok:true, why:"Reports are usually in である style throughout; switching would create mixed or wrong style."},
-     {t:"Checking that every in-text citation appears in the reference list", why:"Matching citations and list is a key final check."},
-     {t:"Checking that one punctuation pair is used throughout", why:"Consistency of 、。 or ，． is part of the check."},
-     {t:"Reading the report aloud slowly to catch conversion errors", why:"A good habit for finding wrong kanji and spoken expressions."}
+     {t:"Replacing every である with です to sound more polite", ok:true, why:"Reports are usually in である style throughout. If Grace switched to です, she’d end up with a mixed or wrong style."},
+     {t:"Checking that every in-text citation appears in the reference list", why:"This check belongs on the list, because every citation in the text needs its entry in the references."},
+     {t:"Checking that one punctuation pair is used throughout", why:"Grace should check this. A report uses either 、。 or ，． all the way through."},
+     {t:"Reading the report aloud slowly to catch conversion errors", why:"Reading aloud is a good habit. It helps Grace find wrong kanji and spoken expressions."}
    ]},
    {id:"e1u7-q45", lesson:"e1u7-l5", level:1, q:"What does 自己剽窃 mean?", options:[
-     {t:"Reusing your own earlier work as new, without acknowledgment", ok:true, why:"Submitting a report you wrote for one course to another course, without permission or saying so, counts as self-plagiarism."},
-     {t:"Quoting yourself in a presentation", why:"Referring openly to your earlier work, with a citation, is fine."},
-     {t:"Writing about yourself in a report", why:"That is a style question, not plagiarism."},
-     {t:"Checking your own report for plagiarism with a detection tool before submitting", why:"That is responsible practice, not misconduct."}
+     {t:"Reusing your own earlier work as new, without acknowledgment", ok:true, why:"For example, you hand in a report for one course that you already wrote for another, without asking or saying so. That counts as self-plagiarism."},
+     {t:"Quoting yourself in a presentation", why:"You may refer openly to your earlier work if you cite it."},
+     {t:"Writing about yourself in a report", why:"Whether you write about yourself is a question of style. It has nothing to do with plagiarism."},
+     {t:"Checking your own report for plagiarism with a detection tool before submitting", why:"Checking your own report before you submit it is responsible, and it isn’t misconduct."}
    ]}
   ]
 });

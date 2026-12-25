@@ -126,19 +126,19 @@ ICA.addUnit({
     {id:"t1u4-l1-x1", after:1, type:"sort", q:"Sort each item: is it part of the internet itself (the delivery system), or a service that runs over it?", buckets:["The internet itself","A service that uses the internet"], items:[
       {t:"An undersea fiber-optic cable", b:0, why:"Packets travel through the cables, so the cables are part of the delivery system."},
       {t:"The routers in an ISP’s network", b:0, why:"Routers pass packets from one network to the next."},
-      {t:"A cell tower", b:0, why:"A cell tower is the first link for mobile data, connecting your phone to the provider’s network."},
+      {t:"A cell tower", b:0, why:"When you use mobile data, your phone connects to a cell tower first. The tower links it to the provider’s network."},
       {t:"The World Wide Web", b:1, why:"The web is one of many services. Its pages travel over the internet to your browser."},
       {t:"Email", b:1, why:"Email is a different service from the web, but both use the same internet."},
       {t:"A video-call app", b:1, why:"A video call is a service. Its packets travel over the internet like all the others."}
     ]},
     {id:"t1u4-l1-x9", after:2, type:"sort", q:"A packet has a header and a payload. Where is each thing kept?", buckets:["Header (the envelope)","Payload (the contents)"], items:[
-      {t:"The receiver’s IP address", b:0, why:"Addresses are written in the header, like the address on an envelope."},
-      {t:"The sender’s IP address", b:0, why:"The header also holds the return address, so replies can come back."},
-      {t:"A number that says where this piece fits", b:0, why:"The piece number in the header lets the receiver put the packets back in order."},
-      {t:"A small piece of a photo", b:1, why:"The payload is the actual data being sent."},
-      {t:"A few words of a chat message", b:1, why:"The words you send are data, so they travel in the payload."}
+      {t:"The receiver’s IP address", b:0, why:"The receiver’s address goes in the header, like the address on an envelope."},
+      {t:"The sender’s IP address", b:0, why:"The header also has the sender’s address, like a return address on an envelope, so replies can come back."},
+      {t:"A number that says where this piece fits", b:0, why:"The number of each piece is in the header, so the receiver can put the packets back in order."},
+      {t:"A small piece of a photo", b:1, why:"A piece of the photo is part of the data being sent, so it goes in the payload."},
+      {t:"A few words of a chat message", b:1, why:"The words of your message are data, so they travel in the payload."}
     ]},
-    {id:"t1u4-l1-x4", after:5, type:"number", q:"Lucía sends a **4.5 MB** photo. Each packet carries **1,500 bytes** of it. How many packets are needed? (1 MB = 1,000,000 bytes.)", answer:3000, tol:0, unit:"packets", why:"4.5 MB = 4,500,000 bytes. 4,500,000 ÷ 1,500 = 3,000 packets. In the Python Lab: `print(4500000 / 1500)` shows `3000.0`.", wrongs:[
+    {id:"t1u4-l1-x4", after:5, type:"number", q:"Lucía sends a **4.5 MB** photo. Each packet carries **1,500 bytes** of it. How many packets are needed? (1 MB = 1,000,000 bytes.)", answer:3000, tol:0, unit:"packets", why:"4.5 MB is 4,500,000 bytes, and 4,500,000 ÷ 1,500 = 3,000 packets. In the Python Lab, `print(4500000 / 1500)` shows `3000.0`.", wrongs:[
       {v:0.003, tol:0.0005, why:"You divided 4.5 by 1,500, but you didn’t turn megabytes into bytes first."},
       {v:24000, tol:0, why:"You turned bytes into bits (× 8). The packet size is in bytes, so don’t change the bytes."},
       {v:3, tol:0, why:"You used 4,500 bytes, but 4.5 MB is 4,500,000 bytes. One megabyte is a million bytes."},
@@ -146,17 +146,17 @@ ICA.addUnit({
     ], hint2:"Write 4.5 MB as 4500000 bytes, then divide by 1500."},
     {id:"t1u4-l1-x6", after:5, type:"sort", q:"How good is the envelope picture? Sort each statement.", buckets:["Accurate about packets","Misleading about packets"], items:[
       {t:"Each piece carries a destination address and a return address.", b:0, why:"The header of every packet has the IP addresses of the sender and the receiver."},
-      {t:"Pieces can travel by different routes and arrive out of order.", b:0, why:"Packets can take different paths. The receiver puts them back in order by number."},
+      {t:"Pieces can travel by different routes and arrive out of order.", b:0, why:"Packets can take different paths. The receiver uses their numbers to put them back in order."},
       {t:"A lost piece can be requested again from the sender.", b:0, why:"For files and web pages, missing packets are sent again automatically."},
-      {t:"Your message travels as one complete item from start to finish.", b:1, why:"Data is split into many packets; it never travels as one whole item."},
-      {t:"Once sent, the sender no longer has the original.", b:1, why:"Packets are copies. The sender keeps the original file."},
-      {t:"Delivery across the world takes days.", b:1, why:"A packet usually crosses the world in well under a second."}
+      {t:"Your message travels as one complete item from start to finish.", b:1, why:"Data is split into many packets, so your message never travels as one whole item."},
+      {t:"Once sent, the sender no longer has the original.", b:1, why:"Packets are copies, so the sender still has the original file."},
+      {t:"Delivery across the world takes days.", b:1, why:"A packet usually gets across the world in well under a second."}
     ]},
     {id:"t1u4-l1-x3", after:5, type:"mcq", q:"Priya is downloading a 200 MB file. One packet is damaged on the way. What happens?", options:[
-      {t:"Only that packet is sent again, and the download carries on.", ok:true, why:"Right. Each packet is numbered, so the receiving device can spot the gap and ask for just that piece. This is what TCP does for files and web pages."},
-      {t:"The whole 200 MB download starts again from the beginning.", why:"That would be very wasteful. Splitting data into packets means only the missing piece needs to be sent again."},
-      {t:"The file arrives with a hole in it, and she has to fix it herself.", why:"For files and web pages, TCP checks for gaps and fills them automatically. (Live video may skip late packets, but a download doesn’t.)"},
-      {t:"Her router repairs the packet using a backup copy it keeps.", why:"Routers don’t keep copies to repair packets. The sender sends it again when asked."}
+      {t:"Only that packet is sent again, and the download carries on.", ok:true, why:"Each packet is numbered, so Priya’s device can see which one is missing and ask for just that piece. For files and web pages, TCP takes care of this."},
+      {t:"The whole 200 MB download starts again from the beginning.", why:"Starting again would waste a lot of time. The file is split into packets, so only the missing piece has to be sent again."},
+      {t:"The file arrives with a hole in it, and she has to fix it herself.", why:"With files and web pages, TCP checks for gaps and fills them automatically. (Live video may skip late packets, but a download doesn’t.)"},
+      {t:"Her router repairs the packet using a backup copy it keeps.", why:"Routers don’t keep copies of packets, so they can’t repair one. The sender sends it again when asked."}
     ]}
    ],
    apply:{intro:"Look at the internet from your own phone. Nothing here changes any settings.", tasks:[
@@ -251,32 +251,32 @@ ICA.addUnit({
    try:[
     {id:"t1u4-l1-x8", after:0, type:"explain", q:"Explain to a friend how a photo she sends gets across the internet. Use the words “packet” and “router”.", hint:"Think of the book split into numbered envelopes, then add the routers.", model:"The photo isn’t sent as one piece. It is split into many small packets. Each has a header, like the writing on an envelope, with the sender’s and receiver’s IP addresses and a number saying where that piece fits. Each packet also has a payload: the piece of the photo itself. Routers pass each packet along. A router reads the destination address and sends the packet one step closer, without knowing the whole route. Packets may take different routes and arrive out of order. So the receiver puts them back together by number, and any missing ones are sent again.", points:["Says the photo is split into many small packets", "Says each packet carries addresses and a number in its header", "Says routers pass packets on step by step toward the destination", "Says the packets are put back in order at the other end (missing ones sent again)"]},
     {id:"t1u4-l6-x1", after:3, type:"spot", q:"Here is another trace, to a server in a city nearby. Tap the hop where the delay grows the most.", ask:"is where the delay grows the most", mono:true, parts:[
-      "1  ", {t:"1 ms  192.168.0.1", flag:false, why:"Hop 1 is the home router. 1 ms is normal for a device in the same room."},
-      "\n2  ", {t:"9 ms  203.0.113.1", flag:false, why:"From 1 to 9 ms: a jump of 8 ms. This is the line from the home to the ISP. It is a clear step up, but a bigger one comes later."},
-      "\n3  ", {t:"*  Request timed out.", flag:false, why:"This router chose not to answer. That is normal, and packets still passed through it."},
-      "\n4  ", {t:"10 ms  198.51.100.20", flag:false, why:"This is about the same as hop 2: a short step inside the ISP’s network."},
-      "\n5  ", {t:"24 ms  198.51.100.66", flag:true, why:"From 10 to 24 ms: a jump of 14 ms, the biggest in this trace. Something between hop 4 and hop 5 is slow or far away."},
-      "\n6  ", {t:"25 ms  192.0.2.80", flag:false, why:"This is only 1 ms more than hop 5. It is the server."}
-    ], why:"Compare each hop with the one before it. The biggest increase shows where the delay is added."},
+      "1  ", {t:"1 ms  192.168.0.1", flag:false, why:"Hop 1 is the home router. A delay of 1 ms is normal for a device in the same room."},
+      "\n2  ", {t:"9 ms  203.0.113.1", flag:false, why:"The delay goes up by 8 ms here, from 1 to 9 ms, on the line from the home to the ISP. That’s a clear step up, but a bigger one comes later."},
+      "\n3  ", {t:"*  Request timed out.", flag:false, why:"This router chose not to answer, which is normal. The packets still passed through it."},
+      "\n4  ", {t:"10 ms  198.51.100.20", flag:false, why:"The delay is about the same as at hop 2, because this is a short step inside the ISP’s network."},
+      "\n5  ", {t:"24 ms  198.51.100.66", flag:true, why:"The delay goes up by 14 ms here, from 10 to 24 ms, which is the biggest jump in this trace. Something between hop 4 and hop 5 is slow or far away."},
+      "\n6  ", {t:"25 ms  192.0.2.80", flag:false, why:"This last hop is the server, and it’s only 1 ms slower than hop 5."}
+    ], why:"Compare each hop with the one before it. The delay is added where the number goes up the most."},
     {id:"t1u4-l1-x2", after:3, type:"order", q:"Kenji’s phone uploads a photo to his cloud storage. Put the steps in order.", items:[
       {t:"The phone splits the photo into numbered packets, each addressed to the cloud server.", why:"First, the phone splits the photo into packets. Each packet gets a header with the addresses and a number."},
       {t:"The packets go over Wi-Fi to his home router.", why:"The packets leave his home network through the router, so they go there first."},
-      {t:"The router passes them to his ISP’s network.", why:"The ISP connects his home network to the rest of the internet."},
+      {t:"The router passes them to his ISP’s network.", why:"Kenji’s ISP connects his home network to the rest of the internet, so the router passes the packets there."},
       {t:"Routers in other networks forward each packet one step closer, possibly by different routes.", why:"Each router only decides where the packet goes next, so packets can take different paths."},
       {t:"The server in the data center collects the packets, asks again for any missing ones and rebuilds the photo.", why:"The server uses the numbers to put the pieces back together. If a piece is missing, it’s sent again."}
     ]},
     {id:"t1u4-l1-x5", after:4, type:"match", q:"Match each part of the internet to its job.", pairs:[
       ["ISP","Connects your home or phone to the rest of the internet","Your internet service provider is the home internet or mobile company that you pay."],
       ["Router","Reads each packet’s destination and sends it one step closer","Every router on the way decides where the packet goes next."],
-      ["Undersea cable","Carries data between continents as light in glass fibers","Most traffic between continents crosses the sea floor in fiber-optic cables."],
+      ["Undersea cable","Carries data between continents as light in glass fibers","Most data that travels between continents goes through fiber-optic cables on the sea floor."],
       ["Data center","A building full of servers where websites and cloud services run","When something is “in the cloud”, it’s on a server in one of these buildings."],
       ["Packet","A small, addressed and numbered chunk of data","Everything you send is split into packets and put back together at the destination."]
     ]},
     {id:"t1u4-l1-x7", after:4, type:"mcq", q:"Mei’s photos are “stored in the cloud”. Where are they physically?", options:[
-      {t:"On drives in servers in her provider’s data centers", ok:true, why:"The cloud is other people’s computers. Her photos are on drives in data-center buildings, often copied to more than one place."},
+      {t:"On drives in servers in her provider’s data centers", ok:true, why:"The cloud is other people’s computers. Mei’s photos are on drives in data-center buildings, often with copies in more than one place."},
       {t:"In satellites orbiting the Earth", why:"Satellites can carry some internet traffic, but cloud data is stored in data centers on the ground."},
-      {t:"Spread in small pieces across other users’ phones", why:"Mainstream cloud storage doesn’t use other people’s devices. It uses the provider’s own servers."},
-      {t:"Only on her own phone, with the word “cloud” as a label", why:"If they were only on her phone, she couldn’t open them from another device. Cloud copies are stored on the provider’s servers (her phone may also keep copies)."}
+      {t:"Spread in small pieces across other users’ phones", why:"The usual cloud storage services keep data on their own servers. They don’t use other people’s phones."},
+      {t:"Only on her own phone, with the word “cloud” as a label", why:"If the photos were only on her phone, Mei couldn’t open them from another device. The provider keeps cloud copies on its servers, and her phone may keep copies too."}
     ]}
    ],
    apply:{intro:"See the physical internet for yourself. None of this changes any settings.", tasks:[
@@ -377,31 +377,31 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u4-l2-x3", after:1, type:"number", q:"Each of the four numbers in an IPv4 address is stored in one byte (8 bits). What is the **highest** value any one of those numbers can be?", answer:255, tol:0, unit:"(highest value)", why:"8 bits give 2⁸ = 256 different values. Counting starts at 0, so they run from 0 to 255. That’s why `192.168.1.256` is impossible.", wrongs:[
+    {id:"t1u4-l2-x3", after:1, type:"number", q:"Each of the four numbers in an IPv4 address is stored in one byte (8 bits). What is the **highest** value any one of those numbers can be?", answer:255, tol:0, unit:"(highest value)", why:"With 8 bits you get 2⁸ = 256 different values. Counting starts at 0, so they go from 0 to 255. An address like `192.168.1.256` is impossible.", wrongs:[
       {v:256, tol:0, why:"256 is the number of different values. Counting starts at 0, so the highest value is 255."},
       {v:999, tol:0, why:"Three digits would allow 999, but each number has to fit into one byte."},
       {v:128, tol:0, why:"128 (2⁷) is the value of the highest bit alone. If all eight bits are on, you get 128+64+32+16+8+4+2+1 = 255."},
-      {v:8, tol:0, why:"8 is the number of bits, not the highest value they can store."}
+      {v:8, tol:0, why:"8 is the number of bits. Work out the highest value that 8 bits can store."}
     ], hint2:"How many different patterns can 8 bits make? Then remember counting starts at zero."},
     {id:"t1u4-l2-x2", after:1, type:"mcq", q:"Which of these is an IPv6 address?", options:[
-      {t:"`2001:db8:85a3::8a2e:370:7334`", ok:true, why:"Groups of hexadecimal digits separated by colons, with `::` standing for a run of zero groups: that’s IPv6."},
-      {t:"`192.168.1.25`", why:"Four numbers separated by dots: that’s an IPv4 address (a private one)."},
-      {t:"`www.example.org`", why:"That’s a domain name. Lesson 4 shows how DNS turns names like this into IP addresses."},
-      {t:"`192.168.1.256`", why:"This looks like IPv4 but isn’t valid at all: each number must be 0–255, and 256 is too big."}
+      {t:"`2001:db8:85a3::8a2e:370:7334`", ok:true, why:"An IPv6 address has groups of hexadecimal digits with colons between them. The `::` stands for a run of groups that are all zero."},
+      {t:"`192.168.1.25`", why:"Four numbers with dots between them make an IPv4 address. This one is private."},
+      {t:"`www.example.org`", why:"`www.example.org` is a domain name. In Lesson 4 you’ll see how DNS turns names like this into IP addresses."},
+      {t:"`192.168.1.256`", why:"This looks like an IPv4 address, but it isn’t valid. Each number has to be between 0 and 255, so 256 is too big."}
     ]},
     {id:"t1u4-l2-x1", after:2, type:"sort", q:"Sort these IPv4 addresses: is each in one of the private ranges, or not?", buckets:["Private (only inside a local network)","Not private (could be a public address)"], items:[
       {t:"`192.168.0.10`", b:0, why:"Every address from 192.168.0.0 to 192.168.255.255 is private. Many home networks use this one."},
-      {t:"`10.1.2.3`", b:0, why:"The whole 10.x.x.x range is private."},
-      {t:"`172.16.5.4`", b:0, why:"172.16.0.0 to 172.31.255.255 is private, and 172.16 is inside it."},
-      {t:"`172.31.200.1`", b:0, why:"172.31 is the last block in the private 172.16–172.31 range."},
+      {t:"`10.1.2.3`", b:0, why:"Every address whose first number is 10 is private."},
+      {t:"`172.16.5.4`", b:0, why:"The addresses from 172.16.0.0 to 172.31.255.255 are private, and this one is near the start of that range."},
+      {t:"`172.31.200.1`", b:0, why:"The private range goes from 172.16 to 172.31, so this address is still inside it."},
       {t:"`172.32.0.1`", b:1, why:"The private range ends at 172.31, so 172.32 is outside it."},
       {t:"`8.8.8.8`", b:1, why:"8.8.8.8 is a well-known public address. You can reach it from anywhere on the internet."}
     ]},
     {id:"t1u4-l2-x9", after:3, type:"match", q:"Each person sees their public IP address change. Match each situation to the reason.", pairs:[
-      ["Ana’s public address is different the morning after a power outage","Her ISP gave the router a new dynamic address","Many home connections get dynamic public addresses, which can change after a restart."],
-      ["Kenji’s phone shows a new public address when he leaves home","He switched from Wi-Fi to mobile data","On mobile data, his traffic comes from his mobile provider’s public addresses."],
-      ["Lucía’s laptop shows a new public address at a café","She joined a different network","The café’s router has its own public address."],
-      ["Tomás’s public address shows another country after he presses a button in an app","He turned on a VPN","Websites see the VPN company’s address instead of his own."]
+      ["Ana’s public address is different the morning after a power outage","Her ISP gave the router a new dynamic address","Many home connections get a dynamic public address, which can change when the router restarts."],
+      ["Kenji’s phone shows a new public address when he leaves home","He switched from Wi-Fi to mobile data","When Kenji uses mobile data, his traffic comes from one of his mobile provider’s public addresses."],
+      ["Lucía’s laptop shows a new public address at a café","She joined a different network","The café’s router has its own public address, so websites now see that one."],
+      ["Tomás’s public address shows another country after he presses a button in an app","He turned on a VPN","With a VPN on, websites see the VPN company’s address instead of Tomás’s own."]
     ]}
    ],
    apply:{intro:"Find your own addresses. These steps only show information; they don’t change anything.", tasks:[
@@ -511,27 +511,27 @@ ICA.addUnit({
       {t:"His browser connects to that IP address and requests the page.", why:"The device needs the IP address before it can send packets to the server."}
     ]},
     {id:"t1u4-l2-x6", after:3, type:"mcq", q:"Ana’s laptop and phone both show “Server not found” for every website on her home Wi-Fi. A video call she started earlier is still working, and everything loads on her phone when she switches to mobile data. What’s the most likely cause?", options:[
-      {t:"Her home connection’s DNS isn’t answering.", ok:true, why:"So new names can’t be looked up. The running call already knew its address, so it continues. New lookups fail on Wi-Fi but work on mobile data, which uses a different resolver. Restarting the router, or waiting for the ISP to fix its resolver, are the usual fixes."},
-      {t:"Her Wi-Fi signal is too weak.", why:"A weak signal would also disrupt the running call. The pattern (old connections fine, new names failing) points to DNS."},
-      {t:"Every website she tried is down at the same moment.", why:"That is very unlikely, and the sites load fine over mobile data."},
-      {t:"Her laptop has a virus.", why:"Her phone shows the same problem on the same Wi-Fi, so it isn’t one device. It’s something they share: the home connection’s DNS."}
+      {t:"Her home connection’s DNS isn’t answering.", ok:true, why:"The running call already knew its address, so it carries on. New names can’t be looked up on her Wi-Fi, but they can on mobile data, which uses a different resolver. Ana can restart the router, or wait for the ISP to fix its resolver."},
+      {t:"Her Wi-Fi signal is too weak.", why:"A weak signal would also disturb the call that’s running. Old connections work and new names fail, so DNS is the likely cause."},
+      {t:"Every website she tried is down at the same moment.", why:"It’s very unlikely that every site is down at once, and they load fine over mobile data."},
+      {t:"Her laptop has a virus.", why:"Ana’s phone has the same problem on the same Wi-Fi, so the cause isn’t in one device. They share the home connection’s DNS."}
     ]},
     {id:"t1u4-l2-x8", after:3, type:"explain", q:"Every website shows “Server not found”, yet the Wi-Fi has full bars and a video call that was already running carries on. Explain why DNS is a likely cause.", hint:"What has to happen before your browser can contact a site by name? Why doesn’t the running call need it?", model:"Almost everything online starts with a DNS lookup, which turns a name like `example.org` into an IP address. Your device asks a DNS resolver, usually run by your ISP, to do this. If the resolver stops answering, the browser can’t find the address of any new site, so it says “Server not found”, even though the connection itself is fine. That is why the Wi-Fi bars look normal and the video call keeps going: it already knows the address it needs. Trying mobile data, which uses a different resolver, is a quick test.", points:["Says DNS turns names into IP addresses", "Says a resolver does the lookup for your device", "Explains that the connection works but new names can’t be looked up", "Explains why the running call is unaffected (it already has the address)"]},
     {id:"t1u4-l2-x5", after:4, type:"spot", q:"Tap the **top-level domain** in each of these three domain names.", ask:"is a top-level domain", mono:true, parts:[
-      {t:"mail", flag:false, why:"`mail` is a subdomain, chosen by the owner of example.org."},
-      ".", {t:"example", flag:false, why:"`example` is the registered name, not the TLD."},
-      ".", {t:"org", flag:true, why:"`.org` is the generic top-level domain, the right-most part."},
-      "\n", {t:"shop", flag:false, why:"`shop` here is a subdomain. (There is also a `.shop` TLD, but only the right-most label is the TLD.)"},
-      ".", {t:"example", flag:false, why:"This is the registered name."},
-      ".", {t:"de", flag:true, why:"`.de` is Germany’s country-code TLD."},
-      "\n", {t:"www", flag:false, why:"`www` is a subdomain."},
-      ".", {t:"example", flag:false, why:"This is the registered name."},
-      ".", {t:"co", flag:false, why:"`co` is a second level that Japan’s registry uses for companies. It’s part of the ending `.co.jp`, but it isn’t the top level."},
-      ".", {t:"jp", flag:true, why:"`.jp` is the country-code TLD for Japan. The top level is always the right-most label."}
-    ], why:"Read from the right: the last label is always the top-level domain."},
+      {t:"mail", flag:false, why:"`mail` is a subdomain. The owner of example.org chose it."},
+      ".", {t:"example", flag:false, why:"`example` is the name that somebody registered, not the top-level domain."},
+      ".", {t:"org", flag:true, why:"`.org` is furthest to the right, so it’s the top-level domain. It’s a generic one."},
+      "\n", {t:"shop", flag:false, why:"`shop` is a subdomain here. There’s also a `.shop` TLD, but only the label furthest to the right is the TLD."},
+      ".", {t:"example", flag:false, why:"`example` is the registered name."},
+      ".", {t:"de", flag:true, why:"`.de` is the country-code TLD for Germany."},
+      "\n", {t:"www", flag:false, why:"`www` is a subdomain at the start of the name."},
+      ".", {t:"example", flag:false, why:"`example` is the name that was registered."},
+      ".", {t:"co", flag:false, why:"Japan’s registry uses `co` as a second level for companies. It belongs to the ending `.co.jp`, but it isn’t the top level."},
+      ".", {t:"jp", flag:true, why:"`.jp` is Japan’s country-code TLD. The top level is always the label furthest to the right."}
+    ], why:"Read a domain name from the right. The last label is always the top-level domain."},
     {id:"t1u4-l2-x7", after:4, type:"match", q:"Match each top-level domain to the best description.", pairs:[
       ["`.com`","Generic: open to almost anyone, anywhere",".com was first meant for companies, but today anyone can register one."],
-      ["`.jp`","Country code for Japan","Two-letter TLDs belong to countries or territories."],
+      ["`.jp`","Country code for Japan","TLDs with two letters belong to countries or territories."],
       ["`.gov`","Restricted to government bodies","Only some organizations can register a .gov address, mainly US government bodies."],
       ["`.tv`","Country code (Tuvalu) used worldwide by many businesses","Many businesses use .tv because it looks like “TV”. So a country code doesn’t always tell you where a site is based."]
     ]}
@@ -646,30 +646,30 @@ ICA.addUnit({
       ["Modem","Translates between the provider’s line and ordinary network data","The modem translates between your home network and the type of line that comes into your home."],
       ["Router","Joins the home network to the internet and directs traffic","The router also gives a private address to each of your devices."],
       ["Wi-Fi access point","Creates the radio signal devices join","In many homes, the access point is part of the router."],
-      ["Mesh unit","Works with other units to spread one network across a big home","Mesh units share one name, so devices move between them smoothly."],
+      ["Mesh unit","Works with other units to spread one network across a big home","All the mesh units use the same network name, so your devices move smoothly from one to the next."],
       ["Ethernet cable","Gives the most stable, wired connection","A cable doesn’t have to share the air with other signals, and walls don’t make it weaker."]
     ]},
     {id:"t1u4-l3-x2", after:1, type:"sort", q:"Sort each statement: is it true of the 2.4 GHz band, or of the higher bands (5 and 6 GHz)?", buckets:["2.4 GHz","Higher bands (5 and 6 GHz)"], items:[
-      {t:"Reaches further and passes through walls better", b:0, why:"Lower frequencies travel further and get through obstacles better."},
+      {t:"Reaches further and passes through walls better", b:0, why:"Lower frequencies travel further and get through walls better."},
       {t:"Shares airspace with microwaves, cordless phones and Bluetooth", b:0, why:"Microwaves, cordless phones and Bluetooth all use the 2.4 GHz range, so it can get crowded."},
       {t:"Many smart plugs and cameras can only use this band", b:0, why:"Many smart devices support only 2.4 GHz. That’s why they sometimes can’t join a 5 GHz network."},
-      {t:"Faster when you’re close to the router", b:1, why:"Higher bands carry more data, but over a shorter distance."},
+      {t:"Faster when you’re close to the router", b:1, why:"The higher bands carry more data, but only over a shorter distance."},
       {t:"More room, so less crowding from neighbors", b:1, why:"At 5 GHz, and even more at 6 GHz, there are more channels, and they’re wider."},
-      {t:"Weakened more by walls and floors", b:1, why:"Higher frequencies are absorbed more by obstacles."}
+      {t:"Weakened more by walls and floors", b:1, why:"Walls and floors absorb more of the higher frequencies."}
     ]},
     {id:"t1u4-l3-x8", after:1, type:"explain", q:"Explain why Tariq’s laptop gets faster Wi-Fi on the 5 GHz band next to the router, but a steadier connection on 2.4 GHz two rooms away.", size:"2–3 sentences", hint:"Lower frequency, higher frequency: which travels further, and which carries more data?", model:"Wi-Fi bands trade speed against range. The 5 GHz band carries more data and is less crowded, so it is faster close to the router. But walls and floors weaken it more, and its range is shorter. The 2.4 GHz band is slower and more crowded, but its lower frequency reaches further and passes through walls better. So two rooms away it gives a steadier link.", points:["Says 5 GHz is faster but has shorter range", "Says walls weaken 5 GHz more", "Says 2.4 GHz reaches further and passes through walls better", "Links lower frequency to range and higher frequency to speed"]},
     {id:"t1u4-l3-x4", after:3, type:"mcq", q:"Dmitri’s laptop shows full Wi-Fi bars, but no websites or apps load. His phone, on the same Wi-Fi, can’t load anything either. What does this tell him?", options:[
-      {t:"The problem is at the router or beyond it, not the Wi-Fi link.", ok:true, why:"Strong bars on two devices mean the radio link to the router is fine. Both failing points to what they share: the router itself, the modem, the ISP or DNS. Next steps: check the router’s lights, restart the modem and then the router, and check the ISP’s status page using mobile data."},
-      {t:"His laptop’s Wi-Fi card is broken.", why:"His phone has the same problem, so it isn’t one device."},
-      {t:"He needs to move closer to the router.", why:"He already has full bars. Signal strength isn’t the issue."},
-      {t:"He should switch from the 5 GHz band to the 2.4 GHz band.", why:"Band choice affects the link to the router, which is working. It won’t fix a problem further along."}
+      {t:"The problem is at the router or beyond it, not the Wi-Fi link.", ok:true, why:"Both devices have strong bars, so the link to the router is fine. The cause must be something they share: the router, the modem, the ISP or DNS. Dmitri should check the router’s lights, restart the modem and then the router, and look at the ISP’s status page using mobile data."},
+      {t:"His laptop’s Wi-Fi card is broken.", why:"Dmitri’s phone has the same problem, so his laptop isn’t the cause."},
+      {t:"He needs to move closer to the router.", why:"Dmitri already has full bars, so moving closer won’t help."},
+      {t:"He should switch from the 5 GHz band to the 2.4 GHz band.", why:"The band only affects the link to the router, and that link is working. Changing it won’t fix a problem further along."}
     ]},
     {id:"t1u4-l3-x9", after:3, type:"order", q:"Nothing loads on Kenji’s laptop at home. Put the five checks in the order the lesson recommends.", items:[
-      {t:"Try another device on the same Wi-Fi.", why:"This is the quickest check: it tells him at once whether the problem is one device or the whole connection."},
-      {t:"Look at the lights on the router and modem.", why:"This is also quick. A red or missing light points to the line to the ISP."},
-      {t:"Restart the modem, wait for its lights to settle, then restart the router.", why:"This fixes many stuck connections. The modem goes first, so the router finds a working line."},
-      {t:"Check the ISP’s status page on mobile data.", why:"If there is an outage in his area, nothing he does at home will fix it."},
-      {t:"Call the ISP and say which checks he already did.", why:"This takes the most effort, so it comes last. Listing his checks saves time on the call."}
+      {t:"Try another device on the same Wi-Fi.", why:"Start with the quickest check. It tells Kenji right away if the problem is one device or the whole connection."},
+      {t:"Look at the lights on the router and modem.", why:"Looking at the lights is quick too. A red or missing light points to a problem with the line to the ISP."},
+      {t:"Restart the modem, wait for its lights to settle, then restart the router.", why:"Restarting fixes many stuck connections. The modem goes first, so that the router finds a working line."},
+      {t:"Check the ISP’s status page on mobile data.", why:"If there’s an outage in his area, Kenji can’t fix it from home."},
+      {t:"Call the ISP and say which checks he already did.", why:"Calling takes the most effort, so it comes last. If Kenji says what he has already checked, the call will be shorter."}
     ]}
    ],
    apply:{intro:"Look at your own connection. If you rent the router or live with others, check with whoever manages it before you change anything.", tasks:[
@@ -773,38 +773,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l8-x2", after:0, type:"mcq", q:"Amara changes her home Wi-Fi password in the router’s app and saves it. What happens next?", options:[
-      {t:"Every device on the Wi-Fi disconnects, and each must rejoin with the new password", ok:true, why:"Right. Devices only know the old password, so they drop off at once. She should pick a time when she can rejoin her phone, laptop, TV and any gadgets."},
-      {t:"Nothing changes until she restarts each device", why:"The router uses the new password as soon as it is saved, so devices drop off at once."},
-      {t:"Only new devices need the new password; old ones stay connected forever", why:"Devices that are already connected also need the new password, because the old one no longer works."},
-      {t:"Her admin password changes to the same new password", why:"The Wi-Fi password and the admin password are separate. Changing one doesn’t change the other."}
+      {t:"Every device on the Wi-Fi disconnects, and each must rejoin with the new password", ok:true, why:"The devices only know the old password, so they drop off at once. Amara should pick a time when she can reconnect her phone, laptop, TV and any gadgets."},
+      {t:"Nothing changes until she restarts each device", why:"The router starts using the new password as soon as Amara saves it, so her devices drop off at once."},
+      {t:"Only new devices need the new password; old ones stay connected forever", why:"The old password no longer works, so devices that are already connected need the new one too."},
+      {t:"Her admin password changes to the same new password", why:"The Wi-Fi password and the admin password are separate, so changing one doesn’t change the other."}
     ]},
     {id:"t1u4-l8-x1", after:2, type:"sort", q:"Kenji opens his router’s security list. Sort each name: fine to use, or replace?", buckets:["Fine to use","Replace"], items:[
       {t:"WPA3 Personal", b:0, why:"WPA3 is the newest and strongest setting for home Wi-Fi."},
       {t:"WPA2/WPA3 Personal (transition mode)", b:0, why:"In this mode, newer devices use WPA3, and older devices can still join with WPA2."},
       {t:"WPA2 Personal (AES)", b:0, why:"WPA2 with AES is older, but it’s still fine if your router doesn’t have anything better."},
-      {t:"WEP", b:1, why:"WEP was broken many years ago, and it can be cracked quickly."},
+      {t:"WEP", b:1, why:"WEP was broken many years ago, and an attacker can crack it quickly."},
       {t:"WPA2 with TKIP", b:1, why:"TKIP is an old and weak method. Use AES or WPA3 instead."},
       {t:"Open (no password)", b:1, why:"Anybody nearby can join, and the Wi-Fi doesn’t encrypt what you send."}
     ]},
     {id:"t1u4-l3-x3", after:3, type:"sort", q:"Hana is setting up her new router. Which actions improve its security?", buckets:["Improves security","Doesn’t help, or makes it worse"], items:[
       {t:"Changing the admin password from the default", b:0, why:"People can often find the default passwords online. CISA says that you should change this password first."},
       {t:"Choosing WPA3 Personal (or WPA2/WPA3 mixed mode)", b:0, why:"WPA3 is the newest and strongest Wi-Fi security. In mixed mode, older devices can still connect."},
-      {t:"Turning on automatic firmware updates", b:0, why:"Updates fix known flaws in the router’s own software."},
+      {t:"Turning on automatic firmware updates", b:0, why:"Updates fix known security flaws in the router’s own software."},
       {t:"Putting her smart bulbs and smart plugs on the guest network", b:0, why:"Smart bulbs and plugs only need the internet. If somebody attacks one of them, they can’t reach her laptop or phone from the guest network."},
       {t:"Choosing WEP so a very old printer can connect", b:1, why:"WEP is easy to crack. She should replace the old printer or connect it another way."},
-      {t:"Hiding the network name and relying on that for protection", b:1, why:"Hidden networks can still be found. Apple and the NSA say it adds no real security."},
+      {t:"Hiding the network name and relying on that for protection", b:1, why:"People can still find a hidden network. Apple and the NSA say that hiding the name adds no real security."},
       {t:"Leaving remote management switched on in case she needs it", b:1, why:"With remote management on, somebody could change the router over the internet. CISA and the NSA say that you should turn it off."}
     ]},
     {id:"t1u4-l3-x7", after:3, type:"spot", q:"Here is a summary of Sione’s router settings. Tap every setting that should be changed.", ask:"should be changed", parts:[
-      "Network name: ", {t:"Sione-Apt-4B", flag:true, why:"CISA advises against personal information in the network name. It tells everyone nearby whose network it is and where."},
-      "\nBands: ", {t:"2.4 GHz and 5 GHz, same name", flag:false, why:"One name for all bands is what Apple and Google recommend. Devices choose the best band."},
-      "\nWi-Fi security: ", {t:"WPA2/WPA3 Personal", flag:false, why:"Mixed mode is fine: WPA3 for devices that support it, WPA2 for older ones."},
-      "\nWi-Fi password: ", {t:"12345678", flag:true, why:"A short, common password can be guessed quickly. Use a long passphrase of several random words."},
-      "\nAdmin password: ", {t:"admin (default)", flag:true, why:"Default admin passwords are often published. Anyone on the network could change his settings."},
-      "\nFirmware: ", {t:"last updated 4 years ago, automatic updates off", flag:true, why:"Old firmware has known flaws. Turn on automatic updates, or replace the router if it no longer gets them."},
-      "\nRemote management: ", {t:"On", flag:true, why:"This lets the settings be changed over the internet. Turn it off unless there’s a specific need."},
-      "\nGuest network: ", {t:"On, separate password", flag:false, why:"Good practice: visitors and simple smart gadgets stay off the main network."}
-    ], why:"Five quick changes fix this router: name, Wi-Fi passphrase, admin password, updates and remote management."}
+      "Network name: ", {t:"Sione-Apt-4B", flag:true, why:"CISA advises against putting personal information in the network name. This one tells everyone nearby whose network it is and where they live."},
+      "\nBands: ", {t:"2.4 GHz and 5 GHz, same name", flag:false, why:"Apple and Google recommend one name for all bands. Devices then choose the best band themselves."},
+      "\nWi-Fi security: ", {t:"WPA2/WPA3 Personal", flag:false, why:"This mixed mode is fine. Newer devices use WPA3, and older ones can still use WPA2."},
+      "\nWi-Fi password: ", {t:"12345678", flag:true, why:"Such a short, common password can be guessed quickly. Sione should use a long passphrase made of several random words."},
+      "\nAdmin password: ", {t:"admin (default)", flag:true, why:"Default admin passwords are often published online, so anyone on the network could change Sione’s settings."},
+      "\nFirmware: ", {t:"last updated 4 years ago, automatic updates off", flag:true, why:"Old firmware has known flaws. Sione should turn on automatic updates, or replace the router if it no longer gets them."},
+      "\nRemote management: ", {t:"On", flag:true, why:"With remote management on, the settings can be changed over the internet. Sione should turn it off unless he has a specific need for it."},
+      "\nGuest network: ", {t:"On, separate password", flag:false, why:"A guest network with its own password is a good idea. Visitors and simple smart gadgets stay off the main network."}
+    ], why:"Sione needs to make five quick changes: the network name, the Wi-Fi passphrase, the admin password, the updates and remote management."}
    ],
    apply:{intro:"Check your own router against the list. If you rent it or someone else manages it, ask them instead of changing anything yourself.", tasks:[
      {t:"Check your router against the list (in the router’s app or in a browser)", how:["On your home Wi-Fi, open the router’s app, or type its address (from Lesson 3, such as `192.168.1.1`) into your browser’s address bar. A **Not secure** warning is normal for your own router’s page.","Sign in with the details on the router’s label. If the admin password is still the default, write a new long one in your password manager **first**, then change it and save.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase. If you change either one, rejoin each device afterwards.","Turn on automatic firmware updates, or check for an update now.","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them. Turn on a **guest network** for visitors and simple gadgets.","Look at the list of connected devices (often called **Connected devices**, **Clients** or **Device list**). Match each name to your own devices: your phone’s name is in its settings (iPhone: **Settings → General → About → Name**; Android: **Settings → About phone**). Smart TVs, speakers and printers often show the maker’s name. If you are not sure, turn off one device’s Wi-Fi and see which entry disappears. If a device is still unknown, change the Wi-Fi password and rejoin your own devices."]},
@@ -898,21 +898,21 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l4-x9", after:0, type:"mcq", q:"Mei opens a recipe website on her phone. In the client-and-server picture, which is the client?", options:[
-      {t:"The browser on Mei’s phone", ok:true, why:"Right. The client is the side that asks. Her browser requests the page."},
-      {t:"The computer in a data center that stores the recipe pages", why:"That is the web server. It answers requests; it doesn’t make them."},
-      {t:"Her home router", why:"The router passes packets along. It isn’t either end of the conversation."},
-      {t:"The recipe website’s domain name", why:"A domain name is just a name, which DNS turns into the server’s address. It isn’t a computer."}
+      {t:"The browser on Mei’s phone", ok:true, why:"The client is the side that asks. Mei’s browser asks for the page."},
+      {t:"The computer in a data center that stores the recipe pages", why:"The computer in the data center is the web server. It answers requests and doesn’t make them."},
+      {t:"Her home router", why:"The router only passes packets along, so it’s neither the client nor the server."},
+      {t:"The recipe website’s domain name", why:"A domain name is only a name, which DNS turns into the server’s address. It isn’t a computer."}
     ]},
     {id:"t1u4-l4-x1", after:1, type:"order", q:"Mei types `example.org/schedule` and presses Go. Put what happens in order.", items:[
-      {t:"The browser finds example.org’s IP address using DNS (or its cache).", why:"Nothing can be sent until the browser knows where the server is."},
+      {t:"The browser finds example.org’s IP address using DNS (or its cache).", why:"The browser can’t send anything until it knows where the server is."},
       {t:"It connects to the server and sets up HTTPS encryption.", why:"The browser and the server set up a secure connection before they send any part of the page."},
-      {t:"It sends an HTTP request: GET /schedule.", why:"The request asks for one specific page."},
-      {t:"The server responds with 200 OK and the page’s HTML.", why:"The status code says it worked; the HTML is the page’s main file."},
+      {t:"It sends an HTTP request: GET /schedule.", why:"The browser asks the server for one specific page."},
+      {t:"The server responds with 200 OK and the page’s HTML.", why:"The status code 200 OK says that the request worked. The HTML is the page’s main file."},
       {t:"The browser requests the images, styles and scripts the HTML mentions.", why:"The browser has to ask for every one of these files separately."},
       {t:"The browser draws the finished page on screen.", why:"The browser starts to draw while the files arrive. The page is finished when all of them are there."}
     ]},
     {id:"t1u4-l4-x2", after:3, type:"match", q:"Match each HTTP status code to what it means for you.", pairs:[
-      ["200","Everything worked: this is the page","200 OK is the normal, successful response."],
+      ["200","Everything worked: this is the page","You normally get 200 OK when a page loads successfully."],
       ["301","The page has moved; your browser follows to the new address","301 means that the page has moved for good. Your browser follows it by itself, so you usually don’t notice."],
       ["404","The page doesn’t exist: a broken link or a typo","The server is working and it answered, but it doesn’t have that page."],
       ["403","You’re not allowed to see this","403 means “Forbidden”. The server understood you, but you don’t have permission to see that page."],
@@ -1028,29 +1028,29 @@ ICA.addUnit({
       {t:"A copy of a script that makes a menu open", b:0, why:"A script is a file, so the browser keeps a copy of it, just like images and style sheets."}
     ]},
     {id:"t1u4-l4-x4", after:2, type:"mcq", q:"After a store updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
-      {t:"A hard refresh, then clearing cached files", ok:true, why:"The pattern (broken for her, fine for others, right after an update) suggests her browser is mixing old cached files with the new page. A hard refresh or clearing the cache fetches fresh copies without signing her out."},
-      {t:"Reinstall the operating system", why:"That is far too drastic. The problem is a few old files in one browser."},
-      {t:"Clear all cookies, history and passwords for all time", why:"Deleting everything would sign her out of every site and could lose saved data. Start with the gentlest fix."},
-      {t:"Assume the store’s website is down and try tomorrow", why:"Her colleague can use it, so the site is up. Something on her side is different: her cache."}
+      {t:"A hard refresh, then clearing cached files", ok:true, why:"The page is broken only for Fatima, right after an update. Her browser is probably mixing old cached files with the new page. A hard refresh or clearing the cache gets fresh copies without signing her out."},
+      {t:"Reinstall the operating system", why:"Reinstalling is far too drastic when the problem is a few old files in one browser."},
+      {t:"Clear all cookies, history and passwords for all time", why:"Fatima would be signed out of every site and could lose saved data. Start with the gentlest fix."},
+      {t:"Assume the store’s website is down and try tomorrow", why:"Fatima’s colleague can use the website, so it’s up. The difference is in Fatima’s browser cache."}
     ]},
     {id:"t1u4-l4-x5", after:2, type:"mcq", q:"Dmitri clears **cookies and site data** in his browser. What will he notice?", options:[
-      {t:"He’s signed out, and some site settings are reset.", ok:true, why:"Cookies hold sign-ins and choices, such as language. Without them, sites treat him as a new visitor."},
-      {t:"All his saved passwords are deleted from the browser.", why:"Saved passwords are separate. They’re only deleted if he also chooses “Passwords” when clearing."},
-      {t:"His bookmarks disappear.", why:"Bookmarks aren’t cookies and aren’t affected."},
-      {t:"His internet connection becomes faster.", why:"Clearing cookies doesn’t change connection speed. If anything, pages may load slightly slower at first."}
+      {t:"He’s signed out, and some site settings are reset.", ok:true, why:"Cookies store sign-ins and choices, such as the language. Without them, websites treat Dmitri as a new visitor."},
+      {t:"All his saved passwords are deleted from the browser.", why:"Saved passwords are separate. The browser only deletes them if Dmitri also chooses “Passwords” when he clears his data."},
+      {t:"His bookmarks disappear.", why:"Bookmarks aren’t cookies, so they stay."},
+      {t:"His internet connection becomes faster.", why:"Clearing cookies doesn’t change the speed of the connection. Pages may even load slightly slower at first."}
     ]},
     {id:"t1u4-l4-x6", after:3, type:"mcq", q:"A pop-up tells Sione to install a free “PDF converter” browser extension. It asks for permission to “read and change all your data on all websites”. Which are sensible things to do? Choose all that apply.", options:[
-      {t:"Don’t install it from the pop-up; if he needs a converter, look in the browser’s official store for a well-known publisher", ok:true, why:"Pop-ups that push extensions are a common trick. Official stores and recognized publishers are much safer."},
-      {t:"Ask himself why a converter needs access to every website", ok:true, why:"Permissions should match the job. Access to all sites would let it see everything he types, including on banking pages."},
-      {t:"Look through the extensions he already has and remove any he doesn’t use or recognize", ok:true, why:"Fewer extensions means fewer programs with access to his pages."},
-      {t:"Install it, because extensions can’t see what he types", why:"Extensions with broad permissions can read and change page content, including forms."},
-      {t:"Install it and use a private window to stay safe", why:"Private windows don’t stop a harmful extension (some extensions can run in private windows if allowed)."}
+      {t:"Don’t install it from the pop-up; if he needs a converter, look in the browser’s official store for a well-known publisher", ok:true, why:"Pop-ups that push extensions are a common trick. Official stores and well-known publishers are much safer."},
+      {t:"Ask himself why a converter needs access to every website", ok:true, why:"The permissions should fit what the tool does. With access to all sites, the extension could see everything Sione types, even on banking pages."},
+      {t:"Look through the extensions he already has and remove any he doesn’t use or recognize", ok:true, why:"With fewer extensions, fewer programs can get into Sione’s pages."},
+      {t:"Install it, because extensions can’t see what he types", why:"Extensions with broad permissions can read and change what’s on a page, including what you type into forms."},
+      {t:"Install it and use a private window to stay safe", why:"A private window doesn’t stop a harmful extension. Some extensions can run there too, if they’re allowed."}
     ]},
     {id:"t1u4-l4-x7", after:3, type:"mcq", q:"Hana uses a private window on a library computer to check her email, then closes it. Who could still know which sites she visited?", options:[
-      {t:"The library’s network and its ISP, and the websites she visited", ok:true, why:"Private windows only stop the computer keeping history and cookies afterwards. The network and the sites themselves still see the connections."},
-      {t:"Nobody: private windows make browsing invisible", why:"This is a common mistake. Private mode affects only what’s stored on that device."},
-      {t:"Only the next person who uses the computer", why:"The opposite: the next user is the one person private mode protects her from (as long as she closed the window)."},
-      {t:"Only her email provider, because she signed in", why:"Her email provider knows, but so do other sites she visited and the network she used."}
+      {t:"The library’s network and its ISP, and the websites she visited", ok:true, why:"A private window only stops the computer from keeping history and cookies afterwards. The network and the websites still see the connections."},
+      {t:"Nobody: private windows make browsing invisible", why:"Many people believe this, but private mode only affects what’s stored on that device."},
+      {t:"Only the next person who uses the computer", why:"The next person is the one that private mode protects Hana from, as long as she closed the window."},
+      {t:"Only her email provider, because she signed in", why:"Hana’s email provider knows, but so do the other sites she visited and the network she used."}
     ]}
    ],
    apply:{intro:"Get to know your browser’s cookie, cache and extension settings. You won’t need to delete anything important.", tasks:[
@@ -1182,41 +1182,41 @@ ICA.addUnit({
       {t:"A full laptop backup takes all night", b:0, why:"A backup has a lot of data, so it depends on how much the connection can carry per second."},
       {t:"In an online game, actions happen a moment after you press the button", b:1, why:"Each action has to travel to the game server and back. That delay is latency."},
       {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"A 2 GB video is a large file, so it depends on how much the connection can upload per second."},
-      {t:"A connection through a geostationary satellite feels slow when clicking links, even though big downloads are quick", b:1, why:"A geostationary satellite is about 36,000 km up, so every request waits for a long round trip, even when the bandwidth is high."}
+      {t:"A connection through a geostationary satellite feels slow when clicking links, even though big downloads are quick", b:1, why:"A geostationary satellite is about 36,000 km up. Every click has to wait for a long round trip, even when the bandwidth is high."}
     ]},
     {id:"t1u4-l5-x9", after:0, type:"explain", q:"Hana upgraded from a 100 Mbps plan to a 500 Mbps plan, but her online game still feels laggy. Explain why, and what is more likely to help.", hint:"A wider road versus a shorter trip.", model:"There are two kinds of “fast”. Bandwidth is how much data a connection carries per second, like the width of a road, and it is what plans advertise. Latency is the delay for a small piece of data to get there and back, like the length of the trip, measured in milliseconds. A game sends small amounts of data and needs quick replies, so it depends on latency and steady timing (jitter), not bandwidth. A bigger plan widened the road but didn’t shorten the trip. A cable instead of Wi-Fi, or pausing busy uploads, is more likely to help.", points:["Explains bandwidth as how much data per second", "Explains latency as the delay of a round trip", "Says games depend on latency (or jitter), not bandwidth", "Suggests a fix that targets latency, such as using a cable"]},
-    {id:"t1u4-l5-x1", after:4, type:"number", q:"Tomás downloads a **2 GB** file on a **50 Mbps** connection. In the best case, how many **seconds** will it take? (Use 1 GB = 1,000 MB.)", answer:320, tol:1, unit:"seconds", why:"2 GB = 2,000 MB. 2,000 MB × 8 = 16,000 megabits. 16,000 ÷ 50 = 320 seconds (5 minutes 20 seconds). In Python: `print(2000 * 8 / 50)` shows `320.0`. Real downloads are usually a little slower.", wrongs:[
+    {id:"t1u4-l5-x1", after:4, type:"number", q:"Tomás downloads a **2 GB** file on a **50 Mbps** connection. In the best case, how many **seconds** will it take? (Use 1 GB = 1,000 MB.)", answer:320, tol:1, unit:"seconds", why:"2 GB is 2,000 MB, and 2,000 MB × 8 = 16,000 megabits. 16,000 ÷ 50 = 320 seconds (5 minutes 20 seconds). In Python, `print(2000 * 8 / 50)` shows `320.0`. Real downloads are usually a little slower.", wrongs:[
       {v:40, tol:0.5, why:"You divided megabytes by megabits. Connection speeds are in bits, so multiply the megabytes by 8 first."},
       {v:327.68, tol:0.5, why:"You used 1 GB = 1,024 MB (binary units). The question uses decimal units: 1 GB = 1,000 MB."},
-      {v:16000, tol:1, why:"16,000 is the size in megabits. Divide by the speed (50 megabits per second) to get the time."},
+      {v:16000, tol:1, why:"You found the size in megabits, which is 16,000. Now divide by the speed (50 megabits per second) to get the time."},
       {v:5.33, tol:0.05, why:"5.33 is the time in minutes. The question asks for seconds, and that’s 320."}
     ], hint2:"Turn gigabytes into megabytes, megabytes into megabits (× 8), then divide by the speed."},
-    {id:"t1u4-l5-x4", after:4, type:"number", q:"A one-to-one HD video call uses about 1.2 Mbps in each direction. How many **megabytes** does one hour of the call **download**? (1 byte = 8 bits; 1 hour = 3,600 seconds.)", answer:540, tol:5, unit:"MB", why:"1.2 megabits per second × 3,600 seconds = 4,320 megabits. Divided by 8, that is 540 megabytes. In Python: `print(1.2 * 3600 / 8)`. Uploading your own video uses about the same again, so roughly 1 GB per hour in total, which matters on a mobile data plan.", wrongs:[
+    {id:"t1u4-l5-x4", after:4, type:"number", q:"A one-to-one HD video call uses about 1.2 Mbps in each direction. How many **megabytes** does one hour of the call **download**? (1 byte = 8 bits; 1 hour = 3,600 seconds.)", answer:540, tol:5, unit:"MB", why:"1.2 megabits per second × 3,600 seconds = 4,320 megabits, and 4,320 ÷ 8 = 540 megabytes. In Python: `print(1.2 * 3600 / 8)`. Your own video uses about the same again for the upload. The total is roughly 1 GB per hour, which matters on a mobile data plan.", wrongs:[
       {v:4320, tol:10, why:"4,320 is the answer in megabits. Divide it by 8 to turn bits into bytes."},
       {v:1080, tol:10, why:"You added the upload and the download. The question asks only for the download."},
       {v:72, tol:1, why:"You multiplied by 60 (minutes) instead of 3,600 (seconds). Mbps means megabits per **second**."},
       {v:9, tol:0.5, why:"You used 60 (minutes) instead of 3,600 (seconds) and then divided by 8: 1.2 × 60 ÷ 8 = 9. Mbps means megabits per second, so use 3,600 seconds."}
     ], hint2:"Multiply megabits per second by seconds to get megabits. Then divide by 8."},
     {id:"t1u4-l5-x8", after:4, type:"mcq", q:"Which of these activities depends **most** on upload speed?", options:[
-      {t:"Backing up 500 phone photos to cloud storage", ok:true, why:"Backups send data from your device to the cloud, so upload speed sets the pace."},
-      {t:"Streaming a film", why:"Streaming is almost entirely download."},
-      {t:"Reading the news", why:"Pages are mostly downloaded; your requests are tiny."},
-      {t:"Downloading a game update", why:"That’s download, by definition."}
+      {t:"Backing up 500 phone photos to cloud storage", ok:true, why:"A backup sends data from your device to the cloud, so it can only go as fast as your upload."},
+      {t:"Streaming a film", why:"When you stream a film, almost all the data is downloaded."},
+      {t:"Reading the news", why:"News pages are mostly downloaded. The requests that you send are tiny."},
+      {t:"Downloading a game update", why:"The update comes to your device, so it uses your download speed."}
     ]},
     {id:"t1u4-l5-x3", after:4, type:"spot", q:"Oluwaseun runs a small video-editing business from home. He uploads large files and is on video calls all day, and says his internet is “slow”. Here is his speed test, taken on a laptop next to the router. Tap the results that explain his problem.", ask:"explains his problem", parts:[
-      "Download: ", {t:"350 Mbps", flag:false, why:"This is plenty for downloading and streaming. His complaint isn’t about receiving data."},
-      "\nUpload: ", {t:"8 Mbps", flag:true, why:"This is very low for uploading large video files, and a group HD call alone can need several Mbps up. This is his main bottleneck."},
-      "\nPing: ", {t:"14 ms", flag:false, why:"This is a low delay, which is good for calls."},
-      "\nJitter: ", {t:"2 ms", flag:false, why:"The delay is steady, which is good for calls."},
-      "\nLoaded latency while uploading: ", {t:"420 ms", flag:true, why:"When his upload is busy, delay shoots up. That’s why calls break up while files are uploading."},
-      "\nTest server: ", {t:"in his own city", flag:false, why:"A nearby server is normal and gives a fair reading."}
-    ], why:"His fix is about upload. He could get a plan with faster upload (fiber plans are often the same in both directions). Or he could schedule big uploads outside call times."},
+      "Download: ", {t:"350 Mbps", flag:false, why:"350 Mbps is plenty for downloading and streaming, and Oluwaseun isn’t having trouble receiving data."},
+      "\nUpload: ", {t:"8 Mbps", flag:true, why:"8 Mbps is very low for uploading large video files, and a group HD call alone can need several Mbps up. This is what slows Oluwaseun down most."},
+      "\nPing: ", {t:"14 ms", flag:false, why:"A delay of 14 ms is low, so it’s good for calls."},
+      "\nJitter: ", {t:"2 ms", flag:false, why:"The delay hardly changes, which is good for calls."},
+      "\nLoaded latency while uploading: ", {t:"420 ms", flag:true, why:"When Oluwaseun’s upload is busy, the delay shoots up, so his calls break up while files are uploading."},
+      "\nTest server: ", {t:"in his own city", flag:false, why:"It’s normal to test with a nearby server, and it gives a fair reading."}
+    ], why:"Oluwaseun needs to fix his upload. He could get a plan with faster upload (fiber plans are often the same in both directions), or schedule big uploads for times when he has no calls."},
     {id:"t1u4-l5-x5", after:4, type:"mcq", q:"Fatima’s video call at home keeps freezing. Which steps are likely to help? Choose all that apply.", options:[
-      {t:"Turn off her own camera for a while", ok:true, why:"Video uses far more data than audio, so this frees most of her upload at once."},
-      {t:"Pause the cloud photo backup running on her phone", ok:true, why:"Backups upload all the time and compete with her call’s upload."},
-      {t:"Move closer to the router or plug in a cable", ok:true, why:"A stronger or wired link reduces lost packets and delay."},
-      {t:"Open more browser tabs so the call has more connections", why:"More tabs only add traffic and memory use. They don’t help the call."},
-      {t:"Clear her browser’s cookies", why:"Cookies have nothing to do with call quality, and clearing them would sign her out of sites."}
+      {t:"Turn off her own camera for a while", ok:true, why:"Video uses far more data than audio, so turning off the camera frees most of her upload at once."},
+      {t:"Pause the cloud photo backup running on her phone", ok:true, why:"A backup keeps uploading and takes away some of the upload that Fatima’s call needs."},
+      {t:"Move closer to the router or plug in a cable", ok:true, why:"With a stronger signal or a cable, fewer packets get lost and the delay is shorter."},
+      {t:"Open more browser tabs so the call has more connections", why:"More tabs only use more data and memory, so they don’t help the call."},
+      {t:"Clear her browser’s cookies", why:"Cookies have nothing to do with call quality, and clearing them would sign Fatima out of her sites."}
     ]}
    ],
    apply:{intro:"Measure your connection fairly, and know your numbers.", tasks:[
@@ -1331,35 +1331,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l10-x1", after:0, type:"sort", q:"Sort each symbol you might see at the top of a phone screen.", buckets:["Older and slower","Newer and faster"], items:[
-      {t:"E", b:0, why:"E is a very old, slow standard. It is fine for messages but painful for web pages."},
-      {t:"3G", b:0, why:"3G is the third generation. It is older and slower, and it has been switched off in many countries."},
-      {t:"H+", b:0, why:"H+ is a faster kind of 3G, but still older than 4G."},
-      {t:"LTE", b:1, why:"LTE is the usual name for 4G, which is fine for video."},
-      {t:"5G", b:1, why:"5G is the newest generation, and the fastest where coverage is good."}
+      {t:"E", b:0, why:"E is a very old, slow standard. It’s fine for messages, but web pages take painfully long."},
+      {t:"3G", b:0, why:"3G is the third generation. It’s older and slower than 4G and 5G, and many countries have switched it off."},
+      {t:"H+", b:0, why:"H+ is a faster kind of 3G, but it’s still older than 4G."},
+      {t:"LTE", b:1, why:"LTE is the usual name for 4G. It’s fast enough for video."},
+      {t:"5G", b:1, why:"5G is the newest generation, and it’s the fastest where coverage is good."}
     ]},
     {id:"t1u4-l5-x6", after:2, type:"match", q:"Each person wants to save data. Match each one to the setting that fits.", pairs:[
-      ["Priya’s iPhone is on mobile data and close to its monthly limit","Low Data Mode in the Cellular (Mobile Data) settings","On iPhone, Low Data Mode for mobile data is under Settings → Cellular (or Mobile Data) → Cellular Data Options."],
-      ["Kenji’s Android phone keeps using data in the background","Data Saver","Android’s Data Saver lets most apps use background data only on Wi-Fi."],
-      ["Ana’s Windows laptop is joined to her phone’s hotspot","Metered connection","Windows holds back large background downloads on a metered connection."],
-      ["Lucía’s Mac is joined to her phone’s hotspot","Low Data Mode in that Wi-Fi network’s Details","On a Mac, Low Data Mode is set for each Wi-Fi network, under System Settings → Wi-Fi → Details."]
+      ["Priya’s iPhone is on mobile data and close to its monthly limit","Low Data Mode in the Cellular (Mobile Data) settings","On an iPhone, you’ll find Low Data Mode for mobile data under Settings → Cellular (or Mobile Data) → Cellular Data Options."],
+      ["Kenji’s Android phone keeps using data in the background","Data Saver","With Data Saver on, most Android apps can only use background data on Wi-Fi."],
+      ["Ana’s Windows laptop is joined to her phone’s hotspot","Metered connection","On a metered connection, Windows holds back large background downloads."],
+      ["Lucía’s Mac is joined to her phone’s hotspot","Low Data Mode in that Wi-Fi network’s Details","On a Mac, you set Low Data Mode for each Wi-Fi network, under System Settings → Wi-Fi → Details."]
     ]},
     {id:"t1u4-l3-x6", after:2, type:"mcq", q:"Rodrigo connects his laptop to his phone’s hotspot for an afternoon. His mobile plan has a small monthly data allowance. What’s the biggest risk, and the best fix?", options:[
-      {t:"Big updates may use up his data; mark the hotspot as metered.", ok:true, why:"The laptop may start large updates or cloud backups over the phone’s data, because laptops treat Wi-Fi as unlimited. Marking the hotspot connection as metered (Windows) or Low Data Mode (Mac) holds back big background downloads."},
-      {t:"The hotspot will damage the phone’s battery permanently over time.", why:"Hotspots use a lot of battery while on, but they don’t cause permanent damage. Plugging in helps."},
-      {t:"There’s no data risk, because the laptop is on Wi-Fi.", why:"The laptop is on the phone’s Wi-Fi, but the phone sends everything over mobile data, which counts against his plan."},
-      {t:"Anyone nearby can automatically use his data.", why:"Not if he sets a strong hotspot password, which he should."}
+      {t:"Big updates may use up his data; mark the hotspot as metered.", ok:true, why:"Laptops treat Wi-Fi as unlimited, so Rodrigo’s may start large updates or cloud backups over the phone’s data. If he marks the hotspot as metered (Windows) or turns on Low Data Mode (Mac), big background downloads are held back."},
+      {t:"The hotspot will damage the phone’s battery permanently over time.", why:"A hotspot uses a lot of battery while it’s on, but it doesn’t cause permanent damage. It helps to plug the phone in."},
+      {t:"There’s no data risk, because the laptop is on Wi-Fi.", why:"The laptop is on the phone’s Wi-Fi, but the phone sends everything over mobile data. All of it counts against Rodrigo’s plan."},
+      {t:"Anyone nearby can automatically use his data.", why:"If Rodrigo sets a strong hotspot password, people nearby can’t just use his data."}
     ]},
     {id:"t1u4-l3-x5", after:3, type:"match", q:"Match each situation to the connection that fits it best.", pairs:[
-      ["Listening on wireless headphones","Bluetooth","Bluetooth links two nearby devices directly."],
+      ["Listening on wireless headphones","Bluetooth","Bluetooth connects two nearby devices directly, like a phone and headphones."],
       ["Using a laptop on a train with no Wi-Fi","Phone’s personal hotspot","The laptop uses the phone’s mobile data. The phone sends it over its own Wi-Fi."],
-      ["Streaming a film on the TV at home","Home Wi-Fi or a cable","Home internet usually has no tight data cap, and is faster and cheaper per gigabyte."],
-      ["Following map directions while walking around a city","Mobile data","Mobile data works almost anywhere with coverage. (Downloaded offline maps can also help.)"]
+      ["Streaming a film on the TV at home","Home Wi-Fi or a cable","Home internet usually has no tight data limit, and it’s faster and cheaper per gigabyte."],
+      ["Following map directions while walking around a city","Mobile data","Mobile data works almost anywhere with coverage. Offline maps that you downloaded earlier can help too."]
     ]},
     {id:"t1u4-l5-x7", after:4, type:"mcq", q:"Kenji is about to drive into a mountain area with no signal. He’ll need directions there. What should he do before he leaves?", options:[
-      {t:"Download an offline map of the area first", ok:true, why:"He must save it in his maps app while he still has a connection. Both Google Maps and Apple Maps (iOS 17 or later) offer driving directions offline within the downloaded area."},
-      {t:"Turn on airplane mode so the map keeps working", why:"Airplane mode just switches off the radios. It doesn’t download anything."},
-      {t:"Nothing: maps apps work everywhere because GPS is free", why:"GPS can show where he is without data, but the map itself and directions need to be downloaded unless they’re saved offline."},
-      {t:"Clear his maps app’s cache so it has room", why:"Clearing the cache removes saved data. He needs to save more, not less."}
+      {t:"Download an offline map of the area first", ok:true, why:"Kenji has to save the map while he still has a connection. Both Google Maps and Apple Maps (iOS 17 or later) can give driving directions offline within the area he downloaded."},
+      {t:"Turn on airplane mode so the map keeps working", why:"Airplane mode only switches off the radios. It doesn’t download a map."},
+      {t:"Nothing: maps apps work everywhere because GPS is free", why:"GPS can show Kenji where he is without data. But he still needs to download the map and the directions, unless they’re already saved offline."},
+      {t:"Clear his maps app’s cache so it has room", why:"Clearing the cache removes saved data, and Kenji needs to save more for this trip."}
     ]}
    ],
    apply:{intro:"Set up data saving where you pay for data, and share your connection safely.", tasks:[
@@ -1384,76 +1384,76 @@ ICA.addUnit({
   checkpoint:["t1u4-q02","t1u4-q08","t1u4-q11","t1u4-q17","t1u4-q14","t1u4-q24","t1u4-q34","t1u4-q32","t1u4-q35","t1u4-q39","t1u4-q43","t1u4-q26"],
   cpBank:[
     {id:"t1u4-cp01", lesson:"t1u4-l1", level:1, q:"Raúl’s messaging app sends and receives messages normally, but one news website won’t load. What is the most likely explanation?", options:[
-      {t:"His internet connection is down, so nothing can load", why:"If the internet were down, the messaging app would stop too. It still works, so the connection is fine."},
-      {t:"The web is broken everywhere", why:"Other services on the same internet are working. One site failing points to that site."},
-      {t:"That site has a problem; his internet is fine", ok:true, why:"The internet is the delivery system, and the web is one service on it. One site failing while other services work points to that site."},
-      {t:"His Wi-Fi signal is too weak to load websites", why:"The messaging app uses the same Wi-Fi and works fine. A weak signal would affect it too."}
+      {t:"His internet connection is down, so nothing can load", why:"If the internet were down, Raúl’s messaging app would stop too. It still works, so his connection is fine."},
+      {t:"The web is broken everywhere", why:"Other services on the same internet are working. Only one site fails, so the problem is probably with that site."},
+      {t:"That site has a problem; his internet is fine", ok:true, why:"The internet is the delivery system, and the web is one of the services that use it. Raúl’s other services work, so the problem is probably with that one site."},
+      {t:"His Wi-Fi signal is too weak to load websites", why:"The messaging app uses the same Wi-Fi and works fine. A weak signal would cause trouble there too."}
     ]},
     {id:"t1u4-cp02", lesson:"t1u4-l4", level:1, q:"On enrollment day, a college website shows “503 Service Unavailable”. What does this most likely mean for Abebe?", options:[
-      {t:"He typed the address wrong, so the page doesn’t exist", why:"A wrong address usually gives a 404. Codes starting with 5 point to a problem at the server."},
-      {t:"The site is busy or down for now, so he should try later", ok:true, why:"503 means the service is temporarily unavailable. It is the website’s problem, not his, and it is usually temporary."},
-      {t:"He isn’t allowed to see the page, so the college has blocked him", why:"“Not allowed” is 403 Forbidden. 503 means the server can’t handle the request right now."},
-      {t:"His own internet connection has failed for a moment", why:"To show a 503, the server had to answer him. So his connection worked."}
+      {t:"He typed the address wrong, so the page doesn’t exist", why:"A wrong address usually gives a 404. Codes that start with 5 point to a problem at the server."},
+      {t:"The site is busy or down for now, so he should try later", ok:true, why:"503 means the service isn’t available at the moment. The problem is on the college’s side, and it’s usually temporary."},
+      {t:"He isn’t allowed to see the page, so the college has blocked him", why:"If Abebe weren’t allowed to see the page, he’d get 403 Forbidden. 503 means the server can’t handle the request right now."},
+      {t:"His own internet connection has failed for a moment", why:"The 503 came from the server, so Abebe’s connection must have worked."}
     ]},
     {id:"t1u4-cp03", lesson:"t1u4-l10", level:1, q:"Mosese’s earbuds are connected to his phone by Bluetooth. The phone’s Wi-Fi and mobile data are both switched off. Can he stream a new song from an online music service?", options:[
-      {t:"Yes, because Bluetooth connects the earbuds to the internet", why:"Bluetooth links two nearby devices to each other. It doesn’t, by itself, get anything online."},
-      {t:"Yes, because the earbuds have their own internet connection", why:"Earbuds rely on the phone. The phone needs Wi-Fi or mobile data to reach the music service."},
-      {t:"No, because earbuds only work while the phone has Wi-Fi on", why:"The earbuds would still play songs already downloaded to the phone. What’s missing is an internet connection for new songs."},
+      {t:"Yes, because Bluetooth connects the earbuds to the internet", why:"Bluetooth links two nearby devices to each other. By itself, it doesn’t get anything online."},
+      {t:"Yes, because the earbuds have their own internet connection", why:"The earbuds depend on the phone, and the phone needs Wi-Fi or mobile data to reach the music service."},
+      {t:"No, because earbuds only work while the phone has Wi-Fi on", why:"The earbuds would still play songs that are already on the phone. For new songs, the phone needs an internet connection."},
       {t:"No, because the phone has no internet connection at all", ok:true, why:"Bluetooth only links the phone and earbuds. To stream, the phone needs Wi-Fi or mobile data."}
     ]},
     {id:"t1u4-cp04", lesson:"t1u4-l6", level:2, q:"Zara signs in to a website that uses HTTPS. Her packets pass through about fifteen routers on the way. What can those routers read?", options:[
-      {t:"Everything, including her password", why:"With HTTPS, the content is encrypted. Routers along the way can’t read her password or messages."},
-      {t:"The addresses in each header, but not the encrypted content", ok:true, why:"Routers read the header, like the writing on an envelope, to decide where to send a packet. HTTPS keeps the payload unreadable to them."},
-      {t:"Nothing at all, not even where the packet is going", why:"Routers must read the destination address to forward the packet. Without it, nothing could be delivered."},
-      {t:"Only her password, because sign-in data travels outside the encryption", why:"Sign-in details travel inside the encrypted content like everything else. Routers can’t read them."}
+      {t:"Everything, including her password", why:"With HTTPS, the content is encrypted, so the routers along the way can’t read Zara’s password or messages."},
+      {t:"The addresses in each header, but not the encrypted content", ok:true, why:"Routers read the header to decide where to send a packet, like reading the address on an envelope. HTTPS keeps them from reading the payload."},
+      {t:"Nothing at all, not even where the packet is going", why:"Routers have to read the destination address, or they couldn’t send the packet on."},
+      {t:"Only her password, because sign-in data travels outside the encryption", why:"Sign-in details travel inside the encrypted content, like everything else, so routers can’t read them."}
     ]},
     {id:"t1u4-cp05", lesson:"t1u4-l7", level:2, q:"This morning a bakery moved its website to a new server with a new IP address. By lunch, Ravi sees the new site, but his sister, on a different ISP, still sees the old one. Why?", options:[
-      {t:"His sister’s browser can’t show new websites", why:"Her browser works. It is getting the old address from somewhere that hasn’t updated yet."},
-      {t:"The bakery made two versions of its website, one for each internet provider", why:"There is one website. The difference is in which address each person’s lookup returns."},
-      {t:"Old DNS answers are cached, and resolvers update at different times", ok:true, why:"Browsers, devices and resolvers remember recent DNS answers. Her resolver may still hold the old address for a while."},
-      {t:"Her IP address is blocked by the bakery", why:"Being blocked would show an error, not the old site. She is being sent to the old address."}
+      {t:"His sister’s browser can’t show new websites", why:"His sister’s browser works fine. It’s getting the old address from somewhere that hasn’t updated yet."},
+      {t:"The bakery made two versions of its website, one for each internet provider", why:"There’s only one website. Ravi and his sister get different addresses when they look up its name."},
+      {t:"Old DNS answers are cached, and resolvers update at different times", ok:true, why:"Browsers, devices and resolvers remember recent DNS answers. The resolver that Ravi’s sister uses may keep the old address for a while."},
+      {t:"Her IP address is blocked by the bakery", why:"If she were blocked, she’d see an error, not the old site. She’s being sent to the old address."}
     ]},
     {id:"t1u4-cp06", lesson:"t1u4-l3", level:2, q:"Wanjiru’s router is inside a metal cabinet in a corner of the hallway. Her laptop works well next to it, but Wi-Fi is weak in her bedroom. What is the best first step?", options:[
-      {t:"Hide the network name so fewer neighbors use the signal", why:"Hiding the network name doesn’t improve coverage, and it isn’t real protection either."},
-      {t:"Pay for a faster internet plan so the signal reaches every room", why:"Her laptop works well next to the router, so the plan is fine. The problem is how far the Wi-Fi reaches."},
-      {t:"Move the router out of the cabinet, to a central, higher spot", ok:true, why:"Metal blocks signals, and corners waste coverage. Better placement is free and often fixes weak rooms."},
-      {t:"Switch every device to the 6 GHz band", why:"Higher bands carry more data but reach less far through walls. That would likely make the bedroom worse."}
+      {t:"Hide the network name so fewer neighbors use the signal", why:"Hiding the network name doesn’t make the signal reach further, and it doesn’t really protect the network either."},
+      {t:"Pay for a faster internet plan so the signal reaches every room", why:"Wanjiru’s laptop works well next to the router, so the internet plan is fine. The Wi-Fi just doesn’t reach far enough."},
+      {t:"Move the router out of the cabinet, to a central, higher spot", ok:true, why:"Metal blocks the signal, and in a corner much of it goes to waste. Moving the router is free and often fixes weak rooms."},
+      {t:"Switch every device to the 6 GHz band", why:"Higher bands carry more data, but they don’t get through walls as well. The bedroom would probably get worse."}
     ]},
     {id:"t1u4-cp07", lesson:"t1u4-l9", level:2, q:"Yuki adds shoes to a cart on a store website without signing in. She closes the tab. The next day the shoes are still in her cart. What made this possible?", options:[
-      {t:"A cookie her browser stored and then sent back on her next visit", ok:true, why:"A cookie works like a coat-check ticket. The browser shows it on each visit, so the site can find her cart."},
-      {t:"The browser cache saved a copy of the store’s logo and pages", why:"The cache stores copies of files such as images and style sheets to load pages faster. It doesn’t tell the site who she is."},
-      {t:"The site recognized her IP address", why:"IP addresses change and are often shared, so they are a poor way to recognize one person. Cookies do this job."},
-      {t:"DNS remembered what she put in the cart for the next visit", why:"DNS only turns names into IP addresses. It knows nothing about carts."}
+      {t:"A cookie her browser stored and then sent back on her next visit", ok:true, why:"A cookie works like a coat-check ticket. Yuki’s browser shows it on each visit, so the store can find her cart."},
+      {t:"The browser cache saved a copy of the store’s logo and pages", why:"The cache keeps copies of files such as images and style sheets so that pages load faster. It doesn’t tell the store who Yuki is."},
+      {t:"The site recognized her IP address", why:"IP addresses change, and people often share them, so a store can’t rely on them to recognize one person. It uses cookies instead."},
+      {t:"DNS remembered what she put in the cart for the next visit", why:"DNS only turns names into IP addresses. It doesn’t know anything about carts."}
     ]},
     {id:"t1u4-cp08", lesson:"t1u4-l5", level:2, q:"Kalani edits videos at home. Her plan is 500 Mbps down and 20 Mbps up. Films stream perfectly, but sending large files to clients is slow. Which change would help most?", options:[
-      {t:"A plan with an even faster download speed", why:"Download speed is already high and isn’t her problem. Sending files uses upload."},
-      {t:"A plan with a much faster upload speed", ok:true, why:"Sending files is uploading. Her connection is asymmetric, so a plan with more upload speed (perhaps one that is the same in both directions) fixes the slow part."},
-      {t:"Turning on Low Data Mode", why:"Low Data Mode reduces background data use. It doesn’t make her uploads faster."},
+      {t:"A plan with an even faster download speed", why:"Kalani’s download speed is already high. She’s sending files, and that uses upload."},
+      {t:"A plan with a much faster upload speed", ok:true, why:"Sending files is uploading. Kalani’s upload is much slower than her download, so she needs a plan with more upload speed, perhaps one that’s the same in both directions."},
+      {t:"Turning on Low Data Mode", why:"Low Data Mode reduces background data use, but it doesn’t make Kalani’s uploads faster."},
       {t:"Clearing her browser cache", why:"The cache affects how web pages load. It has nothing to do with upload speed."}
     ]},
     {id:"t1u4-cp09", lesson:"t1u4-l2", level:3, q:"Arjun and his neighbor each see `192.168.1.20` as their laptop’s address. A “what is my IP” search shows a different address for each home. Arjun worries someone copied his address. What is true?", options:[
-      {t:"Someone has copied his address, so he should change his Wi-Fi password now", why:"Nothing was copied. Private addresses are reused in millions of homes by design."},
-      {t:"The two laptops will keep receiving each other’s packets", why:"Private addresses never appear on the internet itself. Each router uses its own public address, so packets reach the right home."},
-      {t:"They are private addresses; each home’s router has its own public one", ok:true, why:"`192.168.x.x` is a private range. Each router swaps it for its own public address (NAT), so the same private number in two homes causes no clash."},
-      {t:"It means both homes share one router", why:"Each home has its own router, which is why the “what is my IP” results differ."}
+      {t:"Someone has copied his address, so he should change his Wi-Fi password now", why:"Nobody copied his address. Millions of homes use the same private addresses, and they’re designed for that."},
+      {t:"The two laptops will keep receiving each other’s packets", why:"Private addresses never appear on the internet itself. Each router uses its own public address, so packets get to the right home."},
+      {t:"They are private addresses; each home’s router has its own public one", ok:true, why:"`192.168.x.x` is a private range. Each router swaps the private address for its own public one (NAT), so two homes can use the same private number without any trouble."},
+      {t:"It means both homes share one router", why:"Each home has its own router, so the “what is my IP” search shows two different addresses."}
     ]},
     {id:"t1u4-cp10", lesson:"t1u4-l5", level:3, q:"Bruno’s video call needs about 4 Mbps of upload. His plan gives 10 Mbps up. During the call, his laptop starts a cloud backup that tries to use 8 Mbps of upload. What happens, and what is the best fix?", options:[
-      {t:"Nothing changes, because the call uses download, not upload", why:"His own camera and microphone are sent out, so a call uses upload as well as download."},
-      {t:"Together they need 12 Mbps, so the call may freeze; he should pause the backup", ok:true, why:"4 + 8 = 12 Mbps, which is more than 10. The upload is full. Pausing the backup (or scheduling it for the night) frees room for the call."},
-      {t:"The call may freeze, so he should clear his browser cookies and cache", why:"Cookies don’t affect upload. The backup is taking the upload the call needs."},
-      {t:"The call is fine, because 10 Mbps is more than the 4 Mbps it needs", why:"That ignores the backup. Both share the same 10 Mbps upload, and together they need more."}
+      {t:"Nothing changes, because the call uses download, not upload", why:"In a call, Bruno’s camera and microphone are sent out, so it uses upload as well as download."},
+      {t:"Together they need 12 Mbps, so the call may freeze; he should pause the backup", ok:true, why:"4 + 8 = 12 Mbps, but Bruno only has 10, so his upload is full. If he pauses the backup or schedules it for the night, there’s room for the call."},
+      {t:"The call may freeze, so he should clear his browser cookies and cache", why:"Cookies don’t affect upload. The backup is using the upload that the call needs."},
+      {t:"The call is fine, because 10 Mbps is more than the 4 Mbps it needs", why:"Don’t forget the backup. It shares the same 10 Mbps of upload with the call, and together they need more than that."}
     ]},
     {id:"t1u4-cp11", lesson:"t1u4-l4", level:3, q:"Niamh sees two different errors. On every site: “This site can’t be reached” with the code `DNS_PROBE_FINISHED_NXDOMAIN`. Later, on one old link: “404 Not Found”. Which statement is correct?", options:[
-      {t:"Both mean her internet connection is broken", why:"A 404 means the server answered, so the connection worked. Only the first error stopped her reaching any server."},
-      {t:"Both mean the websites are down", why:"A 404 means the server is up but that page doesn’t exist. The first error happens before any server is reached."},
-      {t:"The first is a problem at the website’s server; the second means DNS failed", why:"It is the other way around. A code containing DNS means the name lookup failed; 404 is the server’s answer."},
-      {t:"The first is a failed name lookup; the second is a missing page", ok:true, why:"Without DNS the browser can’t find any server. A 404 comes from a server that was reached but has no page at that address."}
+      {t:"Both mean her internet connection is broken", why:"A 404 means the server answered, so the connection worked. Only the first error stopped Niamh from reaching any server."},
+      {t:"Both mean the websites are down", why:"With a 404, the server is up, but that page doesn’t exist. The first error happens before the browser reaches any server."},
+      {t:"The first is a problem at the website’s server; the second means DNS failed", why:"You have the two errors the wrong way around. A code with DNS in it means the name lookup failed, while a 404 is an answer from the server."},
+      {t:"The first is a failed name lookup; the second is a missing page", ok:true, why:"Without DNS, the browser can’t find any server. With a 404, it did reach a server, but there’s no page at that address."}
     ]},
     {id:"t1u4-cp12", lesson:"t1u4-l8", level:3, q:"Paulo buys cheap smart bulbs. Their maker rarely releases firmware updates. What is the best way to protect the laptops and phones on his home network?", options:[
-      {t:"Put the bulbs on the router’s guest network, away from other devices", ok:true, why:"A guest network keeps visitors and smart gadgets separate from laptops and phones. If a bulb is attacked, it can’t reach them. Bulbs only need the internet, so nothing stops working."},
-      {t:"Hide the Wi-Fi network name so that attackers can’t find the bulbs at all", why:"Hiding the name doesn’t stop anyone finding a network. It isn’t real protection."},
-      {t:"Switch the router to WEP so the bulbs connect more easily", why:"WEP is an old, weak security setting. It would make the whole network less safe."},
-      {t:"Turn on UPnP so the bulbs can set up the router themselves", why:"UPnP lets gadgets open a door from the internet into your network without asking you. Guidance says to turn it off if you don’t need it."}
+      {t:"Put the bulbs on the router’s guest network, away from other devices", ok:true, why:"A guest network keeps smart gadgets away from laptops and phones, so an attacked bulb can’t reach them. The bulbs only need the internet, so they’ll still work."},
+      {t:"Hide the Wi-Fi network name so that attackers can’t find the bulbs at all", why:"People can still find a network when its name is hidden, so this wouldn’t protect Paulo’s devices."},
+      {t:"Switch the router to WEP so the bulbs connect more easily", why:"WEP is an old, weak security setting. Using it would make Paulo’s whole network less safe."},
+      {t:"Turn on UPnP so the bulbs can set up the router themselves", why:"With UPnP, gadgets can open a door from the internet into your network without asking you. Official guidance says to turn it off if you don’t need it."}
     ]},
   ],
   codex:[
@@ -2031,368 +2031,368 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t1u4-q01", lesson:"t1u4-l1", level:1, q:"Why is the internet called a “network of networks”?", options:[
-     {t:"It is made of many separately run networks that agree to pass each other’s data", ok:true, why:"Homes, ISPs, universities and companies each run their own networks. Joined together, they form the internet."},
-     {t:"It is one giant network owned by a single international company", why:"No single organization owns the internet. Thousands of organizations each run a part."},
-     {t:"Every home has exactly two networks", why:"That has nothing to do with the phrase. It describes how the whole internet is built."},
-     {t:"Wi-Fi networks connect directly to each other over the air worldwide", why:"Wi-Fi covers only a short distance. Most of the internet is joined by cables."}
+     {t:"It is made of many separately run networks that agree to pass each other’s data", ok:true, why:"Homes, ISPs, universities and companies each run their own networks. All of these joined together make up the internet."},
+     {t:"It is one giant network owned by a single international company", why:"No single organization owns the internet. Thousands of organizations each run a part of it."},
+     {t:"Every home has exactly two networks", why:"The phrase describes how the whole internet is built. It has nothing to do with how many networks a home has."},
+     {t:"Wi-Fi networks connect directly to each other over the air worldwide", why:"Wi-Fi only covers a short distance. Most of the internet is joined by cables."}
    ]},
    {id:"t1u4-q02", lesson:"t1u4-l1", level:1, q:"What is a packet?", options:[
-     {t:"A small chunk of data with addresses in its header", ok:true, why:"Its header holds addresses and a sequence number. All data online is split into packets, which are reassembled at the destination."},
-     {t:"A complete file sent in one piece", why:"Files are split into many packets; they don’t travel whole."},
-     {t:"A bundle of internet data sold by a mobile provider", why:"That’s a data plan or allowance, not a packet."},
-     {t:"A type of cable used under the sea", why:"Undersea cables carry packets, but they aren’t packets."}
+     {t:"A small chunk of data with addresses in its header", ok:true, why:"A packet’s header holds the addresses and a sequence number. All data online is split into packets and put back together at the destination."},
+     {t:"A complete file sent in one piece", why:"A file doesn’t travel in one piece. It’s split into many packets."},
+     {t:"A bundle of internet data sold by a mobile provider", why:"A bundle of data from a mobile provider is called a data plan or data allowance."},
+     {t:"A type of cable used under the sea", why:"Undersea cables carry packets, but a cable isn’t a packet itself."}
    ]},
    {id:"t1u4-q03", lesson:"t1u4-l6", level:1, q:"What does a router do with each packet it receives?", options:[
-     {t:"Reads the destination address and sends it one step closer", ok:true, why:"Routers forward packets hop by hop, each choosing the best next step."},
-     {t:"Opens it and reads the message to decide if it’s safe", why:"Routers forward by the header. With HTTPS, they can’t read the content anyway."},
-     {t:"Stores it until the whole file has arrived, then sends it on", why:"Routers pass packets on immediately; reassembly happens at the destination."},
-     {t:"Works out the entire route to the destination", why:"No single router knows the whole route, only the next step."}
+     {t:"Reads the destination address and sends it one step closer", ok:true, why:"Packets travel from router to router, and each router chooses the best next step."},
+     {t:"Opens it and reads the message to decide if it’s safe", why:"Routers only need the header to send a packet on. With HTTPS, they can’t read the content anyway."},
+     {t:"Stores it until the whole file has arrived, then sends it on", why:"A router passes each packet on right away. The file is put back together at the destination."},
+     {t:"Works out the entire route to the destination", why:"A router only knows the next step. No single router knows the whole route."}
    ]},
    {id:"t1u4-q04", lesson:"t1u4-l1", level:2, q:"Which statement about the internet and the web is correct?", options:[
-     {t:"The web is one of many services that run over the internet", ok:true, why:"The internet is the delivery system; the web (pages in a browser) is one kind of traffic on it, alongside email, calls and apps."},
-     {t:"They are just two different names for exactly the same network", why:"A common mix-up. The internet carries many services besides the web."},
-     {t:"The internet runs over the web", why:"It’s the other way around: the web runs over the internet."},
-     {t:"Email and video calls are part of the web", why:"They use their own protocols over the internet; the web is pages in a browser."}
+     {t:"The web is one of many services that run over the internet", ok:true, why:"The internet is the delivery system. The web (pages in a browser) is one of the things it delivers, along with email, calls and apps."},
+     {t:"They are just two different names for exactly the same network", why:"People often mix these up, but the internet carries many services besides the web."},
+     {t:"The internet runs over the web", why:"You have them the wrong way around. The web runs over the internet."},
+     {t:"Email and video calls are part of the web", why:"Email and video calls use their own protocols over the internet. The web is the pages you open in a browser."}
    ]},
    {id:"t1u4-q05", lesson:"t1u4-l6", level:2, q:"How does most data travel between continents?", options:[
-     {t:"Through fiber-optic cables on the sea floor", ok:true, why:"Undersea cables carry far more data than satellites, at lower cost."},
-     {t:"Mostly by satellite", why:"Satellites carry only a small share of international traffic. They are useful for remote areas."},
-     {t:"By long-range Wi-Fi", why:"Wi-Fi covers only short distances."},
-     {t:"Over the old telephone network’s copper wires", why:"Long-distance links are fiber today, mostly in undersea cables between continents."}
+     {t:"Through fiber-optic cables on the sea floor", ok:true, why:"Undersea cables carry far more data than satellites, and they cost less."},
+     {t:"Mostly by satellite", why:"Satellites carry only a small share of international traffic. They’re useful in remote areas."},
+     {t:"By long-range Wi-Fi", why:"Wi-Fi only works over short distances, so it couldn’t reach another continent."},
+     {t:"Over the old telephone network’s copper wires", why:"Long-distance links use fiber today. Between continents, most of them are undersea cables."}
    ]},
    {id:"t1u4-q06", lesson:"t1u4-l1", level:3, q:"Amara’s video call glitches for a second, then carries on. Her file download, running at the same time, finishes perfectly. Why the difference?", options:[
-     {t:"Live calls skip late packets; downloads resend missing ones", ok:true, why:"Live calls prefer timeliness, so a lost packet causes a glitch. File transfers use TCP, which resends missing packets until the file is complete."},
-     {t:"Downloads travel over a different, more reliable internet than video calls", why:"Both use the same internet. They handle lost packets differently."},
-     {t:"Her router gave the download priority and switched off the call’s video", why:"The video carried on, so it wasn’t switched off. The glitch was lost or late packets being skipped."},
-     {t:"Video is never split into packets", why:"Video travels in packets like everything else."}
+     {t:"Live calls skip late packets; downloads resend missing ones", ok:true, why:"A live call can’t wait for late packets, so a lost one causes a glitch. File transfers use TCP, which resends missing packets until the file is complete."},
+     {t:"Downloads travel over a different, more reliable internet than video calls", why:"Calls and downloads use the same internet. They just handle lost packets differently."},
+     {t:"Her router gave the download priority and switched off the call’s video", why:"Amara’s video carried on, so nobody switched it off. The call skipped some lost or late packets, and she saw a glitch."},
+     {t:"Video is never split into packets", why:"Video travels in packets, just like everything else on the internet."}
    ]},
    {id:"t1u4-q07", lesson:"t1u4-l6", level:2, q:"What is “the cloud”, physically?", options:[
-     {t:"Servers and storage in data centers, used over the internet", ok:true, why:"Cloud services run on real computers in secure buildings with cooling and backup power."},
+     {t:"Servers and storage in data centers, used over the internet", ok:true, why:"Cloud services run on real computers. They’re in secure buildings with cooling and backup power."},
      {t:"Satellites that store data in orbit", why:"Cloud data is stored on the ground, in data centers."},
-     {t:"Space on other users’ phones", why:"Mainstream cloud services use the provider’s own servers."},
+     {t:"Space on other users’ phones", why:"The usual cloud services store data on their own servers, not on other people’s phones."},
      {t:"A special, protected part of your own phone or laptop’s storage", why:"Your device may keep copies, but the cloud copies are on the provider’s servers."}
    ]},
    {id:"t1u4-q08", lesson:"t1u4-l6", level:3, q:"A ship’s anchor cuts an undersea cable. Lucía, in a city served by many cables, notices nothing. Why?", options:[
-     {t:"Routers send traffic around the break using other cables and routes", ok:true, why:"The internet is designed so no single router or link is essential. Regions with few cables are more affected."},
-     {t:"Her data travels by satellite instead whenever cables fail", why:"Satellites carry only a small share of traffic; rerouting through other cables is what saves the day."},
-     {t:"Undersea cables only carry backup copies of data", why:"They carry live international traffic."},
-     {t:"Her ISP stores a copy of the whole internet locally", why:"No ISP stores the whole internet. Some popular content is cached nearby, but rerouting is the main reason."}
+     {t:"Routers send traffic around the break using other cables and routes", ok:true, why:"The internet is designed so that no single router or link is essential. Lucía’s city has many cables, but regions with only a few would notice more."},
+     {t:"Her data travels by satellite instead whenever cables fail", why:"Satellites carry only a small share of traffic. Lucía’s data goes through other cables instead."},
+     {t:"Undersea cables only carry backup copies of data", why:"Undersea cables carry live international traffic, not just backup copies."},
+     {t:"Her ISP stores a copy of the whole internet locally", why:"No ISP stores the whole internet. Some popular content is kept nearby, but Lucía notices nothing mainly because traffic takes other routes."}
    ]},
    {id:"t1u4-q09", lesson:"t1u4-l3", level:3, q:"Kenji’s smart TV shows a full Wi-Fi signal, but says “No internet connection”. His friend says, “Your Wi-Fi is perfect, so your internet must be fine.” What’s wrong with that reasoning?", options:[
-     {t:"The signal shows only the link to the router, not the internet", ok:true, why:"Wi-Fi is just the first short hop. The router’s connection to the ISP may be down: the problem may be the router, modem, line or ISP."},
-     {t:"Nothing: a full signal guarantees a working internet connection", why:"The signal measures the radio link to the router, not the internet beyond it."},
-     {t:"A full signal means the TV is broken", why:"A strong signal doesn’t point to a fault in the TV."},
-     {t:"The Wi-Fi signal shows his monthly data allowance", why:"The signal shows radio strength, not a data allowance."}
+     {t:"The signal shows only the link to the router, not the internet", ok:true, why:"Wi-Fi is just the first short hop. The router can’t reach the internet if there’s a problem with the router itself, the modem, the line or the ISP."},
+     {t:"Nothing: a full signal guarantees a working internet connection", why:"The Wi-Fi signal only tells you about the radio link to the router. It says nothing about the internet beyond it."},
+     {t:"A full signal means the TV is broken", why:"A strong signal doesn’t mean that there’s anything wrong with the TV."},
+     {t:"The Wi-Fi signal shows his monthly data allowance", why:"The bars show how strong the radio signal is. They don’t show a data allowance."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t1u4-q10", lesson:"t1u4-l7", level:1, q:"What does DNS do?", options:[
-     {t:"Turns domain names such as example.org into IP addresses", ok:true, why:"DNS is the internet’s contacts list: you give it a name, and it gives back a number."},
-     {t:"Encrypts your web traffic", why:"That’s HTTPS. DNS looks up addresses."},
-     {t:"Gives each device in your home its own private IP address", why:"Your router does that. DNS translates names."},
-     {t:"Measures your internet speed", why:"Speed tests do that."}
+     {t:"Turns domain names such as example.org into IP addresses", ok:true, why:"DNS works like a contacts list for the internet. You give it a name, and it gives you back a number."},
+     {t:"Encrypts your web traffic", why:"HTTPS encrypts your web traffic. DNS looks up addresses."},
+     {t:"Gives each device in your home its own private IP address", why:"Your router gives your devices their private addresses. DNS looks up names."},
+     {t:"Measures your internet speed", why:"You’d use a speed test to measure your internet speed. DNS looks up addresses."}
    ]},
    {id:"t1u4-q11", lesson:"t1u4-l2", level:2, q:"Which of these is a private IPv4 address?", options:[
-     {t:"`192.168.0.20`", ok:true, why:"192.168.0.0–192.168.255.255 is one of the three reserved private ranges."},
-     {t:"`8.8.8.8`", why:"That’s a well-known public address, reachable from anywhere."},
-     {t:"`172.40.1.1`", why:"The private 172 range is only 172.16 to 172.31. 172.40 is outside it."},
-     {t:"`2001:db8::1`", why:"That’s an IPv6 address (from the documentation range), not IPv4."}
+     {t:"`192.168.0.20`", ok:true, why:"This address is between 192.168.0.0 and 192.168.255.255, one of the three ranges reserved for private use."},
+     {t:"`8.8.8.8`", why:"`8.8.8.8` is a well-known public address that you can reach from anywhere."},
+     {t:"`172.40.1.1`", why:"Only 172.16 to 172.31 is private in the 172 range, so 172.40 is outside it."},
+     {t:"`2001:db8::1`", why:"`2001:db8::1` is an IPv6 address (from the documentation range). The question asks for IPv4."}
    ]},
    {id:"t1u4-q12", lesson:"t1u4-l2", level:1, q:"Why was IPv6 created?", options:[
-     {t:"IPv4 doesn’t have enough addresses for today’s devices", ok:true, why:"IPv4 has only about 4.3 billion addresses. IPv6’s 128-bit addresses provide vastly more."},
-     {t:"To make websites and apps load about ten times faster", why:"IPv6 is about addressing, not a speed boost."},
-     {t:"Because IPv4 doesn’t work with Wi-Fi or mobile networks", why:"IPv4 works over Wi-Fi and mobile networks. The problem is the limited number of addresses."},
-     {t:"To replace DNS", why:"DNS still turns names into addresses, for IPv4 and IPv6 alike."}
+     {t:"IPv4 doesn’t have enough addresses for today’s devices", ok:true, why:"IPv4 has only about 4.3 billion addresses. IPv6 addresses are 128 bits long, so there are vastly more of them."},
+     {t:"To make websites and apps load about ten times faster", why:"IPv6 was made to provide addresses. It isn’t meant to make things load faster."},
+     {t:"Because IPv4 doesn’t work with Wi-Fi or mobile networks", why:"IPv4 works fine over Wi-Fi and mobile networks. The trouble is that it has a limited number of addresses."},
+     {t:"To replace DNS", why:"IPv6 still needs DNS. It turns names into addresses for both IPv4 and IPv6."}
    ]},
    {id:"t1u4-q13", lesson:"t1u4-l2", level:2, q:"Kenji’s phone shows the IP address `10.0.0.37` on his office Wi-Fi. Is this the address the websites he visits see?", options:[
-     {t:"No: it’s a private address; websites see the office router’s public one", ok:true, why:"Everything from 10.0.0.0 to 10.255.255.255 is private. The office router swaps it for its own public address (NAT), and that is what websites see."},
-     {t:"Yes: every device shows websites its own Wi-Fi address", why:"Private addresses never appear on the internet. The router’s public address does."},
-     {t:"No: websites see his phone number instead", why:"Websites see an IP address, not a phone number. Here it is the office router’s public address."},
-     {t:"Yes, because 10.x.x.x addresses are always public", why:"The opposite: the whole 10.x.x.x range is one of the three private ranges."}
+     {t:"No: it’s a private address; websites see the office router’s public one", ok:true, why:"Everything from 10.0.0.0 to 10.255.255.255 is private. The office router swaps Kenji’s address for its own public one (NAT), and websites see that."},
+     {t:"Yes: every device shows websites its own Wi-Fi address", why:"Private addresses never appear on the internet. Websites see the router’s public address."},
+     {t:"No: websites see his phone number instead", why:"Websites see an IP address, not a phone number. In Kenji’s case, it’s the public address of the office router."},
+     {t:"Yes, because 10.x.x.x addresses are always public", why:"All 10.x.x.x addresses are private. They’re one of the three private ranges."}
    ]},
    {id:"t1u4-q14", lesson:"t1u4-l3", level:3, q:"Sione’s family laptop and phone show errors for every website on home Wi-Fi. A music stream that was already playing stopped at the same moment. Everything works on mobile data. What should he do first?", options:[
-     {t:"Check the router’s lights, then restart the modem and then the router", ok:true, why:"Two devices fail and even the running stream stopped, so the whole connection beyond the router is down, not only name lookups. Check the lights first, then restart the modem and router, then check the ISP’s status page."},
-     {t:"Change the DNS resolver on the laptop", why:"With a DNS problem, things already running carry on. Here the running stream stopped too, so the connection itself is down."},
-     {t:"Buy a faster internet plan", why:"Speed isn’t the issue: nothing is getting through at all."},
-     {t:"Reset the laptop to factory settings", why:"The phone fails too, so the cause is something they share, not the laptop."}
+     {t:"Check the router’s lights, then restart the modem and then the router", ok:true, why:"Two devices fail and even the music stopped, so the whole connection is down, not only the name lookups. Sione should check the lights, then restart the modem and router, then check the ISP’s status page."},
+     {t:"Change the DNS resolver on the laptop", why:"With a DNS problem, things that are already running carry on. Here the music stopped too, so the connection itself is down."},
+     {t:"Buy a faster internet plan", why:"A faster plan won’t help, because no data is getting through at all."},
+     {t:"Reset the laptop to factory settings", why:"The phone fails too, so the cause is something that both devices share. Resetting the laptop won’t fix it."}
    ]},
    {id:"t1u4-q15", lesson:"t1u4-l7", level:1, q:"In `news.example.org`, which part is the top-level domain?", options:[
-     {t:"`.org`", ok:true, why:"The TLD is the right-most part."},
-     {t:"`news`", why:"That’s a subdomain chosen by the owner of example.org."},
-     {t:"`example`", why:"That’s the name that was registered under .org."},
-     {t:"`news.example`", why:"Domain names are read from the right; the top level is the last label."}
+     {t:"`.org`", ok:true, why:"The top-level domain is the part furthest to the right."},
+     {t:"`news`", why:"`news` is a subdomain that the owner of example.org chose."},
+     {t:"`example`", why:"`example` is the name that was registered under .org."},
+     {t:"`news.example`", why:"Read domain names from the right. The top level is only the last label."}
    ]},
    {id:"t1u4-q16", lesson:"t1u4-l7", level:2, q:"Why do most DNS lookups happen almost instantly?", options:[
-     {t:"Answers are cached by your browser, device and resolver for a while", ok:true, why:"Caching means the full lookup chain is only needed occasionally."},
-     {t:"Every device stores a complete copy of all domain names and their addresses", why:"There are far too many names; devices only cache recent answers."},
-     {t:"DNS servers are inside every router", why:"Routers may forward or cache lookups, but the full system is spread across many servers."},
-     {t:"Domain names are converted using a fixed formula", why:"There’s no formula; names are looked up in the DNS."}
+     {t:"Answers are cached by your browser, device and resolver for a while", ok:true, why:"Your browser, device and resolver remember recent answers, so they only need to do the full lookup now and then."},
+     {t:"Every device stores a complete copy of all domain names and their addresses", why:"There are far too many domain names to store them all. Devices only remember recent answers."},
+     {t:"DNS servers are inside every router", why:"Routers may pass on lookups or remember them, but the full system is spread across many servers."},
+     {t:"Domain names are converted using a fixed formula", why:"You can’t calculate an address from a name. It has to be looked up in the DNS."}
    ]},
    {id:"t1u4-q17", lesson:"t1u4-l7", level:3, q:"Tomás sees a site at `shop-example.tv`. He assumes the business must be in Tuvalu, because `.tv` is Tuvalu’s country code. Is he right?", options:[
-     {t:"Not necessarily: some country codes are used worldwide", ok:true, why:"Codes like .tv and .io are used by businesses worldwide. A TLD doesn’t prove where a business is based, or whether it’s trustworthy."},
-     {t:"Yes: a country-code TLD always means the business is in that country", why:"Many country codes are open to registrants anywhere."},
-     {t:"Yes, and that also proves the site is genuine", why:"A TLD says nothing about honesty."},
-     {t:"No, because .tv is a generic TLD only for television companies", why:".tv is Tuvalu’s country code, used widely for its look, not restricted to TV companies."}
+     {t:"Not necessarily: some country codes are used worldwide", ok:true, why:"Businesses all over the world use codes like .tv and .io. A TLD doesn’t prove where a business is based or whether you can trust it."},
+     {t:"Yes: a country-code TLD always means the business is in that country", why:"With many country codes, anyone in the world can register a name."},
+     {t:"Yes, and that also proves the site is genuine", why:"A TLD tells you nothing about whether a site is honest."},
+     {t:"No, because .tv is a generic TLD only for television companies", why:".tv is Tuvalu’s country code. It isn’t only for TV companies, and many sites use it because they like how it looks."}
    ]},
    {id:"t1u4-q18", lesson:"t1u4-l2", level:2, q:"Ana restarts her home router and later notices her public IP address has changed. What’s the most likely reason?", options:[
-     {t:"Her ISP gives her a dynamic address, which can change", ok:true, why:"Many home connections get dynamic addresses from the ISP. It’s normal."},
-     {t:"Her router has been hacked", why:"A changing public address is routine and not a sign of compromise."},
-     {t:"Her laptop changed its own public address", why:"The public address belongs to the router’s connection, assigned by the ISP."},
-     {t:"Restarting a router switches her connection to IPv6 permanently", why:"Restarting doesn’t switch protocol; it can lead to a new dynamic address."}
+     {t:"Her ISP gives her a dynamic address, which can change", ok:true, why:"Many home connections get a dynamic address from the ISP, so it’s normal that it changes."},
+     {t:"Her router has been hacked", why:"A public address changes now and then, and it isn’t a sign that anybody hacked the router."},
+     {t:"Her laptop changed its own public address", why:"The ISP gives the public address to the router’s connection. Ana’s laptop can’t change it."},
+     {t:"Restarting a router switches her connection to IPv6 permanently", why:"Restarting a router doesn’t switch it to another protocol. It can lead to a new dynamic address."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t1u4-q19", lesson:"t1u4-l3", level:1, q:"What does a modem do?", options:[
-     {t:"Translates between your provider’s line and ordinary network data", ok:true, why:"It turns the line’s signal (fiber, cable, phone line, 5G) into data your router can use, and back."},
-     {t:"Makes the Wi-Fi signal", why:"That’s the access point, often built into the router."},
-     {t:"Turns domain names into IP addresses", why:"That’s the job of DNS, not the modem."},
-     {t:"Blocks viruses from websites", why:"That isn’t a modem’s job."}
+     {t:"Translates between your provider’s line and ordinary network data", ok:true, why:"The modem turns the signal on your line (fiber, cable, phone line or 5G) into data that your router can use, and back again."},
+     {t:"Makes the Wi-Fi signal", why:"The access point makes the Wi-Fi signal. It’s often built into the router."},
+     {t:"Turns domain names into IP addresses", why:"DNS, not the modem, turns domain names into IP addresses."},
+     {t:"Blocks viruses from websites", why:"A modem only translates the signal on your line. It doesn’t check websites for viruses."}
    ]},
    {id:"t1u4-q20", lesson:"t1u4-l3", level:1, q:"Which Wi-Fi band generally reaches furthest and passes through walls best?", options:[
-     {t:"2.4 GHz", ok:true, why:"Lower frequencies travel further and penetrate obstacles better, at lower speeds."},
-     {t:"5 GHz", why:"5 GHz is faster but has a shorter range."},
-     {t:"6 GHz", why:"6 GHz has lots of room but a range similar to 5 GHz."},
-     {t:"They all reach exactly the same distance", why:"Range differs: lower frequencies travel further."}
+     {t:"2.4 GHz", ok:true, why:"Lower frequencies travel further and get through walls better, but they’re slower."},
+     {t:"5 GHz", why:"5 GHz is faster, but it doesn’t reach as far."},
+     {t:"6 GHz", why:"6 GHz has lots of room for devices, but it reaches about as far as 5 GHz."},
+     {t:"They all reach exactly the same distance", why:"The bands don’t reach equally far. Lower frequencies travel further."}
    ]},
    {id:"t1u4-q21", lesson:"t1u4-l8", level:2, q:"Which Wi-Fi security setting do Apple’s and the NSA’s guidance recommend for a home router?", options:[
-     {t:"WPA3 Personal, or WPA2/WPA3 mixed mode for older devices", ok:true, why:"WPA3 is the current strongest; mixed mode keeps older devices connected. WPA2-AES is still acceptable."},
-     {t:"WEP", why:"WEP is broken and easy to crack."},
-     {t:"An open network with a hidden name", why:"Open networks have no Wi-Fi security, and hiding the name adds none."},
-     {t:"WPA (the original version)", why:"Original WPA is outdated and weak."}
+     {t:"WPA3 Personal, or WPA2/WPA3 mixed mode for older devices", ok:true, why:"WPA3 is the strongest at the moment, and mixed mode lets older devices connect too. WPA2-AES is still acceptable."},
+     {t:"WEP", why:"WEP is broken, and it’s easy to crack."},
+     {t:"An open network with a hidden name", why:"An open network has no Wi-Fi security, and hiding the name doesn’t add any."},
+     {t:"WPA (the original version)", why:"The original WPA is outdated and weak."}
    ]},
    {id:"t1u4-q22", lesson:"t1u4-l3", level:2, q:"What is a mesh Wi-Fi system?", options:[
-     {t:"Several units that spread one Wi-Fi network across a home", ok:true, why:"Mesh units share one network name, so devices move between them smoothly."},
-     {t:"A metal screen fitted to block your neighbors’ Wi-Fi signals", why:"Mesh refers to linked units, not physical screens."},
-     {t:"A way to combine two internet plans", why:"Mesh spreads one connection’s Wi-Fi; it doesn’t combine plans."},
-     {t:"A type of mobile data", why:"Mesh is home Wi-Fi equipment."}
+     {t:"Several units that spread one Wi-Fi network across a home", ok:true, why:"All the units use the same network name, so your devices move smoothly from one to the next."},
+     {t:"A metal screen fitted to block your neighbors’ Wi-Fi signals", why:"The word “mesh” is about units that are linked together. It has nothing to do with metal screens."},
+     {t:"A way to combine two internet plans", why:"A mesh system spreads the Wi-Fi of one internet connection. It can’t combine two plans."},
+     {t:"A type of mobile data", why:"A mesh system is equipment for your Wi-Fi at home. It has nothing to do with mobile data."}
    ]},
    {id:"t1u4-q23", lesson:"t1u4-l3", level:3, q:"Mei’s new smart plug won’t join her Wi-Fi, though her phone and laptop work fine. What’s a likely cause?", options:[
-     {t:"The plug only works on 2.4 GHz and can’t find that band", ok:true, why:"Many smart-home gadgets support only 2.4 GHz. Check the band and the plug’s setup instructions."},
-     {t:"Her internet plan is too slow for a plug", why:"A smart plug needs very little bandwidth."},
-     {t:"Smart plugs need mobile data", why:"Most use Wi-Fi."},
-     {t:"Her router needs to be replaced with a modem to work with it", why:"A modem doesn’t make Wi-Fi. The likely issue is the band."}
+     {t:"The plug only works on 2.4 GHz and can’t find that band", ok:true, why:"Many smart-home gadgets only work on 2.4 GHz. Mei should check the band and the plug’s setup instructions."},
+     {t:"Her internet plan is too slow for a plug", why:"A smart plug needs very little data, so the speed of Mei’s plan doesn’t matter here."},
+     {t:"Smart plugs need mobile data", why:"Most smart plugs use Wi-Fi."},
+     {t:"Her router needs to be replaced with a modem to work with it", why:"A modem doesn’t make Wi-Fi, so it can’t replace the router. The problem is more likely the band."}
    ]},
    {id:"t1u4-q24", lesson:"t1u4-l8", level:3, q:"Dmitri never changed his router’s admin password from `admin`. Why does this matter?", options:[
-     {t:"Anyone on his network could change the router’s settings", ok:true, why:"Default admin passwords are often published, so anyone who gets onto his network could change settings, including DNS. CISA puts changing the admin password first for this reason. A changed DNS setting could send him to fake sites."},
-     {t:"It doesn’t matter as long as his Wi-Fi password is strong", why:"Anyone on the network (a visitor, a compromised gadget) could still reach the settings."},
-     {t:"It makes his internet slower", why:"The admin password doesn’t affect speed."},
-     {t:"It only matters for 6 GHz Wi-Fi", why:"It matters for every router, whatever the band."}
+     {t:"Anyone on his network could change the router’s settings", ok:true, why:"Default admin passwords are often published, so CISA puts changing this one first. Anyone who gets onto Dmitri’s network could change the settings, including DNS. A changed DNS setting could send him to fake sites."},
+     {t:"It doesn’t matter as long as his Wi-Fi password is strong", why:"Anyone who is already on the network, like a visitor or a hacked gadget, could still get to the settings."},
+     {t:"It makes his internet slower", why:"The admin password has no effect on speed."},
+     {t:"It only matters for 6 GHz Wi-Fi", why:"This matters for every router, whatever band it uses."}
    ]},
    {id:"t1u4-q25", lesson:"t1u4-l10", level:2, q:"How does Bluetooth differ from Wi-Fi?", options:[
-     {t:"Bluetooth links two nearby devices; Wi-Fi connects to a router", ok:true, why:"Bluetooth links devices directly, like headphones, keyboards and watches. Wi-Fi connects devices to a router for network and internet access."},
-     {t:"Bluetooth is a faster type of Wi-Fi", why:"They’re different technologies for different jobs."},
-     {t:"Bluetooth only works through cables", why:"Bluetooth is wireless."},
-     {t:"Bluetooth connects your phone directly to the nearest cell tower", why:"That’s mobile data."}
+     {t:"Bluetooth links two nearby devices; Wi-Fi connects to a router", ok:true, why:"Bluetooth links devices directly, such as headphones, keyboards and watches. Wi-Fi connects devices to a router, so they can use the network and the internet."},
+     {t:"Bluetooth is a faster type of Wi-Fi", why:"Bluetooth and Wi-Fi are different technologies for different jobs."},
+     {t:"Bluetooth only works through cables", why:"Bluetooth is wireless, so it doesn’t need a cable."},
+     {t:"Bluetooth connects your phone directly to the nearest cell tower", why:"Your phone uses mobile data when it connects to a cell tower."}
    ]},
    {id:"t1u4-q26", lesson:"t1u4-l10", level:3, q:"Priya connects her laptop to her phone’s hotspot. An hour later her phone warns that most of her monthly data is gone. What probably happened?", options:[
-     {t:"The laptop ran big background downloads over her mobile data", ok:true, why:"Updates or cloud sync can run in the background. Laptops treat Wi-Fi as unlimited unless told otherwise. Marking the hotspot as metered or Low Data Mode prevents this."},
-     {t:"Hotspots use lots of data even when nothing is connected to them", why:"An idle hotspot with no traffic uses almost nothing; the laptop’s activity used the data."},
-     {t:"Someone hacked her Wi-Fi password at home", why:"The data was used through the hotspot, and her laptop’s background activity is the far likelier cause."},
-     {t:"Bluetooth was turned on", why:"Bluetooth doesn’t use mobile data."}
+     {t:"The laptop ran big background downloads over her mobile data", ok:true, why:"Laptops treat Wi-Fi as unlimited unless you tell them otherwise, so updates or cloud sync can run in the background. Priya can prevent this by marking the hotspot as metered or turning on Low Data Mode."},
+     {t:"Hotspots use lots of data even when nothing is connected to them", why:"A hotspot uses almost nothing when no device is using it. The laptop used the data."},
+     {t:"Someone hacked her Wi-Fi password at home", why:"The data went through Priya’s hotspot, not her Wi-Fi at home. It’s far more likely that her laptop was busy in the background."},
+     {t:"Bluetooth was turned on", why:"Bluetooth doesn’t use any mobile data."}
    ]},
    {id:"t1u4-q27", lesson:"t1u4-l8", level:2, q:"Which of these does official guidance say does **not** add real security to home Wi-Fi?", options:[
-     {t:"Hiding the network name (SSID)", ok:true, why:"Apple and the NSA say hidden networks can still be found; it adds no real protection."},
-     {t:"Turning on automatic firmware updates", why:"Updates fix known flaws, so they do add security."},
-     {t:"Using a long Wi-Fi passphrase", why:"Length makes the password much harder to guess."},
-     {t:"Turning off remote management", why:"This keeps the settings page off the internet, reducing risk."}
+     {t:"Hiding the network name (SSID)", ok:true, why:"Apple and the NSA say that hidden networks can still be found, so hiding the name adds no real protection."},
+     {t:"Turning on automatic firmware updates", why:"Updates fix known flaws in the router’s software, so they do add security."},
+     {t:"Using a long Wi-Fi passphrase", why:"A long passphrase is much harder to guess, so it does add security."},
+     {t:"Turning off remote management", why:"With remote management off, nobody can open the settings page from the internet. This does lower the risk."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t1u4-q28", lesson:"t1u4-l4", level:1, q:"What is a web server?", options:[
-     {t:"A computer that stores a site’s files and answers browsers", ok:true, why:"It is a computer, and its software, that stores a website’s files. Browsers ask; servers answer."},
-     {t:"The app you use to view web pages", why:"That’s a web browser."},
-     {t:"Your home router", why:"Your router forwards traffic; it doesn’t host websites."},
-     {t:"The cable that connects your home to the rest of the internet", why:"That’s part of the physical network."}
+     {t:"A computer that stores a site’s files and answers browsers", ok:true, why:"A web server is a computer, with its software, that stores a website’s files. When a browser asks for a page, the server answers."},
+     {t:"The app you use to view web pages", why:"The app that shows you web pages is the browser."},
+     {t:"Your home router", why:"Your router passes traffic along. It doesn’t store websites."},
+     {t:"The cable that connects your home to the rest of the internet", why:"The cable to your home is part of the physical network. It doesn’t store any web pages."}
    ]},
    {id:"t1u4-q29", lesson:"t1u4-l4", level:1, q:"A page shows “404 Not Found”. What does that mean?", options:[
-     {t:"The server answered, but that page doesn’t exist", ok:true, why:"The connection worked; the address is wrong or the page was removed."},
-     {t:"Your internet connection is down", why:"If it were down, no server could have answered with 404."},
-     {t:"The server is overloaded", why:"That would usually be 503 Service Unavailable."},
-     {t:"You’re not allowed to see the page", why:"That’s 403 Forbidden."}
+     {t:"The server answered, but that page doesn’t exist", ok:true, why:"The connection worked, but the address is wrong or the page was removed."},
+     {t:"Your internet connection is down", why:"If your connection were down, no server could have answered you with a 404."},
+     {t:"The server is overloaded", why:"An overloaded server would usually send 503 Service Unavailable."},
+     {t:"You’re not allowed to see the page", why:"If you weren’t allowed to see the page, you’d get 403 Forbidden."}
    ]},
    {id:"t1u4-q30", lesson:"t1u4-l9", level:1, q:"What is a cookie?", options:[
-     {t:"A small piece of text a site asks your browser to store", ok:true, why:"The browser sends it back on later visits. Cookies keep you signed in, remember settings, and are sometimes used for tracking."},
-     {t:"A type of virus", why:"Cookies are text, not programs."},
-     {t:"A saved copy of a website’s images, kept on your own device", why:"That’s the cache."},
-     {t:"The list of pages you visited", why:"That’s browsing history."}
+     {t:"A small piece of text a site asks your browser to store", ok:true, why:"Your browser sends the cookie back on later visits. Cookies keep you signed in and remember your settings, and some are used for tracking."},
+     {t:"A type of virus", why:"A cookie is only text. It isn’t a program, so it can’t be a virus."},
+     {t:"A saved copy of a website’s images, kept on your own device", why:"Saved copies of images are kept in the cache."},
+     {t:"The list of pages you visited", why:"The list of pages you visited is your browsing history."}
    ]},
    {id:"t1u4-q31", lesson:"t1u4-l9", level:2, q:"Why does a browser keep a cache?", options:[
-     {t:"To reuse saved files and load pages faster", ok:true, why:"Logos, styles and scripts rarely change, so reusing saved copies saves time and data."},
-     {t:"To remember your passwords", why:"Passwords are stored by the password manager, not the cache."},
-     {t:"To keep you signed in", why:"That’s what cookies do."},
-     {t:"To report your browsing to your internet provider", why:"The cache is stored on your device for speed."}
+     {t:"To reuse saved files and load pages faster", ok:true, why:"Logos, styles and scripts rarely change. Using saved copies again saves time and data."},
+     {t:"To remember your passwords", why:"Your passwords are kept in the password manager, not in the cache."},
+     {t:"To keep you signed in", why:"Cookies keep you signed in."},
+     {t:"To report your browsing to your internet provider", why:"The cache is stored on your own device, and it’s there to make pages load faster."}
    ]},
    {id:"t1u4-q32", lesson:"t1u4-l9", level:3, q:"Every time Lucía opens a news site on her laptop, it has forgotten her dark-mode choice and asks her about cookies again. Her browser is set to delete cookies whenever she closes it. What explains this?", options:[
-     {t:"The site keeps her choices in cookies, and the browser deletes them each time", ok:true, why:"Choices like dark mode, and her answer to the cookie banner, are stored in cookies. When they are deleted, the site treats her as a new visitor."},
-     {t:"Her browser cache is too full to keep the site’s files", why:"The cache stores copies of files such as images. It doesn’t remember her choices."},
-     {t:"DNS forgets the site’s address each time", why:"DNS only finds the server’s address. It knows nothing about her choices."},
-     {t:"The news site is broken for everyone", why:"Her browser setting explains it fully. Other visitors keep their cookies, so the site remembers them."}
+     {t:"The site keeps her choices in cookies, and the browser deletes them each time", ok:true, why:"The site stores her dark-mode choice and her answer to the cookie banner in cookies. When those are deleted, it treats Lucía as a new visitor."},
+     {t:"Her browser cache is too full to keep the site’s files", why:"The cache stores copies of files such as images. It doesn’t remember Lucía’s choices."},
+     {t:"DNS forgets the site’s address each time", why:"DNS only finds the server’s address. It doesn’t know anything about Lucía’s choices."},
+     {t:"The news site is broken for everyone", why:"Other visitors keep their cookies, so the site remembers them. Lucía’s own browser setting explains the problem."}
    ]},
    {id:"t1u4-q33", lesson:"t1u4-l9", level:2, q:"What will happen if Oluwaseun clears only **cached images and files**?", options:[
-     {t:"Pages may load slower at first, but he stays signed in", ok:true, why:"Cached files are just copies; clearing them doesn’t touch cookies."},
-     {t:"He’ll be signed out of every website he was signed in to", why:"That happens when you clear cookies, not cached files."},
-     {t:"His bookmarks will be deleted", why:"Bookmarks aren’t part of the cache."},
-     {t:"His saved passwords will be deleted", why:"Passwords are separate and only deleted if chosen."}
+     {t:"Pages may load slower at first, but he stays signed in", ok:true, why:"Cached files are only copies, and clearing them doesn’t touch the cookies that keep Oluwaseun signed in."},
+     {t:"He’ll be signed out of every website he was signed in to", why:"You’re signed out when you clear cookies. Clearing cached files doesn’t do this."},
+     {t:"His bookmarks will be deleted", why:"Bookmarks aren’t part of the cache, so they stay."},
+     {t:"His saved passwords will be deleted", why:"Saved passwords are separate. The browser only deletes them if you choose them too."}
    ]},
    {id:"t1u4-q34", lesson:"t1u4-l4", level:2, q:"What happens first when you type a new website’s address and press Enter?", options:[
-     {t:"The browser finds the server’s IP address with DNS", ok:true, why:"It must know where the server is before it can send any request."},
-     {t:"The server sends the page", why:"The server can’t send anything until the browser has connected and asked."},
-     {t:"The browser stores a cookie", why:"Cookies come later, in responses."},
-     {t:"The browser draws the page from the cache", why:"For a new site there’s nothing cached; the lookup and request come first."}
+     {t:"The browser finds the server’s IP address with DNS", ok:true, why:"The browser has to know where the server is before it can send a request."},
+     {t:"The server sends the page", why:"The server can’t send anything until the browser has connected and asked for the page."},
+     {t:"The browser stores a cookie", why:"Cookies come later, with the server’s responses."},
+     {t:"The browser draws the page from the cache", why:"This is a new site, so the cache doesn’t have anything from it yet. The browser has to look up the address and ask for the page first."}
    ]},
    {id:"t1u4-q35", lesson:"t1u4-l9", level:3, q:"Hana uses a private window on a library computer. She downloads a PDF of her train ticket, then closes the window. What is still on the computer?", options:[
-     {t:"The downloaded PDF", ok:true, why:"Private windows don’t delete files you download. She should delete the PDF (and empty the trash or recycle bin) before she leaves."},
-     {t:"Her browsing history from the private window", why:"A private window doesn’t keep history after it is closed."},
-     {t:"Her email sign-in cookies", why:"The private window’s cookies are deleted when it closes."},
-     {t:"Nothing at all", why:"Downloads stay. Private mode only stops history, cookies and form entries from being kept."}
+     {t:"The downloaded PDF", ok:true, why:"A private window doesn’t delete files you download. Hana should delete the PDF and empty the trash or recycle bin before she leaves."},
+     {t:"Her browsing history from the private window", why:"A private window doesn’t keep any history after you close it."},
+     {t:"Her email sign-in cookies", why:"The cookies from a private window are deleted when you close it."},
+     {t:"Nothing at all", why:"Private mode only stops the browser from keeping history, cookies and form entries. Some things can stay on the computer."}
    ]},
    {id:"t1u4-q36", lesson:"t1u4-l9", level:3, q:"An extension that “changes the color of web pages” asks for permission to read and change all data on all websites. What should Kenji conclude?", options:[
-     {t:"Install it only from the official store and a trusted publisher", ok:true, why:"It technically needs page access, but broad access means it could read anything he types. Install it only from the official store and a publisher he trusts, or choose a tool with narrower access."},
-     {t:"Permissions don’t matter for extensions", why:"They matter greatly: broad access lets an extension see passwords and messages typed into pages."},
-     {t:"He should install it from a pop-up link instead of the official store", why:"Pop-up installs are riskier than official stores."},
-     {t:"It’s safe as long as he uses it only in private windows", why:"Private windows don’t limit what an extension can see."}
+     {t:"Install it only from the official store and a trusted publisher", ok:true, why:"The extension does need access to pages to change their colors, but it could also read anything Kenji types. If he wants it, he should only use the official store and a publisher he trusts, or pick a tool that asks for less access."},
+     {t:"Permissions don’t matter for extensions", why:"Permissions matter a lot. With broad access, an extension can see passwords and messages that you type into pages."},
+     {t:"He should install it from a pop-up link instead of the official store", why:"Installing from a pop-up is riskier than using the official store."},
+     {t:"It’s safe as long as he uses it only in private windows", why:"A private window doesn’t limit what an extension can see."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t1u4-q37", lesson:"t1u4-l5", level:1, q:"What is latency?", options:[
-     {t:"The delay for data to make a round trip", ok:true, why:"It is measured in milliseconds. Speed tests often show it as ping."},
-     {t:"How much data can move through the connection per second", why:"That’s bandwidth."},
-     {t:"The monthly data allowance", why:"That’s a data cap."},
-     {t:"The size of a downloaded file", why:"File size is measured in bytes."}
+     {t:"The delay for data to make a round trip", ok:true, why:"Latency is measured in milliseconds. In speed tests, it’s often called ping."},
+     {t:"How much data can move through the connection per second", why:"The amount of data that can move per second is called bandwidth."},
+     {t:"The monthly data allowance", why:"A monthly limit on your data is called a data cap."},
+     {t:"The size of a downloaded file", why:"The size of a file is measured in bytes."}
    ]},
    {id:"t1u4-q38", lesson:"t1u4-l5", level:2, q:"About how many megabytes per second can a 200 Mbps connection deliver at best?", options:[
-     {t:"25 MB/s", ok:true, why:"200 megabits ÷ 8 bits per byte = 25 megabytes per second."},
-     {t:"200 MB/s", why:"Mbps is megabits; divide by 8 for megabytes."},
-     {t:"1,600 MB/s", why:"That multiplies by 8 instead of dividing."},
-     {t:"2.5 MB/s", why:"That divides by 80. One byte is 8 bits, so divide by 8."}
+     {t:"25 MB/s", ok:true, why:"A byte has 8 bits, so 200 megabits ÷ 8 = 25 megabytes per second."},
+     {t:"200 MB/s", why:"Mbps means megabits per second. Divide by 8 to get megabytes."},
+     {t:"1,600 MB/s", why:"You multiplied by 8, but you need to divide."},
+     {t:"2.5 MB/s", why:"You divided by 80. One byte is 8 bits, so divide by 8."}
    ]},
    {id:"t1u4-q39", lesson:"t1u4-l5", level:3, q:"Fatima’s plan is 300 Mbps. A speed test on a cabled desktop shows 290 Mbps, but on Wi-Fi in her upstairs office it shows 30 Mbps. Where is the problem?", options:[
-     {t:"Wi-Fi coverage upstairs, not the line from her ISP", ok:true, why:"The cabled result matches the plan, so the line is fine. Improve Wi-Fi: move the router, add mesh or run a cable."},
-     {t:"Her ISP isn’t delivering the speed she pays for", why:"The cabled test shows the ISP delivers nearly full speed."},
-     {t:"The speed test website is broken", why:"The tests agree with each other in a way that points clearly to Wi-Fi."},
-     {t:"Her plan is too slow for upstairs rooms", why:"Plan speed doesn’t depend on rooms; Wi-Fi coverage does."}
+     {t:"Wi-Fi coverage upstairs, not the line from her ISP", ok:true, why:"With a cable, Fatima gets almost the full speed of her plan, so the line is fine. She needs better Wi-Fi upstairs: she could move the router, add mesh or run a cable."},
+     {t:"Her ISP isn’t delivering the speed she pays for", why:"The test with the cable shows that Fatima’s ISP delivers nearly the full speed."},
+     {t:"The speed test website is broken", why:"The two results make sense together: fast with a cable and slow on Wi-Fi. There’s no reason to doubt the website."},
+     {t:"Her plan is too slow for upstairs rooms", why:"A plan’s speed is the same for the whole home. The Wi-Fi coverage is different from room to room."}
    ]},
    {id:"t1u4-q40", lesson:"t1u4-l5", level:2, q:"Which activity depends most on low latency?", options:[
-     {t:"An online multiplayer game", ok:true, why:"Each action needs a quick round trip; delay feels like lag."},
-     {t:"Downloading a film to watch later", why:"That depends mainly on bandwidth."},
-     {t:"Backing up photos overnight", why:"That depends on upload bandwidth; delay hardly matters."},
-     {t:"Downloading a large software update", why:"That’s a bandwidth job."}
+     {t:"An online multiplayer game", ok:true, why:"Every action in the game needs a quick round trip to the server. If it takes too long, you notice lag."},
+     {t:"Downloading a film to watch later", why:"Downloading a film depends mainly on bandwidth."},
+     {t:"Backing up photos overnight", why:"A photo backup depends on upload bandwidth. It hardly matters if there’s a delay."},
+     {t:"Downloading a large software update", why:"A large download needs a lot of bandwidth. A short delay hardly matters."}
    ]},
    {id:"t1u4-q41", lesson:"t1u4-l10", level:3, q:"Tomás has 6 GB of mobile data left this month. Netflix says high-definition video uses up to 3 GB an hour. Roughly how much HD video could he stream?", options:[
-     {t:"About 2 hours", ok:true, why:"6 GB ÷ 3 GB per hour = 2 hours, using the provider’s upper estimate."},
-     {t:"About 18 hours", why:"That multiplies instead of dividing."},
-     {t:"About half an hour", why:"That divides 3 by 6, the wrong way around."},
-     {t:"About 48 hours", why:"That treats gigabytes as gigabits (multiplying by 8), which doesn’t apply here: both figures are in GB."}
+     {t:"About 2 hours", ok:true, why:"6 GB ÷ 3 GB per hour = 2 hours. This uses the highest amount that Netflix gives."},
+     {t:"About 18 hours", why:"You multiplied 6 by 3, but you need to divide."},
+     {t:"About half an hour", why:"You divided 3 by 6, which is the wrong way around."},
+     {t:"About 48 hours", why:"You multiplied by 8, as if you had to change gigabytes into gigabits. Both numbers are already in GB, so you don’t need that."}
    ]},
    {id:"t1u4-q42", lesson:"t1u4-l10", level:2, q:"What does turning on Data Saver (Android) or Low Data Mode (iPhone) mainly do?", options:[
-     {t:"Limits background data, like automatic downloads", ok:true, why:"Background activity such as automatic downloads and refreshes is held back, but apps you’re using still work."},
-     {t:"Blocks all internet use until you turn it off again", why:"That would be airplane mode or turning mobile data off."},
-     {t:"Makes your connection faster", why:"It saves data; it doesn’t increase speed."},
-     {t:"Downloads maps and music for offline use in advance", why:"Offline maps and music are downloaded in their own apps; Data Saver doesn’t download anything."}
+     {t:"Limits background data, like automatic downloads", ok:true, why:"The phone holds back things that happen in the background, such as automatic downloads and refreshes. The apps you’re using still work."},
+     {t:"Blocks all internet use until you turn it off again", why:"To block all internet use, you’d turn on airplane mode or turn off mobile data."},
+     {t:"Makes your connection faster", why:"These settings save data, but they don’t make your connection faster."},
+     {t:"Downloads maps and music for offline use in advance", why:"You download offline maps and music in their own apps. Data Saver doesn’t download anything."}
    ]},
    {id:"t1u4-q43", lesson:"t1u4-l5", level:3, q:"Ana’s video call keeps freezing while her family streams and her phone backs up photos. What should she try first?", options:[
-     {t:"Turn off her camera and pause the photo backup", ok:true, why:"Video uses far more data than audio, and the backup competes for her upload. Both are quick and free."},
-     {t:"Clear her browser’s cookies", why:"Cookies don’t affect call quality."},
-     {t:"Restart the call on more devices at once", why:"That adds traffic and makes things worse."},
-     {t:"Switch the device she’s calling on to airplane mode", why:"Airplane mode turns off the radios the call needs, so it would cut her off completely."}
+     {t:"Turn off her camera and pause the photo backup", ok:true, why:"Video uses far more data than audio, and the backup takes some of Ana’s upload too. Both changes are quick and free."},
+     {t:"Clear her browser’s cookies", why:"Cookies don’t affect the quality of a call."},
+     {t:"Restart the call on more devices at once", why:"More devices in the call would use even more data and make things worse."},
+     {t:"Switch the device she’s calling on to airplane mode", why:"A call needs the radios that airplane mode turns off, so Ana would be cut off completely."}
    ]},
    {id:"t1u4-q44", lesson:"t1u4-l10", level:2, q:"Lucía will be on a long rural bus ride with no signal. What will work offline?", options:[
-     {t:"Map areas, podcasts and files she downloaded beforehand", ok:true, why:"Offline content has to be saved while she still has a connection."},
-     {t:"Any website, as long as airplane mode is on", why:"Airplane mode turns radios off; it doesn’t save websites."},
-     {t:"Streaming music, because it uses little data", why:"Streaming needs a connection however little data it uses."},
-     {t:"Cloud files she has never opened or marked offline", why:"Online-only cloud files need a connection to download."}
+     {t:"Map areas, podcasts and files she downloaded beforehand", ok:true, why:"Lucía has to save these things while she still has a connection. After that, they work without one."},
+     {t:"Any website, as long as airplane mode is on", why:"Airplane mode only turns the radios off. It doesn’t save any websites."},
+     {t:"Streaming music, because it uses little data", why:"Streaming always needs a connection, even if it doesn’t use much data."},
+     {t:"Cloud files she has never opened or marked offline", why:"Files that are only in the cloud have to be downloaded first, and Lucía needs a connection for that."}
    ]},
    {id:"t1u4-q45", lesson:"t1u4-l5", level:1, q:"What is uploading?", options:[
-     {t:"Sending data from your device to the internet", ok:true, why:"A backup and a video you post are examples. Uploading sends data out; downloading brings data in."},
-     {t:"Receiving a film to watch", why:"That’s downloading or streaming."},
-     {t:"Installing an update from the app store onto your phone", why:"That’s downloading."},
-     {t:"Opening a web page", why:"Opening pages is mostly downloading."}
+     {t:"Sending data from your device to the internet", ok:true, why:"When you back up your files or post a video, you’re uploading. Uploading sends data out, and downloading brings data in."},
+     {t:"Receiving a film to watch", why:"When you receive a film, you’re downloading or streaming it."},
+     {t:"Installing an update from the app store onto your phone", why:"An update comes to your phone from the internet, so you’re downloading it."},
+     {t:"Opening a web page", why:"When you open a web page, you’re mostly downloading."}
    ]},
     {id:"t1u4-q46", lesson:"t1u4-l1", level:2, q:"Why does the internet split data into packets instead of sending each file whole?", options:[
-      {t:"Many users can share the same links, and only lost pieces are resent", ok:true, why:"Small packets from many people take turns on the same cables. If one is lost, only that small piece is sent again, not the whole file."},
-      {t:"Cables can only carry one byte at a time", why:"Cables carry huge amounts of data each second. Packets are about sharing and repair, not a limit of one byte."},
-      {t:"So that routers can open each packet and read and check its contents", why:"Routers read only the header, and with HTTPS they can’t read the payload at all."},
-      {t:"Because a whole file would always arrive damaged", why:"Damage is rare. Packets make it cheap to fix when it does happen, by sending one small piece again."}
+      {t:"Many users can share the same links, and only lost pieces are resent", ok:true, why:"Small packets from many people take turns on the same cables. If one gets lost, only that small piece is sent again."},
+      {t:"Cables can only carry one byte at a time", why:"Cables carry huge amounts of data every second. Packets are used so that people can share the cables and lost pieces are easy to replace."},
+      {t:"So that routers can open each packet and read and check its contents", why:"Routers only read the header. With HTTPS, they can’t read the payload at all."},
+      {t:"Because a whole file would always arrive damaged", why:"Files are rarely damaged on the way. When it does happen, packets make it easy to fix, because only one small piece is sent again."}
     ]},
     {id:"t1u4-q47", lesson:"t1u4-l1", level:2, q:"A 9 MB file is sent in packets that carry 1,500 bytes of it each. About how many packets are needed? (1 MB = 1,000,000 bytes.)", options:[
-      {t:"6,000", ok:true, why:"9 MB = 9,000,000 bytes. 9,000,000 ÷ 1,500 = 6,000 packets. In Python: print(9000000 / 1500)."},
-      {t:"6", why:"That uses 9,000 bytes instead of 9,000,000. One megabyte is a million bytes."},
-      {t:"48,000", why:"That multiplies by 8, turning bytes into bits. The packet size is in bytes, so keep everything in bytes."},
-      {t:"13,500,000,000", why:"That multiplies the two numbers instead of dividing. You want how many 1,500-byte pieces fit into 9,000,000 bytes."}
+      {t:"6,000", ok:true, why:"9 MB is 9,000,000 bytes, and 9,000,000 ÷ 1,500 = 6,000 packets. In Python: print(9000000 / 1500)."},
+      {t:"6", why:"You used 9,000 bytes instead of 9,000,000. One megabyte is a million bytes."},
+      {t:"48,000", why:"You multiplied by 8, which turns bytes into bits. The packet size is in bytes, so keep everything in bytes."},
+      {t:"13,500,000,000", why:"You multiplied the two numbers. You want to know how many 1,500-byte pieces fit into 9,000,000 bytes, so divide."}
     ]},
     {id:"t1u4-q48", lesson:"t1u4-l6", level:2, q:"In Kenji’s trace, hop 4 shows `* * * Request timed out.`, but hops 5 to 9 show times in ms. What does this mean?", options:[
-      {t:"The router at hop 4 chose not to answer, but packets passed through it", ok:true, why:"Some routers don’t reply to trace requests. Because later hops answer, the packets clearly got through."},
-      {t:"The connection broke at hop 4, so the website can’t be reached from there", why:"If it had broken there, hops 5 to 9 couldn’t answer either."},
-      {t:"Hop 4 is Kenji’s home router, and it is switched off", why:"The home router is usually hop 1, and if it were off, nothing after it would answer."},
-      {t:"The trace tool on his computer is faulty", why:"Lines of * are a normal part of traces. The tool is working."}
+      {t:"The router at hop 4 chose not to answer, but packets passed through it", ok:true, why:"Some routers don’t reply to trace requests. The later hops do answer, so the packets clearly got through."},
+      {t:"The connection broke at hop 4, so the website can’t be reached from there", why:"If the connection had broken at hop 4, hops 5 to 9 couldn’t answer either."},
+      {t:"Hop 4 is Kenji’s home router, and it is switched off", why:"The home router is usually hop 1. If it were off, none of the hops after it would answer."},
+      {t:"The trace tool on his computer is faulty", why:"You’ll often see lines of * in a trace. The tool is working normally."}
     ]},
     {id:"t1u4-q49", lesson:"t1u4-l6", level:3, q:"Light in glass fiber takes about 30 ms to cross a 6,000 km undersea cable one way. Diego’s game server is on the other side of that ocean. Which is true?", options:[
-      {t:"His round trip to that server (there and back) can’t go much below about 60 ms, whatever internet plan he buys", ok:true, why:"A round trip crosses the cable twice: about 30 + 30 = 60 ms from distance alone. A faster plan moves more data each second; it can’t make light travel faster."},
-      {t:"A faster plan would bring his round trip close to 0 ms", why:"A faster plan moves more data each second. The delay from distance stays the same."},
-      {t:"Sending the data through a satellite about 36,000 km above the Earth would be quicker", why:"Up 36,000 km and down again is far longer than the 6,000 km cable, so the trip takes longer, not less time."},
-      {t:"The 60 ms is caused by his home Wi-Fi", why:"Wi-Fi adds only a little delay. Most of this delay comes from the distance across the ocean."}
+      {t:"His round trip to that server (there and back) can’t go much below about 60 ms, whatever internet plan he buys", ok:true, why:"A round trip crosses the cable twice, so the distance alone takes about 30 + 30 = 60 ms. A faster plan moves more data each second, but it can’t make light travel faster."},
+      {t:"A faster plan would bring his round trip close to 0 ms", why:"A faster plan moves more data each second. The distance is still the same, so that part of the delay stays."},
+      {t:"Sending the data through a satellite about 36,000 km above the Earth would be quicker", why:"The signal would have to go up 36,000 km and come down again. That’s far longer than the 6,000 km cable, so it would take more time."},
+      {t:"The 60 ms is caused by his home Wi-Fi", why:"Wi-Fi adds only a little delay. Most of it comes from the distance across the ocean."}
     ]},
     {id:"t1u4-q50", lesson:"t1u4-l2", level:1, q:"How many bits long is an IPv4 address?", options:[
-      {t:"32 bits", ok:true, why:"Four numbers, each one byte (8 bits): 4 × 8 = 32 bits. That allows about 4.3 billion addresses."},
-      {t:"8 bits", why:"8 bits is one of the four numbers. The whole address has four of them."},
-      {t:"128 bits", why:"128 bits is the length of an IPv6 address."},
+      {t:"32 bits", ok:true, why:"An IPv4 address has four numbers of one byte (8 bits) each, and 4 × 8 = 32 bits. That allows about 4.3 billion addresses."},
+      {t:"8 bits", why:"One of the numbers in the address has 8 bits, but the whole address has four numbers."},
+      {t:"128 bits", why:"IPv6 addresses are 128 bits long. IPv4 addresses are shorter."},
       {t:"4 bits", why:"An IPv4 address has 4 numbers, but each one uses 8 bits."}
     ]},
     {id:"t1u4-q51", lesson:"t1u4-l2", level:3, q:"Mei searches for “what is my IP address” and sees `2001:db8:4f2a::17`. She expected four numbers with dots. What is going on?", options:[
-      {t:"Her connection uses IPv6; she can look for a line marked IPv4", ok:true, why:"Groups with colons are an IPv6 address. With IPv6, each device usually has its own public address. Many sites also show an IPv4 line with the address her home shares."},
-      {t:"Her router has been hacked and its address replaced", why:"An IPv6 address is completely normal. Most networks use IPv4 and IPv6 side by side."},
-      {t:"It is her private address inside her home", why:"Private IPv4 addresses look like 192.168.x.x. This is an IPv6 address, which the internet can see."},
-      {t:"The search site made a mistake, because addresses always have dots", why:"Only IPv4 addresses use dots. IPv6 addresses use colons."}
+      {t:"Her connection uses IPv6; she can look for a line marked IPv4", ok:true, why:"Groups with colons between them are an IPv6 address. With IPv6, each device usually has its own public address. Many of these sites also show an IPv4 line with the address that Mei’s home shares."},
+      {t:"Her router has been hacked and its address replaced", why:"IPv6 addresses are completely normal. Most networks use IPv4 and IPv6 side by side."},
+      {t:"It is her private address inside her home", why:"Private IPv4 addresses look like 192.168.x.x. Mei sees an IPv6 address, which is visible on the internet."},
+      {t:"The search site made a mistake, because addresses always have dots", why:"Only IPv4 addresses are written with dots. IPv6 addresses use colons."}
     ]},
     {id:"t1u4-q52", lesson:"t1u4-l7", level:2, q:"Which part of `www.bbc.co.uk` is the registered domain?", options:[
-      {t:"`bbc.co.uk`", ok:true, why:"The ending here is `.co.uk`, which works as one ending. The name just before it, `bbc`, plus that ending is the registered domain."},
-      {t:"`co.uk`", why:"`.co.uk` is the ending. Many different organizations register names under it."},
-      {t:"`www.bbc`", why:"Read from the right. `www` is a subdomain, and the ending must be part of the registered domain."},
-      {t:"`uk`", why:"`.uk` is the country-code top-level domain, not the registered domain."}
+      {t:"`bbc.co.uk`", ok:true, why:"Here `.co.uk` counts as one ending. The registered domain is that ending plus the name just before it, `bbc`."},
+      {t:"`co.uk`", why:"`.co.uk` is only the ending. Many different organizations register names under it."},
+      {t:"`www.bbc`", why:"Read the name from the right. `www` is a subdomain, and the registered domain has to include the ending."},
+      {t:"`uk`", why:"`.uk` is the country-code top-level domain. The registered domain is longer than that."}
     ]},
     {id:"t1u4-q53", lesson:"t1u4-l7", level:2, q:"During an outage of her ISP’s DNS resolver, Hana sets her Android phone’s **Private DNS** to another provider. What does this change?", options:[
-      {t:"Names are looked up by a different resolver, so new sites can load again", ok:true, why:"Her phone stops asking the ISP’s broken resolver. It doesn’t make her connection faster in general; it only changes who looks up names."},
-      {t:"Her connection becomes much faster for downloads", why:"A resolver only turns names into addresses. Download speed depends on bandwidth."},
-      {t:"Her phone gets a new public IP address", why:"Her public address comes from her ISP’s network. The resolver doesn’t change it."},
-      {t:"Websites can no longer use cookies", why:"Cookies are stored by the browser. DNS has nothing to do with them."}
+      {t:"Names are looked up by a different resolver, so new sites can load again", ok:true, why:"Hana’s phone stops asking the ISP’s broken resolver and asks another one. Only the name lookups change, so her connection doesn’t get faster in general."},
+      {t:"Her connection becomes much faster for downloads", why:"A resolver only turns names into addresses. The download speed depends on bandwidth."},
+      {t:"Her phone gets a new public IP address", why:"Hana’s public address comes from her ISP’s network, and a different resolver doesn’t change it."},
+      {t:"Websites can no longer use cookies", why:"The browser stores cookies, and DNS has nothing to do with them."}
     ]},
     {id:"t1u4-q54", lesson:"t1u4-l8", level:1, q:"What does UPnP do on a home router?", options:[
-      {t:"Lets gadgets open a door from the internet into your network without asking you", ok:true, why:"It is handy for some games and devices, but harmful software can use it too. Official guides say to turn it off once your devices are set up."},
+      {t:"Lets gadgets open a door from the internet into your network without asking you", ok:true, why:"UPnP is handy for some games and devices, but harmful software can use it too. Official guides say to turn it off once your devices are set up."},
       {t:"Makes the Wi-Fi faster on the 5 GHz band", why:"UPnP has nothing to do with Wi-Fi speed or bands."},
-      {t:"Hides the network name from neighbors", why:"That is a separate setting, and hiding the name isn’t real protection anyway."},
-      {t:"Encrypts the Wi-Fi with a password", why:"That is the job of WPA3 or WPA2 security."}
+      {t:"Hides the network name from neighbors", why:"Hiding the network name is a separate setting, and it doesn’t really protect you anyway."},
+      {t:"Encrypts the Wi-Fi with a password", why:"WPA3 or WPA2 security encrypts the Wi-Fi."}
     ]},
     {id:"t1u4-q55", lesson:"t1u4-l8", level:3, q:"Ana moves her printer to the guest network. Now her laptop on the main network can’t print. Why?", options:[
-      {t:"The guest network keeps its devices apart from the main network", ok:true, why:"That separation is the point of a guest network. A printer that her laptop needs to reach belongs on the main network."},
-      {t:"Printers can only use the 6 GHz band", why:"Most printers use 2.4 or 5 GHz. The band isn’t the issue."},
-      {t:"The guest network has no internet connection", why:"Guest networks do reach the internet. What they block is access to the main network’s devices."},
-      {t:"Her laptop needs a new IP address from her internet provider first", why:"Her ISP doesn’t control printing at home. The router is keeping the two networks apart."}
+      {t:"The guest network keeps its devices apart from the main network", ok:true, why:"A guest network is meant to keep its devices separate from the others. Ana’s laptop needs to reach the printer, so the printer belongs on the main network."},
+      {t:"Printers can only use the 6 GHz band", why:"Most printers use 2.4 or 5 GHz, and the band isn’t the problem here."},
+      {t:"The guest network has no internet connection", why:"Devices on a guest network can reach the internet. They just can’t reach the devices on the main network."},
+      {t:"Her laptop needs a new IP address from her internet provider first", why:"Ana’s ISP has nothing to do with printing at home. Her router is keeping the two networks apart."}
     ]},
     {id:"t1u4-q56", lesson:"t1u4-l8", level:2, q:"Dmitri is about to change his router’s admin password. What should he do first?", options:[
-      {t:"Save the new password in his password manager before he saves the change", ok:true, why:"If he loses the new admin password, the only way back in is a factory reset, which wipes every setting."},
-      {t:"Hide the network name so nobody sees the change", why:"Hiding the name adds no real protection and has nothing to do with the admin password."},
-      {t:"Turn on WPS so he can get back in with a button", why:"WPS is for joining the Wi-Fi, and official guides advise turning it off."},
-      {t:"Switch the Wi-Fi security to WEP while he makes the change, then switch back", why:"WEP is broken. There is no reason to weaken the Wi-Fi to change the admin password."}
+      {t:"Save the new password in his password manager before he saves the change", ok:true, why:"If Dmitri loses the new password, he can only get back in with a factory reset, and that wipes every setting."},
+      {t:"Hide the network name so nobody sees the change", why:"Hiding the name adds no real protection, and it has nothing to do with the admin password."},
+      {t:"Turn on WPS so he can get back in with a button", why:"WPS is for joining the Wi-Fi, so it wouldn’t get him into the settings. Official guides also advise turning it off."},
+      {t:"Switch the Wi-Fi security to WEP while he makes the change, then switch back", why:"WEP is broken. Dmitri can change the admin password without making his Wi-Fi less safe."}
     ]},
     {id:"t1u4-q57", lesson:"t1u4-l4", level:1, q:"In HTML, what does the tag `</p>` do?", options:[
       {t:"Ends a paragraph", ok:true, why:"`<p>` starts a paragraph and `</p>` ends it. The slash means “end”."},
-      {t:"Starts a paragraph", why:"The start tag has no slash: `<p>`."},
-      {t:"Prints the page", why:"Tags describe parts of the page. They don’t give printer commands."},
-      {t:"Makes text large and bold", why:"That is what a heading such as `<h1>` looks like. `</p>` closes a paragraph."}
+      {t:"Starts a paragraph", why:"A start tag has no slash, so a paragraph starts with `<p>`."},
+      {t:"Prints the page", why:"Tags describe the parts of a page. They don’t tell a printer what to do."},
+      {t:"Makes text large and bold", why:"A heading such as `<h1>` looks large and bold. `</p>` closes a paragraph."}
     ]},
     {id:"t1u4-q58", lesson:"t1u4-l4", level:3, q:"Kenji opens a news page. The text appears, but every picture is missing. What most likely went wrong?", options:[
-      {t:"The requests for the image files failed; the request for the HTML worked", ok:true, why:"Each image is its own request. The HTML arrived, so the browser could draw the text, but the image requests didn’t succeed."},
+      {t:"The requests for the image files failed; the request for the HTML worked", ok:true, why:"The browser asks for each image separately. The HTML arrived, so it could show the text, but the requests for the images failed."},
       {t:"DNS failed for the whole site", why:"If DNS had failed, no part of the page would load, not even the text."},
-      {t:"His internet connection is completely down", why:"The text arrived, so his connection works."},
-      {t:"The page arrived as one single file, and the end of that file was cut off", why:"Pages aren’t sent as one file. The HTML and each image are separate requests."}
+      {t:"His internet connection is completely down", why:"Kenji can see the text, so his connection works."},
+      {t:"The page arrived as one single file, and the end of that file was cut off", why:"A page isn’t sent as one file. The browser asks for the HTML and each image separately."}
     ]},
     {id:"t1u4-q59", lesson:"t1u4-l4", level:1, q:"A store changes the address of its sale page. When you open the old address, your browser goes to the new one by itself. Which status code did the server send?", options:[
-      {t:"301", ok:true, why:"301 means “moved permanently”. The browser follows to the new address without you doing anything."},
-      {t:"404", why:"404 means the page wasn’t found. The browser would show an error instead of moving on."},
+      {t:"301", ok:true, why:"301 means “moved permanently”. Your browser goes to the new address without you doing anything."},
+      {t:"404", why:"404 means the page wasn’t found. You’d see an error and stay where you are."},
       {t:"503", why:"503 means the server is overloaded or down for repairs."},
       {t:"403", why:"403 means you aren’t allowed to see the page."}
     ]},
     {id:"t1u4-q60", lesson:"t1u4-l10", level:2, q:"As Kalani drives into the hills, the symbol at the top of her phone changes from 5G to E. What will she most likely notice?", options:[
-      {t:"Web pages load very slowly, though short messages may still get through", ok:true, why:"E is a very old, slow standard. It can carry small amounts of data, such as text messages, but pages and video struggle."},
-      {t:"Everything gets faster, because E is the newest standard", why:"E is one of the oldest and slowest. 5G is the newest."},
+      {t:"Web pages load very slowly, though short messages may still get through", ok:true, why:"E is a very old, slow standard. It can carry small amounts of data, such as text messages, but web pages and video struggle."},
+      {t:"Everything gets faster, because E is the newest standard", why:"E is one of the oldest and slowest standards. 5G is the newest."},
       {t:"Her phone switches to Bluetooth for the internet", why:"Bluetooth links nearby devices. It doesn’t connect a phone to the internet."},
-      {t:"Her data allowance stops counting", why:"Mobile data counts against her allowance whatever the symbol says."}
+      {t:"Her data allowance stops counting", why:"Mobile data counts against Kalani’s allowance, whatever symbol her phone shows."}
     ]}
   ]
 });

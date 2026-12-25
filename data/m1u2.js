@@ -814,16 +814,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The gaps get shorter and shorter, so this drum speeds up."
+       "why": "The gaps between the sounds get shorter and shorter, so this drum speeds up."
       },
       {
        "t": "Sound B",
-       "why": "The gaps change all the time: some are long, and some are short."
+       "why": "The gaps change all the time here. Some are long, and some are short."
       },
       {
        "t": "Sound C",
        "ok": true,
-       "why": "The time between the sounds is always the same."
+       "why": "You wait the same time between all the sounds, and that makes the beat steady."
       }
      ]
     },
@@ -835,7 +835,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B B|B B B B|B B B B|B B B B|]",
      "scoreAlt": "Sixteen identical marks in four groups of four. Each one is one tap.",
      "bpm": 72,
-     "why": "Sixteen even taps at 72 beats per minute. A steady beat is the ground that every rhythm stands on."
+     "why": "You tapped sixteen even beats at 72 beats per minute. Every rhythm needs a steady beat like this one."
     },
     {
      "id": "m1u2-l1-x3",
@@ -916,15 +916,15 @@ ICA.addUnit({
       {
        "t": "The tempo: the second one is slower",
        "ok": true,
-       "why": "Same notes, same order, slower beat."
+       "why": "The notes and their order are the same, but the second time the beat is slower."
       },
       {
        "t": "The notes: the second one has other notes",
-       "why": "Hum along with both. The tune goes up and down in the same way."
+       "why": "Hum along with both. The tune goes up and down in the same way, so the notes haven’t changed."
       },
       {
        "t": "The number of notes: the second one has fewer",
-       "why": "Count them: there are seven notes both times."
+       "why": "If you count the notes, you’ll find seven both times."
       }
      ]
     },
@@ -936,11 +936,11 @@ ICA.addUnit({
      "answer": 20,
      "tol": 0,
      "unit": "beats",
-     "why": "120 beats in 60 seconds is 2 beats each second. In 10 seconds, that’s 2 × 10 = 20.",
+     "why": "120 beats in 60 seconds is 2 beats each second. In 10 seconds, you hear 2 × 10 = 20.",
      "wrongs": [
       {
        "v": 120,
-       "why": "That’s the number for a whole minute. Ten seconds is only a part of it."
+       "why": "You’d hear 120 beats in a whole minute. Ten seconds is only a part of it."
       },
       {
        "v": 12,
@@ -948,7 +948,7 @@ ICA.addUnit({
       },
       {
        "v": 5,
-       "why": "At 120 bpm there are two beats in every second. That gives more than 10 beats."
+       "why": "At 120 bpm, you hear two beats every second, so there must be more than 10 in ten seconds."
       }
      ],
      "hint2": "How many beats are there in one second?"
@@ -961,19 +961,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Largo",
-       "why": "Very slow and broad."
+       "why": "Largo means very slow and broad."
       },
       {
        "t": "Andante",
-       "why": "At a walking pace."
+       "why": "Andante is about as fast as you walk."
       },
       {
        "t": "Allegro",
-       "why": "Fast and lively."
+       "why": "Allegro is fast and lively."
       },
       {
        "t": "Presto",
-       "why": "Very fast."
+       "why": "Presto is very fast."
       }
      ]
     },
@@ -987,31 +987,31 @@ ICA.addUnit({
       {
        "t": "Tempo is the speed of the beat.",
        "flag": false,
-       "why": "That’s exactly what the word means."
+       "why": "The word “tempo” does mean the speed of the beat, so this part is fine."
       },
       " ",
       {
        "t": "At 60 bpm, each beat lasts one second.",
        "flag": false,
-       "why": "60 seconds divided by 60 beats is 1 second."
+       "why": "60 seconds divided by 60 beats is 1 second for each beat."
       },
       " ",
       {
        "t": "A faster tempo makes the music louder.",
        "flag": true,
-       "why": "Speed and loudness are separate things."
+       "why": "A fast piece can be soft, and a slow one can be loud. Tempo is only about the speed."
       },
       " ",
       {
        "t": "At 100 bpm, each beat is longer than at 50 bpm.",
        "flag": true,
-       "why": "It’s shorter. Twice as many beats have to fit into a minute."
+       "why": "At 100 bpm, each beat is shorter, because twice as many beats have to fit into a minute."
       },
       " ",
       {
        "t": "“Allegro” doesn’t have one exact number.",
        "flag": false,
-       "why": "It gives a kind of movement, and the musicians choose the speed."
+       "why": "“Allegro” describes a kind of movement, and the musicians choose the speed."
       }
      ]
     }
@@ -1726,17 +1726,17 @@ ICA.addUnit({
       [
        "A hollow oval without a stem",
        "Whole note",
-       "It lasts four beats here, the longest of the three."
+       "A whole note lasts four beats here, so it’s the longest of the three."
       ],
       [
        "A hollow oval with a stem",
        "Half note",
-       "It lasts two beats here."
+       "A half note lasts two beats here."
       ],
       [
        "A filled oval with a stem",
        "Quarter note",
-       "It lasts one beat here."
+       "A quarter note lasts one beat here."
       ]
      ]
     },
@@ -1750,15 +1750,15 @@ ICA.addUnit({
      "answer": 8,
      "tol": 0,
      "unit": "beats",
-     "why": "2 + 1 + 1 = 4 in the first bar, and 4 in the second. 4 + 4 = 8.",
+     "why": "The first bar has 2 + 1 + 1 = 4 beats, and the second has 4 too. 4 + 4 = 8.",
      "wrongs": [
       {
        "v": 4,
-       "why": "That’s only one of the two bars. Add both."
+       "why": "You counted only one of the two bars. Add both together."
       },
       {
        "v": 6,
-       "why": "Check the last note. It has no stem, so it’s a whole note with 4 beats, not 2."
+       "why": "Look at the last note again. It has no stem, so it’s a whole note with 4 beats, not 2."
       }
      ],
      "hint2": "Say the beats of each note first. Then add them."
@@ -1848,20 +1848,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "Bar 1 has four even claps. You hear a longer space at the start."
+       "why": "Bar 1 has four even claps, but you hear a longer space at the start."
       },
       {
        "t": "Bar 2",
        "ok": true,
-       "why": "Clap, wait, clap, clap: the half note comes first."
+       "why": "You hear a clap, a wait and then two more claps, so the half note comes first."
       },
       {
        "t": "Bar 3",
-       "why": "Here the long note comes last. You hear it at the start."
+       "why": "In Bar 3, the long note comes last, but you hear it at the start."
       },
       {
        "t": "Bar 4",
-       "why": "Bar 4 has only two claps. You hear three."
+       "why": "Bar 4 has only two claps, but you hear three."
       }
      ]
     },
@@ -1873,7 +1873,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B B|B2 B2|B2 B B|B B B2|]",
      "scoreAlt": "Bar 1: four quarter notes. Bar 2: two half notes. Bar 3: a half note, two quarter notes. Bar 4: two quarter notes, a half note.",
      "bpm": 72,
-     "why": "The taps come on 1 2 3 4, then 1 and 3, then 1, 3 and 4, then 1, 2 and 3."
+     "why": "In bar 1 you tap on 1 2 3 4, in bar 2 on 1 and 3, in bar 3 on 1, 3 and 4, and in bar 4 on 1, 2 and 3."
     },
     {
      "id": "m1u2-l2-x5",
@@ -1884,15 +1884,15 @@ ICA.addUnit({
       {
        "t": "A half note",
        "ok": true,
-       "why": "1 + 1 = 2 beats, and that’s a half note."
+       "why": "Two quarter notes last 1 + 1 = 2 beats, and so does a half note."
       },
       {
        "t": "A whole note",
-       "why": "That’s as long as four quarter notes."
+       "why": "A whole note is too long, because it lasts as long as four quarter notes."
       },
       {
        "t": "Another quarter note",
-       "why": "One quarter note is only one beat. You need two."
+       "why": "One quarter note lasts only one beat, but you need two."
       }
      ]
     },
@@ -1907,20 +1907,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "1 + 1 + 2 = 4 beats. It’s full."
+       "why": "Bar 1 has 1 + 1 + 2 = 4 beats, so it’s full."
       },
       {
        "t": "Bar 2",
-       "why": "One whole note is 4 beats. It’s full."
+       "why": "One whole note lasts 4 beats, so Bar 2 is full."
       },
       {
        "t": "Bar 3",
        "ok": true,
-       "why": "2 + 1 = 3 beats. One beat is missing."
+       "why": "Bar 3 has only 2 + 1 = 3 beats, so one beat is missing."
       },
       {
        "t": "Bar 4",
-       "why": "2 + 2 = 4 beats. It’s full."
+       "why": "Bar 4 has 2 + 2 = 4 beats, so it’s full."
       }
      ]
     },
@@ -1942,7 +1942,7 @@ ICA.addUnit({
       {
        "t": "Two quarter notes",
        "b": 0,
-       "why": "1 + 1 = 2."
+       "why": "Each quarter note lasts one beat, and 1 + 1 = 2."
       },
       {
        "t": "One whole note",
@@ -1952,12 +1952,12 @@ ICA.addUnit({
       {
        "t": "Two half notes",
        "b": 1,
-       "why": "2 + 2 = 4."
+       "why": "Each half note lasts two beats, and 2 + 2 = 4."
       },
       {
        "t": "A half note and two quarter notes",
        "b": 1,
-       "why": "2 + 1 + 1 = 4."
+       "why": "The half note lasts 2 beats and the quarter notes last 1 each, so 2 + 1 + 1 = 4."
       }
      ]
     }
@@ -2690,17 +2690,17 @@ ICA.addUnit({
       [
        "Quarter rest",
        "A tall, curly sign: 1 beat",
-       "It’s the only one of the three that isn’t a block."
+       "You can recognize the quarter rest easily, because the other two are blocks."
       ],
       [
        "Half rest",
        "A block on top of the line: 2 beats",
-       "Like a hat on a table."
+       "The half rest sits on the line like a hat on a table."
       ],
       [
        "Whole rest",
        "A block hanging under the line: 4 beats",
-       "So heavy that it hangs below."
+       "You can imagine that the whole rest is so heavy that it hangs below the line."
       ]
      ]
     },
@@ -2714,19 +2714,19 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "beats",
-     "why": "Two quarter rests are 1 + 1 = 2 beats. The half rest is 2 more. 2 + 2 = 4.",
+     "why": "The two quarter rests last 1 + 1 = 2 beats, and the half rest lasts 2 more. 2 + 2 = 4.",
      "wrongs": [
       {
        "v": 3,
-       "why": "That’s the number of rest signs. The block on the line lasts two beats, not one."
+       "why": "There are three rest signs, but the block on the line lasts two beats and not one."
       },
       {
        "v": 8,
-       "why": "That’s the length of the whole line, with the notes."
+       "why": "The whole line has 8 beats, but some of them are notes. Count only the rests."
       },
       {
        "v": 6,
-       "why": "Is the block on top of the line, or under it? On top means a half rest: 2 beats."
+       "why": "Look at the block again. It’s on top of the line and not under it, so it’s a half rest with 2 beats."
       }
      ],
      "hint2": "Find the rests first. Then add their beats."
@@ -2820,20 +2820,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "Here the silence is on 4. You hear the silence sooner."
+       "why": "In Bar 1, beat 4 is silent, but you hear the silence sooner."
       },
       {
        "t": "Bar 2",
-       "why": "In Bar 2, beat 1 is silent. You hear a clap on beat 1."
+       "why": "In Bar 2, beat 1 is silent, but you hear a clap there."
       },
       {
        "t": "Bar 3",
        "ok": true,
-       "why": "Clap, clap, silence, clap: the rest is on beat 3."
+       "why": "You hear two claps, a silence and one more clap, so the rest is on beat 3."
       },
       {
        "t": "Bar 4",
-       "why": "Bar 4 has two claps. You hear three."
+       "why": "Bar 4 has two claps, but you hear three."
       }
      ]
     },
@@ -2845,7 +2845,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B z B|B z B z|B z z B|B2 z2|]",
      "scoreAlt": "Bar 1: two quarter notes, a quarter rest, a quarter note. Bar 2: a quarter note, a quarter rest, a quarter note, a quarter rest. Bar 3: a quarter note, two quarter rests, a quarter note. Bar 4: a half note, a half rest.",
      "bpm": 72,
-     "why": "The taps come on 1, 2, 4, then on 1 and 3, then on 1 and 4, and then only on 1."
+     "why": "In bar 1 you tap on 1, 2 and 4, in bar 2 on 1 and 3, in bar 3 on 1 and 4, and in bar 4 only on 1."
     },
     {
      "id": "m1u2-l3-x5",
@@ -2856,15 +2856,15 @@ ICA.addUnit({
       {
        "t": "A quarter rest",
        "ok": true,
-       "why": "1 + 1 + 1 = 3 beats. One beat of silence makes 4."
+       "why": "The bar has 1 + 1 + 1 = 3 beats so far. With one more beat of silence, it has 4."
       },
       {
        "t": "A half rest",
-       "why": "3 + 2 = 5 beats. That’s one too many."
+       "why": "With a half rest, you’d have 3 + 2 = 5 beats, and that’s one too many."
       },
       {
        "t": "Nothing: rests aren’t counted",
-       "why": "Rests count. But even with the rest, you have only 3 beats."
+       "why": "Rests do count. But even with the rest, this bar has only 3 beats."
       }
      ]
     },
@@ -2951,15 +2951,15 @@ ICA.addUnit({
       {
        "t": "A half note, a quarter note, a quarter rest",
        "ok": true,
-       "why": "The first note is held for two beats, the second is short, and beat 4 is silent."
+       "why": "The first note is held for two beats, the second one is short, and beat 4 is silent."
       },
       {
        "t": "A quarter note, a quarter rest, a half note",
-       "why": "That starts with a short note. Here the first one is the long one."
+       "why": "A quarter note is short, but you hear the long note first."
       },
       {
        "t": "A whole note",
-       "why": "A whole note would be one sound. You hear two."
+       "why": "A whole note would be one sound, but you hear two."
       }
      ]
     },
@@ -2973,25 +2973,25 @@ ICA.addUnit({
       {
        "t": "A rest is a silence with a length.",
        "flag": false,
-       "why": "Yes. Each rest lasts an exact number of beats."
+       "why": "This part is fine, because each rest lasts a fixed number of beats."
       },
       " ",
       {
        "t": "You stop counting when a rest comes.",
        "flag": true,
-       "why": "Keep counting. The beat goes on."
+       "why": "You have to keep counting during a rest, because the beat goes on."
       },
       " ",
       {
        "t": "A half rest is as long as two quarter rests.",
        "flag": false,
-       "why": "2 = 1 + 1, as with the notes."
+       "why": "A half rest lasts 2 beats and a quarter rest lasts 1, just like the notes."
       },
       " ",
       {
        "t": "The half rest hangs under the line.",
        "flag": true,
-       "why": "That’s the whole rest. The half rest is on top of the line."
+       "why": "The whole rest hangs under the line. The half rest is on top of it."
       }
      ]
     }
@@ -3905,19 +3905,19 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "eighth notes",
-     "why": "A half note is 2 beats, and each beat holds two eighth notes: 2 × 2 = 4.",
+     "why": "A half note is 2 beats, and each beat has room for two eighth notes, so 2 × 2 = 4.",
      "wrongs": [
       {
        "v": 2,
-       "why": "Two eighth notes last as long as one quarter note."
+       "why": "Two eighth notes last only as long as one quarter note."
       },
       {
        "v": 8,
-       "why": "Eight last as long as a whole note."
+       "why": "Eight eighth notes last as long as a whole note, and that’s too long."
       },
       {
        "v": 1,
-       "why": "One eighth note is only half a beat. A half note is two beats."
+       "why": "One eighth note is only half a beat, but a half note is two beats."
       }
      ],
      "hint2": "First ask how many quarter notes fit into a half note."
@@ -4015,20 +4015,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "In Bar 1, the quick notes are on beat 1. You hear them later."
+       "why": "In Bar 1, the quick notes are on beat 1, but you hear them later."
       },
       {
        "t": "Bar 2",
-       "why": "Bar 2 has quick notes on beats 2 and 3. You hear only one quick pair."
+       "why": "Bar 2 has quick notes on beats 2 and 3, but you hear only one quick pair."
       },
       {
        "t": "Bar 3",
-       "why": "Bar 3 has no quick notes at all."
+       "why": "Bar 3 doesn’t have any quick notes, but you hear some."
       },
       {
        "t": "Bar 4",
        "ok": true,
-       "why": "Clap, clap, quick-quick, clap: the eighth notes are on beat 3."
+       "why": "You hear two claps, then two quick ones and one more clap, so the eighth notes are on beat 3."
       }
      ]
     },
@@ -4043,19 +4043,19 @@ ICA.addUnit({
       {
        "t": "1, 2 and 3 (4)",
        "ok": true,
-       "why": "Quarter on 1, eighths on “2 and”, half note from 3 through 4."
+       "why": "The quarter note is on 1, the eighth notes are on “2 and”, and the half note lasts from 3 through 4."
       },
       {
        "t": "1 and 2, 3 (4)",
-       "why": "That puts the two eighth notes on beat 1. The first note here is a quarter note."
+       "why": "If you count like this, the two eighth notes are on beat 1. But the first note here is a quarter note."
       },
       {
        "t": "1, 2, 3, 4",
-       "why": "That gives four equal notes. Two notes here share beat 2."
+       "why": "This count is for four equal notes, but here two notes share beat 2."
       },
       {
        "t": "1, 2 and 3 and (4)",
-       "why": "There’s no note on “3 and”. The last note is a half note."
+       "why": "There’s no note on “3 and”, because the last note is a half note."
       }
      ]
     },
@@ -4077,19 +4077,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find where the beats 1, 2, 3 and 4 are",
-       "why": "The beats are your map."
+       "why": "When you know where the beats are, you can find your way through the rhythm."
       },
       {
        "t": "Say the count slowly, without tapping",
-       "why": "Your voice finds the hard places."
+       "why": "When you say the count slowly, you notice which places are hard."
       },
       {
        "t": "Tap while you say the count",
-       "why": "Now your hand joins your voice."
+       "why": "You know the count now, so your hand can join in."
       },
       {
        "t": "Tap, and keep the count in your head",
-       "why": "The voice goes silent, but the count stays."
+       "why": "At the end, you stop speaking but still count in your head."
       }
      ]
     },
@@ -4102,15 +4102,15 @@ ICA.addUnit({
       {
        "t": "A quarter note",
        "ok": true,
-       "why": "1 + ½ + ½ + 1 = 3. One beat is missing."
+       "why": "The bar has 1 + ½ + ½ + 1 = 3 beats so far, so one beat is missing."
       },
       {
        "t": "An eighth note",
-       "why": "That makes 3½ beats. The bar still isn’t full."
+       "why": "With an eighth note you’d have 3½ beats, so the bar still wouldn’t be full."
       },
       {
        "t": "A half note",
-       "why": "That makes 5 beats, one too many."
+       "why": "With a half note you’d have 5 beats, and that’s one too many."
       }
      ]
     },
@@ -4128,27 +4128,27 @@ ICA.addUnit({
       {
        "t": "One eighth note",
        "b": 0,
-       "why": "Two of them share one beat."
+       "why": "Two eighth notes share one beat, so one of them is half a beat."
       },
       {
        "t": "An eighth rest",
        "b": 0,
-       "why": "It lasts as long as an eighth note."
+       "why": "An eighth rest lasts as long as an eighth note."
       },
       {
        "t": "Two eighth notes",
        "b": 1,
-       "why": "½ + ½ = 1."
+       "why": "Each eighth note is half a beat, and ½ + ½ = 1."
       },
       {
        "t": "An eighth note and an eighth rest",
        "b": 1,
-       "why": "½ + ½ = 1. Rests count, too."
+       "why": "Rests count too, so this is ½ + ½ = 1 beat."
       },
       {
        "t": "Four eighth notes",
        "b": 2,
-       "why": "4 × ½ = 2."
+       "why": "Each eighth note is half a beat, and 4 × ½ = 2."
       },
       {
        "t": "A half note",
@@ -5132,16 +5132,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "2",
-       "why": "Count from one low drum to the next: low, light, light. There’s one more light beat than in a group of two."
+       "why": "Count from one low drum to the next: low, light, light. A group of two would have only one light beat."
       },
       {
        "t": "3",
        "ok": true,
-       "why": "Low, light, light: the low drum comes back after three beats."
+       "why": "You hear low, light, light, and then the low drum comes back. That makes three beats."
       },
       {
        "t": "4",
-       "why": "The low drum would come back one beat later."
+       "why": "In a group of four, the low drum would come back one beat later."
       }
      ]
     },
@@ -5154,22 +5154,22 @@ ICA.addUnit({
       [
        "2/4",
        "Two quarter-note beats in a bar",
-       "The top number is 2, and the 4 stands for quarter notes."
+       "The top number is 2, so there are two beats. The 4 stands for quarter notes."
       ],
       [
        "3/4",
        "Three quarter-note beats in a bar",
-       "The top number is 3."
+       "The top number is 3, so there are three beats."
       ],
       [
        "4/4",
        "Four quarter-note beats in a bar",
-       "The top number is 4. It’s also called common time."
+       "The top number is 4, so there are four beats. This is also called common time."
       ],
       [
        "3/2",
        "Three half-note beats in a bar",
-       "A 2 at the bottom stands for half notes."
+       "When there’s a 2 at the bottom, the beats are half notes."
       ]
      ]
     },
@@ -5184,15 +5184,15 @@ ICA.addUnit({
       {
        "t": "A quarter note",
        "ok": true,
-       "why": "1 + ½ + ½ = 2. One beat is missing."
+       "why": "The second bar has 1 + ½ + ½ = 2 beats so far, so one beat is missing."
       },
       {
        "t": "A half note",
-       "why": "That makes 4 beats in a bar of 3."
+       "why": "With a half note, the bar would have 4 beats, but there’s only room for 3."
       },
       {
        "t": "An eighth note",
-       "why": "That makes 2½ beats. Half a beat is still missing."
+       "why": "With an eighth note, the bar would have 2½ beats, so half a beat would still be missing."
       }
      ]
     },
@@ -5214,19 +5214,19 @@ ICA.addUnit({
      "answer": 24,
      "tol": 0,
      "unit": "beats",
-     "why": "3 beats in each bar, 8 bars: 3 × 8 = 24.",
+     "why": "There are 3 beats in each of the 8 bars, so 3 × 8 = 24.",
      "wrongs": [
       {
        "v": 32,
-       "why": "That’s 4 × 8. The top number says how many beats are in a bar, and it’s 3."
+       "why": "You worked out 4 × 8. The top number says how many beats are in a bar, and it’s 3."
       },
       {
        "v": 11,
-       "why": "Multiply, don’t add: there are 3 beats in every one of the 8 bars."
+       "why": "You added 3 and 8, but you need to multiply. There are 3 beats in every one of the 8 bars."
       },
       {
        "v": 6,
-       "why": "It isn’t a fraction of 8. Each bar has 3 beats."
+       "why": "You took 3/4 of 8, but 3/4 isn’t a fraction here. It means that each bar has 3 beats."
       }
      ],
      "hint2": "How many beats are in one bar?"
@@ -5242,20 +5242,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "1 + 1 + 2 = 4. It’s full."
+       "why": "Bar 1 has 1 + 1 + 2 = 4 beats, so it’s full."
       },
       {
        "t": "Bar 2",
        "ok": true,
-       "why": "2 + 1 + 2 = 5. That’s one beat too many."
+       "why": "Bar 2 has 2 + 1 + 2 = 5 beats, and that’s one too many."
       },
       {
        "t": "Bar 3",
-       "why": "½ + ½ + 1 + 1 + 1 = 4. It’s full."
+       "why": "Bar 3 has ½ + ½ + 1 + 1 + 1 = 4 beats, so it’s full."
       },
       {
        "t": "Bar 4",
-       "why": "1 + 1 + 2 = 4. The rest counts, and the bar is full."
+       "why": "Bar 4 has 1 + 1 + 2 = 4 beats. The rest counts too, so the bar is full."
       }
      ]
     },
@@ -5269,25 +5269,25 @@ ICA.addUnit({
       {
        "t": "There are three beats in each bar.",
        "flag": false,
-       "why": "That’s the top number."
+       "why": "The top number is 3, so there are three beats in each bar."
       },
       " ",
       {
        "t": "A quarter note is one beat.",
        "flag": false,
-       "why": "That’s the 4 at the bottom."
+       "why": "The 4 at the bottom means that a quarter note is one beat."
       },
       " ",
       {
        "t": "You play at three quarters of the normal speed.",
        "flag": true,
-       "why": "A time signature says nothing about speed."
+       "why": "A time signature doesn’t tell you how fast to play."
       },
       " ",
       {
        "t": "Each bar must have exactly three notes.",
        "flag": true,
-       "why": "Three beats, not three notes. One note can fill the bar, and so can six eighths."
+       "why": "There must be three beats, but not three notes. One note can fill the bar, and so can six eighths."
       }
      ]
     }
@@ -6422,19 +6422,19 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "beats",
-     "why": "A half note is 2 beats. The dot adds half of that: 2 + 1 = 3.",
+     "why": "A half note is 2 beats. The dot adds half of that, so 2 + 1 = 3.",
      "wrongs": [
       {
        "v": 2.5,
-       "why": "The dot adds half of the note’s length, not half a beat. Half of 2 is 1."
+       "why": "You added half a beat. The dot adds half of the note’s length, and half of 2 is 1."
       },
       {
        "v": 2,
-       "why": "That’s a half note without a dot."
+       "why": "Without the dot, a half note lasts 2 beats. The dot makes it longer."
       },
       {
        "v": 4,
-       "why": "The dot doesn’t double the note. It adds half."
+       "why": "You doubled the note, but the dot only adds half of its length."
       }
      ],
      "hint2": "What’s half of a half note’s length?"
@@ -6449,7 +6449,7 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0,
      "unit": "taps",
-     "why": "There are 6 notes, but two of them are joined by a tie. They’re one sound: 6 − 1 = 5.",
+     "why": "There are 6 notes, but two of them are joined by a tie, so you hear them as one sound: 6 − 1 = 5.",
      "wrongs": [
       {
        "v": 6,
@@ -6457,7 +6457,7 @@ ICA.addUnit({
       },
       {
        "v": 4,
-       "why": "The tie joins only two notes. Everything else gets its own tap."
+       "why": "The tie joins only two notes. All the other notes get their own tap."
       }
      ],
      "hint2": "Find the curve. You don’t tap the note after it."
@@ -6552,15 +6552,15 @@ ICA.addUnit({
       {
        "t": "Bar 1",
        "ok": true,
-       "why": "Clap, wait, then a clap just after beat 2: that’s the dotted quarter and the eighth."
+       "why": "You hear a clap, a wait and then a clap just after beat 2. That’s the dotted quarter note and the eighth note."
       },
       {
        "t": "Bar 2",
-       "why": "In Bar 2, there’s a clap on every beat. Here beat 2 has only a click."
+       "why": "In Bar 2, there’s a clap on every beat. Here you hear only a click on beat 2."
       },
       {
        "t": "Bar 3",
-       "why": "Bar 3 has its off-beat clap after beat 1. You hear nothing between 1 and 2."
+       "why": "Bar 3 has a clap just after beat 1, but you hear nothing between 1 and 2."
       },
       {
        "t": "Bar 4",
@@ -6577,15 +6577,15 @@ ICA.addUnit({
       {
        "t": "Two quarter notes with a tie over the bar line",
        "ok": true,
-       "why": "One beat is left in the first bar. The second beat belongs to the next bar."
+       "why": "There’s only one beat left in the first bar, so the second beat belongs to the next bar."
       },
       {
        "t": "A half note on beat 4",
-       "why": "That bar would have 5 beats."
+       "why": "A half note doesn’t fit there, because the bar would have 5 beats."
       },
       {
        "t": "A dotted quarter note on beat 4",
-       "why": "It’s 1½ beats: too short for the sound, and too long for the bar."
+       "why": "A dotted quarter note lasts 1½ beats, so it’s too short for the sound and too long for the bar."
       }
      ]
     },
@@ -6597,7 +6597,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B B|B3/ B/ B B|B3/ B/ B B|B3 B|]",
      "scoreAlt": "Bar 1: four quarter notes. Bar 2: a dotted quarter note, an eighth note, two quarter notes. Bar 3: a dotted quarter note, an eighth note, two quarter notes. Bar 4: a dotted half note, a quarter note.",
      "bpm": 66,
-     "why": "After the four plain beats, the count is “1, (2) and 3, 4” twice. The last bar is 1 and 4."
+     "why": "After the four plain beats, you count “1, (2) and 3, 4” twice. In the last bar, you tap on 1 and 4."
     },
     {
      "id": "m1u2-l6-x6",
@@ -6612,27 +6612,27 @@ ICA.addUnit({
       {
        "t": "A dotted half note",
        "b": 1,
-       "why": "2 + 1 = 3."
+       "why": "The half note is 2 beats and the dot adds 1, so 2 + 1 = 3."
       },
       {
        "t": "A half note tied to a quarter note",
        "b": 1,
-       "why": "2 + 1 = 3."
+       "why": "The tie adds the two lengths together, so 2 + 1 = 3."
       },
       {
        "t": "A dotted quarter note and an eighth note",
        "b": 0,
-       "why": "1½ + ½ = 2."
+       "why": "The dotted quarter note is 1½ beats and the eighth note is ½, so together they’re 2."
       },
       {
        "t": "Two quarter notes with a tie",
        "b": 0,
-       "why": "1 + 1 = 2, in one long sound."
+       "why": "The tie makes one long sound of 1 + 1 = 2 beats."
       },
       {
        "t": "Two dotted quarter notes",
        "b": 1,
-       "why": "1½ + 1½ = 3."
+       "why": "Each dotted quarter note is 1½ beats, and 1½ + 1½ = 3."
       }
      ]
     },
@@ -6803,12 +6803,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Only Sound A",
-       "why": "All of its claps come together with a click."
+       "why": "In Sound A, all the claps come together with a click."
       },
       {
        "t": "Only Sound B",
        "ok": true,
-       "why": "Its second clap comes after the click on 2, on the “and”."
+       "why": "In Sound B, the second clap comes after the click on 2, on the “and”."
       },
       {
        "t": "Both",
@@ -7279,16 +7279,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 2",
-       "why": "Here the eighth notes are on beat 2, not on beat 3."
+       "why": "In Bar 2, the eighth notes are on beat 2, not on beat 3."
       },
       {
        "t": "Bar 3",
        "ok": true,
-       "why": "Quarter, quarter, two eighths, quarter: the same as Bar 1."
+       "why": "Bar 3 has two quarter notes, two eighth notes and a quarter note, just like Bar 1."
       },
       {
        "t": "Bar 4",
-       "why": "Here the eighth notes are on beat 1."
+       "why": "In Bar 4, the eighth notes are on beat 1."
       }
      ],
      "score": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\n\"^Bar 1\"B B B/B/ B|\"^Bar 2\"B B/B/ B B|\"^Bar 3\"B B B/B/ B|\"^Bar 4\"B/B/ B B B|]",
@@ -7304,15 +7304,15 @@ ICA.addUnit({
      "answer": 14,
      "tol": 0,
      "unit": "taps",
-     "why": "5 + 2 + 6 + 1 = 14. Rests get no tap, and a dot doesn’t add one.",
+     "why": "The bars have 5 + 2 + 6 + 1 = 14 taps. You don’t tap on a rest, and a dot doesn’t add a tap.",
      "wrongs": [
       {
        "v": 16,
-       "why": "You may have tapped on the two rests. A rest is silent. (16 is also the number of beats, not of taps.)"
+       "why": "You may have tapped on the two rests, but a rest is silent. (There are also 16 beats, but not 16 taps.)"
       },
       {
        "v": 15,
-       "why": "Did you count one of the rests, or the dot? Neither gets a tap."
+       "why": "Maybe you counted one of the rests, or the dot. You don’t tap on either of them."
       }
      ],
      "hint2": "Count one bar at a time: 5, then …"
@@ -7406,20 +7406,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "Bar 1 has quick notes on beat 3. You hear none there."
+       "why": "Bar 1 has quick notes on beat 3, but you don’t hear any there."
       },
       {
        "t": "Bar 2",
        "ok": true,
-       "why": "Clap, (2) and, clap, clap: the dotted quarter note comes first."
+       "why": "You hear “clap, (2) and, clap, clap”, so the dotted quarter note comes first."
       },
       {
        "t": "Bar 3",
-       "why": "In Bar 3, there’s a clap on 2. You hear only the click there."
+       "why": "In Bar 3, there’s a clap on 2, but you hear only the click there."
       },
       {
        "t": "Bar 4",
-       "why": "Bar 4 has quick notes on beats 1 and 3. You hear only one off-beat clap."
+       "why": "Bar 4 has quick notes on beats 1 and 3, but you hear only one clap between the beats."
       }
      ]
     },
@@ -7441,23 +7441,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look for the time signature, repeats and the hardest bar",
-       "why": "A minute of looking saves many mistakes."
+       "why": "If you look at the rhythm for a minute first, you’ll make far fewer mistakes."
       },
       {
        "t": "Count one small piece aloud",
-       "why": "Your voice finds the hard places first."
+       "why": "When you count aloud, you notice which places are hard."
       },
       {
        "t": "Tap that piece until it’s right twice in a row",
-       "why": "Small wins are the fastest way."
+       "why": "You learn fastest when you get small pieces right, one after the other."
       },
       {
        "t": "Join the pieces",
-       "why": "The seams need practice, too."
+       "why": "You also need to practice the places where two pieces meet."
       },
       {
        "t": "Play everything from start to finish, slowly",
-       "why": "Now all the parts are ready."
+       "why": "You’ve practiced all the parts now, so you can play them together."
       }
      ]
     },
@@ -7607,15 +7607,15 @@ ICA.addUnit({
       {
        "t": "Halfway through",
        "ok": true,
-       "why": "It comes back in bar 5, right after the first four bars."
+       "why": "The first rhythm comes back in bar 5, right after the first four bars."
       },
       {
        "t": "Only in the last bar",
-       "why": "The last bar has two short notes and a long one. The first bar has five notes."
+       "why": "The last bar has two short notes and a long one, but the first bar has five notes."
       },
       {
        "t": "Never",
-       "why": "Listen after the note of three beats and its rest. The opening comes back there."
+       "why": "Listen to what comes after the note of three beats and its rest. You’ll hear the opening again."
       }
      ]
     },
@@ -7689,19 +7689,19 @@ ICA.addUnit({
     {
      "t": "The speed of the beat",
      "ok": true,
-     "why": "A quick song has a fast tempo."
+     "why": "A quick song, for example, has a fast tempo."
     },
     {
      "t": "The loudness of the music",
-     "why": "Loud and soft are separate from speed."
+     "why": "A piece can be loud or soft at any speed."
     },
     {
      "t": "The height of the notes",
-     "why": "High and low is called pitch."
+     "why": "Pitch is the word for how high or low the notes are."
     },
     {
      "t": "The number of players",
-     "why": "One person and a whole orchestra can share a tempo."
+     "why": "One person and a whole orchestra can play at the same tempo."
     }
    ]
   },
@@ -7713,12 +7713,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Each beat being louder than the last",
-     "why": "That’s a change in loudness, not in time."
+     "why": "If each beat is louder, the loudness changes, but not the time between the beats."
     },
     {
      "t": "Equal time between beats",
      "ok": true,
-     "why": "The gap never changes, so you can guess the next one."
+     "why": "You always wait the same time, so you can guess when the next beat will come."
     },
     {
      "t": "A very slow speed",
@@ -7726,7 +7726,7 @@ ICA.addUnit({
     },
     {
      "t": "A drum in the band",
-     "why": "A beat can be steady without any drums at all."
+     "why": "You can have a steady beat without any drums at all."
     }
    ]
   },
@@ -7738,20 +7738,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "6 seconds",
-     "why": "At 6 seconds a beat, a minute would hold only 10 beats."
+     "why": "If a beat took 6 seconds, there would be only 10 beats in a minute."
     },
     {
      "t": "60 seconds",
-     "why": "Then there would be only one beat in a whole minute."
+     "why": "If a beat took 60 seconds, there would be only one in a whole minute."
     },
     {
      "t": "1 second",
      "ok": true,
-     "why": "60 seconds ÷ 60 beats = 1 second."
+     "why": "There are 60 beats in 60 seconds, and 60 ÷ 60 = 1 second for each."
     },
     {
      "t": "Half a second",
-     "why": "That’s 120 bpm."
+     "why": "Beats of half a second would give you 120 bpm."
     }
    ]
   },
@@ -7763,7 +7763,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Allegro, Andante, Adagio",
-     "why": "That goes from fast to slow."
+     "why": "This list goes the other way, from fast to slow."
     },
     {
      "t": "Andante, Adagio, Allegro",
@@ -7776,7 +7776,7 @@ ICA.addUnit({
     {
      "t": "Adagio, Andante, Allegro",
      "ok": true,
-     "why": "Slow, at a walking pace, fast."
+     "why": "Adagio is slow, Andante is at a walking pace, and Allegro is fast."
     }
    ]
   },
@@ -7788,20 +7788,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "24 bpm",
-     "why": "That’s only what you counted in 15 seconds."
+     "why": "You counted 24 beats in 15 seconds, but the tempo is for a whole minute."
     },
     {
      "t": "96 bpm",
      "ok": true,
-     "why": "15 seconds is a quarter of a minute: 24 × 4 = 96."
+     "why": "15 seconds is a quarter of a minute, so the tempo is 24 × 4 = 96."
     },
     {
      "t": "48 bpm",
-     "why": "You multiplied by 2. That works for 30 seconds."
+     "why": "You multiplied by 2, but that would be right for 30 seconds."
     },
     {
      "t": "360 bpm",
-     "why": "That’s 24 × 15. Multiply by 4, because four times 15 seconds is a minute."
+     "why": "You worked out 24 × 15. Multiply by 4, because four times 15 seconds is a minute."
     }
    ]
   },
@@ -7813,20 +7813,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Playing that part louder",
-     "why": "Loudness doesn’t fix the speed. It may even make them hurry."
+     "why": "Playing louder doesn’t make the speed steady. It may even make them hurry."
     },
     {
      "t": "Starting the piece faster",
-     "why": "Then the known part would probably get faster still."
+     "why": "If the piece starts faster, the part they know best will probably get faster still."
     },
     {
      "t": "Practicing with a metronome",
      "ok": true,
-     "why": "The click shows where the beat goes too fast."
+     "why": "With the click, they can hear where they get faster than the beat."
     },
     {
      "t": "Leaving out that part",
-     "why": "The notes are fine. Only the steady beat needs practice."
+     "why": "They play the notes well, so they don’t have to leave them out. They only need to practice a steady beat."
     }
    ]
   },
@@ -7840,7 +7840,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "1 beat",
-     "why": "A one-beat quarter note is filled in."
+     "why": "A quarter note lasts one beat, but it would be filled in."
     },
     {
      "t": "3 beats",
@@ -7848,12 +7848,12 @@ ICA.addUnit({
     },
     {
      "t": "4 beats",
-     "why": "A whole note has no stem."
+     "why": "A whole note lasts 4 beats, but it has no stem."
     },
     {
      "t": "2 beats",
      "ok": true,
-     "why": "Hollow, with a stem: a half note."
+     "why": "The note is hollow and has a stem, so it’s a half note."
     }
    ]
   },
@@ -7866,19 +7866,19 @@ ICA.addUnit({
     {
      "t": "Whole note",
      "ok": true,
-     "why": "It’s a hollow oval on its own."
+     "why": "A whole note is only a hollow oval."
     },
     {
      "t": "Half note",
-     "why": "It’s hollow, but it has a stem."
+     "why": "A half note is hollow, but it does have a stem."
     },
     {
      "t": "Quarter note",
-     "why": "It’s filled, and it has a stem."
+     "why": "A quarter note is filled, and it has a stem."
     },
     {
      "t": "None: all notes have stems",
-     "why": "The whole note doesn’t have one."
+     "why": "One of these notes doesn’t have a stem. Think of the simplest shape."
     }
    ]
   },
@@ -7890,20 +7890,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "2",
-     "why": "Two quarter notes make a half note."
+     "why": "Two quarter notes last only as long as a half note."
     },
     {
      "t": "1",
-     "why": "One quarter note is only a quarter of it."
+     "why": "One quarter note lasts only a quarter as long as a whole note."
     },
     {
      "t": "4",
      "ok": true,
-     "why": "A whole note is 4 beats, and a quarter note is 1."
+     "why": "A whole note is 4 beats and a quarter note is 1, so you need four of them."
     },
     {
      "t": "8",
-     "why": "That would be as long as two whole notes."
+     "why": "Eight quarter notes last as long as two whole notes."
     }
    ]
   },
@@ -7915,20 +7915,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s twice as long",
-     "why": "Only the shape and the ink show the length."
+     "why": "You can tell the length only from the shape and from whether the note is filled in."
     },
     {
      "t": "It’s half as long",
-     "why": "The direction of the stem says nothing about time."
+     "why": "The direction of the stem has nothing to do with time."
     },
     {
      "t": "It’s one beat longer",
-     "why": "A stem never adds beats, in any direction."
+     "why": "A stem never adds beats, whether it points up or down."
     },
     {
      "t": "Not at all",
      "ok": true,
-     "why": "Up or down, it’s the same length."
+     "why": "The stem can point up or down, and the note has the same length."
     }
    ]
   },
@@ -7941,19 +7941,19 @@ ICA.addUnit({
     {
      "t": "Quarter note",
      "ok": true,
-     "why": "2 + 1 = 3, so one beat is missing."
+     "why": "The bar has 2 + 1 = 3 beats so far, so one beat is missing."
     },
     {
      "t": "Half note",
-     "why": "That makes 2 + 1 + 2 = 5 beats, one too many."
+     "why": "With another half note, the bar would have 2 + 1 + 2 = 5 beats, and that’s one too many."
     },
     {
      "t": "Whole note",
-     "why": "That makes 7 beats in a bar of 4."
+     "why": "With a whole note, the bar would have 7 beats, but there’s only room for 4."
     },
     {
      "t": "None: it’s already full",
-     "why": "A half and a quarter note make only 3 beats."
+     "why": "A half note and a quarter note make only 3 beats, so the bar isn’t full."
     }
    ]
   },
@@ -8042,20 +8042,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bar 1",
-     "why": "Bar 1 has two claps. You hear three."
+     "why": "Bar 1 has two claps, but you hear three."
     },
     {
      "t": "Bar 2",
-     "why": "The long note comes first here. You hear it at the end."
+     "why": "In Bar 2, the long note comes first, but you hear it at the end."
     },
     {
      "t": "Bar 3",
-     "why": "Bar 3 has four claps. You hear three."
+     "why": "Bar 3 has four claps, but you hear three."
     },
     {
      "t": "Bar 4",
      "ok": true,
-     "why": "Clap, clap, clap, and then a wait: the half note is last."
+     "why": "You hear three claps and then a wait, so the half note is last."
     }
    ]
   },
@@ -8067,20 +8067,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Play more softly for a while",
-     "why": "Softer sound is still sound. A rest is silence."
+     "why": "If you play softly, there’s still sound. During a rest, there isn’t any."
     },
     {
      "t": "Stop, and wait for a sign",
-     "why": "You don’t wait. You count, and come back on time."
+     "why": "You don’t wait for a sign. You keep counting and come back on time."
     },
     {
      "t": "Slow the beat down until you’re ready",
-     "why": "The tempo stays the same in a rest."
+     "why": "The tempo stays the same during a rest."
     },
     {
      "t": "Be silent for an exact time",
      "ok": true,
-     "why": "A rest has a length, like a note."
+     "why": "A rest has a fixed length, just like a note."
     }
    ]
   },
@@ -8093,19 +8093,19 @@ ICA.addUnit({
     {
      "t": "Half rest",
      "ok": true,
-     "why": "The half rest is on the line, like a hat on a table."
+     "why": "The half rest sits on the line, like a hat on a table."
     },
     {
      "t": "Whole rest",
-     "why": "The whole rest hangs under the line."
+     "why": "The whole rest hangs under the line, not on top of it."
     },
     {
      "t": "Quarter rest",
-     "why": "The quarter rest is tall and curly, not a block."
+     "why": "The quarter rest is tall and curly, so it doesn’t look like a block."
     },
     {
      "t": "It isn’t a rest",
-     "why": "Both blocks are rests. This one lasts two beats."
+     "why": "The block on the line and the one under it are both rests. This one lasts two beats."
     }
    ]
   },
@@ -8119,20 +8119,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1",
-     "why": "There are two rest signs, and each lasts one beat."
+     "why": "There are two rest signs, and each one lasts one beat."
     },
     {
      "t": "2",
      "ok": true,
-     "why": "There are two quarter rests: 1 + 1 = 2."
+     "why": "There are two quarter rests, so 1 + 1 = 2."
     },
     {
      "t": "3",
-     "why": "One of the signs after the first note is a note, not a rest."
+     "why": "Look at the signs after the first note again. One of them is a note, not a rest."
     },
     {
      "t": "4",
-     "why": "Then nobody would play at all. There are two notes here."
+     "why": "If there were 4 beats of silence, nobody would play at all. But there are two notes here."
     }
    ]
   },
@@ -8144,16 +8144,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Half rest",
-     "why": "That’s only two quarter rests."
+     "why": "A half rest lasts only as long as two quarter rests."
     },
     {
      "t": "Quarter rest",
-     "why": "That’s only one of the four."
+     "why": "A quarter rest lasts only as long as one of the four."
     },
     {
      "t": "Whole rest",
      "ok": true,
-     "why": "1 + 1 + 1 + 1 = 4 beats."
+     "why": "Four quarter rests last 1 + 1 + 1 + 1 = 4 beats, and so does a whole rest."
     },
     {
      "t": "No single rest",
@@ -8250,20 +8250,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bar 1",
-     "why": "Bar 1 has a clap on beat 1. You hear only a click there."
+     "why": "Bar 1 has a clap on beat 1, but you hear only a click there."
     },
     {
      "t": "Bar 2",
      "ok": true,
-     "why": "Silence on 1, and then three claps."
+     "why": "You hear silence on 1 and then three claps."
     },
     {
      "t": "Bar 3",
-     "why": "Here the silence is on beat 4. You hear it at the start."
+     "why": "In Bar 3, the silence is on beat 4, but you hear it at the start."
     },
     {
      "t": "Bar 4",
-     "why": "Bar 4 has two claps. You hear three."
+     "why": "Bar 4 has two claps, but you hear three."
     }
    ]
   },
@@ -8275,20 +8275,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Rests don’t have a length",
-     "why": "They do. Each quarter rest here lasts one beat."
+     "why": "Rests do have a length. Each quarter rest here lasts one beat."
     },
     {
      "t": "A clap can’t be held",
      "ok": true,
-     "why": "Both start on 1 and 3. Only a held sound shows where a note stops."
+     "why": "In both bars, you clap on 1 and 3. You’d need a held sound to hear where a note stops."
     },
     {
      "t": "The second bar is shorter",
-     "why": "Both bars have 4 beats: 2 + 2, and 1 + 1 + 1 + 1."
+     "why": "Both bars have 4 beats. The first has 2 + 2, and the second has 1 + 1 + 1 + 1."
     },
     {
      "t": "Half notes and quarter notes last equally long",
-     "why": "A half note lasts twice as long. A held sound would show it."
+     "why": "A half note lasts twice as long as a quarter note. You’d hear that with a held sound."
     }
    ]
   },
@@ -8300,20 +8300,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Eight beats",
-     "why": "Eight of them fill a whole note. One of them is very short."
+     "why": "It takes eight of them to fill a whole note, so one of them is very short."
     },
     {
      "t": "A quarter of a beat",
-     "why": "Then four would fit into a beat. Only two do."
+     "why": "If an eighth note were a quarter of a beat, four would fit into one beat. But there’s only room for two."
     },
     {
      "t": "Half a beat",
      "ok": true,
-     "why": "Two eighth notes share one beat."
+     "why": "Two eighth notes share one beat, so each one gets half."
     },
     {
      "t": "One beat",
-     "why": "That’s the quarter note."
+     "why": "A quarter note lasts one beat, but an eighth note is shorter."
     }
    ]
   },
@@ -8325,20 +8325,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "On the beat",
-     "why": "The numbers fall on the beats."
+     "why": "The numbers fall on the beats, so the “and” must be somewhere else."
     },
     {
      "t": "Just before the next number",
-     "why": "Then the two notes wouldn’t be even."
+     "why": "If the “and” came so late, the two notes wouldn’t be even."
     },
     {
      "t": "Anywhere you like",
-     "why": "It has an exact place: the middle."
+     "why": "The “and” always has the same place, right in the middle."
     },
     {
      "t": "Halfway between two beats",
      "ok": true,
-     "why": "It cuts the beat into two equal parts."
+     "why": "The “and” divides the beat into two equal parts."
     }
    ]
   },
@@ -8357,15 +8357,15 @@ ICA.addUnit({
     {
      "t": "3",
      "ok": true,
-     "why": "½ + ½ + 1 + 1 = 3 beats."
+     "why": "The two eighth notes last ½ beat each and the quarter notes last 1 each, so ½ + ½ + 1 + 1 = 3 beats."
     },
     {
      "t": "2",
-     "why": "Two quarter notes are already 2 beats. Add the pair of eighths."
+     "why": "The two quarter notes are already 2 beats. Now add the pair of eighth notes."
     },
     {
      "t": "5",
-     "why": "The four notes last ½, ½, 1 and 1. That’s less than 5."
+     "why": "The four notes last ½, ½, 1 and 1 beats, and that’s less than 5."
     }
    ]
   },
@@ -8377,20 +8377,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The beamed ones are quicker",
-     "why": "A single beam and a single flag mean the same length."
+     "why": "One beam and one flag mean the same length, so the notes are equally quick."
     },
     {
      "t": "The beamed ones are louder",
-     "why": "A beam says nothing about loudness."
+     "why": "A beam doesn’t tell you how loud the notes are."
     },
     {
      "t": "Only the look",
      "ok": true,
-     "why": "They have the same length and the same sound."
+     "why": "They look different, but they last just as long and sound the same."
     },
     {
      "t": "The flagged ones have a gap between them",
-     "why": "Only a rest writes a gap."
+     "why": "A flag doesn’t mean a gap. If there’s a gap, you see a rest."
     }
    ]
   },
@@ -8492,19 +8492,19 @@ ICA.addUnit({
     {
      "t": "Bar 1",
      "ok": true,
-     "why": "Quick-quick, clap, quick-quick, clap: eighths on beats 1 and 3."
+     "why": "You hear two quick notes, a clap, two quick notes and a clap, so the eighth notes are on beats 1 and 3."
     },
     {
      "t": "Bar 2",
-     "why": "Bar 2 has its quick notes on beats 2 and 4. You hear quick notes at the very start."
+     "why": "Bar 2 has its quick notes on beats 2 and 4, but you hear quick notes at the very start."
     },
     {
      "t": "Bar 3",
-     "why": "Bar 3 has only one quick pair. You hear two."
+     "why": "Bar 3 has only one quick pair, but you hear two."
     },
     {
      "t": "Bar 4",
-     "why": "In Bar 4, the first four notes are all quick. You hear a plain clap after the first pair."
+     "why": "In Bar 4, the first four notes are all quick, but you hear a plain clap after the first pair."
     }
    ]
   },
@@ -8517,19 +8517,19 @@ ICA.addUnit({
     {
      "t": "4",
      "ok": true,
-     "why": "4 × ½ = 2, and 2 quarter notes make 2 more. 2 + 2 = 4."
+     "why": "Four eighth notes are 4 × ½ = 2 beats, and the 2 quarter notes are 2 more. 2 + 2 = 4."
     },
     {
      "t": "2",
-     "why": "2 × ½ = 1, and 4 quarter notes are 4. That’s 5 beats."
+     "why": "Two eighth notes are 2 × ½ = 1 beat, and the 4 quarter notes are 4. That’s 5 beats in all."
     },
     {
      "t": "3",
-     "why": "3 × ½ = 1½, and 3 quarter notes are 3. That’s 4½ beats."
+     "why": "Three eighth notes are 3 × ½ = 1½ beats, and the 3 quarter notes are 3. That’s 4½ beats in all."
     },
     {
      "t": "6",
-     "why": "6 × ½ = 3 beats. The bar isn’t full."
+     "why": "Six eighth notes are only 6 × ½ = 3 beats, so the bar isn’t full."
     }
    ]
   },
@@ -8541,20 +8541,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which note is one beat",
-     "why": "That’s the bottom number."
+     "why": "The bottom number tells you which note is one beat."
     },
     {
      "t": "How fast to play",
-     "why": "The tempo tells you that."
+     "why": "The tempo tells you how fast to play, not the time signature."
     },
     {
      "t": "How many beats are in a bar",
      "ok": true,
-     "why": "The 3 in 3/4 means three beats."
+     "why": "In 3/4, for example, the 3 means three beats in a bar."
     },
     {
      "t": "How many bars the piece has",
-     "why": "You find that out by counting the bars."
+     "why": "To find out how many bars there are, you have to count them."
     }
    ]
   },
@@ -8566,20 +8566,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The line that joins eighth notes",
-     "why": "That’s a beam."
+     "why": "The line that joins eighth notes is called a beam."
     },
     {
      "t": "The line on the side of a note",
-     "why": "That’s a stem."
+     "why": "The line on the side of a note is called a stem."
     },
     {
      "t": "A sign that tells you to stop",
-     "why": "You play straight through it, without a gap."
+     "why": "You don’t stop at a bar line. You play straight through it, without a gap."
     },
     {
      "t": "An upright line between two bars",
      "ok": true,
-     "why": "It shows where one group of beats ends and the next begins."
+     "why": "The bar line shows you where one group of beats ends and the next one begins."
     }
    ]
   },
@@ -8594,19 +8594,19 @@ ICA.addUnit({
     {
      "t": "3/4",
      "ok": true,
-     "why": "1 + ½ + ½ + 1 = 3 quarter-note beats."
+     "why": "The bar has 1 + ½ + ½ + 1 = 3 quarter-note beats."
     },
     {
      "t": "4/4",
-     "why": "There are four notes, but only three beats."
+     "why": "There are four notes, but they last only three beats."
     },
     {
      "t": "2/4",
-     "why": "The two quarter notes alone make 2. The eighths add one more."
+     "why": "The two quarter notes alone make 2 beats, and the eighth notes add one more."
     },
     {
      "t": "5/4",
-     "why": "1 + ½ + ½ + 1 is less than 5."
+     "why": "1 + ½ + ½ + 1 is less than 5, so there aren’t enough beats for 5/4."
     }
    ]
   },
@@ -8618,20 +8618,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whole note",
-     "why": "That’s four beats, too long for this bar."
+     "why": "A whole note lasts four beats, so it’s too long for this bar."
     },
     {
      "t": "Half note",
      "ok": true,
-     "why": "It lasts two quarter-note beats."
+     "why": "A half note lasts two quarter-note beats, and a bar of 2/4 has two."
     },
     {
      "t": "Quarter note",
-     "why": "That’s only one of the two beats."
+     "why": "A quarter note fills only one of the two beats."
     },
     {
      "t": "Eighth note",
-     "why": "That’s half a beat."
+     "why": "An eighth note is only half a beat, so it’s much too short."
     }
    ]
   },
@@ -8643,20 +8643,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only 2/4 can be right",
-     "why": "Groups of two fit into groups of four, so 4/4 can work, too."
+     "why": "Two groups of two make a group of four, so 4/4 can work too."
     },
     {
      "t": "Only 4/4 can be right",
-     "why": "4/4 is common, but a march in 2/4 is just as correct."
+     "why": "4/4 is common, but you can write a march in 2/4 just as well."
     },
     {
      "t": "Neither: it must be 3/4",
-     "why": "A group of three would put the heavy beats in other places."
+     "why": "With groups of three, the heavy beats would be in other places."
     },
     {
      "t": "Both can be",
      "ok": true,
-     "why": "Two bars of two can sound the same as one bar of four."
+     "why": "Two bars of 2/4 can sound the same as one bar of 4/4."
     }
    ]
   },
@@ -8669,19 +8669,19 @@ ICA.addUnit({
     {
      "t": "One quarter note",
      "ok": true,
-     "why": "1 + ½ + ½ = 2, so one beat is missing."
+     "why": "The bar has 1 + ½ + ½ = 2 beats so far, so one beat is missing."
     },
     {
      "t": "Nothing: it’s full",
-     "why": "A rest and two eighths make only 2 beats."
+     "why": "The rest and the two eighth notes make only 2 beats, so the bar isn’t full."
     },
     {
      "t": "One half note",
-     "why": "Then the bar would have 4 beats."
+     "why": "With a half note, the bar would have 4 beats, and that’s too many."
     },
     {
      "t": "Two quarter notes",
-     "why": "That also makes 4 beats, one too many."
+     "why": "With two quarter notes, the bar would have 4 beats, and that’s one too many."
     }
    ]
   },
@@ -8693,20 +8693,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Doubles its length",
-     "why": "It adds half, not the whole length again."
+     "why": "A dot doesn’t add the whole length again. It adds less than that."
     },
     {
      "t": "Adds half of its length",
      "ok": true,
-     "why": "A half note of 2 beats becomes 3."
+     "why": "A half note of 2 beats, for example, lasts 3 beats with a dot."
     },
     {
      "t": "Makes it short and sharp",
-     "why": "A dot *above* or *below* a note does that. This one is beside it."
+     "why": "A dot *above* or *below* a note makes it short and sharp. This one is beside the note."
     },
     {
      "t": "Adds exactly one beat",
-     "why": "Only for a half note. For a quarter note it’s half a beat."
+     "why": "The dot adds one beat only to a half note. A quarter note gets only half a beat more."
     }
    ]
   },
@@ -8718,20 +8718,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Play both notes quickly",
-     "why": "A tie joins them. The second isn’t played again."
+     "why": "The tie joins the two notes, so you don’t play the second one again."
     },
     {
      "t": "Play only the second",
-     "why": "You start on the first one, and hold it."
+     "why": "You start on the first note, not on the second."
     },
     {
      "t": "Play once, and hold",
      "ok": true,
-     "why": "The two lengths become one sound."
+     "why": "The two lengths become one long sound."
     },
     {
      "t": "Leave a gap between them",
-     "why": "It’s the opposite: there’s no gap at all."
+     "why": "With a tie, there’s no gap at all between the notes."
     }
    ]
   },
@@ -8744,19 +8744,19 @@ ICA.addUnit({
     {
      "t": "1½ beats",
      "ok": true,
-     "why": "The dot adds half of 1 beat: 1 + ½ = 1½."
+     "why": "The quarter note is 1 beat and the dot adds half of that, so 1 + ½ = 1½."
     },
     {
      "t": "2 beats",
-     "why": "That’s a half note."
+     "why": "A half note lasts 2 beats, but a dotted quarter note is shorter."
     },
     {
      "t": "1¼ beats",
-     "why": "The dot adds half of the note, not a quarter of it."
+     "why": "You added a quarter of the note’s length, but the dot adds half."
     },
     {
      "t": "3 beats",
-     "why": "That’s a dotted half note."
+     "why": "A dotted half note lasts 3 beats, but this is a quarter note."
     }
    ]
   },
@@ -8770,12 +8770,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "4",
-     "why": "That’s the number of notes. The curve joins two of them."
+     "why": "You counted four notes, but the curve joins two of them."
     },
     {
      "t": "3",
      "ok": true,
-     "why": "Four notes, and two of them are tied into one sound."
+     "why": "There are four notes, but two of them are tied into one sound."
     },
     {
      "t": "2",
@@ -8783,7 +8783,7 @@ ICA.addUnit({
     },
     {
      "t": "5",
-     "why": "There are only four notes on the page."
+     "why": "There are only four notes in the bar, so there can’t be five sounds."
     }
    ]
   },
@@ -8876,20 +8876,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bar 1",
-     "why": "Bar 1 has a clap on every beat, and none between them."
+     "why": "Bar 1 has a clap on every beat and none between them."
     },
     {
      "t": "Bar 2",
-     "why": "In Bar 2, nothing comes between beats 1 and 2. You hear a quick clap there."
+     "why": "In Bar 2, nothing comes between beats 1 and 2, but you hear a quick clap there."
     },
     {
      "t": "Bar 3",
      "ok": true,
-     "why": "Quick-quick, wait for it, clap, clap: the second and third claps are between the beats."
+     "why": "The second and third claps come between the beats, and you hear only the click on 2."
     },
     {
      "t": "Bar 4",
-     "why": "In Bar 4, there’s a clap on beat 2. You hear only the click there."
+     "why": "In Bar 4, there’s a clap on beat 2, but you hear only the click there."
     }
    ]
   },
@@ -8901,20 +8901,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1",
-     "why": "Then the first two notes would last 3 beats. They last 2."
+     "why": "If one beat were left, the first two notes would last 3 beats. They last only 2."
     },
     {
      "t": "2½",
-     "why": "You may have forgotten the dot’s half beat: 1½ + ½ = 2."
+     "why": "You may have forgotten the extra half beat from the dot. The two notes last 1½ + ½ = 2 beats."
     },
     {
      "t": "3",
-     "why": "Two notes, but not two half beats. Together they last 2 beats."
+     "why": "If 3 beats were left, the two notes would last only one beat. Together they last 2."
     },
     {
      "t": "2",
      "ok": true,
-     "why": "1½ + ½ = 2, and 4 − 2 = 2."
+     "why": "The two notes last 1½ + ½ = 2 beats, so 4 − 2 = 2 beats are left."
     }
    ]
   },
@@ -8926,20 +8926,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Go back to the first bar at once, alone",
-     "why": "The others are already somewhere else."
+     "why": "The others have already played on, so you wouldn’t be together."
     },
     {
      "t": "Keep counting, and join at the next “1”",
      "ok": true,
-     "why": "The beat goes on, and beat 1 is the clearest door back in."
+     "why": "The beat goes on, and beat 1 is the easiest place to join in again."
     },
     {
      "t": "Tap faster until you catch up",
-     "why": "Then you lose the beat as well."
+     "why": "If you tap faster, you lose the beat as well."
     },
     {
      "t": "Ask everyone to stop",
-     "why": "One missing bar hurts less than a full stop."
+     "why": "If you miss one bar, the music can still go on. Stopping everyone would be much worse."
     }
    ]
   },
@@ -8951,20 +8951,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The last note",
-     "why": "You’ll need it at the end, but it doesn’t tell you how to count."
+     "why": "You’ll need the last note at the end, but it doesn’t tell you how to count."
     },
     {
      "t": "The number of pages",
-     "why": "Useful for turning them, but not for the beat."
+     "why": "You need to know about the pages when you turn them, but they don’t help you with the beat."
     },
     {
      "t": "The time signature",
      "ok": true,
-     "why": "It tells you how to count every bar."
+     "why": "The time signature tells you how to count every bar."
     },
     {
      "t": "The highest note",
-     "why": "A rhythm on one line has no high or low notes."
+     "why": "When a rhythm is written on one line, there are no high or low notes."
     }
    ]
   },
@@ -8978,20 +8978,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "3",
-     "why": "One of the three signs is a rest, and it gets no tap."
+     "why": "One of the three signs is a rest, and you don’t tap on it."
     },
     {
      "t": "4",
-     "why": "That’s the number of beats, not of taps."
+     "why": "The bar has 4 beats, but you don’t tap on every beat."
     },
     {
      "t": "1",
-     "why": "There are two notes: a half note and a quarter note."
+     "why": "The bar has more than one note. There’s a half note and a quarter note."
     },
     {
      "t": "2",
      "ok": true,
-     "why": "A half note and a quarter note. The rest is silent."
+     "why": "You tap once for the half note and once for the quarter note. The rest is silent."
     }
    ]
   },
@@ -9004,11 +9004,11 @@ ICA.addUnit({
     {
      "t": "There’s less to learn",
      "ok": true,
-     "why": "You already know them when you get there."
+     "why": "When you get to bars 5 and 6, you already know them."
     },
     {
      "t": "You can leave them out",
-     "why": "They belong to the music. You still play them."
+     "why": "The bars are part of the music, so you still have to play them."
     },
     {
      "t": "You can play them faster",
@@ -9016,7 +9016,7 @@ ICA.addUnit({
     },
     {
      "t": "You don’t need to count them",
-     "why": "You count every bar, also the ones you know."
+     "why": "You have to count every bar, even the ones you know."
     }
    ]
   },
@@ -9028,20 +9028,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bar 1, many more times",
-     "why": "You already play it well."
+     "why": "You already play bar 1 well, so more practice there won’t help."
     },
     {
      "t": "Bars 5 to 8",
-     "why": "They don’t help with the place where you stumble."
+     "why": "Bars 5 to 8 won’t help you with the place where you stumble."
     },
     {
      "t": "Bar 2 into bar 3",
      "ok": true,
-     "why": "The weak spot is the seam, so practice across it."
+     "why": "You stumble where the two bars meet, so practice from one into the other."
     },
     {
      "t": "All of it, but faster",
-     "why": "More speed makes a weak spot weaker."
+     "why": "If you play faster, you’ll stumble there even more."
     }
    ]
   },
@@ -9053,20 +9053,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5 seconds",
-     "why": "That’s only 8 beats at this tempo. Each bar has 4."
+     "why": "In 5 seconds, you play only 8 beats at this tempo. But there are 8 bars with 4 beats each."
     },
     {
      "t": "32 seconds",
-     "why": "That would be right at 60 bpm, with one beat a second."
+     "why": "32 seconds would be right at 60 bpm, with one beat every second."
     },
     {
      "t": "3 minutes",
-     "why": "You divided 96 by 32. Divide the beats by the tempo."
+     "why": "You divided 96 by 32. Do it the other way around, and divide the beats by the tempo."
     },
     {
      "t": "20 seconds",
      "ok": true,
-     "why": "8 × 4 = 32 beats, and 32 ÷ 96 = ⅓ of a minute."
+     "why": "The rhythm has 8 × 4 = 32 beats, and 32 ÷ 96 = ⅓ of a minute. That’s 20 seconds."
     }
    ]
   }
@@ -9094,20 +9094,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The song at 140 bpm",
-     "why": "Its beats are half as long as the others."
+     "why": "The beats at 140 bpm are only half as long as the others."
     },
     {
      "t": "The song at 70 bpm",
      "ok": true,
-     "why": "Fewer beats in a minute means that each one lasts longer."
+     "why": "If there are fewer beats in a minute, each one lasts longer."
     },
     {
      "t": "Both are the same",
-     "why": "Twice the number means half the length."
+     "why": "One song has twice as many beats in a minute, so its beats are half as long."
     },
     {
      "t": "Only the louder one",
-     "why": "Loudness doesn’t change the length of a beat."
+     "why": "A beat lasts just as long whether the music is loud or soft."
     }
    ]
   },
@@ -9119,11 +9119,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "80",
-     "why": "That’s for a whole minute."
+     "why": "80 beats pass in a whole minute, but 45 seconds is less than that."
     },
     {
      "t": "45",
-     "why": "That would be 60 bpm, one beat a second."
+     "why": "45 beats would be right at 60 bpm, with one beat every second."
     },
     {
      "t": "60",
@@ -9144,20 +9144,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A filled oval with a stem",
-     "why": "That’s a quarter note."
+     "why": "A filled oval with a stem is a quarter note."
     },
     {
      "t": "A hollow oval on its own",
-     "why": "That’s a whole note."
+     "why": "A hollow oval on its own is a whole note."
     },
     {
      "t": "A filled oval with a flag",
-     "why": "That’s an eighth note."
+     "why": "A filled oval with a flag is an eighth note."
     },
     {
      "t": "A hollow oval with a stem",
      "ok": true,
-     "why": "It lasts two quarter-note beats."
+     "why": "A half note looks like this, and it lasts two quarter-note beats."
     }
    ]
   },
@@ -9172,7 +9172,7 @@ ICA.addUnit({
     {
      "t": "7",
      "ok": true,
-     "why": "2 + 1 + 4 = 7."
+     "why": "The notes last 2, 1 and 4 beats, so 2 + 1 + 4 = 7."
     },
     {
      "t": "5",
@@ -9180,11 +9180,11 @@ ICA.addUnit({
     },
     {
      "t": "6",
-     "why": "Check the first note: hollow, with a stem, is 2 beats."
+     "why": "Look at the first note again. It’s hollow and has a stem, so it lasts 2 beats."
     },
     {
      "t": "3",
-     "why": "That’s the number of notes, not of beats."
+     "why": "You counted the notes, but you need to count the beats."
     }
    ]
   },
@@ -9196,20 +9196,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Half rest",
-     "why": "Its block is on top of the line, and it lasts two beats."
+     "why": "The block of the half rest is on top of the line, and it lasts two beats."
     },
     {
      "t": "Quarter rest",
-     "why": "It’s a tall, curly sign, and it lasts one beat."
+     "why": "The quarter rest is a tall, curly sign, and it lasts one beat."
     },
     {
      "t": "Whole rest",
      "ok": true,
-     "why": "It’s the block that hangs below the line."
+     "why": "The whole rest is the block that hangs below the line."
     },
     {
      "t": "Eighth rest",
-     "why": "It looks like a small 7, and it lasts half a beat."
+     "why": "The eighth rest looks like a small 7, and it lasts half a beat."
     }
    ]
   },
@@ -9303,19 +9303,19 @@ ICA.addUnit({
     {
      "t": "Bar 1",
      "ok": true,
-     "why": "Clap, silence, clap, clap: the rest is on beat 2."
+     "why": "You hear a clap, a silence and then two more claps, so the rest is on beat 2."
     },
     {
      "t": "Bar 2",
-     "why": "Here the silence is on beat 3. You hear a clap there."
+     "why": "In Bar 2, the silence is on beat 3, but you hear a clap there."
     },
     {
      "t": "Bar 3",
-     "why": "Bar 3 starts with silence. You hear a clap on beat 1."
+     "why": "Bar 3 starts with silence, but you hear a clap on beat 1."
     },
     {
      "t": "Bar 4",
-     "why": "Bar 4 has no rest at all."
+     "why": "Bar 4 has no rest at all, but you hear a silence."
     }
    ]
   },
@@ -9328,19 +9328,19 @@ ICA.addUnit({
     {
      "t": "1 and 2, 3, 4 and",
      "ok": true,
-     "why": "The pairs of eighths are on beats 1 and 4."
+     "why": "The bar starts and ends with a pair of eighth notes, so they’re on beats 1 and 4."
     },
     {
      "t": "1, 2 and 3 and 4",
-     "why": "That puts the pairs on beats 2 and 3."
+     "why": "If you count like this, the pairs are on beats 2 and 3."
     },
     {
      "t": "1 and 2 and 3, 4",
-     "why": "That has pairs on beats 1 and 2."
+     "why": "If you count like this, the pairs are on beats 1 and 2."
     },
     {
      "t": "1, 2, 3, 4 and 5 and",
-     "why": "A bar of four has no beat 5."
+     "why": "A bar of four beats has no beat 5."
     }
    ]
   },
@@ -9441,20 +9441,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bar 1",
-     "why": "Bar 1 has a quick pair only on beat 1. You hear quick notes on two beats."
+     "why": "Bar 1 has a quick pair only on beat 1, but you hear quick notes on two beats."
     },
     {
      "t": "Bar 2",
      "ok": true,
-     "why": "Clap, quick-quick, quick-quick, clap: the eighths are on beats 2 and 3."
+     "why": "You hear a clap, two quick pairs and a clap, so the eighth notes are on beats 2 and 3."
     },
     {
      "t": "Bar 3",
-     "why": "Bar 3 starts with quick notes. You hear a plain clap first."
+     "why": "Bar 3 starts with quick notes, but you hear a plain clap first."
     },
     {
      "t": "Bar 4",
-     "why": "In Bar 4, the quick notes are on beats 3 and 4. You hear them sooner."
+     "why": "In Bar 4, the quick notes are on beats 3 and 4, but you hear them sooner."
     }
    ]
   },
@@ -9466,20 +9466,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "There are four beats in a bar",
-     "why": "The top number says how many: three."
+     "why": "The top number tells you how many beats there are, and here it’s three."
     },
     {
      "t": "Play it four times",
-     "why": "Repeats have their own signs."
+     "why": "When you should repeat something, you see a repeat sign."
     },
     {
      "t": "There are four bars",
-     "why": "You count the bars on the page."
+     "why": "To find out how many bars there are, you count them on the page."
     },
     {
      "t": "A quarter note is one beat",
      "ok": true,
-     "why": "Four quarter notes make a whole note."
+     "why": "The 4 stands for a quarter note, because four quarter notes make a whole note."
     }
    ]
   },
@@ -9492,19 +9492,19 @@ ICA.addUnit({
     {
      "t": "Two eighth notes",
      "ok": true,
-     "why": "2 + ½ + ½ = 3."
+     "why": "The half note lasts 2 beats and each eighth note lasts ½, so 2 + ½ + ½ = 3."
     },
     {
      "t": "Another half note",
-     "why": "2 + 2 = 4, one beat too many."
+     "why": "Two half notes last 2 + 2 = 4 beats, and that’s one too many."
     },
     {
      "t": "Two quarter notes",
-     "why": "2 + 1 + 1 = 4, one beat too many."
+     "why": "The bar would have 2 + 1 + 1 = 4 beats, and that’s one too many."
     },
     {
      "t": "One eighth note, and that’s all",
-     "why": "2 + ½ = 2½. The bar isn’t full."
+     "why": "The bar would have only 2 + ½ = 2½ beats, so it isn’t full."
     }
    ]
   },
@@ -9516,20 +9516,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A half note and a quarter note, without a tie",
-     "why": "That’s 3 beats too, but in two sounds."
+     "why": "These last 3 beats too, but you hear two sounds."
     },
     {
      "t": "A half note tied to a quarter note",
      "ok": true,
-     "why": "2 + 1 = 3 beats in one sound."
+     "why": "The tie makes one sound of 2 + 1 = 3 beats, and a dotted half note lasts just as long."
     },
     {
      "t": "A half note tied to a half note",
-     "why": "That’s 4 beats."
+     "why": "Two half notes last 4 beats together, and that’s too long."
     },
     {
      "t": "A half note tied to an eighth note",
-     "why": "That’s only 2½ beats."
+     "why": "The two notes last only 2½ beats together, and that’s too short."
     }
    ]
   },
@@ -9541,20 +9541,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start again from bar 1, every time",
-     "why": "You’d practice bars 1 to 6 most, and bar 7 least."
+     "why": "You’d practice bars 1 to 6 the most, and bar 7 the least."
     },
     {
      "t": "Play it all at a faster tempo",
-     "why": "A hard place gets harder at speed."
+     "why": "A hard place gets even harder when you play it faster."
     },
     {
      "t": "Tap bar 7 alone, slowly",
      "ok": true,
-     "why": "Fix the small piece. Then join it to its neighbors."
+     "why": "First get bar 7 right on its own. Then join it to the bars before and after it."
     },
     {
      "t": "Leave bar 7 out from now on",
-     "why": "You’d miss the chance to learn it, and the beat would jump."
+     "why": "You’d never learn bar 7, and the beat would jump."
     }
    ]
   }

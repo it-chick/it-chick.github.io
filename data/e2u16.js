@@ -84,41 +84,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l1-x1", after:0, type:"mcq", q:"Hiroshi repairs bicycles and wants fresh fish. The fisher, Sione, has a working bicycle and wants his roof fixed. Why is barter hard here?", options:[
-      {t:"There is no double coincidence of wants: Sione doesn’t want what Hiroshi offers.", ok:true, why:"Right. Hiroshi offers bicycle repairs, but Sione wants roof repairs. A direct swap fails, so Hiroshi must find a chain of trades. Money would let him sell repairs to anyone and pay Sione in money."},
+      {t:"There is no double coincidence of wants: Sione doesn’t want what Hiroshi offers.", ok:true, why:"Hiroshi offers bicycle repairs, but Sione wants roof repairs, so they can’t swap directly. Hiroshi would have to find a chain of trades. With money, he could sell repairs to anyone and pay Sione in money."},
       {t:"Fish is not valuable enough to be traded.", why:"Fish is valuable to Hiroshi. The problem is that the two people don’t want each other’s goods."},
-      {t:"Barter is against the law in most places.", why:"Barter is legal almost everywhere. The difficulty is practical: matching what each side wants."},
-      {t:"Sione has no unit of account, so he can’t put any price on the fish he catches.", why:"A missing unit of account makes comparing values harder. But the main problem here is that Sione doesn’t want bicycle repairs at all."}
+      {t:"Barter is against the law in most places.", why:"Barter is legal almost everywhere. It’s hard for a practical reason: both sides have to want what the other one offers."},
+      {t:"Sione has no unit of account, so he can’t put any price on the fish he catches.", why:"Without a unit of account, it’s harder to compare values. But the main problem here is that Sione doesn’t want bicycle repairs at all."}
     ]},
     {id:"e2u16-l1-x2", after:1, type:"sort", q:"Which function of money does each example show most clearly?", buckets:["Medium of exchange","Unit of account","Store of value"], items:[
-      {t:"Fatima pays 1,500 naira for a taxi ride.", b:0, why:"She uses money to pay for a service: a medium of exchange."},
-      {t:"A menu lists every dish in euros.", b:1, why:"Stating prices in one unit lets people compare them: a unit of account."},
-      {t:"Dmitri keeps part of his wages to pay for a course next year.", b:2, why:"He holds money now to spend later: a store of value."},
-      {t:"A company reports its yearly sales in rupees.", b:1, why:"Money is used to measure and compare values, even though nothing is being paid."},
-      {t:"Hana sends 3,000 yen to a friend to pay back a lunch.", b:0, why:"She settles a debt with money: a medium of exchange."},
-      {t:"A grandmother puts aside banknotes for a grandchild’s wedding.", b:2, why:"The money carries buying power into the future: a store of value."}
+      {t:"Fatima pays 1,500 naira for a taxi ride.", b:0, why:"Fatima uses money to pay for a service, so it’s a medium of exchange."},
+      {t:"A menu lists every dish in euros.", b:1, why:"All the prices are in one unit, so people can compare them. Money is a unit of account here."},
+      {t:"Dmitri keeps part of his wages to pay for a course next year.", b:2, why:"Dmitri holds money now so that he can spend it later. It’s a store of value."},
+      {t:"A company reports its yearly sales in rupees.", b:1, why:"The company uses money to measure and compare values, even though nobody is paying anything. Money is a unit of account here."},
+      {t:"Hana sends 3,000 yen to a friend to pay back a lunch.", b:0, why:"Hana settles a debt with money, so it’s a medium of exchange."},
+      {t:"A grandmother puts aside banknotes for a grandchild’s wedding.", b:2, why:"The grandmother keeps buying power for the future, so the money is a store of value."}
     ]},
-    {id:"e2u16-l1-x3", after:1, type:"number", q:"A village market without money trades 10 different goods. Every pair of goods needs its own exchange rate. How many exchange rates are there?", answer:45, tol:0, unit:"exchange rates", why:"Each good pairs with every other good once: n × (n − 1) ÷ 2 = 10 × 9 ÷ 2 = **45**. With money, the market needs only 10 prices, one per good.", wrongs:[
-      {v:90, tol:0, why:"90 is 10 × 9, which counts each pair twice (bread–fish and fish–bread). Divide by 2."},
-      {v:10, tol:0, why:"10 is the number of prices **with** money. Without money, each pair of goods needs its own rate."},
-      {v:100, tol:0, why:"100 is 10 × 10. It counts each good paired with itself and each pair twice."}
+    {id:"e2u16-l1-x3", after:1, type:"number", q:"A village market without money trades 10 different goods. Every pair of goods needs its own exchange rate. How many exchange rates are there?", answer:45, tol:0, unit:"exchange rates", why:"Each good pairs with every other good once: n × (n − 1) ÷ 2 = 10 × 9 ÷ 2 = **45**. With money, the market needs only 10 prices, one for each good.", wrongs:[
+      {v:90, tol:0, why:"You multiplied 10 × 9, but that counts each pair twice (bread–fish and fish–bread). Divide by 2."},
+      {v:10, tol:0, why:"The market would need 10 prices **with** money. Without money, each pair of goods needs its own rate."},
+      {v:100, tol:0, why:"You multiplied 10 × 10. That pairs each good with itself, and it counts each pair twice."}
     ], hint2:"Number of goods × (number of goods − 1) ÷ 2."},
-    {id:"e2u16-l1-x4", after:2, type:"number", q:"Kwame keeps 50,000 naira in cash for one year. Over that year, prices rise by 20%. In last year’s prices, how much can his 50,000 naira buy now? Round to the nearest naira.", answer:41667, tol:1, unit:"naira", why:"Divide by 1 plus the inflation rate: 50,000 ÷ 1.20 = **41,667 naira** (rounded). The notes still say 50,000, but they buy what 41,667 bought a year ago.", wrongs:[
-      {v:40000, tol:1, why:"40,000 is 50,000 minus 20% of 50,000. That subtracts the price rise from the money. Prices went up by 20%, so divide by 1.20 instead."},
-      {v:60000, tol:1, why:"60,000 is what the same basket now costs (50,000 × 1.20). The question asks what his 50,000 can buy in last year’s prices."},
-      {v:50000, tol:1, why:"The number of naira hasn’t changed, but each naira buys less. Divide by 1.20 to find the buying power."}
+    {id:"e2u16-l1-x4", after:2, type:"number", q:"Kwame keeps 50,000 naira in cash for one year. Over that year, prices rise by 20%. In last year’s prices, how much can his 50,000 naira buy now? Round to the nearest naira.", answer:41667, tol:1, unit:"naira", why:"Divide by 1 plus the inflation rate: 50,000 ÷ 1.20 = **41,667 naira** (rounded). The notes still say 50,000, but they only buy what 41,667 bought a year ago.", wrongs:[
+      {v:40000, tol:1, why:"You took 20% off the money: 50,000 − 10,000. But prices went up by 20%, so divide by 1.20 instead."},
+      {v:60000, tol:1, why:"You found what the same basket costs now (50,000 × 1.20). The question asks what Kwame’s 50,000 can buy in last year’s prices."},
+      {v:50000, tol:1, why:"Kwame still has the same number of naira, but each one buys less. Divide by 1.20 to find the buying power."}
     ], hint2:"Amount ÷ (1 + inflation rate as a decimal)."},
     {id:"e2u16-l1-x5", after:3, type:"match", q:"Match each kind of money to the example.", pairs:[
-      ["Commodity money","Silver coins valued for the metal in them","The coin’s value comes from the commodity itself."],
-      ["Representative money","A paper note that a bank promises to swap for a fixed weight of gold","The paper represents a claim on a commodity."],
-      ["Fiat money","Today’s euro banknotes","They can’t be swapped for gold; law and trust give them value."],
-      ["Bank deposit money","The balance in a checking account, spent with a card","Most money today is this kind of bank balance."],
-      ["Central bank digital currency","The Bahamas’ Sand Dollar","Digital money issued directly by a central bank."]
+      ["Commodity money","Silver coins valued for the metal in them","The coins are valuable because of the silver in them. The value comes from the commodity itself."],
+      ["Representative money","A paper note that a bank promises to swap for a fixed weight of gold","The paper note represents a claim on a commodity, which is gold in this example."],
+      ["Fiat money","Today’s euro banknotes","You can’t swap euro banknotes for gold. They have value because of the law and because people trust them."],
+      ["Bank deposit money","The balance in a checking account, spent with a card","Most money today is a bank balance like this one."],
+      ["Central bank digital currency","The Bahamas’ Sand Dollar","The Sand Dollar is digital money that a central bank issues directly."]
     ]},
     {id:"e2u16-l1-x6", after:4, type:"mcq", q:"Which statement about crypto-assets matches this lesson?", options:[
-      {t:"Their prices have often swung widely, so they are a poor unit of account in most places.", ok:true, why:"Correct. Large and fast price changes make it hard to state other prices in them, and few prices are stated that way."},
-      {t:"They are issued by central banks, like the eNaira.", why:"The eNaira is a central bank digital currency. Crypto-assets such as bitcoin are not issued by any central bank."},
-      {t:"Economists agree that they will replace national currencies.", why:"There is no such agreement. Supporters and critics disagree sharply, and rules differ between countries."},
-      {t:"A stablecoin can never lose value, because it is linked to the US dollar by the firm that issues it.", why:"A stablecoin is only as safe as the reserves and rules behind it. If the reserves are weak, it can lose its link."}
+      {t:"Their prices have often swung widely, so they are a poor unit of account in most places.", ok:true, why:"When prices change a lot and fast, it’s hard to state other prices in crypto-assets, and few people do it."},
+      {t:"They are issued by central banks, like the eNaira.", why:"The eNaira is a central bank digital currency. No central bank issues crypto-assets such as bitcoin."},
+      {t:"Economists agree that they will replace national currencies.", why:"Economists don’t agree on this. Supporters and critics disagree sharply, and rules differ between countries."},
+      {t:"A stablecoin can never lose value, because it is linked to the US dollar by the firm that issues it.", why:"A stablecoin is only as safe as the reserves and rules behind it. If the reserves are weak, it can lose its link to the dollar."}
     ]},
     {id:"e2u16-l1-x7", after:4, type:"explain", q:"A banknote costs very little to print. Explain why people still accept fiat money as payment, and what can make it stop working as money.", size:"3–4 sentences", model:"Fiat money has value because people trust it. They expect others to accept it, the government to take it for taxes, and the central bank to keep its value fairly stable. Its value doesn’t come from gold or from the paper. If trust collapses, for example in hyperinflation, the money no longer keeps its value. People then stop using it to save, to state prices and finally to pay, and they switch to a foreign currency or to goods.", points:["Says fiat money’s value rests on trust and acceptance, not on gold or paper", "Mentions the role of the government or central bank", "Explains that losing value (inflation or hyperinflation) breaks trust", "Links this to money failing at its functions"]}
    ],
@@ -201,41 +201,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l2-x1", after:1, type:"mcq", q:"On a bank’s balance sheet, where does a customer’s deposit appear?", options:[
-      {t:"As a liability of the bank", ok:true, why:"Correct. The bank owes the deposit to the customer, so for the bank it is a debt. For the customer, it is an asset."},
-      {t:"As an asset of the bank", why:"The deposit belongs to the customer. The bank owes it, so it is a liability for the bank."},
-      {t:"As part of the bank’s capital", why:"Capital is the owners’ stake: assets minus liabilities. Deposits are owed to customers."},
-      {t:"As reserves at the central bank", why:"Reserves are an asset the bank holds at the central bank. Customers’ deposits are on the other side."}
+      {t:"As a liability of the bank", ok:true, why:"The bank owes the deposit to the customer, so it’s a debt for the bank. For the customer, it’s an asset."},
+      {t:"As an asset of the bank", why:"The deposit belongs to the customer. The bank owes it, so it’s a liability for the bank."},
+      {t:"As part of the bank’s capital", why:"Capital is the owners’ stake: assets minus liabilities. The bank owes deposits to its customers."},
+      {t:"As reserves at the central bank", why:"Reserves are an asset that the bank holds at the central bank. Customers’ deposits are on the other side of the balance sheet."}
     ]},
     {id:"e2u16-l2-x2", after:2, type:"number", q:"A bank has customer deposits of 2,000,000 rupees. It then lends 300,000 rupees to Priya’s shop and credits her account. No other change happens. What are the bank’s total deposits now?", answer:2300000, tol:0, unit:"rupees", why:"The loan creates a new deposit of the same size: 2,000,000 + 300,000 = **2,300,000 rupees**. No other customer’s balance falls.", wrongs:[
-      {v:2000000, tol:0, why:"That assumes the loan was taken from other deposits. In fact the bank wrote a new deposit for Priya, so total deposits rose."},
-      {v:1700000, tol:0, why:"That subtracts the loan from deposits, as if savers lost money. A loan adds a deposit; it doesn’t remove one."},
-      {v:300000, tol:0, why:"300,000 is only the new deposit. Add it to the deposits that were already there."}
+      {v:2000000, tol:0, why:"You treated the loan as if it came from other deposits. The bank wrote a new deposit for Priya, so total deposits rose."},
+      {v:1700000, tol:0, why:"You subtracted the loan from the deposits, as if savers lost money. But a loan adds a deposit and doesn’t remove one."},
+      {v:300000, tol:0, why:"You only counted the new deposit. Add it to the deposits that were already there."}
     ], hint2:"A new loan adds the same amount to the borrower’s deposit."},
     {id:"e2u16-l2-x3", after:2, type:"sort", q:"Does each event create money, destroy money, or neither? (Money here means bank deposits plus notes and coins held by the public.)", buckets:["Creates money","Destroys money","Neither"], items:[
-      {t:"A bank gives Lucía a new car loan and credits her account.", b:0, why:"The loan creates a new deposit."},
-      {t:"Kenji repays the last 50,000 yen of his loan.", b:1, why:"Repayment removes the deposit and the loan together."},
-      {t:"Fatima pays her landlord by bank transfer.", b:2, why:"The deposit moves from Fatima to the landlord. The total stays the same."},
-      {t:"Dmitri takes 200 euros in cash from a cash machine.", b:2, why:"His deposit falls and his cash rises by the same amount. The form of money changes, not the total."},
-      {t:"A bank approves a business loan and credits the firm’s account.", b:0, why:"Like any new loan, it creates a deposit."},
-      {t:"A company pays back an overdraft in full.", b:1, why:"Paying back borrowing removes money, just like repaying a loan."}
+      {t:"A bank gives Lucía a new car loan and credits her account.", b:0, why:"The bank writes a new deposit into Lucía’s account when it makes the loan."},
+      {t:"Kenji repays the last 50,000 yen of his loan.", b:1, why:"When Kenji repays, the deposit and the loan disappear together."},
+      {t:"Fatima pays her landlord by bank transfer.", b:2, why:"The deposit moves from Fatima to the landlord, so the total stays the same."},
+      {t:"Dmitri takes 200 euros in cash from a cash machine.", b:2, why:"Dmitri’s deposit falls, and his cash rises by the same amount. His money has a different form now, but the total is the same."},
+      {t:"A bank approves a business loan and credits the firm’s account.", b:0, why:"A business loan works like any other new loan: it creates a deposit."},
+      {t:"A company pays back an overdraft in full.", b:1, why:"An overdraft is borrowed money. When the company pays it back, money disappears, just as it does when a loan is repaid."}
     ]},
-    {id:"e2u16-l2-x4", after:3, type:"number", q:"In the textbook money multiplier model, banks must keep 20% of deposits as reserves. What is the money multiplier?", answer:5, tol:0, unit:"", why:"Multiplier = 1 ÷ reserve requirement = 1 ÷ 0.20 = **5**. Remember that this is a simplified classroom model: the Bank of England’s 2014 article said lending decisions usually come first.", wrongs:[
-      {v:20, tol:0, why:"20 is the reserve requirement in percent. The multiplier is 1 divided by the requirement as a decimal: 1 ÷ 0.20."},
-      {v:0.2, tol:0, why:"0.2 is the requirement itself. The multiplier is its inverse: 1 ÷ 0.2 = 5."},
-      {v:80, tol:0, why:"80% is the share that the model says banks lend out. The multiplier is 1 ÷ 0.20."}
+    {id:"e2u16-l2-x4", after:3, type:"number", q:"In the textbook money multiplier model, banks must keep 20% of deposits as reserves. What is the money multiplier?", answer:5, tol:0, unit:"", why:"Divide 1 by the reserve requirement: 1 ÷ 0.20 = **5**. Remember that this is a simplified classroom model. The Bank of England’s 2014 article said that lending decisions usually come first.", wrongs:[
+      {v:20, tol:0, why:"You gave the reserve requirement in percent. For the multiplier, write it as a decimal and divide: 1 ÷ 0.20."},
+      {v:0.2, tol:0, why:"You gave the requirement itself. The multiplier is its inverse: 1 ÷ 0.2 = 5."},
+      {v:80, tol:0, why:"In the model, banks lend out 80% of deposits. For the multiplier, divide 1 by the reserve requirement: 1 ÷ 0.20."}
     ], hint2:"1 ÷ (reserve requirement as a decimal)."},
     {id:"e2u16-l2-x5", after:3, type:"mcq", q:"According to the Bank of England’s 2014 article, what is the main problem with the textbook money multiplier story?", options:[
-      {t:"It gets the order wrong: banks usually decide on loans first, and the central bank supplies reserves at its chosen interest rate.", ok:true, why:"Right. In normal times the central bank sets a price (the interest rate), not a fixed amount of reserves."},
+      {t:"It gets the order wrong: banks usually decide on loans first, and the central bank supplies reserves at its chosen interest rate.", ok:true, why:"In normal times, the central bank sets a price (the interest rate), not a fixed amount of reserves."},
       {t:"It says banks create money, but in fact only central banks do.", why:"The 2014 article says the opposite: commercial banks create most money when they lend."},
       {t:"It ignores banknotes, which are most of the money supply.", why:"Banknotes and coins were only about 3% of broad money in the UK in 2014."},
-      {t:"Its arithmetic is wrong: the multiplier should be the reserve requirement times 10.", why:"The arithmetic (1 ÷ requirement) is correct inside the model. The problem is how well the model describes real banks."}
+      {t:"Its arithmetic is wrong: the multiplier should be the reserve requirement times 10.", why:"The arithmetic (1 ÷ requirement) is correct inside the model. The problem is that real banks don’t work quite like the model."}
     ]},
     {id:"e2u16-l2-x6", after:4, type:"match", q:"Match each limit on bank lending to the example.", pairs:[
-      ["Profit and competition","A rival bank offers small firms a lower rate, so Harbor Bank wins fewer customers","Banks must lend at a rate that is both profitable and competitive."],
-      ["Risk","Several farm loans go unpaid after a drought, reducing the bank’s capital","Expected losses make banks more careful."],
+      ["Profit and competition","A rival bank offers small firms a lower rate, so Harbor Bank wins fewer customers","A bank has to lend at a rate that makes a profit but is still competitive."],
+      ["Risk","Several farm loans go unpaid after a drought, reducing the bank’s capital","Banks get more careful when they expect losses."],
       ["Borrowers’ demand","Families delay buying homes because they worry about their jobs","A bank can’t lend if people don’t want to borrow."],
-      ["Rules","The regulator requires more capital for each loan","Capital rules limit lending compared with capital."],
-      ["Monetary policy","The central bank raises its interest rate, and loan rates rise","A higher policy rate makes borrowing more expensive across the economy."]
+      ["Rules","The regulator requires more capital for each loan","Capital rules limit how much a bank can lend compared with its capital."],
+      ["Monetary policy","The central bank raises its interest rate, and loan rates rise","When the policy rate is higher, borrowing gets more expensive across the economy."]
     ]},
     {id:"e2u16-l2-x7", after:4, type:"explain", q:"A friend says: “When I take a loan, the bank is lending me other people’s savings.” Explain to your friend what happens on the bank’s balance sheet, and why the bank still can’t lend without limit.", size:"3–5 sentences", model:"When the bank makes the loan, it adds the loan to its assets. It also adds the same amount to your account as a new deposit, which is a liability. No saver’s balance goes down, so new money has been created. When you repay, the loan and the deposit both shrink and that money disappears. The bank still faces limits. It must lend at a profit against competitors, and it bears the risk that borrowers don’t repay. It must meet capital and liquidity rules. And the central bank’s interest rate affects how much people want to borrow.", points:["Says the loan is added to assets and a new deposit to liabilities", "States that no one else’s savings are reduced, so money is created", "Mentions that repayment destroys money", "Names at least two limits on lending"]}
    ],
@@ -315,37 +315,37 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u16-l3-x1", after:1, type:"number", q:"Chidi borrows 40,000 naira at 6% simple interest a year for 4 years. How much interest does he pay in total?", answer:9600, tol:0, unit:"naira", why:"Interest = principal × rate × years = 40,000 × 0.06 × 4 = **9,600 naira**.", wrongs:[
-      {v:2400, tol:0, why:"2,400 is one year’s interest (40,000 × 0.06). Multiply by 4 years."},
-      {v:49600, tol:0, why:"49,600 is the total to repay (principal plus interest). The question asks for interest only."},
-      {v:960000, tol:0, why:"That uses 6 instead of 0.06. Turn the percentage into a decimal first."}
+    {id:"e2u16-l3-x1", after:1, type:"number", q:"Chidi borrows 40,000 naira at 6% simple interest a year for 4 years. How much interest does he pay in total?", answer:9600, tol:0, unit:"naira", why:"Multiply the principal by the rate and the years: 40,000 × 0.06 × 4 = **9,600 naira**.", wrongs:[
+      {v:2400, tol:0, why:"You found the interest for one year (40,000 × 0.06). Multiply it by 4 years."},
+      {v:49600, tol:0, why:"You found the total to repay (principal plus interest). The question asks only for the interest."},
+      {v:960000, tol:0, why:"You used 6 instead of 0.06. Turn the percentage into a decimal first."}
     ], hint2:"principal × rate (as a decimal) × years"},
-    {id:"e2u16-l3-x2", after:2, type:"number", q:"1,000 euros earns 7% a year, compounded once a year, for 10 years. What is the balance after 10 years? Round to the nearest euro.", answer:1967, tol:1, unit:"euros", why:"1,000 × 1.07¹⁰ = 1,000 × 1.967 = **1,967 euros** (rounded). The rule of 70 gives a quick check: at 7%, money doubles in about 70 ÷ 7 = 10 years.", wrongs:[
-      {v:1700, tol:1, why:"1,700 is the simple-interest result (1,000 + 70 × 10). With compounding, each year’s interest also earns interest."},
-      {v:700, tol:1, why:"700 is the simple interest only. The question asks for the balance with compound interest."},
-      {v:1070, tol:1, why:"1,070 is the balance after one year. Multiply by 1.07 ten times."}
+    {id:"e2u16-l3-x2", after:2, type:"number", q:"1,000 euros earns 7% a year, compounded once a year, for 10 years. What is the balance after 10 years? Round to the nearest euro.", answer:1967, tol:1, unit:"euros", why:"Multiply by 1.07 ten times: 1,000 × 1.07¹⁰ = 1,000 × 1.967 = **1,967 euros** (rounded). You can check it with the rule of 70: at 7%, money doubles in about 70 ÷ 7 = 10 years.", wrongs:[
+      {v:1700, tol:1, why:"You used simple interest (1,000 + 70 × 10). With compounding, each year’s interest also earns interest."},
+      {v:700, tol:1, why:"You found only the interest, and you used simple interest. The question asks for the balance with compound interest."},
+      {v:1070, tol:1, why:"You found the balance after one year. Multiply by 1.07 ten times."}
     ], hint2:"1,000 × 1.07 × 1.07 × … (10 times), or 1,000 × 1.07^10."},
     {id:"e2u16-l3-x3", after:2, type:"mcq", q:"Using the rule of 70, about how long does it take a balance to double at 5% a year, compounded?", options:[
-      {t:"About 14 years", ok:true, why:"Correct: 70 ÷ 5 = 14. The rule of 70 is a quick estimate for compound growth."},
-      {t:"About 20 years", why:"20 years is how long simple interest at 5% takes to add 100% (5 × 20 = 100). Compounding is faster."},
-      {t:"About 35 years", why:"35 years is the doubling time at 2% (70 ÷ 2)."},
-      {t:"About 5 years", why:"That would need a rate of about 14% (70 ÷ 5)."}
+      {t:"About 14 years", ok:true, why:"Divide 70 by the interest rate: 70 ÷ 5 = 14. The rule of 70 is a quick estimate for compound growth."},
+      {t:"About 20 years", why:"With simple interest at 5%, it takes 20 years to add 100% (5 × 20 = 100). Compounding is faster."},
+      {t:"About 35 years", why:"At 2%, it takes about 35 years to double (70 ÷ 2), but the rate here is 5%."},
+      {t:"About 5 years", why:"To double in 5 years, you’d need a rate of about 14% (70 ÷ 5)."}
     ]},
-    {id:"e2u16-l3-x4", after:3, type:"number", q:"A savings account pays a nominal rate of 10% a year. Inflation is 4%. What is the real interest rate, using the exact method? Give a percentage to one decimal place.", answer:5.8, tol:0.05, unit:"%", why:"(1 + nominal) ÷ (1 + inflation) − 1 = 1.10 ÷ 1.04 − 1 = 0.0577, so about **5.8%**. The quick method (10 − 4 = 6%) is close but slightly too high.", wrongs:[
-      {v:6, tol:0.05, why:"6% is the quick approximation (10 − 4). The exact method divides: 1.10 ÷ 1.04 − 1."},
-      {v:14, tol:0.05, why:"14% adds inflation to the nominal rate. Inflation reduces buying power, so subtract it (or divide)."},
-      {v:2.5, tol:0.05, why:"2.5 is 10 ÷ 4. The real rate compares growth factors: 1.10 ÷ 1.04."}
+    {id:"e2u16-l3-x4", after:3, type:"number", q:"A savings account pays a nominal rate of 10% a year. Inflation is 4%. What is the real interest rate, using the exact method? Give a percentage to one decimal place.", answer:5.8, tol:0.05, unit:"%", why:"(1 + nominal) ÷ (1 + inflation) − 1 = 1.10 ÷ 1.04 − 1 = 0.0577, so the real rate is about **5.8%**. The quick method (10 − 4 = 6%) is close but slightly too high.", wrongs:[
+      {v:6, tol:0.05, why:"You used the quick approximation (10 − 4). For the exact method, divide: 1.10 ÷ 1.04 − 1."},
+      {v:14, tol:0.05, why:"You added inflation to the nominal rate. Inflation reduces buying power, so subtract it (or divide)."},
+      {v:2.5, tol:0.05, why:"You divided 10 by 4. To find the real rate, compare the growth factors: 1.10 ÷ 1.04."}
     ], hint2:"1.10 ÷ 1.04, then subtract 1 and turn it into a percentage."},
     {id:"e2u16-l3-x5", after:3, type:"sort", q:"In each case, is the real interest rate positive or negative?", buckets:["Real rate positive","Real rate negative"], items:[
-      {t:"Nominal rate 5%, inflation 2%", b:0, why:"5 is higher than 2, so buying power grows: about +3%."},
-      {t:"Nominal rate 2%, inflation 6%", b:1, why:"Prices rise faster than the balance: about −4%."},
-      {t:"Nominal rate 0%, inflation 1%", b:1, why:"No interest, but prices rise: about −1%."},
-      {t:"Nominal rate 1%, prices fall by 1% (deflation)", b:0, why:"Falling prices add to buying power: about +2%."},
-      {t:"Nominal rate 12%, inflation 15%", b:1, why:"A high nominal rate can still be negative in real terms: about −3%."}
+      {t:"Nominal rate 5%, inflation 2%", b:0, why:"The interest rate is higher than inflation, so buying power grows by about 3%."},
+      {t:"Nominal rate 2%, inflation 6%", b:1, why:"Prices rise faster than the balance, so the real rate is about −4%."},
+      {t:"Nominal rate 0%, inflation 1%", b:1, why:"There’s no interest, but prices still rise, so the real rate is about −1%."},
+      {t:"Nominal rate 1%, prices fall by 1% (deflation)", b:0, why:"Falling prices add to buying power, so the real rate is about +2%."},
+      {t:"Nominal rate 12%, inflation 15%", b:1, why:"A nominal rate of 12% is high, but prices rise even faster. In real terms, the rate is about −3%."}
     ]},
     {id:"e2u16-l3-x6", after:4, type:"match", q:"Match each loan to the main reason it has a higher or lower rate than a one-year government loan.", pairs:[
       ["A small new business with no track record","Higher: greater risk of not being repaid","Lenders add a risk premium for borrowers who are more likely to default."],
-      ["A home loan backed by the house","Lower than an unsecured loan: collateral","If the borrower can’t pay, the lender can take the house, so the risk is lower."],
+      ["A home loan backed by the house","Lower than an unsecured loan: collateral","If the borrower can’t pay, the lender can take the house, so the loan is less risky."],
       ["A 30-year government loan","Often higher: a longer time for things to change","Over a longer period, inflation and other risks are harder to predict."],
       ["Any loan when people expect inflation to rise","Higher: lenders want to protect buying power","Lenders ask for a higher nominal rate when they expect higher inflation."]
     ]},
@@ -421,48 +421,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l4-x1", after:0, type:"sort", q:"Who usually does each job: the central bank or the government (finance ministry)?", buckets:["Central bank","Government"], items:[
-      {t:"Sets the key interest rate", b:0, why:"Monetary policy is the central bank’s job."},
-      {t:"Decides income tax rates", b:1, why:"Taxes are fiscal policy, decided by the government and parliament."},
-      {t:"Holds commercial banks’ reserves", b:0, why:"The central bank is the bank for banks."},
-      {t:"Decides how much to spend on schools", b:1, why:"Public spending is fiscal policy."},
+      {t:"Sets the key interest rate", b:0, why:"Setting interest rates is part of monetary policy, and the central bank is responsible for it."},
+      {t:"Decides income tax rates", b:1, why:"Taxes are part of fiscal policy, so the government and parliament decide them."},
+      {t:"Holds commercial banks’ reserves", b:0, why:"Commercial banks have their accounts at the central bank. It’s the bank for banks."},
+      {t:"Decides how much to spend on schools", b:1, why:"The government decides about public spending, which is part of fiscal policy."},
       {t:"Issues banknotes", b:0, why:"In most countries the central bank issues the notes."},
-      {t:"Lends to a sound bank during a panic", b:0, why:"This is the lender-of-last-resort role."}
+      {t:"Lends to a sound bank during a panic", b:0, why:"When it lends to a sound bank in a panic, the central bank is the lender of last resort."}
     ]},
     {id:"e2u16-l4-x2", after:1, type:"mcq", q:"During a sudden panic, a healthy bank can’t meet depositors’ withdrawals. Following Bagehot’s rule, what should the central bank do?", options:[
-      {t:"Lend freely to the bank against good collateral, at a high rate", ok:true, why:"Correct. This stops the panic spreading while protecting the central bank and discouraging banks from relying on help."},
-      {t:"Give the bank money with no need to repay it", why:"Bagehot’s rule is about lending, against collateral, not gifts."},
-      {t:"Refuse to lend, so that this bank and all the others learn to be more careful", why:"Refusing could let a healthy bank fail and spread panic to other banks."},
+      {t:"Lend freely to the bank against good collateral, at a high rate", ok:true, why:"The loan stops the panic from spreading. Good collateral protects the central bank, and the high rate discourages banks from relying on help."},
+      {t:"Give the bank money with no need to repay it", why:"Bagehot’s rule is about lending against collateral, not about giving money away."},
+      {t:"Refuse to lend, so that this bank and all the others learn to be more careful", why:"Without a loan, a healthy bank could fail, and the panic could spread to other banks."},
       {t:"Lend at a very low rate with no collateral", why:"Bagehot called for a high rate and good collateral, to limit moral hazard and protect the central bank."}
     ]},
     {id:"e2u16-l4-x3", after:2, type:"match", q:"Match each central bank to its target, as of December 2026.", pairs:[
-      ["US Federal Reserve","2%, measured by the PCE price index","The Fed uses personal consumption expenditures, not the CPI."],
-      ["Reserve Bank of India","4% CPI, with a band of 2% to 6%","India’s government renewed this target in 2026 to March 2031."],
-      ["Banco Central do Brasil","3% IPCA, with a band of 1.5% to 4.5%","This target has applied since January 2025."],
-      ["South African Reserve Bank","3% CPI, plus or minus 1 percentage point","South Africa moved from a 3–6% range to this point target in 2025."],
-      ["European Central Bank","2% HICP over the medium term, symmetric","Confirmed in the ECB’s 2025 strategy assessment."]
+      ["US Federal Reserve","2%, measured by the PCE price index","PCE stands for personal consumption expenditures. The Fed uses this index and not the CPI."],
+      ["Reserve Bank of India","4% CPI, with a band of 2% to 6%","In 2026, India’s government renewed this target until March 2031."],
+      ["Banco Central do Brasil","3% IPCA, with a band of 1.5% to 4.5%","Brazil has used this target since January 2025."],
+      ["South African Reserve Bank","3% CPI, plus or minus 1 percentage point","South Africa used to have a range of 3–6%. It moved to this point target in 2025."],
+      ["European Central Bank","2% HICP over the medium term, symmetric","The ECB confirmed this target in its 2025 strategy assessment."]
     ]},
-    {id:"e2u16-l4-x4", after:2, type:"number", q:"Brazil’s target is 3% with a tolerance band of plus or minus 1.5 percentage points. Suppose inflation is 5.1%. How many percentage points is it above the **top of the band**?", answer:0.6, tol:0.001, unit:"percentage points", why:"Top of the band = 3 + 1.5 = 4.5%. Then 5.1 − 4.5 = **0.6 percentage points**.", wrongs:[
-      {v:2.1, tol:0.001, why:"2.1 is the distance from the 3% target. The question asks about the top of the band, 4.5%."},
-      {v:3.6, tol:0.001, why:"3.6 is 5.1 − 1.5. The top of the band is 3 + 1.5 = 4.5."},
-      {v:1.5, tol:0.001, why:"1.5 is the width of the band on each side, not the distance above it."}
+    {id:"e2u16-l4-x4", after:2, type:"number", q:"Brazil’s target is 3% with a tolerance band of plus or minus 1.5 percentage points. Suppose inflation is 5.1%. How many percentage points is it above the **top of the band**?", answer:0.6, tol:0.001, unit:"percentage points", why:"First find the top of the band: 3 + 1.5 = 4.5%. Then subtract: 5.1 − 4.5 = **0.6 percentage points**.", wrongs:[
+      {v:2.1, tol:0.001, why:"You found the distance from the 3% target. The question asks about the top of the band, 4.5%."},
+      {v:3.6, tol:0.001, why:"You subtracted 1.5 from 5.1. First find the top of the band: 3 + 1.5 = 4.5."},
+      {v:1.5, tol:0.001, why:"The band is 1.5 points wide on each side of the target. The question asks how far inflation is above the band."}
     ], hint2:"First find the top of the band: target + 1.5."},
     {id:"e2u16-l4-x5", after:3, type:"mcq", q:"In the United Kingdom, the government sets the 2% inflation target and the Bank of England decides interest rates. What kind of independence is this?", options:[
-      {t:"Instrument independence", ok:true, why:"Correct. The goal comes from the government; the bank chooses the tools and settings to reach it."},
-      {t:"Goal independence, set out in law", why:"Goal independence would mean the bank chooses its own target. Here the government sets it."},
-      {t:"No independence", why:"The Bank sets interest rates without instructions from the government, so it is independent in how it acts."},
-      {t:"Fiscal independence", why:"That isn’t a standard term here. Fiscal policy (taxes and spending) stays with the government."}
+      {t:"Instrument independence", ok:true, why:"The government sets the goal, and the bank chooses the tools and settings to reach it."},
+      {t:"Goal independence, set out in law", why:"With goal independence, the bank would choose its own target, but here the government sets it."},
+      {t:"No independence", why:"The Bank sets interest rates without instructions from the government, so it’s independent in how it acts."},
+      {t:"Fiscal independence", why:"“Fiscal independence” isn’t a standard term here. The government is responsible for fiscal policy (taxes and spending)."}
     ]},
     {id:"e2u16-l4-x6", after:3, type:"spot", q:"Tap the claims in this news paragraph that the lesson shows are wrong or unsupported.", ask:"wrong or unsupported", parts:[
       "The central bank kept its policy rate the same this week. ",
-      {t:"Its job is to set the country’s income tax rates,", flag:true, why:"Taxes are set by the government and parliament (fiscal policy), not by the central bank."},
+      {t:"Its job is to set the country’s income tax rates,", flag:true, why:"The government and parliament set taxes (fiscal policy). The central bank doesn’t."},
       " and ",
-      {t:"its target is 2% inflation, as for every central bank in the world.", flag:true, why:"Targets differ. India’s is 4% and Brazil’s and South Africa’s are 3%, for example."},
+      {t:"its target is 2% inflation, as for every central bank in the world.", flag:true, why:"Targets differ from country to country. For example, India’s is 4%, and Brazil’s and South Africa’s are 3%."},
       " ",
-      {t:"The bank published the reasons for its decision", flag:false, why:"Publishing decisions and reasons is normal practice and part of accountability."},
+      {t:"The bank published the reasons for its decision", flag:false, why:"Central banks normally publish their decisions and reasons. It’s part of being accountable."},
       " and ",
-      {t:"its governor will explain them to parliament next month.", flag:false, why:"Reporting to parliament is a common form of accountability."},
+      {t:"its governor will explain them to parliament next month.", flag:false, why:"Many central banks report to parliament, and it’s a common form of accountability."},
       " ",
-      {t:"Studies prove that independence always causes lower inflation.", flag:true, why:"The evidence shows a correlation in rich countries, and critics question causation. “Prove” and “always” go too far."}
+      {t:"Studies prove that independence always causes lower inflation.", flag:true, why:"The evidence shows a correlation in rich countries, and critics question whether independence is the cause. “Prove” and “always” go too far."}
     ]},
     {id:"e2u16-l4-x7", after:3, type:"explain", q:"Explain why many countries make their central bank independent, and give one criticism of independence.", size:"3–5 sentences", model:"Before elections, governments may want lower interest rates to create a short boom. This leads to higher inflation later. Because people expect this, a government’s promise of low inflation is hard to believe; this is the time-inconsistency problem. An independent central bank with a clear target makes the promise more believable, and rich countries with more independent central banks have had lower inflation. A criticism is that unelected officials make decisions with large effects on jobs and wealth, so some argue they need more democratic control.", points:["Explains the temptation to use cheap money for short-term gains", "Names or describes the time-inconsistency problem or credibility", "Mentions the evidence linking independence to lower inflation", "Gives one criticism, such as democratic accountability or correlation versus causation"]}
    ],
@@ -544,41 +544,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l5-x1", after:0, type:"mcq", q:"A central bank buys 500 million euros of short-term government bonds from banks in the market. What happens to banks’ reserves?", options:[
-      {t:"They rise by about 500 million euros, because the central bank pays with new reserves", ok:true, why:"Correct. Buying bonds in an open market operation adds reserves to the banking system."},
-      {t:"They fall, because banks hand over money to the central bank", why:"The banks hand over bonds and receive reserves. Selling bonds to banks would reduce reserves."},
-      {t:"They don’t change, because government bonds and bank reserves are really the same thing", why:"Bonds and reserves are different assets. Only reserves can settle payments between banks."},
-      {t:"Banknotes in circulation rise by 500 million euros", why:"The central bank pays in reserves, not banknotes."}
+      {t:"They rise by about 500 million euros, because the central bank pays with new reserves", ok:true, why:"When a central bank buys bonds in an open market operation, it adds reserves to the banking system."},
+      {t:"They fall, because banks hand over money to the central bank", why:"The banks hand over bonds and receive reserves. Reserves would fall if the central bank sold bonds to the banks."},
+      {t:"They don’t change, because government bonds and bank reserves are really the same thing", why:"Bonds and reserves are different assets. Banks can only use reserves to settle payments between each other."},
+      {t:"Banknotes in circulation rise by 500 million euros", why:"The central bank pays in reserves, not in banknotes."}
     ]},
     {id:"e2u16-l5-x2", after:1, type:"order", q:"Put the steps in order, from a policy rate rise to its effect on inflation.", items:[
-      {t:"The central bank raises its policy rate.", why:"This starts the chain."},
-      {t:"Banks raise the rates on loans and deposits.", why:"Market rates follow the policy rate."},
-      {t:"Households and firms borrow and spend less.", why:"Higher borrowing costs and better returns on saving change decisions."},
-      {t:"Demand for goods, services and workers slows.", why:"Less spending means firms sell less and hire less."},
-      {t:"Inflation eases, after a lag.", why:"Firms raise prices more slowly when demand is weaker. This takes time."}
+      {t:"The central bank raises its policy rate.", why:"The policy rate is raised first, and everything else follows from it."},
+      {t:"Banks raise the rates on loans and deposits.", why:"The rates that customers pay and receive follow the policy rate."},
+      {t:"Households and firms borrow and spend less.", why:"Loans cost more and savings earn more, so people and firms change their decisions."},
+      {t:"Demand for goods, services and workers slows.", why:"When people spend less, firms sell less and hire fewer workers."},
+      {t:"Inflation eases, after a lag.", why:"When demand is weaker, firms raise their prices more slowly. This takes time."}
     ]},
-    {id:"e2u16-l5-x3", after:1, type:"number", q:"A shop owner, Tunde, has a 3,000,000-naira loan whose rate moves with the policy rate. The central bank raises its rate by 0.75 percentage points. How much extra interest does the loan cost per year?", answer:22500, tol:0, unit:"naira", why:"0.75 percentage points = 0.0075. 3,000,000 × 0.0075 = **22,500 naira** a year.", wrongs:[
-      {v:2250000, tol:0, why:"That multiplies by 0.75 instead of 0.0075. Divide the percentage by 100 first."},
-      {v:225000, tol:0, why:"That uses 0.075 (7.5%). 0.75 percentage points is 0.0075."},
-      {v:3022500, tol:0, why:"That is the loan plus the extra interest. The question asks only for the extra interest."}
+    {id:"e2u16-l5-x3", after:1, type:"number", q:"A shop owner, Tunde, has a 3,000,000-naira loan whose rate moves with the policy rate. The central bank raises its rate by 0.75 percentage points. How much extra interest does the loan cost per year?", answer:22500, tol:0, unit:"naira", why:"0.75 percentage points is 0.0075 as a decimal, so the extra interest is 3,000,000 × 0.0075 = **22,500 naira** a year.", wrongs:[
+      {v:2250000, tol:0, why:"You multiplied by 0.75 instead of 0.0075. Divide the percentage by 100 first."},
+      {v:225000, tol:0, why:"You multiplied by 0.075, which is 7.5%. As a decimal, 0.75 percentage points is 0.0075."},
+      {v:3022500, tol:0, why:"You found the loan plus the extra interest. The question asks only for the extra interest."}
     ], hint2:"Loan × 0.0075."},
     {id:"e2u16-l5-x4", after:2, type:"mcq", q:"Inflation is 6%. The policy rate is 5%. The central bank wants to cool demand. Which statement is accurate?", options:[
-      {t:"Policy is already tight, because 5% is a high rate", why:"In real terms the rate is about 5 − 6 = −1%, so money is still cheap."},
-      {t:"The real policy rate is about −1%, so the bank may need to raise its rate above 6% to make policy tight", ok:true, why:"Right. What matters most for spending is the real rate. A nominal rate above inflation gives a positive real rate."},
-      {t:"The bank should cut rates, because inflation is above the policy rate, so the policy is already too tight", why:"Cutting would make the real rate even more negative and add to demand."},
-      {t:"The real rate is +11%", why:"That adds the two. The real rate is nominal minus inflation: about −1%."}
+      {t:"Policy is already tight, because 5% is a high rate", why:"5% sounds high, but in real terms, the rate is about 5 − 6 = −1%, so money is still cheap."},
+      {t:"The real policy rate is about −1%, so the bank may need to raise its rate above 6% to make policy tight", ok:true, why:"The real rate matters most for spending. When the nominal rate is above inflation, the real rate is positive."},
+      {t:"The bank should cut rates, because inflation is above the policy rate, so the policy is already too tight", why:"If the bank cut its rate, the real rate would be even more negative and demand would grow."},
+      {t:"The real rate is +11%", why:"You added the two rates. The real rate is the nominal rate minus inflation, so it’s about −1%."}
     ]},
     {id:"e2u16-l5-x5", after:3, type:"match", q:"Match each tool to what it does.", pairs:[
-      ["Policy rate","Sets the price of overnight reserves, which other rates follow","This is the main tool in normal times."],
-      ["Open market operations","Buy or sell short-term bonds to adjust the amount of reserves","They keep reserves in line with the policy rate."],
-      ["Quantitative easing","Create reserves to buy large amounts of longer-term bonds","Used when the policy rate is near zero, to lower long-term rates."],
-      ["Forward guidance","Tell the public what the bank expects to do with rates in future","If believed, it moves long-term rates today."],
-      ["Quantitative tightening","Let bonds bought under QE mature without replacing them, or sell them","The reverse of QE."]
+      ["Policy rate","Sets the price of overnight reserves, which other rates follow","In normal times, the policy rate is the central bank’s main tool."],
+      ["Open market operations","Buy or sell short-term bonds to adjust the amount of reserves","With these operations, the central bank keeps reserves in line with the policy rate."],
+      ["Quantitative easing","Create reserves to buy large amounts of longer-term bonds","Central banks use QE to lower long-term rates when the policy rate is near zero."],
+      ["Forward guidance","Tell the public what the bank expects to do with rates in future","If people believe the central bank, long-term rates move today."],
+      ["Quantitative tightening","Let bonds bought under QE mature without replacing them, or sell them","Quantitative tightening is the reverse of QE."]
     ]},
     {id:"e2u16-l5-x6", after:3, type:"sort", q:"Sort these claims about QE into the arguments made by supporters and by critics.", buckets:["Supporters argue","Critics argue"], items:[
       {t:"It lowered long-term interest rates when the policy rate couldn’t go lower.", b:0, why:"Most studies find this effect, especially in the first programs."},
-      {t:"It helped prevent a deeper recession and deflation after 2008.", b:0, why:"This is the main case made for QE."},
-      {t:"It raised share and house prices, helping those who already own them.", b:1, why:"A common criticism about who gained."},
-      {t:"It blurred the line between monetary and fiscal policy.", b:1, why:"Buying large amounts of government bonds made some worry about independence."},
+      {t:"It helped prevent a deeper recession and deflation after 2008.", b:0, why:"Supporters use this as their main argument for QE."},
+      {t:"It raised share and house prices, helping those who already own them.", b:1, why:"Critics often point out that QE helped some people more than others."},
+      {t:"It blurred the line between monetary and fiscal policy.", b:1, why:"The central bank bought large amounts of government bonds, so some people worried about its independence."},
       {t:"It can leave central banks with losses when interest rates rise.", b:1, why:"Bonds bought at low rates lose value when rates rise."}
     ]},
     {id:"e2u16-l5-x7", after:3, type:"explain", q:"Explain why a central bank that wants to lower inflation in two years’ time raises its rate today, and name two channels through which the rate rise works.", size:"3–5 sentences", model:"A change in the policy rate takes a year or more to have its full effect on inflation. So the bank must act on its forecast, not on today’s inflation. A higher policy rate raises the rates banks charge on loans, so households and firms borrow and spend less. It can also lower asset prices and raise the value of the currency, which makes imports cheaper. If people believe the bank will succeed, they also expect lower inflation and ask for smaller wage and price rises. Together these slow demand, and inflation eases later.", points:["Mentions the lag between a rate change and its effect", "Says the bank acts on forecasts", "Names at least two channels, such as loan rates, asset prices, the exchange rate or expectations", "Links the channels to slower demand and lower inflation"]}
@@ -665,40 +665,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l6-x1", after:0, type:"sort", q:"Is each statement true of a bond or of a stock?", buckets:["Bond","Stock"], items:[
-      {t:"The holder has lent money to the issuer.", b:0, why:"A bond is a loan."},
-      {t:"The holder owns part of a company.", b:1, why:"A share is part ownership."},
-      {t:"Pays a fixed coupon each year.", b:0, why:"Bonds usually have fixed interest payments."},
-      {t:"May pay dividends if the company chooses.", b:1, why:"Dividends are paid to shareholders, and they are not guaranteed."},
-      {t:"Governments can issue it.", b:0, why:"Governments borrow with bonds; they don’t issue shares in themselves."},
-      {t:"Its holders are paid last if the company fails.", b:1, why:"Shareholders rank after lenders, including bondholders."}
+      {t:"The holder has lent money to the issuer.", b:0, why:"If you hold a bond, you’ve lent money to whoever issued it."},
+      {t:"The holder owns part of a company.", b:1, why:"If you have a share, you own part of the company."},
+      {t:"Pays a fixed coupon each year.", b:0, why:"Bonds usually pay a fixed amount of interest."},
+      {t:"May pay dividends if the company chooses.", b:1, why:"Companies pay dividends to shareholders, but they’re not guaranteed."},
+      {t:"Governments can issue it.", b:0, why:"Governments borrow with bonds. They don’t issue shares in themselves."},
+      {t:"Its holders are paid last if the company fails.", b:1, why:"If a company fails, lenders such as bondholders are paid before shareholders."}
     ]},
-    {id:"e2u16-l6-x2", after:1, type:"number", q:"A one-year bond will pay 104,000 euros in one year (face value plus coupon). The market interest rate is 6%. What is its price today? Round to the nearest euro.", answer:98113, tol:1, unit:"euros", why:"Price = future payment ÷ (1 + rate) = 104,000 ÷ 1.06 = **98,113 euros** (rounded).", wrongs:[
-      {v:97760, tol:1, why:"97,760 subtracts 6% of 104,000. Discounting divides by 1.06; it doesn’t subtract 6%."},
-      {v:100000, tol:1, why:"100,000 is the price only if the market rate is 4%. At 6%, divide 104,000 by 1.06."},
-      {v:110240, tol:1, why:"110,240 is 104,000 × 1.06. To find today’s price, divide instead of multiplying."}
+    {id:"e2u16-l6-x2", after:1, type:"number", q:"A one-year bond will pay 104,000 euros in one year (face value plus coupon). The market interest rate is 6%. What is its price today? Round to the nearest euro.", answer:98113, tol:1, unit:"euros", why:"Divide the future payment by 1 plus the rate: 104,000 ÷ 1.06 = **98,113 euros** (rounded).", wrongs:[
+      {v:97760, tol:1, why:"You subtracted 6% of 104,000. To discount a payment, divide it by 1.06 instead."},
+      {v:100000, tol:1, why:"The price would only be 100,000 if the market rate were 4%. At 6%, divide 104,000 by 1.06."},
+      {v:110240, tol:1, why:"You multiplied 104,000 by 1.06. To find today’s price, divide instead."}
     ], hint2:"104,000 ÷ 1.06."},
     {id:"e2u16-l6-x3", after:1, type:"mcq", q:"Kofi owns a ten-year government bond with a 3% coupon. New ten-year bonds now pay 5%. What happens to the price of Kofi’s bond if he wants to sell it?", options:[
-      {t:"It falls, because buyers can get 5% on new bonds", ok:true, why:"Correct. Buyers will pay less for a bond that pays only 3%, until its yield matches market rates."},
-      {t:"It rises, because rates are higher", why:"Higher market rates lower the prices of existing bonds."},
-      {t:"It stays the same, because the coupon of 3% is fixed until maturity", why:"The coupon is fixed, which is exactly why the price must adjust."},
-      {t:"He can’t sell it before maturity", why:"Government bonds are usually traded on the secondary market."}
+      {t:"It falls, because buyers can get 5% on new bonds", ok:true, why:"Kofi’s bond pays only 3%, so buyers will pay less for it, until its yield matches market rates."},
+      {t:"It rises, because rates are higher", why:"When market rates go up, the prices of existing bonds go down."},
+      {t:"It stays the same, because the coupon of 3% is fixed until maturity", why:"The coupon can’t change, so the price has to adjust."},
+      {t:"He can’t sell it before maturity", why:"Government bonds are usually traded on the secondary market, so Kofi can sell his before maturity."}
     ]},
-    {id:"e2u16-l6-x4", after:2, type:"number", q:"A company’s share trades at 800 rupees and it pays a dividend of 24 rupees per share. What is the dividend yield in percent?", answer:3, tol:0.01, unit:"%", why:"Dividend yield = dividend ÷ price = 24 ÷ 800 = 0.03 = **3%**.", wrongs:[
-      {v:33.3, tol:0.1, why:"33.3 is 800 ÷ 24. Divide the dividend by the price, not the other way round."},
-      {v:0.03, tol:0.001, why:"0.03 is the right decimal, but the question asks for a percentage: multiply by 100."},
+    {id:"e2u16-l6-x4", after:2, type:"number", q:"A company’s share trades at 800 rupees and it pays a dividend of 24 rupees per share. What is the dividend yield in percent?", answer:3, tol:0.01, unit:"%", why:"Divide the dividend by the price: 24 ÷ 800 = 0.03 = **3%**.", wrongs:[
+      {v:33.3, tol:0.1, why:"You divided 800 by 24. Divide the dividend by the price, not the other way round."},
+      {v:0.03, tol:0.001, why:"Your decimal is right, but the question asks for a percentage. Multiply 0.03 by 100."},
       {v:24, tol:0.01, why:"24 is the dividend in rupees. Divide it by the price to get the yield."}
     ], hint2:"Dividend ÷ price × 100."},
     {id:"e2u16-l6-x5", after:3, type:"match", q:"Match each piece of news to its most likely first effect on a company’s share price.", pairs:[
-      ["The company reports much higher profits than expected","Price tends to rise","Higher expected profits make the share worth more to buyers."],
-      ["The central bank raises interest rates sharply","Price tends to fall as future profits are discounted more","Higher rates make future profits worth less today, and bonds become more attractive."],
-      ["A war makes investors very unsure about the future","Price tends to fall as investors ask for a higher return for risk","More risk means buyers pay less today."],
-      ["Investors rush to buy shares because prices have been rising","Price may rise above what profits justify","This crowd behavior can create a bubble."]
+      ["The company reports much higher profits than expected","Price tends to rise","If buyers expect higher profits, the share is worth more to them."],
+      ["The central bank raises interest rates sharply","Price tends to fall as future profits are discounted more","With higher rates, future profits are worth less today, and bonds become more attractive."],
+      ["A war makes investors very unsure about the future","Price tends to fall as investors ask for a higher return for risk","Buyers pay less today when there’s more risk."],
+      ["Investors rush to buy shares because prices have been rising","Price may rise above what profits justify","When a crowd of investors behaves like this, a bubble can form."]
     ]},
     {id:"e2u16-l6-x6", after:3, type:"mcq", q:"Which statement fairly describes the debate between the two views of markets?", options:[
-      {t:"Efficient markets: prices quickly include public information. Behavioral: prices often move more than later profits justify. Both have strong evidence.", ok:true, why:"Correct. Fama and Shiller, who are linked with these views, shared the 2013 Nobel Memorial Prize."},
-      {t:"The efficient markets view has been proven wrong, so economists no longer use it.", why:"It is still widely used and tested. Neither view has defeated the other."},
-      {t:"Behavioral economists say prices never move.", why:"Behavioral economists argue prices move too much, not that they don’t move."},
-      {t:"Both views agree that bubbles are impossible.", why:"The behavioral view stresses that bubbles happen."}
+      {t:"Efficient markets: prices quickly include public information. Behavioral: prices often move more than later profits justify. Both have strong evidence.", ok:true, why:"Fama and Shiller, who are linked with these views, shared the 2013 Nobel Memorial Prize."},
+      {t:"The efficient markets view has been proven wrong, so economists no longer use it.", why:"Economists still use and test the efficient markets view a lot. Neither view has defeated the other."},
+      {t:"Behavioral economists say prices never move.", why:"Behavioral economists argue that prices move too much, not that they don’t move."},
+      {t:"Both views agree that bubbles are impossible.", why:"In the behavioral view, bubbles do happen."}
     ]},
     {id:"e2u16-l6-x7", after:3, type:"explain", q:"Explain to a friend why bond prices fall when market interest rates rise. Use a short example with numbers.", size:"3–4 sentences", prompt:"A bond pays a fixed amount…", model:"A bond pays a fixed amount in future, so its price today is that payment divided by one plus the market interest rate. For example, a bond paying 110,000 in one year is worth 100,000 today if rates are 10%. If rates rise to 12%, it is worth only about 98,214, because a buyer could earn more on new bonds. The payment didn’t change; the value today of that fixed payment fell.", points:["Says the bond’s payments are fixed", "Explains that the price is the future payment discounted by the market rate", "Gives a correct numerical example", "Concludes that higher rates mean lower prices because new bonds pay more"]}
    ],
@@ -777,47 +777,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l7-x1", after:0, type:"sort", q:"Is each bank facing mainly a liquidity problem or a solvency problem?", buckets:["Liquidity problem","Solvency problem"], items:[
-      {t:"A healthy bank faces a sudden rush of withdrawals and can’t sell its loans fast enough.", b:0, why:"It has enough value in total, but not enough cash today."},
-      {t:"Half of a bank’s loans will never be repaid, and its losses are bigger than its capital.", b:1, why:"Its assets are now worth less than what it owes."},
-      {t:"A bank needs cash for one week and has good bonds to offer as collateral.", b:0, why:"This is the classic case for central bank lending."},
-      {t:"A bank’s bond holdings lost so much value that its capital is used up.", b:1, why:"Capital gone means assets are worth less than liabilities."}
+      {t:"A healthy bank faces a sudden rush of withdrawals and can’t sell its loans fast enough.", b:0, why:"The bank has enough value in total, but it doesn’t have enough cash today."},
+      {t:"Half of a bank’s loans will never be repaid, and its losses are bigger than its capital.", b:1, why:"The bank’s assets are now worth less than what it owes."},
+      {t:"A bank needs cash for one week and has good bonds to offer as collateral.", b:0, why:"The bank has good collateral and only needs cash for a week. Central bank lending is made for cases like this one."},
+      {t:"A bank’s bond holdings lost so much value that its capital is used up.", b:1, why:"When the capital is gone, the bank’s assets are worth less than its liabilities."}
     ]},
     {id:"e2u16-l7-x2", after:1, type:"order", q:"Put these events of the global financial crisis in order.", items:[
       {t:"House prices rise fast and lenders give many risky mortgages.", why:"The boom came first, in the early 2000s."},
-      {t:"Mortgages are bundled into securities and sold worldwide.", why:"Packaging spread the risk to investors around the world."},
-      {t:"House prices fall and many borrowers stop paying.", why:"From 2006–07, falling prices exposed the weak loans."},
-      {t:"Depositors queue outside Northern Rock in the UK.", why:"This run happened in September 2007."},
-      {t:"Lehman Brothers files for bankruptcy.", why:"15 September 2008: the peak of the panic."},
-      {t:"World output and trade fall sharply.", why:"The recession of 2008–09 followed the panic."}
+      {t:"Mortgages are bundled into securities and sold worldwide.", why:"When the mortgages were bundled and sold, the risk spread to investors around the world."},
+      {t:"House prices fall and many borrowers stop paying.", why:"From 2006–07, house prices fell, and people could see how weak the loans were."},
+      {t:"Depositors queue outside Northern Rock in the UK.", why:"The run on Northern Rock happened in September 2007."},
+      {t:"Lehman Brothers files for bankruptcy.", why:"Lehman Brothers filed for bankruptcy on 15 September 2008, at the peak of the panic."},
+      {t:"World output and trade fall sharply.", why:"After the panic came the recession of 2008–09."}
     ]},
     {id:"e2u16-l7-x3", after:2, type:"mcq", q:"Why does deposit insurance make bank runs less likely?", options:[
-      {t:"Insured depositors know they will get their money back up to the limit, so they have less reason to rush to withdraw", ok:true, why:"Correct. The run depends on fear of losing money; insurance removes that fear for most ordinary depositors."},
-      {t:"It forbids people to withdraw more than a set amount each day", why:"Deposit insurance doesn’t limit withdrawals. It protects deposits up to a limit if the bank fails."},
-      {t:"It guarantees that banks never make losses", why:"Banks can still make losses and fail. Insurance protects depositors, not the bank’s owners."},
+      {t:"Insured depositors know they will get their money back up to the limit, so they have less reason to rush to withdraw", ok:true, why:"Bank runs happen because people are afraid of losing their money. Insurance takes away that fear for most ordinary depositors."},
+      {t:"It forbids people to withdraw more than a set amount each day", why:"Deposit insurance doesn’t limit how much you can withdraw. It protects deposits up to a limit if the bank fails."},
+      {t:"It guarantees that banks never make losses", why:"Banks can still make losses and fail. The insurance protects depositors, not the bank’s owners."},
       {t:"It is paid for only by taxpayers, so banks are careful to avoid failing and costing the public money", why:"Banks usually pay for deposit insurance through fees."}
     ]},
     {id:"e2u16-l7-x4", after:2, type:"match", q:"Match each place to its deposit insurance limit, as of December 2026.", pairs:[
-      ["United States (FDIC)","250,000 dollars per depositor, per bank, per ownership category","The FDIC standard amount."],
-      ["European Union","100,000 euros per depositor, per bank","Set by EU rules for national schemes."],
-      ["United Kingdom (FSCS)","120,000 pounds per person, per bank","Raised from 85,000 on 1 December 2025."],
-      ["Japan (DICJ)","10 million yen of principal, plus interest","Payment-only accounts are protected in full."]
+      ["United States (FDIC)","250,000 dollars per depositor, per bank, per ownership category","This is the FDIC’s standard amount."],
+      ["European Union","100,000 euros per depositor, per bank","EU rules set this limit for the national schemes."],
+      ["United Kingdom (FSCS)","120,000 pounds per person, per bank","The UK raised its limit from 85,000 pounds on 1 December 2025."],
+      ["Japan (DICJ)","10 million yen of principal, plus interest","In Japan, accounts that are only used for payments are protected in full."]
     ]},
-    {id:"e2u16-l7-x5", after:3, type:"number", q:"Suppose a bank has risk-weighted assets of 550 million and common equity capital of 44 million. What is its capital ratio in percent?", answer:8, tol:0.01, unit:"%", why:"Capital ratio = capital ÷ risk-weighted assets = 44 ÷ 550 = 0.08 = **8%**. That is above the Basel III total of 7% for common equity.", wrongs:[
-      {v:12.5, tol:0.1, why:"12.5 is 550 ÷ 44. Divide capital by risk-weighted assets, not the other way round."},
-      {v:0.08, tol:0.001, why:"0.08 is right as a decimal. The question asks for a percentage: multiply by 100."},
-      {v:7, tol:0.01, why:"7% is the Basel III minimum with the buffer, not this bank’s ratio. Divide its capital by its risk-weighted assets: 44 ÷ 550."}
+    {id:"e2u16-l7-x5", after:3, type:"number", q:"Suppose a bank has risk-weighted assets of 550 million and common equity capital of 44 million. What is its capital ratio in percent?", answer:8, tol:0.01, unit:"%", why:"Divide the capital by the risk-weighted assets: 44 ÷ 550 = 0.08 = **8%**. This is above the Basel III total of 7% for common equity.", wrongs:[
+      {v:12.5, tol:0.1, why:"You divided 550 by 44. Divide the capital by the risk-weighted assets, not the other way round."},
+      {v:0.08, tol:0.001, why:"Your decimal is right, but the question asks for a percentage. Multiply 0.08 by 100."},
+      {v:7, tol:0.01, why:"7% is the Basel III minimum with the buffer. For this bank’s ratio, divide its capital by its risk-weighted assets: 44 ÷ 550."}
     ], hint2:"Capital ÷ risk-weighted assets × 100."},
     {id:"e2u16-l7-x6", after:3, type:"spot", q:"Tap the claims in this short opinion piece that the lesson shows are wrong or one-sided.", ask:"wrong or one-sided", parts:[
       "After 2008, regulators asked banks to hold more capital. ",
-      {t:"Capital means cash locked in the vault, so it can’t be lent.", flag:true, why:"Capital is the owners’ stake (assets minus liabilities), not vault cash."},
+      {t:"Capital means cash locked in the vault, so it can’t be lent.", flag:true, why:"Capital is the owners’ stake (assets minus liabilities), not cash in a vault."},
       " ",
-      {t:"Basel III asks for common equity of at least 4.5% of risk-weighted assets, plus a 2.5% buffer.", flag:false, why:"This matches the Basel III rule announced in 2010."},
+      {t:"Basel III asks for common equity of at least 4.5% of risk-weighted assets, plus a 2.5% buffer.", flag:false, why:"The numbers match the Basel III rule announced in 2010."},
       " ",
-      {t:"Everyone now agrees that the rules have no costs at all.", flag:true, why:"Critics argue higher capital makes loans dearer and shifts lending elsewhere. People still disagree about the right level."},
+      {t:"Everyone now agrees that the rules have no costs at all.", flag:true, why:"Critics argue that higher capital makes loans more expensive and shifts lending elsewhere. People still disagree about the right level."},
       " ",
-      {t:"Countries write the rules into their own laws, at different speeds.", flag:false, why:"Basel standards are agreed internationally but put into force by each country."},
+      {t:"Countries write the rules into their own laws, at different speeds.", flag:false, why:"Countries agree on the Basel standards together, but each one puts them into its own law."},
       " ",
-      {t:"With these rules, bank runs can never happen again.", flag:true, why:"Runs still happen, as Silicon Valley Bank showed in 2023. Rules reduce risks; they don’t remove them."}
+      {t:"With these rules, bank runs can never happen again.", flag:true, why:"Bank runs still happen, as Silicon Valley Bank showed in 2023. Rules make them less likely, but they don’t remove the risk."}
     ]},
     {id:"e2u16-l7-x7", after:3, type:"explain", q:"Explain why a bank run can bring down even a healthy bank, and how deposit insurance and the central bank try to stop this.", size:"3–5 sentences", model:"A bank holds long-term loans but owes deposits that people can withdraw at any time. If depositors fear others will withdraw first, it is safest for each of them to withdraw too, so fear alone can start a run. The bank then has to sell assets quickly at low prices, and a cash shortage can become real losses. Deposit insurance removes the fear for most depositors up to a limit, so they have less reason to run. The central bank can also lend to a sound bank against good collateral, so it can pay depositors without selling assets cheaply.", points:["Explains the mismatch between long-term loans and short-term deposits", "Explains why fear can be self-fulfilling", "Explains how deposit insurance reduces the reason to run", "Mentions the central bank as lender of last resort"]}
    ],
@@ -894,42 +894,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l8-x1", after:0, type:"sort", q:"Is each tax direct or indirect?", buckets:["Direct","Indirect"], items:[
-      {t:"Personal income tax", b:0, why:"The earner (or their employer on their behalf) pays tax on their own income."},
-      {t:"A value added tax on purchases", b:1, why:"Sellers collect it and add it to prices."},
+      {t:"Personal income tax", b:0, why:"The earner pays tax on their own income (or their employer pays it for them)."},
+      {t:"A value added tax on purchases", b:1, why:"Sellers collect VAT and add it to their prices."},
       {t:"A tax on company profits", b:0, why:"The company pays tax on its own profits."},
-      {t:"An excise tax on tobacco", b:1, why:"It is collected through the seller and built into the price."},
+      {t:"An excise tax on tobacco", b:1, why:"The seller collects the tax, and it’s built into the price."},
       {t:"A yearly tax on the value of a home", b:0, why:"The owner pays tax on their own property."},
-      {t:"An import tariff", b:1, why:"It is collected when goods enter the country and passed into prices."}
+      {t:"An import tariff", b:1, why:"A tariff is collected when goods enter the country, and it’s passed on in prices."}
     ]},
-    {id:"e2u16-l8-x2", after:1, type:"number", q:"Using the practice tax in this lesson (0% up to 10,000; 10% from 10,000 to 40,000; 30% above 40,000), how much tax does Kenji pay on 25,000 pesos?", answer:1500, tol:0, unit:"pesos", why:"First 10,000 at 0% = 0. The next 15,000 (from 10,000 to 25,000) at 10% = **1,500 pesos**. His average rate is 1,500 ÷ 25,000 = 6%.", wrongs:[
-      {v:2500, tol:0, why:"2,500 taxes all 25,000 at 10%. The first 10,000 is taxed at 0%."},
-      {v:7500, tol:0, why:"7,500 uses 30% on all income. Kenji’s income doesn’t reach the 30% bracket."},
-      {v:15000, tol:0, why:"15,000 is the amount taxed at 10%, not the tax. Multiply it by 0.10."}
+    {id:"e2u16-l8-x2", after:1, type:"number", q:"Using the practice tax in this lesson (0% up to 10,000; 10% from 10,000 to 40,000; 30% above 40,000), how much tax does Kenji pay on 25,000 pesos?", answer:1500, tol:0, unit:"pesos", why:"Kenji pays nothing on the first 10,000. The next 15,000 (from 10,000 to 25,000) are taxed at 10%, so he pays **1,500 pesos**. His average rate is 1,500 ÷ 25,000 = 6%.", wrongs:[
+      {v:2500, tol:0, why:"You taxed all 25,000 at 10%, but the first 10,000 is taxed at 0%."},
+      {v:7500, tol:0, why:"You taxed all the income at 30%, but Kenji’s income doesn’t reach the 30% bracket."},
+      {v:15000, tol:0, why:"You found the amount that’s taxed at 10%. To get the tax, multiply it by 0.10."}
     ], hint2:"Tax only the slice from 10,000 to 25,000, at 10%."},
     {id:"e2u16-l8-x3", after:1, type:"mcq", q:"Under the same practice tax, Ana earns 100,000 pesos and pays 21,000. What are her average and marginal rates?", options:[
-      {t:"Average 21%, marginal 30%", ok:true, why:"Correct. 21,000 ÷ 100,000 = 21% average. Her last peso is in the 30% bracket."},
-      {t:"Average 30%, marginal 21%", why:"These are swapped. The marginal rate is the rate on the last peso (30%)."},
-      {t:"Average 30%, marginal 30%", why:"Her lower slices are taxed at 0% and 10%, so her average is below 30%."},
-      {t:"Average 13.3%, marginal 10%", why:"13.3% is the average of the three rates (0, 10, 30). The average tax rate is total tax ÷ income."}
+      {t:"Average 21%, marginal 30%", ok:true, why:"Ana’s average rate is 21,000 ÷ 100,000 = 21%. Her last peso is in the 30% bracket, so her marginal rate is 30%."},
+      {t:"Average 30%, marginal 21%", why:"You swapped the two rates. The marginal rate is the rate on the last peso (30%)."},
+      {t:"Average 30%, marginal 30%", why:"The lower slices of Ana’s income are taxed at 0% and 10%, so her average is below 30%."},
+      {t:"Average 13.3%, marginal 10%", why:"13.3% is the average of the three rates (0, 10, 30). To find the average tax rate, divide the total tax by the income."}
     ]},
     {id:"e2u16-l8-x4", after:2, type:"sort", q:"Is each tax progressive, proportional or regressive? (Use the average rate as income rises.)", buckets:["Progressive","Proportional","Regressive"], items:[
-      {t:"Average rate: 5% at low income, 12% at middle, 25% at high", b:0, why:"The share of income paid rises with income."},
-      {t:"Everyone pays 15% of income, with no allowance", b:1, why:"The share stays the same."},
+      {t:"Average rate: 5% at low income, 12% at middle, 25% at high", b:0, why:"People with higher incomes pay a larger share of their income."},
+      {t:"Everyone pays 15% of income, with no allowance", b:1, why:"Everyone pays the same share of their income."},
       {t:"Everyone pays the same fixed amount of 200 a year", b:2, why:"200 is a bigger share of a small income than of a large one."},
-      {t:"A tax on salt, which all households buy in similar amounts", b:2, why:"Similar amounts of tax take a bigger share of lower incomes."},
-      {t:"No tax on the first 15,000, then 20% on the rest", b:0, why:"The allowance means the average rate rises with income, even with one rate."}
+      {t:"A tax on salt, which all households buy in similar amounts", b:2, why:"All households pay a similar amount of tax, and it takes a bigger share of lower incomes."},
+      {t:"No tax on the first 15,000, then 20% on the rest", b:0, why:"There’s only one rate, but the first 15,000 is tax-free, so the average rate rises with income."}
     ]},
     {id:"e2u16-l8-x5", after:3, type:"mcq", q:"A government adds a tax of 10 rupees per liter on fuel, collected from fuel stations. Most drivers can’t easily drive less. Who bears most of the tax?", options:[
-      {t:"Buyers, because they keep buying and the price rises by most of the tax", ok:true, why:"Right. When buyers can’t respond much, sellers can pass most of the tax on in higher prices."},
-      {t:"Fuel stations, because they pay the government", why:"Paying the government is not the same as bearing the cost. Incidence depends on responses."},
-      {t:"Nobody, because the tax is paid by the stations and then refunded to them later", why:"There is no refund in this example. Someone bears the tax."},
-      {t:"Buyers and sellers always split a tax 50–50", why:"The split depends on how strongly each side responds to price. It is rarely exactly even."}
+      {t:"Buyers, because they keep buying and the price rises by most of the tax", ok:true, why:"When buyers can’t change much, sellers can pass most of the tax on to them in higher prices."},
+      {t:"Fuel stations, because they pay the government", why:"The stations send the money to the government, but that doesn’t mean they bear the cost. It depends on how buyers and sellers respond."},
+      {t:"Nobody, because the tax is paid by the stations and then refunded to them later", why:"There’s no refund in this example, so someone has to bear the tax."},
+      {t:"Buyers and sellers always split a tax 50–50", why:"The split depends on how strongly each side responds to the price. It’s rarely even."}
     ]},
     {id:"e2u16-l8-x6", after:3, type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Marginal tax rate","The rate on the next unit of income","It decides how much of a raise you keep."],
-      ["Average tax rate","Total tax divided by total income","It decides whether a tax is progressive or regressive."],
-      ["Tax incidence","Who really bears the cost of a tax","It can differ from who pays the tax office."],
-      ["Indirect tax","A tax collected by sellers and built into prices","VAT, sales tax and excise taxes are examples."]
+      ["Marginal tax rate","The rate on the next unit of income","The marginal rate decides how much of a raise you keep."],
+      ["Average tax rate","Total tax divided by total income","You need the average rate to find out if a tax is progressive or regressive."],
+      ["Tax incidence","Who really bears the cost of a tax","The person who really bears the cost can be someone other than the person who pays the tax office."],
+      ["Indirect tax","A tax collected by sellers and built into prices","VAT, sales tax and excise taxes are indirect taxes."]
     ]},
     {id:"e2u16-l8-x7", after:3, type:"explain", q:"A VAT of 10% applies to everything people buy. Explain why it can be called regressive, and give one reason some economists think that view is incomplete.", size:"3–5 sentences", model:"People with lower incomes spend almost all their income, while people with higher incomes save part of it. So the same 10% VAT takes a larger share of a low income than of a high one, which makes it regressive when measured against yearly income. Some economists say that savings are usually spent later, so over a lifetime a broad VAT looks closer to proportional. Others add that exemptions on basic goods, and what the revenue pays for, also matter when judging fairness.", points:["Says lower-income households spend a larger share of income", "Concludes the VAT is a larger share of low incomes, so regressive", "Gives a counterpoint: lifetime view, exemptions, or what the revenue funds", "Uses the average rate (share of income) as the test"]}
    ],
@@ -1019,45 +1019,45 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u16-l9-x1", after:0, type:"number", q:"Suppose a government has revenue of 300 billion naira. It spends 320 billion on programs and 30 billion on interest. What is its primary balance? (Use a minus sign for a deficit.)", answer:-20, tol:0, unit:"billion naira", why:"Primary balance = revenue − spending on programs = 300 − 320 = **−20 billion naira** (a primary deficit). The overall balance, including interest, is 300 − 350 = −50.", wrongs:[
-      {v:-50, tol:0, why:"−50 is the overall balance, which includes interest. The primary balance leaves interest out."},
-      {v:20, tol:0, why:"The sign is wrong: spending on programs is larger than revenue, so it is a deficit (−20)."},
-      {v:10, tol:0, why:"10 is 30 − 20, which mixes up the parts. Primary balance = revenue − spending on programs."}
+    {id:"e2u16-l9-x1", after:0, type:"number", q:"Suppose a government has revenue of 300 billion naira. It spends 320 billion on programs and 30 billion on interest. What is its primary balance? (Use a minus sign for a deficit.)", answer:-20, tol:0, unit:"billion naira", why:"Subtract the spending on programs from the revenue: 300 − 320 = **−20 billion naira** (a primary deficit). The overall balance, including interest, is 300 − 350 = −50.", wrongs:[
+      {v:-50, tol:0, why:"You found the overall balance, which includes interest. For the primary balance, leave the interest out."},
+      {v:20, tol:0, why:"The sign is wrong. The government spends more on programs than it collects, so it has a deficit (−20)."},
+      {v:10, tol:0, why:"You subtracted 20 from 30, and that mixes up the parts. Take the revenue and subtract the spending on programs."}
     ], hint2:"Revenue − spending without interest."},
     {id:"e2u16-l9-x2", after:1, type:"sort", q:"Is each item a flow (measured over a period) or a stock (measured at a moment)?", buckets:["Flow","Stock"], items:[
-      {t:"This year’s budget deficit", b:0, why:"A deficit is borrowing during one year."},
-      {t:"Total government debt on 31 December", b:1, why:"Debt is an amount owed at one moment."},
-      {t:"Interest paid during the year", b:0, why:"Interest is paid over a period."},
-      {t:"GDP for the year", b:0, why:"GDP measures output during a year."},
-      {t:"The value of bonds the central bank holds today", b:1, why:"A holding at a moment is a stock."}
+      {t:"This year’s budget deficit", b:0, why:"The deficit is what the government borrows during one year."},
+      {t:"Total government debt on 31 December", b:1, why:"The debt is the amount owed at one moment."},
+      {t:"Interest paid during the year", b:0, why:"The government pays interest over a period of time."},
+      {t:"GDP for the year", b:0, why:"GDP measures what an economy produces during a year."},
+      {t:"The value of bonds the central bank holds today", b:1, why:"The central bank holds these bonds at one moment, so their value is a stock."}
     ]},
-    {id:"e2u16-l9-x3", after:1, type:"number", q:"A government’s debt is 1,200 billion yen at the start of the year. It runs a deficit of 45 billion yen this year. What is its debt at the end of the year?", answer:1245, tol:0, unit:"billion yen", why:"The deficit adds to the stock: 1,200 + 45 = **1,245 billion yen**.", wrongs:[
-      {v:1155, tol:0, why:"1,155 subtracts the deficit. A deficit means new borrowing, which adds to debt."},
+    {id:"e2u16-l9-x3", after:1, type:"number", q:"A government’s debt is 1,200 billion yen at the start of the year. It runs a deficit of 45 billion yen this year. What is its debt at the end of the year?", answer:1245, tol:0, unit:"billion yen", why:"The deficit adds to the debt: 1,200 + 45 = **1,245 billion yen**.", wrongs:[
+      {v:1155, tol:0, why:"You subtracted the deficit. A deficit means new borrowing, so it adds to the debt."},
       {v:45, tol:0, why:"45 is this year’s deficit (the flow). The question asks for the total debt (the stock)."},
-      {v:1200, tol:0, why:"Debt doesn’t stay the same when there is a deficit. Add the new borrowing."}
+      {v:1200, tol:0, why:"When there’s a deficit, the debt doesn’t stay the same. Add the new borrowing."}
     ]},
-    {id:"e2u16-l9-x4", after:2, type:"number", q:"A country’s government debt is 2,100 billion pesos and its GDP is 3,500 billion pesos. What is the debt-to-GDP ratio in percent?", answer:60, tol:0.01, unit:"%", why:"2,100 ÷ 3,500 = 0.60 = **60%**.", wrongs:[
-      {v:166.7, tol:0.1, why:"166.7 is GDP ÷ debt. Divide debt by GDP."},
-      {v:0.6, tol:0.001, why:"0.6 is right as a decimal; the question asks for a percentage."},
-      {v:1400, tol:0, why:"1,400 is the difference between GDP and debt. The ratio divides one by the other."}
+    {id:"e2u16-l9-x4", after:2, type:"number", q:"A country’s government debt is 2,100 billion pesos and its GDP is 3,500 billion pesos. What is the debt-to-GDP ratio in percent?", answer:60, tol:0.01, unit:"%", why:"Divide the debt by GDP: 2,100 ÷ 3,500 = 0.60 = **60%**.", wrongs:[
+      {v:166.7, tol:0.1, why:"You divided GDP by debt. Divide debt by GDP."},
+      {v:0.6, tol:0.001, why:"Your decimal is right, but the question asks for a percentage."},
+      {v:1400, tol:0, why:"You found the difference between GDP and debt. For the ratio, divide one by the other."}
     ], hint2:"Debt ÷ GDP × 100."},
     {id:"e2u16-l9-x5", after:2, type:"mcq", q:"Debt rises from 800 to 850 billion, and GDP rises from 2,000 to 2,200 billion. What happens to the debt-to-GDP ratio?", options:[
-      {t:"It falls, from 40% to about 38.6%", ok:true, why:"Correct. 800 ÷ 2,000 = 40%; 850 ÷ 2,200 = 38.6%. GDP grew faster than debt."},
+      {t:"It falls, from 40% to about 38.6%", ok:true, why:"The ratio was 800 ÷ 2,000 = 40%, and now it’s 850 ÷ 2,200 = 38.6%. GDP grew faster than debt."},
       {t:"It rises, because debt rose", why:"Debt rose by 6.25%, but GDP rose by 10%, so the ratio fell."},
-      {t:"It stays at 40%", why:"The ratio would stay the same only if debt and GDP grew at the same rate."},
-      {t:"It can’t be worked out without the interest rate", why:"The ratio needs only debt and GDP, which are given."}
+      {t:"It stays at 40%", why:"The ratio would only stay the same if debt and GDP grew at the same rate."},
+      {t:"It can’t be worked out without the interest rate", why:"You only need debt and GDP for the ratio, and the question gives you both."}
     ]},
     {id:"e2u16-l9-x6", after:3, type:"spot", q:"Tap the claims in this news summary that mix up terms or misuse the numbers.", ask:"mixed up or misused", parts:[
       "The finance minister said the deficit fell from 5% to 3% of GDP. ",
-      {t:"This means the national debt is now shrinking.", flag:true, why:"A smaller deficit still adds to debt. Only a surplus reduces it in money terms."},
+      {t:"This means the national debt is now shrinking.", flag:true, why:"A smaller deficit still adds to the debt. In money terms, only a surplus reduces it."},
       " ",
-      {t:"The debt ratio could still fall if GDP grows faster than the debt.", flag:false, why:"Correct: the ratio depends on both debt and GDP."},
+      {t:"The debt ratio could still fall if GDP grows faster than the debt.", flag:false, why:"The ratio depends on both debt and GDP, so this claim is fine."},
       " ",
-      {t:"According to the IMF’s April 2026 Fiscal Monitor, world government debt was 93.9% of GDP in 2025.", flag:false, why:"This matches the source and gives its date."},
+      {t:"According to the IMF’s April 2026 Fiscal Monitor, world government debt was 93.9% of GDP in 2025.", flag:false, why:"The figure matches the source, and the summary gives its date."},
       " ",
-      {t:"So every country must now repay 93.9% of its GDP this year.", flag:true, why:"The ratio compares a stock with a year’s GDP. Debt is mostly rolled over, not repaid in one year, and countries differ."},
+      {t:"So every country must now repay 93.9% of its GDP this year.", flag:true, why:"The ratio compares a stock with one year’s GDP. Countries mostly roll their debt over and don’t repay it in one year, and the ratio is different in each country."},
       " ",
-      {t:"Japan’s 206.5% can be compared directly with its figures from ten years ago.", flag:true, why:"The IMF says Japan’s debt is now measured in a new way. So older figures can’t be compared directly."}
+      {t:"Japan’s 206.5% can be compared directly with its figures from ten years ago.", flag:true, why:"The IMF says that Japan’s debt is now measured in a new way, so you can’t compare it directly with older figures."}
     ]},
     {id:"e2u16-l9-x7", after:3, type:"explain", q:"Use the bathtub picture. Explain the difference between a budget deficit and government debt. Then explain why debt can rise while the deficit falls.", size:"3–4 sentences", model:"The deficit is a flow: the amount a government borrows during one year, like water running in from a tap. The debt is a stock: the total still owed from all past borrowing, like the water already in the tub. If the deficit falls, the tap runs more slowly, but water is still coming in, so the debt keeps rising. Only a surplus, like opening the drain, reduces the debt in money terms.", points:["Defines the deficit as a yearly flow of borrowing", "Defines debt as the total stock owed", "Explains that a smaller deficit still adds to debt", "Says only a surplus reduces debt in money terms"]}
    ],
@@ -1140,47 +1140,47 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u16-l10-x1", after:0, type:"number", q:"A government’s debt ratio is 102% of GDP. The average interest rate on its debt is 5% and nominal GDP grows by 2%. It runs a primary surplus of 1% of GDP. Estimate next year’s debt ratio.", answer:104, tol:0.1, unit:"% of GDP", why:"102 × 1.05 ÷ 1.02 = 105. Then subtract the primary surplus: 105 − 1 = **104% of GDP**. The ratio still rises, because r is above g by more than the surplus can offset.", wrongs:[
-      {v:105, tol:0.1, why:"105 leaves out the primary surplus. A surplus of 1% of GDP lowers the ratio by about 1 point."},
-      {v:106, tol:0.1, why:"106 adds the surplus instead of subtracting it."},
-      {v:98.1, tol:0.1, why:"98.1 swaps r and g (102 × 1.02 ÷ 1.05 − 1). Interest makes debt grow; growth makes GDP grow."}
+    {id:"e2u16-l10-x1", after:0, type:"number", q:"A government’s debt ratio is 102% of GDP. The average interest rate on its debt is 5% and nominal GDP grows by 2%. It runs a primary surplus of 1% of GDP. Estimate next year’s debt ratio.", answer:104, tol:0.1, unit:"% of GDP", why:"First, 102 × 1.05 ÷ 1.02 = 105. Then subtract the primary surplus: 105 − 1 = **104% of GDP**. The ratio still rises, because r is so far above g that the surplus can’t make up for it.", wrongs:[
+      {v:105, tol:0.1, why:"You left out the primary surplus. A surplus of 1% of GDP lowers the ratio by about 1 point."},
+      {v:106, tol:0.1, why:"You added the surplus, but you need to subtract it."},
+      {v:98.1, tol:0.1, why:"You swapped r and g (102 × 1.02 ÷ 1.05 − 1). Interest makes the debt grow, and growth makes GDP grow."}
     ], hint2:"102 × 1.05 ÷ 1.02, then subtract 1."},
     {id:"e2u16-l10-x2", after:0, type:"sort", q:"In each case, with a primary balance of zero, does the debt ratio tend to rise or fall?", buckets:["Tends to fall","Tends to rise"], items:[
-      {t:"Interest rate 2%, nominal growth 6%", b:0, why:"r is below g, so debt grows more slowly than GDP."},
-      {t:"Interest rate 7%, nominal growth 3%", b:1, why:"r is above g, so debt grows faster than GDP."},
-      {t:"Interest rate 4%, nominal growth 9% (high inflation)", b:0, why:"Inflation raises nominal GDP, so r is below g."},
-      {t:"Interest rate 5%, nominal GDP falls by 1% in a recession", b:1, why:"r is far above g when GDP shrinks."}
+      {t:"Interest rate 2%, nominal growth 6%", b:0, why:"r is below g, so the debt grows more slowly than GDP."},
+      {t:"Interest rate 7%, nominal growth 3%", b:1, why:"r is above g, so the debt grows faster than GDP."},
+      {t:"Interest rate 4%, nominal growth 9% (high inflation)", b:0, why:"High inflation raises nominal GDP, so r is below g here."},
+      {t:"Interest rate 5%, nominal GDP falls by 1% in a recession", b:1, why:"GDP is shrinking, so r is far above g."}
     ]},
     {id:"e2u16-l10-x3", after:1, type:"mcq", q:"According to the IMF’s April 2026 Fiscal Monitor, why was Japan’s debt ratio expected to fall, and why might this help shrink?", options:[
-      {t:"Nominal GDP was growing faster than the low average interest rate; but as old debt is replaced at higher rates, r rises", ok:true, why:"Correct. r below g lowered the ratio, and rising bond yields reduce that gap over time."},
-      {t:"Japan was running very large primary surpluses; but these would end soon", why:"The IMF pointed to r below g, not large primary surpluses. Japan’s overall balance was a deficit."},
+      {t:"Nominal GDP was growing faster than the low average interest rate; but as old debt is replaced at higher rates, r rises", ok:true, why:"The ratio fell because r was below g. As bond yields rise, that gap gets smaller over time."},
+      {t:"Japan was running very large primary surpluses; but these would end soon", why:"The IMF said that r was below g. It didn’t point to large primary surpluses, and Japan’s overall balance was a deficit."},
       {t:"Japan was repaying all its debt; but it would borrow again later", why:"Japan wasn’t repaying its debt in full. The ratio fell because GDP grew faster."},
       {t:"Japan’s debt was in foreign currency, which became cheaper", why:"Japan’s debt is mostly in its own currency."}
     ]},
     {id:"e2u16-l10-x4", after:2, type:"match", q:"Match each country situation to the factor it shows.", pairs:[
-      ["Most debt is owed in US dollars by a country whose currency is falling","Currency: harder to carry","Foreign-currency debt grows heavier when the local currency falls."],
-      ["Local pension funds and banks hold most of the bonds","Who lends: easier to carry","Domestic lenders are less likely to leave suddenly."],
-      ["Nominal GDP grows 7% while debt costs 3%","r below g: easier to carry","The ratio tends to fall even without surpluses."],
-      ["The government collects only a small share of GDP in taxes","Tax base: harder to carry","It is harder to raise revenue to pay interest."],
-      ["Lenders fear the government may stop paying","Trust: harder to carry","Fear raises interest rates, which can make the fear come true."]
+      ["Most debt is owed in US dollars by a country whose currency is falling","Currency: harder to carry","When the local currency falls, debt in a foreign currency gets heavier."],
+      ["Local pension funds and banks hold most of the bonds","Who lends: easier to carry","Lenders from the same country are less likely to leave suddenly."],
+      ["Nominal GDP grows 7% while debt costs 3%","r below g: easier to carry","The debt ratio tends to fall here, even if the government has no surplus."],
+      ["The government collects only a small share of GDP in taxes","Tax base: harder to carry","With low tax revenue, it’s harder for the government to find the money for interest."],
+      ["Lenders fear the government may stop paying","Trust: harder to carry","When lenders are afraid, interest rates rise, and this can make the thing they fear come true."]
     ]},
     {id:"e2u16-l10-x5", after:3, type:"spot", q:"Tap the claims in this opinion column that the lesson shows are wrong or one-sided.", ask:"wrong or one-sided", parts:[
       "Government debt is high in many countries. ",
-      {t:"Research proves that growth collapses once debt passes 90% of GDP.", flag:true, why:"Herndon, Ash and Pollin found errors that weakened the 90% result, and Reinhart and Rogoff said it was not a sudden cliff."},
+      {t:"Research proves that growth collapses once debt passes 90% of GDP.", flag:true, why:"Herndon, Ash and Pollin found errors that weakened the 90% result, and Reinhart and Rogoff said that it wasn’t a sudden cliff."},
       " ",
-      {t:"Economists still debate whether high debt causes slow growth or slow growth causes high debt.", flag:false, why:"This states the causation question fairly."},
+      {t:"Economists still debate whether high debt causes slow growth or slow growth causes high debt.", flag:false, why:"The writer states the question about causes fairly."},
       " ",
-      {t:"Japan’s high debt shows that any country can borrow without limit.", flag:true, why:"Japan’s currency, lenders and r below g are special. Other countries have faced crises at lower ratios."},
+      {t:"Japan’s high debt shows that any country can borrow without limit.", flag:true, why:"Japan is a special case because of its currency, its lenders and an r below g. Other countries have had crises at lower ratios."},
       " ",
-      {t:"The IMF’s April 2026 Fiscal Monitor projected global debt to reach 100% of GDP by 2029.", flag:false, why:"This matches the source and gives its date."},
+      {t:"The IMF’s April 2026 Fiscal Monitor projected global debt to reach 100% of GDP by 2029.", flag:false, why:"The figure matches the source, and the column gives its date."},
       " ",
-      {t:"So debt doesn’t matter at all.", flag:true, why:"Both sides agree debt matters; they disagree about how much and when."}
+      {t:"So debt doesn’t matter at all.", flag:true, why:"Both sides agree that debt matters. They disagree about how much and when."}
     ]},
     {id:"e2u16-l10-x6", after:4, type:"mcq", q:"Which statement about fiscal rules is accurate?", options:[
-      {t:"The EU treaties use reference values of a 3% deficit and 60% debt, and reformed EU rules came into force in April 2024", ok:true, why:"Correct. The reform added medium-term plans based mainly on a spending path."},
-      {t:"Fiscal rules are set by the central bank", why:"Fiscal rules limit governments. Governments, parliaments or treaties set them."},
-      {t:"Every country has the same fiscal rule", why:"Rules differ widely, and some countries have none."},
-      {t:"Economists agree that strict rules are always best", why:"Supporters stress trust; critics say rigid rules can force cuts at the wrong time."}
+      {t:"The EU treaties use reference values of a 3% deficit and 60% debt, and reformed EU rules came into force in April 2024", ok:true, why:"The reform added medium-term plans that are based mainly on a spending path."},
+      {t:"Fiscal rules are set by the central bank", why:"Fiscal rules limit what governments can do. Governments, parliaments or treaties set them."},
+      {t:"Every country has the same fiscal rule", why:"Rules differ widely, and some countries don’t have any."},
+      {t:"Economists agree that strict rules are always best", why:"Supporters say that rules build trust. Critics say that rigid rules can force cuts at the wrong time."}
     ]},
     {id:"e2u16-l10-x7", after:4, type:"explain", q:"A commentator asks: “What is the safe level of government debt?” Explain why economists don’t give one number, using at least two factors from this lesson.", size:"4–5 sentences", model:"There is no single safe number because the burden of debt depends on more than its size. If interest rates are below nominal growth, the debt ratio tends to fall even with some deficits; if rates are above growth, it rises. Debt in the country’s own currency held by domestic lenders is easier to carry than foreign-currency debt held by investors who can leave quickly. Trust and the ability to raise taxes also matter. That is why Japan carries debt above 200% of GDP, while some countries have had crises at much lower levels.", points:["Says the burden depends on more than the ratio", "Explains r versus g", "Mentions currency or who holds the debt", "Uses an example such as Japan compared with countries in crisis"]}
    ],
@@ -1257,39 +1257,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u16-l11-x1", after:1, type:"sort", q:"Is each change an automatic stabilizer or discretionary fiscal policy?", buckets:["Automatic stabilizer","Discretionary policy"], items:[
-      {t:"Income tax receipts fall as wages fall in a recession.", b:0, why:"No decision was needed: lower incomes mean less tax."},
-      {t:"Parliament votes for a new road-building program.", b:1, why:"This is a deliberate new spending decision."},
-      {t:"More people claim unemployment benefits as jobs are lost.", b:0, why:"The existing rules pay out more when unemployment rises."},
-      {t:"The government cuts VAT for six months to boost spending.", b:1, why:"A temporary tax cut is a deliberate choice."},
-      {t:"VAT receipts rise in a boom as people spend more.", b:0, why:"Higher spending raises revenue automatically."}
+      {t:"Income tax receipts fall as wages fall in a recession.", b:0, why:"Nobody has to decide anything here. When incomes are lower, people pay less tax."},
+      {t:"Parliament votes for a new road-building program.", b:1, why:"Parliament decides on new spending, so this is a deliberate choice."},
+      {t:"More people claim unemployment benefits as jobs are lost.", b:0, why:"The rules already exist, and they pay out more when unemployment rises."},
+      {t:"The government cuts VAT for six months to boost spending.", b:1, why:"The government chooses to cut the tax for a short time, so this is a deliberate decision."},
+      {t:"VAT receipts rise in a boom as people spend more.", b:0, why:"When people spend more, VAT revenue rises automatically."}
     ]},
-    {id:"e2u16-l11-x2", after:1, type:"number", q:"Suppose a country collects 30% of GDP in taxes. GDP falls from 1,000 billion to 950 billion pesos. With no change in tax rules, by how much does tax revenue fall?", answer:15, tol:0, unit:"billion pesos", why:"Before: 30% of 1,000 = 300. After: 30% of 950 = 285. Revenue falls by 300 − 285 = **15 billion pesos**.", wrongs:[
-      {v:50, tol:0, why:"50 is the fall in GDP. Revenue falls by 30% of that."},
-      {v:285, tol:0, why:"285 is the new revenue. The question asks how much it falls."},
-      {v:5, tol:0, why:"5 would be 10% of the fall in GDP. The tax share here is 30%."}
+    {id:"e2u16-l11-x2", after:1, type:"number", q:"Suppose a country collects 30% of GDP in taxes. GDP falls from 1,000 billion to 950 billion pesos. With no change in tax rules, by how much does tax revenue fall?", answer:15, tol:0, unit:"billion pesos", why:"At first, revenue is 30% of 1,000 = 300. When GDP falls, it’s 30% of 950 = 285. So revenue falls by 300 − 285 = **15 billion pesos**.", wrongs:[
+      {v:50, tol:0, why:"You found the fall in GDP. Revenue falls by 30% of that."},
+      {v:285, tol:0, why:"You found the new revenue. The question asks how much it falls."},
+      {v:5, tol:0, why:"5 would be 10% of the fall in GDP, but the tax share here is 30%."}
     ], hint2:"30% of the fall in GDP."},
-    {id:"e2u16-l11-x3", after:2, type:"number", q:"In the simple multiplier model, people spend 80% of each extra unit of income. What is the multiplier?", answer:5, tol:0.01, unit:"", why:"Multiplier = 1 ÷ (1 − 0.8) = 1 ÷ 0.2 = **5**. Real multipliers are much smaller, because of taxes, imports, saving and crowding out.", wrongs:[
-      {v:1.25, tol:0.01, why:"1.25 is 1 ÷ 0.8. Divide by the share **not** spent: 1 − 0.8 = 0.2."},
-      {v:0.8, tol:0.01, why:"0.8 is the share spent, not the multiplier."},
-      {v:0.2, tol:0.01, why:"0.2 is the share not spent. The multiplier is 1 divided by it."}
+    {id:"e2u16-l11-x3", after:2, type:"number", q:"In the simple multiplier model, people spend 80% of each extra unit of income. What is the multiplier?", answer:5, tol:0.01, unit:"", why:"The multiplier is 1 ÷ (1 − 0.8) = 1 ÷ 0.2 = **5**. Real multipliers are much smaller, because of taxes, imports, saving and crowding out.", wrongs:[
+      {v:1.25, tol:0.01, why:"You divided 1 by 0.8. Divide by the share that’s **not** spent: 1 − 0.8 = 0.2."},
+      {v:0.8, tol:0.01, why:"0.8 is the share that people spend, not the multiplier."},
+      {v:0.2, tol:0.01, why:"0.2 is the share that people don’t spend. Divide 1 by it to get the multiplier."}
     ], hint2:"1 ÷ (1 − 0.8)."},
     {id:"e2u16-l11-x4", after:2, type:"mcq", q:"Why are real fiscal multipliers usually smaller than the simple textbook model suggests?", options:[
-      {t:"Part of each extra unit of income goes on taxes, imports or saving, and borrowing can crowd out private investment", ok:true, why:"Correct. Each of these reduces how much of the spending passes on to the next round."},
-      {t:"Governments are not allowed to spend money in recessions", why:"Governments can and do spend in recessions."},
-      {t:"Money spent by the government disappears from the economy, because it is not used to make anything new", why:"Government spending becomes someone’s income. The question is how much is passed on."},
-      {t:"Multipliers are always exactly 1", why:"Estimates vary; many are below or above 1 depending on the situation."}
+      {t:"Part of each extra unit of income goes on taxes, imports or saving, and borrowing can crowd out private investment", ok:true, why:"Taxes, imports, saving and crowding out all reduce how much of the spending reaches the next round."},
+      {t:"Governments are not allowed to spend money in recessions", why:"Governments can spend in recessions, and they do."},
+      {t:"Money spent by the government disappears from the economy, because it is not used to make anything new", why:"The money that a government spends becomes someone’s income. The multiplier depends on how much of it is passed on."},
+      {t:"Multipliers are always exactly 1", why:"Estimates vary. Many are below or above 1, depending on the situation."}
     ]},
     {id:"e2u16-l11-x5", after:3, type:"match", q:"Match each statement to the side of the austerity debate it supports.", pairs:[
-      ["Cutting deficits restores lenders’ trust and lowers interest rates","For early deficit cuts","Lower rates could support investment and growth."],
-      ["Growth forecasts were too high where cuts were largest (Blanchard and Leigh, 2013)","Against cuts in a slump: multipliers were bigger","It suggests multipliers were bigger than assumed."],
-      ["Some spending-based cuts were followed by growth (Alesina and Ardagna, 2010)","For spending-based cuts","They argued the composition of cuts matters."],
-      ["Cutting in a slump can raise the debt ratio because GDP falls","Against cuts in a slump: the ratio may not improve","The denominator, GDP, shrinks too."]
+      ["Cutting deficits restores lenders’ trust and lowers interest rates","For early deficit cuts","If interest rates go down, they could support investment and growth."],
+      ["Growth forecasts were too high where cuts were largest (Blanchard and Leigh, 2013)","Against cuts in a slump: multipliers were bigger","The finding suggests that multipliers were bigger than people had assumed."],
+      ["Some spending-based cuts were followed by growth (Alesina and Ardagna, 2010)","For spending-based cuts","Alesina and Ardagna argued that it matters what a government cuts."],
+      ["Cutting in a slump can raise the debt ratio because GDP falls","Against cuts in a slump: the ratio may not improve","The ratio is debt divided by GDP, and GDP shrinks too."]
     ]},
     {id:"e2u16-l11-x6", after:3, type:"mcq", q:"Interest rates are near zero and the economy is in a deep recession. According to many studies, what is likely true about fiscal multipliers?", options:[
-      {t:"They tend to be larger than in normal times", ok:true, why:"Correct. With rates near zero, the central bank isn’t raising rates to offset stimulus, and many resources are unused."},
-      {t:"They are zero, because rates are near zero", why:"Low rates don’t make fiscal policy useless; many studies find bigger effects then."},
-      {t:"They are exactly the same in every situation", why:"Estimates vary with the economy’s situation."},
-      {t:"They are always negative", why:"Negative multipliers aren’t the usual finding, especially in deep recessions."}
+      {t:"They tend to be larger than in normal times", ok:true, why:"When rates are near zero, the central bank isn’t raising them to offset the stimulus. The economy also has many unused resources."},
+      {t:"They are zero, because rates are near zero", why:"Fiscal policy still works when rates are low, and many studies find that its effects are bigger then."},
+      {t:"They are exactly the same in every situation", why:"Estimates change with the economy’s situation."},
+      {t:"They are always negative", why:"Studies don’t usually find negative multipliers, especially in deep recessions."}
     ]},
     {id:"e2u16-l11-x7", after:3, type:"explain", q:"Explain how automatic stabilizers cushion a recession. Then give one reason why a government may still choose extra stimulus, or choose austerity instead.", size:"4–5 sentences", model:"When incomes fall in a recession, people pay less income tax and VAT, and more people claim unemployment benefits. This happens without any new decision, so households keep more income and the fall in spending is smaller, while the deficit grows. In a deep recession, governments may add stimulus because stabilizers alone may not be enough, especially when interest rates are near zero and multipliers may be larger. Other governments choose austerity because they worry that high debt will lose lenders’ trust and raise interest rates. Economists disagree about which is better and agree that timing matters.", points:["Explains how taxes fall and benefits rise automatically", "Links this to a smaller fall in spending and a larger deficit", "Gives a reason for stimulus", "Gives a reason for austerity or notes the debate about timing"]}
    ],
@@ -1379,41 +1379,41 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u16-l12-x1", after:0, type:"number", q:"Before taxes and transfers, the richest household in an imaginary town earns 80,000 euros and the poorest 8,000. After taxes and transfers, the richest has 60,000 and the poorest 15,000. How many times the poorest household’s income does the richest have **after** taxes and transfers?", answer:4, tol:0.01, unit:"times", why:"60,000 ÷ 15,000 = **4 times**. Before, it was 80,000 ÷ 8,000 = 10 times, so the gap shrank a lot.", wrongs:[
-      {v:10, tol:0.01, why:"10 is the ratio before taxes and transfers (80,000 ÷ 8,000)."},
-      {v:45000, tol:0, why:"45,000 is the difference in euros. The question asks how many times larger."},
-      {v:0.25, tol:0.01, why:"0.25 divides the poorest by the richest. Divide the richest by the poorest."}
+    {id:"e2u16-l12-x1", after:0, type:"number", q:"Before taxes and transfers, the richest household in an imaginary town earns 80,000 euros and the poorest 8,000. After taxes and transfers, the richest has 60,000 and the poorest 15,000. How many times the poorest household’s income does the richest have **after** taxes and transfers?", answer:4, tol:0.01, unit:"times", why:"Divide the richest household’s income by the poorest one’s: 60,000 ÷ 15,000 = **4 times**. Before, it was 80,000 ÷ 8,000 = 10 times, so the gap shrank a lot.", wrongs:[
+      {v:10, tol:0.01, why:"You found the ratio before taxes and transfers (80,000 ÷ 8,000)."},
+      {v:45000, tol:0, why:"You found the difference in euros. The question asks how many times larger the income is."},
+      {v:0.25, tol:0.01, why:"You divided the poorest by the richest. Divide the richest by the poorest."}
     ], hint2:"Richest after ÷ poorest after."},
     {id:"e2u16-l12-x2", after:1, type:"match", q:"Match each program to the kind of tool it is.", pairs:[
-      ["A monthly payment to poor families whose children attend school","Conditional cash transfer","Payment is linked to a condition, like Progresa or Bolsa Família."],
-      ["A pension paid from contributions made during working life","Social insurance","People pay in while working and receive support later."],
-      ["A payment to every family with a child, whatever its income","Universal transfer","Everyone in the group receives it."],
-      ["Help with rent only for households below an income limit","Means-tested transfer","Eligibility depends on income or wealth."],
-      ["Free primary schools for all children","Public service in kind","It is a service, not a cash payment."]
+      ["A monthly payment to poor families whose children attend school","Conditional cash transfer","Families only get the payment if they meet a condition, as with Progresa or Bolsa Família."],
+      ["A pension paid from contributions made during working life","Social insurance","People pay in while they’re working and receive support later."],
+      ["A payment to every family with a child, whatever its income","Universal transfer","Every family with a child receives the payment, rich or poor."],
+      ["Help with rent only for households below an income limit","Means-tested transfer","You only get this help if your income or wealth is low enough."],
+      ["Free primary schools for all children","Public service in kind","The government provides a service here and doesn’t pay out cash."]
     ]},
     {id:"e2u16-l12-x3", after:1, type:"mcq", q:"A government replaces a means-tested benefit with a universal one of the same size. What is the main trade-off?", options:[
-      {t:"It becomes simpler and reaches everyone, but costs more to give the same help to the poorest", ok:true, why:"Correct. Universal payments also go to people who don’t need them, so the cost rises."},
-      {t:"It becomes cheaper, but reaches fewer people", why:"Benefits paid to everyone usually cost more, because everyone in the group gets them."},
-      {t:"Nothing important changes, because the payment stays the same size for each person who receives it", why:"Who receives it changes, and so does the total cost."},
-      {t:"It stops being a transfer and becomes a tax", why:"It is still a transfer: a payment from the government."}
+      {t:"It becomes simpler and reaches everyone, but costs more to give the same help to the poorest", ok:true, why:"Universal payments also go to people who don’t need them, so the cost rises."},
+      {t:"It becomes cheaper, but reaches fewer people", why:"A benefit for everyone usually costs more, because everyone in the group gets it."},
+      {t:"Nothing important changes, because the payment stays the same size for each person who receives it", why:"The amount per person is the same, but more people receive it, so the total cost changes too."},
+      {t:"It stops being a transfer and becomes a tax", why:"The government still pays money to people, so it’s still a transfer."}
     ]},
     {id:"e2u16-l12-x4", after:2, type:"sort", q:"Sort these points into the two sides of the redistribution debate.", buckets:["Stresses costs","Stresses benefits or little harm"], items:[
-      {t:"High tax rates on extra income can reduce work and investment.", b:0, why:"This is the main efficiency concern."},
-      {t:"IMF staff found little evidence that redistribution harmed growth, except in extreme cases.", b:1, why:"Ostry, Berg and Tsangarides (2014)."},
-      {t:"Benefits withdrawn quickly as income rises can discourage extra work.", b:0, why:"A concern found in studies of some programs."},
-      {t:"Support for health and education builds skills that raise future incomes.", b:1, why:"Redistribution can invest in human capital."},
-      {t:"Okun’s “leaky bucket”: some income is lost on the way.", b:0, why:"Okun (1975) described the costs of moving income."}
+      {t:"High tax rates on extra income can reduce work and investment.", b:0, why:"People who worry about efficiency make this point most often."},
+      {t:"IMF staff found little evidence that redistribution harmed growth, except in extreme cases.", b:1, why:"Ostry, Berg and Tsangarides wrote this in 2014."},
+      {t:"Benefits withdrawn quickly as income rises can discourage extra work.", b:0, why:"Studies of some programs have found this effect, and it worries critics."},
+      {t:"Support for health and education builds skills that raise future incomes.", b:1, why:"Redistribution can invest in human capital, for example through health and education."},
+      {t:"Okun’s “leaky bucket”: some income is lost on the way.", b:0, why:"Okun (1975) used the leaky bucket to describe the costs of moving income."}
     ]},
     {id:"e2u16-l12-x5", after:3, type:"spot", q:"Use the news-reading checklist. Tap the parts of this headline story that need checking or are misleading.", ask:"need checking or misleading", parts:[
-      {t:"“Wages soared 8% last year!”", flag:true, why:"Nominal or real? If inflation was 7%, real wages rose only about 1%."},
+      {t:"“Wages soared 8% last year!”", flag:true, why:"The headline doesn’t say if the rise is nominal or real. If inflation was 7%, real wages rose only about 1%."},
       " says a report ",
-      {t:"published by the national statistics office in March 2026.", flag:false, why:"A named official source and a date: good."},
+      {t:"published by the national statistics office in March 2026.", flag:false, why:"The story names an official source and gives a date, so this part is good."},
       " ",
-      {t:"Interest rates jumped from 2% to 3%, a 1% rise.", flag:true, why:"That is a 1 percentage point rise, or a 50% rise. The wording mixes the two."},
+      {t:"Interest rates jumped from 2% to 3%, a 1% rise.", flag:true, why:"From 2% to 3% is a rise of 1 percentage point, or a 50% rise. The story mixes the two up."},
       " ",
-      {t:"The government cut its deficit, so its debt is falling.", flag:true, why:"A smaller deficit still adds to debt."},
+      {t:"The government cut its deficit, so its debt is falling.", flag:true, why:"A smaller deficit still adds to the debt."},
       " ",
-      {t:"Debt was 75% of GDP, according to the IMF’s April 2026 Fiscal Monitor.", flag:false, why:"The figure is given relative to GDP with its source and date."}
+      {t:"Debt was 75% of GDP, according to the IMF’s April 2026 Fiscal Monitor.", flag:false, why:"The story gives the figure relative to GDP, with its source and date."}
     ]},
     {id:"e2u16-l12-x6", after:3, type:"explain", q:"Explain what redistribution is and name two tools a government can use. Then say why economists disagree about how much there should be.", size:"4–5 sentences", model:"Redistribution means the government changes how income is shared, so that disposable income is more equal than market income. Two tools are progressive taxes, where higher incomes pay a larger share, and cash transfers such as pensions or benefits; social insurance and free public services also help. Some economists stress costs: high tax rates and benefits withdrawn quickly can weaken incentives to work and invest, as in Okun’s leaky bucket. Others point to evidence, such as IMF staff research in 2014, that typical redistribution has not harmed growth. How much equality to aim for is also a question of values.", points:["Defines redistribution using market and disposable income", "Names two tools correctly", "Gives an argument about costs or incentives", "Gives evidence or an argument on the other side, or notes the role of values"]}
    ],
@@ -1443,64 +1443,64 @@ ICA.addUnit({
   cpBank:[
    {id:"e2u16-cp01", lesson:"e2u16-l1", level:1, q:"In a small town, many shops accept prepaid phone credit as payment for snacks and bus fares. Prices are still written in the national currency. Which function of money is phone credit mainly doing here?", options:[
      {t:"Unit of account", why:"Prices are still stated in the national currency, so the national currency is the unit of account."},
-     {t:"Medium of exchange", ok:true, why:"Right. People use phone credit to pay, which is the medium-of-exchange function."},
-     {t:"Store of value", why:"Nothing suggests people keep phone credit to spend much later. They use it to pay."},
-     {t:"Legal tender status in law", why:"Legal tender is a legal status of official money, not one of the three functions."}]},
+     {t:"Medium of exchange", ok:true, why:"People use phone credit to pay, so it’s a medium of exchange."},
+     {t:"Store of value", why:"The question doesn’t say that people keep phone credit to spend much later. They use it to pay."},
+     {t:"Legal tender status in law", why:"Legal tender is a legal status of official money. It isn’t one of the three functions."}]},
    {id:"e2u16-cp02", lesson:"e2u16-l2", level:2, q:"A bank with capital of 100 million rupees and loans of 1,000 million makes 200 million of new loans, crediting the borrowers’ accounts. Its capital doesn’t change. What happens?", options:[
-     {t:"Deposits fall by 200 million, because savers’ money was lent out", why:"Loans create new deposits; they don’t take money from savers’ accounts."},
-     {t:"Deposits rise by 200 million, and capital as a share of loans falls from 10% to about 8.3%", ok:true, why:"Correct. The loans create deposits, and the same capital now backs 1,200 million of loans: 100 ÷ 1,200 ≈ 8.3%."},
-     {t:"Capital rises by 200 million, because the bank now has 200 million more assets on its balance sheet than before", why:"Both sides of the balance sheet rise together. So capital, the gap between them, stays the same."},
-     {t:"Nothing changes until the borrowers spend the money", why:"The deposits exist as soon as the loans are made. Spending only moves them."}]},
+     {t:"Deposits fall by 200 million, because savers’ money was lent out", why:"Loans create new deposits. They don’t take money from savers’ accounts."},
+     {t:"Deposits rise by 200 million, and capital as a share of loans falls from 10% to about 8.3%", ok:true, why:"The loans create deposits, and the same capital now backs 1,200 million of loans: 100 ÷ 1,200 ≈ 8.3%."},
+     {t:"Capital rises by 200 million, because the bank now has 200 million more assets on its balance sheet than before", why:"Both sides of the balance sheet rise together, so the gap between them, the capital, stays the same."},
+     {t:"Nothing changes until the borrowers spend the money", why:"The deposits exist as soon as the bank makes the loans. When the borrowers spend the money, it only moves."}]},
    {id:"e2u16-cp03", lesson:"e2u16-l3", level:2, q:"A savings account pays 9% a year in a country where inflation is 12%. Using the exact method, what is the real interest rate?", options:[
-     {t:"About +21%", why:"That adds inflation. Inflation reduces buying power, so the real rate is lower than the nominal rate."},
-     {t:"About +3%", why:"That subtracts the wrong way round (12 − 9). The nominal rate is the smaller number here."},
-     {t:"About −2.7%", ok:true, why:"Correct: 1.09 ÷ 1.12 − 1 ≈ −0.027. The quick method gives −3%."},
-     {t:"Exactly 0%, because both rates are high", why:"High rates don’t cancel unless they are equal. Here inflation is higher."}]},
+     {t:"About +21%", why:"You added inflation. Inflation reduces buying power, so the real rate is lower than the nominal rate."},
+     {t:"About +3%", why:"You subtracted the wrong way round (12 − 9). The nominal rate is the smaller number here."},
+     {t:"About −2.7%", ok:true, why:"With the exact method, 1.09 ÷ 1.12 − 1 ≈ −0.027. The quick method gives −3%."},
+     {t:"Exactly 0%, because both rates are high", why:"High rates only cancel each other out if they’re equal. Here, inflation is higher."}]},
    {id:"e2u16-cp04", lesson:"e2u16-l4", level:3, q:"A central bank’s target is 2%. Inflation today is 2.1%, but its forecast shows 3.5% in 18 months because wages are rising fast. What is the bank most likely to do, and why?", options:[
-     {t:"Raise its policy rate now, because rate changes take a year or more to work and it acts on forecasts", ok:true, why:"Right. Its mandate is about future inflation, and the lag means waiting until inflation reaches 3.5% would be too late."},
-     {t:"Do nothing for now, because today’s inflation of 2.1% is almost exactly on its 2% target, so no action is needed yet", why:"Today’s figure matters less than the forecast, because policy works with a long lag."},
-     {t:"Cut its policy rate to support wage growth", why:"Cutting would add to demand when the forecast already shows inflation above target."},
-     {t:"Ask the finance ministry to set a new tax on wages", why:"Taxes are fiscal policy. The central bank uses its own tools to meet its mandate."}]},
+     {t:"Raise its policy rate now, because rate changes take a year or more to work and it acts on forecasts", ok:true, why:"The bank has to think about future inflation. Rate changes work slowly, so it would be too late to act when inflation reaches 3.5%."},
+     {t:"Do nothing for now, because today’s inflation of 2.1% is almost exactly on its 2% target, so no action is needed yet", why:"Policy works with a long lag, so the forecast matters more than today’s figure."},
+     {t:"Cut its policy rate to support wage growth", why:"A cut would add to demand, and the forecast already shows inflation above the target."},
+     {t:"Ask the finance ministry to set a new tax on wages", why:"Taxes are part of fiscal policy. The central bank uses its own tools to meet its mandate."}]},
    {id:"e2u16-cp05", lesson:"e2u16-l5", level:2, q:"With its policy rate near zero, a central bank begins buying large amounts of ten-year government bonds with newly created reserves. What is the most direct effect?", options:[
-     {t:"Ten-year bond prices fall sharply and their yields rise to new highs", why:"Heavy buying pushes prices up, not down. Higher prices mean lower yields."},
-     {t:"Households receive new banknotes in the mail", why:"QE creates reserves to buy bonds in the market. It doesn’t send out notes."},
-     {t:"The policy rate rises above zero", why:"QE is used because the policy rate can’t be cut further. It doesn’t raise the policy rate."},
-     {t:"Ten-year bond prices rise and long-term interest rates fall", ok:true, why:"Correct. This is how QE tries to lower long-term borrowing costs."}]},
+     {t:"Ten-year bond prices fall sharply and their yields rise to new highs", why:"When someone buys a lot of bonds, prices go up, not down. Higher prices mean lower yields."},
+     {t:"Households receive new banknotes in the mail", why:"In QE, the central bank creates reserves to buy bonds in the market. It doesn’t send banknotes to anyone."},
+     {t:"The policy rate rises above zero", why:"Central banks use QE because they can’t cut the policy rate any further. It doesn’t raise the policy rate."},
+     {t:"Ten-year bond prices rise and long-term interest rates fall", ok:true, why:"The heavy buying pushes bond prices up. In this way, QE tries to lower long-term borrowing costs."}]},
    {id:"e2u16-cp06", lesson:"e2u16-l6", level:1, q:"A bond has a fixed coupon of 4% of its face value. Market interest rates on similar new bonds fall to 2%. What happens to the bond’s price?", options:[
-     {t:"It falls below its face value", why:"Prices fall when market rates rise. Here rates fell."},
-     {t:"It rises above its face value", ok:true, why:"Correct. Its 4% coupon is now more attractive than new bonds at 2%, so buyers pay more for it."},
-     {t:"It stays exactly at its face value", why:"The price adjusts so that its yield matches market rates."},
-     {t:"The coupon changes to 2%", why:"The coupon is fixed. The price changes instead."}]},
+     {t:"It falls below its face value", why:"Bond prices fall when market rates rise, but here rates fell."},
+     {t:"It rises above its face value", ok:true, why:"The bond’s 4% coupon is now more attractive than new bonds at 2%, so buyers pay more for it."},
+     {t:"It stays exactly at its face value", why:"The price adjusts until the bond’s yield matches market rates."},
+     {t:"The coupon changes to 2%", why:"The coupon is fixed, so the price changes instead."}]},
    {id:"e2u16-cp07", lesson:"e2u16-l7", level:3, q:"Bank Q’s deposits come mostly from large firms with balances far above the deposit insurance limit. It has put much of their money into long-term bonds. Interest rates then rise quickly. Why is Bank Q at special risk of a run?", options:[
-     {t:"Rising rates automatically raise its deposit insurance limit", why:"Deposit insurance limits are set by law and don’t rise with interest rates."},
-     {t:"Its bonds gain value when rates rise, which worries depositors who expect the bank to take on even more risk", why:"Bond prices fall when rates rise, which is the problem."},
-     {t:"Its bonds lose value as rates rise, and uninsured depositors have a strong reason to withdraw first", ok:true, why:"Right. Losses on long bonds plus large uninsured balances are the mix that brought down Silicon Valley Bank in 2023."},
-     {t:"Large firms are not allowed to keep money in banks", why:"Firms can keep deposits in banks; the risk comes from the size of their balances and the bond losses."}]},
+     {t:"Rising rates automatically raise its deposit insurance limit", why:"The limits are set by law, and they don’t rise with interest rates."},
+     {t:"Its bonds gain value when rates rise, which worries depositors who expect the bank to take on even more risk", why:"Bond prices fall when rates rise, and that’s the bank’s problem."},
+     {t:"Its bonds lose value as rates rise, and uninsured depositors have a strong reason to withdraw first", ok:true, why:"The bank has losses on long bonds and large uninsured balances. The same mix brought down Silicon Valley Bank in 2023."},
+     {t:"Large firms are not allowed to keep money in banks", why:"Firms can keep deposits in banks. The risk comes from the size of their balances and from the bond losses."}]},
    {id:"e2u16-cp08", lesson:"e2u16-l8", level:2, q:"A country taxes income at a single 20% rate, but only on income above 10,000 pesos. Elena earns 20,000; Bilal earns 50,000. What kind of tax is this?", options:[
-     {t:"Proportional, because there is only one tax rate for everyone who pays", why:"With the tax-free allowance, Elena pays 2,000 (10% of income) and Bilal 8,000 (16%). The average rate rises."},
-     {t:"Regressive, because both pay the same rate", why:"Regressive means lower incomes pay a larger share. Here they pay a smaller share."},
-     {t:"Progressive, because the average rate rises from 10% to 16%", ok:true, why:"Correct. The tax-free first 10,000 makes the average rate rise with income, even with a single rate."},
-     {t:"Indirect, because it has an allowance", why:"An income tax is a direct tax whatever its allowance."}]},
+     {t:"Proportional, because there is only one tax rate for everyone who pays", why:"The first 10,000 is tax-free, so Elena pays 2,000 (10% of her income) and Bilal pays 8,000 (16%). The average rate rises."},
+     {t:"Regressive, because both pay the same rate", why:"With a regressive tax, people with lower incomes pay a larger share. Here, they pay a smaller share."},
+     {t:"Progressive, because the average rate rises from 10% to 16%", ok:true, why:"The first 10,000 is tax-free, so the average rate rises with income, even though there’s only one rate."},
+     {t:"Indirect, because it has an allowance", why:"An income tax is a direct tax, with or without an allowance."}]},
    {id:"e2u16-cp09", lesson:"e2u16-l9", level:1, q:"Which news headline mixes up a flow and a stock?", options:[
-     {t:"“Deficit narrows to 3% of GDP as tax revenue rises”", why:"This correctly describes the deficit, a yearly flow, shrinking."},
-     {t:"“Government debt reaches 70% of GDP at the end of the fiscal year”", why:"This correctly describes the debt as a stock at one moment."},
-     {t:"“Smaller deficit means national debt is now shrinking”", ok:true, why:"Correct. A smaller deficit still adds to the debt. Only a surplus reduces it in money terms."},
+     {t:"“Deficit narrows to 3% of GDP as tax revenue rises”", why:"The deficit is a yearly flow, and the headline correctly says that it’s shrinking."},
+     {t:"“Government debt reaches 70% of GDP at the end of the fiscal year”", why:"The headline correctly treats the debt as a stock at one moment."},
+     {t:"“Smaller deficit means national debt is now shrinking”", ok:true, why:"A smaller deficit still adds to the debt. In money terms, only a surplus reduces it."},
      {t:"“Interest payments rise to 2% of GDP this year”", why:"Interest paid during a year is a flow, and the headline treats it as one."}]},
    {id:"e2u16-cp10", lesson:"e2u16-l10", level:3, q:"A country’s debt is 90% of GDP. It pays an average interest rate of 2%, nominal GDP grows by 6%, and it runs a primary deficit of 1% of GDP. What happens to its debt ratio next year?", options:[
-     {t:"It rises, because any deficit raises the ratio", why:"A deficit adds to debt, but GDP growing faster than the interest rate can more than offset it."},
-     {t:"It falls to about 87.6%: growth well above the interest rate outweighs the deficit", ok:true, why:"Correct: 90 × 1.02 ÷ 1.06 ≈ 86.6, plus the primary deficit of 1 gives about 87.6%."},
-     {t:"It stays at 90%, because debt and GDP both grow", why:"They grow at different rates, so the ratio changes."},
-     {t:"It falls to about 85.6%, because a primary deficit lowers the ratio as well as growth does", why:"A primary deficit raises the ratio. Add 1, don’t subtract it."}]},
+     {t:"It rises, because any deficit raises the ratio", why:"A deficit adds to the debt, but if GDP grows faster than the interest rate, that can more than make up for it."},
+     {t:"It falls to about 87.6%: growth well above the interest rate outweighs the deficit", ok:true, why:"90 × 1.02 ÷ 1.06 ≈ 86.6. Add the primary deficit of 1, and the ratio is about 87.6%."},
+     {t:"It stays at 90%, because debt and GDP both grow", why:"Debt and GDP grow at different rates, so the ratio changes."},
+     {t:"It falls to about 85.6%, because a primary deficit lowers the ratio as well as growth does", why:"A primary deficit raises the ratio, so add 1 and don’t subtract it."}]},
    {id:"e2u16-cp11", lesson:"e2u16-l11", level:3, q:"Two imaginary countries enter the same recession. Country A has a strongly progressive income tax and unemployment insurance for most workers. Country B relies on a flat sales tax and has little unemployment support. In which country do automatic stabilizers cushion demand more, and why?", options:[
-     {t:"Country B, because its sales tax receipts fall whenever people spend less in shops", why:"Sales tax receipts do fall, but B lacks benefits that rise and taxes that fall faster than income."},
-     {t:"Both equally, because the recession is the same", why:"Stabilizers depend on the tax and benefit system, which differs between A and B."},
-     {t:"Neither, because stabilizers need a new law to work", why:"Automatic stabilizers work without new decisions. That is what makes them automatic."},
-     {t:"Country A: its taxes fall faster than incomes, and more benefits are paid", ok:true, why:"Right. Taxes that rise with income and wide unemployment insurance are the strongest stabilizers."}]},
+     {t:"Country B, because its sales tax receipts fall whenever people spend less in shops", why:"Sales tax receipts do fall, but Country B doesn’t have benefits that rise or taxes that fall faster than income."},
+     {t:"Both equally, because the recession is the same", why:"The stabilizers depend on the tax and benefit system, and A and B have different ones."},
+     {t:"Neither, because stabilizers need a new law to work", why:"Automatic stabilizers don’t need a new law or decision. That’s why they’re called automatic."},
+     {t:"Country A: its taxes fall faster than incomes, and more benefits are paid", ok:true, why:"The strongest stabilizers are taxes that rise with income and unemployment insurance for most workers. Country A has both."}]},
    {id:"e2u16-cp12", lesson:"e2u16-l12", level:2, q:"A headline says: “Wages up 6% this year!” Inflation over the same year was 8%. Using the news-reading checklist, what is the best first comment?", options:[
-     {t:"It is a nominal figure: in real terms, wages fell by about 2%", ok:true, why:"Correct. Checking nominal versus real is on the checklist; 1.06 ÷ 1.08 − 1 ≈ −1.9%."},
-     {t:"Wages rose by 14%, because both numbers are rising", why:"Inflation reduces what wages buy. Don’t add it."},
-     {t:"The headline must be false, because wages can’t rise during inflation", why:"Wages can rise in money terms during inflation. The question is whether they rise faster than prices."},
-     {t:"It shows a stock, not a flow", why:"A yearly wage change is a flow. The key issue is nominal versus real."}]}
+     {t:"It is a nominal figure: in real terms, wages fell by about 2%", ok:true, why:"The checklist tells you to ask if a figure is nominal or real. Here, 1.06 ÷ 1.08 − 1 ≈ −1.9%."},
+     {t:"Wages rose by 14%, because both numbers are rising", why:"Inflation reduces what wages can buy, so don’t add it."},
+     {t:"The headline must be false, because wages can’t rise during inflation", why:"Wages can rise in money terms during inflation. You need to check whether they rise faster than prices."},
+     {t:"It shows a stock, not a flow", why:"A yearly change in wages is a flow. The more important question is whether it’s nominal or real."}]}
   ],
   codex:[
    {id:"money-and-its-forms", title:"Money: what it does and the forms it takes", aka:["functions of money","fiat money","crypto-assets","CBDC"], tags:["economics","money","foundations"],
@@ -1804,375 +1804,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u16-l1) ---- */
    {id:"e2u16-q01", lesson:"e2u16-l1", level:1, q:"What is the “double coincidence of wants”?", options:[
-     {t:"In barter, each side must want exactly what the other side offers, at the same time", ok:true, why:"Correct. Barter needs this match, which is rare. Money removes the need for it."},
-     {t:"Two people agreeing on a price in money", why:"Agreeing a money price is ordinary trade. The double coincidence is about matching goods in barter."},
-     {t:"Prices rising and wages rising at the same time", why:"That describes inflation and wages, not barter."},
-     {t:"A bank and a borrower both agreeing to the size and the interest rate of a new loan", why:"Loans are about credit. The term describes the matching problem in barter."}]},
+     {t:"In barter, each side must want exactly what the other side offers, at the same time", ok:true, why:"Barter only works if both sides want what the other offers, and that’s rare. With money, you don’t need this match."},
+     {t:"Two people agreeing on a price in money", why:"When two people agree on a price in money, it’s ordinary trade. The double coincidence is about matching goods in barter."},
+     {t:"Prices rising and wages rising at the same time", why:"Rising prices and wages have to do with inflation, not barter."},
+     {t:"A bank and a borrower both agreeing to the size and the interest rate of a new loan", why:"A loan is about credit. The term describes the problem of matching goods in barter."}]},
    {id:"e2u16-q02", lesson:"e2u16-l1", level:2, q:"In a country with very high inflation, shops start listing prices in US dollars, though customers still pay in the local currency. Which function has the local currency lost first?", options:[
      {t:"Medium of exchange", why:"People still pay in the local currency, so it still works as a medium of exchange."},
-     {t:"Unit of account", ok:true, why:"Right. Prices are now stated in dollars, so the local currency no longer serves as the unit for stating and comparing values."},
-     {t:"Legal tender", why:"Legal tender is a legal status, not one of the three functions. The local currency is still accepted as payment."},
-     {t:"Commodity value", why:"Fiat money has no commodity value to lose. The question is about the three functions."}]},
+     {t:"Unit of account", ok:true, why:"Prices are now stated in dollars, so people no longer use the local currency to state and compare values."},
+     {t:"Legal tender", why:"Legal tender is a legal status, not one of the three functions. People still accept the local currency as payment."},
+     {t:"Commodity value", why:"Fiat money doesn’t have any commodity value to lose. The question is about the three functions."}]},
    {id:"e2u16-q03", lesson:"e2u16-l1", level:1, q:"What gives fiat money its value?", options:[
-     {t:"A fixed amount of gold that the central bank holds for each note it prints", why:"That describes representative money. Fiat money can’t be exchanged for gold."},
-     {t:"The cost of the paper and ink", why:"A note costs very little to print. Its value is far higher than its material."},
-     {t:"Law and trust: people expect others, and the government, to accept it", ok:true, why:"Correct. Legal tender status, acceptance for taxes and a central bank that keeps its value fairly stable give fiat money its value."},
-     {t:"The number of computers that check each payment", why:"That describes some crypto-asset systems, not fiat money."}]},
+     {t:"A fixed amount of gold that the central bank holds for each note it prints", why:"Money that you can swap for gold is representative money. You can’t exchange fiat money for gold."},
+     {t:"The cost of the paper and ink", why:"It costs very little to print a note, and the note is worth far more than its paper and ink."},
+     {t:"Law and trust: people expect others, and the government, to accept it", ok:true, why:"Fiat money has value because it’s legal tender, the government accepts it for taxes, and a central bank keeps its value fairly stable."},
+     {t:"The number of computers that check each payment", why:"Some crypto-asset systems use computers to check payments. Fiat money doesn’t get its value in this way."}]},
    {id:"e2u16-q04", lesson:"e2u16-l1", level:2, q:"Ngozi saves 100,000 naira for one year. Prices rise by 10% over the year. About how much can her savings buy, in last year’s prices?", options:[
-     {t:"90,000 naira", why:"That subtracts 10% of the money. Prices rose by 10%, so divide by 1.10."},
-     {t:"110,000 naira", why:"That is what last year’s 100,000-naira basket costs now. Her savings buy less, not more."},
-     {t:"100,000 naira, because the number of notes is the same", why:"The number of notes is the same, but each note buys less."},
-     {t:"About 90,909 naira", ok:true, why:"Correct: 100,000 ÷ 1.10 = 90,909 (rounded)."}]},
+     {t:"90,000 naira", why:"You subtracted 10% of the money. Prices rose by 10%, so divide by 1.10."},
+     {t:"110,000 naira", why:"You found what last year’s 100,000-naira basket costs now. Ngozi’s savings buy less, not more."},
+     {t:"100,000 naira, because the number of notes is the same", why:"Ngozi has the same number of notes, but each note buys less."},
+     {t:"About 90,909 naira", ok:true, why:"Divide the savings by 1 plus the inflation rate: 100,000 ÷ 1.10 = 90,909 (rounded)."}]},
    {id:"e2u16-q05", lesson:"e2u16-l1", level:3, q:"A friend says: “Bitcoin is money now, because a café near me accepts it.” Using the three functions, which reply is most accurate?", options:[
-     {t:"Yes: if anyone accepts it as payment, it does all three jobs of money.", why:"Being accepted by one café shows a little use as a medium of exchange. It says nothing about the other two functions."},
-     {t:"One café shows limited use as payment, but few prices are stated in it and its value swings a lot, so it does the other two jobs poorly.", ok:true, why:"Right. Checking each function separately is how central banks and the IMF assess crypto-assets. Wide price swings weaken it as a store of value and a unit of account."},
-     {t:"No: only things issued by a government can ever be used as payment.", why:"Many things have been used as payment without a government, such as shells and cigarettes. The test is how well it does the three jobs."},
-     {t:"Yes: because its supply is fixed, its value is stable.", why:"A fixed supply doesn’t make the price stable. Its price has often moved by large amounts."}]},
+     {t:"Yes: if anyone accepts it as payment, it does all three jobs of money.", why:"One café shows that people use bitcoin a little as a medium of exchange. It doesn’t tell you anything about the other two functions."},
+     {t:"One café shows limited use as payment, but few prices are stated in it and its value swings a lot, so it does the other two jobs poorly.", ok:true, why:"Central banks and the IMF check each function separately when they assess crypto-assets. Wide price swings make bitcoin weaker as a store of value and a unit of account."},
+     {t:"No: only things issued by a government can ever be used as payment.", why:"People have paid with many things that didn’t come from a government, such as shells and cigarettes. You need to ask how well something does the three jobs."},
+     {t:"Yes: because its supply is fixed, its value is stable.", why:"A fixed supply doesn’t make the price stable. The price of bitcoin has often moved by large amounts."}]},
    {id:"e2u16-q06", lesson:"e2u16-l1", level:2, q:"According to the Bank of England’s 2014 estimate, what made up about 97% of broad money in the United Kingdom?", options:[
      {t:"Banknotes", why:"Notes and coins together were only about 3% of broad money."},
-     {t:"Gold held by the central bank", why:"The pound is fiat money. Gold isn’t part of the money people spend."},
-     {t:"Bank deposits", ok:true, why:"Correct. Most money is the balances in bank accounts, which Lesson 2 shows are mostly created by bank lending."},
-     {t:"Crypto-assets", why:"Crypto-assets are not counted in broad money, and they were a tiny share of payments."}]},
+     {t:"Gold held by the central bank", why:"The pound is fiat money, and people don’t spend gold."},
+     {t:"Bank deposits", ok:true, why:"Most money is the balances in bank accounts. Lesson 2 shows that bank lending creates most of them."},
+     {t:"Crypto-assets", why:"Crypto-assets don’t count as broad money, and they were a tiny share of payments."}]},
    /* ---- Lesson 2 (e2u16-l2) ---- */
    {id:"e2u16-q07", lesson:"e2u16-l2", level:1, q:"Which item is a **liability** for a commercial bank?", options:[
      {t:"A loan the bank made to a farmer", why:"The farmer owes the bank, so the loan is an asset for the bank."},
-     {t:"The bank’s reserves at the central bank", why:"Reserves are money the bank holds, so they are an asset."},
-     {t:"A customer’s deposit", ok:true, why:"Correct. The bank owes the deposit to the customer, so it is a liability."},
-     {t:"Government bonds the bank owns", why:"Bonds the bank owns are assets: the government owes the bank."}]},
+     {t:"The bank’s reserves at the central bank", why:"Reserves are money that the bank holds, so they’re an asset."},
+     {t:"A customer’s deposit", ok:true, why:"The bank owes the deposit to the customer, so it’s a liability."},
+     {t:"Government bonds the bank owns", why:"The government owes the bank money for these bonds, so they’re an asset."}]},
    {id:"e2u16-q08", lesson:"e2u16-l2", level:2, q:"A bank lends 1,000,000 yen to Takeshi’s café and credits the café’s account. What happens to the amount of money in the economy at that moment?", options:[
-     {t:"It rises by 1,000,000 yen", ok:true, why:"Right. The loan creates a new deposit, and deposits are money. No one else’s balance fell."},
-     {t:"It stays the same, because the yen came from other savers", why:"The bank didn’t reduce anyone’s deposit. It wrote a new one."},
-     {t:"It falls, because the bank now has less money", why:"The bank’s assets (the loan) and liabilities (the deposit) both rose."},
-     {t:"It rises only after the café spends the money", why:"The deposit exists as soon as the loan is made. Spending moves it; it doesn’t create it."}]},
+     {t:"It rises by 1,000,000 yen", ok:true, why:"The loan creates a new deposit, and deposits are money. Nobody else’s balance fell."},
+     {t:"It stays the same, because the yen came from other savers", why:"The bank didn’t take anything from another saver’s deposit. It wrote a new one."},
+     {t:"It falls, because the bank now has less money", why:"The bank’s assets (the loan) and its liabilities (the deposit) both rose."},
+     {t:"It rises only after the café spends the money", why:"The deposit exists as soon as the bank makes the loan. When the café spends it, the money only moves."}]},
    {id:"e2u16-q09", lesson:"e2u16-l2", level:2, q:"Olu repays a 200,000-naira loan in full from his bank account. What happens to the money supply?", options:[
-     {t:"It rises, because the bank now has 200,000 more", why:"The bank’s loan asset and Olu’s deposit both shrink. The bank doesn’t gain new money."},
-     {t:"It falls by 200,000 naira", ok:true, why:"Correct. Repaying a loan removes the deposit and the loan together, so that money no longer exists."},
+     {t:"It rises, because the bank now has 200,000 more", why:"The bank’s loan and Olu’s deposit both shrink, so the bank doesn’t gain any new money."},
+     {t:"It falls by 200,000 naira", ok:true, why:"When Olu repays the loan, the deposit and the loan disappear together, so that money no longer exists."},
      {t:"It stays the same, because the money moves to the bank’s vault", why:"No cash moves to a vault. The deposit is cancelled against the loan."},
-     {t:"It falls by 20,000, the bank’s reserve share", why:"The whole 200,000-naira deposit is removed, not a share of it."}]},
+     {t:"It falls by 20,000, the bank’s reserve share", why:"The whole deposit of 200,000 naira is removed, not only a share of it."}]},
    {id:"e2u16-q10", lesson:"e2u16-l2", level:1, q:"In a balance sheet, what is a bank’s capital?", options:[
-     {t:"The cash in its vaults", why:"Vault cash is part of reserves, an asset."},
-     {t:"The total of all deposits", why:"Deposits are liabilities: money the bank owes customers."},
-     {t:"The total of all the loans it has made to households, firms and governments", why:"Loans are assets: money owed to the bank."},
-     {t:"Assets minus liabilities: the owners’ stake, which absorbs losses first", ok:true, why:"Correct. Capital is what would be left for the owners if all assets were sold and all debts paid."}]},
+     {t:"The cash in its vaults", why:"The cash in the vaults is part of the bank’s reserves, so it’s an asset."},
+     {t:"The total of all deposits", why:"Deposits are liabilities, because the bank owes this money to its customers."},
+     {t:"The total of all the loans it has made to households, firms and governments", why:"Loans are assets, because other people owe this money to the bank."},
+     {t:"Assets minus liabilities: the owners’ stake, which absorbs losses first", ok:true, why:"If the bank sold all its assets and paid all its debts, the capital would be left for the owners."}]},
    {id:"e2u16-q11", lesson:"e2u16-l2", level:3, q:"A news article says: “Banks can only lend what savers deposit, so higher saving will lead to more loans.” Which response best reflects the Bank of England’s 2014 explanation?", options:[
-     {t:"The article is right: loans are made from existing deposits.", why:"The 2014 article says banks don’t simply lend out deposits that savers have placed with them."},
-     {t:"Loans mostly create new deposits; lending depends on profit, risk, demand, rules and the central bank’s interest rate.", ok:true, why:"Right. Causation mostly runs from loans to deposits, and lending is limited by other factors, not by a fixed pool of savings."},
+     {t:"The article is right: loans are made from existing deposits.", why:"The 2014 article says that banks don’t just lend out the deposits that savers have placed with them."},
+     {t:"Loans mostly create new deposits; lending depends on profit, risk, demand, rules and the central bank’s interest rate.", ok:true, why:"Loans mostly lead to deposits, not the other way round. Lending is limited by other factors, not by a fixed pool of savings."},
      {t:"Only the central bank can create deposits, so saving makes no difference.", why:"Commercial banks create most deposits when they lend."},
-     {t:"Banks lend ten times what is saved, because of the money multiplier.", why:"The 2014 article argued the multiplier story gets the order wrong in practice."}]},
+     {t:"Banks lend ten times what is saved, because of the money multiplier.", why:"The 2014 article argued that the multiplier story gets the order wrong in practice."}]},
    {id:"e2u16-q12", lesson:"e2u16-l2", level:3, q:"Bank A grows its lending much faster than all the other banks. Its customers spend their new deposits by paying people at other banks. What problem does Bank A face first?", options:[
-     {t:"It runs out of banknotes to print", why:"Commercial banks don’t print banknotes. The issue is settling payments."},
-     {t:"Its capital automatically rises", why:"Capital doesn’t rise just because lending grows. If anything, the capital cushion becomes thinner."},
-     {t:"It keeps losing reserves to other banks when payments are settled", ok:true, why:"Correct. Payments out exceed payments in, so Bank A must send reserves to other banks. This is one limit on lending much faster than rivals."},
-     {t:"The money its customers spend disappears from the banking system altogether", why:"The money moves to other banks as deposits. It is destroyed only when loans are repaid."}]},
+     {t:"It runs out of banknotes to print", why:"Commercial banks don’t print banknotes. Bank A’s problem is settling its payments."},
+     {t:"Its capital automatically rises", why:"Capital doesn’t rise just because a bank lends more. If anything, the capital cushion gets thinner."},
+     {t:"It keeps losing reserves to other banks when payments are settled", ok:true, why:"More money leaves Bank A than comes in, so it has to send reserves to other banks. This is one reason why a bank can’t lend much faster than its rivals."},
+     {t:"The money its customers spend disappears from the banking system altogether", why:"The money moves to other banks as deposits. It’s destroyed only when loans are repaid."}]},
    /* ---- Lesson 3 (e2u16-l3) ---- */
    {id:"e2u16-q13", lesson:"e2u16-l3", level:1, q:"What is the main difference between simple and compound interest?", options:[
-     {t:"Compound interest is always charged at a higher rate", why:"The rate can be the same. The difference is what the interest is calculated on."},
-     {t:"With compound interest, interest is also earned on earlier interest", ok:true, why:"Correct. Simple interest is paid only on the principal; compound interest is paid on the growing balance."},
-     {t:"Simple interest is only used by central banks", why:"Simple interest appears in many ordinary contracts. Central banks are not the point here."},
-     {t:"Compound interest ignores inflation, while simple interest always includes it", why:"Neither one adjusts for inflation. That is the difference between nominal and real rates."}]},
+     {t:"Compound interest is always charged at a higher rate", why:"Both can have the same rate. The difference is what the interest is calculated on."},
+     {t:"With compound interest, interest is also earned on earlier interest", ok:true, why:"Simple interest is paid only on the principal, but compound interest is paid on the growing balance."},
+     {t:"Simple interest is only used by central banks", why:"You’ll find simple interest in many ordinary contracts, so it isn’t only for central banks."},
+     {t:"Compound interest ignores inflation, while simple interest always includes it", why:"Neither kind adjusts for inflation. You take inflation into account when you turn a nominal rate into a real one."}]},
    {id:"e2u16-q14", lesson:"e2u16-l3", level:2, q:"50,000 yen earns 4% a year, compounded once a year, for 5 years. Which calculation gives the final balance?", options:[
-     {t:"50,000 × 0.04 × 5", why:"That gives the simple interest only (10,000 yen), not the compound balance."},
-     {t:"50,000 × 1.20", why:"That adds 4% five times as simple interest (20%). Compounding multiplies by 1.04 each year."},
-     {t:"50,000 × 1.04⁵", ok:true, why:"Correct. Multiply by 1.04 once for each year: about 60,833 yen."},
-     {t:"50,000 × 4 × 5", why:"That uses 4 instead of 0.04 and is simple, not compound."}]},
+     {t:"50,000 × 0.04 × 5", why:"You’d only get the simple interest (10,000 yen), not the balance with compound interest."},
+     {t:"50,000 × 1.20", why:"This adds 4% five times as simple interest (20%). With compounding, you multiply by 1.04 each year."},
+     {t:"50,000 × 1.04⁵", ok:true, why:"You multiply by 1.04 once for each year, and the balance is about 60,833 yen."},
+     {t:"50,000 × 4 × 5", why:"This uses 4 instead of 0.04, and it’s simple interest, not compound."}]},
    {id:"e2u16-q15", lesson:"e2u16-l3", level:2, q:"A bond pays a nominal rate of 2% a year. Inflation is 5%. About what is the real interest rate?", options:[
-     {t:"About +7%", why:"That adds inflation. Inflation reduces buying power, so subtract it."},
-     {t:"About +3%", why:"That subtracts the wrong way round (5 − 2). The nominal rate comes first."},
-     {t:"About 0%, because the two cancel out", why:"They don’t cancel. 2% less 5% is negative."},
-     {t:"About −3%", ok:true, why:"Correct: 2 − 5 = −3% (exactly 1.02 ÷ 1.05 − 1 = about −2.9%)."}]},
+     {t:"About +7%", why:"You added inflation. It reduces buying power, so subtract it."},
+     {t:"About +3%", why:"You subtracted the wrong way round (5 − 2). Start with the nominal rate."},
+     {t:"About 0%, because the two cancel out", why:"The two rates don’t cancel each other out. If you take 5% away from 2%, the result is negative."},
+     {t:"About −3%", ok:true, why:"Subtract inflation from the nominal rate: 2 − 5 = −3%. With the exact method, it’s 1.02 ÷ 1.05 − 1 = about −2.9%."}]},
    {id:"e2u16-q16", lesson:"e2u16-l3", level:3, q:"Inflation turns out much higher than anyone expected when many fixed-rate loans were made. Who gains and who loses, in real terms?", options:[
-     {t:"Borrowers gain and lenders lose, because debts are repaid with money that buys less", ok:true, why:"Right. The nominal payments are fixed, but each unit of money buys less, so the real burden falls for borrowers and the real return falls for lenders."},
-     {t:"Lenders gain, because higher inflation raises all the interest rates on existing loans as well", why:"Fixed-rate loans keep their rate. Higher inflation lowers the real rate on them."},
-     {t:"Neither gains, because nominal amounts don’t change", why:"Nominal amounts stay the same, but buying power changes. That shifts real value from lenders to borrowers."},
-     {t:"Both gain, because prices rise for everyone", why:"Rising prices don’t make everyone better off. Here value shifts from one side to the other."}]},
+     {t:"Borrowers gain and lenders lose, because debts are repaid with money that buys less", ok:true, why:"The nominal payments are fixed, but the money buys less. In real terms, borrowers pay back less and lenders receive less."},
+     {t:"Lenders gain, because higher inflation raises all the interest rates on existing loans as well", why:"Loans with a fixed rate keep that rate. Higher inflation lowers the real rate on them."},
+     {t:"Neither gains, because nominal amounts don’t change", why:"The nominal amounts stay the same, but they buy less. This moves real value from lenders to borrowers."},
+     {t:"Both gain, because prices rise for everyone", why:"Rising prices don’t make everyone better off. Here, value moves from one side to the other."}]},
    {id:"e2u16-q17", lesson:"e2u16-l3", level:1, q:"Why does a small new shop usually pay a higher interest rate than its national government?", options:[
-     {t:"Shops always borrow for longer periods", why:"The loan length can be the same. The main reason is risk."},
-     {t:"Lenders see a higher risk that the shop won’t repay, so they add a risk premium", ok:true, why:"Correct. The extra interest pays the lender for the greater chance of loss."},
-     {t:"Inflation is higher for small shops than for governments, so lenders charge them more", why:"Expected inflation is the same for both borrowers in one economy."},
+     {t:"Shops always borrow for longer periods", why:"The loans can have the same length. The main reason is risk."},
+     {t:"Lenders see a higher risk that the shop won’t repay, so they add a risk premium", ok:true, why:"The lender is more likely to lose money on a small new shop, so it asks for extra interest."},
+     {t:"Inflation is higher for small shops than for governments, so lenders charge them more", why:"In one economy, expected inflation is the same for both borrowers."},
      {t:"Governments are not allowed to pay interest", why:"Governments pay interest on their bonds (Lessons 9 and 10)."}]},
    {id:"e2u16-q18", lesson:"e2u16-l3", level:3, q:"Two lenders both say “12% a year”. Lender A adds interest once a year. Lender B adds 1% every month. After one year, how do the two compare?", options:[
-     {t:"They are the same: 12% is 12%", why:"How often interest is added matters. Monthly compounding adds interest on interest within the year."},
-     {t:"Lender A costs more, because it adds the interest all at once", why:"Adding interest once a year means no interest on interest within the year, so it costs less."},
-     {t:"Lender B costs a little more: about 12.68% over the year", ok:true, why:"Correct: 1.01¹² − 1 = 0.1268. This is why many countries require a yearly rate that includes compounding."},
-     {t:"Lender B costs 144% a year (12 × 12)", why:"Each month adds 1%, not 12%. The yearly total is about 12.68%."}]},
+     {t:"They are the same: 12% is 12%", why:"It matters how often interest is added. With monthly compounding, you pay interest on interest within the year."},
+     {t:"Lender A costs more, because it adds the interest all at once", why:"If interest is added once a year, there’s no interest on interest within the year, so Lender A costs less."},
+     {t:"Lender B costs a little more: about 12.68% over the year", ok:true, why:"1.01¹² − 1 = 0.1268, so Lender B costs about 12.68%. Because of this, many countries require lenders to show a yearly rate that includes compounding."},
+     {t:"Lender B costs 144% a year (12 × 12)", why:"Lender B adds 1% each month, not 12%. Over the year, that’s about 12.68%."}]},
    /* ---- Lesson 4 (e2u16-l4) ---- */
    {id:"e2u16-q19", lesson:"e2u16-l4", level:1, q:"Who are a central bank’s main customers?", options:[
-     {t:"Households opening savings accounts", why:"In most countries, households can’t open accounts at the central bank. They use commercial banks."},
-     {t:"Commercial banks and the government", ok:true, why:"Correct. Banks hold reserves there, and the government usually keeps its accounts there."},
-     {t:"Foreign tourists changing money", why:"Tourists use commercial banks or exchange offices."},
-     {t:"Companies listed on the stock market", why:"Companies bank with commercial banks, not the central bank."}]},
+     {t:"Households opening savings accounts", why:"In most countries, households can’t open accounts at the central bank, so they use commercial banks."},
+     {t:"Commercial banks and the government", ok:true, why:"Banks hold their reserves at the central bank, and the government usually has its accounts there too."},
+     {t:"Foreign tourists changing money", why:"Tourists change money at commercial banks or exchange offices."},
+     {t:"Companies listed on the stock market", why:"Companies have their accounts at commercial banks, not at the central bank."}]},
    {id:"e2u16-q20", lesson:"e2u16-l4", level:2, q:"As of December 2026, which price index does the US Federal Reserve use for its 2% inflation goal?", options:[
-     {t:"The personal consumption expenditures (PCE) price index", ok:true, why:"Correct. The Fed states its goal as 2% annual change in the PCE price index."},
+     {t:"The personal consumption expenditures (PCE) price index", ok:true, why:"The Fed states its goal as a 2% annual change in the PCE price index."},
      {t:"The consumer price index (CPI), like most other central banks", why:"Most central banks use a CPI, but the Fed uses the PCE index."},
-     {t:"The euro area HICP", why:"The HICP is the ECB’s index for the euro area."},
-     {t:"The GDP deflator", why:"The GDP deflator covers the whole economy’s output. The Fed’s goal uses the PCE index."}]},
+     {t:"The euro area HICP", why:"The ECB uses the HICP for the euro area."},
+     {t:"The GDP deflator", why:"The GDP deflator covers the whole economy’s output, but the Fed’s goal uses the PCE index."}]},
    {id:"e2u16-q21", lesson:"e2u16-l4", level:2, q:"India’s inflation target is 4% with a band of 2% to 6%. Suppose inflation is 5.5%. Which statement is accurate?", options:[
-     {t:"Inflation is below the target", why:"5.5% is above the 4% target."},
+     {t:"Inflation is below the target", why:"Inflation is 5.5%, and that’s above the 4% target."},
      {t:"Inflation is outside the band, because it is above the 4% target", why:"The band goes up to 6%, so 5.5% is inside it."},
-     {t:"Inflation is above the target but inside the band", ok:true, why:"Correct: 5.5% is 1.5 percentage points above 4%, and below the 6% top of the band."},
+     {t:"Inflation is above the target but inside the band", ok:true, why:"5.5% is 1.5 percentage points above the 4% target, and it’s below the top of the band at 6%."},
      {t:"Inflation is exactly on target", why:"The target is 4%, not 5.5%."}]},
    {id:"e2u16-q22", lesson:"e2u16-l4", level:1, q:"What is the “time-inconsistency” argument for central bank independence?", options:[
-     {t:"Central banks can’t predict inflation accurately over time", why:"Forecasting is hard, but that isn’t the argument."},
-     {t:"Interest rates take time to affect the economy", why:"That describes lags (Lesson 5), not time inconsistency."},
+     {t:"Central banks can’t predict inflation accurately over time", why:"Forecasting is hard, but the argument isn’t about that."},
+     {t:"Interest rates take time to affect the economy", why:"When rates need time to affect the economy, it’s called a lag (Lesson 5). Time inconsistency is something else."},
      {t:"Governments change too often to set any policy", why:"The argument is about temptation and trust. It isn’t about how often governments change."},
-     {t:"A government may promise low inflation but later be tempted to use cheap money for a short boom, so its promise isn’t believed", ok:true, why:"Correct. Giving the decision to an independent bank with a clear target makes low inflation more believable."}]},
+     {t:"A government may promise low inflation but later be tempted to use cheap money for a short boom, so its promise isn’t believed", ok:true, why:"If an independent bank with a clear target makes the decision, people find it easier to believe that inflation will stay low."}]},
    {id:"e2u16-q23", lesson:"e2u16-l4", level:3, q:"A politician says: “Our central bank is unelected, so it should simply follow the finance minister’s instructions on interest rates.” Which reply fairly states both sides?", options:[
-     {t:"The politician is wrong, because independence is always better.", why:"This takes a side. The lesson presents arguments on both sides."},
-     {t:"Supporters say independence guards against political pressure and lowers inflation. Critics say unelected officials need more control by voters. Public reporting tries to balance the two.", ok:true, why:"Right. This gives the main argument and evidence for independence, the main criticism, and how countries try to balance them."},
-     {t:"The politician is right, because studies show independence does nothing to inflation.", why:"In rich countries, independence goes with lower inflation. Critics ask whether one causes the other."},
-     {t:"Central banks are private companies, so the government has no say.", why:"Most central banks are public institutions. Governments or laws usually set their mandates."}]},
+     {t:"The politician is wrong, because independence is always better.", why:"This reply takes a side, but the lesson gives arguments on both sides."},
+     {t:"Supporters say independence guards against political pressure and lowers inflation. Critics say unelected officials need more control by voters. Public reporting tries to balance the two.", ok:true, why:"This reply gives the main argument and evidence for independence and the main criticism. It also says how countries try to balance them."},
+     {t:"The politician is right, because studies show independence does nothing to inflation.", why:"In rich countries, independence goes together with lower inflation. Critics ask whether one causes the other."},
+     {t:"Central banks are private companies, so the government has no say.", why:"Most central banks are public institutions, and governments or laws usually set their mandates."}]},
    {id:"e2u16-q24", lesson:"e2u16-l4", level:3, q:"Rosa reads that one country’s central bank “defines price stability itself”, while another’s target “is set by the government”. What does this tell her?", options:[
-     {t:"The first has goal independence; the second has instrument independence at most", ok:true, why:"Correct. Choosing your own target is goal independence. When the government sets the target, the bank can at most choose how to reach it."},
-     {t:"Both banks have the same kind of independence, because both set their own interest rates", why:"Who sets the goal is exactly what separates goal from instrument independence."},
-     {t:"The second bank can’t set interest rates", why:"A bank can set rates freely even when the government sets the target, as the Bank of England does."},
-     {t:"The first bank has no mandate", why:"It still has a mandate in law, such as price stability. It defines the number itself."}]},
+     {t:"The first has goal independence; the second has instrument independence at most", ok:true, why:"A bank that chooses its own target has goal independence. When the government sets the target, the bank can at most choose how to reach it."},
+     {t:"Both banks have the same kind of independence, because both set their own interest rates", why:"The two banks differ in who sets the goal, and this separates goal independence from instrument independence."},
+     {t:"The second bank can’t set interest rates", why:"Even when the government sets the target, a bank can set rates freely. The Bank of England does this."},
+     {t:"The first bank has no mandate", why:"The first bank still has a mandate in law, such as price stability. It only defines the number itself."}]},
    /* ---- Lesson 5 (e2u16-l5) ---- */
    {id:"e2u16-q25", lesson:"e2u16-l5", level:1, q:"What is a central bank’s policy rate?", options:[
      {t:"The rate that every bank must charge its customers on home loans and other long-term loans, set by law each year", why:"Banks set their own loan rates. They usually follow the policy rate but add a margin."},
-     {t:"The key short-term interest rate that the central bank sets or aims for, usually for overnight loans of reserves", ok:true, why:"Correct. Other short-term rates stay close to it, and longer rates are influenced by it."},
-     {t:"The inflation rate the central bank aims for", why:"That is the inflation target, not the policy rate."},
-     {t:"The tax rate on interest income", why:"Taxes are set by the government, not the central bank."}]},
+     {t:"The key short-term interest rate that the central bank sets or aims for, usually for overnight loans of reserves", ok:true, why:"Other short-term rates stay close to the policy rate, and it also influences longer rates."},
+     {t:"The inflation rate the central bank aims for", why:"The inflation rate that a central bank aims for is its inflation target."},
+     {t:"The tax rate on interest income", why:"The government sets taxes, not the central bank."}]},
    {id:"e2u16-q26", lesson:"e2u16-l5", level:2, q:"Why do central banks base rate decisions on inflation forecasts rather than only on today’s inflation?", options:[
-     {t:"Because today’s inflation is a secret", why:"Inflation figures are published by statistics offices."},
-     {t:"Because forecasts are always accurate", why:"Forecasts are often wrong. Central banks use them because they must act ahead of time."},
-     {t:"Because a rate change takes a year or more to have its full effect", ok:true, why:"Correct. A decision today mostly affects inflation in the future, so the bank must look ahead."},
-     {t:"Because the law forbids them to look at past data when they decide", why:"Central banks study past data closely. The reason is the lag."}]},
+     {t:"Because today’s inflation is a secret", why:"Inflation isn’t a secret. Statistics offices publish the figures."},
+     {t:"Because forecasts are always accurate", why:"Forecasts are often wrong. Central banks use them because they have to act ahead of time."},
+     {t:"Because a rate change takes a year or more to have its full effect", ok:true, why:"Today’s decision mostly affects inflation in the future, so the bank has to look ahead."},
+     {t:"Because the law forbids them to look at past data when they decide", why:"Central banks study past data closely. They use forecasts because rate changes work with a lag."}]},
    {id:"e2u16-q27", lesson:"e2u16-l5", level:2, q:"A central bank raises its rate, and foreign investors move money into the country to earn the higher return. What usually happens next through this channel?", options:[
-     {t:"The currency tends to rise, making imports cheaper and helping to lower inflation", ok:true, why:"Right. This is the exchange-rate channel of monetary policy."},
-     {t:"The currency tends to fall, making imports more expensive and pushing inflation up", why:"Money flowing in usually raises demand for the currency, so its value tends to rise."},
+     {t:"The currency tends to rise, making imports cheaper and helping to lower inflation", ok:true, why:"Economists call this the exchange-rate channel of monetary policy."},
+     {t:"The currency tends to fall, making imports more expensive and pushing inflation up", why:"When money flows in, more people usually want the currency, so its value tends to rise."},
      {t:"Nothing: exchange rates don’t respond to interest rates", why:"Interest rates are one of the main things that move exchange rates."},
-     {t:"Exports become easier to sell", why:"A stronger currency makes exports more expensive for foreign buyers."}]},
+     {t:"Exports become easier to sell", why:"When the currency is stronger, exports are more expensive for foreign buyers."}]},
    {id:"e2u16-q28", lesson:"e2u16-l5", level:1, q:"What is quantitative easing?", options:[
-     {t:"Printing new banknotes and sending them directly to every household, so that people can spend more in shops", why:"QE doesn’t hand out banknotes. It creates reserves to buy bonds."},
-     {t:"Lowering taxes to increase spending", why:"That is fiscal policy, decided by the government."},
-     {t:"Raising the policy rate in small steps", why:"QE is used when rates are near zero and can’t be cut further."},
-     {t:"Creating central bank reserves to buy large amounts of longer-term bonds, to lower long-term interest rates", ok:true, why:"Correct. It was widely used after 2008, when policy rates were near zero."}]},
+     {t:"Printing new banknotes and sending them directly to every household, so that people can spend more in shops", why:"In QE, the central bank doesn’t hand out banknotes. It creates reserves to buy bonds."},
+     {t:"Lowering taxes to increase spending", why:"The government decides on taxes, and that’s fiscal policy."},
+     {t:"Raising the policy rate in small steps", why:"Central banks use QE when rates are near zero and can’t be cut any further."},
+     {t:"Creating central bank reserves to buy large amounts of longer-term bonds, to lower long-term interest rates", ok:true, why:"Many central banks used QE after 2008, when policy rates were near zero."}]},
    {id:"e2u16-q29", lesson:"e2u16-l5", level:3, q:"After a jump in world energy prices, inflation rises to 7% while unemployment starts to rise. What dilemma does the central bank face?", options:[
-     {t:"None: it should always cut rates when unemployment rises", why:"Cutting could push inflation even higher. The bank must weigh both goals."},
-     {t:"Raising rates may bring inflation down but could cost more jobs; waiting may let high inflation become expected", ok:true, why:"Right. Supply shocks create this trade-off, and people disagree about how fast to bring inflation back."},
+     {t:"None: it should always cut rates when unemployment rises", why:"A cut could push inflation even higher, so the bank has to weigh both goals."},
+     {t:"Raising rates may bring inflation down but could cost more jobs; waiting may let high inflation become expected", ok:true, why:"A supply shock like this one makes the bank choose between two problems, and people disagree about how fast to bring inflation back."},
      {t:"It can lower world energy prices directly by raising its interest rate, which solves both problems at once", why:"Interest rates don’t set world energy prices. They work through demand and expectations."},
-     {t:"It should use QE, because rates are near zero", why:"Nothing suggests rates are near zero, and QE adds stimulus, which isn’t what high inflation calls for."}]},
+     {t:"It should use QE, because rates are near zero", why:"The question doesn’t say that rates are near zero. QE would also add stimulus, and that doesn’t help against high inflation."}]},
    {id:"e2u16-q30", lesson:"e2u16-l5", level:3, q:"Two people discuss QE. Ama says it lowered long-term interest rates and helped prevent a deeper recession. Ben says it raised house and share prices, helping people who already owned them. What is the fairest summary?", options:[
-     {t:"Ama is right and Ben is wrong", why:"Both points are made in research and debate. The lesson doesn’t pick a side."},
-     {t:"Ben is right and Ama is wrong", why:"Most studies find QE did lower long-term rates, as Ama says."},
-     {t:"Both describe effects found or argued in research; economists still debate how large each was", ok:true, why:"Correct. The evidence that QE lowered long-term rates is fairly strong; the size of its effects on wealth and growth is still debated."},
-     {t:"Neither is right, because QE has no effect on interest rates, house prices, share prices or anything else", why:"Studies generally find effects on long-term interest rates at least."}]},
+     {t:"Ama is right and Ben is wrong", why:"Both points come up in research and debate, and the lesson doesn’t pick a side."},
+     {t:"Ben is right and Ama is wrong", why:"Most studies find that QE did lower long-term rates, as Ama says."},
+     {t:"Both describe effects found or argued in research; economists still debate how large each was", ok:true, why:"The evidence that QE lowered long-term rates is fairly strong. Economists still debate how much it affected wealth and growth."},
+     {t:"Neither is right, because QE has no effect on interest rates, house prices, share prices or anything else", why:"Studies generally find that QE affects at least long-term interest rates."}]},
    /* ---- Lesson 6 (e2u16-l6) ---- */
    {id:"e2u16-q31", lesson:"e2u16-l6", level:1, q:"What does a person who holds a company’s bond have?", options:[
-     {t:"A loan to the company, with fixed interest and repayment", ok:true, why:"Correct. A bondholder is a lender, not an owner."},
-     {t:"Part ownership of the company and a vote at its yearly meeting", why:"That describes a shareholder."},
-     {t:"A right to all the company’s profits", why:"Bondholders receive fixed payments, not a share of profits."},
-     {t:"A deposit protected by deposit insurance", why:"Bonds are not bank deposits and are not covered by deposit insurance."}]},
+     {t:"A loan to the company, with fixed interest and repayment", ok:true, why:"A bondholder lends money to the company and doesn’t own any part of it."},
+     {t:"Part ownership of the company and a vote at its yearly meeting", why:"A shareholder owns part of the company and can vote, but a bondholder can’t."},
+     {t:"A right to all the company’s profits", why:"Bondholders receive fixed payments, not a share of the profits."},
+     {t:"A deposit protected by deposit insurance", why:"A bond isn’t a bank deposit, so deposit insurance doesn’t cover it."}]},
    {id:"e2u16-q32", lesson:"e2u16-l6", level:2, q:"A bond’s price falls from 100,000 to 95,000 while its coupon stays the same. What happens to its yield?", options:[
-     {t:"It falls", why:"Paying less for the same payments gives a higher return, not a lower one."},
+     {t:"It falls", why:"If you pay less for the same payments, your return is higher, not lower."},
      {t:"It stays the same, because the coupon is fixed", why:"The coupon is fixed, but the yield depends on the price you pay."},
-     {t:"It becomes zero", why:"The bond still pays its coupon and face value."},
-     {t:"It rises", ok:true, why:"Correct. A buyer now pays less for the same payments, so the return is higher. Price and yield move in opposite directions."}]},
+     {t:"It becomes zero", why:"The bond still pays its coupon and its face value, so there’s still a yield."},
+     {t:"It rises", ok:true, why:"A buyer now pays less for the same payments, so the return is higher. Price and yield move in opposite directions."}]},
    {id:"e2u16-q33", lesson:"e2u16-l6", level:2, q:"Leila buys shares of a large company on the stock exchange from another investor. Who receives her money?", options:[
-     {t:"The company, which uses it to build factories", why:"The company receives money only when it first sells shares (the primary market)."},
-     {t:"The investor who sold the shares", ok:true, why:"Correct. On the secondary market, money passes between investors."},
-     {t:"The central bank", why:"The central bank isn’t part of a share trade between investors."},
-     {t:"The government, as a tax", why:"There may be a small tax or fee in some countries, but the price goes to the seller."}]},
+     {t:"The company, which uses it to build factories", why:"The company only receives money when it first sells the shares (the primary market)."},
+     {t:"The investor who sold the shares", ok:true, why:"On the secondary market, investors buy from and sell to each other, so the money goes to the seller."},
+     {t:"The central bank", why:"The central bank isn’t involved when investors trade shares with each other."},
+     {t:"The government, as a tax", why:"Some countries charge a small tax or fee, but the price goes to the seller."}]},
    {id:"e2u16-q34", lesson:"e2u16-l6", level:2, q:"A bond pays 210,000 naira in one year. The market interest rate is 5%. What is its price today?", options:[
-     {t:"199,500 naira", why:"That subtracts 5% of 210,000. Discounting divides by 1.05."},
-     {t:"220,500 naira", why:"That multiplies by 1.05. To find the price today, divide."},
-     {t:"200,000 naira", ok:true, why:"Correct: 210,000 ÷ 1.05 = 200,000."},
-     {t:"210,000 naira", why:"A payment a year away is worth less today when rates are positive."}]},
+     {t:"199,500 naira", why:"You subtracted 5% of 210,000. To discount a payment, divide it by 1.05."},
+     {t:"220,500 naira", why:"You multiplied by 1.05. To find the price today, divide."},
+     {t:"200,000 naira", ok:true, why:"Divide the payment by 1 plus the rate: 210,000 ÷ 1.05 = 200,000."},
+     {t:"210,000 naira", why:"When rates are positive, a payment that’s a year away is worth less today."}]},
    {id:"e2u16-q35", lesson:"e2u16-l6", level:3, q:"A central bank unexpectedly raises interest rates. Within minutes, both bond prices and share prices fall. Which explanation fits this lesson?", options:[
-     {t:"Higher rates make fixed future payments and expected profits worth less today, and make new bonds more attractive", ok:true, why:"Right. Both kinds of security are priced by discounting future payments, so a higher rate lowers both."},
-     {t:"The central bank sold all its shares", why:"Most central banks don’t hold company shares, and the effect works through discounting."},
-     {t:"Companies must pay higher dividends to shareholders when interest rates rise, so their profits shrink", why:"Companies don’t have to raise dividends. Higher rates usually lower share prices."},
-     {t:"Prices fell by chance and are unrelated to the rate rise", why:"The timing and the discounting logic link the two."}]},
+     {t:"Higher rates make fixed future payments and expected profits worth less today, and make new bonds more attractive", ok:true, why:"To price bonds and shares, investors discount future payments. A higher rate lowers the value of both."},
+     {t:"The central bank sold all its shares", why:"Most central banks don’t hold company shares. The prices fall because investors discount future payments more."},
+     {t:"Companies must pay higher dividends to shareholders when interest rates rise, so their profits shrink", why:"Companies don’t have to raise dividends when rates rise. Share prices usually fall for a different reason."},
+     {t:"Prices fell by chance and are unrelated to the rate rise", why:"The prices fell right after the rate rise, and discounting explains why, so it wasn’t chance."}]},
    {id:"e2u16-q36", lesson:"e2u16-l6", level:3, q:"A commentator says: “Share prices doubled in a year, but profits barely changed. It must be a bubble.” Which response is fairest?", options:[
-     {t:"It is certainly a bubble: prices can never rise faster than profits", why:"Prices can rise if expected future profits rise or interest rates fall. That alone doesn’t prove a bubble."},
-     {t:"It can’t be a bubble, because markets always price assets correctly", why:"The behavioral view, supported by evidence, says prices can move far from what profits justify."},
-     {t:"Bubbles only happen in housing, not shares", why:"Bubbles have been described in shares, too, for example internet companies around 2000."},
-     {t:"It may be a bubble. Or buyers may expect higher profits, or rates may have fallen. Economists disagree about how often prices are wrong", ok:true, why:"Correct. This weighs both views and names other reasons prices can rise."}]},
+     {t:"It is certainly a bubble: prices can never rise faster than profits", why:"Prices can rise because people expect higher profits or because interest rates fall. A price rise alone doesn’t prove a bubble."},
+     {t:"It can’t be a bubble, because markets always price assets correctly", why:"In the behavioral view, which has evidence behind it, prices can move far from what profits justify."},
+     {t:"Bubbles only happen in housing, not shares", why:"There have been bubbles in shares too, for example in internet companies around 2000."},
+     {t:"It may be a bubble. Or buyers may expect higher profits, or rates may have fallen. Economists disagree about how often prices are wrong", ok:true, why:"This response takes both views seriously and gives other reasons why prices can rise."}]},
    /* ---- Lesson 7 (e2u16-l7) ---- */
    {id:"e2u16-q37", lesson:"e2u16-l7", level:1, q:"Why are banks especially exposed to runs?", options:[
      {t:"They hold mostly banknotes in their vaults, which can easily be stolen, lost or burned", why:"Banks hold mostly loans and bonds, not banknotes. The problem is the mismatch between loans and deposits."},
-     {t:"They make long-term loans but owe deposits that people can withdraw at any time", ok:true, why:"Correct. If many depositors withdraw at once, the bank can’t turn its loans into cash quickly."},
+     {t:"They make long-term loans but owe deposits that people can withdraw at any time", ok:true, why:"If many depositors withdraw their money at once, the bank can’t turn its loans into cash quickly."},
      {t:"They are not allowed to borrow from anyone", why:"Banks can borrow from other banks and from the central bank."},
-     {t:"Their deposits are not counted as money", why:"Deposits are money. That isn’t why banks are fragile."}]},
+     {t:"Their deposits are not counted as money", why:"Deposits are money, and that isn’t why banks are fragile."}]},
    {id:"e2u16-q38", lesson:"e2u16-l7", level:2, q:"A bank has plenty of good loans and bonds, but a rumor causes heavy withdrawals and it is short of cash this week. What kind of problem is this, and who can help most directly?", options:[
-     {t:"A solvency problem; the bank must close", why:"Its assets are worth enough. The problem is timing, not total value."},
-     {t:"A liquidity problem; the central bank can lend against its good assets", ok:true, why:"Right. This is the case for the lender of last resort."},
-     {t:"A liquidity problem; the bank should raise its interest rates on loans", why:"Raising loan rates won’t produce cash this week."},
-     {t:"A solvency problem; deposit insurance must pay all depositors now", why:"Deposit insurance pays out when a bank fails. This bank is still sound."}]},
+     {t:"A solvency problem; the bank must close", why:"The bank’s assets are worth enough. It only needs cash at the wrong moment."},
+     {t:"A liquidity problem; the central bank can lend against its good assets", ok:true, why:"The bank is sound and has good collateral, so the central bank can step in as lender of last resort."},
+     {t:"A liquidity problem; the bank should raise its interest rates on loans", why:"Higher loan rates won’t bring in cash this week."},
+     {t:"A solvency problem; deposit insurance must pay all depositors now", why:"Deposit insurance pays out when a bank fails, but this bank is still sound."}]},
    {id:"e2u16-q39", lesson:"e2u16-l7", level:1, q:"What happened on 15 September 2008?", options:[
-     {t:"The US Federal Reserve was founded", why:"The Fed was created in 1913."},
-     {t:"Northern Rock faced a run by its many worried depositors in the United Kingdom", why:"That was in September 2007."},
-     {t:"Basel III was announced", why:"The core Basel III capital rules were announced in 2010."},
-     {t:"Lehman Brothers filed for bankruptcy, and lending between banks almost stopped", ok:true, why:"Correct. This was the most intense moment of the global financial crisis."}]},
+     {t:"The US Federal Reserve was founded", why:"The Fed was created much earlier, in 1913."},
+     {t:"Northern Rock faced a run by its many worried depositors in the United Kingdom", why:"The run on Northern Rock was in September 2007."},
+     {t:"Basel III was announced", why:"The core capital rules of Basel III were announced in 2010."},
+     {t:"Lehman Brothers filed for bankruptcy, and lending between banks almost stopped", ok:true, why:"The bankruptcy of Lehman Brothers was the most intense moment of the global financial crisis."}]},
    {id:"e2u16-q40", lesson:"e2u16-l7", level:2, q:"Under the UK’s FSCS, as of December 2026, Ama has 90,000 pounds in one bank and 50,000 pounds in another, unconnected bank. If both failed, how much is protected?", options:[
-     {t:"All 140,000 pounds, because each bank’s balance is under 120,000", ok:true, why:"Correct. The limit is 120,000 pounds per person, per bank, and each balance is below it."},
-     {t:"120,000 pounds in total", why:"The limit applies per bank, not to a person’s total across unconnected banks."},
-     {t:"85,000 pounds from each bank", why:"85,000 was the old limit. It rose to 120,000 on 1 December 2025."},
-     {t:"Nothing, because deposit insurance in the UK covers only businesses", why:"Deposit insurance covers individuals’ deposits too."}]},
+     {t:"All 140,000 pounds, because each bank’s balance is under 120,000", ok:true, why:"The limit is 120,000 pounds per person, per bank, and each of Ama’s balances is below it."},
+     {t:"120,000 pounds in total", why:"The limit applies to each bank. If the banks are unconnected, it isn’t a limit on a person’s total."},
+     {t:"85,000 pounds from each bank", why:"85,000 was the old limit. It went up to 120,000 on 1 December 2025."},
+     {t:"Nothing, because deposit insurance in the UK covers only businesses", why:"Deposit insurance covers the deposits of individuals too."}]},
    {id:"e2u16-q41", lesson:"e2u16-l7", level:3, q:"Silicon Valley Bank failed in 2023 after depositors ran. Which combination of facts from this lesson best explains why?", options:[
-     {t:"It held no capital, and all its deposits were insured", why:"If deposits had been insured, depositors would have had little reason to run."},
-     {t:"The central bank had raised deposit insurance limits too high", why:"Nothing in the lesson suggests this. Most of its deposits were above the limit."},
-     {t:"Most deposits were uninsured, and its long-term bonds had lost value when rates rose, so depositors feared losses and withdrew fast", ok:true, why:"Right. Large uninsured balances, losses on long bonds and fast online communication combined."},
-     {t:"It was forced to sell shares on the stock market every day", why:"The problem came from its deposits and bond losses, not daily share sales."}]},
+     {t:"It held no capital, and all its deposits were insured", why:"If the deposits had been insured, depositors would have had little reason to run."},
+     {t:"The central bank had raised deposit insurance limits too high", why:"The lesson doesn’t say anything like this. Most of the bank’s deposits were above the limit."},
+     {t:"Most deposits were uninsured, and its long-term bonds had lost value when rates rose, so depositors feared losses and withdrew fast", ok:true, why:"Three things came together: large uninsured balances, losses on long bonds and fast online communication."},
+     {t:"It was forced to sell shares on the stock market every day", why:"The bank’s problems came from its deposits and bond losses, not from selling shares every day."}]},
    {id:"e2u16-q42", lesson:"e2u16-l7", level:3, q:"A banking group argues: “Higher capital rules only make loans more expensive.” Which reply fairly reflects the evidence and debate?", options:[
-     {t:"The group is completely right: capital rules have no benefits", why:"More capital reduces the chance and cost of crises; that is a benefit."},
-     {t:"Loans may cost a little more, but crises become rarer and less costly. Many studies find the gains larger; the right level is still debated", ok:true, why:"Correct. This states the cost, the benefit and the remaining disagreement."},
-     {t:"Capital rules cost nothing, because capital is just cash in a vault", why:"Capital isn’t vault cash, and raising it can have costs."},
-     {t:"Capital rules were removed after 2008", why:"They were strengthened after 2008, with Basel III."}]},
+     {t:"The group is completely right: capital rules have no benefits", why:"With more capital, crises are less likely and less costly, and that’s a benefit."},
+     {t:"Loans may cost a little more, but crises become rarer and less costly. Many studies find the gains larger; the right level is still debated", ok:true, why:"This reply names the cost, the benefit and the point that people still disagree about."},
+     {t:"Capital rules cost nothing, because capital is just cash in a vault", why:"Capital isn’t cash in a vault, and it can cost banks something to raise it."},
+     {t:"Capital rules were removed after 2008", why:"After 2008, the rules got stronger, with Basel III."}]},
    /* ---- Lesson 8 (e2u16-l8) ---- */
    {id:"e2u16-q43", lesson:"e2u16-l8", level:1, q:"Which of these is an indirect tax?", options:[
-     {t:"A tax on personal income", why:"Income tax is a direct tax on the earner."},
-     {t:"A tax on company profits, paid by each firm", why:"A profits tax is direct: the company pays tax on its own profits."},
-     {t:"A goods and services tax (GST) added to prices", ok:true, why:"Correct. Sellers collect it and pass it into prices, so it is indirect."},
-     {t:"A yearly tax on land", why:"The owner pays it directly on their own property."}]},
+     {t:"A tax on personal income", why:"The earner pays income tax on their own income, so it’s a direct tax."},
+     {t:"A tax on company profits, paid by each firm", why:"The company pays tax on its own profits, so it’s a direct tax."},
+     {t:"A goods and services tax (GST) added to prices", ok:true, why:"Sellers collect the GST and pass it on in their prices, so it’s indirect."},
+     {t:"A yearly tax on land", why:"The owner pays the tax directly, on their own property."}]},
    {id:"e2u16-q44", lesson:"e2u16-l8", level:2, q:"Under the lesson’s practice tax (0% up to 10,000; 10% to 40,000; 30% above), Oluwaseun earns 50,000 pesos. How much tax does he pay?", options:[
-     {t:"15,000 pesos", why:"That taxes all 50,000 at 30%. Only the slice above 40,000 is taxed at 30%."},
-     {t:"6,000 pesos", ok:true, why:"Correct: 0 + (30,000 × 10% = 3,000) + (10,000 × 30% = 3,000) = 6,000."},
-     {t:"5,000 pesos", why:"That taxes all income at 10%. The slice above 40,000 is taxed at 30%."},
-     {t:"4,000 pesos", why:"That misses part of a slice. Check: 3,000 in the 10% bracket plus 3,000 in the 30% bracket."}]},
+     {t:"15,000 pesos", why:"You taxed all 50,000 at 30%, but only the slice above 40,000 is taxed at 30%."},
+     {t:"6,000 pesos", ok:true, why:"Oluwaseun pays nothing on the first 10,000, then 30,000 × 10% = 3,000 and 10,000 × 30% = 3,000. Together, that’s 6,000."},
+     {t:"5,000 pesos", why:"You taxed all the income at 10%, but the slice above 40,000 is taxed at 30%."},
+     {t:"4,000 pesos", why:"You missed part of a slice. Check it again: 3,000 in the 10% bracket plus 3,000 in the 30% bracket."}]},
    {id:"e2u16-q45", lesson:"e2u16-l8", level:1, q:"How do economists decide whether a tax is progressive or regressive?", options:[
-     {t:"By how much money richer people pay compared with poorer people", why:"Richer people can pay more money under a regressive tax too. The test uses shares of income."},
-     {t:"By whether the tax is direct or indirect", why:"Direct taxes can be regressive and indirect ones progressive. The test is the average rate."},
-     {t:"By the highest marginal rate in the system", why:"The top marginal rate alone doesn’t say how the share of income changes."},
-     {t:"By whether the average rate rises or falls as income rises", ok:true, why:"Correct. Rising average rate: progressive. Falling: regressive. Constant: proportional."}]},
+     {t:"By how much money richer people pay compared with poorer people", why:"Even with a regressive tax, richer people can pay more money. Economists look at shares of income instead."},
+     {t:"By whether the tax is direct or indirect", why:"A direct tax can be regressive, and an indirect one can be progressive. Economists look at the average rate."},
+     {t:"By the highest marginal rate in the system", why:"The top marginal rate alone doesn’t tell you how the share of income changes."},
+     {t:"By whether the average rate rises or falls as income rises", ok:true, why:"If the average rate rises with income, the tax is progressive. If it falls, the tax is regressive, and if it stays the same, it’s proportional."}]},
    {id:"e2u16-q46", lesson:"e2u16-l8", level:2, q:"A country charges every adult the same yearly tax of 300 euros. What kind of tax is this?", options:[
-     {t:"Progressive, because everyone pays", why:"Everyone paying doesn’t make a tax progressive. Look at the share of income."},
-     {t:"Proportional, because the amount is exactly the same for every adult", why:"Proportional means the same share of income, not the same amount."},
-     {t:"Regressive, because 300 euros is a larger share of a small income", ok:true, why:"Correct. A fixed amount takes a bigger share from lower incomes."},
-     {t:"Neither, because it isn’t based on income", why:"Any tax can be classified by comparing it with income."}]},
+     {t:"Progressive, because everyone pays", why:"A tax isn’t progressive just because everyone pays it. Look at the share of income."},
+     {t:"Proportional, because the amount is exactly the same for every adult", why:"With a proportional tax, everyone pays the same share of their income, not the same amount."},
+     {t:"Regressive, because 300 euros is a larger share of a small income", ok:true, why:"300 euros takes a bigger share from a low income than from a high one."},
+     {t:"Neither, because it isn’t based on income", why:"You can classify any tax if you compare it with people’s income."}]},
    {id:"e2u16-q47", lesson:"e2u16-l8", level:3, q:"A government adds a tax on a medicine that patients can’t easily do without, collected from pharmacies. Which outcome does tax incidence predict?", options:[
-     {t:"Pharmacies bear all of it, because they pay the tax office", why:"Who pays the tax office doesn’t decide who bears the cost."},
-     {t:"Patients bear most of it, because they keep buying when the price rises", ok:true, why:"Right. When buyers can’t respond much to price, sellers can pass most of a tax on."},
-     {t:"The tax disappears, because medicine prices are fixed", why:"Nothing in the scenario says prices are fixed. Prices usually adjust."},
-     {t:"Manufacturers bear all of it, because they make the medicine that is taxed", why:"Manufacturers might bear part, but with buyers unable to respond, most falls on patients."}]},
+     {t:"Pharmacies bear all of it, because they pay the tax office", why:"The pharmacies pay the tax office, but that doesn’t decide who bears the cost."},
+     {t:"Patients bear most of it, because they keep buying when the price rises", ok:true, why:"When buyers can’t respond much to the price, sellers can pass most of a tax on to them."},
+     {t:"The tax disappears, because medicine prices are fixed", why:"The question doesn’t say that prices are fixed, and prices usually adjust."},
+     {t:"Manufacturers bear all of it, because they make the medicine that is taxed", why:"Manufacturers might bear part of the tax, but patients can’t respond much, so most of it falls on them."}]},
    {id:"e2u16-q48", lesson:"e2u16-l8", level:3, q:"A politician says: “Our VAT is unfair to the poor, so it should be abolished.” Another says: “It is fair, because the rich pay more VAT in money.” Which statement best uses this lesson?", options:[
-     {t:"The first is right: all indirect taxes are always unfair", why:"Fairness depends on the whole system, including exemptions and what the revenue pays for."},
-     {t:"The second is right: paying more money means a tax is progressive", why:"Progressive and regressive depend on shares of income, not amounts of money."},
-     {t:"Against yearly income, a VAT is often regressive. But exemptions, a lifetime view and what the money pays for also matter to fairness", ok:true, why:"Correct. This uses the share-of-income test and the main points of debate."},
-     {t:"VAT can’t be judged, because it isn’t an income tax", why:"Any tax can be compared with income to judge whether it is progressive or regressive."}]},
+     {t:"The first is right: all indirect taxes are always unfair", why:"Whether a tax system is fair depends on all of it, including exemptions and what the revenue pays for."},
+     {t:"The second is right: paying more money means a tax is progressive", why:"To see if a tax is progressive or regressive, look at shares of income, not at amounts of money."},
+     {t:"Against yearly income, a VAT is often regressive. But exemptions, a lifetime view and what the money pays for also matter to fairness", ok:true, why:"This statement compares the tax with people’s income and names the main points of the debate."},
+     {t:"VAT can’t be judged, because it isn’t an income tax", why:"You can compare any tax with income to judge whether it’s progressive or regressive."}]},
    /* ---- Lesson 9 (e2u16-l9) ---- */
    {id:"e2u16-q49", lesson:"e2u16-l9", level:1, q:"What is the difference between a budget deficit and government debt?", options:[
-     {t:"They are two names for the same thing", why:"They are different: one is a yearly flow, the other a total stock."},
-     {t:"The deficit is borrowing in one year (a flow); the debt is the total owed (a stock)", ok:true, why:"Correct. Deficits add to the debt over time."},
-     {t:"The deficit is owed to foreign lenders, while the debt is owed to the country’s own citizens", why:"Both can be owed to anyone. The difference is flow versus stock."},
-     {t:"The debt is always smaller than the deficit", why:"Debt is usually far larger, because it adds up many years of deficits."}]},
+     {t:"They are two names for the same thing", why:"A deficit is a flow over one year, and debt is a total stock, so they’re different things."},
+     {t:"The deficit is borrowing in one year (a flow); the debt is the total owed (a stock)", ok:true, why:"Each year’s deficit adds to the debt."},
+     {t:"The deficit is owed to foreign lenders, while the debt is owed to the country’s own citizens", why:"A government can owe both of them to anyone. The difference is that one is a flow and the other is a stock."},
+     {t:"The debt is always smaller than the deficit", why:"Debt is usually far larger, because it adds up the deficits of many years."}]},
    {id:"e2u16-q50", lesson:"e2u16-l9", level:2, q:"A government collects 500 billion, spends 470 billion on programs and pays 50 billion in interest. Which is correct?", options:[
-     {t:"Primary surplus of 30; overall deficit of 20", ok:true, why:"Correct. Primary: 500 − 470 = +30. Overall: 500 − 520 = −20."},
-     {t:"Primary deficit of 20; overall surplus of 30", why:"These are swapped. The primary balance excludes interest."},
-     {t:"Overall surplus of 30, because revenue is larger than program spending", why:"The overall balance must include interest: 500 − 520 = −20."},
-     {t:"Primary deficit of 50, equal to interest", why:"Interest isn’t the primary balance; it is what the primary balance leaves out."}]},
+     {t:"Primary surplus of 30; overall deficit of 20", ok:true, why:"The primary balance is 500 − 470 = +30. The overall balance is 500 − 520 = −20."},
+     {t:"Primary deficit of 20; overall surplus of 30", why:"You swapped the two. The primary balance leaves out interest."},
+     {t:"Overall surplus of 30, because revenue is larger than program spending", why:"The overall balance has to include interest: 500 − 520 = −20."},
+     {t:"Primary deficit of 50, equal to interest", why:"Interest isn’t the primary balance. The primary balance leaves it out."}]},
    {id:"e2u16-q51", lesson:"e2u16-l9", level:2, q:"Debt is 900 billion rupees and GDP is 3,000 billion rupees. What is the debt-to-GDP ratio?", options:[
-     {t:"333%", why:"That divides GDP by debt. Divide debt by GDP."},
-     {t:"2,100 billion", why:"That is the difference between GDP and debt, not a ratio."},
-     {t:"9%", why:"Check the decimal: 900 ÷ 3,000 is 0.3, which is 30%."},
-     {t:"30%", ok:true, why:"Correct: 900 ÷ 3,000 = 0.30 = 30%."}]},
+     {t:"333%", why:"You divided GDP by debt. Divide debt by GDP."},
+     {t:"2,100 billion", why:"You found the difference between GDP and debt, and that isn’t a ratio."},
+     {t:"9%", why:"Check the decimal: 900 ÷ 3,000 is 0.3, and that’s 30%."},
+     {t:"30%", ok:true, why:"Divide debt by GDP: 900 ÷ 3,000 = 0.30 = 30%."}]},
    {id:"e2u16-q52", lesson:"e2u16-l9", level:1, q:"Why do economists usually compare government debt with GDP?", options:[
      {t:"Because GDP is the amount the government will repay this year", why:"No government repays all its debt in one year. Most debt is rolled over."},
-     {t:"Because GDP shows the size of the economy the government can tax, so it allows fair comparisons across countries and years", ok:true, why:"Correct. A debt figure alone means little without the size of the economy."},
-     {t:"Because the law requires debt to be equal to GDP", why:"There is no such general law."},
-     {t:"Because GDP measures the government’s bank balance, which shows how much cash it has to repay its debts", why:"GDP measures the whole economy’s output, not the government’s bank balance."}]},
+     {t:"Because GDP shows the size of the economy the government can tax, so it allows fair comparisons across countries and years", ok:true, why:"A debt figure alone doesn’t tell you much if you don’t know the size of the economy."},
+     {t:"Because the law requires debt to be equal to GDP", why:"There’s no general law like this."},
+     {t:"Because GDP measures the government’s bank balance, which shows how much cash it has to repay its debts", why:"GDP measures what the whole economy produces, not what the government has in the bank."}]},
    {id:"e2u16-q53", lesson:"e2u16-l9", level:3, q:"Two reports give different debt figures for the same country and year: 58% and 71% of GDP. What is the most likely explanation?", options:[
-     {t:"One report must contain an arithmetic mistake", why:"That is possible, but differences in definition are far more common."},
+     {t:"One report must contain an arithmetic mistake", why:"A mistake is possible, but it’s far more common that the definitions are different."},
      {t:"Debt changed between morning and evening", why:"Yearly debt ratios don’t move by 13 points in a day."},
-     {t:"They use different definitions, such as net versus gross debt, or central versus general government", ok:true, why:"Right. Always check which debt and which government level a figure covers."},
-     {t:"One report uses euros and the other uses US dollars, which have a different value from one day to the next", why:"A ratio to GDP has no currency, so the currency doesn’t change it."}]},
+     {t:"They use different definitions, such as net versus gross debt, or central versus general government", ok:true, why:"Always check which kind of debt and which level of government a figure covers."},
+     {t:"One report uses euros and the other uses US dollars, which have a different value from one day to the next", why:"A ratio to GDP has no currency, so it doesn’t matter which one the report uses."}]},
    {id:"e2u16-q54", lesson:"e2u16-l9", level:3, q:"Country A owes most of its debt to domestic pension funds in its own currency. Country B owes most of its debt to foreign investors in US dollars. Both have the same debt-to-GDP ratio. Which statement fits this lesson?", options:[
-     {t:"They face exactly the same risks, because the ratio is the same", why:"The ratio is only part of the picture. Who holds the debt and in which currency also matter."},
-     {t:"Country B’s debt is likely harder to manage, because it becomes heavier if its currency falls against the dollar", ok:true, why:"Correct. Debt in a foreign currency grows in local terms when the local currency loses value."},
-     {t:"Country A’s debt is riskier, because domestic lenders always demand higher rates", why:"Domestic lenders don’t always demand higher rates. The currency risk is mainly B’s."},
-     {t:"Neither has any risk, because governments can never default", why:"Governments can and do default, especially on foreign-currency debt."}]},
+     {t:"They face exactly the same risks, because the ratio is the same", why:"The ratio is only part of the picture. It also matters who holds the debt and in which currency."},
+     {t:"Country B’s debt is likely harder to manage, because it becomes heavier if its currency falls against the dollar", ok:true, why:"When the local currency loses value, debt in a foreign currency gets bigger in local terms."},
+     {t:"Country A’s debt is riskier, because domestic lenders always demand higher rates", why:"Domestic lenders don’t always ask for higher rates, and the currency risk is mainly Country B’s."},
+     {t:"Neither has any risk, because governments can never default", why:"Governments can default, and some do, especially on debt in a foreign currency."}]},
    /* ---- Lesson 10 (e2u16-l10) ---- */
    {id:"e2u16-q55", lesson:"e2u16-l10", level:1, q:"With a primary balance of zero, when does a government’s debt-to-GDP ratio tend to fall?", options:[
-     {t:"When the interest rate on its debt is below nominal GDP growth", ok:true, why:"Correct. Then debt grows more slowly than the economy."},
-     {t:"When the interest rate on its debt is above nominal GDP growth", why:"Then debt grows faster than GDP, so the ratio rises."},
-     {t:"Only when the government repays all its debt", why:"The ratio can fall without any repayment, if GDP grows faster than debt."},
-     {t:"Never: the ratio can only rise", why:"Many countries have seen their ratios fall through growth and inflation."}]},
+     {t:"When the interest rate on its debt is below nominal GDP growth", ok:true, why:"In this case, the debt grows more slowly than the economy."},
+     {t:"When the interest rate on its debt is above nominal GDP growth", why:"In this case, the debt grows faster than GDP, so the ratio rises."},
+     {t:"Only when the government repays all its debt", why:"If GDP grows faster than the debt, the ratio falls, even if the government doesn’t repay anything."},
+     {t:"Never: the ratio can only rise", why:"In many countries, growth and inflation have made the ratio fall."}]},
    {id:"e2u16-q56", lesson:"e2u16-l10", level:2, q:"Debt is 70% of GDP, the interest rate is 3%, nominal growth is 3%, and there is a primary deficit of 2% of GDP. About what is next year’s ratio?", options:[
-     {t:"68%", why:"That subtracts the deficit. A primary deficit raises the ratio."},
-     {t:"72%", ok:true, why:"Correct. With r equal to g, the ratio stays at 70; the primary deficit adds 2 points."},
-     {t:"70%", why:"With r equal to g the ratio would stay at 70 only if the primary balance were zero."},
-     {t:"76%", why:"That adds r and g as well. With r equal to g, they cancel."}]},
+     {t:"68%", why:"You subtracted the deficit, but a primary deficit raises the ratio."},
+     {t:"72%", ok:true, why:"r is equal to g, so the ratio would stay at 70. The primary deficit adds 2 points."},
+     {t:"70%", why:"r is equal to g, but the ratio would only stay at 70 if the primary balance were zero."},
+     {t:"76%", why:"You added r and g as well, but they’re equal, so they cancel each other out."}]},
    {id:"e2u16-q57", lesson:"e2u16-l10", level:2, q:"What did Herndon, Ash and Pollin (2013) find when they re-examined Reinhart and Rogoff’s 2010 debt study?", options:[
-     {t:"That the 90% threshold was exactly right", why:"They found problems that weakened the result."},
-     {t:"That high debt always causes faster growth", why:"They didn’t claim this. They found average growth above 90% debt was 2.2%, not −0.1%."},
-     {t:"A spreadsheet error, missing data and odd averaging. Corrected, growth above 90% debt was 2.2%, not −0.1%", ok:true, why:"Correct. Reinhart and Rogoff accepted the coding error but said its effect was small and that 90% was never a cliff."},
-     {t:"That Reinhart and Rogoff had used no historical data at all, only their own guesses about future growth and debt", why:"The study used historical data; the critique was about how it was processed."}]},
+     {t:"That the 90% threshold was exactly right", why:"Herndon, Ash and Pollin found problems that weakened the result."},
+     {t:"That high debt always causes faster growth", why:"They didn’t claim this. They found that average growth above 90% debt was 2.2%, not −0.1%."},
+     {t:"A spreadsheet error, missing data and odd averaging. Corrected, growth above 90% debt was 2.2%, not −0.1%", ok:true, why:"Reinhart and Rogoff accepted the coding error. They said that its effect was small and that 90% was never a cliff."},
+     {t:"That Reinhart and Rogoff had used no historical data at all, only their own guesses about future growth and debt", why:"The study did use historical data. The critique was about how the data were processed."}]},
    {id:"e2u16-q58", lesson:"e2u16-l10", level:1, q:"Why is the relationship between high debt and slow growth hard to interpret?", options:[
-     {t:"Because growth can’t be measured", why:"Growth is measured, though imperfectly. The problem is the direction of cause."},
-     {t:"Because high debt can slow growth, and slow growth can also raise debt", ok:true, why:"Correct. A correlation alone can’t tell us which way the cause runs."},
+     {t:"Because growth can’t be measured", why:"Growth can be measured, though not perfectly. The problem is that we don’t know which way the cause runs."},
+     {t:"Because high debt can slow growth, and slow growth can also raise debt", ok:true, why:"High debt and slow growth appear together, but the correlation can’t tell us which one causes the other."},
      {t:"Because only one country has ever had high debt", why:"Many countries have had high debt at different times."},
-     {t:"Because government debt is always measured in a foreign currency such as dollars", why:"Debt ratios are measured against GDP in the same currency."}]},
+     {t:"Because government debt is always measured in a foreign currency such as dollars", why:"A debt ratio compares debt with GDP in the same currency."}]},
    {id:"e2u16-q59", lesson:"e2u16-l10", level:3, q:"Country X has debt of 60% of GDP, mostly in US dollars and held by foreign investors, and a weak record of collecting taxes. Country Y has debt of 150% of GDP, mostly in its own currency and held by domestic pension funds. Which conclusion fits the lesson best?", options:[
-     {t:"X is safer, because its ratio is lower", why:"The ratio alone doesn’t decide risk. X has foreign-currency debt, footloose lenders and a weak tax base."},
-     {t:"Y is safer, because high debt never causes problems", why:"High debt can cause problems; Y’s currency and lenders reduce some risks."},
-     {t:"Both face exactly the same risk", why:"Currency, lenders and the tax base differ, so the risks differ."},
-     {t:"X may face a crisis at a lower ratio than Y, because of its foreign-currency debt, foreign lenders and weak tax base", ok:true, why:"Right. These factors help explain why some countries face crises at much lower ratios than others."}]},
+     {t:"X is safer, because its ratio is lower", why:"The ratio alone doesn’t decide how risky the debt is. X has debt in a foreign currency, lenders who can leave easily and a weak tax base."},
+     {t:"Y is safer, because high debt never causes problems", why:"High debt can cause problems. Y’s currency and lenders only reduce some of the risks."},
+     {t:"Both face exactly the same risk", why:"X and Y have different currencies, lenders and tax bases, so their risks are different too."},
+     {t:"X may face a crisis at a lower ratio than Y, because of its foreign-currency debt, foreign lenders and weak tax base", ok:true, why:"These three factors help explain why some countries have a crisis at a much lower ratio than others."}]},
    {id:"e2u16-q60", lesson:"e2u16-l10", level:3, q:"A finance minister wants a strict fiscal rule that bans any deficit in any year. Which response fairly reflects the debate?", options:[
-     {t:"Rules build trust and limit borrowing before elections. But a ban in every year could force cuts in recessions, and deepen them", ok:true, why:"Correct. This gives the main argument for rules and the main criticism of rigid ones."},
+     {t:"Rules build trust and limit borrowing before elections. But a ban in every year could force cuts in recessions, and deepen them", ok:true, why:"This response gives the main argument for rules and the main criticism of rigid ones."},
      {t:"Such a rule is required by all international treaties", why:"No treaty bans deficits in every year. The EU uses reference values and medium-term plans."},
-     {t:"Rules have no effect at all, so it doesn’t matter", why:"Rules can change behavior and trust; critics question rigid designs, not all effects."},
-     {t:"A strict rule guarantees that debt will fall to zero quickly", why:"A balanced budget stops new borrowing but doesn’t repay the existing debt."}]},
+     {t:"Rules have no effect at all, so it doesn’t matter", why:"Rules can change what governments do and how much people trust them. Critics question rigid rules, but they don’t say that rules have no effect."},
+     {t:"A strict rule guarantees that debt will fall to zero quickly", why:"With a balanced budget, a government stops borrowing more, but it doesn’t repay the debt it already has."}]},
    /* ---- Lesson 11 (e2u16-l11) ---- */
    {id:"e2u16-q61", lesson:"e2u16-l11", level:1, q:"Which of these is an automatic stabilizer?", options:[
-     {t:"A new law to build a high-speed railway", why:"That is a deliberate (discretionary) decision."},
-     {t:"Unemployment benefits that rise as more people lose their jobs", ok:true, why:"Correct. The existing rules pay out more in a downturn without any new decision."},
-     {t:"A central bank cutting its policy rate", why:"That is monetary policy, not fiscal policy."},
-     {t:"A one-time cash payment to every family, voted by parliament in a crisis", why:"That needs a new decision, so it is discretionary."}]},
+     {t:"A new law to build a high-speed railway", why:"Parliament has to pass a new law, so this is a deliberate (discretionary) decision."},
+     {t:"Unemployment benefits that rise as more people lose their jobs", ok:true, why:"The rules already exist, so the benefits pay out more in a downturn without any new decision."},
+     {t:"A central bank cutting its policy rate", why:"A central bank’s rate cut is monetary policy, not fiscal policy."},
+     {t:"A one-time cash payment to every family, voted by parliament in a crisis", why:"Parliament has to vote on this payment, so it’s discretionary."}]},
    {id:"e2u16-q62", lesson:"e2u16-l11", level:2, q:"In the simple multiplier model, people spend half of each extra unit of income. The government spends an extra 50 billion. By how much does GDP rise in this model?", options:[
-     {t:"50 billion, the same as the extra spending", why:"That ignores the rounds of spending that follow. The multiplier here is 2."},
-     {t:"25 billion", why:"That is only the second round of spending."},
-     {t:"75 billion", why:"That adds only the first two rounds (50 + 25). The rounds continue: 12.5, 6.25 and so on."},
-     {t:"100 billion", ok:true, why:"Correct. Multiplier = 1 ÷ (1 − 0.5) = 2, so 50 × 2 = 100. Real effects are usually smaller."}]},
+     {t:"50 billion, the same as the extra spending", why:"You left out the rounds of spending that follow. The multiplier here is 2."},
+     {t:"25 billion", why:"You only counted the second round of spending."},
+     {t:"75 billion", why:"You only added the first two rounds (50 + 25). The rounds continue: 12.5, 6.25 and so on."},
+     {t:"100 billion", ok:true, why:"The multiplier is 1 ÷ (1 − 0.5) = 2, so GDP rises by 50 × 2 = 100. Real effects are usually smaller."}]},
    {id:"e2u16-q63", lesson:"e2u16-l11", level:2, q:"Why is discretionary fiscal policy often slower than automatic stabilizers?", options:[
-     {t:"It needs a plan, a decision and time to spend the money", ok:true, why:"Correct. Seeing the recession, agreeing a plan and carrying it out all take time."},
-     {t:"It is decided by the central bank, which meets only a few times a year", why:"Discretionary fiscal policy is decided by governments and parliaments."},
-     {t:"It can only start at the beginning of a calendar year", why:"There is no such rule; the delays come from planning and decisions."},
-     {t:"It is always smaller than automatic stabilizers", why:"Size isn’t the reason for the delay; process is."}]},
+     {t:"It needs a plan, a decision and time to spend the money", ok:true, why:"The government has to see the recession, agree on a plan and carry it out, and all of this takes time."},
+     {t:"It is decided by the central bank, which meets only a few times a year", why:"Governments and parliaments decide on discretionary fiscal policy, not the central bank."},
+     {t:"It can only start at the beginning of a calendar year", why:"There’s no rule like this. Planning and decisions cause the delays."},
+     {t:"It is always smaller than automatic stabilizers", why:"The delay comes from the process, not from the size of the policy."}]},
    {id:"e2u16-q64", lesson:"e2u16-l11", level:1, q:"The US passed a stimulus law in 2009, the American Recovery and Reinvestment Act. What was its total cost over 2009–2019, according to the Congressional Budget Office?", options:[
-     {t:"About 83 billion dollars", why:"That is ten times too small."},
-     {t:"About 8.3 trillion dollars", why:"That is ten times too large."},
-     {t:"About 830 billion dollars", ok:true, why:"Correct. It was estimated at 787 billion when passed in February 2009; the CBO later put the total at about 830 billion."},
-     {t:"About 4 trillion dollars", why:"4 trillion was the size of China’s 2008 package, in yuan, not dollars."}]},
+     {t:"About 83 billion dollars", why:"This number is ten times too small."},
+     {t:"About 8.3 trillion dollars", why:"This number is ten times too large."},
+     {t:"About 830 billion dollars", ok:true, why:"When the law was passed in February 2009, the estimate was 787 billion. The CBO later put the total at about 830 billion."},
+     {t:"About 4 trillion dollars", why:"4 trillion was the size of China’s 2008 package, but in yuan, not in dollars."}]},
    {id:"e2u16-q65", lesson:"e2u16-l11", level:3, q:"After a crisis, Country Z cuts spending sharply during a deep recession, with interest rates near zero. GDP falls more than forecast, and the debt ratio rises. Which explanation fits the evidence in this lesson?", options:[
-     {t:"The cuts were too small to matter", why:"The cuts were sharp. The problem is that they reduced demand during a slump."},
-     {t:"The multiplier was larger than assumed in a deep slump, so cuts reduced GDP a lot, and the ratio rose because GDP fell", ok:true, why:"Right. This matches Blanchard and Leigh’s findings and the arithmetic of the debt ratio."},
-     {t:"Austerity always raises GDP, so the forecast must have been wrong for other reasons", why:"Evidence doesn’t show austerity always raises GDP; in deep slumps it often reduces it."},
-     {t:"Debt ratios can’t rise when spending is cut", why:"They can, if GDP falls faster than debt."}]},
+     {t:"The cuts were too small to matter", why:"The cuts were sharp. They did harm because they reduced demand during a slump."},
+     {t:"The multiplier was larger than assumed in a deep slump, so cuts reduced GDP a lot, and the ratio rose because GDP fell", ok:true, why:"This explanation matches Blanchard and Leigh’s findings and the arithmetic of the debt ratio."},
+     {t:"Austerity always raises GDP, so the forecast must have been wrong for other reasons", why:"The evidence doesn’t show that austerity always raises GDP. In deep slumps, it often reduces it."},
+     {t:"Debt ratios can’t rise when spending is cut", why:"The ratio can rise if GDP falls faster than the debt."}]},
    {id:"e2u16-q66", lesson:"e2u16-l11", level:3, q:"A columnist writes: “The deficit doubled in the recession, which proves the government lost control of spending.” What is the best reply?", options:[
-     {t:"The columnist is right: deficits only rise when governments overspend, whatever the state of the wider economy", why:"Deficits also rise automatically when tax revenue falls and benefit claims rise."},
-     {t:"Deficits never change in recessions", why:"They usually rise in recessions because of automatic stabilizers."},
+     {t:"The columnist is right: deficits only rise when governments overspend, whatever the state of the wider economy", why:"Deficits also rise automatically when tax revenue falls and more people claim benefits."},
+     {t:"Deficits never change in recessions", why:"Deficits usually rise in recessions because of automatic stabilizers."},
      {t:"Only the central bank can change the deficit", why:"Governments set fiscal policy, and stabilizers change the deficit too."},
-     {t:"Much of the rise may come from automatic stabilizers. An adjusted balance would show how much comes from choices", ok:true, why:"Correct. Separating the cyclical part from the structural part is how economists judge this."}]},
+     {t:"Much of the rise may come from automatic stabilizers. An adjusted balance would show how much comes from choices", ok:true, why:"To judge this, economists separate the cyclical part of the deficit from the structural part."}]},
    /* ---- Lesson 12 (e2u16-l12) ---- */
    {id:"e2u16-q67", lesson:"e2u16-l12", level:1, q:"What is disposable income?", options:[
-     {t:"Income from work only, before any taxes", why:"That is part of market income, before the government steps in."},
-     {t:"Market income minus taxes, plus cash transfers", ok:true, why:"Correct. It is what households can actually spend or save."},
-     {t:"The value of free public services a household uses", why:"Services in kind are usually counted separately from disposable income."},
-     {t:"Income that is left after all spending", why:"That would be saving. Disposable income is before spending."}]},
+     {t:"Income from work only, before any taxes", why:"Income from work is part of market income. Taxes and transfers haven’t been counted yet."},
+     {t:"Market income minus taxes, plus cash transfers", ok:true, why:"Households can actually spend or save this money."},
+     {t:"The value of free public services a household uses", why:"Free services aren’t cash, so they’re usually counted separately from disposable income."},
+     {t:"Income that is left after all spending", why:"The money left after all spending is called saving. Disposable income is what you have before you spend."}]},
    {id:"e2u16-q68", lesson:"e2u16-l12", level:2, q:"Before taxes and transfers, the top household earns 12 times the bottom one. After, it has 5 times as much. What does this show?", options:[
      {t:"Taxes and transfers made incomes less equal", why:"The ratio fell from 12 to 5, so incomes became more equal."},
-     {t:"The top household’s income rose", why:"A lower ratio doesn’t show that; the top household probably has less after taxes."},
-     {t:"Taxes and transfers reduced the gap between top and bottom", ok:true, why:"Correct. Comparing the ratio before and after measures redistribution."},
-     {t:"Nothing, because ratios between incomes can’t measure inequality", why:"Ratios of top to bottom incomes are a common, simple measure."}]},
+     {t:"The top household’s income rose", why:"A lower ratio doesn’t show this. The top household probably has less after taxes."},
+     {t:"Taxes and transfers reduced the gap between top and bottom", ok:true, why:"If you compare the ratio before and after, you can see how much was redistributed."},
+     {t:"Nothing, because ratios between incomes can’t measure inequality", why:"It’s common to compare top and bottom incomes, and the ratio is a simple way to do it."}]},
    {id:"e2u16-q69", lesson:"e2u16-l12", level:1, q:"Which is an example of a conditional cash transfer?", options:[
-     {t:"Brazil’s Bolsa Família, paid to poor families whose children attend school and health checks", ok:true, why:"Correct. Payment depends on meeting conditions."},
-     {t:"A pension paid to everyone over 65, whatever their income, as in some countries with a universal pension", why:"Paid to everyone in a group with no condition: a universal transfer."},
-     {t:"A free public hospital", why:"That is a service in kind, not a cash transfer."},
-     {t:"A lower tax rate for low incomes", why:"That is part of a progressive tax, not a transfer."}]},
+     {t:"Brazil’s Bolsa Família, paid to poor families whose children attend school and health checks", ok:true, why:"Families only get the payment if they meet the conditions."},
+     {t:"A pension paid to everyone over 65, whatever their income, as in some countries with a universal pension", why:"Everyone over 65 gets this pension without any condition, so it’s a universal transfer."},
+     {t:"A free public hospital", why:"A free hospital is a service in kind, not a cash transfer."},
+     {t:"A lower tax rate for low incomes", why:"A lower rate for low incomes is part of a progressive tax, not a transfer."}]},
    {id:"e2u16-q70", lesson:"e2u16-l12", level:2, q:"Which country started public health insurance in 1883? It was an early example of social insurance.", options:[
-     {t:"Japan", why:"Japan’s national health insurance came much later."},
-     {t:"Brazil", why:"Brazil’s Bolsa Família began in 2003 and is a cash transfer, not social insurance."},
+     {t:"Japan", why:"Japan started its national health insurance much later."},
+     {t:"Brazil", why:"Brazil’s Bolsa Família began in 2003. It’s a cash transfer, not social insurance."},
      {t:"The United Kingdom, under Queen Victoria", why:"The UK’s national insurance began in the 20th century."},
-     {t:"Germany, under Otto von Bismarck", ok:true, why:"Correct. Accident and old-age insurance followed later in the 1880s."}]},
+     {t:"Germany, under Otto von Bismarck", ok:true, why:"Germany added accident insurance and old-age insurance later in the 1880s."}]},
    {id:"e2u16-q71", lesson:"e2u16-l12", level:3, q:"A means-tested benefit is withdrawn quickly: for every extra 100 pesos a person earns, they lose 80 pesos of benefit. What problem might this create?", options:[
-     {t:"None, because the person still gains 20 pesos", why:"They do gain a little, but keeping only 20 of 100 weakens the reason to work more."},
-     {t:"It weakens the incentive to earn more, because most of each extra peso is lost", ok:true, why:"Right. This is one of the cost concerns in the redistribution debate."},
-     {t:"It makes the benefit universal", why:"A means-tested benefit stays means-tested however fast it is withdrawn."},
-     {t:"It turns the benefit into social insurance, which is paid for by workers’ contributions", why:"Social insurance is based on contributions, not on how fast a benefit is withdrawn."}]},
+     {t:"None, because the person still gains 20 pesos", why:"The person does gain a little, but if you keep only 20 of 100 pesos, you have less reason to work more."},
+     {t:"It weakens the incentive to earn more, because most of each extra peso is lost", ok:true, why:"In the redistribution debate, this is one of the concerns about costs."},
+     {t:"It makes the benefit universal", why:"A means-tested benefit stays means-tested, no matter how fast it’s withdrawn."},
+     {t:"It turns the benefit into social insurance, which is paid for by workers’ contributions", why:"Social insurance is based on contributions. It doesn’t depend on how fast a benefit is withdrawn."}]},
    {id:"e2u16-q72", lesson:"e2u16-l12", level:3, q:"A friend says: “Economists have proven that redistribution always hurts growth.” Which reply is fairest?", options:[
-     {t:"Right: Okun proved it in 1975", why:"Okun described possible costs; he didn’t prove that redistribution always hurts growth."},
-     {t:"Wrong: redistribution always raises growth", why:"This overstates the other side. Costs appear in some programs."},
-     {t:"Evidence is mixed. Some programs weaken incentives, but IMF staff (2014) found little harm to growth except in extreme cases. Values matter too", ok:true, why:"Correct. This gives evidence on both sides and separates evidence from values."},
-     {t:"Economics can’t say anything about redistribution", why:"Economics gives evidence on costs and gains, even though values also matter."}]},
+     {t:"Right: Okun proved it in 1975", why:"Okun described possible costs, but he didn’t prove that redistribution always hurts growth."},
+     {t:"Wrong: redistribution always raises growth", why:"This reply goes too far in the other direction. Some programs do have costs."},
+     {t:"Evidence is mixed. Some programs weaken incentives, but IMF staff (2014) found little harm to growth except in extreme cases. Values matter too", ok:true, why:"This reply gives evidence on both sides and keeps evidence and values apart."},
+     {t:"Economics can’t say anything about redistribution", why:"Economics can give evidence on costs and gains, even though values also matter."}]},
   ]
 });

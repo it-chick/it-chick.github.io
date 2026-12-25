@@ -118,16 +118,16 @@ ICA.addUnit({
       {t:"Making every section title bigger, one at a time", b:1, why:"Every title is changed separately, so they can end up in different sizes. With a heading style, you only need one step."}
     ]},
     {id:"t1u8-l1-x7", after:2, type:"mcq", q:"Sione’s report jumps from Heading 1 straight to Heading 3, because Heading 2 “looks too big”. What’s the best fix?", options:[
-      {t:"Use Heading 2, and make the Heading 2 style smaller", ok:true, why:"The level follows the outline; the look follows the style. Changing Heading 2 once fixes every Heading 2 and keeps the outline correct."},
-      {t:"Keep Heading 3; levels don’t matter as long as it looks right", why:"Levels matter to the outline and to screen-reader users. A skipped level sounds like a missing section."},
-      {t:"Use Normal text made bold instead", why:"Then it isn’t a heading at all: it disappears from the outline."},
-      {t:"Use Heading 1 for every heading", why:"That flattens the structure: sections inside other sections look like main sections in the outline and to screen-reader users."}
+      {t:"Use Heading 2, and make the Heading 2 style smaller", ok:true, why:"Choose the level by the section’s place in the outline, and let the style decide how big it looks. If he changes the Heading 2 style once, every Heading 2 gets smaller and the outline stays correct."},
+      {t:"Keep Heading 3; levels don’t matter as long as it looks right", why:"The outline and screen-reader users rely on the levels. When one is skipped, it sounds as if a section is missing."},
+      {t:"Use Normal text made bold instead", why:"Bold Normal text isn’t a heading at all, so the title would disappear from the outline."},
+      {t:"Use Heading 1 for every heading", why:"If every heading is a Heading 1, sections inside other sections look like main sections in the outline and to screen-reader users."}
     ]},
     {id:"t1u8-l1-x2", after:3, type:"mcq", q:"Hana made her section titles bold and 18 pt. When she opens the outline (or navigation pane), it’s empty. Why?", options:[
-      {t:"Her titles only look like headings; they don’t have heading styles", ok:true, why:"Right. The outline lists paragraphs with heading styles. Bold 18 pt text is still Normal text to the app. Applying Heading 1 or 2 fixes it at once."},
-      {t:"The outline only works in documents longer than 20 pages", why:"There’s no length limit. It shows the headings of any document that has heading styles."},
-      {t:"She has to type the outline herself first", why:"The outline is built for you, from heading styles. There’s nothing to type."},
-      {t:"The titles need to be underlined as well", why:"Underlining is more direct formatting. No amount of formatting turns a paragraph into a heading; only a heading style does."}
+      {t:"Her titles only look like headings; they don’t have heading styles", ok:true, why:"The outline lists only paragraphs with heading styles, and to the app her bold 18 pt text is still Normal text. If she applies Heading 1 or 2, the titles appear at once."},
+      {t:"The outline only works in documents longer than 20 pages", why:"The outline works for documents of any length. It shows every heading that has a heading style."},
+      {t:"She has to type the outline herself first", why:"Hana doesn’t have to type anything, because the app builds the outline from the heading styles."},
+      {t:"The titles need to be underlined as well", why:"Underlining is just more direct formatting. However you format a paragraph, it only becomes a heading when you give it a heading style."}
     ]},
     {id:"t1u8-l1-x8", after:4, type:"explain", q:"A colleague makes every heading in a report big and bold by hand. Explain why giving those lines the Heading 1 or Heading 2 style is better.", hint:"Think of labeling moving boxes the same way every time. What can the app do once it knows what a line is?", model:"Making a line big and bold only changes how it looks. To the app it is still an ordinary paragraph. A heading style says what the line is. Once the app knows that, it can do the work. Change the Heading 1 style once, and every Heading 1 updates to match. The headings appear in the outline or navigation pane, so you can jump around and check the structure. Screen-reader users can move from heading to heading and hear the levels. None of that works for hand-formatted headings.", points:["Says hand formatting changes only the look, not what the line is", "Says changing a style updates every heading at once", "Mentions the outline or navigation pane", "Mentions screen readers using headings"]}
    ],
@@ -249,29 +249,29 @@ ICA.addUnit({
       {t:"Update the table of contents just before printing, exporting or sending", why:"In most apps, the table of contents only changes when you update it, so do this at the very end."}
     ]},
     {id:"t1u8-l1-x6", after:1, type:"mcq", q:"Kenji is writing a numbered list of instructions on his laptop. In step 3 he wants a second line (“Tip: wear gloves.”) without creating a new number. What should he press at the end of the first line?", options:[
-      {t:"Shift+Enter, for a line break in the same item", ok:true, why:"A line break starts a new line in the same paragraph, so the list item keeps one number."},
-      {t:"Enter", why:"Enter starts a new paragraph, which in a list means a new item with the next number."},
-      {t:"Space until the cursor wraps around to the next line", why:"Typed spaces only look right at one width. Change the font or the window and the line breaks somewhere else."},
-      {t:"Tab", why:"Tab in a list usually moves the item down a level, or adds a gap. It doesn’t start a new line."}
+      {t:"Shift+Enter, for a line break in the same item", ok:true, why:"Shift+Enter starts a new line in the same paragraph, so the tip stays inside step 3 and doesn’t get its own number."},
+      {t:"Enter", why:"Enter starts a new paragraph. In a list, that means a new item with the next number."},
+      {t:"Space until the cursor wraps around to the next line", why:"Typed spaces only look right at one width. If he changes the font or the window size, the line breaks somewhere else."},
+      {t:"Tab", why:"In a list, Tab usually moves the item down a level or adds a gap. It doesn’t start a new line."}
     ]},
     {id:"t1u8-l1-x4", after:2, type:"match", q:"With formatting marks turned on, match each mark to its meaning.", pairs:[
-      ["¶","End of a paragraph (Enter)","The pilcrow appears wherever you pressed Enter (Return) and started a new paragraph."],
+      ["¶","End of a paragraph (Enter)","You’ll see this sign, called a pilcrow, wherever you pressed Enter (Return) and started a new paragraph."],
       ["↵","Line break inside a paragraph (Shift+Enter)","A line break starts a new line but keeps the same paragraph, style and spacing."],
       ["·","A space","Every dot is one space, so you can quickly see if somebody typed many spaces in a row."],
       ["→","A tab","Every arrow is one tab. If there are several in a row, somebody probably lined up the text by hand."]
     ]},
     {id:"t1u8-l1-x5", after:3, type:"spot", q:"This is what Tomás sees with formatting marks on. Tap every habit that will break when the text changes.", ask:"will break", mono:true, parts:[
-      {t:"Price List¶", flag:false, why:"A title on its own paragraph is fine, especially if it uses the Title style."},
+      {t:"Price List¶", flag:false, why:"The title has its own paragraph, and that’s fine, especially if it uses the Title style."},
       "\n",
-      {t:"········Opening hours: 7–15¶", flag:true, why:"These are eight typed spaces used to indent. Change the font or size and the indent changes too. Use a paragraph indent instead."},
+      {t:"········Opening hours: 7–15¶", flag:true, why:"Someone typed eight spaces to indent this line. If the font or size changes, the indent changes too, so use a paragraph indent instead."},
       "\n",
-      {t:"Bread→→→→→3.50¶", flag:true, why:"These are several tabs used to push the price across. If the item name gets longer, the price jumps to the next tab position. One tab with a tab stop (Lesson 4), or a table, is reliable."},
+      {t:"Bread→→→→→3.50¶", flag:true, why:"Someone pressed Tab several times to push the price across. If the item name gets longer, the price jumps to the next tab position. One tab with a tab stop (Lesson 4), or a table, is reliable."},
       "\n",
-      {t:"Mill Lane Bakery↵Mill Lane 4¶", flag:false, why:"A line break between the lines of an address is a good use: they stay together as one paragraph."},
+      {t:"Mill Lane Bakery↵Mill Lane 4¶", flag:false, why:"Line breaks work well in an address, because the lines stay together as one paragraph."},
       "\n",
-      {t:"¶ ¶ ¶ ¶ ¶ ¶", flag:true, why:"These are six empty paragraphs used to push the next heading down. Add one line above and it moves; add many and it leaves a gap at the top of a page. Use paragraph spacing, or a page break (Lesson 3)."},
+      {t:"¶ ¶ ¶ ¶ ¶ ¶", flag:true, why:"Someone pressed Enter six times to push the next heading down. One extra line above will move the heading, and several can leave a gap at the top of a page. Use paragraph spacing, or a page break (Lesson 3)."},
       "\n",
-      {t:"Cakes¶  (style: Heading 1)", flag:false, why:"This is a section title with a heading style, which is exactly right."}
+      {t:"Cakes¶  (style: Heading 1)", flag:false, why:"This section title has a heading style, so it will keep working when the text changes."}
     ]}
    ],
    apply:{intro:"Use your practice document, or a real document of your own. These tasks need a computer, because the phone apps can’t add a table of contents or show formatting marks. **Phone only?** Read the steps now and do them next time you’re at a computer, such as a library computer.", tasks:[
@@ -377,10 +377,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l2-x5", after:0, type:"mcq", q:"Oluwaseun designs a form on US Letter paper. It will be printed by people in a country that uses A4. What’s the best thing to do?", options:[
-      {t:"Set the paper size to A4 before laying out the form", ok:true, why:"Designing for the paper people actually use avoids cut-off edges and squashed pages. Do it first: changing it at the end can push boxes and lines onto new pages. Then check the margins."},
-      {t:"Nothing: A4 and Letter are the same size", why:"They aren’t. A4 is about 6 mm narrower and 18 mm taller than Letter."},
-      {t:"Tell everyone to print at 90 percent", why:"Shrinking makes everything smaller and still won’t match the page shape. Set the right size instead."},
-      {t:"Use landscape orientation so the form fits either size", why:"Orientation doesn’t solve a size mismatch; the page shape still differs."}
+      {t:"Set the paper size to A4 before laying out the form", ok:true, why:"If the form fits the paper that people really use, no edges get cut off and no pages get squashed. Set the size first, because changing it at the end can push boxes and lines onto new pages. Then check the margins."},
+      {t:"Nothing: A4 and Letter are the same size", why:"The two sizes are close but different. A4 is about 6 mm narrower and 18 mm taller than Letter."},
+      {t:"Tell everyone to print at 90 percent", why:"Printing at 90 percent makes everything smaller, and the form still won’t match the shape of the page. Set the right paper size instead."},
+      {t:"Use landscape orientation so the form fits either size", why:"Turning the page sideways doesn’t help, because A4 and Letter still have different shapes."}
     ]},
     {id:"t1u8-l2-x1", after:1, type:"number", q:"Ana’s document uses A4 paper (210 mm wide) with a left margin of 30 mm and a right margin of 20 mm. How wide, in millimeters, can a picture be before it sticks out into a margin?", answer:160, tol:0, unit:"mm", why:"Subtract both margins from the width of the paper: 210 − 30 − 20 = 160 mm. A wider picture sticks out into the margin, or the app makes it smaller.", wrongs:[
       {v:180, tol:0, why:"You subtracted only the left margin (210 − 30). Subtract the right margin, too."},
@@ -389,17 +389,17 @@ ICA.addUnit({
       {v:247, tol:0, why:"You used the height of A4 (297 − 30 − 20). Use the width, 210 mm."}
     ], hint2:"Start with the paper width and take off both side margins."},
     {id:"t1u8-l2-x2", after:2, type:"mcq", q:"Dmitri pressed Enter 14 times to push the heading “Appendix” to the top of a new page. Then he added a paragraph near the start. What happens, and what should he use?", options:[
-      {t:"The heading slides down; he should use a page break", ok:true, why:"The heading slides to the middle of the next page, because empty paragraphs move with the text above them. He should delete the empty lines and insert a page break, which always starts a new page."},
-      {t:"Nothing changes, because the app remembers where the heading should be", why:"The app only sees 14 empty paragraphs. It has no idea they were meant to start a page."},
-      {t:"The heading stays put, but the new paragraph is hidden", why:"Text isn’t hidden; it flows. Everything after the new paragraph moves down."},
-      {t:"He should add a 15th empty line to fix it", why:"That fixes it only until the next edit. The reliable fix is a page break (or a heading style set to start on a new page)."}
+      {t:"The heading slides down; he should use a page break", ok:true, why:"Empty paragraphs move with the text above them, so the heading slides to the middle of the next page. He should delete the empty lines and insert a page break, which always starts a new page."},
+      {t:"Nothing changes, because the app remembers where the heading should be", why:"The app only sees 14 empty paragraphs. It can’t know that Dmitri wanted them to start a new page."},
+      {t:"The heading stays put, but the new paragraph is hidden", why:"The new paragraph won’t be hidden. Everything after it moves down to make room."},
+      {t:"He should add a 15th empty line to fix it", why:"A 15th line only helps until the next edit. A page break is reliable, and so is a heading style that’s set to start on a new page."}
     ]},
     {id:"t1u8-l2-x8", after:2, type:"explain", q:"Explain why pressing Enter several times to push a heading onto the next page causes problems, and what to do instead.", size:"2–3 sentences", hint:"What happens to the text when someone adds a sentence higher up?", model:"Text in a word processor flows: add or remove a line above, and everything below moves. Empty paragraphs only push the heading to the top of the next page for the text as it is now. As soon as someone edits above, the heading ends up in the middle of a page, or a blank page appears. Screen readers also announce the empty lines. Instead, insert a page break (for example Ctrl + Enter), or set the heading style to always start on a new page.", points:["Says text flows when content above changes", "Says the heading ends up in the wrong place after an edit", "Suggests a page break or a heading style that starts a new page", "Mentions that empty paragraphs also confuse screen readers"]},
     {id:"t1u8-l2-x9", after:3, type:"mcq", q:"Kofi typed “Page 1” into the footer of his 6-page report. What will readers see?", options:[
-      {t:"“Page 1” at the bottom of every page", ok:true, why:"A footer repeats on every page, and typed text never changes. A page-number field would fill in 1, 2, 3 and so on by itself."},
-      {t:"Page 1, Page 2 and so on, because the app counts for him", why:"The app only counts when you insert a page-number field. Typed text stays exactly as typed."},
+      {t:"“Page 1” at the bottom of every page", ok:true, why:"A footer repeats on every page, and typed text never changes, so all six pages say “Page 1”. A page-number field would fill in 1, 2, 3 and so on by itself."},
+      {t:"Page 1, Page 2 and so on, because the app counts for him", why:"The app only counts pages if you insert a page-number field. Text that Kofi types himself stays the way he typed it."},
       {t:"“Page 1” on the first page only", why:"Footers repeat on every page (unless you choose a different first page), so the same words appear on all six."},
-      {t:"Nothing, because footers don’t print", why:"Footers print like the rest of the page. That’s what makes them useful."}
+      {t:"Nothing, because footers don’t print", why:"Footers do print, like the rest of the page, so readers of the paper copy will see the text too."}
     ]}
    ],
    apply:{intro:"Set up the pages of your practice document or a real document (a report, a newsletter, a form).", tasks:[
@@ -511,10 +511,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l2-x7", after:0, type:"mcq", q:"Fatima lined up a list of names and phone numbers using spaces. On her screen it’s perfect, but her colleague sees jagged columns. What’s the root cause?", options:[
-      {t:"Spaces have different widths in different fonts and sizes", ok:true, why:"That’s why the line-up only holds on her setup. In proportional fonts each character, including a space, has its own width. A different font, size or app changes every line differently."},
-      {t:"Her colleague’s screen is broken", why:"The screen is fine. The document only appeared lined up in one exact font and size."},
-      {t:"Phone numbers can’t be lined up neatly in a word processor at all", why:"They can: with a table, or a single tab and a tab stop."},
-      {t:"She didn’t type enough spaces", why:"More spaces can’t fix it; the widths still differ between fonts."}
+      {t:"Spaces have different widths in different fonts and sizes", ok:true, why:"In proportional fonts, each character has its own width, and so does the space. With a different font, size or app, every line shifts by a different amount, so the columns only line up on Fatima’s setup."},
+      {t:"Her colleague’s screen is broken", why:"Her colleague’s screen is fine. The list only looked lined up in one particular font and size."},
+      {t:"Phone numbers can’t be lined up neatly in a word processor at all", why:"You can line up phone numbers neatly with a table, or with a single tab and a tab stop."},
+      {t:"She didn’t type enough spaces", why:"Typing more spaces won’t fix it, because the widths will still differ from font to font."}
     ]},
     {id:"t1u8-l2-x3", after:2, type:"sort", q:"Which break does each situation need?", buckets:["Page break","Section break"], items:[
       {t:"Each chapter of a novel should start on a new page", b:0, why:"All chapters have the same page settings, so a new page is enough. (It’s even easier if you set Heading 1 to start on a new page.)"},
@@ -631,10 +631,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l3-x2", after:0, type:"mcq", q:"Priya typed her 10 instructions as “1.”, “2.”, “3.”… by hand. She needs to add a new step between 4 and 5. What’s the main advantage of converting the steps to a real numbered list first?", options:[
-      {t:"The steps renumber themselves automatically", ok:true, why:"A real list numbers itself, so inserting a step updates everything after it, with consistent indents. Typed numbers must be fixed by hand. Screen readers also announce it as a list."},
-      {t:"It makes the numbers bigger", why:"Size has nothing to do with it; the list feature is about structure and automatic numbering."},
-      {t:"It stops anyone from changing the steps by mistake", why:"Lists don’t lock anything. They just make editing safer."},
-      {t:"Typed numbers are invisible to printers", why:"Typed numbers print fine. The problem is keeping them right when the list changes."}
+      {t:"The steps renumber themselves automatically", ok:true, why:"A real list numbers itself, so when Priya inserts a step, all the later numbers update and the indents stay consistent. She’d have to fix typed numbers by hand. Screen readers also announce a real list as a list."},
+      {t:"It makes the numbers bigger", why:"The numbers don’t get bigger. The list feature gives the steps a structure and numbers them automatically."},
+      {t:"It stops anyone from changing the steps by mistake", why:"A list doesn’t lock anything, so people can still change the steps by mistake. It only makes editing safer."},
+      {t:"Typed numbers are invisible to printers", why:"Typed numbers print fine. The trouble starts when the list changes and she has to keep them right by hand."}
     ]},
     {id:"t1u8-l3-x9", after:0, type:"match", q:"Match each need to the list tool that fits.", pairs:[
       ["Steps that people will refer to as “step 4”","A numbered list","Numbers show the order, and people can talk about one step by its number."],
@@ -642,7 +642,7 @@ ICA.addUnit({
       ["A detail that belongs under one item","A sub-item (increase the indent)","A sub-item is indented under the item that it belongs to, and it has its own bullet or number."],
       ["You typed “1. ” and didn’t want a list","Undo right after it turns into a list","If you undo it right away, the list turns back into normal text."]
     ]},
-    {id:"t1u8-l3-x10", after:1, type:"number", q:"Fatima’s table lists 12 volunteers. It has a header row and four columns: name, phone, day and time. How many cells does the table have?", answer:52, tol:0, unit:"cells", why:"There are 12 data rows plus 1 header row, so 13 rows. 13 rows × 4 columns = 52 cells.", wrongs:[
+    {id:"t1u8-l3-x10", after:1, type:"number", q:"Fatima’s table lists 12 volunteers. It has a header row and four columns: name, phone, day and time. How many cells does the table have?", answer:52, tol:0, unit:"cells", why:"There are 12 rows for the volunteers and 1 header row, so 13 rows in all. 13 rows × 4 columns = 52 cells.", wrongs:[
       {v:48, tol:0, why:"You calculated 12 × 4, but the table also has a header row: 13 × 4 = 52."},
       {v:16, tol:0, why:"You added 12 and 4. Multiply the rows by the columns: 13 × 4 = 52."},
       {v:17, tol:0, why:"You added 13 and 4. Multiply the rows by the columns: 13 × 4 = 52."}
@@ -772,22 +772,22 @@ ICA.addUnit({
       ["Behind text","The picture is under the text, like a watermark","The text is printed on top of the picture, so it can be hard to read."]
     ]},
     {id:"t1u8-l3-x7", after:0, type:"mcq", q:"In Word, Lucía’s photo keeps jumping to the next page when she edits the paragraph above it. What’s the most likely explanation?", options:[
-      {t:"It’s wrapped and anchored to a paragraph that moves", ok:true, why:"The photo is anchored to a paragraph that moves to the next page. A wrapped picture follows its anchor’s paragraph. Moving the anchor, or setting the photo to In Line with Text, fixes it."},
-      {t:"The photo file is damaged", why:"A damaged file wouldn’t display at all. Movement comes from wrapping and anchoring."},
-      {t:"Word can’t show photos on the same page as a lot of text", why:"It can; wrapping and anchoring decide where."},
-      {t:"She needs a faster computer", why:"Speed doesn’t affect layout rules. The picture is following its anchor."}
+      {t:"It’s wrapped and anchored to a paragraph that moves", ok:true, why:"A wrapped picture follows the paragraph it’s anchored to, and here that paragraph moves to the next page. Lucía can move the anchor or set the photo to In Line with Text."},
+      {t:"The photo file is damaged", why:"If the file were damaged, the photo wouldn’t show at all. A photo moves around because of its wrapping and its anchor."},
+      {t:"Word can’t show photos on the same page as a lot of text", why:"Word can put photos and a lot of text on the same page. Wrapping and anchoring decide where each photo goes."},
+      {t:"She needs a faster computer", why:"A faster computer would lay out the page in the same way. The picture is following its anchor."}
     ]},
     {id:"t1u8-l3-x6", after:2, type:"mcq", q:"Ana adds a caption “Figure 3: Plot map” under a map, and decides it doesn’t need alt text. What’s wrong with that?", options:[
-      {t:"The caption doesn’t say what the map shows", ok:true, why:"The caption names the figure, but someone who can’t see it still doesn’t know what the map shows. Captions and alt text do different jobs. The alt text should give what matters: for example, where the plots are and which ones are free."},
-      {t:"Nothing: captions are read instead of alt text", why:"Screen readers read the caption as ordinary text, but it doesn’t describe the map’s content."},
-      {t:"Captions aren’t allowed on maps", why:"Captions are fine on any figure."},
-      {t:"She should delete the caption and use only alt text", why:"The caption helps everyone and lets text refer to “Figure 3”. Keep it and add alt text."}
+      {t:"The caption doesn’t say what the map shows", ok:true, why:"The caption names the figure, but someone who can’t see the map still doesn’t know what it shows. The alt text should tell them what matters, for example where the plots are and which ones are free."},
+      {t:"Nothing: captions are read instead of alt text", why:"Screen readers do read the caption, as ordinary text, but it doesn’t describe what’s on the map."},
+      {t:"Captions aren’t allowed on maps", why:"You can put a caption on any figure, including a map."},
+      {t:"She should delete the caption and use only alt text", why:"The caption helps everyone, and it lets the text refer to “Figure 3”. Ana should keep it and add alt text."}
     ]},
     {id:"t1u8-l3-x4", after:2, type:"mcq", q:"Kenji’s community garden report has a photo of volunteers building a new raised bed. Which alt text is best?", options:[
-      {t:"Six volunteers building the new raised bed for wheelchair users next to the shed.", ok:true, why:"It gives the content and why it matters in this report, in one sentence, without “image of”."},
-      {t:"Image of people", why:"“Image of” is wasted words, and “people” misses the point of the photo."},
-      {t:"IMG_4021.jpg", why:"A file name tells a listener nothing about the picture."},
-      {t:"A sunny day with blue sky, green grass, three people in hats, two in gloves, a wheelbarrow, some wood, a spade, a fence and a shed in the background.", why:"A list of every detail is long and hides the point. Say what it shows and why it’s there."}
+      {t:"Six volunteers building the new raised bed for wheelchair users next to the shed.", ok:true, why:"In one sentence, this text says what the photo shows and why it matters in this report. It also leaves out “image of”, which isn’t needed."},
+      {t:"Image of people", why:"The words “Image of” are wasted, and “people” doesn’t tell the listener what this photo is about."},
+      {t:"IMG_4021.jpg", why:"If someone hears a file name read aloud, they learn nothing about the picture."},
+      {t:"A sunny day with blue sky, green grass, three people in hats, two in gloves, a wheelbarrow, some wood, a spade, a fence and a shed in the background.", why:"A list of every detail takes a long time to hear, and the main point gets lost in it. Say what the photo shows and why it’s in the report."}
     ]},
     {id:"t1u8-l3-x5", after:2, type:"sort", q:"Informative (needs alt text) or decorative (skip it)?", buckets:["Informative","Decorative"], items:[
       {t:"A chart showing this year’s membership numbers", b:0, why:"The chart tells readers something. Write its main message in the alt text, and put the numbers in the text or in a table."},
@@ -914,16 +914,16 @@ ICA.addUnit({
       {t:"The tone of a paragraph seems too harsh for volunteers", b:0, why:"The author may see this differently. In a comment, you can explain what bothers you without changing the text."}
     ]},
     {id:"t1u8-l4-x2", after:1, type:"mcq", q:"Tomás finishes reviewing, switches Word to **No Markup** so the document looks clean, and emails it to a client. What’s the risk?", options:[
-      {t:"The changes and comments are still in the file", ok:true, why:"The client can display them again. No Markup only changes the view. Deleted text and comments travel with the file. He should accept or reject every change, remove comments, and ideally send a PDF of the clean version."},
-      {t:"None: No Markup removes all changes permanently", why:"It doesn’t remove anything; it hides markup on his screen only."},
-      {t:"The client won’t be able to open a document that had tracked changes", why:"They can open it fine, which is exactly the problem: they can also show the markup."},
-      {t:"Word will automatically reject all changes when the file is emailed", why:"Word never accepts or rejects changes on its own."}
+      {t:"The changes and comments are still in the file", ok:true, why:"No Markup only changes the view, so the client can display the deleted text and comments again. Tomás should accept or reject every change, remove the comments, and ideally send a PDF of the clean version."},
+      {t:"None: No Markup removes all changes permanently", why:"No Markup doesn’t remove anything. It only hides the markup on his own screen."},
+      {t:"The client won’t be able to open a document that had tracked changes", why:"The client can open the document without any trouble, and that’s the risk, because they can also show the markup."},
+      {t:"Word will automatically reject all changes when the file is emailed", why:"Word never accepts or rejects changes on its own, and emailing the file doesn’t change that."}
     ]},
     {id:"t1u8-l4-x5", after:2, type:"mcq", q:"Mei shares a Google Doc with a volunteer and gives them **Commenter** access. The volunteer wants to fix a typo. What can they do?", options:[
-      {t:"Make a suggestion for Mei to accept or reject", ok:true, why:"People with commenter access can make suggestions. Their edits arrive as suggestions, and an editor such as Mei decides."},
-      {t:"Nothing at all, because commenters can only read", why:"That describes Viewer access. Commenters can comment and suggest."},
-      {t:"Fix it directly, the same as an editor", why:"Commenters can’t change the text directly; their changes become suggestions."},
-      {t:"Accept their own suggestion", why:"Accepting suggestions needs edit access, so Mei (an editor) decides."}
+      {t:"Make a suggestion for Mei to accept or reject", ok:true, why:"With Commenter access, the volunteer’s edit arrives as a suggestion. Mei, who is an editor, then decides whether to accept it."},
+      {t:"Nothing at all, because commenters can only read", why:"Someone with Viewer access can only read. Commenters can also comment and suggest changes."},
+      {t:"Fix it directly, the same as an editor", why:"Commenters can’t change the text directly. Whatever they change becomes a suggestion."},
+      {t:"Accept their own suggestion", why:"You need edit access to accept a suggestion, so Mei decides, because she’s an editor."}
     ]},
     {id:"t1u8-l4-x3", after:2, type:"order", q:"Put a review round in a sensible order.", items:[
       {t:"The author shares the draft, giving reviewers comment (or suggest) access", why:"The reviewers need access first. With comment access, they can comment and suggest changes, but they can’t change the text itself."},
@@ -1046,16 +1046,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l4-x6", after:0, type:"mcq", q:"Sione emails a newsletter draft to four volunteers. Four edited copies come back, two with changes to the same paragraph. What would have avoided most of the trouble?", options:[
-      {t:"Sharing one file with suggestions or tracking turned on", ok:true, why:"Share one file with the volunteers as commenters or editors. Everyone works on the same file, sees each other’s changes, and Sione accepts or rejects each one in one place."},
-      {t:"Asking the volunteers to reply faster", why:"Speed doesn’t stop copies drifting apart. The problem is having four separate copies."},
-      {t:"Sending the draft as a PDF so that nobody could edit it at all", why:"A PDF suits a final version, but reviewers then can’t suggest edits directly."},
-      {t:"Giving each copy a different font color", why:"That doesn’t combine anything. Sione would still compare four files by hand."}
+      {t:"Sharing one file with suggestions or tracking turned on", ok:true, why:"With one shared file, the volunteers can be commenters or editors, and everyone sees each other’s changes. Sione can then accept or reject each change in one place."},
+      {t:"Asking the volunteers to reply faster", why:"Faster replies wouldn’t help, because Sione would still have four separate copies that are drifting apart."},
+      {t:"Sending the draft as a PDF so that nobody could edit it at all", why:"A PDF is good for a final version, but reviewers can’t suggest edits in it directly."},
+      {t:"Giving each copy a different font color", why:"Different colors don’t combine the copies. Sione would still have to compare four files by hand."}
     ]},
     {id:"t1u8-l9-x1", after:0, type:"mcq", q:"Ana and Dmitri keep a LibreOffice Writer file (.odt) in a shared cloud folder and want to edit it together this afternoon. What should they expect?", options:[
       {t:"Only one of them can edit it at a time", ok:true, why:"LibreOffice Writer lets one person edit a text document at a time. The second person can only read it, so they should take turns, or use track changes and compare."},
-      {t:"They can both type at once and see each other’s cursors", why:"That is how Google Docs, Word in OneDrive and Pages in iCloud work. LibreOffice Writer doesn’t edit a file together like that."},
+      {t:"They can both type at once and see each other’s cursors", why:"You can do this in Google Docs, in Word with OneDrive and in Pages with iCloud, but LibreOffice Writer doesn’t let two people edit a file together like that."},
       {t:"The cloud folder will combine their edits by itself", why:"A cloud folder only stores and copies files. Two people saving the same file can end up with conflicting copies."},
-      {t:"The file will be deleted if two people open it", why:"Nothing is deleted. The second person just gets a read-only copy or a warning."}
+      {t:"The file will be deleted if two people open it", why:"Nothing gets deleted. The second person just gets a read-only copy or a warning."}
     ]},
     {id:"t1u8-l4-x4", after:3, type:"match", q:"Match each situation with the tool that fits best.", pairs:[
       ["You want to go back to the document as it was last Tuesday","Version history","The version history keeps older versions of the document, so you can look at one or bring it back."],
@@ -1064,10 +1064,10 @@ ICA.addUnit({
       ["You want to ask the treasurer whether a figure is final","A comment","Ask the question in a comment. The text doesn’t change."]
     ]},
     {id:"t1u8-l4-x7", after:3, type:"mcq", q:"Hana uses Word for the web with a free account. She has two versions of a file (no tracked changes) and wants to see the differences. What can she do?", options:[
-      {t:"Use a Compare tool in desktop Word, Google Docs or LibreOffice", ok:true, why:"Word for the web can’t compare documents. In Google Docs, convert both files and use Tools → Compare documents; in LibreOffice, use Compare Document. Both are free."},
-      {t:"Turn on Track Changes now, and it will show what changed earlier", why:"Tracking only records edits made after it’s turned on."},
-      {t:"Switch to No Markup view", why:"Markup views show existing tracked changes; there are none to show."},
-      {t:"She can’t compare documents without paying", why:"Free options exist: Google Docs and LibreOffice both compare documents."}
+      {t:"Use a Compare tool in desktop Word, Google Docs or LibreOffice", ok:true, why:"Word for the web can’t compare documents, but two free apps can. In Google Docs, she converts both files and uses Tools → Compare documents. In LibreOffice, she uses Compare Document."},
+      {t:"Turn on Track Changes now, and it will show what changed earlier", why:"Track Changes only records edits that are made after you turn it on, so it can’t show earlier ones."},
+      {t:"Switch to No Markup view", why:"Markup views show tracked changes that are already in the file, and Hana’s files don’t have any."},
+      {t:"She can’t compare documents without paying", why:"Hana can do this for free, because Google Docs and LibreOffice can both compare documents."}
     ]}
    ],
    apply:{intro:"Share your practice document (or a real one) with the right role, and use the two “what changed?” tools.", tasks:[
@@ -1188,39 +1188,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l5-x2", after:2, type:"mcq", q:"Which link text is best in a document about renting a garden plot?", options:[
-      {t:"Read the plot rental terms (PDF, 2 pages)", ok:true, why:"It says where the link goes and what to expect, and makes sense when read alone in a list of links."},
-      {t:"Click here", why:"Out of context it says nothing about the destination."},
-      {t:"https://example.org/terms.pdf", why:"A raw web address is long and hard to listen to. LibreOffice’s accessibility check flags link text that is just the address."},
-      {t:"More", why:"“More” of what? Listeners hearing a list of links can’t tell."}
+      {t:"Read the plot rental terms (PDF, 2 pages)", ok:true, why:"This text tells readers where the link goes and what to expect. It still makes sense when a screen reader reads it alone in a list of links."},
+      {t:"Click here", why:"When “Click here” is read without the text around it, nobody knows where the link goes."},
+      {t:"https://example.org/terms.pdf", why:"A raw web address is long and hard to listen to. LibreOffice’s accessibility check even flags link text that’s just the address."},
+      {t:"More", why:"If you hear “More” in a list of links, you can’t tell what there is more of."}
     ]},
     {id:"t1u8-l5-x5", after:3, type:"mcq", q:"Hana wants gray text on a white background for a newsletter. A contrast checker says the ratio is 3.1:1. The text is normal 11 pt body text. What does WCAG 2.2 say?", options:[
-      {t:"It fails: normal-size text needs at least 4.5:1", ok:true, why:"3:1 is only enough for large text (18 pt, or 14 pt bold). Body text needs 4.5:1, so she should choose a darker gray."},
-      {t:"It passes, because anything above 3:1 is fine", why:"3:1 is the minimum for large text only. Normal text needs 4.5:1."},
-      {t:"It passes if she makes it italic", why:"Italic doesn’t count as large text, and can make reading harder."},
-      {t:"Contrast rules only apply to websites", why:"WCAG was written for the web. But document checkers and accessibility advice use it too, and low contrast is just as hard to read on paper."}
+      {t:"It fails: normal-size text needs at least 4.5:1", ok:true, why:"A ratio of 3:1 is only enough for large text (18 pt, or 14 pt bold). Body text needs 4.5:1, so Hana should choose a darker gray."},
+      {t:"It passes, because anything above 3:1 is fine", why:"The 3:1 minimum is only for large text. Hana’s text is normal size, so it needs 4.5:1."},
+      {t:"It passes if she makes it italic", why:"Italic text doesn’t count as large text, and it can even be harder to read."},
+      {t:"Contrast rules only apply to websites", why:"WCAG was written for the web, but document checkers and accessibility advice use it too. Low contrast is just as hard to read on paper."}
     ]},
     {id:"t1u8-l5-x1", after:5, type:"spot", q:"Lucía’s event flyer, described part by part. Tap each accessibility problem.", ask:"is an accessibility problem", parts:[
-      {t:"Title uses the Title style", flag:false, why:"A styled title is good structure. (The title that screen readers announce also comes from the file’s name or properties, so check those too.)"},
+      {t:"Title uses the Title style", flag:false, why:"Using the Title style gives the document a good structure. (Screen readers also announce a title from the file’s name or properties, so check those too.)"},
       "\n",
-      {t:"Photo’s alt text: “IMG_2231.jpg”", flag:true, why:"A file name tells a listener nothing. Describe what the photo shows and why it’s there."},
+      {t:"Photo’s alt text: “IMG_2231.jpg”", flag:true, why:"A file name tells a listener nothing about the photo. Describe what it shows and why it’s there."},
       "\n",
-      {t:"Sections use Heading 1, then Heading 2", flag:false, why:"The headings are in order with no skipped levels, which is good structure."},
+      {t:"Sections use Heading 1, then Heading 2", flag:false, why:"The headings are in order and no level is skipped, so the structure is good."},
       "\n",
-      {t:"Link text: “click here”", flag:true, why:"Out of context it says nothing. Use the destination, such as “booking form”."},
+      {t:"Link text: “click here”", flag:true, why:"When it’s read without the text around it, “click here” says nothing. Name the place the link goes to, such as “booking form”."},
       "\n",
-      {t:"Pale yellow text on white", flag:true, why:"This is very low contrast, far below WCAG’s 4.5:1 for normal text. Use a darker color."},
+      {t:"Pale yellow text on white", flag:true, why:"Pale yellow on white has very low contrast, far below WCAG’s 4.5:1 for normal text. Use a darker color."},
       "\n",
-      {t:"Table of session times with a marked header row", flag:false, why:"A data table with a real header row is accessible."},
+      {t:"Table of session times with a marked header row", flag:false, why:"This table has a real header row, so screen readers can tell people which column they’re in."},
       "\n",
-      {t:"“Sold-out sessions are shown in red”", flag:true, why:"Color is the only signal. Add the words “sold out”."},
+      {t:"“Sold-out sessions are shown in red”", flag:true, why:"Only the color shows that a session is sold out, and some people can’t see that. Add the words “sold out”."},
       "\n",
-      {t:"Decorative border marked as decorative", flag:false, why:"This is correct, because screen readers skip it."}
+      {t:"Decorative border marked as decorative", flag:false, why:"The border is only decoration. Because it’s marked that way, screen readers skip it."}
     ]},
     {id:"t1u8-l5-x7", after:5, type:"mcq", q:"Word’s accessibility checker reports no issues for Tomás’s report. Every picture’s alt text is “picture”. What’s true?", options:[
-      {t:"It still isn’t accessible: “picture” describes nothing", ok:true, why:"The checker can only see that alt text exists, not whether it’s useful. “picture” tells a listener nothing; each picture needs a real description (or to be marked decorative)."},
-      {t:"It’s fully accessible, because the checker passed it", why:"Checkers can’t judge meaning. A human read-through is still needed."},
-      {t:"Alt text doesn’t matter if there are captions", why:"Captions and alt text do different jobs, so captions can’t replace alt text."},
-      {t:"He should delete the alt text so the checker reports an error", why:"That makes things worse. Write useful descriptions instead."}
+      {t:"It still isn’t accessible: “picture” describes nothing", ok:true, why:"The checker can see that there’s alt text, but not whether it’s useful. A listener learns nothing from “picture”, so each image needs a real description (or to be marked decorative)."},
+      {t:"It’s fully accessible, because the checker passed it", why:"A checker can’t judge what the words mean, so a person still needs to read the document through."},
+      {t:"Alt text doesn’t matter if there are captions", why:"A caption can’t replace alt text. It names the figure, but it often doesn’t describe what the picture shows."},
+      {t:"He should delete the alt text so the checker reports an error", why:"Without any alt text, the report would be even less accessible. He should write useful descriptions instead."}
     ]},
     {id:"t1u8-l5-x8", after:5, type:"explain", q:"Explain what it means to say that accessibility “isn’t an extra layer added at the end”. Use examples from this unit.", hint:"What do screen readers and other tools rely on? Where did that come from?", model:"Readers who use screen readers and other tools rely on the structure inside the document, not on how it looks. If the structure is real, most of the accessibility is already there. Heading styles let a listener jump between sections. Real lists are announced with how many items they have. Table header rows let a screen reader name each column. Pictures carry alt text. If headings are just big bold text and lists are typed hyphens, the document looks fine but doesn’t work for these readers. That is hard to fix at the end.", points:["Says assistive tools rely on the document’s real structure", "Gives heading styles as an example", "Gives another example, such as lists, table header rows or alt text", "Says faked formatting looks right but doesn’t work for these readers"]}
    ],
@@ -1323,16 +1323,16 @@ ICA.addUnit({
       {t:"A final price list that customers will download and print", b:1, why:"The price list is finished, and people will print it. (If they only read it on their phones, a web page is easier to read.)"}
     ]},
     {id:"t1u8-l10-x1", after:2, type:"mcq", q:"Kofi’s club sends a one-page notice that members will only read on their phones, never print. Which choice is easiest for them to read?", options:[
-      {t:"The text in the email itself, or a shared document set to Viewer", ok:true, why:"Both reflow: the lines rewrap to fit a small screen. A PDF of an A4 or Letter page needs zooming and sideways scrolling on a phone."},
-      {t:"A PDF, because it looks the same on every device", why:"Looking the same is the problem here: a full page shrunk to a phone is too small, so readers zoom and scroll sideways."},
-      {t:"A .pages file", why:"Many members won’t be able to open it at all."},
-      {t:"A photo of the printed notice", why:"A photo of text can’t be searched or read aloud, and it doesn’t reflow either."}
+      {t:"The text in the email itself, or a shared document set to Viewer", ok:true, why:"In an email or a shared document, the lines rewrap to fit a small screen. With a PDF of an A4 or Letter page, people on a phone have to zoom in and scroll sideways."},
+      {t:"A PDF, because it looks the same on every device", why:"On a phone, looking the same causes trouble. A full page shrinks until the text is too small, so readers have to zoom in and scroll sideways."},
+      {t:"A .pages file", why:"Many of the members won’t be able to open a .pages file at all."},
+      {t:"A photo of the printed notice", why:"You can’t search a photo of text or have it read aloud, and the lines don’t rewrap for a small screen either."}
     ]},
     {id:"t1u8-l10-x2", after:3, type:"mcq", q:"Ana scanned a 10-page contract on a copier and got a PDF. She can’t search it for the word “deposit”. Why not?", options:[
-      {t:"The scan is a picture of the text, not real text", ok:true, why:"A scanner takes a picture of each page. Until OCR turns the picture of text into real text, search and screen readers find no words."},
-      {t:"PDFs can never be searched", why:"PDFs exported from a word processor contain real text and can be searched. A scan is different."},
-      {t:"The file is too big to search", why:"Size isn’t the reason. There’s no text inside to search, only pictures."},
-      {t:"She needs the PDF/A version to search it", why:"PDF/A is about long-term storage. It doesn’t turn pictures into text."}
+      {t:"The scan is a picture of the text, not real text", ok:true, why:"A scanner takes a picture of each page. Search and screen readers can’t find any words until OCR turns that picture into real text."},
+      {t:"PDFs can never be searched", why:"A PDF that’s exported from a word processor contains real text, so you can search it. A scan is different."},
+      {t:"The file is too big to search", why:"The size of the file doesn’t matter. It has no text to search, only pictures."},
+      {t:"She needs the PDF/A version to search it", why:"PDF/A is made for storing documents for a long time. It doesn’t turn pictures into text."}
     ]},
     {id:"t1u8-l5-x6", after:3, type:"match", q:"Match each format to its description.", pairs:[
       [".docx","Word’s editable format, widely accepted","Most organizations expect a .docx file if they want to edit a document."],
@@ -1444,10 +1444,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l11-x1", after:1, type:"mcq", q:"Lucía’s grant application allows 250 words for the summary section, but her whole document is 1,900 words. How does she check the summary alone?", options:[
-      {t:"Select just the summary, then open the word count", ok:true, why:"With text selected, the word count shows the count for the selection (and usually the whole document too)."},
-      {t:"Divide 1,900 by the number of sections", why:"Sections differ in length, so that gives a guess, not a count."},
-      {t:"Count the lines and multiply by ten", why:"Line lengths vary. The app can count exactly."},
-      {t:"Export a PDF and look at its file size", why:"File size measures storage, not words."}
+      {t:"Select just the summary, then open the word count", ok:true, why:"If Lucía selects some text first, the app shows the word count for that part (and usually for the whole document too)."},
+      {t:"Divide 1,900 by the number of sections", why:"Sections have different lengths, so dividing only gives her a guess."},
+      {t:"Count the lines and multiply by ten", why:"Some lines have more words than others, so this would only be a guess. The app can give her the exact count."},
+      {t:"Export a PDF and look at its file size", why:"The file size tells her how much storage the file needs. It doesn’t tell her how many words it has."}
     ]},
     {id:"t1u8-l5-x3", after:2, type:"number", q:"Kenji’s report contains 15 photos of about 3.2 MB each, straight from his phone. Roughly how many megabytes do the photos add to the file?", answer:48, tol:1, unit:"MB", why:"15 × 3.2 MB = 48 MB. If you compress the photos to about 0.3 MB each, they add only about 4.5 MB.", wrongs:[
       {v:18.2, tol:0.5, why:"You added 15 and 3.2. Multiply them, because each of the 15 photos has 3.2 MB."},
@@ -1490,76 +1490,76 @@ ICA.addUnit({
   checkpoint:["t1u8-q02","t1u8-q05","t1u8-q12","t1u8-q16","t1u8-q20","t1u8-q23","t1u8-q30","t1u8-q33","t1u8-q37","t1u8-q40","t1u8-q41","t1u8-q44"],
   cpBank:[
     {id:"t1u8-cp01", lesson:"t1u8-l1", level:1, q:"In Marta’s report, “Introduction” uses Heading 1. “Background” is a smaller section inside the Introduction. Which style should “Background” use?", options:[
-      {t:"Heading 1", why:"Heading 1 is for main sections. “Background” is inside one, so it belongs a level down."},
-      {t:"Heading 2", ok:true, why:"A section inside a Heading 1 section is a Heading 2. Choose the level by its place in the outline."},
-      {t:"Heading 3", why:"Going from Heading 1 straight to Heading 3 skips a level, which confuses screen-reader users."},
-      {t:"Normal text made bold", why:"Bold Normal text only looks like a heading. It won’t appear in the navigation pane or table of contents."}
+      {t:"Heading 1", why:"Heading 1 is for main sections. “Background” is inside a main section, so it belongs one level down."},
+      {t:"Heading 2", ok:true, why:"“Background” is inside a Heading 1 section, so it gets Heading 2. Its place in the outline decides the level."},
+      {t:"Heading 3", why:"If you go from Heading 1 straight to Heading 3, you skip a level, and that confuses screen-reader users."},
+      {t:"Normal text made bold", why:"Bold Normal text only looks like a heading, so it won’t appear in the navigation pane or the table of contents."}
     ]},
     {id:"t1u8-cp02", lesson:"t1u8-l2", level:1, q:"Ngozi lives in a country that uses A4 paper. A colleague sends a form designed on US Letter. When Ngozi prints it at full size, a strip down one side is cut off. What is the cause?", options:[
-      {t:"Her printer is running low on ink, so part of the page is blank", why:"Low ink makes printing faint or streaky. It doesn’t cut off a strip of the page."},
-      {t:"The form uses too many heading styles", why:"Heading styles don’t change the paper size. The page frame was set for a different sheet."},
-      {t:"The form has too few page breaks", why:"Page breaks decide where new pages start. They don’t change the size of each page."},
-      {t:"Letter and A4 are different sizes, so the page doesn’t fit", ok:true, why:"Letter is wider and shorter than A4, so a Letter page printed on A4 loses a strip at the side (or has to be squeezed). Setting the paper size the reader uses avoids this."}
+      {t:"Her printer is running low on ink, so part of the page is blank", why:"When ink runs low, the print gets faint or streaky. It doesn’t cut off a strip of the page."},
+      {t:"The form uses too many heading styles", why:"Heading styles don’t change the paper size. This form was set up for a different sheet of paper."},
+      {t:"The form has too few page breaks", why:"A page break decides where a new page starts. It doesn’t change the size of the page."},
+      {t:"Letter and A4 are different sizes, so the page doesn’t fit", ok:true, why:"Letter is wider and shorter than A4. If you print a Letter page on A4, you lose a strip at the side (or the page has to be squeezed). To avoid this, set the paper size that the reader uses."}
     ]},
     {id:"t1u8-cp03", lesson:"t1u8-l3", level:1, q:"Kofi is writing a list of things to bring to a picnic. The order doesn’t matter. Which kind of list fits best?", options:[
-      {t:"A bulleted list made with the list feature", ok:true, why:"Use bullets when order and count don’t matter. A real list also indents neatly and is announced by screen readers."},
-      {t:"A numbered list made with the list feature", why:"Numbers suggest order or steps people refer to. A picnic list has no order."},
-      {t:"Lines that start with typed hyphens", why:"Typed hyphens only look like a list. They don’t indent properly or get announced as a list."},
-      {t:"A table with one item per row", why:"Tables are for data with several attributes. A simple list of items needs a list."}
+      {t:"A bulleted list made with the list feature", ok:true, why:"The order doesn’t matter for a picnic, so bullets fit well. A real list also indents neatly, and screen readers announce it as a list."},
+      {t:"A numbered list made with the list feature", why:"Numbers make people think of an order, or of steps they can refer to. Kofi’s picnic things don’t have an order."},
+      {t:"Lines that start with typed hyphens", why:"Typed hyphens only look like a list. The lines don’t indent properly, and screen readers don’t announce them as a list."},
+      {t:"A table with one item per row", why:"A table is useful when each item has several details. Kofi only has simple items, so a list is enough."}
     ]},
     {id:"t1u8-cp04", lesson:"t1u8-l1", level:2, q:"In the navigation pane of Ruth’s report, “Costs” appears as a main section. It should go inside the “Budget” section, which uses Heading 1. What is the right fix?", options:[
-      {t:"Make the “Costs” text smaller by hand", why:"Changing the size by hand doesn’t change its level. The navigation pane follows heading styles, not looks."},
-      {t:"Change “Costs” from Heading 1 to Heading 2", ok:true, why:"The pane shows the outline built from heading styles. With the right level, “Costs” moves under “Budget” automatically."},
-      {t:"Add empty lines before “Costs”", why:"Empty paragraphs add nothing to the outline and cause layout problems."},
-      {t:"Delete the navigation pane and type a table of contents", why:"A typed table of contents gets out of date. Fixing the style corrects the pane and any automatic table of contents."}
+      {t:"Make the “Costs” text smaller by hand", why:"Smaller text doesn’t change the level. The navigation pane follows the heading style, whatever the text looks like."},
+      {t:"Change “Costs” from Heading 1 to Heading 2", ok:true, why:"The navigation pane builds its outline from the heading styles. Once “Costs” is a Heading 2, it moves under “Budget” automatically."},
+      {t:"Add empty lines before “Costs”", why:"Empty paragraphs don’t change the outline, and they cause layout problems."},
+      {t:"Delete the navigation pane and type a table of contents", why:"A typed table of contents gets out of date. If Ruth fixes the style, the pane is right, and so is any automatic table of contents."}
     ]},
     {id:"t1u8-cp05", lesson:"t1u8-l7", level:2, q:"In Word, Anil’s report has a cover page and a contents page. These should show no page numbers, and numbering should start at 1 on the Introduction. What should he do?", options:[
-      {t:"Type the page numbers into the footer by hand, starting at 1 on the Introduction", why:"Typed numbers are wrong as soon as pages move. Page numbers should be fields the app keeps up to date."},
-      {t:"Check “Different first page” and nothing else", why:"That only removes the number from the cover. The contents page would still be numbered, and the Introduction wouldn’t start at 1."},
-      {t:"Add a section break before the Introduction, unlink its footer and restart at 1", ok:true, why:"A next-page section break starts a new section, which can have its own footer and restart page numbers at 1. Turning off “Link to Previous” keeps the earlier pages unnumbered."},
-      {t:"Delete the footer on the cover and contents pages", why:"While the footers are linked, deleting one deletes it everywhere. A section break separates the two parts."}
+      {t:"Type the page numbers into the footer by hand, starting at 1 on the Introduction", why:"Typed numbers are wrong as soon as the pages move. Anil should use page-number fields, because the app keeps them up to date."},
+      {t:"Check “Different first page” and nothing else", why:"This setting only takes the number off the cover. The contents page would still have a number, and the Introduction wouldn’t start at 1."},
+      {t:"Add a section break before the Introduction, unlink its footer and restart at 1", ok:true, why:"A next-page section break starts a new section, which can have its own footer and start again at 1. When Anil turns off “Link to Previous”, the earlier pages stay unnumbered."},
+      {t:"Delete the footer on the cover and contents pages", why:"The footers are linked, so if Anil deletes one, it disappears everywhere. He needs a section break to separate the two parts."}
     ]},
     {id:"t1u8-cp06", lesson:"t1u8-l3", level:2, q:"Elena’s volunteer table runs over four pages. On pages 2 to 4, readers can’t tell which column is which, and a screen-reader user hears cell contents with no column names. What fixes both problems?", options:[
-      {t:"Make the first row bold and a bigger size", why:"Bold only changes the look. Screen readers and page breaks don’t treat it as a header."},
-      {t:"Add an empty row between each group of volunteers", why:"Blank rows confuse people moving cell by cell. They don’t name the columns."},
-      {t:"Split the table into four separate tables, each with a typed title", why:"That makes the data harder to use. Marking and repeating a header row keeps one clear table."},
-      {t:"Mark the first row as a header row that repeats on each page", ok:true, why:"A real header row lets screen readers announce the column names. Repeating it shows the headings at the top of every page."}
+      {t:"Make the first row bold and a bigger size", why:"Bold text only looks different. Screen readers don’t treat it as a header, and it won’t repeat on the next page."},
+      {t:"Add an empty row between each group of volunteers", why:"Blank rows confuse people who move from cell to cell, and they don’t tell anyone what the columns are called."},
+      {t:"Split the table into four separate tables, each with a typed title", why:"Four separate tables are harder to use. Elena can keep one clear table if she marks a header row and lets it repeat."},
+      {t:"Mark the first row as a header row that repeats on each page", ok:true, why:"With a real header row, screen readers can announce the column names. Because it repeats, everyone also sees the headings at the top of every page."}
     ]},
     {id:"t1u8-cp07", lesson:"t1u8-l9", level:2, q:"Two days ago, Rafael’s co-author deleted a whole section from their shared online document. Tracking was not on. How can Rafael get the section back?", options:[
-      {t:"Switch the view to All Markup to show the deleted text", why:"All Markup shows tracked changes. Since tracking was off, there are none to show."},
-      {t:"Copy the section back from an earlier version in version history", ok:true, why:"Version history saves snapshots of the whole document over time. It works even when tracking wasn’t on."},
-      {t:"Turn on Track Changes now to see what the co-author deleted", why:"Tracking records only edits made after it is turned on. It can’t show earlier changes."},
-      {t:"Accept all suggestions", why:"There are no suggestions to accept, because tracking was off. Accepting all changes is also risky."}
+      {t:"Switch the view to All Markup to show the deleted text", why:"All Markup shows tracked changes, but tracking was off, so there aren’t any to show."},
+      {t:"Copy the section back from an earlier version in version history", ok:true, why:"Version history saves copies of the whole document over time, even when tracking is off. Rafael can open an earlier version and copy the section from there."},
+      {t:"Turn on Track Changes now to see what the co-author deleted", why:"Track Changes only records edits that are made after it’s turned on, so it can’t show what was deleted two days ago."},
+      {t:"Accept all suggestions", why:"Tracking was off, so there are no suggestions to accept. It’s also risky to accept all changes at once."}
     ]},
     {id:"t1u8-cp08", lesson:"t1u8-l5", level:2, q:"A newsletter heading is 20 point text. A contrast checker gives its colors a ratio of 3.4:1. Under WCAG 2.2 level AA, does it pass?", options:[
-      {t:"Yes: large text (18 point or more) needs only 3:1", ok:true, why:"Large text needs at least 3:1, and 3.4:1 is above that. Normal-size body text would need 4.5:1."},
-      {t:"No, because all text, whatever its size, needs at least 4.5:1", why:"4.5:1 is for normal-size text. Large text, at least 18 point or 14 point bold, needs 3:1."},
-      {t:"No, because all text needs at least 7:1", why:"7:1 is the stricter AAA level. Level AA asks for 3:1 for large text."},
-      {t:"Contrast rules apply only to websites, not documents", why:"Low contrast is hard to read in any document. Guidance for documents uses the same idea."}
+      {t:"Yes: large text (18 point or more) needs only 3:1", ok:true, why:"Large text needs a ratio of at least 3:1, and 3.4:1 is above that. Normal-size body text would need 4.5:1."},
+      {t:"No, because all text, whatever its size, needs at least 4.5:1", why:"The 4.5:1 minimum is for normal-size text. Large text, which means at least 18 point or 14 point bold, needs 3:1."},
+      {t:"No, because all text needs at least 7:1", why:"The 7:1 ratio belongs to the stricter AAA level. For large text, level AA asks for 3:1."},
+      {t:"Contrast rules apply only to websites, not documents", why:"Low contrast is hard to read in any document, so guidance for documents uses the same idea."}
     ]},
     {id:"t1u8-cp09", lesson:"t1u8-l2", level:3, q:"Rosa’s 20-chapter handbook uses Heading 1 for chapter titles. Every chapter should start on a new page, even after more editing. What is the most reliable way?", options:[
-      {t:"Press Enter until each chapter title reaches the top of a page", why:"Empty paragraphs move as soon as text above changes, leaving titles mid-page or blank pages."},
+      {t:"Press Enter until each chapter title reaches the top of a page", why:"Empty paragraphs move as soon as the text above them changes. Then titles end up in the middle of a page, or you get blank pages."},
       {t:"Insert a continuous section break before every chapter", why:"A continuous section break starts a new section on the same page, so the chapter title wouldn’t move to a new page."},
-      {t:"Turn on “Page break before” in the Heading 1 style", ok:true, why:"Setting it once in the style means every Heading 1 starts a new page by itself, however the text changes. Google Docs, Word and LibreOffice all have this setting."},
-      {t:"Switch the document to pageless format", why:"Pageless documents have no pages at all, so chapters can’t start on a new one."}
+      {t:"Turn on “Page break before” in the Heading 1 style", ok:true, why:"Rosa sets this once in the style, and then every Heading 1 starts a new page by itself, however the text changes. Google Docs, Word and LibreOffice all have this setting."},
+      {t:"Switch the document to pageless format", why:"A pageless document doesn’t have any pages, so a chapter can’t start on a new one."}
     ]},
     {id:"t1u8-cp10", lesson:"t1u8-l3", level:3, q:"Abena built her résumé as a two-column table: skills on the left, jobs on the right. She will upload it to a system that may use a screen reader. What is the best change?", options:[
-      {t:"Keep the table but make its borders invisible", why:"Hiding the borders doesn’t change how it is read. Screen readers still read it cell by cell, often in the wrong order."},
-      {t:"Rebuild it without a table, using heading styles for its sections", ok:true, why:"Tables are for data, not layout. Real headings and normal text keep a clear reading order for screen readers and phones."},
-      {t:"Turn the whole résumé into one image", why:"An image of text can’t be read by screen readers or searched. It makes the résumé less accessible."},
-      {t:"Add more empty rows so the sections are spaced out more clearly", why:"Blank rows add confusion for people moving cell by cell. The problem is using a table for layout."}
+      {t:"Keep the table but make its borders invisible", why:"Invisible borders don’t change how the table is read. Screen readers still go through it cell by cell, often in the wrong order."},
+      {t:"Rebuild it without a table, using heading styles for its sections", ok:true, why:"Tables are meant for data. If Abena uses real headings and normal text, screen readers and phones can follow her résumé in a clear order."},
+      {t:"Turn the whole résumé into one image", why:"A screen reader can’t read text in an image, and nobody can search it. Her résumé would be less accessible than before."},
+      {t:"Add more empty rows so the sections are spaced out more clearly", why:"Blank rows make it even more confusing to move from cell to cell. The real trouble is that she’s using a table for layout."}
     ]},
     {id:"t1u8-cp11", lesson:"t1u8-l4", level:3, q:"Yusuf’s grant application has three reviewers’ tracked changes and several comments. It must go to the funder today as a final, fixed copy. What should he do?", options:[
-      {t:"Switch to No Markup and send the .docx", why:"No Markup only hides changes. The funder could show them again, including deleted text and comments."},
-      {t:"Accept All, then send the .docx with the comments still in it", why:"Accepting everything without checking can slip in unwanted edits, and the comments would still be in the file."},
-      {t:"Send it as it is; funders expect to see the review", why:"Reviewers’ notes and old wording shouldn’t go to an outside reader. Clean the file first."},
-      {t:"Settle every change and comment, then export a PDF", ok:true, why:"Accept or reject each change, resolve or delete the comments, and check with All Markup that nothing is left. A PDF of the clean file is a fixed copy that can’t be confused with the working file."}
+      {t:"Switch to No Markup and send the .docx", why:"No Markup only hides the changes. The funder could show them again, including the deleted text and the comments."},
+      {t:"Accept All, then send the .docx with the comments still in it", why:"If Yusuf accepts everything without checking, unwanted edits can slip in. The comments would still be in the file too."},
+      {t:"Send it as it is; funders expect to see the review", why:"An outside reader shouldn’t see the reviewers’ notes or the old wording. Yusuf should clean up the file first."},
+      {t:"Settle every change and comment, then export a PDF", ok:true, why:"He should accept or reject each change, resolve or delete the comments, and check with All Markup that nothing is left. A PDF of the clean file is a fixed copy, so nobody will confuse it with the working file."}
     ]},
     {id:"t1u8-cp12", lesson:"t1u8-l11", level:3, q:"Leon’s newsletter has 20 photos of about 5 MB each. After compressing, each is about 0.4 MB. Members will read it on a computer screen, and some will print it. About how much do the photos add now, and what should he send?", options:[
-      {t:"About 100 MB, as a PDF", why:"100 MB is the size before compressing (20 × 5). After compressing, it is 20 × 0.4 = 8 MB."},
-      {t:"About 8 MB, as an editable .docx", why:"8 MB is right, but members only need to read or print it. A PDF looks the same everywhere and can’t be changed by accident."},
-      {t:"About 8 MB, as a PDF", ok:true, why:"20 × 0.4 = 8 MB, small enough to email. A PDF suits a final version for reading and printing."},
-      {t:"About 0.4 MB, as a PDF", why:"0.4 MB is the size of one photo. Twenty photos add about 8 MB."}
+      {t:"About 100 MB, as a PDF", why:"The photos were 100 MB before compressing (20 × 5). Now they’re 20 × 0.4 = 8 MB."},
+      {t:"About 8 MB, as an editable .docx", why:"You got the 8 MB right, but members only need to read or print the newsletter. A PDF looks the same everywhere, and nobody can change it by accident."},
+      {t:"About 8 MB, as a PDF", ok:true, why:"20 × 0.4 = 8 MB, and that’s small enough to email. A PDF works well for a final version that people will read and print."},
+      {t:"About 0.4 MB, as a PDF", why:"One photo is 0.4 MB. Leon’s newsletter has twenty of them, so together they add about 8 MB."}
     ]},
   ],
   codex:[
@@ -1855,401 +1855,401 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t1u8-q01", lesson:"t1u8-l1", level:1, q:"What is a style in a word processor?", options:[
-     {t:"A named set of formatting you can apply in one step", ok:true, why:"When you change the style, every paragraph using it updates. Styles give consistency and one-place changes."},
-     {t:"Any text that has been made bold", why:"Bold text is direct formatting. A style is a named, reusable set of formatting."},
-     {t:"A font", why:"A font is one part of a style; a style also sets size, spacing, color and more."},
-     {t:"A template that controls the look of the whole document", why:"A template contains styles (and more), but a style applies to paragraphs or words."}
+     {t:"A named set of formatting you can apply in one step", ok:true, why:"A style saves you work: change it once, and every paragraph that uses it updates. It also keeps the document consistent."},
+     {t:"Any text that has been made bold", why:"Making text bold is direct formatting. A style is a set of formatting that has a name and can be used again and again."},
+     {t:"A font", why:"The font is only one part of a style. A style also sets the size, spacing, color and more."},
+     {t:"A template that controls the look of the whole document", why:"A template contains styles (and more). A single style applies to paragraphs or words, not to the whole document."}
    ]},
    {id:"t1u8-q02", lesson:"t1u8-l1", level:2, q:"Why do headings made with heading styles appear in the navigation pane but bold, large text doesn’t?", options:[
-     {t:"The pane lists only paragraphs that have heading styles", ok:true, why:"Bold text is still an ordinary paragraph. The app knows a paragraph is a heading only from its style, not from how it looks."},
-     {t:"Bold text is too small to show", why:"Size isn’t the test. Even huge bold text isn’t a heading without a heading style."},
-     {t:"The pane only shows headings that are in the first 10 pages", why:"There’s no such limit."},
-     {t:"Bold text must be underlined to count", why:"No formatting makes something a heading; only a heading style does."}
+     {t:"The pane lists only paragraphs that have heading styles", ok:true, why:"The app recognizes a heading only by its style, not by how it looks. To the app, large bold text is still an ordinary paragraph."},
+     {t:"Bold text is too small to show", why:"Size doesn’t matter to the pane. Even huge bold text isn’t a heading if it has no heading style."},
+     {t:"The pane only shows headings that are in the first 10 pages", why:"The pane shows headings from the whole document, not only from the first 10 pages."},
+     {t:"Bold text must be underlined to count", why:"Underlining won’t help, because no formatting turns text into a heading. Only a heading style does."}
    ]},
    {id:"t1u8-q03", lesson:"t1u8-l6", level:1, q:"What does pressing Shift+Enter insert?", options:[
-     {t:"A line break: a new line in the same paragraph", ok:true, why:"The text continues on the next line with the same style and no paragraph spacing."},
+     {t:"A line break: a new line in the same paragraph", ok:true, why:"Your text continues on the next line. It keeps the same style, and no paragraph spacing is added."},
      {t:"A page break", why:"A page break is usually Ctrl+Enter, not Shift+Enter."},
-     {t:"A new paragraph", why:"That’s plain Enter."},
-     {t:"A section break", why:"Section breaks are inserted from a menu (for example Layout → Breaks)."}
+     {t:"A new paragraph", why:"To start a new paragraph, you press Enter without Shift."},
+     {t:"A section break", why:"You insert a section break from a menu (for example Layout → Breaks)."}
    ]},
    {id:"t1u8-q04", lesson:"t1u8-l1", level:2, q:"In Mei’s handbook, “Opening times” is a section inside “Visiting”, which uses Heading 1. She gave “Opening times” Heading 3, because she dislikes the Heading 2 font. What should she do?", options:[
-     {t:"Use Heading 2, and change the Heading 2 style’s font", ok:true, why:"Choose the level by its place in the outline, then change the look in the style. A skipped level confuses the outline and screen-reader users."},
-     {t:"Keep Heading 3, since only the look of headings matters", why:"Levels carry the structure for the outline and for screen readers. Heading 3 straight under Heading 1 sounds like a missing section."},
-     {t:"Use bold Normal text instead", why:"Then it isn’t a heading at all, and it disappears from the outline."},
-     {t:"Make “Opening times” Heading 1 as well", why:"That makes it look like a main section, not a part of “Visiting”."}
+     {t:"Use Heading 2, and change the Heading 2 style’s font", ok:true, why:"“Opening times” is one level below “Visiting”, so it needs Heading 2. If Mei dislikes the font, she can change it in the style. A skipped level confuses the outline and screen-reader users."},
+     {t:"Keep Heading 3, since only the look of headings matters", why:"The outline and screen readers get the structure from the levels. If Heading 3 comes straight after Heading 1, it sounds as if a section is missing."},
+     {t:"Use bold Normal text instead", why:"Bold Normal text isn’t a heading at all, so “Opening times” would disappear from the outline."},
+     {t:"Make “Opening times” Heading 1 as well", why:"With Heading 1, “Opening times” would look like a main section, not a part of “Visiting”."}
    ]},
    {id:"t1u8-q05", lesson:"t1u8-l6", level:3, q:"Priya added two new sections to her report after inserting the table of contents. She’s about to export a PDF. What should she do first?", options:[
-     {t:"Update the table of contents and check the entries", ok:true, why:"Google Docs, Word and LibreOffice don’t update the TOC by themselves. Updating adds the new sections and fixes the page numbers."},
-     {t:"Nothing: the TOC always updates by itself", why:"Only Pages updates by itself. In Google Docs, Word and LibreOffice the TOC changes when you update it."},
-     {t:"Delete the TOC and type a new one by hand", why:"A typed TOC goes out of date at the next change. Update the automatic one."},
-     {t:"Type the two new sections into the TOC herself, with their page numbers", why:"Typed entries are lost at the next update and have no links. Update the table instead."}
+     {t:"Update the table of contents and check the entries", ok:true, why:"Google Docs, Word and LibreOffice don’t update the table of contents by themselves. When Priya updates it, the new sections appear and the page numbers are right again."},
+     {t:"Nothing: the TOC always updates by itself", why:"Only Pages updates it by itself. In Google Docs, Word and LibreOffice, the table of contents changes when you update it."},
+     {t:"Delete the TOC and type a new one by hand", why:"A typed table of contents is out of date as soon as something changes. Priya should update the automatic one."},
+     {t:"Type the two new sections into the TOC herself, with their page numbers", why:"The next update would delete her typed entries, and they wouldn’t have any links. She should update the table instead."}
    ]},
    {id:"t1u8-q06", lesson:"t1u8-l6", level:2, q:"Kenji can’t see why a heading keeps sliding down the page whenever he edits above it. What should he turn on to see the hidden cause?", options:[
-     {t:"Formatting marks (non-printing characters)", ok:true, why:"They show the hidden ¶ marks, spaces and tabs. A row of empty ¶ marks above the heading is the usual cause."},
-     {t:"Suggesting mode", why:"Suggesting mode records new edits for review. It doesn’t show hidden marks."},
-     {t:"The word count", why:"A word count says how long the text is, not why it moves."},
-     {t:"Landscape orientation", why:"Orientation turns the page sideways. It doesn’t show what is pushing the heading down."}
+     {t:"Formatting marks (non-printing characters)", ok:true, why:"Formatting marks show the ¶ marks, spaces and tabs that are usually hidden. Kenji will probably see a row of empty ¶ marks above the heading, because that’s the usual cause."},
+     {t:"Suggesting mode", why:"Suggesting mode records new edits so that someone can review them. It doesn’t show hidden marks."},
+     {t:"The word count", why:"The word count tells Kenji how long the text is, but not why the heading moves."},
+     {t:"Landscape orientation", why:"Landscape turns the page sideways. It doesn’t show Kenji what’s pushing the heading down."}
    ]},
    {id:"t1u8-q07", lesson:"t1u8-l6", level:3, q:"With formatting marks on, Kenji sees eight empty ¶ marks between a paragraph and a heading. What’s the problem and fix?", options:[
-     {t:"Empty paragraphs used for spacing; set spacing in the style", ok:true, why:"He should delete them and set spacing in the style (or use a page break if the heading should start a page). Empty paragraphs move with the text and are read as blank lines by screen readers. Spacing and page breaks do the job reliably."},
-     {t:"It’s fine: empty paragraphs are the standard way to add space", why:"They’re a common habit, but they break when text changes."},
-     {t:"The heading is corrupt and must be retyped", why:"Nothing is corrupt; the spacing method is the problem."},
-     {t:"He should add more empty paragraphs so the heading starts a new page", why:"That works only until the next edit. Use a page break."}
+     {t:"Empty paragraphs used for spacing; set spacing in the style", ok:true, why:"Empty paragraphs move with the text, and screen readers read them as blank lines. Kenji should delete them and set the spacing in the style (or use a page break if the heading should start a page)."},
+     {t:"It’s fine: empty paragraphs are the standard way to add space", why:"Many people add space this way, but it goes wrong when the text changes."},
+     {t:"The heading is corrupt and must be retyped", why:"The heading isn’t damaged. The trouble comes from the way the space above it was made."},
+     {t:"He should add more empty paragraphs so the heading starts a new page", why:"More empty paragraphs only help until the next edit. If the heading should start a new page, use a page break."}
    ]},
    {id:"t1u8-q08", lesson:"t1u8-l1", level:2, q:"Hana wants all 30 headings in her handbook to change from green to blue. What’s the quickest reliable way?", options:[
-     {t:"Change the heading style once", ok:true, why:"Every heading using the style updates, with none missed."},
-     {t:"Select each heading and change its color", why:"That works but is slow and easy to get wrong; that’s exactly what styles avoid."},
-     {t:"Use Find and Replace on the word “green”", why:"Find and Replace changes text, not formatting colors applied to headings."},
-     {t:"Insert a table of contents", why:"A TOC lists headings; it doesn’t change how they look."}
+     {t:"Change the heading style once", ok:true, why:"All 30 headings use the style, so they all turn blue together and she can’t miss one."},
+     {t:"Select each heading and change its color", why:"Hana could do this, but it’s slow and she could easily miss a heading. With styles, she doesn’t have to change them one by one."},
+     {t:"Use Find and Replace on the word “green”", why:"Find and Replace would look for the word “green” in the text. It wouldn’t change the color of the headings."},
+     {t:"Insert a table of contents", why:"A table of contents lists the headings, but it doesn’t change how they look."}
    ]},
    {id:"t1u8-q09", lesson:"t1u8-l1", level:2, q:"Lucía needs to jump to the “Budget” section of a 30-page report that uses heading styles. What is the quickest way?", options:[
-     {t:"Open the outline (navigation pane) and tap or click “Budget”", ok:true, why:"The outline lists every styled heading, and each one takes you straight to its section."},
-     {t:"Scroll until she sees it", why:"That works, but slowly. The outline is built for exactly this."},
+     {t:"Open the outline (navigation pane) and tap or click “Budget”", ok:true, why:"The outline lists every heading that has a heading style. When Lucía taps or clicks one, she goes straight to that section."},
+     {t:"Scroll until she sees it", why:"Scrolling works, but it’s slow in a 30-page report. The outline can take her there faster."},
      {t:"Turn on formatting marks", why:"Formatting marks show hidden characters. They don’t help you find a section."},
-     {t:"Insert a page break before “Budget” so it starts on a new page", why:"A page break changes the layout. It doesn’t move you to the section."}
+     {t:"Insert a page break before “Budget” so it starts on a new page", why:"A page break changes the layout of the report. It doesn’t take Lucía to the section."}
    ]},
    {id:"t1u8-q10", lesson:"t1u8-l2", level:1, q:"Which paper size is 210 × 297 mm?", options:[
-     {t:"A4", ok:true, why:"A4 is 210 × 297 mm, the standard size in most of the world."},
-     {t:"US Letter", why:"Letter is 8.5 × 11 in, about 216 × 279 mm: wider and shorter."},
-     {t:"A3", why:"A3 is twice the size of A4 (297 × 420 mm)."},
-     {t:"Legal", why:"US Legal is 8.5 × 14 in, much taller."}
+     {t:"A4", ok:true, why:"A4 measures 210 × 297 mm. It’s the standard size in most of the world."},
+     {t:"US Letter", why:"Letter is 8.5 × 11 in, or about 216 × 279 mm, so it’s wider and shorter than this."},
+     {t:"A3", why:"A3 measures 297 × 420 mm, so it’s twice the size of A4."},
+     {t:"Legal", why:"US Legal is 8.5 × 14 in, so it’s much taller than this."}
    ]},
    {id:"t1u8-q11", lesson:"t1u8-l2", level:2, q:"US Letter paper is 8.5 in wide. With 1.25 in margins on both sides, how wide is the text area?", options:[
-     {t:"6 in", ok:true, why:"8.5 − 1.25 − 1.25 = 6 in."},
-     {t:"7.25 in", why:"That subtracts only one margin."},
-     {t:"6.5 in", why:"That’s the width with 1 in margins, not 1.25 in."},
-     {t:"8.5 in", why:"That ignores the margins."}
+     {t:"6 in", ok:true, why:"Take both margins away from the width of the paper: 8.5 − 1.25 − 1.25 = 6 in."},
+     {t:"7.25 in", why:"You subtracted only one margin. The page has one on the left and one on the right."},
+     {t:"6.5 in", why:"You’d get 6.5 in with margins of 1 in. These margins are 1.25 in."},
+     {t:"8.5 in", why:"You gave the width of the whole page. The margins take away some of that space on both sides."}
    ]},
    {id:"t1u8-q12", lesson:"t1u8-l2", level:2, q:"Ruth wants her appendix to start at the top of a new page, even if the report above it grows later. What should she use?", options:[
      {t:"A page break before the appendix heading", ok:true, why:"A page break always starts a new page, however the text before it changes."},
-     {t:"Empty lines until the heading reaches the next page", why:"Empty lines move with the text above. The heading will end up mid-page after the next edit."},
-     {t:"A bigger font for the appendix heading", why:"Size doesn’t decide which page a heading is on."},
-     {t:"Landscape orientation for the appendix", why:"Orientation turns the page sideways. It doesn’t start a new page by itself."}
+     {t:"Empty lines until the heading reaches the next page", why:"Empty lines move with the text above them, so after the next edit the heading will end up in the middle of a page."},
+     {t:"A bigger font for the appendix heading", why:"A bigger font doesn’t decide which page a heading is on."},
+     {t:"Landscape orientation for the appendix", why:"Landscape turns the page sideways. It doesn’t start a new page by itself."}
    ]},
    {id:"t1u8-q13", lesson:"t1u8-l7", level:1, q:"What does a section break let you do that a page break doesn’t?", options:[
      {t:"Use different page settings for part of the document", ok:true, why:"Each section has its own page settings, such as orientation, columns, headers and footers, or page numbering."},
-     {t:"Start a new page", why:"A page break does that too (and a continuous section break doesn’t)."},
-     {t:"Make the text in just one part of the document bigger", why:"Text size comes from styles, not breaks."},
-     {t:"Add comments", why:"Comments are a review feature, unrelated to breaks."}
+     {t:"Start a new page", why:"You can start a new page with a page break too (and a continuous section break doesn’t start one at all)."},
+     {t:"Make the text in just one part of the document bigger", why:"You change the size of text with styles, not with breaks."},
+     {t:"Add comments", why:"Comments are for reviewing a document. They have nothing to do with breaks."}
    ]},
    {id:"t1u8-q14", lesson:"t1u8-l7", level:3, q:"Amara uses Word for the web and needs one landscape page in a portrait report. What should she know?", options:[
-     {t:"Word for the web can’t add section breaks, so she needs another app", ok:true, why:"Word for the web can’t insert section breaks. Desktop Word, Google Docs (in Pages format) and LibreOffice (page styles) can do it; the last two are free."},
-     {t:"She can make the whole document landscape, which is the only option anywhere", why:"Section breaks (or LibreOffice page styles) let one page change."},
-     {t:"Pressing Enter several times will turn the page", why:"Empty lines never change orientation."},
-     {t:"She must convert the document to PDF first", why:"PDFs aren’t edited that way. Change the layout in the source document."}
+     {t:"Word for the web can’t add section breaks, so she needs another app", ok:true, why:"For one landscape page, Amara needs desktop Word, Google Docs (in Pages format) or LibreOffice (with page styles). The last two are free."},
+     {t:"She can make the whole document landscape, which is the only option anywhere", why:"She doesn’t have to turn the whole document. In other apps, section breaks (or LibreOffice page styles) let her change one page."},
+     {t:"Pressing Enter several times will turn the page", why:"Empty lines only push the text down. They never change the orientation of a page."},
+     {t:"She must convert the document to PDF first", why:"You can’t change the layout like that in a PDF. Amara should change it in the source document."}
    ]},
    {id:"t1u8-q15", lesson:"t1u8-l2", level:2, q:"Why shouldn’t page numbers be typed into the footer by hand?", options:[
-     {t:"Typed numbers don’t change from page to page", ok:true, why:"Typed numbers are the same on every page and go wrong when pages move. A page-number field fills in the right number for each page and stays correct."},
-     {t:"Footers can’t contain text", why:"They can hold any text, including titles and dates."},
-     {t:"Typed numbers are invisible when printed", why:"They print; they’re just wrong."},
-     {t:"Page numbers are only allowed in headers, not footers", why:"They can go in either a header or a footer."}
+     {t:"Typed numbers don’t change from page to page", ok:true, why:"A typed number is the same on every page, and it’s wrong as soon as pages move. A page-number field puts the right number on each page and keeps it correct."},
+     {t:"Footers can’t contain text", why:"You can put any text in a footer, including titles and dates."},
+     {t:"Typed numbers are invisible when printed", why:"Typed numbers do print, but they’re wrong."},
+     {t:"Page numbers are only allowed in headers, not footers", why:"You can put page numbers in the header or in the footer."}
    ]},
    {id:"t1u8-q16", lesson:"t1u8-l7", level:3, q:"Dmitri wants a café menu with each dish on the left and its price at the right edge, lined up on every device. Which is most reliable?", options:[
-     {t:"One tab per line and a right tab stop, or a two-column table", ok:true, why:"Tab stops and tables are fixed positions that don’t depend on the width of letters or spaces in a font."},
-     {t:"Spaces between each dish and its price", why:"Space widths differ between fonts and sizes, so the prices drift on other devices."},
-     {t:"Pressing Tab several times on each line", why:"A chain of tabs breaks when a dish name gets longer and passes a tab position."},
-     {t:"A bigger font for the prices", why:"Size doesn’t line anything up; the positions still depend on the text before them."}
+     {t:"One tab per line and a right tab stop, or a two-column table", ok:true, why:"A tab stop or a table column has a fixed position. The prices stay lined up, however wide the letters and spaces of a font are."},
+     {t:"Spaces between each dish and its price", why:"Spaces have different widths in different fonts and sizes, so the prices won’t line up on other devices."},
+     {t:"Pressing Tab several times on each line", why:"Several tabs in a row go wrong when a dish has a longer name that passes a tab position."},
+     {t:"A bigger font for the prices", why:"A bigger font doesn’t line the prices up. Their position still depends on the text before them."}
    ]},
    {id:"t1u8-q17", lesson:"t1u8-l2", level:2, q:"In Google Docs, Tomás can’t find headers, footers or page numbers. What’s the likely reason?", options:[
-     {t:"The document is pageless; switch to Pages in File → Page setup", ok:true, why:"Google’s help says headers, footers and page numbers aren’t available in pageless documents."},
-     {t:"Google Docs doesn’t support headers or footers at all, on any device", why:"It does, under Insert → Page elements, in Pages format."},
-     {t:"He needs a paid account", why:"Headers and footers work with free accounts."},
-     {t:"Headers only work in landscape orientation", why:"Orientation doesn’t affect headers."}
+     {t:"The document is pageless; switch to Pages in File → Page setup", ok:true, why:"According to Google’s help, headers, footers and page numbers aren’t available in pageless documents."},
+     {t:"Google Docs doesn’t support headers or footers at all, on any device", why:"Google Docs does support them. In Pages format, you’ll find them under Insert → Page elements."},
+     {t:"He needs a paid account", why:"Headers and footers work with a free account too."},
+     {t:"Headers only work in landscape orientation", why:"Headers work in both orientations, portrait and landscape."}
    ]},
    {id:"t1u8-q18", lesson:"t1u8-l7", level:1, q:"Which kind of section break starts the new section on the same page, for example to switch from one column to two?", options:[
-     {t:"Continuous", ok:true, why:"Microsoft notes continuous breaks are often used to change the number of columns without starting a new page."},
-     {t:"Next page", why:"That starts the new section on a new page."},
-     {t:"Odd page", why:"That starts the section on the next odd-numbered page."},
-     {t:"Line break", why:"A line break isn’t a section break; it only starts a new line."}
+     {t:"Continuous", ok:true, why:"Microsoft says that continuous breaks are often used to change the number of columns without starting a new page."},
+     {t:"Next page", why:"A “Next page” break starts the new section on a new page."},
+     {t:"Odd page", why:"An “Odd page” break starts the new section on the next odd-numbered page."},
+     {t:"Line break", why:"A line break isn’t a section break. It only starts a new line."}
    ]},
    {id:"t1u8-q19", lesson:"t1u8-l3", level:1, q:"Sione deletes step 3 from a list of 8 safety steps. What happens if it’s a real numbered list made with the list button?", options:[
-     {t:"The steps after it renumber themselves", ok:true, why:"The app manages the numbers, so steps 4 to 8 become 3 to 7. With typed numbers he would fix five numbers by hand."},
-     {t:"Nothing: he must renumber them by hand", why:"That’s what happens with typed numbers. A real list renumbers itself."},
-     {t:"The whole list turns into bullets", why:"Deleting an item doesn’t change the kind of list."},
-     {t:"A blank step 3 stays in the list", why:"The item is gone, and the numbering closes the gap."}
+     {t:"The steps after it renumber themselves", ok:true, why:"The app takes care of the numbers, so steps 4 to 8 become 3 to 7. If Sione had typed them, he’d have to fix five numbers by hand."},
+     {t:"Nothing: he must renumber them by hand", why:"He’d have to do this if he had typed the numbers himself. A real list updates its own numbers."},
+     {t:"The whole list turns into bullets", why:"The list stays a numbered list when you delete an item from it."},
+     {t:"A blank step 3 stays in the list", why:"The whole item is gone, so there’s no blank step, and the numbers close the gap."}
    ]},
    {id:"t1u8-q20", lesson:"t1u8-l3", level:2, q:"When is a table the right choice?", options:[
-     {t:"For data: rows of similar things with the same details", ok:true, why:"Each column holds the same detail for every row. Tables are for data. Google: “Use tables to present data, not to change the visual layout of the page.”"},
-     {t:"To put a photo next to a paragraph", why:"That’s layout; use image wrapping instead."},
-     {t:"To make a two-column résumé", why:"Layout tables are read cell by cell and can come out in the wrong order."},
-     {t:"Whenever text needs to look tidy, for example in a letter", why:"Tidy layout comes from styles, tab stops and columns. Tables are for data."}
+     {t:"For data: rows of similar things with the same details", ok:true, why:"In a table, each column holds the same detail for every row. Google’s advice is: “Use tables to present data, not to change the visual layout of the page.”"},
+     {t:"To put a photo next to a paragraph", why:"Putting a photo next to text is a question of layout, so use image wrapping instead."},
+     {t:"To make a two-column résumé", why:"Screen readers read a table cell by cell, so a résumé in a layout table can come out in the wrong order."},
+     {t:"Whenever text needs to look tidy, for example in a letter", why:"For a tidy letter, use styles, tab stops and columns. Tables are for data."}
    ]},
    {id:"t1u8-q21", lesson:"t1u8-l3", level:1, q:"Why mark the first row of a data table as a header row (not just make it bold)?", options:[
-     {t:"Screen readers can announce the column name for each cell", ok:true, why:"A marked header row is structure the app can use: screen readers name the column for each cell, and the row can repeat at the top of each page."},
-     {t:"Header rows are required before you can type in a table at all", why:"You can type without one; it just helps readers."},
-     {t:"Bold text can’t be printed", why:"Bold prints fine; it simply isn’t structure."},
-     {t:"It makes the table load faster", why:"Speed isn’t affected."}
+     {t:"Screen readers can announce the column name for each cell", ok:true, why:"When a row is marked as a header, screen readers can name the column for each cell. The row can also repeat at the top of each page."},
+     {t:"Header rows are required before you can type in a table at all", why:"You can type in a table without a header row, but having one helps your readers."},
+     {t:"Bold text can’t be printed", why:"Bold text prints fine. But it only changes the look, so apps don’t recognize the row as a header."},
+     {t:"It makes the table load faster", why:"Marking a header row doesn’t change how fast the table loads."}
    ]},
    {id:"t1u8-q22", lesson:"t1u8-l8", level:2, q:"Which image placement is the most predictable when the text around it changes?", options:[
-     {t:"In line with text", ok:true, why:"The image is part of the text flow and moves with it like a very big letter."},
-     {t:"In front of text", why:"It floats over the text and can cover it."},
-     {t:"Behind text", why:"It is under the text, which can make the text hard to read and the image hard to select."},
-     {t:"Square wrapping with a fixed position on the page", why:"A fixed position stays put while text moves past it, which can leave the picture beside the wrong paragraph."}
+     {t:"In line with text", ok:true, why:"An image in line with text behaves like a very big letter, so it moves along with the words around it."},
+     {t:"In front of text", why:"An image in front of the text floats over it and can cover some of the words."},
+     {t:"Behind text", why:"An image behind the text can make the words hard to read, and it can be hard to select."},
+     {t:"Square wrapping with a fixed position on the page", why:"The picture stays in its place while the text moves past it, so it can end up beside the wrong paragraph."}
    ]},
    {id:"t1u8-q23", lesson:"t1u8-l8", level:3, q:"A park newsletter has a map showing where three new recycling bins are. Which alt text is best?", options:[
-     {t:"Map: the three new recycling bins are at the north gate, the playground and the pond.", ok:true, why:"It gives what the map is for, the bins’ places, in one sentence."},
-     {t:"Map", why:"It says nothing about what the map shows."},
-     {t:"Image of a map of the park", why:"“Image of” is wasted words, and it still doesn’t say where the bins are."},
-     {t:"park_map_final_v2.png", why:"A file name isn’t a description."}
+     {t:"Map: the three new recycling bins are at the north gate, the playground and the pond.", ok:true, why:"Readers want to know where the bins are, and this text tells them in one sentence."},
+     {t:"Map", why:"The word “Map” doesn’t tell a listener what the map shows."},
+     {t:"Image of a map of the park", why:"The words “Image of” are wasted, and a listener still doesn’t know where the bins are."},
+     {t:"park_map_final_v2.png", why:"This is only a file name. It doesn’t describe the map."}
    ]},
    {id:"t1u8-q24", lesson:"t1u8-l8", level:2, q:"What should you do with a purely decorative border image?", options:[
-     {t:"Mark it as decorative so screen readers skip it", ok:true, why:"Decorative images carry no information. Word and LibreOffice have a Decorative checkbox."},
-     {t:"Write a long description of its pattern", why:"That wastes listeners’ time; it adds no information."},
-     {t:"Leave the alt text as the file name", why:"Screen readers would read the file name aloud, which is just noise."},
-     {t:"Delete it, because decorative images aren’t allowed", why:"Decoration is fine; it just shouldn’t be announced."}
+     {t:"Mark it as decorative so screen readers skip it", ok:true, why:"A decorative border gives the reader no information, so screen readers can skip it. Word and LibreOffice have a Decorative checkbox for this."},
+     {t:"Write a long description of its pattern", why:"Listeners would have to sit through a long description and learn nothing useful from it."},
+     {t:"Leave the alt text as the file name", why:"Screen readers would read the file name aloud, and that’s only noise for the listener."},
+     {t:"Delete it, because decorative images aren’t allowed", why:"You may use decorative images. Screen readers just shouldn’t announce them."}
    ]},
    {id:"t1u8-q25", lesson:"t1u8-l8", level:1, q:"How is a caption different from alt text?", options:[
-     {t:"A caption is visible; alt text is read by screen readers", ok:true, why:"A caption is visible to everyone; alt text is hidden and read in place of the image. They do different jobs, and most informative images benefit from both."},
-     {t:"They are exactly the same thing, just with two different names", why:"One is visible text; the other is a hidden description."},
-     {t:"Captions are only for tables", why:"Figures, tables and equations can all have captions."},
-     {t:"Alt text is printed under the image", why:"Alt text isn’t shown on the page."}
+     {t:"A caption is visible; alt text is read by screen readers", ok:true, why:"Everyone can see a caption. Alt text is hidden, and screen readers read it in place of the image. Most informative images benefit from both."},
+     {t:"They are exactly the same thing, just with two different names", why:"They’re two different things: a caption is text that everyone can see, and alt text is a hidden description."},
+     {t:"Captions are only for tables", why:"You can add captions to figures, tables and equations."},
+     {t:"Alt text is printed under the image", why:"You won’t see alt text on the page, not even under the image."}
    ]},
    {id:"t1u8-q26", lesson:"t1u8-l8", level:2, q:"Kenji set his logo to “Behind text”. Now a paragraph covers it and he can’t easily click it. What is the simplest fix?", options:[
-     {t:"Set the logo to In line, in its own paragraph", ok:true, why:"An in-line picture is part of the text flow, so it never hides behind or covers words."},
-     {t:"Delete the paragraph on top of it", why:"That loses text to fix a placement problem."},
-     {t:"Make the paragraph’s text white", why:"Hiding the text causes a new problem and doesn’t fix the placement."},
-     {t:"Compress the logo", why:"Compressing makes the file smaller. It doesn’t change where the picture is."}
+     {t:"Set the logo to In line, in its own paragraph", ok:true, why:"An in-line picture is part of the text, so it can’t hide behind the words or cover them."},
+     {t:"Delete the paragraph on top of it", why:"Kenji would lose his text just to fix where a picture sits."},
+     {t:"Make the paragraph’s text white", why:"Nobody could read the white text, and the logo would still be in the wrong place."},
+     {t:"Compress the logo", why:"Compressing makes the file smaller, but the logo stays where it is."}
    ]},
    {id:"t1u8-q27", lesson:"t1u8-l8", level:3, q:"Dmitri needs a caption under a figure in free Word for the web. What can he do?", options:[
-     {t:"Place the image in line and type the caption below it", ok:true, why:"Word for the web has no caption tool. So a caption typed in the paragraph directly below an in-line image is the practical way, and it stays with the image."},
-     {t:"Use References → Insert Caption", why:"That’s desktop Word’s command; Word for the web doesn’t have it."},
-     {t:"Put the caption in the alt text", why:"Alt text isn’t visible, so sighted readers wouldn’t see it."},
-     {t:"Captions are impossible in Word for the web, so he should skip it", why:"There’s no caption tool, but a typed caption works fine."}
+     {t:"Place the image in line and type the caption below it", ok:true, why:"Word for the web has no caption tool, so Dmitri can type the caption in the paragraph directly below the image. Because the image is in line, the two stay together."},
+     {t:"Use References → Insert Caption", why:"You’ll find this command in desktop Word, but Word for the web doesn’t have it."},
+     {t:"Put the caption in the alt text", why:"Sighted readers wouldn’t see the caption, because alt text isn’t visible on the page."},
+     {t:"Captions are impossible in Word for the web, so he should skip it", why:"Word for the web has no caption tool, but Dmitri can still type a caption himself."}
    ]},
    {id:"t1u8-q28", lesson:"t1u8-l4", level:1, q:"What does a tracked change (or suggestion) do?", options:[
-     {t:"Records an edit, waiting to be accepted or rejected", ok:true, why:"It’s a proposal: the edit waits until the owner accepts or rejects it. It also records who made it and when."},
-     {t:"Saves a copy of the whole document", why:"That’s version history."},
-     {t:"Adds a note in the margin without changing any of the text", why:"That’s a comment."},
-     {t:"Locks the document so nobody else can edit", why:"Tracking doesn’t lock anything."}
+     {t:"Records an edit, waiting to be accepted or rejected", ok:true, why:"A tracked change is only a proposal until the owner accepts or rejects it. It also records who made the edit and when."},
+     {t:"Saves a copy of the whole document", why:"Version history saves copies of the whole document. A tracked change is about one edit."},
+     {t:"Adds a note in the margin without changing any of the text", why:"A note in the margin is a comment. A tracked change is an edit to the text itself."},
+     {t:"Locks the document so nobody else can edit", why:"Tracking doesn’t lock the document, so other people can still edit it."}
    ]},
    {id:"t1u8-q29", lesson:"t1u8-l4", level:2, q:"You’re not sure whether a figure in a colleague’s report includes tax. What should you add?", options:[
-     {t:"A comment asking the question", ok:true, why:"Questions go in comments; only the author knows the answer."},
-     {t:"A tracked change replacing the figure with your guess", why:"Changing a number you’re unsure about could introduce an error."},
-     {t:"Nothing; it’s probably fine", why:"If you have a doubt, asking costs little."},
-     {t:"A new version in version history", why:"Version history saves snapshots; it doesn’t ask questions."}
+     {t:"A comment asking the question", ok:true, why:"Only the author knows the answer, so ask your question in a comment."},
+     {t:"A tracked change replacing the figure with your guess", why:"If you change a number that you’re not sure about, you could add a mistake to the report."},
+     {t:"Nothing; it’s probably fine", why:"You have a doubt, and it only takes a moment to ask."},
+     {t:"A new version in version history", why:"Version history saves copies of the document. It doesn’t ask your colleague anything."}
    ]},
    {id:"t1u8-q30", lesson:"t1u8-l4", level:3, q:"Before sending a final .docx, Kenji wants to be sure no tracked changes or comments are left in it. Which check works?", options:[
-     {t:"Show all markup and step through with Next until nothing is left", ok:true, why:"With all markup showing, every remaining change and comment is visible, and Next jumps to each one."},
-     {t:"Switch to No Markup and read it through", why:"No Markup hides changes from view. They would still be in the file."},
-     {t:"Turn off Track Changes", why:"That only stops new edits being tracked. Existing changes stay in the file."},
-     {t:"Check the word count", why:"A word count can’t tell you whether changes are waiting for a decision."}
+     {t:"Show all markup and step through with Next until nothing is left", ok:true, why:"When all markup is showing, Kenji can see every change and comment that’s left, and Next takes him to each one."},
+     {t:"Switch to No Markup and read it through", why:"No Markup only hides the changes, so Kenji wouldn’t see them, but they’d still be in the file."},
+     {t:"Turn off Track Changes", why:"If Kenji turns off Track Changes, new edits aren’t tracked anymore. The changes that are already there stay in the file."},
+     {t:"Check the word count", why:"The word count can’t tell Kenji whether any changes are still waiting for a decision."}
    ]},
    {id:"t1u8-q31", lesson:"t1u8-l4", level:2, q:"Amara wants the club treasurer to propose edits to the budget section of a Google Doc, but not change it directly. Which access should she give?", options:[
-     {t:"Commenter", ok:true, why:"Commenters can comment and suggest. Their edits arrive as suggestions that Amara accepts or rejects."},
-     {t:"Viewer", why:"Viewers can only read. They can’t suggest anything."},
-     {t:"Editor", why:"Editors can change the text directly (they can also choose to suggest)."},
-     {t:"Owner", why:"Ownership is control of the whole file. It’s far more than she needs to give."}
+     {t:"Commenter", ok:true, why:"With Commenter access, the treasurer can comment and suggest. Each edit arrives as a suggestion, and Amara accepts or rejects it."},
+     {t:"Viewer", why:"A viewer can only read the document, so the treasurer couldn’t suggest anything."},
+     {t:"Editor", why:"An editor can change the text directly (and can also choose to suggest)."},
+     {t:"Owner", why:"The owner controls the whole file, so Amara would be giving away far more than she needs to."}
    ]},
    {id:"t1u8-q32", lesson:"t1u8-l9", level:2, q:"A reviewer edited a copy of your document without turning on tracking. Which tool shows exactly what they changed?", options:[
-     {t:"Compare documents", ok:true, why:"Compare marks the differences between the two files as tracked changes."},
-     {t:"Accept All", why:"There are no tracked changes to accept."},
-     {t:"Word count", why:"A word count can hint something changed, but not what."},
-     {t:"Turning on Track Changes now", why:"Tracking only records edits made after it’s turned on."}
+     {t:"Compare documents", ok:true, why:"Compare looks at the two files and marks every difference as a tracked change."},
+     {t:"Accept All", why:"The reviewer didn’t turn on tracking, so there are no tracked changes to accept."},
+     {t:"Word count", why:"A different word count can hint that something changed, but it doesn’t show you what."},
+     {t:"Turning on Track Changes now", why:"Track Changes only records edits that are made after it’s turned on, and the reviewer has already finished."}
    ]},
    {id:"t1u8-q33", lesson:"t1u8-l9", level:1, q:"How is version history different from tracked changes?", options:[
-     {t:"Versions are snapshots; tracked changes are proposals", ok:true, why:"Version history keeps snapshots of the whole document over time; tracked changes record each edit as a proposal to accept or reject. They answer different questions: “what did it look like before?” versus “do I accept this edit?”"},
-     {t:"They are the same feature", why:"They’re separate features with different jobs."},
-     {t:"Version history only works for PDFs", why:"It works for documents in cloud storage and online editors."},
-     {t:"Tracked changes are deleted automatically after 24 hours", why:"Tracked changes stay until accepted or rejected."}
+     {t:"Versions are snapshots; tracked changes are proposals", ok:true, why:"Version history keeps copies of the whole document over time, so you can see what it looked like before. Tracked changes show you each edit as a proposal, so you can decide whether to accept it."},
+     {t:"They are the same feature", why:"They’re two separate features, and you use them for different things."},
+     {t:"Version history only works for PDFs", why:"Version history works for documents in cloud storage and in online editors."},
+     {t:"Tracked changes are deleted automatically after 24 hours", why:"A tracked change stays in the document until someone accepts or rejects it."}
    ]},
    {id:"t1u8-q34", lesson:"t1u8-l4", level:3, q:"Ana gets 50 suggestions from three reviewers. Which approach is best?", options:[
-     {t:"Accept trusted typo fixes, then check the rest one by one", ok:true, why:"Accept the proofreader’s typo fixes, then go through number and wording changes one by one with Next. Bulk-accept only what you fully trust; check changes that affect meaning or numbers individually."},
-     {t:"Accept All immediately to save time", why:"One wrong accepted change can alter a figure or meaning unnoticed."},
-     {t:"Reject All and rewrite it herself", why:"That throws away useful work and annoys reviewers."},
-     {t:"Hide the markup and send it as it is, since it looks clean", why:"Hidden changes are still in the file and unresolved."}
+     {t:"Accept trusted typo fixes, then check the rest one by one", ok:true, why:"Ana can accept the proofreader’s typo fixes together, because she fully trusts them. Changes to numbers or wording can affect the meaning, so she should go through those one by one with Next."},
+     {t:"Accept All immediately to save time", why:"If just one of the 50 changes is wrong, it can alter a figure or the meaning, and Ana may not notice."},
+     {t:"Reject All and rewrite it herself", why:"Ana would lose all the useful work in the suggestions, and the reviewers would be annoyed."},
+     {t:"Hide the markup and send it as it is, since it looks clean", why:"Hiding the markup doesn’t settle anything. All the changes are still in the file."}
    ]},
    {id:"t1u8-q35", lesson:"t1u8-l9", level:2, q:"Why is one shared file usually better than emailing copies for review?", options:[
-     {t:"Everyone works on the current version, in one place", ok:true, why:"Changes stay in one place and history is kept. Copies drift apart; a shared file stays one file."},
-     {t:"Emailed files can’t contain comments or tracked changes", why:"They can; the problem is merging several copies."},
-     {t:"Shared files can’t be printed", why:"They print normally."},
-     {t:"Email is never allowed for documents", why:"Email is fine for final copies, ideally as PDF."}
+     {t:"Everyone works on the current version, in one place", ok:true, why:"With one shared file, all the changes and the history stay together. When you email copies, each one becomes a little different from the others."},
+     {t:"Emailed files can’t contain comments or tracked changes", why:"Emailed files can contain both. The hard part is merging several copies afterwards."},
+     {t:"Shared files can’t be printed", why:"You can print a shared file like any other document."},
+     {t:"Email is never allowed for documents", why:"You can email documents. It’s a good way to send final copies, ideally as a PDF."}
    ]},
    {id:"t1u8-q36", lesson:"t1u8-l4", level:1, q:"What happens when you resolve a comment?", options:[
-     {t:"It’s hidden from view but kept in the comment history", ok:true, why:"Resolving marks the point as dealt with. Deleting is what removes a comment completely."},
-     {t:"The text it was attached to is deleted", why:"Comments never change the text, and resolving doesn’t either."},
-     {t:"Its suggestion is accepted", why:"Comments and suggestions are separate. You accept suggestions; you resolve comments."},
-     {t:"It is emailed to everyone who has the file, as a final decision", why:"Resolving doesn’t send anything. Some apps may notify the person who wrote it."}
+     {t:"It’s hidden from view but kept in the comment history", ok:true, why:"When you resolve a comment, you mark the point as dealt with. If you want to remove the comment completely, you delete it."},
+     {t:"The text it was attached to is deleted", why:"A comment never changes the text, and resolving it doesn’t either."},
+     {t:"Its suggestion is accepted", why:"Comments and suggestions are separate things. You resolve a comment, but you accept a suggestion."},
+     {t:"It is emailed to everyone who has the file, as a final decision", why:"Resolving a comment doesn’t send the file or a decision to anyone. Some apps may notify the person who wrote the comment."}
    ]},
    {id:"t1u8-q37", lesson:"t1u8-l5", level:1, q:"Under WCAG 2.2 level AA, what is the minimum contrast ratio for normal-size text?", options:[
-     {t:"4.5:1", ok:true, why:"Success Criterion 1.4.3 requires at least 4.5:1, or 3:1 for large text."},
-     {t:"3:1", why:"That’s the minimum for large text (18 pt, or 14 pt bold) only."},
-     {t:"7:1", why:"That’s the stricter AAA level."},
-     {t:"21:1", why:"21:1 is black on white, the maximum possible, not the minimum."}
+     {t:"4.5:1", ok:true, why:"WCAG’s Success Criterion 1.4.3 asks for at least 4.5:1 for normal text and 3:1 for large text."},
+     {t:"3:1", why:"The 3:1 minimum is only for large text (18 pt, or 14 pt bold)."},
+     {t:"7:1", why:"The 7:1 ratio belongs to the stricter AAA level."},
+     {t:"21:1", why:"You get 21:1 with black on white. It’s the highest contrast possible, not the minimum."}
    ]},
    {id:"t1u8-q38", lesson:"t1u8-l5", level:2, q:"A newsletter says: “Our meeting papers are [here].” Which change helps screen-reader users most?", options:[
-     {t:"Make the link text “meeting papers (PDF)”", ok:true, why:"The link now names where it goes, so it makes sense in a list of links."},
-     {t:"Make “here” bold", why:"Bold doesn’t change what a screen reader says. “Here” still means nothing on its own."},
-     {t:"Replace “here” with the full web address of the papers", why:"A raw address is long and hard to listen to."},
-     {t:"Change “here” to “click here”", why:"That still doesn’t say where the link goes."}
+     {t:"Make the link text “meeting papers (PDF)”", ok:true, why:"Now the link says where it goes, so it makes sense when a screen reader reads out a list of links."},
+     {t:"Make “here” bold", why:"A screen reader says the same word whether it’s bold or not, and “here” still means nothing on its own."},
+     {t:"Replace “here” with the full web address of the papers", why:"A screen reader would read out the whole address, and that’s long and hard to listen to."},
+     {t:"Change “here” to “click here”", why:"“Click here” still doesn’t say where the link goes."}
    ]},
    {id:"t1u8-q39", lesson:"t1u8-l5", level:2, q:"Hana’s app has no built-in accessibility checker. What should she do before sharing her report?", options:[
-     {t:"Check it by hand against the checklist", ok:true, why:"Look at the outline, each picture’s alt text, the link text, the contrast, color-only signals, table header rows, and the title and language."},
-     {t:"Nothing: without a checker, accessibility can’t be checked", why:"Most of the checklist is easy to check by hand, and a person’s check is needed anyway."},
-     {t:"Export it as a PDF, because PDFs are always accessible", why:"A PDF is only as accessible as the document it came from."},
-     {t:"Make all the text bigger", why:"Size alone doesn’t fix headings, alt text, links or tables."}
+     {t:"Check it by hand against the checklist", ok:true, why:"Hana can look at the outline, the alt text of each picture, the link text, the contrast and the header rows of tables. She should also check the title and the language, and that no information depends on color alone."},
+     {t:"Nothing: without a checker, accessibility can’t be checked", why:"Hana can easily check most of the list by hand. A person has to look at the document anyway, even when there’s a checker."},
+     {t:"Export it as a PDF, because PDFs are always accessible", why:"If the document has accessibility problems, the PDF will have them too."},
+     {t:"Make all the text bigger", why:"Bigger text doesn’t fix the headings, alt text, links or tables."}
    ]},
    {id:"t1u8-q40", lesson:"t1u8-l5", level:3, q:"The accessibility checker passes Mei’s document. Which problem could it still have?", options:[
-     {t:"Headings styled correctly but saying only “Part 1”, “Part 2”, “Part 3”", ok:true, why:"A checker sees that headings exist and are in order. It can’t tell that they don’t describe their sections. A person has to judge that."},
-     {t:"A missing heading style, which the checker did report to her as an error", why:"If the checker reported it, the document didn’t pass."},
-     {t:"Too many pages", why:"Length isn’t an accessibility error."},
-     {t:"A PDF/A setting", why:"PDF/A is an export option, not an accessibility problem."}
+     {t:"Headings styled correctly but saying only “Part 1”, “Part 2”, “Part 3”", ok:true, why:"A checker can see that the headings are there and in order. It can’t tell that “Part 1” says nothing about the section, so a person has to judge that."},
+     {t:"A missing heading style, which the checker did report to her as an error", why:"If the checker had reported an error, Mei’s document wouldn’t have passed."},
+     {t:"Too many pages", why:"A document can be long and still be accessible."},
+     {t:"A PDF/A setting", why:"PDF/A is an option for exporting a file. It isn’t an accessibility problem."}
    ]},
    {id:"t1u8-q41", lesson:"t1u8-l10", level:2, q:"The committee will edit a draft policy next week. Which format should Oluwaseun send (if they can’t share one online file)?", options:[
-     {t:".docx or .odt", ok:true, why:"They need to edit it, so send an editable format."},
-     {t:"PDF/A", why:"PDF/A is for archiving final versions."},
-     {t:"A screenshot", why:"A picture of text can’t be edited or read by screen readers."},
-     {t:".pages, so the layout is kept", why:"People without Pages may not be able to open it."}
+     {t:".docx or .odt", ok:true, why:"The committee wants to edit the policy, so Oluwaseun should send a format that they can edit."},
+     {t:"PDF/A", why:"PDF/A is for archiving final versions, and this policy is still a draft."},
+     {t:"A screenshot", why:"The committee can’t edit a picture of text, and screen readers can’t read it."},
+     {t:".pages, so the layout is kept", why:"People who don’t have Pages may not be able to open the file."}
    ]},
    {id:"t1u8-q42", lesson:"t1u8-l10", level:1, q:"What is PDF/A for?", options:[
-     {t:"Long-term archiving, so files still open years later", ok:true, why:"Everything needed to display the file is inside it. PDF/A (ISO 19005) is designed so files still open correctly years later."},
-     {t:"Making PDFs editable", why:"PDF/A is still a fixed-layout format."},
-     {t:"Adding animations", why:"PDF/A excludes features that could stop it displaying in the future."},
-     {t:"Password protecting PDFs so only some people can open them", why:"Encryption isn’t allowed in PDF/A."}
+     {t:"Long-term archiving, so files still open years later", ok:true, why:"A PDF/A file (ISO 19005) contains everything that’s needed to display it, so it should still open correctly years later."},
+     {t:"Making PDFs editable", why:"The layout of a PDF/A is still fixed, so it doesn’t make a PDF editable."},
+     {t:"Adding animations", why:"PDF/A leaves out features that could stop the file from displaying in the future."},
+     {t:"Password protecting PDFs so only some people can open them", why:"PDF/A doesn’t allow encryption, so you can’t protect the file that way."}
    ]},
    {id:"t1u8-q43", lesson:"t1u8-l11", level:2, q:"Why might a document full of phone photos be too big to email, and what helps?", options:[
-     {t:"Full-size photos are large; compress them", ok:true, why:"Full-size photos take many megabytes each, and images dominate file size. Compress Pictures (Word), Compress (LibreOffice) or Reduce File Size (Pages) helps."},
-     {t:"Text takes up most of the space; delete some paragraphs", why:"Text is tiny compared with photos."},
-     {t:"Fonts make files huge; change the font", why:"Fonts usually aren’t embedded in editable documents; photos are the issue."},
-     {t:"Headings add megabytes; remove them", why:"Headings add almost nothing, and they’re needed for structure."}
+     {t:"Full-size photos are large; compress them", ok:true, why:"Each full-size photo takes many megabytes, so the photos make up most of the file. You can shrink them with Compress Pictures (Word), Compress (LibreOffice) or Reduce File Size (Pages)."},
+     {t:"Text takes up most of the space; delete some paragraphs", why:"Text takes up very little space compared with photos."},
+     {t:"Fonts make files huge; change the font", why:"Editable documents usually don’t contain the fonts themselves, so a different font won’t help. The photos make the file big."},
+     {t:"Headings add megabytes; remove them", why:"Headings add almost nothing to the file size, and the document needs them for its structure."}
    ]},
    {id:"t1u8-q44", lesson:"t1u8-l11", level:3, q:"Hana must send 60 personalized award certificates, each with a name and an achievement. What’s the best approach?", options:[
-     {t:"Mail merge: one certificate plus a list of names", ok:true, why:"She needs one certificate with merge fields, plus a list with one row per person. Mail merge makes one personalized copy per row and avoids typing errors."},
-     {t:"Copy and paste the certificate 60 times and edit each by hand", why:"That is slow and error-prone, and names can end up on the wrong certificates."},
-     {t:"Use track changes to edit each name", why:"Track changes records edits; it doesn’t generate copies."},
-     {t:"Make a template and open it 60 times", why:"A template helps, but she’d still type every name; mail merge fills them in automatically."}
+     {t:"Mail merge: one certificate plus a list of names", ok:true, why:"Hana makes one certificate with merge fields and a list with one row per person. Mail merge then creates a personalized copy for each row, and she avoids typing errors."},
+     {t:"Copy and paste the certificate 60 times and edit each by hand", why:"Editing 60 copies by hand is slow, and it’s easy to put a name on the wrong certificate."},
+     {t:"Use track changes to edit each name", why:"Track Changes records edits. It doesn’t make 60 copies for her."},
+     {t:"Make a template and open it 60 times", why:"A template helps, but Hana would still have to type every name. Mail merge fills them in automatically."}
    ]},
    {id:"t1u8-q45", lesson:"t1u8-l11", level:2, q:"Why use a template for monthly meeting minutes?", options:[
-     {t:"Every month starts with the same styles and layout", ok:true, why:"Each new copy starts with the right styles, layout and placeholders, so every month looks consistent. Templates save setup time, and the template itself stays unchanged."},
-     {t:"Templates automatically write the minutes", why:"They provide structure; people still write the content."},
-     {t:"Templates can’t be edited, so mistakes are impossible", why:"Documents made from templates are fully editable."},
-     {t:"Templates make the file a PDF", why:"Templates create editable documents."}
+     {t:"Every month starts with the same styles and layout", ok:true, why:"Each new copy already has the right styles, layout and placeholders, so you save time and every month looks consistent. The template itself stays unchanged."},
+     {t:"Templates automatically write the minutes", why:"A template gives you the structure, but a person still has to write the minutes."},
+     {t:"Templates can’t be edited, so mistakes are impossible", why:"You can edit everything in a document that’s made from a template, so mistakes are still possible."},
+     {t:"Templates make the file a PDF", why:"When you use a template, you get a document that you can edit, not a PDF."}
    ]},
    /* ---- New questions for the split lessons (Dec 2026) ---- */
    {id:"t1u8-q46", lesson:"t1u8-l1", level:3, q:"Ana changed the color of one Heading 2 by hand. The other Heading 2 lines didn’t change. Why not?", options:[
-     {t:"She changed only that heading, not the Heading 2 style", ok:true, why:"Changing one heading is direct formatting. To change them all, she updates the Heading 2 style to match, or changes the style itself."},
-     {t:"Heading 2 can’t be changed at all", why:"Every built-in style can be changed."},
-     {t:"Colors only work on Heading 1", why:"Any style can have any color."},
-     {t:"She needs to insert a table of contents first", why:"A TOC lists headings. It doesn’t change how they look."}
+     {t:"She changed only that heading, not the Heading 2 style", ok:true, why:"Ana used direct formatting, so only that one heading changed. To change them all, she can update the Heading 2 style to match, or change the style itself."},
+     {t:"Heading 2 can’t be changed at all", why:"You can change every built-in style, and Heading 2 is one of them."},
+     {t:"Colors only work on Heading 1", why:"Colors work on any style, so a Heading 2 can have any color too."},
+     {t:"She needs to insert a table of contents first", why:"A table of contents lists the headings, but it doesn’t change how they look."}
    ]},
    {id:"t1u8-q47", lesson:"t1u8-l6", level:2, q:"Amara pressed Enter after each line of her postal address, and there are big gaps between the lines. On a computer, what should she press instead at the end of each line?", options:[
-     {t:"Shift+Enter, for a line break inside one paragraph", ok:true, why:"A line break keeps the address as one paragraph, so no paragraph spacing appears between its lines."},
-     {t:"Tab", why:"Tab moves along the line to the next tab position; it doesn’t start a new line."},
-     {t:"Enter twice", why:"That adds empty paragraphs as well, so the gaps get even bigger."},
-     {t:"Space until the text wraps", why:"Typed spaces only work at one width and break when anything changes."}
+     {t:"Shift+Enter, for a line break inside one paragraph", ok:true, why:"With line breaks, the address stays one paragraph, so the app doesn’t add paragraph spacing between its lines."},
+     {t:"Tab", why:"Tab moves along the line to the next tab position. It doesn’t start a new line."},
+     {t:"Enter twice", why:"If Amara presses Enter twice, she also adds empty paragraphs, and the gaps get even bigger."},
+     {t:"Space until the text wraps", why:"Typed spaces only work at one width. As soon as anything changes, the lines break in the wrong places."}
    ]},
    {id:"t1u8-q48", lesson:"t1u8-l6", level:2, q:"Fatima pastes a paragraph from a website into her report, and it arrives in a different font and color. What is the cleanest fix?", options:[
-     {t:"Paste it again without formatting, then apply her own style", ok:true, why:"Pasting without formatting brings only the words. Her style then makes it match the rest of the report."},
-     {t:"Change the font and color of every pasted word by hand, one at a time", why:"That’s slow, easy to get wrong, and leaves hidden formatting behind."},
-     {t:"Leave it, because readers won’t notice", why:"Mixed fonts look untidy and can carry odd spacing too."},
-     {t:"Turn on formatting marks", why:"Marks show spaces and breaks. They don’t remove the website’s font."}
+     {t:"Paste it again without formatting, then apply her own style", ok:true, why:"When Fatima pastes without formatting, she gets only the words. Then her own style makes them match the rest of the report."},
+     {t:"Change the font and color of every pasted word by hand, one at a time", why:"Changing every word by hand is slow and easy to get wrong, and it leaves hidden formatting behind."},
+     {t:"Leave it, because readers won’t notice", why:"Different fonts look untidy, and the pasted text can bring odd spacing with it too."},
+     {t:"Turn on formatting marks", why:"Formatting marks let her see spaces and breaks, but the website’s font stays."}
    ]},
    {id:"t1u8-q49", lesson:"t1u8-l2", level:1, q:"Which orientation suits a single wide table with ten columns?", options:[
-     {t:"Landscape", ok:true, why:"Landscape is wider than it is tall, so a wide table has more room."},
-     {t:"Portrait", why:"Portrait is tall and narrow, so ten columns would be squeezed."},
+     {t:"Landscape", ok:true, why:"A landscape page is wider than it is tall, so ten columns have more room."},
+     {t:"Portrait", why:"A portrait page is tall and narrow, so the ten columns would be squeezed."},
      {t:"Pageless", why:"Pageless is a Google Docs format for screens. It isn’t an orientation, and it doesn’t print well."},
-     {t:"Letter", why:"Letter is a paper size, not an orientation."}
+     {t:"Letter", why:"Letter is a paper size. You can use it in portrait or in landscape."}
    ]},
    {id:"t1u8-q50", lesson:"t1u8-l7", level:3, q:"Mei sets one right tab stop near the right margin for her price list. Then she presses Tab three times on each line. What happens to the prices?", options:[
-     {t:"They don’t line up; one tab per line would jump straight to her stop", ok:true, why:"The first tab already reaches her stop. The extra tabs push each price past it, to a later tab position or onto the next line, so the prices end up out of place. One tab per line plus one stop is the reliable way."},
-     {t:"They line up perfectly, because extra tabs make the line-up even safer", why:"More tabs make it more fragile, not safer."},
-     {t:"The prices disappear", why:"Tabs move text; they never delete it."},
-     {t:"The page turns landscape", why:"Tabs don’t change page settings."}
+     {t:"They don’t line up; one tab per line would jump straight to her stop", ok:true, why:"The first tab already reaches Mei’s stop. The other two push each price past it, to a later tab position or onto the next line. She should press Tab only once per line."},
+     {t:"They line up perfectly, because extra tabs make the line-up even safer", why:"Extra tabs don’t make it safer. They make it easier for the prices to end up in the wrong place."},
+     {t:"The prices disappear", why:"Tabs move text along the line, but they never delete it."},
+     {t:"The page turns landscape", why:"Pressing Tab doesn’t change the page settings."}
    ]},
    {id:"t1u8-q51", lesson:"t1u8-l7", level:1, q:"What is a tab stop?", options:[
-     {t:"A fixed position across the page that the Tab key jumps to", ok:true, why:"You can set your own, for example a right tab stop at the right margin for prices."},
-     {t:"A setting that stops people pressing Tab", why:"It doesn’t block anything. It decides where a tab lands."},
-     {t:"The end of a section", why:"That’s a section break."},
-     {t:"A row of dots between words", why:"That’s a dot leader, which some apps add before a tab stop."}
+     {t:"A fixed position across the page that the Tab key jumps to", ok:true, why:"You can set your own tab stops, for example a right tab stop at the right margin for prices."},
+     {t:"A setting that stops people pressing Tab", why:"A tab stop doesn’t block the Tab key. It decides where the text lands when you press it."},
+     {t:"The end of a section", why:"A section ends at a section break. A tab stop is something else."},
+     {t:"A row of dots between words", why:"A row of dots is called a dot leader. Some apps can add one before a tab stop."}
    ]},
    {id:"t1u8-q52", lesson:"t1u8-l3", level:1, q:"Which is a good reason to use a numbered list rather than bullets?", options:[
-     {t:"People will follow the steps in order or refer to “step 4”", ok:true, why:"Numbers show order and let people point to one item."},
-     {t:"The list has more than three items", why:"Length doesn’t decide it. Order does."},
-     {t:"Numbers look more serious", why:"Looks aren’t the reason. Numbers suggest an order, so use them when there is one."},
-     {t:"Bullets can’t be read by screen readers", why:"Screen readers announce both kinds of real list."}
+     {t:"People will follow the steps in order or refer to “step 4”", ok:true, why:"Numbers show people the order, and they can point to one item, such as “step 4”."},
+     {t:"The list has more than three items", why:"It doesn’t matter how long the list is. Ask yourself whether the order matters."},
+     {t:"Numbers look more serious", why:"Don’t choose numbers for their looks. They suggest an order, so use them when there is one."},
+     {t:"Bullets can’t be read by screen readers", why:"Screen readers announce both numbered and bulleted lists, as long as they’re real lists."}
    ]},
    {id:"t1u8-q53", lesson:"t1u8-l3", level:1, q:"On a computer, how do you make an item in a real list into a sub-item?", options:[
      {t:"Press Tab at the start of the item", ok:true, why:"Tab moves the item down a level, and Shift+Tab moves it back. On a phone, use the increase-indent button."},
-     {t:"Type spaces before it", why:"Spaces only push the text along; the app doesn’t treat it as a sub-item."},
-     {t:"Press Enter twice", why:"Enter twice usually ends the list."},
-     {t:"Make it smaller", why:"Size doesn’t change the level."}
+     {t:"Type spaces before it", why:"Spaces only push the text along the line. The app doesn’t treat the item as a sub-item."},
+     {t:"Press Enter twice", why:"If you press Enter twice, you usually end the list."},
+     {t:"Make it smaller", why:"Smaller text is still on the same level of the list."}
    ]},
    {id:"t1u8-q54", lesson:"t1u8-l3", level:3, q:"Elena’s data table has an empty row between each month to make it look less crowded. What is the problem?", options:[
-     {t:"People moving cell by cell meet empty cells and lose their place", ok:true, why:"Blank rows confuse screen-reader users and break sorting and copying. Use spacing in the cells instead."},
-     {t:"Nothing: empty rows are the standard way to add space between groups", why:"Keep data tables simple: no empty rows or columns used to add space."},
-     {t:"Empty rows make the file much bigger", why:"File size isn’t the issue. Reading the table is."},
-     {t:"Tables can’t have more than 12 rows", why:"Tables can have many rows. Blank ones are the problem."}
+     {t:"People moving cell by cell meet empty cells and lose their place", ok:true, why:"Blank rows confuse screen-reader users, and they also break sorting and copying. Elena should add space inside the cells instead."},
+     {t:"Nothing: empty rows are the standard way to add space between groups", why:"Empty rows aren’t a good way to add space. Keep a data table simple, without any empty rows or columns."},
+     {t:"Empty rows make the file much bigger", why:"The empty rows hardly matter for the file size, but they make the table harder to read."},
+     {t:"Tables can’t have more than 12 rows", why:"A table can have many more rows than that. The blank ones cause the trouble."}
    ]},
    {id:"t1u8-q55", lesson:"t1u8-l9", level:1, q:"Which role should you give people who only need to read the final version of a shared document?", options:[
-     {t:"Viewer", ok:true, why:"Viewers can read but not change or comment, which is all a final version needs."},
-     {t:"Commenter", why:"Commenters can add comments and suggestions, which a final version doesn’t need."},
-     {t:"Editor", why:"Editors can change anything, including the sharing settings. That is too much for readers."},
-     {t:"Owner", why:"There is one owner, and readers don’t need that control."}
+     {t:"Viewer", ok:true, why:"Viewers can read the document but can’t change it or comment on it. For a final version, they don’t need more than that."},
+     {t:"Commenter", why:"Commenters can add comments and suggestions, and nobody needs those in a final version."},
+     {t:"Editor", why:"Editors can change anything, even the sharing settings. People who only read don’t need that much access."},
+     {t:"Owner", why:"A file has one owner, and people who only read it don’t need that much control."}
    ]},
    {id:"t1u8-q56", lesson:"t1u8-l9", level:3, q:"Tomás must send the final report to an outside funder who can’t open his club’s shared files. What should he send?", options:[
-     {t:"A PDF of the final version, with a clear, dated file name", ok:true, why:"A PDF is a fixed copy that can’t be confused with the working file, and a dated name shows which version it is."},
-     {t:"An editor link to the working document", why:"The funder can’t open the shared files, and an editor link would let them change the working copy."},
-     {t:"The .docx with tracked changes still in it", why:"Old wording and comments shouldn’t go to an outside reader."},
-     {t:"A screenshot of each page", why:"Pictures of text can’t be searched or read aloud."}
+     {t:"A PDF of the final version, with a clear, dated file name", ok:true, why:"A PDF is a fixed copy, so nobody will confuse it with the working file. The date in the name shows which version it is."},
+     {t:"An editor link to the working document", why:"The funder can’t open the club’s shared files. If they could, an editor link would let them change the working copy."},
+     {t:"The .docx with tracked changes still in it", why:"The funder is an outside reader and shouldn’t see the old wording and the comments."},
+     {t:"A screenshot of each page", why:"The funder couldn’t search a picture of text or have it read aloud."}
    ]},
    {id:"t1u8-q57", lesson:"t1u8-l9", level:1, q:"What does a compare tool produce?", options:[
-     {t:"A third document that shows the differences as tracked changes", ok:true, why:"You give it the original and the edited copy; it marks every difference so you can accept or reject each one."},
-     {t:"A list of who opened each file", why:"That is closer to version history or sharing activity."},
-     {t:"A PDF of both files", why:"Compare works on editable documents and marks their differences."},
-     {t:"A merged copy with every change from both files already accepted", why:"Nothing is accepted for you. You decide each difference."}
+     {t:"A third document that shows the differences as tracked changes", ok:true, why:"You give the tool the original and the edited copy. It marks every difference, and you can accept or reject each one."},
+     {t:"A list of who opened each file", why:"To see who opened a file, you’d look at something like version history or sharing activity."},
+     {t:"A PDF of both files", why:"Compare doesn’t make a PDF. It works on editable documents and marks the differences between them."},
+     {t:"A merged copy with every change from both files already accepted", why:"The tool doesn’t accept anything for you. You decide about each difference yourself."}
    ]},
    {id:"t1u8-q58", lesson:"t1u8-l5", level:1, q:"What is WCAG?", options:[
-     {t:"The W3C’s accessibility guidelines, also used for documents", ok:true, why:"WCAG (Web Content Accessibility Guidelines) sets measures such as the 4.5:1 contrast ratio for normal text."},
-     {t:"A special file format made for accessible documents, like PDF/UA", why:"WCAG is a set of guidelines, not a format. PDF/UA is a separate standard for accessible PDFs."},
-     {t:"Word’s accessibility checker", why:"Word’s checker is a tool; WCAG is the standard behind much accessibility advice."},
-     {t:"A kind of screen reader", why:"Screen readers are software such as NVDA or VoiceOver."}
+     {t:"The W3C’s accessibility guidelines, also used for documents", ok:true, why:"WCAG stands for Web Content Accessibility Guidelines. It sets measures such as the 4.5:1 contrast ratio for normal text."},
+     {t:"A special file format made for accessible documents, like PDF/UA", why:"WCAG is a set of guidelines, not a file format. PDF/UA is a separate standard for accessible PDFs."},
+     {t:"Word’s accessibility checker", why:"Word’s checker is a tool that you use in Word. WCAG is the standard behind much of the advice on accessibility."},
+     {t:"A kind of screen reader", why:"Screen readers are programs such as NVDA or VoiceOver."}
    ]},
    {id:"t1u8-q59", lesson:"t1u8-l5", level:2, q:"Where does the title that a screen reader announces when a document opens come from?", options:[
-     {t:"The document’s properties or name, not the Title style", ok:true, why:"The Title style marks the title line on the page. The announced title is stored in the file’s properties (Word, LibreOffice) or is its name (Google Docs)."},
-     {t:"The biggest line on the first page", why:"Size means nothing to a screen reader."},
-     {t:"The first heading in the outline", why:"The outline lists headings; the document title is stored separately."},
-     {t:"The footer", why:"Footers hold things like page numbers, not the document’s title property."}
+     {t:"The document’s properties or name, not the Title style", ok:true, why:"The Title style only marks the title line on the page. The title you hear is stored in the file’s properties (Word, LibreOffice), or it’s the name of the document (Google Docs)."},
+     {t:"The biggest line on the first page", why:"A screen reader doesn’t care how big a line is."},
+     {t:"The first heading in the outline", why:"The outline lists the headings. The title of the document is stored somewhere else."},
+     {t:"The footer", why:"A footer holds things like page numbers. The title of the document isn’t stored there."}
    ]},
    {id:"t1u8-q60", lesson:"t1u8-l10", level:2, q:"Why keep the editable original after you’ve made a PDF?", options:[
-     {t:"So you can change it later and make a new PDF", ok:true, why:"PDFs are for reading. When something changes, edit the original and export again."},
-     {t:"Because PDFs delete themselves after a year on most computers", why:"PDFs don’t expire."},
-     {t:"Because the PDF has no text in it", why:"An exported PDF has real text. It just isn’t meant for editing."},
-     {t:"There’s no reason; delete it to save space", why:"Without the original, every future change is much harder."}
+     {t:"So you can change it later and make a new PDF", ok:true, why:"PDFs are for reading. When something changes, you edit the original and export a new PDF."},
+     {t:"Because PDFs delete themselves after a year on most computers", why:"A PDF doesn’t expire or delete itself."},
+     {t:"Because the PDF has no text in it", why:"A PDF that you export does have real text in it. It just isn’t meant for editing."},
+     {t:"There’s no reason; delete it to save space", why:"If you delete the original, every change you want to make later will be much harder."}
    ]},
    {id:"t1u8-q61", lesson:"t1u8-l10", level:1, q:"What makes a PDF a tagged PDF?", options:[
-     {t:"Hidden labels that tell screen readers what is a heading, list, table or picture", ok:true, why:"Tags carry the document’s structure into the PDF, including alt text, in a sensible reading order."},
-     {t:"A password", why:"A password controls who can open it. It adds no structure."},
-     {t:"Colored highlights on the headings", why:"Colors change the look only."},
-     {t:"A file name with keywords", why:"The name doesn’t change what’s inside the file."}
+     {t:"Hidden labels that tell screen readers what is a heading, list, table or picture", ok:true, why:"The tags bring the structure of the document into the PDF. Screen readers then get the alt text too, and a sensible reading order."},
+     {t:"A password", why:"A password controls who can open the PDF. It doesn’t tell a screen reader anything about the structure."},
+     {t:"Colored highlights on the headings", why:"Colored highlights only change how the headings look."},
+     {t:"A file name with keywords", why:"A new file name doesn’t change anything inside the file."}
    ]},
    {id:"t1u8-q62", lesson:"t1u8-l10", level:3, q:"Sione downloads a Google Doc as a .docx file, then keeps editing the online document. What happens to the .docx?", options:[
-     {t:"It doesn’t change: it’s a separate copy", ok:true, why:"A download is a copy from that moment. Later online edits don’t reach it, so download again when he needs the new version."},
-     {t:"It updates by itself whenever the online document changes", why:"Downloaded files aren’t linked to the online document."},
-     {t:"It is deleted after the next edit", why:"Nothing deletes it; it just goes out of date."},
-     {t:"It becomes a PDF", why:"The format stays .docx."}
+     {t:"It doesn’t change: it’s a separate copy", ok:true, why:"Sione’s download is a copy from that moment, and later edits online don’t reach it. When he needs the new version, he should download it again."},
+     {t:"It updates by itself whenever the online document changes", why:"A downloaded file has no link to the online document, so it can’t update by itself."},
+     {t:"It is deleted after the next edit", why:"The .docx isn’t deleted. It just gets out of date."},
+     {t:"It becomes a PDF", why:"The file stays a .docx."}
    ]},
    {id:"t1u8-q63", lesson:"t1u8-l10", level:2, q:"What is OCR for?", options:[
-     {t:"Turning a picture of text, such as a scan, into real text", ok:true, why:"After OCR the words can be searched, copied and read aloud. Check the result, because OCR makes mistakes."},
-     {t:"Making a PDF smaller", why:"That’s compression."},
-     {t:"Locking a PDF with a password", why:"That’s encryption, which OCR doesn’t do."},
-     {t:"Turning a document into PDF/A", why:"PDF/A is an export setting for long-term storage."}
+     {t:"Turning a picture of text, such as a scan, into real text", ok:true, why:"After OCR, you can search and copy the words or have them read aloud. Check the result, because OCR makes mistakes."},
+     {t:"Making a PDF smaller", why:"To make a PDF smaller, you compress it."},
+     {t:"Locking a PDF with a password", why:"You lock a PDF with encryption, and OCR doesn’t do that."},
+     {t:"Turning a document into PDF/A", why:"PDF/A is a setting you choose when you export a file for long-term storage."}
    ]},
    {id:"t1u8-q64", lesson:"t1u8-l11", level:1, q:"In a mail merge, what is the data source?", options:[
-     {t:"A list with one row per person and one column per detail", ok:true, why:"Each row becomes one copy, and each column fills one merge field."},
-     {t:"The letter with placeholders in it", why:"That’s the main document."},
-     {t:"The printer", why:"The printer comes at the end. The data source is the list."},
-     {t:"A template", why:"A template is a clean starting document. A merge needs a list of people."}
+     {t:"A list with one row per person and one column per detail", ok:true, why:"Each row of the list becomes one copy, and each column fills one merge field."},
+     {t:"The letter with placeholders in it", why:"The letter with the placeholders is called the main document."},
+     {t:"The printer", why:"You only need the printer at the end, once the letters are finished."},
+     {t:"A template", why:"A template is a clean document to start from. It doesn’t tell the merge who the people are."}
    ]},
    {id:"t1u8-q65", lesson:"t1u8-l11", level:2, q:"What belongs in a template for monthly meeting minutes?", options:[
-     {t:"Styles, page setup, header and footer, and placeholders such as “[Date]”", ok:true, why:"A template holds what stays the same, plus short notes on what to fill in."},
-     {t:"Last month’s decisions and names", why:"One-off content should be deleted from a template, or every copy starts with old information."},
-     {t:"Nothing but the title", why:"Then it saves very little work. The point is to reuse the setup."},
-     {t:"A PDF of last month’s minutes", why:"A PDF isn’t a starting document you can type into."}
+     {t:"Styles, page setup, header and footer, and placeholders such as “[Date]”", ok:true, why:"Put everything into the template that stays the same each month, plus short notes on what to fill in."},
+     {t:"Last month’s decisions and names", why:"Delete last month’s decisions and names from the template, or every new copy will start with old information."},
+     {t:"Nothing but the title", why:"A template with only a title saves you very little work. You want to use the whole setup again."},
+     {t:"A PDF of last month’s minutes", why:"You can’t type this month’s minutes into a PDF, so it doesn’t work as a starting document."}
    ]},
    {id:"t1u8-q66", lesson:"t1u8-l11", level:3, q:"A mail merge for 80 members makes 81 letters, and the first one starts “Dear First name”. What most likely went wrong?", options:[
-     {t:"The header row of the list was treated as a person", ok:true, why:"The header row names the fields. When the app is told the list has no header row, it makes a letter from it too."},
-     {t:"One member’s name is missing", why:"A missing name would give a gap in one letter, not an extra letter."},
-     {t:"The main document has too many merge fields for 80 people", why:"More fields don’t make more letters. The number of rows does."},
-     {t:"The printer printed one page twice", why:"The extra letter comes from the merge, with the column names in it."}
+     {t:"The header row of the list was treated as a person", ok:true, why:"The header row holds the names of the fields. If the app is told that the list has no header row, it makes a letter from that row too."},
+     {t:"One member’s name is missing", why:"If one name were missing, there’d be a gap in one letter, but no extra letter."},
+     {t:"The main document has too many merge fields for 80 people", why:"The number of letters depends on the rows in the list. More merge fields don’t add any."},
+     {t:"The printer printed one page twice", why:"The extra letter has a column name in it, “First name”, so it comes from the merge and not from the printer."}
    ]}
   ]
 });

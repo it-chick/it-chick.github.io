@@ -78,55 +78,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u17-l1-x1", type:"sort", q:"Sort each resource by type of good.", buckets:["Common-pool resource","Public good","Club good","Private good"], items:[
-      {t:"A groundwater aquifer pumped by many farms", b:0, why:"Rival (water one farm pumps is gone for others) and hard to exclude: a classic common-pool resource."},
-      {t:"Tuna on the high seas", b:0, why:"Rival and, beyond national waters, hard to exclude: a common-pool resource, often open access."},
-      {t:"A free public weather forecast", b:1, why:"One person’s use does not reduce anyone else’s, and no one is excluded: a public good."},
-      {t:"A members-only irrigation data service with a password", b:2, why:"Non-rival (data can be shared without being used up) but excludable by password: a club good."},
-      {t:"A sack of fertilizer bought by one farmer", b:3, why:"Rival and excludable: a private good."},
-      {t:"A stable global climate", b:1, why:"Everyone benefits and no one can be shut out. (The atmosphere’s limited capacity to absorb emissions, by contrast, behaves like a common-pool resource.)"}
+      {t:"A groundwater aquifer pumped by many farms", b:0, why:"Water that one farm pumps is gone for the others, so it’s rival, and it’s hard to keep anyone from pumping. That makes the aquifer a classic common-pool resource."},
+      {t:"Tuna on the high seas", b:0, why:"A tuna that one boat catches is gone for the others, and beyond national waters it’s hard to keep boats out. The tuna are a common-pool resource, often with open access."},
+      {t:"A free public weather forecast", b:1, why:"When one person checks the forecast, there’s no less of it for anyone else, and nobody is excluded. So it’s a public good."},
+      {t:"A members-only irrigation data service with a password", b:2, why:"Data can be shared without being used up, so it’s non-rival. The password keeps others out, which makes the service a club good."},
+      {t:"A sack of fertilizer bought by one farmer", b:3, why:"Once one farmer uses the fertilizer, it’s gone, and the owner can keep others from using it. It’s rival and excludable, so it’s a private good."},
+      {t:"A stable global climate", b:1, why:"Everyone benefits from a stable climate, and no one can be shut out. (The atmosphere’s limited capacity to absorb emissions, by contrast, behaves like a common-pool resource.)"}
     ]},
     {id:"e4u17-l1-x2", type:"mcq", q:"Why did Ciriacy-Wantrup and Bishop (1975) say Hardin’s “tragedy of the commons” was mislabeled?", options:[
-      {t:"Hardin described open access, not common property", ok:true, why:"Right: open access has no rules or owners; historic commons were usually common property governed by a defined group. This distinction is the starting point of the later commons literature, including Ostrom’s."},
-      {t:"Hardin got the date of the enclosure movement wrong", why:"Their critique was conceptual, about property regimes, not historical dating."},
-      {t:"Pastures are not rival goods", why:"Pastures are rival: grass one animal eats is not available to another."},
-      {t:"Only private property can protect a commons", why:"That was close to Hardin’s own conclusion, which their critique questioned."}
+      {t:"Hardin described open access, not common property", ok:true, why:"Open access has no rules or owners, but historic commons were usually common property governed by a defined group. Later research on the commons, including Ostrom’s, starts from this distinction."},
+      {t:"Hardin got the date of the enclosure movement wrong", why:"Their criticism was about the concept of property regimes, not about historical dates."},
+      {t:"Pastures are not rival goods", why:"Pastures are rival, because grass that one animal eats isn’t available to another."},
+      {t:"Only private property can protect a commons", why:"This is close to what Hardin himself concluded, and their critique questioned it."}
     ]},
     {id:"e4u17-l1-x3", type:"match", q:"Match each feature of a fishing cooperative to Ostrom’s design principle.", pairs:[
-      ["Only registered households from three villages may fish the lagoon","Clearly defined boundaries","Who may use the resource is clear."],
-      ["Fishers take turns patrolling the lagoon at night","Monitoring by users","The users monitor, so cheating is visible."],
-      ["A first offense brings a warning, a second a one-week ban","Graduated sanctions","Penalties rise step by step rather than starting at the maximum."],
-      ["Disputes go to an elders’ meeting held every new moon","Cheap conflict resolution","Low-cost, local ways to settle disputes."],
-      ["The provincial government recognizes the cooperative’s rules in law","Recognition of the right to organize","Outside authorities do not override the users’ rules."]
+      ["Only registered households from three villages may fish the lagoon","Clearly defined boundaries","The rule makes it clear who may use the lagoon and who may not."],
+      ["Fishers take turns patrolling the lagoon at night","Monitoring by users","The fishers do the monitoring themselves, so they can see when somebody cheats."],
+      ["A first offense brings a warning, a second a one-week ban","Graduated sanctions","Penalties start with a warning and rise step by step, so nobody gets the maximum right away."],
+      ["Disputes go to an elders’ meeting held every new moon","Cheap conflict resolution","An elders’ meeting is a local, low-cost way to settle disputes."],
+      ["The provincial government recognizes the cooperative’s rules in law","Recognition of the right to organize","The government accepts the cooperative’s rules, so outside authorities don’t override them."]
     ]},
     {id:"e4u17-l1-x4", type:"order", q:"Put these steps in the history of “sustainable development” in order.", items:[
-      {t:"UN Conference on the Human Environment in Stockholm; UNEP is created", why:"1972: the first UN environment conference."},
-      {t:"*Our Common Future* (the Brundtland Report) defines sustainable development", why:"1987: the definition still quoted today."},
-      {t:"The Earth Summit in Rio adopts the Rio Declaration and Agenda 21", why:"1992: the climate and biodiversity conventions were opened for signature there too."},
-      {t:"Rio+20 launches the process that leads to the Sustainable Development Goals", why:"2012: the SDGs followed in 2015."}
+      {t:"UN Conference on the Human Environment in Stockholm; UNEP is created", why:"The Stockholm conference in 1972 was the first UN environment conference."},
+      {t:"*Our Common Future* (the Brundtland Report) defines sustainable development", why:"The report came out in 1987, and people still quote its definition today."},
+      {t:"The Earth Summit in Rio adopts the Rio Declaration and Agenda 21", why:"The Earth Summit was in 1992. The climate and biodiversity conventions were opened for signature there too."},
+      {t:"Rio+20 launches the process that leads to the Sustainable Development Goals", why:"Rio+20 took place in 2012, and the SDGs followed in 2015."}
     ]},
     {id:"e4u17-l1-x5", type:"mcq", q:"A government argues: “Clearing this wetland is fine, because the timber revenue will be invested in schools, so the country’s total capital rises.” Which position is this, and who would object most strongly?", options:[
-      {t:"Weak sustainability. Supporters of strong sustainability would object that wetland functions such as flood control have no full substitute", ok:true, why:"Right. Weak sustainability accepts swapping natural capital for human-made capital. Strong sustainability says some natural capital is critical."},
-      {t:"Strong sustainability; degrowth scholars would agree", why:"Strong sustainability rejects this kind of substitution."},
-      {t:"Degrowth; green growth advocates would object", why:"The argument is about substituting capital, not shrinking the economy."},
-      {t:"The precautionary principle; ecological economists would agree", why:"The precautionary principle points the other way. It says to avoid serious, irreversible harm even under uncertainty."}
+      {t:"Weak sustainability. Supporters of strong sustainability would object that wetland functions such as flood control have no full substitute", ok:true, why:"Weak sustainability accepts swapping natural capital for human-made capital, as the government does here. Strong sustainability says some natural capital is critical."},
+      {t:"Strong sustainability; degrowth scholars would agree", why:"Strong sustainability rejects this kind of substitution, so its supporters wouldn’t argue like this."},
+      {t:"Degrowth; green growth advocates would object", why:"The government wants to replace one kind of capital with another. It isn’t talking about shrinking the economy."},
+      {t:"The precautionary principle; ecological economists would agree", why:"The precautionary principle would speak against clearing the wetland. It says to avoid serious, irreversible harm even under uncertainty."}
     ]},
     {id:"e4u17-l1-x6", type:"spot", q:"A student summary of the Anthropocene and planetary boundaries. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"Crutzen and Stoermer proposed the term “Anthropocene” in 2000.", flag:false, why:"Correct."},
+      {t:"Crutzen and Stoermer proposed the term “Anthropocene” in 2000.", flag:false, why:"The names and the year are both right. Crutzen and Stoermer proposed the term in 2000."},
       " ",
-      {t:"In 2024 geologists formally added the Anthropocene epoch to the geological time scale.", flag:true, why:"Wrong. In March 2024 the proposal for a formal Anthropocene epoch was rejected; the term remains in informal use."},
+      {t:"In 2024 geologists formally added the Anthropocene epoch to the geological time scale.", flag:true, why:"In March 2024 the proposal for a formal Anthropocene epoch was rejected. People still use the term informally."},
       " ",
-      {t:"Rockström and colleagues proposed nine planetary boundaries in 2009.", flag:false, why:"Correct: *Nature*, 2009, with later updates."},
+      {t:"Rockström and colleagues proposed nine planetary boundaries in 2009.", flag:false, why:"The summary is right about this. The paper appeared in *Nature* in 2009 and has been updated since."},
       " ",
-      {t:"The 2026 Planetary Health Check found all nine boundaries transgressed.", flag:true, why:"Wrong. It reported seven of nine; aerosol loading and stratospheric ozone were within their boundaries."},
+      {t:"The 2026 Planetary Health Check found all nine boundaries transgressed.", flag:true, why:"The report found seven of the nine boundaries transgressed. Aerosol loading and stratospheric ozone were still within their boundaries."},
       " ",
-      {t:"Critics argue that global boundaries can hide local thresholds.", flag:false, why:"Correct: a common critique."}
+      {t:"Critics argue that global boundaries can hide local thresholds.", flag:false, why:"Critics often make this point about global boundaries, so the sentence is fine."}
     ]},
     {id:"e4u17-l1-x7", type:"sort", q:"Which dimension of environmental justice (Schlosberg) does each complaint mainly raise?", buckets:["Distribution","Recognition","Participation"], items:[
-      {t:"Toxic waste sites are concentrated in poorer districts", b:0, why:"Who bears the harm: distribution."},
-      {t:"Officials dismissed fishers’ knowledge of the river as “anecdotal”", b:1, why:"Whose knowledge counts: recognition."},
-      {t:"The hearing on the new mine was held in a language most villagers do not speak", b:2, why:"Who can take part in decisions: participation."},
-      {t:"Mercury victims waited decades to be officially acknowledged as patients", b:1, why:"Being recognized as harmed is a recognition issue. (It also had distributional consequences.)"},
-      {t:"Most of a dam’s electricity goes to a distant city while upstream farmers lose land", b:0, why:"Benefits and burdens fall on different people: distribution."}
+      {t:"Toxic waste sites are concentrated in poorer districts", b:0, why:"The complaint is about who bears the harm, and that’s a question of distribution."},
+      {t:"Officials dismissed fishers’ knowledge of the river as “anecdotal”", b:1, why:"The officials didn’t take the fishers’ knowledge seriously. Whose knowledge counts is a question of recognition."},
+      {t:"The hearing on the new mine was held in a language most villagers do not speak", b:2, why:"Villagers who can’t follow the hearing can’t take part in the decision, so this is about participation."},
+      {t:"Mercury victims waited decades to be officially acknowledged as patients", b:1, why:"The victims had to wait decades before anyone recognized that they’d been harmed, so this is mainly about recognition. (It also had distributional consequences.)"},
+      {t:"Most of a dam’s electricity goes to a distant city while upstream farmers lose land", b:0, why:"The city gets the electricity while the farmers lose their land. Benefits and burdens fall on different people, so this is about distribution."}
     ]},
     {id:"e4u17-l1-x8", type:"explain", q:"Hardin argued that shared resources end in tragedy. Explain why Ostrom and others disagreed, using the difference between open access and common property. Then say why her design principles are harder to apply to the atmosphere.", size:"3–5 sentences", hint:"Ask who could enter Hardin’s pasture, and who made the rules.", model:"Hardin’s pasture was open access: anyone could enter and no one made rules, so each herder’s extra animal imposed a cost on the others. Ciriacy-Wantrup and Bishop pointed out that historic commons were usually common property, owned and policed by a defined group. Ostrom studied long-lasting commons, from a Swiss village to Philippine irrigation societies, and found shared design principles, such as clear boundaries, users making the rules, monitoring and graduated sanctions. But those principles came from small groups with face-to-face monitoring, which the atmosphere lacks. So for climate she argued for polycentric governance rather than waiting for one global treaty.", points:["Defines open access: anyone may enter and no one makes rules", "Defines common property: a defined group owns and polices the resource", "Names some of Ostrom’s design principles", "Explains the scale problem: the atmosphere has no small group or clear boundary", "Mentions polycentric governance as her answer for climate"]}
    ],
@@ -233,53 +233,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u17-l2-x1", type:"match", q:"Match each text to its defining feature.", pairs:[
-      ["UNFCCC (1992)","Objective of avoiding dangerous interference with the climate system. Annexes of countries","The framework convention set goals and institutions."],
-      ["Kyoto Protocol (1997)","Binding emission targets for industrialized countries only","Annex B targets for 2008–2012."],
-      ["Copenhagen Accord (2009)","Leaders’ text of which the COP only “took note”","Some parties objected, so it was not adopted by consensus."],
-      ["Paris Agreement (2015)","Every party submits a nationally determined contribution every five years","The bottom-up design."],
-      ["First global stocktake decision (2023)","Call to contribute to transitioning away from fossil fuels in energy systems","COP28, Dubai."]
+      ["UNFCCC (1992)","Objective of avoiding dangerous interference with the climate system. Annexes of countries","The UNFCCC is the framework convention, so it set the general goals and institutions."],
+      ["Kyoto Protocol (1997)","Binding emission targets for industrialized countries only","The industrialized countries’ targets were listed in Annex B and covered the years 2008–2012."],
+      ["Copenhagen Accord (2009)","Leaders’ text of which the COP only “took note”","Some parties objected to the Accord, so it wasn’t adopted by consensus."],
+      ["Paris Agreement (2015)","Every party submits a nationally determined contribution every five years","In Paris’s bottom-up design, each party decides on its own contribution."],
+      ["First global stocktake decision (2023)","Call to contribute to transitioning away from fossil fuels in energy systems","Parties agreed on this call at COP28 in Dubai."]
     ]},
     {id:"e4u17-l2-x2", type:"mcq", q:"Why is the Copenhagen Accord often described as a turning point, despite the conference’s reputation as a failure?", options:[
-      {t:"It brought in pledges from developing countries too", ok:true, why:"Right: pledges from developed and developing countries alike, the approach Paris later formalized. Bodansky and others see it as the move from top-down targets to pledge and review."},
-      {t:"It was adopted unanimously as a binding treaty text", why:"The COP only took note of it; it was neither adopted by consensus nor binding."},
-      {t:"It created the IPCC", why:"The IPCC dates from 1988."},
-      {t:"It set binding targets for China and India", why:"No such targets were set; pledges were voluntary."}
+      {t:"It brought in pledges from developing countries too", ok:true, why:"Developed and developing countries alike made pledges, and Paris later formalized this approach. Bodansky and others see the Accord as the move from top-down targets to pledge and review."},
+      {t:"It was adopted unanimously as a binding treaty text", why:"The COP only took note of the Accord. It wasn’t adopted by consensus, and it wasn’t binding."},
+      {t:"It created the IPCC", why:"The IPCC is much older than the Accord. It dates from 1988."},
+      {t:"It set binding targets for China and India", why:"The Accord set no such targets, because the pledges in it were voluntary."}
     ]},
     {id:"e4u17-l2-x3", type:"sort", q:"Does each feature belong to the Kyoto Protocol design or the Paris design?", buckets:["Kyoto Protocol","Paris Agreement"], items:[
-      {t:"Targets negotiated internationally and legally binding", b:0, why:"The Kyoto Protocol’s Annex B targets were binding commitments."},
-      {t:"Each party decides its own contribution", b:1, why:"NDCs are nationally determined."},
-      {t:"Only industrialized countries had emission targets", b:0, why:"Developing countries had no Kyoto Protocol targets."},
-      {t:"A collective stocktake every five years", b:1, why:"Article 14 of Paris."},
-      {t:"Differentiation by fixed annexes", b:0, why:"The Kyoto Protocol kept the Convention’s annex firewall."},
-      {t:"Differentiation “in the light of different national circumstances”", b:1, why:"Paris’s softened formula, from the 2014 US–China announcement."}
+      {t:"Targets negotiated internationally and legally binding", b:0, why:"Under the Kyoto Protocol, the targets in Annex B were binding commitments."},
+      {t:"Each party decides its own contribution", b:1, why:"The “ND” in NDC stands for “nationally determined”: under Paris, each party sets its own contribution."},
+      {t:"Only industrialized countries had emission targets", b:0, why:"Developing countries had no emission targets under the Kyoto Protocol."},
+      {t:"A collective stocktake every five years", b:1, why:"The global stocktake is in Article 14 of the Paris Agreement."},
+      {t:"Differentiation by fixed annexes", b:0, why:"The Kyoto Protocol kept the Convention’s strict division of countries into annexes, often called the “firewall”."},
+      {t:"Differentiation “in the light of different national circumstances”", b:1, why:"This softer wording in the Paris Agreement comes from the 2014 US–China announcement."}
     ]},
     {id:"e4u17-l2-x4", type:"order", q:"Put the Paris cycle in order, starting with a party’s NDC.", items:[
-      {t:"A party submits its NDC", why:"Every five years each party communicates a contribution."},
-      {t:"It implements policies and reports progress under the transparency framework", why:"Article 13 reporting shows what is actually happening."},
-      {t:"The global stocktake assesses collective progress", why:"Article 14: the first concluded in 2023."},
-      {t:"The party submits a new NDC, informed by the stocktake, that should be a progression", why:"Articles 4.3 and 4.9: the ratchet."}
+      {t:"A party submits its NDC", why:"The cycle starts here. Every five years, each party communicates a contribution."},
+      {t:"It implements policies and reports progress under the transparency framework", why:"After submitting its NDC, the party has to act on it. Its reports under Article 13 show what’s actually happening."},
+      {t:"The global stocktake assesses collective progress", why:"The stocktake under Article 14 looks at everyone’s progress together. The first one concluded in 2023."},
+      {t:"The party submits a new NDC, informed by the stocktake, that should be a progression", why:"Articles 4.3 and 4.9 say that each new NDC should go further than the last and take the stocktake into account. This is the “ratchet”."}
     ]},
-    {id:"e4u17-l2-x5", type:"number", q:"Suppose the remaining carbon budget for a temperature goal were 120 billion tonnes of CO₂, and the world emitted 40 billion tonnes a year at a constant rate. How many **years** would the budget last?", answer:3, tol:0, unit:"years", why:"120 ÷ 40 = 3 years. The point of the carbon budget idea is that cumulative emissions, not the rate in any one year, set the warming, so a fixed budget is used up faster the higher annual emissions stay.", wrongs:[
-      {v:80, tol:0, why:"That is 120 − 40, the budget left after one year, not the number of years."},
-      {v:0.33, tol:0.01, why:"That is 40 ÷ 120: the share of the budget used each year. Invert it to get years."},
-      {v:160, tol:0, why:"That adds the two numbers; budgets are divided by the annual rate."}
+    {id:"e4u17-l2-x5", type:"number", q:"Suppose the remaining carbon budget for a temperature goal were 120 billion tonnes of CO₂, and the world emitted 40 billion tonnes a year at a constant rate. How many **years** would the budget last?", answer:3, tol:0, unit:"years", why:"120 ÷ 40 = 3 years. The warming depends on all the emissions added up over time, not on the rate in any one year. So the longer annual emissions stay high, the faster a fixed budget is used up.", wrongs:[
+      {v:80, tol:0, why:"You subtracted: 120 − 40 is the budget that’s left after one year. The question asks how many years it lasts."},
+      {v:0.33, tol:0.01, why:"You divided 40 by 120, which gives the share of the budget used each year. Turn the division around to get years."},
+      {v:160, tol:0, why:"You added the two numbers. To see how long a budget lasts, divide it by the annual rate."}
     ]},
     {id:"e4u17-l2-x6", type:"mcq", q:"Mei is writing about why the IPCC could not agree its AR7 timeline. Which summary is accurate and neutral?", options:[
-      {t:"Many wanted reports by 2028; others, including India and Russia, wanted later ones, citing rigor", ok:true, why:"Right. Many developed and vulnerable countries wanted reports by 2028 to inform the second global stocktake. Some governments favored a later schedule, citing scientific rigor and inclusiveness. They included Saudi Arabia, India and Russia. The answer gives both positions and reasons without endorsing either."},
-      {t:"Scientists refused to write the reports on time", why:"The disagreement was among governments in the plenary, not a refusal by authors."},
-      {t:"All governments agreed but the budget ran out", why:"Funding pressures exist, but the core problem was the lack of consensus on the timeline."},
-      {t:"Oil-producing states blocked the reports because their governments reject the science of climate change", why:"That attributes motives rather than reporting stated positions; a neutral summary says what each side argues."}
+      {t:"Many wanted reports by 2028; others, including India and Russia, wanted later ones, citing rigor", ok:true, why:"Many developed and vulnerable countries wanted reports by 2028 to inform the second global stocktake. Some governments, including Saudi Arabia, India and Russia, favored a later schedule, citing scientific rigor and inclusiveness. The summary gives both positions and their reasons without endorsing either."},
+      {t:"Scientists refused to write the reports on time", why:"The governments in the plenary disagreed. The authors didn’t refuse to write anything."},
+      {t:"All governments agreed but the budget ran out", why:"There are funding pressures, but the main problem was that governments couldn’t agree on the timeline."},
+      {t:"Oil-producing states blocked the reports because their governments reject the science of climate change", why:"This summary claims to know the governments’ motives. A neutral one reports what each side says and argues."}
     ]},
     {id:"e4u17-l2-x7", type:"spot", q:"A news paragraph about climate figures. Tap each sentence that is **wrong or misleading**.", ask:"is wrong or misleading", parts:[
-      {t:"WMO estimates that 2024 was about 1.55 °C warmer than the 1850–1900 average.", flag:false, why:"Correct, with an uncertainty of ± 0.13 °C."},
+      {t:"WMO estimates that 2024 was about 1.55 °C warmer than the 1850–1900 average.", flag:false, why:"The figure is right. WMO gives it with an uncertainty of ± 0.13 °C."},
       " ",
-      {t:"That means the Paris Agreement’s 1.5 °C goal was officially breached in 2024.", flag:true, why:"Misleading. The Paris goal refers to long-term warming averaged over about two decades; a single year above 1.5 °C does not by itself breach it."},
+      {t:"That means the Paris Agreement’s 1.5 °C goal was officially breached in 2024.", flag:true, why:"The Paris goal refers to long-term warming, averaged over about two decades. A single year above 1.5 °C doesn’t breach it by itself."},
       " ",
-      {t:"Copernicus reported that 2023–2025 was the first three-year period to average above 1.5 °C.", flag:false, why:"Correct, per its January 2026 release."},
+      {t:"Copernicus reported that 2023–2025 was the first three-year period to average above 1.5 °C.", flag:false, why:"Copernicus did report this, in its January 2026 release."},
       " ",
-      {t:"The IPCC itself carries out the temperature measurements each year.", flag:true, why:"Wrong. The IPCC assesses published research; annual temperature figures come from datasets such as those combined by WMO, including Copernicus ERA5."},
+      {t:"The IPCC itself carries out the temperature measurements each year.", flag:true, why:"The IPCC assesses research that others have published. The annual temperature figures come from datasets such as those combined by WMO, including Copernicus ERA5."},
       " ",
-      {t:"WMO expects 2026 to be one of the four warmest years on record.", flag:false, why:"Correct, per its November 2026 update."}
+      {t:"WMO expects 2026 to be one of the four warmest years on record.", flag:false, why:"WMO said this in its November 2026 update, so the sentence is fine."}
     ]},
     {id:"e4u17-l2-x8", type:"explain", q:"Compare the Kyoto Protocol’s top-down design with the Paris Agreement’s bottom-up design. Why did the change make it possible for every country to take part, and what do skeptics say about the result?", size:"3–5 sentences", hint:"Who had to commit under each treaty, and who chose the targets?", model:"The Kyoto Protocol gave negotiated, legally binding targets only to the industrialized countries in its Annex B, following the Convention’s firewall between developed and developing countries. The US Senate opposed any treaty without commitments from developing countries, and the United States never ratified. Paris asks every party to set its own target, a nationally determined contribution. The targets are not binding, but the duties to submit, explain and report are, and a five-year cycle with a global stocktake should ratchet ambition up. Self-chosen pledges let everyone join. Skeptics answer that the pledges still fall far short: UNEP projects about 2.6–2.7 °C of warming even if current NDCs are delivered.", points:["Says the Kyoto Protocol set binding, negotiated targets for industrialized countries only", "Says Paris has every party set its own target (NDC)", "Notes that NDC targets are not binding, but submitting and reporting are", "Explains the five-year cycle or ratchet meant to raise ambition", "Gives the skeptics’ point that the sum of pledges falls short"]}
    ],
@@ -368,52 +368,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u17-l3-x1", type:"sort", q:"Which principle of burden-sharing does each argument rely on?", buckets:["Polluter pays","Beneficiary pays","Ability to pay"], items:[
-      {t:"Countries that emitted most since 1850 should pay most", b:0, why:"Responsibility follows causation: historical responsibility."},
-      {t:"Today’s citizens of industrialized countries enjoy wealth built on cheap coal, so they should contribute, even if they did not emit it themselves", b:1, why:"Payment follows benefit, not personal causation."},
-      {t:"The richest countries should pay simply because they can afford it", b:2, why:"Capacity, not cause."},
-      {t:"A company whose products caused most of a region’s emissions should fund the clean-up", b:0, why:"The emitter pays for its harm."},
-      {t:"A wealthy Gulf state with low historical emissions should still contribute", b:2, why:"Its historical share is small, so the argument rests on its capacity to pay."}
+      {t:"Countries that emitted most since 1850 should pay most", b:0, why:"The argument looks at who caused the problem over time. This idea is also called historical responsibility."},
+      {t:"Today’s citizens of industrialized countries enjoy wealth built on cheap coal, so they should contribute, even if they did not emit it themselves", b:1, why:"These citizens didn’t cause the emissions themselves, but they benefit from them, so the argument asks them to pay."},
+      {t:"The richest countries should pay simply because they can afford it", b:2, why:"The argument looks only at what countries can afford, not at who caused the problem."},
+      {t:"A company whose products caused most of a region’s emissions should fund the clean-up", b:0, why:"The company caused most of the emissions, so it should pay for the harm."},
+      {t:"A wealthy Gulf state with low historical emissions should still contribute", b:2, why:"The state’s share of historical emissions is small, so the argument has to rest on its ability to pay."}
     ]},
-    {id:"e4u17-l3-x2", type:"number", q:"The Copenhagen goal was 100 billion US dollars a year (by 2020). The NCQG floor is 300 billion a year (by 2035). By what **factor** is the new floor larger, in nominal dollars?", answer:3, tol:0, unit:"times", why:"300 ÷ 100 = 3: the new floor is three times the old goal in nominal terms. Because prices rose between 2020 and 2035, the real increase is smaller, a point negotiators from developing countries made at Baku.", wrongs:[
-      {v:200, tol:0, why:"That is the difference in billions (300 − 100), not the factor."},
-      {v:0.33, tol:0.01, why:"That is 100 ÷ 300: the old goal as a share of the new one."},
-      {v:13, tol:0, why:"That compares 1.3 trillion with 100 billion. The question asks about the 300 billion floor."}
+    {id:"e4u17-l3-x2", type:"number", q:"The Copenhagen goal was 100 billion US dollars a year (by 2020). The NCQG floor is 300 billion a year (by 2035). By what **factor** is the new floor larger, in nominal dollars?", answer:3, tol:0, unit:"times", why:"300 ÷ 100 = 3, so the new floor is three times the old goal in nominal terms. Prices rise between 2020 and 2035, so the real increase is smaller. Negotiators from developing countries made this point at Baku.", wrongs:[
+      {v:200, tol:0, why:"You subtracted: 300 − 100 is the difference in billions. The question asks for the factor."},
+      {v:0.33, tol:0.01, why:"You divided 100 by 300, which gives the old goal as a share of the new one. Turn the division around."},
+      {v:13, tol:0, why:"You compared 1.3 trillion with 100 billion. The question asks about the 300 billion floor."}
     ]},
     {id:"e4u17-l3-x3", type:"order", q:"Put these steps in the history of loss and damage in order.", items:[
-      {t:"Vanuatu, for AOSIS, proposes an international insurance pool", why:"1991, during the negotiation of the Convention."},
-      {t:"The Warsaw International Mechanism is set up", why:"2013, COP19."},
-      {t:"Paris Article 8 recognizes loss and damage, with no basis for liability or compensation", why:"2015."},
-      {t:"COP27 agrees to establish a fund", why:"2022, Sharm el-Sheikh."},
-      {t:"The fund is operationalized on COP28’s first day", why:"2023, Dubai."}
+      {t:"Vanuatu, for AOSIS, proposes an international insurance pool", why:"Vanuatu made this proposal in 1991, while the Convention was still being negotiated."},
+      {t:"The Warsaw International Mechanism is set up", why:"COP19 in Warsaw set up the mechanism in 2013."},
+      {t:"Paris Article 8 recognizes loss and damage, with no basis for liability or compensation", why:"The Paris Agreement, with its Article 8, was adopted in 2015."},
+      {t:"COP27 agrees to establish a fund", why:"Parties agreed on the fund at COP27 in Sharm el-Sheikh in 2022."},
+      {t:"The fund is operationalized on COP28’s first day", why:"COP28 took place in Dubai in 2023, a year after parties had agreed to establish the fund."}
     ]},
     {id:"e4u17-l3-x4", type:"mcq", q:"Which statement about the New Collective Quantified Goal (COP29, 2024) is accurate?", options:[
-      {t:"Developed countries are to take the lead in mobilizing at least 300 billion dollars a year by 2035, with a wider call for 1.3 trillion from all actors", ok:true, why:"Right: two layers, a floor led by developed countries and a broader call."},
-      {t:"Developed countries must give 1.3 trillion dollars a year in public grants", why:"1.3 trillion is a call on all actors, public and private, not a grant obligation on developed countries."},
-      {t:"China and India must contribute 300 billion dollars a year", why:"Developing countries are encouraged to contribute voluntarily; they are not obliged."},
-      {t:"It replaced the loss and damage fund", why:"The fund continues separately."}
+      {t:"Developed countries are to take the lead in mobilizing at least 300 billion dollars a year by 2035, with a wider call for 1.3 trillion from all actors", ok:true, why:"The goal has two layers: a floor of 300 billion, where developed countries take the lead, and a broader call to all actors."},
+      {t:"Developed countries must give 1.3 trillion dollars a year in public grants", why:"The 1.3 trillion is a call on all actors, public and private. Developed countries have no duty to give that much in grants."},
+      {t:"China and India must contribute 300 billion dollars a year", why:"Developing countries are encouraged to contribute, but it’s voluntary."},
+      {t:"It replaced the loss and damage fund", why:"The loss and damage fund still exists separately from the new goal."}
     ]},
     {id:"e4u17-l3-x5", type:"spot", q:"A blog post summarizes the ICJ’s 2025 advisory opinion. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"The opinion was adopted unanimously.", flag:false, why:"Correct."},
+      {t:"The opinion was adopted unanimously.", flag:false, why:"The blog post is right. All the judges agreed on the opinion."},
       " ",
-      {t:"As an advisory opinion, it is legally binding on every UN member state.", flag:true, why:"Wrong. Advisory opinions are not binding, though they carry great legal authority."},
+      {t:"As an advisory opinion, it is legally binding on every UN member state.", flag:true, why:"Advisory opinions aren’t binding, though they carry great legal authority."},
       " ",
-      {t:"The Court said a state’s fossil fuel subsidies or licenses may amount to an internationally wrongful act if it fails to protect the climate system.", flag:false, why:"Correct, in substance."},
+      {t:"The Court said a state’s fossil fuel subsidies or licenses may amount to an internationally wrongful act if it fails to protect the climate system.", flag:false, why:"The sentence sums up the substance of what the Court said, so it’s fine."},
       " ",
-      {t:"The Court found the United States and China responsible for climate damage.", flag:true, why:"Wrong. The Court named no state as responsible; it set out the law in general."},
+      {t:"The Court found the United States and China responsible for climate damage.", flag:true, why:"The Court didn’t name any state as responsible. It explained the law in general."},
       " ",
-      {t:"States outside the Paris Agreement are still bound by customary duties. One example is preventing significant environmental harm.", flag:false, why:"Correct: custom binds all states."}
+      {t:"States outside the Paris Agreement are still bound by customary duties. One example is preventing significant environmental harm.", flag:false, why:"Customary law binds all states, so leaving the Paris Agreement, or never joining it, doesn’t remove these duties."}
     ]},
     {id:"e4u17-l3-x6", type:"match", q:"Match each legal step to the body that took it.", pairs:[
-      ["Advised in 2024 that greenhouse gas emissions are marine pollution under UNCLOS","ITLOS","Requested by the Commission of Small Island States."],
-      ["Gave a unanimous advisory opinion on states’ climate obligations in 2025","International Court of Justice","Requested by the General Assembly in 2023."],
-      ["Requested the ICJ opinion by consensus","UN General Assembly","Resolution 77/276, March 2023."],
-      ["Agreed to establish a loss and damage fund","COP27","Sharm el-Sheikh, 2022."]
+      ["Advised in 2024 that greenhouse gas emissions are marine pollution under UNCLOS","ITLOS","The Commission of Small Island States had asked the tribunal for this opinion."],
+      ["Gave a unanimous advisory opinion on states’ climate obligations in 2025","International Court of Justice","The General Assembly had asked the Court for this opinion in 2023."],
+      ["Requested the ICJ opinion by consensus","UN General Assembly","The General Assembly made the request in March 2023, in resolution 77/276."],
+      ["Agreed to establish a loss and damage fund","COP27","COP27 met in Sharm el-Sheikh in 2022."]
     ]},
     {id:"e4u17-l3-x7", type:"mcq", q:"Sione argues in a seminar: “Loss and damage finance is compensation for historical harm.” Which is the strongest counter-argument a neutral discussant could raise?", options:[
-      {t:"The Paris text excludes liability, and many donors frame payments as solidarity", ok:true, why:"Right. The Paris decision states that Article 8 provides no basis for liability or compensation, and many contributors frame payments as solidarity. It engages his claim with the text and the other side’s stated position, without saying who is right."},
-      {t:"Loss and damage does not exist", why:"Losses beyond adaptation are well documented; this is not a serious counter-argument."},
-      {t:"Small island states emit a great deal themselves, so they should pay for their own losses", why:"Small island states’ emissions are tiny; this is inaccurate."},
-      {t:"The ICJ banned compensation in 2025", why:"The Court said breaches can entail reparation; it did not ban compensation."}
+      {t:"The Paris text excludes liability, and many donors frame payments as solidarity", ok:true, why:"The Paris decision states that Article 8 provides no basis for liability or compensation, and many contributors frame payments as solidarity. The discussant answers Sione with the text and the other side’s stated position, without saying who is right."},
+      {t:"Loss and damage does not exist", why:"Losses that adaptation can’t prevent are well documented, so nobody in the seminar would take this argument seriously."},
+      {t:"Small island states emit a great deal themselves, so they should pay for their own losses", why:"The argument starts from a false claim, because small island states’ emissions are tiny."},
+      {t:"The ICJ banned compensation in 2025", why:"The Court didn’t ban compensation. It said that breaches can entail reparation."}
     ]},
     {id:"e4u17-l3-x8", type:"explain", q:"Explain why the question “Who caused climate change?” gets different answers depending on what you count. Link each way of counting to a principle of who should pay.", size:"3–5 sentences", hint:"There are four counts: cumulative, current annual, per person and consumption-based.", model:"Cumulative emissions since the industrial revolution point to the United States and Europe, because CO₂ stays in the air for centuries; this supports historical responsibility, or “polluter pays”. Current annual emissions point to China, the largest emitter today, which fits a view based on the ability to act now. Per person, emissions in many African and South Asian countries are a small fraction of those in North America or the Gulf. That count, like consumption-based accounts, which move emissions to the country that buys the goods, supports arguments from equality. Each government tends to prefer the count that favors it, so choosing a count is already a moral argument.", points:["Explains cumulative emissions. Links them to historical responsibility or polluter pays", "Explains current annual emissions and who leads on them", "Explains per-person emissions and links them to equality", "Explains consumption-based accounting and links it to equality", "Says that choosing the count is itself a moral or political choice"]}
    ],
@@ -509,54 +509,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u17-l4-x1", type:"sort", q:"Imaginary countries in a negotiation on a new pollutant. Place each in Sprinz and Vaahtoranta’s model.", buckets:["Pusher","Intermediate","Bystander","Dragger"], items:[
-      {t:"Country A is badly harmed by the pollutant and has cheap alternatives", b:0, why:"High vulnerability, low cost: it pushes for strong rules."},
-      {t:"Country B is badly harmed but its main industry depends on the pollutant", b:1, why:"High vulnerability, high cost: it wants rules but fears their price."},
-      {t:"Country C is barely affected and barely uses the pollutant", b:2, why:"Low vulnerability, low cost: little at stake."},
-      {t:"Country D is barely affected and is the world’s largest producer", b:3, why:"Low vulnerability, high cost: it resists costly rules."}
+      {t:"Country A is badly harmed by the pollutant and has cheap alternatives", b:0, why:"Country A has high vulnerability and low costs, so it pushes for strong rules."},
+      {t:"Country B is badly harmed but its main industry depends on the pollutant", b:1, why:"Country B has high vulnerability but also high costs. It wants rules but fears what they’ll cost."},
+      {t:"Country C is barely affected and barely uses the pollutant", b:2, why:"Country C has low vulnerability and low costs, so it doesn’t have much at stake."},
+      {t:"Country D is barely affected and is the world’s largest producer", b:3, why:"Country D has low vulnerability and high costs, so it resists costly rules."}
     ]},
     {id:"e4u17-l4-x2", type:"order", q:"Put the ozone story in order.", items:[
-      {t:"Molina and Rowland show that CFCs can destroy stratospheric ozone", why:"1974: the scientific warning."},
-      {t:"British scientists report the Antarctic ozone loss", why:"1985, the same year as the Vienna Convention."},
-      {t:"The Montreal Protocol is signed", why:"1987."},
-      {t:"The Protocol becomes the first treaty ratified by every country", why:"2009."},
-      {t:"The Kigali Amendment adds HFCs", why:"2016; in force 2019."}
+      {t:"Molina and Rowland show that CFCs can destroy stratospheric ozone", why:"The scientific warning came first, in 1974."},
+      {t:"British scientists report the Antarctic ozone loss", why:"The Antarctic ozone loss was reported in 1985, the same year as the Vienna Convention."},
+      {t:"The Montreal Protocol is signed", why:"The Montreal Protocol was signed in 1987, two years after the news about the Antarctic."},
+      {t:"The Protocol becomes the first treaty ratified by every country", why:"By 2009, every country had ratified the Protocol."},
+      {t:"The Kigali Amendment adds HFCs", why:"The Kigali Amendment was agreed in 2016 and has been in force since 2019."}
     ]},
     {id:"e4u17-l4-x3", type:"mcq", q:"Which factors help explain why the Montreal Protocol worked better than climate treaties so far? Choose all that apply.", options:[
-      {t:"Substitutes for CFCs became available, lowering costs for major producers", ok:true, why:"Yes: lower abatement costs moved producers from draggers toward pushers."},
-      {t:"A fund paid developing countries’ agreed extra costs of switching", ok:true, why:"Yes: the Multilateral Fund brought developing countries in."},
-      {t:"Trade restrictions with non-parties made staying out unattractive", ok:true, why:"Yes: trade measures discouraged free riding."},
-      {t:"The ozone layer is not a shared resource, so no one could free-ride", why:"Wrong: it is a global commons; the treaty succeeded despite the free-rider problem."}
+      {t:"Substitutes for CFCs became available, lowering costs for major producers", ok:true, why:"Cutting CFCs became cheaper, and this moved producers from draggers toward pushers."},
+      {t:"A fund paid developing countries’ agreed extra costs of switching", ok:true, why:"The Multilateral Fund paid these costs, and this brought developing countries into the treaty."},
+      {t:"Trade restrictions with non-parties made staying out unattractive", ok:true, why:"Countries that stayed out had trouble trading with members, so free riding became less attractive."},
+      {t:"The ozone layer is not a shared resource, so no one could free-ride", why:"The ozone layer is a global commons, so countries could free-ride. The treaty succeeded despite this problem."}
     ]},
     {id:"e4u17-l4-x4", type:"match", q:"Match each Kunming-Montreal target to its content.", pairs:[
-      ["Target 2","At least 30% of degraded ecosystems under effective restoration by 2030","Restoration."],
-      ["Target 3","At least 30% of land and sea effectively conserved by 2030","“30 by 30”."],
-      ["Target 18","Cut harmful incentives, including subsidies, by at least 500 billion dollars a year by 2030","Harmful subsidies."],
-      ["Target 19","Mobilize at least 200 billion dollars a year from all sources by 2030","Finance."]
+      ["Target 2","At least 30% of degraded ecosystems under effective restoration by 2030","Target 2 is about restoring ecosystems that are already degraded."],
+      ["Target 3","At least 30% of land and sea effectively conserved by 2030","Target 3 is the one known as “30 by 30”: 30% by 2030."],
+      ["Target 18","Cut harmful incentives, including subsidies, by at least 500 billion dollars a year by 2030","Target 18 deals with money that does harm, such as harmful subsidies."],
+      ["Target 19","Mobilize at least 200 billion dollars a year from all sources by 2030","Target 19 is about finance, so it says how much money should be raised."]
     ]},
     {id:"e4u17-l4-x5", type:"mcq", q:"Fatima writes in November 2026: “The High Seas Treaty is still waiting for ratifications.” What should she write instead?", options:[
-      {t:"It entered into force on January 17, 2026", ok:true, why:"Right: the dated, accurate status. It passed 100 parties in September 2026, and its first COP is scheduled for January 2027."},
-      {t:"It was abandoned in 2023", why:"It was adopted in June 2023, not abandoned."},
-      {t:"It entered into force in 1994, together with UNCLOS", why:"1994 is UNCLOS; BBNJ is a separate, later agreement."},
-      {t:"It only covers fishing quotas", why:"It covers genetic resources, protected areas, impact assessments and capacity-building. Fishing quotas stay with fisheries bodies."}
+      {t:"It entered into force on January 17, 2026", ok:true, why:"This sentence is accurate and gives the date. The treaty passed 100 parties in September 2026, and its first COP is scheduled for January 2027."},
+      {t:"It was abandoned in 2023", why:"Nobody abandoned the treaty in 2023. It was adopted in June of that year."},
+      {t:"It entered into force in 1994, together with UNCLOS", why:"UNCLOS entered into force in 1994. The High Seas Treaty (BBNJ) is a separate, later agreement."},
+      {t:"It only covers fishing quotas", why:"The treaty covers genetic resources, protected areas, impact assessments and capacity-building. Fishing quotas stay with fisheries bodies."}
     ]},
     {id:"e4u17-l4-x6", type:"spot", q:"A briefing on the plastics talks. Tap each sentence that is **wrong**.", ask:"is wrong", parts:[
-      {t:"UNEA resolution 5/14 (2022) launched negotiations covering the full life cycle of plastic.", flag:false, why:"Correct."},
+      {t:"UNEA resolution 5/14 (2022) launched negotiations covering the full life cycle of plastic.", flag:false, why:"The briefing gets this right. The resolution covers plastic over its full life cycle."},
       " ",
-      {t:"The treaty was adopted in Busan in December 2024.", flag:true, why:"Wrong. Busan (INC-5) ended without agreement, as did the resumed session in Geneva in August 2025."},
+      {t:"The treaty was adopted in Busan in December 2024.", flag:true, why:"The meeting in Busan (INC-5) ended without agreement, and so did the resumed session in Geneva in August 2025."},
       " ",
-      {t:"In February 2026 delegates elected a new chair, Julio Cordano of Chile.", flag:false, why:"Correct."},
+      {t:"In February 2026 delegates elected a new chair, Julio Cordano of Chile.", flag:false, why:"The date, the name and the country are all right."},
       " ",
-      {t:"All countries agree that the treaty should cap plastic production.", flag:true, why:"Wrong. Production limits are the central disagreement: some countries want them, others want the focus on waste management."},
+      {t:"All countries agree that the treaty should cap plastic production.", flag:true, why:"Countries disagree most about production limits. Some want them, and others want the focus on waste management."},
       " ",
-      {t:"Parties also disagree on whether decisions should be taken by consensus or by vote.", flag:false, why:"Correct: decision-making rules are contested."}
+      {t:"Parties also disagree on whether decisions should be taken by consensus or by vote.", flag:false, why:"The briefing is right about this. Parties haven’t settled how decisions should be made."}
     ]},
     {id:"e4u17-l4-x7", type:"sort", q:"What is the status of each instrument as of November 2026?", buckets:["Binding and in force","Adopted, but not a binding treaty","Still under negotiation"], items:[
-      {t:"Montreal Protocol", b:0, why:"In force since 1989, ratified by every country."},
-      {t:"BBNJ Agreement", b:0, why:"In force since January 17, 2026."},
-      {t:"WTO Agreement on Fisheries Subsidies", b:0, why:"In force since September 15, 2025."},
-      {t:"Kunming-Montreal Global Biodiversity Framework", b:1, why:"A COP decision under the CBD: politically agreed, not a separate binding treaty."},
-      {t:"Global plastics instrument", b:2, why:"No text agreed as of November 2026."},
-      {t:"International Seabed Authority rules for commercial mining", b:2, why:"Still unfinished as of November 2026."}
+      {t:"Montreal Protocol", b:0, why:"The Montreal Protocol has been in force since 1989, and every country has ratified it."},
+      {t:"BBNJ Agreement", b:0, why:"The BBNJ Agreement has been in force since January 17, 2026."},
+      {t:"WTO Agreement on Fisheries Subsidies", b:0, why:"This agreement has been in force since September 15, 2025."},
+      {t:"Kunming-Montreal Global Biodiversity Framework", b:1, why:"The framework is a COP decision under the CBD. Parties agreed to it politically, but it isn’t a separate binding treaty."},
+      {t:"Global plastics instrument", b:2, why:"As of November 2026, countries haven’t agreed on a text."},
+      {t:"International Seabed Authority rules for commercial mining", b:2, why:"The rules for commercial mining were still unfinished as of November 2026."}
     ]},
     {id:"e4u17-l4-x8", type:"explain", q:"Explain why the ozone regime succeeded, using at least two of the lesson’s three explanations (knowledge, interests, design). Then explain why the same recipe is harder to apply to plastics.", size:"3–5 sentences", hint:"Think about how many producers there were, and what happened to their costs when substitutes appeared.", model:"On knowledge, Haas showed how an epistemic community of atmospheric scientists framed the problem. On interests, Sprinz and Vaahtoranta argued that positions follow vulnerability and the cost of cutting; once cheap substitutes for CFCs appeared, the main producers’ costs fell and they stopped dragging. On design, there were few producers, a Multilateral Fund paid developing countries’ extra costs, and trade restrictions made staying out unattractive. Plastics is harder on each count: thousands of products tied to the petrochemical industry, cheap and short-lived, with very different waste systems. Many oil and petrochemical producers want waste rules, not production limits, and no treaty text had been agreed by November 2026.", points:["Uses the knowledge explanation (scientists as an epistemic community)", "Uses the interest explanation: substitutes lowered producers’ costs", "Uses the design explanation: few producers, a fund or trade measures", "Explains at least one reason plastics is a harder problem", "Describes the producers’ position on plastics accurately, without judging it"]}
    ],
@@ -649,53 +649,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u17-l5-x1", type:"sort", q:"Is each measure aimed at the **demand** for fossil fuels or their **supply**?", buckets:["Demand side","Supply side"], items:[
-      {t:"A carbon tax on fuel use", b:0, why:"It raises the cost of burning fuel, cutting demand."},
-      {t:"A ban on new oil and gas exploration licenses", b:1, why:"It limits future production."},
-      {t:"Efficiency standards for buildings", b:0, why:"They reduce energy use."},
-      {t:"A proposed fossil fuel non-proliferation treaty", b:1, why:"It aims to stop expansion of production."},
-      {t:"Subsidies for electric buses", b:0, why:"They reduce oil demand in transport."},
-      {t:"Ending public finance for new coal mines", b:1, why:"It constrains new supply."}
+      {t:"A carbon tax on fuel use", b:0, why:"The tax makes burning fuel more expensive, so people and companies use less of it."},
+      {t:"A ban on new oil and gas exploration licenses", b:1, why:"Without new exploration, less oil and gas can be produced in the future."},
+      {t:"Efficiency standards for buildings", b:0, why:"Efficient buildings need less energy, so demand falls."},
+      {t:"A proposed fossil fuel non-proliferation treaty", b:1, why:"The treaty would aim to stop the expansion of production."},
+      {t:"Subsidies for electric buses", b:0, why:"Electric buses don’t need diesel, so demand for oil in transport falls."},
+      {t:"Ending public finance for new coal mines", b:1, why:"New coal mines are harder to open without public money, so this limits new supply."}
     ]},
     {id:"e4u17-l5-x2", type:"match", q:"Match each Just Energy Transition Partnership to its initial package.", pairs:[
-      ["South Africa (2021)","8.5 billion US dollars","Announced at COP26 in Glasgow."],
-      ["Indonesia (2022)","20 billion US dollars","Announced at the G20 summit in Bali."],
-      ["Viet Nam (2022)","15.5 billion US dollars","Announced in December 2022."],
-      ["Senegal (2023)","2.5 billion euros","Announced in June 2023."]
+      ["South Africa (2021)","8.5 billion US dollars","South Africa’s partnership was announced at COP26 in Glasgow."],
+      ["Indonesia (2022)","20 billion US dollars","Indonesia’s partnership was announced at the G20 summit in Bali."],
+      ["Viet Nam (2022)","15.5 billion US dollars","Viet Nam’s partnership was announced in December 2022."],
+      ["Senegal (2023)","2.5 billion euros","Senegal’s partnership was announced in June 2023."]
     ]},
     {id:"e4u17-l5-x3", type:"mcq", q:"Why does the Glasgow Climate Pact (2021) speak of a “phasedown” of unabated coal power rather than a “phase-out”?", options:[
-      {t:"India and China pressed for the softer word at the last minute", ok:true, why:"Right, and other parties accepted it to keep consensus. Under the consensus rule, a few major parties could insist on the change."},
-      {t:"Scientists recommended a slower path for coal in the IPCC report", why:"The wording was a political compromise, not a scientific recommendation."},
-      {t:"The EU proposed it to protect its own coal plants", why:"The EU was among those disappointed by the change."},
-      {t:"It was a translation error", why:"It was a deliberate, much-reported amendment."}
+      {t:"India and China pressed for the softer word at the last minute", ok:true, why:"Other parties accepted the change to keep consensus. Under the consensus rule, a few major parties could insist on it."},
+      {t:"Scientists recommended a slower path for coal in the IPCC report", why:"The wording was a political compromise. It didn’t come from a scientific recommendation."},
+      {t:"The EU proposed it to protect its own coal plants", why:"The EU was one of the parties that were disappointed by the change."},
+      {t:"It was a translation error", why:"The change was made on purpose, and the media reported a lot about it."}
     ]},
     {id:"e4u17-l5-x4", type:"mcq", q:"The IEA published its *Global Critical Minerals Outlook 2026*. According to it, what happened to supply concentration in mineral refining?", options:[
-      {t:"Excluding rare earths, the top refining country’s average share rose to 72 percent in 2025", ok:true, why:"Right: concentration increased, from 70 percent in 2023."},
-      {t:"Refining spread evenly across all continents", why:"The report found the opposite: more concentration."},
-      {t:"China’s share fell below 20 percent", why:"China remains the top refiner for most key minerals."},
-      {t:"The report gives no figures on concentration", why:"Concentration is one of its headline findings."}
+      {t:"Excluding rare earths, the top refining country’s average share rose to 72 percent in 2025", ok:true, why:"Concentration increased. The share was 70 percent in 2023."},
+      {t:"Refining spread evenly across all continents", why:"According to the report, refining became more concentrated, so the opposite happened."},
+      {t:"China’s share fell below 20 percent", why:"China is still the top refiner for most key minerals."},
+      {t:"The report gives no figures on concentration", why:"The report does give figures, and concentration is one of its main findings."}
     ]},
     {id:"e4u17-l5-x5", type:"sort", q:"Attribute each statement on the EU’s Carbon Border Adjustment Mechanism to the side that makes it.", buckets:["EU’s stated case","Critics’ stated case"], items:[
-      {t:"It prevents carbon leakage by pricing the carbon in imports", b:0, why:"The EU’s main justification."},
-      {t:"It treats domestic producers and importers alike under the same carbon price", b:0, why:"The EU argues CBAM mirrors its own emissions trading costs."},
-      {t:"It is a unilateral trade measure that ignores CBDR-RC", b:1, why:"Argued by India, China, South Africa and others."},
-      {t:"It shifts the cost of Europe’s climate policy onto exporters in developing countries", b:1, why:"A common complaint from exporting countries."}
+      {t:"It prevents carbon leakage by pricing the carbon in imports", b:0, why:"Preventing carbon leakage is the EU’s main justification for CBAM."},
+      {t:"It treats domestic producers and importers alike under the same carbon price", b:0, why:"The EU argues that importers pay the same as European producers already pay under its own emissions trading."},
+      {t:"It is a unilateral trade measure that ignores CBDR-RC", b:1, why:"India, China, South Africa and others make this argument."},
+      {t:"It shifts the cost of Europe’s climate policy onto exporters in developing countries", b:1, why:"Exporting countries often complain about this."}
     ]},
     {id:"e4u17-l5-x6", type:"order", q:"Put the steps in the fight over fossil fuel language in order.", items:[
-      {t:"Glasgow: “phasedown of unabated coal power”", why:"COP26, 2021."},
-      {t:"Dubai: “transitioning away from fossil fuels in energy systems”", why:"COP28, 2023, the first global stocktake."},
-      {t:"Belém: a roadmap is left out of the decision; the presidency launches roadmaps outside it", why:"COP30, 2025."},
-      {t:"Santa Marta: 57 countries meet at the first conference on transitioning away from fossil fuels", why:"April 2026."}
+      {t:"Glasgow: “phasedown of unabated coal power”", why:"This wording comes from COP26 in Glasgow in 2021."},
+      {t:"Dubai: “transitioning away from fossil fuels in energy systems”", why:"This wording comes from COP28 in 2023, in the decision on the first global stocktake."},
+      {t:"Belém: a roadmap is left out of the decision; the presidency launches roadmaps outside it", why:"COP30 met in Belém in 2025."},
+      {t:"Santa Marta: 57 countries meet at the first conference on transitioning away from fossil fuels", why:"The conference in Santa Marta took place in April 2026."}
     ]},
     {id:"e4u17-l5-x7", type:"spot", q:"A draft seminar paper, written on November 12, 2026. Tap each sentence that is **wrong or premature**.", ask:"is wrong or premature", parts:[
-      {t:"COP31 opened in Antalya, Türkiye, on November 9, 2026.", flag:false, why:"Correct."},
+      {t:"COP31 opened in Antalya, Türkiye, on November 9, 2026.", flag:false, why:"The date and the place are both right."},
       " ",
-      {t:"Türkiye holds the presidency, while Australia leads the negotiations.", flag:false, why:"Correct: the compromise reached in 2025."},
+      {t:"Türkiye holds the presidency, while Australia leads the negotiations.", flag:false, why:"The countries reached this compromise in 2025, so the sentence is fine."},
       " ",
-      {t:"COP31 has already adopted a global phase-out of fossil fuels.", flag:true, why:"Premature and unsupported. As of November 12 the conference was under way and its outcomes were not known."},
+      {t:"COP31 has already adopted a global phase-out of fossil fuels.", flag:true, why:"On November 12 the conference was still going on, and its outcomes weren’t known. The claim is premature, and there’s no source to support it."},
       " ",
-      {t:"Because UNFCCC decisions are taken by majority vote, producer states cannot block outcomes.", flag:true, why:"Wrong. The UNFCCC never adopted its voting rule, so decisions are taken by consensus, which gives any determined group leverage."},
+      {t:"Because UNFCCC decisions are taken by majority vote, producer states cannot block outcomes.", flag:true, why:"The UNFCCC never adopted its voting rule, so decisions are taken by consensus. This gives any determined group leverage."},
       " ",
-      {t:"A two-level-game analysis would look at what each government can sell at home.", flag:false, why:"Correct: that is the Level II question."}
+      {t:"A two-level-game analysis would look at what each government can sell at home.", flag:false, why:"This is a fair description. In Putnam’s model, the home side of the negotiation is called Level II."}
     ]},
     {id:"e4u17-l5-x8", type:"explain", q:"Use Putnam’s two-level game to explain how an election in a donor country can make a climate finance deal impossible, however skilled the negotiators are. What could negotiators do about it?", size:"3–5 sentences", hint:"Define the win-set first. A deal can only land where the win-sets overlap.", model:"In a two-level game, negotiators bargain with each other at the conference (Level I), but any deal must also be approved at home by parliaments, industries and voters (Level II). The set of deals each side could get approved is its win-set, and agreement is possible only where the win-sets overlap. If a new parliament in the donor country will accept a much smaller goal than before, its win-set shrinks and the overlap with the recipients may disappear. Then no deal is possible as the issue is framed. Negotiators can try to re-open the overlap by counting more sources of finance, extending the deadline or linking issues.", points:["Explains the two levels: bargaining abroad and approval at home", "Defines a win-set", "Says a deal is possible only where win-sets overlap", "Explains how the election shrinks the donor’s win-set and can remove the overlap", "Suggests a way to re-open the overlap, such as counting more sources or linking issues"]}
    ],
@@ -731,65 +731,65 @@ ICA.addUnit({
   checkpoint:["e4u17-q02","e4u17-q06","e4u17-q08","e4u17-q11","e4u17-q15","e4u17-q19","e4u17-q22","e4u17-q26","e4u17-q30","e4u17-q34","e4u17-q38","e4u17-q43"],
   cpBank:[
    {id:"e4u17-cp01", lesson:"e4u17-l1", level:1, q:"Over twenty years, pesticide run-off slowly poisons a river. People downstream fall ill one by one, and the harm almost never makes the news. Which concept names this kind of harm?", options:[
-     {t:"The tragedy of the commons", why:"That describes overuse of an open-access resource. The term for gradual, unseen harm is different."},
-     {t:"Slow violence", ok:true, why:"Yes. Rob Nixon named harms that unfold over years, and so escape the news, slow violence."},
-     {t:"The precautionary principle", why:"That is a rule for acting under scientific uncertainty, not a name for a kind of harm."},
-     {t:"Strong sustainability", why:"That is a position on whether natural capital can be replaced, not a description of gradual harm."}]},
+     {t:"The tragedy of the commons", why:"The tragedy of the commons is about overuse of an open-access resource. There’s a different term for gradual harm that nobody notices."},
+     {t:"Slow violence", ok:true, why:"Rob Nixon used the term “slow violence” for harms that unfold over years and so escape the news."},
+     {t:"The precautionary principle", why:"The precautionary principle is a rule for acting under scientific uncertainty. It doesn’t name a kind of harm."},
+     {t:"Strong sustainability", why:"Strong sustainability is a position on whether natural capital can be replaced. It doesn’t describe gradual harm."}]},
    {id:"e4u17-cp02", lesson:"e4u17-l1", level:2, q:"A minister says the economy can keep growing while emissions and resource use fall. An activist replies that rich economies must shrink material use, and so output, by design. Which positions are these?", options:[
-     {t:"Weak sustainability and strong sustainability", why:"Those positions are about whether human-made capital can replace natural capital. They are not about whether output must shrink."},
-     {t:"Limits to growth and the Anthropocene", why:"The Anthropocene names an age of human impact; it is not a position on growth policy."},
-     {t:"Polluter pays and ability to pay", why:"Those are principles for sharing the costs of climate action between countries."},
-     {t:"Green growth and degrowth", ok:true, why:"Right. Green growth claims growth can be decoupled from harm (OECD, 2011); degrowth (Jackson, Hickel) argues rich economies must shrink material use."}]},
+     {t:"Weak sustainability and strong sustainability", why:"These two positions disagree about whether human-made capital can replace natural capital. They don’t say whether output must shrink."},
+     {t:"Limits to growth and the Anthropocene", why:"The Anthropocene is a name for an age of human impact. It isn’t a position on growth policy."},
+     {t:"Polluter pays and ability to pay", why:"These are principles for sharing the costs of climate action between countries."},
+     {t:"Green growth and degrowth", ok:true, why:"The minister believes in green growth, the claim that growth can be decoupled from harm (OECD, 2011). The activist argues for degrowth, like Jackson and Hickel, who say rich economies must shrink material use."}]},
    {id:"e4u17-cp03", lesson:"e4u17-l1", level:2, q:"While global talks stall, a region’s cities, utilities and firms each try their own climate measures, copy what works and build trust with each other. Which idea describes this best?", options:[
-     {t:"Polycentric governance", ok:true, why:"Yes. Ostrom (2010) argued for many overlapping centers of decision that experiment and learn, instead of waiting for one global treaty."},
-     {t:"A climate club with outsider penalties", why:"Nordhaus’s climate club is a group of ambitious states imposing penalties on outsiders. There are no penalties here."},
-     {t:"Open access", why:"Open access means no rules and no owner. These actors are making rules."},
-     {t:"Pledge and review", why:"Pledge and review describes national pledges inside the UN process, such as NDCs, not local actors experimenting outside it."}]},
+     {t:"Polycentric governance", ok:true, why:"Ostrom (2010) argued for many overlapping centers of decision that experiment and learn, instead of waiting for one global treaty."},
+     {t:"A climate club with outsider penalties", why:"Nordhaus’s climate club is a group of ambitious states that impose penalties on outsiders. In this region, nobody is penalizing anyone."},
+     {t:"Open access", why:"Open access means there are no rules and no owner, but these cities, utilities and firms are making rules."},
+     {t:"Pledge and review", why:"Pledge and review describes national pledges inside the UN process, such as NDCs. These local actors are experimenting outside it."}]},
    {id:"e4u17-cp04", lesson:"e4u17-l2", level:1, q:"In a negotiating session, one coalition argues hardest for limiting warming to 1.5 °C and for funding to deal with loss and damage. Which coalition is it most likely to be?", options:[
-     {t:"The Umbrella Group", why:"Its typical priority is ambition from all major emitters and transparency, not 1.5 °C and loss and damage above all."},
-     {t:"The Like-Minded Developing Countries, including China", why:"This group stresses differentiation and policy space."},
-     {t:"The Alliance of Small Island States (AOSIS)", ok:true, why:"Right. AOSIS pressed for 1.5 °C long before Paris and proposed an insurance pool for loss and damage in 1991."},
+     {t:"The Umbrella Group", why:"The Umbrella Group typically asks for ambition from all major emitters and for transparency. The 1.5 °C goal and loss and damage aren’t its top priorities."},
+     {t:"The Like-Minded Developing Countries, including China", why:"This group mainly argues for differentiation and policy space."},
+     {t:"The Alliance of Small Island States (AOSIS)", ok:true, why:"AOSIS pressed for 1.5 °C long before Paris, and it proposed an insurance pool for loss and damage in 1991."},
      {t:"BASIC", why:"Brazil, South Africa, India and China mainly stress differentiation and policy space."}]},
    {id:"e4u17-cp05", lesson:"e4u17-l2", level:2, q:"Country T’s NDC pledges a 40% emissions cut; it achieves only 25%. As the Paris Agreement was designed in 2015, which of these is a legally binding duty?", options:[
-     {t:"Achieving the 40% emissions target it chose for itself", why:"In the 2015 design the targets themselves are not binding; this is a key difference from the Kyoto Protocol. (Lesson 3 shows how the ICJ’s 2025 opinion later limited parties’ freedom over what an NDC contains.)"},
-     {t:"Cutting its emissions at least 5% below 1990 levels", why:"That was the collective Kyoto Protocol target for Annex B countries, not a Paris duty."},
-     {t:"Submitting its NDC and reporting on progress", ok:true, why:"Yes. Paris makes the duties to submit, explain and report binding, with transparency and peer pressure meant to raise ambition."},
-     {t:"Paying a set share into the loss and damage fund", why:"Contributions to the fund are not a binding Paris duty, and the Paris decision says Article 8 is no basis for liability."}]},
+     {t:"Achieving the 40% emissions target it chose for itself", why:"In the 2015 design, the targets themselves aren’t binding. This is a key difference from the Kyoto Protocol. (Lesson 3 shows how the ICJ’s 2025 opinion later limited parties’ freedom over what an NDC contains.)"},
+     {t:"Cutting its emissions at least 5% below 1990 levels", why:"The 5% cut was the collective target for Annex B countries under the Kyoto Protocol. Paris has no such duty."},
+     {t:"Submitting its NDC and reporting on progress", ok:true, why:"Under Paris, countries must submit an NDC, explain it and report on it. Transparency and peer pressure are meant to raise ambition."},
+     {t:"Paying a set share into the loss and damage fund", why:"Paris doesn’t oblige parties to pay into the fund, and the Paris decision says Article 8 is no basis for liability."}]},
    {id:"e4u17-cp06", lesson:"e4u17-l2", level:3, q:"A minister says: “Under Paris we choose our NDC freely, so a weak one is our business alone.” What is the best reply?", options:[
-     {t:"The government is right: the ICJ confirmed that NDCs are entirely at each party’s discretion", why:"The Court said the opposite: NDC content is not entirely discretionary."},
-     {t:"NDCs are self-chosen, but the ICJ said each must show the highest possible ambition", ok:true, why:"Right. Paris is bottom-up, but the 2025 advisory opinion limited that discretion."},
-     {t:"NDCs are binding targets negotiated by all parties, as in the Kyoto Protocol", why:"That describes the Kyoto Protocol’s Annex B targets. Paris targets are self-chosen."},
-     {t:"The ICJ ordered the government to double its NDC", why:"An advisory opinion gives no binding judgment and named no state as responsible."}]},
+     {t:"The government is right: the ICJ confirmed that NDCs are entirely at each party’s discretion", why:"The Court said the opposite: parties aren’t entirely free to decide what goes into an NDC."},
+     {t:"NDCs are self-chosen, but the ICJ said each must show the highest possible ambition", ok:true, why:"Paris is bottom-up, so parties do choose their own NDCs. But the 2025 advisory opinion limited that freedom."},
+     {t:"NDCs are binding targets negotiated by all parties, as in the Kyoto Protocol", why:"This describes the Annex B targets of the Kyoto Protocol. Under Paris, parties choose their own targets."},
+     {t:"The ICJ ordered the government to double its NDC", why:"The Court gave an advisory opinion, not a binding judgment, and it named no state as responsible."}]},
    {id:"e4u17-cp07", lesson:"e4u17-l3", level:1, q:"A report counts a rice farmer’s methane and a frequent flyer’s CO₂ in exactly the same way. Which distinction from the lesson would a critic use?", options:[
-     {t:"Shue’s distinction between subsistence and luxury emissions", ok:true, why:"Yes. Shue (1993) separated emissions needed to survive from those for comfort, echoing Agarwal and Narain’s 1991 critique."},
-     {t:"Weak versus strong sustainability, from ecological economics", why:"That debate is about replacing natural capital, not about the moral weight of different emissions."},
-     {t:"Annex I versus non-Annex I parties under the UNFCCC", why:"That is a division between countries in the UNFCCC, not between kinds of emissions."},
-     {t:"Mitigation versus adaptation in climate policy", why:"That distinguishes cutting emissions from coping with impacts, not survival from comfort."}]},
+     {t:"Shue’s distinction between subsistence and luxury emissions", ok:true, why:"Shue (1993) separated emissions that people need to survive from those for comfort. Agarwal and Narain had made a similar critique in 1991."},
+     {t:"Weak versus strong sustainability, from ecological economics", why:"That debate is about replacing natural capital. It doesn’t ask whether some emissions are morally different from others."},
+     {t:"Annex I versus non-Annex I parties under the UNFCCC", why:"The annexes divide countries into groups. They don’t separate kinds of emissions."},
+     {t:"Mitigation versus adaptation in climate policy", why:"These terms separate cutting emissions from coping with impacts. The critic wants to separate survival from comfort."}]},
    {id:"e4u17-cp08", lesson:"e4u17-l3", level:2, q:"Country E makes steel almost entirely for export to Country F. Under which way of counting are the emissions from making that steel assigned to F?", options:[
-     {t:"Cumulative emissions", why:"Cumulative counting adds up emissions over time. It does not move emissions from the producer to the buyer."},
-     {t:"Per person emissions", why:"Per person counting divides a country’s emissions by its population; it does not reassign them across borders."},
-     {t:"Current annual emissions by territory", why:"Standard annual totals count emissions where they happen, which is Country E."},
-     {t:"Consumption-based accounting", ok:true, why:"Right. Consumption-based accounts move emissions from the country that makes goods to the country that buys them."}]},
+     {t:"Cumulative emissions", why:"Cumulative counting adds up emissions over time. It doesn’t move them from the producer to the buyer."},
+     {t:"Per person emissions", why:"Per person counting divides a country’s emissions by its population. It doesn’t move them across borders."},
+     {t:"Current annual emissions by territory", why:"Standard annual totals count emissions where they happen, and the steel is made in Country E."},
+     {t:"Consumption-based accounting", ok:true, why:"Consumption-based accounts move emissions from the country that makes goods to the country that buys them."}]},
    {id:"e4u17-cp09", lesson:"e4u17-l4", level:2, q:"After a regional fisheries agreement began, fishing effort fell. In the same years, fuel prices doubled. Using Miles, Underdal and colleagues’ approach, which question matters most before crediting the agreement?", options:[
-     {t:"Would effort have fallen anyway, without the agreement?", ok:true, why:"Yes. Judging effectiveness means asking whether behavior changed because of the regime, not just after it."},
-     {t:"Was the agreement legally binding on all of its parties?", why:"Legal form matters, but it does not tell you whether the agreement caused the change."},
-     {t:"How many states signed the agreement?", why:"Participation is not the same as effect. The fuel price rise is a rival explanation that must be checked."},
-     {t:"Is the fishery a common-pool resource?", why:"It is, but that does not settle whether the agreement or fuel prices reduced fishing."}]},
+     {t:"Would effort have fallen anyway, without the agreement?", ok:true, why:"To judge effectiveness, you have to ask whether behavior changed because of the regime. A change that only came after it could have another cause."},
+     {t:"Was the agreement legally binding on all of its parties?", why:"Legal form matters, but it doesn’t tell you whether the agreement caused the change."},
+     {t:"How many states signed the agreement?", why:"Many states can sign an agreement that has little effect. The rise in fuel prices is a rival explanation that has to be checked."},
+     {t:"Is the fishery a common-pool resource?", why:"The fishery is a common-pool resource, but knowing this doesn’t tell you whether the agreement or fuel prices reduced fishing."}]},
    {id:"e4u17-cp10", lesson:"e4u17-l4", level:3, q:"To meet “30 by 30”, a government expands a protected area and moves out Indigenous herders, who were not consulted. Drawing on Lessons 1 and 4, which concerns apply most directly?", options:[
-     {t:"Carbon leakage and the Kigali Amendment", why:"Neither fits. Leakage concerns production moving to laxer countries; Kigali phases down HFCs. The scenario is about conservation and people’s rights."},
-     {t:"The tragedy of the commons, which requires removing all users", why:"Ostrom and others showed that user communities can govern resources well. Removing them is not what the commons research recommends."},
-     {t:"“Fortress conservation”, and failures of recognition and participation", ok:true, why:"Right. Critics warn 30 by 30 could expel people, and Schlosberg’s framework flags whose knowledge counts and who has a say."},
-     {t:"Weak sustainability, because the lost land can simply be replaced elsewhere", why:"The issue is not substitution of natural capital but the treatment of the people who live there."}]},
+     {t:"Carbon leakage and the Kigali Amendment", why:"Leakage is about production moving to countries with laxer rules, and the Kigali Amendment phases down HFCs. This case is about conservation and people’s rights."},
+     {t:"The tragedy of the commons, which requires removing all users", why:"Ostrom and others showed that user communities can govern resources well, so research on the commons doesn’t recommend removing them."},
+     {t:"“Fortress conservation”, and failures of recognition and participation", ok:true, why:"Critics warn that 30 by 30 could drive people off their land. Schlosberg’s framework asks whose knowledge counts and who has a say."},
+     {t:"Weak sustainability, because the lost land can simply be replaced elsewhere", why:"The main problem here is how the people who live there are treated, not whether natural capital can be replaced."}]},
    {id:"e4u17-cp11", lesson:"e4u17-l5", level:3, q:"A’s parliament will ratify emission cuts of up to 20%; B’s will ratify only cuts of at least 30%. Then elections in A produce a majority that accepts cuts of up to 35%. In Putnam’s model, what changes?", options:[
-     {t:"Nothing, because only Level I bargaining decides the outcome", why:"Putnam’s point is that every deal must also win approval at home (Level II)."},
-     {t:"The win-sets now overlap, so a deal between 30% and 35% can be ratified", ok:true, why:"Yes. Before the election there was no overlap; after it, deals in the shared range are possible."},
-     {t:"A’s position is weaker, so it must now accept B’s exact 30% demand in full", why:"Overlap makes a deal possible; where it falls inside the range is still a matter of bargaining."},
+     {t:"Nothing, because only Level I bargaining decides the outcome", why:"In Putnam’s model, every deal must also win approval at home (Level II)."},
+     {t:"The win-sets now overlap, so a deal between 30% and 35% can be ratified", ok:true, why:"Before the election, the two win-sets didn’t overlap. Now both parliaments would accept a cut between 30% and 35%."},
+     {t:"A’s position is weaker, so it must now accept B’s exact 30% demand in full", why:"The overlap makes a deal possible, but the two sides still have to bargain over where in that range it falls."},
      {t:"Agreement becomes impossible, because A’s win-set grew", why:"A larger win-set makes agreement easier, not harder, although it can weaken A’s bargaining position."}]},
    {id:"e4u17-cp12", lesson:"e4u17-l5", level:3, q:"Suppose a rich country imposes a carbon charge on imported steel. A developing exporter objects. Drawing on Lessons 2 and 5, which pair of concepts best frames each side’s stated case?", options:[
-     {t:"Importer: stranded assets. Exporter: the Paris ratchet mechanism", why:"Neither concept fits. Stranded assets concern unburnable reserves; the ratchet is the Paris ambition cycle."},
-     {t:"Importer: polycentric governance. Exporter: the doughnut", why:"Neither is an argument in the CBAM debate. Polycentric governance is Ostrom’s idea of many centers of decision; Raworth’s doughnut sets social and planetary limits."},
-     {t:"Importer: CBDR-RC. Exporter: carbon leakage", why:"This reverses the positions. The importer cites leakage; the exporter cites CBDR-RC."},
-     {t:"Importer: carbon leakage. Exporter: CBDR-RC and policy space", ok:true, why:"Right. This mirrors the CBAM debate: the EU cites leakage, while India, China, South Africa and others call it unilateral and inconsistent with CBDR-RC."}]}
+     {t:"Importer: stranded assets. Exporter: the Paris ratchet mechanism", why:"Neither concept fits here. Stranded assets are about reserves that can’t be burned, and the ratchet is the Paris cycle for raising ambition."},
+     {t:"Importer: polycentric governance. Exporter: the doughnut", why:"Neither side uses these ideas in the CBAM debate. Polycentric governance is Ostrom’s idea of many centers of decision, and Raworth’s doughnut sets social and planetary limits."},
+     {t:"Importer: CBDR-RC. Exporter: carbon leakage", why:"The two positions are the wrong way around. The importer argues with leakage, and the exporter argues with CBDR-RC."},
+     {t:"Importer: carbon leakage. Exporter: CBDR-RC and policy space", ok:true, why:"The CBAM debate looks like this. The EU argues with leakage, while India, China, South Africa and others call the measure unilateral and inconsistent with CBDR-RC."}]}
   ],
   codex:[
    {id:"commons-governance", title:"Governing the commons: from Hardin to polycentricity", aka:["common-pool resources","tragedy of the commons","polycentric governance","common property"], tags:["environment","theory","cooperation"],
@@ -1415,233 +1415,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u17-q01", lesson:"e4u17-l1", level:1, q:"Which pair of features defines a common-pool resource?", options:[
-     {t:"Rival and hard to exclude", ok:true, why:"Right: one user’s take reduces what is left, and keeping others out is difficult."},
-     {t:"Non-rival and hard to exclude", why:"That describes a public good, such as a weather forecast."},
-     {t:"Rival and easy to exclude", why:"That describes a private good."},
-     {t:"Non-rival and easy to exclude", why:"That describes a club good, such as a subscription service."}]},
+     {t:"Rival and hard to exclude", ok:true, why:"What one user takes reduces what’s left for the others, and it’s difficult to keep people out."},
+     {t:"Non-rival and hard to exclude", why:"These two features describe a public good, such as a weather forecast."},
+     {t:"Rival and easy to exclude", why:"These two features describe a private good, such as a sack of fertilizer bought by one farmer."},
+     {t:"Non-rival and easy to exclude", why:"These two features describe a club good, such as a subscription service."}]},
    {id:"e4u17-q02", lesson:"e4u17-l1", level:2, q:"A lake’s fish are taken by anyone with a boat, with no rules and no owner, and stocks are collapsing. A neighboring lake is fished only by members of two villages under their own rules, and stocks are stable. What concept best explains the difference?", options:[
-     {t:"The first lake is open access; the second is common property governed by a defined group", ok:true, why:"Right: the distinction Ciriacy-Wantrup and Bishop drew, and the core of Ostrom’s work."},
-     {t:"The first lake is a public good; the second is a private good", why:"Both lakes’ fish are rival and hard to exclude: common-pool resources. The difference is the property regime."},
-     {t:"The second lake must have been privatized", why:"Nothing suggests private ownership; the villages hold and govern it in common."},
-     {t:"Fish are non-rival, so the collapse must have another cause", why:"Fish are rival: a fish caught by one boat cannot be caught by another."}]},
+     {t:"The first lake is open access; the second is common property governed by a defined group", ok:true, why:"Ciriacy-Wantrup and Bishop drew this distinction, and it’s at the core of Ostrom’s work."},
+     {t:"The first lake is a public good; the second is a private good", why:"The fish in both lakes are rival and hard to exclude people from, so they’re common-pool resources. The two lakes differ in their property regime."},
+     {t:"The second lake must have been privatized", why:"The question doesn’t mention a private owner. The villages hold and govern the lake in common."},
+     {t:"Fish are non-rival, so the collapse must have another cause", why:"Fish are rival, because a fish caught by one boat can’t be caught by another."}]},
    {id:"e4u17-q03", lesson:"e4u17-l1", level:1, q:"Which is one of Elinor Ostrom’s design principles for long-lasting commons?", options:[
-     {t:"Graduated sanctions for those who break the rules", ok:true, why:"Right: penalties that start mild and rise with repeated or serious offenses."},
+     {t:"Graduated sanctions for those who break the rules", ok:true, why:"With graduated sanctions, penalties start mild and rise with repeated or serious offenses."},
      {t:"Immediate privatization of the resource", why:"Ostrom showed that commons can be governed without privatization."},
-     {t:"Rules imposed by a distant central government without user input", why:"She found that users taking part in making rules was a feature of success."},
-     {t:"No monitoring, to build trust", why:"Monitoring by users or accountable monitors was one of her principles."}]},
+     {t:"Rules imposed by a distant central government without user input", why:"Ostrom found that commons were more successful when users took part in making the rules."},
+     {t:"No monitoring, to build trust", why:"One of her principles was that users, or monitors who answer to them, should do the monitoring."}]},
    {id:"e4u17-q04", lesson:"e4u17-l1", level:2, q:"Kenji argues: “Ostrom proves that the climate can be governed like a village pasture.” Which response best reflects the scholarly debate?", options:[
-     {t:"Ostrom backed polycentric climate action, but critics doubt her principles scale up", ok:true, why:"Right: it credits her polycentric argument and states the scale critique: her principles came from small, bounded groups and are hard to scale to the atmosphere."},
-     {t:"Ostrom never wrote about climate change", why:"She did, notably in a 2010 article in *Global Environmental Change*."},
-     {t:"Ostrom argued only states can govern commons", why:"She argued the opposite: communities often govern commons without the state or the market."},
-     {t:"The atmosphere is a private good owned by states, so Ostrom’s work is irrelevant to it", why:"The atmosphere as a waste sink is a common-pool resource."}]},
+     {t:"Ostrom backed polycentric climate action, but critics doubt her principles scale up", ok:true, why:"This response mentions her polycentric argument as well as the criticism. Her principles came from small groups with clear boundaries and are hard to scale up to the atmosphere."},
+     {t:"Ostrom never wrote about climate change", why:"Ostrom did write about climate change, notably in a 2010 article in *Global Environmental Change*."},
+     {t:"Ostrom argued only states can govern commons", why:"Ostrom argued the opposite: communities often govern commons without the state or the market."},
+     {t:"The atmosphere is a private good owned by states, so Ostrom’s work is irrelevant to it", why:"When we use the atmosphere to absorb waste, it’s a common-pool resource, so her work is relevant."}]},
    {id:"e4u17-q05", lesson:"e4u17-l1", level:1, q:"Which report defined sustainable development as meeting “the needs of the present without compromising the ability of future generations to meet their own needs”?", options:[
-     {t:"*Our Common Future* (the Brundtland Report, 1987)", ok:true, why:"Right: the World Commission on Environment and Development, chaired by Gro Harlem Brundtland."},
-     {t:"*The Limits to Growth* (1972)", why:"That report modeled physical limits to growth; it did not give this definition."},
-     {t:"The Paris Agreement (2015)", why:"Paris concerns climate change; the definition is much older."},
-     {t:"The Rio Declaration (1992)", why:"Rio built on the concept, but the classic definition comes from Brundtland."}]},
+     {t:"*Our Common Future* (the Brundtland Report, 1987)", ok:true, why:"The report was written by the World Commission on Environment and Development, chaired by Gro Harlem Brundtland."},
+     {t:"*The Limits to Growth* (1972)", why:"This report modeled physical limits to growth. It didn’t give this definition."},
+     {t:"The Paris Agreement (2015)", why:"The Paris Agreement is about climate change, and the definition is much older."},
+     {t:"The Rio Declaration (1992)", why:"The Rio Declaration built on the concept, but the classic definition is older and comes from Brundtland."}]},
    {id:"e4u17-q06", lesson:"e4u17-l1", level:3, q:"An economist says: “If we invest all the revenue from logging this forest in factories and schools, the country is no poorer.” An ecologist replies that the forest’s water regulation cannot be replaced. What debate are they having?", options:[
-     {t:"Weak versus strong sustainability", ok:true, why:"Right: whether natural capital can be substituted by human-made capital."},
-     {t:"Realism versus liberalism", why:"Those are IR theories of state behavior, not views on natural capital."},
+     {t:"Weak versus strong sustainability", ok:true, why:"The economist thinks human-made capital can replace natural capital, and the ecologist says it can’t."},
+     {t:"Realism versus liberalism", why:"Realism and liberalism are IR theories about how states behave. They aren’t views on natural capital."},
      {t:"Open access versus common property", why:"That debate is about property regimes for shared resources."},
-     {t:"Mitigation versus adaptation", why:"Those are climate policy strategies, not views on substitution."}]},
+     {t:"Mitigation versus adaptation", why:"Mitigation and adaptation are strategies in climate policy. They aren’t views on whether nature can be replaced."}]},
    {id:"e4u17-q07", lesson:"e4u17-l1", level:1, q:"What happened to the proposal to make the Anthropocene a formal geological epoch?", options:[
-     {t:"It was rejected in March 2024", ok:true, why:"Right: the stratigraphy bodies voted it down. The term is still widely used informally, and their statement calls it a valuable descriptor."},
-     {t:"It was adopted in 2024, starting in the 1950s", why:"The proposal was rejected, not adopted."},
-     {t:"It was adopted in 2000 by Crutzen and Stoermer", why:"They proposed the term; formal adoption is up to geological bodies."},
-     {t:"It is still awaiting a vote", why:"The vote took place in 2024."}]},
+     {t:"It was rejected in March 2024", ok:true, why:"The stratigraphy bodies voted it down. The term is still widely used informally, and their statement calls it a valuable descriptor."},
+     {t:"It was adopted in 2024, starting in the 1950s", why:"There was a decision in 2024, but the proposal wasn’t adopted."},
+     {t:"It was adopted in 2000 by Crutzen and Stoermer", why:"Crutzen and Stoermer proposed the term. Only geological bodies can adopt it formally."},
+     {t:"It is still awaiting a vote", why:"Nobody is waiting for a vote anymore, because it took place in 2024."}]},
    {id:"e4u17-q08", lesson:"e4u17-l1", level:2, q:"A report says: “Seven of nine planetary boundaries have been crossed.” What should a careful student add?", options:[
-     {t:"The source and year, since the count changes with updates", ok:true, why:"Right: for example the Planetary Health Check 2026. The 2009, 2015, 2023, 2025 and 2026 assessments differ."},
-     {t:"Nothing: the number has stayed the same since the first count in 2009", why:"It has changed: six of nine in 2023, seven in 2025 and 2026."},
-     {t:"That all nine are legally binding limits", why:"Planetary boundaries are a scientific framework, not legal limits."},
-     {t:"That ozone depletion is the worst boundary", why:"Ozone is one of the two boundaries reported within the safe zone."}]},
+     {t:"The source and year, since the count changes with updates", ok:true, why:"The number depends on the assessment, for example the Planetary Health Check 2026. The 2009, 2015, 2023, 2025 and 2026 assessments differ."},
+     {t:"Nothing: the number has stayed the same since the first count in 2009", why:"The number has changed. It was six of nine in 2023, and seven in 2025 and 2026."},
+     {t:"That all nine are legally binding limits", why:"Planetary boundaries are a scientific framework. They have no legal force."},
+     {t:"That ozone depletion is the worst boundary", why:"Ozone is one of the two boundaries that were reported within the safe zone."}]},
    {id:"e4u17-q09", lesson:"e4u17-l1", level:3, q:"Villagers are told a mine’s environmental review is complete, but the hearing was held far away, in a language few of them speak, and officials dismissed their knowledge of the river. Which two dimensions of environmental justice are most at stake?", options:[
-     {t:"Participation and recognition", ok:true, why:"Right: they could not take part (participation), and their knowledge was not respected (recognition)."},
-     {t:"Distribution only", why:"Distribution may also matter later, but the scenario centers on voice and respect."},
-     {t:"Weak and strong sustainability", why:"Those are views on substituting natural capital, not dimensions of justice."},
-     {t:"Mitigation and adaptation", why:"Those are climate policy categories."}]},
+     {t:"Participation and recognition", ok:true, why:"The villagers couldn’t take part in the hearing (participation), and officials didn’t respect their knowledge (recognition)."},
+     {t:"Distribution only", why:"Distribution may also matter later, but this case is mostly about having a voice and being respected."},
+     {t:"Weak and strong sustainability", why:"These are views on whether natural capital can be replaced. They aren’t dimensions of justice."},
+     {t:"Mitigation and adaptation", why:"Mitigation and adaptation are categories of climate policy, not dimensions of justice."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u17-q10", lesson:"e4u17-l2", level:1, q:"What is the objective in Article 2 of the UNFCCC?", options:[
-     {t:"To prevent dangerous human interference with the climate", ok:true, why:"Right: to stabilize greenhouse gas concentrations at a level that would prevent dangerous anthropogenic interference with the climate system. This is the Convention’s ultimate objective."},
-     {t:"To limit warming to 1.5 °C", why:"The 1.5 °C goal is from the Paris Agreement (2015)."},
-     {t:"To cut rich countries’ emissions 5 percent below 1990 levels", why:"That was the Kyoto Protocol’s target for Annex B countries."},
-     {t:"To ban fossil fuels by 2050", why:"No climate treaty contains such a ban."}]},
+     {t:"To prevent dangerous human interference with the climate", ok:true, why:"The Convention’s ultimate objective is to stabilize greenhouse gas concentrations at a level that would prevent dangerous anthropogenic interference with the climate system."},
+     {t:"To limit warming to 1.5 °C", why:"The 1.5 °C goal comes from the Paris Agreement (2015)."},
+     {t:"To cut rich countries’ emissions 5 percent below 1990 levels", why:"The 5 percent cut was the Kyoto Protocol’s target for Annex B countries."},
+     {t:"To ban fossil fuels by 2050", why:"No climate treaty contains a ban like this."}]},
    {id:"e4u17-q11", lesson:"e4u17-l2", level:2, q:"Why do many scholars describe the Paris Agreement as a reversal of the Kyoto Protocol’s design?", options:[
-     {t:"The Kyoto Protocol negotiated binding targets; Paris lets parties set their own", ok:true, why:"Right: the Kyoto Protocol set negotiated binding targets for some countries; Paris lets every party set its own and relies on transparency and review. Top-down and partial versus bottom-up and universal."},
-     {t:"The Kyoto Protocol had no market mechanisms; Paris was the first to introduce them", why:"The Kyoto Protocol created emissions trading, joint implementation and the CDM."},
-     {t:"The Kyoto Protocol covered all countries; Paris covers only developed ones", why:"It is the other way around."},
-     {t:"Paris makes every target legally binding", why:"The targets in NDCs are not binding; the procedural duties are."}]},
+     {t:"The Kyoto Protocol negotiated binding targets; Paris lets parties set their own", ok:true, why:"The Kyoto Protocol was top-down and covered only some countries, with negotiated binding targets. Paris is bottom-up and universal: every party sets its own target, and the agreement relies on transparency and review."},
+     {t:"The Kyoto Protocol had no market mechanisms; Paris was the first to introduce them", why:"The Kyoto Protocol already had market mechanisms. It created emissions trading, joint implementation and the CDM."},
+     {t:"The Kyoto Protocol covered all countries; Paris covers only developed ones", why:"This is the wrong way around. Only developed countries had targets under the Kyoto Protocol, and Paris covers everyone."},
+     {t:"Paris makes every target legally binding", why:"The targets in NDCs aren’t binding, but the procedural duties are."}]},
    {id:"e4u17-q12", lesson:"e4u17-l2", level:1, q:"What did the US Senate’s Byrd–Hagel resolution of 1997 oppose?", options:[
-     {t:"A treaty binding rich countries but not developing ones", ok:true, why:"Right: any climate treaty without binding commitments for developing countries. Passed 95–0 months before the Kyoto Protocol was adopted, it signaled that ratification was unlikely."},
-     {t:"The creation of the IPCC", why:"The IPCC dated from 1988 and was not its target."},
-     {t:"The Montreal Protocol’s controls on ozone-depleting gases", why:"The resolution concerned climate negotiations."},
-     {t:"The Paris Agreement", why:"Paris came 18 years later."}]},
+     {t:"A treaty binding rich countries but not developing ones", ok:true, why:"The Senate opposed any climate treaty without binding commitments for developing countries. The resolution passed 95–0, months before the Kyoto Protocol was adopted, and signaled that ratification was unlikely."},
+     {t:"The creation of the IPCC", why:"The IPCC had existed since 1988, and the resolution wasn’t about it."},
+     {t:"The Montreal Protocol’s controls on ozone-depleting gases", why:"The resolution was about climate negotiations, not about the ozone layer."},
+     {t:"The Paris Agreement", why:"The Paris Agreement came 18 years after the resolution."}]},
    {id:"e4u17-q13", lesson:"e4u17-l2", level:2, q:"Which description of the Copenhagen Accord (2009) is accurate?", options:[
-     {t:"A leaders’ text with national pledges that the COP only took note of", ok:true, why:"Right. It contained pledges and a 100 billion dollar finance goal, but the COP only took note of it because some parties objected. It lacked consensus but contained the seeds of Paris."},
-     {t:"A binding protocol adopted unanimously", why:"It was not adopted by consensus, and it was not binding."},
+     {t:"A leaders’ text with national pledges that the COP only took note of", ok:true, why:"The Accord contained pledges and a 100 billion dollar finance goal. The COP only took note of it because some parties objected, but it contained the seeds of Paris."},
+     {t:"A binding protocol adopted unanimously", why:"The Accord wasn’t adopted by consensus, and it wasn’t binding."},
      {t:"The agreement that created the Green Climate Fund’s first replenishment", why:"The Fund was set up later, under the Cancún Agreements."},
-     {t:"A treaty that set binding targets for China and India", why:"It set no binding targets for anyone."}]},
+     {t:"A treaty that set binding targets for China and India", why:"The Accord set no binding targets for anyone."}]},
    {id:"e4u17-q14", lesson:"e4u17-l2", level:1, q:"When did the first global stocktake under the Paris Agreement conclude?", options:[
-     {t:"At COP28 in Dubai, 2023", ok:true, why:"Right: its decision included the call to transition away from fossil fuels in energy systems."},
-     {t:"At COP21 in Paris, 2015", why:"Paris created the stocktake; the first one came later."},
-     {t:"At COP26 in Glasgow, 2021", why:"Glasgow agreed the Paris rulebook items and the coal “phasedown”, not the stocktake outcome."},
-     {t:"It has not yet happened", why:"It concluded in 2023; the second is due in 2028."}]},
+     {t:"At COP28 in Dubai, 2023", ok:true, why:"The decision on the stocktake included the call to transition away from fossil fuels in energy systems."},
+     {t:"At COP21 in Paris, 2015", why:"The Paris Agreement created the stocktake, but the first one came later."},
+     {t:"At COP26 in Glasgow, 2021", why:"In Glasgow, parties agreed on the Paris rulebook items and the coal “phasedown”. They didn’t conclude the stocktake there."},
+     {t:"It has not yet happened", why:"The first stocktake concluded in 2023. The second is due in 2028."}]},
    {id:"e4u17-q15", lesson:"e4u17-l2", level:3, q:"Suppose a minister says: “The planet passed 1.5 °C in 2024, so the Paris goal is dead and our country need not try.” Which reply is accurate?", options:[
-     {t:"2024 was about 1.55 °C, but the Paris goal refers to long-term warming", ok:true, why:"Right. WMO estimates 2024 at about 1.55 °C, but the goal refers to warming over about two decades, and each increment of warming avoided still matters. The reply gets the figure and the distinction right."},
+     {t:"2024 was about 1.55 °C, but the Paris goal refers to long-term warming", ok:true, why:"WMO estimates 2024 at about 1.55 °C, but the goal refers to warming over about two decades. It also still matters to avoid each further bit of warming."},
      {t:"2024 was below 1.5 °C, so there is no problem", why:"WMO and Copernicus both put 2024 above 1.5 °C."},
-     {t:"The Paris goal was formally abandoned at COP30 after 2024’s record", why:"No such decision exists."},
-     {t:"The IPCC formally declared the goal impossible in 2026, so the minister is right", why:"The IPCC made no such declaration; its AR7 reports were not yet published."}]},
+     {t:"The Paris goal was formally abandoned at COP30 after 2024’s record", why:"COP30 made no such decision."},
+     {t:"The IPCC formally declared the goal impossible in 2026, so the minister is right", why:"The IPCC never declared this, and its AR7 reports hadn’t been published yet."}]},
    {id:"e4u17-q16", lesson:"e4u17-l2", level:1, q:"Which group formed before Copenhagen in 2009 and helped write the Copenhagen Accord with the United States?", options:[
-     {t:"BASIC (Brazil, South Africa, India, China)", ok:true, why:"Right: its leaders drafted the Accord with the US president in the final hours."},
-     {t:"AOSIS", why:"AOSIS dates from 1990 and was critical of the Accord’s 2 °C goal."},
-     {t:"The Umbrella Group", why:"The United States belongs to it, but BASIC was the group that wrote the Accord with the US."},
-     {t:"The EU", why:"The EU was largely sidelined in the final drafting."}]},
+     {t:"BASIC (Brazil, South Africa, India, China)", ok:true, why:"The leaders of these four countries drafted the Accord with the US president in the final hours."},
+     {t:"AOSIS", why:"AOSIS dates from 1990, and it criticized the Accord’s 2 °C goal."},
+     {t:"The Umbrella Group", why:"The United States belongs to this group, but it wrote the Accord together with BASIC."},
+     {t:"The EU", why:"The EU was largely left out of the final drafting."}]},
    {id:"e4u17-q17", lesson:"e4u17-l2", level:2, q:"How does the IPCC’s Summary for Policymakers differ from its underlying reports?", options:[
-     {t:"Governments approve it line by line with the authors, so it is both scientific and diplomatic", ok:true, why:"Right: the full reports are accepted, while the summary is approved word by word."},
+     {t:"Governments approve it line by line with the authors, so it is both scientific and diplomatic", ok:true, why:"Governments approve the summary word by word, while the full reports are only accepted."},
      {t:"Scientists write it alone with no government role", why:"Government delegates take part in approving every line."},
      {t:"It contains new research not in the reports", why:"The IPCC does no new research, and the summary must be consistent with the underlying report."},
-     {t:"It is legally binding on governments", why:"IPCC reports are assessments, not legal instruments."}]},
+     {t:"It is legally binding on governments", why:"IPCC reports assess the science. They aren’t legal instruments."}]},
    {id:"e4u17-q18", lesson:"e4u17-l2", level:3, q:"Priya writes: “The IPCC failed to agree its AR7 timeline because scientists could not finish their work.” How should she correct it?", options:[
-     {t:"The deadlock was among governments, which disagreed on timing", ok:true, why:"Right: some governments wanted reports by 2028 to inform the second global stocktake; others favored a later schedule, citing rigor and inclusiveness. The correction locates the dispute among governments."},
-     {t:"The IPCC was abolished in 2026", why:"The IPCC continues; its 65th session was suspended, not the panel."},
-     {t:"There was no disagreement at all; the timeline was agreed in 2024", why:"Governments failed six times from 2024 to October 2026 to agree it."},
+     {t:"The deadlock was among governments, which disagreed on timing", ok:true, why:"Some governments wanted reports by 2028 to inform the second global stocktake. Others favored a later schedule, citing rigor and inclusiveness. So Priya should write about a dispute among governments, not among scientists."},
+     {t:"The IPCC was abolished in 2026", why:"The IPCC still exists. Its 65th session was suspended, but the panel itself wasn’t."},
+     {t:"There was no disagreement at all; the timeline was agreed in 2024", why:"Governments tried six times between 2024 and October 2026 and failed to agree on the timeline each time."},
      {t:"The United Nations Security Council blocked it", why:"The Security Council has no role in IPCC decisions."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u17-q19", lesson:"e4u17-l3", level:2, q:"Which way of counting emissions most strengthens the argument that the United States and Europe bear special responsibility?", options:[
-     {t:"Cumulative emissions over time", ok:true, why:"Right: cumulative emissions since the industrial revolution. CO₂ persists for centuries, and these economies emitted most over time."},
-     {t:"Current annual emissions", why:"By that measure China is the largest emitter today."},
-     {t:"Emissions in the year 2025 only", why:"A single recent year is a version of current annual emissions."},
-     {t:"Emissions from small island states", why:"These are very small and do not bear on this argument."}]},
+     {t:"Cumulative emissions over time", ok:true, why:"CO₂ stays in the atmosphere for centuries, and these economies have emitted the most since the industrial revolution."},
+     {t:"Current annual emissions", why:"By this measure, China is the largest emitter today."},
+     {t:"Emissions in the year 2025 only", why:"A single recent year is only another way of counting current annual emissions."},
+     {t:"Emissions from small island states", why:"The emissions of small island states are very small, and they don’t say anything about the United States and Europe."}]},
    {id:"e4u17-q20", lesson:"e4u17-l3", level:1, q:"Who distinguished “subsistence emissions” from “luxury emissions”?", options:[
-     {t:"Henry Shue (1993)", ok:true, why:"Right; Agarwal and Narain had made a related argument in 1991."},
-     {t:"Garrett Hardin (1968)", why:"Hardin wrote on the tragedy of the commons."},
-     {t:"Robert Putnam (1988)", why:"Putnam developed two-level games."},
+     {t:"Henry Shue (1993)", ok:true, why:"Shue made the distinction in 1993. Agarwal and Narain had made a related argument in 1991."},
+     {t:"Garrett Hardin (1968)", why:"Hardin wrote about the tragedy of the commons."},
+     {t:"Robert Putnam (1988)", why:"Putnam developed the idea of two-level games."},
      {t:"Paul Crutzen (2000)", why:"Crutzen proposed the term Anthropocene."}]},
    {id:"e4u17-q21", lesson:"e4u17-l3", level:1, q:"According to the OECD, when did developed countries first meet the goal of 100 billion dollars a year in climate finance?", options:[
-     {t:"In 2022, two years late", ok:true, why:"Right: in 2022, two years after the 2020 target date, with 115.9 billion dollars provided and mobilized, by the OECD’s count."},
-     {t:"In 2009, when the goal was set", why:"2009 was when the goal was set at Copenhagen."},
-     {t:"In 2020, on time", why:"The OECD found it was met two years late."},
-     {t:"It has never been met", why:"The OECD reports it was met in 2022; some NGOs dispute how it is counted."}]},
+     {t:"In 2022, two years late", ok:true, why:"The target date was 2020. By the OECD’s count, 115.9 billion dollars were provided and mobilized in 2022."},
+     {t:"In 2009, when the goal was set", why:"The goal was only set in 2009, at Copenhagen. It wasn’t met that year."},
+     {t:"In 2020, on time", why:"The OECD found that the goal was met two years late."},
+     {t:"It has never been met", why:"The OECD reports that the goal was met in 2022, although some NGOs dispute how the money is counted."}]},
    {id:"e4u17-q22", lesson:"e4u17-l3", level:2, q:"Which statement about the New Collective Quantified Goal agreed at COP29 in Baku is accurate?", options:[
-     {t:"At least 300 billion a year by 2035, plus a call for 1.3 trillion", ok:true, why:"Right: the two layers of the goal. Developed countries take the lead on at least 300 billion dollars a year by 2035; the 1.3 trillion a year is a call on all actors."},
-     {t:"1.3 trillion dollars a year in public grants from developed countries", why:"The 1.3 trillion is a wider call on all actors and sources."},
-     {t:"100 billion dollars a year by 2025", why:"That was the old goal, extended to 2025 pending the NCQG."},
-     {t:"A binding obligation on China to pay 300 billion dollars", why:"Developing countries’ contributions are voluntary."}]},
+     {t:"At least 300 billion a year by 2035, plus a call for 1.3 trillion", ok:true, why:"The goal has two layers. Developed countries take the lead on at least 300 billion dollars a year by 2035, and the 1.3 trillion a year is a call on all actors."},
+     {t:"1.3 trillion dollars a year in public grants from developed countries", why:"The 1.3 trillion is a wider call on all actors and sources, not only on public grants from developed countries."},
+     {t:"100 billion dollars a year by 2025", why:"The 100 billion was the old goal. It was extended to 2025 until the NCQG was agreed."},
+     {t:"A binding obligation on China to pay 300 billion dollars", why:"Developing countries’ contributions are voluntary, so China has no such obligation."}]},
    {id:"e4u17-q23", lesson:"e4u17-l3", level:1, q:"What does the decision adopting the Paris Agreement say about Article 8 on loss and damage?", options:[
-     {t:"It does not involve or provide a basis for any liability or compensation", ok:true, why:"Right: a clause developed countries insisted on."},
-     {t:"It creates strict liability for major emitters", why:"The decision says the opposite."},
-     {t:"It abolishes the Warsaw International Mechanism", why:"Article 8 builds on the Warsaw Mechanism."},
-     {t:"It sets a 100 billion dollar loss and damage fund", why:"The fund came in 2022–2023, with no such sum."}]},
+     {t:"It does not involve or provide a basis for any liability or compensation", ok:true, why:"Developed countries insisted on this clause."},
+     {t:"It creates strict liability for major emitters", why:"The decision says the opposite about liability."},
+     {t:"It abolishes the Warsaw International Mechanism", why:"Article 8 builds on the Warsaw Mechanism and doesn’t abolish it."},
+     {t:"It sets a 100 billion dollar loss and damage fund", why:"The fund came later, in 2022–2023, and without a sum like this."}]},
    {id:"e4u17-q24", lesson:"e4u17-l3", level:2, q:"Which body advised in May 2024 that greenhouse gas emissions are marine pollution under UNCLOS?", options:[
-     {t:"The law of the sea tribunal (ITLOS)", ok:true, why:"Right: the International Tribunal for the Law of the Sea, at the request of the Commission of Small Island States on Climate Change and International Law."},
-     {t:"The International Court of Justice (ICJ)", why:"The ICJ gave its climate opinion in July 2025."},
-     {t:"The UN Security Council", why:"The Council gives no such advisory opinions."},
-     {t:"The IPCC", why:"The IPCC assesses science; it does not interpret UNCLOS."}]},
+     {t:"The law of the sea tribunal (ITLOS)", ok:true, why:"The International Tribunal for the Law of the Sea gave this advice at the request of the Commission of Small Island States on Climate Change and International Law."},
+     {t:"The International Court of Justice (ICJ)", why:"The ICJ gave its climate opinion later, in July 2025."},
+     {t:"The UN Security Council", why:"The Security Council doesn’t give advisory opinions like this one."},
+     {t:"The IPCC", why:"The IPCC assesses science. It doesn’t interpret UNCLOS."}]},
    {id:"e4u17-q25", lesson:"e4u17-l3", level:1, q:"How did the ICJ treat the 1.5 °C goal in its 2025 advisory opinion?", options:[
-     {t:"As the agreed primary temperature goal under the Paris Agreement", ok:true, why:"Right, drawing on later decisions of the parties."},
-     {t:"As an unscientific target with no legal relevance", why:"The Court gave it central legal relevance."},
-     {t:"As replaced by a 2 °C goal", why:"The Court said the opposite."},
-     {t:"It did not mention temperature goals", why:"Temperature goals were central to its reasoning on NDCs."}]},
+     {t:"As the agreed primary temperature goal under the Paris Agreement", ok:true, why:"The Court based this on later decisions of the parties."},
+     {t:"As an unscientific target with no legal relevance", why:"The Court gave the goal central legal relevance."},
+     {t:"As replaced by a 2 °C goal", why:"The Court said the opposite and didn’t replace the 1.5 °C goal."},
+     {t:"It did not mention temperature goals", why:"The Court did talk about temperature goals. They were central to its reasoning on NDCs."}]},
    {id:"e4u17-q26", lesson:"e4u17-l3", level:3, q:"Imagine a headline that reads: “World court orders oil producers to pay climate damages.” What is wrong with it?", options:[
-     {t:"It was a non-binding advisory opinion that named no state", ok:true, why:"Right. The ICJ said breaches, including through fossil fuel policies, may be wrongful acts with consequences such as reparation, but it ordered no one to pay. This corrects the overstatement while keeping what the Court did say."},
-     {t:"Nothing: the Court ordered specific payments", why:"An advisory opinion orders no payments and names no state."},
+     {t:"It was a non-binding advisory opinion that named no state", ok:true, why:"The ICJ said that breaches, including through fossil fuel policies, may be wrongful acts with consequences such as reparation. But it didn’t order anyone to pay, so the headline goes too far."},
+     {t:"Nothing: the Court ordered specific payments", why:"An advisory opinion doesn’t order payments, and this one named no state."},
      {t:"The Court said fossil fuels are irrelevant to climate obligations", why:"The Court explicitly mentioned fossil fuel production, consumption, licenses and subsidies."},
-     {t:"The opinion was given by the International Criminal Court", why:"It was the International Court of Justice."}]},
+     {t:"The opinion was given by the International Criminal Court", why:"The opinion came from the International Court of Justice, which is a different court."}]},
    {id:"e4u17-q27", lesson:"e4u17-l3", level:2, q:"What did the ICJ’s 2025 opinion say about statehood and sea-level rise?", options:[
-     {t:"Losing territory would not necessarily end a state’s statehood", ok:true, why:"Right: once a state is established, the loss of a constituent element such as territory would not necessarily end its statehood. This is important for low-lying atoll states."},
-     {t:"States lose their UN membership when half their land is submerged", why:"The Court said nothing of the kind."},
-     {t:"Statehood questions were outside the request, so it said nothing", why:"The Court addressed the question in its reasoning."},
-     {t:"Island states must merge with larger neighbors", why:"No such finding exists."}]},
+     {t:"Losing territory would not necessarily end a state’s statehood", ok:true, why:"The Court said that once a state is established, losing a constituent element such as territory wouldn’t necessarily end its statehood. This is important for low-lying atoll states."},
+     {t:"States lose their UN membership when half their land is submerged", why:"The Court never said this about UN membership."},
+     {t:"Statehood questions were outside the request, so it said nothing", why:"The Court did address the question in its reasoning."},
+     {t:"Island states must merge with larger neighbors", why:"The Court never said that island states must merge with anyone."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u17-q28", lesson:"e4u17-l4", level:1, q:"What does the Montreal Protocol’s Multilateral Fund do?", options:[
-     {t:"Pays developing countries’ agreed extra costs of phasing out ozone-depleting substances", ok:true, why:"Right: agreed in 1990, it helped bring developing countries in."},
-     {t:"Fines countries that miss climate targets", why:"It is a funding mechanism under the ozone regime, not a penalty system."},
+     {t:"Pays developing countries’ agreed extra costs of phasing out ozone-depleting substances", ok:true, why:"The Fund was agreed in 1990, and it helped bring developing countries into the treaty."},
+     {t:"Fines countries that miss climate targets", why:"The Fund pays money out under the ozone regime. It doesn’t punish anyone."},
      {t:"Funds the IPCC", why:"The IPCC has its own trust fund."},
-     {t:"Buys carbon credits", why:"It is not a carbon market."}]},
+     {t:"Buys carbon credits", why:"The Fund has nothing to do with buying carbon credits, because it isn’t a carbon market."}]},
    {id:"e4u17-q29", lesson:"e4u17-l4", level:2, q:"In Sprinz and Vaahtoranta’s model, how would you classify a country that is barely harmed by a pollutant but heavily dependent on producing it?", options:[
-     {t:"A dragger", ok:true, why:"Right: low vulnerability and high abatement costs."},
-     {t:"A pusher", why:"Pushers are highly vulnerable with low abatement costs."},
-     {t:"An intermediate", why:"Intermediates are highly vulnerable but face high costs."},
-     {t:"A bystander", why:"Bystanders have low vulnerability and low costs."}]},
+     {t:"A dragger", ok:true, why:"This country has low vulnerability and high abatement costs, so it drags its feet on strong rules."},
+     {t:"A pusher", why:"Pushers are highly vulnerable and have low abatement costs."},
+     {t:"An intermediate", why:"Intermediates also face high costs, but they’re highly vulnerable."},
+     {t:"A bystander", why:"Bystanders have low vulnerability, but their costs are low too."}]},
    {id:"e4u17-q30", lesson:"e4u17-l4", level:3, q:"Ana argues that climate negotiators should simply copy the Montreal Protocol. What is the strongest qualification?", options:[
-     {t:"Ozone had few chemicals with substitutes; climate involves all energy use", ok:true, why:"Right. Ozone involved a few chemicals with available substitutes made by few firms. Climate involves energy for the whole economy, so costs and draggers are far greater. Finance and trade measures may still transfer."},
-     {t:"The Montreal Protocol failed, so there is nothing that climate negotiators can learn", why:"It is widely judged a success."},
-     {t:"Ozone depletion was never a real problem", why:"The science and the Antarctic ozone loss are well established."},
-     {t:"Montreal has no funding mechanism", why:"Its Multilateral Fund is one of its key features."}]},
+     {t:"Ozone had few chemicals with substitutes; climate involves all energy use", ok:true, why:"Ozone involved a few chemicals, made by few firms, and substitutes were available. Climate involves energy for the whole economy, so costs are far greater and there are more draggers. Finance and trade measures may still work for climate too."},
+     {t:"The Montreal Protocol failed, so there is nothing that climate negotiators can learn", why:"The Montreal Protocol is widely seen as a success."},
+     {t:"Ozone depletion was never a real problem", why:"The science is well established, and so is the Antarctic ozone loss."},
+     {t:"Montreal has no funding mechanism", why:"The Montreal Protocol does have one. Its Multilateral Fund is one of its key features."}]},
    {id:"e4u17-q31", lesson:"e4u17-l4", level:1, q:"What is “30 by 30” in the Kunming-Montreal Global Biodiversity Framework?", options:[
-     {t:"Conserving at least 30 percent of land and sea by 2030", ok:true, why:"Right: Target 3, at least 30 percent of land, inland waters, and coastal and marine areas effectively conserved by 2030. It recognizes Indigenous and traditional territories."},
-     {t:"Cutting greenhouse gas emissions 30 percent by 2030", why:"That is not a biodiversity framework target."},
-     {t:"Thirty new protected species by 2030", why:"The target concerns areas, not a species count."},
-     {t:"Restoring at least 30 percent of degraded ecosystems by 2030", why:"That is Target 2, on restoration; “30 by 30” is Target 3, on conserving areas."}]},
+     {t:"Conserving at least 30 percent of land and sea by 2030", ok:true, why:"Target 3 says that at least 30 percent of land, inland waters, and coastal and marine areas should be effectively conserved by 2030. It recognizes Indigenous and traditional territories."},
+     {t:"Cutting greenhouse gas emissions 30 percent by 2030", why:"The biodiversity framework has no target like this for greenhouse gases."},
+     {t:"Thirty new protected species by 2030", why:"The target is about areas, not about the number of species."},
+     {t:"Restoring at least 30 percent of degraded ecosystems by 2030", why:"Restoring ecosystems is Target 2. “30 by 30” is Target 3, on conserving areas."}]},
    {id:"e4u17-q32", lesson:"e4u17-l4", level:2, q:"What did the first global review of the Kunming-Montreal framework at COP17 (Yerevan, October 2026) conclude?", options:[
-     {t:"The world is off track to meet the targets by 2030", ok:true, why:"Right, per the CBD’s closing release: the world is off track on the 23 targets, and parties adopted the Yerevan Pathway to speed up action."},
-     {t:"All 23 targets had already been met, years ahead of 2030", why:"The review found the world off track."},
-     {t:"The framework was abandoned", why:"Parties reaffirmed and prioritized it."},
-     {t:"The United States joined the CBD", why:"The United States remains outside the Convention."}]},
+     {t:"The world is off track to meet the targets by 2030", ok:true, why:"According to the CBD’s closing release, the world is off track on the 23 targets. Parties adopted the Yerevan Pathway to speed up action."},
+     {t:"All 23 targets had already been met, years ahead of 2030", why:"The review found that the world was off track."},
+     {t:"The framework was abandoned", why:"The parties didn’t abandon the framework. They reaffirmed and prioritized it."},
+     {t:"The United States joined the CBD", why:"The United States still hasn’t joined the Convention."}]},
    {id:"e4u17-q33", lesson:"e4u17-l4", level:1, q:"When did the BBNJ Agreement (High Seas Treaty) enter into force?", options:[
-     {t:"January 17, 2026", ok:true, why:"Right; its first COP is scheduled for January 2027."},
-     {t:"June 19, 2023", why:"That was the date of adoption."},
-     {t:"1994", why:"1994 is when UNCLOS entered into force."},
-     {t:"It has not entered into force", why:"It passed the ratification threshold in 2025 and entered into force in January 2026."}]},
+     {t:"January 17, 2026", ok:true, why:"The treaty’s first COP is scheduled for January 2027."},
+     {t:"June 19, 2023", why:"The treaty was adopted on that date, but it wasn’t in force yet."},
+     {t:"1994", why:"UNCLOS entered into force in 1994. The High Seas Treaty is much newer."},
+     {t:"It has not entered into force", why:"The treaty had enough ratifications in 2025 and entered into force in January 2026."}]},
    {id:"e4u17-q34", lesson:"e4u17-l4", level:3, q:"Suppose a minister says: “The plastics treaty failed because countries disagree about recycling technology.” Which description of the divisions is more accurate and neutral?", options:[
-     {t:"Some want limits on production; others, many of them producers, want a focus on waste", ok:true, why:"Right. Some countries want global limits on production and harmful chemicals. Others, many of them petrochemical producers, want the treaty to focus on waste management. Parties also disagree on decision rules and finance. Positions are attributed without taking sides."},
-     {t:"All countries want production caps but cannot agree on the date, so the talks are stuck on timing", why:"Production limits are themselves the central disagreement."},
-     {t:"The talks were canceled in 2024", why:"Talks continued after Busan and Geneva, with a new chair elected in 2026."},
-     {t:"Only NGOs oppose production limits", why:"The positions in the negotiations are those of governments."}]},
+     {t:"Some want limits on production; others, many of them producers, want a focus on waste", ok:true, why:"Some countries want global limits on production and harmful chemicals. Others, many of them petrochemical producers, want the treaty to focus on waste management. Parties also disagree on decision rules and finance. This description says who wants what without taking sides."},
+     {t:"All countries want production caps but cannot agree on the date, so the talks are stuck on timing", why:"Countries don’t agree on production limits at all, and this is their central disagreement."},
+     {t:"The talks were canceled in 2024", why:"Talks continued after Busan and Geneva, and a new chair was elected in 2026."},
+     {t:"Only NGOs oppose production limits", why:"In the negotiations, governments are the ones who disagree about production limits."}]},
    {id:"e4u17-q35", lesson:"e4u17-l4", level:2, q:"What does the WTO Agreement on Fisheries Subsidies, in force since September 2025, prohibit?", options:[
-     {t:"Subsidies for illegal fishing or for overfished stocks", ok:true, why:"Right: subsidies to illegal, unreported and unregulated fishing, to fishing overfished stocks and to fishing on the unregulated high seas are its core prohibitions."},
-     {t:"All fishing on the high seas", why:"It disciplines subsidies, not fishing itself."},
-     {t:"Fish imports from developing countries into rich markets", why:"It does not restrict trade in fish."},
-     {t:"Aquaculture", why:"Aquaculture is not its subject."}]},
+     {t:"Subsidies for illegal fishing or for overfished stocks", ok:true, why:"The agreement’s core prohibitions cover subsidies to illegal, unreported and unregulated fishing, to fishing overfished stocks and to fishing on the unregulated high seas."},
+     {t:"All fishing on the high seas", why:"The agreement limits subsidies. It doesn’t ban fishing itself."},
+     {t:"Fish imports from developing countries into rich markets", why:"The agreement doesn’t restrict trade in fish."},
+     {t:"Aquaculture", why:"The agreement isn’t about aquaculture."}]},
    {id:"e4u17-q36", lesson:"e4u17-l4", level:2, q:"Why is the Kunming-Montreal framework weaker legally than the Montreal Protocol?", options:[
-     {t:"It is a COP decision under the CBD, politically agreed but not a separate binding treaty with trade measures", ok:true, why:"Right: its targets rely on national plans and review."},
-     {t:"It was rejected by most countries", why:"It was adopted at COP15 in December 2022."},
-     {t:"It has no targets", why:"It has 23 targets for 2030."},
-     {t:"It covers only the oceans", why:"It covers land, freshwater and marine biodiversity."}]},
+     {t:"It is a COP decision under the CBD, politically agreed but not a separate binding treaty with trade measures", ok:true, why:"The framework has to rely on national plans and review to reach its targets."},
+     {t:"It was rejected by most countries", why:"Parties adopted the framework at COP15 in December 2022."},
+     {t:"It has no targets", why:"The framework has 23 targets for 2030."},
+     {t:"It covers only the oceans", why:"The framework covers biodiversity on land, in fresh water and in the sea."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u17-q37", lesson:"e4u17-l5", level:1, q:"What wording on fossil fuels did parties agree in the first global stocktake decision at COP28 (2023)?", options:[
-     {t:"Transitioning away from fossil fuels in energy systems", ok:true, why:"Right: “in a just, orderly and equitable manner”. It was the first COP decision to call for moving away from fossil fuels in general, not only coal."},
-     {t:"A full phase-out of all fossil fuels by 2040 at the latest", why:"No phase-out date was agreed."},
-     {t:"A ban on new oil exploration", why:"No such ban was agreed."},
-     {t:"Phasedown of unabated coal power only", why:"That was Glasgow’s wording in 2021."}]},
+     {t:"Transitioning away from fossil fuels in energy systems", ok:true, why:"The text adds “in a just, orderly and equitable manner”. It was the first COP decision to call for moving away from fossil fuels in general, not only coal."},
+     {t:"A full phase-out of all fossil fuels by 2040 at the latest", why:"The parties didn’t agree on a date for a phase-out."},
+     {t:"A ban on new oil exploration", why:"The parties didn’t agree on a ban like this."},
+     {t:"Phasedown of unabated coal power only", why:"The coal “phasedown” was the wording from Glasgow in 2021."}]},
    {id:"e4u17-q38", lesson:"e4u17-l5", level:2, q:"What are “stranded assets” in climate politics?", options:[
-     {t:"Fossil-fuel assets that lose value early because of climate policy", ok:true, why:"Right: reserves or infrastructure that lose value early because climate policy or market change prevents their profitable use. This is the risk Carney called a “tragedy of the horizon”."},
-     {t:"Aid money that never reaches the developing countries it was promised to", why:"That is a finance-delivery problem, not stranded assets."},
-     {t:"Ships stuck in ports during storms", why:"The term is financial, not literal."},
-     {t:"Carbon credits that cannot be sold", why:"Those may lose value, but the term usually refers to fossil assets."}]},
+     {t:"Fossil-fuel assets that lose value early because of climate policy", ok:true, why:"Reserves or infrastructure become stranded when climate policy or market change prevents their profitable use, so they lose value early. Carney called climate change itself a “tragedy of the horizon”."},
+     {t:"Aid money that never reaches the developing countries it was promised to", why:"Money that never arrives is a problem with delivering finance. Stranded assets are something else."},
+     {t:"Ships stuck in ports during storms", why:"“Stranded” isn’t meant literally here, because this is a financial term."},
+     {t:"Carbon credits that cannot be sold", why:"Carbon credits may lose value too, but the term usually refers to fossil assets."}]},
    {id:"e4u17-q39", lesson:"e4u17-l5", level:1, q:"Which country was the first to receive a Just Energy Transition Partnership, announced at COP26 in 2021?", options:[
-     {t:"South Africa", ok:true, why:"Right, with an initial package of 8.5 billion dollars."},
-     {t:"Indonesia", why:"Indonesia’s JETP was announced in 2022."},
+     {t:"South Africa", ok:true, why:"South Africa’s partnership came first, with an initial package of 8.5 billion dollars."},
+     {t:"Indonesia", why:"Indonesia’s JETP was announced a year later, in 2022."},
      {t:"Viet Nam", why:"Viet Nam’s JETP was announced in December 2022."},
      {t:"Senegal", why:"Senegal’s JETP was announced in 2023."}]},
    {id:"e4u17-q40", lesson:"e4u17-l5", level:2, q:"What happened to US participation in the JETPs in March 2025?", options:[
-     {t:"It withdrew from the partner groups; other partners said work would continue", ok:true, why:"Right: it withdrew from the partner groups for South Africa, Indonesia and Viet Nam. Germany and other partners said the work would continue, according to South African and German government statements."},
-     {t:"The United States doubled its pledges", why:"It withdrew its pledges."},
-     {t:"All JETPs were dissolved", why:"Other partners continued."},
-     {t:"The United States moved its pledges from South Africa to become the lead partner for Senegal", why:"No such change occurred."}]},
+     {t:"It withdrew from the partner groups; other partners said work would continue", ok:true, why:"The United States withdrew from the partner groups for South Africa, Indonesia and Viet Nam. According to South African and German government statements, Germany and other partners said the work would continue."},
+     {t:"The United States doubled its pledges", why:"The United States didn’t add any money. It withdrew its pledges."},
+     {t:"All JETPs were dissolved", why:"The JETPs weren’t dissolved, because the other partners continued."},
+     {t:"The United States moved its pledges from South Africa to become the lead partner for Senegal", why:"The United States didn’t move its pledges to Senegal."}]},
    {id:"e4u17-q41", lesson:"e4u17-l5", level:2, q:"What did the IEA’s *Global Critical Minerals Outlook 2026* report about refining?", options:[
-     {t:"The top refiner’s average share rose to 72 percent in 2025", ok:true, why:"Right: excluding rare earths, with China leading most minerals and Indonesia leading nickel. Concentration increased."},
-     {t:"Refining is now spread evenly worldwide", why:"The report found greater concentration."},
-     {t:"Indonesia now leads refining of all minerals, not just nickel", why:"Indonesia leads nickel; China leads most others."},
-     {t:"Export controls on minerals have disappeared since 2023", why:"The report found that mineral codes under Chinese export controls had tripled since 2023."}]},
+     {t:"The top refiner’s average share rose to 72 percent in 2025", ok:true, why:"The figure excludes rare earths. China leads for most minerals and Indonesia for nickel, and refining has become more concentrated."},
+     {t:"Refining is now spread evenly worldwide", why:"The report found that refining had become more concentrated."},
+     {t:"Indonesia now leads refining of all minerals, not just nickel", why:"Indonesia leads only in nickel. China leads in most other minerals."},
+     {t:"Export controls on minerals have disappeared since 2023", why:"The report found that the number of mineral codes under Chinese export controls had tripled since 2023."}]},
    {id:"e4u17-q42", lesson:"e4u17-l5", level:3, q:"An Indian trade official and an EU official debate CBAM. Which summary attributes their positions accurately?", options:[
-     {t:"The EU says CBAM stops carbon leakage; India calls it unilateral and against CBDR-RC", ok:true, why:"Right: each side’s stated case, without judging. The EU says pricing imports like domestic production prevents carbon leakage; India and others call it a unilateral measure inconsistent with CBDR-RC."},
-     {t:"Both sides agree CBAM is a tax on developing countries, but differ on how high it should be", why:"The EU rejects that description."},
-     {t:"India supports CBAM as a model for its own exports", why:"India has criticized CBAM."},
-     {t:"The EU says CBAM is temporary and will end in 2026, while India says it should be permanent", why:"Its definitive period began in 2026."}]},
+     {t:"The EU says CBAM stops carbon leakage; India calls it unilateral and against CBDR-RC", ok:true, why:"This summary gives each side’s stated case without judging. The EU says that pricing imports like domestic production prevents carbon leakage. India and others call CBAM a unilateral measure inconsistent with CBDR-RC."},
+     {t:"Both sides agree CBAM is a tax on developing countries, but differ on how high it should be", why:"The EU rejects this description of CBAM."},
+     {t:"India supports CBAM as a model for its own exports", why:"India has criticized CBAM, so it wouldn’t call it a model."},
+     {t:"The EU says CBAM is temporary and will end in 2026, while India says it should be permanent", why:"CBAM didn’t end in 2026. Its definitive period began that year."}]},
    {id:"e4u17-q43", lesson:"e4u17-l5", level:2, q:"In Putnam’s two-level game, why can a narrow domestic win-set be a bargaining asset?", options:[
-     {t:"It makes threats of rejection at home credible", ok:true, why:"Right: a negotiator can credibly say a concession would be rejected at home, pushing the other side to concede more. “My parliament will never accept that” can strengthen one’s hand, at the risk of no deal."},
-     {t:"It means the government can sign anything", why:"That would be a broad win-set, which weakens bargaining leverage."},
-     {t:"Domestic politics plays no role in Putnam’s model", why:"Domestic ratification is the second level of the game."},
+     {t:"It makes threats of rejection at home credible", ok:true, why:"The negotiator can say “My parliament will never accept that”, and the other side will believe it and may concede more. The risk is that there’s no deal at all."},
+     {t:"It means the government can sign anything", why:"A government that can sign anything has a broad win-set, and this weakens its bargaining leverage."},
+     {t:"Domestic politics plays no role in Putnam’s model", why:"Domestic politics is the second level of the game, because deals have to be ratified at home."},
      {t:"It guarantees agreement", why:"Narrow win-sets make agreement less likely."}]},
    {id:"e4u17-q44", lesson:"e4u17-l5", level:1, q:"Why are UNFCCC decisions taken by consensus?", options:[
-     {t:"Because its rules of procedure, including a voting rule, were never adopted", ok:true, why:"Right: parties never agreed the voting rule, so consensus is the practice."},
-     {t:"Because the UN Charter requires consensus for all treaties", why:"The Charter sets no such rule for COPs."},
-     {t:"Because the Paris Agreement bans voting", why:"Paris says nothing to that effect."},
-     {t:"Because the COP president decides alone", why:"The president facilitates, but decisions need consensus."}]},
+     {t:"Because its rules of procedure, including a voting rule, were never adopted", ok:true, why:"The parties never agreed on the voting rule, so they decide by consensus in practice."},
+     {t:"Because the UN Charter requires consensus for all treaties", why:"The UN Charter has no such rule for COPs."},
+     {t:"Because the Paris Agreement bans voting", why:"The Paris Agreement says nothing like this about voting."},
+     {t:"Because the COP president decides alone", why:"The COP president guides the talks, but decisions need consensus."}]},
    {id:"e4u17-q45", lesson:"e4u17-l5", level:3, q:"On November 12, 2026, a student writes about COP31. Which sentence is accurate and appropriately dated?", options:[
-     {t:"COP31 opened in Antalya on November 9, 2026; its outcomes are not yet known", ok:true, why:"Right: settled facts only, with the outcome left open. It is held under a Turkish presidency, with Australia leading the negotiations."},
-     {t:"COP31 agreed a fossil fuel phase-out on November 10, 2026, a day after opening", why:"No such outcome had been agreed; the conference was under way."},
-     {t:"COP31 is being held in Australia", why:"It is held in Antalya, Türkiye; Australia leads the negotiations."},
-     {t:"COP31 was canceled", why:"It opened on November 9, 2026."}]}
+     {t:"COP31 opened in Antalya on November 9, 2026; its outcomes are not yet known", ok:true, why:"The sentence sticks to settled facts and leaves the outcome open. The conference is held under a Turkish presidency, with Australia leading the negotiations."},
+     {t:"COP31 agreed a fossil fuel phase-out on November 10, 2026, a day after opening", why:"The conference was still going on, and no such outcome had been agreed."},
+     {t:"COP31 is being held in Australia", why:"COP31 is held in Antalya, Türkiye. Australia leads the negotiations."},
+     {t:"COP31 was canceled", why:"COP31 wasn’t canceled. It opened on November 9, 2026."}]}
   ]
 });

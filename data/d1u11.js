@@ -108,48 +108,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l1-x1", after:0, type:"mcq", q:"Which difference between a screen design and a printed design is the biggest reason to check a print file very carefully?", options:[
-      {t:"A printed mistake can’t be fixed without printing again", ok:true, why:"On a screen you can change the file at any time. On paper, every copy carries the mistake."},
-      {t:"Printed designs must always use serif typefaces for their body text", why:"Any typeface can be printed. Unit 5 explained how to choose one for the job."},
-      {t:"Paper can’t show photos", why:"Photos print well when the file is prepared for print."},
+      {t:"A printed mistake can’t be fixed without printing again", ok:true, why:"You can change a file on a screen at any time. On paper, every copy has the mistake in it."},
+      {t:"Printed designs must always use serif typefaces for their body text", why:"You can print any typeface. Unit 5 explained how to choose one for the job."},
+      {t:"Paper can’t show photos", why:"Paper shows photos well when the file is prepared for print."},
       {t:"Printers don’t accept files made on phones", why:"Many print shops accept a good PDF from any device."}
     ]},
     {id:"d1u11-l1-x2", after:2, type:"match", q:"Match each job to the printing method that usually suits it best.", pairs:[
-      ["5 copies of a club notice on plain paper","A home or office printer","A few plain copies don’t need a print shop."],
-      ["120 flyers on thick paper by tomorrow","A copy shop’s digital press","No plates or setup, so short runs are quick and affordable."],
-      ["20,000 brochures for a museum","An offset press","Setup is paid once, then each copy is cheap and even."]
+      ["5 copies of a club notice on plain paper","A home or office printer","You need only a few plain copies, so you don’t have to go to a print shop."],
+      ["120 flyers on thick paper by tomorrow","A copy shop’s digital press","A digital press needs no plates or setup, so a short run is quick and affordable."],
+      ["20,000 brochures for a museum","An offset press","You pay for the setup only once. After that, each copy is cheap and they all look the same."]
     ]},
     {id:"d1u11-l1-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><path class="d-ink" d="M40 12 V122 H326" stroke-width="2"/><path class="d-ink" d="M44 70 H322" stroke-width="3"/><text x="300" y="62" text-anchor="end">A</text><path class="d-soft" d="M46 18 L90 60 L130 84 L190 102 L260 112 L322 116" stroke-width="3" stroke-dasharray="7 4"/><text x="300" y="106" text-anchor="end">B</text><text class="s" x="326" y="142" text-anchor="end">More copies →</text><text class="s" x="46" y="14">Cost per copy</text></svg>', alt:"A graph of cost per copy against number of copies. Line A is flat. Line B starts high and falls, ending below line A.", q:"Which line shows offset printing?", options:[
-      {t:"A", why:"A flat cost per copy is the pattern of digital printing: almost no setup."},
-      {t:"B", ok:true, why:"Offset has a large setup cost (plates and a setup run), so the cost per copy falls as the run grows."}
+      {t:"A", why:"In this line, every copy costs about the same. Digital printing works like this because it needs almost no setup."},
+      {t:"B", ok:true, why:"Offset printing has a large setup cost (plates and a setup run), so each copy gets cheaper as you print more."}
     ]},
     {id:"d1u11-l1-x4", after:2, type:"mcq", q:"Why is offset printing expensive for a very short run?", options:[
-      {t:"The plates and setup cost the same however few copies you print", ok:true, why:"That fixed cost is shared by only a few copies, so each copy is expensive."},
-      {t:"Offset ink is made of gold", why:"Offset inks are ordinary printing inks."},
+      {t:"The plates and setup cost the same however few copies you print", ok:true, why:"Only a few copies share that fixed cost, so each one is expensive."},
+      {t:"Offset ink is made of gold", why:"Offset presses use ordinary printing inks."},
       {t:"Offset presses can only print one color", why:"Most offset presses print four or more colors."},
-      {t:"Offset presses print more slowly than a home or office printer does", why:"Once running, offset presses are very fast."}
+      {t:"Offset presses print more slowly than a home or office printer does", why:"Once they’re running, offset presses are very fast."}
     ]},
     {id:"d1u11-l1-x5", after:3, type:"mcq", q:"What is the most reliable way to check that a poster’s headline can be read from where people will stand?", options:[
-      {t:"Print part of it at real size, put it on a wall and step back", ok:true, why:"A test print shows the real size at the real distance."},
-      {t:"Zoom out on a phone until the whole poster fills the screen, then look at it", why:"A phone shows it much smaller than the real poster, at a different distance."},
-      {t:"Use a size of 72 points, which always works", why:"The right size depends on the poster, the distance and the reader."},
-      {t:"Ask the printer to choose the headline size", why:"Printers print your file; they don’t design its hierarchy."}
+      {t:"Print part of it at real size, put it on a wall and step back", ok:true, why:"On a test print, you see the headline at its real size and from the real distance."},
+      {t:"Zoom out on a phone until the whole poster fills the screen, then look at it", why:"On a phone, the poster is much smaller than in real life, and you look at it from a different distance."},
+      {t:"Use a size of 72 points, which always works", why:"No size works for every poster. It depends on the poster, the distance and the reader."},
+      {t:"Ask the printer to choose the headline size", why:"A printer prints the file you send. You have to design the hierarchy yourself."}
     ]},
     {id:"d1u11-l1-x6", after:6, type:"sort", q:"For a poster seen from three meters, sort each part: must it be readable from three meters, or can it be small?", buckets:["Readable from 3 m","Can be small"], items:[
-      {t:"The name of the event", b:0, why:"People need to know what it is before they come closer."},
-      {t:"The date", b:0, why:"With the name, the date is what makes people stop."},
-      {t:"The web address for details", b:1, why:"People who are interested come closer to read it."},
-      {t:"The list of sponsors", b:1, why:"Credit matters, but it is not why people stop."},
-      {t:"The rules for stall holders", b:1, why:"Details like this can go on a flyer or online."}
+      {t:"The name of the event", b:0, why:"People want to know what the event is before they come closer."},
+      {t:"The date", b:0, why:"When people see the name and the date together, they know whether to stop."},
+      {t:"The web address for details", b:1, why:"People who are interested will come closer to read the address."},
+      {t:"The list of sponsors", b:1, why:"Sponsors should get credit, but people don’t stop at a poster to read their names."},
+      {t:"The rules for stall holders", b:1, why:"You can put details like these on a flyer or online."}
     ]},
     {id:"d1u11-l1-x7", after:6, type:"mcq", q:"A flyer has a QR code for buying tickets. What else should it include?", options:[
-      {t:"The web address printed as text", ok:true, why:"Not everyone can or will scan a code, and a printed address still works if the code fails."},
-      {t:"A second, larger QR code", why:"Two codes don’t help people who can’t scan."},
-      {t:"Nothing else; QR codes always work", why:"Codes can fail when they are small, low in contrast or printed badly. Test them."},
-      {t:"A note asking people to email for the link", why:"A printed address is simpler for the reader."}
+      {t:"The web address printed as text", ok:true, why:"Some people can’t or don’t want to scan a code. A printed address also helps them if the code fails."},
+      {t:"A second, larger QR code", why:"People who can’t scan one code can’t scan a second one either."},
+      {t:"Nothing else; QR codes always work", why:"A code can fail when it’s small, low in contrast or printed badly, so test it."},
+      {t:"A note asking people to email for the link", why:"Readers would have to write an email and wait. A printed address is simpler for them."}
     ]},
     {id:"d1u11-l1-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 180"><rect class="d-panel" x="30" y="10" width="110" height="156" stroke-width="2"/><rect class="d-softf" x="40" y="22" width="90" height="8"/><rect class="d-softf" x="40" y="36" width="90" height="8"/><rect class="d-softf" x="40" y="50" width="90" height="8"/><rect class="d-softf" x="40" y="64" width="90" height="8"/><rect class="d-softf" x="40" y="78" width="90" height="8"/><rect class="d-softf" x="40" y="92" width="90" height="8"/><rect class="d-softf" x="40" y="106" width="90" height="8"/><rect class="d-softf" x="40" y="120" width="90" height="8"/><text x="85" y="160" text-anchor="middle">A</text><rect class="d-panel" x="200" y="10" width="110" height="156" stroke-width="2"/><rect class="d-inkf" x="210" y="22" width="90" height="26"/><rect class="d-sage" x="210" y="56" width="90" height="50" stroke-width="1.5"/><rect class="d-inkf" x="210" y="114" width="60" height="10"/><rect class="d-softf" x="210" y="132" width="70" height="5"/><rect class="d-softf" x="210" y="142" width="50" height="5"/><text x="255" y="160" text-anchor="middle">B</text></svg>', alt:"Two poster sketches. A has eight lines of text, all the same size. B has a large dark headline, a picture, a medium date line and two small lines of details.", q:"Which poster will work better on a lamppost, seen from a few steps away?", options:[
-      {t:"A", why:"With eight lines of the same size, it looks like gray stripes from a distance, and nothing leads."},
-      {t:"B", ok:true, why:"One large headline and a picture can be read from a distance; the details reward people who come closer."}
+      {t:"A", why:"All eight lines are the same size, so from a distance they look like gray stripes and nothing catches your eye first."},
+      {t:"B", ok:true, why:"You can read the large headline and see the picture from a distance. If you come closer, you find the details."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -242,42 +242,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l2-x1", after:1, type:"match", q:"Match each fold to its description.", pairs:[
-      ["Half fold","One fold in the middle, making four panels","It is the simplest fold, used for cards and simple programs."],
-      ["Letter fold","Two folds, with the panels rolling inward","One end panel tucks inside, so it is a little narrower."],
-      ["Z-fold","Two folds that zigzag","It opens in one move, like a map."],
-      ["Gatefold","Two side panels close over a wide middle","The two sides open like gates."]
+      ["Half fold","One fold in the middle, making four panels","A half fold is the simplest fold. It’s used for cards and simple programs."],
+      ["Letter fold","Two folds, with the panels rolling inward","One end panel of a letter fold tucks inside, so it has to be a little narrower."],
+      ["Z-fold","Two folds that zigzag","A Z-fold opens in one move, like a map."],
+      ["Gatefold","Two side panels close over a wide middle","The two side panels open like gates."]
     ]},
     {id:"d1u11-l2-x2", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="36" y="14" width="80" height="66" stroke-width="2"/><rect class="d-panel" x="120" y="14" width="100" height="66" stroke-width="2"/><rect class="d-panel" x="224" y="14" width="100" height="66" stroke-width="2"/><text x="76" y="48" text-anchor="middle">A</text><text class="s" x="76" y="68" text-anchor="middle">narrower</text><text x="170" y="54" text-anchor="middle">B</text><text x="274" y="54" text-anchor="middle">C</text><text class="s" x="170" y="102" text-anchor="middle">The outside of a letter-fold sheet, laid flat</text></svg>', alt:"The outside of a letter-fold sheet laid flat, with three panels labeled A (narrower than the others and marked “narrower”, on the left), B (middle) and C (right).", q:"This is the outside of a letter-fold brochure. The narrow panel A folds inside. Which panel is the **back** cover?", options:[
-      {t:"A", why:"A is the flap that folds inside; readers see it when they lift the front cover."},
-      {t:"B", ok:true, why:"The middle outside panel ends up on the back when the brochure is closed."},
-      {t:"C", why:"C is the front cover."}
+      {t:"A", why:"Panel A is the flap that folds inside. Readers see it when they lift the front cover."},
+      {t:"B", ok:true, why:"When you close the brochure, the middle outside panel ends up on the back."},
+      {t:"C", why:"Panel C is the front cover."}
     ]},
-    {id:"d1u11-l2-x3", after:5, type:"number", q:"Your content fills 13 pages. How many pages will the saddle-stitched (stapled) booklet have?", answer:16, tol:0, unit:"pages", why:"Stapled booklets come in multiples of four. The next multiple of four after 13 is 16, so plan three extra pages.", wrongs:[{v:14, tol:0, why:"Pages come in fours, not twos: each folded sheet adds four pages."}, {v:13, tol:0, why:"A folded sheet always gives four pages, so 13 can’t be made."}]},
-    {id:"d1u11-l2-x4", after:6, type:"number", q:"In an 8-page saddle-stitched booklet, which page is printed on the same side of the sheet as page 3?", answer:6, tol:0, unit:"", why:"The pages on one side of a sheet add up to the page count plus one: 3 + 6 = 9.", wrongs:[{v:2, tol:0, why:"2 and 3 face each other when you read, but they are on different sheets."}, {v:4, tol:0, why:"4 is on the other side of the same sheet, behind page 3."}]},
+    {id:"d1u11-l2-x3", after:5, type:"number", q:"Your content fills 13 pages. How many pages will the saddle-stitched (stapled) booklet have?", answer:16, tol:0, unit:"pages", why:"Stapled booklets have a multiple of four pages. After 13, the next multiple of four is 16, so plan three extra pages.", wrongs:[{v:14, tol:0, why:"You rounded up to a multiple of two. Each folded sheet adds four pages, so count in fours."}, {v:13, tol:0, why:"Every folded sheet gives you four pages, so you can’t make a booklet with 13."}]},
+    {id:"d1u11-l2-x4", after:6, type:"number", q:"In an 8-page saddle-stitched booklet, which page is printed on the same side of the sheet as page 3?", answer:6, tol:0, unit:"", why:"The two pages on one side of a sheet add up to the page count plus one: 3 + 6 = 9.", wrongs:[{v:2, tol:0, why:"Pages 2 and 3 face each other when you read, but they’re on different sheets."}, {v:4, tol:0, why:"Page 4 is on the other side of the same sheet, behind page 3."}]},
     {id:"d1u11-l2-x5", after:6, type:"mcq", q:"What is a printer spread?", options:[
-      {t:"Two pages that are printed side by side on one side of a sheet", ok:true, why:"They are next to each other on the sheet, which is often not the order a reader sees."},
-      {t:"Two pages that face each other when a reader opens the booklet", why:"That is a reader spread."},
-      {t:"The price list a print shop sends with its quote", why:"That is not a spread."},
-      {t:"The extra space a printer leaves between two copies on a big sheet", why:"That is not what a spread means."}
+      {t:"Two pages that are printed side by side on one side of a sheet", ok:true, why:"These pages are next to each other on the sheet, but a reader often sees them in a different order."},
+      {t:"Two pages that face each other when a reader opens the booklet", why:"Two pages that face each other in the open booklet are called a reader spread."},
+      {t:"The price list a print shop sends with its quote", why:"A price list is part of a quote, and it isn’t a spread."},
+      {t:"The extra space a printer leaves between two copies on a big sheet", why:"A spread is always about pages, not about the space between copies."}
     ]},
     {id:"d1u11-l2-x6", after:6, type:"mcq", q:"A stapled booklet has 48 pages on thick paper. After trimming, the inner pages are a little narrower than the outer ones. What is this called, and what helps?", options:[
-      {t:"Creep; keep words well away from the outer edges", ok:true, why:"The inner sheets stick out before trimming and lose more paper. Margins protect the text."},
-      {t:"Bleed; add more pictures to the inner pages", why:"Bleed is something else (lesson 5), and pictures don’t prevent creep."},
-      {t:"Imposition; send the pages in printer spreads yourself", why:"Imposition is the page order. Creep is a size effect that printers adjust for."},
-      {t:"Misregistration; ask for a slower press run", why:"Misregistration is about inks not lining up (lesson 4)."}
+      {t:"Creep; keep words well away from the outer edges", ok:true, why:"The inner sheets stick out before trimming, so they lose more paper. Wide margins protect the text."},
+      {t:"Bleed; add more pictures to the inner pages", why:"Bleed is something else (lesson 5), and more pictures wouldn’t make the pages the same width."},
+      {t:"Imposition; send the pages in printer spreads yourself", why:"Imposition is the order of the pages on the sheet. Here, the pages have different sizes, and printers adjust for that."},
+      {t:"Misregistration; ask for a slower press run", why:"Misregistration happens when the inks don’t line up (lesson 4)."}
     ]},
     {id:"d1u11-l2-x7", after:10, type:"order", q:"Put the steps for a folded brochure in a sensible order.", items:[
-      {t:"Choose the fold and the finished size with the printer", why:"Everything else depends on the fold and size."},
-      {t:"Get the printer’s template for that fold", why:"It has the exact panel widths."},
-      {t:"Make a paper dummy and number the panels", why:"The dummy shows the reading order."},
-      {t:"Design each panel on the template", why:"Now you know where each part goes."},
-      {t:"Print the design at home, fold it and check it", why:"It is a last check before you send the file."}
+      {t:"Choose the fold and the finished size with the printer", why:"You need to know the fold and the size before you can plan anything else."},
+      {t:"Get the printer’s template for that fold", why:"The template shows the exact width of every panel."},
+      {t:"Make a paper dummy and number the panels", why:"With a paper dummy, you can see in which order people will read the panels."},
+      {t:"Design each panel on the template", why:"The dummy showed you where each part goes, so you can design the panels now."},
+      {t:"Print the design at home, fold it and check it", why:"Do this last check before you send the file."}
     ]},
     {id:"d1u11-l2-x8", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="14" width="150" height="110" stroke-width="2"/><rect class="d-panel" x="170" y="14" width="150" height="110" stroke-width="2"/><path class="d-ink" d="M170 14 V124" stroke-width="1.5" stroke-dasharray="5 3"/><rect class="d-inkf" x="110" y="36" width="120" height="14"/><rect class="d-softf" x="190" y="66" width="110" height="6"/><rect class="d-softf" x="190" y="78" width="96" height="6"/><rect class="d-softf" x="36" y="66" width="110" height="6"/><rect class="d-softf" x="36" y="78" width="90" height="6"/><text class="s" x="170" y="144" text-anchor="middle">The dashed line is the fold</text></svg>', alt:"A two-page spread with a dashed fold line in the middle. A heavy headline bar runs across the fold from the left page to the right page. Lines of text are inside each page.", q:"What is the main problem with this spread for a stapled booklet?", options:[
-      {t:"The headline runs across the fold, into the binding", ok:true, why:"Words across a fold are hard to read, and unless this is the center spread, the two halves print on different sheets."},
-      {t:"The text lines are not justified", why:"Ragged lines are fine (Unit 6). The fold is the problem."},
-      {t:"There should be no text on a left page", why:"Left pages carry text in every book and magazine."},
-      {t:"The dashed fold line will be printed on every copy and spoil the spread", why:"The fold line is a guide; it isn’t printed."}
+      {t:"The headline runs across the fold, into the binding", ok:true, why:"Words that run across a fold are hard to read. Also, unless this is the center spread, the two halves are printed on different sheets."},
+      {t:"The text lines are not justified", why:"Lines with ragged ends are fine (Unit 6). Look at what happens at the fold."},
+      {t:"There should be no text on a left page", why:"Books and magazines have text on their left pages all the time."},
+      {t:"The dashed fold line will be printed on every copy and spoil the spread", why:"The fold line is only a guide, so it won’t be printed."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -373,40 +373,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u11-l3-x1", after:1, type:"number", q:"How many A5 sheets can be cut from one A3 sheet, with no waste?", answer:4, tol:0, unit:"sheets", why:"Each A size is half of the one before: one A3 sheet makes two A4 sheets, and four A5 sheets.", wrongs:[{v:2, tol:0, why:"That is the number of A4 sheets. Halve once more for A5."}, {v:8, tol:0, why:"That would be A6. A5 is two halvings from A3."}]},
+    {id:"d1u11-l3-x1", after:1, type:"number", q:"How many A5 sheets can be cut from one A3 sheet, with no waste?", answer:4, tol:0, unit:"sheets", why:"Each A size is half of the one before. You can cut one A3 sheet into two A4 sheets, or into four A5 sheets.", wrongs:[{v:2, tol:0, why:"You can cut two A4 sheets from an A3 sheet. Cut each of them in half once more to get A5."}, {v:8, tol:0, why:"You’d get eight sheets of A6. For A5, you cut the A3 sheet in half only twice."}]},
     {id:"d1u11-l3-x2", after:2, type:"match", q:"Match each US paper size to its measurements.", pairs:[
-      ["Letter","8.5 × 11 inches","It is the standard office size in the US and Canada."],
-      ["Legal","8.5 × 14 inches","As wide as Letter, but 3 inches taller."],
-      ["Tabloid","11 × 17 inches","It is two Letter sheets side by side, close to A3."]
+      ["Letter","8.5 × 11 inches","Letter is the standard office size in the US and Canada."],
+      ["Legal","8.5 × 14 inches","Legal is as wide as Letter, but it’s 3 inches taller."],
+      ["Tabloid","11 × 17 inches","Tabloid is as big as two Letter sheets side by side, and it’s close to A3."]
     ]},
     {id:"d1u11-l3-x3", after:1, type:"mcq", q:"Which envelope holds an A4 letter folded once in half?", options:[
-      {t:"C5", ok:true, why:"An A4 sheet folded once is A5, and C5 is the envelope for A5."},
-      {t:"C4", why:"C4 holds A4 flat, without folding. It works, but it is bigger than needed."},
-      {t:"C6", why:"C6 holds A6, or A4 folded twice."},
-      {t:"A5", why:"A sizes are for sheets; envelopes use C sizes so the sheet fits inside."}
+      {t:"C5", ok:true, why:"If you fold an A4 sheet once, it’s as big as A5, and a C5 envelope is made for A5."},
+      {t:"C4", why:"A C4 envelope holds A4 flat, without folding. The letter would fit, but the envelope is bigger than you need."},
+      {t:"C6", why:"A C6 envelope holds A6, or A4 folded twice."},
+      {t:"A5", why:"A sizes are for sheets of paper. Envelopes have C sizes, so that the sheet fits inside."}
     ]},
-    {id:"d1u11-l3-x4", after:5, type:"number", q:"Convert 100 lb **cover** to gsm. Use the factor 2.70.", answer:270, tol:2, unit:"gsm", why:"100 × 2.70 = 270 gsm: a stiff card.", wrongs:[{v:148, tol:2, why:"You used the factor for text paper (1.48). This paper is cover."}, {v:376, tol:2, why:"You used the factor for bond paper (3.76)."}]},
+    {id:"d1u11-l3-x4", after:5, type:"number", q:"Convert 100 lb **cover** to gsm. Use the factor 2.70.", answer:270, tol:2, unit:"gsm", why:"Multiply the pounds by the factor: 100 × 2.70 = 270 gsm. This paper is a stiff card.", wrongs:[{v:148, tol:2, why:"You used the factor for text paper (1.48), but this paper is cover."}, {v:376, tol:2, why:"You used the factor for bond paper (3.76)."}]},
     {id:"d1u11-l3-x5", after:5, type:"mcq", q:"Why can “80 lb text” and “80 lb cover” be such different papers?", options:[
-      {t:"Each type is weighed at a different basic sheet size", ok:true, why:"Text uses 25 × 38 inches, cover 20 × 26; the same pound number means different grammage."},
-      {t:"Cover paper is always coated and text paper is never coated", why:"Both can be coated or uncoated. The difference is the basic size used for weighing."},
-      {t:"One is weighed in pounds and the other in kilograms", why:"Both are pounds per 500 sheets."},
-      {t:"Text paper has ink on it already", why:"“Text” is a paper grade, not printed paper."}
+      {t:"Each type is weighed at a different basic sheet size", ok:true, why:"Text paper is weighed at 25 × 38 inches and cover paper at 20 × 26. The same number of pounds therefore means a different grammage."},
+      {t:"Cover paper is always coated and text paper is never coated", why:"Both types can be coated or uncoated. The difference is the basic size that’s used for weighing."},
+      {t:"One is weighed in pounds and the other in kilograms", why:"Both weights are in pounds per 500 sheets."},
+      {t:"Text paper has ink on it already", why:"“Text” is the name of a paper grade. There’s no ink on the paper yet."}
     ]},
     {id:"d1u11-l3-x6", after:8, type:"sort", q:"Coated or uncoated? Sort each job by the paper that usually suits it better.", buckets:["Coated","Uncoated"], items:[
-      {t:"A photo-heavy travel brochure", b:0, why:"Coating keeps ink on the surface, so photos look sharp and bright."},
-      {t:"A form people fill in with a pen", b:1, why:"Pens and pencils write well on uncoated paper and don’t smudge."},
-      {t:"A glossy product catalog", b:0, why:"Gloss coating gives the shine and color snap that catalogs want."},
-      {t:"A notepad with a printed header", b:1, why:"People write on notepads, so they must take ink easily."},
+      {t:"A photo-heavy travel brochure", b:0, why:"The coating keeps the ink on the surface, so photos look sharp and bright."},
+      {t:"A form people fill in with a pen", b:1, why:"You can write well on uncoated paper with a pen or pencil, and it doesn’t smudge."},
+      {t:"A glossy product catalog", b:0, why:"A gloss coating makes the paper shine and the colors stand out, which suits a catalog."},
+      {t:"A notepad with a printed header", b:1, why:"People write on notepads, so the paper has to take ink easily."},
       {t:"A coupon to be stamped by a cashier", b:1, why:"Stamp ink dries faster on uncoated paper."}
     ]},
     {id:"d1u11-l3-x7", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="20" y="14" width="130" height="96" stroke-width="2"/><path class="d-soft" d="M84 24 V100 M64 24 V100 M44 24 V100 M104 24 V100 M124 24 V100" stroke-width="1.5"/><path class="d-ink" d="M14 62 H156" stroke-width="2.5" stroke-dasharray="6 3"/><text x="85" y="132" text-anchor="middle">A</text><rect class="d-panel" x="190" y="14" width="130" height="96" stroke-width="2"/><path class="d-soft" d="M254 24 V100 M234 24 V100 M214 24 V100 M274 24 V100 M294 24 V100" stroke-width="1.5"/><path class="d-ink" d="M255 8 V116" stroke-width="2.5" stroke-dasharray="6 3"/><text x="255" y="132" text-anchor="middle">B</text></svg>', alt:"Two sheets with thin vertical lines showing fibers running up and down. In A, a dashed fold line runs across the sheet from left to right. In B, the dashed fold line runs up and down.", q:"The thin lines show the grain of a thick card. Which fold will be cleaner without scoring?", options:[
-      {t:"A", why:"A’s fold crosses the fibers, so thick card may crack along it."},
-      {t:"B", ok:true, why:"B’s fold runs along the grain, so the fibers bend instead of breaking."}
+      {t:"A", why:"The fold in A goes across the fibers, so thick card may crack along it."},
+      {t:"B", ok:true, why:"The fold in B runs along the grain, so the fibers bend and don’t break."}
     ]},
     {id:"d1u11-l3-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="100" y="10" width="140" height="130" stroke-width="2"/><rect class="d-inkf" x="114" y="24" width="96" height="14"/><rect class="d-softf" x="114" y="48" width="110" height="6"/><rect class="d-softf" x="114" y="60" width="90" height="6"/><rect class="d-soft" x="132" y="82" width="94" height="10" stroke-width="1" stroke-dasharray="2 2"/><rect class="d-soft" x="148" y="100" width="78" height="10" stroke-width="1" stroke-dasharray="2 2"/><rect class="d-soft" x="140" y="118" width="86" height="10" stroke-width="1" stroke-dasharray="2 2"/></svg>', alt:"A flyer with a dark headline and two lines of text. Below them, faint dotted shapes of text from the back side show through the paper.", cap:"Faint shapes from the back side show through.", q:"Kofi’s two-sided flyer is printed on 80 gsm paper. The back shows through as a gray shadow. What is the best change for the next print run?", options:[
-      {t:"Use heavier or more opaque paper, such as 130–170 gsm", ok:true, why:"Heavier, more opaque paper hides the back side."},
-      {t:"Print the back side in a lighter color so the shadow will be harder to see", why:"The back is still there; lighter ink only hides the problem partly and makes the back harder to read."},
-      {t:"Choose glossy paper of the same weight", why:"Coating helps a little, but weight and opacity matter more."},
+      {t:"Use heavier or more opaque paper, such as 130–170 gsm", ok:true, why:"Less light comes through heavier or more opaque paper, so you don’t see the back."},
+      {t:"Print the back side in a lighter color so the shadow will be harder to see", why:"The back would still show through a little, and the lighter print would be harder to read."},
+      {t:"Choose glossy paper of the same weight", why:"A coating helps a little, but the weight and the opacity of the paper matter more."},
       {t:"Make the text bigger", why:"Bigger text shows through even more."}
     ]}
    ],
@@ -511,52 +511,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l4-x1", after:1, type:"mcq", q:"How does a press print a light blue (a 20% tint) using only full-strength cyan ink?", options:[
-      {t:"It prints small cyan dots with paper between them", ok:true, why:"The eye blends the dots and the paper into a lighter color."},
-      {t:"It thins the ink with water before printing", why:"The ink isn’t thinned; the dots cover less of the paper."},
-      {t:"It prints the cyan at one fifth of the normal speed", why:"Speed doesn’t change the tint."},
-      {t:"It prints white ink on top of the cyan", why:"Standard presses don’t print white ink; the paper is the white."}
+      {t:"It prints small cyan dots with paper between them", ok:true, why:"Your eye blends the cyan dots with the white paper, so you see a lighter blue."},
+      {t:"It thins the ink with water before printing", why:"The ink isn’t thinned with water. In a light tint, it covers less of the paper."},
+      {t:"It prints the cyan at one fifth of the normal speed", why:"The press can run fast or slowly, and the tint stays the same."},
+      {t:"It prints white ink on top of the cyan", why:"Standard presses don’t print white ink. The white that you see is the paper."}
     ]},
     {id:"d1u11-l4-x2", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="30" y="10" width="110" height="100" stroke-width="1"/><circle class="d-lup" cx="48" cy="28" r="7" stroke-width="0"/><circle class="d-rose" cx="66" cy="32" r="7" stroke-width="0"/><circle class="d-gold" cx="84" cy="28" r="7" stroke-width="0"/><circle class="d-inkf" cx="102" cy="32" r="5"/><circle class="d-lup" cx="120" cy="28" r="7" stroke-width="0"/><circle class="d-rose" cx="48" cy="52" r="7" stroke-width="0"/><circle class="d-gold" cx="66" cy="56" r="7" stroke-width="0"/><circle class="d-lup" cx="84" cy="52" r="7" stroke-width="0"/><circle class="d-rose" cx="102" cy="56" r="7" stroke-width="0"/><circle class="d-gold" cx="120" cy="52" r="7" stroke-width="0"/><circle class="d-gold" cx="48" cy="78" r="7" stroke-width="0"/><circle class="d-lup" cx="66" cy="82" r="7" stroke-width="0"/><circle class="d-inkf" cx="84" cy="78" r="5"/><circle class="d-gold" cx="102" cy="82" r="7" stroke-width="0"/><circle class="d-lup" cx="120" cy="78" r="7" stroke-width="0"/><text x="85" y="130" text-anchor="middle">A</text><rect class="d-rose" x="200" y="10" width="110" height="100" stroke-width="0"/><text x="255" y="130" text-anchor="middle">B</text></svg>', alt:"Two magnified areas of print. A is made of small dots of several colors on white paper. B is one smooth, solid color with no dots.", q:"Under a magnifier, which area was most likely printed with a spot color?", options:[
-      {t:"A", why:"Dots of several inks are the pattern of CMYK process color."},
-      {t:"B", ok:true, why:"A spot ink is mixed in advance and printed as a solid layer, so it shows no dots."}
+      {t:"A", why:"Process color (CMYK) is made of dots in several inks, and you can see them under a magnifier."},
+      {t:"B", ok:true, why:"A spot ink is mixed before printing and goes on the paper as a solid layer, so you don’t see any dots."}
     ]},
     {id:"d1u11-l4-x3", after:4, type:"mcq", q:"In which job does a spot color make the most sense?", options:[
-      {t:"A bank’s signs, cards and letters, all in one exact red", ok:true, why:"A premixed ink matches exactly every time, on every job."},
-      {t:"A full-color photo book of a family vacation", why:"Photos need CMYK’s full range of colors."},
-      {t:"20 flyers for a meeting, printed by a copy shop by tomorrow morning", why:"Copy shops usually print CMYK only, and a short run can’t justify a special ink."},
-      {t:"A screen-only social media post", why:"Spot inks are for printing; screens use RGB."}
+      {t:"A bank’s signs, cards and letters, all in one exact red", ok:true, why:"A premixed ink has the same color on every job, so the bank’s red always matches."},
+      {t:"A full-color photo book of a family vacation", why:"Photos have many colors, so they need the full range that CMYK can print."},
+      {t:"20 flyers for a meeting, printed by a copy shop by tomorrow morning", why:"Copy shops usually print only in CMYK, and a special ink isn’t worth the cost for 20 flyers."},
+      {t:"A screen-only social media post", why:"Spot inks are for printing, and a post on a screen uses RGB."}
     ]},
     {id:"d1u11-l4-x4", after:4, type:"mcq", q:"Ama chooses a Pantone green for a logo by looking at it on her laptop. What is the risk?", options:[
-      {t:"The screen can’t show the real ink, so the print may look different", ok:true, why:"Screens and inks make color differently. Choose from a printed guide, on the right paper."},
+      {t:"The screen can’t show the real ink, so the print may look different", ok:true, why:"A screen and an ink make color in different ways. Ama should choose from a printed guide, on the right paper."},
       {t:"Pantone colors can only be used on screens, never in print", why:"Pantone inks are made for printing."},
-      {t:"Laptops show every Pantone color more accurately than a printed guide", why:"A screen can only show an approximation of an ink."},
-      {t:"There is no risk if the laptop is new", why:"Even a new screen makes color with light, not ink."}
+      {t:"Laptops show every Pantone color more accurately than a printed guide", why:"A screen can only come close to the color of an ink."},
+      {t:"There is no risk if the laptop is new", why:"Even a new screen makes color with light, and a printer uses ink."}
     ]},
     {id:"d1u11-l4-x5", after:5, type:"sort", q:"Sort each part of a design: plain black (100K only) or rich black?", buckets:["Plain black (100K)","Rich black"], items:[
-      {t:"9-point body text", b:0, why:"Small text must be one ink, so misregistration can’t blur it."},
-      {t:"A barcode", b:0, why:"Barcodes need sharp edges to scan."},
-      {t:"Thin lines in a map", b:0, why:"Thin lines in four inks may show colored edges."},
-      {t:"A full-page black background", b:1, why:"Large areas in 100K look gray; rich black looks deep."},
-      {t:"A large black band behind a photo", b:1, why:"It is a big area, where a small shift of inks doesn’t show."}
+      {t:"9-point body text", b:0, why:"Small text should use only one ink. Then misregistration can’t blur it."},
+      {t:"A barcode", b:0, why:"A scanner can read a barcode only if its edges are sharp."},
+      {t:"Thin lines in a map", b:0, why:"If you print thin lines in four inks, you may see colored edges."},
+      {t:"A full-page black background", b:1, why:"A large area in 100K looks gray, and rich black gives you a deep black."},
+      {t:"A large black band behind a photo", b:1, why:"The band is large, so nobody notices if the inks shift a little."}
     ]},
-    {id:"d1u11-l4-x6", after:6, type:"number", q:"What is the total ink of C60 M40 Y40 K100?", answer:240, tol:0, unit:"%", why:"60 + 40 + 40 + 100 = 240%.", wrongs:[{v:140, tol:0, why:"You left out the black: add all four inks."}, {v:100, tol:0, why:"Add all four percentages, not only the black."}]},
+    {id:"d1u11-l4-x6", after:6, type:"number", q:"What is the total ink of C60 M40 Y40 K100?", answer:240, tol:0, unit:"%", why:"Add all four inks: 60 + 40 + 40 + 100 = 240%.", wrongs:[{v:140, tol:0, why:"You left out the black. Add all four inks."}, {v:100, tol:0, why:"You counted only the black. Add the percentages of all four inks."}]},
     {id:"d1u11-l4-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 90"><rect class="d-panel" x="20" y="10" width="300" height="70" stroke-width="1"/><text x="42" y="52" class="s">Open 9–5 daily</text><text x="40" y="50" font-weight="bold">Open 9–5 daily</text><text x="170" y="52" class="s">Tel. 555 0137</text><text x="168" y="50" font-weight="bold">Tel. 555 0137</text></svg>', alt:"Two short lines of small text, each with a slightly shifted lighter copy behind it, so the edges look doubled and blurry.", q:"A printed flyer’s small text has blurry, colored edges, like this. What is the most likely cause?", options:[
-      {t:"Rich black text whose four inks didn’t line up", ok:true, why:"That is misregistration. Small text should be plain black, one ink."},
-      {t:"The paper was too heavy", why:"Paper weight doesn’t create colored edges."},
-      {t:"The typeface was a serif", why:"Any typeface blurs if its inks don’t line up."},
-      {t:"The file was saved as a PDF instead of a picture file", why:"PDF is the normal format for print; the color of the text is the problem."}
+      {t:"Rich black text whose four inks didn’t line up", ok:true, why:"When the inks don’t line up, it’s called misregistration. Small text should be plain black, which uses only one ink."},
+      {t:"The paper was too heavy", why:"Heavy paper doesn’t give text colored edges."},
+      {t:"The typeface was a serif", why:"Any typeface looks blurry if its inks don’t line up."},
+      {t:"The file was saved as a PDF instead of a picture file", why:"PDF is the normal format for print. Here, the problem is the color of the text."}
     ]},
     {id:"d1u11-l4-x8", after:6, type:"mcq", q:"A printer’s total ink limit is 300%. Which color is over the limit?", options:[
-      {t:"C80 M70 Y70 K100", ok:true, why:"80 + 70 + 70 + 100 = 320%, which is 20% over the limit."},
-      {t:"C60 M40 Y40 K100", why:"That adds up to 240%."},
-      {t:"C0 M0 Y0 K100", why:"That is plain black: 100%."},
-      {t:"C50 M90 Y90 K20", why:"That adds up to 250%."}
+      {t:"C80 M70 Y70 K100", ok:true, why:"Add the four inks: 80 + 70 + 70 + 100 = 320%. The limit is 300%, so this color is 20% over it."},
+      {t:"C60 M40 Y40 K100", why:"These four inks add up to 240%."},
+      {t:"C0 M0 Y0 K100", why:"This color is plain black, with only 100% ink."},
+      {t:"C50 M90 Y90 K20", why:"These four inks add up to 250%."}
     ]},
     {id:"d1u11-l4-x9", after:4, type:"mcq", q:"A copy shop prints a flyer with a Pantone orange on its CMYK digital press. What usually happens?", options:[
-      {t:"It imitates the orange with CMYK: close, but maybe not exact", ok:true, why:"Most digital presses have only CMYK toner, so a spot color is simulated."},
-      {t:"The press mixes the exact Pantone ink automatically before printing", why:"Most copy-shop presses can’t load special inks."},
-      {t:"The orange prints in black", why:"The press uses its closest CMYK mix."},
-      {t:"The press refuses to print the file", why:"Most presses convert spot colors without asking."}
+      {t:"It imitates the orange with CMYK: close, but maybe not exact", ok:true, why:"Most digital presses have only CMYK toner, so they can only imitate a spot color."},
+      {t:"The press mixes the exact Pantone ink automatically before printing", why:"Most copy shops have presses that can’t load special inks."},
+      {t:"The orange prints in black", why:"The press uses the CMYK mix that’s closest to the orange."},
+      {t:"The press refuses to print the file", why:"Most presses convert spot colors to CMYK without asking you."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -645,45 +645,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l5-x1", after:1, type:"mcq", q:"What is bleed?", options:[
-      {t:"Color or pictures printed past the trim, then cut off", ok:true, why:"It makes sure the cut always falls inside the color."},
-      {t:"Ink that spreads into the paper and blurs the text", why:"That is ink spread, not bleed in this sense."},
-      {t:"The white margin around a page where nothing is printed", why:"That is a margin. Bleed is outside the trim line, not inside it."},
-      {t:"A mistake where colors print on the wrong page", why:"Bleed is planned on purpose."}
+      {t:"Color or pictures printed past the trim, then cut off", ok:true, why:"With bleed, the cut always falls inside the color, even if it’s a little off."},
+      {t:"Ink that spreads into the paper and blurs the text", why:"When ink spreads into the paper, it’s called ink spread. “Bleed” means something else in print design."},
+      {t:"The white margin around a page where nothing is printed", why:"A white area around the page is a margin. Bleed is outside the trim line, not inside it."},
+      {t:"A mistake where colors print on the wrong page", why:"Bleed isn’t a mistake. Designers plan it on purpose."}
     ]},
-    {id:"d1u11-l5-x2", after:1, type:"number", q:"An A4 poster (210 × 297 mm) needs 3 mm bleed. How wide is the document with bleed, in millimeters?", answer:216, tol:0, unit:"mm", why:"210 + 3 + 3 = 216 mm: the bleed goes on both sides.", wrongs:[{v:213, tol:0, why:"You added the bleed on one side only. Add it on both sides."}, {v:204, tol:0, why:"Bleed makes the document bigger, not smaller."}]},
-    {id:"d1u11-l5-x3", after:1, type:"number", q:"A US Letter flyer (8.5 × 11 inches) needs 0.125 inch bleed. How tall is the document with bleed, in inches?", answer:11.25, tol:0.01, unit:"inches", why:"11 + 0.125 + 0.125 = 11.25 inches.", wrongs:[{v:11.125, tol:0.01, why:"Add the bleed at the top and at the bottom."}, {v:8.75, tol:0.01, why:"That is the width with bleed. The question asks for the height."}]},
+    {id:"d1u11-l5-x2", after:1, type:"number", q:"An A4 poster (210 × 297 mm) needs 3 mm bleed. How wide is the document with bleed, in millimeters?", answer:216, tol:0, unit:"mm", why:"The bleed goes on both sides, so add it twice: 210 + 3 + 3 = 216 mm.", wrongs:[{v:213, tol:0, why:"You added the bleed on one side only. Add it on both sides."}, {v:204, tol:0, why:"You subtracted the bleed. It makes the document bigger, so add it."}]},
+    {id:"d1u11-l5-x3", after:1, type:"number", q:"A US Letter flyer (8.5 × 11 inches) needs 0.125 inch bleed. How tall is the document with bleed, in inches?", answer:11.25, tol:0.01, unit:"inches", why:"The bleed goes at the top and at the bottom, so add it twice: 11 + 0.125 + 0.125 = 11.25 inches.", wrongs:[{v:11.125, tol:0.01, why:"You added the bleed only once. Add it at the top and at the bottom."}, {v:8.75, tol:0.01, why:"You worked out the width with bleed. The question asks for the height."}]},
     {id:"d1u11-l5-x4", after:2, type:"spot", q:"A designer describes her flyer file. Tap the parts that are problems for print.", ask:"are problems for print", parts:[
-      {t:"Background stops at the trim line", flag:true, why:"It should run 3 mm into the bleed, or a white line may show after cutting."},
+      {t:"Background stops at the trim line", flag:true, why:"The background should run 3 mm into the bleed. If it doesn’t, you may see a white line after cutting."},
       " · ",
-      {t:"Photo runs 3 mm past the trim", flag:false, why:"That is correct bleed."},
+      {t:"Photo runs 3 mm past the trim", flag:false, why:"The photo goes far enough past the trim, so its bleed is correct."},
       " · ",
-      {t:"Phone number 2 mm from the edge", flag:true, why:"That is outside the safe area; it may be cut or look cramped."},
+      {t:"Phone number 2 mm from the edge", flag:true, why:"The phone number is outside the safe area, so it may be cut off or look cramped."},
       " · ",
-      {t:"Headline 15 mm from the top", flag:false, why:"It is well inside the safe area."},
+      {t:"Headline 15 mm from the top", flag:false, why:"The headline is well inside the safe area."},
       " · ",
-      {t:"Crop marks drawn by hand on the page", flag:true, why:"The layout app adds crop marks outside the bleed when it exports the PDF."},
+      {t:"Crop marks drawn by hand on the page", flag:true, why:"The layout app adds the crop marks outside the bleed when it exports the PDF, so she shouldn’t draw them."},
       " · ",
-      {t:"Document size A5 plus 3 mm on each side", flag:false, why:"That is the right size for an A5 flyer with 3 mm bleed."}
+      {t:"Document size A5 plus 3 mm on each side", flag:false, why:"An A5 flyer with 3 mm bleed needs a document of this size."}
     ]},
     {id:"d1u11-l5-x5", after:2, type:"order", q:"Put these lines in order, from the outside of the printed sheet to the inside of the page.", items:[
-      {t:"The outer edge of the bleed", why:"The design stops here; everything beyond is plain paper (and crop marks)."},
-      {t:"The trim line", why:"The paper is cut here."},
-      {t:"The safe area line", why:"Words and important parts stay inside this line."},
-      {t:"The margins where the layout starts", why:"Unit 7’s margins are inside the safe area and give the page room."}
+      {t:"The outer edge of the bleed", why:"The design ends here. Beyond this line, there’s only plain paper (and crop marks)."},
+      {t:"The trim line", why:"The print shop cuts the paper here."},
+      {t:"The safe area line", why:"Keep words and other important parts inside this line."},
+      {t:"The margins where the layout starts", why:"The margins from Unit 7 are inside the safe area, and they give the page room."}
     ]},
     {id:"d1u11-l5-x6", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="20" y="10" width="130" height="130" stroke-width="2"/><rect class="d-sage" x="32" y="22" width="106" height="106" stroke-width="1.5" stroke-dasharray="4 3"/><rect class="d-inkf" x="44" y="40" width="80" height="12"/><rect class="d-softf" x="44" y="62" width="70" height="6"/><text x="85" y="162" text-anchor="middle">A</text><rect class="d-panel" x="190" y="10" width="130" height="130" stroke-width="2"/><rect class="d-sage" x="202" y="22" width="106" height="106" stroke-width="1.5" stroke-dasharray="4 3"/><rect class="d-inkf" x="194" y="14" width="80" height="12"/><rect class="d-softf" x="200" y="130" width="90" height="6"/><text x="255" y="162" text-anchor="middle">B</text></svg>', alt:"Two square cards with a green dashed safe area. In A, the heading and a line of text are inside the safe area. In B, the heading touches the top-left corner outside the safe area, and a text line is at the bottom edge outside it.", q:"The green dashed box is the safe area. Which card is set up safely?", options:[
-      {t:"A", ok:true, why:"All text is inside the safe area, so a small shift in the cut can’t touch it."},
-      {t:"B", why:"The heading and the bottom line are outside the safe area; they may be cut."}
+      {t:"A", ok:true, why:"All the text is inside the safe area, so it won’t be cut off if the cut shifts a little."},
+      {t:"B", why:"The heading and the bottom line are outside the safe area, so they may be cut off."}
     ]},
     {id:"d1u11-l5-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 160"><rect class="d-panel" x="20" y="10" width="120" height="120" stroke-width="2"/><rect class="d-sage" x="34" y="24" width="92" height="60" stroke-width="1.5"/><rect class="d-inkf" x="34" y="94" width="70" height="8"/><rect class="d-softf" x="34" y="108" width="80" height="5"/><text x="80" y="152" text-anchor="middle">A</text><rect class="d-panel" x="200" y="10" width="120" height="120" stroke-width="2"/><rect class="d-sage" x="200" y="10" width="120" height="76" stroke-width="0"/><rect class="d-inkf" x="214" y="94" width="70" height="8"/><rect class="d-softf" x="214" y="108" width="80" height="5"/><text x="260" y="152" text-anchor="middle">B</text></svg>', alt:"Two square flyer designs. In A, a photo is placed inside the page with white paper all around it. In B, the photo fills the top of the page right up to the top, left and right edges.", q:"Which design needs bleed?", options:[
-      {t:"A", why:"The photo has white paper around it, so a small shift in the cut doesn’t show."},
-      {t:"B", ok:true, why:"The photo touches three edges, so it must run 3 mm past them into the bleed."}
+      {t:"A", why:"The photo has white paper all around it, so nobody sees it if the cut shifts a little."},
+      {t:"B", ok:true, why:"The photo touches three edges, so it has to run 3 mm past them into the bleed."}
     ]},
     {id:"d1u11-l5-x8", after:5, type:"mcq", q:"Tomás will print 30 flyers on his office printer, which can’t print to the edge of the paper. What is the best design choice?", options:[
-      {t:"A design with a white border, and no color to the edges", ok:true, why:"The printer’s own margin becomes part of the design, and no bleed or cutting is needed."},
-      {t:"A full-color background with 3 mm bleed, printed and cut by hand at home", why:"This is possible, but cutting 30 copies by hand is slow and uneven; a white border is simpler."},
-      {t:"A full-color background without bleed, hoping the printer manages it", why:"The printer will leave white edges anyway."},
-      {t:"Text right up to the edges to use all the paper", why:"The printer can’t print there, so text would be cut off."}
+      {t:"A design with a white border, and no color to the edges", ok:true, why:"The printer can’t print at the edges, so a white border fits the design. Tomás doesn’t need any bleed or cutting."},
+      {t:"A full-color background with 3 mm bleed, printed and cut by hand at home", why:"Tomás could do this, but it’s slow to cut 30 copies by hand, and they won’t all be even. A white border is simpler."},
+      {t:"A full-color background without bleed, hoping the printer manages it", why:"The printer will still leave white edges."},
+      {t:"Text right up to the edges to use all the paper", why:"The printer can’t print at the edges, so some of the text would be cut off."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -779,53 +779,53 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u11-l6-x1", after:1, type:"number", q:"A photo is 3600 pixels wide. It is printed 12 inches wide. What is its effective resolution?", answer:300, tol:0, unit:"ppi", why:"3600 ÷ 12 = 300 ppi.", wrongs:[{v:43200, tol:0, why:"You multiplied. Divide the pixels by the printed width."}, {v:150, tol:0, why:"That would be at 24 inches wide."}]},
+    {id:"d1u11-l6-x1", after:1, type:"number", q:"A photo is 3600 pixels wide. It is printed 12 inches wide. What is its effective resolution?", answer:300, tol:0, unit:"ppi", why:"Divide the pixels by the printed width: 3600 ÷ 12 = 300 ppi.", wrongs:[{v:43200, tol:0, why:"You multiplied 3600 by 12. Divide the pixels by the printed width."}, {v:150, tol:0, why:"The photo would have 150 ppi if you printed it 24 inches wide. Here, it’s only 12 inches wide."}]},
     {id:"d1u11-l6-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-sage" x="20" y="50" width="70" height="52" stroke-width="2"/><text x="55" y="124" text-anchor="middle">100%</text><text class="s" x="55" y="140" text-anchor="middle">300 ppi</text><rect class="d-sage" x="150" y="10" width="140" height="104" stroke-width="2"/><text x="220" y="136" text-anchor="middle">200%</text><text class="s" x="220" y="152" text-anchor="middle">? ppi</text></svg>', alt:"A photo at 100% size, labeled 300 ppi, and the same photo at 200%, twice as wide and tall, labeled question mark ppi.", q:"In a layout, Nadia scales a 300 ppi photo up to 200% of its size. What is its effective resolution now?", options:[
-      {t:"150 ppi", ok:true, why:"Twice the width spreads the same pixels twice as far: 300 ÷ 2 = 150."},
-      {t:"600 ppi", why:"Making it bigger lowers the resolution, it doesn’t raise it."},
-      {t:"300 ppi", why:"The file is unchanged, but its pixels now cover twice the width."},
-      {t:"75 ppi", why:"Scaling the width by 2 halves the ppi; it doesn’t quarter it."}
+      {t:"150 ppi", ok:true, why:"The photo is twice as wide now, so the same pixels are spread twice as far: 300 ÷ 2 = 150."},
+      {t:"600 ppi", why:"When you make a photo bigger, its resolution goes down, not up."},
+      {t:"300 ppi", why:"The file hasn’t changed, but its pixels now have to cover twice the width."},
+      {t:"75 ppi", why:"You divided by 4. The width is only 2 times bigger, so divide by 2."}
     ]},
     {id:"d1u11-l6-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="10" width="140" height="110" stroke-width="2"/><rect class="d-gold" x="50" y="40" width="80" height="50" stroke-width="2"/><text x="90" y="70" text-anchor="middle">LOGO</text><text x="90" y="142" text-anchor="middle">A</text><rect class="d-panel" x="180" y="10" width="140" height="110" stroke-width="2"/><rect class="d-gold" x="210" y="40" width="80" height="50" stroke-width="2"/><path class="d-ink" d="M220 52 h8 v8 h8 v8 h8 v8 h8 v8 h8 v-8 h8" stroke-width="2"/><text x="250" y="142" text-anchor="middle">B</text></svg>', alt:"Two logo files shown large. A has smooth edges and the word LOGO. B has a jagged, stair-stepped edge.", q:"Two files of the same logo are enlarged for a poster. Which one is most likely a vector file?", options:[
-      {t:"A", ok:true, why:"Smooth edges at any size are the sign of a vector file."},
-      {t:"B", why:"Stair-stepped edges show pixels: a raster file enlarged too far."}
+      {t:"A", ok:true, why:"A vector file has smooth edges at any size."},
+      {t:"B", why:"The edges look like stairs because you can see the pixels. This raster file was enlarged too far."}
     ]},
     {id:"d1u11-l6-x4", after:5, type:"match", q:"Match each problem to the preflight check that would catch it.", pairs:[
-      ["A heading prints in a different typeface","Fonts","A missing font was replaced when the PDF was made."],
-      ["A photo prints blurry","Images","Its effective resolution was too low, or its link was broken."],
-      ["Small text has colored edges","Color","It was in rich black instead of plain black."],
-      ["A thin line disappears","Lines and small text","It was a hairline, thinner than the printer can print."]
+      ["A heading prints in a different typeface","Fonts","One font was missing, so another one took its place when the PDF was made."],
+      ["A photo prints blurry","Images","The photo’s effective resolution was too low, or the link to it was broken."],
+      ["Small text has colored edges","Color","The text was in rich black when it should have been in plain black."],
+      ["A thin line disappears","Lines and small text","The line was a hairline, so it was thinner than the printer can print."]
     ]},
     {id:"d1u11-l6-x5", after:5, type:"mcq", q:"Jun moves the photos of a brochure into a new folder after placing them in Scribus. What will preflight most likely show?", options:[
-      {t:"Missing image links", ok:true, why:"The layout links to each image file; moving them breaks the links."},
-      {t:"Missing fonts", why:"Moving photos doesn’t affect fonts."},
-      {t:"Too much total ink", why:"Ink is about colors, not where files are saved."},
-      {t:"A page size that is wrong for the job", why:"The page size doesn’t change when images move."}
+      {t:"Missing image links", ok:true, why:"The layout only links to each image file. When Jun moves the files, the links break."},
+      {t:"Missing fonts", why:"Jun moved only the photos, so the fonts are still where they were."},
+      {t:"Too much total ink", why:"The amount of ink depends on the colors, not on where the files are saved."},
+      {t:"A page size that is wrong for the job", why:"The page size stays the same when Jun moves the images."}
     ]},
     {id:"d1u11-l6-x6", after:5, type:"mcq", q:"Which line weight is safest for a thin rule on a printed menu?", options:[
-      {t:"0.5 pt", ok:true, why:"It is above the common minimum of 0.25 pt, so it prints as a solid line."},
-      {t:"0.1 pt", why:"That is a hairline; it may print broken or not at all."},
-      {t:"0.05 pt", why:"That is far too thin to print."},
-      {t:"Whatever the app calls “hairline”", why:"A “hairline” setting can print almost invisibly on a high-resolution press."}
+      {t:"0.5 pt", ok:true, why:"The common minimum is 0.25 pt. This line is thicker, so it prints as a solid line."},
+      {t:"0.1 pt", why:"A line this thin is a hairline. It may have gaps, or it may not print at all."},
+      {t:"0.05 pt", why:"A 0.05 pt line is far too thin to print."},
+      {t:"Whatever the app calls “hairline”", why:"On a high-resolution press, a “hairline” can be so thin that you can hardly see it."}
     ]},
     {id:"d1u11-l6-x7", after:6, type:"spot", q:"Tap the details on this flyer proof that need checking before printing. (In the year of this event, June 13 is a Saturday.)", ask:"need checking", parts:[
-      {t:"Sunday, June 13", flag:true, why:"June 13 is a Saturday that year, so the day or the date is wrong."},
+      {t:"Sunday, June 13", flag:true, why:"June 13 is a Saturday that year, so either the day or the date is wrong."},
       " · ",
-      {t:"10 a.m.–1 p.m.", flag:false, why:"It is a clear time range."},
+      {t:"10 a.m.–1 p.m.", flag:false, why:"Readers can see clearly when the event starts and ends."},
       " · ",
-      {t:"Hillside Libary", flag:true, why:"“Library” is misspelled."},
+      {t:"Hillside Libary", flag:true, why:"“Library” is misspelled: the first “r” is missing."},
       " · ",
-      {t:"Free entry", flag:false, why:"It is clear and short."},
+      {t:"Free entry", flag:false, why:"The words are clear, short and spelled correctly."},
       " · ",
-      {t:"Tickets $5.0", flag:true, why:"It is a price with a missing zero, and it contradicts “Free entry”."},
+      {t:"Tickets $5.0", flag:true, why:"The price needs another zero, and the flyer also says “Free entry”."},
       " · ",
-      {t:"hillsidelibrary.example", flag:false, why:"It is a web address to test with a phone, but nothing looks wrong."}
+      {t:"hillsidelibrary.example", flag:false, why:"Test the web address with a phone, but it doesn’t look wrong."}
     ]},
     {id:"d1u11-l6-x8", after:6, type:"mcq", q:"Which mistake can preflight software NOT find?", options:[
-      {t:"The wrong date for the event", ok:true, why:"Software checks the file, not the facts. People must check every word and number."},
-      {t:"A font that is missing from the PDF", why:"Preflight checks fonts."},
-      {t:"An image with a low effective resolution", why:"Preflight checks image resolution."},
-      {t:"A page that is the wrong size for the job", why:"Preflight checks page size against the job settings."}
+      {t:"The wrong date for the event", ok:true, why:"Software checks the file, but it doesn’t know when the event is. People must check every word and number."},
+      {t:"A font that is missing from the PDF", why:"Preflight software does check the fonts."},
+      {t:"An image with a low effective resolution", why:"Preflight software does check the resolution of images."},
+      {t:"A page that is the wrong size for the job", why:"Preflight software compares the page size with the job settings."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -935,53 +935,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l7-x1", after:0, type:"mcq", q:"Which of these belongs in a print-ready PDF?", options:[
-      {t:"The fonts, embedded in the file", ok:true, why:"Embedded fonts can’t be replaced by the printer’s computer."},
-      {t:"Images shrunk to make the file small enough for email", why:"Print needs images at full resolution."},
-      {t:"Comments and notes to the printer on the pages", why:"Notes go in your message; PDF/X doesn’t allow comments on the printed area."},
-      {t:"A link to download the fonts separately", why:"Fonts should be inside the PDF."}
+      {t:"The fonts, embedded in the file", ok:true, why:"When the fonts are embedded, the printer’s computer can’t replace them with others."},
+      {t:"Images shrunk to make the file small enough for email", why:"Images need their full resolution for print, so don’t shrink them."},
+      {t:"Comments and notes to the printer on the pages", why:"Write your notes in your message to the printer. PDF/X doesn’t allow comments on the printed area."},
+      {t:"A link to download the fonts separately", why:"The fonts should already be inside the PDF, so the printer doesn’t have to download them."}
     ]},
     {id:"d1u11-l7-x2", after:1, type:"sort", q:"Which PDF/X version allows each of these?", buckets:["Only PDF/X-4","Both PDF/X-1a and PDF/X-4"], items:[
-      {t:"Screen (RGB) colors with a profile", b:0, why:"PDF/X-1a allows only CMYK and spot colors."},
-      {t:"Live transparency, such as a soft shadow", b:0, why:"PDF/X-1a needs transparency flattened."},
-      {t:"Layers", b:0, why:"Layers came with PDF/X-4."},
-      {t:"Spot colors", b:1, why:"Both allow spot colors."},
-      {t:"Embedded fonts", b:1, why:"Both require every font to be embedded."}
+      {t:"Screen (RGB) colors with a profile", b:0, why:"PDF/X-1a allows only CMYK and spot colors, so RGB colors need PDF/X-4."},
+      {t:"Live transparency, such as a soft shadow", b:0, why:"PDF/X-1a allows a soft shadow only if its transparency has been flattened."},
+      {t:"Layers", b:0, why:"Layers came with PDF/X-4, and PDF/X-1a doesn’t allow them."},
+      {t:"Spot colors", b:1, why:"You can use spot colors in both versions."},
+      {t:"Embedded fonts", b:1, why:"Both versions require you to embed every font."}
     ]},
     {id:"d1u11-l7-x3", after:1, type:"mcq", q:"A printer’s guide says “PDF/X-1a”. Your design has a photo in screen colors and a see-through shape. What will the export do?", options:[
-      {t:"Convert the photo to CMYK and flatten the see-through shape", ok:true, why:"PDF/X-1a allows only CMYK and spot colors, with transparency flattened."},
-      {t:"Keep the photo in screen colors and leave the shape see-through, as it is", why:"That is what PDF/X-4 allows; PDF/X-1a does not."},
-      {t:"Refuse to export anything with a photo in it", why:"Photos are fine; they are converted to CMYK."},
-      {t:"Remove the photo from the page", why:"The photo stays; only its colors are converted."}
+      {t:"Convert the photo to CMYK and flatten the see-through shape", ok:true, why:"PDF/X-1a allows only CMYK and spot colors, and all transparency has to be flattened."},
+      {t:"Keep the photo in screen colors and leave the shape see-through, as it is", why:"PDF/X-4 would allow this, but PDF/X-1a doesn’t."},
+      {t:"Refuse to export anything with a photo in it", why:"PDF/X-1a files can have photos in them, as long as their colors are allowed."},
+      {t:"Remove the photo from the page", why:"The photo stays on the page. Only its colors change."}
     ]},
     {id:"d1u11-l7-x4", after:1, type:"mcq", q:"What is the output intent in a PDF/X file?", options:[
-      {t:"The printing conditions the colors were prepared for", ok:true, why:"It tells the printer which paper and press the colors were made for, usually with a color profile."},
-      {t:"The number of copies to print", why:"Quantity goes in your order, not in the file."},
-      {t:"The reason the designer made the poster, written for the printer", why:"That is part of a brief, not a PDF setting."},
-      {t:"The page where printing starts", why:"Page order is not the output intent."}
+      {t:"The printing conditions the colors were prepared for", ok:true, why:"The output intent tells the printer which paper and press the colors were made for, usually with a color profile."},
+      {t:"The number of copies to print", why:"You write the number of copies in your order, not in the file."},
+      {t:"The reason the designer made the poster, written for the printer", why:"The reason for making a poster belongs in the brief. It isn’t a PDF setting."},
+      {t:"The page where printing starts", why:"The output intent has nothing to do with the order of the pages."}
     ]},
     {id:"d1u11-l7-x5", after:5, type:"match", q:"Match each job to the most suitable route.", pairs:[
-      ["Business cards from an online shop that offers templates","The shop’s template","It has the size, bleed and safe area built in."],
-      ["A white-border flyer at a copy shop tomorrow","The phone route","No bleed is needed, and copy shops print simple PDFs."],
-      ["A 24-page stapled booklet for offset printing","A layout app such as Scribus","Many pages, bleed and PDF/X need a real layout app."]
+      ["Business cards from an online shop that offers templates","The shop’s template","The shop’s template already has the right size, bleed and safe area."],
+      ["A white-border flyer at a copy shop tomorrow","The phone route","A flyer with a white border needs no bleed, and copy shops print simple PDFs."],
+      ["A 24-page stapled booklet for offset printing","A layout app such as Scribus","For many pages, bleed and PDF/X, you need a real layout app."]
     ]},
     {id:"d1u11-l7-x6", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-lup" x="30" y="14" width="110" height="140" stroke-width="2"/><text class="s" x="85" y="88" text-anchor="middle">The design</text><rect class="d-panel" x="200" y="14" width="110" height="140" stroke-width="2"/><rect class="d-lup" x="210" y="22" width="92" height="124" stroke-width="2"/><text class="s" x="256" y="88" text-anchor="middle">After printing</text></svg>', alt:"On the left, a design with color filling the whole page. On the right, the printed page: the color is slightly smaller than the paper, with uneven white edges.", q:"Why is the phone route a poor choice for a full-bleed poster?", options:[
-      {t:"It makes no bleed, and the phone may shrink the design to fit", ok:true, why:"Without bleed, a small shift in the cut shows white edges, and shrinking changes the margins."},
+      {t:"It makes no bleed, and the phone may shrink the design to fit", ok:true, why:"Without bleed, you see white edges if the cut shifts a little. If the phone shrinks the design, the margins change too."},
       {t:"Phones can’t make PDFs at all", why:"Most phones can print to PDF."},
-      {t:"Posters can only be printed from PNG files", why:"Printers usually prefer PDF."},
-      {t:"Copy shops don’t accept files made on phones under any circumstances", why:"Many do accept them for simple jobs."}
+      {t:"Posters can only be printed from PNG files", why:"Printers usually prefer PDF files."},
+      {t:"Copy shops don’t accept files made on phones under any circumstances", why:"Many copy shops accept files from phones for simple jobs."}
     ]},
     {id:"d1u11-l7-x7", after:7, type:"order", q:"Put the Scribus steps for a print PDF in order.", items:[
-      {t:"Create the document at trim size, with bleed", why:"Size and bleed come first; everything else is placed on them."},
-      {t:"Place the images and text in frames", why:"Build the layout on the right page."},
-      {t:"Run the Preflight Verifier and fix the warnings", why:"Check the file before export."},
-      {t:"Export as PDF with the PDF/X version the printer asks for", why:"Make the file the printer wants."},
-      {t:"Open the PDF and check every page", why:"This is a final check of the file you will send."}
+      {t:"Create the document at trim size, with bleed", why:"Set the size and the bleed first, because you place everything else on them."},
+      {t:"Place the images and text in frames", why:"Now that the page is right, you can build the layout on it."},
+      {t:"Run the Preflight Verifier and fix the warnings", why:"Check the file for problems before you export it."},
+      {t:"Export as PDF with the PDF/X version the printer asks for", why:"Now you can make the file that the printer asked for."},
+      {t:"Open the PDF and check every page", why:"At the end, check the same file that you’re going to send."}
     ]},
     {id:"d1u11-l7-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="20" y="14" width="300" height="70" rx="10" stroke-width="2"/><text x="44" y="44">poster.png</text><path class="d-ink" d="M150 40 H190" stroke-width="2"/><path class="d-inkf" d="M190 40 l-8 -5 v10 z"/><text x="206" y="44">poster.pdf</text><text class="s" x="170" y="70" text-anchor="middle">“renamed”</text><text class="s" x="170" y="108" text-anchor="middle">Only the name changed</text></svg>', alt:"A file called poster.png with an arrow to a file called poster.pdf, labeled renamed. A note says only the name changed.", q:"Kemal renamed his poster file like this. What will a print shop most likely find?", options:[
-      {t:"The file is still a PNG picture with a wrong name", ok:true, why:"Renaming changes only the name. Use Print to PDF, or export from a layout app."},
-      {t:"A correct PDF/X-4 with bleed", why:"Nothing inside the file changed."},
-      {t:"A PDF with embedded fonts", why:"A PNG has no fonts; it is pixels."},
-      {t:"A vector file that now prints sharp at any size, even on a billboard", why:"Renaming doesn’t turn pixels into vectors."}
+      {t:"The file is still a PNG picture with a wrong name", ok:true, why:"Kemal changed only the name of the file. He should use Print to PDF, or export from a layout app."},
+      {t:"A correct PDF/X-4 with bleed", why:"The new name didn’t change anything inside the file."},
+      {t:"A PDF with embedded fonts", why:"A PNG is made of pixels, so it doesn’t have any fonts in it."},
+      {t:"A vector file that now prints sharp at any size, even on a billboard", why:"A new name doesn’t turn pixels into vectors."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1070,62 +1070,62 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l8-x1", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 160"><rect class="d-panel" x="90" y="8" width="160" height="144" stroke-width="2"/><rect class="d-inkf" x="104" y="22" width="100" height="12"/><rect class="d-softf" x="104" y="42" width="130" height="6"/><rect class="d-softf" x="104" y="54" width="110" height="6"/><rect class="d-sage" x="104" y="96" width="132" height="44" stroke-width="1.5"/><text class="s" x="112" y="114">☑ OK to print</text><path class="d-ink" d="M112 130 Q130 120 146 130 T182 128" stroke-width="1.5"/></svg>', alt:"A proof sheet with a headline and two lines of text. At the bottom, a box with a checked “OK to print” and a signature.", q:"What does it usually mean when you sign off (approve) a proof?", options:[
-      {t:"You accept the job as shown, including mistakes you didn’t mark", ok:true, why:"After approval, errors that were in the proof are usually the customer’s responsibility."},
-      {t:"The printer promises to fix any typo you find later, at no extra cost to you", why:"Most printers’ terms say the opposite for errors you approved."},
-      {t:"You only confirm that you have received the email", why:"Signing off is approval to print."},
-      {t:"The printer may now change the design", why:"Approval means print it as shown."}
+      {t:"You accept the job as shown, including mistakes you didn’t mark", ok:true, why:"Once you’ve approved a proof, you’re usually responsible for the errors that were in it."},
+      {t:"The printer promises to fix any typo you find later, at no extra cost to you", why:"Most printers’ terms say the opposite about errors that you approved."},
+      {t:"You only confirm that you have received the email", why:"When you sign off, you tell the printer to print the job."},
+      {t:"The printer may now change the design", why:"When you sign off, the printer should print the job as the proof shows it."}
     ]},
     {id:"d1u11-l8-x2", after:1, type:"match", q:"Match each kind of proof to what it is best for.", pairs:[
-      ["Soft proof (PDF)","Checking words, layout and page order quickly","Fast and free, but screens can’t show printed color exactly."],
-      ["Hard proof (printout)","Checking size, folds and feel","You can measure, fold and hold it."],
-      ["Contract proof","Checking color against a standard","It is printed on a calibrated proofer to a color standard."],
-      ["Press check","Approving color on the real press and paper","You see the first real sheets."]
+      ["Soft proof (PDF)","Checking words, layout and page order quickly","A soft proof is fast and free, but a screen can’t show the printed color accurately."],
+      ["Hard proof (printout)","Checking size, folds and feel","You can hold a hard proof in your hand, measure it and fold it."],
+      ["Contract proof","Checking color against a standard","A contract proof is printed on a calibrated proofer, to a color standard."],
+      ["Press check","Approving color on the real press and paper","At a press check, you see the first real sheets."]
     ]},
     {id:"d1u11-l8-x3", after:1, type:"mcq", q:"A bakery’s brochure has photos of its cakes, and the colors must look appetizing. Which proof is most useful for the colors?", options:[
-      {t:"A contract proof", ok:true, why:"It is made to a color standard, so it shows the target color closely."},
-      {t:"A soft proof on a phone", why:"Phone screens show color with light and vary a lot."},
-      {t:"A printout from an office printer", why:"Office printers don’t match a press’s colors."},
-      {t:"No proof; the photos looked fine on screen", why:"Color on paper often differs from the screen (lesson 4)."}
+      {t:"A contract proof", ok:true, why:"A contract proof is made to a color standard, so it comes close to the color you want."},
+      {t:"A soft proof on a phone", why:"A phone screen makes color with light, and phones differ a lot from each other."},
+      {t:"A printout from an office printer", why:"The colors from an office printer don’t match the colors from a press."},
+      {t:"No proof; the photos looked fine on screen", why:"Colors on paper often look different from colors on a screen (lesson 4)."}
     ]},
     {id:"d1u11-l8-x4", after:2, type:"mcq", q:"Which correction note is the clearest for a printer?", options:[
-      {t:"“Back page, phone number: change 555 0173 to 555 0137”", ok:true, why:"It says where the problem is and exactly what it should say."},
-      {t:"“The number is wrong somewhere, please fix it”", why:"The printer can’t know which number, or what it should be."},
-      {t:"“Make the back page look better and more modern”", why:"That is a design request, not a correction a printer can follow."},
-      {t:"“See my earlier email”", why:"Corrections should be complete in one place."}
+      {t:"“Back page, phone number: change 555 0173 to 555 0137”", ok:true, why:"The printer knows where the mistake is and what the number should be."},
+      {t:"“The number is wrong somewhere, please fix it”", why:"The printer can’t know which number you mean or what it should be."},
+      {t:"“Make the back page look better and more modern”", why:"You’re asking for a new design. The printer needs to know which mistake to correct."},
+      {t:"“See my earlier email”", why:"The printer would have to search for your email. Put all the corrections in one place."}
     ]},
     {id:"d1u11-l8-x5", after:2, type:"order", q:"Put these passes for reading a proof in a sensible order.", items:[
-      {t:"Read every word, name, number and date", why:"Words are the most common and costly errors."},
+      {t:"Read every word, name, number and date", why:"Mistakes in the words are the most common, and they cost the most."},
       {t:"Measure the size and check the edges", why:"Next, you check the physical size and the safe areas."},
-      {t:"Fold it and check the page or panel order", why:"Then you check how it works in the hand."},
-      {t:"Check the pictures and the color", why:"Last, you compare the look with what you expected."},
-      {t:"Send numbered corrections, or sign off", why:"Do this only after all the passes."}
+      {t:"Fold it and check the page or panel order", why:"Then you check how the piece works when someone holds it."},
+      {t:"Check the pictures and the color", why:"In the last pass, you compare how it looks with what you expected."},
+      {t:"Send numbered corrections, or sign off", why:"Wait until you’ve finished all the passes before you do this."}
     ]},
     {id:"d1u11-l8-x6", after:5, type:"mcq", q:"What does “4/0” mean in a print spec?", options:[
-      {t:"Full color on the front, nothing on the back", ok:true, why:"The first number is the front, the second the back: four inks, then none."},
-      {t:"Four copies of the job, with no proofs sent before printing", why:"The numbers are inks, not copies."},
-      {t:"Four pages, without a cover", why:"Page counts are written separately."},
-      {t:"Black on both sides of the sheet", why:"That would be 1/1."}
+      {t:"Full color on the front, nothing on the back", ok:true, why:"The first number is for the front and the second is for the back. So the front has four inks, and the back has none."},
+      {t:"Four copies of the job, with no proofs sent before printing", why:"The numbers tell you how many inks are used, not how many copies are printed."},
+      {t:"Four pages, without a cover", why:"The number of pages is written separately."},
+      {t:"Black on both sides of the sheet", why:"If a job is black on both sides, the spec says 1/1."}
     ]},
     {id:"d1u11-l8-x7", after:5, type:"spot", q:"Tap the items that are missing or too vague in this quote request.", ask:"are missing or too vague", parts:[
       "“Hi, please quote for ",
-      {t:"some flyers", flag:true, why:"It doesn’t say how many. The quantity changes the price and maybe the printing method."},
+      {t:"some flyers", flag:true, why:"“Some” doesn’t say how many. The quantity changes the price, and maybe the printing method too."},
       ", ",
-      {t:"A5 (148 × 210 mm)", flag:false, why:"It gives a clear trim size."},
+      {t:"A5 (148 × 210 mm)", flag:false, why:"The printer can see the trim size clearly."},
       ", ",
-      {t:"good paper", flag:true, why:"Give a weight in gsm and a finish, such as 150 gsm silk."},
+      {t:"good paper", flag:true, why:"“Good” doesn’t tell the printer much. Give a weight in gsm and a finish, such as 150 gsm silk."},
       ", ",
-      {t:"4/4", flag:false, why:"It clearly means full color on both sides."},
+      {t:"4/4", flag:false, why:"The printer can see that you want full color on both sides."},
       ", ",
-      {t:"3 mm bleed in the PDF", flag:false, why:"It is clear: the printer knows the file includes bleed."},
+      {t:"3 mm bleed in the PDF", flag:false, why:"The printer knows that the file includes bleed."},
       ", ",
-      {t:"needed soon", flag:true, why:"Give a date: “ready by Friday, September 11”."},
+      {t:"needed soon", flag:true, why:"“Soon” can mean anything. Give a date: “ready by Friday, September 11”."},
       ". Thanks!”"
     ]},
     {id:"d1u11-l8-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="20" y="10" width="140" height="90" stroke-width="2"/><text x="90" y="40" text-anchor="middle">Shop A</text><text class="s" x="90" y="62" text-anchor="middle">500 flyers, 115 gsm</text><text class="s" x="90" y="80" text-anchor="middle">4/0 · $95</text><rect class="d-panel" x="180" y="10" width="140" height="90" stroke-width="2"/><text x="250" y="40" text-anchor="middle">Shop B</text><text class="s" x="250" y="62" text-anchor="middle">500 flyers, 170 gsm</text><text class="s" x="250" y="80" text-anchor="middle">4/4 · $140</text><text class="s" x="170" y="122" text-anchor="middle">Two quotes</text></svg>', alt:"Two quotes. Shop A: 500 flyers, 115 gsm, 4/0, 95 dollars. Shop B: 500 flyers, 170 gsm, 4/4, 140 dollars.", q:"Ines compares these two quotes. What should she do before choosing?", options:[
-      {t:"Ask both shops to quote the same spec", ok:true, why:"The quotes are for different paper and one or two printed sides, so the prices can’t be compared fairly."},
-      {t:"Choose Shop A because it is cheaper", why:"Shop A quoted thinner paper, printed on one side only. It is a different job."},
-      {t:"Choose Shop B because it is more expensive and so must be better", why:"Price alone doesn’t show quality; the specs differ."},
-      {t:"Ask for 1,000 copies to get a lower price per copy", why:"She should print only what she needs; lesson 9 comes back to this."}
+      {t:"Ask both shops to quote the same spec", ok:true, why:"The quotes are for different paper, and one is printed on one side and the other on both. Ines can’t compare the prices fairly."},
+      {t:"Choose Shop A because it is cheaper", why:"Shop A quoted for thinner paper that’s printed on one side only, so it’s a different job."},
+      {t:"Choose Shop B because it is more expensive and so must be better", why:"A higher price doesn’t prove better quality, and the two specs are different."},
+      {t:"Ask for 1,000 copies to get a lower price per copy", why:"Ines should print only as many as she needs. You’ll read more about this in lesson 9."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1226,56 +1226,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l9-x1", after:1, type:"mcq", q:"A theater group plans 2,000 programs for a show in a 600-seat hall that runs for three nights. What is the most sustainable change?", options:[
-      {t:"Count the real audience and print close to that number", ok:true, why:"There are 1,800 seats at most, and not every seat sells. Printing near real demand avoids boxes of waste."},
-      {t:"Keep the order at 2,000 copies, but switch to recycled paper", why:"Recycled paper helps, but hundreds of unused programs are still waste."},
-      {t:"Add “eco-friendly” to the back cover", why:"A vague claim changes nothing and may mislead."},
-      {t:"Print 3,000 because the price per copy falls", why:"A lower price per copy doesn’t make unused copies useful."}
+      {t:"Count the real audience and print close to that number", ok:true, why:"There are 1,800 seats at most, and not every seat sells. If the group prints close to the real number, it won’t have boxes of waste."},
+      {t:"Keep the order at 2,000 copies, but switch to recycled paper", why:"Recycled paper helps, but hundreds of unused programs would still be waste."},
+      {t:"Add “eco-friendly” to the back cover", why:"The programs would be the same as before, and a vague claim may mislead people."},
+      {t:"Print 3,000 because the price per copy falls", why:"Each copy gets cheaper, but nobody needs the extra ones."}
     ]},
     {id:"d1u11-l9-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="20" y="10" width="116" height="150" stroke-width="2"/><rect class="d-sage" x="28" y="18" width="100" height="66" stroke-width="1.5"/><rect class="d-sage" x="28" y="88" width="100" height="66" stroke-width="1.5"/><text x="78" y="56" text-anchor="middle">A</text><rect class="d-panel" x="200" y="10" width="116" height="150" stroke-width="2"/><rect class="d-rose" x="212" y="22" width="92" height="92" stroke-width="1.5"/><text x="258" y="74" text-anchor="middle">B</text></svg>', alt:"Two sheets of the same size. Sheet A holds two flyers that fill it almost completely. Sheet B holds one square flyer that leaves a large empty strip.", q:"Which flyer size wastes less paper on this sheet?", options:[
-      {t:"A", ok:true, why:"Two flyers fill the sheet, so almost nothing is cut away."},
-      {t:"B", why:"The square size leaves a large offcut on every sheet."}
+      {t:"A", ok:true, why:"Two flyers fill the sheet, so almost no paper is cut away."},
+      {t:"B", why:"The square flyers leave a large piece of unused paper on every sheet."}
     ]},
     {id:"d1u11-l9-x3", after:4, type:"match", q:"Match each label to what it means.", pairs:[
-      ["FSC 100%","All fiber comes from FSC-certified forests","The fiber is entirely from certified forests."],
-      ["FSC Mix","Certified fiber mixed with recycled or controlled material","A mix of certified fiber with recycled or controlled material."],
-      ["FSC Recycled","All fiber is recycled","It is made from 100% recycled fiber."],
-      ["PEFC","An umbrella system that endorses national certification schemes","PEFC endorses national systems that meet its standards."]
+      ["FSC 100%","All fiber comes from FSC-certified forests","With this label, all of the fiber comes from certified forests."],
+      ["FSC Mix","Certified fiber mixed with recycled or controlled material","With this label, certified fiber is mixed with recycled or controlled material."],
+      ["FSC Recycled","All fiber is recycled","Paper with this label is made from 100% recycled fiber."],
+      ["PEFC","An umbrella system that endorses national certification schemes","PEFC checks national systems and endorses the ones that meet its standards."]
     ]},
     {id:"d1u11-l9-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-sage" x="6" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="36" y="54" text-anchor="middle">Forest ✓</text><rect class="d-sage" x="74" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="104" y="54" text-anchor="middle">Mill ✓</text><rect class="d-sage" x="142" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="172" y="54" text-anchor="middle">Seller ✓</text><rect class="d-rose" x="210" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="240" y="54" text-anchor="middle">Printer ✗</text><rect class="d-panel" x="278" y="30" width="56" height="40" rx="6" stroke-width="2"/><text class="s" x="306" y="54" text-anchor="middle">Flyer</text><text class="s" x="170" y="100" text-anchor="middle">✓ certified · ✗ not certified</text></svg>', alt:"A chain of five boxes from left to right: forest, certified; mill, certified; seller, certified; printer, not certified; flyer.", q:"Leila buys FSC-certified paper and asks a printer without FSC certification to print her flyers. May she print the FSC logo on them?", options:[
-      {t:"No: the printer must be certified too", ok:true, why:"That is the chain of custody. The label needs the certified printer’s license code."},
-      {t:"Yes: the paper is certified, so any printer can use the logo", why:"Certified paper alone isn’t enough; the chain of custody must be unbroken."},
-      {t:"Yes, if she makes the logo small", why:"Size doesn’t matter; the right to use it does."},
-      {t:"Yes, if she downloads the official logo file", why:"Using the logo needs a license, not just the file."}
+      {t:"No: the printer must be certified too", ok:true, why:"This rule is called the chain of custody. The label needs the certified printer’s license code."},
+      {t:"Yes: the paper is certified, so any printer can use the logo", why:"Certified paper alone isn’t enough, because the chain of custody can’t have any gaps."},
+      {t:"Yes, if she makes the logo small", why:"Leila needs the right to use the logo, whatever its size."},
+      {t:"Yes, if she downloads the official logo file", why:"To use the logo, you need a license as well as the file."}
     ]},
     {id:"d1u11-l9-x5", after:5, type:"sort", q:"Sort each finish: is it likely to make recycling harder, or not?", buckets:["Can make recycling harder","Usually fine to recycle"], items:[
-      {t:"Plastic lamination", b:0, why:"A plastic film is bonded to the paper fibers."},
-      {t:"Glitter", b:0, why:"Glitter is usually plastic or metal."},
-      {t:"Plain uncoated paper", b:1, why:"It is widely recycled."},
-      {t:"Plain coated (silk or gloss) paper", b:1, why:"Its mineral coating is widely accepted, though rules differ by place."},
-      {t:"Some metallic foils", b:0, why:"Foil adds metal or plastic to the paper."}
+      {t:"Plastic lamination", b:0, why:"The plastic film is bonded to the paper fibers."},
+      {t:"Glitter", b:0, why:"Glitter is usually made of plastic or metal."},
+      {t:"Plain uncoated paper", b:1, why:"Plain uncoated paper is recycled in most places."},
+      {t:"Plain coated (silk or gloss) paper", b:1, why:"The coating is made of minerals, and most places accept it, though the rules differ."},
+      {t:"Some metallic foils", b:0, why:"A foil adds metal or plastic to the paper."}
     ]},
     {id:"d1u11-l9-x6", after:6, type:"mcq", q:"Which claim is the most honest and specific (if true)?", options:[
-      {t:"“Printed on 60% post-consumer recycled paper”", ok:true, why:"It says exactly what is true and can be checked."},
-      {t:"“An eco-friendly, planet-positive flyer”", why:"Broad claims like this are hard or impossible to prove."},
-      {t:"“Zero environmental impact”", why:"Every printed item has some impact."},
-      {t:"A green leaf symbol on its own, next to the club’s name", why:"A symbol with no meaning suggests a benefit without saying what it is."}
+      {t:"“Printed on 60% post-consumer recycled paper”", ok:true, why:"The claim gives a number and says what the paper is made of, so people can check it."},
+      {t:"“An eco-friendly, planet-positive flyer”", why:"It’s hard or impossible to prove a broad claim like this."},
+      {t:"“Zero environmental impact”", why:"Every printed item has some impact on the environment."},
+      {t:"A green leaf symbol on its own, next to the club’s name", why:"The leaf suggests that the flyer is good for the environment but doesn’t say how."}
     ]},
     {id:"d1u11-l9-x7", after:6, type:"spot", q:"Tap the parts of this brochure footer that are greenwashing.", ask:"are greenwashing", parts:[
-      {t:"100% sustainable", flag:true, why:"No printed item is 100% sustainable; the claim can’t be proven."},
+      {t:"100% sustainable", flag:true, why:"No printed item is 100% sustainable, so nobody can prove this claim."},
       " · ",
-      {t:"Printed on 50% recycled paper", flag:false, why:"It is specific, and true in this example."},
+      {t:"Printed on 50% recycled paper", flag:false, why:"The claim is specific, and in this example it’s true."},
       " · ",
-      {t:"Planet-friendly inks", flag:true, why:"It is vague: what is friendly about them, and compared with what?"},
+      {t:"Planet-friendly inks", flag:true, why:"The claim is vague. What’s friendly about these inks, and what are they compared with?"},
       " · ",
-      {t:"Please recycle", flag:false, why:"It is a request, not a claim."},
+      {t:"Please recycle", flag:false, why:"The line asks readers to do something. It doesn’t claim anything about the brochure."},
       " · ",
-      {t:"Climate neutral (offset)", flag:true, why:"The EU bans product claims like this when they rest on offsets. This one also says nothing about what was measured or done."}
+      {t:"Climate neutral (offset)", flag:true, why:"The EU bans product claims like this when they’re based on offsets. The line also doesn’t say what was measured or done."}
     ]},
     {id:"d1u11-l9-x8", after:6, type:"mcq", q:"From September 27, 2026, what does the EU Directive 2024/825 do about sustainability labels?", options:[
-      {t:"It bans labels not based on a certification scheme or public authority", ok:true, why:"Self-made “eco” labels without a certification scheme behind them are no longer allowed."},
-      {t:"It requires every printed item to carry an FSC label", why:"It doesn’t require any particular label."},
-      {t:"It bans all paper flyers in the EU", why:"It is about claims and labels, not about paper."},
-      {t:"It allows any sustainability label at all, as long as the label is printed in green", why:"The color of a label is irrelevant; its basis matters."}
+      {t:"It bans labels not based on a certification scheme or public authority", ok:true, why:"A company can no longer make up its own “eco” label. The label needs a certification scheme or a public authority behind it."},
+      {t:"It requires every printed item to carry an FSC label", why:"The directive doesn’t require any particular label."},
+      {t:"It bans all paper flyers in the EU", why:"The directive is about claims and labels, not about paper."},
+      {t:"It allows any sustainability label at all, as long as the label is printed in green", why:"The color of a label doesn’t matter. What matters is what the label is based on."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1340,49 +1340,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l10-x1", after:0, type:"order", q:"Put the steps of a print job in order.", items:[
-      {t:"Agree the spec and get the printer’s file guide", why:"Size, paper and bleed shape everything else."},
-      {t:"Design inside the trim size, with bleed and a safe area", why:"You design within the job’s limits."},
-      {t:"Preflight the file and check every fact", why:"Find problems before the printer does."},
-      {t:"Make the PDF the printer asks for", why:"You make the right file, in the right version."},
-      {t:"Read the proof in passes and sign off", why:"It is the last check before printing."}
+      {t:"Agree the spec and get the printer’s file guide", why:"The size, the paper and the bleed affect all the other steps."},
+      {t:"Design inside the trim size, with bleed and a safe area", why:"You know the size, the bleed and the safe area now, so you can design within them."},
+      {t:"Preflight the file and check every fact", why:"If you check the file yourself, you can find problems before the printer does."},
+      {t:"Make the PDF the printer asks for", why:"Now you can export the file in the version that the printer wants."},
+      {t:"Read the proof in passes and sign off", why:"The proof gives you a last chance to find mistakes before printing."}
     ]},
     {id:"d1u11-l10-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 220"><rect class="d-rose" x="84" y="6" width="172" height="208" stroke-width="1"/><rect class="d-panel" x="92" y="14" width="156" height="192" stroke-width="0"/><rect class="d-lup" x="92" y="14" width="156" height="120" stroke-width="0"/><rect class="d-ink" x="92" y="14" width="156" height="192" stroke-width="1.5" stroke-dasharray="6 4"/><rect class="d-sage" x="102" y="24" width="136" height="172" stroke-width="1.5" stroke-dasharray="4 3" fill-opacity="0"/><rect class="d-inkf" x="110" y="146" width="110" height="14"/><rect class="d-softf" x="110" y="168" width="100" height="6"/><rect class="d-inkf" x="96" y="196" width="90" height="7"/></svg>', alt:"A poster with its bleed band, dashed trim line and green safe area. A blue picture fills the top part up to the trim line but not into the bleed. A headline and a line of text are inside the safe area. A dark line of text at the very bottom is outside the safe area, next to the trim.", q:"This poster is about to go to print. Which two problems must be fixed?", options:[
-      {t:"Picture not in the bleed; bottom line outside the safe area", ok:true, why:"The picture needs to run into the bleed, and the words must move inside the green line."},
-      {t:"The headline is too big for an A4 poster, and the picture is far too blue", why:"Those are design choices, not print problems."},
-      {t:"The poster has bleed, and it should not", why:"Bleed is needed when color touches the edge."},
-      {t:"The safe area is too far from the trim", why:"A few millimeters inside the trim is normal."}
+      {t:"Picture not in the bleed; bottom line outside the safe area", ok:true, why:"The picture has to run into the bleed, and the words at the bottom have to move inside the green line."},
+      {t:"The headline is too big for an A4 poster, and the picture is far too blue", why:"The size and the colors are design choices. They don’t cause problems in print."},
+      {t:"The poster has bleed, and it should not", why:"A design needs bleed when color touches the edge."},
+      {t:"The safe area is too far from the trim", why:"The safe area is normally a few millimeters inside the trim."}
     ]},
     {id:"d1u11-l10-x3", after:0, type:"match", q:"Match each problem to the fix this unit taught.", pairs:[
-      ["A white line along one edge after cutting","Extend the color 3 mm into the bleed","Lesson 5: bleed."],
-      ["Small text with colored, blurry edges","Set small text in plain black (100K)","Lesson 4 taught this fix for misregistration."],
-      ["A blurry photo on a big poster","Check its effective resolution at print size","Lesson 6 taught this check, as part of preflight."],
-      ["A booklet with 10 pages of content","Plan 12 pages","Lesson 2: pages come in fours."],
-      ["Boxes of unused flyers","Count real places, add about 10%","Lesson 9: print what will be used."]
+      ["A white line along one edge after cutting","Extend the color 3 mm into the bleed","In lesson 5, you learned that bleed prevents white lines like this."],
+      ["Small text with colored, blurry edges","Set small text in plain black (100K)","In lesson 4, you learned to do this in case the inks don’t line up."],
+      ["A blurry photo on a big poster","Check its effective resolution at print size","In lesson 6, you learned to do this check as part of preflight."],
+      ["A booklet with 10 pages of content","Plan 12 pages","In lesson 2, you learned that booklet pages come in fours."],
+      ["Boxes of unused flyers","Count real places, add about 10%","In lesson 9, you learned to print only what people will use."]
     ]},
-    {id:"d1u11-l10-x4", after:1, type:"number", q:"An A3 poster is 297 × 420 mm. With 3 mm bleed, how tall is the document, in millimeters?", answer:426, tol:0, unit:"mm", why:"420 + 3 + 3 = 426 mm.", wrongs:[{v:423, tol:0, why:"Add the bleed at the top and at the bottom."}, {v:303, tol:0, why:"That is the width with bleed. The question asks for the height."}]},
+    {id:"d1u11-l10-x4", after:1, type:"number", q:"An A3 poster is 297 × 420 mm. With 3 mm bleed, how tall is the document, in millimeters?", answer:426, tol:0, unit:"mm", why:"The bleed goes at the top and at the bottom, so add it twice: 420 + 3 + 3 = 426 mm.", wrongs:[{v:423, tol:0, why:"You added the bleed only once. Add it at the top and at the bottom."}, {v:303, tol:0, why:"You worked out the width with bleed. The question asks for the height."}]},
     {id:"d1u11-l10-x5", after:2, type:"sort", q:"Where does each item belong: in the print file, or in your message to the printer?", buckets:["In the print file","In the message"], items:[
-      {t:"3 mm bleed", b:0, why:"The bleed must be part of the PDF."},
-      {t:"Embedded fonts", b:0, why:"Fonts are embedded in the PDF."},
-      {t:"Quantity: 100 copies", b:1, why:"Quantity is part of the spec in your message."},
-      {t:"Paper: 170 gsm silk", b:1, why:"Paper is part of the spec."},
-      {t:"Deadline and delivery", b:1, why:"The printer needs it in the order, not on the poster."},
-      {t:"Words inside the safe area", b:0, why:"That is a property of the design itself."}
+      {t:"3 mm bleed", b:0, why:"The bleed has to be part of the PDF."},
+      {t:"Embedded fonts", b:0, why:"Fonts are embedded in the PDF, so they’re part of the file."},
+      {t:"Quantity: 100 copies", b:1, why:"The quantity is part of the spec, and you write the spec in your message."},
+      {t:"Paper: 170 gsm silk", b:1, why:"The paper is part of the spec, and you write the spec in your message."},
+      {t:"Deadline and delivery", b:1, why:"The printer needs to know this for the order, but the public shouldn’t see it on the poster."},
+      {t:"Words inside the safe area", b:0, why:"You place the words in the design, so this is part of the file."}
     ]},
     {id:"d1u11-l10-x6", after:2, type:"mcq", q:"Your final poster has a dark background that fills the page. Which route to a print file fits it?", options:[
-      {t:"The shop’s template or a layout app, so the PDF has bleed", ok:true, why:"Color to the edges needs bleed, which the phone route can’t make."},
-      {t:"The phone route: export a PNG and print it to PDF", why:"That PDF has no bleed, and the phone may shrink the design."},
-      {t:"Rename the PNG to .pdf", why:"Renaming doesn’t make a PDF."},
-      {t:"Send the Design Lab link to the printer so they can open the design", why:"Printers need a print file, not a link to an editor."}
+      {t:"The shop’s template or a layout app, so the PDF has bleed", ok:true, why:"Color that goes to the edges needs bleed, and the phone route can’t make it."},
+      {t:"The phone route: export a PNG and print it to PDF", why:"This PDF has no bleed, and the phone may shrink the design."},
+      {t:"Rename the PNG to .pdf", why:"A new name doesn’t turn a PNG into a PDF."},
+      {t:"Send the Design Lab link to the printer so they can open the design", why:"Printers need a print file. They can’t print from a link to an editor."}
     ]},
     {id:"d1u11-l10-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="30" y="10" width="110" height="150" stroke-width="2"/><rect class="d-softf" x="44" y="60" width="82" height="7"/><rect class="d-softf" x="44" y="72" width="82" height="7"/><rect class="d-softf" x="44" y="84" width="82" height="7"/><rect class="d-softf" x="44" y="96" width="82" height="7"/><rect class="d-softf" x="44" y="108" width="82" height="7"/><text x="85" y="182" text-anchor="middle">A</text><rect class="d-lup" x="200" y="10" width="110" height="150" stroke-width="2"/><rect class="d-inkf" x="212" y="30" width="84" height="24"/><rect class="d-inkf" x="212" y="62" width="64" height="10"/><rect class="d-panel" x="212" y="96" width="80" height="6" stroke-width="0"/><rect class="d-panel" x="212" y="108" width="70" height="6" stroke-width="0"/><text x="255" y="182" text-anchor="middle">B</text></svg>', alt:"Two poster thumbnails. A is white with five equal gray lines in the middle. B has a colored background to the edges, a large dark headline, a medium date line and two small light lines.", q:"Which poster will be read from farther away?", options:[
-      {t:"A", why:"Five equal lines give nothing to read first from a distance."},
-      {t:"B", ok:true, why:"One large headline and a clear date can be read from steps away."}
+      {t:"A", why:"All five lines look the same, so from a distance you don’t know what to read first."},
+      {t:"B", ok:true, why:"You can read the large headline and the clear date from several steps away."}
     ]},
     {id:"d1u11-l10-x8", after:2, type:"mcq", q:"Which line is best for the bottom of the night market poster?", options:[
-      {t:"“Please take this poster down after August 21”", ok:true, why:"It is a useful, honest request that keeps old posters from becoming litter."},
-      {t:"“This poster is 100% eco-friendly”", why:"It is a vague claim that can’t be proven."},
-      {t:"“Printer: 100 copies, 170 gsm, 3 mm bleed”", why:"Notes to the printer go in your message, not on the poster."},
-      {t:"A small leaf symbol with no words, in the corner of the poster", why:"It suggests an environmental benefit without saying what it is."}
+      {t:"“Please take this poster down after August 21”", ok:true, why:"If people take old posters down, the posters don’t become litter. The request is useful and honest."},
+      {t:"“This poster is 100% eco-friendly”", why:"The claim is vague, and nobody can prove it."},
+      {t:"“Printer: 100 copies, 170 gsm, 3 mm bleed”", why:"These are notes to the printer, so write them in your message."},
+      {t:"A small leaf symbol with no words, in the corner of the poster", why:"The leaf suggests that the poster is good for the environment but doesn’t say how."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1452,40 +1452,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l11-x1", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 200"><rect class="d-rose" x="26" y="6" width="128" height="170" stroke-width="1"/><rect class="d-inkf" x="26" y="6" width="128" height="170"/><rect class="d-ink" x="32" y="12" width="116" height="158" stroke-width="1.5" stroke-dasharray="6 4"/><rect class="d-sage" x="40" y="20" width="100" height="142" stroke-width="1.5" stroke-dasharray="4 3" fill-opacity="0"/><rect class="d-gold" x="46" y="34" width="80" height="16" stroke-width="0"/><rect class="d-panel" x="46" y="58" width="60" height="8" stroke-width="0"/><rect class="d-panel" x="46" y="140" width="70" height="6" stroke-width="0"/><text x="90" y="194" text-anchor="middle">A</text><rect class="d-rose" x="186" y="6" width="128" height="170" stroke-width="1"/><rect class="d-inkf" x="192" y="12" width="116" height="158"/><rect class="d-ink" x="192" y="12" width="116" height="158" stroke-width="1.5" stroke-dasharray="6 4"/><rect class="d-sage" x="200" y="20" width="100" height="142" stroke-width="1.5" stroke-dasharray="4 3" fill-opacity="0"/><rect class="d-gold" x="206" y="34" width="80" height="16" stroke-width="0"/><rect class="d-panel" x="206" y="58" width="60" height="8" stroke-width="0"/><rect class="d-panel" x="206" y="140" width="70" height="6" stroke-width="0"/><text x="250" y="194" text-anchor="middle">B</text></svg>', alt:"Two dark posters shown with their bleed band, dashed trim line and green safe line. In A, the dark background covers the bleed band too. In B, the dark background stops at the trim line, and the pink bleed band shows around it. The text is the same in both, inside the safe line.", q:"Which final poster is ready for a copy shop that cuts after printing?", options:[
-      {t:"A", ok:true, why:"The dark background runs into the bleed, so a small shift in the cut leaves no white edge."},
-      {t:"B", why:"The background stops at the trim, so a cut a little outside it leaves a thin white edge."}
+      {t:"A", ok:true, why:"The dark background runs into the bleed, so you won’t see a white edge if the cut shifts a little."},
+      {t:"B", why:"The background stops at the trim. If the cut is a little outside it, you’ll see a thin white edge."}
     ]},
     {id:"d1u11-l11-x2", after:1, type:"mcq", q:"The model poster uses a deep navy background, not black. Why does that make the job simpler?", options:[
-      {t:"No rich black recipe is needed", ok:true, why:"Only large black areas raise the plain or rich black question."},
-      {t:"Navy needs no bleed, because only black backgrounds that touch the edge need it", why:"Any color that touches the edge needs bleed."},
-      {t:"Navy uses less ink than a white background", why:"A white background uses no ink at all; it is the paper."},
-      {t:"Copy shops can’t print large black areas evenly on a digital press", why:"They can; it is a question of which black."}
+      {t:"No rich black recipe is needed", ok:true, why:"You have to choose between plain and rich black only for large black areas, and navy isn’t black."},
+      {t:"Navy needs no bleed, because only black backgrounds that touch the edge need it", why:"Any color that touches the edge needs bleed, and that includes navy."},
+      {t:"Navy uses less ink than a white background", why:"A white background uses no ink at all, because it’s the paper itself."},
+      {t:"Copy shops can’t print large black areas evenly on a digital press", why:"Copy shops can print large black areas, but you have to choose the right black."}
     ]},
-    {id:"d1u11-l11-x3", after:1, type:"number", q:"An A4 poster is 595 pt wide. Every word must stay at least 36 pt from the trim on both sides. How wide, in points, is the space left for words?", answer:523, tol:0, unit:"pt", why:"595 − 36 − 36 = 523 pt.", wrongs:[{v:559, tol:0, why:"Take 36 pt from both the left and the right side."}, {v:631, tol:0, why:"The safe area is inside the page, so subtract."}]},
+    {id:"d1u11-l11-x3", after:1, type:"number", q:"An A4 poster is 595 pt wide. Every word must stay at least 36 pt from the trim on both sides. How wide, in points, is the space left for words?", answer:523, tol:0, unit:"pt", why:"Take 36 pt away on both sides: 595 − 36 − 36 = 523 pt.", wrongs:[{v:559, tol:0, why:"You subtracted 36 pt only once. Take it from both the left and the right side."}, {v:631, tol:0, why:"You added 36 pt. The safe area is inside the page, so subtract."}]},
     {id:"d1u11-l11-x4", after:3, type:"sort", q:"You preflight the final poster. Is each finding yours to fix in the file, or a question for the committee?", buckets:["Fix in the file","Ask the committee"], items:[
-      {t:"A word 2 mm from the trim", b:0, why:"Move it inside the safe area."},
-      {t:"A line of details at 7 pt", b:0, why:"Raise it to 8 pt or more."},
-      {t:"A 0.1 pt line under the headline", b:0, why:"Make it at least 0.25 pt, or remove it."},
-      {t:"August 21 isn’t a Friday in the market’s year", b:1, why:"Only the committee knows which is right, the day or the date."},
-      {t:"The park’s name is spelled two different ways in their text", b:1, why:"Ask which spelling is correct."}
+      {t:"A word 2 mm from the trim", b:0, why:"You can move the word inside the safe area yourself."},
+      {t:"A line of details at 7 pt", b:0, why:"You can make the text bigger yourself, to 8 pt or more."},
+      {t:"A 0.1 pt line under the headline", b:0, why:"You can make the line at least 0.25 pt thick yourself, or remove it."},
+      {t:"August 21 isn’t a Friday in the market’s year", b:1, why:"Only the committee knows whether the day or the date is right."},
+      {t:"The park’s name is spelled two different ways in their text", b:1, why:"You can’t know which spelling is correct, so ask."}
     ]},
     {id:"d1u11-l11-x5", after:3, type:"match", q:"Match each check to the way you did it in this lesson.", pairs:[
-      ["Words safe from the cut","The green safe line in Bleed and trim","The lab draws the safe area for you."],
-      ["Readable from a few steps away","A real-size print or PNG, seen from three steps","Real size at the real distance is the honest test."],
-      ["Text color readable on its background","The contrast check under Color","The lab shows the ratio for each text."],
-      ["The date is right","A calendar for the market’s year","Software can’t check facts."]
+      ["Words safe from the cut","The green safe line in Bleed and trim","The lab draws the safe area for you, so you can see if a word is outside it."],
+      ["Readable from a few steps away","A real-size print or PNG, seen from three steps","You see the poster as people on the street will see it, at its real size and from the real distance."],
+      ["Text color readable on its background","The contrast check under Color","The lab shows the contrast ratio for each text."],
+      ["The date is right","A calendar for the market’s year","Software doesn’t know if a date is right, so you have to look it up."]
     ]},
     {id:"d1u11-l11-x6", after:5, type:"mcq", q:"Which message to the copy shop gives them what they need?", options:[
-      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by August 14.”", ok:true, why:"It gives the full spec: quantity, size, colors, paper, file, proof and deadline."},
-      {t:"“Hello! Please print our night market poster nicely, on good paper, in your usual poster size, as soon as you can. Thank you so much for your help.”", why:"It gives no quantity, size or paper, and no real deadline."},
-      {t:"“A4, 170 gsm silk, PDF attached, by August 14.”", why:"It is missing the quantity and the proof."},
-      {t:"“100 posters, file attached. Thanks!”", why:"It is missing the size, the paper and the deadline."}
+      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by August 14.”", ok:true, why:"The shop gets the full spec: the quantity, size, colors, paper, file, proof and deadline."},
+      {t:"“Hello! Please print our night market poster nicely, on good paper, in your usual poster size, as soon as you can. Thank you so much for your help.”", why:"The message is friendly, but the shop doesn’t learn the quantity, the size, the paper or a real deadline."},
+      {t:"“A4, 170 gsm silk, PDF attached, by August 14.”", why:"The shop doesn’t learn how many copies you want or that you want a proof."},
+      {t:"“100 posters, file attached. Thanks!”", why:"The shop doesn’t learn the size, the paper or the deadline."}
     ]},
     {id:"d1u11-l11-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 220"><rect class="d-panel" x="100" y="8" width="140" height="196" stroke-width="2"/><rect class="d-softf" x="125" y="40" width="90" height="8"/><rect class="d-softf" x="125" y="56" width="90" height="8"/><rect class="d-softf" x="125" y="72" width="90" height="8"/><rect class="d-softf" x="125" y="88" width="90" height="8"/><rect class="d-softf" x="125" y="104" width="90" height="8"/><rect class="d-softf" x="125" y="120" width="90" height="8"/><rect class="d-rose" x="112" y="176" width="116" height="16" stroke-width="1.5"/><text class="s" x="170" y="188" text-anchor="middle">Note to the printer…</text></svg>', alt:"A starting poster: six equal gray lines in the middle of a white page and, at the bottom, a highlighted small line that begins “Note to the printer”.", q:"Your starting poster had a note to the printer at the bottom. Why is that a problem?", options:[
-      {t:"Every printed copy would show it to the public", ok:true, why:"Anything in the artwork is printed. Notes go in the message."},
-      {t:"Printers never read the bottom of a page, so they would miss the note completely", why:"They may read it, but it would still be printed on every copy."},
-      {t:"Text at the bottom of a poster always falls in the bleed and is cut off", why:"Not always; it is still the wrong place for a note."},
-      {t:"Copy shops charge extra for every line of text on a poster", why:"Prices don’t depend on the number of lines."}
+      {t:"Every printed copy would show it to the public", ok:true, why:"The printer prints everything that’s in the artwork, so write your notes in the message."},
+      {t:"Printers never read the bottom of a page, so they would miss the note completely", why:"The printer may read the note, but it would still be on every copy."},
+      {t:"Text at the bottom of a poster always falls in the bleed and is cut off", why:"Text at the bottom doesn’t always get cut off, and a note to the printer still shouldn’t be there."},
+      {t:"Copy shops charge extra for every line of text on a poster", why:"The price doesn’t depend on how many lines of text there are."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1499,76 +1499,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u11-cp01", lesson:"d1u11-l1", level:2, q:"A choir needs 40 flyers on good paper by the weekend. Which printing method usually fits best?", options:[
-     {t:"A copy shop’s digital press", ok:true, why:"No plates or setup, so a short run is quick and affordable."},
-     {t:"An offset press", why:"Plates and setup make 40 copies very expensive per copy."},
-     {t:"A large-format inkjet printer for banners", why:"Banner printers suit very large single prints, not 40 flyers."},
-     {t:"An office printer with thin copy paper, printed one by one at work", why:"It may work, but “good paper” and a deadline point to a copy shop."}
+     {t:"A copy shop’s digital press", ok:true, why:"A digital press needs no plates or setup, so a short run is quick and affordable."},
+     {t:"An offset press", why:"With plates and setup, each of the 40 copies would be very expensive."},
+     {t:"A large-format inkjet printer for banners", why:"Banner printers are made for very large single prints, not for 40 flyers."},
+     {t:"An office printer with thin copy paper, printed one by one at work", why:"This may work, but the choir wants good paper and has a deadline, so a copy shop is a better choice."}
    ]},
    {id:"d1u11-cp02", lesson:"d1u11-l2", level:2, q:"In a 12-page saddle-stitched booklet, which page is printed on the same side of the sheet as page 1?", options:[
-     {t:"Page 12", ok:true, why:"The pages on one side of a sheet add up to 13 (12 + 1)."},
-     {t:"Page 2", why:"Page 2 is on the back of page 1, on the other side of the sheet."},
-     {t:"Page 6", why:"6 + 1 is 7, not 13."},
-     {t:"Page 11", why:"11 is printed beside page 2 (2 + 11 = 13)."}
+     {t:"Page 12", ok:true, why:"The two pages on one side of a sheet add up to 13 in this booklet, and 1 + 12 = 13."},
+     {t:"Page 2", why:"Page 2 is on the back of page 1, so it’s on the other side of the sheet."},
+     {t:"Page 6", why:"In this booklet, the two pages have to add up to 13, but 6 + 1 is only 7."},
+     {t:"Page 11", why:"Page 11 is printed beside page 2, because 2 + 11 = 13."}
    ]},
    {id:"d1u11-cp03", lesson:"d1u11-l3", level:2, q:"A US shop offers 100 lb text and 80 lb cover. Which paper is heavier per square meter? (Text × 1.48, Cover × 2.70)", options:[
-     {t:"80 lb cover (about 216 gsm)", ok:true, why:"80 × 2.70 ≈ 216 gsm, against 100 × 1.48 ≈ 148 gsm for the text paper."},
-     {t:"100 lb text (about 148 gsm)", why:"The bigger number is the lighter paper here, because the basic sizes differ."},
-     {t:"They weigh exactly the same per square meter", why:"The pound numbers use different basic sizes."},
-     {t:"It can’t be worked out without a sample", why:"The conversion factors give the grammage."}
+     {t:"80 lb cover (about 216 gsm)", ok:true, why:"For the cover paper, 80 × 2.70 ≈ 216 gsm. For the text paper, 100 × 1.48 ≈ 148 gsm."},
+     {t:"100 lb text (about 148 gsm)", why:"The text paper has the bigger number but is lighter, because the two basic sizes differ."},
+     {t:"They weigh exactly the same per square meter", why:"The two pound numbers are based on different basic sizes, so you can’t compare them directly."},
+     {t:"It can’t be worked out without a sample", why:"You can work out the grammage with the conversion factors."}
    ]},
    {id:"d1u11-cp04", lesson:"d1u11-l4", level:2, q:"A poster has a full black background, a 9 pt line of small print and a large white headline. How should the blacks be set?", options:[
-     {t:"Background in rich black; the 9 pt text in plain 100K", ok:true, why:"Rich black looks deep in big areas; small text must be one ink so it stays sharp."},
-     {t:"Everything in rich black, including the 9 pt text", why:"Small text in four inks can show colored, blurry edges."},
-     {t:"Everything in C100 M100 Y100 K100", why:"400% ink is far over any printer’s limit."},
-     {t:"Everything in plain 100K, including the large background", why:"Large areas in 100K often look washed-out gray."}
+     {t:"Background in rich black; the 9 pt text in plain 100K", ok:true, why:"Rich black looks deep in a big area. Small text needs a single ink, so that it stays sharp."},
+     {t:"Everything in rich black, including the 9 pt text", why:"Small text in four inks can have blurry, colored edges."},
+     {t:"Everything in C100 M100 Y100 K100", why:"This adds up to 400% ink, which is far over any printer’s limit."},
+     {t:"Everything in plain 100K, including the large background", why:"A large area in 100K often looks like a washed-out gray."}
    ]},
    {id:"d1u11-cp05", lesson:"d1u11-l5", level:2, q:"A postcard is 148 × 105 mm with 3 mm bleed. What size is the document with bleed?", options:[
-     {t:"154 × 111 mm", ok:true, why:"Add 3 mm on each side: 148 + 6 and 105 + 6."},
-     {t:"151 × 108 mm", why:"That adds the bleed on one side only."},
-     {t:"148 × 105 mm", why:"That is the trim size, without bleed."},
-     {t:"142 × 99 mm", why:"Bleed makes the document bigger, not smaller."}
+     {t:"154 × 111 mm", ok:true, why:"Add 3 mm on every side, so 6 mm to the width and 6 mm to the height: 148 + 6 and 105 + 6."},
+     {t:"151 × 108 mm", why:"You added the bleed on one side only."},
+     {t:"148 × 105 mm", why:"This is the trim size, without any bleed."},
+     {t:"142 × 99 mm", why:"You subtracted the bleed, but it makes the document bigger."}
    ]},
    {id:"d1u11-cp06", lesson:"d1u11-l5", level:3, q:"Sami’s business card has a phone number 1.5 mm from the bottom edge. What will the printer most likely say?", options:[
-     {t:"Move it inside the safe area", ok:true, why:"The cut can move, so important text needs a safe margin."},
-     {t:"Add bleed under the phone number", why:"Bleed is for color that touches the edge, not for text."},
-     {t:"Make the phone number bigger", why:"Bigger text near the edge is even more likely to be cut."},
-     {t:"Nothing; text may go anywhere on a business card", why:"Small cards need the safe area most."}
+     {t:"Move it inside the safe area", ok:true, why:"The cut can shift a little, so important text shouldn’t be this close to the edge."},
+     {t:"Add bleed under the phone number", why:"Bleed is for color that touches the edge. It doesn’t protect text."},
+     {t:"Make the phone number bigger", why:"Bigger text so close to the edge is even more likely to be cut."},
+     {t:"Nothing; text may go anywhere on a business card", why:"A safe area matters most on something as small as a card."}
    ]},
    {id:"d1u11-cp07", lesson:"d1u11-l6", level:2, q:"A photo 1800 pixels wide is placed 6 inches wide in a flyer. What is its effective resolution, and is it enough for close reading?", options:[
-     {t:"300 ppi; yes", ok:true, why:"1800 ÷ 6 = 300 ppi, the common target for print read up close."},
-     {t:"150 ppi; no", why:"That would be at 12 inches wide."},
-     {t:"10,800 ppi; far too much", why:"You multiplied. Divide pixels by inches."},
-     {t:"72 ppi; no, because the file says 72", why:"The ppi number stored in a file means little; the printed size matters."}
+     {t:"300 ppi; yes", ok:true, why:"Divide the pixels by the inches: 1800 ÷ 6 = 300 ppi. This is the common target for print that people read up close."},
+     {t:"150 ppi; no", why:"The photo would have 150 ppi if it were 12 inches wide."},
+     {t:"10,800 ppi; far too much", why:"You multiplied. Divide the pixels by the inches."},
+     {t:"72 ppi; no, because the file says 72", why:"The ppi number that’s stored in a file doesn’t tell you much. What matters is how big you print the photo."}
    ]},
    {id:"d1u11-cp08", lesson:"d1u11-l7", level:2, q:"A printer asks for PDF/X-1a. What must be true of your PDF?", options:[
-     {t:"CMYK and spot only, fonts embedded, no live transparency", ok:true, why:"Those are the main rules of PDF/X-1a."},
-     {t:"Screen colors with their profiles, and live transparency kept", why:"That describes PDF/X-4."},
-     {t:"Tagged for screen readers, for long-term archiving", why:"That describes PDF/UA and PDF/A, not PDF/X."},
-     {t:"Fonts left out, so the printer can choose its own", why:"Every PDF/X must embed its fonts."}
+     {t:"CMYK and spot only, fonts embedded, no live transparency", ok:true, why:"These are the main rules of PDF/X-1a."},
+     {t:"Screen colors with their profiles, and live transparency kept", why:"PDF/X-4 allows these things, but PDF/X-1a doesn’t."},
+     {t:"Tagged for screen readers, for long-term archiving", why:"Tags for screen readers belong to PDF/UA, and archiving belongs to PDF/A."},
+     {t:"Fonts left out, so the printer can choose its own", why:"Every PDF/X file must have its fonts embedded."}
    ]},
    {id:"d1u11-cp09", lesson:"d1u11-l8", level:3, q:"You approved a proof with “Saturday, June 31” on it, and 1,000 flyers were printed. What usually happens?", options:[
-     {t:"You pay for the reprint: the error was in the approved proof", ok:true, why:"After sign-off, mistakes in the approved proof are usually the customer’s."},
-     {t:"The printer pays, because printers must check every date and fact", why:"Printers check the file, not the facts in it."},
-     {t:"Nobody pays, because June dates are often confused", why:"The flyers are still wrong."},
-     {t:"The preflight software would have stopped the job", why:"Software can’t know that June has 30 days in a design."}
+     {t:"You pay for the reprint: the error was in the approved proof", ok:true, why:"After you sign off, you’re usually responsible for mistakes in the approved proof."},
+     {t:"The printer pays, because printers must check every date and fact", why:"A printer checks the file, but not whether the facts in it are right."},
+     {t:"Nobody pays, because June dates are often confused", why:"The date on the flyers is still wrong, so somebody has to pay for new ones."},
+     {t:"The preflight software would have stopped the job", why:"June has only 30 days, but preflight software doesn’t notice a wrong date in a design."}
    ]},
    {id:"d1u11-cp10", lesson:"d1u11-l9", level:2, q:"Which sentence on a flyer is an honest environmental claim (if true)?", options:[
-     {t:"“Printed on 100% recycled paper”", ok:true, why:"It is specific, and people can check it."},
-     {t:"“A green, planet-friendly flyer”", why:"Broad claims like this are hard or impossible to prove."},
-     {t:"An FSC logo added by the designer, without a certified printer", why:"The label needs an unbroken chain of custody and the printer’s license code."},
-     {t:"“Zero environmental impact”", why:"Every printed item has some impact."}
+     {t:"“Printed on 100% recycled paper”", ok:true, why:"The claim is specific, and people can check it."},
+     {t:"“A green, planet-friendly flyer”", why:"It’s hard or impossible to prove a broad claim like this."},
+     {t:"An FSC logo added by the designer, without a certified printer", why:"The FSC label needs an unbroken chain of custody and the printer’s license code."},
+     {t:"“Zero environmental impact”", why:"Every printed item has some impact on the environment."}
    ]},
    {id:"d1u11-cp11", lesson:"d1u11-l10", level:3, q:"Your final poster has a navy background to every edge and white text. Which plan is consistent?", options:[
-     {t:"3 mm bleed, words in the safe area, the shop’s template", ok:true, why:"Color to the edges needs bleed, and the phone route can’t make it."},
-     {t:"No bleed, and the phone route, because white text needs no bleed", why:"The background touches the edges, so it needs bleed."},
-     {t:"Bleed only on the top edge", why:"Bleed goes on every edge the color touches."},
-     {t:"Rich black text, so it shows on navy", why:"White text on navy is not black at all; small text is never rich black."}
+     {t:"3 mm bleed, words in the safe area, the shop’s template", ok:true, why:"Color that goes to the edges needs bleed. The shop’s template has it, and the phone route can’t make it."},
+     {t:"No bleed, and the phone route, because white text needs no bleed", why:"The text is white, but the navy background touches the edges, so the poster needs bleed."},
+     {t:"Bleed only on the top edge", why:"You need bleed on every edge that the color touches."},
+     {t:"Rich black text, so it shows on navy", why:"The text is white, so it isn’t black at all. Small text should also never be in rich black."}
    ]},
    {id:"d1u11-cp13", lesson:"d1u11-l11", level:3, q:"Your preflight finds a word 2 mm from the trim and a date that doesn’t match its weekday. What do you do?", options:[
-     {t:"Move the word inside the safe area, and ask the committee about the date", ok:true, why:"The file problem is yours to fix; the fact belongs to the client."},
+     {t:"Move the word inside the safe area, and ask the committee about the date", ok:true, why:"You can fix a problem in the file yourself, but only the client can tell you which date is right."},
      {t:"Fix both yourself, choosing the weekday that seems right", why:"Only the client knows whether the day or the date is wrong."},
-     {t:"Send it to print; the printer will fix both", why:"Printers check files, not facts, and may not move your words."},
-     {t:"Add bleed under the word so it can’t be cut", why:"Bleed is for color at the edge, not for words."}
+     {t:"Send it to print; the printer will fix both", why:"Printers check the file and not the facts, and they may not move your words."},
+     {t:"Add bleed under the word so it can’t be cut", why:"Bleed is for color at the edge. It doesn’t stop a word from being cut."}
    ]}
   ],
   codex:[
@@ -1685,424 +1685,424 @@ ICA.addUnit({
   ],
   bank:[
    {id:"d1u11-q01", lesson:"d1u11-l1", level:1, q:"What is a print run?", options:[
-     {t:"The number of copies printed in one job", ok:true, why:"A run of 200 flyers means 200 copies printed together."},
-     {t:"The time a press needs to warm up in the morning", why:"That is not what a print run means."},
-     {t:"A test print made at home before ordering", why:"That is a test print."},
-     {t:"The path the paper takes through the rollers of a press", why:"That is the paper path, not the run."}
+     {t:"The number of copies printed in one job", ok:true, why:"For example, a run of 200 flyers means that 200 copies are printed together."},
+     {t:"The time a press needs to warm up in the morning", why:"The word “run” doesn’t refer to warming up the press."},
+     {t:"A test print made at home before ordering", why:"A print like this is called a test print."},
+     {t:"The path the paper takes through the rollers of a press", why:"The route that the paper takes through a press is called the paper path."}
    ]},
    {id:"d1u11-q02", lesson:"d1u11-l1", level:2, q:"A museum needs 8,000 identical brochures with even, high-quality color. Which method usually fits best?", options:[
-     {t:"Offset printing", ok:true, why:"Setup is paid once, then each of the 8,000 copies is cheap and even."},
-     {t:"A copy shop’s digital press", why:"This is possible, but for 8,000 copies offset is usually cheaper per copy."},
-     {t:"An office printer, a few hundred copies at a time over several weeks", why:"This is far too slow, and the quality would vary."},
-     {t:"A large-format inkjet printer", why:"Those are for big single prints such as banners."}
+     {t:"Offset printing", ok:true, why:"The museum pays for the setup only once. After that, each of the 8,000 copies is cheap, and they all look the same."},
+     {t:"A copy shop’s digital press", why:"A digital press could do this, but offset is usually cheaper per copy for 8,000 copies."},
+     {t:"An office printer, a few hundred copies at a time over several weeks", why:"An office printer is far too slow for this, and the copies wouldn’t all look the same."},
+     {t:"A large-format inkjet printer", why:"These printers are made for big single prints such as banners."}
    ]},
    {id:"d1u11-q03", lesson:"d1u11-l1", level:3, q:"Priya’s poster for a yoga class will hang at a bus stop. People see it from about three meters, while waiting or walking past. What should be biggest?", options:[
-     {t:"The name of the class and the day", ok:true, why:"From three meters, people need to know what it is and when, so they decide to come closer."},
-     {t:"The full schedule for the whole term", why:"A schedule is detail for people who come closer, or for a flyer or website."},
-     {t:"The teacher’s qualifications and the studio’s history", why:"Useful, but not what makes people stop."},
-     {t:"Every line the same size, so nothing is left out", why:"With everything the same size, nothing can be read from a distance."}
+     {t:"The name of the class and the day", ok:true, why:"From three meters away, people need to see what it is and when. Then they can decide to come closer."},
+     {t:"The full schedule for the whole term", why:"A schedule is for people who come closer. You could also put it on a flyer or a website."},
+     {t:"The teacher’s qualifications and the studio’s history", why:"This is useful information, but people don’t stop at a poster because of it."},
+     {t:"Every line the same size, so nothing is left out", why:"If every line has the same size, people can’t read any of them from a distance."}
    ]},
    {id:"d1u11-q04", lesson:"d1u11-l1", level:2, q:"Before printing 300 posters with a QR code, what should you do?", options:[
-     {t:"Test-scan it from the real distance, with two phones", ok:true, why:"A code that is too small or low in contrast may not scan; testing finds this before printing."},
-     {t:"Make it as small as possible so it doesn’t spoil the design", why:"Small codes are harder to scan from a distance."},
-     {t:"Print it in a light color to match the poster", why:"Low contrast makes codes harder to scan."},
-     {t:"Leave out the web address, since the code replaces it", why:"Print the address as text too."}
+     {t:"Test-scan it from the real distance, with two phones", ok:true, why:"A code may not scan if it’s too small or low in contrast. With a test, you find out before you print 300 posters."},
+     {t:"Make it as small as possible so it doesn’t spoil the design", why:"A small code is harder to scan from a distance."},
+     {t:"Print it in a light color to match the poster", why:"A light color has low contrast, so the code is harder to scan."},
+     {t:"Leave out the web address, since the code replaces it", why:"Some people can’t scan the code, so print the address as text too."}
    ]},
    {id:"d1u11-q05", lesson:"d1u11-l1", level:1, q:"About how far from the eyes is a flyer usually read?", options:[
-     {t:"About 30 to 40 cm (12 to 16 inches)", ok:true, why:"A flyer is held in the hand."},
-     {t:"About 3 meters", why:"That is a typical distance for a poster on a wall."},
-     {t:"About 10 cm", why:"That is too close to read comfortably."},
-     {t:"It depends only on the weight of the paper", why:"Distance depends on how people use the piece, not on the paper."}
+     {t:"About 30 to 40 cm (12 to 16 inches)", ok:true, why:"People hold a flyer in their hand when they read it."},
+     {t:"About 3 meters", why:"People usually see a poster on a wall from this distance."},
+     {t:"About 10 cm", why:"It’s hard to read anything that’s so close to your eyes."},
+     {t:"It depends only on the weight of the paper", why:"The distance depends on how people use the flyer, not on its paper."}
    ]},
    {id:"d1u11-q06", lesson:"d1u11-l1", level:3, q:"A clinic wants one flyer with its opening hours, a map, five services and a phone number. How should the two sides be planned?", options:[
-     {t:"Front: name, key message and phone; back: hours, map and services", ok:true, why:"The front catches attention; the back holds details for people who turn it over."},
-     {t:"Front: everything, in small type; back: empty", why:"A crowded front has no entry point, and the back is wasted."},
-     {t:"Front: the map only; back: everything else", why:"A map alone doesn’t say what the flyer is about."},
-     {t:"Both sides exactly the same, in case people only ever look at one side", why:"That wastes half the space for details."}
+     {t:"Front: name, key message and phone; back: hours, map and services", ok:true, why:"The front makes people look, and the back has the details for those who turn the flyer over."},
+     {t:"Front: everything, in small type; back: empty", why:"On a crowded front, people don’t know where to start, and the back is wasted."},
+     {t:"Front: the map only; back: everything else", why:"If people see only a map, they don’t know what the flyer is about."},
+     {t:"Both sides exactly the same, in case people only ever look at one side", why:"The clinic would lose half of the space for its details."}
    ]},
    {id:"d1u11-q07", lesson:"d1u11-l1", level:2, q:"Why do the bright colors of a screen design often look duller in print?", options:[
-     {t:"Ink can’t reach some colors a screen makes with light", ok:true, why:"Those colors are outside the gamut of printing inks (Unit 4)."},
-     {t:"Print shops lower the color on purpose to save ink on every job", why:"The difference comes from ink and paper, not from saving."},
-     {t:"Paper fades colors within an hour of printing", why:"Fresh prints don’t fade that quickly."},
-     {t:"Printers always print in black and white first", why:"Color jobs are printed in color."}
+     {t:"Ink can’t reach some colors a screen makes with light", ok:true, why:"These colors are outside the gamut of printing inks (Unit 4)."},
+     {t:"Print shops lower the color on purpose to save ink on every job", why:"The colors look different because of the ink and the paper. The shop isn’t trying to save ink."},
+     {t:"Paper fades colors within an hour of printing", why:"Colors on a fresh print don’t fade that quickly."},
+     {t:"Printers always print in black and white first", why:"If a job is in color, the shop prints it in color right away."}
    ]},
    {id:"d1u11-q08", lesson:"d1u11-l2", level:1, q:"How many panels does a letter fold (tri-fold) have, counting both sides?", options:[
-     {t:"6", ok:true, why:"Three panels on each side of the sheet."},
-     {t:"3", why:"Three on one side, but the other side has three more."},
-     {t:"4", why:"That is a half fold."},
-     {t:"8", why:"That would need three folds."}
+     {t:"6", ok:true, why:"A letter fold has three panels on each side of the sheet, so 3 + 3 = 6."},
+     {t:"3", why:"You counted only one side. The other side has three more panels."},
+     {t:"4", why:"A half fold has four panels."},
+     {t:"8", why:"For eight panels, you’d need three folds."}
    ]},
    {id:"d1u11-q09", lesson:"d1u11-l2", level:2, q:"In a 16-page saddle-stitched booklet, which page is printed next to page 5?", options:[
-     {t:"Page 12", ok:true, why:"Pages on one side of a sheet add up to 17: 5 + 12."},
-     {t:"Page 6", why:"Pages 5 and 6 are back to back on the same sheet, not side by side."},
-     {t:"Page 11", why:"5 + 11 is 16, not 17."},
-     {t:"Page 4", why:"4 and 5 face each other when reading, but they are on different sheets here."}
+     {t:"Page 12", ok:true, why:"In a 16-page booklet, the two pages on one side of a sheet add up to 17: 5 + 12."},
+     {t:"Page 6", why:"Page 6 is on the back of page 5, so they aren’t side by side."},
+     {t:"Page 11", why:"In this booklet, the two pages have to add up to 17, but 5 + 11 is only 16."},
+     {t:"Page 4", why:"Pages 4 and 5 face each other when you read, but here they’re on different sheets."}
    ]},
    {id:"d1u11-q10", lesson:"d1u11-l2", level:3, q:"Dmitri’s club newsletter has 14 pages of content and will be stapled in the middle. What should he plan?", options:[
-     {t:"16 pages, with two extra pages", ok:true, why:"Stapled booklets come in fours; the next multiple of four is 16."},
-     {t:"14 pages, with one sheet folded differently", why:"Every folded sheet in a stapled booklet gives four pages."},
-     {t:"Perfect binding, so any page count works", why:"Perfect binding needs a thicker spine, and printers still print in multiples."},
-     {t:"12 pages, by cutting content", why:"Possible, but the question is how many pages the booklet will have with this content."}
+     {t:"16 pages, with two extra pages", ok:true, why:"The number of pages in a stapled booklet is a multiple of four, and the next one after 14 is 16."},
+     {t:"14 pages, with one sheet folded differently", why:"Every folded sheet in a stapled booklet adds four pages, however you fold it."},
+     {t:"Perfect binding, so any page count works", why:"Perfect binding needs a thicker spine, and printers still print the pages in multiples."},
+     {t:"12 pages, by cutting content", why:"Dmitri could cut some content, but the question is how many pages he needs for all of it."}
    ]},
    {id:"d1u11-q11", lesson:"d1u11-l2", level:2, q:"In an 8-page stapled booklet, where can a picture safely cross the fold from one page to the next?", options:[
-     {t:"The center spread, pages 4 and 5", ok:true, why:"It is the only spread printed side by side on one sheet."},
-     {t:"Pages 2 and 3", why:"They are on different sheets, so the picture would be split and may not line up."},
-     {t:"Pages 6 and 7", why:"They are on different sheets."},
-     {t:"Any spread, because the printer joins them", why:"Pages on different sheets can shift against each other."}
+     {t:"The center spread, pages 4 and 5", ok:true, why:"Pages 4 and 5 are the only facing pages that are printed side by side on one sheet."},
+     {t:"Pages 2 and 3", why:"Pages 2 and 3 are on different sheets, so the picture would be split, and its halves may not line up."},
+     {t:"Pages 6 and 7", why:"Pages 6 and 7 are on different sheets, so the two halves may not line up."},
+     {t:"Any spread, because the printer joins them", why:"When two pages are on different sheets, they can shift against each other."}
    ]},
    {id:"d1u11-q12", lesson:"d1u11-l2", level:1, q:"What is perfect binding?", options:[
      {t:"Gluing pages into a cover with a flat spine", ok:true, why:"Most paperback books are bound like this."},
-     {t:"Stapling folded sheets through the fold", why:"That is saddle stitching."},
-     {t:"Binding that has no mistakes at all in the page order", why:"“Perfect” is the name of the method, not a quality."},
-     {t:"Punching holes and adding a plastic coil", why:"That is coil or spiral binding."}
+     {t:"Stapling folded sheets through the fold", why:"This method is called saddle stitching."},
+     {t:"Binding that has no mistakes at all in the page order", why:"“Perfect” is only the name of the method. It doesn’t say how good the binding is."},
+     {t:"Punching holes and adding a plastic coil", why:"This method is called coil or spiral binding."}
    ]},
    {id:"d1u11-q13", lesson:"d1u11-l2", level:2, q:"A 60-page stapled catalog will be printed on thick paper. What should the designer do about creep?", options:[
-     {t:"Keep words well away from the outer edges", ok:true, why:"Inner pages end up slightly narrower after trimming; margins protect the content."},
-     {t:"Make every page a different size", why:"The printer adjusts positions; pages stay one size."},
-     {t:"Use thinner text", why:"Creep is about page position, not type weight."},
-     {t:"Nothing: creep only happens in perfect-bound books", why:"Creep is a problem of thick saddle-stitched booklets."}
+     {t:"Keep words well away from the outer edges", ok:true, why:"After trimming, the inner pages are a little narrower. If the words are far from the edge, they won’t be cut."},
+     {t:"Make every page a different size", why:"The pages all stay the same size in the design. The printer adjusts their position."},
+     {t:"Use thinner text", why:"Creep changes the position of the pages, so thinner letters don’t help."},
+     {t:"Nothing: creep only happens in perfect-bound books", why:"Creep happens in thick booklets that are saddle stitched."}
    ]},
    {id:"d1u11-q14", lesson:"d1u11-l2", level:2, q:"A walking-trail map should open in one move and lie flat, with all panels the same width. Which fold fits?", options:[
-     {t:"Z-fold", ok:true, why:"Its panels zigzag, are the same width and open in one pull."},
-     {t:"Letter fold", why:"Its panels roll inward, and one is narrower."},
-     {t:"Half fold", why:"It gives only two wide panels per side."},
-     {t:"Gatefold", why:"Its two side panels are narrower and open like doors."}
+     {t:"Z-fold", ok:true, why:"The panels of a Z-fold zigzag. They’re all the same width, and you can open them in one pull."},
+     {t:"Letter fold", why:"The panels of a letter fold roll inward, and one of them is narrower."},
+     {t:"Half fold", why:"A half fold gives you only two wide panels on each side."},
+     {t:"Gatefold", why:"The two side panels of a gatefold are narrower, and they open like doors."}
    ]},
    {id:"d1u11-q15", lesson:"d1u11-l3", level:1, q:"What size is an A4 sheet?", options:[
-     {t:"210 × 297 mm", ok:true, why:"It is the ISO 216 size used for most documents outside North America."},
-     {t:"216 × 279 mm", why:"That is US Letter."},
-     {t:"148 × 210 mm", why:"That is A5, half of A4."},
-     {t:"297 × 420 mm", why:"That is A3, twice the size of A4."}
+     {t:"210 × 297 mm", ok:true, why:"A4 is an ISO 216 size, and it’s used for most documents outside North America."},
+     {t:"216 × 279 mm", why:"These are the measurements of US Letter."},
+     {t:"148 × 210 mm", why:"These are the measurements of A5, which is half of A4."},
+     {t:"297 × 420 mm", why:"These are the measurements of A3, which is twice as big as A4."}
    ]},
    {id:"d1u11-q16", lesson:"d1u11-l3", level:2, q:"About how heavy is 24 lb bond paper, in gsm? (Bond × 3.76)", options:[
-     {t:"About 90 gsm", ok:true, why:"24 × 3.76 ≈ 90 gsm: a good letter paper."},
-     {t:"About 24 gsm", why:"Pounds and gsm are different units; convert with the factor."},
-     {t:"About 36 gsm", why:"That uses the text factor (1.48). Bond uses 3.76."},
-     {t:"About 65 gsm", why:"That uses the cover factor (2.70). Bond uses 3.76."}
+     {t:"About 90 gsm", ok:true, why:"Multiply the pounds by the factor: 24 × 3.76 ≈ 90 gsm. Paper of this weight is good for letters."},
+     {t:"About 24 gsm", why:"Pounds and gsm are different units, so you have to multiply by the factor."},
+     {t:"About 36 gsm", why:"You used the factor for text paper (1.48). For bond, it’s 3.76."},
+     {t:"About 65 gsm", why:"You used the factor for cover paper (2.70). For bond, it’s 3.76."}
    ]},
    {id:"d1u11-q17", lesson:"d1u11-l3", level:3, q:"Hana orders flyers from a printer in another country. Her local shop called the paper “100 lb gloss”. What should she ask for?", options:[
-     {t:"The weight in gsm, and whether it is text or cover", ok:true, why:"Pound numbers depend on the paper grade; gsm compares any paper directly."},
-     {t:"The same “100 lb”, because pounds are international", why:"Most of the world uses gsm, and pound weights differ by grade."},
-     {t:"Any glossy paper, because weight doesn’t matter for flyers", why:"Weight changes feel, stiffness and show-through."},
-     {t:"The thinnest paper, to save money on postage", why:"Paper that is too thin may show through and feel cheap."}
+     {t:"The weight in gsm, and whether it is text or cover", ok:true, why:"A number in pounds depends on the paper grade. With gsm, you can compare any two papers directly."},
+     {t:"The same “100 lb”, because pounds are international", why:"Most of the world uses gsm, and weights in pounds differ from grade to grade."},
+     {t:"Any glossy paper, because weight doesn’t matter for flyers", why:"The weight changes how the flyer feels, how stiff it is, and whether the back shows through."},
+     {t:"The thinnest paper, to save money on postage", why:"If the paper is too thin, the back may show through, and the flyer may feel cheap."}
    ]},
    {id:"d1u11-q18", lesson:"d1u11-l3", level:2, q:"Which A size is closest to US Tabloid (11 × 17 inches)?", options:[
-     {t:"A3", ok:true, why:"A3 is 297 × 420 mm; Tabloid is 279 × 432 mm."},
-     {t:"A4", why:"A4 is close to Letter, which is half of Tabloid."},
-     {t:"A2", why:"A2 is 420 × 594 mm, much bigger."},
-     {t:"A5", why:"A5 is 148 × 210 mm, much smaller."}
+     {t:"A3", ok:true, why:"A3 is 297 × 420 mm, and Tabloid is 279 × 432 mm."},
+     {t:"A4", why:"A4 is close to Letter, and Letter is only half as big as Tabloid."},
+     {t:"A2", why:"A2 is much bigger than Tabloid: 420 × 594 mm."},
+     {t:"A5", why:"A5 is much smaller than Tabloid: 148 × 210 mm."}
    ]},
    {id:"d1u11-q19", lesson:"d1u11-l3", level:2, q:"A 300 gsm invitation must be folded across the grain. What should you ask the printer to do?", options:[
-     {t:"Score it before folding", ok:true, why:"A pressed crease stops thick card cracking across the grain."},
-     {t:"Fold it twice to soften it", why:"Extra folds make cracking worse."},
-     {t:"Print the fold line in black", why:"A printed line doesn’t help the paper fold."},
-     {t:"Use a thinner paper of 80 gsm for the whole invitation", why:"That changes the feel completely; scoring solves the fold."}
+     {t:"Score it before folding", ok:true, why:"Scoring presses a crease into the card, so it doesn’t crack when you fold it across the grain."},
+     {t:"Fold it twice to soften it", why:"If you fold the card more often, it cracks even more."},
+     {t:"Print the fold line in black", why:"The paper doesn’t fold any better if there’s a line printed on it."},
+     {t:"Use a thinner paper of 80 gsm for the whole invitation", why:"The invitation would feel completely different. Scoring solves the problem without changing the paper."}
    ]},
    {id:"d1u11-q20", lesson:"d1u11-l3", level:1, q:"What does a paper’s opacity describe?", options:[
-     {t:"How well it hides printing on the back", ok:true, why:"Low opacity means show-through."},
-     {t:"How shiny or smooth its surface is, from matte to gloss", why:"That is its finish, such as gloss or matte."},
-     {t:"How heavy one square meter is", why:"That is grammage (gsm)."},
-     {t:"Which way its fibers run", why:"That is its grain."}
+     {t:"How well it hides printing on the back", ok:true, why:"If the opacity is low, you can see the back through the paper."},
+     {t:"How shiny or smooth its surface is, from matte to gloss", why:"How shiny or matte a paper is depends on its finish."},
+     {t:"How heavy one square meter is", why:"The weight of one square meter is called grammage (gsm)."},
+     {t:"Which way its fibers run", why:"The direction of the fibers is called the grain."}
    ]},
    {id:"d1u11-q21", lesson:"d1u11-l3", level:3, q:"An A4 poster is printed on US Letter with “Fit to page”. What usually happens?", options:[
-     {t:"The whole design shrinks, and the margins become uneven", ok:true, why:"Letter is shorter than A4, so the design is scaled down to fit its height."},
-     {t:"It prints exactly the same, because the two sizes are equal", why:"Letter is 6 mm wider and 18 mm shorter than A4."},
-     {t:"The bottom 18 mm are printed on a second sheet", why:"“Fit to page” scales the design instead."},
-     {t:"The printer refuses the job", why:"Most printers print it scaled."}
+     {t:"The whole design shrinks, and the margins become uneven", ok:true, why:"Letter is shorter than A4, so the printer makes the whole design smaller until its height fits."},
+     {t:"It prints exactly the same, because the two sizes are equal", why:"The sizes aren’t equal: Letter is 6 mm wider and 18 mm shorter than A4."},
+     {t:"The bottom 18 mm are printed on a second sheet", why:"With “Fit to page”, the printer makes the design smaller and doesn’t use a second sheet."},
+     {t:"The printer refuses the job", why:"Most printers will print the poster, but at a different size."}
    ]},
    {id:"d1u11-q22", lesson:"d1u11-l4", level:1, q:"In a CMYK color, what does “C 30” mean?", options:[
-     {t:"Cyan dots cover about 30% of the paper", ok:true, why:"Tints are printed as dots; the percentage is the coverage."},
-     {t:"The cyan ink is mixed with 70% water", why:"Ink isn’t thinned; dots cover less paper."},
-     {t:"The color has 30 shades", why:"It is a percentage of coverage."},
-     {t:"Cyan is printed 30 times on the same sheet", why:"Each ink is printed once."}
+     {t:"Cyan dots cover about 30% of the paper", ok:true, why:"A tint is printed as small dots, and the percentage says how much of the paper they cover."},
+     {t:"The cyan ink is mixed with 70% water", why:"The ink isn’t thinned with water. In a tint, its dots cover less of the paper."},
+     {t:"The color has 30 shades", why:"The number is a percentage. It says how much of the paper the ink covers."},
+     {t:"Cyan is printed 30 times on the same sheet", why:"The press prints each ink only once."}
    ]},
    {id:"d1u11-q23", lesson:"d1u11-l4", level:2, q:"Why might a long offset job use black plus one spot color instead of four-color CMYK?", options:[
-     {t:"Two inks can cost less, and the spot color matches exactly", ok:true, why:"Fewer inks mean fewer plates, and a mixed ink is always the same color."},
-     {t:"Spot colors always print faster, on every kind of press, than CMYK", why:"Speed isn’t the main reason."},
-     {t:"CMYK can’t print black", why:"It can: K is the black ink."},
-     {t:"Spot colors don’t need any paper", why:"Every ink needs paper."}
+     {t:"Two inks can cost less, and the spot color matches exactly", ok:true, why:"With fewer inks, the shop needs fewer plates. A mixed ink also has the same color every time."},
+     {t:"Spot colors always print faster, on every kind of press, than CMYK", why:"Speed isn’t the main reason for using a spot color."},
+     {t:"CMYK can’t print black", why:"CMYK can print black, because K is the black ink."},
+     {t:"Spot colors don’t need any paper", why:"Every ink has to be printed on something, spot colors too."}
    ]},
    {id:"d1u11-q24", lesson:"d1u11-l4", level:3, q:"Kwame sets a dark background to C70 M60 Y50 K100. The printer’s limit for this uncoated paper is 260%. What should he do?", options:[
-     {t:"Reduce it, for example to the printer’s own rich black", ok:true, why:"70 + 60 + 50 + 100 = 280%, which is 20% over the limit."},
-     {t:"Keep it: 280% is close enough", why:"Over the limit, ink dries slowly and can smudge."},
-     {t:"Add more yellow to balance the color, so the dark looks warmer", why:"That raises the total even more."},
+     {t:"Reduce it, for example to the printer’s own rich black", ok:true, why:"Add the four inks: 70 + 60 + 50 + 100 = 280%. The limit is 260%, so this color is 20% over it."},
+     {t:"Keep it: 280% is close enough", why:"If there’s more ink than the limit allows, it dries slowly and can smudge."},
+     {t:"Add more yellow to balance the color, so the dark looks warmer", why:"With more yellow, the total would be even higher."},
      {t:"Change only the black to 120%", why:"No ink can go above 100%."}
    ]},
    {id:"d1u11-q25", lesson:"d1u11-l4", level:2, q:"Why do Pantone guides show each color on both coated and uncoated paper?", options:[
-     {t:"The same ink looks different on the two papers", ok:true, why:"Uncoated paper absorbs ink, so colors look softer and darker."},
-     {t:"Coated paper can only take Pantone inks", why:"Both papers take many inks."},
-     {t:"Uncoated paper is used only for black", why:"Color prints on uncoated paper too."},
-     {t:"So the guide has twice as many pages for the same price", why:"The reason is how inks look on each paper."}
+     {t:"The same ink looks different on the two papers", ok:true, why:"Uncoated paper absorbs the ink, so the colors look softer and darker."},
+     {t:"Coated paper can only take Pantone inks", why:"You can print many kinds of ink on both papers."},
+     {t:"Uncoated paper is used only for black", why:"You can print in color on uncoated paper too."},
+     {t:"So the guide has twice as many pages for the same price", why:"The guide shows both because an ink doesn’t look the same on every paper."}
    ]},
    {id:"d1u11-q26", lesson:"d1u11-l4", level:2, q:"A festival wants a bright fluorescent green on its posters. How can it be printed?", options:[
-     {t:"With a fluorescent spot ink", ok:true, why:"Fluorescent colors are outside CMYK’s gamut."},
-     {t:"With a careful CMYK mix of cyan and yellow at 100%", why:"CMYK can make a strong green, but not a fluorescent one."},
-     {t:"By choosing a brighter screen color in the file", why:"The press can only print what its inks can make."},
-     {t:"By printing on glossy paper only", why:"Paper finish can’t make a fluorescent color."}
+     {t:"With a fluorescent spot ink", ok:true, why:"CMYK can’t make fluorescent colors, because they’re outside its gamut."},
+     {t:"With a careful CMYK mix of cyan and yellow at 100%", why:"This mix gives you a strong green, but it isn’t fluorescent."},
+     {t:"By choosing a brighter screen color in the file", why:"The file can have any color, but the press can print only what its inks can make."},
+     {t:"By printing on glossy paper only", why:"Glossy paper can’t make a color fluorescent."}
    ]},
    {id:"d1u11-q27", lesson:"d1u11-l4", level:3, q:"A designer sets 8 pt body text in rich black, to match a rich black headline. What is the risk?", options:[
-     {t:"The inks may not line up, so the small text looks blurry", ok:true, why:"Misregistration shows in small text; set it in plain black."},
-     {t:"The text will print in color instead of black", why:"It prints dark, but with blurred or colored edges."},
-     {t:"The headline will change color", why:"The headline is not affected."},
-     {t:"There is no risk; rich black is better for all text, at any size", why:"Rich black is for large areas, not small text."}
+     {t:"The inks may not line up, so the small text looks blurry", ok:true, why:"If the inks don’t line up, you notice it in small text. The designer should set it in plain black."},
+     {t:"The text will print in color instead of black", why:"The text would print dark, but its edges could look blurred or colored."},
+     {t:"The headline will change color", why:"The small text doesn’t change anything about the headline."},
+     {t:"There is no risk; rich black is better for all text, at any size", why:"Rich black is made for large areas, not for small text."}
    ]},
    {id:"d1u11-q28", lesson:"d1u11-l4", level:1, q:"Why can a large area of plain black (100K) look grayish?", options:[
-     {t:"One layer of black lets a little paper show through", ok:true, why:"Rich black adds other inks under it for depth."},
-     {t:"Black ink is made a little gray on purpose for large areas", why:"The ink is the same; one layer is just not deep enough."},
-     {t:"Presses can’t print large areas", why:"They can; it is about how deep one ink looks."},
-     {t:"The screen showed it wrong", why:"The effect is on paper."}
+     {t:"One layer of black lets a little paper show through", ok:true, why:"Rich black has other inks under the black, so it looks deeper."},
+     {t:"Black ink is made a little gray on purpose for large areas", why:"The ink is the same for every area, but a single layer of it isn’t deep enough."},
+     {t:"Presses can’t print large areas", why:"Presses can print large areas. The trouble is that a single ink doesn’t look very deep."},
+     {t:"The screen showed it wrong", why:"You see this effect on the printed paper, not only on a screen."}
    ]},
    {id:"d1u11-q29", lesson:"d1u11-l5", level:1, q:"What is the trim line?", options:[
-     {t:"The line where the sheet will be cut", ok:true, why:"It marks the finished size."},
-     {t:"The edge of the bleed", why:"The bleed is outside the trim line."},
+     {t:"The line where the sheet will be cut", ok:true, why:"The trim line marks the finished size of the piece."},
+     {t:"The edge of the bleed", why:"The bleed is outside the trim line, so its edge is farther out."},
      {t:"The inner edge of the safe area", why:"The safe area is inside the trim line."},
-     {t:"A decorative border printed around the page", why:"It is a cutting line, not a design element."}
+     {t:"A decorative border printed around the page", why:"The trim line shows where to cut. It isn’t part of the design."}
    ]},
    {id:"d1u11-q30", lesson:"d1u11-l5", level:2, q:"A US Letter flyer (8.5 × 11 in) needs 1/8 inch bleed. How wide is the document?", options:[
-     {t:"8.75 inches", ok:true, why:"8.5 + 0.125 + 0.125 = 8.75."},
-     {t:"8.625 inches", why:"That adds the bleed on one side only."},
-     {t:"8.5 inches", why:"That is the trim width, without bleed."},
-     {t:"9 inches", why:"That adds a quarter inch on each side."}
+     {t:"8.75 inches", ok:true, why:"The bleed goes on both sides, so add it twice: 8.5 + 0.125 + 0.125 = 8.75."},
+     {t:"8.625 inches", why:"You added the bleed on one side only."},
+     {t:"8.5 inches", why:"This is the trim width, without any bleed."},
+     {t:"9 inches", why:"You added a quarter inch on each side. The bleed is only 1/8 inch."}
    ]},
    {id:"d1u11-q31", lesson:"d1u11-l5", level:3, q:"In Ravi’s poster file, a photo fills the top half and stops exactly at the trim line on three sides. What should he change?", options:[
-     {t:"Extend the photo 3 mm past the trim into the bleed", ok:true, why:"Then a small shift in the cut still falls inside the photo."},
-     {t:"Move the whole photo inside the safe area, away from all edges", why:"Then it wouldn’t reach the edges, which is the design he wants."},
-     {t:"Draw a thin white frame around it", why:"A thin frame near the trim shows any shift in the cut."},
-     {t:"Nothing; printers always cut exactly", why:"Cuts can move slightly."}
+     {t:"Extend the photo 3 mm past the trim into the bleed", ok:true, why:"Then the cut still goes through the photo, even if it shifts a little."},
+     {t:"Move the whole photo inside the safe area, away from all edges", why:"Ravi wants the photo to reach the edges, and then it wouldn’t."},
+     {t:"Draw a thin white frame around it", why:"If there’s a thin frame near the trim, people can see every shift in the cut."},
+     {t:"Nothing; printers always cut exactly", why:"The cut can shift a little, even at a good print shop."}
    ]},
    {id:"d1u11-q32", lesson:"d1u11-l5", level:2, q:"Which part of a design needs bleed?", options:[
-     {t:"A color band that runs to both side edges", ok:true, why:"Anything that touches the trim needs bleed."},
-     {t:"A logo in the middle of the page", why:"It doesn’t touch the edge."},
-     {t:"The headline", why:"Text stays inside the safe area."},
-     {t:"A photo with a wide margin of white paper around it", why:"White around it means no bleed is needed."}
+     {t:"A color band that runs to both side edges", ok:true, why:"Any color or picture that touches the trim needs bleed."},
+     {t:"A logo in the middle of the page", why:"The logo is in the middle, so it doesn’t touch the edge."},
+     {t:"The headline", why:"A headline is text, and text stays inside the safe area."},
+     {t:"A photo with a wide margin of white paper around it", why:"The photo has white paper all around it, so it doesn’t need bleed."}
    ]},
    {id:"d1u11-q33", lesson:"d1u11-l5", level:1, q:"Where do crop marks come from in a print PDF?", options:[
-     {t:"The layout app adds them when it exports", ok:true, why:"You don’t draw them on the page."},
-     {t:"The designer draws them on the page", why:"Hand-drawn marks inside the page would be printed in the design."},
-     {t:"The printer adds them to the paper by hand", why:"They are added digitally to the file."},
-     {t:"They are part of every page size", why:"They are only added when needed."}
+     {t:"The layout app adds them when it exports", ok:true, why:"The app does this for you, so you don’t draw them on the page."},
+     {t:"The designer draws them on the page", why:"If you draw the marks inside the page, they’ll be printed as a part of the design."},
+     {t:"The printer adds them to the paper by hand", why:"Crop marks are in the digital file, so nobody has to draw them on the paper."},
+     {t:"They are part of every page size", why:"A page doesn’t always have crop marks. They’re added only when they’re needed."}
    ]},
    {id:"d1u11-q34", lesson:"d1u11-l5", level:2, q:"Why is a thin border 2 mm inside the trim a risk?", options:[
-     {t:"If the cut moves a little, the border looks uneven", ok:true, why:"A 1 mm shift makes one side clearly thicker than the other."},
-     {t:"Borders can’t be printed", why:"They can; the problem is the cut."},
-     {t:"It uses too much ink", why:"A thin border uses little ink."},
-     {t:"It makes the bleed area too large for the printer to cut", why:"Bleed is outside the trim and doesn’t change."}
+     {t:"If the cut moves a little, the border looks uneven", ok:true, why:"If the cut shifts by 1 mm, you can clearly see that one side is thicker than the other."},
+     {t:"Borders can’t be printed", why:"Borders can be printed, but the cut can cause a problem."},
+     {t:"It uses too much ink", why:"A thin border doesn’t use much ink."},
+     {t:"It makes the bleed area too large for the printer to cut", why:"The bleed is outside the trim, so a border inside doesn’t change it."}
    ]},
    {id:"d1u11-q35", lesson:"d1u11-l6", level:2, q:"A photo 2000 pixels wide is printed 5 inches wide. What is its effective resolution?", options:[
-     {t:"400 ppi", ok:true, why:"2000 ÷ 5 = 400 ppi."},
-     {t:"10,000 ppi", why:"Divide the pixels by the inches."},
-     {t:"200 ppi", why:"That would be at 10 inches."},
-     {t:"72 ppi", why:"The number stored in the file doesn’t decide this."}
+     {t:"400 ppi", ok:true, why:"Divide the pixels by the inches: 2000 ÷ 5 = 400 ppi."},
+     {t:"10,000 ppi", why:"You multiplied. Divide the pixels by the inches."},
+     {t:"200 ppi", why:"The photo would have 200 ppi if it were 10 inches wide."},
+     {t:"72 ppi", why:"A number that’s stored in the file doesn’t decide this. Work it out from the pixels and the printed width."}
    ]},
    {id:"d1u11-q36", lesson:"d1u11-l6", level:3, q:"A sports club sends a 120-pixel logo copied from its website for an A2 poster. What should you do?", options:[
-     {t:"Ask for a vector version (SVG, PDF or EPS)", ok:true, why:"A vector logo stays sharp at any size; 120 pixels is far too small."},
-     {t:"Upscale it with an app until it reaches 300 ppi", why:"Upscaling guesses details and edges stay soft."},
-     {t:"Change its ppi number to 300 in an editor", why:"That doesn’t add pixels."},
-     {t:"Use it as it is; logos are small", why:"Even a small logo on A2 needs far more pixels."}
+     {t:"Ask for a vector version (SVG, PDF or EPS)", ok:true, why:"A vector logo stays sharp at any size, and 120 pixels are far too few for a poster."},
+     {t:"Upscale it with an app until it reaches 300 ppi", why:"The app can only guess the missing details, so the edges stay soft."},
+     {t:"Change its ppi number to 300 in an editor", why:"If you change the ppi number, the logo still has only 120 pixels."},
+     {t:"Use it as it is; logos are small", why:"On an A2 poster, even a small logo needs far more pixels."}
    ]},
    {id:"d1u11-q37", lesson:"d1u11-l6", level:1, q:"What is preflight?", options:[
-     {t:"Checking a print file for problems before printing", ok:true, why:"It covers size, images, fonts, colors, lines, edges and facts."},
-     {t:"Printing the first copy of a job and throwing it away", why:"That is not preflight."},
-     {t:"Choosing paper samples", why:"Paper choice is part of the spec."},
-     {t:"Sending the file to the printer by plane", why:"The word comes from pilots’ checklists."}
+     {t:"Checking a print file for problems before printing", ok:true, why:"In preflight, you check the size, images, fonts, colors, lines, edges and facts."},
+     {t:"Printing the first copy of a job and throwing it away", why:"In preflight, you don’t print anything yet."},
+     {t:"Choosing paper samples", why:"You choose the paper when you write the spec."},
+     {t:"Sending the file to the printer by plane", why:"The word comes from the checklists that pilots use before a flight."}
    ]},
    {id:"d1u11-q38", lesson:"d1u11-l6", level:2, q:"A PDF is made on a computer that doesn’t have the font used for the headline. What happens?", options:[
-     {t:"The app replaces the font, and the layout can change", ok:true, why:"That is a missing font, and preflight warns about it."},
-     {t:"The headline is printed in the original font anyway, from the printer’s copy", why:"The font must be available to be embedded."},
-     {t:"The headline disappears without a warning, always", why:"It is usually replaced, often with a warning."},
-     {t:"The PDF becomes a PDF/X automatically", why:"Fonts don’t change the PDF version."}
+     {t:"The app replaces the font, and the layout can change", ok:true, why:"This problem is called a missing font, and preflight warns you about it."},
+     {t:"The headline is printed in the original font anyway, from the printer’s copy", why:"A font can be embedded only if it’s on the computer that makes the PDF."},
+     {t:"The headline disappears without a warning, always", why:"The font is usually replaced by another one, and you often get a warning."},
+     {t:"The PDF becomes a PDF/X automatically", why:"A missing font doesn’t change which kind of PDF you get."}
    ]},
    {id:"d1u11-q39", lesson:"d1u11-l6", level:2, q:"A poster has 7 pt thin white text on a rich black background. What is the safest change?", options:[
-     {t:"Make the white text bigger and bolder", ok:true, why:"Ink spreads into thin white strokes; bigger, bolder text stays readable."},
-     {t:"Make the white text smaller so less ink surrounds it", why:"Smaller makes the problem worse."},
-     {t:"Set the background in plain 100K", why:"That helps registration slightly but not thin strokes."},
-     {t:"Add a thin black outline to the white letters", why:"An outline fills the letters even more."}
+     {t:"Make the white text bigger and bolder", ok:true, why:"The black ink spreads into thin white strokes. Bigger, bolder letters have thicker strokes, so people can still read them."},
+     {t:"Make the white text smaller so less ink surrounds it", why:"Smaller letters have even thinner strokes, so the problem gets worse."},
+     {t:"Set the background in plain 100K", why:"With one ink, the registration gets slightly better, but the white strokes are still too thin."},
+     {t:"Add a thin black outline to the white letters", why:"An outline would fill in the white letters even more."}
    ]},
    {id:"d1u11-q40", lesson:"d1u11-l6", level:3, q:"Esi checked her flyer on screen three times and found no errors. What is the best last step before sending it?", options:[
-     {t:"Print it, read it on paper, and ask someone else to read it", ok:true, why:"People notice more on paper, and a second reader sees what you meant to write."},
-     {t:"Run a spell checker one more time", why:"Spell checkers miss wrong dates, names and numbers."},
-     {t:"Send it; three checks are enough", why:"Checking in the same way again finds the same things."},
-     {t:"Make all the text bigger, so any errors are easier to see on screen", why:"Errors are found by careful reading, not size."}
+     {t:"Print it, read it on paper, and ask someone else to read it", ok:true, why:"People notice more mistakes on paper. A second reader also sees what’s really there, not what you meant to write."},
+     {t:"Run a spell checker one more time", why:"A spell checker doesn’t find wrong dates, names or numbers."},
+     {t:"Send it; three checks are enough", why:"If Esi checks the flyer in the same way again, she’ll probably miss the same mistakes."},
+     {t:"Make all the text bigger, so any errors are easier to see on screen", why:"Esi will find errors if she reads carefully. The size of the text won’t help much."}
    ]},
    {id:"d1u11-q41", lesson:"d1u11-l7", level:1, q:"What is PDF/X?", options:[
-     {t:"A family of PDF standards for files sent to print", ok:true, why:"It is ISO 15930, with rules such as embedded fonts and an output intent."},
-     {t:"A PDF that can only be opened on the computer that made it", why:"PDF/X files open anywhere."},
-     {t:"An extra-large PDF for posters", why:"The X isn’t about size."},
-     {t:"A PDF with its fonts removed to save space", why:"PDF/X requires embedded fonts."}
+     {t:"A family of PDF standards for files sent to print", ok:true, why:"PDF/X is ISO 15930. Its rules say, for example, that fonts must be embedded and that there must be an output intent."},
+     {t:"A PDF that can only be opened on the computer that made it", why:"You can open a PDF/X file on any computer."},
+     {t:"An extra-large PDF for posters", why:"The X has nothing to do with the size of the page."},
+     {t:"A PDF with its fonts removed to save space", why:"The fonts must be embedded in a PDF/X file."}
    ]},
    {id:"d1u11-q42", lesson:"d1u11-l7", level:2, q:"A printer asks for PDF/X-4. Your design has a soft shadow behind the headline. What happens to it?", options:[
-     {t:"It can stay as live transparency", ok:true, why:"PDF/X-4 allows live transparency; the printer’s system handles it."},
-     {t:"It must be removed from the design", why:"PDF/X-4 accepts it."},
-     {t:"It will be flattened automatically, as in PDF/X-1a", why:"Flattening is required by PDF/X-1a, not X-4."},
-     {t:"It turns the whole file into RGB", why:"Transparency doesn’t change the color mode."}
+     {t:"It can stay as live transparency", ok:true, why:"PDF/X-4 allows live transparency, and the printer’s system deals with it."},
+     {t:"It must be removed from the design", why:"PDF/X-4 accepts a soft shadow, so you can keep it."},
+     {t:"It will be flattened automatically, as in PDF/X-1a", why:"PDF/X-1a requires you to flatten the shadow, but PDF/X-4 doesn’t."},
+     {t:"It turns the whole file into RGB", why:"Transparency doesn’t change the color mode of the file."}
    ]},
    {id:"d1u11-q43", lesson:"d1u11-l7", level:2, q:"Which of these is NOT allowed in a PDF/X file?", options:[
-     {t:"Comments and form fields", ok:true, why:"PDF/X forbids active content such as forms and video, and comments on the printed area."},
-     {t:"Embedded fonts", why:"Embedded fonts are required."},
-     {t:"Spot colors", why:"Spot colors are allowed."},
-     {t:"A bleed around the trim of each page", why:"Bleed is allowed and expected."}
+     {t:"Comments and form fields", ok:true, why:"PDF/X doesn’t allow active content such as forms and video, or comments on the printed area."},
+     {t:"Embedded fonts", why:"PDF/X even requires embedded fonts."},
+     {t:"Spot colors", why:"You can use spot colors in PDF/X."},
+     {t:"A bleed around the trim of each page", why:"PDF/X allows bleed, and printers expect it."}
    ]},
    {id:"d1u11-q44", lesson:"d1u11-l7", level:3, q:"Mei made a white-border flyer on her phone and saved it as a PDF. What should she tell the copy shop?", options:[
-     {t:"“RGB PDF, no bleed, white border, please print at 100%”", ok:true, why:"It tells the shop exactly what the file is and how to print it."},
-     {t:"“PDF/X-1a with 3 mm bleed”", why:"That isn’t true of a phone PDF."},
-     {t:"Nothing; all PDFs are the same", why:"Print PDFs differ in bleed and color."},
-     {t:"“Please fit it to the page so it fills the paper to the edges”", why:"That changes the size and margins, and an office-size press may not print to the edge."}
+     {t:"“RGB PDF, no bleed, white border, please print at 100%”", ok:true, why:"The shop knows what kind of file it is and how to print it."},
+     {t:"“PDF/X-1a with 3 mm bleed”", why:"A PDF from a phone isn’t a PDF/X-1a, so this wouldn’t be true."},
+     {t:"Nothing; all PDFs are the same", why:"PDFs for print can differ in their bleed and their colors."},
+     {t:"“Please fit it to the page so it fills the paper to the edges”", why:"The size and the margins would change, and an office-size press may not print to the edge."}
    ]},
    {id:"d1u11-q45", lesson:"d1u11-l7", level:2, q:"Which is true of Scribus?", options:[
-     {t:"It is free, needs a computer, and exports PDF/X with bleed", ok:true, why:"It is a free layout app for Windows, macOS and Linux."},
-     {t:"It is a phone app for editing and filtering your vacation photos", why:"Scribus is a desktop layout app."},
-     {t:"It can only export PNG pictures", why:"It exports PDF, including PDF/X."},
-     {t:"It is a print shop that sells paper", why:"It is software."}
+     {t:"It is free, needs a computer, and exports PDF/X with bleed", ok:true, why:"Scribus is a free layout app for Windows, macOS and Linux."},
+     {t:"It is a phone app for editing and filtering your vacation photos", why:"Scribus is a layout app, and you use it on a computer."},
+     {t:"It can only export PNG pictures", why:"Scribus exports PDF files, including PDF/X."},
+     {t:"It is a print shop that sells paper", why:"Scribus is a piece of software."}
    ]},
    {id:"d1u11-q46", lesson:"d1u11-l7", level:1, q:"How is PDF/A different from PDF/X?", options:[
-     {t:"PDF/A is for archiving; PDF/X is for printing", ok:true, why:"They are different ISO standards with different goals."},
-     {t:"PDF/A is the newer version of PDF/X", why:"They are separate standards."},
-     {t:"PDF/A is for A paper sizes; PDF/X is for US paper sizes", why:"The letters aren’t about paper size."},
-     {t:"There is no difference", why:"Their rules and goals differ."}
+     {t:"PDF/A is for archiving; PDF/X is for printing", ok:true, why:"PDF/A and PDF/X are different ISO standards, and they have different goals."},
+     {t:"PDF/A is the newer version of PDF/X", why:"Neither one replaces the other, because they’re separate standards."},
+     {t:"PDF/A is for A paper sizes; PDF/X is for US paper sizes", why:"The letters have nothing to do with paper sizes."},
+     {t:"There is no difference", why:"The two standards have different rules and different goals."}
    ]},
    {id:"d1u11-q47", lesson:"d1u11-l8", level:1, q:"What is a proof?", options:[
-     {t:"A sample of the job to check before printing", ok:true, why:"You approve it or send corrections."},
-     {t:"The bill for a print job", why:"That is an invoice."},
-     {t:"Evidence that the printer is certified to print the job", why:"That is a certificate."},
-     {t:"The first box of finished copies", why:"Proofs come before the full run."}
+     {t:"A sample of the job to check before printing", ok:true, why:"You look at the proof, and then you approve it or send corrections."},
+     {t:"The bill for a print job", why:"The bill for a job is called an invoice."},
+     {t:"Evidence that the printer is certified to print the job", why:"A document that shows a printer is certified is called a certificate."},
+     {t:"The first box of finished copies", why:"You get a proof before all the copies are printed."}
    ]},
    {id:"d1u11-q48", lesson:"d1u11-l8", level:2, q:"You want to check that the panels of a letter-fold brochure are in the right order. Which proof helps most?", options:[
-     {t:"A hard proof, folded by hand", ok:true, why:"Folding a printout shows the real panel order."},
-     {t:"A soft proof, viewed on a phone or laptop", why:"A flat screen view doesn’t show how panels fold."},
-     {t:"A contract proof", why:"It is made for color; a simple printout is enough for folds."},
-     {t:"A quote", why:"A quote is a price."}
+     {t:"A hard proof, folded by hand", ok:true, why:"When you fold a printout, you see the real order of the panels."},
+     {t:"A soft proof, viewed on a phone or laptop", why:"A phone or a laptop shows the pages flat, so you can’t see how the panels fold."},
+     {t:"A contract proof", why:"A contract proof is made for checking color. A simple printout is enough to check the folds."},
+     {t:"A quote", why:"A quote only tells you the price."}
    ]},
    {id:"d1u11-q49", lesson:"d1u11-l8", level:3, q:"Lucía’s quote request says: “200 flyers, A5, nice paper, 4/4, soon.” What must she add or fix?", options:[
-     {t:"The paper weight and finish, bleed, and a real date", ok:true, why:"“Nice paper” and “soon” are vague; bleed changes the file."},
-     {t:"Nothing; this is a complete spec", why:"The printer would have to guess the paper and deadline."},
-     {t:"Only the color of the envelope", why:"Flyers don’t need envelopes."},
-     {t:"A list of every font she used, with their version numbers", why:"Fonts are embedded in the PDF; the spec is about the order."}
+     {t:"The paper weight and finish, bleed, and a real date", ok:true, why:"“Nice paper” and “soon” are too vague. The printer also has to know about the bleed, because it changes the file."},
+     {t:"Nothing; this is a complete spec", why:"The printer would have to guess which paper she wants and when she needs the flyers."},
+     {t:"Only the color of the envelope", why:"Lucía is ordering flyers, so she doesn’t need envelopes."},
+     {t:"A list of every font she used, with their version numbers", why:"The fonts are embedded in the PDF. The spec describes the order."}
    ]},
    {id:"d1u11-q50", lesson:"d1u11-l8", level:2, q:"What does “1/1” mean in a print spec?", options:[
-     {t:"One ink, usually black, on both sides", ok:true, why:"The numbers are front, then back: one ink on each side."},
-     {t:"One copy of one page", why:"The numbers are inks, not copies."},
-     {t:"Full color on the front only", why:"That is 4/0: four inks on the front, none on the back."},
-     {t:"One proof, sent by email before printing", why:"Proofs are listed separately."}
+     {t:"One ink, usually black, on both sides", ok:true, why:"The first number is for the front and the second is for the back, so there’s one ink on each side."},
+     {t:"One copy of one page", why:"The numbers tell you how many inks are used, not how many copies."},
+     {t:"Full color on the front only", why:"For this, you’d write 4/0: four inks on the front and none on the back."},
+     {t:"One proof, sent by email before printing", why:"The spec lists proofs separately."}
    ]},
    {id:"d1u11-q51", lesson:"d1u11-l8", level:2, q:"Two shops quote the same spec. One is cheaper. What should you check before choosing?", options:[
-     {t:"What each quote includes: proofs, delivery, tax", ok:true, why:"A lower price may leave out costs the other includes."},
-     {t:"Which shop has the nicer logo and the friendlier website", why:"That says little about the job."},
-     {t:"Nothing; always choose the cheaper one", why:"Hidden costs can change the total."},
-     {t:"Whether you can order ten times more", why:"Order what you need."}
+     {t:"What each quote includes: proofs, delivery, tax", ok:true, why:"One price may be lower because it leaves out costs that the other quote includes."},
+     {t:"Which shop has the nicer logo and the friendlier website", why:"A logo and a website don’t tell you much about how the shop will do the job."},
+     {t:"Nothing; always choose the cheaper one", why:"There may be hidden costs that change the total."},
+     {t:"Whether you can order ten times more", why:"Order only as many as you need."}
    ]},
    {id:"d1u11-q52", lesson:"d1u11-l8", level:3, q:"After making five corrections, Ana sends the file back without checking it again. What is the risk?", options:[
-     {t:"A correction may have moved or changed something else", ok:true, why:"Compare the old and new versions before sending."},
-     {t:"There is no risk, because corrections can only fix things", why:"Changes can cause new problems, such as text pushed off the grid."},
-     {t:"The printer will refuse a second file", why:"Printers expect corrected files."},
-     {t:"The file will lose its bleed", why:"Not usually; the bigger risk is an accidental change."}
+     {t:"A correction may have moved or changed something else", ok:true, why:"Ana should compare the old version with the new one before she sends it."},
+     {t:"There is no risk, because corrections can only fix things", why:"A correction can cause a new problem. For example, some text may be pushed off the grid."},
+     {t:"The printer will refuse a second file", why:"Printers expect to get corrected files."},
+     {t:"The file will lose its bleed", why:"The bleed usually stays. It’s more likely that something else was changed by accident."}
    ]},
    {id:"d1u11-q53", lesson:"d1u11-l9", level:1, q:"What is greenwashing?", options:[
-     {t:"Making something seem greener than it really is", ok:true, why:"It uses vague words, empty symbols or claims that can’t be proven."},
-     {t:"Washing the printing plates with a green cleaner after each job", why:"That is not what the word means."},
-     {t:"Printing with green ink", why:"Ink color is not greenwashing."},
-     {t:"Recycling paper twice", why:"That is recycling."}
+     {t:"Making something seem greener than it really is", ok:true, why:"Greenwashing uses vague words, empty symbols or claims that nobody can prove."},
+     {t:"Washing the printing plates with a green cleaner after each job", why:"The word has nothing to do with cleaning."},
+     {t:"Printing with green ink", why:"Green ink is only a color, so it isn’t greenwashing."},
+     {t:"Recycling paper twice", why:"If you recycle paper twice, you’re recycling, not greenwashing."}
    ]},
    {id:"d1u11-q54", lesson:"d1u11-l9", level:2, q:"What does the FSC Recycled label mean?", options:[
-     {t:"It is made from 100% recycled fiber", ok:true, why:"FSC Recycled is for all-recycled material."},
-     {t:"The product must be recycled after use", why:"The label is about what the paper is made of."},
-     {t:"All the fiber comes from certified forests", why:"That is FSC 100%."},
-     {t:"Any paper with some recycled fiber in it", why:"Mixed material is FSC Mix."}
+     {t:"It is made from 100% recycled fiber", ok:true, why:"The label FSC Recycled is only for products where all of the material is recycled."},
+     {t:"The product must be recycled after use", why:"The label tells you what the paper is made of, not what to do with it later."},
+     {t:"All the fiber comes from certified forests", why:"If all the fiber comes from certified forests, the label says FSC 100%."},
+     {t:"Any paper with some recycled fiber in it", why:"If only some of the fiber is recycled, the label is FSC Mix."}
    ]},
    {id:"d1u11-q55", lesson:"d1u11-l9", level:3, q:"A sports club isn’t sure whether 150 or 400 flyers will be used. Which plan is most sustainable?", options:[
-     {t:"Print 150 digitally now; reprint if they run out", ok:true, why:"Print on demand avoids boxes of unused flyers."},
-     {t:"Print all 400 on an offset press, because each copy is cheaper", why:"Unused copies are waste, whatever they cost."},
-     {t:"Print 400 on recycled paper", why:"Recycled paper helps, but unused copies still waste it."},
-     {t:"Print none and hope people hear about it", why:"The flyer has a job to do."}
+     {t:"Print 150 digitally now; reprint if they run out", ok:true, why:"If the club prints only what it needs now, it won’t have boxes of unused flyers."},
+     {t:"Print all 400 on an offset press, because each copy is cheaper", why:"Each copy is cheaper, but the flyers that nobody uses are still waste."},
+     {t:"Print 400 on recycled paper", why:"Recycled paper helps, but the club would still waste it on flyers that nobody uses."},
+     {t:"Print none and hope people hear about it", why:"The club still needs to tell people, so it needs some flyers."}
    ]},
    {id:"d1u11-q56", lesson:"d1u11-l9", level:2, q:"Why might a repair café flyer say “every first Saturday” instead of one date?", options:[
-     {t:"Leftover flyers stay useful for months", ok:true, why:"Undated wording keeps copies from becoming waste."},
-     {t:"Dates are not allowed on flyers in many places", why:"Dates are fine when the event is one-off."},
-     {t:"It uses less ink", why:"The amount of ink is about the same."},
-     {t:"It looks more modern", why:"The reason is waste, not style."}
+     {t:"Leftover flyers stay useful for months", ok:true, why:"The flyers don’t go out of date after one event, so they don’t become waste."},
+     {t:"Dates are not allowed on flyers in many places", why:"Flyers can have dates on them, and for a one-time event they should."},
+     {t:"It uses less ink", why:"Both versions use about the same amount of ink."},
+     {t:"It looks more modern", why:"The café wants to avoid waste. Style isn’t the reason."}
    ]},
    {id:"d1u11-q57", lesson:"d1u11-l9", level:2, q:"What do the US FTC Green Guides say about claims like “eco-friendly”?", options:[
-     {t:"Avoid broad claims; make specific, provable ones", ok:true, why:"Broad claims are hard or impossible to substantiate."},
-     {t:"Use them on every product", why:"The guides warn against them."},
-     {t:"They are fine on any product if the words are printed in green", why:"Color doesn’t make a claim true."},
-     {t:"They apply only to food", why:"They apply to environmental marketing claims in general."}
+     {t:"Avoid broad claims; make specific, provable ones", ok:true, why:"It’s hard or impossible to prove a broad claim like “eco-friendly”."},
+     {t:"Use them on every product", why:"The guides warn companies against claims like this."},
+     {t:"They are fine on any product if the words are printed in green", why:"Green letters don’t make a claim true."},
+     {t:"They apply only to food", why:"The guides are about environmental claims in marketing in general."}
    ]},
    {id:"d1u11-q58", lesson:"d1u11-l9", level:3, q:"A one-day festival flyer is planned with plastic lamination and glitter. What is the better choice?", options:[
-     {t:"Leave both off; they do no job and can hinder recycling", ok:true, why:"Use special finishes only where they are needed, such as wipe-clean menus."},
-     {t:"Keep them both, and add the words “eco-friendly” to the back", why:"A vague claim doesn’t change the finish."},
-     {t:"Laminate both sides to make it last longer", why:"A one-day flyer doesn’t need to last."},
-     {t:"Add more glitter so people keep it", why:"Glitter is usually plastic or metal."}
+     {t:"Leave both off; they do no job and can hinder recycling", ok:true, why:"Use special finishes only where people need them, for example on menus that have to be wiped clean."},
+     {t:"Keep them both, and add the words “eco-friendly” to the back", why:"The flyer would still have plastic and glitter on it."},
+     {t:"Laminate both sides to make it last longer", why:"The festival lasts only one day, so the flyer doesn’t need to last long."},
+     {t:"Add more glitter so people keep it", why:"Glitter is usually made of plastic or metal."}
    ]},
    {id:"d1u11-q59", lesson:"d1u11-l10", level:2, q:"What should a print plan settle before the design starts?", options:[
-     {t:"Size, quantity, paper and the route to a file", ok:true, why:"They decide the page size, bleed and how colors must be set."},
-     {t:"The headline typeface", why:"Important, but it comes after the job is defined."},
-     {t:"The color of one symbol", why:"That is a detail for later."},
-     {t:"The words of the thank-you email to the printer", why:"It is useful, but it is not a planning decision."}
+     {t:"Size, quantity, paper and the route to a file", ok:true, why:"These things decide the page size, the bleed and how you have to set the colors."},
+     {t:"The headline typeface", why:"The typeface is important, but you choose it after you’ve described the job."},
+     {t:"The color of one symbol", why:"You can decide on small details like this later."},
+     {t:"The words of the thank-you email to the printer", why:"A thank-you email is nice, but it doesn’t affect the design."}
    ]},
    {id:"d1u11-q60", lesson:"d1u11-l10", level:3, q:"Your poster has a white border and nothing touches the edges. Which route can work for a copy shop?", options:[
-     {t:"The phone route: PNG to PDF, sent as “RGB PDF, no bleed”", ok:true, why:"No bleed is needed, so a simple PDF can be enough."},
-     {t:"Only a PDF/X-1a made in a layout app, with crop marks and bleed", why:"This is possible, but not necessary for this simple job."},
-     {t:"Only a press check", why:"A press check is a kind of proof, not a route to a file."},
-     {t:"Renaming the PNG to .pdf", why:"Renaming doesn’t make a PDF."}
+     {t:"The phone route: PNG to PDF, sent as “RGB PDF, no bleed”", ok:true, why:"The poster doesn’t need bleed, so a simple PDF can be enough."},
+     {t:"Only a PDF/X-1a made in a layout app, with crop marks and bleed", why:"You could do this, but a simple job like this doesn’t need it."},
+     {t:"Only a press check", why:"At a press check, you look at the first printed sheets. You still need a file before that."},
+     {t:"Renaming the PNG to .pdf", why:"A new name doesn’t turn a PNG into a PDF."}
    ]},
    {id:"d1u11-q61", lesson:"d1u11-l10", level:3, q:"Which print plan is NOT consistent?", options:[
-     {t:"A dark background to every edge, via the phone route", ok:true, why:"Color to the edges needs bleed, which the phone route can’t make."},
-     {t:"A white-border flyer, phone route, copy shop", why:"Consistent: no bleed is needed."},
-     {t:"A full-bleed poster in the shop’s template, PDF proof", why:"Consistent: the template includes bleed."},
-     {t:"A 16-page program in Scribus, PDF/X-4, saddle stitched", why:"Consistent: 16 is a multiple of four."}
+     {t:"A dark background to every edge, via the phone route", ok:true, why:"Color that goes to the edges needs bleed, and the phone route can’t make it."},
+     {t:"A white-border flyer, phone route, copy shop", why:"A flyer with a white border needs no bleed, so this plan works."},
+     {t:"A full-bleed poster in the shop’s template, PDF proof", why:"The shop’s template includes the bleed, so this plan works."},
+     {t:"A 16-page program in Scribus, PDF/X-4, saddle stitched", why:"The number 16 is a multiple of four, so this plan works."}
    ]},
    {id:"d1u11-q62", lesson:"d1u11-l10", level:2, q:"Where does the note to the printer about quantity and paper belong?", options:[
-     {t:"In your message or order, not on the design", ok:true, why:"The printed piece is for readers; the spec is for the printer."},
-     {t:"In small text at the very bottom of the poster itself", why:"It would be printed on every copy."},
-     {t:"In the bleed area", why:"The bleed is cut off, but notes don’t belong in the artwork."},
-     {t:"In the file name only", why:"File names are easy to miss; send a clear spec."}
+     {t:"In your message or order, not on the design", ok:true, why:"The poster or flyer is for its readers, and the spec is for the printer."},
+     {t:"In small text at the very bottom of the poster itself", why:"The note would be printed on every copy."},
+     {t:"In the bleed area", why:"The bleed is cut off, but a note still doesn’t belong in the artwork."},
+     {t:"In the file name only", why:"People easily miss a file name, so send a clear spec."}
    ]},
    {id:"d1u11-q63", lesson:"d1u11-l11", level:2, q:"How can you test whether your final poster works at a distance, without a print shop?", options:[
-     {t:"Show it at real size, or print it at home, and step back", ok:true, why:"Real size at the real distance is the honest test."},
-     {t:"Look at it as a small thumbnail on your phone, held at arm’s length", why:"A thumbnail is much smaller than the real poster."},
-     {t:"Count the words", why:"Word count alone doesn’t show readability."},
-     {t:"Ask an AI to rate it", why:"A test with your own eyes at the real distance is more reliable."}
+     {t:"Show it at real size, or print it at home, and step back", ok:true, why:"You need to see the poster at its real size and from the real distance."},
+     {t:"Look at it as a small thumbnail on your phone, held at arm’s length", why:"A thumbnail is much smaller than the real poster, so you can’t judge it like this."},
+     {t:"Count the words", why:"You can count the words and still not know if people can read them."},
+     {t:"Ask an AI to rate it", why:"It’s more reliable to look at the poster yourself from the real distance."}
    ]},
    {id:"d1u11-q64", lesson:"d1u11-l10", level:1, q:"In a print job, what comes right after preflight?", options:[
-     {t:"Making the PDF the printer asks for", ok:true, why:"Check the file, then export the final PDF."},
-     {t:"Agreeing the spec and the price with the printer", why:"That comes first."},
-     {t:"Choosing the paper size", why:"That is part of the spec, at the start."},
-     {t:"Printing the full run", why:"The proof and sign-off come first."}
+     {t:"Making the PDF the printer asks for", ok:true, why:"After you’ve checked the file, you export the final PDF."},
+     {t:"Agreeing the spec and the price with the printer", why:"You agree on the spec and the price at the very beginning."},
+     {t:"Choosing the paper size", why:"The paper size is part of the spec, so you choose it at the start."},
+     {t:"Printing the full run", why:"You check the proof and sign off before the full run is printed."}
    ]},
    {id:"d1u11-q65", lesson:"d1u11-l11", level:2, q:"Your final poster has a dark background. In the Design Lab, what fills the bleed?", options:[
-     {t:"The page Background color", ok:true, why:"The lab fills the bleed with the page Background, so a dark page runs to every edge."},
-     {t:"White, always", why:"Only a white Background leaves the bleed white."},
-     {t:"Nothing; the lab has no bleed", why:"Bleed and trim shows the bleed band around the page."},
-     {t:"Every shape on the page, stretched to the edge", why:"Shapes stay where you put them."}
+     {t:"The page Background color", ok:true, why:"The lab fills the bleed with the page Background, so a dark background goes past every edge."},
+     {t:"White, always", why:"The bleed is white only if the page Background is white."},
+     {t:"Nothing; the lab has no bleed", why:"The lab does have a bleed. Bleed and trim shows it as a band around the page."},
+     {t:"Every shape on the page, stretched to the edge", why:"The lab leaves your shapes where you put them."}
    ]},
    {id:"d1u11-q66", lesson:"d1u11-l11", level:3, q:"While preflighting, you find that August 21 is a Thursday in the market’s year, but the poster says Friday. What should you do?", options:[
-     {t:"Ask the committee which is right, the day or the date", ok:true, why:"Facts belong to the client. Ask before anything is printed."},
-     {t:"Change it to Thursday yourself", why:"Maybe the date is wrong, not the day. Only the committee knows."},
-     {t:"Leave it; readers will work it out", why:"A wrong date on 100 posters is the most expensive kind of mistake."},
-     {t:"Remove the day and keep only the date", why:"That hides the problem; the committee still needs to know."}
+     {t:"Ask the committee which is right, the day or the date", ok:true, why:"Only the client can say which one is right, so ask before anything is printed."},
+     {t:"Change it to Thursday yourself", why:"Maybe the day is right and the date is wrong. Only the committee knows."},
+     {t:"Leave it; readers will work it out", why:"If 100 posters have the wrong date, you may have to print them all again. That’s the most expensive kind of mistake."},
+     {t:"Remove the day and keep only the date", why:"The date may still be wrong, so the committee needs to know about it."}
    ]},
    {id:"d1u11-q67", lesson:"d1u11-l11", level:2, q:"What is the best way to compare your starting poster with your final one in the Design Lab?", options:[
-     {t:"Open the comparison and drag the wipe slider", ok:true, why:"The wipe shows both versions in the same place, so every change is easy to see."},
-     {t:"Delete the starting version first", why:"Then there is nothing to compare."},
-     {t:"Look at the final version only, and remember the first", why:"Memory misses small changes."},
-     {t:"Export both as PNGs and print them on the same sheet", why:"It can work, but the wipe in the lab is quicker and more exact."}
+     {t:"Open the comparison and drag the wipe slider", ok:true, why:"With the slider, you see both versions in the same place, so you can easily spot every change."},
+     {t:"Delete the starting version first", why:"If you delete the first version, you can’t compare anything."},
+     {t:"Look at the final version only, and remember the first", why:"You’ll miss small changes if you compare from memory."},
+     {t:"Export both as PNGs and print them on the same sheet", why:"You could do this, but the slider in the lab is quicker and more accurate."}
    ]},
    {id:"d1u11-q68", lesson:"d1u11-l11", level:2, q:"Which part of the message to the printer is missing here? “100 A4 posters on 170 gsm silk. PDF with 3 mm bleed attached. We need them by August 14.”", options:[
-     {t:"The proof you want", ok:true, why:"Ask for a proof, such as a PDF proof, before the run is printed."},
-     {t:"The quantity", why:"It says 100."},
-     {t:"The paper", why:"It says 170 gsm silk."},
-     {t:"The deadline", why:"It says August 14."}
+     {t:"The proof you want", ok:true, why:"Ask for a proof, such as a PDF proof, before all the copies are printed."},
+     {t:"The quantity", why:"The message gives the quantity: 100 posters."},
+     {t:"The paper", why:"The message names the paper: 170 gsm silk."},
+     {t:"The deadline", why:"The message gives the deadline: August 14."}
    ]},
    {id:"d1u11-q69", lesson:"d1u11-l11", level:1, q:"In this unit’s final poster, why does every word stay inside the green safe line?", options:[
-     {t:"The cut can move a little, and words near the edge may be cut", ok:true, why:"The safe area keeps words away from where the blade may cut."},
-     {t:"The green line is the edge of the paper", why:"That is the dashed trim line."},
-     {t:"Printers can’t print near the edge at all", why:"With bleed, color can go right to the edge."},
-     {t:"It makes the poster use less ink", why:"The safe area is about the cut, not ink."}
+     {t:"The cut can move a little, and words near the edge may be cut", ok:true, why:"In the safe area, your words are far enough away from the place where the blade may cut."},
+     {t:"The green line is the edge of the paper", why:"The edge of the paper is the dashed trim line, not the green line."},
+     {t:"Printers can’t print near the edge at all", why:"If there’s bleed, color can go right to the edge."},
+     {t:"It makes the poster use less ink", why:"The safe area protects words from the cut. It doesn’t change how much ink you use."}
    ]},
    {id:"d1u11-q70", lesson:"d1u11-l10", level:2, q:"Why test the plan’s background and text colors in the lab before building the poster?", options:[
-     {t:"A failing color is cheap to change before the whole poster depends on it", ok:true, why:"Testing first saves rework, as printers test before a long run."},
-     {t:"The lab can’t check contrast on a finished poster", why:"It can; testing early just saves work."},
-     {t:"Copy shops require a color test file", why:"They don’t; the test is for you."},
-     {t:"Colors look the same on screen and paper, so one test is enough", why:"Screen and paper differ; the test checks contrast, not the final print color."}
+     {t:"A failing color is cheap to change before the whole poster depends on it", ok:true, why:"If you test the colors first, you don’t have to change a finished poster. Printers also test before a long run."},
+     {t:"The lab can’t check contrast on a finished poster", why:"The lab can check a finished poster too, but you save work if you test early."},
+     {t:"Copy shops require a color test file", why:"Copy shops don’t ask for a test file. You do this test for yourself."},
+     {t:"Colors look the same on screen and paper, so one test is enough", why:"A screen and paper show colors differently. The test checks only the contrast, not the final color in print."}
    ]}
   ]
 });

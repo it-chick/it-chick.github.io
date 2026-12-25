@@ -165,49 +165,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l1-x1", after:3, type:"mcq", q:"How was the *Diamond Sutra* of 868 printed?", options:[
-      {t:"From movable metal type, one block for each character", why:"Movable metal type came much later. The 868 book was printed from carved blocks."},
-      {t:"From wooden blocks, each carved with a whole page", ok:true, why:"That is woodblock printing, the first way to print many copies of a page."},
-      {t:"From a flat stone with a greasy drawing", why:"That is lithography, invented in 1796."},
-      {t:"By copying each page by hand", why:"It is printed. That is why it matters in the history of printing."}
+      {t:"From movable metal type, one block for each character", why:"Movable metal type came much later. The 868 book was printed from carved wooden blocks."},
+      {t:"From wooden blocks, each carved with a whole page", ok:true, why:"The printer carved a whole page into each wooden block. Woodblock printing was the first way to print many copies of a page."},
+      {t:"From a flat stone with a greasy drawing", why:"Printing from a drawing on stone is called lithography, and it was only invented in 1796."},
+      {t:"By copying each page by hand", why:"The *Diamond Sutra* was printed, not copied by hand. That’s why it matters so much in the history of printing."}
     ]},
     {id:"d1u2-l1-x2", after:4, type:"mcq", q:"What is a common explanation for why movable type spread so quickly in Europe after about 1450?", options:[
-      {t:"European printers were the first to use paper", why:"Paper came to Europe from China, through the Islamic world, long before Gutenberg."},
-      {t:"Latin script needs only a few dozen letters and signs, so type can be reused easily", ok:true, why:"A printer can keep large amounts of a small set of letters. Chinese needs thousands of characters."},
-      {t:"Woodblocks could not print pictures, so Europe needed a new method", why:"Woodblocks print pictures very well, as Japanese prints show."},
-      {t:"Gutenberg’s press was powered by steam engines, which made it faster than any press before", why:"His press was worked by hand. Steam-powered presses came in the 1800s."}
+      {t:"European printers were the first to use paper", why:"Europeans weren’t the first to use paper. It came to them from China, through the Islamic world, long before Gutenberg."},
+      {t:"Latin script needs only a few dozen letters and signs, so type can be reused easily", ok:true, why:"With so few different letters, a printer can keep plenty of each one and use them again and again. Chinese needs thousands of characters."},
+      {t:"Woodblocks could not print pictures, so Europe needed a new method", why:"Woodblocks can print pictures very well. Japanese prints are a good example."},
+      {t:"Gutenberg’s press was powered by steam engines, which made it faster than any press before", why:"Gutenberg’s press was worked by hand. Steam-powered presses only came in the 1800s."}
     ]},
     {id:"d1u2-l1-x3", after:4, type:"order", q:"Put these steps in the history of printing in order, from earliest to latest.", items:[
-      {t:"The Diamond Sutra is printed from woodblocks in China", why:"This happened in 868. It is the oldest dated printed book."},
-      {t:"Bi Sheng makes movable type from baked clay", why:"This happened in the 1040s, in China."},
-      {t:"Jikji is printed with movable metal type in Korea", why:"This happened in 1377."},
-      {t:"Gutenberg’s Bible is finished in Mainz", why:"This happened around 1455."},
-      {t:"Senefelder invents lithography in Munich", why:"This happened in 1796."}
+      {t:"The Diamond Sutra is printed from woodblocks in China", why:"The *Diamond Sutra* was printed in 868. It’s the oldest printed book with a date in it."},
+      {t:"Bi Sheng makes movable type from baked clay", why:"Bi Sheng made his clay type in China in the 1040s."},
+      {t:"Jikji is printed with movable metal type in Korea", why:"*Jikji* was printed in Korea in 1377, before Gutenberg’s Bible."},
+      {t:"Gutenberg’s Bible is finished in Mainz", why:"Gutenberg’s Bible was finished around 1455."},
+      {t:"Senefelder invents lithography in Munich", why:"Senefelder invented lithography in 1796."}
     ]},
     {id:"d1u2-l1-x4", after:2, type:"match", q:"Match each writing tool to the mark it makes.", pairs:[
-      ["A cut reed pressed into wet clay","Wedge shapes","Cuneiform got its name from these wedges."],
-      ["A soft brush","Strokes that swell and taper","Pressure changes the width of the stroke."],
-      ["A broad pen held at one angle","Thick and thin strokes in a regular pattern","The wide edge makes thick strokes, the narrow edge thin ones."],
-      ["A ballpoint pen","Lines of even width","The ball leaves the same width in every direction."]
+      ["A cut reed pressed into wet clay","Wedge shapes","A reed pressed into clay leaves a small wedge. Cuneiform writing got its name from these wedges."],
+      ["A soft brush","Strokes that swell and taper","A soft brush spreads when you press harder, so the stroke gets wider."],
+      ["A broad pen held at one angle","Thick and thin strokes in a regular pattern","The wide edge of the pen makes thick strokes, and the narrow edge makes thin ones."],
+      ["A ballpoint pen","Lines of even width","A ballpoint’s tiny ball leaves a line of the same width in every direction."]
     ]},
     {id:"d1u2-l1-x5", after:7, type:"mcq", q:"Why does lithography work?", options:[
-      {t:"The printer carves away everything except the picture", why:"That is woodblock printing. In lithography, nothing is carved."},
-      {t:"Oil and water don’t mix, so oily ink sticks only to the greasy drawing", ok:true, why:"The wet stone pushes the ink away; the greasy lines hold it."},
-      {t:"Each letter is a separate piece of metal", why:"That is movable type."},
-      {t:"A camera copies the picture onto a metal plate, which is then inked and printed", why:"Photographic methods came later. Lithography uses a drawing on stone."}
+      {t:"The printer carves away everything except the picture", why:"Carving away the background is how woodblock printing works. In lithography, nothing is carved."},
+      {t:"Oil and water don’t mix, so oily ink sticks only to the greasy drawing", ok:true, why:"The wet parts of the stone push the oily ink away, and the greasy lines hold it."},
+      {t:"Each letter is a separate piece of metal", why:"Separate metal letters are used in printing with movable type, not in lithography."},
+      {t:"A camera copies the picture onto a metal plate, which is then inked and printed", why:"Photographic methods came later. In lithography, the picture is drawn on stone."}
     ]},
     {id:"d1u2-l1-x6", after:10, type:"sort", q:"Does each choice help a street poster from the 1890s, or work against it?", buckets:["Helps","Works against it"], items:[
-      {t:"One large, lively figure", b:0, why:"One strong image reads in a second."},
-      {t:"The event name in large, hand-drawn letters", b:0, why:"Passers-by can read it from several steps away."},
-      {t:"Three paragraphs explaining the program", b:1, why:"Nobody reads paragraphs while walking past."},
-      {t:"Bright colors against a plain background", b:0, why:"They stand out from a gray wall."},
-      {t:"Twelve small pictures of different acts", b:1, why:"Many small images compete, and none reads from far away."},
-      {t:"The date printed very small in a corner", b:1, why:"People need the date; it should be easy to find."}
+      {t:"One large, lively figure", b:0, why:"People walking past can take in one strong image in a second."},
+      {t:"The event name in large, hand-drawn letters", b:0, why:"If the name is large, people passing by can read it from several steps away."},
+      {t:"Three paragraphs explaining the program", b:1, why:"Nobody stops to read three paragraphs while walking past."},
+      {t:"Bright colors against a plain background", b:0, why:"Bright colors stand out from a gray wall, so people notice the poster."},
+      {t:"Twelve small pictures of different acts", b:1, why:"Twelve small pictures compete with each other, and you can’t make out any of them from far away."},
+      {t:"The date printed very small in a corner", b:1, why:"People need the date to come to the event, so it should be easy to find."}
     ]},
     {id:"d1u2-l1-x7", after:9, type:"mcq", q:"What do *ukiyo-e* prints in Japan, Posada’s printed sheets in Mexico and the Ravi Varma Press in India have in common?", options:[
-      {t:"All three were printed with movable metal type", why:"Ukiyo-e used woodblocks, Posada’s pictures were printed from engraved or etched plates, and the Ravi Varma Press used lithography."},
-      {t:"New printing methods brought images to many people cheaply", ok:true, why:"Each one made pictures that ordinary people could buy."},
-      {t:"They were made mainly for museums and for rich collectors who wanted rare objects", why:"They were made to be cheap and popular. Museums collected them much later."},
-      {t:"They all happened in the same decade", why:"They cover more than two hundred years."}
+      {t:"All three were printed with movable metal type", why:"Only movable type uses separate metal letters. Ukiyo-e used woodblocks, Posada’s pictures were printed from engraved or etched plates, and the Ravi Varma Press used lithography."},
+      {t:"New printing methods brought images to many people cheaply", ok:true, why:"All three made pictures that ordinary people could afford to buy."},
+      {t:"They were made mainly for museums and for rich collectors who wanted rare objects", why:"These prints were made to be cheap and popular. Museums only collected them much later."},
+      {t:"They all happened in the same decade", why:"These prints weren’t made at the same time. Together they cover more than two hundred years."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -339,48 +339,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l2-x1", after:0, type:"mcq", q:"What did the Arts and Crafts movement mainly object to?", options:[
-      {t:"Cheap, carelessly made factory goods and dull factory work", ok:true, why:"Its members wanted well-made, honest objects and satisfying work."},
-      {t:"Hand-made furniture and books", why:"They valued hand work. That was the point of the movement."},
-      {t:"Patterns based on plants", why:"Plant patterns were one of their main subjects."},
-      {t:"The use of strong colors and patterns in homes and public buildings", why:"They used rich colors in textiles and wallpapers."}
+      {t:"Cheap, carelessly made factory goods and dull factory work", ok:true, why:"The members of the movement wanted well-made, honest objects and work that people could enjoy."},
+      {t:"Hand-made furniture and books", why:"The members of the movement valued hand work. They wanted more of it, not less."},
+      {t:"Patterns based on plants", why:"They liked plant patterns. Plants were one of the main subjects in their designs."},
+      {t:"The use of strong colors and patterns in homes and public buildings", why:"They had nothing against strong colors. Their own textiles and wallpapers were full of rich ones."}
     ]},
     {id:"d1u2-l2-x2", after:1, type:"mcq", q:"Which description fits a book from William Morris’s Kelmscott Press?", options:[
-      {t:"Plain white pages with small sans-serif type and lots of empty space around the text", why:"That describes later, modernist books, not Morris’s."},
-      {t:"Dense dark type, decorated borders and large decorated first letters", ok:true, why:"Morris modeled his books on early printed books."},
-      {t:"Photographs printed in full color on glossy paper", why:"Kelmscott books used woodcut pictures, not color photographs."},
-      {t:"Pages produced by a computer layout program", why:"The press worked in the 1890s, by hand."}
+      {t:"Plain white pages with small sans-serif type and lots of empty space around the text", why:"Plain pages with small sans-serif type are typical of later, modernist books, not of Morris’s."},
+      {t:"Dense dark type, decorated borders and large decorated first letters", ok:true, why:"Morris modeled his books on early printed books, which had dense type and a lot of decoration."},
+      {t:"Photographs printed in full color on glossy paper", why:"Kelmscott books had woodcut pictures, not color photographs."},
+      {t:"Pages produced by a computer layout program", why:"The Kelmscott Press worked by hand in the 1890s, long before computers."}
     ]},
     {id:"d1u2-l2-x3", after:2, type:"mcq", q:"What does the Japanese word *mingei*, coined in 1925, refer to?", options:[
-      {t:"Expensive objects made by famous artists for the emperor and his court", why:"Mingei means the opposite: everyday things made by ordinary people whose names we often don’t know."},
-      {t:"Crafts of the people: plain, useful objects for everyday life", ok:true, why:"Yanagi Sōetsu and his friends found beauty in this everyday work."},
-      {t:"Factory-made copies of European furniture", why:"Mingei valued hand work and local tradition."},
-      {t:"A style of poster printed in Paris", why:"Mingei is about everyday crafts in Japan."}
+      {t:"Expensive objects made by famous artists for the emperor and his court", why:"*Mingei* means the opposite: everyday things made by ordinary people whose names we often don’t know."},
+      {t:"Crafts of the people: plain, useful objects for everyday life", ok:true, why:"Yanagi Sōetsu and his friends found beauty in the plain, useful things that people made for daily life."},
+      {t:"Factory-made copies of European furniture", why:"*Mingei* is about work done by hand and local tradition, so factory copies don’t fit."},
+      {t:"A style of poster printed in Paris", why:"*Mingei* is about everyday crafts in Japan, not posters in Paris."}
     ]},
     {id:"d1u2-l2-x4", after:5, type:"match", q:"Match each local name of Art Nouveau to where it was used.", pairs:[
-      ["Jugendstil","Germany","Named after the magazine *Jugend* (“youth”)."],
-      ["Secession style","Vienna","Named after the artists’ group that broke away in Vienna."],
-      ["Modernisme","Catalonia","The Catalan form, seen in Barcelona’s buildings."],
-      ["Stile Liberty","Italy","Named after a London store that sold the style."]
+      ["Jugendstil","Germany","The German name comes from the magazine *Jugend* (“youth”)."],
+      ["Secession style","Vienna","The Vienna style was named after the Secession, a group of artists who broke away there."],
+      ["Modernisme","Catalonia","*Modernisme* is the Catalan form of Art Nouveau. You can see it in Barcelona’s buildings."],
+      ["Stile Liberty","Italy","Italians named the style after a London store that sold it."]
     ]},
     {id:"d1u2-l2-x5", after:6, type:"mcq", q:"Which idea did many European artists take from Japanese prints?", options:[
-      {t:"Heavy shading and careful perspective to make everything look three-dimensional", why:"The prints used flat color. That was what felt new."},
-      {t:"Flat areas of color, strong outlines and unusual cropping", ok:true, why:"These features appear in many Art Nouveau posters."},
-      {t:"Photographs combined with type", why:"That came later, in the 1920s."},
-      {t:"Using only black and white", why:"The prints they admired were in color."}
+      {t:"Heavy shading and careful perspective to make everything look three-dimensional", why:"Japanese prints used flat color instead of shading, and that was what felt new to European artists."},
+      {t:"Flat areas of color, strong outlines and unusual cropping", ok:true, why:"You can see all three of these features in many Art Nouveau posters."},
+      {t:"Photographs combined with type", why:"Artists only started to combine photographs with type later, in the 1920s."},
+      {t:"Using only black and white", why:"The Japanese prints that European artists admired were in color."}
     ]},
     {id:"d1u2-l2-x6", after:7, type:"sort", q:"Sort each item by movement.", buckets:["Arts and Crafts","Art Nouveau"], items:[
-      {t:"Hand-printed books with dense borders", b:0, why:"Morris’s Kelmscott Press made books like these."},
-      {t:"A tall theater poster with a halo-like arch behind the actor", b:1, why:"That describes Mucha’s *Gismonda* poster."},
-      {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard designed them."},
-      {t:"The belief that work should give the maker pleasure and pride", b:0, why:"Morris took this idea from Ruskin."},
-      {t:"A name taken from a Paris store opened in 1895", b:1, why:"The style was named after Siegfried Bing’s store, the Maison de l’Art Nouveau."},
-      {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"This was Morris’s firm."}
+      {t:"Hand-printed books with dense borders", b:0, why:"William Morris’s Kelmscott Press made books like these."},
+      {t:"A tall theater poster with a halo-like arch behind the actor", b:1, why:"Mucha’s *Gismonda* poster looks like this, with an arch like a halo behind the actor."},
+      {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard designed these entrances in the Art Nouveau style."},
+      {t:"The belief that work should give the maker pleasure and pride", b:0, why:"William Morris took this idea from Ruskin."},
+      {t:"A name taken from a Paris store opened in 1895", b:1, why:"The store was Siegfried Bing’s Maison de l’Art Nouveau, and the style was named after it."},
+      {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"William Morris’s company made these wallpapers."}
     ]},
     {id:"d1u2-l2-x7", after:12, type:"mcq", q:"A volunteer wants a notice about a changed bus route in full Art Nouveau style, with a curly frame around every line. What is the best advice?", options:[
-      {t:"Go ahead, because a beautiful notice is always read more carefully than a plain one", why:"Decoration can slow people down when they need facts quickly."},
-      {t:"Keep the route changes plain; add decoration only if it doesn’t slow reading", ok:true, why:"The job is information. Mood is less important here."},
-      {t:"Use a different decorative style for each line", why:"That would make it even harder to read."},
-      {t:"Leave out the details and just show the decoration", why:"Then the notice can’t do its job."}
+      {t:"Go ahead, because a beautiful notice is always read more carefully than a plain one", why:"When people need facts quickly, a lot of decoration can slow them down."},
+      {t:"Keep the route changes plain; add decoration only if it doesn’t slow reading", ok:true, why:"People read this notice to find their bus, so clear information matters more here than mood."},
+      {t:"Use a different decorative style for each line", why:"A different style for each line would make the notice even harder to read."},
+      {t:"Leave out the details and just show the decoration", why:"Without the details, nobody would find out how the bus route has changed."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -506,52 +506,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l3-x1", after:0, type:"mcq", q:"What did many modernist designers mean by “form follows function”?", options:[
-      {t:"Shape should come from the job, the materials and the method", ok:true, why:"That is how they used Sullivan’s phrase."},
-      {t:"Every design must be symmetrical", why:"Many modernists preferred asymmetric layouts."},
-      {t:"Designs should copy the proportions and forms of ancient Greek and Roman buildings", why:"Modernists wanted to stop copying old styles."},
-      {t:"Function doesn’t matter as long as the form is new", why:"That is the opposite of the phrase."}
+      {t:"Shape should come from the job, the materials and the method", ok:true, why:"The phrase comes from Sullivan. Modernists used it to say that a thing’s use, materials and method should decide its shape."},
+      {t:"Every design must be symmetrical", why:"Many modernists actually preferred asymmetric layouts."},
+      {t:"Designs should copy the proportions and forms of ancient Greek and Roman buildings", why:"Modernists wanted to stop copying old styles, including Greek and Roman ones."},
+      {t:"Function doesn’t matter as long as the form is new", why:"The phrase says the opposite: the form should come from the function."}
     ]},
     {id:"d1u2-l3-x2", after:1, type:"order", q:"Put these events in the history of the Bauhaus in order.", items:[
-      {t:"Walter Gropius founds the school in Weimar", why:"This happened in 1919."},
-      {t:"The school moves to Dessau", why:"This happened in 1925."},
-      {t:"The school reopens in Berlin after Dessau closes it", why:"This happened in 1932."},
-      {t:"The teachers close the school for good after a police raid", why:"This happened in 1933."}
+      {t:"Walter Gropius founds the school in Weimar", why:"Gropius founded the Bauhaus in Weimar in 1919."},
+      {t:"The school moves to Dessau", why:"The Bauhaus moved from Weimar to Dessau in 1925."},
+      {t:"The school reopens in Berlin after Dessau closes it", why:"The Bauhaus reopened in Berlin in 1932, after Dessau had closed it."},
+      {t:"The teachers close the school for good after a police raid", why:"The teachers closed the Bauhaus in 1933, after the police raid."}
     ]},
     {id:"d1u2-l3-x3", after:3, type:"mcq", q:"What is a serif?", options:[
-      {t:"A small finishing stroke at the end of a letter’s main strokes", ok:true, why:"Letters without these strokes are called sans serif."},
-      {t:"The empty space inside a letter such as o, a or e, which keeps it open", why:"That space is called a counter."},
-      {t:"A letter written in lowercase", why:"Lowercase and uppercase letters can both have serifs."},
-      {t:"A thick bar used as decoration on a poster", why:"A bar is a shape, not part of a letter."}
+      {t:"A small finishing stroke at the end of a letter’s main strokes", ok:true, why:"These small strokes are called serifs. Letters without them are called sans serif."},
+      {t:"The empty space inside a letter such as o, a or e, which keeps it open", why:"The empty space inside a letter is called a counter."},
+      {t:"A letter written in lowercase", why:"Both lowercase and uppercase letters can have serifs, so a serif isn’t a kind of letter."},
+      {t:"A thick bar used as decoration on a poster", why:"A decorative bar is a separate shape. A serif is part of a letter."}
     ]},
     {id:"d1u2-l3-x4", after:4, type:"mcq", q:"According to Tschichold’s New Typography, how should a designer show what matters most on a page?", options:[
-      {t:"With decorative borders and ornaments around the most important line", why:"The New Typography rejected decoration."},
-      {t:"With contrast of size and weight, in an asymmetric layout", ok:true, why:"Size, weight and space do the work that decoration used to do."},
+      {t:"With decorative borders and ornaments around the most important line", why:"The New Typography rejected decoration, so borders and ornaments don’t fit."},
+      {t:"With contrast of size and weight, in an asymmetric layout", ok:true, why:"Older designers often used decoration to show what mattered. Tschichold used size, weight and space instead."},
       {t:"By centering every line", why:"Tschichold argued against centering everything, at least in this period."},
-      {t:"By using a different typeface for each line", why:"He preferred one sans-serif family."}
+      {t:"By using a different typeface for each line", why:"Tschichold preferred to use one sans-serif family for the whole page."}
     ]},
     {id:"d1u2-l3-x5", after:8, type:"match", q:"Match each movement to its main features.", pairs:[
-      ["Constructivism","Diagonals, red and black, photomontage","Russian designers after 1917 used them for energy and politics."],
-      ["De Stijl","Only horizontal and vertical lines, primary colors","The Dutch group kept to a strict set of elements."],
-      ["Art Deco","Sunbursts, zigzags, steps and shine","It used geometry as decoration."],
-      ["Bauhaus graphics","Basic shapes, lowercase sans serif, asymmetric layout","Herbert Bayer’s workshop used these from 1925."]
+      ["Constructivism","Diagonals, red and black, photomontage","Russian designers used these features after 1917 to give their political work energy."],
+      ["De Stijl","Only horizontal and vertical lines, primary colors","The Dutch artists of De Stijl allowed themselves only a few elements, such as straight lines and primary colors."],
+      ["Art Deco","Sunbursts, zigzags, steps and shine","Art Deco used geometric shapes like these as decoration."],
+      ["Bauhaus graphics","Basic shapes, lowercase sans serif, asymmetric layout","Herbert Bayer’s workshop at the Bauhaus used these features from 1925."]
     ]},
     {id:"d1u2-l3-x6", after:8, type:"mcq", q:"Which statement about Art Deco is accurate?", options:[
-      {t:"It rejected all decoration", why:"It used geometric decoration such as sunbursts and zigzags."},
-      {t:"It was named after a 1925 Paris exhibition and spread worldwide", ok:true, why:"Its buildings and posters appear from New York to Mumbai."},
-      {t:"It was a style used only in France, mostly for expensive furniture and jewelry", why:"It spread to many cities, including Shanghai, Havana and Mumbai."},
-      {t:"It began at the Bauhaus", why:"The Bauhaus and Art Deco were different movements."}
+      {t:"It rejected all decoration", why:"Art Deco was full of decoration. It used geometric shapes such as sunbursts and zigzags."},
+      {t:"It was named after a 1925 Paris exhibition and spread worldwide", ok:true, why:"You can find Art Deco buildings and posters from New York to Mumbai."},
+      {t:"It was a style used only in France, mostly for expensive furniture and jewelry", why:"Art Deco spread to many cities outside France, including Shanghai, Havana and Mumbai."},
+      {t:"It began at the Bauhaus", why:"Art Deco didn’t come from the Bauhaus. They were two different movements."}
     ]},
     {id:"d1u2-l3-x7", after:10, type:"mcq", q:"You want a poster to feel full of movement and energy. Which choice helps most?", options:[
-      {t:"Center every element and make all shapes the same size", why:"That feels calm and formal."},
-      {t:"Put a strong shape on a diagonal", ok:true, why:"Diagonals suggest movement and tension, as Constructivist posters show."},
-      {t:"Add a thin border around the edge", why:"A border frames the page but doesn’t add movement."},
-      {t:"Use only pale colors that are close to each other", why:"Low contrast makes a page feel quiet."}
+      {t:"Center every element and make all shapes the same size", why:"A centered layout with equal shapes feels calm and formal, not energetic."},
+      {t:"Put a strong shape on a diagonal", ok:true, why:"A diagonal shape looks as if it’s moving or about to fall. Constructivist posters use this effect."},
+      {t:"Add a thin border around the edge", why:"A border frames the page, but it doesn’t add any movement."},
+      {t:"Use only pale colors that are close to each other", why:"Pale colors that are close to each other have low contrast, so the page feels quiet."}
     ]},
     {id:"d1u2-l3-x8", after:13, type:"mcq", q:"What did later critics say about the modernist claim that one style was right for everyone?", options:[
-      {t:"That it was correct, so local traditions should be replaced", why:"Critics argued the opposite."},
-      {t:"That it could sideline local traditions, and that no style is neutral", ok:true, why:"Every style carries the values of the people who made it."},
-      {t:"That modernism was only about furniture", why:"Modernism covered posters, books, buildings and more."},
-      {t:"That modernism never really spread beyond Germany and a few other European countries", why:"It spread widely, especially after 1933."}
+      {t:"That it was correct, so local traditions should be replaced", why:"Critics argued the opposite: one style isn’t right for everyone."},
+      {t:"That it could sideline local traditions, and that no style is neutral", ok:true, why:"Every style carries the values of the people who made it, so it can push other traditions aside."},
+      {t:"That modernism was only about furniture", why:"Modernism was about much more than furniture. It covered posters, books, buildings and other things."},
+      {t:"That modernism never really spread beyond Germany and a few other European countries", why:"Modernism did spread widely, especially after 1933."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -709,41 +709,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l4-x1", after:1, type:"mcq", q:"Which set of features belongs to Swiss Style?", options:[
-      {t:"Hand-drawn curving letters, flowing hair and decorative frames", why:"Those are Art Nouveau features."},
-      {t:"A grid, sans-serif type set flush left, and white space", ok:true, why:"Swiss designers used these for clarity and order."},
-      {t:"Letters cut from newspapers, photocopied and glued together on the page", why:"That is a punk method, from the 1970s."},
-      {t:"Dense dark type and borders of vines", why:"That describes Arts and Crafts books."}
+      {t:"Hand-drawn curving letters, flowing hair and decorative frames", why:"Curving letters, flowing hair and decorative frames are typical of Art Nouveau."},
+      {t:"A grid, sans-serif type set flush left, and white space", ok:true, why:"Swiss designers used a grid, plain type and white space to make their pages clear and orderly."},
+      {t:"Letters cut from newspapers, photocopied and glued together on the page", why:"Cutting letters out of newspapers is a punk method from the 1970s."},
+      {t:"Dense dark type and borders of vines", why:"Dense dark type and vine borders are typical of Arts and Crafts books."}
     ]},
     {id:"d1u2-l4-x2", after:2, type:"match", q:"Match each typeface to its description.", pairs:[
-      ["Neue Haas Grotesk","The 1957 name of the typeface renamed Helvetica in 1960","Stempel renamed it to sell it outside Switzerland."],
-      ["Univers","Adrian Frutiger’s 1957 family, with numbered weights and widths","Numbers replaced names such as “bold condensed”."],
-      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","It is a geometric sans serif, from the previous lesson."],
-      ["Inter","A free grotesque sans serif in the Design Lab","It follows the Helvetica tradition."]
+      ["Neue Haas Grotesk","The 1957 name of the typeface renamed Helvetica in 1960","Stempel changed the name to Helvetica so that the typeface would sell outside Switzerland."],
+      ["Univers","Adrian Frutiger’s 1957 family, with numbered weights and widths","Frutiger gave each version a number instead of a name such as “bold condensed”."],
+      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","You met Futura in the last lesson. It’s a geometric sans serif, so its letters are based on simple shapes."],
+      ["Inter","A free grotesque sans serif in the Design Lab","Inter follows the tradition of Helvetica, which is also a grotesque sans serif."]
     ]},
     {id:"d1u2-l4-x3", after:3, type:"mcq", q:"In a layout grid, what is a gutter?", options:[
-      {t:"The empty space around the edges of the page", why:"That is the margin."},
-      {t:"The gap between two columns", ok:true, why:"Gutters keep columns of text from running into each other."},
-      {t:"One cell where a column meets a row, used to place images", why:"That is a module."},
-      {t:"A line under a heading", why:"That is a rule, not part of the grid."}
+      {t:"The empty space around the edges of the page", why:"The empty space around the edges of a page is called the margin."},
+      {t:"The gap between two columns", ok:true, why:"A gutter keeps the text in one column from running into the text in the next."},
+      {t:"One cell where a column meets a row, used to place images", why:"A single cell of the grid is called a module."},
+      {t:"A line under a heading", why:"A line under a heading is called a rule, and it isn’t part of the grid."}
     ]},
-    {id:"d1u2-l4-x4", after:4, type:"number", q:"The Design Lab’s plain event flyer is an A5 page 420 points wide, with margins of 28 on each side, 6 columns and gutters of 10. How wide is one column? Give the answer to one decimal place.", answer:52.3, tol:0.15, unit:"points", why:"420 − 28 − 28 = 364. Five gutters: 5 × 10 = 50. 364 − 50 = 314. 314 ÷ 6 ≈ 52.3 points.", wrongs:[{v:60.7, tol:0.15, why:"You divided 364 by 6 and forgot to take away the gutters."},{v:61.7, tol:0.15, why:"You took away the gutters but not the margins."},{v:50.7, tol:0.15, why:"You counted six gutters. Six columns have only five gaps between them."}]},
+    {id:"d1u2-l4-x4", after:4, type:"number", q:"The Design Lab’s plain event flyer is an A5 page 420 points wide, with margins of 28 on each side, 6 columns and gutters of 10. How wide is one column? Give the answer to one decimal place.", answer:52.3, tol:0.15, unit:"points", why:"First take away both margins: 420 − 28 − 28 = 364. Six columns have five gutters: 5 × 10 = 50. That leaves 364 − 50 = 314, and 314 ÷ 6 ≈ 52.3 points.", wrongs:[{v:60.7, tol:0.15, why:"You divided 364 by 6. Before you divide, take away the gutters too."},{v:61.7, tol:0.15, why:"You took away the gutters, but you forgot the margins."},{v:50.7, tol:0.15, why:"You counted six gutters, but there are only five gaps between six columns."}]},
     {id:"d1u2-l4-x5", after:8, type:"mcq", q:"Why did the Tokyo 1964 team design sport pictograms?", options:[
-      {t:"So that visitors who didn’t read Japanese or English could find their way", ok:true, why:"Simple figures work across languages."},
-      {t:"Because printing words was too expensive in the 1960s, even for large public events", why:"Words were printed too. The pictograms helped people across languages."},
-      {t:"To copy the pictograms of Munich 1972", why:"Munich came eight years later and built on Tokyo’s idea."},
-      {t:"To replace the Olympic rings", why:"The emblem kept the rings."}
+      {t:"So that visitors who didn’t read Japanese or English could find their way", ok:true, why:"You can understand a simple figure of a swimmer or a runner in any language."},
+      {t:"Because printing words was too expensive in the 1960s, even for large public events", why:"The team printed words too. The pictograms were there to help people who spoke different languages."},
+      {t:"To copy the pictograms of Munich 1972", why:"The Munich games came eight years after Tokyo and built on Tokyo’s idea."},
+      {t:"To replace the Olympic rings", why:"The pictograms didn’t replace the rings. The Tokyo emblem still had them."}
     ]},
     {id:"d1u2-l4-x6", after:11, type:"mcq", q:"A blog says a famous poster “uses the golden ratio, which is why it works”, and shows rectangles drawn over it. What is the best response?", options:[
-      {t:"Accept it, because all great designs follow the golden ratio in some way", why:"Many such claims fail when someone measures carefully."},
-      {t:"Ask for real measurements; many such claims fail when checked", ok:true, why:"Markowsky found most famous examples didn’t survive measurement."},
-      {t:"Reject the golden ratio as fake mathematics", why:"The ratio is real. The claims about where it appears are the problem."},
-      {t:"Redraw your own work until it fits the rectangles", why:"Design for the content, not for a ratio you can’t check."}
+      {t:"Accept it, because all great designs follow the golden ratio in some way", why:"Many claims about the golden ratio turn out to be wrong when someone measures carefully."},
+      {t:"Ask for real measurements; many such claims fail when checked", ok:true, why:"Anyone can draw rectangles over a picture. When Markowsky checked the most famous examples, most of them didn’t survive measurement."},
+      {t:"Reject the golden ratio as fake mathematics", why:"The golden ratio itself is real mathematics. The problem is the claims about where it appears."},
+      {t:"Redraw your own work until it fits the rectangles", why:"Your layout should fit your content, not a ratio that you can’t check."}
     ]},
     {id:"d1u2-l4-x7", after:14, type:"mcq", q:"A designer is setting a poster in Arabic. A colleague insists all text must be flush left, “as in Swiss Style”. What is the better advice?", options:[
-      {t:"Agree, because flush left is a universal rule of good design", why:"Flush left comes from left-to-right writing."},
-      {t:"Line the Arabic text up on the right, and keep the grid for order", ok:true, why:"Arabic runs right to left, so a right edge is the natural starting line."},
-      {t:"Center all the text, because the rules of a grid can’t work for Arabic", why:"Grids work for any script."},
-      {t:"Avoid using a grid at all for Arabic posters", why:"A grid helps any layout."}
+      {t:"Agree, because flush left is a universal rule of good design", why:"Flush left makes sense for scripts that run from left to right. Arabic doesn’t, so the rule isn’t universal."},
+      {t:"Line the Arabic text up on the right, and keep the grid for order", ok:true, why:"Arabic runs from right to left, so readers look for the start of each line on the right."},
+      {t:"Center all the text, because the rules of a grid can’t work for Arabic", why:"A grid can work for any script, including Arabic."},
+      {t:"Avoid using a grid at all for Arabic posters", why:"A grid helps to organize any layout, so there’s no reason to avoid it for Arabic."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -890,47 +890,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l5-x1", after:0, type:"mcq", q:"Which description of a design source is the most precise and respectful?", options:[
-      {t:"“Tribal African symbols”", why:"“Tribal” describes from the outside, and “African” covers 54 countries."},
-      {t:"“Asante adinkra symbols from Ghana”", ok:true, why:"It names the people, the tradition and the place."},
-      {t:"“Exotic ethnic patterns from somewhere in the south”", why:"“Exotic” and “ethnic” are vague and treat the culture as strange."},
-      {t:"“Old folk art that never changes and belongs to everyone”", why:"Traditions change and have living artists; some designs are not free to use."}
+      {t:"“Tribal African symbols”", why:"“Tribal” is a word that outsiders use, and “African” could mean any of 54 countries."},
+      {t:"“Asante adinkra symbols from Ghana”", ok:true, why:"This description names the people, the tradition and the place."},
+      {t:"“Exotic ethnic patterns from somewhere in the south”", why:"“Exotic” and “ethnic” are vague words, and they treat the culture as something strange."},
+      {t:"“Old folk art that never changes and belongs to everyone”", why:"Traditions do change, and living artists work in them. Some designs also aren’t free for everyone to use."}
     ]},
     {id:"d1u2-l5-x2", after:1, type:"mcq", q:"In the Arabic calligraphic system that developed from the 900s to the 1200s, what is the unit for measuring letters?", options:[
-      {t:"The width of the page", why:"The unit comes from the pen, not the page."},
-      {t:"A diamond-shaped dot made by the tip of the reed pen", ok:true, why:"Letter heights and widths are measured in these dots."},
-      {t:"The height of a capital letter in a modern printed sans-serif typeface", why:"This system is centuries older than printed sans serifs."},
-      {t:"There was no unit; each calligrapher wrote freely", why:"Proportion was central to the tradition."}
+      {t:"The width of the page", why:"Calligraphers took their unit from the pen, not from the page."},
+      {t:"A diamond-shaped dot made by the tip of the reed pen", ok:true, why:"The pen makes a dot, and the height and width of each letter are measured in these dots."},
+      {t:"The height of a capital letter in a modern printed sans-serif typeface", why:"This system is centuries older than printed sans-serif type."},
+      {t:"There was no unit; each calligrapher wrote freely", why:"Good proportion was central to this tradition, so calligraphers did measure their letters."}
     ]},
     {id:"d1u2-l5-x3", after:2, type:"order", q:"Put the steps for drawing an eight-point star in order.", items:[
-      {t:"Draw a circle and mark its center", why:"Everything else depends on the circle."},
-      {t:"Draw four lines through the center to mark 8 equal points", why:"The points control the star."},
-      {t:"Join every other point to make a square", why:"This makes the first square."},
-      {t:"Join the other four points to make a second square", why:"It is turned 45 degrees from the first."},
-      {t:"Trace the outline of both squares together", why:"The outline is the star."}
+      {t:"Draw a circle and mark its center", why:"Start with the circle, because every other step depends on it."},
+      {t:"Draw four lines through the center to mark 8 equal points", why:"These 8 points decide where the corners of the star will be."},
+      {t:"Join every other point to make a square", why:"Joining every other point gives you the first square."},
+      {t:"Join the other four points to make a second square", why:"The second square is turned 45 degrees from the first."},
+      {t:"Trace the outline of both squares together", why:"When you trace around both squares together, you get the star."}
     ]},
     {id:"d1u2-l5-x4", after:5, type:"mcq", q:"What makes Hangul unusual among writing systems?", options:[
-      {t:"It was designed on purpose, with consonants shaped like the mouth", ok:true, why:"King Sejong’s scholars created it in 1443 and explained it in 1446."},
-      {t:"It was the first writing system in the world, even older than cuneiform from Mesopotamia", why:"Hangul dates from the 1400s. Cuneiform is about 5,000 years old."},
-      {t:"It has no vowels, only consonants, and readers guess the sounds", why:"Hangul has letters for vowels."},
-      {t:"It can only be written with a brush", why:"It is written with any tool, and printed and typed every day."}
+      {t:"It was designed on purpose, with consonants shaped like the mouth", ok:true, why:"King Sejong’s scholars created Hangul in 1443 and explained how it works in 1446."},
+      {t:"It was the first writing system in the world, even older than cuneiform from Mesopotamia", why:"Hangul dates from the 1400s. Cuneiform is far older, at about 5,000 years."},
+      {t:"It has no vowels, only consonants, and readers guess the sounds", why:"Hangul does have letters for vowels, so readers don’t have to guess."},
+      {t:"It can only be written with a brush", why:"You can write Hangul with any tool, and people print and type it every day."}
     ]},
     {id:"d1u2-l5-x5", after:9, type:"match", q:"Match each tradition to its people or place.", pairs:[
-      ["Adinkra stamped cloth","Asante, Ghana","Symbols are stamped with carved calabash stamps."],
-      ["Bogolanfini (mud cloth)","Mali","Patterns are painted with fermented mud."],
-      ["Block-printed cotton","Rajasthan, India","Towns such as Sanganer and Bagru are known for it."],
-      ["Formline art","Northwest Coast of North America","Haida, Tlingit, Tsimshian and other nations make it."]
+      ["Adinkra stamped cloth","Asante, Ghana","The Asante stamp the symbols onto the cloth with stamps carved from calabash."],
+      ["Bogolanfini (mud cloth)","Mali","In Mali, people paint the patterns on the cloth with fermented mud."],
+      ["Block-printed cotton","Rajasthan, India","Towns in Rajasthan such as Sanganer and Bagru are known for this cloth."],
+      ["Formline art","Northwest Coast of North America","Haida, Tlingit, Tsimshian and other nations of the Northwest Coast make formline art."]
     ]},
     {id:"d1u2-l5-x6", after:6, type:"mcq", q:"Why do modern designers often point to Japanese kamon when they talk about logos?", options:[
-      {t:"They use many colors and fine details that need a large size", why:"Most kamon are one color and simple."},
-      {t:"They are one color, simple, and clear at any size", ok:true, why:"Those are the same tests a good logo must pass."},
-      {t:"They were the first logos ever made for companies", why:"Kamon were family crests. Logos for companies came much later."},
-      {t:"They are free for any company to copy and use", why:"Crests belong to families. Learn from them; don’t copy them."}
+      {t:"They use many colors and fine details that need a large size", why:"Most kamon are simple and use only one color."},
+      {t:"They are one color, simple, and clear at any size", ok:true, why:"A good logo has to pass the same tests, so designers can learn a lot from kamon."},
+      {t:"They were the first logos ever made for companies", why:"Kamon were family crests. Companies only started to use logos much later."},
+      {t:"They are free for any company to copy and use", why:"Kamon belong to families. You can learn from them, but don’t copy them."}
     ]},
     {id:"d1u2-l5-x7", after:11, type:"mcq", q:"A company wants to use a Northwest Coast crest design on its product. What is the most respectful approach?", options:[
-      {t:"Find a crest online and change one or two lines so it is “different enough”", why:"It still imitates a design that belongs to a family or clan."},
-      {t:"Work with an Indigenous artist, with permission and fair pay", ok:true, why:"The community decides how its designs are used."},
-      {t:"Use it, because traditional designs are free for anyone to use", why:"Many designs belong to families or clans, whatever the law says."},
-      {t:"Use it, but print it very small", why:"Size doesn’t change who the design belongs to."}
+      {t:"Find a crest online and change one or two lines so it is “different enough”", why:"Even with a few lines changed, it still imitates a design that belongs to a family or clan."},
+      {t:"Work with an Indigenous artist, with permission and fair pay", ok:true, why:"This way, the community decides how its designs are used, and the artist is paid."},
+      {t:"Use it, because traditional designs are free for anyone to use", why:"Many of these designs belong to a family or clan, whatever the law says."},
+      {t:"Use it, but print it very small", why:"The design still belongs to someone else, even if you print it very small."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1066,48 +1066,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l6-x1", after:1, type:"mcq", q:"Why did Shanghai companies give calendar posters to customers at the Chinese New Year?", options:[
-      {t:"So their name and product stayed on the customer’s wall all year", ok:true, why:"A useful gift kept the brand in view every day."},
-      {t:"Because the law said every home must have a printed calendar on display", why:"They were gifts, given to promote products."},
-      {t:"To sell the posters as expensive works of art", why:"They were free gifts that advertised other products."},
-      {t:"To replace newspapers", why:"They were advertising, not news."}
+      {t:"So their name and product stayed on the customer’s wall all year", ok:true, why:"The calendar was useful, so people kept it up and saw the brand every day."},
+      {t:"Because the law said every home must have a printed calendar on display", why:"No law was involved. Companies gave the posters away to promote their products."},
+      {t:"To sell the posters as expensive works of art", why:"Customers got the posters for free. The posters were there to advertise other products."},
+      {t:"To replace newspapers", why:"The posters were advertising. They didn’t bring people the news."}
     ]},
     {id:"d1u2-l6-x2", after:2, type:"mcq", q:"What did the Ravi Varma Press start in India?", options:[
-      {t:"The first Indian film studio", why:"The press printed pictures. Film came later."},
-      {t:"Affordable printed pictures of gods, later called calendar art", ok:true, why:"Its color lithographs reached ordinary homes from 1894."},
-      {t:"The use of the Devanagari script, which had never been written down or printed before", why:"Devanagari is many centuries older than the press."},
-      {t:"Hand-painted cinema billboards", why:"Those came with the film industry, in the 1900s."}
+      {t:"The first Indian film studio", why:"The Ravi Varma Press printed pictures. Film came to India later."},
+      {t:"Affordable printed pictures of gods, later called calendar art", ok:true, why:"From 1894, the color lithographs from this press reached ordinary homes."},
+      {t:"The use of the Devanagari script, which had never been written down or printed before", why:"The Devanagari script is many centuries older than this press."},
+      {t:"Hand-painted cinema billboards", why:"Painted cinema billboards came with the film industry, in the 1900s."}
     ]},
     {id:"d1u2-l6-x3", after:3, type:"mcq", q:"An artist cuts the word MAY into a linocut block so that it reads normally on the block. What happens when it is printed?", options:[
-      {t:"It prints normally, exactly as it reads on the block", why:"A relief print reverses the block, like a stamp."},
-      {t:"It prints backward", ok:true, why:"The paper meets the block face to face, so left and right swap."},
-      {t:"It prints upside down", why:"Left and right swap, not top and bottom."},
-      {t:"The letters don’t print at all", why:"They print; they are just reversed."}
+      {t:"It prints normally, exactly as it reads on the block", why:"A linocut works like a stamp: the print is the reverse of the block."},
+      {t:"It prints backward", ok:true, why:"The paper lies face to face with the block, so left and right swap places."},
+      {t:"It prints upside down", why:"Printing swaps left and right, but the top stays at the top."},
+      {t:"The letters don’t print at all", why:"The letters do print, but they come out reversed."}
     ]},
     {id:"d1u2-l6-x4", after:6, type:"mcq", q:"How did OSPAAAL’s posters reach people in many countries?", options:[
-      {t:"They were sold in stores in Havana only, mainly to visitors and tourists from abroad", why:"They were spread far beyond Havana."},
-      {t:"They were folded into the magazine *Tricontinental*, with text in four languages", ok:true, why:"Readers could take them out and put them up."},
-      {t:"They were painted by hand on flour sacks", why:"That describes Ghanaian movie posters."},
-      {t:"They were sent by email", why:"OSPAAAL began in 1966, long before email was in public use."}
+      {t:"They were sold in stores in Havana only, mainly to visitors and tourists from abroad", why:"The posters traveled far beyond Havana."},
+      {t:"They were folded into the magazine *Tricontinental*, with text in four languages", ok:true, why:"Readers in many countries could take the poster out of the magazine and put it up."},
+      {t:"They were painted by hand on flour sacks", why:"Movie posters painted on flour sacks come from Ghana."},
+      {t:"They were sent by email", why:"OSPAAAL began in 1966, long before the public used email."}
     ]},
     {id:"d1u2-l6-x5", after:7, type:"mcq", q:"What is typical of a Polish School poster for a foreign film?", options:[
-      {t:"A photo of the stars copied from the studio’s poster", why:"Polish artists avoided reusing studio photos."},
-      {t:"One painted image that works like a metaphor, with hand lettering", ok:true, why:"The image hints at the story and makes people think."},
-      {t:"A strict grid with only Helvetica type, lined up on the left side of the page", why:"That describes Swiss Style."},
-      {t:"Letters cut from newspapers", why:"That is a punk method."}
+      {t:"A photo of the stars copied from the studio’s poster", why:"Polish artists avoided using the studio’s photos again."},
+      {t:"One painted image that works like a metaphor, with hand lettering", ok:true, why:"The painted image only hints at the story, so people stop and think about it."},
+      {t:"A strict grid with only Helvetica type, lined up on the left side of the page", why:"A strict grid with Helvetica lined up on the left is typical of Swiss Style."},
+      {t:"Letters cut from newspapers", why:"Cutting letters out of newspapers is a punk method."}
     ]},
     {id:"d1u2-l6-x6", after:8, type:"match", q:"Match each tradition to the feature that describes it.", pairs:[
-      ["Shanghai calendar posters","A glossy picture with the year’s calendar, given as a gift","They kept a brand on the wall all year."],
-      ["Taller de Gráfica Popular","A Mexican workshop making relief prints on social themes","It was founded in Mexico City in 1937."],
-      ["Ghanaian movie posters","Painted on flour sacks for traveling video screenings","Sign painters made them in the 1980s and 1990s."],
-      ["OSPAAAL posters","Text in Spanish, English, French and Arabic","They were made for readers in many countries."]
+      ["Shanghai calendar posters","A glossy picture with the year’s calendar, given as a gift","The picture and calendar kept a company’s brand on the customer’s wall all year."],
+      ["Taller de Gráfica Popular","A Mexican workshop making relief prints on social themes","The Taller de Gráfica Popular was founded in Mexico City in 1937."],
+      ["Ghanaian movie posters","Painted on flour sacks for traveling video screenings","Sign painters in Ghana made these posters in the 1980s and 1990s."],
+      ["OSPAAAL posters","Text in Spanish, English, French and Arabic","The posters used four languages because their readers lived in many countries."]
     ]},
     {id:"d1u2-l6-x7", after:11, type:"sort", q:"Is each choice respectful borrowing, or a problem?", buckets:["Respectful","A problem"], items:[
-      {t:"Using an adinkra symbol whose meaning you checked, with a credit to its Asante origin", b:0, why:"You learned the meaning and named the source."},
-      {t:"Using fake brush-style “Asian-looking” letters to mean “Chinese food”", b:1, why:"That is a stereotype that many Asian designers object to."},
-      {t:"Paying a Northwest Coast artist to design a crest-inspired mark, with their guidance", b:0, why:"The community’s artist is included and paid."},
-      {t:"Printing a sacred symbol on party napkins because it looks nice", b:1, why:"Sacred symbols are not decoration."},
-      {t:"Making a poster with one metaphor image, “in the spirit of the Polish School”", b:0, why:"You borrow a general approach and name it."},
-      {t:"Tracing a famous Cuban film poster and changing the title", b:1, why:"That copies a particular work, which is protected."}
+      {t:"Using an adinkra symbol whose meaning you checked, with a credit to its Asante origin", b:0, why:"You found out what the symbol means, and you say where it comes from."},
+      {t:"Using fake brush-style “Asian-looking” letters to mean “Chinese food”", b:1, why:"These fake brush letters are a stereotype, and many Asian designers object to them."},
+      {t:"Paying a Northwest Coast artist to design a crest-inspired mark, with their guidance", b:0, why:"An artist from the community designs the mark, guides the work and gets paid."},
+      {t:"Printing a sacred symbol on party napkins because it looks nice", b:1, why:"The symbol is sacred to some people, so it shouldn’t be used as party decoration."},
+      {t:"Making a poster with one metaphor image, “in the spirit of the Polish School”", b:0, why:"You’re using a general approach, not copying one poster, and you say where the idea comes from."},
+      {t:"Tracing a famous Cuban film poster and changing the title", b:1, why:"Tracing copies one particular poster, and that work is protected."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1249,48 +1249,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l7-x1", after:1, type:"mcq", q:"Where did Wes Wilson find the starting point for his swelling psychedelic lettering?", options:[
-      {t:"In a Swiss Style poster set in Helvetica", why:"Helvetica is the opposite of his style."},
-      {t:"In a 1902 poster by Alfred Roller of the Vienna Secession", ok:true, why:"He took Roller’s lettering and stretched it to fill shapes."},
-      {t:"In the bitmap computer fonts that came with the first Apple Macintosh", why:"The Macintosh came out in 1984, almost twenty years later."},
-      {t:"In letters cut from newspapers", why:"That was a punk method in the 1970s."}
+      {t:"In a Swiss Style poster set in Helvetica", why:"Wilson’s swelling letters are the opposite of plain, even Helvetica."},
+      {t:"In a 1902 poster by Alfred Roller of the Vienna Secession", ok:true, why:"Wilson took Roller’s lettering and stretched it until it filled whole shapes."},
+      {t:"In the bitmap computer fonts that came with the first Apple Macintosh", why:"The Macintosh came out in 1984, almost twenty years after Wilson’s posters."},
+      {t:"In letters cut from newspapers", why:"Cutting letters out of newspapers was a punk method in the 1970s."}
     ]},
     {id:"d1u2-l7-x2", after:2, type:"mcq", q:"Victor Moscoso put bright red letters on a bright blue background. What effect did he want?", options:[
-      {t:"Very easy reading for everyone", why:"Vibrating colors make reading harder."},
-      {t:"Colors that seem to vibrate, so the words flicker", ok:true, why:"He used, on purpose, an effect Josef Albers taught designers to notice."},
-      {t:"A calm, formal look for a bank advertisement in a newspaper", why:"The effect is anything but calm."},
-      {t:"To pass the WCAG contrast minimum", why:"Colors of similar lightness usually have low contrast."}
+      {t:"Very easy reading for everyone", why:"Colors that vibrate next to each other make reading harder."},
+      {t:"Colors that seem to vibrate, so the words flicker", ok:true, why:"Josef Albers taught designers to notice this effect. Moscoso used it on purpose."},
+      {t:"A calm, formal look for a bank advertisement in a newspaper", why:"Bright red on bright blue flickers, so it looks anything but calm."},
+      {t:"To pass the WCAG contrast minimum", why:"The red and the blue are similar in lightness, and colors like that usually have low contrast."}
     ]},
     {id:"d1u2-l7-x3", after:4, type:"sort", q:"Sort each feature by movement.", buckets:["Psychedelia (1960s)","Punk (late 1970s)"], items:[
-      {t:"Letters stretched to fill a round shape", b:0, why:"Wes Wilson drew swelling letters like these."},
-      {t:"Letters cut from newspapers, like a ransom note", b:1, why:"This was Jamie Reid’s method."},
-      {t:"Bright colors of similar lightness that seem to vibrate", b:0, why:"Moscoso used colors like these."},
-      {t:"Photocopied zines made by fans", b:1, why:"Cheap copying made zines easy to spread."},
-      {t:"Posters for concerts at the Fillmore and the Avalon Ballroom", b:0, why:"These posters were made in San Francisco in 1966–1967."},
-      {t:"A do-it-yourself, “anyone can make this” attitude", b:1, why:"It matched punk music."}
+      {t:"Letters stretched to fill a round shape", b:0, why:"Wes Wilson drew swelling letters like these for his posters in the 1960s."},
+      {t:"Letters cut from newspapers, like a ransom note", b:1, why:"Jamie Reid used letters like these in his punk designs."},
+      {t:"Bright colors of similar lightness that seem to vibrate", b:0, why:"Victor Moscoso used colors like these in his posters."},
+      {t:"Photocopied zines made by fans", b:1, why:"Photocopies were cheap, so punk fans could make their own zines and spread them easily."},
+      {t:"Posters for concerts at the Fillmore and the Avalon Ballroom", b:0, why:"These concert posters were made in San Francisco in 1966–1967."},
+      {t:"A do-it-yourself, “anyone can make this” attitude", b:1, why:"Punk fans made things themselves, and this attitude matched the music."}
     ]},
     {id:"d1u2-l7-x4", after:3, type:"mcq", q:"What do Tadanori Yokoo in Japan and Rogério Duarte in Brazil show about the 1960s?", options:[
-      {t:"That only American designers broke the rules, and everyone else kept them", why:"They show the opposite: it happened in many places."},
-      {t:"That many designers mixed modernism with local popular culture", ok:true, why:"Both knew modernism and mixed it with humor, politics and popular images."},
-      {t:"That both worked only in Swiss Style, with grids and Helvetica type", why:"Both broke away from strict Swiss rules."},
-      {t:"That posters disappeared in the 1960s", why:"Posters were very important in the 1960s."}
+      {t:"That only American designers broke the rules, and everyone else kept them", why:"Yokoo and Duarte show the opposite: designers broke the rules in many places."},
+      {t:"That many designers mixed modernism with local popular culture", ok:true, why:"Both designers knew modernism well, and they mixed it with humor, politics and popular images."},
+      {t:"That both worked only in Swiss Style, with grids and Helvetica type", why:"Both designers broke away from strict Swiss rules."},
+      {t:"That posters disappeared in the 1960s", why:"Posters didn’t disappear. They were very important in the 1960s."}
     ]},
     {id:"d1u2-l7-x5", after:7, type:"match", q:"Match each name to the work.", pairs:[
-      ["Wolfgang Weingart","Broke Swiss order from inside the Basel school","He taught there from 1968."],
-      ["Memphis Group","Clashing colors and squiggles in furniture and objects, Milan","It was founded in 1981 and led by Ettore Sottsass."],
-      ["Emigre","A magazine of new digital typefaces, from 1984","Rudy VanderLans and Zuzana Ličko made it."],
-      ["David Carson","Overlapping, cut type in the 1990s music magazine *Ray Gun*","His type was sometimes hard to read, on purpose."]
+      ["Wolfgang Weingart","Broke Swiss order from inside the Basel school","Weingart taught at the Basel school from 1968, so he broke the rules from the inside."],
+      ["Memphis Group","Clashing colors and squiggles in furniture and objects, Milan","The Memphis Group was founded in Milan in 1981 and led by Ettore Sottsass."],
+      ["Emigre","A magazine of new digital typefaces, from 1984","Rudy VanderLans and Zuzana Ličko made *Emigre* magazine."],
+      ["David Carson","Overlapping, cut type in the 1990s music magazine *Ray Gun*","Carson sometimes made his type hard to read on purpose."]
     ]},
     {id:"d1u2-l7-x6", after:8, type:"mcq", q:"Which situation is the best fit for a layered, hard-to-read postmodern layout?", options:[
-      {t:"A sign showing the way to a hospital’s emergency room", why:"People need it instantly. Clarity comes first."},
-      {t:"The cover of a magazine for fans of experimental music", ok:true, why:"The audience wants a mood and has time to look."},
-      {t:"A medicine label showing the dose for children", why:"A mistake could be dangerous."},
-      {t:"A train schedule at a station that many people use every day", why:"Travelers need facts quickly."}
+      {t:"A sign showing the way to a hospital’s emergency room", why:"People looking for an emergency room need to understand the sign at once."},
+      {t:"The cover of a magazine for fans of experimental music", ok:true, why:"Fans of experimental music want to feel a mood, and they have time to look at the cover."},
+      {t:"A medicine label showing the dose for children", why:"If parents misread the dose, it could be dangerous for the child."},
+      {t:"A train schedule at a station that many people use every day", why:"Travelers need to find their train quickly, so the schedule has to be clear."}
     ]},
     {id:"d1u2-l7-x7", after:13, type:"mcq", q:"Your gig poster uses vibrating red-on-blue for the title. What should you do about the date, place and price?", options:[
-      {t:"Use the same vibrating colors so the whole poster looks consistent from top to bottom", why:"Then nobody can read the facts."},
-      {t:"Put them in a plain block with strong contrast", ok:true, why:"Break the rule in the title; keep the facts usable."},
-      {t:"Leave them off, because fans will find out somehow", why:"A poster without the facts can’t do its job."},
-      {t:"Make them very small so they don’t spoil the effect", why:"Tiny facts fail the poster’s job."}
+      {t:"Use the same vibrating colors so the whole poster looks consistent from top to bottom", why:"If the date, place and price vibrate too, nobody can read them."},
+      {t:"Put them in a plain block with strong contrast", ok:true, why:"You can break the rules in the title, but people still need to be able to read the facts."},
+      {t:"Leave them off, because fans will find out somehow", why:"Without the date and place, people won’t know when or where to come."},
+      {t:"Make them very small so they don’t spoil the effect", why:"If the facts are tiny, people can’t read them, so the poster doesn’t help them."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1421,49 +1421,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l8-x1", after:0, type:"mcq", q:"What was paste-up?", options:[
-      {t:"Gluing strips of type and images onto a board, to be photographed", ok:true, why:"Designers assembled pages by hand until the 1980s."},
-      {t:"Copying and pasting text in a word processor", why:"The name came later; paste-up was done with knives and glue."},
-      {t:"Gluing finished posters onto walls, fences and columns in the street at night", why:"That is fly-posting, not page layout."},
-      {t:"A computer program from the 1980s", why:"It was a manual method used before such programs."}
+      {t:"Gluing strips of type and images onto a board, to be photographed", ok:true, why:"Until the 1980s, designers put pages together by hand like this."},
+      {t:"Copying and pasting text in a word processor", why:"The computer command got its name from paste-up, which was done with knives and glue."},
+      {t:"Gluing finished posters onto walls, fences and columns in the street at night", why:"Gluing posters up in the street is called fly-posting. Paste-up was a way to lay out pages."},
+      {t:"A computer program from the 1980s", why:"Paste-up was done by hand, before there were programs for page layout."}
     ]},
     {id:"d1u2-l8-x2", after:7, type:"order", q:"Put these events in order, from earliest to latest.", items:[
-      {t:"The Apple Macintosh is released, with Susan Kare’s icons", why:"This happened in 1984."},
-      {t:"PageMaker, PostScript and the LaserWriter start desktop publishing", why:"This happened in 1985."},
-      {t:"The first website goes online", why:"This happened in 1991."},
-      {t:"The W3C publishes CSS", why:"This happened in 1996."},
-      {t:"Shigetaka Kurita designs 176 emoji for i-mode", why:"This happened in 1999."},
-      {t:"Ethan Marcotte describes responsive web design", why:"This happened in 2010."}
+      {t:"The Apple Macintosh is released, with Susan Kare’s icons", why:"Apple released the Macintosh in 1984."},
+      {t:"PageMaker, PostScript and the LaserWriter start desktop publishing", why:"PageMaker, PostScript and the LaserWriter came together in 1985."},
+      {t:"The first website goes online", why:"The first website went online in 1991."},
+      {t:"The W3C publishes CSS", why:"The W3C published CSS in 1996."},
+      {t:"Shigetaka Kurita designs 176 emoji for i-mode", why:"Kurita designed his emoji for i-mode in 1999."},
+      {t:"Ethan Marcotte describes responsive web design", why:"Ethan Marcotte described responsive web design in 2010."}
     ]},
     {id:"d1u2-l8-x3", after:1, type:"mcq", q:"Why do outline letters stay sharp when you make them very large, but bitmap letters don’t?", options:[
-      {t:"Outline letters are described by points and curves that can be redrawn at any size", ok:true, why:"The computer recalculates the shape for each size."},
-      {t:"Outline letters are always printed in black ink, which looks sharper than colored ink", why:"Color has nothing to do with it."},
-      {t:"Bitmap letters are older, so the files are damaged", why:"Age doesn’t damage them. Enlarging the squares shows the steps."},
-      {t:"Bitmap letters use more colors", why:"Early bitmaps were often black and white only."}
+      {t:"Outline letters are described by points and curves that can be redrawn at any size", ok:true, why:"The computer works out the shape again for each size, so the edges stay sharp."},
+      {t:"Outline letters are always printed in black ink, which looks sharper than colored ink", why:"The color of the ink makes no difference here. The same thing happens in any color."},
+      {t:"Bitmap letters are older, so the files are damaged", why:"Files don’t get damaged by age. When you enlarge a bitmap, its squares get bigger and you see the steps."},
+      {t:"Bitmap letters use more colors", why:"Early bitmap letters were often only black and white, so colors aren’t the reason."}
     ]},
     {id:"d1u2-l8-x4", after:3, type:"mcq", q:"What problem did Wang Xuan’s Chinese typesetting system have to solve?", options:[
-      {t:"Chinese has thousands of characters, and early computers had very little memory", ok:true, why:"Describing characters in compressed form, by strokes and outlines, made it possible."},
-      {t:"Chinese has no punctuation, so lines could not be broken", why:"Chinese uses punctuation. The problem was the number of characters."},
-      {t:"Chinese is written from right to left", why:"Modern Chinese is usually written left to right, or top to bottom."},
-      {t:"Chinese newspapers didn’t want to use computers or any other new printing technology", why:"They moved to computer typesetting in the 1980s and 1990s."}
+      {t:"Chinese has thousands of characters, and early computers had very little memory", ok:true, why:"His system described the characters in compressed form, by strokes and outlines, so they needed much less memory."},
+      {t:"Chinese has no punctuation, so lines could not be broken", why:"Chinese does use punctuation. The hard part was the huge number of characters."},
+      {t:"Chinese is written from right to left", why:"Modern Chinese is usually written from left to right, or from top to bottom."},
+      {t:"Chinese newspapers didn’t want to use computers or any other new printing technology", why:"Chinese newspapers did change over to computer typesetting, in the 1980s and 1990s."}
     ]},
     {id:"d1u2-l8-x5", after:6, type:"mcq", q:"In the late 1990s, why did so many websites use Verdana or Georgia?", options:[
-      {t:"Pages could only use fonts installed on the reader’s computer", ok:true, why:"Web fonts that download with the page became common only around 2010."},
-      {t:"They were the only fonts that existed in the 1990s", why:"Thousands of fonts existed; the problem was which ones readers had."},
-      {t:"CSS didn’t allow designers to name any other fonts in their style sheets", why:"CSS could name any font; the reader’s computer had to have it."},
-      {t:"They were required by law for public websites", why:"No such law existed."}
+      {t:"Pages could only use fonts installed on the reader’s computer", ok:true, why:"Most computers had Verdana and Georgia. Web fonts that download with the page only became common around 2010."},
+      {t:"They were the only fonts that existed in the 1990s", why:"There were thousands of fonts in the 1990s. The problem was which ones the reader had."},
+      {t:"CSS didn’t allow designers to name any other fonts in their style sheets", why:"CSS could name any font, but it only worked if the reader’s computer had that font."},
+      {t:"They were required by law for public websites", why:"There was no such law. The reason was a technical one."}
     ]},
     {id:"d1u2-l8-x6", after:8, type:"sort", q:"Sort each feature by interface style.", buckets:["Skeuomorphic","Flat"], items:[
-      {t:"A notes app that looks like yellow lined paper", b:0, why:"It imitates a physical object."},
-      {t:"Solid-colored buttons with simple icons", b:1, why:"It uses solid colors with no fake textures."},
-      {t:"A calendar with stitched leather edges", b:0, why:"It imitates leather."},
-      {t:"Clear type on plain backgrounds, with no shine", b:1, why:"This is typical of flat design from around 2013."},
-      {t:"A bookshelf made to look like real wood", b:0, why:"It imitates wood."}
+      {t:"A notes app that looks like yellow lined paper", b:0, why:"The app imitates a real object, a pad of yellow paper."},
+      {t:"Solid-colored buttons with simple icons", b:1, why:"The buttons use plain colors and don’t pretend to be made of a real material."},
+      {t:"A calendar with stitched leather edges", b:0, why:"The calendar imitates leather, which is a real material."},
+      {t:"Clear type on plain backgrounds, with no shine", b:1, why:"Plain backgrounds without shine are typical of flat design, from around 2013."},
+      {t:"A bookshelf made to look like real wood", b:0, why:"The bookshelf on the screen imitates real wood."}
     ]},
     {id:"d1u2-l8-x7", after:7, type:"mcq", q:"What does responsive web design mean?", options:[
-      {t:"A website that answers questions quickly", why:"It is about layout, not answering questions."},
-      {t:"Flexible layouts that rearrange to fit each screen", ok:true, why:"The same page works on a phone and a large screen."},
-      {t:"A separate website made only for phones", why:"Responsive design uses one site that adapts."},
-      {t:"A design that changes color or moves slightly when you touch or click it", why:"That is an interaction effect, not responsive layout."}
+      {t:"A website that answers questions quickly", why:"Responsive design is about the layout of a website, not about answering questions."},
+      {t:"Flexible layouts that rearrange to fit each screen", ok:true, why:"The same page works on a small phone and on a large screen."},
+      {t:"A separate website made only for phones", why:"With responsive design, there’s only one website, and it adapts to each screen."},
+      {t:"A design that changes color or moves slightly when you touch or click it", why:"Changing color when you click is an interaction effect. Responsive design is about how the layout fits the screen."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1599,46 +1599,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l9-x1", after:1, type:"mcq", q:"What is a design system?", options:[
-      {t:"A computer that makes designs automatically, without any designers", why:"A design system is a set of shared rules and parts used by people."},
-      {t:"Shared rules and ready-made parts for consistent products", ok:true, why:"It includes colors, type, spacing and components, with guidance."},
-      {t:"A single poster design", why:"A system covers many designs."},
-      {t:"A printing press", why:"It is a set of rules and parts, not a machine."}
+      {t:"A computer that makes designs automatically, without any designers", why:"A design system doesn’t replace designers. It’s a set of shared rules and parts that people use."},
+      {t:"Shared rules and ready-made parts for consistent products", ok:true, why:"A design system includes colors, type, spacing and components, and it explains how to use them."},
+      {t:"A single poster design", why:"A design system covers many designs, not just one poster."},
+      {t:"A printing press", why:"A design system is a set of rules and parts, not a machine."}
     ]},
     {id:"d1u2-l9-x2", after:1, type:"order", q:"Put the layers of a design system in order, from the most basic to the most complete.", items:[
-      {t:"Basic choices: colors, type sizes, spacing", why:"Everything else is built from these."},
-      {t:"Components: buttons, fields, cards", why:"Components are built from the basic choices."},
-      {t:"Screens: complete pages of an app or website", why:"Screens are built from the components."}
+      {t:"Basic choices: colors, type sizes, spacing", why:"Colors, type sizes and spacing come first, because everything else is built from them."},
+      {t:"Components: buttons, fields, cards", why:"A button or a card is built from the basic colors, type sizes and spacing."},
+      {t:"Screens: complete pages of an app or website", why:"A whole screen is put together from components such as buttons and cards."}
     ]},
     {id:"d1u2-l9-x3", after:4, type:"mcq", q:"A web page shows empty boxes instead of some Arabic words. What is the most likely cause?", options:[
-      {t:"The text was typed incorrectly", why:"The characters may be correct; the font can’t draw them."},
-      {t:"The font in use has no Arabic characters, so the computer shows “tofu”", ok:true, why:"A font that covers Arabic, such as one from the Noto family, fixes it."},
-      {t:"Arabic can’t be shown on computers", why:"Unicode and many fonts support Arabic."},
-      {t:"The screen is too small for Arabic letters, which need a lot of space to be drawn", why:"Size doesn’t cause empty boxes."}
+      {t:"The text was typed incorrectly", why:"The text may be typed correctly. The computer just can’t draw the characters with this font."},
+      {t:"The font in use has no Arabic characters, so the computer shows “tofu”", ok:true, why:"To fix it, choose a font that covers Arabic, such as one from the Noto family."},
+      {t:"Arabic can’t be shown on computers", why:"Computers can show Arabic. Unicode includes it, and so do many fonts."},
+      {t:"The screen is too small for Arabic letters, which need a lot of space to be drawn", why:"A small screen makes text small, but it doesn’t turn letters into empty boxes."}
     ]},
     {id:"d1u2-l9-x4", after:4, type:"mcq", q:"What does a variable font let a designer do?", options:[
-      {t:"Choose any weight or width within a range, from one font file", ok:true, why:"The weight slider moves smoothly instead of jumping between a few files."},
-      {t:"Change the language of the text automatically, for readers in other countries", why:"A font draws characters; it doesn’t translate."},
-      {t:"Show different letters each time the page loads", why:"That isn’t what “variable” means here."},
-      {t:"Use the font without a license", why:"Licenses still apply."}
+      {t:"Choose any weight or width within a range, from one font file", ok:true, why:"You can move the weight slider smoothly, instead of jumping between a few separate files."},
+      {t:"Change the language of the text automatically, for readers in other countries", why:"A font only draws characters. It can’t translate them."},
+      {t:"Show different letters each time the page loads", why:"“Variable” doesn’t mean that the letters change by themselves when the page loads."},
+      {t:"Use the font without a license", why:"You still have to follow the license, as with any other font."}
     ]},
     {id:"d1u2-l9-x5", after:6, type:"mcq", q:"You set English, Arabic and Hindi text all at 20 points. The Arabic dots touch the line below. What should you change?", options:[
-      {t:"Nothing: the same size means the same look", why:"Scripts look different at the same number size."},
-      {t:"Increase the line height for the Arabic text", ok:true, why:"Arabic’s tall letters and dots need more space between lines."},
-      {t:"Switch the Arabic to a Latin font", why:"A Latin font can’t draw Arabic letters."},
-      {t:"Make all three texts much smaller so that the lines fit together more closely", why:"Smaller text doesn’t solve crowded lines."}
+      {t:"Nothing: the same size means the same look", why:"Different scripts can look bigger or smaller at the same number size, so you do need to adjust something."},
+      {t:"Increase the line height for the Arabic text", ok:true, why:"Arabic has tall letters and dots above and below, so its lines need more space between them."},
+      {t:"Switch the Arabic to a Latin font", why:"A Latin font has no Arabic letters, so it can’t show the text."},
+      {t:"Make all three texts much smaller so that the lines fit together more closely", why:"If you make everything smaller, the lines shrink together and are still crowded."}
     ]},
     {id:"d1u2-l9-x6", after:7, type:"sort", q:"Is each choice part of inclusive design, or does it shut people out?", buckets:["Includes people","Shuts people out"], items:[
-      {t:"Text that reaches 4.5:1 contrast", b:0, why:"More people can read it, including people with low vision."},
-      {t:"Information shown only by color", b:1, why:"People with color vision deficiency may miss it."},
-      {t:"Photos that show people of many ages and backgrounds", b:0, why:"More people see the design is for them."},
-      {t:"A form tested with a screen-reader user before launch", b:0, why:"Testing with disabled people finds real problems."},
-      {t:"Tiny light-gray text on a white background", b:1, why:"Low contrast fails many readers."}
+      {t:"Text that reaches 4.5:1 contrast", b:0, why:"With strong contrast, more people can read the text, including people with low vision."},
+      {t:"Information shown only by color", b:1, why:"People with color vision deficiency may miss information that’s shown only by color."},
+      {t:"Photos that show people of many ages and backgrounds", b:0, why:"When people see someone like themselves, they can tell that the design is for them too."},
+      {t:"A form tested with a screen-reader user before launch", b:0, why:"Disabled people find real problems in a test that the team might miss."},
+      {t:"Tiny light-gray text on a white background", b:1, why:"Light gray on white has low contrast, so many readers can’t make out the text."}
     ]},
     {id:"d1u2-l9-x7", after:8, type:"mcq", q:"A client asks you to use an image generator for a poster showing “typical local families”. What is the most important thing to check?", options:[
-      {t:"That the image is as large as possible", why:"Size isn’t the main concern here."},
-      {t:"Whether the people look stereotyped, and whether to disclose it", ok:true, why:"Generated images can repeat stereotypes, and audiences may need to know."},
-      {t:"That it was made with the newest and most expensive version of the software", why:"Version doesn’t decide whether the image is fair or honest."},
-      {t:"Nothing: generated images are always neutral", why:"They can repeat the biases of their training images."}
+      {t:"That the image is as large as possible", why:"The size of the image isn’t the main concern here. Think about how it shows people."},
+      {t:"Whether the people look stereotyped, and whether to disclose it", ok:true, why:"Generated images can repeat stereotypes, and the audience may need to know that a generator made the picture."},
+      {t:"That it was made with the newest and most expensive version of the software", why:"Even the newest version can make an image that’s unfair or misleading."},
+      {t:"Nothing: generated images are always neutral", why:"Generated images aren’t neutral. They can repeat the biases of the images that the generator was trained on."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1742,48 +1742,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u2-l10-x1", after:1, type:"match", q:"Match each brief to the movement that would suit it best as a starting point.", pairs:[
-      ["A clear, calm notice about new bus routes in three languages","Swiss Style","Grids and plain sans serifs suit information in several languages."],
-      ["A poster for a play about a secret, that should make people think","Polish School","One metaphor image invites people to wonder."],
-      ["A poster for a noisy punk gig in a basement","Punk","Rule-breaking titles suit the audience and the music."],
-      ["A label for a hand-made jam from an old family recipe","Arts and Crafts","Patterns from nature and care in making fit the product."]
+      ["A clear, calm notice about new bus routes in three languages","Swiss Style","Grids and plain sans serifs keep information clear, even in several languages."],
+      ["A poster for a play about a secret, that should make people think","Polish School","Polish School posters use one image as a metaphor, which makes people wonder what it means."],
+      ["A poster for a noisy punk gig in a basement","Punk","A title that breaks the rules suits both the music and the people who listen to it."],
+      ["A label for a hand-made jam from an old family recipe","Arts and Crafts","Arts and Crafts used patterns from nature and valued careful work, and both fit a hand-made jam."]
     ]},
     {id:"d1u2-l10-x2", after:2, type:"mcq", q:"Which of these is usually protected by copyright?", options:[
-      {t:"The general look of Swiss Style: a grid and flush-left sans serif", why:"Styles and general methods are not protected."},
-      {t:"A particular poster by a named designer", ok:true, why:"A particular work is protected; its general style is not."},
-      {t:"The idea of using one image as a metaphor", why:"Ideas are free to use."},
-      {t:"The colors red, yellow and blue", why:"Colors are free to use."}
+      {t:"The general look of Swiss Style: a grid and flush-left sans serif", why:"Copyright doesn’t protect a style or a general method."},
+      {t:"A particular poster by a named designer", ok:true, why:"Copyright protects this one poster, but not the general style that it’s made in."},
+      {t:"The idea of using one image as a metaphor", why:"Anyone may use an idea. Copyright doesn’t protect it."},
+      {t:"The colors red, yellow and blue", why:"Anyone may use these colors."}
     ]},
     {id:"d1u2-l10-x3", after:2, type:"sort", q:"Is each choice fine to borrow in a style study, or not fine to copy?", buckets:["Fine to borrow","Not fine to copy"], items:[
-      {t:"A six-column grid with flush-left sans serif", b:0, why:"This is a general feature of Swiss Style."},
-      {t:"Tracing a famous psychedelic concert poster", b:1, why:"That copies a particular work."},
-      {t:"Ransom-note lettering in your own words", b:0, why:"This is a general punk method."},
-      {t:"A real company’s logo as your poster’s main image", b:1, why:"Logos belong to their owners and may be trademarks."},
-      {t:"A large circle behind a title, like a halo", b:0, why:"This is a general Art Nouveau feature."},
-      {t:"A Northwest Coast family crest", b:1, why:"Crests belong to families and clans."}
+      {t:"A six-column grid with flush-left sans serif", b:0, why:"Many Swiss Style posters have these features, so you can borrow them."},
+      {t:"Tracing a famous psychedelic concert poster", b:1, why:"Tracing copies one particular work, not just its style."},
+      {t:"Ransom-note lettering in your own words", b:0, why:"Ransom-note lettering is a general punk method, and the words are your own."},
+      {t:"A real company’s logo as your poster’s main image", b:1, why:"A logo belongs to its owner and may be a trademark."},
+      {t:"A large circle behind a title, like a halo", b:0, why:"Many Art Nouveau posters have a circle like this, so it’s a general feature that you can borrow."},
+      {t:"A Northwest Coast family crest", b:1, why:"These crests belong to families and clans, so they aren’t yours to copy."}
     ]},
     {id:"d1u2-l10-x4", after:2, type:"mcq", q:"Which credit line is the most honest for your study poster?", options:[
-      {t:"“Design by Josef Müller-Brockmann”", why:"That claims a famous designer made your work."},
-      {t:"“A study in the style of Swiss graphic design of the 1950s”", ok:true, why:"It names the style that inspired you and doesn’t claim anyone else made it."},
-      {t:"No credit at all, because styles are free", why:"Styles are free, but naming the inspiration is honest and helpful."},
-      {t:"“Original Swiss poster, printed in Zurich in 1957 for the city’s concert hall”", why:"That pretends your study is an old original."}
+      {t:"“Design by Josef Müller-Brockmann”", why:"This line claims that a famous designer made your work."},
+      {t:"“A study in the style of Swiss graphic design of the 1950s”", ok:true, why:"This line names the style that inspired you, and it doesn’t claim that somebody else made the poster."},
+      {t:"No credit at all, because styles are free", why:"Styles are free to use, but it’s honest and helpful to say what inspired you."},
+      {t:"“Original Swiss poster, printed in Zurich in 1957 for the city’s concert hall”", why:"This line pretends that your study is an old original."}
     ]},
     {id:"d1u2-l10-x5", after:4, type:"mcq", q:"Which line belongs in the “features” part of a style card for the Bauhaus?", options:[
-      {t:"“It was a school in Germany, first in Weimar and then in Dessau, from 1919 to 1933”", why:"That belongs in “period and place”."},
-      {t:"“Basic shapes, lowercase sans serif, asymmetric layout, few strong colors”", ok:true, why:"Those are visual features you can check on a poster."},
-      {t:"“I like it because it looks modern”", why:"That is taste, not a feature."},
-      {t:"“Gropius wanted to unite art and craft”", why:"That belongs in “the problem it was solving”."}
+      {t:"“It was a school in Germany, first in Weimar and then in Dessau, from 1919 to 1933”", why:"The school’s places and dates belong in “period and place”."},
+      {t:"“Basic shapes, lowercase sans serif, asymmetric layout, few strong colors”", ok:true, why:"You can look at a poster and check whether it has these features."},
+      {t:"“I like it because it looks modern”", why:"Liking the look is a matter of taste. It doesn’t tell anyone what the style’s features are."},
+      {t:"“Gropius wanted to unite art and craft”", why:"The aim that Gropius had belongs in “the problem it was solving”."}
     ]},
     {id:"d1u2-l10-x6", after:6, type:"mcq", q:"Your study poster uses only one Art Nouveau feature, a decorative font. Your tester can’t name the style. What should you do?", options:[
-      {t:"Add two or three more features, such as a halo-like circle", ok:true, why:"Several features together make a style recognizable."},
-      {t:"Write “Art Nouveau” in large letters across the top of the poster", why:"A label doesn’t replace the features themselves."},
-      {t:"Switch to a different style", why:"You can strengthen this one first."},
-      {t:"Make the font even more decorative so the facts become harder to read", why:"The facts must stay readable."}
+      {t:"Add two or three more features, such as a halo-like circle", ok:true, why:"One feature is rarely enough. When people see several together, they recognize the style."},
+      {t:"Write “Art Nouveau” in large letters across the top of the poster", why:"If you write the name on the poster, people can read it, but the poster still doesn’t look like Art Nouveau."},
+      {t:"Switch to a different style", why:"You don’t need to give up this style yet. Try to make it stronger first."},
+      {t:"Make the font even more decorative so the facts become harder to read", why:"People must still be able to read the facts."}
     ]},
     {id:"d1u2-l10-x7", after:9, type:"mcq", q:"When you compare your starting and final talk posters, which sentence is a judgment linked to the job?", options:[
-      {t:"“I prefer the colors of the second one.”", why:"That is taste, not a judgment about the job."},
-      {t:"“The second one uses Inter.”", why:"That is a description."},
-      {t:"“In the second, people see the title and day first, as the job needs.”", ok:true, why:"It links what people see to the poster’s purpose."},
-      {t:"“The first one is terrible and the second one is much, much better in every way.”", why:"A judgment without a reason helps nobody."}
+      {t:"“I prefer the colors of the second one.”", why:"This sentence is about your taste. It doesn’t say how well the poster does its job."},
+      {t:"“The second one uses Inter.”", why:"This sentence only describes the poster. It doesn’t say whether Inter helps."},
+      {t:"“In the second, people see the title and day first, as the job needs.”", ok:true, why:"This sentence says what people see first and why that’s good for this poster."},
+      {t:"“The first one is terrible and the second one is much, much better in every way.”", why:"If you don’t give a reason, nobody can learn anything from your judgment."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1801,76 +1801,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u2-cp01", lesson:"d1u2-l1", level:2, q:"A friend says: “Printing was invented in Europe by Gutenberg.” Which reply is most accurate?", options:[
-     {t:"Right: nobody printed anything before Gutenberg", why:"Woodblock printing in China and metal type in Korea came earlier."},
-     {t:"Printing began in East Asia; Gutenberg made it fast in Europe", ok:true, why:"The Diamond Sutra (868) and Jikji (1377) are both older than his Bible."},
-     {t:"Printing was invented in the 1800s, when lithography arrived", why:"Lithography came in 1796, long after printing began."},
+     {t:"Right: nobody printed anything before Gutenberg", why:"Long before Gutenberg, people in China printed from woodblocks, and people in Korea printed with metal type."},
+     {t:"Printing began in East Asia; Gutenberg made it fast in Europe", ok:true, why:"The *Diamond Sutra* (868) and *Jikji* (1377) are both older than Gutenberg’s Bible."},
+     {t:"Printing was invented in the 1800s, when lithography arrived", why:"Lithography was invented in 1796, long after people began to print."},
      {t:"Printing was invented with the first computers and laser printers", why:"Printing is more than a thousand years older than computers."}
    ]},
    {id:"d1u2-cp02", lesson:"d1u2-l2", level:2, q:"A bakery wants a label that feels hand-made and careful, with a border of wheat and leaves around the name. Which movement is the closest starting point?", options:[
-     {t:"Arts and Crafts", ok:true, why:"Arts and Crafts used patterns from nature, care in making and borders that frame the text."},
-     {t:"Swiss Style", why:"Swiss Style avoids decorative borders."},
-     {t:"Punk", why:"Punk is rough and rule-breaking, not careful and calm."},
-     {t:"Flat interface design for phone apps", why:"Flat design avoids decorative patterns."}
+     {t:"Arts and Crafts", ok:true, why:"Arts and Crafts designers used patterns from nature, worked with care and put borders around their text."},
+     {t:"Swiss Style", why:"Swiss Style avoids decorative borders, so wheat and leaves wouldn’t fit."},
+     {t:"Punk", why:"Punk is rough and breaks the rules, but this label should feel careful and calm."},
+     {t:"Flat interface design for phone apps", why:"Flat design avoids decorative patterns, so a border of leaves wouldn’t fit."}
    ]},
    {id:"d1u2-cp03", lesson:"d1u2-l3", level:2, q:"Which layout follows Jan Tschichold’s New Typography of 1928?", options:[
-     {t:"Every line centered, in a serif typeface, inside a decorative border", why:"That is the traditional layout he argued against."},
-     {t:"Left-aligned sans serif, with contrast of size and white space", ok:true, why:"Asymmetry, sans serif and contrast were his main rules."},
-     {t:"Letters cut from newspapers", why:"That is a punk method."},
-     {t:"Long curving lines and a decorative frame around one large figure", why:"That is Art Nouveau."}
+     {t:"Every line centered, in a serif typeface, inside a decorative border", why:"Tschichold argued against this traditional layout."},
+     {t:"Left-aligned sans serif, with contrast of size and white space", ok:true, why:"Tschichold’s main rules were to use an asymmetric layout, sans-serif type and strong contrast."},
+     {t:"Letters cut from newspapers", why:"Cutting letters out of newspapers is a punk method."},
+     {t:"Long curving lines and a decorative frame around one large figure", why:"Long curves and a decorative frame are typical of Art Nouveau."}
    ]},
    {id:"d1u2-cp04", lesson:"d1u2-l4", level:2, q:"A page is 600 pixels wide, with margins of 30 on each side, 3 columns and gutters of 15. How wide is one column?", options:[
-     {t:"200 pixels", why:"That ignores the margins and gutters."},
-     {t:"170 pixels", ok:true, why:"600 − 60 = 540; 540 − 2 × 15 = 510; 510 ÷ 3 = 170."},
-     {t:"180 pixels", why:"That takes away the margins but forgets the gutters."},
-     {t:"165 pixels", why:"That counts three gutters; three columns have only two."}
+     {t:"200 pixels", why:"You divided the whole page by 3. Take away the margins and gutters first."},
+     {t:"170 pixels", ok:true, why:"First take away the margins: 600 − 60 = 540. Then take away the two gutters: 540 − 2 × 15 = 510. Now divide by the three columns: 510 ÷ 3 = 170."},
+     {t:"180 pixels", why:"You took away the margins, but you forgot the gutters."},
+     {t:"165 pixels", why:"You took away three gutters, but three columns have only two gaps between them."}
    ]},
    {id:"d1u2-cp05", lesson:"d1u2-l5", level:2, q:"A designer wants to use a Japanese family crest on a T-shirt because it “looks like a cool logo”. What is the best advice?", options:[
-     {t:"Use it: old designs are free for anyone", why:"Crests belong to families; being old doesn’t make them free to take."},
-     {t:"Learn from crests’ qualities and design an original mark", ok:true, why:"Borrow the principles, not a family’s crest."},
-     {t:"Use it, but change the color so it looks like a new mark", why:"It would still be someone’s crest."},
-     {t:"Add some Japanese characters around it to make it look more authentic", why:"Adding text you may not understand makes the problem worse."}
+     {t:"Use it: old designs are free for anyone", why:"Japanese crests belong to families. An old crest isn’t free to take just because it’s old."},
+     {t:"Learn from crests’ qualities and design an original mark", ok:true, why:"The designer can use what makes crests work, such as their simple shapes, without taking a family’s crest."},
+     {t:"Use it, but change the color so it looks like a new mark", why:"The crest still belongs to a family, whatever color it is."},
+     {t:"Add some Japanese characters around it to make it look more authentic", why:"If you add text that you may not understand, you make the problem worse."}
    ]},
    {id:"d1u2-cp06", lesson:"d1u2-l5", level:1, q:"In Islamic geometric pattern, what is usually the starting point for drawing an eight-point star?", options:[
-     {t:"A circle divided into equal points", ok:true, why:"The circle controls every line of the star."},
-     {t:"A photograph of a real star in the sky", why:"The pattern is built with geometry, not copied from nature."},
-     {t:"A row of letters", why:"Calligraphy is a separate tradition."},
-     {t:"A freehand sketch with no measurements", why:"Precision is central to these patterns."}
+     {t:"A circle divided into equal points", ok:true, why:"Every line of the star depends on the circle and the points on it."},
+     {t:"A photograph of a real star in the sky", why:"These patterns are built with geometry. They aren’t copied from nature."},
+     {t:"A row of letters", why:"Letters belong to calligraphy, which is a separate tradition."},
+     {t:"A freehand sketch with no measurements", why:"These patterns have to be very precise, so a freehand sketch wouldn’t work."}
    ]},
    {id:"d1u2-cp07", lesson:"d1u2-l6", level:2, q:"Why did Ghanaian sign painters paint movie posters on flour sacks in the 1980s and 1990s?", options:[
-     {t:"Films came with no posters, and sacks were strong and reusable", ok:true, why:"Traveling cinemas needed tough, reusable posters."},
-     {t:"Paper was banned in Ghana at the time, so cloth was the only material", why:"There was no such ban. Sacks were simply durable and cheap."},
-     {t:"Film studios abroad sent painted sacks along with the video cassettes", why:"The films came without promotional material."},
-     {t:"To copy the style of Swiss posters", why:"The style was their own: dramatic and hand-painted."}
+     {t:"Films came with no posters, and sacks were strong and reusable", ok:true, why:"The cinemas traveled from place to place, so they needed tough posters that they could use again."},
+     {t:"Paper was banned in Ghana at the time, so cloth was the only material", why:"Paper wasn’t banned in Ghana. Painters chose sacks because they were cheap and lasted a long time."},
+     {t:"Film studios abroad sent painted sacks along with the video cassettes", why:"The films arrived without any posters or other advertising."},
+     {t:"To copy the style of Swiss posters", why:"The painters had a style of their own. Their posters were dramatic and painted by hand."}
    ]},
    {id:"d1u2-cp08", lesson:"d1u2-l6", level:3, q:"A student designs a poster with one painted image of a clock made of waves for a film about a sailor waiting to come home. Which tradition is she drawing on?", options:[
-     {t:"The Polish School of Posters", ok:true, why:"One metaphor image that hints at the story is its main idea."},
-     {t:"Shanghai calendar posters", why:"Those combined a glossy picture with a calendar for a brand."},
-     {t:"Swiss Style", why:"Swiss Style preferred objective photos and geometric shapes."},
-     {t:"Skeuomorphic interface design for apps", why:"That imitates materials on screens."}
+     {t:"The Polish School of Posters", ok:true, why:"Polish School posters often use one image as a metaphor that hints at the story, like this clock."},
+     {t:"Shanghai calendar posters", why:"Shanghai calendar posters put a glossy picture and a calendar together to advertise a brand."},
+     {t:"Swiss Style", why:"Swiss Style preferred objective photos and geometric shapes to painted metaphors."},
+     {t:"Skeuomorphic interface design for apps", why:"Skeuomorphic design imitates materials such as leather or paper on a screen."}
    ]},
    {id:"d1u2-cp09", lesson:"d1u2-l7", level:2, q:"A festival poster has a pink title on an orange background, and the colors seem to vibrate. What makes this acceptable?", options:[
-     {t:"Nothing; vibrating colors are always wrong", why:"They can work for the right audience, if the facts stay usable."},
-     {t:"The facts are in a separate plain block with strong contrast", ok:true, why:"The title can play; the facts must work."},
-     {t:"The date and place vibrate too, so the whole poster feels consistent", why:"Then the facts become hard to read."},
-     {t:"Printing it on more expensive paper with a shiny surface", why:"Paper doesn’t fix low contrast."}
+     {t:"Nothing; vibrating colors are always wrong", why:"Vibrating colors can work for the right audience, as long as people can still read the facts."},
+     {t:"The facts are in a separate plain block with strong contrast", ok:true, why:"The title can be playful, because people can still read the facts in the plain block."},
+     {t:"The date and place vibrate too, so the whole poster feels consistent", why:"If the date and place vibrate too, they’re hard to read."},
+     {t:"Printing it on more expensive paper with a shiny surface", why:"The contrast stays just as low on expensive paper."}
    ]},
    {id:"d1u2-cp10", lesson:"d1u2-l8", level:2, q:"Why could early web pages use only a few fonts such as Verdana, Georgia or Arial?", options:[
-     {t:"Browsers could show only fonts already installed on the reader’s computer", ok:true, why:"Downloadable web fonts became common around 2010."},
-     {t:"Other fonts were illegal on the web", why:"No law said that."},
-     {t:"CSS didn’t exist until 2010", why:"CSS was published in 1996."},
-     {t:"Screens could only display sans serifs, never serif typefaces such as Georgia", why:"Georgia is itself a serif."}
+     {t:"Browsers could show only fonts already installed on the reader’s computer", ok:true, why:"Web fonts that download with the page only became common around 2010."},
+     {t:"Other fonts were illegal on the web", why:"There was no law against using other fonts on the web."},
+     {t:"CSS didn’t exist until 2010", why:"CSS was already published in 1996."},
+     {t:"Screens could only display sans serifs, never serif typefaces such as Georgia", why:"Georgia is a serif typeface itself, and screens could show it."}
    ]},
    {id:"d1u2-cp11", lesson:"d1u2-l9", level:2, q:"A team adds the same accessible button, with strong contrast and a clear label, to its shared design system. What is the main benefit?", options:[
-     {t:"Every screen using the button gets the accessible version", ok:true, why:"Fixing it once in the shared parts fixes it everywhere."},
-     {t:"The button no longer needs testing with users", why:"Testing is still needed."},
-     {t:"The team no longer needs to think about accessibility anywhere else", why:"Other parts and content still need care."},
-     {t:"The app will load faster on old phones with little memory", why:"That isn’t the point of shared components."}
+     {t:"Every screen using the button gets the accessible version", ok:true, why:"The team improves the shared button once, and every screen that uses it gets the better version."},
+     {t:"The button no longer needs testing with users", why:"The team still needs to test the button with real users."},
+     {t:"The team no longer needs to think about accessibility anywhere else", why:"The other parts of the app and its content still need care too."},
+     {t:"The app will load faster on old phones with little memory", why:"An accessible button doesn’t make an app load faster, and that isn’t why teams share components."}
    ]},
    {id:"d1u2-cp12", lesson:"d1u2-l10", level:2, q:"Your period-style study looks almost exactly like one famous poster you found online. What should you do?", options:[
-     {t:"Keep it, and add the famous designer’s name as the author", why:"That claims they made your work."},
-     {t:"Rework it with your own content and shapes, and add a credit line", ok:true, why:"A study borrows a style, not a particular work."},
-     {t:"Keep it as it is, because general styles are not protected by copyright", why:"Styles aren’t, but a near-copy of a particular work is a different matter."},
-     {t:"Remove the date and place so it looks more like the original", why:"That makes the poster useless and still copies the work."}
+     {t:"Keep it, and add the famous designer’s name as the author", why:"That would claim that the famous designer made your work."},
+     {t:"Rework it with your own content and shapes, and add a credit line", ok:true, why:"A study borrows the general style. It shouldn’t copy one particular work."},
+     {t:"Keep it as it is, because general styles are not protected by copyright", why:"Styles aren’t protected, but yours is almost a copy of one particular poster, and that’s different."},
+     {t:"Remove the date and place so it looks more like the original", why:"Without a date and place, the poster is useless, and it still copies the famous one."}
    ]}
   ],
   codex:[
@@ -2135,373 +2135,373 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u2-q01", lesson:"d1u2-l1", level:1, q:"What is woodblock printing?", options:[
-     {t:"Printing from a wooden block carved with a whole page", ok:true, why:"The raised parts take the ink."},
-     {t:"Printing with one metal piece for each letter, arranged into lines and locked into a frame", why:"That is movable metal type."},
-     {t:"Drawing with a greasy crayon on stone", why:"That is lithography."},
-     {t:"Painting each copy by hand", why:"That isn’t printing."}
+     {t:"Printing from a wooden block carved with a whole page", ok:true, why:"The printer carves away the background. The parts that stay raised take the ink."},
+     {t:"Printing with one metal piece for each letter, arranged into lines and locked into a frame", why:"Separate metal pieces for each letter are called movable metal type."},
+     {t:"Drawing with a greasy crayon on stone", why:"Drawing on stone with a greasy crayon is part of lithography."},
+     {t:"Painting each copy by hand", why:"If you paint every copy by hand, you aren’t printing."}
    ]},
    {id:"d1u2-q02", lesson:"d1u2-l1", level:2, q:"Why did lithography matter so much for posters?", options:[
-     {t:"Artists could draw directly, with curves and hand lettering, large and in color", ok:true, why:"Nothing had to be carved, so artists’ drawings reached the paper."},
-     {t:"It made posters smaller", why:"It made large posters easier."},
-     {t:"It could print only text, so posters became clearer and much easier to read from a distance", why:"It printed pictures very well."},
-     {t:"It was invented before writing", why:"It dates from 1796."}
+     {t:"Artists could draw directly, with curves and hand lettering, large and in color", ok:true, why:"Nothing had to be carved, so the artist’s own drawing went onto the paper."},
+     {t:"It made posters smaller", why:"Lithography actually made it easier to print large posters."},
+     {t:"It could print only text, so posters became clearer and much easier to read from a distance", why:"Lithography could print pictures very well, not only text."},
+     {t:"It was invented before writing", why:"Lithography dates from 1796, and writing is thousands of years older."}
    ]},
    {id:"d1u2-q03", lesson:"d1u2-l1", level:1, q:"Which book is the oldest surviving book printed with movable metal type?", options:[
-     {t:"The Gutenberg Bible", why:"It came about 78 years later."},
-     {t:"*Jikji*, printed in Korea in 1377", ok:true, why:"It is kept at the Bibliothèque nationale de France."},
-     {t:"The *Diamond Sutra*", why:"That is the oldest dated printed book, but it was printed from woodblocks."},
-     {t:"A Kelmscott Press book of poems", why:"Kelmscott dates from the 1890s."}
+     {t:"The Gutenberg Bible", why:"The Gutenberg Bible came about 78 years later than the oldest one."},
+     {t:"*Jikji*, printed in Korea in 1377", ok:true, why:"*Jikji* is now kept at the Bibliothèque nationale de France."},
+     {t:"The *Diamond Sutra*", why:"The *Diamond Sutra* is the oldest dated printed book, but it was printed from woodblocks."},
+     {t:"A Kelmscott Press book of poems", why:"The Kelmscott Press only began in the 1890s."}
    ]},
    {id:"d1u2-q04", lesson:"d1u2-l1", level:3, q:"Rahul’s poster for a street market has a small title, six photos and a paragraph about each stall. People walk past without stopping. Which 1890s poster habit would help most?", options:[
-     {t:"Add a decorative border around each of the six photos and paragraphs", why:"Borders don’t fix the lack of a clear main message."},
-     {t:"One strong image, a few large words, and the key fact", ok:true, why:"Passers-by need to understand in seconds."},
-     {t:"Use smaller type to fit more information", why:"Smaller type makes the problem worse."},
-     {t:"Print it in gray", why:"Strong color helps a poster stand out."}
+     {t:"Add a decorative border around each of the six photos and paragraphs", why:"With borders around everything, the poster still has no clear main message."},
+     {t:"One strong image, a few large words, and the key fact", ok:true, why:"People walk past in a few seconds, so they need to understand the poster at once."},
+     {t:"Use smaller type to fit more information", why:"If the type is smaller, even fewer people will stop to read it."},
+     {t:"Print it in gray", why:"A gray poster is easy to miss. Strong color helps it stand out."}
    ]},
    {id:"d1u2-q05", lesson:"d1u2-l1", level:2, q:"Which statement about the history of writing is accurate?", options:[
-     {t:"Writing began in one place and spread from there to every other country", why:"Writing began in several places at different times."},
-     {t:"Cuneiform began as a way to record goods, pressed into clay with a reed", ok:true, why:"The tool made its wedge-shaped marks."},
+     {t:"Writing began in one place and spread from there to every other country", why:"Writing began in several places, at different times."},
+     {t:"Cuneiform began as a way to record goods, pressed into clay with a reed", ok:true, why:"The marks look like wedges because of the reed that people pressed into the clay."},
      {t:"Chinese writing is less than 500 years old", why:"Chinese characters are more than 3,000 years old."},
-     {t:"Maya writing was only ever painted on paper, never carved in stone", why:"Maya writing was carved in stone and painted in books."}
+     {t:"Maya writing was only ever painted on paper, never carved in stone", why:"The Maya carved their writing in stone and also painted it in books."}
    ]},
    {id:"d1u2-q06", lesson:"d1u2-l1", level:2, q:"In the 1890s, why did posters need very few words?", options:[
-     {t:"Most people could not read", why:"Many could. The issue was time and distance."},
-     {t:"People saw them for a few seconds while passing", ok:true, why:"The poster had to work at a glance."},
-     {t:"Lithography could print only a few letters", why:"It could print any amount of text."},
-     {t:"Words were taxed by the letter, so printers and their customers kept every poster short", why:"That isn’t the reason given in the lesson."}
+     {t:"Most people could not read", why:"Many people could read. The problem was that they walked past quickly and saw the poster from far away."},
+     {t:"People saw them for a few seconds while passing", ok:true, why:"Someone walking past had to understand the poster at a glance."},
+     {t:"Lithography could print only a few letters", why:"Lithography could print any amount of text."},
+     {t:"Words were taxed by the letter, so printers and their customers kept every poster short", why:"The lesson doesn’t mention a tax on words. Think about how people saw these posters."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u2-q07", lesson:"d1u2-l2", level:1, q:"Who was William Morris?", options:[
-     {t:"A designer, writer and printer who led the Arts and Crafts movement", ok:true, why:"He founded a design company in 1861 and the Kelmscott Press in 1891."},
-     {t:"The inventor of lithography", why:"That was Alois Senefelder."},
-     {t:"A Swiss poster designer of the 1950s who drew some of the first and best-known layout grids", why:"Morris lived from 1834 to 1896."},
-     {t:"The founder of the Bauhaus", why:"That was Walter Gropius."}
+     {t:"A designer, writer and printer who led the Arts and Crafts movement", ok:true, why:"Morris founded a design company in 1861 and the Kelmscott Press in 1891."},
+     {t:"The inventor of lithography", why:"Alois Senefelder invented lithography."},
+     {t:"A Swiss poster designer of the 1950s who drew some of the first and best-known layout grids", why:"Morris lived from 1834 to 1896, so he can’t have worked in the 1950s."},
+     {t:"The founder of the Bauhaus", why:"Walter Gropius founded the Bauhaus."}
    ]},
    {id:"d1u2-q08", lesson:"d1u2-l2", level:2, q:"What do Arts and Crafts in Britain and mingei in Japan have in common?", options:[
-     {t:"Respect for hand work and everyday objects", ok:true, why:"Both valued careful, useful things made by hand."},
-     {t:"Both began in the same year, in the same city, and were led by the same small group of people", why:"They began decades apart, in different countries."},
-     {t:"Both preferred factory-made goods", why:"Both questioned factory goods."},
-     {t:"Both used only sans-serif type", why:"Neither is defined by typefaces."}
+     {t:"Respect for hand work and everyday objects", ok:true, why:"Both movements valued useful things that people made carefully by hand."},
+     {t:"Both began in the same year, in the same city, and were led by the same small group of people", why:"The two movements began decades apart, in different countries."},
+     {t:"Both preferred factory-made goods", why:"Both movements had doubts about factory-made goods."},
+     {t:"Both used only sans-serif type", why:"Typefaces aren’t what defines either movement."}
    ]},
    {id:"d1u2-q09", lesson:"d1u2-l2", level:2, q:"Which set of features is typical of Art Nouveau?", options:[
-     {t:"Grids, flush-left sans serif and white space", why:"That is Swiss Style."},
-     {t:"Long curving lines, flat color and lettering drawn for the picture", ok:true, why:"These appear in Art Nouveau posters, books and buildings."},
-     {t:"Cut-out newspaper letters and photocopies", why:"That is punk."},
-     {t:"Only straight horizontal and vertical lines with primary colors", why:"That is De Stijl."}
+     {t:"Grids, flush-left sans serif and white space", why:"Grids, flush-left sans serif and white space are typical of Swiss Style."},
+     {t:"Long curving lines, flat color and lettering drawn for the picture", ok:true, why:"You can find these features in Art Nouveau posters, books and buildings."},
+     {t:"Cut-out newspaper letters and photocopies", why:"Cut-out letters and photocopies are typical of punk."},
+     {t:"Only straight horizontal and vertical lines with primary colors", why:"Straight lines and primary colors are typical of De Stijl."}
    ]},
    {id:"d1u2-q10", lesson:"d1u2-l2", level:3, q:"Ines designs a wedding invitation with a beautiful vine border. The vines run behind the address and make it hard to read. What should she change?", options:[
-     {t:"Nothing: on an invitation, beauty is everything, so guests will simply have to look more carefully", why:"Guests still need to find the place."},
-     {t:"Keep the border but give the address a plain area", ok:true, why:"The mood stays, and the facts can be read."},
-     {t:"Remove every decoration", why:"The border can stay if it doesn’t cover facts."},
-     {t:"Make the vines thicker", why:"That makes the address harder to read."}
+     {t:"Nothing: on an invitation, beauty is everything, so guests will simply have to look more carefully", why:"The invitation can be beautiful, but the guests still need to find the place."},
+     {t:"Keep the border but give the address a plain area", ok:true, why:"The invitation keeps its mood, and the guests can read the address."},
+     {t:"Remove every decoration", why:"Ines doesn’t have to remove everything. Decoration is fine if it doesn’t cover the facts."},
+     {t:"Make the vines thicker", why:"Thicker vines would make the address even harder to read."}
    ]},
    {id:"d1u2-q11", lesson:"d1u2-l2", level:1, q:"Where does the name “Art Nouveau” come from?", options:[
-     {t:"A Paris store, the Maison de l’Art Nouveau, opened in 1895", ok:true, why:"Siegfried Bing’s store sold the new style."},
-     {t:"A German magazine called *Jugend*", why:"That gave the German name, Jugendstil."},
-     {t:"A London exhibition society founded in 1887 by a group of designers and craftspeople", why:"That named the Arts and Crafts movement."},
-     {t:"A school in Weimar", why:"That was the Bauhaus."}
+     {t:"A Paris store, the Maison de l’Art Nouveau, opened in 1895", ok:true, why:"The store belonged to Siegfried Bing, who sold the new style there."},
+     {t:"A German magazine called *Jugend*", why:"The magazine *Jugend* gave the style its German name, Jugendstil."},
+     {t:"A London exhibition society founded in 1887 by a group of designers and craftspeople", why:"The London society gave its name to the Arts and Crafts movement."},
+     {t:"A school in Weimar", why:"The famous design school in Weimar was the Bauhaus."}
    ]},
    {id:"d1u2-q12", lesson:"d1u2-l2", level:2, q:"What is a half-drop repeat?", options:[
-     {t:"A pattern where every other column is moved down by half a tile", ok:true, why:"It hides the square edges and makes diagonal lines."},
-     {t:"A pattern printed at half size so that more copies of the motif fit across a wide roll of paper", why:"Size isn’t what defines it."},
-     {t:"A pattern with only half the motifs colored", why:"Color isn’t what defines it."},
-     {t:"A pattern that stops halfway down the page", why:"It continues; only the columns shift."}
+     {t:"A pattern where every other column is moved down by half a tile", ok:true, why:"Moving every other column hides the square edges of the tile and makes diagonal lines."},
+     {t:"A pattern printed at half size so that more copies of the motif fit across a wide roll of paper", why:"A pattern of any size can be a half-drop repeat."},
+     {t:"A pattern with only half the motifs colored", why:"The colors don’t matter for a half-drop repeat."},
+     {t:"A pattern that stops halfway down the page", why:"A half-drop pattern continues down the whole page. Only the columns are shifted."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u2-q13", lesson:"d1u2-l3", level:1, q:"Where and when was the Bauhaus founded?", options:[
-     {t:"In Weimar, Germany, in 1919", ok:true, why:"Walter Gropius founded it there."},
-     {t:"In Basel, Switzerland, in the 1950s, as a school of typography and layout", why:"That was a center of Swiss Style."},
-     {t:"In Paris, in 1895", why:"That is the date of Bing’s Art Nouveau store."},
-     {t:"In Chicago, in 1937", why:"That was the New Bauhaus, founded by Moholy-Nagy."}
+     {t:"In Weimar, Germany, in 1919", ok:true, why:"Walter Gropius founded the Bauhaus in Weimar."},
+     {t:"In Basel, Switzerland, in the 1950s, as a school of typography and layout", why:"Basel was a center of Swiss Style, not the home of the Bauhaus."},
+     {t:"In Paris, in 1895", why:"In 1895, Bing’s Art Nouveau store opened in Paris."},
+     {t:"In Chicago, in 1937", why:"The school in Chicago was the New Bauhaus, which Moholy-Nagy founded."}
    ]},
    {id:"d1u2-q14", lesson:"d1u2-l3", level:2, q:"Which phrase is often used to sum up modernist design, and who first wrote a version of it?", options:[
-     {t:"“Less is a bore”, by Robert Venturi in 1966", why:"Venturi wrote this to mock the modernist motto “less is more”."},
-     {t:"“Form follows function”, from Louis Sullivan in 1896", ok:true, why:"He wrote “form ever follows function”."},
-     {t:"“Have nothing in your houses that you do not know to be useful, or believe to be beautiful”, by William Morris", why:"That is Morris’s rule from 1880, not the modernist slogan."},
-     {t:"“Art Nouveau”, from Siegfried Bing’s Paris store", why:"That is the name of a style, not a modernist slogan."}
+     {t:"“Less is a bore”, by Robert Venturi in 1966", why:"Venturi wrote this to make fun of the modernist motto “less is more”."},
+     {t:"“Form follows function”, from Louis Sullivan in 1896", ok:true, why:"Sullivan’s own words were “form ever follows function”."},
+     {t:"“Have nothing in your houses that you do not know to be useful, or believe to be beautiful”, by William Morris", why:"This rule is from 1880, long before modernist design. Morris belonged to Arts and Crafts."},
+     {t:"“Art Nouveau”, from Siegfried Bing’s Paris store", why:"“Art Nouveau” is the name of a style, not a modernist slogan."}
    ]},
    {id:"d1u2-q15", lesson:"d1u2-l3", level:3, q:"Kofi wants a poster for a robotics club to feel modern, bold and simple. Which approach fits the Bauhaus manner?", options:[
-     {t:"Basic shapes, lowercase sans serif, few colors, asymmetric layout", ok:true, why:"Those are the main Bauhaus habits."},
-     {t:"A vine border and a decorative script", why:"That is closer to Arts and Crafts or Art Nouveau."},
-     {t:"Cut-out letters from magazines in many fonts", why:"That is punk."},
-     {t:"A photo of real machines, with every line centered in an old-style serif font", why:"Centered serif type isn’t the Bauhaus manner."}
+     {t:"Basic shapes, lowercase sans serif, few colors, asymmetric layout", ok:true, why:"Bauhaus designers used these four things again and again, and they look modern, bold and simple."},
+     {t:"A vine border and a decorative script", why:"A vine border and a decorative script are closer to Arts and Crafts or Art Nouveau."},
+     {t:"Cut-out letters from magazines in many fonts", why:"Cut-out letters in many fonts are typical of punk."},
+     {t:"A photo of real machines, with every line centered in an old-style serif font", why:"The photo could work, but Bauhaus designers didn’t center their text in old-style serif fonts."}
    ]},
    {id:"d1u2-q16", lesson:"d1u2-l3", level:2, q:"Why did the Bauhaus close in 1933?", options:[
-     {t:"It ran out of students", why:"It closed under political pressure."},
-     {t:"After a police raid under the Nazi government, the teachers dissolved the school", ok:true, why:"The Nazis had already forced it out of Dessau in 1932."},
-     {t:"It moved to Switzerland and changed its name", why:"It didn’t move to Switzerland."},
-     {t:"Its founder decided design schools were no longer needed, because factories could design things themselves", why:"Gropius had left in 1928; the closure was political."}
+     {t:"It ran out of students", why:"The school didn’t run out of students. It closed because of political pressure."},
+     {t:"After a police raid under the Nazi government, the teachers dissolved the school", ok:true, why:"The Nazis had already forced the school out of Dessau in 1932."},
+     {t:"It moved to Switzerland and changed its name", why:"The Bauhaus never moved to Switzerland."},
+     {t:"Its founder decided design schools were no longer needed, because factories could design things themselves", why:"Gropius had already left in 1928, and the reasons for closing the school were political."}
    ]},
    {id:"d1u2-q17", lesson:"d1u2-l3", level:2, q:"Which description fits Art Deco?", options:[
-     {t:"Geometric decoration such as sunbursts, zigzags and steps", ok:true, why:"Art Deco used geometry as decoration."},
-     {t:"No decoration at all, only a grid of columns and plain sans-serif type set flush left", why:"That is closer to Swiss Style."},
-     {t:"Painted flour sacks", why:"That is Ghanaian movie posters."},
-     {t:"Hand-printed books with dense borders", why:"That is Arts and Crafts."}
+     {t:"Geometric decoration such as sunbursts, zigzags and steps", ok:true, why:"Art Deco designers used geometric shapes like these as decoration."},
+     {t:"No decoration at all, only a grid of columns and plain sans-serif type set flush left", why:"A grid with plain type and no decoration is closer to Swiss Style."},
+     {t:"Painted flour sacks", why:"Movie posters painted on flour sacks come from Ghana."},
+     {t:"Hand-printed books with dense borders", why:"Books like these are typical of Arts and Crafts."}
    ]},
    {id:"d1u2-q18", lesson:"d1u2-l3", level:1, q:"Who led the Bauhaus weaving workshop and was the first woman to hold the title of master there?", options:[
-     {t:"Gunta Stölzl", ok:true, why:"Many women students were steered into weaving."},
-     {t:"Zuzana Ličko", why:"She designed digital type for *Emigre* in the 1980s."},
-     {t:"Bonnie MacLean", why:"She designed psychedelic posters in San Francisco."},
-     {t:"Elena Serrano", why:"She designed posters for OSPAAAL in Cuba."}
+     {t:"Gunta Stölzl", ok:true, why:"Stölzl ran the workshop where many of the women worked, because women students were often steered into weaving."},
+     {t:"Zuzana Ličko", why:"Ličko designed digital type for *Emigre* in the 1980s."},
+     {t:"Bonnie MacLean", why:"MacLean designed psychedelic posters in San Francisco."},
+     {t:"Elena Serrano", why:"Serrano designed posters for OSPAAAL in Cuba."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u2-q19", lesson:"d1u2-l4", level:1, q:"What does “flush left” mean?", options:[
-     {t:"Text lined up on the left edge, with a ragged right edge", ok:true, why:"Swiss designers preferred it to centered text."},
-     {t:"Text centered on the page", why:"That is centered alignment."},
-     {t:"Text lined up on both edges, with the spaces between words stretched so every line is the same length", why:"That is justified text."},
-     {t:"A picture placed on the left", why:"It describes text alignment."}
+     {t:"Text lined up on the left edge, with a ragged right edge", ok:true, why:"Swiss designers liked flush-left text better than centered text."},
+     {t:"Text centered on the page", why:"Text in the middle of the page is called centered."},
+     {t:"Text lined up on both edges, with the spaces between words stretched so every line is the same length", why:"Text that lines up on both edges is called justified."},
+     {t:"A picture placed on the left", why:"“Flush left” describes how text is lined up, not where a picture goes."}
    ]},
    {id:"d1u2-q20", lesson:"d1u2-l4", level:2, q:"A page is 800 pixels wide, with margins of 40 on each side, 4 columns and gutters of 20. How wide is one column?", options:[
-     {t:"200 pixels", why:"That ignores margins and gutters."},
-     {t:"180 pixels", why:"That takes away the margins but forgets the gutters."},
-     {t:"165 pixels", ok:true, why:"800 − 80 = 720; 720 − 3 × 20 = 660; 660 ÷ 4 = 165."},
-     {t:"160 pixels", why:"That counts four gutters; four columns have three."}
+     {t:"200 pixels", why:"You divided the whole page by 4. Take away the margins and gutters first."},
+     {t:"180 pixels", why:"You took away the margins, but you forgot the gutters."},
+     {t:"165 pixels", ok:true, why:"First take away the margins: 800 − 80 = 720. Then take away the three gutters: 720 − 3 × 20 = 660. Now divide by the four columns: 660 ÷ 4 = 165."},
+     {t:"160 pixels", why:"You took away four gutters, but four columns have only three gaps between them."}
    ]},
    {id:"d1u2-q21", lesson:"d1u2-l4", level:2, q:"What was Helvetica’s original name when it came out in 1957?", options:[
-     {t:"Neue Haas Grotesk", ok:true, why:"It was renamed Helvetica in 1960, to sell it abroad."},
-     {t:"Univers", why:"Univers is a different typeface, by Adrian Frutiger."},
-     {t:"Futura", why:"Futura is Paul Renner’s geometric sans of 1927."},
-     {t:"Akzidenz-Grotesk", why:"That is an older German sans serif that Swiss designers used before 1957."}
+     {t:"Neue Haas Grotesk", ok:true, why:"The typeface was renamed Helvetica in 1960 so that it would sell abroad."},
+     {t:"Univers", why:"Univers is a different typeface, designed by Adrian Frutiger."},
+     {t:"Futura", why:"Futura is a geometric sans serif that Paul Renner designed in 1927."},
+     {t:"Akzidenz-Grotesk", why:"Akzidenz-Grotesk is an older German sans serif. Swiss designers used it before 1957."}
    ]},
    {id:"d1u2-q22", lesson:"d1u2-l4", level:3, q:"A city wants new signs for its airport, readable by visitors who speak many languages. Which part of design history offers the most useful model?", options:[
-     {t:"Arts and Crafts book borders", why:"Decorative borders don’t help people find their way."},
-     {t:"The Tokyo 1964 and Munich 1972 pictogram systems", ok:true, why:"They were designed to work across languages."},
-     {t:"Psychedelic lettering", why:"It is slow to read on purpose."},
-     {t:"Punk collage, with every letter in a different typeface so the signs stand out from the walls", why:"Mixed letters slow reading."}
+     {t:"Arts and Crafts book borders", why:"Decorative borders look nice, but they don’t help people find their way."},
+     {t:"The Tokyo 1964 and Munich 1972 pictogram systems", ok:true, why:"These pictograms were designed for visitors who spoke many different languages."},
+     {t:"Psychedelic lettering", why:"Psychedelic lettering is slow to read on purpose, and travelers are in a hurry."},
+     {t:"Punk collage, with every letter in a different typeface so the signs stand out from the walls", why:"When every letter looks different, people read more slowly."}
    ]},
    {id:"d1u2-q23", lesson:"d1u2-l4", level:2, q:"Why do many websites use a 12-column grid on large screens?", options:[
-     {t:"Twelve divides evenly into 2, 3, 4 and 6 columns", ok:true, why:"That lets a layout be split in many ways."},
-     {t:"Twelve is the golden ratio", why:"The golden ratio is about 1.618."},
-     {t:"A law requires it", why:"No law sets grid columns."},
-     {t:"Phones show exactly twelve columns of text at once, so designers match the desktop layout to the phone", why:"On phones, grids often collapse to one column."}
+     {t:"Twelve divides evenly into 2, 3, 4 and 6 columns", ok:true, why:"With 12 columns, you can split a page into halves, thirds, quarters or sixths."},
+     {t:"Twelve is the golden ratio", why:"The golden ratio is about 1.618, not twelve."},
+     {t:"A law requires it", why:"No law says how many columns a grid must have."},
+     {t:"Phones show exactly twelve columns of text at once, so designers match the desktop layout to the phone", why:"Phones are narrow, so grids there often shrink to one column."}
    ]},
    {id:"d1u2-q24", lesson:"d1u2-l4", level:2, q:"What did the Indian National Institute of Design, founded in 1961, show about modernism?", options:[
-     {t:"That modern methods could be adapted to local crafts and needs", ok:true, why:"Modernism became many local modernisms."},
-     {t:"That modernism could only work in Europe and North America, never anywhere else", why:"It shows the opposite."},
-     {t:"That grids are a recent invention", why:"That isn’t what NID showed."},
-     {t:"That design schools should only teach painting", why:"NID taught design for real problems."}
+     {t:"That modern methods could be adapted to local crafts and needs", ok:true, why:"Designers in different countries changed modernism to fit their own needs, so there were many local modernisms."},
+     {t:"That modernism could only work in Europe and North America, never anywhere else", why:"The institute in India shows the opposite: modernism could work in other places too."},
+     {t:"That grids are a recent invention", why:"The institute didn’t show anything about how old grids are."},
+     {t:"That design schools should only teach painting", why:"The institute taught its students to design for real problems, not only to paint."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u2-q25", lesson:"d1u2-l5", level:1, q:"Which Arabic calligraphy style is the basis of most printed Arabic text?", options:[
-     {t:"Naskh", ok:true, why:"It is rounded and clear, and the Design Lab includes a Naskh typeface."},
-     {t:"Kufic", why:"Kufic is angular and was used in early copies of the Qur’an."},
-     {t:"Thuluth", why:"Thuluth is large and grand, often on buildings."},
+     {t:"Naskh", ok:true, why:"Naskh is rounded and clear. You can try a Naskh typeface in the Design Lab."},
+     {t:"Kufic", why:"Kufic is angular. It was used in early copies of the Qur’an."},
+     {t:"Thuluth", why:"Thuluth is large and grand, and you often see it on buildings."},
      {t:"Nastaliq, the sloping, flowing style from Iran that is used for Persian and Urdu", why:"Nastaliq is used for Persian and Urdu, but most printed Arabic is based on Naskh."}
    ]},
    {id:"d1u2-q26", lesson:"d1u2-l5", level:2, q:"Why do designers call Hangul a designed writing system?", options:[
-     {t:"It was created on purpose in 1443, with consonants shaped like the speech organs", ok:true, why:"King Sejong’s scholars explained its design in 1446."},
-     {t:"It was designed on a computer in the 1990s", why:"It is more than 500 years old."},
-     {t:"It was copied from the Latin alphabet, letter by letter, by scholars who had visited Europe", why:"It was designed independently."},
-     {t:"It has no rules", why:"It has a clear, logical system."}
+     {t:"It was created on purpose in 1443, with consonants shaped like the speech organs", ok:true, why:"King Sejong’s scholars explained in 1446 how they had designed it."},
+     {t:"It was designed on a computer in the 1990s", why:"Hangul is more than 500 years old, so it’s much older than computers."},
+     {t:"It was copied from the Latin alphabet, letter by letter, by scholars who had visited Europe", why:"King Sejong’s scholars designed Hangul themselves. They didn’t copy the Latin alphabet."},
+     {t:"It has no rules", why:"Hangul does have rules, and they’re clear and logical."}
    ]},
    {id:"d1u2-q27", lesson:"d1u2-l5", level:3, q:"Amara wants to use an adinkra symbol on posters for a heritage festival. What should she do first?", options:[
-     {t:"Pick the one that looks best and use it as decoration", why:"Each symbol has a name and meaning she should know."},
-     {t:"Learn its name and meaning, choose one that fits, and credit its Asante origin", ok:true, why:"This use is precise, informed and credited."},
-     {t:"Draw a new symbol that looks similar and call it an adinkra symbol from somewhere in Africa", why:"That is vague and misleading."},
-     {t:"Mix symbols from several countries", why:"That ignores where each comes from."}
+     {t:"Pick the one that looks best and use it as decoration", why:"Every adinkra symbol has a name and a meaning, and Amara should know them first."},
+     {t:"Learn its name and meaning, choose one that fits, and credit its Asante origin", ok:true, why:"This way, Amara knows what the symbol says, and visitors learn where it comes from."},
+     {t:"Draw a new symbol that looks similar and call it an adinkra symbol from somewhere in Africa", why:"“Somewhere in Africa” is vague, and a made-up symbol would mislead people."},
+     {t:"Mix symbols from several countries", why:"If Amara mixes the symbols, nobody can tell where each one comes from."}
    ]},
    {id:"d1u2-q28", lesson:"d1u2-l5", level:2, q:"What does the Devanagari headline change for a designer?", options:[
-     {t:"The tops of words form a strong straight line, and lines need room for marks above and below", ok:true, why:"Layout and line spacing must allow for it."},
-     {t:"Text must be written from right to left", why:"Devanagari runs left to right."},
-     {t:"Letters can’t be printed", why:"Devanagari is printed every day."},
-     {t:"It can only be used in capitals, so it always looks loud and is hard to use for long text", why:"Devanagari has no capitals."}
+     {t:"The tops of words form a strong straight line, and lines need room for marks above and below", ok:true, why:"The strong line changes how a layout looks, and the marks above and below need extra space between lines."},
+     {t:"Text must be written from right to left", why:"Devanagari is written from left to right."},
+     {t:"Letters can’t be printed", why:"Devanagari is printed every day, in all kinds of texts."},
+     {t:"It can only be used in capitals, so it always looks loud and is hard to use for long text", why:"Devanagari has no capital letters at all."}
    ]},
    {id:"d1u2-q29", lesson:"d1u2-l5", level:2, q:"Which statement about formline art is accurate?", options:[
-     {t:"It is a strict visual grammar of ovoids, U-forms and S-forms used by Northwest Coast artists", ok:true, why:"Bill Holm named it in 1965; it is a living tradition."},
-     {t:"It is a Swiss grid system", why:"It comes from the Northwest Coast of North America."},
-     {t:"It is free for anyone to copy, because it is old", why:"Many designs are crests owned by families or clans."},
-     {t:"It was invented by a European art historian, who then taught it to Northwest Coast artists", why:"Holm named and analyzed it; the artists created it."}
+     {t:"It is a strict visual grammar of ovoids, U-forms and S-forms used by Northwest Coast artists", ok:true, why:"Bill Holm gave formline its name in 1965. Artists still work in this tradition today."},
+     {t:"It is a Swiss grid system", why:"Formline art comes from the Northwest Coast of North America, not from Switzerland."},
+     {t:"It is free for anyone to copy, because it is old", why:"Many of these designs are crests that belong to families or clans, even if they’re old."},
+     {t:"It was invented by a European art historian, who then taught it to Northwest Coast artists", why:"Bill Holm named and studied formline, but the artists of the Northwest Coast created it."}
    ]},
    {id:"d1u2-q30", lesson:"d1u2-l5", level:3, q:"A store sign uses shapes that look like Chinese characters but are made up. A customer who reads Chinese laughs. What went wrong?", options:[
-     {t:"Nothing: decoration doesn’t need to mean anything", why:"For readers of the script, it does mean something, or nonsense."},
-     {t:"The designer used a script they can’t read as decoration, without checking", ok:true, why:"Use real text checked by a fluent reader, or leave it out."},
-     {t:"The colors were wrong", why:"Color isn’t the problem."},
-     {t:"The characters were too small for the customer to read them clearly from across the street", why:"Size isn’t the problem; they are nonsense."}
+     {t:"Nothing: decoration doesn’t need to mean anything", why:"People who can read Chinese expect a meaning, and here they find nonsense."},
+     {t:"The designer used a script they can’t read as decoration, without checking", ok:true, why:"Ask a fluent reader to check real text, or leave the script out."},
+     {t:"The colors were wrong", why:"The customer wasn’t laughing about the colors."},
+     {t:"The characters were too small for the customer to read them clearly from across the street", why:"The size isn’t the problem. The shapes are still nonsense when they’re bigger."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u2-q31", lesson:"d1u2-l6", level:1, q:"What was the Taller de Gráfica Popular?", options:[
-     {t:"A printmaking collective founded in Mexico City in 1937", ok:true, why:"It made posters, flyers and prints on social themes."},
-     {t:"A Cuban film institute", why:"That was ICAIC."},
-     {t:"A Polish poster museum that opened in Warsaw in 1968 to collect posters from around the world", why:"That is the Poster Museum at Wilanów."},
-     {t:"A Shanghai calendar company", why:"It was a Mexican workshop."}
+     {t:"A printmaking collective founded in Mexico City in 1937", ok:true, why:"The members of this workshop made posters, flyers and prints about social themes."},
+     {t:"A Cuban film institute", why:"The Cuban film institute is called ICAIC."},
+     {t:"A Polish poster museum that opened in Warsaw in 1968 to collect posters from around the world", why:"The museum in Warsaw is the Poster Museum at Wilanów."},
+     {t:"A Shanghai calendar company", why:"The Taller de Gráfica Popular was a Mexican workshop, not a company in Shanghai."}
    ]},
    {id:"d1u2-q32", lesson:"d1u2-l6", level:2, q:"In silkscreen printing, how is the image made?", options:[
-     {t:"Ink is pushed through a fine mesh onto the paper, one color at a time", ok:true, why:"It gives flat, bright colors, as on many Cuban film posters."},
-     {t:"A stone is drawn on with greasy crayon", why:"That is lithography."},
-     {t:"A block is carved and inked", why:"That is relief printing."},
-     {t:"A computer prints tiny drops of ink from a moving head that passes across the paper line by line", why:"That is inkjet printing."}
+     {t:"Ink is pushed through a fine mesh onto the paper, one color at a time", ok:true, why:"Silkscreen gives flat, bright colors. You can see them on many Cuban film posters."},
+     {t:"A stone is drawn on with greasy crayon", why:"Drawing on stone with a greasy crayon is part of lithography."},
+     {t:"A block is carved and inked", why:"Printing from a carved block is called relief printing."},
+     {t:"A computer prints tiny drops of ink from a moving head that passes across the paper line by line", why:"A printer that uses tiny drops of ink is an inkjet printer."}
    ]},
    {id:"d1u2-q33", lesson:"d1u2-l6", level:3, q:"Mei studies Cuban OSPAAAL posters for their design. A classmate says this means she supports every message on them. What is the best reply?", options:[
-     {t:"She must either accept all the messages or stop studying them", why:"Study and agreement are different things."},
-     {t:"She can study the design and still question the messages", ok:true, why:"Studying how a poster works is not the same as agreeing with it. Like Constructivist posters, these posters served a political cause."},
-     {t:"Political posters have no design value", why:"Many are carefully designed."},
-     {t:"She should only study posters that have no message at all, such as ones with pure abstract shapes", why:"That would leave out most posters."}
+     {t:"She must either accept all the messages or stop studying them", why:"Mei can study something without agreeing with it."},
+     {t:"She can study the design and still question the messages", ok:true, why:"Mei can learn how a poster works without agreeing with it. Like Constructivist posters, these posters served a political cause."},
+     {t:"Political posters have no design value", why:"Many political posters are designed with great care, so there’s a lot to learn from them."},
+     {t:"She should only study posters that have no message at all, such as ones with pure abstract shapes", why:"Most posters have a message, so Mei would have very few left to study."}
    ]},
    {id:"d1u2-q34", lesson:"d1u2-l6", level:2, q:"What did Shanghai calendar posters typically combine?", options:[
-     {t:"A large picture, the year’s calendar and a company’s name", ok:true, why:"They were gifts that advertised a brand all year."},
-     {t:"Cut-out newspaper letters and photocopies of band photos glued onto a single sheet", why:"That is punk."},
-     {t:"Only text in a strict grid", why:"The picture was central."},
-     {t:"Painted flour sacks", why:"That is Ghana."}
+     {t:"A large picture, the year’s calendar and a company’s name", ok:true, why:"Companies gave these posters away, and they advertised the brand all year."},
+     {t:"Cut-out newspaper letters and photocopies of band photos glued onto a single sheet", why:"Cut-out letters and photocopies of band photos are typical of punk."},
+     {t:"Only text in a strict grid", why:"A Shanghai calendar poster was built around its picture, so text alone doesn’t fit."},
+     {t:"Painted flour sacks", why:"Posters painted on flour sacks come from Ghana."}
    ]},
    {id:"d1u2-q35", lesson:"d1u2-l6", level:1, q:"Who is often called the father of modern Iranian graphic design?", options:[
-     {t:"Morteza Momayez", ok:true, why:"He began teaching graphic design at the University of Tehran in 1968."},
-     {t:"Henryk Tomaszewski", why:"He was a leading Polish poster artist."},
-     {t:"Yusaku Kamekura", why:"He designed the Tokyo 1964 emblem."},
-     {t:"Leopoldo Méndez, an early member of a Mexican printmaking workshop", why:"He worked with the Taller de Gráfica Popular in Mexico."}
+     {t:"Morteza Momayez", ok:true, why:"Momayez began to teach graphic design at the University of Tehran in 1968."},
+     {t:"Henryk Tomaszewski", why:"Tomaszewski was a leading poster artist in Poland."},
+     {t:"Yusaku Kamekura", why:"Kamekura designed the emblem for the Tokyo 1964 Olympics."},
+     {t:"Leopoldo Méndez, an early member of a Mexican printmaking workshop", why:"Méndez worked with the Taller de Gráfica Popular in Mexico."}
    ]},
    {id:"d1u2-q36", lesson:"d1u2-l6", level:3, q:"A chain of restaurants wants a logo with feathers and arrows to mean “American food”. What is the main problem?", options:[
-     {t:"The colors may not match the menu", why:"The issue is the imagery."},
-     {t:"It turns Indigenous images into a stereotype, with no permission", ok:true, why:"Feathers and arrows reduce many different Indigenous nations to one stereotype, used without permission."},
-     {t:"Arrows are hard to draw", why:"Drawing skill isn’t the issue."},
-     {t:"Logos should never use any pictures at all, only words in a plain typeface", why:"Logos can use pictures; these ones stereotype."}
+     {t:"The colors may not match the menu", why:"The colors aren’t the main problem. Look at what the pictures show."},
+     {t:"It turns Indigenous images into a stereotype, with no permission", ok:true, why:"There are many different Indigenous nations. Feathers and arrows turn them all into one stereotype, and nobody gave permission."},
+     {t:"Arrows are hard to draw", why:"The problem isn’t whether someone can draw the arrows well."},
+     {t:"Logos should never use any pictures at all, only words in a plain typeface", why:"A logo can use pictures. The problem is that these pictures are a stereotype."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u2-q37", lesson:"d1u2-l7", level:1, q:"What is a zine?", options:[
-     {t:"A small, self-published magazine, often cut, pasted and photocopied", ok:true, why:"Punk made zines famous."},
-     {t:"A large printed billboard", why:"Zines are small."},
-     {t:"A computer font", why:"A zine is a publication."},
-     {t:"A type of expensive art book printed by hand in small numbers by a private press", why:"That is closer to Kelmscott Press books."}
+     {t:"A small, self-published magazine, often cut, pasted and photocopied", ok:true, why:"Punk fans made many zines, and that’s how zines became famous."},
+     {t:"A large printed billboard", why:"Zines are small, and people can hold them and read them."},
+     {t:"A computer font", why:"A zine is something you read, not a font."},
+     {t:"A type of expensive art book printed by hand in small numbers by a private press", why:"An expensive book printed by hand is closer to the work of the Kelmscott Press."}
    ]},
    {id:"d1u2-q38", lesson:"d1u2-l7", level:2, q:"Why did psychedelic concert posters work, even though they were hard to read?", options:[
-     {t:"The audience was curious, part of the scene, and had time to look", ok:true, why:"Effort felt like decoding a message for insiders."},
-     {t:"They were printed so large that the difficult lettering became easy to read from across the street", why:"Size doesn’t solve swelling, vibrating letters."},
-     {t:"People were required to read them", why:"No one was required to."},
-     {t:"They had no information", why:"They had the bands, dates and venues."}
+     {t:"The audience was curious, part of the scene, and had time to look", ok:true, why:"Reading the poster took some effort, but it felt like decoding a message for insiders."},
+     {t:"They were printed so large that the difficult lettering became easy to read from across the street", why:"Swelling, vibrating letters are still hard to read when they’re large."},
+     {t:"People were required to read them", why:"Nobody had to read these posters."},
+     {t:"They had no information", why:"The posters did have information. They gave the bands, dates and venues."}
    ]},
    {id:"d1u2-q39", lesson:"d1u2-l7", level:2, q:"What did Wolfgang Weingart do at the Basel design school from 1968?", options:[
-     {t:"He broke the Swiss order from inside: wide spacing, stepped lines, layers", ok:true, why:"He kept sans serifs but questioned the strict rules."},
-     {t:"He invented Helvetica", why:"Helvetica was designed by Max Miedinger in 1957."},
-     {t:"He founded the Bauhaus in Basel after it closed in Germany, and taught there for many years", why:"The Bauhaus was in Germany and never moved to Basel."},
-     {t:"He made only Art Nouveau posters", why:"His work was postmodern."}
+     {t:"He broke the Swiss order from inside: wide spacing, stepped lines, layers", ok:true, why:"Weingart still used sans serifs, but he questioned the strict rules."},
+     {t:"He invented Helvetica", why:"Max Miedinger designed Helvetica in 1957."},
+     {t:"He founded the Bauhaus in Basel after it closed in Germany, and taught there for many years", why:"The Bauhaus was in Germany, and it never moved to Basel."},
+     {t:"He made only Art Nouveau posters", why:"Weingart’s work was postmodern, not Art Nouveau."}
    ]},
    {id:"d1u2-q40", lesson:"d1u2-l7", level:3, q:"Diego’s skate-shop poster has a wild, layered title. Testers can’t find the opening date. What should he do?", options:[
-     {t:"Keep the title wild and put the date in a plain block with strong contrast", ok:true, why:"Break the rule in one place; keep the facts usable."},
-     {t:"Make the date wild too, so the whole poster matches", why:"Then nobody finds the date."},
-     {t:"Remove the date", why:"The poster needs it."},
-     {t:"Make the whole poster calm and plain, and take out everything that gives it life", why:"He can keep the energy in the title."}
+     {t:"Keep the title wild and put the date in a plain block with strong contrast", ok:true, why:"Diego can break the rules in the title, as long as people can still find the date."},
+     {t:"Make the date wild too, so the whole poster matches", why:"If the date looks wild too, nobody will find it."},
+     {t:"Remove the date", why:"People need the opening date, so it has to stay on the poster."},
+     {t:"Make the whole poster calm and plain, and take out everything that gives it life", why:"Diego doesn’t have to calm everything down. The title can keep its energy."}
    ]},
    {id:"d1u2-q41", lesson:"d1u2-l7", level:1, q:"Which magazine, started in 1984, published new digital typefaces and experimental layouts?", options:[
-     {t:"*Emigre*", ok:true, why:"It was made by Rudy VanderLans and Zuzana Ličko."},
-     {t:"*Neue Grafik*", why:"That was the Swiss magazine of 1958–1965."},
-     {t:"*Jugend*", why:"That German magazine gave Jugendstil its name in 1896."},
-     {t:"*Tricontinental*, the magazine that carried folded OSPAAAL posters", why:"That carried OSPAAAL posters."}
+     {t:"*Emigre*", ok:true, why:"Rudy VanderLans and Zuzana Ličko made *Emigre*."},
+     {t:"*Neue Grafik*", why:"*Neue Grafik* was a Swiss magazine that ran from 1958 to 1965."},
+     {t:"*Jugend*", why:"*Jugend* was a German magazine. It gave Jugendstil its name in 1896."},
+     {t:"*Tricontinental*, the magazine that carried folded OSPAAAL posters", why:"*Tricontinental* carried OSPAAAL’s posters, not new digital typefaces."}
    ]},
    {id:"d1u2-q42", lesson:"d1u2-l7", level:2, q:"Which accessibility problem is most linked to vibrating colors?", options:[
-     {t:"Text can be impossible to read for people with low vision, and tiring for everyone", ok:true, why:"Keep essential facts in strong contrast."},
-     {t:"The file becomes too large", why:"Color choice doesn’t change file size much."},
-     {t:"Screen readers read the colors aloud instead of the words, which confuses listeners", why:"Screen readers read text, not colors."},
-     {t:"The poster can’t be printed", why:"It can be printed."}
+     {t:"Text can be impossible to read for people with low vision, and tiring for everyone", ok:true, why:"Vibrating colors have little contrast in lightness, so put the important facts in colors with strong contrast."},
+     {t:"The file becomes too large", why:"The colors you choose hardly change the size of the file."},
+     {t:"Screen readers read the colors aloud instead of the words, which confuses listeners", why:"Screen readers read the text aloud, not the colors."},
+     {t:"The poster can’t be printed", why:"Vibrating colors can be printed without a problem."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u2-q43", lesson:"d1u2-l8", level:1, q:"What does WYSIWYG (“what you see is what you get”) mean in desktop publishing?", options:[
-     {t:"The screen shows the page as it will print", ok:true, why:"Designers could see the real layout while they worked."},
-     {t:"The printer chooses the layout automatically", why:"The designer still makes the layout."},
-     {t:"Every page must use the same template", why:"Templates are optional; WYSIWYG is about the screen view."},
-     {t:"The file can only be printed in black and white", why:"It says nothing about color."}
+     {t:"The screen shows the page as it will print", ok:true, why:"Designers could see the real layout on the screen while they worked."},
+     {t:"The printer chooses the layout automatically", why:"The designer still decides on the layout, not the printer."},
+     {t:"Every page must use the same template", why:"You don’t have to use a template. WYSIWYG is about what you see on the screen."},
+     {t:"The file can only be printed in black and white", why:"WYSIWYG doesn’t say anything about color."}
    ]},
    {id:"d1u2-q44", lesson:"d1u2-l8", level:2, q:"Which three products of 1985 together started desktop publishing?", options:[
-     {t:"PageMaker, PostScript and the LaserWriter", ok:true, why:"They were layout software, a page language and a laser printer."},
-     {t:"Helvetica, Univers and Futura", why:"Those are typefaces from 1927 and 1957."},
-     {t:"CSS, Verdana and Georgia", why:"Those date from 1996 and are about the web."},
-     {t:"The iPhone, emoji and the Wayback Machine, which together brought design to phones", why:"Those came much later."}
+     {t:"PageMaker, PostScript and the LaserWriter", ok:true, why:"PageMaker was layout software, PostScript described the page, and the LaserWriter was a laser printer."},
+     {t:"Helvetica, Univers and Futura", why:"These three are typefaces, from 1927 and 1957."},
+     {t:"CSS, Verdana and Georgia", why:"CSS, Verdana and Georgia date from 1996, and they belong to the web."},
+     {t:"The iPhone, emoji and the Wayback Machine, which together brought design to phones", why:"The iPhone, emoji and the Wayback Machine all came much later than 1985."}
    ]},
    {id:"d1u2-q45", lesson:"d1u2-l8", level:2, q:"What does Unicode do?", options:[
-     {t:"Gives every character in every writing system its own number", ok:true, why:"That lets text work across computers and languages."},
-     {t:"Draws the letters on screen, so a computer needs no fonts at all to show any language", why:"Fonts still draw the characters."},
-     {t:"Translates text between languages", why:"It encodes characters; it doesn’t translate."},
-     {t:"Makes websites responsive", why:"That is done with flexible layouts and CSS."}
+     {t:"Gives every character in every writing system its own number", ok:true, why:"Every computer uses the same number for the same character, so text works across languages."},
+     {t:"Draws the letters on screen, so a computer needs no fonts at all to show any language", why:"The computer still needs fonts to draw the characters."},
+     {t:"Translates text between languages", why:"Unicode gives characters their numbers, but it doesn’t translate anything."},
+     {t:"Makes websites responsive", why:"Websites become responsive through flexible layouts and CSS."}
    ]},
    {id:"d1u2-q46", lesson:"d1u2-l8", level:3, q:"A café puts its menu online as one picture of the printed menu. What is the main problem?", options:[
-     {t:"Text in a picture can’t scale well or be read aloud by screen readers", ok:true, why:"Real text with a web font scales and can be read aloud."},
-     {t:"Pictures can’t show colors", why:"Pictures show colors fine."},
-     {t:"Menus are not allowed online", why:"Restaurants put menus online all the time."},
-     {t:"Pictures always load faster than text, so the page will appear too quickly for people to notice", why:"Usually the opposite, and speed isn’t the main issue."}
+     {t:"Text in a picture can’t scale well or be read aloud by screen readers", ok:true, why:"If the café uses real text with a web font, people can make it bigger or have it read aloud."},
+     {t:"Pictures can’t show colors", why:"Pictures can show colors without any trouble."},
+     {t:"Menus are not allowed online", why:"Restaurants put their menus online all the time."},
+     {t:"Pictures always load faster than text, so the page will appear too quickly for people to notice", why:"Pictures usually load more slowly than text, and speed isn’t the main problem here."}
    ]},
    {id:"d1u2-q47", lesson:"d1u2-l8", level:2, q:"Why did early smartphone apps often imitate paper, leather and wood?", options:[
-     {t:"Familiar materials helped people understand a new kind of device", ok:true, why:"Skeuomorphism used what people already knew."},
-     {t:"Screens could not show solid colors", why:"Phone screens could show solid colors easily."},
-     {t:"A rule from Unicode required it", why:"Unicode is about characters, not interface style."},
-     {t:"Real materials load faster than flat colors, so the apps opened more quickly on slow phones", why:"Textures don’t load faster."}
+     {t:"Familiar materials helped people understand a new kind of device", ok:true, why:"People already knew paper, leather and wood, so skeuomorphic apps felt familiar."},
+     {t:"Screens could not show solid colors", why:"Phone screens could easily show solid colors."},
+     {t:"A rule from Unicode required it", why:"Unicode deals with characters. It has no rules about how apps look."},
+     {t:"Real materials load faster than flat colors, so the apps opened more quickly on slow phones", why:"Pictures of leather or wood don’t load faster than flat colors."}
    ]},
    {id:"d1u2-q48", lesson:"d1u2-l8", level:1, q:"Who designed many of the first Macintosh icons, working on graph paper?", options:[
-     {t:"Susan Kare", ok:true, why:"Her icons are in MoMA’s collection."},
-     {t:"Matthew Carter", why:"He designed Verdana and Georgia in 1996."},
-     {t:"Shigetaka Kurita", why:"He designed emoji for NTT DOCOMO in 1999."},
-     {t:"April Greiman, who experimented with the Macintosh in her own design work", why:"She used the Macintosh but didn’t design its icons."}
+     {t:"Susan Kare", ok:true, why:"Kare’s icons are now in MoMA’s collection."},
+     {t:"Matthew Carter", why:"Carter designed Verdana and Georgia in 1996."},
+     {t:"Shigetaka Kurita", why:"Kurita designed emoji for NTT DOCOMO in 1999."},
+     {t:"April Greiman, who experimented with the Macintosh in her own design work", why:"Greiman used the Macintosh for her own work, but she didn’t design its icons."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u2-q49", lesson:"d1u2-l9", level:1, q:"What do designers mean by “tofu”?", options:[
-     {t:"Empty boxes shown when a font can’t draw a character", ok:true, why:"Noto’s name comes from “no more tofu”."},
-     {t:"A soft, rounded typeface", why:"It isn’t a typeface."},
-     {t:"A pale color", why:"It isn’t a color."},
-     {t:"A design system for restaurants, with ready-made menus, signs and order screens", why:"It isn’t a design system."}
+     {t:"Empty boxes shown when a font can’t draw a character", ok:true, why:"The name of the Noto fonts comes from “no more tofu”."},
+     {t:"A soft, rounded typeface", why:"Designers don’t use “tofu” as the name of a typeface."},
+     {t:"A pale color", why:"Designers don’t use “tofu” as the name of a color."},
+     {t:"A design system for restaurants, with ready-made menus, signs and order screens", why:"“Tofu” has nothing to do with restaurants here, and it isn’t a design system."}
    ]},
    {id:"d1u2-q50", lesson:"d1u2-l9", level:2, q:"Why build accessibility into a design system’s shared components?", options:[
-     {t:"So every screen that uses them gets it without fixing each one again", ok:true, why:"You fix it once, and every screen benefits."},
-     {t:"Because WCAG only applies to components", why:"WCAG applies to content and pages too."},
-     {t:"So the team never needs to test with users, because the components have already been checked once", why:"Testing is still needed."},
-     {t:"Because it makes the colors brighter", why:"That isn’t the reason."}
+     {t:"So every screen that uses them gets it without fixing each one again", ok:true, why:"The team fixes a component once, and every screen that uses it gets better."},
+     {t:"Because WCAG only applies to components", why:"WCAG applies to content and whole pages too, not only to components."},
+     {t:"So the team never needs to test with users, because the components have already been checked once", why:"The team still needs to test with users."},
+     {t:"Because it makes the colors brighter", why:"Accessibility isn’t about making colors brighter."}
    ]},
    {id:"d1u2-q51", lesson:"d1u2-l9", level:2, q:"What was the 1975 NASA graphics standards manual an early example of?", options:[
-     {t:"A system of shared rules for logo, color, type and layout", ok:true, why:"It was an ancestor of today’s design systems."},
-     {t:"A psychedelic poster series", why:"It was a set of rules for consistency."},
-     {t:"A website", why:"The web didn’t exist yet."},
-     {t:"A typeface for space travel that astronauts used to read their instruments in low light", why:"It covered a whole visual identity."}
+     {t:"A system of shared rules for logo, color, type and layout", ok:true, why:"Today’s design systems grew out of manuals like this one."},
+     {t:"A psychedelic poster series", why:"The manual was a set of rules that kept NASA’s designs consistent."},
+     {t:"A website", why:"There was no web yet in 1975."},
+     {t:"A typeface for space travel that astronauts used to read their instruments in low light", why:"The manual covered everything about how NASA looked, not just one typeface."}
    ]},
    {id:"d1u2-q52", lesson:"d1u2-l9", level:3, q:"Hana sets English and Japanese text at the same size. The Japanese looks larger. What should she do?", options:[
-     {t:"Adjust the Japanese size by eye until both look balanced", ok:true, why:"The same number doesn’t mean the same visual size across scripts."},
-     {t:"Keep them the same, because the same number size always gives the same look", why:"Scripts look different at the same number."},
-     {t:"Remove the Japanese", why:"Both languages are needed."},
-     {t:"Set both in a Latin-only font", why:"It can’t draw Japanese characters."}
+     {t:"Adjust the Japanese size by eye until both look balanced", ok:true, why:"Different scripts can look bigger or smaller at the same number, so you have to trust your eyes."},
+     {t:"Keep them the same, because the same number size always gives the same look", why:"The same number can look bigger in one script than in another."},
+     {t:"Remove the Japanese", why:"Hana’s readers need both languages."},
+     {t:"Set both in a Latin-only font", why:"A Latin-only font can’t draw Japanese characters."}
    ]},
    {id:"d1u2-q53", lesson:"d1u2-l9", level:1, q:"When did the W3C publish WCAG 2.2?", options:[
-     {t:"October 2023", ok:true, why:"It sets testable accessibility rules, such as 4.5:1 contrast for normal text."},
-     {t:"1996", why:"That is when CSS was published."},
-     {t:"2010", why:"That is when emoji joined Unicode and responsive web design was described."},
-     {t:"1984, when the first Macintosh was released and desktop computers became popular", why:"WCAG came much later."}
+     {t:"October 2023", ok:true, why:"WCAG 2.2 sets rules that you can test, such as 4.5:1 contrast for normal text."},
+     {t:"1996", why:"In 1996, the W3C published CSS."},
+     {t:"2010", why:"In 2010, emoji joined Unicode, and Ethan Marcotte described responsive web design."},
+     {t:"1984, when the first Macintosh was released and desktop computers became popular", why:"WCAG came much later than the first Macintosh."}
    ]},
    {id:"d1u2-q54", lesson:"d1u2-l9", level:2, q:"Why is the history of graphic design being widened today?", options:[
-     {t:"Older books told it mainly through men from Europe and North America", ok:true, why:"Researchers now collect work from many more people and places."},
-     {t:"Nothing important happened outside Europe", why:"Lessons 5 and 6 show the opposite."},
-     {t:"Museums have stopped collecting posters", why:"Many museums collect posters."},
-     {t:"Because the old history books were found to contain no accurate dates or names at all", why:"The issue is what they left out."}
+     {t:"Older books told it mainly through men from Europe and North America", ok:true, why:"Researchers now collect work by many more people, from many more places."},
+     {t:"Nothing important happened outside Europe", why:"Lessons 5 and 6 are full of important work from outside Europe."},
+     {t:"Museums have stopped collecting posters", why:"Many museums still collect posters."},
+     {t:"Because the old history books were found to contain no accurate dates or names at all", why:"The old books do have correct names and dates. The problem is what they left out."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u2-q55", lesson:"d1u2-l10", level:1, q:"What is a style study?", options:[
-     {t:"New work using a movement’s general features with your own content", ok:true, why:"It borrows a style, not a particular work."},
-     {t:"An exact copy of a famous poster, made by tracing it carefully and changing nothing", why:"That copies a work."},
-     {t:"A written essay about a designer", why:"A style study is something you make."},
-     {t:"A list of dates", why:"It is a design exercise."}
+     {t:"New work using a movement’s general features with your own content", ok:true, why:"You borrow the general style, but you don’t copy any particular work."},
+     {t:"An exact copy of a famous poster, made by tracing it carefully and changing nothing", why:"Tracing a poster only gives you a copy of someone else’s work."},
+     {t:"A written essay about a designer", why:"A style study is something you design, not an essay."},
+     {t:"A list of dates", why:"A style study is a design exercise, so you make something of your own."}
    ]},
    {id:"d1u2-q56", lesson:"d1u2-l10", level:3, q:"Tomás makes a Swiss-style study for a library talk. Testers say it “just looks plain”. What should he check first?", options:[
-     {t:"Whether three Swiss features, like a grid and size contrast, show", ok:true, why:"Several features together make a style recognizable."},
-     {t:"Whether he added enough decorative borders around the edges", why:"Borders aren’t a Swiss feature."},
-     {t:"Whether he used a script font", why:"Swiss Style uses sans serifs."},
-     {t:"Whether he printed it on glossy paper so the colors look richer", why:"Paper doesn’t create the style."}
+     {t:"Whether three Swiss features, like a grid and size contrast, show", ok:true, why:"People recognize a style when they see several of its features together."},
+     {t:"Whether he added enough decorative borders around the edges", why:"Swiss Style doesn’t use decorative borders."},
+     {t:"Whether he used a script font", why:"Swiss Style uses sans serifs, not script fonts."},
+     {t:"Whether he printed it on glossy paper so the colors look richer", why:"Glossy paper doesn’t make a poster look more Swiss."}
    ]},
    {id:"d1u2-q57", lesson:"d1u2-l10", level:2, q:"Which belongs on a style card under “the problem it was solving”?", options:[
-     {t:"Clear information for readers of several languages", ok:true, why:"That was a problem Swiss Style addressed."},
-     {t:"Grid, flush-left sans, white space", why:"Those are features."},
-     {t:"MoMA website", why:"That is a source."},
-     {t:"Offset printing and photographs, which were the main printing methods and image sources of the time", why:"Those are tools."}
+     {t:"Clear information for readers of several languages", ok:true, why:"This is a problem that Swiss Style tried to solve: it had to work for people who spoke different languages."},
+     {t:"Grid, flush-left sans, white space", why:"A grid and white space are features of the style."},
+     {t:"MoMA website", why:"A website where you found information is a source."},
+     {t:"Offset printing and photographs, which were the main printing methods and image sources of the time", why:"Offset printing and photographs are tools."}
    ]},
    {id:"d1u2-q58", lesson:"d1u2-l10", level:2, q:"What is a pastiche?", options:[
-     {t:"A work that openly imitates a style, often as a tribute", ok:true, why:"It borrows a style, not a particular work."},
-     {t:"A forgery sold as an original", why:"That is dishonest; a pastiche is open."},
-     {t:"A kind of paper used for posters", why:"It isn’t a material."},
-     {t:"A grid with twelve columns, used for websites that must work on both phones and large screens", why:"That isn’t a pastiche."}
+     {t:"A work that openly imitates a style, often as a tribute", ok:true, why:"A pastiche borrows a style and doesn’t hide it, but it doesn’t copy a particular work."},
+     {t:"A forgery sold as an original", why:"A forger lies about who made the work. A pastiche is open about being an imitation."},
+     {t:"A kind of paper used for posters", why:"A pastiche is a kind of work, not a kind of paper."},
+     {t:"A grid with twelve columns, used for websites that must work on both phones and large screens", why:"A grid with twelve columns is a tool for layout, not a pastiche."}
    ]},
    {id:"d1u2-q59", lesson:"d1u2-l10", level:3, q:"A client asks for a poster that looks “retro and bold” for a jazz night. What is a good first step?", options:[
-     {t:"Turn “retro and bold” into two or three movements and make quick studies", ok:true, why:"Vague style words become clear features."},
-     {t:"Find the most famous jazz poster and copy its layout closely", why:"That copies a particular work."},
-     {t:"Ask the client to design it", why:"That is your job."},
-     {t:"Use every style from the unit at once, so something will please the client", why:"Mixing everything makes no style clear."}
+     {t:"Turn “retro and bold” into two or three movements and make quick studies", ok:true, why:"“Retro and bold” is vague. Once you pick a movement, you know which features to use."},
+     {t:"Find the most famous jazz poster and copy its layout closely", why:"That would copy one particular work."},
+     {t:"Ask the client to design it", why:"Designing the poster is your job, not the client’s."},
+     {t:"Use every style from the unit at once, so something will please the client", why:"If you mix every style, people won’t recognize any of them."}
    ]},
    {id:"d1u2-q60", lesson:"d1u2-l10", level:2, q:"When comparing your two talk posters, what is the most useful final question?", options:[
-     {t:"Which idea from the unit made the biggest difference?", ok:true, why:"It tells you what to keep doing."},
-     {t:"Which one took longer to make?", why:"Time doesn’t show what improved."},
-     {t:"Which one has more colors?", why:"More colors isn’t better."},
-     {t:"Which one would a famous designer from history like more, if they could see it today?", why:"The test is the brief, not imagined taste."}
+     {t:"Which idea from the unit made the biggest difference?", ok:true, why:"The answer tells you what to keep doing in your next design."},
+     {t:"Which one took longer to make?", why:"The time you spent doesn’t show what got better."},
+     {t:"Which one has more colors?", why:"A poster doesn’t get better just because it has more colors."},
+     {t:"Which one would a famous designer from history like more, if they could see it today?", why:"Check the posters against the brief. You can only guess what a designer from history would like."}
    ]}
   ]
 });

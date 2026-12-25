@@ -30,9 +30,9 @@ ICA.addUnit({
    level:1,
    q:"A factory prints 400 chips on a wafer, and 100 of them don’t work. What is the yield?",
    options:[
-    {t:"25 percent", why:"That is the share of broken chips."},
-    {t:"100 percent", why:"This would mean that every chip works."},
-    {t:"75 percent", ok:true, why:"300 of 400 chips work."},
+    {t:"25 percent", why:"You found the share of broken chips: 100 of 400 is 25 percent. Yield counts the chips that work."},
+    {t:"100 percent", why:"A yield of 100 percent would mean that every chip works."},
+    {t:"75 percent", ok:true, why:"On this wafer, 300 of 400 chips work, and that’s 75 percent."},
     {t:"400 percent", why:"A share of the whole can’t be more than 100 percent."}
    ]
   },
@@ -43,9 +43,9 @@ ICA.addUnit({
    q:"Which sentence names a **source** and says **how sure** it is?",
    options:[
     {t:"“The agency says the group was probably behind it.”", ok:true, why:"“The agency says” is the source, and “probably” is the confidence."},
-    {t:"“Everybody knows that this group was behind it.”", why:"“Everybody” is no source."},
-    {t:"“The group was behind it, and that is certain.”", why:"It sounds sure, but nobody is named."},
-    {t:"“People have talked about this group for years.”", why:"It names no one and claims nothing clear."}
+    {t:"“Everybody knows that this group was behind it.”", why:"“Everybody” isn’t a source, because you can’t ask or check everybody."},
+    {t:"“The group was behind it, and that is certain.”", why:"The sentence sounds sure, but it doesn’t say who found this out."},
+    {t:"“People have talked about this group for years.”", why:"This sentence doesn’t name a source, and it doesn’t claim anything clear."}
    ]
   },
   {
@@ -54,10 +54,10 @@ ICA.addUnit({
    level:1,
    q:"A young company in Ghana draws a chip for solar lamps. A factory in another country prints it. What is the young company?",
    options:[
-    {t:"A foundry", why:"That is the factory that prints the chip."},
-    {t:"A packaging plant", why:"Packaging and testing come after printing."},
+    {t:"A foundry", why:"A foundry is the factory that prints the chip."},
+    {t:"A packaging plant", why:"Packaging and testing come later, after the chip is printed."},
     {t:"A refinery", why:"A refinery cleans metals. It doesn’t design chips."},
-    {t:"Fabless", ok:true, why:"It designs chips and has no fab."}
+    {t:"Fabless", ok:true, why:"The company designs chips but has no factory, or “fab,” of its own."}
    ]
   },
   {
@@ -66,10 +66,10 @@ ICA.addUnit({
    level:2,
    q:"Imagine that three countries mine a metal in equal parts, and one country refines nearly all of it. A minister wants more safety and opens a fourth mine. What is the weak point of this plan?",
    options:[
-    {t:"A fourth mine always makes the metal more expensive", why:"More supply often lowers the price."},
-    {t:"The metal still goes through the same refinery", ok:true, why:"Mining was already spread out. Refining is the chokepoint."},
-    {t:"Three mines are the largest number that is allowed", why:"No such rule exists."},
-    {t:"The minister should have opened a school first", why:"This doesn’t answer the question of supply."}
+    {t:"A fourth mine always makes the metal more expensive", why:"When there is more of a metal, the price often goes down."},
+    {t:"The metal still goes through the same refinery", ok:true, why:"The mining was already spread over three countries. Nearly all of the metal is refined in one country, so that’s the chokepoint."},
+    {t:"Three mines are the largest number that is allowed", why:"There is no rule about how many mines there can be."},
+    {t:"The minister should have opened a school first", why:"A school doesn’t solve the problem of supply."}
    ]
   },
   {
@@ -78,10 +78,10 @@ ICA.addUnit({
    level:2,
    q:"Imagine that a power cable breaks in a storm. No ship was near it. A politician says that a rival state cut it. Which step of evidence is reached?",
    options:[
-    {t:"The second: a ship was found", why:"The text says that no ship was near."},
-    {t:"Only the first: it is broken", ok:true, why:"No ship was found, so nothing supports the higher steps."},
-    {t:"The third: it was done on purpose", why:"Nothing shows a purpose."},
-    {t:"The fourth: someone gave an order", why:"This is what the politician says. It has no evidence yet."}
+    {t:"The second: a ship was found", why:"The text says that no ship was near the cable."},
+    {t:"Only the first: it is broken", ok:true, why:"The cable is broken, but no ship was found, so nothing supports the higher steps."},
+    {t:"The third: it was done on purpose", why:"Nothing in the text shows that somebody wanted to break the cable."},
+    {t:"The fourth: someone gave an order", why:"The politician says this, but there is no evidence for it yet."}
    ]
   },
   {
@@ -90,10 +90,10 @@ ICA.addUnit({
    level:2,
    q:"“The government has announced a license rule for sensors, starting in March.” It is January. What can an exporter do today?",
    options:[
-    {t:"Nothing at all, because all exports are banned", why:"A license rule isn’t a ban, and it hasn’t started."},
-    {t:"Export forever without a license", why:"From March, a license is needed."},
-    {t:"Send sensors only to buyers in its own country", why:"That isn’t export, and no rule asks for it."},
-    {t:"Export as before, and prepare for the license", ok:true, why:"Announced isn’t in force. But March is close."}
+    {t:"Nothing at all, because all exports are banned", why:"With a license rule, you can still export if you get a license. And this rule hasn’t started yet."},
+    {t:"Export forever without a license", why:"From March, exporters need a license."},
+    {t:"Send sensors only to buyers in its own country", why:"Selling at home isn’t export, and no rule asks the exporter to do this."},
+    {t:"Export as before, and prepare for the license", ok:true, why:"The rule has been announced, but it isn’t in force yet. March is close, though, so the exporter should prepare."}
    ]
   },
   {
@@ -102,10 +102,10 @@ ICA.addUnit({
    level:2,
    q:"A library uses a foreign program for its catalog. Each month, it saves a copy that opens in two other programs. Its budget is small. Which advice fits best?",
    options:[
-    {t:"Stay, and keep testing the exit", ok:true, why:"It has a real way out, and changing would cost money."},
-    {t:"Change at once, because the program is foreign", why:"The address isn’t the main point. The exit works."},
-    {t:"Stop saving copies, because they take time", why:"The copies are what makes leaving possible."},
-    {t:"Write its own program with volunteers", why:"This is a lot of work for a problem that is already small."}
+    {t:"Stay, and keep testing the exit", ok:true, why:"The library can really leave if it has to, and a change now would cost money."},
+    {t:"Change at once, because the program is foreign", why:"It matters less where the program comes from. The library has a way out that works."},
+    {t:"Stop saving copies, because they take time", why:"The library needs these copies if it ever wants to leave."},
+    {t:"Write its own program with volunteers", why:"Writing a program is a lot of work, and the library’s problem is already small."}
    ]
   },
   {
@@ -114,10 +114,10 @@ ICA.addUnit({
    level:2,
    q:"Someone writes this timeline line: “In May, the ministry finally woke up and blocked the sale.” What is the best correction?",
    options:[
-    {t:"“In May, the ministry wrongly blocked the sale.”", why:"“Wrongly” is a new judgment."},
-    {t:"“The ministry should have blocked the sale in April.”", why:"This is an opinion about what should have happened."},
-    {t:"“In May, the ministry blocked the sale.”", ok:true, why:"Date, actor and action remain. The judgment is gone."},
-    {t:"“In May, something happened with a sale.”", why:"It’s neutral, but it no longer says who did what."}
+    {t:"“In May, the ministry wrongly blocked the sale.”", why:"“Wrongly” adds a new judgment to the timeline."},
+    {t:"“The ministry should have blocked the sale in April.”", why:"This sentence gives an opinion about what should have happened."},
+    {t:"“In May, the ministry blocked the sale.”", ok:true, why:"The line still has the date, the actor and the action, but the judgment is gone."},
+    {t:"“In May, something happened with a sale.”", why:"This line is neutral, but it no longer tells you who did what."}
    ]
   },
   {
@@ -126,10 +126,10 @@ ICA.addUnit({
    level:3,
    q:"Country A stops selling a special glue to Country B. Only Country A makes it, and a new maker would need three years. After four years, B makes its own glue and buys none from A. What does this example show?",
    options:[
-    {t:"Export controls never have any effect at all", why:"B had no glue for about three years. That is an effect."},
-    {t:"Country B had no reason to make its own glue", why:"Being cut off was its reason."},
-    {t:"A chokepoint can give power now and lose it later", ok:true, why:"It hurts at first, and it also gives B a reason to build its own."},
-    {t:"A chokepoint stays the same forever", why:"B found a way around it in four years."}
+    {t:"Export controls never have any effect at all", why:"Country B had no glue for about three years, so the control did have an effect."},
+    {t:"Country B had no reason to make its own glue", why:"Country B was cut off from the glue, so it had a good reason to make its own."},
+    {t:"A chokepoint can give power now and lose it later", ok:true, why:"The control hurts B at first, but it also gives B a reason to make its own glue."},
+    {t:"A chokepoint stays the same forever", why:"After four years, B no longer needed A’s glue."}
    ]
   },
   {
@@ -138,10 +138,10 @@ ICA.addUnit({
    level:3,
    q:"Two reports about a closed factory agree on every date. One says, “Workers saved from foreign control.” The other says, “Investor robbed of its property.” What is the best way to compare them?",
    options:[
-    {t:"Keep the dates, and treat both titles as claims or values", ok:true, why:"The shared dates are firm ground. The titles show two views."},
-    {t:"Throw both away, because they disagree", why:"They agree on useful facts."},
-    {t:"Mix the titles into “Investor saved from workers”", why:"This is a third story that nobody told."},
-    {t:"Believe the one that was published first", why:"The time of publication doesn’t show which is right."}
+    {t:"Keep the dates, and treat both titles as claims or values", ok:true, why:"Both reports agree on the dates, so you can rely on them more. The titles show two different views."},
+    {t:"Throw both away, because they disagree", why:"The reports do agree on useful facts, such as the dates."},
+    {t:"Mix the titles into “Investor saved from workers”", why:"With this title, you’d tell a third story that neither report told."},
+    {t:"Believe the one that was published first", why:"A report isn’t right because it was published first."}
    ]
   },
   {
@@ -150,10 +150,10 @@ ICA.addUnit({
    level:3,
    q:"After a cable breaks, a government says, “We’re highly confident that State Z ordered it, but the evidence is secret.” What is the most careful reaction?",
    options:[
-    {t:"Reject it, because secret evidence is always false", why:"It may be true. You just can’t check it yourself."},
-    {t:"Accept it, because governments use the word “confident”", why:"A strong word isn’t evidence."},
-    {t:"Wait until the cable is repaired, because then we’ll know", why:"A repair doesn’t show who gave an order."},
-    {t:"Take it seriously, and look for others who have checked it", ok:true, why:"Secrecy can have good reasons, and it still means that you’re asked to trust."}
+    {t:"Reject it, because secret evidence is always false", why:"The claim may be true, but you can’t check it yourself."},
+    {t:"Accept it, because governments use the word “confident”", why:"The word “confident” sounds strong, but it isn’t evidence."},
+    {t:"Wait until the cable is repaired, because then we’ll know", why:"Even after the repair, nobody will know from the cable who gave an order."},
+    {t:"Take it seriously, and look for others who have checked it", ok:true, why:"There can be good reasons to keep evidence secret. But the government is still asking you to trust it."}
    ]
   },
   {
@@ -162,10 +162,10 @@ ICA.addUnit({
    level:3,
    q:"An army relies on one foreign satellite service. An adviser says, “Let’s find out what we would do if it stopped tomorrow.” Which two ideas does the adviser join?",
    options:[
-    {t:"The yield of a factory, and the wavelength of light", why:"These explain how chips are made."},
-    {t:"The third chokepoint question, and a tested exit", ok:true, why:"How soon would we notice, and could we change to something else?"},
-    {t:"A quota on exports, and a ban on raw ore", why:"These are ways to keep value from minerals."},
-    {t:"The flag state of a ship, and the cost of a wafer", why:"Neither one helps with a satellite service."}
+    {t:"The yield of a factory, and the wavelength of light", why:"These two ideas explain how chips are made."},
+    {t:"The third chokepoint question, and a tested exit", ok:true, why:"The adviser asks how soon the army would notice a stop and whether it could change to something else."},
+    {t:"A quota on exports, and a ban on raw ore", why:"These are ways for a country to keep more of the value of its minerals."},
+    {t:"The flag state of a ship, and the cost of a wafer", why:"Neither of these ideas helps with a satellite service."}
    ]
   }
  ],
@@ -331,10 +331,10 @@ ICA.addUnit({
      type:"mcq",
      q:"What does a single transistor do?",
      options:[
-      {t:"It stores one whole photo or one song", why:"Even one letter needs several switches. A photo needs millions."},
-      {t:"It works as a tiny electric switch", ok:true, why:"A small voltage turns it on or off. Billions together can calculate and store."},
-      {t:"It cools the chip when a program is running", why:"Cooling is done by metal parts and fans around the chip."},
-      {t:"It draws the pattern on the silicon with light", why:"That is lithography. The transistor is a part of the result."}
+      {t:"It stores one whole photo or one song", why:"You need several switches to store even one letter. A photo needs millions."},
+      {t:"It works as a tiny electric switch", ok:true, why:"A small voltage turns the transistor on or off. Billions of them together can calculate and store information."},
+      {t:"It cools the chip when a program is running", why:"Metal parts and fans around the chip cool it."},
+      {t:"It draws the pattern on the silicon with light", why:"Lithography draws the pattern with light. A transistor is a part of the result."}
      ]
     },
     {
@@ -343,11 +343,11 @@ ICA.addUnit({
      type:"order",
      q:"Put these steps of making a chip in order.",
      items:[
-      {t:"A slice of very pure silicon is prepared", why:"Everything is built on this slice, so it comes first."},
+      {t:"A slice of very pure silicon is prepared", why:"Everything else is built on this slice, so you need it first."},
       {t:"The slice gets a layer that reacts to light", why:"Without this layer, the light would leave no mark."},
-      {t:"Light puts a pattern on the layer", why:"The pattern shows where material will be cut away or added."},
-      {t:"Material is cut away or added, following the pattern", why:"Now the pattern becomes a real structure. Then the loop starts again."},
-      {t:"The finished slice is cut into single chips", why:"This happens only when all the layers are done."}
+      {t:"Light puts a pattern on the layer", why:"The pattern shows where material will be cut away or added in the next step."},
+      {t:"Material is cut away or added, following the pattern", why:"Now the pattern becomes a real structure. Then the same steps start again for the next layer."},
+      {t:"The finished slice is cut into single chips", why:"The slice is cut only when all the layers are finished."}
      ]
     },
     {
@@ -356,10 +356,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why does EUV light help to print the finest patterns?",
      options:[
-      {t:"It is much brighter than the light of the Sun", why:"Brightness makes the work faster. It doesn’t make lines finer."},
-      {t:"It passes through glass more easily than other light", why:"The opposite is true: glass swallows it, so the machine uses mirrors."},
-      {t:"It melts the silicon into the right shape", why:"The light changes a thin layer on top. It doesn’t melt the silicon."},
-      {t:"Its wavelength is much shorter", ok:true, why:"13.5 nanometers instead of 193. It works like a finer pen."}
+      {t:"It is much brighter than the light of the Sun", why:"Brighter light makes the work faster, but it doesn’t make the lines finer."},
+      {t:"It passes through glass more easily than other light", why:"Glass actually swallows EUV light, so the machine has to use mirrors."},
+      {t:"It melts the silicon into the right shape", why:"The light changes only a thin layer on top. It doesn’t melt the silicon."},
+      {t:"Its wavelength is much shorter", ok:true, why:"EUV light has a wavelength of 13.5 nanometers instead of 193, so it can draw finer lines, like a finer pen."}
      ]
     },
     {
@@ -370,10 +370,10 @@ ICA.addUnit({
      answer:30,
      tol:0.01,
      unit:"dollars",
-     why:"500 × 0.6 = 300 good chips. $9,000 ÷ 300 = **$30**.",
+     why:"The wafer gives you 500 × 0.6 = 300 good chips. $9,000 ÷ 300 = **$30**.",
      wrongs:[
-      {v:18, tol:0.01, why:"That is $9,000 ÷ 500. It counts the broken chips too, and nobody can sell those."},
-      {v:45, tol:0.01, why:"That is $9,000 ÷ 200. You divided by the broken chips."}
+      {v:18, tol:0.01, why:"You divided $9,000 by all 500 chips. That includes the broken ones, and nobody can sell those."},
+      {v:45, tol:0.01, why:"You divided $9,000 by 200, but that’s the number of broken chips."}
      ],
      hint2:"First find the number of good chips. Then divide the cost by it."
     },
@@ -384,12 +384,12 @@ ICA.addUnit({
      q:"Which jobs need the newest chips, and which work well with mature ones?",
      buckets:["Newest", "Mature"],
      items:[
-      {t:"Training a large AI model", b:0, why:"It needs an enormous number of calculations, and electricity is a large cost."},
-      {t:"A thin phone that also films in high quality", b:0, why:"It needs a lot of work from a small battery."},
-      {t:"A supercomputer for weather forecasts", b:0, why:"A huge number of calculations must finish before the weather arrives."},
-      {t:"The motor of a garage door", b:1, why:"The job is simple, and the chip must be cheap and strong."},
-      {t:"A thermostat on a wall", b:1, why:"It measures the temperature a few times a minute."},
-      {t:"The brake sensor in a truck", b:1, why:"It must work for years in heat, cold and dirt. A long record matters most."}
+      {t:"Training a large AI model", b:0, why:"Training needs an enormous number of calculations, and electricity is a large part of the cost."},
+      {t:"A thin phone that also films in high quality", b:0, why:"The chip has to do a lot of work with a small battery."},
+      {t:"A supercomputer for weather forecasts", b:0, why:"The computer has to finish a huge number of calculations before the weather arrives."},
+      {t:"The motor of a garage door", b:1, why:"The motor has a simple job, and its chip must be cheap and strong."},
+      {t:"A thermostat on a wall", b:1, why:"A thermostat only measures the temperature a few times a minute."},
+      {t:"The brake sensor in a truck", b:1, why:"The sensor must work for years in heat, cold and dirt. So a kind of chip that has worked well for a long time is the best choice here."}
      ]
     },
     {
@@ -398,10 +398,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Imagine this news line: “Country X buys the most advanced chip machine, so it will lead the world next year.” What is the main weakness?",
      options:[
-      {t:"It forgets the experience that good yield needs", ok:true, why:"A team learns the right settings over years. The machine alone gives few good chips."},
-      {t:"It forgets that nobody buys advanced chips today", why:"Makers of phones and data centers buy them in large numbers."},
-      {t:"It says “machine”, but chips are carved by hand", why:"No hand could do this. Printing with light is the main step."},
-      {t:"It says “the world”, but chips are used in only a few countries", why:"Chips are used everywhere. This isn’t the weak point."}
+      {t:"It forgets the experience that good yield needs", ok:true, why:"A team needs years to learn the right settings. If you only buy the machine, you get few good chips."},
+      {t:"It forgets that nobody buys advanced chips today", why:"Companies that make phones or run data centers buy advanced chips in large numbers."},
+      {t:"It says “machine”, but chips are carved by hand", why:"The parts are far too small to carve by hand. Chips are printed with light."},
+      {t:"It says “the world”, but chips are used in only a few countries", why:"People use chips everywhere, so this isn’t the weak point."}
      ]
     },
     {
@@ -642,11 +642,11 @@ ICA.addUnit({
      type:"order",
      q:"Put the steps of the chip chain in order, from the idea to your pocket.",
      items:[
-      {t:"Engineers draw the design with special software", why:"Nothing can be printed before there is a design."},
-      {t:"A factory prints the design on a wafer, layer by layer", why:"The foundry works from the finished design."},
-      {t:"The wafer is cut, and each chip is packed and tested", why:"A bare chip is too delicate to use."},
-      {t:"The chip is put on a board inside a phone", why:"Now it becomes part of a device."},
-      {t:"The phone is sold in a shop", why:"This is the only step that the buyer sees."}
+      {t:"Engineers draw the design with special software", why:"The factory can’t print anything before there is a design."},
+      {t:"A factory prints the design on a wafer, layer by layer", why:"The foundry needs the finished design before it can start."},
+      {t:"The wafer is cut, and each chip is packed and tested", why:"A bare chip is too delicate to use, so it has to be packed first."},
+      {t:"The chip is put on a board inside a phone", why:"Here the finished chip becomes part of a device."},
+      {t:"The phone is sold in a shop", why:"The buyer sees only this last step."}
      ]
     },
     {
@@ -655,10 +655,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each company with its kind of work.",
      pairs:[
-      ["A company designs a chip for smart watches and orders it from others", "Fabless", "It has designers but no fab."],
-      ["A factory prints chips for sixty different customers", "Foundry", "It makes what others have designed."],
-      ["A carmaker’s supplier draws its own power chips and makes them in its own plant", "Does both", "Design and production are in one company."],
-      ["A plant puts finished chips in cases and checks each one", "Packaging and testing", "This step comes after the chip is made."]
+      ["A company designs a chip for smart watches and orders it from others", "Fabless", "This company has designers but no factory."],
+      ["A factory prints chips for sixty different customers", "Foundry", "The factory prints chips that its customers have designed."],
+      ["A carmaker’s supplier draws its own power chips and makes them in its own plant", "Does both", "The design and the production are in one company."],
+      ["A plant puts finished chips in cases and checks each one", "Packaging and testing", "The plant gets the chips after they’ve been printed."]
      ]
     },
     {
@@ -667,10 +667,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A bakery buys flour from one of twelve mills, and yeast from the only maker in the region. New yeast from elsewhere takes four months to approve. Where is the chokepoint?",
      options:[
-      {t:"The flour, because the bakery uses much more of it", why:"The amount doesn’t matter here. Eleven other mills can deliver."},
-      {t:"The flour and the yeast, because bread needs both", why:"Both are needed, but only one is hard to replace."},
-      {t:"There is none, because a bakery isn’t a technology company", why:"The three questions work for any supply chain."},
-      {t:"The yeast", ok:true, why:"One maker, a slow replacement, and bread stops within days."}
+      {t:"The flour, because the bakery uses much more of it", why:"The bakery uses more flour, but eleven other mills could deliver it."},
+      {t:"The flour and the yeast, because bread needs both", why:"The bakery needs both, but only one of them is hard to replace."},
+      {t:"There is none, because a bakery isn’t a technology company", why:"A bakery has a supply chain too, and you can ask the three questions about any supply chain."},
+      {t:"The yeast", ok:true, why:"There is only one maker, a replacement takes four months, and the bakery would have no bread within days."}
      ]
     },
     {
@@ -680,12 +680,12 @@ ICA.addUnit({
      q:"Is each sentence a fact that you could look up, a prediction, or a value?",
      buckets:["Fact", "Prediction", "Value"],
      items:[
-      {t:"TSMC was founded in 1987.", b:0, why:"This can be checked in a record."},
-      {t:"The US CHIPS and Science Act was signed in 2022.", b:0, why:"This can be checked in the law."},
-      {t:"In ten years, chips from the new factory will be as cheap as imported ones.", b:1, why:"Nobody can know this yet. Ask what it’s based on."},
-      {t:"Without public money, the company will build abroad.", b:1, why:"It may be likely, but it’s about the future."},
-      {t:"Safety is worth a higher price.", b:2, why:"It says what matters more. Facts alone can’t settle it."},
-      {t:"Public money should go to schools before factories.", b:2, why:"It’s about what a society should put first."}
+      {t:"TSMC was founded in 1987.", b:0, why:"You can look up the year in a record."},
+      {t:"The US CHIPS and Science Act was signed in 2022.", b:0, why:"You can check the date in the law itself."},
+      {t:"In ten years, chips from the new factory will be as cheap as imported ones.", b:1, why:"Nobody can know this yet, so ask what the prediction is based on."},
+      {t:"Without public money, the company will build abroad.", b:1, why:"This may be likely, but it’s about the future."},
+      {t:"Safety is worth a higher price.", b:2, why:"The sentence says what matters more, and facts alone can’t settle that."},
+      {t:"Public money should go to schools before factories.", b:2, why:"The sentence says what a society should put first."}
      ]
     },
     {
@@ -696,10 +696,10 @@ ICA.addUnit({
      answer:13,
      tol:0,
      unit:"weeks",
-     why:"26,000 ÷ 2,000 = **13 weeks**. If a replacement needs two years, 13 weeks is a warning.",
+     why:"The stock lasts for 26,000 ÷ 2,000 = **13 weeks**. If a replacement needs two years, 13 weeks is a warning.",
      wrongs:[
-      {v:12, tol:0, why:"Check the division: 12 × 2,000 is only 24,000."},
-      {v:52000000, tol:0, why:"You multiplied. Divide the stock by the use in one week."}
+      {v:12, tol:0, why:"Check your division: 12 × 2,000 is only 24,000."},
+      {v:52000000, tol:0, why:"You multiplied the two numbers. Divide the stock by the number of chips used in one week."}
      ],
      hint2:"Divide the stock by the number used each week."
     },
@@ -709,10 +709,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which of these is the **strongest** argument that a serious opponent of chip subsidies would make?",
      options:[
-      {t:"A factory at home still needs foreign machines and materials", ok:true, why:"It questions whether the money buys the independence it promises."},
+      {t:"A factory at home still needs foreign machines and materials", ok:true, why:"This argument asks whether the money really buys the independence that supporters promise."},
       {t:"Chips aren’t important in modern life, so supply doesn’t matter", why:"Serious opponents agree that chips matter. This is a weak version of their view."},
-      {t:"The people who support subsidies don’t love their country", why:"This attacks people, not their argument."},
-      {t:"Factories are ugly, and nobody wants to see one from a window", why:"Some neighbors may feel this, but it isn’t the main case."}
+      {t:"The people who support subsidies don’t love their country", why:"This attacks the people who support subsidies and doesn’t answer their argument."},
+      {t:"Factories are ugly, and nobody wants to see one from a window", why:"Some neighbors may feel this way, but it isn’t the main argument against subsidies."}
      ]
     },
     {
@@ -964,11 +964,11 @@ ICA.addUnit({
      type:"order",
      q:"Put these steps in order, from the earliest to the latest.",
      items:[
-      {t:"The US limits advanced chips and chip machines for China", why:"October 2022."},
-      {t:"China announces controls on gallium and germanium", why:"July 2023."},
-      {t:"China announces much wider controls on rare earths", why:"October 2025."},
-      {t:"Both sides suspend their newest steps for one year", why:"November 2025, after talks."},
-      {t:"The US starts to decide on H200 chips case by case", why:"January 2026."}
+      {t:"The US limits advanced chips and chip machines for China", why:"The US introduced these limits in October 2022."},
+      {t:"China announces controls on gallium and germanium", why:"China announced these controls in July 2023."},
+      {t:"China announces much wider controls on rare earths", why:"China announced the wider controls in October 2025."},
+      {t:"Both sides suspend their newest steps for one year", why:"Both sides agreed to this in November 2025, after talks."},
+      {t:"The US starts to decide on H200 chips case by case", why:"The case-by-case decisions started in January 2026."}
      ]
     },
     {
@@ -978,11 +978,11 @@ ICA.addUnit({
      q:"Whose argument is it? Put each one where its own supporters would put it.",
      buckets:["For the US controls", "Against them"],
      items:[
-      {t:"A few years of delay can matter a lot for safety", b:0, why:"Delay is a main goal for supporters."},
-      {t:"Self-reliance was the other side’s plan long before 2022", b:0, why:"It answers the charge that the controls caused it."},
-      {t:"Only a small part of trade is limited", b:0, why:"Supporters stress that most trade goes on."},
-      {t:"Lost sales mean less money for research at home", b:1, why:"American critics often say this."},
-      {t:"The rules teach every buyer to look for another supplier", b:1, why:"Critics say that this weakens the seller in the long run."},
+      {t:"A few years of delay can matter a lot for safety", b:0, why:"Supporters want the delay. It’s one of their main goals."},
+      {t:"Self-reliance was the other side’s plan long before 2022", b:0, why:"Critics say that the controls caused this plan, and supporters answer with this argument."},
+      {t:"Only a small part of trade is limited", b:0, why:"Supporters stress that most trade goes on as before."},
+      {t:"Lost sales mean less money for research at home", b:1, why:"American critics of the controls often say this."},
+      {t:"The rules teach every buyer to look for another supplier", b:1, why:"Critics say that the seller becomes weaker in the long run if buyers look elsewhere."},
       {t:"One country shouldn’t set rules for factories in other countries", b:1, why:"China’s government and some companies in third countries say this."}
      ]
     },
@@ -993,17 +993,17 @@ ICA.addUnit({
      q:"Imagine this newspaper text. Tap the parts that **judge**, instead of saying who did what.",
      ask:"judges",
      parts:[
-      {t:"In January 2026,", flag:false, why:"A date can be checked."},
+      {t:"In January 2026,", flag:false, why:"You can check a date."},
       " ",
-      {t:"the US Commerce Department changed its rule for some AI chips.", flag:false, why:"It says who did what."},
+      {t:"the US Commerce Department changed its rule for some AI chips.", flag:false, why:"This part says who did what."},
       " ",
-      {t:"This foolish gift", flag:true, why:"“Foolish” and “gift” are opinions."},
+      {t:"This foolish gift", flag:true, why:"“Foolish” and “gift” are the writer’s opinions."},
       " ",
-      {t:"means that each request is now decided case by case.", flag:false, why:"This describes the rule."},
+      {t:"means that each request is now decided case by case.", flag:false, why:"This part describes how the rule works."},
       " ",
-      {t:"The ministry gave its reasons in a press release.", flag:false, why:"You can look for the press release."},
+      {t:"The ministry gave its reasons in a press release.", flag:false, why:"You can look for the press release and read it."},
       " ",
-      {t:"Every sensible person can see the danger.", flag:true, why:"This puts pressure on the reader and gives no evidence."}
+      {t:"Every sensible person can see the danger.", flag:true, why:"The writer puts pressure on the reader here but gives no evidence."}
      ]
     },
     {
@@ -1012,10 +1012,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A headline says, “US approves 500,000 chips for export.” Another says, “Only 80,000 chips arrived.” What should you think first?",
      options:[
-      {t:"One of the two newspapers must be lying", why:"Both can be right if they count different steps."},
-      {t:"The true number is in the middle, about 290,000", why:"The average of two different things means nothing."},
-      {t:"The larger number is right, because it is official", why:"Official permission doesn’t show that anything arrived."},
-      {t:"They may count different things", ok:true, why:"Permission comes before sale, and sale comes before delivery."}
+      {t:"One of the two newspapers must be lying", why:"Both newspapers can be right if they count different steps."},
+      {t:"The true number is in the middle, about 290,000", why:"The two numbers may count different things, so their average means nothing."},
+      {t:"The larger number is right, because it is official", why:"The government gave its permission, but that doesn’t show that any chips arrived."},
+      {t:"They may count different things", ok:true, why:"First a sale is allowed, then the chips are sold, and only then are they delivered. The headlines may count different steps."}
      ]
     },
     {
@@ -1024,10 +1024,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each question with the evidence that would help most to answer it.",
      pairs:[
-      ["Did the controls slow Chinese chip makers?", "Numbers of advanced chips made each year", "Compare them with plans and with other countries."],
-      ["Did they cost US companies money?", "Sales and research budgets of suppliers", "Look before and after the rule."],
-      ["Would China have built its own chips anyway?", "Plans and budgets from before 2022", "They show what was already decided."],
-      ["Is delay worth the cost?", "No evidence alone can settle this", "It’s partly a question of values."]
+      ["Did the controls slow Chinese chip makers?", "Numbers of advanced chips made each year", "You could compare these numbers with the plans and with other countries."],
+      ["Did they cost US companies money?", "Sales and research budgets of suppliers", "You could compare the numbers from before and after the rule."],
+      ["Would China have built its own chips anyway?", "Plans and budgets from before 2022", "Plans from before 2022 show what China had already decided."],
+      ["Is delay worth the cost?", "No evidence alone can settle this", "The answer depends partly on people’s values."]
      ]
     },
     {
@@ -1036,10 +1036,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why could a US rule cover a chip made in a factory outside the United States?",
      options:[
-      {t:"US software or machines had helped to make it", ok:true, why:"The rule follows the technology, not only the place."},
-      {t:"The factory’s workers had studied in the United States", why:"The rule is about technology used in production."},
-      {t:"All chip factories belong to the US government", why:"They belong to many companies in many countries."},
-      {t:"The United Nations asked the US to control all chips", why:"This was a decision of the US government alone."}
+      {t:"US software or machines had helped to make it", ok:true, why:"The rule looks at the technology that was used, and not only at the place."},
+      {t:"The factory’s workers had studied in the United States", why:"The rule is about the technology used in production. It doesn’t matter where the workers studied."},
+      {t:"All chip factories belong to the US government", why:"Chip factories belong to many companies in many countries."},
+      {t:"The United Nations asked the US to control all chips", why:"The US government decided this alone."}
      ]
     },
     {
@@ -1290,10 +1290,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each mineral with its job.",
      pairs:[
-      ["Lithium", "Carries the charge in a battery", "It moves from one side to the other when you charge."],
-      ["Rare earths", "Strong small magnets", "You find them in speakers and motors."],
-      ["Gallium", "Special chips and chargers", "It’s one of the metals that China limited in 2023."],
-      ["Graphite", "One side of almost every lithium battery", "It is a form of carbon."]
+      ["Lithium", "Carries the charge in a battery", "Lithium moves from one side of the battery to the other when you charge it."],
+      ["Rare earths", "Strong small magnets", "You can find these magnets in speakers and motors."],
+      ["Gallium", "Special chips and chargers", "Gallium is one of the metals that China limited in 2023."],
+      ["Graphite", "One side of almost every lithium battery", "Graphite is a form of carbon."]
      ]
     },
     {
@@ -1302,10 +1302,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Imagine that Country M digs 60 percent of a metal, and Country R refines 85 percent of it. A conflict stops all trade between R and the rest of the world. What happens?",
      options:[
-      {t:"Nothing much, because Country M still has the mines", why:"The ore must be refined before anyone can use it."},
-      {t:"Country M can sell pure metal to everyone from the next day", why:"It would first have to build refineries. That takes years."},
-      {t:"The metal becomes useless for all products forever", why:"New refineries can be built, and other materials may be found."},
-      {t:"Most of the pure metal is missing, although the mines work", ok:true, why:"Stone alone can’t be used. The refining step is the chokepoint."}
+      {t:"Nothing much, because Country M still has the mines", why:"The mines still work, but the ore must be refined before anyone can use it."},
+      {t:"Country M can sell pure metal to everyone from the next day", why:"Country M would have to build refineries first, and that takes years."},
+      {t:"The metal becomes useless for all products forever", why:"Other countries can build new refineries, and people may find other materials."},
+      {t:"Most of the pure metal is missing, although the mines work", ok:true, why:"Nobody can use the ore before it’s refined, and 85 percent of the refining is in Country R. That’s the chokepoint."}
      ]
     },
     {
@@ -1316,10 +1316,10 @@ ICA.addUnit({
      answer:86,
      tol:0.01,
      unit:"percent",
-     why:"172,000 ÷ 200,000 = 0.86, which is **86 percent**.",
+     why:"Divide the part by the total: 172,000 ÷ 200,000 = 0.86, which is **86 percent**.",
      wrongs:[
-      {v:14, tol:0.01, why:"That is the share of all the others together."},
-      {v:116.28, tol:0.5, why:"You divided the total by the part. Turn it around."}
+      {v:14, tol:0.01, why:"You found the share of all the other countries together."},
+      {v:116.28, tol:0.5, why:"You divided the total by the part. Do it the other way around."}
      ],
      hint2:"Divide the part by the whole, then multiply by 100."
     },
@@ -1330,11 +1330,11 @@ ICA.addUnit({
      q:"Which government did this?",
      buckets:["DR Congo", "Indonesia", "Chile"],
      items:[
-      {t:"Stopped exports of cobalt, then set quotas", b:0, why:"The quotas started in October 2025."},
-      {t:"Hoped to raise a price that had crashed", b:0, why:"Too much cobalt had pushed the price down."},
-      {t:"Banned the export of raw nickel ore", b:1, why:"Companies must refine it in the country."},
-      {t:"Lost a WTO case against the EU, then appealed", b:1, why:"The appeal can’t be decided, because the WTO’s appeals body has no judges."},
-      {t:"Started a lithium company with a private partner", b:2, why:"Codelco and SQM, December 2025."}
+      {t:"Stopped exports of cobalt, then set quotas", b:0, why:"The DR Congo replaced its stop with quotas in October 2025."},
+      {t:"Hoped to raise a price that had crashed", b:0, why:"There was too much cobalt on the market, and that had pushed the price down."},
+      {t:"Banned the export of raw nickel ore", b:1, why:"Because of the ban, companies must refine the nickel in Indonesia."},
+      {t:"Lost a WTO case against the EU, then appealed", b:1, why:"Nobody can decide the appeal, because the WTO’s appeals body has no judges."},
+      {t:"Started a lithium company with a private partner", b:2, why:"Codelco and SQM started this company in December 2025."}
      ]
     },
     {
@@ -1343,10 +1343,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A campaign says, “Never buy anything with cobalt from Congo.” Which reply uses the lesson best?",
      options:[
-      {t:"“Ask small miners what they want; many need the income”", ok:true, why:"Safer work and fair prices may help more than losing the buyer."},
-      {t:"“Good idea, because nobody there wants to work in mining”", why:"For many families, it’s the best income available."},
-      {t:"“This doesn’t matter, because phones don’t contain cobalt”", why:"Many phone batteries do contain it."},
-      {t:"“Cobalt mining is safe, so there is nothing to discuss”", why:"Digging by hand is dangerous. Serious groups on all sides say so."}
+      {t:"“Ask small miners what they want; many need the income”", ok:true, why:"Safer work and fair prices may help the miners more than losing their buyers."},
+      {t:"“Good idea, because nobody there wants to work in mining”", why:"For many families, mining is the best income they can get."},
+      {t:"“This doesn’t matter, because phones don’t contain cobalt”", why:"Many phone batteries do contain cobalt."},
+      {t:"“Cobalt mining is safe, so there is nothing to discuss”", why:"It’s dangerous to dig by hand, and serious groups on all sides say so."}
      ]
     },
     {
@@ -1356,17 +1356,17 @@ ICA.addUnit({
      q:"Read this short practice text about a lithium project. Tap the claims that need a source before you believe them.",
      ask:"needs a source",
      parts:[
-      {t:"The company wants to pump salty water from under the salt flat.", flag:false, why:"This describes the plan."},
+      {t:"The company wants to pump salty water from under the salt flat.", flag:false, why:"This sentence only describes the company’s plan."},
       " ",
-      {t:"This will have no effect on fresh water.", flag:true, why:"Researchers and communities dispute this. Ask for measurements."},
+      {t:"This will have no effect on fresh water.", flag:true, why:"Researchers and communities dispute this, so ask for measurements."},
       " ",
-      {t:"Three villages are nearby.", flag:false, why:"A map shows this."},
+      {t:"Three villages are nearby.", flag:false, why:"You can check this on a map."},
       " ",
-      {t:"Everybody in the villages supports the project.", flag:true, why:"“Everybody” is a strong claim. Communities often disagree among themselves."},
+      {t:"Everybody in the villages supports the project.", flag:true, why:"“Everybody” is a strong claim. People in one community often disagree with each other."},
       " ",
-      {t:"The project needs a permit from the ministry.", flag:false, why:"This is easy to check in the law."},
+      {t:"The project needs a permit from the ministry.", flag:false, why:"You can easily check this in the law."},
       " ",
-      {t:"It will create 5,000 permanent jobs.", flag:true, why:"Is it 5,000 while they build, or later? Who made the estimate?"}
+      {t:"It will create 5,000 permanent jobs.", flag:true, why:"Ask who made the estimate, and whether the 5,000 jobs are there only while they build or also later."}
      ]
     },
     {
@@ -1589,10 +1589,10 @@ ICA.addUnit({
      type:"order",
      q:"Put the four questions in order, from the first step of evidence to the last.",
      items:[
-      {t:"What is broken, and when did it happen?", why:"Measurements in the cable answer this first."},
-      {t:"Which ship or event caused it?", why:"Ship tracks and marks on the sea floor help."},
-      {t:"Was it done on purpose?", why:"Now it’s about what people knew and did."},
-      {t:"Did someone else order it?", why:"This is the hardest step, and it needs its own evidence."}
+      {t:"What is broken, and when did it happen?", why:"Measurements in the cable can answer this question first."},
+      {t:"Which ship or event caused it?", why:"Ship tracks and marks on the sea floor help to answer this."},
+      {t:"Was it done on purpose?", why:"To answer this, you have to know what people knew and did."},
+      {t:"Did someone else order it?", why:"This is the hardest step, and you need separate evidence for it."}
      ]
     },
     {
@@ -1601,10 +1601,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each case with its result, as of December 2026.",
      pairs:[
-      ["Vezhen, near Sweden", "An accident, and the ship was released", "Prosecutors found no sabotage."],
-      ["Hong Tai 58, near Taiwan", "The captain got three years in prison", "The court said it was on purpose. China’s government criticized the case."],
-      ["Eagle S, Gulf of Finland", "Thrown out, then opened again", "The appeal court said that Finland may judge it."],
-      ["Fitburg, Gulf of Finland", "Two crew members sentenced, not final", "They deny the crime and have appealed, according to news reports."]
+      ["Vezhen, near Sweden", "An accident, and the ship was released", "Prosecutors found no sabotage in this case."],
+      ["Hong Tai 58, near Taiwan", "The captain got three years in prison", "The court said that he broke the cable on purpose. China’s government criticized the case."],
+      ["Eagle S, Gulf of Finland", "Thrown out, then opened again", "The appeal court said that Finland does have the right to judge this case."],
+      ["Fitburg, Gulf of Finland", "Two crew members sentenced, not final", "According to news reports, the two crew members deny the crime and have appealed."]
      ]
     },
     {
@@ -1613,10 +1613,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why did the first Finnish court refuse to judge the Eagle S case?",
      options:[
-      {t:"It found that no cable had been damaged", why:"The damage was clear. A power line stopped for months."},
-      {t:"It found that the crew had acted by accident", why:"It didn’t decide that question."},
+      {t:"It found that no cable had been damaged", why:"There was clear damage: a power line stopped for months."},
+      {t:"It found that the crew had acted by accident", why:"The court didn’t decide whether it was an accident."},
       {t:"It said that ships are more important than cables", why:"No court said this."},
-      {t:"It said that Finland had no right to judge it", ok:true, why:"The ship was registered elsewhere, and it was outside Finland’s own waters."}
+      {t:"It said that Finland had no right to judge it", ok:true, why:"The ship was registered in another country, and it was outside Finland’s own waters."}
      ]
     },
     {
@@ -1626,11 +1626,11 @@ ICA.addUnit({
      q:"Would a cable or a satellite link do this better?",
      buckets:["Cable", "Satellite"],
      items:[
-      {t:"Carry the video traffic of a city of three million", b:0, why:"Only a cable has enough room for that."},
-      {t:"Join two data centers on two continents", b:0, why:"Huge amounts of data need fiber."},
-      {t:"Reach a research ship in the middle of the ocean", b:1, why:"No cable can follow a ship."},
-      {t:"Connect a rescue team the day after an earthquake", b:1, why:"A dish can work within an hour, if there is power."},
-      {t:"Give a village of eighty people on a far island its first link", b:1, why:"A cable would cost too much for so few people."}
+      {t:"Carry the video traffic of a city of three million", b:0, why:"Only a cable has enough room for that much traffic."},
+      {t:"Join two data centers on two continents", b:0, why:"Data centers exchange huge amounts of data, and only fiber can carry that much."},
+      {t:"Reach a research ship in the middle of the ocean", b:1, why:"A ship moves around, and no cable can follow it."},
+      {t:"Connect a rescue team the day after an earthquake", b:1, why:"If there is power, a satellite dish can work within an hour."},
+      {t:"Give a village of eighty people on a far island its first link", b:1, why:"For so few people, a cable would cost too much."}
      ]
     },
     {
@@ -1640,17 +1640,17 @@ ICA.addUnit({
      q:"Imagine this news report. Tap the parts that go **further than the evidence** in it.",
      ask:"goes too far",
      parts:[
-      {t:"A data cable stopped working on Friday evening.", flag:false, why:"Measurements show this."},
+      {t:"A data cable stopped working on Friday evening.", flag:false, why:"Measurements can show when the cable stopped working."},
       " ",
-      {t:"A tanker had crossed it a few minutes before.", flag:false, why:"Ship tracks can show this."},
+      {t:"A tanker had crossed it a few minutes before.", flag:false, why:"Ship tracks can show where the tanker was."},
       " ",
-      {t:"The enemy has begun its attack on our internet.", flag:true, why:"Nothing here shows a purpose or a government."},
+      {t:"The enemy has begun its attack on our internet.", flag:true, why:"The report has no evidence of a purpose or of a government behind it."},
       " ",
-      {t:"Police are questioning the crew.", flag:false, why:"This describes an open investigation."},
+      {t:"Police are questioning the crew.", flag:false, why:"This tells you that the police are still investigating."},
       " ",
-      {t:"The guilty captain refuses to confess.", flag:true, why:"Nobody has been convicted. “Guilty” is for a court to say."},
+      {t:"The guilty captain refuses to confess.", flag:true, why:"Nobody has been convicted yet, and only a court can say that someone is guilty."},
       " ",
-      {t:"A repair ship is on its way.", flag:false, why:"This is easy to check."}
+      {t:"A repair ship is on its way.", flag:false, why:"You can easily check where the repair ship is."}
      ]
     },
     {
@@ -1659,10 +1659,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Imagine a country whose army uses one private satellite network. What is the best summary of a **fair** concern?",
      options:[
-      {t:"A service that you can’t replace gives its owner power", ok:true, why:"This is true whether the owner is kind or not."},
-      {t:"Private companies always want to harm their customers", why:"Most want to keep them. The concern is about dependence."},
-      {t:"Satellites are useless in war, so the army wasted money", why:"They have been very useful. That is the reason for the dependence."},
-      {t:"The country should forbid all satellites above it", why:"This isn’t possible, and it wouldn’t solve the problem."}
+      {t:"A service that you can’t replace gives its owner power", ok:true, why:"The dependence is a problem whether the owner is kind or not."},
+      {t:"Private companies always want to harm their customers", why:"Most companies want to keep their customers. The concern is that the army depends on one company."},
+      {t:"Satellites are useless in war, so the army wasted money", why:"Satellites have been very useful in war, and that’s why armies depend on them."},
+      {t:"The country should forbid all satellites above it", why:"A country can’t really forbid this, and it wouldn’t solve the problem."}
      ]
     },
     {
@@ -1894,12 +1894,12 @@ ICA.addUnit({
      q:"Which layer of attribution does each clue belong to?",
      buckets:["Technical", "Human", "Political"],
      items:[
-      {t:"The messages came through a computer in Brazil", b:0, why:"This is an address. It says little about people."},
-      {t:"The same tool was used in an earlier attack", b:0, why:"Tools are traces. They can also be copied or sold."},
-      {t:"The group works from 9 to 5 in one time zone", b:1, why:"It’s a habit. It helps, but it can be faked."},
-      {t:"A person inside the group gave information", b:1, why:"This is a human source."},
-      {t:"The government decides to name a state on Friday", b:2, why:"Saying it in public is a decision."},
-      {t:"Three allies agree to publish the same sentence", b:2, why:"They want the claim to have more weight."}
+      {t:"The messages came through a computer in Brazil", b:0, why:"This clue is only an address, so it says little about the people behind the messages."},
+      {t:"The same tool was used in an earlier attack", b:0, why:"Tools leave technical traces. But other people can also copy or buy the same tools."},
+      {t:"The group works from 9 to 5 in one time zone", b:1, why:"Working hours are a human habit. They’re a helpful clue, but a group can fake them."},
+      {t:"A person inside the group gave information", b:1, why:"The information comes from a person, so this is a human source."},
+      {t:"The government decides to name a state on Friday", b:2, why:"The government decides whether to say it in public, and that’s a political decision."},
+      {t:"Three allies agree to publish the same sentence", b:2, why:"The allies do this together so that the claim has more weight."}
      ]
     },
     {
@@ -1909,9 +1909,9 @@ ICA.addUnit({
      q:"Why did it say something important when the UK used the words “almost certainly”?",
      options:[
       {t:"They show that the government was only guessing", why:"“Almost certainly” is far stronger than a guess."},
-      {t:"They mean that a court had already judged the case", why:"No court had decided at that time."},
-      {t:"They are polite words that have no meaning", why:"In such statements, words like these are chosen with care."},
-      {t:"They tell the reader how sure the government was", ok:true, why:"Careful claims give a level of confidence."}
+      {t:"They mean that a court had already judged the case", why:"No court had decided the case at that time."},
+      {t:"They are polite words that have no meaning", why:"Governments choose words like these with care, so they do have a meaning."},
+      {t:"They tell the reader how sure the government was", ok:true, why:"When a government makes a careful claim, it says how sure it is."}
      ]
     },
     {
@@ -1920,10 +1920,10 @@ ICA.addUnit({
      type:"match",
      q:"Imagine these four events. Match each one with the norm that speaks about it.",
      pairs:[
-      ["A state shuts down another country’s water works in peacetime", "Don’t damage vital services", "Water is a service that people can’t live without."],
-      ["Someone attacks the team that repairs a country’s networks", "Leave emergency teams alone", "They are like medical workers of the internet."],
-      ["A ministry learns that attacks come from its country, and does nothing", "Don’t let your territory be used", "Knowing about it brings a duty to act."],
-      ["A country with a blocked hospital system asks for help", "Help when asked", "States should answer such requests."]
+      ["A state shuts down another country’s water works in peacetime", "Don’t damage vital services", "People can’t live without water, so the water works are a vital service."],
+      ["Someone attacks the team that repairs a country’s networks", "Leave emergency teams alone", "This team helps when networks fail, a little like medical workers help people."],
+      ["A ministry learns that attacks come from its country, and does nothing", "Don’t let your territory be used", "The ministry knows about the attacks, so it has a duty to act."],
+      ["A country with a blocked hospital system asks for help", "Help when asked", "According to this norm, states should answer such requests."]
      ]
     },
     {
@@ -1933,17 +1933,17 @@ ICA.addUnit({
      q:"Tap the words in this practice text that tell you **how sure** the speaker is, or **who** is speaking.",
      ask:"shows source or confidence",
      parts:[
-      {t:"According to the ministry,", flag:true, why:"It names the source."},
+      {t:"According to the ministry,", flag:true, why:"“According to” tells you who the source is."},
       " ",
-      {t:"the attack began on Monday.", flag:false, why:"This is the content of the claim."},
+      {t:"the attack began on Monday.", flag:false, why:"This part tells you only what the ministry claims."},
       " ",
-      {t:"It was probably the same group as last year.", flag:true, why:"“Probably” shows that it’s not certain."},
+      {t:"It was probably the same group as last year.", flag:true, why:"“Probably” shows that the speaker isn’t certain."},
       " ",
-      {t:"The group sent false invoices.", flag:false, why:"This describes what happened."},
+      {t:"The group sent false invoices.", flag:false, why:"This sentence only describes what happened."},
       " ",
-      {t:"Two outside companies reached the same result.", flag:true, why:"It tells you that others checked the claim."},
+      {t:"Two outside companies reached the same result.", flag:true, why:"You learn here that others have checked the claim."},
       " ",
-      {t:"The ministry has 900 employees.", flag:false, why:"True or not, it says nothing about the evidence."}
+      {t:"The ministry has 900 employees.", flag:false, why:"Even if this is true, it says nothing about the evidence."}
      ]
     },
     {
@@ -1952,10 +1952,10 @@ ICA.addUnit({
      type:"mcq",
      q:"“A promise that nobody has to keep is weak.” Whose argument is this?",
      options:[
-      {t:"People who want a binding treaty", ok:true, why:"They want duties, not only good intentions."},
-      {t:"People who want to use the rules we have", why:"They say that existing law and norms are enough if states act on them."},
-      {t:"People who want to build defenses first", why:"They speak mostly about training, tools and staff."},
-      {t:"People who think that no rules are possible", why:"They wouldn’t ask for a stronger promise."}
+      {t:"People who want a binding treaty", ok:true, why:"These people want states to have real duties and not only good intentions."},
+      {t:"People who want to use the rules we have", why:"These people say that the law and norms we have are enough if states act on them."},
+      {t:"People who want to build defenses first", why:"These people speak mostly about training, tools and staff."},
+      {t:"People who think that no rules are possible", why:"If they think that no rules are possible, they wouldn’t ask for a stronger promise."}
      ]
     },
     {
@@ -1964,10 +1964,10 @@ ICA.addUnit({
      type:"mcq",
      q:"China and the US each accuse the other of cyber operations. What is the most careful conclusion?",
      options:[
-      {t:"Both must be lying, because each one blames the other", why:"Both could be right."},
-      {t:"The one who spoke first is right", why:"Being first isn’t evidence."},
-      {t:"Each case needs its own evidence", ok:true, why:"Two accusations don’t cancel each other, and they don’t prove each other."},
-      {t:"Both must be telling the truth about everything", why:"Some claims may be strong and others weak."}
+      {t:"Both must be lying, because each one blames the other", why:"It’s possible that both of them are right."},
+      {t:"The one who spoke first is right", why:"Someone can speak first and still be wrong, so this isn’t evidence."},
+      {t:"Each case needs its own evidence", ok:true, why:"One accusation doesn’t cancel the other, and it doesn’t prove the other either."},
+      {t:"Both must be telling the truth about everything", why:"Some of their claims may be strong, and others may be weak."}
      ]
     },
     {
@@ -2198,9 +2198,9 @@ ICA.addUnit({
      type:"match",
      q:"Match each question from a meeting with one of the three questions.",
      pairs:[
-      ["“Can the company stop our email if its government says so?”", "Who can switch it off?", "It’s about power over the service."],
-      ["“Could a court in another country ask for our files?”", "Whose law applies?", "It’s about legal control."],
-      ["“Has anyone tried to move the archive to another program?”", "Could we leave?", "It’s about a tested exit."]
+      ["“Can the company stop our email if its government says so?”", "Who can switch it off?", "This question asks who has power over the service."],
+      ["“Could a court in another country ask for our files?”", "Whose law applies?", "If a court in another country can ask for the files, that country’s law applies to them."],
+      ["“Has anyone tried to move the archive to another program?”", "Could we leave?", "This person wants to know whether anyone has tested the exit."]
      ]
     },
     {
@@ -2210,12 +2210,12 @@ ICA.addUnit({
      q:"Is it an argument **for** buying more at home, or **against** it?",
      buckets:["For", "Against"],
      items:[
-      {t:"A ministry must work in any political crisis", b:0, why:"It’s about not being switched off."},
-      {t:"New local suppliers need a first large customer", b:0, why:"Supporters say that a market needs a start."},
-      {t:"Public money can build skills in the region", b:0, why:"It’s about jobs and knowledge."},
-      {t:"Other countries may answer with rules of their own", b:1, why:"Critics warn of a circle of such steps."},
-      {t:"A small provider may protect data less well", b:1, why:"Size can bring better protection."},
-      {t:"The list of “important” systems may keep growing", b:1, why:"Critics doubt that the limits will hold."}
+      {t:"A ministry must work in any political crisis", b:0, why:"The ministry can’t risk that someone abroad switches off its services."},
+      {t:"New local suppliers need a first large customer", b:0, why:"Supporters say that a new market needs help to get started."},
+      {t:"Public money can build skills in the region", b:0, why:"This argument is about jobs and knowledge in the region."},
+      {t:"Other countries may answer with rules of their own", b:1, why:"Critics warn that countries could answer each other with more and more rules."},
+      {t:"A small provider may protect data less well", b:1, why:"Critics say that a bigger provider can often protect data better."},
+      {t:"The list of “important” systems may keep growing", b:1, why:"Critics doubt that governments will keep to the limits."}
      ]
     },
     {
@@ -2224,10 +2224,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which sentence about the tariff on Brazilian goods is the most careful?",
      options:[
-      {t:"Payments were one of several reasons the US gave", ok:true, why:"The list also had, for example, ethanol and forest protection."},
-      {t:"The US put a tariff on Brazil because of Pix", why:"This leaves out the other reasons."},
-      {t:"The tariff had nothing to do with payments", why:"Electronic payments were on the list."},
-      {t:"Brazil put a tariff on itself to protect Pix", why:"The tariff was a step by the US government."}
+      {t:"Payments were one of several reasons the US gave", ok:true, why:"The US also gave other reasons, for example ethanol and forest protection."},
+      {t:"The US put a tariff on Brazil because of Pix", why:"This sentence leaves out the other reasons that the US gave."},
+      {t:"The tariff had nothing to do with payments", why:"Electronic payments were on the list of reasons."},
+      {t:"Brazil put a tariff on itself to protect Pix", why:"The US government put this tariff on Brazilian goods."}
      ]
     },
     {
@@ -2238,10 +2238,10 @@ ICA.addUnit({
      answer:2,
      tol:0,
      unit:"years",
-     why:"It saves $240,000 − $150,000 = $90,000 a year. $180,000 ÷ $90,000 = **2 years**.",
+     why:"The office saves $240,000 − $150,000 = $90,000 a year. $180,000 ÷ $90,000 = **2 years**.",
      wrongs:[
-      {v:0.75, tol:0.01, why:"You forgot that help and training cost money every year."},
-      {v:1.2, tol:0.01, why:"Divide the one-time cost by the money saved each year, not by the yearly cost."}
+      {v:0.75, tol:0.01, why:"You left out the $150,000 for help and training, which the office pays every year."},
+      {v:1.2, tol:0.01, why:"You divided by the yearly cost. Divide the one-time cost by the money that the office saves each year."}
      ],
      hint2:"First find how much the office saves each year."
     },
@@ -2251,10 +2251,10 @@ ICA.addUnit({
      type:"mcq",
      q:"“Our government wants to decide what citizens may read online.” Which idea is this?",
      options:[
-      {t:"Digital sovereignty, in the sense of this lesson", why:"That is about having a choice in the technology you depend on."},
-      {t:"Vendor lock-in", why:"That is when it’s hard to leave a supplier."},
-      {t:"Cyber sovereignty", ok:true, why:"It’s about control of the internet inside a country’s borders."},
-      {t:"Open software", why:"That is about programs whose code everyone can use."}
+      {t:"Digital sovereignty, in the sense of this lesson", why:"Digital sovereignty, as this lesson uses it, means that you have a choice in the technology you depend on."},
+      {t:"Vendor lock-in", why:"People talk about vendor lock-in when it’s hard to leave a supplier."},
+      {t:"Cyber sovereignty", ok:true, why:"This government wants to control the internet inside its own borders."},
+      {t:"Open software", why:"Open software means programs whose code everyone can use."}
      ]
     },
     {
@@ -2264,17 +2264,17 @@ ICA.addUnit({
      q:"Imagine that a small charity wrote this plan. Tap the parts that make it **easier to leave** its supplier.",
      ask:"helps to leave",
      parts:[
-      {t:"We use one program for all our members’ data.", flag:false, why:"This describes the dependence."},
+      {t:"We use one program for all our members’ data.", flag:false, why:"This sentence tells you what the charity depends on."},
       " ",
-      {t:"On the first day of each month, we save a copy in a common file type.", flag:true, why:"Other programs can read such a file."},
+      {t:"On the first day of each month, we save a copy in a common file type.", flag:true, why:"The charity can open this copy in other programs, so its data isn’t stuck."},
       " ",
-      {t:"The program has a nice blue design.", flag:false, why:"This doesn’t help you to leave."},
+      {t:"The program has a nice blue design.", flag:false, why:"The design doesn’t help the charity to leave."},
       " ",
-      {t:"Last spring, we opened the copy in another program, and it worked.", flag:true, why:"A tested exit is a real one."},
+      {t:"Last spring, we opened the copy in another program, and it worked.", flag:true, why:"The charity has tested its exit, so it knows that it can really leave."},
       " ",
-      {t:"The contract ends every year and can be stopped with a letter.", flag:true, why:"A short contract makes leaving cheaper."},
+      {t:"The contract ends every year and can be stopped with a letter.", flag:true, why:"With a short contract, it’s cheaper to leave."},
       " ",
-      {t:"We chose the program because a friend likes it.", flag:false, why:"This tells you about the start, not the exit."}
+      {t:"We chose the program because a friend likes it.", flag:false, why:"This explains why the charity chose the program. It says nothing about how to leave it."}
      ]
     },
     {
@@ -2540,11 +2540,11 @@ ICA.addUnit({
      type:"order",
      q:"Put these events of the Nexperia dispute in order.",
      items:[
-      {t:"The US puts Wingtech on its Entity List", why:"December 2024."},
-      {t:"The Dutch minister gives an order to Nexperia", why:"End of September 2025."},
-      {t:"Carmakers run short of simple chips", why:"October 2025, after exports from China were limited."},
-      {t:"The minister suspends the order", why:"November 2025, after talks."},
-      {t:"The Amsterdam court orders an investigation", why:"February 2026."}
+      {t:"The US puts Wingtech on its Entity List", why:"Wingtech went on the list in December 2024."},
+      {t:"The Dutch minister gives an order to Nexperia", why:"The minister gave this order at the end of September 2025."},
+      {t:"Carmakers run short of simple chips", why:"This happened in October 2025, after exports from China were limited."},
+      {t:"The minister suspends the order", why:"The minister did this in November 2025, after talks."},
+      {t:"The Amsterdam court orders an investigation", why:"The court ordered the investigation in February 2026."}
      ]
     },
     {
@@ -2553,10 +2553,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each sentence with the side that would say it.",
      pairs:[
-      ["“We bought it legally, and then we lost control.”", "Wingtech", "It speaks for the owner."],
-      ["“These chips must stay available in Europe.”", "The Dutch government", "This was the reason for its order."],
-      ["“Our director had a conflict of interest.”", "Nexperia’s managers in Europe", "They took the case to the court."],
-      ["“We’ll have to send people home on Monday.”", "A carmaker", "It pays for a dispute that isn’t its own."]
+      ["“We bought it legally, and then we lost control.”", "Wingtech", "Wingtech is the owner, so it talks about buying the company and losing control."],
+      ["“These chips must stay available in Europe.”", "The Dutch government", "The Dutch government gave this reason for its order."],
+      ["“Our director had a conflict of interest.”", "Nexperia’s managers in Europe", "The managers in Europe took the case against their director to the court."],
+      ["“We’ll have to send people home on Monday.”", "A carmaker", "The carmaker isn’t part of the dispute, but it has to pay for it."]
      ]
     },
     {
@@ -2566,12 +2566,12 @@ ICA.addUnit({
      q:"Fact, claim or value?",
      buckets:["Fact", "Claim", "Value"],
      items:[
-      {t:"A court ordered an investigation in February 2026.", b:0, why:"The court published it."},
-      {t:"The minister suspended the order in November 2025.", b:0, why:"The government published it."},
-      {t:"Washington was behind the whole thing.", b:1, why:"One side says so, and the minister denied it."},
-      {t:"Machines were about to be moved to China.", b:1, why:"The Dutch side says there were signs. The owner disagrees."},
-      {t:"An owner’s rights should be protected everywhere.", b:2, why:"It says what should matter."},
-      {t:"Supply for hospitals and cars should come first.", b:2, why:"It also says what should matter."}
+      {t:"A court ordered an investigation in February 2026.", b:0, why:"The court published this decision, so you can look it up."},
+      {t:"The minister suspended the order in November 2025.", b:0, why:"The government published this, so you can check it."},
+      {t:"Washington was behind the whole thing.", b:1, why:"One side says this, but the minister denied it."},
+      {t:"Machines were about to be moved to China.", b:1, why:"The Dutch side says that there were signs of this. The owner disagrees."},
+      {t:"An owner’s rights should be protected everywhere.", b:2, why:"This sentence says what should matter."},
+      {t:"Supply for hospitals and cars should come first.", b:2, why:"The speaker is saying what should matter most."}
      ]
     },
     {
@@ -2581,17 +2581,17 @@ ICA.addUnit({
      q:"Imagine this timeline, written by a student. Tap the words that don’t belong in a neutral timeline.",
      ask:"not neutral",
      parts:[
-      {t:"October 2025:", flag:false, why:"A date is what a timeline needs."},
+      {t:"October 2025:", flag:false, why:"A timeline needs dates like this one."},
       " ",
-      {t:"A court suspends the director.", flag:false, why:"It says who did what."},
+      {t:"A court suspends the director.", flag:false, why:"This line says who did what."},
       " ",
-      {t:"China takes revenge", flag:true, why:"“Revenge” gives a motive. Write: “China limits exports from the plant.”"},
+      {t:"China takes revenge", flag:true, why:"“Revenge” is a claim about the motive. You could write: “China limits exports from the plant.”"},
       " ",
-      {t:"and exports from the plant stop.", flag:false, why:"This describes the effect."},
+      {t:"and exports from the plant stop.", flag:false, why:"This part describes the effect."},
       " ",
-      {t:"November 2025: The minister suspends the order.", flag:false, why:"Who, what and when."},
+      {t:"November 2025: The minister suspends the order.", flag:false, why:"This line tells you who did what, and when."},
       " ",
-      {t:"Finally, common sense wins.", flag:true, why:"This is a judgment. Someone else may see it as giving in."}
+      {t:"Finally, common sense wins.", flag:true, why:"This is a judgment. Someone else may think that the minister gave in."}
      ]
     },
     {
@@ -2600,10 +2600,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A friend says, “Both sides have a point, so the truth must be exactly in the middle.” What is the best answer?",
      options:[
-      {t:"“Let’s check each claim, because one side may have better evidence”", ok:true, why:"Fairness means a fair check. The result can be uneven."},
+      {t:"“Let’s check each claim, because one side may have better evidence”", ok:true, why:"To be fair, you check every claim in the same way. In the end, one side may still have the better evidence."},
       {t:"“Yes, in every dispute the middle is the only fair place to stand”", why:"If one side says 2 + 2 = 6, the middle would be 5."},
-      {t:"“No, in every dispute one side is completely right”", why:"Most disputes mix good and weak claims on several sides."},
-      {t:"“It’s better to have no opinion about anything in the news”", why:"You can have one, with a condition."}
+      {t:"“No, in every dispute one side is completely right”", why:"In most disputes, several sides have both good and weak claims."},
+      {t:"“It’s better to have no opinion about anything in the news”", why:"You can have an opinion if you also say what would change it."}
      ]
     },
     {
@@ -2612,10 +2612,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which question looks for a “quiet corner” of the **carmakers’** story?",
      options:[
-      {t:"“How many wheels does a normal car have?”", why:"This has nothing to do with the dispute."},
-      {t:"“Do you agree that you’re the victims here?”", why:"This repeats their story instead of testing it."},
-      {t:"“Why did you keep so few chips in stock after 2021?”", ok:true, why:"They speak a lot about others’ mistakes and less about this choice."},
-      {t:"“Why did the minister give the order?”", why:"That is a question for the Dutch government."}
+      {t:"“How many wheels does a normal car have?”", why:"The number of wheels has nothing to do with the dispute."},
+      {t:"“Do you agree that you’re the victims here?”", why:"This question repeats the carmakers’ story and doesn’t test it."},
+      {t:"“Why did you keep so few chips in stock after 2021?”", ok:true, why:"The carmakers talk a lot about other people’s mistakes, but less about this choice of their own."},
+      {t:"“Why did the minister give the order?”", why:"You’d have to ask the Dutch government this question."}
      ]
     },
     {
@@ -2711,10 +2711,10 @@ ICA.addUnit({
    level:1,
    q:"What is a wafer in chip making?",
    options:[
-    {t:"A sheet of glass that protects the finished chip", why:"Finished chips are put in a case, but that isn’t the wafer."},
-    {t:"A list of the settings that a factory uses", why:"Such settings matter, but a wafer is a physical thing."},
-    {t:"A thin, round slice of very pure silicon", ok:true, why:"Many chips are built on one slice, which is then cut up."},
-    {t:"A drop of tin that the laser hits", why:"The tin makes the light. It isn’t part of the chip."}
+    {t:"A sheet of glass that protects the finished chip", why:"Finished chips do get a protective case, but that isn’t the wafer."},
+    {t:"A list of the settings that a factory uses", why:"A factory needs such settings, but a wafer is a thing that you can touch."},
+    {t:"A thin, round slice of very pure silicon", ok:true, why:"A factory builds many chips on one slice and then cuts it up."},
+    {t:"A drop of tin that the laser hits", why:"The laser hits the tin to make light. The tin isn’t part of the chip."}
    ]
   },
   {
@@ -2723,10 +2723,10 @@ ICA.addUnit({
    level:1,
    q:"What does “yield” mean in a chip factory?",
    options:[
-    {t:"The number of layers that are printed on a wafer", why:"Layers matter for quality, but yield counts working chips."},
-    {t:"The money that a company earns from a chip", why:"Yield affects profit. It isn’t the profit."},
-    {t:"The share of chips that work", ok:true, why:"If 240 of 300 work, the yield is 80 percent."},
-    {t:"The time from the first step to the last step", why:"That is production time, often months."}
+    {t:"The number of layers that are printed on a wafer", why:"The layers matter for quality, but yield is about how many chips work."},
+    {t:"The money that a company earns from a chip", why:"The yield affects how much a company earns, but it isn’t the money itself."},
+    {t:"The share of chips that work", ok:true, why:"If 240 of 300 chips work, for example, the yield is 80 percent."},
+    {t:"The time from the first step to the last step", why:"You’re thinking of the production time, which is often several months."}
    ]
   },
   {
@@ -2735,10 +2735,10 @@ ICA.addUnit({
    level:2,
    q:"Imagine a company that makes electric toothbrushes. Its engineer suggests the newest kind of chip “because newer is better”. What is the best question to ask?",
    options:[
-    {t:"“What does the toothbrush need the chip to do?”", ok:true, why:"The job decides. A timer and a motor need very little."},
-    {t:"“Which phone maker also uses this chip in its products?”", why:"A phone has different needs, so this doesn’t help."},
-    {t:"“How many nanometers does the chip measure exactly?”", why:"The number is the name of a generation. It doesn’t answer the question of need."},
-    {t:"“Can we print the chip in our own office?”", why:"Chips need a specialized factory."}
+    {t:"“What does the toothbrush need the chip to do?”", ok:true, why:"The choice depends on what the chip has to do. A timer and a motor need very little."},
+    {t:"“Which phone maker also uses this chip in its products?”", why:"A phone needs other things from a chip, so this doesn’t help."},
+    {t:"“How many nanometers does the chip measure exactly?”", why:"The number is only the name of a chip generation. It doesn’t tell you what the toothbrush needs."},
+    {t:"“Can we print the chip in our own office?”", why:"You need a specialized factory to make chips."}
    ]
   },
   {
@@ -2747,10 +2747,10 @@ ICA.addUnit({
    level:2,
    q:"A wafer has room for 200 chips and costs $4,000. The yield rises from 50 to 80 percent. What happens to the cost of one good chip?",
    options:[
-    {t:"It stays at $20, because the wafer still costs $4,000", why:"$20 counts all 200 chips, but only the good ones can be sold."},
-    {t:"It rises from $25 to $40, because more chips are tested", why:"More good chips share the same cost, so each one gets cheaper."},
-    {t:"It falls from $80 to $50, because the yield is higher", why:"The direction is right, but check the division: $4,000 ÷ 100 is $40."},
-    {t:"It falls from $40 to $25", ok:true, why:"$4,000 ÷ 100 = $40, and $4,000 ÷ 160 = $25."}
+    {t:"It stays at $20, because the wafer still costs $4,000", why:"You divided the cost by all 200 chips, but the factory can sell only the good ones."},
+    {t:"It rises from $25 to $40, because more chips are tested", why:"With a higher yield, more good chips share the same cost, so each one gets cheaper."},
+    {t:"It falls from $80 to $50, because the yield is higher", why:"You’re right that the cost falls, but check your division: $4,000 ÷ 100 is $40."},
+    {t:"It falls from $40 to $25", ok:true, why:"At 50 percent, 100 chips work, and $4,000 ÷ 100 = $40. At 80 percent, 160 chips work, and $4,000 ÷ 160 = $25."}
    ]
   },
   {
@@ -2759,10 +2759,10 @@ ICA.addUnit({
    level:3,
    q:"Two factories own the same machines and use the same design. After three years, one gets far more good chips. What explains this best?",
    options:[
-    {t:"Its silicon comes from a country with much better sand", why:"Silicon is purified before use. The place of the sand doesn’t decide this."},
-    {t:"Its team learned to set hundreds of steps correctly", ok:true, why:"Know-how grows with practice, and it isn’t delivered with the machine."},
-    {t:"Its chips have a smaller number of nanometers in their name", why:"The design is the same, so the name is the same."},
-    {t:"Its machines use visible light, which is safer", why:"Visible light has a longer wavelength and is worse for fine lines."}
+    {t:"Its silicon comes from a country with much better sand", why:"Silicon is purified before a factory uses it, so it doesn’t matter much where the sand came from."},
+    {t:"Its team learned to set hundreds of steps correctly", ok:true, why:"A team gets this know-how with practice. It doesn’t come with the machine."},
+    {t:"Its chips have a smaller number of nanometers in their name", why:"Both factories use the same design, so the name is the same too."},
+    {t:"Its machines use visible light, which is safer", why:"Visible light has a longer wavelength, so it’s worse for fine lines."}
    ]
   },
   {
@@ -2771,10 +2771,10 @@ ICA.addUnit({
    level:3,
    q:"Imagine a report: “Our country makes no 3-nanometer chips, so our industry has no chips of its own.” What is the best comment?",
    options:[
-    {t:"It is correct, because older chips are no longer used", why:"Older kinds are used in most devices."},
-    {t:"It mixes up one kind of chip with all chips", ok:true, why:"A country may make many mature chips for cars and machines."},
+    {t:"It is correct, because older chips are no longer used", why:"Most devices still use older kinds of chips."},
+    {t:"It mixes up one kind of chip with all chips", ok:true, why:"A country without 3-nanometer chips may still make many mature chips for cars and machines."},
     {t:"It is correct, because every device needs 3-nanometer parts", why:"Most devices work well with mature chips."},
-    {t:"It is wrong, because every country makes 3-nanometer chips", why:"Very few places can make them."}
+    {t:"It is wrong, because every country makes 3-nanometer chips", why:"There are very few places in the world that can make 3-nanometer chips."}
    ]
   },
   {
@@ -2783,10 +2783,10 @@ ICA.addUnit({
    level:1,
    q:"What does a foundry do in the chip industry?",
    options:[
-    {t:"It sells phones and computers under its own name", why:"That is a device maker. A foundry’s customers are chip companies."},
-    {t:"It writes the software that chip designers use", why:"That is another step at the start of the chain."},
-    {t:"It makes chips that other companies designed", ok:true, why:"The customers bring the designs. The foundry has the factory."},
-    {t:"It digs the quartz that chip makers need", why:"That is mining, far earlier in the chain."}
+    {t:"It sells phones and computers under its own name", why:"A company like this is a device maker. The customers of a foundry are chip companies."},
+    {t:"It writes the software that chip designers use", why:"Other companies write this software, and it’s needed at the start of the chain."},
+    {t:"It makes chips that other companies designed", ok:true, why:"The customers bring their designs, and the foundry has the factory to make them."},
+    {t:"It digs the quartz that chip makers need", why:"This is mining, and it comes much earlier in the chain."}
    ]
   },
   {
@@ -2795,10 +2795,10 @@ ICA.addUnit({
    level:1,
    q:"What is packaging in the chip chain?",
    options:[
-    {t:"Placing phones in a box for the shop", why:"This is packing the product. Chip packaging happens much earlier."},
-    {t:"Sending wafers by plane to another country", why:"That is transport between steps."},
-    {t:"Putting chips in a case and testing them", ok:true, why:"A bare chip is delicate and needs contacts to the outside."},
-    {t:"Selling several chips together at a lower price", why:"That is a sales offer, not a step of production."}
+    {t:"Placing phones in a box for the shop", why:"The phone is packed for the shop at the very end. Chip packaging happens much earlier."},
+    {t:"Sending wafers by plane to another country", why:"Flying wafers to another country is transport between two steps."},
+    {t:"Putting chips in a case and testing them", ok:true, why:"A bare chip is delicate, and it needs contacts to the outside."},
+    {t:"Selling several chips together at a lower price", why:"This is a sales offer. It isn’t a step in making a chip."}
    ]
   },
   {
@@ -2807,10 +2807,10 @@ ICA.addUnit({
    level:2,
    q:"A label on a tablet says “Assembled in Vietnam”. What do you know for sure?",
    options:[
-    {t:"The last step of putting it together was there", ok:true, why:"The label says nothing about design, chips or materials."},
-    {t:"All of its parts were also made in Vietnam", why:"Parts often come from ten or more countries."},
-    {t:"A Vietnamese company designed it", why:"The label doesn’t name the designer."},
-    {t:"Vietnam earned most of the money from the sale", why:"Assembly often earns a small part of the price."}
+    {t:"The last step of putting it together was there", ok:true, why:"The label tells you only where the tablet was put together. It says nothing about the design, the chips or the materials."},
+    {t:"All of its parts were also made in Vietnam", why:"The parts of a device often come from ten or more countries."},
+    {t:"A Vietnamese company designed it", why:"The label doesn’t say who designed the tablet."},
+    {t:"Vietnam earned most of the money from the sale", why:"The country that assembles a device often gets only a small part of the price."}
    ]
   },
   {
@@ -2819,10 +2819,10 @@ ICA.addUnit({
    level:2,
    q:"A toy maker buys screws from six suppliers. All six get their steel from one mill. Which question finds the hidden weakness?",
    options:[
-    {t:"“Which of these suppliers is the cheapest?”", why:"Price matters, but it doesn’t show the common mill."},
-    {t:"“Could we find a seventh supplier?”", why:"A seventh would help only if it uses another mill."},
-    {t:"“How many screws does each toy need?”", why:"This helps with ordering, not with risk."},
-    {t:"“What do these suppliers share?”", ok:true, why:"One stop at the mill would stop all six."}
+    {t:"“Which of these suppliers is the cheapest?”", why:"The price matters, but this question doesn’t show that all six depend on one mill."},
+    {t:"“Could we find a seventh supplier?”", why:"A seventh supplier would help only if it gets its steel from another mill."},
+    {t:"“How many screws does each toy need?”", why:"The answer helps with ordering, but it doesn’t show the risk."},
+    {t:"“What do these suppliers share?”", ok:true, why:"All six share one steel mill. If it stops, none of them can make screws."}
    ]
   },
   {
@@ -2831,10 +2831,10 @@ ICA.addUnit({
    level:3,
    q:"Two ministers agree on all the figures about a new chip factory. One supports it and one doesn’t. What is the most likely reason?",
    options:[
-    {t:"One of them must have read the figures wrongly", why:"They agree on the figures. Disagreement doesn’t prove a mistake."},
-    {t:"They give different weight to safety and cost", ok:true, why:"When facts are shared, the rest is often about values."},
-    {t:"One of them doesn’t know what a chip is", why:"Nothing suggests this, and it is unfair to assume it."},
-    {t:"Figures can never help in a political decision", why:"They do help. They show what each choice costs."}
+    {t:"One of them must have read the figures wrongly", why:"The ministers agree on all the figures. If two people disagree, that doesn’t prove that one has made a mistake."},
+    {t:"They give different weight to safety and cost", ok:true, why:"When people agree on the facts but still disagree, the reason is often their values."},
+    {t:"One of them doesn’t know what a chip is", why:"The text doesn’t suggest this, and it would be unfair to assume it."},
+    {t:"Figures can never help in a political decision", why:"Figures do help, because they show what each choice costs."}
    ]
   },
   {
@@ -2843,10 +2843,10 @@ ICA.addUnit({
    level:3,
    q:"A country has its own chip factory. It buys the machines from one company abroad, and the chemicals from two. A politician says, “We are now fully independent.” What is the best reply?",
    options:[
-    {t:"“We are independent, because the factory is on our land.”", why:"Location is one part. The inputs still come from abroad."},
-    {t:"“We moved the dependence to earlier steps.”", ok:true, why:"The factory still stops without machines, parts and chemicals."},
-    {t:"“The factory is useless unless we make everything ourselves.”", why:"It may still lower some risks. No country makes everything."},
-    {t:"“Independence is a word that has no meaning in trade.”", why:"It has a meaning. It’s a question of how much, and in which step."}
+    {t:"“We are independent, because the factory is on our land.”", why:"The factory is in the country, but the machines and chemicals still come from abroad."},
+    {t:"“We moved the dependence to earlier steps.”", ok:true, why:"The factory still stops if it doesn’t get machines, parts and chemicals from abroad."},
+    {t:"“The factory is useless unless we make everything ourselves.”", why:"The factory may still lower some risks, and no country makes everything itself."},
+    {t:"“Independence is a word that has no meaning in trade.”", why:"The word does have a meaning. You have to ask how independent a country is, and in which step."}
    ]
   },
   {
@@ -2855,10 +2855,10 @@ ICA.addUnit({
    level:1,
    q:"What does “case by case” mean for an export license?",
    options:[
-    {t:"All requests are accepted after a short time", why:"That would be a general permission."},
-    {t:"All requests are refused, with no exceptions", why:"That would be a ban."},
-    {t:"Each request is looked at on its own", ok:true, why:"The answer can be yes or no, with conditions."},
-    {t:"Goods must be sent in separate cases or boxes", why:"Here, “case” means a single request, not a box."}
+    {t:"All requests are accepted after a short time", why:"If all requests were accepted, that would be a general permission."},
+    {t:"All requests are refused, with no exceptions", why:"If all requests were refused, that would be a ban."},
+    {t:"Each request is looked at on its own", ok:true, why:"Someone looks at each request and can say yes or no, or say yes with conditions."},
+    {t:"Goods must be sent in separate cases or boxes", why:"In this phrase, a “case” is a single request, not a box."}
    ]
   },
   {
@@ -2867,10 +2867,10 @@ ICA.addUnit({
    level:1,
    q:"China’s government limited exports of gallium and germanium in 2023. Which reason did it give?",
    options:[
-    {t:"Both metals had completely run out", why:"The metals can still be exported with a license."},
-    {t:"The United Nations had asked for it", why:"It was a decision of China’s government."},
-    {t:"National security", ok:true, why:"It also said that the step didn’t target any country."},
-    {t:"Other countries had stopped buying them", why:"Chip and solar makers in many countries need them."}
+    {t:"Both metals had completely run out", why:"Exporters can still sell both metals abroad if they have a license."},
+    {t:"The United Nations had asked for it", why:"China’s government decided this itself."},
+    {t:"National security", ok:true, why:"The government also said that the step didn’t target any country."},
+    {t:"Other countries had stopped buying them", why:"Chip and solar makers in many countries still need these metals."}
    ]
   },
   {
@@ -2879,10 +2879,10 @@ ICA.addUnit({
    level:2,
    q:"A company reads, “The new limits are suspended until January 10.” What does this mean today?",
    options:[
-    {t:"They don’t apply for now, but they could return", ok:true, why:"Suspended isn’t the same as ended."},
-    {t:"They have been ended for good by both governments", why:"That would be “withdrawn” or “repealed”."},
+    {t:"They don’t apply for now, but they could return", ok:true, why:"A suspended rule isn’t gone. It’s only on pause, so it could start again."},
+    {t:"They have been ended for good by both governments", why:"If the limits had ended for good, the text would say “withdrawn” or “repealed.”"},
     {t:"They apply only to goods sent on January 10", why:"The date shows when the pause ends."},
-    {t:"They have become stricter until January 10", why:"A pause makes things easier for now."}
+    {t:"They have become stricter until January 10", why:"During a pause, the limits don’t apply, so things are easier for now."}
    ]
   },
   {
@@ -2891,10 +2891,10 @@ ICA.addUnit({
    level:2,
    q:"Which sentence about an export rule could **both** governments accept as true?",
    options:[
-    {t:"“The ministry was finally brave enough to protect its people.”", why:"“Finally” and “brave” show approval."},
-    {t:"“The ministry used security as a cheap excuse for the measure.”", why:"“Cheap excuse” is a judgment about motives."},
-    {t:"“The ministry has no idea how world trade works.”", why:"This is an insult, not a report."},
-    {t:"“The ministry announced it and said that security was the reason.”", ok:true, why:"It says who did what, and who gave the reason."}
+    {t:"“The ministry was finally brave enough to protect its people.”", why:"With “finally” and “brave,” the writer shows approval."},
+    {t:"“The ministry used security as a cheap excuse for the measure.”", why:"“Cheap excuse” judges the ministry’s motives."},
+    {t:"“The ministry has no idea how world trade works.”", why:"This sentence insults the ministry. It doesn’t report what happened."},
+    {t:"“The ministry announced it and said that security was the reason.”", ok:true, why:"This sentence says who did what, and it makes clear who gave the reason."}
    ]
   },
   {
@@ -2903,10 +2903,10 @@ ICA.addUnit({
    level:3,
    q:"A researcher finds that Chinese chip production grew after 2022. She writes, “So the controls caused the growth.” What is missing?",
    options:[
-    {t:"A photo of the factories that made the additional chips", why:"A photo doesn’t show the cause."},
-    {t:"A look at what was planned and growing before 2022", ok:true, why:"Growth may have come from older plans. After isn’t the same as because of."},
-    {t:"A statement that chips are important for the world", why:"True, but it doesn’t help with the cause."},
-    {t:"A larger number of chips in her table", why:"The amount doesn’t answer the question of why."}
+    {t:"A photo of the factories that made the additional chips", why:"A photo can show the factories, but not why production grew."},
+    {t:"A look at what was planned and growing before 2022", ok:true, why:"The growth may have come from older plans. If something happens after the controls, that doesn’t mean the controls caused it."},
+    {t:"A statement that chips are important for the world", why:"Chips are important, but this doesn’t help her to find the cause."},
+    {t:"A larger number of chips in her table", why:"A larger number would show how much production grew, but not why."}
    ]
   },
   {
@@ -2915,10 +2915,10 @@ ICA.addUnit({
    level:3,
    q:"Two people agree that a control delayed a rival by three years and cost $5 billion in sales. They still disagree about it. What would help them most?",
    options:[
-    {t:"Finding a third person who shouts at both of them", why:"Volume isn’t evidence."},
-    {t:"Saying what three years are worth to each of them", ok:true, why:"The facts are shared. The difference is about value."},
-    {t:"Collecting ten more reports that repeat the two figures", why:"They already accept the figures."},
-    {t:"Agreeing that the figures must be wrong", why:"Nothing suggests that they’re wrong."}
+    {t:"Finding a third person who shouts at both of them", why:"A loud voice doesn’t give them any new evidence."},
+    {t:"Saying what three years are worth to each of them", ok:true, why:"They already agree on the facts. They disagree about how much three years are worth."},
+    {t:"Collecting ten more reports that repeat the two figures", why:"Both of them already accept the two figures."},
+    {t:"Agreeing that the figures must be wrong", why:"They both accept the figures, and there’s no reason to think that they’re wrong."}
    ]
   },
   {
@@ -2927,10 +2927,10 @@ ICA.addUnit({
    level:1,
    q:"What does refining do to a mineral?",
    options:[
-    {t:"It finds new places where the mineral can be dug up", why:"That is exploration, the first step."},
-    {t:"It decides how much of the mineral can be exported", why:"That is a quota, set by a government."},
-    {t:"It turns raw stone into a pure, useful material", ok:true, why:"Factories need the pure form."},
-    {t:"It collects old batteries and puts them in a store", why:"That is part of recycling."}
+    {t:"It finds new places where the mineral can be dug up", why:"This first step is called exploration."},
+    {t:"It decides how much of the mineral can be exported", why:"A limit like this is called a quota, and a government sets it."},
+    {t:"It turns raw stone into a pure, useful material", ok:true, why:"Factories can’t use raw stone, so they need the mineral in its pure form."},
+    {t:"It collects old batteries and puts them in a store", why:"Collecting old batteries is part of recycling."}
    ]
   },
   {
@@ -2939,10 +2939,10 @@ ICA.addUnit({
    level:1,
    q:"What does the word “critical” in “critical minerals” tell you?",
    options:[
-    {t:"The mineral is very rare everywhere on Earth", why:"Some critical minerals are quite common."},
-    {t:"The mineral is dangerous to touch or to breathe", why:"Some are, but the word isn’t about that."},
-    {t:"The supply is needed and at risk", ok:true, why:"Each government makes its own list for its own needs."},
-    {t:"The mineral has been criticized by many experts", why:"“Critical” here means very important."}
+    {t:"The mineral is very rare everywhere on Earth", why:"Some critical minerals are quite common on Earth."},
+    {t:"The mineral is dangerous to touch or to breathe", why:"Some of these minerals are dangerous, but the word “critical” isn’t about that."},
+    {t:"The supply is needed and at risk", ok:true, why:"Each government decides what it needs and makes its own list."},
+    {t:"The mineral has been criticized by many experts", why:"In this phrase, “critical” means very important. It has nothing to do with criticism."}
    ]
   },
   {
@@ -2951,10 +2951,10 @@ ICA.addUnit({
    level:2,
    q:"Imagine that a country owns two percent of the world’s supply of a metal. It stops all exports to raise the price. What will probably happen?",
    options:[
-    {t:"Buyers go elsewhere, and the price hardly moves", ok:true, why:"Such a step works better for a seller with a very large share."},
-    {t:"The world price doubles within a few weeks", why:"Two percent is too small for that."},
-    {t:"All other countries stop their exports too", why:"They would rather sell more."},
-    {t:"The country becomes the world’s main refiner", why:"Refineries need years, energy and customers."}
+    {t:"Buyers go elsewhere, and the price hardly moves", ok:true, why:"Buyers can easily replace two percent. A step like this works better for a seller with a very large share."},
+    {t:"The world price doubles within a few weeks", why:"The country sells only two percent of the metal, and that’s too little to double the price."},
+    {t:"All other countries stop their exports too", why:"The other countries would probably be happy to sell more."},
+    {t:"The country becomes the world’s main refiner", why:"A country needs years, energy and customers before it can refine a lot of metal."}
    ]
   },
   {
@@ -2963,10 +2963,10 @@ ICA.addUnit({
    level:2,
    q:"“Our car battery contains no cobalt and no nickel.” Which idea for lowering dependence is this?",
    options:[
-    {t:"Opening new mines at home", why:"No mine is mentioned."},
-    {t:"Refining with partner countries", why:"No refining plant is mentioned."},
-    {t:"Recycling old batteries", why:"Nothing here comes from old batteries."},
-    {t:"Using other materials", ok:true, why:"The design changed, so the need changed."}
+    {t:"Opening new mines at home", why:"The sentence doesn’t mention any mines."},
+    {t:"Refining with partner countries", why:"The sentence doesn’t mention a refining plant."},
+    {t:"Recycling old batteries", why:"The sentence doesn’t say that anything comes from old batteries."},
+    {t:"Using other materials", ok:true, why:"The company changed the design of the battery, so it no longer needs these two metals."}
    ]
   },
   {
@@ -2975,10 +2975,10 @@ ICA.addUnit({
    level:3,
    q:"A company says, “We don’t harm drinking water, because we pump only salty water.” Which question goes to the center of the dispute?",
    options:[
-    {t:"“How many liters does a person drink each day?”", why:"This doesn’t show whether pumping changes the fresh water."},
-    {t:"“Are the salty and the fresh water connected?”", ok:true, why:"If they are, pumping one can lower the other."},
-    {t:"“Is the company’s head office close to the mine?”", why:"The place of the office changes nothing underground."},
-    {t:"“Does the salty water taste bad to people and animals?”", why:"Everyone agrees that it can’t be drunk."}
+    {t:"“How many liters does a person drink each day?”", why:"The answer wouldn’t show whether pumping changes the fresh water."},
+    {t:"“Are the salty and the fresh water connected?”", ok:true, why:"If the two are connected, there may be less fresh water when the company pumps out salty water."},
+    {t:"“Is the company’s head office close to the mine?”", why:"It makes no difference to the water underground where the office is."},
+    {t:"“Does the salty water taste bad to people and animals?”", why:"Everyone already agrees that people can’t drink the salty water."}
    ]
   },
   {
@@ -2987,10 +2987,10 @@ ICA.addUnit({
    level:3,
    q:"Imagine that a country limits its exports of a metal, and the price rises. One newspaper calls it a success, another a mistake. Which finding would make the **second** view stronger?",
    options:[
-    {t:"The government earned more money in the first year", why:"This supports the first view."},
-    {t:"Battery makers changed to other materials for good", ok:true, why:"Then the higher price would cost the seller customers in the long run."},
-    {t:"Miners were paid more for each ton than before", why:"This also supports the first view."},
-    {t:"The rule was published in French and not in English", why:"The language of the rule doesn’t show its effect."}
+    {t:"The government earned more money in the first year", why:"More money for the government supports the first view, that it was a success."},
+    {t:"Battery makers changed to other materials for good", ok:true, why:"If the battery makers never come back, the higher price costs the seller customers in the long run."},
+    {t:"Miners were paid more for each ton than before", why:"Better pay for miners also supports the first view."},
+    {t:"The rule was published in French and not in English", why:"The language of the rule tells you nothing about its effect."}
    ]
   },
   {
@@ -2999,10 +2999,10 @@ ICA.addUnit({
    level:1,
    q:"What causes most damage to undersea cables?",
    options:[
-    {t:"Attacks that governments have planned", why:"Some cases are investigated, but they aren’t the usual cause."},
-    {t:"Sharks and other large animals in the sea", why:"Bites have happened, but they are rare."},
-    {t:"Fishing and ships’ anchors", ok:true, why:"More than a hundred cables are damaged each year, mostly like this."},
-    {t:"Too much data from video services", why:"Data doesn’t break a cable."}
+    {t:"Attacks that governments have planned", why:"Some cases are being investigated, but attacks aren’t the usual cause."},
+    {t:"Sharks and other large animals in the sea", why:"Animals have bitten cables, but this is rare."},
+    {t:"Fishing and ships’ anchors", ok:true, why:"More than a hundred cables are damaged each year, mostly by fishing and anchors."},
+    {t:"Too much data from video services", why:"A cable doesn’t break because a lot of data goes through it."}
    ]
   },
   {
@@ -3011,10 +3011,10 @@ ICA.addUnit({
    level:1,
    q:"What is a ship’s flag state?",
    options:[
-    {t:"The country where the captain was born", why:"The captain’s nationality can be different."},
+    {t:"The country where the captain was born", why:"The captain can come from a different country than the ship."},
     {t:"The country that the ship is sailing to", why:"A ship visits many countries, but it’s registered in one."},
-    {t:"The country where the ship is registered", ok:true, why:"For many events far from the coast, its courts are responsible."},
-    {t:"The country whose cable the ship has damaged", why:"That is the harmed country. In some cases, it wants to judge too."}
+    {t:"The country where the ship is registered", ok:true, why:"If something happens far from the coast, the courts of this country are often responsible."},
+    {t:"The country whose cable the ship has damaged", why:"This is the country that was harmed. In some cases, it wants to judge the case too."}
    ]
   },
   {
@@ -3023,10 +3023,10 @@ ICA.addUnit({
    level:2,
    q:"“The captain has been **charged**.” What does this tell you?",
    options:[
-    {t:"A court will look at the case, and nothing is decided yet", ok:true, why:"A charge is an accusation by a prosecutor."},
-    {t:"The court has found that the captain did it", why:"That would be “convicted”."},
-    {t:"The captain must pay money for the ship’s journey", why:"This is another meaning of the word “charged”."},
-    {t:"The police have no idea who did it", why:"They have a suspect, so a prosecutor took the case."}
+    {t:"A court will look at the case, and nothing is decided yet", ok:true, why:"When a prosecutor charges someone, that’s an accusation. The court hasn’t decided anything yet."},
+    {t:"The court has found that the captain did it", why:"If a court had found this, the text would say “convicted.”"},
+    {t:"The captain must pay money for the ship’s journey", why:"“Charged” can also mean that someone has to pay, but it doesn’t mean that here."},
+    {t:"The police have no idea who did it", why:"There is a suspect, the captain, and a prosecutor has taken the case."}
    ]
   },
   {
@@ -3035,10 +3035,10 @@ ICA.addUnit({
    level:2,
    q:"A mountain village has no cable. It gets a satellite dish, but the electricity stops for hours every day. What should be planned first?",
    options:[
-    {t:"A second dish next to the first one", why:"Both would stop at the same moment."},
-    {t:"A faster plan from the satellite company", why:"Speed doesn’t help when the dish has no power."},
-    {t:"A cable to the nearest continent", why:"This would cost far too much for a village."},
-    {t:"Solar panels or a battery for the dish", ok:true, why:"Without power, the link is off when it may be needed most."}
+    {t:"A second dish next to the first one", why:"Without electricity, both dishes would stop at the same moment."},
+    {t:"A faster plan from the satellite company", why:"A faster plan doesn’t help when the dish has no power."},
+    {t:"A cable to the nearest continent", why:"A cable like this would cost far too much for a village."},
+    {t:"Solar panels or a battery for the dish", ok:true, why:"Without its own power, the link would be off for hours every day, maybe when the village needs it most."}
    ]
   },
   {
@@ -3047,10 +3047,10 @@ ICA.addUnit({
    level:3,
    q:"A court convicts two sailors of breaking a cable on purpose. A newspaper writes, “Court proves that Country Z ordered it.” What is wrong?",
    options:[
-    {t:"Courts aren’t allowed to judge what sailors do", why:"They are, if they have the right to judge the case."},
-    {t:"Purpose and orders are two different steps", ok:true, why:"The court decided what the sailors did. Orders from Country Z need other evidence."},
-    {t:"The sailors must be innocent, because Country Z is guilty", why:"Nothing in the text shows this."},
-    {t:"The newspaper should have waited for the repair of the cable", why:"The repair doesn’t show who ordered anything."}
+    {t:"Courts aren’t allowed to judge what sailors do", why:"Courts may do this if they have the right to judge the case."},
+    {t:"Purpose and orders are two different steps", ok:true, why:"The court decided only what the sailors did. You’d need other evidence to show that Country Z gave an order."},
+    {t:"The sailors must be innocent, because Country Z is guilty", why:"The text gives no reason to believe this."},
+    {t:"The newspaper should have waited for the repair of the cable", why:"The repair won’t show whether anyone gave an order."}
    ]
   },
   {
@@ -3059,10 +3059,10 @@ ICA.addUnit({
    level:3,
    q:"Some lawyers say that any coastal state should be able to arrest ships that harm cables far from its coast. What is the best argument **against** this?",
    options:[
-    {t:"Cables don’t matter, because satellites carry all data", why:"Cables carry almost all data between continents."},
-    {t:"Strong states could misuse it to stop ships they dislike", ok:true, why:"Free passage protects trade and small states too."},
-    {t:"Ships never damage cables outside a country’s own waters", why:"They do. The recent cases show it."},
-    {t:"Coastal states have no police and no courts at all", why:"They have both. The question is where they may use them."}
+    {t:"Cables don’t matter, because satellites carry all data", why:"Cables carry almost all of the data between continents."},
+    {t:"Strong states could misuse it to stop ships they dislike", ok:true, why:"When ships can pass freely, this protects trade, and it protects small states too."},
+    {t:"Ships never damage cables outside a country’s own waters", why:"Ships do damage cables there, as the recent cases show."},
+    {t:"Coastal states have no police and no courts at all", why:"Coastal states have both. The lawyers disagree about where they may use them."}
    ]
   },
   {
@@ -3071,10 +3071,10 @@ ICA.addUnit({
    level:1,
    q:"What does attribution mean when people talk about cyberattacks?",
    options:[
-    {t:"Repairing a system after an attack", why:"That is recovery."},
-    {t:"Copying the tools of an attacker", why:"That would be a new attack."},
-    {t:"Saying who is behind an attack", ok:true, why:"It has a technical, a human and a political side."},
-    {t:"Writing the name of the author under a photo", why:"This is another meaning of the word, used for credits."}
+    {t:"Repairing a system after an attack", why:"Repairing a system after an attack is called recovery."},
+    {t:"Copying the tools of an attacker", why:"Someone who used the copied tools would be starting a new attack."},
+    {t:"Saying who is behind an attack", ok:true, why:"To find out who is behind an attack, people look at technical, human and political clues."},
+    {t:"Writing the name of the author under a photo", why:"The word can also be used for photo credits, but not when people talk about cyberattacks."}
    ]
   },
   {
@@ -3083,10 +3083,10 @@ ICA.addUnit({
    level:1,
    q:"What is the UN’s Global Mechanism on cyber security?",
    options:[
-    {t:"A permanent forum for all member states", ok:true, why:"It held its first full meeting in July 2026."},
-    {t:"A police force that can arrest attackers", why:"The UN has no such force."},
-    {t:"A computer program that finds attackers", why:"It’s a place for talks, not a tool."},
-    {t:"A treaty that punishes states for attacks", why:"The norms are voluntary, and there’s no such treaty there."}
+    {t:"A permanent forum for all member states", ok:true, why:"The forum held its first full meeting in July 2026."},
+    {t:"A police force that can arrest attackers", why:"The UN doesn’t have a police force like this."},
+    {t:"A computer program that finds attackers", why:"The Global Mechanism is a place where states talk. It isn’t a computer program."},
+    {t:"A treaty that punishes states for attacks", why:"The norms that states discuss there are voluntary, and there is no treaty like this."}
    ]
   },
   {
@@ -3095,10 +3095,10 @@ ICA.addUnit({
    level:2,
    q:"A report says, “The attack was carried out from servers in Chile.” What do you know?",
    options:[
-    {t:"Chile’s government ordered the attack", why:"An address doesn’t show who gave an order."},
-    {t:"Chilean citizens wrote the program", why:"The author of a program can’t be seen from a server’s place."},
-    {t:"Chile was the target of the attack", why:"The sentence speaks about where it came from."},
-    {t:"Computers in Chile were used", ok:true, why:"The attackers could be anywhere in the world."}
+    {t:"Chile’s government ordered the attack", why:"The place of a server doesn’t show who ordered the attack."},
+    {t:"Chilean citizens wrote the program", why:"You can’t tell from the place of a server who wrote the program."},
+    {t:"Chile was the target of the attack", why:"The report says where the attack came from, not who the target was."},
+    {t:"Computers in Chile were used", ok:true, why:"The attackers used these computers, but they could be anywhere in the world."}
    ]
   },
   {
@@ -3107,10 +3107,10 @@ ICA.addUnit({
    level:2,
    q:"Which headline about an open accusation is the fairest?",
    options:[
-    {t:"“B attacks ministry in shameless act of cyber war”", why:"It states the claim as a fact, and it judges."},
-    {t:"“Ministry says group linked to B was behind attack; B denies it”", ok:true, why:"It names the source of the claim and the answer."},
-    {t:"“Ministry blames others for its own weak passwords”", why:"It takes a side that the facts don’t show."},
-    {t:"“Attack on ministry: nobody will ever know the truth”", why:"Some cases do become clear with time."}
+    {t:"“B attacks ministry in shameless act of cyber war”", why:"This headline treats the claim as a fact, and it also judges B."},
+    {t:"“Ministry says group linked to B was behind attack; B denies it”", ok:true, why:"The headline says who made the claim, and it also gives B’s answer."},
+    {t:"“Ministry blames others for its own weak passwords”", why:"This headline takes a side, and the facts don’t support it."},
+    {t:"“Attack on ministry: nobody will ever know the truth”", why:"Some cases do become clear after a while."}
    ]
   },
   {
@@ -3119,10 +3119,10 @@ ICA.addUnit({
    level:3,
    q:"Two independent companies and one government name the same group. All three use only one shared source. How strong is this?",
    options:[
-    {t:"As strong as three separate investigations", why:"They would need separate evidence for that."},
-    {t:"Weaker than it looks, because it’s one source", ok:true, why:"Three voices that repeat one source are still one source."},
-    {t:"Worthless, because companies can’t be trusted", why:"They can be careful and useful. The weak point is the shared source."},
-    {t:"Fully proven, because three is more than two", why:"Counting voices doesn’t show how good the evidence is."}
+    {t:"As strong as three separate investigations", why:"For this, each of the three would need its own evidence."},
+    {t:"Weaker than it looks, because it’s one source", ok:true, why:"If three voices repeat the same source, you still have only one source."},
+    {t:"Worthless, because companies can’t be trusted", why:"Companies can do careful and useful work. The problem here is that all three use the same source."},
+    {t:"Fully proven, because three is more than two", why:"The number of voices doesn’t show how good the evidence is."}
    ]
   },
   {
@@ -3131,10 +3131,10 @@ ICA.addUnit({
    level:3,
    q:"Someone says, “A cyber treaty is useless, because nobody could check it.” Which fact would challenge this view most?",
    options:[
-    {t:"Many countries have signed a large number of other treaties", why:"Signing isn’t the same as working."},
-    {t:"Cyberattacks became more common in the last ten years", why:"This shows a need, not that a treaty would work."},
-    {t:"Some diplomats work on the topic for many years", why:"Their effort doesn’t show a result."},
-    {t:"A treaty in another field worked although checking was hard", ok:true, why:"It would show that imperfect checking doesn’t always make a treaty useless."}
+    {t:"Many countries have signed a large number of other treaties", why:"Countries can sign a treaty that doesn’t work later."},
+    {t:"Cyberattacks became more common in the last ten years", why:"More attacks show that something is needed, but not that a treaty would work."},
+    {t:"Some diplomats work on the topic for many years", why:"They may work hard for years, but that doesn’t show a result."},
+    {t:"A treaty in another field worked although checking was hard", ok:true, why:"This would show that a treaty can be useful even if nobody can check it perfectly."}
    ]
   },
   {
@@ -3143,10 +3143,10 @@ ICA.addUnit({
    level:1,
    q:"What does digital sovereignty mean in this lesson?",
    options:[
-    {t:"Making every program and device in your own country", why:"No country does this."},
-    {t:"Blocking all websites from other countries", why:"That would be about controlling what people see."},
-    {t:"Having real choices about the technology you depend on", ok:true, why:"It’s about who can switch it off, whose law applies, and whether you can leave."},
-    {t:"Giving every citizen a free computer", why:"That is about access, which is another topic."}
+    {t:"Making every program and device in your own country", why:"No country makes everything itself."},
+    {t:"Blocking all websites from other countries", why:"Blocking websites is about controlling what people can see."},
+    {t:"Having real choices about the technology you depend on", ok:true, why:"You ask who can switch the technology off, whose law applies, and whether you can leave."},
+    {t:"Giving every citizen a free computer", why:"A free computer gives people access to technology, but that’s another topic."}
    ]
   },
   {
@@ -3155,10 +3155,10 @@ ICA.addUnit({
    level:1,
    q:"What kind of system are India’s UPI and Brazil’s Pix?",
    options:[
-    {t:"Public systems for sending money quickly", ok:true, why:"Banks and apps connect to them, and people pay by phone."},
-    {t:"Private card companies with foreign owners", why:"Card companies compete with them."},
-    {t:"New coins that replace the national money", why:"People still pay in rupees and reais."},
-    {t:"Programs for writing letters in public offices", why:"Those are office programs, as in the German case."}
+    {t:"Public systems for sending money quickly", ok:true, why:"Banks and apps connect to these systems, and people pay by phone."},
+    {t:"Private card companies with foreign owners", why:"Card companies compete with UPI and Pix."},
+    {t:"New coins that replace the national money", why:"With these systems, people still pay in rupees and reais."},
+    {t:"Programs for writing letters in public offices", why:"These would be office programs, as in the German case."}
    ]
   },
   {
@@ -3167,10 +3167,10 @@ ICA.addUnit({
    level:2,
    q:"A museum’s online ticket system belongs to one company. Which step gives it a tested exit?",
    options:[
-    {t:"Asking the company to promise that it will never stop", why:"A promise helps little if the company closes or a law changes."},
-    {t:"Paying for ten years in advance to get a lower price", why:"This makes leaving harder."},
-    {t:"Writing the word “sovereign” on its website", why:"A word doesn’t move any data."},
-    {t:"Exporting the data and opening it in another system", ok:true, why:"Now the museum knows that it could leave."}
+    {t:"Asking the company to promise that it will never stop", why:"A promise doesn’t help much if the company closes or a law changes."},
+    {t:"Paying for ten years in advance to get a lower price", why:"With a contract for ten years, it’s harder for the museum to leave."},
+    {t:"Writing the word “sovereign” on its website", why:"The museum’s data stays where it is, whatever the website says."},
+    {t:"Exporting the data and opening it in another system", ok:true, why:"The museum has tried it, so it knows that it could leave."}
    ]
   },
   {
@@ -3179,10 +3179,10 @@ ICA.addUnit({
    level:2,
    q:"“If we require local suppliers, they will require theirs, and in the end everybody pays more.” What kind of argument is this?",
    options:[
-    {t:"A serious argument for buying-at-home rules", why:"It names a cost of such rules."},
-    {t:"A serious argument against buying-at-home rules", ok:true, why:"Critics fear a circle of protection."},
-    {t:"An insult to local suppliers", why:"It doesn’t say that they are bad."},
-    {t:"A fact that can be looked up in a table", why:"It’s a prediction about how others will react."}
+    {t:"A serious argument for buying-at-home rules", why:"The sentence warns about a cost of such rules, so it isn’t an argument for them."},
+    {t:"A serious argument against buying-at-home rules", ok:true, why:"Critics fear that countries will keep answering each other with new rules."},
+    {t:"An insult to local suppliers", why:"The sentence doesn’t say anything bad about local suppliers."},
+    {t:"A fact that can be looked up in a table", why:"The sentence predicts how others will react, and you can’t look that up."}
    ]
   },
   {
@@ -3191,10 +3191,10 @@ ICA.addUnit({
    level:3,
    q:"Office A stays with a large foreign supplier and tests its exit twice a year. Office B uses a local supplier and has never checked if its data can be moved. Which statement is best?",
    options:[
-    {t:"B has more control, because its supplier is nearby", why:"If B can’t leave, it is locked in, too."},
-    {t:"A may have more real control than B", ok:true, why:"Being able to leave can matter more than the supplier’s address."},
-    {t:"Both have the same control, because both use a supplier", why:"The tested exit makes a difference."},
-    {t:"Neither has any control, because both use computers", why:"Using technology doesn’t remove every choice."}
+    {t:"B has more control, because its supplier is nearby", why:"The supplier is near, but if B can’t leave, it’s locked in too."},
+    {t:"A may have more real control than B", ok:true, why:"Office A knows that it can leave. That can matter more than where the supplier is."},
+    {t:"Both have the same control, because both use a supplier", why:"Only Office A has tested its exit, and that makes a difference."},
+    {t:"Neither has any control, because both use computers", why:"You still have choices when you use technology."}
    ]
   },
   {
@@ -3203,10 +3203,10 @@ ICA.addUnit({
    level:3,
    q:"A report says, “Free office software saved the state 15 million euros.” Which question is the most useful?",
    options:[
-    {t:"“Is the software’s logo better than the old one?”", why:"The logo has no effect on cost."},
-    {t:"“Why didn’t the state save 16 million euros?”", why:"A slightly larger number isn’t the point."},
-    {t:"“Do the employees also use this software at home?”", why:"This says little about the state’s costs."},
-    {t:"“Does this include the costs of moving, training and help?”", ok:true, why:"License fees are only one part of the cost."}
+    {t:"“Is the software’s logo better than the old one?”", why:"A logo doesn’t change what the software costs."},
+    {t:"“Why didn’t the state save 16 million euros?”", why:"The question is whether the 15 million is right, not whether it could be a little more."},
+    {t:"“Do the employees also use this software at home?”", why:"What employees use at home says little about the state’s costs."},
+    {t:"“Does this include the costs of moving, training and help?”", ok:true, why:"The state no longer pays for licenses, but moving, training and help cost money too."}
    ]
   },
   {
@@ -3215,10 +3215,10 @@ ICA.addUnit({
    level:1,
    q:"What should you write first when you study a dispute?",
    options:[
-    {t:"Your opinion, so that you don’t forget it", why:"Then you may look only for facts that fit it."},
-    {t:"A list of the bad people in the story", why:"This decides the case before you know it."},
-    {t:"A timeline of who did what, and when", ok:true, why:"It gives you firm ground before you hear the stories."},
-    {t:"A headline that many people will share", why:"A headline comes last, if at all."}
+    {t:"Your opinion, so that you don’t forget it", why:"If you start with your opinion, you may look only for facts that fit it."},
+    {t:"A list of the bad people in the story", why:"With this list, you’d decide who is wrong before you know the case."},
+    {t:"A timeline of who did what, and when", ok:true, why:"With a timeline, you know the basic facts before you hear each side’s story."},
+    {t:"A headline that many people will share", why:"Write a headline at the end, if you need one at all."}
    ]
   },
   {
@@ -3227,10 +3227,10 @@ ICA.addUnit({
    level:1,
    q:"What does a “view with a condition” contain?",
    options:[
-    {t:"An opinion, and what would change it", ok:true, why:"It tells others how to answer you."},
-    {t:"An opinion that you repeat until others agree", why:"Repeating isn’t a reason."},
-    {t:"A rule that others must follow to talk to you", why:"The condition is about evidence, not about people."},
-    {t:"No opinion at all, because the case is open", why:"You may have one. You say what it rests on."}
+    {t:"An opinion, and what would change it", ok:true, why:"Other people then know what kind of evidence could change your mind."},
+    {t:"An opinion that you repeat until others agree", why:"You don’t give a reason when you repeat your opinion."},
+    {t:"A rule that others must follow to talk to you", why:"The condition is about evidence. It doesn’t tell other people how to behave."},
+    {t:"No opinion at all, because the case is open", why:"You may have an opinion while a case is open, if you say what it’s based on."}
    ]
   },
   {
@@ -3239,10 +3239,10 @@ ICA.addUnit({
    level:2,
    q:"“The company’s owner acted out of pure greed.” How should this appear in a neutral timeline?",
    options:[
-    {t:"As it is, because greed explains many disputes", why:"It’s a judgment about a motive."},
-    {t:"With the word “allegedly” before every noun", why:"This makes the text hard to read, and it’s still about a motive."},
-    {t:"In capital letters, because it is important", why:"Its size doesn’t make it neutral."},
-    {t:"Not at all, only what the owner did", ok:true, why:"Motives go to the claims, with the name of the person who says so."}
+    {t:"As it is, because greed explains many disputes", why:"The word “greed” judges the owner’s motive."},
+    {t:"With the word “allegedly” before every noun", why:"The text would be hard to read, and it would still be about a motive."},
+    {t:"In capital letters, because it is important", why:"Capital letters don’t make a sentence neutral."},
+    {t:"Not at all, only what the owner did", ok:true, why:"A motive belongs in the list of claims, together with the name of the person who says it."}
    ]
   },
   {
@@ -3251,10 +3251,10 @@ ICA.addUnit({
    level:2,
    q:"A court orders an investigation into a company. What does this show?",
    options:[
-    {t:"The company’s director is guilty", why:"No decision about guilt has been made."},
-    {t:"There was enough doubt to look closer", ok:true, why:"The result comes later, from the investigators and the court."},
-    {t:"The government told the court what to do", why:"An order to investigate doesn’t show this."},
-    {t:"The company will have to close", why:"Many companies continue during an investigation."}
+    {t:"The company’s director is guilty", why:"The court hasn’t decided whether anyone is guilty."},
+    {t:"There was enough doubt to look closer", ok:true, why:"The court had enough doubt to order a closer look. The result comes later, from the investigators and the court."},
+    {t:"The government told the court what to do", why:"The order doesn’t show that the government was involved."},
+    {t:"The company will have to close", why:"Many companies keep working during an investigation."}
    ]
   },
   {
@@ -3263,10 +3263,10 @@ ICA.addUnit({
    level:3,
    q:"In a dispute, side A says, “Property must be protected.” Side B says, “Vital supplies must be protected.” You agree with both. What is the real question for you?",
    options:[
-    {t:"Which side has the better speakers and nicer photos", why:"Style isn’t a reason."},
-    {t:"Which one matters more in this case, and why", ok:true, why:"When two good values collide, you have to weigh them."},
-    {t:"How to prove that one of the values is false", why:"Values aren’t true or false like a date."},
-    {t:"How to avoid both and talk about something else", why:"This leaves the question open."}
+    {t:"Which side has the better speakers and nicer photos", why:"Good speakers and nice photos don’t give you a reason."},
+    {t:"Which one matters more in this case, and why", ok:true, why:"Both values are good, but here you can’t fully have both, so you have to weigh them."},
+    {t:"How to prove that one of the values is false", why:"You can check whether a date is true or false, but not a value."},
+    {t:"How to avoid both and talk about something else", why:"If you avoid both, the question stays open."}
    ]
   },
   {
@@ -3276,9 +3276,9 @@ ICA.addUnit({
    q:"You’ve read ten articles about a dispute. All ten are from the two countries that are arguing. What is the best next step?",
    options:[
     {t:"Read ten more articles from the same two countries", why:"You may only hear the same two stories again."},
-    {t:"Choose the country that published more articles", why:"The number of articles isn’t evidence."},
-    {t:"Stop, because ten articles are always enough", why:"The number matters less than who is speaking."},
-    {t:"Look for people who are affected elsewhere", ok:true, why:"Workers, customers or a third country may show what both sides leave out."}
+    {t:"Choose the country that published more articles", why:"A country can publish many articles without having better evidence."},
+    {t:"Stop, because ten articles are always enough", why:"Ten articles can still leave something out. Look at who is speaking in them."},
+    {t:"Look for people who are affected elsewhere", ok:true, why:"Workers, customers or people in a third country may tell you what both sides leave out."}
    ]
   }
  ],

@@ -81,35 +81,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l1-x9", after:1, type:"number", q:"An imaginary town has 2,000 residents. 1,500 were born in the town, and 500 were born somewhere else. Of those 500 newcomers, 320 were born in the same county. What percentage of the newcomers came from the same county?", answer:64, tol:0, unit:"%", why:"Divide the newcomers from the same county by **all newcomers**, not by all residents: 320 ÷ 500 × 100 = **64%**. Most newcomers came from nearby, as Ravenstein would expect.", wrongs:[
-      {v:16, tol:0, why:"16% is 320 ÷ 2,000: you divided by all residents. The question asks about newcomers only, so divide by 500."},
-      {v:25, tol:0, why:"25% is 500 ÷ 2,000, the share of residents who are newcomers. The question asks what share of those newcomers came from the same county."},
+      {v:16, tol:0, why:"You divided by all 2,000 residents: 320 ÷ 2,000 is 16%. The question asks about newcomers only, so divide by 500."},
+      {v:25, tol:0, why:"You worked out 500 ÷ 2,000. So 25% is the share of residents who are newcomers. The question asks what share of those newcomers came from the same county."},
       {v:36, tol:0, why:"36% is the share of newcomers who came from **farther away** (180 ÷ 500). The question asks about the same county: 320 ÷ 500."}
     ], hint2:"Newcomers from the same county ÷ all newcomers × 100."},
     {id:"e4u20-l1-x10", after:1, type:"mcq", q:"Ravenstein compared where people were born with where they lived on census night. What could this method **not** show him?", options:[
-      {t:"How many stops a person made between birthplace and home", ok:true, why:"Right. The census records only two places: where someone started and where they are now. Steps in between, and moves away and back, don’t appear."},
-      {t:"Whether a person had moved at some time in their life", why:"It can show that: if the two places differ, the person moved."},
-      {t:"How far apart a person’s birthplace and home were", why:"It can show that: he measured the distance between the two places."},
-      {t:"Which towns drew many newcomers", why:"It can show that: count the residents of each town who were born elsewhere."}
+      {t:"How many stops a person made between birthplace and home", ok:true, why:"The census records only two places: where someone was born and where they live now. Any steps in between don’t appear, and neither do moves away and back."},
+      {t:"Whether a person had moved at some time in their life", why:"The method can show that. If the birthplace and the home are different, the person must have moved."},
+      {t:"How far apart a person’s birthplace and home were", why:"Ravenstein could see that, because he measured the distance between the two places."},
+      {t:"Which towns drew many newcomers", why:"The method can show that. You count the residents of each town who were born somewhere else."}
     ]},
     {id:"e4u20-l1-x1", after:2, type:"mcq", q:"Suppose a study of one province finds that most people who left its villages moved to the nearest market towns. Most of the few who traveled far went to the capital. Which of Ravenstein’s patterns does this fit best?", options:[
-      {t:"Most moves are short; long moves go to big centers.", ok:true, why:"Right. Most migrants move short distances, and the long-distance movers go to the biggest center of trade and industry: two of Ravenstein’s best-known patterns."},
-      {t:"Every stream produces a counter-stream.", why:"The study describes only flows out of the villages. Nothing here shows people moving back the other way."},
-      {t:"Women move more than men, especially over short distances.", why:"The study says nothing about who moved by sex, so it can’t show a gender pattern."},
-      {t:"Town people move more than country people.", why:"That reverses Ravenstein’s pattern (he found that rural people were more likely to move). Also, the study only looks at people who leave villages."}
+      {t:"Most moves are short; long moves go to big centers.", ok:true, why:"Most people in the study moved a short distance, and the few who went far chose the capital. Ravenstein also found that long-distance movers go to the biggest centers of trade and industry. These are two of his best-known patterns."},
+      {t:"Every stream produces a counter-stream.", why:"The study describes only people leaving the villages. It doesn’t mention anyone moving back the other way."},
+      {t:"Women move more than men, especially over short distances.", why:"The study doesn’t say how many of the movers were women or men, so it can’t show a gender pattern."},
+      {t:"Town people move more than country people.", why:"Ravenstein found the reverse: rural people were more likely to move. Also, the study only looks at people who leave villages, so it can’t compare them with town people."}
     ]},
     {id:"e4u20-l1-x3", after:2, type:"match", q:"Match each of Ravenstein’s patterns to the Riverbend example that shows it.", pairs:[
-      ["Step migration","Sami works at the mill in the market town, then moves on to the capital","He moves in stages, village to town to city."],
-      ["Counter-stream","Retired factory workers move back from the city to Riverbend","A smaller flow in the opposite direction to the main stream."],
-      ["Most migrants move short distances","Most people who leave Riverbend go no farther than the market town","Short moves outnumber long ones."],
-      ["Migration grows with transport","A new paved road and bus service make trips to town easier, and more people go","Better transport lowers the cost of moving, so more people move."],
-      ["Long-distance migrants head for big centers","The few who go abroad go to two or three very large cities","Those who travel far go to major centers of work and trade."]
+      ["Step migration","Sami works at the mill in the market town, then moves on to the capital","Sami moves in stages, from village to town to city."],
+      ["Counter-stream","Retired factory workers move back from the city to Riverbend","The retired workers are a smaller flow, and they move in the opposite direction to the main stream."],
+      ["Most migrants move short distances","Most people who leave Riverbend go no farther than the market town","In Riverbend, short moves outnumber long ones."],
+      ["Migration grows with transport","A new paved road and bus service make trips to town easier, and more people go","Better transport makes moving cheaper and easier, so more people move."],
+      ["Long-distance migrants head for big centers","The few who go abroad go to two or three very large cities","The few people who travel far choose major centers of work and trade."]
     ]},
     {id:"e4u20-l1-x11", after:3, type:"sort", q:"How well does each of Ravenstein’s patterns fit migration today, according to this lesson?", buckets:["Still fits well","Fits less well or varies"], items:[
-      {t:"Most migrants move short distances.", b:0, why:"Far more people move within their own country than across borders."},
-      {t:"Every main stream has a counter-stream.", b:0, why:"Return migration and moves back to smaller places are common in most countries."},
-      {t:"Women move more over short distances; men more often go abroad.", b:1, why:"This varies a lot by region and route. In some places women are the main long-distance migrants."},
-      {t:"The economic motive comes first.", b:1, why:"Work matters a great deal, but family, study and safety are also major reasons."},
-      {t:"People move in clear steps, village to town to city.", b:1, why:"This is harder to test: Ravenstein partly described a ripple across a population, not individuals moving in stages."}
+      {t:"Most migrants move short distances.", b:0, why:"This pattern still holds: far more people move within their own country than across borders."},
+      {t:"Every main stream has a counter-stream.", b:0, why:"In most countries, it’s common for migrants to return or for people to move back to smaller places."},
+      {t:"Women move more over short distances; men more often go abroad.", b:1, why:"The pattern varies a lot by region and route. In some places, women are the main long-distance migrants."},
+      {t:"The economic motive comes first.", b:1, why:"Work matters a great deal, but many people also move for family, study or safety."},
+      {t:"People move in clear steps, village to town to city.", b:1, why:"Clear steps are harder to test. Ravenstein was partly describing a ripple across a whole population, not individual people moving in stages."}
     ]},
    ],
    apply:{
@@ -213,45 +213,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l1-x2", after:0, type:"sort", q:"Sort each part of Riverbend’s story into the right part of Lee’s model.", buckets:["Factor at the origin","Factor at the destination","Intervening obstacle","Personal factor"], items:[
-      {t:"Riverbend’s harvests have failed three years running.", b:0, why:"A condition in the place where people live now: a minus at the origin."},
-      {t:"Riverbend has a good primary school.", b:0, why:"Also a factor at the origin, but a plus: something that holds people in place. Lee’s model includes these."},
-      {t:"A garment factory in the capital is hiring.", b:1, why:"An attraction at the place someone might go: a plus at the destination."},
-      {t:"Rents in the capital are very high.", b:1, why:"A minus at the destination. Destinations have drawbacks as well as attractions."},
-      {t:"Sami can’t afford the bus fare and a month’s rent in advance.", b:2, why:"The cost of getting there and getting started stands between the two places: an intervening obstacle."},
-      {t:"A neighboring country’s work visa takes months to get.", b:2, why:"Border rules and paperwork are classic intervening obstacles."},
-      {t:"Sami is 22, unmarried and enjoys new experiences.", b:3, why:"Age, family situation and personality belong to the person, not the place."},
-      {t:"Nadia is 68 and has never wanted to live in a city.", b:3, why:"Her age and preferences are personal factors: they shape how she weighs the same conditions differently from Sami."}
+      {t:"Riverbend’s harvests have failed three years running.", b:0, why:"The failed harvests are a problem in the place where people live now, so they’re a minus at the origin."},
+      {t:"Riverbend has a good primary school.", b:0, why:"The school is in Riverbend, so it’s also a factor at the origin. But it’s a plus, because it gives people a reason to stay. Lee’s model includes pluses like this."},
+      {t:"A garment factory in the capital is hiring.", b:1, why:"The jobs attract people to a place where they might go, so they’re a plus at the destination."},
+      {t:"Rents in the capital are very high.", b:1, why:"High rents are a minus at the destination. Destinations have drawbacks as well as attractions."},
+      {t:"Sami can’t afford the bus fare and a month’s rent in advance.", b:2, why:"The cost of the trip and of getting started stands between Sami and the city, so it’s an intervening obstacle."},
+      {t:"A neighboring country’s work visa takes months to get.", b:2, why:"Border rules and paperwork stand between the two countries. They’re classic intervening obstacles."},
+      {t:"Sami is 22, unmarried and enjoys new experiences.", b:3, why:"Sami’s age, family situation and personality belong to him, not to a place."},
+      {t:"Nadia is 68 and has never wanted to live in a city.", b:3, why:"Nadia’s age and preferences are personal factors. Because of them, she weighs the same conditions differently from Sami."}
     ]},
     {id:"e4u20-l1-x4", after:0, type:"mcq", q:"Which of these is an **intervening obstacle** in Lee’s model?", options:[
-      {t:"A passport fee and a long wait for a visa", ok:true, why:"Right. Costs and rules that stand between origin and destination are intervening obstacles."},
-      {t:"Low wages in the home village", why:"That is a factor at the origin (a minus), not something between the two places."},
-      {t:"Being 22 and unmarried", why:"That is a personal factor: it belongs to the person."},
-      {t:"A factory in the city that is hiring", why:"That is a factor at the destination (a plus)."}
+      {t:"A passport fee and a long wait for a visa", ok:true, why:"The fee and the wait stand between the origin and the destination, so they’re intervening obstacles."},
+      {t:"Low wages in the home village", why:"Low wages in the village are a factor at the origin (a minus). They don’t stand between the two places."},
+      {t:"Being 22 and unmarried", why:"Being 22 and unmarried is a personal factor, because it describes the person."},
+      {t:"A factory in the city that is hiring", why:"The factory’s jobs are a factor at the destination (a plus)."}
     ]},
     {id:"e4u20-l1-x5", after:1, type:"mcq", q:"A rich country starts recruiting nurses abroad with signed job offers. According to Lee’s idea of selection, the nurses who go will probably be…", options:[
-      {t:"more educated and skilled than the average person in their home country", ok:true, why:"Right. People responding to strong attractions at the destination tend to be positively selected, and these jobs require a nursing qualification."},
-      {t:"a random sample of the home population", why:"Lee’s point is that migrants are almost never a random sample; selection depends on why and how people move."},
-      {t:"less educated than average, because only people with no options leave", why:"Lee expected negative or weak selection when people react mainly to minuses at home, such as war. A recruitment scheme with job offers for qualified nurses selects the other way."},
-      {t:"mostly people over 65", why:"Recruitment targets working-age people, and Lee noted people move most at life transitions such as starting work."}
+      {t:"more educated and skilled than the average person in their home country", ok:true, why:"Lee expected people who respond to strong attractions at the destination to be positively selected. These jobs also require a nursing qualification."},
+      {t:"a random sample of the home population", why:"Lee said that migrants are almost never a random sample. Who goes depends on why and how people move."},
+      {t:"less educated than average, because only people with no options leave", why:"Lee expected negative or weak selection when people react mainly to minuses at home, such as war. Here, job offers for qualified nurses attract people, so the selection goes the other way."},
+      {t:"mostly people over 65", why:"Recruiters look for people of working age. Lee also noted that people move most at life transitions, such as starting work."}
     ]},
     {id:"e4u20-l1-x7", after:2, type:"mcq", q:"Omar is among the poorest people in Riverbend. Conditions at home are hard and he would like to leave, but he hasn’t. Which critique of push–pull thinking does his situation show?", options:[
-      {t:"Strong push conditions don’t mean someone can afford to move.", ok:true, why:"Right. Migration needs resources such as money, contacts and documents. Push–pull predicts the worst-off should move most, but moving has costs that the poorest often can’t meet."},
-      {t:"Ravenstein’s step migration only applies to people moving to cities.", why:"Step migration is about moving in stages; it isn’t the issue in Omar’s case."},
-      {t:"Lee’s model ignores destinations.", why:"Lee’s model includes destination factors explicitly. The gap Omar shows is about resources to move."},
-      {t:"Personal factors never matter.", why:"Lee’s model says personal factors do matter. The critique here is about the cost of moving."}
+      {t:"Strong push conditions don’t mean someone can afford to move.", ok:true, why:"To migrate, people need resources such as money, contacts and documents. Push–pull thinking predicts that the worst-off should move most, but the poorest often can’t pay the costs."},
+      {t:"Ravenstein’s step migration only applies to people moving to cities.", why:"Step migration means moving in stages. Omar hasn’t moved at all, so his situation says nothing about it."},
+      {t:"Lee’s model ignores destinations.", why:"Lee’s model does include factors at the destination. Omar’s problem is that he doesn’t have the resources to move."},
+      {t:"Personal factors never matter.", why:"Lee’s model says that personal factors do matter. Omar’s situation is about the cost of moving."}
     ]},
     {id:"e4u20-l1-x6", after:3, type:"spot", q:"A student wrote this summary. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Push–pull thinking explains every migration completely.", flag:true, why:"Misleading. Critics argue push–pull lists factors without explaining how they combine or why many people stay."},
+      {t:"Push–pull thinking explains every migration completely.", flag:true, why:"This claim goes much too far. Critics say that push–pull lists factors without explaining how they combine or why many people stay."},
       " ",
-      {t:"Lee’s 1966 model adds intervening obstacles, such as distance and borders,", flag:false, why:"Accurate. Obstacles between origin and destination are one of Lee’s four sets of factors."},
+      {t:"Lee’s 1966 model adds intervening obstacles, such as distance and borders,", flag:false, why:"Lee did add these obstacles. They stand between origin and destination, and they’re one of his four sets of factors."},
       " ",
-      {t:"and personal factors, such as age and family situation.", flag:false, why:"Accurate. These are Lee’s fourth set of factors."},
+      {t:"and personal factors, such as age and family situation.", flag:false, why:"Personal factors like these are in Lee’s model. They’re his fourth set of factors."},
       " Because hardship pushes people out, ",
-      {t:"the poorest people in any country always migrate the most.", flag:true, why:"Inaccurate. Moving costs money, contacts and documents, so the very poorest often can’t move far."},
+      {t:"the poorest people in any country always migrate the most.", flag:true, why:"The claim is wrong. Moving takes money, contacts and documents, so the very poorest often can’t move far."},
       " ",
-      {t:"Places of origin only push; nothing holds people back home.", flag:true, why:"Inaccurate. Lee marks pluses at the origin too: land, family and community hold people in place."},
+      {t:"Places of origin only push; nothing holds people back home.", flag:true, why:"The claim is wrong, because Lee marks pluses at the origin too. Land, family and community hold people in place."},
       " ",
-      {t:"Ravenstein’s “laws” were generalizations from 19th-century census data.", flag:false, why:"Accurate. He compared birthplaces and residences in the 1881 census of the United Kingdom, and later data from other countries."}
+      {t:"Ravenstein’s “laws” were generalizations from 19th-century census data.", flag:false, why:"The sentence is accurate. Ravenstein compared birthplaces and residences in the 1881 census of the United Kingdom, and later used data from other countries."}
     ]},
     {id:"e4u20-l1-x8", after:4, type:"explain", q:"If hardship simply pushed people out, the poorest people would migrate the most. Explain why this usually isn’t the case, and what it suggests about push–pull models.", size:"3–5 sentences", model:"Moving costs money, contacts and documents: the journey, fees, a passport and perhaps a visa. The poorest households often can’t afford these, so they are rarely the ones who move furthest. Lee’s model does include intervening obstacles and personal factors. But critics say push–pull thinking is a list, not an explanation. It names factors without saying which matter most or how they combine. It also leaves out the states and employers that recruit or block migrants. It can make migrants sound like billiard balls, not people who plan and bargain with their families.", points:["Explains that moving costs money, contacts and documents", "Concludes that the poorest often can’t move far", "Gives the critique that push–pull is a list, not an explanation", "Mentions another critique, such as missing structures or migrants’ agency"]},
    ],
@@ -325,34 +325,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l2-x1", after:0, type:"mcq", q:"Neoclassical theory predicts that if many workers leave a low-wage region for a high-wage one, wages will…", options:[
-      {t:"tend to rise in the origin and grow more slowly in the destination", ok:true, why:"Right. This narrows the gap. Fewer workers at the origin push wages up; more workers at the destination slow wage growth. In theory, migration stops when the gap is no bigger than the cost of moving."},
-      {t:"fall in the origin and rise in the destination, widening the gap further", why:"That is the opposite of the theory’s prediction. Losing workers makes labor scarcer at the origin, which pushes wages up."},
-      {t:"stay the same everywhere, because migration doesn’t affect wages", why:"In neoclassical theory, migration changes the supply of workers, and supply affects wages."},
-      {t:"rise everywhere by the same amount", why:"The theory predicts a narrowing gap, not equal rises everywhere."}
+      {t:"tend to rise in the origin and grow more slowly in the destination", ok:true, why:"With fewer workers at the origin, wages there go up. With more workers at the destination, wages grow more slowly, so the gap narrows. In theory, migration stops when the gap is no bigger than the cost of moving."},
+      {t:"fall in the origin and rise in the destination, widening the gap further", why:"The theory predicts the opposite. When workers leave, labor becomes scarcer at the origin, and that pushes wages up."},
+      {t:"stay the same everywhere, because migration doesn’t affect wages", why:"In neoclassical theory, migration does affect wages, because it changes the supply of workers."},
+      {t:"rise everywhere by the same amount", why:"The theory predicts that the gap gets narrower. If wages rose equally everywhere, it wouldn’t."}
     ]},
     {id:"e4u20-l2-x10", after:1, type:"mcq", q:"According to the human-capital view, why are young adults more likely to move than people near retirement, even when both face the same wage gap?", options:[
-      {t:"They have more working years ahead to earn back the cost of moving.", ok:true, why:"Right. Sjaastad treated migration as an investment. The cost is paid once, and the gains arrive every year, so a longer working life makes the investment pay off better."},
-      {t:"The wage gap is always bigger for young people.", why:"The question says both face the same gap. The difference is how long each can earn the extra pay."},
-      {t:"Older people are not allowed to move.", why:"Nothing stops older people moving. They have fewer working years in which to earn back the cost."},
+      {t:"They have more working years ahead to earn back the cost of moving.", ok:true, why:"Sjaastad treated migration as an investment. You pay the cost once, and the gains arrive every year. With a longer working life ahead, the investment pays off better."},
+      {t:"The wage gap is always bigger for young people.", why:"The question says that both face the same gap. What differs is how many years each of them can earn the extra pay."},
+      {t:"Older people are not allowed to move.", why:"Older people are allowed to move. But they have fewer working years left to earn back the cost."},
       {t:"Young adults never care about family ties.", why:"Young adults care about family too. The human-capital view explains the age pattern through costs and years of returns."}
     ]},
     {id:"e4u20-l2-x2", after:2, type:"number", q:"In the simple Harris–Todaro model, a farm worker earns 100 a month. City jobs pay 250 a month, but only half of newcomers (0.5) find one. What is the **expected** monthly income in the city?", answer:125, tol:0, unit:"a month", why:"Expected income = city wage × chance of getting a job = 250 × 0.5 = **125**. That is more than the 100 earned on the farm, so the model predicts a move, even though half of newcomers won’t find a job.", wrongs:[
-      {v:250, tol:0, why:"250 is the wage on offer. The model multiplies it by the chance of actually getting the job (0.5)."},
-      {v:150, tol:0, why:"150 is the gap between the city wage and the farm wage (250 − 100). The question asks for expected city income: 250 × 0.5."},
-      {v:25, tol:0, why:"25 is the expected **gain** over the farm (125 − 100). The question asks for the expected city income itself, 125."},
-      {v:50, tol:0, why:"This looks like 100 × 0.5, applying the chance to the farm wage. The chance of finding a job applies to the city wage: 250 × 0.5."}
+      {v:250, tol:0, why:"250 is the wage that city jobs pay. In the model, you multiply it by the chance of getting a job (0.5)."},
+      {v:150, tol:0, why:"You found the gap between the city wage and the farm wage (250 − 100 = 150). The question asks for the expected city income: 250 × 0.5."},
+      {v:25, tol:0, why:"You went one step too far. 25 is the expected **gain** over the farm (125 − 100), but the question asks for the expected city income itself, 125."},
+      {v:50, tol:0, why:"You may have worked out 100 × 0.5, which uses the farm wage. The chance of finding a job applies to the city wage: 250 × 0.5."}
     ], hint2:"Multiply the city wage by the chance of getting a job."},
     {id:"e4u20-l2-x9", after:2, type:"number", q:"A farm worker earns 90 a month. City jobs pay 300 a month. In the simple Harris–Todaro model, what is the **break-even chance** of finding a city job, as a percentage? (At this chance, expected city income equals the farm wage.)", answer:30, tol:0, unit:"%", why:"Break-even chance = farm wage ÷ city wage = 90 ÷ 300 = 0.3, or **30%**. Check: 300 × 0.3 = 90, the same as the farm wage. Above 30%, the model predicts a move.", wrongs:[
       {v:300, tol:0, why:"300 is the city wage. Divide the farm wage by it: 90 ÷ 300."},
-      {v:27, tol:0, why:"27 is 300 × 0.09, or 90 × 0.3: a multiplication instead of a division. The break-even chance is 90 ÷ 300 = 0.3, or 30%."},
-      {v:333, tol:1, why:"About 333 is 300 ÷ 90 × 100: the division is upside down. Divide the farm wage by the city wage."},
+      {v:27, tol:0, why:"You multiplied where you needed to divide: 300 × 0.09 and 90 × 0.3 are both 27. The break-even chance is 90 ÷ 300 = 0.3, or 30%."},
+      {v:333, tol:1, why:"You divided the wrong way around: 300 ÷ 90 × 100 is about 333. Divide the farm wage by the city wage."},
       {v:70, tol:0, why:"70% is the chance of **not** finding a job at the break-even point. The break-even chance itself is 90 ÷ 300 = 30%."}
     ], hint2:"Farm wage ÷ city wage, then × 100."},
     {id:"e4u20-l2-x11", after:3, type:"sort", q:"Does the evidence in this lesson **support** each prediction of the simple wage-gap view, or **not**?", buckets:["Supported","Not well supported"], items:[
-      {t:"Wage and income gaps predict a lot of migration.", b:0, why:"The lesson says wage gaps do predict a lot, and the model remains a useful baseline."},
-      {t:"Young adults move more than older people.", b:0, why:"This fits the human-capital view: young people have more years to earn back the cost."},
-      {t:"People keep moving to cities with high unemployment when expected income is higher.", b:0, why:"Harris and Todaro built their model to explain exactly this."},
-      {t:"The poorest countries send the most migrants.", b:1, why:"They usually don’t: moving costs money, contacts and documents."},
+      {t:"Wage and income gaps predict a lot of migration.", b:0, why:"The lesson says that wage gaps do predict a lot of migration. The model is still a useful baseline."},
+      {t:"Young adults move more than older people.", b:0, why:"This fits the human-capital view: young people have more years ahead to earn back the cost of moving."},
+      {t:"People keep moving to cities with high unemployment when expected income is higher.", b:0, why:"Harris and Todaro saw this happening and built their model to explain it."},
+      {t:"The poorest countries send the most migrants.", b:1, why:"The poorest countries usually don’t send the most migrants, because moving takes money, contacts and documents."},
       {t:"Migration stops once wage gaps shrink.", b:1, why:"Migration often continues after wage gaps shrink. Later lessons show why."}
     ]},
    ],
@@ -428,27 +428,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l7-x2", after:1, type:"number", q:"A family farm earns 600 in a bad year. A son working in the city sends home 900 a year. What percentage of the family’s income in the bad year comes from the son?", answer:60, tol:0, unit:"%", why:"Total income = 600 + 900 = 1,500. Share from the son = 900 ÷ 1,500 × 100 = **60%**.", wrongs:[
-      {v:150, tol:0, why:"150 is 900 ÷ 600 × 100: you compared the son’s money with the farm income only. Divide by the family’s **total** income, 1,500."},
+      {v:150, tol:0, why:"You compared the son’s money with the farm income only (900 ÷ 600 × 100 = 150). Divide by the family’s **total** income, 1,500."},
       {v:40, tol:0, why:"40% is the farm’s share (600 ÷ 1,500). The question asks for the son’s share."},
-      {v:67, tol:1, why:"About 67% is 600 ÷ 900 × 100. Divide the son’s money by the total: 900 ÷ 1,500."}
+      {v:67, tol:1, why:"You divided the farm income by the son’s money (600 ÷ 900 × 100 is about 67). Divide the son’s money by the total: 900 ÷ 1,500."}
     ], hint2:"Son’s money ÷ (farm income + son’s money) × 100."},
     {id:"e4u20-l7-x1", after:2, type:"sort", q:"Is each family’s reason for sending a migrant mainly about **absolute** poverty or about **relative** deprivation?", buckets:["Absolute poverty","Relative deprivation"], items:[
-      {t:"The family can’t afford enough food this year.", b:0, why:"Not having enough to live on is absolute poverty, whatever the neighbors have."},
-      {t:"The children have had to leave school because there is no money for fees.", b:0, why:"A lack of money for basic needs: absolute poverty."},
-      {t:"Their income hasn’t changed, but most families on the street now have new brick houses.", b:1, why:"The change is in the comparison, not in their own income: relative deprivation."},
+      {t:"The family can’t afford enough food this year.", b:0, why:"This family doesn’t have enough to live on. That’s absolute poverty, whatever the neighbors have."},
+      {t:"The children have had to leave school because there is no money for fees.", b:0, why:"The family has no money for a basic need, and that’s absolute poverty."},
+      {t:"Their income hasn’t changed, but most families on the street now have new brick houses.", b:1, why:"Their own income is the same as before. They only seem poorer when they compare themselves with their neighbors, so this is relative deprivation."},
       {t:"They feel left behind since neighbors with migrants bought motorbikes.", b:1, why:"Feeling poorer than others in the same community is relative deprivation."}
     ]},
     {id:"e4u20-l2-x4", after:3, type:"mcq", q:"In Riverbend, the government introduces cheap, reliable crop insurance and a rural bank that lends to small farmers. What would **NELM** predict?", options:[
-      {t:"Some households would feel less need to send a migrant.", ok:true, why:"Right. The insurance and credit do part of the job migration did. NELM sees migration partly as a way around missing insurance and credit markets. Fill those gaps and one reason to migrate weakens."},
-      {t:"Migration would rise sharply, because insured farmers can afford to leave their land.", why:"NELM’s logic runs the other way: if risk is already covered, the household needs a migrant less. (Other effects are possible, but this isn’t NELM’s main prediction.)"},
-      {t:"Nothing would change, because NELM only looks at wage gaps.", why:"Wage gaps are the neoclassical focus. NELM looks at household risk and missing markets, which this policy changes directly."},
-      {t:"Employers abroad would stop recruiting.", why:"Recruitment is about demand at the destination (Lesson 5). The policy changes conditions in Riverbend, not abroad."}
+      {t:"Some households would feel less need to send a migrant.", ok:true, why:"Insurance and credit give families some of the protection that a migrant gave them. NELM sees migration partly as a way around missing insurance and credit markets. When a village has both, one reason to migrate gets weaker."},
+      {t:"Migration would rise sharply, because insured farmers can afford to leave their land.", why:"NELM predicts the opposite: if the risk is already covered, the household needs a migrant less. (Other effects are possible, but this isn’t NELM’s main prediction.)"},
+      {t:"Nothing would change, because NELM only looks at wage gaps.", why:"It’s neoclassical theory that focuses on wage gaps. NELM looks at household risk and missing markets, and this policy changes both."},
+      {t:"Employers abroad would stop recruiting.", why:"Recruitment depends on demand at the destination (Lesson 5). The policy changes conditions in Riverbend, not abroad."}
     ]},
     {id:"e4u20-l7-x3", after:3, type:"mcq", q:"Which criticism of NELM did researchers who study gender raise?", options:[
-      {t:"It pictures households as united teams, though members have unequal power.", ok:true, why:"Right. Members may also disagree. Who decides that a daughter goes abroad, and who spends her money, are questions of power inside the family."},
-      {t:"It ignores families completely and looks only at single workers deciding alone.", why:"The opposite: NELM puts the household at the center."},
-      {t:"It says remittances don’t matter.", why:"Remittances are central to NELM."},
-      {t:"It only studies rich cities.", why:"NELM has mostly been applied to rural areas of lower-income countries."}
+      {t:"It pictures households as united teams, though members have unequal power.", ok:true, why:"People in the same household may disagree. Who decides that a daughter goes abroad, and who spends her money? The answers depend on who has power in the family."},
+      {t:"It ignores families completely and looks only at single workers deciding alone.", why:"NELM does the opposite and puts the household at the center."},
+      {t:"It says remittances don’t matter.", why:"Remittances matter a lot in NELM. They’re one of its central ideas."},
+      {t:"It only studies rich cities.", why:"NELM has mostly been used to study rural areas of lower-income countries."}
     ]},
     {id:"e4u20-l2-x8", after:3, type:"explain", q:"After two bad harvests, the Tran family pays for their eldest daughter to take a job abroad, though they are not the poorest family in their village. Explain this using the new economics of labor migration (NELM), and say how NELM differs from the neoclassical view.", size:"4–5 sentences", model:"Neoclassical theory sees migration as an individual’s investment: a person moves when expected income elsewhere, minus the costs, beats income at home. NELM, from Stark and Bloom (1985), says the household decides, and it aims to spread risk as well as raise income. With no crop insurance or bank loans, the family places one member in work whose pay doesn’t depend on the harvest, and her remittances act like insurance. NELM also points to relative deprivation: a family may send a migrant because it feels poorer than neighbors who receive money from abroad. Critics add that households aren’t always united teams.", points:["Describes the neoclassical view as an individual weighing expected income", "Explains that in NELM the household decides to spread risk", "Explains how remittances act like insurance or credit", "Uses relative deprivation to explain why a family that isn’t the poorest sends a migrant"]},
    ],
@@ -536,46 +536,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l8-x1", after:1, type:"mcq", q:"Why, according to Piore, may some migrants accept low-status jobs that local workers avoid?", options:[
-      {t:"They plan to earn and save for life back home, so they measure status by their home community.", ok:true, why:"Right. Piore’s “birds of passage” see their stay as temporary. A low-status job abroad can still raise their standing at home."},
-      {t:"Migrants don’t care about status at all.", why:"Piore said they care about status, but measure it by their home community, not the host society."},
-      {t:"The jobs are secure and well paid.", why:"Secondary-sector jobs are insecure and low paid. That is why local workers avoid them."},
-      {t:"The law requires migrants to take these jobs.", why:"Some visa schemes are tied to certain jobs, but Piore’s argument is about status and plans, not a law."}
+      {t:"They plan to earn and save for life back home, so they measure status by their home community.", ok:true, why:"Piore’s “birds of passage” see their stay as temporary. A low-status job abroad can still raise their standing at home."},
+      {t:"Migrants don’t care about status at all.", why:"Piore said that migrants do care about status, but they measure it by their home community, not by the host society."},
+      {t:"The jobs are secure and well paid.", why:"These jobs are in the secondary sector, so they’re insecure and poorly paid. That’s why local workers avoid them."},
+      {t:"The law requires migrants to take these jobs.", why:"Some visas are tied to certain jobs, but Piore’s argument is about status and plans, not about a law."}
     ]},
     {id:"e4u20-l2-x7", after:2, type:"mcq", q:"Which is a fair criticism of **historical-structural** (world-systems) theories of migration?", options:[
-      {t:"They can make migrants look like pawns of global forces.", ok:true, why:"Right. They also struggle to explain why most people in poorer regions never move. Critics say these theories are strong on structures but weak on individual choice and on variation between people and places."},
-      {t:"They ignore colonial history.", why:"The opposite: colonial history is central to them."},
-      {t:"They assume every migrant is a rational individual maximizing income.", why:"That assumption belongs to neoclassical theory, not historical-structural views."},
-      {t:"They only study households in rural villages.", why:"That focus is closer to NELM. Historical-structural theories look at the whole world economy."}
+      {t:"They can make migrants look like pawns of global forces.", ok:true, why:"These theories also struggle to explain why most people in poorer regions never move. Critics say they’re strong on structures but weak on individual choice and on differences between people and places."},
+      {t:"They ignore colonial history.", why:"Colonial history is central to these theories, so this criticism doesn’t fit."},
+      {t:"They assume every migrant is a rational individual maximizing income.", why:"Neoclassical theory assumes this. Historical-structural theories don’t."},
+      {t:"They only study households in rural villages.", why:"NELM is closer to that. Historical-structural theories look at the whole world economy."}
     ]},
     {id:"e4u20-l2-x3", after:4, type:"sort", q:"Which theory does each statement come from?", buckets:["Neoclassical","NELM","Dual labor market","Historical-structural"], items:[
-      {t:"People move when the expected gain beats the cost of moving.", b:0, why:"Migration as an investment in human capital, weighed up by one person: the neoclassical micro view (Sjaastad, Todaro)."},
-      {t:"Workers flow to where labor is scarce until wage gaps close.", b:0, why:"The macro neoclassical picture of wages evening out between regions."},
-      {t:"A family spreads risk by sending one member abroad.", b:1, why:"Risk-spreading by the household is the core of NELM (Stark and Bloom)."},
-      {t:"Neighbors with remittances make a family feel poorer.", b:1, why:"Relative deprivation (Stark and Taylor) is part of NELM."},
-      {t:"Employers recruit migrants for jobs local workers avoid.", b:2, why:"Demand from the secondary sector of a segmented labor market is Piore’s argument."},
-      {t:"Employers hire migrants rather than raise wages all the way up.", b:2, why:"This “structural inflation” is one of Piore’s reasons why demand for migrant labor persists."},
-      {t:"Colonial-era languages and routes still guide migrants.", b:3, why:"Historical links between core and periphery are central to historical-structural views."},
-      {t:"Commercial farms buy up land and uproot rural workers.", b:3, why:"Capitalism spreads into the periphery and pushes out older ways of making a living. This is a world-systems argument."}
+      {t:"People move when the expected gain beats the cost of moving.", b:0, why:"One person weighs up migration as an investment in human capital. This is the neoclassical micro view (Sjaastad, Todaro)."},
+      {t:"Workers flow to where labor is scarce until wage gaps close.", b:0, why:"In the neoclassical macro view, migration evens out wages between regions."},
+      {t:"A family spreads risk by sending one member abroad.", b:1, why:"The household spreads its risk, and that’s the core idea of NELM (Stark and Bloom)."},
+      {t:"Neighbors with remittances make a family feel poorer.", b:1, why:"Feeling poorer than the neighbors is relative deprivation (Stark and Taylor), which is part of NELM."},
+      {t:"Employers recruit migrants for jobs local workers avoid.", b:2, why:"Piore argued that the labor market is split, and that employers in its secondary sector need migrants."},
+      {t:"Employers hire migrants rather than raise wages all the way up.", b:2, why:"Piore called this problem “structural inflation.” It’s one of his reasons why employers keep needing migrant workers."},
+      {t:"Colonial-era languages and routes still guide migrants.", b:3, why:"Historical-structural views focus on old links like these between core and periphery."},
+      {t:"Commercial farms buy up land and uproot rural workers.", b:3, why:"Capitalism spreads into the periphery and pushes out older ways of making a living. World-systems theory, a historical-structural view, argues this."}
     ]},
     {id:"e4u20-l2-x5", after:4, type:"match", q:"Match each thinker to the idea they are best known for in this unit.", pairs:[
-      ["Michael Todaro (with John Harris)","People move on expected income: the city wage times the chance of a job","Their models explained why rural–urban migration continues despite urban unemployment."],
-      ["Oded Stark and David Bloom","The household spreads risk by placing members in different labor markets","Their 1985 article launched the new economics of labor migration."],
-      ["Michael Piore","Rich economies have a permanent demand for workers in a secondary sector","*Birds of Passage* (1979) set out dual labor market theory."],
-      ["Saskia Sassen","Investment and trade build links that later carry people; global cities need low-paid service workers","Her 1988 book linked capital flows and labor migration."],
-      ["Larry Sjaastad","Migration is an investment in human capital, with costs and returns","His 1962 article framed moving as a cost–benefit decision over a lifetime."]
+      ["Michael Todaro (with John Harris)","People move on expected income: the city wage times the chance of a job","Todaro and Harris explained why people keep moving from the countryside to cities, even when many people there are unemployed."],
+      ["Oded Stark and David Bloom","The household spreads risk by placing members in different labor markets","Stark and Bloom’s 1985 article launched the new economics of labor migration."],
+      ["Michael Piore","Rich economies have a permanent demand for workers in a secondary sector","Piore set out dual labor market theory in *Birds of Passage* (1979)."],
+      ["Saskia Sassen","Investment and trade build links that later carry people; global cities need low-paid service workers","Sassen’s 1988 book linked flows of capital with labor migration."],
+      ["Larry Sjaastad","Migration is an investment in human capital, with costs and returns","Sjaastad’s 1962 article described moving as a decision about costs and benefits over a lifetime."]
     ]},
     {id:"e4u20-l2-x6", after:4, type:"spot", q:"Tap each claim in this study note that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"NELM treats the household, not only the individual, as the unit that decides.", flag:false, why:"Accurate. That is NELM’s main move away from neoclassical theory."},
+      {t:"NELM treats the household, not only the individual, as the unit that decides.", flag:false, why:"NELM does look at the household. This is its main step away from neoclassical theory."},
       " ",
-      {t:"In NELM, the only goal of migration is to earn the highest possible wage.", flag:true, why:"Inaccurate. NELM stresses spreading risk and getting around missing credit and insurance markets, not only maximizing income."},
+      {t:"In NELM, the only goal of migration is to earn the highest possible wage.", flag:true, why:"The claim is wrong. In NELM, families also want to spread risk and get around missing credit and insurance markets. Income isn’t their only goal."},
       " ",
-      {t:"Piore argued that demand in rich economies drives much international migration.", flag:false, why:"Accurate. Dual labor market theory is a demand-side theory."},
+      {t:"Piore argued that demand in rich economies drives much international migration.", flag:false, why:"Piore did argue this. His dual labor market theory explains migration by the demand for workers."},
       " ",
-      {t:"Historical-structural theories see migrants mainly as free individuals making market choices.", flag:true, why:"Inaccurate. That describes neoclassical theory. Historical-structural views stress global inequality and history. Critics say these views give too little weight to individual choice."},
+      {t:"Historical-structural theories see migrants mainly as free individuals making market choices.", flag:true, why:"The claim describes neoclassical theory. Historical-structural views stress global inequality and history, and critics say they give too little weight to individual choice."},
       " ",
-      {t:"Harris and Todaro used expected income to explain why people keep moving to cities where unemployment is high.", flag:false, why:"Accurate. Expected income is the city wage times the chance of finding a job."},
+      {t:"Harris and Todaro used expected income to explain why people keep moving to cities where unemployment is high.", flag:false, why:"Their model does use expected income, which is the city wage times the chance of finding a job."},
       " ",
-      {t:"Neoclassical theory correctly predicts that the poorest countries send the most emigrants.", flag:true, why:"Inaccurate. That is a well-known failure of simple wage-gap thinking: the poorest countries usually don’t have the highest emigration (Lesson 8)."}
+      {t:"Neoclassical theory correctly predicts that the poorest countries send the most emigrants.", flag:true, why:"The claim is wrong, and this is a well-known failure of simple wage-gap thinking. The poorest countries usually don’t have the highest emigration (Lesson 8)."}
     ]},
    ],
    apply:{
@@ -678,36 +678,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l3-x9", after:1, type:"sort", q:"What kind of help does each network tie give?", buckets:["Information","Practical help","Emotional support"], items:[
-      {t:"A cousin explains which employers pay on time.", b:0, why:"Knowing which employers to trust is information."},
-      {t:"A friend shares the address of a cheap, safe hostel.", b:0, why:"Passing on where to stay is information."},
-      {t:"An aunt lends money for the bus fare and the first month’s rent.", b:1, why:"Money for the journey is practical help."},
-      {t:"An old neighbor gives a newcomer a mattress in his room.", b:1, why:"A place to sleep is practical help."},
-      {t:"A sister calls every Sunday in the lonely first months.", b:2, why:"Regular calls that ease loneliness are emotional support."}
+      {t:"A cousin explains which employers pay on time.", b:0, why:"The cousin tells the newcomer which employers to trust, and that’s information."},
+      {t:"A friend shares the address of a cheap, safe hostel.", b:0, why:"The friend passes on where to stay, and that’s information."},
+      {t:"An aunt lends money for the bus fare and the first month’s rent.", b:1, why:"The aunt’s loan pays for the journey and the rent, so it’s practical help."},
+      {t:"An old neighbor gives a newcomer a mattress in his room.", b:1, why:"The neighbor gives the newcomer a place to sleep, and that’s practical help."},
+      {t:"A sister calls every Sunday in the lonely first months.", b:2, why:"The sister’s calls make the first months less lonely, so they’re emotional support."}
     ]},
     {id:"e4u20-l3-x1", after:0, type:"mcq", q:"Two villages are equally poor and equally far from the same city. Village A has 40 former residents working there; village B has none. What does network theory predict?", options:[
-      {t:"More people will move from village A, because contacts lower the costs and risks of moving.", ok:true, why:"Right. Contacts provide information, housing and job leads, so the next move is cheaper and safer."},
-      {t:"Equal numbers will move from both, because wages are the same.", why:"That is what a pure wage-gap view might predict. Network theory says who you know changes the costs and risks."},
-      {t:"More people will move from village B, because it has more people left to go.", why:"Network theory predicts the opposite: lacking contacts makes moving harder."},
-      {t:"Nobody will move from village A, because the city is already full of its people.", why:"Networks can sometimes become full. But the basic prediction is that existing ties make further moves more likely."}
+      {t:"More people will move from village A, because contacts lower the costs and risks of moving.", ok:true, why:"Contacts pass on information, offer a place to stay and know about jobs. So the next person’s move is cheaper and safer."},
+      {t:"Equal numbers will move from both, because wages are the same.", why:"You’d expect equal numbers if only wages mattered. Network theory says that the people you know change the costs and risks of moving."},
+      {t:"More people will move from village B, because it has more people left to go.", why:"Network theory predicts the opposite. Without contacts, it’s harder to move."},
+      {t:"Nobody will move from village A, because the city is already full of its people.", why:"A network can sometimes become full. But the basic prediction is that existing ties make further moves more likely."}
     ]},
     {id:"e4u20-l3-x2", after:3, type:"order", q:"Put these steps of **cumulative causation** in Riverbend in a typical order.", items:[
-      {t:"A few pioneers leave for jobs in one city abroad.", why:"Someone has to go first, usually facing high costs and risks without contacts."},
-      {t:"They send money and news home, and help the next people find work and housing.", why:"Remittances and information flow back along the new ties."},
-      {t:"Moving becomes cheaper and less risky, so relatives and friends follow.", why:"The network lowers the cost for each new migrant."},
-      {t:"As more families receive remittances, those without a migrant feel poorer by comparison and send someone too.", why:"Relative deprivation spreads the motive through the village."},
-      {t:"Going abroad becomes a normal step into adult life in Riverbend.", why:"A culture of migration develops once many people have gone; it comes late in the process."}
+      {t:"A few pioneers leave for jobs in one city abroad.", why:"Someone has to go first. The pioneers usually face high costs and risks, because they have no contacts yet."},
+      {t:"They send money and news home, and help the next people find work and housing.", why:"The pioneers are now a link between the village and the city, so money and information can flow back home."},
+      {t:"Moving becomes cheaper and less risky, so relatives and friends follow.", why:"The people who already left help the next ones, so each new migrant pays less and risks less."},
+      {t:"As more families receive remittances, those without a migrant feel poorer by comparison and send someone too.", why:"Relative deprivation gives more and more families in the village a reason to send someone."},
+      {t:"Going abroad becomes a normal step into adult life in Riverbend.", why:"A culture of migration comes late in the process, because it develops only after many people have gone."}
     ]},
     {id:"e4u20-l3-x5", after:3, type:"mcq", q:"What did Fussell and Massey (2004) find about cumulative causation in Mexico?", options:[
-      {t:"It was weaker in big cities than in rural towns.", ok:true, why:"Right. City people had other networks and options. Their study showed limits to cumulative causation: in urban areas, migration networks mattered less."},
-      {t:"It worked equally strongly in cities and rural towns.", why:"Their finding was precisely that it didn’t: it was weaker in large urban areas."},
-      {t:"It only applied to refugees.", why:"Their study was about labor migration from Mexican communities, not refugees."},
-      {t:"Networks had no effect anywhere.", why:"Networks mattered, especially in rural towns. The finding was about where their effect weakened."}
+      {t:"It was weaker in big cities than in rural towns.", ok:true, why:"People in big cities had other networks and options, so migration networks mattered less there. The study showed that cumulative causation has limits."},
+      {t:"It worked equally strongly in cities and rural towns.", why:"Fussell and Massey found a difference: the effect was weaker in large urban areas."},
+      {t:"It only applied to refugees.", why:"Fussell and Massey studied labor migration from Mexican communities, not refugees."},
+      {t:"Networks had no effect anywhere.", why:"Networks did matter, especially in rural towns. The study showed where their effect gets weaker."}
     ]},
     {id:"e4u20-l3-x10", after:4, type:"mcq", q:"What do Xiang and Lindquist mean by **migration infrastructure**?", options:[
-      {t:"The people, firms, rules and technology that help people move", ok:true, why:"Right. It goes beyond family and friends to recruiters, brokers, transport firms, lawyers, online platforms and state rules."},
-      {t:"Roads, bridges and border crossings built especially for migrants to use", why:"Roads can play a part, but the term covers people, firms, rules and technology as well as buildings."},
-      {t:"A migrant’s family ties", why:"Family ties are the migration network. Infrastructure is the wider set of people, firms, rules and technology."},
-      {t:"A UN agency for migration", why:"It isn’t an organization. It is a way of describing everything that makes moving possible."}
+      {t:"The people, firms, rules and technology that help people move", ok:true, why:"Migration infrastructure is more than family and friends. It includes recruiters, brokers, transport firms, lawyers, online platforms and state rules."},
+      {t:"Roads, bridges and border crossings built especially for migrants to use", why:"Roads can play a part, but the term is much wider. It also covers people, firms, rules and technology."},
+      {t:"A migrant’s family ties", why:"Family ties are part of the migration network. Migration infrastructure is the wider set of people, firms, rules and technology."},
+      {t:"A UN agency for migration", why:"Migration infrastructure isn’t an organization. The term describes everything that makes moving possible."}
     ]},
    ],
    apply:{
@@ -796,40 +796,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l3-x3", after:1, type:"sort", q:"Sort each person into de Haas’s types of mobility and immobility.", buckets:["Voluntary mobility","Involuntary immobility","Voluntary immobility","Acquiescent immobility"], items:[
-      {t:"Cheska wins a scholarship and chooses to study abroad.", b:0, why:"She wants to move and is able to: voluntary mobility."},
-      {t:"Lina wanted work abroad, had the means, and went.", b:0, why:"High aspirations and high capabilities: voluntary mobility."},
-      {t:"Omar wants to work abroad but can’t pay the fees.", b:1, why:"He wants to move but can’t: involuntary immobility (Carling’s term)."},
-      {t:"A young woman longs to join her sister abroad but has no passport.", b:1, why:"High aspirations, low capabilities: involuntary immobility."},
-      {t:"Nadia could join her son in the city but prefers Riverbend.", b:2, why:"She is able to move and chooses not to: voluntary immobility."},
-      {t:"A doctor with a job offer abroad chooses to stay home.", b:2, why:"High capabilities, low aspirations: voluntary immobility."},
-      {t:"An old farmer has never wanted to leave, and couldn’t afford to.", b:3, why:"Low aspirations and low capabilities: acquiescent immobility (Schewel’s term)."},
-      {t:"A man has never thought of moving, and has no money.", b:3, why:"Neither wanting nor able to move: acquiescent immobility."}
+      {t:"Cheska wins a scholarship and chooses to study abroad.", b:0, why:"Cheska wants to move and is able to, so this is voluntary mobility."},
+      {t:"Lina wanted work abroad, had the means, and went.", b:0, why:"Lina had high aspirations and high capabilities, and she went. This is voluntary mobility."},
+      {t:"Omar wants to work abroad but can’t pay the fees.", b:1, why:"Omar wants to move but can’t. Carling called this involuntary immobility."},
+      {t:"A young woman longs to join her sister abroad but has no passport.", b:1, why:"She has high aspirations but low capabilities, because she has no passport. This is involuntary immobility."},
+      {t:"Nadia could join her son in the city but prefers Riverbend.", b:2, why:"Nadia is able to move and chooses not to, so this is voluntary immobility."},
+      {t:"A doctor with a job offer abroad chooses to stay home.", b:2, why:"The doctor has high capabilities but low aspirations to move, so this is voluntary immobility."},
+      {t:"An old farmer has never wanted to leave, and couldn’t afford to.", b:3, why:"The farmer has low aspirations and low capabilities. Schewel called this acquiescent immobility."},
+      {t:"A man has never thought of moving, and has no money.", b:3, why:"He doesn’t want to move, and he wouldn’t be able to. This is acquiescent immobility."}
     ]},
     {id:"e4u20-l3-x6", after:1, type:"mcq", q:"In de Haas’s framework, why does he place refugees in the same cell as people who choose to stay (low aspirations, high capabilities)?", options:[
-      {t:"Because they didn’t want to move but had to.", ok:true, why:"Right. Refugees did not aspire to move but had no real option to remain, so they moved involuntarily. De Haas calls this involuntary mobility: the person moved, but not because they wanted to. They count as “high capability” only in the narrow sense that they did manage to leave; the grid simplifies here."},
-      {t:"Because refugees don’t really need protection.", why:"Nothing in the framework says that. It only describes the mix of aspiration and capability, and stresses that refugees were forced."},
-      {t:"Because refugees are usually rich.", why:"The framework isn’t about wealth. Refugees come from every income group; the point is that they had no option to stay."},
-      {t:"Because all migrants are voluntary.", why:"The framework explicitly includes involuntary mobility and involuntary immobility."}
+      {t:"Because they didn’t want to move but had to.", ok:true, why:"Refugees didn’t aspire to move, but they had no real option to stay. De Haas calls this involuntary mobility: the person moved, but not because they wanted to. They count as “high capability” only in the narrow sense that they did manage to leave. The grid simplifies their situation here."},
+      {t:"Because refugees don’t really need protection.", why:"De Haas’s framework doesn’t say that. It only describes the mix of aspirations and capabilities, and it stresses that refugees were forced to move."},
+      {t:"Because refugees are usually rich.", why:"The framework isn’t about wealth. Refugees come from every income group. What they share is that they had no option to stay."},
+      {t:"Because all migrants are voluntary.", why:"De Haas doesn’t say that all migrants are voluntary. His framework includes involuntary mobility and involuntary immobility."}
     ]},
     {id:"e4u20-l3-x4", after:2, type:"match", q:"Match each concept to the example that shows it best.", pairs:[
-      ["Chain migration","Lina’s first job and room abroad were arranged by Rosa, who came from the next village","Housing and work arranged through personal ties with an earlier migrant."],
-      ["Cumulative causation","After many leave, going abroad becomes a normal step into adulthood in the village","Each act of migration changes the context so that more migration follows."],
-      ["Migration system","Workers, money, goods and news flow back and forth between South Asia and the Gulf","A set of places linked by flows of people and much else, with feedback."],
-      ["Involuntary immobility","A young man wants to emigrate but can’t get a visa or raise the fare","Wanting to move but lacking the capability to do so."],
-      ["Relative deprivation","A family sends a son abroad after neighbors build houses with remittances","Feeling poorer compared with others, not poorer in absolute terms."]
+      ["Chain migration","Lina’s first job and room abroad were arranged by Rosa, who came from the next village","Lina got her room and her job through a personal tie with someone who had migrated earlier."],
+      ["Cumulative causation","After many leave, going abroad becomes a normal step into adulthood in the village","Each person who leaves changes life in the village a little, so more people follow."],
+      ["Migration system","Workers, money, goods and news flow back and forth between South Asia and the Gulf","A migration system is a set of places linked by flows of people and many other things, and these flows affect each other."],
+      ["Involuntary immobility","A young man wants to emigrate but can’t get a visa or raise the fare","The young man wants to move, but he doesn’t have the visa or the money to do it."],
+      ["Relative deprivation","A family sends a son abroad after neighbors build houses with remittances","The family isn’t poorer than before. They feel poorer because they compare themselves with their neighbors."]
     ]},
     {id:"e4u20-l3-x7", after:2, type:"spot", q:"Tap each claim in this summary that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Migration networks are ties of family, friendship and community that link migrants and non-migrants.", flag:false, why:"Accurate. This follows Massey and colleagues’ 1993 description."},
+      {t:"Migration networks are ties of family, friendship and community that link migrants and non-migrants.", flag:false, why:"The sentence is accurate. Massey and colleagues described networks this way in 1993."},
       " ",
-      {t:"Networks lower the costs and risks of moving.", flag:false, why:"Accurate. They provide information, housing, job leads and loans."},
+      {t:"Networks lower the costs and risks of moving.", flag:false, why:"Networks do lower costs and risks, because they provide information, housing, job leads and loans."},
       " ",
-      {t:"Once a network exists, migration from that place always keeps growing.", flag:true, why:"Misleading. Research shows cumulative causation can weaken (for example in big cities), networks can exclude, and flows slow or stop."},
+      {t:"Once a network exists, migration from that place always keeps growing.", flag:true, why:"The word “always” makes this claim misleading. Research shows that cumulative causation can weaken (for example in big cities), networks can exclude people, and flows can slow or stop."},
       " De Haas argues that ",
-      {t:"staying is the normal case and needs no explanation.", flag:true, why:"Inaccurate. De Haas argues that staying needs explaining just as much as moving: both come from aspirations and capabilities."},
+      {t:"staying is the normal case and needs no explanation.", flag:true, why:"The claim is wrong according to de Haas. He argues that staying needs explaining just as much as moving, because both come from aspirations and capabilities."},
       " ",
-      {t:"Mabogunje studied rural–urban migration in Africa as a system with feedback.", flag:false, why:"Accurate. His 1970 article is a founding text of migration systems theory."},
+      {t:"Mabogunje studied rural–urban migration in Africa as a system with feedback.", flag:false, why:"Mabogunje did study migration this way. His 1970 article is a founding text of migration systems theory."},
       " ",
-      {t:"Carling’s term “involuntary immobility” describes people who want to move but cannot.", flag:false, why:"Accurate. Carling (2002) developed it from research in Cape Verde."}
+      {t:"Carling’s term “involuntary immobility” describes people who want to move but cannot.", flag:false, why:"Carling did use the term this way. He developed it in 2002 from research in Cape Verde."}
     ]},
     {id:"e4u20-l3-x8", after:2, type:"explain", q:"In one village, Omar wants to leave but has no money, passport or contacts. Nadia, in the same village, could easily move in with her son in the city but chooses to stay. Explain both cases using de Haas’s aspirations–capabilities framework. Also explain why the framework says staying needs explaining too.", size:"4–5 sentences", model:"De Haas argues that migration happens when people both want to move (aspirations) and are able to (capabilities). Capabilities depend on freedom from obstacles, such as visa rules, and on the ability to act: money, skills, contacts and documents. Omar has the aspiration but not the capabilities, so he is in involuntary immobility, a term from Jørgen Carling. Nadia has the capabilities but not the aspiration, so she shows voluntary immobility. Earlier theories often treated staying as the default. But most people never migrate across a border, so explaining who stays, and why, is part of explaining migration.", points:["Defines aspirations and capabilities", "Places Omar in involuntary immobility and explains why", "Places Nadia in voluntary immobility and explains why", "Explains why staying needs explaining too"]},
    ],
@@ -918,28 +918,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l4-x1", after:1, type:"order", q:"Put Zelinsky’s phases of the mobility transition in order, earliest first.", items:[
-      {t:"Little permanent migration; mostly local movement", why:"Phase I, the pre-modern traditional society."},
-      {t:"Large moves from countryside to cities and abroad", why:"Phase II, the early transitional society, when emigration and rural–urban migration rise fast."},
-      {t:"Rural–urban migration and emigration slow; short repeated trips grow", why:"Phase III, the late transitional society."},
-      {t:"Most moves are between cities; immigrants arrive to fill jobs", why:"Phase IV, the advanced society."},
-      {t:"Better communication may replace some trips", why:"Phase V, Zelinsky’s speculative future “super-advanced” society."}
+      {t:"Little permanent migration; mostly local movement", why:"This is Phase I, the pre-modern traditional society."},
+      {t:"Large moves from countryside to cities and abroad", why:"This is Phase II, the early transitional society. Emigration and rural–urban migration rise fast."},
+      {t:"Rural–urban migration and emigration slow; short repeated trips grow", why:"This is Phase III, the late transitional society."},
+      {t:"Most moves are between cities; immigrants arrive to fill jobs", why:"This is Phase IV, the advanced society."},
+      {t:"Better communication may replace some trips", why:"This is Phase V, the “super-advanced” society. Zelinsky was speculating about the future here."}
     ]},
     {id:"e4u20-l4-x2", after:2, type:"mcq", q:"A low-income country builds roads and schools, and incomes rise steadily for twenty years. According to the **migration hump** idea, what is likely in the first years?", options:[
-      {t:"Emigration rises, because more people can afford to move and more aspire to.", ok:true, why:"Right. At low incomes, development raises both capabilities and aspirations. So emigration usually goes up before it goes down."},
-      {t:"Emigration falls immediately, because people are better off at home.", why:"That is the common assumption the hump challenges. For poor countries, rising incomes often increase emigration at first."},
-      {t:"Emigration stops completely.", why:"No theory predicts that. Even in the richest countries, some people emigrate."},
-      {t:"Only immigration changes; emigration stays the same.", why:"The hump is about emigration rising and later falling as incomes grow."}
+      {t:"Emigration rises, because more people can afford to move and more aspire to.", ok:true, why:"At low incomes, development raises both capabilities and aspirations. So emigration usually goes up before it goes down."},
+      {t:"Emigration falls immediately, because people are better off at home.", why:"Many people assume this, but the migration hump challenges it. In poor countries, rising incomes often increase emigration at first."},
+      {t:"Emigration stops completely.", why:"No theory predicts that emigration stops completely. Even in the richest countries, some people emigrate."},
+      {t:"Only immigration changes; emigration stays the same.", why:"The migration hump is about emigration. It rises at first and later falls as incomes grow."}
     ]},
     {id:"e4u20-l4-x9", after:2, type:"number", q:"An imaginary country has 24 million people, and 1.8 million of its citizens live abroad. What percentage of its population lives abroad? Round to one decimal place.", answer:7.5, tol:0.05, unit:"%", why:"1.8 ÷ 24 × 100 = **7.5%**. Both numbers are in millions, so you can divide them directly.", wrongs:[
-      {v:1333.3, tol:1, why:"About 1,333 is 24 ÷ 1.8 × 100: the division is upside down. Divide the people abroad by the population."},
-      {v:0.075, tol:0.001, why:"0.075 is the share as a decimal. Multiply by 100 to get a percentage: 7.5%."},
-      {v:43.2, tol:0.1, why:"43.2 is 1.8 × 24. Divide the people abroad by the population: 1.8 ÷ 24 × 100."}
+      {v:1333.3, tol:1, why:"You divided the wrong way around: 24 ÷ 1.8 × 100 is about 1,333. Divide the people abroad by the population."},
+      {v:0.075, tol:0.001, why:"You found the share as a decimal, 0.075. Multiply by 100 to get a percentage: 7.5%."},
+      {v:43.2, tol:0.1, why:"You multiplied 1.8 × 24. Divide the people abroad by the population: 1.8 ÷ 24 × 100."}
     ], hint2:"People abroad ÷ population × 100."},
     {id:"e4u20-l4-x3", after:3, type:"mcq", q:"A chart shows that middle-income countries today have higher emigration than poor or rich ones. Kenji concludes: “So when any poor country gets richer, its emigration will definitely rise for a while.” What is the best response?", options:[
-      {t:"Not necessarily: a cross-country pattern isn’t a forecast.", ok:true, why:"Right. A pattern across countries doesn’t prove what happens within one country over time, and researchers disagree on this point. Clemens (2020) argued the hump holds over time too, but Schneiderheinze and Benček (2024) found emigration falling with income in panel data. Reading within-country change off a cross-country chart is a mistake of levels, like the ecological fallacy."},
-      {t:"Yes: a cross-country chart proves exactly what each country will do.", why:"Cross-country patterns can differ from what happens inside each country over time. That is why researchers also use panel data."},
-      {t:"No: the chart proves emigration will fall immediately.", why:"The chart shows a pattern across countries; it can’t prove a single country’s future in either direction."},
-      {t:"Charts can’t say anything about migration.", why:"The chart is real evidence about differences between countries. The issue is what it can and can’t tell you."}
+      {t:"Not necessarily: a cross-country pattern isn’t a forecast.", ok:true, why:"A pattern across countries doesn’t prove what happens within one country over time, and researchers disagree on this point. Clemens (2020) argued that the hump holds over time too, but Schneiderheinze and Benček (2024) found emigration falling with income in panel data. If you read change within a country off a cross-country chart, you mix up two levels, as in the ecological fallacy."},
+      {t:"Yes: a cross-country chart proves exactly what each country will do.", why:"What happens inside one country over time can differ from the pattern across countries. That’s why researchers also use panel data."},
+      {t:"No: the chart proves emigration will fall immediately.", why:"The chart shows a pattern across countries. It can’t prove a single country’s future in either direction."},
+      {t:"Charts can’t say anything about migration.", why:"The chart is real evidence about differences between countries. You just need to know what it can and can’t tell you."}
     ]},
     {id:"e4u20-l4-x8", after:3, type:"explain", q:"A government says, ‘If we fund development in poorer countries, fewer people will migrate.’ Explain why the migration hump suggests this may not be true in the short run. Also explain why researchers still debate the evidence.", size:"4–5 sentences", model:"The migration hump, Philip Martin’s term, is the idea that development can increase emigration in the short run before reducing it in the long run. As poorer countries develop, capabilities rise, because more households can afford the journey and fees. Aspirations rise too, through education, media and links abroad, and falling child deaths create a large generation of young adults. Only later, as incomes at home approach those abroad, do fewer people find it worth leaving. But the evidence comes mostly from comparing countries. When Schneiderheinze and Benček (2024) followed countries over time, emigration to rich OECD countries fell as incomes rose, so the debate is open.", points:["Defines the migration hump", "Gives at least two reasons emigration can rise with development", "Explains that much of the evidence compares countries at one moment", "Notes that studies following countries over time disagree"]},
    ],
@@ -1021,42 +1021,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l4-x7", after:0, type:"mcq", q:"What is the **WHO Global Code of Practice on the International Recruitment of Health Personnel**?", options:[
-      {t:"A voluntary code on ethical recruitment of health workers (2010)", ok:true, why:"Right. The World Health Assembly adopted it in 2010; it promotes ethical recruitment and support for health systems with shortages. It is voluntary, not a treaty, and WHO publishes a list of countries with severe shortages from which active international recruitment is discouraged."},
-      {t:"A binding treaty that bans nurses and doctors from working abroad", why:"The Code doesn’t ban anyone from migrating; health workers keep the right to move. It guides recruiters and governments."},
+      {t:"A voluntary code on ethical recruitment of health workers (2010)", ok:true, why:"The World Health Assembly adopted the Code in 2010 to promote ethical recruitment and to support health systems with shortages. It’s voluntary, not a treaty. WHO also publishes a list of countries with severe shortages, where active international recruitment is discouraged."},
+      {t:"A binding treaty that bans nurses and doctors from working abroad", why:"The Code doesn’t ban anyone from migrating, and health workers keep the right to move. It guides recruiters and governments."},
       {t:"A rule that only applies to doctors in Europe", why:"The Code is global and covers health personnel of all kinds."},
-      {t:"A 1951 agreement about refugee doctors", why:"It dates from 2010 and is about recruitment of health workers generally, not refugees."}
+      {t:"A 1951 agreement about refugee doctors", why:"The Code dates from 2010. It’s about recruiting health workers in general, not about refugees."}
     ]},
     {id:"e4u20-l4-x4", after:3, type:"sort", q:"Is each situation an example of brain drain, brain gain (or circulation), or brain waste?", buckets:["Brain drain","Brain gain or circulation","Brain waste"], items:[
-      {t:"A small country loses most of its few specialist doctors to jobs abroad.", b:0, why:"Skilled people leaving faster than they can be replaced is the classic brain drain worry."},
-      {t:"Rural clinics lose nurses to foreign recruiters and can’t replace them.", b:0, why:"A loss of skilled workers that harms services at home: brain drain."},
-      {t:"The chance of work abroad leads more young people to train as nurses, and many stay.", b:1, why:"The incentive effect: migration prospects raise the stock of skills at home."},
-      {t:"Engineers who worked abroad return and start companies at home.", b:1, why:"Brain circulation: skills and contacts gained abroad come back."},
-      {t:"Migrant scientists keep working with universities back home.", b:1, why:"Knowledge and contacts flowing back, even without return, are part of the gain side."},
-      {t:"A trained surgeon works as a cleaner abroad because her qualification is not recognized.", b:2, why:"Her skills are unused in both countries: brain waste."},
-      {t:"A qualified teacher drives a taxi abroad while he waits for his certificate to be accepted.", b:2, why:"Skilled work lost while qualifications go unrecognized: brain waste."}
+      {t:"A small country loses most of its few specialist doctors to jobs abroad.", b:0, why:"The country loses skilled people faster than it can replace them. This is the classic worry about brain drain."},
+      {t:"Rural clinics lose nurses to foreign recruiters and can’t replace them.", b:0, why:"The clinics lose skilled workers, and health care at home suffers. This is brain drain."},
+      {t:"The chance of work abroad leads more young people to train as nurses, and many stay.", b:1, why:"This is the incentive effect. The chance to migrate leads more people to train, so there are more skilled people at home."},
+      {t:"Engineers who worked abroad return and start companies at home.", b:1, why:"The engineers bring back skills and contacts from abroad. This is brain circulation."},
+      {t:"Migrant scientists keep working with universities back home.", b:1, why:"Knowledge and contacts flow back home even though the scientists haven’t returned, so the home country gains."},
+      {t:"A trained surgeon works as a cleaner abroad because her qualification is not recognized.", b:2, why:"Neither country can use her skills as a surgeon, so this is brain waste."},
+      {t:"A qualified teacher drives a taxi abroad while he waits for his certificate to be accepted.", b:2, why:"He can’t do the skilled work he trained for while he waits, so this is brain waste."}
     ]},
     {id:"e4u20-l10-x1", after:3, type:"number", q:"In an imaginary country, 2,000 engineers emigrate over ten years. The chance of working abroad leads 3,500 more young people than before to qualify as engineers, and they stay. What is the **net change** in the number of engineers at home?", answer:1500, tol:0, unit:"engineers", why:"Extra engineers trained minus engineers who left: 3,500 − 2,000 = **+1,500**. Here the incentive effect is bigger than the loss, so the country gains engineers.", wrongs:[
-      {v:-2000, tol:0, why:"−2,000 counts only the engineers who left. Add the 3,500 extra engineers who trained because of the chance to work abroad."},
-      {v:5500, tol:0, why:"5,500 adds the two numbers. The 2,000 who left are a loss, so subtract them: 3,500 − 2,000."},
-      {v:-1500, tol:0, why:"The sign is the wrong way round: more engineers trained (3,500) than left (2,000), so the change is a gain of 1,500."}
+      {v:-2000, tol:0, why:"You counted only the engineers who left. Add the 3,500 extra engineers who trained because of the chance to work abroad."},
+      {v:5500, tol:0, why:"You added the two numbers. The 2,000 engineers who left are a loss, so subtract them: 3,500 − 2,000."},
+      {v:-1500, tol:0, why:"Your number is right, but the sign is the wrong way around. More engineers trained (3,500) than left (2,000), so the country gained 1,500."}
     ], hint2:"Extra trained − emigrated."},
     {id:"e4u20-l4-x5", after:3, type:"match", q:"Match each researcher to the idea or finding. Some come from this lesson and some from the last one (Lesson 8).", pairs:[
-      ["Wilbur Zelinsky","The mobility transition: types of movement change as societies modernize","His 1971 hypothesis linked mobility to the demographic transition."],
-      ["Philip Martin","The term “migration hump” for a short-run rise in emigration with development and trade","He used it in the 1990s, writing about trade between Mexico and the United States."],
-      ["Michael Clemens","Emigration rises with income in poor countries, slows and later falls","His 2020 “Emigration Life Cycle” paper put the turning points at roughly PPP$5,000 and PPP$10,000."],
-      ["Schneiderheinze and Benček","Panel data showing emigration to the OECD falling as incomes rise","Their 2024 study challenged reading the cross-country hump as a within-country path."],
-      ["Abarcar and Theoharides","More nurses were licensed in the Philippines when US demand for nurses grew","Their 2024 study found about nine additional licensed nurses for each emigrant, with lower exam pass rates."]
+      ["Wilbur Zelinsky","The mobility transition: types of movement change as societies modernize","Zelinsky’s 1971 hypothesis linked mobility to the demographic transition."],
+      ["Philip Martin","The term “migration hump” for a short-run rise in emigration with development and trade","Martin used the term in the 1990s, when he wrote about trade between Mexico and the United States."],
+      ["Michael Clemens","Emigration rises with income in poor countries, slows and later falls","In his 2020 paper “Emigration Life Cycle”, Clemens put the turning points at roughly PPP$5,000 and PPP$10,000."],
+      ["Schneiderheinze and Benček","Panel data showing emigration to the OECD falling as incomes rise","Schneiderheinze and Benček’s 2024 study questioned whether a single country follows the hump that you see across countries."],
+      ["Abarcar and Theoharides","More nurses were licensed in the Philippines when US demand for nurses grew","Abarcar and Theoharides’ 2024 study found about nine additional licensed nurses for each emigrant, but lower exam pass rates."]
     ]},
     {id:"e4u20-l4-x6", after:4, type:"spot", q:"Tap each claim in this opinion column that is **inaccurate or unsupported** by the research in this lesson and the last one (Lesson 8).", ask:"inaccurate or unsupported", parts:[
-      {t:"Sending more aid will quickly stop people from emigrating.", flag:true, why:"Unsupported. The hump suggests development can raise emigration at first in poor countries; even studies that find a fall over time describe slow effects."},
+      {t:"Sending more aid will quickly stop people from emigrating.", flag:true, why:"The research doesn’t support this. The hump suggests that development can raise emigration at first in poor countries. Even studies that find a fall over time describe slow effects."},
       " ",
-      {t:"Across countries, emigration tends to be highest at middle incomes.", flag:false, why:"Accurate. That cross-country pattern is the migration hump."},
+      {t:"Across countries, emigration tends to be highest at middle incomes.", flag:false, why:"The sentence is accurate. This pattern across countries is called the migration hump."},
       " ",
-      {t:"Skilled emigration is always pure loss for the country of origin.", flag:true, why:"Overstated. Evidence on incentive effects, remittances and circulation shows gains as well as losses; researchers say “it depends”."},
+      {t:"Skilled emigration is always pure loss for the country of origin.", flag:true, why:"The words “always” and “pure loss” go too far. Research on incentive effects, remittances and circulation shows gains as well as losses, so researchers say “it depends”."},
       " ",
-      {t:"The WHO has a voluntary code on the ethical international recruitment of health workers.", flag:false, why:"Accurate. The World Health Assembly adopted it in 2010."},
+      {t:"The WHO has a voluntary code on the ethical international recruitment of health workers.", flag:false, why:"The WHO does have this code. The World Health Assembly adopted it in 2010."},
       " ",
-      {t:"Zelinsky’s model proves every country must follow the same five phases.", flag:true, why:"Inaccurate. It is a hypothesis based mostly on European history; critics stress that countries follow different paths."}
+      {t:"Zelinsky’s model proves every country must follow the same five phases.", flag:true, why:"Zelinsky’s model doesn’t prove this. It’s a hypothesis based mostly on European history, and critics stress that countries follow different paths."}
     ]},
    ],
    apply:{
@@ -1138,34 +1138,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l5-x10", after:0, type:"sort", q:"Is each statement a **stereotype** the lesson warns against, or **supported** by research?", buckets:["Stereotype","Supported by research"], items:[
-      {t:"Women migrants are passive followers of their husbands.", b:0, why:"A stereotype: many women migrate on their own as workers, students and family heads."},
-      {t:"Every woman who migrates is a victim.", b:0, why:"A stereotype: some face serious risks, but many make bold, independent decisions."},
-      {t:"Recruitment for construction work in the Gulf is overwhelmingly of men.", b:1, why:"Supported: jobs are often gendered, and these jobs mostly go to men."},
-      {t:"When men migrate, women who stay often take on new decisions at home.", b:1, why:"Supported: migration can change gender roles at home, though not always in the same direction."},
-      {t:"Marriage is a common reason women give for moving within India.", b:1, why:"Supported: in India’s census, marriage is the reason most women give for having moved."}
+      {t:"Women migrants are passive followers of their husbands.", b:0, why:"Many women migrate on their own as workers, students and family heads, so this is a stereotype."},
+      {t:"Every woman who migrates is a victim.", b:0, why:"Some women face serious risks, but many make bold, independent decisions. Calling every one of them a victim is a stereotype."},
+      {t:"Recruitment for construction work in the Gulf is overwhelmingly of men.", b:1, why:"Research supports this. Jobs are often gendered, and construction jobs in the Gulf mostly go to men."},
+      {t:"When men migrate, women who stay often take on new decisions at home.", b:1, why:"Research supports this. Migration can change gender roles at home, though not always in the same direction."},
+      {t:"Marriage is a common reason women give for moving within India.", b:1, why:"India’s census supports this. Marriage is the reason most women there give for having moved."}
     ]},
     {id:"e4u20-l5-x11", after:0, type:"mcq", q:"How did gender research change the picture of the household in the new economics of labor migration (NELM)?", options:[
-      {t:"It showed households as places of negotiation and conflict, not only cooperation.", ok:true, why:"Right. Researchers asked who decides that a daughter goes abroad and who spends the money she sends."},
-      {t:"It showed that households never make migration decisions; individuals always decide alone.", why:"Households often do decide. The point is that members can disagree and have unequal power."},
-      {t:"It proved that households always agree.", why:"It showed the opposite: households are not always united teams."},
-      {t:"It showed that only men send remittances.", why:"Women send remittances too, often as the main earner for their family."}
+      {t:"It showed households as places of negotiation and conflict, not only cooperation.", ok:true, why:"Researchers asked who decides that a daughter goes abroad and who spends the money she sends."},
+      {t:"It showed that households never make migration decisions; individuals always decide alone.", why:"Households often do decide together. But their members can disagree, and some have more power than others."},
+      {t:"It proved that households always agree.", why:"Gender research showed the opposite: households aren’t always united teams."},
+      {t:"It showed that only men send remittances.", why:"Women send remittances too, and often they’re the main earner for their family."}
     ]},
     {id:"e4u20-l5-x9", after:1, type:"number", q:"An imaginary country has 2.5 million immigrants, of whom 1.3 million are women and girls. What percentage are women and girls? Round to the nearest whole number.", answer:52, tol:0.5, unit:"%", why:"1.3 ÷ 2.5 × 100 = **52%**. In this country, women and girls are just over half of immigrants, above the world figure of 48%.", wrongs:[
-      {v:48, tol:0.5, why:"48% is the world figure from UN DESA for 2024. Work out this country’s share: 1.3 ÷ 2.5 × 100."},
-      {v:192, tol:1, why:"192 is 2.5 ÷ 1.3 × 100: the division is upside down. Divide women and girls by all immigrants."},
-      {v:1.3, tol:0.01, why:"1.3 is the number of women and girls in millions, not a percentage. Divide by 2.5 and multiply by 100."}
+      {v:48, tol:0.5, why:"48% is the world figure from UN DESA for 2024. The question asks about this country, so work out its own share: 1.3 ÷ 2.5 × 100."},
+      {v:192, tol:1, why:"You divided the wrong way around: 2.5 ÷ 1.3 × 100 is about 192. Divide women and girls by all immigrants."},
+      {v:1.3, tol:0.01, why:"1.3 is the number of women and girls in millions, not a percentage. Divide it by 2.5 and multiply by 100."}
     ], hint2:"Women and girls ÷ all immigrants × 100."},
     {id:"e4u20-l5-x1", after:1, type:"mcq", q:"Which statement about women in international migration is best supported by the UN DESA figures for 2024?", options:[
-      {t:"Women and girls were just under half of all migrants.", ok:true, why:"Right. UN DESA reports 48% women and girls among international migrants in 2024, with male migration growing faster, mainly to Northern Africa and Western Asia."},
-      {t:"Women are now a large majority of international migrants.", why:"Not according to UN DESA: women and girls were 48% in 2024. “Feminization” mostly refers to how women migrate, not a majority."},
+      {t:"Women and girls were just under half of all migrants.", ok:true, why:"UN DESA reports that 48% of international migrants in 2024 were women and girls. Male migration has been growing faster, mainly to Northern Africa and Western Asia."},
+      {t:"Women are now a large majority of international migrants.", why:"UN DESA’s figures don’t support this: women and girls were 48% in 2024. “Feminization” mostly refers to how women migrate, not to a majority."},
       {t:"Women migrate almost only as wives following husbands.", why:"Many women migrate on their own as workers, students and family heads. This change is what “feminization” usually describes."},
-      {t:"Women’s share of international migrants has doubled since 1990.", why:"It has stayed close to half for decades; it hasn’t doubled."}
+      {t:"Women’s share of international migrants has doubled since 1990.", why:"Women’s share hasn’t doubled. It has stayed close to half for decades."}
     ]},
     {id:"e4u20-l5-x2", after:2, type:"mcq", q:"Priya works abroad as a nurse in a care home. Her mother looks after Priya’s son at home, and pays a neighbor to help with the cooking. Which concept fits best?", options:[
-      {t:"A global care chain", ok:true, why:"Right. Care work passes along a chain of people across borders: Priya cares abroad, her mother cares at home, and a neighbor is paid to help. Kofman and Raghuram stress that chains include nurses and care homes, not only nannies."},
-      {t:"Brain gain", why:"Brain gain is about skills increasing at home because of migration prospects. This scenario is about who provides care, and where."},
-      {t:"Step migration", why:"Step migration is moving in stages, village to town to city. This scenario is about who provides care, and where."},
-      {t:"Relative deprivation", why:"Relative deprivation is feeling poorer than neighbors. This scenario is about who cares for whom."}
+      {t:"A global care chain", ok:true, why:"Care work passes along a chain of people across borders: Priya cares abroad, her mother cares at home, and a neighbor is paid to help. Kofman and Raghuram stress that these chains include nurses and care homes, not only nannies."},
+      {t:"Brain gain", why:"Brain gain means that skills increase at home because people hope to migrate. Priya’s story is about who provides care, and where."},
+      {t:"Step migration", why:"Step migration means moving in stages, village to town to city. Priya’s story is about who provides care, and where."},
+      {t:"Relative deprivation", why:"Relative deprivation means feeling poorer than your neighbors. Priya’s story is about who cares for whom."}
     ]},
    ],
    apply:{
@@ -1241,33 +1241,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u20-l11-x1", after:0, type:"number", q:"An imaginary country records 400,000 disaster displacements in one year. Researchers find that about 100,000 people were each displaced twice. Every other displacement was a different person displaced only once. About how many **different people** were displaced?", answer:300000, tol:0, unit:"people", why:"The 100,000 people displaced twice account for 200,000 displacements. The other 400,000 − 200,000 = 200,000 displacements are people displaced once. People: 100,000 + 200,000 = **300,000**. Displacement figures count movements, so they can be higher than the number of people.", wrongs:[
-      {v:400000, tol:0, why:"400,000 is the number of displacements (movements), not people. People displaced twice are counted twice."},
-      {v:500000, tol:0, why:"500,000 adds the 100,000 people displaced twice to the 400,000 displacements. They are already counted in the 400,000 (twice each)."},
-      {v:200000, tol:0, why:"200,000 is only the people displaced once. Add the 100,000 people displaced twice."}
+    {id:"e4u20-l11-x1", after:0, type:"number", q:"An imaginary country records 400,000 disaster displacements in one year. Researchers find that about 100,000 people were each displaced twice. Every other displacement was a different person displaced only once. About how many **different people** were displaced?", answer:300000, tol:0, unit:"people", why:"The 100,000 people displaced twice account for 200,000 displacements. That leaves 400,000 − 200,000 = 200,000 displacements, each of a person displaced once. In people, that’s 100,000 + 200,000 = **300,000**. Displacement figures count movements, so they can be higher than the number of people.", wrongs:[
+      {v:400000, tol:0, why:"400,000 is the number of displacements (movements), not of people. Anyone displaced twice is counted twice."},
+      {v:500000, tol:0, why:"You added the 100,000 people displaced twice to the 400,000 displacements. But they’re already in the 400,000, twice each."},
+      {v:200000, tol:0, why:"You counted only the people displaced once. Add the 100,000 people displaced twice."}
     ], hint2:"People displaced twice account for two displacements each."},
     {id:"e4u20-l5-x5", after:0, type:"mcq", q:"Riverbend suffers a severe drought. Based on research on environmental mobility, which outcome is **most likely**?", options:[
-      {t:"Some people move, mostly nearby and often temporarily.", ok:true, why:"Right. Some of the poorest can’t move at all. Most environment-related movement is internal and short-distance, environmental stress combines with other drivers, and some people are trapped."},
-      {t:"The whole village emigrates to another continent within weeks.", why:"Long-distance international moves are the exception. Most people move nearby, if they move."},
-      {t:"Nobody moves, because the environment never affects migration.", why:"Environmental change clearly affects mobility, usually alongside other factors."},
-      {t:"Everyone who leaves becomes a refugee under the 1951 Convention.", why:"A drought isn’t a Convention ground, and people who stay in their own country can’t be Convention refugees."}
+      {t:"Some people move, mostly nearby and often temporarily.", ok:true, why:"Most environment-related movement is internal and short-distance, and environmental stress combines with other reasons to move. Some of the poorest people can’t move at all, so they’re trapped."},
+      {t:"The whole village emigrates to another continent within weeks.", why:"Long-distance international moves are the exception. If people move, most of them stay nearby."},
+      {t:"Nobody moves, because the environment never affects migration.", why:"Environmental change clearly does affect whether people move, usually together with other factors."},
+      {t:"Everyone who leaves becomes a refugee under the 1951 Convention.", why:"Drought isn’t one of the grounds in the Convention. Also, people who stay in their own country can’t be Convention refugees."}
     ]},
     {id:"e4u20-l5-x4", after:1, type:"mcq", q:"Imagine a headline that says: “Thousands of climate refugees granted refugee status under the 1951 Convention because of rising seas.” What is the main problem with it?", options:[
-      {t:"The 1951 Convention doesn’t list environmental reasons.", ok:true, why:"Right. Rising seas alone don’t make someone a refugee under it, and “climate refugee” isn’t a legal category. Some people displaced in such contexts may qualify for other reasons, such as persecution or conflict. Others may get other forms of protection. But this is not because of rising seas alone."},
-      {t:"Nothing: the Paris Agreement added climate refugees to the Convention.", why:"The Paris Agreement didn’t change the refugee definition."},
-      {t:"The problem is only the number; the legal claim is correct.", why:"The legal claim is the problem: environmental change isn’t a Convention ground."},
-      {t:"Only internally displaced people can be refugees.", why:"The opposite: a refugee under the Convention must be outside their country. People displaced within their country are IDPs."}
+      {t:"The 1951 Convention doesn’t list environmental reasons.", ok:true, why:"Rising seas alone don’t make someone a refugee under the Convention, and “climate refugee” isn’t a legal category. Some people displaced in such situations may qualify for other reasons, such as persecution or conflict. Others may get other forms of protection."},
+      {t:"Nothing: the Paris Agreement added climate refugees to the Convention.", why:"The Paris Agreement didn’t change the definition of a refugee, so the headline is still wrong."},
+      {t:"The problem is only the number; the legal claim is correct.", why:"The legal claim is the problem, because environmental change isn’t a ground in the Convention."},
+      {t:"Only internally displaced people can be refugees.", why:"A refugee under the Convention must be outside their country. People displaced within their own country are called IDPs."}
     ]},
     {id:"e4u20-l11-x3", after:1, type:"mcq", q:"What did the UN Human Rights Committee decide in Ioane Teitiota’s case (2020)?", options:[
-      {t:"No violation in his case, but climate effects could make some future returns unlawful.", ok:true, why:"Right. New Zealand hadn’t violated his right to life. The Committee rejected his complaint, but warned that without strong action, climate change could expose people to rights violations that would make sending them back unlawful."},
-      {t:"He was a refugee under the 1951 Convention because of rising seas, so New Zealand had to let him stay.", why:"The Committee didn’t say that. Environmental change isn’t a Convention ground."},
-      {t:"New Zealand must accept everyone from Kiribati.", why:"The Committee made no such ruling. It looked only at his case."},
-      {t:"Climate change can never affect whether a return is lawful.", why:"The Committee said the opposite: in the future it could."}
+      {t:"No violation in his case, but climate effects could make some future returns unlawful.", ok:true, why:"The Committee found that New Zealand hadn’t violated his right to life, so it rejected his complaint. But it warned that without strong action, climate change could put people’s rights at such risk that sending them back would be unlawful."},
+      {t:"He was a refugee under the 1951 Convention because of rising seas, so New Zealand had to let him stay.", why:"The Committee didn’t say that. Environmental change isn’t a ground in the 1951 Convention."},
+      {t:"New Zealand must accept everyone from Kiribati.", why:"The Committee looked only at his case. It didn’t make a rule for everyone from Kiribati."},
+      {t:"Climate change can never affect whether a return is lawful.", why:"The Committee said the opposite: in the future, climate change could affect it."}
     ]},
     {id:"e4u20-l11-x2", after:2, type:"match", q:"Match each term to the example that shows it.", pairs:[
-      ["Planned relocation","Vunidogoloa in Fiji moved inland and uphill in 2014 after seawalls failed","An organized move of a whole community, usually as a last resort."],
-      ["Trapped population","The poorest farmers stay in a drying district because they can’t afford to leave","People too poor or constrained to leave a place that is becoming dangerous."],
-      ["A new legal pathway","A treaty ballot offers Tuvaluans permanent residence in Australia","The Falepili Union treaty created a pathway through a yearly ballot."],
+      ["Planned relocation","Vunidogoloa in Fiji moved inland and uphill in 2014 after seawalls failed","The whole community moved together in an organized way. Planned relocation is usually a last resort."],
+      ["Trapped population","The poorest farmers stay in a drying district because they can’t afford to leave","These farmers are too poor to leave a place that is becoming dangerous, so they’re trapped there."],
+      ["A new legal pathway","A treaty ballot offers Tuvaluans permanent residence in Australia","The Falepili Union treaty lets Tuvaluans enter a yearly ballot for permanent residence. This is a new legal way to migrate."],
       ["Human rights limits on return","A UN committee warns that climate effects could one day make returning someone unlawful","The UN Human Rights Committee said this in the Teitiota case (2020)."]
     ]},
    ],
@@ -1343,40 +1343,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u20-l12-x1", after:0, type:"mcq", q:"An adult woman answers an advertisement for restaurant work in a city in her own country. On arrival, her employer takes her ID card and forces her to work long hours for no pay. Under the Trafficking Protocol, is this trafficking?", options:[
-      {t:"Yes: there is an act, a means (deception and control) and a purpose (exploitation).", ok:true, why:"Right. Recruiting her is the act, the false job offer and taking her ID are means, and forced labor is the purpose. No border is needed."},
+      {t:"Yes: there is an act, a means (deception and control) and a purpose (exploitation).", ok:true, why:"Recruiting her is the act. The false job offer and taking her ID are the means. Forced labor is the purpose. No border is needed."},
       {t:"No: she crossed no border.", why:"Trafficking can happen entirely inside one country."},
-      {t:"No: she agreed to take the job.", why:"She agreed to a real restaurant job, not to forced labor. Where deception is used, consent to the exploitation doesn’t count."},
-      {t:"No: trafficking only applies to children.", why:"Trafficking applies to adults too. For children, no means is needed; for adults, a means such as deception is needed, and here there is one."}
+      {t:"No: she agreed to take the job.", why:"She agreed to a real restaurant job, not to forced labor. When someone has been deceived, their consent to the exploitation doesn’t count."},
+      {t:"No: trafficking only applies to children.", why:"Trafficking applies to adults too. For children, no means is needed. For adults there must be a means, such as deception, and in this case there is one."}
     ]},
     {id:"e4u20-l5-x3", after:1, type:"sort", q:"Under the two 2000 Palermo Protocols, is each statement true of **trafficking** (not smuggling) or of **smuggling** (not trafficking)?", buckets:["Trafficking","Smuggling"], items:[
       {t:"It can happen entirely inside one country.", b:0, why:"Trafficking doesn’t require crossing a border."},
       {t:"It always involves crossing an international border.", b:1, why:"Smuggling is defined around illegal entry into another country."},
-      {t:"Its purpose is always exploitation.", b:0, why:"Exploitation is the purpose element of trafficking."},
-      {t:"It is defined as procuring someone’s illegal entry in order to get money or another material benefit.", b:1, why:"That is the Smuggling Protocol’s definition."},
+      {t:"Its purpose is always exploitation.", b:0, why:"Trafficking always has exploitation as its purpose. This is one part of the definition."},
+      {t:"It is defined as procuring someone’s illegal entry in order to get money or another material benefit.", b:1, why:"The Smuggling Protocol defines smuggling this way."},
       {t:"For a child, it applies even if no force, fraud or deception was used.", b:0, why:"Under the Trafficking Protocol, no means is needed when the victim is under 18."},
       {t:"Exploitation is not part of its legal definition.", b:1, why:"The Smuggling Protocol defines smuggling by illegal entry for profit. Trafficking, by contrast, always has exploitation as its purpose."},
-      {t:"Its protocol says migrants shall not be prosecuted under it for having been its object.", b:1, why:"That is Article 5 of the Smuggling Protocol. (Other rules protect trafficking victims, but this wording is the Smuggling Protocol’s.)"}
+      {t:"Its protocol says migrants shall not be prosecuted under it for having been its object.", b:1, why:"This is Article 5 of the Smuggling Protocol. (Other rules protect trafficking victims, but this wording comes from the Smuggling Protocol.)"}
     ]},
     {id:"e4u20-l5-x8", after:2, type:"explain", q:"Explain the difference between migrant smuggling and human trafficking under the 2000 Palermo Protocols. Also explain how a journey that starts as smuggling could become trafficking.", size:"4–5 sentences", model:"Migrant smuggling is procuring someone’s illegal entry into a country where they are not a national or permanent resident, for a financial or other material benefit. It always involves crossing a border, and the migrant usually agrees. Trafficking is about exploiting a person. It has three elements. The first is an act, such as recruiting or transporting. The second is a means, such as force, deception or abuse of vulnerability. The third is a purpose of exploitation. It needs no border crossing, and where those means are used, consent is irrelevant. A smuggling journey becomes trafficking if, on arrival, people are held, deceived or forced to work off an inflated debt.", points:["Defines smuggling as procuring illegal entry for profit, always across a border", "Gives the three elements of trafficking (act, means, purpose)", "Notes that trafficking needs no border and consent is irrelevant when the means are used", "Explains how smuggling can turn into trafficking"]},
     {id:"e4u20-l5-x6", after:4, type:"match", q:"Match each lens to what it notices most in Riverbend.", pairs:[
-      ["NELM","Lina’s family planned her move to protect itself from failed harvests","The household spreading risk is NELM’s focus."],
-      ["Dual labor market","Families in the rich city need care workers that local workers rarely become","Demand for low-status jobs at the destination is Piore’s focus."],
-      ["Networks","Rosa found Lina her first job and room","Personal ties lowering costs and risks are network theory’s focus."],
-      ["Aspirations and capabilities","Omar wants to go but can’t; Nadia could go but stays","Wanting and being able, including staying, are de Haas’s focus."],
-      ["Gender and care","Nadia looks after Lina’s children while Lina cares for others’ children","Care chains and gendered roles are the focus of gender research."]
+      ["NELM","Lina’s family planned her move to protect itself from failed harvests","Lina’s household wanted to spread its risk, and that’s what NELM focuses on."],
+      ["Dual labor market","Families in the rich city need care workers that local workers rarely become","Piore looks at the demand for workers in low-status jobs at the destination."],
+      ["Networks","Rosa found Lina her first job and room","Rosa’s help made Lina’s move cheaper and less risky. Network theory looks at personal ties like this one."],
+      ["Aspirations and capabilities","Omar wants to go but can’t; Nadia could go but stays","De Haas asks two questions: does a person want to move, and are they able to? His framework explains staying as well as going."],
+      ["Gender and care","Nadia looks after Lina’s children while Lina cares for others’ children","Gender research looks at care chains like this one, and at which jobs are expected of women and men."]
     ]},
     {id:"e4u20-l5-x7", after:4, type:"spot", q:"Tap each claim in this news paragraph that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Human trafficking can take place without anyone crossing a border.", flag:false, why:"Accurate. Trafficking can happen entirely within one country."},
+      {t:"Human trafficking can take place without anyone crossing a border.", flag:false, why:"The sentence is accurate. Trafficking can happen entirely within one country."},
       " ",
-      {t:"Smuggling and trafficking are just two words for the same crime.", flag:true, why:"Inaccurate. They are defined separately. Trafficking is defined by an act, means and an exploitative purpose. Smuggling is defined by procuring illegal entry for profit."},
+      {t:"Smuggling and trafficking are just two words for the same crime.", flag:true, why:"The claim is wrong, because the two are defined separately. Trafficking is defined by an act, a means and the purpose of exploitation. Smuggling is defined by procuring illegal entry for profit."},
       " ",
-      {t:"Most people who move because of environmental change stay within their own country.", flag:false, why:"Accurate. Most environment-related movement is internal and short-distance."},
+      {t:"Most people who move because of environmental change stay within their own country.", flag:false, why:"The sentence is accurate. Most environment-related movement is internal and short-distance."},
       " ",
-      {t:"Under the 1951 Convention, anyone fleeing a flood is automatically a refugee.", flag:true, why:"Inaccurate. Environmental reasons are not among the grounds in the Convention. Some people may qualify for other reasons, but not automatically."},
+      {t:"Under the 1951 Convention, anyone fleeing a flood is automatically a refugee.", flag:true, why:"The claim is wrong. Environmental reasons aren’t among the grounds in the Convention. Some people may qualify for other reasons, but not automatically."},
       " ",
-      {t:"Fiji adopted national guidelines on planned relocation in 2018.", flag:false, why:"Accurate. Fiji’s Planned Relocation Guidelines date from 2018."},
+      {t:"Fiji adopted national guidelines on planned relocation in 2018.", flag:false, why:"The sentence is accurate. Fiji’s Planned Relocation Guidelines date from 2018."},
       " ",
-      {t:"Women have recently become a large majority of the world’s international migrants.", flag:true, why:"Inaccurate. UN DESA puts women and girls at 48% in 2024."}
+      {t:"Women have recently become a large majority of the world’s international migrants.", flag:true, why:"The claim is wrong. UN DESA puts women and girls at 48% in 2024."}
     ]},
    ],
    apply:{
@@ -1403,65 +1403,65 @@ ICA.addUnit({
   checkpoint:["e4u20-q02","e4u20-q05","e4u20-q11","e4u20-q14","e4u20-q16","e4u20-q20","e4u20-q26","e4u20-q31","e4u20-q34","e4u20-q38","e4u20-q41","e4u20-q44"],
   cpBank:[
    {id:"e4u20-cp01", lesson:"e4u20-l6", level:1, q:"Ilse is thinking about a job in the city. But her mountain village has a close community where everyone helps each other, and she doesn’t want to lose that. In Lee’s model, the community is…", options:[
-     {t:"an intervening obstacle", why:"Intervening obstacles stand between origin and destination, such as distance, cost or visa rules. The community is part of where Ilse lives now."},
-     {t:"a plus at the origin", ok:true, why:"Right. Lee showed that origins also hold people. A close community is a factor at the origin that makes staying attractive."},
+     {t:"an intervening obstacle", why:"Intervening obstacles, such as distance, cost or visa rules, stand between the origin and the destination. The community is part of the place where Ilse lives now."},
+     {t:"a plus at the origin", ok:true, why:"Lee showed that the place where you live can also hold you there. Ilse’s close community is a factor at the origin that makes staying attractive."},
      {t:"a minus at the destination", why:"The community is in her village, not in the city she might move to."},
-     {t:"a counter-stream", why:"A counter-stream is a smaller flow of people moving in the opposite direction. It isn’t a reason one person stays."}]},
+     {t:"a counter-stream", why:"A counter-stream is a smaller flow of people moving in the opposite direction. It doesn’t describe why one person stays."}]},
    {id:"e4u20-cp02", lesson:"e4u20-l9", level:1, q:"Mariam has saved enough for the journey and has a job offer abroad. She very much wants to go, but her government refuses to give her an exit permit. In de Haas’s framework, Mariam is an example of…", options:[
-     {t:"voluntary immobility", why:"Voluntary immobility is choosing to stay when you could move. Mariam wants to go, and a rule stops her."},
-     {t:"acquiescent immobility", why:"Acquiescent immobility is neither wanting to move nor being able to. Mariam does want to move."},
-     {t:"involuntary immobility", ok:true, why:"Correct. She has money and an offer, but a rule blocks her: a lack of negative liberty. Wanting to move without being able to is involuntary immobility, Carling’s term."},
-     {t:"voluntary mobility", why:"Voluntary mobility means wanting to move and being able to. The exit rule means she isn’t able to go."}]},
+     {t:"voluntary immobility", why:"Voluntary immobility means choosing to stay when you could move. Mariam wants to go, and a rule stops her."},
+     {t:"acquiescent immobility", why:"Acquiescent immobility means that you don’t want to move and couldn’t. Mariam does want to move."},
+     {t:"involuntary immobility", ok:true, why:"Mariam has money and an offer, but a rule blocks her, so she lacks negative liberty. Carling called it involuntary immobility when people want to move but can’t."},
+     {t:"voluntary mobility", why:"Voluntary mobility means wanting to move and being able to. The exit rule stops Mariam, so she isn’t able to go."}]},
    {id:"e4u20-cp03", lesson:"e4u20-l12", level:1, q:"A 16-year-old girl is recruited in her country’s capital with a false promise of a store job. She is taken to a factory in another city of the same country and forced to work without pay. How is this best described?", options:[
-     {t:"Migrant smuggling", why:"Smuggling is procuring someone’s illegal entry into another country for profit. No border was crossed here."},
+     {t:"Migrant smuggling", why:"Smuggling means procuring someone’s illegal entry into another country for profit. This girl never crossed a border."},
      {t:"Not a crime under the Palermo Protocols, because no border was crossed", why:"Trafficking doesn’t require crossing a border. It can happen entirely inside one country."},
-     {t:"Irregular migration", why:"Irregular migration is about moving outside the rules on entry or exit. This case is about exploiting a person."},
-     {t:"Trafficking in persons", ok:true, why:"Yes. She was recruited and moved (act), by deception (means), for forced labor (purpose). For a child, no means is even needed, and no border is required."}]},
+     {t:"Irregular migration", why:"Irregular migration means moving outside the rules on entry or exit. In this case, the problem is that a person is being exploited."},
+     {t:"Trafficking in persons", ok:true, why:"She was recruited and moved (the act) by deception (the means) for forced labor (the purpose). For a child, no means is even needed. No border has to be crossed either."}]},
    {id:"e4u20-cp04", lesson:"e4u20-l2", level:2, q:"Practice figures. Arturo earns 150 a month on a farm. City jobs pay 500 a month, but only 25% of newcomers find one. Using the simple Harris–Todaro model, what is his expected city income, and what does the model predict?", options:[
-     {t:"125; he stays, because 125 is less than his farm income", ok:true, why:"Correct. Expected income = 500 × 0.25 = 125. Since 125 is below 150, the simple model predicts he stays."},
-     {t:"125; he moves, because city wages are higher than farm wages", why:"The calculation is right, but the model compares expected income (125) with his current income (150), not the city wage itself."},
-     {t:"500; he moves, because 500 is more than 150", why:"The model uses expected income: the wage multiplied by the chance of getting a job, not the wage alone."},
-     {t:"375; he moves, because 375 is more than 150", why:"375 is 500 − 125. Expected income is the wage times the chance of a job: 500 × 0.25 = 125."}]},
+     {t:"125; he stays, because 125 is less than his farm income", ok:true, why:"His expected income is 500 × 0.25 = 125. Since 125 is less than the 150 he earns now, the simple model predicts that he stays."},
+     {t:"125; he moves, because city wages are higher than farm wages", why:"Your calculation is right, but the model compares his expected income (125) with his current income (150). It doesn’t compare the city wage itself."},
+     {t:"500; he moves, because 500 is more than 150", why:"The model doesn’t use the city wage alone. It uses expected income, which is the wage multiplied by the chance of getting a job."},
+     {t:"375; he moves, because 375 is more than 150", why:"You subtracted 125 from 500. Expected income is the wage times the chance of a job: 500 × 0.25 = 125."}]},
    {id:"e4u20-cp05", lesson:"e4u20-l8", level:2, q:"In a rich city, local graduates compete for secure, well-paid hospital posts. Meanwhile, food-processing plants can’t find local workers for insecure, low-paid night shifts, so they recruit abroad. Which theory explains this best?", options:[
-     {t:"The new economics of labor migration", why:"NELM explains migration as household risk-spreading at the origin. This case is about employers’ demand at the destination."},
-     {t:"Cumulative causation", why:"Cumulative causation is migration feeding itself through networks and other changes. It doesn’t explain why employers need migrants for certain jobs."},
-     {t:"Dual labor market theory", ok:true, why:"Right. Piore argued that rich economies split into a secure primary sector and an insecure secondary sector that local workers avoid, so employers recruit migrants."},
-     {t:"Zelinsky’s mobility transition", why:"The mobility transition describes how types of movement change as societies modernize. It doesn’t explain demand for particular jobs."}]},
+     {t:"The new economics of labor migration", why:"NELM explains migration by households at the origin that spread their risk. This case is about what employers need at the destination."},
+     {t:"Cumulative causation", why:"Cumulative causation means that migration feeds itself through networks and other changes. It doesn’t explain why employers need migrants for certain jobs."},
+     {t:"Dual labor market theory", ok:true, why:"Piore argued that rich economies have two parts: a secure primary sector, and an insecure secondary sector that local workers avoid. Employers recruit migrants for the second one."},
+     {t:"Zelinsky’s mobility transition", why:"The mobility transition describes how types of movement change as societies modernize. It doesn’t explain why certain jobs need workers."}]},
    {id:"e4u20-cp06", lesson:"e4u20-l3", level:2, q:"A researcher studies a region where news and money from city migrants shape who leaves the villages next. Goods and ideas flow both ways between villages and cities. Which approach is she using?", options:[
-     {t:"A migration systems approach", ok:true, why:"Yes. Mabogunje described villages and cities linked by flows of people, money, goods and information, with feedback shaping later migration."},
-     {t:"Ravenstein’s idea of step migration", why:"Step migration is people moving in stages, village to town to city. It doesn’t focus on two-way flows and feedback."},
-     {t:"Neoclassical micro theory", why:"Neoclassical micro theory pictures individuals weighing costs and returns. It doesn’t look at feedback across a whole region."},
-     {t:"The trapped-population idea", why:"Trapped populations are people too poor or constrained to leave places becoming dangerous. That isn’t this study’s focus."}]},
+     {t:"A migration systems approach", ok:true, why:"Mabogunje described villages and cities linked by flows of people, money, goods and information. These flows feed back and shape later migration."},
+     {t:"Ravenstein’s idea of step migration", why:"Step migration means that people move in stages, village to town to city. It doesn’t focus on two-way flows and feedback."},
+     {t:"Neoclassical micro theory", why:"Neoclassical micro theory looks at individuals who weigh costs and returns. It doesn’t look at feedback across a whole region."},
+     {t:"The trapped-population idea", why:"Trapped populations are people who are too poor or constrained to leave a place that is becoming dangerous. This study looks at something else."}]},
    {id:"e4u20-cp07", lesson:"e4u20-l10", level:2, q:"After a rich country opens visas for software graduates, enrollment in software degrees in Country C doubles. Only a small share of the new graduates leave. Which idea does this support?", options:[
-     {t:"Brain drain", why:"Brain drain stresses loss of skilled people. Here the chance to emigrate has increased the number of skilled people, and most stay."},
-     {t:"Brain gain (the incentive effect)", ok:true, why:"Correct. When a qualification can pay well abroad, more people study for it. If not all leave, the home country can end up with more skilled people."},
-     {t:"Brain waste", why:"Brain waste is skilled migrants working far below their training. Nothing here describes graduates in the wrong jobs."},
-     {t:"The migration hump at middle incomes", why:"The migration hump describes emigration rising and then falling as incomes grow. This case is about how emigration chances change education choices."}]},
+     {t:"Brain drain", why:"Brain drain is about losing skilled people. In Country C, the chance to emigrate has increased the number of skilled people, and most of them stay."},
+     {t:"Brain gain (the incentive effect)", ok:true, why:"When a qualification can pay well abroad, more people study for it. If not all of them leave, the home country can end up with more skilled people."},
+     {t:"Brain waste", why:"Brain waste means that skilled migrants work far below their training. The text doesn’t say that any graduates are in the wrong jobs."},
+     {t:"The migration hump at middle incomes", why:"The migration hump describes emigration rising and then falling as incomes grow. In Country C, the chance to emigrate changes what people choose to study."}]},
    {id:"e4u20-cp08", lesson:"e4u20-l11", level:2, q:"As droughts grow worse in a district, better-off families move to nearby towns. The poorest households cannot afford to leave, though staying is becoming dangerous. What do researchers call the poorest households?", options:[
-     {t:"Climate refugees under the 1951 Convention", why:"They haven’t left, and “climate refugee” isn’t a legal category under the 1951 Convention."},
-     {t:"A planned relocation", why:"Planned relocation is an organized move of a whole community. These households are unable to move at all."},
-     {t:"Circular migrants", why:"Circular migrants move back and forth repeatedly. These households can’t move."},
-     {t:"A trapped population", ok:true, why:"Right. The Foresight report (2011) warned of trapped populations: people too poor or constrained to leave places becoming more dangerous."}]},
+     {t:"Climate refugees under the 1951 Convention", why:"The poorest households haven’t left. Also, “climate refugee” isn’t a legal category under the 1951 Convention."},
+     {t:"A planned relocation", why:"Planned relocation is the organized move of a whole community. These households can’t move at all."},
+     {t:"Circular migrants", why:"Circular migrants move back and forth repeatedly, but these households can’t move."},
+     {t:"A trapped population", ok:true, why:"The Foresight report (2011) warned about trapped populations. These are people who are too poor or constrained to leave places that are becoming more dangerous."}]},
    {id:"e4u20-cp09", lesson:"e4u20-l9", level:3, q:"Two equally poor villages suffer the same drought. Many people leave Village X; almost nobody leaves Village Y. Village X has a new road to the city and many relatives already living there. What explains the difference best?", options:[
-     {t:"The push factors must have been stronger in Village X", why:"The drought and poverty were the same. Push–pull can’t explain why the same push leads to different outcomes."},
-     {t:"People in Village Y lack initiative", why:"Staying isn’t a sign of lacking initiative. Many people want to move but can’t, and others choose to stay."},
-     {t:"Ravenstein’s laws say drought always causes migration", why:"Ravenstein’s patterns are generalizations, not laws of nature. He did not say that drought always causes migration."},
-     {t:"The road and contacts give people in X the capability to move, which push–pull alone can’t explain", ok:true, why:"Correct. Networks lower costs and risks, and roads make moving possible. Migration needs capabilities as well as reasons, the gap in simple push–pull thinking."}]},
+     {t:"The push factors must have been stronger in Village X", why:"The drought and the poverty were the same in both villages. Push–pull thinking can’t explain why the same push has different results."},
+     {t:"People in Village Y lack initiative", why:"People who stay don’t necessarily lack initiative. Many want to move but can’t, and others choose to stay."},
+     {t:"Ravenstein’s laws say drought always causes migration", why:"Ravenstein’s patterns are generalizations, not laws of nature. He didn’t say that drought always causes migration."},
+     {t:"The road and contacts give people in X the capability to move, which push–pull alone can’t explain", ok:true, why:"Contacts lower the costs and risks, and a road makes the trip possible. People need capabilities to move as well as reasons, and simple push–pull thinking leaves that out."}]},
    {id:"e4u20-cp10", lesson:"e4u20-l3", level:3, q:"In a village, families with migrants abroad build brick houses. Families without migrants begin to feel poor and send someone too. Within a decade, going abroad has become the normal step after school. Which pair of ideas describes this?", options:[
-     {t:"Neoclassical wage convergence, and the migration hump", why:"Nothing here is about wages evening out or national income levels. The change comes from comparisons and changing norms inside the village."},
-     {t:"Relative deprivation, feeding cumulative causation and a culture of migration", ok:true, why:"Right. Stark and Taylor’s relative deprivation explains why non-migrant families feel poorer. Massey’s cumulative causation explains how each move makes later moves more likely, until migration becomes a normal step."},
-     {t:"The dual labor market, and brain gain", why:"The dual labor market is about employers’ demand at the destination, and brain gain is about education incentives. Neither describes this village process."},
-     {t:"Push–pull, and step migration", why:"Push–pull lists factors but doesn’t explain how migration feeds itself. Step migration is about moving in stages."}]},
+     {t:"Neoclassical wage convergence, and the migration hump", why:"The story doesn’t mention wages evening out or national income levels. The village changes because families compare themselves with each other, and because norms shift."},
+     {t:"Relative deprivation, feeding cumulative causation and a culture of migration", ok:true, why:"Stark and Taylor’s relative deprivation explains why families without migrants feel poorer. Massey’s cumulative causation explains how each move makes later moves more likely, until migration becomes a normal step."},
+     {t:"The dual labor market, and brain gain", why:"The dual labor market is about employers’ demand at the destination, and brain gain is about reasons to study. Neither one describes what is happening in this village."},
+     {t:"Push–pull, and step migration", why:"Push–pull lists factors but doesn’t explain how migration feeds itself. Step migration means moving in stages."}]},
    {id:"e4u20-cp11", lesson:"e4u20-l4", level:3, q:"A low-income country builds roads and schools. Over 15 years, average income rises from about US$2,000 to US$4,000 a year (PPP), and emigration rises too. Which interpretation is most careful?", options:[
-     {t:"Development has failed in this country, so people are leaving to escape it", why:"Rising emigration at low incomes does not mean that development failed. It often comes with rising incomes and education."},
-     {t:"It disproves the migration hump, which says emigration falls as incomes rise", why:"The hump says emigration first rises with income in poor countries and slows only after about US$5,000 (PPP). A rise between US$2,000 and US$4,000 is what it predicts."},
-     {t:"Emigration rose because the poorest people are the most likely to move abroad", why:"The poorest rarely move furthest, because moving costs money and needs contacts and documents."},
-     {t:"It fits the hump’s rising side, but a cross-country pattern can’t forecast one country", ok:true, why:"Yes. At low incomes, development raises both capabilities (what people can do) and aspirations (what they hope for). But the hump comes mostly from comparing countries, and a pattern across countries doesn’t automatically show what one country will do over time."}]},
+     {t:"Development has failed in this country, so people are leaving to escape it", why:"When emigration rises at low incomes, it doesn’t mean that development has failed. It often rises together with incomes and education."},
+     {t:"It disproves the migration hump, which says emigration falls as incomes rise", why:"The hump says that in poor countries emigration first rises with income, and slows only after about US$5,000 (PPP). So it predicts a rise between US$2,000 and US$4,000."},
+     {t:"Emigration rose because the poorest people are the most likely to move abroad", why:"The poorest people rarely move the farthest, because moving takes money, contacts and documents."},
+     {t:"It fits the hump’s rising side, but a cross-country pattern can’t forecast one country", ok:true, why:"At low incomes, development raises both capabilities (what people can do) and aspirations (what they hope for). But the hump comes mostly from comparing countries, and a pattern across countries doesn’t automatically show what one country will do over time."}]},
    {id:"e4u20-cp12", lesson:"e4u20-l11", level:3, q:"After floods destroy their crops, a family sends one son to work in the capital while the others stay and rebuild. The money he sends pays for repairs and seed. Which combination of ideas fits best?", options:[
-     {t:"The environment as one driver among several, with the household spreading risk (NELM)", ok:true, why:"Right. The floods combined with the family’s need for income. Sending one member to earn elsewhere, with remittances supporting those who stay, is NELM’s household strategy. And the move is internal, as most such moves are."},
-     {t:"He is a climate refugee under the 1951 Convention", why:"Floods are not persecution for a Convention reason, and he hasn’t left his country. “Climate refugee” isn’t a legal category."},
-     {t:"A neoclassical choice in which the floods played no part", why:"The floods clearly shaped the decision. Neoclassical theory also pictures a lone individual, while here the family planned the move together."},
-     {t:"A planned relocation of the whole community", why:"Planned relocation moves a whole community. Here one person moved while the family stayed."}]}
+     {t:"The environment as one driver among several, with the household spreading risk (NELM)", ok:true, why:"The floods came together with the family’s need for income. In NELM, a household may send one member to earn money elsewhere and support those who stay. The son also moved within his country, as most people do in such cases."},
+     {t:"He is a climate refugee under the 1951 Convention", why:"Floods aren’t persecution for a Convention reason, and the son hasn’t left his country. “Climate refugee” isn’t a legal category."},
+     {t:"A neoclassical choice in which the floods played no part", why:"The floods clearly shaped the decision. Also, neoclassical theory looks at one person deciding alone, but this family planned the move together."},
+     {t:"A planned relocation of the whole community", why:"In a planned relocation, a whole community moves. Here, one person moved and the family stayed."}]}
   ],
   codex:[
    {id:"why-people-move", title:"Why people move: theories of migration", aka:["migration theory","theories of migration","migration drivers"], tags:["migration","theory","foundations"],
@@ -1779,380 +1779,380 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e4u20-l1) ---- */
    {id:"e4u20-q01", lesson:"e4u20-l1", level:1, q:"What data did Ravenstein use for his 1885 “laws of migration”?", options:[
-     {t:"The 1881 UK census of birthplaces and residences", ok:true, why:"Correct. Comparing where people were born and where they lived let him see who had moved and how far."},
-     {t:"Surveys asking people why they wanted to emigrate", why:"He worked from census records, not surveys of intentions."},
-     {t:"Passenger lists from ships crossing the Atlantic", why:"His 1885 paper was about movement within the United Kingdom, using census data."},
-     {t:"UN migration statistics", why:"The UN didn’t exist until 1945; Ravenstein wrote in the 1880s."}]},
+     {t:"The 1881 UK census of birthplaces and residences", ok:true, why:"Ravenstein compared where people were born with where they lived. This let him see who had moved and how far."},
+     {t:"Surveys asking people why they wanted to emigrate", why:"Ravenstein worked from census records. He didn’t ask people about their plans."},
+     {t:"Passenger lists from ships crossing the Atlantic", why:"Ravenstein’s 1885 paper was about movement within the United Kingdom, and it used census data."},
+     {t:"UN migration statistics", why:"The UN didn’t exist until 1945, and Ravenstein wrote in the 1880s."}]},
    {id:"e4u20-q02", lesson:"e4u20-l1", level:2, q:"Mei moves from her village to the county town, and three years later from the town to the capital. Which of Ravenstein’s patterns does this show?", options:[
-     {t:"Step migration", ok:true, why:"Right. She moves in stages, village to town to city."},
+     {t:"Step migration", ok:true, why:"Mei moves in stages, from village to town to city."},
      {t:"A counter-stream", why:"A counter-stream is a flow back the other way. Mei keeps moving toward bigger centers."},
-     {t:"Town people moving more than country people", why:"Ravenstein found the reverse: rural people moved more. And this is about one person’s stages, not a comparison."},
-     {t:"The economic motive coming first", why:"That pattern is about why people move. The question is about the stages of her move."}]},
+     {t:"Town people moving more than country people", why:"Ravenstein found the reverse: rural people moved more. Also, the question follows one person’s stages and doesn’t compare two groups."},
+     {t:"The economic motive coming first", why:"That pattern is about why people move. The question describes the stages of Mei’s move, not her reasons."}]},
    {id:"e4u20-q06", lesson:"e4u20-l1", level:2, q:"For decades, young people have moved from a mountain region to a coastal city. Recently, some retired city workers have moved to the mountain villages. In Ravenstein’s terms this is…", options:[
-     {t:"a counter-stream", ok:true, why:"Right. Each main stream tends to produce a smaller flow in the opposite direction."},
-     {t:"step migration", why:"Step migration is moving in stages toward bigger places; this is a flow back the other way."},
+     {t:"a counter-stream", ok:true, why:"Each main stream tends to produce a smaller flow in the opposite direction. Here, the retired workers are that smaller flow."},
+     {t:"step migration", why:"Step migration means moving in stages toward bigger places. These retired workers are going back the other way."},
      {t:"long-distance migrants heading for big centers", why:"These retirees are moving away from the big center, not toward it."},
-     {t:"migration growing with transport", why:"That pattern is about better transport making moves more common. Nothing here is about transport."}]},
+     {t:"migration growing with transport", why:"That pattern is about better transport making moves more common. The question doesn’t mention transport."}]},
    {id:"e4u20-q46", lesson:"e4u20-l1", level:2, q:"In an imaginary town, 300 of 1,000 residents were born elsewhere. Of those 300 newcomers, 210 were born in the same county. What share of the newcomers came from the same county?", options:[
-     {t:"70%", ok:true, why:"Right. 210 ÷ 300 × 100 = 70%. Divide by the newcomers, not by all residents."},
-     {t:"21%", why:"21% is 210 ÷ 1,000: you divided by all residents. The question asks about newcomers only."},
+     {t:"70%", ok:true, why:"210 ÷ 300 × 100 = 70%. You divide by the newcomers, not by all residents."},
+     {t:"21%", why:"You divided by all residents: 210 ÷ 1,000 is 21%. The question asks about newcomers only."},
      {t:"30%", why:"30% is the share of residents who are newcomers (300 ÷ 1,000)."},
-     {t:"90%", why:"90 is the number of newcomers from farther away (300 − 210), not a share."}]},
+     {t:"90%", why:"90 is a number of people, not a share. It’s how many newcomers came from farther away (300 − 210)."}]},
    {id:"e4u20-q47", lesson:"e4u20-l1", level:1, q:"Why do researchers today call Ravenstein’s “laws” generalizations rather than laws of nature?", options:[
-     {t:"They are patterns found in data, and some don’t hold in every time and place.", ok:true, why:"Right. Several still fit well, such as short moves outnumbering long ones, but others vary by region and period."},
-     {t:"Ravenstein made them up without any data.", why:"He drew them from census data on birthplace and residence."},
-     {t:"They have all been proven wrong.", why:"Several still fit well today, such as most moves being short."},
-     {t:"They only describe animals, not people.", why:"They describe human migration in census data."}]},
+     {t:"They are patterns found in data, and some don’t hold in every time and place.", ok:true, why:"Several of his patterns still fit well. For example, short moves still outnumber long ones. But others vary by region and period."},
+     {t:"Ravenstein made them up without any data.", why:"Ravenstein did have data. He used census records of birthplace and residence."},
+     {t:"They have all been proven wrong.", why:"Several of his patterns still fit well today. For example, most moves are short."},
+     {t:"They only describe animals, not people.", why:"Ravenstein’s patterns describe human migration. He found them in census data."}]},
    {id:"e4u20-q48", lesson:"e4u20-l1", level:3, q:"Dmitri notes that most newcomers to one big port city were born abroad. He says this proves Ravenstein wrong about short moves. What is the best reply?", options:[
-     {t:"One city doesn’t test a general pattern; look at moves across the whole country.", ok:true, why:"Right. Ravenstein himself said long-distance migrants head for big centers. The pattern is about all moves, most of which are short and inside the country."},
+     {t:"One city doesn’t test a general pattern; look at moves across the whole country.", ok:true, why:"Ravenstein himself said that long-distance migrants head for big centers. His pattern is about all moves, and most of those are short and inside the country."},
      {t:"He is right: one city is enough to disprove a pattern.", why:"A general pattern describes most moves. One unusual place doesn’t show what most movers do."},
-     {t:"Ravenstein only studied people born abroad.", why:"He studied everyone in the census, comparing birthplace and residence."},
+     {t:"Ravenstein only studied people born abroad.", why:"Ravenstein studied everyone in the census. He compared their birthplace with where they lived."},
      {t:"Big cities never attract long-distance migrants.", why:"Ravenstein found the opposite: long-distance migrants head for big centers."}]},
    /* ---- Lesson 2 (e4u20-l6) ---- */
    {id:"e4u20-q03", lesson:"e4u20-l6", level:1, q:"Which are the four sets of factors in Everett Lee’s 1966 model?", options:[
-     {t:"Origin, destination, intervening obstacles and personal factors", ok:true, why:"Correct. These are Lee’s four sets of factors."},
-     {t:"Wages, prices, taxes and interest rates", why:"These are economic numbers, not Lee’s categories."},
-     {t:"Distance, steps, streams and counter-streams", why:"These come from Ravenstein’s patterns, not Lee’s four sets of factors."},
-     {t:"Age, health, family and skills", why:"These are examples of just one of Lee’s sets: personal factors."}]},
+     {t:"Origin, destination, intervening obstacles and personal factors", ok:true, why:"Lee’s 1966 model is built from these four sets of factors."},
+     {t:"Wages, prices, taxes and interest rates", why:"Wages, prices, taxes and interest rates are economic numbers. They aren’t Lee’s categories."},
+     {t:"Distance, steps, streams and counter-streams", why:"Distance, steps and streams come from Ravenstein’s patterns, not from Lee’s four sets of factors."},
+     {t:"Age, health, family and skills", why:"Age, health, family and skills all belong to just one of Lee’s sets: personal factors."}]},
    {id:"e4u20-q04", lesson:"e4u20-l6", level:2, q:"Which change would **lower an intervening obstacle** between a village and a city?", options:[
-     {t:"A new, cheaper bus route between them", ok:true, why:"Right. The cost and difficulty of the journey stand between the two places. A cheaper route lowers that obstacle."},
-     {t:"Higher wages in the city", why:"That changes a factor at the destination, not an obstacle between the places."},
-     {t:"A villager turning 30", why:"Age is a personal factor."},
-     {t:"A failed harvest in the village", why:"That is a minus at the origin."}]},
+     {t:"A new, cheaper bus route between them", ok:true, why:"The cost and difficulty of the journey stand between the two places. A cheaper route makes that obstacle smaller."},
+     {t:"Higher wages in the city", why:"Higher wages change a factor at the destination. They don’t change an obstacle between the two places."},
+     {t:"A villager turning 30", why:"A person’s age is a personal factor in Lee’s model."},
+     {t:"A failed harvest in the village", why:"A failed harvest is a minus at the origin."}]},
    {id:"e4u20-q05", lesson:"e4u20-l6", level:3, q:"In a poor rural district, the poorest families migrate least, and middle-income families migrate most. What does this suggest about simple push–pull thinking?", options:[
-     {t:"It misses that moving needs resources, not just a push.", ok:true, why:"Right. The strongest “push” doesn’t mean people are able to move. This is one of the main critiques: moving costs money, contacts and documents."},
+     {t:"It misses that moving needs resources, not just a push.", ok:true, why:"A strong “push” doesn’t mean that people are able to move. Moving takes money, contacts and documents. This is one of the main critiques of push–pull thinking."},
      {t:"It proves push–pull is exactly right, because poverty pushes people out.", why:"If poverty alone pushed people out, the poorest would move most. Here they move least."},
-     {t:"It shows that poverty has nothing to do with migration.", why:"Poverty matters, but through both motives and constraints. The pattern shows constraints, not irrelevance."},
-     {t:"It shows Ravenstein’s step migration is wrong.", why:"The pattern is about who moves, not whether people move in steps."}]},
+     {t:"It shows that poverty has nothing to do with migration.", why:"Poverty does matter. It can give people a reason to move, but it can also hold them back, and that’s what you see in this district."},
+     {t:"It shows Ravenstein’s step migration is wrong.", why:"The question is about who moves. It doesn’t say whether people move in steps."}]},
    {id:"e4u20-q07", lesson:"e4u20-l6", level:1, q:"What does Lee’s model add by marking **pluses at the origin**?", options:[
-     {t:"That places of origin also hold people", ok:true, why:"Correct. Land, family, community and familiarity hold people. Origins don’t only push; they also keep people, which helps explain why most people stay."},
-     {t:"That everyone wants to leave home", why:"The pluses at origin show the opposite: things that make people want to stay."},
+     {t:"That places of origin also hold people", ok:true, why:"Land, family, community and familiar surroundings hold people in place. This helps explain why most people stay."},
+     {t:"That everyone wants to leave home", why:"The pluses at the origin show the opposite. They’re things that make people want to stay."},
      {t:"That destinations have no drawbacks at all", why:"Lee marks minuses at destinations too, such as high rents."},
-     {t:"That only rich people migrate", why:"The pluses describe places, not who is rich."}]},
+     {t:"That only rich people migrate", why:"The pluses describe places. They don’t say who is rich."}]},
    {id:"e4u20-q08", lesson:"e4u20-l6", level:3, q:"An earthquake destroys most homes in a town, and thousands of people leave. According to Lee’s idea of selection, how will the people who leave compare with the town’s population?", options:[
-     {t:"Fairly similar: when the minuses are overwhelming, there is little selection.", ok:true, why:"Right. Lee expected little selection when whole groups have to leave because of disaster or war."},
-     {t:"Much more educated, because only the most skilled people leave after a disaster", why:"Strong positive selection is what Lee expected for people answering attractions such as job offers, not for a disaster."},
-     {t:"Only people over 65", why:"Nothing in Lee’s model predicts that. A disaster affects all ages."},
-     {t:"Nobody will leave, because origins only hold people", why:"Origins have pluses and minuses. Here the minuses are overwhelming."}]},
+     {t:"Fairly similar: when the minuses are overwhelming, there is little selection.", ok:true, why:"Lee expected little selection when whole groups have to leave because of a disaster or a war."},
+     {t:"Much more educated, because only the most skilled people leave after a disaster", why:"Lee expected strong positive selection when people answer attractions such as job offers, not when they leave after a disaster."},
+     {t:"Only people over 65", why:"Lee’s model doesn’t predict that. A disaster affects people of all ages."},
+     {t:"Nobody will leave, because origins only hold people", why:"Origins have pluses and minuses. After this earthquake, the minuses are overwhelming."}]},
    {id:"e4u20-q09", lesson:"e4u20-l6", level:1, q:"What is the main critique researchers such as Skeldon and de Haas make of push–pull models?", options:[
-     {t:"They list factors without explaining how they combine.", ok:true, why:"Correct. Nor do they explain why some people move and others stay. Skeldon called push–pull “a platitude at best”; de Haas says it lacks a mechanism."},
-     {t:"They ignore distance completely.", why:"Distance is central to both Ravenstein and Lee."},
-     {t:"They only apply to refugees.", why:"Push–pull models are applied to all kinds of migration."},
-     {t:"They are far too mathematical for most readers to follow.", why:"Push–pull is usually criticized for being too simple, not too mathematical."}]},
+     {t:"They list factors without explaining how they combine.", ok:true, why:"Push–pull models also don’t explain why some people move and others stay. Skeldon called push–pull “a platitude at best”, and de Haas says it lacks a mechanism."},
+     {t:"They ignore distance completely.", why:"Distance is central to the work of both Ravenstein and Lee, so these models don’t ignore it."},
+     {t:"They only apply to refugees.", why:"Researchers apply push–pull models to all kinds of migration, not only to refugees."},
+     {t:"They are far too mathematical for most readers to follow.", why:"Critics usually say that push–pull is too simple, not too mathematical."}]},
    /* ---- Lesson 3 (e4u20-l2) ---- */
    {id:"e4u20-q10", lesson:"e4u20-l2", level:1, q:"According to neoclassical migration theory, what mainly drives labor migration?", options:[
-     {t:"Differences in wages between places", ok:true, why:"Correct. Workers move from low-wage to high-wage places when the expected gain outweighs the cost."},
-     {t:"The distance between birthplace and home", why:"Distance is one of Ravenstein’s patterns. The neoclassical view starts from wages."},
-     {t:"Personal factors such as age, on their own", why:"Age matters in the theory, because young people have more years to earn back the cost. But the main driver is the wage gap."},
-     {t:"Obstacles such as borders", why:"Obstacles add to the cost of moving. The driver in this theory is the wage gap."}]},
+     {t:"Differences in wages between places", ok:true, why:"In this theory, workers move from low-wage to high-wage places when the expected gain is bigger than the cost."},
+     {t:"The distance between birthplace and home", why:"Distance is one of Ravenstein’s patterns. Neoclassical theory starts from something else, wages."},
+     {t:"Personal factors such as age, on their own", why:"Age matters in the theory, because young people have more years to earn back the cost. But the main reason to move is the wage gap."},
+     {t:"Obstacles such as borders", why:"Obstacles add to the cost of moving. But in this theory, the main reason to move is the wage gap."}]},
    {id:"e4u20-q11", lesson:"e4u20-l2", level:2, q:"In the Harris–Todaro model, a city job pays 400 a month and 25% of newcomers find one. A farm worker earns 120. What is the expected city income, and what does the model predict?", options:[
-     {t:"100; the worker stays, because 100 is less than 120", ok:true, why:"Right. 400 × 0.25 = 100, which is below the farm wage of 120."},
-     {t:"400; the worker moves, because 400 is more than 120", why:"400 is the wage on offer. The model multiplies it by the 25% chance of getting a job."},
-     {t:"280; the worker moves", why:"280 is the wage gap (400 − 120), not the expected income."},
-     {t:"30; the worker stays", why:"30 is 120 × 0.25: the chance has been applied to the farm wage instead of the city wage."}]},
+     {t:"100; the worker stays, because 100 is less than 120", ok:true, why:"The expected city income is 400 × 0.25 = 100, and that’s below the farm wage of 120."},
+     {t:"400; the worker moves, because 400 is more than 120", why:"400 is the wage that city jobs pay. In the model, you multiply it by the 25% chance of getting a job."},
+     {t:"280; the worker moves", why:"You subtracted 120 from 400, so 280 is the wage gap. It isn’t the expected income."},
+     {t:"30; the worker stays", why:"You multiplied the farm wage by the chance of a job (120 × 0.25 = 30). Use the city wage instead."}]},
    {id:"e4u20-q49", lesson:"e4u20-l2", level:1, q:"What do economists mean by **human capital**?", options:[
-     {t:"The skills, knowledge and health that let a person earn", ok:true, why:"Correct. Sjaastad treated migration as an investment in human capital, with costs now and higher earnings later."},
-     {t:"The money a person keeps in a bank", why:"That is financial savings, not human capital."},
-     {t:"The number of people living in a capital city", why:"The term is about a person’s skills and health, not a city’s population."},
-     {t:"Machines and factories", why:"That is physical capital. Human capital is what a person can do."}]},
+     {t:"The skills, knowledge and health that let a person earn", ok:true, why:"Sjaastad treated migration as an investment in human capital. You pay the costs now and earn more later."},
+     {t:"The money a person keeps in a bank", why:"Money in the bank is financial savings, not human capital."},
+     {t:"The number of people living in a capital city", why:"Human capital has nothing to do with a capital city. The term is about a person’s skills and health."},
+     {t:"Machines and factories", why:"Machines and factories are physical capital. Human capital is what a person can do."}]},
    {id:"e4u20-q50", lesson:"e4u20-l2", level:2, q:"Practice figures. Lucía earns 140 a month in her village. City jobs pay 250 a month, and 60% of newcomers find one. In the simple Harris–Todaro model, what is her expected city income, and what does the model predict?", options:[
-     {t:"150; she moves, because 150 is more than 140", ok:true, why:"Right. 250 × 0.6 = 150, which is a little above her village income of 140."},
-     {t:"250; she moves, because the city wage is higher", why:"The model uses expected income: the wage times the chance of a job, not the wage alone."},
-     {t:"84; she stays", why:"84 is 140 × 0.6: the chance was applied to the village wage instead of the city wage."},
-     {t:"110; she moves", why:"110 is the wage gap (250 − 140), not the expected income."}]},
+     {t:"150; she moves, because 150 is more than 140", ok:true, why:"Her expected city income is 250 × 0.6 = 150, a little more than the 140 she earns in her village."},
+     {t:"250; she moves, because the city wage is higher", why:"The model doesn’t use the city wage alone. It uses expected income, which is the wage times the chance of a job."},
+     {t:"84; she stays", why:"You multiplied her village wage by the chance of a job (140 × 0.6 = 84). Use the city wage instead."},
+     {t:"110; she moves", why:"You subtracted 140 from 250, so 110 is the wage gap. It isn’t the expected income."}]},
    {id:"e4u20-q51", lesson:"e4u20-l2", level:3, q:"City jobs pay 500 and farm work pays 150, so the break-even chance is 30%. In one year, only 20% of newcomers find a city job. What does the simple model predict, and why?", options:[
-     {t:"Fewer people move, because expected city income (100) is below the farm wage", ok:true, why:"Right. 500 × 0.2 = 100, which is below 150. The chance is below the break-even point, so the model predicts staying."},
-     {t:"More people move, because 500 is far above 150", why:"The model compares expected income, not the wage on offer."},
-     {t:"Nothing changes, because the chance of finding a job doesn’t matter in the model", why:"In the Harris–Todaro model the chance of a job is half of the calculation."},
-     {t:"Everyone moves, because 20% is above zero", why:"Any chance above zero isn’t enough. It must be above the break-even chance of 30%."}]},
+     {t:"Fewer people move, because expected city income (100) is below the farm wage", ok:true, why:"The expected city income is 500 × 0.2 = 100, which is below 150. The chance is also below the break-even point, so the model predicts that people stay."},
+     {t:"More people move, because 500 is far above 150", why:"The model doesn’t compare the wage that city jobs pay. It compares expected income."},
+     {t:"Nothing changes, because the chance of finding a job doesn’t matter in the model", why:"The chance of a job matters a lot in the Harris–Todaro model. You multiply the city wage by it."},
+     {t:"Everyone moves, because 20% is above zero", why:"A chance above zero isn’t enough. It must be above the break-even chance of 30%."}]},
    {id:"e4u20-q52", lesson:"e4u20-l2", level:2, q:"In the wage-gap view, workers move from low-wage to high-wage places. Which way does the theory say capital (money to invest, machines, factories) tends to move?", options:[
-     {t:"The other way: toward places where workers are plentiful and wages are low", ok:true, why:"Right. Capital is scarce in low-wage places, so it can earn more there. Workers and capital move in opposite directions."},
+     {t:"The other way: toward places where workers are plentiful and wages are low", ok:true, why:"Capital is scarce in low-wage places, so it can earn more there. In this theory, workers and capital move in opposite directions."},
      {t:"In the same direction as the workers", why:"The theory says capital tends to move the other way, toward low-wage places."},
-     {t:"Nowhere: capital never moves", why:"The theory expects capital to move, toward places where it is scarce."},
-     {t:"Only to rural villages in rich countries", why:"The theory is about scarce and plentiful capital, not about villages in rich countries."}]},
+     {t:"Nowhere: capital never moves", why:"The theory does expect capital to move. It goes toward places where it’s scarce."},
+     {t:"Only to rural villages in rich countries", why:"The theory compares places where capital is scarce with places where there’s plenty of it. It isn’t about villages in rich countries."}]},
    /* ---- Lesson 4 (e4u20-l7) ---- */
    {id:"e4u20-q12", lesson:"e4u20-l7", level:1, q:"Who launched the “new economics of labor migration” in 1985?", options:[
-     {t:"Oded Stark and David Bloom", ok:true, why:"Correct. Their 1985 article in the American Economic Review set out NELM."},
-     {t:"John Harris and Michael Todaro", why:"They built the expected-income model (1970), part of the wage-gap view."},
+     {t:"Oded Stark and David Bloom", ok:true, why:"Stark and Bloom set out NELM in a 1985 article in the American Economic Review."},
+     {t:"John Harris and Michael Todaro", why:"Harris and Todaro built the expected-income model (1970), which is part of the wage-gap view."},
      {t:"Everett Lee", why:"Lee wrote “A Theory of Migration” (1966), the push–pull model."},
      {t:"Larry Sjaastad", why:"Sjaastad treated migration as an investment in human capital (1962)."}]},
    {id:"e4u20-q13", lesson:"e4u20-l7", level:2, q:"Amara’s family farms cocoa. Prices swing wildly and there is no crop insurance, so the family pays for her brother to work in a city. Which theory fits best?", options:[
-     {t:"NELM: the household spreads its risk", ok:true, why:"Right. The household places a member in a different labor market. Missing insurance and risk-spreading are NELM’s central ideas."},
-     {t:"The wage-gap view, with one person deciding alone", why:"Here the family decides and pays, and the aim is to spread risk as well as to earn more."},
-     {t:"Ravenstein’s step migration", why:"Step migration is about moving in stages. This is about why a family sends someone."},
-     {t:"Ravenstein’s counter-stream of returning migrants", why:"A counter-stream is a return flow; this is a family strategy for sending someone out."}]},
+     {t:"NELM: the household spreads its risk", ok:true, why:"The family places one member in a different labor market. NELM’s central ideas are missing insurance and households that spread their risk."},
+     {t:"The wage-gap view, with one person deciding alone", why:"In Amara’s family, the whole family decides and pays. They want to spread risk as well as earn more."},
+     {t:"Ravenstein’s step migration", why:"Step migration means moving in stages. The question is about why a family sends someone."},
+     {t:"Ravenstein’s counter-stream of returning migrants", why:"A counter-stream is a return flow. Amara’s family is sending someone out as part of a plan."}]},
    {id:"e4u20-q14", lesson:"e4u20-l7", level:3, q:"Suppose researchers find that households in a village are more likely to send a migrant after neighbors build houses with remittances, even when their own income hasn’t changed. Which idea explains this?", options:[
-     {t:"Relative deprivation", ok:true, why:"Right. Stark and Taylor argued that feeling poorer compared with others can motivate migration."},
-     {t:"Absolute poverty", why:"Their income hasn’t changed, so it isn’t absolute poverty that has shifted, but the comparison."},
-     {t:"Expected income", why:"Expected income is the city wage times the chance of a job. Nothing about jobs changed here."},
-     {t:"Step migration", why:"Step migration is about moving in stages, not about why households decide to send someone."}]},
+     {t:"Relative deprivation", ok:true, why:"Stark and Taylor argued that people may migrate because they feel poorer compared with others."},
+     {t:"Absolute poverty", why:"These households have the same income as before, so absolute poverty hasn’t changed. What changed is how they compare with their neighbors."},
+     {t:"Expected income", why:"Expected income is the city wage times the chance of a job. Neither of these changed in this village."},
+     {t:"Step migration", why:"Step migration means moving in stages. It doesn’t explain why households decide to send someone."}]},
    {id:"e4u20-q53", lesson:"e4u20-l7", level:1, q:"According to NELM, which missing things in many rural areas make migration a useful family strategy?", options:[
-     {t:"Crop insurance, unemployment benefits and bank loans for small farmers", ok:true, why:"Right. Without these, one bad year can ruin a family. A member earning elsewhere does the job of insurance and a loan."},
-     {t:"Roads and buses", why:"Transport affects the cost of moving, but NELM’s point is about missing insurance and credit."},
+     {t:"Crop insurance, unemployment benefits and bank loans for small farmers", ok:true, why:"Without insurance, benefits or loans, one bad year can ruin a family. Money from a member who works elsewhere can protect the family instead."},
+     {t:"Roads and buses", why:"Roads and buses affect the cost of moving, but NELM’s point is about missing insurance and credit."},
      {t:"Schools and teachers", why:"Remittances can pay school fees, but NELM’s argument is about missing insurance and credit."},
      {t:"Census records", why:"Census records measure migration. They aren’t part of NELM’s argument."}]},
    {id:"e4u20-q54", lesson:"e4u20-l7", level:2, q:"Practice figures. In a drought year a family farm earns 500, and a daughter abroad sends 1,500. What share of the family’s income comes from her that year?", options:[
-     {t:"75%", ok:true, why:"Right. 1,500 ÷ (500 + 1,500) × 100 = 1,500 ÷ 2,000 × 100 = 75%."},
-     {t:"300%", why:"300% is 1,500 ÷ 500 × 100: you divided by the farm income only, not the total."},
+     {t:"75%", ok:true, why:"The family’s total income is 500 + 1,500 = 2,000. Her share is 1,500 ÷ 2,000 × 100 = 75%."},
+     {t:"300%", why:"You divided by the farm income only: 1,500 ÷ 500 × 100 is 300%. Divide by the family’s total income."},
      {t:"25%", why:"25% is the farm’s share. The question asks for the daughter’s share."},
-     {t:"33%", why:"33% is 500 ÷ 1,500 × 100. Divide her money by the total income."}]},
+     {t:"33%", why:"You divided the farm income by her money (500 ÷ 1,500 × 100 is about 33). Divide her money by the total income."}]},
    {id:"e4u20-q55", lesson:"e4u20-l7", level:3, q:"Why can relative deprivation make migration spread through a village over time?", options:[
-     {t:"Each family that gains makes others feel poorer, so they send someone too.", ok:true, why:"Right. As income gaps open inside the village, more families feel left behind, and the motive spreads."},
-     {t:"Remittances make everyone in the village equally rich.", why:"The opposite: remittances open gaps between families with and without migrants."},
-     {t:"Families stop comparing themselves with neighbors.", why:"The idea depends on families comparing themselves with neighbors."},
-     {t:"Families without migrants become poorer in absolute terms, so they have to leave.", why:"Their income may not change at all. What changes is the comparison."}]},
+     {t:"Each family that gains makes others feel poorer, so they send someone too.", ok:true, why:"When some families get richer, the gaps inside the village grow. More families then feel left behind and have the same reason to send someone."},
+     {t:"Remittances make everyone in the village equally rich.", why:"Remittances do the opposite. They open gaps between families with migrants and families without."},
+     {t:"Families stop comparing themselves with neighbors.", why:"Relative deprivation needs the comparison. If families stopped looking at their neighbors, they wouldn’t feel poorer."},
+     {t:"Families without migrants become poorer in absolute terms, so they have to leave.", why:"The income of these families may not change at all. They only feel poorer when they compare themselves with others."}]},
    /* ---- Lesson 5 (e4u20-l8) ---- */
    {id:"e4u20-q15", lesson:"e4u20-l8", level:1, q:"In Piore’s dual labor market theory, what is the **secondary sector**?", options:[
-     {t:"Insecure, low-paid, low-status jobs", ok:true, why:"Correct. These jobs offer few prospects. Piore argued rich economies have a permanent demand for workers in these jobs."},
-     {t:"The farming sector in poor countries", why:"Piore’s sectors are inside the labor markets of rich industrial economies."},
-     {t:"Secure, well-paid professional jobs", why:"That describes the primary sector."},
-     {t:"Jobs in government", why:"The split is by security, pay and status, not by public versus private employer."}]},
+     {t:"Insecure, low-paid, low-status jobs", ok:true, why:"These jobs offer few prospects. Piore argued that rich economies have a permanent demand for workers to fill them."},
+     {t:"The farming sector in poor countries", why:"Piore was describing the labor markets of rich industrial economies. Both of his sectors are found there."},
+     {t:"Secure, well-paid professional jobs", why:"Secure, well-paid professional jobs belong to the primary sector."},
+     {t:"Jobs in government", why:"Piore divides jobs by security, pay and status. It doesn’t matter whether the employer is public or private."}]},
    {id:"e4u20-q16", lesson:"e4u20-l8", level:2, q:"Why, according to Piore, don’t employers simply raise wages in low-status jobs to attract local workers?", options:[
-     {t:"Wages signal status, so pay would rise all up the ladder.", ok:true, why:"Right. Raising pay at the bottom would push up pay all the way up the job ladder. Piore called this structural inflation; recruiting migrants avoids it."},
-     {t:"Because the law forbids raising wages", why:"Piore’s argument is about the structure of pay and status, not a legal ban."},
-     {t:"Because local workers don’t need money", why:"Local workers need income; they avoid low-status jobs for reasons of status and identity."},
-     {t:"Because migrants always demand higher wages than local workers", why:"Piore argued the opposite: target-earning migrants may accept low-status jobs."}]},
+     {t:"Wages signal status, so pay would rise all up the ladder.", ok:true, why:"If employers raised pay at the bottom, pay would go up all along the job ladder. Piore called this structural inflation. Employers avoid it by recruiting migrants."},
+     {t:"Because the law forbids raising wages", why:"Piore’s argument is about how pay and status are connected. He doesn’t mean a legal ban."},
+     {t:"Because local workers don’t need money", why:"Local workers do need income. They avoid low-status jobs for reasons of status and identity."},
+     {t:"Because migrants always demand higher wages than local workers", why:"Piore argued the opposite: migrants who want to earn a certain amount may accept low-status jobs."}]},
    {id:"e4u20-q17", lesson:"e4u20-l8", level:2, q:"Large numbers of migrants from one country move to the country that once ruled it as a colony, sharing its language. Which theory gives this the most weight?", options:[
-     {t:"Historical-structural (world-systems) theory", ok:true, why:"Right. These views stress colonial ties, language, trade and investment as links that channel migration."},
-     {t:"Neoclassical micro theory", why:"It focuses on individual wage calculations, not historical links between countries."},
+     {t:"Historical-structural (world-systems) theory", ok:true, why:"Historical-structural theories stress colonial ties, language, trade and investment. These links guide where migrants go."},
+     {t:"Neoclassical micro theory", why:"Neoclassical micro theory focuses on how one person weighs up wages, not on historical links between countries."},
      {t:"NELM", why:"NELM focuses on household risk and income, not colonial history."},
-     {t:"Ravenstein’s step migration", why:"Step migration is about stages of movement, not colonial links."}]},
+     {t:"Ravenstein’s step migration", why:"Step migration is about the stages of a move, not about colonial links."}]},
    {id:"e4u20-q56", lesson:"e4u20-l8", level:1, q:"Which is an example of a state recruiting migrant workers, as described in this lesson?", options:[
-     {t:"West Germany’s recruitment agreements with Italy (1955) and Turkey (1961)", ok:true, why:"Correct. West Germany recruited “guest workers” from 1955 and stopped in 1973."},
-     {t:"Ravenstein’s 1885 paper", why:"That was a study of census data, not a recruitment scheme."},
-     {t:"A family paying for a son’s journey to the city", why:"That is a household decision, not a state recruiting workers."},
-     {t:"A village sending news to a city through a network", why:"That describes a network, not state recruitment."}]},
+     {t:"West Germany’s recruitment agreements with Italy (1955) and Turkey (1961)", ok:true, why:"West Germany recruited “guest workers” from 1955 and stopped in 1973."},
+     {t:"Ravenstein’s 1885 paper", why:"Ravenstein’s paper was a study of census data. No workers were recruited."},
+     {t:"A family paying for a son’s journey to the city", why:"The family makes that decision, so no state is recruiting workers."},
+     {t:"A village sending news to a city through a network", why:"A village and a city that share news are part of a network. No state is recruiting workers there."}]},
    {id:"e4u20-q57", lesson:"e4u20-l8", level:2, q:"Many migrants from Algeria, Morocco and Senegal went to France. What does the historical-structural view point to as part of the reason?", options:[
-     {t:"Colonial ties that left a shared language, schools and transport routes", ok:true, why:"Right. Historical links between places guide where migrants go."},
-     {t:"France being the nearest country to each of them", why:"Distance alone doesn’t explain it. The shared colonial history does much of the work."},
-     {t:"Each migrant’s personal calculation of expected income, and nothing else", why:"That is the wage-gap view. The historical-structural view looks at history and the world economy."},
-     {t:"Families spreading risk", why:"That is NELM’s focus, not the historical-structural view."}]},
+     {t:"Colonial ties that left a shared language, schools and transport routes", ok:true, why:"Historical links between places help guide where migrants go."},
+     {t:"France being the nearest country to each of them", why:"Distance alone doesn’t explain where these migrants went. Their countries’ shared colonial history with France explains much of it."},
+     {t:"Each migrant’s personal calculation of expected income, and nothing else", why:"That’s how the wage-gap view would explain it. The historical-structural view looks at history and the world economy."},
+     {t:"Families spreading risk", why:"NELM focuses on families that spread risk. The historical-structural view doesn’t."}]},
    {id:"e4u20-q58", lesson:"e4u20-l8", level:2, q:"In her work on “global cities”, what did Saskia Sassen argue such cities need?", options:[
-     {t:"Both highly paid professionals and many low-paid service workers", ok:true, why:"Right. Finance and business create top jobs, and also demand for cleaners, cooks, carers and couriers, many of them migrants."},
+     {t:"Both highly paid professionals and many low-paid service workers", ok:true, why:"Finance and business create top jobs. They also create demand for cleaners, cooks, carers and couriers, and many of these workers are migrants."},
      {t:"Only highly paid professionals", why:"Sassen stressed that the same economy also creates many low-paid service jobs."},
-     {t:"No migrant workers at all", why:"She argued global cities draw in migrant workers at both ends of the job ladder."},
-     {t:"Only farm workers", why:"Her argument was about service and professional work in big cities."}]},
+     {t:"No migrant workers at all", why:"Sassen argued that global cities attract migrant workers at both ends of the job ladder."},
+     {t:"Only farm workers", why:"Sassen wrote about service and professional work in big cities, not about farming."}]},
    /* ---- Lesson 6 (e4u20-l3) ---- */
    {id:"e4u20-q18", lesson:"e4u20-l3", level:3, q:"A critic says: “Neoclassical theory predicts that migration should stop once wages are equal, yet migration often continues after wage gaps shrink.” Which theories in this unit help explain continued migration?", options:[
-     {t:"Network and cumulative causation theories", ok:true, why:"Right. Ties built up over time keep lowering the cost of moving. Once networks exist, migration can continue even when the original wage gap has narrowed (Lesson 6)."},
-     {t:"Only Ravenstein’s laws, because they are laws of nature", why:"Ravenstein’s patterns are generalizations, not laws, and don’t explain persistence."},
-     {t:"No theory can explain it", why:"Network theory and cumulative causation were developed partly to explain persistence."},
-     {t:"The Harris–Todaro model, because it says wages never matter", why:"Harris–Todaro is about expected wages; it says wages matter a great deal."}]},
+     {t:"Network and cumulative causation theories", ok:true, why:"Over time, ties between people keep lowering the cost of moving. Once networks exist, migration can continue even when the original wage gap has narrowed (Lesson 6)."},
+     {t:"Only Ravenstein’s laws, because they are laws of nature", why:"Ravenstein’s patterns are generalizations, not laws of nature. They also don’t explain why migration continues."},
+     {t:"No theory can explain it", why:"Researchers developed two of the theories in this unit partly to explain why migration continues."},
+     {t:"The Harris–Todaro model, because it says wages never matter", why:"The Harris–Todaro model is about expected wages, so it says that wages matter a great deal."}]},
    {id:"e4u20-q19", lesson:"e4u20-l3", level:1, q:"What is a migration network?", options:[
-     {t:"Personal ties linking migrants and non-migrants", ok:true, why:"Correct. Ties of family, friendship and shared community link migrants, former migrants and non-migrants. This follows Massey and colleagues’ 1993 description."},
-     {t:"A government database of migrants", why:"A network here means personal ties, not a database."},
-     {t:"A computer network used by border agencies to track people", why:"The term is about social ties, not technology."},
-     {t:"An international treaty on migration", why:"Treaties are legal agreements between states, not personal ties."}]},
+     {t:"Personal ties linking migrants and non-migrants", ok:true, why:"Family, friendship and shared community link migrants, former migrants and non-migrants. Massey and colleagues described networks this way in 1993."},
+     {t:"A government database of migrants", why:"In migration studies, a network isn’t a database. The word means personal ties."},
+     {t:"A computer network used by border agencies to track people", why:"A migration network is made of social ties, not of technology."},
+     {t:"An international treaty on migration", why:"A treaty is a legal agreement between states. A network is made of personal ties."}]},
    {id:"e4u20-q20", lesson:"e4u20-l3", level:2, q:"Sione moves to Auckland and stays with his aunt, who found him a job at her workplace. Next year he helps his friend do the same. This is an example of…", options:[
-     {t:"chain migration", ok:true, why:"Right. Housing and work arranged through personal ties with earlier migrants, then passed on."},
-     {t:"step migration", why:"Step migration is moving in stages, village to town to city. This is about how the move was arranged."},
+     {t:"chain migration", ok:true, why:"Sione got his room and his job through his aunt, who had migrated earlier. Then he did the same for his friend, so the chain continues."},
+     {t:"step migration", why:"Step migration means moving in stages, village to town to city. Sione’s story is about how his move was arranged."},
      {t:"a counter-stream", why:"A counter-stream is a flow back the other way. Sione and his friend move in the same direction."},
-     {t:"relative deprivation", why:"Relative deprivation is feeling poorer than neighbors. Nothing here is about comparison."}]},
+     {t:"relative deprivation", why:"Relative deprivation means feeling poorer than your neighbors. Sione doesn’t compare himself with anyone."}]},
    {id:"e4u20-q21", lesson:"e4u20-l3", level:1, q:"Who applied the idea of cumulative causation to migration in 1990?", options:[
-     {t:"Douglas Massey", ok:true, why:"Correct. Massey (1990, *Population Index*) built on Gunnar Myrdal’s 1957 concept."},
+     {t:"Douglas Massey", ok:true, why:"Massey (1990, *Population Index*) built on a concept that Gunnar Myrdal introduced in 1957."},
      {t:"E. G. Ravenstein", why:"Ravenstein wrote in the 1880s, about distance and steps."},
      {t:"Oded Stark", why:"Stark is known for the new economics of labor migration and relative deprivation."},
      {t:"Everett Lee", why:"Lee wrote the 1966 push–pull model."}]},
    {id:"e4u20-q22", lesson:"e4u20-l3", level:2, q:"Which of these is a mechanism of **cumulative causation**?", options:[
-     {t:"In a village where many have left, going abroad becomes a normal step into adulthood.", ok:true, why:"Right. A culture of migration is one of the mechanisms Massey and colleagues describe."},
-     {t:"A government builds a seawall that lets a village stay.", why:"That reduces the need to move; it isn’t migration feeding itself."},
-     {t:"The wage gap between two places narrows.", why:"That would reduce one reason to move. It isn’t migration feeding itself."},
-     {t:"A census records birthplaces.", why:"That is a way of measuring migration, not a cause of more migration."}]},
+     {t:"In a village where many have left, going abroad becomes a normal step into adulthood.", ok:true, why:"This is a culture of migration, one of the mechanisms that Massey and colleagues describe."},
+     {t:"A government builds a seawall that lets a village stay.", why:"A seawall gives people less reason to move. In cumulative causation, migration leads to more migration."},
+     {t:"The wage gap between two places narrows.", why:"A smaller wage gap takes away one reason to move. In cumulative causation, migration leads to more migration."},
+     {t:"A census records birthplaces.", why:"A census is a way of measuring migration. It doesn’t cause more migration."}]},
    {id:"e4u20-q23", lesson:"e4u20-l3", level:3, q:"Hein de Haas (2010) agreed that network theories explain a lot. What did he argue they are weaker at explaining?", options:[
-     {t:"Why migration slows down or stops", ok:true, why:"Right. Networks explain why migration continues, but not why it declines. Networks can also exclude newcomers or pass on news of hardship."},
-     {t:"Why migrants from one village go to the same city", why:"That is exactly what network theories explain well."},
-     {t:"Why contacts lower the cost of moving", why:"That is the core of network theory, and it explains it well."},
-     {t:"Why migration continues after the first pioneers", why:"Network theories explain this well. Their weakness is explaining decline."}]},
+     {t:"Why migration slows down or stops", ok:true, why:"Networks explain why migration continues, but not why it declines. They can also exclude newcomers or pass on news of hardship."},
+     {t:"Why migrants from one village go to the same city", why:"Network theories explain this well: people go where they already know someone."},
+     {t:"Why contacts lower the cost of moving", why:"Lower costs are the core of network theory, so the theory explains this well."},
+     {t:"Why migration continues after the first pioneers", why:"Network theories explain this well. They have more trouble explaining why migration declines."}]},
    {id:"e4u20-q24", lesson:"e4u20-l3", level:1, q:"Which geographer studied rural–urban migration in Africa as a system with feedback (1970)?", options:[
-     {t:"Akin Mabogunje", ok:true, why:"Correct. His 1970 article is a founding text of migration systems theory."},
+     {t:"Akin Mabogunje", ok:true, why:"Mabogunje’s 1970 article is a founding text of migration systems theory."},
      {t:"Douglas Massey", why:"Massey applied cumulative causation to migration (1990)."},
      {t:"Everett Lee", why:"Lee wrote the 1966 push–pull model."},
      {t:"Michael Piore", why:"Piore developed dual labor market theory."}]},
    /* ---- Lesson 7 (e4u20-l9) ---- */
    {id:"e4u20-q25", lesson:"e4u20-l9", level:1, q:"In de Haas’s framework, what are **migration capabilities**?", options:[
-     {t:"People’s freedom to move: no obstacles, and the means to act", ok:true, why:"Correct. Freedom from obstacles is negative liberty; the means to act is positive liberty. De Haas draws on Isaiah Berlin’s two liberties and on Sen’s capabilities."},
-     {t:"People’s wish to move", why:"That is aspirations, the other half of the framework."},
-     {t:"A country’s border controls", why:"Border rules affect capabilities. But capabilities are about people’s freedom and means to move."},
-     {t:"The number of migrants a country accepts through its visa system each year", why:"That is a policy outcome, not the concept of capability."}]},
+     {t:"People’s freedom to move: no obstacles, and the means to act", ok:true, why:"Being free from obstacles is negative liberty, and having the means to act is positive liberty. De Haas draws on Isaiah Berlin’s two liberties and on Sen’s capabilities."},
+     {t:"People’s wish to move", why:"The wish to move is called aspirations. It’s the other half of the framework."},
+     {t:"A country’s border controls", why:"Border rules do affect capabilities. But capabilities themselves are people’s freedom and means to move."},
+     {t:"The number of migrants a country accepts through its visa system each year", why:"That number is a result of policy. Capabilities belong to people, not to countries."}]},
    {id:"e4u20-q26", lesson:"e4u20-l9", level:2, q:"Two neighbors both stay in their village. Ana has a job offer abroad but loves her life at home. Kofi dreams of leaving but has no passport or savings. In de Haas’s framework, how do their cases differ?", options:[
-     {t:"Ana shows voluntary immobility; Kofi shows involuntary immobility.", ok:true, why:"Right. Both stay, but Ana could leave and chooses not to, while Kofi wants to leave and can’t."},
-     {t:"Both show acquiescent immobility.", why:"Acquiescent immobility means neither wanting to move nor being able to. Ana is able, and Kofi wants to."},
-     {t:"Ana shows involuntary immobility; Kofi shows voluntary immobility.", why:"That is the wrong way round. Ana chooses to stay; Kofi is unable to leave."},
-     {t:"Both show voluntary mobility.", why:"Neither has moved, so neither shows mobility."}]},
+     {t:"Ana shows voluntary immobility; Kofi shows involuntary immobility.", ok:true, why:"Both of them stay. But Ana could leave and chooses not to, while Kofi wants to leave and can’t."},
+     {t:"Both show acquiescent immobility.", why:"Acquiescent immobility means that you don’t want to move and couldn’t. But Ana is able to move, and Kofi wants to."},
+     {t:"Ana shows involuntary immobility; Kofi shows voluntary immobility.", why:"You have them the wrong way around. Ana chooses to stay, and Kofi is unable to leave."},
+     {t:"Both show voluntary mobility.", why:"Neither of them has moved, so this can’t be mobility."}]},
    {id:"e4u20-q27", lesson:"e4u20-l9", level:3, q:"Surveys suggest far more people would like to emigrate than actually do. Which explanation best uses the aspirations–capabilities framework?", options:[
-     {t:"Many want to move but lack the means.", ok:true, why:"Right. Many have aspirations to move but lack capabilities such as money, documents, visas or contacts. This gap is what Carling called involuntary immobility."},
-     {t:"People who say they want to move are lying.", why:"Survey answers can be unstable, but the framework explains the gap through constraints, not dishonesty."},
-     {t:"Push factors are too weak everywhere.", why:"Push–pull language misses the issue: the gap is between wanting and being able."},
-     {t:"Migration networks prevent everyone from moving.", why:"Networks usually make moving easier; lacking them is one capability constraint."}]},
+     {t:"Many want to move but lack the means.", ok:true, why:"Many people have aspirations to move but lack capabilities such as money, documents, visas or contacts. Carling called this involuntary immobility."},
+     {t:"People who say they want to move are lying.", why:"People’s survey answers can change over time. But the framework explains the gap by what stops people from moving, not by dishonesty."},
+     {t:"Push factors are too weak everywhere.", why:"The push–pull idea misses the problem here. The gap is between wanting to move and being able to."},
+     {t:"Migration networks prevent everyone from moving.", why:"Networks usually make moving easier. If you don’t have one, you lack one of the capabilities that help people move."}]},
    {id:"e4u20-q59", lesson:"e4u20-l9", level:1, q:"In de Haas’s framework, what is **acquiescent immobility**?", options:[
-     {t:"Neither wanting to move nor being able to", ok:true, why:"Correct. Kerilyn Schewel’s term describes people with low aspirations and low capabilities."},
-     {t:"Wanting to move but being unable to", why:"That is involuntary immobility."},
-     {t:"Being able to move but choosing to stay", why:"That is voluntary immobility."},
-     {t:"Being forced to move", why:"That is involuntary mobility, as with refugees."}]},
+     {t:"Neither wanting to move nor being able to", ok:true, why:"Kerilyn Schewel’s term describes people with low aspirations and low capabilities."},
+     {t:"Wanting to move but being unable to", why:"When someone wants to move but isn’t able to, it’s called involuntary immobility."},
+     {t:"Being able to move but choosing to stay", why:"People who could move but choose to stay show voluntary immobility."},
+     {t:"Being forced to move", why:"When people are forced to move, as refugees are, de Haas calls it involuntary mobility."}]},
    {id:"e4u20-q60", lesson:"e4u20-l9", level:2, q:"Practice figures. In a survey of 3,000 adults, 600 say they would like to move abroad. Five years later, 72 of those 600 have moved. What share of the people who wished to move actually moved?", options:[
-     {t:"12%", ok:true, why:"Right. 72 ÷ 600 × 100 = 12%. Divide by the people who wished to move."},
-     {t:"2.4%", why:"2.4% is 72 ÷ 3,000: you divided by everyone surveyed."},
+     {t:"12%", ok:true, why:"72 ÷ 600 × 100 = 12%. You divide by the people who wished to move."},
+     {t:"2.4%", why:"You divided by everyone in the survey: 72 ÷ 3,000 is 2.4%. The question asks only about the people who wished to move."},
      {t:"20%", why:"20% is the share who wished to move (600 ÷ 3,000)."},
-     {t:"88%", why:"88% is the share of wishers who did **not** move."}]},
+     {t:"88%", why:"88% is the share of those people who did **not** move."}]},
    {id:"e4u20-q61", lesson:"e4u20-l9", level:3, q:"Suppose a report uses one survey question (“Would you like to move abroad?”) to claim that 40% of a country’s adults will soon emigrate. What is the main problem?", options:[
-     {t:"A wish isn’t a plan; many who wish to move never prepare or lack the means.", ok:true, why:"Right. Carling and Schewel suggest asking about plans and preparations as well. The gap between aspirations and capabilities is the whole point of de Haas’s framework."},
-     {t:"Surveys can never tell us anything about migration.", why:"Surveys are useful evidence about aspirations. The problem is reading a wish as a forecast."},
-     {t:"40% is too low to matter.", why:"The size isn’t the problem. Wishes don’t predict who will actually move."},
-     {t:"People who want to move always do so within a year, so the 40% figure is right.", why:"Most people who say they want to move haven’t moved years later."}]},
+     {t:"A wish isn’t a plan; many who wish to move never prepare or lack the means.", ok:true, why:"Carling and Schewel suggest also asking about plans and preparations. De Haas’s framework is built around this gap between aspirations and capabilities."},
+     {t:"Surveys can never tell us anything about migration.", why:"Surveys are useful evidence about aspirations. The report’s mistake is to treat a wish as a forecast."},
+     {t:"40% is too low to matter.", why:"The number isn’t too low to matter. The problem is that wishes don’t predict who will actually move."},
+     {t:"People who want to move always do so within a year, so the 40% figure is right.", why:"Years later, most people who say they want to move still haven’t moved."}]},
    /* ---- Lesson 8 (e4u20-l4) ---- */
    {id:"e4u20-q28", lesson:"e4u20-l4", level:1, q:"What did Zelinsky’s 1971 “mobility transition” propose?", options:[
-     {t:"That mobility changes in phases as societies modernize", ok:true, why:"Correct. The kinds and amounts of movement change in regular phases. Zelinsky linked mobility phases to the demographic transition."},
-     {t:"That migration always falls steadily as countries develop", why:"His phases include a rise in rural–urban migration and emigration during early transition."},
-     {t:"That refugees should be resettled", why:"His hypothesis is about patterns of mobility, not refugee policy."},
-     {t:"That households spread risk through migration", why:"That is NELM (Stark and Bloom, 1985)."}]},
+     {t:"That mobility changes in phases as societies modernize", ok:true, why:"Zelinsky said that the kinds and amounts of movement change in regular phases. He linked these phases to the demographic transition."},
+     {t:"That migration always falls steadily as countries develop", why:"In Zelinsky’s phases, rural–urban migration and emigration rise during the early transition."},
+     {t:"That refugees should be resettled", why:"Zelinsky’s hypothesis is about patterns of mobility, not about refugee policy."},
+     {t:"That households spread risk through migration", why:"Households that spread risk are the idea behind NELM (Stark and Bloom, 1985)."}]},
    {id:"e4u20-q29", lesson:"e4u20-l4", level:1, q:"Across countries today, where is emigration usually highest?", options:[
-     {t:"In middle-income countries", ok:true, why:"Correct. This is the migration hump: lower in the poorest and the richest countries."},
+     {t:"In middle-income countries", ok:true, why:"Emigration is lower in the poorest and in the richest countries. This pattern is called the migration hump."},
      {t:"In the poorest countries", why:"The poorest often lack the money, education and contacts to emigrate in large numbers."},
      {t:"In the richest countries", why:"Emigration tends to be lower in rich countries, which usually receive more immigrants."},
-     {t:"Equally everywhere", why:"Cross-country data show a clear hump shape, not an even spread."}]},
+     {t:"Equally everywhere", why:"Data from many countries show a clear hump, so emigration isn’t spread evenly."}]},
    {id:"e4u20-q30", lesson:"e4u20-l4", level:2, q:"Why might rising incomes in a poor country increase emigration at first?", options:[
-     {t:"More households can afford to move, and aspirations rise.", ok:true, why:"Right. Education and information raise aspirations. Development raises both capabilities and aspirations."},
-     {t:"Because richer people always come to dislike their home country", why:"The explanation is about resources and aspirations, not dislike of home."},
-     {t:"Because rich countries stop accepting migrants", why:"That would reduce emigration, not increase it."},
-     {t:"Because development makes travel more expensive", why:"Development usually makes travel more affordable."}]},
+     {t:"More households can afford to move, and aspirations rise.", ok:true, why:"With more education and information, people hope for more. So development raises both capabilities and aspirations."},
+     {t:"Because richer people always come to dislike their home country", why:"Higher incomes change what people can afford and what they hope for. They don’t make people dislike their home."},
+     {t:"Because rich countries stop accepting migrants", why:"If rich countries stopped accepting migrants, emigration would go down, not up."},
+     {t:"Because development makes travel more expensive", why:"Development usually makes travel more affordable, not more expensive."}]},
    {id:"e4u20-q31", lesson:"e4u20-l4", level:3, q:"Which evidence would best test whether **one** poor country’s emigration follows the hump as its income grows?", options:[
-     {t:"Yearly data that follow that country, and similar ones, over several decades", ok:true, why:"Right. To learn what happens inside a country over time, you need data that follow countries over time. Researchers disagree on what such data show."},
-     {t:"A chart comparing 150 countries in a single year", why:"That shows a pattern across countries. It can’t prove what one country will do as it grows."},
-     {t:"A survey asking people whether they would like to emigrate", why:"Wishes are not moves, and one survey doesn’t follow change over time."},
+     {t:"Yearly data that follow that country, and similar ones, over several decades", ok:true, why:"If you want to know what happens inside a country over time, you need data that follow countries over time. Researchers disagree on what such data show."},
+     {t:"A chart comparing 150 countries in a single year", why:"A chart like this shows a pattern across countries. It can’t prove what one country will do as it grows."},
+     {t:"A survey asking people whether they would like to emigrate", why:"A wish to move isn’t a move. Also, a single survey doesn’t follow changes over time."},
      {t:"The story of one family that emigrated", why:"One family can’t show what happens to a whole country’s emigration."}]},
    {id:"e4u20-q36", lesson:"e4u20-l4", level:2, q:"Which countries are often cited as having moved from mainly sending emigrants to receiving many immigrants within a few decades? Zelinsky’s model suggests this pattern.", options:[
-     {t:"Italy, Spain, Ireland and the Republic of Korea", ok:true, why:"Right. Each went from large emigration to significant immigration as its economy grew."},
-     {t:"Only countries that never had any emigration", why:"The point is that these countries did have large emigration before."},
-     {t:"No country has ever made this change", why:"Several have, which is why the model is discussed."},
-     {t:"The poorest countries, as soon as their incomes began to rise", why:"The hump suggests emigration from the poorest countries often rises at first as incomes grow. These four changed from emigration to immigration as they became high-income economies."}]},
+     {t:"Italy, Spain, Ireland and the Republic of Korea", ok:true, why:"Each of these countries went from large emigration to significant immigration as its economy grew."},
+     {t:"Only countries that never had any emigration", why:"These countries did have large emigration before. The question asks about countries that changed."},
+     {t:"No country has ever made this change", why:"Several countries have made this change, and that’s why people discuss the model."},
+     {t:"The poorest countries, as soon as their incomes began to rise", why:"The hump suggests that emigration from the poorest countries often rises at first as incomes grow. The countries in this pattern changed from emigration to immigration as they became high-income economies."}]},
    {id:"e4u20-q62", lesson:"e4u20-l4", level:2, q:"In his 2020 paper “The Emigration Life Cycle”, where did Michael Clemens find that emigration tends to slow and then fall, in income per person (PPP)?", options:[
-     {t:"It slows after roughly US$5,000 and falls after roughly US$10,000.", ok:true, why:"Correct. Below these levels, emigration tends to rise with income across countries."},
-     {t:"It falls as soon as income rises above US$500.", why:"Clemens found emigration rising with income in poor countries before it slows."},
-     {t:"It never slows, at any income.", why:"He found a hump: emigration slows and then falls at higher incomes."},
-     {t:"It slows only above US$100,000.", why:"The turning points he reported are far lower: about US$5,000 and US$10,000."}]},
+     {t:"It slows after roughly US$5,000 and falls after roughly US$10,000.", ok:true, why:"Below these levels, emigration tends to rise with income across countries."},
+     {t:"It falls as soon as income rises above US$500.", why:"Clemens found that in poor countries emigration first rises with income. It slows only later."},
+     {t:"It never slows, at any income.", why:"Clemens found a hump: at higher incomes, emigration slows and then falls."},
+     {t:"It slows only above US$100,000.", why:"The turning points that Clemens reported are far lower: about US$5,000 and US$10,000."}]},
    /* ---- Lesson 9 (e4u20-l10) ---- */
    {id:"e4u20-q32", lesson:"e4u20-l10", level:1, q:"What is **brain waste**?", options:[
-     {t:"Skilled migrants working in jobs below their training", ok:true, why:"Correct. This often happens because qualifications aren’t recognized. Their skills are lost to both the origin and the destination."},
-     {t:"Skilled people leaving their country", why:"That is brain drain."},
-     {t:"More people training at home because they might emigrate", why:"That is the incentive effect behind brain gain."},
-     {t:"Skilled migrants returning home", why:"That is part of brain circulation."}]},
+     {t:"Skilled migrants working in jobs below their training", ok:true, why:"This often happens because migrants’ qualifications aren’t recognized. Then neither the origin nor the destination can use their skills."},
+     {t:"Skilled people leaving their country", why:"When skilled people leave their country, it’s called brain drain."},
+     {t:"More people training at home because they might emigrate", why:"When more people train because they might emigrate, it’s the incentive effect behind brain gain."},
+     {t:"Skilled migrants returning home", why:"When skilled migrants return home, it’s part of brain circulation."}]},
    {id:"e4u20-q33", lesson:"e4u20-l10", level:2, q:"Abarcar and Theoharides (2024) studied nurses in the Philippines. What did they find when US demand for nurses rose?", options:[
-     {t:"Enrollment and licensing rose, but pass rates fell", ok:true, why:"Correct. There were about nine extra licensed nurses per emigrant, though exam pass rates fell. Evidence of an incentive (brain gain) effect, with a cost in measured quality."},
-     {t:"Nursing schools closed because so many students emigrated", why:"Enrollment and the number of nursing programs rose, not fell."},
-     {t:"Nothing changed in the Philippines", why:"They found large changes in nursing education."},
-     {t:"Quality of training rose sharply", why:"Measured quality (licensing-exam pass rates) fell."}]},
+     {t:"Enrollment and licensing rose, but pass rates fell", ok:true, why:"There were about nine extra licensed nurses for each emigrant, though exam pass rates fell. The study supports an incentive (brain gain) effect, but measured quality went down."},
+     {t:"Nursing schools closed because so many students emigrated", why:"The researchers found the opposite: enrollment and the number of nursing programs rose."},
+     {t:"Nothing changed in the Philippines", why:"The researchers found large changes in nursing education in the Philippines."},
+     {t:"Quality of training rose sharply", why:"Pass rates in the licensing exam fell, so measured quality went down."}]},
    {id:"e4u20-q34", lesson:"e4u20-l10", level:3, q:"Fatima asks whether skilled emigration is good or bad for countries of origin. What is the best summary of the research?", options:[
-     {t:"It depends on how many leave, the sector, links with home, and policies.", ok:true, why:"Right. Links with home mean whether migrants return or stay connected, and policies matter in both countries. Researchers find both losses (brain drain, brain waste) and gains (incentive effects, remittances, circulation)."},
-     {t:"It is always a pure loss for the country of origin, whatever the policies.", why:"Evidence on incentive effects, remittances and circulation shows gains as well as losses."},
-     {t:"It is always a pure gain.", why:"Losing many of a small country’s doctors or nurses can harm health services."},
-     {t:"It has no effect either way.", why:"Studies find real effects in both directions."}]},
+     {t:"It depends on how many leave, the sector, links with home, and policies.", ok:true, why:"“Links with home” means whether migrants return or stay connected, and policies matter in both countries. Researchers find both losses (brain drain, brain waste) and gains (incentive effects, remittances, circulation)."},
+     {t:"It is always a pure loss for the country of origin, whatever the policies.", why:"Skilled emigration can bring gains as well as losses. Researchers have found incentive effects, remittances and circulation."},
+     {t:"It is always a pure gain.", why:"Skilled emigration can also do harm. When a small country loses many of its doctors or nurses, its health services can suffer."},
+     {t:"It has no effect either way.", why:"Studies do find real effects, and they go in both directions."}]},
    {id:"e4u20-q35", lesson:"e4u20-l10", level:1, q:"What is WHO’s Health Workforce Support and Safeguards List?", options:[
-     {t:"A list of countries with severe shortages, where active recruitment is discouraged", ok:true, why:"Correct. It supports the voluntary WHO Global Code of Practice (2010). The 2023 edition named 55 countries; WHO reviews the list every three years."},
+     {t:"A list of countries with severe shortages, where active recruitment is discouraged", ok:true, why:"The list supports the voluntary WHO Global Code of Practice (2010). The 2023 edition named 55 countries, and WHO reviews the list every three years."},
      {t:"A list of nurses and doctors who are banned from leaving their own country to work abroad", why:"The list names countries, not people, and nobody is banned from moving."},
-     {t:"A list of rich countries that must hire foreign doctors", why:"It names countries with shortages, to protect them from active recruitment."},
-     {t:"A treaty that ranks hospitals", why:"It is a list linked to a voluntary code, not a treaty, and it doesn’t rank hospitals."}]},
+     {t:"A list of rich countries that must hire foreign doctors", why:"The list names countries that have shortages. It’s meant to protect them from active recruitment."},
+     {t:"A treaty that ranks hospitals", why:"The list is linked to a voluntary code, so it isn’t a treaty. It doesn’t rank hospitals either."}]},
    {id:"e4u20-q63", lesson:"e4u20-l10", level:2, q:"AnnaLee Saxenian described engineers who worked in the United States and later helped build technology industries in places such as Taiwan and India. Which idea does this show?", options:[
-     {t:"Brain circulation", ok:true, why:"Right. Skills and contacts gained abroad came back home through returns and back-and-forth links."},
-     {t:"Brain waste", why:"Brain waste is skills going unused. These engineers used their skills in both places."},
-     {t:"Brain drain only", why:"Their skills returned home, so it isn’t only a loss."},
-     {t:"Relative deprivation", why:"That is about households feeling poorer than neighbors, not about skills."}]},
+     {t:"Brain circulation", ok:true, why:"These engineers brought skills and contacts home. Some returned, and others kept links that went back and forth."},
+     {t:"Brain waste", why:"Brain waste means that skills go unused. These engineers used their skills in both places."},
+     {t:"Brain drain only", why:"The engineers’ skills came back home, so their countries didn’t only lose."},
+     {t:"Relative deprivation", why:"Relative deprivation is about households that feel poorer than their neighbors, not about skills."}]},
    {id:"e4u20-q64", lesson:"e4u20-l10", level:2, q:"Practice figures. Over ten years, 300 doctors emigrate from Country V. The chance of working abroad leads 450 more people than before to qualify as doctors, and they stay. What is the net change in doctors at home?", options:[
-     {t:"A gain of 150", ok:true, why:"Right. 450 − 300 = 150. The incentive effect is bigger than the loss."},
-     {t:"A loss of 300", why:"That counts only the doctors who left. Add the 450 extra doctors trained."},
-     {t:"A gain of 750", why:"750 adds both numbers. The 300 who left are a loss, so subtract them."},
-     {t:"A loss of 150", why:"The sign is the wrong way round: more doctors trained than left."}]},
+     {t:"A gain of 150", ok:true, why:"450 − 300 = 150. The incentive effect is bigger than the loss, so the country gains doctors."},
+     {t:"A loss of 300", why:"You counted only the doctors who left. Add the 450 extra doctors who qualified."},
+     {t:"A gain of 750", why:"You added the two numbers. The 300 doctors who left are a loss, so subtract them."},
+     {t:"A loss of 150", why:"Your number is right, but the sign is the wrong way around. More doctors trained than left."}]},
    /* ---- Lesson 10 (e4u20-l5) ---- */
    {id:"e4u20-q37", lesson:"e4u20-l5", level:2, q:"In one region, the number of women migrants rose over 20 years, but their share of all migrants fell. How is this possible?", options:[
-     {t:"The number of men migrants rose faster than the number of women.", ok:true, why:"Right. A share compares women with the total. If men increase faster, the women’s share falls even while their number grows."},
-     {t:"It isn’t possible: a rising number of women always means a rising share.", why:"A share depends on the total too. If the total grows faster, the share can fall."},
+     {t:"The number of men migrants rose faster than the number of women.", ok:true, why:"A share compares women with the total. If the number of men grows faster, the women’s share falls even while their number grows."},
+     {t:"It isn’t possible: a rising number of women always means a rising share.", why:"A share also depends on the total. If the total grows faster than the number of women, their share falls."},
      {t:"Women stopped migrating altogether.", why:"The number of women rose, so they didn’t stop."},
-     {t:"The region counted only men in the later year.", why:"Nothing suggests that. The pattern follows from men increasing faster."}]},
+     {t:"The region counted only men in the later year.", why:"The question doesn’t say that. The number of men can explain the change if it grew faster than the number of women."}]},
    {id:"e4u20-q38", lesson:"e4u20-l5", level:2, q:"What does “feminization of migration” most accurately describe?", options:[
-     {t:"More women migrating independently as workers and earners", ok:true, why:"Right. It also means greater attention to women in research. It is about how women migrate and how visible they are, not a female majority."},
-     {t:"Women becoming a large majority of all the world’s migrants", why:"UN DESA puts women and girls at 48%; male migration has recently grown faster."},
+     {t:"More women migrating independently as workers and earners", ok:true, why:"The term also covers the greater attention that researchers now give to women. It’s about how women migrate and how visible they are, and it doesn’t mean a female majority."},
+     {t:"Women becoming a large majority of all the world’s migrants", why:"UN DESA puts women and girls at 48%, and male migration has recently grown faster."},
      {t:"Migration laws written only for women", why:"The term describes patterns of migration, not laws."},
      {t:"Men no longer migrating", why:"Men are still just over half of international migrants."}]},
    {id:"e4u20-q39", lesson:"e4u20-l5", level:1, q:"Who coined the term “global care chain” (2000)?", options:[
-     {t:"Arlie Russell Hochschild", ok:true, why:"Correct. In “Global Care Chains and Emotional Surplus Value” (2000)."},
+     {t:"Arlie Russell Hochschild", ok:true, why:"Hochschild used the term in “Global Care Chains and Emotional Surplus Value” (2000)."},
      {t:"Hein de Haas", why:"De Haas developed the aspirations–capabilities framework."},
      {t:"Douglas Massey", why:"Massey is known for cumulative causation and network theory."},
      {t:"Michael Piore", why:"Piore developed dual labor market theory."}]},
    {id:"e4u20-q65", lesson:"e4u20-l5", level:1, q:"Hochschild’s example of a care chain drew on Rhacel Salazar Parreñas’s research. Whom did Parreñas study?", options:[
-     {t:"Filipina domestic workers in Rome and Los Angeles", ok:true, why:"Correct. Her book *Servants of Globalization* (2001) studied them."},
-     {t:"Engineers returning to Taiwan", why:"That was AnnaLee Saxenian’s research on brain circulation."},
-     {t:"Mexican migrants in US cities", why:"That was Douglas Massey’s research on networks."},
-     {t:"Nurses in the Philippines training for US jobs", why:"That was Abarcar and Theoharides’s study of brain gain."}]},
+     {t:"Filipina domestic workers in Rome and Los Angeles", ok:true, why:"Parreñas wrote about them in her book *Servants of Globalization* (2001)."},
+     {t:"Engineers returning to Taiwan", why:"AnnaLee Saxenian studied these engineers in her research on brain circulation."},
+     {t:"Mexican migrants in US cities", why:"Douglas Massey studied Mexican migrants in his research on networks."},
+     {t:"Nurses in the Philippines training for US jobs", why:"Abarcar and Theoharides studied these nurses in their research on brain gain."}]},
    {id:"e4u20-q66", lesson:"e4u20-l5", level:2, q:"How did Eleonore Kofman and Parvati Raghuram broaden the idea of global care chains?", options:[
-     {t:"They added nurses, care-home workers, teachers, men and elder care.", ok:true, why:"Right. Care chains are wider than mothers and nannies."},
+     {t:"They added nurses, care-home workers, teachers, men and elder care.", ok:true, why:"Kofman and Raghuram showed that care chains include many more people than mothers and nannies."},
      {t:"They limited it to nannies caring for young children.", why:"They did the opposite: they widened it beyond nannies."},
-     {t:"They argued that care work has nothing at all to do with international migration.", why:"They argued that care is central to many migrations."},
-     {t:"They replaced it with the idea of brain drain.", why:"They kept the care idea and widened it."}]},
+     {t:"They argued that care work has nothing at all to do with international migration.", why:"Kofman and Raghuram argued that care is central to many migrations."},
+     {t:"They replaced it with the idea of brain drain.", why:"Kofman and Raghuram kept the idea of care chains and widened it."}]},
    {id:"e4u20-q67", lesson:"e4u20-l5", level:3, q:"In a village, fathers decide which daughters go abroad for domestic work and control the money they send. Which critique of NELM does this support?", options:[
-     {t:"Households aren’t always united; members have unequal power.", ok:true, why:"Right. Gender research showed households as places of negotiation and conflict as well as cooperation."},
-     {t:"Families never send migrants.", why:"These families clearly do send migrants. The question is who decides."},
-     {t:"Remittances don’t exist.", why:"The daughters send money. The question is who controls it."},
-     {t:"Migration is always an individual choice made by each daughter alone.", why:"Here others decide for the daughters, which is the opposite of an individual choice."}]},
+     {t:"Households aren’t always united; members have unequal power.", ok:true, why:"In this village, the fathers have more power than the daughters. Gender research showed that households negotiate and have conflicts as well as cooperate."},
+     {t:"Families never send migrants.", why:"These families clearly do send migrants. The question is about who decides."},
+     {t:"Remittances don’t exist.", why:"The daughters do send money, so remittances exist. The question is about who controls them."},
+     {t:"Migration is always an individual choice made by each daughter alone.", why:"In this village, others decide for the daughters, so it’s the opposite of an individual choice."}]},
    /* ---- Lesson 11 (e4u20-l11) ---- */
    {id:"e4u20-q40", lesson:"e4u20-l11", level:1, q:"Why is “climate refugee” not a legal category under the 1951 Refugee Convention?", options:[
-     {t:"Environmental change isn’t one of its five grounds.", ok:true, why:"Correct. The definition covers persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental reasons are not among these grounds."},
-     {t:"Because the Convention only applies to Europe today", why:"The 1967 Protocol removed the original geographic and time limits."},
-     {t:"Because climate change didn’t exist in 1951", why:"The issue is the definition’s grounds, not when the climate began to change."},
-     {t:"Because people displaced by disasters never get any protection", why:"They may get protection in other ways, such as human rights law, regional instruments or national schemes."}]},
+     {t:"Environmental change isn’t one of its five grounds.", ok:true, why:"The definition covers persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental reasons aren’t on this list."},
+     {t:"Because the Convention only applies to Europe today", why:"The Convention isn’t limited to Europe today. The 1967 Protocol removed the original limits on place and time."},
+     {t:"Because climate change didn’t exist in 1951", why:"What matters is which grounds the definition lists, not when the climate began to change."},
+     {t:"Because people displaced by disasters never get any protection", why:"People displaced by disasters may get protection in other ways, such as human rights law, regional instruments or national schemes."}]},
    {id:"e4u20-q41", lesson:"e4u20-l11", level:2, q:"Suppose a news story says “2 million people were displaced by floods this year”, but the figure is IDMC’s count of displacements. What should a careful reader note?", options:[
-     {t:"It counts movements, so one person displaced twice counts twice; fewer people may be involved.", ok:true, why:"Right. IDMC counts displacements (movements), not people, so the number of people can be lower."},
-     {t:"The figure must be too low, because IDMC counts only people who left their country.", why:"IDMC counts internal displacements, inside countries. The issue is that it counts movements, not people."},
-     {t:"All 2 million are refugees under the 1951 Convention.", why:"Floods aren’t a Convention ground, and people displaced inside their country aren’t Convention refugees."},
-     {t:"Nothing: displacements and people are always the same number.", why:"They differ whenever someone is displaced more than once."}]},
+     {t:"It counts movements, so one person displaced twice counts twice; fewer people may be involved.", ok:true, why:"IDMC counts displacements, which are movements. The number of people can be lower."},
+     {t:"The figure must be too low, because IDMC counts only people who left their country.", why:"IDMC counts internal displacements, so these people stayed inside their countries. The problem is that the figure counts movements, not people."},
+     {t:"All 2 million are refugees under the 1951 Convention.", why:"Floods aren’t a ground in the Convention, and people displaced inside their own country aren’t Convention refugees."},
+     {t:"Nothing: displacements and people are always the same number.", why:"The two numbers differ whenever someone is displaced more than once."}]},
    {id:"e4u20-q42", lesson:"e4u20-l11", level:2, q:"What is **planned relocation**?", options:[
-     {t:"The organized move of a whole community to a safer place", ok:true, why:"Correct. It is usually a last resort against environmental risk. Vunidogoloa in Fiji (2014) is a well-known example."},
-     {t:"A visa lottery for individual workers", why:"That is an individual migration pathway, not a community relocation."},
-     {t:"Deporting migrants back to their country of origin by force", why:"Planned relocation is about moving communities away from hazards, not deportation."},
-     {t:"A person’s step-by-step move to a city", why:"That is step migration."}]},
+     {t:"The organized move of a whole community to a safer place", ok:true, why:"Planned relocation is usually a last resort against environmental risk. Vunidogoloa in Fiji (2014) is a well-known example."},
+     {t:"A visa lottery for individual workers", why:"A visa lottery is a way for individuals to migrate. It doesn’t move a whole community."},
+     {t:"Deporting migrants back to their country of origin by force", why:"Planned relocation moves communities away from hazards. It has nothing to do with deportation."},
+     {t:"A person’s step-by-step move to a city", why:"When a person moves to a city step by step, it’s called step migration."}]},
    {id:"e4u20-q68", lesson:"e4u20-l11", level:1, q:"What does the Falepili Union treaty between Australia and Tuvalu (in force since 2024) offer Tuvaluans?", options:[
-     {t:"A ballot-based pathway to permanent residence in Australia", ok:true, why:"Correct. The ballots in 2025 and 2026 each offered up to 280 places."},
+     {t:"A ballot-based pathway to permanent residence in Australia", ok:true, why:"The ballots in 2025 and 2026 each offered up to 280 places."},
      {t:"Automatic refugee status under the 1951 Convention", why:"The treaty creates its own pathway. It doesn’t make anyone a Convention refugee."},
-     {t:"Free seawalls for every island", why:"The treaty includes cooperation on climate, but its migration part is the ballot pathway."},
+     {t:"Free seawalls for every island", why:"The treaty does include cooperation on climate, but its migration part works in another way."},
      {t:"Citizenship of Australia for every Tuvaluan at once", why:"It offers a limited number of places each year through a ballot."}]},
    {id:"e4u20-q69", lesson:"e4u20-l11", level:2, q:"Which regional instruments have refugee definitions that include events seriously disturbing public order, which some lawyers argue can cover some disasters?", options:[
-     {t:"The 1969 OAU Convention and the 1984 Cartagena Declaration", ok:true, why:"Correct. The first is African; the second is from Latin America. Their wider definitions go beyond the five grounds of the 1951 Convention."},
-     {t:"The 2000 Palermo Protocols", why:"Those are about trafficking and smuggling, not refugee definitions."},
-     {t:"The WHO Global Code of Practice", why:"That is about recruiting health workers."},
-     {t:"Fiji’s Planned Relocation Guidelines and the Paris Agreement", why:"Those guide community moves inside Fiji; they don’t define refugees."}]},
+     {t:"The 1969 OAU Convention and the 1984 Cartagena Declaration", ok:true, why:"The OAU Convention is African, and the Cartagena Declaration comes from Latin America. Their wider definitions go beyond the five grounds of the 1951 Convention."},
+     {t:"The 2000 Palermo Protocols", why:"The Palermo Protocols are about trafficking and smuggling. They don’t define refugees."},
+     {t:"The WHO Global Code of Practice", why:"The WHO Code is about recruiting health workers, not about refugees."},
+     {t:"Fiji’s Planned Relocation Guidelines and the Paris Agreement", why:"Fiji’s guidelines are about moving communities inside Fiji. They don’t define refugees."}]},
    {id:"e4u20-q70", lesson:"e4u20-l11", level:3, q:"Two districts face the same drought. In District A, where farmers have irrigation and secure land, few people leave. In District B, where farmers are in debt and have no irrigation, many leave. What does this show?", options:[
-     {t:"The environment rarely acts alone; poverty, debt and land rights matter too.", ok:true, why:"Right. The same drought led to different outcomes because other conditions differed."},
-     {t:"Drought has no effect on migration.", why:"Drought clearly mattered in District B. Its effect depended on other conditions."},
+     {t:"The environment rarely acts alone; poverty, debt and land rights matter too.", ok:true, why:"The drought was the same in both districts, but the results were different because other conditions differed."},
+     {t:"Drought has no effect on migration.", why:"Drought clearly mattered in District B. How much it mattered depended on other conditions."},
      {t:"Everyone in District B is a climate refugee.", why:"“Climate refugee” isn’t a legal category, and these moves are probably within the country."},
-     {t:"District A’s farmers are a trapped population, too poor to leave the drought.", why:"They stay because they can cope, not because they are too poor to leave."}]},
+     {t:"District A’s farmers are a trapped population, too poor to leave the drought.", why:"The farmers in District A stay because they can cope. They aren’t too poor to leave."}]},
    /* ---- Lesson 12 (e4u20-l12) ---- */
    {id:"e4u20-q43", lesson:"e4u20-l12", level:1, q:"Which is true of human trafficking under the 2000 Trafficking Protocol?", options:[
-     {t:"It can happen entirely within one country.", ok:true, why:"Correct. Trafficking doesn’t require crossing a border."},
-     {t:"It always involves illegal entry into another country.", why:"That describes smuggling. Trafficking may involve no border at all."},
-     {t:"A victim’s consent always makes it legal.", why:"Consent is irrelevant where any of the listed means is used, and for children."},
-     {t:"It only concerns adults.", why:"For children, no means is needed: moving a child for exploitation is trafficking."}]},
+     {t:"It can happen entirely within one country.", ok:true, why:"Trafficking can happen without anyone crossing a border. The Protocol doesn’t require it."},
+     {t:"It always involves illegal entry into another country.", why:"Illegal entry into another country is part of smuggling. Trafficking may involve no border at all."},
+     {t:"A victim’s consent always makes it legal.", why:"Consent doesn’t count when any of the listed means is used, and it never counts for children."},
+     {t:"It only concerns adults.", why:"The Protocol protects children too. For them, no means is needed: moving a child for exploitation is trafficking."}]},
    {id:"e4u20-q44", lesson:"e4u20-l12", level:3, q:"Dmitri pays a man to get him across a border without papers. On arrival he is locked in a house and forced to work to pay off a debt that keeps growing. How should this be described?", options:[
-     {t:"It began as smuggling and became trafficking once he was held and forced to work.", ok:true, why:"Right. The journey fits smuggling; the coercion for exploitation on arrival fits trafficking. The two can overlap."},
-     {t:"Only smuggling, because he agreed to the journey", why:"His agreement to the journey doesn’t cover the exploitation; once force and debt bondage are used, it is trafficking."},
-     {t:"Neither, because he chose to travel", why:"Choosing to travel doesn’t remove the crimes committed against him."},
-     {t:"Only planned relocation", why:"Planned relocation is an organized community move, unrelated to this case."}]},
+     {t:"It began as smuggling and became trafficking once he was held and forced to work.", ok:true, why:"The journey fits smuggling. On arrival, he was forced to work and exploited, and that fits trafficking. The two can overlap."},
+     {t:"Only smuggling, because he agreed to the journey", why:"He agreed to the journey, but not to the exploitation. Once force and debt bondage are used, it’s trafficking."},
+     {t:"Neither, because he chose to travel", why:"He chose to travel, but others still committed crimes against him."},
+     {t:"Only planned relocation", why:"Planned relocation is the organized move of a community. It has nothing to do with this case."}]},
    {id:"e4u20-q45", lesson:"e4u20-l12", level:2, q:"What does the Smuggling Protocol (2000) say about the criminal liability of smuggled migrants?", options:[
-     {t:"Migrants shall not be prosecuted for having been smuggled.", ok:true, why:"Correct. Article 5 says migrants shall not become liable to criminal prosecution under the Protocol for this; the Protocol targets the smugglers."},
-     {t:"Migrants must always be prosecuted as smugglers.", why:"Article 5 says the opposite."},
-     {t:"Migrants lose the right to seek asylum.", why:"Its saving clause keeps obligations under refugee law, including non-refoulement."},
-     {t:"Only migrants who pay more than a set amount are protected.", why:"The Protocol sets no such threshold."}]},
+     {t:"Migrants shall not be prosecuted for having been smuggled.", ok:true, why:"Article 5 says that migrants shall not become liable to criminal prosecution under the Protocol for this. The Protocol targets the smugglers."},
+     {t:"Migrants must always be prosecuted as smugglers.", why:"Article 5 of the Protocol says the opposite."},
+     {t:"Migrants lose the right to seek asylum.", why:"The Protocol has a saving clause. It keeps states’ obligations under refugee law, including non-refoulement."},
+     {t:"Only migrants who pay more than a set amount are protected.", why:"The Protocol doesn’t mention any amount like that."}]},
    {id:"e4u20-q71", lesson:"e4u20-l12", level:2, q:"A 15-year-old is recruited by a family friend and taken to another city to work in a workshop for no pay. No force, threat or deception was used. Under the Trafficking Protocol, is this trafficking?", options:[
-     {t:"Yes: for anyone under 18, an act for exploitation is enough.", ok:true, why:"Right. For children, the “means” element isn’t required."},
-     {t:"No: no means was used.", why:"For children, no means is needed."},
-     {t:"No: no border was crossed.", why:"Trafficking doesn’t require crossing a border."},
-     {t:"No: it is migrant smuggling, because a family friend arranged the move.", why:"Smuggling is about illegal entry into another country. This is exploitation inside one country."}]},
+     {t:"Yes: for anyone under 18, an act for exploitation is enough.", ok:true, why:"The “means” element isn’t required for children, so it doesn’t matter that no force, threat or deception was used."},
+     {t:"No: no means was used.", why:"For children, no means is needed, and this worker is only 15."},
+     {t:"No: no border was crossed.", why:"Trafficking doesn’t require crossing a border. It can happen inside one country."},
+     {t:"No: it is migrant smuggling, because a family friend arranged the move.", why:"Smuggling is about illegal entry into another country. This child was exploited inside one country."}]},
    {id:"e4u20-q72", lesson:"e4u20-l12", level:1, q:"Which feature is part of the legal definition of migrant smuggling, but not of trafficking?", options:[
-     {t:"Getting someone into another country without permission, for money", ok:true, why:"Correct. Smuggling is defined as procuring illegal entry for a financial or other material benefit. Trafficking is defined by act, means and an exploitative purpose, and needs no border."},
-     {t:"Recruiting or moving someone in order to exploit them", why:"That is the act and purpose of trafficking."},
-     {t:"Using deception or force", why:"These are “means” in the definition of trafficking."},
+     {t:"Getting someone into another country without permission, for money", ok:true, why:"Smuggling is defined as procuring illegal entry for a financial or other material benefit. Trafficking is defined by an act, a means and the purpose of exploitation, and it needs no border."},
+     {t:"Recruiting or moving someone in order to exploit them", why:"Recruiting or moving someone is the act in trafficking, and exploiting them is the purpose."},
+     {t:"Using deception or force", why:"Deception and force are “means” in the definition of trafficking."},
      {t:"Taking place only inside one country", why:"Smuggling always crosses a border. Trafficking may or may not."}]},
    {id:"e4u20-q73", lesson:"e4u20-l12", level:3, q:"A student writes: “Lina moved only because wages abroad were higher.” Using this unit, what is the strongest improvement?", options:[
-     {t:"Add other lenses: the family’s risk strategy, demand abroad and Rosa’s help.", ok:true, why:"Right. Good explanations combine lenses: the wage gap is part of her story, but the family, employers and network all mattered."},
-     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is using only one lens."},
-     {t:"Say she was trafficked.", why:"Nothing in her story involves force, deception for exploitation or abuse of vulnerability."},
+     {t:"Add other lenses: the family’s risk strategy, demand abroad and Rosa’s help.", ok:true, why:"Good explanations combine several lenses. The wage gap is part of Lina’s story, but her family, the employers and her network all mattered too."},
+     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is that the student uses only one lens."},
+     {t:"Say she was trafficked.", why:"Lina’s story doesn’t involve force, deception for exploitation or abuse of vulnerability."},
      {t:"Say she is a climate refugee.", why:"Drought played a part in her family’s decision, but “climate refugee” isn’t a legal category, and she moved for work."}]}
   ]
 });

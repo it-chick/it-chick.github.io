@@ -38,20 +38,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To warm people up, so that they feel relaxed and talk more freely",
-     "why": "It may do that too, but it isn’t the reason."
+     "why": "People may relax a little, but that isn’t why you ask the question."
     },
     {
      "t": "To see what the lesson added",
      "ok": true,
-     "why": "Without a “before”, you can’t tell what they already knew."
+     "why": "If you don’t ask before the lesson, you can’t tell what people already knew."
     },
     {
      "t": "To find out who’s clever enough to take part",
-     "why": "Nobody is being selected. The lesson is being tested."
+     "why": "You aren’t choosing people. You’re testing the lesson."
     },
     {
      "t": "To make the lesson look longer and more serious",
-     "why": "Looks don’t matter in a tryout."
+     "why": "A tryout should show you how the lesson works. It doesn’t matter how serious it looks."
     }
    ]
   },
@@ -64,19 +64,19 @@ ICA.addUnit({
     {
      "t": "It lets another person keep the course going",
      "ok": true,
-     "why": "It says where things are, who can open them and what needs doing."
+     "why": "The note says where things are, who can open them and what needs doing."
     },
     {
      "t": "It tells learners which homework to hand in, and by which day",
-     "why": "That’s a homework list."
+     "why": "A list like that is for homework. A handover note isn’t written for learners."
     },
     {
      "t": "It thanks the volunteers at the end of a season",
-     "why": "A lovely idea, but it’s another kind of note."
+     "why": "It’s a lovely idea to thank people, but you’d write a different note for that."
     },
     {
      "t": "It stores all the passwords in one place",
-     "why": "Never write passwords in it. Say where they’re kept."
+     "why": "Never write passwords in the note. Only say where they’re kept."
     }
    ]
   },
@@ -88,20 +88,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Everyone pays the same, but on a day of their choice",
-     "why": "The day changes nothing. The amount is what’s open."
+     "why": "With *pay what you want*, people don’t choose the day. They choose something else."
     },
     {
      "t": "The teacher looks at your income and decides on a fair price for you",
-     "why": "That’s somebody else choosing. Here, you choose."
+     "why": "Here the teacher chooses the price for you, but it should be your own choice."
     },
     {
      "t": "Each person decides on the amount",
      "ok": true,
-     "why": "It may be zero, a little or a lot."
+     "why": "People can give nothing, a little or a lot."
     },
     {
      "t": "You pay only if you pass the final test",
-     "why": "That’s another kind of agreement."
+     "why": "With *pay what you want*, it doesn’t matter whether you pass a test."
     }
    ]
   },
@@ -113,20 +113,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They make every lesson the same length, so that people can plan their evening",
-     "why": "The parts are the same. The length can differ."
+     "why": "Every lesson has the same parts, but some lessons can be longer than others."
     },
     {
      "t": "They’re required by law for free courses",
-     "why": "No law asks for them. They’re a helpful habit."
+     "why": "No law asks for these parts. They’re just a helpful habit."
     },
     {
      "t": "They make it easier for search engines to copy the text",
-     "why": "That isn’t what they’re for."
+     "why": "The seven parts are there for the learners, not for search engines."
     },
     {
      "t": "Learners know where to look, and can think about the topic",
      "ok": true,
-     "why": "A familiar shape leaves more attention for the content."
+     "why": "If every page has the same shape, learners don’t have to search and can think about the content."
     }
    ]
   },
@@ -138,20 +138,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A neighbor who has never cooked, to find the missing steps",
-     "why": "Important, but not before the dangerous step has been checked."
+     "why": "The neighbor can help a lot, but somebody has to check the dangerous step first."
     },
     {
      "t": "A cook with training, to check the facts and the safety",
      "ok": true,
-     "why": "Wrong or dangerous steps come out before a beginner tries them."
+     "why": "The cook can find wrong or dangerous steps before a beginner tries them."
     },
     {
      "t": "A friend who writes well, to improve the style of the recipe",
-     "why": "Style can wait. Safety can’t."
+     "why": "You can improve the style later, but the hot oil has to be safe first."
     },
     {
      "t": "Someone with an old phone, to test the size of the letters",
-     "why": "Useful later, once the content is right."
+     "why": "It’s useful to test the letters, but only once the content is right."
     }
    ]
   },
@@ -163,20 +163,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "90% of the people finished",
-     "why": "90 is a number of people. As a share of 300, it’s 30%."
+     "why": "90 is the number of people who finished. As a share of 300, that’s 30%."
     },
     {
      "t": "75% of those who opened it finished",
-     "why": "75% belongs to those who began: 90 of 120."
+     "why": "75% is the share of those who began: 90 of 120."
     },
     {
      "t": "30% of those who opened it finished",
      "ok": true,
-     "why": "90 of 300 is 30%."
+     "why": "90 of the 300 people who opened the lesson finished it, and that’s 30%."
     },
     {
      "t": "40% of those who began finished",
-     "why": "40% is the part that began: 120 of 300."
+     "why": "40% is the share of people who began the lesson: 120 of 300."
     }
    ]
   },
@@ -188,20 +188,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ask in front of the group why they never say anything",
-     "why": "It puts one person on a stage without asking them."
+     "why": "This member suddenly has to explain themselves in front of everyone, and nobody asked them if that’s okay."
     },
     {
      "t": "Remove them, since inactive members make the group look bad",
-     "why": "They may be learning a lot by reading."
+     "why": "This member may be learning a lot just by reading."
     },
     {
      "t": "Write them a long private message about how important it is to take part",
-     "why": "It’s pressure, only with fewer witnesses."
+     "why": "A long private message still puts pressure on this member, even if nobody else sees it."
     },
     {
      "t": "Post a question to everyone that takes one tap to answer",
      "ok": true,
-     "why": "It’s a small door, open to all, and nobody is singled out."
+     "why": "It’s easy to answer with one tap, and you ask everyone, so nobody is singled out."
     }
    ]
   },
@@ -214,19 +214,19 @@ ICA.addUnit({
     {
      "t": "Check that the wheel is tight and that both brakes work",
      "ok": true,
-     "why": "A loose wheel or a brake that isn’t connected can cause a fall."
+     "why": "People can fall if the wheel is loose or a brake isn’t connected."
     },
     {
      "t": "Write a comment, so that others can see how well it went",
-     "why": "Nice, but it doesn’t keep anybody safe."
+     "why": "It’s nice to read comments, but they don’t keep anybody safe."
     },
     {
      "t": "Clean the whole bicycle, because dirt can hide small damage",
-     "why": "A good habit for another day."
+     "why": "It’s a good habit to clean your bicycle, but you don’t have to do it before this ride."
     },
     {
      "t": "Look at Lesson 3, so that they finish the course quickly",
-     "why": "The order of the lessons isn’t a safety question."
+     "why": "It doesn’t make the ride safer if people look at Lesson 3."
     }
    ]
   },
@@ -238,20 +238,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“How can we get to 5.0 stars?”",
-     "why": "The stars aren’t the problem."
+     "why": "The stars are already high. The accidents are the problem."
     },
     {
      "t": "“Who gave less than five stars, and what do they have against us?”",
-     "why": "It looks for someone to blame, and forms should be safe to fill in."
+     "why": "This question looks for someone to blame. People should feel safe when they fill in a form."
     },
     {
      "t": "“Can people do the safe step at work, and what gets in the way?”",
      "ok": true,
-     "why": "It looks at what happens later, where the training should help."
+     "why": "The training should help people later, at work, so that’s where you need to look."
     },
     {
      "t": "“Should we stop using forms, since they’re always wrong?”",
-     "why": "The form answered its own question. It just wasn’t this one."
+     "why": "The form did tell the trainer whether people liked the training. It can’t show whether the training prevents accidents."
     }
    ]
   },
@@ -264,19 +264,19 @@ ICA.addUnit({
     {
      "t": "The new lessons would need care too, and there’s nobody to give it",
      "ok": true,
-     "why": "Each lesson adds upkeep. A third person makes the whole course safer."
+     "why": "Somebody has to look after every new lesson. With a third helper, the whole course is safer."
     },
     {
      "t": "New lessons are never useful once a course has ten of them",
-     "why": "They might be very useful. The question is who looks after them."
+     "why": "New lessons might be very useful, but somebody has to look after them."
     },
     {
      "t": "Repairs are more fun than writing, so people keep doing them",
-     "why": "That’s a matter of taste, and it isn’t a reason."
+     "why": "Some people like repairs more and some like writing more, so this isn’t a good reason."
     },
     {
      "t": "Learners don’t notice whether a course grows, because they only look at the first lesson",
-     "why": "Nothing supports that."
+     "why": "The unit doesn’t say this, and you can’t know that learners look only at the first lesson."
     }
    ]
   },
@@ -288,20 +288,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing: the study shows exactly this",
-     "why": "The first half fits the study. The second half doesn’t follow."
+     "why": "The first sentence fits the study, but the second one doesn’t follow from it."
     },
     {
      "t": "The study was about health, so it can’t teach us anything at all",
-     "why": "It can make us careful, even though a course is something else."
+     "why": "A course isn’t a health product, but the study can still teach us to be careful."
     },
     {
      "t": "Studies from one country are never useful in another",
-     "why": "They can be, with care. That isn’t the mistake here."
+     "why": "A study from another country can be useful if you’re careful. The mistake is somewhere else."
     },
     {
      "t": "The price sorted people. It didn’t change what they did",
      "ok": true,
-     "why": "Those who paid more were different from the start."
+     "why": "The people who were ready to pay more were different from the start."
     }
    ]
   },
@@ -313,20 +313,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A volunteer with more energy, who can keep up such a speed for years",
-     "why": "Few people can. The plan was the problem."
+     "why": "Few people can keep up such a speed for years. The plan was the problem, not the volunteer."
     },
     {
      "t": "Fixed hours, a second helper and answers that stay at the top",
      "ok": true,
-     "why": "It’s slower, and it lasts."
+     "why": "People wait a little longer for an answer, but the volunteer can keep going."
     },
     {
      "t": "A rule that members may ask only one question a month",
-     "why": "It would silence people, and most questions are fine."
+     "why": "People would stop writing, and most of their questions are fine."
     },
     {
      "t": "Closing the group at the first sign of tiredness",
-     "why": "That’s an ending without a try at sharing the work."
+     "why": "The group could try to share the work before anyone closes it."
     }
    ]
   }
@@ -494,20 +494,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Three old colleagues from the workshop, because they know bicycles",
-       "why": "They’d find wrong facts, but probably no missing steps. They fill the gaps without noticing."
+       "why": "They’d find wrong facts, but probably no missing steps. They know bicycles so well that they fill the gaps without noticing."
       },
       {
        "t": "A bicycle mechanic, a new rider, and a rider who reads on an old phone",
        "ok": true,
-       "why": "One checks the facts, one finds missing steps, and one shows what your plan forgot."
+       "why": "The mechanic checks the facts, the new rider finds missing steps, and the third rider shows what you forgot to plan for."
       },
       {
        "t": "The first three people who say yes, since anyone can click through a page",
-       "why": "They may be lovely, but if they already know bicycles, you’ll learn little."
+       "why": "They may be lovely people, but if they already know bicycles, you’ll learn little from them."
       },
       {
        "t": "Three new riders of the same age, from the same club",
-       "why": "Good beginners, but they’ll probably notice the same things. Nobody checks the facts."
+       "why": "They’re good beginners, but they’ll probably all notice the same things, and nobody checks the facts."
       }
      ]
     },
@@ -519,23 +519,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask the person one question about the topic, without any help",
-       "why": "You need to know what they could do before."
+       "why": "First find out what the person can already do."
       },
       {
        "t": "Let them do the lesson while you watch and write",
-       "why": "Stay quiet. Your notes are worth more than your explanations."
+       "why": "Stay quiet while they work. Your notes will help you more than your explanations."
       },
       {
        "t": "Ask a question of the same kind, with a new case",
-       "why": "Now you can compare. A new case shows more than a repeated one."
+       "why": "Now you can compare the two answers. A new case shows you more than the same question again."
       },
       {
        "t": "Call a few days later with one short question",
-       "why": "This shows what has stayed."
+       "why": "After a few days, you find out what the person still remembers."
       },
       {
        "t": "Repair one or two things, and invite the next person",
-       "why": "The next person tests the repair as well."
+       "why": "The next person tests the lesson and your repair at the same time."
       }
      ]
     },
@@ -547,20 +547,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It works very well, because the person knows everything",
-       "why": "They knew it before they began, so the lesson can’t take the credit."
+       "why": "This person knew everything before the lesson, so you can’t tell what the lesson does."
       },
       {
        "t": "It’s too easy, and it should be made harder for everyone",
-       "why": "It may be right for real beginners. You can’t tell from this person."
+       "why": "The lesson may be right for real beginners. You can’t tell from this person."
       },
       {
        "t": "Very little yet: you need someone who can’t do it",
        "ok": true,
-       "why": "A lesson can only show its effect on people who need it."
+       "why": "You can only see what a lesson does if the person can’t do it yet."
       },
       {
        "t": "The question was bad, because nobody should be able to answer it",
-       "why": "A good question is one that people can answer *after* learning."
+       "why": "A good question is one that people can answer *after* they’ve learned something."
       }
      ]
     },
@@ -577,32 +577,32 @@ ICA.addUnit({
       {
        "t": "The expert says that step 4 could break the machine",
        "b": 0,
-       "why": "Possible harm comes first, even with only one voice."
+       "why": "Somebody could get hurt, so repair this first, even if only one person noticed it."
       },
       {
        "t": "One person would like a different photo on the first page",
        "b": 1,
-       "why": "It’s taste, and it stops nobody."
+       "why": "It’s a question of taste, and nobody has to stop because of the photo."
       },
       {
        "t": "Two of three people didn’t understand the word “calibrate”",
        "b": 0,
-       "why": "It stops people. Explain the word, or use a plainer one."
+       "why": "People get stuck here. Explain the word, or use a plainer one."
       },
       {
        "t": "A person using captions couldn’t follow the video, because there were none",
        "b": 0,
-       "why": "One person was shut out completely, and others will be too."
+       "why": "This person couldn’t use the video at all, and the same thing will happen to others."
       },
       {
        "t": "Someone suggests a second course for next year",
        "b": 1,
-       "why": "A nice idea. Put it on a list for later."
+       "why": "It’s a nice idea. Put it on a list for later."
       },
       {
        "t": "One person says that the title could be funnier",
        "b": 1,
-       "why": "Perhaps it could. Nobody got lost because of it."
+       "why": "Maybe it could be funnier, but nobody got lost because of the title."
       }
      ]
     },
@@ -616,37 +616,37 @@ ICA.addUnit({
       {
        "t": "Thanks for helping. I’m testing the lesson, and not you.",
        "flag": false,
-       "why": "Good. It takes the pressure off."
+       "why": "This is a good start. The person feels less pressure."
       },
       " ",
       {
        "t": "It’s very simple, so you won’t have any problems.",
        "flag": true,
-       "why": "Now it’s embarrassing to be stuck, and the person may hide it."
+       "why": "If the person gets stuck now, they’ll be embarrassed and may hide it."
       },
       " ",
       {
        "t": "You can stop whenever you like.",
        "flag": false,
-       "why": "Good. It’s fair, and people relax."
+       "why": "It’s fair to say this, and it helps people relax."
       },
       " ",
       {
        "t": "If something is unclear, I’ll explain it right away.",
        "flag": true,
-       "why": "Later learners won’t have you beside them. Write the place down instead."
+       "why": "Later learners won’t have you beside them. Write down where the problem is, and don’t explain anything."
       },
       " ",
       {
        "t": "I’ll write a few notes without your name. Is that all right?",
        "flag": false,
-       "why": "Good. You ask first, and you keep little."
+       "why": "This is good. The teacher asks first and keeps only a few notes."
       },
       " ",
       {
        "t": "I worked on it for weeks, so I hope you like it!",
        "flag": true,
-       "why": "It’s human, but it asks for praise. You’ll get praise in place of problems."
+       "why": "It’s human to say this, but people will want to be kind. You’ll hear praise and not their problems."
       }
      ]
     },
@@ -659,22 +659,22 @@ ICA.addUnit({
       [
        "The person scrolls back to look for a word",
        "Explain the word where it’s used",
-       "They met it once, or never, and need it now."
+       "The person has seen the word once, or never, and needs to know it now."
       ],
       [
        "They do step 3 before step 2",
        "Number the steps, one action in each",
-       "The order was hard to see on the page."
+       "The page didn’t show the order clearly enough."
       ],
       [
        "They did it with you, but can’t start alone",
        "Add a try without a model",
-       "They’ve watched, and haven’t yet done it alone."
+       "The person has watched you do it but hasn’t done it alone yet."
       ],
       [
        "Right on the day, gone by the weekend",
        "Ask the question again in a later lesson",
-       "It was learned, but it needs another meeting."
+       "The person learned it, but they need to meet it again to remember it."
       ]
      ]
     },
@@ -936,32 +936,32 @@ ICA.addUnit({
       {
        "t": "Nine of twelve people left question 4 empty",
        "b": 0,
-       "why": "It’s a trace. It shows the place, but not the reason."
+       "why": "The empty answers are a trace. They show you where the problem is, but not why."
       },
       {
        "t": "“The third video was hard to hear.”",
        "b": 1,
-       "why": "It’s a comment, and a useful one, because it names a place."
+       "why": "Somebody told you this. It’s useful, because you know which video to check."
       },
       {
        "t": "A month later, a new worker fills in the form without help",
        "b": 2,
-       "why": "It’s the task itself, after some time."
+       "why": "The new worker does the real task alone, a month later."
       },
       {
        "t": "Most visitors played the same half minute of audio twice",
        "b": 0,
-       "why": "A trace. Was it hard to hear, or did they love it? Ask."
+       "why": "People left a trace here. Maybe the audio was hard to hear, or maybe they loved it, so ask them."
       },
       {
        "t": "“I’d tell my sister to come.”",
        "b": 1,
-       "why": "A kind comment about the course. It isn’t a sign of learning."
+       "why": "It’s a kind comment about the course, but it doesn’t show that anyone learned something."
       },
       {
        "t": "In the next season, a gardener prunes the tree correctly",
        "b": 2,
-       "why": "It’s the real task, much later. This is strong evidence."
+       "why": "The gardener does the real task much later, so this is strong evidence."
       }
      ]
     },
@@ -978,22 +978,22 @@ ICA.addUnit({
       {
        "v": 60,
        "tol": 0.5,
-       "why": "60% is the part that reached the end: 24 ÷ 40. The question asks about the others."
+       "why": "60% of them reached the end: 24 ÷ 40. The question asks about the people who didn’t."
       },
       {
        "v": 16,
        "tol": 0.5,
-       "why": "16 is the number of people. Divide it by 40 to get a percentage."
+       "why": "You found the number of people, 16. Divide it by 40 to get a percentage."
       },
       {
        "v": 20,
        "tol": 0.5,
-       "why": "You divided 16 by the 80 who opened the page. Here, the starting number is 40."
+       "why": "You divided 16 by the 80 people who opened the page. Here, you start with 40."
       },
       {
        "v": 70,
        "tol": 0.5,
-       "why": "That’s the loss from all 80 visitors to the end. The question begins at the first exercise."
+       "why": "You counted the loss from all 80 visitors to the end. The question begins at the first exercise."
       }
      ]
     },
@@ -1005,20 +1005,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The lesson failed, because the person didn’t finish it",
-       "why": "They may be at the wedding already, with a perfect tie."
+       "why": "Maybe they’re already at the wedding, with a perfect tie."
       },
       {
        "t": "The person has no patience with online lessons",
-       "why": "Nothing here tells you about the person."
+       "why": "You can’t tell from one visit how patient this person is."
       },
       {
        "t": "Not much, until you know what they came for",
        "ok": true,
-       "why": "Leaving can mean “not for me” or “done, thank you”."
+       "why": "If people leave, it can mean “not for me” or “done, thank you.”"
       },
       {
        "t": "The rest of the lesson is unnecessary and should be removed",
-       "why": "Another visitor may need exactly that part."
+       "why": "Another visitor may need the part that this person didn’t watch."
       }
      ]
     },
@@ -1032,31 +1032,31 @@ ICA.addUnit({
       {
        "t": "Did you enjoy the day?",
        "flag": false,
-       "why": "It’s friendly, but a yes or a no doesn’t show you what to do."
+       "why": "It’s a friendly question, but “yes” or “no” doesn’t tell you what to do."
       },
       " ",
       {
        "t": "At which step did you need help?",
        "flag": true,
-       "why": "It points to a place in the lesson."
+       "why": "The answer shows you which place in the lesson you need to repair."
       },
       " ",
       {
        "t": "Would you say that the trainer was excellent, very good or good?",
        "flag": false,
-       "why": "All the choices are positive, and it’s about the person."
+       "why": "People can only choose something positive, and the question is about the trainer, not the lesson."
       },
       " ",
       {
        "t": "Which word or idea is still unclear?",
        "flag": true,
-       "why": "You can explain that word next time."
+       "why": "If people name a word, you can explain it better next time."
       },
       " ",
       {
        "t": "What will you try at work this week, and what might stop you?",
        "flag": true,
-       "why": "You hear about use, and about things in the way that you can help with."
+       "why": "You hear how people want to use the lesson and what might stop them, so you can help."
       }
      ]
     },
@@ -1069,19 +1069,19 @@ ICA.addUnit({
       {
        "t": "Work on that step, and keep what people liked about the course",
        "ok": true,
-       "why": "The two results don’t fight. People liked it, and one step didn’t work yet."
+       "why": "Both results can be true. People liked the course, and one step didn’t work yet."
       },
       {
        "t": "Nothing, because 4.8 is an excellent result for any course",
-       "why": "The stars answer another question. 14 people can’t do the main step."
+       "why": "The stars only show that people liked the course. 14 people still can’t do the main step."
       },
       {
        "t": "Make the course less pleasant, because fun gets in the way of learning",
-       "why": "Nothing here shows that the fun did any harm. One step needs work."
+       "why": "The form and the task don’t show that the fun did any harm. Only one step needs work."
       },
       {
        "t": "Remove the task, because it makes a good course look bad",
-       "why": "Then nobody would know about the problem, and it would still be there."
+       "why": "The problem would still be there, but nobody would know about it."
       }
      ]
     },
@@ -1094,22 +1094,22 @@ ICA.addUnit({
       [
        "Many stop at the same exercise",
        "Try that exercise with one person beside you",
-       "The trace shows the place. Watching shows the reason."
+       "The trace shows you where people stop. If you watch somebody, you can see why."
       ],
       [
        "Three comments say “too fast”, and the traces agree",
        "Slow that part down",
-       "Two kinds of evidence point the same way."
+       "The comments and the traces both tell you the same thing."
       ],
       [
        "One person says that a step burned their hand",
        "Repair it at once, and tell everyone",
-       "Possible harm doesn’t wait for a second voice."
+       "If somebody could get hurt, don’t wait until a second person tells you."
       ],
       [
        "One person wants a different color",
        "Thank them, and note it",
-       "It’s taste, and it stops nobody."
+       "It’s a question of taste, and the color doesn’t stop anybody."
       ]
      ]
     }
@@ -1375,32 +1375,32 @@ ICA.addUnit({
       {
        "t": "Drawing the picture for a new lesson",
        "b": 0,
-       "why": "You do it once, before the lesson goes out."
+       "why": "You draw it once, before the lesson goes out."
       },
       {
        "t": "Checking whether an outside link still opens",
        "b": 1,
-       "why": "Links break on their own, so this comes back."
+       "why": "Links can stop working at any time, so you have to check them again and again."
       },
       {
        "t": "Trying the first lesson with a beginner",
        "b": 0,
-       "why": "It’s a part of making the lesson."
+       "why": "You try it out while you’re still making the lesson."
       },
       {
        "t": "Answering “I can’t open Lesson 2”",
        "b": 1,
-       "why": "Such messages come as long as people use the course."
+       "why": "You’ll get messages like this as long as people use the course."
       },
       {
        "t": "Renewing the web address",
        "b": 1,
-       "why": "It comes back every year. If you forget it, the course disappears from its address."
+       "why": "You have to renew it every year. If you forget, people can’t find the course at its address anymore."
       },
       {
        "t": "Writing the six lesson goals",
        "b": 0,
-       "why": "You write them at the start, and change them rarely."
+       "why": "You write the goals at the start, and you rarely change them."
       }
      ]
     },
@@ -1412,27 +1412,27 @@ ICA.addUnit({
      "answer": 71,
      "tol": 0.4,
      "unit": "hours",
-     "why": "Building: 5 × 7 = 35 hours. Care: 3 × 12 = 36 hours. Together: 35 + 36 = 71 hours.",
+     "why": "The lessons take 5 × 7 = 35 hours, and care takes 3 × 12 = 36 hours. Together, that’s 35 + 36 = 71 hours.",
      "wrongs": [
       {
        "v": 35,
        "tol": 0.4,
-       "why": "That’s the building only. The care adds 3 hours in each of 12 months."
+       "why": "You only counted the building. Care adds 3 more hours in each of the 12 months."
       },
       {
        "v": 38,
        "tol": 0.4,
-       "why": "You added one month of care. There are 12."
+       "why": "You added one month of care, but the year has 12."
       },
       {
        "v": 36,
        "tol": 0.4,
-       "why": "That’s the care only. The five lessons have to be made too."
+       "why": "You only counted the care. Somebody has to make the five lessons too."
       },
       {
        "v": 120,
        "tol": 0.4,
-       "why": "You multiplied 12 months by all 10 hours. The 7 hours are for each lesson. Only the 3 repeat each month."
+       "why": "You multiplied 12 months by all 10 hours. The 7 hours are for each lesson, and only the 3 hours come back every month."
       }
      ]
     },
@@ -1444,20 +1444,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Does it have many colors and effects to choose from?",
-       "why": "Nice, but effects are often the first thing to break."
+       "why": "Colors and effects are nice, but effects are often the first thing to break."
       },
       {
        "t": "Do well-known teachers use it, and do they like it?",
-       "why": "Their needs may differ, and they can’t promise its future."
+       "why": "Other teachers may need different things, and they can’t promise what will happen to the tool."
       },
       {
        "t": "What happens to my lessons if I don’t pay in the second year?",
        "ok": true,
-       "why": "If they disappear with the free year, it’s better to know that now."
+       "why": "If the lessons disappear after the free year, it’s better to know that now."
       },
       {
        "t": "Is it the newest tool, with the most features on its list?",
-       "why": "New tools can disappear quickly, and each extra feature is one more thing to look after."
+       "why": "A new tool can disappear quickly, and every extra feature is one more thing to look after."
       }
      ]
     },
@@ -1471,37 +1471,37 @@ ICA.addUnit({
       {
        "t": "The course is for new cyclists who want to look after their own bicycle.",
        "flag": false,
-       "why": "Good. The next person knows who it’s for."
+       "why": "This is good. The next person knows who the course is for."
       },
       " ",
       {
        "t": "Password for the site: Chain-2024.",
        "flag": true,
-       "why": "Never in the note. Write where it’s kept, and change this one now."
+       "why": "Never write a password in the note. Say where it’s kept, and change this one now."
       },
       " ",
       {
        "t": "The second copy is on the drive in the desk, updated on the first of each month.",
        "flag": false,
-       "why": "Good. It says where, and how fresh it is."
+       "why": "This is good. The next person knows where the copy is and how new it is."
       },
       " ",
       {
        "t": "Some of the pictures are from the internet.",
        "flag": true,
-       "why": "Which ones, whose, and under which license? The next owner could get into trouble."
+       "why": "The note should say which pictures, who made them and which license they have. If not, the next owner could get into trouble."
       },
       " ",
       {
        "t": "Check everything regularly.",
        "flag": true,
-       "why": "What, and how often? “Every March: test each step on a real bicycle.”"
+       "why": "The next person doesn’t know what to check or how often. Write, for example, “Every March: test each step on a real bicycle.”"
       },
       " ",
       {
        "t": "Reports of mistakes go to the address at the bottom of every page.",
        "flag": false,
-       "why": "Good. There’s one clear way in."
+       "why": "This is good. Everybody knows where to send a report."
       }
      ]
     },
@@ -1513,20 +1513,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The university promised to keep every website open forever",
-       "why": "The site was retired. The promise would have been a big one."
+       "why": "The university closed the website, and it hadn’t promised to keep it open forever."
       },
       {
        "t": "Copies were allowed, and somebody moved them in time",
        "ok": true,
-       "why": "An open license lets lessons travel. People still have to carry them."
+       "why": "With an open license, people are allowed to copy lessons. But somebody still has to do it."
       },
       {
        "t": "The lessons were so popular that no company dared to close them",
-       "why": "Popularity alone doesn’t keep a website open."
+       "why": "A website can be popular and still close."
       },
       {
        "t": "It used special software that nobody else could copy",
-       "why": "That would have made it harder to save."
+       "why": "If nobody could copy the software, it would have been harder to save the lessons."
       }
      ]
     },
@@ -1538,23 +1538,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Decide on the last day, and what will stay online afterwards",
-       "why": "You can’t tell people before you know it yourself."
+       "why": "You can’t tell people about the end before you’ve decided on it yourself."
       },
       {
        "t": "Tell the learners a few weeks ahead, with that date",
-       "why": "They can finish, save things and ask."
+       "why": "People then have time to finish, save things and ask questions."
       },
       {
        "t": "Take away the sign-up button",
-       "why": "Nobody new should start something that is ending."
+       "why": "Nobody new should start a course that’s about to end."
       },
       {
        "t": "On the last day, put a clear note on the first page",
-       "why": "Later visitors understand what they’re looking at."
+       "why": "People who visit the page later will understand what they’re looking at."
       },
       {
        "t": "Delete the personal details that you no longer need",
-       "why": "Last, because until then you may still need to reach people."
+       "why": "Do this last, because until then you may still need to reach people."
       }
      ]
     },
@@ -1566,20 +1566,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Move everything to a bigger and more modern learning platform",
-       "why": "That’s a large project, and there’d still be one owner."
+       "why": "It would be a large project, and there’d still be only one owner."
       },
       {
        "t": "Write a long manual about each lesson in the folder",
-       "why": "It may help one day, but nobody else could change a word."
+       "why": "A manual may help one day, but nobody else could change a word in the lessons."
       },
       {
        "t": "Ask all three wards to make their own copy and change it freely",
-       "why": "Soon there are three versions, and nobody knows which is right."
+       "why": "Soon you’d have three versions, and nobody would know which one is right."
       },
       {
        "t": "Give one trusted colleague the right to edit, and show them how",
        "ok": true,
-       "why": "Now two people can keep it going."
+       "why": "Now two people can look after the folder."
       }
      ]
     }
@@ -1833,27 +1833,27 @@ ICA.addUnit({
       [
        "A library gives the room and buys the books, and learners pay nothing",
        "Free, with a sponsor",
-       "The library carries the costs."
+       "The learners pay nothing, because the library pays for everything."
       ],
       [
        "Two prices are on the poster, and people choose without a question",
        "Sliding scale",
-       "Those who can pay more help the others."
+       "People who can pay more help the others."
       ],
       [
        "A teacher teaches neighbors on Sundays and buys the chalk",
        "Free, on the teacher’s own time",
-       "The teacher is the sponsor, with money and hours."
+       "The teacher gives both the money and the hours."
       ],
       [
        "Everybody comes in free, and there’s a jar beside the door",
        "Donations",
-       "People give if they can and want to."
+       "People put something into the jar if they can and want to."
       ],
       [
        "A company pays 300 for one afternoon with its staff",
        "One fixed price",
-       "It’s agreed in advance for the whole event."
+       "The company and the teacher agree on one price for the whole afternoon."
       ]
      ]
     },
@@ -1870,7 +1870,7 @@ ICA.addUnit({
       {
        "v": 6,
        "tol": 0.05,
-       "why": "That’s 72 ÷ 12. If three people stay at home, 18 will be missing."
+       "why": "You divided 72 by all 12 places. If three people stay at home, 18 will be missing."
       },
       {
        "v": 24,
@@ -1880,7 +1880,7 @@ ICA.addUnit({
       {
        "v": 3,
        "tol": 0.05,
-       "why": "12 − 9 = 3 is the number of empty places."
+       "why": "You found the number of empty places: 12 − 9 = 3."
       }
      ]
     },
@@ -1892,20 +1892,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It made people use the product more, because they had paid for it",
-       "why": "That’s what many people expect. The researchers found no good sign of it."
+       "why": "Many people expect this, but the researchers found no good sign of it."
       },
       {
        "t": "It selected people who were more likely to use it, without changing them",
        "ok": true,
-       "why": "Those ready to pay more used it more, but paying more didn’t cause the use."
+       "why": "People who were ready to pay more did use the product more, but they didn’t use it more because they paid."
       },
       {
        "t": "It made no difference to who bought the product",
-       "why": "It did. Higher prices kept some people out."
+       "why": "The price did make a difference. When it was higher, some people didn’t buy the product."
       },
       {
        "t": "It showed that free things are always thrown away",
-       "why": "The study doesn’t say that."
+       "why": "The study doesn’t say that people always throw free things away."
       }
      ]
     },
@@ -1919,19 +1919,19 @@ ICA.addUnit({
       {
        "t": "The course costs 20 for four evenings, with all materials.",
        "flag": false,
-       "why": "Good. The price, the length and what’s included."
+       "why": "This is good. You know the price, the length and what’s included."
       },
       " ",
       {
        "t": "Extra fees may apply.",
        "flag": true,
-       "why": "Which fees, and how much? A surprise at the end feels like a trick."
+       "why": "People can’t tell which fees these are or how much they’ll pay. A surprise at the end feels like a trick."
       },
       " ",
       {
        "t": "There are two free places. Write “free place”, and we won’t ask why.",
        "flag": false,
-       "why": "Good. It’s a simple way in, and it protects people’s privacy."
+       "why": "This is good. It’s easy to ask for a place, and people’s privacy is protected."
       },
       " ",
       {
@@ -1943,13 +1943,13 @@ ICA.addUnit({
       {
        "t": "You can cancel until the day before and get your money back.",
        "flag": false,
-       "why": "Good. It’s one clear rule."
+       "why": "This is good. The rule is clear."
       },
       " ",
       {
        "t": "After this course, you’ll earn more in 30 days.",
        "flag": true,
-       "why": "Nobody can promise that."
+       "why": "Nobody can promise that you’ll earn more."
       }
      ]
     },
@@ -1961,20 +1961,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Charge a high price, so that only serious people sign up",
-       "why": "It will also keep out people who are serious and have little money."
+       "why": "Some people are serious and have little money. A high price would keep them out too."
       },
       {
        "t": "Tell the others that people who don’t come have no respect",
-       "why": "Perhaps their bus didn’t come. It won’t fill the chairs either."
+       "why": "Perhaps their bus didn’t come. And if you complain about them, the chairs are still empty."
       },
       {
        "t": "Send a short reminder the day before, with an easy way to cancel",
        "ok": true,
-       "why": "It costs nothing, and a free chair can go to the waiting list."
+       "why": "A reminder costs nothing, and if someone cancels, a person on the waiting list can have the chair."
       },
       {
        "t": "Stop offering the course, since people clearly don’t want it",
-       "why": "Half of them came. Try something small before you give up."
+       "why": "Half of the people did come. Try something small before you give up."
       }
      ]
     },
@@ -1992,32 +1992,32 @@ ICA.addUnit({
       {
        "t": "Do I have to report the money from the jar?",
        "b": 0,
-       "why": "Rules about gifts and income differ from country to country."
+       "why": "The rules about gifts and income are different in every country."
       },
       {
        "t": "May I hold a class that costs money here?",
        "b": 1,
-       "why": "The agreement may allow only free events."
+       "why": "The agreement for the room may allow only free events."
       },
       {
        "t": "How much is taken from a payment of 7?",
        "b": 2,
-       "why": "Small payments can lose a surprisingly large part."
+       "why": "If the payments are small, the service may keep a surprisingly large part."
       },
       {
        "t": "Who is responsible if somebody slips on the kitchen floor?",
        "b": 1,
-       "why": "Ask about insurance before the first class."
+       "why": "Ask the owner about insurance before the first class."
       },
       {
        "t": "From which amount do I need to register as a small business?",
        "b": 0,
-       "why": "Ask there, or at the office for small businesses in your area."
+       "why": "The tax office can tell you, or the office for small businesses in your area."
       },
       {
        "t": "When does the money reach my account?",
        "b": 2,
-       "why": "It can take days, and the flour is needed on Friday."
+       "why": "The money can take days to arrive, and the baker needs the flour on Friday."
       }
      ]
     },
@@ -2293,20 +2293,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Be nice, and don’t post anything inappropriate.”",
-       "why": "What’s “inappropriate”? Two people will read it in two ways."
+       "why": "Two people will have two different ideas of what’s “inappropriate.”"
       },
       {
        "t": "“Ask before you correct someone: ‘Would you like a correction?’”",
        "ok": true,
-       "why": "It says what to do, when, and even with which words."
+       "why": "The rule says what to do and when to do it, and it even gives you the words."
       },
       {
        "t": "“Any violation of the terms will lead to removal without notice.”",
-       "why": "It threatens, and it doesn’t say what the terms are."
+       "why": "The rule threatens people, and it doesn’t tell them what the terms are."
       },
       {
        "t": "“Use common sense.”",
-       "why": "Common sense differs from person to person, and from place to place."
+       "why": "Common sense is different from person to person and from place to place."
       }
      ]
     },
@@ -2318,20 +2318,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether strict rules are better than friendly ones",
-       "why": "Both kinds of discussion had the same rules."
+       "why": "Both kinds of discussion had the same rules, so the study couldn’t compare strict and friendly ones."
       },
       {
        "t": "Whether a group with moderators is better than one without any",
-       "why": "There were moderators in both."
+       "why": "Both kinds of discussion had moderators."
       },
       {
        "t": "Whether showing the rules at the top changes what newcomers do",
        "ok": true,
-       "why": "The rules existed already. The message made them visible."
+       "why": "The group already had these rules. The message at the top only made people see them."
       },
       {
        "t": "Whether scientists behave better than other people on the internet",
-       "why": "The newcomers could be anyone."
+       "why": "The newcomers could be anyone, so the study didn’t compare scientists with other people."
       }
      ]
     },
@@ -2348,32 +2348,32 @@ ICA.addUnit({
       {
        "t": "“One tap: did you listen on the bus or at home?”",
        "b": 0,
-       "why": "It takes a second, and there’s no wrong answer."
+       "why": "People can answer in a second, and there’s no wrong answer."
       },
       {
        "t": "“Twelve of you haven’t posted yet. Why not?”",
        "b": 1,
-       "why": "It makes reading sound like a fault."
+       "why": "The question makes people feel that it’s wrong to only read."
       },
       {
        "t": "“Send me your question, and I’ll post it without your name.”",
        "b": 0,
-       "why": "It opens a door for people who don’t like an audience."
+       "why": "Some people don’t like an audience, and now they can ask their question too."
       },
       {
        "t": "“People who don’t post by Friday will be removed.”",
        "b": 1,
-       "why": "Readers may be getting exactly what they need."
+       "why": "People who only read may be getting what they need."
       },
       {
        "t": "“Reading along is welcome. Join in when you feel like it.”",
        "b": 0,
-       "why": "It says that both ways are fine."
+       "why": "People can read or write, and both are fine."
       },
       {
        "t": "“Let’s all hear from Dana today!”",
        "b": 1,
-       "why": "One person is suddenly in front of everybody without having agreed."
+       "why": "Dana is suddenly in front of everybody and never agreed to it."
       }
      ]
     },
@@ -2391,17 +2391,17 @@ ICA.addUnit({
       [
        "Someone asks in private about a grammar point",
        "“May I answer it in the group? Others will be glad.”",
-       "One answer helps many, and it isn’t hidden."
+       "If you answer in the group, many people can learn from it."
       ],
       [
        "A learner explains something very well to another",
        "“Thank you! Would you do that again next week?”",
-       "It’s a small job, and it came from something they enjoy."
+       "The learner gets a small job and already enjoys doing it."
       ],
       [
        "Someone asks for an answer late on a Friday night",
        "“I’m back on Monday, and then I’ll look at it.”",
-       "A clear time is better than silence, and better than a promise that you can’t keep."
+       "It’s better to give a clear time than to say nothing, or to promise something that you can’t do."
       ]
      ]
     },
@@ -2415,13 +2415,13 @@ ICA.addUnit({
       {
        "t": "Parents get an explanation, agree in writing and can join the group.",
        "flag": false,
-       "why": "Good. They know what’s happening, and they can see it."
+       "why": "This is good. Parents know what’s happening, and they can see it."
       },
       " ",
       {
        "t": "Children who feel shy can send private messages to any of the adult helpers at any time.",
        "flag": true,
-       "why": "It’s meant kindly, but private contact between an adult and a child is just what to avoid. Use a shared channel with a second adult."
+       "why": "It’s meant kindly, but an adult and a child shouldn’t write to each other in private. Use a shared channel with a second adult."
       },
       " ",
       {
@@ -2433,19 +2433,19 @@ ICA.addUnit({
       {
        "t": "Two adults read along.",
        "flag": false,
-       "why": "Good. No one is alone with a problem, or with a child."
+       "why": "This is good. No helper is alone with a problem, or with a child."
       },
       " ",
       {
        "t": "If something feels wrong, children can tell either adult or their own parents.",
        "flag": false,
-       "why": "Good. There’s more than one person to turn to."
+       "why": "This is good. Children can choose from more than one person to talk to."
       },
       " ",
       {
        "t": "If a helper is worried about a child, they should ask questions until they’re sure.",
        "flag": true,
-       "why": "Don’t investigate alone. Tell the responsible person or service in your area."
+       "why": "A helper shouldn’t investigate alone. Tell the responsible person or service in your area."
       }
      ]
     },
@@ -2457,23 +2457,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "A greeting that says where to begin",
-       "why": "Before anything else, they need to know that they’re in the right place."
+       "why": "Before anything else, new people need to know that they’re in the right place."
       },
       {
        "t": "A tiny task that nobody can fail",
-       "why": "The first try should be easy."
+       "why": "After the greeting, the first task should be very easy."
       },
       {
        "t": "A reply to what they wrote, with a question back",
-       "why": "Now somebody has seen them."
+       "why": "When somebody answers, the new person knows that they’ve been seen."
       },
       {
        "t": "An invitation to work with a partner on Lesson 1",
-       "why": "They know the place a little, so a bigger step is possible."
+       "why": "By now, they know the place a little, so they can try something bigger."
       },
       {
        "t": "On Sunday, one question: “What was hard to find this week?”",
-       "why": "New eyes see what old members no longer notice. But they need a week first."
+       "why": "New people notice things that old members no longer see. But they need a week first."
       }
      ]
     },
@@ -2770,20 +2770,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Introduction, history of the language, how this course works",
-       "why": "All three prepare something, and nobody can do anything new at the end."
+       "why": "All three lessons only prepare people. At the end, nobody can do anything new."
       },
       {
        "t": "The first three chapters of a grammar, up to the middle of the past tense",
-       "why": "It stops in the middle. Somebody who sees only Lesson 3 is lost."
+       "why": "The lessons stop in the middle. If somebody sees only Lesson 3, they’re lost."
       },
       {
        "t": "Greet a neighbor, say a phone number, ask for a repetition",
        "ok": true,
-       "why": "Each one is a small thing that you can use tomorrow."
+       "why": "Each lesson teaches one small thing that you can use tomorrow."
       },
       {
        "t": "Three tests, so that people find out what they can’t do yet",
-       "why": "Tests show gaps, but these people came to learn something."
+       "why": "A test shows people what they can’t do yet, but these people came to learn something."
       }
      ]
     },
@@ -2796,27 +2796,27 @@ ICA.addUnit({
       [
        "Title and first line",
        "Is this for me?",
-       "People decide in a few seconds."
+       "People decide in a few seconds whether a page is for them."
       ],
       [
        "Question before",
        "What do I know already?",
-       "It wakes up what they know, and shows them what’s missing."
+       "The question makes people think of what they already know, and shows them what’s missing."
       ],
       [
        "Practice",
        "Can I do it myself?",
-       "Reading isn’t doing."
+       "You can read about something and still not be able to do it."
       ],
       [
        "Question after",
        "Did I get it?",
-       "A new case shows more than a repeated one."
+       "The question uses a new case, so people can see whether they’ve really understood."
       ],
       [
        "Date and address",
        "Is somebody still looking after this?",
-       "An old page with no owner is hard to trust."
+       "If a page is old and has no owner, it’s hard to trust it."
       ]
      ]
     },
@@ -2833,32 +2833,32 @@ ICA.addUnit({
       {
        "t": "The step about the wheel nuts is missing",
        "b": 0,
-       "why": "A loose wheel can hurt somebody. This is about safety."
+       "why": "Somebody could get hurt if a wheel is loose, so this can’t wait."
       },
       {
        "t": "The drawing in Lesson 3 could be prettier",
        "b": 1,
-       "why": "If it’s correct and clear, it can become prettier next month."
+       "why": "If the drawing is correct and clear, you can make it prettier next month."
       },
       {
        "t": "One photo comes from a website, and nobody knows whose it is",
        "b": 0,
-       "why": "You don’t have the right to use it. Take it out, or draw your own."
+       "why": "You don’t have the right to use this photo. Take it out, or draw your own picture."
       },
       {
        "t": "On a phone, Lesson 2 asks for a password",
        "b": 0,
-       "why": "Nobody can get in, so it isn’t published at all."
+       "why": "Nobody can open the lesson on a phone, so for them it isn’t published at all."
       },
       {
        "t": "There’s no Lesson 4 yet",
        "b": 1,
-       "why": "The three lessons are useful without it."
+       "why": "People can use the three lessons without Lesson 4."
       },
       {
        "t": "You’d like to add a second example",
        "b": 1,
-       "why": "Good idea. First see where people really stop."
+       "why": "It’s a good idea, but first see where people really stop."
       }
      ]
     },
@@ -2870,27 +2870,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "A mechanic reads the text and checks every step",
-       "why": "Facts and safety first. There’s no use in testing something wrong."
+       "why": "Check the facts and the safety first. It’s no use to test a lesson that’s wrong."
       },
       {
        "t": "A beginner tries the lesson while the engineer watches",
-       "why": "Now the missing steps appear."
+       "why": "When a beginner tries the correct lesson, you can see which steps are missing."
       },
       {
        "t": "The engineer repairs, and goes through the last check",
-       "why": "The page is now true, safe and clear, and you check the rest."
+       "why": "The facts are right and the missing steps are there, so now check everything else."
       },
       {
        "t": "Eight people use the lessons for a week",
-       "why": "That’s the soft launch, with different phones and habits."
+       "why": "This is the soft launch. The eight people have different phones and different habits."
       },
       {
        "t": "The invitation goes to the whole neighborhood",
-       "why": "The worst surprises are over."
+       "why": "By now, you’ve found the worst problems, so you can invite everyone."
       },
       {
        "t": "The first line appears in the change log",
-       "why": "Real use brings the next repair."
+       "why": "When people really use the course, they find the next thing to repair."
       }
      ]
     },
@@ -2904,7 +2904,7 @@ ICA.addUnit({
       {
        "t": "How to sharpen a kitchen knife. For people who cook at home.",
        "flag": false,
-       "why": "Good. It says what it is and whom it’s for."
+       "why": "This is good. You know what the page is about and who it’s for."
       },
       " ",
       {
@@ -2916,25 +2916,25 @@ ICA.addUnit({
       {
        "t": "Photo: found online.",
        "flag": true,
-       "why": "Whose is it, and may you use it? Until you know, take it out."
+       "why": "Nobody knows whose photo it is, or whether you may use it. Take it out until you do."
       },
       " ",
       {
        "t": "Try it with an old knife first, and cut a sheet of paper to test it.",
        "flag": false,
-       "why": "There’s something to do, and a way to see whether it worked."
+       "why": "This part can stay. People have something to do, and they can see whether it worked."
       },
       " ",
       {
        "t": "To read on, enter your date of birth and home address.",
        "flag": true,
-       "why": "Nobody needs these to learn about knives. Take them out."
+       "why": "People don’t need to give you this to learn about knives. Take it out."
       },
       " ",
       {
        "t": "Found a mistake? Write to us. Last checked: December 2026.",
        "flag": false,
-       "why": "Good. It has an address and a date."
+       "why": "This is good. The page has an address and a date."
       }
      ]
     },
@@ -2947,19 +2947,19 @@ ICA.addUnit({
       {
        "t": "Repair it, tell the eight people, and write one line in the change log",
        "ok": true,
-       "why": "This is just what the small group is for."
+       "why": "You start with a small group so that you can find problems like this one."
       },
       {
        "t": "Cancel the project, because the launch has clearly failed",
-       "why": "Three of eight found a problem before eighty did. That’s a success."
+       "why": "Three people found the problem before eighty people did, so the soft launch worked."
       },
       {
        "t": "Say nothing, because the other five people had no trouble at all",
-       "why": "The three will leave, and others with the same phone will come."
+       "why": "The three people will leave, and others with the same phone will have the same trouble."
       },
       {
        "t": "Invite everybody at once, to find out whether others have the problem",
-       "why": "Then eighty people meet the same closed door."
+       "why": "If you do that, many more people can’t open Lesson 2."
       }
      ]
     },
@@ -3040,20 +3040,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A test that learners must pass before they may join a course",
-     "why": "That’s an entrance test. A tryout tests the lesson."
+     "why": "This is an entrance test for learners. In a tryout, you test the lesson."
     },
     {
      "t": "One lesson, a few people, and then a repair",
      "ok": true,
-     "why": "You find out what happens while you can still change it."
+     "why": "You see what happens while you can still change the lesson."
     },
     {
      "t": "A free first lesson that makes people want to buy the rest",
-     "why": "That’s advertising. A tryout is for learning about the lesson."
+     "why": "A free lesson like this is advertising. In a tryout, you want to learn something about the lesson."
     },
     {
      "t": "A competition between two teachers to find the better one",
-     "why": "Nobody is ranked in a tryout."
+     "why": "A tryout doesn’t compare teachers."
     }
    ]
   },
@@ -3065,20 +3065,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Experts can’t see mistakes in the facts of their own subject",
-     "why": "They’re usually good at that. Their problem is with beginners’ difficulties."
+     "why": "Experts are usually good at finding wrong facts. It’s harder for them to see what beginners find difficult."
     },
     {
      "t": "Experts don’t like to be watched while they’re teaching",
-     "why": "That may be true of some people, but it isn’t the meaning."
+     "why": "Some experts may not like to be watched, but the term means something else."
     },
     {
      "t": "Knowing a subject well can hide what’s hard for a beginner",
      "ok": true,
-     "why": "The steps have become so easy that you no longer see them."
+     "why": "Experts find the steps so easy that they no longer notice them."
     },
     {
      "t": "Experts always choose problems that are too easy for their students",
-     "why": "They may choose too easy or too hard. The point is that they misjudge it."
+     "why": "Their problems may be too easy or too hard, because they can’t judge it well."
     }
    ]
   },
@@ -3090,20 +3090,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A second teacher, who can check the first teacher’s remarks",
-     "why": "That would mostly repeat what the first teacher saw."
+     "why": "A second teacher would mostly notice the same things as the first one."
     },
     {
      "t": "A learner who uses an old phone and has little data",
      "ok": true,
-     "why": "This person tests what nobody has tested yet."
+     "why": "So far, nobody has tested the lesson with an old phone and little data."
     },
     {
      "t": "The volunteer’s best student, who already knows the topic",
-     "why": "Someone who can do it already can’t show whether the lesson teaches."
+     "why": "If the student can already do it, you can’t see whether the lesson teaches anything."
     },
     {
      "t": "A friend who always says kind things about the class",
-     "why": "Kind words are pleasant, but they won’t show you the weak place."
+     "why": "It’s pleasant to hear kind words, but they won’t show you what needs work."
     }
    ]
   },
@@ -3115,20 +3115,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because the old case would be boring for the teacher",
-     "why": "It isn’t about the teacher’s fun."
+     "why": "The question is there for the learner, and it doesn’t have to be fun for the teacher."
     },
     {
      "t": "Because new cases are always harder, and hard tests are better",
-     "why": "It should be about as hard as the first. Harder isn’t the aim."
+     "why": "The new question should be about as hard as the first one, not harder."
     },
     {
      "t": "Because people dislike seeing the same question more than once",
-     "why": "They may not mind at all. The reason is what it shows."
+     "why": "Maybe people don’t mind at all. Think about what the answer shows you."
     },
     {
      "t": "So that you see learning, and not a remembered answer",
      "ok": true,
-     "why": "If they can handle a new case, the idea has traveled."
+     "why": "If people can solve a new case, they’ve understood the idea and don’t just remember an answer."
     }
    ]
   },
@@ -3140,20 +3140,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Trust the friend, because an expert knows more than two beginners",
-     "why": "The friend knows the subject better. The beginners know where a beginner gets lost."
+     "why": "The friend knows more about the subject, but the beginners know where a beginner gets lost."
     },
     {
      "t": "Look at step 2, repair it, and try it with a new beginner",
      "ok": true,
-     "why": "Two people stopped at the same place, and an expert may not see it."
+     "why": "Two people got lost at the same step, and an expert may not see why."
     },
     {
      "t": "Find beginners who are quicker, and test the same lesson again",
-     "why": "That changes the people, and leaves the problem for everyone else."
+     "why": "You’d have other people, but the same problem in the lesson."
     },
     {
      "t": "Remove step 2, since it causes trouble, and keep all the rest",
-     "why": "The step may be needed. First find out why people get lost there."
+     "why": "People may need this step. First find out why they get lost there."
     }
    ]
   },
@@ -3165,20 +3165,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine, because all three people did succeed",
-     "why": "It’s true of the three, but the sentence promises it to everyone."
+     "why": "It’s true for these three people, but the sentence promises it to everyone."
     },
     {
      "t": "It would be fine with six people instead of three",
-     "why": "Six is better than three, and still far too few for “100% of learners”."
+     "why": "Six people are better than three, but that’s still far too few for “100% of learners.”"
     },
     {
      "t": "It says too much: three people show problems, not rates",
      "ok": true,
-     "why": "Better: “Three people tried this lesson, and we repaired two steps.”"
+     "why": "The page could say, “Three people tried this lesson, and we repaired two steps.”"
     },
     {
      "t": "It’s wrong, because small tests are worthless",
-     "why": "They’re very useful for finding problems. They just can’t give a rate."
+     "why": "Small tests are very useful for finding problems. They just can’t give you a rate."
     }
    ]
   },
@@ -3190,20 +3190,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Grades that a teacher writes in a report",
-     "why": "Grades are a judgment. A trace is left behind by the learner."
+     "why": "A teacher gives grades, but traces come from the learners."
     },
     {
      "t": "Things that people leave behind by doing a lesson, such as empty answers",
      "ok": true,
-     "why": "Stops, tries, returns and eraser marks are traces."
+     "why": "For example, you can see where people stopped, tried again, came back or used an eraser."
     },
     {
      "t": "The opinions that people write on a form when a course is over, with or without a name",
-     "why": "Those are things that they said."
+     "why": "On a form, people tell you their opinion. A trace shows something that they did."
     },
     {
      "t": "Old lessons that a teacher has replaced",
-     "why": "Those are older versions, and they show nothing about learners."
+     "why": "An older version of a lesson doesn’t tell you anything about the learners."
     }
    ]
   },
@@ -3219,16 +3219,16 @@ ICA.addUnit({
     },
     {
      "t": "That they learned less than people in a boring class",
-     "why": "Nothing on the form shows that either."
+     "why": "The form doesn’t show that people learned less, either."
     },
     {
      "t": "Very little by itself",
      "ok": true,
-     "why": "It’s about feelings. For learning, look at what people can do."
+     "why": "The comments tell you how people felt. To see what they learned, look at what they can do."
     },
     {
      "t": "That this teacher is better than all the others at the school",
-     "why": "Ratings don’t measure how much people learned with a teacher."
+     "why": "A rating doesn’t show how much people learned with a teacher."
     }
    ]
   },
@@ -3240,20 +3240,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because 40 of 100 is exactly 40%",
-     "why": "The math is right, but the reader can’t see what it starts from."
+     "why": "The math is right, but readers don’t know which 100 people are meant."
     },
     {
      "t": "The number is wrong, and it should be 20% in every report",
-     "why": "20% is also correct, with another starting number."
+     "why": "20% is correct too, but only if you start with all 200 people."
     },
     {
      "t": "The names of the 40 people",
-     "why": "Names aren’t needed, and they shouldn’t be printed."
+     "why": "Readers don’t need the names, and you shouldn’t print them."
     },
     {
      "t": "The starting number: 40% of those who began",
      "ok": true,
-     "why": "With all visitors as the start, it would be 20%."
+     "why": "If you start with all the visitors, only 20% finished."
     }
    ]
   },
@@ -3266,19 +3266,19 @@ ICA.addUnit({
     {
      "t": "Their reports from a normal shift, two weeks later",
      "ok": true,
-     "why": "It’s the real task, after some time."
+     "why": "The staff do their real task, and two weeks have passed."
     },
     {
      "t": "A show of hands at the end: “Who feels ready?”",
-     "why": "Feeling ready isn’t the same as being able to do it."
+     "why": "People can feel ready and still not be able to do it."
     },
     {
      "t": "The number of people who opened the slides at least once",
-     "why": "Opening isn’t reading, and reading isn’t doing."
+     "why": "If somebody opened the slides, you don’t know if they read them or if they can write a report."
     },
     {
      "t": "The stars on the reaction form from that afternoon",
-     "why": "Stars show whether they liked it."
+     "why": "The stars show whether people liked the afternoon."
     }
    ]
   },
@@ -3290,12 +3290,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "They’re lazy, so the tests should be made compulsory",
-     "why": "That guesses at their character, and it may push them away."
+     "why": "You’d only be guessing that they’re lazy, and required tests may push them away."
     },
     {
      "t": "They may have come to watch and not to be tested; ask a few of them",
      "ok": true,
-     "why": "It fits the “auditing” pattern, but only they can tell you."
+     "why": "This looks like the “auditing” pattern, but only the learners can tell you."
     },
     {
      "t": "The course has failed, since a course without tests teaches nobody anything",
@@ -3303,7 +3303,7 @@ ICA.addUnit({
     },
     {
      "t": "The videos are too long, and that’s why no one has time for the tests",
-     "why": "Perhaps, but nothing in the evidence says so."
+     "why": "Maybe the videos are too long, but the evidence doesn’t say so."
     }
    ]
   },
@@ -3315,20 +3315,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because comments come straight from the learners",
-     "why": "The traces come from the learners too, and they say something else."
+     "why": "The traces come from the learners too, and they show a problem."
     },
     {
      "t": "The comment form, because it’s giving wrong answers",
-     "why": "The form isn’t wrong. It asked whether people liked it."
+     "why": "The form isn’t wrong. It asked whether people liked the lesson."
     },
     {
      "t": "The exercise, because two kinds of evidence point to it",
      "ok": true,
-     "why": "What they did and what they can do later agree."
+     "why": "Most people don’t finish the exercise, and the others can’t repeat the step later. Both point to the same place."
     },
     {
      "t": "The whole of Lesson 2, so that nothing old is left in it",
-     "why": "People like something there. Repair the weak part first."
+     "why": "People like something in Lesson 2. Repair the weak part first."
     }
    ]
   },
@@ -3340,20 +3340,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How heavy the project’s files are, and how slowly they load",
-     "why": "It has nothing to do with size or speed."
+     "why": "The *truck factor* has nothing to do with the size or speed of files."
     },
     {
      "t": "How many people could leave before the project stops",
      "ok": true,
-     "why": "The smaller the number, the more fragile the project."
+     "why": "If the number is small, the project is in more danger."
     },
     {
      "t": "How much it costs to deliver paper materials by road",
-     "why": "It’s a dark joke. Transport has nothing to do with it."
+     "why": "The name is a dark joke, and it has nothing to do with transport."
     },
     {
      "t": "How fast a project grows after its launch",
-     "why": "Growth is something else. This is about who could keep it going."
+     "why": "The *truck factor* isn’t about growth. It’s about people."
     }
    ]
   },
@@ -3366,19 +3366,19 @@ ICA.addUnit({
     {
      "t": "Those that come back every year",
      "ok": true,
-     "why": "A free first year ends, and an address has to be renewed."
+     "why": "For example, a free first year ends, or you have to renew an address."
     },
     {
      "t": "The very first ones, such as buying a notebook or a lamp for the desk",
-     "why": "You notice these, because you pay them while you’re building."
+     "why": "You notice these costs, because you pay them while you’re building the course."
     },
     {
      "t": "Those that the learners pay themselves",
-     "why": "You should think of them too, but they aren’t on your list."
+     "why": "You should think of these too, but they aren’t your own costs."
     },
     {
      "t": "Those that are printed on a receipt",
-     "why": "A receipt is a good reminder."
+     "why": "If you have a receipt, it helps you remember."
     }
    ]
   },
@@ -3390,20 +3390,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Go ahead, because 2 hours a week is about 104 hours, which is plenty",
-     "why": "The lessons alone need 120 hours, and the care adds 60."
+     "why": "The lessons alone need 120 hours, and the care adds another 60."
     },
     {
      "t": "Skip the care, since it takes 60 hours and nobody sees it",
-     "why": "Without care, links break and questions stay unanswered."
+     "why": "If nobody looks after the course, links break and nobody answers questions."
     },
     {
      "t": "Start with fewer lessons, for example four",
      "ok": true,
-     "why": "40 hours of building and 60 of care fit into about 104 hours."
+     "why": "Four lessons take 40 hours and the care takes 60, so everything fits into about 104 hours."
     },
     {
      "t": "Work faster, because a good lesson never takes more than an hour",
-     "why": "Nothing supports that number, and hurry makes mistakes."
+     "why": "A good lesson can take much longer than an hour, and people make mistakes when they hurry."
     }
    ]
   },
@@ -3415,20 +3415,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“A new tube costs about 6 dollars at the moment.”",
-     "why": "The price changes, and the page doesn’t know it."
+     "why": "The price will change, but the page will still show the old one."
     },
     {
      "t": "“This year’s best pump is the blue one.”",
-     "why": "“This year” is soon last year."
+     "why": "In a year, “this year” will be wrong."
     },
     {
      "t": "“See the new video from last month below.”",
-     "why": "“New” and “last month” grow old quickly."
+     "why": "Words like “new” and “last month” are out of date very soon."
     },
     {
      "t": "“Choose a tube with the same size as your tire.”",
      "ok": true,
-     "why": "It stays true when prices and products change."
+     "why": "Prices and products will change, but this sentence will still be true."
     }
    ]
   },
@@ -3440,20 +3440,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leave everything as it is, and hope that nobody writes",
-     "why": "Questions stay unanswered, and mistakes stay online."
+     "why": "Nobody would answer the questions, and the mistakes would stay online."
     },
     {
      "t": "Delete the whole course tonight, so that nothing can go wrong",
-     "why": "People may be in the middle of it. Give them some warning."
+     "why": "Some people may be in the middle of the course, so warn them first."
     },
     {
      "t": "Say clearly that it’s paused, or hand it to someone with access",
      "ok": true,
-     "why": "Learners know where they stand, and the course can go on."
+     "why": "Learners know what’s happening, and the course can go on."
     },
     {
      "t": "Promise to answer every question by the end of each day",
-     "why": "It’s a promise that a person with no evenings can’t keep."
+     "why": "Someone who has no evenings can’t keep this promise."
     }
    ]
   },
@@ -3465,20 +3465,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both show that projects by volunteers nearly always fail",
-     "why": "Most of the projects hadn’t been abandoned, and many abandoned ones were saved."
+     "why": "Most of the projects in the study hadn’t been abandoned, and people had saved many of the others."
     },
     {
      "t": "Both become safer when a second person has access",
      "ok": true,
-     "why": "Lack of time and lack of access were the main barriers for new people."
+     "why": "New people often couldn’t help because they had no time or no access."
     },
     {
      "t": "Both need paid staff before they can be useful",
-     "why": "Neither case shows that."
+     "why": "Neither the study nor the bread class shows that paid staff are needed."
     },
     {
      "t": "Both prove that online projects last longer than classes in a room",
-     "why": "Nothing here compares the two."
+     "why": "Neither the study nor the bread class compares online projects with classes in a room."
     }
    ]
   },
@@ -3490,20 +3490,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A price that goes up every week until the course begins",
-     "why": "That’s an early-booking price. It rewards speed."
+     "why": "If the price goes up every week, people who sign up early pay less. That isn’t a *sliding scale*."
     },
     {
      "t": "Two or more prices, from which people choose by what they can pay",
      "ok": true,
-     "why": "People with more help to carry people with less."
+     "why": "People who have more money help to pay for those who have less."
     },
     {
      "t": "A way to grade learners from weak to strong",
-     "why": "It’s about prices."
+     "why": "A *sliding scale* is about prices, not about grades."
     },
     {
      "t": "A price that the teacher sets for each person after an interview about their income",
-     "why": "People choose for themselves. No interview is needed."
+     "why": "People choose the price themselves, so nobody has to interview them."
     }
    ]
   },
@@ -3515,20 +3515,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Every course has to charge its learners at least a small amount",
-     "why": "Not at all. The learner may pay nothing."
+     "why": "A course can be free for the learners. Then the money and the hours come from someone else."
     },
     {
      "t": "People who don’t pay will feel bad about it later",
-     "why": "The lesson says the opposite: make it easy not to pay."
+     "why": "The lesson says the opposite: make it easy for people not to pay."
     },
     {
      "t": "Costs and hours come from someone, even if learners pay nothing",
      "ok": true,
-     "why": "It may be the teacher, a sponsor, donors or a city."
+     "why": "The money and the hours may come from the teacher, a sponsor, donors or a city."
     },
     {
      "t": "Free courses are paid for with advertising",
-     "why": "That’s one way among several."
+     "why": "Advertising is only one way to pay for a free course."
     }
    ]
   },
@@ -3540,20 +3540,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "No, it brings in 25, because 5 + 8 + 12 = 25",
-     "why": "Those are the prices. Multiply each one by its number of people."
+     "why": "You added the three prices. First multiply each price by the number of people who pay it."
     },
     {
      "t": "Yes, it brings in 71, which leaves 11",
      "ok": true,
-     "why": "15 + 32 + 24 = 71."
+     "why": "15 + 32 + 24 = 71, and that’s 11 more than the session costs."
     },
     {
      "t": "Yes, exactly, because the average price is right",
-     "why": "The total is 71, so there’s a little left."
+     "why": "The total is 71, so there’s a little money left."
     },
     {
      "t": "No, it brings in 47, so 13 are missing",
-     "why": "15 + 32 = 47. The two people at 12 were forgotten."
+     "why": "You added 15 + 32 = 47 and forgot the two people who pay 12."
     }
    ]
   },
@@ -3565,20 +3565,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Support us!”",
-     "why": "For what? It’s short, but it doesn’t help anyone to decide."
+     "why": "The line is short, but people don’t know what the money is for, so it’s hard to decide."
     },
     {
      "t": "“If you valued this lesson as much as we valued making it, you’ll surely know what to do.”",
-     "why": "It hides the request and makes people feel guilty."
+     "why": "The line doesn’t ask openly, and it makes people feel guilty."
     },
     {
      "t": "“Donations are possible.”",
-     "why": "It’s true, but it says neither why nor how much."
+     "why": "It’s true, but people don’t learn why they should give or how much."
     },
     {
      "t": "“10 pays for one month online. Any amount helps, and so does none.”",
      "ok": true,
-     "why": "It says what the money does, and leaves people free."
+     "why": "You know what the money is for, and you’re free to give nothing."
     }
    ]
   },
@@ -3590,20 +3590,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes, because a free course is worth almost any condition",
-     "why": "The learners would pay in another way: with wrong or one-sided advice."
+     "why": "The learners would pay in another way, because they’d get wrong or one-sided advice."
     },
     {
      "t": "Thank them, accept support with an open “paid for by”, and refuse the condition",
      "ok": true,
-     "why": "The content has to serve the learners, and they should know who pays."
+     "why": "The lessons have to help the learners, and the learners should know who pays."
     },
     {
      "t": "Yes, but mention the agreement only if a learner asks about it",
-     "why": "Learners need to know before they trust the advice."
+     "why": "Learners need to know this before they trust the advice, not only when they ask."
     },
     {
      "t": "No, because no course should ever take money from a company",
-     "why": "Sponsors can be fine. The trouble is the condition."
+     "why": "It can be fine to take money from a sponsor. The condition is the problem."
     }
    ]
   },
@@ -3615,20 +3615,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing else could, because the price was the only change",
-     "why": "Maybe only the price changed, but it also changed who came."
+     "why": "Maybe the teacher only changed the price, but the price also changed who came."
     },
     {
      "t": "Paid courses are always better taught than free ones",
-     "why": "Price isn’t a sign of quality, and it’s the same teacher."
+     "why": "A higher price doesn’t mean better teaching, and it’s still the same teacher."
     },
     {
      "t": "Other people came: the price kept out those with less time or money",
      "ok": true,
-     "why": "The group changed, so you can’t compare the two results directly."
+     "why": "The people in the course are different now, so you can’t compare the two results directly."
     },
     {
      "t": "The people who finish are probably not telling the truth about it",
-     "why": "There’s no reason to think so."
+     "why": "There’s no reason to think that these people are lying."
     }
    ]
   },
@@ -3640,20 +3640,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People were afraid that others would laugh at them",
-     "why": "Some people feel shy, but this wasn’t the top reason."
+     "why": "Some people do feel shy, but this wasn’t the most common reason."
     },
     {
      "t": "They got what they needed by reading",
      "ok": true,
-     "why": "Reading was enough for them."
+     "why": "These people got enough from the group without writing anything."
     },
     {
      "t": "They had forgotten their password",
-     "why": "Some had technical trouble, but it wasn’t the main reason."
+     "why": "Some people had technical trouble, but that wasn’t the main reason."
     },
     {
      "t": "They planned to leave the group soon and didn’t want to begin a conversation",
-     "why": "This wasn’t the top reason. Many were content to read."
+     "why": "This wasn’t the most common reason. Many people were happy just to read."
     }
    ]
   },
@@ -3666,19 +3666,19 @@ ICA.addUnit({
     {
      "t": "The feeling that there are other people in an online course",
      "ok": true,
-     "why": "You sense that somebody is there, reads and answers."
+     "why": "You feel that somebody is there who reads what you write and answers."
     },
     {
      "t": "The number of followers whom a teacher has on social media",
-     "why": "It has nothing to do with being famous."
+     "why": "A teacher doesn’t have to be famous for this."
     },
     {
      "t": "Being online at every hour of the day",
-     "why": "A teacher with fixed hours can still be felt as present."
+     "why": "Learners can feel that a teacher is there even if the teacher only answers at fixed hours."
     },
     {
      "t": "A rule that says that cameras must be switched on in every online lesson",
-     "why": "A camera may help or not. The word is about a feeling."
+     "why": "A camera may help or not. *Social presence* is something that people feel, not a rule."
     }
    ]
   },
@@ -3690,20 +3690,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Stop answering, until people learn to search for old messages",
-     "why": "New people don’t know where to look, and they’ll feel ignored."
+     "why": "New people don’t know where to look, and they’d feel ignored."
     },
     {
      "t": "Write a new, long answer every time, so that each person feels special",
-     "why": "It’s kind for a month, and then the baker is worn out."
+     "why": "It’s kind, but after a month the baker will be worn out."
     },
     {
      "t": "Put one good answer at the top, and send people there with a hello",
      "ok": true,
-     "why": "One answer works for everybody, and the greeting stays personal."
+     "why": "Everybody can use the same answer, and people still get a personal hello."
     },
     {
      "t": "Forbid questions about flour in the house rules",
-     "why": "It’s a sensible question in a bread group."
+     "why": "In a bread group, it’s sensible to ask about flour."
     }
    ]
   },
@@ -3715,20 +3715,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Can somebody do more around here, please?”",
-     "why": "Who, what and until when? Everybody will look at everybody else."
+     "why": "Nobody knows who should do what, or until when. Everyone will wait for somebody else."
     },
     {
      "t": "“Would you greet the new people in October?”",
      "ok": true,
-     "why": "It’s one person, one job and one end date."
+     "why": "You ask one person to do one job, and they know when it ends."
     },
     {
      "t": "“I’m looking for a deputy who takes over all my tasks.”",
-     "why": "That’s a big step, with no end in sight."
+     "why": "It’s a big step to take over all your tasks, and nobody knows when it would end."
     },
     {
      "t": "“It would be nice if people felt more responsible for our community.”",
-     "why": "It’s a wish, and nobody knows what to do about it."
+     "why": "People hear a wish, but they don’t know what they should do."
     }
    ]
   },
@@ -3740,20 +3740,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The study from 2019 must have been wrong",
-     "why": "It tested thousands of discussions. One small group can’t overturn it."
+     "why": "The study tested thousands of discussions, and one small group can’t prove it wrong."
     },
     {
      "t": "The members don’t like rules, so remove them again",
-     "why": "Nothing here shows that. The rules may still be helping."
+     "why": "You can’t tell that the members don’t like the rules. The rules may still be helping."
     },
     {
      "t": "The rules need to be stricter and longer to have an effect",
-     "why": "The study showed existing rules. It didn’t make them stricter."
+     "why": "In the study, people were shown rules that already existed. The rules didn’t get any stricter."
     },
     {
      "t": "Results from one huge group needn’t repeat in a small one",
      "ok": true,
-     "why": "Averages come from many cases, and your group is different in size and kind."
+     "why": "The study gives an average from many cases, and your group has a different size and different people."
     }
    ]
   },
@@ -3765,20 +3765,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ignore the message, because contact with children is forbidden",
-     "why": "The person needs an answer, and a way that’s safe for both sides."
+     "why": "The young person needs an answer, but in a way that’s safe for both sides."
     },
     {
      "t": "Answer in private this once, since the question is harmless",
-     "why": "The question is harmless, but private contact is the habit to avoid."
+     "why": "The question is harmless, but an adult shouldn’t get used to writing to a child in private."
     },
     {
      "t": "Bring it to a shared space with a second adult, and involve a parent",
      "ok": true,
-     "why": "The question gets an answer, and nothing happens in secret."
+     "why": "The young person gets an answer, and other adults can see everything."
     },
     {
      "t": "Ask for their full name, address and school before answering",
-     "why": "That collects private details that nobody needs."
+     "why": "The engineer would collect private details that nobody needs."
     }
    ]
   },
@@ -3791,19 +3791,19 @@ ICA.addUnit({
     {
      "t": "Opening to a few people first, and repairing before you invite the rest",
      "ok": true,
-     "why": "It keeps the first problems small."
+     "why": "If only a few people come first, the first problems stay small."
     },
     {
      "t": "Publishing without telling anybody, and hoping that people will find it",
-     "why": "Then nobody comes, and nobody reports a problem."
+     "why": "If you tell nobody, nobody comes and nobody reports a problem."
     },
     {
      "t": "Publishing lessons that aren’t true or safe yet, with a warning on top of the first page",
-     "why": "True and safe come before any launch."
+     "why": "Your lessons have to be true and safe before any launch, even a small one."
     },
     {
      "t": "Starting a course with easy, soft topics and leaving the hard ones for later",
-     "why": "It’s about the number of people."
+     "why": "A *soft launch* has nothing to do with easy or hard topics."
     }
    ]
   },
@@ -3815,20 +3815,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The names of the people who reported mistakes, with their messages",
-     "why": "Nobody needs the names, and the messages are private."
+     "why": "Nobody needs to know the names, and the messages are private."
     },
     {
      "t": "A date and one line about what changed",
      "ok": true,
-     "why": "People see that somebody is looking after the course."
+     "why": "People can see that somebody is looking after the course."
     },
     {
      "t": "Every idea for new lessons that you’ve had since the beginning",
-     "why": "Ideas belong on your own list."
+     "why": "Write your ideas on a list of your own."
     },
     {
      "t": "The number of visitors for each day",
-     "why": "That’s a statistic. A log tells what was repaired."
+     "why": "The number of visitors is a statistic. A change log says what you changed."
     }
    ]
   },
@@ -3840,20 +3840,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One long video for each lesson, in the highest quality",
-     "why": "It would eat up the data of a whole week."
+     "why": "A video like this could use up someone’s data for a whole week."
     },
     {
      "t": "A website with an account for each learner",
-     "why": "Shared phones make accounts difficult, and nobody needs them here."
+     "why": "If people share a phone, accounts are difficult, and nobody needs them here."
     },
     {
      "t": "Printed sheets, or short messages with one small picture",
      "ok": true,
-     "why": "They cost little, and several people can use them together."
+     "why": "Sheets and short messages cost little, and several people can use them together."
     },
     {
      "t": "A live video call for everybody each evening",
-     "why": "It needs a phone, data and free time at the same moment."
+     "why": "People would need a phone, data and free time, all at the same moment."
     }
    ]
   },
@@ -3865,20 +3865,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "At the end, in a list of tips for careful people",
-     "why": "By then, the lamp has been changed, with the power on."
+     "why": "By then, people have already changed the lamp with the power on."
     },
     {
      "t": "Before the first step that touches the lamp",
      "ok": true,
-     "why": "People do steps as they read them."
+     "why": "People often do each step as soon as they’ve read it."
     },
     {
      "t": "Only in the video, because nobody reads warnings on a page",
-     "why": "Those who can’t play the video would never learn it."
+     "why": "If somebody can’t play the video, they never see the warning."
     },
     {
      "t": "In small print beside the license and the date, where it doesn’t frighten anyone",
-     "why": "Hardly anybody reads there, and it’s the most important line."
+     "why": "Hardly anybody reads the small print, and this is the most important line in the lesson."
     }
    ]
   },
@@ -3890,20 +3890,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Keep polishing, since a first impression can never be repaired",
-     "why": "It can. You repair it, and write a line in the change log."
+     "why": "You can repair it. Then you write a line in the change log."
     },
     {
      "t": "Start again with an easier topic, because this one takes too long",
-     "why": "The lesson works. It’s the launch that is missing."
+     "why": "The lesson works, so the teacher doesn’t have to start again. It just hasn’t been published yet."
     },
     {
      "t": "Publish it to everybody today, together with notes for Lessons 2 to 12",
-     "why": "Unfinished notes will confuse people. One good lesson is enough."
+     "why": "Unfinished notes will confuse people. One good lesson is enough for now."
     },
     {
      "t": "Show it to eight people this week, and let their questions decide",
      "ok": true,
-     "why": "Real use shows better than worry what still needs work."
+     "why": "When people use the lesson, the teacher will see what still needs work. Worrying about it doesn’t show that."
     }
    ]
   },
@@ -3915,20 +3915,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Search engines remove pages without a date after some time",
-     "why": "That isn’t the reason, and you shouldn’t rely on it."
+     "why": "You shouldn’t rely on this, and it isn’t why a date matters."
     },
     {
      "t": "Nobody can tell whether it still holds, or report what’s wrong",
      "ok": true,
-     "why": "A correct page can become wrong when rules or products change."
+     "why": "Rules and products change, so a page that was correct can become wrong."
     },
     {
      "t": "A page without an author’s name can’t be protected by copyright",
-     "why": "Copyright doesn’t depend on a name on the page."
+     "why": "A page is protected by copyright even if there’s no name on it."
     },
     {
      "t": "It doesn’t matter, because a correct lesson stays correct",
-     "why": "Some facts change, and then nobody notices it."
+     "why": "Some facts change, and nobody will notice that this page is out of date."
     }
    ]
   }

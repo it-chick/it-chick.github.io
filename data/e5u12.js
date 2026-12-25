@@ -82,45 +82,45 @@ ICA.addUnit({
    ],
    try:[
     M("e5u12-l1-x1", "What is the main idea of Corder’s 1967 distinction between mistakes and errors?", 0, [
-      ["Mistakes are one-off slips; errors are systematic and recur.","Right. The cause and the learner’s ability to self-correct separate the two kinds."],
-      ["Mistakes happen in speech, and errors happen in written work.","Both kinds can be spoken or written. The distinction is about the cause."],
-      ["Mistakes are serious problems, and errors are small ones.","Size does not matter here. A small form can be a systematic error."],
-      ["Only native speakers make mistakes, and only learners make errors.","Learners make slips too, and native speakers also make slips. Errors in Corder’s sense are the systematic ones that show a learner’s present knowledge."]
+      ["Mistakes are one-off slips; errors are systematic and recur.","Corder separates the two by their cause and by whether learners can correct themselves. A mistake is a slip in the moment, but an error keeps coming back."],
+      ["Mistakes happen in speech, and errors happen in written work.","Both mistakes and errors can be spoken or written. Corder’s distinction is about the cause."],
+      ["Mistakes are serious problems, and errors are small ones.","Corder’s distinction isn’t about size. Even a small form can be a systematic error."],
+      ["Only native speakers make mistakes, and only learners make errors.","Everybody makes slips, learners and native speakers alike. Errors in Corder’s sense are the systematic ones that show what a learner knows at present."]
     ]),
     {id:"e5u12-l1-x2", type:"sort", q:"What is the most likely cause of each pattern?", buckets:["Slip","Overgeneralization","First-language transfer","Developmental sequence"], items:[
-      {t:"A tired learner says *I went to the the station* and fixes it at once.", b:0, why:"A repeated word, fixed at once: a slip."},
-      {t:"*She buyed a ticket.* The learner has just learned the *-ed* ending.", b:1, why:"The learner applies the regular rule to an irregular verb."},
-      {t:"A Japanese speaker writes *I saw movie.* Japanese has no articles.", b:2, why:"Dropping the article matches the learner’s first language. Transfer is the best guess."},
-      {t:"A learner writes *-s* correctly on a grammar test but says *He work in Sendai* in a conversation.", b:3, why:"The learner knows the rule, but third-person *-s* comes late in free speech."},
-      {t:"*Two mans came in.* The learner knows that plurals take *-s*.", b:1, why:"The regular plural rule is used on an irregular noun."},
-      {t:"A learner writes *Is cold today.* In the learner’s first language, the subject is often left out.", b:2, why:"Subject omission is a pattern from the first language. Transfer is likely."},
-      {t:"A learner asks *You like coffee?* and has not yet used *Do you like coffee?*", b:3, why:"Questions with *do* usually come after the plain rising question in the order learners follow."},
-      {t:"A learner writes *recieve*, rereads the email before sending it and fixes it at once.", b:0, why:"The learner finds and fixes it without help: a slip."}
+      {t:"A tired learner says *I went to the the station* and fixes it at once.", b:0, why:"The learner repeated a word because of tiredness and fixed it at once, so it’s only a slip."},
+      {t:"*She buyed a ticket.* The learner has just learned the *-ed* ending.", b:1, why:"*Buy* is an irregular verb, but the learner has used the regular *-ed* rule with it."},
+      {t:"A Japanese speaker writes *I saw movie.* Japanese has no articles.", b:2, why:"Japanese has no articles, and the learner has left one out in English. Transfer is the best guess."},
+      {t:"A learner writes *-s* correctly on a grammar test but says *He work in Sendai* in a conversation.", b:3, why:"The learner knows the rule on a test, but third-person *-s* comes late in free speech."},
+      {t:"*Two mans came in.* The learner knows that plurals take *-s*.", b:1, why:"*Man* has an irregular plural, but the learner has used the regular *-s* rule with it."},
+      {t:"A learner writes *Is cold today.* In the learner’s first language, the subject is often left out.", b:2, why:"The learner has left out the subject, as people often do in this first language. Transfer is likely."},
+      {t:"A learner asks *You like coffee?* and has not yet used *Do you like coffee?*", b:3, why:"Learners usually ask questions with a rising voice first, and questions with *do* come later."},
+      {t:"A learner writes *recieve*, rereads the email before sending it and fixes it at once.", b:0, why:"The learner finds the mistake and fixes it without help, so it’s a slip."}
     ]},
     {id:"e5u12-l1-x3", type:"match", q:"Match each term with its meaning.", pairs:[
-      ["Interlanguage","A learner’s own developing system, with rules that change","Selinker used this word in 1972."],
-      ["Overgeneralization","A regular rule used on a word that is an exception","*Goed* and *childs* are examples."],
-      ["Positive transfer","A first-language pattern that helps in English","Japanese *kōhī* (コーヒー) helps with *coffee*."],
-      ["Developmental sequence","A common order in which many learners acquire features","Third-person *-s* tends to come late."],
-      ["Slip","A performance mistake that the speaker can usually fix","Nerves and speed are common causes."]
+      ["Interlanguage","A learner’s own developing system, with rules that change","Selinker used the word *interlanguage* in 1972 for the learner’s own system."],
+      ["Overgeneralization","A regular rule used on a word that is an exception","Learners who say *goed* or *childs* are using a regular rule on an exception."],
+      ["Positive transfer","A first-language pattern that helps in English","For example, the Japanese word *kōhī* (コーヒー) helps a learner with *coffee*."],
+      ["Developmental sequence","A common order in which many learners acquire features","For example, third-person *-s* tends to come late for many learners."],
+      ["Slip","A performance mistake that the speaker can usually fix","People often make slips when they’re nervous or speaking fast."]
     ]},
     {id:"e5u12-l1-x4", type:"spot", q:"Kaito writes to a friend. His first language does not mark plural on nouns and often leaves out a clear subject. Tap each part that may come from **first-language transfer**.", ask:"may come from transfer", parts:[
-      "“Hello Sam! On Saturday I ", {t:"cooked lunch", flag:false, why:"This is correct. Kaito marks the past tense correctly."}, " for ", {t:"three student", flag:true, why:"His first language does not mark plural on the noun. The number word carries the number. English needs *three students*."}, ". ", {t:"Was very fun", flag:true, why:"His first language often leaves out a subject that is clear. English needs one: *It was very fun*."}, ". We played ", {t:"board games", flag:false, why:"A plural with no article, used correctly for games in general."}, ". Please come ", {t:"to to", flag:false, why:"A repeated word. This looks like a slip, not a pattern."}, " my place next week.”"
+      "“Hello Sam! On Saturday I ", {t:"cooked lunch", flag:false, why:"This part is correct. Kaito uses the past tense *cooked*."}, " for ", {t:"three student", flag:true, why:"In Kaito’s first language, the noun doesn’t change for the plural, because the number word is enough. English needs *three students*."}, ". ", {t:"Was very fun", flag:true, why:"Kaito’s first language often leaves out a subject when it’s clear. English needs one: *It was very fun*."}, ". We played ", {t:"board games", flag:false, why:"This part is correct. You can use a plural with no article for games in general."}, ". Please come ", {t:"to to", flag:false, why:"Kaito wrote the same word twice. This looks like a slip, not a pattern."}, " my place next week.”"
     ]},
     M("e5u12-l1-x5", "In the learner’s first language, *yes* means “what you said is right.” The learner answers “Yes.” to “Don’t you like coffee?” and means “No, I don’t.” What is the best explanation and help?", 1, [
-      ["It is overgeneralization, so teach the irregular verbs again from the start.","There is no regular rule applied wrongly here. The cause is a different pattern."],
-      ["It is transfer: English *yes* follows the facts, so practice *No, I don’t*.","Right. In the learner’s first language, *yes* agrees with what the speaker said. A short model gives the English pattern."],
-      ["It is a slip from tiredness, so ignore it this time.","It will probably come back, so it is a pattern and not a slip."],
-      ["It is rudeness, so tell the learner to answer politely.","The learner is being polite by the rules of the first language. It is a different convention, not rudeness."]
+      ["It is overgeneralization, so teach the irregular verbs again from the start.","Overgeneralization means using a regular rule too widely, and the learner isn’t doing that. The cause is a different pattern."],
+      ["It is transfer: English *yes* follows the facts, so practice *No, I don’t*.","In the learner’s first language, *yes* agrees with what the speaker said. A short model such as *No, I don’t* shows the English pattern."],
+      ["It is a slip from tiredness, so ignore it this time.","The learner will probably answer this way again, so it’s a pattern and not a slip."],
+      ["It is rudeness, so tell the learner to answer politely.","By the rules of the first language, the learner is being polite. The two languages have different conventions, so rudeness isn’t the cause."]
     ]),
     {id:"e5u12-l1-x6", type:"order", q:"Put the steps of the diagnosis routine in order.", items:[
-      {t:"Understand what the learner meant.", why:"You cannot find the cause of a sentence you have not understood."},
-      {t:"Ask the learner to fix it.", why:"This quick test finds slips. If the learner fixes it, you can stop here."},
-      {t:"Look for a pattern: the same error elsewhere, a match with the first language, or a regular rule on an exception.", why:"Only an error that the learner cannot fix needs this search, and it points to transfer or overgeneralization."},
+      {t:"Understand what the learner meant.", why:"You can’t find the cause of an error in a sentence that you haven’t understood."},
+      {t:"Ask the learner to fix it.", why:"This quick test finds slips. If the learner can fix the sentence, you can stop here."},
+      {t:"Look for a pattern: the same error elsewhere, a match with the first language, or a regular rule on an exception.", why:"You only need this search if the learner can’t fix the error. It can point to transfer or overgeneralization."},
       {t:"Choose one cause as a guess and explain for it.", why:"One clear explanation helps more than three guesses."},
-      {t:"Watch the next sentences.", why:"The next sentences tell you if your guess was good."}
+      {t:"Watch the next sentences.", why:"What the learner says next tells you if your guess was good."}
     ]},
-    {id:"e5u12-l1-x7", type:"number", q:"A learner writes seven sentences that need third-person *-s*. Five of them have no *-s*. What percentage of the needed *-s* endings are missing? Round to a whole number.", answer:71, tol:1, unit:"%", why:"5 ÷ 7 = 0.714, so about 71%. The error is repeated in most cases, so it is a pattern and not a slip. The learner uses *-s* in two sentences, so the learner knows the form, and a late-learned feature is the best guess.", wrongs:[{v:50, tol:1, why:"This divides by 10. Only seven sentences need *-s*, so divide by 7."},{v:29, tol:1, why:"This is the percentage that *have* the *-s* (2 ÷ 7). The question asks for the missing ones."}], hint2:"Divide the missing endings by the number of cases where *-s* was needed."},
+    {id:"e5u12-l1-x7", type:"number", q:"A learner writes seven sentences that need third-person *-s*. Five of them have no *-s*. What percentage of the needed *-s* endings are missing? Round to a whole number.", answer:71, tol:1, unit:"%", why:"5 ÷ 7 = 0.714, so about 71% are missing. The error comes back in most cases, so it’s a pattern and not a slip. The learner does use *-s* in two sentences and knows the form, so a late-learned feature is the best guess.", wrongs:[{v:50, tol:1, why:"You divided by 10. Only seven sentences need *-s*, so divide by 7."},{v:29, tol:1, why:"29% is the share of sentences that *have* the *-s* (2 ÷ 7). The question asks for the missing ones."}], hint2:"Divide the missing endings by the number of cases where *-s* was needed."},
     {id:"e5u12-l1-x8", type:"explain", q:"Hana, a learner from Japan (Japanese nouns do not mark plural), says: “I know that *two books* is correct. But I keep writing *two book*, and I do not see it. Why?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what is common about this pattern, link it to Japanese kindly, and give her one thing to do.", model:"This is a very common pattern and it is not carelessness. In Japanese, nouns do not change for plural, and a number word or counter shows the number. So the plural *-s* carries little new information for you when *two* is already there, and it is easy to miss. Try checking only for this: after you write, look for number words and make sure the next noun ends in *-s*.", points:["Says the pattern is common and not carelessness", "Links it to Japanese nouns having no plural marking", "Explains why the -s is easy to miss after a number word", "Gives one practical editing step"]}
    ],
    apply:{
@@ -194,41 +194,41 @@ ICA.addUnit({
    ],
    try:[
     M("e5u12-l2-x1", "A learner asks: “Why do we say *on Monday* but *in July*?” Which answer is the best short explanation?", 1, [
-      ["“It comes from Old English case endings, which marked days and months differently.”","This is not a usable explanation for a learner, and it is not what causes the pattern in modern English."],
-      ["“Use *on* for days and dates (*on Monday*) and *in* for months and years (*in July*).”","Right. It gives a rule of thumb and an example, and a contrast with *at* for clock times (*at 7:30*) can follow."],
-      ["“It’s just usage. Learn it as a chunk.”","There is a clear tendency here, so this answer withholds a useful pattern."],
-      ["“*On* is for short times, and *in* is for long times.”","This is misleading: *in the morning* is short and takes *in*, and *on Monday* covers a whole day. Length does not decide."]
+      ["“It comes from Old English case endings, which marked days and months differently.”","A learner can’t use this explanation to choose a preposition, and case endings aren’t what causes the pattern in modern English."],
+      ["“Use *on* for days and dates (*on Monday*) and *in* for months and years (*in July*).”","This answer gives a rule of thumb with examples. You could add a contrast with *at* for clock times (*at 7:30*)."],
+      ["“It’s just usage. Learn it as a chunk.”","English has a clear tendency here. If you say “It’s just usage,” the learner misses a useful pattern."],
+      ["“*On* is for short times, and *in* is for long times.”","Length doesn’t decide which word you use. *In the morning* is a short time but takes *in*, and *on Monday* covers a whole day."]
     ]),
     {id:"e5u12-l2-x2", type:"sort", q:"Is each rule a useful rule of thumb or a false or misleading rule?", buckets:["Useful rule of thumb","False or misleading rule"], items:[
-      {t:"Use *at* with clock times, *on* with days, *in* with months and years.", b:0, why:"A useful pattern. It has exceptions such as *at night*."},
-      {t:"Use *the* when something is important.", b:1, why:"Importance does not decide. The listener’s knowledge does."},
-      {t:"Choose *a* or *an* by the first sound of the next word.", b:0, why:"True and short: *a university, an hour*."},
-      {t:"The present perfect is for the recent past.", b:1, why:"*I’ve lived here for ten years* is not recent. The time period reaches the present."},
-      {t:"Use *for* with a length of time and *since* with a starting point.", b:0, why:"A useful pattern for the present perfect and similar sentences."},
-      {t:"Use *an* before vowel letters.", b:1, why:"Letters do not decide. *A university* starts with a vowel letter and takes *a*."},
-      {t:"Never start a sentence with *and* or *but*.", b:1, why:"This is a myth (Unit 1). Good writers do it."},
-      {t:"Use *some* in positive statements, offers and requests, and *any* in most negatives and questions.", b:0, why:"A useful pattern. *Would you like some coffee?* fits it."}
+      {t:"Use *at* with clock times, *on* with days, *in* with months and years.", b:0, why:"This pattern helps learners in most cases. It has exceptions, such as *at night*."},
+      {t:"Use *the* when something is important.", b:1, why:"Importance doesn’t decide when we use *the*. What the listener already knows does."},
+      {t:"Choose *a* or *an* by the first sound of the next word.", b:0, why:"This rule is short and true, because the sound decides: *a university, an hour*."},
+      {t:"The present perfect is for the recent past.", b:1, why:"In *I’ve lived here for ten years*, the time started long ago but reaches the present. So the present perfect isn’t only for the recent past."},
+      {t:"Use *for* with a length of time and *since* with a starting point.", b:0, why:"This pattern helps with the present perfect and similar sentences."},
+      {t:"Use *an* before vowel letters.", b:1, why:"The first sound decides, not the first letter. *University* starts with a vowel letter, but we say *a university*."},
+      {t:"Never start a sentence with *and* or *but*.", b:1, why:"This rule is a myth (Unit 1). Good writers start sentences with *and* and *but*."},
+      {t:"Use *some* in positive statements, offers and requests, and *any* in most negatives and questions.", b:0, why:"This pattern works in most cases. For example, *Would you like some coffee?* is an offer, so it has *some*."}
     ]},
     {id:"e5u12-l2-x3", type:"order", q:"A learner asks: “Why do we say *on the bus*?” Put the parts of a good short answer in order.", items:[
-      {t:"“We usually say *on* for large public vehicles that you can walk around in, such as buses, trains and planes.”", why:"A rule of thumb first, with *usually*."},
-      {t:"“For example, *I’m on the bus.*”", why:"An example makes the rule concrete."},
-      {t:"“Small vehicles take *in*: *in a car, in a taxi*.”", why:"The contrast shows the edge of the rule."},
-      {t:"“There are exceptions, so learn the phrases and check a dictionary if you are unsure.”", why:"An honest note about limits, and a way to check."}
+      {t:"“We usually say *on* for large public vehicles that you can walk around in, such as buses, trains and planes.”", why:"Start with a rule of thumb. The word *usually* shows that it has exceptions."},
+      {t:"“For example, *I’m on the bus.*”", why:"After the rule, an example shows the learner what it looks like in a real sentence."},
+      {t:"“Small vehicles take *in*: *in a car, in a taxi*.”", why:"The contrast with small vehicles shows the learner where the rule stops."},
+      {t:"“There are exceptions, so learn the phrases and check a dictionary if you are unsure.”", why:"At the end, you tell the learner that the rule has limits and how to check."}
     ]},
     {id:"e5u12-l2-x4", type:"match", q:"Match each learner question with the kind of answer that is most honest.", pairs:[
-      ["Why do we say *on Monday* but *in July*?","A rule of thumb with exceptions","There is a clear tendency to give."],
-      ["Why is *knight* spelled with a *k*?","History","The *k* was pronounced long ago and the spelling stayed."],
-      ["Why do we say *make a decision* and not *do a decision*?","Usage: learn the chunk","No rule predicts it. A dictionary or real examples show the pattern."],
-      ["Why is *-ed* in *walked* pronounced /t/?","A rule about sounds","*-ed* follows the voicing of the last consonant (Unit 2)."]
+      ["Why do we say *on Monday* but *in July*?","A rule of thumb with exceptions","*On* with days and *in* with months is a clear tendency, so you can give a rule of thumb."],
+      ["Why is *knight* spelled with a *k*?","History","People pronounced the *k* long ago, and the spelling stayed when the sound was lost."],
+      ["Why do we say *make a decision* and not *do a decision*?","Usage: learn the chunk","No rule predicts *make* here. A dictionary or real examples show which verb people use."],
+      ["Why is *-ed* in *walked* pronounced /t/?","A rule about sounds","The sound of *-ed* depends on the voicing of the last consonant before it (Unit 2)."]
     ]},
     {id:"e5u12-l2-x5", type:"spot", q:"A new tutor wrote this explanation sheet. Tap each statement that is **false or overclaimed**.", ask:"false or overclaimed", parts:[
-      "“", {t:"We use *the* when something is important.", flag:true, why:"Importance does not decide. The listener’s knowledge does."}, " ", {t:"Use *since* with a starting point.", flag:false, why:"Correct and useful."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"Sound decides. *A university, an hour*."}, " ", {t:"Use *at* with clock times.", flag:false, why:"Correct: *at 7:30*."}, " ", {t:"The present perfect is always about the recent past.", flag:true, why:"*I’ve known her for years* is not recent. Also *always* makes it a false rule."}, " ", {t:"For *on the bus*, there is no neat rule, so learn the phrase.", flag:false, why:"A fair, honest note. It would be better with the tendency, but it does not claim anything false."}, "”"
+      "“", {t:"We use *the* when something is important.", flag:true, why:"Importance doesn’t decide when we use *the*. What the listener already knows does."}, " ", {t:"Use *since* with a starting point.", flag:false, why:"This rule is correct, and it’s useful for learners."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"The first sound decides, not the first letter: *a university, an hour*."}, " ", {t:"Use *at* with clock times.", flag:false, why:"This rule is correct, as in *at 7:30*."}, " ", {t:"The present perfect is always about the recent past.", flag:true, why:"*I’ve known her for years* isn’t about the recent past. The word *always* also makes this rule false."}, " ", {t:"For *on the bus*, there is no neat rule, so learn the phrase.", flag:false, why:"This is a fair note. It would be better if it also gave the tendency, but it doesn’t claim anything false."}, "”"
     ]},
     M("e5u12-l2-x6", "A learner asks why we say *in the morning* but *at night*. What is the most honest answer?", 1, [
-      ["“Morning is a longer time than night, so we use *in*.”","This is an invented reason. *At night* covers many hours, and *in the evening* is just as long."],
-      ["“I don’t know a rule that predicts it. Learn them as chunks.”","Right. It is honest and gives the usable chunk. A dictionary shows more examples."],
+      ["“Morning is a longer time than night, so we use *in*.”","This reason is made up. *At night* covers many hours too, and *in the evening* is just as long."],
+      ["“I don’t know a rule that predicts it. Learn them as chunks.”","This answer admits that there’s no rule to offer and still gives the learner chunks to use. A dictionary shows more examples."],
       ["“Don’t worry about small words like these.”","Small words matter, and the learner asked a fair question."],
-      ["“It is because night is dark, and darkness always takes *at*.”","This sounds like an explanation but it does not predict anything: *in the dark* uses *in* too."]
+      ["“It is because night is dark, and darkness always takes *at*.”","This sounds like an explanation, but it doesn’t help you predict other phrases. For example, *in the dark* uses *in*."]
     ]),
     {id:"e5u12-l2-x7", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a learner: “When do I use *much*, and when do I use *many*?” Write the explanation he could give.", size:"3–4 sentences", prompt:"I would say: …", hint:"Use a rule of thumb, one example, one contrast and a note about limits.", model:"Use *many* with plural nouns that you can count, such as *many people*, and *much* with nouns that you cannot count, such as *much time*. So we say *How many books?* but *How much money?* One limit: in everyday positive sentences, *a lot of* usually sounds more natural than *much*, so say *I have a lot of time*. A learner dictionary shows whether a noun is countable.", points:["Gives a rule of thumb about nouns you can count and nouns you cannot", "Gives an example with many", "Gives a contrast with much", "Gives a limit, such as a lot of in positive sentences, or says how to check"]},
     {id:"e5u12-l2-x8", type:"explain", q:"A learner asks: “Why is it *interested in* and not *interested on*? Is there a reason?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Be honest that it is usage, and give her a way to learn it.", model:"This is usage: English speakers say *interested in*, and I don’t know a rule that predicts the preposition. Some words go with a fixed preposition, and it helps to learn the whole phrase: *interested in, good at, afraid of*. A learner dictionary shows the preposition in the entry, so you can check each new adjective. Asking is a good habit, because you are looking for patterns.", points:["Says honestly that it is usage", "Gives the chunk interested in", "Says how to check in a dictionary", "Is kind about the question"]}
@@ -313,36 +313,36 @@ ICA.addUnit({
    ],
    try:[
     M("e5u12-l3-x1", "Which is a good CCQ for *I’m going to see a doctor tomorrow* (a plan)?", 0, [
-      ["“Have I already decided?”","Right. It asks about meaning (a plan, decided before speaking), and the answer is short."],
-      ["“Is *going to* a future form?”","It asks about a grammar label, not the meaning."],
-      ["“Do you understand *going to*?”","This invites a polite *yes* and shows nothing."],
-      ["“What does *going to* mean?”","It is hard to answer, and it tests the learner’s skill in explaining."]
+      ["“Have I already decided?”","The question asks about the meaning: it’s a plan that was decided before speaking. The learner can also answer it in a word or two."],
+      ["“Is *going to* a future form?”","This question asks about a grammar label, so it doesn’t check the meaning."],
+      ["“Do you understand *going to*?”","Many learners will say *yes* to be polite, so the answer shows you nothing."],
+      ["“What does *going to* mean?”","Learners would find this hard to answer, and it tests how well they can explain things."]
     ]),
     {id:"e5u12-l3-x2", type:"sort", q:"Is each question a good CCQ or not?", buckets:["Good CCQ","Not a good CCQ"], items:[
-      {t:"“Do I live in Nara now?” (after *I used to live in Nara*)", b:0, why:"A short question about the situation."},
-      {t:"“Do you understand?”", b:1, why:"It gets a polite yes."},
-      {t:"“Is *used to* followed by the base form?”", b:1, why:"It asks about form."},
-      {t:"“Is it a rule or advice?” (after *You should see a doctor*)", b:0, why:"A short question about the strength of the meaning."},
-      {t:"“What is the difference between *should* and *must*?”", b:1, why:"It is hard to answer and invites an explanation."},
-      {t:"“Is lunch finished?” (after *I’m having lunch*)", b:0, why:"A short yes or no question about the situation."},
-      {t:"“Is the verb in the present perfect?”", b:1, why:"It uses a grammar term and asks about form."}
+      {t:"“Do I live in Nara now?” (after *I used to live in Nara*)", b:0, why:"This short question checks whether the learner understands the situation in the sentence."},
+      {t:"“Do you understand?”", b:1, why:"Most learners will politely say yes, even if they haven’t understood."},
+      {t:"“Is *used to* followed by the base form?”", b:1, why:"This question asks about form. A CCQ should check the meaning."},
+      {t:"“Is it a rule or advice?” (after *You should see a doctor*)", b:0, why:"This short question checks how strong the meaning of *should* is."},
+      {t:"“What is the difference between *should* and *must*?”", b:1, why:"This question is hard to answer, and the learner would have to give a long explanation."},
+      {t:"“Is lunch finished?” (after *I’m having lunch*)", b:0, why:"The learner can answer yes or no, and the answer shows whether the situation is clear."},
+      {t:"“Is the verb in the present perfect?”", b:1, why:"This question uses a grammar term and asks about form, not meaning."}
     ]},
     {id:"e5u12-l3-x3", type:"match", q:"Match each sentence with a CCQ that checks its meaning.", pairs:[
-      ["*I’ve lost my keys.*","Do I know where my keys are now?","The result is true now."],
-      ["*You’d better go.*","Is something bad likely if you stay?","*Had better* is a warning."],
-      ["*I used to walk to school.*","Do I walk to school now?","The habit has ended."],
-      ["*She’s been waiting for an hour.*","Is she still waiting?","The waiting reaches now."]
+      ["*I’ve lost my keys.*","Do I know where my keys are now?","I lost the keys in the past, but the result is true now: I don’t know where they are."],
+      ["*You’d better go.*","Is something bad likely if you stay?","*Had better* is a warning, so this question asks whether something bad may happen."],
+      ["*I used to walk to school.*","Do I walk to school now?","*Used to* shows that the habit has ended, and this question checks that."],
+      ["*She’s been waiting for an hour.*","Is she still waiting?","The waiting started an hour ago and continues until now, so the question asks about now."]
     ]},
     M("e5u12-l3-x4", "A timeline shows a box that starts in 2020 and continues up to the NOW mark. Which sentence does it match?", 1, [
-      ["*I lived in Nara in 2020.*","This is a finished period in 2020. The box would stop before NOW."],
-      ["*I’ve lived in Nara since 2020.*","Right. The period starts in 2020 and reaches now."],
-      ["*I will live in Nara next year.*","This puts the time in the future, so the box would be to the right of NOW."],
-      ["*I had lived in Nara before 2020.*","This is a period that ended before 2020, so the box would be far to the left."]
+      ["*I lived in Nara in 2020.*","*I lived in Nara in 2020* is about a finished period, so the box would stop before NOW."],
+      ["*I’ve lived in Nara since 2020.*","*Since 2020* gives the start of the period, and the present perfect brings it up to now."],
+      ["*I will live in Nara next year.*","*Next year* puts the time in the future, so the box would be to the right of NOW."],
+      ["*I had lived in Nara before 2020.*","*Before 2020* tells you that this period ended before 2020, so the box would be far to the left."]
     ]),
     {id:"e5u12-l3-x5", type:"spot", q:"A tutor wrote these questions to check *You should see a doctor*. Tap each question that is **weak** as a CCQ.", ask:"is weak", parts:[
-      "“", {t:"Is it a rule or advice?", flag:false, why:"A short question about the meaning."}, " ", {t:"Do you understand *should*?", flag:true, why:"A polite yes will come back whatever the learner knows."}, " ", {t:"Is *should* a modal verb followed by the base form?", flag:true, why:"It asks about form and uses grammar terms."}, " ", {t:"Will I be in trouble if I don’t go?", flag:false, why:"A short question about the strength of *should*."}, " ", {t:"What is the difference between *should* and *must*?", flag:true, why:"It is hard to answer, and it invites a long reply."}, "”"
+      "“", {t:"Is it a rule or advice?", flag:false, why:"This is a good CCQ, because it’s short and asks about the meaning."}, " ", {t:"Do you understand *should*?", flag:true, why:"The learner will politely say yes, whether they know the meaning or not."}, " ", {t:"Is *should* a modal verb followed by the base form?", flag:true, why:"This question asks about form and uses grammar terms."}, " ", {t:"Will I be in trouble if I don’t go?", flag:false, why:"This is a good CCQ. It’s short and checks how strong *should* is."}, " ", {t:"What is the difference between *should* and *must*?", flag:true, why:"This question is hard to answer, and the learner would need a long reply."}, "”"
     ]},
-    {id:"e5u12-l3-x6", type:"number", q:"A learner guesses the answers to three yes or no CCQs. What is the chance, as a percentage, that all three guesses are right?", answer:12.5, tol:0.1, unit:"%", why:"Each guess has a 1 in 2 chance. For three in a row: ½ × ½ × ½ = 1/8 = 12.5%. This is why two or three CCQs in a row are more reliable than one.", wrongs:[{v:50, tol:0.1, why:"This is the chance for one question. The question asks for three in a row."},{v:25, tol:0.1, why:"This is the chance for two questions in a row. There are three."}], hint2:"Multiply the chance for one question by itself three times."},
+    {id:"e5u12-l3-x6", type:"number", q:"A learner guesses the answers to three yes or no CCQs. What is the chance, as a percentage, that all three guesses are right?", answer:12.5, tol:0.1, unit:"%", why:"Each guess has a 1 in 2 chance. For three in a row, multiply: ½ × ½ × ½ = 1/8 = 12.5%. So two or three CCQs in a row tell you more than one.", wrongs:[{v:50, tol:0.1, why:"50% is the chance for one question. You need the chance for three in a row."},{v:25, tol:0.1, why:"25% is the chance for two questions in a row, but there are three."}], hint2:"Multiply the chance for one question by itself three times."},
     {id:"e5u12-l3-x7", type:"explain", q:"A new tutor says: “I always ask *Do you understand?* and my learners say yes. But the next week they make the same error again. What should I do?” Explain what you would suggest.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say why the yes is not a good check and give a better check.", model:"People often say yes to be polite, or because they believe they understood something different. A learner can also repeat a sentence perfectly without knowing what it means. Try a short question about the meaning, such as *Do I play the piano now?* after *I used to play the piano*. Ask two or three of these, and then ask the learner to make a sentence about their own life.", points:["Explains why the yes is not reliable", "Suggests a short question about meaning", "Gives a concrete example of a CCQ", "Adds a production check or asks for more than one question"]},
     {id:"e5u12-l3-x8", type:"explain", q:"Write two or three concept-checking questions, with the expected answers, to check the meaning of *I used to play the piano*.", size:"3–5 lines", prompt:"My questions: …", hint:"Ask about now and about the past. Use short words.", model:"Did I play the piano in the past? (Yes.) Do I play the piano now? (No.) Did I play it often, or one time? (Often.) These questions check that *used to* talks about a past habit or state that has ended.", points:["Asks about the past", "Asks about now", "Uses short questions with short answers", "Does not ask about grammar terms"]}
    ],
@@ -419,39 +419,39 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u12-l4-x1", type:"ipa", q:"Transcribe the word *hour* in General American. Then think: does it start with a vowel sound or a consonant sound?", answer:["aʊr","aʊɚ","aʊər"], stress:false, why:"*Hour* begins with the vowel sound /aʊ/ because the *h* is silent. That is why we say *an hour*.", wrongs:[{v:"haʊr", why:"The *h* is not pronounced in *hour*. Compare *how*, which does start with /h/."}]},
+    {id:"e5u12-l4-x1", type:"ipa", q:"Transcribe the word *hour* in General American. Then think: does it start with a vowel sound or a consonant sound?", answer:["aʊr","aʊɚ","aʊər"], stress:false, why:"The *h* in *hour* is silent, so the word begins with the vowel sound /aʊ/. That’s why we say *an hour*.", wrongs:[{v:"haʊr", why:"We don’t pronounce the *h* in *hour*. Compare it with *how*, which does start with /h/."}]},
     {id:"e5u12-l4-x2", type:"sort", q:"Does each word take *a* or *an*?", buckets:["a","an"], items:[
-      {t:"university", b:0, why:"It starts with /j/, a consonant sound."},
-      {t:"hour", b:1, why:"The *h* is silent, so it starts with a vowel sound."},
-      {t:"honest", b:1, why:"The *h* is silent."},
-      {t:"European", b:0, why:"It starts with /j/."},
-      {t:"MBA", b:1, why:"The first sound is the letter name *em*, a vowel sound."},
-      {t:"unit", b:0, why:"It starts with /j/."},
-      {t:"umbrella", b:1, why:"It starts with a vowel sound /ʌ/."},
-      {t:"hotel", b:0, why:"The *h* is pronounced: /h/ is a consonant sound."}
+      {t:"university", b:0, why:"*University* starts with /j/, which is a consonant sound."},
+      {t:"hour", b:1, why:"The *h* in *hour* is silent, so the word starts with a vowel sound."},
+      {t:"honest", b:1, why:"The *h* in *honest* is silent, so the word starts with a vowel sound."},
+      {t:"European", b:0, why:"*European* starts with /j/, which is a consonant sound."},
+      {t:"MBA", b:1, why:"You say the letter *M* as *em*, so *MBA* starts with a vowel sound."},
+      {t:"unit", b:0, why:"*Unit* starts with /j/, which is a consonant sound."},
+      {t:"umbrella", b:1, why:"*Umbrella* starts with the vowel sound /ʌ/."},
+      {t:"hotel", b:0, why:"We pronounce the *h* in *hotel*, and /h/ is a consonant sound."}
     ]},
     M("e5u12-l4-x3", "Which statement about *I’m loving it* is accurate?", 1, [
-      ["An error, because *love* is stative and never takes *-ing*.","The stative pattern is a tendency. *Love* can take the progressive in informal speech."],
-      ["A marked, informal use that adds a new or in-progress feeling.","Right. The extra meaning is the reason the speaker chooses it. It is fine in speech and rare in formal writing."],
-      ["A form used only in British English, not in American.","It is used by speakers of many varieties of English."],
-      ["A form used only in advertisements, not in speech.","Speakers also say it in ordinary conversation, for example *I’m loving this weather*."]
+      ["An error, because *love* is stative and never takes *-ing*.","The stative pattern is only a tendency. In informal speech, *love* can take the progressive."],
+      ["A marked, informal use that adds a new or in-progress feeling.","Speakers choose *I’m loving it* because of the extra meaning. It’s fine in speech and rare in formal writing."],
+      ["A form used only in British English, not in American.","Speakers of many varieties of English use this form."],
+      ["A form used only in advertisements, not in speech.","People also say it in ordinary conversation, for example *I’m loving this weather*."]
     ]),
     M("e5u12-l4-x4", "A learner asks: “My British teacher says *Have you got a pen?* and my American friend says *Do you have a pen?* Who is right?” Which answer is best?", 2, [
-      ["The British teacher, because *have got* is more traditional and more correct.","Both are good English. Neither is the only correct form."],
-      ["The American friend, because *have got* is a mistake.","*Have got* is normal in British English and informal in American English."],
-      ["Both: *Do you have…?* is neutral; *Have you got…?* is mostly British and informal.","Right. *Do you have…?* is the usual American form and is also used in Britain."],
-      ["Neither: formal English uses *own* for this.","*Own* is about ownership. *Do you own a pen?* is not how people ask to use one."]
+      ["The British teacher, because *have got* is more traditional and more correct.","Both questions are good English, so neither one is the only correct form."],
+      ["The American friend, because *have got* is a mistake.","*Have got* isn’t a mistake. It’s normal in British English and informal in American English."],
+      ["Both: *Do you have…?* is neutral; *Have you got…?* is mostly British and informal.","*Do you have…?* is the usual American form, and people in Britain use it too. *Have you got…?* is mostly British and informal."],
+      ["Neither: formal English uses *own* for this.","*Own* is about ownership. People don’t ask *Do you own a pen?* when they want to use one."]
     ]),
     {id:"e5u12-l4-x5", type:"match", q:"Match each why-question with the kind of answer that fits best.", pairs:[
-      ["Why do we say *a university*?","Reason: the sound at the start","The first sound is /j/, a consonant."],
-      ["Why is the plural of *ox* *oxen*?","History: an old plural ending survived","It is a relic of an older plural pattern."],
-      ["Why *at night* but *in the morning*?","Usage: learn them as chunks","No rule predicts it."],
-      ["Why *Do you have* and *Have you got*?","Variety: both are used, with different frequency and register","US and UK habits differ."]
+      ["Why do we say *a university*?","Reason: the sound at the start","*University* starts with /j/, and that’s a consonant sound, so there’s a clear reason for *a*."],
+      ["Why is the plural of *ox* *oxen*?","History: an old plural ending survived","*Oxen* still has an ending from an older way of making plurals."],
+      ["Why *at night* but *in the morning*?","Usage: learn them as chunks","No rule predicts the difference, so it’s best to learn each phrase as a chunk."],
+      ["Why *Do you have* and *Have you got*?","Variety: both are used, with different frequency and register","People in the US and the UK have different habits here, and both forms are used."]
     ]},
     {id:"e5u12-l4-x6", type:"order", q:"A learner asks a question and you are not sure of the answer. Put the steps in order.", items:[
-      {t:"Say what you are sure about, and that you will check the rest.", why:"This keeps the learner’s trust. Honesty is better than an invented reason."},
-      {t:"Check the evidence: a learner dictionary, then real examples.", why:"You can only check once you know what you are unsure about. The dictionary shows labels; real lines show use and register."},
-      {t:"Report back with a rule of thumb, an example and a note on register.", why:"You can only report what you have checked, so this comes last."}
+      {t:"Say what you are sure about, and that you will check the rest.", why:"The learner can trust you if you admit what you don’t know. This is better than inventing a reason."},
+      {t:"Check the evidence: a learner dictionary, then real examples.", why:"You can only check once you know what you’re unsure about. The dictionary shows labels, and real examples show use and register."},
+      {t:"Report back with a rule of thumb, an example and a note on register.", why:"You can only report what you’ve already checked, so this step comes last."}
     ]},
     {id:"e5u12-l4-x7", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “In practice I said *a hour*, and my partner smiled. My textbook says *a* before consonants, and *h* is a consonant. What did I do wrong?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that sound decides, not letters, and be kind to her.", model:"Your textbook is right about consonants, but it means consonant sounds, not letters. In *hour*, the *h* is silent, so the word starts with a vowel sound, and we say *an hour*. A quick check is to say the word and listen to the first sound. Many learners do the same, because textbooks often say *letters*, so you can feel good that you noticed it.", points:["Says that sound decides, not letters", "Explains that the h in hour is silent", "Gives a quick method such as listening to the first sound", "Is kind and reassures her"]},
     {id:"e5u12-l4-x8", type:"explain", q:"A learner says: “Why can people say *I’m loving it* when my grammar book says *love* is a stative verb?” Explain what you would tell him.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what the book is right about, what the exception adds, and when to use it.", model:"Your book is right that verbs of state usually do not take *-ing*, and *I love it* is the normal form. But this is a tendency. In informal speech, *I’m loving it* adds the idea that the feeling is new or happening right now. It is not a mistake, but it sounds informal, so it is good to recognize it, and you do not need to use it in formal writing.", points:["Agrees with the book as a tendency", "Says the progressive adds a new or in-progress feeling", "Says it is informal", "Advises on when to use it"]}
@@ -534,43 +534,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u12-l5-x1", type:"sort", q:"Which kind of why-answer fits each question best?", buckets:["Reason or pattern","History","Usage (learn the chunk)","Variety (US and UK)"], items:[
-      {t:"Why *a university* and *an hour*?", b:0, why:"The first sound decides."},
-      {t:"Why does *knight* start with *k*?", b:1, why:"The *k* was pronounced in Middle English, and the spelling stayed."},
-      {t:"Why *make a decision* and not *do a decision*?", b:2, why:"No rule predicts it. Learn the chunk."},
-      {t:"Why *in the hospital* in the US and *in hospital* in the UK?", b:3, why:"A difference between varieties (Unit 9)."},
-      {t:"Why *in the morning* but *at night*?", b:2, why:"Fixed phrases. Learn them as chunks."},
-      {t:"Why *an herb* for many Americans and *a herb* for many British speakers?", b:3, why:"The *h* is pronounced in British speech and often silent in American speech."},
-      {t:"Why is *-ed* in *walked* pronounced /t/?", b:0, why:"A sound rule: *-ed* follows the voicing of the last consonant (Unit 2)."},
-      {t:"Why is the plural of *ox* *oxen*?", b:1, why:"An old plural ending survived."}
+      {t:"Why *a university* and *an hour*?", b:0, why:"The first sound decides between *a* and *an*, so you can give a clear reason."},
+      {t:"Why does *knight* start with *k*?", b:1, why:"People pronounced the *k* in Middle English, and the spelling stayed."},
+      {t:"Why *make a decision* and not *do a decision*?", b:2, why:"No rule predicts *make* here, so learn the whole chunk."},
+      {t:"Why *in the hospital* in the US and *in hospital* in the UK?", b:3, why:"This is a difference between American and British English (Unit 9)."},
+      {t:"Why *in the morning* but *at night*?", b:2, why:"These are fixed phrases, so learn them as chunks."},
+      {t:"Why *an herb* for many Americans and *a herb* for many British speakers?", b:3, why:"British speakers pronounce the *h* in *herb*, and American speakers often don’t."},
+      {t:"Why is *-ed* in *walked* pronounced /t/?", b:0, why:"This is a sound rule: *-ed* follows the voicing of the last consonant (Unit 2)."},
+      {t:"Why is the plural of *ox* *oxen*?", b:1, why:"*Oxen* has an old plural ending that survived."}
     ]},
     {id:"e5u12-l5-x2", type:"match", q:"Match each learner question with the best short answer.", pairs:[
-      ["“Is *advice* countable?”","No. Say *some advice* or *a piece of advice*.","Unit 9: a noncount noun."],
-      ["“Is *You’d better go* a rude thing to say?”","It can sound like a warning. For friendly advice, *you should* is softer.","Unit 8: strength and politeness."],
-      ["“Why do I hear *ship* and *sheep* the same?”","English separates /ɪ/ and /i/ by vowel quality and length. Practice with minimal pairs.","Unit 2: a hard contrast for many learners."],
-      ["“Why do I say *I have visited Nara last year* and get corrected?”","*Last year* is a finished time, so use the past simple: *I visited Nara last year*.","Unit 7: the present perfect reaches now."]
+      ["“Is *advice* countable?”","No. Say *some advice* or *a piece of advice*.","*Advice* is a noncount noun (Unit 9), so you need *some* or *a piece of*."],
+      ["“Is *You’d better go* a rude thing to say?”","It can sound like a warning. For friendly advice, *you should* is softer.","Unit 8 explained how strong and how polite these forms sound. *You’d better* is stronger than *you should*."],
+      ["“Why do I hear *ship* and *sheep* the same?”","English separates /ɪ/ and /i/ by vowel quality and length. Practice with minimal pairs.","The contrast between /ɪ/ and /i/ is hard for many learners (Unit 2)."],
+      ["“Why do I say *I have visited Nara last year* and get corrected?”","*Last year* is a finished time, so use the past simple: *I visited Nara last year*.","The present perfect reaches now (Unit 7), so it doesn’t fit a finished time like *last year*."]
     ]},
     M("e5u12-l5-x3", "Hana, whose first language does not mark the person on verbs, always writes *She don’t like coffee*, but she gets *-s* right on grammar tests. What is the best diagnosis?", 2, [
-      ["She is careless and should concentrate more when writing.","This ignores the pattern. A learner who passes the test knows the rule."],
-      ["Transfer: her first language marks the person on the verb.","The stem says her first language does not mark the person on verbs, so this does not fit."],
-      ["A late-learned feature: she knows the rule, but it is not yet automatic.","Right. Third-person *-s* often goes missing in free writing and speech. Short reminders and patient practice help."],
-      ["Overgeneralization of the *-ed* rule to the present.","The *-ed* rule is about the past tense. This error is about *-s* and the negative."]
+      ["She is careless and should concentrate more when writing.","Calling Hana careless ignores the pattern. She gets *-s* right on tests, so she knows the rule."],
+      ["Transfer: her first language marks the person on the verb.","The question says that Hana’s first language does not mark the person on verbs, so this can’t be the cause."],
+      ["A late-learned feature: she knows the rule, but it is not yet automatic.","Third-person *-s* often goes missing in free writing and speech, even when a learner knows the rule. Short reminders and patient practice will help Hana."],
+      ["Overgeneralization of the *-ed* rule to the present.","The *-ed* rule is about the past tense. Hana’s error is about *-s* and the negative."]
     ]),
     {id:"e5u12-l5-x4", type:"spot", q:"A study sheet from the course has some statements. Tap each statement that is **false or misleading**.", ask:"false or misleading", parts:[
-      {t:"English has only two tenses marked on the verb: present and past.", flag:false, why:"This is the descriptive view (Unit 7). The future is expressed with other forms."}, " ", {t:"A noun is a person, place or thing.", flag:true, why:"*Destruction* and *Tuesday* are nouns and neither is a person, place or thing (Unit 4)."}, " ", {t:"Singular *they* is a new invention.", flag:true, why:"It has been used for centuries, since at least the 1300s (Unit 1)."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"Sound decides: *a university, an hour*."}, " ", {t:"*Information* is noncount, so we say *a piece of information*.", flag:false, why:"Correct (Unit 9)."}, " ", {t:"*I’m loving it* is informal and adds the idea of a new or developing feeling.", flag:false, why:"Correct (Lesson 4)."}
+      {t:"English has only two tenses marked on the verb: present and past.", flag:false, why:"This statement is correct as a description of English (Unit 7). We talk about the future with other forms."}, " ", {t:"A noun is a person, place or thing.", flag:true, why:"*Destruction* and *Tuesday* are nouns, but neither one is a person, place or thing (Unit 4)."}, " ", {t:"Singular *they* is a new invention.", flag:true, why:"People have used singular *they* for centuries, since at least the 1300s (Unit 1)."}, " ", {t:"Use *an* before vowel letters.", flag:true, why:"The first sound decides, not the first letter: *a university, an hour*."}, " ", {t:"*Information* is noncount, so we say *a piece of information*.", flag:false, why:"This statement is correct (Unit 9). *Information* has no plural, so we count pieces of it."}, " ", {t:"*I’m loving it* is informal and adds the idea of a new or developing feeling.", flag:false, why:"This statement is correct (Lesson 4)."}
     ]},
     {id:"e5u12-l5-x5", type:"order", q:"Put the explainer’s routine in order.", items:[
-      {t:"Listen: what did the learner mean?", why:"Everything starts from the learner’s sentence."},
-      {t:"Diagnose: slip, transfer, overgeneralization or sequence?", why:"The cause decides the help."},
-      {t:"Choose the kind of answer: reason, history, usage or variety.", why:"This tells you whether to explain, tell a story or give a chunk."},
-      {t:"Explain briefly: rule of thumb, example, contrast.", why:"Three sentences are usually enough."},
-      {t:"Check with questions about meaning and a sentence from the learner.", why:"This tests whether the explanation worked."},
-      {t:"Follow up: look up what you did not know.", why:"This is how your own knowledge grows."}
+      {t:"Listen: what did the learner mean?", why:"You need to know what the learner meant before you can do anything else."},
+      {t:"Diagnose: slip, transfer, overgeneralization or sequence?", why:"You need to know the cause, because it decides what kind of help the learner needs."},
+      {t:"Choose the kind of answer: reason, history, usage or variety.", why:"The kind of answer tells you whether to explain a reason, tell a bit of history or give a chunk to learn."},
+      {t:"Explain briefly: rule of thumb, example, contrast.", why:"Keep it short. Three sentences are usually enough."},
+      {t:"Check with questions about meaning and a sentence from the learner.", why:"The learner’s answers and their own sentence show you whether the explanation worked."},
+      {t:"Follow up: look up what you did not know.", why:"When you look up what you didn’t know, your own knowledge grows too."}
     ]},
     M("e5u12-l5-x6", "A learner says: “I make so many errors. I am bad at English.” Which reply fits what you learned in this unit?", 1, [
-      ["“You should be more careful when you speak and write, and check every sentence.”","This blames the learner and ignores that errors have causes."],
-      ["“Errors are part of learning, and we can work on one pattern at a time.”","Right. This is kind, it is true (many errors show rules the learner has found) and it gives a next step."],
-      ["“Don’t worry. Native speakers make the same errors.”","Native speakers make slips. They do not make the same errors that learners make, so this is not accurate."],
-      ["“Stop speaking until you are sure you are right.”","Practice is how interlanguage grows. This advice would slow learning."]
+      ["“You should be more careful when you speak and write, and check every sentence.”","This reply blames the learner and ignores the fact that errors have causes."],
+      ["“Errors are part of learning, and we can work on one pattern at a time.”","The reply is kind and gives a next step. It’s also true, because many errors show rules that the learner has found."],
+      ["“Don’t worry. Native speakers make the same errors.”","Native speakers make slips, but they don’t make the same errors as learners, so this reply isn’t accurate."],
+      ["“Stop speaking until you are sure you are right.”","A learner’s interlanguage grows through practice, so this advice would slow the learning down."]
     ]),
     {id:"e5u12-l5-x7", type:"explain", q:"Hana, a learner from Japan, writes: “Yesterday I go to the museum. Is very big.” and asks: “Please tell me everything that is wrong.” What do you do?", size:"3–5 sentences", prompt:"I would say: …", hint:"Choose one or two patterns, name the cause kindly, give a short explanation and a way to check.", model:"First I would say what she did well: the message is clear, and she used *very big* correctly. Then I would choose two patterns and not a long list. *Yesterday I go* shows that the past form is missing. Japanese marks the past too, so transfer is unlikely. It may be a slip, or a form that she does not use yet in free writing, so I would check her other sentences. *Is very big* needs a subject: *It is very big*, because a statement in English needs a subject. Then I would ask her to write one more sentence about the museum.", points:["Praises what works and does not list everything", "Chooses one or two patterns", "Names the cause as a guess, kindly", "Gives a short explanation and asks for a new sentence"]},
     {id:"e5u12-l5-x8", type:"explain", q:"A friend says: “English has no logic. Nothing in it has a reason.” Write a short, honest reply.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what is true in the view, and then show the kinds of why-answers.", model:"Some of it is true: many things in English are usage, and no rule predicts them, such as *in the morning* but *at night*. But many things have reasons. We say *a university* and *an hour* because of the first sound, and *knight* has a *k* because of history. Some things differ between varieties, such as *Do you have* and *Have you got*. It helps to ask what kind of why a question is, and to learn the chunks that have no reason.", points:["Admits that much is usage", "Gives a case with a reason, for example a/an by sound", "Mentions history or variety", "Suggests learning chunks or checking sources"]}
@@ -604,297 +604,297 @@ ICA.addUnit({
   checkpoint:["e5u12-q03","e5u12-q08","e5u12-q12","e5u12-q17","e5u12-q21","e5u12-q26","e5u12-q30","e5u12-q35","e5u12-q38","e5u12-q41","e5u12-q43","e5u12-q45"],
   cpBank:[
    Q("e5u12-cp01","e5u12-l1",1,"Which learner behavior is the clearest sign of a slip rather than an error?",2,[
-     ["The same form appears in every text.","A repeated form shows a pattern, which is an error in Corder’s sense."],
-     ["The learner cannot say why the form is right.","Not knowing why does not make it a slip. Many errors have no explanation in the learner’s mind."],
-     ["The learner notices and fixes it when you point to it.","Right. A slip can usually be fixed at once."],
-     ["The form matches the first language.","A match with the first language points to transfer."]]),
+     ["The same form appears in every text.","If the same form keeps coming back, there’s a pattern. Corder would call that an error."],
+     ["The learner cannot say why the form is right.","Not knowing why doesn’t make it a slip. Learners often have no explanation in mind for their errors, either."],
+     ["The learner notices and fixes it when you point to it.","A slip is a mistake in something the learner already knows, so they can usually fix it at once."],
+     ["The form matches the first language.","When a form matches the first language, transfer is a likely cause."]]),
    Q("e5u12-cp02","e5u12-l1",2,"A learner writes *I have two sister* and *three book* in one text, and correct plurals after *a lot of*. What is the best working guess?",1,[
-     ["A slip, because the learner was writing in a hurry.","A repeated pattern with number words is not a one-time slip."],
-     ["Transfer: the first language may not mark plural after a number.","Right. The pattern is systematic, and *a lot of* shows that the learner knows the form."],
-     ["Overgeneralization of the past-tense *-ed* rule to nouns.","This error is about plurals, not the past tense."],
-     ["The learner has never met English plurals before.","The correct plurals after *a lot of* show the learner knows them."]]),
+     ["A slip, because the learner was writing in a hurry.","The learner leaves out the plural after a number twice, so this isn’t a one-time slip."],
+     ["Transfer: the first language may not mark plural after a number.","The plural is missing after both numbers, so the pattern is systematic. The correct plurals after *a lot of* show that the learner knows the form."],
+     ["Overgeneralization of the past-tense *-ed* rule to nouns.","The learner’s error is about plurals, and the *-ed* rule is about the past tense."],
+     ["The learner has never met English plurals before.","The learner writes correct plurals after *a lot of*, so they have met plurals before."]]),
    Q("e5u12-cp03","e5u12-l2",1,"What does a good short explanation contain?",3,[
-     ["The full history of the form and all exceptions.","This is too long for a short explanation."],
-     ["A grammar term and its definition.","A term alone does not help the learner use the form."],
-     ["Only an example.","An example without a rule does not show how to choose."],
-     ["A rule of thumb, an example and a contrast.","Right. The three parts give a pattern, a model and an edge."]]),
+     ["The full history of the form and all exceptions.","The full history and all the exceptions would be too much for a short explanation."],
+     ["A grammar term and its definition.","A grammar term alone doesn’t help the learner use the form."],
+     ["Only an example.","If you give only an example, the learner doesn’t find out how to choose the form in other sentences."],
+     ["A rule of thumb, an example and a contrast.","The rule of thumb gives the pattern, the example gives a model, and the contrast shows where the rule stops."]]),
    Q("e5u12-cp04","e5u12-l2",3,"A learner says: “My last teacher told me that *the* is for important things.” What is the best reply?",0,[
-     ["“A useful start. The real test is whether the listener knows which one.”","Right. It respects the earlier teacher and gives the better rule. *A jacket* can be important and still take *a*."],
-     ["“That is wrong. Forget everything your last teacher said about articles.”","It is true that the rule is wrong, but this reply is unkind and gives no better rule."],
-     ["“It is just usage, so there is no rule to learn.”","There is a clear pattern, so this withholds it."],
-     ["“Yes, and *a* is for things that are not important.”","This repeats the false rule and adds a second one."]]),
+     ["“A useful start. The real test is whether the listener knows which one.”","This reply respects the earlier teacher and gives a better rule. *A jacket* can be important and still take *a*."],
+     ["“That is wrong. Forget everything your last teacher said about articles.”","The old rule is wrong, but this reply is unkind and doesn’t give a better one."],
+     ["“It is just usage, so there is no rule to learn.”","Articles do follow a clear pattern here, and this reply keeps it from the learner."],
+     ["“Yes, and *a* is for things that are not important.”","This reply repeats the false rule and adds a second one."]]),
    Q("e5u12-cp05","e5u12-l3",1,"Why is “Do you understand?” a weak check?",2,[
-     ["It is rude to ask this question in an English conversation with adults.","It is not rude. It simply does not give reliable information."],
-     ["It is a question about grammar, not meaning.","It is not about grammar. It asks for a general feeling."],
-     ["It invites a polite yes, so the answer shows little.","Right. Ask about the meaning instead."],
-     ["It has too many words for a learner to follow.","The length is not the problem. The answer is."]]),
+     ["It is rude to ask this question in an English conversation with adults.","“Do you understand?” isn’t a rude question. The trouble is that the answer isn’t reliable information."],
+     ["It is a question about grammar, not meaning.","The question isn’t about grammar. It asks about a general feeling."],
+     ["It invites a polite yes, so the answer shows little.","Many learners say *yes* just to be polite. Ask about the meaning instead."],
+     ["It has too many words for a learner to follow.","The question is short enough to follow. The problem is the answer you get."]]),
    Q("e5u12-cp06","e5u12-l3",2,"Which pair of CCQs best checks *I’ve lost my keys*?",1,[
-     ["“Is it the present perfect? Is *lost* irregular?”","These ask about form and terms."],
-     ["“Do I have my keys now? Do I know where they are?”","Right. They ask about the situation now and have short answers."],
-     ["“What does *lost* mean? Can you explain?”","They are hard to answer and test explaining skills."],
-     ["“Do you understand? Is that clear?”","Learners say yes to these."]]),
+     ["“Is it the present perfect? Is *lost* irregular?”","Both questions ask about form and grammar terms, so they don’t check the meaning."],
+     ["“Do I have my keys now? Do I know where they are?”","These questions ask about the situation now, and the learner can answer them in a word or two."],
+     ["“What does *lost* mean? Can you explain?”","Both questions are hard to answer, and they test how well the learner can explain things."],
+     ["“Do you understand? Is that clear?”","Learners often say *yes* to questions like these, even when something isn’t clear."]]),
    Q("e5u12-cp07","e5u12-l4",1,"Which phrase uses the article correctly?",0,[
-     ["*an hour*","Right. The *h* is silent, so the first sound is a vowel."],
+     ["*an hour*","The *h* in *hour* is silent, so the word starts with a vowel sound and takes *an*."],
      ["*an university*","*University* starts with /j/, a consonant sound, so it takes *a*."],
-     ["*an one-time offer*","*One* starts with /w/, a consonant sound."],
-     ["*an European city*","*European* starts with /j/, a consonant sound, so *a European city*."]]),
+     ["*an one-time offer*","*One* starts with /w/, a consonant sound, so it takes *a*."],
+     ["*an European city*","*European* starts with /j/, a consonant sound, so you say *a European city*."]]),
    Q("e5u12-cp08","e5u12-l4",3,"A learner asks why English says *I’m loving this show*, when a stative verb should not take *-ing*. Which reply is the most accurate?",2,[
-     ["“It is a mistake that has become common, so avoid it.”","It is not a mistake. It is a recognized informal use."],
-     ["“It is only used in advertisements, never in conversation.”","People use it in ordinary talk too."],
-     ["“That rule is a tendency; *-ing* adds an informal, in-the-moment feel.”","Right. It names the exception and its meaning: a new or in-progress feeling."],
-     ["“*Love* is not a stative verb, so it can take *-ing*.”","*Love* is usually stative. The point is that the pattern has marked exceptions."]]),
+     ["“It is a mistake that has become common, so avoid it.”","*I’m loving this show* isn’t a mistake. It’s a recognized informal use."],
+     ["“It is only used in advertisements, never in conversation.”","People also say it in ordinary conversation."],
+     ["“That rule is a tendency; *-ing* adds an informal, in-the-moment feel.”","This reply tells the learner that there are exceptions and what they mean. Here *-ing* adds a new or in-progress feeling."],
+     ["“*Love* is not a stative verb, so it can take *-ing*.”","*Love* is usually a stative verb. The learner needs to know that the pattern has marked exceptions."]]),
    Q("e5u12-cp09","e5u12-l4",2,"Which source shows how often a phrase appears in real texts and speech?",1,[
-     ["A thesaurus of words with similar meanings.","A thesaurus lists related words. It does not give frequency."],
-     ["A collection of real English, such as COCA.","Right. It lets you search and read real examples."],
-     ["A spelling checker in your email program.","It checks spelling, not usage."],
-     ["An encyclopedia of facts about topics.","It gives facts about topics, not about how phrases are used."]]),
+     ["A thesaurus of words with similar meanings.","A thesaurus lists related words, but it doesn’t tell you how often people use them."],
+     ["A collection of real English, such as COCA.","You can search for a phrase in a collection like COCA and read real examples of it."],
+     ["A spelling checker in your email program.","A spelling checker looks at how words are spelled, so it can’t tell you how often a phrase is used."],
+     ["An encyclopedia of facts about topics.","An encyclopedia gives you facts about topics. It doesn’t show how people use phrases."]]),
    Q("e5u12-cp10","e5u12-l5",1,"What is the first step in the explainer’s routine?",0,[
-     ["Listen, and understand what the learner meant.","Right. You need the meaning before you can find the cause."],
-     ["Give the rule of thumb.","This comes after you know the cause."],
-     ["Ask a concept-checking question.","This comes after your explanation."],
-     ["Look up the answer in real examples and a dictionary.","This is for when you are not sure, later in the routine."]]),
+     ["Listen, and understand what the learner meant.","You need to know what the learner meant before you can find the cause."],
+     ["Give the rule of thumb.","You can give the rule of thumb once you know the cause."],
+     ["Ask a concept-checking question.","A concept-checking question comes after your explanation."],
+     ["Look up the answer in real examples and a dictionary.","You look things up later in the routine, when you’re not sure of the answer."]]),
    Q("e5u12-cp11","e5u12-l5",2,"A learner asks: “Why is there a *b* in *debt*?” Which kind of why-answer fits?",2,[
-     ["A usage answer: learn the chunk.","Spelling has a history, and it is not a chunk to learn."],
-     ["A variety answer: US and UK differ.","Both varieties spell it the same way."],
-     ["A history answer: writers added the *b* to look like Latin.","Right. In the 1500s, writers added the *b* to match Latin *debitum* (Unit 11). The history explains it, but does not predict other words."],
-     ["A reason answer: a sound rule about *b* before *t* explains it.","No sound rule explains it. The *b* was never said in English."]]),
+     ["A usage answer: learn the chunk.","A spelling like *debt* has a history, so there’s more to say than “learn the chunk.”"],
+     ["A variety answer: US and UK differ.","American and British English both spell *debt* with a *b*."],
+     ["A history answer: writers added the *b* to look like Latin.","In the 1500s, writers added the *b* to match Latin *debitum* (Unit 11). The history explains this spelling, but it doesn’t help you predict other words."],
+     ["A reason answer: a sound rule about *b* before *t* explains it.","No sound rule explains the *b*, because people never said it in English."]]),
    Q("e5u12-cp12","e5u12-l5",2,"Why does the explainer’s routine end with a follow-up step?",1,[
-     ["To make the learner repeat the answer several times.","The follow-up is for the explainer, not a drill."],
-     ["To look up what you did not know, for next time.","Right. Experts keep learning, and the notebook turns a gap into knowledge."],
-     ["To show that the explanation was long enough.","Length is not the aim. Short explanations are better."],
-     ["To give the learner a short test at the end.","A test is not part of the routine."]])
+     ["To make the learner repeat the answer several times.","The explainer does the follow-up step, so it isn’t a drill for the learner."],
+     ["To look up what you did not know, for next time.","Even experts keep learning. If you write down what you didn’t know and look it up, you’ll have the answer next time."],
+     ["To show that the explanation was long enough.","An explanation doesn’t need to be long. Short ones are better."],
+     ["To give the learner a short test at the end.","The explainer’s routine doesn’t include a test."]])
   ],
   bank:[
    /* ---- Lesson 1: finding the cause ---- */
    Q("e5u12-q01","e5u12-l1",1,"What is a slip, in the sense of this lesson?",1,[
-     ["A rule that the learner has built wrongly and uses every time.","That is an error in Corder’s sense."],
-     ["A mistake in the moment, in a form the learner knows.","Right. It comes from speed, tiredness or nerves, and the learner can usually fix it."],
-     ["A pattern from the learner’s first language.","That is transfer."],
-     ["A feature that comes late in a learning order.","That is a developmental pattern."]]),
+     ["A rule that the learner has built wrongly and uses every time.","If a learner builds a rule wrongly and uses it every time, Corder calls it an error."],
+     ["A mistake in the moment, in a form the learner knows.","Speed, tiredness or nerves can cause a slip, and the learner can usually fix it."],
+     ["A pattern from the learner’s first language.","A pattern that comes from the first language is called transfer."],
+     ["A feature that comes late in a learning order.","A feature that comes late in a learning order is part of a developmental pattern."]]),
    Q("e5u12-q02","e5u12-l1",1,"Who wrote “The significance of learners’ errors,” and in which year?",2,[
-     ["Larry Selinker, 1972","Selinker introduced the term *interlanguage* in 1972."],
-     ["Noam Chomsky, 1957","Chomsky wrote *Syntactic Structures* in 1957, a different work."],
-     ["S. Pit Corder, 1967","Right. This is the article that separates mistakes from errors."],
-     ["No one: the distinction has no author.","The distinction is attributed to Corder’s 1967 article."]]),
+     ["Larry Selinker, 1972","Larry Selinker introduced a different idea, the term *interlanguage*, in 1972."],
+     ["Noam Chomsky, 1957","Noam Chomsky’s 1957 work is a different one, *Syntactic Structures*."],
+     ["S. Pit Corder, 1967","In this 1967 article, Corder separates mistakes from errors."],
+     ["No one: the distinction has no author.","The distinction does have an author. It comes from an article published in 1967."]]),
    Q("e5u12-q03","e5u12-l1",1,"What is an interlanguage?",0,[
-     ["A learner’s own developing system, with rules that change over time.","Right. It is a system, and it follows rules."],
-     ["A mixed language that two groups use for trade, with a very small grammar.","That is a different idea (a pidgin)."],
-     ["A list of all the errors a learner has made.","The errors are evidence of the system, not the system."],
-     ["The first language that a learner grew up with.","The interlanguage is between the first language and the new one."]]),
+     ["A learner’s own developing system, with rules that change over time.","An interlanguage is a real system with its own rules, and the rules change as the learner learns more."],
+     ["A mixed language that two groups use for trade, with a very small grammar.","A mixed language that groups use for trade is called a pidgin."],
+     ["A list of all the errors a learner has made.","A learner’s errors give you evidence of the interlanguage, but they aren’t the system itself."],
+     ["The first language that a learner grew up with.","An interlanguage lies between the learner’s first language and the new one."]]),
    Q("e5u12-q04","e5u12-l1",2,"Mei writes *three childs*. What is the best guess about the cause?",1,[
-     ["Transfer from a first language.","It could be, but the regular *-s* rule on an irregular noun fits better."],
-     ["Overgeneralization of the regular plural rule.","Right. She knows the plural rule and uses it too widely."],
-     ["A slip from tiredness.","It would need to be a one-time form that she fixes at once."],
-     ["The learner has never seen the plural *children*.","This could be true, but the guess that fits best is the rule."]]),
+     ["Transfer from a first language.","Transfer is possible, but *childs* fits another cause better. Mei puts the regular *-s* on an irregular noun."],
+     ["Overgeneralization of the regular plural rule.","Mei knows the plural rule, but she uses it too widely. *Child* has an irregular plural."],
+     ["A slip from tiredness.","A slip would be a one-time form that Mei fixes at once."],
+     ["The learner has never seen the plural *children*.","Mei may never have seen *children*, but another guess fits *childs* better. Look at the ending she used."]]),
    Q("e5u12-q05","e5u12-l1",2,"A learner whose first language has no articles often writes *She is teacher.* and *He is doctor.* What is the most likely cause?",3,[
-     ["Overgeneralization of a rule about *be*.","There is no rule that is being applied too widely."],
-     ["A slip from speed.","A repeated article omission points to a pattern."],
-     ["A developmental sequence that has nothing to do with the first language.","Both may play a part, but the pattern fits the first language well."],
-     ["Possible transfer from the first language.","Right. It is a good first guess, and you can test it on other sentences."]]),
+     ["Overgeneralization of a rule about *be*.","The learner isn’t applying any rule too widely in these sentences."],
+     ["A slip from speed.","The learner often leaves the article out, so this looks like a pattern and not a slip."],
+     ["A developmental sequence that has nothing to do with the first language.","A developmental sequence may play a part, but the pattern also fits the first language well."],
+     ["Possible transfer from the first language.","The first language has no articles, so transfer is a good first guess. You can test it on other sentences."]]),
    Q("e5u12-q06","e5u12-l1",2,"A learner says *I went to the the station* and fixes it at once. What is the best response?",0,[
-     ["Say nothing, or nod. It was a slip and the learner fixed it.","Right. Extra teaching would add nothing."],
-     ["Explain all the rules for articles in detail.","The learner knows the article, so this is not helpful."],
-     ["Write the sentence on the board as an error.","Treating a slip as an error is unkind and unneeded."],
-     ["Tell the learner to speak more slowly in all situations.","This is general advice that does not match one small slip."]]),
+     ["Say nothing, or nod. It was a slip and the learner fixed it.","The learner has already fixed the slip, so extra teaching wouldn’t add anything."],
+     ["Explain all the rules for articles in detail.","The learner already knows the article, so a long explanation wouldn’t help."],
+     ["Write the sentence on the board as an error.","The learner made a slip and fixed it. Writing it on the board as an error would be unkind, and nobody needs it."],
+     ["Tell the learner to speak more slowly in all situations.","Speaking more slowly in all situations is very general advice, and this was only one small slip."]]),
    Q("e5u12-q07","e5u12-l1",3,"A learner leaves out third-person *-s* in conversation but uses it correctly in a grammar test. Which statement fits best?",2,[
-     ["The learner does not really know the rule yet.","The test shows that the learner knows it."],
-     ["The learner is careless and should try harder in conversation.","The pattern is well known, and effort alone does not remove it."],
-     ["The learner knows the rule, but the form is not automatic yet.","Right. Patience and short reminders help."],
-     ["The learner is overgeneralizing a rule to an exception.","The learner is not using a rule too widely. A form is missing."]]),
+     ["The learner does not really know the rule yet.","The learner uses *-s* correctly in the test, so they do know the rule."],
+     ["The learner is careless and should try harder in conversation.","Leaving out *-s* in conversation is a well-known pattern, and trying harder isn’t enough to remove it."],
+     ["The learner knows the rule, but the form is not automatic yet.","The test shows that the learner knows the rule, but the form isn’t automatic yet in conversation. Patience and short reminders help."],
+     ["The learner is overgeneralizing a rule to an exception.","Overgeneralizing means using a rule too widely. This learner leaves a form out."]]),
    Q("e5u12-q08","e5u12-l1",3,"Why is one wrong sentence not enough to name the cause of an error?",1,[
-     ["Because all errors have the same cause anyway.","Errors have different causes. That is the point of the lesson."],
-     ["Because one sentence can have several causes; look for a pattern.","Right. Check other sentences and ask the learner to fix it."],
-     ["Because one sentence cannot contain a real error.","A sentence can contain an error, but one example cannot tell you the cause."],
-     ["Because only a trained teacher can decide the cause of an error.","You can make a working guess, and then test it."]]),
+     ["Because all errors have the same cause anyway.","Errors have different causes, and the lesson shows you how to tell them apart."],
+     ["Because one sentence can have several causes; look for a pattern.","Several causes can lead to the same wrong sentence. Look at other sentences, and ask the learner to fix this one."],
+     ["Because one sentence cannot contain a real error.","One sentence can contain a real error, but a single example can’t tell you the cause."],
+     ["Because only a trained teacher can decide the cause of an error.","You don’t have to be a trained teacher. You can make a working guess and then test it."]]),
    Q("e5u12-q09","e5u12-l1",2,"Which feedback is both kind and useful?",1,[
-     ["A list of ten corrections in red, so nothing is missed.","Ten at once are hard to use and can discourage the learner."],
-     ["Praise what works, explain one pattern, then ask for a new sentence.","Right. One pattern at a time is easier to use."],
-     ["“You make the same mistake again and again.”","This blames the learner and gives no help."],
-     ["No feedback at all, so that the learner stays confident.","The learner needs some information to improve."]]),
+     ["A list of ten corrections in red, so nothing is missed.","Ten corrections at once are hard to use, and they can discourage the learner."],
+     ["Praise what works, explain one pattern, then ask for a new sentence.","The learner hears what works and has only one pattern to think about, so the feedback is easier to use."],
+     ["“You make the same mistake again and again.”","This comment blames the learner and doesn’t help."],
+     ["No feedback at all, so that the learner stays confident.","Learners need some information about their English to improve."]]),
    /* ---- Lesson 2: short explanations ---- */
    Q("e5u12-q10","e5u12-l2",1,"What are the three parts of the short explanation in this lesson?",2,[
-     ["A definition, a history and a list.","None of these is the three-part pattern."],
-     ["A grammar term, an example and a quiz.","A term and a quiz are not part of the pattern."],
-     ["A rule of thumb, an example and a contrast.","Right. This is the three-part pattern."],
-     ["A story, a joke and a question.","These do not explain the pattern."]]),
+     ["A definition, a history and a list.","A short explanation needs three other parts. A definition, a history and a list aren’t in the pattern."],
+     ["A grammar term, an example and a quiz.","An example is one of the parts, but a grammar term and a quiz aren’t."],
+     ["A rule of thumb, an example and a contrast.","Start with a rule of thumb, add an example, and finish with a contrast."],
+     ["A story, a joke and a question.","A story, a joke and a question don’t explain the pattern to the learner."]]),
    Q("e5u12-q11","e5u12-l2",1,"What is a rule of thumb?",0,[
-     ["A short statement that is true in most cases and says so.","Right. It is useful and honest about limits."],
-     ["A rule that is true in every case, with no exceptions at all.","That is a law. Rules of thumb allow exceptions."],
-     ["A rule that a dictionary publishes.","A dictionary may help, but the idea is about how general the statement is."],
-     ["A false rule that teachers use.","False rules are a different problem. A rule of thumb is true often enough to help."]]),
+     ["A short statement that is true in most cases and says so.","A rule of thumb is useful, and it’s open about its limits."],
+     ["A rule that is true in every case, with no exceptions at all.","A rule with no exceptions at all would be a law. Rules of thumb allow exceptions."],
+     ["A rule that a dictionary publishes.","You may find help in a dictionary, but a rule of thumb is about how general the statement is."],
+     ["A false rule that teachers use.","False rules are a different problem. A rule of thumb is true often enough to help the learner."]]),
    Q("e5u12-q12","e5u12-l2",2,"A learner asks: “*Some* is for positive sentences, but a waiter asked me *Would you like some coffee?* Why?” Which reply is best?",1,[
-     ["“The waiter made a mistake. It should be *any coffee*.”","The waiter spoke normal English."],
-     ["“*Some* is also normal in offers and requests, such as this one.”","Right. It fixes the false rule with a better one: *Would you like some coffee?* is an offer."],
-     ["“It is just usage, so learn the phrase by heart.”","There is a pattern, so this answer is incomplete."],
-     ["“Always use *some* in questions, and *any* in all positive statements.”","This is another false rule: *any* is normal in negatives."]]),
+     ["“The waiter made a mistake. It should be *any coffee*.”","The waiter didn’t make a mistake. *Would you like some coffee?* is normal English."],
+     ["“*Some* is also normal in offers and requests, such as this one.”","The learner had a false rule, and this reply gives a better one. *Would you like some coffee?* is an offer, so *some* is normal."],
+     ["“It is just usage, so learn the phrase by heart.”","*Some* follows a pattern in questions like this one, so “just usage” is an incomplete answer."],
+     ["“Always use *some* in questions, and *any* in all positive statements.”","This reply gives the learner another false rule. For example, *any* is normal in negatives."]]),
    Q("e5u12-q13","e5u12-l2",2,"Why does “Use *the* when something is important” fail?",3,[
      ["Because important things never take an article in English.","Important things can take any article."],
-     ["Because *the* is used only before names and titles.","*The* is not only for names."],
-     ["Because *the* is used only in formal writing.","It is used in all registers."],
-     ["Because the test is whether the listener can identify the noun.","Right. Importance does not decide: *a jacket* can be important and still takes *a*."]]),
+     ["Because *the* is used only before names and titles.","People use *the* in many other places, not only before names and titles."],
+     ["Because *the* is used only in formal writing.","People use *the* in all registers, both formal and informal."],
+     ["Because the test is whether the listener can identify the noun.","Ask whether the listener knows which one you mean. A jacket can be important, and you still say *a jacket* if the listener can’t identify it."]]),
    Q("e5u12-q14","e5u12-l2",2,"A learner asks why we say *make a mistake* and not *do a mistake*. What is the most honest answer?",0,[
-     ["“I don’t know a rule for it. Learn the chunk *make a mistake*.”","Right. It is honest and gives a chunk. A dictionary shows the pattern."],
-     ["“*Make* is for things you create, and a mistake is created.”","This is an invented reason. It fails for *make the bed*, where nothing is created, and for *do a drawing*, where something is."],
-     ["“You should not ask why. Just accept it.”","The question is a good one."],
-     ["“It is because of Latin, where *make* meant *err*.”","This is a false history that sounds like an explanation."]]),
+     ["“I don’t know a rule for it. Learn the chunk *make a mistake*.”","This answer admits that you don’t know a rule and still gives the learner a chunk to use. A dictionary shows the pattern."],
+     ["“*Make* is for things you create, and a mistake is created.”","This reason is made up. You say *make the bed*, but you don’t create anything, and you say *do a drawing*, although you do create something."],
+     ["“You should not ask why. Just accept it.”","The learner asked a good question, and it deserves an answer."],
+     ["“It is because of Latin, where *make* meant *err*.”","This history is false. It only sounds like an explanation."]]),
    Q("e5u12-q15","e5u12-l2",3,"A tutor answers the question “Why *a university*?” with a long lecture about vowel and consonant sounds in English. What is the best advice?",2,[
-     ["Keep going: more detail is always better for curious learners.","Too much detail overloads the learner."],
-     ["Say that it is usage, so the learner stops asking.","There is a reason, so this is not honest."],
-     ["Keep it short: “*University* starts with /j/, so *a*.”","Right. A rule of thumb, an example and a contrast are enough."],
-     ["Give the learner a textbook chapter to read at home.","This avoids the question."]]),
+     ["Keep going: more detail is always better for curious learners.","Too much detail overloads the learner, even a curious one."],
+     ["Say that it is usage, so the learner stops asking.","There is a reason for *a university*, so it isn’t honest to say that it’s only usage."],
+     ["Keep it short: “*University* starts with /j/, so *a*.”","The learner needs only one short reason here. A rule of thumb, an example and a contrast are enough."],
+     ["Give the learner a textbook chapter to read at home.","If you send the learner to a textbook, you avoid the question."]]),
    Q("e5u12-q16","e5u12-l2",1,"Which word helps to make a rule of thumb honest?",1,[
-     ["*always*","*Always* claims there are no exceptions, which is rarely true."],
-     ["*usually*","Right. It signals a tendency."],
-     ["*never*","*Never* has the same problem as *always*."],
-     ["*obviously*","It does not say anything about exceptions and it can sound dismissive."]]),
+     ["*always*","*Always* says that there are no exceptions, and that’s rarely true."],
+     ["*usually*","*Usually* tells the learner that the rule is a tendency and can have exceptions."],
+     ["*never*","*Never* has the same problem as *always*, because it leaves no room for exceptions."],
+     ["*obviously*","*Obviously* says nothing about exceptions, and it can sound dismissive."]]),
    Q("e5u12-q17","e5u12-l2",3,"A learner who does not know grammar terms asks when to use *a* and *an*. Which explanation fits best?",1,[
-     ["“*A* is the indefinite article for singular count nouns with an initial consonant phoneme.”","This uses terms the learner does not know."],
-     ["“Say the next word. If it starts with a vowel sound, use *an*: *an apple, a university*.”","Right. It is plain, short and tied to sound."],
-     ["“Use *an* before the letters a, e, i, o and u.”","This is the false letter rule."],
-     ["“It depends on the noun phrase.”","This does not help the learner choose."]]),
+     ["“*A* is the indefinite article for singular count nouns with an initial consonant phoneme.”","The learner doesn’t know grammar terms, and this explanation is full of them."],
+     ["“Say the next word. If it starts with a vowel sound, use *an*: *an apple, a university*.”","This explanation is short and uses plain words. The learner only has to say the next word and listen to its first sound."],
+     ["“Use *an* before the letters a, e, i, o and u.”","This is the false rule about letters. *University* begins with the letter u, but it takes *a*."],
+     ["“It depends on the noun phrase.”","“It depends on the noun phrase” doesn’t help the learner choose between *a* and *an*."]]),
    Q("e5u12-q18","e5u12-l2",2,"You do not know a learner’s first language. What is a good way to use it in your explanation?",3,[
-     ["Guess and say how it differs from English.","A wrong guess could confuse the learner and may be unkind."],
-     ["Do not mention it, ever.","Asking can help and is kind."],
-     ["Tell the learner that the first language causes the problem.","This blames the language and may be false."],
-     ["Ask the learner how the same idea is said in their language.","Right. It is kind, and it gives you evidence for your diagnosis."]]),
+     ["Guess and say how it differs from English.","If you guess wrong, you could confuse the learner, and it may be unkind."],
+     ["Do not mention it, ever.","You don’t have to avoid the topic. Asking about the first language can help, and it’s kind."],
+     ["Tell the learner that the first language causes the problem.","This reply blames the first language, and it may be false."],
+     ["Ask the learner how the same idea is said in their language.","It’s kind to ask, and the answer gives you evidence for your diagnosis."]]),
    /* ---- Lesson 3: concept checking ---- */
    Q("e5u12-q19","e5u12-l3",1,"What is a concept-checking question?",1,[
-     ["A question that tests whether the learner knows grammar terms.","It checks meaning, not terms."],
-     ["A short question about meaning, with a short answer that shows understanding.","Right. Meaning plus a short answer is what makes it work."],
-     ["A question that asks the learner to explain the rule.","This is hard to answer and tests explaining skill."],
-     ["A question about how the learner feels about the lesson.","It is about the meaning of the language."]]),
+     ["A question that tests whether the learner knows grammar terms.","A concept-checking question checks the meaning, so it doesn’t need grammar terms."],
+     ["A short question about meaning, with a short answer that shows understanding.","The question is about meaning, and the short answer shows you whether the learner understood."],
+     ["A question that asks the learner to explain the rule.","Explaining a rule is hard, and it tests a different skill from understanding."],
+     ["A question about how the learner feels about the lesson.","A concept-checking question is about the meaning of the language, not about feelings."]]),
    Q("e5u12-q20","e5u12-l3",1,"Which is NOT a property of a good CCQ?",3,[
-     ["It is short and easy to answer.","A good CCQ is short."],
-     ["The answer is yes, no or a few words.","A good CCQ has a short answer."],
-     ["It asks about the situation, not the form.","A good CCQ asks about the situation."],
-     ["It uses grammar terms such as *present perfect*.","Right. A good CCQ avoids terms and asks about meaning."]]),
+     ["It is short and easy to answer.","Good CCQs are short and easy to answer, so this is one of their properties."],
+     ["The answer is yes, no or a few words.","Learners can answer a good CCQ with yes, no or a few words, so this is one of its properties."],
+     ["It asks about the situation, not the form.","Good CCQs do ask about the situation, so this is one of their properties."],
+     ["It uses grammar terms such as *present perfect*.","A good CCQ asks about the meaning and avoids grammar terms like this one."]]),
    Q("e5u12-q21","e5u12-l3",2,"Which CCQ checks the meaning of *I’ve been to Nara*? (The speaker means that the experience is part of life up to now.)",0,[
-     ["“Am I in Nara now?”","Right. The answer is no, and it shows that the sentence is about an experience, not a place now."],
-     ["“Is *been* the past participle?”","This asks about form."],
-     ["“Do you understand *been to*?”","A polite yes tells you nothing."],
-     ["“What is the difference between *been to* and *gone to*?”","It is too hard as a check."]]),
+     ["“Am I in Nara now?”","The answer is no. It shows that the sentence is about an experience, not about where the speaker is now."],
+     ["“Is *been* the past participle?”","The past participle is a matter of form, so this question doesn’t check the meaning."],
+     ["“Do you understand *been to*?”","The learner may say *yes* just to be polite, so the answer tells you nothing."],
+     ["“What is the difference between *been to* and *gone to*?”","Explaining the difference between two phrases is too hard for a quick check."]]),
    Q("e5u12-q22","e5u12-l3",2,"Which of these is the weakest CCQ for *You should see a doctor*?",2,[
-     ["“Is it a rule?”","A good CCQ about strength."],
-     ["“Is it a good idea?”","A good CCQ about the meaning."],
-     ["“Is *should* a modal verb?”","Right: this asks about a grammar label, so it is the weakest."],
-     ["“Will I be in trouble if I don’t go?”","A good CCQ about the consequence."]]),
+     ["“Is it a rule?”","“Is it a rule?” is a good CCQ. It checks how strong *should* is."],
+     ["“Is it a good idea?”","“Is it a good idea?” is a good CCQ, because it checks the meaning of *should*."],
+     ["“Is *should* a modal verb?”","“Is *should* a modal verb?” asks about a grammar label, so a learner could answer it without understanding the sentence."],
+     ["“Will I be in trouble if I don’t go?”","This is a good CCQ, because it asks about the consequence of not going."]]),
    Q("e5u12-q23","e5u12-l3",2,"What does a simple timeline show?",1,[
-     ["The spelling of each verb form in a tense.","It shows time, not spelling."],
-     ["The time of a situation and whether it reaches the present.","Right. It shows time relations with a mark for *now*."],
-     ["The sound of a word, from its first syllable.","A timeline does not show sound."],
-     ["Which verbs are regular and which are irregular.","A timeline does not show this."]]),
+     ["The spelling of each verb form in a tense.","A timeline shows time. You can’t see the spelling of a verb on it."],
+     ["The time of a situation and whether it reaches the present.","A timeline has a mark for *now*, so you can see when a situation happens and whether it reaches the present."],
+     ["The sound of a word, from its first syllable.","You can’t see the sound of a word on a timeline."],
+     ["Which verbs are regular and which are irregular.","A timeline doesn’t tell you whether a verb is regular or irregular."]]),
    Q("e5u12-q24","e5u12-l3",3,"Why can a timeline mislead for *My train leaves at six*?",2,[
-     ["Because the sentence is not about time at all.","It is about time. The problem is the form."],
-     ["Because trains and schedules have no tense in English sentences.","This is not the issue."],
-     ["Because it shows time, not form: present form, future time.","Right. A timeline for time does not explain why the form is present."],
-     ["Because timelines only work for the past tense.","Timelines work for any time."]]),
+     ["Because the sentence is not about time at all.","The sentence is about time, because it tells you when the train leaves. The problem is the form."],
+     ["Because trains and schedules have no tense in English sentences.","Sentences about trains do have a tense, so the problem is somewhere else."],
+     ["Because it shows time, not form: present form, future time.","A timeline would put the train in the future, but it can’t explain why *leaves* is a present form."],
+     ["Because timelines only work for the past tense.","You can draw a timeline for any time, not only for the past."]]),
    Q("e5u12-q25","e5u12-l3",3,"A learner answers “Yes” to “Do I live in Nara now?” after you explained *I used to live in Nara*. What is the best next step?",3,[
-     ["Repeat the same explanation again, but more slowly and clearly this time.","The explanation did not work, so repeating it is unlikely to help."],
-     ["Say that the learner is not paying attention.","This blames the learner."],
-     ["Move on to the next topic and come back later.","The wrong answer shows that the learner has not understood."],
-     ["Give a contrast, such as *…but now I live in Sendai*, and ask again.","Right. A new example and a contrast help: *I used to live in Nara, but now I live in Sendai.*"]]),
+     ["Repeat the same explanation again, but more slowly and clearly this time.","The explanation didn’t work the first time, so repeating it probably won’t help."],
+     ["Say that the learner is not paying attention.","This reply blames the learner and doesn’t explain anything."],
+     ["Move on to the next topic and come back later.","The wrong answer shows that the learner hasn’t understood yet, so don’t leave the topic now."],
+     ["Give a contrast, such as *…but now I live in Sendai*, and ask again.","The learner needs a new example with a contrast: *I used to live in Nara, but now I live in Sendai.* Then ask again."]]),
    Q("e5u12-q26","e5u12-l3",2,"Why ask two or three CCQs and not one?",1,[
-     ["Because the learner needs more practice saying yes and no in English.","The goal is to check understanding."],
-     ["Because one answer can be right by luck; a pattern is more reliable.","Right. A pattern of answers is more reliable."],
-     ["Because asking only one question is impolite.","One question is not impolite."],
-     ["Because the rule says that you must ask three.","There is no such rule. The reason is reliability."]]),
+     ["Because the learner needs more practice saying yes and no in English.","You ask CCQs to check understanding, not to practice *yes* and *no*."],
+     ["Because one answer can be right by luck; a pattern is more reliable.","A learner can get one answer right by luck. A pattern of right answers is more reliable."],
+     ["Because asking only one question is impolite.","One question is perfectly polite, so this isn’t the reason."],
+     ["Because the rule says that you must ask three.","No rule says that you must ask three. The reason has to do with how reliable the answers are."]]),
    Q("e5u12-q27","e5u12-l3",1,"What does the timeline for *I’ve lived in Nara since 2020* show?",0,[
-     ["A period that starts in 2020 and reaches now.","Right. It matches the picture."],
-     ["A single point in 2020.","That would match *I moved to Nara in 2020*."],
-     ["A period that started earlier and ended in 2020.","That would match *I lived in Nara until 2020*."],
-     ["A future plan.","The sentence is not about the future."]]),
+     ["A period that starts in 2020 and reaches now.","*Since 2020* gives the start of the period, and *I’ve lived* tells you that it reaches now."],
+     ["A single point in 2020.","A single point in 2020 would match *I moved to Nara in 2020*."],
+     ["A period that started earlier and ended in 2020.","A period that ended in 2020 would match *I lived in Nara until 2020*."],
+     ["A future plan.","*I’ve lived in Nara since 2020* isn’t about the future."]]),
    /* ---- Lesson 4: why? ---- */
    Q("e5u12-q28","e5u12-l4",1,"Which is correct?",1,[
      ["*a hour*","The *h* in *hour* is silent, so it takes *an*."],
-     ["*an hour*","Right. The h is silent, so the first sound is a vowel."],
-     ["*an university*","*University* starts with /j/, a consonant sound."],
+     ["*an hour*","The *h* in *hour* is silent, so the first sound is a vowel."],
+     ["*an university*","*University* starts with /j/, a consonant sound, so it takes *a*."],
      ["*a honest answer*","The *h* in *honest* is silent, so it takes *an*."]]),
    Q("e5u12-q29","e5u12-l4",2,"Which phrase is correct?",2,[
-     ["*an European city*","*European* starts with /j/, a consonant sound."],
-     ["*an one-time offer*","*One* starts with /w/."],
-     ["*a European city*","Right. The first sound is /j/."],
-     ["*a MBA program*","The name of the letter *M* starts with a vowel sound, so *an MBA*."]]),
+     ["*an European city*","*European* starts with /j/, a consonant sound, so it takes *a*."],
+     ["*an one-time offer*","*One* starts with /w/, a consonant sound, so it takes *a*."],
+     ["*a European city*","*European* starts with /j/, a consonant sound, so *a* is right."],
+     ["*a MBA program*","The name of the letter *M* starts with a vowel sound, so you say *an MBA*."]]),
    Q("e5u12-q30","e5u12-l4",1,"Why does *knight* begin with *k*? Which kind of answer is it?",3,[
-     ["A usage answer: learn the chunk.","It is a spelling matter with a known history."],
-     ["A variety answer: US and UK differ.","Both varieties spell it the same way."],
-     ["A reason answer: a sound rule about *k* before *n* explains it today.","No sound rule today explains it."],
-     ["A history answer: the *k* was once said, and the spelling stayed.","Right. The history explains it."]]),
+     ["A usage answer: learn the chunk.","*Knight* is a question of spelling, and we know how the spelling came about."],
+     ["A variety answer: US and UK differ.","American and British English both spell *knight* with a *k*."],
+     ["A reason answer: a sound rule about *k* before *n* explains it today.","No sound rule in today’s English explains the *k*."],
+     ["A history answer: the *k* was once said, and the spelling stayed.","People once said the *k* in *knight*. The sound disappeared, but the spelling stayed."]]),
    Q("e5u12-q31","e5u12-l4",2,"What does the word *marked* mean in *a marked use of a stative verb*?",1,[
-     ["Marked wrong by a teacher.","It is a technical word, not a grade."],
-     ["A less usual choice that carries extra meaning.","Right. In *I’m loving it* the progressive adds the idea of a new or developing feeling."],
-     ["A use that only appears in formal writing, not speech.","*I’m loving it* appears in speech."],
-     ["A use with a special spelling.","The word is about meaning, not spelling."]]),
+     ["Marked wrong by a teacher.","*Marked* is a technical word here. It has nothing to do with a teacher’s corrections."],
+     ["A less usual choice that carries extra meaning.","In *I’m loving it*, the progressive is less usual, and it adds the idea of a new or developing feeling."],
+     ["A use that only appears in formal writing, not speech.","People say *I’m loving it* in speech, so a marked use isn’t only for formal writing."],
+     ["A use with a special spelling.","*Marked* is about meaning here. The spelling of the verb doesn’t change."]]),
    Q("e5u12-q32","e5u12-l4",2,"Which statement about *have got* is accurate?",0,[
-     ["It is informal, and it is for possession and states, not actions.","Right. It is informal and for states."],
-     ["It is used only in American English, mostly in speech and in songs.","It is common in British English, and used in American English too."],
-     ["It is a mistake in all varieties, so avoid it.","It is normal English."],
-     ["It is more formal than *have*, so use it in essays.","It is more informal."]]),
+     ["It is informal, and it is for possession and states, not actions.","*Have got* is informal, and you use it for things you have and for states, not for actions."],
+     ["It is used only in American English, mostly in speech and in songs.","*Have got* is common in British English, and Americans use it too."],
+     ["It is a mistake in all varieties, so avoid it.","*Have got* is normal English, so you don’t need to avoid it."],
+     ["It is more formal than *have*, so use it in essays.","*Have got* is more informal than *have*, so it isn’t a good choice for essays."]]),
    Q("e5u12-q33","e5u12-l4",3,"A learner asks why we say *at night*. A tutor replies: “Because night is dark, and *at* is for points.” What is wrong with this answer?",1,[
-     ["Nothing. It is a good reason that learners can use.","It sounds good but it does not predict other phrases such as *in the dark*."],
-     ["It invents a reason for a usage pattern, and it predicts nothing.","Right. It is better to say that it is a fixed phrase."],
-     ["It is too short to help a learner remember.","Short is good. The problem is that it is invented."],
-     ["It uses grammar terms such as *points* that the learner does not know.","It uses few terms. The problem is the invented reason."]]),
+     ["Nothing. It is a good reason that learners can use.","The reason sounds good, but it doesn’t help you predict other phrases, such as *in the dark*."],
+     ["It invents a reason for a usage pattern, and it predicts nothing.","The tutor made up a reason. It’s better to tell the learner that *at night* is a fixed phrase."],
+     ["It is too short to help a learner remember.","Short answers are good. The problem is that the reason is invented."],
+     ["It uses grammar terms such as *points* that the learner does not know.","The answer uses few grammar terms. The problem is that the reason is invented."]]),
    Q("e5u12-q34","e5u12-l4",2,"Which resource lets you read real examples of a phrase in different kinds of text?",2,[
-     ["A thesaurus of similar words","It lists words with similar meanings."],
-     ["A spell checker in a word processor","It checks spelling."],
-     ["A collection of real English, such as COCA","Right. You can search the phrase and read the lines."],
-     ["A pronunciation guide with audio","It shows sounds, not use in text."]]),
+     ["A thesaurus of similar words","A thesaurus lists words with similar meanings. You can’t read a phrase in real texts there."],
+     ["A spell checker in a word processor","A spell checker only looks at the spelling of words."],
+     ["A collection of real English, such as COCA","You can search for the phrase in COCA and read the lines where people really used it."],
+     ["A pronunciation guide with audio","A pronunciation guide lets you hear a word, but it doesn’t show how people use it in texts."]]),
    Q("e5u12-q35","e5u12-l4",3,"A learner asks whether *an historic* is right. You are not sure. What is the best reply?",3,[
-     ["“Yes. *An historic* is the only correct form in modern English.”","You are not sure, so a firm claim is not honest. It is also not true."],
-     ["“No. *An* is never used before a word that starts with *h*.”","You are not sure, so this is also not honest. *An hour* breaks it."],
-     ["“It depends on your teacher, so ask them.”","This avoids the question."],
-     ["“I’m not sure. I think *a historic* is more common now, but let me check.”","Right. It is honest and models how to check a dictionary and real examples."]]),
+     ["“Yes. *An historic* is the only correct form in modern English.”","You aren’t sure, so it isn’t honest to sound so certain. The claim isn’t true, either."],
+     ["“No. *An* is never used before a word that starts with *h*.”","You aren’t sure, so this firm answer isn’t honest, either. *An hour* shows that the rule is wrong."],
+     ["“It depends on your teacher, so ask them.”","If you send the learner to their teacher, you avoid the question."],
+     ["“I’m not sure. I think *a historic* is more common now, but let me check.”","You say openly that you aren’t sure. The learner also sees how to check a dictionary and real examples."]]),
    Q("e5u12-q36","e5u12-l4",1,"Where do *a* and *an* come from?",2,[
-     ["From the word *and*, said quickly.","They are not related to *and*."],
-     ["From the word *the*, used for new things.","They are not related to *the*."],
-     ["From the Old English word that became *one*.","Right. The *n* stayed before vowel sounds."],
-     ["From French, after the Norman Conquest.","They come from Old English."]]),
+     ["From the word *and*, said quickly.","*A* and *an* look a little like *and*, but they aren’t related to it."],
+     ["From the word *the*, used for new things.","*A* and *an* aren’t related to *the*."],
+     ["From the Old English word that became *one*.","*A* and *an* come from the Old English word that became *one*. The *n* stayed before vowel sounds."],
+     ["From French, after the Norman Conquest.","*A* and *an* don’t come from French. They come from Old English."]]),
    /* ---- Lesson 5: putting it together ---- */
    Q("e5u12-q37","e5u12-l5",1,"Which step comes after you diagnose the cause in the explainer’s routine?",1,[
-     ["Listening to what the learner meant","Listening comes first."],
-     ["Choosing the kind of answer","Right. Choosing the kind of answer (reason, history, usage or variety) comes next."],
-     ["Following up on what you did not know","Following up is the last step."],
-     ["Checking with concept-checking questions","Checking comes after you explain."]]),
+     ["Listening to what the learner meant","You listen to the learner first, before you diagnose the cause."],
+     ["Choosing the kind of answer","Once you know the cause, you choose the kind of answer: reason, history, usage or variety."],
+     ["Following up on what you did not know","Following up is the last step of the routine."],
+     ["Checking with concept-checking questions","You check with concept-checking questions after you explain."]]),
    Q("e5u12-q38","e5u12-l5",2,"Which unit’s main idea is “time is not tense”?",2,[
-     ["Unit 2, the sounds of English","Unit 2 is about sounds."],
-     ["Unit 5, vocabulary in use","Unit 5 is about words."],
-     ["Unit 7, tense and aspect","Right. Unit 7 makes this point."],
+     ["Unit 2, the sounds of English","Unit 2 is about sounds, so it doesn’t deal with time and tense."],
+     ["Unit 5, vocabulary in use","Unit 5 is about words and how to use them."],
+     ["Unit 7, tense and aspect","Unit 7 explains that time and tense are two different things."],
      ["Unit 10, joining ideas","Unit 10 is about linking ideas."]]),
    Q("e5u12-q39","e5u12-l5",3,"Aya says: “Why do I say *a university* but my teacher says *an umbrella*? I thought both started with a vowel.” Which reply uses the routine well?",1,[
-     ["“Memorize the list of exceptions to the vowel-letter rule, and you will always be fine.”","A list does not give the pattern."],
-     ["“The first sound decides: *university* starts with /j/, *umbrella* with a vowel.”","Right. It is a rule of thumb, an example and a contrast. Add: say the word and listen."],
-     ["“It is just usage, so there is no reason to learn.”","There is a reason, so this is not honest."],
-     ["“Your teacher is wrong; both words take *a*.”","The teacher is right, and the reply is unkind."]]),
+     ["“Memorize the list of exceptions to the vowel-letter rule, and you will always be fine.”","Aya would have to memorize a list, and she still wouldn’t know the pattern."],
+     ["“The first sound decides: *university* starts with /j/, *umbrella* with a vowel.”","Aya gets a rule of thumb, examples and a contrast in one short reply. You could also tell her to say the word and listen."],
+     ["“It is just usage, so there is no reason to learn.”","There is a reason for *a university* and *an umbrella*, so this reply isn’t honest."],
+     ["“Your teacher is wrong; both words take *a*.”","Aya’s teacher is right about *an umbrella*, and the reply is unkind."]]),
    Q("e5u12-q40","e5u12-l5",2,"*Center* and *centre* are an example of which kind of why-answer?",2,[
-     ["A usage answer with no pattern","There is a clear pattern between US and UK spelling."],
-     ["A sound rule","The sound is the same."],
-     ["A variety answer: US and UK spelling sets differ","Right. Choose one set for each text."],
-     ["An answer about learners’ errors in spelling words","Both are correct in their varieties."]]),
+     ["A usage answer with no pattern","American and British spelling differ in a clear pattern here."],
+     ["A sound rule","*Center* and *centre* sound the same, so a sound rule can’t explain the difference."],
+     ["A variety answer: US and UK spelling sets differ","*Center* is the American spelling and *centre* is the British one. Choose one set for each text."],
+     ["An answer about learners’ errors in spelling words","Neither spelling is an error. Each one is correct in its own variety."]]),
    Q("e5u12-q41","e5u12-l5",3,"A new tutor asks: “I want to give my learners a list of all the English article rules.” Which advice fits the unit?",0,[
-     ["Answer questions as they come: rule, example, contrast, then check.","Right. This keeps explanations short and useful."],
-     ["Give the full list on the first day, so that nothing is ever missing.","A long list overloads the learner and hides the most useful rules."],
-     ["Do not explain articles at all, because they are only usage.","Many article choices follow patterns that can be explained."],
-     ["Explain articles only with grammar terms, which are exact.","Terms alone do not help the learner choose."]]),
+     ["Answer questions as they come: rule, example, contrast, then check.","The learners get a short explanation when they need it, and you check that they understood."],
+     ["Give the full list on the first day, so that nothing is ever missing.","A long list overloads the learners and hides the most useful rules."],
+     ["Do not explain articles at all, because they are only usage.","Many article choices follow patterns, and you can explain them."],
+     ["Explain articles only with grammar terms, which are exact.","Grammar terms alone don’t help a learner choose the right article."]]),
    Q("e5u12-q42","e5u12-l5",2,"What is a benefit of saying “I’m not sure, let me check”?",3,[
-     ["It makes the learner doubt you.","Honest checking builds trust."],
-     ["It lets you avoid the question.","You do come back with an answer."],
-     ["It means you do not need to learn more about the topic later.","You learn from the check."],
-     ["It models using evidence, and it keeps your answer true.","Right. It keeps your answer true."]]),
+     ["It makes the learner doubt you.","Learners trust you more when you’re honest and check."],
+     ["It lets you avoid the question.","You aren’t avoiding the question, because you come back with an answer."],
+     ["It means you do not need to learn more about the topic later.","You learn something yourself when you check."],
+     ["It models using evidence, and it keeps your answer true.","The learner sees how to look for evidence, and you don’t say anything that might be wrong."]]),
    Q("e5u12-q43","e5u12-l5",3,"Sione, a learner, often says: “I live in Nara since 2020.” Which reply fits the unit?",1,[
-     ["Say it is a slip, so ignore it and keep talking.","A repeated pattern is more likely than a slip."],
-     ["Guess the cause, give a rule of thumb (*I’ve lived…*), and check meaning.","Right. Many languages use a present form here, so transfer is possible. A CCQ such as *Do I still live there?* checks the meaning."],
-     ["List every English verb form, with an example sentence for each one of them.","This is too long for one question."],
-     ["Tell him it is wrong, and move on to the next point.","This gives no help."]]),
+     ["Say it is a slip, so ignore it and keep talking.","Sione says this often, so it’s more likely to be a pattern than a slip."],
+     ["Guess the cause, give a rule of thumb (*I’ve lived…*), and check meaning.","Many languages use a present form here, so transfer is possible. A CCQ such as *Do I still live there?* checks that Sione understands the meaning."],
+     ["List every English verb form, with an example sentence for each one of them.","A list of every verb form is too long an answer to one question."],
+     ["Tell him it is wrong, and move on to the next point.","Sione hears that the sentence is wrong, but he doesn’t get any help with it."]]),
    Q("e5u12-q44","e5u12-l5",2,"A learner asks why her Indian English teacher says *I am having two brothers*. Which reply fits the course?",0,[
-     ["“It is normal in Indian English; US and UK English say *I have*.”","Right. It names the variety and the difference. In US and UK standard English, *have* for possession does not take *-ing* (Lesson 4)."],
-     ["“Your teacher is wrong. *Have* can never take *-ing* in English.”","*Have* takes *-ing* for actions (*I’m having lunch*), and the pattern is normal in Indian English."],
-     ["“It is a marked use that adds a new or developing feeling.”","That describes *I’m loving it*. Here the form is the usual one in a variety."],
-     ["“It is a slip, so the teacher will fix it next time.”","It is a regular pattern of a variety, not a slip."]]),
+     ["“It is normal in Indian English; US and UK English say *I have*.”","This reply names the variety and explains the difference. In standard US and UK English, *have* for possession does not take *-ing* (Lesson 4)."],
+     ["“Your teacher is wrong. *Have* can never take *-ing* in English.”","*Have* does take *-ing* for actions, as in *I’m having lunch*. The teacher’s sentence is also normal in Indian English."],
+     ["“It is a marked use that adds a new or developing feeling.”","A new or developing feeling fits *I’m loving it*. *I am having two brothers* is the usual form in a variety of English."],
+     ["“It is a slip, so the teacher will fix it next time.”","The teacher uses a regular pattern of a variety, so this isn’t a slip."]]),
    Q("e5u12-q45","e5u12-l5",1,"Which attitude to learners’ errors fits this unit?",2,[
-     ["Errors show carelessness, so the learner should slow down.","Many errors show a rule that the learner has found."],
-     ["Errors should be corrected at once, all of them together.","This overloads the learner."],
-     ["Errors are evidence of learning, and the cause decides the help.","Right. The cause tells you what help to give."],
-     ["Errors do not matter as long as people understand you.","Some errors affect meaning, so they matter."]])
+     ["Errors show carelessness, so the learner should slow down.","Many errors have nothing to do with carelessness. They show a rule that the learner has found."],
+     ["Errors should be corrected at once, all of them together.","If you correct every error at once, you overload the learner."],
+     ["Errors are evidence of learning, and the cause decides the help.","Errors show you what a learner is working out. When you know the cause, you know what help to give."],
+     ["Errors do not matter as long as people understand you.","Some errors change the meaning, so they do matter."]])
   ],
   codex:[
    {id:"error-analysis-interlanguage", title:"Learner errors, error analysis and interlanguage", aka:["error analysis","mistakes and errors","L1 transfer"], tags:["learning","explaining"],

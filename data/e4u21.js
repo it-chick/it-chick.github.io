@@ -88,39 +88,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l1-x9", after:0, type:"mcq", q:"Which of these is a **limit** that international law puts on a state’s control of its border?", options:[
-      {t:"It must let its own citizens come home.", ok:true, why:"Right. Everyone has the right to return to their own country, so a state can’t keep its own citizens out."},
-      {t:"It must admit anyone who has a job offer there.", why:"No. Deciding who may enter to work is part of the state’s power to admit. A job offer doesn’t create a right to enter."},
-      {t:"It must give a visa to every tourist who applies.", why:"No. States may refuse visas and set conditions for visitors."},
+      {t:"It must let its own citizens come home.", ok:true, why:"Everyone has the right to return to their own country, so a state can’t keep its own citizens out."},
+      {t:"It must admit anyone who has a job offer there.", why:"Each state decides who may enter to work, as part of its power to admit people. A job offer doesn’t create a right to enter."},
+      {t:"It must give a visa to every tourist who applies.", why:"States may refuse visas, and they may set conditions for visitors."},
       {t:"It must remove all fences on its borders.", why:"International law doesn’t forbid fences. It limits what states may do to people, such as returning refugees to persecution."}
     ]},
     {id:"e4u21-l1-x1", after:1, type:"mcq", q:"Dmitri says: “Human rights law says everyone may live in any country they like.” Which reply is accurate?", options:[
-      {t:"There is a right to leave and to return home, but no general right to enter.", ok:true, why:"Right. There is no general right to enter another country; the main exception is protection from being returned to persecution. UDHR Article 13 and ICCPR Article 12 cover leaving and returning; entry is mostly up to the receiving state, limited by rules such as the ban on returning refugees to danger."},
-      {t:"He is right: the Universal Declaration gives everyone a right to enter any country.", why:"The Declaration gives a right to *leave* any country and to *return* to one’s own, not to enter others."},
-      {t:"Human rights law says nothing at all about movement between countries.", why:"It does. Article 13 (leaving and returning) and Article 14 (seeking asylum) of the Universal Declaration are about exactly that."},
-      {t:"Only citizens of rich countries have a right to leave their country.", why:"The right to leave applies to everyone, whatever their nationality."}
+      {t:"There is a right to leave and to return home, but no general right to enter.", ok:true, why:"There is no general right to enter another country. UDHR Article 13 and ICCPR Article 12 cover leaving a country and returning to your own. Entry is mostly up to the receiving state. The main exception is that refugees may not be sent back to persecution."},
+      {t:"He is right: the Universal Declaration gives everyone a right to enter any country.", why:"The Declaration gives everyone a right to *leave* any country and to *return* to their own. It doesn’t give a right to enter other countries."},
+      {t:"Human rights law says nothing at all about movement between countries.", why:"The Universal Declaration does deal with movement between countries. Article 13 is about leaving and returning, and Article 14 is about seeking asylum."},
+      {t:"Only citizens of rich countries have a right to leave their country.", why:"Everyone has the right to leave their country, whatever their nationality."}
     ]},
     {id:"e4u21-l1-x8", after:2, type:"explain", q:"Kofi wants to leave his country to work abroad. Explain the ‘right to leave, but no right to enter’ puzzle in international law using his case, and the main exception to it.", size:"4–5 sentences", model:"Article 13 of the Universal Declaration says everyone has the right to leave any country, including their own, and to return to their own country. So Kofi’s state may not stop him leaving without good legal reason, and it must let him come back. But no treaty gives a general right to enter someone else’s country. Deciding who may enter and stay is part of a state’s sovereignty, so whether another country admits Kofi is mostly up to it. The key exception concerns people fleeing persecution: there is a right to seek asylum, and states may not send refugees back to persecution.", points:["States the right to leave and to return", "Applies it to Kofi’s own state", "Explains there is no general right to enter, linked to sovereignty", "Names the asylum exception: no return to persecution"]},
     {id:"e4u21-l1-x11", after:2, type:"sort", q:"Which side of the debate is each argument from, as its supporters make it?", buckets:["For state control of entry","For more open borders"], items:[
-      {t:"Screening at the border helps find people who pose a real danger.", b:0, why:"A security argument for control: checks let a state stop specific threats."},
-      {t:"Where you are born is luck, so it shouldn’t decide your life chances so much.", b:1, why:"This is the core of Joseph Carens’s case for open borders: birthplace works like an inherited privilege."},
-      {t:"Voters should be able to decide who joins their community.", b:0, why:"A democratic argument for control, close to Michael Walzer’s view that communities may decide their membership."},
-      {t:"Some economists estimate that freer movement would raise world income.", b:1, why:"An economic argument for openness: workers could move to where their work is most valued."},
-      {t:"Planning schools and housing needs predictable numbers.", b:0, why:"A planning argument for control: public services need to know how many people to expect."},
-      {t:"Strict controls push people toward dangerous, irregular routes.", b:1, why:"An argument made by critics of strict control: closing safe routes doesn’t stop people moving, it moves them to riskier ones."}
+      {t:"Screening at the border helps find people who pose a real danger.", b:0, why:"People who support control use this security argument. They say that checks let a state stop specific threats."},
+      {t:"Where you are born is luck, so it shouldn’t decide your life chances so much.", b:1, why:"This is the main idea in Joseph Carens’s case for open borders. He says that your birthplace works like an inherited privilege."},
+      {t:"Voters should be able to decide who joins their community.", b:0, why:"This is a democratic argument for control. It’s close to Michael Walzer’s view that communities may decide who their members are."},
+      {t:"Some economists estimate that freer movement would raise world income.", b:1, why:"Supporters of openness make this economic argument: workers could move to the places where their work is most valued."},
+      {t:"Planning schools and housing needs predictable numbers.", b:0, why:"This is a planning argument for control, because public services need to know how many people to expect."},
+      {t:"Strict controls push people toward dangerous, irregular routes.", b:1, why:"Critics of strict control make this argument. They say that people still move when safe routes are closed, but they take riskier ones."}
     ]},
     {id:"e4u21-l1-x2", after:3, type:"sort", q:"Where does each check happen: before travel, at the line, or inside the country?", buckets:["Before travel","At the line","Inside the country"], items:[
-      {t:"An airline agent refuses to board a passenger whose visa has expired.", b:0, why:"Carrier checks happen at departure, often far away. Airlines can be fined for carrying passengers without valid papers."},
-      {t:"An officer at an airport arrival hall stamps a passport and admits the traveler.", b:1, why:"The entry decision at a port of entry is control at the line."},
-      {t:"A landlord asks a new tenant to show a residence permit before signing a lease.", b:2, why:"Some countries require landlords to check status: control inside the country."},
-      {t:"A student applies online for a visa from her home country.", b:0, why:"Visa applications are made before travel, at a consulate or online."},
-      {t:"Fingerprints are taken at a land crossing.", b:1, why:"Biometric checks at the crossing point are part of control at the line."},
-      {t:"A worker renews a work permit at an immigration office after two years.", b:2, why:"Permits and their renewal are how control continues inside the country."}
+      {t:"An airline agent refuses to board a passenger whose visa has expired.", b:0, why:"Airlines check documents at departure, which is often far away from the destination. They can be fined for carrying passengers without valid papers."},
+      {t:"An officer at an airport arrival hall stamps a passport and admits the traveler.", b:1, why:"The officer decides about entry at the port of entry, so this check happens at the line."},
+      {t:"A landlord asks a new tenant to show a residence permit before signing a lease.", b:2, why:"The tenant is already living in the country. Some countries require landlords to check a tenant’s immigration status."},
+      {t:"A student applies online for a visa from her home country.", b:0, why:"People apply for a visa before they travel, either at a consulate or online."},
+      {t:"Fingerprints are taken at a land crossing.", b:1, why:"The fingerprints are taken at the crossing point itself, so this check happens at the line."},
+      {t:"A worker renews a work permit at an immigration office after two years.", b:2, why:"The worker has already been in the country for two years. Permits and renewals let the state keep control after people have entered."}
     ]},
     {id:"e4u21-l1-x10", after:4, type:"mcq", q:"An airline in Manila refuses to board a passenger whose visa for Country X has expired. Why does the airline check this at all?", options:[
-      {t:"Country X fines airlines that carry people without the right papers.", ok:true, why:"Right. These carrier sanctions make airlines check documents, so the check-in desk works as part of Country X’s border."},
-      {t:"Airlines decide who may enter Country X.", why:"Airlines decide only whom they carry. Country X’s officers still decide who may enter."},
-      {t:"The UN requires every airline to check visas.", why:"The rules come from the destination state, not from the UN."},
-      {t:"The passenger has asked for asylum.", why:"Nothing in the case is about asylum. This is a routine document check before boarding."}
+      {t:"Country X fines airlines that carry people without the right papers.", ok:true, why:"Country X can fine the airline, so the airline checks documents before boarding. These fines are called carrier sanctions, and they make the check-in desk work as part of Country X’s border."},
+      {t:"Airlines decide who may enter Country X.", why:"An airline decides only whom it carries. Country X’s officers still decide who may enter."},
+      {t:"The UN requires every airline to check visas.", why:"These rules come from the destination state. The UN doesn’t set them."},
+      {t:"The passenger has asked for asylum.", why:"The passenger hasn’t asked for asylum in this case. The airline is doing a routine document check before boarding."}
     ]}
    ],
    apply:{
@@ -212,35 +212,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l1-x3", after:0, type:"order", q:"Put these moments in the history of the passport in time order, earliest first.", items:[
-      {t:"Passports are rarely checked at many European borders", why:"The decades before 1914, though some states kept strict controls."},
-      {t:"Countries make passports compulsory as a wartime measure", why:"During the First World War (1914–1918)."},
-      {t:"A League of Nations conference in Paris agrees a standard passport booklet", why:"1920: 32 pages, 15.5 by 10.5 centimeters."},
-      {t:"The Nansen passport is created for refugees without valid passports", why:"1922, under Fridtjof Nansen, the League’s High Commissioner for Refugees."},
-      {t:"ICAO standards for machine-readable passports spread worldwide", why:"From the 1980s onwards; chips came later."}
+      {t:"Passports are rarely checked at many European borders", why:"Passports were rarely checked in the decades before 1914, though some states kept strict controls."},
+      {t:"Countries make passports compulsory as a wartime measure", why:"Countries did this during the First World War (1914–1918)."},
+      {t:"A League of Nations conference in Paris agrees a standard passport booklet", why:"The conference took place in 1920. The standard booklet had 32 pages and measured 15.5 by 10.5 centimeters."},
+      {t:"The Nansen passport is created for refugees without valid passports", why:"The Nansen passport dates from 1922. It’s named after Fridtjof Nansen, the League’s High Commissioner for Refugees."},
+      {t:"ICAO standards for machine-readable passports spread worldwide", why:"These standards spread from the 1980s onwards, and chips came later."}
     ]},
     {id:"e4u21-l1-x4", after:1, type:"match", q:"Match each document or permission to what it does.", pairs:[
-      ["Passport","Proves the holder’s identity and nationality, issued by their own state","A passport comes from your state of nationality."],
-      ["Visa","Lets a person travel and ask to be admitted for a set purpose and time","Issued by the destination, usually before travel; the border still decides."],
-      ["Online travel permission","A quick online check for travelers who don’t need a visa","Examples include ESTA (US), eTA (Canada) and ETA (UK)."],
-      ["Residence permit","Sets out how long a person may stay and what they may do once inside","Long stays usually need a permit after arrival."],
-      ["Nansen passport","An identity paper for refugees without valid passports, from 1922","An early tool for protecting refugees."]
+      ["Passport","Proves the holder’s identity and nationality, issued by their own state","The state where you’re a national issues your passport, so it shows both who you are and which nationality you have."],
+      ["Visa","Lets a person travel and ask to be admitted for a set purpose and time","The destination country issues a visa, usually before travel. The officer at the border still decides whether you may enter."],
+      ["Online travel permission","A quick online check for travelers who don’t need a visa","Travelers who don’t need a visa may still need this quick check. Examples are ESTA (US), eTA (Canada) and ETA (UK)."],
+      ["Residence permit","Sets out how long a person may stay and what they may do once inside","People who stay for a long time usually need a residence permit after they arrive."],
+      ["Nansen passport","An identity paper for refugees without valid passports, from 1922","The Nansen passport was an early way to protect refugees who had no valid passport."]
     ]},
     {id:"e4u21-l6-x1", after:1, type:"mcq", q:"Mei arrives with a student visa for a two-year course. What does she usually need soon after she arrives?", options:[
-      {t:"A residence permit that sets how long she may stay and what she may do", ok:true, why:"Right. For longer stays the visa is often only the first step. A residence permit or card sets the length of stay and the conditions, such as study."},
-      {t:"Nothing more: the visa covers everything for as long as she likes", why:"Visas have conditions and time limits. Long stays usually need a residence permit too."},
-      {t:"Citizenship of the new country", why:"Citizenship is a different status. Students don’t need it to study."},
-      {t:"Online travel permission", why:"That is a quick check before travel for visa-free visitors on short trips. Mei already has a visa and is staying for two years."}
+      {t:"A residence permit that sets how long she may stay and what she may do", ok:true, why:"For a longer stay, the visa is often only the first step. A residence permit or card then sets how long Mei may stay and on what conditions, such as studying."},
+      {t:"Nothing more: the visa covers everything for as long as she likes", why:"A visa has conditions and a time limit. For a long stay, people usually need a residence permit too."},
+      {t:"Citizenship of the new country", why:"Citizenship is a different status, and Mei doesn’t need it to study."},
+      {t:"Online travel permission", why:"Online travel permission is a quick check for visa-free visitors before a short trip. Mei already has a visa, and she’s staying for two years."}
     ]},
     {id:"e4u21-l6-x2", after:3, type:"number", q:"Suppose that in an index of 198 destinations, Passport C can enter 112 without a visa first. What percentage of the destinations is that? Round to one decimal place.", answer:56.6, tol:0.1, unit:"%", why:"112 ÷ 198 = 0.5656…, and 0.5656 × 100 = 56.56…, so about **56.6%**.", wrongs:[
-      {v:176.8, tol:0.2, why:"That divides the wrong way round (198 ÷ 112 × 100). Put the part on top: 112 ÷ 198."},
+      {v:176.8, tol:0.2, why:"You divided the wrong way round (198 ÷ 112 × 100). Put the part first: 112 ÷ 198."},
       {v:0.57, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
-      {v:86, tol:0.1, why:"That is 198 − 112, the number of destinations that need a visa. The question asks for a share of the whole."}
+      {v:86, tol:0.1, why:"You subtracted: 198 − 112 is the number of destinations where a visa is needed first. The question asks for a share of the whole."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e4u21-l1-x5", after:4, type:"mcq", q:"Hana reads: “Country X has the most powerful passport in the world.” What is the most useful first question to ask?", options:[
-      {t:"Which index made the ranking, and when?", ok:true, why:"Right. Check the edition and what the index counts as visa-free. Indexes are made by private firms with different methods, and rankings change several times a year."},
-      {t:"Is the passport printed on stronger paper?", why:"“Power” here means how many places holders can enter without getting a visa first. It does not mean the physical document."},
-      {t:"Did the United Nations approve the ranking?", why:"No UN body publishes these rankings; private companies do."},
-      {t:"How many pages does the passport have?", why:"Page count has nothing to do with visa-free access."}
+      {t:"Which index made the ranking, and when?", ok:true, why:"Private firms make these indexes with different methods, and the rankings change several times a year. So Hana should check the edition and what the index counts as visa-free."},
+      {t:"Is the passport printed on stronger paper?", why:"In these rankings, a “powerful” passport lets its holder enter many places without getting a visa first. The paper it’s printed on doesn’t matter."},
+      {t:"Did the United Nations approve the ranking?", why:"Private companies publish these rankings. No UN body does."},
+      {t:"How many pages does the passport have?", why:"The number of pages doesn’t change how many places you can enter without a visa."}
     ]}
    ],
    apply:{
@@ -346,28 +346,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l2-x9", after:1, type:"mcq", q:"Imagine that Country Q gives citizenship to a child born there only if a parent has lived there legally for at least five years. Which approach is this?", options:[
-      {t:"Conditional jus soli", ok:true, why:"Right. Birth in the country counts, but only when a condition about the parents is met."},
-      {t:"Unconditional jus soli", why:"Unconditional jus soli gives citizenship to almost every child born there, whatever the parents’ status."},
-      {t:"Pure jus sanguinis", why:"Under pure jus sanguinis, birth in the country doesn’t count at all; only the parents’ citizenship does."},
-      {t:"Naturalization", why:"Naturalization is gaining citizenship later in life by applying. This rule works at birth."}
+      {t:"Conditional jus soli", ok:true, why:"Being born in Country Q counts, but only if a parent also meets a condition. That’s why this is called conditional jus soli."},
+      {t:"Unconditional jus soli", why:"Unconditional jus soli gives citizenship to almost every child born in the country, whatever the parents’ status. Country Q asks for more than that."},
+      {t:"Pure jus sanguinis", why:"Under pure jus sanguinis, only the parents’ citizenship counts, and the place of birth doesn’t matter. In Country Q, it does matter."},
+      {t:"Naturalization", why:"Naturalization means applying for citizenship later in life. Country Q’s rule applies when a child is born."}
     ]},
     {id:"e4u21-l2-x11", after:3, type:"match", q:"Match each change to what it did.", pairs:[
-      ["United States, 1868","The Fourteenth Amendment made citizenship by birth part of the Constitution","It is the basis that the Supreme Court applied again in 2026."],
-      ["United Kingdom, 1983","Birth there now counts only if a parent is British or settled there","The UK ended automatic citizenship by birth there."],
-      ["Germany, 2000","Children born there to long-settled foreign parents could become German","Germany added a form of jus soli; a 2024 reform shortened the residence needed."],
-      ["Ireland, 2005","Ended automatic citizenship for children whose parents lacked enough residence","After a referendum in 2004."]
+      ["United States, 1868","The Fourteenth Amendment made citizenship by birth part of the Constitution","The Fourteenth Amendment dates from 1868, and the Supreme Court applied it again in 2026."],
+      ["United Kingdom, 1983","Birth there now counts only if a parent is British or settled there","Since this change, being born in the UK is no longer enough to become a citizen automatically."],
+      ["Germany, 2000","Children born there to long-settled foreign parents could become German","With this change, Germany added a form of jus soli. A 2024 reform shortened the time that parents must have lived there."],
+      ["Ireland, 2005","Ended automatic citizenship for children whose parents lacked enough residence","Irish voters had approved this change in a referendum in 2004."]
     ]},
     {id:"e4u21-l2-x10", after:3, type:"mcq", q:"What did the US Supreme Court decide on June 30, 2026, in *Trump v. Barbara*?", options:[
-      {t:"Children born in the US to parents there unlawfully or temporarily are citizens at birth.", ok:true, why:"Right. So the 2025 order can’t be applied. The Court, by 6 votes to 3, read the Fourteenth Amendment as covering these children."},
-      {t:"It upheld the 2025 order, ending citizenship by birth for all those children from then on.", why:"The Court decided the opposite: the order can’t be applied."},
-      {t:"It declined to decide the question.", why:"The Court did decide it, on June 30, 2026."},
-      {t:"It removed the Fourteenth Amendment from the Constitution.", why:"Courts can’t remove parts of the Constitution. The Court applied the amendment."}
+      {t:"Children born in the US to parents there unlawfully or temporarily are citizens at birth.", ok:true, why:"By 6 votes to 3, the Court read the Fourteenth Amendment as covering these children. As a result, the 2025 order can’t be applied."},
+      {t:"It upheld the 2025 order, ending citizenship by birth for all those children from then on.", why:"The Court decided the opposite, so the 2025 order can’t be applied."},
+      {t:"It declined to decide the question.", why:"The Court did decide the question, on June 30, 2026."},
+      {t:"It removed the Fourteenth Amendment from the Constitution.", why:"A court can’t remove part of the Constitution. In this case, the Court applied the amendment."}
     ]},
     {id:"e4u21-l2-x2", after:4, type:"mcq", q:"In an imaginary case, a child is born in Country A, which grants citizenship only by descent. The parents are citizens of Country B, which grants citizenship only to children born on its own territory. What is the risk?", options:[
-      {t:"The child may be left stateless.", ok:true, why:"Right. Neither country’s rule covers the child: A has no jus soli and B has no jus sanguinis, so neither law reaches the child. Many countries have safeguards (the 1961 Statelessness Convention asks for them), but gaps like this are a real cause of statelessness."},
-      {t:"The child automatically gets both citizenships.", why:"That would happen if both rules applied. Here neither does."},
-      {t:"The child gets Country A’s citizenship because they were born there.", why:"Country A grants citizenship only by descent, and the parents are not A’s citizens."},
-      {t:"The child gets Country B’s citizenship through the parents.", why:"Country B grants citizenship only by birth on its territory, and the child was born in A."}
+      {t:"The child may be left stateless.", ok:true, why:"Country A has no jus soli and Country B has no jus sanguinis, so neither law covers the child. Many countries have safeguards, and the 1961 Statelessness Convention asks for them. Still, gaps like this are a real cause of statelessness."},
+      {t:"The child automatically gets both citizenships.", why:"The child would get both citizenships if both rules applied, but in this case neither one does."},
+      {t:"The child gets Country A’s citizenship because they were born there.", why:"Country A grants citizenship only by descent, and the parents aren’t citizens of A."},
+      {t:"The child gets Country B’s citizenship through the parents.", why:"Country B grants citizenship only to children born on its territory, and this child was born in A."}
     ]},
     {id:"e4u21-l2-x8", after:4, type:"explain", q:"Explain how jus soli and jus sanguinis can combine to give one child two citizenships and leave another child with none.", size:"4–5 sentences", model:"Jus soli, the ‘right of the soil’, gives citizenship to children born on a state’s territory. Jus sanguinis, the ‘right of blood’, passes citizenship from parent to child wherever the child is born. Most countries mix the two. Where the rules overlap, a child may hold two citizenships. For example, a child is born in a jus soli country to parents whose country passes citizenship by descent. Where both are missing, a child can be left with none. For example, a child is born in a country that gives nationality only by descent, to parents whose own country gives it only by birth there. That child may be stateless.", points:["Defines jus soli", "Defines jus sanguinis", "Gives a case where the rules overlap to create dual citizenship", "Gives a case where a gap between the rules leaves a child stateless"]}
    ],
@@ -462,47 +462,47 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u21-l2-x3", after:1, type:"number", q:"An imaginary country requires 1,825 days of lawful residence for naturalization, but days spent on a student permit count as half. Priya spent 730 days on a student permit, then 1,095 days on a work permit. How many **more** days of lawful residence does she need?", answer:365, tol:0, unit:"days", why:"Student days count half: 730 ÷ 2 = 365. Work days count in full: 1,095. Total counted = 365 + 1,095 = 1,460. Needed: 1,825 − 1,460 = **365 more days**.", wrongs:[
-      {v:0, why:"That counts the student days in full (730 + 1,095 = 1,825). The rule says student days count as half."},
-      {v:730, why:"That ignores the student days altogether (1,825 − 1,095). They count, but only at half value."},
-      {v:1460, why:"That is the number of days that count so far, not the number still needed."}
+    {id:"e4u21-l2-x3", after:1, type:"number", q:"An imaginary country requires 1,825 days of lawful residence for naturalization, but days spent on a student permit count as half. Priya spent 730 days on a student permit, then 1,095 days on a work permit. How many **more** days of lawful residence does she need?", answer:365, tol:0, unit:"days", why:"Student days count as half: 730 ÷ 2 = 365. All 1,095 work days count, so Priya has 365 + 1,095 = 1,460 days so far. She still needs 1,825 − 1,460 = **365 more days**.", wrongs:[
+      {v:0, why:"You counted the student days in full (730 + 1,095 = 1,825). The rule says that they count as half."},
+      {v:730, why:"You left out the student days completely (1,825 − 1,095). They do count, but only as half."},
+      {v:1460, why:"1,460 is the number of days that Priya has so far. The question asks how many more she needs."}
     ], hint2:"First halve the student days, then add the work days, then subtract from 1,825."},
     {id:"e4u21-l2-x1", after:1, type:"sort", q:"Which rule gives each child (or adult) citizenship in these cases?", buckets:["Jus soli","Jus sanguinis","Naturalization"], items:[
-      {t:"Lucía is born to visiting parents in a country that makes every child born there a citizen.", b:0, why:"Birth on the territory alone is the test: right of the soil."},
-      {t:"Kenji is born abroad. His mother’s country passes citizenship to her children wherever they are born.", b:1, why:"Citizenship comes from a parent, whatever the birthplace: right of blood."},
-      {t:"Aigerim becomes a citizen after eight years of lawful residence and a language test.", b:2, why:"Gaining citizenship as an adult through an application is naturalization."},
-      {t:"Tomás is born abroad and registered as a citizen through his father.", b:1, why:"Descent from a citizen parent: jus sanguinis (some countries limit how many generations this can pass)."},
-      {t:"Ana is a citizen from birth because she was born there. Her parents are not citizens.", b:0, why:"Birthplace is the deciding fact: jus soli."},
-      {t:"Fatima, a refugee, applies for citizenship by a shorter route after some years there.", b:2, why:"An application route for adults, even an easier one, is naturalization."}
+      {t:"Lucía is born to visiting parents in a country that makes every child born there a citizen.", b:0, why:"In this country, being born there is enough. *Jus soli* means “right of the soil.”"},
+      {t:"Kenji is born abroad. His mother’s country passes citizenship to her children wherever they are born.", b:1, why:"Kenji gets his citizenship from his mother, wherever he is born. *Jus sanguinis* means “right of blood.”"},
+      {t:"Aigerim becomes a citizen after eight years of lawful residence and a language test.", b:2, why:"Aigerim applies as an adult, after years of living there. Gaining citizenship like this is called naturalization."},
+      {t:"Tomás is born abroad and registered as a citizen through his father.", b:1, why:"Tomás gets citizenship because his father is a citizen, so the rule is jus sanguinis. Some countries limit how many generations can pass citizenship on in this way."},
+      {t:"Ana is a citizen from birth because she was born there. Her parents are not citizens.", b:0, why:"Ana’s parents aren’t citizens, so her place of birth decides. That makes it jus soli."},
+      {t:"Fatima, a refugee, applies for citizenship by a shorter route after some years there.", b:2, why:"Fatima applies for citizenship as an adult, so this is naturalization. It still counts as naturalization when the route is shorter or easier."}
     ]},
     {id:"e4u21-l2-x5", after:3, type:"mcq", q:"Which statement about dual citizenship is accurate?", options:[
-      {t:"Most countries accept it in some cases, but some, like China, don’t.", ok:true, why:"Right. The long-term trend has been toward acceptance, with important exceptions."},
-      {t:"It is banned by international law.", why:"No treaty bans it. Each state decides whether to accept it."},
+      {t:"Most countries accept it in some cases, but some, like China, don’t.", ok:true, why:"Over the long term, more and more countries have come to accept dual citizenship, but there are important exceptions."},
+      {t:"It is banned by international law.", why:"No treaty bans dual citizenship. Each state decides whether to accept it."},
       {t:"Every country has always allowed it.", why:"For much of the 20th century, many states took citizenship away from people who naturalized in another country."},
-      {t:"India’s Overseas Citizenship is full dual citizenship with the right to vote.", why:"It gives long-term visa rights, not citizenship or the vote. India does not allow dual citizenship."}
+      {t:"India’s Overseas Citizenship is full dual citizenship with the right to vote.", why:"Overseas Citizenship gives long-term visa rights, but it doesn’t give citizenship or the vote. India doesn’t allow dual citizenship."}
     ]},
     {id:"e4u21-l2-x4", after:4, type:"match", q:"Match each term to the situation that shows it.", pairs:[
-      ["Dual citizenship","Javier holds the passports of two countries and may live in both without conditions","Citizenship of two states at once."],
-      ["Denizenship","Mei has lived in her country for 20 years with permanent residence but cannot vote in national elections","A long-term resident with many rights but not full citizenship (Hammar’s term)."],
-      ["Statelessness","Ravi is not considered a national by any state under its law","The definition of a stateless person used in UN law."],
-      ["Naturalization","Thandiwe passes a language test and becomes a citizen of her new country","Gaining citizenship after birth through an application."]
+      ["Dual citizenship","Javier holds the passports of two countries and may live in both without conditions","Javier is a citizen of two states at the same time."],
+      ["Denizenship","Mei has lived in her country for 20 years with permanent residence but cannot vote in national elections","Mei has lived there for a long time and has many rights, but she isn’t a full citizen. Hammar uses the word “denizen” for people in her position."],
+      ["Statelessness","Ravi is not considered a national by any state under its law","UN law uses this definition: a stateless person isn’t considered a national by any state under its law."],
+      ["Naturalization","Thandiwe passes a language test and becomes a citizen of her new country","Thandiwe wasn’t born a citizen. She gained citizenship later through an application."]
     ]},
     {id:"e4u21-l2-x6", after:4, type:"spot", q:"Sione wrote these notes on Lessons 3 and 4. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Jus soli means citizenship by birthplace.", flag:false, why:"Accurate: “right of the soil”."},
+      {t:"Jus soli means citizenship by birthplace.", flag:false, why:"*Jus soli* means “right of the soil,” so citizenship depends on where you’re born."},
       " ",
-      {t:"Most countries in the Americas use it with few conditions.", flag:false, why:"Accurate, with narrow exceptions such as diplomats’ children."},
+      {t:"Most countries in the Americas use it with few conditions.", flag:false, why:"Most countries in the Americas do this. There are narrow exceptions, such as diplomats’ children."},
       " ",
-      {t:"The United Kingdom still gives citizenship to every child born there.", flag:true, why:"Inaccurate. Since 1983 a child born in the UK is British only if a parent is British or settled there."},
+      {t:"The United Kingdom still gives citizenship to every child born there.", flag:true, why:"Since 1983, a child born in the UK is British only if a parent is British or settled there."},
       " ",
-      {t:"Each state decides who its nationals are, within limits of international law.", flag:false, why:"Accurate. This is a principle of the 1930 Hague Convention, limited by rules such as the right to a nationality."},
+      {t:"Each state decides who its nationals are, within limits of international law.", flag:false, why:"This principle is in the 1930 Hague Convention. Rules such as the right to a nationality set limits to it."},
       " ",
-      {t:"Permanent residents always have the same rights as citizens.", flag:true, why:"Inaccurate. Residents usually can’t vote in national elections and can, in some cases, be removed."}
+      {t:"Permanent residents always have the same rights as citizens.", flag:true, why:"Permanent residents usually can’t vote in national elections, and in some cases they can be removed from the country."}
     ]},
     {id:"e4u21-l2-x7", after:4, type:"mcq", q:"Nour has lived and paid taxes in a country for 25 years as a permanent resident but cannot vote there. A friend says this is unfair; another says voting should come with citizenship. What concept frames this debate?", options:[
-      {t:"Denizenship: the in-between status of long-term residents", ok:true, why:"Right. The debate is about what rights this status should carry. Hammar’s idea names exactly this gap. Both positions are argued by political theorists; the concept helps you describe the debate without settling it."},
-      {t:"Jus sanguinis", why:"That is how citizenship passes from parents, not the status of long-term residents."},
-      {t:"Dual citizenship, the status of people who hold two passports", why:"That is holding two citizenships at once. Nour holds none in this country; the debate is about her rights as a resident."},
-      {t:"Naturalization", why:"That is the route to becoming a citizen. The debate is about the rights of residents who haven’t become citizens."}
+      {t:"Denizenship: the in-between status of long-term residents", ok:true, why:"Nour’s friends disagree about which rights long-term residents should have. Hammar’s idea gives this in-between status a name. Political theorists argue for both positions, and the concept helps you describe the debate without settling it."},
+      {t:"Jus sanguinis", why:"*Jus sanguinis* means that citizenship passes from parents to children. Nour’s case is about the status of long-term residents."},
+      {t:"Dual citizenship, the status of people who hold two passports", why:"Dual citizenship means being a citizen of two states at once. Nour isn’t a citizen of this country at all, and the debate is about her rights as a resident."},
+      {t:"Naturalization", why:"Naturalization is the way to become a citizen. This debate is about the rights of residents who haven’t become citizens."}
     ]}
    ],
    apply:{
@@ -601,53 +601,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l3-x10", after:0, type:"mcq", q:"Türkiye is party to the 1951 Convention but keeps its old limit to events in Europe. A refugee from outside Europe arrives there. What follows?", options:[
-      {t:"She is usually protected under Türkiye’s national law, not under the Convention.", ok:true, why:"Right. Because of the geographic limit, most non-European refugees in Türkiye receive protection under its national law, such as temporary protection."},
+      {t:"She is usually protected under Türkiye’s national law, not under the Convention.", ok:true, why:"Türkiye’s geographic limit means that the Convention doesn’t cover most refugees from outside Europe. They receive protection under national law, such as temporary protection."},
       {t:"She has no protection of any kind.", why:"Türkiye protects most non-European refugees under its national law."},
-      {t:"The limit was removed for every state in 1951.", why:"The 1967 Protocol removed the limits, but a state that already used the Europe-only option could keep it, as Türkiye did."},
-      {t:"She must go back to the country she fled.", why:"Nothing in the case says this, and returning a refugee to persecution is forbidden."}
+      {t:"The limit was removed for every state in 1951.", why:"The 1967 Protocol removed the limits, but a state that already used the Europe-only option could keep it. Türkiye did."},
+      {t:"She must go back to the country she fled.", why:"The case doesn’t say this, and it’s forbidden to return a refugee to persecution."}
     ]},
     {id:"e4u21-l3-x9", after:1, type:"mcq", q:"Tomás meets all five tests of the refugee definition, but no state has examined his claim yet. Is he a refugee?", options:[
-      {t:"Yes: status is declaratory, so recognition will confirm what is already true.", ok:true, why:"Right. A person is a refugee as soon as they meet the definition. Recognition declares that fact; it doesn’t create it."},
-      {t:"No: only recognition by a government makes someone a refugee.", why:"That is the common mistake the lesson warns about. Recognition confirms status; it doesn’t create it."},
-      {t:"Only after UNHCR gives him a card.", why:"A card is a document that records status. It is not what makes someone a refugee."},
-      {t:"Only if he entered with a visa.", why:"A visa is not one of the five tests. Many refugees can’t get one before they flee."}
+      {t:"Yes: status is declaratory, so recognition will confirm what is already true.", ok:true, why:"A person is a refugee as soon as they meet the definition. When a state recognizes Tomás, it only declares something that’s already true."},
+      {t:"No: only recognition by a government makes someone a refugee.", why:"The lesson warns about this common mistake. A government confirms refugee status, but it doesn’t create it."},
+      {t:"Only after UNHCR gives him a card.", why:"A card is a document that records someone’s status. It doesn’t make the person a refugee."},
+      {t:"Only if he entered with a visa.", why:"None of the five tests asks for a visa. Many refugees can’t get one before they flee."}
     ]},
     {id:"e4u21-l3-x3", after:1, type:"spot", q:"Tap each part of this paraphrase that is **not** part of the 1951 refugee definition.", ask:"not part of the definition", parts:[
       "A refugee is a person who ",
-      {t:"is outside their country of nationality,", flag:false, why:"This is test 1 of the definition."},
+      {t:"is outside their country of nationality,", flag:false, why:"This is the first test in the definition."},
       " ",
-      {t:"has a well-founded fear of being persecuted", flag:false, why:"Tests 2 and 3: a real, well-founded fear of persecution."},
+      {t:"has a well-founded fear of being persecuted", flag:false, why:"These are the second and third tests: the fear must be well-founded, and it must be a fear of persecution."},
       " ",
-      {t:"for one of the five reasons in the Convention,", flag:false, why:"Test 4: race, religion, nationality, particular social group or political opinion."},
+      {t:"for one of the five reasons in the Convention,", flag:false, why:"This is the fourth test. The five reasons are race, religion, nationality, particular social group and political opinion."},
       " ",
-      {t:"has arrived with a valid visa,", flag:true, why:"Not in the definition. Many refugees can’t get visas before they flee."},
+      {t:"has arrived with a valid visa,", flag:true, why:"The definition doesn’t mention a visa. Many refugees can’t get one before they flee."},
       " ",
-      {t:"and cannot or, because of that fear, will not use their own country’s protection,", flag:false, why:"Test 5: no protection at home."},
+      {t:"and cannot or, because of that fear, will not use their own country’s protection,", flag:false, why:"This is the fifth test: the person has no protection at home."},
       " ",
-      {t:"and has been officially recognized by a government.", flag:true, why:"Not part of the definition. Recognition is declaratory: it confirms status the person already has."}
+      {t:"and has been officially recognized by a government.", flag:true, why:"The definition doesn’t ask for official recognition. Recognition is declaratory, which means that it confirms a status the person already has."}
     ]},
     {id:"e4u21-l3-x2", after:3, type:"sort", q:"Use only what each case says. Does the person meet the 1951 definition, a wider regional one, or neither?", buckets:["Meets the 1951 definition","Wider regional definition","Neither (as described)"], items:[
-      {t:"A journalist flees abroad after police threaten to jail her for her reporting.", b:0, why:"Outside her country, with a well-founded fear of persecution for political opinion, and her own state is the persecutor. All five tests are met."},
-      {t:"A family flees across a border from fighting in their town. Nobody targets them for any of the five reasons.", b:1, why:"Generalized violence with no Convention reason fits the OAU or Cartagena wording (“events seriously disturbing public order”, “generalized violence”). It does not fit the 1951 test as described."},
-      {t:"A man flees his village to the capital of his own country because of armed attacks.", b:2, why:"He hasn’t crossed a border, so he is an internally displaced person. He needs protection, but refugee definitions require being outside the country."},
-      {t:"A woman flees abroad after attacks on her religious minority. The police refuse to help.", b:0, why:"Persecution for religion by non-state actors, where the state won’t protect: the 1951 definition covers this."},
-      {t:"A worker moves abroad for a better-paid job; nobody threatens him at home.", b:2, why:"No fear of persecution or of serious danger: he is a labor migrant, not a refugee."},
-      {t:"A gay man flees abroad after being threatened with prison because of his sexuality.", b:0, why:"Many countries treat sexual orientation as a “particular social group”. Prison for who he is counts as persecution."}
+      {t:"A journalist flees abroad after police threaten to jail her for her reporting.", b:0, why:"She is outside her country and has a well-founded fear of persecution for her political opinion. Her own state is persecuting her, so it won’t protect her. All five tests are met."},
+      {t:"A family flees across a border from fighting in their town. Nobody targets them for any of the five reasons.", b:1, why:"The family is fleeing generalized violence, and nobody targets them for a Convention reason. This fits the OAU or Cartagena wording (“events seriously disturbing public order”, “generalized violence”), but as described it doesn’t fit the 1951 test."},
+      {t:"A man flees his village to the capital of his own country because of armed attacks.", b:2, why:"He hasn’t crossed a border, so he is an internally displaced person. He needs protection, but the refugee definitions only cover people outside their country."},
+      {t:"A woman flees abroad after attacks on her religious minority. The police refuse to help.", b:0, why:"She is persecuted for her religion. The attackers aren’t the state, but the 1951 definition also covers cases where the state won’t protect someone."},
+      {t:"A worker moves abroad for a better-paid job; nobody threatens him at home.", b:2, why:"He doesn’t fear persecution or serious danger at home. He is a labor migrant, not a refugee."},
+      {t:"A gay man flees abroad after being threatened with prison because of his sexuality.", b:0, why:"Many countries treat sexual orientation as a “particular social group.” Going to prison for who he is counts as persecution."}
     ]},
     {id:"e4u21-l3-x5", after:4, type:"match", q:"Match each instrument to its distinctive feature.", pairs:[
-      ["1951 Convention","The core refugee definition and the non-refoulement rule","The foundation of the regime."],
-      ["1967 Protocol","Removed the 1951 date limit and the option to cover only Europe","It made the Convention worldwide in scope."],
-      ["OAU Convention (1969)","Added people who flee external aggression, occupation or serious public disorder. Banned rejection at the frontier","A binding regional treaty with a wider definition."],
-      ["Cartagena Declaration (1984)","A non-binding text that many Latin American states wrote into national law","It recommends adding generalized violence and massive human rights violations."],
-      ["EU Pact on Migration and Asylum","Screening and border procedures, applying from June 2026","The EU’s 2024 reform of its asylum system."]
+      ["1951 Convention","The core refugee definition and the non-refoulement rule","The refugee regime is built on the 1951 Convention."],
+      ["1967 Protocol","Removed the 1951 date limit and the option to cover only Europe","With these limits gone, the Convention could apply to refugees from any place and any time."],
+      ["OAU Convention (1969)","Added people who flee external aggression, occupation or serious public disorder. Banned rejection at the frontier","The OAU Convention is a binding regional treaty, and its refugee definition is wider than the one from 1951."],
+      ["Cartagena Declaration (1984)","A non-binding text that many Latin American states wrote into national law","The Declaration recommends that the definition should also cover people who flee generalized violence and massive human rights violations."],
+      ["EU Pact on Migration and Asylum","Screening and border procedures, applying from June 2026","The EU reformed its asylum system with this Pact in 2024."]
     ]},
     {id:"e4u21-l3-x1", after:4, type:"order", q:"Put these steps in the building of the refugee regime in time order, earliest first.", items:[
-      {t:"The League of Nations creates the Nansen passport", why:"1922, a year after Nansen became High Commissioner for Refugees."},
-      {t:"The 1951 Refugee Convention is adopted in Geneva", why:"July 28, 1951, months after UNHCR began work."},
-      {t:"The Protocol removes the Convention’s date and geographic limits", why:"1967."},
-      {t:"The OAU adopts its regional refugee convention", why:"September 10, 1969, in force 1974."},
-      {t:"The Cartagena Declaration recommends a wider definition in Latin America", why:"November 22, 1984."},
-      {t:"The EU Pact on Migration and Asylum starts to apply", why:"June 12, 2026, after adoption in May 2024."}
+      {t:"The League of Nations creates the Nansen passport", why:"The Nansen passport was created in 1922, a year after Nansen became High Commissioner for Refugees."},
+      {t:"The 1951 Refugee Convention is adopted in Geneva", why:"The Convention was adopted on July 28, 1951, a few months after UNHCR began work."},
+      {t:"The Protocol removes the Convention’s date and geographic limits", why:"The Protocol dates from 1967."},
+      {t:"The OAU adopts its regional refugee convention", why:"The OAU adopted it on September 10, 1969, and it came into force in 1974."},
+      {t:"The Cartagena Declaration recommends a wider definition in Latin America", why:"The Declaration was made on November 22, 1984."},
+      {t:"The EU Pact on Migration and Asylum starts to apply", why:"The Pact was adopted in May 2024 and started to apply on June 12, 2026."}
     ]}
    ],
    apply:{
@@ -754,34 +754,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l3-x4", after:1, type:"mcq", q:"A coastguard intercepts a boat in international waters and plans to hand everyone on board to a country where some say they face persecution, without examining their claims. Which rule is most directly at stake?", options:[
-      {t:"Non-refoulement, which applies wherever a state has control, even at sea", ok:true, why:"Right. Return “in any manner whatsoever” is banned, and the European Court of Human Rights applied this to interceptions at sea in Hirsi Jamaa v. Italy (2012)."},
-      {t:"Jus soli", why:"That is a citizenship rule about birthplace."},
-      {t:"The ban on punishing refugees for irregular entry (Article 31)", why:"Article 31 is about penalties for entering without permission. This case is about sending people back to danger."},
-      {t:"There is no rule, because the boat is outside the state’s territory and waters.", why:"Non-refoulement follows state control, not only territory."}
+      {t:"Non-refoulement, which applies wherever a state has control, even at sea", ok:true, why:"The Convention bans return “in any manner whatsoever.” In Hirsi Jamaa v. Italy (2012), the European Court of Human Rights applied this ban when a state had stopped people at sea."},
+      {t:"Jus soli", why:"*Jus soli* is a rule about getting citizenship from your place of birth."},
+      {t:"The ban on punishing refugees for irregular entry (Article 31)", why:"Article 31 is about punishing people for entering without permission. In this case, people are being sent back to possible danger."},
+      {t:"There is no rule, because the boat is outside the state’s territory and waters.", why:"Non-refoulement applies wherever a state has control, even outside its own territory."}
     ]},
     {id:"e4u21-l8-x1", after:1, type:"mcq", q:"Leila fled persecution, crossed a border without a visa and went straight to the police to ask for asylum. Under Article 31, what follows?", options:[
-      {t:"She shouldn’t be punished for entering without permission.", ok:true, why:"Right. Article 31 protects refugees who come directly from danger and report to the authorities without delay."},
-      {t:"She must be jailed first, then her claim is heard.", why:"Article 31 is there to stop penalties for irregular entry in cases like hers."},
-      {t:"She loses the right to ask for asylum.", why:"Entering without a visa doesn’t remove the right to seek asylum."},
-      {t:"She automatically becomes a citizen.", why:"Article 31 is about penalties, not citizenship."}
+      {t:"She shouldn’t be punished for entering without permission.", ok:true, why:"Article 31 protects refugees who come directly from danger and report to the authorities without delay. Leila did both."},
+      {t:"She must be jailed first, then her claim is heard.", why:"Article 31 was written to stop penalties for irregular entry in cases like Leila’s."},
+      {t:"She loses the right to ask for asylum.", why:"Leila may still ask for asylum. Entering without a visa doesn’t take that right away."},
+      {t:"She automatically becomes a citizen.", why:"Article 31 is about penalties. It doesn’t give anyone citizenship."}
     ]},
     {id:"e4u21-l3-x8", after:2, type:"explain", q:"Explain why non-refoulement is called the cornerstone of refugee protection. Explain why it protects people even before their claim is decided.", size:"3–5 sentences", model:"Non-refoulement, in Article 33(1) of the 1951 Convention, says a state must not expel or return a refugee ‘in any manner whatsoever’ to territories where their life or freedom would be threatened. Without it, the other rights would mean little, because a person could be sent back to danger. It protects people while their claim is being decided. This is because refugee status is declaratory. A person is a refugee as soon as they meet the definition, and recognition only confirms it. It also covers rejection at the border. It applies wherever a state exercises control, including at sea.", points:["States what non-refoulement forbids", "Explains why other protections depend on it", "Explains that status is declaratory, so it applies before recognition", "Mentions its reach, such as rejection at the border or control at sea"]},
     {id:"e4u21-l3-x7", after:3, type:"mcq", q:"A country is not party to the 1951 Convention. Can it lawfully send a person back to a place where they face a real risk of torture?", options:[
-      {t:"No: human rights law and customary law also ban such returns.", ok:true, why:"Right. The Convention against Torture bans such returns without exception for its parties, and many experts treat non-refoulement as customary international law binding all states. Protection from return to torture comes from human rights law as well as refugee law, and customary law binds states that haven’t signed a treaty."},
-      {t:"Yes, because the 1951 Refugee Convention doesn’t apply to that country.", why:"Refugee law is not the only source. Human rights treaties and customary law also forbid such returns."},
-      {t:"Yes, if the person entered without a visa.", why:"The ban on returning people to torture has no exceptions for irregular entry."},
-      {t:"Only if the UN Security Council approves.", why:"No Security Council approval is involved; the rule binds states directly."}
+      {t:"No: human rights law and customary law also ban such returns.", ok:true, why:"The Convention against Torture bans such returns without exception for the states that joined it. Many experts also see non-refoulement as customary international law, which binds states even if they haven’t signed a treaty."},
+      {t:"Yes, because the 1951 Refugee Convention doesn’t apply to that country.", why:"Refugee law isn’t the only law that matters in this case. Human rights treaties and customary law also forbid such returns."},
+      {t:"Yes, if the person entered without a visa.", why:"No one may be returned to torture, and there’s no exception for people who entered irregularly."},
+      {t:"Only if the UN Security Council approves.", why:"The Security Council doesn’t have to approve anything. The rule binds states directly."}
     ]},
     {id:"e4u21-l8-x2", after:4, type:"spot", q:"A student wrote this summary. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Non-refoulement forbids sending a refugee back to persecution.", flag:false, why:"Accurate: that is Article 33(1)."},
+      {t:"Non-refoulement forbids sending a refugee back to persecution.", flag:false, why:"Article 33(1) of the Convention says this."},
       " ",
-      {t:"It only protects people who have already been recognized as refugees.", flag:true, why:"Inaccurate. Status is declaratory, so people waiting for a decision are protected too."},
+      {t:"It only protects people who have already been recognized as refugees.", flag:true, why:"Refugee status is declaratory, so people who are still waiting for a decision are protected too."},
       " ",
-      {t:"Handing someone to a third country that will send them on to danger can also break the rule.", flag:false, why:"Accurate: this is chain refoulement."},
+      {t:"Handing someone to a third country that will send them on to danger can also break the rule.", flag:false, why:"This is called chain refoulement: a person is sent to one country, which then sends them on to danger."},
       " ",
-      {t:"The Convention against Torture allows return to torture for people convicted of serious crimes.", flag:true, why:"Inaccurate. The ban on return to torture has no exceptions. Only refugee law’s Article 33(2) has exceptions."},
+      {t:"The Convention against Torture allows return to torture for people convicted of serious crimes.", flag:true, why:"The ban on return to torture has no exceptions. Refugee law’s Article 33(2) does have some."},
       " ",
-      {t:"Courts decide safe third country cases on the evidence at the time.", flag:false, why:"Accurate. The UK Supreme Court’s 2023 Rwanda judgment was based on the evidence then before it."}
+      {t:"Courts decide safe third country cases on the evidence at the time.", flag:false, why:"The UK Supreme Court did this in its 2023 Rwanda judgment, which was based on the evidence that it had at that time."}
     ]}
    ],
    apply:{
@@ -872,35 +872,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l4-x1", after:0, type:"order", q:"Put the main steps of an individual asylum claim in order.", items:[
-      {t:"The person asks for international protection", why:"A claim begins when someone asks for asylum, at the border or inside the country."},
-      {t:"The claim is registered and the responsible state is identified", why:"Identity and responsibility (for example under EU rules) are checked before the details of the claim."},
-      {t:"An interview takes place and evidence is gathered", why:"Testimony and country of origin information are the core evidence."},
-      {t:"The authority makes a first decision", why:"Refugee status, another form of protection, or refusal."},
-      {t:"An appeal or review can follow a refusal", why:"Most systems allow an appeal before a decision is final."}
+      {t:"The person asks for international protection", why:"A claim begins when someone asks for asylum, either at the border or inside the country."},
+      {t:"The claim is registered and the responsible state is identified", why:"The authorities first check who the person is and which state is responsible (for example under EU rules). After that, they look at the details of the claim."},
+      {t:"An interview takes place and evidence is gathered", why:"What the person says and the information about their country of origin are the main evidence."},
+      {t:"The authority makes a first decision", why:"The authority can grant refugee status, give another form of protection, or refuse."},
+      {t:"An appeal or review can follow a refusal", why:"In most systems, people can appeal before a decision becomes final."}
     ]},
     {id:"e4u21-l4-x2", after:2, type:"mcq", q:"Fatima’s asylum interview contains small inconsistencies about dates, but her account is detailed and matches reports on her country. What does UNHCR guidance suggest?", options:[
-      {t:"Weigh the whole account and give her the benefit of the doubt.", ok:true, why:"Right. Trauma can affect memory. UNHCR asks decision-makers to assess credibility overall and give the benefit of the doubt to generally credible accounts."},
-      {t:"Reject the claim automatically because of any inconsistency at all.", why:"Small gaps in a story are common, especially after trauma. Guidance warns against rejecting a claim automatically for them."},
-      {t:"Accept the claim without considering any evidence.", why:"Evidence still matters: the benefit of the doubt applies to accounts that are generally credible."},
-      {t:"Ask the police of the country she fled to confirm her story.", why:"Contacting the alleged persecutor could put her and her family in danger. It also breaks confidentiality."}
+      {t:"Weigh the whole account and give her the benefit of the doubt.", ok:true, why:"Trauma can affect memory, so small mistakes with dates are possible. UNHCR asks decision-makers to look at the whole account and to give the benefit of the doubt when it’s generally credible."},
+      {t:"Reject the claim automatically because of any inconsistency at all.", why:"Small gaps in a story are common, especially after trauma. The guidance warns against rejecting a claim automatically because of them."},
+      {t:"Accept the claim without considering any evidence.", why:"Evidence still matters. People get the benefit of the doubt when their account is generally credible."},
+      {t:"Ask the police of the country she fled to confirm her story.", why:"The police could be the people Fatima is afraid of. Contacting them could put her and her family in danger, and it breaks confidentiality."}
     ]},
-    {id:"e4u21-l4-x9", after:3, type:"number", q:"Suppose an asylum office makes 800 first decisions: 180 refugee status, 100 other protection, and the rest refused. What is the **total protection rate** (refugee status plus other protection)?", answer:35, tol:0.1, unit:"%", why:"Protection decisions: 180 + 100 = 280. Rate: 280 ÷ 800 × 100 = **35%**.", wrongs:[
-      {v:22.5, tol:0.1, why:"That is the refugee rate only (180 ÷ 800 × 100). The question asks for both kinds of protection."},
-      {v:12.5, tol:0.1, why:"That is other protection only (100 ÷ 800 × 100). Add the refugee decisions."},
-      {v:65, tol:0.1, why:"That is the refusal rate (520 ÷ 800 × 100). The question asks for the share that got protection."}
+    {id:"e4u21-l4-x9", after:3, type:"number", q:"Suppose an asylum office makes 800 first decisions: 180 refugee status, 100 other protection, and the rest refused. What is the **total protection rate** (refugee status plus other protection)?", answer:35, tol:0.1, unit:"%", why:"First add the two kinds of protection: 180 + 100 = 280. Then find the rate: 280 ÷ 800 × 100 = **35%**.", wrongs:[
+      {v:22.5, tol:0.1, why:"You only counted refugee status (180 ÷ 800 × 100). The question asks for both kinds of protection."},
+      {v:12.5, tol:0.1, why:"You only counted other protection (100 ÷ 800 × 100). Add the refugee decisions too."},
+      {v:65, tol:0.1, why:"You worked out the refusal rate (520 ÷ 800 × 100). The question asks for the share that got protection."}
     ], hint2:"Add the two kinds of protection, divide by all decisions, then multiply by 100."},
     {id:"e4u21-l3-x6", after:3, type:"mcq", q:"Which person would most clearly be **excluded** from refugee status under Article 1F, even if they fear persecution?", options:[
-      {t:"Someone for whom there are serious reasons to believe they committed war crimes", ok:true, why:"Right. Article 1F excludes people for whom there are serious reasons to believe they committed crimes against peace, war crimes or crimes against humanity, among others."},
-      {t:"Someone who crossed the border without a visa", why:"Irregular entry is not a ground for exclusion. Article 31 protects many refugees from punishment for it."},
-      {t:"Someone who belongs to a religious minority", why:"Religion is one of the five reasons for protection, not a reason to exclude."},
-      {t:"Someone who has no passport", why:"Lacking documents is common for refugees and is no reason for exclusion."}
+      {t:"Someone for whom there are serious reasons to believe they committed war crimes", ok:true, why:"Article 1F excludes people when there are serious reasons to believe that they committed crimes against peace, war crimes or crimes against humanity, among others."},
+      {t:"Someone who crossed the border without a visa", why:"People aren’t excluded for irregular entry. Article 31 even protects many refugees from being punished for it."},
+      {t:"Someone who belongs to a religious minority", why:"Religion is one of the five reasons why someone can get protection, so it can’t be a reason to exclude them."},
+      {t:"Someone who has no passport", why:"Many refugees have no documents, and that’s no reason to exclude them."}
     ]},
     {id:"e4u21-l4-x3", after:4, type:"sort", q:"Which kind of protection fits each case best?", buckets:["Refugee status","Complementary protection","Temporary protection"], items:[
-      {t:"An opposition activist faces prison and torture for her political views.", b:0, why:"Persecution for political opinion: the 1951 definition applies."},
-      {t:"A man would face a real risk of indiscriminate violence from armed conflict at home, with no sign he is targeted for a Convention reason.", b:1, why:"This matches EU subsidiary protection: a serious threat from indiscriminate violence in armed conflict."},
-      {t:"Hundreds of thousands arrive within weeks from a war. A region gives all of them a fixed-term status without individual interviews.", b:2, why:"Fast, group-based, time-limited protection for mass arrivals: temporary protection."},
-      {t:"A woman would face a real risk of inhuman and degrading treatment if returned. Nothing suggests the risk is linked to any of the five Convention reasons.", b:1, why:"Serious harm without a Convention reason. This fits complementary protection, such as EU subsidiary protection, which covers torture and inhuman or degrading treatment."},
-      {t:"A journalist is threatened with death by the state for reporting on corruption.", b:0, why:"Persecution linked to political opinion (actual or imputed): refugee status."}
+      {t:"An opposition activist faces prison and torture for her political views.", b:0, why:"She faces persecution for her political opinion, so the 1951 definition applies."},
+      {t:"A man would face a real risk of indiscriminate violence from armed conflict at home, with no sign he is targeted for a Convention reason.", b:1, why:"This matches EU subsidiary protection, which covers a serious threat from indiscriminate violence in an armed conflict."},
+      {t:"Hundreds of thousands arrive within weeks from a war. A region gives all of them a fixed-term status without individual interviews.", b:2, why:"When very many people arrive at once, temporary protection can be given quickly to the whole group for a limited time."},
+      {t:"A woman would face a real risk of inhuman and degrading treatment if returned. Nothing suggests the risk is linked to any of the five Convention reasons.", b:1, why:"She faces serious harm, but the case shows no Convention reason for it. Complementary protection covers this. EU subsidiary protection, for example, includes torture and inhuman or degrading treatment."},
+      {t:"A journalist is threatened with death by the state for reporting on corruption.", b:0, why:"The state threatens the journalist because of their political opinion, or an opinion that it thinks they have. That fits refugee status."}
     ]}
    ],
    apply:{
@@ -997,26 +997,26 @@ ICA.addUnit({
    try:[
     {id:"e4u21-l9-x1", after:2, type:"number", q:"Suppose that in one year, 400,000 refugees in one region need resettlement and 18,000 are resettled. What percentage of the need was met?", answer:4.5, tol:0.05, unit:"%", why:"18,000 ÷ 400,000 = 0.045, and 0.045 × 100 = **4.5%**.", wrongs:[
       {v:0.045, tol:0.001, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
-      {v:2222, tol:5, why:"That divides the wrong way round (400,000 ÷ 18,000 × 100). Put the part on top."},
-      {v:95.5, tol:0.05, why:"That is the share **not** resettled (100 − 4.5)."}
+      {v:2222, tol:5, why:"You divided the wrong way round (400,000 ÷ 18,000 × 100). Put the part first."},
+      {v:95.5, tol:0.05, why:"You found the share that was **not** resettled (100 − 4.5)."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e4u21-l4-x4", after:2, type:"match", q:"Match each solution or pathway to its description.", pairs:[
-      ["Voluntary repatriation","Going home by free choice once it is safe, often under agreements involving UNHCR","Voluntariness is essential (the OAU Convention says so in Article V)."],
-      ["Local integration","Gaining secure status, work and a place in the host country, sometimes citizenship","For example, Tanzania naturalized many long-staying Burundian refugees."],
-      ["Resettlement","A selected, planned move from the first country of asylum to a third country","UNHCR identifies people; the receiving state decides."],
-      ["Community sponsorship","Groups of residents support a refugee family’s arrival and settling in","A complementary pathway Canada has used since the late 1970s."]
+      ["Voluntary repatriation","Going home by free choice once it is safe, often under agreements involving UNHCR","People must be free to choose whether they go home. The OAU Convention says this in Article V."],
+      ["Local integration","Gaining secure status, work and a place in the host country, sometimes citizenship","Tanzania, for example, naturalized many Burundian refugees who had been there for a long time."],
+      ["Resettlement","A selected, planned move from the first country of asylum to a third country","UNHCR identifies people who need resettlement, and the receiving state decides whether to take them."],
+      ["Community sponsorship","Groups of residents support a refugee family’s arrival and settling in","Canada has used this complementary pathway since the late 1970s."]
     ]},
     {id:"e4u21-l4-x7", after:4, type:"mcq", q:"A refugee group has lived in one middle-income host country for nine years, and there are about 60,000 of them. What would UNHCR call this?", options:[
-      {t:"A protracted refugee situation", ok:true, why:"Right. UNHCR’s test is 25,000 or more refugees of the same nationality in exile for at least five consecutive years in a given low- or middle-income host country."},
-      {t:"A resettlement program", why:"Resettlement is one possible solution, not a description of the situation."},
-      {t:"Temporary protection", why:"That is a legal status for mass arrivals, not the name for long exile."},
-      {t:"Cessation", why:"Cessation is when refugee status ends because protection is no longer needed."}
+      {t:"A protracted refugee situation", ok:true, why:"UNHCR uses this name when 25,000 or more refugees of the same nationality have been in exile for at least five consecutive years in a low- or middle-income host country."},
+      {t:"A resettlement program", why:"Resettlement is one possible solution for such a group. UNHCR’s term describes the situation itself."},
+      {t:"Temporary protection", why:"Temporary protection is a legal status for mass arrivals. It isn’t a name for a long exile."},
+      {t:"Cessation", why:"Cessation means that refugee status ends because the person no longer needs protection."}
     ]},
     {id:"e4u21-l4-x5", after:4, type:"mcq", q:"Which statement about the Global Compact on Refugees is accurate?", options:[
-      {t:"It isn’t binding; it aims at predictable responsibility-sharing.", ok:true, why:"Right. The UN General Assembly affirmed it in December 2018. Its aim is more predictable responsibility-sharing. 181 states voted in favor. The United States and Hungary voted against. Three abstained."},
-      {t:"It is a binding treaty that replaced the 1951 Refugee Convention.", why:"It is a political commitment that builds on the 1951 Convention; it doesn’t replace it."},
+      {t:"It isn’t binding; it aims at predictable responsibility-sharing.", ok:true, why:"The UN General Assembly affirmed the Compact in December 2018 to make responsibility-sharing more predictable. 181 states voted for it, the United States and Hungary voted against it, and three abstained."},
+      {t:"It is a binding treaty that replaced the 1951 Refugee Convention.", why:"The Compact is a political commitment. It builds on the 1951 Convention and doesn’t replace it."},
       {t:"Every UN member voted for it.", why:"The United States and Hungary voted against, and three states abstained."},
-      {t:"It only covers migrant workers.", why:"It is about refugees. Migrant workers are covered by other agreements (Lesson 10)."}
+      {t:"It only covers migrant workers.", why:"The Compact is about refugees. Other agreements cover migrant workers (Lesson 10)."}
     ]},
     {id:"e4u21-l4-x8", after:4, type:"explain", q:"Explain the three durable solutions for refugees. Explain why many refugees still end up in protracted situations.", size:"4–5 sentences", model:"Durable solutions let refugees rebuild a normal life with full rights. Voluntary repatriation is going home by free choice once it is safe. Local integration means gaining secure legal status, work and a place in the host society, sometimes ending in citizenship. Resettlement is a planned move to a third country that agrees to admit refugees permanently. When none of these happens, for example because danger continues at home, local integration is limited and resettlement places are scarce, refugees can spend decades in exile. UNHCR calls it protracted when 25,000 or more refugees from one country have spent at least five consecutive years in one low- or middle-income host country.", points:["Explains voluntary repatriation", "Explains local integration", "Explains resettlement", "Explains why refugees can end up in protracted exile when none is available"]}
    ],
@@ -1112,49 +1112,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l1-x7", after:1, type:"mcq", q:"A newspaper column calls arriving asylum seekers “an invasion” and demands an emergency military response. Using the idea of securitization, what is happening?", options:[
-      {t:"The writer is framing migration as a threat to survival.", ok:true, why:"Right. The aim is to justify extraordinary measures. That is the core move of securitization: emergency language that makes unusual measures seem necessary. Spotting it doesn’t settle whether any policy is right or wrong."},
-      {t:"The writer is giving a neutral statistical description of arrivals.", why:"Words like “invasion” and calls for emergency action frame the issue; they are not neutral statistics."},
-      {t:"The writer is applying the 1951 Refugee Convention.", why:"The Convention defines refugees and their rights; it says nothing about invasions."},
-      {t:"The writer is describing a visa waiver.", why:"Visa waivers are about travel without visas, unrelated to this framing."}
+      {t:"The writer is framing migration as a threat to survival.", ok:true, why:"This is how securitization works: emergency language makes unusual measures seem necessary. When you notice it, you still haven’t settled whether a policy is right or wrong."},
+      {t:"The writer is giving a neutral statistical description of arrivals.", why:"The word “invasion” and the call for a military response present the issue in a certain way. Neutral statistics would only give the numbers."},
+      {t:"The writer is applying the 1951 Refugee Convention.", why:"The 1951 Convention defines refugees and their rights. It doesn’t mention invasions."},
+      {t:"The writer is describing a visa waiver.", why:"A visa waiver lets people travel without a visa. The column isn’t about that."}
     ]},
     {id:"e4u21-l1-x6", after:1, type:"spot", q:"Oluwaseun wrote this summary of the unit so far. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Controlling entry is closely tied to a state’s sovereignty,", flag:false, why:"Accurate: deciding who enters is a classic sovereign power."},
+      {t:"Controlling entry is closely tied to a state’s sovereignty,", flag:false, why:"Deciding who may enter is one of the classic powers of a sovereign state."},
       " but ",
-      {t:"international law sets some limits, such as the ban on returning refugees to persecution.", flag:false, why:"Accurate: non-refoulement is a key limit on border control."},
+      {t:"international law sets some limits, such as the ban on returning refugees to persecution.", flag:false, why:"This ban is called non-refoulement, and it’s one of the most important limits on border control."},
       " ",
-      {t:"Once you hold a visa, the border officer must let you in.", flag:true, why:"Misleading. In most countries a visa lets you travel and ask; the officer at the border still decides."},
+      {t:"Once you hold a visa, the border officer must let you in.", flag:true, why:"In most countries, a visa lets you travel there and ask to enter. The officer at the border still decides."},
       " ",
-      {t:"Today much control happens before travel, for example when airlines check documents.", flag:false, why:"Accurate: carrier checks extend the border far beyond the line."},
+      {t:"Today much control happens before travel, for example when airlines check documents.", flag:false, why:"When airlines check documents, the border begins to work long before the traveler reaches the line."},
       " ",
-      {t:"Passport rankings are official figures published by the UN every year.", flag:true, why:"Inaccurate. Private companies publish them, with differing methods."},
+      {t:"Passport rankings are official figures published by the UN every year.", flag:true, why:"Private companies publish these rankings, and their methods differ."},
       " ",
-      {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"Accurate: that is the term from international relations, applied to borders as border securitization."}
+      {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"The term comes from international relations. When it’s used for borders, people call it border securitization."}
     ]},
     {id:"e4u21-l10-x1", after:3, type:"sort", q:"Sort each policy: externalization, detention, or neither?", buckets:["Externalization","Immigration detention","Neither"], items:[
-      {t:"A country pays a neighbor’s coastguard to stop boats from leaving.", b:0, why:"Acting beyond its own border to prevent departures: externalization."},
-      {t:"People whose claims were refused are held in a closed center until their flights home.", b:1, why:"Holding people for a migration reason, here removal: immigration detention."},
-      {t:"Asylum claims are handled in centers in another country, run by the destination state.", b:0, why:"Offshore processing is a form of externalization."},
-      {t:"New arrivals are kept in a guarded center while their identity is checked.", b:1, why:"Holding people to check identity is immigration detention, even if it is short."},
-      {t:"A country offers 2,000 resettlement places to refugees in a neighboring region.", b:2, why:"Resettlement opens a legal route; it doesn’t stop arrivals or hold anyone."}
+      {t:"A country pays a neighbor’s coastguard to stop boats from leaving.", b:0, why:"The country acts outside its own border to stop people from leaving for it, so this is externalization."},
+      {t:"People whose claims were refused are held in a closed center until their flights home.", b:1, why:"These people are held so that they can be removed. Holding people for a migration reason like this is immigration detention."},
+      {t:"Asylum claims are handled in centers in another country, run by the destination state.", b:0, why:"This is called offshore processing. It’s a form of externalization, because the claims are handled outside the destination state."},
+      {t:"New arrivals are kept in a guarded center while their identity is checked.", b:1, why:"People in a guarded center are being held, even if it’s only for a short time. When this is done to check who they are, it’s immigration detention."},
+      {t:"A country offers 2,000 resettlement places to refugees in a neighboring region.", b:2, why:"Resettlement gives refugees a legal way to come. It doesn’t stop arrivals, and nobody is held."}
     ]},
     {id:"e4u21-l10-x2", after:3, type:"mcq", q:"What does “alternatives to detention” mean?", options:[
-      {t:"Ways to track people in a migration procedure without locking them up", ok:true, why:"Right. Examples are reporting and case management. Alternatives range from registration and regular reporting to case management with a caseworker."},
-      {t:"Moving people to a prison instead of a migration center", why:"That is still detention, in a different building."},
-      {t:"Letting everyone stay permanently without any procedure", why:"Alternatives keep the procedure going; they change how people are kept in touch with it."},
-      {t:"Sending people to another country so that they can be detained there instead", why:"That would be a form of externalization combined with detention, not an alternative to it."}
+      {t:"Ways to track people in a migration procedure without locking them up", ok:true, why:"People can be registered and report regularly, for example, or have a caseworker who stays in touch with them."},
+      {t:"Moving people to a prison instead of a migration center", why:"People in a prison are still detained, just in a different building."},
+      {t:"Letting everyone stay permanently without any procedure", why:"With alternatives to detention, the procedure continues. The authorities only use other ways to stay in touch with people."},
+      {t:"Sending people to another country so that they can be detained there instead", why:"These people would still be detained, only in another country. That combines externalization with detention."}
     ]},
     {id:"e4u21-l4-x6", after:4, type:"spot", q:"Fatima wrote this paragraph for a debate club. Tap each sentence that **takes a side or states a contested claim as fact**, rather than describing.", ask:"takes a side or overstates", parts:[
-      {t:"Externalization means acting outside a state’s own borders to prevent or manage arrivals.", flag:false, why:"A neutral definition."},
+      {t:"Externalization means acting outside a state’s own borders to prevent or manage arrivals.", flag:false, why:"This sentence gives a neutral definition."},
       " ",
-      {t:"Examples include the EU–Turkey Statement of 2016 and Australia’s offshore processing.", flag:false, why:"Accurate, dated examples."},
+      {t:"Examples include the EU–Turkey Statement of 2016 and Australia’s offshore processing.", flag:false, why:"These examples are correct, and the first one has a date that readers can check."},
       " ",
-      {t:"It obviously stops all dangerous journeys.", flag:true, why:"Overstated and one-sided. Researchers disagree about how much such policies stop journeys."},
+      {t:"It obviously stops all dangerous journeys.", flag:true, why:"The words “obviously” and “all” go too far. Researchers disagree about how much such policies stop journeys."},
       " ",
-      {t:"Critics argue it shifts responsibility to poorer countries.", flag:false, why:"Neutral reporting of a position, attributed to “critics”."},
+      {t:"Critics argue it shifts responsibility to poorer countries.", flag:false, why:"Fatima reports a position and says whose it is (“critics”), so this is neutral."},
       " ",
-      {t:"Anyone who supports it simply doesn’t care about refugees.", flag:true, why:"Takes a side and attacks motives. Supporters give reasons (deterring smuggling, orderly control) that a fair account should state."},
+      {t:"Anyone who supports it simply doesn’t care about refugees.", flag:true, why:"This sentence attacks people’s motives. Supporters do give reasons, such as deterring smuggling and keeping control orderly, and a fair account should mention them."},
       " ",
-      {t:"UNHCR says detention of asylum seekers should be a last resort.", flag:false, why:"Accurate and attributed (UNHCR Detention Guidelines, 2012)."}
+      {t:"UNHCR says detention of asylum seekers should be a last resort.", flag:false, why:"This is accurate, and it names its source. UNHCR says so in its Detention Guidelines of 2012."}
     ]}
    ],
    apply:{
@@ -1254,32 +1254,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l5-x1", after:1, type:"mcq", q:"Which statement about the Global Compact for Migration is accurate?", options:[
-      {t:"It has 23 objectives and is not legally binding.", ok:true, why:"Right. It was adopted in Marrakech in December 2018 and confirms states’ right to set their own migration policy. The General Assembly endorsed it on December 19, 2018, by 152 votes to 5, with 12 abstentions."},
-      {t:"It is a binding treaty that obliges states to admit a quota of migrants.", why:"It is non-binding and sets no admission quotas."},
+      {t:"It has 23 objectives and is not legally binding.", ok:true, why:"The Compact was adopted in Marrakech in December 2018 and confirms that states set their own migration policy. The General Assembly endorsed it on December 19, 2018, by 152 votes to 5, with 12 abstentions."},
+      {t:"It is a binding treaty that obliges states to admit a quota of migrants.", why:"The Compact isn’t binding, and it doesn’t set any quotas for admitting migrants."},
       {t:"It was adopted unanimously by every UN member.", why:"Five states voted against and twelve abstained."},
-      {t:"It only covers refugees.", why:"Refugees have their own compact; the GCM covers migration in all its forms."}
+      {t:"It only covers refugees.", why:"Refugees have their own compact. The Global Compact for Migration covers migration in all its forms."}
     ]},
     {id:"e4u21-l5-x2", after:2, type:"match", q:"Match each instrument to what it is best known for.", pairs:[
-      ["ILO Convention 189 (2011)","Labor rights for domestic workers","Many domestic workers are migrants, and many were outside labor law."],
-      ["UN Migrant Workers Convention (1990)","Rights for all migrant workers and families, including those in an irregular situation","60 states parties as of November 2026, mostly countries of origin."],
-      ["ILO Convention 97 (1949)","Equal treatment with nationals for lawfully resident migrant workers","One of the oldest migrant worker treaties."],
-      ["Global Compact for Migration (2018)","23 non-binding objectives, reviewed every four years","Its review forum met in 2022 and 2026."]
+      ["ILO Convention 189 (2011)","Labor rights for domestic workers","Many domestic workers are migrants, and labor law didn’t protect many of them before."],
+      ["UN Migrant Workers Convention (1990)","Rights for all migrant workers and families, including those in an irregular situation","By November 2026, this convention had 60 states parties. Most of them are countries that migrants come from."],
+      ["ILO Convention 97 (1949)","Equal treatment with nationals for lawfully resident migrant workers","This convention from 1949 is one of the oldest treaties about migrant workers."],
+      ["Global Compact for Migration (2018)","23 non-binding objectives, reviewed every four years","States review the Compact at a forum, which met in 2022 and 2026."]
     ]},
     {id:"e4u21-l5-x3", after:5, type:"spot", q:"Kenji wrote these notes on sponsorship systems. Tap each claim that is **inaccurate or not supported**.", ask:"inaccurate or unsupported", parts:[
-      {t:"Under kafala, a worker’s legal residence is tied to a sponsor, usually the employer.", flag:false, why:"Accurate: that is how the system works."},
+      {t:"Under kafala, a worker’s legal residence is tied to a sponsor, usually the employer.", flag:false, why:"This is how the kafala system works."},
       " ",
-      {t:"Employer-tied work visas exist only in the Gulf.", flag:true, why:"Inaccurate. Many countries in many regions have work visas that tie a worker to one employer for a time."},
+      {t:"Employer-tied work visas exist only in the Gulf.", flag:true, why:"Many countries in many regions have work visas that tie a worker to one employer for a time."},
       " ",
-      {t:"In 2020 Qatar adopted laws letting workers change jobs without a no objection certificate.", flag:false, why:"Accurate: Law No. 19 of 2020, adopted on August 30, 2020."},
+      {t:"In 2020 Qatar adopted laws letting workers change jobs without a no objection certificate.", flag:false, why:"This was Law No. 19 of 2020, adopted on August 30, 2020."},
       " ",
-      {t:"Since then, no rights group has reported any problems in Qatar.", flag:true, why:"Not supported. Rights groups have continued to report problems with enforcement."},
+      {t:"Since then, no rights group has reported any problems in Qatar.", flag:true, why:"Rights groups have continued to report problems with how the laws are enforced."},
       " ",
-      {t:"Saudi Arabia’s 2021 Labour Reform Initiative did not cover domestic workers at first.", flag:false, why:"Accurate: domestic workers were left out of the 2021 changes."}
+      {t:"Saudi Arabia’s 2021 Labour Reform Initiative did not cover domestic workers at first.", flag:false, why:"The 2021 changes left domestic workers out at first."}
     ]},
-    {id:"e4u21-l5-x9", after:5, type:"number", q:"Ana pays a recruitment fee of $1,200 and can save $150 a month from her wage. How many months of saving does it take to repay the fee?", answer:8, tol:0, unit:"months", why:"1,200 ÷ 150 = **8** months.", wrongs:[
-      {v:0.125, tol:0.001, why:"That divides the wrong way round (150 ÷ 1,200). Divide the fee by the monthly saving."},
-      {v:1050, tol:0, why:"That subtracts (1,200 − 150). Divide to find how many months of $150 fit into $1,200."},
-      {v:12, tol:0, why:"That is the number of months in a year. Work it out from the fee and the saving: 1,200 ÷ 150."}
+    {id:"e4u21-l5-x9", after:5, type:"number", q:"Ana pays a recruitment fee of $1,200 and can save $150 a month from her wage. How many months of saving does it take to repay the fee?", answer:8, tol:0, unit:"months", why:"Ana saves $150 a month, so 1,200 ÷ 150 = **8** months.", wrongs:[
+      {v:0.125, tol:0.001, why:"You divided the wrong way round (150 ÷ 1,200). Divide the fee by the monthly saving."},
+      {v:1050, tol:0, why:"You subtracted (1,200 − 150). Divide to find how many months of $150 fit into $1,200."},
+      {v:12, tol:0, why:"12 is the number of months in a year. Use the fee and the monthly saving: 1,200 ÷ 150."}
     ], hint2:"Months = fee ÷ monthly saving."},
     {id:"e4u21-l5-x8", after:5, type:"explain", q:"Under kafala, a worker’s legal residence is tied to one employer. Explain why this can put migrant workers at risk. Also explain how recent reforms have tried to reduce that risk.", size:"4–5 sentences", model:"Under kafala, a sponsorship system in Gulf states, Jordan and Lebanon, a worker’s residence depends on a sponsor, usually the employer. The worker can’t easily change jobs, and losing the job can mean losing the right to stay. So the employer holds great power and the worker has little bargaining power. Human rights groups and the ILO have linked the system to risks such as unpaid wages, passport confiscation and forced labor. Governments and employers point to its role in organizing a large temporary workforce. Reforms target the tie itself. Qatar’s 2020 laws let workers change jobs without their employer’s permission, though rights groups still report problems with enforcement.", points:["Explains that residence depends on the employer", "Explains why that creates a power imbalance", "Attributes the risks to human rights groups and the ILO, and notes the other view", "Gives a dated reform with a caveat about enforcement"]}
    ],
@@ -1378,34 +1378,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l11-x1", after:1, type:"mcq", q:"Tomás is a UK citizen. In 2026 he wants to take a job in the Netherlands. Does EU free movement give him the right to do so?", options:[
-      {t:"No: UK free movement with the EU ended on December 31, 2020.", ok:true, why:"Right. Since the end of 2020 UK citizens moving to an EU country follow that country’s rules for non-EU citizens."},
+      {t:"No: UK free movement with the EU ended on December 31, 2020.", ok:true, why:"Since the end of 2020, UK citizens who move to an EU country follow that country’s rules for non-EU citizens."},
       {t:"Yes: the UK is still in the European Economic Area.", why:"The UK left the EU and is not in the European Economic Area."},
-      {t:"Yes, because the Netherlands is in Schengen.", why:"Schengen is about border checks, not the right to work."},
-      {t:"Only if he first becomes a Dutch citizen.", why:"He can apply for a work permit under Dutch rules; he doesn’t need citizenship to work."}
+      {t:"Yes, because the Netherlands is in Schengen.", why:"Schengen is about border checks. It doesn’t give anyone the right to work."},
+      {t:"Only if he first becomes a Dutch citizen.", why:"Tomás can apply for a work permit under Dutch rules. He doesn’t need Dutch citizenship to work."}
     ]},
     {id:"e4u21-l5-x4", after:2, type:"sort", q:"Is each statement about the **European Union** or about the **Schengen area**?", buckets:["EU free movement","Schengen border-free travel"], items:[
-      {t:"An Irish citizen moves to Spain to take a job.", b:0, why:"A right to live and work in another member state: EU free movement. (Ireland is in the EU but not in Schengen.)"},
-      {t:"A traveler drives from one Schengen country into a neighboring one with no routine passport check at the border.", b:1, why:"No routine checks at internal borders is what Schengen does (members can temporarily reintroduce them)."},
-      {t:"A Polish student enrolls at a university in Portugal on the same terms as local students.", b:0, why:"Rights to study and equal treatment come from EU free movement and non-discrimination rules."},
-      {t:"Norway, which is not in the EU, has no routine passport checks with Sweden.", b:1, why:"Norway is in Schengen but outside the EU."},
-      {t:"An Italian citizen who has worked in Germany for years claims the same social rights as German workers.", b:0, why:"Equal treatment of EU workers is part of free movement law."}
+      {t:"An Irish citizen moves to Spain to take a job.", b:0, why:"EU citizens have the right to live and work in other member states. (Ireland is in the EU but not in Schengen.)"},
+      {t:"A traveler drives from one Schengen country into a neighboring one with no routine passport check at the border.", b:1, why:"Schengen countries don’t do routine checks at the borders between them, though they can bring checks back temporarily."},
+      {t:"A Polish student enrolls at a university in Portugal on the same terms as local students.", b:0, why:"EU rules on free movement and non-discrimination give students the right to study in another member state and to be treated equally."},
+      {t:"Norway, which is not in the EU, has no routine passport checks with Sweden.", b:1, why:"Norway is in Schengen, even though it’s outside the EU."},
+      {t:"An Italian citizen who has worked in Germany for years claims the same social rights as German workers.", b:0, why:"Under free movement law, workers from other EU countries must be treated equally."}
     ]},
     {id:"e4u21-l11-x3", after:3, type:"match", q:"Match each arrangement to its main feature.", pairs:[
-      ["ECOWAS protocol (1979)","Visa-free entry for up to 90 days in West Africa","Rights to live and set up a business are only partly in place."],
-      ["Mercosur Residence Agreement","A two-year residence and work permit that can become permanent","Signed 2002, in force 2009."],
-      ["AU Free Movement Protocol (2018)","Not yet in force: 4 of the 15 ratifications it needs by mid-2026","Many states have signed it but few have ratified."],
-      ["EU free movement","Stays over three months need work, study or enough money and health insurance","Set out in a 2004 directive."]
+      ["ECOWAS protocol (1979)","Visa-free entry for up to 90 days in West Africa","The ECOWAS rights to live in another member state and set up a business are only partly in place."],
+      ["Mercosur Residence Agreement","A two-year residence and work permit that can become permanent","The agreement was signed in 2002 and has been in force since 2009."],
+      ["AU Free Movement Protocol (2018)","Not yet in force: 4 of the 15 ratifications it needs by mid-2026","Many states have signed this protocol, but few have ratified it."],
+      ["EU free movement","Stays over three months need work, study or enough money and health insurance","These conditions are in an EU directive from 2004."]
     ]},
     {id:"e4u21-l5-x6", after:3, type:"mcq", q:"A government report says: “Country X has joined a free movement protocol, so its citizens can now live anywhere in the region.” What should you check first?", options:[
-      {t:"Whether the protocol is in force and implemented, and which rights it covers", ok:true, why:"Right. The AU Free Movement Protocol, for example, has been adopted and signed by many states but is not in force. By mid-2026 it had 4 of the 15 ratifications it needs."},
-      {t:"Nothing: joining a protocol always gives full rights at once", why:"Treaties often need a set number of ratifications to enter into force, and then must be implemented."},
-      {t:"Whether the protocol is part of the Schengen area", why:"Schengen is a European border-free area; it has nothing to do with protocols elsewhere."},
+      {t:"Whether the protocol is in force and implemented, and which rights it covers", ok:true, why:"Joining a protocol doesn’t always mean that people can use its rights. Many states have adopted and signed the AU Free Movement Protocol, for example, but it isn’t in force. By mid-2026 it had 4 of the 15 ratifications it needs."},
+      {t:"Nothing: joining a protocol always gives full rights at once", why:"A treaty often needs a set number of ratifications before it enters into force. After that, states still have to put it into practice."},
+      {t:"Whether the protocol is part of the Schengen area", why:"Schengen is a border-free area in Europe, and protocols in other regions aren’t part of it."},
       {t:"Whether the UN Security Council has approved it", why:"Regional free-movement protocols don’t need Security Council approval."}
     ]},
     {id:"e4u21-l11-x2", after:4, type:"number", q:"Suppose a regional protocol needs 15 ratifications to enter into force and has 6. What percentage of the needed ratifications does it have?", answer:40, tol:0.1, unit:"%", why:"6 ÷ 15 = 0.4, and 0.4 × 100 = **40%**.", wrongs:[
-      {v:250, tol:0.5, why:"That divides the wrong way round (15 ÷ 6 × 100). Put the part on top."},
+      {v:250, tol:0.5, why:"You divided the wrong way round (15 ÷ 6 × 100). Put the part first."},
       {v:0.4, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100."},
-      {v:60, tol:0.1, why:"That is the share still missing (9 of 15). The question asks for the share it has."}
+      {v:60, tol:0.1, why:"You found the share that’s still missing (9 of 15). The question asks for the share that the protocol already has."}
     ], hint2:"Percentage = part ÷ whole × 100."}
    ],
    apply:{
@@ -1493,37 +1493,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u21-l12-x3", after:0, type:"mcq", q:"Which of these is a remittance?", options:[
-      {t:"A nurse working abroad sends $150 a month to her parents.", ok:true, why:"Right. Money a migrant sends to family in another country is a remittance."},
-      {t:"A government gives money to another country to build roads.", why:"That is official aid, from a government, not a private transfer from a migrant."},
-      {t:"A company builds a factory in another country.", why:"That is foreign direct investment, not a remittance."},
-      {t:"A tourist spends money in hotels abroad.", why:"That is spending by a visitor, not money a migrant sends home."}
+      {t:"A nurse working abroad sends $150 a month to her parents.", ok:true, why:"The nurse is a migrant, and she sends money to family in another country. That’s a remittance."},
+      {t:"A government gives money to another country to build roads.", why:"Money from one government to another is official aid. A remittance is a private transfer from a migrant."},
+      {t:"A company builds a factory in another country.", why:"When a company builds a factory abroad, that’s foreign direct investment. A remittance is money that a migrant sends."},
+      {t:"A tourist spends money in hotels abroad.", why:"The tourist is spending money as a visitor. A remittance is money that a migrant sends home."}
     ]},
     {id:"e4u21-l5-x7", after:1, type:"mcq", q:"Which statement about remittances is best supported by the World Bank’s figures?", options:[
-      {t:"Recorded remittances exceeded foreign investment and aid combined.", ok:true, why:"Right. Recorded remittances to low- and middle-income countries were about $685 billion in 2024, more than foreign direct investment and aid combined, and the true total is higher. That is the estimate of the World Bank and KNOMAD (December 2024); informal transfers aren’t fully recorded."},
-      {t:"Remittances mostly go from poor countries to rich ones.", why:"The large recorded flows go to low- and middle-income countries."},
+      {t:"Recorded remittances exceeded foreign investment and aid combined.", ok:true, why:"The World Bank and KNOMAD estimated in December 2024 that recorded remittances to low- and middle-income countries were about $685 billion in 2024. That’s more than foreign direct investment and aid combined. The true total is higher, because informal transfers aren’t fully recorded."},
+      {t:"Remittances mostly go from poor countries to rich ones.", why:"The large recorded flows go to low- and middle-income countries, so it’s mostly the other way round."},
       {t:"The global average cost of sending money has already reached the 3 percent SDG target.", why:"The World Bank’s latest world average was 6.36 percent, more than double the target."},
-      {t:"Remittances are counted exactly, so the figures never change.", why:"Figures for recent years are estimates that are revised later. Informal transfers are missed."}
+      {t:"Remittances are counted exactly, so the figures never change.", why:"Figures for recent years are estimates, and they’re revised later. They also miss informal transfers."}
     ]},
-    {id:"e4u21-l5-x5", after:4, type:"number", q:"Amara sends $200. The provider charges a $7 fee. The market rate is 100 pesos per dollar, but the provider gives 97 pesos per dollar. What is the total cost of the transfer as a **percentage** of $200?", answer:6.5, tol:0.05, unit:"%", why:"Fee: $7. Exchange margin: the family gets 200 × 97 = 19,400 pesos instead of 20,000, a loss of 600 pesos = $6. Total cost: $7 + $6 = $13. As a share: 13 ÷ 200 = 0.065 = **6.5 percent**, more than double the SDG target of 3 percent.", wrongs:[
-      {v:3.5, tol:0.05, why:"That counts only the fee ($7 ÷ 200). The worse exchange rate is a hidden cost too."},
-      {v:3, tol:0.05, why:"That is only the exchange-rate margin (3 percent). Add the $7 fee."},
+    {id:"e4u21-l5-x5", after:4, type:"number", q:"Amara sends $200. The provider charges a $7 fee. The market rate is 100 pesos per dollar, but the provider gives 97 pesos per dollar. What is the total cost of the transfer as a **percentage** of $200?", answer:6.5, tol:0.05, unit:"%", why:"The fee is $7. The family gets 200 × 97 = 19,400 pesos instead of 20,000, so the exchange rate costs them another 600 pesos, or $6. The total is $7 + $6 = $13, and 13 ÷ 200 = 0.065 = **6.5 percent**. That’s more than double the SDG target of 3 percent.", wrongs:[
+      {v:3.5, tol:0.05, why:"You only counted the fee ($7 ÷ 200). The worse exchange rate is a hidden cost too."},
+      {v:3, tol:0.05, why:"You only counted the exchange-rate margin (3 percent). Add the $7 fee."},
       {v:13, tol:0.05, why:"$13 is the cost in dollars. The question asks for a percentage of $200."}
     ], hint2:"Work out the margin in dollars: how many pesos are lost, divided by 100 pesos per dollar. Then add the fee and divide by 200."},
-    {id:"e4u21-l12-x1", after:5, type:"number", q:"Kenji sends $400 a month. Provider P charges a $4 fee and a 3% margin. Provider Q charges a $9 fee and a 1% margin. How many dollars a **year** does he save by using the cheaper one?", answer:36, tol:0, unit:"$", why:"P: $4 + 3% of $400 ($12) = $16 a month. Q: $9 + 1% of $400 ($4) = $13 a month. Q saves $3 a month, so 12 × $3 = **$36** a year.", wrongs:[
-      {v:3, tol:0, why:"That is the saving for one month. Multiply by 12 for a year."},
-      {v:60, tol:0, why:"That compares only the fees ($9 − $4 = $5, × 12), and picks the wrong provider. Add the margins: P costs $16 and Q costs $13."},
-      {v:96, tol:0, why:"That compares only the margins ($12 − $4 = $8, × 12). Add the fees too."}
+    {id:"e4u21-l12-x1", after:5, type:"number", q:"Kenji sends $400 a month. Provider P charges a $4 fee and a 3% margin. Provider Q charges a $9 fee and a 1% margin. How many dollars a **year** does he save by using the cheaper one?", answer:36, tol:0, unit:"$", why:"P costs $4 + 3% of $400 ($12) = $16 a month. Q costs $9 + 1% of $400 ($4) = $13 a month. With Q, Kenji saves $3 a month, and 12 × $3 = **$36** a year.", wrongs:[
+      {v:3, tol:0, why:"You found the saving for one month. Multiply by 12 for a year."},
+      {v:60, tol:0, why:"You only compared the fees ($9 − $4 = $5, × 12), and that makes the wrong provider look cheaper. Add the margins: P costs $16 and Q costs $13."},
+      {v:96, tol:0, why:"You only compared the margins ($12 − $4 = $8, × 12). Add the fees too."}
     ], hint2:"For each provider: fee + margin % of $400. Compare the monthly totals, then multiply by 12."},
     {id:"e4u21-l12-x2", after:5, type:"spot", q:"A news paragraph about remittances. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"IFAD reported that migrants sent $728.6 billion to low- and middle-income countries in 2025.", flag:false, why:"Accurate: IFAD’s September 2026 report."},
+      {t:"IFAD reported that migrants sent $728.6 billion to low- and middle-income countries in 2025.", flag:false, why:"IFAD gave this figure in its September 2026 report."},
       " ",
-      {t:"This total counts every dollar sent, including cash carried by hand.", flag:true, why:"Inaccurate. Recorded totals miss much informal money, such as cash carried by hand."},
+      {t:"This total counts every dollar sent, including cash carried by hand.", flag:true, why:"Recorded totals miss a lot of informal money, such as cash carried by hand."},
       " ",
-      {t:"The world average cost has already fallen below the 3% target.", flag:true, why:"Inaccurate. The World Bank’s latest world average was 6.36%, more than twice the target."},
+      {t:"The world average cost has already fallen below the 3% target.", flag:true, why:"The World Bank’s latest world average was 6.36%, which is more than twice the target."},
       " ",
-      {t:"Digital transfers are often cheaper than sending cash through an agent.", flag:false, why:"Accurate: IFAD found about 4.6% for digital and 7.3% for non-digital services on average."},
+      {t:"Digital transfers are often cheaper than sending cash through an agent.", flag:false, why:"IFAD found that digital services cost about 4.6% on average, and non-digital services about 7.3%."},
       " ",
-      {t:"Remittances are a form of foreign aid paid by governments.", flag:true, why:"Inaccurate. They are private money earned by migrant workers."}
+      {t:"Remittances are a form of foreign aid paid by governments.", flag:true, why:"Remittances are private money that migrant workers have earned. Governments don’t pay them."}
     ]}
    ],
    apply:{
@@ -1551,65 +1551,65 @@ ICA.addUnit({
   checkpoint:["e4u21-q05","e4u21-q02","e4u21-q11","e4u21-q17","e4u21-q20","e4u21-q22","e4u21-q30","e4u21-q33","e4u21-q35","e4u21-q38","e4u21-q41","e4u21-q44"],
   cpBank:[
    {id:"e4u21-cp01", lesson:"e4u21-l1", level:1, q:"Ana, a citizen of Country P, has lived abroad for 20 years. She now wants to move back to P. Under human rights law, can P refuse to let her return?", options:[
-     {t:"Yes: after 20 years away, P may treat her like a foreigner", why:"Ana is not a foreigner in P. Human rights law protects every person’s right to return to their own country."},
-     {t:"No: she has a right to return to her own country", ok:true, why:"Correct. UDHR Article 13 and ICCPR Article 12 protect everyone’s right to leave any country and to return to their own, however long they have been away."},
-     {t:"Only if she first gets a visa from P", why:"A citizen doesn’t need a visa to enter her own country. Visas are permissions states give to non-nationals."},
-     {t:"Only if she was also born in P", why:"The right to return depends on it being her own country, through her citizenship, not on where she was born."}]},
+     {t:"Yes: after 20 years away, P may treat her like a foreigner", why:"Ana is still a citizen, so she isn’t a foreigner in P. Human rights law protects every person’s right to return to their own country."},
+     {t:"No: she has a right to return to her own country", ok:true, why:"UDHR Article 13 and ICCPR Article 12 protect everyone’s right to leave any country and to return to their own, however long they’ve been away."},
+     {t:"Only if she first gets a visa from P", why:"A citizen doesn’t need a visa to enter her own country. States give visas to people who aren’t their nationals."},
+     {t:"Only if she was also born in P", why:"Ana may return because P is her own country through her citizenship. It doesn’t matter where she was born."}]},
    {id:"e4u21-cp02", lesson:"e4u21-l2", level:1, q:"Kai is born in Country Z, which gives citizenship only by descent. Both his parents are citizens of Country W, which passes citizenship from parent to child wherever the child is born. Which citizenship does Kai most likely have?", options:[
-     {t:"Z’s, because he was born there", why:"Z gives citizenship only by descent (jus sanguinis), so birth on its territory isn’t enough."},
-     {t:"Both, because birth and descent always add up", why:"Kai would hold both only if Z gave citizenship by birth. It doesn’t."},
-     {t:"None: he is stateless", why:"Kai isn’t left in a gap. W’s rule of descent covers him, because his parents are W’s citizens."},
-     {t:"W’s, through his parents (jus sanguinis)", ok:true, why:"Right. W passes citizenship from parent to child wherever the child is born, so Kai is a citizen of W by descent."}]},
+     {t:"Z’s, because he was born there", why:"Country Z gives citizenship only by descent (jus sanguinis), so being born there isn’t enough."},
+     {t:"Both, because birth and descent always add up", why:"Kai would have both only if Z gave citizenship by birth, and it doesn’t."},
+     {t:"None: he is stateless", why:"Kai’s parents are citizens of W, and W’s rule of descent covers him. So he isn’t stateless."},
+     {t:"W’s, through his parents (jus sanguinis)", ok:true, why:"W passes citizenship from parent to child wherever the child is born, so Kai is a citizen of W by descent."}]},
    {id:"e4u21-cp03", lesson:"e4u21-l9", level:1, q:"A group of residents in a small town raises money and agrees to help a refugee family with housing, schooling and jobs for their first year after arrival. What is this an example of?", options:[
-     {t:"Community sponsorship", ok:true, why:"Yes. In community sponsorship, groups of residents support a refugee family’s arrival. It is a complementary pathway. It adds routes beyond the limited resettlement places."},
-     {t:"Voluntary repatriation", why:"Voluntary repatriation is refugees returning home by free choice once it is safe. This family is arriving in a new country."},
-     {t:"Temporary protection", why:"Temporary protection is quick, group-based protection for a limited time during mass arrivals. It is not organized by local residents."},
-     {t:"Externalization", why:"Externalization is a state acting beyond its borders to prevent or manage arrivals. This is local support for a family that has arrived."}]},
+     {t:"Community sponsorship", ok:true, why:"In community sponsorship, groups of residents help a refugee family to arrive and settle in. It’s a complementary pathway, so it adds to the limited number of resettlement places."},
+     {t:"Voluntary repatriation", why:"Voluntary repatriation means that refugees choose freely to go home once it’s safe. This family is arriving in a new country."},
+     {t:"Temporary protection", why:"Temporary protection is given quickly to whole groups during mass arrivals, and only for a limited time. Local residents don’t organize it."},
+     {t:"Externalization", why:"Externalization means that a state acts beyond its borders to prevent or manage arrivals. In this town, local people are supporting a family that has already arrived."}]},
    {id:"e4u21-cp04", lesson:"e4u21-l6", level:2, q:"Lior’s passport lets him visit Country K without a visa for short trips. But before he flies, K requires him to fill in an online form and receive approval. What is this?", options:[
      {t:"A residence permit", why:"A residence permit sets out how long someone may stay and what they may do on a longer stay. Lior is making a short visit."},
-     {t:"A visa on arrival at the airport", why:"A visa on arrival is given at the border. Lior’s approval comes online before he travels."},
-     {t:"Online travel permission (such as the ESTA, eTA or ETA)", ok:true, why:"Correct. Some destinations ask visa-free travelers to get online travel permission before flying. It is quicker than a visa but still a check before travel."},
-     {t:"The visa waiver arrangement itself", why:"The visa waiver is what lets Lior visit without a visa. The extra online approval that visa-free travelers must get before flying is a separate check."}]},
+     {t:"A visa on arrival at the airport", why:"You get a visa on arrival at the border. Lior’s approval comes online, before he travels."},
+     {t:"Online travel permission (such as the ESTA, eTA or ETA)", ok:true, why:"Some destinations ask visa-free travelers to get online permission before they fly. It’s quicker than a visa, but it’s still a check before travel."},
+     {t:"The visa waiver arrangement itself", why:"The visa waiver lets Lior visit without a visa. The online approval that he needs before flying is a separate check."}]},
    {id:"e4u21-cp05", lesson:"e4u21-l7", level:2, q:"Meera holds an “Overseas Citizen” card from her parents’ country of origin. It gives her long-term visa rights there, but not the right to vote. Is she a citizen of that country?", options:[
-     {t:"Yes, because the word “citizen” is on the card", why:"The name can mislead. What matters is whether the status gives an unconditional right to live in the country and to vote."},
-     {t:"Yes, because her family’s ancestry in that country makes her a citizen", why:"Ancestry may open an easier route, but each state decides who its nationals are. Ancestry alone doesn’t make someone a citizen."},
-     {t:"No: a visa status without the vote falls short of citizenship", ok:true, why:"Right. “Overseas citizenship” statuses can sound like citizenship but usually aren’t. Check for the vote and an unconditional right to live there; this card gives neither."},
-     {t:"No, because nobody may hold rights in two countries", why:"Many countries accept dual citizenship, and statuses like this give rights in a second country. The question is whether this card is citizenship."}]},
+     {t:"Yes, because the word “citizen” is on the card", why:"The name on the card can mislead you. Check whether the status gives an unconditional right to live in the country and to vote."},
+     {t:"Yes, because her family’s ancestry in that country makes her a citizen", why:"Ancestry may make it easier to become a citizen, but each state decides who its nationals are. Ancestry alone isn’t enough."},
+     {t:"No: a visa status without the vote falls short of citizenship", ok:true, why:"An “overseas citizenship” can sound like citizenship, but it usually isn’t. Check for the vote and an unconditional right to live there. Meera’s card gives her neither."},
+     {t:"No, because nobody may hold rights in two countries", why:"Many countries accept dual citizenship, and a card like Meera’s does give rights in a second country. The question is whether it makes her a citizen."}]},
    {id:"e4u21-cp06", lesson:"e4u21-l3", level:2, q:"Joseph flees across a border from a region where a foreign army’s invasion has caused widespread disorder. Nobody targeted him personally. He reaches an African country that is party to the OAU Refugee Convention. Which statement fits best?", options:[
-     {t:"He cannot be a refugee anywhere, because no one targeted him", why:"The 1951 definition may not cover him. But the OAU Convention adds people who flee external aggression or events that seriously disturb public order."},
-     {t:"He can qualify under the OAU Convention’s wider definition", ok:true, why:"Correct. Article I(2) adds people who flee external aggression, occupation, foreign domination or events that seriously disturb public order."},
-     {t:"He qualifies under the 1951 Convention, so the OAU text isn’t needed", why:"The 1951 definition needs a well-founded fear of persecution for one of five reasons. Fleeing general disorder may not meet that test."},
-     {t:"He is an internally displaced person", why:"IDPs haven’t crossed an international border. Joseph has left his country."}]},
+     {t:"He cannot be a refugee anywhere, because no one targeted him", why:"The 1951 definition may not cover Joseph. But the OAU Convention adds people who flee external aggression or events that seriously disturb public order."},
+     {t:"He can qualify under the OAU Convention’s wider definition", ok:true, why:"Article I(2) of the OAU Convention adds people who flee external aggression, occupation, foreign domination or events that seriously disturb public order."},
+     {t:"He qualifies under the 1951 Convention, so the OAU text isn’t needed", why:"The 1951 definition asks for a well-founded fear of persecution for one of five reasons. Someone who flees general disorder may not meet that test."},
+     {t:"He is an internally displaced person", why:"Internally displaced people haven’t crossed an international border. Joseph has left his country."}]},
    {id:"e4u21-cp07", lesson:"e4u21-l4", level:2, q:"A sudden war sends a million people into neighboring countries within weeks. A regional bloc gives them group protection for a limited period, without examining each claim first. What tool is this?", options:[
-     {t:"Resettlement", why:"Resettlement is the selected transfer of refugees to a third country that admits them permanently. This is quick protection in the countries they reached."},
-     {t:"Subsidiary protection", why:"Subsidiary protection is decided case by case for individuals who don’t meet the 1951 definition. Here no individual claims are examined first."},
-     {t:"Local integration", why:"Local integration is a durable solution with secure long-term status. This protection is for a limited time."},
-     {t:"Temporary protection", ok:true, why:"Yes. Temporary protection gives quick, group-based protection for a limited time during mass arrivals, as the EU did in March 2022."}]},
+     {t:"Resettlement", why:"In resettlement, selected refugees move to a third country that admits them permanently. The people in this case get quick protection in the countries that they’ve reached."},
+     {t:"Subsidiary protection", why:"Subsidiary protection is decided case by case, for people who don’t meet the 1951 definition. In this case, nobody’s claim is examined first."},
+     {t:"Local integration", why:"Local integration is a durable solution that gives people a secure long-term status. The protection in this case is only for a limited time."},
+     {t:"Temporary protection", ok:true, why:"Temporary protection helps whole groups quickly during mass arrivals, for a limited time. The EU used it in March 2022."}]},
    {id:"e4u21-cp08", lesson:"e4u21-l12", level:2, q:"Sending $200 costs a $4 fee plus an exchange-rate margin of 2%. What is the total cost as a percentage of $200, and how does it compare with SDG target 10.c?", options:[
-     {t:"2%; already below the 3% target, so the goal is met", why:"This counts only the margin. Add the $4 fee: $4 + $4 = $8, which is 4% of $200."},
-     {t:"4%; above the 3% target, below the 5% level", ok:true, why:"Correct. The margin is 2% of $200 = $4; with the $4 fee the total is $8, or 4%. SDG 10.c aims for under 3% and no corridors above 5%."},
-     {t:"6%; above both the 3% target and the 5% level", why:"Check the sum: $4 fee + $4 margin = $8, which is 4% of $200, not 6%."},
-     {t:"$4; the fee is the only real cost", why:"The exchange-rate margin is also a cost. The true cost is the fee plus the margin."}]},
+     {t:"2%; already below the 3% target, so the goal is met", why:"You only counted the margin. Add the $4 fee: $4 + $4 = $8, which is 4% of $200."},
+     {t:"4%; above the 3% target, below the 5% level", ok:true, why:"The margin is 2% of $200 = $4. With the $4 fee, the total is $8, or 4%. SDG 10.c aims for costs under 3%, with no corridors above 5%."},
+     {t:"6%; above both the 3% target and the 5% level", why:"Check your sum: the $4 fee and the $4 margin add up to $8. That’s 4% of $200, not 6%."},
+     {t:"$4; the fee is the only real cost", why:"The exchange-rate margin costs money too. To find the true cost, add the fee and the margin."}]},
    {id:"e4u21-cp09", lesson:"e4u21-l8", level:3, q:"Country R says: “There is no right to enter our country, so we may turn back any boat at sea, even if people on board say they fear persecution.” What is the best answer?", options:[
-     {t:"R is right: a state’s power over its borders has no limits", why:"Border control is a sovereign power, but international law limits it. Non-refoulement is one of the clearest limits."},
-     {t:"R is wrong: everyone has a right to enter any country they choose", why:"There is no general right to enter another country. The problem with R’s claim lies elsewhere."},
-     {t:"There is no general right to enter. But non-refoulement bars returning refugees to persecution in any way, including at sea", ok:true, why:"Right. Article 33 covers return “in any manner whatsoever”, and it applies wherever a state exercises control, as in *Hirsi Jamaa v. Italy*."},
-     {t:"Non-refoulement applies only once people are inside the country’s territory", why:"It applies at the border and wherever a state exercises control, including at sea."}]},
+     {t:"R is right: a state’s power over its borders has no limits", why:"States do have the power to control their borders, but international law limits it. Non-refoulement is one of the clearest limits."},
+     {t:"R is wrong: everyone has a right to enter any country they choose", why:"There’s no general right to enter another country. R’s claim is wrong for a different reason."},
+     {t:"There is no general right to enter. But non-refoulement bars returning refugees to persecution in any way, including at sea", ok:true, why:"Article 33 bans return “in any manner whatsoever”, and it applies wherever a state exercises control. *Hirsi Jamaa v. Italy* is an example."},
+     {t:"Non-refoulement applies only once people are inside the country’s territory", why:"Non-refoulement applies at the border and wherever a state exercises control, including at sea."}]},
    {id:"e4u21-cp10", lesson:"e4u21-l3", level:3, q:"Nadia was born stateless in Country S and has always lived there. She faces persecution in S because of her religion, and flees to Country T. Can she be a refugee under the 1951 Convention?", options:[
-     {t:"No: only people who hold a nationality can be refugees under the Convention", why:"The definition clearly covers people who have no nationality and are outside the country where they used to live."},
-     {t:"Yes: the definition also covers stateless people who fear persecution", ok:true, why:"Correct. It covers stateless people who are outside the country where they used to live and who fear persecution for a Convention reason. Religion is one of the five reasons, and for a stateless person the test looks at the country where she habitually lived."},
-     {t:"She is an internally displaced person", why:"Nadia has crossed into Country T, so she isn’t internally displaced."},
-     {t:"She automatically becomes a citizen of T on arrival", why:"Citizenship rules are set by each state. Arriving in T doesn’t make her a citizen, though T may make naturalization easier for refugees later."}]},
+     {t:"No: only people who hold a nationality can be refugees under the Convention", why:"The definition also covers people who have no nationality and are outside the country where they used to live."},
+     {t:"Yes: the definition also covers stateless people who fear persecution", ok:true, why:"The definition covers stateless people who are outside the country where they used to live and fear persecution there for a Convention reason. Nadia always lived in S, and religion is one of the five reasons."},
+     {t:"She is an internally displaced person", why:"Nadia has crossed a border into Country T, so she isn’t internally displaced."},
+     {t:"She automatically becomes a citizen of T on arrival", why:"Each state sets its own citizenship rules, and Nadia doesn’t become a citizen by arriving in T. T may make naturalization easier for refugees later, though."}]},
    {id:"e4u21-cp11", lesson:"e4u21-l4", level:3, q:"There are serious reasons to believe an asylum applicant committed war crimes. He would face a real risk of torture if sent home. What follows?", options:[
-     {t:"He must be recognized as a refugee, because he fears serious harm", why:"Article 1F excludes people when there are serious reasons to believe they committed war crimes. This is true even if they fear persecution."},
-     {t:"Once excluded, he can be sent anywhere, including home", why:"Exclusion from refugee status doesn’t remove all protection. The ban on return to torture has no exceptions."},
-     {t:"He is excluded because of his nationality", why:"Exclusion is decided case by case on serious reasons about a person’s own acts. It is never a list of nationalities."},
-     {t:"He is excluded from refugee status, but the Convention against Torture still bars returning him to torture", ok:true, why:"Right. Article 1F stops the regime protecting perpetrators, but human rights law, such as the Convention against Torture, bans return to a real risk of torture without exception."}]},
+     {t:"He must be recognized as a refugee, because he fears serious harm", why:"Article 1F excludes people when there are serious reasons to believe that they committed war crimes, even if they fear persecution."},
+     {t:"Once excluded, he can be sent anywhere, including home", why:"A person who is excluded from refugee status still has some protection. The ban on return to torture has no exceptions."},
+     {t:"He is excluded because of his nationality", why:"Each case is decided separately, and there must be serious reasons that concern the person’s own acts. Nobody is excluded because of their nationality."},
+     {t:"He is excluded from refugee status, but the Convention against Torture still bars returning him to torture", ok:true, why:"Article 1F keeps people who committed such crimes from being protected as refugees. But the Convention against Torture bans return to a real risk of torture without exception, so he can’t be sent home."}]},
    {id:"e4u21-cp12", lesson:"e4u21-l11", level:3, q:"Lukas, a Norwegian citizen, moves to Portugal for a job. Later he drives from Spain into France with no passport check. Then he flies to Ireland, where his passport is checked. Which explanation is correct?", options:[
-     {t:"Norway is a full member of the EU, so all three trips are covered by exactly the same EU rules", why:"Norway is outside the EU. It takes part in EU free movement and is in the Schengen area."},
-     {t:"Free movement covers his job and Schengen covers his drive, but Ireland is outside Schengen", ok:true, why:"Correct. Schengen removes routine checks between Spain and France, and Ireland checks his passport because it is not in Schengen. EU free movement extends to Norway, so he may work in Portugal. Border-free travel is the separate Schengen arrangement, which Ireland is not part of."},
-     {t:"Ireland checks his passport because it isn’t in the EU", why:"Ireland is in the EU. It checks passports because it is outside the Schengen area."},
-     {t:"Free movement means no passport checks anywhere in Europe", why:"Free movement is about rights to live and work. Removing passport checks is a separate arrangement, Schengen, which not every country joins."}]}
+     {t:"Norway is a full member of the EU, so all three trips are covered by exactly the same EU rules", why:"Norway isn’t in the EU, though it takes part in EU free movement and is in the Schengen area."},
+     {t:"Free movement covers his job and Schengen covers his drive, but Ireland is outside Schengen", ok:true, why:"EU free movement extends to Norway, so Lukas may work in Portugal. Schengen is a separate arrangement that removes routine checks between Spain and France. Ireland isn’t part of it, so his passport is checked there."},
+     {t:"Ireland checks his passport because it isn’t in the EU", why:"Ireland is in the EU. It checks passports because it’s outside the Schengen area."},
+     {t:"Free movement means no passport checks anywhere in Europe", why:"Free movement gives people rights to live and work in other countries. Travel without passport checks is a separate arrangement, Schengen, and not every country has joined it."}]}
   ],
   codex:[
    {id:"borders-and-sovereignty", title:"Borders, passports and visas", aka:["border control","passport","visa","right to leave","carrier sanctions","border securitization","mobility divide"], tags:["migration studies","borders","governance"],
@@ -1917,364 +1917,364 @@ ICA.addUnit({
   ],
   bank:[
    {id:"e4u21-q01", lesson:"e4u21-l1", level:1, q:"Which right does the Universal Declaration of Human Rights (Article 13) give?", options:[
-     {t:"To leave any country, including one’s own, and to return to one’s own country", ok:true, why:"Correct. Article 13(2) covers leaving and returning, not entering other countries."},
-     {t:"To enter and live in any country", why:"No human rights instrument gives a general right to enter other states."},
-     {t:"To receive a passport from any country", why:"Passports are issued by one’s own state of nationality."},
-     {t:"To travel without any documents", why:"The Declaration says nothing of the kind; states may require documents."}]},
+     {t:"To leave any country, including one’s own, and to return to one’s own country", ok:true, why:"Article 13(2) covers leaving a country and returning to your own. It doesn’t mention entering other countries."},
+     {t:"To enter and live in any country", why:"No human rights instrument gives people a general right to enter other states."},
+     {t:"To receive a passport from any country", why:"You get a passport from the state where you’re a national."},
+     {t:"To travel without any documents", why:"The Declaration doesn’t say this, and states may require documents."}]},
    {id:"e4u21-q02", lesson:"e4u21-l6", level:2, q:"Tomás holds a valid tourist visa, but the officer at the airport refuses him entry. In most countries, is that possible?", options:[
-     {t:"Yes: a visa lets you ask to enter, but officers decide.", ok:true, why:"Right. A visa lets you travel and ask to be admitted, but the border officer usually makes the final decision. It is not a guarantee of entry in most systems."},
-     {t:"No: a visa is a legal guarantee of entry.", why:"In most countries the decision at the border remains with the officer."},
-     {t:"Only if the UN approves the refusal.", why:"The UN plays no role in individual entry decisions."},
-     {t:"No: visas can only be canceled before the flight leaves.", why:"Entry can be refused at the border, for example if the purpose of the trip seems different from the visa."}]},
+     {t:"Yes: a visa lets you ask to enter, but officers decide.", ok:true, why:"A visa lets Tomás travel and ask to be admitted. In most systems it doesn’t guarantee entry, because the border officer usually makes the final decision."},
+     {t:"No: a visa is a legal guarantee of entry.", why:"In most countries, the officer at the border still makes the decision."},
+     {t:"Only if the UN approves the refusal.", why:"The UN plays no part in decisions about individual travelers."},
+     {t:"No: visas can only be canceled before the flight leaves.", why:"A traveler can still be refused at the border, for example if the purpose of the trip doesn’t seem to match the visa."}]},
    {id:"e4u21-q03", lesson:"e4u21-l6", level:1, q:"What did the 1920 League of Nations conference in Paris do for passports?", options:[
-     {t:"It agreed a standard booklet format, the ancestor of today’s passport", ok:true, why:"Correct: 32 pages, 15.5 by 10.5 centimeters, with the bearer’s description."},
-     {t:"It abolished passports in Europe", why:"It did the opposite, standardizing a document that had become compulsory during the war."},
-     {t:"It created machine-readable passports with chips", why:"Machine-readable standards came from ICAO much later."},
-     {t:"It created the first refugee convention", why:"The 1951 Convention came three decades later; the Nansen passport (1922) was an earlier refugee tool."}]},
+     {t:"It agreed a standard booklet format, the ancestor of today’s passport", ok:true, why:"The standard booklet had 32 pages of 15.5 by 10.5 centimeters and described the person who carried it."},
+     {t:"It abolished passports in Europe", why:"The conference did the opposite. Passports had become compulsory during the war, and it gave them a standard form."},
+     {t:"It created machine-readable passports with chips", why:"The standards for machine-readable passports came much later, from ICAO."},
+     {t:"It created the first refugee convention", why:"The 1951 Convention came three decades later. An earlier tool for refugees was the Nansen passport of 1922."}]},
    {id:"e4u21-q04", lesson:"e4u21-l6", level:1, q:"What was the Nansen passport?", options:[
-     {t:"An identity certificate created in 1922 for refugees who had no valid passport", ok:true, why:"Correct. It was used by about 450,000 people and honored by more than 50 countries."},
-     {t:"A passport for Norwegian polar explorers", why:"It was named after Fridtjof Nansen, but it was for refugees."},
-     {t:"A visa waiver between European states", why:"It was an identity document for refugees, not a visa arrangement."},
-     {t:"The first e-passport with a chip", why:"Chips came at the end of the 20th century, not in 1922."}]},
+     {t:"An identity certificate created in 1922 for refugees who had no valid passport", ok:true, why:"About 450,000 people used the Nansen passport, and more than 50 countries accepted it."},
+     {t:"A passport for Norwegian polar explorers", why:"The name comes from Fridtjof Nansen, but the passport was for refugees."},
+     {t:"A visa waiver between European states", why:"The Nansen passport was an identity document for refugees. It didn’t set up visa-free travel between states."},
+     {t:"The first e-passport with a chip", why:"Passports got chips at the end of the 20th century, long after 1922."}]},
    {id:"e4u21-q05", lesson:"e4u21-l1", level:3, q:"An airline refuses to let Nour board because her papers for the destination seem incomplete. What does this show about modern border control?", options:[
-     {t:"Control often happens before travel, through carriers.", ok:true, why:"Right. Carriers can be fined for transporting people without valid documents. These carrier sanctions turn check-in desks far away into part of the border."},
-     {t:"Airlines make the final decision on entry into countries.", why:"Airlines decide whether to carry passengers. The destination state decides who may enter."},
-     {t:"Border control only happens at the line.", why:"This example shows control happening before travel."},
-     {t:"Nour has been refused asylum.", why:"Nobody has examined any asylum claim. This is a document check before boarding."}]},
+     {t:"Control often happens before travel, through carriers.", ok:true, why:"Carriers can be fined if they transport people without valid documents. Because of these carrier sanctions, check-in desks far away work as part of the border."},
+     {t:"Airlines make the final decision on entry into countries.", why:"Airlines decide whether to carry a passenger. The destination state decides who may enter."},
+     {t:"Border control only happens at the line.", why:"Nour was stopped before she even traveled, so this check didn’t happen at the line."},
+     {t:"Nour has been refused asylum.", why:"Nobody has examined an asylum claim in this case. The airline only checked Nour’s documents before boarding."}]},
    {id:"e4u21-q06", lesson:"e4u21-l6", level:2, q:"Which description of passport indexes is accurate?", options:[
-     {t:"Private firms rank them by visa-free access.", ok:true, why:"Right. They count how many destinations holders can enter without a visa in advance. Methods differ (for example on visas on arrival), and rankings change often."},
-     {t:"The UN publishes one official ranking every year.", why:"No UN body publishes such rankings."},
-     {t:"They measure the physical quality of passports.", why:"“Power” here refers to visa-free access, not the document itself."},
-     {t:"They rank countries by how many migrants they admit.", why:"They count where a passport’s holders can go, not who a country admits."}]},
+     {t:"Private firms rank them by visa-free access.", ok:true, why:"The firms count how many destinations people can enter without getting a visa in advance. Their methods differ (for example on visas on arrival), and the rankings change often."},
+     {t:"The UN publishes one official ranking every year.", why:"No UN body publishes rankings like these."},
+     {t:"They measure the physical quality of passports.", why:"A “powerful” passport is one with a lot of visa-free access. The indexes don’t look at how well the document is made."},
+     {t:"They rank countries by how many migrants they admit.", why:"The indexes count where a passport’s holders can go. They don’t look at how many people a country admits."}]},
    {id:"e4u21-q07", lesson:"e4u21-l6", level:2, q:"Researchers describe a “global mobility divide”. What does it refer to?", options:[
-     {t:"Visa-free travel has grown mainly for citizens of richer countries.", ok:true, why:"Correct. Many people from poorer countries still face visa requirements. Studies of visa policies, such as Mau and colleagues (2015), describe this pattern."},
-     {t:"Rich and poor countries are separated by physical walls almost everywhere.", why:"The term describes unequal visa access, not walls."},
-     {t:"Cell phone access differs between countries.", why:"Here “mobility” means international travel, not cell phones."},
-     {t:"Everyone now travels freely without visas.", why:"Access remains very unequal."}]},
+     {t:"Visa-free travel has grown mainly for citizens of richer countries.", ok:true, why:"Many people from poorer countries still need visas for most trips. Studies of visa policies, such as Mau and colleagues (2015), describe this pattern."},
+     {t:"Rich and poor countries are separated by physical walls almost everywhere.", why:"The term is about unequal access to visa-free travel. It doesn’t refer to walls."},
+     {t:"Cell phone access differs between countries.", why:"In this term, “mobility” means international travel. It has nothing to do with cell phones."},
+     {t:"Everyone now travels freely without visas.", why:"Many people still need visas, and access to visa-free travel remains very unequal."}]},
    {id:"e4u21-q08", lesson:"e4u21-l10", level:3, q:"A politician says: “Our border is under attack; we must deploy the army now.” Using the lesson’s concepts, what is the best analysis?", options:[
-     {t:"It is a securitizing move.", ok:true, why:"Right. It frames migration as an existential threat to justify extraordinary measures; analysts would then examine the evidence and the effects. Naming the move doesn’t decide whether the policy is right; it helps you analyze the framing."},
-     {t:"It is a neutral statistical statement.", why:"“Under attack” is threat framing, not a statistic."},
-     {t:"It proves that migrants are dangerous.", why:"A speech is a claim, not evidence; the lesson asks you to check the evidence."},
-     {t:"It is an example of jus soli.", why:"Jus soli is a citizenship rule, unrelated to this framing."}]},
+     {t:"It is a securitizing move.", ok:true, why:"The politician presents migration as a threat to survival to justify extraordinary measures. When you call this a securitizing move, you haven’t decided whether the policy is right. You still need to look at the evidence and the effects."},
+     {t:"It is a neutral statistical statement.", why:"The words “under attack” present migration as a threat. The sentence contains no statistics."},
+     {t:"It proves that migrants are dangerous.", why:"A politician’s speech makes a claim, but it doesn’t prove it. The lesson asks you to check the evidence."},
+     {t:"It is an example of jus soli.", why:"*Jus soli* is a rule about citizenship by birthplace. It has no connection with this speech."}]},
    {id:"e4u21-q09", lesson:"e4u21-l6", level:3, q:"Javier can visit a country for 90 days without a visa, but takes a paid job there during his stay. What is the most likely problem?", options:[
-     {t:"Visa-free visits usually don’t allow paid work.", ok:true, why:"Right. They usually allow tourism or business meetings, so he may be breaching his conditions of stay. Permission to enter comes with conditions; work usually needs a work visa or permit."},
-     {t:"There is no problem: visa-free means no rules at all.", why:"Visa-free entry still comes with conditions about purpose and length of stay."},
-     {t:"He becomes a citizen after 90 days.", why:"Citizenship requires birth rules or naturalization, not a short visit."},
-     {t:"He is automatically a refugee.", why:"Refugee status depends on a well-founded fear of persecution, not on working."}]},
+     {t:"Visa-free visits usually don’t allow paid work.", ok:true, why:"Visa-free visits usually allow tourism or business meetings. Paid work usually needs a work visa or permit, so Javier may be breaking the conditions of his stay."},
+     {t:"There is no problem: visa-free means no rules at all.", why:"Even without a visa, visitors must follow conditions about why they come and how long they stay."},
+     {t:"He becomes a citizen after 90 days.", why:"People get citizenship through birth rules or naturalization. A short visit isn’t enough."},
+     {t:"He is automatically a refugee.", why:"A refugee has a well-founded fear of persecution. Working during a visit doesn’t make Javier one."}]},
    {id:"e4u21-q10", lesson:"e4u21-l2", level:1, q:"What does jus sanguinis mean?", options:[
-     {t:"Citizenship passed from a parent to a child", ok:true, why:"Correct: “right of blood”, wherever the child is born."},
-     {t:"Citizenship given to anyone born on the territory", why:"That is jus soli, “right of the soil”."},
-     {t:"Citizenship gained after years of residence", why:"That is naturalization."},
-     {t:"Citizenship of two countries at once", why:"That is dual citizenship."}]},
+     {t:"Citizenship passed from a parent to a child", ok:true, why:"*Jus sanguinis* means “right of blood,” and it applies wherever the child is born."},
+     {t:"Citizenship given to anyone born on the territory", why:"Citizenship by birthplace is called *jus soli*, or “right of the soil.”"},
+     {t:"Citizenship gained after years of residence", why:"Gaining citizenship after years of residence is called naturalization."},
+     {t:"Citizenship of two countries at once", why:"Being a citizen of two countries at once is called dual citizenship."}]},
    {id:"e4u21-q11", lesson:"e4u21-l2", level:2, q:"Lucía’s parents are visiting Mexico when she is born there. Neither parent is Mexican or a diplomat. What is most likely?", options:[
-     {t:"She is Mexican by birth, because Mexico follows jus soli.", ok:true, why:"Right. Birth on the territory is enough in most of the Americas, with narrow exceptions such as diplomats’ children."},
-     {t:"She can’t be Mexican, because neither of her parents is Mexican.", why:"That would be true under pure jus sanguinis, but Mexico uses jus soli."},
-     {t:"She must live in Mexico for ten years first.", why:"Jus soli gives citizenship at birth, without a residence period."},
-     {t:"She is automatically stateless.", why:"She gets Mexican citizenship at birth, and may also get her parents’ by descent."}]},
+     {t:"She is Mexican by birth, because Mexico follows jus soli.", ok:true, why:"In most of the Americas, it’s enough to be born in the country. There are narrow exceptions, such as diplomats’ children."},
+     {t:"She can’t be Mexican, because neither of her parents is Mexican.", why:"This would be true under pure jus sanguinis, but Mexico uses jus soli."},
+     {t:"She must live in Mexico for ten years first.", why:"Jus soli gives citizenship at birth, so Lucía doesn’t have to live there first."},
+     {t:"She is automatically stateless.", why:"Lucía becomes a Mexican citizen at birth, so she isn’t stateless. She may also get her parents’ citizenship by descent."}]},
    {id:"e4u21-q12", lesson:"e4u21-l2", level:1, q:"Since 1983, what decides whether a child born in the United Kingdom is British at birth?", options:[
-     {t:"Whether a parent is British or settled in the UK", ok:true, why:"Correct. The British Nationality Act 1981, in force from 1983, made UK birthright conditional."},
-     {t:"Birth in the UK alone, without conditions", why:"That was the rule before 1983."},
-     {t:"A citizenship test taken by the child", why:"Children don’t take tests to gain citizenship at birth."},
-     {t:"Whether the child is born in a hospital", why:"The place within the country doesn’t matter; parents’ status does."}]},
+     {t:"Whether a parent is British or settled in the UK", ok:true, why:"The British Nationality Act 1981 brought in this condition, and it came into force in 1983."},
+     {t:"Birth in the UK alone, without conditions", why:"Birth in the UK was enough before 1983, but the rule has changed."},
+     {t:"A citizenship test taken by the child", why:"Children don’t take a test to get citizenship at birth."},
+     {t:"Whether the child is born in a hospital", why:"It doesn’t matter where in the country the child is born. The parents’ status decides."}]},
    {id:"e4u21-q13", lesson:"e4u21-l7", level:2, q:"Which list gives typical requirements for naturalization?", options:[
-     {t:"Years of lawful residence, language, civics knowledge and good character", ok:true, why:"Correct. Details vary by country, but these are the common elements."},
-     {t:"Being born in the country", why:"Birth gives citizenship through jus soli, not naturalization."},
-     {t:"Owning a house and a car, and having a large amount of savings in a bank", why:"Property ownership isn’t a standard requirement, though some states ask for means of support."},
-     {t:"Approval by the UN", why:"Naturalization is decided by each state."}]},
+     {t:"Years of lawful residence, language, civics knowledge and good character", ok:true, why:"The details vary by country, but most ask for these things in some form."},
+     {t:"Being born in the country", why:"Someone who is a citizen because they were born in the country has citizenship through jus soli. Naturalization comes later in life."},
+     {t:"Owning a house and a car, and having a large amount of savings in a bank", why:"Countries don’t normally ask applicants to own property, though some do ask whether they can support themselves."},
+     {t:"Approval by the UN", why:"Each state decides about naturalization. The UN doesn’t have to approve it."}]},
    {id:"e4u21-q14", lesson:"e4u21-l2", level:3, q:"A child is born in a country that gives citizenship only by descent. Her mother’s country lets only fathers pass on citizenship, and her father is stateless. What is the risk?", options:[
-     {t:"The child may be left stateless.", ok:true, why:"Right. The birth country gives citizenship only by descent, the mother can’t pass hers on, and the father has none to pass on. Unequal rules for mothers are a known cause of statelessness."},
-     {t:"The child gets the mother’s citizenship automatically.", why:"In this case the mother’s country lets only fathers pass on citizenship."},
-     {t:"The child gets the birth country’s citizenship because she was born there.", why:"That country gives citizenship only by descent, so birth there isn’t enough."},
-     {t:"The child will be a refugee.", why:"Statelessness and refugee status are different; this child hasn’t fled persecution."}]},
+     {t:"The child may be left stateless.", ok:true, why:"The birth country gives citizenship only by descent, the mother can’t pass hers on, and the father has none to pass on. Unequal rules for mothers are a known cause of statelessness."},
+     {t:"The child gets the mother’s citizenship automatically.", why:"The mother’s country lets only fathers pass on citizenship, so she can’t give hers to her child."},
+     {t:"The child gets the birth country’s citizenship because she was born there.", why:"The birth country gives citizenship only by descent, so being born there isn’t enough."},
+     {t:"The child will be a refugee.", why:"Being stateless isn’t the same as being a refugee. This child hasn’t fled from persecution."}]},
    {id:"e4u21-q15", lesson:"e4u21-l7", level:1, q:"What did Tomas Hammar mean by “denizens”?", options:[
-     {t:"Long-term residents who have many rights but not full citizenship", ok:true, why:"Correct. His 1990 book described them as between guests and citizens."},
-     {t:"People who hold two citizenships at once and can vote in both countries", why:"That is dual citizenship."},
-     {t:"Tourists on short visits", why:"Denizens are long-term residents, not short-term visitors."},
-     {t:"People with no nationality", why:"That is statelessness."}]},
+     {t:"Long-term residents who have many rights but not full citizenship", ok:true, why:"In his 1990 book, Hammar described denizens as people between guests and citizens."},
+     {t:"People who hold two citizenships at once and can vote in both countries", why:"People who are citizens of two countries have dual citizenship."},
+     {t:"Tourists on short visits", why:"Denizens live in a country for a long time, and tourists only make a short visit."},
+     {t:"People with no nationality", why:"People with no nationality are stateless."}]},
    {id:"e4u21-q16", lesson:"e4u21-l7", level:2, q:"Dmitri naturalized in Germany in 2025 and kept his first citizenship. Was that possible under German law?", options:[
-     {t:"Yes: since June 2024 Germany generally accepts dual citizenship.", ok:true, why:"Right. Germany’s 2024 reform ended the general rule that people who naturalize must give up their first citizenship."},
-     {t:"No: Germany forbids dual citizenship in all cases.", why:"That was closer to the old rule. Since June 2024 Germany generally accepts dual citizenship."},
-     {t:"Only if he gave up his first citizenship within a year.", why:"No such condition applies under the 2024 rules."},
-     {t:"Only if he was born in Germany.", why:"Birthplace isn’t the test for naturalization; he applied as an adult resident."}]},
+     {t:"Yes: since June 2024 Germany generally accepts dual citizenship.", ok:true, why:"Germany’s 2024 reform ended the general rule that people must give up their first citizenship when they naturalize."},
+     {t:"No: Germany forbids dual citizenship in all cases.", why:"This is closer to the old rule. Since June 2024, Germany generally accepts dual citizenship."},
+     {t:"Only if he gave up his first citizenship within a year.", why:"The 2024 rules don’t set any condition like this."},
+     {t:"Only if he was born in Germany.", why:"Dmitri applied as an adult who lived in Germany. For naturalization, it doesn’t matter where he was born."}]},
    {id:"e4u21-q17", lesson:"e4u21-l7", level:3, q:"Mei has lived in a country for 15 years as a permanent resident. She uses public health care, works and pays taxes, but cannot vote in national elections. Which statement best describes her position?", options:[
-     {t:"She is a denizen, without full citizenship.", ok:true, why:"Right. She has secure residence and many rights. Hammar’s concept fits; whether she should get the vote is a normative debate."},
-     {t:"She is a citizen because she pays taxes and works.", why:"Paying taxes doesn’t make someone a citizen."},
-     {t:"She is stateless.", why:"She presumably has a nationality elsewhere; statelessness means none at all."},
-     {t:"She is an asylum seeker.", why:"Nothing suggests she has asked for international protection."}]},
+     {t:"She is a denizen, without full citizenship.", ok:true, why:"Mei has secure residence and many rights, so Hammar’s word “denizen” fits. Whether she should also get the vote is a question about values that people still debate."},
+     {t:"She is a citizen because she pays taxes and works.", why:"Paying taxes and working don’t make someone a citizen."},
+     {t:"She is stateless.", why:"A stateless person has no nationality at all. Mei presumably has one from another country."},
+     {t:"She is an asylum seeker.", why:"The text doesn’t say that Mei has asked for international protection."}]},
    {id:"e4u21-q18", lesson:"e4u21-l7", level:2, q:"What happened to Germany’s naturalization rules in 2024–25?", options:[
-     {t:"Germany cut residence to five years and accepted dual citizenship.", ok:true, why:"Correct. The 2024 reform also added a three-year fast route, which was abolished in October 2025. The five-year rule and acceptance of dual citizenship remained."},
-     {t:"Germany introduced unconditional jus soli for all children born there.", why:"Germany’s birthright rule depends on a parent’s lawful residence."},
-     {t:"Germany banned naturalization.", why:"It changed the rules but didn’t ban naturalization."},
-     {t:"Germany required ten years of residence.", why:"The usual requirement became five years, not ten."}]},
+     {t:"Germany cut residence to five years and accepted dual citizenship.", ok:true, why:"The 2024 reform also added a fast route after three years, but this was abolished in October 2025. The five-year rule and the acceptance of dual citizenship stayed."},
+     {t:"Germany introduced unconditional jus soli for all children born there.", why:"In Germany, a child gets citizenship by birth there only if a parent has lived there lawfully for long enough."},
+     {t:"Germany banned naturalization.", why:"Germany changed its rules for naturalization, but people can still naturalize."},
+     {t:"Germany required ten years of residence.", why:"Germany now usually asks for five years, not ten."}]},
    {id:"e4u21-q19", lesson:"e4u21-l3", level:1, q:"What did the 1967 Protocol change?", options:[
-     {t:"It removed the Convention’s time and place limits.", ok:true, why:"Correct. It removed the limit to events before 1951 and the option to cover only Europe. It made the refugee definition universal in time and place."},
-     {t:"It created UNHCR.", why:"UNHCR was created by the General Assembly in 1950 and began work in 1951."},
-     {t:"It added climate change as a reason for refugee status.", why:"No refugee treaty includes climate change as a ground."},
-     {t:"It abolished non-refoulement.", why:"Non-refoulement remains the Convention’s cornerstone."}]},
+     {t:"It removed the Convention’s time and place limits.", ok:true, why:"The original Convention covered only events before 1951, and states could limit it to Europe. The Protocol removed both limits, so the definition now applies at any time and in any place."},
+     {t:"It created UNHCR.", why:"The General Assembly created UNHCR in 1950, and it began work in 1951."},
+     {t:"It added climate change as a reason for refugee status.", why:"No refugee treaty names climate change as a reason for refugee status."},
+     {t:"It abolished non-refoulement.", why:"Non-refoulement is still the most important rule in the Convention."}]},
    {id:"e4u21-q20", lesson:"e4u21-l3", level:2, q:"Which of these is **not** one of the five reasons in the 1951 refugee definition?", options:[
-     {t:"Poverty", ok:true, why:"Correct. Poverty alone is not a Convention reason. The five are race, religion, nationality, membership of a particular social group and political opinion."},
+     {t:"Poverty", ok:true, why:"Poverty alone isn’t a Convention reason. The five reasons are race, religion, nationality, membership of a particular social group and political opinion."},
      {t:"Religion", why:"Religion is one of the five reasons."},
      {t:"Political opinion", why:"Political opinion is one of the five reasons."},
-     {t:"Membership of a particular social group", why:"This is one of the five reasons."}]},
+     {t:"Membership of a particular social group", why:"Membership of a particular social group is one of the five reasons."}]},
    {id:"e4u21-q21", lesson:"e4u21-l3", level:2, q:"Amara fled violence but is still inside her own country. In law, what is she?", options:[
-     {t:"An internally displaced person, because she hasn’t crossed an international border", ok:true, why:"Right. Refugee definitions require being outside one’s country; IDPs need protection too, under other rules."},
-     {t:"A refugee under the 1951 Convention", why:"The first test, being outside her country, isn’t met."},
-     {t:"A stateless person", why:"Nothing suggests she lacks a nationality."},
-     {t:"A denizen", why:"Denizenship is about long-term residents abroad without citizenship."}]},
+     {t:"An internally displaced person, because she hasn’t crossed an international border", ok:true, why:"The refugee definitions only cover people outside their own country. Internally displaced people need protection too, but it comes under other rules."},
+     {t:"A refugee under the 1951 Convention", why:"The first test is that the person is outside her country, and Amara isn’t."},
+     {t:"A stateless person", why:"The question doesn’t say that Amara has no nationality."},
+     {t:"A denizen", why:"Denizens live abroad for a long time without being citizens. Amara is still in her own country."}]},
    {id:"e4u21-q22", lesson:"e4u21-l8", level:3, q:"Dmitri asks for asylum at a border. Before examining his claim, officials plan to send him straight back to the country he fled. Why is this a problem?", options:[
-     {t:"Non-refoulement protects him while his claim is pending.", ok:true, why:"Right. A refugee is a refugee before being recognized. Return “in any manner whatsoever” includes rejection at the frontier."},
-     {t:"There is no problem: protection only starts after recognition.", why:"Recognition is declaratory; protection from return applies before it."},
-     {t:"The problem is only that he lacks a visa.", why:"Lacking a visa doesn’t remove protection from return."},
-     {t:"The UN must approve every return.", why:"The issue is the state’s own obligation, not UN approval."}]},
+     {t:"Non-refoulement protects him while his claim is pending.", ok:true, why:"A person is already a refugee before a state recognizes them. The ban on return “in any manner whatsoever” also covers turning someone back at the border."},
+     {t:"There is no problem: protection only starts after recognition.", why:"Recognition only confirms a status that someone already has, so people are protected from return before it too."},
+     {t:"The problem is only that he lacks a visa.", why:"Someone without a visa is still protected from return."},
+     {t:"The UN must approve every return.", why:"The UN doesn’t have to approve anything. The state itself has a duty not to send Dmitri back to danger."}]},
    {id:"e4u21-q23", lesson:"e4u21-l3", level:1, q:"What does the OAU Refugee Convention (1969) add to the 1951 definition?", options:[
-     {t:"People fleeing aggression, occupation or major disorder", ok:true, why:"Correct. Article I(2) covers external aggression, occupation, foreign domination and events that seriously disturb public order."},
-     {t:"People moving for better jobs", why:"Economic migration is not covered by either definition."},
-     {t:"Only people from Europe", why:"That was an option in the original 1951 Convention, not the OAU Convention."},
-     {t:"Nothing new: it repeats the 1951 Convention word for word", why:"It keeps the 1951 definition and adds a wider second paragraph."}]},
+     {t:"People fleeing aggression, occupation or major disorder", ok:true, why:"Article I(2) covers external aggression, occupation, foreign domination and events that seriously disturb public order."},
+     {t:"People moving for better jobs", why:"Neither definition covers people who move for economic reasons."},
+     {t:"Only people from Europe", why:"The original 1951 Convention let states limit it to Europe. The OAU Convention didn’t."},
+     {t:"Nothing new: it repeats the 1951 Convention word for word", why:"The OAU Convention keeps the 1951 definition, but it adds a second paragraph that makes it wider."}]},
    {id:"e4u21-q24", lesson:"e4u21-l3", level:2, q:"Which statement about the Cartagena Declaration (1984) is accurate?", options:[
-     {t:"It is non-binding, but many states wrote it into law.", ok:true, why:"Correct. Many Latin American countries have written its wider definition into their national laws. Its influence comes through national legislation."},
-     {t:"It is a binding treaty ratified by every country in the world.", why:"It is a declaration from a regional meeting, not a global treaty."},
-     {t:"It narrowed the refugee definition.", why:"It recommends a wider definition. It adds generalized violence and massive human rights violations."},
-     {t:"It created the European asylum system.", why:"It concerns Latin America, especially Central America."}]},
+     {t:"It is non-binding, but many states wrote it into law.", ok:true, why:"Many Latin American countries have written the Declaration’s wider definition into their national laws, and that’s how it has its influence."},
+     {t:"It is a binding treaty ratified by every country in the world.", why:"The Declaration came from a regional meeting. It isn’t a global treaty."},
+     {t:"It narrowed the refugee definition.", why:"The Declaration recommends a wider definition, which also covers generalized violence and massive human rights violations."},
+     {t:"It created the European asylum system.", why:"The Cartagena Declaration is about Latin America, especially Central America."}]},
    {id:"e4u21-q25", lesson:"e4u21-l3", level:1, q:"When did the EU Pact on Migration and Asylum start to apply?", options:[
-     {t:"June 12, 2026, after adoption in May 2024", ok:true, why:"Correct. The package was adopted in May 2024 and its rules became fully applicable on June 12, 2026."},
-     {t:"1951, with the Refugee Convention", why:"The Pact is a 2024 EU reform."},
-     {t:"1984, with the Cartagena Declaration", why:"Cartagena is a Latin American declaration."},
-     {t:"It has never been adopted.", why:"It was adopted in May 2024 and applies from June 12, 2026."}]},
+     {t:"June 12, 2026, after adoption in May 2024", ok:true, why:"The EU adopted the package in May 2024, and its rules became fully applicable on June 12, 2026."},
+     {t:"1951, with the Refugee Convention", why:"The 1951 Refugee Convention is much older. The Pact is an EU reform from 2024."},
+     {t:"1984, with the Cartagena Declaration", why:"The Cartagena Declaration comes from Latin America, and the Pact is an EU reform."},
+     {t:"It has never been adopted.", why:"The Pact was adopted in May 2024, and it has applied since June 12, 2026."}]},
    {id:"e4u21-q26", lesson:"e4u21-l4", level:3, q:"A recognized refugee returns voluntarily to live permanently in her home country after conditions there change greatly. What does the Convention say?", options:[
-     {t:"Her refugee status can cease (Article 1C).", ok:true, why:"Right. Protection is no longer needed. Voluntary re-establishment and fundamental, lasting change are cessation grounds."},
-     {t:"She is excluded for having committed a crime.", why:"Exclusion (Article 1F) concerns serious crimes, not returning home."},
-     {t:"She remains a refugee forever, whatever happens.", why:"The Convention provides for status to end when protection is no longer needed."},
-     {t:"She becomes stateless.", why:"She keeps her nationality; she simply no longer needs international protection."}]},
+     {t:"Her refugee status can cease (Article 1C).", ok:true, why:"She no longer needs protection. Under Article 1C, refugee status can end when someone freely settles in their home country again, or when conditions there change in a fundamental and lasting way."},
+     {t:"She is excluded for having committed a crime.", why:"Exclusion (Article 1F) is about serious crimes. Going home isn’t a crime."},
+     {t:"She remains a refugee forever, whatever happens.", why:"The Convention says that refugee status can end when the person no longer needs protection."},
+     {t:"She becomes stateless.", why:"She keeps her nationality, so she isn’t stateless. She just doesn’t need international protection anymore."}]},
    {id:"e4u21-q27", lesson:"e4u21-l8", level:2, q:"Why do many experts say that states outside the 1951 Convention must also respect non-refoulement?", options:[
-     {t:"Because it is widely considered customary international law.", ok:true, why:"Right. Human rights treaties such as the Convention against Torture also ban such returns. Customary law binds states regardless of treaty membership."},
-     {t:"Because the Security Council passed a resolution requiring it every year.", why:"Its force comes from customary and treaty law, not annual resolutions."},
-     {t:"Because all states are automatically parties to the 1951 Convention.", why:"149 states are parties to the Convention or Protocol (November 2026), not all."},
-     {t:"Because UNHCR can punish states that break it.", why:"UNHCR supervises and advises; it doesn’t punish states."}]},
+     {t:"Because it is widely considered customary international law.", ok:true, why:"Customary law binds states even if they haven’t joined a treaty. Human rights treaties such as the Convention against Torture also ban such returns."},
+     {t:"Because the Security Council passed a resolution requiring it every year.", why:"The rule is binding because of customary law and treaties. It doesn’t depend on a yearly resolution."},
+     {t:"Because all states are automatically parties to the 1951 Convention.", why:"In November 2026, 149 states were parties to the Convention or the Protocol, so not all states have joined."},
+     {t:"Because UNHCR can punish states that break it.", why:"UNHCR supervises and advises states, but it can’t punish them."}]},
    {id:"e4u21-q28", lesson:"e4u21-l4", level:1, q:"Who carries out most refugee status determination worldwide?", options:[
-     {t:"National governments", ok:true, why:"Correct. They work through asylum authorities and courts. UNHCR does it in some countries without a working national system."},
+     {t:"National governments", ok:true, why:"Governments decide through their asylum authorities and courts. In some countries without a working national system, UNHCR does it."},
      {t:"The UN Security Council", why:"The Security Council doesn’t decide individual claims."},
-     {t:"Airlines", why:"Airlines check documents; they don’t decide asylum claims."},
-     {t:"The International Court of Justice", why:"The ICJ decides disputes between states, not individual asylum claims."}]},
+     {t:"Airlines", why:"Airlines only check documents. They don’t decide who gets asylum."},
+     {t:"The International Court of Justice", why:"The ICJ decides disputes between states. It doesn’t hear individual asylum claims."}]},
    {id:"e4u21-q29", lesson:"e4u21-l4", level:2, q:"What does prima facie recognition mean?", options:[
-     {t:"Recognizing a whole group as refugees at once", ok:true, why:"Correct. It happens on first appearance, without full individual interviews, when the reasons for flight are clear. It is common in large movements, especially in Africa."},
-     {t:"Refusing all claims from a country", why:"It is a way of recognizing, not refusing."},
-     {t:"Recognizing someone only after ten years of waiting", why:"It is fast, group-based recognition."},
-     {t:"Granting citizenship at birth", why:"That is a citizenship rule, unrelated to RSD."}]},
+     {t:"Recognizing a whole group as refugees at once", ok:true, why:"*Prima facie* means “on first appearance.” When it’s clear why people are fleeing, a whole group can be recognized without full individual interviews. This is common in large movements, especially in Africa."},
+     {t:"Refusing all claims from a country", why:"Prima facie recognition is a way to accept people as refugees, not to refuse them."},
+     {t:"Recognizing someone only after ten years of waiting", why:"Prima facie recognition is fast, because it covers a whole group at once."},
+     {t:"Granting citizenship at birth", why:"Citizenship at birth depends on nationality rules. It isn’t part of deciding who is a refugee."}]},
    {id:"e4u21-q30", lesson:"e4u21-l4", level:3, q:"Hana faces a real risk of serious harm from indiscriminate violence in an armed conflict at home, but no one targets her for any Convention reason. Under EU law, which status fits best?", options:[
-     {t:"Subsidiary protection, a form of complementary protection", ok:true, why:"Right. EU subsidiary protection covers serious individual threats from indiscriminate violence in armed conflict."},
-     {t:"Refugee status under the 1951 Convention", why:"Without one of the five reasons, the 1951 definition isn’t met as described."},
-     {t:"No protection at all", why:"Complementary protection exists precisely for cases like this."},
-     {t:"Naturalization", why:"Naturalization is a route to citizenship, not protection from return."}]},
+     {t:"Subsidiary protection, a form of complementary protection", ok:true, why:"EU subsidiary protection covers people who face a serious individual threat from indiscriminate violence in an armed conflict."},
+     {t:"Refugee status under the 1951 Convention", why:"Hana isn’t targeted for any of the five reasons, so as described she doesn’t meet the 1951 definition."},
+     {t:"No protection at all", why:"Hana can still be protected. Complementary protection was made for cases like hers."},
+     {t:"Naturalization", why:"Naturalization is a way to become a citizen. It doesn’t protect someone from being sent back."}]},
    {id:"e4u21-q31", lesson:"e4u21-l9", level:1, q:"What are the three durable solutions?", options:[
-     {t:"Voluntary repatriation, local integration and resettlement", ok:true, why:"Correct. Each ends with a secure status: at home, in the host country or in a third country."},
-     {t:"Detention, deportation and deterrence", why:"These are control measures, not solutions for refugees."},
-     {t:"Visas, passports and permits", why:"These are documents, not durable solutions."},
-     {t:"Jus soli, jus sanguinis and naturalization", why:"These are citizenship rules."}]},
+     {t:"Voluntary repatriation, local integration and resettlement", ok:true, why:"With each solution, refugees end up with a secure status, either at home, in the host country or in a third country."},
+     {t:"Detention, deportation and deterrence", why:"States use these measures to control migration. They don’t give refugees a lasting solution."},
+     {t:"Visas, passports and permits", why:"Visas, passports and permits are documents. Having one doesn’t end a refugee’s need for a lasting solution."},
+     {t:"Jus soli, jus sanguinis and naturalization", why:"These three are ways to get citizenship."}]},
    {id:"e4u21-q32", lesson:"e4u21-l9", level:2, q:"Which description of resettlement is accurate?", options:[
-     {t:"Moving refugees on to a third country that admits them", ok:true, why:"Correct. Selected refugees move from a first country of asylum to a third country that agrees to admit them permanently. UNHCR usually identifies people; the receiving state decides."},
-     {t:"Returning refugees to their country of origin", why:"That is voluntary repatriation."},
-     {t:"Building new houses in a refugee camp", why:"Resettlement means moving to a third country."},
-     {t:"Moving within one’s own country after a disaster strikes", why:"That is internal displacement."}]},
+     {t:"Moving refugees on to a third country that admits them", ok:true, why:"UNHCR usually identifies the people, and the receiving state decides whether to take them. They leave their first country of asylum and may stay in the new country permanently."},
+     {t:"Returning refugees to their country of origin", why:"Going back to the country of origin by free choice is called voluntary repatriation."},
+     {t:"Building new houses in a refugee camp", why:"New houses in a camp don’t bring anyone to another country. Resettlement means moving to a third country."},
+     {t:"Moving within one’s own country after a disaster strikes", why:"Moving within your own country after a disaster is called internal displacement."}]},
    {id:"e4u21-q33", lesson:"e4u21-l9", level:3, q:"About 20,000 refugees from one country have lived in a low-income host country for eight years. Is this a protracted situation under UNHCR’s definition?", options:[
-     {t:"No: the group is under 25,000, though the other two conditions are met.", ok:true, why:"Right. UNHCR’s definition needs all three: 25,000 or more, five years in a row, and a low- or middle-income host. This group fails the size test, even though their exile is long and hard."},
-     {t:"Yes: eight years is longer than five, so it is protracted.", why:"Time is only one of three conditions. The group must also have at least 25,000 people."},
-     {t:"No: the host must be a high-income country.", why:"The definition covers low- and middle-income host countries, not high-income ones."},
-     {t:"Yes: every refugee group becomes protracted after one year in exile, whatever its size.", why:"The time test is five years in a row, and there is also a size test."}]},
+     {t:"No: the group is under 25,000, though the other two conditions are met.", ok:true, why:"UNHCR’s definition has three conditions: at least 25,000 people, five years in a row, and a low- or middle-income host country. This group is too small to meet it, even though their exile is long and hard."},
+     {t:"Yes: eight years is longer than five, so it is protracted.", why:"Eight years is long enough, but time is only one of the three conditions. The group must also have at least 25,000 people."},
+     {t:"No: the host must be a high-income country.", why:"The definition is about low- and middle-income host countries, not high-income ones."},
+     {t:"Yes: every refugee group becomes protracted after one year in exile, whatever its size.", why:"The definition asks for five years in a row, and the group must also be large enough."}]},
    {id:"e4u21-q34", lesson:"e4u21-l9", level:1, q:"What did the UN General Assembly vote on the Global Compact on Refugees in December 2018 show?", options:[
-     {t:"Very wide support, but not every state: 181 in favor and 2 against", ok:true, why:"Correct. The United States and Hungary voted against, and three states abstained. Almost every other UN member voted in favor."},
-     {t:"Every UN member state voted in favor.", why:"It was not unanimous: two states voted against and three abstained."},
-     {t:"Most UN member states voted against it.", why:"The opposite: 181 states voted in favor and only 2 against."},
-     {t:"It was never put to the General Assembly.", why:"The Assembly affirmed it on December 17, 2018."}]},
+     {t:"Very wide support, but not every state: 181 in favor and 2 against", ok:true, why:"The United States and Hungary voted against the Compact, and three states abstained. Almost every other UN member voted for it."},
+     {t:"Every UN member state voted in favor.", why:"Two states voted against the Compact, and three abstained."},
+     {t:"Most UN member states voted against it.", why:"Most states supported it: 181 voted in favor and only 2 against."},
+     {t:"It was never put to the General Assembly.", why:"The General Assembly affirmed the Compact on December 17, 2018."}]},
    {id:"e4u21-q35", lesson:"e4u21-l10", level:2, q:"What do UNHCR’s 2012 Detention Guidelines say about detaining asylum seekers?", options:[
-     {t:"Detention should be a necessary, proportionate last resort.", ok:true, why:"Correct. Seeking asylum is not unlawful. They also encourage alternatives to detention."},
-     {t:"All asylum seekers should be detained until a decision is made.", why:"The guidelines say the opposite: detention should be exceptional."},
-     {t:"Detention is a punishment for irregular entry.", why:"Immigration detention is administrative, and Article 31 limits penalties for irregular entry."},
-     {t:"Children should be detained with priority.", why:"UNHCR’s position is that children should not be detained for immigration purposes."}]},
+     {t:"Detention should be a necessary, proportionate last resort.", ok:true, why:"The guidelines point out that seeking asylum isn’t unlawful. They also encourage alternatives to detention."},
+     {t:"All asylum seekers should be detained until a decision is made.", why:"The guidelines say the opposite. Asylum seekers should be detained only in exceptional cases."},
+     {t:"Detention is a punishment for irregular entry.", why:"Immigration detention is an administrative measure, not a punishment. Article 31 also limits penalties for irregular entry."},
+     {t:"Children should be detained with priority.", why:"UNHCR says that children shouldn’t be detained for immigration purposes."}]},
    {id:"e4u21-q36", lesson:"e4u21-l10", level:3, q:"A minister says detention is needed because people disappear before removal. A charity says detention harms health and alternatives work. What would a fair report do?", options:[
-     {t:"Report both arguments with who makes them, and add the evidence and any court rulings.", ok:true, why:"Right. Both sides make real arguments. A fair account attributes each one and reports evidence, such as research on alternatives and health, instead of choosing a winner."},
-     {t:"Report only the minister, because governments make the law.", why:"Leaving out the critics gives a one-sided account."},
-     {t:"Report only the charity, because it cares about people.", why:"Leaving out the government’s reasons gives a one-sided account too."},
-     {t:"Say that both sides are lying.", why:"That attacks motives and gives no evidence."}]},
+     {t:"Report both arguments with who makes them, and add the evidence and any court rulings.", ok:true, why:"Both sides have real arguments. A fair report says who makes each one and adds evidence, such as research on alternatives and health. It doesn’t choose a winner."},
+     {t:"Report only the minister, because governments make the law.", why:"If the report leaves out the critics, it’s one-sided."},
+     {t:"Report only the charity, because it cares about people.", why:"If the report leaves out the government’s reasons, it’s one-sided too."},
+     {t:"Say that both sides are lying.", why:"This attacks people’s motives and gives the reader no evidence."}]},
    {id:"e4u21-q37", lesson:"e4u21-l5", level:2, q:"A politician says: “The Global Compact for Migration forces us to accept more migrants.” What is the best reply?", options:[
-     {t:"It is non-binding and confirms each state’s right to set its own policy.", ok:true, why:"Correct. The GCM is a political framework with 23 objectives, not a treaty. It sets no obligation to admit anyone."},
-     {t:"He is right: it sets a quota for every country.", why:"It sets no quotas and is not legally binding."},
-     {t:"He is right, because it was adopted unanimously.", why:"It wasn’t unanimous (152 for, 5 against, 12 abstentions), and in any case it is non-binding."},
-     {t:"It applies only to refugees, so it can’t affect any other kind of migrant.", why:"It covers migration in all its forms; refugees have a separate compact."}]},
+     {t:"It is non-binding and confirms each state’s right to set its own policy.", ok:true, why:"The Compact is a political framework with 23 objectives. It isn’t a treaty, and it doesn’t oblige a state to admit anyone."},
+     {t:"He is right: it sets a quota for every country.", why:"The Compact doesn’t set quotas, and it isn’t legally binding."},
+     {t:"He is right, because it was adopted unanimously.", why:"The vote wasn’t unanimous (152 for, 5 against, 12 abstentions), and the Compact isn’t binding anyway."},
+     {t:"It applies only to refugees, so it can’t affect any other kind of migrant.", why:"The Compact covers migration in all its forms. Refugees have a separate one."}]},
    {id:"e4u21-q38", lesson:"e4u21-l5", level:2, q:"What is striking about who has ratified the UN Migrant Workers Convention?", options:[
-     {t:"Its parties are mostly countries of origin.", ok:true, why:"Correct. It has 60 parties (November 2026); the main destination countries in Western Europe, the United States, Canada and the Gulf have not ratified it. Scholars offer several explanations for this pattern."},
-     {t:"Every UN member has ratified it.", why:"It has 60 parties, far fewer than the UN’s membership."},
-     {t:"Only destination countries have ratified it.", why:"It is the reverse: mostly countries of origin."},
-     {t:"It has never entered into force.", why:"It entered into force on July 1, 2003."}]},
+     {t:"Its parties are mostly countries of origin.", ok:true, why:"The convention has 60 parties (November 2026). The main destination countries in Western Europe, the United States, Canada and the Gulf haven’t ratified it. Scholars offer several explanations for this pattern."},
+     {t:"Every UN member has ratified it.", why:"The convention has 60 parties, and the UN has far more members than that."},
+     {t:"Only destination countries have ratified it.", why:"It’s the other way round: most parties are countries that migrants come from."},
+     {t:"It has never entered into force.", why:"The convention entered into force on July 1, 2003."}]},
    {id:"e4u21-q39", lesson:"e4u21-l5", level:1, q:"Under the classic kafala system, what was a worker’s legal residence tied to?", options:[
-     {t:"A sponsor, usually the employer", ok:true, why:"Correct. Changing jobs or leaving could need the sponsor’s permission."},
-     {t:"The UN", why:"Kafala is a national system in some Middle Eastern states."},
-     {t:"The worker’s trade union", why:"Residence depended on the sponsor, not a union."},
-     {t:"Nothing: workers had full freedom to change jobs", why:"Restrictions on changing jobs were a central feature."}]},
+     {t:"A sponsor, usually the employer", ok:true, why:"Under kafala, a worker could need the sponsor’s permission to change jobs or leave."},
+     {t:"The UN", why:"Kafala is a national system in some Middle Eastern states. The UN doesn’t run it."},
+     {t:"The worker’s trade union", why:"A trade union had no part in this. The worker’s residence depended on the sponsor."},
+     {t:"Nothing: workers had full freedom to change jobs", why:"Workers weren’t free to change jobs. These restrictions were a central part of the system."}]},
    {id:"e4u21-q40", lesson:"e4u21-l5", level:2, q:"What did Qatar’s laws of August 30, 2020, do?", options:[
-     {t:"Let workers change jobs and set a minimum wage", ok:true, why:"Correct. Workers no longer needed an employer’s no objection certificate, and the minimum wage covers all workers. The ILO said this effectively dismantled kafala; enforcement has remained a concern for rights groups."},
-     {t:"Introduced kafala for the first time", why:"Kafala existed long before; these laws reformed it."},
-     {t:"Banned all foreign workers", why:"The laws changed workers’ rights; they didn’t ban migration."},
-     {t:"Ratified the UN Migrant Workers Convention in full", why:"Qatar has not ratified that convention."}]},
+     {t:"Let workers change jobs and set a minimum wage", ok:true, why:"Workers no longer needed a no objection certificate from their employer, and the minimum wage covers all workers. The ILO said that this effectively dismantled kafala. Rights groups are still concerned about how the laws are enforced."},
+     {t:"Introduced kafala for the first time", why:"Kafala had existed long before 2020. These laws reformed it."},
+     {t:"Banned all foreign workers", why:"The laws changed workers’ rights, but foreign workers could still come."},
+     {t:"Ratified the UN Migrant Workers Convention in full", why:"Qatar hasn’t ratified that convention."}]},
    {id:"e4u21-q41", lesson:"e4u21-l11", level:3, q:"Priya is an Irish citizen. She moves to Belgium for a job, and on a later trip drives from Belgium into the Netherlands without a passport check. Which arrangements does she use?", options:[
-     {t:"EU free movement for the job, Schengen for the drive", ok:true, why:"Right. Ireland is outside Schengen, but Belgium and the Netherlands are both in it, and EU free movement gives her the right to work in Belgium."},
-     {t:"Schengen for both, because Ireland is in the Schengen area", why:"Ireland is in the EU but not in Schengen. Her right to work comes from EU free movement."},
-     {t:"The ECOWAS protocol", why:"ECOWAS is a West African regime."},
-     {t:"Naturalization in Belgium", why:"She doesn’t need to naturalize to work in another EU country."}]},
+     {t:"EU free movement for the job, Schengen for the drive", ok:true, why:"EU free movement gives Priya the right to work in Belgium. Belgium and the Netherlands are both in Schengen, so there’s no routine check when she drives across. It doesn’t matter that Ireland is outside Schengen."},
+     {t:"Schengen for both, because Ireland is in the Schengen area", why:"Ireland is in the EU but not in Schengen. Priya’s right to work comes from EU free movement."},
+     {t:"The ECOWAS protocol", why:"The ECOWAS protocol is about free movement in West Africa."},
+     {t:"Naturalization in Belgium", why:"Priya is an EU citizen, so she can work in another EU country without naturalizing there."}]},
    {id:"e4u21-q42", lesson:"e4u21-l11", level:2, q:"What is the status of the African Union Free Movement Protocol (adopted January 2018)?", options:[
-     {t:"It is not in force: it lacks enough ratifications.", ok:true, why:"Correct. It needs 15 ratifications and had 4 by mid-2026. Many states have signed it, but few have ratified."},
-     {t:"It has been in force across all of Africa since 2018.", why:"It needs 15 ratifications to enter into force, and had 4 by mid-2026."},
-     {t:"It was replaced by the Schengen area.", why:"Schengen is European and unrelated."},
-     {t:"It applies only to ECOWAS members.", why:"It is an AU protocol for the whole continent; ECOWAS has its own 1979 protocol."}]},
+     {t:"It is not in force: it lacks enough ratifications.", ok:true, why:"The protocol needs 15 ratifications and had 4 by mid-2026. Many states have signed it, but few have ratified it."},
+     {t:"It has been in force across all of Africa since 2018.", why:"The protocol needs 15 ratifications to enter into force, and it had 4 by mid-2026."},
+     {t:"It was replaced by the Schengen area.", why:"Schengen is a European arrangement, and it has nothing to do with this protocol."},
+     {t:"It applies only to ECOWAS members.", why:"This African Union protocol is for the whole continent. ECOWAS has its own protocol from 1979."}]},
    {id:"e4u21-q43", lesson:"e4u21-l12", level:1, q:"What is the SDG target for remittance costs?", options:[
-     {t:"By 2030, less than 3 percent, with no corridor above 5 percent", ok:true, why:"Correct: SDG target 10.c."},
-     {t:"Zero cost by 2020", why:"The target is under 3 percent by 2030."},
-     {t:"Under 10 percent by 2050", why:"The target is stricter and sooner."},
-     {t:"There is no target", why:"SDG 10.c sets one."}]},
+     {t:"By 2030, less than 3 percent, with no corridor above 5 percent", ok:true, why:"This is SDG target 10.c."},
+     {t:"Zero cost by 2020", why:"The target is less than 3 percent by 2030, not zero."},
+     {t:"Under 10 percent by 2050", why:"The target asks for a lower cost than this, and at an earlier date."},
+     {t:"There is no target", why:"There is a target for this cost, and it’s in SDG 10.c."}]},
    {id:"e4u21-q44", lesson:"e4u21-l12", level:3, q:"Fatima compares two ways to send $200. Option A: $4 fee and a rate 4 percent worse than the market rate. Option B: $10 fee at the market rate. Which is cheaper?", options:[
-     {t:"B: it costs $10, while A costs $4 + $8 = $12.", ok:true, why:"Right. B costs 5 percent of $200 and A costs 6 percent. The exchange-rate margin on A adds $8, making it dearer despite the lower fee."},
-     {t:"A, because its fee is lower and the fee is the only real cost.", why:"The fee is only part of the cost; A’s worse exchange rate costs $8 more."},
-     {t:"They cost the same.", why:"A costs $12 and B costs $10."},
-     {t:"It can’t be worked out.", why:"Fee plus margin gives the total: $12 for A, $10 for B."}]},
+     {t:"B: it costs $10, while A costs $4 + $8 = $12.", ok:true, why:"With A, the worse exchange rate costs another $8. So A costs 6 percent of $200 and B costs 5 percent, even though A has the lower fee."},
+     {t:"A, because its fee is lower and the fee is the only real cost.", why:"The fee is only part of the cost. A’s worse exchange rate costs another $8."},
+     {t:"They cost the same.", why:"The totals are different: A costs $12 and B costs $10."},
+     {t:"It can’t be worked out.", why:"You can work it out by adding the fee and the margin. A costs $12 and B costs $10."}]},
    {id:"e4u21-q45", lesson:"e4u21-l12", level:2, q:"Why are recorded remittance figures thought to understate the true total?", options:[
-     {t:"Informal transfers aren’t fully counted.", ok:true, why:"Correct. Money carried by hand or sent through informal networks is missed. Recorded figures cover formal channels; the latest year is also an estimate, revised later."},
-     {t:"Because banks deliberately hide all transfers", why:"Formal transfers are recorded; the gap comes mainly from informal channels."},
-     {t:"Because remittances are counted only every ten years", why:"The World Bank publishes estimates at least yearly."},
-     {t:"They don’t: figures are exact.", why:"Measurement gaps are well documented."}]},
+     {t:"Informal transfers aren’t fully counted.", ok:true, why:"Recorded figures cover formal channels. They miss money that is carried by hand or sent through informal networks. The figure for the latest year is also an estimate, and it’s revised later."},
+     {t:"Because banks deliberately hide all transfers", why:"Transfers through banks are recorded. Most of the missing money goes through informal channels."},
+     {t:"Because remittances are counted only every ten years", why:"The World Bank publishes estimates at least once a year."},
+     {t:"They don’t: figures are exact.", why:"The figures aren’t exact. It’s well known that some of the money isn’t measured."}]},
    {id:"e4u21-q46", lesson:"e4u21-l1", level:2, q:"Kenji’s new landlord must see his residence permit before signing the lease. Where does this check happen in the three zones of border control?", options:[
-     {t:"Inside the country", ok:true, why:"Right. Checks by employers, landlords or banks are control inside the country, long after a person has crossed the line."},
-     {t:"Before travel", why:"Before-travel checks happen abroad, such as visa applications and airline document checks."},
+     {t:"Inside the country", ok:true, why:"Employers, landlords and banks check people who already live in the country, long after they’ve crossed the line. So researchers count this as control inside the country."},
+     {t:"Before travel", why:"Checks before travel happen abroad, for example when someone applies for a visa or an airline looks at documents."},
      {t:"At the line", why:"Checks at the line happen at airports, seaports and land crossings."},
-     {t:"It isn’t border control at all", why:"In countries that require it, a landlord’s check carries out the state’s migration rules, so researchers count it as control inside the country."}]},
+     {t:"It isn’t border control at all", why:"In countries that require this check, the landlord carries out the state’s migration rules. That’s why researchers count it as control inside the country."}]},
    {id:"e4u21-q47", lesson:"e4u21-l1", level:3, q:"Which sentence describes the debate about controlling entry most fairly?", options:[
-     {t:"Some say communities may choose who joins; others say birthplace is luck and movement should be freer.", ok:true, why:"Right. Each side gives reasons. Writers such as Michael Walzer and Joseph Carens argued opposite positions, and a fair summary states both with their reasons."},
-     {t:"Everyone agrees that states may admit or refuse anyone they like, with no limits at all, so there is no real debate.", why:"States’ power to admit is limited by international law, and some philosophers argue for much more open borders."},
-     {t:"International law gives everyone a right to enter any country.", why:"There is a right to leave and to return home, but no general right to enter another country."},
-     {t:"Only people who want no rules at all support more open borders.", why:"That dismisses one side. Supporters of more openness give reasons, such as fairness and economic gains."}]},
+     {t:"Some say communities may choose who joins; others say birthplace is luck and movement should be freer.", ok:true, why:"Michael Walzer and Joseph Carens argued for opposite positions. This summary is fair because it gives both sides with their reasons."},
+     {t:"Everyone agrees that states may admit or refuse anyone they like, with no limits at all, so there is no real debate.", why:"International law limits a state’s power to admit or refuse people, and some philosophers argue for much more open borders. So there is a real debate."},
+     {t:"International law gives everyone a right to enter any country.", why:"People have a right to leave and to return home, but there’s no general right to enter another country."},
+     {t:"Only people who want no rules at all support more open borders.", why:"This sentence dismisses one side. People who want more open borders give reasons, such as fairness and economic gains."}]},
    {id:"e4u21-q48", lesson:"e4u21-l1", level:1, q:"What does Article 14 of the Universal Declaration of Human Rights say about asylum?", options:[
-     {t:"Everyone has the right to seek and to enjoy asylum from persecution in other countries.", ok:true, why:"Correct. It is a right to seek protection, not a right to be admitted wherever you choose."},
-     {t:"Every state must admit anyone who asks it for asylum and must let them stay for as long as they wish.", why:"Article 14 gives a right to seek asylum. It doesn’t require any one state to admit every person."},
-     {t:"Only citizens of UN member states may seek asylum.", why:"The right applies to everyone."},
-     {t:"Asylum may be sought only in a neighboring country.", why:"The Declaration sets no such limit."}]},
+     {t:"Everyone has the right to seek and to enjoy asylum from persecution in other countries.", ok:true, why:"Everyone may look for protection, but this doesn’t mean that they must be admitted wherever they choose."},
+     {t:"Every state must admit anyone who asks it for asylum and must let them stay for as long as they wish.", why:"Article 14 gives people the right to seek asylum. It doesn’t say that any one state must admit every person."},
+     {t:"Only citizens of UN member states may seek asylum.", why:"Everyone has this right, whatever their citizenship."},
+     {t:"Asylum may be sought only in a neighboring country.", why:"The Declaration doesn’t limit asylum to neighboring countries."}]},
    {id:"e4u21-q49", lesson:"e4u21-l1", level:3, q:"Ravi shows his visa to an airline agent before boarding. On arrival, an officer could still refuse him. Months later, his employer checks his work permit. What does his journey show?", options:[
-     {t:"Border control happens before travel, at the line and inside the country.", ok:true, why:"Right. His journey passes through all three zones, and only one of the checks happens at the line itself."},
-     {t:"Airlines decide who enters a country.", why:"The airline decides only whether to carry him. The officer at the border decides on entry."},
-     {t:"Once he has a visa, there are no more checks.", why:"He meets a check at the line and another inside the country."},
-     {t:"Border control happens only at the border line, when a person physically arrives.", why:"Two of the three checks happen away from the line."}]},
+     {t:"Border control happens before travel, at the line and inside the country.", ok:true, why:"Ravi is checked in all three zones, and only one of the checks happens at the line itself."},
+     {t:"Airlines decide who enters a country.", why:"The airline only decides whether to carry Ravi. The officer at the border decides whether he may enter."},
+     {t:"Once he has a visa, there are no more checks.", why:"Ravi has a visa, but he’s still checked at the line and again inside the country."},
+     {t:"Border control happens only at the border line, when a person physically arrives.", why:"Two of Ravi’s three checks happen away from the line."}]},
    {id:"e4u21-q50", lesson:"e4u21-l2", level:1, q:"Which principle did the 1930 Hague Convention on nationality state?", options:[
-     {t:"Each state decides under its own law who its nationals are.", ok:true, why:"Correct. International law then adds limits, such as the right to a nationality in the Universal Declaration."},
-     {t:"Every child born anywhere gets the nationality of the place of birth.", why:"That would be worldwide jus soli. Most countries don’t use it."},
-     {t:"Nobody may hold two nationalities.", why:"The principle is about who decides, not about banning dual nationality."},
-     {t:"The UN decides each person’s nationality.", why:"No UN body decides nationality; each state does."}]},
+     {t:"Each state decides under its own law who its nationals are.", ok:true, why:"International law adds some limits to this principle, such as the right to a nationality in the Universal Declaration."},
+     {t:"Every child born anywhere gets the nationality of the place of birth.", why:"This would be jus soli for the whole world. Most countries don’t use it."},
+     {t:"Nobody may hold two nationalities.", why:"The principle says who decides about nationality. It doesn’t ban dual nationality."},
+     {t:"The UN decides each person’s nationality.", why:"Each state decides who its nationals are. No UN body does this."}]},
    {id:"e4u21-q51", lesson:"e4u21-l2", level:2, q:"Where does citizenship by birth on US territory come from?", options:[
-     {t:"The Fourteenth Amendment to the Constitution (1868)", ok:true, why:"Correct. In June 2026, in Trump v. Barbara, the Supreme Court held that it covers children of parents present unlawfully or temporarily."},
-     {t:"A January 2025 executive order", why:"That order tried to limit citizenship by birth; the Supreme Court held it can’t be applied."},
-     {t:"The 1930 Hague Convention", why:"That convention says each state decides its own nationals; it doesn’t set US rules."},
-     {t:"A 2026 law passed by Congress", why:"The rule comes from the Constitution, from 1868."}]},
+     {t:"The Fourteenth Amendment to the Constitution (1868)", ok:true, why:"In June 2026, in Trump v. Barbara, the Supreme Court held that the amendment also covers children whose parents are in the US unlawfully or temporarily."},
+     {t:"A January 2025 executive order", why:"That order tried to limit citizenship by birth, and the Supreme Court held that it can’t be applied."},
+     {t:"The 1930 Hague Convention", why:"The Hague Convention says that each state decides who its nationals are. It doesn’t set the rules for the US."},
+     {t:"A 2026 law passed by Congress", why:"The rule has been in the Constitution since 1868. Congress didn’t create it in 2026."}]},
    {id:"e4u21-q52", lesson:"e4u21-l7", level:2, q:"Which reason is often given by governments that restrict dual citizenship?", options:[
-     {t:"A citizen should have one loyalty, without conflicting duties", ok:true, why:"Right. Military service in two countries is one example of such duties. This is the main family of reasons for restricting it."},
-     {t:"Dual citizens can’t travel abroad.", why:"Dual citizens can travel; this isn’t a reason governments give."},
-     {t:"International law forbids it.", why:"No treaty forbids dual citizenship; each state decides."},
-     {t:"It helps a country keep ties with its emigrants and diasporas abroad.", why:"That is a reason countries give for **accepting** dual citizenship."}]},
+     {t:"A citizen should have one loyalty, without conflicting duties", ok:true, why:"A dual citizen might have to do military service in two countries, for example. Governments that restrict dual citizenship mostly give reasons of this kind."},
+     {t:"Dual citizens can’t travel abroad.", why:"Dual citizens can travel abroad, and governments don’t give this as a reason."},
+     {t:"International law forbids it.", why:"No treaty forbids dual citizenship. Each state decides for itself."},
+     {t:"It helps a country keep ties with its emigrants and diasporas abroad.", why:"Countries give this as a reason for **accepting** dual citizenship."}]},
    {id:"e4u21-q53", lesson:"e4u21-l4", level:2, q:"Why is the applicant’s credibility so central in many asylum cases?", options:[
-     {t:"The key events usually happened abroad, often with no witnesses or documents.", ok:true, why:"Right. So decision-makers rely on testimony and country information, and weigh whether the account is detailed, consistent and believable."},
-     {t:"Because asylum seekers are assumed to be lying.", why:"Guidance asks for the benefit of the doubt for generally credible accounts; nobody is assumed to be lying."},
-     {t:"Because only documents count as evidence.", why:"Testimony is evidence too, and often the main evidence."},
-     {t:"Because the home country’s police confirm each story.", why:"Contacting the alleged persecutor could put the applicant in danger."}]},
+     {t:"The key events usually happened abroad, often with no witnesses or documents.", ok:true, why:"Without witnesses or documents, decision-makers have to rely on what the person says and on information about the country. They ask whether the account is detailed, consistent and believable."},
+     {t:"Because asylum seekers are assumed to be lying.", why:"Nobody is assumed to be lying. The guidance says that generally credible accounts should get the benefit of the doubt."},
+     {t:"Because only documents count as evidence.", why:"What the applicant says is evidence too, and it’s often the main evidence."},
+     {t:"Because the home country’s police confirm each story.", why:"The police may be the people who persecuted the applicant. Contacting them could put the applicant in danger."}]},
    {id:"e4u21-q54", lesson:"e4u21-l8", level:2, q:"A state hands an asylum seeker to a neighbor that is known to send such people straight home to danger. What is this called?", options:[
-     {t:"Chain refoulement", ok:true, why:"Right. Return “in any manner whatsoever” includes handing someone to a country that will send them on to danger."},
+     {t:"Chain refoulement", ok:true, why:"The ban on return “in any manner whatsoever” also covers handing someone to a country that will send them on to danger."},
      {t:"Resettlement", why:"Resettlement is a planned move to a third country that admits refugees permanently."},
-     {t:"Naturalization", why:"Naturalization is becoming a citizen. It has nothing to do with this case."},
-     {t:"Lawful, because the first state didn’t send the person home itself", why:"Indirect return is covered by the rule too."}]},
+     {t:"Naturalization", why:"Naturalization means becoming a citizen, and nobody becomes one in this case."},
+     {t:"Lawful, because the first state didn’t send the person home itself", why:"The rule also covers indirect return, when another country sends the person home."}]},
    {id:"e4u21-q55", lesson:"e4u21-l8", level:1, q:"What does Article 33(2) of the 1951 Convention allow?", options:[
-     {t:"A narrow exception for a refugee who is a serious danger to the country or community", ok:true, why:"Correct. It covers a refugee who is a danger to the country’s security, or who was convicted of a very serious crime and is a danger to the community. Courts read the exception narrowly, and human rights law still bans return to torture."},
-     {t:"Return of any refugee who entered without a visa, or who arrived by sea without any papers", why:"Irregular entry is not an exception. Article 31 protects many refugees from punishment for it."},
-     {t:"Return of any refugee after five years", why:"There is no such time limit."},
-     {t:"Return of refugees at sea", why:"The rule applies at sea wherever a state has control."}]},
+     {t:"A narrow exception for a refugee who is a serious danger to the country or community", ok:true, why:"The exception covers a refugee who is a danger to the country’s security, or who was convicted of a very serious crime and is a danger to the community. Courts read it narrowly, and human rights law still bans return to torture."},
+     {t:"Return of any refugee who entered without a visa, or who arrived by sea without any papers", why:"The exception doesn’t cover irregular entry. Article 31 even protects many refugees from being punished for it."},
+     {t:"Return of any refugee after five years", why:"The Convention doesn’t set a time limit like this."},
+     {t:"Return of refugees at sea", why:"Non-refoulement also applies at sea, wherever a state has control."}]},
    {id:"e4u21-q56", lesson:"e4u21-l8", level:2, q:"How is the Convention against Torture’s ban on return different from Article 33 of the Refugee Convention?", options:[
-     {t:"It has no exceptions and protects everyone, not only refugees.", ok:true, why:"Right. Article 3 of the Convention against Torture bans return to a real risk of torture absolutely."},
-     {t:"It only protects recognized refugees.", why:"It protects every person, refugee or not."},
-     {t:"It allows return of people convicted of serious crimes.", why:"That exception exists only in refugee law (Article 33(2)); the torture ban has none."},
-     {t:"It applies only in Europe.", why:"It is a UN treaty with parties around the world."}]},
+     {t:"It has no exceptions and protects everyone, not only refugees.", ok:true, why:"Article 3 of the Convention against Torture bans every return to a real risk of torture."},
+     {t:"It only protects recognized refugees.", why:"The Convention against Torture protects every person, whether or not they’re a refugee."},
+     {t:"It allows return of people convicted of serious crimes.", why:"Only refugee law has this exception (Article 33(2)). The ban on return to torture doesn’t have one."},
+     {t:"It applies only in Europe.", why:"The Convention against Torture is a UN treaty, and countries around the world have joined it."}]},
    {id:"e4u21-q57", lesson:"e4u21-l8", level:3, q:"Country P wants to send an asylum seeker to Country T under a “safe third country” rule. What must P check?", options:[
-     {t:"Whether this person risks serious harm in T, or being sent on from T to danger", ok:true, why:"Right. The test is applied to each person, and courts look at the evidence at the time."},
-     {t:"Only whether T has signed an agreement with P", why:"An agreement alone isn’t enough. The risk to the person must be checked."},
-     {t:"Whether T is richer and more developed than the country the person originally fled from", why:"Wealth isn’t the test; safety for this person is."},
-     {t:"Nothing: third countries are always safe", why:"The UK Supreme Court’s 2023 Rwanda judgment shows that a plan can fail this test."}]},
+     {t:"Whether this person risks serious harm in T, or being sent on from T to danger", ok:true, why:"P has to look at the risk for each person separately, and courts look at the evidence at the time."},
+     {t:"Only whether T has signed an agreement with P", why:"An agreement with T isn’t enough. P must also check the risk to this person."},
+     {t:"Whether T is richer and more developed than the country the person originally fled from", why:"It doesn’t matter how rich T is. P has to find out whether this person would be safe there."},
+     {t:"Nothing: third countries are always safe", why:"Third countries aren’t always safe. In 2023, the UK Supreme Court’s Rwanda judgment showed that a plan can fail this test."}]},
    {id:"e4u21-q58", lesson:"e4u21-l4", level:2, q:"A report says an asylum office’s recognition rate was 30% in one year. What should you check before comparing it with another country’s rate?", options:[
-     {t:"What it counts: first decisions or appeals, which kinds of protection, and the year", ok:true, why:"Right. The same decisions can give very different rates depending on what is counted."},
-     {t:"Nothing: recognition rates are always calculated in exactly the same way everywhere", why:"Methods differ, so two rates may not measure the same thing."},
-     {t:"Only the population of the country", why:"Population doesn’t tell you what the rate counts."},
-     {t:"Whether the office is run by UNHCR", why:"That doesn’t tell you how the rate was calculated."}]},
+     {t:"What it counts: first decisions or appeals, which kinds of protection, and the year", ok:true, why:"The same decisions can give very different rates, because it depends on what the office counts."},
+     {t:"Nothing: recognition rates are always calculated in exactly the same way everywhere", why:"Countries use different methods, so two rates may not measure the same thing."},
+     {t:"Only the population of the country", why:"The size of the population doesn’t tell you what the rate counts."},
+     {t:"Whether the office is run by UNHCR", why:"Knowing who runs the office doesn’t tell you how the rate was calculated."}]},
    {id:"e4u21-q59", lesson:"e4u21-l9", level:2, q:"Why do states and UNHCR promote complementary pathways such as work and study schemes for refugees?", options:[
-     {t:"Resettlement places are far fewer than the people who need them.", ok:true, why:"Right. Complementary pathways add other legal routes to a third country."},
-     {t:"They replace the 1951 Convention.", why:"They add routes; they don’t replace refugee law."},
-     {t:"They send refugees back home.", why:"Voluntary repatriation is a different solution."},
-     {t:"They are a form of immigration detention used while claims are checked.", why:"They are legal routes to safety, not detention."}]},
+     {t:"Resettlement places are far fewer than the people who need them.", ok:true, why:"Complementary pathways give refugees other legal ways to reach a third country."},
+     {t:"They replace the 1951 Convention.", why:"These pathways add new routes, and refugee law stays in place."},
+     {t:"They send refugees back home.", why:"Returning home by choice is called voluntary repatriation, and it’s a different solution."},
+     {t:"They are a form of immigration detention used while claims are checked.", why:"Refugees who use these pathways travel legally to safety. They aren’t detained."}]},
    {id:"e4u21-q60", lesson:"e4u21-l9", level:2, q:"A host country lets refugees work and open businesses. Which objective of the Global Compact on Refugees does this support most directly?", options:[
-     {t:"Helping refugees become more self-reliant", ok:true, why:"Right. Work and business let refugees support themselves."},
-     {t:"Expanding solutions in third countries", why:"That objective is about routes such as resettlement to another country."},
-     {t:"Supporting conditions for safe return home", why:"That objective is about the home country."},
-     {t:"Replacing the right to seek asylum", why:"The Compact doesn’t replace any rights; it is about sharing responsibility."}]},
+     {t:"Helping refugees become more self-reliant", ok:true, why:"Refugees who can work or run a business are able to support themselves."},
+     {t:"Expanding solutions in third countries", why:"This objective is about ways to move to another country, such as resettlement."},
+     {t:"Supporting conditions for safe return home", why:"This objective is about conditions in the home country."},
+     {t:"Replacing the right to seek asylum", why:"The Compact is about sharing responsibility, and it doesn’t replace any rights."}]},
    {id:"e4u21-q61", lesson:"e4u21-l10", level:1, q:"Which of these is an example of externalization?", options:[
-     {t:"The EU–Turkey Statement of March 2016", ok:true, why:"Correct. EU states acted beyond their borders, through Türkiye, to manage arrivals."},
-     {t:"A citizenship ceremony for new citizens", why:"That is naturalization."},
-     {t:"A refugee going home by free choice", why:"That is voluntary repatriation."},
-     {t:"EU free movement for workers", why:"That is free movement between member states."}]},
+     {t:"The EU–Turkey Statement of March 2016", ok:true, why:"EU states worked through Türkiye, beyond their own borders, to manage arrivals."},
+     {t:"A citizenship ceremony for new citizens", why:"New citizens at a ceremony have gone through naturalization."},
+     {t:"A refugee going home by free choice", why:"When a refugee freely chooses to go home, it’s called voluntary repatriation."},
+     {t:"EU free movement for workers", why:"Workers who move between EU member states use free movement."}]},
    {id:"e4u21-q62", lesson:"e4u21-l10", level:3, q:"An NGO calls an event a “pushback”; the government calls it “preventing unauthorized entry”. How should a neutral report describe it?", options:[
-     {t:"Describe what happened, say who used each term, and report any court findings.", ok:true, why:"Right. Naming the practice and the source of each description lets readers judge the evidence."},
-     {t:"Use only the government’s term, because it is official.", why:"That adopts one side’s framing."},
-     {t:"Use only the NGO’s term, because NGOs are always right.", why:"That adopts the other side’s framing."},
-     {t:"Leave the event out because the words are disputed.", why:"Disputed words are a reason to report carefully, not to stay silent."}]},
+     {t:"Describe what happened, say who used each term, and report any court findings.", ok:true, why:"The report describes the event and says who used which word, so readers can judge the evidence themselves."},
+     {t:"Use only the government’s term, because it is official.", why:"With only the government’s term, the report takes over one side’s view of the event."},
+     {t:"Use only the NGO’s term, because NGOs are always right.", why:"With only the NGO’s term, the report takes over the NGO’s view of the event."},
+     {t:"Leave the event out because the words are disputed.", why:"When people disagree about the words, the report should be careful with them. It should still cover the event."}]},
    {id:"e4u21-q63", lesson:"e4u21-l10", level:2, q:"What does research say about whether externalization deters arrivals?", options:[
-     {t:"Studies disagree: arrivals fall on one route, but people may switch to others.", ok:true, why:"Right. The other routes are often riskier. It is also hard to know what would have happened without the policy."},
-     {t:"Every study finds it stops all journeys.", why:"That overstates the evidence."},
-     {t:"Every study finds it has no effect at all on how many people arrive by any route.", why:"That overstates the evidence in the other direction."},
-     {t:"Nobody has studied it.", why:"It is widely studied; the findings are mixed."}]},
+     {t:"Studies disagree: arrivals fall on one route, but people may switch to others.", ok:true, why:"People may switch to other routes, which are often riskier. It’s also hard to know what would have happened without the policy."},
+     {t:"Every study finds it stops all journeys.", why:"The evidence isn’t as strong as this. Studies don’t all find that journeys stop."},
+     {t:"Every study finds it has no effect at all on how many people arrive by any route.", why:"This goes too far in the other direction. Studies don’t all find that there’s no effect."},
+     {t:"Nobody has studied it.", why:"Many researchers have studied this question, and their findings are mixed."}]},
    {id:"e4u21-q64", lesson:"e4u21-l5", level:1, q:"According to the ILO’s December 2024 estimates, how many international migrants were in the labor force in 2022?", options:[
-     {t:"About 167.7 million, about 4.7% of all workers", ok:true, why:"Correct. About two-thirds of them worked in high-income countries."},
-     {t:"About 16.7 million, under 1% of all workers", why:"The ILO estimate is ten times larger."},
-     {t:"About 1.7 billion, half of all workers", why:"That is far more than the ILO estimate."},
-     {t:"Nobody estimates this", why:"The ILO publishes global estimates."}]},
+     {t:"About 167.7 million, about 4.7% of all workers", ok:true, why:"About two-thirds of these workers were in high-income countries."},
+     {t:"About 16.7 million, under 1% of all workers", why:"The ILO’s estimate is ten times larger than this."},
+     {t:"About 1.7 billion, half of all workers", why:"This is far more than the ILO’s estimate."},
+     {t:"Nobody estimates this", why:"The ILO publishes global estimates of migrant workers."}]},
    {id:"e4u21-q65", lesson:"e4u21-l5", level:2, q:"What do the ILO’s fair recruitment principles say about recruitment fees?", options:[
-     {t:"Workers should not be charged them; the employer should pay.", ok:true, why:"Correct. Recruitment debts are a common route into exploitation."},
-     {t:"Workers should pay them in advance to show commitment.", why:"The principles say the opposite."},
-     {t:"Fees should equal one year’s wages.", why:"The principles say workers shouldn’t pay fees at all."},
-     {t:"Governments must pay all fees.", why:"The principle is that the employer pays, not the worker."}]},
+     {t:"Workers should not be charged them; the employer should pay.", ok:true, why:"Workers who start a job with recruitment debts can easily end up being exploited."},
+     {t:"Workers should pay them in advance to show commitment.", why:"The principles say the opposite: workers shouldn’t have to pay these fees."},
+     {t:"Fees should equal one year’s wages.", why:"According to the principles, workers shouldn’t pay any recruitment fees at all."},
+     {t:"Governments must pay all fees.", why:"The principles say that the employer should pay, not the government or the worker."}]},
    {id:"e4u21-q66", lesson:"e4u21-l11", level:2, q:"Which EU members were outside the Schengen area in December 2026?", options:[
-     {t:"Ireland and Cyprus", ok:true, why:"Correct. In December 2026 the Commission said Cyprus was ready to join, but member states had not yet decided."},
-     {t:"Norway and Switzerland", why:"Both are in Schengen, but they aren’t EU members."},
-     {t:"Bulgaria and Romania", why:"They became full Schengen members in January 2025."},
-     {t:"France and Germany", why:"Both are founding Schengen members."}]},
+     {t:"Ireland and Cyprus", ok:true, why:"In December 2026, the Commission said that Cyprus was ready to join, but the member states hadn’t decided yet."},
+     {t:"Norway and Switzerland", why:"Norway and Switzerland are both in Schengen, but they aren’t members of the EU."},
+     {t:"Bulgaria and Romania", why:"Bulgaria and Romania became full Schengen members in January 2025."},
+     {t:"France and Germany", why:"France and Germany are both founding members of Schengen."}]},
    {id:"e4u21-q67", lesson:"e4u21-l11", level:1, q:"What does the Mercosur Residence Agreement give citizens of member states?", options:[
-     {t:"A two-year residence and work permit that can become permanent", ok:true, why:"Correct. It was signed in 2002 and came into force in 2009."},
-     {t:"Visa-free entry for up to 90 days only", why:"That describes the ECOWAS protocol of 1979."},
-     {t:"Automatic citizenship in every member state", why:"It gives residence, not citizenship."},
-     {t:"Nothing: it is not yet in force", why:"That describes the AU Free Movement Protocol."}]},
+     {t:"A two-year residence and work permit that can become permanent", ok:true, why:"The agreement was signed in 2002 and came into force in 2009."},
+     {t:"Visa-free entry for up to 90 days only", why:"This describes the ECOWAS protocol of 1979."},
+     {t:"Automatic citizenship in every member state", why:"The agreement gives people the right to live and work in another member state. It doesn’t make them citizens there."},
+     {t:"Nothing: it is not yet in force", why:"The AU Free Movement Protocol isn’t in force yet, but this agreement is."}]},
    {id:"e4u21-q68", lesson:"e4u21-l11", level:2, q:"What changed in West Africa in January 2025?", options:[
-     {t:"Burkina Faso, Mali and Niger formally left ECOWAS.", ok:true, why:"Correct. This raised questions about free movement between them and the remaining members."},
-     {t:"ECOWAS joined the Schengen area.", why:"Schengen is European."},
-     {t:"The AU Free Movement Protocol came into force.", why:"It had only 4 of the 15 ratifications it needs by mid-2026."},
-     {t:"ECOWAS ended visa-free entry for all members.", why:"The 1979 protocol still gives visa-free entry among members."}]},
+     {t:"Burkina Faso, Mali and Niger formally left ECOWAS.", ok:true, why:"After they left, it wasn’t clear what would happen to free movement between these three countries and the remaining members."},
+     {t:"ECOWAS joined the Schengen area.", why:"The Schengen area is in Europe, and ECOWAS is a West African organization."},
+     {t:"The AU Free Movement Protocol came into force.", why:"By mid-2026, the protocol had only 4 of the 15 ratifications it needs."},
+     {t:"ECOWAS ended visa-free entry for all members.", why:"The 1979 protocol still gives ECOWAS members visa-free entry to each other’s countries."}]},
    {id:"e4u21-q69", lesson:"e4u21-l11", level:3, q:"Amina, a Moroccan citizen, lives legally in France. She wants a job in Belgium. Which statement is accurate?", options:[
-     {t:"Free movement doesn’t cover her; she follows Belgium’s rules for non-EU citizens.", ok:true, why:"Right. Free movement usually covers citizens of member states, not third-country nationals."},
-     {t:"She may work anywhere in the EU because she lives in France.", why:"Legal residence in one member state doesn’t give her EU free movement rights."},
-     {t:"Schengen gives her the right to work in Belgium.", why:"Schengen is about border checks, not the right to work."},
-     {t:"She must become a French citizen first, or she can never work in Belgium at all.", why:"She can apply under Belgium’s national rules without becoming French."}]},
+     {t:"Free movement doesn’t cover her; she follows Belgium’s rules for non-EU citizens.", ok:true, why:"Free movement usually covers citizens of member states. Amina is a citizen of a country outside the EU, so it doesn’t cover her."},
+     {t:"She may work anywhere in the EU because she lives in France.", why:"Amina lives legally in France, but that doesn’t give her EU free movement rights."},
+     {t:"Schengen gives her the right to work in Belgium.", why:"Schengen is about border checks. It doesn’t give Amina the right to work."},
+     {t:"She must become a French citizen first, or she can never work in Belgium at all.", why:"Amina can apply under Belgium’s national rules. She doesn’t have to become French first."}]},
    {id:"e4u21-q70", lesson:"e4u21-l12", level:1, q:"In remittance studies, what is a “corridor”?", options:[
-     {t:"The route between one sending country and one receiving country", ok:true, why:"Correct. Costs are measured corridor by corridor, and they vary widely."},
-     {t:"A bank account for migrants", why:"A corridor is a route between two countries, not an account."},
-     {t:"A border crossing for workers", why:"Here the word is about money transfers between countries."},
-     {t:"A type of visa", why:"It has nothing to do with visas."}]},
+     {t:"The route between one sending country and one receiving country", ok:true, why:"The cost of sending money is measured for each corridor, and it varies widely from one to the next."},
+     {t:"A bank account for migrants", why:"A corridor connects two countries. It isn’t a bank account."},
+     {t:"A border crossing for workers", why:"In remittance studies, the word is about sending money between countries, not about people crossing a border."},
+     {t:"A type of visa", why:"The word “corridor” has nothing to do with visas in remittance studies."}]},
    {id:"e4u21-q71", lesson:"e4u21-l12", level:2, q:"What did Peggy Levitt mean by “social remittances”?", options:[
-     {t:"Ideas, practices and skills that travel between migrants and home", ok:true, why:"Correct. Money isn’t the only thing migration moves."},
-     {t:"Money that migrants send home through social media and messaging apps", why:"The term is about ideas and practices, not the payment channel."},
-     {t:"Government benefits paid to migrants", why:"Those are public payments, not remittances."},
-     {t:"Gifts sent between neighbors", why:"The term is about exchanges between migrants and their home communities."}]},
+     {t:"Ideas, practices and skills that travel between migrants and home", ok:true, why:"Migrants also share ideas, habits and skills with people at home, so money isn’t the only thing that migration moves."},
+     {t:"Money that migrants send home through social media and messaging apps", why:"Levitt’s term is about ideas and practices. It doesn’t matter which app people use to send money."},
+     {t:"Government benefits paid to migrants", why:"Government benefits are public payments, so they aren’t remittances."},
+     {t:"Gifts sent between neighbors", why:"Levitt’s term is about what migrants and their home communities pass on to each other."}]},
    {id:"e4u21-q72", lesson:"e4u21-l12", level:3, q:"A blog subtracts the World Bank’s 2024 remittance figure from IFAD’s 2025 figure and calls the result “growth”. What is the main problem?", options:[
-     {t:"Different producers may build the figures differently, so the gap may not be growth.", ok:true, why:"Right. Compare figures from the same source and edition."},
-     {t:"Nothing: any two figures can be compared.", why:"Figures built with different methods can differ for reasons that have nothing to do with growth."},
-     {t:"Remittances never change from year to year, so any difference must be a typing mistake.", why:"They do change; the problem is comparing figures from different sources."},
-     {t:"IFAD doesn’t publish remittance figures.", why:"IFAD published a figure for 2025 in September 2026."}]}
+     {t:"Different producers may build the figures differently, so the gap may not be growth.", ok:true, why:"To measure growth, compare figures from the same source and edition."},
+     {t:"Nothing: any two figures can be compared.", why:"Two figures that were made with different methods can differ for reasons that have nothing to do with growth."},
+     {t:"Remittances never change from year to year, so any difference must be a typing mistake.", why:"Remittances do change from year to year. The problem is that the blog compares figures from two different sources."},
+     {t:"IFAD doesn’t publish remittance figures.", why:"IFAD does publish remittance figures. Its figure for 2025 came out in September 2026."}]}
   ]
 });

@@ -130,44 +130,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l1-x6", after:1, type:"mcq", q:"Which of these are part of **nonmaterial** culture? Choose all that apply.", options:[
-      {t:"The belief that elders should be served first at a meal", ok:true, why:"A belief and a norm: ideas and rules, not objects."},
-      {t:"The meaning of a wedding ring", ok:true, why:"The ring is material, but what it *means* is nonmaterial culture: a shared symbol."},
-      {t:"The value placed on punctuality", ok:true, why:"Values are ideas about what matters: nonmaterial."},
+      {t:"The belief that elders should be served first at a meal", ok:true, why:"This is both a belief and a norm. You can’t touch ideas and rules like these, so they’re nonmaterial."},
+      {t:"The meaning of a wedding ring", ok:true, why:"You can touch the ring, so the ring is material. What it *means* is a symbol that people share, and that’s nonmaterial culture."},
+      {t:"The value placed on punctuality", ok:true, why:"Values are ideas about what matters, so they’re nonmaterial."},
       {t:"A pair of chopsticks", why:"Chopsticks are physical objects, so they are material culture. The rules about using them politely are nonmaterial."},
-      {t:"A mosque, temple or church building", why:"The building is material culture. The rituals and beliefs practiced inside it are nonmaterial."}
+      {t:"A mosque, temple or church building", why:"You can touch the building, so it’s material culture. The rituals and beliefs practiced inside it are nonmaterial."}
     ]},
     {id:"e2u2-l1-x9", after:2, type:"sort", q:"Value or belief? A value says what matters; a belief says what is true.", buckets:["Value","Belief"], items:[
-      {t:"Being loyal to your family is important.", b:0, why:"It says what is good and worth aiming for: a value."},
-      {t:"Hard work leads to success.", b:1, why:"It is a claim about how the world works, held to be true: a belief."},
-      {t:"Treating guests generously is right.", b:0, why:"It names something good to do: a value (hospitality)."},
-      {t:"Ancestors watch over the living.", b:1, why:"It is held to be true about the world: a belief."},
-      {t:"Personal freedom matters more than tradition.", b:0, why:"It ranks what matters most: a value."},
-      {t:"A university degree brings a higher income.", b:1, why:"It is a claim about cause and effect that people hold to be true: a belief. (It may or may not be true for a given person.)"}
+      {t:"Being loyal to your family is important.", b:0, why:"The statement says that loyalty is good and worth aiming for, so it’s a value."},
+      {t:"Hard work leads to success.", b:1, why:"This is a claim about how the world works, and people hold it to be true. That makes it a belief."},
+      {t:"Treating guests generously is right.", b:0, why:"The statement names something good to do, so it’s a value. This one is called hospitality."},
+      {t:"Ancestors watch over the living.", b:1, why:"People who say this hold it to be true about the world, so it’s a belief."},
+      {t:"Personal freedom matters more than tradition.", b:0, why:"The statement ranks what matters most, so it’s a value."},
+      {t:"A university degree brings a higher income.", b:1, why:"This is a claim about cause and effect that people hold to be true, so it’s a belief. (It may or may not be true for a given person.)"}
     ]},
     {id:"e2u2-l1-x10", after:2, type:"mcq", q:"A company’s website says it values “time with family”. Yet most staff answer work emails late at night, and managers praise those who do. What does this gap show?", options:[
-      {t:"Ideal culture differs from real culture.", ok:true, why:"Right. The stated value is ideal culture. What people actually do, and what gets praised, is real culture."},
-      {t:"Material culture differs from nonmaterial culture.", why:"Emails and phones are material, but the point here is the gap between a stated value and actual behavior."},
-      {t:"A cultural universal is at work.", why:"A cultural universal is a feature found in every society. This is one company’s gap between words and practice."},
-      {t:"The company has no culture.", why:"It has a culture; it just isn’t the one its website describes. The real culture rewards late-night work."}
+      {t:"Ideal culture differs from real culture.", ok:true, why:"“Time with family” is the company’s ideal culture, because that’s what it says it values. What people actually do, and what gets praised, is its real culture."},
+      {t:"Material culture differs from nonmaterial culture.", why:"Emails and phones are material, but the question is about something else: the company says one thing and its people do another."},
+      {t:"A cultural universal is at work.", why:"A cultural universal is a feature found in every society. Here we only have one company whose words and habits don’t match."},
+      {t:"The company has no culture.", why:"The company does have a culture, but it’s different from the one on its website. Its real culture rewards late-night work."}
     ]},
     {id:"e2u2-l1-x11", after:3, type:"mcq", q:"A visitor gives a thumbs-up to thank a store owner. The owner looks offended. What best explains this?", options:[
-      {t:"The meaning of a symbol is learned, so it can differ between cultures.", ok:true, why:"Right. A gesture is a symbol. Its meaning comes from shared agreement in a group, and groups agree on different meanings."},
-      {t:"The store owner doesn’t understand gestures.", why:"The owner understood the gesture in their own culture’s way. The meanings differ; neither person lacks understanding."},
-      {t:"A thumbs-up has one true meaning that the visitor got wrong.", why:"Symbols have no meaning outside the groups that use them. That is what makes them symbols."},
-      {t:"The store owner is rude to visitors.", why:"Nothing suggests rudeness. The owner reacted to what the gesture means in their own culture."}
+      {t:"The meaning of a symbol is learned, so it can differ between cultures.", ok:true, why:"A gesture is a symbol. Its meaning comes from an agreement that a group shares, and different groups agree on different meanings."},
+      {t:"The store owner doesn’t understand gestures.", why:"The owner did understand the gesture, in the way their own culture uses it. The two cultures give it different meanings, and neither person lacks understanding."},
+      {t:"A thumbs-up has one true meaning that the visitor got wrong.", why:"A symbol only has the meaning that a group gives it, so no gesture has one true meaning for everyone."},
+      {t:"The store owner is rude to visitors.", why:"The question doesn’t say that the owner was rude. They reacted to what the gesture means in their own culture."}
     ]},
     {id:"e2u2-l1-x4", after:5, type:"spot", q:"A blog post summarizes language research. Tap each claim that goes beyond what the evidence shows.", ask:"overstates the evidence", parts:[
       "In a 2007 experiment, ",
-      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"This matches the study’s actual finding. Russian has two words: goluboy (light blue) and siniy (dark blue). Speakers were a little faster when the two blues fell on different sides of that line."},
+      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"The study did find this. Russian has two words: goluboy (light blue) and siniy (dark blue). Speakers were a little faster when the two blues fell on different sides of that line."},
       " ",
-      {t:"English speakers did not show this advantage.", flag:false, why:"Also accurate. The comparison group is what makes the result meaningful."},
+      {t:"English speakers did not show this advantage.", flag:false, why:"The blog reports this accurately. The result only means something because the Russian speakers were compared with another group."},
       " ",
-      {t:"This proves that English speakers cannot see the difference between light and dark blue.", flag:true, why:"Nothing in the study suggests English speakers can’t see the difference. They distinguished the colors fine; they simply showed no extra speed-up at a category boundary. This is the strong version, which the evidence doesn’t support."},
+      {t:"This proves that English speakers cannot see the difference between light and dark blue.", flag:true, why:"The study doesn’t suggest that English speakers can’t see the difference. They told the colors apart fine, but they weren’t any faster at a category boundary. The blog’s claim is the strong version, and the evidence doesn’t support it."},
       " ",
       {t:"So the language you speak completely determines what you are able to think.", flag:true, why:"A small effect on one task can’t support a claim about all thought. This is the strong version, which most researchers reject. They accept only that language can influence some attention and memory."},
       " ",
-      {t:"Researchers describe effects like this as support for the weak version of the Sapir–Whorf hypothesis.", flag:false, why:"Correct: this is how the finding is usually interpreted."}
-    ], why:"The study supports the weak claim (language can nudge perception) and nothing stronger."}
+      {t:"Researchers describe effects like this as support for the weak version of the Sapir–Whorf hypothesis.", flag:false, why:"Researchers do usually interpret the finding this way."}
+    ], why:"The study supports the weak claim, that language can nudge perception. It doesn’t support anything stronger."}
    ],
    apply:{intro:"Look at the culture in your own home. This is observation and reflection only.", tasks:[
      {t:"Pick one object in your home and describe the nonmaterial culture attached to it.", how:["Choose something ordinary: a cooking pot, a calendar, a school uniform, a phone.","List the values, beliefs and norms connected with it: who uses it, when, and what counts as using it properly.","Imagine explaining it to a visitor from a very different culture. What would surprise them?"], write:"The object… Values and beliefs around it… Norms for using it… What a visitor might find surprising…"}
@@ -256,32 +256,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l1-x1", after:1, type:"sort", q:"Sort each norm by type. Think about moral weight and whether a state writes and enforces it.", buckets:["Folkways","Mores","Laws"], items:[
-      {t:"Bowing slightly when you meet a colleague in Japan", b:0, why:"A greeting custom. Getting it wrong is awkward, not immoral: a folkway."},
-      {t:"Not copying another student’s essay and submitting it as your own", b:1, why:"Plagiarism provokes moral outrage and shame because it is dishonest: one of the mores. (Universities also write it into formal rules, but its weight comes from the moral view behind it.)"},
-      {t:"Paying income tax on your earnings", b:2, why:"Written by the state and enforced with official penalties: a law."},
-      {t:"Saying “bon appétit” or a similar phrase before a shared meal", b:0, why:"A polite habit with no moral weight: a folkway."},
-      {t:"Not mocking someone at their parent’s funeral", b:1, why:"Respect for the dead and the grieving is a strong moral expectation in almost every culture, though no law requires it: one of the mores."},
-      {t:"Stopping at a red traffic light", b:2, why:"A formal rule enforced by police and fines: a law. Its moral weight comes mostly from the safety of others."},
-      {t:"Letting passengers off a train before you get on", b:0, why:"A widely followed courtesy. Breaking it earns irritated looks, not moral condemnation: a folkway."}
+      {t:"Bowing slightly when you meet a colleague in Japan", b:0, why:"Bowing is a greeting custom. If you get it wrong, people find it awkward but not immoral, so it’s a folkway."},
+      {t:"Not copying another student’s essay and submitting it as your own", b:1, why:"Plagiarism is dishonest, so people react with moral outrage and the person feels shame. That makes this one of the mores. (Universities also write it into formal rules, but its weight comes from the moral view behind it.)"},
+      {t:"Paying income tax on your earnings", b:2, why:"The state writes the tax rules and enforces them with official penalties, so this is a law."},
+      {t:"Saying “bon appétit” or a similar phrase before a shared meal", b:0, why:"The phrase is a polite habit with no moral weight, so it’s a folkway."},
+      {t:"Not mocking someone at their parent’s funeral", b:1, why:"Almost every culture has a strong moral expectation that people respect the dead and the grieving, though no law requires it. That makes it one of the mores."},
+      {t:"Stopping at a red traffic light", b:2, why:"Police and fines enforce this formal rule, so it’s a law. Its moral weight comes mostly from the safety of others."},
+      {t:"Letting passengers off a train before you get on", b:0, why:"Many people follow this courtesy. If you break it, you get irritated looks but no moral condemnation, so it’s a folkway."}
     ]},
     {id:"e2u2-l6-x1", after:1, type:"mcq", q:"A city law says households must put out paper for recycling on Tuesdays and plastics on Fridays. Most people would not call someone who mixes up the days a bad person. What does this show?", options:[
-      {t:"A law can carry very little moral weight.", ok:true, why:"Right. Formality and moral weight are separate questions. This rule is formal (a law) but carries little moral weight."},
-      {t:"It isn’t really a norm, because nobody cares.", why:"It is a shared, written expectation that the city enforces, so it is a formal norm. Low moral weight doesn’t stop it being a norm."},
-      {t:"It belongs with the mores, because the city enforces it.", why:"Mores are norms with strong moral weight. Enforcement by the city makes it a law; the mild reaction shows low moral weight."},
-      {t:"All laws are folkways.", why:"Some laws carry great moral weight, such as laws against assault. This one happens to carry little."}
+      {t:"A law can carry very little moral weight.", ok:true, why:"How formal a norm is and how much moral weight it has are two separate questions. This rule is formal, because it’s a law, but it carries little moral weight."},
+      {t:"It isn’t really a norm, because nobody cares.", why:"The city wrote this expectation down and enforces it, so it’s a formal norm. A norm can have low moral weight and still be a norm."},
+      {t:"It belongs with the mores, because the city enforces it.", why:"Mores are norms with strong moral weight. The city enforces this rule, so it’s a law, and people’s mild reaction shows that its moral weight is low."},
+      {t:"All laws are folkways.", why:"Some laws carry great moral weight, such as laws against assault. The recycling law happens to carry little."}
     ]},
     {id:"e2u2-l1-x2", after:2, type:"sort", q:"Classify each sanction.", buckets:["Positive and informal","Positive and formal","Negative and informal","Negative and formal"], items:[
-      {t:"A neighbor thanks Sione warmly for clearing the shared path", b:0, why:"A reward (positive) given personally, with no official process (informal)."},
-      {t:"Ana receives a long-service award at her workplace ceremony", b:1, why:"A reward (positive) given through an organization’s official procedure (formal)."},
-      {t:"Friends stop inviting Dmitri after he keeps canceling at the last minute", b:2, why:"A punishment (negative) applied without any rule or official body (informal)."},
-      {t:"Fatima’s library charges her a fee for a book returned two months late", b:3, why:"A penalty (negative) set out in written rules and applied by the organization (formal)."},
-      {t:"Classmates roll their eyes when Kenji checks his phone during a presentation", b:2, why:"This is disapproval (negative) shown informally. Small signals like this enforce most everyday norms."},
-      {t:"A city gives a community group a certificate for its clean-up project", b:1, why:"A reward (positive) given officially by an authority (formal)."}
+      {t:"A neighbor thanks Sione warmly for clearing the shared path", b:0, why:"The neighbor’s thanks are a reward, so the sanction is positive. They come from a person and not from an official process, so it’s informal."},
+      {t:"Ana receives a long-service award at her workplace ceremony", b:1, why:"An award is a reward, so the sanction is positive. The organization gives it through an official procedure, so it’s formal."},
+      {t:"Friends stop inviting Dmitri after he keeps canceling at the last minute", b:2, why:"Dmitri is being punished, so the sanction is negative. His friends do it without any rule or official body, so it’s informal."},
+      {t:"Fatima’s library charges her a fee for a book returned two months late", b:3, why:"A fee is a penalty, so the sanction is negative. The library applies it under its written rules, so it’s formal."},
+      {t:"Classmates roll their eyes when Kenji checks his phone during a presentation", b:2, why:"Rolling your eyes shows disapproval, so the sanction is negative, and there’s nothing official about it, so it’s informal. Small signals like this enforce most everyday norms."},
+      {t:"A city gives a community group a certificate for its clean-up project", b:1, why:"A certificate is a reward, so the sanction is positive. An authority gives it officially, so it’s formal."}
     ]},
-    {id:"e2u2-l6-x2", after:3, type:"number", q:"Suppose that in a study, observers count **80** people who cross a street against the red light. **6** of them get a ticket from the police. What percentage got a formal sanction?", answer:7.5, tol:0.05, unit:"%", why:"6 ÷ 80 = 0.075, and 0.075 × 100 = **7.5%**. Most people who broke this law faced no formal sanction, so the law is kept mainly by habit, safety and informal pressure.", wrongs:[
+    {id:"e2u2-l6-x2", after:3, type:"number", q:"Suppose that in a study, observers count **80** people who cross a street against the red light. **6** of them get a ticket from the police. What percentage got a formal sanction?", answer:7.5, tol:0.05, unit:"%", why:"6 ÷ 80 = 0.075, and 0.075 × 100 = **7.5%**. Most people who broke this law got no formal sanction, so it’s mainly habit, safety and informal pressure that make people keep it.", wrongs:[
       {v:13.3, tol:0.1, why:"You divided 80 by 6. Put the part (6) on top and the whole (80) on the bottom."},
-      {v:0.075, tol:0.001, why:"That’s the proportion. Multiply by 100 to turn it into a percentage."},
-      {v:92.5, tol:0.05, why:"That’s the share who did **not** get a ticket (74 of 80)."},
+      {v:0.075, tol:0.001, why:"0.075 is the proportion. Multiply it by 100 to turn it into a percentage."},
+      {v:92.5, tol:0.05, why:"92.5% is the share who did **not** get a ticket (74 of 80)."},
       {v:6, tol:0, why:"6 is the number of people, not a percentage. Divide by 80, then multiply by 100."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e2u2-l6-x3", after:3, type:"explain", q:"At 3 a.m. on an empty street, with no police and no cameras, most drivers still stop at a red light. Explain why, using the ideas of norms, sanctions and internalization.", size:"3–4 sentences", model:"Stopping at a red light is a formal norm, a law, and it also carries some moral weight because it protects other people. At 3 a.m. there is almost no chance of a formal sanction such as a fine. But most drivers have internalized the norm: it has become part of how they feel, so running the light would feel wrong or make them anxious. That inner sanction, together with habit, keeps them following the norm when nobody is watching.", points:["Identifies the red-light rule as a norm (a law)", "Notes that outside sanctions are unlikely at that time", "Explains internalization: the norm has become part of how people feel", "Concludes that inner sanctions or habit keep people following it"]}
@@ -383,31 +383,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l7-x1", after:2, type:"sort", q:"Which stance does each statement show?", buckets:["Ethnocentrism","Xenocentrism","Cultural relativism"], items:[
-      {t:"“Their music is just noise. Ours has real melodies.”", b:0, why:"Judging another culture’s music by your own standards, and ranking yours higher: ethnocentrism."},
-      {t:"“Anything made abroad is better than what we make here.”", b:1, why:"Assuming another culture’s products are better: xenocentrism."},
-      {t:"“I wonder what the long greeting means to people here.”", b:2, why:"Trying to understand a custom in its own setting: cultural relativism."},
-      {t:"“Our way of raising children is the only sensible way.”", b:0, why:"Treating your own culture as the standard for all: ethnocentrism."},
-      {t:"“Our own language sounds embarrassing next to theirs.”", b:1, why:"Looking down on your own culture and up at another: xenocentrism."},
-      {t:"“Before I judge the custom, I’ll ask what need it meets.”", b:2, why:"Understanding before judging is the method of cultural relativism."}
+      {t:"“Their music is just noise. Ours has real melodies.”", b:0, why:"The speaker judges another culture’s music by their own standards and ranks their own music higher. That’s ethnocentrism."},
+      {t:"“Anything made abroad is better than what we make here.”", b:1, why:"The speaker assumes that products from other cultures are better, which is xenocentrism."},
+      {t:"“I wonder what the long greeting means to people here.”", b:2, why:"The speaker is trying to understand a custom in its own setting, and that’s cultural relativism."},
+      {t:"“Our way of raising children is the only sensible way.”", b:0, why:"This speaker treats their own culture as the standard for everyone, so it’s ethnocentrism."},
+      {t:"“Our own language sounds embarrassing next to theirs.”", b:1, why:"Someone who looks down on their own culture and up at another is showing xenocentrism."},
+      {t:"“Before I judge the custom, I’ll ask what need it meets.”", b:2, why:"Cultural relativism asks you to understand a custom before you judge it, and this speaker plans to do that."}
     ]},
     {id:"e2u2-l1-x5", after:3, type:"mcq", q:"Lucía says: “If we practice cultural relativism, we’re never allowed to criticize any custom.” What is the best response?", options:[
-      {t:"No: you understand a custom in context first, then evaluate it.", ok:true, why:"Right. Cultural relativism is a method for understanding practices in context first; you can still evaluate them afterward, for example against human rights standards. It guards against snap ethnocentric judgments. It doesn’t forbid careful moral evaluation once you understand the practice."},
-      {t:"She’s right: sociologists must treat every practice as equally good.", why:"That confuses a research method with a moral claim. Sociologists regularly study practices that cause harm and say so, based on evidence."},
-      {t:"Cultural relativism only applies to foreign cultures, not to your own.", why:"Relativism applies to any culture, including subcultures in your own society. It means understanding practices in their setting, wherever they are."},
-      {t:"Cultural relativism means you should adopt other cultures’ customs yourself.", why:"Understanding a custom doesn’t mean adopting it. Believing other cultures’ ways are better is xenocentrism, a different idea."}
+      {t:"No: you understand a custom in context first, then evaluate it.", ok:true, why:"Cultural relativism is a method for understanding practices in context first. It guards against snap ethnocentric judgments. Once you understand a practice, you can still evaluate it carefully, for example against human rights standards."},
+      {t:"She’s right: sociologists must treat every practice as equally good.", why:"That mixes up a research method with a moral claim. Sociologists regularly study practices that cause harm, and they say so, based on evidence."},
+      {t:"Cultural relativism only applies to foreign cultures, not to your own.", why:"Relativism applies to any culture, including subcultures in your own society. You try to understand a practice in its own setting, wherever that is."},
+      {t:"Cultural relativism means you should adopt other cultures’ customs yourself.", why:"You can understand a custom without adopting it. The belief that other cultures’ ways are better is a different idea, called xenocentrism."}
     ]},
     {id:"e2u2-l1-x3", after:5, type:"match", q:"Match each situation to the concept it shows best.", pairs:[
-      ["Abroad, Oluwaseun calls the food “strange and dirty” because it isn’t cooked his family’s way.","Ethnocentrism","He judges another culture by his own culture’s standards and assumes his way is the right one."],
-      ["Hana says only imported clothes are good and local brands are always worse.","Xenocentrism","She assumes that another culture’s products are better than her own. This is the reverse of ethnocentrism."],
-      ["A researcher asks why families with no pensions want many children, before judging.","Cultural relativism","She explains the practice in terms of the culture’s own circumstances before judging it."],
-      ["Three weeks after moving abroad, Amara feels tired, irritable and homesick.","Culture shock","The stress of unfamiliar norms after the first excitement wears off is culture shock."],
-      ["A colonial government bans the local language in schools.","Cultural imperialism","Forcing one culture’s language and values on another people is cultural imperialism."]
+      ["Abroad, Oluwaseun calls the food “strange and dirty” because it isn’t cooked his family’s way.","Ethnocentrism","Oluwaseun judges another culture by his own culture’s standards and assumes that his way is the right one."],
+      ["Hana says only imported clothes are good and local brands are always worse.","Xenocentrism","Hana assumes that another culture’s products are better than her own. This is the reverse of ethnocentrism."],
+      ["A researcher asks why families with no pensions want many children, before judging.","Cultural relativism","The researcher looks at the families’ own circumstances to explain the practice before judging it."],
+      ["Three weeks after moving abroad, Amara feels tired, irritable and homesick.","Culture shock","Amara’s first excitement has worn off, and living with unfamiliar norms is stressful. This is culture shock."],
+      ["A colonial government bans the local language in schools.","Cultural imperialism","When one people’s language and values are forced on another, we call it cultural imperialism."]
     ]},
     {id:"e2u2-l1-x7", after:5, type:"order", q:"Put the phases of culture shock in the order they are often described. (Real experiences vary, but this is the common model.)", items:[
       {t:"Excitement: everything new feels fascinating (the “honeymoon”)", why:"Most descriptions begin with enthusiasm, before differences start to wear on a newcomer."},
-      {t:"Frustration: small differences pile up; irritation and homesickness grow", why:"Once the novelty fades, unfamiliar norms become tiring. This is the “shock” itself."},
+      {t:"Frustration: small differences pile up; irritation and homesickness grow", why:"Once the novelty fades, unfamiliar norms become tiring. This phase is the “shock” itself."},
       {t:"Adjustment: routines form and the new norms start to make sense", why:"With time, people learn the unwritten rules and find their footing."},
-      {t:"Adaptation: the person functions comfortably in both cultures", why:"The final phase is feeling at ease. Many people then feel reverse culture shock when they return home."}
+      {t:"Adaptation: the person functions comfortably in both cultures", why:"In the final phase, people feel at ease. Many of them then feel reverse culture shock when they return home."}
     ]},
     {id:"e2u2-l1-x8", after:5, type:"explain", q:"Ana is staying with a family in another country. They leave a little food on their plates, and she thinks, ‘How wasteful. At home we do it properly.’ Explain her reaction using ethnocentrism, and describe what a culturally relativist response would look like.", size:"3–5 sentences", model:"Ana’s reaction is ethnocentrism, William Graham Sumner’s term for judging another culture by the standards of your own. It is a common part of culture shock, when unfamiliar norms cause stress and thoughts like ‘at home we do it properly’. Cultural relativism means trying to understand a practice within its own setting. Here, leaving a little food may be a polite signal that the host has given more than enough. A relativist response would be to watch or ask what the practice means before judging it. That differs from xenocentrism, which would assume the other culture is simply better.", points:["Identifies Ana’s reaction as ethnocentrism", "Defines cultural relativism as understanding a practice in its own setting", "Describes a relativist response, such as asking what the practice means", "Links the reaction to culture shock or tells relativism apart from xenocentrism"]}
    ],
@@ -493,24 +493,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l2-x4", after:0, type:"mcq", q:"Kabuki began as popular entertainment in Edo-period Japan and is now treated as a classical art form. What does this best illustrate?", options:[
-      {t:"High and popular culture are social labels that shift.", ok:true, why:"Right. The line between high and popular culture is socially defined and shifts over time. The art form’s status changed because of how society came to regard it and who attended, not because the art itself became “better”."},
-      {t:"Popular culture is always lower in quality than high culture.", why:"If quality decided the label, the same art couldn’t move from one category to the other. The shift shows the label is social."},
+      {t:"High and popular culture are social labels that shift.", ok:true, why:"Society draws the line between high and popular culture, and the line shifts over time. Kabuki’s status changed because people came to see it differently and a different audience attended. The art itself didn’t become “better”."},
+      {t:"Popular culture is always lower in quality than high culture.", why:"If quality decided the label, the same art couldn’t move from one category to the other. Kabuki did move, so the label must be social."},
       {t:"Kabuki is a counterculture.", why:"A counterculture rejects major mainstream values. Kabuki is a theater tradition, not a movement against society’s norms."},
-      {t:"It shows ethnocentrism.", why:"Ethnocentrism means judging other cultures by your own culture’s standards. Nothing here judges another culture."}
+      {t:"It shows ethnocentrism.", why:"Ethnocentrism means judging other cultures by your own culture’s standards. Nobody is judging another culture in this example."}
     ]},
     {id:"e2u2-l2-x1", after:2, type:"sort", q:"Subculture or counterculture? Decide whether each group mainly adds to mainstream life or rejects major parts of it.", buckets:["Subculture","Counterculture"], items:[
-      {t:"Skateboarders who share slang, style and video channels, while going to school and work as usual", b:0, why:"They add a distinctive identity but accept the main norms of the wider society: a subculture."},
-      {t:"A commune that refuses to use money, rejects private property and lives apart from the wider economy", b:1, why:"It rejects core economic norms of the mainstream and builds an alternative: a counterculture."},
-      {t:"An amateur astronomy society with its own jargon and night-time meet-ups", b:0, why:"A shared interest and vocabulary, with no rejection of mainstream values, make a subculture."},
-      {t:"The 1960s youth movement in the West that rejected consumerism, conventional careers and the war in Vietnam", b:1, why:"It openly opposed major values of the dominant culture. This is the classic example of a counterculture."},
-      {t:"An online gaming community with its own in-jokes and tournaments", b:0, why:"Members share norms and slang within the game but live ordinary lives outside it: a subculture."},
-      {t:"A movement that tells members to refuse all state authority, including laws and taxes, and withdraw from society", b:1, why:"Rejecting the legitimacy of the state’s laws is rejecting core norms. This is a counterculture."}
+      {t:"Skateboarders who share slang, style and video channels, while going to school and work as usual", b:0, why:"The skateboarders have a distinctive identity, but they accept the main norms of the wider society. They’re a subculture."},
+      {t:"A commune that refuses to use money, rejects private property and lives apart from the wider economy", b:1, why:"The commune rejects core economic norms of the mainstream and builds an alternative, so it’s a counterculture."},
+      {t:"An amateur astronomy society with its own jargon and night-time meet-ups", b:0, why:"The members share an interest and a vocabulary, and they don’t reject mainstream values. That makes them a subculture."},
+      {t:"The 1960s youth movement in the West that rejected consumerism, conventional careers and the war in Vietnam", b:1, why:"The movement openly opposed major values of the dominant culture. It’s the classic example of a counterculture."},
+      {t:"An online gaming community with its own in-jokes and tournaments", b:0, why:"The members share norms and slang within the game but live ordinary lives outside it, so they’re a subculture."},
+      {t:"A movement that tells members to refuse all state authority, including laws and taxes, and withdraw from society", b:1, why:"The movement says that the state’s laws aren’t legitimate, and that means rejecting core norms. This is a counterculture."}
     ]},
     {id:"e2u2-l2-x10", after:2, type:"explain", q:"A group of young people in a city start wearing old-fashioned clothes, dancing to 1950s music every weekend and using slang from old movies. They all go to school or work as usual. Is this a subculture or a counterculture? Explain, using the test question from the lesson.", size:"3–4 sentences", model:"This is a subculture. The test question is whether the group mainly adds to mainstream life or rejects key parts of it. These young people add a distinctive style, music and vocabulary. But they still go to school and work and follow the main norms of the wider society. A counterculture would reject major values or norms of the mainstream, such as refusing to work for money or to follow the law.", points:["Calls it a subculture", "States the test question: adds to or rejects mainstream life", "Points to evidence: shared style and slang, but ordinary school and work", "Contrasts it with what a counterculture would do"]},
     {id:"e2u2-l2-x9", after:4, type:"match", q:"Match each statement about a wedding to the lens that would make it.", pairs:[
-      ["“The ceremony joins two families and strengthens ties across the community.”","Functionalism","Asking what a practice does for society as a whole, such as building ties, is the functionalist question."],
-      ["“The cost of a ‘proper’ wedding shows which families have money, and puts pressure on those who don’t.”","Conflict theory","Asking whose interests a practice serves, and how it reflects inequality, is the conflict question."],
-      ["“Exchanging rings means something different to each guest, depending on their own experience.”","Symbolic interactionism","Asking what a practice means to the people taking part is the symbolic interactionist question."]
+      ["“The ceremony joins two families and strengthens ties across the community.”","Functionalism","Functionalists ask what a practice does for society as a whole, such as building ties."],
+      ["“The cost of a ‘proper’ wedding shows which families have money, and puts pressure on those who don’t.”","Conflict theory","Conflict theorists ask whose interests a practice serves and how it reflects inequality."],
+      ["“Exchanging rings means something different to each guest, depending on their own experience.”","Symbolic interactionism","Symbolic interactionists ask what a practice means to the people taking part."]
     ]}
    ],
    apply:{intro:"Look for the many cultures in your own life. If you talk to anyone, keep it friendly and let them skip any question.", tasks:[
@@ -614,50 +614,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l2-x7", after:1, type:"mcq", q:"Which of these are examples of **diffusion**? Choose all that apply.", options:[
-      {t:"Chili peppers from the Americas becoming central to Thai and Korean cooking", ok:true, why:"A food moving from one region and being adopted elsewhere is diffusion."},
-      {t:"Mobile money spreading from Kenya to other countries", ok:true, why:"A practice spreading from where it took off to other societies is diffusion."},
-      {t:"A Brazilian martial art, capoeira, being taught in clubs across Europe and Asia", ok:true, why:"A cultural practice spreading to new countries is diffusion."},
-      {t:"An engineer combining a battery and a bicycle to build an e-bike", why:"Combining existing things into something new is invention. It is a form of innovation, not diffusion."},
-      {t:"An astronomer spotting a moon nobody had seen before", why:"Revealing something that already existed is discovery. Discovery is one form of innovation. It is not diffusion."}
+      {t:"Chili peppers from the Americas becoming central to Thai and Korean cooking", ok:true, why:"Chili peppers came from one region and people elsewhere adopted them, which is diffusion."},
+      {t:"Mobile money spreading from Kenya to other countries", ok:true, why:"Mobile money took off in Kenya and then spread to other societies, which is diffusion."},
+      {t:"A Brazilian martial art, capoeira, being taught in clubs across Europe and Asia", ok:true, why:"Capoeira is a cultural practice that has spread to new countries, so this is diffusion."},
+      {t:"An engineer combining a battery and a bicycle to build an e-bike", why:"The engineer combined existing things into something new, which is invention. It’s a form of innovation, not diffusion."},
+      {t:"An astronomer spotting a moon nobody had seen before", why:"The moon was already there, and the astronomer revealed it. That’s discovery, which is a form of innovation and not diffusion."}
     ]},
     {id:"e2u2-l8-x1", after:2, type:"number", q:"A farming region has **500** farmers. A new drought-resistant seed arrives. By Rogers’s model, how many farmers are in the **early majority**?", answer:170, tol:0, unit:"farmers", why:"The early majority is 34% of adopters. 34% of 500 = 0.34 × 500 = **170 farmers**.", wrongs:[
-      {v:67.5, tol:0.5, why:"That’s 13.5% of 500: the early adopters, not the early majority."},
-      {v:80, tol:0, why:"That’s 16% of 500: the laggards (or innovators plus early adopters together)."},
-      {v:340, tol:0, why:"That’s the early and late majority together (68%). The question asks about the early majority only."},
+      {v:67.5, tol:0.5, why:"67.5 is 13.5% of 500. That’s the number of early adopters, not the early majority."},
+      {v:80, tol:0, why:"80 is 16% of 500. That’s the number of laggards (or innovators plus early adopters together)."},
+      {v:340, tol:0, why:"340 is the early and late majority together (68%). The question asks about the early majority only."},
       {v:34, tol:0, why:"34 is the percentage. Multiply 0.34 by 500 to get the number of farmers."}
     ], hint2:"Find the early majority’s share in the table, turn it into a decimal and multiply by 500."},
     {id:"e2u2-l2-x3", after:3, type:"order", q:"Put this example of cultural lag in a typical order of events.", items:[
-      {t:"A company invents a ride-hailing app that connects drivers with passengers.", why:"First comes the innovation itself: a new piece of material culture."},
-      {t:"The app spreads quickly to cities in many countries.", why:"Diffusion follows: the technology spreads faster than rules can be written."},
-      {t:"Existing taxi licensing laws don’t clearly cover the new kind of driver.", why:"The gap appears: old nonmaterial culture (laws, norms) doesn’t fit the new technology. This is the lag."},
-      {t:"Disputes arise over safety, insurance and drivers’ rights.", why:"The mismatch produces conflict, which pushes for change."},
-      {t:"Governments pass new rules, and new norms settle down.", why:"Finally, nonmaterial culture catches up and closes the lag (until the next innovation)."}
+      {t:"A company invents a ride-hailing app that connects drivers with passengers.", why:"The innovation itself comes first. The app is a new piece of material culture."},
+      {t:"The app spreads quickly to cities in many countries.", why:"Diffusion follows. The technology spreads faster than anyone can write rules for it."},
+      {t:"Existing taxi licensing laws don’t clearly cover the new kind of driver.", why:"Now a gap appears, because the old nonmaterial culture (laws, norms) doesn’t fit the new technology. This gap is the lag."},
+      {t:"Disputes arise over safety, insurance and drivers’ rights.", why:"Laws and technology don’t match, so people get into conflict, and the conflict pushes for change."},
+      {t:"Governments pass new rules, and new norms settle down.", why:"In the end, nonmaterial culture catches up and closes the lag (until the next innovation)."}
     ]},
     {id:"e2u2-l2-x8", after:3, type:"explain", q:"Home-sharing apps let people rent out rooms to short-stay visitors. They spread quickly, long before many cities had rules about them. Explain this using Ogburn’s idea of cultural lag.", size:"3–4 sentences", model:"Cultural lag, William F. Ogburn’s idea, is the time between new material culture arriving and society’s norms and rules adjusting to it. The apps are the new material culture, and they spread fast. Nonmaterial culture took longer to catch up: neighbors’ expectations about strangers in the building, tax and safety rules, and housing laws. In the gap, conflicts and confusion appear, such as complaints about noise or uncertainty over whether hosts owe hotel taxes. The lag closes as norms and laws adjust.", points:["Defines cultural lag as the gap between new material culture and adjusted norms or rules", "Identifies the apps as the new material culture", "Names norms or rules that lagged behind", "Describes problems that arise during the gap"]},
     {id:"e2u2-l2-x6", after:4, type:"mcq", q:"A global fast-food chain’s restaurants in India leave beef off the menu and add vegetarian items made with local spices. Which concept fits best?", options:[
-      {t:"Glocalization", ok:true, why:"A global business that changes its product to fit local values and tastes is the textbook example of glocalization."},
-      {t:"Homogenization", why:"Homogenization would mean the same menu everywhere, erasing local differences. Here the menu has been changed to fit local norms."},
-      {t:"Counterculture", why:"A counterculture rejects mainstream norms. Adjusting a menu to respect local norms is the opposite."},
-      {t:"Cultural lag", why:"Cultural lag is about norms trailing behind technology. This is about adapting a product to a culture."}
+      {t:"Glocalization", ok:true, why:"The chain is a global business that changes its product to fit local values and tastes. This is the textbook example of glocalization."},
+      {t:"Homogenization", why:"With homogenization, the menu would be the same everywhere and local differences would disappear. Here the menu has been changed to fit local norms."},
+      {t:"Counterculture", why:"A counterculture rejects mainstream norms. The chain does the opposite, because it changes its menu to respect them."},
+      {t:"Cultural lag", why:"Cultural lag means that norms trail behind technology. In this example, a company adapts its product to a culture."}
     ]},
     {id:"e2u2-l2-x2", after:4, type:"match", q:"Match each example to the process of cultural change it shows.", pairs:[
-      ["Engineers combine a phone, a camera and an internet connection into one device.","Invention","Combining existing things into something new is invention. It is one form of innovation."],
-      ["Scientists identify a plant compound that had existed all along and turns out to treat a disease.","Discovery","Revealing something that already existed but was unknown is discovery. It is the other form of innovation."],
-      ["Tea drinking spreads from China to Central Asia, Russia, Britain and East Africa.","Diffusion","A practice moving from one culture to others is diffusion."],
-      ["Drones become cheap and popular years before rules on where they may fly are agreed.","Cultural lag","Material culture (the drones) changed faster than the nonmaterial culture (rules) meant to govern it."],
-      ["A global coffee chain adds locally inspired drinks and closes for local religious holidays.","Glocalization","A global product adapted to fit local tastes and norms is glocalization."]
+      ["Engineers combine a phone, a camera and an internet connection into one device.","Invention","The engineers combine existing things into something new, which is invention. It’s one form of innovation."],
+      ["Scientists identify a plant compound that had existed all along and turns out to treat a disease.","Discovery","The compound already existed, but nobody knew about it until the scientists revealed it. This is discovery, the other form of innovation."],
+      ["Tea drinking spreads from China to Central Asia, Russia, Britain and East Africa.","Diffusion","Tea drinking moved from one culture to others, and that’s diffusion."],
+      ["Drones become cheap and popular years before rules on where they may fly are agreed.","Cultural lag","The drones are material culture, and they changed faster than the rules meant to govern them, which are nonmaterial culture."],
+      ["A global coffee chain adds locally inspired drinks and closes for local religious holidays.","Glocalization","The coffee chain is global, but it adapts to local tastes and norms. This is glocalization."]
     ]},
     {id:"e2u2-l2-x5", after:4, type:"spot", q:"An opinion column says this about globalization. Tap each claim that is too simple or overgeneralizes.", ask:"oversimplifies", parts:[
-      {t:"Global trade, travel and media connect more people than ever before.", flag:false, why:"A fair description of globalization that most researchers would accept."},
+      {t:"Global trade, travel and media connect more people than ever before.", flag:false, why:"Most researchers would accept this as a fair description of globalization."},
       " ",
       {t:"As a result, every culture on Earth is becoming identical.", flag:true, why:"This goes too far. There is some sameness, but there are also new mixtures (hybridity) and local adaptation (glocalization)."},
       " ",
-      {t:"Cultural influence only ever flows from Western countries to the rest of the world.", flag:true, why:"Wrong. K-pop, anime, Bollywood, Afrobeats, yoga and telenovelas are just a few examples of culture flowing outward from non-Western places."},
+      {t:"Cultural influence only ever flows from Western countries to the rest of the world.", flag:true, why:"Culture also flows outward from non-Western places. K-pop, anime, Bollywood, Afrobeats, yoga and telenovelas are just a few examples."},
       " ",
-      {t:"Some languages are losing speakers as younger generations switch to more widely used ones.", flag:false, why:"Accurate, and a real concern raised by linguists and UNESCO."},
+      {t:"Some languages are losing speakers as younger generations switch to more widely used ones.", flag:false, why:"This is accurate, and linguists and UNESCO have raised it as a real concern."},
       " ",
-      {t:"Local cultures simply copy foreign products exactly as they arrive.", flag:true, why:"Diffusion almost always involves selection and adaptation. This is what glocalization means."}
-    ], why:"Good analysis notes real pressures toward sameness. It does not ignore hybridity, local reworking and flows in many directions."}
+      {t:"Local cultures simply copy foreign products exactly as they arrive.", flag:true, why:"When people take on something foreign, they almost always select from it and adapt it. Glocalization means this kind of adapting."}
+    ], why:"A good analysis mentions the real pressures toward sameness, but also hybridity, local reworking and flows in many directions."}
    ],
    apply:{intro:"Look for cultural change in your own surroundings.", tasks:[
      {t:"Trace one thing in your daily life back through diffusion.", how:["Pick a food, word, sport, garment or app you use often.","Find out from a reliable source, such as an encyclopedia or a museum website, where it came from and how it reached you.","Note how it changed along the way. That change is the local reworking that glocalization describes."], write:"The item… Where it came from… Its route to me… How it was adapted…"},
@@ -753,37 +753,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l3-x1", after:1, type:"match", q:"Match each description to the type of society.", pairs:[
-      ["Small groups live on wild plants and animals and share food with relatives.","Hunter-gatherer","Getting food from wild plants and animals, without farming or herding, defines a hunter-gatherer society."],
-      ["Families move with their herds of cattle, sheep or reindeer.","Pastoral","Living mainly from herd animals marks a pastoral society."],
-      ["Villagers grow crops in small gardens with hand tools.","Horticultural","Small-scale growing with hand tools, without plows, is horticulture."],
+      ["Small groups live on wild plants and animals and share food with relatives.","Hunter-gatherer","Hunter-gatherers get their food from wild plants and animals, without farming or herding."],
+      ["Families move with their herds of cattle, sheep or reindeer.","Pastoral","In a pastoral society, people live mainly from their herd animals."],
+      ["Villagers grow crops in small gardens with hand tools.","Horticultural","The villagers grow food on a small scale with hand tools and no plows, which is horticulture."],
       ["Plows, working animals and canals feed cities and a ruling class.","Agricultural","Large-scale farming with plows and irrigation makes surpluses and big gaps between rich and poor. This defines an agricultural society."],
-      ["Most people work in factories with fuel-powered machines.","Industrial","Making goods with machines in factories, while cities grow fast, marks an industrial society."],
-      ["Most jobs are in software, finance, schools and health care.","Postindustrial","An economy based on information and services, not goods, is postindustrial."]
+      ["Most people work in factories with fuel-powered machines.","Industrial","In an industrial society, factories make goods with machines, and cities grow fast."],
+      ["Most jobs are in software, finance, schools and health care.","Postindustrial","This economy is based on information and services, not goods, so the society is postindustrial."]
     ]},
     {id:"e2u2-l3-x2", after:1, type:"order", q:"Put these types of society in the order in which they first appeared in human history.", items:[
-      {t:"Hunter-gatherer", why:"The way all humans lived until roughly 10,000–12,000 years ago."},
-      {t:"Horticultural", why:"Small-scale gardening with hand tools appeared after the domestication of plants. (Pastoral societies emerged at roughly the same time.)"},
-      {t:"Agricultural", why:"Plow agriculture and irrigation came later, around 5,000 years ago. They allowed cities and states."},
+      {t:"Hunter-gatherer", why:"All humans lived this way until roughly 10,000–12,000 years ago."},
+      {t:"Horticultural", why:"People began small-scale gardening with hand tools after plants were domesticated. (Pastoral societies emerged at roughly the same time.)"},
+      {t:"Agricultural", why:"Plow agriculture and irrigation came later, around 5,000 years ago. They made cities and states possible."},
       {t:"Industrial", why:"Machine production began in Britain in the late 18th century."},
       {t:"Postindustrial", why:"Economies based mainly on services and information began in the late 20th century."}
     ]},
-    {id:"e2u2-l3-x9", after:2, type:"number", q:"A village of **120** people grows **2,000** sacks of grain. Each person needs **15** sacks a year. How many **whole** people who don’t farm could the surplus fully feed?", answer:13, tol:0, unit:"people", why:"Needed: 120 × 15 = 1,800 sacks. Surplus: 2,000 − 1,800 = 200 sacks. 200 ÷ 15 = 13.3, so the surplus can fully feed **13** people. (A 14th person would get only part of what they need.)", wrongs:[
-      {v:13.33, tol:0.04, why:"Your sum is right: 200 ÷ 15 = 13.33. But the question asks for whole people, and a person needs all 15 sacks. Round down."},
+    {id:"e2u2-l3-x9", after:2, type:"number", q:"A village of **120** people grows **2,000** sacks of grain. Each person needs **15** sacks a year. How many **whole** people who don’t farm could the surplus fully feed?", answer:13, tol:0, unit:"people", why:"The villagers need 120 × 15 = 1,800 sacks. That leaves a surplus of 2,000 − 1,800 = 200 sacks. 200 ÷ 15 = 13.3, so the surplus can fully feed **13** people. (A 14th person would get only part of what they need.)", wrongs:[
+      {v:13.33, tol:0.04, why:"You worked out 200 ÷ 15 = 13.33 correctly. But the question asks for whole people, and each person needs all 15 sacks, so round down."},
       {v:200, tol:0, why:"200 is the surplus in sacks. Divide it by 15 sacks per person to find how many people it feeds."},
       {v:133, tol:1, why:"You divided 2,000 by 15, which counts all the grain. First take away what the 120 villagers need."},
-      {v:14, tol:0, why:"200 ÷ 15 = 13.3. Rounding up gives 14, but the 14th person would not have enough. Round down for whole people fed."},
-      {v:1800, tol:0, why:"1,800 is what the villagers need. The surplus is what is left after that."}
+      {v:14, tol:0, why:"200 ÷ 15 = 13.3. You rounded up to 14, but the 14th person wouldn’t have enough grain. Round down to count the people who are fully fed."},
+      {v:1800, tol:0, why:"1,800 is what the villagers need. The surplus is what’s left after that."}
     ], hint2:"Work out what the villagers need, take it away from the harvest, then divide by 15. Round down to whole people."},
     {id:"e2u2-l3-x10", after:3, type:"sort", q:"Mechanical or organic solidarity? Which kind of bond holds each group together?", buckets:["Mechanical (alike)","Organic (different, interdependent)"], items:[
-      {t:"A small fishing village where almost every family fishes and everyone goes to the same festivals", b:0, why:"People do similar work and share beliefs: unity through likeness."},
-      {t:"A city where food, power, transport and health care each depend on different specialists", b:1, why:"People do different jobs and need each other: organic solidarity."},
-      {t:"A hospital where surgeons, cleaners, cooks and IT staff all depend on each other’s work", b:1, why:"Specialized roles that depend on each other: organic solidarity."},
-      {t:"A herding community where every household keeps the same animals and follows the same customs", b:0, why:"Similar work and shared customs: mechanical solidarity."}
+      {t:"A small fishing village where almost every family fishes and everyone goes to the same festivals", b:0, why:"People in the village do similar work and share beliefs, so they’re held together by being alike."},
+      {t:"A city where food, power, transport and health care each depend on different specialists", b:1, why:"The specialists do different jobs and need each other, which is organic solidarity."},
+      {t:"A hospital where surgeons, cleaners, cooks and IT staff all depend on each other’s work", b:1, why:"Everyone at the hospital has a specialized role and depends on the others, so this is organic solidarity."},
+      {t:"A herding community where every household keeps the same animals and follows the same customs", b:0, why:"The households do similar work and share customs, so this is mechanical solidarity."}
     ]},
     {id:"e2u2-l3-x11", after:4, type:"mcq", q:"Sione assembles one small part of a car on a fast-moving line. He doesn’t choose how to work, and he can’t afford the cars he helps to make. Which idea fits best?", options:[
-      {t:"Marx’s alienation", ok:true, why:"Right. He is cut off from the work process (no control) and from the product (he makes cars he can’t own). Those are two of Marx’s four parts of alienation."},
-      {t:"Durkheim’s mechanical solidarity", why:"Mechanical solidarity is unity through likeness in small traditional societies. Sione’s problem is lack of control and ownership."},
-      {t:"A horticultural society", why:"Horticulture is gardening with hand tools. A car assembly line belongs to an industrial society."},
+      {t:"Marx’s alienation", ok:true, why:"Sione is cut off from the work process, because he has no control over it, and from the product, because he makes cars he can’t own. Those are two of Marx’s four parts of alienation."},
+      {t:"Durkheim’s mechanical solidarity", why:"In mechanical solidarity, people in small traditional societies are united because they’re alike. Sione’s problem is that he lacks control and ownership."},
+      {t:"A horticultural society", why:"Horticulture means growing crops with hand tools. A car assembly line belongs to an industrial society."},
       {t:"A surplus", why:"A surplus is extra food or goods. It doesn’t describe how Sione experiences his work."}
     ]}
    ],
@@ -850,30 +850,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l9-x1", after:0, type:"sort", q:"Would this still exist if every person disappeared? Sort each item.", buckets:["Exists without people’s agreement","Exists because people agree (socially constructed)"], items:[
-      {t:"A river that crosses two countries", b:0, why:"The river is a physical thing. It would keep flowing with no people at all."},
-      {t:"The border that follows the middle of the river", b:1, why:"The border exists because governments agreed on it and people respect it: socially constructed."},
-      {t:"The price of a train ticket", b:1, why:"Prices are set and accepted by people. Without people there would be no prices."},
-      {t:"The time it takes the Earth to turn once", b:0, why:"A physical fact. (Dividing it into 24 hours is a human agreement.)"},
+      {t:"A river that crosses two countries", b:0, why:"The river is a physical thing. It would keep flowing even with no people at all."},
+      {t:"The border that follows the middle of the river", b:1, why:"The border exists because governments agreed on it and people respect it, so it’s socially constructed."},
+      {t:"The price of a train ticket", b:1, why:"People set prices and accept them. Without people, there would be no prices."},
+      {t:"The time it takes the Earth to turn once", b:0, why:"The Earth turns whether or not anyone is there to agree on it. (Dividing that time into 24 hours is a human agreement.)"},
       {t:"A university degree", b:1, why:"A degree has value because universities, employers and governments agree on what it means."},
-      {t:"Rain falling on a city", b:0, why:"Weather is physical; it doesn’t depend on anyone’s agreement."}
+      {t:"Rain falling on a city", b:0, why:"Rain is physical, and it falls whether people agree on it or not."}
     ]},
     {id:"e2u2-l9-x2", after:1, type:"mcq", q:"Mei says: “Marriage is socially constructed, so it has no effect on people’s lives.” What is the best reply?", options:[
-      {t:"Constructed things can have real effects, such as laws on inheritance and taxes.", ok:true, why:"Right. Marriage also shapes family rights. Social construction explains where an institution came from. It doesn’t make its effects any less real."},
+      {t:"Constructed things can have real effects, such as laws on inheritance and taxes.", ok:true, why:"Marriage also shapes family rights. Social construction explains where an institution came from, but the effects are still real."},
       {t:"She is right: only physical things affect people.", why:"Institutions such as marriage, money and borders shape where people live, what they own and what rights they have."},
       {t:"Marriage isn’t constructed, because every society has it.", why:"Something can be found everywhere and still be made by people. Its forms and rules differ widely between societies."},
       {t:"Constructed things stop mattering as soon as you change your own mind about them.", why:"Institutions are backed by laws and other people’s expectations. One person changing their mind doesn’t change them."}
     ]},
     {id:"e2u2-l3-x6", after:2, type:"mcq", q:"A false rumor spreads that a town’s water supply is unsafe. Stores quickly run out of bottled water, and some families who can’t buy any start using an unsafe well. Which idea best explains how the rumor created a real problem?", options:[
-      {t:"The Thomas theorem", ok:true, why:"Situations people define as real are real in their consequences. People acted on their definition of the situation. Their actions produced real shortages and real risks, even though the original claim was false."},
+      {t:"The Thomas theorem", ok:true, why:"According to this theorem, situations that people define as real are real in their consequences. The original claim was false, but people acted on it, and their actions produced real shortages and real risks."},
       {t:"Organic solidarity", why:"Organic solidarity describes how specialized people who need each other hold modern society together. It doesn’t explain how a false belief causes real results."},
       {t:"Alienation", why:"Alienation is Marx’s idea about workers being cut off from their work. It doesn’t explain how a false belief causes real results."},
-      {t:"Cultural lag", why:"Cultural lag is norms trailing behind technology. Here the problem comes from people acting on a false belief."}
+      {t:"Cultural lag", why:"Cultural lag means that norms trail behind technology. In this town, the problem comes from people acting on a false belief."}
     ]},
     {id:"e2u2-l9-x3", after:3, type:"order", q:"Put the steps of a self-fulfilling prophecy in order, using a rumor about a healthy store.", items:[
-      {t:"A false rumor says a healthy local store is about to close.", why:"It starts with a false definition of the situation."},
-      {t:"Regular customers believe it and start shopping elsewhere.", why:"People act on the belief."},
-      {t:"The store’s sales fall sharply.", why:"Their actions change the real situation."},
-      {t:"The store closes, and people say the rumor was right.", why:"The false belief has come true, and the result seems to prove it."}
+      {t:"A false rumor says a healthy local store is about to close.", why:"A self-fulfilling prophecy starts with a false definition of the situation. Here that’s the rumor."},
+      {t:"Regular customers believe it and start shopping elsewhere.", why:"Next, people believe the rumor and act on it."},
+      {t:"The store’s sales fall sharply.", why:"The customers’ actions change the real situation, and the store starts to do badly."},
+      {t:"The store closes, and people say the rumor was right.", why:"The false belief has now come true, and the result seems to prove it."}
     ]},
     {id:"e2u2-l3-x8", after:3, type:"explain", q:"A rumor spreads on social media that gas will run out next week. Thousands of drivers rush to fill their tanks, and stations run dry. Explain what happened using the Thomas theorem and Merton’s self-fulfilling prophecy.", size:"3–4 sentences", model:"The Thomas theorem says that situations defined as real are real in their consequences. At first there was no shortage, but because people defined the situation as one, they acted on that belief: they rushed to fill up and bought extra. Their actions created the shortage they feared. This is Robert K. Merton’s self-fulfilling prophecy: a false belief that makes itself come true, like a rumor that empties a sound bank. It shows that what people believe about a situation, not only the facts, shapes what happens.", points:["States the Thomas theorem", "Explains that people acted on their definition of the situation", "Names the self-fulfilling prophecy as a false belief that makes itself true", "Concludes that shared beliefs shape real outcomes"]}
    ],
@@ -960,38 +960,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l3-x4", after:0, type:"sort", q:"Ascribed or achieved status? Sort each one.", buckets:["Ascribed","Achieved"], items:[
-      {t:"Being the eldest child in your family", b:0, why:"You don’t choose your birth order: ascribed."},
-      {t:"Being a qualified electrician", b:1, why:"Earned through training and exams: achieved."},
-      {t:"Being 70 years old", b:0, why:"Age is not chosen: ascribed."},
-      {t:"Being a city council member", b:1, why:"Won through an election campaign: achieved."},
-      {t:"Being someone’s grandchild", b:0, why:"Family relationships you are born into are ascribed."},
-      {t:"Being a former professional athlete", b:1, why:"It followed from a career the person pursued: achieved."}
+      {t:"Being the eldest child in your family", b:0, why:"You don’t choose your birth order, so it’s an ascribed status."},
+      {t:"Being a qualified electrician", b:1, why:"You become an electrician through training and exams, so it’s an achieved status."},
+      {t:"Being 70 years old", b:0, why:"Nobody chooses their age, so it’s an ascribed status."},
+      {t:"Being a city council member", b:1, why:"A council member has to win an election campaign, so it’s an achieved status."},
+      {t:"Being someone’s grandchild", b:0, why:"You’re born into family relationships like this one, so they’re ascribed."},
+      {t:"Being a former professional athlete", b:1, why:"The person pursued a career in sports to get this status, so it’s achieved."}
     ]},
     {id:"e2u2-l10-x1", after:1, type:"mcq", q:"Dmitri is a doctor, a father and a skilled guitarist. Since he started using a wheelchair, new colleagues often speak to his assistant instead of to him. Which idea fits best?", options:[
-      {t:"His disability is being treated as a master status.", ok:true, why:"Right. One status is overshadowing all his others, so people stop seeing him as a doctor and a colleague."},
-      {t:"Being a doctor is an ascribed status.", why:"Being a doctor is achieved through training. And the point here is how other people see him."},
-      {t:"Using a wheelchair is an achieved status.", why:"The point here isn’t how he got the status but that it overshadows his others in other people’s eyes."},
-      {t:"He holds too few statuses.", why:"He holds many: doctor, father, guitarist. The problem is that others notice only one."}
+      {t:"His disability is being treated as a master status.", ok:true, why:"One of Dmitri’s statuses is overshadowing all the others, so people stop seeing him as a doctor and a colleague."},
+      {t:"Being a doctor is an ascribed status.", why:"Dmitri became a doctor through training, so that status is achieved. The question is really about how other people see him."},
+      {t:"Using a wheelchair is an achieved status.", why:"It doesn’t matter here how Dmitri got this status. What matters is that it overshadows his other statuses in other people’s eyes."},
+      {t:"He holds too few statuses.", why:"Dmitri holds many statuses: doctor, father, guitarist. The problem is that others notice only one."}
     ]},
     {id:"e2u2-l3-x5", after:2, type:"sort", q:"Role conflict or role strain? Ask whether the tension is between two different statuses or inside one.", buckets:["Role conflict (between statuses)","Role strain (within one status)"], items:[
-      {t:"Kenji’s manager wants him to work late on the night of his daughter’s school concert.", b:0, why:"Employee and parent are different statuses making incompatible demands: role conflict."},
-      {t:"As a teacher, Ana must be both friendly with students and a strict, fair grader.", b:1, why:"Both demands come from the single status of teacher: role strain."},
-      {t:"Sione is a police officer called to an incident involving his own cousin.", b:0, why:"Officer and family member are different statuses that pull in opposite directions. This is role conflict."},
-      {t:"A new manager must keep her team happy while cutting their budget.", b:1, why:"Both expectations come from the one status of manager: role strain."},
-      {t:"Rodrigo, who studies at a language school and works part-time at the town’s seafood plant, has an exam on the same day as a compulsory staff training.", b:0, why:"Student and employee are two statuses with clashing demands: role conflict."},
-      {t:"A doctor must spend time listening to each patient and also see thirty patients a day.", b:1, why:"The tension is inside the single status of doctor: role strain."}
+      {t:"Kenji’s manager wants him to work late on the night of his daughter’s school concert.", b:0, why:"Kenji is an employee and a parent, and these two statuses make demands that he can’t meet at the same time. That’s role conflict."},
+      {t:"As a teacher, Ana must be both friendly with students and a strict, fair grader.", b:1, why:"Both demands come from Ana’s single status as a teacher, so this is role strain."},
+      {t:"Sione is a police officer called to an incident involving his own cousin.", b:0, why:"Sione is a police officer and a family member, and these two statuses pull him in opposite directions. This is role conflict."},
+      {t:"A new manager must keep her team happy while cutting their budget.", b:1, why:"Both expectations come from her one status as a manager, so this is role strain."},
+      {t:"Rodrigo, who studies at a language school and works part-time at the town’s seafood plant, has an exam on the same day as a compulsory staff training.", b:0, why:"Rodrigo is a student and an employee, and the demands of these two statuses clash. That’s role conflict."},
+      {t:"A doctor must spend time listening to each patient and also see thirty patients a day.", b:1, why:"The tension is inside the doctor’s single status, so this is role strain."}
     ]},
     {id:"e2u2-l3-x7", after:3, type:"spot", q:"Read this description of a restaurant shift. Tap each moment that is **back-stage** behavior in Goffman’s sense.", ask:"is back stage", parts:[
-      {t:"Lucía greets the diners at table 6 with a warm smile and recommends the special.", flag:false, why:"Front stage: she is performing her role for an audience, the customers."},
+      {t:"Lucía greets the diners at table 6 with a warm smile and recommends the special.", flag:false, why:"Lucía is front stage here. She’s performing her role for an audience, the customers."},
       " ",
-      {t:"In the kitchen, she slumps against the counter and complains to the cook about her aching feet.", flag:true, why:"Back stage: out of the customers’ sight, she drops the performance and relaxes with a teammate."},
+      {t:"In the kitchen, she slumps against the counter and complains to the cook about her aching feet.", flag:true, why:"Lucía is back stage here. The customers can’t see her, so she drops the performance and relaxes with a teammate."},
       " ",
-      {t:"She straightens her apron and checks her hair in a mirror before going back out.", flag:true, why:"Back stage: preparing the performance (adjusting costume and appearance) happens out of the audience’s view."},
+      {t:"She straightens her apron and checks her hair in a mirror before going back out.", flag:true, why:"Lucía is preparing her performance here by adjusting her costume and appearance. She does it out of the audience’s view, so it’s back stage."},
       " ",
-      {t:"At the table, she apologizes politely when a dish is late.", flag:false, why:"Front stage: impression management in front of the audience."},
+      {t:"At the table, she apologizes politely when a dish is late.", flag:false, why:"Lucía is managing the impression she makes on her audience, so she’s front stage."},
       " ",
-      {t:"After closing, the staff joke about the evening’s most difficult customer.", flag:true, why:"Back stage: with the audience gone, the team can say things they would never say front stage."}
-    ], why:"Front stage is where the performance happens for an audience; back stage is where performers prepare, relax and drop the role."},
+      {t:"After closing, the staff joke about the evening’s most difficult customer.", flag:true, why:"The audience has gone, so the team can say things they would never say front stage. They’re back stage now."}
+    ], why:"Performers are front stage when they perform for an audience. Back stage, they prepare, relax and drop the role."},
     {id:"e2u2-l10-x2", after:3, type:"explain", q:"Before a job interview, Fatima buys a new jacket, practices her answers with a friend and arrives ten minutes early. Use Goffman’s ideas to explain what she is doing.", size:"3–4 sentences", model:"Fatima is doing impression management, Goffman’s term for controlling how others see us. The interview is a front stage, and the interviewers are her audience. The new jacket is a costume or prop, and arriving early is part of her performance as a reliable candidate. Practicing with a friend happens back stage, where she prepares without the audience watching.", points:["Names impression management", "Identifies the interview as a front stage with an audience", "Names a prop or costume", "Identifies the practice with a friend as back stage"]}
    ],
    apply:{intro:"Use the lesson’s ideas on your own life. This is reflection about yourself; leave other people unnamed.", tasks:[
@@ -1080,40 +1080,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l4-x6", after:1, type:"mcq", q:"Why can’t the case of “Genie”, found in 1970 after years of isolation, on its own prove how much language depends on early social interaction?", options:[
-      {t:"Abuse and malnutrition may also explain her difficulties.", ok:true, why:"Right. She also suffered abuse and malnutrition, and no one knows whether she had other conditions from birth, so isolation can’t be separated from other causes. With many possible causes and only one case, researchers can’t isolate the effect of missing early interaction. That’s why randomized studies such as the Bucharest project are stronger evidence."},
-      {t:"Because language has nothing to do with social interaction.", why:"Language is learned through interaction. The issue is that one tragic case can’t separate that effect from abuse, malnutrition and other factors."},
-      {t:"Because she eventually learned to speak perfectly, so isolation had no effect.", why:"She learned many words but never fully mastered grammar. The problem with the evidence is confounding, not a complete recovery."},
-      {t:"Because case studies are never allowed in sociology.", why:"Case studies are a recognized method. They can suggest ideas but can’t, alone, establish general causes."}
+      {t:"Abuse and malnutrition may also explain her difficulties.", ok:true, why:"Genie also suffered abuse and malnutrition, and no one knows whether she had other conditions from birth. With so many possible causes and only one case, researchers can’t isolate the effect of missing early interaction. Randomized studies such as the Bucharest project give stronger evidence for this reason."},
+      {t:"Because language has nothing to do with social interaction.", why:"People do learn language through interaction. The trouble is that one tragic case can’t separate that effect from abuse, malnutrition and other factors."},
+      {t:"Because she eventually learned to speak perfectly, so isolation had no effect.", why:"Genie learned many words but never fully mastered grammar. The evidence is weak because of confounding, not because she recovered completely."},
+      {t:"Because case studies are never allowed in sociology.", why:"Case studies are a recognized method. They can suggest ideas, but they can’t establish general causes on their own."}
     ]},
     {id:"e2u2-l4-x3", after:1, type:"spot", q:"Imagine this magazine article about twins. Tap each claim that the evidence can’t support.", ask:"goes beyond the evidence", parts:[
-      {t:"Two identical twins, separated as babies and reunited at 35, both turned out to love the same brand of toothpaste.", flag:false, why:"This is just a reported fact about one pair. Interesting, but not yet a claim about anything else."},
+      {t:"Two identical twins, separated as babies and reunited at 35, both turned out to love the same brand of toothpaste.", flag:false, why:"The article only reports a fact about one pair of twins here. It’s interesting, but it isn’t yet a claim about anything else."},
       " ",
-      {t:"This proves that personality is 100% genetic.", flag:true, why:"One coincidence in one pair proves nothing about everyone. Even large twin studies estimate genetic *contributions* to variation in a population, never 100%. Environments clearly matter."},
+      {t:"This proves that personality is 100% genetic.", flag:true, why:"One coincidence in one pair proves nothing about everyone. Even large twin studies estimate genetic *contributions* to variation in a population, and never 100%. Environments clearly matter."},
       " ",
-      {t:"Large studies compare twins raised apart with twins raised together. They suggest that genes add a lot to many personality traits.", flag:false, why:"A fair summary of studies such as the Minnesota Study of Twins Reared Apart, which used comparison groups."},
+      {t:"Large studies compare twins raised apart with twins raised together. They suggest that genes add a lot to many personality traits.", flag:false, why:"This is a fair summary of studies such as the Minnesota Study of Twins Reared Apart, which used comparison groups."},
       " ",
-      {t:"So the way parents raise their children makes no difference at all.", flag:true, why:"Genetic contribution to some traits doesn’t mean environment has no effect. Evidence such as the Bucharest Early Intervention Project shows care environments matter a great deal."},
+      {t:"So the way parents raise their children makes no difference at all.", flag:true, why:"Genes can contribute to some traits while the environment still has an effect. Evidence such as the Bucharest Early Intervention Project shows that care environments matter a great deal."},
       " ",
-      {t:"Separated twins are rare, so these studies have small samples.", flag:false, why:"A correct and important caveat."}
-    ], why:"Watch for single cases turned into sweeping rules. Also watch for “some genetic contribution” being stretched into “nothing else matters”."},
+      {t:"Separated twins are rare, so these studies have small samples.", flag:false, why:"The article is right to warn readers about small samples, and it’s an important warning."}
+    ], why:"Watch out when somebody turns a single case into a sweeping rule. Also watch for “some genetic contribution” being stretched into “nothing else matters”."},
     {id:"e2u2-l4-x4", after:2, type:"mcq", q:"A manager praises a colleague’s confident presentation. Fatima imagines that the manager sees her own quiet style as weak. She starts to feel she isn’t good at her job. Which concept describes this?", options:[
-      {t:"Cooley’s looking-glass self", ok:true, why:"She imagines how she appears, imagines the manager’s judgment and feels self-doubt. Note that the “mirror” is her imagination, which may not match the manager’s real view."},
-      {t:"Nature versus nurture", why:"That debate is about genes and environment. Fatima is reacting to how she imagines her manager sees her."},
-      {t:"Role conflict", why:"Role conflict is a clash between two statuses. Here Fatima has one status, employee, and the point is how she imagines she is seen."},
-      {t:"Cultural relativism", why:"Cultural relativism is understanding another culture by its own standards. It has nothing to do with how she sees herself."}
+      {t:"Cooley’s looking-glass self", ok:true, why:"Fatima imagines how she appears, imagines the manager’s judgment and feels self-doubt. The “mirror” is her imagination, so it may not match the manager’s real view."},
+      {t:"Nature versus nurture", why:"The nature versus nurture debate is about genes and environment. Fatima is reacting to how she imagines her manager sees her."},
+      {t:"Role conflict", why:"Role conflict is a clash between two statuses. Fatima has only one status here, employee, and she’s worried about how she thinks she is seen."},
+      {t:"Cultural relativism", why:"Cultural relativism means understanding another culture by its own standards. It has nothing to do with how Fatima sees herself."}
     ]},
     {id:"e2u2-l4-x8", after:2, type:"explain", q:"A teacher sighs while marking Kwabena’s math homework. Over the term, Kwabena starts saying he is ‘just bad at math’. Use Cooley’s looking-glass self to explain how this could happen, even if the teacher meant nothing by the sigh.", size:"3–5 sentences", model:"Cooley’s looking-glass self has three steps. First, Kwabena imagines how he appears to the teacher: as someone who gets math wrong. Second, he imagines her judgment: ‘she thinks I’m bad at math’. Third, he feels something as a result, such as doubt or shame, and that feeling shapes how he sees himself. The ‘mirror’ is his imagination of the teacher’s view, which may be wrong: she may simply have been tired. So the self grows from how we think others see us, not only from how they really do.", points:["Describes imagining how one appears to others", "Describes imagining their judgment", "Describes the feeling that results and its effect on self-image", "Notes that the imagined view may be wrong"]},
     {id:"e2u2-l4-x1", after:3, type:"order", q:"Put Mead’s stages of self-development in order.", items:[
-      {t:"Preparatory stage: the child imitates the people around them without understanding", why:"Mead’s first stage is pure imitation, such as copying a parent sweeping the floor."},
-      {t:"Play stage: the child pretends to be one particular other person", why:"Next the child takes the role of one other at a time, such as playing “doctor” or “parent”."},
+      {t:"Preparatory stage: the child imitates the people around them without understanding", why:"In Mead’s first stage, children only imitate, for example by copying a parent who is sweeping the floor."},
+      {t:"Play stage: the child pretends to be one particular other person", why:"Next, the child takes the role of one other person at a time, such as playing “doctor” or “parent”."},
       {t:"Game stage: the child understands several roles at once and the rules that connect them", why:"In organized games, a player must anticipate what every other role will do."},
-      {t:"Generalized other: the person takes the viewpoint of society’s shared expectations", why:"Finally the person can judge their own actions from the standpoint of society as a whole."}
+      {t:"Generalized other: the person takes the viewpoint of society’s shared expectations", why:"Finally, the person can judge their own actions from the standpoint of society as a whole."}
     ]},
     {id:"e2u2-l4-x7", after:4, type:"mcq", q:"What was Carol Gilligan’s main criticism of Lawrence Kohlberg’s theory of moral growth?", options:[
-      {t:"He studied only males and ranked justice above care.", ok:true, why:"His research was based only on boys and men. It treated a justice perspective as the highest form of morality and overlooked a care perspective. That is Gilligan’s argument in *In a Different Voice* (1982). Later studies found only small average gender differences. But her critique changed how researchers think about moral reasoning."},
-      {t:"He proved that girls are morally superior to boys.", why:"Kohlberg made no such claim. Gilligan argued for two different perspectives, not for one being better."},
-      {t:"He ignored the role of the generalized other in moral growth.", why:"The generalized other is Mead’s concept. Gilligan’s critique concerned gender bias in Kohlberg’s samples and his ranking of perspectives."},
-      {t:"He studied monkeys rather than humans.", why:"That describes Harry Harlow’s research on rhesus monkeys, not Kohlberg’s interviews with boys and young men."}
+      {t:"He studied only males and ranked justice above care.", ok:true, why:"Gilligan argued this in *In a Different Voice* (1982). Kohlberg’s research was based only on boys and men, and it treated a justice perspective as the highest form of morality and overlooked a care perspective. Later studies found only small average gender differences, but her critique changed how researchers think about moral reasoning."},
+      {t:"He proved that girls are morally superior to boys.", why:"Kohlberg made no such claim. Gilligan argued that there are two different perspectives, and she didn’t say that one is better."},
+      {t:"He ignored the role of the generalized other in moral growth.", why:"The generalized other is Mead’s concept. Gilligan criticized the gender bias in Kohlberg’s samples and the way he ranked the perspectives."},
+      {t:"He studied monkeys rather than humans.", why:"Harry Harlow did research on rhesus monkeys. Kohlberg interviewed boys and young men."}
     ]}
    ],
    apply:{intro:"Reflect on how you became who you are. This is private reflection about your own life. The task runs over a week, so you can come back to finish it later.", tasks:[
@@ -1209,36 +1209,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l4-x2", after:1, type:"match", q:"Match each experience to the agent of socialization at work.", pairs:[
-      ["Mei’s grandmother teaches her the family’s dialect and how to address elders.","Family","Language and respect for elders taught at home: the family, the first agent of socialization."],
-      ["At 14, Tomás starts using the slang and clothes of his friends at the skate park.","Peers","Peers of similar age and status teach group norms and style."],
-      ["Students learn to wait their turn, follow a schedule and accept being ranked by grades.","School","These are lessons of the hidden curriculum, taught by school alongside the official subjects."],
-      ["On his first week as a bank teller, Oluwaseun learns how colleagues really expect him to dress and talk.","Workplace","Organizational norms learned on the job: the workplace as an agent."],
-      ["A video platform’s suggestions shape which body types and lifestyles Hana sees as normal.","Media","Mass and social media present images and norms that shape what people see as normal."]
+      ["Mei’s grandmother teaches her the family’s dialect and how to address elders.","Family","Mei learns her language and respect for elders at home. The family is the first agent of socialization."],
+      ["At 14, Tomás starts using the slang and clothes of his friends at the skate park.","Peers","Tomás’s friends are peers of similar age and status, and they teach him the group’s norms and style."],
+      ["Students learn to wait their turn, follow a schedule and accept being ranked by grades.","School","The school teaches these lessons alongside the official subjects. They’re called the hidden curriculum."],
+      ["On his first week as a bank teller, Oluwaseun learns how colleagues really expect him to dress and talk.","Workplace","Oluwaseun learns the organization’s norms on the job, so the workplace is the agent here."],
+      ["A video platform’s suggestions shape which body types and lifestyles Hana sees as normal.","Media","Mass and social media present images and norms that shape what people like Hana see as normal."]
     ]},
     {id:"e2u2-l11-x1", after:1, type:"mcq", q:"In Sione’s school, students who finish early are told to sit quietly and wait, and the teacher praises the class for “not making a fuss”. No lesson plan mentions this. What is it an example of?", options:[
-      {t:"The hidden curriculum", ok:true, why:"Right. Patience, quiet and obedience are taught without appearing in any official plan: the hidden curriculum."},
-      {t:"Mass media", why:"No screen or media is involved. The teacher is teaching a norm in class."},
-      {t:"The family", why:"This happens at school, not at home."},
-      {t:"A peer group", why:"The teacher, not friends, is teaching the norm here."}
+      {t:"The hidden curriculum", ok:true, why:"The students learn patience, quiet and obedience, but no official plan mentions it. This is the hidden curriculum."},
+      {t:"Mass media", why:"There’s no screen or other media in this example. The teacher is teaching a norm in class."},
+      {t:"The family", why:"The students learn this at school, not at home."},
+      {t:"A peer group", why:"The students learn this norm from the teacher, not from friends."}
     ]},
-    {id:"e2u2-l11-x2", after:2, type:"number", q:"Suppose a survey asks **250** new employees which agent taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues: the workplace as an agent of socialization.", wrongs:[
-      {v:0.38, tol:0.005, why:"That’s the proportion. Multiply by 100 to turn it into a percentage."},
+    {id:"e2u2-l11-x2", after:2, type:"number", q:"Suppose a survey asks **250** new employees which agent taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues, which shows the workplace acting as an agent of socialization.", wrongs:[
+      {v:0.38, tol:0.005, why:"0.38 is the proportion. Multiply it by 100 to turn it into a percentage."},
       {v:263, tol:1, why:"You divided 250 by 95, then multiplied by 100. Put the part (95) on top and the whole (250) on the bottom."},
-      {v:62, tol:0.5, why:"That’s the share who did **not** say colleagues (155 of 250)."},
+      {v:62, tol:0.5, why:"62% is the share who did **not** say colleagues (155 of 250)."},
       {v:95, tol:0, why:"95 is the number of people, not a percentage. Divide by 250, then multiply by 100."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e2u2-l4-x5", after:3, type:"sort", q:"Anticipatory socialization or resocialization?", buckets:["Anticipatory socialization (preparing for a future role)","Resocialization (replacing old norms with new ones)"], items:[
-      {t:"A medical student shadows doctors on hospital rounds", b:0, why:"Rehearsing a role you will hold later is anticipatory socialization."},
-      {t:"A new army recruit is given a uniform, a haircut and a strict daily schedule", b:1, why:"Old habits are taken away and replaced inside a total institution. This is resocialization."},
-      {t:"Ana, aged 62, joins a pre-retirement planning course", b:0, why:"Getting ready for the retiree role before you have it is anticipatory socialization."},
-      {t:"Kenji, after leaving prison, learns how to use online job applications and daily routines outside", b:1, why:"Unlearning institutional routines and learning new ones is resocialization."},
-      {t:"A teenager practices interview answers before applying for a first job", b:0, why:"Rehearsing for a future role: anticipatory socialization."},
-      {t:"Lucía, after a spinal injury, relearns how to travel, work and socialize using a wheelchair", b:1, why:"Adapting old routines and norms after a major change is resocialization."}
+      {t:"A medical student shadows doctors on hospital rounds", b:0, why:"The student is rehearsing a role that comes later, so it’s anticipatory socialization."},
+      {t:"A new army recruit is given a uniform, a haircut and a strict daily schedule", b:1, why:"The army is a total institution. It takes away the recruit’s old habits and replaces them, which is resocialization."},
+      {t:"Ana, aged 62, joins a pre-retirement planning course", b:0, why:"Ana is getting ready for the role of retiree before she has it, so it’s anticipatory socialization."},
+      {t:"Kenji, after leaving prison, learns how to use online job applications and daily routines outside", b:1, why:"Kenji has to unlearn the routines of prison and learn new ones, so this is resocialization."},
+      {t:"A teenager practices interview answers before applying for a first job", b:0, why:"The teenager is rehearsing for a future role, so it’s anticipatory socialization."},
+      {t:"Lucía, after a spinal injury, relearns how to travel, work and socialize using a wheelchair", b:1, why:"Lucía is adapting her old routines and norms after a major change, which is resocialization."}
     ]},
     {id:"e2u2-l11-x3", after:3, type:"mcq", q:"Which feature makes a place a **total institution** in Goffman’s sense?", options:[
-      {t:"People live cut off from society, under one authority that runs daily life.", ok:true, why:"Right. Living apart, with one authority running the whole day, is what defines a total institution."},
-      {t:"People there must wear the same uniforms, as staff do in many hotels and airlines.", why:"Many schools and workplaces have uniforms but aren’t total institutions. What makes them total is control over all of daily life."},
-      {t:"People are paid to be there.", why:"Pay has nothing to do with it. Prisoners aren’t paid, and many employees aren’t in total institutions."},
+      {t:"People live cut off from society, under one authority that runs daily life.", ok:true, why:"In a total institution, people live apart from society, and one authority runs their whole day."},
+      {t:"People there must wear the same uniforms, as staff do in many hotels and airlines.", why:"Many schools and workplaces have uniforms but aren’t total institutions. A total institution controls all of daily life."},
+      {t:"People are paid to be there.", why:"Pay doesn’t matter here. Prisoners live in a total institution without being paid, and many employees are paid but don’t live in one."},
       {t:"People there share the same religion.", why:"Some total institutions are religious, but many, such as prisons, are not."}
     ]}
    ],
@@ -1337,38 +1337,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l5-x10", after:0, type:"sort", q:"Group, aggregate or social category?", buckets:["Group","Aggregate","Social category"], items:[
-      {t:"A book club that meets every month", b:0, why:"Members interact regularly and feel they belong: a group."},
-      {t:"Shoppers waiting at the same checkout", b:1, why:"Same place, same time, but no real interaction: an aggregate."},
-      {t:"All left-handed people in a country", b:2, why:"They share a trait but have no ties: a social category."},
-      {t:"A family who eat dinner together every night", b:0, why:"Regular interaction and a shared identity: a group."},
-      {t:"Passengers on one elevator ride", b:1, why:"Together briefly in one place, without interacting: an aggregate."},
-      {t:"Everyone who turned 18 this year", b:2, why:"A shared trait (age), no interaction: a social category."}
+      {t:"A book club that meets every month", b:0, why:"The members meet regularly and feel that they belong, so the book club is a group."},
+      {t:"Shoppers waiting at the same checkout", b:1, why:"The shoppers are in the same place at the same time, but they don’t really interact. That makes them an aggregate."},
+      {t:"All left-handed people in a country", b:2, why:"Left-handed people share a trait but have no ties to each other, so they’re a social category."},
+      {t:"A family who eat dinner together every night", b:0, why:"The family members interact regularly and share an identity, so they’re a group."},
+      {t:"Passengers on one elevator ride", b:1, why:"The passengers are together in one place for a short time and don’t interact, so they’re an aggregate."},
+      {t:"Everyone who turned 18 this year", b:2, why:"These people share a trait, their age, but they don’t interact. They’re a social category."}
     ]},
     {id:"e2u2-l5-x1", after:1, type:"sort", q:"Primary or secondary group? Think about whether the bond is emotional and personal or focused on a task.", buckets:["Primary group","Secondary group"], items:[
-      {t:"Sione’s extended family, who gather every Sunday", b:0, why:"Long-term, emotional and personal: a primary group, serving expressive needs."},
-      {t:"The 200 students in a first-year lecture course", b:1, why:"Large, impersonal and organized around a task (passing the course): a secondary group."},
-      {t:"Three friends who have supported each other since elementary school", b:0, why:"Small, long-lasting and emotionally close: a primary group."},
-      {t:"A neighborhood committee formed to get a road repaired", b:1, why:"Formed for a specific goal, with members relating through that task: a secondary group."},
-      {t:"A company’s payroll department", b:1, why:"A work unit organized to complete tasks: a secondary group (though close friendships can form inside it)."},
-      {t:"A couple who have lived together for twenty years", b:0, why:"An intimate, enduring relationship: a primary group (and a dyad)."}
+      {t:"Sione’s extended family, who gather every Sunday", b:0, why:"The bonds in Sione’s family are long-term, emotional and personal. It’s a primary group, and it serves expressive needs."},
+      {t:"The 200 students in a first-year lecture course", b:1, why:"The course is large and impersonal, and it’s organized around a task (passing the course). That makes the students a secondary group."},
+      {t:"Three friends who have supported each other since elementary school", b:0, why:"The group is small, long-lasting and emotionally close, so it’s a primary group."},
+      {t:"A neighborhood committee formed to get a road repaired", b:1, why:"The neighbors formed the committee for a specific goal, and they relate to each other through that task. It’s a secondary group."},
+      {t:"A company’s payroll department", b:1, why:"The department is a work unit organized to complete tasks, so it’s a secondary group (though close friendships can form inside it)."},
+      {t:"A couple who have lived together for twenty years", b:0, why:"The couple have an intimate relationship that lasts, so they’re a primary group (and a dyad)."}
     ]},
     {id:"e2u2-l5-x11", after:2, type:"mcq", q:"Tomás has just started running. He judges his times by comparing them with the members of a famous running club he has never joined. For Tomás, that club is…", options:[
-      {t:"a reference group", ok:true, why:"Right. A reference group is one you use as a standard to judge yourself, whether or not you belong to it."},
+      {t:"a reference group", ok:true, why:"You use a reference group as a standard to judge yourself, whether or not you belong to it."},
       {t:"an in-group", why:"An in-group is one you belong to and feel loyal to. Tomás isn’t a member."},
       {t:"a primary group", why:"A primary group is small, close and personal. Tomás doesn’t even know the members."},
-      {t:"an aggregate", why:"An aggregate is people in one place who don’t interact. The club is a group he compares himself with."}
+      {t:"an aggregate", why:"An aggregate is a number of people in one place who don’t interact. Tomás compares himself with the members of the club, wherever they are."}
     ]},
-    {id:"e2u2-l5-x3", after:3, type:"number", q:"A project team grows to **6** people. How many different one-to-one relationships (pairs) are possible?", answer:15, tol:0, unit:"pairs", why:"Use n × (n − 1) ÷ 2. Each of the 6 people can pair with 5 others: 6 × 5 = 30. But that counts every pair twice (Amara–Kenji and Kenji–Amara), so divide by 2: **15 pairs**. That’s why a team of six needs more coordination than three pairs of two.", wrongs:[
+    {id:"e2u2-l5-x3", after:3, type:"number", q:"A project team grows to **6** people. How many different one-to-one relationships (pairs) are possible?", answer:15, tol:0, unit:"pairs", why:"Use n × (n − 1) ÷ 2. Each of the 6 people can pair with 5 others: 6 × 5 = 30. But that counts every pair twice (Amara–Kenji and Kenji–Amara), so divide by 2: **15 pairs**. This is why a team of six needs more coordination than three pairs of two.", wrongs:[
       {v:30, tol:0, why:"You multiplied 6 × 5 but didn’t divide by 2. Each pair was counted twice, once from each person’s side."},
-      {v:6, tol:0, why:"That’s the number of people, not the number of pairs. Each person is part of several pairs."},
-      {v:36, tol:0, why:"6 × 6 pairs each person with themselves and counts every pair twice. Use n × (n − 1) ÷ 2."},
-      {v:5, tol:0, why:"That’s how many pairs one person belongs to. The whole team has many more."}
+      {v:6, tol:0, why:"6 is the number of people, not the number of pairs. Each person is part of several pairs."},
+      {v:36, tol:0, why:"With 6 × 6, you pair each person with themselves and count every pair twice. Use n × (n − 1) ÷ 2."},
+      {v:5, tol:0, why:"5 is how many pairs one person belongs to. The whole team has many more."}
     ], hint2:"Each person can pair with everyone except themselves, and each pair should only be counted once."},
     {id:"e2u2-l5-x7", after:4, type:"mcq", q:"A flood hits a town and volunteers must evacuate an elderly care home within 30 minutes. Which leadership style is most likely to work best for that task?", options:[
       {t:"Authoritarian: a clear leader gives quick, direct instructions", ok:true, why:"In an emergency with little time, quick top-down decisions usually work best. The same style might alienate people in a slower, everyday project."},
-      {t:"Laissez-faire: everyone decides for themselves what to do", why:"Without coordination, volunteers may duplicate work or miss residents. Hands-off leadership suits skilled groups with time, not emergencies."},
-      {t:"Democratic: hold a discussion and vote on the plan", why:"Involving everyone builds commitment but takes time the volunteers don’t have."},
-      {t:"No leader is needed in an emergency", why:"Emergencies are exactly when coordination matters most. Groups without leadership tend to stall or split."}
+      {t:"Laissez-faire: everyone decides for themselves what to do", why:"Without coordination, volunteers may do the same work twice or miss residents. Hands-off leadership suits skilled groups that have time, and an emergency doesn’t give you any."},
+      {t:"Democratic: hold a discussion and vote on the plan", why:"When everyone is involved, people feel more committed to the plan. But it takes time, and the volunteers don’t have any."},
+      {t:"No leader is needed in an emergency", why:"Coordination matters most in an emergency. Groups without leadership tend to stall or split."}
     ]}
    ],
    apply:{intro:"Look at the groups in your own life. Keep notes general and don’t name or describe people who could be identified.", tasks:[
@@ -1438,38 +1438,38 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u2-l5-x4", after:0, type:"number", q:"In the Asch study as OpenStax reports it, **37** of **50** participants gave a clearly wrong answer at least once to match the group. What percentage is that?", answer:74, tol:0.5, unit:"%", why:"37 ÷ 50 = 0.74, and 0.74 × 100 = **74%**, about three-quarters. Remember what this measures: people who conformed *at least once*. Most individual answers were still correct.", wrongs:[
-      {v:26, tol:0.5, why:"That’s the percentage who never conformed: 13 of 50. The question asks about the 37 who did at least once."},
+    {id:"e2u2-l5-x4", after:0, type:"number", q:"In the Asch study as OpenStax reports it, **37** of **50** participants gave a clearly wrong answer at least once to match the group. What percentage is that?", answer:74, tol:0.5, unit:"%", why:"37 ÷ 50 = 0.74, and 0.74 × 100 = **74%**, about three-quarters. Remember that this counts everyone who conformed *at least once*. Most individual answers were still correct.", wrongs:[
+      {v:26, tol:0.5, why:"26% is the share who never conformed: 13 of 50. The question asks about the 37 who did at least once."},
       {v:37, tol:0.5, why:"37 is the number of people, not a percentage. Divide by 50, then multiply by 100."},
       {v:135, tol:1, why:"You divided 50 by 37. Put the part (37) on top and the whole (50) on the bottom."},
-      {v:0.74, tol:0.005, why:"That’s the proportion. Multiply by 100 to turn it into a percentage."}
+      {v:0.74, tol:0.005, why:"0.74 is the proportion. Multiply it by 100 to turn it into a percentage."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e2u2-l5-x9", after:0, type:"explain", q:"In Asch’s line studies, conformity fell sharply when just one other person gave the right answer, or when answers were written privately. Explain what this suggests about why people conform, and apply it to a work meeting where everyone seems to agree with a weak plan.", size:"3–4 sentences", model:"Asch’s results suggest that much conformity comes from group pressure. It does not come from people believing the wrong answer. In his study, 37 of 50 participants gave an obviously wrong answer at least once to match the group. When one ally broke the agreement, or answers were private, the pressure dropped and so did conformity. In a meeting, a doubtful colleague may stay quiet because everyone else seems to agree. Two things could let real doubts come out: collecting written views privately first, or asking one person to argue the other side.", points:["Says conformity often comes from group pressure rather than real belief", "Explains why one ally or private answers reduce conformity", "Applies the idea to the meeting", "Suggests a change, such as private written views or a dissenting voice"]},
     {id:"e2u2-l12-x1", after:1, type:"sort", q:"Conformity or obedience? Ask whether the pressure comes from equals in a group or from a person in authority.", buckets:["Conformity (equals)","Obedience (authority)"], items:[
-      {t:"Ana starts wearing the same style of shoes as everyone in her class.", b:0, why:"No one ordered her; she is matching her peers: conformity."},
-      {t:"A soldier follows an officer’s command to march at dawn.", b:1, why:"Following an order from someone in authority: obedience."},
-      {t:"Kenji laughs at a joke he didn’t find funny because his friends all laughed.", b:0, why:"Going along with equals in a group: conformity."},
-      {t:"A nurse gives a dose because the doctor in charge tells her to.", b:1, why:"Acting on an instruction from a person in authority: obedience."}
+      {t:"Ana starts wearing the same style of shoes as everyone in her class.", b:0, why:"No one ordered Ana to do it. She’s matching her peers, which is conformity."},
+      {t:"A soldier follows an officer’s command to march at dawn.", b:1, why:"The officer has authority over the soldier and gives an order, so this is obedience."},
+      {t:"Kenji laughs at a joke he didn’t find funny because his friends all laughed.", b:0, why:"Kenji’s friends are his equals, and he goes along with them, so this is conformity."},
+      {t:"A nurse gives a dose because the doctor in charge tells her to.", b:1, why:"The doctor in charge has authority, and the nurse acts on that instruction. This is obedience."}
     ]},
     {id:"e2u2-l5-x8", after:1, type:"mcq", q:"Why are Milgram’s obedience studies a turning point in research ethics?", options:[
-      {t:"Participants were deceived, and many suffered real distress.", ok:true, why:"Right. This fueled debate that helped shape today’s rules on informed consent and ethics review. The studies remain famous both for their findings and for the ethical questions they raised, which is why later replications such as Burger’s added strict safeguards."},
-      {t:"The learners received real, dangerous electric shocks during the study.", why:"No shocks were given. The learner was an actor. The ethical problem was deception and the stress on the real participants."},
-      {t:"Milgram published his results without analyzing them.", why:"His results were analyzed and published. The controversy was about how he treated people in the study, not about missing analysis."},
-      {t:"The studies showed that nobody obeys authority.", why:"The opposite: in his best-known version about two-thirds of participants obeyed to the end. And that finding isn’t the ethics issue."}
+      {t:"Participants were deceived, and many suffered real distress.", ok:true, why:"The studies fueled a debate that helped shape today’s rules on informed consent and ethics review. They’re still famous for their findings and for the ethical questions they raised, so later replications such as Burger’s added strict safeguards."},
+      {t:"The learners received real, dangerous electric shocks during the study.", why:"Nobody got a shock, because the learner was an actor. The ethical problem was the deception and the stress on the real participants."},
+      {t:"Milgram published his results without analyzing them.", why:"Milgram did analyze his results before they were published. The controversy was about how he treated the people in the study."},
+      {t:"The studies showed that nobody obeys authority.", why:"The studies showed the opposite: in his best-known version, about two-thirds of participants obeyed to the end. And that finding isn’t the ethics issue."}
     ]},
     {id:"e2u2-l5-x6", after:2, type:"spot", q:"Read these notes from a planning meeting. Tap each sign of **groupthink**.", ask:"is a sign of groupthink", parts:[
-      {t:"The team leader opens by saying she is “certain this launch can’t fail”.", flag:true, why:"A feeling that the group can’t fail is a classic warning sign, especially when the leader says it first. It discourages doubt."},
+      {t:"The team leader opens by saying she is “certain this launch can’t fail”.", flag:true, why:"When a group feels that it can’t fail, that’s a classic warning sign, especially if the leader says it first. It discourages doubt."},
       " ",
-      {t:"Members review last year’s sales figures together.", flag:false, why:"Looking at evidence together is good practice, not a symptom."},
+      {t:"Members review last year’s sales figures together.", flag:false, why:"It’s good practice to look at evidence together, so this isn’t a symptom."},
       " ",
-      {t:"Ana has doubts about the budget but keeps quiet so she won’t seem negative.", flag:true, why:"Self-censorship of doubts is a core sign of groupthink."},
+      {t:"Ana has doubts about the budget but keeps quiet so she won’t seem negative.", flag:true, why:"Ana is censoring her own doubts, and that’s a core sign of groupthink."},
       " ",
-      {t:"When Kenji raises a risk, others say he’s “not a team player”.", flag:true, why:"Putting pressure on people who disagree is a warning sign of groupthink."},
+      {t:"When Kenji raises a risk, others say he’s “not a team player”.", flag:true, why:"The others are putting pressure on Kenji because he disagrees, which is a warning sign of groupthink."},
       " ",
-      {t:"The rival company is described as “too slow and stupid to react”.", flag:true, why:"Stereotyping outsiders as weak or foolish is one of Janis’s symptoms."},
+      {t:"The rival company is described as “too slow and stupid to react”.", flag:true, why:"The team is stereotyping outsiders as weak or foolish, which is one of Janis’s symptoms."},
       " ",
-      {t:"The team agrees to ask an outside adviser to check the plan.", flag:false, why:"Bringing in outside views is one of Janis’s recommended remedies."}
-    ], why:"Janis’s warning signs: a feeling the group can’t fail, keeping doubts quiet, pressure on people who disagree, simple views of outsiders, and false agreement."}
+      {t:"The team agrees to ask an outside adviser to check the plan.", flag:false, why:"Janis recommended bringing in outside views as one of the remedies."}
+    ], why:"Janis’s warning signs are a feeling that the group can’t fail, people keeping doubts quiet, pressure on people who disagree, simple views of outsiders, and false agreement."}
    ],
    apply:{intro:"Reflect on a time group pressure shaped a decision. Keep it general: no names.", tasks:[
      {t:"Recall a decision where you went along with a group.", how:["Think of a time you agreed with a group decision even though you had doubts.","Which pressures were at work: wanting to belong, a strong leader, everyone seeming to agree, time pressure?","Write what might have helped someone voice a doubt, such as an outside view, someone arguing the other side, or private voting."], write:"The situation (no names)… The pressures… What could have helped…"}
@@ -1560,40 +1560,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u2-l5-x2", after:0, type:"sort", q:"Classify each organization using Etzioni’s three types.", buckets:["Normative (voluntary)","Coercive","Utilitarian"], items:[
-      {t:"A community choir", b:0, why:"People join because they love singing together; the rewards are non-material: normative."},
-      {t:"A prison", b:1, why:"Prisoners are forced to be there: coercive."},
-      {t:"A factory where people work for wages", b:2, why:"People join for a material reward, their pay: utilitarian."},
-      {t:"An animal rescue charity run by volunteers", b:0, why:"Joined out of shared values with no pay: normative."},
-      {t:"A university that students attend to earn a degree", b:2, why:"Students join to gain a qualification that brings material benefits: utilitarian."},
-      {t:"A military unit in a country with compulsory national service", b:1, why:"People called up by law must serve: coercive. (Where service is voluntary and paid, the military is closer to utilitarian.)"}
+      {t:"A community choir", b:0, why:"People join because they love singing together, and their rewards are non-material. The choir is a normative organization."},
+      {t:"A prison", b:1, why:"Prisoners are forced to be there, so a prison is coercive."},
+      {t:"A factory where people work for wages", b:2, why:"People join for a material reward, their pay, so the factory is utilitarian."},
+      {t:"An animal rescue charity run by volunteers", b:0, why:"The volunteers join because they share the charity’s values, and they get no pay. That makes it normative."},
+      {t:"A university that students attend to earn a degree", b:2, why:"Students join to gain a qualification that brings material benefits, so the university is utilitarian."},
+      {t:"A military unit in a country with compulsory national service", b:1, why:"People called up by law must serve, so the unit is coercive. (Where service is voluntary and paid, the military is closer to utilitarian.)"}
     ]},
     {id:"e2u2-l13-x1", after:1, type:"mcq", q:"In a hospital, nurses report to a ward manager, who reports to a director. Each staff member has a specialized job, and every procedure follows a written protocol. Which idea do these features match?", options:[
-      {t:"Weber’s ideal-type bureaucracy", ok:true, why:"Right. A hierarchy of authority, a division of labor and written rules are features of Weber’s ideal-type bureaucracy."},
+      {t:"Weber’s ideal-type bureaucracy", ok:true, why:"The hospital has a hierarchy of authority, a division of labor and written rules. These are all features of Weber’s ideal-type bureaucracy."},
       {t:"A primary group", why:"A primary group is small, close and personal. A hospital is a large formal organization."},
-      {t:"Durkheim’s mechanical solidarity", why:"Mechanical solidarity is unity through likeness. Hospital staff do very different, specialized jobs."},
+      {t:"Durkheim’s mechanical solidarity", why:"In mechanical solidarity, people are united because they’re alike. Hospital staff do very different, specialized jobs."},
       {t:"A counterculture", why:"A counterculture rejects mainstream norms. A hospital follows formal rules and mainstream goals."}
     ]},
     {id:"e2u2-l3-x3", after:1, type:"match", q:"Match each thinker or pair of thinkers to their idea.", pairs:[
-      ["Émile Durkheim","Organic solidarity: modern societies hold together through interdependence","Durkheim contrasted mechanical solidarity (likeness) with organic solidarity (interdependence) in 1893."],
-      ["Karl Marx","Alienation: workers are cut off from their product, their work and each other","Alienation is Marx’s account of what capitalist work does to people."],
+      ["Émile Durkheim","Organic solidarity: modern societies hold together through interdependence","Durkheim wrote about this in 1893. He contrasted mechanical solidarity (likeness) with organic solidarity (interdependence)."],
+      ["Karl Marx","Alienation: workers are cut off from their product, their work and each other","Marx used the word alienation to describe what capitalist work does to people."],
       ["Max Weber","Rationalization: life organized by efficiency, rules and calculation","Weber described rationalization and warned of an “iron cage” of rules."],
-      ["W. I. Thomas and Dorothy Swaine Thomas","Situations defined as real are real in their consequences","This is the Thomas theorem (1928)."],
+      ["W. I. Thomas and Dorothy Swaine Thomas","Situations defined as real are real in their consequences","This idea is called the Thomas theorem (1928)."],
       ["Peter Berger and Thomas Luckmann","Society is created and kept going by people’s shared habits and agreements","Their 1966 book is *The Social Construction of Reality*."],
       ["Erving Goffman","Social life as a performance with front and back stages","Goffman’s dramaturgy appears in *The Presentation of Self in Everyday Life*."]
     ]},
     {id:"e2u2-l13-x2", after:2, type:"mcq", q:"A national union was founded so that workers could run it together. Fifty years later, the same few officials have led it for decades, and most members never vote. Which idea describes this best?", options:[
-      {t:"Michels’s iron rule of oligarchy", ok:true, why:"Right. As organizations grow, a small group of leaders tends to take control and stay there."},
+      {t:"Michels’s iron rule of oligarchy", ok:true, why:"As organizations grow, a small group of leaders tends to take control and stay there."},
       {t:"Groupthink", why:"Groupthink is about poor decisions in a close group that values agreement. This case is about who holds power over time."},
       {t:"Laissez-faire leadership", why:"A laissez-faire leader stays hands-off. These officials have kept control for decades."},
-      {t:"Predictability", why:"Predictability is one of Ritzer’s principles: the same experience everywhere. It doesn’t explain a few leaders holding power."}
+      {t:"Predictability", why:"Predictability is one of Ritzer’s principles, and it means that customers get the same experience everywhere. It doesn’t explain why a few leaders hold on to power."}
     ]},
     {id:"e2u2-l5-x5", after:3, type:"match", q:"Match each example to the principle of McDonaldization it shows best.", pairs:[
-      ["A clinic’s booking app lets patients skip phone calls and book in under a minute.","Efficiency","The fastest route from need to result is efficiency."],
-      ["Lecturers are evaluated mainly on how many papers they publish per year.","Calculability","Judging by quantity rather than quality is calculability."],
-      ["A hotel chain makes every room identical, from Nairobi to Nagoya.","Predictability","The same experience everywhere is predictability."],
-      ["A delivery app tracks the routes of riders by GPS and sets their deadlines on its own.","Control","Replacing human judgment with rules and technology is control."]
+      ["A clinic’s booking app lets patients skip phone calls and book in under a minute.","Efficiency","The app gives patients the fastest route from need to result, and Ritzer calls this efficiency."],
+      ["Lecturers are evaluated mainly on how many papers they publish per year.","Calculability","The lecturers are judged by quantity rather than quality, which is calculability."],
+      ["A hotel chain makes every room identical, from Nairobi to Nagoya.","Predictability","Guests get the same experience everywhere, so this is predictability."],
+      ["A delivery app tracks the routes of riders by GPS and sets their deadlines on its own.","Control","The app replaces human judgment with rules and technology, which is control."]
     ]},
-    {id:"e2u2-l13-x3", after:3, type:"number", q:"A help desk worker answers **72** questions in a **6**-hour shift. The manager counts only questions per hour. How many is that?", answer:12, tol:0, unit:"questions per hour", why:"72 ÷ 6 = **12 questions per hour**. A rate like this is calculability: it measures how many, not how well. A worker with a lower rate who solves more problems may give better service.", wrongs:[
+    {id:"e2u2-l13-x3", after:3, type:"number", q:"A help desk worker answers **72** questions in a **6**-hour shift. The manager counts only questions per hour. How many is that?", answer:12, tol:0, unit:"questions per hour", why:"72 ÷ 6 = **12 questions per hour**. A rate like this is an example of calculability, because it measures how many and not how well. A worker with a lower rate who solves more problems may give better service.", wrongs:[
       {v:432, tol:0, why:"You multiplied 72 by 6. Divide the questions by the hours instead."},
       {v:0.083, tol:0.002, why:"You divided 6 by 72. Put the questions (72) on top and the hours (6) underneath."},
       {v:72, tol:0, why:"72 is the total for the shift. Divide by 6 hours to get the rate per hour."}
@@ -1610,65 +1610,65 @@ ICA.addUnit({
   checkpoint:["e2u2-q04","e2u2-q02","e2u2-q06","e2u2-q16","e2u2-q12","e2u2-q20","e2u2-q27","e2u2-q23","e2u2-q31","e2u2-q35","e2u2-q39","e2u2-q43"],
   cpBank:[
    {id:"e2u2-cp01", lesson:"e2u2-l1", level:1, q:"Suppose that in a city survey, most residents say recycling is “very important”. Yet most household garbage in the city goes unsorted. Which idea describes this gap?", options:[
-     {t:"Cultural lag", why:"Cultural lag is the delay between new material culture (a new technology) and the norms that govern it. Here the gap is between stated values and actual behavior."},
-     {t:"Xenocentrism", why:"Xenocentrism is the belief that another culture is better than your own. Nothing here compares cultures."},
-     {t:"Ideal culture versus real culture", ok:true, why:"Yes. Ideal culture is what a society says it values (recycling); real culture is what people actually do (not sorting garbage)."},
-     {t:"A counterculture", why:"A counterculture rejects major values of the wider society. These residents claim to share the value; they just don’t act on it."}]},
+     {t:"Cultural lag", why:"Cultural lag is the delay between new material culture (a new technology) and the norms that govern it. In this city, the gap is between the values people state and what they actually do."},
+     {t:"Xenocentrism", why:"Xenocentrism is the belief that another culture is better than your own. The survey doesn’t compare cultures."},
+     {t:"Ideal culture versus real culture", ok:true, why:"Ideal culture is what a society says it values, in this case recycling. Real culture is what people actually do, and here they don’t sort their garbage."},
+     {t:"A counterculture", why:"A counterculture rejects major values of the wider society. These residents say they share the value, but they don’t act on it."}]},
    {id:"e2u2-cp02", lesson:"e2u2-l3", level:1, q:"Families grow yams and taro in small garden plots cleared with hand tools. When the soil wears out, they clear a new plot nearby. In Lenski’s scheme, which type of society is this?", options:[
      {t:"Agricultural", why:"Agricultural societies use plows and produce large surpluses that support cities and classes. Small hand-tool gardens are a different type."},
-     {t:"Horticultural", ok:true, why:"Right. Growing crops in garden plots with hand tools, without plows, defines a horticultural society."},
+     {t:"Horticultural", ok:true, why:"These families grow crops in garden plots with hand tools and no plows, so theirs is a horticultural society."},
      {t:"Pastoral", why:"Pastoral societies live mainly by herding animals. These families grow crops."},
-     {t:"Hunter-gatherer", why:"Hunter-gatherers rely on wild plants and animals. Planting and tending gardens is farming of a simple kind: horticulture."}]},
+     {t:"Hunter-gatherer", why:"Hunter-gatherers rely on wild plants and animals. These families plant and tend gardens, which is a simple kind of farming called horticulture."}]},
    {id:"e2u2-cp03", lesson:"e2u2-l5", level:1, q:"Which term best describes “everyone in a country who was born on February 29”?", options:[
      {t:"An aggregate", why:"An aggregate is people in the same place at the same time who don’t interact, like a line at a bus stop. These people are scattered across the country."},
      {t:"A primary group", why:"A primary group is small, lasting and personal, like a family. These people don’t even know each other."},
      {t:"A secondary group", why:"A secondary group still interacts regularly around a task, like a class. These people never meet as a group."},
-     {t:"A category", ok:true, why:"Correct. A category shares a trait (a birthday) but has no interaction or ties."}]},
+     {t:"A category", ok:true, why:"The people in a category share a trait (here, a birthday) but have no interaction or ties."}]},
    {id:"e2u2-cp04", lesson:"e2u2-l6", level:2, q:"In a village, a man who refuses to attend his own father’s funeral is shunned by neighbors for months. No law requires anyone to attend. What kind of norm did he break?", options:[
-     {t:"One of the mores", ok:true, why:"Yes. The strong moral outrage shows this norm carries moral weight, like respect for the dead. It is enforced informally, by shunning, not by the state."},
-     {t:"A folkway", why:"Breaking a folkway, like a greeting custom, is merely awkward. Months of shunning show this norm carries real moral weight."},
+     {t:"One of the mores", ok:true, why:"The neighbors’ strong moral outrage shows that this norm carries moral weight, like respect for the dead. They enforce it informally, by shunning him, and the state isn’t involved."},
+     {t:"A folkway", why:"When you break a folkway, like a greeting custom, it’s only awkward. Months of shunning show that this norm carries real moral weight."},
      {t:"A law", why:"A law is a formal norm enforced by the state. The question says no law requires attending."},
-     {t:"A formal norm", why:"Formal norms are written down and officially enforced. This one is unwritten and enforced by neighbors."}]},
+     {t:"A formal norm", why:"Formal norms are written down and officially enforced. This one is unwritten, and the neighbors enforce it."}]},
    {id:"e2u2-cp05", lesson:"e2u2-l8", level:2, q:"When a phone payment app first launched, a few tech fans tried it. Years later most stores accepted it. Leon only started using it last month, after almost everyone around him had. In Rogers’s terms, Leon is…", options:[
      {t:"an innovator", why:"Innovators are the first few to try something new. Leon was one of the very last."},
      {t:"an early adopter", why:"Early adopters follow soon after the innovators, before the majority. Leon came after the majority."},
-     {t:"a laggard", ok:true, why:"Right. Rogers called the last people to take up an innovation, after the majority, the laggards."},
+     {t:"a laggard", ok:true, why:"Rogers called the last people to take up an innovation, after the majority, the laggards."},
      {t:"part of the majority", why:"The majority adopted the app years earlier, when most stores started to accept it. Leon came after them."}]},
    {id:"e2u2-cp06", lesson:"e2u2-l9", level:2, q:"A false rumor says a small, successful bakery is about to close. Regular customers stop placing large orders for events, so its income falls, and within months it does close. Which idea fits best?", options:[
      {t:"Role strain", why:"Role strain is tension within the demands of one status. This case is about a belief that changed many people’s actions."},
-     {t:"A self-fulfilling prophecy", ok:true, why:"Yes. A false belief (the bakery will close) led people to act in ways that made it come true. This is Merton’s self-fulfilling prophecy."},
-     {t:"Cultural lag", why:"Cultural lag is the delay between new technology and the norms that govern it. No new technology is involved here."},
-     {t:"Anomie", why:"Anomie is normlessness when shared rules weaken. The customers followed a rumor; the norms of buying and selling did not collapse."}]},
+     {t:"A self-fulfilling prophecy", ok:true, why:"People believed something false (the bakery will close) and acted in ways that made it come true. Merton called this a self-fulfilling prophecy."},
+     {t:"Cultural lag", why:"Cultural lag is the delay between new technology and the norms that govern it. There’s no new technology in this case."},
+     {t:"Anomie", why:"Anomie means normlessness, when shared rules weaken. The customers followed a rumor, but the norms of buying and selling did not collapse."}]},
    {id:"e2u2-cp07", lesson:"e2u2-l11", level:2, q:"In Oksana’s country, people may vote at 18, must stay in school until 16 and can drive at 17. Which agent of socialization sets these markers of growing up?", options:[
      {t:"Peer groups", why:"Friends shape style, slang and attitudes, but they don’t set legal ages for rights and duties."},
      {t:"Mass media", why:"Media spread images and ideas about growing up, but they don’t set legal ages."},
      {t:"The hidden curriculum", why:"The hidden curriculum is what schools teach without saying so, like punctuality. Legal ages are written rules set by the state."},
-     {t:"Government", ok:true, why:"Correct. Government is an agent of socialization: it sets the ages at which people gain rights and duties, which mark stages of life."}]},
+     {t:"Government", ok:true, why:"Government is an agent of socialization because it sets the ages at which people gain rights and duties. These ages mark stages of life."}]},
    {id:"e2u2-cp08", lesson:"e2u2-l13", level:2, q:"A coffee chain installs machines that pour exactly measured milk and time each drink. Baristas no longer use their own judgment. Which McDonaldization principle is this, and which wider idea of Weber’s does it extend?", options:[
-     {t:"Predictability; organic solidarity", why:"Organic solidarity is Durkheim’s idea of interdependence, not Weber’s. And the key change here is machines replacing workers’ judgment."},
-     {t:"Control; rationalization", ok:true, why:"Right. Rules and machines that replace human judgment are Ritzer’s control. McDonaldization extends Weber’s rationalization: life organized by efficiency, rules and calculation."},
-     {t:"Calculability; anomie", why:"Calculability is quantity over quality. Anomie is Durkheim’s normlessness. Neither fits machines taking over decisions."},
-     {t:"Efficiency; mechanical solidarity", why:"Mechanical solidarity is Durkheim’s idea of unity through likeness. The point here is machines controlling the work."}]},
+     {t:"Predictability; organic solidarity", why:"Organic solidarity is Durkheim’s idea of interdependence, not Weber’s. And the key change here is that machines replace the workers’ judgment."},
+     {t:"Control; rationalization", ok:true, why:"When rules and machines replace human judgment, Ritzer calls it control. McDonaldization extends Weber’s idea of rationalization, which means life organized by efficiency, rules and calculation."},
+     {t:"Calculability; anomie", why:"Calculability means quantity over quality, and anomie is Durkheim’s word for normlessness. Neither fits machines that take over decisions."},
+     {t:"Efficiency; mechanical solidarity", why:"Mechanical solidarity is Durkheim’s idea that people are united by likeness. In this example, machines control the work."}]},
    {id:"e2u2-cp09", lesson:"e2u2-l8", level:3, q:"A visitor in Mumbai says the local street food is “not real cooking” because it isn’t made the way it is at home. Nearby, a global burger chain sells a spiced paneer burger made for local tastes. Which pair of concepts fits?", options:[
-     {t:"Culture shock; homogenization", why:"Homogenization would mean the same menu everywhere. The chain adapted its menu, which is the opposite."},
+     {t:"Culture shock; homogenization", why:"With homogenization, the menu would be the same everywhere. The chain did the opposite and adapted its menu."},
      {t:"Xenocentrism; diffusion", why:"Xenocentrism means thinking another culture is better than your own. The visitor thinks his own is better."},
-     {t:"Cultural relativism; cultural lag", why:"Cultural relativism means understanding a practice in its own setting. The visitor does the opposite, and no technology is outpacing norms here."},
-     {t:"Ethnocentrism; glocalization", ok:true, why:"Yes. Judging another culture’s food by your own standards is ethnocentrism. A global product adapted to local tastes is glocalization."}]},
+     {t:"Cultural relativism; cultural lag", why:"Cultural relativism means understanding a practice in its own setting. The visitor does the opposite, and there’s no technology here that is outpacing norms."},
+     {t:"Ethnocentrism; glocalization", ok:true, why:"The visitor judges another culture’s food by the standards of home, which is ethnocentrism. The burger is a global product adapted to local tastes, which is glocalization."}]},
    {id:"e2u2-cp10", lesson:"e2u2-l4", level:3, q:"A teacher wrongly decides that Tariq is a weak student and gives him fewer chances to answer. Tariq imagines the teacher sees him as slow, starts to see himself that way, stops trying, and his grades fall. Which pair of concepts explains this best?", options:[
-     {t:"The looking-glass self and a self-fulfilling prophecy", ok:true, why:"Right. Tariq builds his self-image from the judgment he imagines (Cooley). And the teacher’s false belief brings about the very result it predicted (Merton)."},
-     {t:"The hidden curriculum and Tariq’s ascribed status as a student", why:"The hidden curriculum teaches norms like punctuality, and an ascribed status is unchosen, like age. Neither explains how Tariq’s self-image and grades changed."},
-     {t:"Mead’s play stage and role strain", why:"The play stage is a young child pretending to be one other person. Role strain is tension within one status. Neither fits."},
+     {t:"The looking-glass self and a self-fulfilling prophecy", ok:true, why:"Tariq builds his self-image from the judgment he imagines (Cooley). And the teacher’s false belief brings about the very result it predicted (Merton)."},
+     {t:"The hidden curriculum and Tariq’s ascribed status as a student", why:"The hidden curriculum teaches norms like punctuality, and an ascribed status is one you don’t choose, like age. Neither explains how Tariq’s self-image and grades changed."},
+     {t:"Mead’s play stage and role strain", why:"In the play stage, a young child pretends to be one other person. Role strain is tension within one status. Neither fits."},
      {t:"Resocialization and organic solidarity", why:"Resocialization replaces old norms, as in a total institution. Organic solidarity is about people needing each other in modern society. Neither fits."}]},
    {id:"e2u2-cp11", lesson:"e2u2-l13", level:3, q:"Matteo chooses to join a monastery. He gives up his possessions, wears the same robe as everyone else and follows a strict daily schedule. In Etzioni’s terms, what type of organization has he joined, and what process is he going through?", options:[
-     {t:"A coercive organization; resocialization", why:"Strict rules don’t make an organization coercive. Coercive means people are compelled to be there, as in a prison. Matteo chose to join."},
-     {t:"A normative organization; anticipatory socialization", why:"Anticipatory socialization prepares you for a role you don’t hold yet. Matteo is already living the new life and his old habits are being replaced."},
-     {t:"A normative organization; resocialization", ok:true, why:"Correct. He joined for shared values, with non-material rewards (normative). Giving up old ways for new norms in an all-encompassing setting is resocialization."},
+     {t:"A coercive organization; resocialization", why:"Strict rules don’t make an organization coercive. In a coercive organization, people are compelled to be there, as in a prison. Matteo chose to join."},
+     {t:"A normative organization; anticipatory socialization", why:"Anticipatory socialization prepares you for a role you don’t hold yet. Matteo is already living the new life, and his old habits are being replaced."},
+     {t:"A normative organization; resocialization", ok:true, why:"Matteo joined for shared values, and his rewards are non-material, so the organization is normative. He’s giving up old ways for new norms in an all-encompassing setting, which is resocialization."},
      {t:"A utilitarian organization; resocialization", why:"People join utilitarian organizations for material rewards, like wages. Matteo has given up his things."}]},
    {id:"e2u2-cp12", lesson:"e2u2-l12", level:3, q:"On a five-person hiring panel, the chair always gives her opinion first, and the others nearly always agree. Which change would most likely reduce conformity, based on what the unit taught?", options:[
-     {t:"Add three more members to the panel so that its decisions have a stronger majority", why:"A larger majority doesn’t encourage independent views. Asch found conformity fell when people had an ally or answered privately."},
-     {t:"Have members write scores privately first, and let the chair speak last", ok:true, why:"Yes. In Asch’s studies private written answers cut conformity sharply, and a leader giving her view last is a remedy for groupthink."},
-     {t:"Ask the chair to explain her opinion in more detail first", why:"This strengthens the authority’s influence. Groupthink remedies include leaders giving their view last, not first."},
-     {t:"Switch to an authoritarian leadership style to save time", why:"Authoritarian leaders give orders. That suits emergencies but would make members even less likely to speak up."}]}
+     {t:"Add three more members to the panel so that its decisions have a stronger majority", why:"A larger majority doesn’t encourage independent views. Asch found that conformity fell when people had an ally or answered privately."},
+     {t:"Have members write scores privately first, and let the chair speak last", ok:true, why:"In Asch’s studies, private written answers cut conformity sharply. And when a leader gives her view last, it’s a remedy for groupthink."},
+     {t:"Ask the chair to explain her opinion in more detail first", why:"The chair’s opinion would have even more influence this way. One remedy for groupthink is that leaders give their view last, not first."},
+     {t:"Switch to an authoritarian leadership style to save time", why:"Authoritarian leaders give orders. This suits emergencies, but it would make members even less likely to speak up."}]}
   ],
   codex:[
    {id:"culture", title:"Culture", aka:["material culture","nonmaterial culture","cultural universals"], tags:["sociology","culture"],
@@ -2522,112 +2522,112 @@ ICA.addUnit({
    /* ---- Lesson 1 ---- */
    {id:"e2u2-q01", lesson:"e2u2-l1", level:1, q:"Which of these is an example of **nonmaterial** culture?", options:[
      {t:"The belief that guests should be offered food when they arrive", ok:true, why:"Beliefs and norms are ideas, so they are nonmaterial culture."},
-     {t:"A cooking pot used for family meals", why:"A pot is a physical object: material culture."},
-     {t:"A cell phone", why:"A phone is a physical object: material culture. The norms about using it are nonmaterial."},
-     {t:"A national flag made of cloth", why:"The cloth flag is material. What it symbolizes is nonmaterial, but the object itself is material culture."}
+     {t:"A cooking pot used for family meals", why:"You can touch a pot, so it’s material culture."},
+     {t:"A cell phone", why:"A phone is a physical object, so it’s material culture. The norms about using it are nonmaterial."},
+     {t:"A national flag made of cloth", why:"What the flag symbolizes is nonmaterial, but the cloth flag itself is an object, so it’s material culture."}
    ]},
    {id:"e2u2-q02", lesson:"e2u2-l6", level:2, q:"At a formal dinner, Kenji starts eating before the host has sat down. A few guests glance at him but say nothing, and he feels a bit awkward. What kind of norm did he break?", options:[
-     {t:"A folkway", ok:true, why:"A dining custom with little moral weight, enforced by mild, informal reactions, is a folkway."},
+     {t:"A folkway", ok:true, why:"This is a dining custom with little moral weight, and people enforce it with mild, informal reactions. That makes it a folkway."},
      {t:"One of the mores", why:"Mores carry strong moral weight, and breaking them brings outrage or shame. Starting a meal too early brings only mild awkwardness."},
      {t:"A law", why:"No law says when guests may start eating. Laws are written and enforced by the state."},
-     {t:"A formal sanction", why:"A sanction is a reaction to behavior, not a norm. And nothing official happened here."}
+     {t:"A formal sanction", why:"A sanction is a reaction to behavior, not a norm. And nobody reacted officially here."}
    ]},
    {id:"e2u2-q03", lesson:"e2u2-l1", level:1, q:"What is the difference between a value and a belief?", options:[
-     {t:"A value is about what is good; a belief is about what is true", ok:true, why:"A value is what a culture considers good or important; a belief is what it holds to be true. Values answer “what matters?”; beliefs answer “how does the world work?”."},
-     {t:"A value is written down; a belief is unwritten", why:"That describes formal versus informal norms, not values versus beliefs."},
-     {t:"Values are religious; beliefs are scientific", why:"Both values and beliefs can be religious or secular. The difference is about goodness versus truth."},
-     {t:"There is no difference; sociologists use them interchangeably", why:"Sociologists distinguish them, because they play different roles in supporting norms."}
+     {t:"A value is about what is good; a belief is about what is true", ok:true, why:"A value is what a culture considers good or important, so it answers the question “what matters?”. A belief is what a culture holds to be true, so it answers “how does the world work?”."},
+     {t:"A value is written down; a belief is unwritten", why:"Whether something is written down is the difference between formal and informal norms, not between values and beliefs."},
+     {t:"Values are religious; beliefs are scientific", why:"Both values and beliefs can be religious or secular. Values are about goodness and beliefs are about truth."},
+     {t:"There is no difference; sociologists use them interchangeably", why:"Sociologists do distinguish them, because values and beliefs play different roles in supporting norms."}
    ]},
    {id:"e2u2-q04", lesson:"e2u2-l1", level:1, q:"Which statement about the Sapir–Whorf hypothesis best matches current evidence?", options:[
      {t:"Language has some effects on perception but doesn’t limit thought.", ok:true, why:"Language can influence some aspects of perception and memory, but it doesn’t determine what people are able to think. This is the weak version, supported by studies such as the 2007 Russian blues experiment."},
-     {t:"People cannot think about anything their language has no word for.", why:"That is the strong (determinist) form, which most researchers reject: people learn new concepts and translate ideas all the time."},
-     {t:"Language has no connection at all with thought.", why:"Too strong in the other direction. Experiments show some specific, modest effects."},
-     {t:"Sapir and Whorf proved it together in a joint experiment.", why:"They never published a joint hypothesis or experiment. The label was applied to their ideas later."}
+     {t:"People cannot think about anything their language has no word for.", why:"This is the strong (determinist) form, which most researchers reject. People learn new concepts and translate ideas all the time."},
+     {t:"Language has no connection at all with thought.", why:"This statement goes too far in the other direction. Experiments show some specific, modest effects."},
+     {t:"Sapir and Whorf proved it together in a joint experiment.", why:"Sapir and Whorf never published a joint hypothesis or experiment. Other people applied the label to their ideas later."}
    ]},
    {id:"e2u2-q05", lesson:"e2u2-l6", level:2, q:"A city inspector fines Priya’s café for leaving trash bags on the sidewalk overnight, which a written city rule forbids. What kind of sanction is this?", options:[
-     {t:"Negative and formal", ok:true, why:"It is a penalty (negative) given through written rules by an official body (formal)."},
+     {t:"Negative and formal", ok:true, why:"A fine is a penalty, so it’s negative. An official body gives it under written rules, so it’s formal."},
      {t:"Negative and informal", why:"Informal sanctions are unofficial reactions like frowns or gossip. This fine follows written rules."},
-     {t:"Positive and formal", why:"Positive sanctions reward behavior. A fine punishes it."},
-     {t:"It isn’t a sanction because it’s only money", why:"Fines and fees are classic formal sanctions."}
+     {t:"Positive and formal", why:"Positive sanctions reward behavior, and a fine punishes it."},
+     {t:"It isn’t a sanction because it’s only money", why:"A fine is a sanction even though it’s only money. Fines and fees are classic formal sanctions."}
    ]},
    {id:"e2u2-q06", lesson:"e2u2-l7", level:3, q:"Amara moves to a new country for study. After two exciting weeks, she starts feeling tired and irritable, and thinks local customs are “inefficient” compared with home. Which pair of concepts best describes what is happening?", options:[
-     {t:"Culture shock, with some ethnocentric judgments", ok:true, why:"The frustration that follows the first excitement is culture shock. Judging local customs by home standards is ethnocentrism, a common sign of that phase."},
-     {t:"Xenocentrism and cultural relativism", why:"Xenocentrism is preferring another culture to your own; she is doing the opposite. Cultural relativism would mean understanding local customs on their own terms."},
-     {t:"Material and nonmaterial culture", why:"These are the two sides of any culture, not one person’s experience of adjusting to a new one."},
-     {t:"Folkways and mores", why:"These are kinds of norms. They don’t describe how a newcomer feels and reacts."}
+     {t:"Culture shock, with some ethnocentric judgments", ok:true, why:"Amara’s first excitement has worn off and she’s frustrated, which is culture shock. She also judges local customs by the standards of home. That’s ethnocentrism, a common sign of this phase."},
+     {t:"Xenocentrism and cultural relativism", why:"Xenocentrism means preferring another culture to your own, and Amara is doing the opposite. Cultural relativism would mean understanding local customs on their own terms."},
+     {t:"Material and nonmaterial culture", why:"Every culture has a material and a nonmaterial side. They don’t describe how one person adjusts to a new culture."},
+     {t:"Folkways and mores", why:"Folkways and mores are kinds of norms. They don’t describe how a newcomer feels and reacts."}
    ]},
    {id:"e2u2-q07", lesson:"e2u2-l7", level:2, q:"At a conference, Dmitri praises every speaker from abroad and assumes the local researchers have nothing useful to say, before he has heard them. Which concept fits?", options:[
-     {t:"Xenocentrism", ok:true, why:"Assuming that another culture’s people or work are better than your own, without looking closely, is xenocentrism."},
+     {t:"Xenocentrism", ok:true, why:"Dmitri assumes that another culture’s people or work are better than his own, without looking closely. That’s xenocentrism."},
      {t:"Ethnocentrism", why:"Ethnocentrism favors your own culture. Dmitri favors foreign speakers over his own."},
-     {t:"Cultural relativism", why:"Relativism means understanding practices in their own setting. Dmitri is ranking, not understanding."},
-     {t:"Culture shock", why:"Culture shock is stress from living among unfamiliar norms. Dmitri is at home and simply prefers outsiders."}
+     {t:"Cultural relativism", why:"Relativism means understanding practices in their own setting. Dmitri is ranking people without trying to understand them."},
+     {t:"Culture shock", why:"Culture shock is stress from living among unfamiliar norms. Dmitri is at home, and he just prefers outsiders."}
    ]},
    {id:"e2u2-q08", lesson:"e2u2-l7", level:3, q:"An anthropologist studies a community where newly married couples live with the husband’s parents. She first learns how this shares farm work and care for older relatives. Later, using interviews, she reports that some young wives say they feel isolated. Has she abandoned cultural relativism?", options:[
-     {t:"No. She understood the practice in its setting first, then reported evidence.", ok:true, why:"Cultural relativism is a method: understand first. It doesn’t forbid reporting effects afterward, especially when the evidence comes from people inside the community."},
+     {t:"No. She understood the practice in its setting first, then reported evidence.", ok:true, why:"Cultural relativism asks you to understand a practice first. You can still report its effects afterward, especially when the evidence comes from people inside the community."},
      {t:"Yes. Cultural relativism means a researcher may only describe a practice, never evaluate it.", why:"That confuses relativism as a method with the moral claim that no practice can ever be judged. Sociologists report problems all the time."},
      {t:"Yes, because only people from the community may study it.", why:"Relativism is about how you interpret practices, not about who is allowed to study them."},
-     {t:"No, because researchers are supposed to be ethnocentric.", why:"Ethnocentrism is exactly what relativism tries to avoid."}
+     {t:"No, because researchers are supposed to be ethnocentric.", why:"Relativism tries to avoid ethnocentrism, so researchers aren’t supposed to be ethnocentric."}
    ]},
    {id:"e2u2-q09", lesson:"e2u2-l6", level:2, q:"Driving on the left in Japan and on the right in Brazil are both enforced by law, yet neither choice is morally better. What does this show?", options:[
-     {t:"A formal law can carry little moral weight.", ok:true, why:"Formality (written and enforced) and moral weight are separate dimensions. Rules about which side of the road to drive on are formal but morally neutral conventions."},
-     {t:"All laws are mores, so they carry moral weight.", why:"Some laws express mores (against theft), but this example shows laws without moral content."},
-     {t:"Laws are always folkways.", why:"Laws are formal norms; folkways are informal customs. They are different categories."},
-     {t:"Norms are the same everywhere.", why:"The example shows the opposite: the same kind of rule differs between countries."}
+     {t:"A formal law can carry little moral weight.", ok:true, why:"How formal a norm is (written and enforced) and how much moral weight it has are separate questions. Rules about which side of the road to drive on are formal, but they’re morally neutral conventions."},
+     {t:"All laws are mores, so they carry moral weight.", why:"Some laws express mores, such as laws against theft. But the driving rules in this example have no moral content."},
+     {t:"Laws are always folkways.", why:"Laws are formal norms, and folkways are informal customs. They’re different categories."},
+     {t:"Norms are the same everywhere.", why:"The example shows the opposite, because the same kind of rule differs between the two countries."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e2u2-q10", lesson:"e2u2-l2", level:1, q:"What distinguishes a counterculture from a subculture?", options:[
-     {t:"A counterculture rejects mainstream values; a subculture doesn’t.", ok:true, why:"A counterculture rejects major values and norms of the wider culture. A subculture adds its own layer but still takes part in mainstream life. The key difference is rejection versus participation with a distinctive identity."},
-     {t:"A counterculture is always violent; a subculture is peaceful.", why:"Many countercultures are peaceful. What defines them is rejecting mainstream values, not violence."},
-     {t:"A subculture is larger than a counterculture.", why:"Size doesn’t define either. Both can be large or small."},
-     {t:"A subculture is high culture; a counterculture is popular culture.", why:"High and popular culture are a separate distinction, about prestige and mainstream reach."}
+     {t:"A counterculture rejects mainstream values; a subculture doesn’t.", ok:true, why:"A counterculture rejects major values and norms of the wider culture. A subculture has its own distinctive identity, but its members still take part in mainstream life."},
+     {t:"A counterculture is always violent; a subculture is peaceful.", why:"Many countercultures are peaceful. A group is a counterculture because it rejects mainstream values, whether or not it’s violent."},
+     {t:"A subculture is larger than a counterculture.", why:"Size doesn’t define either one. Both can be large or small."},
+     {t:"A subculture is high culture; a counterculture is popular culture.", why:"High and popular culture are a separate distinction, which is about prestige and mainstream reach."}
    ]},
    {id:"e2u2-q11", lesson:"e2u2-l8", level:1, q:"According to William F. Ogburn (1922), what is cultural lag?", options:[
      {t:"The gap when technology changes faster than the norms and laws that govern it", ok:true, why:"Ogburn saw that material culture often moves faster than the nonmaterial culture that is meant to guide it."},
-     {t:"The time it takes a traveler to recover from culture shock", why:"That is adjustment to culture shock, a different idea about individuals."},
-     {t:"When a culture refuses to adopt any new technology", why:"Cultural lag is about norms falling behind technology that has already arrived. It is not about refusing technology."},
-     {t:"When one culture copies another’s products", why:"Spreading from one culture to another is diffusion."}
+     {t:"The time it takes a traveler to recover from culture shock", why:"Recovering from culture shock is something that happens to individuals. Cultural lag is a different idea."},
+     {t:"When a culture refuses to adopt any new technology", why:"Cultural lag means that norms fall behind technology that has already arrived. The culture hasn’t refused it."},
+     {t:"When one culture copies another’s products", why:"When products spread from one culture to another, it’s called diffusion."}
    ]},
    {id:"e2u2-q12", lesson:"e2u2-l8", level:2, q:"Doorbells with cameras become common in a city. They record the street and neighbors’ front doors, and people post clips online. There are no clear rules or shared norms about this yet, and neighbors argue about privacy. What is this an example of?", options:[
      {t:"Cultural lag", ok:true, why:"The material culture (camera doorbells) has changed faster than the nonmaterial culture (rules and norms) needed to govern it."},
-     {t:"Counterculture", why:"No group is rejecting mainstream values here. The problem is missing rules for a new technology."},
-     {t:"Cultural relativism", why:"Relativism is understanding another culture by its own standards. This is about rules lagging behind technology."},
+     {t:"Counterculture", why:"The people in this city aren’t rejecting mainstream values. Their problem is that there are no rules yet for a new technology."},
+     {t:"Cultural relativism", why:"Relativism means understanding another culture by its own standards. In this city, the rules are lagging behind technology."},
      {t:"High culture", why:"High culture refers to elite cultural forms such as opera. It has nothing to do with this situation."}
    ]},
    {id:"e2u2-q13", lesson:"e2u2-l8", level:1, q:"Which is an example of **discovery** rather than invention?", options:[
-     {t:"Scientists find a fever-lowering compound in a plant", ok:true, why:"The compound already existed in a plant long used in folk remedies. Revealing it is discovery."},
-     {t:"An engineer combines a bicycle and a battery to build an e-bike", why:"Combining existing things into something new is invention."},
-     {t:"A designer creates a new app by combining maps and payments", why:"Combining existing tools into a new product is invention."},
-     {t:"A recipe spreads from one country to another", why:"Spreading between cultures is diffusion, not discovery."}
+     {t:"Scientists find a fever-lowering compound in a plant", ok:true, why:"The compound already existed in a plant long used in folk remedies. The scientists revealed it, so this is discovery."},
+     {t:"An engineer combines a bicycle and a battery to build an e-bike", why:"The engineer combines existing things into something new, which is invention."},
+     {t:"A designer creates a new app by combining maps and payments", why:"The designer combines existing tools into a new product, which is invention."},
+     {t:"A recipe spreads from one country to another", why:"When a recipe spreads between cultures, it’s diffusion, not discovery."}
    ]},
    {id:"e2u2-q14", lesson:"e2u2-l8", level:2, q:"Sushi spread from Japan to many countries. Along the way, restaurants created new versions, such as rolls with avocado or cream cheese. Which process does this show best?", options:[
-     {t:"Diffusion, with local reworking", ok:true, why:"A food spreading to other cultures is diffusion. Changing it to fit local tastes shows that diffusion is rarely exact copying."},
-     {t:"Discovery", why:"Discovery is finding something that already existed but wasn’t known. Sushi was well known in Japan; it spread."},
-     {t:"Cultural lag", why:"Cultural lag is norms trailing behind technology, not a food spreading between cultures."},
-     {t:"Xenocentrism", why:"Xenocentrism is believing another culture is better. Eating or adapting a foreign dish doesn’t require that belief."}
+     {t:"Diffusion, with local reworking", ok:true, why:"When a food spreads to other cultures, it’s diffusion. People changed sushi to fit local tastes, which shows that diffusion is rarely exact copying."},
+     {t:"Discovery", why:"Discovery means finding something that already existed but wasn’t known. Sushi was well known in Japan before it spread."},
+     {t:"Cultural lag", why:"Cultural lag means that norms trail behind technology. Here a food is spreading between cultures."},
+     {t:"Xenocentrism", why:"Xenocentrism is the belief that another culture is better. You can eat or adapt a foreign dish without believing that."}
    ]},
    {id:"e2u2-q15", lesson:"e2u2-l8", level:3, q:"A columnist writes: “K-pop proves globalization is making every culture American.” Which answer is best from a sociological view?", options:[
-     {t:"K-pop shows hybridity: Korean traditions blended with global styles.", ok:true, why:"It blends Korean language and performance traditions with global styles. It also flows outward from Korea to the world. K-pop is a standard example of hybridity and of non-Western culture reaching global audiences. This challenges simple homogenization claims."},
-     {t:"The columnist is right: K-pop is identical to American pop music.", why:"K-pop draws on global pop, but it has distinctive Korean language, performance and industry features. Identical is an overstatement."},
+     {t:"K-pop shows hybridity: Korean traditions blended with global styles.", ok:true, why:"K-pop blends Korean language and performance traditions with global styles, and it flows outward from Korea to the world. It’s a standard example of hybridity and of non-Western culture reaching global audiences, so it challenges the idea that everything is becoming the same."},
+     {t:"The columnist is right: K-pop is identical to American pop music.", why:"K-pop draws on global pop, but its language, performance and industry have distinctive Korean features. “Identical” is an overstatement."},
      {t:"K-pop is a counterculture, so it has nothing to do with globalization.", why:"K-pop is mainstream popular culture, and it is very much a product of globalization."},
-     {t:"Globalization only affects economies, not culture.", why:"Globalization clearly affects culture; the debate is about *how*, not whether."}
+     {t:"Globalization only affects economies, not culture.", why:"Globalization clearly affects culture. People debate *how* it does, not whether it does."}
    ]},
    {id:"e2u2-q16", lesson:"e2u2-l2", level:2, q:"Shakespeare’s plays were cheap popular entertainment in his time, but today they are often treated as high culture. What does this show?", options:[
-     {t:"The line between high and popular culture is a social label that changes.", ok:true, why:"The plays didn’t change; how society regards them did. The label is a social judgment."},
-     {t:"Old plays become high culture once enough time passes, whatever people think of them.", why:"Age doesn’t determine the label: many old forms remain popular, and new forms can gain prestige."},
-     {t:"Popular culture is always lower quality.", why:"If quality fixed the label, the same plays couldn’t move between categories."},
-     {t:"Shakespeare is a counterculture.", why:"Counterculture means rejecting mainstream values. This is about prestige, not rejection."}
+     {t:"The line between high and popular culture is a social label that changes.", ok:true, why:"The plays didn’t change, but the way society regards them did. The label is a social judgment."},
+     {t:"Old plays become high culture once enough time passes, whatever people think of them.", why:"Age doesn’t determine the label. Many old forms remain popular, and new forms can gain prestige."},
+     {t:"Popular culture is always lower quality.", why:"If quality decided the label, the same plays couldn’t move between categories."},
+     {t:"Shakespeare is a counterculture.", why:"A counterculture rejects mainstream values. The change in this example is about prestige, not rejection."}
    ]},
    {id:"e2u2-q17", lesson:"e2u2-l8", level:1, q:"What does **glocalization** describe?", options:[
-     {t:"Global and local cultures adapting to and shaping each other", ok:true, why:"Global products and ideas are adapted to local cultures, and local cultures reach global audiences. The term, made popular by Roland Robertson, stresses that global and local shape each other."},
-     {t:"The complete disappearance of local cultures under global ones", why:"That describes the strongest homogenization claim, which glocalization challenges."},
-     {t:"A country closing its borders to foreign products", why:"That is protectionism or isolation, not glocalization."},
-     {t:"The spread of high culture to the elite", why:"Glocalization concerns global–local adaptation, not class-based culture."}
+     {t:"Global and local cultures adapting to and shaping each other", ok:true, why:"People adapt global products and ideas to local cultures, and local cultures reach global audiences. Roland Robertson made the term popular, and it stresses that global and local shape each other."},
+     {t:"The complete disappearance of local cultures under global ones", why:"This describes the strongest homogenization claim, and glocalization challenges that claim."},
+     {t:"A country closing its borders to foreign products", why:"A country that closes its borders to foreign products is practicing protectionism or isolation, not glocalization."},
+     {t:"The spread of high culture to the elite", why:"Glocalization is about how global and local cultures adapt to each other. It isn’t about culture and class."}
    ]},
    {id:"e2u2-q18", lesson:"e2u2-l2", level:3, q:"Fatima notices that a punk-style jacket that once signaled rebellion is now sold in a chain store at the shopping mall. Which idea best explains this?", options:[
-     {t:"The mainstream market has absorbed a subcultural style.", ok:true, why:"Selling the style as a product weakens its oppositional meaning. Commodification of rebellious styles is a well-documented process in the study of subcultures."},
-     {t:"The chain store has become a counterculture.", why:"Selling a style doesn’t mean rejecting mainstream values; the store is part of the mainstream."},
-     {t:"Punk has become high culture, so elite stores now sell it.", why:"A mass-market store is popular culture, not elite high culture."},
-     {t:"The jacket has become cultural capital.", why:"Cultural capital is knowledge of prestigious culture that signals status. A jacket in a chain store shows a style moving into the mass market."}
+     {t:"The mainstream market has absorbed a subcultural style.", ok:true, why:"When a rebellious style is sold as a product, it loses some of its oppositional meaning. This is called commodification, and it’s well documented in the study of subcultures."},
+     {t:"The chain store has become a counterculture.", why:"The store sells the style, but it doesn’t reject mainstream values. It’s part of the mainstream."},
+     {t:"Punk has become high culture, so elite stores now sell it.", why:"A mass-market store belongs to popular culture, not to elite high culture."},
+     {t:"The jacket has become cultural capital.", why:"Cultural capital is knowledge of prestigious culture that signals status. A jacket in a chain store shows that a style is moving into the mass market."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e2u2-q19", lesson:"e2u2-l3", level:1, q:"Which type of society relies mainly on herding domesticated animals?", options:[
@@ -2637,361 +2637,361 @@ ICA.addUnit({
      {t:"Postindustrial", why:"Postindustrial societies are based on services and information."}
    ]},
    {id:"e2u2-q20", lesson:"e2u2-l3", level:2, q:"In a large city, Oluwaseun depends on farmers, truck drivers, software engineers and nurses he will never meet. Which concept from Durkheim describes how such a society holds together?", options:[
-     {t:"Organic solidarity", ok:true, why:"Modern societies hold together because people depend on each other. They have specialized, different roles."},
-     {t:"Mechanical solidarity", why:"Mechanical solidarity is unity based on people being alike. It is typical of small, traditional societies."},
-     {t:"Alienation", why:"Alienation is Marx’s concept about workers being separated from their work. It is not about what holds society together."},
-     {t:"Anomie", why:"Anomie is Durkheim’s word for a state where shared norms weaken. It describes what can go wrong, not what holds a society together."}
+     {t:"Organic solidarity", ok:true, why:"Modern societies hold together because people have specialized, different roles and depend on each other."},
+     {t:"Mechanical solidarity", why:"In mechanical solidarity, people are united because they’re alike. It’s typical of small, traditional societies."},
+     {t:"Alienation", why:"Alienation is Marx’s concept for workers being separated from their work. It doesn’t explain what holds society together."},
+     {t:"Anomie", why:"Anomie is Durkheim’s word for a state where shared norms weaken. It describes what can go wrong in a society, not what holds it together."}
    ]},
    {id:"e2u2-q21", lesson:"e2u2-l9", level:1, q:"What does the Thomas theorem state?", options:[
-     {t:"If people define situations as real, they are real in their consequences.", ok:true, why:"W. I. Thomas and Dorothy Swaine Thomas (1928): people act on their definitions of situations, and those actions have real effects."},
-     {t:"Society is held together by shared values.", why:"That is closer to a functionalist idea about social order."},
-     {t:"Workers are cut off from the products of their labor.", why:"That is Marx’s concept of alienation."},
-     {t:"People in modern societies depend on each other’s different skills and jobs.", why:"That is Durkheim’s organic solidarity."}
+     {t:"If people define situations as real, they are real in their consequences.", ok:true, why:"W. I. Thomas and Dorothy Swaine Thomas wrote this in 1928. They meant that people act on their definitions of situations, and those actions have real effects."},
+     {t:"Society is held together by shared values.", why:"This is closer to a functionalist idea about social order."},
+     {t:"Workers are cut off from the products of their labor.", why:"Marx described this with his concept of alienation."},
+     {t:"People in modern societies depend on each other’s different skills and jobs.", why:"Durkheim called this organic solidarity."}
    ]},
    {id:"e2u2-q22", lesson:"e2u2-l10", level:2, q:"Which is an **ascribed** status?", options:[
-     {t:"Being someone’s younger sibling", ok:true, why:"Birth order isn’t chosen, so it is ascribed."},
-     {t:"Being a licensed pilot", why:"Earned through training and tests: achieved."},
-     {t:"Being an elected mayor", why:"Won through an election: achieved."},
-     {t:"Being a university graduate", why:"Earned through study: achieved."}
+     {t:"Being someone’s younger sibling", ok:true, why:"You don’t choose your birth order, so it’s an ascribed status."},
+     {t:"Being a licensed pilot", why:"A pilot gets a license through training and tests, so this status is achieved."},
+     {t:"Being an elected mayor", why:"A mayor has to win an election, so this status is achieved."},
+     {t:"Being a university graduate", why:"You become a graduate by studying, so this status is achieved."}
    ]},
    {id:"e2u2-q23", lesson:"e2u2-l10", level:3, q:"Lucía is a principal. She must support her staff’s wellbeing while also enforcing strict new performance targets on them. Separately, her mother is in hospital on the day of a school inspection. Which is which?", options:[
-     {t:"The staff dilemma is role strain; the hospital clash is role conflict.", ok:true, why:"Supporting and pressuring staff are both demands of one status (principal): role strain. Daughter and principal are two statuses with clashing demands: role conflict."},
-     {t:"Both are role conflict.", why:"Only the second involves two different statuses. The first is tension inside one status."},
-     {t:"Both are role strain.", why:"The hospital clash involves two statuses (daughter and principal), which makes it role conflict."},
-     {t:"The staff dilemma is role conflict; the hospital clash is role strain.", why:"This reverses them. Conflict is between statuses; strain is within one."}
+     {t:"The staff dilemma is role strain; the hospital clash is role conflict.", ok:true, why:"As a principal, Lucía must both support her staff and put pressure on them. Both demands come from one status, so it’s role strain. She’s also a daughter, and on inspection day her two statuses clash, so that’s role conflict."},
+     {t:"Both are role conflict.", why:"Only the second problem involves two different statuses. The first is tension inside one status."},
+     {t:"Both are role strain.", why:"The hospital clash involves two statuses (daughter and principal), so it’s role conflict."},
+     {t:"The staff dilemma is role conflict; the hospital clash is role strain.", why:"This answer has them the wrong way around. Conflict is between statuses, and strain is within one."}
    ]},
    {id:"e2u2-q24", lesson:"e2u2-l10", level:2, q:"After winning an international award, a novelist finds that people introduce her only as “the famous writer”, whatever the setting. Which concept fits?", options:[
-     {t:"Master status", ok:true, why:"Fame has become the status that overshadows all her others in how people see her."},
-     {t:"Role strain", why:"Role strain is tension within one status’s demands, not how others perceive a person."},
-     {t:"Ascribed status", why:"An award is earned, so the status is achieved. The point is that it dominates the others."},
-     {t:"Mechanical solidarity", why:"Mechanical solidarity describes how traditional societies are held together. It is not about one person’s status."}
+     {t:"Master status", ok:true, why:"The novelist’s fame has become a status that overshadows all her others in the way people see her."},
+     {t:"Role strain", why:"Role strain is tension between the demands of one status. It isn’t about how others see a person."},
+     {t:"Ascribed status", why:"The novelist earned the award, so the status is achieved. What matters here is that it dominates the others."},
+     {t:"Mechanical solidarity", why:"Mechanical solidarity describes how traditional societies are held together. It isn’t about one person’s status."}
    ]},
    {id:"e2u2-q25", lesson:"e2u2-l13", level:2, q:"A call-center worker follows a fixed script, has every call timed and has no say in how the work is organized. Which pair of concepts best describes this job?", options:[
-     {t:"Weber’s rationalization and Marx’s alienation", ok:true, why:"The job is organized for speed and counting (rationalization). It takes away the worker’s control over the process (alienation)."},
-     {t:"Mechanical solidarity and xenocentrism", why:"Mechanical solidarity is about likeness in traditional societies. Xenocentrism is liking other cultures better. Neither describes the job."},
-     {t:"Cultural lag and diffusion", why:"These concern cultural change, not the organization of work."},
-     {t:"Ascribed status and folkways", why:"Neither explains the scripted, timed, controlled nature of the work."}
+     {t:"Weber’s rationalization and Marx’s alienation", ok:true, why:"The job is organized for speed and counting, which is rationalization. The worker loses control over the process, which is alienation."},
+     {t:"Mechanical solidarity and xenocentrism", why:"Mechanical solidarity is about likeness in traditional societies, and xenocentrism means liking other cultures better. Neither describes the job."},
+     {t:"Cultural lag and diffusion", why:"Cultural lag and diffusion are about how culture changes, not about how work is organized."},
+     {t:"Ascribed status and folkways", why:"The work is scripted, timed and controlled. Neither ascribed status nor folkways can explain that."}
    ]},
    {id:"e2u2-q26", lesson:"e2u2-l10", level:1, q:"In Goffman’s dramaturgy, what is the **back stage**?", options:[
-     {t:"Where people relax and drop their performance for others", ok:true, why:"People relax, prepare and drop the performance they give to audiences. Back stage is out of the audience’s sight, like a restaurant kitchen or a staff room."},
-     {t:"The place where the main performance for an audience happens", why:"That is the front stage."},
-     {t:"A status that you are born into", why:"That is an ascribed status. Back stage is a place out of the audience’s view."},
-     {t:"The audience watching a performance", why:"The audience watches the front stage. Back stage is where performers are away from the audience."}
+     {t:"Where people relax and drop their performance for others", ok:true, why:"Back stage is out of the audience’s sight, like a restaurant kitchen or a staff room. People can relax, prepare and drop the performance they give to others."},
+     {t:"The place where the main performance for an audience happens", why:"The main performance happens on the front stage."},
+     {t:"A status that you are born into", why:"A status that you’re born into is an ascribed status. Back stage is a place out of the audience’s view."},
+     {t:"The audience watching a performance", why:"The audience watches the front stage. When performers are back stage, they’re away from the audience."}
    ]},
    {id:"e2u2-q27", lesson:"e2u2-l9", level:3, q:"Someone says: “Money is socially constructed, so it isn’t real.” What is the best reply?", options:[
-     {t:"Money rests on shared agreement, which has real effects.", ok:true, why:"People collectively agree to treat money as valuable. That agreement has very real consequences, so constructed does not mean unreal. Berger and Luckmann’s point is that constructed institutions become objective realities that shape lives."},
-     {t:"They’re right: anything socially constructed can be ignored.", why:"Try ignoring rent or prices. Constructed institutions constrain people as firmly as physical facts."},
-     {t:"Money is not socially constructed; it is a natural object.", why:"Banknotes are paper and bank balances are data. Their value depends entirely on shared agreement."},
-     {t:"Only physical objects can be real.", why:"Laws, languages and institutions are not physical objects but clearly have real effects."}
+     {t:"Money rests on shared agreement, which has real effects.", ok:true, why:"Money is valuable because people agree to treat it that way, and this agreement has very real consequences. Berger and Luckmann point out that constructed institutions become objective realities that shape lives."},
+     {t:"They’re right: anything socially constructed can be ignored.", why:"Try ignoring rent or prices. Constructed institutions limit what people can do as firmly as physical facts."},
+     {t:"Money is not socially constructed; it is a natural object.", why:"Banknotes are paper, and bank balances are data. They only have value because people agree that they do."},
+     {t:"Only physical objects can be real.", why:"Laws, languages and institutions aren’t physical objects, but they clearly have real effects."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e2u2-q28", lesson:"e2u2-l4", level:1, q:"What is socialization?", options:[
      {t:"The lifelong process of learning a society’s norms, values, beliefs and roles", ok:true, why:"Socialization starts at birth and continues through every life stage."},
-     {t:"Making friends at school", why:"Peer friendships are one part of socialization, but the concept is much broader."},
-     {t:"A political system based on shared ownership", why:"That describes socialism, an economic and political system."},
+     {t:"Making friends at school", why:"Friendships with peers are one part of socialization, but the concept is much broader."},
+     {t:"A political system based on shared ownership", why:"This describes socialism, which is an economic and political system."},
      {t:"Learning only in childhood", why:"Socialization goes on all through life, for example in new jobs or after a move to another country."}
    ]},
    {id:"e2u2-q29", lesson:"e2u2-l4", level:1, q:"In Mead’s theory, what is the **generalized other**?", options:[
-     {t:"The shared expectations of society as a whole", ok:true, why:"A person learns to take these expectations into account. It is the final step in Mead’s account: seeing yourself from the viewpoint of the wider community."},
-     {t:"A person’s closest family member", why:"Particular important people are significant others, not the generalized other."},
-     {t:"The spontaneous, creative part of the self", why:"That is Mead’s “I”."},
+     {t:"The shared expectations of society as a whole", ok:true, why:"A person learns to take society’s expectations into account. This is the final step in Mead’s account, when you see yourself from the viewpoint of the wider community."},
+     {t:"A person’s closest family member", why:"Particular people who are important to you, such as close family, are called significant others. The generalized other is a different idea."},
+     {t:"The spontaneous, creative part of the self", why:"The spontaneous, creative part of the self is what Mead called the “I”."},
      {t:"A child’s best friend at school", why:"A friend is one particular person. The generalized other is the view of society as a whole."}
    ]},
    {id:"e2u2-q30", lesson:"e2u2-l4", level:2, q:"A four-year-old puts on a coat and announces, “I’m Mommy going to work,” copying her mother’s words and actions. Which of Mead’s stages is she in?", options:[
-     {t:"The play stage", ok:true, why:"Taking the role of one particular other person in pretend play is Mead’s play stage."},
-     {t:"The game stage", why:"The game stage involves understanding many roles at once and the rules connecting them, as in a team sport."},
-     {t:"The preparatory stage", why:"The preparatory stage is imitation without understanding of roles. Announcing a role shows she is taking it on."},
-     {t:"The generalized other", why:"Taking the viewpoint of society as a whole comes later."}
+     {t:"The play stage", ok:true, why:"The girl is pretending to be one particular person, her mother. Mead called this the play stage."},
+     {t:"The game stage", why:"In the game stage, a child understands many roles at once and the rules connecting them, as in a team sport."},
+     {t:"The preparatory stage", why:"In the preparatory stage, children imitate without understanding roles. This girl announces her role, which shows that she’s taking it on."},
+     {t:"The generalized other", why:"Children learn to take the viewpoint of society as a whole at a later stage."}
    ]},
    {id:"e2u2-q31", lesson:"e2u2-l4", level:3, q:"Imagine a website that says: “Twins separated at birth both became firefighters, which proves careers are genetic.” What is the main problem with this claim?", options:[
-     {t:"One case can’t establish a general rule about careers.", ok:true, why:"You need large studies with comparison groups. Even those estimate contributions, not total causes. Single cases are weak evidence. Twin studies describe variation in populations, not fixed destinies."},
-     {t:"Twins can never be studied scientifically, so the story means nothing.", why:"Twin studies are a legitimate method. The problem is drawing a sweeping conclusion from one case."},
-     {t:"Careers are entirely random.", why:"That is a different overclaim. Careers reflect many social and personal factors."},
-     {t:"Firefighting is a folkway.", why:"Irrelevant: folkways are customs, and this question is about evidence."}
+     {t:"One case can’t establish a general rule about careers.", ok:true, why:"A single case is weak evidence. You need large studies with comparison groups, and even those only estimate how much genes contribute. Twin studies describe variation in populations, not fixed destinies."},
+     {t:"Twins can never be studied scientifically, so the story means nothing.", why:"Twin studies are a legitimate method. The problem is that the website draws a sweeping conclusion from one case."},
+     {t:"Careers are entirely random.", why:"This claim goes too far in a different way. Careers reflect many social and personal factors."},
+     {t:"Firefighting is a folkway.", why:"Folkways are customs, and this question is about evidence."}
    ]},
    {id:"e2u2-q32", lesson:"e2u2-l4", level:2, q:"Why is the Bucharest Early Intervention Project stronger evidence about the effects of care than single cases of children raised in isolation?", options:[
-     {t:"Children were randomly assigned to different types of care.", ok:true, why:"Children went either to foster care or institutional care, so differences can be linked to the type of care. Random assignment rules out many other explanations that single cases can’t."},
-     {t:"It studied only one child, in great detail, over many years.", why:"It studied 136 children; studying one child would be a case study, which is weaker for causal claims."},
-     {t:"It involved no children at all, only animals.", why:"It studied children in Romanian institutions. Harlow’s studies used monkeys."},
-     {t:"It proved that genes don’t matter.", why:"It showed that care environments matter a lot; it didn’t claim genes are irrelevant."}
+     {t:"Children were randomly assigned to different types of care.", ok:true, why:"Children went either to foster care or to institutional care, so differences can be linked to the type of care. Random assignment rules out many other explanations, and single cases can’t do that."},
+     {t:"It studied only one child, in great detail, over many years.", why:"The project studied 136 children. If you study one child, it’s a case study, which is weaker for causal claims."},
+     {t:"It involved no children at all, only animals.", why:"The project studied children in Romanian institutions. Harlow’s studies used monkeys."},
+     {t:"It proved that genes don’t matter.", why:"The project showed that care environments matter a lot, but it didn’t claim that genes are irrelevant."}
    ]},
    {id:"e2u2-q33", lesson:"e2u2-l11", level:2, q:"Teachers praise students for being punctual, quiet and obedient, though none of these is on the official syllabus. What is this called?", options:[
-     {t:"The hidden curriculum", ok:true, why:"Schools teach norms and values informally alongside formal subjects."},
-     {t:"Anticipatory socialization", why:"That is preparing for a future role. The hidden curriculum is the unofficial teaching of norms in school."},
-     {t:"A total institution", why:"Ordinary day schools don’t cut students off from wider society under total control."},
-     {t:"Cultural lag", why:"Cultural lag concerns norms trailing technology."}
+     {t:"The hidden curriculum", ok:true, why:"Schools teach norms and values like these informally, alongside the formal subjects."},
+     {t:"Anticipatory socialization", why:"Anticipatory socialization means preparing for a future role. This question is about norms that a school teaches unofficially."},
+     {t:"A total institution", why:"A total institution cuts people off from wider society and controls their whole life. Ordinary day schools don’t."},
+     {t:"Cultural lag", why:"Cultural lag means that norms trail behind technology."}
    ]},
    {id:"e2u2-q34", lesson:"e2u2-l11", level:3, q:"On his first day in prison, Tomás’s own clothes and belongings are taken. He gets a uniform and an ID number, and staff set every hour of his day. Which concepts fit best?", options:[
-     {t:"Resocialization in a total institution, starting with a degradation ceremony", ok:true, why:"Stripping away the old identity on entry (a degradation ceremony) starts resocialization in a total institution, where one authority controls daily life."},
-     {t:"Anticipatory socialization by his peer group", why:"He is not preparing for a future role; he is being remade inside one. And staff, not friends, are doing it."},
-     {t:"Cultural relativism and diffusion", why:"These concern understanding cultures and the spread of practices, not a change of identity inside an institution."},
-     {t:"The looking-glass self and the play stage", why:"These describe self-image and childhood development, not the remaking of identity in an institution."}
+     {t:"Resocialization in a total institution, starting with a degradation ceremony", ok:true, why:"The prison strips away Tomás’s old identity when he enters, which is called a degradation ceremony. It’s the start of resocialization in a total institution, where one authority controls daily life."},
+     {t:"Anticipatory socialization by his peer group", why:"Tomás isn’t preparing for a future role, because he’s already being remade inside one. And staff, not friends, are doing it."},
+     {t:"Cultural relativism and diffusion", why:"Cultural relativism is about understanding cultures, and diffusion is about how practices spread. Neither is about a change of identity inside an institution."},
+     {t:"The looking-glass self and the play stage", why:"These concepts describe self-image and childhood development. They don’t explain how an institution remakes someone’s identity."}
    ]},
    {id:"e2u2-q35", lesson:"e2u2-l11", level:2, q:"Before moving abroad for a new job, Sione takes language classes and watches videos about daily life in his new city. What is this?", options:[
-     {t:"Anticipatory socialization", ok:true, why:"Preparing for a role, and a way of life, before you have it is anticipatory socialization."},
-     {t:"Resocialization", why:"Resocialization replaces old norms after a big change. Sione hasn’t moved yet; he is preparing."},
-     {t:"A degradation ceremony", why:"That strips away an old identity on entry to a total institution. Sione is choosing to learn."},
-     {t:"Role strain", why:"Role strain is tension within the demands of one status, not preparing for a new one."}
+     {t:"Anticipatory socialization", ok:true, why:"Sione is preparing for a role, and a way of life, before he has it. This is anticipatory socialization."},
+     {t:"Resocialization", why:"Resocialization replaces old norms after a big change. Sione hasn’t moved yet, so he’s still preparing."},
+     {t:"A degradation ceremony", why:"A degradation ceremony strips away an old identity when someone enters a total institution. Sione is choosing to learn."},
+     {t:"Role strain", why:"Role strain is tension between the demands of one status. Sione is preparing for a new one."}
    ]},
    {id:"e2u2-q36", lesson:"e2u2-l4", level:1, q:"What did Carol Gilligan argue in *In a Different Voice* (1982)?", options:[
-     {t:"Kohlberg’s male-based theory overlooked a care perspective.", ok:true, why:"Gilligan argued for a care perspective, based on relationships and duty to others, alongside justice. She also criticized Kohlberg’s all-male samples."},
-     {t:"Moral reasoning is entirely genetic and can’t be changed by upbringing.", why:"Gilligan focused on socialization and perspectives, not genetics."},
-     {t:"Babies need comfort and contact as well as food.", why:"That is what Harlow’s monkey studies suggested, not Gilligan’s argument."},
-     {t:"The self has an “I” and a “me”.", why:"That is Mead’s theory."}
+     {t:"Kohlberg’s male-based theory overlooked a care perspective.", ok:true, why:"Gilligan argued for a care perspective, based on relationships and duty to others, alongside justice. She also criticized Kohlberg for studying only males."},
+     {t:"Moral reasoning is entirely genetic and can’t be changed by upbringing.", why:"Gilligan wrote about socialization and perspectives, not genetics."},
+     {t:"Babies need comfort and contact as well as food.", why:"Harlow’s monkey studies suggested this. It wasn’t Gilligan’s argument."},
+     {t:"The self has an “I” and a “me”.", why:"The “I” and the “me” come from Mead’s theory."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e2u2-q37", lesson:"e2u2-l5", level:1, q:"Which is a **primary** group?", options:[
-     {t:"A group of close friends who have supported each other for years", ok:true, why:"Small, long-lasting and emotionally close: a primary group."},
-     {t:"Passengers who wait at the same bus stop every morning on their way to work", why:"They don’t interact or share identity: an aggregate, not a group."},
-     {t:"A company’s accounts department", why:"Organized around tasks: a secondary group."},
-     {t:"Everyone born in the same year", why:"Sharing a trait without connection makes a category, not a group."}
+     {t:"A group of close friends who have supported each other for years", ok:true, why:"The group is small, long-lasting and emotionally close, so it’s a primary group."},
+     {t:"Passengers who wait at the same bus stop every morning on their way to work", why:"The passengers don’t interact or share an identity, so they’re an aggregate, not a group."},
+     {t:"A company’s accounts department", why:"The department is organized around tasks, so it’s a secondary group."},
+     {t:"Everyone born in the same year", why:"These people share a trait but have no connection, so they’re a category, not a group."}
    ]},
    {id:"e2u2-q38", lesson:"e2u2-l5", level:2, q:"A young doctor judges her own success by comparing herself with senior consultants she admires. For her, the consultants are a…", options:[
-     {t:"Reference group", ok:true, why:"A group you use as a standard to evaluate yourself is a reference group."},
+     {t:"Reference group", ok:true, why:"The doctor uses the consultants as a standard to evaluate herself, so they’re her reference group."},
      {t:"Out-group", why:"An out-group is one you don’t belong to and may feel rivalry toward. She admires them as a standard."},
-     {t:"Primary group", why:"A primary group is a close emotional group like family. Admiration from a distance doesn’t make one."},
-     {t:"Dyad", why:"A dyad is a two-person group."}
+     {t:"Primary group", why:"A primary group is a close emotional group like a family. The doctor admires the consultants from a distance, which isn’t enough."},
+     {t:"Dyad", why:"A dyad is a group of two people."}
    ]},
    {id:"e2u2-q39", lesson:"e2u2-l5", level:2, q:"Two roommates always disagree about cleaning. When a third person moves in, she starts settling their disputes. What did Simmel say about this kind of change?", options:[
-     {t:"A third person can settle disputes, but two can also team up against the third.", ok:true, why:"A triad allows a third person to mediate. It also lets two people team up against the third. Simmel noted that a third member brings new roles, such as the one who settles disputes, and new risks."},
-     {t:"Adding a third person automatically turns a primary group into a secondary group.", why:"Primary or secondary depends on the type of bond, not on going from two to three people."},
-     {t:"Triads are less stable than dyads.", why:"Simmel saw triads as more stable, since they survive one member withdrawing."},
-     {t:"Group size has no effect on interaction.", why:"Simmel’s whole point was that size transforms interaction."}
+     {t:"A third person can settle disputes, but two can also team up against the third.", ok:true, why:"Simmel noted that a third member brings new roles, such as the one who settles disputes. A third member also brings new risks, because two people can team up against the third."},
+     {t:"Adding a third person automatically turns a primary group into a secondary group.", why:"Whether a group is primary or secondary depends on the type of bond. It doesn’t change just because two people become three."},
+     {t:"Triads are less stable than dyads.", why:"Simmel saw triads as more stable, because they survive if one member leaves."},
+     {t:"Group size has no effect on interaction.", why:"Simmel argued the opposite: the size of a group transforms how people interact."}
    ]},
    {id:"e2u2-q40", lesson:"e2u2-l12", level:1, q:"In Asch’s conformity experiments, what most reduced conformity?", options:[
-     {t:"One other person disagreeing with the majority", ok:true, why:"A single ally sharply reduced conformity, as did writing answers privately."},
-     {t:"Making the lines harder to compare", why:"Asch made the correct answer obvious on purpose; harder tasks tend to increase conformity."},
-     {t:"Adding more people who gave the wrong answer", why:"A larger unanimous majority does not reduce conformity."},
-     {t:"Telling participants the study was about learning", why:"That was Milgram’s cover story, in a different study."}
+     {t:"One other person disagreeing with the majority", ok:true, why:"Conformity dropped sharply when participants had a single ally. It also dropped when they wrote their answers privately."},
+     {t:"Making the lines harder to compare", why:"Asch made the correct answer obvious on purpose. Harder tasks tend to increase conformity."},
+     {t:"Adding more people who gave the wrong answer", why:"A larger majority doesn’t reduce conformity when everyone in it gives the same wrong answer."},
+     {t:"Telling participants the study was about learning", why:"Milgram told his participants that, as a cover story, and it was a different study."}
    ]},
    {id:"e2u2-q41", lesson:"e2u2-l12", level:3, q:"In 2009, Jerry Burger repeated part of Milgram’s obedience study. He stopped at 150 volts and screened out people likely to be harmed by the stress. Why did he add these limits?", options:[
-     {t:"To protect participants, following ethics rules that the Milgram debate helped shape", ok:true, why:"Right. Deception and distress in Milgram’s studies led to stricter rules on informed consent and harm. Burger’s limits let him study obedience while reducing stress."},
-     {t:"Because giving higher shocks to real learners was illegal", why:"No real shocks were given, in either study. The learner was an actor."},
+     {t:"To protect participants, following ethics rules that the Milgram debate helped shape", ok:true, why:"The deception and distress in Milgram’s studies led to stricter rules on informed consent and harm. Burger’s limits let him study obedience while reducing stress."},
+     {t:"Because giving higher shocks to real learners was illegal", why:"Nobody got real shocks in either study. The learner was an actor."},
      {t:"Because Milgram’s results had been proven false", why:"Burger’s results were close to Milgram’s: about 70% were ready to continue past 150 volts."},
      {t:"To make people less likely to obey", why:"The limits were there to protect participants, not to change how many obeyed."}
    ]},
    {id:"e2u2-q42", lesson:"e2u2-l12", level:3, q:"A charity’s small board of old friends agrees quickly on every plan. They call outside critics “jealous”, and a member who doubts a risky investment says nothing to keep the peace. The investment loses most of the charity’s savings. Which concept best explains how the decision was made?", options:[
-     {t:"Groupthink", ok:true, why:"A close group that values agreement over judgment, with self-censorship and dismissive views of outsiders, shows Janis’s signs of groupthink."},
-     {t:"Cultural lag", why:"Cultural lag is norms trailing technology, not a flawed group decision."},
-     {t:"Laissez-faire leadership", why:"A laissez-faire leader stays hands-off. The problem here is a close group that values agreement over careful judgment."},
-     {t:"Organic solidarity", why:"Organic solidarity is how interdependent modern societies hold together."}
+     {t:"Groupthink", ok:true, why:"The board is a close group that values agreement over judgment. One member keeps quiet about a doubt, and the others dismiss outsiders. Janis described these as signs of groupthink."},
+     {t:"Cultural lag", why:"Cultural lag means that norms trail behind technology. This case is about a group’s bad decision."},
+     {t:"Laissez-faire leadership", why:"A laissez-faire leader stays hands-off. The problem here is that a close group values agreement over careful judgment."},
+     {t:"Organic solidarity", why:"Organic solidarity explains how modern societies hold together because people depend on each other. It doesn’t explain a bad decision."}
    ]},
    {id:"e2u2-q43", lesson:"e2u2-l13", level:2, q:"Kenji joins a hiking club because he loves the mountains; there is no pay. In Etzioni’s terms, what kind of organization is it?", options:[
      {t:"Normative", ok:true, why:"People join normative (voluntary) organizations for shared interests or values. The rewards are not material."},
      {t:"Utilitarian", why:"People join utilitarian organizations for pay or other material rewards, such as wages or qualifications."},
-     {t:"Coercive", why:"Coercive organizations are ones people are forced into, such as prisons."},
+     {t:"Coercive", why:"People are forced into coercive organizations, such as prisons."},
      {t:"Total institution", why:"A total institution controls all of life under one authority. A hiking club doesn’t."}
    ]},
    {id:"e2u2-q44", lesson:"e2u2-l13", level:1, q:"Which is **not** one of the features of Weber’s ideal-type bureaucracy?", options:[
-     {t:"Decisions based on personal friendships and family ties", ok:true, why:"Weber’s bureaucracy is impersonal. Decisions follow rules, not personal ties. This option says the opposite."},
+     {t:"Decisions based on personal friendships and family ties", ok:true, why:"Weber’s bureaucracy is impersonal, so decisions follow rules and not personal ties. This option says the opposite."},
      {t:"A hierarchy in which each office answers to a higher one", why:"A clear chain of command is one of Weber’s core features."},
-     {t:"Explicit written rules that apply to everyone in the same way", why:"Standardized written rules are a core feature."},
-     {t:"A clear division of labor", why:"Specialized roles are a core feature."}
+     {t:"Explicit written rules that apply to everyone in the same way", why:"Standardized written rules are one of Weber’s core features."},
+     {t:"A clear division of labor", why:"Specialized roles are one of Weber’s core features."}
    ]},
    {id:"e2u2-q45", lesson:"e2u2-l13", level:3, q:"A hospital starts rating doctors mainly by how many patients they see per hour, rather than how well the patients recover. Which principle of McDonaldization is this, and what risk does Ritzer warn about?", options:[
-     {t:"Calculability; the irrationality of rationality", ok:true, why:"Judging by quantity over quality is calculability. Ritzer warns that such systems can give irrational results, such as rushed visits that bring patients back sicker."},
-     {t:"Predictability; cultural lag", why:"Predictability means sameness everywhere. Cultural lag means technology moves faster than norms. Neither fits counting patients."},
-     {t:"Control; groupthink", why:"Control replaces human judgment with rules or machines. Groupthink is a group decision problem. Counting patients is calculability."},
-     {t:"Efficiency; the iron rule of oligarchy in large organizations", why:"Efficiency is the fastest route to a result, and oligarchy is power in a few hands. The key feature here is quantity over quality."}
+     {t:"Calculability; the irrationality of rationality", ok:true, why:"The hospital judges by quantity instead of quality, which is calculability. Ritzer warns that such systems can give irrational results, such as rushed visits that bring patients back sicker."},
+     {t:"Predictability; cultural lag", why:"Predictability means that things are the same everywhere, and cultural lag means that technology moves faster than norms. Neither fits counting patients."},
+     {t:"Control; groupthink", why:"Control replaces human judgment with rules or machines, and groupthink is a problem with group decisions. Counting patients is calculability."},
+     {t:"Efficiency; the iron rule of oligarchy in large organizations", why:"Efficiency is the fastest route to a result, and oligarchy is power in a few hands. This hospital puts quantity over quality."}
    ]},
    /* ---- Added in the December 2026 redo ---- */
    {id:"e2u2-q46", lesson:"e2u2-l1", level:1, q:"What is the difference between culture and society?", options:[
-     {t:"Society is the people who share a way of life; culture is that way of life.", ok:true, why:"Right. A society is a group of people living under shared rules; culture is their learned, shared way of life."},
-     {t:"Culture means the arts, such as music and painting; society means everything else.", why:"In sociology, culture means a whole way of life, from greetings to beliefs, not only the arts."},
+     {t:"Society is the people who share a way of life; culture is that way of life.", ok:true, why:"A society is a group of people living under shared rules. Culture is the way of life that they learn and share."},
+     {t:"Culture means the arts, such as music and painting; society means everything else.", why:"In sociology, culture means a whole way of life, from greetings to beliefs, and the arts are only one part of it."},
      {t:"Culture is inborn; society is learned.", why:"Culture is learned. Almost none of it is inborn."},
-     {t:"They mean exactly the same thing.", why:"They are closely linked but different: one is the people, the other is their way of life."}
+     {t:"They mean exactly the same thing.", why:"Culture and society are closely linked but different. Society is the people, and culture is their way of life."}
    ]},
    {id:"e2u2-q47", lesson:"e2u2-l1", level:2, q:"Language, personal names and funeral rites appear in every known society, but in very different forms. What are they called?", options:[
-     {t:"Cultural universals", ok:true, why:"Features found in every known society are cultural universals. The category is universal; its content varies."},
+     {t:"Cultural universals", ok:true, why:"Features found in every known society are called cultural universals. The feature itself appears everywhere, but its form varies."},
      {t:"Ideal culture", why:"Ideal culture is what a society says it values. The question is about features found in every society."},
      {t:"Cultural relativism", why:"Cultural relativism is a way of understanding other cultures in their own context. The question is about features found in every society."},
      {t:"Real culture", why:"Real culture is what people actually do, compared with what they say. The question is about features found everywhere."}
    ]},
    {id:"e2u2-q48", lesson:"e2u2-l1", level:3, q:"Imagine a travel blog that says: “The language of this island has no word for ‘hurry’, so people there can’t understand deadlines.” What is the best response?", options:[
-     {t:"Lacking a word doesn’t mean lacking the idea, and evidence doesn’t support the claim.", ok:true, why:"Right. The blog relies on the strong version of the Sapir–Whorf hypothesis. Evidence supports only small effects of language on thought. People can understand ideas their language has no single word for."},
-     {t:"The blog is right: language decides what people can think.", why:"That is the strong (determinist) version, which researchers reject."},
+     {t:"Lacking a word doesn’t mean lacking the idea, and evidence doesn’t support the claim.", ok:true, why:"The blog relies on the strong version of the Sapir–Whorf hypothesis. Evidence supports only small effects of language on thought. People can understand ideas even if their language has no single word for them."},
+     {t:"The blog is right: language decides what people can think.", why:"This is the strong (determinist) version, which researchers reject."},
      {t:"The blog is right, because the weak version says the same thing.", why:"The weak version says language can nudge some attention and memory. It doesn’t say people can’t understand an idea."},
-     {t:"The blog is wrong only because every language in the world has its own word for “hurry”.", why:"The problem isn’t whether the word exists; it’s the leap from a missing word to a missing idea."}
+     {t:"The blog is wrong only because every language in the world has its own word for “hurry”.", why:"It doesn’t matter whether the word exists in every language. The blog’s mistake is to jump from a missing word to a missing idea."}
    ]},
    {id:"e2u2-q49", lesson:"e2u2-l6", level:1, q:"What is a sanction?", options:[
-     {t:"A reaction that rewards following a norm or punishes breaking it", ok:true, why:"Right. Sanctions can be positive or negative, formal or informal."},
-     {t:"A written rule made by the state that tells people what they must not do", why:"That is a law, a kind of formal norm. A sanction is the reaction to following or breaking a norm."},
+     {t:"A reaction that rewards following a norm or punishes breaking it", ok:true, why:"Sanctions can be positive or negative, formal or informal."},
+     {t:"A written rule made by the state that tells people what they must not do", why:"A written rule made by the state is a law, which is a kind of formal norm. A sanction is the reaction when someone follows or breaks a norm."},
      {t:"Only a punishment given by a court", why:"Courts give formal negative sanctions, but a smile or praise is a sanction too."},
      {t:"A value that a whole society shares", why:"A value is an idea of what matters. A sanction is a reaction to behavior."}
    ]},
    {id:"e2u2-q50", lesson:"e2u2-l6", level:2, q:"Lucía tells a friend’s secret to others. No rule or law forbids it, but her friends are deeply hurt and stop trusting her. What kind of norm did she break, and what kind of sanction followed?", options:[
-     {t:"One of the mores; a negative informal sanction", ok:true, why:"Keeping a friend’s secret carries moral weight, so it is one of the mores. Losing her friends’ trust is a punishment from people, not from an official body."},
-     {t:"A folkway; a positive formal sanction", why:"The strong hurt shows moral weight, so it is more than a folkway. And losing trust is a punishment, not a reward."},
+     {t:"One of the mores; a negative informal sanction", ok:true, why:"Keeping a friend’s secret carries moral weight, so the norm is one of the mores. Losing her friends’ trust is a punishment, and it comes from people, not from an official body."},
+     {t:"A folkway; a positive formal sanction", why:"Lucía’s friends are deeply hurt, so the norm has moral weight and is more than a folkway. And losing trust is a punishment, not a reward."},
      {t:"A law; a negative formal sanction", why:"No law forbids it, and no official body punished her."},
-     {t:"A formal norm; a negative informal sanction", why:"The sanction is right, but the norm is unwritten, so it is informal, not formal."}
+     {t:"A formal norm; a negative informal sanction", why:"You have the right sanction, but the norm is unwritten, so it’s informal, not formal."}
    ]},
    {id:"e2u2-q51", lesson:"e2u2-l6", level:3, q:"Ana feels guilty for taking an extra free sample at a store, even though nobody saw her. What does this show about norms?", options:[
-     {t:"She has internalized the norm, so she sanctions herself.", ok:true, why:"Right. Internalized norms become part of how we feel, so guilt works as an inner sanction even when nobody is watching."},
-     {t:"The norm is a law, so she fears a fine.", why:"No law is involved, and nobody saw her. Her guilt comes from inside."},
-     {t:"Norms only work when someone is watching.", why:"Her guilt shows the opposite: internalized norms work without an audience."},
-     {t:"It is only a folkway, so her guilt makes no sense.", why:"Even a small norm can be internalized. Her guilt shows that the norm has become part of how she feels."}
+     {t:"She has internalized the norm, so she sanctions herself.", ok:true, why:"Internalized norms become part of how we feel, so guilt works as an inner sanction even when nobody is watching."},
+     {t:"The norm is a law, so she fears a fine.", why:"There’s no law in this example, and nobody saw Ana. Her guilt comes from inside."},
+     {t:"Norms only work when someone is watching.", why:"Ana’s guilt shows the opposite. Once people have internalized a norm, it works without an audience."},
+     {t:"It is only a folkway, so her guilt makes no sense.", why:"Even a small norm can be internalized. Ana’s guilt shows that the norm has become part of how she feels."}
    ]},
    {id:"e2u2-q52", lesson:"e2u2-l7", level:1, q:"What does cultural relativism ask a researcher to do first?", options:[
-     {t:"Understand a practice by the standards and circumstances of its own culture", ok:true, why:"Right. Relativism is a method: understand first, then evaluate with evidence if needed."},
-     {t:"Accept that every practice is equally good", why:"That is moral relativism, which many scholars reject. The method only asks you to understand before judging."},
-     {t:"Compare the practice with how things are done in the researcher’s own country", why:"Using your own culture as the standard is ethnocentrism, which relativism tries to avoid."},
-     {t:"Adopt the practice personally", why:"Understanding a practice doesn’t mean taking it up."}
+     {t:"Understand a practice by the standards and circumstances of its own culture", ok:true, why:"Relativism is a method. You understand the practice first, and then you can evaluate it with evidence if you need to."},
+     {t:"Accept that every practice is equally good", why:"This is moral relativism, which many scholars reject. The method only asks you to understand before judging."},
+     {t:"Compare the practice with how things are done in the researcher’s own country", why:"If you use your own culture as the standard, it’s ethnocentrism, which relativism tries to avoid."},
+     {t:"Adopt the practice personally", why:"You can understand a practice without taking it up yourself."}
    ]},
    {id:"e2u2-q53", lesson:"e2u2-l7", level:2, q:"Kwame returns home after five years abroad. Customs he grew up with now feel strange, and he feels out of place for several weeks. What is this?", options:[
-     {t:"Reverse culture shock", ok:true, why:"Feeling unfamiliar with your own culture after returning home is reverse culture shock."},
-     {t:"Xenocentrism", why:"Xenocentrism is believing another culture is better. Kwame feels out of place; he isn’t ranking cultures."},
-     {t:"Cultural imperialism", why:"Cultural imperialism is forcing one culture on another people. Nothing is being forced here."},
-     {t:"Ideal culture versus real culture", why:"That is a gap between what a society says it values and what people do. Kwame’s problem is feeling out of place at home."}
+     {t:"Reverse culture shock", ok:true, why:"Kwame’s own culture feels unfamiliar after he returns home. This is called reverse culture shock."},
+     {t:"Xenocentrism", why:"Xenocentrism is the belief that another culture is better. Kwame feels out of place, but he isn’t ranking cultures."},
+     {t:"Cultural imperialism", why:"Cultural imperialism means forcing one culture on another people. Nobody is forcing a culture on Kwame."},
+     {t:"Ideal culture versus real culture", why:"Ideal and real culture differ when a society says it values one thing and people do another. Kwame’s problem is that he feels out of place at home."}
    ]},
    {id:"e2u2-q54", lesson:"e2u2-l7", level:3, q:"Suppose a study finds that international students who had friends and spoke the local language adjusted faster than the usual culture shock model predicts. What does this suggest?", options:[
-     {t:"The phases are a common pattern, not a fixed schedule; support and skills matter.", ok:true, why:"Right. Support and skills change how people adjust. Research finds the neat curve fits some people and not others, and factors such as language and support matter."},
-     {t:"These students did not really move to a new culture.", why:"They did. They had resources that helped them adjust."},
+     {t:"The phases are a common pattern, not a fixed schedule; support and skills matter.", ok:true, why:"Research finds that the neat curve fits some people and not others. Factors such as language skills and support change how people adjust."},
+     {t:"These students did not really move to a new culture.", why:"These students did move to a new culture. They had friends and language skills that helped them adjust."},
      {t:"Culture shock only affects people who can’t speak the local language, so these students skipped it.", why:"Language skills help, but people who speak the language can still feel culture shock."},
-     {t:"The model is wrong, so culture shock doesn’t exist.", why:"Many people do feel it. The study shows its timing and strength vary."}
+     {t:"The model is wrong, so culture shock doesn’t exist.", why:"Many people do feel culture shock. The study shows that its timing and strength vary."}
    ]},
    {id:"e2u2-q55", lesson:"e2u2-l2", level:1, q:"What did Pierre Bourdieu mean by cultural capital?", options:[
-     {t:"Knowledge of prestigious culture that helps people show and pass on status", ok:true, why:"Right. It can also pass on advantages. Knowing which art, music or manners count as “refined” can help families signal status and help their children, for example at school."},
-     {t:"The money a country earns when tourists visit its museums and festivals", why:"That is an economic idea. Bourdieu’s cultural capital is about taste and knowledge."},
+     {t:"Knowledge of prestigious culture that helps people show and pass on status", ok:true, why:"If you know which art, music or manners count as “refined”, you can signal your status. Families can also use this knowledge to pass on advantages to their children, for example at school."},
+     {t:"The money a country earns when tourists visit its museums and festivals", why:"This is an economic idea. Bourdieu’s cultural capital is about taste and knowledge."},
      {t:"The capital city where a culture began", why:"The word “capital” here means a resource, like money, not a city."},
-     {t:"The number of museums in a society", why:"Cultural capital belongs to people and families, not to a count of buildings."}
+     {t:"The number of museums in a society", why:"People and families have cultural capital. You can’t measure it by counting buildings."}
    ]},
    {id:"e2u2-q56", lesson:"e2u2-l2", level:2, q:"A group of neighbors grow vegetables on rooftops, share seeds and use their own gardening slang. They all have ordinary jobs. Which term fits best?", options:[
-     {t:"A subculture", ok:true, why:"They add a shared hobby, style and vocabulary while taking part in mainstream life: a subculture."},
-     {t:"A counterculture", why:"A counterculture rejects major mainstream values. These neighbors don’t."},
+     {t:"A subculture", ok:true, why:"The neighbors share a hobby, a style and a vocabulary, and they still take part in mainstream life. That makes them a subculture."},
+     {t:"A counterculture", why:"A counterculture rejects major mainstream values, and these neighbors don’t."},
      {t:"High culture", why:"High culture is elite, prestigious culture such as opera. Rooftop gardening isn’t defined by prestige."},
-     {t:"Cultural capital", why:"Cultural capital is knowledge of prestigious culture that helps people show status. These neighbors share a hobby; prestige isn’t the point."}
+     {t:"Cultural capital", why:"Cultural capital is knowledge of prestigious culture that helps people show status. These neighbors share a hobby and aren’t doing it for prestige."}
    ]},
    {id:"e2u2-q57", lesson:"e2u2-l2", level:3, q:"A sociologist studies a country’s school graduation ceremonies. She asks what the speeches and gowns mean to students from different backgrounds. Which lens is she using?", options:[
-     {t:"Symbolic interactionism", ok:true, why:"Asking what a practice means to the people taking part, in everyday interaction, is the symbolic interactionist question."},
+     {t:"Symbolic interactionism", ok:true, why:"Symbolic interactionists ask what a practice means to the people taking part, in everyday interaction."},
      {t:"Functionalism", why:"A functionalist would ask what the ceremony does for society as a whole."},
      {t:"Conflict theory", why:"A conflict theorist would ask whose interests the ceremony serves, or how it reflects inequality."},
      {t:"Cultural relativism", why:"Cultural relativism is a method for understanding other cultures. It isn’t one of the three lenses."}
    ]},
    {id:"e2u2-q58", lesson:"e2u2-l3", level:1, q:"In Lenski’s scheme, what most clearly made cities, states and sharp class divisions possible?", options:[
-     {t:"Large food surpluses from agriculture with plows and irrigation", ok:true, why:"Right. A big surplus could feed specialists such as priests, soldiers and officials, and whoever controlled it gained power."},
+     {t:"Large food surpluses from agriculture with plows and irrigation", ok:true, why:"A big surplus could feed specialists such as priests, soldiers and officials, and whoever controlled it gained power."},
      {t:"Hunting larger animals", why:"Hunter-gatherer groups had little surplus and were relatively equal."},
      {t:"The invention of the internet", why:"Cities, states and classes appeared thousands of years before any modern technology."},
      {t:"Herding reindeer", why:"Pastoral societies created some surplus and trade, but large cities and states came with agriculture."}
    ]},
    {id:"e2u2-q59", lesson:"e2u2-l3", level:2, q:"Durkheim warned that when shared norms weaken during fast social change, people may no longer know what is expected of them. What did he call this?", options:[
-     {t:"Anomie", ok:true, why:"Right. Anomie is a state of normlessness, which Durkheim linked to fast change."},
+     {t:"Anomie", ok:true, why:"Anomie is a state of normlessness, and Durkheim linked it to fast change."},
      {t:"Alienation", why:"Alienation is Marx’s idea about workers being cut off from their work and its products."},
-     {t:"Organic solidarity", why:"Organic solidarity is unity through interdependence, the opposite of norms breaking down."},
-     {t:"A surplus", why:"A surplus is more food or goods than people need to survive. It isn’t about norms weakening."}
+     {t:"Organic solidarity", why:"In organic solidarity, people are united because they depend on each other. Norms breaking down is the opposite."},
+     {t:"A surplus", why:"A surplus is more food or goods than people need to survive. It has nothing to do with weaker norms."}
    ]},
    {id:"e2u2-q60", lesson:"e2u2-l3", level:2, q:"A coastal country’s economy is mostly tourism, banking and software, but it buys almost all its clothes and electronics from factories abroad. What does this show about the label “postindustrial”?", options:[
-     {t:"A service economy in one place can depend on factories in another.", ok:true, why:"Right. Manufacturing hasn’t disappeared; much of it moved to other countries."},
-     {t:"The country has gone back to being agricultural, because it has no factories.", why:"Nothing here is about farming. It is a service economy that relies on imported goods."},
-     {t:"Factories no longer exist anywhere.", why:"They exist; they are in other countries."},
+     {t:"A service economy in one place can depend on factories in another.", ok:true, why:"Manufacturing hasn’t disappeared, but much of it has moved to other countries."},
+     {t:"The country has gone back to being agricultural, because it has no factories.", why:"The question doesn’t mention farming. This is a service economy that relies on imported goods."},
+     {t:"Factories no longer exist anywhere.", why:"Factories do still exist. In this example, they’re in other countries."},
      {t:"The country is a pastoral society.", why:"Pastoral societies live by herding. This economy is built on services."}
    ]},
    {id:"e2u2-q61", lesson:"e2u2-l3", level:3, q:"A documentary calls a group of Hadza hunter-gatherers “a living window into the Stone Age”. What is the main problem with this description?", options:[
-     {t:"It treats people living today as if they had no history and were stuck in the past.", ok:true, why:"Right. Groups such as the Hadza live in the present, trade with neighbors, deal with states and markets, and have their own histories."},
+     {t:"It treats people living today as if they had no history and were stuck in the past.", ok:true, why:"Groups such as the Hadza live in the present, trade with neighbors, deal with states and markets, and have their own histories."},
      {t:"Hunter-gatherer societies never existed.", why:"All humans lived this way until about 10,000–12,000 years ago, and a few groups still do."},
      {t:"The Hadza are an industrial society.", why:"The Hadza do hunt and gather. The problem is the claim that they are frozen in time."},
      {t:"Nothing: types of society are a ladder from primitive to advanced.", why:"Sociologists reject the idea of a ladder of worth between types of society."}
    ]},
    {id:"e2u2-q62", lesson:"e2u2-l9", level:1, q:"What does it mean to say that something is socially constructed?", options:[
-     {t:"People created it through shared habits and agreements; it still has real effects.", ok:true, why:"Right. Constructed means made by people. It doesn’t mean fake."},
+     {t:"People created it through shared habits and agreements; it still has real effects.", ok:true, why:"“Constructed” means made by people. It doesn’t mean fake."},
      {t:"It is imaginary: people only made it up, so it has no real effects on how they live.", why:"Money and borders are constructed, and they have very real effects on people’s lives."},
-     {t:"It was built from physical materials.", why:"“Constructed” here means made by shared agreement, not built from bricks."},
-     {t:"It is found in nature without human input.", why:"Socially constructed things depend on people’s agreement; natural facts don’t."}
+     {t:"It was built from physical materials.", why:"“Constructed” here means made by shared agreement, not built from materials such as bricks."},
+     {t:"It is found in nature without human input.", why:"Socially constructed things depend on people’s agreement, and natural facts don’t."}
    ]},
    {id:"e2u2-q63", lesson:"e2u2-l9", level:2, q:"In Berger and Luckmann’s account, what happens to an institution, such as a school system, in the third step?", options:[
-     {t:"Later generations are born into it and experience it as a natural fact.", ok:true, why:"Right. First habits form, then they become institutions, then later generations take them for granted."},
-     {t:"People repeat an action until it becomes a habit.", why:"That is the first step, habitualization."},
-     {t:"Habits are written into rules and given names.", why:"That is the second step, institutionalization."},
-     {t:"The institution disappears.", why:"In their account, institutions come to feel natural and lasting, not to disappear."}
+     {t:"Later generations are born into it and experience it as a natural fact.", ok:true, why:"First people form habits, and then the habits become institutions. In the third step, later generations take them for granted."},
+     {t:"People repeat an action until it becomes a habit.", why:"This is the first step, which is called habitualization."},
+     {t:"Habits are written into rules and given names.", why:"This is the second step, which is called institutionalization."},
+     {t:"The institution disappears.", why:"In their account, institutions don’t disappear. They come to feel natural and lasting."}
    ]},
    {id:"e2u2-q64", lesson:"e2u2-l9", level:2, q:"A newspaper calls one neighborhood “dangerous”, though its crime rate is average. Businesses stop opening there, and people avoid it at night. Over time, the streets become emptier and less safe. Which idea explains this best?", options:[
-     {t:"A self-fulfilling prophecy", ok:true, why:"A false definition (“dangerous”) led people to act in ways that made it come true."},
-     {t:"Organic solidarity", why:"Organic solidarity is unity through interdependence. It doesn’t explain how a label changed the neighborhood."},
-     {t:"Cultural lag", why:"Cultural lag is norms trailing behind new technology. No new technology is involved here."},
-     {t:"Glocalization", why:"Glocalization is global things adapted locally. This is about a label shaping behavior."}
+     {t:"A self-fulfilling prophecy", ok:true, why:"The newspaper’s label (“dangerous”) was false, but it led people to act in ways that made it come true."},
+     {t:"Organic solidarity", why:"Organic solidarity means that people are united because they depend on each other. It doesn’t explain how a label changed the neighborhood."},
+     {t:"Cultural lag", why:"Cultural lag means that norms trail behind new technology. There’s no new technology in this example."},
+     {t:"Glocalization", why:"Glocalization means that global things are adapted locally. This example is about a label that shapes what people do."}
    ]},
    {id:"e2u2-q65", lesson:"e2u2-l9", level:3, q:"Why do sociologists ask whose definition of a situation becomes accepted?", options:[
-     {t:"Because some groups, such as governments, have more power to make their definitions stick.", ok:true, why:"Right. Governments, media and employers can spread their definitions widely. The Thomas theorem says definitions have real consequences, so who gets to define a situation matters."},
-     {t:"Because only experts’ definitions have consequences.", why:"Anyone’s definition can have consequences. The point is that some definitions spread more widely because of power."},
-     {t:"Because definitions never affect what happens.", why:"The Thomas theorem says the opposite: definitions are real in their consequences."},
+     {t:"Because some groups, such as governments, have more power to make their definitions stick.", ok:true, why:"Governments, media and employers can spread their definitions widely. The Thomas theorem says definitions have real consequences, so it matters who gets to define a situation."},
+     {t:"Because only experts’ definitions have consequences.", why:"Anyone’s definition can have consequences. But some definitions spread more widely because the people behind them have power."},
+     {t:"Because definitions never affect what happens.", why:"The Thomas theorem says the opposite. When people define a situation as real, it has real consequences."},
      {t:"Because every person’s definition of a situation is always exactly as influential as anyone else’s.", why:"Power is unequal, so some definitions are much more influential than others."}
    ]},
    {id:"e2u2-q66", lesson:"e2u2-l10", level:1, q:"What is the difference between a status and a role?", options:[
-     {t:"A status is a social position; a role is the behavior expected in it.", ok:true, why:"Right. “Teacher” is a status; preparing lessons and treating students fairly is the role."},
+     {t:"A status is a social position; a role is the behavior expected in it.", ok:true, why:"“Teacher” is a status. Preparing lessons and treating students fairly are part of the role."},
      {t:"A status is a high-ranking position; a role is any lower-ranking position.", why:"In sociology every position is a status, including child, customer and patient."},
      {t:"A status is chosen; a role is not.", why:"Statuses can be ascribed (not chosen) or achieved (chosen or earned)."},
-     {t:"They mean the same thing.", why:"They are linked but different: one is the position, the other is what is expected in it."}
+     {t:"They mean the same thing.", why:"Status and role are linked but different. A status is the position, and a role is what people expect of someone in it."}
    ]},
    {id:"e2u2-q67", lesson:"e2u2-l10", level:2, q:"Before a video call with a new client, Hana moves a bookshelf into view, clears away laundry and puts on a smart shirt over her pajama pants. In Goffman’s terms, what is she doing?", options:[
-     {t:"Impression management, arranging her front stage", ok:true, why:"Right. She controls what the audience sees, using props and costume, while the back stage stays out of view."},
-     {t:"Role conflict", why:"Role conflict is a clash between two statuses. Hana is preparing one performance."},
-     {t:"Role strain", why:"Role strain is clashing demands within one status. Hana is simply preparing one performance."},
+     {t:"Impression management, arranging her front stage", ok:true, why:"Hana controls what her audience sees, using props and costume, while the back stage stays out of view."},
+     {t:"Role conflict", why:"Role conflict is a clash between two statuses. Hana is only preparing one performance."},
+     {t:"Role strain", why:"Role strain means clashing demands within one status. The demands on Hana don’t clash, because she’s only preparing one performance."},
      {t:"A master status", why:"A master status overshadows a person’s other statuses. Hana is arranging what her audience sees."}
    ]},
    {id:"e2u2-q68", lesson:"e2u2-l11", level:1, q:"What is an agent of socialization?", options:[
-     {t:"A person, group or institution that teaches us our culture’s norms, values and roles", ok:true, why:"Right. Family, peers, school, workplace, religion, government and media are the main agents."},
+     {t:"A person, group or institution that teaches us our culture’s norms, values and roles", ok:true, why:"Family, peers, school, workplace, religion, government and media are the main agents."},
      {t:"A government official whose job is to check that people follow the country’s laws and rules", why:"Government is one agent, but the term covers anyone or anything that teaches culture."},
-     {t:"A stage in Mead’s theory of the self", why:"Mead’s stages describe how the self develops. Agents are who teaches us."},
-     {t:"A person who travels between cultures", why:"That describes a traveler or migrant. Agents of socialization teach culture."}
+     {t:"A stage in Mead’s theory of the self", why:"Mead’s stages describe how the self develops. Agents are the people, groups and institutions that teach us."},
+     {t:"A person who travels between cultures", why:"This describes a traveler or migrant. Agents of socialization teach culture."}
    ]},
    {id:"e2u2-q69", lesson:"e2u2-l11", level:2, q:"Many Latin American families celebrate a girl’s fifteenth birthday with a quinceañera. In sociology, what is a ceremony like this called?", options:[
-     {t:"A rite of passage", ok:true, why:"A ceremony that marks the move from one life stage to the next is a rite of passage."},
-     {t:"A degradation ceremony", why:"A degradation ceremony strips away an old identity on entry to a total institution. A quinceañera celebrates a new stage."},
-     {t:"The hidden curriculum", why:"The hidden curriculum is what schools teach without saying so."},
+     {t:"A rite of passage", ok:true, why:"A quinceañera marks the move from one life stage to the next, so it’s a rite of passage."},
+     {t:"A degradation ceremony", why:"A degradation ceremony strips away an old identity when someone enters a total institution. A quinceañera celebrates a new stage."},
+     {t:"The hidden curriculum", why:"The hidden curriculum is what schools teach without saying so. A quinceañera is a family celebration."},
      {t:"A counterculture", why:"A counterculture rejects mainstream values. A quinceañera is a widely shared tradition."}
    ]},
    {id:"e2u2-q70", lesson:"e2u2-l11", level:3, q:"A teenager’s parents teach him to save money, while the social media he watches praises spending on the latest products. What does this show?", options:[
-     {t:"Agents can teach opposite messages, and people work out their own path.", ok:true, why:"Right. Agents of socialization don’t always agree. Family and media are both agents, and here they pull in different directions."},
+     {t:"Agents can teach opposite messages, and people work out their own path.", ok:true, why:"Agents of socialization don’t always agree. Family and media are both agents, and here they pull the teenager in different directions."},
      {t:"Only the family counts as an agent of socialization, so the media’s message doesn’t matter.", why:"Media, peers, school and others are agents too."},
-     {t:"He is in a total institution.", why:"A total institution controls all of daily life. Nothing here suggests that."},
-     {t:"This is resocialization.", why:"Resocialization means unlearning old norms after a big change. He is getting two messages at once."}
+     {t:"He is in a total institution.", why:"A total institution controls all of daily life, and nobody controls this teenager’s whole life."},
+     {t:"This is resocialization.", why:"Resocialization means unlearning old norms after a big change. The teenager is getting two messages at once."}
    ]},
    {id:"e2u2-q71", lesson:"e2u2-l5", level:1, q:"What makes a collection of people a group, in the sociological sense?", options:[
-     {t:"They interact regularly and share a sense of identity.", ok:true, why:"Right. Without regular interaction and a sense of “us”, people are an aggregate or a category, not a group."},
-     {t:"They are in the same place at the same time.", why:"That describes an aggregate, such as a line at a bus stop."},
-     {t:"They share a trait, such as a birth year.", why:"That describes a social category."},
+     {t:"They interact regularly and share a sense of identity.", ok:true, why:"A group needs regular interaction and a sense of “us”. Without them, people are an aggregate or a category."},
+     {t:"They are in the same place at the same time.", why:"This describes an aggregate, such as a line at a bus stop."},
+     {t:"They share a trait, such as a birth year.", why:"People who share a trait are a social category."},
      {t:"There are more than ten of them.", why:"A group can be as small as two people."}
    ]},
    {id:"e2u2-q72", lesson:"e2u2-l5", level:2, q:"Fans of two rival soccer clubs in the same city see each other as “them” and joke about each other’s players. For a fan of one club, the other club’s fans are…", options:[
-     {t:"an out-group", ok:true, why:"A group you don’t belong to and see as “them”, often with rivalry, is an out-group."},
-     {t:"a reference group", why:"A reference group is one you use as a standard to judge yourself. Rival fans aren’t a standard here."},
+     {t:"an out-group", ok:true, why:"The fans don’t belong to the other group and see it as “them”, and there’s rivalry between the two. That makes it an out-group."},
+     {t:"a reference group", why:"You use a reference group as a standard to judge yourself. The fans don’t use their rivals that way."},
      {t:"a primary group", why:"A primary group is small, close and personal, like a family."},
-     {t:"a social category", why:"The rival fans do interact and share an identity, and here they are seen as a rival group."}
+     {t:"a social category", why:"People in a social category don’t interact. The rival fans do interact and share an identity, and here they’re seen as a rival group."}
    ]},
    {id:"e2u2-q73", lesson:"e2u2-l5", level:3, q:"A team of 3 grows to 8 people. By how many does the number of possible pairs increase? (Use n × (n − 1) ÷ 2.)", options:[
-     {t:"From 3 to 28, an increase of 25", ok:true, why:"3 × 2 ÷ 2 = 3 pairs; 8 × 7 ÷ 2 = 28 pairs; 28 − 3 = 25. The pairs grow much faster than the team."},
-     {t:"From 3 to 8, an increase of 5", why:"That counts people, not pairs."},
+     {t:"From 3 to 28, an increase of 25", ok:true, why:"A team of 3 has 3 × 2 ÷ 2 = 3 pairs, and a team of 8 has 8 × 7 ÷ 2 = 28 pairs. 28 − 3 = 25. The number of pairs grows much faster than the team."},
+     {t:"From 3 to 8, an increase of 5", why:"You counted people, not pairs."},
      {t:"From 6 to 56, an increase of 50", why:"You forgot to divide by 2, so every pair was counted twice."},
      {t:"From 3 to 24, an increase of 21", why:"8 × 7 ÷ 2 is 28, not 24. Check the multiplication."}
    ]},
    {id:"e2u2-q74", lesson:"e2u2-l12", level:1, q:"What is the difference between conformity and obedience?", options:[
-     {t:"Conformity is going along with equals; obedience is following orders from authority.", ok:true, why:"Right. Asch studied conformity to peers; Milgram studied obedience to an authority figure."},
+     {t:"Conformity is going along with equals; obedience is following orders from authority.", ok:true, why:"Asch studied how people conform to their peers. Milgram studied how people obey an authority figure."},
      {t:"Conformity is always harmful to a group, while obedience to a leader is always helpful.", why:"Either can be helpful or harmful, depending on the situation."},
-     {t:"They mean the same thing.", why:"They differ in where the pressure comes from: equals or authority."},
-     {t:"Obedience happens in groups; conformity happens alone.", why:"Conformity needs a group to conform to. Obedience needs an authority."}
+     {t:"They mean the same thing.", why:"Conformity and obedience differ in where the pressure comes from. It can come from equals or from authority."},
+     {t:"Obedience happens in groups; conformity happens alone.", why:"You need a group to conform to and an authority to obey."}
    ]},
    {id:"e2u2-q75", lesson:"e2u2-l12", level:2, q:"In versions of Milgram’s study where the learner sat in the same room as the participant, what happened to obedience?", options:[
-     {t:"Fewer people obeyed to the end.", ok:true, why:"Right. Obedience changed with the situation: being close to the person suffering made people less willing to continue."},
-     {t:"Everyone obeyed to the end.", why:"Obedience fell when the learner was close, not rose."},
-     {t:"Nobody took part.", why:"People did take part; fewer of them went all the way."},
-     {t:"Real shocks were given.", why:"No real shocks were given in any version. The learner was an actor."}
+     {t:"Fewer people obeyed to the end.", ok:true, why:"Obedience changed with the situation. When participants were close to the person who was suffering, they were less willing to continue."},
+     {t:"Everyone obeyed to the end.", why:"Obedience didn’t rise when the learner was close. It fell."},
+     {t:"Nobody took part.", why:"People did take part, but fewer of them went all the way."},
+     {t:"Real shocks were given.", why:"Nobody got real shocks in any version. The learner was an actor."}
    ]},
    {id:"e2u2-q76", lesson:"e2u2-l12", level:3, q:"A 1996 review of conformity studies across many countries found that conformity tended to be higher in some societies than others. What is the most careful conclusion?", options:[
-     {t:"Culture can affect conformity, so one country’s findings shouldn’t be assumed everywhere.", ok:true, why:"Right. Bond and Smith found differences linked to how much societies value the group over the individual."},
-     {t:"People in some countries always conform, and people in other countries never conform at all.", why:"The review found differences in averages, not all-or-nothing differences."},
-     {t:"Asch’s study was wrong.", why:"His basic finding appeared in many places; its strength varied."},
-     {t:"Conformity is purely genetic.", why:"Differences linked to culture point to learning, not only genes."}
+     {t:"Culture can affect conformity, so one country’s findings shouldn’t be assumed everywhere.", ok:true, why:"Bond and Smith found differences linked to how much societies value the group over the individual."},
+     {t:"People in some countries always conform, and people in other countries never conform at all.", why:"The review found differences in averages, so it doesn’t mean that everyone in a country acts the same way."},
+     {t:"Asch’s study was wrong.", why:"Asch’s basic finding appeared in many places, but its strength varied."},
+     {t:"Conformity is purely genetic.", why:"If conformity differs between cultures, learning must play a part, and not only genes."}
    ]},
    {id:"e2u2-q77", lesson:"e2u2-l13", level:1, q:"Which of these is Weber’s word for organizing life around efficiency, rules and calculation instead of tradition or emotion?", options:[
-     {t:"Rationalization", ok:true, why:"Right. Weber saw rationalization as a central feature of modern life, with bureaucracy as its clearest form."},
+     {t:"Rationalization", ok:true, why:"Weber saw rationalization as a central feature of modern life, with bureaucracy as its clearest form."},
      {t:"Alienation", why:"Alienation is Marx’s idea about workers being cut off from their work."},
      {t:"Anomie", why:"Anomie is Durkheim’s idea of normlessness."},
-     {t:"Glocalization", why:"Glocalization is global things adapted locally."}
+     {t:"Glocalization", why:"Glocalization means that global things are adapted locally."}
    ]},
    {id:"e2u2-q78", lesson:"e2u2-l13", level:2, q:"A city council office tells everyone with a question to fill in the same online form, even someone whose problem the form doesn’t cover. Staff say, “Those are the rules.” Which idea does this show?", options:[
-     {t:"Weber’s worry about an “iron cage” of rules", ok:true, why:"Right. Rules made for efficiency can trap people when nobody asks what the rules are for."},
+     {t:"Weber’s worry about an “iron cage” of rules", ok:true, why:"Rules made for efficiency can trap people when nobody asks what the rules are for."},
      {t:"A primary group", why:"A primary group is small and personal. A council office is a formal organization."},
-     {t:"The looking-glass self", why:"That is about how we imagine others see us."},
-     {t:"Durkheim’s organic solidarity among specialized workers", why:"Organic solidarity is unity through interdependence, not rigid rules."}
+     {t:"The looking-glass self", why:"The looking-glass self is about how we imagine others see us."},
+     {t:"Durkheim’s organic solidarity among specialized workers", why:"Organic solidarity means that people are united because they depend on each other. It isn’t about rigid rules."}
    ]}
   ]
 });

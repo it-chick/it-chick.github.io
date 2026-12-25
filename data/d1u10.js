@@ -134,40 +134,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l1-x1", after:3, type:"match", q:"Match each word to what it means.", pairs:[["Brand","What people think and feel about a business","It is built by everything the business does."],["Visual identity","Everything people see: logo, colors, type, pictures","The visible part that the business controls."],["Logo","One mark that stands for the business","It works like a signature, and it is the most visible part of the identity."],["Touchpoint","A place where someone meets the business","Examples are a sign, a bag, a receipt and a profile picture."]]},
+    {id:"d1u10-l1-x1", after:3, type:"match", q:"Match each word to what it means.", pairs:[["Brand","What people think and feel about a business","Everything the business does shapes what people think and feel about it."],["Visual identity","Everything people see: logo, colors, type, pictures","A visual identity is the part of a brand that people can see and that the business controls."],["Logo","One mark that stands for the business","A logo works like a signature, and it’s the most visible part of the identity."],["Touchpoint","A place where someone meets the business","People meet a business through its sign, a bag, a receipt or a profile picture, for example."]]},
     {id:"d1u10-l1-x2", after:2, type:"sort", q:"Hoshi Bakery: sort each thing into the visual identity or the wider brand.", buckets:["Visual identity (what people see)","Wider brand only"], items:[
-      {t:"Cream and plum colors", b:0, why:"Colors are part of the look the bakery controls."},
-      {t:"The rounded typeface on the menu", b:0, why:"Typefaces are part of the visual identity."},
-      {t:"The loaf-and-star symbol", b:0, why:"The logo is part of the identity."},
-      {t:"Staff who remember your name", b:1, why:"This builds the brand, but it is service, not something you see on a sign."},
+      {t:"Cream and plum colors", b:0, why:"The bakery chooses its colors, so they’re part of the look that it controls."},
+      {t:"The rounded typeface on the menu", b:0, why:"A typeface is something people see, so it belongs to the visual identity."},
+      {t:"The loaf-and-star symbol", b:0, why:"The symbol is the bakery’s logo, and a logo is part of the visual identity."},
+      {t:"Staff who remember your name", b:1, why:"Friendly staff help to build the brand, but that’s service. You can’t see it on a sign."},
       {t:"Online reviews", b:1, why:"Reviews shape what people think, but the bakery doesn’t design them."},
-      {t:"Bread ready at 7 a.m.", b:1, why:"This is part of the experience, so it builds the brand."}
+      {t:"Bread ready at 7 a.m.", b:1, why:"Fresh bread at 7 a.m. is part of the experience, so it builds the brand."}
     ]},
     {id:"d1u10-l1-x3", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="18" font-weight="bold">A</text><g class="d-lup" stroke-width="2"><rect x="28" y="6" width="90" height="40" rx="4"/><circle cx="168" cy="26" r="20"/><rect x="218" y="6" width="44" height="58" rx="3"/></g><g class="d-panel" stroke-width="1.5"><circle cx="48" cy="26" r="9"/><circle cx="168" cy="26" r="9"/><circle cx="240" cy="30" r="9"/></g><text x="10" y="98" font-weight="bold">B</text><rect class="d-gold" x="28" y="86" width="90" height="40" rx="4" stroke-width="2"/><path class="d-ink" d="M40 114 L50 96 L60 114 Z" stroke-width="2"/><circle class="d-rose" cx="168" cy="106" r="20" stroke-width="2"/><rect class="d-inkf" x="160" y="100" width="16" height="12"/><rect class="d-sage" x="218" y="86" width="44" height="58" rx="3" stroke-width="2"/><path class="d-ink" d="M228 116 H252 M240 104 V128" stroke-width="3"/></svg>', alt:"Two rows of three touchpoints: a sign, a circle and a bag label. In row A all three are the same blue-green color with the same round mark. In row B each one has a different color and a different mark: a triangle, a square and a plus sign.", q:"Which bakery will customers recognize more easily from one touchpoint to the next?", options:[
-      {t:"A", ok:true, why:"The same color and the same mark repeat on every touchpoint, so people connect them."},
-      {t:"B", why:"Each touchpoint has a new color and a new mark, so each one looks like a different business."}
+      {t:"A", ok:true, why:"Bakery A repeats the same color and mark on every touchpoint, so people connect them."},
+      {t:"B", why:"In B, each touchpoint has a new color and a new mark, so each one looks like a different business."}
     ]},
     {id:"d1u10-l1-x4", after:3, type:"mcq", q:"Which of these is a touchpoint for a small café?", options:[
-      {t:"The paper cup customers carry out", ok:true, why:"People meet the café through the cup, and so do the people who see it."},
-      {t:"The café’s rent contract", why:"Customers never see it, so it is not a touchpoint."},
-      {t:"The brand of coffee machine in the kitchen", why:"Customers may never see it; it is equipment, not part of the café’s look."},
-      {t:"The owner’s private phone wallpaper", why:"It is not where customers meet the café."}
+      {t:"The paper cup customers carry out", ok:true, why:"Customers meet the café through its cup, and so does everyone who sees them carrying it."},
+      {t:"The café’s rent contract", why:"Customers never see the rent contract, so it isn’t a touchpoint."},
+      {t:"The brand of coffee machine in the kitchen", why:"The coffee machine is equipment. Customers may never see it, and it isn’t part of the café’s look."},
+      {t:"The owner’s private phone wallpaper", why:"Customers don’t meet the café on the owner’s private phone."}
     ]},
     {id:"d1u10-l1-x5", after:6, type:"mcq", q:"Tomás has a small store. His service is slow and his prices are unclear. He asks for a new logo “to bring customers back”. What is the most honest advice?", options:[
-      {t:"A logo helps people recognize him; it won’t fix the slow service", ok:true, why:"An identity helps people find and remember a business. The experience builds the brand."},
-      {t:"A new logo will bring customers back within a month, because people judge by looks", why:"No logo can make up for a bad experience."},
-      {t:"He should change his colors every season to look fresh", why:"Changing all the time makes a business harder to recognize."},
-      {t:"He doesn’t need any logo at all, because only service counts", why:"Service matters most, but a clear identity still helps people find and remember him."}
+      {t:"A logo helps people recognize him; it won’t fix the slow service", ok:true, why:"An identity helps people find and remember a business, but the experience builds the brand."},
+      {t:"A new logo will bring customers back within a month, because people judge by looks", why:"If the experience is bad, no logo can make up for it."},
+      {t:"He should change his colors every season to look fresh", why:"If a business changes its look all the time, people find it harder to recognize."},
+      {t:"He doesn’t need any logo at all, because only service counts", why:"Service does matter most, but a clear identity still helps people find him and remember him."}
     ]},
     {id:"d1u10-l1-x6", after:7, type:"mcq", q:"Why did potters, masons and workshops mark their work long before modern logos?", options:[
-      {t:"So people could tell who made it", ok:true, why:"A mark connects a product with its maker. That is still the main job of a logo."},
-      {t:"Because the law in every country required it", why:"Some marks were required in some places, such as on silver, but many were simply useful."},
-      {t:"To decorate the object with a pretty picture", why:"Some marks are pretty, but their job was to identify the maker."},
-      {t:"To show the price of the object", why:"A maker’s mark shows who made it, not what it costs."}
+      {t:"So people could tell who made it", ok:true, why:"A mark connects a product with its maker, and that’s still the main job of a logo."},
+      {t:"Because the law in every country required it", why:"Some marks were required in some places, for example on silver, but many were just useful."},
+      {t:"To decorate the object with a pretty picture", why:"Some of these marks are pretty, but people used them to identify the maker."},
+      {t:"To show the price of the object", why:"A maker’s mark shows who made the object, not what it costs."}
     ]},
     {id:"d1u10-l1-x7", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 130"><circle class="d-panel" cx="85" cy="65" r="46" stroke-width="2"/><g class="d-softf"><rect x="50" y="50" width="70" height="4"/><rect x="56" y="60" width="58" height="4"/><rect x="48" y="70" width="74" height="4"/><rect x="60" y="80" width="50" height="4"/></g><circle class="d-panel" cx="255" cy="65" r="46" stroke-width="2"/><circle class="d-ink" cx="236" cy="76" r="12" stroke-width="4"/><circle class="d-ink" cx="274" cy="76" r="12" stroke-width="4"/><path class="d-ink" d="M236 76 L252 52 L274 76 M252 52 H266" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="20" y="20" font-weight="bold">A</text><text x="190" y="20" font-weight="bold">B</text></svg>', alt:"Two round profile pictures. A is filled with four lines of tiny text. B shows one bold bicycle made of two thick circles and a few thick lines.", q:"Which works better as a profile picture about 1 cm across on a phone?", options:[
-      {t:"A", why:"Four lines of text in a 1 cm circle are too small to read."},
-      {t:"B", ok:true, why:"One bold symbol survives at a tiny size. Small text turns into gray lines."}
+      {t:"A", why:"In a circle 1 cm across, four lines of text are too small to read."},
+      {t:"B", ok:true, why:"You can still recognize one bold symbol at a tiny size. Small text turns into gray lines."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -296,41 +296,41 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l2-x1", after:0, type:"match", q:"Match each kind of logo to its description.", pairs:[["Wordmark","The full name, specially lettered","The letters are the logo."],["Lettermark","Initials or a short form","Useful when the name is long."],["Pictorial mark","A simple picture of a real thing","Examples are an apple, a bird and a pomegranate."],["Abstract mark","A shape that isn’t a picture of anything","A swoosh, rings, overlapping circles."],["Emblem","The name inside a badge or seal","The words and the shape are one piece."]]},
+    {id:"d1u10-l2-x1", after:0, type:"match", q:"Match each kind of logo to its description.", pairs:[["Wordmark","The full name, specially lettered","In a wordmark, the letters of the name are the logo."],["Lettermark","Initials or a short form","A lettermark is useful when the full name is long."],["Pictorial mark","A simple picture of a real thing","An apple, a bird and a pomegranate are examples of pictorial marks."],["Abstract mark","A shape that isn’t a picture of anything","A swoosh, rings or overlapping circles don’t show a real object, so they’re abstract."],["Emblem","The name inside a badge or seal","In an emblem, the words and the shape form one piece."]]},
     {id:"d1u10-l2-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="110" y="6" width="120" height="98" rx="8" stroke-width="1.5"/><g class="d-lup" stroke-width="3"><path d="M146 80 L170 30 L194 80 Z"/><path d="M158 80 L170 56 L182 80 Z"/></g></svg>', alt:"A logo made of a large outlined triangle with a smaller triangle inside it at the bottom. There are no words.", q:"A physiotherapy clinic uses this mark, with no name. It isn’t meant to look like any object. What kind of logo is it?", options:[
-      {t:"An abstract mark", ok:true, why:"It is a shape that doesn’t picture a real thing."},
-      {t:"A pictorial mark of a mountain", why:"The clinic doesn’t mean it as a mountain; it is a geometric shape."},
-      {t:"An emblem, because the inner shape is inside a bigger one", why:"An emblem puts the name inside a shape. There is no name here."},
-      {t:"A lettermark for the letter A", why:"There is no crossbar and no letter is intended."}
+      {t:"An abstract mark", ok:true, why:"The mark is a shape that doesn’t show any real thing."},
+      {t:"A pictorial mark of a mountain", why:"You might see a mountain, but the clinic doesn’t mean it as one. It’s a geometric shape."},
+      {t:"An emblem, because the inner shape is inside a bigger one", why:"An emblem has the name inside a shape, and there’s no name here."},
+      {t:"A lettermark for the letter A", why:"An A would have a crossbar, and the clinic doesn’t mean the shape as a letter."}
     ]},
     {id:"d1u10-l2-x3", after:3, type:"sort", q:"Sort these practice logos by whether the symbol and the name can be used apart.", buckets:["Combination mark (can come apart)","Emblem (one piece)"], items:[
-      {t:"A cup next to the words Lantern Café", b:0, why:"The cup can appear alone on the app, the words alone on a receipt."},
-      {t:"A shield with the club’s name across its middle", b:1, why:"The name is part of the shield; taking it out breaks the badge."},
-      {t:"A paw print above the words Happy Tails Vet", b:0, why:"The paw print can work alone."},
-      {t:"A round stamp with BAKED IN OAXACA around the edge and a loaf in the center", b:1, why:"The words form the ring of the stamp."},
-      {t:"A leaf to the left of baraka plants", b:0, why:"Leaf and words are side by side and can be separated."}
+      {t:"A cup next to the words Lantern Café", b:0, why:"The app can show the cup alone, and a receipt can show only the words."},
+      {t:"A shield with the club’s name across its middle", b:1, why:"The name is part of the shield. If you took it out, the badge would be broken."},
+      {t:"A paw print above the words Happy Tails Vet", b:0, why:"The paw print still works when you use it without the words."},
+      {t:"A round stamp with BAKED IN OAXACA around the edge and a loaf in the center", b:1, why:"The words form the ring of the stamp, so you can’t separate them from it."},
+      {t:"A leaf to the left of baraka plants", b:0, why:"The leaf and the words are side by side, so you can separate them."}
     ]},
     {id:"d1u10-l2-x4", after:4, type:"mcq", q:"Ingrid is opening a small yoga studio called Nordlys Yoga. She plans to use only an abstract swirl, with no name, on the sign and online. What is the main risk?", options:[
-      {t:"Nobody knows yet that the swirl means her studio", ok:true, why:"A symbol alone works only after people have learned it, usually through years of seeing it with the name."},
-      {t:"Abstract marks are not allowed for small businesses", why:"Any business may use one; the problem is that new customers can’t read it."},
-      {t:"A swirl is too hard to print", why:"A simple swirl prints easily. The problem is meaning."},
-      {t:"She must register it before she can use it", why:"Registration is a choice, covered in lesson 10; it doesn’t solve the meaning problem."}
+      {t:"Nobody knows yet that the swirl means her studio", ok:true, why:"A symbol works alone only after people have learned it, and that usually takes years of seeing it with the name."},
+      {t:"Abstract marks are not allowed for small businesses", why:"Any business may use an abstract mark. Think about what new customers will see in the swirl."},
+      {t:"A swirl is too hard to print", why:"A simple swirl is easy to print. The risk is about what it means to people."},
+      {t:"She must register it before she can use it", why:"She can choose whether to register it (lesson 10), but people still wouldn’t know what the swirl means."}
     ]},
     {id:"d1u10-l2-x5", after:2, type:"mcq", q:"When is a lettermark most useful?", options:[
-      {t:"When the full name is long", ok:true, why:"Initials such as ISC fit small spaces better than “International Sewing Collective”."},
-      {t:"When the business is brand-new and nobody knows its name yet", why:"New customers don’t know what the initials stand for, so the name is usually needed."},
-      {t:"When the name is one short word", why:"A short name can be a wordmark; initials add nothing."},
-      {t:"When many rivals use the same initials", why:"Shared initials make confusion more likely."}
+      {t:"When the full name is long", ok:true, why:"Initials such as ISC fit into small spaces better than “International Sewing Collective”."},
+      {t:"When the business is brand-new and nobody knows its name yet", why:"New customers don’t know what the initials stand for, so they usually need the name."},
+      {t:"When the name is one short word", why:"A short name works well as a wordmark, so initials don’t add anything."},
+      {t:"When many rivals use the same initials", why:"If rivals use the same initials, people will mix the businesses up more easily."}
     ]},
     {id:"d1u10-l2-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><circle class="d-gold" cx="80" cy="66" r="44" stroke-width="2"/><g class="d-softf"><rect x="54" y="34" width="52" height="3"/><rect x="48" y="94" width="64" height="3"/><rect x="62" y="62" width="36" height="3"/><rect x="58" y="70" width="44" height="3"/></g><text x="180" y="18" font-weight="bold">B</text><circle class="d-gold" cx="250" cy="66" r="44" stroke-width="2"/><path class="d-ink" d="M250 34 V98 M236 48 L250 34 L264 48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>', alt:"Two round badges at the same small size. A has four lines of tiny text inside the circle. B has one bold arrow pointing up and no text.", q:"These are two versions of a climbing gym’s badge, shown as small as a stamp on a ticket. Which version will people read at this size?", options:[
-      {t:"A", why:"Lines of small words in an emblem turn into gray stripes at this size."},
-      {t:"B", ok:true, why:"One bold symbol survives at a small size."}
+      {t:"A", why:"At this size, the lines of small words in the badge turn into gray stripes."},
+      {t:"B", ok:true, why:"You can still recognize one bold symbol when it’s this small."}
     ]},
     {id:"d1u10-l2-x7", after:2, type:"mcq", q:"Amara uses a free font for her bakery’s wordmark. What should she check first?", options:[
-      {t:"That the font’s license allows use in a logo", ok:true, why:"Licenses differ. OFL fonts allow it; some “free” fonts allow only personal use."},
-      {t:"That the font is the most popular one on the website", why:"Popularity doesn’t matter; the license and the fit do."},
-      {t:"That the font has more than ten weights", why:"A wordmark needs one good weight."},
-      {t:"Nothing; free fonts may be used for anything", why:"“Free to download” is not the same as “free for every use”."}
+      {t:"That the font’s license allows use in a logo", ok:true, why:"Licenses differ. OFL fonts may be used in a logo, but some “free” fonts allow only personal use."},
+      {t:"That the font is the most popular one on the website", why:"It doesn’t matter how popular the font is. She needs one that fits and that she’s allowed to use."},
+      {t:"That the font has more than ten weights", why:"A wordmark needs only one good weight."},
+      {t:"Nothing; free fonts may be used for anything", why:"A font that is “free to download” isn’t always free for every use."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -456,48 +456,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l3-x1", after:1, type:"mcq", q:"Which set of brand attributes will help a designer most?", options:[
-      {t:"Calm, careful, traditional", ok:true, why:"These are specific, and they would be wrong for some rivals, so they guide choices."},
-      {t:"Quality, professional, the best", why:"Every business says these, so they don’t help you choose anything."},
-      {t:"Modern, nice, good", why:"These words are too wide to guide a decision."},
-      {t:"Blue, round, big", why:"These are design choices, not feelings; the attributes should come first."}
+      {t:"Calm, careful, traditional", ok:true, why:"These words are specific, and they would be wrong for some rivals. That’s why they help the designer choose."},
+      {t:"Quality, professional, the best", why:"Every business says this about itself, so these words don’t help you choose anything."},
+      {t:"Modern, nice, good", why:"These words are so wide that almost any design would fit them."},
+      {t:"Blue, round, big", why:"Blue, round and big are design choices, not feelings. The attributes should come first."}
     ]},
     {id:"d1u10-l3-x2", after:0, type:"sort", q:"Which of these belong in an identity brief?", buckets:["Belongs in the brief","Doesn’t belong yet"], items:[
-      {t:"Who the customers are", b:0, why:"The look must suit them."},
-      {t:"Three words for the feeling", b:0, why:"These are the brand attributes that guide every choice."},
-      {t:"Where people will see the logo first", b:0, why:"Touchpoints decide sizes and shapes."},
-      {t:"What nearby rivals look like", b:0, why:"You need to know what to be different from."},
-      {t:"The finished logo, drawn by the designer", b:1, why:"The brief comes before the design."},
-      {t:"The designer’s favorite color", b:1, why:"The brief is about the business and its customers, not the designer’s taste."}
+      {t:"Who the customers are", b:0, why:"The look must suit the customers, so you need to know who they are."},
+      {t:"Three words for the feeling", b:0, why:"These three words are the brand attributes, and they guide every choice."},
+      {t:"Where people will see the logo first", b:0, why:"The first touchpoints decide which sizes and shapes the logo needs."},
+      {t:"What nearby rivals look like", b:0, why:"You can only look different from your rivals if you know what they look like."},
+      {t:"The finished logo, drawn by the designer", b:1, why:"The designer writes the brief before drawing the logo."},
+      {t:"The designer’s favorite color", b:1, why:"The brief is about the business and its customers, not about the designer’s taste."}
     ]},
     {id:"d1u10-l3-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 90"><g class="d-gold" stroke-width="1.5"><rect x="8" y="10" width="74" height="70" rx="6"/><rect x="90" y="10" width="74" height="70" rx="6"/><rect x="172" y="10" width="74" height="70" rx="6"/><rect x="254" y="10" width="74" height="70" rx="6"/></g><g class="d-ink" stroke-width="2.5" stroke-linecap="round"><path d="M45 70 V24 M45 34 L37 28 M45 34 L53 28 M45 46 L37 40 M45 46 L53 40 M45 58 L37 52 M45 58 L53 52"/><path d="M127 70 V24 M127 34 L119 28 M127 34 L135 28 M127 46 L119 40 M127 46 L135 40 M127 58 L119 52 M127 58 L135 52"/><path d="M209 70 V24 M209 34 L201 28 M209 34 L217 28 M209 46 L201 40 M209 46 L217 40 M209 58 L201 52 M209 58 L217 52"/><path d="M291 70 V24 M291 34 L283 28 M291 34 L299 28 M291 46 L283 40 M291 46 L299 40 M291 58 L283 52 M291 58 L299 52"/></g></svg>', alt:"Four rival bakery logos side by side. All four are a brown-gold box with the same stalk of wheat.", q:"Every rival bakery on Hoshi Bakery’s street uses brown and a stalk of wheat. Which direction gives Hoshi the best chance to be recognized?", options:[
-      {t:"Show clearly that it is a bakery, but with another color and symbol", ok:true, why:"The name and words still say bakery, while a different color and mark make Hoshi easy to tell apart."},
-      {t:"Use brown and wheat too, but bigger and in more detail than the others", why:"A bigger version of the same idea still blends in with the rivals."},
-      {t:"Copy the most successful rival’s logo closely", why:"That confuses customers and can break trademark law (lesson 10)."},
-      {t:"Use no logo at all, so it stands out", why:"No logo makes Hoshi harder to recognize, not easier."}
+      {t:"Show clearly that it is a bakery, but with another color and symbol", ok:true, why:"The name and the words still say that it’s a bakery, and the different color and symbol make Hoshi easy to tell apart."},
+      {t:"Use brown and wheat too, but bigger and in more detail than the others", why:"If Hoshi uses the same idea, it still blends in with its rivals, even in a bigger size."},
+      {t:"Copy the most successful rival’s logo closely", why:"A close copy confuses customers, and it can break trademark law (lesson 10)."},
+      {t:"Use no logo at all, so it stands out", why:"Without a logo, Hoshi is harder to recognize, not easier."}
     ]},
     {id:"d1u10-l3-x4", after:3, type:"mcq", q:"Which of these is a logo concept?", options:[
-      {t:"Two hands holding a sprout", ok:true, why:"It is an idea you can say in one sentence before you draw it."},
-      {t:"Something green and friendly", why:"This is a feeling, not an idea you could draw."},
-      {t:"A font with rounded letters", why:"This is a design choice; it doesn’t say what the mark shows or means."},
-      {t:"Better than the rivals", why:"This is a goal, not an idea for a mark."}
+      {t:"Two hands holding a sprout", ok:true, why:"You can say this idea in one sentence before you draw it."},
+      {t:"Something green and friendly", why:"“Green and friendly” describes a feeling. You couldn’t draw it yet."},
+      {t:"A font with rounded letters", why:"A font is a design choice. It doesn’t tell you what the mark shows or means."},
+      {t:"Better than the rivals", why:"Every business wants to be better than its rivals. It’s a goal, but it doesn’t give you an idea for a mark."}
     ]},
     {id:"d1u10-l3-x5", after:5, type:"order", q:"Put the steps from brief to chosen idea in order.", items:[
-      {t:"Talk with the client and write the brief", why:"Everything later is tested against the brief."},
-      {t:"Look at the rivals’ logos side by side", why:"You learn what everyone does before you draw."},
-      {t:"Make a word list and a mind map", why:"Words give you links to draw from."},
-      {t:"Draw at least 20 thumbnails", why:"Many small sketches get you past the obvious ideas."},
-      {t:"Choose three and draw them as roughs", why:"Develop only the strongest ideas."},
-      {t:"Test the roughs against the brief and at small size", why:"The test decides, not your taste."}
+      {t:"Talk with the client and write the brief", why:"You’ll test everything that comes later against the brief."},
+      {t:"Look at the rivals’ logos side by side", why:"Before you draw, you find out what all the others are doing."},
+      {t:"Make a word list and a mind map", why:"The words give you ideas and links that you can draw."},
+      {t:"Draw at least 20 thumbnails", why:"The first sketches usually show the obvious ideas. With many small ones, you get past them."},
+      {t:"Choose three and draw them as roughs", why:"You only develop the strongest ideas."},
+      {t:"Test the roughs against the brief and at small size", why:"The test should decide which idea wins, not your own taste."}
     ]},
     {id:"d1u10-l3-x6", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><g class="d-panel" stroke-width="1"><rect x="10" y="26" width="34" height="26"/><rect x="50" y="26" width="34" height="26"/><rect x="90" y="26" width="34" height="26"/><rect x="130" y="26" width="34" height="26"/><rect x="10" y="58" width="34" height="26"/><rect x="50" y="58" width="34" height="26"/><rect x="90" y="58" width="34" height="26"/><rect x="130" y="58" width="34" height="26"/><rect x="10" y="90" width="34" height="26"/><rect x="50" y="90" width="34" height="26"/><rect x="90" y="90" width="34" height="26"/><rect x="130" y="90" width="34" height="26"/></g><g class="d-ink" stroke-width="2" fill="none"><circle cx="27" cy="39" r="7"/><path d="M60 48 L67 32 L74 48 Z"/><path d="M98 46 C102 32 116 32 116 46"/><path d="M140 34 H156 V48 H140 Z"/><path d="M20 78 L34 64"/><circle cx="67" cy="71" r="8"/><path d="M98 78 H116 M107 64 V78"/><path d="M140 66 L156 78 M156 66 L140 78"/><path d="M20 110 C20 96 34 96 34 110"/><path d="M60 110 L74 96"/><circle cx="107" cy="103" r="6"/><path d="M140 96 L148 110 L156 96"/></g><text x="190" y="18" font-weight="bold">B</text><rect class="d-panel" x="190" y="26" width="140" height="90" stroke-width="1"/><g class="d-ink" stroke-width="1"><circle cx="260" cy="70" r="30"/><circle cx="260" cy="70" r="24"/><path d="M244 82 C248 60 272 60 276 82 M250 66 L256 60 M262 58 L266 52 M270 64 L276 58 M252 76 H268 M246 70 H274"/></g></svg>', alt:"Two pages. A has twelve tiny boxes, each with a rough, simple shape. B has one large box with a detailed drawing made of many thin lines.", q:"Which page shows the thumbnail stage?", options:[
-      {t:"A", ok:true, why:"Many small, fast, rough sketches: that is what thumbnails are."},
-      {t:"B", why:"One detailed drawing comes later, if at all. Starting this way skips the search for ideas."}
+      {t:"A", ok:true, why:"Thumbnails are small, fast and rough, and you make many of them."},
+      {t:"B", why:"A detailed drawing comes later, if you need one at all. If you start with it, you skip the search for ideas."}
     ]},
     {id:"d1u10-l3-x7", after:4, type:"mcq", q:"Why should thumbnails be drawn small, with a thick pen?", options:[
-      {t:"So ideas that need fine detail fail early", ok:true, why:"A logo must work small; a thick pen shows quickly which ideas survive."},
-      {t:"Because small paper is cheaper", why:"Cost is not the reason; the small size is a test."},
-      {t:"So the client can see the final logo sooner", why:"Thumbnails are for the designer’s thinking, not for showing the client."},
-      {t:"Because thin pens are not allowed in design work", why:"There is no such rule; the thick pen is a useful habit."}
+      {t:"So ideas that need fine detail fail early", ok:true, why:"A logo must work at a small size, and a thick pen quickly shows you which ideas do."},
+      {t:"Because small paper is cheaper", why:"The cost of the paper doesn’t matter. Think about what the small size tells you."},
+      {t:"So the client can see the final logo sooner", why:"Thumbnails help the designer think. They aren’t made to show to the client."},
+      {t:"Because thin pens are not allowed in design work", why:"There’s no such rule. A thick pen is just a useful habit."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -603,57 +603,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l4-x1", after:0, type:"mcq", q:"Which of these is usually the smallest place a logo appears?", options:[
-      {t:"The favicon in a browser tab", ok:true, why:"A favicon can be just 16 × 16 pixels."},
-      {t:"A business card handed to a customer", why:"A card is small, but much bigger than a favicon."},
-      {t:"A store sign seen from across the road", why:"Signs are among the largest uses."},
-      {t:"A poster", why:"Posters give the logo plenty of space."}
+      {t:"The favicon in a browser tab", ok:true, why:"A favicon can be as small as 16 × 16 pixels."},
+      {t:"A business card handed to a customer", why:"A card is small, but a logo has much more room there than in a browser tab."},
+      {t:"A store sign seen from across the road", why:"A store sign is one of the largest places where a logo appears."},
+      {t:"A poster", why:"A poster gives the logo plenty of space."}
     ]},
     {id:"d1u10-l4-x2", after:1, type:"mcq", q:"Henderson and Cote’s 1998 study of 195 logos found that the best-recognized logos were…", options:[
-      {t:"Natural, harmonious and moderately elaborate", ok:true, why:"Not too plain and not too complex, with familiar shapes and parts that fit together."},
-      {t:"As plain as possible, such as a single circle", why:"Very plain logos are simple but hard to remember as yours."},
-      {t:"Very detailed, so that people can find something new in them each time", why:"Too much detail is hard to recognize and remember."},
-      {t:"Always red, because that color is noticed first", why:"The study looked at design characteristics such as naturalness and harmony, not one magic color."}
+      {t:"Natural, harmonious and moderately elaborate", ok:true, why:"The best-recognized logos weren’t too plain or too complex. They had familiar shapes, and their parts fit together."},
+      {t:"As plain as possible, such as a single circle", why:"Very plain logos are simple, but people find it hard to remember whose they are."},
+      {t:"Very detailed, so that people can find something new in them each time", why:"A logo with too much detail is hard to recognize and remember."},
+      {t:"Always red, because that color is noticed first", why:"The study looked at things like naturalness and harmony. It didn’t find one magic color."}
     ]},
     {id:"d1u10-l4-x3", after:1, type:"mcq", q:"In the 2015 memory study, only 1 of 85 students drew a famous logo correctly. What does this mean for designers?", options:[
-      {t:"Make the general shape strong", ok:true, why:"People keep the silhouette and maybe one feature, not the details."},
-      {t:"Logos don’t matter, because nobody remembers them", why:"The students knew which logo they were drawing; they forgot its details. So the general shape has to carry the logo."},
-      {t:"Logos should have more details to be remembered", why:"The study suggests details are what people forget."},
-      {t:"Only famous companies need logos", why:"The study says nothing like this."}
+      {t:"Make the general shape strong", ok:true, why:"People remember the silhouette and maybe one feature, but not the details."},
+      {t:"Logos don’t matter, because nobody remembers them", why:"The students knew which logo they were drawing, but they had forgotten its details. So its general shape has to be strong."},
+      {t:"Logos should have more details to be remembered", why:"The study suggests that people forget the details, so more of them wouldn’t help."},
+      {t:"Only famous companies need logos", why:"The study doesn’t say anything about who needs a logo."}
     ]},
     {id:"d1u10-l4-x4", after:2, type:"spot", q:"A designer describes her logo for a bakery. Tap the parts that will fail when the logo is tiny.", ask:"will fail when tiny", parts:[
       "The logo is ",
-      {t:"one bold loaf shape", flag:false, why:"A bold, simple shape survives small sizes."},
+      {t:"one bold loaf shape", flag:false, why:"A bold, simple shape is still clear when it’s tiny."},
       " with ",
-      {t:"hairline wheat stalks around it", flag:true, why:"Hairlines vanish at small sizes."},
+      {t:"hairline wheat stalks around it", flag:true, why:"Lines as thin as a hair vanish at a small size."},
       ", ",
-      {t:"the name in heavy capitals", flag:true, why:"At favicon size even heavy capitals are too small to read. That is why the tiny version of a responsive set drops the name."},
+      {t:"the name in heavy capitals", flag:true, why:"At favicon size, even heavy capitals are too small to read. That’s why the tiny version of a responsive set drops the name."},
       " underneath, and ",
       {t:"the opening year in tiny letters", flag:true, why:"Tiny dates and taglines turn into gray stripes."},
       " inside the loaf. The loaf is ",
-      {t:"a dark brown", flag:false, why:"One dark color is fine; it will also work in black."},
+      {t:"a dark brown", flag:false, why:"One dark color is fine, and the logo will also work in black."},
       " with ",
-      {t:"a soft gradient that shows it is crusty", flag:true, why:"Gradients disappear in one-color printing and blur when small."},
+      {t:"a soft gradient that shows it is crusty", flag:true, why:"A gradient disappears when you print in one color, and it blurs when the logo is small."},
       "."
     ]},
     {id:"d1u10-l4-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><g class="d-ink" stroke-width="2"><circle cx="70" cy="62" r="24"/><circle cx="96" cy="62" r="24"/></g><text x="190" y="18" font-weight="bold">B</text><path class="d-inkf" d="M244 38 A24 24 0 0 0 244 86 Z"/><path class="d-inkf" d="M258 38 A24 24 0 0 1 258 86 Z"/></svg>', alt:"Two logos shown in black only. A is two outlined circles that overlap; the overlap is not marked. B is two solid half circles whose flat sides face each other, with a clear gap between them.", q:"Both logos started as two overlapping colored circles. Here they are printed in black only. Which one still shows its idea, two parts meeting?", options:[
-      {t:"A", why:"Without the two colors, the overlap is just two lines crossing."},
-      {t:"B", ok:true, why:"Its idea is in the shapes and the gap, so it survives one color."}
+      {t:"A", why:"Without the two colors, you only see two lines that cross."},
+      {t:"B", ok:true, why:"The shapes and the gap show the idea, so the logo still works in one color."}
     ]},
     {id:"d1u10-l4-x6", after:3, type:"mcq", q:"What is a reversed logo?", options:[
-      {t:"The logo in a light color on a dark background", ok:true, why:"You use it on dark photos, dark T-shirts and night-mode screens."},
-      {t:"The logo flipped left to right, as in a mirror", why:"Reversed means light on dark, not mirrored."},
-      {t:"The logo with the letters in the opposite order", why:"Reversed means light on dark."},
-      {t:"An older version of the logo", why:"That would be a previous logo, not a reversed one."}
+      {t:"The logo in a light color on a dark background", ok:true, why:"You use a reversed logo on dark photos, dark T-shirts and screens in night mode."},
+      {t:"The logo flipped left to right, as in a mirror", why:"A mirrored logo would be a mistake. The word “reversed” is about light and dark here."},
+      {t:"The logo with the letters in the opposite order", why:"The letters stay in their order. The word “reversed” is about light and dark here."},
+      {t:"An older version of the logo", why:"An older version is called a previous logo, not a reversed one."}
     ]},
     {id:"d1u10-l4-x7", after:4, type:"order", q:"Put the versions of a responsive logo in order, from the most space to the least.", items:[
-      {t:"Full logo: symbol, name and tagline", why:"For signs and large print, where there is room."},
+      {t:"Full logo: symbol, name and tagline", why:"The full logo is for signs and large print, where there’s plenty of room."},
       {t:"Symbol and name, without the tagline", why:"This version is for cards and website headers."},
-      {t:"Symbol alone", why:"For profile pictures and stickers."},
-      {t:"Simplified symbol", why:"For favicons and other tiny spaces."}
+      {t:"Symbol alone", why:"The symbol alone fits on profile pictures and stickers."},
+      {t:"Simplified symbol", why:"The simplified symbol is for favicons and other tiny spaces."}
     ]},
     {id:"d1u10-l4-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 100"><text x="10" y="18" font-weight="bold">A</text><g class="d-ink" stroke-width="0.8"><circle cx="60" cy="60" r="14"/><circle cx="100" cy="60" r="14"/><path d="M60 46 V74 M46 60 H74 M50 50 L70 70 M70 50 L50 70 M100 46 V74 M86 60 H114 M90 50 L110 70 M110 50 L90 70 M60 60 L74 38 L100 60 M74 38 H94"/></g><text x="190" y="18" font-weight="bold">B</text><g class="d-ink" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="238" cy="62" r="12"/><circle cx="282" cy="62" r="12"/><path d="M238 62 L254 38 L282 62 M254 38 H270"/></g></svg>', alt:"Two small bicycles. A is drawn with very thin lines and many spokes. B is drawn with thick lines, two wheels without spokes and a simple frame.", q:"Which bicycle will still be clear as a 16-pixel favicon?", options:[
-      {t:"A", why:"The thin spokes merge into gray blobs at 16 pixels."},
-      {t:"B", ok:true, why:"Thick lines and few parts survive the tiny size."}
+      {t:"A", why:"At 16 pixels, the thin spokes run together into gray blobs."},
+      {t:"B", ok:true, why:"With thick lines and only a few parts, the bicycle is still clear when it’s tiny."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -770,45 +770,45 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l5-x1", after:0, type:"match", q:"Match each color role to its job in a brand palette.", pairs:[["Main color","The color people remember","It appears often, at a good size."],["Accent","Small highlights and buttons","A little goes a long way."],["Light neutral","Backgrounds and paper","Most of the area is often neutral."],["Dark neutral","Body text","It must contrast strongly with the background."]]},
+    {id:"d1u10-l5-x1", after:0, type:"match", q:"Match each color role to its job in a brand palette.", pairs:[["Main color","The color people remember","People remember the main color because it appears often and at a good size."],["Accent","Small highlights and buttons","You only need a little of the accent color to make a button stand out."],["Light neutral","Backgrounds and paper","Backgrounds are often neutral, and they usually cover most of the area."],["Dark neutral","Body text","Body text must contrast strongly with its background, so it needs a dark color."]]},
     {id:"d1u10-l5-x2", after:1, type:"mcq", q:"Five cafés on one street all use brown and cream. A new café wants to be recognized. Which choice of main color is strongest?", options:[
-      {t:"A color no rival uses, if it fits the brand words", ok:true, why:"Color is a fast way to recognize a business, so a color that is yours helps."},
-      {t:"Brown, because coffee is brown and customers expect it", why:"Brown would make the café look like the other five."},
-      {t:"Red, because red always makes people hungry", why:"That claim overstates the evidence, and red may not fit the brand words."},
-      {t:"A different color on each touchpoint, so it looks exciting", why:"Changing colors makes it harder to recognize."}
+      {t:"A color no rival uses, if it fits the brand words", ok:true, why:"People recognize a business quickly by its color, so it helps to have one that no rival uses."},
+      {t:"Brown, because coffee is brown and customers expect it", why:"In brown, the new café would look like the other five."},
+      {t:"Red, because red always makes people hungry", why:"The evidence for this claim isn’t that strong, and red may not fit the brand words."},
+      {t:"A different color on each touchpoint, so it looks exciting", why:"If the colors keep changing, the café is harder to recognize."}
     ]},
     {id:"d1u10-l5-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="1.5"/><text x="26" y="50" font-weight="bold">Open daily</text><text x="26" y="74" class="s">8 a.m. to 6 p.m.</text><text x="26" y="96" class="s">4.15 : 1</text><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="1.5"/><text x="196" y="50" font-weight="bold">Open daily</text><text x="196" y="74" class="s">8 a.m. to 6 p.m.</text><text x="196" y="96" class="s">5.02 : 1</text><text x="85" y="30" text-anchor="middle" font-weight="bold">A</text><text x="255" y="30" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two versions of a small sign with the words Open daily, 8 a.m. to 6 p.m. in normal-size text. Version A’s text color has a contrast ratio of 4.15 to 1 with the background. Version B’s has 5.02 to 1.", q:"Both signs use the brand’s terracotta for normal-size text. Which version meets WCAG level AA?", options:[
-      {t:"A", why:"4.15 : 1 is below 4.5 : 1, so it passes only for large text."},
-      {t:"B", ok:true, why:"5.02 : 1 is above the 4.5 : 1 needed for normal text."}
+      {t:"A", why:"A contrast of 4.15 : 1 is below 4.5 : 1, so it’s enough only for large text."},
+      {t:"B", ok:true, why:"Normal text needs 4.5 : 1, and 5.02 : 1 is above that."}
     ]},
     {id:"d1u10-l5-x4", after:2, type:"mcq", q:"What does WCAG say about the contrast of text inside a logo?", options:[
-      {t:"Logo text has no contrast requirement", ok:true, why:"It is an exception, but the brand’s other text, such as menus and websites, must still pass."},
-      {t:"Logo text needs at least 7 : 1, the strictest level", why:"WCAG makes logo text an exception; 7 : 1 is the AAA level for normal text."},
-      {t:"Logos must always be black on white", why:"There is no such rule."},
-      {t:"Logos must use the accent color", why:"WCAG says nothing about brand color roles."}
+      {t:"Logo text has no contrast requirement", ok:true, why:"Logos are an exception, but the brand’s other text, such as menus and websites, must still pass."},
+      {t:"Logo text needs at least 7 : 1, the strictest level", why:"The 7 : 1 ratio is the AAA level for normal text. Text in a logo is an exception."},
+      {t:"Logos must always be black on white", why:"WCAG has no rule that logos must be black on white."},
+      {t:"Logos must use the accent color", why:"WCAG doesn’t say which of the brand’s colors a logo should use."}
     ]},
     {id:"d1u10-l5-x5", after:3, type:"mcq", q:"Why should a brand write its colors down as codes?", options:[
-      {t:"So nobody has to guess the color", ok:true, why:"Printers, developers and sign makers need exact codes, or each will match a photo differently."},
-      {t:"Because colors only exist on screens", why:"Brand colors are used in print too; that is why CMYK and spot values matter."},
-      {t:"So the colors can be changed a little every month", why:"Codes keep the colors the same."},
-      {t:"Because the law requires color codes", why:"No law requires them; they are a practical tool."}
+      {t:"So nobody has to guess the color", ok:true, why:"Printers, developers and sign makers need exact codes. If they only have a photo, each of them will match it differently."},
+      {t:"Because colors only exist on screens", why:"Brand colors are used in print too. That’s why CMYK and spot values matter."},
+      {t:"So the colors can be changed a little every month", why:"The codes are there to keep the colors the same."},
+      {t:"Because the law requires color codes", why:"No law requires color codes. They’re just practical."}
     ]},
     {id:"d1u10-l5-x6", after:4, type:"sort", q:"A store’s customers read English and Arabic. Which checks matter when choosing its brand typefaces?", buckets:["Important check","Not a real concern"], items:[
-      {t:"The family covers Arabic as well as Latin letters", b:0, why:"Both scripts appear on signs and menus."},
-      {t:"The license allows use on the website and in the logo", b:0, why:"Some licenses charge extra for web or logo use."},
-      {t:"The text face is readable at small sizes", b:0, why:"Receipts, labels and phones use small text."},
-      {t:"The typeface has the most decorative capitals", b:1, why:"Decoration is not a requirement; fit and readability are."},
-      {t:"The typeface is the newest one released this year", b:1, why:"Newness says nothing about fit, coverage or license."}
+      {t:"The family covers Arabic as well as Latin letters", b:0, why:"The store’s signs and menus use both scripts, so the family needs both."},
+      {t:"The license allows use on the website and in the logo", b:0, why:"With some licenses, you pay extra to use the typeface on a website or in a logo."},
+      {t:"The text face is readable at small sizes", b:0, why:"Receipts, labels and phones all use small text."},
+      {t:"The typeface has the most decorative capitals", b:1, why:"The typeface should fit the brand and be easy to read. It doesn’t need decorative capitals."},
+      {t:"The typeface is the newest one released this year", b:1, why:"A new typeface may still not fit, may lack Arabic letters or may have the wrong license."}
     ]},
     {id:"d1u10-l5-x7", after:4, type:"mcq", q:"A bookstore’s brand words are “curious, warm, unhurried”. Which pair fits best?", options:[
-      {t:"An old-style serif for headings, a humanist sans for small text", ok:true, why:"The serif feels bookish and calm; the sans stays readable when small."},
-      {t:"A tall display face for everything", why:"A display face is hard to read in long or small text."},
-      {t:"A script face for both the headings and the body text", why:"Script is hard to read at small sizes."},
-      {t:"A monospace face for the headings and a geometric sans for all the text", why:"Monospace feels technical, not warm or unhurried."}
+      {t:"An old-style serif for headings, a humanist sans for small text", ok:true, why:"The serif feels bookish and calm, and the sans is still easy to read when it’s small."},
+      {t:"A tall display face for everything", why:"A display face is hard to read when the text is long or small."},
+      {t:"A script face for both the headings and the body text", why:"A script face is hard to read at small sizes."},
+      {t:"A monospace face for the headings and a geometric sans for all the text", why:"A monospace face feels technical, not warm or unhurried."}
     ]},
     {id:"d1u10-l5-x8", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="22" font-weight="bold">A</text><g stroke-width="1.5"><rect class="d-panel" x="34" y="8" width="174" height="34"/><rect class="d-lup" x="208" y="8" width="87" height="34"/><rect class="d-rose" x="295" y="8" width="29" height="34"/></g><text x="10" y="86" font-weight="bold">B</text><g stroke-width="1.5"><rect class="d-panel" x="34" y="72" width="58" height="34"/><rect class="d-lup" x="92" y="72" width="58" height="34"/><rect class="d-rose" x="150" y="72" width="174" height="34"/></g></svg>', alt:"Two bars showing how much of each color a brand uses. Bar A: mostly a light neutral, about a third main color, and a small accent at the end. Bar B: small parts of neutral and main color, and more than half accent.", q:"Each bar shows how much of the page each brand color covers. Which brand uses its accent as an accent?", options:[
-      {t:"A", ok:true, why:"A little accent stands out because the rest is neutral and main color, close to 60–30–10."},
-      {t:"B", why:"When the accent covers more than half, it is no longer an accent; nothing stands out."}
+      {t:"A", ok:true, why:"The accent covers only a little, so it stands out from the neutral and the main color. The mix is close to 60–30–10."},
+      {t:"B", why:"In B, the accent covers more than half of the page, so it doesn’t stand out anymore."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -934,51 +934,51 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l6-x1", after:0, type:"match", q:"Match each part of an identity system to an example.", pairs:[["Logo versions","A horizontal lockup and a submark","Planned versions for different spaces."],["Graphic device","A band of seed dots on a menu","It is a shape from the logo, used on its own."],["Picture style","Warm daylight photos of real fruit","Rules that make photos look like one brand."],["Voice","“Your juice is ready. Enjoy!”","How the brand writes."]]},
+    {id:"d1u10-l6-x1", after:0, type:"match", q:"Match each part of an identity system to an example.", pairs:[["Logo versions","A horizontal lockup and a submark","A brand plans several versions of its logo so that it fits different spaces."],["Graphic device","A band of seed dots on a menu","The seed dots come from the logo, but here they’re used on their own."],["Picture style","Warm daylight photos of real fruit","A brand has rules like this so that all its photos look as if they belong together."],["Voice","“Your juice is ready. Enjoy!”","A brand’s voice is the way it writes to people."]]},
     {id:"d1u10-l6-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="150" y="6" width="40" height="118" rx="3" stroke-width="2"/><text x="210" y="60" class="s">a tall, narrow</text><text x="210" y="78" class="s">banner</text></svg>', alt:"A tall, narrow empty banner shape.", q:"Which version of the logo fits this tall, narrow banner best?", options:[
-      {t:"The stacked lockup", ok:true, why:"Symbol above the name suits tall spaces."},
-      {t:"The horizontal lockup, made very small", why:"It would have to shrink until the name is hard to read."},
-      {t:"The horizontal lockup, stretched taller to fill the banner", why:"Logos must never be stretched."},
-      {t:"No logo, only the brand color", why:"The banner should show who it is from."}
+      {t:"The stacked lockup", ok:true, why:"The symbol sits above the name, so this version suits tall spaces."},
+      {t:"The horizontal lockup, made very small", why:"The horizontal lockup would have to shrink so much that the name would be hard to read."},
+      {t:"The horizontal lockup, stretched taller to fill the banner", why:"You must never stretch a logo."},
+      {t:"No logo, only the brand color", why:"People should see who the banner is from."}
     ]},
     {id:"d1u10-l6-x3", after:1, type:"mcq", q:"What is a submark?", options:[
-      {t:"A short version, such as the symbol alone", ok:true, why:"It is used where the full lockup won’t fit: profile pictures, stickers, stamps."},
-      {t:"An old logo that the business no longer uses", why:"That is a previous logo."},
-      {t:"A mark that only staff may see", why:"Submarks are public; they are just smaller versions."},
-      {t:"The logo printed under the main text of a page as a watermark", why:"A submark is a short version of the logo, used where space is small."}
+      {t:"A short version, such as the symbol alone", ok:true, why:"A submark is used where the full lockup won’t fit, such as on profile pictures, stickers and stamps."},
+      {t:"An old logo that the business no longer uses", why:"A logo that isn’t used anymore is called a previous logo."},
+      {t:"A mark that only staff may see", why:"Everyone may see a submark. It’s just a smaller version of the logo."},
+      {t:"The logo printed under the main text of a page as a watermark", why:"A submark isn’t a watermark. It’s used where there isn’t much space."}
     ]},
     {id:"d1u10-l6-x4", after:2, type:"mcq", q:"Which is the best graphic device for Hoshi Bakery, whose logo is a round loaf with a small star?", options:[
-      {t:"The small star, repeated as a pattern", ok:true, why:"It comes from the logo, it is simple, and it can be used without the full logo."},
-      {t:"A photo of wheat fields", why:"That is a picture, not a shape from the logo, and every bakery uses wheat."},
-      {t:"A new symbol of a rolling pin", why:"A device should come from the existing logo, not add a new symbol."},
-      {t:"The full logo, very large, on every surface", why:"That is the logo, not a device, and repeating it everywhere becomes wallpaper."}
+      {t:"The small star, repeated as a pattern", ok:true, why:"The star comes from the logo, it’s simple, and it works without the rest of the logo."},
+      {t:"A photo of wheat fields", why:"A photo isn’t a shape from the logo, and every bakery uses wheat."},
+      {t:"A new symbol of a rolling pin", why:"A graphic device should come from the logo that the bakery already has."},
+      {t:"The full logo, very large, on every surface", why:"The full logo isn’t a graphic device. If it’s on every surface, people stop noticing it, like wallpaper."}
     ]},
     {id:"d1u10-l6-x5", after:4, type:"mcq", q:"Anar’s voice is “fresh, fast, kind”. Which message fits it?", options:[
-      {t:"“Sorry, we’re out of mango today. Try the peach?”", ok:true, why:"Short, friendly, and it offers help."},
-      {t:"“Mango is currently unavailable due to supply issues.”", why:"It is correct, but it sounds formal and cold."},
-      {t:"“NO MANGO!!!”", why:"It is fast, but not kind, and capitals sound like shouting."},
-      {t:"“We regret to inform customers that mango cannot be supplied.”", why:"Much too formal for this brand."}
+      {t:"“Sorry, we’re out of mango today. Try the peach?”", ok:true, why:"The message is short and friendly, and it offers help."},
+      {t:"“Mango is currently unavailable due to supply issues.”", why:"The message is correct, but it sounds formal and cold."},
+      {t:"“NO MANGO!!!”", why:"The message is fast but not kind, and the capitals sound like shouting."},
+      {t:"“We regret to inform customers that mango cannot be supplied.”", why:"The message is much too formal for Anar’s brand."}
     ]},
     {id:"d1u10-l6-x6", after:5, type:"mcq", q:"A festival changes the color of its logo every year. What makes this a flexible identity rather than a messy one?", options:[
-      {t:"Rules say what changes and what stays fixed", ok:true, why:"Shape and typeface stay fixed; color changes inside set rules."},
-      {t:"The designer chooses a new logo shape each year", why:"If the shape changes freely, there is no system to recognize."},
-      {t:"The colors are chosen at random by volunteers", why:"Random choices without rules break the system."},
-      {t:"Nothing stays the same from year to year", why:"Then people can’t recognize it."}
+      {t:"Rules say what changes and what stays fixed", ok:true, why:"The shape and the typeface stay the same, and the color changes within set rules."},
+      {t:"The designer chooses a new logo shape each year", why:"If the shape changes freely, people have no system to recognize."},
+      {t:"The colors are chosen at random by volunteers", why:"If the colors are chosen at random, there’s no system anymore."},
+      {t:"Nothing stays the same from year to year", why:"If everything changes, people can’t recognize the festival."}
     ]},
     {id:"d1u10-l6-x7", after:3, type:"spot", q:"Here are Baraka Plants’ notes for new photos. Tap the notes that break its picture rules: real plants and people, daylight, warm and natural.", ask:"break the picture rules", parts:[
-      {t:"Plants on the store’s wooden table, in daylight", flag:false, why:"It shows real products in daylight, in a natural setting."},
+      {t:"Plants on the store’s wooden table, in daylight", flag:false, why:"The photo shows real products in daylight and in a natural setting."},
       " · ",
-      {t:"Amina’s hands repotting a plant", flag:false, why:"Real people at work fit the rules."},
+      {t:"Amina’s hands repotting a plant", flag:false, why:"Amina is a real person at work, so the photo fits the rules."},
       " · ",
-      {t:"A stock photo of a jungle at night", flag:true, why:"It is a dark stock photo, and it doesn’t show the store’s own plants."},
+      {t:"A stock photo of a jungle at night", flag:true, why:"The stock photo is dark, and it doesn’t show the store’s own plants."},
       " · ",
-      {t:"A customer (with permission) holding her first plant", flag:false, why:"Real customers, with permission, fit the rules."},
+      {t:"A customer (with permission) holding her first plant", flag:false, why:"The customer is a real person and has given permission, so the photo fits the rules."},
       " · ",
-      {t:"Plants under purple neon light with heavy filters", flag:true, why:"Heavy filters and neon go against warm and natural."}
+      {t:"Plants under purple neon light with heavy filters", flag:true, why:"Neon light and heavy filters don’t look warm and natural."}
     ]},
     {id:"d1u10-l6-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="20" y="26" width="120" height="118" rx="4" stroke-width="1.5"/><g class="d-rose" stroke-width="1"><circle cx="36" cy="40" r="5"/><circle cx="54" cy="40" r="5"/><circle cx="72" cy="40" r="5"/><circle cx="90" cy="40" r="5"/><circle cx="108" cy="40" r="5"/><circle cx="126" cy="40" r="5"/></g><g class="d-softf"><rect x="34" y="68" width="80" height="6"/><rect x="34" y="84" width="92" height="6"/><rect x="34" y="100" width="70" height="6"/><rect x="34" y="116" width="86" height="6"/></g><text x="190" y="18" font-weight="bold">B</text><rect class="d-panel" x="200" y="26" width="120" height="118" rx="4" stroke-width="1.5"/><g class="d-rose" stroke-width="1"><circle cx="216" cy="40" r="5"/><circle cx="240" cy="52" r="5"/><circle cx="264" cy="40" r="5"/><circle cx="288" cy="56" r="5"/><circle cx="306" cy="76" r="5"/><circle cx="222" cy="88" r="5"/><circle cx="252" cy="96" r="5"/><circle cx="282" cy="104" r="5"/><circle cx="230" cy="124" r="5"/><circle cx="270" cy="130" r="5"/><circle cx="300" cy="120" r="5"/></g><g class="d-softf"><rect x="214" y="68" width="80" height="6"/><rect x="214" y="84" width="92" height="6"/><rect x="214" y="100" width="70" height="6"/><rect x="214" y="116" width="86" height="6"/></g></svg>', alt:"Two menus. In A, a neat row of seed dots runs across the top and the lines of text below are clear. In B, seed dots are scattered all over the menu, behind and between the lines of text.", q:"Which menu uses Anar’s seed-dot device well?", options:[
-      {t:"A", ok:true, why:"One band of dots works as a signature and leaves the text easy to read."},
-      {t:"B", why:"Dots everywhere become wallpaper, and the ones behind the text make it harder to read."}
+      {t:"A", ok:true, why:"One band of dots works like a signature, and the text is still easy to read."},
+      {t:"B", why:"In B, the dots are everywhere, like wallpaper, and the ones behind the text make it harder to read."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1101,53 +1101,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l7-x1", after:1, type:"sort", q:"Which of these belong in a one-page brand guide for a small café?", buckets:["Belongs","Doesn’t belong"], items:[
-      {t:"The color codes in HEX and for print", b:0, why:"Without codes, everyone matches colors by eye."},
-      {t:"The minimum size of the logo", b:0, why:"It stops the logo being used too small to read."},
-      {t:"Pictures of logo misuse", b:0, why:"Showing don’ts prevents the most common mistakes."},
-      {t:"The names of the typefaces", b:0, why:"A vague description like “a rounded font” leads to guesses."},
-      {t:"The café’s monthly sales numbers", b:1, why:"A brand guide is about the identity, not the business’s finances."},
-      {t:"The designer’s first 20 thumbnail sketches", b:1, why:"They were useful for finding ideas, not for using the finished identity."}
+      {t:"The color codes in HEX and for print", b:0, why:"Without codes, everyone matches the colors by eye."},
+      {t:"The minimum size of the logo", b:0, why:"A minimum size stops people from using the logo so small that nobody can read it."},
+      {t:"Pictures of logo misuse", b:0, why:"When people see what they shouldn’t do, they avoid the most common mistakes."},
+      {t:"The names of the typefaces", b:0, why:"If the guide only says “a rounded font”, people have to guess which one."},
+      {t:"The café’s monthly sales numbers", b:1, why:"A brand guide is about the identity, not about the café’s finances."},
+      {t:"The designer’s first 20 thumbnail sketches", b:1, why:"The sketches helped the designer find ideas, but they don’t help anyone use the finished identity."}
     ]},
     {id:"d1u10-l7-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="96" rx="4" stroke-width="1.5"/><path class="d-sage" d="M11 58 C11 40 22 28 32 28 C32 46 22 58 11 58 Z" stroke-width="2"/><text x="35" y="48" font-weight="bold">baraka</text><text x="13" y="72" class="s">Spring sale on</text><text x="13" y="88" class="s">now: 20% off</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="96" rx="4" stroke-width="1.5"/><path class="d-sage" d="M200 64 C200 48 210 40 218 40 C218 56 210 64 200 64 Z" stroke-width="2"/><text x="224" y="58" font-weight="bold">baraka</text><text x="200" y="96" class="s">Spring sale on</text><text x="200" y="112" class="s">now: 20% off</text></svg>', alt:"Two small flyers. In A, the logo is pressed against the left edge and the sale text starts right under it with almost no space. In B, the logo has space around it, and the sale text starts lower down.", q:"Which flyer respects the logo’s clear space?", options:[
-      {t:"A", why:"The logo touches the edge and the text crowds it."},
-      {t:"B", ok:true, why:"There is empty space around the logo, so it stands out."}
+      {t:"A", why:"In A, the logo touches the edge, and the text is too close to it."},
+      {t:"B", ok:true, why:"In B, there’s empty space around the logo, so it stands out."}
     ]},
     {id:"d1u10-l7-x3", after:2, type:"mcq", q:"Why do guides often measure clear space with a part of the logo, such as the width of the symbol?", options:[
-      {t:"So the rule works at every size", ok:true, why:"A big sign gets a big clear space and a small card a small one, with one rule."},
-      {t:"Because millimeters are not allowed in guides", why:"Millimeters are allowed; a fixed number just doesn’t scale."},
-      {t:"So the logo can be stretched to fit the space", why:"Logos must never be stretched."},
-      {t:"Because printers can’t measure in millimeters or inches", why:"They can; the reason is scaling."}
+      {t:"So the rule works at every size", ok:true, why:"The one rule gives a big sign a big clear space and a small card a small one."},
+      {t:"Because millimeters are not allowed in guides", why:"Guides may use millimeters, but a fixed number doesn’t grow or shrink with the logo."},
+      {t:"So the logo can be stretched to fit the space", why:"You must never stretch a logo."},
+      {t:"Because printers can’t measure in millimeters or inches", why:"Printers can measure in both. Think about what happens when the logo gets bigger or smaller."}
     ]},
     {id:"d1u10-l7-x4", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><path class="d-sage" d="M40 92 C40 62 62 46 78 46 C78 76 62 92 40 92 Z" stroke-width="2.5"/><text x="180" y="18" font-weight="bold">B</text><path class="d-sage" d="M196 84 C196 66 248 56 300 56 C300 74 248 84 196 84 Z" stroke-width="2.5"/></svg>', alt:"Two leaf logos. A has normal proportions. B is the same leaf pulled very wide and flat.", q:"The guide shows the leaf logo as A. Which version is misuse?", options:[
-      {t:"A", why:"A has the correct proportions."},
-      {t:"B", ok:true, why:"It is stretched. Logos must keep their proportions."}
+      {t:"A", why:"The leaf in A has the correct proportions."},
+      {t:"B", ok:true, why:"The leaf in B is stretched. A logo must keep its proportions."}
     ]},
     {id:"d1u10-l7-x5", after:3, type:"spot", q:"A volunteer describes a poster for Hoshi Bakery. Tap each thing that breaks a typical brand guide.", ask:"breaks the guide", parts:[
       "I used ",
-      {t:"the stacked lockup", flag:false, why:"It is a planned version, so it is fine for a tall poster."},
+      {t:"the stacked lockup", flag:false, why:"The stacked lockup is one of the planned versions, and it suits a tall poster."},
       " in ",
-      {t:"the plum from the guide", flag:false, why:"Using the official color is correct."},
+      {t:"the plum from the guide", flag:false, why:"The plum is one of the official colors, so it’s correct."},
       ", and I ",
-      {t:"added a glowing outline", flag:true, why:"Effects such as glows and outlines are typical don’ts."},
+      {t:"added a glowing outline", flag:true, why:"A glow or an outline is an effect, and most brand guides don’t allow effects."},
       " so it stands out. I ",
-      {t:"squashed it a little", flag:true, why:"Logos must keep their proportions."},
+      {t:"squashed it a little", flag:true, why:"A logo must keep its proportions, even if it’s only squashed a little."},
       " to fit above the photo, and put it ",
-      {t:"on a busy photo of the shelves", flag:true, why:"Busy backgrounds hide the logo; use a plain area or the reversed version."},
+      {t:"on a busy photo of the shelves", flag:true, why:"A busy background hides the logo. A plain area or the reversed version would work."},
       ". The text is in ",
-      {t:"the brand’s text typeface", flag:false, why:"That follows the guide."},
+      {t:"the brand’s text typeface", flag:false, why:"The volunteer used the typeface from the guide, so there’s no mistake here."},
       "."
     ]},
     {id:"d1u10-l7-x6", after:4, type:"mcq", q:"What is the main advantage of giving staff a business card template instead of only a brand guide?", options:[
-      {t:"They change only the words; the design stays right", ok:true, why:"A template does the design work, so there is less to get wrong."},
+      {t:"They change only the words; the design stays right", ok:true, why:"The design is already finished in the template, so there’s less to get wrong."},
       {t:"Templates make a brand guide unnecessary", why:"Templates help, but people still need the rules for new situations."},
-      {t:"Templates let everyone choose their own colors and typefaces", why:"The point is that colors and type are already fixed."},
-      {t:"Templates are required by law for every business", why:"No law requires them."}
+      {t:"Templates let everyone choose their own colors and typefaces", why:"In a template, the colors and typefaces are already fixed."},
+      {t:"Templates are required by law for every business", why:"No law requires templates."}
     ]},
     {id:"d1u10-l7-x7", after:0, type:"mcq", q:"What was the 1970 New York City Transit Authority Graphics Standards Manual?", options:[
       {t:"Rules for the subway’s signs and graphics", ok:true, why:"Massimo Vignelli and Bob Noorda of Unimark set one typeface, line colors and exact layouts."},
-      {t:"A detailed map of every street in New York City", why:"It was a set of rules for signs and graphics."},
-      {t:"A law about advertising on subway trains", why:"It was a design manual, not a law."},
-      {t:"The first book about logos ever printed", why:"It was neither the first nor about logos in general."}
+      {t:"A detailed map of every street in New York City", why:"The manual had rules for signs and graphics. It wasn’t a street map."},
+      {t:"A law about advertising on subway trains", why:"The transit authority’s manual was about design. It wasn’t a law."},
+      {t:"The first book about logos ever printed", why:"The manual wasn’t the first book about logos, and it wasn’t about logos in general."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1251,45 +1251,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l11-x1", after:0, type:"mcq", q:"Which line in a color section will prevent the most mistakes?", options:[
-      {t:"“Marigold #F2C14E: small shapes only, never text on white”", ok:true, why:"It gives a code and a job, and it names the misuse people are likely to make."},
-      {t:"“Marigold #F2C14E”", why:"The code says which color, but not how to use it."},
-      {t:"“Our colors are warm and natural”", why:"This is a feeling, not a rule anyone can check."},
-      {t:"“Use the brand colors in a balanced way”", why:"This is too vague: everyone will balance them differently."}
+      {t:"“Marigold #F2C14E: small shapes only, never text on white”", ok:true, why:"The line gives a code, says what the color is for, and names the mistake that people are likely to make."},
+      {t:"“Marigold #F2C14E”", why:"The code tells people which color to use, but not how to use it."},
+      {t:"“Our colors are warm and natural”", why:"“Warm and natural” is a feeling. Nobody can check whether you followed it."},
+      {t:"“Use the brand colors in a balanced way”", why:"“Balanced” is too vague, so everyone will use the colors differently."}
     ]},
     {id:"d1u10-l11-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 110"><g stroke-width="1.5"><rect class="d-panel" x="10" y="10" width="100" height="60" rx="6"/><rect class="d-sage" x="120" y="10" width="100" height="60" rx="6"/><rect class="d-panel" x="230" y="10" width="100" height="60" rx="6"/></g><text x="60" y="45" text-anchor="middle" font-weight="bold">A</text><text x="170" y="45" text-anchor="middle" font-weight="bold">B</text><text x="280" y="45" text-anchor="middle" font-weight="bold">C</text><text x="60" y="92" text-anchor="middle" class="s">1.56 : 1</text><text x="170" y="92" text-anchor="middle" class="s">1.30 : 1</text><text x="280" y="92" text-anchor="middle" class="s">5.57 : 1</text></svg>', alt:"Three color pairs, A, B and C, with contrast ratios 1.56 to 1, 1.30 to 1 and 5.57 to 1.", q:"A guide lists these three color pairs. Which one may be used for small text?", options:[
-      {t:"A", why:"1.56 : 1 is far too low for any text."},
-      {t:"B", why:"1.30 : 1 is far too low for any text."},
-      {t:"C", ok:true, why:"5.57 : 1 is above the 4.5 : 1 that small text needs."}
+      {t:"A", why:"A contrast of 1.56 : 1 is far too low for any text."},
+      {t:"B", why:"A contrast of 1.30 : 1 is far too low for any text."},
+      {t:"C", ok:true, why:"Small text needs 4.5 : 1, and 5.57 : 1 is above that."}
     ]},
     {id:"d1u10-l11-x3", after:1, type:"sort", q:"Sort these lines from a type section.", buckets:["Clear enough to follow","Too vague"], items:[
-      {t:"Headings: Zilla Slab 700", b:0, why:"It names a font and a weight."},
-      {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"It gives the name, the weight and a minimum size."},
-      {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"It names a fallback."},
-      {t:"Use a friendly font for headings", b:1, why:"Hundreds of fonts could be called friendly."},
-      {t:"Keep text a readable size", b:1, why:"It gives no number, so everyone guesses."}
+      {t:"Headings: Zilla Slab 700", b:0, why:"The line names a font and a weight, so nobody has to guess."},
+      {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"The line gives the name, the weight and a minimum size."},
+      {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"The line names a fallback, so people know what to do without the brand fonts."},
+      {t:"Use a friendly font for headings", b:1, why:"You could call hundreds of fonts friendly."},
+      {t:"Keep text a readable size", b:1, why:"The line doesn’t give a number, so everyone has to guess."}
     ]},
     {id:"d1u10-l11-x4", after:1, type:"mcq", q:"Why does a brand guide name a fallback font?", options:[
-      {t:"So people know what to use when the brand fonts are missing", ok:true, why:"Office programs and emails often lack the brand fonts; a named fallback stops random choices."},
-      {t:"Because brand fonts are not allowed in emails", why:"They may be missing, not forbidden."},
-      {t:"So the business can change its fonts every year", why:"A fallback is for missing fonts, not for change."},
-      {t:"Because every font needs a second font to work", why:"A font works alone; the fallback is a backup."}
+      {t:"So people know what to use when the brand fonts are missing", ok:true, why:"Office programs and emails often don’t have the brand fonts. If the guide names a fallback, people don’t pick just any font."},
+      {t:"Because brand fonts are not allowed in emails", why:"Brand fonts are allowed in emails, but they may be missing there."},
+      {t:"So the business can change its fonts every year", why:"A fallback font doesn’t have anything to do with changing the brand’s fonts."},
+      {t:"Because every font needs a second font to work", why:"A font works alone. The fallback is only a backup."}
     ]},
     {id:"d1u10-l11-x5", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g class="d-panel" stroke-width="1.5"><rect x="6" y="6" width="104" height="90" rx="6"/><rect x="118" y="6" width="104" height="90" rx="6"/><rect x="230" y="6" width="104" height="90" rx="6"/></g><path class="d-sage" d="M36 84 C36 56 54 40 78 36 C78 66 60 84 36 84 Z" stroke-width="2.5"/><g transform="rotate(30 170 60)"><path class="d-sage" d="M148 84 C148 56 166 40 190 36 C190 66 172 84 148 84 Z" stroke-width="2.5"/></g><path class="d-gold" d="M240 70 C240 56 282 42 324 40 C324 56 282 70 240 70 Z" stroke-width="2.5"/><text x="58" y="114" text-anchor="middle" class="s">A</text><text x="170" y="114" text-anchor="middle" class="s">B</text><text x="282" y="114" text-anchor="middle" class="s">C</text></svg>', alt:"Three leaf logos in panels. A has normal proportions and the brand color. B is the same leaf turned at an angle. C is pulled wide and flat and in a different color.", q:"A volunteer’s misuse sheet shows these three panels. Which one should be labeled “✓ Correct”?", options:[
-      {t:"A", ok:true, why:"It has normal proportions, no turning and the brand color."},
-      {t:"B", why:"It is turned, so it is a don’t."},
-      {t:"C", why:"It shows two mistakes at once, stretched and recolored. A good don’t shows only one."}
+      {t:"A", ok:true, why:"In A, the logo has its normal proportions and the brand color, and it isn’t turned."},
+      {t:"B", why:"The logo in B is turned, so it’s a don’t."},
+      {t:"C", why:"The logo in C is stretched and recolored. A good don’t shows only one mistake at a time."}
     ]},
     {id:"d1u10-l11-x6", after:2, type:"mcq", q:"How should don’ts be shown, so nobody copies a wrong version by mistake?", options:[
-      {t:"Small, each with ✗ and a label, after the correct version", ok:true, why:"The correct version comes first, and every don’t is clearly marked."},
-      {t:"Large and in the middle of the page, so people notice them", why:"Big don’ts can be mistaken for the real logo."},
-      {t:"Without labels, so readers work out the mistake", why:"A guide should be quick to read, not a puzzle."},
-      {t:"On a separate page that is sent only to printers", why:"Everyone who uses the logo needs the don’ts."}
+      {t:"Small, each with ✗ and a label, after the correct version", ok:true, why:"People see the correct version first, and every don’t is clearly marked."},
+      {t:"Large and in the middle of the page, so people notice them", why:"If the don’ts are big, people may take them for the real logo."},
+      {t:"Without labels, so readers work out the mistake", why:"People should be able to read a guide quickly. They shouldn’t have to solve a puzzle."},
+      {t:"On a separate page that is sent only to printers", why:"Everyone who uses the logo needs to see the don’ts, not only printers."}
     ]},
     {id:"d1u10-l11-x7", after:9, type:"mcq", q:"A tester can’t find the minimum size on your guide. What does that tell you?", options:[
-      {t:"The rule needs to be easier to find or clearer", ok:true, why:"If a tester can’t find it, a printer won’t either."},
-      {t:"The tester didn’t try hard enough", why:"A guide is for people who are not designers."},
-      {t:"Minimum sizes don’t belong in a guide", why:"They do; they stop the logo being used too small."},
-      {t:"Nothing, because only designers read guides", why:"Printers, staff and volunteers read them too."}
+      {t:"The rule needs to be easier to find or clearer", ok:true, why:"If a tester can’t find the rule, a printer won’t find it either."},
+      {t:"The tester didn’t try hard enough", why:"People who aren’t designers must be able to use a guide too, so don’t blame the tester."},
+      {t:"Minimum sizes don’t belong in a guide", why:"A guide needs a minimum size, because it stops people from using the logo too small."},
+      {t:"Nothing, because only designers read guides", why:"Printers, staff and volunteers read the guide too."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1407,45 +1407,45 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","Use the one-color version."],["Embroidered cap","No fine lines or small text","Use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Center the submark so the corners don’t cut it off."],["Store sign","Seen from far away","Make the name large, with strong contrast."]]},
+    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","On a receipt, use the one-color version of the logo."],["Embroidered cap","No fine lines or small text","On a cap, use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Put the submark in the center so that the circle doesn’t cut off any of it."],["Store sign","Seen from far away","On a store sign, make the name large and give it strong contrast."]]},
     {id:"d1u10-l8-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><circle class="d-panel" cx="85" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="85" cy="74" r="24" stroke-width="3"/><path class="d-rose" d="M75 52 L79 42 L85 50 L91 42 L95 52 Z" stroke-width="2"/><text x="180" y="18" font-weight="bold">B</text><circle class="d-panel" cx="255" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="215" cy="70" r="14" stroke-width="2.5"/><rect class="d-inkf" x="234" y="64" width="84" height="12"/></svg>', alt:"Two round profile pictures. A shows the pomegranate symbol alone, centered with space around it. B shows the symbol with a wide block of words beside it; the words run off the right edge of the circle.", q:"Which profile picture follows this lesson’s advice?", options:[
-      {t:"A", ok:true, why:"The submark is centered and whole inside the round crop."},
-      {t:"B", why:"The wide lockup is cut off by the circle, and the words are too small."}
+      {t:"A", ok:true, why:"The submark is in the center, so the circle doesn’t cut anything off."},
+      {t:"B", why:"The circle cuts off the wide lockup, and the words are too small to read."}
     ]},
     {id:"d1u10-l8-x3", after:3, type:"mcq", q:"What is a mockup?", options:[
-      {t:"A design shown in a realistic setting", ok:true, why:"Examples are a card on a table or a sign on a storefront."},
-      {t:"A joke version of a rival’s logo", why:"That would be a parody, not a mockup."},
-      {t:"The first thumbnail sketch of a logo", why:"Thumbnails come at the start; mockups show a developed design in place."},
-      {t:"A list of all the touchpoints that a business needs", why:"That is a plan; a mockup is a picture of the design in use."}
+      {t:"A design shown in a realistic setting", ok:true, why:"A mockup can show a card on a table or a sign on a storefront, for example."},
+      {t:"A joke version of a rival’s logo", why:"A joke version of a logo is a parody."},
+      {t:"The first thumbnail sketch of a logo", why:"You draw thumbnails at the start. A mockup shows a developed design in place."},
+      {t:"A list of all the touchpoints that a business needs", why:"A list of touchpoints is a plan. A mockup is a picture of the design in use."}
     ]},
     {id:"d1u10-l8-x4", after:3, type:"mcq", q:"A client can afford one-color printing on brown paper bags. Which mockup is honest?", options:[
-      {t:"The one-color logo on a brown bag", ok:true, why:"It shows what will really be made."},
-      {t:"The full-color logo with a shiny gold outline on a white bag", why:"Neither the colors, the gold nor the white bag are in the budget."},
-      {t:"The logo floating in space with a glow, so it looks exciting", why:"It hides how the logo will really look on the bag."},
-      {t:"No mockup, only the logo file", why:"That is not dishonest, but it misses the chance to test the bag."}
+      {t:"The one-color logo on a brown bag", ok:true, why:"This mockup shows what the client will really get."},
+      {t:"The full-color logo with a shiny gold outline on a white bag", why:"The budget doesn’t cover the colors, the gold or the white bag."},
+      {t:"The logo floating in space with a glow, so it looks exciting", why:"Nobody can see from this how the logo will really look on the bag."},
+      {t:"No mockup, only the logo file", why:"It isn’t dishonest to show only the logo, but you miss the chance to test it on the bag."}
     ]},
     {id:"d1u10-l8-x5", after:3, type:"mcq", q:"Fatima downloads a free mockup photo of a store window to show her client’s sign. What should she check before using it in a presentation?", options:[
-      {t:"The license, and whether it asks for credit", ok:true, why:"“Free” files often have conditions, such as personal use only or credit."},
-      {t:"Nothing: anything free online may be used for work", why:"Free to download doesn’t mean free for every use."},
-      {t:"Only that the photo is high resolution", why:"Resolution matters, but the license comes first."},
-      {t:"Whether the window is the same color as the logo", why:"The license is the first thing to check."}
+      {t:"The license, and whether it asks for credit", ok:true, why:"“Free” files often have conditions. Some allow only personal use, and some ask for credit."},
+      {t:"Nothing: anything free online may be used for work", why:"A photo that is free to download isn’t always free for every use."},
+      {t:"Only that the photo is high resolution", why:"The resolution matters, but Fatima has to check something else first."},
+      {t:"Whether the window is the same color as the logo", why:"The color of the window isn’t the first thing to check. Is she allowed to use the photo at all?"}
     ]},
     {id:"d1u10-l8-x6", after:4, type:"mcq", q:"What is the best way to check that a new store sign will be readable?", options:[
-      {t:"Tape up a real-size print and look from the street", ok:true, why:"A real-size test in the real place shows distance and angle problems before the sign is made."},
-      {t:"Look at the design at 400% zoom on a big monitor", why:"That shows details nobody will see from the street."},
-      {t:"Ask the designer if it looks good", why:"Test with the real distance and real people, not opinions alone."},
-      {t:"Order the metal sign now and change it later if anything is wrong", why:"That is the most expensive way to find a problem."}
+      {t:"Tape up a real-size print and look from the street", ok:true, why:"A test at real size in the real place shows problems with distance and angle before the sign is made."},
+      {t:"Look at the design at 400% zoom on a big monitor", why:"At 400% zoom, you see details that nobody will see from the street."},
+      {t:"Ask the designer if it looks good", why:"An opinion isn’t enough. Test the sign with real people at the real distance."},
+      {t:"Order the metal sign now and change it later if anything is wrong", why:"If you find a problem after the sign is made, it’s very expensive to fix."}
     ]},
     {id:"d1u10-l8-x7", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="20" y="26" width="120" height="120" stroke-width="2"/><text x="24" y="40" font-weight="bold">Open today!</text><text x="24" y="142" class="s">12 Market Lane</text><text x="190" y="18" font-weight="bold">B</text><rect class="d-panel" x="200" y="26" width="120" height="120" stroke-width="2"/><text x="214" y="76" font-weight="bold">Open today!</text><text x="214" y="122" class="s">12 Market Lane</text></svg>', alt:"Two square posts. In A, the words Open today! touch the top edge and the address touches the bottom edge. In B, the same words are well inside the square with wide margins.", q:"An app shows buttons over the edges of posts. Which post keeps its words safe?", options:[
-      {t:"A", why:"Words at the very edges may be covered or cut off."},
-      {t:"B", ok:true, why:"The words are well inside the edges, away from app buttons and crops."}
+      {t:"A", why:"In A, the words are at the very edge, so the app may cover them or cut them off."},
+      {t:"B", ok:true, why:"In B, the words are well inside the edges, so app buttons and crops don’t reach them."}
     ]},
     {id:"d1u10-l8-x8", after:3, type:"sort", q:"Sort these mockups for a small café with a one-color print budget.", buckets:["Honest","Misleading"], items:[
-      {t:"The one-color logo on a plain paper cup", b:0, why:"It shows what the budget really allows."},
-      {t:"The sign shown at its real size on a photo of the real storefront", b:0, why:"It shows the real size in the real place."},
-      {t:"The profile picture shown at its tiny real size on a phone", b:0, why:"Real conditions show real problems."},
-      {t:"The logo pressed in gold foil on black card", b:1, why:"Gold foil is not in the budget."},
-      {t:"The sign filling a whole photo of the street, much bigger than the real wall", b:1, why:"It hides how small the real sign will look."}
+      {t:"The one-color logo on a plain paper cup", b:0, why:"The mockup shows what the budget really allows."},
+      {t:"The sign shown at its real size on a photo of the real storefront", b:0, why:"The mockup shows the sign at its real size and in the real place."},
+      {t:"The profile picture shown at its tiny real size on a phone", b:0, why:"At the real size, you can see the real problems."},
+      {t:"The logo pressed in gold foil on black card", b:1, why:"The budget pays for one-color printing, not for gold foil."},
+      {t:"The sign filling a whole photo of the street, much bigger than the real wall", b:1, why:"The real sign will be much smaller, and this mockup hides that."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1587,59 +1587,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l9-x1", after:0, type:"mcq", q:"According to WIPO, what is a trademark?", options:[
-      {t:"A sign that tells one business’s goods or services apart", ok:true, why:"WIPO: “a sign capable of distinguishing the goods or services of one enterprise from those of other enterprises.”"},
-      {t:"Any creative drawing, protected automatically when it is made", why:"That describes copyright."},
-      {t:"A certificate that a product is of high quality", why:"A trademark shows who a product comes from, not its quality."},
-      {t:"A business’s registered company name, which must also be its logo", why:"A company name and a trademark are different things, and logos are separate."}
+      {t:"A sign that tells one business’s goods or services apart", ok:true, why:"WIPO calls it “a sign capable of distinguishing the goods or services of one enterprise from those of other enterprises.”"},
+      {t:"Any creative drawing, protected automatically when it is made", why:"A drawing that is protected automatically when it’s made falls under copyright."},
+      {t:"A certificate that a product is of high quality", why:"A trademark shows who a product comes from. It doesn’t say anything about quality."},
+      {t:"A business’s registered company name, which must also be its logo", why:"A company name and a trademark are different things, and a logo is something separate again."}
     ]},
     {id:"d1u10-l9-x2", after:1, type:"sort", q:"Sort each statement: copyright or trademark?", buckets:["Copyright","Trademark"], items:[
-      {t:"Starts automatically when a work is made", b:0, why:"In most countries, copyright needs no registration."},
-      {t:"Asks whether customers could be confused", b:1, why:"Confusion about who goods come from is the trademark question."},
-      {t:"Registered for particular goods and services", b:1, why:"Trademarks are registered in classes."},
-      {t:"Asks whether a creative work was copied", b:0, why:"Copying of expression is the copyright question."},
-      {t:"Can be renewed again and again", b:1, why:"Registrations usually last ten years and can be renewed."}
+      {t:"Starts automatically when a work is made", b:0, why:"In most countries, you don’t have to register a work to have copyright."},
+      {t:"Asks whether customers could be confused", b:1, why:"Trademark law asks whether customers could be confused about who the goods come from."},
+      {t:"Registered for particular goods and services", b:1, why:"A trademark is registered in classes of goods and services."},
+      {t:"Asks whether a creative work was copied", b:0, why:"Copyright protects how a creative work is expressed, so the question is whether somebody copied that."},
+      {t:"Can be renewed again and again", b:1, why:"A trademark registration usually lasts ten years, and then you can renew it."}
     ]},
     {id:"d1u10-l9-x3", after:1, type:"mcq", q:"Mei registers her café’s name and logo as a trademark in Canada. Is the mark registered in Australia too?", options:[
-      {t:"No: rights are territorial, so she must apply there too", ok:true, why:"Protection is national or regional. The Madrid System can help her apply in many countries."},
-      {t:"Yes: a registration covers every country", why:"There is no single worldwide registration."},
-      {t:"Yes, but only for English-speaking countries", why:"Language doesn’t decide it; each country’s office does."},
-      {t:"Yes: the logo is copyrighted, so it is registered everywhere", why:"Copyright and trademark registration are different systems."}
+      {t:"No: rights are territorial, so she must apply there too", ok:true, why:"Protection is national or regional. The Madrid System can help Mei apply in many countries."},
+      {t:"Yes: a registration covers every country", why:"There’s no single registration for the whole world."},
+      {t:"Yes, but only for English-speaking countries", why:"The language doesn’t matter. Each country’s office decides."},
+      {t:"Yes: the logo is copyrighted, so it is registered everywhere", why:"Copyright and trademark registration are two different systems."}
     ]},
     {id:"d1u10-l9-x4", after:1, type:"mcq", q:"What is the Nice Classification used for?", options:[
-      {t:"Sorting goods and services into classes", ok:true, why:"It has 45 classes: 34 for goods and 11 for services."},
-      {t:"Ranking logos from the nicest to the least nice", why:"Nice is the city in France where the agreement was made."},
-      {t:"Choosing colors for a brand", why:"It is about goods and services, not design."},
-      {t:"Deciding which of two designers owns a disputed logo", why:"It classifies goods and services for trademark applications."}
+      {t:"Sorting goods and services into classes", ok:true, why:"The classification has 45 classes, 34 for goods and 11 for services."},
+      {t:"Ranking logos from the nicest to the least nice", why:"Nice is a city in France. The agreement was made there."},
+      {t:"Choosing colors for a brand", why:"The classification is about goods and services, not about design."},
+      {t:"Deciding which of two designers owns a disputed logo", why:"Offices use it for trademark applications. It doesn’t settle who owns a logo."}
     ]},
     {id:"d1u10-l9-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><g class="d-panel" stroke-width="1.5"><rect x="8" y="8" width="156" height="72" rx="6"/><rect x="176" y="8" width="156" height="72" rx="6"/><rect x="8" y="90" width="156" height="72" rx="6"/><rect x="176" y="90" width="156" height="72" rx="6"/></g><text x="20" y="28" font-weight="bold">A</text><circle class="d-sage" cx="60" cy="52" r="16" stroke-width="2"/><text x="84" y="50" class="s">plant shop</text><text x="84" y="66" class="s">vs plant shop</text><text x="188" y="28" font-weight="bold">B</text><circle class="d-sage" cx="228" cy="52" r="16" stroke-width="2"/><text x="252" y="50" class="s">plant shop</text><text x="252" y="66" class="s">vs tire shop</text><text x="20" y="110" font-weight="bold">C</text><path class="d-gold" d="M46 150 L60 116 L74 150 Z" stroke-width="2"/><text x="84" y="132" class="s">plant shop</text><text x="84" y="148" class="s">vs tire shop</text><text x="188" y="110" font-weight="bold">D</text><rect class="d-lup" x="214" y="118" width="28" height="28" stroke-width="2"/><text x="252" y="132" class="s">plant shop</text><text x="252" y="148" class="s">vs bakery</text></svg>', alt:"Four cases. A: a green leaf circle logo, a plant shop against another plant shop with a very similar logo. B: the same similar logos, a plant shop against a tire shop. C: a triangle logo, a plant shop against a tire shop. D: a square logo, a plant shop against a bakery.", q:"In each case, the first business has a green circle logo, and the second uses the logo shown. Which case has the highest risk of confusion?", options:[
-      {t:"A", ok:true, why:"Similar marks and the same kind of business give the highest risk."},
-      {t:"B", why:"The marks are similar, but plant shops and tire shops are unrelated."},
+      {t:"A", ok:true, why:"The marks are similar and the businesses are of the same kind, so people could easily mix them up."},
+      {t:"B", why:"The marks are similar, but a plant shop and a tire shop have nothing to do with each other."},
       {t:"C", why:"The marks are different and the businesses are unrelated, so the risk is low."},
-      {t:"D", why:"The marks are different, and a plant shop and a bakery are not closely related, so the risk is low."}
+      {t:"D", why:"The marks are different, and a plant shop and a bakery aren’t closely related, so the risk is low."}
     ]},
     {id:"d1u10-l9-x6", after:2, type:"mcq", q:"Your client’s logo is new and not registered anywhere. May you put ® next to it?", options:[
-      {t:"No: ® is only for registered marks", ok:true, why:"In many countries false use of ® is an offense. ™ can show a claim without registration."},
-      {t:"Yes: ® just means “this is a logo”", why:"® means registered."},
-      {t:"Yes, if the logo is original and drawn by you", why:"Originality doesn’t make a mark registered."},
-      {t:"Yes, but only on the website", why:"The rule doesn’t depend on the medium."}
+      {t:"No: ® is only for registered marks", ok:true, why:"In many countries, it’s an offense to use ® falsely. You can use ™ to show a claim without registration."},
+      {t:"Yes: ® just means “this is a logo”", why:"The ® sign doesn’t mean “logo”. It means “registered”."},
+      {t:"Yes, if the logo is original and drawn by you", why:"A logo can be original and still not be registered."},
+      {t:"Yes, but only on the website", why:"The rule is the same on a website, on paper and everywhere else."}
     ]},
     {id:"d1u10-l9-x7", after:3, type:"mcq", q:"Which name for a bakery will be easiest to protect as a trademark?", options:[
-      {t:"Hoshi Bakery", ok:true, why:"“Hoshi” is unexpected for bread, so it is distinctive."},
-      {t:"Fresh Bread Bakery", why:"It only describes the goods, so it is weak or not registrable."},
-      {t:"Good Bakery", why:"Praise words like “good” describe, so they are weak."},
-      {t:"The Bakery", why:"A generic word can’t point to one business."}
+      {t:"Hoshi Bakery", ok:true, why:"Nobody expects the word “Hoshi” for bread, so the name is distinctive."},
+      {t:"Fresh Bread Bakery", why:"The name only describes the goods, so it’s weak, or it may not be possible to register it."},
+      {t:"Good Bakery", why:"“Good” only praises the bakery, so the name is weak."},
+      {t:"The Bakery", why:"Every bakery is a bakery, so this name can’t point to one business."}
     ]},
     {id:"d1u10-l9-x8", after:5, type:"mcq", q:"Ravi has searched the name, the trademark database and a reverse image search tool for his new logo, and asked a few people about it. One result is close, in the same kind of business. When should he decide what to do about it?", options:[
-      {t:"Now, before money is spent on signs or printing", ok:true, why:"Changing a design or getting advice is cheap before production and expensive after."},
-      {t:"After the signs are made, if the other business complains", why:"A late change costs much more, and the confusion may already have happened."},
-      {t:"Only if the other business has registered its mark in every country", why:"Rights are by country; a registration in his own country is enough to matter."},
-      {t:"Never: a search result can’t be a problem if he didn’t copy it", why:"Accidental look-alikes can still confuse customers."}
+      {t:"Now, before money is spent on signs or printing", ok:true, why:"It’s cheap to change a design or get advice before anything is made. Afterward, it’s expensive."},
+      {t:"After the signs are made, if the other business complains", why:"A late change costs much more, and customers may already have mixed up the two businesses."},
+      {t:"Only if the other business has registered its mark in every country", why:"Trademark rights go country by country. If the other mark is registered in Ravi’s own country, that’s enough to matter."},
+      {t:"Never: a search result can’t be a problem if he didn’t copy it", why:"Customers can mix up two logos even if they look alike only by accident."}
     ]},
     {id:"d1u10-l9-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="20" y="10" width="120" height="100" rx="8" stroke-width="1.5"/><circle class="d-sage" cx="80" cy="60" r="36" stroke-width="2.5"/><path class="d-ink" d="M62 82 C62 58 80 44 96 42 C96 66 80 82 62 82 Z" stroke-width="2.5"/><text x="80" y="126" text-anchor="middle" class="s">Ana’s logo</text><rect class="d-panel" x="200" y="10" width="120" height="100" rx="8" stroke-width="1.5"/><circle class="d-sage" cx="260" cy="60" r="36" stroke-width="2.5"/><path class="d-ink" d="M244 80 C244 58 260 46 276 44 C276 66 262 80 244 80 Z" stroke-width="2.5"/><text x="260" y="126" text-anchor="middle" class="s">Garden center</text></svg>', alt:"Two logos side by side, both a leaf inside a green circle. They differ only slightly in the leaf’s size and angle. The left one is Ana’s; the right one belongs to a garden center.", q:"Ana finds that her simple leaf-in-a-circle logo looks very like a garden center’s logo in her town. She never saw it before. What should she do?", options:[
-      {t:"Change the design clearly, since the fields are related", ok:true, why:"Similar marks and related businesses mean high risk, copied or not."},
-      {t:"Nothing: she didn’t copy it, so there is no problem", why:"Confusion can happen even with an accidental look-alike."},
-      {t:"Change the green to a slightly different green and keep the rest", why:"Marks are compared as a whole; a small color change is not enough."},
-      {t:"Add ® so that people know hers is the real one", why:"® is only for registered marks, and it doesn’t remove confusion."}
+      {t:"Change the design clearly, since the fields are related", ok:true, why:"The marks are similar and the businesses are related, so the risk is high, even though she didn’t copy it."},
+      {t:"Nothing: she didn’t copy it, so there is no problem", why:"Customers can mix up the two logos even if they look alike only by accident."},
+      {t:"Change the green to a slightly different green and keep the rest", why:"Marks are compared as a whole, so a small color change isn’t enough."},
+      {t:"Add ® so that people know hers is the real one", why:"Only registered marks may use ®, and customers could still mix up the two logos."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1728,57 +1728,57 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l10-x1", after:0, type:"match", q:"Match each problem with the lesson idea that fixes it.", pairs:[["The logo turns into a blur at 1 cm","The reduction test: simplify","Lesson 4: thicker lines, fewer parts."],["The yellow text is hard to read","Check contrast: 4.5 : 1 for text","Lesson 5: use the accent for shapes."],["The wide logo is cut off in the profile circle","Use the submark","Lesson 6: plan versions for each space."],["The logo looks like a rival’s logo","Change the design as a whole","Lesson 10: similar marks and related goods."]]},
+    {id:"d1u10-l10-x1", after:0, type:"match", q:"Match each problem with the lesson idea that fixes it.", pairs:[["The logo turns into a blur at 1 cm","The reduction test: simplify","Lesson 4 suggests thicker lines and fewer parts."],["The yellow text is hard to read","Check contrast: 4.5 : 1 for text","Lesson 5 says to use the accent color for shapes, not for text."],["The wide logo is cut off in the profile circle","Use the submark","In lesson 6, you planned a version for each kind of space."],["The logo looks like a rival’s logo","Change the design as a whole","Lesson 10 explains the risk when marks are similar and the goods are related."]]},
     {id:"d1u10-l10-x2", after:2, type:"mcq", q:"Why is a combination mark a good choice for Spoke & Chain?", options:[
-      {t:"People must read the name, and the symbol must work alone", ok:true, why:"New customers need the name; the sticker and profile picture need the symbol alone."},
-      {t:"Combination marks are always the most beautiful kind", why:"No kind is always best; it is chosen for the name and the touchpoints."},
+      {t:"People must read the name, and the symbol must work alone", ok:true, why:"New customers need to read the name, and on the sticker and the profile picture the symbol stands alone."},
+      {t:"Combination marks are always the most beautiful kind", why:"No kind of logo is always the best. You choose it for the name and the touchpoints."},
       {t:"It is the only kind that can be registered as a trademark", why:"Every kind of logo can be a trademark."},
-      {t:"Emblems and wordmarks are not allowed for bike shops", why:"There is no such rule."}
+      {t:"Emblems and wordmarks are not allowed for bike shops", why:"A bike shop may use any kind of logo."}
     ]},
     {id:"d1u10-l10-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><g class="d-ink" stroke-width="1"><circle cx="58" cy="66" r="18"/><circle cx="110" cy="66" r="18"/><path d="M58 48 V84 M40 66 H76 M45 53 L71 79 M71 53 L45 79 M110 48 V84 M92 66 H128 M97 53 L123 79 M123 53 L97 79 M58 66 L80 40 L110 66 M80 40 H100"/></g><text x="190" y="18" font-weight="bold">B</text><g class="d-ink" stroke-width="7" fill="none"><rect x="222" y="48" width="48" height="26" rx="13"/><rect x="250" y="62" width="48" height="26" rx="13"/></g></svg>', alt:"Two marks for Spoke & Chain. A is a thin-line bicycle with many spokes. B is a chain link made of two thick, overlapping rounded rectangles.", q:"Which mark will work better on a 4 cm round sticker and a tiny profile picture?", options:[
-      {t:"A", why:"The thin spokes blur together when small."},
-      {t:"B", ok:true, why:"Thick lines and one simple idea survive small sizes."}
+      {t:"A", why:"When A is small, its thin spokes blur together."},
+      {t:"B", ok:true, why:"B has thick lines and one simple idea, so it still works at a small size."}
     ]},
     {id:"d1u10-l10-x4", after:4, type:"spot", q:"A learner describes their final card. Tap the choices that break this unit’s checklist.", ask:"break the checklist", parts:[
       "My card has ",
-      {t:"the horizontal lockup at the top", flag:false, why:"It is a planned version that suits a wide card."},
+      {t:"the horizontal lockup at the top", flag:false, why:"The horizontal lockup is one of the planned versions, and it suits a wide card."},
       ", ",
-      {t:"the phone number in yellow on white", flag:true, why:"Yellow on white is only about 1.8 : 1; text needs 4.5 : 1."},
+      {t:"the phone number in yellow on white", flag:true, why:"Yellow on white has a contrast of only about 1.8 : 1, and text needs 4.5 : 1."},
       ", ",
-      {t:"two typefaces", flag:false, why:"One or two typefaces is the goal."},
+      {t:"two typefaces", flag:false, why:"A card should have one or two typefaces, so two is fine."},
       ", ",
-      {t:"the email touching the bottom edge", flag:true, why:"Text needs a margin; nothing should touch the edges."},
+      {t:"the email touching the bottom edge", flag:true, why:"Text needs a margin, so the email shouldn’t touch the edge."},
       " and ",
-      {t:"the logo stretched to fill the width", flag:true, why:"Logos must keep their proportions."},
+      {t:"the logo stretched to fill the width", flag:true, why:"A logo must keep its proportions, so you can’t stretch it."},
       ". Everything is ",
-      {t:"lined up on one left edge", flag:false, why:"One alignment keeps the card calm and clear."},
+      {t:"lined up on one left edge", flag:false, why:"When everything lines up on one edge, the card looks calm and clear."},
       "."
     ]},
     {id:"d1u10-l10-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="22" width="150" height="90" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="22" y="34" width="70" height="8"/><rect class="d-softf" x="22" y="48" width="96" height="5"/><rect class="d-softf" x="22" y="84" width="80" height="5"/><rect class="d-softf" x="22" y="94" width="104" height="5"/><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="22" width="150" height="90" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="220" y="30" width="70" height="8"/><rect class="d-softf" x="234" y="46" width="90" height="5"/><rect class="d-softf" x="182" y="78" width="80" height="5"/><rect class="d-softf" x="200" y="104" width="104" height="5"/></svg>', alt:"Two business cards drawn as bars. In A, every line starts at the same left edge with a margin, in two groups. In B, the lines start at different places, one touches the left edge and one is near the bottom edge.", q:"Which card follows the layout checks from this unit?", options:[
-      {t:"A", ok:true, why:"One left edge, clear groups and a margin all around."},
-      {t:"B", why:"It has mixed starting points, uneven gaps and text near the edges."}
+      {t:"A", ok:true, why:"Card A has one left edge, clear groups and a margin all around."},
+      {t:"B", why:"In B, the lines start in different places, the gaps are uneven and some text is near the edges."}
     ]},
     {id:"d1u10-l10-x6", after:2, type:"sort", q:"Rosa’s plan has many parts. Which go in the brief, and which in the brand guide?", buckets:["Brief (before designing)","Brand guide (after designing)"], items:[
-      {t:"Who the customers are", b:0, why:"The brief describes the people the design is for."},
-      {t:"Three brand words", b:0, why:"They guide the design, so they come first."},
-      {t:"The rivals and their colors", b:0, why:"You study rivals before you design."},
-      {t:"The minimum size of the chain-link logo", b:1, why:"It comes from testing the finished logo."},
-      {t:"The HEX code of the navy", b:1, why:"Exact codes are decided during design and recorded in the guide."},
-      {t:"Don’t stretch the logo", b:1, why:"Misuse rules belong in the guide."}
+      {t:"Who the customers are", b:0, why:"The brief describes the people you’re designing for."},
+      {t:"Three brand words", b:0, why:"The three words guide the design, so you need them first."},
+      {t:"The rivals and their colors", b:0, why:"You study your rivals before you design."},
+      {t:"The minimum size of the chain-link logo", b:1, why:"You can only find the minimum size by testing the finished logo."},
+      {t:"The HEX code of the navy", b:1, why:"You decide on the exact codes while you design, and then you write them in the guide."},
+      {t:"Don’t stretch the logo", b:1, why:"Rules about misuse belong in the guide."}
     ]},
     {id:"d1u10-l10-x7", after:7, type:"order", q:"Put the main steps of this unit’s identity process in order.", items:[
-      {t:"Write the brief and choose three brand words", why:"Every later choice is tested against them."},
-      {t:"Draw many thumbnails and choose a concept", why:"Get past the obvious ideas first."},
-      {t:"Build the mark and test it small, in one color and reversed", why:"A concept is only useful once it survives these tests."},
-      {t:"Build the lockups and the submark", why:"The versions come from the tested mark."},
-      {t:"Write the brand guide", why:"The guide records the versions, colors and type that were decided."},
-      {t:"Test in place and check for look-alikes", why:"Do this before money is spent on production."}
+      {t:"Write the brief and choose three brand words", why:"You’ll test every later choice against the brief and the three words."},
+      {t:"Draw many thumbnails and choose a concept", why:"Your first sketches are often obvious, so draw many before you choose."},
+      {t:"Build the mark and test it small, in one color and reversed", why:"You can only use a concept if it still works small, in one color and reversed."},
+      {t:"Build the lockups and the submark", why:"You make the versions from the mark that you’ve tested."},
+      {t:"Write the brand guide", why:"In the guide, you write down the versions, the colors and the type that you decided on."},
+      {t:"Test in place and check for look-alikes", why:"Do this before you spend money on production."}
     ]},
     {id:"d1u10-l10-x8", after:0, type:"mcq", q:"Rosa is ready to print 500 cards and order a metal sign. Which last checks are most important?", options:[
-      {t:"A real-size test and a look-alike search", ok:true, why:"These catch the costly problems: an unreadable sign and a confusing mark."},
-      {t:"Adding ® to the logo so that it is protected", why:"® is only for registered marks."},
-      {t:"Making the logo more detailed so that it looks expensive", why:"More detail makes it weaker at small sizes."},
-      {t:"Changing the colors once more so that they feel fresh", why:"Changing now would break the plan and the guide."}
+      {t:"A real-size test and a look-alike search", ok:true, why:"These two checks find the expensive problems: a sign nobody can read and a mark that people mix up with another."},
+      {t:"Adding ® to the logo so that it is protected", why:"Only registered marks may use ®."},
+      {t:"Making the logo more detailed so that it looks expensive", why:"With more detail, the logo would be weaker at small sizes."},
+      {t:"Changing the colors once more so that they feel fresh", why:"If she changes the colors now, they no longer match the plan and the guide."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1862,45 +1862,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u10-l12-x1", after:0, type:"mcq", q:"Why does Rosa need a second touchpoint before she calls her identity finished?", options:[
-      {t:"To check that the look still works in a different shape", ok:true, why:"A card is wide and small; a post is square and seen on a screen. The system must work in both."},
-      {t:"Because one card can’t have a logo", why:"The card has a logo; the question is whether the look travels."},
-      {t:"So she can use different colors on the post", why:"The point is to keep the same colors."},
-      {t:"Because social posts are more important than cards", why:"Neither is more important; both must look like one business."}
+      {t:"To check that the look still works in a different shape", ok:true, why:"A card is wide and small, and a post is square and seen on a screen. The system must work in both."},
+      {t:"Because one card can’t have a logo", why:"The card does have a logo. She needs to know whether the look works somewhere else too."},
+      {t:"So she can use different colors on the post", why:"The post should have the same colors as the card."},
+      {t:"Because social posts are more important than cards", why:"Neither one is more important. Both must look as if they come from one business."}
     ]},
     {id:"d1u10-l12-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="20" y="24" width="120" height="120" stroke-width="2"/><rect class="d-lup" x="20" y="24" width="120" height="40" stroke-width="1.5"/><circle class="d-gold" cx="44" cy="44" r="13" stroke-width="1.5"/><rect class="d-inkf" x="32" y="78" width="80" height="10"/><rect class="d-softf" x="32" y="96" width="90" height="5"/><rect class="d-softf" x="32" y="120" width="70" height="5"/><text x="190" y="18" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="120" height="120" stroke-width="2"/><rect class="d-rose" x="200" y="24" width="120" height="40" stroke-width="1.5"/><path class="d-ink" d="M214 52 L224 34 L234 52 Z" stroke-width="2"/><rect class="d-inkf" x="250" y="78" width="66" height="10"/><rect class="d-softf" x="204" y="100" width="90" height="5"/><rect class="d-softf" x="230" y="138" width="88" height="5"/></svg>', alt:"Two square posts. A has a blue band with a gold circle, like the card’s submark, and the text on one left edge with margins. B has a pink band with a new triangle symbol, text starting in different places and a line of text at the very bottom edge.", q:"Rosa’s card uses navy, a yellow circle submark and one left edge. Which post belongs to the same system?", options:[
-      {t:"A", ok:true, why:"It has the same band color, the same submark and one left edge with margins."},
-      {t:"B", why:"It has a new color, a new symbol and text near the edge, so it looks like another business."}
+      {t:"A", ok:true, why:"Post A has the same band color, the same submark and one left edge with margins."},
+      {t:"B", why:"Post B has a new color, a new symbol and text near the edge, so it looks like another business."}
     ]},
     {id:"d1u10-l12-x3", after:1, type:"mcq", q:"Rosa’s heading wraps onto a second line in a place she doesn’t like. What is the simplest fix in the Design Lab?", options:[
-      {t:"Press Enter where the line should break", ok:true, why:"A line break you choose keeps related words together."},
-      {t:"Make the heading tiny so it fits on one line", why:"A tiny heading loses its job as the first thing to read."},
-      {t:"Stretch the text box past the edge of the post", why:"Then words fall into the unsafe area or off the post."},
-      {t:"Add spaces until the words move", why:"Spaces are unreliable and break when anything changes."}
+      {t:"Press Enter where the line should break", ok:true, why:"If you choose the line break yourself, you can keep words together that belong together."},
+      {t:"Make the heading tiny so it fits on one line", why:"The heading should be the first thing people read, and a tiny one won’t be."},
+      {t:"Stretch the text box past the edge of the post", why:"Some of the words would then be in the unsafe area or off the post."},
+      {t:"Add spaces until the words move", why:"Extra spaces are unreliable. As soon as anything changes, the line breaks in the wrong place again."}
     ]},
     {id:"d1u10-l12-x4", after:4, type:"sort", q:"Sort these rules from Rosa’s nephew’s notes.", buckets:["Clear enough to follow","Too vague"], items:[
-      {t:"Yellow #F4B942 is for shapes only, never text on white", b:0, why:"It gives a code, a job and a clear don’t."},
-      {t:"Keep the height of the chain link empty around the logo", b:0, why:"Measured with a part of the logo, so it works at any size."},
-      {t:"Stacked lockup for posts, submark for stickers", b:0, why:"It names the version and the place."},
-      {t:"Use the colors nicely", b:1, why:"Everyone will read “nicely” differently."},
-      {t:"Leave some room around the logo", b:1, why:"It doesn’t say how much room, so everyone will guess."}
+      {t:"Yellow #F4B942 is for shapes only, never text on white", b:0, why:"The rule gives a code, says what the color is for, and has a clear don’t."},
+      {t:"Keep the height of the chain link empty around the logo", b:0, why:"The space is measured with a part of the logo, so the rule works at any size."},
+      {t:"Stacked lockup for posts, submark for stickers", b:0, why:"The rule says which version to use and where."},
+      {t:"Use the colors nicely", b:1, why:"“Nicely” means something different to everyone."},
+      {t:"Leave some room around the logo", b:1, why:"The rule doesn’t say how much room, so everyone has to guess."}
     ]},
     {id:"d1u10-l12-x5", after:5, type:"mcq", q:"What is the cheapest way to check that Spoke & Chain’s sign will be readable from the street?", options:[
-      {t:"Tape a real-size paper print above the door and look from the street", ok:true, why:"One sheet of paper shows distance problems before the sign is made."},
-      {t:"Order the metal sign and replace it if needed", why:"That is the most expensive way to find a problem."},
-      {t:"Zoom in on the design on a big screen", why:"A screen up close shows nothing about reading from the street."},
-      {t:"Ask the sign maker whether it looks good", why:"Test with the real distance, not an opinion."}
+      {t:"Tape a real-size paper print above the door and look from the street", ok:true, why:"It only takes paper, and you see problems with the distance before the sign is made."},
+      {t:"Order the metal sign and replace it if needed", why:"If there’s a problem, she has to pay for the metal sign twice."},
+      {t:"Zoom in on the design on a big screen", why:"On a screen close to your eyes, you can’t tell how the sign reads from the street."},
+      {t:"Ask the sign maker whether it looks good", why:"The sign maker can only give an opinion. Test the sign at the real distance."}
     ]},
     {id:"d1u10-l12-x6", after:6, type:"mcq", q:"Rosa’s reverse image search finds a chain-link logo for a jewelry store in another country. What does this most likely mean?", options:[
-      {t:"Lower risk: different goods, different place, but note it", ok:true, why:"Similar marks matter most when the goods are related and the place overlaps."},
+      {t:"Lower risk: different goods, different place, but note it", ok:true, why:"Similar marks matter most when the goods are related and the businesses are in the same place."},
       {t:"High risk: she must change the logo at once", why:"Jewelry and bike repair are unrelated, and the store is in another country."},
       {t:"No risk at all, ever, so she can stop checking", why:"She still needs to check her own country and her own kind of business."},
-      {t:"She should add ® so that her logo is protected", why:"® is only for registered marks."}
+      {t:"She should add ® so that her logo is protected", why:"Only registered marks may use ®."}
     ]},
     {id:"d1u10-l12-x7", after:5, type:"order", q:"Put Rosa’s last steps before production in order.", items:[
-      {t:"Make the post and write the five rules", why:"The system is decided first."},
-      {t:"Print the card and sticker at real size and look at them", why:"Find size problems on paper."},
-      {t:"Fix anything the tests show", why:"Change the design while it is still cheap."},
-      {t:"Order the cards, stickers and sign", why:"Production comes last."}
+      {t:"Make the post and write the five rules", why:"Rosa has to decide on the system first."},
+      {t:"Print the card and sticker at real size and look at them", why:"On paper, she can find problems with the size."},
+      {t:"Fix anything the tests show", why:"She should change the design while it’s still cheap to do so."},
+      {t:"Order the cards, stickers and sign", why:"She orders last, when everything has been tested."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1917,76 +1917,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u10-cp01", lesson:"d1u10-l1", level:2, q:"A family restaurant has a logo on its sign, but its menus, website and delivery bags all look different. What would help customers most?", options:[
-     {t:"Use the same logo, colors and type everywhere", ok:true, why:"Repetition across touchpoints builds recognition."},
-     {t:"Design a new logo for each touchpoint, to keep things interesting", why:"New looks at every touchpoint make it harder to recognize."},
-     {t:"Remove the logo from everything except the sign", why:"The other touchpoints still need to look like the restaurant."},
-     {t:"Change only the sign, because it is the largest", why:"The problem is the lack of consistency across all touchpoints."}
+     {t:"Use the same logo, colors and type everywhere", ok:true, why:"When customers see the same look at every touchpoint, they learn to recognize the restaurant."},
+     {t:"Design a new logo for each touchpoint, to keep things interesting", why:"If every touchpoint looks new, the restaurant is harder to recognize."},
+     {t:"Remove the logo from everything except the sign", why:"The menus, the website and the bags should still look like the restaurant."},
+     {t:"Change only the sign, because it is the largest", why:"A new sign wouldn’t help, because the touchpoints still wouldn’t match each other."}
    ]},
    {id:"d1u10-cp02", lesson:"d1u10-l2", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="110" y="8" width="120" height="104" rx="8" stroke-width="1.5"/><circle class="d-gold" cx="170" cy="60" r="44" stroke-width="2.5"/><rect class="d-panel" x="130" y="50" width="80" height="20" stroke-width="1.5"/><text x="170" y="65" text-anchor="middle" font-weight="bold">KAVEH</text><path class="d-ink" d="M158 36 H182 M162 86 H178" stroke-width="3" stroke-linecap="round"/></svg>', alt:"A round badge with a band across the middle that holds the word KAVEH, with short lines above and below the band inside the circle.", q:"A rug repair shop uses this logo. The name is inside the badge and can’t be taken out. What kind of logo is it?", options:[
      {t:"An emblem", ok:true, why:"The name and the badge form one piece."},
-     {t:"A combination mark", why:"In a combination mark, the symbol and name can be used apart."},
-     {t:"A pictorial mark", why:"It isn’t a picture of a real thing."},
-     {t:"A lettermark", why:"It shows the full name, not initials."}
+     {t:"A combination mark", why:"In a combination mark, you can use the symbol and the name separately."},
+     {t:"A pictorial mark", why:"The logo isn’t a picture of a real thing."},
+     {t:"A lettermark", why:"The logo shows the full name, not just initials."}
    ]},
    {id:"d1u10-cp03", lesson:"d1u10-l3", level:2, q:"Which is the most useful line in an identity brief for a children’s dentist?", options:[
-     {t:"Brand words: calm, gentle, cheerful, not childish", ok:true, why:"Specific words, plus what it is not, guide every design choice."},
-     {t:"Brand words: professional, high quality, modern and clean", why:"Every dentist says this; it guides nothing."},
-     {t:"Logo: a tooth", why:"That jumps to a design before the brief is done, and every dentist uses a tooth."},
-     {t:"The designer likes purple", why:"The brief is about the client and customers."}
+     {t:"Brand words: calm, gentle, cheerful, not childish", ok:true, why:"The words are specific, and the line also says what the look should not be. That guides every design choice."},
+     {t:"Brand words: professional, high quality, modern and clean", why:"Every dentist could say this, so it doesn’t help the designer choose."},
+     {t:"Logo: a tooth", why:"The brief isn’t finished yet, so it’s too early for a design. Every dentist uses a tooth, too."},
+     {t:"The designer likes purple", why:"The brief is about the client and the customers, not about the designer."}
    ]},
    {id:"d1u10-cp05", lesson:"d1u10-l5", level:2, q:"A bakery’s pink text on white measures 3.2 : 1. It is used for opening hours in small type. What should the designer do?", options:[
-     {t:"Darken the pink until small text passes 4.5 : 1", ok:true, why:"A darker version usually still feels like the brand color."},
-     {t:"Keep it; brand colors are exempt from contrast rules", why:"Only text inside a logo is exempt."},
-     {t:"Make the text smaller so the color looks stronger", why:"Smaller text is harder to read."},
-     {t:"Add more pink elsewhere on the page", why:"More pink doesn’t fix the text contrast."}
+     {t:"Darken the pink until small text passes 4.5 : 1", ok:true, why:"A darker pink usually still feels like the brand’s color."},
+     {t:"Keep it; brand colors are exempt from contrast rules", why:"Only text inside a logo is an exception to the contrast rules."},
+     {t:"Make the text smaller so the color looks stronger", why:"Smaller text is even harder to read."},
+     {t:"Add more pink elsewhere on the page", why:"More pink on the page doesn’t change the contrast of the text."}
    ]},
    {id:"d1u10-cp06", lesson:"d1u10-l6", level:2, q:"A yoga studio needs its logo on a tall, narrow banner, a wide website header and a small round sticker. Which set of versions fits?", options:[
-     {t:"Stacked, horizontal and submark", ok:true, why:"Each version fits the shape of its space."},
-     {t:"The horizontal lockup everywhere, stretched to fit", why:"Logos must never be stretched."},
-     {t:"Three different new logos", why:"That breaks the identity; use versions of one logo."},
-     {t:"Only the name, typed in any font", why:"That loses the identity system."}
+     {t:"Stacked, horizontal and submark", ok:true, why:"There’s a version for each shape: tall, wide and small."},
+     {t:"The horizontal lockup everywhere, stretched to fit", why:"You must never stretch a logo."},
+     {t:"Three different new logos", why:"With three different logos, the studio would no longer have one identity."},
+     {t:"Only the name, typed in any font", why:"If the name is in just any font, the identity is lost."}
    ]},
    {id:"d1u10-cp07", lesson:"d1u10-l7", level:2, q:"Which rule from a brand guide is clear enough for a printer to follow?", options:[
-     {t:"Keep space equal to the symbol’s width on all sides", ok:true, why:"It is exact and works at any size."},
-     {t:"Give the logo some breathing room around it when you can", why:"This is too vague: every printer will guess differently."},
-     {t:"Use our colors in a nice way", why:"It is vague and gives no codes."},
-     {t:"Make the logo look good", why:"This is not a rule anyone can check."}
+     {t:"Keep space equal to the symbol’s width on all sides", ok:true, why:"The rule is exact, and it works at any size."},
+     {t:"Give the logo some breathing room around it when you can", why:"“Some breathing room” is too vague, so every printer will guess differently."},
+     {t:"Use our colors in a nice way", why:"“A nice way” is vague, and the rule doesn’t give any color codes."},
+     {t:"Make the logo look good", why:"Nobody can check whether a logo “looks good”."}
    ]},
    {id:"d1u10-cp08", lesson:"d1u10-l8", level:2, q:"A designer’s mockup shows a logo on a white bag, but the client will use brown paper bags. What should the designer do?", options:[
-     {t:"Mock it up on brown paper and test a print", ok:true, why:"Colors change on brown paper; an honest mockup shows that."},
-     {t:"Keep the white bag, because it looks cleaner", why:"It hides how the real bag will look."},
-     {t:"Add a gold outline so it shows on any bag", why:"Effects are not the fix, and gold may not be in the budget."},
-     {t:"Tell the client to switch to white bags", why:"Design for the client’s real materials first."}
+     {t:"Mock it up on brown paper and test a print", ok:true, why:"Colors look different on brown paper, and an honest mockup shows that."},
+     {t:"Keep the white bag, because it looks cleaner", why:"A white bag hides how the real bag will look."},
+     {t:"Add a gold outline so it shows on any bag", why:"Effects don’t solve the problem, and gold may not be in the budget."},
+     {t:"Tell the client to switch to white bags", why:"Start with the bags that the client really uses, and design for those."}
    ]},
    {id:"d1u10-cp09", lesson:"d1u10-l9", level:3, q:"Hamid wants to call his new phone repair shop “QuickFix” with a lightning logo. A search shows an existing phone repair chain in his country called “Kwik Fix” with a lightning bolt. What should he do?", options:[
-     {t:"Choose a clearly different name and mark", ok:true, why:"A similar sound, a similar logo and the same service give a high risk of confusion."},
-     {t:"Keep it, because the spelling is different", why:"Marks are compared as a whole, including sound."},
-     {t:"Keep it, but add ™", why:"™ doesn’t prevent confusion."},
-     {t:"Keep the name and change only the color of the bolt", why:"A color change alone is not enough."}
+     {t:"Choose a clearly different name and mark", ok:true, why:"The name sounds similar, the logo is similar and the service is the same, so the risk of confusion is high."},
+     {t:"Keep it, because the spelling is different", why:"Marks are compared as a whole, and their sound counts too."},
+     {t:"Keep it, but add ™", why:"Customers can still mix up the two shops when there’s a ™."},
+     {t:"Keep the name and change only the color of the bolt", why:"It isn’t enough to change only the color."}
    ]},
    {id:"d1u10-cp10", lesson:"d1u10-l10", level:2, q:"Which order of work fits this unit’s process for a small identity?", options:[
-     {t:"Brief, sketches, tests, colors and type, versions", ok:true, why:"Words and concept first; production checks last."},
-     {t:"Colors, then logo, then brief", why:"The brief should guide the colors and the logo."},
-     {t:"Sign and cards first, then write the brief afterwards", why:"Production comes after design and testing."},
-     {t:"Guide first, then sketches", why:"A guide records decisions that the design process makes."}
+     {t:"Brief, sketches, tests, colors and type, versions", ok:true, why:"You start with words and a concept, and the production checks come last."},
+     {t:"Colors, then logo, then brief", why:"You need the brief first, because it guides the colors and the logo."},
+     {t:"Sign and cards first, then write the brief afterwards", why:"You order signs and cards only after you’ve designed and tested the identity."},
+     {t:"Guide first, then sketches", why:"The guide records what you decided while designing, so you can’t write it first."}
    ]},
    {id:"d1u10-cp11", lesson:"d1u10-l4", level:2, fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><rect class="d-inkf" x="20" y="26" width="120" height="86" rx="6"/><path class="d-panel" d="M56 96 C56 66 76 48 104 44 C104 76 84 96 56 96 Z" stroke-width="0"/><text x="190" y="18" font-weight="bold">B</text><rect class="d-inkf" x="200" y="26" width="120" height="86" rx="6"/><path class="d-ink" d="M236 96 C236 66 256 48 284 44 C284 76 264 96 236 96 Z" stroke-width="2"/></svg>', alt:"Two dark boxes with a leaf logo. In A the leaf is a solid light shape that stands out clearly. In B the leaf is drawn as a dark outline on the dark box and almost disappears.", q:"Which is a proper reversed version of the leaf logo for a dark T-shirt?", options:[
      {t:"A", ok:true, why:"The light leaf stands out clearly on the dark background."},
-     {t:"B", why:"A dark outline on a dark background nearly disappears; a reversed logo is light on dark."},
-     {t:"Both", why:"B’s dark outline almost disappears on the dark box."},
-     {t:"Neither", why:"A is a proper reversed version: light on dark."}
+     {t:"B", why:"A dark outline nearly disappears on a dark background. A reversed logo is light on dark."},
+     {t:"Both", why:"The dark outline in B almost disappears on the dark box."},
+     {t:"Neither", why:"One of them does work. Look for the version that is light on dark."}
    ]},
    {id:"d1u10-cp13", lesson:"d1u10-l11", level:2, q:"A guide lists five color codes and nothing else. What is the most useful thing to add?", options:[
-     {t:"A job for each color, and which colors may carry text", ok:true, why:"Codes say which color; jobs and text pairs say how to use it."},
-     {t:"More colors, so people have more choice", why:"A small palette is easier to keep consistent."},
-     {t:"A paragraph about the history of each color", why:"Nice, but it doesn’t stop mistakes."},
-     {t:"The same codes again in a bigger size", why:"Repeating the codes adds no rule."}
+     {t:"A job for each color, and which colors may carry text", ok:true, why:"The codes only say which colors to use. People also need to know what each one is for and which ones are safe for text."},
+     {t:"More colors, so people have more choice", why:"It’s easier to stay consistent with a small palette."},
+     {t:"A paragraph about the history of each color", why:"The history may be nice to read, but it doesn’t stop anyone from making mistakes."},
+     {t:"The same codes again in a bigger size", why:"If you repeat the codes, people still don’t know how to use the colors."}
    ]},
    {id:"d1u10-cp14", lesson:"d1u10-l12", level:2, q:"Which two checks should come right before a small business orders signs and printing?", options:[
-     {t:"A real-size print test and a look-alike search", ok:true, why:"They catch an unreadable sign and a confusing mark while changes are cheap."},
-     {t:"A new color palette and a new typeface", why:"Changing now undoes the plan."},
-     {t:"Adding ® and a drop shadow", why:"® needs registration, and effects are a misuse."},
-     {t:"A longer brand guide and a slogan", why:"Neither tests the design in the real world."}
+     {t:"A real-size print test and a look-alike search", ok:true, why:"These checks find an unreadable sign or a confusing mark while it’s still cheap to change something."},
+     {t:"A new color palette and a new typeface", why:"If you change the colors and the typeface now, you undo the whole plan."},
+     {t:"Adding ® and a drop shadow", why:"You may only use ® for a registered mark, and a drop shadow counts as misuse of the logo."},
+     {t:"A longer brand guide and a slogan", why:"Neither a longer guide nor a slogan tests the design in the real world."}
    ]}
   ],
   codex:[
@@ -2276,447 +2276,447 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u10-q01", lesson:"d1u10-l1", level:1, q:"What is a visual identity?", options:[
-     {t:"The parts of a brand people see: logo, colors, type, pictures", ok:true, why:"It is the visible part of the brand that the business controls."},
-     {t:"What customers think and feel about a business after many visits", why:"That is the brand."},
-     {t:"The logo alone", why:"The logo is only one part of the identity."},
-     {t:"A legal certificate that proves who owns a business name", why:"That would be a registration, not an identity."}
+     {t:"The parts of a brand people see: logo, colors, type, pictures", ok:true, why:"The business controls this part of the brand, and people can see it."},
+     {t:"What customers think and feel about a business after many visits", why:"What customers think and feel about a business is the brand."},
+     {t:"The logo alone", why:"The logo is only one part of the visual identity."},
+     {t:"A legal certificate that proves who owns a business name", why:"A certificate comes from registering a name. It isn’t an identity."}
    ]},
    {id:"d1u10-q02", lesson:"d1u10-l1", level:2, q:"Sione’s surf school has a nice logo on its sign, but its van, its website and its T-shirts each use different colors and lettering. What will customers most likely experience?", options:[
-     {t:"They won’t connect the van, the site and the shirts", ok:true, why:"Without repeated colors and lettering, each touchpoint looks like a different business."},
-     {t:"They will remember the school better because of the variety", why:"Variety without a system makes recognition harder."},
-     {t:"Nothing, because only the sign matters", why:"People meet the school at every touchpoint, not only the sign."},
-     {t:"They will think the school is very large and well funded", why:"Inconsistency usually looks careless, not large."}
+     {t:"They won’t connect the van, the site and the shirts", ok:true, why:"The colors and lettering don’t repeat, so each touchpoint looks like a different business."},
+     {t:"They will remember the school better because of the variety", why:"If there’s variety without a system, people find it harder to recognize the school."},
+     {t:"Nothing, because only the sign matters", why:"People meet the school at every touchpoint, not only at the sign."},
+     {t:"They will think the school is very large and well funded", why:"When nothing matches, a business usually looks careless, not large."}
    ]},
    {id:"d1u10-q03", lesson:"d1u10-l1", level:1, q:"Which of these is a touchpoint for a hair salon?", options:[
-     {t:"The salon’s profile picture on a map app", ok:true, why:"Customers meet the salon there, often before they visit."},
-     {t:"The salon’s electricity bill", why:"Customers never see it."},
-     {t:"The brand of scissors the staff prefer at home", why:"This is not where customers meet the salon."},
-     {t:"The owner’s private notebook of ideas", why:"Customers don’t see it."}
+     {t:"The salon’s profile picture on a map app", ok:true, why:"Customers see the salon there, often before their first visit."},
+     {t:"The salon’s electricity bill", why:"Customers never see the electricity bill."},
+     {t:"The brand of scissors the staff prefer at home", why:"Customers don’t meet the salon at the homes of its staff."},
+     {t:"The owner’s private notebook of ideas", why:"Customers don’t see the owner’s private notebook."}
    ]},
    {id:"d1u10-q04", lesson:"d1u10-l1", level:2, q:"Which statement about a new logo is honest?", options:[
-     {t:"It helps people recognize and remember the business", ok:true, why:"That is what an identity does well."},
-     {t:"It will fix complaints about slow service within weeks", why:"An identity can’t fix the service."},
+     {t:"It helps people recognize and remember the business", ok:true, why:"An identity is good at helping people recognize a business and remember it."},
+     {t:"It will fix complaints about slow service within weeks", why:"If the service is slow, a new logo can’t fix it."},
      {t:"It guarantees more sales in the first month", why:"No logo can guarantee sales."},
-     {t:"It makes the brand, so the service no longer matters much", why:"The brand is built by everything the business does."}
+     {t:"It makes the brand, so the service no longer matters much", why:"Everything the business does builds the brand, and that includes the service."}
    ]},
    {id:"d1u10-q05", lesson:"d1u10-l1", level:3, q:"Lucía designs a logo for a bakery. Which plan shows she understands touchpoints?", options:[
-     {t:"She lists every touchpoint and tests the logo in each", ok:true, why:"An identity must work at every touchpoint, from huge to tiny."},
-     {t:"She designs it for the sign only, because that is the largest", why:"Small touchpoints, like profile pictures, are seen often and need planning."},
-     {t:"She uses a new color on each touchpoint to keep it fresh", why:"Repetition, not novelty, builds recognition."},
-     {t:"She waits until the bakery opens to think about touchpoints", why:"Touchpoints should shape the design from the start."}
+     {t:"She lists every touchpoint and tests the logo in each", ok:true, why:"An identity must work at every touchpoint, from huge signs to tiny icons."},
+     {t:"She designs it for the sign only, because that is the largest", why:"People often see small touchpoints, such as profile pictures, so she needs to plan for them too."},
+     {t:"She uses a new color on each touchpoint to keep it fresh", why:"People recognize a business when its look repeats, not when it’s new each time."},
+     {t:"She waits until the bakery opens to think about touchpoints", why:"The touchpoints should shape the design from the start."}
    ]},
    {id:"d1u10-q06", lesson:"d1u10-l1", level:1, q:"Why did makers put marks on pots, silver and store curtains long ago?", options:[
-     {t:"To show who made or sold the goods", ok:true, why:"Connecting goods with a maker is still a logo’s main job."},
-     {t:"To make the objects heavier and stronger", why:"Marks don’t change strength."},
-     {t:"Because marks were the only way to show prices", why:"Marks identified makers, not prices."},
-     {t:"Because every country had the same law about marks", why:"Practices differed between places and times."}
+     {t:"To show who made or sold the goods", ok:true, why:"The marks connected goods with their maker, and that’s still the main job of a logo."},
+     {t:"To make the objects heavier and stronger", why:"A mark doesn’t make an object any stronger."},
+     {t:"Because marks were the only way to show prices", why:"The marks told people about the maker, not about the price."},
+     {t:"Because every country had the same law about marks", why:"What people did with marks was different from place to place and from time to time."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u10-q07", lesson:"d1u10-l2", level:1, q:"A logo shows the full business name in specially drawn letters, with no picture. What kind is it?", options:[
-     {t:"A wordmark", ok:true, why:"The letters are the logo."},
+     {t:"A wordmark", ok:true, why:"In a wordmark, the letters are the logo."},
      {t:"A lettermark", why:"A lettermark uses initials, not the full name."},
-     {t:"An emblem", why:"An emblem puts the name inside a badge or seal."},
-     {t:"An abstract mark", why:"An abstract mark is a shape, not letters."}
+     {t:"An emblem", why:"In an emblem, the name is inside a badge or seal."},
+     {t:"An abstract mark", why:"An abstract mark is a shape and has no letters."}
    ]},
    {id:"d1u10-q08", lesson:"d1u10-l2", level:1, q:"What is the difference between a combination mark and an emblem?", options:[
-     {t:"A combination mark can come apart; an emblem is one piece", ok:true, why:"The emblem’s name is inside its shape."},
-     {t:"An emblem never has any words or letters in it at all", why:"An emblem contains the name."},
-     {t:"A combination mark can only ever be printed in one single color", why:"Color has nothing to do with the difference."},
-     {t:"There is no difference; the words mean the same", why:"They are separate kinds."}
+     {t:"A combination mark can come apart; an emblem is one piece", ok:true, why:"In an emblem, the name is inside the shape, so you can’t separate them."},
+     {t:"An emblem never has any words or letters in it at all", why:"An emblem does have words in it, because it contains the name."},
+     {t:"A combination mark can only ever be printed in one single color", why:"The difference has nothing to do with color."},
+     {t:"There is no difference; the words mean the same", why:"A combination mark and an emblem are two separate kinds of logo."}
    ]},
    {id:"d1u10-q09", lesson:"d1u10-l2", level:3, q:"Priya is opening “Rangoli Sweets”, a small store. Many customers will read the name only in passing on a busy street and on a tiny profile picture. Which kind of logo fits best?", options:[
-     {t:"A combination mark with a simple symbol", ok:true, why:"The name can be read on the sign, and the symbol can work alone in the tiny circle."},
-     {t:"An abstract mark with no name, to look like a global brand", why:"New customers wouldn’t know what it stands for."},
-     {t:"An emblem with the full name, address and year in a ring", why:"The small words would fail in the profile picture."},
-     {t:"A lettermark “RS”, since initials are always clearer", why:"Initials mean nothing to new customers."}
+     {t:"A combination mark with a simple symbol", ok:true, why:"People can read the name on the sign, and the symbol can work alone in the tiny circle."},
+     {t:"An abstract mark with no name, to look like a global brand", why:"New customers wouldn’t know what the abstract mark stands for."},
+     {t:"An emblem with the full name, address and year in a ring", why:"In the profile picture, the small words would be impossible to read."},
+     {t:"A lettermark “RS”, since initials are always clearer", why:"New customers don’t know what “RS” means."}
    ]},
    {id:"d1u10-q10", lesson:"d1u10-l2", level:2, q:"Why do many wordmarks use custom lettering?", options:[
-     {t:"So they don’t look like plain text", ok:true, why:"A small change, such as a joined pair or a shape for a dot, makes the name a logo."},
-     {t:"Because fonts can never be used in logos", why:"Many fonts may be used in logos; check the license."},
-     {t:"Because custom letters are always easier to read", why:"Readability depends on the drawing; the reason is distinctiveness."},
-     {t:"To avoid having to choose any colors for the logo", why:"Lettering and color are separate choices."}
+     {t:"So they don’t look like plain text", ok:true, why:"One small change is enough to turn a name into a logo, such as two joined letters or a special shape for a dot."},
+     {t:"Because fonts can never be used in logos", why:"Many fonts may be used in logos, but you have to check the license."},
+     {t:"Because custom letters are always easier to read", why:"Custom letters are easy or hard to read depending on how they’re drawn. Designers mainly want the name to look distinctive."},
+     {t:"To avoid having to choose any colors for the logo", why:"Lettering and color are separate choices, so you still have to choose colors."}
    ]},
    {id:"d1u10-q11", lesson:"d1u10-l2", level:2, q:"What is the main risk of a lettermark for a new business?", options:[
-     {t:"Initials mean nothing to new customers", ok:true, why:"People don’t yet know what the letters stand for, and many businesses share initials."},
-     {t:"Lettermarks can’t be printed in one color", why:"They usually print very well in one color."},
-     {t:"Lettermarks are too wide for signs", why:"They are usually compact."},
-     {t:"Lettermarks are not allowed as trademarks in most countries", why:"Letters can be trademarks."}
+     {t:"Initials mean nothing to new customers", ok:true, why:"People don’t know yet what the letters stand for, and many businesses share the same initials."},
+     {t:"Lettermarks can’t be printed in one color", why:"Lettermarks usually print very well in one color."},
+     {t:"Lettermarks are too wide for signs", why:"Lettermarks are usually compact, not wide."},
+     {t:"Lettermarks are not allowed as trademarks in most countries", why:"Letters can be trademarks too."}
    ]},
    {id:"d1u10-q12", lesson:"d1u10-l2", level:1, q:"Which of these is an example of a mascot?", options:[
-     {t:"A friendly cartoon owl used by a bookstore", ok:true, why:"A character with a personality is a mascot."},
-     {t:"Three overlapping circles", why:"That is an abstract mark."},
-     {t:"The initials “LCB” in a circle", why:"That is a lettermark, perhaps in an emblem."},
-     {t:"The name “La Ceiba” drawn in custom letters for the store", why:"That is a wordmark."}
+     {t:"A friendly cartoon owl used by a bookstore", ok:true, why:"A mascot is a character with a personality, and this owl is one."},
+     {t:"Three overlapping circles", why:"Overlapping circles that don’t show a real thing are an abstract mark."},
+     {t:"The initials “LCB” in a circle", why:"Initials are a lettermark. In a circle like this, they may be part of an emblem."},
+     {t:"The name “La Ceiba” drawn in custom letters for the store", why:"A name in custom letters is a wordmark."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u10-q13", lesson:"d1u10-l3", level:1, q:"What are brand attributes?", options:[
-     {t:"A few adjectives for how the brand should feel", ok:true, why:"For example “welcoming, knowledgeable, rooted”."},
-     {t:"The list of products the business sells", why:"That is part of describing the business."},
-     {t:"The final colors and fonts chosen by the designer", why:"Those come later and are tested against the attributes."},
-     {t:"The legal owners of the business", why:"Attributes describe feeling, not ownership."}
+     {t:"A few adjectives for how the brand should feel", ok:true, why:"A bookstore might choose “welcoming, knowledgeable, rooted”, for example."},
+     {t:"The list of products the business sells", why:"A list of products helps to describe the business, but it doesn’t say how the brand should feel."},
+     {t:"The final colors and fonts chosen by the designer", why:"The colors and fonts come later, and you test them against the attributes."},
+     {t:"The legal owners of the business", why:"Attributes describe a feeling. They don’t say who owns the business."}
    ]},
    {id:"d1u10-q14", lesson:"d1u10-l3", level:2, q:"Dmitri’s client says: “We want to look professional and high quality.” What is the best next step?", options:[
-     {t:"Ask questions to find more specific words", ok:true, why:"“Professional” and “quality” fit every business; specific words guide design."},
-     {t:"Write “professional, high quality” in the brief and start drawing", why:"These words don’t help you choose anything."},
-     {t:"Choose navy blue, because it looks professional", why:"That jumps to a design choice before the brief is clear."},
-     {t:"Copy the most professional-looking rival", why:"Copying causes confusion and possible legal problems."}
+     {t:"Ask questions to find more specific words", ok:true, why:"“Professional” and “high quality” fit every business. With more specific words, you know what to design."},
+     {t:"Write “professional, high quality” in the brief and start drawing", why:"“Professional” and “high quality” don’t help you choose anything."},
+     {t:"Choose navy blue, because it looks professional", why:"The brief isn’t clear yet, so it’s too early to choose a color."},
+     {t:"Copy the most professional-looking rival", why:"A copy confuses customers and may cause legal problems."}
    ]},
    {id:"d1u10-q15", lesson:"d1u10-l3", level:2, q:"Why look at rivals’ logos side by side before drawing?", options:[
-     {t:"To see what everyone does, and where to differ", ok:true, why:"Then you can keep helpful habits and avoid looking like everyone else."},
-     {t:"To pick the best rival logo and copy it with small changes", why:"That risks confusion and trademark trouble."},
-     {t:"To find out how much rivals paid their designers", why:"That is not the purpose of the research."},
-     {t:"Because the law requires a rival search before drawing", why:"It is good practice, not a legal step before sketching."}
+     {t:"To see what everyone does, and where to differ", ok:true, why:"You can keep the habits that help customers, and you won’t look like everyone else."},
+     {t:"To pick the best rival logo and copy it with small changes", why:"If your logo is close to a rival’s, customers may be confused, and you may get trademark trouble."},
+     {t:"To find out how much rivals paid their designers", why:"You do this research to learn about the logos, not about prices."},
+     {t:"Because the law requires a rival search before drawing", why:"Looking at rivals is good practice, but no law requires it before you sketch."}
    ]},
    {id:"d1u10-q16", lesson:"d1u10-l3", level:1, q:"What are thumbnails in logo design?", options:[
-     {t:"Small, fast sketches for exploring ideas", ok:true, why:"They are rough and for the designer’s own thinking."},
-     {t:"Finished logos shown to the client", why:"Those come much later."},
-     {t:"Tiny versions of a finished logo, used for favicons", why:"That is a tiny logo version, not a sketch stage."},
-     {t:"Photos of the client’s store", why:"Photos can be research, but they are not thumbnails."}
+     {t:"Small, fast sketches for exploring ideas", ok:true, why:"Thumbnails are rough, and they help the designer think."},
+     {t:"Finished logos shown to the client", why:"The client sees finished logos much later."},
+     {t:"Tiny versions of a finished logo, used for favicons", why:"A favicon is a tiny version of the finished logo, but thumbnails are sketches from the beginning."},
+     {t:"Photos of the client’s store", why:"Photos of the store can be part of your research, but they aren’t thumbnails."}
    ]},
    {id:"d1u10-q17", lesson:"d1u10-l3", level:3, q:"Hana draws 20 thumbnails for a café. Her first six are all coffee cups. What does this most likely show?", options:[
-     {t:"The obvious ideas came first", ok:true, why:"Many sketches help you get past the ideas every rival has."},
-     {t:"A cup is the only possible idea for a café", why:"Many other links exist: the name, the place, the people, the feeling."},
-     {t:"She should stop and polish the first cup", why:"Polishing the first idea skips the search."},
-     {t:"Thumbnails don’t work for cafés", why:"They work for any business."}
+     {t:"The obvious ideas came first", ok:true, why:"If you make many sketches, you get past the ideas that every rival has too."},
+     {t:"A cup is the only possible idea for a café", why:"There are many other places to start: the name, the place, the people or the feeling."},
+     {t:"She should stop and polish the first cup", why:"If she polishes the first idea now, she never searches for a better one."},
+     {t:"Thumbnails don’t work for cafés", why:"Thumbnails work for any business."}
    ]},
    {id:"d1u10-q18", lesson:"d1u10-l3", level:2, q:"Which is the best way to choose which thumbnails to develop?", options:[
-     {t:"Test them against the brief and at a small size", ok:true, why:"Check the brand attributes, the difference from rivals, the small size, a concept you can say in one sentence, and the fit with the name."},
-     {t:"Choose the ones you personally like most", why:"Taste is not a test; the brief is."},
-     {t:"Choose the ones with the most detail", why:"Detail often fails at small sizes."},
-     {t:"Let a coin decide between the ten most colorful sketches", why:"A random choice ignores the brief."}
+     {t:"Test them against the brief and at a small size", ok:true, why:"Check the brand attributes, the difference from rivals and the small size. The concept should fit in one sentence, and it should fit the name."},
+     {t:"Choose the ones you personally like most", why:"Your taste isn’t a test. The brief tells you what the logo needs."},
+     {t:"Choose the ones with the most detail", why:"Details often don’t work at small sizes."},
+     {t:"Let a coin decide between the ten most colorful sketches", why:"With a coin, you ignore everything in the brief."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u10-q19", lesson:"d1u10-l4", level:1, q:"What is the reduction test?", options:[
-     {t:"Viewing a logo at its smallest real size", ok:true, why:"It shows which lines, gaps and words disappear."},
-     {t:"Lowering the price of logo design", why:"It is a design test, not a price."},
-     {t:"Removing colors one at a time until none are left", why:"That is closer to making a one-color version."},
-     {t:"Asking clients to remove words from the name", why:"The test is about size and detail."}
+     {t:"Viewing a logo at its smallest real size", ok:true, why:"At the smallest size, you can see which lines, gaps and words disappear."},
+     {t:"Lowering the price of logo design", why:"The reduction test is about the design. It has nothing to do with the price."},
+     {t:"Removing colors one at a time until none are left", why:"When you take colors away, you’re making something like a one-color version."},
+     {t:"Asking clients to remove words from the name", why:"The test is about size and detail, not about the business’s name."}
    ]},
    {id:"d1u10-q20", lesson:"d1u10-l4", level:2, q:"A logo’s idea depends on two colors overlapping. What happens when it is printed in one color on a rubber stamp?", options:[
-     {t:"The overlap, and the idea, disappear", ok:true, why:"The meaning must be in the shape to survive one-color use."},
-     {t:"Nothing changes, because stamps keep colors", why:"A rubber stamp prints one color."},
-     {t:"The logo becomes clearer", why:"Losing the overlap removes the idea."},
-     {t:"The stamp automatically adds a second color", why:"Stamps print one ink."}
+     {t:"The overlap, and the idea, disappear", ok:true, why:"The logo’s idea has to be in its shape. Only then does it still work in one color."},
+     {t:"Nothing changes, because stamps keep colors", why:"A rubber stamp prints only one color."},
+     {t:"The logo becomes clearer", why:"In one color, nobody can see the overlap anymore, so the logo isn’t clearer."},
+     {t:"The stamp automatically adds a second color", why:"A stamp prints with one ink."}
    ]},
    {id:"d1u10-q21", lesson:"d1u10-l4", level:1, q:"Kenji’s wave logo is dark blue. It must go on dark blue swim caps. Which version should he use?", options:[
-     {t:"White waves on the blue cap", ok:true, why:"This is the reversed version: light on dark, so the waves stand out."},
-     {t:"The waves flipped left to right, in dark blue", why:"Flipping doesn’t help; dark blue on dark blue still disappears. Reversed means light on dark."},
-     {t:"The usual dark blue waves", why:"Dark blue on a dark blue cap almost disappears."},
-     {t:"The full logo with its small tagline", why:"Small words fail on a cap, and the color problem stays."}
+     {t:"White waves on the blue cap", ok:true, why:"In the reversed version, the logo is light on dark, so the waves stand out on the cap."},
+     {t:"The waves flipped left to right, in dark blue", why:"Even when they’re flipped, dark blue waves disappear on a dark blue cap. “Reversed” is about light and dark."},
+     {t:"The usual dark blue waves", why:"Dark blue waves almost disappear on a dark blue cap."},
+     {t:"The full logo with its small tagline", why:"The tagline would be too small to read on a cap, and dark blue would still disappear on dark blue."}
    ]},
    {id:"d1u10-q22", lesson:"d1u10-l4", level:2, q:"In a reversed version, thin white lines often look thinner than the same dark lines on white. What should the designer do?", options:[
-     {t:"Make the white lines slightly thicker", ok:true, why:"A small adjustment keeps the two versions looking equal."},
-     {t:"Never make a reversed version", why:"A reversed version is needed for dark backgrounds."},
-     {t:"Add a drop shadow behind the white lines", why:"Effects add noise; adjust the weight instead."},
-     {t:"Use a gray background instead of dark", why:"That may fail contrast and doesn’t solve the problem."}
+     {t:"Make the white lines slightly thicker", ok:true, why:"After this small change, the two versions look equally strong."},
+     {t:"Never make a reversed version", why:"On a dark background, you need a reversed version."},
+     {t:"Add a drop shadow behind the white lines", why:"Effects like a drop shadow add noise. Change the weight of the lines instead."},
+     {t:"Use a gray background instead of dark", why:"White on gray may not have enough contrast, and the lines would still look thin."}
    ]},
    {id:"d1u10-q23", lesson:"d1u10-l4", level:3, q:"Kenji’s swim school logo has two waves, the name, and the line “Since 2026 · Children and adults” in small letters. It will be used on caps, a sign and a favicon. Which plan is best?", options:[
-     {t:"A responsive set without the small line when small", ok:true, why:"Each smaller version keeps only what works at that size."},
-     {t:"Use the full logo everywhere, so it always looks the same", why:"The small line and maybe the name will fail on caps and the favicon."},
-     {t:"Make the small line bigger so it can be read in the favicon", why:"There is no room for words at 16 pixels."},
-     {t:"Remove the waves and keep only the small line", why:"The waves are the part that works small."}
+     {t:"A responsive set without the small line when small", ok:true, why:"Each smaller version keeps only the parts that work at that size."},
+     {t:"Use the full logo everywhere, so it always looks the same", why:"On the caps and the favicon, the small line would be unreadable, and maybe the name too."},
+     {t:"Make the small line bigger so it can be read in the favicon", why:"At 16 pixels, there’s no room for words."},
+     {t:"Remove the waves and keep only the small line", why:"The waves are the part that works at a small size, so he should keep them."}
    ]},
    {id:"d1u10-q24", lesson:"d1u10-l4", level:2, q:"Two new logos: A is a plain circle. B is a simple, balanced fox head made of a few shapes. Which would Henderson and Cote’s findings predict people recognize better?", options:[
-     {t:"B", ok:true, why:"It looks like a real thing, its parts fit together, and it is not too plain or too busy."},
-     {t:"A, because the plainest logos are remembered best", why:"A plain circle is simple, but it is too plain to remember as one business’s mark."},
-     {t:"A, because a circle is the most harmonious shape", why:"Harmony was one finding; the logos recognized best were also natural and moderately elaborate."},
-     {t:"Neither; the study found that shape doesn’t matter", why:"The study was about exactly these design features."}
+     {t:"B", ok:true, why:"A fox head looks like a real thing, its parts fit together, and it’s not too plain or too busy."},
+     {t:"A, because the plainest logos are remembered best", why:"A plain circle is simple, but it’s too plain for people to remember whose it is."},
+     {t:"A, because a circle is the most harmonious shape", why:"Harmony was one finding, but the best-recognized logos were also natural and moderately elaborate."},
+     {t:"Neither; the study found that shape doesn’t matter", why:"The study was about design features like these, and it found that they do matter."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u10-q25", lesson:"d1u10-l5", level:1, q:"In a brand palette, what is the accent color for?", options:[
-     {t:"Small highlights and buttons", ok:true, why:"A little accent stands out because the rest is calmer."},
-     {t:"Most of the background", why:"Backgrounds are usually a neutral."},
-     {t:"All body text", why:"Body text needs a dark neutral with strong contrast."},
-     {t:"Nothing; it is only decoration", why:"It has a job: drawing attention to small things."}
+     {t:"Small highlights and buttons", ok:true, why:"The rest of the design is calmer, so a little accent color stands out."},
+     {t:"Most of the background", why:"Backgrounds usually have a neutral color."},
+     {t:"All body text", why:"Body text needs a dark neutral that contrasts strongly with the background."},
+     {t:"Nothing; it is only decoration", why:"The accent has a job. It draws attention to small things."}
    ]},
    {id:"d1u10-q26", lesson:"d1u10-l5", level:2, q:"A brand’s orange measures 2.97 : 1 against white. Where can it be used safely?", options:[
-     {t:"For shapes, not for small text on white", ok:true, why:"Normal text needs 4.5 : 1; shapes and decoration don’t carry the text."},
-     {t:"For all text, because it is the brand color", why:"Brand colors must still pass contrast for text."},
-     {t:"Only in the logo, and nowhere else at all", why:"It can also be used for shapes and lines."},
-     {t:"For small text, if the text is bold", why:"Bold small text still needs 4.5 : 1."}
+     {t:"For shapes, not for small text on white", ok:true, why:"Normal text needs 4.5 : 1, and this orange is far below that. Shapes don’t have to be read."},
+     {t:"For all text, because it is the brand color", why:"Text needs enough contrast, even in a brand color."},
+     {t:"Only in the logo, and nowhere else at all", why:"The orange can appear outside the logo too, for example in shapes and lines."},
+     {t:"For small text, if the text is bold", why:"Small text needs 4.5 : 1 even when it’s bold."}
    ]},
    {id:"d1u10-q27", lesson:"d1u10-l5", level:2, q:"Why should brand colors be written as HEX, RGB and print values?", options:[
-     {t:"So screens and printers all match the same color", ok:true, why:"Different jobs need different codes, and nobody has to guess."},
-     {t:"Because colors change meaning in each system", why:"The meaning stays; the codes are for matching."},
-     {t:"So the client can change colors more easily each month", why:"Codes keep colors stable."},
-     {t:"Because HEX codes are needed for printing", why:"Print uses CMYK or spot colors; HEX is for screens."}
+     {t:"So screens and printers all match the same color", ok:true, why:"A screen needs a different code than a printer. With all the codes, nobody has to guess."},
+     {t:"Because colors change meaning in each system", why:"The color’s meaning stays the same. The codes are there so that people can match it."},
+     {t:"So the client can change colors more easily each month", why:"The codes are there to keep the colors the same."},
+     {t:"Because HEX codes are needed for printing", why:"Printers use CMYK or spot colors, and HEX is for screens."}
    ]},
    {id:"d1u10-q28", lesson:"d1u10-l5", level:3, q:"Oluwaseun’s tailoring shop serves customers who read English and Yoruba, which uses accented letters such as ẹ and ọ. What should he check about a brand typeface?", options:[
-     {t:"That it includes all the accented letters", ok:true, why:"Missing characters break words or fall back to another font."},
-     {t:"That it is the most popular font this year", why:"Popularity doesn’t guarantee coverage."},
-     {t:"That it has at least fifteen weights", why:"Two or three weights are enough; coverage matters more."},
-     {t:"That it looks like the rivals’ fonts", why:"Looking like rivals makes recognition harder."}
+     {t:"That it includes all the accented letters", ok:true, why:"If a letter is missing, the word breaks, or the letter appears in another font."},
+     {t:"That it is the most popular font this year", why:"A popular font may still not have the letters he needs."},
+     {t:"That it has at least fifteen weights", why:"Two or three weights are enough. It’s more important that the font has every letter."},
+     {t:"That it looks like the rivals’ fonts", why:"If his font looks like the rivals’ fonts, his shop is harder to recognize."}
    ]},
    {id:"d1u10-q29", lesson:"d1u10-l5", level:1, q:"A café’s wordmark is pale gold on cream, about 2 : 1. Its menu uses the same pale gold for the prices. Which text does WCAG’s contrast rule apply to?", options:[
-     {t:"The prices", ok:true, why:"Text in a logo is an exception, but menu text is not. The prices need 4.5 : 1."},
-     {t:"The wordmark, because it is the most visible text", why:"Logo text is an exception in WCAG’s contrast rule."},
-     {t:"Both the wordmark and the prices", why:"Text that is part of a logo has no contrast requirement."},
-     {t:"Neither, because both use the brand color", why:"Brand colors are not exempt; only text inside a logo is."}
+     {t:"The prices", ok:true, why:"Text in a logo is an exception, but text on a menu isn’t. The prices need 4.5 : 1."},
+     {t:"The wordmark, because it is the most visible text", why:"The contrast rule in WCAG makes an exception for text in a logo."},
+     {t:"Both the wordmark and the prices", why:"The rule applies to one of them, but text that is part of a logo has no contrast requirement."},
+     {t:"Neither, because both use the brand color", why:"Brand colors aren’t an exception. Only text inside a logo is."}
    ]},
    {id:"d1u10-q30", lesson:"d1u10-l5", level:2, q:"Which statement about choosing a brand color is best supported by evidence?", options:[
-     {t:"Color links are learned and depend on context", ok:true, why:"So test with real people from the audience."},
-     {t:"Blue always makes customers trust a business", why:"This overstates weak and context-dependent effects."},
-     {t:"Red always makes people hungry", why:"This is an overclaim."},
-     {t:"Green means the same thing to people in every culture", why:"Meanings vary between cultures."}
+     {t:"Color links are learned and depend on context", ok:true, why:"The same color can mean different things to different people, so test it with real people from your audience."},
+     {t:"Blue always makes customers trust a business", why:"Blue doesn’t always have this effect. Such effects are weak, and they depend on the context."},
+     {t:"Red always makes people hungry", why:"The claim goes too far. There isn’t enough evidence for “always”."},
+     {t:"Green means the same thing to people in every culture", why:"The meaning of green is different from culture to culture."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u10-q31", lesson:"d1u10-l6", level:1, q:"What is a stacked lockup?", options:[
-     {t:"The symbol above the name", ok:true, why:"It suits tall or square spaces."},
-     {t:"Several logos piled on top of each other", why:"A lockup is one logo’s fixed arrangement."},
-     {t:"The logo printed many times as a pattern", why:"That would be a pattern or device."},
-     {t:"The symbol beside the name", why:"That is a horizontal lockup."}
+     {t:"The symbol above the name", ok:true, why:"A stacked lockup suits tall or square spaces."},
+     {t:"Several logos piled on top of each other", why:"A lockup is the fixed arrangement of one logo, not of several."},
+     {t:"The logo printed many times as a pattern", why:"A logo that repeats many times is a pattern, or a graphic device."},
+     {t:"The symbol beside the name", why:"When the symbol is beside the name, the lockup is horizontal."}
    ]},
    {id:"d1u10-q32", lesson:"d1u10-l6", level:2, q:"Ana’s café prints receipts on a narrow roll. Which version of her logo fits best?", options:[
-     {t:"A one-color wordmark or horizontal lockup", ok:true, why:"Narrow, black-only receipts need a simple one-color version."},
-     {t:"The full-color stacked lockup with a photo", why:"Receipts print one color, and photos print badly."},
-     {t:"The logo stretched to fit the roll", why:"Logos must never be stretched."},
-     {t:"No logo, only a random decorative border", why:"Receipts are a touchpoint; use the identity."}
+     {t:"A one-color wordmark or horizontal lockup", ok:true, why:"A receipt is narrow and only black, so it needs a simple version in one color."},
+     {t:"The full-color stacked lockup with a photo", why:"Receipts are printed in one color, and photos look bad on them."},
+     {t:"The logo stretched to fit the roll", why:"You must never stretch a logo."},
+     {t:"No logo, only a random decorative border", why:"A receipt is a touchpoint too, so it should show the café’s identity."}
    ]},
    {id:"d1u10-q33", lesson:"d1u10-l6", level:2, q:"Why should lockups be drawn once and saved as files?", options:[
-     {t:"So the spacing and sizes stay the same everywhere", ok:true, why:"Rebuilding by hand always changes small things."},
-     {t:"Because files are cheaper than paper", why:"Cost is not the reason; consistency is."},
-     {t:"So that each person can rearrange the parts as they like", why:"The point is that nobody rearranges them."},
-     {t:"Because the law requires logo files", why:"There is no such law."}
+     {t:"So the spacing and sizes stay the same everywhere", ok:true, why:"If people build the lockup again by hand, small things change every time."},
+     {t:"Because files are cheaper than paper", why:"The cost doesn’t matter here. Think about what happens when people rebuild a lockup."},
+     {t:"So that each person can rearrange the parts as they like", why:"The files are there so that nobody rearranges the parts."},
+     {t:"Because the law requires logo files", why:"No law requires logo files."}
    ]},
    {id:"d1u10-q34", lesson:"d1u10-l6", level:1, q:"What is a graphic device?", options:[
-     {t:"A shape or pattern from the logo, used on its own", ok:true, why:"It lets a brand be recognized without the full logo."},
-     {t:"A printer or a tablet used by designers", why:"In branding, a device is a visual element."},
-     {t:"A new symbol, unrelated to the logo, added to the brand later", why:"A device comes from the logo."},
-     {t:"The logo with a shadow", why:"That is a misuse, not a device."}
+     {t:"A shape or pattern from the logo, used on its own", ok:true, why:"With a graphic device, people can recognize the brand even without the full logo."},
+     {t:"A printer or a tablet used by designers", why:"In branding, a device isn’t a machine. It’s something you see in the design."},
+     {t:"A new symbol, unrelated to the logo, added to the brand later", why:"A graphic device comes from the logo. It isn’t something unrelated."},
+     {t:"The logo with a shadow", why:"A shadow behind the logo is misuse, not a graphic device."}
    ]},
    {id:"d1u10-q35", lesson:"d1u10-l6", level:3, q:"Mei writes notices for a library with a calm, friendly voice. Which notice fits?", options:[
-     {t:"“We’re closed on Monday for cleaning. See you Tuesday!”", ok:true, why:"It is short, plain and friendly."},
-     {t:"“Patrons are hereby notified of a closure on Monday.”", why:"It sounds formal and cold."},
-     {t:"“CLOSED MONDAY. NO EXCEPTIONS.”", why:"Capitals sound like shouting, so it isn’t friendly."},
-     {t:"“Due to operational requirements, services will be suspended.”", why:"It is vague and formal."}
+     {t:"“We’re closed on Monday for cleaning. See you Tuesday!”", ok:true, why:"The notice is short, plain and friendly."},
+     {t:"“Patrons are hereby notified of a closure on Monday.”", why:"“Patrons are hereby notified” sounds formal and cold."},
+     {t:"“CLOSED MONDAY. NO EXCEPTIONS.”", why:"Capitals sound like shouting, so the notice isn’t friendly."},
+     {t:"“Due to operational requirements, services will be suspended.”", why:"The notice is formal, and it’s too vague to tell people what is happening."}
    ]},
    {id:"d1u10-q36", lesson:"d1u10-l6", level:2, q:"A festival’s logo shape and typeface stay fixed, but its color changes each year from a set list. What is this?", options:[
-     {t:"A flexible identity", ok:true, why:"Some parts vary, inside written rules."},
-     {t:"A broken, inconsistent identity", why:"It follows rules, so it is not broken."},
-     {t:"A look-alike", why:"A look-alike resembles someone else’s mark."},
-     {t:"A mascot", why:"A mascot is a character."}
+     {t:"A flexible identity", ok:true, why:"Some parts of the identity change, but only within written rules."},
+     {t:"A broken, inconsistent identity", why:"The changes follow rules, so the identity isn’t broken."},
+     {t:"A look-alike", why:"A look-alike is a mark that resembles somebody else’s."},
+     {t:"A mascot", why:"A mascot is a character, and this festival doesn’t have one."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u10-q37", lesson:"d1u10-l7", level:1, q:"What is clear space?", options:[
-     {t:"The empty area that must stay around a logo", ok:true, why:"No text, edge or picture may enter it."},
-     {t:"A logo printed on clear plastic", why:"Clear space is about spacing, not material."},
-     {t:"The white inside the letters of a logo", why:"That is the counter of a letter."},
-     {t:"A blank page left at the end of a printed brand guide", why:"Clear space is around the logo."}
+     {t:"The empty area that must stay around a logo", ok:true, why:"No text, edge or picture may come into this area."},
+     {t:"A logo printed on clear plastic", why:"Clear space has to do with distance, not with a clear material."},
+     {t:"The white inside the letters of a logo", why:"The white inside a letter is called a counter."},
+     {t:"A blank page left at the end of a printed brand guide", why:"Clear space belongs to the logo, not to the end of the guide."}
    ]},
    {id:"d1u10-q38", lesson:"d1u10-l7", level:2, q:"A volunteer asks: “Can I make the logo a bit wider so it fills the banner?” What does a good brand guide answer?", options:[
-     {t:"No; use a lockup that fits", ok:true, why:"Stretching is a common misuse. Another planned version, such as the stacked lockup, fits the space without stretching."},
-     {t:"Yes, a little stretching is fine", why:"Any stretching distorts the logo."},
-     {t:"Yes, if you also add a shadow", why:"Effects are misuse too."},
-     {t:"Only if the banner is printed in color", why:"Color doesn’t change the rule."}
+     {t:"No; use a lockup that fits", ok:true, why:"Stretching is a common misuse. Another planned version, such as the stacked lockup, can fill the space better."},
+     {t:"Yes, a little stretching is fine", why:"Even a little stretching distorts the logo."},
+     {t:"Yes, if you also add a shadow", why:"A shadow is an effect, and that’s misuse too."},
+     {t:"Only if the banner is printed in color", why:"The rule is the same with or without color."}
    ]},
    {id:"d1u10-q39", lesson:"d1u10-l7", level:1, q:"Which of these usually belongs in a brand guide?", options:[
-     {t:"Pictures of what not to do with the logo", ok:true, why:"Misuse examples prevent common mistakes."},
-     {t:"The business’s bank details", why:"Bank details are not part of using the identity."},
-     {t:"All of the designer’s rejected sketches and early ideas", why:"They are useful in the process, but not for people who use the identity."},
-     {t:"The prices of every product", why:"Prices are not part of the identity rules."}
+     {t:"Pictures of what not to do with the logo", ok:true, why:"When people see examples of misuse, they avoid the common mistakes."},
+     {t:"The business’s bank details", why:"Nobody needs the bank details to use the logo."},
+     {t:"All of the designer’s rejected sketches and early ideas", why:"The sketches were useful for the designer, but people who use the identity don’t need them."},
+     {t:"The prices of every product", why:"The prices of the products have nothing to do with the rules for the identity."}
    ]},
    {id:"d1u10-q40", lesson:"d1u10-l7", level:2, q:"A guide says: “Minimum size: 30 mm in print, 120 px on screen.” Where does this number come from?", options:[
-     {t:"The reduction test", ok:true, why:"It is the smallest size where the logo still works."},
-     {t:"A rule that every logo must be 30 mm", why:"Each logo has its own minimum."},
-     {t:"The size of the client’s business card", why:"It comes from testing the logo, not one item."},
-     {t:"The printer’s favorite size", why:"It comes from testing legibility."}
+     {t:"The reduction test", ok:true, why:"The test shows the smallest size at which the logo still works."},
+     {t:"A rule that every logo must be 30 mm", why:"Every logo has its own minimum size."},
+     {t:"The size of the client’s business card", why:"You find the number by testing the logo, not by measuring one item."},
+     {t:"The printer’s favorite size", why:"The number depends on when people can still read the logo, not on what the printer likes."}
    ]},
    {id:"d1u10-q41", lesson:"d1u10-l7", level:3, q:"Fatima writes a guide: “Use our colors nicely. Keep the logo clear.” A printer calls with questions. What is the main problem?", options:[
-     {t:"The rules are too vague to follow", ok:true, why:"A printer needs codes, a clear space measure and examples."},
-     {t:"The guide is too short; it must be 40 pages", why:"One page can work if its rules are exact."},
-     {t:"Printers never read guides", why:"They do, when the rules are clear."},
-     {t:"The logo is the problem, not the guide", why:"The guide’s vagueness caused the calls."}
+     {t:"The rules are too vague to follow", ok:true, why:"A printer needs color codes, a measure for the clear space, and examples."},
+     {t:"The guide is too short; it must be 40 pages", why:"A guide can be one page long if its rules are exact."},
+     {t:"Printers never read guides", why:"Printers do read guides when the rules are clear."},
+     {t:"The logo is the problem, not the guide", why:"The printer called because the guide is vague, not because of the logo."}
    ]},
    {id:"d1u10-q42", lesson:"d1u10-l7", level:2, q:"What does a brand template do that a guide alone doesn’t?", options:[
-     {t:"It sets up the design; people change only words", ok:true, why:"Less design work means fewer mistakes."},
-     {t:"It replaces the need for a logo", why:"Templates use the logo."},
-     {t:"It lets everyone change the colors and fonts freely for each job", why:"Colors are fixed in a template."},
-     {t:"It registers the trademark", why:"Registration is a legal step, not a template."}
+     {t:"It sets up the design; people change only words", ok:true, why:"People don’t have to design anything, so they make fewer mistakes."},
+     {t:"It replaces the need for a logo", why:"A template has the logo in it, so the business still needs one."},
+     {t:"It lets everyone change the colors and fonts freely for each job", why:"In a template, the colors are already fixed."},
+     {t:"It registers the trademark", why:"To register a trademark, you need a legal step. A template can’t do that."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u10-q43", lesson:"d1u10-l8", level:1, q:"Why do profile pictures need special planning?", options:[
-     {t:"Many apps crop them to small circles", ok:true, why:"Corners are cut off and everything is tiny; use a centered submark."},
-     {t:"They are always printed on paper", why:"They are shown on screens."},
-     {t:"They must use a completely different logo from the sign", why:"They use a version of the same logo."},
-     {t:"They can’t show any color", why:"They can show color."}
+     {t:"Many apps crop them to small circles", ok:true, why:"The corners are cut off and everything is tiny, so use a submark in the center."},
+     {t:"They are always printed on paper", why:"People see profile pictures on screens, not on paper."},
+     {t:"They must use a completely different logo from the sign", why:"A profile picture uses a version of the same logo."},
+     {t:"They can’t show any color", why:"Profile pictures can have any color."}
    ]},
    {id:"d1u10-q44", lesson:"d1u10-l8", level:2, q:"Tomás shows a client a mockup of a sign as large as the whole storefront. The real sign will be much smaller. What is wrong?", options:[
-     {t:"It misleads about the real size", ok:true, why:"Honest mockups show the real size in the real place."},
-     {t:"Nothing; mockups should look impressive", why:"An impressive but false mockup misleads the client."},
-     {t:"The sign should be shown in black and white", why:"The problem is the size, not the color."},
-     {t:"Mockups should never show storefronts", why:"Storefronts are a good setting; the size is wrong."}
+     {t:"It misleads about the real size", ok:true, why:"An honest mockup shows the sign at its real size in the real place."},
+     {t:"Nothing; mockups should look impressive", why:"If a mockup is impressive but false, it misleads the client."},
+     {t:"The sign should be shown in black and white", why:"Colors aren’t the problem here. Compare the size of the two signs."},
+     {t:"Mockups should never show storefronts", why:"A storefront is a good place to show a sign. Look at the size instead."}
    ]},
    {id:"d1u10-q45", lesson:"d1u10-l8", level:1, q:"What is a brand application?", options:[
-     {t:"Using the identity on one real touchpoint", ok:true, why:"Examples are a sign, a cup or a social post."},
-     {t:"A phone app that every brand must build", why:"In branding, an application means a use on a real object."},
-     {t:"A form to apply for a trademark", why:"That is a trademark application."},
-     {t:"A list of brand words", why:"Those are brand attributes."}
+     {t:"Using the identity on one real touchpoint", ok:true, why:"A sign, a cup or a social post can be a brand application, for example."},
+     {t:"A phone app that every brand must build", why:"In branding, an application isn’t an app. It means that the identity is used somewhere."},
+     {t:"A form to apply for a trademark", why:"A form like that is a trademark application."},
+     {t:"A list of brand words", why:"The words for how a brand should feel are its brand attributes."}
    ]},
    {id:"d1u10-q46", lesson:"d1u10-l8", level:2, q:"Why keep words and logos away from the edges of a social post?", options:[
-     {t:"Apps may cover or crop the edges", ok:true, why:"Buttons, names and grid crops can hide edge content."},
-     {t:"Edges are always printed in a different color", why:"Posts are not printed."},
-     {t:"Because posts must be centered", why:"Layouts can be left-aligned; the issue is the edges."},
-     {t:"So that the post looks emptier", why:"The reason is safety from crops and buttons."}
+     {t:"Apps may cover or crop the edges", ok:true, why:"Buttons, names and the crop in the grid can hide what is at the edge."},
+     {t:"Edges are always printed in a different color", why:"Social posts aren’t printed."},
+     {t:"Because posts must be centered", why:"A post can be aligned on the left too. Think about what an app does at the edges."},
+     {t:"So that the post looks emptier", why:"A post doesn’t get better because it’s emptier. Think about crops and buttons."}
    ]},
    {id:"d1u10-q47", lesson:"d1u10-l8", level:3, q:"Amara plans to print 1,000 paper bags with a new logo. What should she do first?", options:[
-     {t:"Test one at real size on the real paper", ok:true, why:"A cheap test can show color and size problems before a costly order."},
-     {t:"Order all 1,000 and see how they look", why:"Mistakes would be costly."},
-     {t:"Show a mockup with shiny foil to the printer", why:"That doesn’t test the real material."},
-     {t:"Ask the printer to choose the colors", why:"The brand’s codes should decide."}
+     {t:"Test one at real size on the real paper", ok:true, why:"It costs little to test one bag, and you’ll see problems with the color and size before the big order."},
+     {t:"Order all 1,000 and see how they look", why:"If something is wrong, she has paid for 1,000 bags."},
+     {t:"Show a mockup with shiny foil to the printer", why:"A mockup with foil doesn’t show how the real bag will look."},
+     {t:"Ask the printer to choose the colors", why:"The printer should use the codes from the brand guide."}
    ]},
    {id:"d1u10-q48", lesson:"d1u10-l8", level:2, q:"Kofi finds a free mockup file of a coffee cup online. What should he check before using it for a client?", options:[
-     {t:"Its license, including whether credit is needed", ok:true, why:"Free files often allow only personal use or require credit."},
-     {t:"Only whether the file is large enough", why:"Size matters, but the license comes first."},
-     {t:"Whether the cup is the client’s favorite color", why:"The license is the first concern."},
-     {t:"Nothing; mockup files are always free for business use", why:"Licenses differ."}
+     {t:"Its license, including whether credit is needed", ok:true, why:"Many free files allow only personal use, or ask for credit."},
+     {t:"Only whether the file is large enough", why:"The size matters, but he has to check something else first."},
+     {t:"Whether the cup is the client’s favorite color", why:"The color of the cup isn’t important yet. Is he allowed to use the file for a client?"},
+     {t:"Nothing; mockup files are always free for business use", why:"Licenses differ, so a free file isn’t always free for business use."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u10-q49", lesson:"d1u10-l9", level:1, q:"Which statement about trademark rights is true in general?", options:[
-     {t:"They are mainly by country or region", ok:true, why:"Protection is national or regional; the Madrid System helps apply in many places."},
-     {t:"One registration protects a mark worldwide", why:"There is no single worldwide registration."},
-     {t:"They start automatically, like copyright, everywhere", why:"Trademarks mainly come from registration, and in some countries from use."},
-     {t:"They last for exactly five years and can’t be renewed", why:"They usually last ten years and can be renewed."}
+     {t:"They are mainly by country or region", ok:true, why:"Protection is national or regional. The Madrid System helps people apply in many places."},
+     {t:"One registration protects a mark worldwide", why:"There’s no single registration for the whole world."},
+     {t:"They start automatically, like copyright, everywhere", why:"Trademark rights mainly come from registration, and in some countries also from use."},
+     {t:"They last for exactly five years and can’t be renewed", why:"They usually last ten years, and you can renew them."}
    ]},
    {id:"d1u10-q50", lesson:"d1u10-l9", level:1, q:"How many classes does the Nice Classification have?", options:[
-     {t:"45", ok:true, why:"34 for goods and 11 for services."},
-     {t:"10", why:"There are many more."},
-     {t:"34", why:"That is the number of goods classes only."},
-     {t:"100", why:"There are 45."}
+     {t:"45", ok:true, why:"There are 34 classes for goods and 11 for services."},
+     {t:"10", why:"The classification has many more classes than ten."},
+     {t:"34", why:"There are 34 classes for goods, but you also have to count the classes for services."},
+     {t:"100", why:"The classification doesn’t have that many classes. There are 45."}
    ]},
    {id:"d1u10-q51", lesson:"d1u10-l9", level:3, q:"Two businesses in one city: “Sol Bakery” with a yellow sun logo, and a new “Sol Bread Co.” with a similar yellow sun. What is the likely risk?", options:[
-     {t:"High: similar marks and the same kind of goods", ok:true, why:"Customers could think they are connected."},
-     {t:"None, because the names are not exactly the same", why:"Marks are compared as a whole: look, sound and meaning."},
-     {t:"Low, because “sun” is a common word", why:"Common words can still conflict when combined with similar logos and the same goods."},
-     {t:"None, as long as the second uses ™", why:"™ doesn’t prevent confusion."}
+     {t:"High: similar marks and the same kind of goods", ok:true, why:"Customers could think that the two bakeries belong together."},
+     {t:"None, because the names are not exactly the same", why:"The names don’t have to be the same. Marks are compared as a whole, by their look, sound and meaning."},
+     {t:"Low, because “sun” is a common word", why:"Even a common word can cause a conflict when the logos are similar and the goods are the same."},
+     {t:"None, as long as the second uses ™", why:"Customers can still mix up the two businesses when there’s a ™."}
    ]},
    {id:"d1u10-q52", lesson:"d1u10-l9", level:2, q:"What does ® next to a logo mean?", options:[
-     {t:"The mark is registered", ok:true, why:"In many countries false use is an offense."},
-     {t:"The logo is original", why:"® is about registration, not originality."},
-     {t:"The logo is copyrighted", why:"© is the copyright symbol."},
-     {t:"The business claims it, registered or not", why:"That is what ™ shows."}
+     {t:"The mark is registered", ok:true, why:"In many countries, it’s an offense to use ® if the mark isn’t registered."},
+     {t:"The logo is original", why:"A logo can be original without having ®."},
+     {t:"The logo is copyrighted", why:"The symbol for copyright is ©."},
+     {t:"The business claims it, registered or not", why:"To claim a mark without registration, a business uses ™."}
    ]},
    {id:"d1u10-q53", lesson:"d1u10-l9", level:2, q:"Which name is most distinctive for a juice bar?", options:[
-     {t:"Lantern Juice", ok:true, why:"An unexpected word points to one business."},
-     {t:"Fresh Juice", why:"It only describes the goods."},
-     {t:"Juice Bar", why:"It is generic."},
-     {t:"Best Juice", why:"Praise words are weak."}
+     {t:"Lantern Juice", ok:true, why:"Nobody expects “Lantern” for juice, so the name points to one business."},
+     {t:"Fresh Juice", why:"The name only describes what the bar sells."},
+     {t:"Juice Bar", why:"The name is generic, because every juice bar is a juice bar."},
+     {t:"Best Juice", why:"“Best” only praises the juice, so the name is weak."}
    ]},
    {id:"d1u10-q54", lesson:"d1u10-l9", level:2, q:"What is a reverse image search useful for in logo design?", options:[
-     {t:"Finding similar images and logos online", ok:true, why:"It can reveal accidental look-alikes early."},
-     {t:"Registering a logo as a trademark", why:"Search tools don’t register anything."},
-     {t:"Turning a sketch into a vector file", why:"That needs a vector app."},
-     {t:"Proving that a logo is legally safe to use everywhere", why:"No search can prove that; it finds risks."}
+     {t:"Finding similar images and logos online", ok:true, why:"You may find a logo that looks like yours by accident, while it’s still early."},
+     {t:"Registering a logo as a trademark", why:"A search tool can’t register a logo."},
+     {t:"Turning a sketch into a vector file", why:"To make a vector file, you need a vector app."},
+     {t:"Proving that a logo is legally safe to use everywhere", why:"A search can show you risks, but no search can prove that a logo is safe."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u10-q55", lesson:"d1u10-l10", level:2, q:"What should come first in a small identity project?", options:[
-     {t:"The brief and three brand words", ok:true, why:"Every later choice is tested against them."},
-     {t:"Choosing the coolest symbol", why:"Starting from a symbol skips the thinking."},
-     {t:"Ordering the sign", why:"Production comes last."},
-     {t:"Writing the misuse rules", why:"Rules come after the design exists."}
+     {t:"The brief and three brand words", ok:true, why:"You test every later choice against the brief and the three words."},
+     {t:"Choosing the coolest symbol", why:"If you start with a symbol, you skip the thinking."},
+     {t:"Ordering the sign", why:"You order the sign at the very end."},
+     {t:"Writing the misuse rules", why:"You can only write rules for a design that already exists."}
    ]},
    {id:"d1u10-q56", lesson:"d1u10-l10", level:3, q:"A learner compares the starting and final Spoke & Chain cards. The final one passes more checks, but a tester says the chain-link symbol looks like a paper clip. What is the best response?", options:[
-     {t:"Test with more people and adjust the drawing", ok:true, why:"Testing finds problems; adjusting the drawing keeps the concept."},
-     {t:"Ignore it, because the designer knows best", why:"Testers show what readers really see."},
-     {t:"Go back to the starting card", why:"The final card is better on most checks; fix the one problem."},
-     {t:"Add the word “chain” in small letters inside the symbol", why:"Small words inside a symbol fail at small sizes."}
+     {t:"Test with more people and adjust the drawing", ok:true, why:"The test found a problem. If the learner adjusts the drawing, the concept can stay."},
+     {t:"Ignore it, because the designer knows best", why:"Testers show you what people really see."},
+     {t:"Go back to the starting card", why:"The final card is better on most checks, so it’s enough to fix this one problem."},
+     {t:"Add the word “chain” in small letters inside the symbol", why:"When the symbol is small, nobody can read the words inside it."}
    ]},
    {id:"d1u10-q57", lesson:"d1u10-l10", level:2, q:"Rosa’s accent yellow is 1.77 : 1 on white. How should it be used?", options:[
-     {t:"For shapes and stickers, never for text on white", ok:true, why:"Text needs 4.5 : 1; shapes can use the accent."},
-     {t:"For the phone number, to make it stand out on the card", why:"The phone number would be hard to read."},
-     {t:"For all body text, as the brand color", why:"1.77 : 1 is far below the contrast needed for text."},
-     {t:"Not at all; it should be removed", why:"It can still be used for shapes and highlights."}
+     {t:"For shapes and stickers, never for text on white", ok:true, why:"Text needs 4.5 : 1, but shapes can use the accent color."},
+     {t:"For the phone number, to make it stand out on the card", why:"In this yellow, the phone number would be hard to read."},
+     {t:"For all body text, as the brand color", why:"A contrast of 1.77 : 1 is far below what text needs."},
+     {t:"Not at all; it should be removed", why:"She doesn’t have to remove it, because it can still be used for shapes and highlights."}
    ]},
    {id:"d1u10-q58", lesson:"d1u10-l10", level:1, q:"Which free app would you use to draw a logo as a clean vector and save it as SVG?", options:[
-     {t:"Inkscape", ok:true, why:"It is a free vector editor that saves SVG. It needs a computer."},
-     {t:"A painting app that works in pixels", why:"Pixel drawings get blurry or blocky when you enlarge them; a logo needs vector paths."},
-     {t:"A photo editor for retouching pictures", why:"Photo editors work in pixels, so they don’t make clean, scalable logos."},
-     {t:"A slide app, exported as a JPG picture", why:"A JPG is a pixel image, not a vector file."}
+     {t:"Inkscape", ok:true, why:"Inkscape is a free vector editor that saves SVG files. You need a computer for it."},
+     {t:"A painting app that works in pixels", why:"Drawings made of pixels get blurry or blocky when you enlarge them. A logo needs vector paths."},
+     {t:"A photo editor for retouching pictures", why:"Photo editors work with pixels, so they can’t make a clean logo that you can scale."},
+     {t:"A slide app, exported as a JPG picture", why:"A JPG is an image made of pixels, not a vector file."}
    ]},
    {id:"d1u10-q59", lesson:"d1u10-l10", level:2, q:"Why compare your starting and final versions?", options:[
-     {t:"To name what you learned, so you can use it again", ok:true, why:"Seeing the changes makes the skills clear."},
-     {t:"To prove the first version was worthless and delete it", why:"The first version records where you started."},
-     {t:"Because the lab requires it to save", why:"The purpose is learning."},
-     {t:"To choose the better colors only", why:"The comparison covers much more than color."}
+     {t:"To name what you learned, so you can use it again", ok:true, why:"When you see what has changed, you can say clearly what you’ve learned."},
+     {t:"To prove the first version was worthless and delete it", why:"The first version shows where you started, so keep it."},
+     {t:"Because the lab requires it to save", why:"You can save without comparing. The comparison helps you learn."},
+     {t:"To choose the better colors only", why:"You compare much more than the colors."}
    ]},
    {id:"d1u10-q60", lesson:"d1u10-l10", level:3, q:"A friend asks you to design a logo for her stall tomorrow, with no brief. What is the most useful first step?", options:[
-     {t:"Ask the brief questions, even in ten minutes", ok:true, why:"Even a short brief gives you brand words and touchpoints to design for."},
-     {t:"Draw something you like and hope she agrees", why:"Without a brief, there is nothing to test the design against."},
-     {t:"Copy a famous logo and change the name", why:"Copying risks confusion and legal problems."},
-     {t:"Say no, because a logo needs months", why:"A small identity can start quickly if the brief is clear."}
+     {t:"Ask the brief questions, even in ten minutes", ok:true, why:"Even a short brief gives you brand words and touchpoints."},
+     {t:"Draw something you like and hope she agrees", why:"Without a brief, you can’t test whether the design is right for her."},
+     {t:"Copy a famous logo and change the name", why:"A copy may confuse customers and cause legal problems."},
+     {t:"Say no, because a logo needs months", why:"You can start on a small identity quickly if the brief is clear."}
    ]},
    /* ---- Lesson 8 (id l11) ---- */
    {id:"d1u10-q61", lesson:"d1u10-l11", level:1, q:"What should a brand guide say about each color, besides its code?", options:[
-     {t:"Its job, such as main color, accent or text", ok:true, why:"A job tells people how to use the color, not only which one it is."},
-     {t:"Which designer chose it", why:"That doesn’t help anyone use the color."},
-     {t:"How much the paint costs", why:"Costs are not part of the identity rules."},
-     {t:"Its meaning in color psychology, such as trust or energy", why:"Such meanings are weak and vary; jobs and contrast are what people need."}
+     {t:"Its job, such as main color, accent or text", ok:true, why:"People then know how to use the color, not only which one it is."},
+     {t:"Which designer chose it", why:"The name of the designer doesn’t help anyone use the color."},
+     {t:"How much the paint costs", why:"The price of the paint isn’t part of the rules for an identity."},
+     {t:"Its meaning in color psychology, such as trust or energy", why:"Such meanings are weak, and they vary. People need to know when to use the color and with what contrast."}
    ]},
    {id:"d1u10-q62", lesson:"d1u10-l11", level:2, q:"A café’s accent is a light orange. On white it measures 2.1 : 1. Which rule should its guide contain?", options:[
-     {t:"Light orange for shapes and highlights only, never text on white", ok:true, why:"2.1 : 1 is far below the 4.5 : 1 that small text needs."},
-     {t:"Light orange for all small text, because it is the brand color", why:"Brand color doesn’t make text readable."},
-     {t:"Light orange only in print, never on screens", why:"The problem is contrast, not the medium."},
-     {t:"No rule is needed; people will see that it is light", why:"Without a rule, someone will use it for text."}
+     {t:"Light orange for shapes and highlights only, never text on white", ok:true, why:"Small text needs 4.5 : 1, and 2.1 : 1 is far below that."},
+     {t:"Light orange for all small text, because it is the brand color", why:"People can’t read text more easily because it’s in the brand color."},
+     {t:"Light orange only in print, never on screens", why:"The orange has too little contrast on white, both in print and on screens."},
+     {t:"No rule is needed; people will see that it is light", why:"If there’s no rule, somebody will use the orange for text."}
    ]},
    {id:"d1u10-q63", lesson:"d1u10-l11", level:1, q:"What is a type specimen in a brand guide?", options:[
-     {t:"A short sample set in the font itself, with its name and use", ok:true, why:"It lets people recognize the font, not only read its name."},
-     {t:"A list of every font that is installed on the designer’s computer", why:"A guide shows only the brand fonts."},
-     {t:"The license file of the font", why:"The license matters, but a specimen is a visible sample."},
-     {t:"A photo of the store sign", why:"That is an application, not a specimen."}
+     {t:"A short sample set in the font itself, with its name and use", ok:true, why:"People can see what the font looks like, not only read its name."},
+     {t:"A list of every font that is installed on the designer’s computer", why:"The guide should show only the brand’s fonts."},
+     {t:"The license file of the font", why:"The license matters, but a specimen is something that shows you the font."},
+     {t:"A photo of the store sign", why:"A photo of the sign shows an application of the brand."}
    ]},
    {id:"d1u10-q64", lesson:"d1u10-l11", level:2, q:"Staff write the store’s emails in an office program that doesn’t have the brand fonts. What should the guide give them?", options:[
-     {t:"A named fallback font for headings and one for text", ok:true, why:"A named fallback keeps the look steady when the brand fonts are missing."},
-     {t:"Permission to use any font they like", why:"Then every email looks different."},
-     {t:"A rule that emails must never contain text", why:"That is not practical."},
-     {t:"The brand fonts as images of each letter", why:"Images of letters can’t be typed or read by screen readers."}
+     {t:"A named fallback font for headings and one for text", ok:true, why:"If the staff know which fonts to use instead, the emails still look similar."},
+     {t:"Permission to use any font they like", why:"If everyone picks a font, every email looks different."},
+     {t:"A rule that emails must never contain text", why:"The staff can’t write emails without text."},
+     {t:"The brand fonts as images of each letter", why:"You can’t type with images of letters, and screen readers can’t read them."}
    ]},
    {id:"d1u10-q65", lesson:"d1u10-l11", level:2, q:"On a misuse sheet, what should come first?", options:[
-     {t:"The correct version, marked ✓", ok:true, why:"People see the right one first, and the don’ts compare against it."},
-     {t:"The worst mistake, as large as possible", why:"A big don’t can be copied by mistake."},
-     {t:"A stretched version with no label", why:"Every don’t needs a clear ✗ label."},
-     {t:"Several mistakes combined in one picture", why:"One mistake per panel is easier to understand."}
+     {t:"The correct version, marked ✓", ok:true, why:"People see the correct version first, and they can compare the don’ts with it."},
+     {t:"The worst mistake, as large as possible", why:"If a don’t is very big, somebody may copy it by mistake."},
+     {t:"A stretched version with no label", why:"Every don’t needs an ✗ and a clear label."},
+     {t:"Several mistakes combined in one picture", why:"It’s easier to understand if each panel shows only one mistake."}
    ]},
    {id:"d1u10-q66", lesson:"d1u10-l11", level:2, q:"Kemal tests his guide on a friend. She can’t say which logo goes on a round sticker. What is the best next step?", options:[
-     {t:"Make the “where to use” line for the submark clearer", ok:true, why:"A question a tester can’t answer is one a printer would guess."},
-     {t:"Find a tester who knows more about design", why:"Guides are for people who are not designers."},
-     {t:"Remove the submark from the guide", why:"The submark is needed for round spaces."},
-     {t:"Nothing: one wrong answer is normal", why:"Hesitations show exactly what to fix."}
+     {t:"Make the “where to use” line for the submark clearer", ok:true, why:"If a tester can’t answer the question, a printer would have to guess too."},
+     {t:"Find a tester who knows more about design", why:"People who aren’t designers must be able to use the guide, so his friend is a good tester."},
+     {t:"Remove the submark from the guide", why:"The guide needs the submark, because the full logo doesn’t suit round spaces."},
+     {t:"Nothing: one wrong answer is normal", why:"When a tester hesitates, you learn what you have to fix."}
    ]},
    /* ---- Lesson 12 (id l12) ---- */
    {id:"d1u10-q67", lesson:"d1u10-l12", level:1, q:"Why make a second touchpoint, such as a social post, after the business card?", options:[
-     {t:"To check that the look works in another shape and setting", ok:true, why:"A system must look like one business on every touchpoint."},
-     {t:"To try a completely new logo", why:"The point is to reuse the same logo and colors."},
-     {t:"Because business cards are no longer used by most small businesses", why:"Cards are still used; a system covers many touchpoints."},
-     {t:"To use up the accent color", why:"The accent stays small; the goal is consistency."}
+     {t:"To check that the look works in another shape and setting", ok:true, why:"The system should look like one business on every touchpoint."},
+     {t:"To try a completely new logo", why:"The second touchpoint should use the same logo and colors."},
+     {t:"Because business cards are no longer used by most small businesses", why:"Many businesses still use cards. A system has to cover many touchpoints."},
+     {t:"To use up the accent color", why:"The accent color should stay small. A second touchpoint isn’t there to use more of it."}
    ]},
    {id:"d1u10-q68", lesson:"d1u10-l12", level:2, q:"Rosa is about to order a metal sign. Which check costs least and catches the most likely problem?", options:[
-     {t:"Taping a real-size paper print where the sign will hang", ok:true, why:"It shows at once whether the name can be read from the street."},
-     {t:"Adding ® next to the logo", why:"® is only for registered marks, and it doesn’t test readability."},
-     {t:"Changing the colors one last time", why:"That undoes the plan without testing anything."},
-     {t:"Making the logo more detailed", why:"Detail makes signs harder to read from far away."}
+     {t:"Taping a real-size paper print where the sign will hang", ok:true, why:"She sees at once whether people can read the name from the street."},
+     {t:"Adding ® next to the logo", why:"Only registered marks may use ®, and it doesn’t show whether the sign is readable."},
+     {t:"Changing the colors one last time", why:"If she changes the colors now, she undoes the plan and still hasn’t tested anything."},
+     {t:"Making the logo more detailed", why:"With more detail, the sign is harder to read from far away."}
    ]},
    {id:"d1u10-q69", lesson:"d1u10-l12", level:2, q:"Which of Rosa’s rules could a volunteer follow without asking?", options:[
-     {t:"“Yellow #F4B942 for shapes only, never text on white”", ok:true, why:"It names the color, its job and the misuse to avoid."},
-     {t:"“Use yellow sometimes”", why:"It doesn’t say when, so everyone will guess."},
-     {t:"“Make the posts look nice”", why:"This is not a rule anyone can check."},
-     {t:"“Follow the brand”", why:"It doesn’t say what the brand rules are."}
+     {t:"“Yellow #F4B942 for shapes only, never text on white”", ok:true, why:"The rule names the color, says what it’s for, and names the misuse to avoid."},
+     {t:"“Use yellow sometimes”", why:"“Sometimes” doesn’t say when, so everyone will guess."},
+     {t:"“Make the posts look nice”", why:"Nobody can check whether a poster “looks nice”."},
+     {t:"“Follow the brand”", why:"The volunteer would first have to ask what the brand’s rules are."}
    ]},
    {id:"d1u10-q70", lesson:"d1u10-l12", level:2, q:"Rosa’s post heading breaks after “Free bike safety” and leaves “check” alone on the second line. What should she do?", options:[
-     {t:"Press Enter after “Free bike”, so the lines read “Free bike / safety check”", ok:true, why:"A chosen line break keeps related words together."},
-     {t:"Make the text box wider than the post", why:"Words would run into the unsafe area."},
-     {t:"Shrink the heading until the whole heading fits on one line, however small it gets", why:"The heading must stay the first thing people read."},
-     {t:"Leave it; line breaks don’t matter", why:"A lonely word looks like a mistake and slows reading."}
+     {t:"Press Enter after “Free bike”, so the lines read “Free bike / safety check”", ok:true, why:"If you choose the line break yourself, words that belong together stay together."},
+     {t:"Make the text box wider than the post", why:"Some of the words would then be in the unsafe area."},
+     {t:"Shrink the heading until the whole heading fits on one line, however small it gets", why:"People should read the heading first, so it can’t be too small."},
+     {t:"Leave it; line breaks don’t matter", why:"A single word on its own line looks like a mistake, and it slows people down."}
    ]},
    {id:"d1u10-q71", lesson:"d1u10-l12", level:2, q:"A reverse image search finds a chain-link logo used by a bike shop in Rosa’s own city. What should she do?", options:[
-     {t:"Change the mark clearly, or get advice, before ordering anything", ok:true, why:"Similar marks for the same kind of business in the same place mean high risk."},
-     {t:"Change only the color of the chain link", why:"Marks are compared as a whole; a color change is not enough."},
-     {t:"Keep it, because she drew hers herself without copying anyone’s logo", why:"Accidental look-alikes can still confuse customers."},
-     {t:"Add ™, which solves the problem", why:"™ is only a claim; it doesn’t remove confusion."}
+     {t:"Change the mark clearly, or get advice, before ordering anything", ok:true, why:"The marks are similar, and the businesses are of the same kind and in the same city, so the risk is high."},
+     {t:"Change only the color of the chain link", why:"Marks are compared as a whole, so it isn’t enough to change the color."},
+     {t:"Keep it, because she drew hers herself without copying anyone’s logo", why:"Customers can mix up two logos even if they look alike only by accident."},
+     {t:"Add ™, which solves the problem", why:"With ™ you only claim a mark. Customers can still mix up the two shops."}
    ]},
    {id:"d1u10-q72", lesson:"d1u10-l12", level:1, q:"In which order should Rosa finish her identity?", options:[
-     {t:"Post and rules, then real-size and look-alike checks, then the order", ok:true, why:"Decide the system, test it cheaply, then pay for production."},
-     {t:"Order everything, then test", why:"Testing after production is the expensive way."},
-     {t:"Look-alike check after the sign is up", why:"By then a change is costly."},
-     {t:"Rules last, after the printer has guessed", why:"Rules help only if they come before others use the logo."}
+     {t:"Post and rules, then real-size and look-alike checks, then the order", ok:true, why:"She decides on the system, tests it cheaply, and only then pays for production."},
+     {t:"Order everything, then test", why:"If she finds a problem after everything is made, it’s expensive to fix."},
+     {t:"Look-alike check after the sign is up", why:"Once the sign is up, it costs a lot to change the logo."},
+     {t:"Rules last, after the printer has guessed", why:"The rules only help if people have them before they use the logo."}
    ]}
   ]
 });

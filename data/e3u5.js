@@ -198,10 +198,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What is the plain past negative of [買]{か}う (buy)? (“didn’t buy”)",
           options:[
-            {t:"[買]{か}わなかった", ok:true, why:"う becomes わ before ない: [買]{か}わない. Then ない → なかった."},
-            {t:"[買]{か}あなかった", why:"Verbs ending in う don’t use あ before ない. They use わ: [買]{か}わない."},
-            {t:"[買]{か}いなかった", why:"That builds the negative on the ます stem ([買]{か}い). Godan verbs use the a-sound: [買]{か}わ."},
-            {t:"[買]{か}わないだった", why:"ない changes like an い-adjective, so its past is なかった. It never takes だった."}
+            {t:"[買]{か}わなかった", ok:true, why:"The う becomes わ before ない, so you get [買]{か}わない. Then ない changes to なかった."},
+            {t:"[買]{か}あなかった", why:"Verbs that end in う don’t use あ before ない. They use わ: [買]{か}わない."},
+            {t:"[買]{か}いなかった", why:"You built the negative on the ます stem ([買]{か}い). Godan verbs use the a-sound: [買]{か}わ."},
+            {t:"[買]{か}わないだった", why:"ない changes like an い-adjective, so its past is なかった. You can’t add だった to it."}
           ]
         },
         {
@@ -211,14 +211,14 @@ ICA.addUnit({
           q:"Sort these plain verb forms by their meaning.",
           buckets:["does, will do", "doesn’t, won’t", "did", "didn’t"],
           items:[
-            {t:"[飲]{の}む", b:0, why:"The dictionary form: non-past positive."},
-            {t:"書かない", b:1, why:"The ない-form: non-past negative."},
-            {t:"[帰]{かえ}った", b:2, why:"The た-form of [帰]{かえ}る (godan): る → った."},
-            {t:"食べなかった", b:3, why:"なかった: past negative."},
-            {t:"[待]{ま}たない", b:1, why:"つ → た before ない: non-past negative."},
-            {t:"[遊]{あそ}んだ", b:2, why:"ぶ → んだ: the た-form."},
-            {t:"[起]{お}きる", b:0, why:"An ichidan verb in the dictionary form."},
-            {t:"[話]{はな}さなかった", b:3, why:"す → さ before ない, then なかった."}
+            {t:"[飲]{の}む", b:0, why:"[飲]{の}む is the dictionary form, so it’s non-past and positive."},
+            {t:"書かない", b:1, why:"書かない is the ない-form, so it’s non-past and negative."},
+            {t:"[帰]{かえ}った", b:2, why:"[帰]{かえ}る is a godan verb, so る changes to った in the た-form."},
+            {t:"食べなかった", b:3, why:"The ending なかった tells you that it’s past and negative."},
+            {t:"[待]{ま}たない", b:1, why:"The つ of [待]{ま}つ becomes た before ない. The form is non-past and negative."},
+            {t:"[遊]{あそ}んだ", b:2, why:"[遊]{あそ}ぶ ends in ぶ, which changes to んだ. So this is the た-form."},
+            {t:"[起]{お}きる", b:0, why:"[起]{お}きる is an ichidan verb in the dictionary form."},
+            {t:"[話]{はな}さなかった", b:3, why:"The す of [話]{はな}す becomes さ before ない, and なかった makes it past."}
           ]
         },
         {
@@ -229,11 +229,11 @@ ICA.addUnit({
           answer:"こない",
           hint2:"来る changes its reading. Which sound does it use before ない?",
           wrongs:[
-            {v:"きない", why:"き is the reading in 来ます, 来て and 来た. Before ない it is こ: こない."},
+            {v:"きない", why:"You read 来 as き in 来ます, 来て and 来た. Before ない, you read it as こ: こない."},
             {v:"くない", why:"来る is irregular, and its ない-form starts with こ: こない."},
-            {v:"こなかった", why:"That is the past negative, “didn’t come”. The question asks for “doesn’t come”: こない."}
+            {v:"こなかった", why:"こなかった is the past negative, “didn’t come”. The question asks for “doesn’t come”: こない."}
           ],
-          why:"来る is irregular: 来ない, 来た, 来なかった. The kanji stays the same; the reading changes.",
+          why:"来る is irregular: 来ない, 来た, 来なかった. The kanji stays the same, but you read it in different ways.",
           book:"Write the plain negative of 来る (くる, come) in hiragana."
         },
         {
@@ -246,9 +246,9 @@ ICA.addUnit({
           accept:["待つ"],
           hint2:"Take off ます and find the dictionary form. The stem ends in ち, so the verb ends in つ.",
           wrongs:[
-            {v:"まちる", why:"ち + る would make it look ichidan. まち is the stem of a godan verb ending in つ: まつ."},
-            {v:"まち", why:"That is only the stem. The dictionary form ends in an u-sound: まつ."},
-            {v:"まった", why:"That is the plain past. まちます is non-past, so the plain form is まつ."}
+            {v:"まちる", why:"If you add る to まち, the verb looks ichidan. But まち is the stem of a godan verb that ends in つ: まつ."},
+            {v:"まち", why:"まち is only the stem. The dictionary form ends in a u-sound: まつ."},
+            {v:"まった", why:"まった is the plain past. まちます is non-past, so the plain form is まつ."}
           ],
           why:"You heard まちます ([待]{ま}ちます, wait). The stem まち ends in ち, so the dictionary form ends in つ: [待]{ま}つ.",
           book:"In the app you hear a polite verb: まちます (待ちます, wait). Write its plain dictionary form in hiragana."
@@ -261,9 +261,9 @@ ICA.addUnit({
           q:"Listen. Which describes the sentence you hear?",
           options:[
             {t:"Plain past: “I watched a movie yesterday.”", ok:true, why:"The verb [見]{み}た is the plain た-form, so the sentence is plain and past."},
-            {t:"Polite past: “I watched a movie yesterday.”", why:"The polite past would end in 見ました. You heard 見た."},
+            {t:"Polite past: “I watched a movie yesterday.”", why:"The polite past would end in 見ました, but you heard 見た."},
             {t:"Plain non-past: “I’ll watch a movie.”", why:"The plain non-past is 見る. You heard 見た, which is past."},
-            {t:"Plain past negative: “I didn’t watch a movie.”", why:"That would be 見なかった. You heard 見た."}
+            {t:"Plain past negative: “I didn’t watch a movie.”", why:"“I didn’t watch” would be 見なかった, but you heard 見た."}
           ],
           why:"Transcript: 「[昨日]{きのう}、[映画]{えいが}を[見]{み}た。」 (I watched a movie yesterday.)",
           book:"In the app you hear: きのう、えいがをみた。(昨日、映画を見た。) Is it plain or polite, and which tense?"
@@ -276,9 +276,9 @@ ICA.addUnit({
           answer:"いかなかった",
           accept:["行かなかった"],
           wrongs:[
-            {v:"いきなかった", why:"The ない-form is built on the a-sound, not on the ます stem: 行か + ない → 行かない, past 行かなかった."},
-            {v:"いかないでした", why:"That mixes the two styles. In the plain style, ない changes like an い-adjective: ない → なかった."},
-            {v:"いきませんでした", why:"That is the polite past negative. A diary in the plain style ends in 行かなかった."}
+            {v:"いきなかった", why:"You need the a-sound for the ない-form, not the ます stem: 行か + ない → 行かない, past 行かなかった."},
+            {v:"いかないでした", why:"You mixed the two styles. In the plain style, ない changes like an い-adjective: ない → なかった."},
+            {v:"いきませんでした", why:"いきませんでした is the polite past negative. In a plain-style diary, he writes 行かなかった."}
           ],
           why:"行く → 行かない → 行かなかった. The ない-form ends in い, so it changes like an い-adjective: ない → なかった.",
           book:"Rodrigo writes in his plain-style diary: 昨日は疲れたから、ジムに＿＿。(I didn’t go to the gym.) Write the plain past negative of 行く (いく) in hiragana."
@@ -289,11 +289,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each polite form to its casual partner.",
           pairs:[
-            ["[待]{ま}っています", "[待]{ま}っている", "～ています → ～ている: います becomes いる."],
-            ["[待]{ま}ってください", "[待]{ま}って", "A casual request is the て-form on its own."],
-            ["行きませんか", "行かない？", "A casual invitation: the ない-form with a rising voice."],
-            ["わかりました", "わかった", "ました → the た-form."],
-            ["[忘]{わす}れないでください", "[忘]{わす}れないで", "Drop ください: ～ないで."]
+            ["[待]{ま}っています", "[待]{ま}っている", "To make ～ています casual, change います to いる: ～ている."],
+            ["[待]{ま}ってください", "[待]{ま}って", "For a casual request, you use the て-form on its own."],
+            ["行きませんか", "行かない？", "For a casual invitation, you use the ない-form and let your voice rise."],
+            ["わかりました", "わかった", "A polite verb in ました becomes the た-form in casual speech."],
+            ["[忘]{わす}れないでください", "[忘]{わす}れないで", "Drop ください and you have the casual request ～ないで."]
           ]
         },
         {
@@ -302,10 +302,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What is the full plain form of [勉強]{べんきょう}しています (I am studying)?",
           options:[
-            {t:"[勉強]{べんきょう}している", ok:true, why:"～ています → ～ている: the います part becomes its plain form いる."},
+            {t:"[勉強]{べんきょう}している", ok:true, why:"Only the います part changes. Its plain form is いる, so ～ています becomes ～ている."},
             {t:"[勉強]{べんきょう}しているだ", why:"いる is a verb, and verbs never take だ."},
-            {t:"[勉強]{べんきょう}していた", why:"That is past (“was studying”). The question is non-past."},
-            {t:"[勉強]{べんきょう}する", why:"This is the dictionary form (“study”, “will study”). It loses the meaning of an action in progress."}
+            {t:"[勉強]{べんきょう}していた", why:"[勉強]{べんきょう}していた is past (“was studying”). The question is non-past."},
+            {t:"[勉強]{べんきょう}する", why:"[勉強]{べんきょう}する is the dictionary form (“study”, “will study”). It no longer says that the action is in progress."}
           ]
         },
         {
@@ -315,17 +315,17 @@ ICA.addUnit({
           q:"Rodrigo writes a few plain sentences about his day, for practice. Tap each one with a **wrong verb form**.",
           ask:"has a wrong verb form",
           parts:[
-            {t:"[今朝]{けさ}は[六時]{ろくじ}に[起]{お}きた。", flag:false, why:"No mistake: [起]{お}きる is ichidan, so [起]{お}きた."},
+            {t:"[今朝]{けさ}は[六時]{ろくじ}に[起]{お}きた。", flag:false, why:"This one has no mistake. [起]{お}きる is ichidan, so its past is [起]{お}きた."},
             "\n",
-            {t:"[朝]{あさ}ご[飯]{はん}は食べないだった。", flag:true, why:"ない changes like an い-adjective: 食べなかった."},
+            {t:"[朝]{あさ}ご[飯]{はん}は食べないだった。", flag:true, why:"ない changes like an い-adjective, so he should write 食べなかった."},
             "\n",
-            {t:"[電車]{でんしゃ}で本を読んだ。", flag:false, why:"No mistake: む → んだ."},
+            {t:"[電車]{でんしゃ}で本を読んだ。", flag:false, why:"This one has no mistake. In the た-form, む changes to んだ."},
             "\n",
             {t:"[時間]{じかん}があらなかった。", flag:true, why:"The negative of ある is ない, so the past negative is なかった: 時間がなかった."},
             "\n",
-            {t:"友だちはきなかった。", flag:true, why:"Before ない, 来る is read こ: 友だちは[来]{こ}なかった (こなかった)."},
+            {t:"友だちはきなかった。", flag:true, why:"Before ない, you read 来る as こ: 友だちは[来]{こ}なかった (こなかった)."},
             "\n",
-            {t:"[夜]{よる}は[早]{はや}く[寝]{ね}た。", flag:false, why:"No mistake: [寝]{ね}る is ichidan, so [寝]{ね}た."}
+            {t:"[夜]{よる}は[早]{はや}く[寝]{ね}た。", flag:false, why:"This one has no mistake. [寝]{ね}る is ichidan, so its past is [寝]{ね}た."}
           ]
         }
       ],
@@ -542,10 +542,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Rodrigo writes his diary in the plain style. How does he write “Yesterday was cold”?",
           options:[
-            {t:"[昨日]{きのう}は[寒]{さむ}かった。", ok:true, why:"[寒]{さむ}い is an い-adjective, so the plain past is [寒]{さむ}かった, with no だ."},
-            {t:"[昨日]{きのう}は[寒]{さむ}いだった。", why:"い-adjectives never take だ or だった. The past is built into the adjective: [寒]{さむ}かった."},
-            {t:"[昨日]{きのう}は[寒]{さむ}かっただ。", why:"[寒]{さむ}かった is already complete. Adding だ after an い-adjective is always wrong."},
-            {t:"[昨日]{きのう}は[寒]{さむ}かったです。", why:"Grammatical, but polite. In a plain-style diary the です is left out."}
+            {t:"[昨日]{きのう}は[寒]{さむ}かった。", ok:true, why:"[寒]{さむ}い is an い-adjective, so its plain past is [寒]{さむ}かった, and you don’t add だ."},
+            {t:"[昨日]{きのう}は[寒]{さむ}いだった。", why:"い-adjectives never take だ or だった. They have their own past form: [寒]{さむ}かった."},
+            {t:"[昨日]{きのう}は[寒]{さむ}かっただ。", why:"[寒]{さむ}かった is already complete. It’s always wrong to add だ after an い-adjective."},
+            {t:"[昨日]{きのう}は[寒]{さむ}かったです。", why:"This sentence is grammatical, but it’s polite. In a plain-style diary, you leave out です."}
           ]
         },
         {
@@ -555,10 +555,10 @@ ICA.addUnit({
           q:"Cheska writes her diary in the plain style. Type the past form of [暑]{あつ}い (hot) in hiragana: 「[今日]{きょう}はとても＿＿。」 (“It was very hot today.”)",
           answer:"あつかった",
           wrongs:[
-            {v:"あつかったです", why:"です makes it polite. In the plain style, an い-adjective in the past simply ends in かった."},
-            {v:"あついだった", why:"い-adjectives never take だ or だった. Their past is い → かった."}
+            {v:"あつかったです", why:"With です, the sentence is polite. In the plain style, an い-adjective in the past just ends in かった."},
+            {v:"あついだった", why:"い-adjectives never take だ or だった. In the past, い changes to かった."}
           ],
-          why:"い-adjectives make their own past: [暑]{あつ}い → [暑]{あつ}かった. In the plain style nothing follows it.",
+          why:"い-adjectives have their own past form: [暑]{あつ}い → [暑]{あつ}かった. In the plain style, nothing follows it.",
           accept:["暑かった"],
           book:"Cheska writes in her plain-style diary: 今日はとても＿＿。(It was very hot today.) Write the plain past of 暑い (あつい, hot) in hiragana."
         },
@@ -572,11 +572,11 @@ ICA.addUnit({
           accept:["美味しかった"],
           hint2:"It is an い-adjective in the past. What do you take away to make it plain?",
           wrongs:[
-            {v:"おいしいだった", why:"い-adjectives make their own past: おいしかった. They never take だった."},
-            {v:"おいしかっただ", why:"おいしかった is already complete. Nothing follows an い-adjective in the plain style."},
-            {v:"おいしい", why:"You heard the past, おいしかったです. Its plain form keeps the past: おいしかった."}
+            {v:"おいしいだった", why:"い-adjectives have their own past form, here おいしかった. They never take だった."},
+            {v:"おいしかっただ", why:"おいしかった is already complete. In the plain style, nothing follows an い-adjective."},
+            {v:"おいしい", why:"You heard the past, おいしかったです. The plain form has to be past too: おいしかった."}
           ],
-          why:"You heard おいしかったです (it was delicious). An い-adjective becomes plain when です comes off: おいしかった.",
+          why:"You heard おいしかったです (it was delicious). To make an い-adjective plain, take です off: おいしかった.",
           book:"In the app you hear: おいしかったです (it was delicious). Write its plain form in hiragana."
         },
         {
@@ -585,10 +585,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What is the plain form of [静]{しず}かでした (it was quiet)?",
           options:[
-            {t:"[静]{しず}かだった", ok:true, why:"[静]{しず}か is a な-adjective, so です → だ and でした → だった."},
-            {t:"[静]{しず}かかった", why:"～かった is the past of an い-adjective. [静]{しず}か is a な-adjective, so it uses だった."},
-            {t:"[静]{しず}かでした", why:"That is the polite form from the question. Its plain partner replaces でした with だった."},
-            {t:"[静]{しず}かだた", why:"Close, but the past of だ is だった, with a small っ."}
+            {t:"[静]{しず}かだった", ok:true, why:"[静]{しず}か is a な-adjective, so です becomes だ and でした becomes だった."},
+            {t:"[静]{しず}かかった", why:"Only い-adjectives end in ～かった in the past. [静]{しず}か is a な-adjective, so it uses だった."},
+            {t:"[静]{しず}かでした", why:"This is still the polite form from the question. To make it plain, change でした to だった."},
+            {t:"[静]{しず}かだた", why:"You’re close, but the past of だ is だった, with a small っ."}
           ]
         },
         {
@@ -599,11 +599,11 @@ ICA.addUnit({
           answer:["じゃなかった", "ではなかった"],
           wrongs:[
             {v:"くなかった", why:"くなかった is for い-adjectives ([暑]{あつ}くなかった). にぎやか is a な-adjective, so it works like a noun: じゃなかった."},
-            {v:"じゃありませんでした", why:"That is the polite past negative. In the plain style it is じゃなかった."},
-            {v:"じゃないだった", why:"じゃない ends in い, so its past is じゃなかった, with no だ."},
-            {v:"でわなかった", why:"Almost: the form is right, but the particle は is said “wa” and written は. To get は in the box, type “ha”: dehanakatta → ではなかった. Or type the everyday じゃなかった (janakatta)."}
+            {v:"じゃありませんでした", why:"じゃありませんでした is the polite past negative. In the plain style, it’s じゃなかった."},
+            {v:"じゃないだった", why:"じゃない ends in い, so its past is じゃなかった, without だ."},
+            {v:"でわなかった", why:"The form is right, but the particle は is said “wa” and written は. To get は in the box, type “ha”: dehanakatta → ではなかった. Or type the everyday じゃなかった (janakatta)."}
           ],
-          why:"な-adjectives and nouns share one pattern: にぎやかだ → にぎやかじゃない → にぎやかじゃなかった. ではなかった is the more formal, written version.",
+          why:"な-adjectives and nouns share one pattern: にぎやかだ → にぎやかじゃない → にぎやかじゃなかった. ではなかった is more formal, and you see it mostly in writing.",
           book:"Rodrigo writes in his diary: お祭りは、あまりにぎやか＿＿。(The festival wasn’t very lively.) にぎやか is a な-adjective. Write the plain past negative ending in hiragana."
         },
         {
@@ -613,10 +613,10 @@ ICA.addUnit({
           say:"きのうはひまじゃなかった。",
           q:"Listen. What does the speaker say about yesterday?",
           options:[
-            {t:"“I wasn’t free yesterday.”", ok:true, why:"[暇]{ひま}じゃなかった is the plain past negative of [暇]{ひま}だ (free): “wasn’t free”."},
-            {t:"“I was free yesterday.”", why:"That would be [暇]{ひま}だった. You heard じゃなかった, which is negative."},
+            {t:"“I wasn’t free yesterday.”", ok:true, why:"[暇]{ひま}だ means “free”, and [暇]{ひま}じゃなかった is its plain past negative: “wasn’t free”."},
+            {t:"“I was free yesterday.”", why:"“I was free” would be [暇]{ひま}だった. You heard じゃなかった, which is negative."},
             {t:"“I’m not free today.”", why:"The sentence starts with [昨日]{きのう} (yesterday), and じゃなかった is past."},
-            {t:"“It wasn’t quiet yesterday.”", why:"Quiet is [静]{しず}か. You heard [暇]{ひま}, free (not busy)."}
+            {t:"“It wasn’t quiet yesterday.”", why:"The word for “quiet” is [静]{しず}か. You heard [暇]{ひま}, which means free (not busy)."}
           ],
           why:"Transcript: 「[昨日]{きのう}は[暇]{ひま}じゃなかった。」 (I wasn’t free yesterday.)",
           book:"In the app you hear: きのうはひまじゃなかった。(昨日は暇じゃなかった。) What does the speaker say about yesterday?"
@@ -628,14 +628,14 @@ ICA.addUnit({
           q:"Plain past negatives (“didn’t…”, “wasn’t…”): correct or not?",
           buckets:["Correct", "Not a correct form"],
           items:[
-            {t:"高くなかった", b:0, why:"い-adjective: 高くない → 高くなかった."},
-            {t:"よくなかった", b:0, why:"いい uses よ: よくない → よくなかった."},
-            {t:"いくなかった", b:1, why:"いい is irregular: its negative forms use よ, so it is よくなかった."},
-            {t:"きれいじゃなかった", b:0, why:"きれい is a な-adjective: きれいじゃない → きれいじゃなかった."},
-            {t:"きれいくなかった", b:1, why:"This treats きれい as an い-adjective. It is a な-adjective: きれいじゃなかった."},
-            {t:"学生じゃなかった", b:0, why:"Noun: 学生じゃない → 学生じゃなかった."},
+            {t:"高くなかった", b:0, why:"高い is an い-adjective, so 高くない becomes 高くなかった in the past."},
+            {t:"よくなかった", b:0, why:"いい uses よ in its other forms: よくない → よくなかった."},
+            {t:"いくなかった", b:1, why:"いい is irregular. Its negative forms use よ, so it has to be よくなかった."},
+            {t:"きれいじゃなかった", b:0, why:"きれい is a な-adjective, so きれいじゃない becomes きれいじゃなかった."},
+            {t:"きれいくなかった", b:1, why:"This form treats きれい as an い-adjective, but it’s a な-adjective: きれいじゃなかった."},
+            {t:"学生じゃなかった", b:0, why:"学生 is a noun, so 学生じゃない becomes 学生じゃなかった."},
             {t:"[食]{た}べないだった", b:1, why:"ない changes like an い-adjective, so its past is なかった: 食べなかった."},
-            {t:"[来]{こ}なかった", b:0, why:"[来]{く}る → 来ない → 来なかった, read こなかった."}
+            {t:"[来]{こ}なかった", b:0, why:"[来]{く}る becomes 来ない and then 来なかった, which you read こなかった."}
           ]
         },
         {
@@ -644,11 +644,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each polite form to its plain form.",
           pairs:[
-            ["[行]{い}きません", "行かない", "ません → the ない-form. く → か."],
-            ["[来]{き}ました", "[来]{き}た", "ました → the た-form. 来た is read きた."],
-            ["ありませんでした", "なかった", "ある → ない → なかった."],
-            ["[元気]{げんき}です", "[元気]{げんき}だ", "[元気]{げんき} is a な-adjective, so です → だ."],
-            ["[寒]{さむ}くないです", "[寒]{さむ}くない", "い-adjective: just drop です."]
+            ["[行]{い}きません", "行かない", "A polite verb in ません becomes the ない-form, and the く of 行く changes to か."],
+            ["[来]{き}ました", "[来]{き}た", "A polite verb in ました becomes the た-form. You read 来た as きた."],
+            ["ありませんでした", "なかった", "The plain negative of ある is ない, and the past of ない is なかった."],
+            ["[元気]{げんき}です", "[元気]{げんき}だ", "[元気]{げんき} is a な-adjective, so です becomes だ."],
+            ["[寒]{さむ}くないです", "[寒]{さむ}くない", "[寒]{さむ}い is an い-adjective, so you just drop です."]
           ]
         },
         {
@@ -660,11 +660,11 @@ ICA.addUnit({
           accept:["見たい"],
           hint2:"～たい works like an い-adjective. What happens to です in the plain style?",
           wrongs:[
-            {v:"みたいだ", why:"～たい is an い-adjective ending, and い-adjectives never take だ: 見たい."},
-            {v:"みたいです", why:"That is the polite form. Between friends, です comes off: 見たい."},
-            {v:"みる", why:"見る means “see” or “will see”. Kaito says he wants to: 見たい."}
+            {v:"みたいだ", why:"～たい changes like an い-adjective, and い-adjectives never take だ: 見たい."},
+            {v:"みたいです", why:"みたいです is the polite form. Between friends, です comes off: 見たい."},
+            {v:"みる", why:"見る means “see” or “will see”. Kaito says that he wants to see it: 見たい."}
           ],
-          why:"～たいです becomes plain by dropping です, like any い-adjective: 見たいです → 見たい.",
+          why:"～たい works like any い-adjective. To make ～たいです plain, drop です: 見たいです → 見たい.",
           book:"Kaito says to a friend: その映画、ぼくも＿＿。(I want to see it too.) Write the plain form of 見たいです in hiragana."
         },
         {
@@ -674,17 +674,17 @@ ICA.addUnit({
           q:"Cheska writes her diary in the plain style. Tap each part that uses a **wrong form** or **breaks the plain style**.",
           ask:"is wrong or breaks the style",
           parts:[
-            {t:"今日は天気がよかった。", flag:false, why:"No mistake: いい → よかった, plain."},
+            {t:"今日は天気がよかった。", flag:false, why:"This one has no mistake. The past of いい is よかった, and it’s plain."},
             {
               t:"[朝]{あさ}、[公園]{こうえん}を[走]{はし}りました。",
               flag:true,
-              why:"Correct Japanese, but polite. The rest of the diary is plain, so it should be [走]{はし}った."
+              why:"走りました is correct Japanese, but it’s polite. The rest of the diary is plain, so it should be [走]{はし}った."
             },
-            {t:"[昼]{ひる}ごはんはおいしいだった。", flag:true, why:"A wrong form. おいしい is an い-adjective: おいしかった."},
+            {t:"[昼]{ひる}ごはんはおいしいだった。", flag:true, why:"おいしい is an い-adjective, so おいしいだった is a wrong form. She should write おいしかった."},
             "\n",
-            {t:"午後は[図書館]{としょかん}で[勉強]{べんきょう}した。", flag:false, why:"No mistake: the plain past of [勉強]{べんきょう}する."},
-            {t:"[図書館]{としょかん}はあまり[静]{しず}かじゃなかった。", flag:false, why:"No mistake: な-adjective, plain past negative."},
-            {t:"[夜]{よる}は友だちが[来]{こ}なかった。", flag:false, why:"No mistake: [来]{こ}なかった, read こなかった."}
+            {t:"午後は[図書館]{としょかん}で[勉強]{べんきょう}した。", flag:false, why:"This one has no mistake. [勉強]{べんきょう}した is the plain past of [勉強]{べんきょう}する."},
+            {t:"[図書館]{としょかん}はあまり[静]{しず}かじゃなかった。", flag:false, why:"This one has no mistake. [静]{しず}か is a な-adjective, and this is its plain past negative."},
+            {t:"[夜]{よる}は友だちが[来]{こ}なかった。", flag:false, why:"This one has no mistake. You read [来]{こ}なかった as こなかった."}
           ]
         },
         {
@@ -693,11 +693,11 @@ ICA.addUnit({
           type:"order",
           q:"Cheska wrote a longer diary entry. Put its sentences in time order, from the morning to tomorrow.",
           items:[
-            {t:"午前は[家]{いえ}で本を読んだ。", why:"午前 is the morning: first."},
-            {t:"午後、まりやさんと[喫茶店]{きっさてん}に行った。", why:"午後 is the afternoon: after the morning."},
-            {t:"コーヒーを[飲]{の}んで、[家]{いえ}に[帰]{かえ}った。", why:"At the café, then home: after going to the café."},
-            {t:"[夜]{よる}は[母]{はは}に[電話]{でんわ}した。", why:"[夜]{よる} is the evening: after coming home."},
-            {t:"[明日]{あした}は[宿題]{しゅくだい}をする。", why:"Last: a plan for tomorrow, so it is in the non-past dictionary form."}
+            {t:"午前は[家]{いえ}で本を読んだ。", why:"午前 is the morning, so this comes first."},
+            {t:"午後、まりやさんと[喫茶店]{きっさてん}に行った。", why:"午後 is the afternoon, so this comes after the morning."},
+            {t:"コーヒーを[飲]{の}んで、[家]{いえ}に[帰]{かえ}った。", why:"She drinks coffee at the café and then goes home, so this follows the visit to the café."},
+            {t:"[夜]{よる}は[母]{はは}に[電話]{でんわ}した。", why:"[夜]{よる} is the evening. She calls after she has come home."},
+            {t:"[明日]{あした}は[宿題]{しゅくだい}をする。", why:"This is a plan for tomorrow, so it comes last. The verb is in the non-past dictionary form."}
           ]
         }
       ],
@@ -938,14 +938,14 @@ ICA.addUnit({
           q:"Which style would a typical adult learner use in each situation?",
           buckets:["Plain", "Polite"],
           items:[
-            {t:"Chatting with your younger brother", b:0, why:"Family: plain speech is normal."},
-            {t:"Messaging your best friend", b:0, why:"A close friend: plain speech. Polite would sound distant."},
-            {t:"Asking a station attendant for directions", b:1, why:"A stranger in a public role: polite."},
-            {t:"A job interview", b:1, why:"A formal situation with people outside your circle: polite."},
-            {t:"Talking to a teacher you see every week", b:1, why:"Rank matters: teachers get polite speech even when you know them well."},
-            {t:"Meeting a neighbor of your age for the first time", b:1, why:"A new acquaintance: start polite, even at the same age."},
-            {t:"Writing in your own diary", b:0, why:"Writing for yourself: the plain style."},
-            {t:"Talking to a five-year-old child", b:0, why:"Adults speak plainly to children."}
+            {t:"Chatting with your younger brother", b:0, why:"Your brother is family, so plain speech is normal."},
+            {t:"Messaging your best friend", b:0, why:"You’d use plain speech with a close friend. Polite speech would sound distant."},
+            {t:"Asking a station attendant for directions", b:1, why:"The attendant is a stranger in a public role, so you’d speak politely."},
+            {t:"A job interview", b:1, why:"An interview is a formal situation with people outside your circle, so you’d speak politely."},
+            {t:"Talking to a teacher you see every week", b:1, why:"Teachers have a higher rank, so you speak politely to them even when you know them well."},
+            {t:"Meeting a neighbor of your age for the first time", b:1, why:"You’ve only just met, so start with polite speech, even if you’re the same age."},
+            {t:"Writing in your own diary", b:0, why:"You’re writing for yourself, so you’d use the plain style."},
+            {t:"Talking to a five-year-old child", b:0, why:"Adults use plain speech with children."}
           ]
         },
         {
@@ -957,14 +957,14 @@ ICA.addUnit({
           wrongs:[
             {
               v:"いきますか",
-              why:"That is the polite question. Between close friends of the same age it sounds distant, as if Kaito were keeping her at arm’s length."
+              why:"いきますか is the polite question. Between close friends of the same age, it sounds distant, as if Kaito were keeping her at arm’s length."
             },
             {
               v:"いくか",
-              why:"In casual speech a bare か after a plain form sounds rough or blunt. A rising voice does the work: 行く？ (Lesson 4 says more.)"
+              why:"In casual speech, a bare か after a plain form sounds rough or blunt. Kaito only needs to let his voice rise: 行く？ (Lesson 4 says more.)"
             }
           ],
-          why:"With a close friend, the plain form with a rising voice is the natural question: [明日]{あした}、スーパーに行く？ (行くの？ is just as natural.)",
+          why:"With a close friend, you’d naturally ask with the plain form and a rising voice: [明日]{あした}、スーパーに行く？ (行くの？ is just as natural.)",
           accept:["行く", "行くの"],
           book:"Kaito asks his close friend Mariya: 明日、スーパーに＿＿？(Are you going to the supermarket tomorrow?) Write the verb 行く in the style he would use, in hiragana."
         },
@@ -975,15 +975,15 @@ ICA.addUnit({
           say:"あした、ひま？",
           q:"Listen. Who would most naturally say this to you?",
           options:[
-            {t:"A close friend", ok:true, why:"It is a plain question with no か and no です: the language of the inner circle."},
+            {t:"A close friend", ok:true, why:"This is a plain question without か or です, so it sounds like somebody from your inner circle."},
             {
               t:"A salesclerk",
-              why:"Store staff speak politely to customers: [明日]{あした}、お[暇]{ひま}ですか would be the polite version, and even that is unusual from a store."
+              why:"Store staff speak politely to customers. The polite version would be [明日]{あした}、お[暇]{ひま}ですか, and even that is unusual from a store."
             },
-            {t:"A client you have just met", why:"A new business contact would speak politely, with です."},
-            {t:"A clerk at the city office", why:"Officials speak politely to the public."}
+            {t:"A client you have just met", why:"You’ve just met this client, so they’d speak politely, with です."},
+            {t:"A clerk at the city office", why:"Officials speak politely to the public, so you’d hear です or ます."}
           ],
-          why:"Transcript: 「[明日]{あした}、[暇]{ひま}？」 (Are you free tomorrow?) Plain form, rising voice, no か.",
+          why:"Transcript: 「[明日]{あした}、[暇]{ひま}？」 (Are you free tomorrow?) The speaker uses the plain form with a rising voice and no か.",
           book:"In the app you hear: あした、ひま？(明日、暇？ Are you free tomorrow?) Who would most naturally say this to you: a close friend, a salesclerk, a new client, or a city office clerk?"
         },
         {
@@ -995,17 +995,17 @@ ICA.addUnit({
             {
               t:"はい、行きます。",
               ok:true,
-              why:"The third-year is Mariya’s [先輩]{せんぱい}, so she answers politely. She uses 行きます because she is going to the practice, away from where she is now."
+              why:"The third-year is Mariya’s [先輩]{せんぱい}, so she answers politely. She uses 行きます because she’ll go to the practice, away from where she is now."
             },
             {
               t:"うん、行く。",
-              why:"Correct Japanese, but plain. A junior member normally answers a [先輩]{せんぱい} politely, even when the [先輩]{せんぱい} speaks plainly."
+              why:"うん、行く is correct Japanese, but it’s plain. A junior member normally answers a [先輩]{せんぱい} politely, even when the [先輩]{せんぱい} speaks plainly."
             },
             {
               t:"はい、[来]{き}ます。",
-              why:"Polite, but 来る is for movement toward the speaker. Mariya is talking about going to the practice, so she says 行きます."
+              why:"This reply is polite, but 来る is for movement toward the speaker. Mariya is talking about going to the practice, so she says 行きます."
             },
-            {t:"はい、行くです。", why:"です doesn’t follow a verb. The polite form is 行きます."}
+            {t:"はい、行くです。", why:"You can’t put です after a verb. The polite form is 行きます."}
           ]
         },
         {
@@ -1017,16 +1017,16 @@ ICA.addUnit({
             [
               "タメ[口]{ぐち}",
               "casual speech, as between equals",
-              "タメ is slang for “same age” or “on equal terms”; [口]{ぐち} here means a way of speaking."
+              "タメ is slang for “same age” or “on equal terms”, and [口]{ぐち} here means a way of speaking."
             ],
-            ["ウチ", "your own circle, the people you call “us”", "Family, close friends, sometimes your team: plain speech."],
-            ["ソト", "people outside your circle", "Strangers, customers, other companies: polite speech."],
+            ["ウチ", "your own circle, the people you call “us”", "Your ウチ is your family, your close friends and sometimes your team. You use plain speech with them."],
+            ["ソト", "people outside your circle", "Strangers, customers and people from other companies are ソト, so you speak politely to them."],
             [
               "[先輩]{せんぱい}",
               "someone who joined a school, club or workplace before you",
-              "Usually gets polite speech from you, even when you are close."
+              "You’d usually speak politely to a [先輩]{せんぱい}, even when you’re close."
             ],
-            ["[敬語]{けいご}", "respectful language", "The whole system of polite and respectful language, with です・ます as its basic layer."]
+            ["[敬語]{けいご}", "respectful language", "[敬語]{けいご} is the whole system of polite and respectful language, and です・ます is its basic layer."]
           ]
         },
         {
@@ -1038,16 +1038,16 @@ ICA.addUnit({
             {
               t:"It can feel a little distant, but it isn’t rude.",
               ok:true,
-              why:"Polite speech to a close friend keeps them at arm’s length. Nobody will be offended, but switching to plain would feel warmer."
+              why:"With polite speech, you keep a close friend at arm’s length. Nobody will be offended, but it would feel warmer if you switched to plain."
             },
             {
               t:"It is rude, because you are refusing to be friends.",
-              why:"Polite speech is never rude in itself. It can feel distant, which is a different thing."
+              why:"Polite speech is never rude in itself. It can feel distant, but that’s a different thing."
             },
-            {t:"It is a grammar mistake.", why:"The choice of style is about relationships, not grammar. Your polite sentences are grammatical."},
+            {t:"It is a grammar mistake.", why:"Your polite sentences are grammatical. The style you choose has to do with your relationship."},
             {
               t:"It makes you sound younger than Mariya.",
-              why:"Style doesn’t mark your own age. It marks how close you are and the difference in rank."
+              why:"The style doesn’t say anything about your own age. It shows how close you are and whether your rank is different."
             }
           ]
         },
@@ -1060,11 +1060,11 @@ ICA.addUnit({
             {
               t:"“You can talk to me casually.”",
               ok:true,
-              why:"タメ[口]{ぐち} is casual speech between equals, and ～でいい means “is fine”. She is inviting you to drop です・ます with her."
+              why:"タメ[口]{ぐち} is casual speech between equals, and ～でいい means “is fine”. She’s inviting you to drop です・ます with her."
             },
-            {t:"“Please speak more politely.”", why:"The opposite. She is inviting you to use plain speech."},
-            {t:"“Let’s have lunch together.”", why:"Nothing here is about lunch. タメ[口]{ぐち} is a kind of speech."},
-            {t:"“You speak very well.”", why:"She isn’t praising your Japanese. She is giving you permission to speak casually."}
+            {t:"“Please speak more politely.”", why:"She means the opposite. She’s inviting you to use plain speech."},
+            {t:"“Let’s have lunch together.”", why:"She doesn’t mention lunch. タメ[口]{ぐち} is a kind of speech."},
+            {t:"“You speak very well.”", why:"She isn’t praising your Japanese. She’s telling you that you may speak casually."}
           ]
         },
         {
@@ -1076,11 +1076,11 @@ ICA.addUnit({
             {
               t:"A newspaper article about a new train line",
               ok:true,
-              why:"Newspaper articles, like novels and reports, are written in the plain style."
+              why:"Newspaper articles are written in the plain style, like novels and reports."
             },
-            {t:"An email to a hotel asking about a booking", why:"An email to a company or business is written in the polite style."},
+            {t:"An email to a hotel asking about a booking", why:"You write to a hotel, or to any other business, in the polite style."},
             {t:"A notice from a city office to residents", why:"Public notices address readers directly and politely, with です・ます and ～てください."},
-            {t:"A message to your teacher saying you will be absent", why:"Teachers get polite speech in writing too."}
+            {t:"A message to your teacher saying you will be absent", why:"You use polite speech with teachers in writing too."}
           ]
         },
         {
@@ -1090,14 +1090,14 @@ ICA.addUnit({
           q:"Cheska sends this message to her Japanese teacher. Tap each part that **ends too casually** for a teacher.",
           ask:"is too casual for a teacher",
           parts:[
-            {t:"[先生]{せんせい}、おはようございます。", flag:false, why:"A polite greeting: fine."},
-            {t:"[熱]{ねつ}があるから、", flag:false, why:"Fine. This plain form is inside the sentence, before から. Politeness is decided at the end."},
-            {t:"今日は[授業]{じゅぎょう}を休む。", flag:true, why:"Too casual: the sentence ends in a plain form. To a teacher: 休みます."},
-            {t:"すみません。", flag:false, why:"A polite apology: fine."},
+            {t:"[先生]{せんせい}、おはようございます。", flag:false, why:"This is a polite greeting, so it’s fine for a teacher."},
+            {t:"[熱]{ねつ}があるから、", flag:false, why:"This is fine. The plain form is inside the sentence, before から, and only the end of the sentence has to be polite."},
+            {t:"今日は[授業]{じゅぎょう}を休む。", flag:true, why:"The sentence ends in a plain form, so it’s too casual. To a teacher, she’d write 休みます."},
+            {t:"すみません。", flag:false, why:"This is a polite apology, so it’s fine for a teacher."},
             "\n",
-            {t:"[宿題]{しゅくだい}は[昨日]{きのう}メールで[出]{だ}した。", flag:true, why:"Too casual: the sentence ends in the plain past. To a teacher: 出しました."},
-            {t:"[明日]{あした}は行きます。", flag:false, why:"Polite: fine."},
-            {t:"よろしくお[願]{ねが}いします。", flag:false, why:"A polite set phrase that closes the message: fine."}
+            {t:"[宿題]{しゅくだい}は[昨日]{きのう}メールで[出]{だ}した。", flag:true, why:"The sentence ends in the plain past, so it’s too casual. To a teacher, she’d write 出しました."},
+            {t:"[明日]{あした}は行きます。", flag:false, why:"The sentence ends in ます, so it’s polite enough for a teacher."},
+            {t:"よろしくお[願]{ねが}いします。", flag:false, why:"This is a polite set phrase that closes the message, so it’s fine."}
           ]
         },
         {
@@ -1107,10 +1107,10 @@ ICA.addUnit({
           q:"Cheska tells a friend: 「[明日]{あした}、[授業]{じゅぎょう}休む。」 Now she writes to her teacher. Type the verb in hiragana, in the style that suits a teacher: 「すみません、[明日]{あした}の[授業]{じゅぎょう}を＿＿。」 (休む, miss, take a day off)",
           answer:["やすみます", "やすんでもいいですか"],
           wrongs:[
-            {v:"やすむ", why:"The plain form is for friends and family. A teacher is above you, so the sentence ends in ます."},
-            {v:"やすむです", why:"です doesn’t make a verb polite. The polite form of a verb is its ます-form: 休みます."}
+            {v:"やすむ", why:"The plain form is for friends and family. A teacher has a higher rank, so end the sentence in ます."},
+            {v:"やすむです", why:"You can’t make a verb polite with です. You need its ます-form: 休みます."}
           ],
-          why:"Politeness is shown at the end of the sentence: 休む becomes 休みます for a teacher. The rest of the sentence stays the same. (Asking, with 休んでもいいですか, is even more considerate.)",
+          why:"You show politeness at the end of the sentence, so 休む becomes 休みます for a teacher. The rest stays the same. (It’s even more considerate to ask: 休んでもいいですか.)",
           accept:["休みます", "休んでもいいですか"],
           book:"Cheska writes to her teacher: すみません、明日の授業を＿＿。Write the verb 休む (やすむ, miss a class) in the style that suits a teacher, in hiragana."
         },
@@ -1121,12 +1121,12 @@ ICA.addUnit({
           say:"はい、わかりました。あしたまでにだします。",
           q:"Listen. Who is the speaker most likely talking to?",
           options:[
-            {t:"Their teacher", ok:true, why:"Both sentences end in ます: polite speech, the style for a teacher."},
-            {t:"Their younger brother", why:"With family, the plain style is usual: うん、わかった。"},
-            {t:"A close friend", why:"With a close friend, わかった and 出す would be more natural."},
+            {t:"Their teacher", ok:true, why:"Both sentences end in ます, so this is polite speech, the style for a teacher."},
+            {t:"Their younger brother", why:"With family, people usually use the plain style: うん、わかった。"},
+            {t:"A close friend", why:"The speaker would more naturally say わかった and 出す to a close friend."},
             {
               t:"Nobody: they are thinking aloud",
-              why:"Thinking aloud comes out in plain forms. These sentences are polite, so they are spoken to someone."
+              why:"When people think aloud, they use plain forms. These sentences are polite, so the speaker is talking to someone."
             }
           ],
           why:"Transcript: 「はい、わかりました。[明日]{あした}までに[出]{だ}します。」 (Yes, I understand. I’ll hand it in by tomorrow.)",
@@ -1352,9 +1352,9 @@ ICA.addUnit({
           type:"mcq",
           q:"Which is the most natural casual way to ask a friend “Do you have time?”",
           options:[
-            {t:"[時間]{じかん}、ある？", ok:true, why:"が is dropped (a pause takes its place), the verb is plain, and the voice rises: no か needed."},
-            {t:"[時間]{じかん}、あるか？", why:"A bare か after a plain form can sound rough or blunt in casual speech. Rising intonation is enough."},
-            {t:"[時間]{じかん}、ありますか？", why:"Correct, but polite. The question asks for a casual version for a friend."},
+            {t:"[時間]{じかん}、ある？", ok:true, why:"が is dropped, and you make a short pause in its place. The verb is plain and your voice rises, so you don’t need か."},
+            {t:"[時間]{じかん}、あるか？", why:"In casual speech, a bare か after a plain form can sound rough or blunt. It’s enough to let your voice rise."},
+            {t:"[時間]{じかん}、ありますか？", why:"This is correct, but it’s polite. The question asks for a casual version for a friend."},
             {t:"[時間]{じかん}、あるだ？", why:"ある is a verb, and verbs never take だ."}
           ]
         },
@@ -1365,10 +1365,10 @@ ICA.addUnit({
           q:"You ask a friend casually: “Were you free yesterday?” Type the missing part in hiragana: 「[昨日]{きのう}、＿＿？」 ([暇]{ひま}, free, a な-adjective)",
           answer:"ひまだった",
           wrongs:[
-            {v:"ひま", why:"Only the non-past だ drops in a casual question (今、[暇]{ひま}？). Yesterday is past, and the past ending stays: [暇]{ひま}だった？"},
-            {v:"ひまでしたか", why:"That is the polite question. With a friend, use the plain past with a rising voice."}
+            {v:"ひま", why:"In a casual question, only the non-past だ drops (今、[暇]{ひま}？). Yesterday is past, and the past ending stays: [暇]{ひま}だった？"},
+            {v:"ひまでしたか", why:"ひまでしたか is the polite question. With a friend, use the plain past and let your voice rise."}
           ],
-          why:"In casual questions, nouns and な-adjectives drop the non-past だ, but the past stays: [昨日]{きのう}、[暇]{ひま}だった？ with a rising voice.",
+          why:"In casual questions, nouns and な-adjectives drop the non-past だ. The past stays, so you say [昨日]{きのう}、[暇]{ひま}だった？ with a rising voice.",
           accept:["暇だった"],
           book:"You ask a friend casually: 昨日、＿＿？(Were you free yesterday?) 暇 (ひま) is a な-adjective. Write the missing part in hiragana."
         },
@@ -1381,11 +1381,11 @@ ICA.addUnit({
           accept:["休み", "休みなの"],
           hint2:"A noun in a casual question: what happens to だ, and do you need か?",
           wrongs:[
-            {v:"やすみだ", why:"In a casual question, the non-past だ drops: 休み？ with a rising voice."},
-            {v:"やすみか", why:"A bare か after a noun sounds rough between friends. The rising voice does the work: 休み？"},
-            {v:"やすみですか", why:"That is the polite question. Between friends: 休み？"}
+            {v:"やすみだ", why:"In a casual question, the non-past だ drops. Kaito says 休み？ with a rising voice."},
+            {v:"やすみか", why:"A bare か after a noun sounds rough between friends. Kaito only needs to let his voice rise: 休み？"},
+            {v:"やすみですか", why:"やすみですか is the polite question. Between friends, you’d say 休み？"}
           ],
-          why:"Casual question with a noun: no だ, no か, rising voice: [明日]{あした}、休み？ (休みなの？ is fine too; Lesson 7 explains の.)",
+          why:"To ask casually with a noun, leave out だ and か and let your voice rise: [明日]{あした}、休み？ (休みなの？ is fine too. Lesson 7 explains の.)",
           book:"Kaito asks Mariya casually: 明日、＿＿？(Is tomorrow a day off?) Write the missing word (休み) in hiragana."
         },
         {
@@ -1395,12 +1395,12 @@ ICA.addUnit({
           say:"きのう、なにたべた？",
           q:"Listen to a friend’s question. Which is a natural answer?",
           options:[
-            {t:"ラーメン。おいしかったよ。", ok:true, why:"She asked what you ate yesterday. A casual answer names the food and adds a comment."},
-            {t:"はい、食べました。", why:"She asked what, not whether. And はい with ました is polite, not the casual style she used."},
-            {t:"ううん、食べない。", why:"This is non-past (“I don’t eat”), and it doesn’t say what you ate."},
-            {t:"ラーメンだったか。", why:"This sounds like you are talking to yourself, trying to remember. It doesn’t answer her."}
+            {t:"ラーメン。おいしかったよ。", ok:true, why:"She asked what you ate yesterday. In this casual answer, you name the food and add a comment."},
+            {t:"はい、食べました。", why:"She asked what you ate, not whether you ate. And はい with ました is polite, while she spoke casually."},
+            {t:"ううん、食べない。", why:"食べない is non-past (“I don’t eat”), and it doesn’t say what you ate."},
+            {t:"ラーメンだったか。", why:"This sounds as if you were talking to yourself and trying to remember. It doesn’t answer her."}
           ],
-          why:"Transcript: 「[昨日]{きのう}、[何]{なに}[食]{た}べた？」 (What did you eat yesterday?) A plain past question with no を and no か.",
+          why:"Transcript: 「[昨日]{きのう}、[何]{なに}[食]{た}べた？」 (What did you eat yesterday?) It’s a plain past question without を or か.",
           book:"In the app you hear a friend ask: きのう、なにたべた？(昨日、何食べた？ What did you eat yesterday?) Which is a natural answer?"
         },
         {
@@ -1409,11 +1409,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each casual question to its polite partner.",
           pairs:[
-            ["何した？", "何をしましたか。", "Plain past, rising voice; を often drops."],
+            ["何した？", "何をしましたか。", "The casual question uses the plain past with a rising voice, and を often drops."],
             ["[暇]{ひま}？", "[暇]{ひま}ですか。", "A な-adjective drops だ in a casual question."],
-            ["[暇]{ひま}だった？", "[暇]{ひま}でしたか。", "The past だった stays."],
-            ["行かない？", "行きませんか。", "A casual invitation."],
-            ["来る？", "[来]{き}ますか。", "The dictionary form with a rising voice."]
+            ["[暇]{ひま}だった？", "[暇]{ひま}でしたか。", "The past ending だった stays in a casual question."],
+            ["行かない？", "行きませんか。", "行かない？ is a casual invitation, like the polite 行きませんか."],
+            ["来る？", "[来]{き}ますか。", "You ask casually with the dictionary form and a rising voice."]
           ]
         },
         {
@@ -1422,10 +1422,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Cheska and Rodrigo both know that their favorite store closes early on Sundays. Cheska wants to check: 「[日曜日]{にちようび}は[早]{はや}く[閉]{し}まる＿＿？」 What fills the gap?",
           options:[
-            {t:"よね", ok:true, why:"よね checks something the speaker believes they both know: “It closes early on Sundays, right?”"},
-            {t:"ねよ", why:"The two particles always come in the order よね."},
+            {t:"よね", ok:true, why:"With よね, a speaker checks something they believe both people know: “It closes early on Sundays, right?”"},
+            {t:"ねよ", why:"These two particles always come in the order よね."},
             {t:"だよね", why:"[閉]{し}まる is a verb, and verbs never take だ. だよね follows nouns and な-adjectives."},
-            {t:"だね", why:"Again, だ can’t follow a verb. After [閉]{し}まる, ね or よね come directly."}
+            {t:"だね", why:"[閉]{し}まる is a verb, so だ can’t follow it. After [閉]{し}まる, you put ね or よね directly."}
           ]
         },
         {
@@ -1436,12 +1436,12 @@ ICA.addUnit({
           answer:"だよ",
           hint2:"Rodrigo doesn’t know yet, so it is news. And 雨 is a noun.",
           wrongs:[
-            {v:"だね", why:"ね shares something both people know or feel. Rodrigo doesn’t know about the rain yet, so it is news: よ."},
-            {v:"だよね", why:"よね checks something you think the listener already knows. Rodrigo doesn’t: だよ."},
-            {v:"よ", why:"雨よ, without だ, is real Japanese, but it is a marked style: you hear it mostly from women, often older women, and from parents to small children. From Kaito, a young man talking to a friend, the natural form is 雨だよ, and it is the neutral choice for you too."},
-            {v:"いだよ", why:"雨 is a noun, not an い-adjective: 雨だよ."}
+            {v:"だね", why:"You use ね when both people know or feel something. Rodrigo doesn’t know about the rain yet, so it’s news for him, and Kaito uses よ."},
+            {v:"だよね", why:"You use よね to check something you think the listener already knows. Rodrigo doesn’t know about the rain, so it’s だよ."},
+            {v:"よ", why:"雨よ, without だ, is real Japanese, but it’s a marked style. You hear it mostly from women, often older women, and from parents to small children. Kaito is a young man talking to a friend, so he’d naturally say 雨だよ, and it’s the neutral choice for you too."},
+            {v:"いだよ", why:"雨 is a noun, not an い-adjective, so there’s no い before だよ: 雨だよ."}
           ],
-          why:"News for the listener takes よ, and a noun takes だ first: 雨だよ.",
+          why:"When you tell somebody news, you use よ, and a noun needs だ before it: 雨だよ.",
           book:"Rodrigo is leaving without an umbrella and doesn’t know it’s raining. Kaito says: あ、雨＿＿。(It’s raining, you know.) Write the ending in hiragana."
         },
         {
@@ -1451,10 +1451,10 @@ ICA.addUnit({
           say:"あしたのテスト、くじからだよね？",
           q:"Listen. What is the speaker doing?",
           options:[
-            {t:"Checking something she thinks they both know", ok:true, why:"よね checks shared knowledge: “The test tomorrow is from nine, right?”"},
-            {t:"Telling her friend news he doesn’t know", why:"For news she would end with だよ. She used だよね, with a rising voice."},
-            {t:"Asking where the test is", why:"She mentions a time, [九時]{くじ}, not a place."},
-            {t:"Complaining that the test is too early", why:"There is no complaint; she is checking a fact."}
+            {t:"Checking something she thinks they both know", ok:true, why:"With よね, she checks something they both know: “The test tomorrow is from nine, right?”"},
+            {t:"Telling her friend news he doesn’t know", why:"If she were telling him news, she’d end with だよ. She used だよね, with a rising voice."},
+            {t:"Asking where the test is", why:"She mentions a time, [九時]{くじ}, and she doesn’t mention a place."},
+            {t:"Complaining that the test is too early", why:"She isn’t complaining. She’s checking a fact."}
           ],
           why:"Transcript: 「[明日]{あした}のテスト、[九時]{くじ}からだよね？」 (Tomorrow’s test is from nine, right?)",
           book:"In the app you hear: あしたのテスト、くじからだよね？(明日のテスト、九時からだよね？) What is the speaker doing?"
@@ -1465,11 +1465,11 @@ ICA.addUnit({
           type:"order",
           q:"Put Rodrigo and Cheska’s chat in a natural order.",
           items:[
-            {t:"ロドリゴ：[今夜]{こんや}、[暇]{ひま}？", why:"First Rodrigo asks whether Cheska is free."},
-            {t:"チェスカ：うん、[暇]{ひま}だよ。どうして？", why:"Cheska answers and asks why."},
-            {t:"ロドリゴ：[一緒]{いっしょ}に[映画]{えいが}、見に行かない？", why:"Rodrigo explains why he asked: an invitation."},
+            {t:"ロドリゴ：[今夜]{こんや}、[暇]{ひま}？", why:"Rodrigo starts by asking whether Cheska is free."},
+            {t:"チェスカ：うん、[暇]{ひま}だよ。どうして？", why:"Cheska says that she’s free and asks why he wants to know."},
+            {t:"ロドリゴ：[一緒]{いっしょ}に[映画]{えいが}、見に行かない？", why:"Rodrigo explains why he asked: he’s inviting her to a movie."},
             {t:"チェスカ：いいね！何時？", why:"Cheska accepts and asks about the time."},
-            {t:"ロドリゴ：七時はどう？", why:"Rodrigo answers her question with a suggestion."}
+            {t:"ロドリゴ：七時はどう？", why:"Rodrigo answers her question about the time with a suggestion."}
           ]
         }
       ],
@@ -1657,13 +1657,13 @@ ICA.addUnit({
           q:"In casual speech, would this particle often be dropped, or would it usually stay?",
           buckets:["Often dropped", "Usually stays"],
           items:[
-            {t:"を in [映画]{えいが}を[見]{み}た？", b:0, why:"を only marks the object, which is easy to guess: [映画]{えいが}、見た？"},
-            {t:"は in これはおいしい。", b:0, why:"は marks the topic here, with no contrast: これ、おいしい。"},
-            {t:"に in コンビニに行く？", b:0, why:"A destination with a verb of movement: コンビニ行く？ is very common."},
-            {t:"で in [駅]{えき}で[待]{ま}ってる。", b:1, why:"で gives the place of the action. Without it the sentence sounds broken."},
-            {t:"と in [誰]{だれ}と行くの？", b:1, why:"と means “with”, which the listener couldn’t guess."},
+            {t:"を in [映画]{えいが}を[見]{み}た？", b:0, why:"を only marks the object, and your listener can easily guess that: [映画]{えいが}、見た？"},
+            {t:"は in これはおいしい。", b:0, why:"Here は marks the topic without any contrast, so you can drop it: これ、おいしい。"},
+            {t:"に in コンビニに行く？", b:0, why:"に marks a destination here, and the verb is one of movement. People very often say コンビニ行く？"},
+            {t:"で in [駅]{えき}で[待]{ま}ってる。", b:1, why:"で marks the place where you’re waiting. Without it, the sentence sounds broken."},
+            {t:"と in [誰]{だれ}と行くの？", b:1, why:"と means “with”, and your listener couldn’t guess that."},
             {t:"から in [九時]{くじ}から[働]{はたら}く。", b:1, why:"から means “from”. Without it, the sentence wouldn’t say that work starts at nine."},
-            {t:"も in [私]{わたし}も行く。", b:1, why:"も means “also”. Dropping it changes the meaning to “I’m going”."}
+            {t:"も in [私]{わたし}も行く。", b:1, why:"も means “also”. If you drop it, the sentence only says “I’m going”."}
           ]
         },
         {
@@ -1675,11 +1675,11 @@ ICA.addUnit({
           answer:"している",
           hint2:"～てる is short for which ending?",
           wrongs:[
-            {v:"してる", why:"That is the contraction you heard. The full form puts the い back: している."},
+            {v:"してる", why:"してる is the contraction that you heard. In the full form, the い comes back: している."},
             {v:"しておく", why:"～ておく contracts to ～とく. You heard してる, from している."},
             {v:"してしまう", why:"～てしまう contracts to ～ちゃう. You heard してる, from している."}
           ],
-          why:"You heard [今]{いま}、[何]{なに}してる？ (What are you doing now?) ～てる is short for ～ている: している.",
+          why:"You heard [今]{いま}、[何]{なに}してる？ (What are you doing now?) ～てる is short for ～ている, so the full form is している.",
           book:"In the app you hear: 今、何してる？(いま、なにしてる？) Write the full form of してる in hiragana."
         },
         {
@@ -1691,11 +1691,11 @@ ICA.addUnit({
             {
               t:"“I’ll make it today, so it’s ready.”",
               ok:true,
-              why:"～とく is the casual contraction of ～ておく: doing something in advance, ready for later."
+              why:"～とく is the casual contraction of ～ておく. You use it when you do something in advance, so that it’s ready for later."
             },
-            {t:"“I made it today.”", why:"とく is non-past, like おく. The past would be [作]{つく}っといた."},
-            {t:"“Please make it today.”", why:"A casual request would be [作]{つく}って. ～とく is the speaker’s own plan."},
-            {t:"“I’m making it right now.”", why:"That would be [作]{つく}ってる (～ている). ～とく is about preparing for later."}
+            {t:"“I made it today.”", why:"とく is non-past, like おく. “I made it” would be [作]{つく}っといた."},
+            {t:"“Please make it today.”", why:"A casual request would be [作]{つく}って. With ～とく, your friend is talking about their own plan."},
+            {t:"“I’m making it right now.”", why:"“I’m making it right now” would be [作]{つく}ってる (～ている). You use ～とく when you prepare something for later."}
           ]
         },
         {
@@ -1707,9 +1707,9 @@ ICA.addUnit({
           accept:["とく"],
           hint2:"～ておく (do in advance) becomes ～とく.",
           wrongs:[
-            {v:"ておく", why:"That is the full form, [買]{か}っておく. With a friend it contracts: [買]{か}っとく."},
-            {v:"てる", why:"[買]{か}ってる means “am buying”. Buying in advance, ready for later, is [買]{か}っとく."},
-            {v:"ちゃう", why:"[買]{か}っちゃう means buying it completely, or by mistake. Buying it ready for later is [買]{か}っとく."}
+            {v:"ておく", why:"[買]{か}っておく is the full form. With a friend, you’d shorten it: [買]{か}っとく."},
+            {v:"てる", why:"[買]{か}ってる means “am buying”. If Kaito buys the eggs in advance, he says [買]{か}っとく."},
+            {v:"ちゃう", why:"[買]{か}っちゃう means buying something completely, or by mistake. If Kaito buys the eggs so they’re ready for later, he says [買]{か}っとく."}
           ],
           why:"～ておく contracts to ～とく: [買]{か}っておく → [買]{か}っとく, “I’ll buy them in advance.”",
           book:"Kaito says: 卵、買っ＿＿。(I’ll buy the eggs, so we have them.) Write the casual contraction of ～ておく in hiragana."
@@ -1720,11 +1720,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each full form to its casual contraction.",
           pairs:[
-            ["見ている", "見てる", "～ている → ～てる: the い drops out."],
-            ["[飲]{の}んでしまった", "[飲]{の}んじゃった", "～でしまう → ～じゃう, because the て-form ends in で."],
-            ["[帰]{かえ}らなければ", "[帰]{かえ}らなきゃ", "～なければ → ～なきゃ: “(I) have to…”."],
-            ["[書]{か}いておく", "書いとく", "～ておく → ～とく."],
-            ["読んでおく", "読んどく", "～でおく → ～どく, because the て-form ends in で."]
+            ["見ている", "見てる", "The い drops out, so ～ている becomes ～てる."],
+            ["[飲]{の}んでしまった", "[飲]{の}んじゃった", "The て-form [飲]{の}んで ends in で, so ～でしまう becomes ～じゃう."],
+            ["[帰]{かえ}らなければ", "[帰]{かえ}らなきゃ", "～なければ becomes ～なきゃ. It means “(I) have to…”."],
+            ["[書]{か}いておく", "書いとく", "In casual speech, ～ておく becomes ～とく."],
+            ["読んでおく", "読んどく", "The て-form 読んで ends in で, so ～でおく becomes ～どく."]
           ]
         },
         {
@@ -1736,10 +1736,10 @@ ICA.addUnit({
           accept:["行っちゃった"],
           wrongs:[
             {v:"いちゃった", why:"Keep the small っ of the て-form: 行って → 行っちゃった."},
-            {v:"いってしまった", why:"That is the full form. It means the same, but here the casual contraction is asked for: ～てしまった → ～ちゃった."},
-            {v:"いっじゃった", why:"じゃった is only for verbs whose て-form ends in で ([飲]{の}んで → [飲]{の}んじゃった). 行って ends in て, so ちゃった."}
+            {v:"いってしまった", why:"いってしまった is the full form. It means the same, but you need the casual contraction here: ～てしまった → ～ちゃった."},
+            {v:"いっじゃった", why:"You only use じゃった with verbs whose て-form ends in で ([飲]{の}んで → [飲]{の}んじゃった). 行って ends in て, so it takes ちゃった."}
           ],
-          why:"～てしまった contracts to ～ちゃった: 行ってしまった → 行っちゃった, “it’s gone (and that’s a shame)”.",
+          why:"～てしまった contracts to ～ちゃった, so 行ってしまった becomes 行っちゃった, “it’s gone (and that’s a shame)”.",
           book:"The train leaves just as Cheska reaches the platform: あ、電車、＿＿！(Oh no, it’s gone!) Write the casual contraction of 行ってしまった in hiragana."
         },
         {
@@ -1750,10 +1750,10 @@ ICA.addUnit({
           answer:["いかなきゃ", "いかなくちゃ", "いかないと"],
           accept:["行かなきゃ", "行かなくちゃ", "行かないと"],
           wrongs:[
-            {v:"いきなきゃ", why:"なきゃ comes from なければ, which attaches to the ない-form: 行か(ない) → 行かなきゃ, not the ます stem."},
-            {v:"いかなければ", why:"That is the full form. With friends it shortens to 行かなきゃ."}
+            {v:"いきなきゃ", why:"なきゃ comes from なければ, which attaches to the ない-form, not to the ます stem: 行か(ない) → 行かなきゃ."},
+            {v:"いかなければ", why:"いかなければ is the full form. With friends, you shorten it to 行かなきゃ."}
           ],
-          why:"～なければ shortens to ～なきゃ: 行かなければ → 行かなきゃ, with いけない understood. 行かなくちゃ and 行かないと are other casual ways to say it.",
+          why:"～なければ shortens to ～なきゃ, so 行かなければ becomes 行かなきゃ, and people understand いけない without hearing it. 行かなくちゃ and 行かないと are other casual ways to say it.",
           book:"Mariya looks at the clock: もう八時だ。＿＿。(It’s eight already. I have to go.) Write the casual “must” form of 行く in hiragana."
         },
         {
@@ -1763,10 +1763,10 @@ ICA.addUnit({
           say:"もうかえらなきゃ。",
           q:"Listen. What does your friend mean?",
           options:[
-            {t:"“I have to go home now.”", ok:true, why:"～なきゃ is short for ～なければ (ならない): “must”."},
-            {t:"“I don’t want to go home.”", why:"Not wanting would be [帰]{かえ}りたくない. ～なきゃ means “have to”."},
-            {t:"“I’ve already gone home.”", why:"That would be past: もう[帰]{かえ}った. ～なきゃ is about what she must do now."},
-            {t:"“Don’t go home.”", why:"That would be [帰]{かえ}らないで. ～なきゃ is about the speaker herself."}
+            {t:"“I have to go home now.”", ok:true, why:"～なきゃ is short for ～なければ (ならない), which means “must” or “have to”."},
+            {t:"“I don’t want to go home.”", why:"“I don’t want to go home” would be [帰]{かえ}りたくない. ～なきゃ means “have to”."},
+            {t:"“I’ve already gone home.”", why:"“I’ve already gone home” would be past: もう[帰]{かえ}った. With ～なきゃ, she says what she must do now."},
+            {t:"“Don’t go home.”", why:"“Don’t go home” would be [帰]{かえ}らないで. With ～なきゃ, she’s talking about herself."}
           ],
           why:"Transcript: 「もう[帰]{かえ}らなきゃ。」 (I have to go home now.)",
           book:"In the app you hear: もうかえらなきゃ。(もう帰らなきゃ。) What does your friend mean?"
@@ -1778,13 +1778,13 @@ ICA.addUnit({
           q:"Rodrigo is messaging a friend. Tap each part with a **grammar mistake** in casual speech.",
           ask:"has a grammar mistake",
           parts:[
-            {t:"今、何してる？", flag:false, why:"No mistake: ～てる for ～ている, and a question without か."},
-            {t:"今日、すごく[暑]{あつ}いだね。", flag:true, why:"い-adjectives take ね directly: [暑]{あつ}いね."},
-            {t:"[私]{わたし}は[図書館]{としょかん}[勉強]{べんきょう}してる。", flag:true, why:"で marks where the action happens, and it can’t be dropped: [図書館]{としょかん}で."},
+            {t:"今、何してる？", flag:false, why:"This one has no mistake. ～てる is short for ～ている, and a casual question doesn’t need か."},
+            {t:"今日、すごく[暑]{あつ}いだね。", flag:true, why:"[暑]{あつ}い is an い-adjective, so ね follows it directly: [暑]{あつ}いね."},
+            {t:"[私]{わたし}は[図書館]{としょかん}[勉強]{べんきょう}してる。", flag:true, why:"You need で to show where the action happens, and you can’t drop it: [図書館]{としょかん}で."},
             "\n",
-            {t:"[明日]{あした}、テストだよね？", flag:false, why:"No mistake: a noun takes だ before よね, in that order."},
-            {t:"[夜]{よる}、[電話]{でんわ}してもいい？", flag:false, why:"No mistake: the casual form of ～てもいいですか."},
-            {t:"じゃあ、またね。", flag:false, why:"A natural casual goodbye."}
+            {t:"[明日]{あした}、テストだよね？", flag:false, why:"This one has no mistake. A noun takes だ before よね, and the two particles are in the right order."},
+            {t:"[夜]{よる}、[電話]{でんわ}してもいい？", flag:false, why:"This one has no mistake. It’s the casual form of ～てもいいですか."},
+            {t:"じゃあ、またね。", flag:false, why:"じゃあ、またね is a natural casual goodbye."}
           ]
         }
       ],
@@ -2044,11 +2044,11 @@ ICA.addUnit({
             {
               t:"母が[作]{つく}ったケーキ",
               ok:true,
-              why:"The noun moves to the end with its particle を, and the plain verb [作]{つく}った describes it: “the cake my mother made”."
+              why:"ケーキ moves to the end and loses its particle を. The plain verb [作]{つく}った then describes it: “the cake my mother made”."
             },
-            {t:"ケーキ母が[作]{つく}った", why:"The description must come before the noun in Japanese."},
-            {t:"母が[作]{つく}りましたケーキ", why:"The verb inside a describing clause is in the plain form: [作]{つく}った."},
-            {t:"母がケーキを[作]{つく}ったケーキ", why:"Once ケーキ moves to the end, it disappears from the clause, together with its を."}
+            {t:"ケーキ母が[作]{つく}った", why:"In Japanese, the description has to come before the noun."},
+            {t:"母が[作]{つく}りましたケーキ", why:"Inside a clause that describes a noun, the verb is in the plain form: [作]{つく}った."},
+            {t:"母がケーキを[作]{つく}ったケーキ", why:"When ケーキ moves to the end, it disappears from the clause, and its を goes with it."}
           ]
         },
         {
@@ -2059,7 +2059,7 @@ ICA.addUnit({
           answer:"たべない",
           wrongs:[
             {v:"たべません", why:"Inside a clause that describes a noun, the verb is plain, even when the sentence is polite: 食べない人."},
-            {v:"たべないの", why:"Nothing comes between the clause and the noun: 食べない人."}
+            {v:"たべないの", why:"You can’t put anything between the clause and the noun: 食べない人."}
           ],
           why:"The plain negative describes the noun: [肉]{にく}を食べない人, “people who don’t eat meat”.",
           accept:["食べない"],
@@ -2071,11 +2071,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each phrase to its meaning. Watch the verb forms.",
           pairs:[
-            ["[昨日]{きのう}[会]{あ}った人", "the person I met yesterday", "[会]{あ}った: plain past."],
-            ["[明日]{あした}[会]{あ}う人", "the person I’m meeting tomorrow", "[会]{あ}う: plain non-past, for the future."],
-            ["[会]{あ}いたい人", "someone I want to meet", "[会]{あ}いたい: the ～たい form."],
-            ["[会]{あ}わなかった人", "the people I didn’t meet", "[会]{あ}わなかった: plain past negative."],
-            ["[私]{わたし}に[会]{あ}いに来た人", "the person who came to see me", "[会]{あ}いに来た: came (in order) to meet."]
+            ["[昨日]{きのう}[会]{あ}った人", "the person I met yesterday", "[会]{あ}った is the plain past, so you’ve already met this person."],
+            ["[明日]{あした}[会]{あ}う人", "the person I’m meeting tomorrow", "[会]{あ}う is the plain non-past, and here it’s about the future."],
+            ["[会]{あ}いたい人", "someone I want to meet", "[会]{あ}いたい has the ～たい ending, which says that you want to do something."],
+            ["[会]{あ}わなかった人", "the people I didn’t meet", "[会]{あ}わなかった is the plain past negative, “didn’t meet”."],
+            ["[私]{わたし}に[会]{あ}いに来た人", "the person who came to see me", "[会]{あ}いに来た means that the person came in order to meet you."]
           ]
         },
         {
@@ -2088,11 +2088,11 @@ ICA.addUnit({
           wrongs:[
             {
               v:"とりました",
-              why:"The verb inside a clause that describes a noun is in the plain form, even in a polite sentence. The politeness goes at the end: …[写真]{しゃしん}です."
+              why:"Inside a clause that describes a noun, the verb is in the plain form, even in a polite sentence. You show politeness at the end: …[写真]{しゃしん}です."
             },
-            {v:"とったの", why:"Nothing comes between the clause and the noun: [撮]{と}った[写真]{しゃしん}, not [撮]{と}ったの[写真]{しゃしん}."}
+            {v:"とったの", why:"You can’t put anything between the clause and the noun. Say [撮]{と}った[写真]{しゃしん}, not [撮]{と}ったの[写真]{しゃしん}."}
           ],
-          why:"Plain past + noun: [鳴]{な}り[浜]{はま}で[撮]{と}った[写真]{しゃしん}, “the photo I took at Nari-hama”.",
+          why:"Put the plain past directly before the noun: [鳴]{な}り[浜]{はま}で[撮]{と}った[写真]{しゃしん}, “the photo I took at Nari-hama”.",
           book:"Cheska shows a photo: これは鳴り浜で＿＿写真です。(This is a photo I took at Nari-hama.) Write the verb 撮る (とる) in the right form, in hiragana."
         },
         {
@@ -2103,9 +2103,9 @@ ICA.addUnit({
           q:"Listen. Which person is the speaker’s teacher?",
           options:[
             {t:"The person wearing glasses", ok:true, why:"めがねをかけている (wearing glasses) describes ひと, and that person is the teacher."},
-            {t:"The person buying glasses", why:"Buying would be [買]{か}っている. かける with glasses means wearing them."},
-            {t:"The person who lost her glasses", why:"Losing would be なくした. The ～ている clause describes what the person is wearing now."},
-            {t:"The person reading a book", why:"No book is mentioned. The description is about glasses."}
+            {t:"The person buying glasses", why:"“Buying” would be [買]{か}っている. When you use かける with glasses, it means wearing them."},
+            {t:"The person who lost her glasses", why:"“Lost” would be なくした. The ～ている clause describes what the person is wearing now."},
+            {t:"The person reading a book", why:"The speaker doesn’t mention a book. She describes the person by the glasses."}
           ],
           why:"Transcript: 「[眼鏡]{めがね}をかけている[人]{ひと}が、[私]{わたし}の[先生]{せんせい}です。」 (The person wearing glasses is my teacher.)",
           book:"In the app you hear: めがねをかけているひとが、わたしのせんせいです。(眼鏡をかけている人が、私の先生です。) Which person is the teacher?"
@@ -2117,13 +2117,13 @@ ICA.addUnit({
           q:"Correct noun phrase, or not?",
           buckets:["Correct", "Not correct"],
           items:[
-            {t:"[静]{しず}かな[町]{まち}", b:0, why:"な-adjective + な + noun."},
+            {t:"[静]{しず}かな[町]{まち}", b:0, why:"A な-adjective takes な before a noun, so this one is correct."},
             {t:"[静]{しず}かだ[町]{まち}", b:1, why:"Before a noun, だ becomes な: [静]{しず}かな[町]{まち}."},
-            {t:"[医者]{いしゃ}の[姉]{あね}", b:0, why:"Noun + の + noun: “my sister, who is a doctor” (or “the doctor’s sister”)."},
-            {t:"[有名]{ゆうめい}の[店]{みせ}", b:1, why:"[有名]{ゆうめい} is a な-adjective: [有名]{ゆうめい}な[店]{みせ}."},
-            {t:"高くない[時計]{とけい}", b:0, why:"Any plain form of an い-adjective can describe a noun."},
-            {t:"[昨日]{きのう}[見]{み}ました[映画]{えいが}", b:1, why:"Inside a clause, use the plain form: [昨日]{きのう}見た[映画]{えいが}."},
-            {t:"[肉]{にく}を食べない人", b:0, why:"A plain negative verb clause: “people who don’t eat meat”."},
+            {t:"[医者]{いしゃ}の[姉]{あね}", b:0, why:"One noun can describe another with の. This means “my sister, who is a doctor” (or “the doctor’s sister”)."},
+            {t:"[有名]{ゆうめい}の[店]{みせ}", b:1, why:"[有名]{ゆうめい} is a な-adjective, so it takes な before a noun: [有名]{ゆうめい}な[店]{みせ}."},
+            {t:"高くない[時計]{とけい}", b:0, why:"You can use any plain form of an い-adjective to describe a noun, and that includes the negative."},
+            {t:"[昨日]{きのう}[見]{み}ました[映画]{えいが}", b:1, why:"Inside a clause that describes a noun, use the plain form: [昨日]{きのう}見た[映画]{えいが}."},
+            {t:"[肉]{にく}を食べない人", b:0, why:"The plain negative verb describes 人, so this means “people who don’t eat meat”."},
             {t:"おいしいなパン", b:1, why:"い-adjectives never take な: おいしいパン."}
           ]
         },
@@ -2133,8 +2133,8 @@ ICA.addUnit({
           type:"mcq",
           q:"Which particle fills the gap? [私]{わたし}＿＿[住]{す}んでいる[町]{まち}は[小]{ちい}さいです。 (The town I live in is small.)",
           options:[
-            {t:"が", ok:true, why:"The doer inside a describing clause takes が. (の is also possible here: [私]{わたし}の[住]{す}んでいる[町]{まち}.)"},
-            {t:"は", why:"は marks the topic of the whole sentence, and that is already [町]{まち}は. It can’t mark the doer inside the clause."},
+            {t:"が", ok:true, why:"Inside a describing clause, the person who does something takes が. (の is also possible here: [私]{わたし}の[住]{す}んでいる[町]{まち}.)"},
+            {t:"は", why:"は marks the topic of the whole sentence, and here that’s already [町]{まち}は. You can’t use it for the doer inside the clause."},
             {t:"を", why:"を marks an object. [私]{わたし} is the person who lives there, not the object."},
             {t:"に", why:"に would make [私]{わたし} a place or a target. The town is where I live, so [私]{わたし} is the doer."}
           ]
@@ -2150,9 +2150,9 @@ ICA.addUnit({
               v:"は",
               why:"は marks the topic of the whole sentence, so it can’t be inside a clause that describes a noun. Inside the clause, the doer takes が or の."
             },
-            {v:"を", why:"を marks the object. Kaito is the one who made the soba, so が or の."}
+            {v:"を", why:"を marks the object. Kaito is the one who made the soba, so you need が or の."}
           ],
-          why:"Inside a clause that describes a noun, the doer takes が, or often の: かいとくんが[作]{つく}ったそば, かいとくんの[作]{つく}ったそば. Both are correct.",
+          why:"Inside a clause that describes a noun, the doer takes が, or often の. You can say かいとくんが[作]{つく}ったそば or かいとくんの[作]{つく}ったそば.",
           book:"Write the particle that marks who made it: これはかいとくん＿＿作ったそばです。(This is the soba Kaito made.)"
         },
         {
@@ -2164,13 +2164,13 @@ ICA.addUnit({
             {
               t:"Who is the person waiting for Mariya?",
               ok:true,
-              why:"The clause まりやさんを[待]{ま}っている describes 人: the person is waiting for Mariya (まりやさん is the object, with を)."
+              why:"The clause まりやさんを[待]{ま}っている describes 人. Mariya is the object (with を), so the person is waiting for her."
             },
-            {t:"Who is Mariya waiting for?", why:"That would be まりやさんが[待]{ま}っている人: with が, Mariya is the one waiting."},
-            {t:"Who waited for Mariya?", why:"[待]{ま}っている is ongoing (～ている), not past. “Who waited” would be [待]{ま}った人."},
+            {t:"Who is Mariya waiting for?", why:"“Who is Mariya waiting for?” would use まりやさんが[待]{ま}っている人. With が, Mariya is the one who’s waiting."},
+            {t:"Who waited for Mariya?", why:"[待]{ま}っている is happening now (～ている). “Who waited” would be [待]{ま}った人."},
             {
               t:"Is Mariya waiting for someone?",
-              why:"The question word だれ asks who the person is. The sentence is about a person who is waiting for Mariya."
+              why:"だれ asks who the person is. We already know that this person is waiting for Mariya."
             }
           ]
         },
@@ -2181,10 +2181,10 @@ ICA.addUnit({
           say:"これは、ははがつくったケーキです。",
           q:"Listen. What is the speaker showing you?",
           options:[
-            {t:"A cake her mother made", ok:true, why:"ははが[作]{つく}った describes ケーキ: the cake (that) my mother made."},
-            {t:"A cake she made for her mother", why:"That would be 母のために[作]{つく}ったケーキ. Here 母 takes が: her mother is the one who made it."},
-            {t:"Her mother’s favorite cake", why:"That would be 母が[好]{す}きなケーキ. You heard [作]{つく}った, made."},
-            {t:"A cake her mother is going to make", why:"That would be [作]{つく}る. You heard the past, [作]{つく}った."}
+            {t:"A cake her mother made", ok:true, why:"ははが[作]{つく}った describes ケーキ, so it’s the cake that her mother made."},
+            {t:"A cake she made for her mother", why:"“A cake I made for my mother” would be 母のために[作]{つく}ったケーキ. Here, 母 takes が, so her mother is the one who made it."},
+            {t:"Her mother’s favorite cake", why:"“My mother’s favorite cake” would be 母が[好]{す}きなケーキ. You heard [作]{つく}った, “made”."},
+            {t:"A cake her mother is going to make", why:"“Is going to make” would be [作]{つく}る. You heard the past, [作]{つく}った."}
           ],
           why:"Transcript: 「これは、[母]{はは}が[作]{つく}ったケーキです。」 (This is a cake my mother made.)",
           book:"In the app you hear: これは、ははがつくったケーキです。(これは、母が作ったケーキです。) What is the speaker showing you?"
@@ -2196,12 +2196,12 @@ ICA.addUnit({
           q:"Your classmate Lina describes a vacation photo. Tap each part with a **grammar mistake**.",
           ask:"has a grammar mistake",
           parts:[
-            {t:"これは[去年]{きょねん}行った[海]{うみ}の[写真]{しゃしん}です。", flag:false, why:"No mistake: [去年]{きょねん}行った describes [海]{うみ}."},
-            {t:"[赤]{あか}い[帽子]{ぼうし}をかぶっている人は[妹]{いもうと}です。", flag:false, why:"No mistake: a ～ている clause describing 人."},
-            {t:"[妹]{いもうと}は[有名]{ゆうめい}だ[歌手]{かしゅ}が[好]{す}きです。", flag:true, why:"Before a noun, a な-adjective takes な: [有名]{ゆうめい}な[歌手]{かしゅ}."},
+            {t:"これは[去年]{きょねん}行った[海]{うみ}の[写真]{しゃしん}です。", flag:false, why:"This one has no mistake. [去年]{きょねん}行った describes [海]{うみ}."},
+            {t:"[赤]{あか}い[帽子]{ぼうし}をかぶっている人は[妹]{いもうと}です。", flag:false, why:"This one has no mistake. The ～ている clause describes 人."},
+            {t:"[妹]{いもうと}は[有名]{ゆうめい}だ[歌手]{かしゅ}が[好]{す}きです。", flag:true, why:"[有名]{ゆうめい} is a な-adjective, so it takes な before a noun: [有名]{ゆうめい}な[歌手]{かしゅ}."},
             "\n",
-            {t:"[後]{うし}ろの[建物]{たてもの}は[私]{わたし}たちが[泊]{と}まりましたホテルです。", flag:true, why:"Inside the clause, use the plain form: [私]{わたし}たちが[泊]{と}まったホテル."},
-            {t:"[天気]{てんき}がよかった[日]{ひ}でした。", flag:false, why:"No mistake: 天気がよかった describes 日 (a day when the weather was good)."}
+            {t:"[後]{うし}ろの[建物]{たてもの}は[私]{わたし}たちが[泊]{と}まりましたホテルです。", flag:true, why:"Inside a clause that describes a noun, use the plain form: [私]{わたし}たちが[泊]{と}まったホテル."},
+            {t:"[天気]{てんき}がよかった[日]{ひ}でした。", flag:false, why:"This one has no mistake. 天気がよかった describes 日, so it’s a day when the weather was good."}
           ]
         },
         {
@@ -2213,10 +2213,10 @@ ICA.addUnit({
             {
               t:"[髪]{かみ}を[乾]{かわ}かす[機械]{きかい}",
               ok:true,
-              why:"[髪]{かみ}を[乾]{かわ}かす (dries hair) describes [機械]{きかい} (machine): “a machine that dries hair”."
+              why:"[髪]{かみ}を[乾]{かわ}かす (dries hair) describes [機械]{きかい} (machine), so you’re asking for “a machine that dries hair”."
             },
-            {t:"[機械]{きかい}[髪]{かみ}を[乾]{かわ}かす", why:"The description must come before the noun."},
-            {t:"[髪]{かみ}を[乾]{かわ}かします[機械]{きかい}", why:"Inside a describing clause, use the plain form: [乾]{かわ}かす."},
+            {t:"[機械]{きかい}[髪]{かみ}を[乾]{かわ}かす", why:"The description has to come before the noun."},
+            {t:"[髪]{かみ}を[乾]{かわ}かします[機械]{きかい}", why:"Inside a clause that describes a noun, use the plain form: [乾]{かわ}かす."},
             {t:"[髪]{かみ}は[乾]{かわ}かす[機械]{きかい}", why:"The hair is the object of drying, so it takes を, not は."}
           ]
         }
@@ -2424,12 +2424,12 @@ ICA.addUnit({
           type:"mcq",
           q:"“I’m going home early today. I’ve got work tomorrow, you see.” 「今日は[早]{はや}く[帰]{かえ}ります。[明日]{あした}、[仕事]{しごと}＿＿。」 What fills the gap?",
           options:[
-            {t:"なんです", ok:true, why:"[仕事]{しごと} is a noun, so plain だ becomes な before んです: [仕事]{しごと}なんです."},
-            {t:"だんです", why:"Before ん, だ changes to な. [仕事]{しごと}だんです is not a form."},
-            {t:"んです", why:"After a noun, you need な: [仕事]{しごと}なんです. Verbs and い-adjectives take んです directly; nouns don’t."},
+            {t:"なんです", ok:true, why:"[仕事]{しごと} is a noun, so its だ becomes な before んです: [仕事]{しごと}なんです."},
+            {t:"だんです", why:"Before ん, だ changes to な. The form [仕事]{しごと}だんです doesn’t exist."},
+            {t:"んです", why:"After a noun, you need な: [仕事]{しごと}なんです. Only verbs and い-adjectives take んです directly."},
             {
               t:"だと[思]{おも}います",
-              why:"Grammatical, but it means “I think I have work tomorrow”. You know your own schedule, and the sentence is an explanation, so ～なんです fits."
+              why:"This is grammatical, but it means “I think I have work tomorrow”. You know your own schedule and you’re explaining something, so ～なんです fits."
             }
           ]
         },
@@ -2439,13 +2439,13 @@ ICA.addUnit({
           type:"mcq",
           q:"You arrive late to a lesson. Which explanation is correct? 「[遅]{おく}れてすみません。バスが＿＿。」",
           options:[
-            {t:"[来]{こ}なかったんです", ok:true, why:"The plain past negative 来なかった + んです explains why you are late: “the bus didn’t come”."},
+            {t:"[来]{こ}なかったんです", ok:true, why:"You put んです after the plain past negative 来なかった to explain why you’re late: “the bus didn’t come”."},
             {
               t:"[来]{こ}ないんです",
-              why:"This is non-past: “the bus doesn’t come (generally)” or “isn’t coming”. Your lateness has already happened, so past fits."
+              why:"来ない is non-past: “the bus doesn’t come (generally)” or “isn’t coming”. You’re already late, so you need the past."
             },
-            {t:"[来]{き}ませんでしたんです", why:"ます forms don’t go before んです. Use the plain form: 来なかったんです."},
-            {t:"[来]{こ}なかったなんです", why:"な is only added after nouns and な-adjectives. A verb takes んです directly."}
+            {t:"[来]{き}ませんでしたんです", why:"You can’t put a ます form before んです. Use the plain form: 来なかったんです."},
+            {t:"[来]{こ}なかったなんです", why:"You only add な after nouns and な-adjectives. A verb takes んです directly."}
           ]
         },
         {
@@ -2457,12 +2457,12 @@ ICA.addUnit({
           accept:["じゃないんです"],
           hint2:"First make the plain negative of [好]{す}きだ, then add んです.",
           wrongs:[
-            {v:"なんです", why:"That says “I like it”. Toby needs the negative first: [好]{す}きじゃない + んです."},
-            {v:"じゃないなんです", why:"じゃない ends in い, like an い-adjective, so んです follows directly. な is only for the non-past だ."},
-            {v:"じゃありません", why:"Grammatical, but it only states a fact. Toby is explaining, so ～んです fits: [好]{す}きじゃないんです."},
-            {v:"じゃないんだ", why:"The negative is right, but んだ is the casual form. Toby is speaking politely to Kaito here, so use んです."}
+            {v:"なんです", why:"With なんです, Toby would say “I like it”. He needs the negative first: [好]{す}きじゃない + んです."},
+            {v:"じゃないなんです", why:"じゃない ends in い, like an い-adjective, so んです follows directly. You only need な in place of the non-past だ."},
+            {v:"じゃありません", why:"This is grammatical, but it only states a fact. Toby is explaining why, so ～んです fits: [好]{す}きじゃないんです."},
+            {v:"じゃないんだ", why:"The negative is right, but んだ is the casual form. Toby is speaking politely to Kaito here, so he uses んです."}
           ],
-          why:"Plain negative + んです: [好]{す}きじゃない → [好]{す}きじゃないんです (“the thing is, I don’t like it”).",
+          why:"Add んです to the plain negative: [好]{す}きじゃない → [好]{す}きじゃないんです (“the thing is, I don’t like it”).",
           book:"Toby explains why he never eats nattō: 納豆は好き＿＿。(I don’t like it, you see.) Write the ending in hiragana."
         },
         {
@@ -2475,11 +2475,11 @@ ICA.addUnit({
             {
               t:"Directions to the station",
               ok:true,
-              why:"～んですが… gives background and leaves the request unsaid: “I’d like to get to the station (how do I go?)”."
+              why:"With ～んですが…, she gives the background and leaves the request unsaid: “I’d like to get to the station (how do I go?)”."
             },
-            {t:"Nothing: she is telling you her plans", why:"The trailing ～んですが… after すみません is a polite way to start a request."},
-            {t:"To invite you to the station", why:"An invitation would be [一緒]{いっしょ}に行きませんか."},
-            {t:"To complain that the station is far", why:"Nothing in the sentence says far. She wants to get there."}
+            {t:"Nothing: she is telling you her plans", why:"She does want something. When ～んですが… trails off after すみません, it’s a polite way to start a request."},
+            {t:"To invite you to the station", why:"If she were inviting you, she’d say [一緒]{いっしょ}に行きませんか."},
+            {t:"To complain that the station is far", why:"She doesn’t say that anything is far. She wants to get to the station."}
           ],
           why:"Transcript: 「すみません、[駅]{えき}に[行]{い}きたいんですが…。」 (Excuse me, I’d like to get to the station…)",
           book:"In the app you hear: すみません、えきにいきたいんですが…。(すみません、駅に行きたいんですが…。) What does the speaker want?"
@@ -2491,11 +2491,11 @@ ICA.addUnit({
           q:"Toby notices that Mariya looks down. Type the ending that asks for the story, in hiragana: 「まりやさん、[元気]{げんき}がないですね。[何]{なに}かあった＿＿。」 (“You don’t seem yourself. Did something happen?”)",
           answer:["んですか", "のですか"],
           wrongs:[
-            {v:"んです", why:"Without か it is a statement: “Something happened.” To ask, end with ～んですか."},
-            {v:"ですか", why:"です doesn’t follow a plain verb directly. Add ん: あったんですか."},
-            {v:"の", why:"の is the casual version, for close friends. Toby is speaking politely to Mariya (～ないですね), so use the polite form: んですか."}
+            {v:"んです", why:"Without か, Toby is making a statement: “Something happened.” To ask, he has to end with ～んですか."},
+            {v:"ですか", why:"You can’t put です directly after a plain verb. Add ん: あったんですか."},
+            {v:"の", why:"の is the casual version, for close friends. Toby is speaking politely to Mariya (～ないですね), so he uses the polite んですか."}
           ],
-          why:"Toby has noticed something and asks for the explanation behind it: 何かあったんですか. 何かありましたか would also be correct, but ～んですか shows he has seen that she looks down.",
+          why:"Toby has noticed something and asks for the explanation behind it: 何かあったんですか. 何かありましたか would also be correct, but ～んですか shows that he’s noticed how down she looks.",
           accept:["んですか", "のですか"],
           book:"Toby notices Mariya looks down: まりやさん、元気がないですね。何かあった＿＿。Write the ending that asks for the story, in hiragana."
         },
@@ -2508,11 +2508,11 @@ ICA.addUnit({
           accept:["の"],
           hint2:"The casual partner of ～んですか is short.",
           wrongs:[
-            {v:"んですか", why:"That is the polite form. With a close friend, the casual partner is の with a rising voice."},
-            {v:"か", why:"A bare か after a plain form sounds rough between friends. Use の: どうしたの？"},
-            {v:"んだ", why:"んだ is for casual statements. For a question, use の: どうしたの？"}
+            {v:"んですか", why:"んですか is the polite form. With a close friend, you use の and let your voice rise."},
+            {v:"か", why:"A bare か after a plain form sounds rough between friends, so use の: どうしたの？"},
+            {v:"んだ", why:"You use んだ for casual statements. For a question, use の: どうしたの？"}
           ],
-          why:"Casual ～んですか is の with a rising voice: どうしたの？",
+          why:"The casual version of ～んですか is の with a rising voice: どうしたの？",
           book:"Kaito looks pale. Ask him casually: どうした＿？(What’s wrong?) Write the last part in hiragana."
         },
         {
@@ -2525,11 +2525,11 @@ ICA.addUnit({
             {
               t:"When a colleague looks upset or unwell",
               ok:true,
-              why:"～んですか asks for the story behind something you have noticed: “What’s the matter?”"
+              why:"You ask with ～んですか when you’ve noticed something and want to know the story behind it: “What’s the matter?”"
             },
-            {t:"When greeting a stranger for the first time", why:"A first greeting would be はじめまして or こんにちは. There is nothing yet to ask about."},
-            {t:"When ordering food", why:"Ordering would use ～をください or ～をお[願]{ねが}いします."},
-            {t:"When saying goodbye", why:"Goodbye would be じゃあ、また or [失礼]{しつれい}します."}
+            {t:"When greeting a stranger for the first time", why:"To greet a stranger, you’d say はじめまして or こんにちは. You haven’t noticed anything yet that you could ask about."},
+            {t:"When ordering food", why:"To order food, you’d use ～をください or ～をお[願]{ねが}いします."},
+            {t:"When saying goodbye", why:"To say goodbye, you’d use じゃあ、また or [失礼]{しつれい}します."}
           ],
           why:"Transcript: 「どうしたんですか。」 (What’s the matter? / What happened?)",
           book:"In the app you hear: どうしたんですか。When would someone most naturally say this?"
@@ -2543,11 +2543,11 @@ ICA.addUnit({
             {
               t:"Introducing yourself: はじめまして。イエンなんです。",
               ok:true,
-              why:"A self-introduction explains nothing, so ～んです sounds as if you are answering a question nobody asked. Say イエンです."
+              why:"A self-introduction doesn’t explain anything. With ～んです, you sound as if you were answering a question that nobody asked. Say イエンです."
             },
-            {t:"Explaining why you’re late: バスが来なかったんです。", why:"A natural use: the sentence explains the situation (your lateness)."},
-            {t:"Asking a colleague who looks pale: どうしたんですか。", why:"A natural use: you have noticed something and ask for an explanation."},
-            {t:"Asking for help: この[漢字]{かんじ}の読み[方]{かた}がわからないんですが…。", why:"A natural use: ～んですが gives background before a request."}
+            {t:"Explaining why you’re late: バスが来なかったんです。", why:"～んです is natural here, because the sentence explains why you’re late."},
+            {t:"Asking a colleague who looks pale: どうしたんですか。", why:"～んです is natural here, because you’ve noticed something and ask for an explanation."},
+            {t:"Asking for help: この[漢字]{かんじ}の読み[方]{かた}がわからないんですが…。", why:"～んですが is natural here, because you give some background before you ask for help."}
           ]
         },
         {
@@ -2557,16 +2557,16 @@ ICA.addUnit({
           q:"In which situations does ～んです fit naturally?",
           buckets:["～んです fits", "Better without ～んです"],
           items:[
-            {t:"Explaining why you are late", b:0, why:"There is a situation to explain: your lateness."},
+            {t:"Explaining why you are late", b:0, why:"You’re late, and ～んです explains why."},
             {
               t:"Asking a colleague with a big suitcase if she is going on a trip",
               b:0,
-              why:"You have noticed something and want the story: [旅行]{りょこう}に行くんですか."
+              why:"You’ve noticed the suitcase and want to know the story behind it: [旅行]{りょこう}に行くんですか."
             },
-            {t:"Asking a stranger the way, with ～んですが…", b:0, why:"～んですが gives background before a request."},
-            {t:"Introducing yourself", b:1, why:"Nobody asked for an explanation, so your name with です is enough."},
-            {t:"Answering a new classmate who asks where you are from", b:1, why:"A plain fact, nothing to explain: ブラジルです."},
-            {t:"Saying the date when someone asks what day it is", b:1, why:"A simple fact: [三日]{みっか}です."}
+            {t:"Asking a stranger the way, with ～んですが…", b:0, why:"With ～んですが, you give some background before you ask for the way."},
+            {t:"Introducing yourself", b:1, why:"Nobody has asked you to explain anything, so your name with です is enough."},
+            {t:"Answering a new classmate who asks where you are from", b:1, why:"You’re just stating a fact, so there’s nothing to explain: ブラジルです."},
+            {t:"Saying the date when someone asks what day it is", b:1, why:"The date is just a fact, so you don’t need ～んです: [三日]{みっか}です."}
           ]
         }
       ],
@@ -2749,11 +2749,11 @@ ICA.addUnit({
           type:"match",
           q:"Cheska said each of these. Match her words to the indirect quote: チェスカさんは＿＿[言]{い}いました。",
           pairs:[
-            ["「[明日]{あした}は休みです」", "[明日]{あした}は休みだと", "Noun: です → だ, and だ stays before と."],
-            ["「[疲]{つか}れました」", "[疲]{つか}れたと", "ました → the plain past た."],
-            ["「パーティーに[行]{い}きません」", "パーティーに行かないと", "ません → the ない-form."],
-            ["「[寒]{さむ}いです」", "[寒]{さむ}いと", "い-adjective: drop です, with no だ."],
-            ["「[元気]{げんき}でした」", "[元気]{げんき}だったと", "な-adjective: でした → だった."]
+            ["「[明日]{あした}は休みです」", "[明日]{あした}は休みだと", "休み is a noun, so です becomes だ, and だ stays before と."],
+            ["「[疲]{つか}れました」", "[疲]{つか}れたと", "The polite ました becomes the plain past た before と."],
+            ["「パーティーに[行]{い}きません」", "パーティーに行かないと", "The polite ません becomes the ない-form before と."],
+            ["「[寒]{さむ}いです」", "[寒]{さむ}いと", "[寒]{さむ}い is an い-adjective, so you drop です and don’t add だ."],
+            ["「[元気]{げんき}でした」", "[元気]{げんき}だったと", "[元気]{げんき} is a な-adjective, so でした becomes だった."]
           ]
         },
         {
@@ -2765,11 +2765,11 @@ ICA.addUnit({
           wrongs:[
             {
               v:"たべません",
-              why:"In an indirect quote the verb goes into the plain form. The politeness stays at the end of the whole sentence: [言]{い}っていました."
+              why:"In an indirect quote, the verb goes into the plain form. You show politeness at the end of the whole sentence: [言]{い}っていました."
             },
-            {v:"たべないだ", why:"Verbs go straight in before と. Only nouns and な-adjectives take だ."}
+            {v:"たべないだ", why:"A verb goes directly before と. Only nouns and な-adjectives take だ."}
           ],
-          why:"An indirect quote uses the plain form: 食べません → 食べない, then と[言]{い}っていました.",
+          why:"In an indirect quote, you use the plain form, so 食べません becomes 食べない, and then you add と[言]{い}っていました.",
           accept:["食べない"],
           book:"Toby said: 今夜は晩ご飯を食べません。Mariya passes it on: トビーさんは、今夜は晩ご飯を＿＿と言っていました。Write the verb in hiragana."
         },
@@ -2782,9 +2782,9 @@ ICA.addUnit({
           accept:["だ"],
           hint2:"雨 is a noun. What is the plain form of 雨です?",
           wrongs:[
-            {v:"です", why:"The quote is in your own words, in the plain form: です becomes だ."},
-            {v:"な", why:"な goes before nouns and before んです, not before と."},
-            {v:"だった", why:"Cheska said です, which is non-past: 雨だ."}
+            {v:"です", why:"You’re passing this on in your own words, so you use the plain form: です becomes だ."},
+            {v:"な", why:"You use な before nouns and before んです, but not before と."},
+            {v:"だった", why:"Cheska said です, which is non-past, so it’s 雨だ."}
           ],
           why:"In an indirect quote, a noun keeps the plain だ before と: 雨だと[言]{い}っていました.",
           book:"Cheska said: 明日は雨です。Pass it on: チェスカさんは、明日は雨＿と言っていました。Write the missing word in hiragana."
@@ -2795,10 +2795,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Mariya says to you: 「あおいさん、[今日]{きょう}は来ないって。」 What does she mean?",
           options:[
-            {t:"Aoi says she isn’t coming today.", ok:true, why:"って is the casual quotation marker: Mariya is passing on what Aoi said."},
-            {t:"Aoi, don’t come today.", why:"A casual “don’t come” would be 来ないで. って reports someone’s words."},
+            {t:"Aoi says she isn’t coming today.", ok:true, why:"って is the casual way to mark a quote, so Mariya is passing on what Aoi said."},
+            {t:"Aoi, don’t come today.", why:"A casual “don’t come” would be 来ないで. With って, Mariya reports someone’s words."},
             {t:"Aoi didn’t come today.", why:"来ない is non-past. “Didn’t come” would be 来なかった."},
-            {t:"I think Aoi will come today.", why:"来ない is negative, and って reports speech, not the speaker’s opinion."}
+            {t:"I think Aoi will come today.", why:"来ない is negative, and with って you report what somebody said, not what you think."}
           ]
         },
         {
@@ -2808,10 +2808,10 @@ ICA.addUnit({
           say:"トビーさん、きょうはおそくなるって。",
           q:"Listen. What is the speaker telling you?",
           options:[
-            {t:"Toby says he will be late today.", ok:true, why:"って passes on Toby’s words: “Toby says he’ll be late today.”"},
-            {t:"Toby is late every day.", why:"今日は means today, and って reports what Toby said."},
-            {t:"The speaker will be late today.", why:"The sentence starts with トビーさん: it is about Toby."},
-            {t:"Toby asked you to be late.", why:"A request would be [遅]{おそ}くなって. おそくなる is what Toby will do."}
+            {t:"Toby says he will be late today.", ok:true, why:"With って, the speaker passes on Toby’s words: “Toby says he’ll be late today.”"},
+            {t:"Toby is late every day.", why:"今日は means “today”, and with って the speaker reports what Toby said."},
+            {t:"The speaker will be late today.", why:"The sentence starts with トビーさん, so it’s about Toby."},
+            {t:"Toby asked you to be late.", why:"If Toby had asked you to be late, you’d hear [遅]{おそ}くなって. おそくなる is what Toby will do."}
           ],
           why:"Transcript: 「トビーさん、[今日]{きょう}は[遅]{おそ}くなるって。」 (Toby says he’ll be late today.)",
           book:"In the app you hear: トビーさん、きょうはおそくなるって。(トビーさん、今日は遅くなるって。) What is the speaker telling you?"
@@ -2823,14 +2823,14 @@ ICA.addUnit({
           q:"Before と[思]{おも}います, does this word need だ?",
           buckets:["Add だ", "No だ"],
           items:[
-            {t:"学生", b:0, why:"A noun: 学生だと[思]{おも}います."},
-            {t:"[便利]{べんり}", b:0, why:"A な-adjective: [便利]{べんり}だと[思]{おも}います."},
-            {t:"[静]{しず}か", b:0, why:"A な-adjective: [静]{しず}かだと[思]{おも}います."},
-            {t:"雨", b:0, why:"A noun: [明日]{あした}は雨だと[思]{おも}います."},
-            {t:"おいしい", b:1, why:"An い-adjective goes straight in: おいしいと[思]{おも}います."},
-            {t:"[高]{たか}くない", b:1, why:"A plain い-adjective form: 高くないと[思]{おも}います."},
-            {t:"行く", b:1, why:"A verb goes straight in: 行くと[思]{おも}います."},
-            {t:"来なかった", b:1, why:"A plain verb form: 来なかったと[思]{おも}います."}
+            {t:"学生", b:0, why:"学生 is a noun, so it takes だ: 学生だと[思]{おも}います."},
+            {t:"[便利]{べんり}", b:0, why:"[便利]{べんり} is a な-adjective, so it takes だ: [便利]{べんり}だと[思]{おも}います."},
+            {t:"[静]{しず}か", b:0, why:"[静]{しず}か is a な-adjective, so it takes だ: [静]{しず}かだと[思]{おも}います."},
+            {t:"雨", b:0, why:"雨 is a noun, so it takes だ: [明日]{あした}は雨だと[思]{おも}います."},
+            {t:"おいしい", b:1, why:"おいしい is an い-adjective, so it goes directly before と: おいしいと[思]{おも}います."},
+            {t:"[高]{たか}くない", b:1, why:"高くない is a plain form of an い-adjective, so it doesn’t need だ: 高くないと[思]{おも}います."},
+            {t:"行く", b:1, why:"行く is a verb, so it goes directly before と: 行くと[思]{おも}います."},
+            {t:"来なかった", b:1, why:"来なかった is a plain verb form, so it doesn’t need だ: 来なかったと[思]{おも}います."}
           ]
         },
         {
@@ -2840,10 +2840,10 @@ ICA.addUnit({
           q:"Rodrigo asks where Kaito is. Toby answers: “I think he’s in the bath.” Type the missing part in hiragana: 「かいとくんは今、お[風呂]{ふろ}＿＿と[思]{おも}いますよ。」",
           answer:["だ", "にいる", "にはいっている", "にはいってる"],
           wrongs:[
-            {v:"です", why:"です doesn’t go before と[思]{おも}います. The part before と is in the plain form, so a noun takes だ."},
+            {v:"です", why:"You can’t put です before と[思]{おも}います. The part before と is in the plain form, so a noun takes だ."},
             {v:"な", why:"な joins a な-adjective to a noun. Before と, nouns and な-adjectives take だ."}
           ],
-          why:"Before と[思]{おも}う, nouns and な-adjectives keep だ: お[風呂]{ふろ}だと[思]{おも}います. Verbs and い-adjectives go straight in: お[風呂]{ふろ}にいると[思]{おも}います and お[風呂]{ふろ}に[入]{はい}っていると[思]{おも}います are also correct.",
+          why:"Before と[思]{おも}う, nouns and な-adjectives keep だ: お[風呂]{ふろ}だと[思]{おも}います. Verbs and い-adjectives go directly before と, so お[風呂]{ふろ}にいると[思]{おも}います and お[風呂]{ふろ}に[入]{はい}っていると[思]{おも}います are also correct.",
           accept:["だ", "にいる", "に入っている", "に入ってる"],
           book:"Toby answers: かいとくんは今、お風呂＿＿と思いますよ。(I think he’s in the bath.) Write the missing part in hiragana."
         },
@@ -2854,10 +2854,10 @@ ICA.addUnit({
           say:"あしたはあめがふるとおもいます。",
           q:"Listen. What is the speaker doing?",
           options:[
-            {t:"Giving her own view that it will rain tomorrow", ok:true, why:"～と[思]{おも}います presents her own opinion or guess."},
-            {t:"Repeating what the weather forecast said", why:"Passing on someone’s words would be ～と[言]{い}っていました or ～って."},
-            {t:"Saying that it rained yesterday", why:"[明日]{あした} is tomorrow, and [降]{ふ}る is non-past."},
-            {t:"Asking whether it will rain", why:"There is no question: the sentence ends in [思]{おも}います."}
+            {t:"Giving her own view that it will rain tomorrow", ok:true, why:"With ～と[思]{おも}います, she gives her own opinion or guess."},
+            {t:"Repeating what the weather forecast said", why:"If she were passing on someone’s words, she’d use ～と[言]{い}っていました or ～って."},
+            {t:"Saying that it rained yesterday", why:"[明日]{あした} means “tomorrow”, and [降]{ふ}る is non-past, so she isn’t talking about yesterday."},
+            {t:"Asking whether it will rain", why:"She isn’t asking anything. The sentence ends in [思]{おも}います, without か."}
           ],
           why:"Transcript: 「[明日]{あした}は[雨]{あめ}が[降]{ふ}ると[思]{おも}います。」 (I think it will rain tomorrow.)",
           book:"In the app you hear: あしたはあめがふるとおもいます。(明日は雨が降ると思います。) What is the speaker doing?"
@@ -2869,16 +2869,16 @@ ICA.addUnit({
           q:"Cheska writes to her study partner. Tap each part with a **grammar mistake**.",
           ask:"has a grammar mistake",
           parts:[
-            {t:"[明日]{あした}は日本語のテストなんです。", flag:false, why:"No mistake: noun + なんです, giving background."},
+            {t:"[明日]{あした}は日本語のテストなんです。", flag:false, why:"This one has no mistake. テスト is a noun, so it takes なんです, and Cheska is giving some background."},
             {
               t:"[先生]{せんせい}は、[漢字]{かんじ}の[問題]{もんだい}が[多]{おお}いだと[言]{い}っていました。",
               flag:true,
-              why:"[多]{おお}い is an い-adjective, so it takes と directly: [多]{おお}いと."
+              why:"[多]{おお}い is an い-adjective, so と follows it directly: [多]{おお}いと."
             },
-            {t:"[私]{わたし}は[漢字]{かんじ}が[苦手]{にがて}なんです。", flag:false, why:"No mistake: [苦手]{にがて} (weak at) is a な-adjective, so なんです."},
+            {t:"[私]{わたし}は[漢字]{かんじ}が[苦手]{にがて}なんです。", flag:false, why:"This one has no mistake. [苦手]{にがて} (weak at) is a な-adjective, so it takes なんです."},
             "\n",
-            {t:"でも、[文法]{ぶんぽう}は[簡単]{かんたん}と[思]{おも}います。", flag:true, why:"[簡単]{かんたん} is a な-adjective, so it keeps だ before と: [簡単]{かんたん}だと[思]{おも}います."},
-            {t:"[一緒]{いっしょ}に[勉強]{べんきょう}しませんか。", flag:false, why:"No mistake: a polite invitation."}
+            {t:"でも、[文法]{ぶんぽう}は[簡単]{かんたん}と[思]{おも}います。", flag:true, why:"[簡単]{かんたん} is a な-adjective, so it needs だ before と: [簡単]{かんたん}だと[思]{おも}います."},
+            {t:"[一緒]{いっしょ}に[勉強]{べんきょう}しませんか。", flag:false, why:"This one has no mistake. It’s a polite invitation."}
           ]
         },
         {
@@ -2887,11 +2887,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the parts in order: “Rodrigo was saying he wants to go to Tokyo next year.”",
           items:[
-            {t:"ロドリゴさんは、", why:"The person whose words you report comes first, as the topic."},
-            {t:"来年", why:"The time comes early in the quoted part."},
-            {t:"[東京]{とうきょう}へ", why:"The destination, before the verb."},
-            {t:"行きたいと", why:"The plain ～たい form, then the quotation particle と."},
-            {t:"[言]{い}っていました。", why:"The reporting verb comes last and carries the politeness."}
+            {t:"ロドリゴさんは、", why:"You’re reporting Rodrigo’s words, so he comes first, as the topic."},
+            {t:"来年", why:"The time comes early in the part that you quote."},
+            {t:"[東京]{とうきょう}へ", why:"The destination comes before the verb."},
+            {t:"行きたいと", why:"First comes the plain ～たい form, and then the quotation particle と."},
+            {t:"[言]{い}っていました。", why:"The verb “was saying” comes last, and it makes the whole sentence polite."}
           ]
         }
       ],
@@ -3121,10 +3121,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which sentence means “I have been to Osaka”?",
           options:[
-            {t:"[大阪]{おおさか}に行ったことがあります。", ok:true, why:"The た-form 行った + ことがあります describes a life experience."},
-            {t:"[大阪]{おおさか}に行くことがあります。", why:"The dictionary form + ことがある means “there are times when”: “I sometimes go to Osaka”."},
-            {t:"[大阪]{おおさか}に行きましたことがあります。", why:"ます forms can’t go before こと. Use the plain た-form: 行ったことがあります."},
-            {t:"[大阪]{おおさか}に行ったことです。", why:"Without ある there is no “experience”. The pattern is ～たことがあります."}
+            {t:"[大阪]{おおさか}に行ったことがあります。", ok:true, why:"You use the た-form 行った + ことがあります to say that you’ve done something at some time in your life."},
+            {t:"[大阪]{おおさか}に行くことがあります。", why:"With the dictionary form, ことがある means “there are times when”, so this says “I sometimes go to Osaka”."},
+            {t:"[大阪]{おおさか}に行きましたことがあります。", why:"You can’t put a ます form before こと. Use the plain た-form: 行ったことがあります."},
+            {t:"[大阪]{おおさか}に行ったことです。", why:"Without ある, the sentence doesn’t say that you’ve had the experience. The pattern is ～たことがあります."}
           ]
         },
         {
@@ -3136,12 +3136,12 @@ ICA.addUnit({
           accept:["行ったことがあります", "行ったことあります"],
           hint:"The た-form of 行く, then ことがあります.",
           wrongs:[
-            {v:"いきたことがあります", why:"The た-form of 行く is 行った, with the same っ as its て-form 行って."},
-            {v:"いくことがあります", why:"The dictionary form + ことがある means “I sometimes go”. For experience, use the た-form: 行ったことがあります."},
-            {v:"いきました", why:"That is “I went”: one event. For life experience, use ～たことがあります."},
-            {v:"いったことがありました", why:"Life experience up to now uses the present ある: ～たことがあります."}
+            {v:"いきたことがあります", why:"The た-form of 行く is 行った, with the same っ as in its て-form 行って."},
+            {v:"いくことがあります", why:"With the dictionary form, ことがある means “I sometimes go”. For an experience, use the た-form: 行ったことがあります."},
+            {v:"いきました", why:"いきました means “I went” and is about one event. To say that you’ve been there at some time in your life, use ～たことがあります."},
+            {v:"いったことがありました", why:"You’re talking about your life up to now, so ある stays in the present: ～たことがあります."}
           ],
-          why:"行った (the た-form; 行く is the verb with the special っ) + ことがあります. In conversation が is often dropped: 行ったことあります.",
+          why:"Use the た-form 行った (行く is the verb with the special っ) and add ことがあります. In conversation, が is often dropped: 行ったことあります.",
           book:"Write in hiragana, in the polite form: 奈良に＿＿。(I have been to Nara.) Use 行く (いく)."
         },
         {
@@ -3151,10 +3151,10 @@ ICA.addUnit({
           say:"すしをたべたことがありますか。",
           q:"Listen. What is the speaker asking?",
           options:[
-            {t:"“Have you ever eaten sushi?”", ok:true, why:"た-form + ことがありますか asks about life experience."},
-            {t:"“Did you eat sushi today?”", why:"That would be [今日]{きょう}、すしを食べましたか. ことがある is about ever, not one day."},
-            {t:"“Do you sometimes eat sushi?”", why:"“Sometimes” would use the dictionary form: 食べることがありますか. You heard 食べた."},
-            {t:"“Do you want to eat sushi?”", why:"That would be 食べたいですか."}
+            {t:"“Have you ever eaten sushi?”", ok:true, why:"With the た-form + ことがありますか, she asks whether you’ve ever done it in your life."},
+            {t:"“Did you eat sushi today?”", why:"“Did you eat sushi today?” would be [今日]{きょう}、すしを食べましたか. With ことがある, she asks about your whole life, not about one day."},
+            {t:"“Do you sometimes eat sushi?”", why:"For “sometimes”, she’d use the dictionary form: 食べることがありますか. You heard 食べた."},
+            {t:"“Do you want to eat sushi?”", why:"“Do you want to eat sushi?” would be 食べたいですか."}
           ],
           why:"Transcript: 「すしを[食]{た}べたことがありますか。」 (Have you ever eaten sushi?)",
           book:"In the app you hear: すしをたべたことがありますか。(すしを食べたことがありますか。) What is the speaker asking?"
@@ -3169,13 +3169,13 @@ ICA.addUnit({
             {
               t:"Telling a new friend you climbed Mount Fuji once, years ago",
               b:0,
-              why:"A life experience, with no particular time: [登]{のぼ}ったことがあります."
+              why:"You’re telling your friend about an experience in your life, without a definite time: [登]{のぼ}ったことがあります."
             },
-            {t:"Saying you have been to Okinawa twice", b:0, why:"Experience with a number of times: [二回]{にかい}行ったことがあります."},
-            {t:"Saying you have never seen snow", b:0, why:"Never in your life: 見たことがありません."},
-            {t:"Saying you ate sushi last night", b:1, why:"One event at a known time: 食べました."},
-            {t:"Saying you saw Aoi at the station this morning", b:1, why:"[今朝]{けさ} pins down one event: [会]{あ}いました."},
-            {t:"Saying you went to the bank yesterday", b:1, why:"One event yesterday: 行きました."}
+            {t:"Saying you have been to Okinawa twice", b:0, why:"You’re saying how many times you’ve had this experience: [二回]{にかい}行ったことがあります."},
+            {t:"Saying you have never seen snow", b:0, why:"You mean “never in my life”, so you use 見たことがありません."},
+            {t:"Saying you ate sushi last night", b:1, why:"You’re talking about one event at a known time: 食べました."},
+            {t:"Saying you saw Aoi at the station this morning", b:1, why:"“This morning” ([今朝]{けさ}) tells us when this one event happened, so you use [会]{あ}いました."},
+            {t:"Saying you went to the bank yesterday", b:1, why:"You’re talking about one event yesterday: 行きました."}
           ]
         },
         {
@@ -3187,12 +3187,12 @@ ICA.addUnit({
           accept:["読んだり"],
           hint:"Make the た-form of 読む first.",
           wrongs:[
-            {v:"よみたり", why:"たり is made from the た-form, not the ます stem: 読んだ → 読んだり."},
-            {v:"よむたり", why:"たり follows the た-form: 読んだ + り."},
+            {v:"よみたり", why:"You make たり from the た-form, not from the ます stem: 読んだ → 読んだり."},
+            {v:"よむたり", why:"You need the た-form for たり: 読んだ + り."},
             {v:"よんで", why:"The て-form lists actions in order. This sentence gives examples and ends in 見たりします, so it needs たり."},
-            {v:"よんたり", why:"Verbs ending in む change to んだ, with a voiced だ: 読んだり."}
+            {v:"よんたり", why:"Verbs that end in む change to んだ, with a voiced だ: 読んだり."}
           ],
-          why:"読む → 読んだ (む verbs take んだ) → 読んだり. Both items take たり, and します at the end carries the tense.",
+          why:"Verbs in む take んだ, so 読む becomes 読んだ and then 読んだり. Both examples take たり, and します at the end shows the tense.",
           book:"Write the たり form of 読む (よむ, read) in hiragana: 週末は、本を＿＿、映画を見たりします。"
         },
         {
@@ -3204,11 +3204,11 @@ ICA.addUnit({
           accept:["しました"],
           hint2:"The last する carries the tense and the politeness.",
           wrongs:[
-            {v:"します", why:"Yesterday is past, and the final する carries the tense: しました."},
-            {v:"した", why:"That is the plain past. Answering Aoi politely, the list ends in しました."},
-            {v:"ました", why:"ました needs a verb stem. The list ends with the verb する: しました."}
+            {v:"します", why:"Yesterday is past, and the する at the end shows the tense: しました."},
+            {v:"した", why:"した is the plain past. You’re answering Aoi politely, so the list ends in しました."},
+            {v:"ました", why:"ました needs a verb stem before it. The list ends with the verb する: しました."}
           ],
-          why:"In ～たり～たりする, the final する shows tense and politeness: …したりしました.",
+          why:"In ～たり～たりする, the する at the end shows the tense and how polite you are: …したりしました.",
           book:"Answer politely: 昨日は、掃除をしたり、洗濯をしたり＿＿。(I cleaned, did the laundry and so on.) Write the last word in hiragana."
         },
         {
@@ -3217,13 +3217,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Aoi asks what you did on Sunday. You cleaned, did the laundry and a few other small jobs, in no particular order. Which answer fits best?",
           options:[
-            {t:"[掃除]{そうじ}をしたり、[洗濯]{せんたく}をしたりしました。", ok:true, why:"たり gives examples from a longer list, with no order."},
+            {t:"[掃除]{そうじ}をしたり、[洗濯]{せんたく}をしたりしました。", ok:true, why:"With たり, you give a few examples from a longer list, in no particular order."},
             {
               t:"[掃除]{そうじ}をして、[洗濯]{せんたく}をしました。",
-              why:"Grammatical, but the て-form lists actions in order, as if these two were all you did. You wanted to give examples."
+              why:"This is grammatical, but the て-form lists actions in order, as if you did only these two things. You wanted to give examples."
             },
-            {t:"[掃除]{そうじ}をしたり、[洗濯]{せんたく}をしました。", why:"The second item needs たり as well, then する: [洗濯]{せんたく}をしたりしました."},
-            {t:"[掃除]{そうじ}をしたことがあります。", why:"～たことがある is about life experience, not about last Sunday."}
+            {t:"[掃除]{そうじ}をしたり、[洗濯]{せんたく}をしました。", why:"The second example needs たり as well, and then する: [洗濯]{せんたく}をしたりしました."},
+            {t:"[掃除]{そうじ}をしたことがあります。", why:"With ～たことがある, you talk about experiences in your whole life, not about last Sunday."}
           ]
         },
         {
@@ -3233,13 +3233,13 @@ ICA.addUnit({
           say:"しゅうまつは、えいがをみたり、ほんをよんだりします。",
           q:"Listen. What does the speaker say about her weekends?",
           options:[
-            {t:"She watches movies and reads, among other things.", ok:true, why:"～たり～たりします gives examples from a longer list."},
+            {t:"She watches movies and reads, among other things.", ok:true, why:"With ～たり～たりします, she gives examples from a longer list."},
             {
               t:"She watches a movie and then reads, always in that order.",
-              why:"Order would be shown with the て-form: 見て、読みます. たり says nothing about order."
+              why:"To show an order, she’d use the て-form: 見て、読みます. たり doesn’t say anything about the order."
             },
-            {t:"She only watches movies.", why:"She gives two examples, and たり suggests there are more."},
-            {t:"She wants to watch movies and read.", why:"“Want to” would be ～たいです. She describes what she does."}
+            {t:"She only watches movies.", why:"She gives two examples, and たり suggests that there are more."},
+            {t:"She wants to watch movies and read.", why:"“Want to” would be ～たいです. She’s describing what she does."}
           ],
           why:"Transcript: 「[週末]{しゅうまつ}は、[映画]{えいが}を[見]{み}たり、[本]{ほん}を[読]{よ}んだりします。」 (On weekends I watch movies, read books and so on.)",
           book:"In the app you hear: しゅうまつは、えいがをみたり、ほんをよんだりします。(週末は、映画を見たり、本を読んだりします。) What does she say about her weekends?"
@@ -3447,11 +3447,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each word with the form it takes before とき.",
           pairs:[
-            ["子ども (child)", "こどものとき", "A noun takes の."],
-            ["[暇]{ひま} (free; a な-adjective)", "ひまなとき", "A な-adjective takes な."],
-            ["[寒]{さむ}い (cold)", "さむいとき", "An い-adjective goes straight in."],
-            ["出かける (go out)", "でかけるとき", "A verb in the plain form goes straight in."],
-            ["分からない (don’t understand)", "わからないとき", "A plain negative goes straight in too."]
+            ["子ども (child)", "こどものとき", "子ども is a noun, so it takes の before とき."],
+            ["[暇]{ひま} (free; a な-adjective)", "ひまなとき", "[暇]{ひま} is a な-adjective, so it takes な before とき."],
+            ["[寒]{さむ}い (cold)", "さむいとき", "[寒]{さむ}い is an い-adjective, so it goes directly before とき."],
+            ["出かける (go out)", "でかけるとき", "出かける is a verb in the plain form, so it goes directly before とき."],
+            ["分からない (don’t understand)", "わからないとき", "分からない is a plain negative, and it goes directly before とき, too."]
           ]
         },
         {
@@ -3463,10 +3463,10 @@ ICA.addUnit({
           accept:["な"],
           hint2:"とき is a noun. What does a な-adjective need before a noun?",
           wrongs:[
-            {v:"だ", why:"だ becomes な before a noun, and とき is a noun: [暇]{ひま}なとき."},
-            {v:"の", why:"の is for nouns (子どものとき). [暇]{ひま} is a な-adjective: [暇]{ひま}なとき."}
+            {v:"だ", why:"とき is a noun, and before a noun, だ becomes な: [暇]{ひま}なとき."},
+            {v:"の", why:"Nouns take の (子どものとき), but [暇]{ひま} is a な-adjective: [暇]{ひま}なとき."}
           ],
-          why:"A な-adjective takes な before とき, as before any noun: [暇]{ひま}なとき.",
+          why:"とき is a noun, so a な-adjective takes な before it, as before any other noun: [暇]{ひま}なとき.",
           book:"Write the missing kana: 暇＿とき、絵をかきます。(When I’m free, I draw.)"
         },
         {
@@ -3475,10 +3475,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Toby is explaining Japanese greetings to Rodrigo: 「うちを＿＿とき、「いってきます」と[言]{い}います。」 Which form fills the gap?",
           options:[
-            {t:"出る", ok:true, why:"You say いってきます before you have left, so leaving isn’t complete yet: dictionary form."},
-            {t:"出た", why:"出たとき would mean once you are already outside. いってきます is said as you leave."},
-            {t:"出て", why:"The て-form can’t go before a noun. とき needs a plain form: 出る."},
-            {t:"出ます", why:"Polite ます forms don’t go before とき. The politeness comes at the end: [言]{い}います."}
+            {t:"出る", ok:true, why:"You say いってきます before you’ve left. The leaving isn’t complete yet, so you use the dictionary form."},
+            {t:"出た", why:"出たとき would mean that you’re already outside. You say いってきます as you leave."},
+            {t:"出て", why:"とき is a noun, and the て-form can’t go before a noun. You need a plain form: 出る."},
+            {t:"出ます", why:"You can’t put a polite ます form before とき. You show politeness at the end: [言]{い}います."}
           ]
         },
         {
@@ -3491,12 +3491,12 @@ ICA.addUnit({
           wrongs:[
             {
               v:"たべた",
-              why:"いただきます is said before you start eating, so the eating hasn’t happened yet: 食べるとき. The phrase for after eating is ごちそうさま(でした): 食べたとき."
+              why:"You say いただきます before you start eating, so the eating hasn’t happened yet: 食べるとき. After eating, you say ごちそうさま(でした): 食べたとき."
             },
             {v:"たべて", why:"とき is a noun, so it needs a plain form before it, not the て-form."},
-            {v:"たべます", why:"ます forms don’t go before とき. The politeness comes at the end: [言]{い}いますよ."}
+            {v:"たべます", why:"You can’t put a ます form before とき. Fumiko shows politeness at the end: [言]{い}いますよ."}
           ],
-          why:"You say いただきます before eating, so the action before とき isn’t complete: the dictionary form 食べる.",
+          why:"You say いただきます before you eat. The eating isn’t complete yet, so you use the dictionary form 食べる before とき.",
           accept:["食べる"],
           book:"Fumiko teaches table manners: ご飯を＿とき、「いただきます」と言いますよ。Write the verb 食べる in the right form, in hiragana."
         },
@@ -3507,9 +3507,9 @@ ICA.addUnit({
           say:"うちへかえったとき、ただいまといいます。",
           q:"Listen. When does the speaker say ただいま?",
           options:[
-            {t:"After arriving home", ok:true, why:"[帰]{かえ}った is the た-form: getting home is already complete."},
-            {t:"Before leaving home", why:"Before leaving, you say いってきます, with the dictionary form: 出かけるとき."},
-            {t:"On the way home", why:"On the way would be [帰]{かえ}るとき. You heard [帰]{かえ}ったとき."},
+            {t:"After arriving home", ok:true, why:"[帰]{かえ}った is the た-form, so the speaker has already gotten home."},
+            {t:"Before leaving home", why:"Before leaving, you say いってきます, and you’d describe that time with the dictionary form: 出かけるとき."},
+            {t:"On the way home", why:"“On the way home” would be [帰]{かえ}るとき. You heard [帰]{かえ}ったとき."},
             {t:"When someone else leaves", why:"The sentence is about the speaker coming home."}
           ],
           why:"Transcript: 「うちへ[帰]{かえ}ったとき、「ただいま」と[言]{い}います。」 (When I get home, I say “Tadaima”.)",
@@ -3522,14 +3522,14 @@ ICA.addUnit({
           q:"Sort the sentences: natural, or not natural?",
           buckets:["Natural", "Not natural"],
           items:[
-            {t:"[一度]{いちど}、[着物]{きもの}を[着]{き}たことがあります。", b:0, why:"Life experience with the た-form: natural."},
-            {t:"[今朝]{けさ}、コーヒーを[飲]{の}んだことがあります。", b:1, why:"[今朝]{けさ} pins down one event. Say [今朝]{けさ}、コーヒーを[飲]{の}みました."},
-            {t:"[休]{やす}みの[日]{ひ}は、[料理]{りょうり}を[作]{つく}ったり、[散歩]{さんぽ}したりします。", b:0, why:"Two examples with たり, ending in します."},
-            {t:"休みの日は、[料理]{りょうり}を[作]{つく}ったり、[散歩]{さんぽ}します。", b:1, why:"The second item needs たり too: [散歩]{さんぽ}したりします."},
-            {t:"[暇]{ひま}なとき、[絵]{え}をかきます。", b:0, why:"な-adjective + な + とき."},
-            {t:"学生とき、[東京]{とうきょう}に[住]{す}んでいました。", b:1, why:"A noun needs の: 学生のとき."},
-            {t:"[疲]{つか}れたとき、[早]{はや}く[寝]{ね}ます。", b:0, why:"A change of state: you are already tired, so the た-form."},
-            {t:"[雨]{あめ}が[降]{ふ}ったりやんだりしています。", b:0, why:"Two opposite verbs with たり: it keeps raining on and off."}
+            {t:"[一度]{いちど}、[着物]{きもの}を[着]{き}たことがあります。", b:0, why:"This is natural. The speaker uses the た-form to talk about an experience in their life."},
+            {t:"[今朝]{けさ}、コーヒーを[飲]{の}んだことがあります。", b:1, why:"[今朝]{けさ} (this morning) tells us when this one event happened. Say [今朝]{けさ}、コーヒーを[飲]{の}みました."},
+            {t:"[休]{やす}みの[日]{ひ}は、[料理]{りょうり}を[作]{つく}ったり、[散歩]{さんぽ}したりします。", b:0, why:"This is natural. The speaker gives two examples with たり and ends the sentence in します."},
+            {t:"休みの日は、[料理]{りょうり}を[作]{つく}ったり、[散歩]{さんぽ}します。", b:1, why:"The second example needs たり too: [散歩]{さんぽ}したりします."},
+            {t:"[暇]{ひま}なとき、[絵]{え}をかきます。", b:0, why:"This is natural. [暇]{ひま} is a な-adjective, so it takes な before とき."},
+            {t:"学生とき、[東京]{とうきょう}に[住]{す}んでいました。", b:1, why:"学生 is a noun, so it needs の: 学生のとき."},
+            {t:"[疲]{つか}れたとき、[早]{はや}く[寝]{ね}ます。", b:0, why:"This is natural. You’re already tired when you go to bed early, so you use the た-form."},
+            {t:"[雨]{あめ}が[降]{ふ}ったりやんだりしています。", b:0, why:"This is natural. With two opposite verbs, たり means that it keeps raining on and off."}
           ]
         },
         {
@@ -3539,10 +3539,10 @@ ICA.addUnit({
           say:"りょうりをしているとき、でんわがなりました。",
           q:"Listen. What happened?",
           options:[
-            {t:"The phone rang while the speaker was cooking.", ok:true, why:"～ているとき means “while in the middle of doing”."},
+            {t:"The phone rang while the speaker was cooking.", ok:true, why:"～ているとき means “while in the middle of doing something”."},
             {t:"The speaker cooked after a phone call.", why:"The cooking was already going on when the phone rang."},
-            {t:"The speaker made a phone call while cooking.", why:"電話が[鳴]{な}りました means the phone rang, not that the speaker called."},
-            {t:"The phone rang before the speaker started cooking.", why:"That would be [料理]{りょうり}をする[前]{まえ}に. You heard ～しているとき."}
+            {t:"The speaker made a phone call while cooking.", why:"電話が[鳴]{な}りました means that the phone rang. It doesn’t say that the speaker called anybody."},
+            {t:"The phone rang before the speaker started cooking.", why:"“Before I started cooking” would be [料理]{りょうり}をする[前]{まえ}に. You heard ～しているとき."}
           ],
           why:"Transcript: 「[料理]{りょうり}をしているとき、[電話]{でんわ}が[鳴]{な}りました。」 (The phone rang while I was cooking.)",
           book:"In the app you hear: りょうりをしているとき、でんわがなりました。(料理をしているとき、電話が鳴りました。) What happened?"
@@ -3557,15 +3557,15 @@ ICA.addUnit({
             {
               t:"[週末]{しゅうまつ}は、[友]{とも}だちの[家]{いえ}へ行ったり、[買]{か}い[物]{もの}をしたりしました。",
               flag:false,
-              why:"No mistake: two examples with たり, and しました carries the past."
+              why:"This one has no mistake. She gives two examples with たり, and しました shows the past."
             },
-            {t:"[日曜日]{にちようび}は、[初]{はじ}めて[温泉]{おんせん}に行きました。", flag:false, why:"No mistake: one event on a known day, so the simple past."},
+            {t:"[日曜日]{にちようび}は、[初]{はじ}めて[温泉]{おんせん}に行きました。", flag:false, why:"This one has no mistake. She talks about one event on a known day, so she uses the simple past."},
             "\n",
-            {t:"子どもとき、[温泉]{おんせん}はテレビで[見]{み}ただけでした。", flag:true, why:"A noun needs の before とき: 子どものとき."},
-            {t:"友だちは、[温泉]{おんせん}に[何度]{なんど}も行きましたことがあります。", flag:true, why:"The plain た-form goes before こと: 行ったことがあります."},
+            {t:"子どもとき、[温泉]{おんせん}はテレビで[見]{み}ただけでした。", flag:true, why:"子ども is a noun, so it needs の before とき: 子どものとき."},
+            {t:"友だちは、[温泉]{おんせん}に[何度]{なんど}も行きましたことがあります。", flag:true, why:"You need the plain た-form before こと: 行ったことがあります."},
             "\n",
-            {t:"うちへ[帰]{かえ}ったとき、とても[眠]{ねむ}かったです。", flag:false, why:"No mistake: she felt sleepy once she was home, so [帰]{かえ}った."},
-            {t:"[暇]{ひま}なとき、また行きたいです。", flag:false, why:"No mistake: な-adjective + な + とき."}
+            {t:"うちへ[帰]{かえ}ったとき、とても[眠]{ねむ}かったです。", flag:false, why:"This one has no mistake. She felt sleepy once she was home, so [帰]{かえ}った is right."},
+            {t:"[暇]{ひま}なとき、また行きたいです。", flag:false, why:"This one has no mistake. [暇]{ひま} is a な-adjective, so it takes な before とき."}
           ]
         }
       ],
@@ -3753,10 +3753,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Complete the sentence: 「[昨日]{きのう}、＿＿前に、シャワーを[浴]{あ}びました。」 ([寝]{ね}る, go to bed)",
           options:[
-            {t:"[寝]{ね}る", ok:true, why:"Before 前, the verb takes the dictionary form, even when the sentence is in the past."},
-            {t:"[寝]{ね}た", why:"Even in the past, 前 takes the dictionary form: at the time of the shower, going to bed hadn’t happened yet."},
-            {t:"[寝]{ね}ます", why:"ます forms don’t go before 前. Use the plain dictionary form: [寝]{ね}る前に."},
-            {t:"[寝]{ね}て", why:"The て-form can’t go before 前. Use the dictionary form: [寝]{ね}る前に."}
+            {t:"[寝]{ね}る", ok:true, why:"Before 前, the verb is always in the dictionary form, even when the sentence is in the past."},
+            {t:"[寝]{ね}た", why:"前 takes the dictionary form even in the past. When you took the shower, you hadn’t gone to bed yet."},
+            {t:"[寝]{ね}ます", why:"You can’t put a ます form before 前. Use the plain dictionary form: [寝]{ね}る前に."},
+            {t:"[寝]{ね}て", why:"You can’t put the て-form before 前. Use the dictionary form: [寝]{ね}る前に."}
           ]
         },
         {
@@ -3767,11 +3767,11 @@ ICA.addUnit({
           answer:"くる",
           hint2:"前 takes the dictionary form, even in a story about the past. How is 来る read in its dictionary form?",
           wrongs:[
-            {v:"きた", why:"At the time she studied, coming to Japan hadn’t happened yet, so 前 takes the dictionary form: 来る."},
-            {v:"こる", why:"The dictionary form of 来る is read くる. こ is only for [来]{こ}ない."},
-            {v:"きます", why:"ます forms don’t go before 前. Use the plain dictionary form: くる."}
+            {v:"きた", why:"When she studied, she hadn’t come to Japan yet, so 前 takes the dictionary form: 来る."},
+            {v:"こる", why:"You read the dictionary form of 来る as くる. You only use こ in [来]{こ}ない."},
+            {v:"きます", why:"You can’t put a ます form before 前. Use the plain dictionary form: くる."}
           ],
-          why:"Dictionary form + 前に, whatever the tense of the sentence: 日本へ来る前に.",
+          why:"前に always takes the dictionary form, whatever the tense of the sentence is: 日本へ来る前に.",
           book:"Yến says: 日本へ＿＿前に、日本語を勉強しました。(Before I came to Japan, I studied Japanese.) Write the verb 来る in the right form, in hiragana."
         },
         {
@@ -3781,10 +3781,10 @@ ICA.addUnit({
           say:"ねるまえに、はをみがきます。",
           q:"Listen. When does the speaker brush her teeth?",
           options:[
-            {t:"Before she goes to bed", ok:true, why:"[寝]{ね}る前に: dictionary form + 前に, “before going to bed”."},
-            {t:"After she gets up", why:"Getting up is [起]{お}きる. You heard [寝]{ね}る."},
-            {t:"After she goes to bed", why:"After would be [寝]{ね}た後で. You heard 前に."},
-            {t:"Before she eats", why:"Eating is 食べる. You heard [寝]{ね}る."}
+            {t:"Before she goes to bed", ok:true, why:"She says [寝]{ね}る前に. The dictionary form + 前に means “before going to bed”."},
+            {t:"After she gets up", why:"“Get up” is [起]{お}きる, but you heard [寝]{ね}る."},
+            {t:"After she goes to bed", why:"“After I go to bed” would be [寝]{ね}た後で, but you heard 前に."},
+            {t:"Before she eats", why:"“Eat” is 食べる, but you heard [寝]{ね}る."}
           ],
           why:"Transcript: 「[寝]{ね}る[前]{まえ}に、[歯]{は}を[磨]{みが}きます。」 (I brush my teeth before I go to bed.)",
           book:"In the app you hear: ねるまえに、はをみがきます。(寝る前に、歯を磨きます。) When does she brush her teeth?"
@@ -3798,12 +3798,12 @@ ICA.addUnit({
           accept:["終わった"],
           hint:"後で takes the た-form.",
           wrongs:[
-            {v:"おわる", why:"後 takes the た-form, even about the future: the class will already be over. [終]{お}わった後で."},
-            {v:"おわって", why:"Before 後で use the た-form: [終]{お}わった後で. (The て-form goes with から: [終]{お}わってから.)"},
+            {v:"おわる", why:"後 takes the た-form even when you talk about the future, because the class will be over by then: [終]{お}わった後で."},
+            {v:"おわって", why:"Before 後で, use the た-form: [終]{お}わった後で. (You use the て-form with から: [終]{お}わってから.)"},
             {v:"おわりた", why:"[終]{お}わる is a godan verb, so る becomes った: [終]{お}わった."},
-            {v:"おわりました", why:"ます forms don’t go before 後. Use the plain た-form: [終]{お}わった."}
+            {v:"おわりました", why:"You can’t put a ます form before 後. Use the plain た-form: [終]{お}わった."}
           ],
-          why:"[終]{お}わる → [終]{お}わった (godan: る → った). 後 always takes the た-form, because the first action is complete by then.",
+          why:"[終]{お}わる is a godan verb, so its る becomes った: [終]{お}わった. 後 always takes the た-form, because the first action is complete by then.",
           book:"Write the verb 終わる (おわる, finish) in the right form, in hiragana: 授業が＿＿後で、図書館へ行きます。"
         },
         {
@@ -3812,11 +3812,11 @@ ICA.addUnit({
           type:"order",
           q:"Rodrigo describes his evening: 「[晩]{ばん}ご[飯]{はん}を食べる前に、シャワーを[浴]{あ}びます。[晩]{ばん}ご[飯]{はん}を食べた後で、[絵]{え}をかきます。[絵]{え}をかいた後で、本を読みます。それから[寝]{ね}ます。」 Put what he does in order.",
           items:[
-            {t:"He takes a shower.", why:"[晩]{ばん}ご[飯]{はん}を食べる前に: before dinner, so it comes first."},
-            {t:"He eats dinner.", why:"Dinner comes after the shower and before everything else."},
-            {t:"He draws.", why:"[晩]{ばん}ご[飯]{はん}を食べた後で: after dinner."},
-            {t:"He reads a book.", why:"[絵]{え}をかいた後で: after drawing."},
-            {t:"He goes to bed.", why:"それから[寝]{ね}ます: last of all."}
+            {t:"He takes a shower.", why:"He showers “before dinner” ([晩]{ばん}ご[飯]{はん}を食べる前に), so this comes first."},
+            {t:"He eats dinner.", why:"He eats dinner after the shower and before everything else."},
+            {t:"He draws.", why:"He draws “after dinner”: [晩]{ばん}ご[飯]{はん}を食べた後で."},
+            {t:"He reads a book.", why:"He reads “after drawing”: [絵]{え}をかいた後で."},
+            {t:"He goes to bed.", why:"それから[寝]{ね}ます means “and then I go to bed”, so this comes last."}
           ]
         },
         {
@@ -3826,10 +3826,10 @@ ICA.addUnit({
           say:"しごとのあとで、のみにいきませんか。",
           q:"Listen. What is the speaker suggesting?",
           options:[
-            {t:"Going for a drink after work", ok:true, why:"[仕事]{しごと}の後で (after work) + [飲]{の}みに行きませんか (won’t you go for a drink?)."},
-            {t:"Going for a drink before work", why:"Before would be [仕事]{しごと}の前に. You heard 後で."},
-            {t:"Finishing work later", why:"後で here means “after work”, and the invitation is to go drinking."},
-            {t:"Drinking at work", why:"There is no で for a place of drinking; [飲]{の}みに行く means going out for a drink."}
+            {t:"Going for a drink after work", ok:true, why:"[仕事]{しごと}の後で means “after work”, and [飲]{の}みに行きませんか means “won’t you go for a drink?”"},
+            {t:"Going for a drink before work", why:"“Before work” would be [仕事]{しごと}の前に, but you heard 後で."},
+            {t:"Finishing work later", why:"Here, 後で means “after work”, and the speaker is inviting you for a drink."},
+            {t:"Drinking at work", why:"The speaker doesn’t use で to name a place for drinking. [飲]{の}みに行く means going out for a drink."}
           ],
           why:"Transcript: 「[仕事]{しごと}の[後]{あと}で、[飲]{の}みに[行]{い}きませんか。」 (Would you like to go for a drink after work?)",
           book:"In the app you hear: しごとのあとで、のみにいきませんか。(仕事の後で、飲みに行きませんか。) What is the speaker suggesting?"
@@ -3840,10 +3840,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Rodrigo arrived in Japan in April. It is now June. Which sentence is correct? 「日本へ＿＿、[二]{に}か[月]{げつ}になります。」",
           options:[
-            {t:"来てから", ok:true, why:"With a length of time, ～てから means “since”: it’s been two months since I came."},
-            {t:"来た後で", why:"後で can’t mean “since”. For “it’s been… since”, use ～てから."},
-            {t:"来る前に", why:"This means “before coming”, which doesn’t fit “it’s been two months”."},
-            {t:"来たとき", why:"とき marks one point in time (“when I came”), not the time that has passed since."}
+            {t:"来てから", ok:true, why:"With a length of time, ～てから means “since”, so the sentence says that it’s been two months since he came."},
+            {t:"来た後で", why:"後で can’t mean “since”. To say how long it’s been since something happened, use ～てから."},
+            {t:"来る前に", why:"来る前に means “before coming”, and that doesn’t fit “it’s been two months”."},
+            {t:"来たとき", why:"With とき, you name one point in time (“when I came”). You can’t use it for the time that has passed since then."}
           ]
         },
         {
@@ -3855,10 +3855,10 @@ ICA.addUnit({
           hint2:"Which pattern can mean “since”?",
           wrongs:[
             {v:"きたあとで", why:"後で can’t mean “since”. Only ～てから can: 来てから."},
-            {v:"くるまえに", why:"That means “before coming”. For “since coming”, use ～てから."},
-            {v:"くてから", why:"The て-form of 来る is read きて: 来てから."}
+            {v:"くるまえに", why:"くるまえに means “before coming”. For “since coming”, use ～てから."},
+            {v:"くてから", why:"You read the て-form of 来る as きて, so it’s 来てから."}
           ],
-          why:"With a length of time, て-form + から means “since”: 来てから、二年になります.",
+          why:"With a length of time, the て-form + から means “since”: 来てから、二年になります.",
           book:"Ms. Park says: 日本へ＿＿、二年になります。(It’s been two years since I came to Japan.) Write the missing part in hiragana."
         }
       ],
@@ -4057,9 +4057,9 @@ ICA.addUnit({
           wrongs:[
             {v:"だので", why:"だ becomes な before ので: 休みなので."},
             {v:"ので", why:"休み is a noun, so it needs な before ので: 休みなので."},
-            {v:"だから", why:"That is correct Japanese with から (休みだから), but this question asks for ので: 休みなので."}
+            {v:"だから", why:"休みだから is correct Japanese with から, but this question asks for ので: 休みなので."}
           ],
-          why:"Noun + な + ので: 休みなので. The same な appears before ～んです: 休みなんです.",
+          why:"休み is a noun, so it takes な before ので: 休みなので. You use the same な before ～んです: 休みなんです.",
           book:"Tomorrow is a holiday: 明日は休み＿＿、ゆっくり寝ます。Write the reason part with ので in hiragana."
         },
         {
@@ -4068,11 +4068,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each word with its form before ので.",
           pairs:[
-            ["雨 (rain; a noun)", "あめなので", "A noun takes な before ので."],
-            ["[静]{しず}か (quiet; a な-adjective)", "しずかなので", "A な-adjective takes な before ので."],
-            ["[寒]{さむ}い (cold)", "さむいので", "An い-adjective takes ので directly."],
-            ["休みだった (was a day off)", "やすみだったので", "Only non-past だ changes; だった stays as it is."],
-            ["[分]{わ}からない (don’t understand)", "わからないので", "A plain negative takes ので directly."]
+            ["雨 (rain; a noun)", "あめなので", "雨 is a noun, so it takes な before ので."],
+            ["[静]{しず}か (quiet; a な-adjective)", "しずかなので", "[静]{しず}か is a な-adjective, so it takes な before ので."],
+            ["[寒]{さむ}い (cold)", "さむいので", "[寒]{さむ}い is an い-adjective, so ので follows it directly."],
+            ["休みだった (was a day off)", "やすみだったので", "Only the non-past だ changes to な. だった stays as it is before ので."],
+            ["[分]{わ}からない (don’t understand)", "わからないので", "分からない is a plain negative, so ので follows it directly."]
           ]
         },
         {
@@ -4082,10 +4082,10 @@ ICA.addUnit({
           say:"あたまがいたいので、さきにかえります。",
           q:"Listen. Why is the speaker leaving?",
           options:[
-            {t:"She has a headache.", ok:true, why:"[頭]{あたま}が[痛]{いた}いので: “because my head hurts”."},
-            {t:"She has to meet someone.", why:"No meeting is mentioned. The reason comes before ので."},
-            {t:"She is too busy.", why:"Busy is [忙]{いそが}しい. You heard [痛]{いた}い, hurts."},
-            {t:"It is late.", why:"The reason is her head: [頭]{あたま}が[痛]{いた}い."}
+            {t:"She has a headache.", ok:true, why:"She says [頭]{あたま}が[痛]{いた}いので, which means “because my head hurts”."},
+            {t:"She has to meet someone.", why:"She doesn’t mention a meeting. Listen for the reason before ので."},
+            {t:"She is too busy.", why:"“Busy” is [忙]{いそが}しい. You heard [痛]{いた}い, which means “hurts”."},
+            {t:"It is late.", why:"She doesn’t say that it’s late. Her reason is her head: [頭]{あたま}が[痛]{いた}い."}
           ],
           why:"Transcript: 「[頭]{あたま}が[痛]{いた}いので、[先]{さき}に[帰]{かえ}ります。」 (I have a headache, so I’ll head home before you.)",
           book:"In the app you hear: あたまがいたいので、さきにかえります。(頭が痛いので、先に帰ります。) Why is the speaker leaving?"
@@ -4096,15 +4096,15 @@ ICA.addUnit({
           type:"mcq",
           q:"You have a fever and want to leave work early. Which message to your manager is best?",
           options:[
-            {t:"[熱]{ねつ}があるので、[早]{はや}く[帰]{かえ}ってもいいですか。", ok:true, why:"ので gives the reason softly, and you ask permission politely."},
+            {t:"[熱]{ねつ}があるので、[早]{はや}く[帰]{かえ}ってもいいですか。", ok:true, why:"With ので, you give the reason softly, and then you ask politely for permission."},
             {
               t:"[熱]{ねつ}があるから、[早]{はや}く[帰]{かえ}ります。",
-              why:"Grammatical, but announcing what you will do with から can sound blunt to a manager. ので and a request for permission are safer."
+              why:"This is grammatical, but if you use から and just announce what you’ll do, it can sound blunt to a manager. It’s safer to use ので and ask for permission."
             },
-            {t:"[熱]{ねつ}があるのでです。[早]{はや}く[帰]{かえ}ってもいいですか。", why:"のでです is not a form. Only から can come before です."},
+            {t:"[熱]{ねつ}があるのでです。[早]{はや}く[帰]{かえ}ってもいいですか。", why:"The form のでです doesn’t exist. Only から can come before です."},
             {
               t:"[熱]{ねつ}だので、[早]{はや}く[帰]{かえ}ってもいいですか。",
-              why:"だ becomes な before ので. Besides, the usual way to say you have a fever is [熱]{ねつ}がある: [熱]{ねつ}があるので."
+              why:"だ becomes な before ので. Besides, people usually say [熱]{ねつ}がある when they have a fever: [熱]{ねつ}があるので."
             }
           ]
         },
@@ -4116,11 +4116,11 @@ ICA.addUnit({
           answer:"からです",
           hint2:"Only one of the two reason words can come before です.",
           wrongs:[
-            {v:"のでです", why:"ので can’t come before です. Only から can: [止]{と}まったからです."},
-            {v:"ので", why:"Ending the answer with ので leaves it hanging, and to a teacher the sentence needs です: からです."},
+            {v:"のでです", why:"You can’t put ので before です. Only から works there: [止]{と}まったからです."},
+            {v:"ので", why:"If you end the answer with ので, it’s left hanging. To a teacher, the sentence needs です: からです."},
             {v:"からだ", why:"からだ is the plain version. To a teacher, end politely: からです."}
           ],
-          why:"Answering “why?” with a sentence that ends in です needs から: 電車が[止]{と}まったからです.",
+          why:"When you answer “why?” with a sentence that ends in です, you need から: 電車が[止]{と}まったからです.",
           book:"Your teacher asks why you were late. Answer: 電車が止まった＿＿。Write the ending in hiragana."
         },
         {
@@ -4130,10 +4130,10 @@ ICA.addUnit({
           say:"でんしゃがとまったからです。",
           q:"Listen. Which question was the speaker most likely answering?",
           options:[
-            {t:"どうして[遅]{おく}れたんですか。", ok:true, why:"～からです gives the reason: an answer to “why?”."},
-            {t:"[何]{なん}で[来]{き}ましたか。", why:"That asks how you came. The answer would be 電車で来ました."},
-            {t:"電車は[何時]{なんじ}ですか。", why:"That asks for a time, not a reason."},
-            {t:"どこへ行きますか。", why:"That asks for a place, not a reason."}
+            {t:"どうして[遅]{おく}れたんですか。", ok:true, why:"With ～からです, the speaker gives a reason, so the question was “why?”."},
+            {t:"[何]{なん}で[来]{き}ましたか。", why:"[何]{なん}で[来]{き}ましたか asks how you came. The answer would be 電車で来ました."},
+            {t:"電車は[何時]{なんじ}ですか。", why:"This question asks for a time, but the speaker gave a reason."},
+            {t:"どこへ行きますか。", why:"This question asks for a place, but the speaker gave a reason."}
           ],
           why:"Transcript: 「[電車]{でんしゃ}が[止]{と}まったからです。」 (Because the train stopped.)",
           book:"In the app you hear: でんしゃがとまったからです。(電車が止まったからです。) Which question was the speaker answering?"
@@ -4145,12 +4145,12 @@ ICA.addUnit({
           q:"In each situation, which is the better choice: ので or から?",
           buckets:["ので", "から"],
           items:[
-            {t:"Asking your manager for permission to leave early", b:0, why:"A polite request: ので gives the reason softly."},
-            {t:"Apologizing to a teacher in an email for missing class", b:0, why:"Polite writing to someone above you: ので."},
-            {t:"Asking a neighbor politely to turn the music down", b:0, why:"A polite request: ので sounds softer."},
+            {t:"Asking your manager for permission to leave early", b:0, why:"This is a polite request, and with ので you give the reason softly."},
+            {t:"Apologizing to a teacher in an email for missing class", b:0, why:"You’re writing politely to someone above you, so ので fits better."},
+            {t:"Asking a neighbor politely to turn the music down", b:0, why:"This is a polite request, and ので sounds softer."},
             {t:"Answering “why?” with a sentence ending in です", b:1, why:"Only から can come before です: ～からです."},
-            {t:"Shouting a warning: “It’s dangerous, so stop!”", b:1, why:"Strong feelings and warnings take から."},
-            {t:"Telling a close friend firmly: “It’s mine, so don’t eat it!”", b:1, why:"Insisting, between friends: から."}
+            {t:"Shouting a warning: “It’s dangerous, so stop!”", b:1, why:"People use から when they show strong feelings or give a warning."},
+            {t:"Telling a close friend firmly: “It’s mine, so don’t eat it!”", b:1, why:"You’re insisting, and you’re talking to a close friend, so から fits."}
           ]
         },
         {
@@ -4161,13 +4161,13 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "[先生]{せんせい}、すみません。",
-            {t:"[頭]{あたま}が[痛]{いた}いなので", flag:true, why:"い-adjectives take ので directly: [頭]{あたま}が[痛]{いた}いので."},
+            {t:"[頭]{あたま}が[痛]{いた}いなので", flag:true, why:"[痛]{いた}い is an い-adjective, so ので follows it directly: [頭]{あたま}が[痛]{いた}いので."},
             "、今日の[授業]{じゅぎょう}を",
-            {t:"休んでもいいですか", flag:false, why:"No mistake: a polite request for permission."},
+            {t:"休んでもいいですか", flag:false, why:"This one has no mistake. She asks politely for permission."},
             "。[昨日]{きのう}、[病院]{びょういん}へ行きました。[病院]{びょういん}から",
             {t:"[帰]{かえ}る後で", flag:true, why:"後 takes the た-form: [帰]{かえ}った後で."},
             "、[薬]{くすり}を[飲]{の}んで[寝]{ね}ました。[宿題]{しゅくだい}は",
-            {t:"[明日]{あした}の[授業]{じゅぎょう}の前に", flag:false, why:"No mistake: noun + の前に."},
+            {t:"[明日]{あした}の[授業]{じゅぎょう}の前に", flag:false, why:"This one has no mistake. A noun takes の before 前に."},
             "[出]{だ}します。"
           ]
         }
@@ -4217,8 +4217,8 @@ ICA.addUnit({
       level:1,
       q:"What is the plain form of [来]{き}ませんでした (didn’t come)? (Written in kana here.)",
       options:[
-        {t:"きなかった", why:"き is the reading in 来ます and 来て. The ない-form of くる uses こ: こない."},
-        {t:"こなかった", ok:true, why:"くる is irregular: こない (doesn’t come) → こなかった (didn’t come)."},
+        {t:"きなかった", why:"You read 来 as き in 来ます and 来て. The ない-form of くる uses こ: こない."},
+        {t:"こなかった", ok:true, why:"くる is irregular. “Doesn’t come” is こない, so “didn’t come” is こなかった."},
         {t:"くなかった", why:"くる doesn’t change like an い-adjective. Its ない-form is こない."},
         {t:"こないだった", why:"ない-forms change like い-adjectives: ない → なかった. They never take だった."}
       ]
@@ -4231,8 +4231,8 @@ ICA.addUnit({
       options:[
         {t:"休んでいた", why:"～ていた contracts to ～てた (here 休んでた), not to じゃった."},
         {t:"休んでおいた", why:"～ておいた contracts to ～といた (here 休んどいた)."},
-        {t:"休まなかった", why:"That is the plain past negative: “didn’t take the day off”, the opposite."},
-        {t:"休んでしまった", ok:true, why:"～てしまった becomes ～ちゃった, and after a で-type て-form it becomes ～じゃった: “I ended up skipping school.”"}
+        {t:"休まなかった", why:"休まなかった is the plain past negative. It means “didn’t take the day off”, which is the opposite."},
+        {t:"休んでしまった", ok:true, why:"～てしまった becomes ～ちゃった. The て-form 休んで ends in で, so here it becomes ～じゃった: “I ended up skipping school.”"}
       ]
     },
     {
@@ -4241,8 +4241,8 @@ ICA.addUnit({
       level:1,
       q:"How do you say “a cake that isn’t sweet”?",
       options:[
-        {t:"[甘]{あま}くないのケーキ", why:"A describing clause goes straight before the noun, with no の in between."},
-        {t:"[甘]{あま}くないケーキ", ok:true, why:"Any plain form can describe a noun. い-adjective negative [甘]{あま}くない + ケーキ."},
+        {t:"[甘]{あま}くないのケーキ", why:"A clause that describes a noun goes directly before it, and you don’t put の in between."},
+        {t:"[甘]{あま}くないケーキ", ok:true, why:"Any plain form can describe a noun, so the negative [甘]{あま}くない goes directly before ケーキ."},
         {t:"[甘]{あま}くないだケーキ", why:"だ never goes before a noun, and い-adjective forms never take だ."},
         {t:"[甘]{あま}いじゃないケーキ", why:"[甘]{あま}い is an い-adjective, so its negative is [甘]{あま}くない, not [甘]{あま}いじゃない."}
       ]
@@ -4253,13 +4253,13 @@ ICA.addUnit({
       level:2,
       q:"At the house, Mariya offers nine-year-old Sōta some juice. Which is most natural?",
       options:[
-        {t:"「ジュースをお[飲]{の}みになりますか。」", why:"This is respectful keigo, for a customer or a senior. To a child it sounds strange."},
+        {t:"「ジュースをお[飲]{の}みになりますか。」", why:"This is respectful keigo, which you’d use to a customer or a senior. It sounds strange to a child."},
         {
           t:"「ジュース、[飲]{の}むか？」",
-          why:"Plain form + か sounds blunt and rough, not how Mariya would talk to a child. A casual question usually just rises: [飲]{の}む？"
+          why:"The plain form + か sounds blunt and rough, and Mariya wouldn’t talk to a child like that. In a casual question, you usually just let your voice rise: [飲]{の}む？"
         },
-        {t:"「ジュース、[飲]{の}む？」", ok:true, why:"Adults usually speak plainly to children. A casual question drops を and か and rises at the end."},
-        {t:"「ジュースを[飲]{の}んでください。」", why:"～てください is a request (“please drink the juice”), not an offer."}
+        {t:"「ジュース、[飲]{の}む？」", ok:true, why:"Adults usually speak plainly to children. In a casual question, you drop を and か and let your voice rise at the end."},
+        {t:"「ジュースを[飲]{の}んでください。」", why:"With ～てください, Mariya would be asking him to drink the juice (“please drink the juice”), not offering it."}
       ]
     },
     {
@@ -4268,10 +4268,10 @@ ICA.addUnit({
       level:2,
       q:"Rodrigo is about to leave for a store. Kaito knows it is closed today, but Rodrigo doesn’t. Which ending fits? 「[今日]{きょう}、あの[店]{みせ}[休]{やす}みだ＿＿。」",
       options:[
-        {t:"ね", why:"ね checks or shares something both people already know. Rodrigo doesn’t know this yet."},
-        {t:"よね", why:"よね checks something you think the listener also knows. Here Kaito is telling him news."},
-        {t:"か", why:"か would make it a question, and plain だ + か sounds rough."},
-        {t:"よ", ok:true, why:"よ marks information the listener doesn’t have yet: “It’s closed today, you know.”"}
+        {t:"ね", why:"You use ね to check or share something that both people already know. Rodrigo doesn’t know this yet."},
+        {t:"よね", why:"You use よね to check something you think the listener also knows. Here, Kaito is telling him news."},
+        {t:"か", why:"With か, it would be a question, and plain だ + か sounds rough."},
+        {t:"よ", ok:true, why:"You use よ when the listener doesn’t have the information yet: “It’s closed today, you know.”"}
       ]
     },
     {
@@ -4282,16 +4282,16 @@ ICA.addUnit({
       options:[
         {
           t:"A supermarket near the bakery that Kaito always goes to",
-          why:"The noun at the very end is the one being named: パン[屋]{や}. スーパー is inside the description."
+          why:"The phrase names the noun at the very end, which is パン[屋]{や}. スーパー is inside the description."
         },
         {
           t:"A bakery near the supermarket that Kaito always goes to",
           ok:true,
-          why:"かいとくんがいつも行く describes スーパー; スーパーの[近]{ちか}くにある describes パン[屋]{や}, the final noun."
+          why:"かいとくんがいつも行く describes スーパー, and スーパーの[近]{ちか}くにある describes the final noun, パン[屋]{や}."
         },
         {
           t:"The bakery that Kaito always goes to, near a supermarket",
-          why:"いつも行く describes スーパー, the noun right after it. It doesn’t say Kaito goes to the bakery."
+          why:"いつも行く describes スーパー, the noun right after it. The phrase doesn’t say that Kaito goes to the bakery."
         },
         {t:"Kaito, who always goes to the bakery near the supermarket", why:"The phrase ends with パン[屋]{や}, so it names a bakery, not Kaito."}
       ]
@@ -4302,10 +4302,10 @@ ICA.addUnit({
       level:2,
       q:"Rodrigo sees Yến at the door with a big suitcase. Which question asks about what he sees?",
       options:[
-        {t:"「[旅行]{りょこう}に[行]{い}くんですか。」", ok:true, why:"～んですか asks for an explanation of something you can see: “Are you going on a trip, then?”"},
-        {t:"「[旅行]{りょこう}に[行]{い}くんです。」", why:"Without か this is a statement: Rodrigo would be explaining his own plans."},
-        {t:"「[旅行]{りょこう}に[行]{い}くと[思]{おも}います。」", why:"～と[思]{おも}います gives his own opinion. It doesn’t ask Yến anything."},
-        {t:"「[旅行]{りょこう}に[行]{い}ったことがありますか。」", why:"This asks about past experience (“Have you ever traveled?”), not about the suitcase now."}
+        {t:"「[旅行]{りょこう}に[行]{い}くんですか。」", ok:true, why:"With ～んですか, you ask for an explanation of something you can see: “Are you going on a trip, then?”"},
+        {t:"「[旅行]{りょこう}に[行]{い}くんです。」", why:"Without か, this is a statement, so Rodrigo would be explaining his own plans."},
+        {t:"「[旅行]{りょこう}に[行]{い}くと[思]{おも}います。」", why:"With ～と[思]{おも}います, Rodrigo would give his own opinion. He wouldn’t be asking Yến anything."},
+        {t:"「[旅行]{りょこう}に[行]{い}ったことがありますか。」", why:"This asks about past experience (“Have you ever traveled?”), and not about the suitcase that he sees now."}
       ]
     },
     {
@@ -4315,9 +4315,9 @@ ICA.addUnit({
       q:"Megumi tells Sōta to do his homework before he plays. Which fills the gap? 「＿＿、[宿題]{しゅくだい}をしてね。」",
       options:[
         {t:"[遊]{あそ}んだ[前]{まえ}に", why:"前に always follows the dictionary form, even when the events are in the past."},
-        {t:"[遊]{あそ}ぶの[前]{まえ}に", why:"A verb goes straight before 前に. の is only for nouns: [食事]{しょくじ}の前に."},
-        {t:"[遊]{あそ}ぶ[前]{まえ}に", ok:true, why:"Dictionary form + 前に: “before you play”."},
-        {t:"[遊]{あそ}びます[前]{まえ}に", why:"Inside the sentence, use the plain form. The polite ending goes at the end, if anywhere."}
+        {t:"[遊]{あそ}ぶの[前]{まえ}に", why:"A verb goes directly before 前に. You only need の after nouns: [食事]{しょくじ}の前に."},
+        {t:"[遊]{あそ}ぶ[前]{まえ}に", ok:true, why:"The dictionary form + 前に means “before you play”."},
+        {t:"[遊]{あそ}びます[前]{まえ}に", why:"Inside the sentence, use the plain form. If the sentence is polite, only its ending shows that."}
       ]
     },
     {
@@ -4328,15 +4328,15 @@ ICA.addUnit({
       options:[
         {
           t:"[辞書]{じしょ}を[買]{か}ったで[本屋]{ほんや}",
-          why:"で belonged to [本屋]{ほんや} in [本屋]{ほんや}で[辞書]{じしょ}を[買]{か}った. When that noun moves to the end, its particle goes with it."
+          why:"In [本屋]{ほんや}で[辞書]{じしょ}を[買]{か}った, the で belongs to [本屋]{ほんや}. When that noun moves to the end, its particle disappears."
         },
         {
           t:"[辞書]{じしょ}を[買]{か}った[本屋]{ほんや}",
           ok:true,
-          why:"The clause goes straight before the noun. を stays, but で, which belonged to [本屋]{ほんや}, disappears."
+          why:"The clause goes directly before the noun. を stays, but で belonged to [本屋]{ほんや}, so it disappears."
         },
-        {t:"[辞書]{じしょ}を[買]{か}ったの[本屋]{ほんや}", why:"Nothing comes between the clause and the noun: [買]{か}った[本屋]{ほんや}, not [買]{か}ったの[本屋]{ほんや}."},
-        {t:"[本屋]{ほんや}で[辞書]{じしょ}を[買]{か}った", why:"This is a whole sentence, not a noun. The noun being described goes at the end, after the clause."}
+        {t:"[辞書]{じしょ}を[買]{か}ったの[本屋]{ほんや}", why:"You can’t put anything between the clause and the noun: [買]{か}った[本屋]{ほんや}, not [買]{か}ったの[本屋]{ほんや}."},
+        {t:"[本屋]{ほんや}で[辞書]{じしょ}を[買]{か}った", why:"This is a whole sentence, not a noun. The noun that you’re describing goes at the end, after the clause."}
       ]
     },
     {
@@ -4345,14 +4345,14 @@ ICA.addUnit({
       level:3,
       q:"Rodrigo tells Cheska 「ふみこさんが、ごみは[火曜日]{かようび}に[出]{だ}してって。」 What is he telling her?",
       options:[
-        {t:"He is asking Cheska to put the garbage out on Tuesday", why:"って after 出して passes on someone else’s words: Fumiko is the one asking."},
+        {t:"He is asking Cheska to put the garbage out on Tuesday", why:"With って after 出して, Rodrigo passes on someone else’s words. Fumiko is the one who’s asking."},
         {
           t:"Fumiko asked them to put the garbage out on Tuesdays",
           ok:true,
-          why:"出して is Fumiko’s casual request, and って is casual と[言]{い}っていた: he is passing her words on."
+          why:"出して is Fumiko’s casual request, and って is a casual version of と[言]{い}っていた. So Rodrigo is passing her words on."
         },
-        {t:"Fumiko put the garbage out on Tuesday", why:"出して is a request (“please put it out”), not a report that she did it."},
-        {t:"He thinks Tuesday may be the garbage day", why:"An opinion would be ～と[思]{おも}う. って reports what Fumiko said."}
+        {t:"Fumiko put the garbage out on Tuesday", why:"出して is a request (“please put it out”). It doesn’t say that she did it."},
+        {t:"He thinks Tuesday may be the garbage day", why:"For his own opinion, he’d use ～と[思]{おも}う. With って, he reports what Fumiko said."}
       ]
     },
     {
@@ -4363,11 +4363,11 @@ ICA.addUnit({
       options:[
         {
           t:"「[日本]{にほん}に[来]{き}たとき、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」",
-          why:"た-form + とき means the coming had already happened: she would have studied after arriving in Japan."
+          why:"The た-form + とき means that she had already come. So this says that she studied after arriving in Japan."
         },
-        {t:"「[日本]{にほん}に[来]{く}る[前]{まえ}に、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", ok:true, why:"Dictionary form + 前に puts the two years of study before her move to Japan."},
-        {t:"「[日本]{にほん}に[来]{き}た[後]{あと}で、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"～た後で puts the studying after she came to Japan: the wrong order."},
-        {t:"「[日本]{にほん}に[来]{き}てから、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"～てから also means “after (since) coming to Japan”. She studied in Vietnam, before the move."}
+        {t:"「[日本]{にほん}に[来]{く}る[前]{まえ}に、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", ok:true, why:"With the dictionary form + 前に, the two years of study come before her move to Japan."},
+        {t:"「[日本]{にほん}に[来]{き}た[後]{あと}で、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"With ～た後で, she would have studied after she came to Japan, so the order is wrong."},
+        {t:"「[日本]{にほん}に[来]{き}てから、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"～てから also means “after (since) coming to Japan”, but she studied in Vietnam, before the move."}
       ]
     },
     {
@@ -4376,10 +4376,10 @@ ICA.addUnit({
       level:3,
       q:"Toby asks Kaito 「[富士山]{ふじさん}、[登]{のぼ}ったことある？」 Kaito has never climbed it. Which reply is natural?",
       options:[
-        {t:"「ううん、[一度]{いちど}もない。」", ok:true, why:"ううん is a casual no, and ～たことがない (here just ない) with [一度]{いちど}も says “not even once”."},
-        {t:"「ううん、[登]{のぼ}らない。」", why:"[登]{のぼ}らない says he isn’t going to climb it. It doesn’t answer the question about experience."},
-        {t:"「うん、ない。」", why:"うん means yes. To say no casually, use ううん."},
-        {t:"「ううん、[登]{のぼ}ったことがあった。」", why:"This still says he has climbed it, and it clashes with ううん."}
+        {t:"「ううん、[一度]{いちど}もない。」", ok:true, why:"ううん is a casual “no”. ～たことがない (here just ない) with [一度]{いちど}も means “not even once”."},
+        {t:"「ううん、[登]{のぼ}らない。」", why:"[登]{のぼ}らない means that he isn’t going to climb it. Toby asked whether he has ever done it."},
+        {t:"「うん、ない。」", why:"うん means “yes”. To say “no” casually, use ううん."},
+        {t:"「ううん、[登]{のぼ}ったことがあった。」", why:"This still says that he has climbed it, so it doesn’t fit with ううん (“no”)."}
       ]
     }
   ],
@@ -4972,10 +4972,10 @@ ICA.addUnit({
       level:1,
       q:"What is the plain form of [行]{い}きませんでした (didn’t go)?",
       options:[
-        {t:"行かなかった", ok:true, why:"ませんでした → the ない-form with なかった: 行かない → 行かなかった."},
-        {t:"行かないでした", why:"ない changes like an い-adjective, so its past is なかった, never ないでした."},
-        {t:"行きなかった", why:"The ない-form of a godan verb uses the a-sound: 行か, not 行き."},
-        {t:"行かなかったです", why:"That is a polite form (～なかったです). The plain form has no です."}
+        {t:"行かなかった", ok:true, why:"ませんでした becomes the ない-form in the past: 行かない → 行かなかった."},
+        {t:"行かないでした", why:"ない changes like an い-adjective, so its past is なかった. The form ないでした doesn’t exist."},
+        {t:"行きなかった", why:"For the ない-form, a godan verb uses the a-sound, so you need 行か, not 行き."},
+        {t:"行かなかったです", why:"行かなかったです is a polite form (～なかったです). The plain form has no です."}
       ]
     },
     {
@@ -4984,10 +4984,10 @@ ICA.addUnit({
       level:1,
       q:"[元気]{げんき} is a な-adjective. What is the plain form of [元気]{げんき}です (is well)?",
       options:[
-        {t:"[元気]{げんき}だ", ok:true, why:"な-adjectives change です to だ."},
-        {t:"[元気]{げんき}な", why:"な is used before a noun ([元気]{げんき}な[子]{こ}ども), not at the end of a sentence."},
-        {t:"[元気]{げんき}だった", why:"That is the plain past (“was well”)."},
-        {t:"[元気]{げんき}じゃない", why:"That is the plain negative (“isn’t well”)."}
+        {t:"[元気]{げんき}だ", ok:true, why:"[元気]{げんき} is a な-adjective, so です changes to だ."},
+        {t:"[元気]{げんき}な", why:"You use な before a noun ([元気]{げんき}な[子]{こ}ども), but not at the end of a sentence."},
+        {t:"[元気]{げんき}だった", why:"[元気]{げんき}だった is the plain past (“was well”)."},
+        {t:"[元気]{げんき}じゃない", why:"[元気]{げんき}じゃない is the plain negative (“isn’t well”)."}
       ]
     },
     {
@@ -4996,9 +4996,9 @@ ICA.addUnit({
       level:2,
       q:"What is the plain negative of いい (good)?",
       options:[
-        {t:"よくない", ok:true, why:"いい is irregular: every form except いい itself uses よ."},
-        {t:"いくない", why:"A classic slip. The negative of いい is よくない."},
-        {t:"いいじゃない", why:"じゃない follows nouns and な-adjectives. いい is an い-adjective."},
+        {t:"よくない", ok:true, why:"いい is irregular. Every form except いい itself uses よ."},
+        {t:"いくない", why:"Many learners make this mistake. The negative of いい is よくない."},
+        {t:"いいじゃない", why:"じゃない follows nouns and な-adjectives, but いい is an い-adjective."},
         {t:"よいない", why:"い-adjectives change い to く before ない: よくない."}
       ]
     },
@@ -5008,10 +5008,10 @@ ICA.addUnit({
       level:2,
       q:"Which of these is **not** a correct plain form?",
       options:[
-        {t:"きれいくない", ok:true, why:"This is the wrong one: きれい is a な-adjective, so its negative is きれいじゃない."},
-        {t:"[高]{たか}くない", why:"This form is fine: the plain negative of the い-adjective 高い."},
-        {t:"[静]{しず}かじゃない", why:"This form is fine: the plain negative of the な-adjective [静]{しず}か."},
-        {t:"[来]{こ}ない", why:"This form is fine: the plain negative of [来]{く}る, read こない."}
+        {t:"きれいくない", ok:true, why:"きれい is a な-adjective, so きれいくない is wrong. The negative is きれいじゃない."},
+        {t:"[高]{たか}くない", why:"This form is correct. It’s the plain negative of the い-adjective 高い."},
+        {t:"[静]{しず}かじゃない", why:"This form is correct. It’s the plain negative of the な-adjective [静]{しず}か."},
+        {t:"[来]{こ}ない", why:"This form is correct. It’s the plain negative of [来]{く}る, and you read it こない."}
       ]
     },
     {
@@ -5020,10 +5020,10 @@ ICA.addUnit({
       level:2,
       q:"Rodrigo writes his diary in the plain style. How does he write “I didn’t go to the gym today”?",
       options:[
-        {t:"[今日]{きょう}はジムに[行]{い}かなかった。", ok:true, why:"The plain past negative of 行く, which suits a plain-style diary."},
-        {t:"[今日]{きょう}はジムに[行]{い}かなかったです。", why:"Grammatical, but polite. A plain-style diary leaves out です."},
+        {t:"[今日]{きょう}はジムに[行]{い}かなかった。", ok:true, why:"行かなかった is the plain past negative of 行く, so it suits a plain-style diary."},
+        {t:"[今日]{きょう}はジムに[行]{い}かなかったです。", why:"This is grammatical, but it’s polite. In a plain-style diary, you leave out です."},
         {t:"[今日]{きょう}はジムに[行]{い}きなかった。", why:"The ない-form of 行く is 行かない, so the past is 行かなかった."},
-        {t:"[今日]{きょう}はジムに[行]{い}かないだった。", why:"ない changes like an い-adjective: なかった, never ないだった."}
+        {t:"[今日]{きょう}はジムに[行]{い}かないだった。", why:"ない changes like an い-adjective, so its past is なかった, never ないだった."}
       ]
     },
     {
@@ -5032,10 +5032,10 @@ ICA.addUnit({
       level:2,
       q:"What is the casual (plain) version of the request [待]{ま}ってください (please wait)?",
       options:[
-        {t:"[待]{ま}って", ok:true, why:"A casual request is just the て-form: ちょっと[待]{ま}って (wait a moment)."},
-        {t:"[待]{ま}つください", why:"ください always follows the て-form, and the result is still polite."},
-        {t:"[待]{ま}ってだ", why:"だ doesn’t follow verb forms."},
-        {t:"[待]{ま}った", why:"That is the plain past, “waited”, not a request."}
+        {t:"[待]{ま}って", ok:true, why:"For a casual request, you just use the て-form: ちょっと[待]{ま}って (wait a moment)."},
+        {t:"[待]{ま}つください", why:"ください always follows the て-form, and even then the request would still be polite."},
+        {t:"[待]{ま}ってだ", why:"You can’t put だ after a verb form."},
+        {t:"[待]{ま}った", why:"[待]{ま}った is the plain past, “waited”. It isn’t a request."}
       ]
     },
     {
@@ -5044,10 +5044,10 @@ ICA.addUnit({
       level:3,
       q:"Yến gets a message from Mariya: 「[土曜日]{どようび}、[一緒]{いっしょ}に[映画]{えいが}[見]{み}に[行]{い}かない？」 What is the friend doing?",
       options:[
-        {t:"Inviting Yến to go to a movie together on Saturday", ok:true, why:"～ない？ with a rising voice is the casual form of ～ませんか: an invitation. (In casual messages を often drops out: [映画]{えいが}[見]{み}に = [映画]{えいが}を[見]{み}に. Lesson 5 covers this.)"},
-        {t:"Asking whether Yến didn’t go to a movie on Saturday", why:"That would need a past form, 行かなかった？ ～ない？ about the future is an invitation."},
-        {t:"Saying that she won’t go to a movie on Saturday", why:"The question mark and the rising voice make it an invitation, not a statement."},
-        {t:"Telling Yến not to go to the movie", why:"“Don’t go” would be 行かないで. ～ない？ invites."}
+        {t:"Inviting Yến to go to a movie together on Saturday", ok:true, why:"With a rising voice, ～ない？ is the casual form of ～ませんか, so Mariya is inviting Yến. (In casual messages, を often drops out: [映画]{えいが}[見]{み}に = [映画]{えいが}を[見]{み}に. Lesson 5 covers this.)"},
+        {t:"Asking whether Yến didn’t go to a movie on Saturday", why:"To ask that, Mariya would need a past form, 行かなかった？ When ～ない？ is about the future, it’s an invitation."},
+        {t:"Saying that she won’t go to a movie on Saturday", why:"The question mark stands for a rising voice, so Mariya is inviting Yến. She isn’t making a statement."},
+        {t:"Telling Yến not to go to the movie", why:"“Don’t go” would be 行かないで. With ～ない？, Mariya is inviting Yến."}
       ]
     },
     {
@@ -5056,10 +5056,10 @@ ICA.addUnit({
       level:1,
       q:"Which family of words becomes plain simply by dropping です?",
       options:[
-        {t:"い-adjectives ([高]{たか}いです → [高]{たか}い)", ok:true, why:"An い-adjective can end a sentence by itself; です only adds politeness."},
-        {t:"な-adjectives ([静]{しず}かです → [静]{しず}か)", why:"な-adjectives change です to だ: [静]{しず}かだ."},
-        {t:"Nouns ([学生]{がくせい}です → [学生]{がくせい})", why:"Nouns change です to だ: 学生だ."},
-        {t:"Verbs ([食]{た}べます → [食]{た}べ)", why:"Verbs swap ます for plain endings: 食べる. 食べ alone is the ます stem."}
+        {t:"い-adjectives ([高]{たか}いです → [高]{たか}い)", ok:true, why:"An い-adjective can end a sentence by itself. です only makes it polite."},
+        {t:"な-adjectives ([静]{しず}かです → [静]{しず}か)", why:"With な-adjectives, です changes to だ: [静]{しず}かだ."},
+        {t:"Nouns ([学生]{がくせい}です → [学生]{がくせい})", why:"With nouns, です changes to だ: 学生だ."},
+        {t:"Verbs ([食]{た}べます → [食]{た}べ)", why:"Verbs have their own plain endings in place of ます: 食べる. 食べ alone is only the ます stem."}
       ]
     },
     {
@@ -5068,10 +5068,10 @@ ICA.addUnit({
       level:3,
       q:"Cheska’s plain-style diary has these four sentences. Which one should she change to keep the style consistent?",
       options:[
-        {t:"[昨日]{きのう}は[寒]{さむ}かったです。", ok:true, why:"It ends politely with です. In a plain-style diary: [昨日]{きのう}は[寒]{さむ}かった。"},
-        {t:"[朝]{あさ}、[駅]{えき}まで[歩]{ある}いた。", why:"Plain past of [歩]{ある}く: fine."},
-        {t:"[昼]{ひる}ごはんはカレーだった。", why:"Noun + だった: plain and correct."},
-        {t:"[夜]{よる}はテレビを[見]{み}なかった。", why:"Plain past negative: fine."}
+        {t:"[昨日]{きのう}は[寒]{さむ}かったです。", ok:true, why:"This sentence ends in です, so it’s polite. In a plain-style diary, she’d write [昨日]{きのう}は[寒]{さむ}かった。"},
+        {t:"[朝]{あさ}、[駅]{えき}まで[歩]{ある}いた。", why:"[歩]{ある}いた is the plain past of [歩]{ある}く, so this sentence is fine."},
+        {t:"[昼]{ひる}ごはんはカレーだった。", why:"A noun with だった is plain, so this sentence is fine."},
+        {t:"[夜]{よる}はテレビを[見]{み}なかった。", why:"[見]{み}なかった is the plain past negative, so this sentence is fine."}
       ]
     },
     {
@@ -5080,9 +5080,9 @@ ICA.addUnit({
       level:1,
       q:"What mainly decides whether a Japanese speaker uses plain or polite speech?",
       options:[
-        {t:"The relationship with the listener", ok:true, why:"Closeness and rank (age, position, who joined first) decide the style."},
-        {t:"The topic of the conversation", why:"The same topic can be discussed in either style; it depends on who you are talking to."},
-        {t:"How long the sentence is", why:"Length has nothing to do with it. Short and long sentences can be plain or polite."},
+        {t:"The relationship with the listener", ok:true, why:"Speakers choose the style by how close they are to the listener and by rank (age, position, who joined first)."},
+        {t:"The topic of the conversation", why:"You can talk about the same topic in either style. It depends on who you’re talking to."},
+        {t:"How long the sentence is", why:"The length doesn’t matter. Short and long sentences can both be plain or polite."},
         {t:"Whether the sentence is a question", why:"Questions can be polite ([行]{い}きますか) or plain (行く？)."}
       ]
     },
@@ -5092,10 +5092,10 @@ ICA.addUnit({
       level:2,
       q:"You are in a clothing store and want to ask the salesclerk if they have this shirt in size M. Which is best?",
       options:[
-        {t:"すみません、これのMサイズはありますか。", ok:true, why:"Store staff are outside your circle, so you use polite speech."},
-        {t:"これのMサイズ、ある？", why:"Correct casual Japanese, but too familiar for a salesclerk you don’t know."},
-        {t:"これのMサイズはあるか。", why:"Plain with a bare か: rough, and too familiar for a store."},
-        {t:"これのMサイズはあるですか。", why:"です doesn’t follow a verb. The polite form of ある is あります."}
+        {t:"すみません、これのMサイズはありますか。", ok:true, why:"Store staff are outside your circle, so you speak politely to them."},
+        {t:"これのMサイズ、ある？", why:"This is correct casual Japanese, but it’s too familiar for a salesclerk you don’t know."},
+        {t:"これのMサイズはあるか。", why:"With the plain form and a bare か, this sounds rough and too familiar for a store."},
+        {t:"これのMサイズはあるですか。", why:"You can’t put です after a verb. The polite form of ある is あります."}
       ]
     },
     {
@@ -5105,9 +5105,9 @@ ICA.addUnit({
       q:"Your [先輩]{せんぱい} at work asks you: 「[昼]{ひる}ごはん、もう[食]{た}べた？」 What is the most natural reply?",
       options:[
         {t:"はい、もう食べました。", ok:true, why:"A [先輩]{せんぱい} may speak plainly to you, but you still answer politely."},
-        {t:"うん、食べた。", why:"Correct casual Japanese, but too casual for someone senior at work."},
-        {t:"はい、食べた。", why:"はい is polite, but the sentence still ends in a plain form. To a [先輩]{せんぱい}, end with ました."},
-        {t:"はい、食べましただ。", why:"だ never follows ます forms."}
+        {t:"うん、食べた。", why:"This is correct casual Japanese, but it’s too casual for someone who’s senior to you at work."},
+        {t:"はい、食べた。", why:"はい is polite, but the sentence still ends in a plain form. To a [先輩]{せんぱい}, you’d end it with ました."},
+        {t:"はい、食べましただ。", why:"You can never put だ after a ます form."}
       ]
     },
     {
@@ -5119,11 +5119,11 @@ ICA.addUnit({
         {
           t:"The people in your own circle",
           ok:true,
-          why:"ウチ (inside) is your family, close friends and sometimes your team, the people you treat as “us”: plain speech."
+          why:"ウチ (inside) is your family, your close friends and sometimes your team, the people you call “us”. You use plain speech with them."
         },
-        {t:"Your home, as a building", why:"うち can mean “home”, but in ウチ・ソト it means your own group of people."},
-        {t:"People who are older or senior to you", why:"Age is the separate dial of rank. ウチ is about closeness."},
-        {t:"Strangers and customers", why:"Those are ソト, the outside, who get polite speech."}
+        {t:"Your home, as a building", why:"うち can mean “home”, but when people talk about ウチ and ソト, they mean their own group of people."},
+        {t:"People who are older or senior to you", why:"Age has to do with rank, which is a separate question. ウチ is about how close people are to you."},
+        {t:"Strangers and customers", why:"Strangers and customers are ソト, the outside, and you speak politely to them."}
       ]
     },
     {
@@ -5135,11 +5135,11 @@ ICA.addUnit({
         {
           t:"Start speaking to Rodrigo in plain forms",
           ok:true,
-          why:"Rodrigo has invited him to use casual speech, so switching is natural and friendly."
+          why:"Rodrigo has invited him to speak casually, so it’s natural and friendly to switch."
         },
-        {t:"Speak even more politely, with more keigo", why:"Rodrigo asked for the opposite: casual speech between friends."},
-        {t:"Stop talking to Rodrigo", why:"The invitation is friendly. Nothing here is a problem."},
-        {t:"Only use plain forms in writing", why:"The invitation is about how they talk to each other."}
+        {t:"Speak even more politely, with more keigo", why:"Rodrigo asked for the opposite. He wants them to speak casually, like friends."},
+        {t:"Stop talking to Rodrigo", why:"Rodrigo means this in a friendly way, so there’s no reason to stop talking."},
+        {t:"Only use plain forms in writing", why:"Rodrigo is talking about how they speak to each other, not only about writing."}
       ]
     },
     {
@@ -5148,8 +5148,8 @@ ICA.addUnit({
       level:1,
       q:"Which of these would normally be written in the polite (です・ます) style?",
       options:[
-        {t:"An email to a company about a job", ok:true, why:"Emails to companies, teachers and officials are polite."},
-        {t:"A diary you write only for yourself", why:"A diary is written for yourself, in the plain style."},
+        {t:"An email to a company about a job", ok:true, why:"You write to companies, teachers and officials in the polite style."},
+        {t:"A diary you write only for yourself", why:"You write a diary for yourself, so it’s normally in the plain style."},
         {t:"A news article in a daily newspaper", why:"Newspaper articles are written in the plain style."},
         {t:"The narration of a novel", why:"Novels are usually narrated in the plain style."}
       ]
@@ -5163,14 +5163,14 @@ ICA.addUnit({
         {
           t:"Yes: it ends in ます, and the plain form inside, before から, is normal",
           ok:true,
-          why:"Politeness is decided at the end of the sentence. Plain forms inside are fine."
+          why:"Only the end of the sentence decides whether it’s polite. You can use plain forms inside it."
         },
         {
           t:"No: ある is a plain form, so the sentence is casual",
-          why:"The plain form is inside the sentence, before から. Only the ending decides the style."
+          why:"ある is inside the sentence, before から. Only the ending decides the style."
         },
-        {t:"No: から is only used in casual speech", why:"から (because) is used in both styles."},
-        {t:"Yes, but only if you change ある to あります", why:"ありますから is possible and a little more careful, but the sentence is already polite."}
+        {t:"No: から is only used in casual speech", why:"You can use から (because) in both styles."},
+        {t:"Yes, but only if you change ある to あります", why:"You can say ありますから, and it’s a little more careful, but the sentence is already polite."}
       ]
     },
     {
@@ -5182,10 +5182,10 @@ ICA.addUnit({
         {
           t:"Someone who joined before you",
           ok:true,
-          why:"[先輩]{せんぱい} are seniors by entry: they joined your school, club or workplace before you. You usually speak politely to them."
+          why:"Your [先輩]{せんぱい} joined your school, club or workplace before you did. You usually speak politely to them."
         },
-        {t:"Someone who joined after you", why:"That is a [後輩]{こうはい}, a junior."},
-        {t:"Any teacher at your school or club", why:"Teachers are [先生]{せんせい}. [先輩]{せんぱい} are fellow members who are senior to you."},
+        {t:"Someone who joined after you", why:"Someone who joined after you is your [後輩]{こうはい}, a junior."},
+        {t:"Any teacher at your school or club", why:"Teachers are called [先生]{せんせい}. [先輩]{せんぱい} are members like you, but they’re senior to you."},
         {t:"A customer", why:"Customers are outsiders (ソト), not seniors in your group."}
       ]
     },
@@ -5198,11 +5198,11 @@ ICA.addUnit({
         {
           t:"Polite speech marks distance",
           ok:true,
-          why:"です・ます signals distance or a public situation, so it can feel as if the friend were outside your circle."
+          why:"With です・ます, you show distance or treat the situation as public. So it can feel as if your friend were outside your circle."
         },
-        {t:"Polite speech is ungrammatical between friends", why:"It is grammatical. The issue is the message it sends, not grammar."},
-        {t:"Polite speech is rude", why:"Polite speech is never rude in itself."},
-        {t:"Polite speech sounds childish", why:"No. If anything, it sounds formal and distant."}
+        {t:"Polite speech is ungrammatical between friends", why:"Polite speech is grammatical between friends. It can feel cold because of the message it sends."},
+        {t:"Polite speech is rude", why:"Polite speech is never rude in itself. It just sounds a little distant between close friends."},
+        {t:"Polite speech sounds childish", why:"Polite speech doesn’t sound childish. If anything, it sounds formal and distant."}
       ]
     },
     {
@@ -5211,10 +5211,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the casual contraction of [見]{み}ている (is watching)?",
       options:[
-        {t:"見てる", ok:true, why:"～ている → ～てる: the い drops out."},
-        {t:"見とく", why:"～とく is the contraction of ～ておく (do in advance)."},
-        {t:"見ちゃう", why:"～ちゃう is the contraction of ～てしまう."},
-        {t:"見てた", why:"That is the contraction of 見ていた, the past (“was watching”)."}
+        {t:"見てる", ok:true, why:"The い drops out, so ～ている becomes ～てる."},
+        {t:"見とく", why:"～とく is short for ～ておく, which means doing something in advance."},
+        {t:"見ちゃう", why:"～ちゃう is short for ～てしまう."},
+        {t:"見てた", why:"見てた is short for 見ていた, which is past (“was watching”)."}
       ]
     },
     {
@@ -5223,10 +5223,10 @@ ICA.addUnit({
       level:2,
       q:"A close friend shows you a photo of someone on her phone. How would you most naturally ask her, in casual speech, “Is this person a student?”: この[人]{ひと}、[学生]{がくせい}＿＿",
       options:[
-        {t:"？ (nothing, with a rising voice)", ok:true, why:"Casual questions with a noun drop だ and use rising intonation: この人、学生？"},
+        {t:"？ (nothing, with a rising voice)", ok:true, why:"In a casual question with a noun, you drop だ and let your voice rise: この人、学生？"},
         {t:"だ？", why:"だ makes a firm statement, so it doesn’t fit a casual question."},
         {t:"か？", why:"A bare か after a plain form can sound rough in casual speech."},
-        {t:"ですか？", why:"Correct, but polite. The question asks for the casual version."}
+        {t:"ですか？", why:"This is correct, but it’s polite. The question asks for the casual version."}
       ]
     },
     {
@@ -5235,10 +5235,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “It’s delicious, isn’t it?” casually?",
       options:[
-        {t:"おいしいね。", ok:true, why:"い-adjectives take ね directly."},
+        {t:"おいしいね。", ok:true, why:"おいしい is an い-adjective, so ね follows it directly."},
         {t:"おいしいだね。", why:"い-adjectives never take だ."},
-        {t:"おいしいなね。", why:"な is for な-adjectives before nouns. おいしい takes ね directly."},
-        {t:"おいしいねよ。", why:"The two particles combine only as よね, and here ね alone is what you need."}
+        {t:"おいしいなね。", why:"You use な for な-adjectives before nouns. おいしい takes ね directly."},
+        {t:"おいしいねよ。", why:"These two particles only go together as よね, and here you just need ね."}
       ]
     },
     {
@@ -5247,9 +5247,9 @@ ICA.addUnit({
       level:1,
       q:"Which particle normally stays, even in casual speech?",
       options:[
-        {t:"で, as in [駅]{えき}で[待]{ま}ってる", ok:true, why:"で gives the place of the action. The listener couldn’t guess it, so it stays."},
+        {t:"で, as in [駅]{えき}で[待]{ま}ってる", ok:true, why:"You need で to show where you’re waiting. The listener couldn’t guess it, so it stays."},
         {t:"を, as in [映画]{えいが}を[見]{み}た？", why:"を is one of the particles most often dropped: [映画]{えいが}、見た？"},
-        {t:"は, as in これはおいしい", why:"Topic は (without contrast) is often dropped: これ、おいしい。"},
+        {t:"は, as in これはおいしい", why:"When は marks the topic without any contrast, it’s often dropped: これ、おいしい。"},
         {t:"が, as in [時間]{じかん}がある？", why:"This が is often dropped: 時間、ある？"}
       ]
     },
@@ -5259,9 +5259,9 @@ ICA.addUnit({
       level:2,
       q:"A friend looks at the clock and says: 「もう[帰]{かえ}らなきゃ。」 What does she mean?",
       options:[
-        {t:"“I have to go home now.”", ok:true, why:"～なきゃ is the casual short form of ～なければ (ならない): must."},
-        {t:"“I won’t go home yet.”", why:"～なきゃ isn’t a simple negative. It expresses obligation."},
-        {t:"“I went home already.”", why:"There is no past form here. もう here means “now, already (time to)”."},
+        {t:"“I have to go home now.”", ok:true, why:"～なきゃ is the casual short form of ～なければ (ならない), which means “must”."},
+        {t:"“I won’t go home yet.”", why:"～なきゃ comes from a negative form, but it says that you have to do something."},
+        {t:"“I went home already.”", why:"The sentence has no past form. Here, もう means “now, already (time to)”."},
         {t:"“Let’s go home.”", why:"“Let’s go home” would be the volitional, [帰]{かえ}ろう."}
       ]
     },
@@ -5271,10 +5271,10 @@ ICA.addUnit({
       level:3,
       q:"You ask a friend about the homework, and she says: 「[宿題]{しゅくだい}？もうやっちゃった。」 What does she mean?",
       options:[
-        {t:"She has already finished the homework.", ok:true, why:"やっちゃった = やってしまった: the action is complete. やる is a casual word for する."},
-        {t:"She hasn’t started the homework.", why:"～ちゃった is a completed action, so she has done it."},
-        {t:"She will do it later.", why:"～ちゃった is past and complete. A plan would be non-past."},
-        {t:"She is asking you to do it.", why:"A request would be やって. ～ちゃった describes something done."}
+        {t:"She has already finished the homework.", ok:true, why:"やっちゃった is short for やってしまった, so the action is complete. やる is a casual word for する."},
+        {t:"She hasn’t started the homework.", why:"With ～ちゃった, the action is complete, so she has done it."},
+        {t:"She will do it later.", why:"～ちゃった is past, so the action is complete. For a plan, she’d use a non-past form."},
+        {t:"She is asking you to do it.", why:"If she were asking you, she’d say やって. With ～ちゃった, she says that something is done."}
       ]
     },
     {
@@ -5283,10 +5283,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska says: 「[明日]{あした}のパーティー、[八時]{はちじ}からだよね？」 What is she doing?",
       options:[
-        {t:"Checking something they both know", ok:true, why:"よね seeks confirmation: “The party is from eight, right?”"},
-        {t:"Telling her friend some news about the party", why:"That would be だよ alone. The ね turns it into a check."},
-        {t:"Inviting her friend to the party", why:"An invitation would be [行]{い}かない？ This is a check about the time."},
-        {t:"Refusing to go to the party", why:"Nothing in the sentence refuses. It confirms the start time."}
+        {t:"Checking something they both know", ok:true, why:"With よね, she asks her friend to confirm it: “The party is from eight, right?”"},
+        {t:"Telling her friend some news about the party", why:"For news, she’d use だよ alone. When she adds ね, she’s checking."},
+        {t:"Inviting her friend to the party", why:"To invite her friend, she’d say [行]{い}かない？ Here she’s checking the time."},
+        {t:"Refusing to go to the party", why:"She doesn’t refuse anything. She’s confirming when the party starts."}
       ]
     },
     {
@@ -5298,11 +5298,11 @@ ICA.addUnit({
         {
           t:"It is too casual for a stranger",
           ok:true,
-          why:"The grammar is fine for casual speech, but strangers get polite speech: このバスは[駅]{えき}に行きますか。"
+          why:"The grammar is fine for casual speech, but you speak politely to strangers: このバスは[駅]{えき}に行きますか。"
         },
-        {t:"It needs か at the end, like all questions", why:"Casual questions don’t need か; rising intonation is enough. The problem is the style."},
-        {t:"It needs だ after 行く", why:"Verbs never take だ."},
-        {t:"に can’t be used with 行く", why:"に marks the destination with 行く: [駅]{えき}に行く is correct."}
+        {t:"It needs か at the end, like all questions", why:"A casual question doesn’t need か, because you can let your voice rise. The problem is the style."},
+        {t:"It needs だ after 行く", why:"行く is a verb, and verbs never take だ."},
+        {t:"に can’t be used with 行く", why:"You use に to mark where you’re going with 行く, so [駅]{えき}に行く is correct."}
       ]
     },
     {
@@ -5311,10 +5311,10 @@ ICA.addUnit({
       level:1,
       q:"In casual speech, what does ううん mean?",
       options:[
-        {t:"No", ok:true, why:"ううん is a casual “no”. The short うん is “yes”."},
-        {t:"Yes", why:"Yes is the short うん. ううん, with the extra beat, is “no”."},
-        {t:"I wonder", why:"“I wonder” is ～かな."},
-        {t:"Please", why:"ううん is an answer, not a request."}
+        {t:"No", ok:true, why:"ううん is a casual “no”. The short うん means “yes”."},
+        {t:"Yes", why:"“Yes” is the short うん. ううん has an extra beat and means “no”."},
+        {t:"I wonder", why:"For “I wonder”, you’d use ～かな."},
+        {t:"Please", why:"ううん is an answer to a question. You can’t ask for something with it."}
       ]
     },
     {
@@ -5323,10 +5323,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “the person who came yesterday”?",
       options:[
-        {t:"[昨日]{きのう}[来]{き}た[人]{ひと}", ok:true, why:"Plain past 来た, with the description before the noun."},
-        {t:"[人]{ひと}[昨日]{きのう}[来]{き}た", why:"In Japanese the description comes before the noun."},
-        {t:"[昨日]{きのう}[来]{き}ました[人]{ひと}", why:"Use the plain form inside a describing clause."},
-        {t:"[昨日]{きのう}[来]{く}る[人]{ひと}", why:"来る is non-past (“the person who comes”). Yesterday needs the past 来た."}
+        {t:"[昨日]{きのう}[来]{き}た[人]{ひと}", ok:true, why:"来た is the plain past, and the description comes before the noun."},
+        {t:"[人]{ひと}[昨日]{きのう}[来]{き}た", why:"In Japanese, the description comes before the noun."},
+        {t:"[昨日]{きのう}[来]{き}ました[人]{ひと}", why:"Inside a clause that describes a noun, use the plain form."},
+        {t:"[昨日]{きのう}[来]{く}る[人]{ひと}", why:"来る is non-past (“the person who comes”). For yesterday, you need the past 来た."}
       ]
     },
     {
@@ -5335,10 +5335,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “a quiet room”?",
       options:[
-        {t:"[静]{しず}かな[部屋]{へや}", ok:true, why:"Before a noun, a な-adjective takes な."},
-        {t:"[静]{しず}かだ[部屋]{へや}", why:"だ ends a sentence; before a noun it becomes な."},
-        {t:"[静]{しず}かの[部屋]{へや}", why:"の joins nouns. [静]{しず}か is a な-adjective, so it takes な."},
-        {t:"[静]{しず}かい[部屋]{へや}", why:"[静]{しず}か is not an い-adjective, so there is no い form."}
+        {t:"[静]{しず}かな[部屋]{へや}", ok:true, why:"[静]{しず}か is a な-adjective, so it takes な before a noun."},
+        {t:"[静]{しず}かだ[部屋]{へや}", why:"だ goes at the end of a sentence. Before a noun, it becomes な."},
+        {t:"[静]{しず}かの[部屋]{へや}", why:"You use の to join two nouns. [静]{しず}か is a な-adjective, so it takes な."},
+        {t:"[静]{しず}かい[部屋]{へや}", why:"[静]{しず}か isn’t an い-adjective, so it has no form that ends in い."}
       ]
     },
     {
@@ -5347,10 +5347,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “my older brother, who is a doctor”?",
       options:[
-        {t:"[医者]{いしゃ}の[兄]{あに}", ok:true, why:"Before a noun, a noun’s plain だ becomes の."},
-        {t:"[医者]{いしゃ}な[兄]{あに}", why:"な is for な-adjectives. [医者]{いしゃ} is a noun, so it takes の."},
+        {t:"[医者]{いしゃ}の[兄]{あに}", ok:true, why:"[医者]{いしゃ} is a noun. Before another noun, its plain だ becomes の."},
+        {t:"[医者]{いしゃ}な[兄]{あに}", why:"You use な for な-adjectives. [医者]{いしゃ} is a noun, so it takes の."},
         {t:"[医者]{いしゃ}だ[兄]{あに}", why:"だ can’t stand directly before a noun."},
-        {t:"[医者]{いしゃ}が[兄]{あに}", why:"が would make [医者]{いしゃ} the subject of something. To describe the brother, use の."}
+        {t:"[医者]{いしゃ}が[兄]{あに}", why:"With が, [医者]{いしゃ} would be the subject of something. To describe the brother, use の."}
       ]
     },
     {
@@ -5359,9 +5359,9 @@ ICA.addUnit({
       level:2,
       q:"Which particle fills the gap? [私]{わたし}＿＿[作]{つく}った[料理]{りょうり}をみんなが[食]{た}べました。 (Everyone ate the food I made.)",
       options:[
-        {t:"が", ok:true, why:"The doer inside a describing clause takes が (or の)."},
+        {t:"が", ok:true, why:"Inside a clause that describes a noun, the doer takes が (or の)."},
         {t:"は", why:"は marks the topic of a whole sentence. Inside the clause, the doer takes が."},
-        {t:"を", why:"を marks the object. [私]{わたし} made the food; the food is the object."},
+        {t:"を", why:"を marks the object, and here the food is the object. [私]{わたし} is the person who made it."},
         {t:"で", why:"で marks a place or a means. [私]{わたし} is the person who made the food."}
       ]
     },
@@ -5374,14 +5374,14 @@ ICA.addUnit({
         {
           t:"I bought bread at the store in front of the station.",
           ok:true,
-          why:"[駅]{えき}の前にある describes [店]{みせ}, and the whole phrase takes で (place of the action)."
+          why:"[駅]{えき}の前にある describes [店]{みせ}, and the whole phrase takes で, because the store is where you bought the bread."
         },
         {
           t:"There is a bakery in front of the station.",
           why:"The main verb is [買]{か}いました (bought). ある is inside the clause, describing the store."
         },
-        {t:"I bought bread in front of the station and went to a store.", why:"There is only one action, buying. ある[店]{みせ} means “the store that is”."},
-        {t:"The store in front of the station bought bread.", why:"The store is where the buying happened, marked by で, not the buyer."}
+        {t:"I bought bread in front of the station and went to a store.", why:"There’s only one action in the sentence, which is buying. ある[店]{みせ} means “the store that is”."},
+        {t:"The store in front of the station bought bread.", why:"The store is marked by で, so it’s where the buying happened. The store didn’t buy anything."}
       ]
     },
     {
@@ -5391,9 +5391,9 @@ ICA.addUnit({
       q:"How do you say “a store that used to be famous”?",
       options:[
         {t:"[昔]{むかし}[有名]{ゆうめい}だった[店]{みせ}", ok:true, why:"The plain past だった stays unchanged before a noun."},
-        {t:"[昔]{むかし}[有名]{ゆうめい}でした[店]{みせ}", why:"でした is polite. Use the plain form inside a clause."},
-        {t:"[昔]{むかし}[有名]{ゆうめい}の[店]{みせ}", why:"[有名]{ゆうめい} is a な-adjective, and the past needs だった."},
-        {t:"[昔]{むかし}[有名]{ゆうめい}だ[店]{みせ}", why:"だ can’t stand before a noun, and the meaning needs the past."}
+        {t:"[昔]{むかし}[有名]{ゆうめい}でした[店]{みせ}", why:"でした is polite. Inside a clause that describes a noun, use the plain form."},
+        {t:"[昔]{むかし}[有名]{ゆうめい}の[店]{みせ}", why:"[有名]{ゆうめい} is a な-adjective, so の doesn’t fit, and for the past you need だった."},
+        {t:"[昔]{むかし}[有名]{ゆうめい}だ[店]{みせ}", why:"だ can’t stand before a noun, and “used to be” needs the past."}
       ]
     },
     {
@@ -5402,12 +5402,12 @@ ICA.addUnit({
       level:3,
       q:"Cheska can’t remember the word for “umbrella” (かさ) in a store. Which description works best?",
       options:[
-        {t:"[雨]{あめ}の[日]{ひ}に[使]{つか}うもの", ok:true, why:"“A thing you use on rainy days”: a non-past clause for a general description, then もの."},
-        {t:"もの[雨]{あめ}の[日]{ひ}に[使]{つか}う", why:"The description must come before the noun."},
-        {t:"[雨]{あめ}の[日]{ひ}に[使]{つか}いますもの", why:"Inside the clause, use the plain form [使]{つか}う."},
+        {t:"[雨]{あめ}の[日]{ひ}に[使]{つか}うもの", ok:true, why:"This means “a thing you use on rainy days”. The non-past clause gives a general description, and もの comes after it."},
+        {t:"もの[雨]{あめ}の[日]{ひ}に[使]{つか}う", why:"The description has to come before the noun."},
+        {t:"[雨]{あめ}の[日]{ひ}に[使]{つか}いますもの", why:"Inside a clause that describes a noun, use the plain form [使]{つか}う."},
         {
           t:"[雨]{あめ}の[日]{ひ}に[使]{つか}ったもの",
-          why:"Grammatical, but past: “a thing I used on a rainy day”, one particular occasion. A general description needs the non-past."
+          why:"This is grammatical, but it’s past: “a thing I used on a rainy day”, on one particular occasion. For a general description, you need the non-past."
         }
       ]
     },
@@ -5417,10 +5417,10 @@ ICA.addUnit({
       level:2,
       q:"In 「[先週]{せんしゅう}[友]{とも}だちと[行]{い}ったレストランは[安]{やす}かった。」, which noun is described by the clause?",
       options:[
-        {t:"レストラン", ok:true, why:"行った (plain past) is followed directly by レストラン: “the restaurant I went to with a friend last week”."},
-        {t:"友だち", why:"友だち is inside the clause, marked by と (with)."},
+        {t:"レストラン", ok:true, why:"レストラン comes right after the plain past 行った, so the clause describes it: “the restaurant I went to with a friend last week”."},
+        {t:"友だち", why:"友だち is inside the clause, and と (with) marks it."},
         {t:"[先週]{せんしゅう}", why:"[先週]{せんしゅう} is a time word inside the clause."},
-        {t:"[安]{やす}かった", why:"[安]{やす}かった is the main predicate, not a noun."}
+        {t:"[安]{やす}かった", why:"[安]{やす}かった isn’t a noun. It’s the main predicate of the sentence."}
       ]
     },
     {
@@ -5430,9 +5430,9 @@ ICA.addUnit({
       q:"At a party, Toby asks: 「あそこで[写真]{しゃしん}を[撮]{と}っている[人]{ひと}はだれですか。」 What is he asking?",
       options:[
         {t:"Who is taking photos over there?", ok:true, why:"The clause あそこで[写真]{しゃしん}を[撮]{と}っている describes 人."},
-        {t:"Who took the photos over there?", why:"[撮]{と}っている is ongoing (～ている), and the clause describes a person over there now."},
-        {t:"Who is in that photo?", why:"[写真]{しゃしん} is the object being taken, not a photo someone is in."},
-        {t:"Can I take a photo of that person?", why:"The question word だれ asks who someone is."}
+        {t:"Who took the photos over there?", why:"[撮]{と}っている means that it’s happening now (～ている), so the clause describes a person who’s over there now."},
+        {t:"Who is in that photo?", why:"[写真]{しゃしん} is the object here: the person is taking photos. Toby isn’t asking who is in a photo."},
+        {t:"Can I take a photo of that person?", why:"だれ asks who someone is. Toby isn’t asking for permission."}
       ]
     },
     {
@@ -5441,10 +5441,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the correct ～んです form of [休]{やす}みだ (it’s a day off)?",
       options:[
-        {t:"休みなんです", ok:true, why:"After a noun, だ becomes な before んです."},
-        {t:"休みだんです", why:"だ can’t stay before ん; it becomes な."},
-        {t:"休みんです", why:"Nouns need な before んです."},
-        {t:"休みのんです", why:"の is not added here. Noun + なんです."}
+        {t:"休みなんです", ok:true, why:"休み is a noun, so だ becomes な before んです."},
+        {t:"休みだんです", why:"だ can’t stay before ん. It becomes な."},
+        {t:"休みんです", why:"休み is a noun, so it needs な before んです."},
+        {t:"休みのんです", why:"You don’t add の here. A noun takes なんです."}
       ]
     },
     {
@@ -5453,10 +5453,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “I think it’s convenient”? ([便利]{べんり} is a な-adjective.)",
       options:[
-        {t:"[便利]{べんり}だと[思]{おも}います。", ok:true, why:"な-adjectives keep だ before と."},
-        {t:"[便利]{べんり}と[思]{おも}います。", why:"だ can’t be left out before と[思]{おも}う."},
-        {t:"[便利]{べんり}なと[思]{おも}います。", why:"な is used before nouns and before ～んです, not before と."},
-        {t:"[便利]{べんり}ですと[思]{おも}います。", why:"Use the plain form before と[思]{おも}います. The politeness is at the end."}
+        {t:"[便利]{べんり}だと[思]{おも}います。", ok:true, why:"[便利]{べんり} is a な-adjective, so it keeps だ before と."},
+        {t:"[便利]{べんり}と[思]{おも}います。", why:"[便利]{べんり} is a な-adjective, so you can’t leave out だ before と[思]{おも}う."},
+        {t:"[便利]{べんり}なと[思]{おも}います。", why:"You use な before nouns and before ～んです, but not before と."},
+        {t:"[便利]{べんり}ですと[思]{おも}います。", why:"Use the plain form before と[思]{おも}います. You show politeness at the end."}
       ]
     },
     {
@@ -5465,10 +5465,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska said 「[明日]{あした}は[行]{い}きません」. Report it in your own words: チェスカさんは、[明日]{あした}は＿＿[言]{い}いました。",
       options:[
-        {t:"行かないと", ok:true, why:"ません → the plain ない-form, then と."},
-        {t:"行かないだと", why:"だ follows nouns and な-adjectives only. ない ends in い, like an い-adjective."},
+        {t:"行かないと", ok:true, why:"行きません becomes the plain ない-form 行かない, and then you add と."},
+        {t:"行かないだと", why:"だ only follows nouns and な-adjectives. ない ends in い, like an い-adjective."},
         {t:"行くないと", why:"The ない-form of 行く is 行かない."},
-        {t:"行かなかったと", why:"Past: “she didn’t go”. Cheska was talking about tomorrow, so the non-past stays."}
+        {t:"行かなかったと", why:"行かなかった is past: “she didn’t go”. Cheska was talking about tomorrow, so you keep the non-past."}
       ]
     },
     {
@@ -5477,10 +5477,10 @@ ICA.addUnit({
       level:2,
       q:"Your friend arrives with a bandage on her arm. How do you ask “What happened to your arm?” casually? 「その[腕]{うで}、＿＿」",
       options:[
-        {t:"どうしたの？", ok:true, why:"The casual question form of ～んですか is plain form + の: どうしたの？"},
-        {t:"どうしたなの？", why:"な is only added after nouns and な-adjectives. した is a verb."},
+        {t:"どうしたの？", ok:true, why:"To ask casually for an explanation, you use の after the plain form in place of ～んですか: どうしたの？"},
+        {t:"どうしたなの？", why:"You only add な after nouns and な-adjectives. した is a verb."},
         {t:"どうしただの？", why:"だ doesn’t follow verbs."},
-        {t:"どうしたんだの？", why:"This doubles up the explanatory の. Casual questions use the plain form + の."}
+        {t:"どうしたんだの？", why:"This has the explanatory の twice, because んだ already contains it. In a casual question, use the plain form + の."}
       ]
     },
     {
@@ -5489,10 +5489,10 @@ ICA.addUnit({
       level:1,
       q:"Which question asks for someone’s opinion?",
       options:[
-        {t:"どう[思]{おも}いますか。", ok:true, why:"“What do you think?”: と[思]{おも}う in a question."},
-        {t:"[何]{なん}と[言]{い}いましたか。", why:"“What did they say?”: about words, not opinions."},
-        {t:"[日本語]{にほんご}で[何]{なん}と[言]{い}いますか。", why:"“What is it called in Japanese?”: asking for a word."},
-        {t:"[私]{わたし}もそう[思]{おも}います。", why:"“I think so too”: agreeing, not asking."}
+        {t:"どう[思]{おも}いますか。", ok:true, why:"This means “What do you think?” It uses と[思]{おも}う in a question."},
+        {t:"[何]{なん}と[言]{い}いましたか。", why:"This means “What did they say?” It asks for words, not for an opinion."},
+        {t:"[日本語]{にほんご}で[何]{なん}と[言]{い}いますか。", why:"This means “What is it called in Japanese?” It asks for a word."},
+        {t:"[私]{わたし}もそう[思]{おも}います。", why:"This means “I think so too.” The speaker agrees and doesn’t ask anything."}
       ]
     },
     {
@@ -5504,11 +5504,11 @@ ICA.addUnit({
         {
           t:"She has heard that tomorrow’s test is canceled.",
           ok:true,
-          why:"って is the casual quotation marker: she is passing on what she read or heard."
+          why:"って is the casual way to mark a quote, so she’s passing on what she read or heard."
         },
-        {t:"She is asking whether the test is canceled.", why:"The sentence ends with 。, a statement. って reports what someone else said."},
-        {t:"She wants to cancel the test.", why:"A wish would use ～たい. って reports information."},
-        {t:"She thinks the test will happen.", why:"[中止]{ちゅうし} means “canceled”, so the message is the opposite."}
+        {t:"She is asking whether the test is canceled.", why:"The sentence ends in 。, so it’s a statement. With って, she reports what someone else said."},
+        {t:"She wants to cancel the test.", why:"If she wanted something, she’d use ～たい. With って, she reports information."},
+        {t:"She thinks the test will happen.", why:"[中止]{ちゅうし} means “canceled”, so she’s telling you the opposite."}
       ]
     },
     {
@@ -5517,10 +5517,10 @@ ICA.addUnit({
       level:1,
       q:"どうしたの？ is the casual form of which polite question?",
       options:[
-        {t:"どうしたんですか。", ok:true, why:"Casual ～の？ corresponds to polite ～んですか."},
-        {t:"どうしましょうか。", why:"That means “What shall we do?”, a different question."},
-        {t:"どうですか。", why:"That means “How is it?”"},
-        {t:"どうしてですか。", why:"That means “Why?”"}
+        {t:"どうしたんですか。", ok:true, why:"The casual ～の？ means the same as the polite ～んですか."},
+        {t:"どうしましょうか。", why:"どうしましょうか means “What shall we do?”, which is a different question."},
+        {t:"どうですか。", why:"どうですか means “How is it?”"},
+        {t:"どうしてですか。", why:"どうしてですか means “Why?”"}
       ]
     },
     {
@@ -5532,11 +5532,11 @@ ICA.addUnit({
         {
           t:"The ～んです endings: there is nothing to explain, so plain です・ます would fit better",
           ok:true,
-          why:"In a self-introduction, ～んです sounds as if Rodrigo is answering a question nobody asked. ロドリゴです。メキシコから来ました。 is natural."
+          why:"In a self-introduction, ～んです sounds as if Rodrigo were answering a question that nobody asked. It’s natural to say ロドリゴです。メキシコから来ました。"
         },
-        {t:"よろしくお[願]{ねが}いします is too casual", why:"It is the standard polite closing of a self-introduction."},
+        {t:"よろしくお[願]{ねが}いします is too casual", why:"よろしくお[願]{ねが}いします is the standard polite way to end a self-introduction."},
         {t:"はじめまして is rude", why:"はじめまして is the normal greeting when you meet someone for the first time."},
-        {t:"メキシコから needs が", why:"から (from) is correct. The problem is the ～んです endings."}
+        {t:"メキシコから needs が", why:"から (from) is correct here. The problem is the ～んです endings."}
       ]
     },
     {
@@ -5545,10 +5545,10 @@ ICA.addUnit({
       level:2,
       q:"How do you pass on the message “Aoi was saying she’s busy”?",
       options:[
-        {t:"あおいさんは[忙]{いそが}しいと[言]{い}っていました。", ok:true, why:"い-adjective + と, and ～と[言]{い}っていました for passing on a message."},
+        {t:"あおいさんは[忙]{いそが}しいと[言]{い}っていました。", ok:true, why:"[忙]{いそが}しい is an い-adjective, so と follows it directly. You use ～と[言]{い}っていました to pass on a message."},
         {t:"あおいさんは[忙]{いそが}しいだと[言]{い}っていました。", why:"い-adjectives never take だ."},
-        {t:"あおいさんは[忙]{いそが}しいと[思]{おも}います。", why:"This means “I think Aoi is busy”, your own guess, not her words."},
-        {t:"あおいさんは[忙]{いそが}しいと[言]{い}っていますでした。", why:"ます and でした can’t be combined. The past of [言]{い}っています is [言]{い}っていました."}
+        {t:"あおいさんは[忙]{いそが}しいと[思]{おも}います。", why:"This means “I think Aoi is busy”. It’s your own guess and doesn’t pass on her words."},
+        {t:"あおいさんは[忙]{いそが}しいと[言]{い}っていますでした。", why:"You can’t combine ます and でした. The past of [言]{い}っています is [言]{い}っていました."}
       ]
     },
     {
@@ -5557,10 +5557,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「[沖縄]{おきなわ}に[行]{い}ったことがありますか。」 ask?",
       options:[
-        {t:"Have you ever been to Okinawa?", ok:true, why:"た-form + ことがありますか asks about life experience."},
-        {t:"Did you go to Okinawa on your last trip?", why:"That asks about one event: [沖縄]{おきなわ}に行きましたか. ～たことがある is about ever, at any time."},
-        {t:"Do you sometimes go to Okinawa?", why:"That would be the dictionary form: [沖縄]{おきなわ}に行くことがありますか."},
-        {t:"Are you going to Okinawa?", why:"That would be [沖縄]{おきなわ}に行きますか. 行った is past, and ことがある makes it an experience."}
+        {t:"Have you ever been to Okinawa?", ok:true, why:"With the た-form + ことがありますか, you ask whether someone has ever done something in their life."},
+        {t:"Did you go to Okinawa on your last trip?", why:"To ask about one trip, you’d say [沖縄]{おきなわ}に行きましたか. ～たことがある means “ever”, at any time."},
+        {t:"Do you sometimes go to Okinawa?", why:"To ask about “sometimes”, you’d use the dictionary form: [沖縄]{おきなわ}に行くことがありますか."},
+        {t:"Are you going to Okinawa?", why:"“Are you going to Okinawa?” would be [沖縄]{おきなわ}に行きますか. 行った is past, and with ことがある it’s about an experience."}
       ]
     },
     {
@@ -5571,8 +5571,8 @@ ICA.addUnit({
       options:[
         {t:"[子]{こ}どものとき", ok:true, why:"とき is a noun, so a noun before it takes の."},
         {t:"[子]{こ}どもとき", why:"A noun can’t join とき directly; it needs の."},
-        {t:"[子]{こ}どもなとき", why:"な is for な-adjectives. 子ども is a noun, so の."},
-        {t:"[子]{こ}どもだとき", why:"だ never goes before a noun such as とき. Use の."}
+        {t:"[子]{こ}どもなとき", why:"You use な for な-adjectives. 子ども is a noun, so it takes の."},
+        {t:"[子]{こ}どもだとき", why:"とき is a noun, and だ never goes before a noun. Use の."}
       ]
     },
     {
@@ -5582,9 +5582,9 @@ ICA.addUnit({
       q:"How do you say “When I’m free, I read manga”?",
       options:[
         {t:"[暇]{ひま}なとき、[漫画]{まんが}を[読]{よ}みます。", ok:true, why:"[暇]{ひま} is a な-adjective, so it takes な before とき."},
-        {t:"[暇]{ひま}のとき、[漫画]{まんが}を[読]{よ}みます。", why:"の is for nouns. [暇]{ひま} is a な-adjective: [暇]{ひま}なとき."},
+        {t:"[暇]{ひま}のとき、[漫画]{まんが}を[読]{よ}みます。", why:"You use の for nouns, but [暇]{ひま} is a な-adjective: [暇]{ひま}なとき."},
         {t:"[暇]{ひま}とき、[漫画]{まんが}を[読]{よ}みます。", why:"A な-adjective needs な before a noun: [暇]{ひま}なとき."},
-        {t:"[暇]{ひま}ですとき、[漫画]{まんが}を[読]{よ}みます。", why:"です can’t go before a noun. Use the plain form with な: [暇]{ひま}なとき."}
+        {t:"[暇]{ひま}ですとき、[漫画]{まんが}を[読]{よ}みます。", why:"You can’t put です before a noun. Use the plain form with な: [暇]{ひま}なとき."}
       ]
     },
     {
@@ -5593,10 +5593,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence uses ～たり correctly?",
       options:[
-        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}んだりします。", ok:true, why:"Both items take たり, and します at the end carries the tense and politeness."},
-        {t:"[音楽]{おんがく}を[聞]{き}きたり、[本]{ほん}を[読]{よ}みたりします。", why:"たり is made from the た-form: 聞いた → 聞いたり, 読んだ → 読んだり."},
-        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}みます。", why:"In careful Japanese the second item needs たり too: 読んだりします."},
-        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}んだりです。", why:"The list ends with する (します), not です."}
+        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}んだりします。", ok:true, why:"Both verbs take たり, and します at the end shows the tense and makes the sentence polite."},
+        {t:"[音楽]{おんがく}を[聞]{き}きたり、[本]{ほん}を[読]{よ}みたりします。", why:"You make たり from the た-form: 聞いた → 聞いたり, 読んだ → 読んだり."},
+        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}みます。", why:"In careful Japanese, the second verb needs たり too: 読んだりします."},
+        {t:"[音楽]{おんがく}を[聞]{き}いたり、[本]{ほん}を[読]{よ}んだりです。", why:"A list with たり ends in する (します), not in です."}
       ]
     },
     {
@@ -5605,10 +5605,10 @@ ICA.addUnit({
       level:2,
       q:"It’s 1 p.m. You want to ask a colleague whether she has had lunch yet today. Which question fits?",
       options:[
-        {t:"もう[昼]{ひる}ご[飯]{はん}を[食]{た}べましたか。", ok:true, why:"もう～ましたか asks whether something has happened yet."},
-        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べたことがありますか。", why:"This asks whether she has ever in her life eaten lunch, which sounds very strange."},
-        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べることがありますか。", why:"This asks whether she sometimes eats lunch, not about today."},
-        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べたりしますか。", why:"This asks whether she does things like eating lunch, which doesn’t ask about today either."}
+        {t:"もう[昼]{ひる}ご[飯]{はん}を[食]{た}べましたか。", ok:true, why:"With もう～ましたか, you ask whether something has happened yet."},
+        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べたことがありますか。", why:"This asks whether she has ever eaten lunch in her life, and that sounds very strange."},
+        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べることがありますか。", why:"This asks whether she sometimes eats lunch. It doesn’t ask about today."},
+        {t:"[昼]{ひる}ご[飯]{はん}を[食]{た}べたりしますか。", why:"This asks whether she does things like eating lunch, and that isn’t about today either."}
       ]
     },
     {
@@ -5620,11 +5620,11 @@ ICA.addUnit({
         {
           t:"On the plane, before he arrived in Japan",
           ok:true,
-          why:"来る is in the dictionary form: coming to Japan wasn’t complete yet when he watched the movie."
+          why:"来る is in the dictionary form, so he hadn’t arrived in Japan yet when he watched the movie."
         },
-        {t:"After he arrived in Japan", why:"That would be 日本へ[来]{き}たとき. The dictionary form 来る means he hadn’t arrived yet."},
-        {t:"He hasn’t been to Japan yet", why:"見ました is past, so the trip happened. 来る only shows that he hadn’t arrived when he watched it."},
-        {t:"Every time he flies to Japan", why:"見ました is past and describes one trip. A habit would end in 見ます."}
+        {t:"After he arrived in Japan", why:"“After he arrived” would be 日本へ[来]{き}たとき. The dictionary form 来る means that he hadn’t arrived yet."},
+        {t:"He hasn’t been to Japan yet", why:"見ました is past, so the trip did happen. 来る only shows that he hadn’t arrived when he watched the movie."},
+        {t:"Every time he flies to Japan", why:"見ました is past and describes one trip. If he did this every time, the sentence would end in 見ます."}
       ]
     },
     {
@@ -5633,10 +5633,10 @@ ICA.addUnit({
       level:3,
       q:"Toby says: 「[駅]{えき}に＿＿とき、かいとくんから[電話]{でんわ}がありました。」 Kaito called just after Toby had arrived at the station. What fills the gap?",
       options:[
-        {t:"[着]{つ}いた", ok:true, why:"Toby had already arrived when the call came, so the arrival is complete: the た-form, [着]{つ}いたとき."},
-        {t:"[着]{つ}く", why:"[着]{つ}くとき would mean the call came while Toby was still on his way, before he got there."},
+        {t:"[着]{つ}いた", ok:true, why:"Toby had already arrived when Kaito called. The arrival is complete, so you need the た-form: [着]{つ}いたとき."},
+        {t:"[着]{つ}く", why:"[着]{つ}くとき would mean that Kaito called while Toby was still on his way."},
         {t:"[着]{つ}いて", why:"とき is a noun, so it needs a plain form, not the て-form."},
-        {t:"[着]{つ}きました", why:"ます forms don’t go before とき. Use the plain た-form: [着]{つ}いた."}
+        {t:"[着]{つ}きました", why:"You can’t put a ます form before とき. Use the plain た-form: [着]{つ}いた."}
       ]
     },
     {
@@ -5648,10 +5648,10 @@ ICA.addUnit({
         {
           t:"[先週]{せんしゅう}、[温泉]{おんせん}に行きました。",
           ok:true,
-          why:"[先週]{せんしゅう} pins the trip to one known time, so the simple past fits. ～たことがある is for experience without a specific time."
+          why:"[先週]{せんしゅう} tells us when she went, so the simple past fits. You use ～たことがある for an experience without a definite time."
         },
-        {t:"[先週]{せんしゅう}、[温泉]{おんせん}に行くことがあります。", why:"The dictionary form + ことがある means “sometimes”, which doesn’t fit last week."},
-        {t:"[先週]{せんしゅう}、[温泉]{おんせん}に行ったりします。", why:"します is non-past and たり lists examples; neither fits one trip last week."},
+        {t:"[先週]{せんしゅう}、[温泉]{おんせん}に行くことがあります。", why:"With the dictionary form, ことがある means “sometimes”, and that doesn’t fit last week."},
+        {t:"[先週]{せんしゅう}、[温泉]{おんせん}に行ったりします。", why:"します is non-past, and you use たり to list examples. Neither of them fits one trip last week."},
         {t:"Nothing: the sentence is correct.", why:"With a time word like [先週]{せんしゅう}, ～たことがある sounds unnatural. Use the simple past."}
       ]
     },
@@ -5661,10 +5661,10 @@ ICA.addUnit({
       level:2,
       q:"What does 「[雨]{あめ}が[降]{ふ}ったりやんだりしています。」 mean?",
       options:[
-        {t:"It keeps raining on and off.", ok:true, why:"Two opposite verbs with たり describe something that keeps switching."},
-        {t:"It rained, and then it stopped.", why:"That would be 雨が[降]{ふ}って、やみました: two events in order."},
-        {t:"It has never rained.", why:"There is no ことがない here. たり～たり lists actions."},
-        {t:"It has started to rain.", why:"That would be 雨が[降]{ふ}り[始]{はじ}めました. たり～たり describes switching back and forth."}
+        {t:"It keeps raining on and off.", ok:true, why:"When you use たり with two opposite verbs, it means that something keeps switching back and forth."},
+        {t:"It rained, and then it stopped.", why:"“It rained, and then it stopped” would be 雨が[降]{ふ}って、やみました, with two events in order."},
+        {t:"It has never rained.", why:"For “never”, the sentence would need ことがない. たり～たり lists actions."},
+        {t:"It has started to rain.", why:"“It has started to rain” would be 雨が[降]{ふ}り[始]{はじ}めました. With たり～たり, the rain keeps switching back and forth."}
       ]
     },
     {
@@ -5673,10 +5673,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the correct way to say “before eating”?",
       options:[
-        {t:"[食]{た}べる[前]{まえ}に", ok:true, why:"前 takes the dictionary form."},
-        {t:"[食]{た}べた[前]{まえ}に", why:"The た-form goes with [後]{あと} (after), not 前."},
-        {t:"[食]{た}べの[前]{まえ}に", why:"の follows nouns. A verb goes straight in, in the dictionary form."},
-        {t:"[食]{た}べて[前]{まえ}に", why:"The て-form can’t go before 前."}
+        {t:"[食]{た}べる[前]{まえ}に", ok:true, why:"The verb before 前 is in the dictionary form."},
+        {t:"[食]{た}べた[前]{まえ}に", why:"You use the た-form with [後]{あと} (after), not with 前."},
+        {t:"[食]{た}べの[前]{まえ}に", why:"の follows nouns. A verb goes directly before 前に, in the dictionary form."},
+        {t:"[食]{た}べて[前]{まえ}に", why:"You can’t put the て-form before 前."}
       ]
     },
     {
@@ -5685,13 +5685,13 @@ ICA.addUnit({
       level:1,
       q:"What does 「[三年前]{さんねんまえ}に[日本]{にほん}へ[来]{き}ました。」 mean?",
       options:[
-        {t:"I came to Japan three years ago.", ok:true, why:"A length of time + 前 means “ago”."},
-        {t:"I will come to Japan in three years.", why:"来ました is past, and 前 points back in time."},
+        {t:"I came to Japan three years ago.", ok:true, why:"When 前 follows a length of time, it means “ago”."},
+        {t:"I will come to Japan in three years.", why:"来ました is past, and 前 also points back in time."},
         {
           t:"I came to Japan three years before (something else).",
-          why:"With no other event mentioned, 三年前に means “three years ago”, counting back from now."
+          why:"The sentence doesn’t mention another event, so 三年前に means “three years ago”, counting back from now."
         },
-        {t:"I have been coming to Japan for three years.", why:"That would need a different pattern. 三年前に marks one point: three years ago."}
+        {t:"I have been coming to Japan for three years.", why:"For “I have been coming”, you’d need a different pattern. 三年前に names one point in time, three years ago."}
       ]
     },
     {
@@ -5700,10 +5700,10 @@ ICA.addUnit({
       level:2,
       q:"Yến plans to go shopping tomorrow after her meeting finishes. Which sentence is correct?",
       options:[
-        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わった[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", ok:true, why:"後 takes the た-form, even about the future."},
-        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わる[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"The dictionary form goes with [前]{まえ}, not 後. Use [終]{お}わった後で."},
-        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わって[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"The て-form goes with から ([終]{お}わってから), not with 後で."},
-        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わったの[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"の is only for nouns ([会議]{かいぎ}の後で). After a verb, add 後で directly."}
+        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わった[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", ok:true, why:"後 takes the た-form, even when you’re talking about the future."},
+        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わる[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"You use the dictionary form with [前]{まえ}, not with 後. Say [終]{お}わった後で."},
+        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わって[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"You use the て-form with から ([終]{お}わってから), not with 後で."},
+        {t:"[明日]{あした}、[会議]{かいぎ}が[終]{お}わったの[後]{あと}で、[買]{か}い[物]{もの}に[行]{い}きます。", why:"You only need の after nouns ([会議]{かいぎ}の後で). After a verb, you add 後で directly."}
       ]
     },
     {
@@ -5712,10 +5712,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “It’s Sunday, so the bank is closed”?",
       options:[
-        {t:"[日曜日]{にちようび}なので、[銀行]{ぎんこう}は[休]{やす}みです。", ok:true, why:"A noun takes な before ので."},
+        {t:"[日曜日]{にちようび}なので、[銀行]{ぎんこう}は[休]{やす}みです。", ok:true, why:"[日曜日]{にちようび} is a noun, so it takes な before ので."},
         {t:"[日曜日]{にちようび}ので、[銀行]{ぎんこう}は[休]{やす}みです。", why:"A noun needs な before ので: [日曜日]{にちようび}なので."},
         {t:"[日曜日]{にちようび}だので、[銀行]{ぎんこう}は[休]{やす}みです。", why:"だ becomes な before ので."},
-        {t:"[日曜日]{にちようび}なから、[銀行]{ぎんこう}は[休]{やす}みです。", why:"から takes だ after a noun ([日曜日]{にちようび}だから); な is for ので."}
+        {t:"[日曜日]{にちようび}なから、[銀行]{ぎんこう}は[休]{やす}みです。", why:"After a noun, から takes だ ([日曜日]{にちようび}だから). You only use な with ので."}
       ]
     },
     {
@@ -5724,10 +5724,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence is correct?",
       options:[
-        {t:"[日本]{にほん}へ[来]{き}てから、[二年]{にねん}になります。", ok:true, why:"～てから with a length of time means “since”: it’s been two years since I came."},
+        {t:"[日本]{にほん}へ[来]{き}てから、[二年]{にねん}になります。", ok:true, why:"With a length of time, ～てから means “since”, so this says that it’s been two years since you came."},
         {t:"[日本]{にほん}へ[来]{き}た[後]{あと}で、[二年]{にねん}になります。", why:"後で can’t mean “since”. Use ～てから."},
-        {t:"[日本]{にほん}へ[来]{く}る[前]{まえ}に、[二年]{にねん}になります。", why:"“Before coming, it becomes two years” makes no sense here."},
-        {t:"[日本]{にほん}へ[来]{き}たとき、[二年]{にねん}になります。", why:"とき marks one point in time; it can’t count the time since."}
+        {t:"[日本]{にほん}へ[来]{く}る[前]{まえ}に、[二年]{にねん}になります。", why:"This would mean “Before coming, it becomes two years”, which makes no sense."},
+        {t:"[日本]{にほん}へ[来]{き}たとき、[二年]{にねん}になります。", why:"With とき, you name one point in time. You can’t use it to count the time since then."}
       ]
     },
     {
@@ -5736,9 +5736,9 @@ ICA.addUnit({
       level:2,
       q:"Your teacher asks: 「どうして[遅]{おく}れたんですか。」 Which answer is correct?",
       options:[
-        {t:"[電車]{でんしゃ}が[止]{と}まったからです。", ok:true, why:"から can come before です to answer “why?”."},
-        {t:"[電車]{でんしゃ}が[止]{と}まったのでです。", why:"ので can’t be followed by です. Use からです."},
-        {t:"[電車]{でんしゃ}が[止]{と}まったなのです。", why:"な is only added after nouns and な-adjectives, and this doesn’t give a reason with から or ので."},
+        {t:"[電車]{でんしゃ}が[止]{と}まったからです。", ok:true, why:"When you answer “why?”, you can put から before です."},
+        {t:"[電車]{でんしゃ}が[止]{と}まったのでです。", why:"You can’t put です after ので. Use からです."},
+        {t:"[電車]{でんしゃ}が[止]{と}まったなのです。", why:"You only add な after nouns and な-adjectives. Also, this sentence has no から or ので to show that it’s a reason."},
         {t:"[電車]{でんしゃ}が[止]{と}まるからです。", why:"The train stopped in the past, so use the past form: [止]{と}まったからです."}
       ]
     },
@@ -5748,13 +5748,13 @@ ICA.addUnit({
       level:3,
       q:"Aoi has to miss tomorrow’s seminar because of a family matter. Which sentence in her email to her professor sounds most appropriate?",
       options:[
-        {t:"[家族]{かぞく}の[用事]{ようじ}があるので、[明日]{あした}のゼミを[休]{やす}んでもいいですか。", ok:true, why:"ので gives the reason softly, and the request is polite."},
+        {t:"[家族]{かぞく}の[用事]{ようじ}があるので、[明日]{あした}のゼミを[休]{やす}んでもいいですか。", ok:true, why:"With ので, Aoi gives the reason softly, and the request is polite."},
         {
           t:"[家族]{かぞく}の[用事]{ようじ}があるから、[明日]{あした}のゼミを[休]{やす}みます。",
-          why:"Announcing your absence with から can sound blunt to a professor. ので and a request are safer."
+          why:"If Aoi uses から and just announces the absence, it can sound blunt to a professor. It’s safer to use ので and ask."
         },
-        {t:"[家族]{かぞく}の[用事]{ようじ}だので、[明日]{あした}のゼミを[休]{やす}んでもいいですか。", why:"だ becomes な before ので: [用事]{ようじ}なので. ([用事]{ようじ}がある is more usual anyway.)"},
-        {t:"[家族]{かぞく}の[用事]{ようじ}があるのでです。[明日]{あした}は[休]{やす}みます。", why:"のでです is not a form, and the message announces rather than asks."}
+        {t:"[家族]{かぞく}の[用事]{ようじ}だので、[明日]{あした}のゼミを[休]{やす}んでもいいですか。", why:"だ becomes な before ので: [用事]{ようじ}なので. (People more often say [用事]{ようじ}がある anyway.)"},
+        {t:"[家族]{かぞく}の[用事]{ようじ}があるのでです。[明日]{あした}は[休]{やす}みます。", why:"The form のでです doesn’t exist, and the message announces the absence but doesn’t ask."}
       ]
     },
     {
@@ -5763,10 +5763,10 @@ ICA.addUnit({
       level:3,
       q:"Toby tells Sōta: 「[手]{て}を[洗]{あら}ってから、[食]{た}べてね。」 What is he stressing?",
       options:[
-        {t:"Wash your hands first; don’t eat until you have.", ok:true, why:"～てから stresses the order of steps: X first, then Y."},
-        {t:"Eat first, then wash your hands.", why:"The て-form + から puts washing first."},
-        {t:"You have been eating ever since you washed your hands.", why:"てから means “since” only with a length of time, such as [二年]{にねん}になります."},
-        {t:"Either order is fine.", why:"てから fixes the order: washing comes first."}
+        {t:"Wash your hands first; don’t eat until you have.", ok:true, why:"With ～てから, you stress the order of two steps. You do the first one, and only then the second."},
+        {t:"Eat first, then wash your hands.", why:"[洗]{あら}ってから is the て-form + から, so the washing comes first."},
+        {t:"You have been eating ever since you washed your hands.", why:"てから only means “since” with a length of time, such as [二年]{にねん}になります."},
+        {t:"Either order is fine.", why:"With てから, the order isn’t free. The washing comes first."}
       ]
     },
     {
@@ -5775,10 +5775,10 @@ ICA.addUnit({
       level:1,
       q:"Kaito says: 「[後]{あと}で[電話]{でんわ}する。」 What does he mean?",
       options:[
-        {t:"I’ll call you later.", ok:true, why:"後で on its own means “later”."},
-        {t:"I called you afterwards.", why:"する is non-past, so the call is still to come."},
-        {t:"I’ll call before that.", why:"“Before” would be [前]{まえ}に. 後で means later."},
-        {t:"I’ll call you from behind.", why:"後 here is about time (later), not place."}
+        {t:"I’ll call you later.", ok:true, why:"When 後で stands on its own, it means “later”."},
+        {t:"I called you afterwards.", why:"する is non-past, so he hasn’t called yet."},
+        {t:"I’ll call before that.", why:"“Before” would be [前]{まえ}に, but 後で means “later”."},
+        {t:"I’ll call you from behind.", why:"Here, 後 is about time (later), not about a place."}
       ]
     },
     {
@@ -5787,10 +5787,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito messages a friend: 「[今日]{きょう}、バイト[休]{やす}んだ。」 What is he saying?",
       options:[
-        {t:"“I took the day off from my part-time job today.”", ok:true, why:"休んだ is the plain past of 休む: む → んだ."},
-        {t:"“I’m taking a day off tomorrow.”", why:"休んだ is past, and he says 今日, today."},
-        {t:"“I didn’t take the day off.”", why:"That would be 休まなかった."},
-        {t:"“Please take the day off.”", why:"A casual request would be 休んで, the て-form."}
+        {t:"“I took the day off from my part-time job today.”", ok:true, why:"休んだ is the plain past of 休む, because む changes to んだ."},
+        {t:"“I’m taking a day off tomorrow.”", why:"休んだ is past, and he says 今日, which means “today”."},
+        {t:"“I didn’t take the day off.”", why:"“I didn’t take the day off” would be 休まなかった."},
+        {t:"“Please take the day off.”", why:"For a casual request, he’d use the て-form 休んで."}
       ]
     },
     {
@@ -5799,10 +5799,10 @@ ICA.addUnit({
       level:1,
       q:"What is the plain past of する (do)?",
       options:[
-        {t:"した", ok:true, why:"する is irregular: しない, した, しなかった."},
+        {t:"した", ok:true, why:"する is irregular. Its plain forms are しない, した and しなかった."},
         {t:"すった", why:"する doesn’t follow the godan る → った rule. Its past is した."},
-        {t:"しった", why:"There is no small っ: した."},
-        {t:"しました", why:"That is the polite past. The plain past is した."}
+        {t:"しった", why:"The past of する has no small っ: した."},
+        {t:"しました", why:"しました is the polite past. The plain past is した."}
       ]
     },
     {
@@ -5811,10 +5811,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska writes in her plain-style diary: “The movie wasn’t interesting.” Which is correct?",
       options:[
-        {t:"[映画]{えいが}はおもしろくなかった。", ok:true, why:"おもしろい is an い-adjective: おもしろくない → おもしろくなかった."},
-        {t:"[映画]{えいが}はおもしろいじゃなかった。", why:"じゃなかった is for nouns and な-adjectives. おもしろい is an い-adjective."},
-        {t:"[映画]{えいが}はおもしろくなかったです。", why:"Correct Japanese, but polite. A plain-style diary leaves out です."},
-        {t:"[映画]{えいが}はおもしろくないだった。", why:"ない changes like an い-adjective: なかった, never ないだった."}
+        {t:"[映画]{えいが}はおもしろくなかった。", ok:true, why:"おもしろい is an い-adjective, so おもしろくない becomes おもしろくなかった."},
+        {t:"[映画]{えいが}はおもしろいじゃなかった。", why:"You use じゃなかった for nouns and な-adjectives, but おもしろい is an い-adjective."},
+        {t:"[映画]{えいが}はおもしろくなかったです。", why:"This is correct Japanese, but it’s polite. In a plain-style diary, you leave out です."},
+        {t:"[映画]{えいが}はおもしろくないだった。", why:"ない changes like an い-adjective, so its past is なかった, never ないだった."}
       ]
     },
     {
@@ -5823,10 +5823,10 @@ ICA.addUnit({
       level:2,
       q:"A close friend asks you 「[明日]{あした}、[来]{く}る？」 You aren’t going. Which is a natural casual answer?",
       options:[
-        {t:"ううん、[行]{い}かない。", ok:true, why:"ううん is the casual no, and 行かない is the plain negative."},
-        {t:"いいえ、[行]{い}きません。", why:"Correct, but polite. To a close friend it sounds distant."},
+        {t:"ううん、[行]{い}かない。", ok:true, why:"ううん is the casual “no”, and 行かない is the plain negative."},
+        {t:"いいえ、[行]{い}きません。", why:"This is correct, but it’s polite, so it sounds distant to a close friend."},
         {t:"ううん、[行]{い}かないだ。", why:"Verbs and their ない-forms never take だ."},
-        {t:"ううん、[行]{い}かないか。", why:"This sounds like you are asking yourself something. It doesn’t answer her."}
+        {t:"ううん、[行]{い}かないか。", why:"This sounds as if you were asking yourself something. It doesn’t answer your friend."}
       ]
     },
     {
@@ -5835,10 +5835,10 @@ ICA.addUnit({
       level:1,
       q:"What is the full form of [書]{か}いとく?",
       options:[
-        {t:"書いておく", ok:true, why:"～ておく contracts to ～とく."},
-        {t:"書いている", why:"～ている contracts to ～てる: 書いてる."},
-        {t:"書いてしまう", why:"～てしまう contracts to ～ちゃう: 書いちゃう."},
-        {t:"書かなければ", why:"～なければ contracts to ～なきゃ: 書かなきゃ."}
+        {t:"書いておく", ok:true, why:"In casual speech, ～ておく becomes ～とく."},
+        {t:"書いている", why:"書いている has a different short form: ～ている becomes ～てる, so it’s 書いてる."},
+        {t:"書いてしまう", why:"書いてしまう has a different short form: ～てしまう becomes ～ちゃう, so it’s 書いちゃう."},
+        {t:"書かなければ", why:"書かなければ has a different short form: ～なければ becomes ～なきゃ, so it’s 書かなきゃ."}
       ]
     },
     {
@@ -5848,9 +5848,9 @@ ICA.addUnit({
       q:"Kaito tells a friend: 「[友]{とも}だち＿[映画]{えいが}[見]{み}に[行]{い}く。」 (I’m going to see a movie with a friend.) Which particle fills the gap, and stays even in casual speech?",
       options:[
         {t:"と", ok:true, why:"と means “with”. The listener couldn’t guess it, so it stays."},
-        {t:"は", why:"は would make the friend the topic, and it often drops. “With” needs と."},
-        {t:"を", why:"を marks an object. The friend is a companion: と."},
-        {t:"(nothing)", why:"Without と, nobody would know the friend is going with him."}
+        {t:"は", why:"With は, the friend would be the topic. For “with”, you need と."},
+        {t:"を", why:"を marks an object, but the friend is going along with Kaito, so you need と."},
+        {t:"(nothing)", why:"If Kaito left out と, nobody would know that the friend is going with him."}
       ]
     },
     {
@@ -5859,10 +5859,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the correct ～んです form of [静]{しず}かだ (it’s quiet)?",
       options:[
-        {t:"[静]{しず}かなんです", ok:true, why:"Before ん, the だ of a な-adjective becomes な."},
+        {t:"[静]{しず}かなんです", ok:true, why:"[静]{しず}か is a な-adjective, and its だ becomes な before ん."},
         {t:"[静]{しず}かだんです", why:"だ can’t stay before んです. It becomes な."},
-        {t:"[静]{しず}かんです", why:"A な-adjective needs な before んです."},
-        {t:"[静]{しず}かですんです", why:"Only a plain form goes before んです."}
+        {t:"[静]{しず}かんです", why:"[静]{しず}か is a な-adjective, so it needs な before んです."},
+        {t:"[静]{しず}かですんです", why:"You can only put a plain form before んです."}
       ]
     },
     {
@@ -5871,10 +5871,10 @@ ICA.addUnit({
       level:2,
       q:"A close friend looks tired. Which casual question asks for the story?",
       options:[
-        {t:"[疲]{つか}れたの？", ok:true, why:"The casual partner of ～んですか is の with a rising voice."},
-        {t:"[疲]{つか}れたんですか。", why:"Correct, but polite. With a close friend, の is more natural."},
+        {t:"[疲]{つか}れたの？", ok:true, why:"In casual speech, you use の with a rising voice in place of ～んですか."},
+        {t:"[疲]{つか}れたんですか。", why:"This is correct, but it’s polite. With a close friend, の is more natural."},
         {t:"[疲]{つか}れたか？", why:"A bare か after a plain form sounds rough between friends."},
-        {t:"[疲]{つか}れたなの？", why:"な is only for nouns and な-adjectives. A verb takes の directly."}
+        {t:"[疲]{つか}れたなの？", why:"You only need な after nouns and な-adjectives. A verb takes の directly."}
       ]
     },
     {
@@ -5883,10 +5883,10 @@ ICA.addUnit({
       level:2,
       q:"Aoi said: 「[試験]{しけん}は[簡単]{かんたん}でした。」 How do you pass it on? あおいさんは、[試験]{しけん}は＿＿と[言]{い}っていました。",
       options:[
-        {t:"[簡単]{かんたん}だった", ok:true, why:"Indirect quote in the plain form: でした → だった."},
-        {t:"[簡単]{かんたん}でした", why:"The part before と is in your own words, in the plain form: だった."},
-        {t:"[簡単]{かんたん}な", why:"な goes before a noun or んです, not before と."},
-        {t:"[簡単]{かんたん}だ", why:"Aoi spoke in the past (でした), so the quote keeps the past: だった."}
+        {t:"[簡単]{かんたん}だった", ok:true, why:"In an indirect quote, you use the plain form, so でした becomes だった."},
+        {t:"[簡単]{かんたん}でした", why:"You say the part before と in your own words, so it’s in the plain form: だった."},
+        {t:"[簡単]{かんたん}な", why:"You use な before a noun or んです, but not before と."},
+        {t:"[簡単]{かんたん}だ", why:"Aoi used the past (でした), so you keep the past in the quote: だった."}
       ]
     },
     {
@@ -5895,10 +5895,10 @@ ICA.addUnit({
       level:2,
       q:"You ask a close friend casually: “Have you ever eaten nattō?” Which question fits?",
       options:[
-        {t:"[納豆]{なっとう}、[食]{た}べたことある？", ok:true, why:"た-form + ことある, with が dropped and a rising voice."},
-        {t:"[納豆]{なっとう}、[食]{た}べることある？", why:"The dictionary form + ことある means “do you sometimes eat it?”."},
+        {t:"[納豆]{なっとう}、[食]{た}べたことある？", ok:true, why:"This is the た-form + ことある. が is dropped, and your voice rises at the end."},
+        {t:"[納豆]{なっとう}、[食]{た}べることある？", why:"With the dictionary form, ことある means “do you sometimes eat it?”."},
         {t:"[納豆]{なっとう}、[食]{た}べた？", why:"This asks whether they ate it (today, just now), not whether they ever have."},
-        {t:"[納豆]{なっとう}、[食]{た}べましたことある？", why:"ます forms can’t go before こと."}
+        {t:"[納豆]{なっとう}、[食]{た}べましたことある？", why:"You can’t put a ます form before こと."}
       ]
     },
     {
@@ -5907,9 +5907,9 @@ ICA.addUnit({
       level:1,
       q:"How do you say “when it’s cold”?",
       options:[
-        {t:"[寒]{さむ}いとき", ok:true, why:"An い-adjective goes straight before とき."},
-        {t:"[寒]{さむ}いなとき", why:"な is for な-adjectives. [寒]{さむ}い is an い-adjective."},
-        {t:"[寒]{さむ}いのとき", why:"の is for nouns. [寒]{さむ}い goes straight in."},
+        {t:"[寒]{さむ}いとき", ok:true, why:"[寒]{さむ}い is an い-adjective, so it goes directly before とき."},
+        {t:"[寒]{さむ}いなとき", why:"You use な for な-adjectives, but [寒]{さむ}い is an い-adjective."},
+        {t:"[寒]{さむ}いのとき", why:"You use の for nouns. [寒]{さむ}い is an い-adjective, so it goes directly before とき."},
         {t:"[寒]{さむ}いだとき", why:"だ never follows an い-adjective."}
       ]
     },
@@ -5919,10 +5919,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska turns off the lights as she leaves the house. Which fills the gap? 「[家]{いえ}を＿＿とき、[電気]{でんき}を[消]{け}します。」",
       options:[
-        {t:"[出]{で}る", ok:true, why:"She turns them off before she is out of the house, so leaving isn’t complete: dictionary form."},
-        {t:"[出]{で}た", why:"出たとき would mean once she is already outside."},
-        {t:"[出]{で}て", why:"The て-form can’t go before とき, a noun."},
-        {t:"[出]{で}ます", why:"ます forms don’t go before とき."}
+        {t:"[出]{で}る", ok:true, why:"She turns the lights off before she’s out of the house. Her leaving isn’t complete yet, so you use the dictionary form."},
+        {t:"[出]{で}た", why:"出たとき would mean that she’s already outside."},
+        {t:"[出]{で}て", why:"とき is a noun, so you can’t put the て-form before it."},
+        {t:"[出]{で}ます", why:"You can’t put a ます form before とき."}
       ]
     },
     {
@@ -5931,10 +5931,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “because it’s quiet” with ので?",
       options:[
-        {t:"[静]{しず}かなので", ok:true, why:"A な-adjective takes な before ので."},
+        {t:"[静]{しず}かなので", ok:true, why:"[静]{しず}か is a な-adjective, so it takes な before ので."},
         {t:"[静]{しず}かだので", why:"だ becomes な before ので."},
-        {t:"[静]{しず}かので", why:"A な-adjective needs な before ので."},
-        {t:"[静]{しず}かだなので", why:"Only な: [静]{しず}かなので."}
+        {t:"[静]{しず}かので", why:"[静]{しず}か is a な-adjective, so it needs な before ので."},
+        {t:"[静]{しず}かだなので", why:"You need only な, without だ: [静]{しず}かなので."}
       ]
     },
     {
@@ -5943,10 +5943,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence is correct?",
       options:[
-        {t:"[雨]{あめ}が[降]{ふ}っているので、タクシーで[行]{い}きます。", ok:true, why:"A plain verb form takes ので directly."},
+        {t:"[雨]{あめ}が[降]{ふ}っているので、タクシーで[行]{い}きます。", ok:true, why:"[降]{ふ}っている is a plain verb form, so ので follows it directly."},
         {t:"[雨]{あめ}だので、タクシーで[行]{い}きます。", why:"After a noun, だ becomes な: 雨なので."},
-        {t:"[頭]{あたま}が[痛]{いた}いなので、[休]{やす}みます。", why:"い-adjectives take ので directly: [痛]{いた}いので."},
-        {t:"[雨]{あめ}が[降]{ふ}っているのでです。", why:"ので can’t come before です. To answer “why?”, use ～からです."}
+        {t:"[頭]{あたま}が[痛]{いた}いなので、[休]{やす}みます。", why:"[痛]{いた}い is an い-adjective, so ので follows it directly: [痛]{いた}いので."},
+        {t:"[雨]{あめ}が[降]{ふ}っているのでです。", why:"You can’t put ので before です. To answer “why?”, use ～からです."}
       ]
     },
     {
@@ -5955,10 +5955,10 @@ ICA.addUnit({
       level:3,
       q:"Rodrigo writes a note to Fumiko-san, who owns the house and is much older than him. Which sentence sounds best?",
       options:[
-        {t:"[今日]{きょう}はバイトがあるので、[晩]{ばん}ご[飯]{はん}はいりません。", ok:true, why:"Polite ending, and ので gives the reason softly: right for an older person."},
-        {t:"[今日]{きょう}はバイトがあるから、[晩]{ばん}ご[飯]{はん}いらない。", why:"Plain speech with a dropped particle: too casual for Fumiko."},
+        {t:"[今日]{きょう}はバイトがあるので、[晩]{ばん}ご[飯]{はん}はいりません。", ok:true, why:"The sentence ends politely, and ので gives the reason softly, so it suits an older person like Fumiko."},
+        {t:"[今日]{きょう}はバイトがあるから、[晩]{ばん}ご[飯]{はん}いらない。", why:"This is plain speech with a dropped particle, so it’s too casual for Fumiko."},
         {t:"[今日]{きょう}はバイトがあるので、[晩]{ばん}ご[飯]{はん}はいらないだ。", why:"いらない is a verb form, and verbs never take だ."},
-        {t:"[今日]{きょう}はバイトがあるのでです。", why:"ので can’t come before です."}
+        {t:"[今日]{きょう}はバイトがあるのでです。", why:"You can’t put ので before です."}
       ]
     }
   ]

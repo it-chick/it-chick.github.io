@@ -80,41 +80,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l1-x1", after:1, type:"mcq", q:"Which of these is an economic question, in the sense this lesson uses?", options:[
-      {t:"How should a family share three hours of free time between homework help and rest?", ok:true, why:"Right. Time is scarce and has other uses, so this is a choice under scarcity. No money is needed for a question to be economic."},
-      {t:"How many bones are in the human hand, and what is the name of each of them in medical books?", why:"This is a fact of biology. Nobody has to choose how to use anything scarce."},
-      {t:"Why is the sky blue?", why:"This is a question for physics. It involves no choices about scarce means."},
-      {t:"What is the capital city of Kenya?", why:"This is a fact of geography. There is no choice about using limited resources."}
+      {t:"How should a family share three hours of free time between homework help and rest?", ok:true, why:"Time is scarce and has other uses, so the family has to choose. A question can be economic even if no money is involved."},
+      {t:"How many bones are in the human hand, and what is the name of each of them in medical books?", why:"This is a fact of biology. Nobody has to choose how to use something scarce."},
+      {t:"Why is the sky blue?", why:"This is a question for physics. Nobody has to choose how to use something scarce."},
+      {t:"What is the capital city of Kenya?", why:"This is a fact of geography. It doesn’t involve a choice about limited resources."}
     ]},
     {id:"e2u13-l1-x2", after:2, type:"sort", q:"Is each question mainly about **microeconomics** or **macroeconomics**?", buckets:["Microeconomics","Macroeconomics"], items:[
-      {t:"Why did one bakery raise the price of its bread?", b:0, why:"One firm and one product: a micro question."},
-      {t:"Why did the whole country’s output fall last year?", b:1, why:"Total output of a country is a macro topic."},
-      {t:"How many workers should a rice mill hire?", b:0, why:"A single firm’s decision is micro."},
-      {t:"Why are prices in general rising faster this year?", b:1, why:"Prices in general, or inflation, are a macro topic."},
-      {t:"What happens to rents in one town when a big factory opens?", b:0, why:"One market, housing in one town: micro."},
-      {t:"What share of all adults who want a job cannot find one?", b:1, why:"Unemployment across the whole economy is macro."}
+      {t:"Why did one bakery raise the price of its bread?", b:0, why:"The question is about one firm and one product, so it’s micro."},
+      {t:"Why did the whole country’s output fall last year?", b:1, why:"This is about the total output of a country, so it’s a macro topic."},
+      {t:"How many workers should a rice mill hire?", b:0, why:"One firm has to decide this, so it’s a micro question."},
+      {t:"Why are prices in general rising faster this year?", b:1, why:"The question is about prices in general, or inflation, and this is a macro topic."},
+      {t:"What happens to rents in one town when a big factory opens?", b:0, why:"This is about one market, housing in one town, so it’s micro."},
+      {t:"What share of all adults who want a job cannot find one?", b:1, why:"The question is about unemployment across the whole economy, so it’s macro."}
     ]},
     {id:"e2u13-l1-x3", after:3, type:"mcq", q:"A newspaper says: “The economy punished small shops this year.” What does this lesson suggest you ask first?", options:[
-      {t:"Which people’s choices and which rules led to the change?", ok:true, why:"Right. An economy is made of people’s choices shaped by rules, so ask who did what, under which rules."},
-      {t:"Nothing: the economy is a natural force, like the weather.", why:"Economies are not natural forces. People make them, and rules shape them, so their results can be explained and sometimes changed."},
-      {t:"Which economist is to blame?", why:"Economists study economies; they don’t run them. The question is which choices and rules produced the result."},
-      {t:"Whether small shops are good or bad.", why:"That is a question about values. First, find out what happened and why."}
+      {t:"Which people’s choices and which rules led to the change?", ok:true, why:"An economy is made of people’s choices, and rules shape those choices. So ask who did what, and under which rules."},
+      {t:"Nothing: the economy is a natural force, like the weather.", why:"An economy isn’t a natural force. People make it and rules shape it, so its results can be explained and sometimes changed."},
+      {t:"Which economist is to blame?", why:"Economists study economies, but they don’t run them. Ask which choices and rules led to the result."},
+      {t:"Whether small shops are good or bad.", why:"This is a question about values. First, find out what happened and why."}
     ]},
     {id:"e2u13-l1-x4", after:5, type:"match", q:"Match each question to the unit of this primer that answers it.", pairs:[
-      ["Why does a frost make tomatoes more expensive?","Unit 17: Markets","Prices in one market, set by supply and demand, are the topic of Unit 17."],
-      ["How is a country’s total output measured?","Unit 18: The whole economy","GDP and the measurement of the whole economy are in Unit 18."],
-      ["What does a central bank do?","Unit 19: Money, banks and budgets","Central banks, money and banks are in Unit 19."],
-      ["What is the real cost of a choice?","Unit 16: Scarcity and choice","Opportunity cost is a tool from this unit, Unit 16."]
+      ["Why does a frost make tomatoes more expensive?","Unit 17: Markets","Unit 17 explains how supply and demand set the price in a single market."],
+      ["How is a country’s total output measured?","Unit 18: The whole economy","Unit 18 is about GDP and how the whole economy is measured."],
+      ["What does a central bank do?","Unit 19: Money, banks and budgets","You’ll learn about central banks, money and banks in Unit 19."],
+      ["What is the real cost of a choice?","Unit 16: Scarcity and choice","The real cost of a choice is its opportunity cost, and you learn about it in this unit, Unit 16."]
     ]},
     {id:"e2u13-l1-x5", after:6, type:"spot", q:"Priya wrote this summary after the lesson. Tap each claim that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Economics studies how people choose when resources are scarce.", flag:false, why:"Accurate. This is the textbook definition used in the lesson."},
+      {t:"Economics studies how people choose when resources are scarce.", flag:false, why:"This claim is accurate. The lesson uses this textbook definition."},
       " ",
-      {t:"It only matters when money is involved.", flag:true, why:"Inaccurate. Time, land and attention are scarce too. A choice about time is still an economic choice."},
+      {t:"It only matters when money is involved.", flag:true, why:"This is inaccurate. Time, land and attention are scarce too, so a choice about time is still an economic choice."},
       " ",
-      {t:"Microeconomics looks at single households, firms and markets.", flag:false, why:"Accurate. That is the micro branch."},
+      {t:"Microeconomics looks at single households, firms and markets.", flag:false, why:"This claim is accurate. It describes the micro branch of economics."},
       " ",
-      {t:"Macroeconomics looks at the economy as a whole.", flag:false, why:"Accurate. Growth, inflation and unemployment are macro topics."},
+      {t:"Macroeconomics looks at the economy as a whole.", flag:false, why:"This claim is accurate. Growth, inflation and unemployment are macro topics."},
       " ",
-      {t:"The economy follows natural laws that no rule can change.", flag:true, why:"Inaccurate. Economies are made by people. Laws, customs and trust shape them, and they can change."}
+      {t:"The economy follows natural laws that no rule can change.", flag:true, why:"This is inaccurate. People make economies, and laws, customs and trust shape them, so they can change."}
     ]},
     {id:"e2u13-l1-x6", after:6, type:"explain", q:"A friend says: “Economics is just about money, so it doesn’t matter to me. I’m not rich.” Explain to your friend what economics studies, using one example from their own life that has nothing to do with money.", size:"3–4 sentences", prompt:"Economics is about…", model:"Economics studies how people make choices when resources are scarce, and money is only one of those resources. Time is scarce for everyone, rich or poor. For example, if you have two free hours, you must choose between resting, studying or helping a relative, and choosing one means giving up the others. That is an economic choice, even though no money changes hands.", points:["Defines economics as choice under scarcity", "Says that money is only one scarce resource", "Gives an example without money, such as time", "Shows that choosing one option means giving up another"]}
    ],
@@ -213,31 +213,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l2-x1", after:1, type:"sort", q:"In each situation, is the thing described **scarce** in the economic sense, or **not scarce**?", buckets:["Scarce","Not scarce here"], items:[
-      {t:"Hours of a skilled heart surgeon", b:0, why:"Each hour spent with one patient can’t be spent with another. People want more of it than there is."},
+      {t:"Hours of a skilled heart surgeon", b:0, why:"If the surgeon spends an hour with one patient, they can’t spend it with another. People want more of these hours than there are."},
       {t:"Sand at a building site in a growing city", b:0, why:"Sand is common, but builders want it, it costs work to dig and move, and it has a price."},
-      {t:"Seawater in the middle of the ocean, for a sailor washing the deck", b:1, why:"There is far more than anyone wants to use here, and it costs nothing to take."},
-      {t:"Seats in a popular university course", b:0, why:"More students want places than there are seats, so the places must be shared out somehow."},
-      {t:"Free time for a rich business owner", b:0, why:"Money doesn’t add hours to the day. Their time is scarce too."}
+      {t:"Seawater in the middle of the ocean, for a sailor washing the deck", b:1, why:"There’s far more seawater here than anyone wants to use, and it costs nothing to take."},
+      {t:"Seats in a popular university course", b:0, why:"More students want places than there are seats, so the seats have to be shared out somehow."},
+      {t:"Free time for a rich business owner", b:0, why:"Money doesn’t add hours to the day, so time is scarce for a rich person too."}
     ]},
     {id:"e2u13-l2-x2", after:2, type:"match", q:"Match each resource to its factor of production.", pairs:[
-      ["A fishing boat","Capital","A boat is a tool made to produce other things (fish), so it is capital."],
-      ["The fish in a lake","Land","Natural resources, including fish and water, count as land."],
-      ["A nurse’s working day","Labor","Human work and effort are labor."],
-      ["Starting a new delivery service","Entrepreneurship","Organizing land, labor and capital and taking the risk is entrepreneurship."]
+      ["A fishing boat","Capital","People made the boat to produce something else (fish), so it’s capital."],
+      ["The fish in a lake","Land","In economics, “land” includes all natural resources, such as fish and water."],
+      ["A nurse’s working day","Labor","A nurse’s work and effort count as labor."],
+      ["Starting a new delivery service","Entrepreneurship","Someone who starts a business organizes land, labor and capital and takes the risk. This is called entrepreneurship."]
     ]},
     {id:"e2u13-l2-x3", after:3, type:"number", q:"Tomás has **1,200 pesos** a week for lunches at **60 pesos** each and movie tickets at **150 pesos** each. If he buys **no movie tickets**, how many lunches can he buy?", answer:20, tol:0, unit:"lunches", why:"Divide the budget by the price of a lunch: 1,200 ÷ 60 = **20 lunches**. This is where his budget line meets the lunch axis.", wrongs:[
-      {v:8, tol:0, why:"1,200 ÷ 150 = 8 is the number of movie tickets he could buy with no lunches, not the number of lunches."},
-      {v:72000, tol:0, why:"Multiplying 1,200 × 60 gives a cost, not a quantity. Divide the budget by the price."}
+      {v:8, tol:0, why:"1,200 ÷ 150 = 8 is the number of movie tickets he could buy with no lunches. The question asks for lunches."},
+      {v:72000, tol:0, why:"You multiplied 1,200 × 60. To find how many lunches he can buy, divide the budget by the price."}
     ], hint2:"Divide the whole budget by the price of one lunch."},
-    {id:"e2u13-l2-x4", after:3, type:"number", q:"Same budget: **1,200 pesos**, lunches at **60 pesos**, tickets at **150 pesos**. How many lunches does Tomás give up for **each** movie ticket?", answer:2.5, tol:0.01, unit:"lunches", why:"One ticket costs 150 pesos. 150 ÷ 60 = **2.5 lunches**. That is the trade-off between the two goods on his budget line.", wrongs:[
-      {v:0.4, tol:0.01, why:"60 ÷ 150 = 0.4 is how many tickets one lunch costs. The question asks the other way round."},
-      {v:90, tol:0, why:"150 − 60 = 90 is a difference in pesos, not a number of lunches. Divide the prices."}
+    {id:"e2u13-l2-x4", after:3, type:"number", q:"Same budget: **1,200 pesos**, lunches at **60 pesos**, tickets at **150 pesos**. How many lunches does Tomás give up for **each** movie ticket?", answer:2.5, tol:0.01, unit:"lunches", why:"One ticket costs 150 pesos, and 150 ÷ 60 = **2.5 lunches**. On his budget line, this is the trade-off between the two goods.", wrongs:[
+      {v:0.4, tol:0.01, why:"60 ÷ 150 = 0.4 tells you how many tickets one lunch costs. The question asks how many lunches one ticket costs."},
+      {v:90, tol:0, why:"150 − 60 = 90 is a difference in pesos, not a number of lunches. Divide the prices instead."}
     ]},
     {id:"e2u13-l2-x5", after:5, type:"mcq", q:"After a flood, a town must decide whether to repair the bridge or the market hall first. Which basic economic question is it mainly answering?", options:[
-      {t:"What to produce", ok:true, why:"Right. Choosing which project gets the scarce workers and materials first is a “what” question."},
-      {t:"How to produce", why:"“How” is about methods, such as using local workers or hiring machines. The question here is which project."},
+      {t:"What to produce", ok:true, why:"The town is choosing which project gets the scarce workers and materials first. This is a “what” question."},
+      {t:"How to produce", why:"“How” is about methods, such as using local workers or hiring machines. Here the town is choosing a project."},
       {t:"For whom to produce", why:"“For whom” is about who gets the results. This choice is about which project is built."},
-      {t:"Whether scarcity exists", why:"The town has to choose, which shows that scarcity exists. The question is what to make first."}
+      {t:"Whether scarcity exists", why:"The town has to choose, so we already know that scarcity exists. The question is what to make first."}
     ]},
     {id:"e2u13-l2-x6", after:6, type:"explain", q:"Your cousin says: “Rich countries don’t face scarcity; only poor countries do.” Explain why an economist would disagree. Use an example.", size:"3–4 sentences", prompt:"Scarcity means…", model:"Scarcity means that wants are larger than the means to meet them, not that a country is poor. A rich country also has a limited number of workers, hours, land and machines. Its people still want more hospitals, schools, roads and leisure than it can provide at once. For example, if a rich country trains more doctors, it has fewer people for other jobs, so it still faces trade-offs.", points:["Defines scarcity as wants larger than means", "Says scarcity is different from poverty", "Gives an example of a limited resource in a rich country", "Shows a trade-off that results"]}
    ],
@@ -320,39 +320,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l3-x1", after:1, type:"mcq", q:"Sione has a free afternoon. He can (a) help at his uncle’s shop for 600 pesos, (b) go fishing, or (c) sleep. He ranks them: fishing first, the shop second, sleep third. He goes fishing. What is the opportunity cost?", options:[
-      {t:"The 600 pesos from the shop", ok:true, why:"Right. The shop was his next best option, so the 600 pesos he gives up is the opportunity cost."},
-      {t:"The shop money plus the sleep", why:"He could only have done one other thing. The cost is the next best option, not all the options."},
-      {t:"Nothing, because fishing is free", why:"Fishing costs no money, but it costs him the shop pay he gives up."},
-      {t:"The sleep", why:"Sleep was his third choice. The next best option was the shop."}
+      {t:"The 600 pesos from the shop", ok:true, why:"The shop was Sione’s next best option. The 600 pesos he gives up there are the opportunity cost."},
+      {t:"The shop money plus the sleep", why:"Sione could have done only one other thing. Count the next best option, not all of them."},
+      {t:"Nothing, because fishing is free", why:"Fishing costs no money, but Sione gives up the pay from the shop."},
+      {t:"The sleep", why:"Sleep was only Sione’s third choice. His next best option was the shop."}
     ]},
-    {id:"e2u13-l3-x2", after:2, type:"number", q:"Wanjiru is deciding whether to take a 6-month course. Fees are **50,000 shillings**, books **8,000 shillings**, and she would give up a part-time job paying **12,000 shillings a month**. Her rent, **20,000 shillings a month**, stays the same either way. What is the full opportunity cost of the course, in shillings?", answer:130000, tol:0, unit:"shillings", why:"Count only the costs the choice changes. Fees and books: 50,000 + 8,000 = 58,000. Lost pay: 12,000 × 6 = 72,000. Total: 58,000 + 72,000 = **130,000 shillings**. Rent is left out, because she pays it either way.", wrongs:[
-      {v:58000, tol:0, why:"This counts only the money she pays. It leaves out the 72,000 shillings of pay she gives up."},
-      {v:250000, tol:0, why:"This adds the rent (20,000 × 6 = 120,000). She pays rent whether she studies or not, so it isn’t a cost of the course."},
-      {v:70000, tol:0, why:"This adds only one month of lost pay. The course lasts 6 months: 12,000 × 6 = 72,000."}
+    {id:"e2u13-l3-x2", after:2, type:"number", q:"Wanjiru is deciding whether to take a 6-month course. Fees are **50,000 shillings**, books **8,000 shillings**, and she would give up a part-time job paying **12,000 shillings a month**. Her rent, **20,000 shillings a month**, stays the same either way. What is the full opportunity cost of the course, in shillings?", answer:130000, tol:0, unit:"shillings", why:"Count only the costs that change with the choice. Fees and books are 50,000 + 8,000 = 58,000. The lost pay is 12,000 × 6 = 72,000. Together that’s 58,000 + 72,000 = **130,000 shillings**. She pays the rent either way, so leave it out.", wrongs:[
+      {v:58000, tol:0, why:"You counted only the money she pays. She also gives up 72,000 shillings of pay."},
+      {v:250000, tol:0, why:"You added the rent (20,000 × 6 = 120,000). She pays rent whether she studies or not, so it isn’t a cost of the course."},
+      {v:70000, tol:0, why:"You added only one month of lost pay. The course lasts 6 months, so it’s 12,000 × 6 = 72,000."}
     ]},
     {id:"e2u13-l3-x3", after:3, type:"sort", q:"For each decision about the **future**, is the cost described a **sunk cost** or a **cost that still matters**?", buckets:["Sunk cost","Still matters"], items:[
-      {t:"The 3,000 rupees already paid for a gym year that can’t be refunded", b:0, why:"It is spent whatever you do now, so it is sunk."},
-      {t:"The 1,000 rupees a month a new phone plan would cost from now on", b:1, why:"You pay it only if you choose the plan, so it matters."},
-      {t:"Two years of work already put into a failing project", b:0, why:"That work can’t be recovered. Only the future costs and benefits of the project matter now."},
-      {t:"The wages you would give up by quitting your job to study next year", b:1, why:"This is a future cost that depends on your choice, so it matters."},
-      {t:"A deposit that the landlord will return if you leave", b:1, why:"It can be recovered, so it isn’t sunk. Whether you get it back can depend on what you choose."}
+      {t:"The 3,000 rupees already paid for a gym year that can’t be refunded", b:0, why:"The money is gone whatever you do now, so it’s a sunk cost."},
+      {t:"The 1,000 rupees a month a new phone plan would cost from now on", b:1, why:"You pay this only if you choose the plan, so it still matters."},
+      {t:"Two years of work already put into a failing project", b:0, why:"Nobody can get that work back. Now only the future costs and benefits of the project matter."},
+      {t:"The wages you would give up by quitting your job to study next year", b:1, why:"This cost is in the future and depends on your choice, so it matters."},
+      {t:"A deposit that the landlord will return if you leave", b:1, why:"You can get the deposit back, so it isn’t sunk. Whether you do can depend on what you choose."}
     ]},
     {id:"e2u13-l3-x4", after:4, type:"mcq", q:"A government spends its whole road budget on one large highway. Which is the opportunity cost?", options:[
-      {t:"The best other use of that money, for example many smaller rural roads", ok:true, why:"Right. The opportunity cost is the next best project the same money could have paid for."},
-      {t:"The price of the highway only", why:"The price is the money spent. The opportunity cost is what that money could otherwise have done."},
-      {t:"Nothing, because governments can always borrow more", why:"Borrowing has costs too, and the budget for this year is still limited."},
-      {t:"Every possible project in the country added together, such as schools and hospitals", why:"The money could only have paid for one alternative. Only the next best counts."}
+      {t:"The best other use of that money, for example many smaller rural roads", ok:true, why:"The opportunity cost is the next best project that the government could have paid for with the same money."},
+      {t:"The price of the highway only", why:"The price is the money the government spends. The opportunity cost is what it could have done with that money instead."},
+      {t:"Nothing, because governments can always borrow more", why:"Borrowing has costs too, and this year’s budget is still limited."},
+      {t:"Every possible project in the country added together, such as schools and hospitals", why:"The money could have paid for only one alternative, so only the next best one counts."}
     ]},
     {id:"e2u13-l3-x5", after:5, type:"spot", q:"Tap each sentence in this blog post that gets opportunity cost **wrong**.", ask:"wrong", parts:[
-      {t:"The festival is free, so going costs nothing.", flag:true, why:"Wrong. It costs the time and the best other use of that time, and someone pays for the festival."},
+      {t:"The festival is free, so going costs nothing.", flag:true, why:"This is wrong. Going costs you time, and you could have used that time for something else. Someone also pays for the festival."},
       " ",
-      {t:"If you skip a paid shift to go, the lost pay is part of the cost.", flag:false, why:"Correct. Pay you give up is an opportunity cost."},
+      {t:"If you skip a paid shift to go, the lost pay is part of the cost.", flag:false, why:"This sentence gets it right. The pay you give up is an opportunity cost."},
       " ",
-      {t:"You already bought the bus pass, so that money shouldn’t decide whether you go.", flag:false, why:"Correct. The bus pass is a sunk cost."},
+      {t:"You already bought the bus pass, so that money shouldn’t decide whether you go.", flag:false, why:"This sentence gets it right. You’ve already paid for the bus pass, so it’s a sunk cost."},
       " ",
-      {t:"The cost of going is the shift plus everything else you might have done that day.", flag:true, why:"Wrong. Only the next best alternative counts, not all of them added together."},
+      {t:"The cost of going is the shift plus everything else you might have done that day.", flag:true, why:"This is wrong. Only the next best alternative counts, not all of them added together."},
       " ",
-      {t:"An hour costs more for someone with many offers of paid work.", flag:false, why:"Correct. Their best other use of the hour is worth more."}
+      {t:"An hour costs more for someone with many offers of paid work.", flag:false, why:"This sentence gets it right. If you have many offers of paid work, the best other use of your hour is worth more."}
     ]},
     {id:"e2u13-l3-x6", after:6, type:"explain", q:"Oluwaseun has paid 20,000 naira for a non-refundable training course. Halfway through, he gets a job offer that starts next week and clashes with the course. A friend says: “You can’t take the job, or you’ll waste the 20,000 naira.” Explain how an economist would think about this choice.", size:"3–5 sentences", prompt:"The 20,000 naira is…", model:"The 20,000 naira is a sunk cost: it is already paid and can’t be recovered, whatever he decides. So it shouldn’t be a reason to stay on the course. He should compare the future: the benefit of finishing the course against the benefit of the job, including its pay. The opportunity cost of staying on the course is the job he gives up. If the job is worth more to him from now on, taking it is the better choice.", points:["Names the 20,000 naira as a sunk cost", "Says that sunk costs shouldn’t decide the choice", "Compares the future benefits of each option", "Identifies the job as the opportunity cost of staying"]}
    ],
@@ -447,32 +447,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l4-x1", after:0, type:"sort", q:"Is each choice an **all-or-nothing** choice, or a choice **at the margin**?", buckets:["At the margin","All or nothing"], items:[
-      {t:"Whether to study one more hour tonight", b:0, why:"It is about one more unit of something you are already doing."},
-      {t:"Whether a factory adds one more night shift", b:0, why:"The factory already runs; this is one more step."},
-      {t:"Whether to move to another country or stay", b:1, why:"This is a big either-or choice. It isn’t about one more small unit."},
-      {t:"Whether a town adds one more bus to a route", b:0, why:"The route already exists; one more bus is a marginal change."},
-      {t:"Whether to have surgery or not", b:1, why:"This is a yes-or-no choice, not a small step up or down."}
+      {t:"Whether to study one more hour tonight", b:0, why:"You’re already studying, and the question is whether to add one more hour."},
+      {t:"Whether a factory adds one more night shift", b:0, why:"The factory already runs, so it’s only deciding whether to take one more step."},
+      {t:"Whether to move to another country or stay", b:1, why:"This is a big choice between two options. It isn’t about one more small unit."},
+      {t:"Whether a town adds one more bus to a route", b:0, why:"The route already exists, so one more bus is a marginal change."},
+      {t:"Whether to have surgery or not", b:1, why:"You either have surgery or you don’t. You can’t take a small step up or down."}
     ]},
-    {id:"e2u13-l4-x2", after:1, type:"number", q:"A small bakery can bake extra batches of bread in the evening. Each batch costs **1,500 rupees** in flour, power and pay. The extra money from batches 1, 2, 3 and 4 would be **2,600**, **2,000**, **1,400** and **900 rupees**. How many extra batches should it bake?", answer:2, tol:0, unit:"batches", why:"Compare each batch with its cost of 1,500 rupees. Batch 1: 2,600 > 1,500, yes. Batch 2: 2,000 > 1,500, yes. Batch 3: 1,400 < 1,500, no. So bake **2 batches**.", wrongs:[
-      {v:3, tol:0, why:"The third batch brings 1,400 rupees but costs 1,500, so it loses money. Stop before it."},
+    {id:"e2u13-l4-x2", after:1, type:"number", q:"A small bakery can bake extra batches of bread in the evening. Each batch costs **1,500 rupees** in flour, power and pay. The extra money from batches 1, 2, 3 and 4 would be **2,600**, **2,000**, **1,400** and **900 rupees**. How many extra batches should it bake?", answer:2, tol:0, unit:"batches", why:"Compare each batch with its cost of 1,500 rupees. Batch 1 brings in 2,600 and batch 2 brings in 2,000, so both are worth baking. Batch 3 brings in only 1,400, which is less than it costs. So the bakery should bake **2 batches**.", wrongs:[
+      {v:3, tol:0, why:"The third batch brings in 1,400 rupees but costs 1,500, so it loses money. Stop before it."},
       {v:4, tol:0, why:"Batches 3 and 4 both cost more than they bring in. Compare each batch on its own."},
-      {v:1, tol:0, why:"The second batch brings 2,000 rupees, which is more than its 1,500 cost, so it is still worth baking."}
+      {v:1, tol:0, why:"The second batch brings in 2,000 rupees and costs only 1,500, so it’s still worth baking."}
     ]},
     {id:"e2u13-l4-x3", after:2, type:"mcq", q:"Hana eats one bowl of rice and is still hungry. After her third bowl, a fourth gives her almost no pleasure. Which idea does this show?", options:[
-      {t:"Diminishing marginal utility", ok:true, why:"Right. Each extra bowl adds less satisfaction than the one before."},
-      {t:"Sunk cost", why:"A sunk cost is money already spent that can’t be recovered. Nothing here is about past spending."},
-      {t:"Scarcity has ended", why:"Rice is still scarce. Her extra satisfaction from one more bowl is what has fallen."},
+      {t:"Diminishing marginal utility", ok:true, why:"Each extra bowl gives Hana less satisfaction than the one before."},
+      {t:"Sunk cost", why:"A sunk cost is money that you’ve already spent and can’t get back. This example isn’t about past spending."},
+      {t:"Scarcity has ended", why:"Rice is still scarce. But one more bowl now gives Hana less extra satisfaction."},
       {t:"The law of demand", why:"That law links price and quantity bought (Unit 17). This example is about her satisfaction from each extra bowl."}
     ]},
-    {id:"e2u13-l4-x4", after:3, type:"number", q:"A delivery firm hires workers one at a time. Deliveries per day: **1 worker: 40**, **2 workers: 70**, **3 workers: 90**, **4 workers: 100**. How many **extra** deliveries does the **4th** worker add?", answer:10, tol:0, unit:"deliveries", why:"Marginal product of the 4th worker = deliveries with 4 workers − deliveries with 3 = 100 − 90 = **10**. The average is 100 ÷ 4 = 25, much higher than what the 4th worker adds.", wrongs:[
-      {v:25, tol:0, why:"25 is the average per worker (100 ÷ 4). The question asks what the 4th worker adds: 100 − 90."},
+    {id:"e2u13-l4-x4", after:3, type:"number", q:"A delivery firm hires workers one at a time. Deliveries per day: **1 worker: 40**, **2 workers: 70**, **3 workers: 90**, **4 workers: 100**. How many **extra** deliveries does the **4th** worker add?", answer:10, tol:0, unit:"deliveries", why:"With 4 workers there are 100 deliveries, and with 3 there are 90. So the marginal product of the 4th worker is 100 − 90 = **10**. The average is 100 ÷ 4 = 25, which is much higher than what the 4th worker adds.", wrongs:[
+      {v:25, tol:0, why:"25 is the average per worker (100 ÷ 4). The question asks what the 4th worker adds, so work out 100 − 90."},
       {v:100, tol:0, why:"100 is the total with all 4 workers. Subtract the total with 3 workers."}
     ]},
     {id:"e2u13-l4-x5", after:4, type:"mcq", q:"In a dry region, a family pays more for a tank of drinking water than for a small piece of gold jewelry. What does this show about the water–diamond puzzle?", options:[
-      {t:"The price of one more unit depends on how scarce it is where you are", ok:true, why:"Right. Where water is very scarce, one more unit has high marginal value, so its price can be high."},
-      {t:"Water is always more expensive than gold", why:"In most places water is far cheaper. The difference here comes from local scarcity."},
-      {t:"Prices have nothing to do with how useful a good is to the people who buy it", why:"Usefulness matters, but through the value of one more unit, which depends on how much is already there."},
-      {t:"The family made an irrational choice", why:"When water is scarce, one more tank is worth a lot to them. The choice makes sense at the margin."}
+      {t:"The price of one more unit depends on how scarce it is where you are", ok:true, why:"Water is very scarce in this region, so one more tank has a high marginal value and its price can be high."},
+      {t:"Water is always more expensive than gold", why:"In most places, water is far cheaper than gold. The price is different here because water is scarce in this region."},
+      {t:"Prices have nothing to do with how useful a good is to the people who buy it", why:"Usefulness does matter. But the price depends on how useful one more unit is, and that depends on how much people already have."},
+      {t:"The family made an irrational choice", why:"Water is scarce there, so one more tank is worth a lot to the family. At the margin, their choice makes sense."}
     ]},
     {id:"e2u13-l4-x6", after:6, type:"explain", q:"A school director says: “Our first extra teacher raised test scores a lot, so let’s hire ten more.” Explain, using marginal thinking, what the director should ask before hiring.", size:"3–4 sentences", prompt:"The director should compare…", model:"The director should compare the marginal benefit and marginal cost of each extra teacher, one at a time. The first teacher may have helped a lot because classes were very large, but each extra teacher is likely to add less, because of diminishing returns. So the question is what the next teacher would add to learning, compared with the cost of hiring them. The school should keep hiring only while that extra benefit is at least as large as the extra cost.", points:["Compares marginal benefit with marginal cost", "Says that each extra teacher may add less (diminishing returns)", "Says that the first teacher’s large effect doesn’t predict the next one’s", "Says to stop when the extra cost is bigger than the extra benefit"]}
    ],
@@ -568,34 +568,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l5-x1", after:1, type:"sort", q:"What **kind** of incentive does each example use most?", buckets:["Money","Social","Moral"], items:[
-      {t:"A discount for customers who bring their own cup", b:0, why:"It changes the price, so it is a money incentive."},
-      {t:"A sign in a hotel room: “Most guests in this room reuse their towels”", b:1, why:"It tells you what others do, which works through social pressure."},
-      {t:"A neighborhood board that names the households that recycle most", b:1, why:"Public praise works through how others see you."},
-      {t:"A poster asking, “Would you want your child to breathe this smoke?”", b:2, why:"It appeals to your conscience and how you see yourself."},
-      {t:"A fine for parking on the pavement", b:0, why:"A fine changes the money cost of the choice."}
+      {t:"A discount for customers who bring their own cup", b:0, why:"The discount changes the price, so it’s a money incentive."},
+      {t:"A sign in a hotel room: “Most guests in this room reuse their towels”", b:1, why:"The sign tells you what other guests do. It works through social pressure."},
+      {t:"A neighborhood board that names the households that recycle most", b:1, why:"Public praise works because people care how others see them."},
+      {t:"A poster asking, “Would you want your child to breathe this smoke?”", b:2, why:"The poster appeals to your conscience and to how you see yourself."},
+      {t:"A fine for parking on the pavement", b:0, why:"A fine makes the choice cost more money."}
     ]},
     {id:"e2u13-l5-x2", after:2, type:"mcq", q:"A city makes the center’s parking fees much higher. Which response is an **unintended consequence**?", options:[
-      {t:"Shops just outside the center see their parking spaces fill up", ok:true, why:"Right. Drivers moved to the nearest free spaces. The city didn’t plan this side effect."},
-      {t:"Fewer people drive into the center", why:"That is the intended effect of higher fees."},
-      {t:"More people take the bus or the train to the center instead of driving", why:"That is part of what the city intended."},
-      {t:"The city collects parking fees", why:"Collecting fees is part of the plan, not a side effect."}
+      {t:"Shops just outside the center see their parking spaces fill up", ok:true, why:"Drivers moved to the nearest free spaces. The city hadn’t planned this side effect."},
+      {t:"Fewer people drive into the center", why:"The city wanted this to happen when it raised the fees."},
+      {t:"More people take the bus or the train to the center instead of driving", why:"The city wanted more people to do this, so it’s an intended effect."},
+      {t:"The city collects parking fees", why:"The city planned to collect the fees, so this isn’t a side effect."}
     ]},
     {id:"e2u13-l5-x3", after:3, type:"match", q:"Match each case to what went wrong.", pairs:[
-      ["Hanoi, 1902: reward for rat tails","Rewarded a sign of success, not the goal","Tails were easy to count, but they didn’t mean fewer rats."],
-      ["Israeli day-care centers: a small fine for lateness","Money pushed out a sense of duty","The fine felt like a price, so parents felt less guilty about being late."],
-      ["Mexico City: a one-day-a-week driving ban","People found another way around","Some households bought an extra, often older and dirtier, car."]
+      ["Hanoi, 1902: reward for rat tails","Rewarded a sign of success, not the goal","People could easily count tails, but more tails didn’t mean fewer rats."],
+      ["Israeli day-care centers: a small fine for lateness","Money pushed out a sense of duty","The fine felt like a price for being late, so parents felt less guilty about it."],
+      ["Mexico City: a one-day-a-week driving ban","People found another way around","Some households bought an extra car, which was often older and dirtier."]
     ]},
     {id:"e2u13-l5-x4", after:4, type:"mcq", q:"A government pays farmers for every tree they plant. A year later, many trees have been planted, but few are still alive. What is the best explanation?", options:[
-      {t:"The reward was for planting, not for trees that survive, so the incentive rewarded the wrong thing", ok:true, why:"Right. The measure (trees planted) was easy to count, but the goal was living trees. A better design would pay for trees that survive."},
-      {t:"Farmers don’t respond to incentives", why:"They did respond: many trees were planted. The incentive pointed them at the wrong target."},
-      {t:"Trees are not scarce", why:"This doesn’t explain why few survived. The reward design does."},
-      {t:"The program proves that incentives never work, because farmers will always find a way around the rules", why:"It shows a weak design. Paying for surviving trees might work better."}
+      {t:"The reward was for planting, not for trees that survive, so the incentive rewarded the wrong thing", ok:true, why:"It was easy to count the trees planted, but the government wanted living trees. It would have been better to pay for trees that survive."},
+      {t:"Farmers don’t respond to incentives", why:"The farmers did respond, because they planted many trees. But the incentive pointed them at the wrong target."},
+      {t:"Trees are not scarce", why:"This doesn’t explain why so few trees survived. The way the reward was designed does."},
+      {t:"The program proves that incentives never work, because farmers will always find a way around the rules", why:"The program was badly designed, but that doesn’t mean incentives never work. Paying for surviving trees might work better."}
     ]},
     {id:"e2u13-l5-x5", after:5, type:"order", q:"Put the steps for checking a new incentive in a sensible order.", items:[
-      {t:"Say exactly what is rewarded or punished", why:"First be clear about what the rule pays for or penalizes."},
-      {t:"Ask whether that is the real goal or only a sign of it", why:"Next, check that the reward is tied to the goal itself."},
-      {t:"Find the cheapest way someone could get the reward", why:"Then look for ways to hit the target without reaching the goal."},
-      {t:"Test it on a small scale and check the results", why:"Finally, try it small and check before using it everywhere."}
+      {t:"Say exactly what is rewarded or punished", why:"First, be clear about what the rule pays for or punishes."},
+      {t:"Ask whether that is the real goal or only a sign of it", why:"Next, check whether the reward is tied to the goal itself."},
+      {t:"Find the cheapest way someone could get the reward", why:"Then look for ways that people could get the reward without reaching the goal."},
+      {t:"Test it on a small scale and check the results", why:"At the end, try the incentive on a small scale and check it before you use it everywhere."}
     ]},
     {id:"e2u13-l5-x6", after:6, type:"explain", q:"A company pays its call-center staff a bonus for every call that ends in under three minutes. Explain how this incentive could backfire, and suggest one better design.", size:"3–5 sentences", prompt:"The bonus rewards…", model:"The bonus rewards short calls, not solving customers’ problems. Staff may rush customers or end calls early, so many customers have to call again and are less satisfied. This is a perverse incentive: the measure (call length) becomes the target and stops showing good service, as Goodhart’s law says. A better design would also reward problems solved on the first call, or customer ratings, and check a sample of calls.", points:["Says the bonus rewards short calls, not solved problems", "Gives a likely harmful response, such as rushing customers", "Links this to a measure becoming a target", "Suggests a design that measures the real goal"]}
    ],
@@ -687,32 +687,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l6-x1", after:0, type:"sort", q:"In each choice, when do most of the **costs** come, and when do most of the **benefits** come?", buckets:["Costs now, benefits later","Benefits now, costs later"], items:[
-      {t:"Planting fruit trees", b:0, why:"Work and money now; fruit only after some years."},
-      {t:"Buying a phone on a loan", b:1, why:"You get the phone now and pay later, with interest."},
-      {t:"Studying for a qualification", b:0, why:"Time and fees now; better work, you hope, later."},
+      {t:"Planting fruit trees", b:0, why:"You pay with work and money now, and you get fruit only after some years."},
+      {t:"Buying a phone on a loan", b:1, why:"You get the phone now and pay for it later, with interest."},
+      {t:"Studying for a qualification", b:0, why:"You spend time and pay fees now, and you hope for better work later."},
       {t:"Skipping a car’s regular service to save money", b:1, why:"You save money now, but repairs may cost more later."},
-      {t:"A town building flood defenses", b:0, why:"The cost is paid now; the damage avoided comes in future floods."}
+      {t:"A town building flood defenses", b:0, why:"The town pays now, and it avoids damage when there are floods in the future."}
     ]},
     {id:"e2u13-l6-x2", after:1, type:"mcq", q:"Which is **not** a reason why 10,000 pesos today is usually worth more than 10,000 pesos in a year?", options:[
-      {t:"Money today can earn interest", why:"This is a real reason: waiting gives up interest you could earn."},
-      {t:"Prices may rise during the year", why:"This is a real reason: inflation means the same pesos buy less later."},
-      {t:"Banknotes printed today are made of better paper", ok:true, why:"Right. The material of the notes has nothing to do with it. The value comes from what the money can do."},
-      {t:"A promise to pay later might not be kept by the person who owes it", why:"This is a real reason: future payments carry risk."}
+      {t:"Money today can earn interest", why:"This is a real reason. If you wait for the money, you lose the interest you could have earned."},
+      {t:"Prices may rise during the year", why:"This is a real reason. With inflation, the same pesos buy less later."},
+      {t:"Banknotes printed today are made of better paper", ok:true, why:"The paper has nothing to do with it. Money is valuable because of what you can do with it."},
+      {t:"A promise to pay later might not be kept by the person who owes it", why:"This is a real reason. There’s always a risk that a future payment won’t come."}
     ]},
-    {id:"e2u13-l6-x3", after:2, type:"number", q:"Amara saves **50,000 naira** at **6% a year** and takes nothing out. How much will she have after **two years**, before any fees or taxes?", answer:56180, tol:1, unit:"naira", why:"Year 1: 50,000 × 1.06 = 53,000. Year 2: 53,000 × 1.06 = **56,180 naira**. In the second year she also earns interest on the first year’s 3,000.", wrongs:[
-      {v:53000, tol:1, why:"53,000 is the amount after one year. Multiply by 1.06 once more for the second year."},
-      {v:56000, tol:1, why:"56,000 adds 3,000 twice. In year 2 she earns 6% of 53,000, which is 3,180, not 3,000."},
-      {v:6000, tol:1, why:"6,000 is the interest from two years of simple interest, not the total. Add it to the savings, and remember interest on interest."}
+    {id:"e2u13-l6-x3", after:2, type:"number", q:"Amara saves **50,000 naira** at **6% a year** and takes nothing out. How much will she have after **two years**, before any fees or taxes?", answer:56180, tol:1, unit:"naira", why:"After year 1 she has 50,000 × 1.06 = 53,000. After year 2 she has 53,000 × 1.06 = **56,180 naira**. In the second year, she also earns interest on the 3,000 from the first year.", wrongs:[
+      {v:53000, tol:1, why:"53,000 is the amount after one year. Multiply by 1.06 again for the second year."},
+      {v:56000, tol:1, why:"You added 3,000 twice. In year 2 she earns 6% of 53,000, which is 3,180, not 3,000."},
+      {v:6000, tol:1, why:"6,000 is only the interest, and it’s simple interest for two years. Add the interest to the savings, and remember that she also earns interest on interest."}
     ], hint2:"Multiply by 1.06 for each year."},
-    {id:"e2u13-l6-x4", after:3, type:"number", q:"A company promises to pay you **10,000 yen** in **one year**. Using a **4%** discount rate, what is that payment worth **today**? Round to the nearest yen.", answer:9615, tol:1, unit:"yen", why:"Discounting reverses interest: divide by 1.04. 10,000 ÷ 1.04 = 9,615.38, so about **9,615 yen**. Check: 9,615.38 × 1.04 = 10,000.", wrongs:[
-      {v:10400, tol:1, why:"10,400 is 10,000 moved forward a year (× 1.04). Discounting moves backward, so divide."},
-      {v:9600, tol:1, why:"9,600 subtracts 4% of 10,000. To reverse 4% growth, divide by 1.04; the result is a little higher, 9,615."}
+    {id:"e2u13-l6-x4", after:3, type:"number", q:"A company promises to pay you **10,000 yen** in **one year**. Using a **4%** discount rate, what is that payment worth **today**? Round to the nearest yen.", answer:9615, tol:1, unit:"yen", why:"Discounting is the reverse of adding interest, so divide by 1.04. 10,000 ÷ 1.04 = 9,615.38, which is about **9,615 yen**. You can check it: 9,615.38 × 1.04 = 10,000.", wrongs:[
+      {v:10400, tol:1, why:"You multiplied by 1.04, which moves 10,000 yen forward a year. Discounting moves it backward, so divide."},
+      {v:9600, tol:1, why:"You subtracted 4% of 10,000. To reverse 4% growth, divide by 1.04. The result is a little higher, 9,615."}
     ]},
     {id:"e2u13-l6-x5", after:4, type:"mcq", q:"Two reports study the same tree-planting program. One finds it worth doing; the other does not. The only difference is that one uses a 2% discount rate and the other 7%. Which report probably found it worth doing?", options:[
-      {t:"The one using 2%, because a low rate gives the future benefits more weight", ok:true, why:"Right. Trees give most benefits many years later, and a low discount rate shrinks those benefits less."},
-      {t:"The one using 7%, because a high rate makes the future benefits of every project look bigger", why:"A high rate makes future benefits look smaller, which hurts long-term projects."},
-      {t:"Both would find the same, because the discount rate doesn’t matter", why:"The rate can change the result a great deal for long-term projects."},
-      {t:"Neither, because tree planting has no money benefits", why:"The benefits can be valued, and their present value depends on the discount rate."}
+      {t:"The one using 2%, because a low rate gives the future benefits more weight", ok:true, why:"Trees give most of their benefits many years later. A low discount rate shrinks those benefits less."},
+      {t:"The one using 7%, because a high rate makes the future benefits of every project look bigger", why:"A high rate makes future benefits look smaller, so long-term projects look worse."},
+      {t:"Both would find the same, because the discount rate doesn’t matter", why:"For long-term projects, the discount rate can change the result a great deal."},
+      {t:"Neither, because tree planting has no money benefits", why:"The benefits can be given a value in money, and their present value depends on the discount rate."}
     ]},
     {id:"e2u13-l6-x6", after:6, type:"explain", q:"Explain to a friend why two honest economists can disagree about whether a climate policy that costs money now is worth it.", size:"3–5 sentences", prompt:"The costs come now, but…", model:"The costs of the policy come now, but most of its benefits, such as less damage from floods and heat, come decades later. To compare them, economists discount future benefits to a present value, and the result depends a lot on the discount rate. A low rate gives future benefits a lot of weight, so the policy looks worth it; a high rate makes them look small. Choosing the rate involves facts, such as future growth, and values, such as how much future generations should count, so honest economists can disagree.", points:["Says the costs come now and the benefits later", "Explains discounting to a present value", "Says a lower rate favors long-term benefits", "Says the choice of rate involves values as well as facts"]}
    ],
@@ -803,33 +803,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l7-x1", after:1, type:"mcq", q:"Which is **not** one of the reasons Adam Smith gave for why the division of labor raises output?", options:[
-      {t:"Workers become more skilled at one task", why:"This is one of Smith’s three reasons: skill grows with practice."},
-      {t:"No time is lost switching between tasks", why:"This is one of Smith’s three reasons."},
-      {t:"Simple, repeated tasks are easier to give to machines", why:"This is one of Smith’s three reasons: specialized tasks invite new machines."},
-      {t:"Workers are paid more when they specialize", ok:true, why:"Right. Smith’s three reasons were about skill, time and machines. Pay is a separate question."}
+      {t:"Workers become more skilled at one task", why:"This is one of Smith’s three reasons. Workers get more skilled when they practice one task."},
+      {t:"No time is lost switching between tasks", why:"This is one of Smith’s three reasons. Workers save the time it takes to change tasks."},
+      {t:"Simple, repeated tasks are easier to give to machines", why:"This is one of Smith’s three reasons. When each task is small and simple, people invent machines for it."},
+      {t:"Workers are paid more when they specialize", ok:true, why:"Smith’s three reasons were about skill, time and machines. Pay is a separate question."}
     ]},
-    {id:"e2u13-l7-x2", after:3, type:"number", q:"In one hour, Mei can make **8 cups of tea** or **4 cakes**. What is Mei’s opportunity cost of **one cake**, in cups of tea?", answer:2, tol:0, unit:"cups of tea", why:"In the hour it takes to make 4 cakes she gives up 8 cups. 8 ÷ 4 = **2 cups of tea** per cake.", wrongs:[
-      {v:0.5, tol:0, why:"0.5 is the cost of one cup of tea in cakes (4 ÷ 8). The question asks the cost of one cake in cups."},
-      {v:4, tol:0, why:"4 is the number of cakes she makes in an hour, not what one cake costs her."}
+    {id:"e2u13-l7-x2", after:3, type:"number", q:"In one hour, Mei can make **8 cups of tea** or **4 cakes**. What is Mei’s opportunity cost of **one cake**, in cups of tea?", answer:2, tol:0, unit:"cups of tea", why:"In the hour that Mei needs for 4 cakes, she could make 8 cups. So each cake costs her 8 ÷ 4 = **2 cups of tea**.", wrongs:[
+      {v:0.5, tol:0, why:"0.5 is the cost of one cup of tea in cakes (4 ÷ 8). The question asks for the cost of one cake in cups."},
+      {v:4, tol:0, why:"Mei makes 4 cakes in an hour, but the question asks what one cake costs her."}
     ]},
     {id:"e2u13-l7-x3", after:3, type:"mcq", q:"In one day, Country A can make **100 phones** or **50 bicycles**. Country B can make **30 phones** or **30 bicycles**. Who has the **comparative advantage in bicycles**?", options:[
-      {t:"Country B, because a bicycle costs it 1 phone, while it costs Country A 2 phones", ok:true, why:"Right. Country B gives up less to make a bicycle: 30 ÷ 30 = 1 phone, against 100 ÷ 50 = 2 phones for A."},
-      {t:"Country A, because it makes more bicycles", why:"That is absolute advantage. Comparative advantage compares opportunity costs."},
+      {t:"Country B, because a bicycle costs it 1 phone, while it costs Country A 2 phones", ok:true, why:"Country B gives up less to make a bicycle. It gives up 30 ÷ 30 = 1 phone, and Country A gives up 100 ÷ 50 = 2 phones."},
+      {t:"Country A, because it makes more bicycles", why:"Country A does have an absolute advantage. But for comparative advantage, you compare opportunity costs."},
       {t:"Neither, because Country A is better at making both phones and bicycles than Country B", why:"Even when one country is better at both, each has a comparative advantage in something."},
-      {t:"Both equally", why:"Their opportunity costs differ (1 phone against 2 phones), so one has the advantage."}
+      {t:"Both equally", why:"A bicycle costs one country 1 phone and the other 2 phones, so they can’t have the same advantage."}
     ]},
     {id:"e2u13-l7-x4", after:4, type:"sort", q:"Using Ricardo’s numbers (England: cloth 100 workers, wine 120; Portugal: cloth 90, wine 80), sort each statement.", buckets:["True","False"], items:[
-      {t:"Portugal has an absolute advantage in both goods.", b:0, why:"True. Portugal needs fewer workers for cloth (90 < 100) and for wine (80 < 120)."},
-      {t:"England has a comparative advantage in cloth.", b:0, why:"True. In England, cloth needs fewer workers than wine, while in Portugal wine is the cheaper one, so cloth is England’s lower-cost good."},
-      {t:"England cannot gain from trade, because Portugal is better at everything.", b:1, why:"False. Comparative advantage means both can gain by specializing."},
-      {t:"Portugal should export wine.", b:0, why:"True. Wine is Portugal’s comparative advantage."},
-      {t:"Comparative advantage depends on which country makes more of a good.", b:1, why:"False. It depends on the opportunity cost, not on total output."}
+      {t:"Portugal has an absolute advantage in both goods.", b:0, why:"Portugal needs fewer workers for cloth (90 < 100) and also for wine (80 < 120)."},
+      {t:"England has a comparative advantage in cloth.", b:0, why:"In England, cloth needs fewer workers than wine. In Portugal, it’s the other way round. So cloth is the good with the lower opportunity cost for England."},
+      {t:"England cannot gain from trade, because Portugal is better at everything.", b:1, why:"Both countries can gain if each specializes in the good where it has a comparative advantage."},
+      {t:"Portugal should export wine.", b:0, why:"Portugal has its comparative advantage in wine, so it should export wine."},
+      {t:"Comparative advantage depends on which country makes more of a good.", b:1, why:"Comparative advantage depends on the opportunity cost, not on total output."}
     ]},
     {id:"e2u13-l7-x5", after:5, type:"mcq", q:"A country starts importing cheaper shoes. Which statement is most accurate?", options:[
-      {t:"Shoe buyers gain, but some local shoe workers and factory owners may lose, at least for a time", ok:true, why:"Right. Total gains can rise while some groups lose. Both sides of the change are real."},
-      {t:"Everyone in the country gains equally", why:"Gains and losses fall on different people. Local shoe workers may lose their jobs."},
-      {t:"Nobody gains, because jobs are lost", why:"Buyers pay less, and the country can use its resources for other goods. There are gains as well as losses."},
-      {t:"The theory of comparative advantage says that no worker will ever lose a job because of new imports or trade", why:"The theory is about total output. It doesn’t promise that every person gains."}
+      {t:"Shoe buyers gain, but some local shoe workers and factory owners may lose, at least for a time", ok:true, why:"A country can gain in total while some groups lose. Both the gains and the losses are real."},
+      {t:"Everyone in the country gains equally", why:"The gains and losses go to different people. Local shoe workers may lose their jobs."},
+      {t:"Nobody gains, because jobs are lost", why:"Buyers pay less, and the country can use its resources for other goods. So there are gains as well as losses."},
+      {t:"The theory of comparative advantage says that no worker will ever lose a job because of new imports or trade", why:"The theory is about total output. It doesn’t promise that every single person gains."}
     ]},
     {id:"e2u13-l7-x6", after:6, type:"explain", q:"A friend says: “Rich countries are better at making almost everything, so poorer countries can’t gain anything from trading with them.” Explain why an economist would disagree, using the idea of comparative advantage.", size:"3–5 sentences", prompt:"Being better at everything is…", model:"Being better at everything is absolute advantage, but gains from trade come from comparative advantage. Comparative advantage compares opportunity costs: what each country gives up to make one more unit of a good. Even if a rich country is more productive at everything, its opportunity cost will be lower for some goods and higher for others. So both countries can gain by specializing in the goods where their opportunity cost is lower and trading. Some groups in each country may still lose, so the gains are not shared equally.", points:["Distinguishes absolute from comparative advantage", "Explains comparative advantage as lower opportunity cost", "Says both sides can gain by specializing and trading", "Notes that some groups may still lose"]}
    ],
@@ -922,34 +922,34 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u13-l8-x1", after:1, type:"number", q:"Use the country’s table. The country moves from **B** (10 machines, 95 food) to **C** (20 machines, 85 food). What is the opportunity cost **per machine**, in thousand tonnes of food?", answer:1, tol:0, unit:"thousand tonnes per machine", why:"Food falls by 95 − 85 = 10 thousand tonnes. Machines rise by 20 − 10 = 10. Cost per machine = 10 ÷ 10 = **1 thousand tonnes of food**.", wrongs:[
-      {v:10, tol:0, why:"10 thousand tonnes is the food given up for all 10 machines. Divide by 10 for the cost per machine."},
-      {v:85, tol:0, why:"85 is the food produced at point C, not the food given up."}
+    {id:"e2u13-l8-x1", after:1, type:"number", q:"Use the country’s table. The country moves from **B** (10 machines, 95 food) to **C** (20 machines, 85 food). What is the opportunity cost **per machine**, in thousand tonnes of food?", answer:1, tol:0, unit:"thousand tonnes per machine", why:"The country gives up 95 − 85 = 10 thousand tonnes of food and gets 20 − 10 = 10 more machines. So each machine costs 10 ÷ 10 = **1 thousand tonnes of food**.", wrongs:[
+      {v:10, tol:0, why:"The country gives up 10 thousand tonnes for all 10 machines. Divide by 10 to get the cost per machine."},
+      {v:85, tol:0, why:"At point C, the country still produces 85 thousand tonnes of food. The question is about the food it gives up."}
     ]},
     {id:"e2u13-l8-x2", after:2, type:"mcq", q:"Why does a typical PPF bow outward, with the opportunity cost rising as a country makes more of one good?", options:[
-      {t:"Because resources are not equally suited to both goods, so the best resources for the other good get moved last", ok:true, why:"Right. Moving the least suited resources first and the best suited last makes each extra unit cost more."},
-      {t:"Because prices always rise when a country grows, so each extra unit of the good costs more and more money to make", why:"The PPF is about what can be made, not about prices."},
-      {t:"Because governments tax the second good more", why:"Taxes are not part of the PPF model."},
-      {t:"Because workers get lazy when they change jobs", why:"The model explains the shape by differences in resources, not effort."}
+      {t:"Because resources are not equally suited to both goods, so the best resources for the other good get moved last", ok:true, why:"The country moves the resources that suit the other good least first, and the best ones last. So each extra unit costs more than the one before."},
+      {t:"Because prices always rise when a country grows, so each extra unit of the good costs more and more money to make", why:"The PPF shows what a country can make. It doesn’t say anything about prices."},
+      {t:"Because governments tax the second good more", why:"Taxes aren’t part of the PPF model."},
+      {t:"Because workers get lazy when they change jobs", why:"The model explains the shape with differences between resources, not with effort."}
     ]},
     {id:"e2u13-l8-x3", after:3, type:"sort", q:"Where would each economy be relative to its PPF?", buckets:["On the frontier","Inside the frontier","Outside (not possible now)"], items:[
-      {t:"All workers employed and all machines in use", b:0, why:"Using all resources fully puts the economy on the frontier."},
-      {t:"A recession has left many factories idle", b:1, why:"Unused resources mean the economy is inside its frontier."},
-      {t:"More of both goods than the economy can make with today’s resources and technology", b:2, why:"That is outside the frontier: not reachable now."},
-      {t:"Many trained nurses can’t find any job", b:1, why:"Unused labor means some output is lost, so the economy is inside the frontier."},
-      {t:"An economy at full employment uses its resources as well as it can", b:0, why:"That is productive efficiency: on the frontier."}
+      {t:"All workers employed and all machines in use", b:0, why:"When an economy uses all its resources fully, it’s on the frontier."},
+      {t:"A recession has left many factories idle", b:1, why:"The idle factories are unused resources, so the economy is inside its frontier."},
+      {t:"More of both goods than the economy can make with today’s resources and technology", b:2, why:"The economy can’t reach this point now, so it’s outside the frontier."},
+      {t:"Many trained nurses can’t find any job", b:1, why:"These nurses could be working, so some output is lost. The economy is inside the frontier."},
+      {t:"An economy at full employment uses its resources as well as it can", b:0, why:"This economy is productively efficient, so it’s on the frontier."}
     ]},
     {id:"e2u13-l8-x4", after:4, type:"mcq", q:"Two countries are both on their PPFs. One makes more hospitals; the other makes more schools. Which statement is correct?", options:[
-      {t:"Both are productively efficient; which mix is better depends on what each society values", ok:true, why:"Right. Every point on the frontier is productively efficient. Choosing between them is about values (allocative efficiency)."},
+      {t:"Both are productively efficient; which mix is better depends on what each society values", ok:true, why:"Every point on the frontier is productively efficient. Which point a society should choose is a question of values (allocative efficiency)."},
       {t:"The one making hospitals is more efficient, because hospitals cost more to build than schools", why:"Both are on their frontiers, so both are productively efficient."},
       {t:"Both are inside their frontiers", why:"The question says both are on their PPFs."},
-      {t:"The PPF tells you that schools are always better", why:"The PPF shows what is possible, not which point is best."}
+      {t:"The PPF tells you that schools are always better", why:"The PPF shows what’s possible. It doesn’t tell you which point is best."}
     ]},
     {id:"e2u13-l8-x5", after:5, type:"match", q:"Match each event to its likely effect on a country’s PPF.", pairs:[
-      ["A new seed variety doubles rice harvests","Shifts out, mainly on the rice axis","Better technology for one good moves the frontier out most for that good."],
-      ["A major earthquake destroys many factories","Shifts in","Losing capital means the economy can make less of both goods."],
-      ["Unemployment rises in a recession","A move to a point inside the frontier","The frontier hasn’t changed; resources are unused."],
-      ["More young people finish school and training","Shifts out","More human capital raises what the economy can make."]
+      ["A new seed variety doubles rice harvests","Shifts out, mainly on the rice axis","When technology gets better for one good, the frontier moves out most for that good."],
+      ["A major earthquake destroys many factories","Shifts in","The country loses capital, so it can make less of both goods."],
+      ["Unemployment rises in a recession","A move to a point inside the frontier","The frontier hasn’t moved, but some resources aren’t being used."],
+      ["More young people finish school and training","Shifts out","With more human capital, the economy can make more."]
     ]},
     {id:"e2u13-l8-x6", after:6, type:"explain", q:"A government wants more hospitals and more schools at the same time. Use the PPF to explain why it may not be able to have both at once. Then say what could change that.", size:"3–5 sentences", prompt:"If the economy is on its frontier…", model:"If the economy is already on its frontier, all its resources are in use. To build more hospitals, it must move workers, land and machines away from other uses, such as schools, so it faces a trade-off. If the economy is inside its frontier, for example in a recession, it could have more of both by putting unused resources to work. Over time, the frontier can shift out through more workers, more capital, better skills or better technology, and then more of both becomes possible.", points:["Says that on the frontier more of one means less of another", "Mentions moving resources between uses", "Explains that a point inside the frontier allows more of both", "Names a cause of an outward shift, such as technology or more resources"]}
    ],
@@ -1035,41 +1035,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l9-x1", after:0, type:"mcq", q:"Why does an economic model leave out most details of the real economy?", options:[
-      {t:"To make one question clear enough to study", ok:true, why:"Right. Like a map, a model keeps what matters for its purpose and drops the rest."},
-      {t:"Because economists don’t know the details", why:"Economists often know many details. They leave them out on purpose."},
-      {t:"To make the model look more scientific to readers", why:"Simplicity is about clarity, not appearance."},
+      {t:"To make one question clear enough to study", ok:true, why:"A map shows only what you need for your purpose. A model does the same and leaves out the rest."},
+      {t:"Because economists don’t know the details", why:"Economists often do know many details, but they leave them out on purpose."},
+      {t:"To make the model look more scientific to readers", why:"A model is kept simple to make it clear, not to impress readers."},
       {t:"Because details never matter", why:"Details can matter a lot. A good model keeps the ones that matter for its question."}
     ]},
     {id:"e2u13-l9-x2", after:1, type:"mcq", q:"A model says: “If the price of rice rises, families will buy less rice, *ceteris paribus*.” What does *ceteris paribus* mean here?", options:[
-      {t:"If other things, such as incomes and other prices, stay the same", ok:true, why:"Right. It means “other things being equal”, so only the price of rice changes."},
-      {t:"In every country", why:"It is not about places. It holds other factors constant."},
-      {t:"Only for poor families", why:"It applies to the model as a whole, not to one group."},
-      {t:"After the government approves", why:"It is a modeling assumption, not a legal condition."}
+      {t:"If other things, such as incomes and other prices, stay the same", ok:true, why:"*Ceteris paribus* means “other things being equal”. In this model, only the price of rice changes."},
+      {t:"In every country", why:"The phrase isn’t about places. It tells you that other factors are held constant."},
+      {t:"Only for poor families", why:"The phrase applies to the whole model, not to one group of people."},
+      {t:"After the government approves", why:"This is an assumption in a model, not a legal condition."}
     ]},
     {id:"e2u13-l9-x3", after:3, type:"sort", q:"Is each statement **positive** or **normative**?", buckets:["Positive","Normative"], items:[
-      {t:"The price of fuel rose 12% this year.", b:0, why:"It can be checked against data."},
-      {t:"Fuel should be cheaper for farmers.", b:1, why:"“Should” signals a value judgment."},
-      {t:"A tax on plastic bags reduces the number of bags used.", b:0, why:"It is a claim about effects that evidence can test."},
-      {t:"It is unfair that rich people pay the same bus fare as poor people.", b:1, why:"“Unfair” depends on values."},
-      {t:"Free school meals will raise attendance.", b:0, why:"It may be true or false, but it can be tested."},
-      {t:"Governments spend too much on the military.", b:1, why:"“Too much” is a judgment about values."}
+      {t:"The price of fuel rose 12% this year.", b:0, why:"You can check this statement against data."},
+      {t:"Fuel should be cheaper for farmers.", b:1, why:"The word “should” shows that this is a value judgment."},
+      {t:"A tax on plastic bags reduces the number of bags used.", b:0, why:"This is a claim about effects, so you can test it with evidence."},
+      {t:"It is unfair that rich people pay the same bus fare as poor people.", b:1, why:"Whether something is “unfair” depends on people’s values."},
+      {t:"Free school meals will raise attendance.", b:0, why:"This may turn out to be true or false, but you can test it."},
+      {t:"Governments spend too much on the military.", b:1, why:"Whether something is “too much” depends on people’s values."}
     ]},
     {id:"e2u13-l9-x4", after:3, type:"spot", q:"Tap each sentence in this short article that is a **normative** statement.", ask:"normative", parts:[
-      {t:"Last year the city raised parking fees by 20%.", flag:false, why:"Positive: a fact that can be checked."},
+      {t:"Last year the city raised parking fees by 20%.", flag:false, why:"You can check this fact, so the sentence is positive."},
       " ",
-      {t:"Traffic in the center fell by about a tenth.", flag:false, why:"Positive: it can be measured."},
+      {t:"Traffic in the center fell by about a tenth.", flag:false, why:"You can measure traffic, so this sentence is positive."},
       " ",
-      {t:"The council was right to put drivers’ convenience second.", flag:true, why:"Normative: “right” is a judgment about values."},
+      {t:"The council was right to put drivers’ convenience second.", flag:true, why:"“Right” is a judgment about values, so this sentence is normative."},
       " ",
-      {t:"Shops near the center report fewer customers.", flag:false, why:"Positive: a claim that can be checked with sales data."},
+      {t:"Shops near the center report fewer customers.", flag:false, why:"You could check this with sales data, so it’s a positive statement."},
       " ",
-      {t:"The city should now lower the fees for small businesses.", flag:true, why:"Normative: “should” signals what ought to happen."}
+      {t:"The city should now lower the fees for small businesses.", flag:true, why:"“Should” tells you what somebody thinks ought to happen, so this is normative."}
     ]},
     {id:"e2u13-l9-x5", after:4, type:"mcq", q:"Two economists agree that a higher fuel tax will cut pollution and raise costs for rural drivers. One supports the tax; the other opposes it. What kind of disagreement is this?", options:[
-      {t:"Normative: they agree on the effects but weigh them differently", ok:true, why:"Right. They share the positive claims; their disagreement is about values."},
-      {t:"Positive: one of them has the facts wrong", why:"They agree on the facts in the question."},
-      {t:"It isn’t a real disagreement", why:"It is real; it is about values, which evidence can’t settle."},
-      {t:"It shows one model is wrong", why:"They are using the same facts. The difference is in their values."}
+      {t:"Normative: they agree on the effects but weigh them differently", ok:true, why:"They agree on the positive claims about the effects. They disagree about values."},
+      {t:"Positive: one of them has the facts wrong", why:"They both agree on the facts in the question."},
+      {t:"It isn’t a real disagreement", why:"They really do disagree. But they disagree about values, and evidence can’t settle that."},
+      {t:"It shows one model is wrong", why:"Both economists use the same facts. They have different values."}
     ]},
     {id:"e2u13-l9-x6", after:5, type:"explain", q:"A news headline says: “Economists can’t agree on minimum wages, so economics is useless.” Explain why this conclusion is too quick, using the idea of positive and normative statements.", size:"3–5 sentences", prompt:"There are two kinds of disagreement…", model:"There are two kinds of disagreement. Some are positive: about what a policy will do, such as how a minimum wage affects jobs. Evidence can test these, and better data can narrow them. Others are normative: about what matters more, such as higher pay for some workers against possible job losses for others. Economics can show the trade-offs clearly, even when people weigh them differently, so disagreement doesn’t make it useless.", points:["Names positive and normative disagreement", "Gives an example of a positive question that evidence can test", "Gives an example of a value judgment", "Says that economics still clarifies the trade-offs"]}
    ],
@@ -1156,32 +1156,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l10-x1", after:1, type:"match", q:"Match each finding to the most likely reason it could mislead.", pairs:[
-      ["Neighborhoods with more fire trucks have more fires.","Reverse causality: fires bring fire trucks","Trucks are sent where fires happen, so the cause runs from fires to trucks."],
-      ["People who carry umbrellas are more often late for work.","A third factor: rainy days","Rain makes people carry umbrellas and also slows traffic."],
-      ["One country’s honey sales rise and fall with another country’s rainfall.","Chance: unrelated numbers moving together","There is no plausible link; with many series, some match by luck."]
+      ["Neighborhoods with more fire trucks have more fires.","Reverse causality: fires bring fire trucks","Fire trucks are sent to places where there are fires. So the fires cause the trucks to be there."],
+      ["People who carry umbrellas are more often late for work.","A third factor: rainy days","When it rains, people carry umbrellas, and traffic is slower too."],
+      ["One country’s honey sales rise and fall with another country’s rainfall.","Chance: unrelated numbers moving together","There’s no plausible link between the two. If you compare enough sets of numbers, some will match by luck."]
     ]},
     {id:"e2u13-l10-x2", after:2, type:"mcq", q:"Why does a randomized controlled trial use a lottery to decide who gets a program?", options:[
-      {t:"So that the two groups are alike on average, and any difference in results can be put down to the program", ok:true, why:"Right. Random assignment balances everything else, so the program is the most likely cause of a difference."},
-      {t:"Because lotteries are cheaper than other methods", why:"Cost isn’t the reason. Randomness makes the groups comparable."},
-      {t:"So that only the most motivated people get the program", why:"That would make the groups different. Randomness avoids exactly this."},
-      {t:"Because the law requires it", why:"No law requires it. It is a research method."}
+      {t:"So that the two groups are alike on average, and any difference in results can be put down to the program", ok:true, why:"Random assignment balances everything else between the groups. If their results differ, the program is the most likely cause."},
+      {t:"Because lotteries are cheaper than other methods", why:"The lottery isn’t used to save money. It makes the two groups comparable."},
+      {t:"So that only the most motivated people get the program", why:"If only motivated people got the program, the two groups would be different. A lottery avoids this problem."},
+      {t:"Because the law requires it", why:"The law doesn’t require a lottery. It’s a research method."}
     ]},
-    {id:"e2u13-l10-x3", after:2, type:"number", q:"In an imaginary trial, households chosen by lottery for a savings program saved **460 rupees** a month on average. The comparison group saved **400 rupees**. By what **percentage** did the program raise saving, compared with the comparison group?", answer:15, tol:0.1, unit:"%", why:"Difference: 460 − 400 = 60 rupees. Percentage of the comparison group: 60 ÷ 400 × 100 = **15%**.", wrongs:[
-      {v:60, tol:0.1, why:"60 is the difference in rupees, not in percent. Divide by 400 and multiply by 100."},
-      {v:13, tol:0.1, why:"60 ÷ 460 × 100 ≈ 13% divides by the program group. Compare with the comparison group: divide by 400."}
+    {id:"e2u13-l10-x3", after:2, type:"number", q:"In an imaginary trial, households chosen by lottery for a savings program saved **460 rupees** a month on average. The comparison group saved **400 rupees**. By what **percentage** did the program raise saving, compared with the comparison group?", answer:15, tol:0.1, unit:"%", why:"The difference is 460 − 400 = 60 rupees. Compared with the 400 rupees of the comparison group, that’s 60 ÷ 400 × 100 = **15%**.", wrongs:[
+      {v:60, tol:0.1, why:"60 is the difference in rupees, not in percent. Divide it by 400 and multiply by 100."},
+      {v:13, tol:0.1, why:"You divided by the program group: 60 ÷ 460 × 100 ≈ 13%. The question asks you to compare with the comparison group, so divide by 400."}
     ]},
     {id:"e2u13-l10-x4", after:3, type:"mcq", q:"Which situation is a **natural experiment**?", options:[
-      {t:"A city gives out school places by lottery, and researchers later compare winners and losers", ok:true, why:"Right. A rule the researchers didn’t design created comparable groups by chance."},
-      {t:"Researchers survey people about how much they earn", why:"A survey can show correlations, but nothing created comparable groups."},
-      {t:"Researchers randomly choose which villages get a new well", why:"The researchers chose who got wells by lottery themselves. That is a planned trial, not a natural experiment."},
+      {t:"A city gives out school places by lottery, and researchers later compare winners and losers", ok:true, why:"The researchers didn’t design the lottery, but it created comparable groups by chance."},
+      {t:"Researchers survey people about how much they earn", why:"A survey can show correlations. But here no event or rule created comparable groups."},
+      {t:"Researchers randomly choose which villages get a new well", why:"The researchers ran the lottery for the wells themselves, so this is a planned trial and not a natural experiment."},
       {t:"A journalist interviews five shop owners about prices", why:"Interviews can give ideas, but they don’t create comparison groups."}
     ]},
     {id:"e2u13-l10-x5", after:4, type:"order", q:"Put the steps for checking a causal claim in a sensible order.", items:[
-      {t:"Ask whether the evidence is a correlation or a tested cause", why:"First find out what kind of evidence it is."},
-      {t:"Look for a possible third factor", why:"Then check whether something else could cause both."},
-      {t:"Ask whether the cause could run the other way", why:"Next check for reverse causality."},
-      {t:"Describe a better test with a comparison group", why:"Then think about what evidence would settle it."},
-      {t:"Write a fair summary of what is known", why:"Finally, state the claim at the strength the evidence supports."}
+      {t:"Ask whether the evidence is a correlation or a tested cause", why:"Start by finding out what kind of evidence you have."},
+      {t:"Look for a possible third factor", why:"Then check whether something else could cause both things."},
+      {t:"Ask whether the cause could run the other way", why:"After that, check for reverse causality."},
+      {t:"Describe a better test with a comparison group", why:"Now think about what evidence would settle the question."},
+      {t:"Write a fair summary of what is known", why:"At the end, write down the claim, but don’t make it stronger than the evidence allows."}
     ]},
     {id:"e2u13-l10-x6", after:5, type:"explain", q:"A minister says: “Regions where we built new roads became richer, so roads cause growth.” Explain why this evidence is not enough, and describe a better way to test the claim.", size:"3–5 sentences", prompt:"The evidence shows only…", model:"The evidence shows only a correlation between new roads and growth. A third factor may explain it: the government may have built roads in regions that were already growing. The cause may also run the other way, because richer regions can push for roads. A better test would compare regions that got roads with similar regions that didn’t, before and after. Ideally, a rule or an accident, not the government’s choice, would decide which regions got roads first.", points:["Says the evidence is a correlation", "Names a possible third factor or reverse causality", "Suggests a comparison with similar regions without roads", "Mentions a natural experiment or random assignment"]}
    ],
@@ -1263,41 +1263,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l11-x1", after:1, type:"sort", q:"In each situation, who or what mainly decides?", buckets:["Custom","Government plan","Market prices"], items:[
-      {t:"A village shares its fishing grounds by family turns set long ago", b:0, why:"Long-standing rules decide who fishes where: custom."},
-      {t:"A ministry tells each steel factory how much to produce next year", b:1, why:"A central plan sets output: command."},
-      {t:"A café raises the price of coffee because many customers want it", b:2, why:"A price change in response to demand: market."},
-      {t:"The eldest son inherits the family farm because that is the custom", b:0, why:"Inheritance by custom: tradition."},
-      {t:"A state office sets the price and amount of bread for every shop", b:1, why:"Prices and quantities set by the government: command."},
-      {t:"Farmers plant more mangoes after mango prices rise", b:2, why:"Producers respond to prices: market."}
+      {t:"A village shares its fishing grounds by family turns set long ago", b:0, why:"The village follows rules that are very old, so custom decides who fishes where."},
+      {t:"A ministry tells each steel factory how much to produce next year", b:1, why:"The government decides how much each factory makes. This is a command economy."},
+      {t:"A café raises the price of coffee because many customers want it", b:2, why:"The café changes its price because of demand, so the market decides."},
+      {t:"The eldest son inherits the family farm because that is the custom", b:0, why:"The farm goes to the eldest son by custom, so this is tradition."},
+      {t:"A state office sets the price and amount of bread for every shop", b:1, why:"The government sets both the price and the amount, so this is a command system."},
+      {t:"Farmers plant more mangoes after mango prices rise", b:2, why:"The farmers respond to higher prices, so the market decides."}
     ]},
     {id:"e2u13-l11-x2", after:3, type:"mcq", q:"What is the **knowledge problem** that Friedrich Hayek described in 1945?", options:[
-      {t:"The knowledge needed to run an economy is spread among millions of people, so no planner can gather it all in time", ok:true, why:"Right. Hayek argued that prices pass this scattered knowledge along."},
-      {t:"Most workers don’t have enough education", why:"Hayek’s point was about scattered, local knowledge, not schooling."},
-      {t:"Governments keep economic data secret", why:"The problem exists even with open data, because much knowledge is local and changes fast."},
-      {t:"Economists don’t understand markets", why:"Hayek’s argument was about planners’ information, not economists’ understanding."}
+      {t:"The knowledge needed to run an economy is spread among millions of people, so no planner can gather it all in time", ok:true, why:"Hayek argued that this knowledge is scattered among people, and that prices pass it along."},
+      {t:"Most workers don’t have enough education", why:"Hayek wrote about local knowledge that’s scattered among many people. He wasn’t writing about schooling."},
+      {t:"Governments keep economic data secret", why:"The problem would exist even if all data were open, because much knowledge is local and changes fast."},
+      {t:"Economists don’t understand markets", why:"Hayek’s argument was about the information that planners have, not about how well economists understand markets."}
     ]},
     {id:"e2u13-l11-x3", after:4, type:"order", q:"A frost destroys much of one region’s coffee harvest. Put the market’s response in a likely order.", items:[
-      {t:"Less coffee reaches shops in the region", why:"The frost first reduces the amount available."},
-      {t:"Coffee prices rise", why:"With less coffee and the same buyers, prices go up."},
-      {t:"Some buyers drink less coffee or switch to tea", why:"Higher prices lead buyers to cut back or switch."},
-      {t:"Traders bring coffee from other regions where it now sells for less", why:"The higher price draws supplies from elsewhere."}
+      {t:"Less coffee reaches shops in the region", why:"The frost comes first, and it reduces the amount of coffee."},
+      {t:"Coffee prices rise", why:"There’s less coffee but the same number of buyers, so prices go up."},
+      {t:"Some buyers drink less coffee or switch to tea", why:"When coffee costs more, some buyers drink less of it or choose something else."},
+      {t:"Traders bring coffee from other regions where it now sells for less", why:"Traders can now earn more in this region, so they bring coffee from elsewhere."}
     ]},
     {id:"e2u13-l11-x4", after:5, type:"mcq", q:"Which description fits almost every economy in the world today?", options:[
-      {t:"A mixed economy, with markets and also government rules and services", ok:true, why:"Right. Countries differ in the mix, but all combine both."},
-      {t:"A pure market economy", why:"No country has zero government role: all have courts, money and public services."},
+      {t:"A mixed economy, with markets and also government rules and services", ok:true, why:"Every country has a different mix, but they all combine markets and government."},
+      {t:"A pure market economy", why:"In every country, the government has some role. All countries have courts, money and public services."},
       {t:"A pure command economy", why:"Even countries with strong planning use markets for many goods."},
       {t:"A traditional economy", why:"Custom matters everywhere, but few whole countries run on tradition alone."}
     ]},
     {id:"e2u13-l11-x5", after:6, type:"spot", q:"Tap each sentence in this student summary that is **not fair or not accurate**.", ask:"not fair or not accurate", parts:[
-      {t:"Every real economy mixes markets and government.", flag:false, why:"Accurate. This is the lesson’s main point."},
+      {t:"Every real economy mixes markets and government.", flag:false, why:"This sentence is accurate. It’s the main point of the lesson."},
       " ",
-      {t:"Planned economies built big factories fast, but shops often ran short of goods.", flag:false, why:"Accurate and balanced: it names a strength and a weakness."},
+      {t:"Planned economies built big factories fast, but shops often ran short of goods.", flag:false, why:"This sentence is accurate and balanced, because it names a strength and a weakness."},
       " ",
-      {t:"Traditional economies are backward and only exist in poor countries.", flag:true, why:"Not fair. “Traditional” describes how decisions are made. Customary rules exist in many places and can manage shared resources well."},
+      {t:"Traditional economies are backward and only exist in poor countries.", flag:true, why:"This isn’t fair. “Traditional” describes how decisions are made. Many places have customary rules, and these can manage shared resources well."},
       " ",
-      {t:"Markets can coordinate choices through prices, but they can also fail, for example with pollution.", flag:false, why:"Accurate and balanced."},
+      {t:"Markets can coordinate choices through prices, but they can also fail, for example with pollution.", flag:false, why:"This sentence is accurate and balanced, because it says what markets can do and where they can fail."},
       " ",
-      {t:"Economists have proved which system is best.", flag:true, why:"Not accurate. Economists disagree, and the best mix also depends on values."}
+      {t:"Economists have proved which system is best.", flag:true, why:"This isn’t accurate. Economists disagree, and which mix is best also depends on values."}
     ]},
     {id:"e2u13-l11-x6", after:6, type:"explain", q:"Explain how prices in a market economy help answer the question “what to produce?” without a central plan. Then give one reason why every country still adds government to its markets.", size:"3–5 sentences", prompt:"When people want more of something…", model:"When people want more of something than is available, its price rises. The higher price tells producers that the good is valued and gives them a reason to make more, while buyers cut back or switch. In this way, prices pass along information and incentives without anyone needing to know everything, which is Hayek’s point. But markets can fail, for example by ignoring pollution or leaving out people with little money, so every country adds rules, taxes and public services.", points:["Says that prices rise when demand exceeds supply", "Explains that prices signal producers and buyers", "Notes that no one needs all the information (knowledge problem)", "Gives a reason for government, such as pollution or fairness"]}
    ],
@@ -1386,41 +1386,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u13-l12-x1", after:1, type:"mcq", q:"Which statement about Adam Smith is **accurate**?", options:[
-      {t:"He described the division of labor and also saw duties for government, such as justice and education", ok:true, why:"Right. Smith supported markets and competition, and also gave government important roles."},
-      {t:"He argued that governments should do nothing at all", why:"Smith named duties for government: defense, justice, public works and education."},
-      {t:"He wrote *Capital* in 1867", why:"*Capital* was Karl Marx’s work. Smith’s main economic work was *The Wealth of Nations* (1776)."},
-      {t:"He invented comparative advantage in 1817", why:"That was David Ricardo, in 1817."}
+      {t:"He described the division of labor and also saw duties for government, such as justice and education", ok:true, why:"Smith supported markets and competition, but he also gave the government important roles."},
+      {t:"He argued that governments should do nothing at all", why:"Smith named several duties for government: defense, justice, public works and education."},
+      {t:"He wrote *Capital* in 1867", why:"Karl Marx wrote *Capital*. Smith’s main economic work was *The Wealth of Nations* (1776)."},
+      {t:"He invented comparative advantage in 1817", why:"David Ricardo wrote about comparative advantage in 1817."}
     ]},
     {id:"e2u13-l12-x2", after:5, type:"match", q:"Match each thinker to their main work and year.", pairs:[
-      ["Adam Smith","*The Wealth of Nations* (1776)","Smith’s book opened with the pin factory."],
-      ["Karl Marx","*Capital*, volume 1 (1867)","Marx’s main economic analysis of capitalism."],
-      ["John Maynard Keynes","*The General Theory of Employment, Interest and Money* (1936)","Written during the Great Depression."],
-      ["Friedrich Hayek","*The Road to Serfdom* (1944)","A warning that central planning could endanger freedom."],
-      ["Elinor Ostrom","*Governing the Commons* (1990)","Her study of how communities manage shared resources."]
+      ["Adam Smith","*The Wealth of Nations* (1776)","At the start of this book, Smith describes the pin factory."],
+      ["Karl Marx","*Capital*, volume 1 (1867)","In this book, Marx published his main economic analysis of capitalism."],
+      ["John Maynard Keynes","*The General Theory of Employment, Interest and Money* (1936)","Keynes wrote this book during the Great Depression."],
+      ["Friedrich Hayek","*The Road to Serfdom* (1944)","In this book, Hayek warned that central planning could endanger freedom."],
+      ["Elinor Ostrom","*Governing the Commons* (1990)","In this book, Ostrom studied how communities manage shared resources."]
     ]},
     {id:"e2u13-l12-x3", after:5, type:"sort", q:"Which thinker’s view does each statement best fit?", buckets:["Keynes","Hayek","Friedman"], items:[
-      {t:"In a deep slump, governments should spend more to support demand.", b:0, why:"This is Keynes’s main policy argument from the 1930s."},
-      {t:"No planning office can gather the knowledge that prices pass along.", b:1, why:"This is Hayek’s knowledge problem (1945)."},
-      {t:"Inflation comes mainly from creating too much money.", b:2, why:"This is the core of Friedman’s monetarism."},
+      {t:"In a deep slump, governments should spend more to support demand.", b:0, why:"This was Keynes’s main argument about policy in the 1930s."},
+      {t:"No planning office can gather the knowledge that prices pass along.", b:1, why:"Hayek described this in 1945 and called it the knowledge problem."},
+      {t:"Inflation comes mainly from creating too much money.", b:2, why:"This idea is at the core of Friedman’s monetarism."},
       {t:"Markets are an order that no one designed.", b:1, why:"Hayek called this a spontaneous order."},
       {t:"The central bank made the Great Depression worse by letting money shrink.", b:2, why:"Friedman and Schwartz argued this in 1963."}
     ]},
     {id:"e2u13-l12-x4", after:5, type:"mcq", q:"What did Amartya Sen argue about famines in *Poverty and Famines* (1981)?", options:[
-      {t:"Famines can happen even when there is enough food overall, because some groups lose the means to get it", ok:true, why:"Right. Sen showed that a collapse in some people’s wages or entitlements can cause famine without a fall in total food."},
-      {t:"Famines are always caused by bad weather alone", why:"Sen argued that weather is not the whole story; people’s ability to get food matters."},
-      {t:"Famines are caused by too much money", why:"That is not Sen’s argument. He focused on people’s means to obtain food."},
-      {t:"Famines can’t happen in modern economies", why:"Sen studied modern famines, such as Bengal in 1943."}
+      {t:"Famines can happen even when there is enough food overall, because some groups lose the means to get it", ok:true, why:"Sen showed that famine can start when some people’s wages or entitlements collapse, even if the total amount of food doesn’t fall."},
+      {t:"Famines are always caused by bad weather alone", why:"Sen argued that weather is only part of the story. It also matters whether people are able to get food."},
+      {t:"Famines are caused by too much money", why:"Sen didn’t argue this. He looked at whether people had the means to get food."},
+      {t:"Famines can’t happen in modern economies", why:"Sen studied modern famines, such as the one in Bengal in 1943."}
     ]},
     {id:"e2u13-l12-x5", after:6, type:"spot", q:"Tap each sentence in this quiz answer that is **unfair or inaccurate**.", ask:"unfair or inaccurate", parts:[
-      {t:"Ostrom showed that communities can govern shared resources with their own rules.", flag:false, why:"Accurate. This is her main finding in *Governing the Commons* (1990)."},
+      {t:"Ostrom showed that communities can govern shared resources with their own rules.", flag:false, why:"This sentence is accurate. It’s the main finding of *Governing the Commons* (1990)."},
       " ",
-      {t:"Marx’s critics are all wrong, so his predictions came true.", flag:true, why:"Not fair or accurate. The revolutions he expected in rich industrial countries did not happen; supporters and critics debate what that means."},
+      {t:"Marx’s critics are all wrong, so his predictions came true.", flag:true, why:"This is neither fair nor accurate. Marx expected revolutions in rich industrial countries, but they didn’t happen. Supporters and critics debate what that means."},
       " ",
-      {t:"Ricardo set out comparative advantage in 1817.", flag:false, why:"Accurate."},
+      {t:"Ricardo set out comparative advantage in 1817.", flag:false, why:"This sentence is accurate. Ricardo published the idea that year."},
       " ",
-      {t:"Keynes proved that governments must always spend more.", flag:true, why:"Inaccurate. He argued for more spending in slumps, and “must” is a normative claim that can’t be proved."},
+      {t:"Keynes proved that governments must always spend more.", flag:true, why:"This is inaccurate. Keynes argued for more spending in slumps. And “must” is a normative claim, so nobody can prove it."},
       " ",
-      {t:"Friedman argued that inflation comes mainly from too much money.", flag:false, why:"Accurate summary of monetarism."}
+      {t:"Friedman argued that inflation comes mainly from too much money.", flag:false, why:"This sentence is an accurate summary of monetarism."}
     ]},
     {id:"e2u13-l12-x6", after:7, type:"explain", q:"Choose either Keynes and Hayek, or Smith and Marx. Explain what each one argued, what problem each was responding to, and why it is fair to present both rather than call one of them right.", size:"4–6 sentences", prompt:"Keynes argued… Hayek argued…", model:"Keynes was responding to the mass unemployment of the Great Depression. He argued that total spending can stay too low and that governments should spend more in slumps. Hayek worried about planners’ power and information. He argued that knowledge is spread among millions of people, so prices coordinate an economy better than a plan, and that central planning could threaten freedom. Each saw a real problem: long slumps on one side, the limits of planning on the other. Their disagreement is partly about evidence and partly about values, such as freedom and security, so it is fairer to present both.", points:["States the first thinker’s main argument and the problem behind it", "States the second thinker’s main argument and the problem behind it", "Notes a strength or a criticism of each", "Explains that the disagreement involves values as well as evidence"]}
    ],
@@ -1454,65 +1454,65 @@ ICA.addUnit({
   checkpoint:["e2u13-q02","e2u13-q09","e2u13-q15","e2u13-q21","e2u13-q27","e2u13-q33","e2u13-q39","e2u13-q45","e2u13-q51","e2u13-q57","e2u13-q63","e2u13-q69"],
   cpBank:[
    {id:"e2u13-cp01", lesson:"e2u13-l1", level:1, q:"A news site has two sections: one on why a single airline raised its fares, and one on why a whole country’s output shrank. Which branches of economics do they belong to?", options:[
-     {t:"Both are macroeconomics, because airlines are big", why:"Size of the firm doesn’t decide the branch. One firm’s prices are a micro topic."},
-     {t:"Airline fares: microeconomics. National output: macroeconomics", ok:true, why:"Right. One firm and one market is micro; the whole economy’s output is macro."},
-     {t:"Airline fares: macroeconomics. National output: microeconomics", why:"This is reversed. Micro studies single firms and markets; macro studies the whole economy."},
-     {t:"Neither, because economics is only about money", why:"Both stories are about choices under scarcity, and both are economic topics."}]},
+     {t:"Both are macroeconomics, because airlines are big", why:"The size of the firm doesn’t decide the branch. The prices of one firm are a micro topic."},
+     {t:"Airline fares: microeconomics. National output: macroeconomics", ok:true, why:"The airline is one firm in one market, so its fares are a micro topic. The output of the whole economy is a macro topic."},
+     {t:"Airline fares: macroeconomics. National output: microeconomics", why:"You have them the wrong way round. Micro studies single firms and markets, and macro studies the whole economy."},
+     {t:"Neither, because economics is only about money", why:"Both stories are about choices under scarcity, so both are economic topics."}]},
    {id:"e2u13-cp02", lesson:"e2u13-l2", level:2, q:"Wei has 2,000 yen to spend on notebooks at 200 yen and pens at 100 yen. He buys 6 notebooks. What is the most pens he can still buy, and what does each extra notebook cost him in pens?", options:[
-     {t:"8 pens; each notebook costs 2 pens", ok:true, why:"Right. 6 × 200 = 1,200 yen, leaving 800 yen: 800 ÷ 100 = 8 pens. A notebook is 200 yen, the price of 2 pens."},
-     {t:"14 pens; each notebook costs 2 pens", why:"14 pens would cost 1,400 yen, more than the 800 yen left after the notebooks."},
-     {t:"8 pens; each notebook costs half a pen", why:"The number of pens is right, but the cost is reversed: one notebook costs 2 pens, not half a pen."},
-     {t:"20 pens; notebooks cost nothing in pens", why:"20 pens uses the whole 2,000 yen and leaves nothing for notebooks. Every notebook costs pens."}]},
+     {t:"8 pens; each notebook costs 2 pens", ok:true, why:"6 × 200 = 1,200 yen, so Wei has 800 yen left. That buys 800 ÷ 100 = 8 pens. A notebook costs 200 yen, as much as 2 pens."},
+     {t:"14 pens; each notebook costs 2 pens", why:"14 pens would cost 1,400 yen, but Wei has only 800 yen left after the notebooks."},
+     {t:"8 pens; each notebook costs half a pen", why:"The number of pens is right, but the cost is the wrong way round. One notebook costs 2 pens, not half a pen."},
+     {t:"20 pens; notebooks cost nothing in pens", why:"20 pens would use up all 2,000 yen and leave nothing for notebooks. Every notebook means fewer pens."}]},
    {id:"e2u13-cp03", lesson:"e2u13-l3", level:2, q:"Nia could spend Saturday (a) working at a market stall for 7,000 naira, (b) at a free community festival, or (c) at home studying. She ranks the festival first and studying second, and she values the study more than 7,000 naira. What is the opportunity cost of going to the festival?", options:[
-     {t:"The 7,000 naira from the stall", why:"The stall is her third choice. She would have studied instead, so the stall isn’t her next best option."},
-     {t:"Nothing, since the festival is free", why:"Free entry doesn’t make the day free. She gives up her next best use of it."},
-     {t:"The 7,000 naira plus the study time", why:"She could only have done one other thing that day. Only the next best counts."},
-     {t:"The day of study she gives up", ok:true, why:"Right. Studying is her second choice, so it is the opportunity cost of the festival."}]},
+     {t:"The 7,000 naira from the stall", why:"The stall is only Nia’s third choice. Without the festival, she would have studied."},
+     {t:"Nothing, since the festival is free", why:"The festival is free, but the day isn’t. Nia gives up her next best use of it."},
+     {t:"The 7,000 naira plus the study time", why:"Nia could have done only one other thing that day, so only the next best option counts."},
+     {t:"The day of study she gives up", ok:true, why:"Studying is Nia’s second choice, so she gives it up when she goes to the festival."}]},
    {id:"e2u13-cp04", lesson:"e2u13-l4", level:3, q:"A clinic has paid 300,000 pesos for a machine that can’t be resold. Each extra hour of use costs 4,000 pesos in staff and power, and brings in 5,000 pesos at first, falling by 500 pesos per extra hour after that. Should the 300,000 pesos affect how many hours a day it runs the machine?", options:[
-     {t:"Yes: it should run the machine as long as possible to earn back the 300,000", why:"The 300,000 is sunk. Running past the point where an hour brings in less than 4,000 only adds losses."},
-     {t:"No: it is sunk; run hours while each brings in at least 4,000, which is 3 hours", ok:true, why:"Right. Hours bring 5,000, 4,500, 4,000, then 3,500. The first three cover their 4,000 cost; the fourth doesn’t."},
-     {t:"No: it should never run the machine, because it already lost money", why:"Past spending doesn’t make future hours unprofitable. The first hours still bring in more than they cost."},
-     {t:"Yes: it should divide the 300,000 by the hours run and add that share to each hour’s cost", why:"Spreading a sunk cost over hours mixes the past into a forward-looking choice. Only the 4,000 per hour matters."}]},
+     {t:"Yes: it should run the machine as long as possible to earn back the 300,000", why:"The 300,000 pesos are sunk. If an hour brings in less than 4,000, running the machine only adds losses."},
+     {t:"No: it is sunk; run hours while each brings in at least 4,000, which is 3 hours", ok:true, why:"The hours bring in 5,000, 4,500, 4,000 and then 3,500 pesos. The first three cover their cost of 4,000, but the fourth doesn’t."},
+     {t:"No: it should never run the machine, because it already lost money", why:"The money already spent doesn’t make future hours unprofitable. The first hours still bring in more than they cost."},
+     {t:"Yes: it should divide the 300,000 by the hours run and add that share to each hour’s cost", why:"If you spread a sunk cost over the hours, you mix the past into a choice about the future. Only the 4,000 pesos per hour matter."}]},
    {id:"e2u13-cp05", lesson:"e2u13-l5", level:2, q:"A software company pays programmers a bonus for each bug they fix. Soon the number of bugs found and fixed rises sharply, but the product isn’t better. What is the most likely explanation?", options:[
-     {t:"Programmers stopped responding to incentives once the bonus became normal", why:"They responded strongly: bug fixes rose. The incentive pointed them at the wrong target."},
-     {t:"The product was already perfect", why:"Nothing suggests this. The rise in fixes without better quality points to the reward design."},
-     {t:"The bonus rewards a count, which people can raise without better work", ok:true, why:"Right. A reward tied to an easy count can be gamed, like rat tails in Hanoi."},
-     {t:"Bonuses always make work worse", why:"Many bonuses work. This one rewarded a measure that people could raise without reaching the goal."}]},
+     {t:"Programmers stopped responding to incentives once the bonus became normal", why:"The programmers responded strongly, because they fixed more bugs. But the incentive pointed them at the wrong target."},
+     {t:"The product was already perfect", why:"Nothing in the question suggests this. If fixes rise and quality doesn’t, look at how the reward was designed."},
+     {t:"The bonus rewards a count, which people can raise without better work", ok:true, why:"When a reward depends on something that’s easy to count, people can game it, like the rat tails in Hanoi."},
+     {t:"Bonuses always make work worse", why:"Many bonuses work. This one rewarded a number that people could raise without reaching the goal."}]},
    {id:"e2u13-cp06", lesson:"e2u13-l6", level:1, q:"Leila is promised 2,000 euros in one year. Which change would make its present value **smaller**?", options:[
-     {t:"A higher discount rate", ok:true, why:"Right. A higher rate means each future euro is discounted more, so the present value falls."},
-     {t:"A lower discount rate", why:"A lower rate gives the future payment more weight, so its present value rises."},
-     {t:"Receiving the money sooner", why:"Sooner money is discounted less, so its present value rises."},
-     {t:"Being more certain the money will be paid", why:"More certainty makes the payment more valuable today, not less."}]},
+     {t:"A higher discount rate", ok:true, why:"With a higher rate, each future euro is discounted more, so the present value falls."},
+     {t:"A lower discount rate", why:"With a lower rate, the future payment has more weight, so its present value rises."},
+     {t:"Receiving the money sooner", why:"If Leila gets the money sooner, it’s discounted less, so its present value rises."},
+     {t:"Being more certain the money will be paid", why:"If the payment is more certain, it’s worth more today, not less."}]},
    {id:"e2u13-cp07", lesson:"e2u13-l7", level:3, q:"Island A can make 40 nets or 20 canoes with all its workers. Island B can make 30 nets or 10 canoes. Each island’s frontier is a straight line. If they specialize by comparative advantage, which island should make canoes, and why?", options:[
-     {t:"Island B, because it makes fewer of both and needs the work", why:"Having less output overall doesn’t decide specialization. Compare opportunity costs."},
-     {t:"Island A, because a canoe costs it 2 nets, while it costs Island B 3 nets", ok:true, why:"Right. A: 40 ÷ 20 = 2 nets per canoe. B: 30 ÷ 10 = 3 nets. A’s cost is lower, so A makes canoes and B makes nets."},
-     {t:"Island A, because it has an absolute advantage in canoes", why:"A does make more canoes. But who should make what depends on what each island gives up, not on who makes more."},
-     {t:"Neither: when one island is better at both goods, specializing and trading can’t help", why:"Their opportunity costs differ, so both can gain by specializing."}]},
+     {t:"Island B, because it makes fewer of both and needs the work", why:"It doesn’t matter which island makes less overall. Compare their opportunity costs."},
+     {t:"Island A, because a canoe costs it 2 nets, while it costs Island B 3 nets", ok:true, why:"A canoe costs Island A 40 ÷ 20 = 2 nets and Island B 30 ÷ 10 = 3 nets. A’s cost is lower, so A makes canoes and B makes nets."},
+     {t:"Island A, because it has an absolute advantage in canoes", why:"Island A does make more canoes. But to decide who should make what, look at what each island gives up."},
+     {t:"Neither: when one island is better at both goods, specializing and trading can’t help", why:"The two islands have different opportunity costs, so both can gain if they specialize."}]},
    {id:"e2u13-cp08", lesson:"e2u13-l8", level:2, q:"A country’s PPF shows that moving from 100 to 110 tonnes of steel costs 5 tonnes of rice, but moving from 200 to 210 tonnes of steel costs 40 tonnes of rice. What best explains the difference?", options:[
-     {t:"The country is inside its frontier at 200 tonnes", why:"Points on the frontier are compared here; being inside would mean less, not more, cost."},
-     {t:"Rice prices rose in world markets", why:"The PPF is about what can be produced, not about prices."},
-     {t:"Increasing opportunity cost: the resources moved last suit rice best", ok:true, why:"Right. As steel output grows, the resources moved are better and better at rice, so each tonne of steel costs more rice."},
-     {t:"Steel and rice are made by exactly the same resources", why:"If resources were equally suited, the cost would stay the same and the frontier would be straight."}]},
+     {t:"The country is inside its frontier at 200 tonnes", why:"The question compares points on the frontier. If the country were inside it, more steel would cost less rice, not more."},
+     {t:"Rice prices rose in world markets", why:"The PPF shows what a country can produce. It isn’t about prices."},
+     {t:"Increasing opportunity cost: the resources moved last suit rice best", ok:true, why:"As the country makes more steel, it has to use resources that are better and better at growing rice. So each extra tonne of steel costs more rice."},
+     {t:"Steel and rice are made by exactly the same resources", why:"If all resources suited both goods equally, the cost would stay the same and the frontier would be straight."}]},
    {id:"e2u13-cp09", lesson:"e2u13-l9", level:1, q:"Which of these is a **positive** statement?", options:[
-     {t:"Taxes on sugary drinks are unfair to families with low incomes.", why:"“Unfair” is a value judgment, so this is normative."},
-     {t:"The city ought to build more bike lanes.", why:"“Ought to” signals a normative statement."},
-     {t:"It would be better to spend less on roads.", why:"“Better” depends on values, so this is normative."},
-     {t:"After the tax, sales of sugary drinks fell by a fifth.", ok:true, why:"Right. It is a claim about what happened, which data can check."}]},
+     {t:"Taxes on sugary drinks are unfair to families with low incomes.", why:"“Unfair” is a value judgment, so this statement is normative."},
+     {t:"The city ought to build more bike lanes.", why:"The words “ought to” show that this is a normative statement."},
+     {t:"It would be better to spend less on roads.", why:"What’s “better” depends on values, so this statement is normative."},
+     {t:"After the tax, sales of sugary drinks fell by a fifth.", ok:true, why:"This statement says what happened, and you can check it with data."}]},
    {id:"e2u13-cp10", lesson:"e2u13-l10", level:3, q:"A minister says: “Towns that gave small grants to new shops now have lower unemployment, which proves the grants work, so every town should copy them.” Which response fits both Lesson 9 and Lesson 10?", options:[
-     {t:"The claim is correct, because a correlation shows cause when the numbers are large", why:"Large numbers don’t remove third factors or reverse causality."},
-     {t:"“Should copy” is a value judgment, and the evidence is a correlation; towns that chose grants may differ in other ways", ok:true, why:"Right. The policy advice is normative, and the evidence needs a fair comparison to show cause."},
-     {t:"Nothing can be learned, because unemployment data are always wrong", why:"Data have limits, but they can still be used carefully with a good comparison."},
-     {t:"The only problem is that the minister used the word “proves”; the rest is fine", why:"The bigger problems are the missing comparison group and the jump to a value judgment."}]},
+     {t:"The claim is correct, because a correlation shows cause when the numbers are large", why:"Even with large numbers, there could be a third factor or reverse causality."},
+     {t:"“Should copy” is a value judgment, and the evidence is a correlation; towns that chose grants may differ in other ways", ok:true, why:"The minister’s advice is normative. And to show that the grants caused the change, you’d need a fair comparison."},
+     {t:"Nothing can be learned, because unemployment data are always wrong", why:"Data have limits, but you can still use them carefully if you have a good comparison."},
+     {t:"The only problem is that the minister used the word “proves”; the rest is fine", why:"There are bigger problems. There’s no comparison group, and the minister jumps to a value judgment."}]},
    {id:"e2u13-cp11", lesson:"e2u13-l11", level:2, q:"A government fixes the price of cooking oil below what buyers would pay, and orders factories to produce a set amount. Soon some shops have none while others have too much. Which idea from this unit best explains this?", options:[
-     {t:"Comparative advantage between the factories", why:"Comparative advantage explains who should make what in trade. It doesn’t explain oil missing in some shops and piling up in others."},
-     {t:"Diminishing marginal utility of cooking oil", why:"That is about each buyer’s satisfaction, not about why supplies reach the wrong places."},
-     {t:"Sunk costs in the factories", why:"Past spending on factories doesn’t explain the mismatch between shops."},
-     {t:"Hayek’s knowledge problem: without prices that move, local needs aren’t passed along", ok:true, why:"Right. Fixed prices and fixed orders can’t react to changing local needs."}]},
+     {t:"Comparative advantage between the factories", why:"Comparative advantage explains who should make what for trade. It doesn’t explain why oil is missing in some shops and piling up in others."},
+     {t:"Diminishing marginal utility of cooking oil", why:"This idea is about each buyer’s satisfaction. It doesn’t explain why supplies go to the wrong places."},
+     {t:"Sunk costs in the factories", why:"What the factories spent in the past doesn’t explain why some shops have too little oil and others too much."},
+     {t:"Hayek’s knowledge problem: without prices that move, local needs aren’t passed along", ok:true, why:"If prices and orders are fixed, they can’t react when local needs change."}]},
    {id:"e2u13-cp12", lesson:"e2u13-l12", level:3, q:"A town council debates two plans for a shared forest. Plan 1: sell it to a private firm, “because shared land is always ruined”. Plan 2: let residents keep managing it with their own rules, which have worked for 80 years. Which thinker’s findings most directly question the reason given for Plan 1, and what should the council still check?", options:[
-     {t:"Ostrom’s; it should still check whether the community’s rules include things like clear boundaries and monitoring", ok:true, why:"Right. Ostrom found many long-lasting community commons. Her research also shows what makes such rules work."},
-     {t:"Keynes’s; it should check whether the town is in a recession", why:"Keynes studied total spending and slumps, not how forests are governed."},
-     {t:"Friedman’s; it should check how fast money is growing", why:"Money growth and inflation don’t bear on how to manage a shared forest."},
-     {t:"Ricardo’s; it should check which town has a comparative advantage in wood", why:"Ricardo’s idea is about who should make what for trade. It says nothing about shared land."}]}
+     {t:"Ostrom’s; it should still check whether the community’s rules include things like clear boundaries and monitoring", ok:true, why:"Ostrom found many shared resources that communities had managed well for a long time. Her research also shows what makes their rules work."},
+     {t:"Keynes’s; it should check whether the town is in a recession", why:"Keynes studied total spending and slumps, not how people manage forests."},
+     {t:"Friedman’s; it should check how fast money is growing", why:"Money growth and inflation don’t tell the council how to manage a shared forest."},
+     {t:"Ricardo’s; it should check which town has a comparative advantage in wood", why:"Ricardo’s idea is about who should make what for trade. It doesn’t say anything about shared land."}]}
   ],
   codex:[
    {id:"scarcity-and-choice", title:"Scarcity, choice and opportunity cost", aka:["scarcity","trade-off","opportunity cost","budget constraint","sunk cost","factors of production","microeconomics","macroeconomics"], tags:["economics","foundations"],
@@ -1830,375 +1830,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u13-l1) ---- */
    {id:"e2u13-q01", lesson:"e2u13-l1", level:1, q:"Which definition of economics matches the one in this lesson?", options:[
-     {t:"The study of how people make choices when resources are scarce", ok:true, why:"Right. This is the OpenStax definition: decisions in the face of scarcity."},
-     {t:"The study of how people and businesses make as much money as they can", why:"Making money is one goal. Economics studies all choices under scarcity, including choices about time."},
-     {t:"The study of banks and the stock market", why:"Banks and markets are topics within economics, not its definition."},
+     {t:"The study of how people make choices when resources are scarce", ok:true, why:"OpenStax uses this definition too: economics is about decisions in the face of scarcity."},
+     {t:"The study of how people and businesses make as much money as they can", why:"Making money is only one goal. Economics studies all choices under scarcity, including choices about time."},
+     {t:"The study of banks and the stock market", why:"Banks and markets are topics in economics, but they don’t define it."},
      {t:"The study of how governments collect taxes", why:"Taxes are one topic. Economics also studies households, firms and markets."}]},
    {id:"e2u13-q02", lesson:"e2u13-l1", level:1, q:"Which question belongs to **macroeconomics**?", options:[
-     {t:"How many cooks should one restaurant hire?", why:"One firm’s hiring is a micro question."},
-     {t:"Why did the price of mangoes rise at one market in the capital this week?", why:"One product in one market is a micro question."},
-     {t:"Why did the whole country’s unemployment rate rise this year?", ok:true, why:"Right. Unemployment across a whole economy is a macro topic."},
-     {t:"Should a family buy a used car or a new one?", why:"A single household’s choice is micro."}]},
+     {t:"How many cooks should one restaurant hire?", why:"The question is about hiring in one firm, so it’s micro."},
+     {t:"Why did the price of mangoes rise at one market in the capital this week?", why:"The question is about one product in one market, so it’s micro."},
+     {t:"Why did the whole country’s unemployment rate rise this year?", ok:true, why:"Unemployment across a whole economy is a macro topic."},
+     {t:"Should a family buy a used car or a new one?", why:"One household has to make this choice, so it’s micro."}]},
    {id:"e2u13-q03", lesson:"e2u13-l1", level:2, q:"Dmitri says: “I have no money, so economics has nothing to say about my life.” Which reply fits the lesson best?", options:[
-     {t:"He is right: without any money he can’t buy anything at all, so he has no economic choices to make.", why:"Economics studies any choice under scarcity. Time and energy are scarce even without money."},
-     {t:"He still has only 24 hours a day, so he must choose how to use his time. That is an economic choice.", ok:true, why:"Right. Time is a scarce resource with other uses, so choosing how to use it is an economic choice."},
+     {t:"He is right: without any money he can’t buy anything at all, so he has no economic choices to make.", why:"Economics studies any choice under scarcity. Even without money, Dmitri’s time and energy are scarce."},
+     {t:"He still has only 24 hours a day, so he must choose how to use his time. That is an economic choice.", ok:true, why:"Time is scarce and has other uses, so Dmitri makes an economic choice whenever he decides how to use it."},
      {t:"Economics is only about countries, not people.", why:"Microeconomics studies single households and people too."},
-     {t:"He should study business to get some money first.", why:"This doesn’t answer his point. Economics applies to him already."}]},
+     {t:"He should study business to get some money first.", why:"This doesn’t answer Dmitri’s point. Economics already applies to him."}]},
    {id:"e2u13-q04", lesson:"e2u13-l1", level:2, q:"In Robbins’s 1932 definition, economics studies the relationship between “ends” and “scarce means which have alternative uses”. In Mei’s plan to use her savings for a cooking course, what are the **means**?", options:[
-     {t:"Her goal of becoming a cook", why:"That is the end: the goal she wants to reach."},
-     {t:"Her savings and her time", ok:true, why:"Right. Means are the scarce resources used to reach a goal, and each could be used in other ways."},
-     {t:"The restaurant she hopes to work in", why:"That is part of her goal, not a resource she has now."},
-     {t:"The rules of the cooking school", why:"Rules shape her choice, but they are not the scarce means she uses."}]},
+     {t:"Her goal of becoming a cook", why:"This is the end, the goal that Mei wants to reach."},
+     {t:"Her savings and her time", ok:true, why:"Means are the scarce resources that you use to reach a goal. Mei could use her savings and her time in other ways too."},
+     {t:"The restaurant she hopes to work in", why:"The restaurant is part of Mei’s goal. It isn’t a resource that she has now."},
+     {t:"The rules of the cooking school", why:"The rules shape Mei’s choice, but they aren’t the scarce means she uses."}]},
    {id:"e2u13-q05", lesson:"e2u13-l1", level:3, q:"A city lets street vendors sell only from licensed stalls, and the number of licenses is fixed. Vendors without a license start selling from bicycles. What does this case show best?", options:[
-     {t:"Markets follow natural laws, so rules have no effect.", why:"The rule clearly changed what vendors do. Rules shape markets."},
-     {t:"Economies are made by people and rules, and people respond when rules change.", ok:true, why:"Right. A rule changed the market, and vendors changed their choices in response."},
-     {t:"Street selling is a macroeconomic question.", why:"Vendors in one city are a micro topic."},
-     {t:"Economists, not city councils, should decide whether the license system is fair to vendors.", why:"Whether a rule is fair is a question about values. Economists can describe the effects; citizens decide."}]},
+     {t:"Markets follow natural laws, so rules have no effect.", why:"The rule clearly changed what the vendors do, so rules do shape markets."},
+     {t:"Economies are made by people and rules, and people respond when rules change.", ok:true, why:"The city’s rule changed the market, and then the vendors made different choices."},
+     {t:"Street selling is a macroeconomic question.", why:"The question is about vendors in one city, so it’s a micro topic."},
+     {t:"Economists, not city councils, should decide whether the license system is fair to vendors.", why:"Whether a rule is fair is a question about values. Economists can describe its effects, but citizens decide."}]},
    {id:"e2u13-q06", lesson:"e2u13-l1", level:3, q:"Two economists agree that a rise in interest rates will make families buy fewer cars. One says the rise is a good idea; the other says it is a bad one. What is the most likely reason they disagree?", options:[
-     {t:"One of them doesn’t understand microeconomics, because economists who know the facts always agree.", why:"They agree on the effect, so both understand the economics of it."},
-     {t:"They give different weight to the goals involved, such as lower inflation and more car sales.", ok:true, why:"Right. They agree on the facts but weigh the goals differently. That is a disagreement about values."},
+     {t:"One of them doesn’t understand microeconomics, because economists who know the facts always agree.", why:"The two economists agree on the effect, so they both understand the economics of it."},
+     {t:"They give different weight to the goals involved, such as lower inflation and more car sales.", ok:true, why:"They agree on the facts, but some goals matter more to one than to the other. So they disagree about values."},
      {t:"Interest rates are not an economic topic.", why:"Interest rates are a central macro topic."},
      {t:"Economists never disagree, so one must be lying.", why:"Economists often disagree, sometimes about evidence and sometimes about values."}]},
    /* ---- Lesson 2 (e2u13-l2) ---- */
    {id:"e2u13-q07", lesson:"e2u13-l2", level:1, q:"What does **scarcity** mean in economics?", options:[
-     {t:"People’s wants are greater than the resources available to meet them", ok:true, why:"Right. Scarcity is the gap between unlimited wants and limited means."},
-     {t:"A product has sold out in the shops", why:"That is a shortage, which is temporary. Scarcity is permanent."},
-     {t:"A family has very little money", why:"That is poverty. Rich people face scarcity too, for example of time."},
-     {t:"Something is very rare in nature, like gold or diamonds, so few people can own it", why:"Rare things are scarce, but so are common things like sand when people want more than is freely there."}]},
+     {t:"People’s wants are greater than the resources available to meet them", ok:true, why:"People’s wants are unlimited, but the means to meet them are limited. Scarcity is the gap between the two."},
+     {t:"A product has sold out in the shops", why:"This is a shortage, which is temporary. Scarcity is permanent."},
+     {t:"A family has very little money", why:"This is called poverty. Rich people face scarcity too, for example of time."},
+     {t:"Something is very rare in nature, like gold or diamonds, so few people can own it", why:"Rare things are scarce. But common things like sand are scarce too when people want more than they can get for free."}]},
    {id:"e2u13-q08", lesson:"e2u13-l2", level:1, q:"A bakery’s ovens belong to which factor of production?", options:[
      {t:"Land", why:"Land means natural resources such as soil, water and minerals."},
-     {t:"Labor", why:"Labor is human work. The bakers are labor; the ovens are not."},
-     {t:"Capital", ok:true, why:"Right. Ovens are tools made in order to make other goods, so they are capital."},
-     {t:"Entrepreneurship", why:"Entrepreneurship is organizing the factors and taking risks, not the tools themselves."}]},
+     {t:"Labor", why:"Labor is human work. The bakers do labor, but the ovens don’t."},
+     {t:"Capital", ok:true, why:"People made the ovens to produce other goods, so they’re capital."},
+     {t:"Entrepreneurship", why:"Entrepreneurship means organizing the factors and taking risks. The tools themselves are something else."}]},
    {id:"e2u13-q09", lesson:"e2u13-l2", level:2, q:"Fatima has 900 naira for samosas at 30 naira each and juice at 90 naira each. Which combination is **on** her budget line (it spends exactly 900 naira)?", options:[
-     {t:"15 samosas and 5 juices", ok:true, why:"Right. 15 × 30 = 450 and 5 × 90 = 450. 450 + 450 = 900 naira."},
-     {t:"20 samosas and 5 juices", why:"20 × 30 = 600 and 5 × 90 = 450, which is 1,050 naira. That is above her budget."},
-     {t:"10 samosas and 5 juices", why:"10 × 30 = 300 and 5 × 90 = 450, which is 750 naira. It is affordable, but below the line."},
-     {t:"30 samosas and 1 juice", why:"30 × 30 = 900 already, plus 90 for the juice, makes 990 naira. That is above her budget."}]},
+     {t:"15 samosas and 5 juices", ok:true, why:"15 × 30 = 450 and 5 × 90 = 450. Together that’s 900 naira, her whole budget."},
+     {t:"20 samosas and 5 juices", why:"20 × 30 = 600 and 5 × 90 = 450. Together that’s 1,050 naira, which is above her budget."},
+     {t:"10 samosas and 5 juices", why:"10 × 30 = 300 and 5 × 90 = 450. Together that’s 750 naira. She can afford it, but the point is below the line."},
+     {t:"30 samosas and 1 juice", why:"The samosas alone cost 30 × 30 = 900. With 90 more for the juice, that’s 990 naira, which is above her budget."}]},
    {id:"e2u13-q10", lesson:"e2u13-l2", level:2, q:"Ali’s weekly budget rises, but the prices of the two goods he buys stay the same. What happens to his budget line?", options:[
-     {t:"It moves outward, parallel to the old line, so more combinations become affordable", ok:true, why:"Right. With the same prices, he can buy more of both, so both ends of the line move out by the same share."},
-     {t:"It disappears, because with a bigger budget he no longer faces scarcity or has to choose", why:"A bigger budget is still a limit. He still has to choose."},
-     {t:"It becomes steeper", why:"The slope depends on the price ratio, which hasn’t changed."},
-     {t:"It moves inward", why:"A bigger budget allows more, not less."}]},
+     {t:"It moves outward, parallel to the old line, so more combinations become affordable", ok:true, why:"The prices are the same, so Ali can buy more of both goods. Both ends of the line move out by the same share."},
+     {t:"It disappears, because with a bigger budget he no longer faces scarcity or has to choose", why:"A bigger budget is still limited, so Ali still has to choose."},
+     {t:"It becomes steeper", why:"The slope depends on the ratio of the two prices, and that hasn’t changed."},
+     {t:"It moves inward", why:"With a bigger budget, Ali can buy more, not less."}]},
    {id:"e2u13-q11", lesson:"e2u13-l2", level:3, q:"After a heavy snowfall, a town’s only shop runs out of shovels for two days. A resident says: “Shovels have become scarce.” What would an economist say?", options:[
-     {t:"This is a shortage, a short gap at the current price. Shovels were scarce before the snow too, because they take resources to make.", ok:true, why:"Right. A shortage is temporary; scarcity is permanent and applies to almost every good."},
-     {t:"Shovels were not scarce before the snow, because the shop had plenty of them on its shelves; now that they are gone, they are scarce.", why:"Shovels always take resources to make and have a price, so they were scarce all along. The empty shelf is a shortage."},
-     {t:"Nothing can be scarce in a town with a shop.", why:"Shops sell scarce goods. Having a shop doesn’t end scarcity."},
-     {t:"Scarcity only applies to natural resources like water.", why:"Scarcity applies to goods, services, time and resources of every kind."}]},
+     {t:"This is a shortage, a short gap at the current price. Shovels were scarce before the snow too, because they take resources to make.", ok:true, why:"A shortage is temporary. Scarcity is permanent, and almost every good is scarce."},
+     {t:"Shovels were not scarce before the snow, because the shop had plenty of them on its shelves; now that they are gone, they are scarce.", why:"Shovels always have a price and take resources to make, so they were scarce all along. The empty shelf is a shortage."},
+     {t:"Nothing can be scarce in a town with a shop.", why:"Shops sell goods that are scarce. A town with a shop still has scarcity."},
+     {t:"Scarcity only applies to natural resources like water.", why:"Goods, services, time and all kinds of resources can be scarce."}]},
    {id:"e2u13-q12", lesson:"e2u13-l2", level:3, q:"A country decides that newly built housing will go first to nurses and teachers. Which basic economic question is this rule mainly answering?", options:[
-     {t:"What to produce", why:"The housing is already chosen. The rule decides who gets it."},
-     {t:"How to produce", why:"“How” is about methods of building. The rule is about who receives the homes."},
-     {t:"For whom to produce", ok:true, why:"Right. Deciding who gets the goods is the “for whom” question."},
-     {t:"Whether to have an economy at all", why:"Every society has an economy. This rule answers one of its three questions."}]},
+     {t:"What to produce", why:"The country has already decided to build housing. The rule decides who gets it."},
+     {t:"How to produce", why:"“How” is about the way the homes are built. The rule is about who gets them."},
+     {t:"For whom to produce", ok:true, why:"A “for whom” question asks who gets the goods, and the rule decides this."},
+     {t:"Whether to have an economy at all", why:"Every society has an economy. This rule answers one of the three basic questions."}]},
    /* ---- Lesson 3 (e2u13-l3) ---- */
    {id:"e2u13-q13", lesson:"e2u13-l3", level:1, q:"What is the **opportunity cost** of a choice?", options:[
-     {t:"The price you pay for it", why:"The price is part of the cost, but opportunity cost also includes time and other things you give up."},
-     {t:"The value of the next best alternative you give up", ok:true, why:"Right. Opportunity cost is the best option you didn’t choose."},
+     {t:"The price you pay for it", why:"The price is part of the cost. But opportunity cost also includes time and other things that you give up."},
+     {t:"The value of the next best alternative you give up", ok:true, why:"Think of the best option you didn’t choose. Its value is your opportunity cost."},
      {t:"The total of all the alternatives you didn’t choose", why:"You could only have chosen one alternative, so only the next best one counts."},
-     {t:"The money you have already spent on it", why:"Money already spent that can’t be recovered is a sunk cost, not the opportunity cost."}]},
+     {t:"The money you have already spent on it", why:"Money that you’ve already spent and can’t get back is called a sunk cost."}]},
    {id:"e2u13-q14", lesson:"e2u13-l3", level:1, q:"Which is a **sunk cost**?", options:[
-     {t:"Next month’s rent on an apartment you plan to rent", why:"You pay it only if you choose to rent, so it is a future cost that still matters."},
-     {t:"The wages you would give up by studying next year", why:"That is a future opportunity cost, which depends on your choice."},
-     {t:"A non-refundable fee you paid last week for a course", ok:true, why:"Right. It is already paid and can’t be recovered, whatever you decide now."},
-     {t:"A deposit you will get back when you return a rented tool", why:"It can be recovered, so it is not sunk."}]},
+     {t:"Next month’s rent on an apartment you plan to rent", why:"You pay this only if you decide to rent, so it’s a future cost that still matters."},
+     {t:"The wages you would give up by studying next year", why:"This is an opportunity cost in the future, and it depends on your choice."},
+     {t:"A non-refundable fee you paid last week for a course", ok:true, why:"You’ve already paid the fee and can’t get it back, whatever you decide now."},
+     {t:"A deposit you will get back when you return a rented tool", why:"You can get the deposit back, so it isn’t sunk."}]},
    {id:"e2u13-q15", lesson:"e2u13-l3", level:2, q:"Mei can work a 4-hour shift for 1,100 yen an hour, or spend the afternoon at a free museum. The shift is her next best option. What is the opportunity cost of the museum visit?", options:[
-     {t:"Nothing, because the museum is free", why:"The museum has no price, but going means giving up the shift’s pay."},
-     {t:"1,100 yen", why:"That is one hour’s pay. The shift is 4 hours long."},
-     {t:"4,400 yen of pay she gives up", ok:true, why:"Right. 4 × 1,100 = 4,400 yen is the value of her next best option."},
-     {t:"The price of a museum ticket in another city", why:"That isn’t something Mei gives up. Her next best option is the shift."}]},
+     {t:"Nothing, because the museum is free", why:"Mei doesn’t pay to go in, but she gives up the pay from her shift."},
+     {t:"1,100 yen", why:"1,100 yen is the pay for one hour, but the shift is 4 hours long."},
+     {t:"4,400 yen of pay she gives up", ok:true, why:"The shift is Mei’s next best option, and it pays 4 × 1,100 = 4,400 yen."},
+     {t:"The price of a museum ticket in another city", why:"Mei doesn’t give up a museum in another city. Her next best option is the shift."}]},
    {id:"e2u13-q16", lesson:"e2u13-l3", level:2, q:"To work out the cost of a year at college, which item should **not** be counted?", options:[
-     {t:"Tuition fees", why:"Fees are paid only because of college, so they count."},
-     {t:"Food the student would eat whether or not they studied", ok:true, why:"Right. A cost paid either way isn’t changed by the choice, so it isn’t part of its cost."},
-     {t:"Wages given up by not working full-time during the year", why:"These are given up because of college, so they are a big part of the opportunity cost."},
-     {t:"Books needed for the course", why:"Books are bought only because of the course, so they count."}]},
+     {t:"Tuition fees", why:"The student pays fees only because of college, so they count."},
+     {t:"Food the student would eat whether or not they studied", ok:true, why:"The student would pay for food either way. College doesn’t change this cost, so it isn’t part of the cost of college."},
+     {t:"Wages given up by not working full-time during the year", why:"The student gives up these wages because of college, so they’re a big part of the opportunity cost."},
+     {t:"Books needed for the course", why:"The student buys the books only because of the course, so they count."}]},
    {id:"e2u13-q17", lesson:"e2u13-l3", level:3, q:"A company has spent 40 million euros on a new factory. Finishing it will cost 10 million more. The finished factory will earn 8 million euros in total. A manager says: “We must finish it, or the 40 million is wasted.” What should the company consider?", options:[
-     {t:"The 40 million: it is too big to throw away.", why:"The 40 million is sunk. It can’t be recovered whatever the company does now."},
-     {t:"Only the future: 10 million more in costs against 8 million in earnings, so on these numbers finishing loses money.", ok:true, why:"Right. Looking forward, finishing costs 10 million and brings 8 million, so it adds a loss of 2 million."},
-     {t:"Whether the manager will be embarrassed.", why:"Feelings are real, but they don’t change which choice adds more value from now on."},
-     {t:"The total of 50 million against 8 million, since the whole project’s cost must be compared with all its future earnings", why:"Adding the sunk 40 million mixes the past with the future. Only the remaining 10 million can still be saved."}]},
+     {t:"The 40 million: it is too big to throw away.", why:"The 40 million is sunk. The company can’t get it back, whatever it does now."},
+     {t:"Only the future: 10 million more in costs against 8 million in earnings, so on these numbers finishing loses money.", ok:true, why:"From now on, finishing costs 10 million and brings in 8 million, so it adds a loss of 2 million."},
+     {t:"Whether the manager will be embarrassed.", why:"The manager’s feelings are real, but they don’t change which choice adds more value from now on."},
+     {t:"The total of 50 million against 8 million, since the whole project’s cost must be compared with all its future earnings", why:"If you add the sunk 40 million, you mix the past with the future. The company can still save only the remaining 10 million."}]},
    {id:"e2u13-q18", lesson:"e2u13-l3", level:3, q:"A village has a piece of shared land. It could become a football field or a vegetable garden for the school. People agree the garden would be second best. If the village builds the football field, what is the opportunity cost?", options:[
-     {t:"The vegetable garden that could have been there", ok:true, why:"Right. The next best use of the land is the garden, so that is what the village gives up."},
-     {t:"The cost of the football goals and nets only", why:"Those are money costs. The opportunity cost of the land is its best other use."},
-     {t:"Nothing, because the land was already owned", why:"Owning land doesn’t make its use free. Using it one way means not using it another."},
-     {t:"Every other possible use of the land added together", why:"The land could hold only one alternative at a time. Only the next best counts."}]},
+     {t:"The vegetable garden that could have been there", ok:true, why:"The garden is the next best use of the land, so the village gives it up."},
+     {t:"The cost of the football goals and nets only", why:"The goals and nets cost money. But the opportunity cost of the land is its best other use."},
+     {t:"Nothing, because the land was already owned", why:"The village owns the land, but using it still has a cost. If it’s used one way, it can’t be used another way."},
+     {t:"Every other possible use of the land added together", why:"There’s room for only one alternative at a time, so only the next best one counts."}]},
    /* ---- Lesson 4 (e2u13-l4) ---- */
    {id:"e2u13-q19", lesson:"e2u13-l4", level:1, q:"What does “thinking at the margin” mean?", options:[
-     {t:"Comparing the extra benefit and the extra cost of one more unit", ok:true, why:"Right. Marginal thinking looks at the next small step."},
-     {t:"Looking only at the total benefit of all units together", why:"Totals hide what the next unit adds. Marginal thinking looks at the next unit."},
-     {t:"Choosing the cheapest option every time", why:"Marginal thinking weighs cost against benefit; the cheapest option may add too little."},
-     {t:"Writing notes in the margins of a book", why:"In economics, the margin means the next step from where you are now."}]},
+     {t:"Comparing the extra benefit and the extra cost of one more unit", ok:true, why:"When you think at the margin, you look at the next small step."},
+     {t:"Looking only at the total benefit of all units together", why:"The total hides what the next unit adds, and that’s what you look at when you think at the margin."},
+     {t:"Choosing the cheapest option every time", why:"Thinking at the margin means comparing cost and benefit. The cheapest option may bring too little benefit."},
+     {t:"Writing notes in the margins of a book", why:"In economics, the margin is the next step from where you are now."}]},
    {id:"e2u13-q20", lesson:"e2u13-l4", level:1, q:"Which example shows **diminishing marginal utility**?", options:[
-     {t:"A second umbrella is less useful to you than the first", ok:true, why:"Right. The extra satisfaction from one more umbrella is smaller than from the first."},
-     {t:"An umbrella’s price rises in the rainy season", why:"That is a change in price, which Unit 17 explains with supply and demand."},
-     {t:"An umbrella you bought last year can’t be returned to the shop for a refund", why:"That is about a sunk cost, not about extra satisfaction."},
-     {t:"A factory makes more umbrellas with more workers", why:"That is about production, not about a buyer’s satisfaction."}]},
+     {t:"A second umbrella is less useful to you than the first", ok:true, why:"A second umbrella gives you less extra satisfaction than the first one did."},
+     {t:"An umbrella’s price rises in the rainy season", why:"This is a change in price. Unit 17 explains it with supply and demand."},
+     {t:"An umbrella you bought last year can’t be returned to the shop for a refund", why:"This example is about a sunk cost, not about extra satisfaction."},
+     {t:"A factory makes more umbrellas with more workers", why:"This example is about production, not about how satisfied a buyer is."}]},
    {id:"e2u13-q21", lesson:"e2u13-l4", level:2, q:"A farmer’s harvest rises from 2,000 kg to 2,600 kg with one more worker, and to 2,900 kg with a second extra worker. Each worker costs as much as 250 kg of crop. How many extra workers should the farmer hire?", options:[
-     {t:"None", why:"The first extra worker adds 600 kg, which is more than the 250 kg cost."},
-     {t:"One", why:"The second worker adds 2,900 − 2,600 = 300 kg, which is still more than the 250 kg cost."},
-     {t:"Two", ok:true, why:"Right. Both add more than they cost: 600 kg and 300 kg, each above 250 kg."},
-     {t:"As many as possible, because the harvest keeps rising", why:"A rising harvest isn’t enough. Each worker must add more than they cost."}]},
+     {t:"None", why:"The first extra worker adds 600 kg, which is more than the cost of 250 kg."},
+     {t:"One", why:"The second worker adds 2,900 − 2,600 = 300 kg. This is still more than the cost of 250 kg."},
+     {t:"Two", ok:true, why:"The first worker adds 600 kg and the second adds 300 kg. Each of them costs only 250 kg, so both are worth hiring."},
+     {t:"As many as possible, because the harvest keeps rising", why:"It isn’t enough that the harvest keeps rising. Each worker has to add more than they cost."}]},
    {id:"e2u13-q22", lesson:"e2u13-l4", level:2, q:"Why is water usually cheaper than diamonds, even though water is more necessary for life?", options:[
-     {t:"Because the price depends on the value of one more unit, and water is usually plentiful", ok:true, why:"Right. One more glass of plentiful water adds little, so its price is low."},
-     {t:"Because water is not useful", why:"Water is very useful in total. The point is about the value of one more glass."},
-     {t:"Because nobody owns water", why:"Water is often owned and sold. The explanation is the marginal value."},
-     {t:"Because diamonds cost much more to transport than water, which comes through pipes to most homes", why:"Transport is a small part. The main reason is the marginal value of each good."}]},
+     {t:"Because the price depends on the value of one more unit, and water is usually plentiful", ok:true, why:"Most places have plenty of water, so one more glass adds little and the price is low."},
+     {t:"Because water is not useful", why:"Water as a whole is very useful. But the price depends on the value of one more glass."},
+     {t:"Because nobody owns water", why:"People often own water and sell it. The marginal value explains why it’s cheaper."},
+     {t:"Because diamonds cost much more to transport than water, which comes through pipes to most homes", why:"Transport explains only a small part. The main reason is the marginal value of each good."}]},
    {id:"e2u13-q23", lesson:"e2u13-l4", level:3, q:"A website gets 10,000 visitors from its first 1,000 euros of ads and 1,500 more visitors from its second 1,000 euros. The manager says: “On average, each 1,000 euros brought 5,750 visitors, so let’s spend 10,000 euros.” What is the main problem?", options:[
-     {t:"The average hides that the second 1,000 euros added far fewer visitors; the next 1,000 may add even fewer", ok:true, why:"Right. Decisions should rest on what the next 1,000 euros adds, and that has already fallen from 10,000 to 1,500."},
-     {t:"Averages can never be used in economics", why:"Averages are useful, but not for deciding about the next unit."},
-     {t:"Ads never work", why:"The first 1,000 euros clearly worked. The question is what more spending adds."},
-     {t:"The manager forgot to count the sunk cost of the first 1,000 euros, which should be added to the cost of the second", why:"Sunk costs shouldn’t be counted. The problem is using the average instead of the marginal figure."}]},
+     {t:"The average hides that the second 1,000 euros added far fewer visitors; the next 1,000 may add even fewer", ok:true, why:"The manager should ask what the next 1,000 euros will add. That number has already fallen from 10,000 to 1,500."},
+     {t:"Averages can never be used in economics", why:"Averages are useful, but they don’t tell you what the next unit will add."},
+     {t:"Ads never work", why:"The ads clearly worked for the first 1,000 euros. The question is what more spending adds."},
+     {t:"The manager forgot to count the sunk cost of the first 1,000 euros, which should be added to the cost of the second", why:"The manager shouldn’t count sunk costs. The mistake is to use the average and not the marginal figure."}]},
    {id:"e2u13-q24", lesson:"e2u13-l4", level:3, q:"A bus company already runs 8 buses on a route. A 9th bus would carry 40 extra passengers a day and cost more than their fares. But the city wants fewer people driving. What is the best economic description of this choice?", options:[
-     {t:"The 9th bus’s marginal cost exceeds its fare income, but there may be other benefits, like less traffic, that the city could weigh", ok:true, why:"Right. Marginal thinking counts all the extra benefits and costs, including ones that don’t appear in fares. The city then has to judge how much they are worth."},
-     {t:"The 9th bus is clearly worth it, because 8 buses were worth it", why:"The first 8 buses don’t tell you what the 9th adds. Look at the margin."},
-     {t:"The 9th bus is never worth it, because fares don’t cover it", why:"Fares are not the only benefit. Less traffic or pollution may matter too."},
-     {t:"The company should look at the average cost per bus across all 9 buses, and add the 9th only if that average is below the fare income", why:"The average hides what the 9th bus adds. Use marginal figures."}]},
+     {t:"The 9th bus’s marginal cost exceeds its fare income, but there may be other benefits, like less traffic, that the city could weigh", ok:true, why:"Marginal thinking counts all the extra benefits and costs, even if they don’t appear in the fares. Then the city has to judge how much they’re worth."},
+     {t:"The 9th bus is clearly worth it, because 8 buses were worth it", why:"The first 8 buses don’t tell you what the 9th one adds, so look at the margin."},
+     {t:"The 9th bus is never worth it, because fares don’t cover it", why:"Fares aren’t the only benefit. Less traffic and less pollution may matter too."},
+     {t:"The company should look at the average cost per bus across all 9 buses, and add the 9th only if that average is below the fare income", why:"The average hides what the 9th bus adds, so use marginal figures."}]},
    /* ---- Lesson 5 (e2u13-l5) ---- */
    {id:"e2u13-q25", lesson:"e2u13-l5", level:1, q:"What is an **incentive**?", options:[
-     {t:"Anything that makes one choice more or less attractive than another", ok:true, why:"Right. Rewards and penalties of any kind, money or not, are incentives."},
-     {t:"A payment from the government to people who do what it wants them to do", why:"Some incentives are payments, but praise, fines, prices and duty are incentives too."},
-     {t:"A law that forbids something", why:"A ban can create incentives, but incentives are much wider than laws."},
-     {t:"The price of a good after tax", why:"A price is one kind of incentive, not the definition."}]},
+     {t:"Anything that makes one choice more or less attractive than another", ok:true, why:"Rewards and penalties of any kind are incentives, whether they involve money or not."},
+     {t:"A payment from the government to people who do what it wants them to do", why:"Some incentives are payments. But praise, fines, prices and a sense of duty are incentives too."},
+     {t:"A law that forbids something", why:"A ban can create incentives, but there are many incentives that aren’t laws."},
+     {t:"The price of a good after tax", why:"A price is only one kind of incentive."}]},
    {id:"e2u13-q26", lesson:"e2u13-l5", level:1, q:"In the Hanoi rat reward of 1902, what did people bring to officials to claim the reward?", options:[
-     {t:"Whole dead rats", why:"Officials didn’t want piles of dead rats, so they asked for something smaller."},
-     {t:"Rat tails", ok:true, why:"Right. Paying for tails made it possible to cut off a tail and let the rat live, or even breed rats."},
-     {t:"Photographs of rats", why:"Officials asked for tails, which were small and easy to count."},
-     {t:"Written reports", why:"The reward was paid for each tail brought in."}]},
+     {t:"Whole dead rats", why:"The officials didn’t want piles of dead rats, so they asked for something smaller."},
+     {t:"Rat tails", ok:true, why:"People could cut off the tail and let the rat live, or even breed rats to get more tails."},
+     {t:"Photographs of rats", why:"The officials wanted something small and easy to count."},
+     {t:"Written reports", why:"The officials paid for each thing that people brought in, not for reports."}]},
    {id:"e2u13-q27", lesson:"e2u13-l5", level:2, q:"Why did late pickups **rise** in the day-care centers that introduced a small fine?", options:[
-     {t:"The fine was so large that parents stopped caring about the rules and simply paid it every time", why:"The fine was small. The researchers’ explanation is that it felt like a price."},
-     {t:"Parents seemed to treat the fine as a price for extra care, which replaced their sense of duty", ok:true, why:"Right. Gneezy and Rustichini’s title, “A Fine Is a Price”, sums up this explanation."},
-     {t:"The teachers asked parents to come later", why:"Nothing suggests this. The change followed the fine."},
-     {t:"Parents didn’t know about the fine", why:"If they hadn’t known, their behavior wouldn’t have changed after it was introduced."}]},
+     {t:"The fine was so large that parents stopped caring about the rules and simply paid it every time", why:"The fine was small. The researchers think that it felt like a price."},
+     {t:"Parents seemed to treat the fine as a price for extra care, which replaced their sense of duty", ok:true, why:"Gneezy and Rustichini called their study “A Fine Is a Price”, and that title sums up this explanation."},
+     {t:"The teachers asked parents to come later", why:"Nothing suggests this. More parents came late after the fine was introduced."},
+     {t:"Parents didn’t know about the fine", why:"If the parents hadn’t known about the fine, they wouldn’t have changed their behavior after it was introduced."}]},
    {id:"e2u13-q28", lesson:"e2u13-l5", level:2, q:"A city bans cars with even-numbered plates from driving on Mondays to cut traffic. What response would most clearly **work against** the goal?", options:[
-     {t:"Some families buy a second car with an odd-numbered plate", ok:true, why:"Right. This gets around the rule and may even add cars, as happened in Mexico City."},
-     {t:"Some people take the bus on Mondays", why:"That is what the rule intended."},
-     {t:"Some people work from home on Mondays", why:"That reduces traffic, as intended."},
-     {t:"Some people share rides on Mondays", why:"Sharing rides cuts the number of cars, as intended."}]},
+     {t:"Some families buy a second car with an odd-numbered plate", ok:true, why:"The family gets around the rule, and there may even be more cars. This happened in Mexico City."},
+     {t:"Some people take the bus on Mondays", why:"The city wanted people to do this."},
+     {t:"Some people work from home on Mondays", why:"If people work from home, there’s less traffic, as the city intended."},
+     {t:"Some people share rides on Mondays", why:"When people share rides, there are fewer cars on the road, as the city intended."}]},
    {id:"e2u13-q29", lesson:"e2u13-l5", level:3, q:"A government pays police units a bonus for each arrest. A year later, arrests are up, but serious crime has not fallen. Which explanation fits this lesson best?", options:[
-     {t:"The bonus rewarded an easy number, so units may have made more minor arrests instead of preventing serious crime", ok:true, why:"Right. When a measure becomes a target, people work to hit the number, which may not match the goal (Goodhart’s law)."},
-     {t:"Police don’t respond to incentives, so a bonus can’t change what officers actually choose to do on the job each day", why:"Arrests rose, so they did respond. The incentive pointed at the wrong target."},
-     {t:"Crime always rises when arrests rise", why:"Nothing in the lesson supports this. The issue is what the bonus rewarded."},
-     {t:"The bonus was a moral incentive", why:"A bonus is a money incentive. The problem is what it was tied to."}]},
+     {t:"The bonus rewarded an easy number, so units may have made more minor arrests instead of preventing serious crime", ok:true, why:"When a measure becomes a target, people work to reach the number, and that may not match the goal. This is called Goodhart’s law."},
+     {t:"Police don’t respond to incentives, so a bonus can’t change what officers actually choose to do on the job each day", why:"The police did respond, because arrests rose. But the incentive pointed them at the wrong target."},
+     {t:"Crime always rises when arrests rise", why:"The lesson doesn’t say this. Think about what the bonus rewarded."},
+     {t:"The bonus was a moral incentive", why:"A bonus is a money incentive. The problem is what the police were rewarded for."}]},
    {id:"e2u13-q30", lesson:"e2u13-l5", level:3, q:"A village has always cleaned its well together, out of a sense of shared duty. The council now plans to pay people a small amount for each hour of cleaning. Based on the lesson, what is a real risk?", options:[
-     {t:"The payment could replace the sense of duty, so some people stop helping unless they are paid enough", ok:true, why:"Right. As in the day-care study, money can push out a moral or social incentive that already worked."},
-     {t:"Nobody will ever clean the well again", why:"That is too strong. Some will still help; the risk is that duty weakens."},
-     {t:"Payments always work better than duty", why:"The lesson shows that money can sometimes weaken an existing habit."},
-     {t:"There is no risk, because incentives always add up: duty plus money gives people two good reasons to help", why:"Incentives can work against each other. Adding money can reduce a moral incentive."}]},
+     {t:"The payment could replace the sense of duty, so some people stop helping unless they are paid enough", ok:true, why:"The day-care study showed this too. Money can push out a moral or social incentive that already worked."},
+     {t:"Nobody will ever clean the well again", why:"This is too strong. Some people will still help, but the sense of duty may get weaker."},
+     {t:"Payments always work better than duty", why:"The lesson shows that money can sometimes weaken a habit that people already have."},
+     {t:"There is no risk, because incentives always add up: duty plus money gives people two good reasons to help", why:"Incentives can work against each other. If you add money, you can weaken a moral incentive."}]},
    /* ---- Lesson 6 (e2u13-l6) ---- */
    {id:"e2u13-q31", lesson:"e2u13-l6", level:1, q:"What does **discounting** do?", options:[
-     {t:"It works out what a future amount is worth today", ok:true, why:"Right. Discounting moves an amount backward in time to its present value."},
-     {t:"It lowers the price of a good during a sale in a shop", why:"That is the everyday meaning. In economics, discounting is about time."},
-     {t:"It adds interest to savings", why:"Adding interest moves money forward. Discounting moves it backward."},
-     {t:"It removes inflation from prices", why:"Removing inflation is a different adjustment, taught in Unit 18."}]},
+     {t:"It works out what a future amount is worth today", ok:true, why:"Discounting moves an amount backward in time to find its present value."},
+     {t:"It lowers the price of a good during a sale in a shop", why:"In everyday language, it means this. In economics, discounting is about time."},
+     {t:"It adds interest to savings", why:"When you add interest, you move money forward in time. Discounting moves it backward."},
+     {t:"It removes inflation from prices", why:"Removing inflation is a different calculation. You’ll learn it in Unit 18."}]},
    {id:"e2u13-q32", lesson:"e2u13-l6", level:1, q:"In economics, what is **interest**?", options:[
-     {t:"A tax on savings", why:"Taxes are paid to governments. Interest is paid by a borrower to a lender."},
-     {t:"The price paid for using money now instead of later", ok:true, why:"Right. A borrower pays it; a saver or lender earns it."},
-     {t:"A fee for opening a bank account", why:"Fees are charges for services. Interest is a payment for the use of money over time."},
-     {t:"The rise in prices in general", why:"That is inflation."}]},
+     {t:"A tax on savings", why:"People pay taxes to a government. A borrower pays interest to a lender."},
+     {t:"The price paid for using money now instead of later", ok:true, why:"Borrowers pay interest, and savers or lenders earn it."},
+     {t:"A fee for opening a bank account", why:"A fee pays for a service. Interest pays for the use of money over time."},
+     {t:"The rise in prices in general", why:"This is called inflation."}]},
    {id:"e2u13-q33", lesson:"e2u13-l6", level:2, q:"At 10% a year, what is 1,100 euros received in one year worth today?", options:[
-     {t:"990 euros", why:"This subtracts 10% of 1,100. To reverse 10% growth, divide by 1.10."},
-     {t:"1,000 euros", ok:true, why:"Right. 1,100 ÷ 1.10 = 1,000. Check: 1,000 grows to 1,100 in a year at 10%."},
-     {t:"1,100 euros", why:"That ignores the cost of waiting. A future amount is worth less today."},
-     {t:"1,210 euros", why:"That moves the money forward another year (× 1.10). Discounting goes backward."}]},
+     {t:"990 euros", why:"You subtracted 10% of 1,100. To reverse 10% growth, divide by 1.10."},
+     {t:"1,000 euros", ok:true, why:"Divide to go back a year: 1,100 ÷ 1.10 = 1,000. You can check it, because 1,000 euros grow to 1,100 in a year at 10%."},
+     {t:"1,100 euros", why:"This leaves out the cost of waiting. An amount in the future is worth less today."},
+     {t:"1,210 euros", why:"You multiplied by 1.10, which moves the money forward another year. Discounting moves it backward."}]},
    {id:"e2u13-q34", lesson:"e2u13-l6", level:2, q:"Why does the second year of savings at 5% earn a little more interest than the first year?", options:[
-     {t:"Because the bank usually raises the interest rate in the second year", why:"The rate stays at 5%. The amount it applies to has grown."},
-     {t:"Because interest is now also earned on the first year’s interest", ok:true, why:"Right. This is compound interest: 5% of 1,050 is more than 5% of 1,000."},
-     {t:"Because of inflation", why:"Inflation changes what money buys. It doesn’t change the interest the bank pays."},
-     {t:"Because savers pay a fee in the first year", why:"Nothing about fees is involved. The difference comes from interest on interest."}]},
+     {t:"Because the bank usually raises the interest rate in the second year", why:"The rate stays at 5%, but the amount in the account has grown."},
+     {t:"Because interest is now also earned on the first year’s interest", ok:true, why:"This is called compound interest. 5% of 1,050 is more than 5% of 1,000."},
+     {t:"Because of inflation", why:"Inflation changes what you can buy with your money. It doesn’t change the interest that the bank pays."},
+     {t:"Because savers pay a fee in the first year", why:"Fees have nothing to do with it. The difference comes from interest on interest."}]},
    {id:"e2u13-q35", lesson:"e2u13-l6", level:3, q:"A town compares two projects with the same cost today. Project A gives its benefits within 3 years. Project B gives the same total benefits, but spread over years 20 to 40. The town uses a high discount rate. What will its calculation probably show?", options:[
-     {t:"Project A looks better, because a high rate shrinks benefits far in the future a lot", ok:true, why:"Right. The further away a benefit is, the more a high discount rate reduces its present value."},
-     {t:"Project B looks better, because its benefits last much longer and help more future people", why:"They come later, and a high rate gives late benefits little weight."},
-     {t:"They look the same, because the totals are equal", why:"Equal totals at different times have different present values."},
-     {t:"The discount rate doesn’t affect projects with the same cost", why:"The rate affects the value of the benefits, which differ in timing."}]},
+     {t:"Project A looks better, because a high rate shrinks benefits far in the future a lot", ok:true, why:"The further away a benefit is, the more a high discount rate reduces its present value."},
+     {t:"Project B looks better, because its benefits last much longer and help more future people", why:"Project B’s benefits come later, and with a high rate, late benefits count for little."},
+     {t:"They look the same, because the totals are equal", why:"Even if two totals are equal, their present values differ when the benefits come at different times."},
+     {t:"The discount rate doesn’t affect projects with the same cost", why:"The rate changes the value of the benefits, and these come at different times."}]},
    {id:"e2u13-q36", lesson:"e2u13-l6", level:3, q:"Diego earns little and has no savings. He chooses 9,000 pesos now instead of 10,000 pesos in three months. A friend calls this irrational. What does the lesson suggest?", options:[
      {t:"His friend is right: waiting always pays", why:"Waiting has costs, and for Diego they may be high."},
-     {t:"His choice may be sensible: with no savings, money now may cover urgent needs, and the later payment carries risk", ok:true, why:"Right. Circumstances change how much the present matters. When money is very short, the present has to come first."},
+     {t:"His choice may be sensible: with no savings, money now may cover urgent needs, and the later payment carries risk", ok:true, why:"How much the present matters depends on a person’s situation. When money is very short, the present has to come first."},
      {t:"He should have taken a loan to cover his needs now, then safely waited three months for the full 10,000 pesos instead", why:"A loan has its own costs and risks, and the lesson gives no advice on borrowing."},
-     {t:"Interest rates don’t affect choices like this", why:"The cost of waiting, including interest and risk, is exactly what this choice is about."}]},
+     {t:"Interest rates don’t affect choices like this", why:"This choice depends on the cost of waiting, which includes interest and risk."}]},
    /* ---- Lesson 7 (e2u13-l7) ---- */
    {id:"e2u13-q37", lesson:"e2u13-l7", level:1, q:"What is a **comparative advantage**?", options:[
-     {t:"Being able to make more of a good than someone else, using the same amount of time", why:"That is absolute advantage."},
-     {t:"Being able to make a good at a lower opportunity cost than someone else", ok:true, why:"Right. Comparative advantage compares what each producer gives up."},
-     {t:"Having lower wages than another country", why:"Wages can matter, but comparative advantage is defined by opportunity cost."},
-     {t:"Being the only producer of a good", why:"That is a monopoly, a topic in Unit 17."}]},
+     {t:"Being able to make more of a good than someone else, using the same amount of time", why:"This is called absolute advantage."},
+     {t:"Being able to make a good at a lower opportunity cost than someone else", ok:true, why:"With comparative advantage, you compare what each producer gives up."},
+     {t:"Having lower wages than another country", why:"Wages can matter, but comparative advantage depends on opportunity cost."},
+     {t:"Being the only producer of a good", why:"This is called a monopoly. It’s a topic in Unit 17."}]},
    {id:"e2u13-q38", lesson:"e2u13-l7", level:1, q:"In Adam Smith’s pin factory (1776), about how many pins did ten specialized workers make in a day?", options:[
-     {t:"About 48,000", ok:true, why:"Right. Smith wrote “upwards of forty-eight thousand pins in a day”, about 4,800 each."},
-     {t:"About 200", why:"Smith said a worker alone could not make twenty, perhaps not one. Ten specialized workers made far more."},
-     {t:"About 4,800", why:"That is about the number per worker, not the total for ten."},
-     {t:"About 1 million", why:"Smith’s figure was upwards of 48,000."}]},
+     {t:"About 48,000", ok:true, why:"Smith wrote “upwards of forty-eight thousand pins in a day”. That’s about 4,800 for each worker."},
+     {t:"About 200", why:"Smith said that one worker alone could not make twenty pins, and perhaps not even one. Ten specialized workers made far more than 200."},
+     {t:"About 4,800", why:"This is about the number for each worker, not the total for ten."},
+     {t:"About 1 million", why:"This is far too many. Smith’s figure was upwards of 48,000."}]},
    {id:"e2u13-q39", lesson:"e2u13-l7", level:2, q:"In an hour, Fatima can type 10 pages or answer 20 emails. Omar can type 4 pages or answer 4 emails. Who has the comparative advantage in **typing pages**?", options:[
-     {t:"Fatima, because she types more pages in an hour than Omar does, 10 against 4", why:"That is absolute advantage. Compare what each gives up to type one page."},
-     {t:"Omar, because a page costs him 1 email, while it costs Fatima 2 emails", ok:true, why:"Right. Omar: 4 ÷ 4 = 1 email per page. Fatima: 20 ÷ 10 = 2 emails per page. Omar’s cost is lower."},
-     {t:"Neither, because Fatima is better at both", why:"Each person has a comparative advantage in something, even if one is better at both."},
-     {t:"Both have the same opportunity cost", why:"Their costs differ: 1 email for Omar, 2 for Fatima."}]},
+     {t:"Fatima, because she types more pages in an hour than Omar does, 10 against 4", why:"Fatima has an absolute advantage. Now compare what each of them gives up to type one page."},
+     {t:"Omar, because a page costs him 1 email, while it costs Fatima 2 emails", ok:true, why:"A page costs Omar 4 ÷ 4 = 1 email, and it costs Fatima 20 ÷ 10 = 2 emails. Omar’s cost is lower."},
+     {t:"Neither, because Fatima is better at both", why:"Everyone has a comparative advantage in something, even if one person is better at both tasks."},
+     {t:"Both have the same opportunity cost", why:"They have different costs. A page costs Omar 1 email and Fatima 2."}]},
    {id:"e2u13-q40", lesson:"e2u13-l7", level:2, q:"In Ricardo’s 1817 example, why should England export cloth even though Portugal can make cloth with fewer workers?", options:[
-     {t:"Because England’s opportunity cost of cloth, in wine given up, is lower than Portugal’s", ok:true, why:"Right. Cloth is England’s relatively cheaper good, so that is its comparative advantage."},
+     {t:"Because England’s opportunity cost of cloth, in wine given up, is lower than Portugal’s", ok:true, why:"England gives up less wine for its cloth than Portugal does, so it has the comparative advantage in cloth."},
      {t:"Because England has an absolute advantage in cloth, needing fewer workers to make it than Portugal", why:"Portugal needs fewer workers for cloth (90 against 100), so England has no absolute advantage."},
-     {t:"Because Portugal doesn’t want cloth", why:"Portugal imports cloth in the example. The reason is opportunity cost."},
-     {t:"Because wine can’t be traded", why:"Wine is traded in the example: Portugal exports it."}]},
+     {t:"Because Portugal doesn’t want cloth", why:"In the example, Portugal imports cloth. Look at the opportunity costs."},
+     {t:"Because wine can’t be traded", why:"In the example, wine is traded, and Portugal exports it."}]},
    {id:"e2u13-q41", lesson:"e2u13-l7", level:3, q:"Two neighbors, Kai and Lina, both grow vegetables and fix bicycles. Lina is faster at both. Kai says: “I should do everything myself, because Lina won’t gain anything from me.” What is wrong with his reasoning?", options:[
-     {t:"If their opportunity costs differ, both can gain by each specializing in their lower-cost task and trading", ok:true, why:"Right. Gains depend on comparative advantage, not on who is faster at everything."},
-     {t:"Nothing: if Lina is faster at both, trade can’t help either of them", why:"This confuses absolute and comparative advantage. Both can gain."},
-     {t:"Lina should do everything for both of them", why:"Lina’s time is scarce. Doing everything would cost her more than trading."},
-     {t:"Kai should stop working", why:"Kai’s work still has value where his opportunity cost is lower."}]},
+     {t:"If their opportunity costs differ, both can gain by each specializing in their lower-cost task and trading", ok:true, why:"The gains depend on comparative advantage. It doesn’t matter that Lina is faster at everything."},
+     {t:"Nothing: if Lina is faster at both, trade can’t help either of them", why:"This confuses absolute and comparative advantage. Both of them can gain."},
+     {t:"Lina should do everything for both of them", why:"Lina’s time is scarce. It would cost her more to do everything than to trade."},
+     {t:"Kai should stop working", why:"Kai’s work is still valuable where his opportunity cost is lower."}]},
    {id:"e2u13-q42", lesson:"e2u13-l7", level:3, q:"A report says: “Since trade with other countries grew, the country’s total income rose. So every worker is better off.” What is the main problem with the conclusion?", options:[
-     {t:"A rise in total income can hide losses for some groups, such as workers in industries that face new imports", ok:true, why:"Right. Total gains and individual losses can happen at the same time."},
-     {t:"Trade never raises a country’s total income, so the rise in total income must have come from something else entirely", why:"Comparative advantage shows how trade can raise total output. The problem is about who gains."},
-     {t:"Workers are never affected by trade", why:"Workers in industries facing new imports can be strongly affected."},
-     {t:"Total income can’t be measured", why:"It can be measured (Unit 18). The problem is jumping from the total to every worker."}]},
+     {t:"A rise in total income can hide losses for some groups, such as workers in industries that face new imports", ok:true, why:"A country can gain in total while some of its people lose."},
+     {t:"Trade never raises a country’s total income, so the rise in total income must have come from something else entirely", why:"Comparative advantage shows how trade can raise total output. The problem here is who gains from it."},
+     {t:"Workers are never affected by trade", why:"Trade can strongly affect workers in industries that face new imports."},
+     {t:"Total income can’t be measured", why:"Total income can be measured, as you’ll see in Unit 18. The mistake is to go from the total to every worker."}]},
    /* ---- Lesson 8 (e2u13-l8) ---- */
    {id:"e2u13-q43", lesson:"e2u13-l8", level:1, q:"What does a **production possibilities frontier** show?", options:[
-     {t:"The combinations of two goods an economy can make when it uses all its resources and current technology", ok:true, why:"Right. It is the society’s menu of what is possible."},
+     {t:"The combinations of two goods an economy can make when it uses all its resources and current technology", ok:true, why:"You can think of it as a menu that shows a society what’s possible."},
      {t:"The prices of two goods in a market", why:"Prices come from supply and demand (Unit 17). The PPF shows what can be produced."},
-     {t:"What a society should produce", why:"It shows what is possible. Which point is best depends on values."},
-     {t:"How much of each of two goods one person can afford to buy with a fixed weekly budget at today’s prices in the shops", why:"That is a budget constraint (Lesson 2)."}]},
+     {t:"What a society should produce", why:"The PPF shows what’s possible. Which point is best depends on values."},
+     {t:"How much of each of two goods one person can afford to buy with a fixed weekly budget at today’s prices in the shops", why:"This is called a budget constraint (Lesson 2)."}]},
    {id:"e2u13-q44", lesson:"e2u13-l8", level:1, q:"A point **inside** a country’s PPF means that…", options:[
-     {t:"the country can’t produce that combination", why:"Points outside the frontier can’t be reached. Points inside can."},
-     {t:"some resources are unused or used badly", ok:true, why:"Right. The economy could make more of both goods."},
-     {t:"the country is as efficient as possible", why:"Productive efficiency means being on the frontier, not inside it."},
-     {t:"the country trades with others", why:"Trade lets a country consume outside its frontier; it says nothing about points inside."}]},
+     {t:"the country can’t produce that combination", why:"The country can reach points inside the frontier. It can’t reach points outside it."},
+     {t:"some resources are unused or used badly", ok:true, why:"If the country used its resources better, it could make more of both goods."},
+     {t:"the country is as efficient as possible", why:"A country is productively efficient when it’s on the frontier, not inside it."},
+     {t:"the country trades with others", why:"With trade, a country can consume outside its frontier. A point inside the frontier doesn’t tell you anything about trade."}]},
    {id:"e2u13-q45", lesson:"e2u13-l8", level:2, q:"A country can make 60 tractors and 200 tonnes of wheat, or 70 tractors and 170 tonnes of wheat, using all its resources. What is the opportunity cost of each of the 10 extra tractors?", options:[
-     {t:"3 tonnes of wheat", ok:true, why:"Right. 200 − 170 = 30 tonnes for 10 tractors, so 30 ÷ 10 = 3 tonnes each."},
-     {t:"30 tonnes of wheat", why:"30 tonnes is the cost of all 10 tractors. Divide by 10."},
-     {t:"10 tractors", why:"Opportunity cost is measured in what is given up, here wheat."},
-     {t:"170 tonnes of wheat", why:"That is the wheat still produced, not the wheat given up."}]},
+     {t:"3 tonnes of wheat", ok:true, why:"The country gives up 200 − 170 = 30 tonnes for 10 tractors, so each one costs 30 ÷ 10 = 3 tonnes."},
+     {t:"30 tonnes of wheat", why:"30 tonnes is the cost of all 10 tractors. Divide it by 10."},
+     {t:"10 tractors", why:"Measure the opportunity cost in the thing that’s given up, which is wheat here."},
+     {t:"170 tonnes of wheat", why:"The country still produces 170 tonnes of wheat. The question is about the wheat it gives up."}]},
    {id:"e2u13-q46", lesson:"e2u13-l8", level:2, q:"Which event would shift a country’s PPF **outward**?", options:[
-     {t:"A rise in unemployment", why:"That moves the economy to a point inside the frontier; the frontier itself doesn’t move."},
-     {t:"A large flood that destroys many roads, bridges and factories across the country", why:"Losing capital shifts the frontier inward."},
-     {t:"A new technology that lets factories make more with the same workers", ok:true, why:"Right. Better technology raises what the economy can make."},
-     {t:"A change in what people prefer to buy", why:"Preferences change which point is chosen, not where the frontier is."}]},
+     {t:"A rise in unemployment", why:"When unemployment rises, the economy moves to a point inside the frontier. The frontier itself doesn’t move."},
+     {t:"A large flood that destroys many roads, bridges and factories across the country", why:"The country loses capital, so the frontier shifts inward."},
+     {t:"A new technology that lets factories make more with the same workers", ok:true, why:"With better technology, the economy can make more."},
+     {t:"A change in what people prefer to buy", why:"Preferences change which point people choose. They don’t move the frontier."}]},
    {id:"e2u13-q47", lesson:"e2u13-l8", level:3, q:"A country is on its PPF. Its leaders promise “more hospitals, more schools and lower taxes, all next year, with no cuts anywhere”. Based on the PPF, what is the most reasonable response?", options:[
-     {t:"If resources are fully used, more of some goods needs less of others, unless the frontier shifts out or unused resources exist", ok:true, why:"Right. On the frontier, more of one thing has an opportunity cost. The promise would need growth, unused resources, or trade-offs somewhere."},
-     {t:"It is always possible, because governments can make more of everything", why:"Governments face the same frontier as everyone else in the economy."},
-     {t:"It is impossible, because the frontier can never shift", why:"The frontier can shift out with growth, but usually not quickly."},
-     {t:"Hospitals and schools are not goods, so the PPF doesn’t apply", why:"They use workers, land and materials, so the PPF logic applies."}]},
+     {t:"If resources are fully used, more of some goods needs less of others, unless the frontier shifts out or unused resources exist", ok:true, why:"On the frontier, more of one thing always has an opportunity cost. To keep the promise, the country would need growth, unused resources or cuts somewhere."},
+     {t:"It is always possible, because governments can make more of everything", why:"The government faces the same frontier as everyone else in the economy."},
+     {t:"It is impossible, because the frontier can never shift", why:"The frontier can shift out when an economy grows, but usually not quickly."},
+     {t:"Hospitals and schools are not goods, so the PPF doesn’t apply", why:"Hospitals and schools use workers, land and materials, so the PPF applies to them too."}]},
    {id:"e2u13-q48", lesson:"e2u13-l8", level:3, q:"Country X makes mostly consumer goods today. Country Y makes more machines and fewer consumer goods. Both are on their frontiers. What does the PPF model suggest about the future?", options:[
-     {t:"Country Y’s frontier may shift out faster, because more machines today raise what it can make later", ok:true, why:"Right. Capital goods today can raise future output: a now-or-later trade-off for a whole society."},
-     {t:"Country X will grow faster, because people who enjoy more consumer goods now are happier and work harder", why:"Consumer goods raise well-being now but do less to raise future output."},
-     {t:"Both frontiers will stay the same", why:"Investment in machines can shift a frontier out over time."},
+     {t:"Country Y’s frontier may shift out faster, because more machines today raise what it can make later", ok:true, why:"Machines made today can raise output later. So a whole society has to choose between having more now and having more later."},
+     {t:"Country X will grow faster, because people who enjoy more consumer goods now are happier and work harder", why:"Consumer goods make people better off now, but they do less to raise output in the future."},
+     {t:"Both frontiers will stay the same", why:"If a country invests in machines, its frontier can shift out over time."},
      {t:"Country Y is inside its frontier", why:"The question says both are on their frontiers."}]},
    /* ---- Lesson 9 (e2u13-l9) ---- */
    {id:"e2u13-q49", lesson:"e2u13-l9", level:1, q:"Which is a **normative** statement?", options:[
-     {t:"Inflation was 4% last year.", why:"This is positive: it can be checked against data."},
-     {t:"A higher tax on cigarettes reduces smoking.", why:"This is positive: evidence can test it."},
-     {t:"Health care should be free for everyone.", ok:true, why:"Right. “Should” signals a judgment about values."},
-     {t:"Most workers in the city travel by bus.", why:"This is positive: a survey can check it."}]},
+     {t:"Inflation was 4% last year.", why:"You can check this against data, so it’s a positive statement."},
+     {t:"A higher tax on cigarettes reduces smoking.", why:"You can test this with evidence, so it’s a positive statement."},
+     {t:"Health care should be free for everyone.", ok:true, why:"The word “should” shows that this is a judgment about values."},
+     {t:"Most workers in the city travel by bus.", why:"You could check this with a survey, so it’s a positive statement."}]},
    {id:"e2u13-q50", lesson:"e2u13-l9", level:1, q:"What is an **economic model**?", options:[
-     {t:"A simplified picture of part of the economy, built to answer a question", ok:true, why:"Right. Models keep what matters for a question and leave out the rest."},
-     {t:"A full copy of the real economy", why:"No model includes everything. That would be as useless as a map the size of the country."},
-     {t:"A forecast of growth and inflation that a government publishes each year for planning", why:"Forecasts may use models, but a model is the simplified picture itself."},
-     {t:"An economist who appears in advertisements", why:"In economics, a model is a tool for thinking, not a person."}]},
+     {t:"A simplified picture of part of the economy, built to answer a question", ok:true, why:"A model keeps the things that matter for a question and leaves out the rest."},
+     {t:"A full copy of the real economy", why:"No model includes everything. If it did, it would be as useless as a map the size of the country."},
+     {t:"A forecast of growth and inflation that a government publishes each year for planning", why:"A forecast may use a model, but the model is the simplified picture itself."},
+     {t:"An economist who appears in advertisements", why:"In economics, a model isn’t a person. It’s a tool for thinking."}]},
    {id:"e2u13-q51", lesson:"e2u13-l9", level:2, q:"Imagine a study finds that when bus fares fell, more people rode the bus. But a new subway line closed in the same month. Which assumption is most clearly broken?", options:[
-     {t:"*Ceteris paribus*: other things that affect bus riding did not stay the same", ok:true, why:"Right. The subway closure also pushed people onto buses, so the fare change can’t be judged alone."},
-     {t:"Rational choice: riders acted against their own goals when they switched to the bus", why:"Taking the bus when the subway closes is sensible. The problem is the other change."},
-     {t:"Scarcity: buses were not scarce", why:"Scarcity isn’t the issue. Two things changed at the same time."},
+     {t:"*Ceteris paribus*: other things that affect bus riding did not stay the same", ok:true, why:"The subway closure also made people take the bus, so you can’t tell what the lower fares did."},
+     {t:"Rational choice: riders acted against their own goals when they switched to the bus", why:"If the subway is closed, it makes sense to take the bus. The problem is that something else changed too."},
+     {t:"Scarcity: buses were not scarce", why:"Scarcity isn’t the problem. Two things changed at the same time."},
      {t:"Specialization: riders didn’t specialize", why:"Specialization has nothing to do with this test."}]},
    {id:"e2u13-q52", lesson:"e2u13-l9", level:2, q:"What does the assumption of **rational choice** mean in economic models?", options:[
-     {t:"People are selfish and care only about money, never about family, friends or others", why:"Goals can include family, community or kindness. Rational choice is about pursuing your goals."},
-     {t:"People choose the option that best serves their goals, given what they know", ok:true, why:"Right. It is a simplifying assumption, and behavioral economics studies where it fails."},
-     {t:"People never make mistakes", why:"The assumption is a simplification. Economists know people make mistakes."},
-     {t:"People always do what experts recommend", why:"Rational choice is about each person’s own goals, not experts’ advice."}]},
+     {t:"People are selfish and care only about money, never about family, friends or others", why:"People’s goals can include family, community or kindness. Rational choice means that they try to reach their own goals."},
+     {t:"People choose the option that best serves their goals, given what they know", ok:true, why:"This assumption makes models simpler. Behavioral economics studies where it fails."},
+     {t:"People never make mistakes", why:"The assumption is a simplification. Economists know that people make mistakes."},
+     {t:"People always do what experts recommend", why:"Rational choice is about each person’s own goals. It doesn’t mean following experts’ advice."}]},
    {id:"e2u13-q53", lesson:"e2u13-l9", level:3, q:"Two economists agree on every number in a report about raising the retirement age. One supports the change; the other opposes it. Which statement fits best?", options:[
-     {t:"Their disagreement is normative: they weigh the same effects, such as public spending and older workers’ health, differently", ok:true, why:"Right. When the facts are shared, the remaining disagreement is about values."},
-     {t:"One of them must have made a calculation error", why:"They agree on all the numbers, so the difference isn’t a calculation."},
+     {t:"Their disagreement is normative: they weigh the same effects, such as public spending and older workers’ health, differently", ok:true, why:"When two people agree on the facts and still disagree, they disagree about values."},
+     {t:"One of them must have made a calculation error", why:"They agree on all the numbers, so a calculation can’t be the reason."},
      {t:"Their disagreement is positive and more data will settle it", why:"They already agree on the data. More data won’t settle a value judgment."},
-     {t:"They are not really economists", why:"Economists can share the facts and still hold different values."}]},
+     {t:"They are not really economists", why:"Economists can agree on the facts and still have different values."}]},
    {id:"e2u13-q54", lesson:"e2u13-l9", level:3, q:"A model predicted fuel sales well for ten years. Then a fast switch to electric cars made its forecasts badly wrong. What does this case show?", options:[
-     {t:"A model can predict well while conditions stay the same, then fail when something it left out changes", ok:true, why:"Right. This is why many economists say assumptions matter as well as past predictions."},
-     {t:"The model was always useless", why:"It was useful for ten years. Its limits showed when conditions changed."},
-     {t:"Models should include every possible future change, so that they never give a badly wrong forecast again", why:"No model can include everything. Models need testing and revising as conditions change."},
-     {t:"Data can never test models", why:"The data showed exactly where the model failed."}]},
+     {t:"A model can predict well while conditions stay the same, then fail when something it left out changes", ok:true, why:"For this reason, many economists say that a model’s assumptions matter as well as its past predictions."},
+     {t:"The model was always useless", why:"The model was useful for ten years. When conditions changed, you could see its limits."},
+     {t:"Models should include every possible future change, so that they never give a badly wrong forecast again", why:"No model can include everything. When conditions change, people have to test and revise their models."},
+     {t:"Data can never test models", why:"The data did test this model. They showed where it failed."}]},
    /* ---- Lesson 10 (e2u13-l10) ---- */
    {id:"e2u13-q55", lesson:"e2u13-l10", level:1, q:"What is a **natural experiment**?", options:[
-     {t:"A situation where an event or rule, not the researcher, creates comparable groups that differ in one way", ok:true, why:"Right. The researcher uses an event they didn’t design, like a lottery or a sudden change, as if it were an experiment."},
-     {t:"An experiment done outdoors", why:"“Natural” refers to how the groups were formed, not where the study happens."},
+     {t:"A situation where an event or rule, not the researcher, creates comparable groups that differ in one way", ok:true, why:"The researcher uses an event that they didn’t design, such as a lottery or a sudden change, as if it were an experiment."},
+     {t:"An experiment done outdoors", why:"“Natural” describes how the groups were formed. It doesn’t matter where the study happens."},
      {t:"An experiment on plants or animals, done in their natural setting, such as a forest, instead of in a laboratory", why:"In economics, natural experiments are usually about people, firms and places."},
-     {t:"A survey of people’s opinions", why:"A survey doesn’t create comparable groups by itself."}]},
+     {t:"A survey of people’s opinions", why:"A survey alone doesn’t create comparable groups."}]},
    {id:"e2u13-q56", lesson:"e2u13-l10", level:1, q:"Cities with more police officers often have more crime. Which explanation is an example of **reverse causality**?", options:[
-     {t:"Police cause crime", why:"That is the direct reading of the correlation, which the lesson questions."},
-     {t:"Cities send more police where there is more crime", ok:true, why:"Right. The cause runs from crime to police, not the other way."},
-     {t:"Big cities have both more police and more crime", why:"That is a third factor (city size), not reverse causality."},
-     {t:"The numbers moved together by chance in the cities studied", why:"Chance is a different explanation from reverse causality."}]},
+     {t:"Police cause crime", why:"This just takes the correlation as a cause, and the lesson warns you about that."},
+     {t:"Cities send more police where there is more crime", ok:true, why:"Here crime is the cause, and more police officers are the result."},
+     {t:"Big cities have both more police and more crime", why:"City size is a third factor here, so this isn’t reverse causality."},
+     {t:"The numbers moved together by chance in the cities studied", why:"Chance is another possible explanation, but it isn’t reverse causality."}]},
    {id:"e2u13-q57", lesson:"e2u13-l10", level:2, q:"Suppose a study finds that workers who took an evening course earn more than workers who didn’t. Which is the strongest reason to doubt that the course caused the higher pay?", options:[
-     {t:"Workers who chose the course may have been more motivated to begin with", ok:true, why:"Right. Motivation is a third factor that could raise both course-taking and pay."},
-     {t:"Evening courses are held at night, when workers are tired after their day jobs", why:"The time of day doesn’t explain the difference in pay."},
-     {t:"Some workers earn a lot", why:"High earners exist in both groups. The issue is whether the groups were alike to begin with."},
-     {t:"Courses cost money", why:"Cost doesn’t explain why course-takers earn more."}]},
+     {t:"Workers who chose the course may have been more motivated to begin with", ok:true, why:"Motivation is a third factor. Motivated workers might take more courses and also earn more."},
+     {t:"Evening courses are held at night, when workers are tired after their day jobs", why:"The time of day doesn’t explain why their pay is different."},
+     {t:"Some workers earn a lot", why:"There are high earners in both groups. The question is whether the groups were alike to begin with."},
+     {t:"Courses cost money", why:"The cost doesn’t explain why workers who took the course earn more."}]},
    {id:"e2u13-q58", lesson:"e2u13-l10", level:2, q:"Why are some economic questions, like the effect of a central bank’s interest rate, hard to test with a randomized controlled trial?", options:[
-     {t:"Because you can’t randomly give one interest rate to some people in a country and another rate to the rest", ok:true, why:"Right. A national interest rate applies to everyone, so it can’t be assigned by lottery."},
-     {t:"Because economists don’t like experiments", why:"Many economists run experiments. The limit here is practical."},
-     {t:"Because interest rates never change", why:"They change often. The problem is that one rate applies to the whole country."},
-     {t:"Because randomized experiments are only used in medicine and biology, to test new drugs and treatments on patients", why:"Economists run many trials, for example on poverty programs."}]},
+     {t:"Because you can’t randomly give one interest rate to some people in a country and another rate to the rest", ok:true, why:"A national interest rate applies to everyone, so you can’t assign it by lottery."},
+     {t:"Because economists don’t like experiments", why:"Many economists do run experiments. Here there’s a practical problem."},
+     {t:"Because interest rates never change", why:"Interest rates change often. The problem is that one rate applies to the whole country."},
+     {t:"Because randomized experiments are only used in medicine and biology, to test new drugs and treatments on patients", why:"Economists run many trials like this, for example on programs against poverty."}]},
    {id:"e2u13-q59", lesson:"e2u13-l10", level:3, q:"The 1980 Mariel boatlift added about 7% to Miami’s workers. Why do researchers disagree about its effect on wages?", options:[
-     {t:"They compared different groups of workers and cities with different methods, and the samples were small", ok:true, why:"Right. Card, Borjas, and Peri and Yasenov made different choices about whom to compare and how, which changed the results."},
-     {t:"Some researchers made up their data", why:"Nothing suggests this. The differences come from method choices."},
-     {t:"The boatlift never happened", why:"It is a well-documented event of 1980."},
-     {t:"Natural experiments always give the same answer", why:"The case shows they can give different answers depending on the choices made."}]},
+     {t:"They compared different groups of workers and cities with different methods, and the samples were small", ok:true, why:"Card, Borjas, and Peri and Yasenov all made different choices about whom to compare and how. This changed their results."},
+     {t:"Some researchers made up their data", why:"Nothing suggests this. The researchers chose different methods, and this explains the differences."},
+     {t:"The boatlift never happened", why:"The boatlift is a well-documented event of 1980."},
+     {t:"Natural experiments always give the same answer", why:"This case shows that they can give different answers, depending on the choices that researchers make."}]},
    {id:"e2u13-q60", lesson:"e2u13-l10", level:3, q:"A town offers free bus passes to 300 older residents chosen by lottery from 600 who applied. A year later, the pass holders visit the doctor more often. What can the town most reasonably conclude?", options:[
-     {t:"The free pass probably caused more doctor visits, because the lottery made the two groups alike", ok:true, why:"Right. Random selection balances other factors, so the pass is the most likely cause."},
-     {t:"Nothing at all, because it is only a correlation between two things, and a correlation never shows a cause", why:"The lottery makes the two groups alike, so this is more than a simple link between two things."},
-     {t:"Older people always visit the doctor more", why:"Both groups were older residents. The comparison removes this."},
-     {t:"The result will hold in every country", why:"A trial in one town may not hold everywhere. That is one of its limits."}]},
+     {t:"The free pass probably caused more doctor visits, because the lottery made the two groups alike", ok:true, why:"Random selection balances other factors between the groups, so the pass is the most likely cause."},
+     {t:"Nothing at all, because it is only a correlation between two things, and a correlation never shows a cause", why:"The lottery makes the two groups alike, so this is more than a correlation."},
+     {t:"Older people always visit the doctor more", why:"Both groups were made up of older residents, so age can’t explain the difference."},
+     {t:"The result will hold in every country", why:"What’s true in one town may not be true everywhere. This is one of the limits of a trial."}]},
    /* ---- Lesson 11 (e2u13-l11) ---- */
    {id:"e2u13-q61", lesson:"e2u13-l11", level:1, q:"In a **command economy**, who mainly decides what to produce?", options:[
-     {t:"Households and private firms, through prices", why:"That describes a market economy."},
-     {t:"The government, through a central plan", ok:true, why:"Right. A plan sets what is made, how much and for whom."},
-     {t:"Custom and tradition", why:"That describes a traditional economy."},
-     {t:"Foreign countries", why:"Command economies are run by their own governments."}]},
+     {t:"Households and private firms, through prices", why:"In a market economy, households and firms decide through prices."},
+     {t:"The government, through a central plan", ok:true, why:"The government’s plan sets what is made, how much, and for whom."},
+     {t:"Custom and tradition", why:"In a traditional economy, custom and tradition decide."},
+     {t:"Foreign countries", why:"In a command economy, the country’s own government decides."}]},
    {id:"e2u13-q62", lesson:"e2u13-l11", level:1, q:"Which statement about real economies today is accurate?", options:[
-     {t:"Most are pure market economies", why:"No country has zero government role."},
-     {t:"Almost all are mixed economies, combining markets and government", ok:true, why:"Right. They differ in the mix, not in whether they mix."},
+     {t:"Most are pure market economies", why:"There’s no country where the government has no role at all."},
+     {t:"Almost all are mixed economies, combining markets and government", ok:true, why:"They all combine the two, but each country has a different mix."},
      {t:"Most are traditional economies", why:"Custom matters everywhere, but few whole countries run on tradition alone."},
-     {t:"Most are command economies, in which the government plans most production", why:"Most former command economies moved toward markets from the late 1970s on."}]},
+     {t:"Most are command economies, in which the government plans most production", why:"From the late 1970s on, most former command economies moved toward markets."}]},
    {id:"e2u13-q63", lesson:"e2u13-l11", level:2, q:"In a market economy, the price of tomatoes rises sharply after a storm. What is the price change mainly doing?", options:[
-     {t:"Telling buyers to use fewer tomatoes and sellers to bring more, without a planner", ok:true, why:"Right. Prices carry information and incentives to both sides."},
-     {t:"Punishing farmers for the storm", why:"Farmers who still have tomatoes may earn more. The price is a signal, not a punishment."},
-     {t:"Showing that the market has failed, because tomatoes are now too expensive for many people", why:"Prices rising when supply falls is how markets normally respond."},
-     {t:"Making tomatoes no longer scarce", why:"Tomatoes are still scarce. The price helps decide who uses the smaller supply."}]},
+     {t:"Telling buyers to use fewer tomatoes and sellers to bring more, without a planner", ok:true, why:"Prices give information and incentives to both buyers and sellers."},
+     {t:"Punishing farmers for the storm", why:"Farmers who still have tomatoes may earn more. The price isn’t a punishment. It’s a signal."},
+     {t:"Showing that the market has failed, because tomatoes are now too expensive for many people", why:"Markets normally respond this way. When supply falls, prices rise."},
+     {t:"Making tomatoes no longer scarce", why:"Tomatoes are still scarce. The price helps to decide who gets the smaller supply."}]},
    {id:"e2u13-q64", lesson:"e2u13-l11", level:2, q:"A fishing community shares its fishing grounds by rules handed down for generations, and fish stocks have stayed healthy. Which statement fits this lesson best?", options:[
-     {t:"Rules handed down over time can keep a shared resource healthy, as Ostrom found", ok:true, why:"Right. Customary systems can protect shared resources over long periods."},
-     {t:"The community is backward because it uses tradition", why:"“Traditional” describes how decisions are made, not whether people are modern."},
-     {t:"Only markets can protect fish stocks", why:"This case, and Ostrom’s research, show that other arrangements can work too."},
-     {t:"The government must be running the fishing grounds, since healthy stocks need official rules", why:"Here, community rules and custom do the managing."}]},
+     {t:"Rules handed down over time can keep a shared resource healthy, as Ostrom found", ok:true, why:"Customary systems can protect shared resources over long periods."},
+     {t:"The community is backward because it uses tradition", why:"“Traditional” describes how the community makes decisions. It doesn’t tell you whether people are modern."},
+     {t:"Only markets can protect fish stocks", why:"This case shows that something other than a market can work too. Ostrom’s research shows the same."},
+     {t:"The government must be running the fishing grounds, since healthy stocks need official rules", why:"Here, the community manages the fishing grounds with its own rules and customs."}]},
    {id:"e2u13-q65", lesson:"e2u13-l11", level:3, q:"A planning office sets the number of winter coats each factory must make. One year, a warm winter means many coats go unsold, while some towns have no umbrellas during heavy rains. Which idea best explains the problem?", options:[
-     {t:"The knowledge problem: planners couldn’t gather and act on scattered, changing information in time", ok:true, why:"Right. Hayek argued that prices spread this kind of local, fast-changing knowledge better than a plan."},
-     {t:"Scarcity has ended in that country", why:"Scarcity remains; the plan put resources in the wrong places."},
+     {t:"The knowledge problem: planners couldn’t gather and act on scattered, changing information in time", ok:true, why:"Hayek argued that prices spread this kind of local, fast-changing knowledge better than a plan does."},
+     {t:"Scarcity has ended in that country", why:"There’s still scarcity in the country. The plan put resources in the wrong places."},
      {t:"Comparative advantage", why:"Ricardo’s idea is about who should make what for trade. It doesn’t explain a plan that misses local needs."},
-     {t:"Sunk costs", why:"Sunk costs are past spending. The problem here is missing information."}]},
+     {t:"Sunk costs", why:"Sunk costs are money spent in the past. Here the planners were missing information."}]},
    {id:"e2u13-q66", lesson:"e2u13-l11", level:3, q:"Two people argue. Amina says the government should run all hospitals. Joon says hospitals should be private, with help for poor patients. Which description is fairest?", options:[
-     {t:"They are arguing about the mix of government and markets, which involves both evidence and values", ok:true, why:"Right. Evidence can show what each design does; values decide how to weigh outcomes like cost, access and choice."},
-     {t:"Amina wants a command economy and Joon wants a pure market economy", why:"Both proposals are mixes. Joon includes help from government; Amina’s country would still have markets elsewhere."},
+     {t:"They are arguing about the mix of government and markets, which involves both evidence and values", ok:true, why:"Evidence can show what each system does. But people’s values decide how much cost, access and choice matter."},
+     {t:"Amina wants a command economy and Joon wants a pure market economy", why:"Both of them want a mix. Joon includes help from the government, and Amina’s country would still have markets for other things."},
      {t:"Economists have already settled which one is right", why:"Economists disagree, and the answer depends partly on values."},
-     {t:"Only one of them is talking about economics", why:"Both are discussing how to answer the “how” and “for whom” questions."}]},
+     {t:"Only one of them is talking about economics", why:"Both of them are discussing how to answer the “how” and “for whom” questions."}]},
    /* ---- Lesson 12 (e2u13-l12) ---- */
    {id:"e2u13-q67", lesson:"e2u13-l12", level:1, q:"Which thinker set out the idea of **comparative advantage** in 1817?", options:[
      {t:"Adam Smith", why:"Smith wrote about the division of labor in 1776. Comparative advantage came from Ricardo."},
-     {t:"David Ricardo", ok:true, why:"Right. Ricardo explained it in *On the Principles of Political Economy and Taxation* (1817)."},
-     {t:"Karl Marx", why:"Marx wrote a critique of capitalism; *Capital* appeared in 1867."},
+     {t:"David Ricardo", ok:true, why:"Ricardo explained the idea in *On the Principles of Political Economy and Taxation* (1817)."},
+     {t:"Karl Marx", why:"Marx wrote a critique of capitalism, and *Capital* appeared in 1867."},
      {t:"Milton Friedman", why:"Friedman worked on money and inflation in the 20th century."}]},
    {id:"e2u13-q68", lesson:"e2u13-l12", level:1, q:"What did Elinor Ostrom show in *Governing the Commons* (1990)?", options:[
-     {t:"Shared resources are always overused unless a government or private owner takes control", why:"That is close to Hardin’s 1968 argument. Ostrom found many counter-examples."},
-     {t:"Many communities manage shared resources well with their own rules", ok:true, why:"Right. She documented cases that lasted for centuries."},
+     {t:"Shared resources are always overused unless a government or private owner takes control", why:"This is close to what Hardin argued in 1968. Ostrom found many examples that show the opposite."},
+     {t:"Many communities manage shared resources well with their own rules", ok:true, why:"Ostrom documented cases that had lasted for centuries."},
      {t:"Only governments can protect forests", why:"Ostrom showed that community rules can work too."},
-     {t:"Inflation comes from too much money", why:"That is Friedman’s monetarism."}]},
+     {t:"Inflation comes from too much money", why:"This is Friedman’s monetarism."}]},
    {id:"e2u13-q69", lesson:"e2u13-l12", level:2, q:"A speaker says: “In this deep recession, the government should borrow and spend to support demand and jobs.” Which thinker’s argument is this closest to?", options:[
-     {t:"John Maynard Keynes", ok:true, why:"Right. Keynes argued for government spending to support demand when unemployment is high."},
-     {t:"Friedrich Hayek", why:"Hayek was wary of government management of the economy."},
-     {t:"Milton Friedman", why:"Friedman focused on money and argued for a smaller role for government."},
-     {t:"David Ricardo", why:"Ricardo worked on trade and rent, long before modern recession policy."}]},
+     {t:"John Maynard Keynes", ok:true, why:"Keynes argued that when unemployment is high, the government should spend money to support demand."},
+     {t:"Friedrich Hayek", why:"Hayek was wary of governments that try to manage the economy."},
+     {t:"Milton Friedman", why:"Friedman focused on money and wanted a smaller role for government."},
+     {t:"David Ricardo", why:"Ricardo wrote about trade and rent, long before there was modern policy for recessions."}]},
    {id:"e2u13-q70", lesson:"e2u13-l12", level:2, q:"Which statement presents Karl Marx **fairly**?", options:[
-     {t:"He said capitalism exploits workers. Critics note his predicted revolutions didn’t come; supporters still use his ideas.", ok:true, why:"Right. It states his argument, a main criticism and a supporter’s view."},
-     {t:"Marx was simply wrong about everything", why:"This dismisses him without stating his argument or the debate."},
-     {t:"Marx proved that capitalism will end next century", why:"“Proved” is too strong; his predictions are debated."},
+     {t:"He said capitalism exploits workers. Critics note his predicted revolutions didn’t come; supporters still use his ideas.", ok:true, why:"This statement gives Marx’s argument, a main criticism and a supporter’s view."},
+     {t:"Marx was simply wrong about everything", why:"This dismisses Marx without saying what he argued or what people debate."},
+     {t:"Marx proved that capitalism will end next century", why:"“Proved” is too strong, because people still debate his predictions."},
      {t:"Marx designed the Soviet five-year plans", why:"Marx died in 1883; the first five-year plan began in 1928."}]},
    {id:"e2u13-q71", lesson:"e2u13-l12", level:3, q:"A region has enough rice in total, yet many day laborers go hungry after their wages collapse. Which thinker’s work best explains this?", options:[
-     {t:"Amartya Sen, who argued that famines can happen when groups lose the means to get food, even if food exists", ok:true, why:"Right. This is the core of *Poverty and Famines* (1981)."},
-     {t:"Adam Smith, who described the pin factory", why:"The division of labor doesn’t explain why food fails to reach people who have it nearby."},
-     {t:"Elinor Ostrom, who studied how communities share land, water and other resources, including farmland and rice fields", why:"Ostrom studied the governance of commons, not famine."},
-     {t:"Milton Friedman, who studied money and inflation", why:"Friedman’s work was about money and prices, not this kind of famine."}]},
+     {t:"Amartya Sen, who argued that famines can happen when groups lose the means to get food, even if food exists", ok:true, why:"This is the core idea of Sen’s book *Poverty and Famines* (1981)."},
+     {t:"Adam Smith, who described the pin factory", why:"The division of labor doesn’t explain why people go hungry when there’s food nearby."},
+     {t:"Elinor Ostrom, who studied how communities share land, water and other resources, including farmland and rice fields", why:"Ostrom studied how people govern shared resources, not famine."},
+     {t:"Milton Friedman, who studied money and inflation", why:"Friedman wrote about money and prices, not about this kind of famine."}]},
    {id:"e2u13-q72", lesson:"e2u13-l12", level:3, q:"A government plans to replace a fishing village’s long-standing rules with a new national license system, saying “shared resources are always ruined without the state”. Whose research most directly questions that reason?", options:[
-     {t:"Elinor Ostrom’s, which found many villages that look after shared land well with their own rules", ok:true, why:"Right. Ostrom’s cases challenge the idea that commons always fail without the state or markets."},
-     {t:"Karl Marx’s, which predicted that capitalism would one day be replaced by a society without classes", why:"Marx wrote about class and capitalism, not about how fishing communities manage stocks."},
-     {t:"John Maynard Keynes’s, on spending in slumps", why:"Keynes’s work was about total spending and unemployment."},
-     {t:"David Ricardo’s, on comparative advantage", why:"Ricardo’s work was about trade between producers."}]}
+     {t:"Elinor Ostrom’s, which found many villages that look after shared land well with their own rules", ok:true, why:"Ostrom’s cases challenge the idea that shared resources always fail without the state or markets."},
+     {t:"Karl Marx’s, which predicted that capitalism would one day be replaced by a society without classes", why:"Marx wrote about class and capitalism, not about how a fishing community looks after its stocks."},
+     {t:"John Maynard Keynes’s, on spending in slumps", why:"Keynes wrote about total spending and unemployment."},
+     {t:"David Ricardo’s, on comparative advantage", why:"Ricardo wrote about trade between producers."}]}
   ]
 });

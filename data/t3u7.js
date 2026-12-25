@@ -213,11 +213,11 @@ ICA.addUnit({
             {
               t:"The first value shown is item 1 of the result",
               ok:true,
-              why:"R treats results as a sequence of values. `[1]` labels the position of the first value shown on that line; long results get another number, such as `[26]`, at the start of later lines."
+              why:"R treats every result as a sequence of values. `[1]` tells you the position of the first value shown on that line. In a long result, later lines start with another number, such as `[26]`."
             },
-            {t:"It’s the first answer R has given since it started", why:"R doesn’t number its answers. Every result starts with `[1]`, however many you’ve asked for."},
-            {t:"The answer has one decimal place", why:"The brackets have nothing to do with rounding; they count positions."},
-            {t:"R is warning that the answer might be wrong", why:"Warnings in R start with the word “Warning”. `[1]` is a normal part of the output."}
+            {t:"It’s the first answer R has given since it started", why:"R doesn’t number its answers. Every result starts with `[1]`, however many answers you’ve asked for."},
+            {t:"The answer has one decimal place", why:"The number in the brackets counts positions. It has nothing to do with rounding."},
+            {t:"R is warning that the answer might be wrong", why:"A warning in R starts with the word “Warning”. `[1]` is a normal part of the output."}
           ],
           after:1
         },
@@ -228,11 +228,11 @@ ICA.addUnit({
           answer:78,
           tol:0,
           unit:"",
-          why:"`[26]` means the line starts with value number 26. Value 26 of `1:30` is 26, and `* 3` triples every value: 26 × 3 = **78**.",
+          why:"`[26]` means the line starts with value number 26. In `1:30`, value 26 is 26, and `* 3` triples every value, so you get 26 × 3 = **78**.",
           wrongs:[
-            {v:26, tol:0, why:"26 is the position. The value in that position has been multiplied by 3."},
-            {v:75, tol:0, why:"75 is 25 × 3, the last value on the first line. The second line starts with value 26."},
-            {v:3, tol:0, why:"3 is the multiplier. `[26]` says which value starts the line: the 26th."}
+            {v:26, tol:0, why:"26 is the position of the value. The value itself has been multiplied by 3."},
+            {v:75, tol:0, why:"75 is 25 × 3, which is the last value on the first line. The second line starts with value 26."},
+            {v:3, tol:0, why:"3 is only the multiplier. `[26]` tells you that the line starts with the 26th value."}
           ],
           after:1
         },
@@ -423,14 +423,14 @@ ICA.addUnit({
             [
               "Console",
               "Runs commands as you type them and shows the results",
-              "The console is R itself, waiting at the `>` prompt."
+              "In the console, you talk directly to R, which waits for you at the `>` prompt."
             ],
-            ["Source", "Holds scripts you save and rerun", "The Source pane is the editor for `.R` files."],
+            ["Source", "Holds scripts you save and rerun", "The Source pane is where you write and edit your `.R` files."],
             ["Environment", "Lists the objects you have created", "Each object you store appears here with a preview of its value."],
             [
               "Plots",
               "Shows the charts your code draws",
-              "Charts appear in the bottom-right pane’s Plots tab, where you can also export them."
+              "Your charts appear in the Plots tab of the bottom-right pane, and you can export them from there too."
             ]
           ],
           after:0
@@ -440,10 +440,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps for setting up R and RStudio on a computer in order.",
           items:[
-            {t:"Download and install R from CRAN", why:"RStudio needs R to be there first, so R comes first."},
-            {t:"Download and install RStudio Desktop from Posit", why:"Once R is installed, RStudio can find it."},
-            {t:"Open RStudio (not R)", why:"RStudio starts R for you in the background, so this is the one to open from now on."},
-            {t:"Check the console shows the R version, then type `2 + 3`", why:"The welcome message names the R version; a quick sum shows everything works."}
+            {t:"Download and install R from CRAN", why:"RStudio needs R on the computer, so you install R first."},
+            {t:"Download and install RStudio Desktop from Posit", why:"Once R is installed, RStudio can find it, so you can install RStudio now."},
+            {t:"Open RStudio (not R)", why:"RStudio starts R for you in the background, so from now on you only need to open RStudio."},
+            {t:"Check the console shows the R version, then type `2 + 3`", why:"The welcome message tells you the version of R, and a quick sum shows you that everything works."}
           ],
           after:0
         },
@@ -455,11 +455,11 @@ ICA.addUnit({
             {
               t:"R is waiting for the rest of the command",
               ok:true,
-              why:"A parenthesis isn’t closed: there are two `(` but only one `)`. The `+` prompt means “carry on”. Type `)` and press Enter, or press Esc to cancel and retype."
+              why:"Kaito opened two parentheses but closed only one. The `+` prompt means “carry on”. Type `)` and press Enter, or press Esc to cancel and type the line again."
             },
-            {t:"R is adding the numbers together", why:"`+` here is a prompt, not the plus operator. R hasn’t run anything yet."},
-            {t:"R has crashed and needs restarting before it can continue", why:"Nothing has gone wrong with R; it just needs a complete command."},
-            {t:"The answer is positive", why:"R shows results after `[1]`. A `+` at the start of the line is a prompt."}
+            {t:"R is adding the numbers together", why:"The `+` here is a prompt, so it doesn’t mean addition. R hasn’t run anything yet."},
+            {t:"R has crashed and needs restarting before it can continue", why:"R is working fine. It just needs a complete command before it can continue."},
+            {t:"The answer is positive", why:"R shows its results after `[1]`. When `+` appears at the start of a line, it’s a prompt."}
           ],
           after:1
         },
@@ -471,14 +471,14 @@ ICA.addUnit({
             {
               t:"An error: unexpected INCOMPLETE_STRING",
               ok:true,
-              why:"The text `\"Lima` has no closing quote, so R can’t read where the text ends. The Data Lab runs the whole box at once, so it reports the problem instead of waiting. Add `\"` after `Lima`."
+              why:"The text `\"Lima` has no closing quote, so R can’t tell where it ends. The Data Lab runs the whole box at once, so it reports the problem and doesn’t wait for more. Amara needs to add `\"` after `Lima`."
             },
             {
               t:"A `+` sign, while R waits for the closing quote",
-              why:"That happens in RStudio’s console, which runs one line at a time and can wait. The Data Lab runs the whole box, so it shows an error."
+              why:"You’d see this in RStudio’s console, which runs one line at a time and can wait. The Data Lab runs the whole box, so it shows an error."
             },
             {t:"`[1] \"Lima\"`", why:"R doesn’t add the missing quote for you. Without it, R can’t tell where the text ends."},
-            {t:"`[1] \"Lima` and then an error for line 2", why:"Nothing runs. R reads the whole box before it runs any line, and it can’t read this one."}
+            {t:"`[1] \"Lima` and then an error for line 2", why:"R reads the whole box before it runs any line. It can’t read this one, so nothing runs."}
           ],
           after:1
         },
@@ -489,10 +489,10 @@ ICA.addUnit({
           answer:2,
           tol:0,
           unit:"lines",
-          why:"Notes print nothing, and lines that store a value with `<-` print nothing. Two lines print: `rent / days` (30) and `per_week` (210). So **2** lines.",
+          why:"Notes print nothing, and neither do lines that store a value with `<-`. The two lines that print are `rent / days` (30) and `per_week` (210), so you see **2** lines.",
           wrongs:[
-            {v:6, tol:0, why:"That counts every line. Notes and lines with `<-` print nothing."},
-            {v:1, tol:0, why:"`rent / days` is a calculation on a line of its own, so it prints too, as well as `per_week`."},
+            {v:6, tol:0, why:"You counted every line, but notes and lines with `<-` print nothing."},
+            {v:1, tol:0, why:"`rent / days` is a calculation on a line of its own, so R prints it as well as `per_week`."},
             {v:3, tol:0, why:"The line `per_week <- rent / days * 7` stores a value and prints nothing. Only `rent / days` and `per_week` print."}
           ],
           after:2
@@ -503,11 +503,11 @@ ICA.addUnit({
           q:"Where does the R code actually run?",
           buckets:["On your own device", "On someone else’s computer (a server)"],
           items:[
-            {t:"R and RStudio Desktop installed on a laptop", b:0, why:"Both programs are on the laptop, so the laptop does the work."},
-            {t:"An RStudio project in Posit Cloud", b:1, why:"Your browser only shows the RStudio window; R runs on Posit’s servers."},
-            {t:"A challenge in this app’s Data Lab", b:0, why:"webR runs R inside the browser on your device. No server runs your code."},
-            {t:"R started by typing `R` in a Chromebook’s Linux Terminal", b:0, why:"The Linux development environment is on the Chromebook itself."},
-            {t:"A university’s RStudio Server that you sign in to", b:1, why:"RStudio Server runs on the university’s computer; you see it in a browser."}
+            {t:"R and RStudio Desktop installed on a laptop", b:0, why:"Both programs are installed on the laptop, so R runs there."},
+            {t:"An RStudio project in Posit Cloud", b:1, why:"Your browser only shows you the RStudio window. R itself runs on Posit’s servers."},
+            {t:"A challenge in this app’s Data Lab", b:0, why:"The Data Lab uses webR, which runs R inside the browser on your device. Your code doesn’t go to a server."},
+            {t:"R started by typing `R` in a Chromebook’s Linux Terminal", b:0, why:"The Linux development environment is on the Chromebook itself, so R runs there too."},
+            {t:"A university’s RStudio Server that you sign in to", b:1, why:"RStudio Server runs on the university’s computer, and you see it in your browser."}
           ],
           after:4
         }
@@ -712,11 +712,11 @@ ICA.addUnit({
           answer:50,
           tol:0,
           unit:"",
-          why:"Powers first: 4 ^ 2 = 16. Then multiplication: 3 × 16 = 48. Then addition: 2 + 48 = 50.",
+          why:"R does powers first: 4 ^ 2 = 16. Then it multiplies, 3 × 16 = 48, and then it adds, 2 + 48 = 50.",
           wrongs:[
-            {v:400, tol:0, why:"That works left to right ((2 + 3) × 4 = 20, then 20² = 400). R, like math, does powers, then multiplication, then addition."},
-            {v:196, tol:0, why:"That does the multiplication before the power ((2 + 3 × 4)² = 14²). Powers come first."},
-            {v:146, tol:0, why:"That squares 3 × 4 = 12 to get 144 and adds 2. The power applies only to the 4 next to it."}
+            {v:400, tol:0, why:"You worked from left to right ((2 + 3) × 4 = 20, then 20² = 400). In R, as in math, you do powers first, then multiplication, then addition."},
+            {v:196, tol:0, why:"You multiplied before you did the power ((2 + 3 × 4)² = 14²). Powers come first."},
+            {v:146, tol:0, why:"You squared 3 × 4 = 12 to get 144 and then added 2. The power applies only to the 4 right before it."}
           ],
           hint2:"Do `4 ^ 2` first.",
           after:0
@@ -726,10 +726,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Amara runs `rate <- 20`, then `pay <- rate * 3`, then `rate <- 25`. What does `pay` hold now?",
           options:[
-            {t:"60", ok:true, why:"`pay` stored the number 60 when its line ran. Changing `rate` afterwards doesn’t change `pay` until `pay <- rate * 3` runs again."},
-            {t:"75", why:"That’s what a spreadsheet formula would show, because formulas update. An R object holds a value, not a formula."},
-            {t:"An error, because `rate` changed", why:"Reassigning an object is allowed and silent; nothing breaks."},
-            {t:"`rate * 3`", why:"R works out the right-hand side before storing it, so `pay` holds a number, not the expression."}
+            {t:"60", ok:true, why:"R stored the number 60 in `pay` when that line ran. If `rate` changes later, `pay` stays the same until `pay <- rate * 3` runs again."},
+            {t:"75", why:"A spreadsheet would show 75, because its formulas update. An R object holds a value and not a formula."},
+            {t:"An error, because `rate` changed", why:"You can give an object a new value at any time. R does it without a message, and nothing breaks."},
+            {t:"`rate * 3`", why:"R works out the right-hand side before it stores anything, so `pay` holds a number and not the expression."}
           ],
           after:1
         },
@@ -752,12 +752,12 @@ ICA.addUnit({
           q:"What type would each value be in R?",
           buckets:["numeric", "character (text)", "logical"],
           items:[
-            {t:"`42.5`", b:0, why:"A number without quotes is numeric."},
-            {t:"`\"42.5\"`", b:1, why:"Quotes make it text, even though it’s made of digits."},
-            {t:"`TRUE`", b:2, why:"TRUE and FALSE, without quotes, are logical values."},
-            {t:"`\"TRUE\"`", b:1, why:"In quotes, TRUE is just four letters of text."},
-            {t:"`7 > 3`", b:2, why:"A comparison answers a yes/no question, so the result is logical (TRUE)."},
-            {t:"`c(1, \"two\", 3)`", b:1, why:"A vector holds one type; mixing in text turns every value into text."}
+            {t:"`42.5`", b:0, why:"42.5 is a number without quotes, so R makes it numeric."},
+            {t:"`\"42.5\"`", b:1, why:"The quotes turn it into text, even though it’s made of digits."},
+            {t:"`TRUE`", b:2, why:"TRUE and FALSE are logical values when you write them without quotes."},
+            {t:"`\"TRUE\"`", b:1, why:"With quotes around it, TRUE is just a piece of text with four letters."},
+            {t:"`7 > 3`", b:2, why:"A comparison asks a yes-or-no question, so the result is logical. Here it’s TRUE."},
+            {t:"`c(1, \"two\", 3)`", b:1, why:"A vector can hold only one type. When you mix in some text, R turns every value into text."}
           ],
           after:3
         },
@@ -766,10 +766,10 @@ ICA.addUnit({
           type:"mcq",
           q:"`color <- \"Blue\"`. Which line gives `TRUE`?",
           options:[
-            {t:"`color == \"Blue\"`", ok:true, why:"Two equals signs ask “is it equal?”, and the text matches exactly, capital B included."},
-            {t:"`color == Blue`", why:"Without quotes, R looks for an object called `Blue` and stops: object 'Blue' not found. Text goes in quotes."},
-            {t:"`color = \"Blue\"`", why:"A single `=` stores a value; it doesn’t ask a question. This line prints nothing."},
-            {t:"`color != \"Blue\"`", why:"`!=` asks “is it different?”. The values are the same, so this is FALSE."}
+            {t:"`color == \"Blue\"`", ok:true, why:"Two equals signs ask “is it equal?”. The text matches completely, including the capital B, so the answer is TRUE."},
+            {t:"`color == Blue`", why:"Without quotes, R looks for an object called `Blue` and stops: object 'Blue' not found. You need quotes around text."},
+            {t:"`color = \"Blue\"`", why:"A single `=` stores a value and doesn’t ask a question, so this line prints nothing."},
+            {t:"`color != \"Blue\"`", why:"`!=` asks “is it different?”. The two values are the same, so the answer is FALSE."}
           ],
           after:3
         }
@@ -947,11 +947,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each line of R to what it gives, for `v <- c(10, 20, 30, 40)`.",
           pairs:[
-            ["`v[2]`", "20", "Positions start at 1, so position 2 is 20."],
-            ["`v[-2]`", "10 30 40", "A negative position drops that element."],
-            ["`length(v)`", "4", "There are four values."],
-            ["`v * 2`", "20 40 60 80", "Arithmetic is applied to every element."],
-            ["`sum(v >= 30)`", "2", "30 and 40 pass the test, and sum() counts the TRUEs."]
+            ["`v[2]`", "20", "R starts counting positions at 1, so position 2 holds the 20."],
+            ["`v[-2]`", "10 30 40", "A minus sign before the position drops that element, so the 20 is left out."],
+            ["`length(v)`", "4", "`length()` counts the values in `v`, and there are four."],
+            ["`v * 2`", "20 40 60 80", "R multiplies every element in the vector by 2."],
+            ["`sum(v >= 30)`", "2", "Only 30 and 40 are 30 or more. `sum()` counts the TRUEs, so you get 2."]
           ],
           after:1
         },
@@ -963,11 +963,11 @@ ICA.addUnit({
             {
               t:"[1] 3.50 4.25",
               ok:true,
-              why:"`prices > 2` is TRUE, FALSE, TRUE, FALSE. Inside `[ ]` the TRUE positions are kept: 3.5 and 4.25. (2.0 isn’t greater than 2.)"
+              why:"`prices > 2` gives TRUE, FALSE, TRUE, FALSE. Inside `[ ]`, R keeps the values at the TRUE positions: 3.5 and 4.25. (2.0 isn’t greater than 2.)"
             },
-            {t:"[1] 3.50 2.00 4.25", why:"2.0 isn’t *greater than* 2; that would need `>=`."},
-            {t:"[1] TRUE FALSE TRUE FALSE", why:"That’s `prices > 2` on its own. Putting it inside `prices[ ]` uses those answers to pick the values."},
-            {t:"[1] 2", why:"That’s `sum(prices > 2)`, the count of TRUEs, not the values themselves."}
+            {t:"[1] 3.50 2.00 4.25", why:"2.0 isn’t *greater than* 2, so R leaves it out. You’d need `>=` to keep it."},
+            {t:"[1] TRUE FALSE TRUE FALSE", why:"You’d see this if you ran `prices > 2` on its own. Inside `prices[ ]`, R uses those answers to pick the values."},
+            {t:"[1] 2", why:"2 is how many prices are above 2, which you’d get from `sum(prices > 2)`. This line gives you the values themselves."}
           ],
           after:1
         },
@@ -978,11 +978,11 @@ ICA.addUnit({
           answer:3.7,
           tol:0.001,
           unit:"",
-          why:"Inside first: the mean of 3, 4 and 4 is 11 ÷ 3 = 3.666…. Then `round(…, digits = 1)` keeps one decimal place: **3.7**.",
+          why:"Start on the inside: the mean of 3, 4 and 4 is 11 ÷ 3 = 3.666…. Then `round(…, digits = 1)` keeps one decimal place, so R prints **3.7**.",
           wrongs:[
-            {v:3.6, tol:0.001, why:"That cuts off the extra digits instead of rounding. 3.666… rounds up to 3.7."},
-            {v:4, tol:0.001, why:"That rounds to a whole number, the default. Here `digits = 1` keeps one decimal place."},
-            {v:11, tol:0.001, why:"11 is the sum. The inner function is `mean()`, which divides by 3."}
+            {v:3.6, tol:0.001, why:"You cut off the extra digits, but R rounds. 3.666… rounds up to 3.7."},
+            {v:4, tol:0.001, why:"You rounded to a whole number, which is what R does by default. Here `digits = 1` keeps one decimal place."},
+            {v:11, tol:0.001, why:"11 is the sum of the numbers. The inner function is `mean()`, so R also divides by 3."}
           ],
           after:2
         },
@@ -991,16 +991,16 @@ ICA.addUnit({
           type:"mcq",
           q:"Sione’s rainfall vector has one missing day: `rain <- c(4, 0, NA, 12, 6)`. `mean(rain)` gives `NA`. What should Sione type to get the mean of the days that were recorded?",
           options:[
-            {t:"`mean(rain, na.rm = TRUE)`", ok:true, why:"`na.rm = TRUE` tells mean() to drop missing values first, giving (4 + 0 + 12 + 6) ÷ 4 = 5.5."},
+            {t:"`mean(rain, na.rm = TRUE)`", ok:true, why:"`na.rm = TRUE` tells mean() to drop the missing values first. Sione gets (4 + 0 + 12 + 6) ÷ 4 = 5.5."},
             {
               t:"`mean(rain, na = FALSE)`",
-              why:"R reads the short name `na` as `na.rm` (it matches the start of an argument name). So this means `na.rm = FALSE`: missing values are kept and the answer is still NA. Write the full name, `na.rm = TRUE`."
+              why:"R reads the short name `na` as `na.rm`, because it matches the start of that name. So this line means `na.rm = FALSE`: R keeps the missing value, and the answer is still NA. Sione should write the full name, `na.rm = TRUE`."
             },
             {
               t:"`mean(rain[rain != NA])`",
-              why:"Comparing with NA gives NA, never TRUE, so this doesn’t pick anything useful. Use `na.rm = TRUE` (or `is.na()`, shown above)."
+              why:"When you compare something with NA, you get NA and never TRUE, so this doesn’t pick out the recorded days. Use `na.rm = TRUE` (or `is.na()`, shown above)."
             },
-            {t:"`mean(rain) - NA`", why:"Any arithmetic with NA gives NA."}
+            {t:"`mean(rain) - NA`", why:"Any calculation with NA gives NA again."}
           ],
           after:3
         }
@@ -1202,12 +1202,12 @@ ICA.addUnit({
           q:"What does R do with each line?",
           buckets:["Stops with an error", "Finishes, with a warning", "Finishes, with no message"],
           items:[
-            {t:"`Mean(c(1, 2))`", b:0, why:"There is no function `Mean` (capitals count), so R stops with the error could not find function."},
-            {t:"`as.numeric(\"five\")`", b:1, why:"R can’t read the word as a number. It gives NA and warns: NAs introduced by coercion."},
-            {t:"`c(1,000)`", b:2, why:"The comma splits the number into 1 and 0. Two values, no message: a silent mistake."},
-            {t:"`\"4\" * 2`", b:0, why:"This is math with text, so R stops with the error non-numeric argument to binary operator."},
-            {t:"`x <- 12,5`", b:0, why:"R finds a comma where it didn’t expect one and reports unexpected ','. It is a reading error, so nothing runs."},
-            {t:"`\"Rain\" == \"rain\"`", b:2, why:"A valid question. The answer is FALSE because capitals count, and R gives no message."}
+            {t:"`Mean(c(1, 2))`", b:0, why:"Capitals count in R, and there’s no function called `Mean`. R stops with the error could not find function."},
+            {t:"`as.numeric(\"five\")`", b:1, why:"R can’t read the word “five” as a number. It gives NA and shows a warning: NAs introduced by coercion."},
+            {t:"`c(1,000)`", b:2, why:"The comma splits the number into 1 and 0. R stores two values and doesn’t tell you, so this mistake is easy to miss."},
+            {t:"`\"4\" * 2`", b:0, why:"`\"4\"` is in quotes, so R sees text and can’t multiply it. It stops with the error non-numeric argument to binary operator."},
+            {t:"`x <- 12,5`", b:0, why:"R finds a comma where it didn’t expect one and reports unexpected ','. R can’t even read the line, so nothing runs."},
+            {t:"`\"Rain\" == \"rain\"`", b:2, why:"You can ask this in R. The answer is FALSE because capitals count, and R doesn’t show a message."}
           ],
           after:3
         },
@@ -1219,14 +1219,14 @@ ICA.addUnit({
             [
               "`object 'scores' not found`",
               "The name is misspelled, or its line hasn’t run",
-              "R looked for an object with that exact name and found none."
+              "R looked for an object with this name and didn’t find one."
             ],
-            ["`could not find function \"Sum\"`", "A function name has the wrong capitals", "R’s function is `sum`, all lowercase."],
-            ["`non-numeric argument to binary operator`", "Math with a number in quotes", "One side of `*`, `+` or `/` is text."],
+            ["`could not find function \"Sum\"`", "A function name has the wrong capitals", "The function in R is called `sum`, all in lowercase."],
+            ["`non-numeric argument to binary operator`", "Math with a number in quotes", "One of the values next to `*`, `+` or `/` is text, and R can’t do math with text."],
             [
               "`unexpected end of input`",
               "A parenthesis or bracket isn’t closed",
-              "R reached the end of the code still waiting for `)` or `]`."
+              "R got to the end of the code and was still waiting for a `)` or `]`."
             ]
           ],
           after:1
@@ -1238,18 +1238,18 @@ ICA.addUnit({
           ask:"is wrong",
           mono:true,
           parts:[
-            {t:"scores <- c(72, 88, 95)", flag:false, why:"This line is fine: it stores a vector of three numbers."},
+            {t:"scores <- c(72, 88, 95)", flag:false, why:"This line is fine. It stores three numbers in a vector."},
             "\n",
-            {t:"avg <- Mean(scores)", flag:true, why:"R’s function is `mean`, all lower case. `Mean` gives `could not find function \"Mean\"`."},
+            {t:"avg <- Mean(scores)", flag:true, why:"The function in R is called `mean`, all in lowercase. `Mean` gives `could not find function \"Mean\"`."},
             "\n",
-            {t:"label <- \"Average\"", flag:false, why:"This line is fine: it stores text in quotes in an object."},
+            {t:"label <- \"Average\"", flag:false, why:"This line is fine. It stores text in an object, and the text is in quotes."},
             "\n",
-            {t:"Avg", flag:true, why:"The object was named `avg`. Capitals count, so `Avg` gives `object 'Avg' not found`."},
+            {t:"Avg", flag:true, why:"Lucía named the object `avg`. Capitals count, so `Avg` gives `object 'Avg' not found`."},
             "\n",
             {
               t:"round(avg, digits = 1)",
               flag:false,
-              why:"A correct call with a named argument. (It only fails here because the `Mean` line didn’t create `avg`; fix that line and this one works.)"
+              why:"This line is correct and uses a named argument. (It fails here only because the line with `Mean` didn’t create `avg`. Fix that line, and this one works.)"
             }
           ],
           after:1
@@ -1261,9 +1261,9 @@ ICA.addUnit({
           answer:1,
           tol:0,
           unit:"lines",
-          why:"Line 1 stores 4 and prints nothing. Line 2 prints `[1] 8`. Line 3 is a running error, because `b` doesn’t exist, so R stops there and line 4 never runs. **1** line of output.",
+          why:"Line 1 stores 4 and prints nothing. Line 2 prints `[1] 8`. In line 3, `b` doesn’t exist, which is a running error, so R stops and never gets to line 4. You see **1** line of output.",
           wrongs:[
-            {v:0, tol:0, why:"That would be true for a reading error, like a missing parenthesis. A missing name is a running error, so line 2 runs first."},
+            {v:0, tol:0, why:"You’d see no output with a reading error, like a missing parenthesis. A missing name is a running error, so R runs line 2 first."},
             {v:2, tol:0, why:"R stops at line 3, so `a + 1` on line 4 never runs."},
             {v:3, tol:0, why:"Line 1 stores a value and prints nothing, and line 4 never runs."}
           ],
@@ -1486,11 +1486,11 @@ ICA.addUnit({
             {
               t:"Each column is a vector, which holds one type",
               ok:true,
-              why:"A data frame is equal-length vectors side by side. If you mix them, R converts the whole column to text, so `12` becomes `\"12\"`."
+              why:"A data frame is a set of vectors of equal length, side by side. If you mix types in one column, R turns the whole column into text, so `12` becomes `\"12\"`."
             },
-            {t:"Data frames can only hold numbers", why:"Data frames can hold text, numbers and TRUE/FALSE, just one type per column."},
-            {t:"R doesn’t allow text in data frames made by hand", why:"The `bakery` example has a text column (`item`)."},
-            {t:"It can; each cell has its own type", why:"That’s closer to a spreadsheet. In R the type belongs to the whole column."}
+            {t:"Data frames can only hold numbers", why:"Data frames can hold text, numbers and TRUE/FALSE, but only one type in each column."},
+            {t:"R doesn’t allow text in data frames made by hand", why:"You can put text in a data frame that you make yourself. The `bakery` example has a text column (`item`)."},
+            {t:"It can; each cell has its own type", why:"In a spreadsheet, each cell can have its own type. In R, the type belongs to the whole column."}
           ],
           after:0
         },
@@ -1512,10 +1512,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Tomás has a data frame `trips` with 8 rows and 3 columns. Which line gives the number of trips?",
           options:[
-            {t:"`nrow(trips)`", ok:true, why:"One row per trip, so the number of rows is the number of trips: 8."},
-            {t:"`length(trips)`", why:"length() of a data frame counts its columns, giving 3."},
-            {t:"`ncol(trips)`", why:"That’s the number of columns, 3."},
-            {t:"`dim(trips)`", why:"dim() gives both numbers, 8 and 3. It contains the answer, but it isn’t one number."}
+            {t:"`nrow(trips)`", ok:true, why:"Each trip has its own row, so the number of rows is the number of trips: 8."},
+            {t:"`length(trips)`", why:"For a data frame, length() counts the columns, so Tomás would get 3."},
+            {t:"`ncol(trips)`", why:"ncol() counts the columns, so Tomás would get 3."},
+            {t:"`dim(trips)`", why:"dim() gives both numbers, 8 and 3. The answer is in there, but Tomás wants just one number."}
           ],
           after:2
         },
@@ -1524,10 +1524,10 @@ ICA.addUnit({
           type:"match",
           q:"`str(people)` shows these lines. Match each column to what its type tells you.",
           pairs:[
-            ["`$ name : chr`", "Text values", "`chr` means character: text."],
-            ["`$ age  : int`", "Whole numbers", "`int` means integer, common when R reads whole numbers from a file."],
-            ["`$ height: num`", "Numbers that can have decimals", "`num` means numeric (double)."],
-            ["`$ member: logi`", "TRUE/FALSE values", "`logi` means logical."]
+            ["`$ name : chr`", "Text values", "`chr` is short for character, which is R’s word for text."],
+            ["`$ age  : int`", "Whole numbers", "`int` is short for integer, which means a whole number. You’ll often see it when R reads whole numbers from a file."],
+            ["`$ height: num`", "Numbers that can have decimals", "`num` is short for numeric (double), so these numbers can have decimals."],
+            ["`$ member: logi`", "TRUE/FALSE values", "`logi` is short for logical, which means TRUE or FALSE."]
           ],
           after:2
         },
@@ -1539,14 +1539,14 @@ ICA.addUnit({
             {
               t:"The column is called `price`, so `bakery$Price` is `NULL`",
               ok:true,
-              why:"Capitals count. A column name that doesn’t exist gives `NULL` after `$`, with no error, and mean(NULL) returns NA with a warning. `names(bakery)` shows the real spelling."
+              why:"Capitals count, so `Price` doesn’t match any column. `$` then gives `NULL` without an error, and mean(NULL) returns NA with a warning. Fatima can check the real spelling with `names(bakery)`."
             },
             {
               t:"The price column contains a missing value",
-              why:"There are no missing prices here, and missing values would give NA *without* that warning. The column name is the problem."
+              why:"This column has no missing prices, and missing values would give NA *without* that warning. The problem is the column name."
             },
-            {t:"mean() can’t be used on data frame columns", why:"It can: `mean(bakery$price)` gives 1.98."},
-            {t:"She needs `na.rm = TRUE`", why:"That only helps when the column exists and has NAs in it. Here R found no column at all."}
+            {t:"mean() can’t be used on data frame columns", why:"You can use mean() on a column: `mean(bakery$price)` gives 1.98."},
+            {t:"She needs `na.rm = TRUE`", why:"`na.rm = TRUE` only helps when the column exists and has NAs in it. Here R didn’t find a column at all."}
           ],
           after:3
         },
@@ -1557,11 +1557,11 @@ ICA.addUnit({
           buckets:["A vector", "A data frame"],
           items:[
             {t:"`bakery$price`", b:0, why:"`$` pulls out one column as a plain vector."},
-            {t:"`bakery[[\"price\"]]`", b:0, why:"Double brackets also pull out the column itself."},
-            {t:"`bakery[\"price\"]`", b:1, why:"Single brackets without a comma keep the data-frame wrapper: a one-column data frame."},
-            {t:"`bakery[2, ]`", b:1, why:"One row still has four columns of different types, so it stays a data frame."},
-            {t:"`bakery[, \"price\"]`", b:0, why:"Picking a single column with `[ , ]` simplifies it to a vector."},
-            {t:"`bakery[1:2, c(\"item\", \"sold\")]`", b:1, why:"Several rows and columns make a smaller data frame."}
+            {t:"`bakery[[\"price\"]]`", b:0, why:"Double brackets pull out the column itself, so you get a vector."},
+            {t:"`bakery[\"price\"]`", b:1, why:"With single brackets and no comma, the result stays a data frame, here with just one column."},
+            {t:"`bakery[2, ]`", b:1, why:"One row still has four columns with different types, so it stays a data frame."},
+            {t:"`bakery[, \"price\"]`", b:0, why:"When you pick a single column with `[ , ]`, R simplifies it to a vector."},
+            {t:"`bakery[1:2, c(\"item\", \"sold\")]`", b:1, why:"You’re picking several rows and columns, so you get a smaller data frame."}
           ],
           after:4
         },
@@ -1572,11 +1572,11 @@ ICA.addUnit({
           answer:6,
           tol:0,
           unit:"values",
-          why:"`2:4` picks rows 2, 3 and 4: three rows. `c(\"age\", \"town\")` picks two columns. 3 rows × 2 columns = **6** values.",
+          why:"`2:4` picks three rows (2, 3 and 4), and `c(\"age\", \"town\")` picks two columns. That makes 3 rows × 2 columns = **6** values.",
           wrongs:[
-            {v:5, tol:0, why:"That counts 3 rows plus 2 columns. Each picked row shows a value in each picked column: 3 × 2."},
-            {v:4, tol:0, why:"`2:4` is three rows (2, 3 and 4), not two. Then 3 × 2 = 6."},
-            {v:60, tol:0, why:"That is every value in `d` (10 × 6). The brackets pick only some rows and columns."}
+            {v:5, tol:0, why:"You added 3 rows and 2 columns. Every row you pick shows one value in each column you pick, so multiply: 3 × 2."},
+            {v:4, tol:0, why:"`2:4` means three rows (2, 3 and 4), not two. So it’s 3 × 2 = 6."},
+            {v:60, tol:0, why:"You counted every value in `d` (10 × 6). The brackets pick only some of the rows and columns."}
           ],
           after:4
         }
@@ -1794,10 +1794,10 @@ ICA.addUnit({
           answer:8,
           tol:0,
           unit:"rows",
-          why:"`read.csv()` uses the first line as the column names, so only the **8** data lines become rows.",
+          why:"`read.csv()` uses the first line as the column names, so only the **8** lines of data become rows.",
           wrongs:[
-            {v:9, tol:0, why:"The first line holds the column names. It doesn’t become a row."},
-            {v:1, tol:0, why:"`nrow()` counts rows, not header lines."}
+            {v:9, tol:0, why:"The first line holds the column names, so it doesn’t become a row."},
+            {v:1, tol:0, why:"`nrow()` counts the rows of data. The line of column names isn’t one of them."}
           ],
           after:0
         },
@@ -1809,11 +1809,11 @@ ICA.addUnit({
             {
               t:"At least one cell holds text, such as `n/a`",
               ok:true,
-              why:"A column has one type, so one cell that isn’t a number makes R keep the whole column as text.`read.csv(…, na.strings = c(\"\", \"NA\", \"n/a\"))` reads `n/a` as missing, and the column becomes numeric."
+              why:"A column can have only one type, so a single cell that isn’t a number makes R keep the whole column as text. With `read.csv(…, na.strings = c(\"\", \"NA\", \"n/a\"))`, R reads `n/a` as missing, and the column becomes numeric."
             },
-            {t:"read.csv() always reads numbers with decimals as text", why:"It reads decimals with a period as numbers (`num`). Something in this column isn’t a number."},
-            {t:"The column name is wrong", why:"The name doesn’t affect the type; the values do."},
-            {t:"R can’t store weights over 60", why:"There’s no such limit; numbers can be any size."}
+            {t:"read.csv() always reads numbers with decimals as text", why:"read.csv() reads decimals with a period as numbers (`num`). Something in this column isn’t a number."},
+            {t:"The column name is wrong", why:"R chooses the type by looking at the values, so the name of the column doesn’t matter."},
+            {t:"R can’t store weights over 60", why:"R has no limit like that. It can store weights of any size."}
           ],
           after:2
         },
@@ -1822,10 +1822,10 @@ ICA.addUnit({
           type:"order",
           q:"Put these steps in a sensible order for a new data frame `d` you were just sent.",
           items:[
-            {t:"Run `str(d)` to see the rows, columns and types", why:"Always look at the structure first, so you know what you’re dealing with."},
-            {t:"Run `head(d)` to see a few complete rows", why:"Real rows show what values actually look like."},
-            {t:"Run `summary(d)` to spot odd minimums, maximums and NAs", why:"Summaries reveal impossible values (a negative age) and missing data before you analyze."},
-            {t:"Calculate what you need, such as `mean(d$minutes)`", why:"Only once you trust the data do you start calculating."}
+            {t:"Run `str(d)` to see the rows, columns and types", why:"It’s best to look at the structure first, so you know what kind of data you have."},
+            {t:"Run `head(d)` to see a few complete rows", why:"A few real rows show you what the values look like."},
+            {t:"Run `summary(d)` to spot odd minimums, maximums and NAs", why:"A summary can show you impossible values, such as a negative age, and missing data before you analyze anything."},
+            {t:"Calculate what you need, such as `mean(d$minutes)`", why:"Start calculating only when you’ve checked the data and can trust it."}
           ],
           after:2
         },
@@ -1837,11 +1837,11 @@ ICA.addUnit({
             {
               t:"Three values in the age column are missing",
               ok:true,
-              why:"`is.na(d)` marks every missing cell TRUE, and `colSums()` adds up the TRUEs in each column. Only `age` has missing values: 3 of them."
+              why:"`is.na(d)` marks every missing cell as TRUE, and `colSums()` adds up the TRUEs in each column. Only `age` has missing values, and there are 3 of them."
             },
-            {t:"The ages add up to 3", why:"`colSums()` here adds up TRUE/FALSE answers from `is.na()`, not the ages themselves. Each TRUE is a missing value."},
-            {t:"Three rows are missing from the file", why:"The rows are there. In three of them, the age cell is empty."},
-            {t:"The age column has 3 different values", why:"That would come from counting the values. These numbers count missing cells."}
+            {t:"The ages add up to 3", why:"Here `colSums()` adds up the TRUE/FALSE answers from `is.na()`, not the ages. Each TRUE is a missing value."},
+            {t:"Three rows are missing from the file", why:"All the rows are there. In three of them, the age cell is empty."},
+            {t:"The age column has 3 different values", why:"To find that out, you’d have to count the values. These numbers count the missing cells."}
           ],
           after:2
         },
@@ -1853,14 +1853,14 @@ ICA.addUnit({
             {
               t:"`read.csv(\"raw/prices.csv\")`",
               ok:true,
-              why:"A relative path from the working directory: into `raw`, then the file. It works wherever the project folder is copied."
+              why:"Hana starts in the working directory, goes into `raw`, and finds the file there. This is a relative path, so it still works if she copies the project folder somewhere else."
             },
-            {t:"`read.csv(\"prices.csv\")`", why:"That looks for prices.csv directly in the working directory, but it’s one folder down, in `raw`."},
+            {t:"`read.csv(\"prices.csv\")`", why:"With this line, R looks for prices.csv directly in the working directory. The file is one folder down, in `raw`."},
             {
               t:"`read.csv(raw/prices.csv)`",
-              why:"Without quotes, R reads `raw/prices.csv` as a calculation (an object called raw divided by…). File paths are text and go in quotes."
+              why:"Without quotes, R reads `raw/prices.csv` as a calculation (an object called raw divided by…). A file path is text, so it needs quotes."
             },
-            {t:"`read.csv(\"raw/prices\")`", why:"The file is called `prices.csv`: the `.csv` ending is part of its name, so R won’t find `prices` without it."}
+            {t:"`read.csv(\"raw/prices\")`", why:"The file is called `prices.csv`. The ending `.csv` is part of its name, so R won’t find the file without it."}
           ],
           after:3
         },
@@ -1872,16 +1872,16 @@ ICA.addUnit({
             {
               t:"Read it again with `read.csv2()`",
               ok:true,
-              why:"The file uses semicolons between values. `read.csv()` found no commas, so it kept each line as one value. `read.csv2()` expects semicolons."
+              why:"The file has semicolons between its values. `read.csv()` looked for commas and found none, so it kept each line as one value. `read.csv2()` expects semicolons."
             },
-            {t:"Add `na.strings = c(\"\", \"NA\")`", why:"Nothing is missing. The values are glued together because the separator is a semicolon."},
+            {t:"Add `na.strings = c(\"\", \"NA\")`", why:"No values are missing. They’re stuck together because this file uses semicolons to separate them."},
             {
               t:"Use `as.numeric()` on the column",
-              why:"The values are whole lines of text, such as `\"Lyon;2024;812\"`. They need to be split into columns when the file is read."
+              why:"Each value is a whole line of text, such as `\"Lyon;2024;812\"`. R needs to split the lines into columns when it reads the file."
             },
             {
               t:"Ask for a new file, because this one is damaged",
-              why:"Semicolon files are common and valid where decimals are written with a comma. Only the separator differs."
+              why:"The file is fine. Files with semicolons are common where people write decimals with a comma, and only the separator is different."
             }
           ],
           after:4
@@ -1891,18 +1891,18 @@ ICA.addUnit({
           type:"mcq",
           q:"Which of these can you do in this app’s Data Lab? Choose all that apply.",
           options:[
-            {t:"Calculate a mean with `mean()`", ok:true, why:"`mean()` is part of base R, which the lab has."},
+            {t:"Calculate a mean with `mean()`", ok:true, why:"`mean()` is part of base R, and the lab has all of base R."},
             {
               t:"Read the lab’s `survey.csv` with `read.csv()`",
               ok:true,
-              why:"`read.csv()` is base R, and challenges list their files above the box, as in Your turn 4."
+              why:"`read.csv()` is part of base R. Each challenge lists its files above the box, as in Your turn 4."
             },
-            {t:"Draw a histogram with `hist()`", ok:true, why:"Base R charts work; they appear under the output. (You drew one in Unit 7; Lesson 11 says more.)"},
+            {t:"Draw a histogram with `hist()`", ok:true, why:"Base R charts work in the lab and appear under the output. (You drew one in Unit 7, and Lesson 11 tells you more.)"},
             {
               t:"Load ggplot2 with `library(ggplot2)`",
-              why:"ggplot2 is a package that isn’t in the lab, which has base R only. Use R on a computer or Posit Cloud for it (Unit 9)."
+              why:"ggplot2 is an extra package, and the lab has only base R. To use it, you need R on a computer or Posit Cloud (Unit 9)."
             },
-            {t:"Use dplyr’s `filter()`", why:"dplyr isn’t in the lab either. Its base R cousin `subset()` is, and Lesson 8 teaches it."}
+            {t:"Use dplyr’s `filter()`", why:"The lab doesn’t have dplyr either. You can use `subset()` from base R, which does something similar, and Lesson 8 teaches it."}
           ],
           after:3
         }
@@ -2094,19 +2094,19 @@ ICA.addUnit({
           ask:"is wrong",
           mono:true,
           parts:[
-            {t:"walks <- read.csv(\"walks.csv\")", flag:false, why:"This line is fine: it reads the file into a data frame."},
+            {t:"walks <- read.csv(\"walks.csv\")", flag:false, why:"This line is fine. It reads the file into a data frame."},
             "\n",
             "long <- ",
             {
               t:"walks[walks$km => 4]",
               flag:true,
-              why:"Two problems: R’s “greater than or equal” is `>=` (`=>` is a syntax error), and without the comma R would try to pick columns. Write `walks[walks$km >= 4, ]`."
+              why:"There are two problems here. In R, “greater than or equal” is `>=` (`=>` is a syntax error), and without the comma R would try to pick columns. Write `walks[walks$km >= 4, ]`."
             },
             "\n",
             "n_long <- ",
-            {t:"nrow(long)", flag:false, why:"This line is right: nrow() counts the rows of a data frame."},
+            {t:"nrow(long)", flag:false, why:"This line is right. nrow() counts the rows of a data frame."},
             "\n",
-            {t:"mean(walks$km >= 4)", flag:false, why:"This line is right: it gives the proportion of long walks (about 0.46)."}
+            {t:"mean(walks$km >= 4)", flag:false, why:"This line is right. It gives the proportion of long walks (about 0.46)."}
           ],
           after:0
         },
@@ -2115,17 +2115,17 @@ ICA.addUnit({
           type:"match",
           q:"Match each condition to what it keeps from `walks`.",
           pairs:[
-            ["`route == \"Park\"`", "Only Park walks", "`==` tests for an exact match."],
-            ["`km > 3 & km < 5`", "Walks between 3 and 5 km", "`&` needs both conditions to be TRUE."],
+            ["`route == \"Park\"`", "Only Park walks", "`==` keeps a walk only if its route is spelled the same way as `\"Park\"`."],
+            ["`km > 3 & km < 5`", "Walks between 3 and 5 km", "`&` keeps a walk only if both conditions are TRUE."],
             [
               "`weather == \"Rain\" | weather == \"Cloudy\"`",
               "Walks in rain or cloud",
-              "`|` needs at least one condition to be TRUE."
+              "`|` keeps a walk if at least one of the conditions is TRUE."
             ],
             [
               "`!(route %in% c(\"Hill\", \"Park\"))`",
               "Only River walks",
-              "`!` flips the answer: not Hill and not Park leaves River."
+              "`!` turns the answer around. If a walk isn’t on Hill and isn’t on Park, it must be on River."
             ]
           ],
           after:2
@@ -2137,10 +2137,10 @@ ICA.addUnit({
           answer:4,
           tol:0,
           unit:"rows",
-          why:"`&` needs both: a River walk **and** more than 4 km. Of the five River walks, 4.2, 5.1, 6.0 and 4.5 are over 4 km; 3.8 isn’t. So **4** rows.",
+          why:"With `&`, a walk must be on the River route **and** longer than 4 km. Of the five River walks, 4.2, 5.1, 6.0 and 4.5 are over 4 km, but 3.8 isn’t. So R keeps **4** rows.",
           wrongs:[
-            {v:5, tol:0, why:"That counts every River walk. The 3.8 km walk fails the second condition, and `&` needs both."},
-            {v:3, tol:0, why:"Walk 13 (4.5 km) counts too. Its time is missing, but this condition tests only route and km, so the answer for it is TRUE."}
+            {v:5, tol:0, why:"You counted every River walk. The 3.8 km walk fails the second condition, and `&` needs both."},
+            {v:3, tol:0, why:"Walk 13 (4.5 km) counts too. Its time is missing, but this condition looks only at route and km, so the answer for it is TRUE."}
           ],
           after:2
         },
@@ -2152,12 +2152,12 @@ ICA.addUnit({
             {
               t:"`subset(walks, weather != \"Sunny\")`",
               ok:true,
-              why:"`!=` asks “is it different?”, so every Cloudy and Rain walk is kept. `subset(walks, !(weather == \"Sunny\"))` works too."
+              why:"`!=` asks “is it different?”, so R keeps every Cloudy and Rain walk. You could also write `subset(walks, !(weather == \"Sunny\"))`."
             },
-            {t:"`subset(walks, weather == !\"Sunny\")`", why:"`!` flips TRUE and FALSE. It can’t be used on text such as `\"Sunny\"`, so R stops with an error."},
+            {t:"`subset(walks, weather == !\"Sunny\")`", why:"`!` turns TRUE into FALSE and FALSE into TRUE. It doesn’t work on text such as `\"Sunny\"`, so R stops with an error."},
             {
               t:"`subset(walks, weather == \"Cloudy\" & weather == \"Rain\")`",
-              why:"One walk can’t be Cloudy and Rain at the same time, so `&` keeps nothing. You would need `|`."
+              why:"One walk can’t be both Cloudy and Rain, so `&` keeps nothing. You’d need `|`."
             },
             {t:"`walks[walks$weather != \"Sunny\"]`", why:"The comma is missing, so R tries to pick columns and stops: undefined columns selected."}
           ],
@@ -2171,11 +2171,11 @@ ICA.addUnit({
             {
               t:"Walk 13’s minutes is missing, so the test gives NA",
               ok:true,
-              why:"“Is it over 70?” is NA, and [ ] turns an NA answer into a row of NAs. R can’t answer TRUE or FALSE for a missing value. `subset(walks, minutes > 70)` or `walks[which(walks$minutes > 70), ]` keep only the definite TRUEs."
+              why:"R doesn’t know the time of walk 13, so it can’t say whether it’s over 70. The answer is NA, and [ ] turns that into a row of NAs. `subset(walks, minutes > 70)` and `walks[which(walks$minutes > 70), ]` keep only the rows that are definitely TRUE."
             },
-            {t:"There’s a blank line at the end of the file", why:"A blank last line doesn’t create an NA row in read.csv(). The NA comes from the comparison."},
-            {t:"R adds a totals row", why:"Picking rows never adds a summary row."},
-            {t:"The comma in `[ , ]` adds an empty row to the result", why:"The comma means “all columns”; it doesn’t add rows."}
+            {t:"There’s a blank line at the end of the file", why:"A blank line at the end doesn’t give you an NA row in read.csv(). The NA comes from the comparison."},
+            {t:"R adds a totals row", why:"R never adds a totals row when you pick rows."},
+            {t:"The comma in `[ , ]` adds an empty row to the result", why:"The comma with nothing after it means “all columns”, so it doesn’t add any rows."}
           ],
           after:3
         },
@@ -2367,11 +2367,11 @@ ICA.addUnit({
           answer:0.35,
           tol:0.001,
           unit:"",
-          why:"mean() of a TRUE/FALSE vector is the proportion of TRUEs: 14 ÷ 40 = 0.35.",
+          why:"The mean of a TRUE/FALSE vector is the proportion of TRUEs: 14 ÷ 40 = 0.35.",
           wrongs:[
-            {v:35, tol:0.01, why:"That’s the percentage. mean() gives the proportion, between 0 and 1; multiply by 100 yourself for a percentage."},
-            {v:14, tol:0, why:"That’s the count, which sum() gives. mean() divides it by the number of rows."},
-            {v:0.14, tol:0.001, why:"That divides by 100 instead of by the 40 rows."}
+            {v:35, tol:0.01, why:"35 is the percentage. mean() gives the proportion, which is between 0 and 1. If you want a percentage, multiply by 100 yourself."},
+            {v:14, tol:0, why:"14 is the count, which sum() gives you. mean() divides it by the number of rows."},
+            {v:0.14, tol:0.001, why:"You divided 14 by 100. Divide it by the 40 rows instead."}
           ],
           after:0
         },
@@ -2382,10 +2382,10 @@ ICA.addUnit({
           answer:4,
           tol:0,
           unit:"walks",
-          why:"Each number counts one route and weather pair. Park: 1 cloudy + 1 rainy + 2 sunny = **4** walks.",
+          why:"Each number counts the walks with one route and one kind of weather. For Park, that’s 1 cloudy + 1 rainy + 2 sunny = **4** walks.",
           wrongs:[
-            {v:2, tol:0, why:"2 is the number of sunny Park walks. Add the whole row: 1 + 1 + 2."},
-            {v:13, tol:0, why:"13 is every walk. The Park row counts only the Park walks."}
+            {v:2, tol:0, why:"2 is only the number of sunny Park walks. Add up the whole row: 1 + 1 + 2."},
+            {v:13, tol:0, why:"13 is the number of walks on all the routes. Look only at the Park row."}
           ],
           after:1
         },
@@ -2397,11 +2397,11 @@ ICA.addUnit({
             {
               t:"The capitals are inconsistent: “blue” and “Blue” differ",
               ok:true,
-              why:"They are counted separately: table() counts exact values, and capitals count. It’s a quick way to spot spelling variants before analyzing; tidy them (for example with `tolower()`) and count again."
+              why:"table() counts “blue” and “Blue” separately because capitals count. It’s a quick way to find different spellings before you analyze anything. Priya can tidy them (for example with `tolower()`) and count again."
             },
-            {t:"There are 3 different shades of blue recorded in the data", why:"R isn’t judging colors; it’s counting two different spellings."},
-            {t:"table() has made a mistake", why:"table() is exact. The data really contains both spellings."},
-            {t:"She should use sum() instead", why:"sum() would count one value at a time and hide the variants that table() just revealed."}
+            {t:"There are 3 different shades of blue recorded in the data", why:"R doesn’t know anything about shades of blue. It counts two different spellings."},
+            {t:"table() has made a mistake", why:"table() counts what’s really in the data, and the data contain both spellings."},
+            {t:"She should use sum() instead", why:"sum() would count one value at a time, so Priya wouldn’t notice the different spellings that table() has just shown her."}
           ],
           after:1
         },
@@ -2410,12 +2410,12 @@ ICA.addUnit({
           type:"mcq",
           q:"`d` has columns `km` and `minutes`. Which line adds a column `speed`, in km per hour, to `d`?",
           options:[
-            {t:"`d$speed <- d$km / (d$minutes / 60)`", ok:true, why:"A new name after `$` adds a column, and the calculation runs row by row. Minutes ÷ 60 gives hours."},
-            {t:"`speed <- km / (minutes / 60)`", why:"`km` and `minutes` aren’t objects on their own; they are inside `d`. And this wouldn’t put anything into `d`."},
-            {t:"`d$speed == d$km / (d$minutes / 60)`", why:"`==` asks “is it equal?”. It doesn’t store anything. Use `<-`."},
+            {t:"`d$speed <- d$km / (d$minutes / 60)`", ok:true, why:"When you use a new name after `$`, R adds a column and works it out row by row. Minutes ÷ 60 gives you hours."},
+            {t:"`speed <- km / (minutes / 60)`", why:"`km` and `minutes` aren’t objects of their own, because they’re inside `d`. This line also wouldn’t add anything to `d`."},
+            {t:"`d$speed == d$km / (d$minutes / 60)`", why:"`==` asks “is it equal?” and doesn’t store anything. Use `<-` to store the new column."},
             {
               t:"`d[speed] <- d$km / (d$minutes / 60)`",
-              why:"Inside brackets, a column name needs quotes: `d[\"speed\"]`. Without them, R looks for an object called speed. The `$` form is simpler."
+              why:"Inside brackets, a column name needs quotes: `d[\"speed\"]`. Without them, R looks for an object called speed. It’s easier to use `$`."
             }
           ],
           after:2
@@ -2427,10 +2427,10 @@ ICA.addUnit({
           answer:2,
           tol:0,
           unit:"",
-          why:"`order()` gives positions, smallest value first. The smallest value, 3, is in position **2**. The full answer is `2 3 1`.",
+          why:"`order()` gives you positions, starting with the smallest value. The smallest value is 3, and it’s in position **2**. The full answer is `2 3 1`.",
           wrongs:[
-            {v:3, tol:0, why:"3 is the smallest **value**, which `sort()` would print first. `order()` prints its **position**: 2."},
-            {v:1, tol:0, why:"Position 1 holds 8, the largest value, so it comes last."}
+            {v:3, tol:0, why:"3 is the smallest **value**, and `sort()` would print it first. `order()` prints its **position**, which is 2."},
+            {v:1, tol:0, why:"Position 1 holds 8, the largest value, so R prints it last."}
           ],
           after:3
         }
@@ -2596,11 +2596,11 @@ ICA.addUnit({
             {
               t:"NA",
               ok:true,
-              why:"Like mean(), sd() returns NA if any value is missing. Use `sd(x, na.rm = TRUE)` for the standard deviation of the three known values (3)."
+              why:"sd() works like mean() here: it returns NA if any value is missing. To get the standard deviation of the three known values (3), use `sd(x, na.rm = TRUE)`."
             },
-            {t:"3", why:"That’s `sd(x, na.rm = TRUE)`. Without na.rm, the missing value makes the answer NA."},
-            {t:"An error", why:"sd() doesn’t stop with an error on NA; it returns NA."},
-            {t:"0", why:"A missing value isn’t treated as zero, and the spread wouldn’t be 0 anyway."}
+            {t:"3", why:"You’d get 3 from `sd(x, na.rm = TRUE)`. Without na.rm, the missing value makes the answer NA."},
+            {t:"An error", why:"sd() doesn’t stop with an error when it finds an NA. It returns NA."},
+            {t:"0", why:"R doesn’t treat a missing value as zero, and the spread of these values wouldn’t be 0 anyway."}
           ],
           after:0
         },
@@ -2613,8 +2613,8 @@ ICA.addUnit({
           unit:"",
           why:"Q1 is the 2nd value, 2. Q3 is the 4th value, 7. The IQR is Q3 − Q1 = 7 − 2 = **5**.",
           wrongs:[
-            {v:8, tol:0, why:"8 is the range (9 − 1). The IQR uses the quartiles, not the smallest and largest values."},
-            {v:4, tol:0, why:"4 is the median, Q2. The IQR is Q3 − Q1."}
+            {v:8, tol:0, why:"8 is the range (9 − 1). For the IQR, use the quartiles and not the smallest and largest values."},
+            {v:4, tol:0, why:"4 is the median, which is Q2. The IQR is Q3 − Q1."}
           ],
           after:0
         },
@@ -2623,10 +2623,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the arguments of `tapply()` in the right order to get the mean score for each group of a data frame `d`.",
           items:[
-            {t:"`d$score`: the values to summarize", why:"tapply() takes the values first."},
-            {t:"`d$group`: what to split them by", why:"Second come the groups."},
-            {t:"`mean`: the function to apply to each group", why:"Third, the function, written without parentheses: tapply() calls it for you."},
-            {t:"`na.rm = TRUE`: passed on to mean()", why:"Any extra arguments come last and are handed to the function."}
+            {t:"`d$score`: the values to summarize", why:"tapply() needs the values first, because it has to know what to summarize."},
+            {t:"`d$group`: what to split them by", why:"The groups come second, so that tapply() can split the values."},
+            {t:"`mean`: the function to apply to each group", why:"The function comes third. You write it without parentheses, because tapply() calls it for you."},
+            {t:"`na.rm = TRUE`: passed on to mean()", why:"Extra arguments come last, and tapply() passes them on to the function."}
           ],
           after:1
         },
@@ -2638,11 +2638,11 @@ ICA.addUnit({
             {
               t:"At least one South wait is missing",
               ok:true,
-              why:"`mean()` gives NA when any value in the group is missing. Add `na.rm = TRUE` at the end of `tapply()`, and report how many waits were missing."
+              why:"`mean()` gives NA when any value in a group is missing. Add `na.rm = TRUE` at the end of `tapply()`, and report how many waits were missing."
             },
-            {t:"South has no patients at all", why:"A clinic with no rows wouldn’t appear in the result. South is there, so it has rows."},
-            {t:"`tapply()` can only work out one group", why:"It works out every group; North has a mean."},
-            {t:"The arguments are in the wrong order", why:"The order is right: values, then groups, then the function. A wrong order would affect every group."}
+            {t:"South has no patients at all", why:"If South had no patients, it wouldn’t be in the result at all. It’s there, so it has rows."},
+            {t:"`tapply()` can only work out one group", why:"`tapply()` works out every group. You can see that North has a mean."},
+            {t:"The arguments are in the wrong order", why:"The order is right: first the values, then the groups, then the function. A wrong order would affect every group."}
           ],
           after:1
         },
@@ -2654,11 +2654,11 @@ ICA.addUnit({
             {
               t:"Customers per day: A 30, B 40",
               ok:true,
-              why:"The cafés were observed for different lengths of time, so totals mislead. Per day, B was busier. Like pace for walks, a rate compares like with like."
+              why:"The data cover 30 days for Café A and only 15 for Café B, so the totals are misleading. Per day, B was busier. As with pace for walks, a rate makes the comparison fair."
             },
-            {t:"Total customers: A is busier", why:"A was open twice as many days; the total mostly reflects that."},
-            {t:"The median of the totals", why:"There are only two totals; summarizing them doesn’t fix the unequal time periods."},
-            {t:"They can’t be compared", why:"They can, once you divide by the number of days."}
+            {t:"Total customers: A is busier", why:"The data for Café A cover twice as many days, and that’s the main reason why its total is higher."},
+            {t:"The median of the totals", why:"There are only two totals. Even if you summarize them, the two time periods are still different."},
+            {t:"They can’t be compared", why:"You can compare the cafés if you divide by the number of days."}
           ],
           after:3
         },
@@ -2846,13 +2846,13 @@ ICA.addUnit({
           ask:"is wrong",
           mono:true,
           parts:[
-            {t:"hist(", flag:false, why:"hist() is the right function for a histogram."},
-            {t:"d$age", flag:false, why:"This part is fine: it is the number column to draw."},
+            {t:"hist(", flag:false, why:"This part is right. hist() is the function for a histogram."},
+            {t:"d$age", flag:false, why:"This part is fine. It’s the number column that Oluwaseun wants to draw."},
             ", ",
-            {t:"title = \"Ages\"", flag:true, why:"The title argument is `main`, not `title`. Write `main = \"Ages\"`."},
+            {t:"title = \"Ages\"", flag:true, why:"The argument for the title is called `main`, not `title`. Write `main = \"Ages\"`."},
             ", ",
-            {t:"xlab = \"Age (years)\"", flag:false, why:"This part is right: xlab sets the x-axis label, and the label includes the units."},
-            {t:")", flag:false, why:"This part is fine: the closing parenthesis ends the call."}
+            {t:"xlab = \"Age (years)\"", flag:false, why:"This part is right. xlab sets the label of the x-axis, and the label includes the unit."},
+            {t:")", flag:false, why:"This part is fine. The parenthesis closes the call."}
           ],
           after:0
         },
@@ -2863,10 +2863,10 @@ ICA.addUnit({
           answer:3,
           tol:0,
           unit:"walks",
-          why:"Between 40 and 60 there are 52, 47 and 49: **3** walks. (61 and 66 are in 60–80.)",
+          why:"Three times are between 40 and 60: 52, 47 and 49. So there are **3** walks in this bin. (61 and 66 are in 60–80.)",
           wrongs:[
-            {v:4, tol:0, why:"4 is the count for 20–40 (27, 31, 25, 38) or for 60–80 (61, 66, 74, 70). Look only for times above 40 and up to 60."},
-            {v:2, tol:0, why:"Check again: 52, 47 and 49 are all between 40 and 60."}
+            {v:4, tol:0, why:"There are 4 walks in 20–40 (27, 31, 25, 38) and 4 in 60–80 (61, 66, 74, 70). Look only for times above 40 and up to 60."},
+            {v:2, tol:0, why:"Look at the list again: 52, 47 and 49 are all between 40 and 60."}
           ],
           after:0
         },
@@ -2878,11 +2878,11 @@ ICA.addUnit({
             {
               t:"`boxplot(score ~ class, data = d)`",
               ok:true,
-              why:"The number column goes on the left of `~` and the groups on the right, with `data = d` naming the data frame."
+              why:"The number column goes on the left of `~`, and the groups go on the right. `data = d` tells R which data frame to use."
             },
-            {t:"`boxplot(class ~ score, data = d)`", why:"That puts the groups on the left. The number column you want boxes of goes on the left of `~`."},
-            {t:"`hist(d$score, d$class)`", why:"`hist()` draws one histogram of one column. Its second argument is `breaks`, not a grouping."},
-            {t:"`barplot(table(d$class))`", why:"That counts the students in each class. It doesn’t show their scores."}
+            {t:"`boxplot(class ~ score, data = d)`", why:"Here the groups are on the left of `~`. The left side is for the number column that you want to see in the boxes."},
+            {t:"`hist(d$score, d$class)`", why:"`hist()` draws one histogram of one column. Its second argument is `breaks`, so you can’t use it for groups."},
+            {t:"`barplot(table(d$class))`", why:"This line counts the students in each class. It doesn’t show their scores."}
           ],
           after:1
         },
@@ -2894,19 +2894,19 @@ ICA.addUnit({
             [
               "What’s the shape of the waiting times?",
               "`hist(d$wait)`",
-              "A histogram shows the distribution of one numeric variable."
+              "A histogram shows you how the values of one numeric variable are distributed."
             ],
             [
               "Do waiting times differ between clinics?",
               "`boxplot(wait ~ clinic, data = d)`",
-              "A boxplot per group compares centers and spreads."
+              "With one box for each clinic, you can compare the centers and the spreads."
             ],
             [
               "Do longer lines mean longer waits?",
               "`plot(d$line_length, d$wait)`",
-              "A scatterplot shows how two numeric variables move together."
+              "A scatterplot shows you how two numeric variables move together."
             ],
-            ["How many visits came from each clinic?", "`barplot(table(d$clinic))`", "A bar chart of counts compares categories."]
+            ["How many visits came from each clinic?", "`barplot(table(d$clinic))`", "With one bar for each clinic, you can compare the counts."]
           ],
           after:3
         },
@@ -2915,10 +2915,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each argument to what it changes.",
           pairs:[
-            ["`main = \"Ages\"`", "The title", "`main` is the chart’s title, at the top."],
-            ["`ylab = \"Number of people\"`", "The label of the y-axis", "`xlab` and `ylab` label the axes."],
-            ["`pch = 19`", "The shape of the dots", "19 is a solid dot. `pch` works in `plot()`."],
-            ["`col = \"orange\"`", "The color", "`col` fills bars and boxes, or colors dots."]
+            ["`main = \"Ages\"`", "The title", "`main` sets the title at the top of the chart."],
+            ["`ylab = \"Number of people\"`", "The label of the y-axis", "`ylab` is the label of the y-axis, and `xlab` is the label of the x-axis."],
+            ["`pch = 19`", "The shape of the dots", "`pch` sets the shape of the dots in `plot()`, and 19 is a solid dot."],
+            ["`col = \"orange\"`", "The color", "`col` sets the color of bars, boxes or dots."]
           ],
           after:3
         }
@@ -3082,11 +3082,11 @@ ICA.addUnit({
           answer:170,
           tol:0,
           unit:"thousand",
-          why:"The line is price = 20 + 3 × size. For 50 m²: 20 + 3 × 50 = 20 + 150 = 170 thousand.",
+          why:"The line is price = 20 + 3 × size. For 50 m², that’s 20 + 3 × 50 = 20 + 150 = 170 thousand.",
           wrongs:[
-            {v:150, tol:0, why:"That’s just slope × size. Add the intercept, 20."},
-            {v:1150, tol:0, why:"That multiplies both numbers by 50 ((20 + 3) × 50). Only the slope multiplies the size; the intercept is added once."},
-            {v:73, tol:0, why:"That adds the three numbers (20 + 3 + 50). The slope multiplies the size."}
+            {v:150, tol:0, why:"150 is only slope × size. You still need to add the intercept, 20."},
+            {v:1150, tol:0, why:"You multiplied both numbers by 50 ((20 + 3) × 50). Only the slope is multiplied by the size, and then you add the intercept once."},
+            {v:73, tol:0, why:"You added the three numbers (20 + 3 + 50). The slope has to be multiplied by the size."}
           ],
           after:1
         },
@@ -3096,9 +3096,9 @@ ICA.addUnit({
           q:"Fatima runs `cor(d$age, d$income)` and gets `NA`. Some incomes are missing. Which line gives the correlation of the rows where both are known?",
           options:[
             {t:"`cor(d$age, d$income, use = \"complete.obs\")`", ok:true, why:"`use = \"complete.obs\"` tells `cor()` to use only the rows where both values are present."},
-            {t:"`cor(d$age, d$income, na.rm = TRUE)`", why:"`cor()` has no `na.rm` argument; R stops with an error (unused argument). It uses `use =` instead."},
-            {t:"`cor(d$age, d$income) * 0`", why:"Arithmetic with NA gives NA. The missing values have to be left out inside `cor()`."},
-            {t:"`mean(cor(d$age, d$income))`", why:"The mean of NA is NA. Tell `cor()` which rows to use."}
+            {t:"`cor(d$age, d$income, na.rm = TRUE)`", why:"`cor()` has no argument called `na.rm`, so R stops with an error (unused argument). Fatima needs `use =` instead."},
+            {t:"`cor(d$age, d$income) * 0`", why:"Any calculation with NA gives NA again. The missing values have to be left out inside `cor()`."},
+            {t:"`mean(cor(d$age, d$income))`", why:"The mean of NA is NA. Fatima has to tell `cor()` which rows to use."}
           ],
           after:0
         },
@@ -3109,11 +3109,11 @@ ICA.addUnit({
           answer:29.9,
           tol:0.05,
           unit:"minutes",
-          why:"minutes = 3.15 + 13.39 × 2 = 3.15 + 26.78 = **29.93**, about 29.9 minutes.",
+          why:"Use the line: minutes = 3.15 + 13.39 × 2 = 3.15 + 26.78 = **29.93**, about 29.9 minutes.",
           wrongs:[
-            {v:26.8, tol:0.05, why:"That is only the slope part (13.39 × 2). Add the intercept, 3.15."},
-            {v:33.1, tol:0.05, why:"That multiplies the intercept by 2 as well ((3.15 + 13.39) × 2). Only the slope multiplies the km."},
-            {v:18.5, tol:0.05, why:"That adds the three numbers. The slope multiplies the km."}
+            {v:26.8, tol:0.05, why:"You worked out only the slope part (13.39 × 2). Add the intercept, 3.15."},
+            {v:33.1, tol:0.05, why:"You multiplied the intercept by 2 as well ((3.15 + 13.39) × 2). Only the slope is multiplied by the km."},
+            {v:18.5, tol:0.05, why:"You added the three numbers. The slope has to be multiplied by the km."}
           ],
           after:1
         },
@@ -3125,17 +3125,17 @@ ICA.addUnit({
             {
               t:"In these data, an extra hour went with 5.6 more points on average",
               ok:true,
-              why:"That describes the fitted line: the average change in predicted score per extra hour, for these data."
+              why:"The slope describes the line that Ana fitted. For these data, it’s the average change in the predicted score for each extra hour."
             },
             {
               t:"Studying one more hour will raise any student’s score by 5.6 points",
-              why:"A slope from observational data doesn’t prove cause, and it describes an average pattern, not what happens to each person."
+              why:"Ana only observed these students, so the slope doesn’t prove a cause. It also describes an average pattern, not what happens to each person."
             },
             {
               t:"5.6% of the variation in score is explained by hours",
-              why:"That’s a misreading. The share of variation explained is R², shown by summary(fit), and it’s a different number."
+              why:"The slope doesn’t tell you this. The share of the variation that’s explained is R², a different number, and you can see it with summary(fit)."
             },
-            {t:"The correlation between hours and score is 5.6", why:"A correlation is always between −1 and 1. The slope is in score points per hour."}
+            {t:"The correlation between hours and score is 5.6", why:"A correlation is always between −1 and 1, so it can’t be 5.6. The slope is in score points per hour."}
           ],
           after:2
         },
@@ -3147,11 +3147,11 @@ ICA.addUnit({
             {
               t:"The time of day matters, and the line leaves it out",
               ok:true,
-              why:"When one group’s residuals are all on one side of the line, the model is missing something about that group. Compare the groups, or add the time of day to the analysis later."
+              why:"If all the points of one group are on the same side of the line, the model is missing something about that group. Hana can compare the two groups, or add the time of day to the analysis later."
             },
-            {t:"The evening data are wrong and should be deleted", why:"Nothing suggests mistakes. The pattern is information about the shifts."},
-            {t:"The correlation must be negative", why:"The pattern of residuals doesn’t change the direction of the line."},
-            {t:"The line fits both groups well", why:"Points that are always on one side of the line are predicted badly: too high for one group, too low for the other."}
+            {t:"The evening data are wrong and should be deleted", why:"There’s no sign of mistakes in the data. The pattern tells Hana something about the shifts."},
+            {t:"The correlation must be negative", why:"The line can go up even when one group’s points are all below it. The pattern doesn’t change the direction of the line."},
+            {t:"The line fits both groups well", why:"If a group’s points are always on one side, the line predicts that group badly. Here it’s too high for one group and too low for the other."}
           ],
           after:2
         }
@@ -3196,14 +3196,14 @@ ICA.addUnit({
       level:1,
       q:"Ali wants to practice base R on his phone during a long bus ride. He can’t install anything, and he wants nothing he types to leave the device. Which option fits?",
       options:[
-        {t:"RStudio Desktop, installed on the phone", why:"RStudio Desktop must be installed on a computer, after R itself. It doesn’t run on a phone."},
-        {t:"Posit Cloud in the phone’s browser", why:"Posit Cloud needs no install, but the code and files are kept on Posit’s servers, so they do leave the device."},
+        {t:"RStudio Desktop, installed on the phone", why:"You have to install RStudio Desktop on a computer, after R itself. It doesn’t run on a phone."},
+        {t:"Posit Cloud in the phone’s browser", why:"Ali wouldn’t need to install Posit Cloud, but it keeps his code and files on Posit’s servers, so they do leave the device."},
         {
           t:"The Data Lab, which runs R with webR",
           ok:true,
-          why:"webR runs R on the device itself, inside the page. It needs no install, and nothing typed is sent to a server."
+          why:"webR runs R on the phone itself, inside the page. Ali doesn’t need to install anything, and what he types isn’t sent to a server."
         },
-        {t:"None: R can only run on a desktop computer", why:"webR is R rebuilt to run inside a web page, so it works on phones and tablets too."}
+        {t:"None: R can only run on a desktop computer", why:"webR is a version of R that runs inside a web page, so it works on phones and tablets too."}
       ]
     },
     {
@@ -3215,13 +3215,13 @@ ICA.addUnit({
         {
           t:"Write the lines in a script, save it, and run it again next month with the new numbers",
           ok:true,
-          why:"A script keeps every step in a file. Next month he changes the numbers and reruns it, instead of retyping from memory."
+          why:"A script keeps every step in a file. Next month, Kenji only has to change the numbers and run it again, so he doesn’t need to retype the lines from memory."
         },
-        {t:"Keep RStudio open for a month", why:"The History tab keeps past commands, but mixed with every mistake. A saved script is the clean record."},
-        {t:"Copy the results, not the code, into a document", why:"Results can’t be rerun. With the code saved, he can repeat every step on the new numbers."},
+        {t:"Keep RStudio open for a month", why:"The History tab keeps his old commands, but every mistake is mixed in with them. A saved script has only the lines he needs."},
+        {t:"Copy the results, not the code, into a document", why:"Kenji can’t run results again. If he saves the code, he can repeat every step with the new numbers."},
         {
           t:"Nothing: R remembers every calculation",
-          why:"Objects disappear when R closes, unless you save them. The steps are kept only if you save them as a script."
+          why:"Objects disappear when R closes, unless you save them. Kenji keeps the steps only if he saves them in a script."
         }
       ]
     },
@@ -3231,10 +3231,10 @@ ICA.addUnit({
       level:1,
       q:"In R, `x <- c(3, 8, 1, 6)`. What does `x[-2]` give?",
       options:[
-        {t:"`[1] 3 1 6`", ok:true, why:"A negative position means “everything except”: position 2 (the 8) is dropped."},
-        {t:"`[1] 1 6`", why:"That drops the first two values. `x[-2]` removes only position 2."},
-        {t:"`[1] 1`", why:"That would be the value two from the end. R has no counting from the end; `-2` means “all but position 2”."},
-        {t:"`[1] 8`", why:"`x[2]` would pick the 8. The minus sign means “leave position 2 out”."}
+        {t:"`[1] 3 1 6`", ok:true, why:"A negative position means “everything except this one”, so R leaves out position 2 (the 8)."},
+        {t:"`[1] 1 6`", why:"Here the first two values are gone. `x[-2]` leaves out only position 2."},
+        {t:"`[1] 1`", why:"1 is the second value from the end, but R doesn’t count from the end. In R, `-2` means “all except position 2”."},
+        {t:"`[1] 8`", why:"`x[2]` would give you the 8. The minus sign means “leave position 2 out”."}
       ]
     },
     {
@@ -3243,14 +3243,14 @@ ICA.addUnit({
       level:2,
       q:"Tomás types `x <- c(4, \"5\", 6)` and then `mean(x)`. What happens?",
       options:[
-        {t:"`[1] 5`, because R reads \"5\" as a number", why:"R doesn’t guess. One text value turns the whole vector into text: \"4\" \"5\" \"6\"."},
+        {t:"`[1] 5`, because R reads \"5\" as a number", why:"R doesn’t guess that you meant a number. One text value turns the whole vector into text: \"4\" \"5\" \"6\"."},
         {
           t:"`[1] NA` with a warning: x is now text",
           ok:true,
-          why:"A vector holds one type, so all three values became text. `mean()` can’t average text, so it warns and returns NA."
+          why:"A vector can hold only one type, so all three values became text. `mean()` can’t average text, so it shows a warning and returns NA."
         },
-        {t:"`[1] 5`, after R drops the text value", why:"Nothing is dropped. All three values are now text, so there are no numbers to average."},
-        {t:"An error: `unexpected symbol`", why:"The line is valid R. The problem shows up later, as a warning and NA from `mean()`."}
+        {t:"`[1] 5`, after R drops the text value", why:"R doesn’t drop any values. All three are now text, so there are no numbers left to average."},
+        {t:"An error: `unexpected symbol`", why:"R can read this line without a problem. The trouble comes later, when `mean()` gives a warning and NA."}
       ]
     },
     {
@@ -3261,15 +3261,15 @@ ICA.addUnit({
       options:[
         {
           t:"Everything is fine: the warning can be ignored because the mean worked",
-          why:"The mean left out a value that was probably real. The warning points to messy data worth checking."
+          why:"The mean left out a value that was probably real. The warning tells Mina that the data are messy and that she should check them."
         },
-        {t:"The mean should be 14, because R counted the text as 20", why:"R can’t read “about 20” as 20. It became NA, and na.rm left it out."},
+        {t:"The mean should be 14, because R counted the text as 20", why:"R can’t read “about 20” as the number 20. The value became NA, and na.rm left it out."},
         {
           t:"“about 20” became NA; 12 is the mean of the other three",
           ok:true,
-          why:"The warning (NAs introduced by coercion) shows one value couldn’t be converted. 12 = (12 + 15 + 9) ÷ 3. She should check that entry, which was probably a real measurement."
+          why:"The warning (NAs introduced by coercion) tells Mina that R couldn’t convert one value. The other three give (12 + 15 + 9) ÷ 3 = 12. She should check the entry that’s missing, because it was probably a real measurement."
         },
-        {t:"`na.rm = TRUE` changed “about 20” into 0", why:"na.rm removes missing values; it doesn’t replace them. With a 0, the mean would be 9."}
+        {t:"`na.rm = TRUE` changed “about 20” into 0", why:"na.rm removes missing values and doesn’t replace them with anything. With a 0, the mean would be 9."}
       ]
     },
     {
@@ -3278,16 +3278,16 @@ ICA.addUnit({
       level:1,
       q:"`shop` is a data frame with columns `item`, `price` and `stock`. What does `shop[order(shop$price), ]` give?",
       options:[
-        {t:"Just the prices, sorted from lowest to highest", why:"The empty part after the comma means all columns. You get whole rows, not one column."},
+        {t:"Just the prices, sorted from lowest to highest", why:"The empty part after the comma means all the columns, so you get whole rows and not just the prices."},
         {
           t:"All rows and columns, sorted from cheapest to most expensive",
           ok:true,
-          why:"`order()` gives the row positions in price order; using them as the rows part reorders whole rows."
+          why:"`order()` gives you the row positions from the lowest price to the highest. When you put it before the comma, R sorts the whole rows in that order."
         },
-        {t:"All rows, sorted from most to least expensive", why:"`order()` sorts lowest first unless you add `decreasing = TRUE`."},
+        {t:"All rows, sorted from most to least expensive", why:"`order()` starts with the lowest value, unless you add `decreasing = TRUE`."},
         {
           t:"The row positions in price order, such as 4 2 5 3 1",
-          why:"That is what `order(shop$price)` alone gives. Putting it inside `shop[ , ]` returns the sorted rows."
+          why:"You’d get the positions from `order(shop$price)` alone. Inside `shop[ , ]`, it gives you the sorted rows."
         }
       ]
     },
@@ -3300,16 +3300,16 @@ ICA.addUnit({
         {
           t:"Single brackets give a one-column data frame",
           ok:true,
-          why:"`shop$price` (or `shop[[\"price\"]]`) gives a plain numeric vector. `shop[\"price\"]` keeps the data-frame wrapper."
+          why:"`shop[\"price\"]` is still a data frame, and `mean()` can’t average one. `shop$price` (or `shop[[\"price\"]]`) gives you a plain numeric vector."
         },
         {
           t:"The price column contains a missing value",
-          why:"Then both versions would give NA without that warning. The difference here is in what the brackets return."
+          why:"With a missing value, both lines would give NA without that warning. The difference is in what the brackets return."
         },
-        {t:"Quotes turn the prices into text", why:"The quotes name the column; they don’t change its values. The issue is the data-frame result of single brackets."},
+        {t:"Quotes turn the prices into text", why:"The quotes only name the column and don’t change its values. The problem is that single brackets return a data frame."},
         {
           t:"`mean()` only works on columns picked with a comma",
-          why:"`shop[, \"price\"]` would work, as would `$`. Without the comma, single brackets return a one-column data frame."
+          why:"`shop[, \"price\"]` would work, but so does `$`. Without the comma, single brackets return a data frame with one column."
         }
       ]
     },
@@ -3319,10 +3319,10 @@ ICA.addUnit({
       level:2,
       q:"Ages in `d` are whole years. Which rows does `subset(d, age >= 18 & age < 65)` keep?",
       options:[
-        {t:"Rows where age is 18 to 65, including 65", why:"`< 65` means strictly less than 65, so 65 itself is left out."},
-        {t:"Rows where age is under 18 or 65 and over", why:"That would need `|` and reversed conditions. `&` keeps rows where both conditions are TRUE."},
-        {t:"Rows where age is from 18 up to 64", ok:true, why:"`&` needs both: at least 18 and below 65. With whole-number ages, that is 18 to 64."},
-        {t:"None: you can’t use two conditions in `subset()`", why:"`subset()` takes any TRUE/FALSE condition, including ones joined with `&` or `|`."}
+        {t:"Rows where age is 18 to 65, including 65", why:"`< 65` means less than 65, so 65 itself is left out."},
+        {t:"Rows where age is under 18 or 65 and over", why:"To get these rows, you’d need `|` and the opposite conditions. `&` keeps the rows where both conditions are TRUE."},
+        {t:"Rows where age is from 18 up to 64", ok:true, why:"With `&`, the age must be at least 18 and also below 65. The ages are whole numbers, so that means 18 to 64."},
+        {t:"None: you can’t use two conditions in `subset()`", why:"You can use any TRUE/FALSE condition in `subset()`, and you can join several with `&` or `|`."}
       ]
     },
     {
@@ -3331,13 +3331,13 @@ ICA.addUnit({
       level:2,
       q:"`nrow(d)` is 30, but `table(d$transport)` shows `bike 7  bus 12  walk 5`, which adds up to 24. What is the most likely reason?",
       options:[
-        {t:"`table()` only looks at the first 24 rows", why:"`table()` looks at every value. It just leaves out NAs by default."},
-        {t:"6 values are written in capitals and were merged", why:"Text comparisons are exact, so `Bus` would appear as its own category, not vanish."},
-        {t:"`table()` hides categories with fewer than 5 values", why:"There is no such rule. Even a category with one value is shown."},
+        {t:"`table()` only looks at the first 24 rows", why:"`table()` looks at every value, but by default it leaves out the NAs."},
+        {t:"6 values are written in capitals and were merged", why:"R would treat `Bus` as a separate category, so you’d still see it in the table."},
+        {t:"`table()` hides categories with fewer than 5 values", why:"`table()` has no rule like that. It shows a category even if it has only one value."},
         {
           t:"6 values are NA, which `table()` leaves out",
           ok:true,
-          why:"Missing values aren’t counted by default. `useNA = \"ifany\"` adds an NA count so you can see them."
+          why:"By default, `table()` doesn’t count missing values. If you add `useNA = \"ifany\"`, it shows how many NAs there are."
         }
       ]
     },
@@ -3347,10 +3347,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic records `wait <- c(12, NA, 35, 8, 41, NA, 22, 30)` in minutes. What does `mean(wait > 25, na.rm = TRUE)` give?",
       options:[
-        {t:"`[1] 3`", why:"3 is the count of waits over 25 (35, 41, 30), which `sum()` would give. `mean()` of TRUE/FALSE gives the proportion."},
-        {t:"`[1] 0.375`", why:"That is 3 ÷ 8, counting the two missing waits as FALSE. With `na.rm = TRUE`, the NAs are dropped, so R divides by 6."},
-        {t:"`[1] NA`", why:"Without `na.rm = TRUE`, it would: two comparisons are unknown. Here the missing ones are removed first."},
-        {t:"`[1] 0.5`", ok:true, why:"Six waits are known; three of them (35, 41, 30) are over 25. TRUE counts as 1, so the mean is 3 ÷ 6 = 0.5."}
+        {t:"`[1] 3`", why:"3 is how many waits are over 25 (35, 41 and 30), and you’d get it from `sum()`. The `mean()` of TRUE/FALSE values is the proportion."},
+        {t:"`[1] 0.375`", why:"You divided 3 by 8, so you counted the two missing waits as FALSE. With `na.rm = TRUE`, R drops the NAs and divides by 6."},
+        {t:"`[1] NA`", why:"You’d get NA without `na.rm = TRUE`, because R doesn’t know the answer for two of the waits. Here it removes those two first."},
+        {t:"`[1] 0.5`", ok:true, why:"There are six known waits, and three of them (35, 41 and 30) are over 25. TRUE counts as 1, so the mean is 3 ÷ 6 = 0.5."}
       ]
     },
     {
@@ -3359,10 +3359,10 @@ ICA.addUnit({
       level:3,
       q:"`quantile(x)` prints `0% 2.00  25% 4.00  50% 6.00  75% 9.25  100% 12.00`. What does `IQR(x)` give?",
       options:[
-        {t:"5.25", ok:true, why:"The IQR is Q3 − Q1: the 75% value minus the 25% value, 9.25 − 4 = 5.25."},
-        {t:"10", why:"10 is the range, 12 − 2. The IQR uses the quartiles."},
-        {t:"6", why:"6 is the median (the 50% value). The IQR is a spread, Q3 − Q1."},
-        {t:"3.25", why:"That is Q3 minus the median (9.25 − 6), only the upper part of the middle half. The IQR runs from Q1 to Q3."}
+        {t:"5.25", ok:true, why:"The IQR is Q3 − Q1, which is the 75% value minus the 25% value: 9.25 − 4 = 5.25."},
+        {t:"10", why:"10 is the range, 12 − 2. For the IQR, you need the quartiles."},
+        {t:"6", why:"6 is the median (the 50% value). The IQR measures the spread: Q3 − Q1."},
+        {t:"3.25", why:"You took Q3 minus the median (9.25 − 6), so you have only the upper part of the middle half. The IQR goes from Q1 to Q3."}
       ]
     },
     {
@@ -3373,15 +3373,15 @@ ICA.addUnit({
       options:[
         {
           t:"Add `na.rm = TRUE` to `tapply()`; nothing else is needed",
-          why:"The column is still text, so `mean()` can’t average it, even with na.rm. Fix the type when reading."
+          why:"The column is still text, so `mean()` can’t average it, even with na.rm. You need to fix the type when you read the file."
         },
         {
           t:"Read with `na.strings = c(\"NA\", \"n/a\")`, then add `na.rm = TRUE`",
           ok:true,
-          why:"Telling R that “n/a” means missing makes the column numeric. Then na.rm skips the missing trips."
+          why:"If you tell R that “n/a” means missing, the column becomes numeric. Then na.rm leaves out the missing trips."
         },
-        {t:"Use `table()` instead of `tapply()` to get the averages", why:"`table()` counts values; it doesn’t give a mean per route."},
-        {t:"Delete the minutes column and use the number of trips instead", why:"That throws away the data you need. The fix is to read “n/a” as missing."}
+        {t:"Use `table()` instead of `tapply()` to get the averages", why:"`table()` counts values. It can’t give you the mean for each route."},
+        {t:"Delete the minutes column and use the number of trips instead", why:"You’d throw away the data you need. It’s better to read “n/a” as missing."}
       ]
     }
   ],
@@ -4030,11 +4030,11 @@ ICA.addUnit({
         {
           t:"R as installed, with its standard packages",
           ok:true,
-          why:"Base R includes the core language plus packages such as stats, graphics and utils, which load automatically."
+          why:"Base R is the core language plus packages such as stats, graphics and utils, which load automatically."
         },
-        {t:"An older, simpler version of R for beginners", why:"Base R is current R; it isn’t a cut-down edition."},
-        {t:"The tidyverse family of packages", why:"The tidyverse is a set of add-on packages you install separately."},
-        {t:"The R code that runs on Posit’s servers", why:"Where R runs doesn’t change what base R is."}
+        {t:"An older, simpler version of R for beginners", why:"Base R is the current R. It isn’t an older or smaller version."},
+        {t:"The tidyverse family of packages", why:"The tidyverse is a set of extra packages that you install separately."},
+        {t:"The R code that runs on Posit’s servers", why:"R can run on a server or on your own device. It’s base R in both cases."}
       ]
     },
     {
@@ -4046,11 +4046,11 @@ ICA.addUnit({
         {
           t:"Tests the objects your code makes against what the task asks",
           ok:true,
-          why:"Check runs your code and tests its results. In most challenges with a data file, it also repeats the test on a second version of the file with different numbers, so typed-in answers don’t pass."
+          why:"Check runs your code and tests its results. In most challenges with a data file, it also tests your code on a second version of the file with different numbers, so you can’t pass by typing in the answer."
         },
-        {t:"Shows what your code prints", why:"That’s what ▶ Run does (Check shows output too, but its job is testing)."},
-        {t:"Shows one correct answer", why:"That’s Show an answer."},
-        {t:"Puts the starting code back", why:"That’s Start again."}
+        {t:"Shows what your code prints", why:"You can already see your output with ▶ Run. Check shows output too, but it’s there to test your code."},
+        {t:"Shows one correct answer", why:"To see a correct answer, you’d press Show an answer."},
+        {t:"Puts the starting code back", why:"To get the starting code back, you’d press Start again."}
       ]
     },
     {
@@ -4059,10 +4059,10 @@ ICA.addUnit({
       level:1,
       q:"What is CRAN?",
       options:[
-        {t:"The official archive where you download R and most packages", ok:true, why:"CRAN, the Comprehensive R Archive Network, hosts R and thousands of packages."},
-        {t:"The company that makes RStudio and runs Posit Cloud", why:"That’s Posit."},
-        {t:"R’s chart-drawing package", why:"Base R’s charts are in the graphics package."},
-        {t:"A file type for R scripts", why:"R scripts end in `.R`."}
+        {t:"The official archive where you download R and most packages", ok:true, why:"CRAN is short for the Comprehensive R Archive Network. You can download R and thousands of packages from it."},
+        {t:"The company that makes RStudio and runs Posit Cloud", why:"The company behind RStudio and Posit Cloud is called Posit."},
+        {t:"R’s chart-drawing package", why:"The charts in base R come from the graphics package."},
+        {t:"A file type for R scripts", why:"An R script is a file that ends in `.R`."}
       ]
     },
     {
@@ -4074,11 +4074,11 @@ ICA.addUnit({
         {
           t:"The script records every step, so it can be rerun and checked",
           ok:true,
-          why:"Repeatability is the main reason: new data, a reviewer or your future self can rerun and inspect each step."
+          why:"With a script, anyone can run the steps again and check each one. This helps you with new data, helps a reviewer, and helps you when you come back to the work later."
         },
-        {t:"R can’t make mistakes", why:"R does exactly what you write, including mistakes; the script makes them findable."},
-        {t:"Scripts don’t need the data file", why:"A script still reads the data; it records what is done with it."},
-        {t:"Spreadsheets can’t calculate means or other statistics reliably", why:"They can; the difference is the record of steps."}
+        {t:"R can’t make mistakes", why:"R does what you write, even when you’ve made a mistake. With a script, it’s easier to find the mistake."},
+        {t:"Scripts don’t need the data file", why:"A script still has to read the data file. It records what you do with the data."},
+        {t:"Spreadsheets can’t calculate means or other statistics reliably", why:"Spreadsheets can calculate these reliably too. The difference is that a script keeps a record of your steps."}
       ]
     },
     {
@@ -4090,11 +4090,11 @@ ICA.addUnit({
         {
           t:"The first time, the lab has to download R",
           ok:true,
-          why:"The download is up to 46 MB, which takes a while on a slow connection. webR has to download once; after that it’s saved, and the lab starts quickly."
+          why:"The first time, webR has to download up to 46 MB, and that takes a while on a slow connection. After that it’s saved, and the lab starts quickly."
         },
-        {t:"The Data Lab only works on computers", why:"It runs in the browser on phones and tablets too."},
-        {t:"His code has an error", why:"He hasn’t run anything yet; R is still starting."},
-        {t:"He needs to sign in to Posit Cloud before it can start", why:"The Data Lab doesn’t use Posit Cloud or any account."}
+        {t:"The Data Lab only works on computers", why:"The Data Lab runs in the browser, so it works on phones and tablets too."},
+        {t:"His code has an error", why:"Tomás hasn’t run any code yet. R is still starting."},
+        {t:"He needs to sign in to Posit Cloud before it can start", why:"The Data Lab doesn’t use Posit Cloud, and Tomás doesn’t need an account."}
       ]
     },
     {
@@ -4105,11 +4105,11 @@ ICA.addUnit({
         {
           t:"The first value on that line is value number 26",
           ok:true,
-          why:"The number in brackets is the position of the first value on the line. Values 1 to 25 fit on the first line."
+          why:"The number in brackets is the position of the first value on that line. Values 1 to 25 fit on the first line, so the second one starts with number 26."
         },
-        {t:"R found 26 problems", why:"Errors start with the word Error. `[26]` is a position."},
-        {t:"The line holds 26 values", why:"The second line holds values 26 to 30: five values."},
-        {t:"The answer to `1:30` is 26", why:"`1:30` is the 30 whole numbers from 1 to 30. `[26]` only numbers the line."}
+        {t:"R found 26 problems", why:"An error starts with the word Error. `[26]` is a position."},
+        {t:"The line holds 26 values", why:"The second line holds only five values, 26 to 30."},
+        {t:"The answer to `1:30` is 26", why:"`1:30` gives you the 30 whole numbers from 1 to 30. `[26]` only tells you the position where the line starts."}
       ],
       lesson:"t3u7-l1"
     },
@@ -4122,11 +4122,11 @@ ICA.addUnit({
         {
           t:"Posit Cloud in her browser",
           ok:true,
-          why:"Posit Cloud runs RStudio on Posit’s servers, needs no installing, and can install packages such as the tidyverse."
+          why:"Posit Cloud runs RStudio on Posit’s servers, so Amara doesn’t have to install anything. She can also add packages such as the tidyverse there."
         },
-        {t:"The Data Lab", why:"The Data Lab has base R only; it can’t load the tidyverse."},
-        {t:"Install RStudio without R", why:"RStudio needs R, and she can’t install either."},
-        {t:"Open the `.R` file in a word processor", why:"A word processor can show code but can’t run it."}
+        {t:"The Data Lab", why:"The Data Lab has only base R, so Amara couldn’t load the tidyverse there."},
+        {t:"Install RStudio without R", why:"RStudio needs R, and Amara can’t install either of them on this laptop."},
+        {t:"Open the `.R` file in a word processor", why:"A word processor can show the code, but it can’t run it."}
       ]
     },
     {
@@ -4138,11 +4138,11 @@ ICA.addUnit({
         {
           t:"RStudio is a window around R and needs it to run",
           ok:true,
-          why:"RStudio is an IDE that runs R in the background; R itself does the calculating, so RStudio needs to find it."
+          why:"RStudio is an IDE, a program that helps you work with code. R does the calculating in the background, so RStudio needs to find it on your computer."
         },
-        {t:"RStudio replaces R once it’s installed", why:"RStudio never replaces R; it depends on it."},
-        {t:"R must be installed first to set up RStudio’s menus", why:"RStudio sets up its own menus. It needs R because R does the calculating."},
-        {t:"It doesn’t matter: RStudio Desktop includes its own copy of R", why:"RStudio Desktop doesn’t include R; you install R from CRAN separately."}
+        {t:"RStudio replaces R once it’s installed", why:"RStudio can’t replace R, because it needs R to do anything."},
+        {t:"R must be installed first to set up RStudio’s menus", why:"RStudio sets up its own menus. It needs R for the calculations."},
+        {t:"It doesn’t matter: RStudio Desktop includes its own copy of R", why:"RStudio Desktop doesn’t come with R. You install R separately, from CRAN."}
       ]
     },
     {
@@ -4154,11 +4154,11 @@ ICA.addUnit({
         {
           t:"`round(3.14159, 2`",
           ok:true,
-          why:"The parenthesis of `round(` isn’t closed, so R waits for the rest of the command and shows `+`. Type `)` and press Enter, or press Esc."
+          why:"The parenthesis after `round` isn’t closed, so R shows `+` and waits for the rest of the command. Type `)` and press Enter, or press Esc."
         },
         {t:"`round(3.14159, 2)`", why:"This line is complete. R answers `[1] 3.14` and shows `>` again."},
-        {t:"`Mean(c(4, 8))`", why:"The line is complete, so R runs it and stops with an error: could not find function \"Mean\". No `+`."},
-        {t:"`\"3.14\" * 2`", why:"The line is complete. R runs it and gives an error about math with text, then shows `>` again."}
+        {t:"`Mean(c(4, 8))`", why:"The line is complete, so R runs it and stops with an error: could not find function \"Mean\". You don’t see a `+`."},
+        {t:"`\"3.14\" * 2`", why:"This line is complete. R runs it, gives you an error about math with text, and then shows `>` again."}
       ]
     },
     {
@@ -4170,14 +4170,14 @@ ICA.addUnit({
         {
           t:"R and RStudio Desktop on her work computer, if allowed",
           ok:true,
-          why:"With desktop R the data stays on the machine. Clinic data is sensitive, so she should also follow her organization’s rules."
+          why:"With R on her own computer, the data stay there. Patient records are sensitive, so Lucía should also follow her organization’s rules."
         },
         {
           t:"Uploading the records to Posit Cloud",
-          why:"Posit Cloud stores files on Posit’s servers, so the data leaves her computer. Only do that if her organization has agreed."
+          why:"Posit Cloud stores files on Posit’s servers, so the data would leave Lucía’s computer. She should do that only if her organization has agreed."
         },
-        {t:"Emailing the file to herself to use on her phone instead", why:"Email sends the data through other servers; it doesn’t keep it on her computer."},
-        {t:"Any option: R data is always encrypted", why:"R doesn’t encrypt your data; where it’s stored depends on how you run R."}
+        {t:"Emailing the file to herself to use on her phone instead", why:"An email travels through other servers, so the data wouldn’t stay on Lucía’s computer."},
+        {t:"Any option: R data is always encrypted", why:"R doesn’t encrypt your data. Where the data are stored depends on how you run R."}
       ]
     },
     {
@@ -4188,11 +4188,11 @@ ICA.addUnit({
         {
           t:"Writing the steps in a script and saving it",
           ok:true,
-          why:"A script is a saved file of code. She could reopen it, read every step and run it again from the top."
+          why:"A script is a saved file of code. Lucía could open it again, read every step, and run it all from the top."
         },
-        {t:"Taking a screenshot of the Environment pane", why:"The Environment pane lists the objects she made, not the steps that made them."},
-        {t:"Leaving RStudio open all week", why:"The console keeps a History of commands, but it mixes in every mistake and test. A script is the tidy record."},
-        {t:"Typing faster", why:"Speed doesn’t keep a record. A saved script does."}
+        {t:"Taking a screenshot of the Environment pane", why:"The Environment pane lists the objects that Lucía made, but it doesn’t show how she made them."},
+        {t:"Leaving RStudio open all week", why:"RStudio keeps a History of commands, but it includes every mistake and test. In a script, Lucía would find only the steps she needs."},
+        {t:"Typing faster", why:"If Lucía types faster, she still has no record of what she did. With a saved script, she would."}
       ],
       lesson:"t3u7-l6"
     },
@@ -4201,10 +4201,10 @@ ICA.addUnit({
       level:1,
       q:"In RStudio’s default layout, which pane lists the objects you have created?",
       options:[
-        {t:"Environment", ok:true, why:"The Environment pane, top right, shows each object with a preview of its value."},
+        {t:"Environment", ok:true, why:"You’ll find the Environment pane at the top right. It shows each object with a preview of its value."},
         {t:"Console", why:"The console runs commands and shows their results. It doesn’t list your objects."},
-        {t:"Source", why:"The Source pane holds your scripts."},
-        {t:"Plots", why:"The Plots tab shows charts."}
+        {t:"Source", why:"The Source pane shows your scripts."},
+        {t:"Plots", why:"The Plots tab shows your charts."}
       ],
       lesson:"t3u7-l6"
     },
@@ -4214,13 +4214,13 @@ ICA.addUnit({
       level:1,
       q:"What does `x <- 7` do?",
       options:[
-        {t:"Stores 7 in an object called x", ok:true, why:"`<-` assigns, and nothing is printed. To see the value, type `x` on its own."},
+        {t:"Stores 7 in an object called x", ok:true, why:"`<-` stores a value and prints nothing. If you want to see the value, type `x` on its own."},
         {
           t:"Checks whether x is less than minus 7",
-          why:"With spaces as `x < -7` that would be a comparison; `<-` together is assignment. (Spaces around `<-` make code clearer.)"
+          why:"With different spaces, `x < -7` would be a comparison. When `<-` is written together, it stores a value. (Spaces around `<-` make your code easier to read.)"
         },
-        {t:"Prints 7", why:"Assignment is silent."},
-        {t:"Makes x always equal to 7, even if reassigned", why:"A later `x <- …` replaces it."}
+        {t:"Prints 7", why:"R doesn’t print anything when it stores a value."},
+        {t:"Makes x always equal to 7, even if reassigned", why:"You can change x at any time. A later `x <- …` replaces the 7."}
       ]
     },
     {
@@ -4229,9 +4229,9 @@ ICA.addUnit({
       level:1,
       q:"What type is `\"3.5\"` in R?",
       options:[
-        {t:"Character (text)", ok:true, why:"The quotes make it text, even though it contains digits."},
-        {t:"Numeric", why:"Without quotes, 3.5 would be numeric."},
-        {t:"Logical", why:"Logical values are TRUE and FALSE."},
+        {t:"Character (text)", ok:true, why:"The quotes turn it into text, even though it contains digits."},
+        {t:"Numeric", why:"It would be numeric if you wrote 3.5 without quotes."},
+        {t:"Logical", why:"Only TRUE and FALSE are logical values."},
         {t:"Integer", why:"Integers are whole numbers without quotes, such as `4L`."}
       ]
     },
@@ -4241,10 +4241,10 @@ ICA.addUnit({
       level:2,
       q:"`n <- 5`, then `m <- n + 1`, then `n <- 0`. What does `m * 2` give?",
       options:[
-        {t:"12", ok:true, why:"`m` stored 6 when its line ran. Changing `n` later doesn’t change `m`, so `m * 2` is 12."},
-        {t:"2", why:"That uses `n <- 0` to work `m` out again (0 + 1 = 1). R objects hold values, not formulas, so `m` is still 6."},
-        {t:"0", why:"`m` doesn’t follow `n`. It holds the 6 it got when its line ran."},
-        {t:"An error, because n changed", why:"Changing an object is allowed and gives no message."}
+        {t:"12", ok:true, why:"`m` got the value 6 when its line ran. It doesn’t change when `n` changes later, so `m * 2` is 12."},
+        {t:"2", why:"You used `n <- 0` to work `m` out again (0 + 1 = 1). An R object holds a value and not a formula, so `m` is still 6."},
+        {t:"0", why:"`m` doesn’t change along with `n`. It still holds the 6 it got when its line ran."},
+        {t:"An error, because n changed", why:"You’re allowed to change an object, and R doesn’t even show a message."}
       ]
     },
     {
@@ -4252,9 +4252,9 @@ ICA.addUnit({
       level:2,
       q:"`n <- 8`. Which line gives `TRUE`?",
       options:[
-        {t:"`n >= 8`", ok:true, why:"`>=` asks “greater than or equal?”. 8 is equal to 8, so the answer is TRUE."},
-        {t:"`n > 8`", why:"8 isn’t greater than 8, so this is FALSE. `>=` would include 8."},
-        {t:"`n != 8`", why:"`!=` asks “is it different?”. n is 8, so this is FALSE."},
+        {t:"`n >= 8`", ok:true, why:"`>=` asks “greater than or equal?”. n is equal to 8, so the answer is TRUE."},
+        {t:"`n > 8`", why:"8 isn’t greater than 8, so the answer is FALSE. `>=` would include 8."},
+        {t:"`n != 8`", why:"`!=` asks “is it different?”. n is 8, so the answer is FALSE."},
         {t:"`n = 8`", why:"A single `=` stores 8 in n again. It doesn’t ask a question, and it prints nothing."}
       ],
       lesson:"t3u7-l2"
@@ -4264,10 +4264,10 @@ ICA.addUnit({
       level:2,
       q:"What does R print for `(2 + 3) * 4 - 1`?",
       options:[
-        {t:"19", ok:true, why:"Parentheses first: 2 + 3 = 5. Then multiply: 5 × 4 = 20. Then subtract: 20 − 1 = 19."},
-        {t:"13", why:"That ignores the parentheses (2 + 12 − 1). The part in parentheses is worked out first."},
-        {t:"15", why:"That works out 4 − 1 first. Only the part in parentheses comes first; then `*` before `-`."},
-        {t:"20", why:"That forgets the `- 1` at the end."}
+        {t:"19", ok:true, why:"Start with the parentheses: 2 + 3 = 5. Then multiply: 5 × 4 = 20. Subtract last: 20 − 1 = 19."},
+        {t:"13", why:"You left out the parentheses (2 + 12 − 1). R works out the part in parentheses first."},
+        {t:"15", why:"You worked out 4 − 1 first. R starts with the part in parentheses, and then it does `*` before `-`."},
+        {t:"20", why:"You forgot the `- 1` at the end."}
       ],
       lesson:"t3u7-l2"
     },
@@ -4279,11 +4279,11 @@ ICA.addUnit({
         {
           t:"The quotes made `price` text, and you can’t do math with text",
           ok:true,
-          why:"`\"12.50\"` is character. Write `price <- 12.50` without quotes, or use `as.numeric(price) * 2`."
+          why:"With the quotes, `\"12.50\"` is text. Mei can write `price <- 12.50` without quotes, or use `as.numeric(price) * 2`."
         },
-        {t:"`*` doesn’t work with decimals", why:"`12.5 * 2` works and gives 25. The problem is the quotes."},
-        {t:"`price` is a name R keeps for itself", why:"`price` is an ordinary name. You can store anything in it."},
-        {t:"She should have used `=` instead of `<-`", why:"`=` would store the same text. The quotes are the problem."}
+        {t:"`*` doesn’t work with decimals", why:"`*` works with decimals: `12.5 * 2` gives 25. The problem is the quotes."},
+        {t:"`price` is a name R keeps for itself", why:"`price` is an ordinary name, and Mei can store anything in it."},
+        {t:"She should have used `=` instead of `<-`", why:"With `=`, Mei would store the same text. The quotes are the problem."}
       ],
       lesson:"t3u7-l2"
     },
@@ -4293,10 +4293,10 @@ ICA.addUnit({
       level:2,
       q:"`v <- c(5, 10, 15, 20)`. What does `sum(v[v >= 10])` give?",
       options:[
-        {t:"45", ok:true, why:"`v >= 10` keeps 10, 15 and 20, and `sum()` adds them: 45."},
-        {t:"35", why:"That leaves out the 10. `>=` means greater than **or equal**, so 10 is kept."},
-        {t:"3", why:"3 is how many values pass the test, which `sum(v >= 10)` would give. Here the brackets pick the values, and `sum()` adds them."},
-        {t:"50", why:"That adds all four values. The 5 fails the test and is dropped."}
+        {t:"45", ok:true, why:"`v[v >= 10]` keeps 10, 15 and 20. Then `sum()` adds them up, and you get 45."},
+        {t:"35", why:"You left out the 10. `>=` means greater than **or equal**, so R keeps it."},
+        {t:"3", why:"3 is how many values pass the test, and you’d get it from `sum(v >= 10)`. Here the brackets pick the values themselves, and `sum()` adds them up."},
+        {t:"50", why:"You added all four values. The 5 fails the test, so R leaves it out."}
       ]
     },
     {
@@ -4305,10 +4305,10 @@ ICA.addUnit({
       level:2,
       q:"What does `round(mean(c(2, 3, 5)), 1)` give?",
       options:[
-        {t:"3.3", ok:true, why:"Inside first: the mean is 10 ÷ 3 = 3.333…; rounded to 1 decimal place, 3.3."},
-        {t:"3.333333", why:"That’s the mean before rounding; the outer round() takes it to 1 decimal place."},
-        {t:"3", why:"That would be `round(…)` with the default digits = 0."},
-        {t:"10", why:"That’s the sum, not the mean."}
+        {t:"3.3", ok:true, why:"Start on the inside: the mean is 10 ÷ 3 = 3.333…. Rounded to 1 decimal place, that’s 3.3."},
+        {t:"3.333333", why:"You found the mean, but it still has to be rounded. The outer round() keeps 1 decimal place."},
+        {t:"3", why:"You’d get 3 from `round(…)` without a number of digits, because the default is digits = 0. Here it’s 1."},
+        {t:"10", why:"10 is the sum of the numbers, not the mean."}
       ]
     },
     {
@@ -4317,10 +4317,10 @@ ICA.addUnit({
       level:3,
       q:"Mei writes `hours <- c(2, 3, NA, 4)` then `total <- sum(hours)`. `total` is NA. What’s the best fix if the missing day should simply be left out?",
       options:[
-        {t:"`total <- sum(hours, na.rm = TRUE)`", ok:true, why:"na.rm = TRUE drops missing values first, giving 9; she should mention that one day is missing."},
-        {t:"Replace NA with 0 by typing it in", why:"That claims she worked 0 hours that day, which may be false. Leaving it out and saying so is honest."},
-        {t:"`total <- sum(hours) - NA`", why:"Arithmetic with NA gives NA."},
-        {t:"`total <- sum(\"hours\")`", why:"That passes the text “hours”, not the vector, and gives an error."}
+        {t:"`total <- sum(hours, na.rm = TRUE)`", ok:true, why:"na.rm = TRUE drops the missing value first, so Mei gets 9. She should mention that one day is missing."},
+        {t:"Replace NA with 0 by typing it in", why:"A 0 would say that Mei worked no hours that day, which may be wrong. It’s better to leave the day out and say so."},
+        {t:"`total <- sum(hours) - NA`", why:"Any calculation with NA gives NA again."},
+        {t:"`total <- sum(\"hours\")`", why:"With the quotes, sum() gets the text “hours” and not the vector, so R gives an error."}
       ]
     },
     {
@@ -4328,10 +4328,10 @@ ICA.addUnit({
       level:1,
       q:"What does `length(c(4, 9, 2, 7))` give?",
       options:[
-        {t:"4", ok:true, why:"`length()` counts the values in a vector: four."},
-        {t:"22", why:"22 is the sum, which `sum()` gives."},
-        {t:"9", why:"9 is the largest value, which `max()` gives."},
-        {t:"1", why:"The vector is one object, but it holds four values."}
+        {t:"4", ok:true, why:"`length()` counts the values in a vector, and there are four."},
+        {t:"22", why:"22 is the sum of the values. You’d get it from `sum()`."},
+        {t:"9", why:"9 is the largest value. You’d get it from `max()`."},
+        {t:"1", why:"The vector is only one object, but `length()` counts the four values inside it."}
       ],
       lesson:"t3u7-l7"
     },
@@ -4340,10 +4340,10 @@ ICA.addUnit({
       level:2,
       q:"`x <- c(8, 3, 6)`. What does `x[c(1, 3)]` give?",
       options:[
-        {t:"`[1] 8 6`", ok:true, why:"`c(1, 3)` picks the values in positions 1 and 3: 8 and 6."},
-        {t:"`[1] 1 3`", why:"1 and 3 are the positions. The brackets give the values in those positions."},
-        {t:"`[1] 8 3`", why:"That would be positions 1 and 2, `x[1:2]`."},
-        {t:"`[1] 3`", why:"That is `x[2]`, the value in position 2."}
+        {t:"`[1] 8 6`", ok:true, why:"`c(1, 3)` picks the values in positions 1 and 3, which are 8 and 6."},
+        {t:"`[1] 1 3`", why:"1 and 3 are the positions. The brackets give you the values in those positions."},
+        {t:"`[1] 8 3`", why:"8 and 3 are in positions 1 and 2, so you’d get them from `x[1:2]`."},
+        {t:"`[1] 3`", why:"3 is the value in position 2, so you’d get it from `x[2]`."}
       ],
       lesson:"t3u7-l7"
     },
@@ -4355,11 +4355,11 @@ ICA.addUnit({
         {
           t:"“Mean 7.25 hours over 4 nights; 1 night wasn’t recorded.”",
           ok:true,
-          why:"`na.rm = TRUE` left out the missing night, so the mean is of 4 nights. Saying so is honest."
+          why:"`na.rm = TRUE` left out the missing night, so this is the mean of 4 nights. It’s fair to her readers that Hana says so."
         },
         {t:"“Mean 7.25 hours over 5 nights.”", why:"Only 4 nights went into the mean. The missing night was left out."},
-        {t:"Replace the NA with 0 and report the new mean", why:"That claims she slept 0 hours, which is almost certainly false, and it pulls the mean down to 5.8."},
-        {t:"Report NA, because one night is missing", why:"She can report the mean of the known nights, as long as she says one is missing."}
+        {t:"Replace the NA with 0 and report the new mean", why:"A 0 would say that Hana didn’t sleep at all that night, which is almost certainly wrong. It would also pull the mean down to 5.8."},
+        {t:"Report NA, because one night is missing", why:"Hana can report the mean of the nights she knows, as long as she says that one is missing."}
       ],
       lesson:"t3u7-l7"
     },
@@ -4369,10 +4369,10 @@ ICA.addUnit({
       level:1,
       q:"Which line causes `could not find function \"Sum\"`?",
       options:[
-        {t:"`Sum(c(1, 2))`", ok:true, why:"R’s function is `sum`, lower case. Capitals count."},
-        {t:"`sum(1, 2)`", why:"That’s correct and gives 3: sum() adds all its arguments."},
-        {t:"`Sum <- 3`", why:"That creates an object called Sum; no function is called."},
-        {t:"`sum(Sum)`", why:"That calls `sum`, which exists. If no object `Sum` exists, R says object 'Sum' not found, not a missing function."}
+        {t:"`Sum(c(1, 2))`", ok:true, why:"The function in R is called `sum`, all in lowercase, and capitals count."},
+        {t:"`sum(1, 2)`", why:"This line is correct and gives 3, because sum() adds up everything you give it."},
+        {t:"`Sum <- 3`", why:"This line only creates an object called Sum. It doesn’t call a function."},
+        {t:"`sum(Sum)`", why:"The function here is `sum`, and it exists. If there’s no object called `Sum`, R says object 'Sum' not found and doesn’t complain about a function."}
       ]
     },
     {
@@ -4384,11 +4384,11 @@ ICA.addUnit({
         {
           t:"An error (`unexpected ','`); write `cost <- 4.50`",
           ok:true,
-          why:"R always uses a period for decimals. A comma separates things, whatever the computer’s language settings."
+          why:"R always uses a period for decimals, whatever language your computer is set to. The comma separates things."
         },
-        {t:"R stores 4.5 because it follows the computer’s settings", why:"R’s code doesn’t follow regional decimal settings."},
-        {t:"R stores 450", why:"R doesn’t treat commas as thousands separators either; it’s an error."},
-        {t:"R stores two values, 4 and 50", why:"That would need `c(4, 50)`."}
+        {t:"R stores 4.5 because it follows the computer’s settings", why:"R doesn’t follow the decimal settings of your country or your computer."},
+        {t:"R stores 450", why:"R doesn’t read a comma as a thousands separator either. You get an error."},
+        {t:"R stores two values, 4 and 50", why:"To store two values, Dmitri would have to write `c(4, 50)`."}
       ]
     },
     {
@@ -4400,11 +4400,11 @@ ICA.addUnit({
         {
           t:"One value couldn’t become a number, so it became NA",
           ok:true,
-          why:"`NAs introduced by coercion` means R met text (“n/a”) that isn’t a number. Check the data."
+          why:"`NAs introduced by coercion` means that R found text (“n/a”) that isn’t a number. It’s a good reason to check your data."
         },
-        {t:"The code stopped without a result", why:"A warning lets the code finish; an error stops it."},
-        {t:"12 and 7 were changed", why:"They converted correctly."},
-        {t:"Nothing important; warnings like this can safely be ignored", why:"Warnings often point at messy data and are worth reading."}
+        {t:"The code stopped without a result", why:"After a warning, the code still finishes. Only an error stops it."},
+        {t:"12 and 7 were changed", why:"12 and 7 were turned into numbers without any problem."},
+        {t:"Nothing important; warnings like this can safely be ignored", why:"Warnings often show you that your data are messy, so it’s worth reading them."}
       ]
     },
     {
@@ -4415,11 +4415,11 @@ ICA.addUnit({
         {
           t:"An error stops the code; a warning lets it finish but flags a possible problem",
           ok:true,
-          why:"After an error, nothing more runs. After a warning, you get a result, which may not be what you wanted."
+          why:"After an error, R doesn’t run anything else. After a warning, you do get a result, but it may not be the one you wanted."
         },
-        {t:"They are the same thing", why:"They behave differently: only an error stops R."},
-        {t:"A warning stops the code at once; an error lets it finish but flags a problem", why:"It is the other way round."},
-        {t:"Warnings appear only in RStudio", why:"The Data Lab shows warnings too, under the output."}
+        {t:"They are the same thing", why:"R does different things after each of them. Only an error stops the code."},
+        {t:"A warning stops the code at once; an error lets it finish but flags a problem", why:"You have the two the wrong way around."},
+        {t:"Warnings appear only in RStudio", why:"The Data Lab shows warnings too. You’ll see them under the output."}
       ],
       lesson:"t3u7-l8"
     },
@@ -4428,10 +4428,10 @@ ICA.addUnit({
       level:2,
       q:"In the Data Lab you run `x <- c(1, 2, 3`. What does R say?",
       options:[
-        {t:"`unexpected end of input`", ok:true, why:"The parenthesis of `c(` isn’t closed. R reached the end of the code while still waiting for `)`."},
-        {t:"`object 'x' not found`", why:"R never got as far as running the line. It couldn’t read it."},
-        {t:"`non-numeric argument to binary operator`", why:"There is no math with text here."},
-        {t:"`unexpected ','`", why:"The commas are in the right places. The missing piece is the `)` at the end."}
+        {t:"`unexpected end of input`", ok:true, why:"The parenthesis after `c` isn’t closed. R got to the end of the code and was still waiting for `)`."},
+        {t:"`object 'x' not found`", why:"R couldn’t read the line, so it never got as far as running it."},
+        {t:"`non-numeric argument to binary operator`", why:"This code doesn’t do any math with text, so you wouldn’t get this message."},
+        {t:"`unexpected ','`", why:"The commas are in the right places. The `)` at the end is missing."}
       ],
       lesson:"t3u7-l8"
     },
@@ -4443,14 +4443,14 @@ ICA.addUnit({
         {
           t:"`[1] 5`, then an error about `Sd`; line 4 doesn’t run",
           ok:true,
-          why:"R runs from the top. Line 2 prints the mean. Line 3 is a running error (could not find function \"Sd\"), so R stops there."
+          why:"R starts at the top, and line 2 prints the mean. Line 3 is a running error (could not find function \"Sd\"), so R stops there."
         },
         {
           t:"Only the error; nothing prints",
-          why:"That happens with a reading error, such as a missing parenthesis. `Sd(x)` is valid grammar, so lines 1 and 2 run first."
+          why:"You’d see only an error if R couldn’t read the code, for example because of a missing parenthesis. R can read `Sd(x)`, so it runs lines 1 and 2 first."
         },
-        {t:"`[1] 5`, the error, and then `[1] 7`", why:"After an error, R stops. Line 4 never runs."},
-        {t:"`[1] 5`, `[1] 2` and `[1] 7`", why:"R doesn’t correct `Sd` to `sd`. Capitals count."}
+        {t:"`[1] 5`, the error, and then `[1] 7`", why:"R stops after an error, so it never runs line 4."},
+        {t:"`[1] 5`, `[1] 2` and `[1] 7`", why:"R doesn’t change `Sd` to `sd` for you. Capitals count."}
       ],
       lesson:"t3u7-l8"
     },
@@ -4460,10 +4460,10 @@ ICA.addUnit({
       level:1,
       q:"Which describes a data frame?",
       options:[
-        {t:"Equal-length column vectors side by side, one type per column", ok:true, why:"That’s the structure: columns are vectors; rows are observations."},
-        {t:"A grid where each cell can have its own type, like a spreadsheet", why:"In R the type belongs to the whole column."},
-        {t:"A single long vector", why:"A data frame has several columns."},
-        {t:"A list of column names and their types", why:"That is what `str()` prints about a data frame. The data frame holds the values themselves."}
+        {t:"Equal-length column vectors side by side, one type per column", ok:true, why:"Each column of a data frame is a vector with one type, and each row is one observation."},
+        {t:"A grid where each cell can have its own type, like a spreadsheet", why:"Spreadsheets work like this, but in R the type belongs to the whole column."},
+        {t:"A single long vector", why:"A data frame usually has several columns, and each of them is a vector."},
+        {t:"A list of column names and their types", why:"You see this list when you run `str()` on a data frame. The data frame itself holds the values."}
       ]
     },
     {
@@ -4472,10 +4472,10 @@ ICA.addUnit({
       level:2,
       q:"`d` has 120 rows and 6 columns. What does `dim(d)` give?",
       options:[
-        {t:"120 6", ok:true, why:"dim() gives rows, then columns."},
-        {t:"6 120", why:"Rows come first."},
-        {t:"720", why:"dim() doesn’t multiply; it gives both sizes."},
-        {t:"6", why:"That’s ncol(d) or length(d)."}
+        {t:"120 6", ok:true, why:"dim() gives you the number of rows first and then the number of columns."},
+        {t:"6 120", why:"You have the two numbers in the wrong order. dim() gives the rows first."},
+        {t:"720", why:"dim() doesn’t multiply the two sizes. It shows you both of them."},
+        {t:"6", why:"6 is only the number of columns, which you’d get from ncol(d) or length(d)."}
       ]
     },
     {
@@ -4484,10 +4484,10 @@ ICA.addUnit({
       level:2,
       q:"Which line gives the mean of the `price` column of `shop` as one number?",
       options:[
-        {t:"`mean(shop$price)`", ok:true, why:"`$` gives the column as a vector, and mean() averages it."},
-        {t:"`mean(shop)`", why:"mean() needs a numeric vector, not a whole data frame; it returns NA with a warning."},
-        {t:"`mean(price)`", why:"There’s no object called price on its own; the column is inside shop."},
-        {t:"`shop$mean(price)`", why:"`$` picks columns, not functions."}
+        {t:"`mean(shop$price)`", ok:true, why:"`$` gives you the column as a vector, and mean() averages it."},
+        {t:"`mean(shop)`", why:"mean() needs a numeric vector. If you give it a whole data frame, it returns NA with a warning."},
+        {t:"`mean(price)`", why:"There’s no object called price, because the column is inside shop."},
+        {t:"`shop$mean(price)`", why:"`$` can pick a column, but not a function."}
       ]
     },
     {
@@ -4499,14 +4499,14 @@ ICA.addUnit({
         {
           t:"`NULL`",
           ok:true,
-          why:"Capitals count, and there is no column called `Town`. `$` with a name that doesn’t exist gives `NULL`, meaning “nothing”, with no error."
+          why:"Capitals count, so there’s no column called `Town`. If the name after `$` doesn’t exist, R gives you `NULL`, which means “nothing”, and doesn’t show an error."
         },
-        {t:"The town column", why:"The column is `town`, with a small t. R doesn’t correct capitals."},
+        {t:"The town column", why:"The column is called `town`, with a small t. R doesn’t correct capitals for you."},
         {
           t:"`Error: object 'Town' not found`",
-          why:"That error comes from a name on its own. After `$`, a missing column gives `NULL` instead, which makes this mistake easy to miss."
+          why:"You’d get this error if you typed the name on its own. After `$`, a missing column gives you `NULL` without an error, so the mistake is easy to miss."
         },
-        {t:"`NA`", why:"`NA` means a missing value inside a column. Here there is no column at all, so R gives `NULL`."}
+        {t:"`NA`", why:"`NA` means that a value inside a column is missing. Here the whole column doesn’t exist, so R gives you `NULL`."}
       ]
     },
     {
@@ -4515,10 +4515,10 @@ ICA.addUnit({
       level:1,
       q:"What does `d[3, ]` give?",
       options:[
-        {t:"Row 3, with all columns", ok:true, why:"The part before the comma picks rows; empty after it means all columns."},
-        {t:"Column 3, with all rows", why:"That would be `d[, 3]`."},
-        {t:"The first 3 rows", why:"That would be `d[1:3, ]` or `head(d, 3)`."},
-        {t:"An error, because the columns part is empty", why:"An empty part means “all”."}
+        {t:"Row 3, with all columns", ok:true, why:"The part before the comma picks the rows. There’s nothing after the comma, so you get all the columns."},
+        {t:"Column 3, with all rows", why:"To get column 3, you’d write `d[, 3]`."},
+        {t:"The first 3 rows", why:"To get the first 3 rows, you’d write `d[1:3, ]` or `head(d, 3)`."},
+        {t:"An error, because the columns part is empty", why:"You can leave a part empty in R. It means “all”."}
       ]
     },
     {
@@ -4530,11 +4530,11 @@ ICA.addUnit({
         {
           t:"The columns have different lengths (3 and 2)",
           ok:true,
-          why:"Every column must have one value per row; R says the arguments imply differing numbers of rows."
+          why:"Every column needs one value for each row. R says that the arguments imply differing numbers of rows."
         },
-        {t:"A data frame can’t mix numbers and text", why:"It can, one type per column."},
-        {t:"Column names must be longer than one letter", why:"Short names like a and b are allowed."},
-        {t:"Text needs single quotes", why:"Double and single quotes both work."}
+        {t:"A data frame can’t mix numbers and text", why:"A data frame can hold both numbers and text, as long as each column has only one type."},
+        {t:"Column names must be longer than one letter", why:"You can use short names like a and b."},
+        {t:"Text needs single quotes", why:"You can use double or single quotes for text in R."}
       ]
     },
     {
@@ -4543,10 +4543,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the most useful first look at a new data frame’s columns and their types?",
       options:[
-        {t:"`str(d)`", ok:true, why:"str() lists rows, columns, each column’s type and first values."},
-        {t:"`mean(d)`", why:"That doesn’t work on a whole data frame."},
-        {t:"`length(d)`", why:"That only counts columns."},
-        {t:"`d[1]`", why:"That shows only the first column."}
+        {t:"`str(d)`", ok:true, why:"str() shows you the number of rows, all the columns, and the type and first values of each one."},
+        {t:"`mean(d)`", why:"mean() doesn’t work on a whole data frame."},
+        {t:"`length(d)`", why:"length() only tells you how many columns there are."},
+        {t:"`d[1]`", why:"This line shows you only the first column."}
       ]
     },
     {
@@ -4555,10 +4555,10 @@ ICA.addUnit({
       level:1,
       q:"What is R’s working directory?",
       options:[
-        {t:"The folder where R looks for files and saves them", ok:true, why:"A file name without a folder means “in the working directory”; getwd() shows it."},
-        {t:"The folder where the R program itself is installed", why:"That’s a different place; you rarely need it."},
-        {t:"The list of objects you’ve created", why:"That’s the environment."},
-        {t:"Your Downloads folder, always", why:"It’s wherever R was started or the project is; you can check with getwd()."}
+        {t:"The folder where R looks for files and saves them", ok:true, why:"If you give R a file name without a folder, it looks in the working directory. You can see which folder that is with getwd()."},
+        {t:"The folder where the R program itself is installed", why:"R itself is installed in a different folder, and you rarely need to know where it is."},
+        {t:"The list of objects you’ve created", why:"The list of your objects is called the environment."},
+        {t:"Your Downloads folder, always", why:"The working directory depends on where you started R or where your project is. You can check it with getwd()."}
       ]
     },
     {
@@ -4570,11 +4570,11 @@ ICA.addUnit({
         {
           t:"The file’s exact name and location",
           ok:true,
-          why:"R couldn’t find the file in the working directory: check spelling (and capitals on Linux, Posit Cloud and the Data Lab) and run getwd() or list.files()."
+          why:"R couldn’t find the file in the working directory. Check the spelling (and the capitals on Linux, Posit Cloud and the Data Lab), and run getwd() or list.files()."
         },
-        {t:"Whether the CSV has a header row", why:"R didn’t get as far as reading the contents."},
-        {t:"Whether R needs updating to a newer version", why:"read.csv() works in every R version; the file wasn’t found."},
-        {t:"Whether the numbers use periods", why:"That matters once the file is read; here it wasn’t opened at all."}
+        {t:"Whether the CSV has a header row", why:"R didn’t even open the file, so it hasn’t looked for a header row yet."},
+        {t:"Whether R needs updating to a newer version", why:"read.csv() works in every version of R. The problem is that R didn’t find the file."},
+        {t:"Whether the numbers use periods", why:"The periods matter only when R reads the numbers. Here it couldn’t even open the file."}
       ]
     },
     {
@@ -4586,11 +4586,11 @@ ICA.addUnit({
         {
           t:"Semicolons between values; use `read.csv2()`",
           ok:true,
-          why:"The file uses semicolons between values, as is common where decimals are written with a comma. read.csv() looked for commas, found none, and kept each whole line as one value. read.csv2() expects `;` between values and `,` for decimals."
+          why:"This file has semicolons between the values, which is common where people write decimals with a comma. read.csv() looked for commas, found none, and kept each whole line as one value. read.csv2() expects `;` between values and `,` for decimals."
         },
-        {t:"The file is damaged; ask the colleague to send it again", why:"It’s a common, valid format; only the separator differs."},
-        {t:"Add `header = FALSE`", why:"The header isn’t the problem; the separator is."},
-        {t:"Use `as.numeric()` on the column", why:"The values are still glued together; read the file with the right separator first."}
+        {t:"The file is damaged; ask the colleague to send it again", why:"The file is fine, and its format is common. Only the separator is different."},
+        {t:"Add `header = FALSE`", why:"R found the header, but it couldn’t split it into columns. The problem is the separator."},
+        {t:"Use `as.numeric()` on the column", why:"The values are still stuck together. Ana has to read the file with the right separator first."}
       ]
     },
     {
@@ -4602,11 +4602,11 @@ ICA.addUnit({
         {
           t:"Use an RStudio project and relative paths",
           ok:true,
-          why:"A relative path looks like `\"data/file.csv\"`. A project sets the working directory to its folder on any computer, so relative paths work everywhere."
+          why:"A relative path looks like `\"data/file.csv\"`. An RStudio project uses its own folder as the working directory on any computer, so relative paths work for Sione and for Fatima."
         },
-        {t:"Fatima should create the same Windows folders on her Mac", why:"That’s fragile and won’t work on every system."},
-        {t:"Use backslashes in the path", why:"Backslashes don’t help other computers find Sione’s Desktop (and need doubling in R strings)."},
-        {t:"Email the data inside the script", why:"Possible for tiny data, but it doesn’t fix the path habit."}
+        {t:"Fatima should create the same Windows folders on her Mac", why:"This could break easily, and it won’t work on every system."},
+        {t:"Use backslashes in the path", why:"Backslashes don’t help Fatima’s computer find Sione’s Desktop. (In R strings, you’d also have to double them.)"},
+        {t:"Email the data inside the script", why:"This can work for very little data, but the path in the script would still be a problem."}
       ]
     },
     {
@@ -4617,11 +4617,11 @@ ICA.addUnit({
         {
           t:"`na.strings = c(\"\", \"NA\", \"-\")`",
           ok:true,
-          why:"`na.strings` lists the texts that mean “missing”. Those cells become `NA`, and the column can stay numeric."
+          why:"In `na.strings`, you list the texts that mean “missing”. R turns those cells into `NA`, so the column can stay numeric."
         },
-        {t:"`na.rm = TRUE`", why:"`na.rm` belongs to summary functions such as `mean()`. `read.csv()` uses `na.strings`."},
-        {t:"`text = \"-\"`", why:"`text =` gives `read.csv()` the whole file as text. It doesn’t mark missing values."},
-        {t:"`header = FALSE`", why:"`header` says whether the first line holds column names. It has nothing to do with missing values."}
+        {t:"`na.rm = TRUE`", why:"`na.rm` is an argument of functions such as `mean()`. For `read.csv()`, you need `na.strings`."},
+        {t:"`text = \"-\"`", why:"With `text =`, you can give `read.csv()` the contents of a file as text. It doesn’t mark missing values."},
+        {t:"`header = FALSE`", why:"`header` tells R whether the first line holds the column names. It doesn’t change how R reads missing values."}
       ],
       lesson:"t3u7-l4"
     },
@@ -4633,11 +4633,11 @@ ICA.addUnit({
         {
           t:"The survey used codes such as -1 and 999 for “unknown”",
           ok:true,
-          why:"Ages can’t be negative or 999. Check the survey’s notes, then read those codes as missing (for example with `na.strings`) before you calculate."
+          why:"Nobody can be −1 or 999 years old. Check the notes for the survey, and tell R to read those codes as missing (for example with `na.strings`) before you calculate anything."
         },
-        {t:"A few people are very old", why:"Nobody is 999 years old, and nobody is −1. These are codes or typos."},
-        {t:"`summary()` made a mistake", why:"`summary()` reports the values that are there. The data contain −1 and 999."},
-        {t:"The file used semicolons", why:"A wrong separator glues values together into text; it doesn’t make odd numbers."}
+        {t:"A few people are very old", why:"Nobody is 999 years old, and nobody is −1. These numbers are codes or typos."},
+        {t:"`summary()` made a mistake", why:"`summary()` reports the values that it finds, and −1 and 999 are really in the data."},
+        {t:"The file used semicolons", why:"If the separator were wrong, the values would be stuck together as text. You wouldn’t get odd numbers."}
       ],
       lesson:"t3u7-l4"
     },
@@ -4647,12 +4647,12 @@ ICA.addUnit({
       level:2,
       q:"Which line keeps the rows of `d` where `country` is \"Chile\" or \"Peru\"?",
       options:[
-        {t:"`subset(d, country %in% c(\"Chile\", \"Peru\"))`", ok:true, why:"%in% tests whether each value is one of the listed ones."},
-        {t:"`subset(d, country == \"Chile\" & country == \"Peru\")`", why:"One value can’t be both at once, so this keeps no rows. You want “or” (`|`) or %in%."},
-        {t:"`d[country %in% c(\"Chile\", \"Peru\"), ]`", why:"Inside `d[ ]` you need `d$country`; country on its own isn’t found."},
+        {t:"`subset(d, country %in% c(\"Chile\", \"Peru\"))`", ok:true, why:"%in% asks whether each country is one of the names in your list."},
+        {t:"`subset(d, country == \"Chile\" & country == \"Peru\")`", why:"A country can’t be Chile and Peru at the same time, so this line keeps no rows. You need “or” (`|`) or %in%."},
+        {t:"`d[country %in% c(\"Chile\", \"Peru\"), ]`", why:"Inside `d[ ]`, you have to write `d$country`. R can’t find country on its own."},
         {
           t:"`d[d$country == c(\"Chile\", \"Peru\")]`",
-          why:"`==` with two values compares them in turn (Chile, Peru, Chile, Peru…) instead of testing “one of these”, and the missing comma picks columns, which gives an error."
+          why:"With two values, `==` compares them in turn (Chile, Peru, Chile, Peru…) and doesn’t ask whether the country is one of them. The comma is missing too, so R tries to pick columns and gives an error."
         }
       ]
     },
@@ -4662,13 +4662,13 @@ ICA.addUnit({
       level:2,
       q:"`d$score` has one missing value. Which line lists the rows with a score over 80 and no extra row of NAs?",
       options:[
-        {t:"`subset(d, score > 80)`", ok:true, why:"`subset()` keeps only the rows where the condition is definitely TRUE, so the missing score is left out."},
+        {t:"`subset(d, score > 80)`", ok:true, why:"`subset()` keeps only the rows where the condition is definitely TRUE, so it leaves out the missing score."},
         {
           t:"`d[d$score > 80, ]`",
-          why:"The missing score makes the condition NA for that row, and square brackets turn it into a row of NAs. `d[which(d$score > 80), ]` would avoid it."
+          why:"The condition is NA for the row with the missing score, and square brackets turn that into a row of NAs. You could avoid it with `d[which(d$score > 80), ]`."
         },
         {t:"`d[d$score > 80]`", why:"Without the comma, R tries to pick columns and stops: undefined columns selected."},
-        {t:"`d[d$score > 80, na.rm = TRUE]`", why:"Square brackets have no `na.rm` argument; R stops with the error `unused argument`."}
+        {t:"`d[d$score > 80, na.rm = TRUE]`", why:"Square brackets have no argument called `na.rm`, so R stops with the error `unused argument`."}
       ]
     },
     {
@@ -4676,13 +4676,13 @@ ICA.addUnit({
       level:3,
       q:"Tomás wants the orders from Lima that cost more than 50. Which line gives them?",
       options:[
-        {t:"`subset(orders, city == \"Lima\" & cost > 50)`", ok:true, why:"`&` keeps the rows where both conditions are TRUE: from Lima, and more than 50."},
+        {t:"`subset(orders, city == \"Lima\" & cost > 50)`", ok:true, why:"`&` keeps only the orders where both conditions are TRUE. They’re from Lima, and they cost more than 50."},
         {
           t:"`subset(orders, city == \"Lima\" | cost > 50)`",
-          why:"`|` keeps rows where at least one is TRUE, so it adds expensive orders from other cities and cheap orders from Lima."
+          why:"`|` keeps the orders where at least one condition is TRUE. Tomás would also get expensive orders from other cities and cheap ones from Lima."
         },
         {t:"`orders[orders$city == \"Lima\" & orders$cost > 50]`", why:"The comma is missing, so R tries to pick columns. Write `orders[… , ]`."},
-        {t:"`subset(orders, city = \"Lima\" & cost > 50)`", why:"A single `=` doesn’t compare. Inside `subset()`, write `==`."}
+        {t:"`subset(orders, city = \"Lima\" & cost > 50)`", why:"A single `=` doesn’t compare anything. Inside `subset()`, you need `==`."}
       ],
       lesson:"t3u7-l9"
     },
@@ -4691,10 +4691,10 @@ ICA.addUnit({
       level:1,
       q:"In `walks[walks$km > 4, ]`, what does the empty part after the comma mean?",
       options:[
-        {t:"All columns", ok:true, why:"An empty part means “all of them”. The rows part picks the rows; every column is kept."},
-        {t:"No columns", why:"Empty means all, not none."},
+        {t:"All columns", ok:true, why:"If a part is empty, it means “all of them”. The condition before the comma picks the rows, and R keeps every column."},
+        {t:"No columns", why:"The empty part means all the columns, not none."},
         {t:"Only the km column", why:"To keep only km, write `walks[walks$km > 4, \"km\"]`."},
-        {t:"It is a mistake that causes an error", why:"The comma with an empty columns part is correct and common."}
+        {t:"It is a mistake that causes an error", why:"R allows an empty part after the comma, and people use it often."}
       ],
       lesson:"t3u7-l9"
     },
@@ -4703,13 +4703,13 @@ ICA.addUnit({
       level:2,
       q:"Which line keeps the walks on the Hill or the Park route?",
       options:[
-        {t:"`subset(walks, route %in% c(\"Hill\", \"Park\"))`", ok:true, why:"`%in%` asks whether each route is one of the listed values."},
-        {t:"`subset(walks, route == \"Hill\" & route == \"Park\")`", why:"No walk can be on two routes at once, so `&` keeps nothing. You need `|` or `%in%`."},
+        {t:"`subset(walks, route %in% c(\"Hill\", \"Park\"))`", ok:true, why:"`%in%` asks whether each route is one of the values in the list."},
+        {t:"`subset(walks, route == \"Hill\" & route == \"Park\")`", why:"A walk can’t be on two routes at once, so `&` keeps nothing. You need `|` or `%in%`."},
         {
           t:"`subset(walks, route == \"Hill\" | \"Park\")`",
-          why:"Each side of `|` must be a full question. `\"Park\"` alone isn’t one, so R stops with an error. Write `route == \"Hill\" | route == \"Park\"`."
+          why:"You need a full question on each side of `|`. `\"Park\"` alone isn’t one, so R stops with an error. Write `route == \"Hill\" | route == \"Park\"`."
         },
-        {t:"`subset(walks, route != \"River\" & route != \"Hill\")`", why:"That leaves out Hill walks too, so it keeps only Park walks."}
+        {t:"`subset(walks, route != \"River\" & route != \"Hill\")`", why:"This line leaves out the Hill walks too, so it keeps only the Park walks."}
       ],
       lesson:"t3u7-l9"
     },
@@ -4718,10 +4718,10 @@ ICA.addUnit({
       level:2,
       q:"What does `which(c(5, 12, NA, 20) > 10)` give?",
       options:[
-        {t:"`[1] 2 4`", ok:true, why:"`which()` gives the positions of the TRUE answers: positions 2 (12) and 4 (20). The NA is left out."},
-        {t:"`[1] 12 20`", why:"Those are the values. `which()` gives their positions."},
-        {t:"`[1] FALSE  TRUE    NA  TRUE`", why:"That is the comparison on its own. `which()` turns it into positions."},
-        {t:"`[1] 2 3 4`", why:"Position 3 is NA, not TRUE, and `which()` leaves NAs out."}
+        {t:"`[1] 2 4`", ok:true, why:"`which()` tells you where the TRUE answers are: in positions 2 (12) and 4 (20). It leaves out the NA."},
+        {t:"`[1] 12 20`", why:"12 and 20 are the values. `which()` gives you their positions."},
+        {t:"`[1] FALSE  TRUE    NA  TRUE`", why:"You’d see this if you ran only the comparison. `which()` turns the answers into positions."},
+        {t:"`[1] 2 3 4`", why:"In position 3, the answer is NA and not TRUE, so `which()` leaves it out."}
       ],
       lesson:"t3u7-l9"
     },
@@ -4731,10 +4731,10 @@ ICA.addUnit({
       level:2,
       q:"How do you add a column `total` equal to `price` times `qty` in data frame `d`?",
       options:[
-        {t:"`d$total <- d$price * d$qty`", ok:true, why:"Assigning to a new name after `$` adds the column, calculated row by row."},
-        {t:"`total <- price * qty`", why:"price and qty aren’t objects on their own, and this wouldn’t put anything in d."},
-        {t:"`d$total = SUM(price, qty)`", why:"R has no SUM function (it’s lower-case sum), and you want a product per row."},
-        {t:"`d[total] <- d$price * d$qty`", why:"The column name needs quotes inside brackets: `d[\"total\"]`; `$` is simpler."}
+        {t:"`d$total <- d$price * d$qty`", ok:true, why:"When you use a new name after `$`, R adds a column and works it out row by row."},
+        {t:"`total <- price * qty`", why:"price and qty aren’t objects of their own, and this line wouldn’t add anything to d."},
+        {t:"`d$total = SUM(price, qty)`", why:"R has no function called SUM (it’s sum, in lowercase). You also need to multiply in each row, not add."},
+        {t:"`d[total] <- d$price * d$qty`", why:"Inside brackets, the column name needs quotes: `d[\"total\"]`. It’s easier to use `$`."}
       ]
     },
     {
@@ -4746,11 +4746,11 @@ ICA.addUnit({
         {
           t:"Make it a factor with levels in the order she wants",
           ok:true,
-          why:"Use `levels = c(\"Never\", \"Sometimes\", \"Often\")`. A factor’s levels set the order that tables and charts follow."
+          why:"Hana can use `levels = c(\"Never\", \"Sometimes\", \"Often\")`. Tables and charts then follow the order of the levels."
         },
-        {t:"Sort the rows with order()", why:"Sorting rows doesn’t change the order table() lists categories in."},
-        {t:"Rename them “1 Never”, “2 Sometimes”, “3 Often” in the data", why:"That changes the data itself. A factor keeps the real labels and still sets the order."},
-        {t:"Use `as.numeric()` on the column", why:"Text that isn’t digits becomes NA."}
+        {t:"Sort the rows with order()", why:"If Hana sorts the rows, table() still lists the answers alphabetically."},
+        {t:"Rename them “1 Never”, “2 Sometimes”, “3 Often” in the data", why:"This would change the data themselves. With a factor, Hana can keep the real labels and still set the order."},
+        {t:"Use `as.numeric()` on the column", why:"as.numeric() turns text that isn’t digits into NA, so Hana would lose her answers."}
       ]
     },
     {
@@ -4759,10 +4759,10 @@ ICA.addUnit({
       level:1,
       q:"What does `table(d$answer)` give?",
       options:[
-        {t:"How many times each different answer appears", ok:true, why:"table() makes a frequency table of the values."},
-        {t:"The answers sorted alphabetically", why:"It lists the distinct values with their counts, not every answer."},
-        {t:"The mean answer", why:"Answers are categories; table() counts them."},
-        {t:"A chart of the answers", why:"barplot(table(…)) would draw one."}
+        {t:"How many times each different answer appears", ok:true, why:"table() makes a frequency table, so you see each value and how often it appears."},
+        {t:"The answers sorted alphabetically", why:"table() shows each different value once, with its count. It doesn’t list every answer."},
+        {t:"The mean answer", why:"The answers are categories, and table() only counts them."},
+        {t:"A chart of the answers", why:"To draw a chart, you’d use barplot(table(…))."}
       ]
     },
     {
@@ -4771,10 +4771,10 @@ ICA.addUnit({
       level:2,
       q:"A data frame has 50 rows; `mean(d$late)` gives 0.12, where `late` is TRUE/FALSE. How many rows are TRUE?",
       options:[
-        {t:"6", ok:true, why:"mean() of TRUE/FALSE is the proportion: 0.12 × 50 = 6."},
-        {t:"12", why:"12 would be the percentage, not the count."},
-        {t:"0.12", why:"That’s the proportion, not the number of rows."},
-        {t:"44", why:"That’s the number of FALSE rows."}
+        {t:"6", ok:true, why:"The mean of TRUE/FALSE values is the proportion of TRUEs, so there are 0.12 × 50 = 6."},
+        {t:"12", why:"12 is the percentage of TRUE rows, not how many there are."},
+        {t:"0.12", why:"0.12 is the proportion of TRUE rows, not how many there are."},
+        {t:"44", why:"44 is the number of rows that are FALSE."}
       ]
     },
     {
@@ -4786,11 +4786,11 @@ ICA.addUnit({
         {
           t:"Add `na.rm = TRUE` and report the missing count",
           ok:true,
-          why:"Use `sum(d$income > 30000, na.rm = TRUE)`. Missing values make some comparisons NA; na.rm = TRUE counts the known ones, and reporting the missing count keeps it honest."
+          why:"Lucía can use `sum(d$income > 30000, na.rm = TRUE)`. For a missing income, the comparison is NA, and na.rm = TRUE counts only the known ones. She should also say how many are missing, so nobody misreads the count."
         },
-        {t:"Delete the column", why:"That throws away all the information."},
-        {t:"Use `mean()` instead, which skips missing values", why:"mean() would also give NA, and gives a proportion rather than a count."},
-        {t:"Assume the missing incomes are 0 and count again", why:"That invents data and biases the count."}
+        {t:"Delete the column", why:"If Lucía deletes the column, she loses all the incomes."},
+        {t:"Use `mean()` instead, which skips missing values", why:"mean() doesn’t skip missing values, so it would also give NA. And it gives a proportion, but Lucía wants a count."},
+        {t:"Assume the missing incomes are 0 and count again", why:"Lucía would be making up data, and that would bias her count."}
       ]
     },
     {
@@ -4798,10 +4798,10 @@ ICA.addUnit({
       level:2,
       q:"What does `prop.table(table(c(\"a\", \"b\", \"b\", \"b\")))` give?",
       options:[
-        {t:"`a 0.25  b 0.75`", ok:true, why:"`table()` counts a 1 and b 3, and `prop.table()` divides by the total, 4."},
-        {t:"`a 1  b 3`", why:"That is `table()` on its own: counts, not proportions."},
-        {t:"`a 25  b 75`", why:"Those are percentages. `prop.table()` gives proportions between 0 and 1."},
-        {t:"`a 0.5  b 0.5`", why:"There are two different values, but they don’t appear equally often."}
+        {t:"`a 0.25  b 0.75`", ok:true, why:"`table()` counts one a and three b’s. Then `prop.table()` divides both numbers by the total, 4."},
+        {t:"`a 1  b 3`", why:"You’d get the counts from `table()` on its own. `prop.table()` turns them into proportions."},
+        {t:"`a 25  b 75`", why:"25 and 75 are percentages. `prop.table()` gives proportions, which are between 0 and 1."},
+        {t:"`a 0.5  b 0.5`", why:"There are two different values, but b appears more often than a."}
       ],
       lesson:"t3u7-l10"
     },
@@ -4811,10 +4811,10 @@ ICA.addUnit({
       level:2,
       q:"Which line gives the median `wait` for each `clinic` in data frame `d`?",
       options:[
-        {t:"`tapply(d$wait, d$clinic, median)`", ok:true, why:"tapply(values, groups, function): the waits, split by clinic, with median applied to each."},
-        {t:"`tapply(d$clinic, d$wait, median)`", why:"Values come first, then groups; this tries to take medians of clinic names."},
-        {t:"`median(d$wait, d$clinic)`", why:"median() takes one vector; the second argument isn’t a grouping."},
-        {t:"`table(d$wait, d$clinic)`", why:"That counts combinations; it doesn’t give medians."}
+        {t:"`tapply(d$wait, d$clinic, median)`", ok:true, why:"tapply() takes the values, the groups and the function. Here it splits the waits by clinic and finds the median of each group."},
+        {t:"`tapply(d$clinic, d$wait, median)`", why:"The values come first and the groups second. This line tries to find the median of clinic names."},
+        {t:"`median(d$wait, d$clinic)`", why:"median() takes one vector, so you can’t give it groups as a second argument."},
+        {t:"`table(d$wait, d$clinic)`", why:"table() counts how often each combination appears. It doesn’t work out medians."}
       ]
     },
     {
@@ -4823,10 +4823,10 @@ ICA.addUnit({
       level:3,
       q:"`trips` has columns `route`, `minutes` and `km`. Some routes are much longer than others. Which line gives the fairest comparison of how fast each route is?",
       options:[
-        {t:"`tapply(trips$minutes / trips$km, trips$route, mean)`", ok:true, why:"Minutes per km is a rate, so long and short routes are compared on the same scale."},
-        {t:"`tapply(trips$minutes, trips$route, sum)`", why:"Total minutes also depend on how many trips there were and how long they were."},
-        {t:"`tapply(trips$minutes, trips$route, mean)`", why:"Mean minutes still mix up distance and speed: a longer route takes longer even at the same pace."},
-        {t:"`table(trips$route)`", why:"That counts the trips on each route. It says nothing about speed."}
+        {t:"`tapply(trips$minutes / trips$km, trips$route, mean)`", ok:true, why:"Minutes per km is a rate, so you can compare long and short routes fairly."},
+        {t:"`tapply(trips$minutes, trips$route, sum)`", why:"The total minutes also depend on how many trips there were and how long they were."},
+        {t:"`tapply(trips$minutes, trips$route, mean)`", why:"The mean minutes still mix up distance and speed. A longer route takes longer even at the same pace."},
+        {t:"`table(trips$route)`", why:"This line counts the trips on each route, so you learn nothing about speed."}
       ]
     },
     {
@@ -4834,10 +4834,10 @@ ICA.addUnit({
       level:2,
       q:"Some waits in `d$wait` are missing. Which line gives the standard deviation of the known waits?",
       options:[
-        {t:"`sd(d$wait, na.rm = TRUE)`", ok:true, why:"`sd()` takes `na.rm = TRUE`, like `mean()`, and leaves the missing values out."},
-        {t:"`sd(d$wait)`", why:"With a missing value, `sd()` gives NA."},
-        {t:"`var(d$wait, na.rm = TRUE)`", why:"`var()` gives the variance, the square of the standard deviation."},
-        {t:"`sd(d$wait, use = \"complete.obs\")`", why:"`use =` belongs to `cor()`. `sd()` uses `na.rm`."}
+        {t:"`sd(d$wait, na.rm = TRUE)`", ok:true, why:"`sd()` has the argument `na.rm = TRUE`, like `mean()`, and it leaves out the missing values."},
+        {t:"`sd(d$wait)`", why:"If a value is missing, `sd()` on its own gives you NA."},
+        {t:"`var(d$wait, na.rm = TRUE)`", why:"`var()` gives you the variance, which is the square of the standard deviation."},
+        {t:"`sd(d$wait, use = \"complete.obs\")`", why:"`use =` is an argument of `cor()`. For `sd()`, you need `na.rm`."}
       ],
       lesson:"t3u7-l5"
     },
@@ -4846,10 +4846,10 @@ ICA.addUnit({
       level:1,
       q:"In `tapply(d$wait, d$clinic, mean)`, what does `d$clinic` do?",
       options:[
-        {t:"It says which group each wait belongs to", ok:true, why:"The second argument splits the values into groups; `mean` is then applied to each group."},
-        {t:"It is the values that are averaged for each clinic in turn", why:"The values come first: `d$wait`."},
-        {t:"It is the function", why:"The function comes third: `mean`."},
-        {t:"It removes missing values", why:"That is `na.rm = TRUE`, which would come after the function."}
+        {t:"It says which group each wait belongs to", ok:true, why:"`tapply()` uses the second argument to split the values into groups. Then it applies `mean` to each group."},
+        {t:"It is the values that are averaged for each clinic in turn", why:"The values that are averaged come first, and here they’re in `d$wait`."},
+        {t:"It is the function", why:"The function comes third, and here it’s `mean`."},
+        {t:"It removes missing values", why:"To remove missing values, you’d add `na.rm = TRUE` after the function."}
       ],
       lesson:"t3u7-l5"
     },
@@ -4861,11 +4861,11 @@ ICA.addUnit({
         {
           t:"A data frame with the median wait for each clinic",
           ok:true,
-          why:"`wait ~ clinic` means “wait, grouped by clinic”, and `FUN = median` is applied to each group."
+          why:"`wait ~ clinic` means “wait, grouped by clinic”. R then uses `FUN = median` on each group."
         },
-        {t:"The median clinic for each wait", why:"The values are on the left of `~` (wait), the groups on the right (clinic)."},
-        {t:"One median of all the waits", why:"The formula splits the waits by clinic first."},
-        {t:"The number of waits at each clinic", why:"That would be `table(d$clinic)`."}
+        {t:"The median clinic for each wait", why:"You have the two sides mixed up. The values (wait) are on the left of `~`, and the groups (clinic) are on the right."},
+        {t:"One median of all the waits", why:"The formula tells R to split the waits by clinic first, so you get more than one median."},
+        {t:"The number of waits at each clinic", why:"To count the waits at each clinic, you’d use `table(d$clinic)`."}
       ],
       lesson:"t3u7-l5"
     },
@@ -4877,11 +4877,11 @@ ICA.addUnit({
         {
           t:"Group A has only 3 students, so its mean could easily change; don’t conclude much yet",
           ok:true,
-          why:"A mean of 3 scores can move a lot with one student. Report the group sizes, and say the comparison is weak."
+          why:"With only 3 scores, one student can change the mean a lot. The teacher should report the group sizes and say that the comparison is weak."
         },
-        {t:"Right: 92 is much higher than 75", why:"The difference is large, but it rests on 3 students in group A."},
-        {t:"Means can never be compared when the two groups differ in size, so the claim is meaningless", why:"They can be compared, but the small group makes A’s mean unreliable. Say so."},
-        {t:"Use the total score instead of the mean", why:"Totals would be even less fair: group B has many more students."}
+        {t:"Right: 92 is much higher than 75", why:"The difference is large, but there are only 3 students in group A."},
+        {t:"Means can never be compared when the two groups differ in size, so the claim is meaningless", why:"You can compare the means of groups with different sizes. But A’s mean isn’t reliable with so few students, and the teacher should say so."},
+        {t:"Use the total score instead of the mean", why:"Totals would be even less fair, because group B has many more students."}
       ],
       lesson:"t3u7-l5"
     },
@@ -4891,10 +4891,10 @@ ICA.addUnit({
       level:1,
       q:"In `hist(x, main = \"Ages\", xlab = \"Years\")`, what does `main` set?",
       options:[
-        {t:"The chart’s title", ok:true, why:"main is the title; xlab and ylab label the axes."},
-        {t:"The x-axis label", why:"That’s xlab."},
-        {t:"The number of bars", why:"That’s breaks."},
-        {t:"The color of the bars", why:"Color is set with the col argument."}
+        {t:"The chart’s title", ok:true, why:"main sets the title of the chart. xlab and ylab label the axes."},
+        {t:"The x-axis label", why:"The label of the x-axis is set with xlab."},
+        {t:"The number of bars", why:"The number of bars is set with breaks."},
+        {t:"The color of the bars", why:"The color of the bars is set with col."}
       ]
     },
     {
@@ -4903,10 +4903,10 @@ ICA.addUnit({
       level:2,
       q:"Which base R chart best compares the spread of test scores across three classes?",
       options:[
-        {t:"`boxplot(score ~ class, data = d)`", ok:true, why:"One box per class shows each group’s median, quartiles and range side by side."},
-        {t:"`hist(d$score)`", why:"One histogram mixes all classes together."},
-        {t:"`barplot(table(d$class))`", why:"That counts students per class; it doesn’t show scores."},
-        {t:"`plot(d$score)`", why:"That plots scores against row number, not by class."}
+        {t:"`boxplot(score ~ class, data = d)`", ok:true, why:"You get one box for each class, so you can compare the medians, quartiles and ranges side by side."},
+        {t:"`hist(d$score)`", why:"One histogram would mix the scores of all three classes together."},
+        {t:"`barplot(table(d$class))`", why:"This line counts the students in each class and doesn’t show their scores."},
+        {t:"`plot(d$score)`", why:"This line plots the scores against the row numbers, so you can’t see the classes."}
       ]
     },
     {
@@ -4916,7 +4916,7 @@ ICA.addUnit({
       options:[
         {t:"`barplot(table(d$answer))`", ok:true, why:"`table()` counts each answer, and `barplot()` draws one bar for each count."},
         {t:"`hist(d$answer)`", why:"`hist()` needs a number column. The answers are text, so R stops with an error."},
-        {t:"`plot(d$answer)`", why:"`plot(x, y)` is for two number columns. For counts of categories, count with `table()` and draw a bar chart."},
+        {t:"`plot(d$answer)`", why:"`plot(x, y)` is for two number columns. If you want to show how often each answer appears, count with `table()` and draw a bar chart."},
         {t:"`barplot(d$answer)`", why:"`barplot()` needs numbers for the bar heights. Count the answers with `table()` first."}
       ],
       lesson:"t3u7-l11"
@@ -4926,10 +4926,10 @@ ICA.addUnit({
       level:1,
       q:"Which argument sets the label under the x-axis of a chart?",
       options:[
-        {t:"`xlab`", ok:true, why:"`xlab` labels the x-axis, and `ylab` the y-axis. Include units."},
-        {t:"`main`", why:"`main` is the title at the top."},
-        {t:"`ylab`", why:"`ylab` labels the y-axis, the one that goes up."},
-        {t:"`x`", why:"`x` is the data, not a label."}
+        {t:"`xlab`", ok:true, why:"`xlab` labels the x-axis, and `ylab` labels the y-axis. Remember to include the units."},
+        {t:"`main`", why:"`main` sets the title at the top of the chart."},
+        {t:"`ylab`", why:"`ylab` labels the y-axis, which goes up the side of the chart."},
+        {t:"`x`", why:"`x` holds the data that you want to draw, so it isn’t a label."}
       ],
       lesson:"t3u7-l11"
     },
@@ -4938,10 +4938,10 @@ ICA.addUnit({
       level:2,
       q:"`walks$route` has three values: Hill, Park and River. How many boxes does `boxplot(pace ~ route, data = walks)` draw?",
       options:[
-        {t:"3", ok:true, why:"One box for each group on the right of `~`: Hill, Park and River."},
-        {t:"1", why:"One box would be `boxplot(walks$pace)`, with no groups."},
-        {t:"13", why:"13 is the number of walks. Each box summarizes all the walks of one route."},
-        {t:"2", why:"There are three routes, so three boxes."}
+        {t:"3", ok:true, why:"R draws one box for each group on the right of `~`, and there are three: Hill, Park and River."},
+        {t:"1", why:"You’d get one box from `boxplot(walks$pace)`, because that line has no groups."},
+        {t:"13", why:"13 is the number of walks. Each box shows all the walks on one route."},
+        {t:"2", why:"There are three routes, so R draws three boxes."}
       ],
       lesson:"t3u7-l11"
     },
@@ -4953,11 +4953,11 @@ ICA.addUnit({
         {
           t:"Add `main` for a title and `xlab` with the unit, such as `xlab = \"Age (years)\"`",
           ok:true,
-          why:"Without them, R builds the labels from the code. A clear title and an axis label with units are for the readers."
+          why:"Without these arguments, R makes the labels from the code. People at the meeting need a clear title and an axis label with the unit."
         },
         {t:"Use `barplot()` instead", why:"Age is a number column, so a histogram is the right chart. Only the labels need changing."},
-        {t:"Nothing: everyone at the meeting will understand what `d$age` means", why:"People at a meeting don’t read R code. Label the chart in plain words."},
-        {t:"Add `col = \"gray\"`", why:"A color doesn’t fix the title or the axis label."}
+        {t:"Nothing: everyone at the meeting will understand what `d$age` means", why:"The people at the meeting may not know R. Tomás should label the chart in plain words."},
+        {t:"Add `col = \"gray\"`", why:"A new color doesn’t make the title or the axis label any clearer."}
       ],
       lesson:"t3u7-l11"
     },
@@ -4970,11 +4970,11 @@ ICA.addUnit({
         {
           t:"x or y contains a missing value; add `use = \"complete.obs\"`",
           ok:true,
-          why:"cor() returns NA when values are missing, unless you tell it which rows to use."
+          why:"If any values are missing, cor() returns NA, unless you tell it which rows to use."
         },
-        {t:"There’s no relationship", why:"No relationship gives r near 0, not NA."},
-        {t:"x and y must be in the same data frame", why:"cor() takes any two numeric vectors of the same length."},
-        {t:"cor() needs `na.rm = TRUE`", why:"cor() has no na.rm argument; R stops with an error (unused argument). It uses `use =` instead."}
+        {t:"There’s no relationship", why:"If there’s no relationship, r is close to 0 and not NA."},
+        {t:"x and y must be in the same data frame", why:"cor() can use any two numeric vectors, as long as they have the same length."},
+        {t:"cor() needs `na.rm = TRUE`", why:"cor() has no argument called na.rm, so R stops with an error (unused argument). You need `use =` instead."}
       ]
     },
     {
@@ -4986,11 +4986,11 @@ ICA.addUnit({
         {
           t:"It shows a moderate downward pattern, not cause",
           ok:true,
-          why:"Other factors could explain it. Correlation describes association. Cause would need a design such as an experiment, or careful study of other factors."
+          why:"A correlation only shows that two things go together, and other factors could explain it. To show a cause, you’d need an experiment, for example, or a careful study of the other factors."
         },
-        {t:"Right: a negative r proves a harmful effect", why:"No correlation, however strong, proves cause on its own."},
-        {t:"Wrong: −0.4 means there’s no relationship", why:"−0.4 is a moderate negative association."},
-        {t:"It means grades fall by 0.4 points per hour online", why:"That’s a slope, from lm(); r isn’t in grade points per hour."}
+        {t:"Right: a negative r proves a harmful effect", why:"A correlation can’t prove a cause on its own, however strong it is."},
+        {t:"Wrong: −0.4 means there’s no relationship", why:"−0.4 is a moderate negative association, so there is some relationship."},
+        {t:"It means grades fall by 0.4 points per hour online", why:"For this, you’d need the slope from lm(). r isn’t measured in grade points per hour."}
       ]
     },
     {
@@ -4999,10 +4999,10 @@ ICA.addUnit({
       level:2,
       q:"In `lm(weight ~ height, data = d)`, which is the outcome?",
       options:[
-        {t:"weight", ok:true, why:"The outcome goes on the left of `~`; the predictor on the right."},
-        {t:"height", why:"height is the predictor."},
-        {t:"d", why:"d is the data frame the columns come from."},
-        {t:"Both equally", why:"A formula has a definite left (outcome) and right (predictor) side."}
+        {t:"weight", ok:true, why:"The outcome goes on the left of `~`, and the predictor goes on the right."},
+        {t:"height", why:"height is on the right of `~`, so it’s the predictor."},
+        {t:"d", why:"d is the data frame that holds both columns."},
+        {t:"Both equally", why:"The two sides of a formula mean different things. The outcome is on the left, and the predictor is on the right."}
       ]
     },
     {
@@ -5011,10 +5011,10 @@ ICA.addUnit({
       level:2,
       q:"For `fit <- lm(score ~ hours, data = d)`, the intercept is 40 and `predict(fit, data.frame(hours = 6))` gives 70. What is the slope?",
       options:[
-        {t:"5", ok:true, why:"70 = 40 + slope × 6, so slope × 6 = 30 and the slope is 30 ÷ 6 = 5 points for each extra hour."},
-        {t:"30", why:"30 is what the slope adds over 6 hours (70 − 40). Divide by the 6 hours."},
-        {t:"11.7", why:"That divides 70 by 6, which forgets the intercept. Take 40 away first."},
-        {t:"6", why:"6 is the number of hours you predicted for, not the slope."}
+        {t:"5", ok:true, why:"The line gives 70 = 40 + slope × 6, so slope × 6 = 30. The slope is 30 ÷ 6 = 5 points for each extra hour."},
+        {t:"30", why:"30 is what the slope adds over 6 hours (70 − 40). Divide it by the 6 hours."},
+        {t:"11.7", why:"You divided 70 by 6, but you forgot the intercept. Take away the 40 first."},
+        {t:"6", why:"6 is the number of hours in the prediction, not the slope."}
       ]
     },
     {
@@ -5026,11 +5026,11 @@ ICA.addUnit({
         {
           t:"The line misses something about hills",
           ok:true,
-          why:"Route matters as well as distance. A group of residuals all on one side means the model leaves out a factor; hill walks take longer than distance alone predicts."
+          why:"The route matters as well as the distance. If all the points of one group are on the same side of the line, the model leaves out a factor. Hill walks take longer than you’d expect from the distance alone."
         },
-        {t:"The hill data are wrong and should be deleted", why:"Nothing suggests errors; the pattern is real information about the walks."},
-        {t:"The correlation must be negative", why:"The line rises; the hill points are above it, which doesn’t make r negative."},
-        {t:"The model is perfect for hill walks", why:"Points consistently above the line mean the line under-predicts them."}
+        {t:"The hill data are wrong and should be deleted", why:"There’s no sign of errors in the data. The pattern tells Mei something real about the walks."},
+        {t:"The correlation must be negative", why:"The line goes up, so r is positive. It doesn’t become negative because the hill points are above the line."},
+        {t:"The model is perfect for hill walks", why:"If the points are always above the line, the line predicts times that are too short for them."}
       ]
     },
     {
@@ -5041,13 +5041,13 @@ ICA.addUnit({
         {
           t:"It is the line’s value at 0 °C, far outside the data, so don’t read meaning into it",
           ok:true,
-          why:"No day was near 0 °C, and negative sales are impossible. The intercept only fixes where the line starts."
+          why:"No day in the data was near 0 °C, and a café can’t sell fewer than zero drinks. The intercept only tells you where the line starts."
         },
-        {t:"On a 0 °C day, the café will sell −5.6 drinks", why:"Sales can’t be negative, and 0 °C is far outside the temperatures in the data."},
-        {t:"Sales fall by 5.6 drinks for each degree", why:"That would be a slope. The slope here is the number next to `temp`."},
+        {t:"On a 0 °C day, the café will sell −5.6 drinks", why:"The café can’t sell a negative number of drinks, and 0 °C is far outside the temperatures in the data."},
+        {t:"Sales fall by 5.6 drinks for each degree", why:"A change for each degree would be a slope, which is the number next to `temp`."},
         {
           t:"The model is wrong because the intercept is negative",
-          why:"A negative intercept is common when 0 is far from the data. The slope can still describe the pattern well."
+          why:"A negative intercept is common when 0 is far away from the data. The slope can still describe the pattern well."
         }
       ],
       lesson:"t3u7-l12"

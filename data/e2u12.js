@@ -102,33 +102,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l1-x1", after:2, type:"order", q:"Put these events of summer 1914 in the order they happened.", items:[
-      {t:"Archduke Franz Ferdinand is killed in Sarajevo", why:"June 28, 1914: the trigger for the crisis."},
-      {t:"Germany promises Austria-Hungary its full support", why:"Early July: the “blank check”."},
-      {t:"Austria-Hungary sends Serbia a harsh ultimatum", why:"July 23."},
-      {t:"Austria-Hungary declares war on Serbia", why:"July 28."},
-      {t:"Russia orders general mobilization", why:"July 30, in support of Serbia."},
-      {t:"Germany invades Belgium and Britain declares war", why:"August 4: the war now involves western Europe’s great powers."}]},
+      {t:"Archduke Franz Ferdinand is killed in Sarajevo", why:"The archduke was killed on June 28, 1914, and this triggered the crisis."},
+      {t:"Germany promises Austria-Hungary its full support", why:"In early July, Germany gave its ally a “blank check”, a promise of support whatever happened."},
+      {t:"Austria-Hungary sends Serbia a harsh ultimatum", why:"Serbia received the ultimatum on July 23."},
+      {t:"Austria-Hungary declares war on Serbia", why:"Austria-Hungary declared war on July 28, five days after its ultimatum."},
+      {t:"Russia orders general mobilization", why:"Russia mobilized on July 30 to support Serbia."},
+      {t:"Germany invades Belgium and Britain declares war", why:"Britain declared war on August 4. Now the great powers of western Europe were in the war too."}]},
     {id:"e2u12-l1-x2", after:2, type:"sort", q:"Is each one a long-term or a short-term cause of the First World War?", buckets:["Long-term cause","Short-term cause"], items:[
-      {t:"Europe divided into two groups of allies", b:0, why:"The alliances formed over decades."},
-      {t:"Austria-Hungary’s ultimatum to Serbia", b:1, why:"A decision in July 1914."},
-      {t:"Competition between empires for colonies and trade", b:0, why:"Imperial rivalry built up over many years."},
-      {t:"Russia’s general mobilization", b:1, why:"A decision taken on July 30, 1914."},
-      {t:"Fast-growing armies and attack plans", b:0, why:"Militarism grew over decades."},
-      {t:"Germany’s promise of support in early July", b:1, why:"A specific decision during the crisis."}]},
+      {t:"Europe divided into two groups of allies", b:0, why:"The alliances formed over decades, long before 1914."},
+      {t:"Austria-Hungary’s ultimatum to Serbia", b:1, why:"Austria-Hungary decided to send the ultimatum in July 1914, only days before the war."},
+      {t:"Competition between empires for colonies and trade", b:0, why:"The empires had been rivals for many years, and the tension built up slowly."},
+      {t:"Russia’s general mobilization", b:1, why:"Russia took this decision on July 30, 1914, when the crisis had already started."},
+      {t:"Fast-growing armies and attack plans", b:0, why:"Militarism grew over decades, as countries built up their armies and made plans."},
+      {t:"Germany’s promise of support in early July", b:1, why:"Germany made this promise during the crisis itself, a few weeks before the war."}]},
     {id:"e2u12-l1-x3", after:3, type:"mcq", q:"How do the historians Fritz Fischer and Christopher Clark differ?", options:[
-      {t:"Fischer mainly blames Germany; Clark spreads the blame.", ok:true, why:"Right. Both name governments and decisions; they weigh them differently."},
-      {t:"Fischer says nobody was responsible; Clark blames Serbia alone.", why:"Neither says this. Fischer stresses Germany’s aims, and Clark looks at many governments."},
-      {t:"Fischer studies long-term causes only; Clark studies only the assassination.", why:"Both study the July Crisis and its background."},
-      {t:"They agree completely, but write about different wars.", why:"Both write about 1914, and they disagree about how to weigh responsibility."}]},
+      {t:"Fischer mainly blames Germany; Clark spreads the blame.", ok:true, why:"Both historians name governments and their decisions, but they weigh them differently."},
+      {t:"Fischer says nobody was responsible; Clark blames Serbia alone.", why:"Neither of them says this. Fischer stresses Germany’s aims, and Clark looks at many governments."},
+      {t:"Fischer studies long-term causes only; Clark studies only the assassination.", why:"Both historians study the July Crisis and what led up to it."},
+      {t:"They agree completely, but write about different wars.", why:"Both write about 1914, and they disagree about how much responsibility each government had."}]},
     {id:"e2u12-l1-x4", after:4, type:"match", q:"Match each region to one way the First World War reached it.", pairs:[
-      ["East Asia","Japan took Germany’s base at Qingdao","Japan joined Britain’s side in August 1914."],
-      ["East Africa","Armies forced huge numbers of carriers to move supplies","Many carriers died of disease, hunger and overwork."],
-      ["The Middle East","The Ottoman Empire fought at Gallipoli and in Mesopotamia","It joined Germany’s side in late 1914."],
-      ["The Pacific","Australian, New Zealand and Japanese forces took German colonies","Germany’s Pacific colonies fell early in the war."]]},
-    {id:"e2u12-l1-x5", after:5, type:"number", q:"France recruited 181,512 soldiers from West Africa and 48,922 from Indochina. What percentage of these two groups together came from West Africa? Round to the nearest whole number.", answer:79, tol:1, unit:"%", why:"Total = 181,512 + 48,922 = 230,434. Share = 181,512 ÷ 230,434 × 100 ≈ **79%**.", wrongs:[
-      {v:371, tol:2, why:"That is 181,512 ÷ 48,922 × 100: West Africa compared with Indochina, not with the total."},
-      {v:21, tol:1, why:"That is the share from Indochina. The question asks about West Africa."},
-      {v:27, tol:1, why:"That is 48,922 ÷ 181,512 × 100. Divide by the total of both groups."}], hint2:"Add the two groups first, then divide the West African number by that total."},
+      ["East Asia","Japan took Germany’s base at Qingdao","Japan joined the war on Britain’s side in August 1914 and then took Qingdao."],
+      ["East Africa","Armies forced huge numbers of carriers to move supplies","Many of these carriers died of disease, hunger and overwork."],
+      ["The Middle East","The Ottoman Empire fought at Gallipoli and in Mesopotamia","The Ottoman Empire joined the war on Germany’s side in late 1914."],
+      ["The Pacific","Australian, New Zealand and Japanese forces took German colonies","Germany lost its Pacific colonies early in the war."]]},
+    {id:"e2u12-l1-x5", after:5, type:"number", q:"France recruited 181,512 soldiers from West Africa and 48,922 from Indochina. What percentage of these two groups together came from West Africa? Round to the nearest whole number.", answer:79, tol:1, unit:"%", why:"Add both groups: 181,512 + 48,922 = 230,434 soldiers. Then divide the West African soldiers by the total: 181,512 ÷ 230,434 × 100 ≈ **79%**.", wrongs:[
+      {v:371, tol:2, why:"You calculated 181,512 ÷ 48,922 × 100. That compares West Africa with Indochina, not with the total."},
+      {v:21, tol:1, why:"You found the share from Indochina, but the question asks about West Africa."},
+      {v:27, tol:1, why:"You calculated 48,922 ÷ 181,512 × 100. Divide by the total of both groups instead."}], hint2:"Add the two groups first, then divide the West African number by that total."},
     {id:"e2u12-l1-x6", after:5, type:"explain", q:"A friend says, “The First World War was just a European war.” Using the lesson, explain why historians call it a world war.", size:"3–5 sentences", model:"The war began in Europe, but the main fighting states ruled empires, so it spread wherever they had colonies. There was fighting in East Africa, the Middle East, East Asia and the Pacific. Empires recruited soldiers and workers from their colonies, such as about 1.5 million men in the Indian Army and more than 140,000 Chinese laborers. Its results also reached the whole world: empires fell, mandates were created, and protests broke out in Korea, China and Egypt in 1919.", points:["Links the war’s spread to empires and colonies","Names fighting outside Europe","Mentions colonial soldiers or workers with an example","Mentions effects outside Europe"]}
    ],
    apply:{intro:"These tasks use public sources. They are observation and reflection only, and your notes are private.",
@@ -228,33 +228,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l2-x1", after:1, type:"match", q:"Match each revolution to one of its results.", pairs:[
-      ["Mexico, 1910–1920","A constitution promising land reform (1917)","Peasant demands for land shaped the 1917 constitution."],
-      ["China, 1911–1912","The end of the Qing dynasty and a republic","The Qing had ruled since 1644."],
-      ["Russia, February 1917","The tsar gave up the throne","A Provisional Government took over."],
-      ["Russia, October 1917","The Bolsheviks took power","Lenin’s party seized power in Petrograd."]]},
+      ["Mexico, 1910–1920","A constitution promising land reform (1917)","Peasants had demanded land, and that shaped the 1917 constitution."],
+      ["China, 1911–1912","The end of the Qing dynasty and a republic","The Qing dynasty had ruled China since 1644."],
+      ["Russia, February 1917","The tsar gave up the throne","After the tsar gave up the throne, a Provisional Government took over."],
+      ["Russia, October 1917","The Bolsheviks took power","The Bolsheviks were Lenin’s party, and they seized power in Petrograd."]]},
     {id:"e2u12-l2-x2", after:2, type:"order", q:"Put these events in Russia in the order they happened.", items:[
-      {t:"Strikes and mutinies force the tsar to give up the throne", why:"February 1917 (March in the Gregorian calendar)."},
-      {t:"The Bolsheviks seize power in Petrograd", why:"October 1917 (November in the Gregorian calendar)."},
-      {t:"Lenin’s government closes the elected Constituent Assembly", why:"January 1918."},
-      {t:"Civil war between Reds and Whites", why:"About 1918 to 1921."},
-      {t:"The USSR is founded", why:"December 1922."}]},
+      {t:"Strikes and mutinies force the tsar to give up the throne", why:"This happened in February 1917 (March in the Gregorian calendar)."},
+      {t:"The Bolsheviks seize power in Petrograd", why:"The Bolsheviks took power in October 1917 (November in the Gregorian calendar)."},
+      {t:"Lenin’s government closes the elected Constituent Assembly", why:"Lenin’s government closed the Assembly in January 1918, a few months after taking power."},
+      {t:"Civil war between Reds and Whites", why:"The civil war lasted from about 1918 to 1921."},
+      {t:"The USSR is founded", why:"The USSR was founded in December 1922, after the civil war."}]},
     {id:"e2u12-l2-x3", after:3, type:"mcq", q:"Which sentence about the Soviet famine of 1932–1933 names the actor, as historians do?", options:[
-      {t:"“Millions of people died of hunger in the early 1930s.”", why:"True, but it hides the cause. Historians agree that government policy caused the famine."},
-      {t:"“Stalin’s government seized grain and trapped starving peasants.”", ok:true, why:"Right. It names the government and the policies, as the record shows."},
-      {t:"“Poor harvests and bad luck caused a famine in Ukraine.”", why:"Harvests were part of the story, but the main causes were the government’s grain seizures and limits on movement."},
-      {t:"“The Ukrainian people caused their own famine by resisting the new collective farms.”", why:"This blames the victims. Peasants resisted collectivization, but the deaths came from the government’s policies."}]},
+      {t:"“Millions of people died of hunger in the early 1930s.”", why:"The sentence is true, but it hides the cause. Historians agree that government policy caused the famine."},
+      {t:"“Stalin’s government seized grain and trapped starving peasants.”", ok:true, why:"This sentence names the government and what it did, as the record shows."},
+      {t:"“Poor harvests and bad luck caused a famine in Ukraine.”", why:"Poor harvests were part of the story, but the main causes were the government’s grain seizures and its limits on movement."},
+      {t:"“The Ukrainian people caused their own famine by resisting the new collective farms.”", why:"This blames the victims. Peasants did resist collectivization, but people died because of the government’s policies."}]},
     {id:"e2u12-l2-x4", after:4, type:"sort", q:"Which ideology does each feature belong to? (Some features were shared; these were not.)", buckets:["Fascism or Nazism","Soviet communism"], items:[
-      {t:"The goal of a society without social classes", b:1, why:"A classless society was the communist goal."},
-      {t:"The nation placed above every individual", b:0, why:"Extreme nationalism was central to fascism."},
-      {t:"A worldview built on so-called races", b:0, why:"Race was at the center of Nazism."},
+      {t:"The goal of a society without social classes", b:1, why:"Communists wanted to create a society without classes."},
+      {t:"The nation placed above every individual", b:0, why:"Fascists believed in extreme nationalism, so the nation came before any individual."},
+      {t:"A worldview built on so-called races", b:0, why:"The Nazis built their whole ideology on race."},
       {t:"State or collective ownership of land and industry", b:1, why:"Communists abolished private ownership of the means of production."},
       {t:"Fierce opposition to communism", b:0, why:"Fascist movements presented themselves as the enemy of communism."},
       {t:"A party claiming to lead the workers", b:1, why:"Communist parties saw themselves as the leaders of the working class."}]},
     {id:"e2u12-l2-x5", after:5, type:"mcq", q:"What is one main criticism historians make of the idea of “totalitarianism”?", options:[
-      {t:"It hides the two regimes’ different goals", ok:true, why:"Right. Nazism was built on race, Soviet communism on class."},
+      {t:"It hides the two regimes’ different goals", ok:true, why:"Nazism was built on race and Soviet communism on class, and critics say that one word for both hides this difference."},
       {t:"No regime ever used propaganda or terror", why:"Both regimes used propaganda and terror on a huge scale."},
       {t:"Hannah Arendt only wrote about Mussolini’s Italy", why:"Arendt compared Nazi Germany and Stalin’s Soviet Union."},
-      {t:"The word was invented after 1991", why:"Arendt’s book was published in 1951, and the word is older."}]},
+      {t:"The word was invented after 1991", why:"The word is much older. Arendt’s book was already published in 1951."}]},
     {id:"e2u12-l2-x6", after:5, type:"explain", q:"Why does a fair description of an ideology need both its aims and its documented results? Use communism or fascism as your example.", size:"3–5 sentences", model:"An ideology’s aims explain why millions of people supported it. For example, communists promised to end exploitation and build an equal society. But its results show what it did in power. Stalin’s government forced peasants onto collective farms and caused the famine of 1932–33, which killed millions. If you give only the aims, the description sounds like propaganda; if you give only the harms, you can’t explain its support. Naming who made each decision keeps the account accurate.", points:["Says aims explain support","Says results show what happened in practice","Gives a concrete example with the actor named","Explains the risk of giving only one side"]}
    ],
    apply:{intro:"These tasks use public sources and stay private. They practice the habits from Unit 12: who made this source, when, and why?",
@@ -341,27 +341,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l3-x1", after:1, type:"mcq", q:"Why did the stock market crash of 1929 become a long depression, according to the lesson?", options:[
-      {t:"Because share prices never rose again", why:"Prices did rise again later. The depth came from what followed the crash."},
-      {t:"Because bank failures and falling prices fed on each other", ok:true, why:"Right. Each step made the next one worse."},
-      {t:"Because the Second World War had already begun", why:"The war began years later, in 1937 in China and 1939 in Europe."},
-      {t:"Because every country left the gold standard at once in 1929, which caused panic everywhere", why:"Leaving gold usually helped recovery, and countries left at different times."}]},
+      {t:"Because share prices never rose again", why:"Share prices did rise again later. The depression became so deep because of what followed the crash."},
+      {t:"Because bank failures and falling prices fed on each other", ok:true, why:"When banks failed, prices fell further, and falling prices made more banks fail. Each step made the next one worse."},
+      {t:"Because the Second World War had already begun", why:"The war began years later, in 1937 in China and in 1939 in Europe."},
+      {t:"Because every country left the gold standard at once in 1929, which caused panic everywhere", why:"Countries left the gold standard at different times, and it usually helped them recover."}]},
     {id:"e2u12-l3-x2", after:2, type:"match", q:"Match each link to how it carried the crisis to other countries.", pairs:[
-      ["US loans","US banks stopped lending abroad and called loans back","Germany, which relied on US loans, was badly hit."],
-      ["The gold standard","Countries kept interest rates high to keep their gold","Tight money spread from one country to another."],
-      ["Tariffs","Countries taxed each other’s imports, and trade shrank","World trade fell by nearly a third in volume, 1929–1932."],
-      ["Export prices","Farmers and miners earned far less for what they sold","Crop and raw material prices collapsed."]]},
+      ["US loans","US banks stopped lending abroad and called loans back","Germany relied on US loans, so it was badly hit when the money stopped."],
+      ["The gold standard","Countries kept interest rates high to keep their gold","High interest rates made money hard to borrow, and this spread from one country to another."],
+      ["Tariffs","Countries taxed each other’s imports, and trade shrank","Between 1929 and 1932, world trade fell by nearly a third in volume."],
+      ["Export prices","Farmers and miners earned far less for what they sold","The prices of crops and raw materials collapsed, so people who sold them earned far less."]]},
     {id:"e2u12-l3-x3", after:2, type:"mcq", q:"Ama grows cocoa in the Gold Coast in 1931. Her income falls sharply. What is the most likely reason, from the lesson?", options:[
-      {t:"The price of cocoa collapsed as demand fell around the world", ok:true, why:"Right. Producers of crops and raw materials were hit very hard by falling prices."},
-      {t:"She lost her savings in the New York stock market crash", why:"Few farmers in colonies owned US shares. The crisis reached her through prices."},
-      {t:"Her government left the gold standard", why:"Leaving gold usually helped recovery. The main problem was export prices."},
-      {t:"The New Deal banned cocoa imports", why:"The New Deal did not ban cocoa imports."}]},
+      {t:"The price of cocoa collapsed as demand fell around the world", ok:true, why:"Falling prices hit people very hard if they produced crops or raw materials, as Ama does."},
+      {t:"She lost her savings in the New York stock market crash", why:"Few farmers in the colonies owned US shares. The crisis reached Ama through prices."},
+      {t:"Her government left the gold standard", why:"When countries left the gold standard, it usually helped them recover. Ama’s main problem was the price of her exports."},
+      {t:"The New Deal banned cocoa imports", why:"The New Deal didn’t ban cocoa imports."}]},
     {id:"e2u12-l3-x4", after:3, type:"sort", q:"Which country does each response belong to?", buckets:["Japan","United States","Latin America (many countries)"], items:[
-      {t:"Left the gold standard in December 1931 and raised government spending", b:0, why:"Finance Minister Takahashi Korekiyo’s policy."},
-      {t:"Social Security from 1935", b:1, why:"Part of Roosevelt’s New Deal."},
-      {t:"Began making goods at home instead of importing them", b:2, why:"Import substitution."},
-      {t:"Bank rules and public works from 1933", b:1, why:"Part of the New Deal."}]},
-    {id:"e2u12-l3-x5", after:4, type:"number", q:"In the German election of September 1930, the Nazi Party won 18.3% of the vote. In July 1932 it won 37.3%. By how many **percentage points** did its share rise?", answer:19, tol:0.05, unit:"percentage points", why:"37.3 − 18.3 = **19.0 percentage points**.", wrongs:[
-      {v:104, tol:1, why:"That is the percent change: 19 ÷ 18.3 × 100 ≈ 104%. The question asks for percentage points."},
+      {t:"Left the gold standard in December 1931 and raised government spending", b:0, why:"This was the policy of Japan’s finance minister, Takahashi Korekiyo."},
+      {t:"Social Security from 1935", b:1, why:"Social Security was part of Roosevelt’s New Deal."},
+      {t:"Began making goods at home instead of importing them", b:2, why:"Economists call this import substitution, and many Latin American countries did it."},
+      {t:"Bank rules and public works from 1933", b:1, why:"The new bank rules and the public works were part of Roosevelt’s New Deal."}]},
+    {id:"e2u12-l3-x5", after:4, type:"number", q:"In the German election of September 1930, the Nazi Party won 18.3% of the vote. In July 1932 it won 37.3%. By how many **percentage points** did its share rise?", answer:19, tol:0.05, unit:"percentage points", why:"Subtract the earlier share from the later one: 37.3 − 18.3 = **19.0 percentage points**.", wrongs:[
+      {v:104, tol:1, why:"You found the percent change: 19 ÷ 18.3 × 100 ≈ 104%. The question asks for percentage points."},
       {v:55.6, tol:0.1, why:"You added the two shares. Subtract the earlier share from the later one."}], hint2:"Subtract the earlier share from the later share."},
     {id:"e2u12-l3-x6", after:4, type:"explain", q:"Did the Great Depression make the rise of dictatorships inevitable? Use the lesson to explain your answer.", size:"3–5 sentences", model:"The Depression made extremist movements stronger. In Germany the Nazi vote rose from 2.6% in 1928 to 37.3% in July 1932, as unemployment soared and people lost trust in democratic parties. But it was not inevitable. Britain, the United States, Sweden and Norway stayed democracies through the same crisis. In Germany, conservative politicians around President Hindenburg chose to make Hitler chancellor in 1933.", points:["Says the Depression strengthened extremist movements","Gives evidence, such as the Nazi vote","Gives counter-examples of democracies that survived","Names people who made choices"]}
    ],
@@ -448,27 +448,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l4-x1", after:1, type:"order", q:"Put these acts of aggression in the order they happened.", items:[
-      {t:"Japan’s army occupies Manchuria", why:"1931."},
-      {t:"Italy invades Ethiopia", why:"October 1935."},
-      {t:"Full-scale war between Japan and China begins", why:"July 1937."},
-      {t:"Germany invades Poland", why:"September 1, 1939."},
-      {t:"Germany invades the Soviet Union", why:"June 22, 1941."},
-      {t:"Japan attacks Pearl Harbor and Southeast Asia", why:"December 1941."}]},
+      {t:"Japan’s army occupies Manchuria", why:"Japan’s army occupied Manchuria in 1931."},
+      {t:"Italy invades Ethiopia", why:"Italy invaded Ethiopia in October 1935."},
+      {t:"Full-scale war between Japan and China begins", why:"Full-scale war between Japan and China began in July 1937."},
+      {t:"Germany invades Poland", why:"Germany invaded Poland on September 1, 1939."},
+      {t:"Germany invades the Soviet Union", why:"Germany invaded the Soviet Union on June 22, 1941."},
+      {t:"Japan attacks Pearl Harbor and Southeast Asia", why:"Japan launched these attacks in December 1941."}]},
     {id:"e2u12-l4-x2", after:1, type:"mcq", q:"Wei says the Second World War began in 1937. Mark says 1939. What is the best way to settle this?", options:[
-      {t:"Mark is right, because all textbooks use 1939", why:"Not all do. Many Chinese and other accounts use 1937."},
-      {t:"Explain that each date marks a different war", ok:true, why:"Right. 1937 marks the war in China; 1939 marks the war in Europe."},
-      {t:"Wei is right, because 1939 is a mistake", why:"1939 is correct for Europe. It is not a mistake, but it is one perspective."},
-      {t:"Neither is right, because the war began in 1945", why:"1945 is when the war ended."}]},
+      {t:"Mark is right, because all textbooks use 1939", why:"Not all textbooks use 1939. Many Chinese and other accounts use 1937."},
+      {t:"Explain that each date marks a different war", ok:true, why:"The war in China began in 1937, and the war in Europe began in 1939."},
+      {t:"Wei is right, because 1939 is a mistake", why:"1939 is correct for Europe, so it isn’t a mistake. It’s one way of looking at the war."},
+      {t:"Neither is right, because the war began in 1945", why:"1945 is the year when the war ended."}]},
     {id:"e2u12-l4-x3", after:3, type:"match", q:"Match each place to what happened there.", pairs:[
-      ["Ethiopia, 1935–1936","Mussolini’s Italy invaded and used poison gas","The League of Nations did little to stop it."],
-      ["Nanjing, December 1937","Japanese forces killed large numbers of prisoners and civilians","Estimates range from about 40,000 to over 200,000; China’s official figure is 300,000."],
-      ["Stalingrad, 1942–1943","A turning point in the war between Germany and the Soviet Union","Soviet forces then pushed west."],
-      ["Hiroshima, August 6, 1945","The United States dropped the first atomic bomb used in war","The city estimates about 140,000 had died by the end of 1945."]]},
-    {id:"e2u12-l4-x4", after:4, type:"number", q:"The US National WWII Museum estimates about 15 million battle deaths and 45 million civilian deaths. What percentage of all these deaths were civilians?", answer:75, tol:0.5, unit:"%", why:"Total = 15 + 45 = 60 million. Civilians = 45 ÷ 60 × 100 = **75%**.", wrongs:[
-      {v:300, tol:1, why:"That is 45 ÷ 15 × 100: civilians compared with soldiers, not with the total."},
-      {v:25, tol:0.5, why:"That is the share of battle deaths."},
-      {v:33, tol:1, why:"That is 15 ÷ 45 × 100. Divide civilian deaths by the total."}], hint2:"Add the two figures to get the total, then divide the civilian figure by it."},
-    {id:"e2u12-l4-x5", after:4, type:"spot", q:"Tap the parts of this student’s paragraph that need fixing.", ask:"needs fixing", parts:["The Second World War ", {t:"killed exactly 50 million people", flag:true, why:"There is no exact figure. Give a range with sources, such as about 40 million (a widely cited estimate discussed by Ó Gráda) to about 60 million (the National WWII Museum)."}, ". ", {t:"Japan’s full-scale war in China began in 1937", flag:false, why:"Correct."}, ", and ", {t:"Germany invaded Poland in 1939", flag:false, why:"Correct: September 1, 1939."}, ". ", {t:"Most of the dead were soldiers", flag:true, why:"Most were civilians, about three in every four by one museum’s estimate."}, ". ", {t:"Japan announced its surrender on August 15, 1945", flag:false, why:"Correct. It signed the surrender on September 2."}, "."]},
+      ["Ethiopia, 1935–1936","Mussolini’s Italy invaded and used poison gas","The League of Nations did little to stop the invasion."],
+      ["Nanjing, December 1937","Japanese forces killed large numbers of prisoners and civilians","Estimates of the number of people killed range from about 40,000 to over 200,000. China’s official figure is 300,000."],
+      ["Stalingrad, 1942–1943","A turning point in the war between Germany and the Soviet Union","After Stalingrad, Soviet forces pushed west."],
+      ["Hiroshima, August 6, 1945","The United States dropped the first atomic bomb used in war","The city of Hiroshima estimates that about 140,000 people had died by the end of 1945."]]},
+    {id:"e2u12-l4-x4", after:4, type:"number", q:"The US National WWII Museum estimates about 15 million battle deaths and 45 million civilian deaths. What percentage of all these deaths were civilians?", answer:75, tol:0.5, unit:"%", why:"There were 15 + 45 = 60 million deaths in total. The civilians’ share is 45 ÷ 60 × 100 = **75%**.", wrongs:[
+      {v:300, tol:1, why:"You calculated 45 ÷ 15 × 100. That compares civilians with soldiers, not with the total."},
+      {v:25, tol:0.5, why:"You found the share of battle deaths, but the question asks about civilians."},
+      {v:33, tol:1, why:"You calculated 15 ÷ 45 × 100. Divide the civilian deaths by the total instead."}], hint2:"Add the two figures to get the total, then divide the civilian figure by it."},
+    {id:"e2u12-l4-x5", after:4, type:"spot", q:"Tap the parts of this student’s paragraph that need fixing.", ask:"needs fixing", parts:["The Second World War ", {t:"killed exactly 50 million people", flag:true, why:"Nobody knows the exact figure. Give a range with sources, such as about 40 million (a widely cited estimate discussed by Ó Gráda) to about 60 million (the National WWII Museum)."}, ". ", {t:"Japan’s full-scale war in China began in 1937", flag:false, why:"This part is correct. The full-scale war in China did begin in 1937."}, ", and ", {t:"Germany invaded Poland in 1939", flag:false, why:"This part is correct. Germany invaded Poland on September 1, 1939."}, ". ", {t:"Most of the dead were soldiers", flag:true, why:"Most of the dead were civilians. By one museum’s estimate, they were about three in every four."}, ". ", {t:"Japan announced its surrender on August 15, 1945", flag:false, why:"This part is correct. Japan announced its surrender on August 15 and signed it on September 2."}, "."]},
     {id:"e2u12-l4-x6", after:5, type:"explain", q:"Why do historians give the Second World War’s death toll as a range, and how should you write about it?", size:"3–5 sentences", model:"Records were destroyed or never kept, especially for civilians, and sources count different things, such as deaths from famine or disease. So estimates differ: one widely cited estimate gives about 40 million, and the National WWII Museum’s figures add up to about 60 million. A careful writer gives a range and names the source of each figure. It also helps to say who caused the deaths, for example massacres by occupying armies or bombing.", points:["Gives at least one reason estimates differ","Gives a range with a source","Says to name the source of each figure","Mentions naming causes or actors"]}
    ],
    apply:{intro:"These tasks use public sources and stay in your private notes.",
@@ -564,30 +564,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l5-x1", after:1, type:"mcq", q:"Which statement matches the USHMM’s definition of the Holocaust?", options:[
-      {t:"Nazi Germany’s planned, state-run murder of six million European Jews", ok:true, why:"Right. Each word matters: planned, run by the state, with help from allies and collaborators."},
-      {t:"All deaths in Europe during the Second World War", why:"The Holocaust was a specific program of persecution and murder of Jews, not all wartime deaths."},
-      {t:"Violence by a few individuals that the German government did not know about", why:"The German state organized it, through its government, police, SS and army."},
-      {t:"The bombing of German cities by the Allies", why:"That is a different subject. The Holocaust was Nazi Germany’s murder of Europe’s Jews."}]},
+      {t:"Nazi Germany’s planned, state-run murder of six million European Jews", ok:true, why:"Each word of the definition matters. The murder was planned and run by the state, with help from allies and collaborators."},
+      {t:"All deaths in Europe during the Second World War", why:"The Holocaust was a specific program to persecute and murder Jews. Other wartime deaths aren’t part of it."},
+      {t:"Violence by a few individuals that the German government did not know about", why:"The German state organized the Holocaust through its government, police, SS and army."},
+      {t:"The bombing of German cities by the Allies", why:"The bombing of German cities is a different subject. The Holocaust was Nazi Germany’s murder of Europe’s Jews."}]},
     {id:"e2u12-l5-x2", after:2, type:"order", q:"Put these stages of Nazi persecution in order.", items:[
-      {t:"Jews pushed out of government jobs; boycotts", why:"1933, soon after Hitler came to power."},
-      {t:"The Nuremberg Laws remove Jews’ citizenship rights", why:"1935."},
-      {t:"The November pogrom: synagogues burned", why:"November 1938."},
-      {t:"Ghettos set up in occupied Poland", why:"From 1939–1940, after the invasion of Poland."},
-      {t:"Mass shootings in the occupied Soviet Union", why:"From June 1941."},
-      {t:"Deportations to killing centers from across Europe", why:"Mainly 1942–1944."}]},
-    {id:"e2u12-l5-x3", after:3, type:"number", q:"The USHMM gives at least 250,000 and possibly up to 500,000 Roma victims. How many times larger is the upper estimate than the lower one?", answer:2, tol:0, unit:"times", why:"500,000 ÷ 250,000 = **2**. The upper estimate is twice the lower one. That is why a range must always be given with its source.", wrongs:[
-      {v:250000, tol:0, why:"That is the difference (500,000 − 250,000), not how many times larger."},
-      {v:0.5, tol:0, why:"You divided the lower by the upper. Divide the upper by the lower."}], hint2:"Divide the upper estimate by the lower one."},
+      {t:"Jews pushed out of government jobs; boycotts", why:"This happened in 1933, soon after Hitler came to power."},
+      {t:"The Nuremberg Laws remove Jews’ citizenship rights", why:"The Nuremberg Laws were passed in 1935."},
+      {t:"The November pogrom: synagogues burned", why:"The November pogrom took place in 1938."},
+      {t:"Ghettos set up in occupied Poland", why:"The Nazis set up ghettos from 1939–1940, after the invasion of Poland."},
+      {t:"Mass shootings in the occupied Soviet Union", why:"The mass shootings began in June 1941, when Germany invaded the Soviet Union."},
+      {t:"Deportations to killing centers from across Europe", why:"Most of these deportations took place between 1942 and 1944."}]},
+    {id:"e2u12-l5-x3", after:3, type:"number", q:"The USHMM gives at least 250,000 and possibly up to 500,000 Roma victims. How many times larger is the upper estimate than the lower one?", answer:2, tol:0, unit:"times", why:"500,000 ÷ 250,000 = **2**, so the upper estimate is twice the lower one. That’s why you should always give a range together with its source.", wrongs:[
+      {v:250000, tol:0, why:"You found the difference: 500,000 − 250,000. The question asks how many times larger the upper estimate is."},
+      {v:0.5, tol:0, why:"You divided the lower estimate by the upper one. Do it the other way around."}], hint2:"Divide the upper estimate by the lower one."},
     {id:"e2u12-l5-x4", after:4, type:"mcq", q:"Under the Genocide Convention, what must be shown for mass killing to be legally called genocide?", options:[
-      {t:"That more than one million people died", why:"The Convention sets no number. Killing “in part” can be genocide."},
+      {t:"That more than one million people died", why:"The Convention doesn’t set a number. Even killing part of a group can be genocide."},
       {t:"That it happened during a war", why:"Genocide can happen in war or in peace."},
-      {t:"Intent to destroy a protected group, in whole or in part", ok:true, why:"Right. Intent is the key legal test."},
-      {t:"That an international court has already said so in a final judgment", why:"A court decides cases, but genocide is defined by the acts and intent, whether or not a court has ruled."}]},
+      {t:"Intent to destroy a protected group, in whole or in part", ok:true, why:"For a court, the key question is whether somebody intended to destroy the group."},
+      {t:"That an international court has already said so in a final judgment", why:"Courts decide cases, but the acts and the intent are what make something genocide, whether or not a court has ruled."}]},
     {id:"e2u12-l5-x5", after:5, type:"match", q:"Match each mass atrocity to who the lesson names as responsible.", pairs:[
-      ["Armenians, 1915–1916","The Ottoman government, controlled by the Committee of Union and Progress","USHMM: at least 664,000, possibly 1.2 million killed."],
-      ["Cambodia, 1975–1979","The Khmer Rouge regime led by Pol Pot","Nearly two million died under its rule."],
-      ["Rwanda, 1994","Hutu extremist leaders of the government, army and militias","Estimates range from at least 500,000 (Human Rights Watch) to more than one million (UN) killed, mostly Tutsi."],
-      ["Srebrenica, 1995","Bosnian Serb forces","Up to 8,000 Bosniak men and boys were murdered."]]},
+      ["Armenians, 1915–1916","The Ottoman government, controlled by the Committee of Union and Progress","According to the USHMM, at least 664,000 and possibly 1.2 million Armenians were killed."],
+      ["Cambodia, 1975–1979","The Khmer Rouge regime led by Pol Pot","Nearly two million people died under the rule of the Khmer Rouge."],
+      ["Rwanda, 1994","Hutu extremist leaders of the government, army and militias","Estimates range from at least 500,000 people killed (Human Rights Watch) to more than one million (UN). Most of them were Tutsi."],
+      ["Srebrenica, 1995","Bosnian Serb forces","Bosnian Serb forces murdered up to 8,000 Bosniak men and boys."]]},
     {id:"e2u12-l5-x6", after:5, type:"explain", q:"Historians name the people and institutions responsible for an atrocity, but they avoid blaming a whole people. Explain why both rules matter, using one example from the lesson.", size:"3–5 sentences", model:"Naming the actors keeps the record accurate and makes responsibility clear. For example, Hutu extremist leaders in Rwanda’s government, army and militias organized the genocide of 1994. Writing “violence broke out” would hide who planned it. But blaming “the Hutu” as a whole would also be false, because many Hutu were killed for opposing the genocide and some hid Tutsi. It would also turn a crime by specific people into hatred of a whole group, which is how atrocities begin.", points:["Explains why naming actors matters","Gives a specific example with the actors named","Explains why blaming a whole people is inaccurate","Links group blame to harm or prejudice"]}
    ],
    apply:{intro:"These tasks use museum and archive sources. They are reading and reflection only. Choose material you feel able to read, and stop whenever you need to.",
@@ -667,29 +667,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l6-x1", after:1, type:"order", q:"Put these steps toward the UN in order.", items:[
-      {t:"The Atlantic Charter sets out postwar goals", why:"August 1941."},
-      {t:"26 Allied states sign the Declaration by United Nations", why:"January 1, 1942."},
-      {t:"At Yalta, three leaders agree on a veto for great powers", why:"February 1945."},
-      {t:"Delegates of 50 countries sign the UN Charter in San Francisco", why:"June 26, 1945."},
-      {t:"The UN comes into existence", why:"October 24, 1945, now UN Day."}]},
+      {t:"The Atlantic Charter sets out postwar goals", why:"The Atlantic Charter dates from August 1941."},
+      {t:"26 Allied states sign the Declaration by United Nations", why:"The Allies signed this declaration on January 1, 1942."},
+      {t:"At Yalta, three leaders agree on a veto for great powers", why:"The three leaders met at Yalta in February 1945."},
+      {t:"Delegates of 50 countries sign the UN Charter in San Francisco", why:"The delegates signed the UN Charter on June 26, 1945."},
+      {t:"The UN comes into existence", why:"The UN came into existence on October 24, 1945, and that date is now UN Day."}]},
     {id:"e2u12-l6-x2", after:2, type:"sort", q:"Which UN organ does each description fit?", buckets:["General Assembly","Security Council"], items:[
-      {t:"Every member state has one vote", b:0, why:"Equality of members is the Assembly’s principle."},
-      {t:"Five members have permanent seats", b:1, why:"China, France, Russia, the UK and the US."},
-      {t:"One permanent member can block a decision alone", b:1, why:"This is the veto."},
-      {t:"Grew from 51 to 193 members as new states joined", b:0, why:"Every member state sits in the General Assembly."}]},
-    {id:"e2u12-l6-x3", after:3, type:"number", q:"In 1945, about 750 million people lived in territories ruled by colonial powers, nearly a third of the world’s population. Using this, what was the world’s population, approximately, in billions? Round to one decimal place.", answer:2.3, tol:0.15, unit:"billion", why:"If 750 million is about one third, the total is about 750 million × 3 = 2,250 million ≈ **2.3 billion** (rounded; “nearly a third” means the real total was a bit higher).", wrongs:[
-      {v:0.25, tol:0.03, why:"You divided by 3. 750 million is the part; the total is three times larger."},
+      {t:"Every member state has one vote", b:0, why:"In the General Assembly, all the member states are treated as equals."},
+      {t:"Five members have permanent seats", b:1, why:"The five permanent members of the Security Council are China, France, Russia, the UK and the US."},
+      {t:"One permanent member can block a decision alone", b:1, why:"This power to block a decision is called the veto."},
+      {t:"Grew from 51 to 193 members as new states joined", b:0, why:"Every member state sits in the General Assembly, so it grows when a new state joins."}]},
+    {id:"e2u12-l6-x3", after:3, type:"number", q:"In 1945, about 750 million people lived in territories ruled by colonial powers, nearly a third of the world’s population. Using this, what was the world’s population, approximately, in billions? Round to one decimal place.", answer:2.3, tol:0.15, unit:"billion", why:"If 750 million is about one third, the total is about 750 million × 3 = 2,250 million ≈ **2.3 billion**. The real total was a bit higher, because the text says “nearly a third”.", wrongs:[
+      {v:0.25, tol:0.03, why:"You divided by 3. But 750 million is only a part, and the total is three times larger."},
       {v:7.5, tol:0.3, why:"Check your units: 750 million is 0.75 billion, and three times that is 2.25 billion."}], hint2:"If one third is 750 million, multiply by 3 for the whole."},
     {id:"e2u12-l6-x4", after:4, type:"mcq", q:"What did critics such as Judge Radhabinod Pal mean by calling the Tokyo trial “victors’ justice”?", options:[
-      {t:"The defendants were all found innocent", why:"Most defendants were convicted."},
-      {t:"Only the losing side’s actions were judged, not the winners’", ok:true, why:"Right. The court tried Japanese leaders, not Allied actions."},
-      {t:"The trial was held by the United Nations General Assembly", why:"It was an international military tribunal set up by the Allies."},
+      {t:"The defendants were all found innocent", why:"Most of the defendants were convicted."},
+      {t:"Only the losing side’s actions were judged, not the winners’", ok:true, why:"The court tried Japanese leaders but didn’t look at what the Allies had done."},
+      {t:"The trial was held by the United Nations General Assembly", why:"The Allies set up this court. It was an international military tribunal."},
       {t:"The victims chose the judges", why:"The Allied powers appointed the judges."}]},
     {id:"e2u12-l6-x5", after:5, type:"match", q:"Match each postwar creation to its main purpose.", pairs:[
-      ["International Monetary Fund","Help keep currencies and payments stable","Created at Bretton Woods, 1944."],
-      ["GATT (1947)","Lower barriers to trade","It later grew into the World Trade Organization."],
-      ["Universal Declaration of Human Rights","State rights that belong to every person","Adopted in Paris, December 10, 1948."],
-      ["Security Council","Act on threats to international peace","Its five permanent members have a veto."]]},
+      ["International Monetary Fund","Help keep currencies and payments stable","The IMF was created at Bretton Woods in 1944."],
+      ["GATT (1947)","Lower barriers to trade","GATT later grew into the World Trade Organization."],
+      ["Universal Declaration of Human Rights","State rights that belong to every person","The Declaration was adopted in Paris on December 10, 1948."],
+      ["Security Council","Act on threats to international peace","The Security Council has five permanent members, and each of them has a veto."]]},
     {id:"e2u12-l6-x6", after:5, type:"explain", q:"Why do some governments today argue that the UN Security Council reflects “the world of 1945”? Explain both the argument and the founders’ reason for the design.", size:"3–5 sentences", model:"The five permanent members with a veto were the main winners of the Second World War. In 1945 the UN had 51 members, and most of Africa and much of Asia were colonies; today it has 193 members. Critics argue that the permanent seats still reflect the power of 1945, so regions such as Africa and Latin America have no permanent seat. The founders gave the great powers a veto after the League of Nations failed. They believed those powers would only join if they could not be outvoted on war and peace.", points:["Links the permanent members to the war’s winners","Contrasts 51 members in 1945 with 193 today","States the critics’ argument","Explains the founders’ reason for the veto"]}
    ],
    apply:{intro:"These tasks use the UN’s own public pages. They are reading and reflection only.",
@@ -771,30 +771,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l7-x1", after:1, type:"sort", q:"Is each one a cause that comes mainly from colonized peoples, or from outside them?", buckets:["From colonized peoples","From outside (empires or world)"], items:[
-      {t:"Mass independence parties and protests", b:0, why:"Movements such as India’s Congress or Ghana’s Convention People’s Party."},
-      {t:"Britain and France weakened and in debt after the war", b:1, why:"A change in the empires themselves."},
-      {t:"Returning soldiers demanding freedom at home", b:0, why:"Colonial soldiers came home with new expectations."},
-      {t:"US and Soviet opposition to old European empires", b:1, why:"Pressure from the new superpowers."},
-      {t:"Armed independence struggles, as in Algeria", b:0, why:"Fought by colonized peoples."}]},
+      {t:"Mass independence parties and protests", b:0, why:"Colonized peoples built these movements themselves, for example India’s Congress and Ghana’s Convention People’s Party."},
+      {t:"Britain and France weakened and in debt after the war", b:1, why:"The war had changed the empires themselves, so this cause came from outside the colonies."},
+      {t:"Returning soldiers demanding freedom at home", b:0, why:"Soldiers from the colonies came home from the war with new expectations."},
+      {t:"US and Soviet opposition to old European empires", b:1, why:"This pressure came from the two new superpowers."},
+      {t:"Armed independence struggles, as in Algeria", b:0, why:"In these struggles, colonized peoples fought for their own independence."}]},
     {id:"e2u12-l7-x2", after:2, type:"mcq", q:"Which sentence about the partition of India reports the death toll correctly?", options:[
-      {t:"“Partition killed exactly one million people.”", why:"There is no exact figure. Historians give a range."},
-      {t:"“Deaths: about 200,000 to 2 million (Talbot and Singh, 2009).”", ok:true, why:"Right. A range with a named source."},
-      {t:"“Nobody died in partition, because independence was peaceful.”", why:"Partition brought mass violence and displacement."},
-      {t:"“Partition killed 2 million people, so it was the worst event of the century.”", why:"2 million is the top of a range, and the lesson warns against ranking suffering."}]},
+      {t:"“Partition killed exactly one million people.”", why:"Nobody knows the exact figure, so historians give a range."},
+      {t:"“Deaths: about 200,000 to 2 million (Talbot and Singh, 2009).”", ok:true, why:"This sentence gives a range and names its source."},
+      {t:"“Nobody died in partition, because independence was peaceful.”", why:"Partition brought mass violence, and huge numbers of people had to leave their homes."},
+      {t:"“Partition killed 2 million people, so it was the worst event of the century.”", why:"2 million is only the top of a range. The lesson also warns against ranking suffering."}]},
     {id:"e2u12-l7-x3", after:3, type:"match", q:"Match each place to its path to independence.", pairs:[
-      ["Ghana, 1957","Mass politics and elections led to a negotiated handover","Nkrumah’s party won elections under British rule."],
-      ["Algeria, 1962","An eight-year war against France","France treated Algeria as part of France, with many settlers."],
-      ["Indonesia, 1949","Independence proclaimed in 1945, then war until the Dutch transferred sovereignty","The Netherlands fought to restore its rule."],
-      ["Mozambique, 1975","A long war, then a revolution in Lisbon","Portugal left after its April 1974 revolution."]]},
-    {id:"e2u12-l7-x4", after:4, type:"number", q:"In 1960, 17 new members joined the UN. If the UN had 82 members at the start of 1960, what percentage increase was this? Round to the nearest whole number.", answer:21, tol:0.5, unit:"%", why:"17 ÷ 82 × 100 ≈ **20.7%**, so about 21%.", wrongs:[
+      ["Ghana, 1957","Mass politics and elections led to a negotiated handover","Nkrumah’s party won elections while Ghana was still under British rule."],
+      ["Algeria, 1962","An eight-year war against France","France treated Algeria as part of France, and many settlers lived there."],
+      ["Indonesia, 1949","Independence proclaimed in 1945, then war until the Dutch transferred sovereignty","The Netherlands fought to get its rule back after Indonesia had proclaimed independence."],
+      ["Mozambique, 1975","A long war, then a revolution in Lisbon","Portugal left Mozambique after the revolution in Lisbon in April 1974."]]},
+    {id:"e2u12-l7-x4", after:4, type:"number", q:"In 1960, 17 new members joined the UN. If the UN had 82 members at the start of 1960, what percentage increase was this? Round to the nearest whole number.", answer:21, tol:0.5, unit:"%", why:"Divide the new members by the starting number: 17 ÷ 82 × 100 ≈ **20.7%**, so about 21%.", wrongs:[
       {v:17, tol:0.5, why:"17 is the number of new members, not the percentage increase."},
-      {v:121, tol:0.5, why:"That is the new total as a percentage of the old one. The increase is 21%."},
-      {v:5, tol:0.5, why:"That is 82 ÷ 17. Divide the new members by the starting number."}], hint2:"Divide the new members by the starting number, then multiply by 100."},
+      {v:121, tol:0.5, why:"You found the new total as a percentage of the old one. The increase is only the extra 21%."},
+      {v:5, tol:0.5, why:"You calculated 82 ÷ 17. Divide the new members by the starting number instead."}], hint2:"Divide the new members by the starting number, then multiply by 100."},
     {id:"e2u12-l7-x5", after:5, type:"mcq", q:"What did the governments that founded the Non-Aligned Movement in 1961 want?", options:[
-      {t:"To join the Soviet bloc together", why:"They wanted to stay outside both blocs."},
-      {t:"To stay out of the Cold War blocs and keep their independence", ok:true, why:"Right. Leaders such as Nehru, Nasser, Sukarno, Nkrumah and Tito wanted their own path."},
-      {t:"To restore the European empires", why:"The movement opposed colonialism."},
-      {t:"To replace the United Nations", why:"Members stayed in the UN and used it to press their aims."}]},
+      {t:"To join the Soviet bloc together", why:"These governments wanted to stay outside both blocs."},
+      {t:"To stay out of the Cold War blocs and keep their independence", ok:true, why:"Leaders such as Nehru, Nasser, Sukarno, Nkrumah and Tito wanted their countries to choose their own path."},
+      {t:"To restore the European empires", why:"The movement was against colonialism."},
+      {t:"To replace the United Nations", why:"The members stayed in the UN and used it to push for their aims."}]},
     {id:"e2u12-l7-x6", after:5, type:"explain", q:"Why did independence come through negotiation in some colonies and through war in others? Use two examples from the lesson.", size:"3–5 sentences", model:"Some colonies had few settlers, and the ruler did not treat them as part of its own country. There, mass movements and elections could force a peaceful handover, as in Ghana in 1957. Where many European settlers held land and power, or where the ruler saw the territory as its own, it fought to stay. France treated Algeria as part of France and fought an eight-year war until 1962. Portugal also fought long wars in Angola and Mozambique until its own revolution in 1974.", points:["Names the role of settlers or how the ruler saw the colony","Gives a negotiated example","Gives a violent example","Explains the difference, not only lists it"]}
    ],
    apply:{intro:"These tasks use public sources and are for your own notes. They never ask about your own family’s history.",
@@ -882,32 +882,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l8-x1", after:1, type:"mcq", q:"Why is it called the “Cold” War?", options:[
-      {t:"Because most of it took place in cold countries", why:"Many of its wars were in tropical countries such as Vietnam and Angola."},
-      {t:"Because the two superpowers never fought each other directly", ok:true, why:"Right. Their rivalry was carried on by arms races, alliances, aid and wars fought by others."},
-      {t:"Because nobody died in it", why:"Millions died in wars linked to the Cold War."},
-      {t:"Because it took place only in the very cold winter of 1947 in Europe", why:"It lasted from about 1947 to 1991."}]},
+      {t:"Because most of it took place in cold countries", why:"Many of its wars were fought in tropical countries such as Vietnam and Angola."},
+      {t:"Because the two superpowers never fought each other directly", ok:true, why:"The two superpowers were rivals in other ways, through arms races, alliances, aid and wars that others fought."},
+      {t:"Because nobody died in it", why:"Millions of people died in wars linked to the Cold War."},
+      {t:"Because it took place only in the very cold winter of 1947 in Europe", why:"The Cold War lasted much longer than one winter, from about 1947 to 1991."}]},
     {id:"e2u12-l8-x2", after:2, type:"sort", q:"In about 1965, where would each state usually be placed?", buckets:["Western bloc","Eastern bloc","Non-aligned"], items:[
-      {t:"Canada", b:0, why:"A founding member of NATO."},
-      {t:"Poland", b:1, why:"A Warsaw Pact member with a communist government."},
-      {t:"India", b:2, why:"A founder of the Non-Aligned Movement."},
-      {t:"Japan", b:0, why:"A US ally under a security treaty."},
-      {t:"Cuba", b:1, why:"A communist state allied with the Soviet Union."},
-      {t:"Egypt", b:2, why:"Nasser was a founding leader of the Non-Aligned Movement."}]},
+      {t:"Canada", b:0, why:"Canada was one of the founding members of NATO."},
+      {t:"Poland", b:1, why:"Poland had a communist government and belonged to the Warsaw Pact."},
+      {t:"India", b:2, why:"India was one of the founders of the Non-Aligned Movement."},
+      {t:"Japan", b:0, why:"Japan was a US ally under a security treaty."},
+      {t:"Cuba", b:1, why:"Cuba was a communist state and an ally of the Soviet Union."},
+      {t:"Egypt", b:2, why:"Egypt’s leader, Nasser, helped to found the Non-Aligned Movement."}]},
     {id:"e2u12-l8-x3", after:3, type:"order", q:"Put these nuclear-age events in order.", items:[
-      {t:"The United States uses atomic bombs on Japan", why:"August 1945."},
-      {t:"The Soviet Union tests its first atomic bomb", why:"1949."},
-      {t:"The Cuban Missile Crisis", why:"October 1962."},
-      {t:"A treaty bans nuclear tests in the air, in space and under water", why:"1963."},
-      {t:"The Non-Proliferation Treaty enters into force", why:"1970."},
-      {t:"World stockpiles reach their peak of about 70,300 warheads", why:"1986."}]},
+      {t:"The United States uses atomic bombs on Japan", why:"The United States dropped the bombs in August 1945."},
+      {t:"The Soviet Union tests its first atomic bomb", why:"The Soviet Union tested its first atomic bomb in 1949."},
+      {t:"The Cuban Missile Crisis", why:"The Cuban Missile Crisis took place in October 1962."},
+      {t:"A treaty bans nuclear tests in the air, in space and under water", why:"This treaty dates from 1963, the year after the Cuban Missile Crisis."},
+      {t:"The Non-Proliferation Treaty enters into force", why:"The Non-Proliferation Treaty came into force in 1970."},
+      {t:"World stockpiles reach their peak of about 70,300 warheads", why:"The number of warheads in the world was highest in 1986."}]},
     {id:"e2u12-l8-x4", after:4, type:"match", q:"Match each event to the state the lesson names as responsible.", pairs:[
-      ["Overthrow of Guatemala’s President Árbenz, 1954","The United States (a CIA-organized coup)","Declassified US records document the CIA’s role."],
-      ["Crushing of the Hungarian revolt, 1956","The Soviet Union","Soviet troops put down the uprising."],
-      ["The Great Leap Forward famine, 1959–1961","Mao Zedong’s government in China","Its policies caused the famine."],
-      ["The Berlin Wall, 1961","East Germany’s government, with Soviet approval","It was built to stop people leaving for the West."]]},
-    {id:"e2u12-l8-x5", after:4, type:"number", q:"Estimates of deaths in China’s famine of 1959–1961 range from about 16.5 million to 45 million. How many million people separate the lowest and highest estimates?", answer:28.5, tol:0.05, unit:"million", why:"45 − 16.5 = **28.5 million**. A gap this large shows why historians give ranges with their sources.", wrongs:[
-      {v:61.5, tol:0.1, why:"You added the two estimates. Subtract the lower from the higher."},
-      {v:2.7, tol:0.05, why:"That is about how many times larger the high estimate is (45 ÷ 16.5 ≈ 2.7). The question asks for the difference."}], hint2:"Subtract the lower estimate from the higher one."},
+      ["Overthrow of Guatemala’s President Árbenz, 1954","The United States (a CIA-organized coup)","US records that used to be secret show what the CIA did."],
+      ["Crushing of the Hungarian revolt, 1956","The Soviet Union","Soviet troops put down the uprising in Hungary."],
+      ["The Great Leap Forward famine, 1959–1961","Mao Zedong’s government in China","The policies of Mao’s government caused this famine."],
+      ["The Berlin Wall, 1961","East Germany’s government, with Soviet approval","East Germany built the Wall to stop people from leaving for the West."]]},
+    {id:"e2u12-l8-x5", after:4, type:"number", q:"Estimates of deaths in China’s famine of 1959–1961 range from about 16.5 million to 45 million. How many million people separate the lowest and highest estimates?", answer:28.5, tol:0.05, unit:"million", why:"45 − 16.5 = **28.5 million**. When estimates are this far apart, you can see why historians give a range with their sources.", wrongs:[
+      {v:61.5, tol:0.1, why:"You added the two estimates. Subtract the lower one from the higher one."},
+      {v:2.7, tol:0.05, why:"You divided: 45 ÷ 16.5 ≈ 2.7. That tells you how many times larger the high estimate is, but the question asks for the difference."}], hint2:"Subtract the lower estimate from the higher one."},
     {id:"e2u12-l8-x6", after:5, type:"explain", q:"Was the Cold War “cold” for everyone? Explain with examples from at least two regions.", size:"3–5 sentences", model:"Between the United States and the Soviet Union it stayed cold: they never fought each other directly. In Europe there was fear and division but no war between the blocs. In East and Southeast Asia, though, the Korean and Vietnam wars killed millions. In Latin America, the US helped overthrow governments, as in Guatemala in 1954, and military dictatorships killed thousands. So for many people outside Europe, the Cold War was violent.", points:["Explains why it was called cold","Gives an example from Asia","Gives an example from another region","Names who was responsible in at least one example"]}
    ],
    apply:{intro:"These tasks use public archives and museum pages. They are reading and reflection only.",
@@ -1005,31 +1005,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l9-x1", after:2, type:"order", q:"Put these countries in the order in which women won the vote in national elections.", items:[
-      {t:"New Zealand", why:"1893."},
-      {t:"Finland", why:"1906."},
-      {t:"United States", why:"1920."},
-      {t:"Japan", why:"Women first voted in April 1946."},
-      {t:"Switzerland", why:"1971."}]},
-    {id:"e2u12-l9-x2", after:2, type:"number", q:"Women in the United Kingdom won the vote on equal terms with men in 1928. Women in Japan first voted in a national election in 1946. How many years apart are these dates?", answer:18, tol:0, unit:"years", why:"1946 − 1928 = **18 years**.", wrongs:[
-      {v:28, tol:0, why:"That uses 1918, when only some UK women over 30 could vote. The question asks about equal terms (1928)."},
+      {t:"New Zealand", why:"Women in New Zealand won the vote in 1893."},
+      {t:"Finland", why:"Women in Finland won the vote in 1906."},
+      {t:"United States", why:"Women in the United States won the vote nationally in 1920."},
+      {t:"Japan", why:"Women in Japan first voted in April 1946."},
+      {t:"Switzerland", why:"Women in Switzerland had to wait until 1971."}]},
+    {id:"e2u12-l9-x2", after:2, type:"number", q:"Women in the United Kingdom won the vote on equal terms with men in 1928. Women in Japan first voted in a national election in 1946. How many years apart are these dates?", answer:18, tol:0, unit:"years", why:"Subtract the earlier year from the later one: 1946 − 1928 = **18 years**.", wrongs:[
+      {v:28, tol:0, why:"You used 1918, when only some UK women over 30 could vote. The question asks about equal terms, which came in 1928."},
       {v:3874, tol:0, why:"You added the years. Subtract the earlier year from the later one."}], hint2:"Subtract 1928 from 1946."},
     {id:"e2u12-l9-x3", after:4, type:"match", q:"Match each event to its movement.", pairs:[
-      ["The Montgomery bus boycott, 1955–1956","US civil rights movement","It began after Rosa Parks refused to give up her seat."],
-      ["The Soweto student protests, 1976","Anti-apartheid movement","Students protested against being taught in Afrikaans."],
-      ["The Mothers of the Plaza de Mayo, from 1977","Movement for human rights in Argentina","They demanded news of children disappeared by the military government."],
-      ["The Beijing Platform for Action, 1995","Women’s movements and the UN","Adopted by 189 countries at the fourth world conference on women."]]},
+      ["The Montgomery bus boycott, 1955–1956","US civil rights movement","The boycott began after Rosa Parks refused to give up her seat on a bus."],
+      ["The Soweto student protests, 1976","Anti-apartheid movement","The students protested because they were being taught in Afrikaans."],
+      ["The Mothers of the Plaza de Mayo, from 1977","Movement for human rights in Argentina","The military government had made their children disappear, and the mothers demanded news of them."],
+      ["The Beijing Platform for Action, 1995","Women’s movements and the UN","At the fourth world conference on women, 189 countries adopted this plan."]]},
     {id:"e2u12-l9-x4", after:5, type:"sort", q:"Was each one mainly a change in the law, or action by ordinary people?", buckets:["Change in the law","Action by ordinary people"], items:[
-      {t:"*Brown v. Board of Education*, 1954", b:0, why:"A Supreme Court ruling."},
-      {t:"Sit-ins at segregated lunch counters", b:1, why:"Direct action by protesters."},
-      {t:"The Civil Rights Act, 1964", b:0, why:"A law passed by Congress."},
-      {t:"International boycotts of South Africa", b:1, why:"Organized by unions, students, sports bodies and others."},
-      {t:"South Africa’s 1993 interim constitution, giving every adult the vote", b:0, why:"A change in the rules of who could vote."},
-      {t:"Mass petitions for women’s vote in New Zealand", b:1, why:"Organized by Kate Sheppard and others."}]},
+      {t:"*Brown v. Board of Education*, 1954", b:0, why:"This was a ruling by the Supreme Court, so it changed the law."},
+      {t:"Sit-ins at segregated lunch counters", b:1, why:"The protesters took action themselves by sitting down at the counters."},
+      {t:"The Civil Rights Act, 1964", b:0, why:"Congress passed this act, so it was a change in the law."},
+      {t:"International boycotts of South Africa", b:1, why:"Unions, students, sports bodies and others organized these boycotts."},
+      {t:"South Africa’s 1993 interim constitution, giving every adult the vote", b:0, why:"The new constitution changed the rules about who could vote."},
+      {t:"Mass petitions for women’s vote in New Zealand", b:1, why:"Kate Sheppard and others organized these petitions."}]},
     {id:"e2u12-l9-x5", after:5, type:"mcq", q:"Thandi writes: “At Sharpeville in 1960, 69 people died during a protest.” How could she make the sentence more accurate?", options:[
-      {t:"Say that police opened fire and killed 69 people", ok:true, why:"Right. The record shows who did the killing, so the sentence should say so."},
+      {t:"Say that police opened fire and killed 69 people", ok:true, why:"The record shows that the police killed these people, so Thandi’s sentence should say so."},
       {t:"Remove the number, because the death toll is not known", why:"The figure of 69 is well documented (South African History Online)."},
-      {t:"Say that the protesters attacked first", why:"The lesson does not say this. Don’t add claims without evidence."},
-      {t:"Change the year to 1976", why:"Sharpeville was in 1960. Soweto was in 1976."}]},
+      {t:"Say that the protesters attacked first", why:"The lesson doesn’t say this, and Thandi shouldn’t add a claim without evidence."},
+      {t:"Change the year to 1976", why:"The killings at Sharpeville were in 1960. The Soweto protests were in 1976."}]},
     {id:"e2u12-l9-x6", after:5, type:"explain", q:"Compare the US civil rights movement and the anti-apartheid movement. Give one similarity and one difference.", size:"3–5 sentences", model:"Both movements fought laws that kept people apart by race and denied them the vote. Both used mass peaceful protest, such as boycotts and marches. In both, the authorities and their supporters used violence against protesters. One difference is that the US movement could use federal courts and Congress, which ruled against segregation in 1954 and passed the Civil Rights Act in 1964. In South Africa the government banned the main movements in 1960, so the ANC turned to armed struggle, and international boycotts became more important.", points:["Gives a real similarity","Gives a real difference","Uses at least one dated example","Names who enforced the discrimination"]}
    ],
    apply:{intro:"These tasks use public sources. They never ask about your own identity or family.",
@@ -1119,29 +1119,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l10-x1", after:1, type:"mcq", q:"Which of these did **not** help the postwar boom, according to the lesson?", options:[
-      {t:"Cheap oil and growing trade", why:"The lesson lists these as helps."},
-      {t:"Rebuilding after the war", why:"Rebuilding helped growth."},
-      {t:"Fixed exchange rates under Bretton Woods", why:"The lesson says these made trade more predictable."},
-      {t:"A fourfold rise in the price of oil", ok:true, why:"Right. That came in 1973 and helped end the boom."}]},
-    {id:"e2u12-l10-x2", after:2, type:"number", q:"A country imports oil. Its oil bill rises from 20 billion to 50 billion dollars in a year. What is the percent increase?", answer:150, tol:0.5, unit:"%", why:"(50 − 20) ÷ 20 × 100 = **150%**. The bill is 2.5 times larger.", wrongs:[
-      {v:250, tol:1, why:"That is the new bill as a percentage of the old one. The increase is 150%."},
-      {v:60, tol:0.5, why:"You divided the increase by the new bill. Divide by the starting value."},
-      {v:30, tol:0.5, why:"30 is the increase in billions, not a percentage."}], hint2:"Subtract the old bill from the new bill, then divide by the old bill."},
+      {t:"Cheap oil and growing trade", why:"The lesson says that both of these helped the boom."},
+      {t:"Rebuilding after the war", why:"Countries grew faster because they had so much to rebuild."},
+      {t:"Fixed exchange rates under Bretton Woods", why:"The lesson says that fixed exchange rates made trade more predictable."},
+      {t:"A fourfold rise in the price of oil", ok:true, why:"The price of oil rose fourfold in 1973, and this helped to end the boom."}]},
+    {id:"e2u12-l10-x2", after:2, type:"number", q:"A country imports oil. Its oil bill rises from 20 billion to 50 billion dollars in a year. What is the percent increase?", answer:150, tol:0.5, unit:"%", why:"The bill rose by 50 − 20 = 30 billion, and 30 ÷ 20 × 100 = **150%**. The new bill is 2.5 times as large as the old one.", wrongs:[
+      {v:250, tol:1, why:"You found the new bill as a percentage of the old one. The increase is 150%."},
+      {v:60, tol:0.5, why:"You divided the increase by the new bill. Divide it by the starting value instead."},
+      {v:30, tol:0.5, why:"30 is the increase in billions of dollars, not a percentage."}], hint2:"Subtract the old bill from the new bill, then divide by the old bill."},
     {id:"e2u12-l10-x3", after:3, type:"match", q:"Match each event to its cause or trigger.", pairs:[
-      ["The first oil shock, 1973","Arab oil producers cut production and stopped some sales during the October war","The price rose about four times."],
-      ["The debt crisis, 1982","Sharply higher US interest rates made loans far more expensive","Mexico said it could not pay first."],
-      ["The end of fixed exchange rates","The US ended the dollar’s link to gold in 1971","Major currencies began to float."],
-      ["The second oil shock, 1979","The Iranian revolution","Oil prices rose again."]]},
+      ["The first oil shock, 1973","Arab oil producers cut production and stopped some sales during the October war","The price of oil rose to about four times what it had been."],
+      ["The debt crisis, 1982","Sharply higher US interest rates made loans far more expensive","Mexico was the first country to say that it couldn’t pay."],
+      ["The end of fixed exchange rates","The US ended the dollar’s link to gold in 1971","Without the link to gold, the major currencies began to float."],
+      ["The second oil shock, 1979","The Iranian revolution","Oil prices rose again after the revolution in Iran."]]},
     {id:"e2u12-l10-x4", after:4, type:"sort", q:"Which explanation of East Asia’s fast growth does each point support?", buckets:["Markets and exports","Developmental state","People and history"], items:[
-      {t:"Governments guided bank loans to chosen industries", b:1, why:"Active state direction is the developmental state idea."},
-      {t:"Open trade and stable prices", b:0, why:"These are stressed by the market-led view."},
-      {t:"Fast growth in schooling", b:2, why:"Education is part of the people-and-history view."},
-      {t:"Firms pushed to compete in export markets", b:1, why:"Governments set export targets for firms."},
-      {t:"Land reform after 1945", b:2, why:"Land reform is part of the history view."},
-      {t:"High saving rates", b:0, why:"The World Bank’s 1993 report stressed saving and investment."}]},
-    {id:"e2u12-l10-x5", after:5, type:"number", q:"Using the rule of 70, how many years does it take an economy growing at 10% a year to double in size?", answer:7, tol:0.05, unit:"years", why:"Rule of 70: 70 ÷ growth rate = 70 ÷ 10 = **7 years**. So an economy growing at 10% doubles about every 7 years, and grows about 16 times in 28 years.", wrongs:[
-      {v:10, tol:0, why:"10 is the growth rate, not the doubling time."},
-      {v:700, tol:0, why:"You multiplied. Divide 70 by the growth rate."}], hint2:"Divide 70 by the growth rate in percent."},
+      {t:"Governments guided bank loans to chosen industries", b:1, why:"In a developmental state, the government actively steers the economy, as with these bank loans."},
+      {t:"Open trade and stable prices", b:0, why:"People who explain the growth with markets stress open trade and stable prices."},
+      {t:"Fast growth in schooling", b:2, why:"Education is part of the view that looks at people and history."},
+      {t:"Firms pushed to compete in export markets", b:1, why:"The governments set export targets for firms, so this supports the idea of the developmental state."},
+      {t:"Land reform after 1945", b:2, why:"Land reform after 1945 is part of the countries’ history."},
+      {t:"High saving rates", b:0, why:"The World Bank stressed saving and investment in its 1993 report."}]},
+    {id:"e2u12-l10-x5", after:5, type:"number", q:"Using the rule of 70, how many years does it take an economy growing at 10% a year to double in size?", answer:7, tol:0.05, unit:"years", why:"Divide 70 by the growth rate: 70 ÷ 10 = **7 years**. After 28 years, an economy like this has doubled four times and is about 16 times as large.", wrongs:[
+      {v:10, tol:0, why:"10 is the growth rate, not the number of years."},
+      {v:700, tol:0, why:"You multiplied. Divide 70 by the growth rate instead."}], hint2:"Divide 70 by the growth rate in percent."},
     {id:"e2u12-l10-x6", after:5, type:"explain", q:"Economists disagree about why East Asian economies grew so fast. Explain two of the main views, without choosing between them.", size:"3–5 sentences", model:"One view stresses markets and exports: open trade, stable prices and high saving let firms grow by selling abroad, a view the World Bank’s 1993 report gave weight to. Another view, the developmental state, says strong governments guided investment, protected new industries and pushed firms to export. A third points to people and history, such as fast growth in schooling and land reform. Each view has evidence, and many economists think all played a part.", points:["Explains the markets-and-exports view","Explains the developmental state view","Gives evidence or an example for at least one view","Does not declare one view the winner"]}
    ],
    apply:{intro:"These tasks use public data and sources. They are observation only, and no money is involved.",
@@ -1447,27 +1447,27 @@ ICA.addUnit({
     {
      "t": "A city filters its drinking water.",
      "b": 0,
-     "why": "Germs are removed before anyone drinks them."
+     "why": "The filters remove germs before anyone drinks the water."
     },
     {
      "t": "A nurse gives a healthy baby a measles vaccine.",
      "b": 0,
-     "why": "The body learns to fight measles before meeting it."
+     "why": "The baby’s body learns to fight measles before it ever meets the disease."
     },
     {
      "t": "A doctor gives penicillin to a soldier with an infected wound.",
      "b": 1,
-     "why": "The infection is already there. The antibiotic kills the bacteria."
+     "why": "The soldier already has an infection, and the antibiotic kills the bacteria."
     },
     {
      "t": "A parent boils a baby’s bottle before filling it.",
      "b": 0,
-     "why": "Heat kills germs before they reach the baby."
+     "why": "The heat kills the germs before they can reach the baby."
     },
     {
      "t": "A clinic gives antibiotics to a patient with syphilis.",
      "b": 1,
-     "why": "Syphilis is caused by bacteria, so an antibiotic can cure it."
+     "why": "The patient already has syphilis. It’s caused by bacteria, so an antibiotic can cure it."
     }
    ]
   },
@@ -1484,17 +1484,17 @@ ICA.addUnit({
     {
      "v": 156,
      "tol": 1,
-     "why": "You divided 465 by 298. Divide the part by the total."
+     "why": "You divided 465 by 298. Divide the part by the total instead."
     },
     {
      "v": 36,
      "tol": 1,
-     "why": "That is the share from all the other countries together."
+     "why": "You found the share that all the other countries gave together."
     },
     {
      "v": 167,
      "tol": 1,
-     "why": "That is 465 − 298, the number of doses (in millions) from other countries, not a percentage."
+     "why": "You subtracted: 465 − 298 = 167. That’s how many million doses the other countries gave, not a percentage."
     }
    ],
    "hint2": "Divide the Soviet doses by all the doses, then multiply by 100."
@@ -1507,23 +1507,23 @@ ICA.addUnit({
    "items": [
     {
      "t": "The Soviet Union ends smallpox inside its own borders",
-     "why": "By 1936."
+     "why": "The Soviet Union had done this by 1936."
     },
     {
      "t": "Viktor Zhdanov proposes a worldwide campaign",
-     "why": "May 1958, at a WHO meeting in Minneapolis."
+     "why": "Zhdanov proposed the campaign in May 1958, at a WHO meeting in Minneapolis."
     },
     {
      "t": "The larger, better-funded program begins, led by D. A. Henderson",
-     "why": "1967."
+     "why": "The larger program began in 1967."
     },
     {
      "t": "Ali Maow Maalin falls ill in Somalia",
-     "why": "1977: the last natural case."
+     "why": "Maalin fell ill in 1977. He was the last person to catch smallpox naturally."
     },
     {
      "t": "The WHO declares that smallpox has ended",
-     "why": "1980."
+     "why": "The WHO declared this in 1980, three years after the last natural case."
     }
    ]
   },
@@ -1536,19 +1536,19 @@ ICA.addUnit({
     {
      "t": "Who counted, and what did “literate” mean?",
      "ok": true,
-     "why": "Right. The result depends on the test used, and the government that ran the schools also reported the result."
+     "why": "The result depends on the test that was used. Also, the government that ran the schools reported the result itself."
     },
     {
      "t": "Which other Soviet republic reported a higher figure in the same year?",
-     "why": "A comparison may be interesting, but if both figures were counted in the same way, it does not test this one."
+     "why": "The comparison may be interesting. But if both figures were counted in the same way, it doesn’t test this one."
     },
     {
      "t": "Was the Latin alphabet easier to learn than the Cyrillic one?",
-     "why": "The alphabet may affect learning, but the question here is how reading was measured."
+     "why": "The alphabet may affect how people learn, but Aylin needs to know how reading was measured."
     },
     {
      "t": "How many people lived in Uzbekistan at that time?",
-     "why": "A percentage does not depend on the size of the population."
+     "why": "A percentage doesn’t depend on how many people live in a country."
     }
    ]
   },
@@ -1563,31 +1563,31 @@ ICA.addUnit({
     {
      "t": "1932",
      "flag": false,
-     "why": "Correct. It ran from 1932 to 1972."
+     "why": "This part is correct. The study ran from 1932 to 1972."
     },
     ". It was run by ",
     {
      "t": "a private drug company",
      "flag": true,
-     "why": "It was run by the US Public Health Service, a government body."
+     "why": "The US Public Health Service ran the study, and that’s a government body."
     },
     ". It followed ",
     {
      "t": "600 Black men",
      "flag": false,
-     "why": "Correct: 399 with syphilis and 201 without."
+     "why": "This part is correct. There were 399 men with syphilis and 201 without it."
     },
     ". ",
     {
      "t": "The men had given informed consent",
      "flag": true,
-     "why": "They had not. They were told that they were being treated for “bad blood”."
+     "why": "The men hadn’t given informed consent. They were told that they were being treated for “bad blood”."
     },
     ". By 1943 penicillin was the usual treatment, but ",
     {
      "t": "the men were not offered it",
      "flag": false,
-     "why": "Correct. This is one of the main reasons why the study is seen as a serious abuse."
+     "why": "This part is correct. It’s one of the main reasons why people see the study as a serious abuse."
     },
     "."
    ]
@@ -1601,7 +1601,7 @@ ICA.addUnit({
     [
      "Old protection wears off or falls",
      "Diphtheria in the former Soviet Union, 1990s",
-     "Many adults were no longer protected, and too few children were fully vaccinated."
+     "Many adults were no longer protected, and too few children had all their vaccinations."
     ],
     [
      "People do not know what is done to them",
@@ -1611,12 +1611,12 @@ ICA.addUnit({
     [
      "A good aim is pushed through by force",
      "The last stage of the smallpox campaign in South Asia, 1973–1975",
-     "Greenough found pressure on officials and force used on people who refused."
+     "Greenough found that officials were put under pressure and that force was used on people who refused."
     ],
     [
      "A scientist’s part gets little credit",
      "Rosalind Franklin’s X-ray images of DNA",
-     "Watson and Crick relied partly on them, but her part was little known for years."
+     "Watson and Crick relied partly on her images, but for years few people knew about her part."
     ]
    ]
   },
@@ -1788,28 +1788,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l11-x1", after:1, type:"mcq", q:"Which decision by Gorbachev mattered most for Eastern Europe in 1989?", options:[
-      {t:"Sending Soviet troops to stop the protests in Poland and East Germany", why:"He did the opposite: Soviet troops stayed in their bases."},
-      {t:"Letting Eastern Europe choose without Soviet force", ok:true, why:"Right. Unlike in 1956 and 1968, the Soviet army did not crush reform."},
+      {t:"Sending Soviet troops to stop the protests in Poland and East Germany", why:"Gorbachev did the opposite. The Soviet troops stayed in their bases."},
+      {t:"Letting Eastern Europe choose without Soviet force", ok:true, why:"In 1956 and 1968, the Soviet army had crushed reform. In 1989 it didn’t."},
       {t:"Joining NATO", why:"The Soviet Union never joined NATO."},
-      {t:"Building a new wall in Berlin", why:"The Wall was opened in 1989, not rebuilt."}]},
+      {t:"Building a new wall in Berlin", why:"In 1989 the Wall was opened, not rebuilt."}]},
     {id:"e2u12-l11-x2", after:2, type:"order", q:"Put these events in order.", items:[
-      {t:"Gorbachev becomes Soviet leader", why:"1985."},
-      {t:"Partly free elections in Poland", why:"June 1989."},
-      {t:"The Berlin Wall is opened", why:"November 9, 1989."},
-      {t:"Germany is reunified", why:"October 3, 1990."},
-      {t:"A failed coup against Gorbachev", why:"August 1991."},
-      {t:"The Soviet Union formally ends", why:"December 26, 1991."}]},
-    {id:"e2u12-l11-x3", after:2, type:"spot", q:"Tap the parts of this student’s summary that need fixing.", ask:"needs fixing", parts:["In 1989, ", {t:"communist governments fell in Poland, East Germany and Czechoslovakia", flag:false, why:"Correct."}, ". ", {t:"Every change that year was peaceful", flag:true, why:"In Romania, police and soldiers fired on crowds. In Beijing, the army killed protesters."}, ". In China, ", {t:"the government sent the army into Beijing on June 3–4", flag:false, why:"Correct."}, ", and ", {t:"the exact number of dead is well known", flag:true, why:"The number of dead is not known; estimates range from several hundred to several thousand."}, ". ", {t:"The Soviet Union ended in December 1991", flag:false, why:"Correct: December 26, 1991."}, "."]},
+      {t:"Gorbachev becomes Soviet leader", why:"Gorbachev became the Soviet leader in 1985."},
+      {t:"Partly free elections in Poland", why:"Poland held these elections in June 1989."},
+      {t:"The Berlin Wall is opened", why:"The Wall was opened on November 9, 1989."},
+      {t:"Germany is reunified", why:"Germany was reunified on October 3, 1990, less than a year after the Wall was opened."},
+      {t:"A failed coup against Gorbachev", why:"The coup against Gorbachev failed in August 1991."},
+      {t:"The Soviet Union formally ends", why:"The Soviet Union formally ended on December 26, 1991."}]},
+    {id:"e2u12-l11-x3", after:2, type:"spot", q:"Tap the parts of this student’s summary that need fixing.", ask:"needs fixing", parts:["In 1989, ", {t:"communist governments fell in Poland, East Germany and Czechoslovakia", flag:false, why:"This part is correct. All three governments fell in 1989."}, ". ", {t:"Every change that year was peaceful", flag:true, why:"In Romania, police and soldiers fired on crowds. In Beijing, the army killed protesters."}, ". In China, ", {t:"the government sent the army into Beijing on June 3–4", flag:false, why:"This part is correct. The army moved in on June 3–4."}, ", and ", {t:"the exact number of dead is well known", flag:true, why:"Nobody knows the exact number of dead. Estimates range from several hundred to several thousand."}, ". ", {t:"The Soviet Union ended in December 1991", flag:false, why:"This part is correct. The exact date was December 26, 1991."}, "."]},
     {id:"e2u12-l11-x4", after:4, type:"sort", q:"Which explanation for the end of the Cold War does each point support?", buckets:["Economic weakness","Leaders’ choices","People’s movements"], items:[
-      {t:"The Soviet planned economy stopped growing fast", b:0, why:"A structural cause."},
-      {t:"Gorbachev kept Soviet troops in their bases in 1989", b:1, why:"A decision by a leader."},
-      {t:"Solidarity in Poland", b:2, why:"A mass movement that pushed for change."},
-      {t:"Crowds in Leipzig and other East German cities", b:2, why:"Mass protests forced the government to act."},
-      {t:"The costly war in Afghanistan", b:0, why:"It drained Soviet resources."},
-      {t:"Gorbachev’s glasnost and perestroika", b:1, why:"Policies chosen by the leader."}]},
-    {id:"e2u12-l11-x5", after:5, type:"number", q:"About 6 billion people used the internet in 2025, roughly three in every four people (ITU). About how many people, in billions, were in the world? Round to the nearest whole number.", answer:8, tol:0.3, unit:"billion", why:"If 6 billion is three-quarters, the total is 6 ÷ 3 × 4 = **8 billion**.", wrongs:[
-      {v:4.5, tol:0.2, why:"That is three-quarters of 6. 6 billion is the part; find the whole."},
-      {v:2, tol:0.2, why:"That is the number offline (one quarter), not the world total."}], hint2:"If 3 parts are 6 billion, one part is 2 billion. The whole has 4 parts."},
+      {t:"The Soviet planned economy stopped growing fast", b:0, why:"This is a weakness in the structure of the Soviet economy."},
+      {t:"Gorbachev kept Soviet troops in their bases in 1989", b:1, why:"Gorbachev himself decided to keep the troops in their bases."},
+      {t:"Solidarity in Poland", b:2, why:"Solidarity was a mass movement that pushed for change in Poland."},
+      {t:"Crowds in Leipzig and other East German cities", b:2, why:"The crowds were so large that the government had to act."},
+      {t:"The costly war in Afghanistan", b:0, why:"The war used up a lot of the Soviet Union’s resources."},
+      {t:"Gorbachev’s glasnost and perestroika", b:1, why:"Gorbachev chose these policies himself, as the Soviet leader."}]},
+    {id:"e2u12-l11-x5", after:5, type:"number", q:"About 6 billion people used the internet in 2025, roughly three in every four people (ITU). About how many people, in billions, were in the world? Round to the nearest whole number.", answer:8, tol:0.3, unit:"billion", why:"If 6 billion is three-quarters, then one quarter is 6 ÷ 3 = 2 billion, and the total is 2 × 4 = **8 billion**.", wrongs:[
+      {v:4.5, tol:0.2, why:"You found three-quarters of 6. But 6 billion is already the part, and you need the whole."},
+      {v:2, tol:0.2, why:"2 billion is the number of people who are offline (one quarter), not the world total."}], hint2:"If 3 parts are 6 billion, one part is 2 billion. The whole has 4 parts."},
     {id:"e2u12-l11-x6", after:5, type:"explain", q:"Why did the Cold War end, and so peacefully? Explain using at least two kinds of cause from the lesson.", size:"3–5 sentences", model:"The Soviet economy had stopped growing fast, and the war in Afghanistan was costly, so the system was weak. Gorbachev tried to reform it with glasnost and perestroika, and he chose not to use Soviet troops when Eastern Europeans demanded change in 1989. Mass movements such as Solidarity in Poland and the crowds in East German cities took the risks and pushed governments out. Because the Soviet army stayed in its bases, most of these changes were peaceful, although Romania and Beijing saw killings.", points:["Gives an economic cause","Gives a leader’s choice","Gives the role of people’s movements","Notes exceptions to the peaceful ending"]}
    ],
    apply:{intro:"These tasks use public sources and are for your own notes.",
@@ -2202,32 +2202,32 @@ ICA.addUnit({
     {
      "t": "A family moves from a shared room to its own new apartment",
      "b": 0,
-     "why": "New housing was one of the changes that people valued most."
+     "why": "For many people, a new home was one of the changes that they valued most."
     },
     {
      "t": "An office worker is told to report on colleagues",
      "b": 1,
-     "why": "Informants helped the secret police to watch people."
+     "why": "People who reported on others helped the secret police to watch everyone."
     },
     {
      "t": "A farmer’s daughter studies medicine without paying fees",
      "b": 0,
-     "why": "Free education opened careers to more children of workers and farmers."
+     "why": "Because education was free, more children of workers and farmers could have careers like this."
     },
     {
      "t": "An editor removes a page before a novel is printed",
      "b": 1,
-     "why": "This is censorship."
+     "why": "When somebody removes a page before a book is printed, that’s censorship."
     },
     {
      "t": "A nurse leaves a child at a public nursery during a shift",
      "b": 0,
-     "why": "Childcare helped many women to have paid jobs."
+     "why": "With childcare, many women were able to have paid jobs."
     },
     {
      "t": "An engineer’s request to visit relatives in the West is refused",
      "b": 1,
-     "why": "Governments limited travel to the West."
+     "why": "The governments limited how much people could travel to the West."
     }
    ]
   },
@@ -2240,22 +2240,22 @@ ICA.addUnit({
     [
      "Yugoslavia",
      "Many citizens could take jobs in Western Europe",
-     "From the 1960s, Tito’s government allowed far more travel than the others."
+     "From the 1960s, Tito’s government let people travel far more than the other governments did."
     ],
     [
      "Albania",
      "All places of worship were closed",
-     "Hoxha’s government did this in 1967."
+     "Hoxha’s government closed them in 1967."
     ],
     [
      "Romania",
      "Most abortions were banned by decree",
-     "Ceaușescu’s government did this in 1966, to raise the birth rate."
+     "Ceaușescu’s government did this in 1966 because it wanted to raise the birth rate."
     ],
     [
      "Bulgaria",
      "Turks were forced to change their names",
-     "Zhivkov’s government did this in the winter of 1984–1985."
+     "Zhivkov’s government forced them to do this in the winter of 1984–1985."
     ]
    ]
   },
@@ -2267,27 +2267,27 @@ ICA.addUnit({
    "items": [
     {
      "t": "Tito breaks with Stalin",
-     "why": "1948."
+     "why": "Tito broke with Stalin in 1948."
     },
     {
      "t": "Albania’s government closes all places of worship",
-     "why": "1967."
+     "why": "Albania’s government did this in 1967."
     },
     {
      "t": "The government of Bulgaria forces most of the country’s Turks to take new names",
-     "why": "The winter of 1984–1985."
+     "why": "This happened in the winter of 1984–1985."
     },
     {
      "t": "The Chornobyl reactor explodes",
-     "why": "April 1986."
+     "why": "The reactor exploded in April 1986."
     },
     {
      "t": "Bulgaria’s government drives more than 300,000 people into Türkiye",
-     "why": "The summer of 1989."
+     "why": "These people were driven out in the summer of 1989."
     },
     {
      "t": "The Soviet Union ends",
-     "why": "December 1991."
+     "why": "The Soviet Union ended in December 1991."
     }
    ]
   },
@@ -2304,12 +2304,12 @@ ICA.addUnit({
     {
      "v": 29,
      "tol": 1,
-     "why": "That is the share that remained (3,800 ÷ 12,900). The question asks how much was lost."
+     "why": "You found the share that was left (3,800 ÷ 12,900). The question asks how much was lost."
     },
     {
      "v": 239,
      "tol": 2,
-     "why": "You divided by the new number. A percent change always divides by the starting number, 12,900."
+     "why": "You divided by the new number. For a percent change, always divide by the starting number, 12,900."
     }
    ],
    "hint2": "Find the difference first. Then divide it by the 1990 figure."
@@ -2322,20 +2322,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“NATO took over Eastern Europe, and that explains every war since then.”",
-     "why": "This leaves out that the new members asked to join, and it treats one debated cause as the only one."
+     "why": "This leaves out that the new members asked to join. It also treats one debated cause as if it were the only one."
     },
     {
      "t": "“Everyone agrees that NATO’s enlargement was a complete success, because so many countries wanted to join.”",
-     "why": "Many countries did want to join. But scholars and officials disagree about the results."
+     "why": "Many countries did want to join, but scholars and officials disagree about the results."
     },
     {
      "t": "“New members asked to join for protection; critics warned that it would increase tension with Russia.”",
      "ok": true,
-     "why": "Right. It gives each side’s main reason in words that the side could accept."
+     "why": "The sentence gives the main reason of each side, in words that the side itself could accept."
     },
     {
      "t": "“Both sides have an opinion, so there are no facts to check here, only feelings.”",
-     "why": "There are facts to check, such as who joined, when, and what the documents of 1990 say."
+     "why": "You can check facts here, such as who joined, when they joined and what the documents of 1990 say."
     }
    ]
   },
@@ -2349,31 +2349,31 @@ ICA.addUnit({
     {
      "t": "Armenian forces won control of Karabakh in 1994, and many Azerbaijanis were driven out.",
      "flag": false,
-     "why": "Correct. They left Karabakh and the districts around it."
+     "why": "This part is correct. The Azerbaijanis had to leave Karabakh and the districts around it."
     },
     " ",
     {
      "t": "Azerbaijan took the rest of it in September 2023.",
      "flag": false,
-     "why": "Correct."
+     "why": "This part is correct. Azerbaijan took the rest of Karabakh in September 2023."
     },
     " ",
     {
      "t": "Most of the Armenian population stayed.",
      "flag": true,
-     "why": "Wrong. More than 100,000 people, almost the whole Armenian population, fled to Armenia."
+     "why": "More than 100,000 people fled to Armenia. That was almost the whole Armenian population."
     },
     " ",
     {
      "t": "The two leaders signed a peace declaration in Washington in August 2025.",
      "flag": false,
-     "why": "Correct. It was a declaration, not a treaty."
+     "why": "This part is correct. The leaders signed a declaration, not a treaty."
     },
     " ",
     {
      "t": "So a final peace treaty is now in force.",
      "flag": true,
-     "why": "Wrong. As of December 2026, no final treaty had been signed."
+     "why": "As of December 2026, nobody had signed a final treaty."
     }
    ]
   },
@@ -2555,28 +2555,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l12-x1", after:1, type:"sort", q:"Is each one mainly a border, an institution or a memory that comes from the 20th century?", buckets:["Border","Institution","Memory"], items:[
-      {t:"The line dividing India and Pakistan", b:0, why:"Drawn at partition in 1947."},
-      {t:"The five permanent seats on the UN Security Council", b:1, why:"Set by the UN Charter in 1945."},
-      {t:"Victory Day parades on May 9", b:2, why:"A way of remembering the end of the war in Europe."},
-      {t:"Most African states’ frontiers", b:0, why:"Colonial borders kept at independence."},
-      {t:"The World Bank", b:1, why:"Created at Bretton Woods in 1944."},
-      {t:"Debates about statues of colonial-era figures", b:2, why:"Disputes about how to remember the past."}]},
+      {t:"The line dividing India and Pakistan", b:0, why:"This border was drawn at partition in 1947."},
+      {t:"The five permanent seats on the UN Security Council", b:1, why:"The UN Charter created these seats in 1945."},
+      {t:"Victory Day parades on May 9", b:2, why:"With these parades, people remember the end of the war in Europe."},
+      {t:"Most African states’ frontiers", b:0, why:"Most of these states kept their colonial borders when they became independent."},
+      {t:"The World Bank", b:1, why:"The World Bank was created at Bretton Woods in 1944."},
+      {t:"Debates about statues of colonial-era figures", b:2, why:"In these debates, people disagree about how to remember the past."}]},
     {id:"e2u12-l12-x2", after:3, type:"mcq", q:"For many people in Korea, August 15, 1945, meant liberation. For many in Japan, it meant defeat. What is the best way to describe this?", options:[
-      {t:"One group remembers the day wrongly", why:"Both memories reflect real experiences of the same event."},
-      {t:"The same event had different meanings for people in different situations", ok:true, why:"Right. Colonial rule ended for Koreans on the day Japan’s war ended in defeat."},
-      {t:"The date is disputed, so we can’t know what happened", why:"The facts of that day are well documented; the meanings differ."},
-      {t:"Historians should choose which memory is correct", why:"Historians explain memories; they don’t choose one as the only true one."}]},
-    {id:"e2u12-l12-x3", after:3, type:"spot", q:"A student wrote about a memorial dispute. Tap the parts that take a side instead of describing.", ask:"takes a side", parts:["The memorial was built in 1965. ", {t:"Supporters say it honors people who died in the war.", flag:false, why:"This describes one view in its supporters’ terms."}, " ", {t:"Critics, who are obviously right, say it honors leaders responsible for aggression.", flag:true, why:"“Obviously right” is the writer’s judgment. Describe the view and its sources instead."}, " ", {t:"The government visited it in 2013, according to official records.", flag:false, why:"A dated fact with a source."}, " ", {t:"Only biased nationalists still defend it.", flag:true, why:"This labels one side with a loaded word instead of describing its argument."}]},
+      {t:"One group remembers the day wrongly", why:"Both groups remember the same event, and their memories come from real experiences."},
+      {t:"The same event had different meanings for people in different situations", ok:true, why:"For Koreans, colonial rule ended on the same day that Japan’s war ended in defeat."},
+      {t:"The date is disputed, so we can’t know what happened", why:"The facts of that day are well documented. People differ in what the day means to them."},
+      {t:"Historians should choose which memory is correct", why:"Historians explain memories. They don’t choose one of them as the only true one."}]},
+    {id:"e2u12-l12-x3", after:3, type:"spot", q:"A student wrote about a memorial dispute. Tap the parts that take a side instead of describing.", ask:"takes a side", parts:["The memorial was built in 1965. ", {t:"Supporters say it honors people who died in the war.", flag:false, why:"The student describes one view in words that its supporters would use."}, " ", {t:"Critics, who are obviously right, say it honors leaders responsible for aggression.", flag:true, why:"“Obviously right” is the student’s own judgment. They should describe the view and its sources instead."}, " ", {t:"The government visited it in 2013, according to official records.", flag:false, why:"The student gives a fact with a date and a source."}, " ", {t:"Only biased nationalists still defend it.", flag:true, why:"The student gives one side a loaded label and doesn’t describe its argument."}]},
     {id:"e2u12-l12-x4", after:4, type:"mcq", q:"Which sentence holds the responsible people to account **without** blaming a whole people?", options:[
-      {t:"“The Germans murdered the Jews of Europe.”", why:"This blames a whole people, including those who resisted, rescued or were born later. The record names Nazi Germany’s regime and its collaborators."},
-      {t:"“Nazi Germany and its collaborators murdered six million Jews.”", ok:true, why:"Right. It names the regime and those who helped it, as historians do."},
-      {t:"“Six million Jews died during the war.”", why:"This hides who did the killing."},
-      {t:"“Nobody can be blamed today for something that happened so long ago in a war.”", why:"Historians name the people and institutions responsible, however long ago."}]},
+      {t:"“The Germans murdered the Jews of Europe.”", why:"This blames a whole people, including those who resisted, rescued others or were born later. The record names Nazi Germany’s regime and its collaborators."},
+      {t:"“Nazi Germany and its collaborators murdered six million Jews.”", ok:true, why:"This sentence names the regime and the people who helped it, as historians do."},
+      {t:"“Six million Jews died during the war.”", why:"This sentence hides who did the killing."},
+      {t:"“Nobody can be blamed today for something that happened so long ago in a war.”", why:"Historians name the people and institutions responsible, however long ago it happened."}]},
     {id:"e2u12-l12-x5", after:6, type:"match", q:"Match each habit from the send-off to a situation where you would use it.", pairs:[
-      ["Ask for the source","A post claims a famous leader said something shocking","Check who reports it and where the original is."],
-      ["Give ranges when experts disagree","Writing about deaths in a war with poor records","Give the lowest and highest estimates with their sources."],
-      ["Name who decided","A news story says “violence broke out”","Ask who organized it and who gave the orders."],
-      ["Listen to people who remember differently","Two countries mark the same war on different days","State each country’s view as its people would."]]},
+      ["Ask for the source","A post claims a famous leader said something shocking","Check who reports the quote and where the original is."],
+      ["Give ranges when experts disagree","Writing about deaths in a war with poor records","Give the lowest and the highest estimate, together with their sources."],
+      ["Name who decided","A news story says “violence broke out”","Ask who organized the violence and who gave the orders."],
+      ["Listen to people who remember differently","Two countries mark the same war on different days","Describe each country’s view as its own people would."]]},
     {id:"e2u12-l12-x6", after:6, type:"explain", q:"Choose one event from this unit and explain how it still shapes the world today, using one habit from the send-off.", size:"3–5 sentences", model:"The founding of the United Nations in 1945 still shapes the world. The five permanent members of the Security Council are the main winners of the Second World War. Using the habit “compare places and times”, I notice that the UN had 51 members in 1945 and has 193 today, mostly former colonies. That helps explain why many governments in Africa, Asia and Latin America ask for reform. I would describe that debate with each side’s arguments, not choose a winner.", points:["Names a specific event from the unit","Explains a clear link to today","Uses one habit from the send-off","Stays descriptive on any current dispute"]}
    ],
    apply:{intro:"Close the History primer with two short reflections. They are private; keep them for yourself.",
@@ -2592,65 +2592,65 @@ ICA.addUnit({
   checkpoint:["e2u12-q02","e2u12-q09","e2u12-q16","e2u12-q21","e2u12-q28","e2u12-q33","e2u12-q39","e2u12-q45","e2u12-q51","e2u12-q57","e2u12-q63","e2u12-q70"],
   cpBank:[
     {id:"e2u12-cp01", lesson:"e2u12-l1", level:1, q:"A museum label says: “The war began because an archduke was shot.” Which word best describes the shooting, in the lesson’s terms?", options:[
-      {t:"A long-term cause", why:"Long-term causes built up over years, such as alliances and imperial rivalry."},
-      {t:"The trigger, or a short-term cause", ok:true, why:"Right. Governments’ decisions in the July Crisis then turned it into a war."},
-      {t:"The only cause historians accept", why:"Historians combine long-term causes with the decisions made in July 1914."},
-      {t:"A consequence of the war", why:"It happened before the war began."}]},
+      {t:"A long-term cause", why:"Long-term causes, such as alliances and imperial rivalry, build up over years."},
+      {t:"The trigger, or a short-term cause", ok:true, why:"The shooting started the crisis. Then the decisions that governments made in July turned it into a war."},
+      {t:"The only cause historians accept", why:"Historians combine long-term causes with the decisions that were made in July 1914."},
+      {t:"A consequence of the war", why:"The archduke was shot before the war began, so it can’t be a consequence of the war."}]},
     {id:"e2u12-cp02", lesson:"e2u12-l2", level:2, q:"Nadia’s essay says fascist movements “wanted equality between all classes and no private property”. What has she confused?", options:[
-      {t:"She has described the communist goal, not the fascist one", ok:true, why:"Right. A classless society without private ownership was the communist aim; fascism put the nation first and fought communism."},
-      {t:"She has described Nazism correctly but not Italian fascism", why:"Nazism also kept private ownership under state direction."},
-      {t:"She has confused fascism with liberal democracy", why:"Liberal democracy does not aim to abolish private property either."},
-      {t:"Nothing; fascists and communists had the same goals", why:"Their goals were opposed: nation and, for Nazis, race, versus class."}]},
+      {t:"She has described the communist goal, not the fascist one", ok:true, why:"Communists wanted a society without classes or private ownership. Fascists put the nation first and fought communism."},
+      {t:"She has described Nazism correctly but not Italian fascism", why:"The Nazis kept private ownership too, under the direction of the state."},
+      {t:"She has confused fascism with liberal democracy", why:"Liberal democracies don’t aim to abolish private property either."},
+      {t:"Nothing; fascists and communists had the same goals", why:"The two had opposite goals. Communists thought in terms of class, fascists in terms of the nation and, for Nazis, race."}]},
     {id:"e2u12-cp03", lesson:"e2u12-l3", level:2, q:"In an imaginary country, a bank crisis makes the central bank cut the money supply, prices fall, and debts become harder to repay. Which period does this most resemble?", options:[
-      {t:"The postwar boom of the 1950s and 1960s", why:"The boom had growth and rising prices, not falling money and prices."},
-      {t:"The oil shock of 1973", why:"The oil shock brought rising prices, not falling ones."},
-      {t:"The early Great Depression in the US", ok:true, why:"Right. Money and prices fell by nearly 30% from 1930 to 1933, making debts heavier."},
-      {t:"China’s reforms after 1978", why:"China’s reforms brought fast growth, not a deflationary slump."}]},
+      {t:"The postwar boom of the 1950s and 1960s", why:"In the boom, economies grew and prices rose. Here money and prices are falling."},
+      {t:"The oil shock of 1973", why:"During the oil shock, prices rose. Here they’re falling."},
+      {t:"The early Great Depression in the US", ok:true, why:"In the US, money and prices fell by nearly 30% from 1930 to 1933, and that made debts heavier."},
+      {t:"China’s reforms after 1978", why:"China’s reforms brought fast growth, not falling prices and a slump."}]},
     {id:"e2u12-cp04", lesson:"e2u12-l4", level:3, q:"A textbook from one country starts its chapter on the Second World War in 1937; another starts in 1939. Using Lessons 4 and 6, what can a reader conclude?", options:[
-      {t:"One textbook must contain a factual error", why:"Both dates are accurate; they mark different wars that later joined."},
-      {t:"The war only became a world war when the UN was founded", why:"The UN was founded at the end of the war, in 1945."},
-      {t:"The dates mark different wars that later joined", ok:true, why:"Right. Each author starts from the war that mattered most to their readers."},
-      {t:"The second textbook is more recent and therefore correct", why:"Publication date does not decide which war an author starts from."}]},
+      {t:"One textbook must contain a factual error", why:"Both dates are accurate. They mark different wars that later joined."},
+      {t:"The war only became a world war when the UN was founded", why:"The UN was founded in 1945, at the end of the war."},
+      {t:"The dates mark different wars that later joined", ok:true, why:"Each author starts with the war that mattered most to their readers."},
+      {t:"The second textbook is more recent and therefore correct", why:"A newer book can start with a different war, but that doesn’t make it more correct."}]},
     {id:"e2u12-cp05", lesson:"e2u12-l5", level:2, q:"A historian writes: “The regime murdered its political opponents in huge numbers.” A lawyer says this alone is not genocide under the 1948 Convention. Why?", options:[
-      {t:"The Convention only covers killings that happen in Europe", why:"The Convention applies everywhere."},
-      {t:"Political groups are not on the Convention’s list", ok:true, why:"Right. It lists national, ethnic, racial and religious groups. Such killings may still be crimes against humanity."},
-      {t:"Genocide requires at least one million deaths", why:"The Convention sets no number."},
-      {t:"The killings must take place during a war", why:"Genocide can happen in peace or war."}]},
+      {t:"The Convention only covers killings that happen in Europe", why:"The Convention applies everywhere in the world."},
+      {t:"Political groups are not on the Convention’s list", ok:true, why:"The Convention lists national, ethnic, racial and religious groups. Killing political opponents may still be a crime against humanity."},
+      {t:"Genocide requires at least one million deaths", why:"The Convention doesn’t set a number."},
+      {t:"The killings must take place during a war", why:"Genocide can happen in peace or in war."}]},
     {id:"e2u12-cp06", lesson:"e2u12-l6", level:1, q:"Kwame reads that his country joined the UN in 1960. Based on the lesson, what is the most likely reason it did not join in 1945?", options:[
-      {t:"It had been on the losing side of the Second World War", why:"Possible for a few states, but most later members were colonies."},
-      {t:"It was still a colony in 1945, before becoming independent", ok:true, why:"Right. In 1960 alone, 17 new members joined, most of them newly independent African states."},
-      {t:"The UN did not accept any members until 1960", why:"The UN had 51 members from 1945."},
-      {t:"It refused to sign the Universal Declaration of Human Rights", why:"The UDHR was a General Assembly declaration, not a condition of membership."}]},
+      {t:"It had been on the losing side of the Second World War", why:"This is possible for a few states, but most of the later members had been colonies."},
+      {t:"It was still a colony in 1945, before becoming independent", ok:true, why:"In 1960 alone, 17 new members joined the UN. Most of them were African states that had just become independent."},
+      {t:"The UN did not accept any members until 1960", why:"The UN already had 51 members in 1945."},
+      {t:"It refused to sign the Universal Declaration of Human Rights", why:"The General Assembly adopted the UDHR as a declaration. Countries didn’t have to sign it to become members."}]},
     {id:"e2u12-cp07", lesson:"e2u12-l7", level:3, q:"An imaginary colony has many European settlers who own most of the farmland, and the ruling country calls it part of its homeland. Using Lessons 7 and 9, which path is most likely?", options:[
-      {t:"A quick, negotiated handover after one election", why:"This was more common where there were few settlers, as in Ghana."},
-      {t:"Independence granted automatically at the founding of the UN in 1945", why:"Very few colonies became independent in 1945, and none automatically."},
-      {t:"No movement for independence at all", why:"Settler colonies such as Algeria and Kenya had strong movements."},
-      {t:"A long struggle, possibly a war, and a minority that resists majority rule", ok:true, why:"Right. Algeria, Kenya and Rhodesia fit this pattern, as did South Africa’s white minority rule until 1994."}]},
+      {t:"A quick, negotiated handover after one election", why:"This was more common in places with few settlers, as in Ghana."},
+      {t:"Independence granted automatically at the founding of the UN in 1945", why:"Very few colonies became independent in 1945, and it never happened automatically."},
+      {t:"No movement for independence at all", why:"Colonies with many settlers, such as Algeria and Kenya, had strong independence movements."},
+      {t:"A long struggle, possibly a war, and a minority that resists majority rule", ok:true, why:"This happened in Algeria, Kenya and Rhodesia. In South Africa, the white minority ruled until 1994."}]},
     {id:"e2u12-cp08", lesson:"e2u12-l8", level:2, q:"Imagine that in about 1970 a state buys weapons from the Soviet Union, takes aid from the United States and attends Non-Aligned Movement summits. How should it be classified?", options:[
-      {t:"As a member of the Warsaw Pact", why:"Buying weapons does not make a state a Warsaw Pact member."},
-      {t:"As non-aligned, using both sides while staying out of the blocs", ok:true, why:"Right. Many non-aligned states took help from both superpowers."},
-      {t:"As a NATO member", why:"Taking US aid does not make a state a NATO member."},
-      {t:"As impossible, since no state in the Cold War ever dealt with both sides", why:"Many states, such as India and Egypt, dealt with both."}]},
+      {t:"As a member of the Warsaw Pact", why:"A state can buy Soviet weapons without being a member of the Warsaw Pact."},
+      {t:"As non-aligned, using both sides while staying out of the blocs", ok:true, why:"Many non-aligned states took help from both superpowers."},
+      {t:"As a NATO member", why:"A state can take US aid without being a member of NATO."},
+      {t:"As impossible, since no state in the Cold War ever dealt with both sides", why:"Many states, such as India and Egypt, dealt with both sides."}]},
     {id:"e2u12-cp09", lesson:"e2u12-l9", level:1, q:"In an imaginary country, a 1950 law gives all adults the vote, but local officials make some groups pass hard reading tests first. Which US case from the lesson is most similar?", options:[
-      {t:"New Zealand’s Electoral Act of 1893", why:"That law gave women the vote; the lesson does not describe tests there."},
-      {t:"Black women in the US South after 1920", ok:true, why:"Right. A right on paper was blocked in practice by local rules."},
-      {t:"The Beijing Platform for Action", why:"That was an international plan, not a local voting barrier."},
-      {t:"The Montgomery bus boycott", why:"That was a protest against bus segregation, not a voting test."}]},
+      {t:"New Zealand’s Electoral Act of 1893", why:"The law of 1893 gave women the vote, and the lesson doesn’t describe any tests there."},
+      {t:"Black women in the US South after 1920", ok:true, why:"In both cases, people have a right on paper, but local rules stop them from using it."},
+      {t:"The Beijing Platform for Action", why:"The Platform was an international plan. It didn’t stop anyone from voting."},
+      {t:"The Montgomery bus boycott", why:"In Montgomery, people protested against segregation on buses, not against a voting test."}]},
     {id:"e2u12-cp10", lesson:"e2u12-l10", level:3, q:"An oil importer’s inflation jumps in 1974 and again in 1980, and it borrows heavily. In 1982 it cannot repay. Using Lessons 10 and 6, which institutions would it most likely turn to?", options:[
-      {t:"The Non-Aligned Movement and the governments that met at Bandung in 1955", why:"These were political groupings, not lenders."},
-      {t:"The UN Security Council", why:"The Security Council deals with peace and security, not debt."},
-      {t:"The IMF and the World Bank, which attached policy conditions to new loans", ok:true, why:"Right. Both were created at Bretton Woods in 1944 and lent during the debt crisis, with conditions."},
-      {t:"The World Wide Web’s founders at CERN", why:"CERN is a physics laboratory and does not lend money."}]},
+      {t:"The Non-Aligned Movement and the governments that met at Bandung in 1955", why:"These were political groups, and they didn’t lend money."},
+      {t:"The UN Security Council", why:"The Security Council deals with peace and security, not with debt."},
+      {t:"The IMF and the World Bank, which attached policy conditions to new loans", ok:true, why:"Both were created at Bretton Woods in 1944. They lent money during the debt crisis, but with conditions."},
+      {t:"The World Wide Web’s founders at CERN", why:"CERN is a physics laboratory, so it doesn’t lend money."}]},
     {id:"e2u12-cp11", lesson:"e2u12-l11", level:2, q:"A student says: “In 1989, communism ended everywhere.” Which country from the lesson shows this is wrong?", options:[
-      {t:"Poland, where Solidarity won the 1989 election", why:"Poland is an example of communist rule ending."},
-      {t:"China, where the Party kept power", ok:true, why:"Right. China, Vietnam, Laos, Cuba and North Korea kept communist party rule."},
-      {t:"Czechoslovakia, after the Velvet Revolution", why:"Communist rule ended there in 1989."},
-      {t:"East Germany, after the Wall opened", why:"Communist rule ended there and Germany reunified in 1990."}]},
+      {t:"Poland, where Solidarity won the 1989 election", why:"In Poland, communist rule did end, so this example fits what the student says."},
+      {t:"China, where the Party kept power", ok:true, why:"Communist parties also stayed in power in Vietnam, Laos, Cuba and North Korea."},
+      {t:"Czechoslovakia, after the Velvet Revolution", why:"Communist rule did end in Czechoslovakia in 1989."},
+      {t:"East Germany, after the Wall opened", why:"Communist rule did end in East Germany, and Germany was reunified in 1990."}]},
     {id:"e2u12-cp12", lesson:"e2u12-l12", level:3, q:"A news site writes: “The Japanese committed the Nanjing massacre, so Japanese people today must apologize.” Using Lessons 4 and 14, what is the best correction?", options:[
-      {t:"Say that the massacre is disputed by historians and may not have happened at all", why:"Historians agree a mass atrocity took place; only the number is disputed."},
-      {t:"Name Imperial Japan’s army; don’t blame a whole people", ok:true, why:"Right. Accountability names who did it; it does not blame people born later or a whole nation."},
-      {t:"Remove all mention of who was responsible", why:"The record shows who did it; hiding the actor is also inaccurate."},
-      {t:"Average the death estimates and report one exact number", why:"Estimates that count different things can’t be averaged. Give the range and the sources."}]}
+      {t:"Say that the massacre is disputed by historians and may not have happened at all", why:"Historians agree that a mass atrocity took place. They only disagree about the number of dead."},
+      {t:"Name Imperial Japan’s army; don’t blame a whole people", ok:true, why:"You can say who did it without blaming a whole nation or people who were born later."},
+      {t:"Remove all mention of who was responsible", why:"The record shows who did it. If you hide that, your text isn’t accurate either."},
+      {t:"Average the death estimates and report one exact number", why:"The estimates count different things, so you can’t average them. Give the range and the sources."}]}
   ],
   codex:[
 {
@@ -3087,20 +3087,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "The state plan that set how much each factory had to make",
-   "why": "That was part of the command economy."
+   "why": "That plan was part of the command economy."
   },
   {
    "t": "Banned texts copied and shared by hand",
    "ok": true,
-   "why": "Correct. People typed or copied them and passed them to friends."
+   "why": "People typed or copied the texts and passed them on to friends."
   },
   {
    "t": "A shop where party officials could buy goods that others could not",
-   "why": "Such shops existed, but that is not what the word means."
+   "why": "Shops like this existed, but the word *samizdat* means something else."
   },
   {
    "t": "A permit that a citizen needed before a trip to the West",
-   "why": "Permission to travel was needed, but *samizdat* means “self-published” texts."
+   "why": "People did need permission to travel, but *samizdat* means “self-published” texts."
   }
  ]
 },
@@ -3112,7 +3112,7 @@ ICA.addUnit({
  "options": [
   {
    "t": "It opened its border so that East Germans could reach Austria",
-   "why": "Hungary’s government did that."
+   "why": "It was Hungary’s government that did that."
   },
   {
    "t": "It closed every mosque and church in the country",
@@ -3120,12 +3120,12 @@ ICA.addUnit({
   },
   {
    "t": "It gave Turks back the names that it had taken from them",
-   "why": "People won back that right only after Zhivkov had lost power."
+   "why": "People only won that right back after Zhivkov had lost power."
   },
   {
    "t": "It drove more than 300,000 people into Türkiye",
    "ok": true,
-   "why": "Correct. Most of them were Turks who had been forced to change their names a few years earlier."
+   "why": "Most of them were Turks who had been forced to change their names a few years earlier."
   }
  ]
 },
@@ -3138,19 +3138,19 @@ ICA.addUnit({
   {
    "t": "It fell by half, and by 2024 it was 20% above its 1990 level",
    "ok": true,
-   "why": "Correct. 10,000 is half of 20,000, and 24,000 is 4,000 (20%) more than 20,000."
+   "why": "10,000 is half of 20,000. And 24,000 is 4,000 more than 20,000, which is 20%."
   },
   {
    "t": "It fell by 100%, because the number for 1990 is twice the number for 1995",
-   "why": "A fall of 100% would leave nothing. The fall is 10,000 ÷ 20,000, or 50%."
+   "why": "If it had fallen by 100%, nothing would be left. The fall is 10,000 ÷ 20,000, or 50%."
   },
   {
    "t": "It rose by 240% between 1990 and 2024",
-   "why": "24,000 is 240% of the 1995 figure, not the rise from 1990."
+   "why": "24,000 is 240% of the figure for 1995. That isn’t the rise from 1990."
   },
   {
    "t": "Every person in the country was 20% richer in 2024 than in 1990",
-   "why": "GDP per person is an average. It does not show how income is shared."
+   "why": "GDP per person is an average, so it doesn’t show how income is shared."
   }
  ]
 },
@@ -3166,12 +3166,12 @@ ICA.addUnit({
   },
   {
    "t": "Karabakh in December 2026",
-   "why": "Azerbaijan controls Karabakh. The Armenian authorities there no longer exist."
+   "why": "Azerbaijan controls Karabakh, and the Armenian authorities there no longer exist."
   },
   {
    "t": "Transnistria",
    "ok": true,
-   "why": "Correct. It has run itself since the war of 1992, but no UN member recognizes it."
+   "why": "Transnistria has run itself since the war of 1992, but no UN member recognizes it."
   },
   {
    "t": "Estonia",
@@ -3187,20 +3187,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "That the second study is right, because newer research always replaces older research",
-   "why": "A newer study is not automatically better. The methods need to be compared."
+   "why": "A newer study isn’t automatically better. You need to compare the methods."
   },
   {
    "t": "That the link is disputed, and why the studies differ",
    "ok": true,
-   "why": "Correct. The disagreement and its reason, the coding of the data, are both useful to a reader."
+   "why": "It helps readers to know that the studies disagree, and also why: they coded the data differently."
   },
   {
    "t": "That nothing can be known about why death rates rose in the 1990s",
-   "why": "Other causes, such as alcohol and heart disease, are supported by many studies."
+   "why": "Many studies do support other causes, such as alcohol and heart disease."
   },
   {
    "t": "That privatization caused the deaths, because the first study was in a famous journal",
-   "why": "A famous journal does not settle a question. Other researchers tested the claim."
+   "why": "A claim isn’t proved because it appeared in a famous journal. Other researchers tested this one."
   }
  ]
 },
@@ -3212,20 +3212,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "Speeches by party leaders about the success of the five-year plan",
-   "why": "Leaders had a reason to describe success."
+   "why": "The leaders had a reason to describe the plan as a success."
   },
   {
    "t": "One long interview with a person who was jailed for political reasons",
-   "why": "This is valuable evidence of repression, but one person can’t show how most people lived."
+   "why": "The interview is valuable evidence of repression, but one person can’t show how most people lived."
   },
   {
    "t": "Recent social media posts with photos of toys and sweets from the period",
-   "why": "They show what people like to remember now, more than how most people lived then."
+   "why": "The posts show what people like to remember today. They tell you less about how most people lived then."
   },
   {
    "t": "Housing records, health statistics and interviews with several kinds of people",
    "ok": true,
-   "why": "Correct. Different kinds of evidence can confirm or correct each other."
+   "why": "When you have different kinds of evidence, they can confirm or correct each other."
   }
  ]
 },
@@ -3237,16 +3237,16 @@ ICA.addUnit({
  "options": [
   {
    "t": "D. A. Henderson, of the United States",
-   "why": "Henderson led the larger program from Geneva, but the proposal came earlier from someone else."
+   "why": "Henderson led the larger program from Geneva, but somebody else had made the proposal earlier."
   },
   {
    "t": "Viktor Zhdanov, of the Soviet Union",
    "ok": true,
-   "why": "Correct. He was the Soviet deputy health minister."
+   "why": "Zhdanov was the Soviet deputy health minister."
   },
   {
    "t": "Jonas Salk, of the United States",
-   "why": "Salk developed a polio vaccine."
+   "why": "Salk is known for developing a polio vaccine."
   },
   {
    "t": "Ali Maow Maalin, of Somalia",
@@ -3262,20 +3262,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "It treats infections caused by viruses, such as flu",
-   "why": "Antibiotics do not work on viruses."
+   "why": "Antibiotics don’t work on viruses."
   },
   {
    "t": "It teaches the body to fight a disease in advance",
-   "why": "That describes a vaccine."
+   "why": "A vaccine does that, not an antibiotic."
   },
   {
    "t": "It removes germs from a city’s drinking water",
-   "why": "Filters and chemicals do that. An antibiotic is a medicine."
+   "why": "Cities use filters and chemicals for that. An antibiotic is a medicine."
   },
   {
    "t": "It treats infections caused by bacteria",
    "ok": true,
-   "why": "Correct. Penicillin is one example."
+   "why": "Penicillin, for example, is an antibiotic that kills bacteria."
   }
  ]
 },
@@ -3288,19 +3288,19 @@ ICA.addUnit({
   {
    "t": "Vaccinate the people around the sick person and look for more cases",
    "ok": true,
-   "why": "Correct. This is surveillance and containment. It works even when there is not enough vaccine for everyone."
+   "why": "This method is called surveillance and containment. It works even when there isn’t enough vaccine for everyone."
   },
   {
    "t": "Wait until there are 80,000 doses, so that everyone is treated equally",
-   "why": "Waiting gives the disease time to spread."
+   "why": "If the team waits, the disease has time to spread."
   },
   {
    "t": "Send one dose to each village in the district, so that every village has some protection",
-   "why": "Doses spread thinly would not stop the outbreak where it is."
+   "why": "If the team spreads the doses this thinly, it won’t stop the outbreak where it is."
   },
   {
    "t": "Give all the doses to the sick person’s doctor to use as a cure",
-   "why": "A vaccine is mainly for prevention. It is not a cure to give in many doses."
+   "why": "A vaccine is mainly for prevention. You can’t cure a sick person by giving them many doses."
   }
  ]
 },
@@ -3312,20 +3312,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "Newspapers were banned after the republic was founded",
-   "why": "Newspapers went on. They were printed in a different alphabet."
+   "why": "People could still buy newspapers, but they were printed in a different alphabet."
   },
   {
    "t": "The army had closed the schools for adults",
-   "why": "The state opened Nation’s Schools for adults at this time."
+   "why": "The state did the opposite. It opened Nation’s Schools for adults at this time."
   },
   {
    "t": "A 1928 law had changed the alphabet",
    "ok": true,
-   "why": "Correct. Latin letters replaced Arabic ones, so skilled readers had to learn again."
+   "why": "Latin letters replaced the Arabic ones, so even skilled readers had to learn to read again."
   },
   {
    "t": "Turkish had been replaced by another language in schools",
-   "why": "The language was still Turkish. The letters changed."
+   "why": "The language was still Turkish, but it was written with different letters."
   }
  ]
 },
@@ -3337,20 +3337,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "The vaccine had never worked, and the low figures of the 1970s were false",
-   "why": "Mass vaccination had cut cases sharply, and it later ended the epidemic too."
+   "why": "The vaccine did work. Mass vaccination had cut the number of cases sharply, and later it ended the epidemic too."
   },
   {
    "t": "Gaps in vaccination, adults without protection, a broken supply system and migration came together",
    "ok": true,
-   "why": "Correct. The researchers name several causes that acted at the same time."
+   "why": "The researchers name several causes that acted at the same time."
   },
   {
    "t": "Tajikistan’s civil war alone caused the epidemic in all fifteen countries",
-   "why": "The war helped spread it in Central Asia. But about three quarters of the cases were in Russia."
+   "why": "The war helped to spread the disease in Central Asia, but about three quarters of the cases were in Russia."
   },
   {
    "t": "Doctors started to count cases for the first time after 1991",
-   "why": "Cases were counted before 1991. That is how we know the figure for 1976."
+   "why": "Doctors already counted cases before 1991. That’s how we know the figure for 1976."
   }
  ]
 },
@@ -3363,381 +3363,381 @@ ICA.addUnit({
   {
    "t": "A slower fall is still a fall, so deaths are lower than before",
    "ok": true,
-   "why": "Correct. The number is still going down, but less quickly. That is a serious warning, but it is not a rise."
+   "why": "The number of deaths is still going down, only less quickly. That’s a serious warning, but it doesn’t mean that deaths are rising."
   },
   {
    "t": "The figure of 60% means that child deaths have fallen by 60%",
-   "why": "The 60% describes the change in speed, not the change in deaths."
+   "why": "The 60% tells you how much slower the fall has become, not how far deaths have fallen."
   },
   {
    "t": "Child deaths cannot be counted, so no headline about them can be right",
-   "why": "They are estimated from surveys and records. The estimates have limits, but they are useful."
+   "why": "Experts estimate child deaths from surveys and records. The estimates have limits, but they’re useful."
   },
   {
    "t": "Headlines about health always make things look worse than they are, so she should ignore them",
-   "why": "She should read the figure with care, not ignore it."
+   "why": "Priya should read the figure with care, but she shouldn’t ignore it."
   }
  ]
 },
     {id:"e2u12-q01", lesson:"e2u12-l1", level:1, q:"What did Eric Hobsbawm mean by the “short twentieth century”?", options:[
-      {t:"The years 1900 to 1950, when most change happened", why:"Hobsbawm’s period is 1914–1991, not 1900–1950."},
-      {t:"1914 to 1991, from the First World War to the end of the Soviet Union", ok:true, why:"Correct. His book *The Age of Extremes* (1994) used these dates. It is a label for thinking, not a fixed fact."},
-      {t:"A century that historians agree was shorter than 100 calendar years, unlike other centuries", why:"Calendar centuries are always 100 years. The label groups events, and other historians use other dates."},
-      {t:"The period after 1991, when change became faster", why:"For Hobsbawm, 1991 was the end of the short century, not its start."}]},
+      {t:"The years 1900 to 1950, when most change happened", why:"Hobsbawm’s period runs from 1914 to 1991, not from 1900 to 1950."},
+      {t:"1914 to 1991, from the First World War to the end of the Soviet Union", ok:true, why:"Hobsbawm used these dates in his book *The Age of Extremes* (1994). They’re a way of thinking about the century, not a fixed fact."},
+      {t:"A century that historians agree was shorter than 100 calendar years, unlike other centuries", why:"A calendar century always has 100 years. Hobsbawm’s label groups events, and other historians use other dates."},
+      {t:"The period after 1991, when change became faster", why:"For Hobsbawm, the short century ended in 1991. It didn’t start then."}]},
     {id:"e2u12-q02", lesson:"e2u12-l1", level:1, q:"Which of these is a **short-term** cause of the First World War?", options:[
-      {t:"Imperial rivalry over colonies and trade", why:"This built up over decades: a long-term cause."},
-      {t:"The growth of large armies and attack plans", why:"Militarism grew over many years: a long-term cause."},
-      {t:"Austria-Hungary’s ultimatum to Serbia in July 1914", ok:true, why:"Correct. It was a decision made during the July Crisis, weeks before the war."},
-      {t:"The division of Europe into two alliance groups", why:"The alliances formed over decades: a long-term cause."}]},
+      {t:"Imperial rivalry over colonies and trade", why:"The rivalry built up over decades, so it’s a long-term cause."},
+      {t:"The growth of large armies and attack plans", why:"Militarism grew over many years, so it’s a long-term cause."},
+      {t:"Austria-Hungary’s ultimatum to Serbia in July 1914", ok:true, why:"Austria-Hungary made this decision during the July Crisis, shortly before the war."},
+      {t:"The division of Europe into two alliance groups", why:"The alliances formed over decades, so they’re a long-term cause."}]},
     {id:"e2u12-q03", lesson:"e2u12-l1", level:2, q:"Kofi reads: “The alliance system caused the First World War.” What is the main weakness of this sentence?", options:[
-      {t:"It hides the decisions of specific governments in July 1914", ok:true, why:"Correct. Alliances made war more likely, but rulers and ministers in Vienna, Berlin, St. Petersburg and other capitals chose their actions."},
-      {t:"Alliances did not exist in 1914", why:"They did: France, Russia and Britain on one side, Germany and Austria-Hungary on the other."},
-      {t:"It should say the war was caused only by the assassination", why:"The assassination was the trigger. Saying it was the only cause is a different mistake."},
-      {t:"Historians agree that alliances had nothing to do with the war", why:"Historians count alliances among the long-term causes."}]},
+      {t:"It hides the decisions of specific governments in July 1914", ok:true, why:"The alliances made war more likely. But rulers and ministers in Vienna, Berlin, St. Petersburg and other capitals chose what to do."},
+      {t:"Alliances did not exist in 1914", why:"There were alliances in 1914, with France, Russia and Britain on one side and Germany and Austria-Hungary on the other."},
+      {t:"It should say the war was caused only by the assassination", why:"The assassination was the trigger. If you call it the only cause, you make a different mistake."},
+      {t:"Historians agree that alliances had nothing to do with the war", why:"Historians say that the alliances were one of the long-term causes."}]},
     {id:"e2u12-q04", lesson:"e2u12-l1", level:2, q:"Why did the First World War reach Africa, Asia and the Pacific?", options:[
-      {t:"Because the League of Nations sent troops to every continent", why:"The League began in 1920, after the war."},
-      {t:"Because the fighting states ruled colonies around the world", ok:true, why:"Correct. Empires fought each other’s colonies and recruited people and resources from their own."},
-      {t:"Because Africa and Asia declared war on Europe in 1914", why:"Colonies did not choose to enter the war; their rulers took them in."},
-      {t:"Because the influenza pandemic began the fighting", why:"The pandemic came in 1918–19 and did not start any fighting."}]},
+      {t:"Because the League of Nations sent troops to every continent", why:"The League of Nations began in 1920, after the war."},
+      {t:"Because the fighting states ruled colonies around the world", ok:true, why:"The empires attacked each other’s colonies. They also took people and resources from their own."},
+      {t:"Because Africa and Asia declared war on Europe in 1914", why:"The colonies didn’t choose to enter the war. Their rulers took them into it."},
+      {t:"Because the influenza pandemic began the fighting", why:"The pandemic came in 1918–19 and didn’t start any fighting."}]},
     {id:"e2u12-q05", lesson:"e2u12-l1", level:3, q:"A museum display says: “Many carriers died in East Africa.” Using the lesson, what would make this sentence more accurate?", options:[
-      {t:"Removing it, since carriers were not part of the war", why:"Carriers were essential to the campaign, and many died."},
-      {t:"Saying exactly 105,000 carriers died, since that figure is certain", why:"No figure is certain. For British forces alone, historians’ estimates range from about 88,000 to more than 110,000 deaths, mostly carriers, because records were poor."},
-      {t:"Saying the carriers chose freely and knew the risks", why:"Many carriers were forced to serve. This would hide who was responsible."},
-      {t:"Naming who forced them to serve and giving a sourced estimate", ok:true, why:"Correct. Colonial armies recruited many carriers by force. On the British side alone, historians estimate that about 88,000 (Hay and Burke) to more than 110,000 (Hodges) soldiers and carriers died, mostly carriers."}]},
+      {t:"Removing it, since carriers were not part of the war", why:"The campaign couldn’t have been fought without the carriers, and many of them died."},
+      {t:"Saying exactly 105,000 carriers died, since that figure is certain", why:"No figure is certain, because records were poor. For British forces alone, historians’ estimates range from about 88,000 to more than 110,000 deaths, mostly carriers."},
+      {t:"Saying the carriers chose freely and knew the risks", why:"Many carriers were forced to serve, so this would hide who was responsible."},
+      {t:"Naming who forced them to serve and giving a sourced estimate", ok:true, why:"Colonial armies recruited many carriers by force. On the British side alone, historians estimate that about 88,000 (Hay and Burke) to more than 110,000 (Hodges) soldiers and carriers died, mostly carriers."}]},
     {id:"e2u12-q06", lesson:"e2u12-l1", level:3, q:"In 1919, protests broke out in Korea, China and Egypt. Which link to the war does the lesson give?", options:[
-      {t:"Wilson spoke of self-determination, but the peace mostly applied it to Europe", ok:true, why:"Correct. Many people in colonies felt the promise was broken, and protest movements followed."},
-      {t:"These countries had lost the war and had to pay reparations", why:"The lesson does not say this; the protests were about rule by others."},
-      {t:"The League of Nations had ordered new elections there", why:"The League did not order elections in these places."},
-      {t:"The influenza pandemic had ended colonial rule there", why:"The pandemic did not end colonial rule anywhere."}]},
+      {t:"Wilson spoke of self-determination, but the peace mostly applied it to Europe", ok:true, why:"Many people in the colonies felt that this promise had been broken, and protest movements followed."},
+      {t:"These countries had lost the war and had to pay reparations", why:"The lesson doesn’t say this. People protested because others ruled their countries."},
+      {t:"The League of Nations had ordered new elections there", why:"The League didn’t order elections in any of these places."},
+      {t:"The influenza pandemic had ended colonial rule there", why:"The pandemic didn’t end colonial rule anywhere."}]},
     {id:"e2u12-q07", lesson:"e2u12-l2", level:1, q:"Which party, led by Lenin, took power in Russia in October 1917?", options:[
-      {t:"The Provisional Government", why:"This government ruled from February to October 1917. The Bolsheviks threw it out."},
-      {t:"The Bolsheviks", ok:true, why:"Correct. Lenin’s communist party seized power in Petrograd."},
-      {t:"The Whites", why:"The Whites were the anti-communist forces that fought the Bolsheviks in the civil war."},
+      {t:"The Provisional Government", why:"The Provisional Government ruled from February to October 1917. Then Lenin’s party threw it out."},
+      {t:"The Bolsheviks", ok:true, why:"The Bolsheviks were Lenin’s communist party, and they seized power in Petrograd."},
+      {t:"The Whites", why:"The Whites were against communism and fought Lenin’s party in the civil war."},
       {t:"The Fascist Party", why:"The Fascist Party was Mussolini’s party in Italy."}]},
     {id:"e2u12-q08", lesson:"e2u12-l2", level:1, q:"Which feature was at the center of Nazism but not of Italian fascism at its start?", options:[
-      {t:"A single party with one leader", why:"Both had one party and one leader."},
-      {t:"Opposition to communism", why:"Both were strongly anti-communist."},
-      {t:"A racist worldview with Jews as the main enemy", ok:true, why:"Correct. Race and antisemitism were at the center of Nazism from the start."},
-      {t:"Violence against political opponents", why:"Both used party militias and violence against opponents."}]},
+      {t:"A single party with one leader", why:"Both movements had a single party and a single leader."},
+      {t:"Opposition to communism", why:"Both movements were strongly against communism."},
+      {t:"A racist worldview with Jews as the main enemy", ok:true, why:"Race and hatred of Jews were at the center of Nazism from the start."},
+      {t:"Violence against political opponents", why:"Both movements had party militias and used violence against their opponents."}]},
     {id:"e2u12-q09", lesson:"e2u12-l2", level:2, q:"Why do the Bolshevik revolution’s two common dates (October 25 and November 7, 1917) refer to the same day?", options:[
-      {t:"The revolution lasted 13 days", why:"The seizure of power in Petrograd took place over about one day."},
-      {t:"Russia used the Julian calendar, then 13 days behind", ok:true, why:"Correct. Russia changed calendars in early 1918."},
-      {t:"Soviet historians changed the date for political reasons", why:"The difference comes from the two calendars, not from a political choice."},
-      {t:"News of the event took two weeks to reach Europe", why:"The difference is a calendar difference, not a delay in news."}]},
+      {t:"The revolution lasted 13 days", why:"The Bolsheviks seized power in Petrograd within about one day."},
+      {t:"Russia used the Julian calendar, then 13 days behind", ok:true, why:"Russia changed to the other calendar in early 1918."},
+      {t:"Soviet historians changed the date for political reasons", why:"The two dates come from two calendars, not from a political choice."},
+      {t:"News of the event took two weeks to reach Europe", why:"The two dates come from two calendars. It has nothing to do with how fast the news traveled."}]},
     {id:"e2u12-q10", lesson:"e2u12-l2", level:2, q:"Hiroshi writes: “The Soviet Union brought free education and fast industrial growth.” How could he make his paragraph fair and complete?", options:[
-      {t:"Delete the sentence, because nothing positive should be said about the Soviet Union", why:"Supporters’ aims and real achievements help explain its support. Removing them is not more accurate."},
-      {t:"Add the documented costs of Stalin’s rule, naming the government responsible", ok:true, why:"Correct. A fair account gives aims and results: collectivization, the 1932–33 famine, the Gulag and the Great Terror."},
-      {t:"Add that the costs were caused by bad weather", why:"Historians agree that the famine’s main cause was government policy."},
-      {t:"Add that every country did the same at the time", why:"This avoids the question and is not accurate."}]},
+      {t:"Delete the sentence, because nothing positive should be said about the Soviet Union", why:"If you know what the Soviet Union aimed for and achieved, you understand better why people supported it. The paragraph doesn’t get more accurate without that."},
+      {t:"Add the documented costs of Stalin’s rule, naming the government responsible", ok:true, why:"A fair account gives both the aims and the results. These include collectivization, the 1932–33 famine, the Gulag and the Great Terror."},
+      {t:"Add that the costs were caused by bad weather", why:"Historians agree that government policy was the main cause of the famine."},
+      {t:"Add that every country did the same at the time", why:"This avoids the question, and it isn’t accurate either."}]},
     {id:"e2u12-q11", lesson:"e2u12-l2", level:3, q:"A student writes: “Hitler took power by force in a coup in 1933.” Which correction is most accurate?", options:[
-      {t:"Hitler was elected president by a majority of Germans in 1933", why:"He was not elected president; he was appointed chancellor."},
-      {t:"Hitler only came to power after the Second World War began in Europe in 1939", why:"He became chancellor in January 1933, more than six years before the war."},
-      {t:"Hitler shared power with other parties until 1945", why:"His government banned other parties within months of taking office."},
-      {t:"Hitler was made chancellor by legal means, then used the job to end democracy", ok:true, why:"Correct. He was appointed on January 30, 1933, and his government soon banned other parties and opened camps for opponents."}]},
+      {t:"Hitler was elected president by a majority of Germans in 1933", why:"Hitler wasn’t elected president. He was appointed chancellor."},
+      {t:"Hitler only came to power after the Second World War began in Europe in 1939", why:"Hitler became chancellor in January 1933, more than six years before the war."},
+      {t:"Hitler shared power with other parties until 1945", why:"Hitler’s government banned the other parties within months of taking office."},
+      {t:"Hitler was made chancellor by legal means, then used the job to end democracy", ok:true, why:"Hitler was appointed on January 30, 1933. His government soon banned other parties and opened camps for its opponents."}]},
     {id:"e2u12-q12", lesson:"e2u12-l2", level:3, q:"A news article says: “Historians agree the Holodomor was a genocide.” Based on the lesson, what is more accurate?", options:[
-      {t:"Historians agree the famine never happened", why:"The famine is well documented. Denying it is not a scholarly position."},
-      {t:"Stalin’s policies caused it; some debate if it legally fits genocide", ok:true, why:"Correct. Ukraine and other states recognize it as genocide, and Russia’s government rejects that view."},
+      {t:"Historians agree the famine never happened", why:"The famine is well documented, and denying it isn’t a scholarly position."},
+      {t:"Stalin’s policies caused it; some debate if it legally fits genocide", ok:true, why:"Ukraine and other states recognize the famine as genocide. Russia’s government rejects that view."},
       {t:"Historians agree it was caused mainly by bad weather and poor harvests, not by any government policy", why:"Historians agree that government policy was the main cause."},
-      {t:"Historians agree it affected only Russia, not Ukraine", why:"Ukraine was among the worst-hit regions."}]},
+      {t:"Historians agree it affected only Russia, not Ukraine", why:"Ukraine was one of the regions that were hit worst."}]},
     {id:"e2u12-q13", lesson:"e2u12-l3", level:1, q:"In which year did share prices crash on the New York stock market, at the start of the Great Depression?", options:[
-      {t:"1914", why:"1914 is when the First World War began."},
-      {t:"1923", why:"1923 was a year of hyperinflation in Germany, not the crash."},
-      {t:"1929", ok:true, why:"Correct. Prices crashed in October 1929."},
+      {t:"1914", why:"1914 is the year when the First World War began."},
+      {t:"1923", why:"In 1923 Germany had hyperinflation, but the crash came later."},
+      {t:"1929", ok:true, why:"Share prices crashed in October 1929."},
       {t:"1933", why:"By 1933 the Depression had already reached its worst point in many countries."}]},
     {id:"e2u12-q14", lesson:"e2u12-l3", level:1, q:"How did the gold standard help spread the Depression?", options:[
-      {t:"It kept interest rates high to protect gold", ok:true, why:"Correct. Tight money in one country was passed on to others."},
-      {t:"It made countries print far too much money to pay their debts", why:"The gold standard limited how much money countries could create."},
-      {t:"It banned all trade between countries", why:"The gold standard was about currencies, not a ban on trade."},
-      {t:"It only applied to the United States", why:"Many countries tied their currencies to gold."}]},
+      {t:"It kept interest rates high to protect gold", ok:true, why:"High interest rates made money hard to borrow, and this was passed on from one country to the next."},
+      {t:"It made countries print far too much money to pay their debts", why:"The gold standard did the opposite. It limited how much money a country could create."},
+      {t:"It banned all trade between countries", why:"The gold standard was about currencies, and it didn’t ban trade."},
+      {t:"It only applied to the United States", why:"Many countries tied their currencies to gold, not only the United States."}]},
     {id:"e2u12-q15", lesson:"e2u12-l3", level:2, q:"Which group was hit hardest by falling export prices in the early 1930s?", options:[
-      {t:"Stockbrokers in New York", why:"They were hit by the crash, but the lesson’s point about export prices concerns producers of crops and raw materials."},
-      {t:"Producers of crops and raw materials", ok:true, why:"Correct. Prices for their goods collapsed, even though they had no link to the stock market."},
-      {t:"Governments that had left the gold standard", why:"Leaving gold usually helped recovery."},
-      {t:"Nobody, because export prices rose", why:"Export prices for crops and raw materials fell sharply."}]},
+      {t:"Stockbrokers in New York", why:"The crash did hit them. But when the lesson talks about export prices, it means people who produced crops and raw materials."},
+      {t:"Producers of crops and raw materials", ok:true, why:"The prices for what they sold collapsed, although they had no link to the stock market."},
+      {t:"Governments that had left the gold standard", why:"When governments left the gold standard, it usually helped their countries recover."},
+      {t:"Nobody, because export prices rose", why:"The export prices for crops and raw materials fell sharply."}]},
     {id:"e2u12-q16", lesson:"e2u12-l3", level:2, q:"According to Eichengreen and Sachs (1985), which pattern did economic historians find?", options:[
-      {t:"Countries that kept the gold standard longest recovered first, because their money was trusted", why:"The pattern was the opposite."},
-      {t:"Recovery had nothing to do with money or exchange rates", why:"Leaving gold, which changed money and exchange rates, was linked to recovery."},
-      {t:"Countries that left the gold standard earlier usually recovered sooner", ok:true, why:"Correct. Leaving gold allowed lower interest rates and more spending."},
-      {t:"Only countries with fascist governments recovered", why:"Democracies such as Britain and Sweden also recovered after leaving gold."}]},
+      {t:"Countries that kept the gold standard longest recovered first, because their money was trusted", why:"Eichengreen and Sachs found the opposite pattern."},
+      {t:"Recovery had nothing to do with money or exchange rates", why:"When a country left gold, its money and exchange rate changed, and this was linked to recovery."},
+      {t:"Countries that left the gold standard earlier usually recovered sooner", ok:true, why:"Without the link to gold, countries could lower their interest rates and spend more."},
+      {t:"Only countries with fascist governments recovered", why:"Democracies such as Britain and Sweden also recovered after they had left gold."}]},
     {id:"e2u12-q17", lesson:"e2u12-l3", level:3, q:"A party’s vote rises from 10% to 25%. Lena writes, “Its vote rose by 15%.” What is the precise statement?", options:[
-      {t:"15 percentage points, a 150% increase in its share", ok:true, why:"Correct. 25 − 10 = 15 points, and 15 ÷ 10 × 100 = 150%."},
-      {t:"It rose by 15%, which is correct as written, because the two numbers are both percentages", why:"15 is the change in percentage points. The percent change is 150%."},
-      {t:"It rose by 35 percentage points", why:"35 is the sum of the two shares. Subtract them instead."},
-      {t:"It rose by 2.5 percentage points", why:"2.5 is how many times larger the new share is (25 ÷ 10), not the change in points."}]},
+      {t:"15 percentage points, a 150% increase in its share", ok:true, why:"25 − 10 = 15 percentage points, and 15 ÷ 10 × 100 = 150%."},
+      {t:"It rose by 15%, which is correct as written, because the two numbers are both percentages", why:"The share rose by 15 percentage points. As a percent change, that’s 150%."},
+      {t:"It rose by 35 percentage points", why:"You added the two shares: 10 + 25 = 35. Subtract them instead."},
+      {t:"It rose by 2.5 percentage points", why:"You divided: 25 ÷ 10 = 2.5. That tells you how many times larger the new share is, not the change in points."}]},
     {id:"e2u12-q18", lesson:"e2u12-l3", level:3, q:"Which statement about the Depression and the rise of dictatorships fits the evidence in the lesson best?", options:[
       {t:"The Depression made dictatorship unavoidable in every country", why:"Britain, the United States, Sweden and Norway stayed democracies."},
-      {t:"The Depression had no effect on politics", why:"Extremist votes rose sharply, for example in Germany."},
-      {t:"Dictatorships appeared only in countries that avoided the Depression", why:"Germany, where the Nazis rose, was hit very hard."},
-      {t:"It strengthened extremists, but leaders and voters still made the choices", ok:true, why:"Correct. In Germany, conservative politicians chose to make Hitler chancellor in 1933."}]},
+      {t:"The Depression had no effect on politics", why:"Many more people voted for extremists, for example in Germany."},
+      {t:"Dictatorships appeared only in countries that avoided the Depression", why:"The Nazis rose to power in Germany, and the Depression hit Germany very hard."},
+      {t:"It strengthened extremists, but leaders and voters still made the choices", ok:true, why:"In Germany, for example, conservative politicians chose to make Hitler chancellor in 1933."}]},
     {id:"e2u12-q19", lesson:"e2u12-l4", level:1, q:"Which three states launched the wars of aggression that grew into the Second World War?", options:[
-      {t:"Britain, France and the United States", why:"These states fought against the Axis."},
-      {t:"Japan, Italy and Germany", ok:true, why:"Correct: Japan in China, Italy in Ethiopia, Germany in Europe."},
-      {t:"China, Ethiopia and Poland", why:"These states were attacked; they did not launch the wars."},
-      {t:"The Soviet Union, China and Britain", why:"China and Britain were attacked. The Soviet Union did invade eastern Poland in 1939, but it was not one of the three Axis states."}]},
+      {t:"Britain, France and the United States", why:"These three states fought against the Axis."},
+      {t:"Japan, Italy and Germany", ok:true, why:"Japan attacked China, Italy attacked Ethiopia, and Germany attacked its neighbors in Europe."},
+      {t:"China, Ethiopia and Poland", why:"These states were attacked. They didn’t start the wars."},
+      {t:"The Soviet Union, China and Britain", why:"China and Britain were attacked. The Soviet Union did invade eastern Poland in 1939, but it wasn’t one of the three Axis states."}]},
     {id:"e2u12-q20", lesson:"e2u12-l4", level:1, q:"What did the Nazi–Soviet Pact of August 23, 1939, secretly do?", options:[
-      {t:"It divided eastern Europe between the two states", ok:true, why:"Correct. A week later Germany invaded Poland, and the Soviet Union invaded eastern Poland on September 17."},
-      {t:"It ended the war between Japan and China", why:"That war continued until 1945."},
-      {t:"It created the United Nations", why:"The UN was founded in 1945."},
-      {t:"It made Britain and France allies of Germany against Japan", why:"Britain and France declared war on Germany in September 1939."}]},
+      {t:"It divided eastern Europe between the two states", ok:true, why:"A week later Germany invaded Poland, and the Soviet Union invaded eastern Poland on September 17."},
+      {t:"It ended the war between Japan and China", why:"The war between Japan and China continued until 1945."},
+      {t:"It created the United Nations", why:"The UN was founded in 1945, long after this pact."},
+      {t:"It made Britain and France allies of Germany against Japan", why:"Britain and France weren’t Germany’s allies. They declared war on Germany in September 1939."}]},
     {id:"e2u12-q21", lesson:"e2u12-l4", level:2, q:"Which front saw the largest land war in history, according to the lesson?", options:[
-      {t:"The war in North Africa", why:"North Africa was important, but much smaller."},
-      {t:"The fighting in France in 1940", why:"France fell in about six weeks."},
-      {t:"The war between Germany and the Soviet Union from June 1941", ok:true, why:"Correct. It involved millions of soldiers and cost tens of millions of lives."},
-      {t:"The air war over Britain", why:"That was an air war, not a land war."}]},
+      {t:"The war in North Africa", why:"The war in North Africa was important, but it was much smaller."},
+      {t:"The fighting in France in 1940", why:"The fighting in France in 1940 was over after about six weeks."},
+      {t:"The war between Germany and the Soviet Union from June 1941", ok:true, why:"Millions of soldiers fought in this war, and it cost tens of millions of lives."},
+      {t:"The air war over Britain", why:"The fight over Britain took place in the air, and the question asks about a land war."}]},
     {id:"e2u12-q22", lesson:"e2u12-l4", level:2, q:"Japan’s government said it was freeing Asia from Western rule. What does the lesson say about this claim?", options:[
-      {t:"It was true, and Japanese rule was welcomed in every occupied country", why:"Some nationalists worked with Japan at first. But Japanese rule brought forced labor, food seizures and mass killings."},
-      {t:"It was the stated aim, but rule brought forced labor and killings", ok:true, why:"Correct. A fair account gives the claim and the documented practice."},
-      {t:"Japan never made such a claim", why:"Japan presented its empire as a “Greater East Asia Co-Prosperity Sphere”."},
-      {t:"Western colonies had already ended before 1941", why:"Britain, France, the Netherlands and the United States still ruled colonies in Southeast Asia in 1941."}]},
+      {t:"It was true, and Japanese rule was welcomed in every occupied country", why:"Some nationalists did work with Japan at first. But Japanese rule brought forced labor, food seizures and mass killings."},
+      {t:"It was the stated aim, but rule brought forced labor and killings", ok:true, why:"A fair account says what Japan claimed and also what it did, according to the records."},
+      {t:"Japan never made such a claim", why:"Japan did make this claim. It called its empire a “Greater East Asia Co-Prosperity Sphere”."},
+      {t:"Western colonies had already ended before 1941", why:"In 1941 Britain, France, the Netherlands and the United States still ruled colonies in Southeast Asia."}]},
     {id:"e2u12-q23", lesson:"e2u12-l4", level:3, q:"Siosaia reads two figures for the dead at Nanjing: about 40,000 and over 200,000. What should he write?", options:[
-      {t:"The average, 120,000, because it is fairer", why:"Estimates built on different periods, areas and groups can’t be averaged."},
-      {t:"Only the larger figure, because larger figures are always more accurate and more respectful", why:"The size of a figure does not make it accurate. Give the range and the sources."},
-      {t:"Nothing, because historians disagree about whether killings happened", why:"Historians agree that a mass atrocity took place. The disagreement is about the number."},
-      {t:"The range, naming who gives each figure, and that the killings are not in doubt", ok:true, why:"Correct. Hata Ikuhiko gives about 40,000, the Tokyo tribunal over 200,000, and China’s official figure is 300,000."}]},
+      {t:"The average, 120,000, because it is fairer", why:"The estimates cover different periods, areas and groups, so Siosaia can’t average them."},
+      {t:"Only the larger figure, because larger figures are always more accurate and more respectful", why:"A figure isn’t more accurate because it’s larger. Give the range and the sources."},
+      {t:"Nothing, because historians disagree about whether killings happened", why:"Historians agree that a mass atrocity took place. They disagree about the number."},
+      {t:"The range, naming who gives each figure, and that the killings are not in doubt", ok:true, why:"Hata Ikuhiko gives about 40,000, the Tokyo tribunal over 200,000, and China’s official figure is 300,000."}]},
     {id:"e2u12-q24", lesson:"e2u12-l4", level:3, q:"A source gives 10 million battle deaths and 30 million civilian deaths in a war. What share of the dead were civilians?", options:[
-      {t:"75%", ok:true, why:"Correct. 30 ÷ (10 + 30) × 100 = 75%."},
-      {t:"300%", why:"That compares civilians with soldiers (30 ÷ 10), not with the total."},
-      {t:"33%", why:"That is 10 ÷ 30. Divide the civilian figure by the total."},
-      {t:"25%", why:"That is the share of battle deaths."}]},
+      {t:"75%", ok:true, why:"Add both groups to get the total: 10 + 30 = 40 million. Then 30 ÷ 40 × 100 = 75%."},
+      {t:"300%", why:"You compared civilians with soldiers (30 ÷ 10), not with the total."},
+      {t:"33%", why:"You divided 10 by 30. Divide the number of civilians by the total."},
+      {t:"25%", why:"You found the share of battle deaths, but the question asks about civilians."}]},
     {id:"e2u12-q25", lesson:"e2u12-l5", level:1, q:"What does the Hebrew word “Shoah”, another name for the Holocaust, mean?", options:[
-      {t:"Memory", why:"Shoah does not mean memory."},
-      {t:"Catastrophe", ok:true, why:"Correct. The USHMM notes that Shoah is the Hebrew word for catastrophe."},
-      {t:"Resistance", why:"Shoah does not mean resistance."},
-      {t:"Exile", why:"Shoah does not mean exile."}]},
+      {t:"Memory", why:"The word doesn’t mean “memory”."},
+      {t:"Catastrophe", ok:true, why:"The USHMM notes that Shoah is the Hebrew word for catastrophe."},
+      {t:"Resistance", why:"The word doesn’t mean “resistance”."},
+      {t:"Exile", why:"The word doesn’t mean “exile”."}]},
     {id:"e2u12-q26", lesson:"e2u12-l5", level:1, q:"Who created the word “genocide”, and when?", options:[
-      {t:"Hannah Arendt, in 1951", why:"Arendt wrote about totalitarianism in 1951. The word genocide is older."},
-      {t:"The UN General Assembly, in 1948", why:"The UN adopted the Genocide Convention in 1948, using a word created earlier."},
-      {t:"Raphael Lemkin, in 1944", ok:true, why:"Correct. Lemkin, a Polish Jewish lawyer, created it from Greek and Latin roots."},
-      {t:"The Nuremberg tribunal, in 1946", why:"The word was created before the Nuremberg trials."}]},
+      {t:"Hannah Arendt, in 1951", why:"In 1951 Arendt wrote about totalitarianism. The word “genocide” is older than that."},
+      {t:"The UN General Assembly, in 1948", why:"The UN adopted the Genocide Convention in 1948, but it used a word that somebody had created earlier."},
+      {t:"Raphael Lemkin, in 1944", ok:true, why:"Lemkin was a Polish Jewish lawyer, and he made the word from Greek and Latin roots."},
+      {t:"The Nuremberg tribunal, in 1946", why:"The word already existed before the Nuremberg trials."}]},
     {id:"e2u12-q27", lesson:"e2u12-l5", level:2, q:"Why do historians stress that the Holocaust was “state-sponsored”?", options:[
-      {t:"Because German state bodies organized it", ok:true, why:"Correct. It was not the work of a few individuals; state institutions planned and carried it out."},
-      {t:"Because only foreign states took part", why:"Nazi Germany led it, with help from allies and collaborators."},
-      {t:"Because the state tried to stop it but failed", why:"The state organized it."},
-      {t:"Because it happened only inside Germany’s prewar borders", why:"Most victims were murdered in lands Germany occupied, above all Poland and the Soviet Union."}]},
+      {t:"Because German state bodies organized it", ok:true, why:"The Holocaust wasn’t the work of a few individuals. State institutions planned it and carried it out."},
+      {t:"Because only foreign states took part", why:"Nazi Germany led the Holocaust, with help from allies and collaborators."},
+      {t:"Because the state tried to stop it but failed", why:"The German state didn’t try to stop the Holocaust. It organized it."},
+      {t:"Because it happened only inside Germany’s prewar borders", why:"Most victims were murdered in lands that Germany occupied, above all in Poland and the Soviet Union."}]},
     {id:"e2u12-q28", lesson:"e2u12-l5", level:2, q:"A website says: “Nobody knows how many Jews died, so the figure of six million is invented.” What is the best response?", options:[
-      {t:"Agree, because historians never count victims", why:"Historians have counted carefully, using many kinds of evidence."},
-      {t:"Say it is a fair historical debate with two equal sides, and that both should be taught as equally likely", why:"Denial is not a scholarly debate; the evidence is overwhelming."},
-      {t:"Say it rests on German records, censuses, trials and testimony", ok:true, why:"Correct. The figure rests on many independent sources, including the perpetrators’ own records."},
-      {t:"Say the number does not matter", why:"Accurate numbers matter. They are part of the historical record."}]},
+      {t:"Agree, because historians never count victims", why:"Historians have counted the victims carefully, with many kinds of evidence."},
+      {t:"Say it is a fair historical debate with two equal sides, and that both should be taught as equally likely", why:"People who deny the Holocaust aren’t one side of a scholarly debate. The evidence for it is overwhelming."},
+      {t:"Say it rests on German records, censuses, trials and testimony", ok:true, why:"The figure comes from many independent sources, including the records of the perpetrators themselves."},
+      {t:"Say the number does not matter", why:"Accurate numbers matter, because they’re part of the historical record."}]},
     {id:"e2u12-q29", lesson:"e2u12-l5", level:3, q:"Two historians agree that a government killed hundreds of thousands of people. One calls it genocide; the other calls it a crime against humanity. What is the most likely reason?", options:[
-      {t:"They disagree about whether the killings happened", why:"The scenario says they agree about the facts."},
-      {t:"They disagree about whether the government intended to destroy a group as such", ok:true, why:"Correct. Intent to destroy a national, ethnic, racial or religious group is the legal test for genocide."},
-      {t:"Genocide only applies to killings of more than a million people", why:"The Convention sets no number."},
-      {t:"Crimes against humanity are always less serious than war crimes", why:"That is not the reason; the terms describe different things."}]},
+      {t:"They disagree about whether the killings happened", why:"The question says that both historians agree about the facts."},
+      {t:"They disagree about whether the government intended to destroy a group as such", ok:true, why:"A killing is legally genocide only if someone intended to destroy a national, ethnic, racial or religious group."},
+      {t:"Genocide only applies to killings of more than a million people", why:"The Convention doesn’t set a number."},
+      {t:"Crimes against humanity are always less serious than war crimes", why:"The two terms describe different things, but this isn’t the reason why the historians disagree."}]},
     {id:"e2u12-q30", lesson:"e2u12-l5", level:3, q:"Which sentence follows the lesson’s rules for writing about the genocide in Rwanda?", options:[
-      {t:"“In 1994 the Hutu people killed the Tutsi people.”", why:"This blames a whole people. Many Hutu were killed for opposing the genocide, and some hid Tutsi."},
-      {t:"“In 1994, violence broke out and many people died.”", why:"This hides who organized the killing."},
-      {t:"“In 1994, Hutu extremist leaders organized the killing of at least 500,000 (Human Rights Watch) to more than one million (UN) people, mostly Tutsi.”", ok:true, why:"Correct. It names the actors and gives a sourced range."},
-      {t:"“In 1994, exactly 800,000 Tutsi were killed in Rwanda for no reason, in fighting that nobody planned or ordered.”", why:"It gives an exact figure without a source and hides who organized the killing."}]},
+      {t:"“In 1994 the Hutu people killed the Tutsi people.”", why:"This blames a whole people. Many Hutu were killed because they opposed the genocide, and some hid Tutsi."},
+      {t:"“In 1994, violence broke out and many people died.”", why:"This sentence hides who organized the killing."},
+      {t:"“In 1994, Hutu extremist leaders organized the killing of at least 500,000 (Human Rights Watch) to more than one million (UN) people, mostly Tutsi.”", ok:true, why:"The sentence names who was responsible and gives a range with its sources."},
+      {t:"“In 1994, exactly 800,000 Tutsi were killed in Rwanda for no reason, in fighting that nobody planned or ordered.”", why:"The sentence gives an exact figure without a source, and it hides who organized the killing."}]},
     {id:"e2u12-q31", lesson:"e2u12-l6", level:1, q:"On which date did the United Nations come into existence, now celebrated as UN Day?", options:[
-      {t:"January 1, 1942", why:"That is when 26 Allied states signed the Declaration by United Nations."},
-      {t:"June 26, 1945", why:"That is when the Charter was signed. The UN began once enough states had ratified it."},
-      {t:"October 24, 1945", ok:true, why:"Correct. It is still celebrated as UN Day."},
-      {t:"December 10, 1948", why:"That is when the Universal Declaration of Human Rights was adopted."}]},
+      {t:"January 1, 1942", why:"On that day, 26 Allied states signed the Declaration by United Nations."},
+      {t:"June 26, 1945", why:"The Charter was signed on that day. The UN began later, when enough states had ratified it."},
+      {t:"October 24, 1945", ok:true, why:"The UN began on this day in 1945, and people still celebrate it as UN Day."},
+      {t:"December 10, 1948", why:"The Universal Declaration of Human Rights was adopted on that day."}]},
     {id:"e2u12-q32", lesson:"e2u12-l6", level:1, q:"How many founding members did the United Nations have in 1945?", options:[
       {t:"5", why:"Five is the number of permanent members of the Security Council."},
-      {t:"26", why:"26 states signed the Declaration by United Nations in 1942."},
-      {t:"51", ok:true, why:"Correct: the 50 countries at San Francisco, plus Poland, which signed soon after."},
-      {t:"193", why:"193 is today’s membership, reached in 2011."}]},
+      {t:"26", why:"In 1942, 26 states signed the Declaration by United Nations."},
+      {t:"51", ok:true, why:"There were 50 countries at San Francisco, plus Poland, which signed soon after."},
+      {t:"193", why:"The UN has 193 members today, and it reached that number in 2011."}]},
     {id:"e2u12-q33", lesson:"e2u12-l6", level:2, q:"Why did the UN’s founders give the five permanent members of the Security Council a veto?", options:[
-      {t:"So the great powers would join, sure of not being outvoted", ok:true, why:"Correct. The League had failed partly because some powers stayed out or left."},
-      {t:"They wanted every country, large or small, to have exactly equal power in every decision", why:"Equal votes are the rule in the General Assembly, not the Security Council."},
-      {t:"The veto was added in 1991 after the Cold War", why:"The veto was agreed at Yalta in 1945 and written into the Charter."},
-      {t:"Only these five countries were independent in 1945", why:"There were 51 founding members; many other states were independent."}]},
+      {t:"So the great powers would join, sure of not being outvoted", ok:true, why:"The League had failed partly because some powers stayed out or left, and the founders didn’t want that to happen again."},
+      {t:"They wanted every country, large or small, to have exactly equal power in every decision", why:"Every country has an equal vote in the General Assembly, but not in the Security Council."},
+      {t:"The veto was added in 1991 after the Cold War", why:"The leaders agreed on the veto at Yalta in 1945, and it was written into the Charter."},
+      {t:"Only these five countries were independent in 1945", why:"Many other states were independent too. The UN had 51 founding members."}]},
     {id:"e2u12-q34", lesson:"e2u12-l6", level:2, q:"Which statement about the Universal Declaration of Human Rights is accurate?", options:[
-      {t:"It was a binding treaty from the day it was adopted, with courts to enforce it", why:"It was a declaration. Later treaties made many of its rights binding."},
-      {t:"It was written only by lawyers from Western Europe", why:"Its drafters came from many regions, including China, Lebanon, India, France and the United States."},
-      {t:"It was adopted in Paris in 1948 by the UN General Assembly", ok:true, why:"Correct: December 10, 1948."},
-      {t:"It was part of the Treaty of Versailles", why:"Versailles was signed in 1919; the UDHR came in 1948."}]},
+      {t:"It was a binding treaty from the day it was adopted, with courts to enforce it", why:"The UDHR was only a declaration. Later treaties made many of its rights binding."},
+      {t:"It was written only by lawyers from Western Europe", why:"The people who drafted it came from many regions, including China, Lebanon, India, France and the United States."},
+      {t:"It was adopted in Paris in 1948 by the UN General Assembly", ok:true, why:"The General Assembly adopted it in Paris on December 10, 1948."},
+      {t:"It was part of the Treaty of Versailles", why:"The Treaty of Versailles was signed in 1919, long before the UDHR of 1948."}]},
     {id:"e2u12-q35", lesson:"e2u12-l6", level:3, q:"Amira says: “The UN was founded by all the world’s nations together.” Which fact from the lesson best corrects her?", options:[
-      {t:"The UN was founded in Geneva by European states only, and other regions joined it in the 1990s", why:"It was founded at San Francisco, with members from several continents."},
-      {t:"In 1945 about 750 million people lived under colonial rule", ok:true, why:"Correct. Only four African states were founding members; most of today’s members were then colonies."},
+      {t:"The UN was founded in Geneva by European states only, and other regions joined it in the 1990s", why:"The UN was founded in San Francisco, and its first members came from several continents."},
+      {t:"In 1945 about 750 million people lived under colonial rule", ok:true, why:"Only four African states were founding members. Most of today’s members were still colonies then."},
       {t:"Every member had a veto in 1945", why:"Only the five permanent members had a veto."},
-      {t:"The UN had 193 members from the start", why:"It had 51 members in 1945."}]},
+      {t:"The UN had 193 members from the start", why:"The UN had 51 members in 1945."}]},
     {id:"e2u12-q36", lesson:"e2u12-l6", level:3, q:"A writer says the postwar order “has completely failed” and another says it “has worked perfectly”. Which reply best fits the lesson?", options:[
-      {t:"The first writer is right, because the Security Council has never acted", why:"The Council has acted many times. For example, it has sent peacekeeping missions."},
-      {t:"The second writer is right, because no wars have happened since 1945", why:"Many wars have happened since 1945, though the great powers have not fought each other directly."},
-      {t:"Neither claim is supported; supporters and critics each point to real evidence", ok:true, why:"Correct. Supporters cite no great-power war and UN agencies; critics cite the veto and the 1945 power structure."},
-      {t:"The order ended in 1991, so the question no longer matters", why:"The UN, IMF and World Bank still exist and still shape world politics."}]},
+      {t:"The first writer is right, because the Security Council has never acted", why:"The Council has acted many times. It has sent peacekeeping missions, for example."},
+      {t:"The second writer is right, because no wars have happened since 1945", why:"There have been many wars since 1945, though the great powers haven’t fought each other directly."},
+      {t:"Neither claim is supported; supporters and critics each point to real evidence", ok:true, why:"Supporters point to the UN agencies and to the fact that the great powers haven’t gone to war. Critics point to the veto and a power structure from 1945."},
+      {t:"The order ended in 1991, so the question no longer matters", why:"The UN, the IMF and the World Bank still exist, and they still shape world politics."}]},
     {id:"e2u12-q37", lesson:"e2u12-l7", level:1, q:"Why is 1960 often called the “Year of Africa”?", options:[
       {t:"The Organization of African Unity was founded that year", why:"The OAU was founded in 1963."},
-      {t:"17 new states, most of them in Africa, joined the UN that year", ok:true, why:"Correct. It was the largest single year of new UN members."},
+      {t:"17 new states, most of them in Africa, joined the UN that year", ok:true, why:"The UN never got more new members in a single year."},
       {t:"Every African colony became independent that year", why:"Many colonies became independent later, such as Kenya in 1963 and Mozambique in 1975."},
-      {t:"The first African state joined the UN that year", why:"Egypt, Ethiopia, Liberia and South Africa were founding members in 1945."}]},
+      {t:"The first African state joined the UN that year", why:"Egypt, Ethiopia, Liberia and South Africa were already founding members in 1945."}]},
     {id:"e2u12-q38", lesson:"e2u12-l7", level:1, q:"Which pair became independent on August 14 and 15, 1947?", options:[
-      {t:"Indonesia and the Philippines", why:"The Philippines became independent in 1946 and Indonesia’s independence was recognized in 1949."},
+      {t:"Indonesia and the Philippines", why:"The Philippines became independent in 1946, and Indonesia’s independence was recognized in 1949."},
       {t:"Ghana and Nigeria", why:"Ghana became independent in 1957 and Nigeria in 1960."},
-      {t:"Pakistan and India", ok:true, why:"Correct: Pakistan on August 14 and India on August 15, 1947."},
-      {t:"Burma and Sri Lanka", why:"Both became independent in 1948."}]},
+      {t:"Pakistan and India", ok:true, why:"Pakistan became independent on August 14, 1947, and India on August 15."},
+      {t:"Burma and Sri Lanka", why:"Burma and Sri Lanka both became independent in 1948."}]},
     {id:"e2u12-q39", lesson:"e2u12-l7", level:2, q:"In which kind of colony was independence most likely to come through war, according to the lesson?", options:[
-      {t:"Colonies with few European residents and active elections", why:"These often had negotiated paths, as in Ghana."},
-      {t:"Colonies where many European settlers held land and power", ok:true, why:"Correct. Algeria, Kenya and Rhodesia are examples."},
-      {t:"Colonies that had already joined the UN", why:"Colonies joined the UN only after independence. India and the Philippines were rare exceptions."},
-      {t:"Colonies with no independence movement", why:"Without a movement there would be no struggle; independence came through movements."}]},
+      {t:"Colonies with few European residents and active elections", why:"Colonies like this often reached independence through talks, as Ghana did."},
+      {t:"Colonies where many European settlers held land and power", ok:true, why:"This happened in Algeria, Kenya and Rhodesia, for example."},
+      {t:"Colonies that had already joined the UN", why:"Colonies only joined the UN after independence. India and the Philippines were rare exceptions."},
+      {t:"Colonies with no independence movement", why:"Independence came through movements. If a colony had no movement, there would be no struggle."}]},
     {id:"e2u12-q40", lesson:"e2u12-l7", level:2, q:"Which event in Europe led straight to freedom for Angola, Mozambique and Guinea-Bissau?", options:[
-      {t:"The fall of the Berlin Wall in 1989", why:"These colonies were independent by 1975."},
-      {t:"The founding of the European Economic Community in 1957", why:"Portugal fought its colonial wars for years after 1957."},
+      {t:"The fall of the Berlin Wall in 1989", why:"These colonies were already independent by 1975."},
+      {t:"The founding of the European Economic Community in 1957", why:"Portugal went on fighting its colonial wars for years after 1957."},
       {t:"The end of the Second World War in 1945", why:"Portugal kept these colonies until the mid-1970s."},
-      {t:"The revolution in Lisbon in April 1974", ok:true, why:"Correct. The new Portuguese government ended the colonial wars and withdrew."}]},
+      {t:"The revolution in Lisbon in April 1974", ok:true, why:"The new Portuguese government ended the colonial wars and withdrew."}]},
     {id:"e2u12-q41", lesson:"e2u12-l7", level:3, q:"Rahul writes: “Britain gave India independence in 1947.” Which revision fits what historians argue?", options:[
-      {t:"“After decades of mass protest, India won freedom as a weak Britain left.”", ok:true, why:"Correct. It gives both the push from movements and the decision by Britain, as many historians now do."},
-      {t:"“India took independence in 1947 by defeating the British army in a series of large battles.”", why:"Independence came through mass protest and talks. Britain’s army was not beaten in battle."},
-      {t:"“Britain gave independence because Indians never asked for it.”", why:"Indians organized for self-rule for decades."},
+      {t:"“After decades of mass protest, India won freedom as a weak Britain left.”", ok:true, why:"Rahul now mentions both the pressure from the movements and Britain’s decision, as many historians do."},
+      {t:"“India took independence in 1947 by defeating the British army in a series of large battles.”", why:"Independence came through mass protest and talks. The British army wasn’t beaten in battle."},
+      {t:"“Britain gave independence because Indians never asked for it.”", why:"Indians organized for decades because they wanted to rule themselves."},
       {t:"“India became independent in 1960, the Year of Africa.”", why:"India became independent in 1947."}]},
     {id:"e2u12-q42", lesson:"e2u12-l7", level:3, q:"A regional association had 80 member states, and 20 new states joined. Using the lesson’s method, what share of the final membership are the new members?", options:[
-      {t:"25%", why:"That is 20 ÷ 80: new members compared with the old ones, not with the final total."},
-      {t:"20%", ok:true, why:"Correct. 20 ÷ (80 + 20) × 100 = 20%."},
-      {t:"80%", why:"That is the share of the original members."},
-      {t:"100%", why:"That is the whole membership, not the new members’ share."}]},
+      {t:"25%", why:"You calculated 20 ÷ 80. That compares the new members with the old ones, not with the final total."},
+      {t:"20%", ok:true, why:"The final membership is 80 + 20 = 100 states, and 20 ÷ 100 × 100 = 20%."},
+      {t:"80%", why:"80% is the share of the original members."},
+      {t:"100%", why:"100% would be all the members together, but the question asks only about the new ones."}]},
     {id:"e2u12-q43", lesson:"e2u12-l8", level:1, q:"What was the policy of “containment”?", options:[
-      {t:"The Soviet plan to build the Berlin Wall", why:"The Wall was built by East Germany in 1961. Containment was a US policy."},
-      {t:"The US policy of stopping communism from spreading", ok:true, why:"Correct. It guided US policy through most of the Cold War."},
-      {t:"A UN plan to limit nuclear tests", why:"Test bans came through treaties, not a policy called containment."},
-      {t:"The Non-Aligned Movement’s rule of staying out of blocs", why:"That is non-alignment."}]},
+      {t:"The Soviet plan to build the Berlin Wall", why:"East Germany built the Wall in 1961. Containment was a policy of the United States."},
+      {t:"The US policy of stopping communism from spreading", ok:true, why:"This idea guided US policy through most of the Cold War."},
+      {t:"A UN plan to limit nuclear tests", why:"Nuclear tests were limited by treaties, not by a policy called containment."},
+      {t:"The Non-Aligned Movement’s rule of staying out of blocs", why:"Staying out of the blocs is called non-alignment."}]},
     {id:"e2u12-q44", lesson:"e2u12-l8", level:1, q:"How did the Cuban Missile Crisis of October 1962 end?", options:[
-      {t:"The United States invaded Cuba", why:"There was no invasion. The US promised not to invade."},
-      {t:"A short nuclear war between the superpowers, followed by a peace treaty in 1963", why:"No nuclear weapons were used."},
-      {t:"Cuba left the Soviet bloc", why:"Cuba stayed allied with the Soviet Union."},
-      {t:"The USSR removed its missiles; the US promised not to invade", ok:true, why:"Correct. In secret, the US also agreed to remove missiles from Turkey."}]},
+      {t:"The United States invaded Cuba", why:"The United States didn’t invade Cuba. It promised not to."},
+      {t:"A short nuclear war between the superpowers, followed by a peace treaty in 1963", why:"Nobody used nuclear weapons in the crisis."},
+      {t:"Cuba left the Soviet bloc", why:"Cuba stayed an ally of the Soviet Union."},
+      {t:"The USSR removed its missiles; the US promised not to invade", ok:true, why:"The US also agreed in secret to remove its missiles from Turkey."}]},
     {id:"e2u12-q45", lesson:"e2u12-l8", level:2, q:"What does “mutually assured destruction” mean?", options:[
-      {t:"Both superpowers agreed to destroy their weapons", why:"That would be disarmament. MAD is about deterrence."},
-      {t:"If either side attacked with nuclear weapons, both would be destroyed", ok:true, why:"Correct. This threat was meant to stop either side from attacking."},
+      {t:"Both superpowers agreed to destroy their weapons", why:"If both sides destroyed their weapons, that would be disarmament. MAD is about deterrence."},
+      {t:"If either side attacked with nuclear weapons, both would be destroyed", ok:true, why:"This threat was meant to stop either side from attacking."},
       {t:"Every country could destroy every other country", why:"Only the superpowers had enough weapons for this."},
-      {t:"The UN promised to destroy any country that used nuclear weapons first", why:"The UN made no such promise."}]},
+      {t:"The UN promised to destroy any country that used nuclear weapons first", why:"The UN never made a promise like this."}]},
     {id:"e2u12-q46", lesson:"e2u12-l8", level:2, q:"Why does the lesson say the blocs were “never neat”?", options:[
-      {t:"Because China split from the Soviet Union and many states were non-aligned", ok:true, why:"Correct. Alignments were looser and changed over time."},
-      {t:"Because NATO and the Warsaw Pact had the same members", why:"They were rival alliances with different members."},
-      {t:"Because there were no communist states outside Europe", why:"China, Vietnam, North Korea and Cuba were communist states."},
-      {t:"Because the United States joined the Warsaw Pact", why:"The Warsaw Pact was the Soviet-led alliance."}]},
+      {t:"Because China split from the Soviet Union and many states were non-aligned", ok:true, why:"The groups were looser than they looked, and they changed over time."},
+      {t:"Because NATO and the Warsaw Pact had the same members", why:"NATO and the Warsaw Pact were rival alliances with different members."},
+      {t:"Because there were no communist states outside Europe", why:"China, Vietnam, North Korea and Cuba were all communist states."},
+      {t:"Because the United States joined the Warsaw Pact", why:"The Soviet Union led the Warsaw Pact, and the United States never joined it."}]},
     {id:"e2u12-q47", lesson:"e2u12-l8", level:3, q:"Isabel reads: “The Cold War was a peaceful standoff.” She lives in Guatemala. Which response fits the lesson best?", options:[
-      {t:"It is accurate everywhere, because the superpowers never fought", why:"No direct superpower war is true, but many countries suffered wars and coups."},
-      {t:"It fits Europe, not Guatemala, where the CIA organized a coup in 1954", ok:true, why:"Correct. The Cold War looked very different from different regions."},
-      {t:"It is wrong because the superpowers fought a short nuclear war during the crisis of 1962", why:"No nuclear war happened. The 1962 crisis ended without one."},
+      {t:"It is accurate everywhere, because the superpowers never fought", why:"It’s true that the superpowers never fought each other directly. But many countries suffered wars and coups."},
+      {t:"It fits Europe, not Guatemala, where the CIA organized a coup in 1954", ok:true, why:"The Cold War looked very different in different regions."},
+      {t:"It is wrong because the superpowers fought a short nuclear war during the crisis of 1962", why:"There was no nuclear war. The crisis of 1962 ended without one."},
       {t:"It is accurate, because Latin America was non-aligned", why:"Latin America saw many US interventions and dictatorships."}]},
     {id:"e2u12-q48", lesson:"e2u12-l8", level:3, q:"A source says stockpiles fell from 60,000 warheads to 15,000. What is the percent fall?", options:[
-      {t:"25%", why:"That is the share remaining (15,000 ÷ 60,000)."},
-      {t:"300%", why:"That divides the fall by the new number. Divide by the starting number."},
-      {t:"45%", why:"45 is the fall in thousands, not a percent."},
-      {t:"75%", ok:true, why:"Correct. (60,000 − 15,000) ÷ 60,000 × 100 = 75%."}]},
+      {t:"25%", why:"You found the share that is left: 15,000 ÷ 60,000."},
+      {t:"300%", why:"You divided the fall by the new number. Divide it by the starting number instead."},
+      {t:"45%", why:"45 is the fall in thousands of warheads, not a percentage."},
+      {t:"75%", ok:true, why:"The stockpiles fell by 60,000 − 15,000 = 45,000, and 45,000 ÷ 60,000 × 100 = 75%."}]},
     {id:"e2u12-q49", lesson:"e2u12-l9", level:1, q:"What was apartheid?", options:[
-      {t:"South Africa’s system of racial separation from 1948", ok:true, why:"Correct. It was introduced by the National Party government."},
-      {t:"A UN program to end colonial rule in Africa", why:"The UN condemned apartheid; it was not a UN program."},
-      {t:"A US law banning segregation in schools", why:"That describes *Brown v. Board of Education* (1954), in the United States."},
-      {t:"The name of South Africa’s first democratic election", why:"That election, in 1994, ended apartheid."}]},
+      {t:"South Africa’s system of racial separation from 1948", ok:true, why:"The National Party government introduced it."},
+      {t:"A UN program to end colonial rule in Africa", why:"The UN didn’t run apartheid. It condemned it."},
+      {t:"A US law banning segregation in schools", why:"That describes *Brown v. Board of Education* (1954), a court case in the United States."},
+      {t:"The name of South Africa’s first democratic election", why:"That election was in 1994, and it ended apartheid."}]},
     {id:"e2u12-q50", lesson:"e2u12-l9", level:1, q:"Where and when did the UN’s fourth world conference on women adopt a Platform for Action?", options:[
-      {t:"Mexico City, 1975", why:"That was the first conference."},
-      {t:"Nairobi, 1985", why:"That was the third conference."},
-      {t:"Copenhagen, 1980", why:"That was the second conference."},
-      {t:"Beijing, 1995", ok:true, why:"Correct. 189 countries adopted it."}]},
+      {t:"Mexico City, 1975", why:"The conference in Mexico City was the first one."},
+      {t:"Nairobi, 1985", why:"The conference in Nairobi was the third one."},
+      {t:"Copenhagen, 1980", why:"The conference in Copenhagen was the second one."},
+      {t:"Beijing, 1995", ok:true, why:"In Beijing, 189 countries adopted the Platform for Action."}]},
     {id:"e2u12-q51", lesson:"e2u12-l9", level:2, q:"US women won the vote in 1920. Why does the lesson say many Black women could not use it until after 1965?", options:[
-      {t:"The 1920 law excluded them by name", why:"The law covered all women. The barriers were local rules and violence."},
-      {t:"Local tests, taxes and violence blocked them", ok:true, why:"Correct. The Voting Rights Act of 1965 attacked these barriers."},
-      {t:"They lived in states that had not yet joined the United States in 1920", why:"This is not the reason given in the lesson."},
-      {t:"They chose not to vote", why:"Many tried to vote and were blocked by rules and intimidation."}]},
+      {t:"The 1920 law excluded them by name", why:"The law covered all women. What stopped them were local rules and violence."},
+      {t:"Local tests, taxes and violence blocked them", ok:true, why:"The Voting Rights Act of 1965 was aimed at barriers like these."},
+      {t:"They lived in states that had not yet joined the United States in 1920", why:"The lesson doesn’t give this as the reason."},
+      {t:"They chose not to vote", why:"Many Black women tried to vote, but rules and intimidation stopped them."}]},
     {id:"e2u12-q52", lesson:"e2u12-l9", level:2, q:"After the Sharpeville killings in 1960, what did South Africa’s government do?", options:[
       {t:"It released Nelson Mandela", why:"Mandela was released in 1990, thirty years later."},
-      {t:"It banned the ANC and the Pan Africanist Congress", ok:true, why:"Correct. Both movements then turned to armed struggle."},
-      {t:"It held the first democratic election", why:"That happened in 1994."},
-      {t:"It ended the pass laws at once", why:"The pass laws remained for many more years."}]},
+      {t:"It banned the ANC and the Pan Africanist Congress", ok:true, why:"Both movements then turned to armed struggle."},
+      {t:"It held the first democratic election", why:"The first democratic election was in 1994."},
+      {t:"It ended the pass laws at once", why:"The pass laws stayed for many more years."}]},
     {id:"e2u12-q53", lesson:"e2u12-l9", level:3, q:"A classmate says: “Rights movements only succeed if they get a new law.” Which example from the lesson best challenges this?", options:[
-      {t:"The Civil Rights Act of 1964", why:"This is a new law, so it supports the classmate’s view."},
-      {t:"New Zealand’s Electoral Act of 1893", why:"This is also a law, so it does not challenge the view."},
-      {t:"US women’s vote in 1920, which many Black women could not use until after 1965", ok:true, why:"Correct. It shows that a law on paper did not always change practice; continued struggle was needed."},
-      {t:"Switzerland’s vote for women in 1971", why:"This is another law; it does not show the gap between law and practice."}]},
+      {t:"The Civil Rights Act of 1964", why:"This is a new law, so it supports what your classmate says."},
+      {t:"New Zealand’s Electoral Act of 1893", why:"This is a law too, so it doesn’t challenge what your classmate says."},
+      {t:"US women’s vote in 1920, which many Black women could not use until after 1965", ok:true, why:"These women had the right on paper, but in practice they had to go on fighting for it."},
+      {t:"Switzerland’s vote for women in 1971", why:"This is another law. It doesn’t show the gap between a law and what really happens."}]},
     {id:"e2u12-q54", lesson:"e2u12-l9", level:3, q:"Which sentence describes the Mothers of the Plaza de Mayo accurately and names the actor?", options:[
-      {t:"“They were a group of mothers who protested about prices.”", why:"They protested about their children who had been disappeared."},
-      {t:"“They marched to support Argentina’s military government.”", why:"They marched to demand answers from it."},
-      {t:"“They protested in Mexico City at the UN conference of 1975, asking for equal pay for women.”", why:"They marched in Buenos Aires, from 1977."},
-      {t:"“They marched to demand news of children the junta disappeared.”", ok:true, why:"Correct. It says what they did and who was responsible for the disappearances."}]},
+      {t:"“They were a group of mothers who protested about prices.”", why:"The mothers protested because their children had been disappeared."},
+      {t:"“They marched to support Argentina’s military government.”", why:"The mothers marched to demand answers from the military government."},
+      {t:"“They protested in Mexico City at the UN conference of 1975, asking for equal pay for women.”", why:"The mothers marched in Buenos Aires, from 1977."},
+      {t:"“They marched to demand news of children the junta disappeared.”", ok:true, why:"The sentence says what the mothers did and who made their children disappear."}]},
     {id:"e2u12-q55", lesson:"e2u12-l10", level:1, q:"Which four economies were called the “Four Asian Tigers”?", options:[
-      {t:"Japan, China, India and Indonesia", why:"These are large Asian economies, but not the Four Tigers."},
-      {t:"South Korea, Taiwan, Hong Kong and Singapore", ok:true, why:"Correct. They grew very fast from the 1960s, mainly through exports."},
-      {t:"Malaysia, Thailand, Vietnam and the Philippines", why:"Some of these grew fast later, but they were not the Four Tigers."},
-      {t:"Saudi Arabia, Iran, Iraq and Kuwait", why:"These are oil exporters, not the Four Tigers."}]},
+      {t:"Japan, China, India and Indonesia", why:"These are large Asian economies, but they weren’t called the Four Tigers."},
+      {t:"South Korea, Taiwan, Hong Kong and Singapore", ok:true, why:"These four economies grew very fast from the 1960s, mainly through exports."},
+      {t:"Malaysia, Thailand, Vietnam and the Philippines", why:"Some of these countries grew fast later, but they weren’t the Four Tigers."},
+      {t:"Saudi Arabia, Iran, Iraq and Kuwait", why:"These countries export oil, and they weren’t called the Four Tigers."}]},
     {id:"e2u12-q56", lesson:"e2u12-l10", level:1, q:"What was “stagflation” in the 1970s?", options:[
-      {t:"Fast growth with falling prices", why:"Stagflation is the opposite: slow growth with rising prices."},
-      {t:"Rising prices together with slow growth and rising unemployment", ok:true, why:"Correct. The oil shocks helped cause it in many importing countries."},
-      {t:"A fixed exchange rate system", why:"That describes Bretton Woods."},
-      {t:"A ban on oil exports", why:"That is an embargo, which helped cause stagflation."}]},
+      {t:"Fast growth with falling prices", why:"Stagflation is the opposite. Growth is slow and prices rise."},
+      {t:"Rising prices together with slow growth and rising unemployment", ok:true, why:"The oil shocks helped to cause it in many countries that imported oil."},
+      {t:"A fixed exchange rate system", why:"The system of fixed exchange rates was called Bretton Woods."},
+      {t:"A ban on oil exports", why:"A ban like that is called an embargo, and it helped to cause stagflation."}]},
     {id:"e2u12-q57", lesson:"e2u12-l10", level:2, q:"Why did the debt crisis begin in 1982, according to the lesson?", options:[
-      {t:"Oil prices fell to zero", why:"Oil prices did not fall to zero."},
-      {t:"The World Trade Organization banned new loans", why:"The WTO was founded in 1995 and does not make loans."},
-      {t:"Higher US interest rates made loans costlier", ok:true, why:"Correct. Many countries that had borrowed in the 1970s could not pay."},
-      {t:"China joined the world economy", why:"China’s reforms began in 1978; they did not cause the debt crisis."}]},
+      {t:"Oil prices fell to zero", why:"Oil prices never fell to zero."},
+      {t:"The World Trade Organization banned new loans", why:"The WTO was only founded in 1995, and it doesn’t make loans."},
+      {t:"Higher US interest rates made loans costlier", ok:true, why:"Many countries had borrowed in the 1970s, and now they couldn’t pay."},
+      {t:"China joined the world economy", why:"China’s reforms began in 1978, and they didn’t cause the debt crisis."}]},
     {id:"e2u12-q58", lesson:"e2u12-l10", level:2, q:"What did China’s “reform and opening” from December 1978 include?", options:[
-      {t:"An end to Communist Party rule and free elections", why:"The Party kept full political control."},
-      {t:"Leaving the United Nations", why:"China stayed in the UN."},
-      {t:"Banning all foreign trade", why:"Trade and foreign investment grew."},
-      {t:"Some market prices and Special Economic Zones", ok:true, why:"Correct. Shenzhen became a zone in 1980."}]},
+      {t:"An end to Communist Party rule and free elections", why:"The Communist Party kept full political control."},
+      {t:"Leaving the United Nations", why:"China stayed in the United Nations."},
+      {t:"Banning all foreign trade", why:"Foreign trade and investment grew during the reforms."},
+      {t:"Some market prices and Special Economic Zones", ok:true, why:"Shenzhen, for example, became a Special Economic Zone in 1980."}]},
     {id:"e2u12-q59", lesson:"e2u12-l10", level:3, q:"A headline says: “Rice price up 400%: four times what it was!” The price rose from 2 to 8. What is wrong?", options:[
-      {t:"Nothing; four times larger is a 400% increase", why:"Four times larger is a 300% increase: (8 − 2) ÷ 2 × 100."},
-      {t:"The increase is 300%, not 400%", ok:true, why:"Correct. A 400% increase would take the price from 2 to 10."},
-      {t:"The increase is 600%", why:"6 is the rise in price, not a percentage."},
-      {t:"The increase is 75%", why:"That divides the rise by the new price. Divide by the starting price."}]},
+      {t:"Nothing; four times larger is a 400% increase", why:"If a price is four times what it was, it has risen by 300%: (8 − 2) ÷ 2 × 100."},
+      {t:"The increase is 300%, not 400%", ok:true, why:"With a 400% increase, the price would go from 2 to 10."},
+      {t:"The increase is 600%", why:"The price rose by 6, but that’s an amount, not a percentage."},
+      {t:"The increase is 75%", why:"You divided the rise by the new price. Divide it by the starting price instead."}]},
     {id:"e2u12-q60", lesson:"e2u12-l10", level:3, q:"Two economists argue. One says East Asia grew because of free markets; the other says because of active governments. What does the lesson suggest?", options:[
-      {t:"The first is right, because the World Bank said so in its 1993 report on East Asia", why:"The World Bank stressed markets, but other economists disagree; the lesson presents both."},
-      {t:"The second is right, because markets never help growth", why:"The lesson does not say this; exports and trade mattered too."},
-      {t:"Both views have evidence, and many economists think several causes played a part", ok:true, why:"Correct. The lesson also mentions schooling and land reform."},
-      {t:"Neither matters, because East Asia did not grow fast", why:"It grew very fast from the 1960s."}]},
+      {t:"The first is right, because the World Bank said so in its 1993 report on East Asia", why:"The World Bank stressed markets, but other economists disagree. The lesson presents both views."},
+      {t:"The second is right, because markets never help growth", why:"The lesson doesn’t say this. Exports and trade mattered too."},
+      {t:"Both views have evidence, and many economists think several causes played a part", ok:true, why:"The lesson also mentions schooling and land reform."},
+      {t:"Neither matters, because East Asia did not grow fast", why:"East Asia did grow very fast from the 1960s."}]},
     {id:"e2u12-q61", lesson:"e2u12-l11", level:1, q:"On which date was the Berlin Wall opened?", options:[
-      {t:"August 13, 1961", why:"That is when East Germany began building the Wall."},
-      {t:"November 9, 1989", ok:true, why:"Correct. Germany was reunified less than a year later."},
-      {t:"October 3, 1990", why:"That is the date of German reunification."},
-      {t:"December 26, 1991", why:"That is when the Soviet Union formally ended."}]},
+      {t:"August 13, 1961", why:"On that day, East Germany began to build the Wall."},
+      {t:"November 9, 1989", ok:true, why:"Less than a year later, Germany was reunified."},
+      {t:"October 3, 1990", why:"Germany was reunified on that day."},
+      {t:"December 26, 1991", why:"The Soviet Union formally ended on that day."}]},
     {id:"e2u12-q62", lesson:"e2u12-l11", level:1, q:"Who proposed the World Wide Web in 1989?", options:[
-      {t:"The US Department of Defense", why:"It funded ARPANET in 1969, the start of the internet, not the web."},
-      {t:"Mikhail Gorbachev", why:"Gorbachev was the Soviet leader."},
-      {t:"Tim Berners-Lee, a British scientist at CERN", ok:true, why:"Correct. CERN made the web’s software free for anyone in April 1993."},
-      {t:"The International Telecommunication Union", why:"The ITU measures internet use; it did not invent the web."}]},
+      {t:"The US Department of Defense", why:"The department funded ARPANET in 1969. That was the start of the internet, not of the web."},
+      {t:"Mikhail Gorbachev", why:"Gorbachev was the leader of the Soviet Union."},
+      {t:"Tim Berners-Lee, a British scientist at CERN", ok:true, why:"In April 1993, CERN made the web’s software free for everyone."},
+      {t:"The International Telecommunication Union", why:"The ITU measures how many people use the internet, but it didn’t invent the web."}]},
     {id:"e2u12-q63", lesson:"e2u12-l11", level:2, q:"How was 1989 in China different from 1989 in most of Eastern Europe?", options:[
-      {t:"China’s army crushed protests and the Party kept power", ok:true, why:"Correct. In most of Eastern Europe, communist governments fell without Soviet military force."},
-      {t:"China held free national elections, and the Communist Party lost power to a new party", why:"No free national elections were held in China."},
-      {t:"China joined the Warsaw Pact", why:"China was never in the Warsaw Pact, and the Pact was ending."},
-      {t:"There were no protests in China in 1989", why:"Students and workers protested in Beijing and other cities from April 1989."}]},
+      {t:"China’s army crushed protests and the Party kept power", ok:true, why:"In most of Eastern Europe, communist governments fell, and the Soviet army didn’t step in."},
+      {t:"China held free national elections, and the Communist Party lost power to a new party", why:"China didn’t hold free national elections."},
+      {t:"China joined the Warsaw Pact", why:"China was never in the Warsaw Pact, and the Pact was coming to an end."},
+      {t:"There were no protests in China in 1989", why:"From April 1989, students and workers protested in Beijing and other cities."}]},
     {id:"e2u12-q64", lesson:"e2u12-l11", level:2, q:"How many independent states replaced the Soviet Union in 1991?", options:[
-      {t:"3", why:"Three is the number of Baltic states, which were among the fifteen."},
-      {t:"5", why:"Five is too few."},
-      {t:"15", ok:true, why:"Correct. Russia was the largest."},
-      {t:"51", why:"51 is the number of UN founding members in 1945."}]},
+      {t:"3", why:"Three is the number of Baltic states, and they were only part of the group."},
+      {t:"5", why:"There were more than five new states."},
+      {t:"15", ok:true, why:"Russia was the largest of the fifteen."},
+      {t:"51", why:"51 is the number of countries that founded the UN in 1945."}]},
     {id:"e2u12-q65", lesson:"e2u12-l11", level:3, q:"Olu writes: “The Cold War ended because the United States won the arms race.” What would make this more balanced?", options:[
-      {t:"Remove all mention of the United States", why:"Western pressure is one explanation; removing it is not more balanced."},
-      {t:"Say the Cold War never ended", why:"The Soviet Union dissolved in 1991; the Cold War order ended."},
-      {t:"Add Soviet weakness, Gorbachev’s choices and mass movements", ok:true, why:"Correct. Historians debate the weight of each; most combine several causes."},
-      {t:"Say the Cold War ended mainly because of the internet, which spread news across borders", why:"The web was only proposed in 1989 and was not a cause."}]},
+      {t:"Remove all mention of the United States", why:"Pressure from the West is one explanation. Olu’s text wouldn’t be more balanced without it."},
+      {t:"Say the Cold War never ended", why:"The Soviet Union broke up in 1991, and the Cold War order ended with it."},
+      {t:"Add Soviet weakness, Gorbachev’s choices and mass movements", ok:true, why:"Historians debate how much each of these mattered, and most combine several causes."},
+      {t:"Say the Cold War ended mainly because of the internet, which spread news across borders", why:"The web was only proposed in 1989, and it wasn’t a cause."}]},
     {id:"e2u12-q66", lesson:"e2u12-l11", level:3, q:"Users of a messaging app grew from 50 million to 300 million. Which description is correct?", options:[
-      {t:"A 600% increase", why:"Six times larger is a 500% increase, not 600%."},
-      {t:"A 500% increase, or six times larger", ok:true, why:"Correct. (300 − 50) ÷ 50 × 100 = 500%."},
-      {t:"A 250% increase", why:"250 is the rise in millions, not a percentage."},
-      {t:"An 83% increase", why:"That divides the rise by the new number. Divide by the starting number."}]},
+      {t:"A 600% increase", why:"If something is six times as large, it has grown by 500%, not 600%."},
+      {t:"A 500% increase, or six times larger", ok:true, why:"(300 − 50) ÷ 50 × 100 = 500%, and 300 is six times 50."},
+      {t:"A 250% increase", why:"250 is the rise in millions of users, not a percentage."},
+      {t:"An 83% increase", why:"You divided the rise by the new number. Divide it by the starting number instead."}]},
     {id:"e2u12-q67", lesson:"e2u12-l12", level:1, q:"What did the Organization of African Unity agree about borders in 1964?", options:[
-      {t:"To redraw all borders along ethnic lines", why:"It agreed to keep existing borders, not redraw them."},
-      {t:"To join all African states into one country with a single government", why:"It did not create a single state."},
-      {t:"To respect the borders that existed when members became independent", ok:true, why:"Correct. Most colonial borders were kept."},
-      {t:"To send every border dispute to the International Court of Justice", why:"The OAU did not require this. Its 1964 resolution asked members to respect the borders that existed at independence."}]},
+      {t:"To redraw all borders along ethnic lines", why:"The members didn’t want to redraw the borders. They agreed to keep them."},
+      {t:"To join all African states into one country with a single government", why:"The OAU didn’t turn its members into a single country."},
+      {t:"To respect the borders that existed when members became independent", ok:true, why:"With this decision, most colonial borders stayed as they were."},
+      {t:"To send every border dispute to the International Court of Justice", why:"The OAU didn’t require this. In its 1964 resolution, it asked members to respect the borders that existed at independence."}]},
     {id:"e2u12-q68", lesson:"e2u12-l12", level:1, q:"What does “commemoration” mean?", options:[
-      {t:"Public remembering of the past", ok:true, why:"Correct. Countries often commemorate the same event differently."},
-      {t:"A treaty that ends a war", why:"That is a peace treaty."},
-      {t:"Paying compensation to victims", why:"That is reparations, which can be part of remembrance but is not the same."},
-      {t:"A court case against former leaders, such as the trials held at Nuremberg", why:"That is a trial, such as at Nuremberg or Tokyo."}]},
+      {t:"Public remembering of the past", ok:true, why:"Different countries often commemorate the same event in different ways."},
+      {t:"A treaty that ends a war", why:"A treaty like that is called a peace treaty."},
+      {t:"Paying compensation to victims", why:"Payments like these are called reparations. They can be part of remembering, but the word means something else."},
+      {t:"A court case against former leaders, such as the trials held at Nuremberg", why:"A court case like this is a trial, such as the ones at Nuremberg and Tokyo."}]},
     {id:"e2u12-q69", lesson:"e2u12-l12", level:2, q:"Why does Russia mark the end of the war in Europe on May 9 while much of Western Europe uses May 8?", options:[
-      {t:"Russia surrendered a day later than Germany", why:"Germany surrendered to all the Allies; Russia did not surrender."},
-      {t:"The surrender took effect late on May 8 in Central Europe, already May 9 in Moscow", ok:true, why:"Correct. Time zones produced two dates for one event."},
+      {t:"Russia surrendered a day later than Germany", why:"Germany surrendered to all the Allies. Russia didn’t surrender."},
+      {t:"The surrender took effect late on May 8 in Central Europe, already May 9 in Moscow", ok:true, why:"There was only one surrender, but it has two dates because of the time zones."},
       {t:"Russia uses a different calendar today", why:"Russia has used the Gregorian calendar since 1918."},
-      {t:"The war in Europe ended in August", why:"The war in Asia ended in August; the war in Europe ended in May."}]},
+      {t:"The war in Europe ended in August", why:"The war in Asia ended in August, but the war in Europe ended in May."}]},
     {id:"e2u12-q70", lesson:"e2u12-l12", level:2, q:"Which institution from the 1940s still reflects the balance of power of 1945 most directly?", options:[
-      {t:"The UN General Assembly, where every member has one vote", why:"It grew from 51 to 193 members as new states joined."},
-      {t:"The World Wide Web", why:"The web dates from 1989."},
-      {t:"The Non-Aligned Movement", why:"It was founded in 1961 by states outside the blocs."},
-      {t:"The UN Security Council’s five permanent members", ok:true, why:"Correct. They are the main winners of the Second World War."}]},
+      {t:"The UN General Assembly, where every member has one vote", why:"The General Assembly has changed a lot. It grew from 51 to 193 members as new states joined."},
+      {t:"The World Wide Web", why:"The web isn’t from the 1940s. It dates from 1989."},
+      {t:"The Non-Aligned Movement", why:"The Non-Aligned Movement was founded in 1961, by states outside the blocs."},
+      {t:"The UN Security Council’s five permanent members", ok:true, why:"The five permanent members are the main winners of the Second World War."}]},
     {id:"e2u12-q71", lesson:"e2u12-l12", level:3, q:"A blog says: “Cambodians killed two million of their own people in the 1970s.” How should it be corrected?", options:[
-      {t:"“Nearly two million died under Pol Pot’s Khmer Rouge regime, 1975–79 (USHMM).”", ok:true, why:"Correct. It names the regime responsible instead of blaming a whole people, and cites a source."},
+      {t:"“Nearly two million died under Pol Pot’s Khmer Rouge regime, 1975–79 (USHMM).”", ok:true, why:"The sentence names the regime that was responsible and doesn’t blame a whole people. It also gives a source."},
       {t:"“Nothing happened in Cambodia in the 1970s.”", why:"The deaths under the Khmer Rouge are well documented."},
-      {t:"“Cambodians are a violent people.”", why:"This blames a whole people and is false and harmful."},
-      {t:"“About two million people died in Cambodia in the 1970s from natural causes such as disease and hunger.”", why:"This hides the regime’s responsibility for the deaths."}]},
+      {t:"“Cambodians are a violent people.”", why:"This blames a whole people, and it’s false and harmful."},
+      {t:"“About two million people died in Cambodia in the 1970s from natural causes such as disease and hunger.”", why:"This hides that the regime was responsible for the deaths."}]},
     {id:"e2u12-q72", lesson:"e2u12-l12", level:3, q:"Two textbooks from different countries describe the same war differently. What should a careful reader do first?", options:[
-      {t:"Choose the textbook from their own country, since a country always knows its own history best", why:"Every account has a point of view, including one’s own country’s."},
-      {t:"Reject both, because history is only opinion", why:"Many facts are well documented; accounts differ mostly in meaning and emphasis."},
-      {t:"Separate agreed facts from meanings, and check sources", ok:true, why:"Correct. This uses the habits from the whole History primer."},
-      {t:"Average the two accounts", why:"Accounts can’t be averaged; compare their evidence instead."}]}
+      {t:"Choose the textbook from their own country, since a country always knows its own history best", why:"Every account has a point of view, and that includes the one from your own country."},
+      {t:"Reject both, because history is only opinion", why:"Many facts are well documented. The accounts mostly differ in meaning and emphasis."},
+      {t:"Separate agreed facts from meanings, and check sources", ok:true, why:"You practiced these habits all through the History primer."},
+      {t:"Average the two accounts", why:"You can’t take the average of two accounts. Compare their evidence instead."}]}
   ]
 });

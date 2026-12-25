@@ -154,39 +154,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l1-x1", after:3, type:"sort", q:"Sort each feature: is it found only on screens, or on both paper and screens?", buckets:["Only on screens","On paper and screens"], items:[
-      {t:"A button that looks pressed when you tap it", b:0, why:"Paper can’t react to a touch."},
-      {t:"Text that the reader makes bigger in settings", b:0, why:"Screens let readers change the text size; paper doesn’t."},
-      {t:"A layout that must fit many widths", b:0, why:"A printed page has one size."},
-      {t:"A headline bigger than the body text", b:1, why:"Hierarchy by size works on both."},
-      {t:"Text that needs enough contrast to read", b:1, why:"Contrast matters on paper and on screens."},
-      {t:"A “Loading…” message", b:0, why:"Only something that changes over time can load."}
+      {t:"A button that looks pressed when you tap it", b:0, why:"Paper can’t react when you touch it, so only a button on a screen can look pressed."},
+      {t:"Text that the reader makes bigger in settings", b:0, why:"On a screen, readers can make the text bigger in the settings. The text on paper stays as it is."},
+      {t:"A layout that must fit many widths", b:0, why:"A printed page has one size, but a screen can be narrow or wide."},
+      {t:"A headline bigger than the body text", b:1, why:"A bigger headline shows what’s important on paper and on a screen."},
+      {t:"Text that needs enough contrast to read", b:1, why:"People can’t read pale text on paper or on a screen, so contrast matters on both."},
+      {t:"A “Loading…” message", b:0, why:"A page on a screen can change over time, so it can show that something is loading. Paper can’t."}
     ]},
     {id:"d1u12-l1-x2", after:2, type:"mcq", q:"A phone screen has 1,170 real dots across, but web pages treat it as 390 px wide. Why?", options:[
-      {t:"Pages use CSS pixels; this phone has 3 dots for each", ok:true, why:"CSS pixels keep sizes about the same to the eye on every device."},
-      {t:"The phone hides two-thirds of the page", why:"Nothing is hidden. Each CSS pixel is drawn with more dots."},
-      {t:"390 is a mistake in the phone’s settings", why:"It is how screens are meant to work."},
+      {t:"Pages use CSS pixels; this phone has 3 dots for each", ok:true, why:"On this phone, each CSS pixel is drawn with 3 dots across. With CSS pixels, things look about the same size on every device."},
+      {t:"The phone hides two-thirds of the page", why:"The phone shows the whole page. It just draws each CSS pixel with more dots."},
+      {t:"390 is a mistake in the phone’s settings", why:"It isn’t a mistake. Screens are meant to work this way."},
       {t:"Web pages can only use one color for every three dots", why:"Each dot can show any color."}
     ]},
-    {id:"d1u12-l1-x3", after:4, type:"match", q:"Match each word to what it means.", pairs:[["User interface (UI)","What people see and touch: screens, buttons, menus","It is the part people can see and touch."],["User experience (UX)","The whole experience, from finding the product to getting help","It is much wider than the screens."],["Usability","How well specific people reach their goals with it","It is measured for real people and real tasks."]]},
+    {id:"d1u12-l1-x3", after:4, type:"match", q:"Match each word to what it means.", pairs:[["User interface (UI)","What people see and touch: screens, buttons, menus","The user interface is the part of a product that people can see and touch."],["User experience (UX)","The whole experience, from finding the product to getting help","User experience covers much more than the screens."],["Usability","How well specific people reach their goals with it","You measure usability with real people who do real tasks."]]},
     {id:"d1u12-l1-x4", after:4, type:"mcq", q:"ISO 9241-11 describes usability with three qualities. Which list is it?", options:[
-      {t:"Effectiveness, efficiency and satisfaction", ok:true, why:"They ask whether people can do it, how much effort it takes, and how it feels."},
-      {t:"Color, type and layout", why:"These are design tools, not measures of usability."},
-      {t:"Speed, price and size", why:"These are not the qualities in the standard."},
-      {t:"Beauty, fashion and a strong, memorable brand", why:"A beautiful screen can still be hard to use."}
+      {t:"Effectiveness, efficiency and satisfaction", ok:true, why:"You ask whether people can do the task, how much effort it takes and how it feels."},
+      {t:"Color, type and layout", why:"Color, type and layout are tools for a designer. They don’t measure how usable something is."},
+      {t:"Speed, price and size", why:"The standard doesn’t use speed, price and size to describe usability."},
+      {t:"Beauty, fashion and a strong, memorable brand", why:"A screen can be beautiful and still be hard to use."}
     ]},
     {id:"d1u12-l1-x5", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 196"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="150" rx="12" stroke-width="2"/><rect class="d-soft" x="40" y="36" width="90" height="56" stroke-width="1.5"/><rect class="d-softf" x="40" y="100" width="80" height="6"/><rect class="d-softf" x="40" y="112" width="90" height="6"/><rect class="d-softf" x="40" y="124" width="70" height="6"/><rect class="d-softf" x="40" y="136" width="86" height="6"/><rect class="d-softf" x="40" y="148" width="60" height="6"/><rect class="d-ink" x="40" y="184" width="90" height="10" rx="5" stroke-width="1.5" stroke-dasharray="4 3"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="150" rx="12" stroke-width="2"/><rect class="d-soft" x="210" y="36" width="90" height="40" stroke-width="1.5"/><rect class="d-softf" x="210" y="84" width="80" height="6"/><rect class="d-softf" x="210" y="96" width="90" height="6"/><rect class="d-softf" x="210" y="108" width="70" height="6"/><rect class="d-inkf" x="210" y="146" width="90" height="18" rx="9"/></svg>', alt:"Two phone screens. In B, a tall picture and many lines of text fill the screen, and the button is below the bottom edge, drawn as a dashed outline outside the phone. In A, the picture is smaller and a dark button is visible near the bottom of the screen.", q:"Both screens are for booking a table. Which one follows the advice in this lesson?", options:[
-      {t:"A", ok:true, why:"The main action is on the first screen, where people find it without hunting."},
+      {t:"A", ok:true, why:"The main action is on the first screen, so people find it without searching."},
       {t:"B", why:"People do scroll, but here the main action is hidden below everything else."}
     ]},
     {id:"d1u12-l1-x6", after:8, type:"mcq", q:"An app adds a dark mode. Which step matters most before it is released?", options:[
-      {t:"Check text contrast again on the dark colors", ok:true, why:"A color that passes on white may fail on dark gray."},
-      {t:"Invert every color, including photos", why:"Inverted photos look wrong; a dark mode is designed, not inverted."},
-      {t:"Make the dark mode the only mode", why:"Some people read light mode more easily. It should be a choice."},
+      {t:"Check text contrast again on the dark colors", ok:true, why:"You can read some colors well on white but not on dark gray, so check them again."},
+      {t:"Invert every color, including photos", why:"Photos look wrong when you invert them. A dark mode needs its own design."},
+      {t:"Make the dark mode the only mode", why:"Some people read more easily in light mode, so let everyone choose."},
       {t:"Use the brightest, most saturated colors you can find for buttons", why:"Very saturated colors can glare on a dark background."}
     ]},
     {id:"d1u12-l1-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="40" y="38" width="80" height="8"/><rect class="d-gold" x="40" y="66" width="90" height="18" rx="9" stroke-width="1.5"/><rect class="d-rose" x="40" y="90" width="90" height="18" rx="9" stroke-width="1.5"/><rect class="d-sage" x="40" y="114" width="90" height="18" rx="9" stroke-width="1.5"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="210" y="38" width="80" height="8"/><rect class="d-inkf" x="210" y="92" width="90" height="20" rx="10"/><rect class="d-softf" x="230" y="122" width="50" height="5"/></svg>', alt:"Two phone screens. B has three buttons of equal size in three different colors. A has one dark button and, under it, a small plain text link.", q:"Which screen answers “what can I do here?” at a glance?", options:[
-      {t:"A", ok:true, why:"It has one strong main action, with a quieter second choice under it."},
-      {t:"B", why:"Three equal buttons compete, so people must read all three to choose."}
+      {t:"A", ok:true, why:"One main action stands out, and a second choice under it is less strong."},
+      {t:"B", why:"The three buttons all look equally important, so people have to read all of them before they can choose."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -319,44 +319,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l2-x1", after:0, type:"mcq", q:"In Don Norman’s terms, what is a signifier?", options:[
-      {t:"A visible sign that tells people what they can do", ok:true, why:"For example, a filled shape around a verb says “tap me”."},
-      {t:"Everything an object lets you do, whether you can see it or not", why:"That is closer to an affordance."},
-      {t:"The brand color of an app", why:"A color can be part of a signifier, but that is not the meaning."},
-      {t:"A sound that plays after a tap", why:"That is feedback after the action, not a sign before it."}
+      {t:"A visible sign that tells people what they can do", ok:true, why:"For example, a filled shape around a verb tells people that they can tap it."},
+      {t:"Everything an object lets you do, whether you can see it or not", why:"What an object lets you do is closer to an affordance."},
+      {t:"The brand color of an app", why:"A color can be part of a signifier, but the word means more than that."},
+      {t:"A sound that plays after a tap", why:"A sound after a tap is feedback. A signifier helps people before they act."}
     ]},
     {id:"d1u12-l2-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="74" rx="8" stroke-width="1.5"/><text x="85" y="68" text-anchor="middle" class="s">Reserve</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="74" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="196" y="46" width="118" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="255" y="68" text-anchor="middle" font-weight="bold">Reserve</text></svg>', alt:"A: the word Reserve in small gray letters, with nothing around it. B: the word Reserve in bold light letters on a dark filled pill.", q:"Which one will more people recognize as a button?", options:[
-      {t:"A", why:"A plain gray word looks like a caption or a label, not a button."},
-      {t:"B", ok:true, why:"The filled shape is a signifier: it says “this can be pressed”."}
+      {t:"A", why:"It’s only a plain gray word, so it looks like a caption or a label."},
+      {t:"B", ok:true, why:"The filled shape is a signifier. It tells people that they can press here."}
     ]},
     {id:"d1u12-l2-x3", after:1, type:"sort", q:"A payment screen has these actions. Which one should be the primary button?", buckets:["Primary button","Secondary or text button"], items:[
-      {t:"Pay $24.50", b:0, why:"It is the main action of the screen."},
-      {t:"Change payment card", b:1, why:"It is useful, but it is a side choice."},
-      {t:"Add a discount code", b:1, why:"Only some people need it."},
-      {t:"Back to cart", b:1, why:"It is a way out, so it is quieter, but easy to find."},
-      {t:"Read the terms", b:1, why:"It is a small text link."}
+      {t:"Pay $24.50", b:0, why:"People come to this screen to pay, so this is the main action."},
+      {t:"Change payment card", b:1, why:"It’s useful to be able to change the card, but most people come here to pay."},
+      {t:"Add a discount code", b:1, why:"Only some people have a discount code, so this button can stand out less."},
+      {t:"Back to cart", b:1, why:"People need a way out that’s easy to find, but it should stand out less than the main action."},
+      {t:"Read the terms", b:1, why:"The terms only need a small text link."}
     ]},
     {id:"d1u12-l2-x4", after:2, type:"mcq", q:"A message asks: “Remove Daniyar from the group?” Which pair of buttons is clearest?", options:[
-      {t:"“Remove Daniyar” and “Keep in group”", ok:true, why:"Each button says what it does, even without reading the question."},
-      {t:"“OK” and “Cancel”", why:"People must read the question to know what OK does."},
-      {t:"“Yes” and “No”", why:"Yes and No only make sense together with the question."},
-      {t:"“Continue” and “Go back to the previous screen”", why:"Neither label says what happens to Daniyar."}
+      {t:"“Remove Daniyar” and “Keep in group”", ok:true, why:"Each button says what it does, so you understand it even if you don’t read the question."},
+      {t:"“OK” and “Cancel”", why:"“OK” only makes sense if you’ve read the question first."},
+      {t:"“Yes” and “No”", why:"“Yes” and “No” only make sense together with the question."},
+      {t:"“Continue” and “Go back to the previous screen”", why:"Neither button tells you what will happen to Daniyar."}
     ]},
-    {id:"d1u12-l2-x5", after:5, type:"match", q:"Match each button state to its job.", pairs:[["Pressed","Shows at once that the tap was felt","It is a quick change the moment it is tapped."],["Loading","Shows that something is happening and stops a second tap","It answers the double-payment problem."],["Focus","Shows where the keyboard is","WCAG 2.4.7 requires it."],["Disabled","Shows that the action is not available yet","It works best with a note that says why."]]},
+    {id:"d1u12-l2-x5", after:5, type:"match", q:"Match each button state to its job.", pairs:[["Pressed","Shows at once that the tap was felt","The button changes the moment you tap it, so you know that it worked."],["Loading","Shows that something is happening and stops a second tap","People can see that their payment is going through, so they don’t tap again and pay twice."],["Focus","Shows where the keyboard is","People who use a keyboard need to see where they are. WCAG 2.4.7 requires this."],["Disabled","Shows that the action is not available yet","It helps to add a note that says why the button isn’t available yet."]]},
     {id:"d1u12-l2-x6", after:6, type:"mcq", q:"What is the minimum target size in WCAG 2.2 Success Criterion 2.5.8, level AA?", options:[
-      {t:"24 × 24 CSS px, or enough spacing", ok:true, why:"44 × 44 is the stricter AAA rule, 2.5.5."},
-      {t:"44 × 44 CSS px for every target on every page", why:"That is 2.5.5 Target Size (Enhanced), level AAA."},
-      {t:"48 × 48 dp", why:"That is Android’s accessibility advice, not WCAG."},
-      {t:"There is no size rule in WCAG", why:"WCAG 2.2 added 2.5.8 in 2023."}
+      {t:"24 × 24 CSS px, or enough spacing", ok:true, why:"There’s also a stricter AAA rule, 2.5.5, and it asks for 44 × 44."},
+      {t:"44 × 44 CSS px for every target on every page", why:"The size 44 × 44 comes from 2.5.5 Target Size (Enhanced), which is level AAA."},
+      {t:"48 × 48 dp", why:"The size 48 × 48 dp is Android’s advice for accessibility. It isn’t from WCAG."},
+      {t:"There is no size rule in WCAG", why:"WCAG does have a rule. Version 2.2 added 2.5.8 in 2023."}
     ]},
     {id:"d1u12-l2-x7", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">B</text><rect class="d-panel" x="10" y="26" width="150" height="86" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="40" y="58" width="20" height="20" rx="3"/><rect class="d-inkf" x="60" y="58" width="20" height="20" rx="3" opacity="0.6"/><rect class="d-inkf" x="80" y="58" width="20" height="20" rx="3"/><rect class="d-inkf" x="100" y="58" width="20" height="20" rx="3" opacity="0.6"/><text x="180" y="18" font-weight="bold">A</text><rect class="d-panel" x="180" y="26" width="150" height="86" rx="8" stroke-width="1.5"/><rect class="d-soft" x="190" y="46" width="40" height="40" rx="4" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-soft" x="236" y="46" width="40" height="40" rx="4" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-soft" x="282" y="46" width="40" height="40" rx="4" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-inkf" x="200" y="56" width="20" height="20" rx="3"/><rect class="d-inkf" x="246" y="56" width="20" height="20" rx="3"/><rect class="d-inkf" x="292" y="56" width="20" height="20" rx="3"/></svg>', alt:"B: four small square icon buttons touching each other in a row. A: three small icons, each inside a larger dashed tap area, with gaps between the areas.", q:"Which row of icon buttons is easier to tap correctly?", options:[
-      {t:"A", ok:true, why:"Each small icon has a bigger tap area, and the areas don’t touch."},
-      {t:"B", why:"Small targets with no gaps invite wrong taps."}
+      {t:"A", ok:true, why:"Each icon is small, but the area you can tap is bigger, and the areas don’t touch."},
+      {t:"B", why:"The targets are small and have no gaps between them, so it’s easy to tap the wrong one."}
     ]},
     {id:"d1u12-l2-x8", after:6, type:"mcq", q:"According to Fitts’s law, which change makes a button quicker to tap?", options:[
-      {t:"Making it bigger and closer to the thumb", ok:true, why:"Time to reach a target depends on its distance and its size."},
-      {t:"Giving it a brighter color", why:"Color helps people notice it, but Fitts’s law is about distance and size."},
-      {t:"Making the label longer", why:"Longer words don’t make it quicker to reach."},
-      {t:"Moving it up into a top corner of a big phone", why:"That is usually farther from the thumb."}
+      {t:"Making it bigger and closer to the thumb", ok:true, why:"How long you need to reach a target depends on how far away it is and how big it is."},
+      {t:"Giving it a brighter color", why:"A bright color helps people notice the button, but Fitts’s law is about distance and size."},
+      {t:"Making the label longer", why:"You don’t reach a button faster because its label has more words."},
+      {t:"Moving it up into a top corner of a big phone", why:"A top corner is usually farther from the thumb."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -494,44 +494,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l3-x1", after:1, type:"mcq", q:"Why is gray placeholder text a poor replacement for a label?", options:[
-      {t:"It disappears as people type, and it is often too pale", ok:true, why:"People forget what the field wanted, and many can’t read pale gray."},
-      {t:"Placeholders are not allowed in HTML", why:"They are allowed. They just shouldn’t replace labels."},
-      {t:"It makes the form load much more slowly on older phones", why:"Placeholders don’t affect speed."},
-      {t:"It is always in the wrong language", why:"Language is not the problem."}
+      {t:"It disappears as people type, and it is often too pale", ok:true, why:"When people start typing, they forget what the field wanted. Many also can’t read pale gray."},
+      {t:"Placeholders are not allowed in HTML", why:"HTML allows placeholders. They just shouldn’t replace labels."},
+      {t:"It makes the form load much more slowly on older phones", why:"Placeholders don’t make a form slower."},
+      {t:"It is always in the wrong language", why:"A placeholder can be in the right language and still cause problems."}
     ]},
     {id:"d1u12-l3-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="28" width="150" height="32" rx="4" stroke-width="1.5"/><text x="20" y="49" class="s">ZIP code</text><rect class="d-panel" x="10" y="72" width="150" height="32" rx="4" stroke-width="1.5"/><text x="20" y="93" class="s">City</text><text x="180" y="18" font-weight="bold">B</text><text x="180" y="40" font-weight="bold">ZIP code</text><rect class="d-panel" x="180" y="46" width="150" height="28" rx="4" stroke-width="1.5"/><text x="180" y="96" font-weight="bold">City</text><rect class="d-panel" x="180" y="102" width="150" height="24" rx="4" stroke-width="1.5"/></svg>', alt:"A: two boxes with gray words ZIP code and City inside them. B: bold labels ZIP code and City above two empty boxes.", q:"Which form follows the advice in this lesson?", options:[
-      {t:"A", why:"The gray words are placeholders. They vanish when people type."},
-      {t:"B", ok:true, why:"The labels are above the fields and stay visible while people type."}
+      {t:"A", why:"The gray words are placeholders, and they vanish when people start typing."},
+      {t:"B", ok:true, why:"The labels are above the fields, so people can still see them while they type."}
     ]},
-    {id:"d1u12-l3-x3", after:2, type:"match", q:"Match each question to the control that fits it best.", pairs:[["Which size of coffee? Small, medium or large","Radio buttons","One answer from a few visible choices."],["Which toppings? (choose any)","Checkboxes","People can choose any number of answers."],["Which country do you live in?","A drop-down list with search","One answer from a long list."],["Use dark mode","A switch","A setting that works at once."]]},
+    {id:"d1u12-l3-x3", after:2, type:"match", q:"Match each question to the control that fits it best.", pairs:[["Which size of coffee? Small, medium or large","Radio buttons","People choose one size, and they can see all the choices at once."],["Which toppings? (choose any)","Checkboxes","People can choose as many toppings as they like."],["Which country do you live in?","A drop-down list with search","People choose one answer, and the list of countries is long, so a search helps."],["Use dark mode","A switch","Dark mode is a setting that works as soon as you change it."]]},
     {id:"d1u12-l3-x4", after:5, type:"mcq", q:"Bongani picks a delivery date that has already passed, and the form says “Error”. Which message would help him most?", options:[
-      {t:"Next to the field: “Choose a date after today”", ok:true, why:"It is next to the field and says how to fix it."},
-      {t:"At the top: “There was a problem with your form. Please try again.”", why:"It doesn’t say which field or how to fix it."},
-      {t:"A red outline around the field, with no words", why:"Color alone doesn’t explain, and some people can’t see it."},
-      {t:"The form empties every field so that he can start again", why:"Never throw away what people typed."}
+      {t:"Next to the field: “Choose a date after today”", ok:true, why:"Bongani sees the message right next to the field, and he learns how to fix the problem."},
+      {t:"At the top: “There was a problem with your form. Please try again.”", why:"Bongani still doesn’t know which field is wrong or how to fix it."},
+      {t:"A red outline around the field, with no words", why:"A red outline doesn’t explain the problem, and some people can’t see the color."},
+      {t:"The form empties every field so that he can start again", why:"Bongani would have to type everything again. Never throw away what people typed."}
     ]},
     {id:"d1u12-l3-x5", after:5, type:"spot", q:"Ana fills in a short sign-up form. Tap the parts that are design problems.", ask:"design problems", parts:[
-      {t:"Label above each field", flag:false, why:"This is good: labels stay visible."},
+      {t:"Label above each field", flag:false, why:"It’s good to have a label above each field, because it stays visible."},
       " · ",
-      {t:"“Send me offers” already checked", flag:true, why:"A box checked for people pushes a choice they didn’t make. Lesson 11 returns to this."},
+      {t:"“Send me offers” already checked", flag:true, why:"If a box is already checked, people get a choice that they didn’t make. You’ll read more about this in lesson 11."},
       " · ",
-      {t:"Date of birth required for a newsletter", flag:true, why:"The service doesn’t need it. Ask only what you need."},
+      {t:"Date of birth required for a newsletter", flag:true, why:"A newsletter doesn’t need a date of birth. Ask only for what you need."},
       " · ",
-      {t:"Error shown next to the field", flag:false, why:"This is good: people see which field to fix."},
+      {t:"Error shown next to the field", flag:false, why:"It’s good to show the error next to the field, because people see at once what they need to fix."},
       " · ",
-      {t:"Error shown only as a red outline", flag:true, why:"Color alone fails some people. Add words."},
+      {t:"Error shown only as a red outline", flag:true, why:"Some people can’t see the red outline, so add words too."},
       " · ",
-      {t:"Button: “Create account”", flag:false, why:"This is good: it has a clear verb and object."}
+      {t:"Button: “Create account”", flag:false, why:"This is a good button. It has a clear verb and says what you’ll create."}
     ]},
     {id:"d1u12-l3-x9", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 100"><text x="10" y="18" font-weight="bold">A</text><text x="10" y="40" font-weight="bold">Name</text><rect class="d-softf" x="10" y="48" width="150" height="36" rx="2" opacity="0.15"/><text x="180" y="18" font-weight="bold">B</text><text x="180" y="40" font-weight="bold">Name</text><rect class="d-softf" x="180" y="48" width="150" height="36" rx="2" opacity="0.15"/><path class="d-ink" d="M180 84 H330" stroke-width="2.5"/></svg>', alt:"Two empty fields, each with the label Name above it. In A, the field is only a very pale gray area with no edge. In B, the same pale area has a dark line along its bottom.", q:"Which field shows more clearly where to type?", options:[
-      {t:"A", why:"A very pale area with no edge is easy to miss, especially in sunlight or with low vision."},
-      {t:"B", ok:true, why:"The dark bottom line shows where the field is."}
+      {t:"A", why:"The field is very pale and has no edge. It’s easy to miss, especially in sunlight or with low vision."},
+      {t:"B", ok:true, why:"The dark line at the bottom shows people where the field is."}
     ]},
     {id:"d1u12-l3-x10", after:6, type:"mcq", q:"A form’s fields have a 1-px border in #DDDDDD on a white page (1.36 : 1). The labels are above the fields. What should change?", options:[
-      {t:"Make the border darker, at least 3 : 1", ok:true, why:"The border shows where to type, so WCAG 1.4.11 asks for 3 : 1, for example #767676."},
-      {t:"Nothing, because the labels are already there", why:"The labels say what to type, not where the field is."},
-      {t:"Make the labels red so that people notice them", why:"The problem is the field’s edge, not the labels."},
-      {t:"Remove the border and put a placeholder inside", why:"Placeholders vanish when people type, and are often too pale."}
+      {t:"Make the border darker, at least 3 : 1", ok:true, why:"People need the border to see where to type, so WCAG 1.4.11 asks for 3 : 1. You could use #767676, for example."},
+      {t:"Nothing, because the labels are already there", why:"The labels tell people what to type, but they don’t show where the field is."},
+      {t:"Make the labels red so that people notice them", why:"The labels are fine. People can’t see the edge of the field well enough."},
+      {t:"Remove the border and put a placeholder inside", why:"A placeholder vanishes when people type, and it’s often too pale."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -638,44 +638,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l3-x7", after:0, type:"mcq", q:"Which three questions should navigation answer on every screen?", options:[
-      {t:"Where am I, where can I go, how do I get back?", ok:true, why:"The title, the tabs and the back control answer them."},
-      {t:"Who made this, when, and why?", why:"These are useful elsewhere, but they are not the job of navigation."},
-      {t:"How much does it cost, how long does it take, and is it safe?", why:"Those are questions about the service."},
-      {t:"What color, what size, what font?", why:"Those are design choices, not what people ask."}
+      {t:"Where am I, where can I go, how do I get back?", ok:true, why:"People find the answers in the title, the tabs and the back control."},
+      {t:"Who made this, when, and why?", why:"People may want to know this sometimes, but navigation doesn’t have to tell them."},
+      {t:"How much does it cost, how long does it take, and is it safe?", why:"People ask these questions about the service, not about where they are in it."},
+      {t:"What color, what size, what font?", why:"The designer asks these questions, not the people who use the app."}
     ]},
     {id:"d1u12-l3-x6", after:1, type:"mcq", q:"An app has four main sections that people use every day. Where should they go on a phone?", options:[
-      {t:"In a tab bar at the bottom, with icons and labels", ok:true, why:"It is visible, within thumb reach, and always shows where you are."},
-      {t:"Behind a ☰ menu button in a top corner of the screen", why:"Hidden navigation is used less; keep daily sections visible."},
-      {t:"In a long list on the first screen only", why:"Then people must go back to the first screen to switch."},
-      {t:"In the settings", why:"Settings are for preferences, not for main sections."}
+      {t:"In a tab bar at the bottom, with icons and labels", ok:true, why:"People can always see the tab bar, reach it with their thumb and tell where they are."},
+      {t:"Behind a ☰ menu button in a top corner of the screen", why:"People use navigation less when it’s hidden, so keep the sections they need every day visible."},
+      {t:"In a long list on the first screen only", why:"People would have to go back to the first screen every time they want to switch."},
+      {t:"In the settings", why:"People look in the settings for their preferences, not for the main sections."}
     ]},
     {id:"d1u12-l3-x8", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="56" rx="4" stroke-width="1.5"/><circle class="d-ink" cx="40" cy="44" r="7" stroke-width="2"/><circle class="d-lup" cx="85" cy="44" r="7" stroke-width="2"/><circle class="d-ink" cx="130" cy="44" r="7" stroke-width="2"/><text x="40" y="70" text-anchor="middle" class="s">Home</text><text x="85" y="70" text-anchor="middle" class="s">Saved</text><text x="130" y="70" text-anchor="middle" class="s">Profile</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="56" rx="4" stroke-width="1.5"/><rect class="d-inkf" x="243" y="24" width="24" height="3"/><circle class="d-ink" cx="210" cy="44" r="7" stroke-width="2"/><circle class="d-inkf" cx="255" cy="44" r="7"/><circle class="d-ink" cx="300" cy="44" r="7" stroke-width="2"/><text x="210" y="70" text-anchor="middle" class="s">Home</text><text x="255" y="70" text-anchor="middle" font-weight="bold">Saved</text><text x="300" y="70" text-anchor="middle" class="s">Profile</text></svg>', alt:"Two tab bars with Home, Saved and Profile. In A, the Saved icon is only a different color. In B, the Saved icon is filled, its label is bold, and a short bar is above it.", q:"In which tab bar can more people tell which tab is open?", options:[
-      {t:"A", why:"Only the color changes, and some people can’t see the difference."},
-      {t:"B", ok:true, why:"Fill, weight and a bar all show it, not only color."}
+      {t:"A", why:"Only the color changes when a tab is open, and some people can’t see the difference."},
+      {t:"B", ok:true, why:"The open tab is filled, its text is bolder and it has a bar, so people don’t need the color."}
     ]},
     {id:"d1u12-l12-x1", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-softf" x="10" y="26" width="150" height="28" opacity="0.35"/><text x="85" y="45" text-anchor="middle">Details</text><rect class="d-softf" x="22" y="66" width="110" height="6"/><rect class="d-softf" x="22" y="80" width="90" height="6"/><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-softf" x="180" y="26" width="150" height="28" opacity="0.35"/><path class="d-ink" d="M200 33 L192 40 L200 47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="262" y="45" text-anchor="middle" font-weight="bold">My bookings</text><rect class="d-softf" x="192" y="66" width="110" height="6"/><rect class="d-softf" x="192" y="80" width="90" height="6"/></svg>', alt:"Two phone screens. A has a top bar with only the word Details and no back arrow. B has a top bar with a back arrow and the title My bookings.", q:"Someone arrives on this screen from a link. Which top bar answers “Where am I?” and “How do I get back?”", options:[
-      {t:"A", why:"“Details” doesn’t say details of what, and there is no way back."},
-      {t:"B", ok:true, why:"A clear title and a back arrow answer both questions."}
+      {t:"A", why:"You can’t tell what the “Details” are about, and there’s no way back."},
+      {t:"B", ok:true, why:"The title tells people where they are, and the back arrow takes them back."}
     ]},
     {id:"d1u12-l12-x2", after:1, type:"mcq", q:"A recipe website has hundreds of pages in sections and subsections, such as Baking, then Bread, then Flatbreads. What helps people see where a page is in the site and jump back up a level?", options:[
-      {t:"Breadcrumbs, such as “Home › Baking › Bread”", ok:true, why:"They show the path, and each step is a link."},
-      {t:"A tab bar with one tab for every section", why:"A tab bar holds three to five main sections, not hundreds."},
-      {t:"A ☰ menu and nothing else on the page", why:"It hides the sections and doesn’t show where the page is in the site."},
-      {t:"A bigger logo at the top of every page", why:"A logo may lead home, but it doesn’t show the path."}
+      {t:"Breadcrumbs, such as “Home › Baking › Bread”", ok:true, why:"Breadcrumbs show the path to the page, and every step is a link."},
+      {t:"A tab bar with one tab for every section", why:"A tab bar has room for three to five main sections, not for hundreds."},
+      {t:"A ☰ menu and nothing else on the page", why:"A ☰ menu hides the sections, and people still can’t see where the page is in the site."},
+      {t:"A bigger logo at the top of every page", why:"A logo may lead to the home page, but it doesn’t show the path."}
     ]},
     {id:"d1u12-l12-x3", after:4, type:"mcq", q:"In a gym app, the tab for class bookings is called “Hub”. In a test, three of five people can’t find their bookings. What is the best fix?", options:[
-      {t:"Rename the tab with people’s words, such as “My classes”", ok:true, why:"A concrete name lets people guess what is inside."},
-      {t:"Make the Hub icon bigger and brighter", why:"A bigger icon doesn’t explain a vague name."},
-      {t:"Add a tutorial that explains Hub on first launch", why:"People skip tutorials and forget them; a clear name works every time."},
-      {t:"Move Hub behind the ☰ menu", why:"That hides it even more."}
+      {t:"Rename the tab with people’s words, such as “My classes”", ok:true, why:"With a concrete name, people can guess what they’ll find inside."},
+      {t:"Make the Hub icon bigger and brighter", why:"“Hub” is still a vague name, even with a bigger icon."},
+      {t:"Add a tutorial that explains Hub on first launch", why:"People skip tutorials or forget them, but they see a clear name every time."},
+      {t:"Move Hub behind the ☰ menu", why:"If the tab is behind a menu, people will find it even less often."}
     ]},
     {id:"d1u12-l12-x4", after:4, type:"sort", q:"Sort these tab names for a library app: easy to guess, or vague?", buckets:["Easy to guess","Vague"], items:[
-      {t:"My loans", b:0, why:"It says exactly what is inside."},
-      {t:"Events", b:0, why:"It is a word people use."},
-      {t:"Opening hours", b:0, why:"It is concrete and familiar."},
-      {t:"Hub", b:1, why:"It could mean anything."},
-      {t:"Stuff", b:1, why:"People must open it to find out."},
-      {t:"More things", b:1, why:"It says nothing about what is inside."}
+      {t:"My loans", b:0, why:"You can guess that you’ll find the books you borrowed there."},
+      {t:"Events", b:0, why:"“Events” is a word that people use every day."},
+      {t:"Opening hours", b:0, why:"“Opening hours” is concrete, and people know it from shops and offices."},
+      {t:"Hub", b:1, why:"“Hub” could mean almost anything."},
+      {t:"Stuff", b:1, why:"People have to open “Stuff” to find out what’s inside."},
+      {t:"More things", b:1, why:"“More things” doesn’t tell people what they’ll find there."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -795,45 +795,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l4-x1", after:0, type:"mcq", q:"Which statement about Nielsen’s ten heuristics is accurate?", options:[
-      {t:"Nielsen and Molich began them in 1990; the ten date from 1994", ok:true, why:"The 2020 update added explanations and refined the wording."},
-      {t:"They were written for printed posters in the 1960s", why:"They were written for computer interfaces."},
-      {t:"WCAG 2.2 requires every website to pass all ten of them by law", why:"They are rules of thumb, not a legal standard."},
-      {t:"They were replaced in 2020 by a new, longer list of twenty rules", why:"The ten rules haven’t changed since 1994."}
+      {t:"Nielsen and Molich began them in 1990; the ten date from 1994", ok:true, why:"The update in 2020 added explanations and improved some of the wording."},
+      {t:"They were written for printed posters in the 1960s", why:"Nielsen and Molich wrote them for computer interfaces, not for posters."},
+      {t:"WCAG 2.2 requires every website to pass all ten of them by law", why:"The heuristics are rules of thumb. They aren’t a law or part of WCAG."},
+      {t:"They were replaced in 2020 by a new, longer list of twenty rules", why:"The ten rules have been the same since 1994. The 2020 update didn’t replace them."}
     ]},
-    {id:"d1u12-l4-x2", after:2, type:"match", q:"Match each problem to the heuristic it breaks.", pairs:[["A file uploads with no progress shown","Visibility of system status","People can’t tell if anything is happening."],["A delete has no Undo","User control and freedom","People need a way out of mistakes."],["The app says “SKU” instead of “item”","Match between the system and the real world","Use people’s words."],["You must remember a code from the last screen","Recognition rather than recall","Show it instead."]]},
-    {id:"d1u12-l4-x3", after:2, type:"match", q:"Match each fix to the heuristic it follows.", pairs:[["A calendar that grays out full days","Error prevention","It stops the mistake before it happens."],["“Book again” on past bookings","Flexibility and efficiency of use","It is a shortcut for frequent users."],["Removing three decorative icons","Aesthetic and minimalist design","Fewer things compete with the main action."],["“No tables at 7:30. Try 7:00 or 8:15.”","Help users recognize, diagnose and recover from errors","It says what went wrong and how to fix it."]]},
+    {id:"d1u12-l4-x2", after:2, type:"match", q:"Match each problem to the heuristic it breaks.", pairs:[["A file uploads with no progress shown","Visibility of system status","Without a progress bar, people can’t tell if the upload is working."],["A delete has no Undo","User control and freedom","Everybody makes mistakes, and people need a way to undo them."],["The app says “SKU” instead of “item”","Match between the system and the real world","Most people don’t know what “SKU” means. An app should use the words that people use."],["You must remember a code from the last screen","Recognition rather than recall","People shouldn’t have to remember the code. The app can show it on the next screen."]]},
+    {id:"d1u12-l4-x3", after:2, type:"match", q:"Match each fix to the heuristic it follows.", pairs:[["A calendar that grays out full days","Error prevention","People can’t pick a full day by mistake, because the calendar doesn’t offer it."],["“Book again” on past bookings","Flexibility and efficiency of use","“Book again” is a shortcut for people who use the app often."],["Removing three decorative icons","Aesthetic and minimalist design","Without the three icons, fewer things compete with the main action."],["“No tables at 7:30. Try 7:00 or 8:15.”","Help users recognize, diagnose and recover from errors","The message says what went wrong and offers a way to fix it."]]},
     {id:"d1u12-l4-x4", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="76" rx="8" stroke-width="1.5"/><text x="85" y="62" text-anchor="middle">Sending…</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="76" rx="8" stroke-width="1.5"/><text x="255" y="54" text-anchor="middle">Sending 3 of 12</text><rect class="d-soft" x="196" y="66" width="118" height="10" rx="5" stroke-width="1.5"/><rect class="d-inkf" x="196" y="66" width="30" height="10" rx="5"/><text x="255" y="94" text-anchor="middle" class="s">Cancel</text></svg>', alt:"A: a box with only the word Sending followed by dots. B: Sending 3 of 12, a progress bar about a quarter full, and a Cancel link.", q:"Kwame is sending 12 large videos. Which screen follows heuristics 1 and 3 better?", options:[
-      {t:"A", why:"It says something is happening, but not how far it has got, and offers no way out."},
-      {t:"B", ok:true, why:"It shows progress (heuristic 1) and offers a way out (heuristic 3)."}
+      {t:"A", why:"Kwame can see that something is happening, but not how much is done. There’s also no way to stop it."},
+      {t:"B", ok:true, why:"Kwame can see the progress (heuristic 1) and can also stop the upload (heuristic 3)."}
     ]},
     {id:"d1u12-l4-x5", after:5, type:"mcq", q:"In a review, you find that the Pay button doesn’t work on small phones, so nobody on those phones can pay. Which severity fits?", options:[
-      {t:"4: a catastrophe", ok:true, why:"It stops a core task completely for many people."},
-      {t:"1: cosmetic, a small visual flaw", why:"Cosmetic problems don’t stop anyone."},
-      {t:"2: minor, fix when there is time", why:"It blocks paying; that is far from minor."},
-      {t:"0: not a usability problem at all", why:"It is a serious problem."}
+      {t:"4: a catastrophe", ok:true, why:"People come to pay, and on small phones nobody can. The problem stops a core task completely."},
+      {t:"1: cosmetic, a small visual flaw", why:"A cosmetic problem doesn’t stop anyone, but this one stops people from paying."},
+      {t:"2: minor, fix when there is time", why:"People can’t pay, so this is far from minor."},
+      {t:"0: not a usability problem at all", why:"It’s a serious problem, because people can’t pay."}
     ]},
     {id:"d1u12-l4-x6", after:5, type:"mcq", q:"What is a real limit of a heuristic review?", options:[
-      {t:"It finds what experts expect, and can miss real users’ problems", ok:true, why:"That is why you also test with people."},
-      {t:"It can only be done by Jakob Nielsen", why:"Anyone can do one."},
-      {t:"It needs expensive equipment, such as eye-trackers and a special room", why:"It needs only the design and the list."},
-      {t:"It takes several months for one screen", why:"A review of a few screens is quick."}
+      {t:"It finds what experts expect, and can miss real users’ problems", ok:true, why:"Experts can’t think of everything that real users do, so you should also test with people."},
+      {t:"It can only be done by Jakob Nielsen", why:"Anyone can do a heuristic review, not only Jakob Nielsen."},
+      {t:"It needs expensive equipment, such as eye-trackers and a special room", why:"You only need the design and the list of heuristics."},
+      {t:"It takes several months for one screen", why:"You can review a few screens quickly."}
     ]},
     {id:"d1u12-l4-x7", after:6, type:"mcq", q:"Which use of Hick’s law is the most accurate?", options:[
-      {t:"Make the next step obvious, and group the other choices", ok:true, why:"Choice time grows with the number of equal options, but grouping and familiarity help."},
-      {t:"A menu must never have more than three items", why:"The law sets no such limit."},
-      {t:"Each extra option adds the same fixed amount of time", why:"Time grows more and more slowly as options are added."},
-      {t:"Hick’s law is about how big buttons should be on a phone", why:"That is closer to Fitts’s law."}
+      {t:"Make the next step obvious, and group the other choices", ok:true, why:"People take longer to choose when there are many equal options. It helps if options are grouped or familiar."},
+      {t:"A menu must never have more than three items", why:"Hick’s law doesn’t set a limit like this."},
+      {t:"Each extra option adds the same fixed amount of time", why:"Each new option adds less time than the one before, so the amount isn’t fixed."},
+      {t:"Hick’s law is about how big buttons should be on a phone", why:"You’re thinking of Fitts’s law, which is about the size of a target and how far away it is."}
     ]},
     {id:"d1u12-l4-x9", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="40" y="36" width="70" height="8"/><circle class="d-rose" cx="120" cy="44" r="12" stroke-width="1.5"/><circle class="d-gold" cx="50" cy="66" r="7" stroke-width="1.5"/><circle class="d-lup" cx="70" cy="66" r="7" stroke-width="1.5"/><circle class="d-sage" cx="90" cy="66" r="7" stroke-width="1.5"/><rect class="d-gold" x="40" y="82" width="90" height="16" rx="8" stroke-width="1.5"/><rect class="d-softf" x="40" y="106" width="80" height="5"/><rect class="d-softf" x="40" y="116" width="60" height="5"/><rect class="d-softf" x="55" y="128" width="60" height="10" rx="5" opacity="0.5"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="210" y="36" width="70" height="8"/><rect class="d-softf" x="210" y="56" width="80" height="5"/><rect class="d-softf" x="210" y="66" width="60" height="5"/><rect class="d-softf" x="210" y="84" width="90" height="5"/><rect class="d-softf" x="210" y="94" width="90" height="5"/><rect class="d-inkf" x="210" y="118" width="90" height="18" rx="9"/></svg>', alt:"Two phone screens for the same booking. B has a red badge, three colored dots, a bright yellow bar and a pale, faded button at the bottom. A has only the title, short lines of details and one dark button.", q:"Which screen follows heuristic 8, aesthetic and minimalist design?", options:[
-      {t:"A", ok:true, why:"Nothing competes with the details and the main button."},
-      {t:"B", why:"The badge, dots and bright bar all compete with the faded main button."}
+      {t:"A", ok:true, why:"You see the details and the main button, and nothing competes with them."},
+      {t:"B", why:"The badge, the dots and the bright bar all stand out more than the faded main button."}
     ]},
     {id:"d1u12-l4-x8", after:5, type:"order", q:"Put the steps of a heuristic review in order.", items:[
-      {t:"Choose real tasks", why:"You review while doing something real."},
-      {t:"Go through each task twice", why:"You go through once for a feel, and once in detail."},
-      {t:"Note each problem with its heuristic", why:"Say where, what and why."},
-      {t:"Rate the severity of each problem", why:"You rate each problem from 0 to 4."},
-      {t:"Fix the worst problems first", why:"Severity sets the order."}
+      {t:"Choose real tasks", why:"Start with real tasks, because you review the design while you do something real."},
+      {t:"Go through each task twice", why:"The first time, you get a feeling for the task. The second time, you look at the details."},
+      {t:"Note each problem with its heuristic", why:"While you go through the tasks, write down where each problem is, what it is and why it’s a problem."},
+      {t:"Rate the severity of each problem", why:"Once you have your list, give each problem a number from 0 to 4."},
+      {t:"Fix the worst problems first", why:"The severity tells you which problems to fix first."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -955,44 +955,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l5-x1", after:1, type:"mcq", q:"Where should the most used action go on a phone screen?", options:[
-      {t:"In the lower middle, within thumb reach", ok:true, why:"Thumbs reach the lower middle in most grips."},
-      {t:"In the top corner on the far side from the thumb", why:"That is the hardest place to reach with one hand."},
-      {t:"Hidden behind a swipe", why:"Gestures are invisible; the main action must be visible."},
-      {t:"In the status bar", why:"The status bar belongs to the phone, not the app."}
+      {t:"In the lower middle, within thumb reach", ok:true, why:"In most grips, your thumb can easily reach the lower middle of the screen."},
+      {t:"In the top corner on the far side from the thumb", why:"When you hold the phone in one hand, this corner is the hardest place to reach."},
+      {t:"Hidden behind a swipe", why:"People can’t see a gesture, and the main action has to be visible."},
+      {t:"In the status bar", why:"The status bar belongs to the phone, so an app can’t put its buttons there."}
     ]},
     {id:"d1u12-l5-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 196"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-inkf" x="40" y="40" width="90" height="20" rx="10"/><rect class="d-softf" x="40" y="80" width="80" height="6"/><rect class="d-softf" x="40" y="92" width="90" height="6"/><rect class="d-softf" x="40" y="104" width="70" height="6"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-softf" x="210" y="40" width="80" height="6"/><rect class="d-softf" x="210" y="52" width="90" height="6"/><rect class="d-softf" x="210" y="64" width="70" height="6"/><rect class="d-inkf" x="210" y="150" width="90" height="20" rx="10"/></svg>', alt:"Two phone screens with the same text and the same dark button. In B, the button is at the top of the screen. In A, it is near the bottom, above a small gap.", q:"Which layout is easier for one-handed booking?", options:[
-      {t:"A", ok:true, why:"The button is in the lower part, within thumb reach, and not on the very edge."},
-      {t:"B", why:"A button at the top is a stretch for a thumb on a large phone."}
+      {t:"A", ok:true, why:"You can reach the button with your thumb, and it isn’t right on the edge of the screen."},
+      {t:"B", why:"On a large phone, you have to stretch your thumb to reach a button at the top."}
     ]},
     {id:"d1u12-l5-x3", after:2, type:"mcq", q:"A store’s website shows the delivery price only when the pointer rests over the cart. What is the problem?", options:[
-      {t:"Phones have no hover, so many never see it", ok:true, why:"Hover is a bonus on desktops; important information must be visible."},
-      {t:"Hover effects are banned by WCAG 2.2", why:"They are allowed; they just can’t be the only way."},
-      {t:"Delivery prices should never be shown before payment", why:"People need the price before they decide."},
-      {t:"Hover makes the page load slowly", why:"Speed is not the problem."}
+      {t:"Phones have no hover, so many never see it", ok:true, why:"You can use hover as an extra on desktops, but important information has to be visible without it."},
+      {t:"Hover effects are banned by WCAG 2.2", why:"WCAG allows hover effects. They just can’t be the only way to get the information."},
+      {t:"Delivery prices should never be shown before payment", why:"People need to know the delivery price before they decide to buy."},
+      {t:"Hover makes the page load slowly", why:"Hover doesn’t make the page slow, so that isn’t the problem."}
     ]},
     {id:"d1u12-l5-x4", after:5, type:"sort", q:"Sort each pattern: is it more typical of phones or of desktops?", buckets:["Phone","Desktop"], items:[
-      {t:"A tab bar at the bottom", b:0, why:"It is within thumb reach on a narrow screen."},
-      {t:"A side panel of links", b:1, why:"Wide screens have room for it."},
-      {t:"A full-width button at the bottom", b:0, why:"It is easy for a thumb, but too big on a wide screen."},
-      {t:"Several columns side by side", b:1, why:"Phones usually show one column."},
-      {t:"A hint that appears on hover", b:1, why:"Only pointers can hover."}
+      {t:"A tab bar at the bottom", b:0, why:"On a narrow phone screen, your thumb can reach the tabs at the bottom."},
+      {t:"A side panel of links", b:1, why:"A wide screen has enough room for a panel at the side."},
+      {t:"A full-width button at the bottom", b:0, why:"A full-width button is easy to tap with your thumb, but it looks too big on a wide screen."},
+      {t:"Several columns side by side", b:1, why:"Phones usually show only one column, because the screen is narrow."},
+      {t:"A hint that appears on hover", b:1, why:"You need a pointer to hover, and phones usually don’t have one."}
     ]},
     {id:"d1u12-l5-x5", after:6, type:"mcq", q:"What is the safe area of a phone screen?", options:[
-      {t:"The part no system bar or cutout covers", ok:true, why:"Keep buttons and important text inside it."},
-      {t:"The part of the screen protected by a password", why:"That is about security, not layout."},
-      {t:"The top half of the screen", why:"The safe area is almost the whole screen, minus the system parts."},
-      {t:"The bottom 34 px of the screen, near the home indicator", why:"That strip is often covered by the home indicator."}
+      {t:"The part no system bar or cutout covers", ok:true, why:"Keep your buttons and important text inside the safe area."},
+      {t:"The part of the screen protected by a password", why:"A password protects your data, but the safe area is about layout."},
+      {t:"The top half of the screen", why:"The safe area is almost the whole screen. Only the parts that the system uses are left out."},
+      {t:"The bottom 34 px of the screen, near the home indicator", why:"The home indicator often covers this strip, so it isn’t safe for buttons."}
     ]},
     {id:"d1u12-l5-x6", after:6, type:"mcq", q:"Mateus types his email in a form on his phone. The Send button is at the bottom of the screen. What should the designer check?", options:[
-      {t:"That the keyboard doesn’t hide the field and the button", ok:true, why:"The on-screen keyboard can cover close to half the screen."},
-      {t:"That the button turns red while he types", why:"A color change doesn’t solve a hidden button."},
-      {t:"That the keyboard is in a pleasant color that matches the brand", why:"The app doesn’t control that, and it isn’t the problem."},
-      {t:"That the form has no button at all", why:"People need a clear way to send."}
+      {t:"That the keyboard doesn’t hide the field and the button", ok:true, why:"The keyboard on the screen can cover close to half of it, so Mateus may not see the button."},
+      {t:"That the button turns red while he types", why:"If the keyboard hides the button, Mateus can’t see its color either."},
+      {t:"That the keyboard is in a pleasant color that matches the brand", why:"The app can’t choose the color of the keyboard, and the color isn’t the problem."},
+      {t:"That the form has no button at all", why:"Mateus needs a clear way to send the form."}
     ]},
-    {id:"d1u12-l5-x8", after:6, type:"match", q:"Match each problem to a better design.", pairs:[["A price shown only on hover","Show the price on the page","Phones have no hover."],["Delete only by swiping left","Add a visible Delete button","Gestures are hidden; WCAG 2.5.1 asks for a single-tap way too."],["The Send button hidden by the keyboard","Let the screen scroll so the button shows","People must see the button while typing."],["Delete right next to Save","Move Delete away from Save","A slip of the thumb shouldn’t cause harm."]]},
+    {id:"d1u12-l5-x8", after:6, type:"match", q:"Match each problem to a better design.", pairs:[["A price shown only on hover","Show the price on the page","You can’t hover on a phone, so show the price to everyone."],["Delete only by swiping left","Add a visible Delete button","Nobody can see a gesture. WCAG 2.5.1 also asks for a way to do it with a single tap."],["The Send button hidden by the keyboard","Let the screen scroll so the button shows","People need to see the button while they’re typing."],["Delete right next to Save","Move Delete away from Save","If your thumb slips, you shouldn’t lose your work."]]},
     {id:"d1u12-l5-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 186"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="10" y="24" width="320" height="64" rx="4" stroke-width="1.5"/><rect class="d-softf" x="20" y="36" width="300" height="5"/><rect class="d-softf" x="20" y="46" width="296" height="5"/><rect class="d-softf" x="20" y="56" width="300" height="5"/><rect class="d-inkf" x="20" y="68" width="300" height="12" rx="6"/><text x="10" y="108" font-weight="bold">A</text><rect class="d-panel" x="10" y="116" width="320" height="64" rx="4" stroke-width="1.5"/><rect class="d-softf" x="10" y="116" width="60" height="64" opacity="0.3"/><rect class="d-softf" x="84" y="128" width="170" height="5"/><rect class="d-softf" x="84" y="138" width="166" height="5"/><rect class="d-softf" x="84" y="148" width="160" height="5"/><rect class="d-inkf" x="84" y="160" width="80" height="12" rx="6"/></svg>', alt:"Two desktop pages. In B, the text and a button stretch across the whole width. In A, there is a side panel of links on the left, the text is narrower, and the button is a normal size.", q:"Which desktop layout uses the wide screen better?", options:[
-      {t:"A", ok:true, why:"Navigation is visible, lines are a comfortable length, and the button is a normal size."},
-      {t:"B", why:"It is the phone layout stretched: long lines and a huge button."}
+      {t:"A", ok:true, why:"You can see the navigation, the lines have a comfortable length and the button has a normal size."},
+      {t:"B", why:"Somebody only stretched the phone layout, so the lines are too long and the button is huge."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1137,53 +1137,53 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u12-l6-x1", after:1, type:"match", q:"Match each WCAG principle to an example.", pairs:[["Perceivable","Alt text for an image, and enough contrast","People can see or hear it."],["Operable","Every button works with a keyboard","People can use it."],["Understandable","An error message that says how to fix it","People can make sense of it."],["Robust","Code that works with screen readers","It works with assistive technology."]]},
+    {id:"d1u12-l6-x1", after:1, type:"match", q:"Match each WCAG principle to an example.", pairs:[["Perceivable","Alt text for an image, and enough contrast","With alt text and good contrast, people can see or hear what’s there."],["Operable","Every button works with a keyboard","People can use the page even if they only have a keyboard."],["Understandable","An error message that says how to fix it","A clear error message helps people understand the page."],["Robust","Code that works with screen readers","Robust code also works with assistive technology, such as a screen reader."]]},
     {id:"d1u12-l6-x2", after:1, type:"mcq", q:"Which WCAG level do many laws and public-sector rules point to?", options:[
-      {t:"AA", ok:true, why:"Level AA is the usual target."},
-      {t:"A only", why:"A is the minimum; most rules ask for AA."},
-      {t:"AAA for every page", why:"AAA is the strictest level; W3C doesn’t expect whole sites to meet it."},
-      {t:"WCAG has no levels", why:"It has three: A, AA and AAA."}
+      {t:"AA", ok:true, why:"Most laws and public-sector rules ask for level AA."},
+      {t:"A only", why:"Level A is the minimum, and most rules ask for more."},
+      {t:"AAA for every page", why:"AAA is the strictest level. The W3C doesn’t expect whole sites to meet it."},
+      {t:"WCAG has no levels", why:"WCAG has three levels: A, AA and AAA."}
     ]},
     {id:"d1u12-l6-x3", after:2, type:"mcq", q:"The lab shows “4.48 (just under 4.5)” for 14-px text. Does it pass WCAG level AA?", options:[
-      {t:"No, 4.5 : 1 is the minimum", ok:true, why:"The rule uses the exact value, and 4.48 is below 4.5."},
-      {t:"Yes: 4.48 rounds up to 4.5", why:"Pass or fail uses the exact value, not a rounded one."},
-      {t:"Yes: 14 px counts as large text", why:"Large text starts at 24 px, or about 18.66 px bold."},
-      {t:"It depends on the brand colors the company chose", why:"The rule is a number, not a matter of taste."}
+      {t:"No, 4.5 : 1 is the minimum", ok:true, why:"WCAG uses the exact value, and 4.48 is a little below 4.5."},
+      {t:"Yes: 4.48 rounds up to 4.5", why:"You can’t round the number. WCAG uses the exact value."},
+      {t:"Yes: 14 px counts as large text", why:"Text only counts as large from 24 px, or from about 18.66 px if it’s bold."},
+      {t:"It depends on the brand colors the company chose", why:"The rule is a number, and it’s the same for every brand color."}
     ]},
     {id:"d1u12-l6-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 100"><rect class="d-panel" x="10" y="10" width="320" height="80" rx="8" stroke-width="1.5"/><circle class="d-ink" cx="60" cy="50" r="12" stroke-width="3"/><circle class="d-ink" cx="60" cy="50" r="4" stroke-width="2"/><path class="d-ink" d="M60 30 V36 M60 64 V70 M40 50 H46 M74 50 H80 M46 36 L50 40 M70 60 L74 64 M74 36 L70 40 M50 60 L46 64" stroke-width="3" stroke-linecap="round"/><path class="d-soft" d="M100 50 H130" stroke-width="1.5" stroke-dasharray="4 3"/><rect class="d-gold" x="140" y="32" width="170" height="36" rx="18" stroke-width="1.5"/><text x="225" y="55" text-anchor="middle">“button”</text></svg>', alt:"A gear icon with no label. A dashed line leads to a speech bubble with the single word button, which is all a screen reader says.", q:"An icon button shows only a gear. What does it need so that a screen-reader user knows what it does?", options:[
-      {t:"An accessible name, such as “Settings”", ok:true, why:"Without a name, it is read as just “button”."},
-      {t:"A brighter color that stands out from the page", why:"Color doesn’t help someone who can’t see the screen."},
-      {t:"A bigger gear", why:"Size helps tapping, not knowing what it does."},
-      {t:"A sound when it is tapped", why:"The person needs to know before tapping."}
+      {t:"An accessible name, such as “Settings”", ok:true, why:"Without a name, a screen reader only says “button.”"},
+      {t:"A brighter color that stands out from the page", why:"A brighter color doesn’t help people who can’t see the screen."},
+      {t:"A bigger gear", why:"A bigger gear is easier to tap, but it still doesn’t say what the button does."},
+      {t:"A sound when it is tapped", why:"People need to know what the button does before they tap it."}
     ]},
     {id:"d1u12-l6-x5", after:4, type:"mcq", q:"A button shows the words “Reserve table”, but its name in the code is “Submit form”. Lerato uses voice control and says “Tap Reserve table”. What happens?", options:[
-      {t:"It may fail, because the name lacks the visible words", ok:true, why:"WCAG 2.5.3 Label in Name asks the name to include the visible words."},
-      {t:"It always works, because voice control reads the screen", why:"Voice control uses the control’s name."},
-      {t:"The phone books two tables, one for each of the two names", why:"Names don’t create extra actions."},
-      {t:"Nothing is wrong, because names never matter", why:"Names are how assistive technology finds controls."}
+      {t:"It may fail, because the name lacks the visible words", ok:true, why:"WCAG 2.5.3 Label in Name says that the name in the code should include the words people see."},
+      {t:"It always works, because voice control reads the screen", why:"Voice control listens for the name in the code, and it may not know the words on the screen."},
+      {t:"The phone books two tables, one for each of the two names", why:"A button does only one thing, even if its name and its label are different."},
+      {t:"Nothing is wrong, because names never matter", why:"Names do matter, because assistive technology uses them to find buttons and fields."}
     ]},
-    {id:"d1u12-l6-x6", after:0, type:"match", q:"Microsoft’s inclusive design guide shows the same need as permanent, temporary or situational. Match each person to the type.", pairs:[["Ahmad has one arm","Permanent","It is a lasting condition."],["Ji-woo broke her wrist last week","Temporary","It will heal."],["Rafael is holding a sleeping baby","Situational","The situation limits him for now."]]},
+    {id:"d1u12-l6-x6", after:0, type:"match", q:"Microsoft’s inclusive design guide shows the same need as permanent, temporary or situational. Match each person to the type.", pairs:[["Ahmad has one arm","Permanent","Ahmad’s condition is lasting, so it’s permanent."],["Ji-woo broke her wrist last week","Temporary","Ji-woo’s wrist will heal, so the need is temporary."],["Rafael is holding a sleeping baby","Situational","Rafael has only one free hand at the moment, because of the situation."]]},
     {id:"d1u12-l6-x7", after:12, type:"mcq", q:"A company adds a one-line “accessibility overlay” widget to its website. Is the site now accessible?", options:[
-      {t:"No: overlays can’t replace accessible design", ok:true, why:"Many experts and disabled users have criticized them."},
-      {t:"Yes, the widget finds and fixes every problem automatically", why:"No tool can judge every problem, such as poor alt text or unclear errors."},
-      {t:"Yes, if the widget has a blue icon", why:"The icon changes nothing."},
-      {t:"Only on desktop computers", why:"The problem is the same on every device."}
+      {t:"No: overlays can’t replace accessible design", ok:true, why:"Many experts and disabled users have criticized overlays."},
+      {t:"Yes, the widget finds and fixes every problem automatically", why:"No tool can judge every problem. For example, it can’t tell if alt text is poor or an error message is unclear."},
+      {t:"Yes, if the widget has a blue icon", why:"The color of the widget’s icon doesn’t change anything on the site."},
+      {t:"Only on desktop computers", why:"The site has the same problem on every device."}
     ]},
     {id:"d1u12-l6-x9", after:12, type:"sort", q:"Sort each check: can an automatic checker measure it, or does it need a person to judge?", buckets:["A tool can measure it","A person must judge it"], items:[
-      {t:"The contrast ratio of a text color", b:0, why:"It is a calculation from two colors."},
-      {t:"Whether an image has any alt text at all", b:0, why:"A tool can see if the text is missing."},
-      {t:"Whether the alt text is useful", b:1, why:"Only a person can judge what the image means here."},
-      {t:"Whether an error message makes sense", b:1, why:"Meaning needs human judgment."},
-      {t:"Whether the reading order makes sense", b:1, why:"A tool can list the order, but a person judges it."},
-      {t:"The size of a tap target in pixels", b:0, why:"It is a measurement."}
+      {t:"The contrast ratio of a text color", b:0, why:"A tool can calculate the contrast ratio from the two colors."},
+      {t:"Whether an image has any alt text at all", b:0, why:"A tool can see that the alt text is missing."},
+      {t:"Whether the alt text is useful", b:1, why:"Only a person can judge what an image means on this page."},
+      {t:"Whether an error message makes sense", b:1, why:"A tool can’t tell if a message makes sense. You need a person for that."},
+      {t:"Whether the reading order makes sense", b:1, why:"A tool can list the order, but a person has to judge whether it makes sense."},
+      {t:"The size of a tap target in pixels", b:0, why:"A tool can measure the size in pixels."}
     ]},
     {id:"d1u12-l6-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><text x="10" y="42" class="s">Email</text><rect class="d-panel" x="10" y="50" width="150" height="34" rx="4" stroke-width="0.6" opacity="0.5"/><text x="180" y="18" font-weight="bold">B</text><text x="180" y="42" class="s">Email</text><rect class="d-ink" x="180" y="50" width="150" height="34" rx="4" stroke-width="2"/></svg>', alt:"Two email fields with the label Email above them. In A, the box outline is very faint, almost invisible. In B, the box outline is dark and clear.", q:"Which field meets WCAG 1.4.11 Non-text Contrast more clearly?", options:[
-      {t:"A", why:"A very faint outline makes the field hard to find."},
-      {t:"B", ok:true, why:"People need to see where the field is; its edge needs at least 3 : 1."}
+      {t:"A", why:"The outline is so faint that people can hardly find the field."},
+      {t:"B", ok:true, why:"People need to see where the field is, so its edge needs at least 3 : 1."}
     ]},
     {id:"d1u12-l6-x10", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-softf" x="22" y="48" width="126" height="34" rx="17" opacity="0.15"/><text x="85" y="70" text-anchor="middle" font-weight="bold">Cancel</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><text x="192" y="48" font-weight="bold">Email</text><rect class="d-soft" x="192" y="56" width="126" height="32" rx="3" stroke-width="1" opacity="0.35"/></svg>', alt:"A: a very pale pill with the bold word Cancel on it. B: the label Email above an empty field whose border is a faint light gray line.", q:"One of these fails WCAG 1.4.11 Non-text Contrast. Which one?", options:[
-      {t:"A", why:"The word Cancel already shows that it is a button, so the pale pill doesn’t need 3 : 1."},
-      {t:"B", ok:true, why:"The faint border is the only thing that shows where the field is, so it needs 3 : 1."}
+      {t:"A", why:"The word “Cancel” already shows that it’s a button, so the pale shape around it doesn’t need 3 : 1."},
+      {t:"B", ok:true, why:"Only the faint border shows people where the field is, so the border needs 3 : 1."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1323,45 +1323,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l7-x1", after:0, type:"mcq", q:"Which description fits a design system best?", options:[
-      {t:"Shared rules and ready-made parts", ok:true, why:"It includes tokens, components, patterns and guidance."},
-      {t:"A folder of nice photos and logos that the company likes", why:"That is an asset library, which is at most one small part of a system."},
-      {t:"The computer that runs an app", why:"That is hardware, not design."},
-      {t:"One designer’s personal style", why:"A system is shared by many people."}
+      {t:"Shared rules and ready-made parts", ok:true, why:"A design system includes tokens, components, patterns and guidance."},
+      {t:"A folder of nice photos and logos that the company likes", why:"A folder of photos and logos is an asset library. It’s at most a small part of a design system."},
+      {t:"The computer that runs an app", why:"A computer is hardware, and a design system is about design."},
+      {t:"One designer’s personal style", why:"Many people share a design system, so it can’t be one person’s style."}
     ]},
-    {id:"d1u12-l7-x2", after:1, type:"match", q:"Match each token to what it is used for.", pairs:[["color-primary","Primary buttons and the current tab","It is the main action color."],["color-on-primary","Words on primary buttons","It is paired with color-primary for contrast."],["space-16","The gap between stacked buttons","It is a step on the spacing scale."],["radius-button","The corners of buttons","It gives the same corners everywhere."]]},
+    {id:"d1u12-l7-x2", after:1, type:"match", q:"Match each token to what it is used for.", pairs:[["color-primary","Primary buttons and the current tab","The name tells you that this is the color for the main actions."],["color-on-primary","Words on primary buttons","You use it together with color-primary, so the words have enough contrast."],["space-16","The gap between stacked buttons","The number 16 is one of the steps on the spacing scale."],["radius-button","The corners of buttons","With this token, all the buttons have the same corners."]]},
     {id:"d1u12-l7-x3", after:2, type:"mcq", q:"Why name a token “color-primary” instead of “teal-dark”?", options:[
-      {t:"The name still fits if the brand color changes", ok:true, why:"Names by purpose survive a redesign."},
-      {t:"Short names load faster", why:"Both names are short; speed isn’t the reason."},
-      {t:"Color names are not allowed in code", why:"They are allowed, but they stop making sense when the value changes."},
-      {t:"It makes the teal color look darker and stronger on every screen", why:"A name doesn’t change how a color looks."}
+      {t:"The name still fits if the brand color changes", ok:true, why:"The color may change in a redesign, but it’s still the primary color, so the name still fits."},
+      {t:"Short names load faster", why:"Both names are short, and the length doesn’t change the speed."},
+      {t:"Color names are not allowed in code", why:"You can use color names in code. The trouble starts when the color changes and the name doesn’t."},
+      {t:"It makes the teal color look darker and stronger on every screen", why:"The name of a color doesn’t change how it looks."}
     ]},
     {id:"d1u12-l7-x4", after:3, type:"mcq", q:"In a design tool, Sina changes the main button component from teal to purple. What happens to the 200 buttons already placed on screens?", options:[
-      {t:"Every instance turns purple; the words stay", ok:true, why:"Instances follow the main component but keep their own words."},
-      {t:"Nothing; each must be changed by hand", why:"That is what happens without components."},
-      {t:"They all change their words to match the main one", why:"Instances keep their own words."},
-      {t:"They are deleted", why:"Changing the main component doesn’t delete instances."}
+      {t:"Every instance turns purple; the words stay", ok:true, why:"The instances follow the main component, but each one keeps its own words."},
+      {t:"Nothing; each must be changed by hand", why:"Without components, Sina would have to change all 200 buttons by hand."},
+      {t:"They all change their words to match the main one", why:"Each instance keeps its own words when the main component changes."},
+      {t:"They are deleted", why:"No button disappears when you change the main component."}
     ]},
     {id:"d1u12-l7-x5", after:6, type:"sort", q:"Sort each item into the layer of a design system it belongs to.", buckets:["Token","Component","Pattern"], items:[
-      {t:"space-24 = 24 px", b:0, why:"It is a named value."},
-      {t:"color-text = #222222", b:0, why:"It is a named value."},
-      {t:"A text field with a label", b:1, why:"It is a reusable part."},
-      {t:"A tab bar", b:1, why:"It is a reusable part."},
-      {t:"How to confirm a deletion", b:2, why:"It is a way of combining parts for a common task."},
-      {t:"How to ask for a date", b:2, why:"It is a common task with a proven solution."}
+      {t:"space-24 = 24 px", b:0, why:"A spacing value with a name is a token."},
+      {t:"color-text = #222222", b:0, why:"A color value with a name is a token."},
+      {t:"A text field with a label", b:1, why:"You can use the same text field again and again, so it’s a component."},
+      {t:"A tab bar", b:1, why:"A tab bar is a part that you can use on many screens."},
+      {t:"How to confirm a deletion", b:2, why:"Many screens need to confirm a deletion. A pattern shows how to combine the parts for that."},
+      {t:"How to ask for a date", b:2, why:"Asking for a date is a common task, and there’s a solution for it that works well."}
     ]},
     {id:"d1u12-l7-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-inkf" x="10" y="24" width="150" height="30" rx="15"/><rect class="d-lup" x="10" y="62" width="150" height="30" rx="15" stroke-width="1.5"/><text x="85" y="118" text-anchor="middle" font-weight="bold">Cancel</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-inkf" x="180" y="24" width="150" height="30" rx="15"/><rect class="d-lup" x="190" y="62" width="130" height="36" rx="3" stroke-width="1.5"/><text x="255" y="126" text-anchor="middle" font-weight="bold">Cancel</text></svg>', alt:"Two sets of three buttons. In A, a dark pill and a pale pill with exactly the same width and corners, and the word Cancel. In B, a dark pill, a pale square-cornered box of a different width and height, and the word Cancel.", q:"Which set looks like one button component with variants?", options:[
-      {t:"A", ok:true, why:"They have the same width, height and corners; only the emphasis changes."},
-      {t:"B", why:"Different corners, sizes and styles look like parts from different apps."}
+      {t:"A", ok:true, why:"The buttons have the same width, height and corners. They only differ in how strongly they stand out."},
+      {t:"B", why:"The corners, sizes and styles are all different, so the buttons look like parts of different apps."}
     ]},
     {id:"d1u12-l7-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="140" rx="8" stroke-width="1.5"/><rect class="d-softf" x="22" y="36" width="100" height="20" rx="4"/><rect class="d-softf" x="22" y="72" width="100" height="20" rx="4"/><rect class="d-softf" x="22" y="108" width="100" height="20" rx="4"/><text x="152" y="68" class="s" text-anchor="end">16</text><text x="152" y="104" class="s" text-anchor="end">16</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="140" rx="8" stroke-width="1.5"/><rect class="d-softf" x="192" y="36" width="100" height="20" rx="4"/><rect class="d-softf" x="192" y="63" width="100" height="20" rx="4"/><rect class="d-softf" x="192" y="112" width="100" height="20" rx="4"/><text x="322" y="64" class="s" text-anchor="end">7</text><text x="322" y="102" class="s" text-anchor="end">29</text></svg>', alt:"Two columns of three fields. In A, the gaps between the fields are both 16. In B, the gaps are 7 and 29.", q:"Which column follows a spacing scale of 8, 16, 24 and 32?", options:[
-      {t:"A", ok:true, why:"Both gaps are 16, a step on the scale, so the column looks calm."},
-      {t:"B", why:"7 and 29 are not on the scale, and the uneven gaps look accidental."}
+      {t:"A", ok:true, why:"Both gaps are 16, which is a step on the scale, so the column looks calm."},
+      {t:"B", why:"The gaps are 7 and 29. These numbers aren’t on the scale, and the uneven gaps look like a mistake."}
     ]},
     {id:"d1u12-l7-x7", after:9, type:"mcq", q:"Which statement about Penpot is accurate?", options:[
-      {t:"It is open-source, runs in a browser, and has components", ok:true, why:"It also supports design tokens and shows code in its Inspect tab."},
-      {t:"It works only on iPhones", why:"It runs in a web browser and works best on a computer."},
-      {t:"It can only make printed posters", why:"It is built for screens and interfaces."},
-      {t:"It requires an expensive yearly license for every single person who uses it", why:"It is free and open-source; there is a free hosted plan for small teams."}
+      {t:"It is open-source, runs in a browser, and has components", ok:true, why:"Penpot also supports design tokens, and it shows code in its Inspect tab."},
+      {t:"It works only on iPhones", why:"Penpot runs in a web browser and works best on a computer."},
+      {t:"It can only make printed posters", why:"Penpot was made for designing screens and interfaces."},
+      {t:"It requires an expensive yearly license for every single person who uses it", why:"Penpot is free and open-source, and small teams can use a free hosted plan."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1471,42 +1471,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l8-x1", after:0, type:"mcq", q:"Why do usability tests watch people instead of only asking for opinions?", options:[
-      {t:"What people do often differs from what they say", ok:true, why:"People are polite and poor at predicting their own behavior."},
-      {t:"People are not allowed to speak during tests", why:"They are encouraged to think aloud."},
-      {t:"Opinions take too long to write down", why:"Time isn’t the reason."},
-      {t:"Watching is cheaper than asking, because it needs no notes or people at all", why:"Both need people; watching shows behavior."}
+      {t:"What people do often differs from what they say", ok:true, why:"People want to be polite, and they’re not good at predicting their own behavior."},
+      {t:"People are not allowed to speak during tests", why:"In a usability test, you ask people to think aloud."},
+      {t:"Opinions take too long to write down", why:"You can write down opinions quickly, so time isn’t the reason."},
+      {t:"Watching is cheaper than asking, because it needs no notes or people at all", why:"You need people and notes for both. When you watch, you see what people do."}
     ]},
     {id:"d1u12-l8-x2", after:2, type:"mcq", q:"Which statement about Nielsen’s five-user advice is accurate?", options:[
-      {t:"It assumes similar users, and suggests several small rounds", ok:true, why:"He advised three rounds of five, and more people for different groups."},
-      {t:"It proves that five people will always find every single problem", why:"His model says about 85%, and later studies found wide variation."},
-      {t:"It applies to studies that measure exact times", why:"Studies of numbers need far more people; he suggested about 20."},
-      {t:"It says one person is enough for any test", why:"One person finds only about 31% in his model."}
+      {t:"It assumes similar users, and suggests several small rounds", ok:true, why:"Nielsen advised three rounds with five people, and more people if you have different groups."},
+      {t:"It proves that five people will always find every single problem", why:"Nielsen’s model says that five people find about 85%, and later studies found that this varies a lot."},
+      {t:"It applies to studies that measure exact times", why:"If you want to measure numbers, you need far more people. Nielsen suggested about 20."},
+      {t:"It says one person is enough for any test", why:"In Nielsen’s model, one person finds only about 31% of the problems."}
     ]},
     {id:"d1u12-l8-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><path class="d-ink" d="M40 14 V124 H320" stroke-width="1.5"/><path class="d-ink" d="M40 124 L58.7 90 L77.3 66.4 L96 50.2 L114.7 39 L133.3 31.2 L152 25.9 L189.3 19.6 L226.7 16.6 L320 14.4" stroke-width="2.5" stroke-linejoin="round"/><text x="34" y="18" text-anchor="end" class="s">100%</text><text x="34" y="128" text-anchor="end" class="s">0</text><text x="133" y="140" text-anchor="middle" class="s">5</text><text x="227" y="140" text-anchor="middle" class="s">10</text><text x="320" y="140" text-anchor="middle" class="s">15</text></svg>', alt:"The same rising curve as in the lesson: steep at first, then almost flat after about 10 people.", q:"What does the shape of this curve say?", options:[
-      {t:"Each extra person finds fewer new problems", ok:true, why:"The curve flattens: later people mostly repeat earlier findings."},
-      {t:"Testing more people always doubles what you find", why:"The curve flattens instead of rising steadily."},
-      {t:"Testing with five people finds nothing", why:"At five, the model shows about 85%."},
-      {t:"After 15 people the design is perfect", why:"It shows found problems, not a perfect design."}
+      {t:"Each extra person finds fewer new problems", ok:true, why:"The curve gets flatter, because later people mostly find the same problems again."},
+      {t:"Testing more people always doubles what you find", why:"The curve gets flatter as you add people, so you don’t find twice as much."},
+      {t:"Testing with five people finds nothing", why:"With five people, the model shows about 85% of the problems."},
+      {t:"After 15 people the design is perfect", why:"The curve only shows how many problems you’ve found. It doesn’t say that the design is perfect."}
     ]},
     {id:"d1u12-l8-x4", after:1, type:"mcq", q:"Wanjiru can test with 15 people this month. Following Nielsen’s advice, what should she do?", options:[
-      {t:"Three rounds of five, fixing the design between rounds", ok:true, why:"Each round checks the fixes and finds what the first round hid."},
-      {t:"One round of 15 at the very end", why:"Later people mostly repeat what earlier people found, and nothing gets checked."},
-      {t:"Fifteen rounds of one", why:"One person gives too little to see patterns."},
-      {t:"Skip testing, and ask all 15 people to rate the colors instead", why:"Ratings of colors don’t show usability problems."}
+      {t:"Three rounds of five, fixing the design between rounds", ok:true, why:"In each new round, Wanjiru can check the fixes and find problems that were hidden before."},
+      {t:"One round of 15 at the very end", why:"Later people would mostly find the same problems again, and Wanjiru couldn’t check any fixes."},
+      {t:"Fifteen rounds of one", why:"With only one person in a round, Wanjiru can’t see any patterns."},
+      {t:"Skip testing, and ask all 15 people to rate the colors instead", why:"If people rate the colors, Wanjiru doesn’t learn where they have problems."}
     ]},
     {id:"d1u12-l8-x5", after:3, type:"mcq", q:"Which task scenario is best for testing a booking screen?", options:[
-      {t:"“You want dinner here on Friday at 7. Arrange it.”", ok:true, why:"It gives a real goal, in everyday words, without naming the button."},
-      {t:"“Tap the Reserve button.”", why:"It gives the answer away."},
-      {t:"“Do you like the booking screen?”", why:"That asks for an opinion, not behavior."},
-      {t:"“Find the teal pill shape near the bottom of the screen and press it.”", why:"It describes the design and gives the answer away."}
+      {t:"“You want dinner here on Friday at 7. Arrange it.”", ok:true, why:"People get a real goal in everyday words, and the task doesn’t name the button."},
+      {t:"“Tap the Reserve button.”", why:"You tell people which button to tap, so you can’t see if they’d find it."},
+      {t:"“Do you like the booking screen?”", why:"People would give you their opinion, but you want to see what they do."},
+      {t:"“Find the teal pill shape near the bottom of the screen and press it.”", why:"You describe the button and where it is, so people don’t have to find it."}
     ]},
     {id:"d1u12-l8-x10", after:2, type:"mcq", q:"Laura Faulkner (2003) looked at many random groups of five people testing the same software. What did she find?", options:[
-      {t:"85% of the problems on average, but 55% to almost 100% in single groups", ok:true, why:"The average matched Nielsen’s model; single groups varied a lot."},
-      {t:"Every random group of five found all of the problems", why:"Some groups found only about half."},
-      {t:"Groups of five found about a third of the problems on average", why:"The average was 85%."},
-      {t:"Each group of five found exactly 85% of the problems", why:"85% was the average; single groups ranged from 55% to almost 100%."}
+      {t:"85% of the problems on average, but 55% to almost 100% in single groups", ok:true, why:"The average was the same as in Nielsen’s model, but the single groups were very different."},
+      {t:"Every random group of five found all of the problems", why:"Some groups found only about half of the problems."},
+      {t:"Groups of five found about a third of the problems on average", why:"The average was much higher: 85%."},
+      {t:"Each group of five found exactly 85% of the problems", why:"The average was 85%, but single groups found from 55% to almost 100%."}
     ]},
-    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example from the booking test.", pairs:[["Goal","Can people book a table for a given day and time?","It says what you want to learn."],["People","Customers of different ages who sometimes eat out","They are people like the real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","It is a real situation that doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","It is asked before the session starts."]]}
+    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example from the booking test.", pairs:[["Goal","Can people book a table for a given day and time?","The goal says what you want to learn from the test."],["People","Customers of different ages who sometimes eat out","You need people who are like your real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","The scenario describes a real situation and doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","You ask for consent before the session starts."]]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"One task for something you run", how:["Think of something people use that you can change: a club sign-up form, a shared spreadsheet, a notice.","Write one task scenario for it, in everyday words that don’t name its buttons."]},
@@ -1605,41 +1605,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l8-x6", after:0, type:"mcq", q:"During a test, Hamid stops and stares at the screen for ten seconds. What should you do first?", options:[
-      {t:"Wait, then ask “What are you looking for?”", ok:true, why:"A neutral question keeps him talking without giving hints."},
-      {t:"Point to the right button", why:"Helping hides the problem you came to find."},
-      {t:"Say “It’s easy, just look at the bottom of the screen.”", why:"That is a hint, and it can make him feel judged."},
-      {t:"End the test at once", why:"Moments of hesitation are often the most useful."}
+      {t:"Wait, then ask “What are you looking for?”", ok:true, why:"With a neutral question, Hamid keeps talking and you don’t give any hints."},
+      {t:"Point to the right button", why:"You came to find this problem, and if you help, you hide it."},
+      {t:"Say “It’s easy, just look at the bottom of the screen.”", why:"You’d give Hamid a hint, and the word “easy” can make him feel judged."},
+      {t:"End the test at once", why:"You often learn the most when people hesitate, so keep going."}
     ]},
     {id:"d1u12-l8-x8", after:0, type:"sort", q:"Which notes describe behavior, and which are opinions or guesses?", buckets:["Behavior you saw","Opinion or guess"], items:[
-      {t:"Tapped the photo twice, then scrolled down", b:0, why:"It is what she did."},
-      {t:"Said “I’m looking for the time”", b:0, why:"It is what he said while working."},
-      {t:"Finished the booking in about 40 seconds", b:0, why:"It is something you saw."},
-      {t:"“She was confused”", b:1, why:"It is a guess about her feelings; note what she did instead."},
-      {t:"“He liked the green”", b:1, why:"It is an opinion, and it says nothing about whether he could book."}
+      {t:"Tapped the photo twice, then scrolled down", b:0, why:"You saw the person tap and scroll, so you’re describing what happened."},
+      {t:"Said “I’m looking for the time”", b:0, why:"You wrote down the person’s own words from the test."},
+      {t:"Finished the booking in about 40 seconds", b:0, why:"You can see on the clock how long somebody took."},
+      {t:"“She was confused”", b:1, why:"You’re guessing how the person felt. Write down what she did instead."},
+      {t:"“He liked the green”", b:1, why:"Whether he liked the color is an opinion. It doesn’t tell you if he could book."}
     ]},
     {id:"d1u12-l13-x1", after:0, type:"mcq", q:"Which opening sentence puts a participant at ease without leading?", options:[
-      {t:"“We’re testing the design, not you. If something is hard, that helps us.”", ok:true, why:"It is calm and honest, and it gives no hints."},
-      {t:"“This is very easy; you’ll be done in a minute.”", why:"If they struggle, they will feel slow and may hide it."},
-      {t:"“When you’re ready, please tap Reserve.”", why:"It names the button and gives the task away."},
-      {t:"“I designed this myself, so please be kind.”", why:"It invites polite praise instead of honest behavior."}
+      {t:"“We’re testing the design, not you. If something is hard, that helps us.”", ok:true, why:"The participant can relax, and you haven’t given any hints."},
+      {t:"“This is very easy; you’ll be done in a minute.”", why:"If it isn’t easy for them, they’ll feel slow and may hide their problems."},
+      {t:"“When you’re ready, please tap Reserve.”", why:"You name the button, so you’ve already told them what to do."},
+      {t:"“I designed this myself, so please be kind.”", why:"People will be polite and praise your design, and you won’t see how they really use it."}
     ]},
     {id:"d1u12-l8-x7", after:5, type:"order", q:"Put the steps of a small test in order.", items:[
-      {t:"Decide the goal and write task scenarios", why:"Know what you want to learn."},
-      {t:"Find people like your users and get consent", why:"This comes before the session starts."},
-      {t:"Watch them do the tasks while thinking aloud", why:"This is the session itself."},
-      {t:"List problems with counts and severity", why:"Turn notes into a ranked list."},
-      {t:"Fix the worst problems and test again", why:"You close the loop with a new round."}
+      {t:"Decide the goal and write task scenarios", why:"Before you do anything else, you need to know what you want to learn."},
+      {t:"Find people like your users and get consent", why:"You need your participants and their consent before a session can start."},
+      {t:"Watch them do the tasks while thinking aloud", why:"When everything is ready, you hold the session and watch."},
+      {t:"List problems with counts and severity", why:"After the session, turn your notes into a list with the worst problems at the top."},
+      {t:"Fix the worst problems and test again", why:"With a new round, you can see whether your fixes work."}
     ]},
     {id:"d1u12-l8-x9", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="22" font-weight="bold">A</text><text x="30" y="22">Couldn’t change the time</text><rect class="d-rose" x="30" y="30" width="180" height="16" stroke-width="1.5"/><text x="220" y="43" class="s">3 of 5, severity 3</text><text x="10" y="74" font-weight="bold">B</text><text x="30" y="74">Wished the green were darker</text><rect class="d-gold" x="30" y="82" width="60" height="16" stroke-width="1.5"/><text x="100" y="95" class="s">1 of 5, severity 1</text><text x="10" y="126" font-weight="bold">C</text><text x="30" y="126">Read the price twice</text><rect class="d-gold" x="30" y="134" width="120" height="12" stroke-width="1.5"/><text x="160" y="145" class="s">2 of 5, severity 1</text></svg>', alt:"Three findings with bars. A: couldn’t change the time, 3 of 5 people, severity 3, the longest bar. B: wished the green were darker, 1 of 5, severity 1. C: read the price twice, 2 of 5, severity 1.", q:"After a round of five, which finding should be fixed first?", options:[
-      {t:"A", ok:true, why:"It is the most common and the most serious: it stops people from finishing."},
-      {t:"B", why:"It is one person’s opinion about a color, with low severity."},
-      {t:"C", why:"Keep an eye on it, but it didn’t stop anyone."}
+      {t:"A", ok:true, why:"It happened to the most people, and it’s the most serious, because they couldn’t finish."},
+      {t:"B", why:"Only one person said it, and it’s an opinion about a color, so the severity is low."},
+      {t:"C", why:"Remember this problem for later, but it didn’t stop anyone."}
     ]},
     {id:"d1u12-l13-x2", after:5, type:"mcq", q:"In a round of five, one person couldn’t book at all; the other four could. What should you do?", options:[
-      {t:"Find out why, because it may affect many real users", ok:true, why:"One person’s problem can stand for many people like them."},
-      {t:"Ignore it, because four out of five succeeded", why:"A problem that stops someone completely is serious, even if it is rare in your test."},
-      {t:"Ask that person not to take part again", why:"Their problem is the most useful thing you learned."},
-      {t:"Add a note to the screen telling people to try harder", why:"That blames people instead of fixing the design."}
+      {t:"Find out why, because it may affect many real users", ok:true, why:"There may be many real users who are like this person and have the same problem."},
+      {t:"Ignore it, because four out of five succeeded", why:"This person couldn’t book at all. That’s serious, even if it only happened once in your test."},
+      {t:"Ask that person not to take part again", why:"You learned more from this person’s problem than from anything else."},
+      {t:"Add a note to the screen telling people to try harder", why:"The design has a problem, so don’t blame the people who use it."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1754,56 +1754,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l9-x1", after:0, type:"mcq", q:"Who coined the term “dark patterns”, and when?", options:[
-      {t:"Harry Brignull, in 2010", ok:true, why:"He began collecting examples; many now say “deceptive patterns”."},
-      {t:"Jakob Nielsen, in 1994", why:"Nielsen wrote the usability heuristics in 1994."},
-      {t:"The W3C, in WCAG 2.2", why:"WCAG is about accessibility, not dark patterns."},
-      {t:"Don Norman, in The Design of Everyday Things", why:"Norman wrote about affordances and signifiers."}
+      {t:"Harry Brignull, in 2010", ok:true, why:"Harry Brignull began to collect examples. Many people now say “deceptive patterns” instead."},
+      {t:"Jakob Nielsen, in 1994", why:"Nielsen published his usability heuristics in 1994, not this term."},
+      {t:"The W3C, in WCAG 2.2", why:"WCAG is about accessibility, not about dark patterns."},
+      {t:"Don Norman, in The Design of Everyday Things", why:"Don Norman wrote about affordances and signifiers."}
     ]},
-    {id:"d1u12-l9-x2", after:1, type:"match", q:"Match each example to its pattern.", pairs:[["“Send me offers” is already checked","Preselection","A choice is made for the person."],["“No thanks, I like paying full price”","Confirmshaming","It uses guilt when people say no."],["An ad that looks like a Download button","Disguised ad","It pretends to be part of the page."],["Join online, cancel only by phone","Hard to cancel","Leaving is much harder than joining."]]},
+    {id:"d1u12-l9-x2", after:1, type:"match", q:"Match each example to its pattern.", pairs:[["“Send me offers” is already checked","Preselection","Somebody else has already made the choice for you."],["“No thanks, I like paying full price”","Confirmshaming","The button tries to make you feel guilty when you say no."],["An ad that looks like a Download button","Disguised ad","The ad looks like a part of the page, so you click it by mistake."],["Join online, cancel only by phone","Hard to cancel","You can join in a minute, but it’s much harder to leave."]]},
     {id:"d1u12-l9-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="88" rx="8" stroke-width="1.5"/><rect class="d-lup" x="20" y="34" width="130" height="30" rx="15" stroke-width="2"/><text x="85" y="54" text-anchor="middle" class="s">Allow</text><rect class="d-lup" x="20" y="74" width="130" height="30" rx="15" stroke-width="2"/><text x="85" y="94" text-anchor="middle" class="s">Don’t allow</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="88" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="190" y="38" width="130" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="255" y="60" text-anchor="middle" font-weight="bold">Allow</text><text x="255" y="100" text-anchor="middle" class="s" opacity="0.5">not now</text></svg>', alt:"Two permission requests for notifications. A has two buttons of equal size and style, Allow and Don’t allow. B has a big dark Allow button and, below it, the words not now in tiny faded gray.", q:"An app asks whether it may send notifications. Which design is honest?", options:[
-      {t:"A", ok:true, why:"Both answers are fine for the person, so they look equal."},
-      {t:"B", why:"This is visual interference: the answer the app prefers is big, the other is nearly hidden."}
+      {t:"A", ok:true, why:"The person can choose either answer, so both look equally important."},
+      {t:"B", why:"The answer that the app wants is big, and the other one is almost hidden. This is called visual interference."}
     ]},
     {id:"d1u12-l9-x4", after:2, type:"mcq", q:"On a booking screen, Reserve is a big dark button and Cancel is a quieter text button. Is this a dark pattern?", options:[
-      {t:"No: booking is what people came to do", ok:true, why:"Fair emphasis serves the person’s own goal, and Cancel is still easy to find."},
-      {t:"Yes: every difference in emphasis is a trick", why:"Hierarchy is normal; it becomes deceptive when it works against the person."},
-      {t:"Yes: all buttons must be exactly the same color", why:"Lesson 2 asks for one primary button per screen."},
-      {t:"Only if Reserve is green", why:"The color alone doesn’t decide it."}
+      {t:"No: booking is what people came to do", ok:true, why:"The strong button helps people do what they want to do, and Cancel is still easy to find."},
+      {t:"Yes: every difference in emphasis is a trick", why:"It’s normal that one button stands out more. It becomes deceptive when it works against the person."},
+      {t:"Yes: all buttons must be exactly the same color", why:"Different button colors are fine. Lesson 2 even asks for one primary button on each screen."},
+      {t:"Only if Reserve is green", why:"You can’t tell from the color alone whether a button is deceptive."}
     ]},
     {id:"d1u12-l9-x5", after:1, type:"spot", q:"Oluwaseun is about to pay for a concert ticket. Tap the parts of this checkout that are deceptive patterns.", ask:"deceptive patterns", parts:[
-      {t:"Ticket: $45.00", flag:false, why:"The price is shown clearly."},
+      {t:"Ticket: $45.00", flag:false, why:"Oluwaseun can clearly see the price of the ticket."},
       " · ",
-      {t:"“Ticket protection $6.99” already added", flag:true, why:"This is sneaking or preselection: an extra he didn’t choose."},
+      {t:"“Ticket protection $6.99” already added", flag:true, why:"Oluwaseun didn’t choose this extra. The pattern is called sneaking or preselection."},
       " · ",
-      {t:"“Only 4:59 left to buy!” (restarts on reload)", flag:true, why:"False urgency: the timer isn’t real."},
+      {t:"“Only 4:59 left to buy!” (restarts on reload)", flag:true, why:"The timer starts again when you reload the page, so the time limit isn’t real. This is false urgency."},
       " · ",
-      {t:"Total: $51.99", flag:false, why:"A total is fine; the problem is what was added to it."},
+      {t:"Total: $51.99", flag:false, why:"It’s good to show the total. The problem is what the store added to it."},
       " · ",
-      {t:"Button: “Pay $51.99”", flag:false, why:"It is a clear label that names the amount."},
+      {t:"Button: “Pay $51.99”", flag:false, why:"The label is clear, because it says how much Oluwaseun will pay."},
       " · ",
-      {t:"Link: “No, I don’t care about my safety”", flag:true, why:"This is confirmshaming: it makes people feel guilty for saying no."}
+      {t:"Link: “No, I don’t care about my safety”", flag:true, why:"The link tries to make people feel guilty for saying no. This is confirmshaming."}
     ]},
     {id:"d1u12-l9-x6", after:5, type:"mcq", q:"A store wants urgency for a real sale that ends on Sunday. What is the honest design?", options:[
-      {t:"Show the real end date", ok:true, why:"A real, checkable deadline is information, not a trick."},
-      {t:"A 10-minute countdown that restarts on every visit", why:"That is false urgency."},
-      {t:"“Only 1 left!” on every item", why:"Fake scarcity is deceptive unless it is true."},
-      {t:"Hide the end date so that people hurry", why:"Hiding information people need is deceptive."}
+      {t:"Show the real end date", ok:true, why:"The sale really does end on Sunday, and people can check the date, so it helps them decide."},
+      {t:"A 10-minute countdown that restarts on every visit", why:"If the countdown starts again on every visit, the urgency is false."},
+      {t:"“Only 1 left!” on every item", why:"You can only say this if it’s true. If it isn’t, it’s fake scarcity, and that’s deceptive."},
+      {t:"Hide the end date so that people hurry", why:"People need to know when the sale ends, so it’s deceptive to hide the date."}
     ]},
     {id:"d1u12-l9-x7", after:5, type:"mcq", q:"Which question is the honest version of “Uncheck this box if you don’t want to not receive emails”?", options:[
-      {t:"“Email me news?” with an unchecked box", ok:true, why:"It is one plain question, with nothing chosen for the person."},
-      {t:"“Check to opt out of not being excluded from news”", why:"It is still a tangle of negatives."},
-      {t:"“Don’t uncheck this box” with the box already checked for the person", why:"It uses preselection and trick wording together."},
-      {t:"No question; send emails to everyone", why:"That removes the choice altogether."}
+      {t:"“Email me news?” with an unchecked box", ok:true, why:"People get one plain question, and nobody has chosen the answer for them."},
+      {t:"“Check to opt out of not being excluded from news”", why:"This sentence is still full of negatives, so it’s hard to know what to do."},
+      {t:"“Don’t uncheck this box” with the box already checked for the person", why:"The box is already checked, and the wording is confusing too, so there are two tricks here."},
+      {t:"No question; send emails to everyone", why:"Now people have no choice at all."}
     ]},
     {id:"d1u12-l9-x9", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="96" rx="8" stroke-width="1.5"/><rect class="d-ink" x="22" y="44" width="16" height="16" rx="2" stroke-width="2"/><path class="d-ink" d="M25 52 L29 57 L36 47" stroke-width="2.5" stroke-linecap="round"/><text x="46" y="57" class="s">Add insurance</text><text x="46" y="73" class="s">$6.99</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="96" rx="8" stroke-width="1.5"/><rect class="d-ink" x="192" y="44" width="16" height="16" rx="2" stroke-width="2"/><text x="216" y="57" class="s">Add insurance</text><text x="216" y="73" class="s">$6.99</text><text x="216" y="97" class="s">Covers lost bags</text></svg>', alt:"Two checkout options for insurance at 6.99 dollars. In A, the box is already checked. In B, the box is empty, with a short line explaining what it covers.", q:"Which checkout option is honest?", options:[
-      {t:"A", why:"This is preselection: the extra cost is chosen for the person."},
-      {t:"B", ok:true, why:"Nothing is chosen for the person, and the benefit is explained."}
+      {t:"A", why:"The extra cost is already chosen for the person. This is preselection."},
+      {t:"B", ok:true, why:"Nothing is chosen in advance, and people can read what they’d get for their money."}
     ]},
     {id:"d1u12-l9-x8", after:8, type:"mcq", q:"Your manager asks for a cancel link in pale gray, 10 px. What is the strongest first reply?", options:[
-      {t:"Explain the risks and offer an honest design", ok:true, why:"It gives reasons, plus an alternative that still helps the business."},
-      {t:"Do it, because the manager decides everything", why:"Designers share responsibility for what they build."},
-      {t:"Build it now, and raise concerns if complaints come in", why:"Once built, tricks tend to stay; raise the concern before building."},
-      {t:"Make the link pale but a little bigger, 12 px", why:"It still hides the way out; the pale gray is the main problem."}
+      {t:"Explain the risks and offer an honest design", ok:true, why:"You give your reasons, and you also offer a design that still helps the business."},
+      {t:"Do it, because the manager decides everything", why:"Designers share the responsibility for what they build."},
+      {t:"Build it now, and raise concerns if complaints come in", why:"Once a trick is built, it often stays. Talk about your concerns before you build it."},
+      {t:"Make the link pale but a little bigger, 12 px", why:"The way out is still hard to find, mainly because the gray is so pale."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1939,51 +1939,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u12-l10-x1", after:0, type:"mcq", q:"Besides a picture of the screen, what helps a developer most?", options:[
-      {t:"Sizes, tokens, states and edge cases", ok:true, why:"These are what a picture can’t show."},
-      {t:"A larger, higher-resolution picture of the same screen", why:"A bigger picture still shows only one moment."},
-      {t:"A list of the fonts you like", why:"They need the fonts used, as tokens, with sizes."},
-      {t:"Nothing; developers prefer to guess", why:"Guessing leads to differences and rework."}
+      {t:"Sizes, tokens, states and edge cases", ok:true, why:"A picture can’t show a developer any of this."},
+      {t:"A larger, higher-resolution picture of the same screen", why:"A bigger picture still shows the screen at only one moment."},
+      {t:"A list of the fonts you like", why:"Developers need the fonts that you use, as tokens and with their sizes."},
+      {t:"Nothing; developers prefer to guess", why:"If developers have to guess, the result looks different and they have to do it again."}
     ]},
-    {id:"d1u12-l10-x2", after:1, type:"match", q:"Match each design word to the CSS property that builds it.", pairs:[["Space inside a button, around its words","padding","Padding is inside the box."],["Space between two boxes","margin or gap","Margin and gap are outside the box."],["How round the corners are","border-radius","It works like Corners in the Design Lab."],["The smallest height a button may have","min-height","It can grow, but not shrink below this."]]},
+    {id:"d1u12-l10-x2", after:1, type:"match", q:"Match each design word to the CSS property that builds it.", pairs:[["Space inside a button, around its words","padding","Padding is inside the box, around the words."],["Space between two boxes","margin or gap","Both margin and gap make space outside the box."],["How round the corners are","border-radius","You know this setting as Corners in the Design Lab."],["The smallest height a button may have","min-height","With min-height, a button can get taller, but it can’t get lower than this height."]]},
     {id:"d1u12-l10-x3", after:1, type:"mcq", q:"Which set of spacing values follows an 8-point grid?", options:[
-      {t:"8, 16, 24, 40", ok:true, why:"All are multiples of 8."},
-      {t:"10, 15, 20, 25", why:"These are multiples of 5."},
-      {t:"7, 13, 18, 29", why:"These follow no scale."},
-      {t:"12, 18, 30, 44", why:"These are not multiples of 8."}
+      {t:"8, 16, 24, 40", ok:true, why:"You can divide all of these numbers by 8."},
+      {t:"10, 15, 20, 25", why:"These numbers are multiples of 5, not of 8."},
+      {t:"7, 13, 18, 29", why:"These numbers don’t follow any scale."},
+      {t:"12, 18, 30, 44", why:"You can’t divide any of these numbers by 8."}
     ]},
     {id:"d1u12-l10-x4", after:3, type:"mcq", q:"In the code, what does `var(--color-primary)` do?", options:[
-      {t:"Uses the value of the token --color-primary", ok:true, why:"Change the token once and every use updates."},
-      {t:"Picks a random color", why:"It uses the value set in :root."},
-      {t:"Makes the color darker", why:"var() reads a value; it doesn’t change it."},
-      {t:"Checks the contrast of the color against white", why:"CSS doesn’t check contrast; designers must."}
+      {t:"Uses the value of the token --color-primary", ok:true, why:"If you change the token once, the color changes everywhere you’ve used it."},
+      {t:"Picks a random color", why:"The color isn’t random. It’s the value that you set in :root."},
+      {t:"Makes the color darker", why:"With var(), you only read a value. You don’t change it."},
+      {t:"Checks the contrast of the color against white", why:"CSS doesn’t check the contrast, so the designer has to do that."}
     ]},
     {id:"d1u12-l10-x5", after:3, type:"mcq", q:"Why does the code use `min-height: 52px` instead of a fixed height?", options:[
-      {t:"So the button can grow when words wrap", ok:true, why:"Long labels and large text need room; a fixed height cuts them off."},
-      {t:"Because fixed heights are not allowed in CSS", why:"They are allowed; they just break with real content."},
-      {t:"To make the button load faster", why:"Height doesn’t affect loading."},
-      {t:"To make the button exactly 52 px on every phone and with every possible setting", why:"That is what a fixed height would do, and why it breaks."}
+      {t:"So the button can grow when words wrap", ok:true, why:"Long labels and large text need more room. If the height is fixed, they get cut off."},
+      {t:"Because fixed heights are not allowed in CSS", why:"CSS allows fixed heights. They cause problems when the real words are longer."},
+      {t:"To make the button load faster", why:"The height of a button doesn’t change how fast it loads."},
+      {t:"To make the button exactly 52 px on every phone and with every possible setting", why:"A fixed height would do this, and then long labels wouldn’t fit."}
     ]},
     {id:"d1u12-l10-x6", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 140"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="106" rx="10" stroke-width="1.5"/><text x="85" y="62" text-anchor="middle" font-weight="bold">My bookings</text><text x="85" y="96" text-anchor="middle" class="s">(nothing)</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="106" rx="10" stroke-width="1.5"/><text x="255" y="54" text-anchor="middle" font-weight="bold">My bookings</text><text x="255" y="78" text-anchor="middle" class="s">No bookings yet.</text><rect class="d-inkf" x="200" y="92" width="110" height="28" rx="14"/><text class="d-panel" stroke-width="0" x="255" y="111" text-anchor="middle" font-weight="bold">Find a table</text></svg>', alt:"Two My bookings screens with no bookings. A is blank under the title. B says No bookings yet and has a button, Find a table.", q:"Which is the better empty state?", options:[
-      {t:"A", why:"A blank screen looks broken; people don’t know what to do."},
-      {t:"B", ok:true, why:"It says why the screen is empty and offers the next step."}
+      {t:"A", why:"A blank screen looks broken, and people don’t know what to do."},
+      {t:"B", ok:true, why:"People can read why the screen is empty and what they can do next."}
     ]},
     {id:"d1u12-l10-x7", after:6, type:"sort", q:"Which of these must a screen design plan for?", buckets:["Plan for it","Not needed"], items:[
-      {t:"A name 60 characters long", b:0, why:"Real names can be long."},
-      {t:"The screen at 200% text size", b:0, why:"WCAG 1.4.4 asks for it, and many people use it."},
-      {t:"No internet connection", b:0, why:"It is an error state people will meet."},
-      {t:"A list with no items yet", b:0, why:"This is an empty state."},
-      {t:"The color of the phone in a mockup picture", b:1, why:"The phone frame in a mockup is not part of the screen."}
+      {t:"A name 60 characters long", b:0, why:"Some real names are long, so the design has to leave room for them."},
+      {t:"The screen at 200% text size", b:0, why:"WCAG 1.4.4 asks for this, and many people use large text."},
+      {t:"No internet connection", b:0, why:"Sooner or later, people will lose their connection, and they need an error message that helps."},
+      {t:"A list with no items yet", b:0, why:"A new user has no items yet, so you need to design an empty state."},
+      {t:"The color of the phone in a mockup picture", b:1, why:"The phone frame is only in the mockup picture. It isn’t part of your screen."}
     ]},
     {id:"d1u12-l10-x9", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-gold" x="30" y="14" width="280" height="100" rx="4" stroke-width="1.5" stroke-dasharray="5 4"/><rect class="d-inkf" x="60" y="38" width="220" height="52" rx="26"/><text class="d-panel" stroke-width="0" x="170" y="69" text-anchor="middle" font-weight="bold">Reserve table</text><path class="d-ink" d="M60 64 H96" stroke-width="1.5" stroke-dasharray="3 2"/><circle class="d-panel" cx="78" cy="64" r="9" stroke-width="1.5"/><text x="78" y="68" text-anchor="middle" class="s" font-weight="bold">2</text><path class="d-ink" d="M30 130 H60" stroke-width="1.5"/><circle class="d-panel" cx="45" cy="130" r="9" stroke-width="1.5"/><text x="45" y="134" text-anchor="middle" class="s" font-weight="bold">1</text><circle class="d-panel" cx="290" cy="40" r="9" stroke-width="1.5"/><text x="290" y="44" text-anchor="middle" class="s" font-weight="bold">3</text></svg>', alt:"A dark pill button with the words Reserve table, inside a dashed outer rectangle. Marker 1 is on the space between the dashed rectangle and the pill, outside the button. Marker 2 is on the space inside the pill, between its left edge and the words. Marker 3 is at the pill’s rounded corner.", q:"Which number marks the button’s padding?", options:[
-      {t:"1", why:"That space is outside the button: margin or gap."},
-      {t:"2", ok:true, why:"Padding is the space inside the button, between its edge and the words."},
-      {t:"3", why:"That is the corner radius."}
+      {t:"1", why:"Number 1 is outside the button, so it’s margin or gap."},
+      {t:"2", ok:true, why:"Number 2 is inside the button, between its edge and the words."},
+      {t:"3", why:"Number 3 shows how round the corner is."}
     ]},
     {id:"d1u12-l10-x8", after:9, type:"mcq", q:"What does Penpot’s Inspect tab show for a selected part?", options:[
-      {t:"Its sizes, colors and spacing, with CSS, SVG and HTML", ok:true, why:"A developer can read or copy them; the code is a starting point."},
-      {t:"A finished, tested app ready to publish", why:"Generated code still needs a developer."},
-      {t:"Only a list of every font that is installed on your computer", why:"It shows the selected part’s properties and code."},
-      {t:"The names of the people who will use the app", why:"It shows design properties, not users."}
+      {t:"Its sizes, colors and spacing, with CSS, SVG and HTML", ok:true, why:"Developers can read these values or copy them, and then they build on that code."},
+      {t:"A finished, tested app ready to publish", why:"A developer still has to work on the code that Penpot generates."},
+      {t:"Only a list of every font that is installed on your computer", why:"The Inspect tab is about the part that you selected, not about the fonts on your computer."},
+      {t:"The names of the people who will use the app", why:"The Inspect tab tells you about the design and not about the users."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2074,41 +2074,41 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u12-l11-x1", after:0, type:"match", q:"Match each problem on the cluttered screen to the lesson that fixes it.", pairs:[["A small gray Reserve button","Buttons: one primary button with a verb label","Lesson 2 taught this."],["A big orange button for a different task","Honest design: emphasis serves the person’s goal","Lesson 11 taught this."],["Three colored icons that don’t help anyone book","Heuristics: aesthetic and minimalist design","Lesson 5 taught this."],["Cancel right next to Reserve at the bottom","Phone layout: keep risky actions away from the main one","Lesson 6 taught this."]]},
+    {id:"d1u12-l11-x1", after:0, type:"match", q:"Match each problem on the cluttered screen to the lesson that fixes it.", pairs:[["A small gray Reserve button","Buttons: one primary button with a verb label","Lesson 2 taught you to use one primary button with a verb on it."],["A big orange button for a different task","Honest design: emphasis serves the person’s goal","Lesson 11 taught you that emphasis should help people reach their own goal."],["Three colored icons that don’t help anyone book","Heuristics: aesthetic and minimalist design","Lesson 5 taught you to remove what doesn’t help people do the task."],["Cancel right next to Reserve at the bottom","Phone layout: keep risky actions away from the main one","Lesson 6 taught you to keep risky actions away from the main one."]]},
     {id:"d1u12-l11-x2", after:2, type:"order", q:"Put the steps of a screen redesign in a sensible order.", items:[
-      {t:"Write the main task in one sentence", why:"Everything else depends on it."},
-      {t:"Decide what to keep, change and remove", why:"Go through every part against the task."},
-      {t:"Set the hierarchy and tokens", why:"Plan before you move anything."},
-      {t:"Redesign the screen on a grid", why:"Now make it."},
-      {t:"Review with heuristics and test with a person", why:"Check the result with rules and with real behavior."}
+      {t:"Write the main task in one sentence", why:"Write down the main task first, because every other step depends on it."},
+      {t:"Decide what to keep, change and remove", why:"With the task in mind, look at every part of the screen and decide if it helps."},
+      {t:"Set the hierarchy and tokens", why:"Plan the hierarchy and the tokens before you start to move things."},
+      {t:"Redesign the screen on a grid", why:"When your plan is ready, you can build the new screen."},
+      {t:"Review with heuristics and test with a person", why:"At the end, check your design against the rules, and then watch how a real person uses it."}
     ]},
     {id:"d1u12-l11-x3", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 196"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-rose" x="40" y="36" width="90" height="40" stroke-width="1.5"/><circle class="d-rose" cx="118" cy="80" r="14" stroke-width="1.5"/><rect class="d-softf" x="40" y="96" width="70" height="6"/><rect class="d-softf" x="40" y="108" width="80" height="5"/><rect class="d-gold" x="40" y="124" width="90" height="26" rx="13" stroke-width="2"/><rect class="d-inkf" x="40" y="160" width="90" height="16" rx="8"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-soft" x="210" y="36" width="90" height="32" rx="4" stroke-width="1.5"/><rect class="d-softf" x="210" y="78" width="70" height="6"/><rect class="d-softf" x="210" y="90" width="80" height="5"/><rect class="d-lup" x="210" y="100" width="56" height="5" stroke-width="0"/><path class="d-soft" d="M210 118 H300 M210 132 H300 M210 146 H300" stroke-width="1"/><rect class="d-inkf" x="210" y="156" width="90" height="22" rx="11"/></svg>', alt:"Two redesigns of the booking screen. B has the big red photo and badge, a large bright yellow button, and a small dark button at the bottom. A has a calm, shorter photo, text, a small colored link, three thin rows, and one large dark button near the bottom.", q:"Which redesign makes Reserve the focal point?", options:[
-      {t:"A", ok:true, why:"It has one strong button, and the photo and other choices are quieter."},
-      {t:"B", why:"The photo, the badge and the big yellow button still beat the small dark button."}
+      {t:"A", ok:true, why:"Only one button is strong, and the photo and the other choices stand out less."},
+      {t:"B", why:"You still notice the photo, the badge and the big yellow button before the small dark one."}
     ]},
     {id:"d1u12-l11-x4", after:5, type:"mcq", q:"What is the best thing to do with the big “ORDER DELIVERY INSTEAD” button?", options:[
-      {t:"Keep it as a quiet text button", ok:true, why:"Some people want delivery, but it is not this screen’s main task."},
-      {t:"Delete it, because only booking matters to anyone", why:"Some people really want delivery; keep the choice."},
-      {t:"Keep it big and orange", why:"Then it still competes with Reserve."},
-      {t:"Hide it behind a swipe", why:"Gestures are invisible; it would be hard to find."}
+      {t:"Keep it as a quiet text button", ok:true, why:"Some people want delivery, but most come to this screen to book a table."},
+      {t:"Delete it, because only booking matters to anyone", why:"Some people really want delivery, so don’t take the choice away."},
+      {t:"Keep it big and orange", why:"A big orange button would still compete with Reserve."},
+      {t:"Hide it behind a swipe", why:"People can’t see a gesture, so it would be hard to find."}
     ]},
     {id:"d1u12-l11-x5", after:5, type:"mcq", q:"The restaurant really does offer 20% off food before 6 p.m. How should the redesign show it?", options:[
-      {t:"As a short line that doesn’t compete", ok:true, why:"It is true information, at the right weight for this screen."},
-      {t:"As a huge red circle on the photo", why:"That beats Reserve for attention."},
-      {t:"With a countdown that restarts every visit", why:"That would be false urgency."},
-      {t:"Not at all, because offers are always dark patterns", why:"A real offer, shown honestly, is useful information."}
+      {t:"As a short line that doesn’t compete", ok:true, why:"The offer is true, so show it, but don’t let it stand out more than Reserve."},
+      {t:"As a huge red circle on the photo", why:"A huge red circle would get more attention than Reserve."},
+      {t:"With a countdown that restarts every visit", why:"If the countdown starts again on every visit, it’s false urgency."},
+      {t:"Not at all, because offers are always dark patterns", why:"If an offer is real and you show it clearly, it helps people."}
     ]},
     {id:"d1u12-l11-x6", after:7, type:"mcq", q:"In your test, Tomás can’t find how to change the time. What should you do next?", options:[
-      {t:"Make the time look changeable, then test again", ok:true, why:"Fix the problem you saw, then check that the fix works."},
-      {t:"Tell him where it is next time", why:"Real users won’t have you there to tell them."},
-      {t:"Ignore it, because one person isn’t enough", why:"One person’s problem can affect many real users."},
-      {t:"Make the time text red so that everyone notices it", why:"Red doesn’t say “change me”; a row with an arrow does."}
+      {t:"Make the time look changeable, then test again", ok:true, why:"First fix the problem that you saw. Then test again to check that the fix works."},
+      {t:"Tell him where it is next time", why:"When real people use the app, you aren’t there to tell them."},
+      {t:"Ignore it, because one person isn’t enough", why:"Many real users could have the same problem as Tomás."},
+      {t:"Make the time text red so that everyone notices it", why:"Red doesn’t tell people that they can change the time. A row with an arrow does."}
     ]},
     {id:"d1u12-l11-x7", after:5, type:"mcq", q:"Your final screen has Reserve’s bottom edge 6 px above the bottom of the screen. Which lesson’s advice does that break?", options:[
       {t:"Lesson 6: keep buttons out of the system bars", ok:true, why:"Many phones need about 34 px at the bottom for the home indicator."},
-      {t:"Lesson 11: honest design", why:"Position near the edge is not deceptive; it is a reach and safe-area problem."},
-      {t:"Lesson 8: tokens", why:"Tokens are about shared values, not edges."},
-      {t:"No lesson: buttons should touch the very bottom edge of the screen", why:"A button there can clash with the home indicator."}
+      {t:"Lesson 11: honest design", why:"A button near the edge doesn’t trick anyone. It’s a problem of reach and of the safe area."},
+      {t:"Lesson 8: tokens", why:"Tokens are values that you share between screens. They don’t tell you how close a button can be to the edge."},
+      {t:"No lesson: buttons should touch the very bottom edge of the screen", why:"The home indicator is at the very bottom, so a button there can get in its way."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2124,82 +2124,82 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u12-cp01", lesson:"d1u12-l1", level:2, q:"A team turns its app’s colors upside down to make a dark mode in one afternoon. What is the most likely problem?", options:[
-     {t:"Some colors fail contrast, and photos look wrong", ok:true, why:"Dark mode must be designed: dark grays, softer colors, photos kept, contrast checked again."},
-     {t:"Dark mode is not allowed on phones", why:"Most phones offer it."},
-     {t:"The app will need twice the storage space on every phone", why:"Colors don’t change the size of an app noticeably."},
-     {t:"Nobody uses dark mode", why:"Many people choose it."}
+     {t:"Some colors fail contrast, and photos look wrong", ok:true, why:"A dark mode needs its own design. Use dark grays and softer colors, keep the photos as they are and check the contrast again."},
+     {t:"Dark mode is not allowed on phones", why:"Most phones have a dark mode."},
+     {t:"The app will need twice the storage space on every phone", why:"Different colors make hardly any difference to the size of an app."},
+     {t:"Nobody uses dark mode", why:"Many people choose dark mode."}
    ]},
    {id:"d1u12-cp02", lesson:"d1u12-l2", level:2, fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="22" y="48" width="58" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="51" y="70" text-anchor="middle" font-weight="bold">OK</text><rect class="d-inkf" x="90" y="48" width="58" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="119" y="70" text-anchor="middle" font-weight="bold">Cancel</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="190" y="40" width="130" height="30" rx="15"/><text class="d-panel" stroke-width="0" x="255" y="60" text-anchor="middle" font-weight="bold">Delete photos</text><text x="255" y="92" text-anchor="middle" class="s">Keep photos</text></svg>', alt:"Two dialogs for deleting photos. A has two identical dark buttons, OK and Cancel. B has one dark button, Delete photos, and under it a quieter text button, Keep photos.", q:"Which dialog follows the advice on button labels and button hierarchy?", options:[
-     {t:"B", ok:true, why:"Labels say what happens, and one button leads while the other is quieter."},
-     {t:"A", why:"It has two equal buttons, with labels that need the question to make sense."},
-     {t:"Both are equally clear", why:"In A, OK and Cancel only make sense with the question."},
-     {t:"Neither; dialogs should have no buttons", why:"People need buttons to answer the question."}
+     {t:"B", ok:true, why:"The labels say what will happen, and one button stands out more than the other."},
+     {t:"A", why:"The two buttons look equal, and you have to read the question to understand them."},
+     {t:"Both are equally clear", why:"In A, you only understand OK and Cancel if you’ve read the question."},
+     {t:"Neither; dialogs should have no buttons", why:"People need buttons, or they can’t answer the question."}
    ]},
    {id:"d1u12-cp03", lesson:"d1u12-l3", level:2, q:"A form shows “Invalid” in red at the top when Iman types her date of birth in the wrong format. What is the best fix?", options:[
-     {t:"A message next to the field showing the format", ok:true, why:"It is next to the field, in words, and says how to fix it."},
-     {t:"Make the red brighter and the word larger", why:"It still doesn’t say what is wrong or where."},
-     {t:"Empty the form so she can start again", why:"Never throw away what people typed."},
-     {t:"Remove the label so the field looks cleaner and more modern", why:"Labels must stay visible."}
+     {t:"A message next to the field showing the format", ok:true, why:"Iman sees the message right where the problem is, and it tells her in words how to fix it."},
+     {t:"Make the red brighter and the word larger", why:"Iman still wouldn’t know what’s wrong or where."},
+     {t:"Empty the form so she can start again", why:"Iman would lose everything. Never throw away what people typed."},
+     {t:"Remove the label so the field looks cleaner and more modern", why:"People need to see the label the whole time, so don’t remove it."}
    ]},
    {id:"d1u12-cp04", lesson:"d1u12-l4", level:2, q:"After tapping Send, a message app shows nothing for five seconds. Which heuristic does this break?", options:[
-     {t:"Visibility of system status", ok:true, why:"People need feedback that something is happening."},
-     {t:"Help and documentation", why:"No help page is needed; feedback is missing."},
-     {t:"Aesthetic and minimalist design", why:"The problem is missing information, not extra clutter."},
-     {t:"Flexibility and efficiency of use, because there are no shortcuts", why:"Shortcuts are not the issue here."}
+     {t:"Visibility of system status", ok:true, why:"People need to see that something is happening after they tap."},
+     {t:"Help and documentation", why:"People don’t need a help page here. They need to know if their message is on its way."},
+     {t:"Aesthetic and minimalist design", why:"The screen shows too little here, not too much."},
+     {t:"Flexibility and efficiency of use, because there are no shortcuts", why:"A shortcut wouldn’t tell people what’s happening to their message."}
    ]},
    {id:"d1u12-cp05", lesson:"d1u12-l5", level:2, q:"A photo app puts its Delete button in the bottom middle, right next to Share. What is the main risk?", options:[
-     {t:"A slip of the thumb deletes a photo", ok:true, why:"Keep risky actions away from the main one."},
-     {t:"Delete is too easy to see", why:"Being visible is fine; being next to Share is the risk."},
-     {t:"The bottom middle is the hardest place to reach", why:"It is one of the easiest places to reach."},
-     {t:"Phones don’t allow buttons at the bottom of the screen at all", why:"They do, inside the safe area."}
+     {t:"A slip of the thumb deletes a photo", ok:true, why:"It’s easy to tap the wrong button when they’re so close, so keep risky actions away from the main one."},
+     {t:"Delete is too easy to see", why:"It’s fine if people can see Delete. The risk is that it’s right next to Share."},
+     {t:"The bottom middle is the hardest place to reach", why:"The bottom middle is one of the easiest places to reach."},
+     {t:"Phones don’t allow buttons at the bottom of the screen at all", why:"You can put buttons at the bottom of the screen, as long as they’re inside the safe area."}
    ]},
    {id:"d1u12-cp06", lesson:"d1u12-l6", level:2, q:"Which set of changes fixes the most WCAG problems on a typical screen?", options:[
-     {t:"Contrast, names for icon buttons, and visible focus", ok:true, why:"These fix three common failures, from 1.4.3, 1.1.1 and 2.4.7."},
-     {t:"A new logo, a new font and a new photo", why:"These don’t fix accessibility problems."},
-     {t:"An overlay widget and nothing else", why:"Overlays don’t replace accessible design."},
-     {t:"Thinner text so that more words fit on the screen at once", why:"Thin text is harder to read."}
+     {t:"Contrast, names for icon buttons, and visible focus", ok:true, why:"You’d fix three common problems, which are covered by 1.4.3, 1.1.1 and 2.4.7."},
+     {t:"A new logo, a new font and a new photo", why:"A new look doesn’t make a screen more accessible."},
+     {t:"An overlay widget and nothing else", why:"An overlay can’t replace an accessible design."},
+     {t:"Thinner text so that more words fit on the screen at once", why:"Thin text is harder to read, so this makes things worse."}
    ]},
    {id:"d1u12-cp07", lesson:"d1u12-l7", level:2, q:"An app has five slightly different greens on its buttons. What fixes this for good?", options:[
-     {t:"One color token and one button component", ok:true, why:"Every button uses the same value; one change updates all."},
-     {t:"Asking designers to be more careful", why:"Without shared parts, differences come back."},
-     {t:"Removing all buttons", why:"People need buttons."},
-     {t:"Choosing a sixth, brighter green for all the new screens", why:"That adds another variant."}
+     {t:"One color token and one button component", ok:true, why:"Every button then uses the same value, and you can update all of them with one change."},
+     {t:"Asking designers to be more careful", why:"Careful people make small differences too if they don’t share the same parts."},
+     {t:"Removing all buttons", why:"People need buttons to use the app."},
+     {t:"Choosing a sixth, brighter green for all the new screens", why:"Then the app would have six greens, not one."}
    ]},
    {id:"d1u12-cp08", lesson:"d1u12-l8", level:2, q:"Which is the best first usability test for a small club’s new booking page?", options:[
-     {t:"Five members try a real booking while you watch", ok:true, why:"It uses real people and a real task, and you watch without helping."},
-     {t:"Ask everyone whether they like the colors", why:"Opinions about colors don’t show usability problems."},
-     {t:"Wait one year and read the complaints", why:"Testing early is cheaper and kinder."},
-     {t:"Ask the designer to try it", why:"The designer already knows how it works."}
+     {t:"Five members try a real booking while you watch", ok:true, why:"Real members do a real task, and you watch them without helping."},
+     {t:"Ask everyone whether they like the colors", why:"If people tell you which colors they like, you don’t learn where they have problems."},
+     {t:"Wait one year and read the complaints", why:"If you test early, it costs less and it’s kinder to the members."},
+     {t:"Ask the designer to try it", why:"The designer already knows how the page works."}
    ]},
    {id:"d1u12-cp09", lesson:"d1u12-l9", level:2, q:"A subscription can be started in one tap but canceled only by phone during office hours. What is this, and what is the honest version?", options:[
-     {t:"Hard to cancel; cancel where you signed up", ok:true, why:"Leaving should be as easy as joining."},
-     {t:"Confirmshaming; make the wording polite", why:"The problem is the obstacle, not the wording."},
-     {t:"Fair emphasis; nothing needs changing", why:"It works against the person’s goal."},
-     {t:"Visual interference; make the phone number bigger and bolder", why:"The obstacle stays."}
+     {t:"Hard to cancel; cancel where you signed up", ok:true, why:"It should be as easy to leave as it was to join."},
+     {t:"Confirmshaming; make the wording polite", why:"The wording isn’t the problem. People have to make a phone call to cancel."},
+     {t:"Fair emphasis; nothing needs changing", why:"People want to cancel, and the design works against that."},
+     {t:"Visual interference; make the phone number bigger and bolder", why:"People would still have to call during office hours."}
    ]},
    {id:"d1u12-cp10", lesson:"d1u12-l10", level:2, q:"A button has a fixed height of 40 px. With large text, its words are cut off. What should the spec say instead?", options:[
-     {t:"A minimum height, so the button can grow", ok:true, why:"min-height keeps a safe size and lets long words wrap."},
-     {t:"A smaller font size for all buttons", why:"That breaks large-text settings and readability."},
-     {t:"Hide words that don’t fit", why:"Cut-off words fail people."},
-     {t:"Nothing; large text is rare and can be ignored by most designers", why:"Many people use it, and WCAG 1.4.4 asks for it."}
+     {t:"A minimum height, so the button can grow", ok:true, why:"With min-height, the button never gets too small, but it can grow when the words are long."},
+     {t:"A smaller font size for all buttons", why:"Smaller text is harder to read, and people who set large text need it to be large."},
+     {t:"Hide words that don’t fit", why:"People can’t use a button if they can’t read its words."},
+     {t:"Nothing; large text is rare and can be ignored by most designers", why:"Many people use large text, and WCAG 1.4.4 asks you to support it."}
    ]},
    {id:"d1u12-cp11", lesson:"d1u12-l11", level:2, q:"Your final booking screen has Reserve as a big dark button, but a large red badge is still on the photo. What should you check first?", options:[
-     {t:"The squint test: does Reserve still stand out most?", ok:true, why:"The badge may still compete with the main action."},
-     {t:"Whether the badge could be even bigger", why:"That makes the competition worse."},
-     {t:"Whether the photo uses enough colors", why:"More color adds noise."},
-     {t:"Nothing; a big button always wins over everything else on a screen", why:"Size alone doesn’t decide what people notice."}
+     {t:"The squint test: does Reserve still stand out most?", ok:true, why:"The red badge may still pull people’s eyes away from Reserve."},
+     {t:"Whether the badge could be even bigger", why:"A bigger badge would compete with Reserve even more."},
+     {t:"Whether the photo uses enough colors", why:"More colors would only make the screen look busier."},
+     {t:"Nothing; a big button always wins over everything else on a screen", why:"People don’t only notice size. Color and contrast can be just as strong."}
    ]},
    {id:"d1u12-cp13", lesson:"d1u12-l12", level:2, q:"A person taps a notification, and the app opens a screen deep inside it. It has no title and no back arrow. What should the design add first?", options:[
-     {t:"A title that says where they are, and a back arrow", ok:true, why:"They answer “Where am I?” and “How do I get back?”."},
-     {t:"A bigger logo at the top", why:"A logo doesn’t say which screen this is."},
-     {t:"A ☰ menu that lists every section", why:"It may show where they can go, but not where they are."},
-     {t:"A sound when the screen opens", why:"People need to see where they are."}
+     {t:"A title that says where they are, and a back arrow", ok:true, why:"The title tells people where they are, and the arrow shows them how to get back."},
+     {t:"A bigger logo at the top", why:"A logo shows which app it is, but not which screen."},
+     {t:"A ☰ menu that lists every section", why:"The menu may show people where they can go, but it doesn’t tell them where they are."},
+     {t:"A sound when the screen opens", why:"A sound doesn’t tell people where they are. They need to see it."}
    ]},
    {id:"d1u12-cp14", lesson:"d1u12-l13", level:2, q:"After testing with three people, you have a list of eight problems. What should you do next?", options:[
-     {t:"Rate and order them, fix the worst, then test again", ok:true, why:"Fix what stopped people first, and check the fixes with new people."},
-     {t:"Fix all eight at once, in any order", why:"Order matters; the worst problems come first, and fixes need checking."},
-     {t:"Ignore every problem only one person met", why:"One person’s problem can affect many real users."},
-     {t:"Ask the three people to vote on which to fix", why:"Their votes are opinions; severity comes from what you saw."}
+     {t:"Rate and order them, fix the worst, then test again", ok:true, why:"First fix the problems that stopped people. Then test with new people to check your fixes."},
+     {t:"Fix all eight at once, in any order", why:"The worst problems should come first, and you need to check whether the fixes work."},
+     {t:"Ignore every problem only one person met", why:"Many real users may have the same problem as that one person."},
+     {t:"Ask the three people to vote on which to fix", why:"A vote only gives you opinions. You can judge the severity from what you saw in the test."}
    ]}
   ],
   codex:[
@@ -2510,483 +2510,483 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u12-q01", lesson:"d1u12-l1", level:1, q:"What is the user interface (UI) of an app?", options:[
-     {t:"What people see and touch", ok:true, why:"It includes screens, buttons, menus, text and sounds."},
-     {t:"The whole experience of using it, from download to support", why:"That is the user experience (UX)."},
-     {t:"The code on the company’s servers", why:"That is the back end."},
-     {t:"The app’s price", why:"Price is part of the experience, not the interface."}
+     {t:"What people see and touch", ok:true, why:"The user interface includes screens, buttons, menus, text and sounds."},
+     {t:"The whole experience of using it, from download to support", why:"The whole experience is called the user experience (UX)."},
+     {t:"The code on the company’s servers", why:"The code on the servers is called the back end."},
+     {t:"The app’s price", why:"People think about the price, so it’s part of the experience, but it isn’t part of the interface."}
    ]},
    {id:"d1u12-q02", lesson:"d1u12-l1", level:2, q:"Chidi’s booking app looks beautiful, but bookings often fail without a message. Which is weak?", options:[
-     {t:"The user experience", ok:true, why:"A good-looking interface can still give a bad experience."},
-     {t:"Only the colors", why:"The colors are fine; the experience fails."},
-     {t:"The CSS pixels", why:"Pixel units don’t cause failed bookings."},
-     {t:"Nothing, because the interface itself looks beautiful and modern", why:"Looks don’t make it usable."}
+     {t:"The user experience", ok:true, why:"Chidi’s app looks good, but people have a bad experience when they try to book."},
+     {t:"Only the colors", why:"The colors look fine. People are unhappy because their bookings fail."},
+     {t:"The CSS pixels", why:"The unit for measuring a screen doesn’t make a booking fail."},
+     {t:"Nothing, because the interface itself looks beautiful and modern", why:"An app can look beautiful and still be hard to use."}
    ]},
    {id:"d1u12-q03", lesson:"d1u12-l1", level:1, q:"Why are screen designs measured in CSS pixels rather than real dots?", options:[
-     {t:"They stay about the same size on every device", ok:true, why:"A phone may use two or three real dots for each CSS pixel."},
-     {t:"Real dots are too big to count", why:"Real dots are tiny; there are many per CSS pixel on most phones."},
-     {t:"CSS pixels are cheaper to print", why:"Screens aren’t printed."},
-     {t:"Only computers use CSS pixels", why:"Phones use them too."}
+     {t:"They stay about the same size on every device", ok:true, why:"A phone may use two or three real dots for each CSS pixel, so things don’t get too small."},
+     {t:"Real dots are too big to count", why:"Real dots are tiny. On most phones, there are several of them for each CSS pixel."},
+     {t:"CSS pixels are cheaper to print", why:"Nobody prints a screen, so the price of printing doesn’t matter."},
+     {t:"Only computers use CSS pixels", why:"Phones use CSS pixels too."}
    ]},
    {id:"d1u12-q04", lesson:"d1u12-l1", level:2, q:"A designer says: “Nobody scrolls, so everything must fit on the first screen.” What does the research say?", options:[
-     {t:"People scroll when the top gives a reason", ok:true, why:"But they still look most at the top, so put the key things there."},
+     {t:"People scroll when the top gives a reason", ok:true, why:"People still look most at the top, so put the most important things there."},
      {t:"The designer is right: nobody ever scrolls", why:"Eye-tracking research shows that people do scroll."},
-     {t:"People only look at the bottom of screens", why:"They look most at the top."},
-     {t:"Scrolling is not possible on phones", why:"It is the main way people move through phone screens."}
+     {t:"People only look at the bottom of screens", why:"People look most at the top of a screen."},
+     {t:"Scrolling is not possible on phones", why:"People scroll on phones all the time. It’s the main way to move through a screen."}
    ]},
    {id:"d1u12-q05", lesson:"d1u12-l1", level:3, q:"In dark mode, a bright blue link that passed contrast on white is hard to read on dark gray. What should the designer do?", options:[
-     {t:"Choose a lighter, softer blue and check its contrast", ok:true, why:"Colors need their own values in dark mode."},
-     {t:"Keep it; it passed on white", why:"Passing on white says nothing about dark gray."},
-     {t:"Make the background pure white again", why:"That removes dark mode instead of fixing it."},
-     {t:"Underline it twice and make it blink so people notice", why:"Blinking is distracting and doesn’t fix contrast."}
+     {t:"Choose a lighter, softer blue and check its contrast", ok:true, why:"In dark mode, colors need their own values."},
+     {t:"Keep it; it passed on white", why:"The blue passed on white, but that doesn’t tell you how it looks on dark gray."},
+     {t:"Make the background pure white again", why:"With a white background, you don’t have a dark mode anymore."},
+     {t:"Underline it twice and make it blink so people notice", why:"Blinking distracts people, and the contrast is still too low."}
    ]},
    {id:"d1u12-q06", lesson:"d1u12-l1", level:1, q:"Which three qualities does ISO 9241-11 use to describe usability?", options:[
-     {t:"Effectiveness, efficiency, satisfaction", ok:true, why:"The standard measures them for specified users, goals and context."},
-     {t:"Speed, color, size", why:"These are not the standard’s qualities."},
-     {t:"Style, brand, trend", why:"These are about looks, not use."},
-     {t:"Price, profit and the total number of downloads in the store", why:"These are business numbers, not usability."}
+     {t:"Effectiveness, efficiency, satisfaction", ok:true, why:"The standard measures them for certain users, with certain goals, in a certain context."},
+     {t:"Speed, color, size", why:"The standard doesn’t name speed, color or size."},
+     {t:"Style, brand, trend", why:"Style, brand and trend are about how something looks, not about how well people can use it."},
+     {t:"Price, profit and the total number of downloads in the store", why:"Price, profit and downloads tell you about the business, not about how easy the product is to use."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u12-q07", lesson:"d1u12-l2", level:1, q:"Which label is best for the last button of a checkout?", options:[
-     {t:"Pay $32.00", ok:true, why:"It says what happens and how much."},
-     {t:"Continue", why:"It doesn’t warn that money will move."},
-     {t:"OK", why:"It doesn’t say what happens."},
-     {t:"Click here to go on to the next step", why:"It is long and still unclear."}
+     {t:"Pay $32.00", ok:true, why:"People know what will happen and how much they’ll pay."},
+     {t:"Continue", why:"“Continue” doesn’t warn people that they’re about to pay."},
+     {t:"OK", why:"“OK” doesn’t tell people what will happen."},
+     {t:"Click here to go on to the next step", why:"The label is long, and people still don’t know what the next step is."}
    ]},
    {id:"d1u12-q08", lesson:"d1u12-l2", level:2, q:"A sign-up screen has three filled buttons of the same size: Sign up, Log in and Learn more. What is the problem?", options:[
-     {t:"No primary action; they compete", ok:true, why:"One should lead; the others should be quieter."},
-     {t:"There should be more buttons", why:"More equal buttons make it worse."},
-     {t:"Buttons should never be filled", why:"Filled is right for a primary button."},
-     {t:"The labels are verbs, which makes them too strong and too pushy", why:"Verbs are good labels."}
+     {t:"No primary action; they compete", ok:true, why:"All three buttons look equally important. One should stand out, and the others should be less strong."},
+     {t:"There should be more buttons", why:"If you add more buttons that look the same, it’s even harder to choose."},
+     {t:"Buttons should never be filled", why:"A primary button should be filled, so that isn’t the problem."},
+     {t:"The labels are verbs, which makes them too strong and too pushy", why:"It’s good to use verbs on buttons."}
    ]},
    {id:"d1u12-q09", lesson:"d1u12-l2", level:2, q:"Elif presses Tab on a website and can’t see where she is. Which state is missing?", options:[
-     {t:"Focus", ok:true, why:"A visible focus indicator is required by WCAG 2.4.7."},
-     {t:"Hover", why:"Hover is for mouse pointers, not the keyboard."},
-     {t:"Loading", why:"Loading shows something is happening after a tap."},
-     {t:"Disabled", why:"Disabled shows a control can’t be used."}
+     {t:"Focus", ok:true, why:"WCAG 2.4.7 says that people must be able to see where the keyboard focus is."},
+     {t:"Hover", why:"Hover is for people with a mouse, but Elif is using the keyboard."},
+     {t:"Loading", why:"A loading state shows that something is happening after a tap."},
+     {t:"Disabled", why:"A disabled state shows that you can’t use a button right now."}
    ]},
    {id:"d1u12-q10", lesson:"d1u12-l2", level:1, q:"What does Android’s accessibility help recommend as a minimum touch target?", options:[
-     {t:"48 × 48 dp", ok:true, why:"It also recommends about 8 dp between targets."},
-     {t:"24 × 24 dp", why:"24 × 24 CSS px is WCAG’s level AA minimum, not Android’s advice."},
-     {t:"10 × 10 dp", why:"That is far too small for a finger."},
-     {t:"There is no recommendation", why:"There is: 48 × 48 dp."}
+     {t:"48 × 48 dp", ok:true, why:"Android also recommends about 8 dp of space between the targets."},
+     {t:"24 × 24 dp", why:"The size 24 × 24 CSS px is the minimum for level AA in WCAG, not Android’s advice."},
+     {t:"10 × 10 dp", why:"A target of 10 × 10 dp is far too small for a finger."},
+     {t:"There is no recommendation", why:"Android does recommend a size: 48 × 48 dp."}
    ]},
    {id:"d1u12-q11", lesson:"d1u12-l2", level:3, q:"A Pay button stays gray until every field is filled, with no message. People keep tapping it. What is the best change?", options:[
-     {t:"Keep it active and, on tap, say what is missing", ok:true, why:"People learn what to do instead of guessing why nothing happens."},
-     {t:"Make the gray even paler", why:"That makes it harder to see and still unexplained."},
-     {t:"Remove the button until the form is complete", why:"Then people can’t find how to finish."},
-     {t:"Add a sound when it is tapped", why:"A sound doesn’t explain what is missing."}
+     {t:"Keep it active and, on tap, say what is missing", ok:true, why:"People find out what they still have to do, and they don’t have to guess why nothing happens."},
+     {t:"Make the gray even paler", why:"A paler button is harder to see, and people still don’t know why it doesn’t work."},
+     {t:"Remove the button until the form is complete", why:"Without a button, people don’t know how to finish."},
+     {t:"Add a sound when it is tapped", why:"A sound doesn’t tell people what’s missing."}
    ]},
    {id:"d1u12-q12", lesson:"d1u12-l2", level:2, q:"Two small icon buttons, Delete and Edit, touch edge to edge, each 20 × 20 px. What helps most?", options:[
-     {t:"Bigger tap areas with space between them", ok:true, why:"Size and spacing both prevent wrong taps."},
-     {t:"Different colors for the two icons", why:"Color doesn’t make them easier to hit."},
-     {t:"Smaller icons, so that more of them fit in the same row", why:"Smaller targets cause more wrong taps."},
-     {t:"Removing their names", why:"Names help everyone."}
+     {t:"Bigger tap areas with space between them", ok:true, why:"People hit the right button more often when the areas are bigger and have space between them."},
+     {t:"Different colors for the two icons", why:"A different color doesn’t make a small button easier to hit."},
+     {t:"Smaller icons, so that more of them fit in the same row", why:"If the targets are even smaller, people tap the wrong one more often."},
+     {t:"Removing their names", why:"Everyone understands a button better when it has a name, so keep the names."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u12-q13", lesson:"d1u12-l3", level:1, q:"Where should a field’s label go?", options:[
-     {t:"Above the field, visible while typing", ok:true, why:"It stays visible; WCAG 3.3.2 asks for labels."},
-     {t:"Inside the field as gray text", why:"That is a placeholder; it disappears."},
-     {t:"Only in a help page", why:"People shouldn’t need a help page to fill in a field."},
+     {t:"Above the field, visible while typing", ok:true, why:"People can still see the label while they’re typing. WCAG 3.3.2 asks for labels."},
+     {t:"Inside the field as gray text", why:"Gray text inside a field is a placeholder, and it disappears when people type."},
+     {t:"Only in a help page", why:"People shouldn’t have to open a help page to fill in a field."},
      {t:"Nowhere; good fields don’t need labels", why:"Every field needs a label."}
    ]},
    {id:"d1u12-q14", lesson:"d1u12-l3", level:2, q:"A form asks “How did you hear about us?” with five choices, and only one answer allowed. Which control fits best?", options:[
-     {t:"Five radio buttons", ok:true, why:"All five choices are visible, and only one can be chosen."},
-     {t:"Five checkboxes", why:"Checkboxes allow several answers."},
-     {t:"A free text field", why:"It is harder to answer and to count."},
-     {t:"A switch", why:"A switch is on or off, for one setting."}
+     {t:"Five radio buttons", ok:true, why:"People can see all five choices, and they can choose only one."},
+     {t:"Five checkboxes", why:"With checkboxes, people could choose several answers."},
+     {t:"A free text field", why:"It takes longer to type an answer, and it’s harder to count the results."},
+     {t:"A switch", why:"A switch turns one setting on or off."}
    ]},
    {id:"d1u12-q15", lesson:"d1u12-l3", level:2, q:"After an error, a form clears every field. What does this break?", options:[
-     {t:"Keep what people typed", ok:true, why:"People must retype everything and may give up."},
-     {t:"Use inline validation", why:"Inline validation is about timing, not clearing."},
-     {t:"Ask less", why:"The number of questions isn’t the issue here."},
-     {t:"Use radio buttons for one choice", why:"That rule is not related to clearing fields."}
+     {t:"Keep what people typed", ok:true, why:"People have to type everything again, and some of them give up."},
+     {t:"Use inline validation", why:"Inline validation is about when you show an error, not about clearing the fields."},
+     {t:"Ask less", why:"The form doesn’t ask too many questions here. It loses the answers."},
+     {t:"Use radio buttons for one choice", why:"The rule about radio buttons has nothing to do with clearing fields."}
    ]},
    {id:"d1u12-q67", lesson:"d1u12-l3", level:2, q:"A form’s fields are shown only by a very pale gray background, #F4F4F4 on white, with no edge. What is the problem?", options:[
-     {t:"People can hardly see where to type", ok:true, why:"At about 1.1 : 1 the field almost disappears; an edge of at least 3 : 1 fixes it."},
-     {t:"Nothing; pale fields always look clean", why:"Looking clean doesn’t help people find the field."},
-     {t:"The labels should go inside the fields", why:"Labels belong above the fields."},
-     {t:"The background should be red", why:"Red usually signals an error."}
+     {t:"People can hardly see where to type", ok:true, why:"The contrast is only about 1.1 : 1, so the field almost disappears. An edge of at least 3 : 1 fixes this."},
+     {t:"Nothing; pale fields always look clean", why:"The form may look clean, but people still can’t find the field."},
+     {t:"The labels should go inside the fields", why:"A label belongs above its field, not inside it."},
+     {t:"The background should be red", why:"Red usually tells people that something is wrong."}
    ]},
    {id:"d1u12-q68", lesson:"d1u12-l3", level:1, q:"What is a hint in a form?", options:[
-     {t:"A short line between the label and the field", ok:true, why:"For example, “As it appears on your card”."},
-     {t:"Gray text inside the field that vanishes when you type", why:"That is a placeholder."},
-     {t:"A message that appears after a mistake", why:"That is an error message."},
-     {t:"A button that fills in the form for you", why:"That is not a hint."}
+     {t:"A short line between the label and the field", ok:true, why:"For example, a hint could say, “As it appears on your card.”"},
+     {t:"Gray text inside the field that vanishes when you type", why:"Gray text that vanishes when you type is called a placeholder."},
+     {t:"A message that appears after a mistake", why:"If a message appears after a mistake, it’s an error message."},
+     {t:"A button that fills in the form for you", why:"A hint only helps you. It doesn’t fill in the form."}
    ]},
    {id:"d1u12-q69", lesson:"d1u12-l3", level:2, q:"When should a form check an email address and show an error?", options:[
-     {t:"When the person leaves the field", ok:true, why:"Inline validation at that moment lets people fix it at once."},
-     {t:"After every letter they type", why:"Shouting “Invalid!” while people are still typing is annoying."},
-     {t:"Only at the top of the page after they press the last button", why:"The message is far from the field and comes late."},
-     {t:"Never; people will notice their own mistakes", why:"People need help to find and fix mistakes."}
+     {t:"When the person leaves the field", ok:true, why:"People can fix a mistake at once when they see the message right after they’ve finished the field."},
+     {t:"After every letter they type", why:"It’s annoying to see “Invalid!” while you’re still typing."},
+     {t:"Only at the top of the page after they press the last button", why:"The message comes late, and it’s far away from the field."},
+     {t:"Never; people will notice their own mistakes", why:"People don’t always notice their own mistakes, so a form should help them."}
    ]},
    /* ---- Lesson 12 (navigation, shown 4th) ---- */
    {id:"d1u12-q16", lesson:"d1u12-l12", level:3, q:"An app hides its five main sections behind a ☰ button. Usage of four sections drops after a redesign. What does research suggest?", options:[
-     {t:"Hidden navigation is used less; show main sections", ok:true, why:"A tab bar keeps them visible."},
-     {t:"People don’t like any navigation", why:"They use visible navigation more."},
-     {t:"The ☰ button should be smaller and paler", why:"That hides it even more."},
-     {t:"Move the button to the far top corner of the screen", why:"That is also the hardest place to reach."}
+     {t:"Hidden navigation is used less; show main sections", ok:true, why:"With a tab bar, people can always see the main sections."},
+     {t:"People don’t like any navigation", why:"People use navigation more when they can see it."},
+     {t:"The ☰ button should be smaller and paler", why:"A smaller, paler button hides the sections even more."},
+     {t:"Move the button to the far top corner of the screen", why:"A far top corner is also the hardest place to reach."}
    ]},
    {id:"d1u12-q17", lesson:"d1u12-l12", level:1, q:"What are breadcrumbs on a website?", options:[
-     {t:"A path like “Home › Courses › Pottery”", ok:true, why:"They show where you are and let you jump back."},
-     {t:"A row of tabs at the bottom of a phone screen", why:"That is a tab bar."},
-     {t:"Cookies that track visitors", why:"Breadcrumbs are navigation, not tracking."},
-     {t:"Tiny error messages", why:"They show location, not errors."}
+     {t:"A path like “Home › Courses › Pottery”", ok:true, why:"Breadcrumbs show you where you are, and you can jump back to an earlier step."},
+     {t:"A row of tabs at the bottom of a phone screen", why:"A row of tabs at the bottom is called a tab bar."},
+     {t:"Cookies that track visitors", why:"Breadcrumbs help people find their way. They don’t track anyone."},
+     {t:"Tiny error messages", why:"Breadcrumbs show where you are, not what went wrong."}
    ]},
    {id:"d1u12-q18", lesson:"d1u12-l12", level:2, q:"In a tab bar, the current tab is shown only by turning its icon red. What should be added?", options:[
-     {t:"A second signal, like bold text or a bar", ok:true, why:"Color alone fails some people (WCAG 1.4.1)."},
-     {t:"A brighter red", why:"It still uses only color."},
-     {t:"A sound", why:"People need to see where they are."},
+     {t:"A second signal, like bold text or a bar", ok:true, why:"Some people can’t see the difference in color, so WCAG 1.4.1 asks for a second signal."},
+     {t:"A brighter red", why:"A brighter red is still only a color."},
+     {t:"A sound", why:"A sound doesn’t help here. People need to see which tab is open."},
      {t:"Nothing; red is always clear to everyone who looks at the screen", why:"Some people can’t tell red from other colors."}
    ]},
    {id:"d1u12-q70", lesson:"d1u12-l12", level:1, q:"What should a screen’s title match?", options:[
-     {t:"The words on the tab or button that led there", ok:true, why:"The same word tells people they arrived where they meant to go."},
-     {t:"The app’s name, on every screen", why:"Then every screen has the same title, and nobody knows where they are."},
-     {t:"A longer, more exciting version of the tab’s name", why:"Different words make people wonder if they are in the right place."},
-     {t:"Nothing; titles are only for desktop websites", why:"Phone screens need titles too."}
+     {t:"The words on the tab or button that led there", ok:true, why:"When people see the same word again, they know that they’re in the right place."},
+     {t:"The app’s name, on every screen", why:"If every screen has the same title, nobody knows where they are."},
+     {t:"A longer, more exciting version of the tab’s name", why:"If the words are different, people wonder if they’re in the right place."},
+     {t:"Nothing; titles are only for desktop websites", why:"Screens on a phone need titles too."}
    ]},
    {id:"d1u12-q71", lesson:"d1u12-l12", level:2, q:"A store app has 40 product categories. Where should they go on a phone?", options:[
-     {t:"In a list or a search inside a Store tab", ok:true, why:"A tab bar holds a few main sections; long lists go inside one of them."},
-     {t:"In a tab bar with 40 tabs", why:"A tab bar fits three to five tabs."},
-     {t:"Only on the first screen, in tiny text", why:"People would have to go back to the start, and tiny text is hard to read."},
-     {t:"Behind a swipe that people have to discover", why:"Gestures are hidden; people may never find it."}
+     {t:"In a list or a search inside a Store tab", ok:true, why:"A tab bar only has room for a few main sections, so a long list has to go inside one of them."},
+     {t:"In a tab bar with 40 tabs", why:"Only three to five tabs fit in a tab bar."},
+     {t:"Only on the first screen, in tiny text", why:"People would have to go back to the start every time, and tiny text is hard to read."},
+     {t:"Behind a swipe that people have to discover", why:"People can’t see a gesture, so they may never find the categories."}
    ]},
    {id:"d1u12-q72", lesson:"d1u12-l12", level:2, q:"In a quick card sort, three people put “Contact the staff” with the address, not under Account. What does this suggest?", options:[
-     {t:"Put it where people expect it, or link it from both places", ok:true, why:"A card sort shows where people look; follow them."},
-     {t:"The three people sorted it wrongly", why:"There is no wrong answer in a card sort; it shows people’s expectations."},
-     {t:"Remove “Contact the staff” from the app", why:"People need it; the question is where."},
-     {t:"Rename the address “Contact”", why:"That would confuse two different things."}
+     {t:"Put it where people expect it, or link it from both places", ok:true, why:"A card sort shows you where people look for things, so follow what they did."},
+     {t:"The three people sorted it wrongly", why:"Nobody can be wrong in a card sort. It shows you what people expect."},
+     {t:"Remove “Contact the staff” from the app", why:"People need to contact the staff. You only have to find the right place for it."},
+     {t:"Rename the address “Contact”", why:"An address and a way to contact the staff are two different things, so one name would be confusing."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u12-q19", lesson:"d1u12-l4", level:1, q:"What is a heuristic?", options:[
-     {t:"A rule of thumb", ok:true, why:"It is not a law, but it is a reliable guide."},
-     {t:"A law that all websites must follow", why:"Heuristics are guides, not laws."},
-     {t:"A kind of font", why:"A heuristic is not related to type."},
-     {t:"A test with a thousand users", why:"A heuristic review needs no users."}
+     {t:"A rule of thumb", ok:true, why:"A heuristic isn’t a law, but it’s a reliable guide."},
+     {t:"A law that all websites must follow", why:"A heuristic is a guide, and nobody has to follow it by law."},
+     {t:"A kind of font", why:"The word “heuristic” has nothing to do with fonts."},
+     {t:"A test with a thousand users", why:"You don’t need any users for a heuristic review."}
    ]},
    {id:"d1u12-q20", lesson:"d1u12-l4", level:2, q:"A shopping app calls the cart “Order staging area”. Which heuristic does this break?", options:[
-     {t:"Match between the system and the real world", ok:true, why:"People say “cart” or “basket”."},
-     {t:"Error prevention", why:"No error is being prevented or caused here."},
-     {t:"Flexibility and efficiency of use", why:"It is about words, not shortcuts."},
-     {t:"Help and documentation", why:"The problem is the label itself."}
+     {t:"Match between the system and the real world", ok:true, why:"In real life, people say “cart” or “basket.”"},
+     {t:"Error prevention", why:"The strange name doesn’t cause an error, and it doesn’t prevent one."},
+     {t:"Flexibility and efficiency of use", why:"The problem is the words on the screen, not a missing shortcut."},
+     {t:"Help and documentation", why:"A help page wouldn’t solve this, because the label itself is the problem."}
    ]},
    {id:"d1u12-q21", lesson:"d1u12-l4", level:2, q:"Esi deleted a message by accident and there is no Undo. Which heuristic does the app break?", options:[
-     {t:"User control and freedom", ok:true, why:"People need a clearly marked way out of mistakes."},
-     {t:"Aesthetic and minimalist design", why:"The problem is the missing way out."},
-     {t:"Recognition rather than recall", why:"The problem is not about remembering."},
-     {t:"Consistency and standards", why:"Undo is the issue, not consistency."}
+     {t:"User control and freedom", ok:true, why:"People need a way out of their mistakes, and it has to be easy to see."},
+     {t:"Aesthetic and minimalist design", why:"The screen isn’t too full. Esi has no way to get the message back."},
+     {t:"Recognition rather than recall", why:"Esi doesn’t have to remember anything here."},
+     {t:"Consistency and standards", why:"The app may be consistent, but Esi still can’t undo the mistake."}
    ]},
    {id:"d1u12-q22", lesson:"d1u12-l4", level:1, q:"On Nielsen’s severity scale, what does 1 mean?", options:[
-     {t:"Cosmetic", ok:true, why:"Fix only if there is time."},
-     {t:"A catastrophe", why:"A catastrophe is 4, the most serious level."},
-     {t:"Not a problem", why:"Not a problem is 0, the lowest level."},
-     {t:"Major", why:"Major is 3, one step below a catastrophe."}
+     {t:"Cosmetic", ok:true, why:"A cosmetic problem only gets fixed if there’s time."},
+     {t:"A catastrophe", why:"A catastrophe is a 4, the most serious level."},
+     {t:"Not a problem", why:"If it isn’t a problem, it’s a 0, the lowest level."},
+     {t:"Major", why:"A major problem is a 3, one step below a catastrophe."}
    ]},
    {id:"d1u12-q23", lesson:"d1u12-l4", level:3, q:"Three reviewers each find 12 problems, but their lists overlap only partly. What does this show?", options:[
-     {t:"Several reviewers find more than one", ok:true, why:"That is why combined lists are used."},
-     {t:"Two of the reviewers are wrong", why:"Different people notice different problems."},
-     {t:"Heuristic reviews never work", why:"Overlap is normal; combining helps."},
-     {t:"The design has exactly 12 problems in total and no more than that", why:"Together they found more than 12."}
+     {t:"Several reviewers find more than one", ok:true, why:"Each reviewer sees something different, so it’s useful to combine their lists."},
+     {t:"Two of the reviewers are wrong", why:"Different people notice different problems, and all of them can be right."},
+     {t:"Heuristic reviews never work", why:"It’s normal that the lists overlap only partly. You get a better result when you combine them."},
+     {t:"The design has exactly 12 problems in total and no more than that", why:"Their lists are different, so together they found more than 12 problems."}
    ]},
    {id:"d1u12-q24", lesson:"d1u12-l4", level:2, q:"A blog post says: “Hick’s law proves menus must have at most five items.” What is the problem?", options:[
-     {t:"The law sets no such limit", ok:true, why:"It came from simple reaction tasks; grouping and familiarity matter in menus."},
-     {t:"Hick’s law says menus need at least 20 items", why:"It says nothing like that either."},
-     {t:"Hick’s law is about button size", why:"That is closer to Fitts’s law."},
-     {t:"Nothing; the blog post is right about every menu in every app", why:"It overstates the law."}
+     {t:"The law sets no such limit", ok:true, why:"Hick’s law comes from simple reaction tasks. In a menu, it also matters how options are grouped and how familiar they are."},
+     {t:"Hick’s law says menus need at least 20 items", why:"Hick’s law doesn’t set a minimum either."},
+     {t:"Hick’s law is about button size", why:"Fitts’s law is the one that’s about the size of a target."},
+     {t:"Nothing; the blog post is right about every menu in every app", why:"The blog post claims much more than the law says."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u12-q25", lesson:"d1u12-l5", level:1, q:"On a large phone held in one hand, which area is easiest to reach?", options:[
-     {t:"The lower middle", ok:true, why:"A thumb moves in an arc from the bottom."},
-     {t:"The top corner on the far side", why:"That is the hardest place to reach."},
-     {t:"The status bar", why:"It belongs to the phone, and it is at the top."},
-     {t:"All areas are equally easy", why:"Reach depends on the thumb’s arc."}
+     {t:"The lower middle", ok:true, why:"Your thumb moves in an arc from the bottom of the phone."},
+     {t:"The top corner on the far side", why:"Your thumb has to stretch furthest to reach the far top corner."},
+     {t:"The status bar", why:"The status bar is at the top, and it belongs to the phone."},
+     {t:"All areas are equally easy", why:"Your thumb moves in an arc, so it reaches some areas more easily than others."}
    ]},
    {id:"d1u12-q26", lesson:"d1u12-l5", level:2, q:"A map app lets people delete a saved place only by swiping left. What does WCAG 2.2 suggest?", options:[
-     {t:"Also offer a visible Delete button", ok:true, why:"Swipes and other gestures need a single-tap way too (2.5.1)."},
-     {t:"Make the swipe faster", why:"Speed doesn’t make a hidden gesture visible."},
-     {t:"Remove the ability to delete", why:"People need to delete."},
-     {t:"Add a long tutorial video that explains how swiping works", why:"A visible button is simpler and works for more people."}
+     {t:"Also offer a visible Delete button", ok:true, why:"WCAG 2.5.1 says that people must also be able to do it with a single tap."},
+     {t:"Make the swipe faster", why:"A faster swipe is still a gesture that people can’t see."},
+     {t:"Remove the ability to delete", why:"People still need a way to delete a place."},
+     {t:"Add a long tutorial video that explains how swiping works", why:"A visible button is simpler than a video, and it works for more people."}
    ]},
    {id:"d1u12-q27", lesson:"d1u12-l5", level:1, q:"Which navigation pattern suits a wide desktop screen?", options:[
-     {t:"Side navigation", ok:true, why:"It has room for every section and shows the current one."},
-     {t:"A tab bar at the very bottom of the monitor", why:"That suits phones."},
-     {t:"Only a back arrow", why:"Desktop users need to see the sections."},
+     {t:"Side navigation", ok:true, why:"A wide screen has room for every section, and the side navigation shows which one is open."},
+     {t:"A tab bar at the very bottom of the monitor", why:"A tab bar at the bottom suits a phone better."},
+     {t:"Only a back arrow", why:"On a desktop, people need to see the sections too."},
      {t:"No navigation", why:"People need to know where they can go."}
    ]},
    {id:"d1u12-q28", lesson:"d1u12-l5", level:2, q:"A button is right on the bottom edge of an iPhone screen, under the home indicator. What is the problem?", options:[
-     {t:"It is outside the safe area", ok:true, why:"The home indicator covers that strip; keep controls above it."},
-     {t:"It is too easy to reach", why:"The problem is the system bar, not reach."},
-     {t:"Buttons can’t be dark", why:"Color is not the issue."},
-     {t:"Nothing; the home indicator always moves out of the way for buttons", why:"It doesn’t; it overlaps the app."}
+     {t:"It is outside the safe area", ok:true, why:"The home indicator covers this strip, so put your buttons above it."},
+     {t:"It is too easy to reach", why:"The button isn’t too easy to reach. The phone’s own bar is in the way."},
+     {t:"Buttons can’t be dark", why:"A button can be dark. The problem is where it is."},
+     {t:"Nothing; the home indicator always moves out of the way for buttons", why:"The home indicator doesn’t move away. It stays on top of the app."}
    ]},
    {id:"d1u12-q29", lesson:"d1u12-l5", level:3, q:"On a laptop with a touch screen, a website uses very small links because “it’s a desktop”. Who has trouble?", options:[
-     {t:"Anyone using touch on that laptop", ok:true, why:"Many devices have both touch and a trackpad."},
+     {t:"Anyone using touch on that laptop", ok:true, why:"Many devices have both a touch screen and a trackpad, so links have to work for fingers too."},
      {t:"Nobody, because laptops only ever use a mouse", why:"Many laptops have touch screens."},
-     {t:"Only phone users", why:"The problem is on the laptop too."},
-     {t:"Only people using dark mode", why:"Dark mode doesn’t affect target size."}
+     {t:"Only phone users", why:"People can touch the screen on this laptop too."},
+     {t:"Only people using dark mode", why:"Dark mode doesn’t change the size of a link."}
    ]},
    {id:"d1u12-q30", lesson:"d1u12-l5", level:2, q:"A desktop version stretches a phone’s full-width button across 1,300 px. What is better?", options:[
-     {t:"A button sized for its content", ok:true, why:"Full-width buttons suit phones, not wide screens."},
-     {t:"An even wider button", why:"It is already too wide."},
-     {t:"Hide the button on desktops", why:"People still need to act."},
-     {t:"Make the button text tiny so it looks more balanced on the wide screen", why:"Tiny text hurts reading."}
+     {t:"A button sized for its content", ok:true, why:"A full-width button suits a phone, but not a wide screen."},
+     {t:"An even wider button", why:"The button is already too wide."},
+     {t:"Hide the button on desktops", why:"People on desktops need the button too."},
+     {t:"Make the button text tiny so it looks more balanced on the wide screen", why:"Tiny text is hard to read on any screen."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u12-q31", lesson:"d1u12-l6", level:1, q:"What do the letters POUR stand for in WCAG?", options:[
-     {t:"Perceivable, operable, understandable, robust", ok:true, why:"These are the four principles of WCAG."},
-     {t:"Public, open, usable, readable", why:"These are not WCAG’s principles."},
-     {t:"Polite, orderly, useful, reliable", why:"These are not WCAG’s principles."},
-     {t:"Pixels, outlines, units, ratios", why:"These are not WCAG’s principles."}
+     {t:"Perceivable, operable, understandable, robust", ok:true, why:"These four words are the principles of WCAG."},
+     {t:"Public, open, usable, readable", why:"WCAG’s four principles are different words."},
+     {t:"Polite, orderly, useful, reliable", why:"These words fit the letters, but they aren’t the principles of WCAG."},
+     {t:"Pixels, outlines, units, ratios", why:"Pixels and ratios appear in WCAG’s rules, but they aren’t its principles."}
    ]},
    {id:"d1u12-q32", lesson:"d1u12-l6", level:2, q:"A website’s menu button has a visible label “Menu”, but its name in the code is “nav-toggle-3”. Who has trouble?", options:[
-     {t:"Screen-reader and voice-control users", ok:true, why:"They hear or must say the name, which doesn’t match “Menu” (2.5.3)."},
-     {t:"Only mouse users", why:"Mouse users see the visible label."},
-     {t:"Nobody", why:"Names are how assistive technology finds controls."},
-     {t:"Only people who use dark mode", why:"Dark mode doesn’t change a control’s name."}
+     {t:"Screen-reader and voice-control users", ok:true, why:"These people hear the name or have to say it, and it doesn’t match “Menu” (2.5.3)."},
+     {t:"Only mouse users", why:"People with a mouse see the word “Menu,” so they have no trouble."},
+     {t:"Nobody", why:"Assistive technology uses the name to find a button, so some people do have trouble."},
+     {t:"Only people who use dark mode", why:"The name of a button is the same in dark mode."}
    ]},
    {id:"d1u12-q33", lesson:"d1u12-l6", level:1, q:"Which is a screen reader?", options:[
-     {t:"TalkBack", ok:true, why:"It is the screen reader on Android. VoiceOver, NVDA and Narrator are others."},
-     {t:"A magnifying glass app", why:"That is a magnifier."},
-     {t:"A spell checker", why:"It is not assistive technology for reading the screen."},
-     {t:"A password manager", why:"It stores passwords; it doesn’t read the screen aloud."}
+     {t:"TalkBack", ok:true, why:"TalkBack is the screen reader on Android. VoiceOver, NVDA and Narrator are other screen readers."},
+     {t:"A magnifying glass app", why:"An app that makes things bigger is called a magnifier."},
+     {t:"A spell checker", why:"A spell checker finds typing mistakes, but it doesn’t read the screen to you."},
+     {t:"A password manager", why:"A password manager stores your passwords. It doesn’t read the screen aloud."}
    ]},
    {id:"d1u12-q34", lesson:"d1u12-l6", level:2, q:"A screen reader reads “Reserve table” before the restaurant’s name and the date. What needs fixing?", options:[
-     {t:"The reading order", ok:true, why:"It should follow the visual order: details, then the button."},
-     {t:"The button’s color", why:"Color doesn’t change the order."},
-     {t:"The font size", why:"Size doesn’t change the order."},
-     {t:"The photo’s alt text, which should be much longer and more detailed", why:"The order is the problem."}
+     {t:"The reading order", ok:true, why:"A screen reader should follow the order that people see: first the details, then the button."},
+     {t:"The button’s color", why:"If you change the color, the screen reader still reads everything in the same order."},
+     {t:"The font size", why:"The size of the letters has no effect on what the screen reader says first."},
+     {t:"The photo’s alt text, which should be much longer and more detailed", why:"Longer alt text doesn’t change the order in which things are read."}
    ]},
    {id:"d1u12-q35", lesson:"d1u12-l6", level:3, q:"Ricardo has a broken wrist for six weeks. Which design choice helps him, and also helps a parent holding a baby?", options:[
-     {t:"Main actions that work with one hand", ok:true, why:"A temporary and a situational need are met by the same design."},
-     {t:"Thinner, lighter text that looks more elegant on the screen", why:"Thin text helps nobody here."},
-     {t:"Gestures that need two fingers", why:"Both people have only one free hand."},
-     {t:"A longer sign-up form", why:"That adds work for everyone."}
+     {t:"Main actions that work with one hand", ok:true, why:"Ricardo’s need is temporary and the parent’s need is situational, but the same design helps both."},
+     {t:"Thinner, lighter text that looks more elegant on the screen", why:"Thin, light text doesn’t help either of them."},
+     {t:"Gestures that need two fingers", why:"Ricardo and the parent both have only one free hand."},
+     {t:"A longer sign-up form", why:"A longer form means more work for everyone."}
    ]},
    {id:"d1u12-q36", lesson:"d1u12-l6", level:2, q:"Which item belongs in accessibility notes for a screen?", options:[
-     {t:"The name of each icon-only button", ok:true, why:"Developers need it so assistive technology can announce it."},
-     {t:"The logo files in every size", why:"They are useful in a handoff, but they are not an accessibility note."},
-     {t:"The price of the app", why:"It is not about access."},
-     {t:"A list of all the competitors’ apps and their store ratings", why:"It is not about access."}
+     {t:"The name of each icon-only button", ok:true, why:"Developers need these names, so that assistive technology can read them to people."},
+     {t:"The logo files in every size", why:"Developers can use the logo files, but they have nothing to do with accessibility."},
+     {t:"The price of the app", why:"The price doesn’t tell developers how to make the screen accessible."},
+     {t:"A list of all the competitors’ apps and their store ratings", why:"Other apps and their ratings don’t help anyone make this screen accessible."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u12-q37", lesson:"d1u12-l7", level:1, q:"What is a design token?", options:[
-     {t:"A named value, such as color-primary", ok:true, why:"The team uses the name instead of typing the value."},
-     {t:"A small icon used as a button", why:"That is part of a component, not a named value."},
-     {t:"A password for the design tool", why:"A password is not a design token."},
-     {t:"A finished screen", why:"Tokens are the smallest layer."}
+     {t:"A named value, such as color-primary", ok:true, why:"The team uses the name and doesn’t have to type the value each time."},
+     {t:"A small icon used as a button", why:"An icon on a button is part of a component. A token is a value with a name."},
+     {t:"A password for the design tool", why:"You need a password to log in, but it has nothing to do with tokens."},
+     {t:"A finished screen", why:"Tokens are the smallest layer of a design system, and a finished screen is much bigger."}
    ]},
    {id:"d1u12-q38", lesson:"d1u12-l7", level:2, q:"Haruto’s team changes its brand color. Its tokens are named “teal-dark” and “teal-light”. What problem appears?", options:[
-     {t:"The names no longer fit the colors", ok:true, why:"Names by purpose, such as color-primary, avoid this."},
-     {t:"Tokens can’t be changed", why:"They can; that is their point."},
-     {t:"Every screen breaks", why:"The values can change; the names become misleading."},
-     {t:"Only the logo needs to change", why:"The token names are the problem: they now describe the wrong color."}
+     {t:"The names no longer fit the colors", ok:true, why:"If the names describe the purpose, as in color-primary, this problem doesn’t come up."},
+     {t:"Tokens can’t be changed", why:"You can change tokens easily, and that’s why teams use them."},
+     {t:"Every screen breaks", why:"The screens still work when the values change. Only the names are misleading now."},
+     {t:"Only the logo needs to change", why:"The logo isn’t the only problem. The names of the tokens now describe the wrong color."}
    ]},
    {id:"d1u12-q39", lesson:"d1u12-l7", level:1, q:"Which of these is a component?", options:[
-     {t:"A text field with its label", ok:true, why:"It is a reusable part of an interface."},
-     {t:"#1F5F5B", why:"That is a value, used by a token."},
-     {t:"“How to confirm a deletion”", why:"That is a pattern."},
-     {t:"The whole booking flow", why:"That is several screens."}
+     {t:"A text field with its label", ok:true, why:"You can use a text field with its label again on many screens."},
+     {t:"#1F5F5B", why:"#1F5F5B is only a value. A token can use it."},
+     {t:"“How to confirm a deletion”", why:"A way to do a common task is called a pattern."},
+     {t:"The whole booking flow", why:"A booking flow has several screens, so it’s much bigger than a component."}
    ]},
    {id:"d1u12-q40", lesson:"d1u12-l7", level:2, q:"A design system has 40 components but no written guidance. What is most likely to happen?", options:[
-     {t:"People use parts in the wrong places", ok:true, why:"Guidance says when and how to use each part."},
-     {t:"Every screen will be perfect", why:"Parts without rules get misused."},
-     {t:"The tokens disappear", why:"Tokens stay; usage drifts."},
-     {t:"The components stop working completely on all phones", why:"They still work; they are just misused."}
+     {t:"People use parts in the wrong places", ok:true, why:"People need guidance to know when and how to use each part."},
+     {t:"Every screen will be perfect", why:"If there are no rules, people don’t always use the parts correctly."},
+     {t:"The tokens disappear", why:"The tokens don’t disappear, but people start to use them in different ways."},
+     {t:"The components stop working completely on all phones", why:"The components still work. People just use them in the wrong way."}
    ]},
    {id:"d1u12-q41", lesson:"d1u12-l7", level:3, q:"An inventory finds eleven button styles in one app. What is a sensible first step?", options:[
-     {t:"Agree on a few variants and replace the rest", ok:true, why:"Build a small family from tokens, then swap old buttons."},
-     {t:"Add a twelfth style that combines them", why:"That adds to the problem."},
-     {t:"Keep all eleven, since each was made for a reason", why:"Near-duplicates confuse people."},
-     {t:"Remove every button", why:"People need buttons."}
+     {t:"Agree on a few variants and replace the rest", ok:true, why:"Build a small family of buttons from tokens. Then replace the old buttons with them."},
+     {t:"Add a twelfth style that combines them", why:"Then you’d have twelve styles, and the problem would be bigger."},
+     {t:"Keep all eleven, since each was made for a reason", why:"People get confused when many buttons look almost the same."},
+     {t:"Remove every button", why:"People still need buttons to use the app."}
    ]},
    {id:"d1u12-q42", lesson:"d1u12-l7", level:1, q:"Which is true of Penpot?", options:[
-     {t:"It is open-source and runs in a browser", ok:true, why:"It can also be self-hosted; it works best on a computer."},
-     {t:"It is a drawing app made only for iPad", why:"It runs in a web browser and works best on a computer."},
-     {t:"It only works offline on one brand of computer", why:"It runs in a web browser."},
-     {t:"It can’t make components", why:"Components and variants are core features."}
+     {t:"It is open-source and runs in a browser", ok:true, why:"You can also host Penpot yourself. It works best on a computer."},
+     {t:"It is a drawing app made only for iPad", why:"Penpot runs in a web browser and works best on a computer."},
+     {t:"It only works offline on one brand of computer", why:"Penpot runs in a web browser, so you don’t need a certain brand of computer."},
+     {t:"It can’t make components", why:"Components and variants are core features of Penpot."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u12-q43", lesson:"d1u12-l13", level:1, q:"In a think-aloud test, what do participants do?", options:[
-     {t:"Say what they look at and try while working", ok:true, why:"It shows their thinking as it happens."},
-     {t:"Read the design’s code aloud", why:"They use the design; they don’t read code."},
-     {t:"Stay completely silent", why:"Talking is the point of this method."},
-     {t:"Vote on their favorite colors", why:"That is an opinion survey."}
+     {t:"Say what they look at and try while working", ok:true, why:"You can hear what people are thinking while they’re working."},
+     {t:"Read the design’s code aloud", why:"Participants use the design. They don’t have to read any code."},
+     {t:"Stay completely silent", why:"You want people to talk in this kind of test."},
+     {t:"Vote on their favorite colors", why:"If people vote on colors, you’ve made an opinion survey."}
    ]},
    {id:"d1u12-q44", lesson:"d1u12-l8", level:2, q:"Ioana wants to test a sign-up page for both students and teachers. Following Nielsen, how many people?", options:[
-     {t:"About three or four from each group", ok:true, why:"Distinct groups each need their own small sample."},
-     {t:"Five in total, mixed", why:"The five-user model assumes similar users."},
-     {t:"One from each group", why:"One person can mislead."},
-     {t:"At least 500 from each group before starting any testing", why:"Far more than a small qualitative test needs."}
+     {t:"About three or four from each group", ok:true, why:"Students and teachers may have different problems, so each group needs its own small sample."},
+     {t:"Five in total, mixed", why:"Nielsen’s model with five people only works if the users are similar."},
+     {t:"One from each group", why:"If you test only one person, the result can be misleading."},
+     {t:"At least 500 from each group before starting any testing", why:"You need far fewer people for a small qualitative test."}
    ]},
    {id:"d1u12-q45", lesson:"d1u12-l13", level:2, q:"Which question during a test is neutral?", options:[
-     {t:"“What do you expect to happen?”", ok:true, why:"It asks without hinting."},
-     {t:"“Did you see the green button?”", why:"It points to the answer."},
-     {t:"“This is easy, isn’t it?”", why:"It pushes for a yes."},
-     {t:"“Why didn’t you tap Reserve?”", why:"It names the button and can feel like blame."}
+     {t:"“What do you expect to happen?”", ok:true, why:"You ask an open question, and it doesn’t give any hints."},
+     {t:"“Did you see the green button?”", why:"The question tells people that there’s a green button and that they should look for it."},
+     {t:"“This is easy, isn’t it?”", why:"The question makes it hard to say no."},
+     {t:"“Why didn’t you tap Reserve?”", why:"The question names the button, and it can sound as if you blame the person."}
    ]},
    {id:"d1u12-q46", lesson:"d1u12-l8", level:1, q:"What is a paper prototype?", options:[
-     {t:"Screens drawn on paper for testing", ok:true, why:"They are changed by hand during a test."},
-     {t:"A printed user manual", why:"A manual explains; a prototype is used."},
-     {t:"The final app printed out for a poster", why:"Prototypes come before the final product."},
-     {t:"A paper survey people fill in after using an app", why:"A survey asks for opinions; a prototype is something people try to use."}
+     {t:"Screens drawn on paper for testing", ok:true, why:"During the test, you change the screens by hand."},
+     {t:"A printed user manual", why:"A manual explains how something works. People try to use a prototype."},
+     {t:"The final app printed out for a poster", why:"You make a prototype before the final product."},
+     {t:"A paper survey people fill in after using an app", why:"A survey asks people for their opinions. With a prototype, they try to use something."}
    ]},
    {id:"d1u12-q47", lesson:"d1u12-l13", level:3, q:"After round one, you fix the top three problems. Why test again with new people?", options:[
-     {t:"To check the fixes worked and find hidden problems", ok:true, why:"Fixes can fail or create new problems."},
-     {t:"To prove the first participants were wrong", why:"The goal is learning, not proving."},
-     {t:"Because the same people would find it boring and leave early", why:"The reason is new eyes and checking fixes."},
-     {t:"It isn’t needed after fixes", why:"Nielsen recommended several rounds."}
+     {t:"To check the fixes worked and find hidden problems", ok:true, why:"A fix may not work, or it may cause a new problem."},
+     {t:"To prove the first participants were wrong", why:"You test to learn something, not to show that people were wrong."},
+     {t:"Because the same people would find it boring and leave early", why:"You need new people because they see the design for the first time, and because you want to check your fixes."},
+     {t:"It isn’t needed after fixes", why:"Nielsen recommended several rounds of testing."}
    ]},
    {id:"d1u12-q48", lesson:"d1u12-l8", level:2, q:"Before a test, what is the right way to handle notes and recordings?", options:[
-     {t:"Ask first, and record only with a clear yes", ok:true, why:"Consent and privacy come first; collect only what you need."},
-     {t:"Record secretly so people act naturally", why:"Recording without consent is wrong."},
-     {t:"Ask for their home address", why:"Don’t collect personal details you don’t need."},
-     {t:"Never take notes", why:"Notes are how you learn; just ask first."}
+     {t:"Ask first, and record only with a clear yes", ok:true, why:"Think about people’s consent and privacy first, and collect only what you need."},
+     {t:"Record secretly so people act naturally", why:"It’s wrong to record people without their consent."},
+     {t:"Ask for their home address", why:"You don’t need to know where people live, so don’t ask."},
+     {t:"Never take notes", why:"You need notes to learn from the test. Just ask people first."}
    ]},
    {id:"d1u12-q73", lesson:"d1u12-l8", level:1, q:"In Nielsen’s model, about what share of the problems does a single person find?", options:[
-     {t:"About 31%", ok:true, why:"Each extra person adds fewer new problems."},
-     {t:"About 85%", why:"That is his figure for five people."},
-     {t:"All of them", why:"One person sees only part of the problems."},
-     {t:"None worth fixing", why:"One person already shows some real problems."}
+     {t:"About 31%", ok:true, why:"With each extra person, you find fewer new problems."},
+     {t:"About 85%", why:"In Nielsen’s model, you need five people to find about 85%."},
+     {t:"All of them", why:"A single person runs into only some of the problems."},
+     {t:"None worth fixing", why:"Even one person shows you some real problems."}
    ]},
    {id:"d1u12-q74", lesson:"d1u12-l8", level:2, q:"Why should a task scenario avoid the words that are on the buttons?", options:[
-     {t:"So that it doesn’t give the answer away", ok:true, why:"If the task says “Reserve”, people only look for that word."},
-     {t:"Because button words are kept secret from testers", why:"Nothing is secret; the task just shouldn’t point to the answer."},
-     {t:"Because people read only short tasks", why:"Length is not the reason."},
-     {t:"To make the test last longer", why:"The goal is honest behavior, not a longer test."}
+     {t:"So that it doesn’t give the answer away", ok:true, why:"If the task says “Reserve,” people only look for that word."},
+     {t:"Because button words are kept secret from testers", why:"You don’t have to keep the words secret. The task just shouldn’t point to the answer."},
+     {t:"Because people read only short tasks", why:"The length of the task isn’t the reason."},
+     {t:"To make the test last longer", why:"You want to see what people really do. The test doesn’t have to be longer."}
    ]},
    {id:"d1u12-q75", lesson:"d1u12-l8", level:3, q:"Faulkner (2003) found that single groups of five found from 55% to almost 100% of the problems. What is the best lesson for a small team?", options:[
-     {t:"Test in several small rounds, with different people", ok:true, why:"One group of five can be unlucky; more rounds find more."},
-     {t:"Never test with as few as five people", why:"Five is a good start; it just isn’t a guarantee."},
-     {t:"Test once with exactly five people and stop", why:"One group may miss almost half of the problems."},
-     {t:"Five people always find 85% of the problems", why:"85% was the average; single groups varied a lot."}
+     {t:"Test in several small rounds, with different people", ok:true, why:"One group of five can be unlucky, but you’ll find more problems with every new round."},
+     {t:"Never test with as few as five people", why:"Five people are a good start. You just can’t be sure that they’ll find most of the problems."},
+     {t:"Test once with exactly five people and stop", why:"A single group may miss almost half of the problems."},
+     {t:"Five people always find 85% of the problems", why:"The average was 85%, but the results of single groups were very different."}
    ]},
    {id:"d1u12-q76", lesson:"d1u12-l13", level:1, q:"During a test session, what should your notes describe?", options:[
-     {t:"What the person did and said", ok:true, why:"Behavior is what you can fix the design from."},
-     {t:"Whether the person seemed clever", why:"You are testing the design, not the person."},
-     {t:"Your own opinion of the design", why:"Write that later, apart from what you saw."},
-     {t:"Nothing; you will remember it later", why:"Details fade fast; write as you watch."}
+     {t:"What the person did and said", ok:true, why:"When you know what people did, you know what to fix in the design."},
+     {t:"Whether the person seemed clever", why:"You’re testing the design, not the person."},
+     {t:"Your own opinion of the design", why:"You can write down your opinion later. Keep it apart from what you saw."},
+     {t:"Nothing; you will remember it later", why:"People forget details quickly, so take notes while you watch."}
    ]},
    {id:"d1u12-q77", lesson:"d1u12-l13", level:2, q:"After a round of tests, which problem goes to the top of the fix list?", options:[
-     {t:"One that stopped several people finishing the task", ok:true, why:"Serious and common problems come first."},
-     {t:"The one that is quickest to fix", why:"Quick fixes can wait if they don’t stop anyone."},
-     {t:"A color that one person disliked", why:"It is an opinion with low severity."},
-     {t:"The last problem you noticed", why:"Order by severity and how many people met it."}
+     {t:"One that stopped several people finishing the task", ok:true, why:"If a problem is serious and happens to several people, fix it first."},
+     {t:"The one that is quickest to fix", why:"A quick fix can wait if the problem doesn’t stop anyone."},
+     {t:"A color that one person disliked", why:"One person’s opinion about a color has a low severity."},
+     {t:"The last problem you noticed", why:"It doesn’t matter when you noticed a problem. Look at how serious it is and how many people had it."}
    ]},
    {id:"d1u12-q78", lesson:"d1u12-l13", level:2, q:"In the middle of a task, a participant asks, “Is this the right button?” What should you say?", options:[
-     {t:"“What do you think it will do?”", ok:true, why:"A neutral question keeps them thinking aloud without a hint."},
-     {t:"“Yes, tap it.”", why:"That helps, and hides the problem."},
-     {t:"“No, try the other one.”", why:"That also gives the answer away."},
-     {t:"“I designed it, so it must be right.”", why:"That pushes them to agree instead of acting naturally."}
+     {t:"“What do you think it will do?”", ok:true, why:"With a neutral question, you give no hint, and the person keeps thinking aloud."},
+     {t:"“Yes, tap it.”", why:"If you help, you hide the problem that you wanted to find."},
+     {t:"“No, try the other one.”", why:"If you say no to one button, you’ve given the answer away too."},
+     {t:"“I designed it, so it must be right.”", why:"People will agree with you to be polite, and you won’t see what they’d really do."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u12-q49", lesson:"d1u12-l9", level:1, q:"What is preselection?", options:[
-     {t:"A choice already made for the person", ok:true, why:"An example is a checked box for offers or insurance."},
-     {t:"Choosing a typeface before designing", why:"That is not what preselection means here."},
-     {t:"A fair default for a safety setting", why:"The term names a deceptive pattern."},
-     {t:"A list of items in a menu", why:"That is not what preselection means here."}
+     {t:"A choice already made for the person", ok:true, why:"For example, a box for offers or insurance is already checked."},
+     {t:"Choosing a typeface before designing", why:"In design for screens, preselection has nothing to do with choosing a typeface."},
+     {t:"A fair default for a safety setting", why:"Preselection is the name of a deceptive pattern, and a fair default isn’t deceptive."},
+     {t:"A list of items in a menu", why:"A menu shows people their choices, and it doesn’t choose for them."}
    ]},
    {id:"d1u12-q50", lesson:"d1u12-l9", level:2, q:"A cookie notice has a big “Accept all” and a tiny gray “Manage”. Which pattern is this?", options:[
-     {t:"Visual interference", ok:true, why:"Styling hides the other choice."},
-     {t:"Confirmshaming", why:"There is no guilt-trip wording."},
-     {t:"Disguised ad", why:"Nothing is pretending to be page content."},
-     {t:"Sneaking, because extra items are added to a cart without asking", why:"No items are added."}
+     {t:"Visual interference", ok:true, why:"The notice is styled so that you hardly notice the other choice."},
+     {t:"Confirmshaming", why:"The words don’t try to make you feel guilty."},
+     {t:"Disguised ad", why:"The notice doesn’t pretend to be something else."},
+     {t:"Sneaking, because extra items are added to a cart without asking", why:"Nobody adds anything to a cart here."}
    ]},
    {id:"d1u12-q51", lesson:"d1u12-l9", level:2, q:"On a booking screen, Reserve is the primary button. Is that deceptive emphasis?", options:[
-     {t:"No: it serves what people came to do", ok:true, why:"Fair emphasis follows the person’s goal."},
-     {t:"Yes: every primary button is a trick", why:"Hierarchy is normal; it becomes deceptive when it works against people."},
-     {t:"Yes, unless every button looks the same", why:"Equal buttons make the main task harder."},
-     {t:"Yes, if Reserve uses the brand color", why:"The color doesn’t decide it; whose goal the emphasis serves does."}
+     {t:"No: it serves what people came to do", ok:true, why:"It’s fair to make a button stand out if it helps people reach their goal."},
+     {t:"Yes: every primary button is a trick", why:"It’s normal that one button stands out more. It’s only deceptive if it works against people."},
+     {t:"Yes, unless every button looks the same", why:"If all the buttons look equal, it’s harder for people to do the main task."},
+     {t:"Yes, if Reserve uses the brand color", why:"The color doesn’t decide this. Ask whose goal the strong button serves."}
    ]},
    {id:"d1u12-q52", lesson:"d1u12-l9", level:3, q:"A manager says: “The checked box doubles newsletter sign-ups.” What is the strongest reply?", options:[
-     {t:"Trust and law risks, plus an honest test", ok:true, why:"Measure complaints and unsubscribes too, and offer an honest design."},
-     {t:"Agree; numbers are numbers", why:"Sign-ups from people who didn’t choose are not real interest."},
-     {t:"Make the checked box smaller so fewer people notice it", why:"That is even more deceptive."},
-     {t:"Remove the newsletter completely", why:"An honest opt-in is better."}
+     {t:"Trust and law risks, plus an honest test", ok:true, why:"Count the complaints and the unsubscribes too, and offer a design where people really choose."},
+     {t:"Agree; numbers are numbers", why:"Some people signed up without choosing to, so the number doesn’t show real interest."},
+     {t:"Make the checked box smaller so fewer people notice it", why:"If people notice the box even less, the design is more deceptive than before."},
+     {t:"Remove the newsletter completely", why:"You don’t have to remove it. Let people choose the newsletter themselves."}
    ]},
    {id:"d1u12-q53", lesson:"d1u12-l9", level:1, q:"What is confirmshaming?", options:[
-     {t:"Guilt on the “no” option", ok:true, why:"An example is “No thanks, I don’t like saving money.”"},
-     {t:"Confirming an email address", why:"That is normal verification."},
-     {t:"Showing a check mark after booking", why:"That is good feedback."},
-     {t:"Asking people to confirm before deleting their account", why:"That is reasonable error prevention."}
+     {t:"Guilt on the “no” option", ok:true, why:"For example, a button says, “No thanks, I don’t like saving money.”"},
+     {t:"Confirming an email address", why:"It’s normal to ask people to confirm their email address."},
+     {t:"Showing a check mark after booking", why:"A check mark after a booking is good feedback."},
+     {t:"Asking people to confirm before deleting their account", why:"It’s reasonable to ask before an account is deleted, because it prevents mistakes."}
    ]},
    {id:"d1u12-q54", lesson:"d1u12-l9", level:2, q:"Which canceling flow is honest?", options:[
-     {t:"Cancel in the app, one confirm, an end date", ok:true, why:"It is about as easy as joining, and it gives the facts people need."},
-     {t:"Cancel only by phone in office hours", why:"This is the hard-to-cancel pattern."},
-     {t:"Five screens of offers before the cancel button", why:"This is obstruction."},
-     {t:"A big “Keep my membership” and a tiny gray “continue”", why:"This is visual interference."}
+     {t:"Cancel in the app, one confirm, an end date", ok:true, why:"It’s about as easy to cancel as it was to join, and people learn what they need to know."},
+     {t:"Cancel only by phone in office hours", why:"It’s much harder to cancel than it should be, and this pattern is called hard to cancel."},
+     {t:"Five screens of offers before the cancel button", why:"The offers get in people’s way. This is called obstruction."},
+     {t:"A big “Keep my membership” and a tiny gray “continue”", why:"The answer that the company wants is big, and the other one is tiny. This is visual interference."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u12-q55", lesson:"d1u12-l10", level:1, q:"In CSS, what is padding?", options:[
-     {t:"Space inside a box, around its content", ok:true, why:"It is between the box’s edge and its words."},
-     {t:"Space outside a box", why:"That is margin or gap."},
-     {t:"The color of a box", why:"That is background."},
-     {t:"The roundness of corners", why:"That is border-radius."}
+     {t:"Space inside a box, around its content", ok:true, why:"Padding is between the edge of the box and the words inside it."},
+     {t:"Space outside a box", why:"The space outside a box is margin or gap."},
+     {t:"The color of a box", why:"The color of a box is its background."},
+     {t:"The roundness of corners", why:"You set round corners with border-radius."}
    ]},
    {id:"d1u12-q56", lesson:"d1u12-l10", level:2, q:"A design uses gaps of 13, 15 and 17 px. What would a developer prefer?", options:[
-     {t:"A small scale, such as 8, 16, 24", ok:true, why:"An 8-point grid gives a few shared numbers."},
-     {t:"Even more exact numbers, like 13.5", why:"More numbers mean more guessing."},
-     {t:"No numbers; “about right”", why:"Developers need exact values."},
-     {t:"Random gaps, so that the layout looks more natural and lively", why:"Random gaps look accidental."}
+     {t:"A small scale, such as 8, 16, 24", ok:true, why:"With an 8-point grid, everyone uses the same few numbers."},
+     {t:"Even more exact numbers, like 13.5", why:"If there are more numbers, developers have to guess more often."},
+     {t:"No numbers; “about right”", why:"Developers need exact values, not a rough idea."},
+     {t:"Random gaps, so that the layout looks more natural and lively", why:"Random gaps look like a mistake."}
    ]},
    {id:"d1u12-q57", lesson:"d1u12-l10", level:2, q:"Kofi’s “Saved items” screen is blank when nothing is saved. What is a good empty state?", options:[
-     {t:"“Nothing saved yet. Tap ♡ to save.”", ok:true, why:"It explains and offers the next step."},
-     {t:"A blank screen", why:"It looks broken."},
-     {t:"“Error 404”", why:"Nothing is wrong; it is just empty."},
-     {t:"A spinning wheel that never stops", why:"It suggests loading forever."}
+     {t:"“Nothing saved yet. Tap ♡ to save.”", ok:true, why:"The text explains why the screen is empty and what people can do next."},
+     {t:"A blank screen", why:"A blank screen looks broken."},
+     {t:"“Error 404”", why:"Nothing has gone wrong. The screen is just empty."},
+     {t:"A spinning wheel that never stops", why:"People would think that something is still loading, and they’d wait forever."}
    ]},
    {id:"d1u12-q58", lesson:"d1u12-l10", level:1, q:"Why use a real `<button>` element for a button?", options:[
-     {t:"It works with keyboards and screen readers", ok:true, why:"It does this without extra code."},
-     {t:"It looks the same in every browser without CSS", why:"Browsers style buttons differently; the reason is keyboard and screen-reader support."},
-     {t:"It loads faster than text", why:"Speed is not the reason."},
-     {t:"It can’t be styled", why:"It can be styled freely."}
+     {t:"It works with keyboards and screen readers", ok:true, why:"You get this without writing any extra code."},
+     {t:"It looks the same in every browser without CSS", why:"Browsers style buttons differently. A real button is better because it works with keyboards and screen readers."},
+     {t:"It loads faster than text", why:"A button doesn’t load faster than text."},
+     {t:"It can’t be styled", why:"You can style a button any way you like."}
    ]},
    {id:"d1u12-q59", lesson:"d1u12-l10", level:3, q:"The team changes color-primary to a light yellow. White button words now fail contrast. What should the system do?", options:[
-     {t:"Also change color-on-primary, for example to dark", ok:true, why:"Token pairs must be checked together."},
-     {t:"Nothing; tokens update automatically", why:"They update, but contrast isn’t checked automatically."},
-     {t:"Make the words smaller", why:"Smaller text needs more contrast, not less."},
-     {t:"Remove the words from every button and use colored shapes only", why:"Buttons need labels."}
+     {t:"Also change color-on-primary, for example to dark", ok:true, why:"These two tokens belong together, so check them together."},
+     {t:"Nothing; tokens update automatically", why:"The tokens do update by themselves, but nobody checks the contrast."},
+     {t:"Make the words smaller", why:"Small text needs more contrast, not less."},
+     {t:"Remove the words from every button and use colored shapes only", why:"People need words on a button to know what it does."}
    ]},
    {id:"d1u12-q60", lesson:"d1u12-l10", level:2, q:"Penpot’s Inspect tab gives CSS for a button. What is the right way to treat that code?", options:[
-     {t:"As a starting point for the developer", ok:true, why:"Structure, responsiveness and accessibility still need decisions."},
-     {t:"As finished code to publish unchanged", why:"Generated code is not a finished product."},
-     {t:"As a secret the developer must not see", why:"It is meant for developers."},
-     {t:"As proof that the design passes WCAG at every level", why:"It proves nothing about accessibility."}
+     {t:"As a starting point for the developer", ok:true, why:"Somebody still has to decide about structure, responsiveness and accessibility."},
+     {t:"As finished code to publish unchanged", why:"The tool generates the code, but that doesn’t make it a finished product."},
+     {t:"As a secret the developer must not see", why:"The Inspect tab was made for developers."},
+     {t:"As proof that the design passes WCAG at every level", why:"The code doesn’t prove anything about accessibility."}
    ]},
    /* ---- Lesson 11 ---- */
    {id:"d1u12-q61", lesson:"d1u12-l11", level:1, q:"What should a screen redesign start with?", options:[
      {t:"What people come to the screen to do", ok:true, why:"Every other decision depends on the main task."},
-     {t:"Picking colors", why:"Colors come after the task and hierarchy."},
-     {t:"Choosing a photo", why:"The photo serves the task."},
-     {t:"Adding more buttons", why:"More buttons usually add clutter."}
+     {t:"Picking colors", why:"First decide on the task and the hierarchy. Then you can pick colors."},
+     {t:"Choosing a photo", why:"You can only choose a good photo when you know what the screen is for."},
+     {t:"Adding more buttons", why:"If you add more buttons, the screen usually gets more cluttered."}
    ]},
    {id:"d1u12-q62", lesson:"d1u12-l11", level:2, q:"In the cluttered screen, which part most likely pulled taps away from Reserve?", options:[
-     {t:"The big orange delivery button", ok:true, why:"It was larger and brighter than Reserve."},
-     {t:"The restaurant’s name", why:"The name helps people know where they are."},
-     {t:"The date line", why:"The date is part of booking."},
-     {t:"The thin top bar at the very top of the screen", why:"It doesn’t compete for taps."}
+     {t:"The big orange delivery button", ok:true, why:"The delivery button was larger and brighter than Reserve."},
+     {t:"The restaurant’s name", why:"The name helps people see where they are, and it doesn’t ask for a tap."},
+     {t:"The date line", why:"People need the date to book a table."},
+     {t:"The thin top bar at the very top of the screen", why:"The thin top bar doesn’t look like something you’d tap."}
    ]},
    {id:"d1u12-q63", lesson:"d1u12-l11", level:2, q:"Which change makes the date, time and people look changeable?", options:[
-     {t:"Rows with a value and an arrow", ok:true, why:"Rows with arrows are a familiar signifier for “tap to change”."},
-     {t:"Making them bold", why:"Bold text still looks like plain text."},
-     {t:"Making them red", why:"Color doesn’t say “tap me”."},
-     {t:"Hiding them under the photo", why:"Then nobody can find them."}
+     {t:"Rows with a value and an arrow", ok:true, why:"People know rows with arrows from other apps, so they understand that they can tap them."},
+     {t:"Making them bold", why:"Bold text still looks like plain text, not like something you can change."},
+     {t:"Making them red", why:"A red color doesn’t tell people that they can tap here."},
+     {t:"Hiding them under the photo", why:"If the details are under the photo, nobody can find them."}
    ]},
    {id:"d1u12-q64", lesson:"d1u12-l11", level:3, q:"Your final screen passes every rubric line, but your tester tapped the photo first. What should you do?", options:[
-     {t:"Note it, and make the photo less dominant", ok:true, why:"Behavior is evidence; the rubric is only a guide."},
-     {t:"Ignore it; the rubric passed", why:"Real behavior matters more than a checklist."},
-     {t:"Tell the tester they were wrong", why:"The design is being tested, not the person."},
-     {t:"Make the photo bigger so it is clearly not a button", why:"Bigger draws even more attention."}
+     {t:"Note it, and make the photo less dominant", ok:true, why:"The rubric is only a guide. You’ve seen what a real person does, so use that."},
+     {t:"Ignore it; the rubric passed", why:"What a real person does matters more than a checklist."},
+     {t:"Tell the tester they were wrong", why:"You’re testing the design, so the tester can’t be wrong."},
+     {t:"Make the photo bigger so it is clearly not a button", why:"A bigger photo gets even more attention."}
    ]},
    {id:"d1u12-q65", lesson:"d1u12-l11", level:1, q:"Why keep the starting version of the screen?", options:[
-     {t:"To compare and see what you learned", ok:true, why:"Before and after show your progress, and help a portfolio."},
-     {t:"Because the lab won’t delete it", why:"The purpose is learning."},
-     {t:"To use it again for real users", why:"The final version is the one to use."},
-     {t:"Because the first try is always the best", why:"The first try is not usually the best."}
+     {t:"To compare and see what you learned", ok:true, why:"When you put the two versions side by side, you can see your progress. You can also show them in a portfolio."},
+     {t:"Because the lab won’t delete it", why:"You keep the first version to learn from it, not because of the lab."},
+     {t:"To use it again for real users", why:"Real users should get the final version."},
+     {t:"Because the first try is always the best", why:"Your first try usually isn’t your best one."}
    ]},
    {id:"d1u12-q66", lesson:"d1u12-l11", level:2, q:"The “20% OFF” badge is a real offer. What is the honest, well-designed way to show it?", options:[
-     {t:"A short line of text near the details", ok:true, why:"It is true information, at the right weight for this screen."},
-     {t:"A big red circle over the photo", why:"It competes with Reserve."},
-     {t:"A flashing banner", why:"Flashing distracts and can harm some people."},
-     {t:"A countdown that starts again on every visit", why:"That is false urgency."}
+     {t:"A short line of text near the details", ok:true, why:"The offer is true, and in this size it doesn’t compete with Reserve."},
+     {t:"A big red circle over the photo", why:"A big red circle would compete with Reserve."},
+     {t:"A flashing banner", why:"Flashing distracts people, and it can even harm some of them."},
+     {t:"A countdown that starts again on every visit", why:"If the countdown starts again on every visit, it’s false urgency."}
    ]}
   ]
 });

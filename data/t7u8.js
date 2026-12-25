@@ -26,10 +26,10 @@ ICA.addUnit({
    level:1,
    q:"A sports app reports, “Two million people use us.” Which question should you ask first?",
    options:[
-    {t:"How old is the company that made the app, and where is it?", why:"The company’s age doesn’t explain the number."},
-    {t:"Which sport is the most popular one in it?", why:"This is interesting, but it doesn’t tell you what the number means."},
-    {t:"What counts as a user, and in which period?", ok:true, why:"One download two years ago and daily use are very different."},
-    {t:"Will the number be higher next year?", why:"First find out what the number means today."}
+    {t:"How old is the company that made the app, and where is it?", why:"The age and address of the company don’t explain what the number means."},
+    {t:"Which sport is the most popular one in it?", why:"It would be interesting to know, but the most popular sport doesn’t tell you what the two million means."},
+    {t:"What counts as a user, and in which period?", ok:true, why:"Somebody who downloaded the app once, two years ago, is very different from somebody who uses it every day. The report doesn’t say which people it counts."},
+    {t:"Will the number be higher next year?", why:"Before you ask about next year, find out what the number means today."}
    ]
   },
   {
@@ -38,10 +38,10 @@ ICA.addUnit({
    level:1,
    q:"In a city, 90% of people under 60 and 45% of people over 75 book doctor visits online. What is the gap in percentage points?",
    options:[
-    {t:"45", ok:true, why:"90 − 45 = 45 percentage points."},
-    {t:"50", why:"45 is half of 90, so the older group is 50% less likely. That is the gap as a ratio."},
-    {t:"135", why:"You added the two shares. A gap is a difference."},
-    {t:"2", why:"This is 90 ÷ 45. It says how many times larger one share is."}
+    {t:"45", ok:true, why:"Subtract the two shares: 90 − 45 = 45 percentage points."},
+    {t:"50", why:"You compared the two shares as a ratio: 45 is half of 90, so older people are 50% less likely to book online. Percentage points are the difference between the shares."},
+    {t:"135", why:"You added the two shares. To find a gap, subtract them."},
+    {t:"2", why:"You divided 90 by 45. This tells you how many times larger one share is, not how far apart they are."}
    ]
   },
   {
@@ -50,10 +50,10 @@ ICA.addUnit({
    level:1,
    q:"A violin shop wants to waste less. Its card reader has stopped working. Which step comes first in a good order?",
    options:[
-    {t:"Send it to a recycler that recovers its metals", why:"Recycling comes near the end."},
-    {t:"Buy a newer model that uses a little less energy", why:"A whole new device has to be made."},
-    {t:"Put it in the cellar, in case someone needs it", why:"Nothing is saved while it is stored."},
-    {t:"Ask whether it can be fixed, and at what price", ok:true, why:"Repair keeps nearly all of the device in use."}
+    {t:"Send it to a recycler that recovers its metals", why:"Recycling only saves some of the materials, so it comes near the end."},
+    {t:"Buy a newer model that uses a little less energy", why:"Even if the newer model uses less energy, a whole new device has to be made."},
+    {t:"Put it in the cellar, in case someone needs it", why:"A broken card reader in the cellar doesn’t help anyone, so nothing is saved."},
+    {t:"Ask whether it can be fixed, and at what price", ok:true, why:"If the card reader can be repaired, nearly all of it stays in use."}
    ]
   },
   {
@@ -62,10 +62,10 @@ ICA.addUnit({
    level:2,
    q:"A chain of bakeries gives tablets to 10 shops. Their waste falls by 12%. In 10 similar shops without tablets, it falls by 9%. What is a fair summary?",
    options:[
-    {t:"The tablets cut waste by 12%", why:"Waste fell by 9% without tablets too."},
-    {t:"The tablets may explain about 3 points of the fall", ok:true, why:"12 − 9 = 3. The rest happened in the other shops as well."},
-    {t:"The tablets raised waste, because 9% is less than 12%", why:"Waste fell more in the shops with tablets."},
-    {t:"The tablets had no effect, since waste fell everywhere", why:"It fell a little more where they were used."}
+    {t:"The tablets cut waste by 12%", why:"In the shops without tablets, waste fell by 9% too, so the tablets can’t explain all of the 12%."},
+    {t:"The tablets may explain about 3 points of the fall", ok:true, why:"12 − 9 = 3. The other 9 points also happened in shops without tablets, so something else probably caused them."},
+    {t:"The tablets raised waste, because 9% is less than 12%", why:"Look at the numbers again: waste fell by 12% with tablets and by 9% without them."},
+    {t:"The tablets had no effect, since waste fell everywhere", why:"Waste did fall everywhere, but it fell a little more in the shops with tablets."}
    ]
   },
   {
@@ -74,10 +74,10 @@ ICA.addUnit({
    level:2,
    q:"A theater sells tickets only through an app in one language. Which visitor would be helped by adding a **phone number** to the poster?",
    options:[
-    {t:"Guests without data, and guests who can’t read or see the app well", ok:true, why:"One simple second way opens several doors."},
-    {t:"Only a guest who has forgotten the app’s password", why:"This person is helped, but so are many others."},
-    {t:"Only a guest who lives far from the theater", why:"Distance isn’t the barrier here."},
-    {t:"Nobody, because everyone who goes to the theater already has the app", why:"This assumes that nobody is missing. How would the theater know?"}
+    {t:"Guests without data, and guests who can’t read or see the app well", ok:true, why:"A phone number is a simple second way to get a ticket, and it helps several groups of people at once."},
+    {t:"Only a guest who has forgotten the app’s password", why:"A phone number helps this guest, but it helps many others too."},
+    {t:"Only a guest who lives far from the theater", why:"The app also works far from the theater, so distance isn’t what stops people."},
+    {t:"Nobody, because everyone who goes to the theater already has the app", why:"How would the theater know that? It probably never hears from people who couldn’t buy a ticket."}
    ]
   },
   {
@@ -86,10 +86,10 @@ ICA.addUnit({
    level:2,
    q:"A hospital wants robots to carry meals. The managers saw them at a trade fair. Which step should come next?",
    options:[
-    {t:"Order robots for all the floors, with a discount", why:"This is the one-arrow plan: a big order before any test."},
-    {t:"Invite a newspaper to see the first robot", why:"A photo shows delivery, not usefulness."},
-    {t:"Watch how staff carry the meals now", ok:true, why:"Begin with the daily work, and with what already works well."},
-    {t:"Ask the maker how fast the robots can move", why:"Speed may not be the problem that the staff have."}
+    {t:"Order robots for all the floors, with a discount", why:"The hospital would make a big order before any test. The lesson calls this a one-arrow plan."},
+    {t:"Invite a newspaper to see the first robot", why:"A photo in the newspaper shows that the robot has arrived, but not that it’s useful."},
+    {t:"Watch how staff carry the meals now", ok:true, why:"The hospital should start with the daily work. It needs to see where the problems are and what already works well."},
+    {t:"Ask the maker how fast the robots can move", why:"The staff may not have a problem with speed at all, so this isn’t the first thing to find out."}
    ]
   },
   {
@@ -98,10 +98,10 @@ ICA.addUnit({
    level:2,
    q:"A video company says, “Our data center is powered by wind and uses 30 million liters of water a year.” Which question about the **water** is still open?",
    options:[
-    {t:"How many videos does the company offer?", why:"This doesn’t tell you what the water use means."},
-    {t:"Where were the wind turbines built?", why:"This is about the power supply, not the water."},
-    {t:"Is wind power cheaper than power from gas?", why:"This is about electricity and price."},
-    {t:"Is that a lot there in a dry month?", ok:true, why:"The same amount can be small in one valley and serious in another."}
+    {t:"How many videos does the company offer?", why:"The number of videos doesn’t tell you what the water use means."},
+    {t:"Where were the wind turbines built?", why:"The turbines are part of the power supply. They don’t tell you anything about the water."},
+    {t:"Is wind power cheaper than power from gas?", why:"This question is about electricity and its price, not about the water."},
+    {t:"Is that a lot there in a dry month?", ok:true, why:"The same 30 million liters can be a small amount in one valley and a serious problem in another."}
    ]
   },
   {
@@ -110,10 +110,10 @@ ICA.addUnit({
    level:2,
    q:"A program lends cameras to young people. After six months, half of the cameras are gone, and the other young people sell photos and earn money. What should the report say?",
    options:[
-    {t:"Only the good news, so that the program continues", why:"The next team needs to know about the losses."},
-    {t:"The gain, the loss and the next step", ok:true, why:"The gain and the loss are both part of the result."},
-    {t:"Only the losses, because public money was wasted", why:"Half of the group gained something real."},
-    {t:"Nothing, until every camera has been found again", why:"Waiting hides what is already known."}
+    {t:"Only the good news, so that the program continues", why:"The next team has to know about the lost cameras too, so that it can plan better."},
+    {t:"The gain, the loss and the next step", ok:true, why:"Some young people earn money now, and half of the cameras are gone. The report needs both facts and an idea of what to change."},
+    {t:"Only the losses, because public money was wasted", why:"The losses are real, but half of the group learned to earn money with their photos."},
+    {t:"Nothing, until every camera has been found again", why:"People already know a lot after six months, and they can learn from it now."}
    ]
   },
   {
@@ -122,10 +122,10 @@ ICA.addUnit({
    level:3,
    q:"Report A says that 70% of **households** in a country have internet. Report B says that 85% of **people** used it in the last three months. Can both be right?",
    options:[
-    {t:"No, because every person belongs to a household", why:"That’s true, and people can also go online outside their homes."},
-    {t:"No, because the share of people can’t be higher than the share of households", why:"It can. Many people use phones, schools or offices."},
-    {t:"Yes, because people can go online without a connection at home", ok:true, why:"The two reports count different things in different places."},
-    {t:"Yes, but only if the reports are from different years", why:"They can both be right for the same year."}
+    {t:"No, because every person belongs to a household", why:"Everyone does belong to a household, but people can also go online outside their homes."},
+    {t:"No, because the share of people can’t be higher than the share of households", why:"The share of people can be higher, because many go online on phones, at school or at the office."},
+    {t:"Yes, because people can go online without a connection at home", ok:true, why:"One report counts homes with a connection. The other counts people who went online anywhere, so the numbers can be different."},
+    {t:"Yes, but only if the reports are from different years", why:"Both reports can be right for the same year, because they count different things."}
    ]
   },
   {
@@ -134,10 +134,10 @@ ICA.addUnit({
    level:3,
    q:"A bank’s app works in twelve languages. Data is cheap, and customers have good phones. Still, many over 70 don’t use it. In a test, they stop at a screen with nine small icons and no words. What do lessons 3 and 4 suggest?",
    options:[
-    {t:"Add words and larger buttons, and test again with them", ok:true, why:"The test shows the exact place: the design door."},
-    {t:"Add a thirteenth language to the app", why:"They don’t stop because of the language."},
-    {t:"Wait, because the next generation will understand icons", why:"Today’s customers need the bank today, and new screens will confuse new people."},
-    {t:"Offer them a cheaper plan with more data", why:"Data is already cheap."}
+    {t:"Add words and larger buttons, and test again with them", ok:true, why:"The test shows where people stop: at a screen with small icons and no words. The problem is the design, so change this screen and test it again."},
+    {t:"Add a thirteenth language to the app", why:"The app already works in twelve languages, and language isn’t what stops these customers."},
+    {t:"Wait, because the next generation will understand icons", why:"These customers need the bank today. And when the next generation is old, new kinds of screens will confuse them too."},
+    {t:"Offer them a cheaper plan with more data", why:"Data is already cheap, so the price isn’t what stops them."}
    ]
   },
   {
@@ -146,10 +146,10 @@ ICA.addUnit({
    level:3,
    q:"A maker of headphones sells no batteries and says, “Customers prefer new models.” A repair group says, “Customers have no choice.” Which fact would test **both** claims?",
    options:[
-    {t:"How many colors the new headphones have", why:"This doesn’t show what customers would do."},
-    {t:"How much the company spent on advertising", why:"It may explain some sales. It doesn’t show what people would choose."},
-    {t:"How many people wear headphones on the train", why:"It shows that they’re popular, and nothing about repair."},
-    {t:"What customers do where a cheap battery is sold", ok:true, why:"If many choose the battery, the repair group is right. If few do, the maker has a point."}
+    {t:"How many colors the new headphones have", why:"The number of colors doesn’t show what customers would do if they could buy a battery."},
+    {t:"How much the company spent on advertising", why:"Advertising may explain some of the sales, but not what people would choose if they could buy a battery."},
+    {t:"How many people wear headphones on the train", why:"People on the train show you that headphones are popular. You don’t learn anything about repair."},
+    {t:"What customers do where a cheap battery is sold", ok:true, why:"In such a place, customers have a choice. If many of them buy the battery, the repair group is right. If only a few do, the maker has a point."}
    ]
   },
   {
@@ -158,10 +158,10 @@ ICA.addUnit({
    level:3,
    q:"A town allows a data center. The company promised jobs and a new power line, and the neighbors feared for their water. Three years later, which report would be the most useful to other towns?",
    options:[
-    {t:"A film in which the mayor and the director shake hands", why:"It shows that they agree, and not what happened."},
-    {t:"Yearly figures for jobs, water, power prices and taxes, next to the promises", ok:true, why:"It checks what each side said against what happened in that place."},
-    {t:"A list of the largest data centers in the world", why:"It says nothing about this town."},
-    {t:"A survey that asks if people like the internet", why:"Nearly everyone will say yes. The question was about this building."}
+    {t:"A film in which the mayor and the director shake hands", why:"The film shows that the two agree, but not what happened in the town."},
+    {t:"Yearly figures for jobs, water, power prices and taxes, next to the promises", ok:true, why:"This report compares each side’s promises and fears with what really happened in the town."},
+    {t:"A list of the largest data centers in the world", why:"A list of the world’s largest data centers says nothing about this town."},
+    {t:"A survey that asks if people like the internet", why:"Nearly everyone will say yes to this. The question is what this building did to the town."}
    ]
   }
  ],
@@ -350,10 +350,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A farmer’s daughter shows her father one weather video in September, on her phone. In October, a survey asks the father the ITU question. What is his answer?",
      options:[
-      {t:"No, because the phone isn’t his", why:"The definition allows any device, also a borrowed one."},
-      {t:"No, because one video isn’t enough", why:"The definition has no lowest amount of use. Once is enough."},
-      {t:"Yes, because he used it in the last three months", ok:true, why:"Any use counts, from any place and on any device."},
-      {t:"Yes, but only if he searched for the video himself", why:"The question asks about use. It doesn’t test skills."}
+      {t:"No, because the phone isn’t his", why:"The ITU counts any device, even one that you borrow."},
+      {t:"No, because one video isn’t enough", why:"The ITU doesn’t set a lowest amount of use, so one video is enough."},
+      {t:"Yes, because he used it in the last three months", ok:true, why:"He watched the video in September, so it’s within the last three months. The place and the owner of the phone don’t matter."},
+      {t:"Yes, but only if he searched for the video himself", why:"The question only asks if he used the internet. It doesn’t test what he can do alone."}
      ]
     },
     {
@@ -362,10 +362,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each figure with the step it measures.",
      pairs:[
-      ["“4G reaches 94% of the world”", "A signal", "It says what is in the air, not who uses it."],
-      ["“84% of people aged 10 and over own a cell phone”", "A device", "Owning a phone doesn’t mean going online with it."],
-      ["“76% of people are online”", "Use", "These people used the internet in the last three months."],
-      ["“Three in five can do basic tasks in all five skill areas”", "Skills", "This looks at what users can do once they are online."]
+      ["“4G reaches 94% of the world”", "A signal", "4G coverage tells you where there’s a signal, but not who uses it."],
+      ["“84% of people aged 10 and over own a cell phone”", "A device", "These people own a phone, but they may not go online with it."],
+      ["“76% of people are online”", "Use", "These people went online in the last three months."],
+      ["“Three in five can do basic tasks in all five skill areas”", "Skills", "This figure is about what people can do once they’re online."]
      ]
     },
     {
@@ -376,10 +376,10 @@ ICA.addUnit({
      answer:17,
      tol:0.05,
      unit:"million people",
-     why:"100 − 32 = 68% offline. 68% of 25 million = 0.68 × 25 = **17 million**.",
+     why:"100 − 32 = 68% are offline. 68% of 25 million is 0.68 × 25 = **17 million**.",
      wrongs:[
-      {v:8, tol:0, why:"That is the number **online**: 32% of 25 million. The question asks for the others."},
-      {v:32, tol:0, why:"This is the percentage online. Turn a share into people: share × population."}
+      {v:8, tol:0, why:"You found the people who are **online**: 32% of 25 million. The question asks for the others."},
+      {v:32, tol:0, why:"This is the percentage of people online. To get a number of people, multiply a share by the population."}
      ],
      hint2:"First find the share who are offline."
     },
@@ -390,17 +390,17 @@ ICA.addUnit({
      q:"Practice text: a short news report. Tap the parts that need a question before you repeat them.",
      ask:"needs a question",
      parts:[
-      {t:"“A UN agency published new figures on Tuesday.", flag:false, why:"The source and the day are clear."},
+      {t:"“A UN agency published new figures on Tuesday.", flag:false, why:"The text says who published the figures and when, so you can check them."},
       " ",
-      {t:"Access has grown strongly.", flag:true, why:"Which step is “access”: a signal, a phone or use? The word hides it."},
+      {t:"Access has grown strongly.", flag:true, why:"“Access” could mean a signal, a phone or use. You can’t tell which step has grown."},
       " ",
-      {t:"In 2026, 63% of rural people were online, according to the agency.", flag:false, why:"It gives the year, the group and the source."},
+      {t:"In 2026, 63% of rural people were online, according to the agency.", flag:false, why:"The sentence gives the year, the group and the source."},
       " ",
-      {t:"This is higher than the figure for rural areas in an older report,", flag:true, why:"The definition of “rural” may have changed between the two reports. Compare numbers inside one report."},
+      {t:"This is higher than the figure for rural areas in an older report,", flag:true, why:"The two reports may use different definitions of “rural.” It’s safer to compare numbers from the same report."},
       " ",
-      {t:"and the agency says that its newest figures are estimates.", flag:false, why:"This is a careful sentence. It tells you how sure to be."},
+      {t:"and the agency says that its newest figures are estimates.", flag:false, why:"The agency is careful here. It tells you how sure it is about its figures."},
       " ",
-      {t:"Everyone will be online by 2030.”", flag:true, why:"This is a prediction with no source, and no reason is given."}
+      {t:"Everyone will be online by 2030.”", flag:true, why:"This is a prediction, and the text gives no source and no reason for it."}
      ]
     },
     {
@@ -410,11 +410,11 @@ ICA.addUnit({
      q:"Is each statement a reason to be **careful** with a number, or a reason to **throw it away**?",
      buckets:["Be careful", "Throw it away"],
      items:[
-      {t:"The newest year is an estimate, and the report explains the method", b:0, why:"This is normal. Say “an estimated…” when you repeat it."},
-      {t:"The report corrected last year’s figure", b:0, why:"Corrections are a good sign. Use the newest edition for both years."},
-      {t:"A phone companies’ group paid for the survey", b:0, why:"Look at the method and the question. The money alone doesn’t make it wrong."},
-      {t:"Nobody can say where the number comes from", b:1, why:"With no source, you can’t check anything."},
-      {t:"The chart mixes “has a signal” and “uses the internet” in one line", b:1, why:"The line compares two different things, so its shape means nothing."}
+      {t:"The newest year is an estimate, and the report explains the method", b:0, why:"It’s normal that the newest figure is an estimate. Say “an estimated…” when you repeat it."},
+      {t:"The report corrected last year’s figure", b:0, why:"It’s a good sign when a report corrects itself. Take both years from the newest edition."},
+      {t:"A phone companies’ group paid for the survey", b:0, why:"The money alone doesn’t make the number wrong. Look at the method and at the question that was asked."},
+      {t:"Nobody can say where the number comes from", b:1, why:"If you don’t know the source, you can’t check anything about the number."},
+      {t:"The chart mixes “has a signal” and “uses the internet” in one line", b:1, why:"Having a signal and using the internet are two different things. A line that mixes them doesn’t mean anything."}
      ]
     },
     {
@@ -423,10 +423,10 @@ ICA.addUnit({
      type:"mcq",
      q:"“Africa is 42% online, so four in ten people in any African town use the internet.” What is wrong?",
      options:[
-      {t:"It uses an average for a huge region as if it described one town", ok:true, why:"City, country and income change the figure a lot. In low-income countries, it was 41% in cities and 17% in rural areas."},
-      {t:"The ITU doesn’t publish any figures about Africa’s regions or countries", why:"It does. The problem is how the figure is used."},
-      {t:"The figure must be wrong, because it’s much lower than in Europe", why:"A low figure isn’t a wrong figure. Look at the method instead."},
-      {t:"Four in ten isn’t the same as 42%, so the calculation is false", why:"It is a fair way to round. The mistake is somewhere else."}
+      {t:"It uses an average for a huge region as if it described one town", ok:true, why:"The number depends a lot on the place and on income. In low-income countries, 41% of people in cities were online, but only 17% in rural areas."},
+      {t:"The ITU doesn’t publish any figures about Africa’s regions or countries", why:"The ITU does publish these figures. The mistake is in how the speaker uses the number."},
+      {t:"The figure must be wrong, because it’s much lower than in Europe", why:"A figure can be low and still be right. Look at the method to find out."},
+      {t:"Four in ten isn’t the same as 42%, so the calculation is false", why:"You can round 42% to four in ten. The mistake is somewhere else."}
      ]
     },
     {
@@ -664,10 +664,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which sentence describes the change in cyclone deaths in Bangladesh most fairly?",
      options:[
-      {t:"Better forecasts saved the coast, and the volunteers played a small part", why:"A forecast helps only when it reaches people and they can go somewhere safe."},
-      {t:"Forecasts, volunteers and shelters worked together", ok:true, why:"The technology was one part of a system of people and buildings."},
-      {t:"The storm in 2007 was weak, so fewer people were in danger", why:"Sidr was also a very strong storm."},
-      {t:"Cell phones replaced the volunteers, who were no longer needed", why:"Volunteers still go from door to door. Many people don’t see a message in time."}
+      {t:"Better forecasts saved the coast, and the volunteers played a small part", why:"A forecast only helps if it reaches people and they can go somewhere safe. The volunteers played a large part in this."},
+      {t:"Forecasts, volunteers and shelters worked together", ok:true, why:"The forecasts were one part of a system. People also needed volunteers to warn them and shelters to go to."},
+      {t:"The storm in 2007 was weak, so fewer people were in danger", why:"The storm in 2007, Sidr, was also very strong."},
+      {t:"Cell phones replaced the volunteers, who were no longer needed", why:"Volunteers still go from door to door, because many people don’t see a message in time."}
      ]
     },
     {
@@ -678,10 +678,10 @@ ICA.addUnit({
      answer:14,
      tol:0,
      unit:"minutes",
-     why:"Village A changed by 50 − 30 = 20. Village B changed by 38 − 32 = 6. 20 − 6 = **14 minutes**.",
+     why:"Village A gained 50 − 30 = 20 minutes, and Village B gained 38 − 32 = 6. The lamps may explain the difference: 20 − 6 = **14 minutes**.",
      wrongs:[
-      {v:20, tol:0, why:"This is the whole change in Village A. Some of it would have happened anyway: Village B gained 6 minutes too."},
-      {v:12, tol:0, why:"That compares the two villages only at the end: 50 − 38. They didn’t start at the same point."}
+      {v:20, tol:0, why:"You found the whole change in Village A. But Village B gained 6 minutes without lamps, so part of the 20 would probably have happened anyway."},
+      {v:12, tol:0, why:"You calculated 50 − 38, which only compares the villages at the end. They didn’t start at the same point."}
      ],
      hint2:"Find the change in each village first."
     },
@@ -691,10 +691,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each technology with what was measured.",
      pairs:[
-      ["Mobile money in Kenya", "Households in poverty", "The authors compared families near many agents and near few."],
-      ["Phones on the Kerala coast", "Fish prices and waste", "Prices in different markets moved closer together."],
-      ["Undersea cables to Africa", "Employment", "The study compared places on and off the land network."],
-      ["Captions on video", "Understanding and memory", "Many studies compared watching with and without captions."]
+      ["Mobile money in Kenya", "Households in poverty", "The authors compared families who lived near many agents with families who lived near only a few."],
+      ["Phones on the Kerala coast", "Fish prices and waste", "The researchers saw that prices in different markets moved closer together."],
+      ["Undersea cables to Africa", "Employment", "The study compared places that were connected to the land network with places that weren’t."],
+      ["Captions on video", "Understanding and memory", "Many studies compared people who watched with captions and people who watched without them."]
      ]
     },
     {
@@ -704,11 +704,11 @@ ICA.addUnit({
      q:"The Kenya debate: who would say this, the **authors** of the study or their **critics**?",
      buckets:["The authors", "The critics"],
      items:[
-      {t:"“We followed families for years while agents spread.”", b:0, why:"This is their main strength: many families over time."},
-      {t:"“Many women changed their work to small businesses.”", b:0, why:"This is how they explain the fall in poverty."},
-      {t:"“A shop that opens may take customers from the shop next door.”", b:1, why:"They say that gains for some can be losses for others."},
-      {t:"“The company’s fees come from people who have very little.”", b:1, why:"They ask who earns from the service."},
-      {t:"“When someone is ill, relatives can send money quickly and cheaply.”", b:0, why:"Sharing risk is part of the authors’ explanation."}
+      {t:"“We followed families for years while agents spread.”", b:0, why:"The authors followed many families over a long time, and this is the main strength of their study."},
+      {t:"“Many women changed their work to small businesses.”", b:0, why:"The authors use this change to explain why poverty fell."},
+      {t:"“A shop that opens may take customers from the shop next door.”", b:1, why:"The critics say that when one person gains, another may lose."},
+      {t:"“The company’s fees come from people who have very little.”", b:1, why:"The critics want to know who earns money from the service."},
+      {t:"“When someone is ill, relatives can send money quickly and cheaply.”", b:0, why:"The authors say that families can share risks more easily with mobile money. This is part of their explanation."}
      ]
     },
     {
@@ -718,15 +718,15 @@ ICA.addUnit({
      q:"Practice text: a company describes its farming app. Tap the claims that need a comparison before you believe them.",
      ask:"needs a comparison",
      parts:[
-      {t:"Our app gives farmers daily market prices.", flag:false, why:"This describes what the app does. You can check it by opening it."},
+      {t:"Our app gives farmers daily market prices.", flag:false, why:"This sentence only says what the app does. You can open the app and check it."},
       " ",
-      {t:"Farmers who use it earn 30% more than farmers who don’t.", flag:true, why:"Farmers who choose the app may already have bigger farms. Were the groups alike before?"},
+      {t:"Farmers who use it earn 30% more than farmers who don’t.", flag:true, why:"Farmers who choose the app may already have bigger farms. You need to know if the two groups were alike before."},
       " ",
-      {t:"It has been downloaded 40,000 times.", flag:false, why:"This is a count. It doesn’t claim that the app helped."},
+      {t:"It has been downloaded 40,000 times.", flag:false, why:"The company only counts downloads here. It doesn’t claim that the app helped."},
       " ",
-      {t:"Since we started, prices for farmers have risen by a tenth.", flag:true, why:"Prices may have risen for everyone."},
+      {t:"Since we started, prices for farmers have risen by a tenth.", flag:true, why:"Prices may have risen for all farmers, including those without the app."},
       " ",
-      {t:"Prices come from the city’s official market list.", flag:false, why:"The source is named, so it can be checked."}
+      {t:"Prices come from the city’s official market list.", flag:false, why:"The company names its source, so you can check the prices."}
      ]
     },
     {
@@ -735,11 +735,11 @@ ICA.addUnit({
      type:"order",
      q:"A town wants to know if free Wi-Fi in its library helps people find work. Put the steps in a good order.",
      items:[
-      {t:"Decide what will be measured, for example people who find a job", why:"Decide this first. Later, it is easy to choose the number that looks best."},
-      {t:"Choose a similar town without the Wi-Fi", why:"The comparison must be chosen before you see results."},
-      {t:"Count in both towns before the Wi-Fi starts", why:"Without a starting point, you can’t calculate a change."},
-      {t:"Switch on the Wi-Fi and wait for some months", why:"Now one town has it and the other doesn’t."},
-      {t:"Count again in both towns, and compare the changes", why:"The difference between the two changes is the possible effect."}
+      {t:"Decide what will be measured, for example people who find a job", why:"Decide this before you start. Later, it’s tempting to choose the number that looks best."},
+      {t:"Choose a similar town without the Wi-Fi", why:"Choose the other town before you see any results, so that they can’t influence your choice."},
+      {t:"Count in both towns before the Wi-Fi starts", why:"You need a number from before the Wi-Fi, or you can’t calculate a change."},
+      {t:"Switch on the Wi-Fi and wait for some months", why:"During these months, one town has the Wi-Fi and the other doesn’t, so you can compare them later."},
+      {t:"Count again in both towns, and compare the changes", why:"If the two towns changed by different amounts, the Wi-Fi may be the reason."}
      ]
     },
     {
@@ -958,10 +958,10 @@ ICA.addUnit({
      answer:4,
      tol:0,
      unit:"%",
-     why:"6 ÷ 150 × 100 = **4%**. That is twice the 2% line.",
+     why:"6 ÷ 150 × 100 = **4%**. The target is less than 2%, so this plan takes twice as much as that line.",
      wrongs:[
-      {v:25, tol:0, why:"This is 150 ÷ 6. Turn it around: price ÷ income."},
-      {v:0.04, tol:0, why:"You divided correctly. Multiply by 100 to get a percentage."}
+      {v:25, tol:0, why:"You calculated 150 ÷ 6. Turn it around: price ÷ income."},
+      {v:0.04, tol:0, why:"You divided correctly. Now multiply by 100 to get a percentage."}
      ],
      hint2:"Divide the price by the income, then multiply by 100."
     },
@@ -971,10 +971,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A country’s basic plan costs 1.8% of average monthly income. A newspaper writes, “The internet is now affordable for everyone here.” What is wrong with this?",
      options:[
-      {t:"The target is 2%, so the country hasn’t met it yet", why:"1.8% is under 2%, so it has met the target."},
-      {t:"The price should be compared with other countries, not with income", why:"Comparing with income is the better method. It shows how heavy the cost is."},
-      {t:"The number leaves out fixed connections at home", why:"That is true of the plan, but it isn’t the mistake in “for everyone.”"},
-      {t:"An average can’t show what people with low incomes pay as a share", ok:true, why:"Someone who earns a quarter of the average pays four times the share, 7.2%, and still needs a phone."}
+      {t:"The target is 2%, so the country hasn’t met it yet", why:"1.8% is less than 2%, so the country has met the target."},
+      {t:"The price should be compared with other countries, not with income", why:"It’s better to compare the price with income, because this shows how much of their money people have to spend."},
+      {t:"The number leaves out fixed connections at home", why:"The number does leave out connections at home, but this isn’t what’s wrong with “for everyone.”"},
+      {t:"An average can’t show what people with low incomes pay as a share", ok:true, why:"Imagine someone who earns a quarter of the average. For this person, the plan costs 7.2% of their income, four times the share, and they still need a phone."}
      ]
     },
     {
@@ -984,11 +984,11 @@ ICA.addUnit({
      q:"Which door is closed? Sort the situations.",
      buckets:["Price", "Skills", "Language", "Design"],
      items:[
-      {t:"A student borrows a neighbor’s phone, because a new one costs two months’ pay", b:0, why:"The device is the problem. Data may be cheap."},
-      {t:"A shop owner gets a warning about a password and has no idea what to do", b:1, why:"Staying safe is one of the five skill areas."},
-      {t:"Bus times exist only in the language of the capital", b:2, why:"The information is there, but not in words that every passenger reads."},
-      {t:"A job form closes when the signal drops, and all answers are lost", b:3, why:"The form was made for a perfect connection."},
-      {t:"The buttons on a health app are too small for an old phone", b:3, why:"The app’s makers tested it on newer, larger screens."}
+      {t:"A student borrows a neighbor’s phone, because a new one costs two months’ pay", b:0, why:"The student can’t pay for a phone. The price is the problem here, even if data is cheap."},
+      {t:"A shop owner gets a warning about a password and has no idea what to do", b:1, why:"The shop owner doesn’t know how to react to the warning. Staying safe online is one of the five skill areas."},
+      {t:"Bus times exist only in the language of the capital", b:2, why:"The bus times are online, but some passengers can’t read the language they’re written in."},
+      {t:"A job form closes when the signal drops, and all answers are lost", b:3, why:"The people who made the form didn’t think of users with a weak signal."},
+      {t:"The buttons on a health app are too small for an old phone", b:3, why:"The people who made the app tested it on newer phones with larger screens."}
      ]
     },
     {
@@ -997,10 +997,10 @@ ICA.addUnit({
      type:"mcq",
      q:"In one country, most internet users can send messages, but few can fill in an online tax form. What would help them most?",
      options:[
-      {t:"Faster mobile networks in all of the country’s big cities", why:"Speed isn’t what stops them. They are already online."},
-      {t:"A place to practice the form with someone", ok:true, why:"The missing part is a skill, and skills grow with practice and help."},
-      {t:"More apps for sending messages", why:"They can already do this."},
-      {t:"A new survey about messages", why:"It would measure again what is already known."}
+      {t:"Faster mobile networks in all of the country’s big cities", why:"These people are already online, so a faster network won’t help them with the form."},
+      {t:"A place to practice the form with someone", ok:true, why:"They’re missing a skill, and people learn a skill when they can practice it and get help."},
+      {t:"More apps for sending messages", why:"Most of them can already send messages."},
+      {t:"A new survey about messages", why:"The country already knows that people can send messages, so a new survey wouldn’t help anyone."}
      ]
     },
     {
@@ -1010,17 +1010,17 @@ ICA.addUnit({
      q:"Practice text: a town’s notice about a new service. Tap the parts that will leave people out.",
      ask:"leaves people out",
      parts:[
-      {t:"You can now report a broken street light online.", flag:false, why:"The action is clear, and the words are simple."},
+      {t:"You can now report a broken street light online.", flag:false, why:"The notice says clearly what you can do, and it uses simple words."},
       " ",
-      {t:"Scan the code on this poster with your smartphone.", flag:true, why:"This needs a smartphone, data and good eyesight. There is no other way."},
+      {t:"Scan the code on this poster with your smartphone.", flag:true, why:"You need a smartphone, data and good eyesight to scan the code, and the notice offers no other way."},
       " ",
-      {t:"Please register first with your work email address.", flag:true, why:"Many people have no work email. The town doesn’t need it to fix a light."},
+      {t:"Please register first with your work email address.", flag:true, why:"Many people don’t have a work email address, and the town doesn’t need one to fix a light."},
       " ",
-      {t:"Tell us the street and the nearest house number.", flag:false, why:"This is exactly what the repair team needs."},
+      {t:"Tell us the street and the nearest house number.", flag:false, why:"The repair team needs this information to find the light."},
       " ",
-      {t:"The form is 11 pages long and can’t be saved.", flag:true, why:"Slow readers and people with weak signals will lose their work."},
+      {t:"The form is 11 pages long and can’t be saved.", flag:true, why:"If you read slowly or have a weak signal, you may lose everything you’ve written."},
       " ",
-      {t:"We repair most lights within a week.", flag:false, why:"This tells people what to expect."}
+      {t:"We repair most lights within a week.", flag:false, why:"People know how long they’ll probably have to wait."}
      ]
     },
     {
@@ -1029,10 +1029,10 @@ ICA.addUnit({
      type:"mcq",
      q:"“About half of websites use English, so half of everything people do online is in English.” What is the best answer?",
      options:[
-      {t:"Websites aren’t everything: chats, calls and videos aren’t counted", ok:true, why:"The figure is about sites. Much of what people do online happens elsewhere and in many languages."},
-      {t:"It’s correct, because websites are the main part of the internet", why:"People spend a lot of time in chats, videos and calls. The survey doesn’t count these."},
-      {t:"It’s wrong, because English is used on almost all websites", why:"The survey found it on about half."},
-      {t:"Nobody can know anything about the languages used on websites", why:"The survey gives useful information about websites. The mistake is stretching it."}
+      {t:"Websites aren’t everything: chats, calls and videos aren’t counted", ok:true, why:"The figure only counts websites. People do many other things online, and they do them in many languages."},
+      {t:"It’s correct, because websites are the main part of the internet", why:"People spend a lot of time in chats, videos and calls, and the survey doesn’t count these."},
+      {t:"It’s wrong, because English is used on almost all websites", why:"According to the survey, about half of websites use English."},
+      {t:"Nobody can know anything about the languages used on websites", why:"The survey does tell us something useful about websites. The mistake is to use it for everything people do online."}
      ]
     },
     {
@@ -1243,10 +1243,10 @@ ICA.addUnit({
      answer:0.9,
      tol:0,
      unit:"",
-     why:"45 ÷ 50 = **0.9**. Women are 10% less likely than men to be online.",
+     why:"Divide the women’s share by the men’s share: 45 ÷ 50 = **0.9**. Women are 10% less likely than men to be online.",
      wrongs:[
-      {v:5, tol:0, why:"That is the gap in percentage points: 50 − 45. The score is a ratio."},
-      {v:1.11, tol:0, why:"This is 50 ÷ 45. The women’s share goes first."}
+      {v:5, tol:0, why:"You found the gap in percentage points: 50 − 45. The parity score is a ratio, so divide."},
+      {v:1.11, tol:0, why:"You calculated 50 ÷ 45. Start with the women’s share."}
      ],
      hint2:"Divide the women’s share by the men’s share."
     },
@@ -1256,10 +1256,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A charity wants more women in a district to use the internet. A survey there shows that most women can read, most share their husband’s phone, and data is cheap. What should the charity look at first?",
      options:[
-      {t:"A reading class in the evening", why:"Most women can already read."},
-      {t:"A lower price for mobile data", why:"Data is already cheap there."},
-      {t:"A way for women to get a phone of their own", ok:true, why:"The survey points to the device. Sharing means asking, waiting and having no privacy."},
-      {t:"A new phone tower near the district", why:"Nothing in the survey says that the signal is weak."}
+      {t:"A reading class in the evening", why:"According to the survey, most women can already read."},
+      {t:"A lower price for mobile data", why:"According to the survey, data is already cheap in this district."},
+      {t:"A way for women to get a phone of their own", ok:true, why:"Most women share their husband’s phone. They have to ask for it and wait for it, and they have no privacy."},
+      {t:"A new phone tower near the district", why:"The survey doesn’t say anything about a weak signal."}
      ]
     },
     {
@@ -1269,11 +1269,11 @@ ICA.addUnit({
      q:"Should a tax office be online only? Sort the arguments by the side that would use them.",
      buckets:["Online first is right", "Keep a door for everyone"],
      items:[
-      {t:"“People who live far away no longer lose a day for one form.”", b:0, why:"Access at any time and from any place is this side’s main point."},
-      {t:"“If the system fails in the last week, nobody can pay.”", b:1, why:"A second way protects everyone, including people who like the website."},
-      {t:"“The money for forty counters could pay for forty inspectors.”", b:0, why:"Money for one thing can’t be used for another."},
-      {t:"“Daughters and neighbors now do the work that the office did.”", b:1, why:"The cost hasn’t gone away. Other people carry it."},
-      {t:"“I use a wheelchair, and your website has no stairs.”", b:0, why:"For some disabled people, a good online service is the accessible one."}
+      {t:"“People who live far away no longer lose a day for one form.”", b:0, why:"People on this side like online services because you can use them at any time and from any place."},
+      {t:"“If the system fails in the last week, nobody can pay.”", b:1, why:"If there’s a second way to pay, everyone is safer, including people who like the website."},
+      {t:"“The money for forty counters could pay for forty inspectors.”", b:0, why:"This side reminds us that the money can only be spent once."},
+      {t:"“Daughters and neighbors now do the work that the office did.”", b:1, why:"This side says that the work hasn’t gone away. Now relatives and neighbors do it."},
+      {t:"“I use a wheelchair, and your website has no stairs.”", b:0, why:"For some disabled people, a good online service is easier to reach than an office."}
      ]
     },
     {
@@ -1283,17 +1283,17 @@ ICA.addUnit({
      q:"Practice text: a shop describes its new website. Tap the parts that could stop a blind customer or someone with weak eyes.",
      ask:"could stop someone",
      parts:[
-      {t:"Each product has a name, a price and a size.", flag:false, why:"Clear text works with a screen reader."},
+      {t:"Each product has a name, a price and a size.", flag:false, why:"A screen reader can read this information aloud, because it’s clear text."},
       " ",
-      {t:"The menu is in light gray letters on white.", flag:true, why:"Weak contrast is one of the most common errors on the web."},
+      {t:"The menu is in light gray letters on white.", flag:true, why:"Light gray on white is hard to see. Weak contrast is one of the most common errors on the web."},
       " ",
-      {t:"Colors are shown in photos without any description.", flag:true, why:"A screen reader can’t say what the photo shows."},
+      {t:"Colors are shown in photos without any description.", flag:true, why:"A screen reader can’t tell a blind customer what the photo shows."},
       " ",
-      {t:"You can pay by card or on delivery.", flag:false, why:"Two ways to pay help more people."},
+      {t:"You can pay by card or on delivery.", flag:false, why:"If one way to pay doesn’t work for a customer, there’s another one."},
       " ",
-      {t:"The “Buy” button is a picture with no name.", flag:true, why:"The screen reader says only “button,” so the customer can’t finish."},
+      {t:"The “Buy” button is a picture with no name.", flag:true, why:"The screen reader only says “button,” so the customer doesn’t know how to buy."},
       " ",
-      {t:"You can call the shop from 9 to 5.", flag:false, why:"A second way in is useful."}
+      {t:"You can call the shop from 9 to 5.", flag:false, why:"Customers who have trouble with the website can call instead."}
      ]
     },
     {
@@ -1302,10 +1302,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A city reports: “5,000 older people took part in our phone lessons.” What does this number tell you?",
      options:[
-      {t:"That 5,000 older people now use a phone every day", why:"It doesn’t say what happened after the lessons."},
-      {t:"That many people came, but not what changed for them", ok:true, why:"It counts activity. A result would be, for example, how many still book their own bus three months later."},
-      {t:"That the lessons were better than those in other cities", why:"There is no comparison with any other city."},
-      {t:"That the city has solved the age gap", why:"We don’t know how many older people live there or who didn’t come."}
+      {t:"That 5,000 older people now use a phone every day", why:"The number doesn’t tell you what people did after the lessons."},
+      {t:"That many people came, but not what changed for them", ok:true, why:"The city counted who came. A result would be, for example, how many of them still book their own bus three months later."},
+      {t:"That the lessons were better than those in other cities", why:"The report doesn’t compare the lessons with those in any other city."},
+      {t:"That the city has solved the age gap", why:"We don’t know how many older people live in the city, or who didn’t come."}
      ]
     },
     {
@@ -1314,10 +1314,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each situation with the most useful first step.",
      pairs:[
-      ["Forms on your site have empty boxes without labels", "Add a text label to each box", "A screen reader can then say what to type."],
-      ["Your survey never asks about disability", "Add a question about difficulty with seeing, hearing or walking", "Nobody can see a gap that nobody measures."],
-      ["Older customers stop at the new payment page", "Watch three of them try it, and take notes", "Watching shows the exact step where they stop."],
-      ["Women in the class leave early each week", "Ask them which time would suit them", "The class may clash with work or children. They know; you’d be guessing."]
+      ["Forms on your site have empty boxes without labels", "Add a text label to each box", "With a label, a screen reader can say what to type in the box."],
+      ["Your survey never asks about disability", "Add a question about difficulty with seeing, hearing or walking", "If the survey never asks about it, nobody will see that some people are left out."],
+      ["Older customers stop at the new payment page", "Watch three of them try it, and take notes", "If you watch them, you’ll see the step where they stop."],
+      ["Women in the class leave early each week", "Ask them which time would suit them", "The class may be at the same time as work, or they may have to pick up children. Ask them, or you’ll only be guessing."]
      ]
     },
     {
@@ -1558,10 +1558,10 @@ ICA.addUnit({
      answer:500,
      tol:0,
      unit:"liters an hour",
-     why:"1,500 ÷ 3 = **500 liters an hour**, a little more than half of the maker’s highest figure. “Up to” describes the best case.",
+     why:"1,500 ÷ 3 = **500 liters an hour**. The maker’s 900 is what the pump can do at best, and the users get a little more than half of that.",
      wrongs:[
-      {v:900, tol:0, why:"This is the maker’s “up to” figure. Use what the users reported."},
-      {v:4500, tol:0, why:"You multiplied. The tank is filled once in three hours, so divide."}
+      {v:900, tol:0, why:"900 is the maker’s “up to” figure. Use the numbers that the users reported."},
+      {v:4500, tol:0, why:"You multiplied. It takes three hours to fill the tank once, so divide."}
      ],
      hint2:"Divide the size of the tank by the hours."
     },
@@ -1571,10 +1571,10 @@ ICA.addUnit({
      type:"mcq",
      q:"What does “no significant effect on school performance” mean in the study from Peru?",
      options:[
-      {t:"No child learned anything from having a laptop", why:"Some may have. Computer skills improved clearly."},
-      {t:"On average, schools with and without laptops had similar results", ok:true, why:"The study compared groups of schools, not single children."},
-      {t:"The study was too small to find out if the laptops really helped children", why:"With 531 schools and about ten years, it was large and long."},
-      {t:"The laptops were never delivered to the schools in the study", why:"They were. Children’s computer skills improved because of them."}
+      {t:"No child learned anything from having a laptop", why:"Some children may have learned something. Their computer skills clearly improved."},
+      {t:"On average, schools with and without laptops had similar results", ok:true, why:"The study compared groups of schools, not single children. On average, the two groups had similar results."},
+      {t:"The study was too small to find out if the laptops really helped children", why:"The study had 531 schools and ran for about ten years, so it was large and long."},
+      {t:"The laptops were never delivered to the schools in the study", why:"The schools did get the laptops, and the children’s computer skills improved because of them."}
      ]
     },
     {
@@ -1584,11 +1584,11 @@ ICA.addUnit({
      q:"UNICEF’s report on the PlayPump had good and bad news. Sort the findings.",
      buckets:["Spoke for the pump", "Spoke against it"],
      items:[
-      {t:"It broke down less often than many handpumps", b:0, why:"This matters a lot in places far from a mechanic."},
-      {t:"The water was well protected from dirt", b:0, why:"Clean water is the main purpose."},
-      {t:"Women had to turn it when no children were there", b:1, why:"The daily work moved to people who had no say in the choice."},
-      {t:"Many people in Zambia had not been consulted", b:1, why:"They had lost a pump that they preferred."},
-      {t:"Children enjoyed playing on it", b:0, why:"This was true, but children alone couldn’t fill the tank all day."}
+      {t:"It broke down less often than many handpumps", b:0, why:"If a village is far from a mechanic, it matters a lot that a pump doesn’t break often."},
+      {t:"The water was well protected from dirt", b:0, why:"A water pump should give people clean water above all, and this one did."},
+      {t:"Women had to turn it when no children were there", b:1, why:"When there were no children, the women had to do the work. Nobody had asked them if they wanted this pump."},
+      {t:"Many people in Zambia had not been consulted", b:1, why:"Nobody asked these people first, and they lost a pump that they liked better."},
+      {t:"Children enjoyed playing on it", b:0, why:"The children did enjoy it, but they couldn’t play all day and fill the tank alone."}
      ]
     },
     {
@@ -1597,10 +1597,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each problem with the question that would have found it early.",
      pairs:[
-      ["The new coffee machine at work needs a special filter from abroad", "Who repairs it, with which parts?", "Parts and supplies are part of the machine."],
-      ["Nurses must type each result twice, in the old system and the new one", "Who will do the daily work?", "The people who chose the system never typed in it."],
-      ["Nobody can say if the reading app helped the class", "How will we know in a year if it helps?", "This has to be planned before the start."],
-      ["A village replaces a well that everybody liked", "What was here before, and was it better?", "A new thing can remove a good old thing."]
+      ["The new coffee machine at work needs a special filter from abroad", "Who repairs it, with which parts?", "If you can’t get the filters easily, you can’t use the machine for long."],
+      ["Nurses must type each result twice, in the old system and the new one", "Who will do the daily work?", "The nurses do the typing, but other people chose the system."],
+      ["Nobody can say if the reading app helped the class", "How will we know in a year if it helps?", "You have to plan this before the start. Later, you can’t measure how things were before."],
+      ["A village replaces a well that everybody liked", "What was here before, and was it better?", "Before you bring something new, look at what people have. They may lose something that worked well."]
      ]
     },
     {
@@ -1609,11 +1609,11 @@ ICA.addUnit({
      type:"order",
      q:"A museum wants audio guides in five languages. Put the steps of a careful plan in order.",
      items:[
-      {t:"Watch and ask visitors where they get lost or bored", why:"Begin with the need. Maybe a better map is enough."},
-      {t:"Make a guide for one room in two languages", why:"Small and cheap, and it can still be thrown away."},
-      {t:"Let 30 visitors try it, and write down what they do", why:"Watch what they do, as well as what they say."},
-      {t:"Change the guide, or stop", why:"The test only helps if it can change your mind."},
-      {t:"Make the other rooms and languages", why:"Now the money goes into something that visitors use."}
+      {t:"Watch and ask visitors where they get lost or bored", why:"First find out what visitors need. Maybe a better map would be enough."},
+      {t:"Make a guide for one room in two languages", why:"One room is a small and cheap start, and the museum can still throw it away."},
+      {t:"Let 30 visitors try it, and write down what they do", why:"Watch what the visitors do, because it may be different from what they say."},
+      {t:"Change the guide, or stop", why:"A test only helps if you’re ready to change your plan or give it up."},
+      {t:"Make the other rooms and languages", why:"By now, the museum knows that visitors use the guide, so the money is well spent."}
      ]
     },
     {
@@ -1623,17 +1623,17 @@ ICA.addUnit({
      q:"Practice text: a plan for a school. Tap the parts that show a one-arrow plan.",
      ask:"one arrow",
      parts:[
-      {t:"We will buy 400 tablets in May, before the prices go up.", flag:true, why:"The big order comes before any test."},
+      {t:"We will buy 400 tablets in May, before the prices go up.", flag:true, why:"The school makes a big order before it has tested anything."},
       " ",
-      {t:"Teachers will be informed at a meeting in September.", flag:true, why:"The people who must use them hear about it last."},
+      {t:"Teachers will be informed at a meeting in September.", flag:true, why:"The teachers have to use the tablets, but they’re the last to hear about them."},
       " ",
-      {t:"Two classes tested a similar tablet last year.", flag:false, why:"A small test is part of a circle. Ask what they found."},
+      {t:"Two classes tested a similar tablet last year.", flag:false, why:"The school did a small test, and that’s a good step. Ask what the two classes found."},
       " ",
-      {t:"The company will send a photographer on the first day.", flag:true, why:"The first day shows delivery, not learning."},
+      {t:"The company will send a photographer on the first day.", flag:true, why:"Photos from the first day show that the tablets arrived. They don’t show that anyone learned something."},
       " ",
-      {t:"Parents asked for less homework on paper.", flag:false, why:"This is a need that came from the people involved."},
+      {t:"Parents asked for less homework on paper.", flag:false, why:"The parents know what they need, and they told the school."},
       " ",
-      {t:"We will compare reading results after one year with a school that has no tablets.", flag:false, why:"The plan includes a way to find out if it helped."}
+      {t:"We will compare reading results after one year with a school that has no tablets.", flag:false, why:"The school has planned how it will find out if the tablets helped."}
      ]
     },
     {
@@ -1868,10 +1868,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Data centers used under 2% of the world’s electricity in 2025, and about 23% of Ireland’s. How can both be true?",
      options:[
-      {t:"Ireland’s data centers waste far more energy than those in other countries", why:"Nothing here shows this. The share depends on how many there are and on the size of the country."},
-      {t:"Data centers stand close together in some places, and Ireland is one", ok:true, why:"A small part of the world’s total can be a large part of one country’s."},
-      {t:"One of the figures must be from a different year", why:"Both are for 2025. They describe different areas."},
-      {t:"Ireland counts homes and offices as data centers", why:"The statistics office counts data centers separately."}
+      {t:"Ireland’s data centers waste far more energy than those in other countries", why:"The figures don’t show any waste. A country’s share depends on how many data centers it has and on its size."},
+      {t:"Data centers stand close together in some places, and Ireland is one", ok:true, why:"Something can be a small part of the world’s total and still be a large part of one country’s."},
+      {t:"One of the figures must be from a different year", why:"Both figures are for 2025, but one is for the world and the other is for Ireland."},
+      {t:"Ireland counts homes and offices as data centers", why:"Ireland’s statistics office counts data centers separately from homes and offices."}
      ]
     },
     {
@@ -1882,10 +1882,10 @@ ICA.addUnit({
      answer:2,
      tol:0.05,
      unit:"times",
-     why:"950 ÷ 485 = 1.96, about **2.0 times**. It is a projection, so the real number may be higher or lower.",
+     why:"950 ÷ 485 = 1.96, so about **2.0 times**. The IEA’s figure for 2030 is a projection, and the real number may be higher or lower.",
      wrongs:[
-      {v:465, tol:0, why:"This is the difference, 950 − 485, in terawatt-hours. The question asks how many times."},
-      {v:0.5, tol:0, why:"This is 485 ÷ 950. Turn it around."}
+      {v:465, tol:0, why:"You found the difference, 950 − 485, in terawatt-hours. The question asks how many times as much it is."},
+      {v:0.5, tol:0, why:"You calculated 485 ÷ 950. Turn it around."}
      ],
      hint2:"Divide the later figure by the earlier one."
     },
@@ -1896,10 +1896,10 @@ ICA.addUnit({
      q:"Direct or indirect water? Think about where the water is used.",
      buckets:["Direct (at the site)", "Indirect (somewhere else)"],
      items:[
-      {t:"Water that evaporates in a cooling tower on the roof", b:0, why:"It leaves the site as vapor."},
-      {t:"Water that a power station uses to make the site’s electricity", b:1, why:"It belongs to the electricity, and may be far away."},
-      {t:"Town water that fills the cooling pipes", b:0, why:"It comes through the site’s own meter."},
-      {t:"River water that cools a coal plant 200 km away", b:1, why:"The data center never touches this water, but its electricity depends on it."}
+      {t:"Water that evaporates in a cooling tower on the roof", b:0, why:"The water is used on the roof of the data center and leaves it as vapor."},
+      {t:"Water that a power station uses to make the site’s electricity", b:1, why:"The power station uses this water to make electricity, and it may be far away."},
+      {t:"Town water that fills the cooling pipes", b:0, why:"This water goes through the data center’s own meter."},
+      {t:"River water that cools a coal plant 200 km away", b:1, why:"The coal plant uses this water, not the data center. But the data center needs the plant’s electricity."}
      ]
     },
     {
@@ -1909,17 +1909,17 @@ ICA.addUnit({
      q:"Practice text: part of a company’s leaflet. Tap the parts that need another question.",
      ask:"needs another question",
      parts:[
-      {t:"Our new site will use no water for cooling.", flag:true, why:"What about the water behind its electricity, and will it need more electricity?"},
+      {t:"Our new site will use no water for cooling.", flag:true, why:"The power stations may still use water. And without water for cooling, will the site need more electricity?"},
       " ",
-      {t:"We measured 40 million liters at our older site last year.", flag:false, why:"This is a clear number, with a place and a year."},
+      {t:"We measured 40 million liters at our older site last year.", flag:false, why:"The company gives a clear number, and it says where and when it was measured."},
       " ",
-      {t:"That is less than 1% of the water used in the whole country.", flag:true, why:"The country isn’t the right size. What share is it of the water in that valley?"},
+      {t:"That is less than 1% of the water used in the whole country.", flag:true, why:"A whole country is the wrong comparison. Ask how much of the water in that valley the site uses."},
       " ",
-      {t:"The figure doesn’t include water used by power stations.", flag:false, why:"This is honest: it says what is missing."},
+      {t:"The figure doesn’t include water used by power stations.", flag:false, why:"The company says openly what the figure leaves out."},
       " ",
-      {t:"We expect to be the greenest company in our field.", flag:true, why:"“Greenest” isn’t a number, and “expect” isn’t a result."},
+      {t:"We expect to be the greenest company in our field.", flag:true, why:"“Greenest” isn’t something you can measure, and the company only expects it."},
       " ",
-      {t:"The town will receive our water meter readings every month.", flag:false, why:"This lets other people check."}
+      {t:"The town will receive our water meter readings every month.", flag:false, why:"With the meter readings, other people can check the company’s numbers."}
      ]
     },
     {
@@ -1928,10 +1928,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each claim with the size it is about.",
      pairs:[
-      ["“My five questions today hardly matter.”", "One person", "This is about right for short text questions."],
+      ["“My five questions today hardly matter.”", "One person", "For short text questions, this is about right."],
       ["“If all web searches became simple AI questions, it would be under 1% of today’s total.”", "All simple questions", "The IEA made this comparison in 2026."],
-      ["“The total may double by 2030.”", "All data centers", "This includes heavy tasks and everything that isn’t AI."],
-      ["“Our valley’s river can’t take another one.”", "One place", "World averages can’t answer this."]
+      ["“The total may double by 2030.”", "All data centers", "The total includes heavy AI tasks and everything in data centers that isn’t AI."],
+      ["“Our valley’s river can’t take another one.”", "One place", "This is about one river. World averages can’t tell you if it has enough water."]
      ]
     },
     {
@@ -1940,10 +1940,10 @@ ICA.addUnit({
      type:"mcq",
      q:"At a town meeting, a speaker says, “Anyone against this project wants to go back to candles.” What is the best reply?",
      options:[
-      {t:"“And anyone in favor of it was paid by the company!”", why:"This makes the same mistake in the other direction. It attacks people."},
-      {t:"“You’re right, so let’s finish this meeting and vote.”", why:"The real questions about water, power and taxes would stay open."},
-      {t:"“Most of us use the internet. We’re asking how much water it needs in August.”", ok:true, why:"It corrects the claim calmly and brings back a question that has an answer."},
-      {t:"“Candles are better for the planet than electric light.”", why:"It follows the speaker into another topic. (It also isn’t true for each hour of light.)"}
+      {t:"“And anyone in favor of it was paid by the company!”", why:"This reply makes the same mistake as the speaker. It attacks people instead of answering the question."},
+      {t:"“You’re right, so let’s finish this meeting and vote.”", why:"If they vote now, nobody has answered the questions about water, power and taxes."},
+      {t:"“Most of us use the internet. We’re asking how much water it needs in August.”", ok:true, why:"This reply stays calm and corrects the claim. It also asks a question that somebody can answer with facts."},
+      {t:"“Candles are better for the planet than electric light.”", why:"Now everyone would be talking about candles instead of the project. (It also isn’t true for each hour of light.)"}
      ]
     },
     {
@@ -2197,11 +2197,11 @@ ICA.addUnit({
      type:"order",
      q:"Put these choices for an old tablet in order, from the one that saves the most value to the one that saves the least.",
      items:[
-      {t:"Keep using it for recipes and radio", why:"Nothing new has to be made."},
-      {t:"Change its cracked screen", why:"One new part keeps all the others in use."},
-      {t:"Give it to a neighbor who will use it", why:"It gets a second life. It may need some work or travel first."},
-      {t:"Take it to an official recycling point", why:"Some metals come back. The chips and the work are lost."},
-      {t:"Put it in the ordinary trash", why:"Nothing comes back, and harmful substances can escape."}
+      {t:"Keep using it for recipes and radio", why:"If you keep the tablet, nothing new has to be made."},
+      {t:"Change its cracked screen", why:"You need one new part, and all the other parts stay in use."},
+      {t:"Give it to a neighbor who will use it", why:"The tablet gets a second life, though it may need some work or travel first."},
+      {t:"Take it to an official recycling point", why:"A recycler can get some of the metals back, but the chips and all the work in them are lost."},
+      {t:"Put it in the ordinary trash", why:"In the trash, nothing is saved, and harmful substances can escape."}
      ]
     },
     {
@@ -2214,8 +2214,8 @@ ICA.addUnit({
      unit:"%",
      why:"4.6 ÷ 62 × 100 = **7.4%**. Most e-waste is other equipment, from fridges to toys.",
      wrongs:[
-      {v:13.5, tol:0, why:"This is 62 ÷ 4.6. The part goes first."},
-      {v:57.4, tol:0, why:"You subtracted. That gives the tonnes of all other equipment, in millions."}
+      {v:13.5, tol:0, why:"You calculated 62 ÷ 4.6. Start with the part, not with the whole."},
+      {v:57.4, tol:0, why:"You subtracted. This tells you how many million tonnes all the other equipment weighed."}
      ],
      hint2:"Divide the part by the whole, then multiply by 100."
     },
@@ -2225,11 +2225,11 @@ ICA.addUnit({
      type:"match",
      q:"Match each problem with its barrier.",
      pairs:[
-      ["The case can only be opened with heat, because it is glued", "Design", "The way it was built makes opening hard."],
-      ["The phone shows “Unknown part” after a careful repair", "Software", "The part works. The program doesn’t accept it."],
-      ["The maker sold batteries for this model until last year", "Parts", "Without the part, skill doesn’t help."],
-      ["The repair guide is only for the maker’s own shops", "Information", "Independent repairers must guess or search."],
-      ["A new screen costs almost as much as the phone", "Price", "The repair is possible, and few people will choose it."]
+      ["The case can only be opened with heat, because it is glued", "Design", "The maker glued the case, so it’s hard to open."],
+      ["The phone shows “Unknown part” after a careful repair", "Software", "The new part works well, but the phone’s program doesn’t accept it."],
+      ["The maker sold batteries for this model until last year", "Parts", "Even a very good repairer can’t change a battery that nobody sells anymore."],
+      ["The repair guide is only for the maker’s own shops", "Information", "Other repairers can’t read the guide, so they have to guess or search."],
+      ["A new screen costs almost as much as the phone", "Price", "You could repair the phone, but few people will do it at this price."]
      ]
     },
     {
@@ -2238,10 +2238,10 @@ ICA.addUnit({
      type:"mcq",
      q:"What does the story of Agbogbloshie show best?",
      options:[
-      {t:"That used devices should never be sent to other countries", why:"Many worked or could be repaired, and families bought them."},
-      {t:"That the smoke in the photos wasn’t a real problem", why:"It was real and dangerous for workers and neighbors."},
-      {t:"That clearing a scrapyard solves the problem of e-waste", why:"The work and some pollution moved to other places."},
-      {t:"That one place can hold both real harm and useful skills", ok:true, why:"A picture of smoke alone hides the repairers. A story about repairers alone hides the smoke."}
+      {t:"That used devices should never be sent to other countries", why:"Many of the devices worked or could be repaired, and families bought them."},
+      {t:"That the smoke in the photos wasn’t a real problem", why:"The smoke was real, and it was dangerous for the workers and the neighbors."},
+      {t:"That clearing a scrapyard solves the problem of e-waste", why:"When the scrapyard was cleared, the work and some of the pollution moved to other places."},
+      {t:"That one place can hold both real harm and useful skills", ok:true, why:"If you only see the smoke, you don’t see the repairers. And if a story is only about the repairers, you don’t hear about the smoke."}
      ]
     },
     {
@@ -2251,11 +2251,11 @@ ICA.addUnit({
      q:"Who would say this: a manufacturer or a supporter of the right to repair?",
      buckets:["Manufacturer", "Supporter of repair"],
      items:[
-      {t:"“We can’t promise that a phone is still waterproof after a stranger opens it.”", b:0, why:"Safety and quality after a repair are their main worry."},
-      {t:"“If I own it, I should be allowed to open it.”", b:1, why:"This is about the rights of an owner."},
-      {t:"“A lock on parts makes stolen phones worth less.”", b:0, why:"This is the argument for parts pairing."},
-      {t:"“My town lost its last repair shop, because nobody would sell it parts.”", b:1, why:"This is about small businesses and access to parts."},
-      {t:"“Storing parts for forty old models makes the new ones more expensive.”", b:0, why:"This is about costs that all buyers would share."}
+      {t:"“We can’t promise that a phone is still waterproof after a stranger opens it.”", b:0, why:"Manufacturers worry most about whether a phone is still safe and good after a repair."},
+      {t:"“If I own it, I should be allowed to open it.”", b:1, why:"This speaker thinks that the owner of a device should decide what to do with it."},
+      {t:"“A lock on parts makes stolen phones worth less.”", b:0, why:"Manufacturers use this argument to defend parts pairing."},
+      {t:"“My town lost its last repair shop, because nobody would sell it parts.”", b:1, why:"This speaker worries about small shops that can’t buy the parts they need."},
+      {t:"“Storing parts for forty old models makes the new ones more expensive.”", b:0, why:"This speaker says that all buyers would have to pay for the stored parts."}
      ]
     },
     {
@@ -2265,17 +2265,17 @@ ICA.addUnit({
      q:"Practice text: a shop’s advertisement for a phone. Tap the claims that you should ask about if you want to keep it for six years.",
      ask:"ask about it",
      parts:[
-      {t:"Comes with a new battery and a charging cable.", flag:false, why:"This is clear, and you can check it in the box."},
+      {t:"Comes with a new battery and a charging cable.", flag:false, why:"The ad says clearly what you get, and you can check it in the box."},
       " ",
-      {t:"Gets updates for a long time.", flag:true, why:"Until which year? “Long” could be two years."},
+      {t:"Gets updates for a long time.", flag:true, why:"Ask until which year. “A long time” could be only two years."},
       " ",
-      {t:"Made to be loved, and easy to repair.", flag:true, why:"By whom, with which parts, at what price?"},
+      {t:"Made to be loved, and easy to repair.", flag:true, why:"Ask who can repair it, with which parts and at what price."},
       " ",
-      {t:"The screen measures 15.5 centimeters.", flag:false, why:"This is a fact. It has little to do with a long life."},
+      {t:"The screen measures 15.5 centimeters.", flag:false, why:"The size of the screen is a fact, but it has little to do with how long the phone will last."},
       " ",
-      {t:"Trade it in every spring for the newest model!", flag:true, why:"This offer pays you to do the opposite of your plan. What happens to the old phones?"},
+      {t:"Trade it in every spring for the newest model!", flag:true, why:"You want to keep the phone for six years, and this offer rewards you for changing it every year. Also ask what happens to the old phones."},
       " ",
-      {t:"Weighs 180 grams.", flag:false, why:"This is a measurement."}
+      {t:"Weighs 180 grams.", flag:false, why:"The weight is a measurement, and you can check it."}
      ]
     },
     {
@@ -2545,17 +2545,17 @@ ICA.addUnit({
      type:"match",
      q:"Match each problem with the measure that opens the right door.",
      pairs:[
-      ["A valley has no signal at all", "A new network, perhaps run by the community", "Without a signal, nothing else can begin."],
-      ["Teenagers share one old phone and need to write job applications", "Computers and a helper in the library", "A big screen and a person to ask suit this task."],
+      ["A valley has no signal at all", "A new network, perhaps run by the community", "People in the valley need a signal before anything else can help them."],
+      ["Teenagers share one old phone and need to write job applications", "Computers and a helper in the library", "It’s easier to write an application on a big screen, with a person nearby who can help."],
       [
        "Farmers have phones, and weather advice exists only in a foreign language",
        "Advice in their language, also as voice messages",
-       "The language door is closed. The devices are there."
+       "The farmers have phones, but they can’t understand the advice."
       ],
       [
        "Families can use the internet well, and a phone costs three months’ pay",
        "Cheaper or used phones",
-       "Skills are there. The price of the device is the barrier."
+       "These families have the skills, but a phone is too expensive for them."
       ]
      ]
     },
@@ -2567,10 +2567,10 @@ ICA.addUnit({
      answer:330,
      tol:0,
      unit:"phones",
-     why:"34% of 500 is 170 phones still there. 500 − 170 = **330** are gone.",
+     why:"34% of 500 is 170, so 170 women still have their phone. 500 − 170 = **330** phones are gone.",
      wrongs:[
-      {v:170, tol:0, why:"This is how many women still have the phone. The question asks for the others."},
-      {v:34, tol:0, why:"This is the percentage that is left. Turn it into a number of phones."}
+      {v:170, tol:0, why:"You found how many women still have the phone. The question asks for the others."},
+      {v:34, tol:0, why:"34 is the percentage of phones that the women still have. Turn it into a number of phones."}
      ],
      hint2:"Find the number that is still there first."
     },
@@ -2580,10 +2580,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which sentence reports the study in Tanzania most fairly?",
      options:[
-      {t:"“Phones for women fail: two out of three handsets were gone within about a year.”", why:"The loss is true. But consumption was higher in the smartphone group."},
-      {t:"“Smartphones raised consumption by about 20%, but most handsets were gone after a year.”", ok:true, why:"It gives the gain and the loss together."},
-      {t:"“Every poor household in the world would be 20% richer if it had a smartphone.”", why:"One study in one country can’t support this."},
-      {t:"“Researchers gave women phones in Tanzania, and the results were interesting to many people.”", why:"It says nothing about what happened."}
+      {t:"“Phones for women fail: two out of three handsets were gone within about a year.”", why:"It’s true that many phones were gone. But the group with smartphones also had higher consumption, and this sentence leaves that out."},
+      {t:"“Smartphones raised consumption by about 20%, but most handsets were gone after a year.”", ok:true, why:"This sentence tells readers about the gain and also about the loss."},
+      {t:"“Every poor household in the world would be 20% richer if it had a smartphone.”", why:"This was one study in one country. It can’t tell us about every poor household in the world."},
+      {t:"“Researchers gave women phones in Tanzania, and the results were interesting to many people.”", why:"Readers don’t learn what happened in the study."}
      ]
     },
     {
@@ -2593,11 +2593,11 @@ ICA.addUnit({
      q:"Activity or result?",
      buckets:["Activity", "Result"],
      items:[
-      {t:"40 lessons were held in six villages", b:0, why:"This says what the program did."},
-      {t:"Seven in ten visitors now book the bus without help", b:1, why:"This says what changed for people."},
-      {t:"1,200 used phones were repaired and given away", b:0, why:"It’s impressive work, and we don’t know yet what people did with them."},
-      {t:"Missed clinic visits fell from 14% to 8%, and stayed at 14% in the next town", b:1, why:"It shows a change, with a comparison."},
-      {t:"The website had 50,000 visits in its first week", b:0, why:"Visits aren’t results. Did people find what they needed?"}
+      {t:"40 lessons were held in six villages", b:0, why:"The program gave lessons. You don’t know yet what they changed."},
+      {t:"Seven in ten visitors now book the bus without help", b:1, why:"People can do something now that they needed help with before."},
+      {t:"1,200 used phones were repaired and given away", b:0, why:"It’s impressive work, but we don’t know yet what people did with the phones."},
+      {t:"Missed clinic visits fell from 14% to 8%, and stayed at 14% in the next town", b:1, why:"Fewer visits were missed, and you can compare this with the next town, where nothing changed."},
+      {t:"The website had 50,000 visits in its first week", b:0, why:"Many people visited the website, but did they find what they needed?"}
      ]
     },
     {
@@ -2607,10 +2607,10 @@ ICA.addUnit({
      q:"“The last places” or “the nearest people”? Sort the arguments.",
      buckets:["First places without a signal", "First people already covered"],
      items:[
-      {t:"“A storm warning can’t reach a valley without a network.”", b:0, why:"Safety for remote places is a strong point for this side."},
-      {t:"“For the price of one mountain tower, we can train 900 people in town.”", b:1, why:"This side counts how many people each amount of money helps."},
-      {t:"“Companies will build in the cities anyway. Public money should go where they won’t.”", b:0, why:"This side says that the market will leave these places out."},
-      {t:"“Thousands of families here have a signal and own no phone.”", b:1, why:"The usage gap is this side’s main fact."}
+      {t:"“A storm warning can’t reach a valley without a network.”", b:0, why:"This side worries about the safety of people in remote places."},
+      {t:"“For the price of one mountain tower, we can train 900 people in town.”", b:1, why:"This side looks at how many people it can help with the same money."},
+      {t:"“Companies will build in the cities anyway. Public money should go where they won’t.”", b:0, why:"This side says that companies won’t build in these places, so the public should."},
+      {t:"“Thousands of families here have a signal and own no phone.”", b:1, why:"This side points to the usage gap: people who have a signal but don’t go online."}
      ]
     },
     {
@@ -2620,17 +2620,17 @@ ICA.addUnit({
      q:"Practice text: a report about a program. Tap the parts that leave something important out.",
      ask:"leaves something out",
      parts:[
-      {t:"We opened 12 internet rooms in rural schools.", flag:false, why:"This is a clear statement about what was done."},
+      {t:"We opened 12 internet rooms in rural schools.", flag:false, why:"The report says clearly what the program did."},
       " ",
-      {t:"The program was a complete success.", flag:true, why:"What was measured? “Success” needs a result."},
+      {t:"The program was a complete success.", flag:true, why:"The report calls it a success, but it doesn’t say what was measured."},
       " ",
-      {t:"Pupils’ skills improved from 40 to 55 points in one year.", flag:true, why:"Did pupils in schools without a room improve too? A comparison is missing."},
+      {t:"Pupils’ skills improved from 40 to 55 points in one year.", flag:true, why:"Maybe pupils in schools without a room improved too. The report needs a comparison."},
       " ",
-      {t:"Four rooms were closed for at least a month, because repairs took too long.", flag:false, why:"The report is open about a problem."},
+      {t:"Four rooms were closed for at least a month, because repairs took too long.", flag:false, why:"The report tells readers about a problem that the program had."},
       " ",
-      {t:"Everyone in the area can now go online.", flag:true, why:"Can they also at night, or if they aren’t pupils? Who is still missing?"},
+      {t:"Everyone in the area can now go online.", flag:true, why:"Can they go online at night too, or if they aren’t pupils? Ask who is still missing."},
       " ",
-      {t:"We asked 60 parents what they would change.", flag:false, why:"This is part of the circle: asking again."}
+      {t:"We asked 60 parents what they would change.", flag:false, why:"The program asks people again, and this is part of the circle."}
      ]
     },
     {
@@ -2683,10 +2683,10 @@ ICA.addUnit({
    level:1,
    q:"What does the ITU’s figure for “internet users” count?",
    options:[
-    {t:"People who pay for an internet connection at home", why:"Many users have no home connection. A borrowed phone or a library computer counts."},
-    {t:"People who went online in the last three months", ok:true, why:"Any place and any device count."},
-    {t:"People who own a smartphone and have an email address", why:"Neither one is part of the definition."},
-    {t:"People who go online on most days of the week", why:"The definition has no daily or weekly amount."}
+    {t:"People who pay for an internet connection at home", why:"Many users have no connection at home. If you borrow a phone or use a library computer, you count too."},
+    {t:"People who went online in the last three months", ok:true, why:"The ITU counts everyone who went online in this time, from any place and on any device."},
+    {t:"People who own a smartphone and have an email address", why:"You don’t need a smartphone or an email address to count as a user."},
+    {t:"People who go online on most days of the week", why:"The ITU doesn’t ask how many days a week you go online."}
    ]
   },
   {
@@ -2695,10 +2695,10 @@ ICA.addUnit({
    level:1,
    q:"What is the **usage gap**?",
    options:[
-    {t:"The difference between fast and slow connections in one town", why:"That is a question of quality. The usage gap is about people who aren’t using it."},
-    {t:"The number of people who are outside the area of any signal", why:"That is a coverage gap."},
-    {t:"The hours that young people spend online more than older people", why:"This compares time. The usage gap compares coverage with use."},
-    {t:"People who have a signal but don’t use mobile internet", ok:true, why:"They are covered but not connected."}
+    {t:"The difference between fast and slow connections in one town", why:"The speed of a connection is a question of quality. The usage gap is about people who have a signal and don’t go online."},
+    {t:"The number of people who are outside the area of any signal", why:"People without any signal are in the coverage gap."},
+    {t:"The hours that young people spend online more than older people", why:"The hours tell you how long people are online. The usage gap compares who has a signal with who uses it."},
+    {t:"People who have a signal but don’t use mobile internet", ok:true, why:"These people are covered by a network, but they aren’t connected to the internet."}
    ]
   },
   {
@@ -2707,10 +2707,10 @@ ICA.addUnit({
    level:2,
    q:"A minister says, “98% of our people have access.” The figure comes from a map of phone towers. What can you be sure of?",
    options:[
-    {t:"Most people should be able to get a signal", ok:true, why:"A map shows where a signal should reach. It can’t show phones, prices or use."},
-    {t:"Most people went online in the last three months", why:"The map says nothing about what people did."},
-    {t:"Most families have a good connection at home", why:"A signal outdoors may be weak indoors, and the family may have no phone."},
-    {t:"Most people can afford the data they need", why:"Price isn’t on a map of towers."}
+    {t:"Most people should be able to get a signal", ok:true, why:"A map of towers shows where people should get a signal. It can’t show who has a phone, who can pay or who goes online."},
+    {t:"Most people went online in the last three months", why:"The map only shows towers. It doesn’t say what people did."},
+    {t:"Most families have a good connection at home", why:"The signal may be weak inside the house, or the family may not have a phone."},
+    {t:"Most people can afford the data they need", why:"You can’t see any prices on a map of towers."}
    ]
   },
   {
@@ -2719,10 +2719,10 @@ ICA.addUnit({
    level:2,
    q:"Country X has 100 million people, and 90% are online. Country Y has 5 million people, and 30% are online. Which statement is true?",
    options:[
-    {t:"Y has more people offline, because its share is much lower", why:"Y has 3.5 million offline. X has 10 million."},
-    {t:"X has the wider gap by share and also by number of people", why:"By share, Y is worse: 70% offline against 10%."},
-    {t:"X has more people offline, and Y has a larger share offline", ok:true, why:"10 million against 3.5 million, and 10% against 70%. Both facts matter."},
-    {t:"The two countries can’t be compared, because one is bigger", why:"They can. Use both the number and the share."}
+    {t:"Y has more people offline, because its share is much lower", why:"Y has 3.5 million people offline, and X has 10 million."},
+    {t:"X has the wider gap by share and also by number of people", why:"X has more people offline, but Y’s share is worse: 70% are offline, against 10% in X."},
+    {t:"X has more people offline, and Y has a larger share offline", ok:true, why:"X has 10 million people offline, and Y has 3.5 million. But that is only 10% of X and 70% of Y. Both facts matter."},
+    {t:"The two countries can’t be compared, because one is bigger", why:"You can compare them if you look at both the number and the share."}
    ]
   },
   {
@@ -2731,10 +2731,10 @@ ICA.addUnit({
    level:3,
    q:"A report from 2025 says that 6.0 billion people were online in 2025. The 2026 edition says 6.1 billion for the same year. What is the best reading?",
    options:[
-    {t:"One of the two editions contains a typing mistake", why:"This can happen, but there is a more common reason."},
-    {t:"New data came in, and the older estimate was corrected", ok:true, why:"Estimates are updated when new surveys arrive. Use the newest edition for both years."},
-    {t:"The agency changed the past to show faster progress", why:"A higher figure for 2025 makes the growth in 2026 look smaller, not bigger."},
-    {t:"100 million people went online between the two reports", why:"Both figures describe the same year."}
+    {t:"One of the two editions contains a typing mistake", why:"Typing mistakes can happen, but there’s a more common reason for a change like this."},
+    {t:"New data came in, and the older estimate was corrected", ok:true, why:"When new surveys arrive, estimates are updated. Take both years from the newest edition."},
+    {t:"The agency changed the past to show faster progress", why:"If the figure for 2025 is higher, the growth in 2026 looks smaller, not bigger."},
+    {t:"100 million people went online between the two reports", why:"Both figures are for 2025, so they don’t show a change over time."}
    ]
   },
   {
@@ -2743,10 +2743,10 @@ ICA.addUnit({
    level:3,
    q:"Edition A of a report calls small towns “rural.” Edition B calls them “urban.” Rural internet use is 50% in A and 58% in B. What can you conclude?",
    options:[
-    {t:"Rural people gained eight percentage points", why:"Part of the change, or all of it, may come from moving the towns."},
-    {t:"Edition B is wrong, because it changed its method", why:"A new method can be better. It only breaks the comparison."},
-    {t:"Small towns have fewer internet users than villages have", why:"Nothing here shows this."},
-    {t:"You need both years in one edition before you compare", ok:true, why:"Then the same definition is used twice, and the change means something."}
+    {t:"Rural people gained eight percentage points", why:"The small towns moved from “rural” to “urban.” This may explain part of the change, or all of it."},
+    {t:"Edition B is wrong, because it changed its method", why:"The new method may even be better. You just can’t compare its numbers with the old ones."},
+    {t:"Small towns have fewer internet users than villages have", why:"The figures don’t compare small towns with villages."},
+    {t:"You need both years in one edition before you compare", ok:true, why:"In one edition, “rural” means the same thing for both years, so you can see a real change."}
    ]
   },
   {
@@ -2755,10 +2755,10 @@ ICA.addUnit({
    level:1,
    q:"Why isn’t “before and after” enough to show that a technology worked?",
    options:[
-    {t:"Because people can’t remember how life was before", why:"Memory can be a problem, but the main one would remain even with perfect records."},
-    {t:"Because technology always needs ten years to show effects", why:"Some effects are quick. Time alone doesn’t solve the problem."},
-    {t:"Because other things may have changed too", ok:true, why:"Prices, weather or a new road can change in the same period."},
-    {t:"Because numbers from before the technology are always wrong", why:"They can be good. The problem is what else happened."}
+    {t:"Because people can’t remember how life was before", why:"People do forget things. But even with perfect records, there would still be a bigger problem."},
+    {t:"Because technology always needs ten years to show effects", why:"Some effects come quickly. And even if you wait longer, the main problem is still there."},
+    {t:"Because other things may have changed too", ok:true, why:"Prices, the weather or a new road can also change during this time, and they may be the real reason."},
+    {t:"Because numbers from before the technology are always wrong", why:"Old numbers can be good. The problem is that other things happen between the two dates."}
    ]
   },
   {
@@ -2767,10 +2767,10 @@ ICA.addUnit({
    level:1,
    q:"Why do researchers sometimes choose **by chance** who gets a new technology first?",
    options:[
-    {t:"So that the groups are alike at the start", ok:true, why:"Then a later difference is more likely to come from the technology."},
-    {t:"So that nobody can complain that the choice was unfair", why:"This can be a nice side effect. The scientific reason is a fair comparison."},
-    {t:"So that the study is cheaper than an ordinary survey", why:"These studies are often expensive."},
-    {t:"So that the people who want it most get it first", why:"Chance does the opposite: it ignores who wants it."}
+    {t:"So that the groups are alike at the start", ok:true, why:"If the groups are alike at the start, a later difference is more likely to come from the technology."},
+    {t:"So that nobody can complain that the choice was unfair", why:"It’s nice if people think that the choice is fair, but the researchers need a fair comparison."},
+    {t:"So that the study is cheaper than an ordinary survey", why:"These studies are often expensive, so money isn’t the reason."},
+    {t:"So that the people who want it most get it first", why:"A choice by chance doesn’t look at who wants the technology most."}
    ]
   },
   {
@@ -2779,10 +2779,10 @@ ICA.addUnit({
    level:2,
    q:"After a bus company starts an app, 15% more people ride its buses. In a similar city without the app, 11% more people ride. How large may the app’s effect be?",
    options:[
-    {t:"15 percentage points", why:"Part of this happened in the other city too, without an app."},
-    {t:"26 percentage points", why:"Adding the two makes no sense. You need the difference."},
-    {t:"11 percentage points", why:"This is the change without the app."},
-    {t:"4 percentage points", ok:true, why:"15 − 11 = 4. The other 11 probably had other causes."}
+    {t:"15 percentage points", why:"The other city has no app, and more people ride there too. So the app can’t explain the whole 15."},
+    {t:"26 percentage points", why:"You added the two numbers. Subtract them to find what the app may have changed."},
+    {t:"11 percentage points", why:"This is the change in the city without the app."},
+    {t:"4 percentage points", ok:true, why:"15 − 11 = 4. The other 11 points probably had other causes, because they also happened without an app."}
    ]
   },
   {
@@ -2791,10 +2791,10 @@ ICA.addUnit({
    level:2,
    q:"A video site adds automatic captions with many mistakes in names and numbers. What does the 2015 review on captions tell you about them?",
    options:[
-    {t:"They will help everyone, because all captions help", why:"Wrong names and numbers can mislead people. The review doesn’t promise this."},
-    {t:"Not much, because captions full of mistakes are another case", ok:true, why:"A result about good captions doesn’t automatically cover bad ones."},
-    {t:"They will help only viewers who can’t hear the sound", why:"Those viewers may suffer most from the mistakes."},
-    {t:"They are illegal, because the review set a legal standard", why:"A review of studies isn’t a law."}
+    {t:"They will help everyone, because all captions help", why:"Wrong names and numbers can mislead people. The review doesn’t say that all captions help."},
+    {t:"Not much, because captions full of mistakes are another case", ok:true, why:"The review’s results are about good captions. You can’t just use them for captions full of mistakes."},
+    {t:"They will help only viewers who can’t hear the sound", why:"Viewers who can’t hear the sound may suffer most from the mistakes."},
+    {t:"They are illegal, because the review set a legal standard", why:"A review of studies can’t make anything illegal, because it isn’t a law."}
    ]
   },
   {
@@ -2803,10 +2803,10 @@ ICA.addUnit({
    level:3,
    q:"A phone company opens shops in towns where incomes are already rising fast. Later, those towns are richer than others. What is the main problem with saying “our shops did this”?",
    options:[
-    {t:"The company should have asked customers if they were happy", why:"Happy customers don’t show why incomes rose."},
-    {t:"The towns were already on a different path before the shops", ok:true, why:"The company chose growing towns, so the groups weren’t alike."},
-    {t:"Shops can never change the income of a whole town", why:"They might. This comparison just can’t show it."},
-    {t:"The company should have opened more shops in each of the towns", why:"More shops wouldn’t fix the comparison."}
+    {t:"The company should have asked customers if they were happy", why:"Customers may be happy, but this doesn’t show why incomes rose."},
+    {t:"The towns were already on a different path before the shops", ok:true, why:"The company chose towns that were already growing, so they were different from the others before the shops came."},
+    {t:"Shops can never change the income of a whole town", why:"Maybe a shop can do this. But you can’t show it with this comparison."},
+    {t:"The company should have opened more shops in each of the towns", why:"The comparison would still have the same mistake, even with more shops."}
    ]
   },
   {
@@ -2815,10 +2815,10 @@ ICA.addUnit({
    level:3,
    q:"Two teams study the same technology. Team 1 finds a large benefit, and Team 2 finds a small one. Both studies are careful. What is the best short summary?",
    options:[
-    {t:"“The technology works very well, as Team 1 has shown.”", why:"This leaves out half of the evidence."},
-    {t:"“Nobody knows if the technology does anything.”", why:"Both teams found a benefit. They differ about its size."},
-    {t:"“It seems to help. How much is still debated.”", ok:true, why:"It keeps what they share and what they don’t."},
-    {t:"“Team 2 is right, because small effects are more realistic.”", why:"Small isn’t automatically more correct. You would need to compare the methods."}
+    {t:"“The technology works very well, as Team 1 has shown.”", why:"This summary doesn’t mention what Team 2 found."},
+    {t:"“Nobody knows if the technology does anything.”", why:"Both teams found a benefit. They only disagree about how large it is."},
+    {t:"“It seems to help. How much is still debated.”", ok:true, why:"The sentence says what both teams found, and also where they differ."},
+    {t:"“Team 2 is right, because small effects are more realistic.”", why:"A small effect isn’t always closer to the truth. You’d have to compare the two methods."}
    ]
   },
   {
@@ -2827,10 +2827,10 @@ ICA.addUnit({
    level:1,
    q:"What does the affordability target compare the price of a basic plan with?",
    options:[
-    {t:"Average monthly income per person", ok:true, why:"The goal is less than 2% of it."},
-    {t:"The price of the same plan in rich countries", why:"Comparing prices alone ignores what people earn."},
-    {t:"The price of a new smartphone in that country", why:"The phone isn’t part of this target, although it often costs more than the plan."},
-    {t:"The amount a government spends on phone networks each year", why:"Public spending is a different question."}
+    {t:"Average monthly income per person", ok:true, why:"The plan should cost less than 2% of what people earn on average in a month."},
+    {t:"The price of the same plan in rich countries", why:"If you only compare prices, you don’t see how much people earn."},
+    {t:"The price of a new smartphone in that country", why:"The target doesn’t include the phone, although it often costs more than the plan."},
+    {t:"The amount a government spends on phone networks each year", why:"The target looks at what people pay, not at what the government spends."}
    ]
   },
   {
@@ -2839,10 +2839,10 @@ ICA.addUnit({
    level:1,
    q:"Which list names the four “doors” of this lesson?",
    options:[
-    {t:"Speed, color, distance and age", why:"Speed can matter, but these aren’t the four barriers in the lesson."},
-    {t:"Phones, tablets, laptops and televisions", why:"These are devices. A device is one part of the price door."},
-    {t:"Price, skills, language and design", ok:true, why:"Each one can stop a person who has a signal."},
-    {t:"Coverage, cables, towers and satellites", why:"These bring a signal. The doors come after it."}
+    {t:"Speed, color, distance and age", why:"Some of these can matter, for example speed, but they aren’t the four barriers in the lesson."},
+    {t:"Phones, tablets, laptops and televisions", why:"These are all devices. A device is only one part of the price door."},
+    {t:"Price, skills, language and design", ok:true, why:"Someone may have a signal, but each of these four things can still stop them."},
+    {t:"Coverage, cables, towers and satellites", why:"These things bring a signal. The four doors are about what stops people who already have one."}
    ]
   },
   {
@@ -2851,10 +2851,10 @@ ICA.addUnit({
    level:2,
    q:"A plan costs 5 a month. The average income is 400, and a farm worker earns 100. Which statement is right?",
    options:[
-    {t:"The plan is under the 2% line for both of them", why:"For the worker it is 5 ÷ 100 = 5%."},
-    {t:"It meets the target on average, but costs the worker 5%", ok:true, why:"5 ÷ 400 = 1.25%, under the line. For the worker, it’s well above."},
-    {t:"It misses the target, because one person pays more than 2%", why:"The target uses the average, so this country meets it."},
-    {t:"It costs both of them the same share, because the price is the same", why:"The price is the same. The share depends on income."}
+    {t:"The plan is under the 2% line for both of them", why:"The worker earns 100, and 5 ÷ 100 = 5%. This is over the line."},
+    {t:"It meets the target on average, but costs the worker 5%", ok:true, why:"For the average person, 5 ÷ 400 = 1.25%, which is under the line. The worker pays 5%, and this is well above it."},
+    {t:"It misses the target, because one person pays more than 2%", why:"The target looks at the average income, so this country meets it."},
+    {t:"It costs both of them the same share, because the price is the same", why:"The price is the same, but the share depends on what a person earns."}
    ]
   },
   {
@@ -2863,10 +2863,10 @@ ICA.addUnit({
    level:2,
    q:"A library offers free computers, and few older visitors use them. Staff ask why. Most say, “I’m afraid of breaking something.” What should the library try first?",
    options:[
-    {t:"Newer computers with larger memory", why:"The visitors didn’t complain about the machines."},
-    {t:"A lower price for printing", why:"Price isn’t what they named."},
-    {t:"A poster that lists the computers’ features", why:"It gives information, but it doesn’t take away the fear."},
-    {t:"A weekly hour with a patient helper", ok:true, why:"The closed door is skills and confidence, and practice with help opens it."}
+    {t:"Newer computers with larger memory", why:"The visitors didn’t complain about the computers."},
+    {t:"A lower price for printing", why:"The visitors didn’t talk about prices."},
+    {t:"A poster that lists the computers’ features", why:"A poster gives people information, but they’ll still be afraid."},
+    {t:"A weekly hour with a patient helper", ok:true, why:"These visitors need skills and confidence. When they practice with a helper, they can lose their fear."}
    ]
   },
   {
@@ -2875,10 +2875,10 @@ ICA.addUnit({
    level:3,
    q:"A government cuts the price of data by half. A year later, internet use has hardly changed. Which explanation fits best with this lesson?",
    options:[
-    {t:"People don’t like cheap things, because they expect low quality", why:"Nothing in the lesson supports this."},
-    {t:"Another door was closed, such as phone prices or skills", ok:true, why:"If the main barrier is somewhere else, cheaper data changes little."},
-    {t:"The signal must have become weaker in the same year", why:"It’s possible, but there is no sign of it here."},
-    {t:"A year is always too short to see any change in use", why:"Use can change within a year. The poorest countries gained users quickly in 2026."}
+    {t:"People don’t like cheap things, because they expect low quality", why:"The lesson doesn’t say this, and the government’s numbers don’t show it."},
+    {t:"Another door was closed, such as phone prices or skills", ok:true, why:"If something else is stopping people, cheaper data doesn’t change much."},
+    {t:"The signal must have become weaker in the same year", why:"The signal could be weaker, but the question doesn’t mention it."},
+    {t:"A year is always too short to see any change in use", why:"A year can be enough. In 2026, the poorest countries gained users quickly."}
    ]
   },
   {
@@ -2887,10 +2887,10 @@ ICA.addUnit({
    level:3,
    q:"Two teams want to help speakers of a language that is mostly spoken and rarely written. Team A will translate the government website. Team B will record the main information as short voice messages. Which is the better start, and why?",
    options:[
-    {t:"A, because official information has to be written to be true", why:"A recording can be just as official."},
-    {t:"A, because translation is the only way to open the language door", why:"It opens the door only for people who read that language."},
-    {t:"B, because the listeners don’t need to read the language", ok:true, why:"It fits how the language is used. The written version can come later."},
-    {t:"B, because voice messages never use any mobile data", why:"They do use data. That is a reason to keep them short."}
+    {t:"A, because official information has to be written to be true", why:"Official information can also be spoken. It’s just as true in a recording."},
+    {t:"A, because translation is the only way to open the language door", why:"A translation only helps people who can read the language, and this one is rarely written."},
+    {t:"B, because the listeners don’t need to read the language", ok:true, why:"People speak this language and rarely read it, so voice messages fit. A written version can come later."},
+    {t:"B, because voice messages never use any mobile data", why:"Voice messages do use data, so it’s a good idea to keep them short."}
    ]
   },
   {
@@ -2899,10 +2899,10 @@ ICA.addUnit({
    level:1,
    q:"What does a gender parity score of 1 mean for internet use?",
    options:[
-    {t:"Only one woman in the group is online", why:"The score is a ratio of two shares. It doesn’t count people."},
-    {t:"Every woman and every man in the group is online", why:"The shares could both be 30%. They only have to be equal."},
-    {t:"Women and men are equally likely to be online", ok:true, why:"The women’s share divided by the men’s share is 1."},
-    {t:"One percentage point separates women and men", why:"That would be a gap in points, not a ratio."}
+    {t:"Only one woman in the group is online", why:"The score doesn’t count people. It’s the ratio of two shares."},
+    {t:"Every woman and every man in the group is online", why:"The two shares only have to be equal. They could both be 30%, for example."},
+    {t:"Women and men are equally likely to be online", ok:true, why:"If the shares are equal, the women’s share divided by the men’s share is 1."},
+    {t:"One percentage point separates women and men", why:"This would be a gap in percentage points, and the score is a ratio."}
    ]
   },
   {
@@ -2911,10 +2911,10 @@ ICA.addUnit({
    level:1,
    q:"What is NVDA, the program in the opening story?",
    options:[
-    {t:"A game that teaches children to write programs", why:"It speaks what is on a computer’s screen."},
-    {t:"A test that finds errors on web pages", why:"WebAIM does such a test. NVDA is a tool for users."},
-    {t:"A law about accessible shops in Europe", why:"That is the European Accessibility Act."},
-    {t:"A free screen reader started by two blind programmers", ok:true, why:"They built it because the common ones cost too much."}
+    {t:"A game that teaches children to write programs", why:"NVDA isn’t a game. It reads aloud what is on a computer’s screen."},
+    {t:"A test that finds errors on web pages", why:"WebAIM does a test like this. NVDA is a tool for people who use a computer."},
+    {t:"A law about accessible shops in Europe", why:"The law about accessible shops is the European Accessibility Act."},
+    {t:"A free screen reader started by two blind programmers", ok:true, why:"The two programmers made it because the common screen readers were too expensive."}
    ]
   },
   {
@@ -2923,10 +2923,10 @@ ICA.addUnit({
    level:2,
    q:"In a country, 80% of men and 60% of women use mobile internet. Which sentence is correct?",
    options:[
-    {t:"Women are 25% less likely than men to use it", ok:true, why:"60 ÷ 80 = 0.75, so a quarter is missing. The gap is also 20 percentage points."},
-    {t:"Women are 20% less likely than men to use it", why:"20 is the gap in percentage **points**. As a ratio, it is 25%."},
-    {t:"Women are 60% less likely than men to use it", why:"60% is the women’s share, not the gap."},
-    {t:"Women are 75% less likely than men to use it", why:"75% is the ratio: women’s use is three quarters of men’s."}
+    {t:"Women are 25% less likely than men to use it", ok:true, why:"60 ÷ 80 = 0.75, so women’s use is a quarter lower than men’s. In percentage points, the gap is 20."},
+    {t:"Women are 20% less likely than men to use it", why:"The gap is 20 percentage **points**. To say how much less likely women are, compare 60 with 80, and you get 25%."},
+    {t:"Women are 60% less likely than men to use it", why:"60% is the share of women who use it, not the gap."},
+    {t:"Women are 75% less likely than men to use it", why:"Women’s use is 75% of men’s. The question is how much is missing."}
    ]
   },
   {
@@ -2935,10 +2935,10 @@ ICA.addUnit({
    level:2,
    q:"A museum’s ticket machine speaks its instructions, has large text and has a button to call staff. Who gains?",
    options:[
-    {t:"Only blind visitors, because the machine speaks", why:"The large text and the staff button help many others."},
-    {t:"Many people, such as blind, older or first-time visitors", ok:true, why:"A design made for a few often makes things easier for more people."},
-    {t:"Only the staff, because nobody will need to ask them anything", why:"Visitors will still call them. That is what the button is for."},
-    {t:"Nobody, because most people buy their tickets online", why:"Many people buy at the door, and the machine is there for them."}
+    {t:"Only blind visitors, because the machine speaks", why:"The machine does help blind visitors, but the large text and the staff button help many others."},
+    {t:"Many people, such as blind, older or first-time visitors", ok:true, why:"When a design is made for a few people, it often makes things easier for many more."},
+    {t:"Only the staff, because nobody will need to ask them anything", why:"Visitors will still call the staff, because the machine has a button for it."},
+    {t:"Nobody, because most people buy their tickets online", why:"Many people still buy their tickets at the door, and they’ll use the machine."}
    ]
   },
   {
@@ -2947,10 +2947,10 @@ ICA.addUnit({
    level:3,
    q:"A country’s report says, “There is no disability gap in internet use.” The survey never asked about disability. What follows?",
    options:[
-    {t:"The gap is small, or the survey would have noticed it", why:"It couldn’t notice something it never asked about."},
-    {t:"The country treats everyone in exactly the same way", why:"The survey can’t show how people are treated."},
-    {t:"The report is a lie, and all its other numbers are false too", why:"The claim has no basis, but that doesn’t tell you about the other numbers."},
-    {t:"The report can’t support this claim either way", ok:true, why:"No question, no data. The gap may be large, small or absent."}
+    {t:"The gap is small, or the survey would have noticed it", why:"The survey never asked about disability, so it couldn’t notice a gap."},
+    {t:"The country treats everyone in exactly the same way", why:"The survey doesn’t show how people are treated."},
+    {t:"The report is a lie, and all its other numbers are false too", why:"The country can’t know if this claim is true, but its other numbers may still be right."},
+    {t:"The report can’t support this claim either way", ok:true, why:"Nobody asked, so there’s no data. The gap may be large or small, or there may be none."}
    ]
   },
   {
@@ -2959,10 +2959,10 @@ ICA.addUnit({
    level:3,
    q:"A bank closes its counters. It says that 97% of transactions are already online. What is the most useful question to ask?",
    options:[
-    {t:"How many **people** still need a counter or a helper?", ok:true, why:"A few people may make few transactions and depend on the counter for all of them. Transactions aren’t people."},
-    {t:"Why aren’t the other 3% of transactions online yet?", why:"This may be useful, but it assumes that everyone should move."},
-    {t:"Are the bank’s app and website available in dark colors?", why:"It’s a small design question. It doesn’t tell you who loses access."},
-    {t:"How many transactions do other banks have online?", why:"A comparison doesn’t show what happens to these customers."}
+    {t:"How many **people** still need a counter or a helper?", ok:true, why:"The bank counted transactions, not people. Some people may make only a few transactions and need the counter for all of them."},
+    {t:"Why aren’t the other 3% of transactions online yet?", why:"The answer may be useful, but the question assumes that everyone should go online."},
+    {t:"Are the bank’s app and website available in dark colors?", why:"This is a small question about design. It doesn’t tell you who can’t use the bank anymore."},
+    {t:"How many transactions do other banks have online?", why:"Other banks’ numbers don’t show what will happen to these customers."}
    ]
   },
   {
@@ -2971,10 +2971,10 @@ ICA.addUnit({
    level:1,
    q:"What was UNICEF’s main advice about the PlayPump in 2007?",
    options:[
-    {t:"Ask communities first, and offer it as one choice", ok:true, why:"The report didn’t say that the pump was useless. It said that people should choose."},
-    {t:"Stop all water projects in southern Africa", why:"The need for water was real, and the report didn’t say this."},
-    {t:"Build more of them, and build them faster", why:"It recommended a test phase outside South Africa, not faster growth."},
-    {t:"Pay the children for each hour on the wheel", why:"Nothing like this was recommended."}
+    {t:"Ask communities first, and offer it as one choice", ok:true, why:"UNICEF didn’t say that the pump was useless. It said that communities should be able to choose."},
+    {t:"Stop all water projects in southern Africa", why:"People really needed water, and the report didn’t say that projects should stop."},
+    {t:"Build more of them, and build them faster", why:"The report recommended a test phase outside South Africa, not faster growth."},
+    {t:"Pay the children for each hour on the wheel", why:"The report didn’t recommend anything like this."}
    ]
   },
   {
@@ -2983,10 +2983,10 @@ ICA.addUnit({
    level:1,
    q:"Which skill clearly improved in the Peruvian schools that got laptops?",
    options:[
-    {t:"Reading", why:"School performance showed no significant effect."},
-    {t:"Mathematics", why:"School performance showed no significant effect."},
-    {t:"Thinking skills in general", why:"The study found no significant change."},
-    {t:"Using a computer", ok:true, why:"Pupils who had the laptops learned to use them."}
+    {t:"Reading", why:"The study found no significant effect on school performance, and reading is part of that."},
+    {t:"Mathematics", why:"The study found no significant effect on school performance, and mathematics is part of that."},
+    {t:"Thinking skills in general", why:"The study found no significant change in thinking skills."},
+    {t:"Using a computer", ok:true, why:"The pupils had laptops, and they learned to use them."}
    ]
   },
   {
@@ -2995,10 +2995,10 @@ ICA.addUnit({
    level:2,
    q:"An office buys a new scanner. The person who scans documents every day says that the old one was faster. Which question was forgotten?",
    options:[
-    {t:"How much will the scanner cost in total?", why:"Cost matters, but it isn’t what this person noticed."},
-    {t:"What was here before, and was it better?", ok:true, why:"The old machine did the daily work better."},
-    {t:"Which color fits the office?", why:"Nobody complained about the look."},
-    {t:"How long is the guarantee?", why:"Useful, but it doesn’t explain why the work is slower now."}
+    {t:"How much will the scanner cost in total?", why:"The cost matters, but this person noticed something else."},
+    {t:"What was here before, and was it better?", ok:true, why:"Nobody asked how well the old scanner worked. It was faster at the work that this person does every day."},
+    {t:"Which color fits the office?", why:"Nobody complained about how the scanner looks."},
+    {t:"How long is the guarantee?", why:"A guarantee is useful, but it doesn’t explain why the work is slower now."}
    ]
   },
   {
@@ -3007,10 +3007,10 @@ ICA.addUnit({
    level:2,
    q:"A charity can test a water filter in 5 homes or buy 5,000 today at a discount. Why might the test be cheaper, even without the discount?",
    options:[
-    {t:"Tests are always free for charities", why:"They cost something. The point is what they can save."},
-    {t:"Five homes need the same number of filters as 5,000", why:"Clearly not."},
-    {t:"If people don’t use it, 5 filters are wasted and not 5,000", ok:true, why:"A small test limits the size of a mistake."},
-    {t:"Companies give larger discounts after a test", why:"They might, or might not. This isn’t the reason."}
+    {t:"Tests are always free for charities", why:"A test does cost something, but it can save much more."},
+    {t:"Five homes need the same number of filters as 5,000", why:"If each home gets a filter, five homes need far fewer than 5,000."},
+    {t:"If people don’t use it, 5 filters are wasted and not 5,000", ok:true, why:"With a small test, a mistake costs the charity 5 filters and not 5,000."},
+    {t:"Companies give larger discounts after a test", why:"A company might give a larger discount later, but nobody can count on it."}
    ]
   },
   {
@@ -3019,10 +3019,10 @@ ICA.addUnit({
    level:3,
    q:"A project gave solar radios to villages. The makers report, “99% of the radios still work after two years.” What is missing?",
    options:[
-    {t:"Whether people use them, and for what", ok:true, why:"A machine can work well and stay in a drawer."},
-    {t:"Whether the radios have a good guarantee", why:"If 99% work, the guarantee isn’t the main question."},
-    {t:"Whether the other 1% can be repaired cheaply", why:"This is a small part. We don’t know if the 99% help anyone."},
-    {t:"Whether solar power is better than batteries", why:"It’s another topic. The question is what the radios changed."}
+    {t:"Whether people use them, and for what", ok:true, why:"A radio can work well and still lie in a drawer."},
+    {t:"Whether the radios have a good guarantee", why:"99% of the radios work, so the guarantee isn’t the main question."},
+    {t:"Whether the other 1% can be repaired cheaply", why:"Only a few radios are broken. We still don’t know if the other 99% help anyone."},
+    {t:"Whether solar power is better than batteries", why:"Batteries are another topic. We want to know what the radios changed for people."}
    ]
   },
   {
@@ -3031,10 +3031,10 @@ ICA.addUnit({
    level:3,
    q:"Two reports describe one failed school project. Report A: “Another example of wasted money.” Report B: “It didn’t improve reading. It showed that teachers need a year of support, and the next program begins with that.” What makes B more useful?",
    options:[
-    {t:"It is more polite about the people in charge", why:"It may be. Politeness alone doesn’t help the next school."},
-    {t:"It hides the failure behind positive words", why:"It says clearly that reading didn’t improve."},
-    {t:"It names the cause and what will change", ok:true, why:"A failure that teaches the next team something isn’t only a loss."},
-    {t:"It proves that the next program will work", why:"It can’t prove this. The next program needs its own check."}
+    {t:"It is more polite about the people in charge", why:"The report may be more polite, but this alone doesn’t help the next school."},
+    {t:"It hides the failure behind positive words", why:"Report B says clearly that reading didn’t improve."},
+    {t:"It names the cause and what will change", ok:true, why:"The project failed, but the next team can learn from it, because the report says why and what to do next."},
+    {t:"It proves that the next program will work", why:"Report B can’t prove this. The next program will have to be checked too."}
    ]
   },
   {
@@ -3043,10 +3043,10 @@ ICA.addUnit({
    level:1,
    q:"What is **indirect** water in this lesson?",
    options:[
-    {t:"Water that a data center takes from a river without a permit", why:"This is about the law, not about the type of use."},
-    {t:"Water that flows through the pipes and is used again", why:"Water in a closed circuit is at the site, so it’s direct."},
-    {t:"Rain that falls on the roof of the building", why:"It isn’t used to run the computers."},
-    {t:"Water used to make the electricity for the site", ok:true, why:"It’s used at power stations, often far away."}
+    {t:"Water that a data center takes from a river without a permit", why:"A missing permit is a question of law. It doesn’t make the water indirect."},
+    {t:"Water that flows through the pipes and is used again", why:"This water goes around inside the site, so it’s direct."},
+    {t:"Rain that falls on the roof of the building", why:"Rain on the roof isn’t used to run the computers."},
+    {t:"Water used to make the electricity for the site", ok:true, why:"This water is used at power stations, and they’re often far away."}
    ]
   },
   {
@@ -3055,10 +3055,10 @@ ICA.addUnit({
    level:1,
    q:"Which task needs the most energy, according to the IEA?",
    options:[
-    {t:"Making a video with AI", ok:true, why:"Heavy tasks can take hundreds or thousands of times more than a short text answer."},
-    {t:"Asking an AI for a short text answer", why:"This is the small one."},
-    {t:"Asking an AI for a synonym", why:"This is also a short text task."},
-    {t:"Asking an AI to correct one sentence", why:"Short text tasks are at the low end."}
+    {t:"Making a video with AI", ok:true, why:"A heavy task like this can take hundreds or thousands of times more energy than a short text answer."},
+    {t:"Asking an AI for a short text answer", why:"A short text answer needs only a little energy."},
+    {t:"Asking an AI for a synonym", why:"A synonym is also a short text task."},
+    {t:"Asking an AI to correct one sentence", why:"One sentence is a short text task, and these need the least energy."}
    ]
   },
   {
@@ -3067,10 +3067,10 @@ ICA.addUnit({
    level:2,
    q:"A report says, “Our water use **per task** fell by 20%.” In the same year, the number of tasks doubled. What happened to the total?",
    options:[
-    {t:"It fell by 20%", why:"This is per task. The number of tasks changed too."},
-    {t:"It stayed the same, because the two changes cancel out", why:"0.8 × 2 = 1.6, not 1."},
-    {t:"It rose by 60%", ok:true, why:"0.8 × 2 = 1.6 times the old total."},
-    {t:"It doubled, because better technology makes no difference", why:"Without the saving it would have doubled. The saving made it 1.6 times."}
+    {t:"It fell by 20%", why:"The 20% is for each task. But the number of tasks changed as well."},
+    {t:"It stayed the same, because the two changes cancel out", why:"The two changes don’t cancel out: 0.8 × 2 = 1.6, not 1."},
+    {t:"It rose by 60%", ok:true, why:"Each task uses 0.8 of the old amount, and there are twice as many tasks. 0.8 × 2 = 1.6 times the old total."},
+    {t:"It doubled, because better technology makes no difference", why:"It would have doubled if each task still used the same amount of water. Because of the saving, it’s only 1.6 times as much."}
    ]
   },
   {
@@ -3079,10 +3079,10 @@ ICA.addUnit({
    level:2,
    q:"A company moves from cooling with water to cooling with air. What should a careful reader ask next?",
    options:[
-    {t:"Is air cheaper to buy than water in this region?", why:"Air is free. The machines that move it aren’t."},
-    {t:"Will the site need more electricity now, and from where?", ok:true, why:"Dry cooling can need more power, and power stations may use water."},
-    {t:"Will the computers inside the building become slower?", why:"Cooling keeps them safe. The question for the public is what the change costs."},
-    {t:"Can the building still be called a data center?", why:"The name doesn’t depend on the cooling."}
+    {t:"Is air cheaper to buy than water in this region?", why:"Air is free, but the machines that move it cost money."},
+    {t:"Will the site need more electricity now, and from where?", ok:true, why:"Cooling with air can need more power, and the power stations may use water."},
+    {t:"Will the computers inside the building become slower?", why:"The new cooling still keeps the computers safe. The public needs to know what else changes."},
+    {t:"Can the building still be called a data center?", why:"A data center can use any kind of cooling and still be a data center."}
    ]
   },
   {
@@ -3091,10 +3091,10 @@ ICA.addUnit({
    level:3,
    q:"Speaker A: “Data centers use under 2% of the world’s electricity.” Speaker B: “In our region they use a fifth, and the network is full.” Which reply is best?",
    options:[
-    {t:"“A is right, because the world is bigger than one region.”", why:"The world figure can’t answer a question about one network."},
-    {t:"“Both can be right. For this decision, the local figure matters more.”", ok:true, why:"The network that has to carry the load is the local one."},
-    {t:"“B is wrong, because a fifth is more than 2%.”", why:"A region can be far above the world’s share, as Ireland is."},
-    {t:"“Neither is useful, because nobody can measure electricity use.”", why:"It’s measured by meters. Ireland’s statistics office publishes it each year."}
+    {t:"“A is right, because the world is bigger than one region.”", why:"The figure for the world can’t tell you if one region’s network is full."},
+    {t:"“Both can be right. For this decision, the local figure matters more.”", ok:true, why:"A talks about the world, and B talks about the region. The new site would use the region’s network, so that figure matters more here."},
+    {t:"“B is wrong, because a fifth is more than 2%.”", why:"One region can be far above the world’s share. Ireland is an example."},
+    {t:"“Neither is useful, because nobody can measure electricity use.”", why:"Meters measure electricity use. Ireland’s statistics office publishes the figures every year."}
    ]
   },
   {
@@ -3103,10 +3103,10 @@ ICA.addUnit({
    level:3,
    q:"A town must decide on a data center. Which fact would help **both** sides most?",
    options:[
-    {t:"What the company’s director earns per year", why:"It may be interesting. It says nothing about water, power or taxes."},
-    {t:"The number of messages against the project on social media", why:"It shows feelings of some people, and not what the project would do."},
-    {t:"How many data centers there are in the whole world", why:"The town isn’t the world."},
-    {t:"A similar site’s water and tax figures over three years", ok:true, why:"Real results from a comparable place can support or weaken each side’s case."}
+    {t:"What the company’s director earns per year", why:"The director’s pay may be interesting, but it says nothing about water, power or taxes."},
+    {t:"The number of messages against the project on social media", why:"The messages show how some people feel. They don’t show what the project would do."},
+    {t:"How many data centers there are in the whole world", why:"The number for the whole world doesn’t tell the town what will happen there."},
+    {t:"A similar site’s water and tax figures over three years", ok:true, why:"These are real results from a similar place. They may support one side’s case or weaken it."}
    ]
   },
   {
@@ -3115,10 +3115,10 @@ ICA.addUnit({
    level:1,
    q:"What is **parts pairing**?",
    options:[
-    {t:"Selling two spare parts together at a lower price", why:"This would be an offer in a shop."},
-    {t:"Software that accepts only parts matched by the maker", ok:true, why:"A good part can be refused, or cause a warning."},
-    {t:"Sharing one charger between two different devices", why:"This has nothing to do with repair limits."},
-    {t:"Using parts from two broken phones to make one that works", why:"Repairers do this. Parts pairing can stop them."}
+    {t:"Selling two spare parts together at a lower price", why:"Two parts at a lower price are just a special offer in a shop."},
+    {t:"Software that accepts only parts matched by the maker", ok:true, why:"With parts pairing, a phone may refuse a good part or show a warning."},
+    {t:"Sharing one charger between two different devices", why:"You can share a charger, but this doesn’t stop anyone from repairing a device."},
+    {t:"Using parts from two broken phones to make one that works", why:"Repairers do this, and parts pairing can stop them."}
    ]
   },
   {
@@ -3127,10 +3127,10 @@ ICA.addUnit({
    level:1,
    q:"Which step usually saves the most value for a phone that works but has a weak battery?",
    options:[
-    {t:"Changing the battery", ok:true, why:"One new part keeps everything else in use."},
-    {t:"Recycling it", why:"Only some of the metals come back."},
-    {t:"Leaving it in a drawer", why:"Nobody uses it, and its metals are lost to others."},
-    {t:"Exchanging it for a newer model", why:"A whole new phone has to be made."}
+    {t:"Changing the battery", ok:true, why:"The phone needs one new part, and everything else stays in use."},
+    {t:"Recycling it", why:"When a phone is recycled, only some of the metals come back."},
+    {t:"Leaving it in a drawer", why:"Nobody uses the phone in the drawer, and nobody can use its metals either."},
+    {t:"Exchanging it for a newer model", why:"The maker has to produce a whole new phone."}
    ]
   },
   {
@@ -3139,10 +3139,10 @@ ICA.addUnit({
    level:2,
    q:"A repair for a coffee machine costs 45 and should give three more years. A new one costs 200 and should last five years. What is the cost per year of each?",
    options:[
-    {t:"45 for the repair and 200 for the new one", why:"These are the prices. Divide by the years of use."},
-    {t:"135 for the repair and 1,000 for the new one", why:"You multiplied. The cost is spread over the years, so divide."},
-    {t:"15 for the repair and 40 for the new one", ok:true, why:"45 ÷ 3 = 15, and 200 ÷ 5 = 40."},
-    {t:"15 for the repair and 25 for the new one", why:"200 ÷ 5 is 40, not 25."}
+    {t:"45 for the repair and 200 for the new one", why:"These are the prices. Divide each one by the years of use."},
+    {t:"135 for the repair and 1,000 for the new one", why:"You multiplied. The price is spread over the years, so divide."},
+    {t:"15 for the repair and 40 for the new one", ok:true, why:"45 ÷ 3 = 15 a year for the repair, and 200 ÷ 5 = 40 a year for the new one."},
+    {t:"15 for the repair and 25 for the new one", why:"You got the repair right, but check the new one again: 200 ÷ 5 is 40, not 25."}
    ]
   },
   {
@@ -3151,10 +3151,10 @@ ICA.addUnit({
    level:2,
    q:"A country starts a label that shows how easy a device is to repair. When does it help most?",
    options:[
-    {t:"When a device has already broken", why:"The score can’t change the device you have. A duty to repair would help more."},
-    {t:"When a recycler takes a device apart", why:"A recycler doesn’t choose what was bought."},
-    {t:"When a repairer looks for a manual", why:"A portal with manuals does this job."},
-    {t:"When a customer compares devices in a shop", ok:true, why:"The label brings repair into the choice before you pay."}
+    {t:"When a device has already broken", why:"The label can’t change a device that you already have. A duty to repair would help you more."},
+    {t:"When a recycler takes a device apart", why:"The recycler only gets the device at the end and didn’t choose it."},
+    {t:"When a repairer looks for a manual", why:"A label doesn’t give instructions. The repairer needs a portal with manuals."},
+    {t:"When a customer compares devices in a shop", ok:true, why:"In the shop, customers can still choose. The label shows them which device will be easier to repair."}
    ]
   },
   {
@@ -3163,10 +3163,10 @@ ICA.addUnit({
    level:3,
    q:"A documentary shows burning cables at a scrapyard and says, “This is what happens to used electronics in Africa.” What is the fairest criticism?",
    options:[
-    {t:"It shows a real problem and leaves out reuse and repair", ok:true, why:"The smoke is real. So are the people who test, fix and sell working devices."},
-    {t:"It is false, because nothing is ever burned there", why:"Burning did happen, and it was harmful."},
-    {t:"It is unfair to show any problem in a poor country", why:"Problems can be shown. A whole continent shouldn’t be described by one of them."},
-    {t:"It should have been filmed in a richer country instead", why:"That would be another film. The question is what this one claims."}
+    {t:"It shows a real problem and leaves out reuse and repair", ok:true, why:"The smoke is real. But there are also people who test, fix and sell working devices, and the film doesn’t show them."},
+    {t:"It is false, because nothing is ever burned there", why:"People did burn cables there, and it was harmful."},
+    {t:"It is unfair to show any problem in a poor country", why:"A film can show problems. But it shouldn’t describe a whole continent by one of them."},
+    {t:"It should have been filmed in a richer country instead", why:"It would be a different film then. The question is about what this one claims."}
    ]
   },
   {
@@ -3175,10 +3175,10 @@ ICA.addUnit({
    level:3,
    q:"A maker says, “Home repairs are dangerous, so we don’t sell batteries.” Which evidence would test this claim best?",
    options:[
-    {t:"How many customers love the company’s design", why:"This has nothing to do with danger."},
-    {t:"How much a new phone costs in ten countries", why:"The price may matter for the motive, but not for safety."},
-    {t:"How often accidents follow home repairs, with and without a manual", ok:true, why:"It checks the danger, and also if information makes it smaller."},
-    {t:"What the company’s advertisements say about safety", why:"This repeats the claim. It doesn’t test it."}
+    {t:"How many customers love the company’s design", why:"The design of a phone has nothing to do with danger."},
+    {t:"How much a new phone costs in ten countries", why:"The price may tell you why the maker says this, but not if home repairs are safe."},
+    {t:"How often accidents follow home repairs, with and without a manual", ok:true, why:"These numbers would show how dangerous home repairs are, and also if a manual makes them safer."},
+    {t:"What the company’s advertisements say about safety", why:"The advertisements only repeat the maker’s claim, so they can’t test it."}
    ]
   },
   {
@@ -3187,10 +3187,10 @@ ICA.addUnit({
    level:1,
    q:"What is a **community network**?",
    options:[
-    {t:"A chat group for the people of one street", why:"People meet there, but it uses someone else’s network."},
-    {t:"A company’s cheap plan for small towns", why:"The company owns it, and not the people who use it."},
-    {t:"A network that its users own or run", ok:true, why:"Zenzeleni in South Africa is one, owned by a cooperative."},
-    {t:"A government map of all the towers in one region", why:"A map shows networks. It isn’t one."}
+    {t:"A chat group for the people of one street", why:"The neighbors can talk to each other there, but the chat runs on someone else’s network."},
+    {t:"A company’s cheap plan for small towns", why:"The company owns this network. The people who use it don’t."},
+    {t:"A network that its users own or run", ok:true, why:"Zenzeleni in South Africa is an example. A cooperative owns it."},
+    {t:"A government map of all the towers in one region", why:"A map only shows where networks are."}
    ]
   },
   {
@@ -3199,10 +3199,10 @@ ICA.addUnit({
    level:1,
    q:"Which of these is a **result**, and not an activity?",
    options:[
-    {t:"More residents book the bus alone", ok:true, why:"It says what changed in people’s lives."},
-    {t:"The town held 30 evening lessons", why:"This is what the town did."},
-    {t:"The library bought ten new computers", why:"This is a purchase."},
-    {t:"A thousand leaflets were printed and sent out", why:"We don’t know if anyone read them."}
+    {t:"More residents book the bus alone", ok:true, why:"This sentence says what changed in people’s lives."},
+    {t:"The town held 30 evening lessons", why:"The town gave lessons, but we don’t know what people learned."},
+    {t:"The library bought ten new computers", why:"The library bought something. We don’t know yet if it helped anyone."},
+    {t:"A thousand leaflets were printed and sent out", why:"The leaflets were sent out, but we don’t know if anyone read them."}
    ]
   },
   {
@@ -3211,10 +3211,10 @@ ICA.addUnit({
    level:2,
    q:"A village has a good signal, cheap phones and data. Most older people don’t use the internet, because they fear tricks. What should the village try first?",
    options:[
-    {t:"A second tower with a stronger signal", why:"The signal is already good."},
-    {t:"A lower price for the next phone", why:"Phones are already cheap there."},
-    {t:"A new app that nobody has seen before", why:"It adds something to fear."},
-    {t:"Practice hours on spotting tricks, with a helper", ok:true, why:"The closed door is skills and trust."}
+    {t:"A second tower with a stronger signal", why:"The village already has a good signal."},
+    {t:"A lower price for the next phone", why:"Phones are already cheap in this village."},
+    {t:"A new app that nobody has seen before", why:"People are afraid of tricks, and a new app could make them more afraid."},
+    {t:"Practice hours on spotting tricks, with a helper", ok:true, why:"These people need skills and trust. They can get both when they practice with a helper."}
    ]
   },
   {
@@ -3223,10 +3223,10 @@ ICA.addUnit({
    level:2,
    q:"A program gives refurbished laptops to students. Which plan learned most from the study in Tanzania?",
    options:[
-    {t:"Give out all laptops on one day, and take a photo", why:"This shows delivery. It doesn’t show what happens after a year."},
-    {t:"Check after a year who still has and uses them", ok:true, why:"In Tanzania, most handsets were gone. A program should expect this and look."},
-    {t:"Give the laptops to each family’s oldest member", why:"The study linked the gains to the women’s own control of the phone."},
-    {t:"Give no devices, since they always get lost", why:"The households gained in spite of the losses."}
+    {t:"Give out all laptops on one day, and take a photo", why:"The photo shows that the laptops arrived. It doesn’t show what happens after a year."},
+    {t:"Check after a year who still has and uses them", ok:true, why:"In Tanzania, most phones were gone after about a year. A program should expect this and check."},
+    {t:"Give the laptops to each family’s oldest member", why:"In the study, the gains were linked to the women’s own control of the phone."},
+    {t:"Give no devices, since they always get lost", why:"The households in Tanzania gained something even though many phones were lost."}
    ]
   },
   {
@@ -3235,10 +3235,10 @@ ICA.addUnit({
    level:3,
    q:"A minister must choose: a tower for 300 people without a signal, or phones and lessons for 3,000 people with one. Both cost the same. Which statement is correct?",
    options:[
-    {t:"The numbers prove that the lessons are the right choice", why:"They prove that more people are reached. Whether that is “right” also depends on values."},
-    {t:"The numbers prove that the tower is the right choice", why:"No number here proves this. It rests on the idea of helping those furthest behind."},
-    {t:"Numbers can inform the choice, but values decide it", ok:true, why:"“Most people” and “furthest behind” are two ideas of fairness."},
-    {t:"The choice can’t be discussed, because values are private", why:"People discuss values all the time, and give reasons for them."}
+    {t:"The numbers prove that the lessons are the right choice", why:"The numbers show that the lessons reach more people. Whether this is “right” also depends on your values."},
+    {t:"The numbers prove that the tower is the right choice", why:"The numbers can’t prove this. People who choose the tower want to help those who are furthest behind."},
+    {t:"Numbers can inform the choice, but values decide it", ok:true, why:"You can help the most people, or you can help those who are furthest behind. Both are ideas of fairness, and numbers alone can’t choose between them."},
+    {t:"The choice can’t be discussed, because values are private", why:"People talk about their values all the time, and they give reasons for them."}
    ]
   },
   {
@@ -3247,10 +3247,10 @@ ICA.addUnit({
    level:3,
    q:"A report says, “After our lessons, 70% of participants use online banking.” What is the most useful next question?",
    options:[
-    {t:"What did the participants think of the room and the coffee?", why:"It’s nice to know. It isn’t about the claim."},
-    {t:"How many used it before, and how many dropped out?", ok:true, why:"If 65% already used it, or if half left the course, the 70% means something else."},
-    {t:"Which bank has the most participants among its customers?", why:"This may interest the bank, not the program."},
-    {t:"Can the lessons be shorter, so that they cost less?", why:"First find out if they worked."}
+    {t:"What did the participants think of the room and the coffee?", why:"The answer would be nice to know, but it isn’t about the claim."},
+    {t:"How many used it before, and how many dropped out?", ok:true, why:"Maybe 65% already used online banking before the lessons, or half of the people left the course. Then the 70% means something else."},
+    {t:"Which bank has the most participants among its customers?", why:"The bank may want to know this, but it doesn’t help the program."},
+    {t:"Can the lessons be shorter, so that they cost less?", why:"Before you make the lessons shorter, find out if they worked."}
    ]
   }
  ],

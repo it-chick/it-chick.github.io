@@ -89,51 +89,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u23-l1-x1", type:"match", q:"Match each self-restraining principle to what it limited.", pairs:[
-      ["Exclusively defense-oriented policy","Using force only in response to an attack, to the minimum needed","[専守防衛]{せんしゅぼうえい}: a long-standing principle that shaped which weapons Japan bought."],
-      ["Three Non-Nuclear Principles","Possessing, producing or permitting the introduction of nuclear weapons","Stated by Satō Eisaku in 1967 and affirmed by a Diet resolution in 1971."],
-      ["The 1976 guideline","Defense spending above about 1% of GNP","Set by the Miki cabinet and replaced in 1987."],
-      ["Arms-export restrictions of 1967 and 1976","Selling weapons abroad","They amounted to a near-ban until 2014 (Lesson 2)."]
+      ["Exclusively defense-oriented policy","Using force only in response to an attack, to the minimum needed","[専守防衛]{せんしゅぼうえい} is a long-standing principle, and it shaped which weapons Japan bought."],
+      ["Three Non-Nuclear Principles","Possessing, producing or permitting the introduction of nuclear weapons","Satō Eisaku stated the three principles in 1967, and a Diet resolution affirmed them in 1971."],
+      ["The 1976 guideline","Defense spending above about 1% of GNP","The Miki cabinet set this spending guideline, and it was replaced in 1987."],
+      ["Arms-export restrictions of 1967 and 1976","Selling weapons abroad","Together, these restrictions came close to a ban on arms exports until 2014 (Lesson 2)."]
     ]},
     {id:"e4u23-l1-x2", type:"sort", q:"Place each position in Samuels’ map of Japan’s security debate.", buckets:["Normal nationalists","Middle-power internationalists","Neo-autonomists","Pacifists"], items:[
-      {t:"Japan should take a bigger military role, side by side with the United States", b:0, why:"Close to the US and willing to use force: the normal-nationalist corner."},
-      {t:"Japan should keep the alliance but invest mainly in Asian and multilateral diplomacy, with restraint on force", b:1, why:"Close to the US, reluctant on force, multilateral: middle-power internationalists."},
-      {t:"Japan should rearm and rely less on Washington", b:2, why:"Autonomy plus willingness to use force: neo-autonomists."},
-      {t:"Japan should reduce both its military and its dependence on US bases", b:3, why:"Distance from the US and reluctance about force: the pacifist corner."}
+      {t:"Japan should take a bigger military role, side by side with the United States", b:0, why:"Normal nationalists want to stay close to the US, and they’re willing to use force."},
+      {t:"Japan should keep the alliance but invest mainly in Asian and multilateral diplomacy, with restraint on force", b:1, why:"Middle-power internationalists stay close to the US, but they’re reluctant to use force and prefer to work with many countries."},
+      {t:"Japan should rearm and rely less on Washington", b:2, why:"Neo-autonomists want more independence from the US, and they’re willing to use force."},
+      {t:"Japan should reduce both its military and its dependence on US bases", b:3, why:"Pacifists want distance from the US, and they’re reluctant to use force."}
     ]},
     {id:"e4u23-l1-x3", type:"mcq", q:"Which argument is the core of **mercantile realism** (Heginbotham and Samuels, 1998)?", options:[
-      {t:"Japan treated technology and economic strength as central security interests, as well as military power", ok:true, why:"Right: “techno-economic security” is the key idea."},
-      {t:"Japan’s policy follows antimilitarist norms built after defeat", why:"That is the constructivist argument of Katzenstein and Berger."},
-      {t:"Japan acts mainly when the United States pushes it", why:"That is Calder’s “reactive state” argument about gaiatsu."},
-      {t:"Japan should become a normal nation under the UN", why:"That is Ozawa’s policy proposal, not an explanation of past behavior."}
+      {t:"Japan treated technology and economic strength as central security interests, as well as military power", ok:true, why:"Heginbotham and Samuels argue that Japan cared about “techno-economic security”, so technology and economic strength count as security interests too."},
+      {t:"Japan’s policy follows antimilitarist norms built after defeat", why:"Katzenstein and Berger make this argument about norms. They are constructivists."},
+      {t:"Japan acts mainly when the United States pushes it", why:"This is Calder’s “reactive state” argument, which is about gaiatsu."},
+      {t:"Japan should become a normal nation under the UN", why:"Ozawa proposed this as a policy for the future. He wasn’t explaining how Japan had behaved in the past."}
     ]},
     {id:"e4u23-l1-x4", type:"order", q:"Put these steps in Japan’s post-1945 security story in time order.", items:[
-      {t:"The Three Non-Nuclear Principles are stated by Prime Minister Satō", why:"1967; a Diet resolution followed in 1971."},
-      {t:"The Miki cabinet sets the 1% of GNP guideline", why:"1976."},
-      {t:"A study group for Prime Minister Ōhira reports on comprehensive security", why:"1980, after the oil shocks."},
-      {t:"Japan pays about 13 billion dollars toward the Gulf War coalition", why:"1990–91."},
-      {t:"The International Peace Cooperation Act lets the SDF join UN peacekeeping", why:"1992, first in Cambodia."},
-      {t:"Ozawa’s *Blueprint for a New Japan* appears in English", why:"1994; the Japanese original came out in 1993."}
+      {t:"The Three Non-Nuclear Principles are stated by Prime Minister Satō", why:"Satō stated the principles in 1967, and a Diet resolution followed in 1971."},
+      {t:"The Miki cabinet sets the 1% of GNP guideline", why:"The Miki cabinet set the guideline in 1976."},
+      {t:"A study group for Prime Minister Ōhira reports on comprehensive security", why:"The study group reported in 1980, after the oil shocks."},
+      {t:"Japan pays about 13 billion dollars toward the Gulf War coalition", why:"Japan made these payments in 1990–91."},
+      {t:"The International Peace Cooperation Act lets the SDF join UN peacekeeping", why:"The law was passed in 1992, and the SDF’s first UN peacekeeping mission was in Cambodia."},
+      {t:"Ozawa’s *Blueprint for a New Japan* appears in English", why:"The English version came out in 1994, a year after the Japanese original (1993)."}
     ]},
     {id:"e4u23-l1-x5", type:"mcq", q:"Kenji writes: “Japan’s 1980 idea of comprehensive security meant only that the SDF should cover land, sea and air.” What is wrong?", options:[
-      {t:"It went beyond the military, to energy, food and disasters", ok:true, why:"Right: energy, food, economic stability and disaster preparedness, pursued through diplomacy, aid and the alliance. The point was that a resource-poor trading state faces non-military threats too."},
-      {t:"Nothing; that is the definition", why:"The concept was explicitly broader than military coverage."},
-      {t:"The idea came from the United States, not Japan", why:"It came from a Japanese study group set up by Prime Minister Ōhira."},
-      {t:"It was adopted only in 2022", why:"It dates from around 1980; the 2022 documents are much later."}
+      {t:"It went beyond the military, to energy, food and disasters", ok:true, why:"Comprehensive security also covered energy, food, economic stability and disaster preparedness, and Japan pursued it through diplomacy, aid and the alliance. A trading country with few resources faces threats that aren’t military, too."},
+      {t:"Nothing; that is the definition", why:"Kenji’s definition is too narrow. The concept was explicitly broader than military defense."},
+      {t:"The idea came from the United States, not Japan", why:"The idea came from a Japanese study group that Prime Minister Ōhira set up."},
+      {t:"It was adopted only in 2022", why:"The idea dates from around 1980. The 2022 documents came much later."}
     ]},
     {id:"e4u23-l1-x6", type:"spot", q:"A student’s paragraph on the normal-nation debate. Tap each sentence that is **inaccurate or one-sided**.", ask:"is inaccurate or one-sided", parts:[
-      {t:"Ozawa Ichirō argued in 1993 that Japan should become a “normal nation” that takes on international security roles, especially under the UN.", flag:false, why:"Accurate summary of *Blueprint for a New Japan*."},
+      {t:"Ozawa Ichirō argued in 1993 that Japan should become a “normal nation” that takes on international security roles, especially under the UN.", flag:false, why:"This sentence is an accurate summary of *Blueprint for a New Japan*."},
       " ",
-      {t:"Everyone agreed that this was the only reasonable path for Japan.", flag:true, why:"One-sided and wrong. Pacifists, middle-power advocates and neighboring governments objected for different reasons."},
+      {t:"Everyone agreed that this was the only reasonable path for Japan.", flag:true, why:"This sentence is one-sided and wrong. Pacifists, supporters of a middle-power role and neighboring governments all objected, for different reasons."},
       " ",
-      {t:"Soeya Yoshihide later proposed a middle-power strategy as an alternative.", flag:false, why:"Accurate: his 2005 book argued for restraint and multilateralism."},
+      {t:"Soeya Yoshihide later proposed a middle-power strategy as an alternative.", flag:false, why:"This sentence is accurate. In his 2005 book, Soeya argued for restraint and multilateralism."},
       " ",
-      {t:"Japan sent no personnel at all after the Gulf War because the Constitution forbids the SDF to leave Japan.", flag:true, why:"Inaccurate. Minesweepers went to the Gulf in 1991 after the fighting, and peacekeepers went to Cambodia from 1992."}
+      {t:"Japan sent no personnel at all after the Gulf War because the Constitution forbids the SDF to leave Japan.", flag:true, why:"This sentence is inaccurate. Japan sent minesweepers to the Gulf in 1991, after the fighting, and peacekeepers to Cambodia from 1992."}
     ]},
     {id:"e4u23-l1-x7", type:"mcq", q:"Two scholars disagree: one says Japan is remilitarizing fast, the other that change is incremental. What would best move their seminar debate forward?", options:[
-      {t:"Agreeing which indicators count (spending, legal authority, deployments, exports, opinion) and checking each one over time", ok:true, why:"Right: much of the disagreement comes from using different indicators."},
-      {t:"Counting how many newspaper articles use the word “remilitarization”", why:"Word counts measure media framing, not policy change."},
-      {t:"Deciding which scholar is more famous", why:"Reputation is not evidence."},
-      {t:"Looking only at the text of Article 9, which has not changed", why:"The text is unchanged, but interpretation, laws and budgets have changed; one indicator is not enough."}
+      {t:"Agreeing which indicators count (spending, legal authority, deployments, exports, opinion) and checking each one over time", ok:true, why:"The two scholars disagree largely because they look at different indicators. Once they agree on what to count, they can compare the same evidence."},
+      {t:"Counting how many newspaper articles use the word “remilitarization”", why:"Counting a word in newspapers tells you how the media frame the topic, but not whether policy has changed."},
+      {t:"Deciding which scholar is more famous", why:"A scholar can be famous and still be wrong, so reputation isn’t evidence."},
+      {t:"Looking only at the text of Article 9, which has not changed", why:"The text of Article 9 hasn’t changed, but its interpretation, the laws and the budgets have. One indicator isn’t enough."}
     ]},
     {id:"e4u23-l1-x8", type:"explain", q:"For decades a rich Japan stayed militarily light. Compare one realist and one constructivist explanation of this, and say what evidence would help you tell them apart.", size:"3–5 sentences", hint:"Turn each explanation into something you could observe in a specific decision, such as the 1992 peacekeeping law.", model:"Heginbotham and Samuels’ mercantile realism says Japan treated technology and markets as core security interests. It sought techno-economic security as well as weapons. Calder’s reactive-state reading adds that policy moved mainly under outside pressure. Constructivists such as Katzenstein and Berger trace a culture of antimilitarism built after defeat. Oros says leaders keep renegotiating it. To tell these readings apart, I would test a specific decision. If pressure drives policy, change should follow foreign criticism closely. If norms shape it, laws should carry limits that answer fears at home. The 1992 peacekeeping law fits both: pressure explains its timing, antimilitarism its strict limits.", points:["Gives a realist explanation and attributes it (mercantile realism or the reactive state)", "Gives a constructivist explanation and attributes it (a culture of antimilitarism)", "Turns each explanation into something observable", "Tests them on a specific decision, such as the 1992 law", "Avoids a national-character explanation"]}
    ],
@@ -242,46 +242,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u23-l2-x1", type:"order", q:"Put these steps in Japan’s security reforms in time order.", items:[
-      {t:"A National Security Council and Japan’s first National Security Strategy", why:"December 2013."},
-      {t:"Three Principles on Transfer of Defense Equipment and Technology replace the near-ban on exports", why:"April 2014."},
-      {t:"Cabinet decision reinterpreting Article 9 to allow limited collective self-defense", why:"July 1, 2014."},
-      {t:"The Diet passes the Legislation for Peace and Security", why:"September 19, 2015."},
-      {t:"New National Security Strategy, National Defense Strategy and Defense Buildup Program", why:"December 16, 2022."},
-      {t:"The five-categories limit on arms exports is abolished", why:"April 21, 2026."}
+      {t:"A National Security Council and Japan’s first National Security Strategy", why:"Both the council and the strategy date from December 2013."},
+      {t:"Three Principles on Transfer of Defense Equipment and Technology replace the near-ban on exports", why:"The new principles replaced the near-ban in April 2014."},
+      {t:"Cabinet decision reinterpreting Article 9 to allow limited collective self-defense", why:"The cabinet made this decision on July 1, 2014."},
+      {t:"The Diet passes the Legislation for Peace and Security", why:"The Diet passed the legislation on September 19, 2015."},
+      {t:"New National Security Strategy, National Defense Strategy and Defense Buildup Program", why:"The cabinet adopted the three documents on December 16, 2022."},
+      {t:"The five-categories limit on arms exports is abolished", why:"The five-categories limit was abolished on April 21, 2026."}
     ]},
     {id:"e4u23-l2-x2", type:"sort", q:"Under the 2015 legislation, which situation does each scenario most likely fall into? (Real decisions depend on the government’s assessment at the time.)", buckets:["Armed attack on Japan","Survival-threatening situation","Important influence situation"], items:[
-      {t:"Missiles strike Japanese cities", b:0, why:"A direct armed attack on Japan: individual self-defense."},
-      {t:"A US warship defending Japan near its waters is attacked, and the government judges that Japan’s survival is threatened", b:1, why:"An attack on a close partner that meets the three conditions: limited collective self-defense."},
-      {t:"A regional crisis far from Japan where the SDF supplies fuel to US forces but does not fight", b:2, why:"Logistic support without combat fits an important influence situation."},
-      {t:"Enemy forces land on a remote Japanese island", b:0, why:"An attack on Japanese territory."}
+      {t:"Missiles strike Japanese cities", b:0, why:"Missiles on Japanese cities are a direct armed attack on Japan, so individual self-defense applies."},
+      {t:"A US warship defending Japan near its waters is attacked, and the government judges that Japan’s survival is threatened", b:1, why:"A close partner is attacked and the three conditions are met, so Japan may use limited collective self-defense."},
+      {t:"A regional crisis far from Japan where the SDF supplies fuel to US forces but does not fight", b:2, why:"The SDF gives logistic support but doesn’t fight, which fits an important influence situation."},
+      {t:"Enemy forces land on a remote Japanese island", b:0, why:"The island is Japanese territory, so a landing there is an attack on Japan."}
     ]},
     {id:"e4u23-l2-x3", type:"mcq", q:"Which statement about **counterstrike capabilities** matches how the government itself describes them in the 2022 documents?", options:[
-      {t:"Strikes only after an armed attack, excluding pre-emptive ones", ok:true, why:"Right: strikes on an opponent’s territory after an armed attack, under the three new conditions, at the minimum necessary. That is how the documents frame them; critics dispute whether the line holds in practice."},
-      {t:"They allow Japan to strike first whenever it expects an attack soon", why:"The government explicitly says they exclude pre-emptive strikes."},
-      {t:"They are nuclear weapons for deterrence", why:"They rely on conventional stand-off missiles; the Three Non-Nuclear Principles remain."},
-      {t:"They are cyber tools only", why:"They are mainly missile capabilities, such as Type-12 upgrades and Tomahawks."}
+      {t:"Strikes only after an armed attack, excluding pre-emptive ones", ok:true, why:"The documents describe strikes on an opponent’s territory after an armed attack, under the three new conditions and at the minimum necessary. Critics dispute whether this line holds in practice."},
+      {t:"They allow Japan to strike first whenever it expects an attack soon", why:"The government explicitly says that counterstrike capabilities exclude pre-emptive strikes."},
+      {t:"They are nuclear weapons for deterrence", why:"Counterstrike capabilities rely on conventional stand-off missiles, and the Three Non-Nuclear Principles remain in place."},
+      {t:"They are cyber tools only", why:"Counterstrike capabilities are mainly missiles, such as upgraded Type-12s and Tomahawks."}
     ]},
-    {id:"e4u23-l2-x4", type:"number", q:"Defense Minister Koizumi said in December 2025 that the fiscal 2025 initial budget for defense and related spending was about 9.9 trillion yen. He said that with the supplementary budget the total would be about 11 trillion yen. The government counts this level as 2% of GDP. Roughly how many trillion yen did the supplementary budget add?", answer:1.1, tol:0.15, unit:"trillion yen", why:"11 − 9.9 = 1.1 trillion yen, which matches the reported size of the supplementary addition (about 1.1 trillion yen).", wrongs:[{v:20.9, tol:0.5, why:"You added the two figures instead of subtracting."},{v:2, tol:0.1, why:"2 is the target percentage of GDP, not an amount in yen."}]},
+    {id:"e4u23-l2-x4", type:"number", q:"Defense Minister Koizumi said in December 2025 that the fiscal 2025 initial budget for defense and related spending was about 9.9 trillion yen. He said that with the supplementary budget the total would be about 11 trillion yen. The government counts this level as 2% of GDP. Roughly how many trillion yen did the supplementary budget add?", answer:1.1, tol:0.15, unit:"trillion yen", why:"Subtract the initial budget from the total: 11 − 9.9 = 1.1 trillion yen. This matches the reported size of the supplementary addition (about 1.1 trillion yen).", wrongs:[{v:20.9, tol:0.5, why:"You added the two figures. The total of 11 trillion already includes the initial budget, so subtract."},{v:2, tol:0.1, why:"The 2 in the question is a percentage of GDP, not an amount in yen."}]},
     {id:"e4u23-l2-x5", type:"match", q:"Match each Japanese term to its usual English translation.", pairs:[
-      ["[存立危機事態]{そんりつききじたい}","Survival-threatening situation","The trigger for limited collective self-defense."],
-      ["[反撃能力]{はんげきのうりょく}","Counterstrike capability","The government’s 2022 term; older debates spoke of “enemy base strike capability”."],
-      ["[積極的平和主義]{せっきょくてきへいわしゅぎ}","Proactive Contribution to Peace","The slogan of the 2013 strategy."],
-      ["[安保三文書]{あんぽさんぶんしょ}","The three security documents","The NSS, NDS and Defense Buildup Program of 2022."]
+      ["[存立危機事態]{そんりつききじたい}","Survival-threatening situation","A “survival-threatening situation” is what allows Japan to use limited collective self-defense."],
+      ["[反撃能力]{はんげきのうりょく}","Counterstrike capability","The government introduced this term in 2022. Older debates spoke of “enemy base strike capability”."],
+      ["[積極的平和主義]{せっきょくてきへいわしゅぎ}","Proactive Contribution to Peace","This phrase was the slogan of the 2013 strategy."],
+      ["[安保三文書]{あんぽさんぶんしょ}","The three security documents","The three documents are the NSS, the NDS and the Defense Buildup Program of 2022."]
     ]},
     {id:"e4u23-l2-x6", type:"mcq", q:"Ana writes in November 2026: “Japan’s new National Security Strategy, adopted this year, says…”. What should she check first?", options:[
-      {t:"Whether a revised strategy has actually been adopted by the cabinet, and its exact date and wording", ok:true, why:"Right. In 2026 the government announced an early revision, and an expert panel was due to report in the autumn. Announced is not adopted, so she must find the document and date it."},
-      {t:"Nothing: a revision was announced, so it exists", why:"Announcements and party proposals are not the strategy. Quote only documents you can find and date."},
-      {t:"Whether the 2013 strategy still applies", why:"The 2013 strategy was replaced in December 2022."},
-      {t:"Whether the Diet voted on it", why:"Security strategies are cabinet decisions, not laws; check the cabinet decision and its date."}
+      {t:"Whether a revised strategy has actually been adopted by the cabinet, and its exact date and wording", ok:true, why:"In 2026 the government announced an early revision, and an expert panel was due to report in the autumn. An announced strategy may not be adopted yet, so Ana needs to find the document and its date."},
+      {t:"Nothing: a revision was announced, so it exists", why:"An announcement or a party proposal isn’t the strategy itself. Ana should quote only documents that she can find and date."},
+      {t:"Whether the 2013 strategy still applies", why:"The 2013 strategy was already replaced in December 2022, so this check wouldn’t help Ana."},
+      {t:"Whether the Diet voted on it", why:"The cabinet decides on security strategies, and they aren’t laws. Ana should check the cabinet decision and its date."}
     ]},
     {id:"e4u23-l2-x7", type:"spot", q:"A news summary of the April 2026 export change. Tap each sentence that is **inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"On April 21, 2026, Japan abolished the rule limiting exports of finished equipment to five categories.", flag:false, why:"Accurate: the Ministry of Defense’s 2026 white paper records the abolition of the “five categories” in April 2026."},
+      {t:"On April 21, 2026, Japan abolished the rule limiting exports of finished equipment to five categories.", flag:false, why:"This sentence is accurate. The Ministry of Defense’s 2026 white paper records that the “five categories” were abolished in April 2026."},
       " ",
-      {t:"Japan may now sell weapons to any country that asks.", flag:true, why:"Inaccurate. Lethal exports are limited to the countries with a defense equipment and technology transfer agreement with Japan (17 at the time)."},
+      {t:"Japan may now sell weapons to any country that asks.", flag:true, why:"This sentence is inaccurate. Japan can export lethal weapons only to countries that have a defense equipment and technology transfer agreement with it (17 at the time)."},
       " ",
-      {t:"Each export still needs approval by the National Security Council.", flag:false, why:"Accurate: screening case by case remains."},
+      {t:"Each export still needs approval by the National Security Council.", flag:false, why:"This sentence is accurate. Exports are still screened case by case."},
       " ",
-      {t:"Japan will now export lethal weapons to countries at war as a matter of course.", flag:true, why:"Inaccurate. In principle Japan does not export lethal weapons to countries at war."}
+      {t:"Japan will now export lethal weapons to countries at war as a matter of course.", flag:true, why:"This sentence is inaccurate. In principle, Japan doesn’t export lethal weapons to countries at war."}
     ]},
     {id:"e4u23-l2-x8", type:"explain", q:"A classmate writes: “Since 2014 Japan has full collective self-defense, like any other US ally.” Explain what is wrong with this sentence. Then give one argument for and one against the change, attributing each.", size:"3–5 sentences", hint:"Look at the three new conditions in the 2014 cabinet decision.", model:"Earlier governments held that Japan has the right of collective self-defense under the UN Charter, but that Article 9 does not allow Japan to use that right. The 2014 cabinet decision allowed force only under three conditions. First, there is an attack on Japan, or on a country in a close relationship with Japan that threatens Japan’s survival and clearly endangers people’s basic rights. Second, there is no other appropriate means. Third, force stays at the minimum necessary. So the right is limited, not full. Prime Minister Abe argued that the change was needed to protect lives and deter war. Critics, including three constitutional scholars at a Diet committee in 2015, called the bills unconstitutional.", points:["Explains the earlier view: Japan had the right but could not exercise it", "Gives the three conditions, or their core: a threat to Japan’s survival, no other means, minimum force", "Concludes that the right is limited, not full", "Gives the government’s argument and attributes it", "Gives a critics’ argument and attributes it"]}
    ],
@@ -373,48 +373,48 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u23-l3-x1", type:"number", q:"Okinawa has about 0.6% of Japan’s land and about 70% of the area of facilities used exclusively by US forces in Japan. How many times its “proportional share” (the share it would host if the bases were spread evenly by land area) is that?", answer:117, tol:5, unit:"times", why:"70 ÷ 0.6 ≈ 117. If bases were spread evenly by land area, Okinawa would host about 0.6% of them; it hosts over a hundred times that. This is the figure behind the prefecture’s argument about an unequal burden.", wrongs:[{v:69.4, tol:0.6, why:"You subtracted (70 − 0.6). The question asks for a ratio."},{v:0.0086, tol:0.002, why:"You divided the wrong way around (0.6 ÷ 70)."}]},
+    {id:"e4u23-l3-x1", type:"number", q:"Okinawa has about 0.6% of Japan’s land and about 70% of the area of facilities used exclusively by US forces in Japan. How many times its “proportional share” (the share it would host if the bases were spread evenly by land area) is that?", answer:117, tol:5, unit:"times", why:"Divide the two shares: 70 ÷ 0.6 ≈ 117. If the bases were spread evenly by land area, Okinawa would host about 0.6% of them, but it hosts over a hundred times that. The prefecture uses this figure to argue that the burden is unequal.", wrongs:[{v:69.4, tol:0.6, why:"You subtracted (70 − 0.6). The question asks how many times bigger one share is, so you need a ratio."},{v:0.0086, tol:0.002, why:"You divided the wrong way around (0.6 ÷ 70)."}]},
     {id:"e4u23-l3-x2", type:"sort", q:"Attribute each argument about the Henoko plan to the side that usually makes it.", buckets:["National government","Okinawa Prefecture under Onaga and Tamaki"], items:[
-      {t:"Henoko is the only solution for removing the danger of Futenma", b:0, why:"The government’s long-standing phrase."},
-      {t:"Okinawa already carries a hugely unequal share of the bases", b:1, why:"The prefecture’s core argument (0.6% of land, about 70% of exclusive-use area)."},
-      {t:"The Marines’ location matters for deterrence in the region", b:0, why:"The government’s strategic argument."},
-      {t:"Voters rejected the landfill in the 2019 referendum", b:1, why:"72.15% opposed it, though the vote was not binding."},
-      {t:"Reclamation threatens dugong habitat and coral in Oura Bay", b:1, why:"An environmental argument the prefecture raised with both governments."}
+      {t:"Henoko is the only solution for removing the danger of Futenma", b:0, why:"The national government has used this phrase for a long time."},
+      {t:"Okinawa already carries a hugely unequal share of the bases", b:1, why:"This is the prefecture’s main argument: Okinawa has 0.6% of the land and about 70% of the exclusive-use area."},
+      {t:"The Marines’ location matters for deterrence in the region", b:0, why:"The national government uses this strategic argument for keeping the Marines in Okinawa."},
+      {t:"Voters rejected the landfill in the 2019 referendum", b:1, why:"The prefecture points out that 72.15% of voters opposed the landfill, though the vote wasn’t binding."},
+      {t:"Reclamation threatens dugong habitat and coral in Oura Bay", b:1, why:"The prefecture raised this environmental argument with both governments."}
     ]},
     {id:"e4u23-l3-x3", type:"mcq", q:"Hana reads that Japan’s host-nation support is called [思いやり予算]{おもいやりよさん}. What is it?", options:[
-      {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Right: set since 1987 in Special Measures Agreements, usually for five years. The current agreement, for fiscal 2022–2026, totals 1,055.1 billion yen."},
-      {t:"US payments to Okinawa’s landowners for renting base land", why:"Host-nation support is paid by Japan, the host."},
-      {t:"Japan’s aid budget for Asia", why:"That is ODA, a different budget."},
-      {t:"A fund for victims of base accidents", why:"Compensation exists but is not what the term means."}
+      {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Japan has made these payments under Special Measures Agreements since 1987, usually for five years at a time. The current agreement, for fiscal 2022–2026, totals 1,055.1 billion yen."},
+      {t:"US payments to Okinawa’s landowners for renting base land", why:"Japan is the host here, so Japan is the one that pays host-nation support."},
+      {t:"Japan’s aid budget for Asia", why:"Japan’s aid is called ODA, and it has a different budget."},
+      {t:"A fund for victims of base accidents", why:"Victims can get compensation, but the term doesn’t refer to it."}
     ]},
     {id:"e4u23-l3-x4", type:"order", q:"Put these steps in Japan’s Indo-Pacific policy in time order.", items:[
-      {t:"Abe’s “confluence of the two seas” speech in India", why:"August 2007."},
-      {t:"Abe launches the Free and Open Indo-Pacific at TICAD VI in Nairobi", why:"August 2016."},
-      {t:"ASEAN adopts its own Outlook on the Indo-Pacific", why:"2019."},
-      {t:"Kishida announces the “new plan” for FOIP in New Delhi", why:"March 20, 2023."},
-      {t:"The Japan–Philippines Reciprocal Access Agreement enters into force", why:"September 11, 2025."},
-      {t:"Takaichi presents the updated FOIP in Hanoi", why:"May 2, 2026."}
+      {t:"Abe’s “confluence of the two seas” speech in India", why:"Abe gave this speech in August 2007."},
+      {t:"Abe launches the Free and Open Indo-Pacific at TICAD VI in Nairobi", why:"Abe launched the Free and Open Indo-Pacific in August 2016."},
+      {t:"ASEAN adopts its own Outlook on the Indo-Pacific", why:"ASEAN adopted its Outlook in 2019."},
+      {t:"Kishida announces the “new plan” for FOIP in New Delhi", why:"Kishida announced the new plan on March 20, 2023."},
+      {t:"The Japan–Philippines Reciprocal Access Agreement enters into force", why:"The agreement entered into force on September 11, 2025."},
+      {t:"Takaichi presents the updated FOIP in Hanoi", why:"Takaichi presented the updated FOIP on May 2, 2026."}
     ]},
     {id:"e4u23-l3-x5", type:"match", q:"Match each instrument to what it does.", pairs:[
-      ["Reciprocal Access Agreement","Sets the legal rules for one side’s forces visiting the other for training and exercises","Japan’s include those with Australia, the UK and the Philippines."],
-      ["Official Security Assistance","Grants equipment such as coastal radars to partners’ armed forces","Created in April 2023, separate from ODA."],
-      ["Special Measures Agreement","Fixes Japan’s payments for US forces for several years","Usually five; the current one ends in March 2027."],
-      ["Economic Security Promotion Act","Secures supply chains, infrastructure, technologies and sensitive patents","Passed in May 2022."]
+      ["Reciprocal Access Agreement","Sets the legal rules for one side’s forces visiting the other for training and exercises","Japan has Reciprocal Access Agreements with Australia, the UK and the Philippines, among others."],
+      ["Official Security Assistance","Grants equipment such as coastal radars to partners’ armed forces","Japan created Official Security Assistance in April 2023 and keeps it separate from ODA."],
+      ["Special Measures Agreement","Fixes Japan’s payments for US forces for several years","These agreements usually last five years, and the current one ends in March 2027."],
+      ["Economic Security Promotion Act","Secures supply chains, infrastructure, technologies and sensitive patents","The Diet passed this law in May 2022."]
     ]},
     {id:"e4u23-l3-x6", type:"mcq", q:"Which description of Japan’s ties with Australia and the Philippines is accurate as of November 2026?", options:[
-      {t:"Security partnerships, but not mutual defense treaties", ok:true, why:"Right: access agreements and defense cooperation. Japan’s only treaty ally is the United States."},
-      {t:"Japan has mutual defense treaties with both", why:"Neither RAA contains a mutual defense commitment."},
-      {t:"They are trade agreements only", why:"They include training, access and equipment cooperation."},
-      {t:"Japan has stationed permanent military bases in both countries", why:"RAAs cover visits for training and exercises, not permanent bases."}
+      {t:"Security partnerships, but not mutual defense treaties", ok:true, why:"Japan has access agreements and defense cooperation with both countries, but its only treaty ally is the United States."},
+      {t:"Japan has mutual defense treaties with both", why:"Japan has an RAA with each country, but neither one contains a promise to defend each other."},
+      {t:"They are trade agreements only", why:"The ties go beyond trade. They include training, access and cooperation on equipment."},
+      {t:"Japan has stationed permanent military bases in both countries", why:"The RAAs cover visits for training and exercises, not permanent bases."}
     ]},
     {id:"e4u23-l3-x7", type:"spot", q:"A blog post about Okinawa, written in October 2026. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
-      {t:"Okinawa hosts about 70% of the area used exclusively by US forces in Japan on about 0.6% of the land.", flag:false, why:"Accurate (Ministry of Defense and prefecture figures)."},
+      {t:"Okinawa hosts about 70% of the area used exclusively by US forces in Japan on about 0.6% of the land.", flag:false, why:"This sentence is accurate. The figures come from the Ministry of Defense and the prefecture."},
       " ",
-      {t:"All Okinawans want every base closed tomorrow.", flag:true, why:"A sweeping claim. Residents are divided; some depend on base-related jobs and rents, and the 2026 campaign focused largely on the economy."},
+      {t:"All Okinawans want every base closed tomorrow.", flag:true, why:"This sentence claims far too much. Residents are divided, some depend on jobs and rents from the bases, and the 2026 campaign focused largely on the economy."},
       " ",
-      {t:"In 2019, 72.15% of referendum voters opposed the Henoko landfill.", flag:false, why:"Accurate; the vote was not binding."},
+      {t:"In 2019, 72.15% of referendum voters opposed the Henoko landfill.", flag:false, why:"This sentence is accurate, although the vote wasn’t binding."},
       " ",
-      {t:"The September 2026 election was won by Tamaki Denny for a third term.", flag:true, why:"Inaccurate. Koja Genta, backed by the LDP, defeated Tamaki on September 13, 2026, and accepts the relocation plan."}
+      {t:"The September 2026 election was won by Tamaki Denny for a third term.", flag:true, why:"This sentence is inaccurate. Koja Genta, backed by the LDP, defeated Tamaki on September 13, 2026. Koja accepts the relocation plan."}
     ]},
     {id:"e4u23-l3-x8", type:"explain", q:"Explain why moving Futenma air station to Henoko is contested. Give the national government’s and the prefectural governments’ positions, and explain why Okinawa’s residents should not be described as one bloc.", size:"3–5 sentences", hint:"Start with Okinawa’s share of land and of US-only facilities. Then attribute each position.", model:"Okinawa makes up about 0.6% of Japan’s land but hosts about 70% of the area of facilities used only by US forces. In 1996 the two governments agreed to return Futenma once a replacement was built. The plan became a new facility at Henoko, also in Okinawa. The national government calls Henoko “the only solution”. It removes Futenma’s danger to a crowded city while keeping Marines in a strategic place. Governors Onaga and Tamaki opposed it. They cited the prefecture’s burden, the environment and local democracy. But residents are divided. In 2026 voters elected Koja Genta, who campaigned mainly on incomes and accepts the plan.", points:["Gives Okinawa’s share of land and of US-only facilities", "States the national government’s position and attributes it", "States the opposing prefectural position and attributes it", "Explains that residents hold different views, for example over jobs or the 2026 election", "Uses neutral wording, without loaded words in the writer’s own voice"]}
    ],
@@ -499,51 +499,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u23-l4-x1", type:"match", q:"Match each disputed island group to the government that administers it (as of November 2026).", pairs:[
-      ["Northern Territories / Southern Kurils","Russia","Administered by the Soviet Union from 1945, then Russia; claimed by Japan."],
-      ["Takeshima / Dokdo","South Korea","Claimed by Japan; South Korea says there is no dispute."],
-      ["Senkaku / Diaoyu / Diaoyutai","Japan","Claimed by the PRC and by the authorities in Taiwan; Japan says there is no dispute."]
+      ["Northern Territories / Southern Kurils","Russia","The Soviet Union administered these islands from 1945, and Russia does today. Japan claims them."],
+      ["Takeshima / Dokdo","South Korea","South Korea administers the islands and says there is no dispute. Japan claims them."],
+      ["Senkaku / Diaoyu / Diaoyutai","Japan","Japan administers the islands and says there is no dispute. The PRC and the authorities in Taiwan claim them."]
     ]},
     {id:"e4u23-l4-x2", type:"sort", q:"Attribute each argument about the Senkaku/Diaoyu Islands to the government that makes it.", buckets:["Japan’s government","The PRC’s government"], items:[
-      {t:"The islands were terra nullius when incorporated in 1895", b:0, why:"Japan’s core legal argument."},
-      {t:"Records from the Ming dynasty, such as an envoy’s account of 1534, show the islands were Chinese", b:1, why:"Made in the 2012 white paper."},
-      {t:"China and Taiwan began to claim the islands only in the 1970s, after a 1968 survey pointed to possible oil", b:0, why:"Japan’s argument about the timing of the claims."},
-      {t:"The Cairo and Potsdam declarations required their return", b:1, why:"China’s argument linking the islands to Taiwan."},
-      {t:"Leaders reached an understanding in the 1970s to leave the issue for later", b:1, why:"China’s claim; Japan’s Foreign Ministry denies any agreement to “shelve” it."}
+      {t:"The islands were terra nullius when incorporated in 1895", b:0, why:"Japan’s main legal argument is that the islands belonged to nobody (terra nullius) in 1895."},
+      {t:"Records from the Ming dynasty, such as an envoy’s account of 1534, show the islands were Chinese", b:1, why:"The PRC made this argument in its 2012 white paper."},
+      {t:"China and Taiwan began to claim the islands only in the 1970s, after a 1968 survey pointed to possible oil", b:0, why:"Japan uses this argument to question the timing of the claims."},
+      {t:"The Cairo and Potsdam declarations required their return", b:1, why:"China uses these declarations to link the islands to the return of Taiwan."},
+      {t:"Leaders reached an understanding in the 1970s to leave the issue for later", b:1, why:"China says that this understanding existed. Japan’s Foreign Ministry denies any agreement to “shelve” the issue."}
     ]},
     {id:"e4u23-l4-x3", type:"order", q:"Put these steps in Japan–China relations in time order.", items:[
-      {t:"Joint Communiqué normalizes relations", why:"September 29, 1972."},
-      {t:"Treaty of Peace and Friendship", why:"1978."},
-      {t:"Agreement on a “mutually beneficial relationship based on common strategic interests”", why:"Codified in 2008."},
-      {t:"Japan buys three of the Senkaku Islands from a private owner", why:"2012."},
-      {t:"China declares an air defense identification zone over the East China Sea", why:"2013."},
-      {t:"Prime Minister Takaichi’s Diet remarks on a Taiwan contingency", why:"November 7, 2025."}
+      {t:"Joint Communiqué normalizes relations", why:"The Joint Communiqué dates from September 29, 1972."},
+      {t:"Treaty of Peace and Friendship", why:"The two countries signed the treaty in 1978."},
+      {t:"Agreement on a “mutually beneficial relationship based on common strategic interests”", why:"This agreement was put in writing in 2008."},
+      {t:"Japan buys three of the Senkaku Islands from a private owner", why:"Japan bought the three islands in 2012."},
+      {t:"China declares an air defense identification zone over the East China Sea", why:"China declared the zone in 2013."},
+      {t:"Prime Minister Takaichi’s Diet remarks on a Taiwan contingency", why:"Takaichi made these remarks on November 7, 2025."}
     ]},
     {id:"e4u23-l4-x4", type:"mcq", q:"What did South Korea’s 2023 third-party compensation plan provide?", options:[
-      {t:"A Korean foundation would pay, so Japanese firms would not", ok:true, why:"Right: a Korean government-backed foundation would pay the plaintiffs from voluntary donations. Critics objected that Japanese firms did not contribute; supporters said it unblocked relations."},
-      {t:"Japan’s government would pay all victims directly from its budget", why:"Japan holds that the 1965 agreement settled claims; it did not pay under the plan."},
-      {t:"The Japanese firms would pay under court order", why:"The plan was designed so they would not have to."},
-      {t:"The 1965 treaty would be canceled", why:"The treaty remains in force."}
+      {t:"A Korean foundation would pay, so Japanese firms would not", ok:true, why:"A foundation backed by the Korean government would pay the plaintiffs from voluntary donations. Critics objected that Japanese firms didn’t contribute, while supporters said the plan got relations moving again."},
+      {t:"Japan’s government would pay all victims directly from its budget", why:"Japan holds that the 1965 agreement settled the claims, and it didn’t pay under the plan."},
+      {t:"The Japanese firms would pay under court order", why:"The plan was designed so that the Japanese firms wouldn’t have to pay."},
+      {t:"The 1965 treaty would be canceled", why:"The plan didn’t cancel the 1965 treaty, which remains in force."}
     ]},
     {id:"e4u23-l4-x5", type:"mcq", q:"Which statement about the abduction issue matches the official record?", options:[
-      {t:"Japan names 17 abductees, five of whom returned in 2002", ok:true, why:"Right, according to Japan’s Headquarters for the Abduction Issue: five returned in October 2002, and Japan rejects North Korea’s claim that the issue is resolved."},
-      {t:"All abductees have returned", why:"Only five returned (with family members later); Japan says the others’ fate is unknown."},
-      {t:"North Korea has always denied any abductions", why:"Kim Jong Il admitted them at the 2002 summit."},
-      {t:"Japan and North Korea established diplomatic relations in 2002", why:"They have no diplomatic relations."}
+      {t:"Japan names 17 abductees, five of whom returned in 2002", ok:true, why:"Japan’s Headquarters for the Abduction Issue says that five of the 17 returned in October 2002. Japan rejects North Korea’s claim that the issue is resolved."},
+      {t:"All abductees have returned", why:"Only five abductees returned, and family members followed later. Japan says that the fate of the others is unknown."},
+      {t:"North Korea has always denied any abductions", why:"Kim Jong Il admitted the abductions at the 2002 summit."},
+      {t:"Japan and North Korea established diplomatic relations in 2002", why:"Japan and North Korea held a summit in 2002, but they have no diplomatic relations."}
     ]},
     {id:"e4u23-l4-x6", type:"spot", q:"A draft paragraph on Japan–Russia relations. Tap each sentence that is **inaccurate or takes a side**.", ask:"is inaccurate or takes a side", parts:[
-      {t:"In the 1956 Joint Declaration the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty.", flag:false, why:"Accurate."},
+      {t:"In the 1956 Joint Declaration the Soviet Union agreed to hand over Habomai and Shikotan after a peace treaty.", flag:false, why:"This sentence is accurate. It reports what the 1956 declaration says and doesn’t take a side."},
       " ",
-      {t:"The Southern Kurils are obviously Russian, and Japan should accept that.", flag:true, why:"Takes Russia’s side and uses only one name. Use both names and attribute each position."},
+      {t:"The Southern Kurils are obviously Russian, and Japan should accept that.", flag:true, why:"This sentence takes Russia’s side and uses only one name for the islands. Use both names, and say which government holds which position."},
       " ",
-      {t:"Russia announced in March 2022 that it would not continue peace treaty talks, citing Japan’s sanctions.", flag:false, why:"Accurate: statement of March 21, 2022."},
+      {t:"Russia announced in March 2022 that it would not continue peace treaty talks, citing Japan’s sanctions.", flag:false, why:"This sentence is accurate. Russia made the statement on March 21, 2022."},
       " ",
-      {t:"Japan and Russia signed a peace treaty in 2018 in Singapore.", flag:true, why:"Inaccurate. In 2018 Abe and Putin agreed only to speed up talks; no treaty has been signed."}
+      {t:"Japan and Russia signed a peace treaty in 2018 in Singapore.", flag:true, why:"This sentence is inaccurate. In 2018 Abe and Putin agreed only to speed up the talks, and no treaty has been signed."}
     ]},
     {id:"e4u23-l4-x7", type:"mcq", q:"Tomás writes that “interdependence keeps Japan–China relations calm”. Which evidence from 2025–26 most challenges his claim?", options:[
-      {t:"China used travel, seafood and rare-earth measures in the dispute", ok:true, why:"Right: after a political dispute in November 2025, China used travel advisories, seafood suspensions and rare-earth restrictions. Economic ties became a form of pressure. A liberal might reply that both sides still avoided escalation to force."},
-      {t:"Japan and China both signed RCEP in 2020, deepening their trade ties", why:"That supports, rather than challenges, the interdependence story."},
-      {t:"The 1978 treaty is still in force", why:"Its survival says little about whether interdependence calms tension."},
-      {t:"Japanese firms still invest in China", why:"That is evidence of continued interdependence, not of its limits."}
+      {t:"China used travel, seafood and rare-earth measures in the dispute", ok:true, why:"After a political dispute in November 2025, China used travel advisories, seafood suspensions and rare-earth restrictions, so economic ties became a way to apply pressure. A liberal might reply that both sides still avoided the use of force."},
+      {t:"Japan and China both signed RCEP in 2020, deepening their trade ties", why:"A trade agreement that deepens ties supports the interdependence story, so it doesn’t challenge Tomás."},
+      {t:"The 1978 treaty is still in force", why:"A treaty can stay in force while relations are tense, so this says little about whether interdependence keeps things calm."},
+      {t:"Japanese firms still invest in China", why:"Continued investment shows that the two economies still depend on each other. It doesn’t show the limits of interdependence."}
     ]},
     {id:"e4u23-l4-x8", type:"explain", q:"Explain why a seminar paper on the islands that Japan calls the Senkakus should use all three names and attribute every claim. Then state Japan’s and the PRC’s positions in one neutral sentence each.", size:"3–5 sentences", hint:"A single name already takes a side. Separate facts both sides cite from the disputed legal claim.", model:"A single name already takes a side, because each government uses its own: Senkaku (Japan), Diaoyu (the PRC) and Diaoyutai (Taiwan). So I give all three on first mention and say that Japan administers the islands. I also separate facts both sides cite, such as Japan’s cabinet decision of January 14, 1895, from the disputed legal claim, such as whether the islands were unclaimed. Japan’s government says it incorporated the islands in 1895 after surveys showed they were unclaimed. The PRC’s government says Japan took them during the 1894–95 war and that they should have been returned after 1945.", points:["Explains that one name alone takes a side", "Gives all three names and says who administers the islands", "Separates facts both sides cite from disputed claims", "States Japan’s position, attributed to its government", "States the PRC’s position, attributed to its government"]}
    ],
@@ -648,48 +648,48 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u23-l5-x1", type:"number", q:"In 2025 Japan’s ODA was about 16.2 billion US dollars, equal to 0.35% of its gross national income (GNI). Roughly how much ODA, in billions of dollars, would Japan need to give to reach the UN target of 0.7% of GNI, with GNI unchanged?", answer:32.4, tol:1, unit:"billion US dollars", why:"0.7 is twice 0.35, so Japan would need about twice as much: 16.2 × 2 ≈ 32.4 billion dollars.", wrongs:[{v:0.35, tol:0.05, why:"That is the gap in percentage points (0.7 − 0.35), not an amount of money."},{v:8.1, tol:0.5, why:"You halved the figure instead of doubling it: reaching a higher share means giving more."}]},
+    {id:"e4u23-l5-x1", type:"number", q:"In 2025 Japan’s ODA was about 16.2 billion US dollars, equal to 0.35% of its gross national income (GNI). Roughly how much ODA, in billions of dollars, would Japan need to give to reach the UN target of 0.7% of GNI, with GNI unchanged?", answer:32.4, tol:1, unit:"billion US dollars", why:"The target of 0.7% is twice 0.35%, so Japan would need to give about twice as much: 16.2 × 2 ≈ 32.4 billion dollars.", wrongs:[{v:0.35, tol:0.05, why:"You found the gap in percentage points (0.7 − 0.35). The question asks for an amount of money."},{v:8.1, tol:0.5, why:"You halved the figure, but a higher share means giving more, so double it."}]},
     {id:"e4u23-l5-x2", type:"sort", q:"Which channel would Japan normally use for each? (Real cases depend on the decisions taken.)", buckets:["Development cooperation (ODA)","Official Security Assistance","Defense equipment transfer"], items:[
-      {t:"A loan to build an urban railway", b:0, why:"Classic infrastructure aid for a partner government."},
-      {t:"Patrol vessels for a partner’s civilian coast guard", b:0, why:"Coast guards are civilian agencies, so ODA can fund them; Japan has supplied such vessels with aid loans."},
-      {t:"Coastal radar for a partner’s navy, given as a grant", b:1, why:"Grants to armed forces go through OSA, not ODA."},
-      {t:"Frigates built for Australia’s navy under a government deal", b:2, why:"A defense export to a country with a transfer agreement, screened under the Three Principles."},
-      {t:"A health program in rural clinics", b:0, why:"Human-security-type aid through ODA."}
+      {t:"A loan to build an urban railway", b:0, why:"A loan for a railway helps a partner government build infrastructure, and that’s a classic use of ODA."},
+      {t:"Patrol vessels for a partner’s civilian coast guard", b:0, why:"Coast guards are civilian agencies, so ODA can fund them. Japan has supplied vessels like these with aid loans."},
+      {t:"Coastal radar for a partner’s navy, given as a grant", b:1, why:"The radar goes to a navy, and grants to armed forces go through OSA, not ODA."},
+      {t:"Frigates built for Australia’s navy under a government deal", b:2, why:"The frigates are a defense export to a country with a transfer agreement, so the deal is screened under the Three Principles."},
+      {t:"A health program in rural clinics", b:0, why:"Rural clinics improve people’s everyday safety and health. ODA pays for this kind of human-security aid."}
     ]},
     {id:"e4u23-l5-x3", type:"mcq", q:"Which of these is **not** one of the four basic policies of the 2023 Development Cooperation Charter?", options:[
-      {t:"Providing weapons to partners’ armed forces through ODA", ok:true, why:"Right: the Charter keeps ODA non-military; security assistance runs through the separate OSA."},
-      {t:"Contribution to peace and prosperity", why:"This is the first basic policy."},
-      {t:"Human security in the new era", why:"This is one of the four."},
-      {t:"Co-creation of social values through dialogue and collaboration with developing countries", why:"This is one of the four."}
+      {t:"Providing weapons to partners’ armed forces through ODA", ok:true, why:"The Charter keeps ODA non-military. Security assistance runs through a separate program, OSA."},
+      {t:"Contribution to peace and prosperity", why:"Contribution to peace and prosperity is the first of the four basic policies."},
+      {t:"Human security in the new era", why:"Human security in the new era is one of the four basic policies."},
+      {t:"Co-creation of social values through dialogue and collaboration with developing countries", why:"Co-creating social values with developing countries is one of the four basic policies."}
     ]},
     {id:"e4u23-l5-x4", type:"match", q:"Match each item to what it is.", pairs:[
-      ["TICAD","Japan’s summit-level forum on African development, co-organized with the UN, UNDP, the World Bank and the AU Commission","First held in 1993; TICAD 9 met in August 2025."],
-      ["G4","Brazil, Germany, India and Japan, seeking permanent Security Council seats","They back one another’s bids (Unit 9)."],
-      ["CPTPP","The trade agreement Japan led after the US left the TPP","Signed in 2018; the UK joined in 2024."],
-      ["Joint Crediting Mechanism","Japan funds low-carbon projects abroad and counts part of the credits toward its target","Now operated as cooperation under Article 6 of the Paris Agreement."]
+      ["TICAD","Japan’s summit-level forum on African development, co-organized with the UN, UNDP, the World Bank and the AU Commission","TICAD was first held in 1993, and TICAD 9 met in August 2025."],
+      ["G4","Brazil, Germany, India and Japan, seeking permanent Security Council seats","The four countries support one another’s bids for permanent seats (Unit 9)."],
+      ["CPTPP","The trade agreement Japan led after the US left the TPP","The CPTPP was signed in 2018, and the UK joined in 2024."],
+      ["Joint Crediting Mechanism","Japan funds low-carbon projects abroad and counts part of the credits toward its target","Japan now runs this mechanism as cooperation under Article 6 of the Paris Agreement."]
     ]},
     {id:"e4u23-l5-x5", type:"order", q:"Put these events in Japan’s global diplomacy in time order.", items:[
-      {t:"Japan joins the United Nations", why:"December 1956."},
-      {t:"The first TICAD meets", why:"1993."},
-      {t:"Prime Minister Obuchi makes human security a theme of Japan’s diplomacy", why:"1998."},
-      {t:"Eleven countries sign the CPTPP", why:"March 2018."},
-      {t:"Japan begins its 12th Security Council term", why:"January 2023."},
-      {t:"The United Kingdom becomes a CPTPP party", why:"December 2024."}
+      {t:"Japan joins the United Nations", why:"Japan became a UN member in December 1956."},
+      {t:"The first TICAD meets", why:"The first TICAD took place in 1993."},
+      {t:"Prime Minister Obuchi makes human security a theme of Japan’s diplomacy", why:"Obuchi took up human security in 1998."},
+      {t:"Eleven countries sign the CPTPP", why:"The eleven countries signed in March 2018."},
+      {t:"Japan begins its 12th Security Council term", why:"Japan’s 12th term started in January 2023."},
+      {t:"The United Kingdom becomes a CPTPP party", why:"The UK became a party in December 2024."}
     ]},
     {id:"e4u23-l5-x6", type:"mcq", q:"Priya writes about the release of treated water from Fukushima Daiichi. Which sentence is accurate and neutral?", options:[
-      {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"Right: dated, sourced, and each position attributed. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards. China’s government calls it “nuclear-contaminated water” and banned Japanese seafood imports."},
-      {t:"Japan is dumping radioactive waste into the Pacific", why:"This adopts one side’s framing as fact and ignores the IAEA review."},
-      {t:"The water is perfectly safe, as the IAEA proved, and all objections are political", why:"This takes Japan’s side and dismisses others’ concerns instead of attributing them."},
-      {t:"All of Japan’s neighbors accepted the release", why:"Inaccurate: China objected strongly, and many South Korean citizens protested even though their government accepted the IAEA’s findings."}
+      {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"This sentence has a date and a source, and it says who holds which view. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards. China’s government calls it “nuclear-contaminated water” and banned Japanese seafood imports."},
+      {t:"Japan is dumping radioactive waste into the Pacific", why:"This sentence presents one side’s view as fact and ignores the IAEA review."},
+      {t:"The water is perfectly safe, as the IAEA proved, and all objections are political", why:"This sentence takes Japan’s side. It dismisses other people’s concerns when it should say who holds them."},
+      {t:"All of Japan’s neighbors accepted the release", why:"This sentence is inaccurate. China objected strongly, and many South Korean citizens protested even though their government accepted the IAEA’s findings."}
     ]},
     {id:"e4u23-l5-x7", type:"spot", q:"A draft seminar paragraph. Tap each sentence that is a **weak argument** for a seminar paper.", ask:"is a weak argument", parts:[
-      {t:"Japan’s 2023 Charter states that development cooperation serves Japan’s national interests (Cabinet decision, June 2023).", flag:false, why:"A sourced, dated statement of what the document says."},
+      {t:"Japan’s 2023 Charter states that development cooperation serves Japan’s national interests (Cabinet decision, June 2023).", flag:false, why:"This is a solid sentence. It reports what the document says and gives a source and a date."},
       " ",
-      {t:"This is because Japanese people are naturally cautious and harmonious.", flag:true, why:"A national-character explanation: it cannot be tested and ignores actors and institutions."},
+      {t:"This is because Japanese people are naturally cautious and harmonious.", flag:true, why:"This sentence explains policy by national character. Nobody can test that claim, and it ignores the people and institutions that make policy."},
       " ",
-      {t:"The Diplomatic Bluebook proves that Japan’s aid has no commercial motives.", flag:true, why:"An official source states the government’s view; it cannot by itself prove motives. Pair it with independent evidence."},
+      {t:"The Diplomatic Bluebook proves that Japan’s aid has no commercial motives.", flag:true, why:"The Bluebook is an official source, so it gives the government’s view. It can’t prove motives by itself, so pair it with independent evidence."},
       " ",
-      {t:"Critics in development NGOs argue that offer-type cooperation could favor Japanese firms, while the government stresses transparency and partners’ needs.", flag:false, why:"Both positions are attributed."}
+      {t:"Critics in development NGOs argue that offer-type cooperation could favor Japanese firms, while the government stresses transparency and partners’ needs.", flag:false, why:"This is a solid sentence, because it says who holds each of the two positions."}
     ]},
     {id:"e4u23-l5-x8", type:"explain", q:"Explain how Japan’s 2023 Development Cooperation Charter changed the purpose and methods of its aid, and how aid is kept apart from support for partners’ armed forces. Why are some NGOs and scholars worried?", size:"3–5 sentences", hint:"Compare “request-based” with “offer-type” cooperation.", model:"The 2023 Charter says openly that development cooperation serves “Japan’s national interests”, alongside peace, human security and co-creation with developing countries. Japanese aid long followed a request-based principle. It started from the partner government’s request. The Charter adds offer-type cooperation, in which Japan proactively proposes packages built on its own strengths. Aid stays non-military. Support for partners’ armed forces goes through the separate Official Security Assistance created in 2023. Supporters say the Charter is open about interests and offers an alternative with higher standards. Some NGOs and scholars worry that offer-type packages could tie aid back to Japanese firms and blur development and security.", points:["Says the Charter openly links aid to Japan’s national interests", "Contrasts request-based with offer-type cooperation", "Explains that support for armed forces goes through separate Official Security Assistance", "Gives the critics’ worries and attributes them", "Gives the supporters’ view as well"]}
    ],
@@ -1295,296 +1295,296 @@ ICA.addUnit({
   checkpoint:["e4u23-q02","e4u23-q06","e4u23-q11","e4u23-q14","e4u23-q17","e4u23-q21","e4u23-q24","e4u23-q29","e4u23-q32","e4u23-q36","e4u23-q39","e4u23-q44"],
   cpBank:[
    {id:"e4u23-cp01", lesson:"e4u23-l1", level:1, q:"A policy paper treats stable gas imports, food stockpiles and earthquake preparedness as security issues, to be pursued through diplomacy, aid and the alliance together. Which Japanese idea does it echo?", options:[
-     {t:"The exclusively defense-oriented policy", why:"That principle limits the use of force to responding to an attack. It does not widen security to energy or food."},
-     {t:"Comprehensive security", ok:true, why:"Yes. Ōhira’s study group (1980) defined security to include energy, food, economic stability and disaster preparedness."},
-     {t:"The normal-nation idea", why:"Ozawa’s normal nation means taking on international security duties, especially under the UN."},
-     {t:"Checkbook diplomacy", why:"That was critics’ label for paying money without sending personnel in the Gulf War."}]},
+     {t:"The exclusively defense-oriented policy", why:"The exclusively defense-oriented policy limits the use of force to responding to an attack. It doesn’t extend security to energy or food."},
+     {t:"Comprehensive security", ok:true, why:"In 1980, Ōhira’s study group defined security to include energy, food, economic stability and disaster preparedness."},
+     {t:"The normal-nation idea", why:"Ozawa’s normal nation is about taking on international security duties, especially under the UN."},
+     {t:"Checkbook diplomacy", why:"Critics used this label when Japan paid money in the Gulf War but sent no personnel."}]},
    {id:"e4u23-cp02", lesson:"e4u23-l1", level:2, q:"An analyst argues: “Once economic weight stopped guaranteeing influence, and a neighbor’s power grew, Tokyo became more assertive and independent, but only reluctantly.” Whose explanation is this?", options:[
-     {t:"Michael Green’s reluctant realism", ok:true, why:"Right. Green (2001) argued that these pressures pushed Japan toward a more assertive realism, reluctantly."},
-     {t:"Heginbotham and Samuels’ mercantile realism", why:"Mercantile realism stresses techno-economic security. It treats technology and markets as core security interests."},
-     {t:"Kent Calder’s reactive state", why:"The reactive-state view says policy moved mainly under outside pressure, above all from Washington."},
-     {t:"Hanns Maull’s civilian power", why:"Maull argued Japan chose trade and institutions over force; he did not describe a turn to assertiveness."}]},
+     {t:"Michael Green’s reluctant realism", ok:true, why:"Green (2001) argued that these pressures pushed Japan, reluctantly, toward a more assertive realism."},
+     {t:"Heginbotham and Samuels’ mercantile realism", why:"Mercantile realism is about techno-economic security. It treats technology and markets as core security interests."},
+     {t:"Kent Calder’s reactive state", why:"In the reactive-state view, policy moved mainly under outside pressure, above all from Washington."},
+     {t:"Hanns Maull’s civilian power", why:"Maull argued that Japan chose trade and institutions over force. He didn’t describe a turn to assertiveness."}]},
    {id:"e4u23-cp03", lesson:"e4u23-l1", level:3, q:"A paper concludes that Japan “has remilitarized” because the law now allows limited collective self-defense. Drawing on Lessons 1 and 2, which objection is strongest?", options:[
-     {t:"The relevant law has not changed since 1960, so nothing new has happened in Japan at all", why:"The 2014 decision and 2015 laws did change what Japan may legally do. The question is what that change shows."},
-     {t:"Only public opinion polls matter, so changes in the law are beside the point", why:"No single indicator settles it. The lesson asks you to use several and say why."},
-     {t:"Law is one indicator; capability, deployments and spending can move at other speeds", ok:true, why:"Yes. Scholars disagree partly about indicators, and Lesson 2 asks you to separate what Japan can legally do, can do and has done."},
-     {t:"The objection fails: any change in security law is proof of remilitarization", why:"This is the paper’s own error. Liff and Oros read the same changes as incremental or as renegotiated identity."}]},
+     {t:"The relevant law has not changed since 1960, so nothing new has happened in Japan at all", why:"The 2014 decision and the 2015 laws did change what Japan may legally do. The debate is about what that change shows."},
+     {t:"Only public opinion polls matter, so changes in the law are beside the point", why:"No single indicator can settle the question. The lesson asks you to use several and say why you chose them."},
+     {t:"Law is one indicator; capability, deployments and spending can move at other speeds", ok:true, why:"Scholars disagree partly because they use different indicators. Lesson 2 asks you to separate what Japan can legally do, what it is able to do and what it has done."},
+     {t:"The objection fails: any change in security law is proof of remilitarization", why:"The paper makes this same mistake. Liff and Oros looked at the same changes and saw them as incremental or as a renegotiated identity."}]},
    {id:"e4u23-cp04", lesson:"e4u23-l2", level:1, q:"In a debate on raising defense spending, an economist asks how a country with high public debt will pay for permanent increases. Which of the lesson’s four cases is this?", options:[
-     {t:"The deterrence case", why:"The deterrence case argues that credible capabilities make war less likely. It is not about how to pay."},
-     {t:"The security-dilemma case", why:"That case warns that one side’s defense looks like a threat to the other."},
-     {t:"The constitutional and democratic case", why:"That case is about how changes were made: by reinterpretation rather than amendment."},
-     {t:"The fiscal case", ok:true, why:"Right. The fiscal case asks how permanent increases will be funded; the government has linked part of it to tax measures and spending reviews."}]},
+     {t:"The deterrence case", why:"The deterrence case argues that credible capabilities make war less likely. The economist is asking how to pay."},
+     {t:"The security-dilemma case", why:"The security-dilemma case warns that one side’s defense looks like a threat to the other."},
+     {t:"The constitutional and democratic case", why:"The constitutional case is about how the changes were made: Japan reinterpreted the Constitution and didn’t amend it."},
+     {t:"The fiscal case", ok:true, why:"The fiscal case asks how Japan will fund permanent increases. The government has linked part of the funding to tax measures and spending reviews."}]},
    {id:"e4u23-cp05", lesson:"e4u23-l2", level:2, q:"An armed attack on a country in a close relationship with Japan threatens Japan’s survival. But other appropriate means to repel the attack are still available. Under the 2014 conditions, may Japan use force?", options:[
-     {t:"Yes, because the first condition is met", why:"All three conditions must be met, not just the first."},
-     {t:"No, because the second condition (no other appropriate means) is not met", ok:true, why:"Yes. Force is allowed only when there is no other appropriate means to repel the attack and protect the people."},
+     {t:"Yes, because the first condition is met", why:"The first condition alone isn’t enough. All three conditions must be met."},
+     {t:"No, because the second condition (no other appropriate means) is not met", ok:true, why:"Japan may use force only when there is no other appropriate means to repel the attack and protect the people. Here, other means are still available."},
      {t:"Yes, because collective self-defense has no limits at all after the 2014 decision", why:"The 2014 decision allows only limited collective self-defense, under three strict conditions."},
      {t:"No, because Japan may never use force for another country", why:"Since 2014, limited collective self-defense is possible when all three conditions are met."}]},
    {id:"e4u23-cp06", lesson:"e4u23-l2", level:2, q:"Why did changing the official reading of Article 9 become the main route to changing Japan’s security policy? Use Lessons 1 and 2.", options:[
-     {t:"Because Article 9 of the Constitution was formally amended by referendum in 2014", why:"The Constitution has not been amended. The 2014 change was a cabinet reinterpretation."},
-     {t:"Because the 1960 US alliance treaty requires Japan to reinterpret Article 9 every few years", why:"The 1960 treaty text has never changed and does not require reinterpretation."},
-     {t:"Because the Cabinet Legislation Bureau’s readings worked like case law, so new readings set new limits", ok:true, why:"Right. Each reading built on earlier Diet answers, so a new interpretation, as in 2014, was the route to new policy."},
-     {t:"Because the UN Security Council ordered Japan to accept collective self-defense", why:"No UN body ordered this; it was a domestic decision."}]},
+     {t:"Because Article 9 of the Constitution was formally amended by referendum in 2014", why:"The Constitution hasn’t been amended. In 2014 the cabinet reinterpreted it."},
+     {t:"Because the 1960 US alliance treaty requires Japan to reinterpret Article 9 every few years", why:"The text of the 1960 treaty has never changed, and it doesn’t require any reinterpretation."},
+     {t:"Because the Cabinet Legislation Bureau’s readings worked like case law, so new readings set new limits", ok:true, why:"Each reading built on earlier answers in the Diet. To allow a new policy, the government needed a new interpretation, as in 2014."},
+     {t:"Because the UN Security Council ordered Japan to accept collective self-defense", why:"No UN body ordered this. Japan made the decision itself."}]},
    {id:"e4u23-cp07", lesson:"e4u23-l3", level:1, q:"Japanese commentators worry that if a crisis breaks out over Taiwan, Japan could be dragged into a war the United States is fighting. Which of Snyder’s fears is this?", options:[
-     {t:"Abandonment", why:"Abandonment is the fear that the ally will not help. Here the fear is being pulled into the ally’s war."},
-     {t:"Gaiatsu", why:"Gaiatsu means outside pressure on policy, not a fear about alliance commitments."},
-     {t:"Entrapment", ok:true, why:"Yes. Entrapment is the fear of being dragged into an ally’s war; the lesson notes a Taiwan crisis raises it."},
-     {t:"The security dilemma", why:"The security dilemma is about rivals misreading each other’s defense. This worry is about the ally."}]},
+     {t:"Abandonment", why:"Abandonment is the fear that the ally won’t help. Here people fear being pulled into the ally’s war."},
+     {t:"Gaiatsu", why:"Gaiatsu means outside pressure on policy. It isn’t a fear about what an alliance might lead to."},
+     {t:"Entrapment", ok:true, why:"Entrapment is the fear of being dragged into an ally’s war. The lesson notes that a Taiwan crisis raises this fear."},
+     {t:"The security dilemma", why:"In a security dilemma, rivals misread each other’s defense. This worry is about an ally."}]},
    {id:"e4u23-cp08", lesson:"e4u23-l3", level:2, q:"In cost-sharing talks, one side’s officials stress how much Japan pays per US soldier. The other side’s officials stress the land, the risk and the capabilities Japan provides. What does the lesson say about this?", options:[
      {t:"Only the money measure is valid, because it can be counted", why:"The lesson treats both measures as real. Each side tends to choose the one that favors it."},
-     {t:"Each side tends to pick the measure, money or contributions, that favors it", ok:true, why:"Right. One argument counts money; the other counts territory, risk and capabilities."},
-     {t:"Only contributions count, because host-nation support ended", why:"Host-nation support continues under Special Measures Agreements."},
-     {t:"The two sides agree, because both measures always give exactly the same answer", why:"The measures can point in different directions, which is why each side picks its own."}]},
+     {t:"Each side tends to pick the measure, money or contributions, that favors it", ok:true, why:"One side counts money. The other counts territory, risk and capabilities."},
+     {t:"Only contributions count, because host-nation support ended", why:"Host-nation support hasn’t ended. It continues under Special Measures Agreements."},
+     {t:"The two sides agree, because both measures always give exactly the same answer", why:"The two measures can give different answers, so each side picks the one that suits it."}]},
    {id:"e4u23-cp09", lesson:"e4u23-l3", level:3, q:"A student writes: “Japan’s economic security policy is completely new, starting with the 2022 law.” Drawing on Lessons 1 and 3, which correction is best?", options:[
-     {t:"It echoes comprehensive security (1980) and mercantile realism’s techno-economic security", ok:true, why:"Yes. The lesson links today’s economic security to the 1980 comprehensive security idea. Mercantile realism also treated technology and markets as security interests."},
-     {t:"Japan never treated supply chains, energy or other resources as a security issue before 2022", why:"The oil shocks of the 1970s already showed Japan’s exposure and led to the comprehensive security report."},
-     {t:"Economic security is only about weapons exports, not materials or technology", why:"The 2022 law’s pillars are critical materials, infrastructure, technologies and secret patents, not weapons exports."},
-     {t:"The 2022 law began by repealing the Three Non-Nuclear Principles of 1967", why:"The law has nothing to do with nuclear principles; it concerns economic security."}]},
+     {t:"It echoes comprehensive security (1980) and mercantile realism’s techno-economic security", ok:true, why:"The lesson links today’s economic security to the comprehensive security idea of 1980. Mercantile realism also treated technology and markets as security interests."},
+     {t:"Japan never treated supply chains, energy or other resources as a security issue before 2022", why:"The oil shocks of the 1970s already showed how exposed Japan was, and they led to the comprehensive security report."},
+     {t:"Economic security is only about weapons exports, not materials or technology", why:"The four pillars of the 2022 law are critical materials, infrastructure, technologies and secret patents. Weapons exports aren’t among them."},
+     {t:"The 2022 law began by repealing the Three Non-Nuclear Principles of 1967", why:"The 2022 law is about economic security and has nothing to do with the nuclear principles."}]},
    {id:"e4u23-cp10", lesson:"e4u23-l4", level:2, q:"Writing about Takeshima/Dokdo, which statement is a fact that both governments refer to, rather than a disputed claim?", options:[
-     {t:"The islets are inherent Japanese territory", why:"This is Japan’s government’s claim; South Korea rejects it."},
-     {t:"There is no territorial dispute over the islets at all", why:"This is South Korea’s government’s position; Japan says there is a dispute and has proposed going to the ICJ."},
-     {t:"In 1905 Japan took a step to incorporate the islets", ok:true, why:"Right. Japan cites the 1905 incorporation; South Korea calls that step part of colonization. The event is shared; its meaning is disputed."},
-     {t:"The 1905 step was lawful", why:"Whether it was lawful is exactly what is disputed, so it must be attributed."}]},
+     {t:"The islets are inherent Japanese territory", why:"Japan’s government claims this, and South Korea rejects it."},
+     {t:"There is no territorial dispute over the islets at all", why:"South Korea’s government takes this position. Japan says there is a dispute and has proposed going to the ICJ."},
+     {t:"In 1905 Japan took a step to incorporate the islets", ok:true, why:"Japan cites the 1905 incorporation, and South Korea calls that step part of colonization. Both refer to the event, but they disagree about what it means."},
+     {t:"The 1905 step was lawful", why:"The two governments disagree about whether the step was lawful, so a paper has to say whose view this is."}]},
    {id:"e4u23-cp11", lesson:"e4u23-l4", level:3, q:"A paper says South Korea’s March 2023 compensation plan “settled the forced-labor issue for good”. Which revision best fits the evidence in the lesson?", options:[
-     {t:"Keep it: Japanese firms paid all the plaintiffs in full, so the issue is closed", why:"Under the plan, a Korean government-backed foundation paid from voluntary donations, without Japanese firms paying."},
-     {t:"Say the plan was rejected by both governments and shuttle diplomacy ended", why:"Both governments embraced it: shuttle diplomacy resumed and the export dispute ended."},
-     {t:"Say the plan was imposed on both countries by a ruling of the International Court of Justice", why:"The ICJ played no part; it was a decision of the Yoon government."},
-     {t:"It restored ties, but most Koreans polled opposed it and some victims refused payment", ok:true, why:"Yes. The thaw was real, yet a Gallup Korea poll found 59% opposed, and some plaintiffs refused the payments."}]},
+     {t:"Keep it: Japanese firms paid all the plaintiffs in full, so the issue is closed", why:"Japanese firms didn’t pay under the plan. A foundation backed by the Korean government paid from voluntary donations."},
+     {t:"Say the plan was rejected by both governments and shuttle diplomacy ended", why:"Both governments embraced the plan. Shuttle diplomacy resumed, and the export dispute ended."},
+     {t:"Say the plan was imposed on both countries by a ruling of the International Court of Justice", why:"The ICJ played no part in the plan. The Yoon government decided on it."},
+     {t:"It restored ties, but most Koreans polled opposed it and some victims refused payment", ok:true, why:"Relations really did improve, but a Gallup Korea poll found 59% opposed to the plan, and some plaintiffs refused the payments."}]},
    {id:"e4u23-cp12", lesson:"e4u23-l5", level:3, q:"Suppose Japan gives coastal radars to a partner country’s navy. A critic says this breaks the Development Cooperation Charter’s non-military rule. Drawing on Lessons 3 and 5, what is the most accurate reply?", options:[
      {t:"The critic is right: the Charter was amended to allow aid to armed forces", why:"The Charter still keeps ODA non-military. Support for armed forces goes through a separate channel."},
-     {t:"Such grants go through Official Security Assistance, a channel separate from ODA", ok:true, why:"Right. OSA (from April 2023) is kept apart from development aid, and the lesson attributes the blurring concern to some NGOs and scholars."},
-     {t:"Radars are not defense equipment, so no rule on transfers applies to them", why:"Radars for armed forces are exactly the kind of equipment OSA provides, under its own rules."},
-     {t:"Japan cannot give any equipment to foreign armed forces under any of its current rules", why:"OSA was created precisely to provide equipment such as coastal radars to partners’ armed forces."}]}
+     {t:"Such grants go through Official Security Assistance, a channel separate from ODA", ok:true, why:"OSA (from April 2023) is kept apart from development aid. The lesson says that some NGOs and scholars worry about the line between the two getting blurred."},
+     {t:"Radars are not defense equipment, so no rule on transfers applies to them", why:"Radars for armed forces are a typical example of what OSA provides, and OSA has its own rules."},
+     {t:"Japan cannot give any equipment to foreign armed forces under any of its current rules", why:"OSA was created to give equipment such as coastal radars to partners’ armed forces."}]}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u23-q01", lesson:"e4u23-l1", level:1, q:"What did the Three Non-Nuclear Principles commit Japan to?", options:[
-     {t:"Not possessing, making or letting in nuclear weapons", ok:true, why:"Right: not possessing, not producing and not permitting the introduction of nuclear weapons, stated by Satō in 1967 and affirmed by the Diet in 1971."},
-     {t:"Not using nuclear power for electricity", why:"Japan has used nuclear power since the 1960s; the principles concern weapons."},
-     {t:"Leaving the US nuclear umbrella", why:"Japan relies on US extended deterrence."},
+     {t:"Not possessing, making or letting in nuclear weapons", ok:true, why:"Japan promised not to possess, produce or permit the introduction of nuclear weapons. Satō stated the principles in 1967, and the Diet affirmed them in 1971."},
+     {t:"Not using nuclear power for electricity", why:"The principles are about weapons. Japan has used nuclear power since the 1960s."},
+     {t:"Leaving the US nuclear umbrella", why:"Japan didn’t leave the umbrella. It still relies on US extended deterrence."},
      {t:"Signing the Treaty on the Prohibition of Nuclear Weapons", why:"Japan has not joined that treaty."}]},
    {id:"e4u23-q02", lesson:"e4u23-l1", level:2, q:"Kenji argues that Japan’s 1992 peacekeeping law happened mainly because Washington and other governments criticized Japan’s money-only role in the Gulf War. Which explanation is he using?", options:[
-     {t:"The reactive-state argument", ok:true, why:"Right: the reactive-state (gaiatsu) argument. Outside pressure is the trigger in Calder’s account."},
-     {t:"Mercantile realism", why:"That stresses techno-economic security as Japan’s own strategy."},
-     {t:"Antimilitarist norms after defeat", why:"Those would explain the law’s limits rather than its timing."},
-     {t:"Civilian power", why:"That describes a preference for trade and institutions, not a response to pressure."}]},
+     {t:"The reactive-state argument", ok:true, why:"In Calder’s account of the reactive state, outside pressure (gaiatsu) triggers the change. Kenji explains the 1992 law in the same way."},
+     {t:"Mercantile realism", why:"Mercantile realism sees techno-economic security as Japan’s own strategy. Kenji is talking about criticism from abroad."},
+     {t:"Antimilitarist norms after defeat", why:"Antimilitarist norms would explain why the law had limits, but not why it came when it did."},
+     {t:"Civilian power", why:"A civilian power prefers trade and institutions. The idea doesn’t describe a response to pressure."}]},
    {id:"e4u23-q03", lesson:"e4u23-l1", level:1, q:"In Samuels’ map of Japan’s security debate, which group wants a bigger military role **inside** the US alliance?", options:[
-     {t:"Normal nationalists", ok:true, why:"Right: close to the US and willing to use force."},
-     {t:"Neo-autonomists", why:"They want more independence from Washington as well as more power."},
-     {t:"Pacifists", why:"They are wary of both the alliance and the military."},
-     {t:"Middle-power internationalists", why:"They favor restraint and multilateral diplomacy."}]},
+     {t:"Normal nationalists", ok:true, why:"Normal nationalists want to stay close to the US, and they’re willing to use force."},
+     {t:"Neo-autonomists", why:"Neo-autonomists do want more power, but they also want more independence from Washington."},
+     {t:"Pacifists", why:"Pacifists are wary of both the alliance and the military."},
+     {t:"Middle-power internationalists", why:"Middle-power internationalists favor restraint and multilateral diplomacy."}]},
    {id:"e4u23-q04", lesson:"e4u23-l1", level:1, q:"What did “comprehensive security” (1980) add to the idea of security?", options:[
-     {t:"Non-military threats such as energy and food", ok:true, why:"Right: energy, food, economic stability and disasters. A resource-poor trading state faces threats beyond armed attack."},
-     {t:"Plans for a nuclear deterrent of its own", why:"It did nothing of the kind; Japan kept the non-nuclear principles."},
-     {t:"Collective self-defense with the United States", why:"That came only with the 2014 reinterpretation."},
-     {t:"A gradual withdrawal from the US alliance", why:"The alliance remained one of its tools."}]},
+     {t:"Non-military threats such as energy and food", ok:true, why:"Comprehensive security included energy, food, economic stability and disasters. A trading country with few resources faces other threats besides armed attack."},
+     {t:"Plans for a nuclear deterrent of its own", why:"The 1980 report didn’t propose any nuclear plans, and Japan kept the non-nuclear principles."},
+     {t:"Collective self-defense with the United States", why:"Collective self-defense came only with the 2014 reinterpretation."},
+     {t:"A gradual withdrawal from the US alliance", why:"The report didn’t call for leaving the alliance, which remained one of its tools."}]},
    {id:"e4u23-q05", lesson:"e4u23-l1", level:2, q:"Which work argued that a culture of antimilitarism, built after defeat, shaped Japan’s security policy?", options:[
-     {t:"Thomas Berger, *Cultures of Antimilitarism* (1998)", ok:true, why:"Right: a constructivist account, alongside Katzenstein (1996)."},
-     {t:"Michael Green, *Japan’s Reluctant Realism* (2001)", why:"Green stresses realist adaptation."},
-     {t:"Ozawa Ichirō, *Blueprint for a New Japan*", why:"That is a policy proposal for a normal nation."},
-     {t:"Heginbotham and Samuels (1998)", why:"They argued for mercantile realism."}]},
+     {t:"Thomas Berger, *Cultures of Antimilitarism* (1998)", ok:true, why:"Berger’s book gives a constructivist account, and so does Katzenstein’s work (1996)."},
+     {t:"Michael Green, *Japan’s Reluctant Realism* (2001)", why:"Green’s book is about how Japan adapted in a realist way."},
+     {t:"Ozawa Ichirō, *Blueprint for a New Japan*", why:"Ozawa’s book proposes a policy: Japan should become a normal nation."},
+     {t:"Heginbotham and Samuels (1998)", why:"Heginbotham and Samuels argued for mercantile realism."}]},
    {id:"e4u23-q06", lesson:"e4u23-l1", level:3, q:"Lucía must decide whether Japan has “fundamentally changed” since 1990. Which plan is strongest?", options:[
-     {t:"Define indicators, track each over time, and say where they diverge", ok:true, why:"Right: indicators such as spending, legal authority, capabilities, deployments and opinion. Scholars mostly disagree about which indicators to use."},
-     {t:"Compare the text of Article 9 in 1990 and today", why:"The text is unchanged; interpretation, laws and budgets changed."},
-     {t:"Quote one prime minister’s speech", why:"One speech shows intentions, not change across indicators."},
-     {t:"Count how many times “normal nation” appears in Japanese newspapers since 1990", why:"That measures framing, not policy."}]},
+     {t:"Define indicators, track each over time, and say where they diverge", ok:true, why:"Lucía could track spending, legal authority, capabilities, deployments and opinion. Scholars mostly disagree about which indicators to use, so the plan should say so openly."},
+     {t:"Compare the text of Article 9 in 1990 and today", why:"The text of Article 9 is unchanged. The interpretation, the laws and the budgets have changed, and this plan would miss them."},
+     {t:"Quote one prime minister’s speech", why:"One speech shows what a leader intended. It doesn’t show change across several indicators."},
+     {t:"Count how many times “normal nation” appears in Japanese newspapers since 1990", why:"Counting a phrase in newspapers measures how the media frame the topic, not what the policy is."}]},
    {id:"e4u23-q07", lesson:"e4u23-l1", level:2, q:"Why did critics object to the phrase “normal nation”?", options:[
-     {t:"It implies postwar Japan was abnormal", ok:true, why:"Right: it implies postwar Japan was abnormal and treats one model of military power as the norm, so the label carries a judgment as well as a proposal."},
-     {t:"Because Ozawa wanted Japan to leave the UN", why:"He wanted more UN-centered roles, not less."},
-     {t:"Because it called for nuclear weapons", why:"His proposal did not."},
-     {t:"Because it was proposed by the Communist Party", why:"Ozawa was then an LDP politician."}]},
+     {t:"It implies postwar Japan was abnormal", ok:true, why:"The phrase suggests that postwar Japan was abnormal, and it treats one model of military power as the norm. So the label passes judgment as well as proposing a policy."},
+     {t:"Because Ozawa wanted Japan to leave the UN", why:"Ozawa wanted Japan to take on more roles centered on the UN, not fewer."},
+     {t:"Because it called for nuclear weapons", why:"Ozawa’s proposal didn’t call for nuclear weapons."},
+     {t:"Because it was proposed by the Communist Party", why:"Ozawa wasn’t a Communist. He was an LDP politician at the time."}]},
    {id:"e4u23-q08", lesson:"e4u23-l1", level:1, q:"Which body gave the government’s official reading of Article 9 for decades?", options:[
-     {t:"The Cabinet Legislation Bureau", ok:true, why:"Right: its interpretations worked like a body of case law."},
-     {t:"The US embassy", why:"Interpretation is a Japanese government function."},
-     {t:"The National Diet Library", why:"It is a library and research service."},
-     {t:"The Bank of Japan", why:"It is the central bank."}]},
+     {t:"The Cabinet Legislation Bureau", ok:true, why:"The Bureau’s interpretations worked like a body of case law."},
+     {t:"The US embassy", why:"Interpreting the Constitution is a job for the Japanese government, not for a foreign embassy."},
+     {t:"The National Diet Library", why:"The National Diet Library is a library and research service. It doesn’t issue official legal readings."},
+     {t:"The Bank of Japan", why:"The Bank of Japan is the central bank, so it deals with money, not with the Constitution."}]},
    {id:"e4u23-q09", lesson:"e4u23-l1", level:3, q:"Mei writes: “Japan stayed lightly armed because Japanese people are naturally peaceful.” What is the best criticism?", options:[
-     {t:"It is an untestable national-character claim", ok:true, why:"Right: explain restraint through specific norms, institutions, interests and pressures, with evidence. Scholars such as Berger trace norms historically rather than assuming a fixed character."},
-     {t:"It is fine because constructivists agree", why:"Constructivists study historically built norms, not innate traits."},
+     {t:"It is an untestable national-character claim", ok:true, why:"Mei could explain Japan’s restraint through specific norms, institutions, interests and pressures, with evidence. Scholars such as Berger trace how norms developed in history and don’t assume a fixed character."},
+     {t:"It is fine because constructivists agree", why:"Constructivists study norms that were built up over time, not traits that people are born with."},
      {t:"It is wrong because Japan has no armed forces", why:"Japan has had the SDF since 1954."},
-     {t:"It is wrong because Japan always followed US orders", why:"That replaces one sweeping claim with another."}]},
+     {t:"It is wrong because Japan always followed US orders", why:"This criticism replaces one sweeping claim with another."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u23-q10", lesson:"e4u23-l2", level:1, q:"What did the July 1, 2014, cabinet decision change?", options:[
-     {t:"It reinterpreted Article 9 to allow limited collective self-defense under three new conditions", ok:true, why:"Right: the text did not change; the interpretation did."},
-     {t:"It amended Article 9 by referendum", why:"Japan’s Constitution has never been amended."},
-     {t:"It created the Self-Defense Forces", why:"They date from 1954."},
-     {t:"It ended the US alliance", why:"It aimed to strengthen it."}]},
+     {t:"It reinterpreted Article 9 to allow limited collective self-defense under three new conditions", ok:true, why:"The cabinet changed the interpretation of Article 9, but the text stayed the same."},
+     {t:"It amended Article 9 by referendum", why:"There was no such referendum. Japan’s Constitution has never been amended."},
+     {t:"It created the Self-Defense Forces", why:"The Self-Defense Forces already existed. They date from 1954."},
+     {t:"It ended the US alliance", why:"The decision was meant to strengthen the alliance, not end it."}]},
    {id:"e4u23-q11", lesson:"e4u23-l2", level:2, q:"Under the 2015 legislation, the SDF refuel US ships far from Japan during a crisis but do not fight. Which situation type is this most likely?", options:[
-     {t:"An important influence situation", ok:true, why:"Right: logistic support without combat."},
-     {t:"A survival-threatening situation", why:"That allows limited use of force when Japan’s survival is threatened."},
-     {t:"An armed attack on Japan", why:"No attack on Japan is described."},
-     {t:"A gray-zone situation", why:"Gray zones involve no armed attack and are handled first by police and coast guard."}]},
+     {t:"An important influence situation", ok:true, why:"The SDF give logistic support here, but they don’t take part in combat."},
+     {t:"A survival-threatening situation", why:"A survival-threatening situation allows limited use of force when Japan’s survival is threatened. Refueling ships far away doesn’t fit."},
+     {t:"An armed attack on Japan", why:"The question doesn’t describe any attack on Japan."},
+     {t:"A gray-zone situation", why:"In a gray-zone situation, there is no armed attack, and the police and coast guard respond first."}]},
    {id:"e4u23-q12", lesson:"e4u23-l2", level:1, q:"Which three documents did Japan adopt on December 16, 2022?", options:[
-     {t:"National Security Strategy, National Defense Strategy, Defense Buildup Program", ok:true, why:"Right: the 安保三文書."},
-     {t:"Peace Constitution, Security Treaty, ODA Charter", why:"These are different documents from different years."},
-     {t:"Three Principles, Five Categories, SMA", why:"These are arms-export rules and a cost-sharing agreement."},
-     {t:"FOIP, CPTPP, RCEP", why:"These are a regional vision and trade agreements."}]},
+     {t:"National Security Strategy, National Defense Strategy, Defense Buildup Program", ok:true, why:"Together, these are known as the 安保三文書, the three security documents."},
+     {t:"Peace Constitution, Security Treaty, ODA Charter", why:"These three are different documents, and they come from different years."},
+     {t:"Three Principles, Five Categories, SMA", why:"The first two are rules on arms exports, and the SMA is a cost-sharing agreement."},
+     {t:"FOIP, CPTPP, RCEP", why:"FOIP is a regional vision, and the other two are trade agreements."}]},
    {id:"e4u23-q13", lesson:"e4u23-l2", level:2, q:"How does Japan’s government describe counterstrike capabilities?", options:[
-     {t:"Strikes only after an armed attack, excluding pre-emption", ok:true, why:"Right: strikes on an opponent’s territory after an armed attack, under the three conditions, at the minimum necessary, excluding pre-emptive strikes. Critics question whether the line holds in practice."},
-     {t:"First strikes on enemy bases whenever an attack is expected to come", why:"The government explicitly excludes pre-emptive strikes."},
-     {t:"Nuclear retaliation", why:"They are conventional missiles."},
-     {t:"Cyber operations only", why:"They are mainly stand-off missiles."}]},
+     {t:"Strikes only after an armed attack, excluding pre-emption", ok:true, why:"The government describes strikes on an opponent’s territory after an armed attack, under the three conditions, at the minimum necessary, excluding pre-emptive strikes. Critics question whether this line holds in practice."},
+     {t:"First strikes on enemy bases whenever an attack is expected to come", why:"The government explicitly rules out pre-emptive strikes."},
+     {t:"Nuclear retaliation", why:"The missiles that Japan plans to use are conventional, not nuclear."},
+     {t:"Cyber operations only", why:"Counterstrike capabilities are mainly stand-off missiles, not cyber tools."}]},
    {id:"e4u23-q14", lesson:"e4u23-l2", level:3, q:"Fatima reads that Japan “reached 2% of GDP in fiscal 2025”. What should her paper add?", options:[
-     {t:"Whose count it is, and how other definitions differ", ok:true, why:"Right: the government’s count includes related items and a supplementary budget, and NATO or SIPRI definitions differ. Defense spending figures depend on definitions."},
-     {t:"Nothing; 2% is 2% everywhere", why:"Definitions differ between governments and databases."},
-     {t:"That the 2% was reached in 2022", why:"2022 set the target for fiscal 2027."},
-     {t:"That the figure excludes all supplementary budget spending", why:"The government’s count combined initial and supplementary budgets."}]},
+     {t:"Whose count it is, and how other definitions differ", ok:true, why:"The government’s count includes related items and a supplementary budget, while NATO and SIPRI use different definitions. Fatima’s readers need to know which definition is behind the 2%."},
+     {t:"Nothing; 2% is 2% everywhere", why:"Governments and databases define defense spending differently, so 2% can mean different things."},
+     {t:"That the 2% was reached in 2022", why:"In 2022 Japan set the target, and the target year was fiscal 2027."},
+     {t:"That the figure excludes all supplementary budget spending", why:"The government’s count did include a supplementary budget. It was added to the initial budget."}]},
    {id:"e4u23-q15", lesson:"e4u23-l2", level:1, q:"What happened to arms exports in April 2026?", options:[
-     {t:"The five-categories limit was abolished", ok:true, why:"Right: lethal exports became possible to countries with transfer agreements, after NSC review. Recorded in the 2026 defense white paper and reported on April 21, 2026."},
-     {t:"All exports were banned again", why:"The change loosened the rules."},
-     {t:"Japan started selling to any buyer", why:"Exports are limited to countries with agreements and screened."},
-     {t:"Exports now need a Diet vote for each sale", why:"Screening is by the National Security Council."}]},
+     {t:"The five-categories limit was abolished", ok:true, why:"Japan can now export lethal equipment to countries with transfer agreements, after a review by the NSC. The change was reported on April 21, 2026, and the 2026 defense white paper records it."},
+     {t:"All exports were banned again", why:"The April 2026 change made the rules looser, not stricter."},
+     {t:"Japan started selling to any buyer", why:"Exports are still screened, and they’re limited to countries with agreements."},
+     {t:"Exports now need a Diet vote for each sale", why:"The National Security Council screens the sales, not the Diet."}]},
    {id:"e4u23-q16", lesson:"e4u23-l2", level:2, q:"Which argument uses **security-dilemma** logic?", options:[
-     {t:"Neighbors may see Japan’s missiles as offensive and arm in reply", ok:true, why:"Right: defensive steps read as threats feed a spiral that can leave everyone less secure."},
-     {t:"Stronger deterrence makes war less likely", why:"That is the deterrence argument."},
-     {t:"The changes bypassed constitutional amendment, so they lack legitimacy", why:"That is the constitutional argument."},
-     {t:"High public debt limits spending", why:"That is the fiscal argument."}]},
+     {t:"Neighbors may see Japan’s missiles as offensive and arm in reply", ok:true, why:"One side’s defensive steps look like threats to the other, which then arms too. This spiral can leave everyone less secure."},
+     {t:"Stronger deterrence makes war less likely", why:"This is the deterrence argument, which says that strength prevents war."},
+     {t:"The changes bypassed constitutional amendment, so they lack legitimacy", why:"This is the constitutional argument, which asks whether the changes were made in a legitimate way."},
+     {t:"High public debt limits spending", why:"This is the fiscal argument, which is about money."}]},
    {id:"e4u23-q17", lesson:"e4u23-l2", level:3, q:"In June 2026 the Japan Innovation Party asked for a “realistic” review of the Three Non-Nuclear Principles. How should a neutral paper report this?", options:[
-     {t:"As one party’s dated, attributed proposal, not government policy", ok:true, why:"Right: report it as one party’s proposal in the 2026 review, alongside groups that defend the principles. A party proposal is not a decision."},
-     {t:"As proof that Japan will build nuclear weapons", why:"That leaps from a proposal to a prediction."},
-     {t:"As the government’s new policy", why:"Party proposals are inputs to a review."},
-     {t:"Leave it out, because a neutral paper should avoid controversial topics", why:"Controversial facts can be reported neutrally."}]},
+     {t:"As one party’s dated, attributed proposal, not government policy", ok:true, why:"A party’s proposal isn’t a government decision. The paper should report it as one party’s position in the 2026 review, alongside groups that defend the principles."},
+     {t:"As proof that Japan will build nuclear weapons", why:"A party asked for a review. That doesn’t tell you what Japan will do."},
+     {t:"As the government’s new policy", why:"A party’s proposal can feed into a review, but it isn’t government policy."},
+     {t:"Leave it out, because a neutral paper should avoid controversial topics", why:"A paper can report controversial facts in a neutral way, so there’s no need to leave them out."}]},
    {id:"e4u23-q18", lesson:"e4u23-l2", level:1, q:"Which body did the Abe government create in December 2013 to direct security policy from the Prime Minister’s Office?", options:[
-     {t:"A National Security Council", ok:true, why:"Right, with a secretariat added in 2014."},
-     {t:"The Ministry of Defense", why:"The Defense Agency became a ministry in 2007."},
-     {t:"The Japan Coast Guard", why:"It dates from 1948."},
-     {t:"The Cabinet Legislation Bureau", why:"It is much older."}]},
+     {t:"A National Security Council", ok:true, why:"The council was created in December 2013, and its secretariat was added in 2014."},
+     {t:"The Ministry of Defense", why:"The Ministry of Defense is older. The Defense Agency became a ministry in 2007."},
+     {t:"The Japan Coast Guard", why:"The Japan Coast Guard has existed since 1948."},
+     {t:"The Cabinet Legislation Bureau", why:"The Cabinet Legislation Bureau is much older than the Abe government."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u23-q19", lesson:"e4u23-l3", level:1, q:"What is host-nation support?", options:[
-     {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Right: set in agreements usually lasting five years; the fiscal 2022–2026 agreement totals 1,055.1 billion yen."},
-     {t:"US payments to Japanese landowners for renting base land", why:"Japan, the host, pays."},
-     {t:"Japan’s aid to Asian countries", why:"That is ODA."},
-     {t:"NATO support for Japan", why:"Japan is not a NATO member."}]},
+     {t:"Japan’s payments toward the cost of US forces in Japan", ok:true, why:"Japan sets these payments in agreements that usually last five years. The one for fiscal 2022–2026 totals 1,055.1 billion yen."},
+     {t:"US payments to Japanese landowners for renting base land", why:"The host pays host-nation support, and the host here is Japan."},
+     {t:"Japan’s aid to Asian countries", why:"Japan’s aid to other countries is called ODA."},
+     {t:"NATO support for Japan", why:"Japan isn’t a member of NATO."}]},
    {id:"e4u23-q20", lesson:"e4u23-l3", level:2, q:"Okinawa has about 0.6% of Japan’s land and about 70% of the area used exclusively by US forces. What does this comparison support?", options:[
-     {t:"The prefecture’s argument that its burden is very unequal", ok:true, why:"Right: about 117 times its proportional share by area."},
-     {t:"That Okinawa hosts all US troops in Japan", why:"The figure is about exclusive-use area, not all troops."},
-     {t:"That bases bring no benefits", why:"The figure says nothing about income or jobs."},
-     {t:"That Henoko has been canceled", why:"It does not concern the plan’s status."}]},
+     {t:"The prefecture’s argument that its burden is very unequal", ok:true, why:"By area, Okinawa hosts about 117 times its proportional share."},
+     {t:"That Okinawa hosts all US troops in Japan", why:"The 70% refers to the area used only by US forces, not to the number of troops."},
+     {t:"That bases bring no benefits", why:"The figure tells you about land. It says nothing about income or jobs."},
+     {t:"That Henoko has been canceled", why:"The figure compares areas of land. It doesn’t tell you what is happening with the Henoko plan."}]},
    {id:"e4u23-q21", lesson:"e4u23-l3", level:3, q:"Which sentence about Okinawa is accurate and neutral as of November 2026?", options:[
-     {t:"Tokyo backs Henoko; governors since 2014 opposed it, but the one elected in 2026 accepts it", ok:true, why:"Right: dated and attributed. The national government backs Henoko; governors from 2014 to 2026 opposed it; a 2019 non-binding referendum rejected the landfill; in September 2026 voters elected Koja Genta, who accepts the plan."},
-     {t:"All Okinawans oppose every base", why:"A sweeping claim; residents are divided."},
-     {t:"The base question was settled in 2019, when a binding referendum approved the landfill at Henoko", why:"The 2019 referendum was non-binding, and it rejected the landfill."},
-     {t:"Tamaki Denny won a third term in 2026", why:"He lost to Koja Genta on September 13, 2026."}]},
+     {t:"Tokyo backs Henoko; governors since 2014 opposed it, but the one elected in 2026 accepts it", ok:true, why:"This sentence gives dates and says who holds which position. The national government backs Henoko, governors from 2014 to 2026 opposed it, and a non-binding referendum rejected the landfill in 2019. In September 2026 voters elected Koja Genta, who accepts the plan."},
+     {t:"All Okinawans oppose every base", why:"This sentence claims too much, because residents are divided."},
+     {t:"The base question was settled in 2019, when a binding referendum approved the landfill at Henoko", why:"The 2019 referendum was non-binding, and voters rejected the landfill."},
+     {t:"Tamaki Denny won a third term in 2026", why:"Tamaki lost to Koja Genta on September 13, 2026."}]},
    {id:"e4u23-q22", lesson:"e4u23-l3", level:1, q:"Where did Prime Minister Abe launch the Free and Open Indo-Pacific in August 2016?", options:[
-     {t:"At TICAD VI in Nairobi", ok:true, why:"Right: the first TICAD held in Africa."},
-     {t:"At the UN General Assembly", why:"It was launched at an African development conference."},
-     {t:"In the US Congress", why:"No: the setting was an African development conference."},
-     {t:"At an ASEAN summit in Jakarta", why:"No: it was launched in Nairobi, Kenya."}]},
+     {t:"At TICAD VI in Nairobi", ok:true, why:"TICAD VI was the first TICAD held in Africa."},
+     {t:"At the UN General Assembly", why:"Abe launched it at a conference on African development, not at the UN."},
+     {t:"In the US Congress", why:"Abe launched it at a conference on African development, not in the US."},
+     {t:"At an ASEAN summit in Jakarta", why:"Abe launched it in Nairobi, Kenya, not in Jakarta."}]},
    {id:"e4u23-q23", lesson:"e4u23-l3", level:2, q:"Which best describes the 2026 update of FOIP?", options:[
-     {t:"It keeps the 2016 principles and stresses resilience and security", ok:true, why:"Right: it focuses on infrastructure for AI and data, supply chains for energy and critical minerals, rule-sharing and security cooperation. It moves from values and connectivity toward resilience and security."},
-     {t:"It replaces FOIP with a formal military alliance of Indo-Pacific states", why:"It is a policy vision, not a treaty."},
-     {t:"It drops the rule of law", why:"It upholds the 2016 principles."},
-     {t:"It excludes trade", why:"It includes CPTPP expansion."}]},
+     {t:"It keeps the 2016 principles and stresses resilience and security", ok:true, why:"The update covers infrastructure for AI and data, supply chains for energy and critical minerals, rule-sharing and security cooperation. The focus moves from values and connectivity toward resilience and security."},
+     {t:"It replaces FOIP with a formal military alliance of Indo-Pacific states", why:"FOIP is a policy vision. It isn’t a treaty, so it doesn’t create an alliance."},
+     {t:"It drops the rule of law", why:"The update upholds the 2016 principles, and the rule of law is one of them."},
+     {t:"It excludes trade", why:"Trade is still part of FOIP. The update includes expanding the CPTPP."}]},
    {id:"e4u23-q24", lesson:"e4u23-l3", level:2, q:"What is a Reciprocal Access Agreement?", options:[
-     {t:"Rules for one side’s forces visiting the other to train", ok:true, why:"Right: legal rules for training and exercises, not a basing or mutual defense treaty. Japan’s include those with Australia, the UK and the Philippines."},
-     {t:"A mutual defense treaty", why:"RAAs contain no defense commitment."},
-     {t:"A free trade agreement", why:"They concern military visits."},
-     {t:"A permission to build permanent bases in the partner country", why:"The Japan–Philippines RAA says it gives no basis for facilities."}]},
+     {t:"Rules for one side’s forces visiting the other to train", ok:true, why:"An RAA sets legal rules for visits for training and exercises. It doesn’t cover bases or mutual defense. Japan has RAAs with Australia, the UK and the Philippines, among others."},
+     {t:"A mutual defense treaty", why:"An RAA doesn’t commit either side to defend the other."},
+     {t:"A free trade agreement", why:"RAAs are about military visits, not trade."},
+     {t:"A permission to build permanent bases in the partner country", why:"The Japan–Philippines RAA says that it gives no basis for facilities."}]},
    {id:"e4u23-q25", lesson:"e4u23-l3", level:1, q:"Official Security Assistance (OSA), created in 2023, provides…", options:[
-     {t:"Grants of equipment to partners’ armed forces", ok:true, why:"Right: equipment such as radars and patrol boats, created in April 2023 separately from ODA, outside the non-military ODA rules."},
-     {t:"Loans for railways and ports in partner countries", why:"That is ODA."},
-     {t:"Payments to US forces", why:"That is host-nation support."},
+     {t:"Grants of equipment to partners’ armed forces", ok:true, why:"OSA provides equipment such as radars and patrol boats. It was created in April 2023, separately from ODA, because ODA has to stay non-military."},
+     {t:"Loans for railways and ports in partner countries", why:"Loans for railways and ports are part of ODA."},
+     {t:"Payments to US forces", why:"Payments to US forces are called host-nation support."},
      {t:"Peacekeeping troops", why:"Peacekeeping falls under the 1992 law."}]},
    {id:"e4u23-q26", lesson:"e4u23-l3", level:2, q:"Which is one of the four pillars of the 2022 Economic Security Promotion Act?", options:[
-     {t:"Stable supply of critical materials", ok:true, why:"Right; the others are critical infrastructure, critical technologies and secret patents."},
-     {t:"A ban on all trade with China", why:"The law does not ban trade."},
-     {t:"Nationalizing all chip firms", why:"It supports, not nationalizes."},
-     {t:"Leaving the WTO", why:"Japan remains a WTO member."}]},
+     {t:"Stable supply of critical materials", ok:true, why:"The other three pillars are critical infrastructure, critical technologies and secret patents."},
+     {t:"A ban on all trade with China", why:"The law doesn’t ban trade."},
+     {t:"Nationalizing all chip firms", why:"The law supports companies, but it doesn’t nationalize them."},
+     {t:"Leaving the WTO", why:"Japan is still a member of the WTO."}]},
    {id:"e4u23-q27", lesson:"e4u23-l3", level:3, q:"Sione argues that Japan’s latticework of partners makes it less dependent on the United States. What is the best counter-argument?", options:[
-     {t:"Most partners are US allies too, so the network may tie Japan closer to the US", ok:true, why:"Right: most partners are themselves US allies or partners, and none has a mutual defense treaty with Japan. A fair counter, though supporters reply that it adds options."},
-     {t:"Japan has no security partners other than the United States, so the claim is empty", why:"Factually wrong."},
-     {t:"The RAAs are mutual defense treaties", why:"They are not."},
-     {t:"Japan has left the alliance", why:"Untrue: the US alliance remains the core of Japan’s security."}]},
+     {t:"Most partners are US allies too, so the network may tie Japan closer to the US", ok:true, why:"Most partners are themselves US allies or partners, and none of them has a mutual defense treaty with Japan. Supporters of Sione’s view could still reply that the network gives Japan more options."},
+     {t:"Japan has no security partners other than the United States, so the claim is empty", why:"Japan does have other security partners, so this counter-argument gets the facts wrong."},
+     {t:"The RAAs are mutual defense treaties", why:"The RAAs cover visits by forces. They aren’t mutual defense treaties."},
+     {t:"Japan has left the alliance", why:"Japan hasn’t left. The US alliance remains the core of its security."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u23-q28", lesson:"e4u23-l4", level:1, q:"In the 1972 Joint Communiqué, what did Japan say about the PRC’s position that Taiwan is part of its territory?", options:[
-     {t:"That it “fully understands and respects” it", ok:true, why:"Right: the exact wording matters; Unit 24 compares it with other governments’ formulas."},
-     {t:"That it recognizes Taiwan as an independent state", why:"Japan ended official relations with Taipei."},
-     {t:"That it rejects it", why:"The text does not reject it."},
-     {t:"Nothing", why:"Taiwan is addressed directly."}]},
+     {t:"That it “fully understands and respects” it", ok:true, why:"The exact wording matters in diplomacy. Unit 24 compares this phrase with the formulas that other governments use."},
+     {t:"That it recognizes Taiwan as an independent state", why:"Japan ended its official relations with Taipei, so it didn’t recognize Taiwan as a state."},
+     {t:"That it rejects it", why:"The text of the communiqué doesn’t reject the PRC’s position."},
+     {t:"Nothing", why:"The communiqué does mention Taiwan directly."}]},
    {id:"e4u23-q29", lesson:"e4u23-l4", level:2, q:"Which argument does Japan’s government make about the Senkaku Islands?", options:[
-     {t:"It incorporated them in 1895, finding no Qing control", ok:true, why:"Right: Japan’s Foreign Ministry says it incorporated them by cabinet decision in January 1895, after finding no sign of Qing control. It says no territorial issue exists."},
-     {t:"They were returned to China under the Potsdam Proclamation", why:"That is the PRC’s argument."},
-     {t:"Leaders agreed in the 1970s to leave the issue for later", why:"That is China’s claim; Japan denies it."},
-     {t:"They belong to South Korea", why:"South Korea is not a party to this dispute."}]},
+     {t:"It incorporated them in 1895, finding no Qing control", ok:true, why:"Japan’s Foreign Ministry says that a cabinet decision incorporated the islands in January 1895, after Japan found no sign of Qing control. It also says that no territorial issue exists."},
+     {t:"They were returned to China under the Potsdam Proclamation", why:"The PRC makes this argument, not Japan."},
+     {t:"Leaders agreed in the 1970s to leave the issue for later", why:"China claims this, and Japan denies it."},
+     {t:"They belong to South Korea", why:"South Korea isn’t involved in this dispute."}]},
    {id:"e4u23-q30", lesson:"e4u23-l4", level:3, q:"Which sentence on the 2025–26 Japan–China dispute is best for a seminar paper?", options:[
-     {t:"China demanded a retraction of Takaichi’s 2025 remark; Japan says its Taiwan stance is unchanged", ok:true, why:"Right: dated, attributed, factual. After Takaichi’s Diet remark of November 7, 2025, China demanded a retraction and took economic measures. Japan says its Taiwan position is unchanged. As of November 2026 the leaders had not met."},
-     {t:"Japan provoked China for no reason, and China was right to answer with travel warnings and seafood curbs", why:"Takes one side."},
-     {t:"China’s reaction was illegal", why:"An unattributed legal judgment."},
-     {t:"Relations returned to normal in 2026", why:"Inaccurate as of November 2026."}]},
+     {t:"China demanded a retraction of Takaichi’s 2025 remark; Japan says its Taiwan stance is unchanged", ok:true, why:"This sentence gives dates and facts and says who holds which position. After Takaichi’s Diet remark of November 7, 2025, China demanded a retraction and took economic measures. Japan says its Taiwan position is unchanged. As of November 2026 the leaders had not met."},
+     {t:"Japan provoked China for no reason, and China was right to answer with travel warnings and seafood curbs", why:"This sentence takes China’s side."},
+     {t:"China’s reaction was illegal", why:"This is a legal judgment, and the sentence doesn’t say who makes it."},
+     {t:"Relations returned to normal in 2026", why:"This sentence is inaccurate. Relations had not returned to normal as of November 2026."}]},
    {id:"e4u23-q31", lesson:"e4u23-l4", level:1, q:"What did the 1965 Claims Agreement between Japan and South Korea state?", options:[
-     {t:"That property and claims problems were settled “completely and finally”, with Japanese grants and loans", ok:true, why:"Right; how far it covers individual claims is disputed."},
-     {t:"That Japan would pay each victim directly", why:"Funds went to the Korean government."},
-     {t:"That Takeshima/Dokdo belonged to Japan", why:"The agreement did not settle the islets."},
-     {t:"That the two would form an alliance", why:"They have no alliance with each other."}]},
+     {t:"That property and claims problems were settled “completely and finally”, with Japanese grants and loans", ok:true, why:"The two sides still dispute how far the agreement covers the claims of individuals."},
+     {t:"That Japan would pay each victim directly", why:"The funds went to the Korean government, not to each victim."},
+     {t:"That Takeshima/Dokdo belonged to Japan", why:"The agreement didn’t settle the question of the islets."},
+     {t:"That the two would form an alliance", why:"Japan and South Korea have no alliance with each other."}]},
    {id:"e4u23-q32", lesson:"e4u23-l4", level:2, q:"How did the March 2023 plan get around the 2018 forced-labor rulings?", options:[
-     {t:"A Korean foundation pays the plaintiffs, so Japanese firms do not", ok:true, why:"Right: a Korean government-backed foundation pays from voluntary donations. It sidestepped rather than settled the legal question."},
-     {t:"Japan’s Supreme Court overturned the rulings on appeal from the firms", why:"A Japanese court cannot overturn Korean rulings."},
-     {t:"The plaintiffs withdrew all cases", why:"Some victims refused the payments."},
-     {t:"The 1965 treaty was renegotiated", why:"No: the treaty and agreement stayed unchanged."}]},
+     {t:"A Korean foundation pays the plaintiffs, so Japanese firms do not", ok:true, why:"A foundation backed by the Korean government pays from voluntary donations. The plan avoided the legal question without settling it."},
+     {t:"Japan’s Supreme Court overturned the rulings on appeal from the firms", why:"A Japanese court has no power to overturn Korean rulings."},
+     {t:"The plaintiffs withdrew all cases", why:"The plaintiffs didn’t all give up. Some victims refused the payments."},
+     {t:"The 1965 treaty was renegotiated", why:"The 1965 treaty and agreement stayed as they were."}]},
    {id:"e4u23-q33", lesson:"e4u23-l4", level:1, q:"How many abductees does Japan’s government officially identify, and how many returned in 2002?", options:[
-     {t:"17 identified; 5 returned", ok:true, why:"Right, according to the Headquarters for the Abduction Issue."},
-     {t:"5 identified; all returned", why:"Japan says 12 have not returned."},
-     {t:"100 identified; none returned", why:"Not the official figures."},
-     {t:"13 identified; 13 returned", why:"In 2002 North Korea admitted abducting 13 people; only five returned."}]},
+     {t:"17 identified; 5 returned", ok:true, why:"These figures come from Japan’s Headquarters for the Abduction Issue."},
+     {t:"5 identified; all returned", why:"Japan says that 12 abductees have not returned."},
+     {t:"100 identified; none returned", why:"These numbers don’t match the official figures."},
+     {t:"13 identified; 13 returned", why:"North Korea admitted in 2002 that it had abducted 13 people, but only five returned."}]},
    {id:"e4u23-q34", lesson:"e4u23-l4", level:2, q:"What did the 1956 Japan–Soviet Joint Declaration provide on the islands?", options:[
-     {t:"The Soviet Union would hand over Habomai and Shikotan after a peace treaty", ok:true, why:"Right; no treaty has been signed."},
-     {t:"All four islands would return immediately", why:"Only two were mentioned, and only after a treaty."},
-     {t:"Japan renounced all four", why:"Japan claims all four."},
-     {t:"The islands would be shared", why:"No joint sovereignty was agreed."}]},
+     {t:"The Soviet Union would hand over Habomai and Shikotan after a peace treaty", ok:true, why:"The handover depends on a peace treaty, and none has been signed."},
+     {t:"All four islands would return immediately", why:"The declaration mentioned only two islands, and the handover was to come after a peace treaty."},
+     {t:"Japan renounced all four", why:"Japan didn’t give them up. It claims all four."},
+     {t:"The islands would be shared", why:"The two sides didn’t agree on any joint sovereignty."}]},
    {id:"e4u23-q35", lesson:"e4u23-l4", level:3, q:"Amara writes: “The Southern Kurils, which Japan wrongly claims…”. How should she revise it?", options:[
-     {t:"Use both names and attribute each side’s position", ok:true, why:"Right: neutral naming and attribution. Say that Russia administers the islands and Japan claims them, and give each government’s argument."},
-     {t:"Use only the Japanese name, the Northern Territories", why:"That takes the other side."},
-     {t:"Delete the islands from the paper", why:"They can be discussed neutrally."},
-     {t:"Say the dispute was settled in 2018 by Abe and Putin", why:"Abe and Putin only agreed to speed up talks."}]},
+     {t:"Use both names and attribute each side’s position", ok:true, why:"Amara can say that Russia administers the islands and Japan claims them, and then give each government’s argument."},
+     {t:"Use only the Japanese name, the Northern Territories", why:"Using only the Japanese name would take the other side."},
+     {t:"Delete the islands from the paper", why:"Amara can keep the islands in the paper and discuss them neutrally."},
+     {t:"Say the dispute was settled in 2018 by Abe and Putin", why:"In 2018 Abe and Putin only agreed to speed up the talks."}]},
    {id:"e4u23-q36", lesson:"e4u23-l4", level:3, q:"Which evidence most challenges the claim that economic interdependence keeps Japan–China relations stable?", options:[
-     {t:"China used economic measures in a 2025–26 political dispute", ok:true, why:"Right: travel advice, seafood curbs and export restrictions. Economic ties became tools of pressure; a liberal might reply that neither side used force."},
-     {t:"Both joined RCEP", why:"That supports interdependence."},
-     {t:"The 1978 treaty is in force", why:"Says little about the mechanism."},
-     {t:"Japanese firms still invest heavily in China despite tension", why:"That shows continued interdependence."}]},
+     {t:"China used economic measures in a 2025–26 political dispute", ok:true, why:"China used travel advice, seafood curbs and export restrictions, so economic ties became tools of pressure. A liberal might reply that neither side used force."},
+     {t:"Both joined RCEP", why:"Joining the same trade agreement supports the claim about interdependence."},
+     {t:"The 1978 treaty is in force", why:"A treaty can stay in force while relations are bad, so this says little about whether trade keeps them stable."},
+     {t:"Japanese firms still invest heavily in China despite tension", why:"Continued investment shows that the two economies still depend on each other, so it doesn’t challenge the claim."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u23-q37", lesson:"e4u23-l5", level:1, q:"By 2025 preliminary OECD data, where did Japan rank among DAC donors by ODA volume?", options:[
-     {t:"Fourth", ok:true, why:"Right: fourth, after Germany, the United States and the United Kingdom, with about 16.2 billion US dollars."},
-     {t:"First", why:"Japan was first by volume in 1989, not in 2025."},
-     {t:"Tenth", why:"It was thirteenth by ODA/GNI ratio, but fourth by volume."},
+     {t:"Fourth", ok:true, why:"Japan gave about 16.2 billion US dollars and came after Germany, the United States and the United Kingdom."},
+     {t:"First", why:"Japan was first by volume in 1989, but not in 2025."},
+     {t:"Tenth", why:"Japan was thirteenth by its ODA/GNI ratio, but fourth by volume."},
      {t:"Japan is not a DAC member", why:"Japan has been a DAC member since the 1960s."}]},
    {id:"e4u23-q38", lesson:"e4u23-l5", level:2, q:"What is “offer-type cooperation” in the 2023 Charter?", options:[
-     {t:"Japan proposes packages built on its own strengths", ok:true, why:"Right: Japan proactively proposes cooperation packages, not only responding to requests. It complements the request-based principle."},
-     {t:"Japan offers weapons through ODA", why:"ODA stays non-military."},
-     {t:"Partners make offers to Japan, which then chooses what to fund", why:"It is Japan that proposes."},
-     {t:"Japan ends all loans", why:"Yen loans continue."}]},
+     {t:"Japan proposes packages built on its own strengths", ok:true, why:"Japan suggests cooperation packages itself and doesn’t only wait for requests. This approach adds to the request-based principle and doesn’t replace it."},
+     {t:"Japan offers weapons through ODA", why:"ODA stays non-military, so it can’t be used for weapons."},
+     {t:"Partners make offers to Japan, which then chooses what to fund", why:"The offers go the other way: Japan makes the proposal."},
+     {t:"Japan ends all loans", why:"Japan hasn’t ended its loans. Yen loans continue."}]},
    {id:"e4u23-q39", lesson:"e4u23-l5", level:2, q:"How many times has Japan been elected a non-permanent member of the UN Security Council (as of 2026)?", options:[
-     {t:"12, more than any other member", ok:true, why:"Right; the latest term was 2023–24."},
-     {t:"Never", why:"It has served often."},
-     {t:"3", why:"Far too few: it has served 12 elected terms."},
-     {t:"It is a permanent member", why:"It seeks a permanent seat but does not have one."}]},
+     {t:"12, more than any other member", ok:true, why:"Japan’s latest term was 2023–24."},
+     {t:"Never", why:"Japan has served on the Council many times."},
+     {t:"3", why:"The number is much higher. Japan has served 12 elected terms."},
+     {t:"It is a permanent member", why:"Japan would like a permanent seat, but it doesn’t have one."}]},
    {id:"e4u23-q40", lesson:"e4u23-l5", level:1, q:"What are the UN Charter’s “enemy state” clauses?", options:[
-     {t:"References to the Allies’ wartime enemies, still in the text", ok:true, why:"Right: Articles 53, 77 and 107 refer to the Allies’ Second World War enemies. The 2005 World Summit resolved to delete them, but the Charter has not been amended."},
-     {t:"Rules allowing the Security Council to sanction any state at all", why:"Sanctions come under Chapter VII."},
-     {t:"A list of states banned from joining the UN after the Second World War", why:"No such list exists."},
-     {t:"Clauses added in 1990", why:"They date from 1945."}]},
+     {t:"References to the Allies’ wartime enemies, still in the text", ok:true, why:"Articles 53, 77 and 107 refer to the Allies’ enemies in the Second World War. The 2005 World Summit resolved to delete these references, but the Charter hasn’t been amended."},
+     {t:"Rules allowing the Security Council to sanction any state at all", why:"Chapter VII of the Charter deals with sanctions."},
+     {t:"A list of states banned from joining the UN after the Second World War", why:"The Charter has no such list."},
+     {t:"Clauses added in 1990", why:"These clauses are as old as the Charter itself, which dates from 1945."}]},
    {id:"e4u23-q41", lesson:"e4u23-l5", level:2, q:"After the US left the TPP in 2017, what did Japan do?", options:[
-     {t:"Led the other ten to sign the CPTPP in 2018", ok:true, why:"Right; the UK joined in 2024."},
-     {t:"Left the negotiations too", why:"It led the rescue."},
-     {t:"Joined NAFTA", why:"Not relevant."},
-     {t:"Signed a free trade agreement only with China", why:"Not what happened."}]},
+     {t:"Led the other ten to sign the CPTPP in 2018", ok:true, why:"Japan led the talks after the US left, and the UK joined the CPTPP in 2024."},
+     {t:"Left the negotiations too", why:"Japan stayed in and led the effort to save the agreement."},
+     {t:"Joined NAFTA", why:"NAFTA is a North American agreement, so it has nothing to do with Japan’s response."},
+     {t:"Signed a free trade agreement only with China", why:"Japan didn’t sign an agreement like this after the US left the TPP."}]},
    {id:"e4u23-q42", lesson:"e4u23-l5", level:1, q:"Japan’s NDC (February 2025) targets cuts from fiscal 2013 levels of…", options:[
-     {t:"60% by fiscal 2035", ok:true, why:"Right, and 73% by fiscal 2040, on a path to net zero by 2050."},
-     {t:"20% by 2035", why:"Too low: the 2035 target is 60%."},
-     {t:"100% by 2030", why:"Net zero is set for 2050."},
-     {t:"No numerical target", why:"The NDC gives numbers."}]},
+     {t:"60% by fiscal 2035", ok:true, why:"Japan also aims for a 73% cut by fiscal 2040, on a path to net zero by 2050."},
+     {t:"20% by 2035", why:"The figure of 20% is too low. The target for 2035 is 60%."},
+     {t:"100% by 2030", why:"A 100% cut would mean net zero, and Japan has set that goal for 2050."},
+     {t:"No numerical target", why:"Japan’s NDC does include numbers."}]},
    {id:"e4u23-q43", lesson:"e4u23-l5", level:2, q:"How does the Joint Crediting Mechanism work?", options:[
-     {t:"Japan backs green projects abroad and counts some cuts as its own", ok:true, why:"Right: Japan supports low-carbon projects abroad and counts part of the reductions toward its own target, under Article 6 of the Paris Agreement. The goal is about 100 million tonnes of CO₂ by fiscal 2030 under the NDC."},
-     {t:"Japan buys oil at a discount", why:"Not related."},
-     {t:"It taxes imports by carbon content", why:"That is a border carbon adjustment."},
-     {t:"It is a UN fund that pays poorer countries for loss and damage", why:"That is a different mechanism."}]},
+     {t:"Japan backs green projects abroad and counts some cuts as its own", ok:true, why:"Japan supports low-carbon projects abroad and counts part of the reductions toward its own target, under Article 6 of the Paris Agreement. Under the NDC, the goal is about 100 million tonnes of CO₂ by fiscal 2030."},
+     {t:"Japan buys oil at a discount", why:"The mechanism is about cutting emissions and has nothing to do with buying oil."},
+     {t:"It taxes imports by carbon content", why:"A tax on imports based on their carbon content is called a border carbon adjustment."},
+     {t:"It is a UN fund that pays poorer countries for loss and damage", why:"The UN has a different mechanism for loss and damage."}]},
    {id:"e4u23-q44", lesson:"e4u23-l5", level:3, q:"Which research design is strongest for a paper on why Japan created OSA in 2023?", options:[
-     {t:"Test rival explanations against documents and Diet debates", ok:true, why:"Right: compare realist, institutional and domestic-politics explanations. Trace documents and Diet debates from 2022–23. Check partners’ statements."},
-     {t:"Quote the Foreign Ministry’s press release as proof of motive", why:"Official texts are claims, not proof."},
-     {t:"Explain it by Japanese culture", why:"A national-character explanation."},
-     {t:"Use only one newspaper", why:"Too narrow and possibly slanted."}]},
+     {t:"Test rival explanations against documents and Diet debates", ok:true, why:"This design compares realist, institutional and domestic-politics explanations. You’d trace documents and Diet debates from 2022–23, and check what partners said."},
+     {t:"Quote the Foreign Ministry’s press release as proof of motive", why:"Official texts tell you what a government claims. They don’t prove its motives."},
+     {t:"Explain it by Japanese culture", why:"This design explains policy by national character, and nobody can test that."},
+     {t:"Use only one newspaper", why:"One newspaper gives you too little evidence, and it may be slanted."}]},
    {id:"e4u23-q45", lesson:"e4u23-l5", level:3, q:"Which sentence about the Fukushima treated-water release is neutral and accurate?", options:[
-     {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"Right: dated and attributed. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards; China’s government objected and banned Japanese seafood."},
-     {t:"Japan is poisoning the ocean", why:"Adopts one side’s framing."},
-     {t:"All objections are unscientific politics, since the IAEA review settled every question", why:"Dismisses critics instead of attributing."},
-     {t:"No country objected", why:"China objected strongly."}]}
+     {t:"After an IAEA review, Japan began releases in 2023; China’s government objected", ok:true, why:"This sentence gives a date and says who objected. Japan began releases in August 2023 after an IAEA review found the plan consistent with international safety standards. China’s government objected and banned Japanese seafood."},
+     {t:"Japan is poisoning the ocean", why:"This sentence presents one side’s view as if it were a fact."},
+     {t:"All objections are unscientific politics, since the IAEA review settled every question", why:"This sentence dismisses the critics and doesn’t report who they are or what they say."},
+     {t:"No country objected", why:"China objected strongly to the release."}]}
   ]
 });

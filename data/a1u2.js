@@ -106,58 +106,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l1-x1", after:2, type:"mcq", q:"Which situation shows **listening**, not only hearing?", options:[
-      {t:"Ana hears her neighbor’s radio through the wall all evening.", why:"The sound reaches her, but she isn’t trying to build any meaning from it. That is hearing."},
-      {t:"Ana repeats back the bus times her neighbor gave her, to check them.", ok:true, why:"She takes in the message, builds its meaning and responds to it. Those are the three parts of the ILA definition."},
-      {t:"Ana says “Mm-hm” while reading her messages.", why:"That is a response to the sound, not to the message. It may be pseudo-listening."},
-      {t:"Ana notices that someone in the café is speaking Portuguese at the next table.", why:"Noticing a sound or a language is hearing. Listening means working out what the message means and responding."}
+      {t:"Ana hears her neighbor’s radio through the wall all evening.", why:"The sound of the radio reaches Ana, but she isn’t trying to work out what it means. She’s only hearing it."},
+      {t:"Ana repeats back the bus times her neighbor gave her, to check them.", ok:true, why:"Ana takes in the message, works out its meaning and responds to it. These are the three parts of the ILA definition."},
+      {t:"Ana says “Mm-hm” while reading her messages.", why:"Ana is responding to the sound of a voice, not to the message. This may be pseudo-listening."},
+      {t:"Ana notices that someone in the café is speaking Portuguese at the next table.", why:"If you only notice a sound or a language, you’re hearing. You’re listening when you work out what the message means and respond to it."}
     ]},
     {id:"a1u2-l1-x2", after:3, type:"match", q:"Match each HURIER step to what the listener does.", pairs:[
-      ["Understanding","Works out what “pick up Grandma Thursday” means","Understanding is building the meaning of the words."],
-      ["Remembering","Still knows the plan on Thursday","Remembering keeps the message long enough to use it."],
-      ["Interpreting","Notices the speaker sounds worried","Interpreting reads tone and situation as well as words."],
-      ["Evaluating","Asks himself whether he can leave work early","Evaluating means judging the message: is it true, fair, possible?"],
-      ["Responding","Says, “OK, I’ll get her at four”","Responding shows the speaker what you understood."]
+      ["Understanding","Works out what “pick up Grandma Thursday” means","The listener works out the meaning of the words, and this step is called understanding."],
+      ["Remembering","Still knows the plan on Thursday","The listener keeps the message in mind long enough to use it on Thursday."],
+      ["Interpreting","Notices the speaker sounds worried","When you interpret, you pay attention to the tone and the situation as well as the words."],
+      ["Evaluating","Asks himself whether he can leave work early","To evaluate a message, you ask yourself if it’s true, fair or possible."],
+      ["Responding","Says, “OK, I’ll get her at four”","When you respond, the speaker can tell what you understood."]
     ]},
     {id:"a1u2-l1-x3", after:3, type:"mcq", q:"Hana’s friend says, “Sure, I’d love to help you move,” but she sighs and looks away. Hana thanks her and plans the move around her. Which HURIER step did Hana skip?", options:[
-      {t:"Understanding", why:"Hana understood the words. The problem was the sigh and the look away."},
-      {t:"Remembering", why:"She remembered the offer well enough to plan around it."},
-      {t:"Interpreting", ok:true, why:"The sigh and the look away are part of the message. Interpreting means reading tone and situation, not only the words."},
-      {t:"Responding", why:"She did respond (she said thank you). The problem was what she understood before she responded."}
+      {t:"Understanding", why:"Hana understood the words. She didn’t pay attention to the sigh and the look away."},
+      {t:"Remembering", why:"Hana remembered the offer well enough to plan the move around it."},
+      {t:"Interpreting", ok:true, why:"The sigh and the look away are part of the message. When you interpret, you look at the tone and the situation, not only at the words."},
+      {t:"Responding", why:"Hana did respond, because she said thank you. The problem came before that, in what she understood."}
     ]},
     {id:"a1u2-l1-x4", after:5, type:"mcq", q:"According to Nichols and Stevens (1957), why do listeners have “spare thinking time”?", options:[
-      {t:"Speakers pause a lot between sentences.", why:"Pauses help, but that was not their point. Their point was about speed."},
-      {t:"People can think faster than others speak.", ok:true, why:"They put the average American’s speech at about 125 words per minute, and thought runs much faster. The question is what the listener does with the gap."},
-      {t:"Most talks repeat the same idea many times.", why:"Some do, but the gap exists even in a talk with no repetition."},
-      {t:"Listeners only need to catch the first sentence.", why:"Nobody claims this. The first sentence often frames a talk, but the details matter too."}
+      {t:"Speakers pause a lot between sentences.", why:"Pauses can help listeners, but Nichols and Stevens were writing about speed."},
+      {t:"People can think faster than others speak.", ok:true, why:"They wrote that the average American speaks at about 125 words per minute, and that thought runs much faster. What matters is how the listener uses the extra time."},
+      {t:"Most talks repeat the same idea many times.", why:"Some talks do repeat ideas, but listeners have spare time even when nothing is repeated."},
+      {t:"Listeners only need to catch the first sentence.", why:"Nichols and Stevens didn’t say this. The first sentence often tells you what a talk is about, but you need the details too."}
     ]},
     {id:"a1u2-l1-x5", after:5, type:"mcq", q:"A trainer says: “Research proves we remember exactly 10% of what we hear.” What is the best response?", options:[
-      {t:"Accept it, because trainers usually check their numbers.", why:"Neat percentages like this are often repeated without a source. Being a trainer doesn’t make a figure true."},
-      {t:"Ask which study it comes from.", ok:true, why:"The best-known tests (Nichols, 1950s) gave different, rougher figures that varied with the talk. Asking for the source is fair and polite."},
-      {t:"Say that people remember everything they hear.", why:"That goes too far the other way. Studies do show that listeners lose much of a talk."},
-      {t:"Say the number must be higher, because Nichols found 50%.", why:"Nichols’s figures were rough, from old tests, and they changed over time (about 25% after two months). Arguing with one exact number by using another misses the point."}
+      {t:"Accept it, because trainers usually check their numbers.", why:"People often repeat neat percentages like this without a source. A figure isn’t true just because a trainer says it."},
+      {t:"Ask which study it comes from.", ok:true, why:"The best-known tests, by Nichols in the 1950s, gave rougher figures, and they varied with the talk. It’s fair and polite to ask for the source."},
+      {t:"Say that people remember everything they hear.", why:"This goes too far the other way. Studies do show that listeners lose much of what they hear in a talk."},
+      {t:"Say the number must be higher, because Nichols found 50%.", why:"Nichols’s figures were rough, came from old tests and changed over time (about 25% after two months). It doesn’t help to answer one exact number with another."}
     ]},
     {id:"a1u2-l1-x6", after:6, type:"spot", q:"Mateo is telling Yuki about a problem. Tap each of Yuki’s responses that is a sign of **pseudo-listening**.", ask:"is pseudo-listening", parts:[
       "Mateo: The landlord says the rent goes up in June.\nYuki: ",
-      {t:"“Yeah, yeah.”", flag:true, why:"This would fit any message. It shows the sound arrived, not the meaning."},
+      {t:"“Yeah, yeah.”", flag:true, why:"Yuki could say this to any message. Mateo can only tell that the sound arrived, not that Yuki understood him."},
       "\nMateo: By almost 15%. I don’t think I can stay.\nYuki: ",
-      {t:"“Wait, 15%? From June?”", flag:false, why:"Yuki repeats two details and checks them. That is real listening."},
+      {t:"“Wait, 15%? From June?”", flag:false, why:"Yuki repeats two details and checks them. This is real listening."},
       "\nMateo: So I might move back in with my parents.\nYuki: ",
-      {t:"“Cool. Did you watch the game?”", flag:true, why:"The reply ignores a big piece of news. Yuki’s mind was elsewhere."},
+      {t:"“Cool. Did you watch the game?”", flag:true, why:"Mateo has just shared some big news, and this reply ignores it. Yuki’s mind was somewhere else."},
       "\nMateo: Never mind.\nYuki: ",
-      {t:"“Sorry, I wasn’t listening. Moving back home: how do you feel about that?”", flag:false, why:"Yuki notices the problem, admits it and returns to the message. That repairs the moment."}
+      {t:"“Sorry, I wasn’t listening. Moving back home: how do you feel about that?”", flag:false, why:"Yuki notices the problem, admits it and goes back to what Mateo said. This repairs the moment."}
     ]},
     {id:"a1u2-l1-x7", after:9, type:"match", q:"Match each situation to the most useful listening purpose.", pairs:[
-      ["Your building manager’s voice message about water repairs","Act on it: who, what, when","You need to do something with this message, so listen for the action details."],
-      ["A friend telling you about a hard week","Support: feelings and needs","The message is mostly about how your friend feels."],
-      ["A salesperson explaining a phone plan","Decide: claims and evidence","You need to judge the offer before you agree to it."],
-      ["A talk at a meeting your team lead missed","Report: main point and details","You will pass it on, so you need the frame and a few details."]
+      ["Your building manager’s voice message about water repairs","Act on it: who, what, when","You have to do something about this message, so listen for who, what and when."],
+      ["A friend telling you about a hard week","Support: feelings and needs","Your friend is mostly telling you how the week felt, so listen for feelings."],
+      ["A salesperson explaining a phone plan","Decide: claims and evidence","You have to judge the offer before you agree to it."],
+      ["A talk at a meeting your team lead missed","Report: main point and details","You’ll pass the talk on to your team lead, so you need the main point and a few details."]
     ]},
     {id:"a1u2-l1-x8", after:11, type:"order", q:"Put these listening steps for a voice message in a useful order.", items:[
-      {t:"Decide your purpose: “I need to act on this.”", why:"A purpose first tells your attention what to look for."},
-      {t:"Stop other tasks and play the message.", why:"Split attention is the most common cause of missed details."},
-      {t:"Note who, what changed, what to do and by when.", why:"These are the parts you need in order to act."},
-      {t:"Check numbers by playing the message again if you can.", why:"Times and phone numbers are easy to mishear."},
-      {t:"Act, or pass the message on in a few clear sentences.", why:"Responding is the last step of listening."}
+      {t:"Decide your purpose: “I need to act on this.”", why:"If you know your purpose first, you know what to listen for."},
+      {t:"Stop other tasks and play the message.", why:"People most often miss details because they’re doing something else at the same time."},
+      {t:"Note who, what changed, what to do and by when.", why:"You need this information before you can act on the message."},
+      {t:"Check numbers by playing the message again if you can.", why:"It’s easy to mishear a time or a phone number."},
+      {t:"Act, or pass the message on in a few clear sentences.", why:"Responding is the last step of listening, so act on the message or pass it on."}
     ]}
    ],
    apply:{
@@ -241,58 +241,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l2-x1", after:0, type:"sort", q:"Where does each barrier start?", buckets:["Outside","Body","Mind","Between people"], items:[
-      {t:"A neighbor’s lawn mower during a phone call", b:0, why:"The sound comes from the environment, outside the listener."},
-      {t:"A headache after a long day", b:1, why:"Pain and tiredness are body barriers: they reduce how long you can pay attention."},
-      {t:"Worry about a bill while a friend talks", b:2, why:"The worry is a thought that pulls attention inward."},
-      {t:"Ignoring a junior colleague’s idea because she is new", b:3, why:"The barrier is about the relationship (status), not the idea itself."},
-      {t:"A frozen video picture", b:0, why:"A technical problem is an outside barrier. Fix the connection or switch to audio."},
-      {t:"Planning your answer while someone is still speaking", b:2, why:"Reply-rehearsing is a mind barrier: your attention moves to your own words."}
+      {t:"A neighbor’s lawn mower during a phone call", b:0, why:"The noise comes from outside, not from the listener."},
+      {t:"A headache after a long day", b:1, why:"When you’re tired or in pain, you can’t pay attention for as long as usual. These are body barriers."},
+      {t:"Worry about a bill while a friend talks", b:2, why:"The worry is a thought. It pulls your attention away from your friend."},
+      {t:"Ignoring a junior colleague’s idea because she is new", b:3, why:"The listener ignores the idea because of the colleague’s status, not because of the idea itself. The barrier is in their relationship."},
+      {t:"A frozen video picture", b:0, why:"A technical problem comes from outside. Fix the connection or switch to audio."},
+      {t:"Planning your answer while someone is still speaking", b:2, why:"If you plan your answer, your attention moves to your own words. This is a mind barrier called reply-rehearsing."}
     ]},
     {id:"a1u2-l2-x2", after:3, type:"match", q:"Match each barrier to an example.", pairs:[
-      ["Selective listening","Noor remembers the raise but not the new targets that came with it","She kept the part she liked and let the rest pass."],
-      ["Defensive listening","“Could we check the dates?” sounds to Ben like “You got the dates wrong.”","He hears an attack in a neutral request."],
-      ["Reply-rehearsing","Ama prepares her counter-argument while Joel is still explaining","Her attention moves to her own next words."],
-      ["Assumption","Diego finishes the speaker’s sentence in his head, and gets it wrong","He filled the gap with what he expected."]
+      ["Selective listening","Noor remembers the raise but not the new targets that came with it","Noor remembered the part that she liked and didn’t take in the rest."],
+      ["Defensive listening","“Could we check the dates?” sounds to Ben like “You got the dates wrong.”","The question about the dates was neutral, but Ben heard an attack."],
+      ["Reply-rehearsing","Ama prepares her counter-argument while Joel is still explaining","Ama is thinking about what she’ll say next, so she can’t follow Joel."],
+      ["Assumption","Diego finishes the speaker’s sentence in his head, and gets it wrong","Diego didn’t wait for the end of the sentence. He filled it in with what he expected to hear."]
     ]},
     {id:"a1u2-l2-x3", after:3, type:"mcq", q:"In the example, why did Lin miss Paolo’s compliment?", options:[
-      {t:"Paolo spoke too fast for her to follow every word.", why:"Nothing in the example suggests speed. The problem started in Lin’s mind."},
-      {t:"She expected criticism and was planning her defense.", ok:true, why:"An assumption led to defensive listening and reply-rehearsing, so she missed what Paolo actually said."},
-      {t:"There was too much noise in the room for her to hear him.", why:"The example has no outside barrier. Everything happened in Lin’s thoughts."},
+      {t:"Paolo spoke too fast for her to follow every word.", why:"The example doesn’t say that Paolo spoke fast. The problem started in Lin’s mind."},
+      {t:"She expected criticism and was planning her defense.", ok:true, why:"Lin assumed that Paolo would criticize her. She listened defensively and rehearsed her reply, so she missed what he really said."},
+      {t:"There was too much noise in the room for her to hear him.", why:"The example doesn’t mention any noise. The barrier was in Lin’s own thoughts."},
       {t:"Paolo didn’t say it clearly.", why:"Paolo said it clearly: “your region did better than anyone expected”."}
     ]},
     {id:"a1u2-l2-x4", after:4, type:"mcq", q:"Halfway through a talk, Dmitri has an idea he wants to share later. What is the best way to keep it without losing the speaker?", options:[
-      {t:"Repeat the idea to himself until the speaker finishes.", why:"That is reply-rehearsing. His attention stays on his idea, not the talk."},
-      {t:"Interrupt right away so he doesn’t forget.", why:"Interrupting stops the speaker and may make him miss the rest. A short note keeps the idea safely."},
-      {t:"Write one or two words to hold the idea, then return to the speaker.", ok:true, why:"A short note frees his mind to listen again."},
-      {t:"Forget it, because ideas that come during a talk are only distractions.", why:"His idea may be useful. The aim is to keep it without stopping listening."}
+      {t:"Repeat the idea to himself until the speaker finishes.", why:"If Dmitri keeps repeating his idea, he’s rehearsing a reply. His attention stays on the idea and not on the talk."},
+      {t:"Interrupt right away so he doesn’t forget.", why:"An interruption stops the speaker, and Dmitri may miss the rest of the talk. A short note would keep his idea safe too."},
+      {t:"Write one or two words to hold the idea, then return to the speaker.", ok:true, why:"When the idea is on paper, Dmitri doesn’t have to hold it in his head, and he can listen again."},
+      {t:"Forget it, because ideas that come during a talk are only distractions.", why:"Dmitri’s idea may be useful. He can keep it and still go on listening."}
     ]},
     {id:"a1u2-l2-x5", after:4, type:"spot", q:"Tap each reply that **checks** the speaker’s meaning before reacting, instead of reacting defensively.", ask:"checks meaning first", parts:[
       "Manager: “Can we go through your report together this afternoon?”\n",
-      {t:"“Is something wrong with it?”", flag:false, why:"This is a question, but it jumps to a defensive guess that something is wrong."},
+      {t:"“Is something wrong with it?”", flag:false, why:"The person does ask a question, but already assumes that something is wrong."},
       "\n",
-      {t:"“Sure. Is there a part you’d like to focus on?”", flag:true, why:"It agrees and asks what the manager means, without assuming criticism."},
+      {t:"“Sure. Is there a part you’d like to focus on?”", flag:true, why:"The person agrees and asks what the manager means. They don’t assume that it’s criticism."},
       "\n",
-      {t:"“I followed the template exactly.”", flag:false, why:"This defends against an attack that hasn’t happened."},
+      {t:"“I followed the template exactly.”", flag:false, why:"Nobody has criticized anything yet, but the person is already defending their work."},
       "\n",
-      {t:"“OK. What would you like us to look at?”", flag:true, why:"It checks the purpose of the meeting first."}
+      {t:"“OK. What would you like us to look at?”", flag:true, why:"The person first finds out what the meeting is for."}
     ]},
     {id:"a1u2-l2-x6", after:6, type:"mcq", q:"Grace is in her first week at a company where people often hint at problems. Her lead says, “The timeline might be a little ambitious.” What is the most useful response?", options:[
-      {t:"“Thanks!” and continue as planned.", why:"She may miss a real warning. In many workplaces a hint like this means “please change something”."},
-      {t:"“Do you mean we should move the deadline, or cut some work?”", ok:true, why:"She checks what the hint means without assuming. This works in direct and indirect cultures alike."},
-      {t:"“Why are you criticizing my plan?”", why:"That is defensive listening. The lead hasn’t said what the problem is yet."},
-      {t:"Decide that the lead is being vague on purpose to avoid blame.", why:"That is an assumption about the person. Asking is quicker and fairer."}
+      {t:"“Thanks!” and continue as planned.", why:"Grace may miss a real warning. In many workplaces, a hint like this means “please change something”."},
+      {t:"“Do you mean we should move the deadline, or cut some work?”", ok:true, why:"Grace doesn’t assume anything. She asks what the hint means, and this works in direct cultures and in indirect ones."},
+      {t:"“Why are you criticizing my plan?”", why:"The lead hasn’t said yet what the problem is. If Grace hears an attack now, she’s listening defensively."},
+      {t:"Decide that the lead is being vague on purpose to avoid blame.", why:"Grace would be making an assumption about the lead. It’s quicker and fairer to ask."}
     ]},
     {id:"a1u2-l2-x7", after:6, type:"mcq", q:"Which statement about barriers is accurate?", options:[
-      {t:"If you miss something said in English, the cause is always your own English.", why:"Native speakers miss things too, because of noise, tiredness, worry and assumptions."},
-      {t:"Outside barriers are the only ones you can fix.", why:"Mind barriers can be noticed and managed. That is a large part of the skill."},
-      {t:"Many barriers start inside the listener, so the listener can work on them.", ok:true, why:"Assumptions, feelings, selective attention and reply-rehearsing all start inside, and all respond to practice."},
-      {t:"Good listeners never have wandering thoughts.", why:"Everyone’s mind wanders. Good listeners notice and return."}
+      {t:"If you miss something said in English, the cause is always your own English.", why:"Native speakers miss things too, because of noise, tiredness, worry or assumptions."},
+      {t:"Outside barriers are the only ones you can fix.", why:"You can also notice what’s going on in your mind and manage it. This is a large part of listening well."},
+      {t:"Many barriers start inside the listener, so the listener can work on them.", ok:true, why:"Assumptions, feelings, selective attention and reply-rehearsing all start inside the listener. You can get better at each of them with practice."},
+      {t:"Good listeners never have wandering thoughts.", why:"Everyone’s mind wanders. Good listeners notice it and come back to the speaker."}
     ]},
     {id:"a1u2-l2-x8", after:7, type:"order", q:"Put the parts of a useful listening plan in order, as in the model answer.", items:[
-      {t:"Describe the situation", why:"The plan needs a real, repeated situation to work on."},
-      {t:"Name your main barrier and where it starts", why:"Where it starts tells you what kind of fix to use."},
-      {t:"Choose two specific actions", why:"Specific actions can be done; wishes can’t."},
-      {t:"Decide how you will check if it worked", why:"A check tells you whether to keep the plan or change it."}
+      {t:"Describe the situation", why:"Start with a real situation that happens to you again and again."},
+      {t:"Name your main barrier and where it starts", why:"When you know where the barrier starts, you know what kind of fix you need."},
+      {t:"Choose two specific actions", why:"You can carry out a specific action. A wish like “listen better” doesn’t tell you what to do."},
+      {t:"Decide how you will check if it worked", why:"When you check the results, you’ll know whether to keep the plan or change it."}
     ]}
    ],
    apply:{
@@ -389,56 +389,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l3-x1", after:0, type:"mcq", q:"According to Rogers and Farson, what does “listening for total meaning” mean?", options:[
-      {t:"Remembering every word exactly", why:"Exact memory isn’t the point. Total meaning is about the content and the feeling under it."},
-      {t:"Hearing the content and the feeling or attitude under it", ok:true, why:"Their example was a machinist who says he is “finally finished with that damned lathe setup”. The extra words carry a feeling that the plain fact doesn’t."},
-      {t:"Checking whether the facts are true", why:"That is critical listening (Lesson 7). It matters, but it isn’t what Rogers and Farson meant here."},
-      {t:"Waiting until the speaker has said everything before you react", why:"Waiting helps, but total meaning is about what you listen for, not when."}
+      {t:"Remembering every word exactly", why:"You don’t need to remember every word. Total meaning is about the content and the feeling behind it."},
+      {t:"Hearing the content and the feeling or attitude under it", ok:true, why:"Rogers and Farson wrote about a machinist who says he’s “finally finished with that damned lathe setup”. The extra words show a feeling that the plain fact doesn’t."},
+      {t:"Checking whether the facts are true", why:"If you check whether facts are true, you’re listening critically (Lesson 7). It matters, but Rogers and Farson meant something else here."},
+      {t:"Waiting until the speaker has said everything before you react", why:"It helps to wait, but total meaning is about what you listen for, not about when you react."}
     ]},
     {id:"a1u2-l3-x2", after:1, type:"mcq", q:"Wei listens to his manager with his eyes on the table, as he was taught to do with seniors. His new colleague thinks Wei is not listening. What is the best advice?", options:[
-      {t:"Wei is being rude, and he must learn to look people in the eye at work.", why:"His habit shows respect where he learned it. The rule is to show attention in a way that fits the person and the place."},
-      {t:"Wei can show attention in other ways, such as nods and reflections.", ok:true, why:"Attention can be shown in many ways. Reflecting content shows it more clearly than eye contact does."},
-      {t:"The colleague is wrong, so Wei should change nothing.", why:"Wei can’t control the colleague’s view, but he can add other signals so his attention is clear."},
-      {t:"Eye contact doesn’t matter in any culture.", why:"It matters a lot to many people. It just doesn’t mean the same thing everywhere."}
+      {t:"Wei is being rude, and he must learn to look people in the eye at work.", why:"Where Wei learned this habit, it shows respect. People should show attention in a way that fits the person and the place."},
+      {t:"Wei can show attention in other ways, such as nods and reflections.", ok:true, why:"Wei has many ways to show that he’s listening. If he reflects what someone said, this is even clearer than eye contact."},
+      {t:"The colleague is wrong, so Wei should change nothing.", why:"Wei can’t control what his colleague thinks, but he can give other signals so that his attention is clear."},
+      {t:"Eye contact doesn’t matter in any culture.", why:"Eye contact matters a lot to many people. It just doesn’t mean the same thing everywhere."}
     ]},
     {id:"a1u2-l3-x3", after:2, type:"spot", q:"Tap each **minimal encourager** in the listener’s lines.", ask:"is a minimal encourager", parts:[
       "Speaker: So I got to the station, and the train was gone.\nListener: ",
-      {t:"“Oh no.”", flag:true, why:"This is a tiny signal of concern that keeps the speaker going."},
+      {t:"“Oh no.”", flag:true, why:"With two short words, the listener shows concern, and the speaker goes on."},
       "\nSpeaker: And the next one was in two hours.\nListener: ",
-      {t:"“Two hours?”", flag:true, why:"Repeating one surprising detail as a question is a minimal encourager."},
+      {t:"“Two hours?”", flag:true, why:"If you repeat one surprising detail as a question, it’s a minimal encourager."},
       "\nSpeaker: So I called a taxi, and it cost a fortune.\nListener: ",
-      {t:"“You should have checked the schedule first.”", flag:false, why:"That is judging, a blocking response. It doesn’t encourage the speaker to go on."},
+      {t:"“You should have checked the schedule first.”", flag:false, why:"The listener is judging the speaker. This is a blocking response, and it doesn’t help the speaker to go on."},
       "\nSpeaker: Yeah. Anyway, I got there.\nListener: ",
-      {t:"“What happened when you arrived?”", flag:false, why:"This is a full open question that asks for something specific. An encourager like “and then?” only hands the turn back."}
+      {t:"“What happened when you arrived?”", flag:false, why:"This is a full open question about something specific. A minimal encourager like “and then?” only gives the turn back to the speaker."}
     ]},
     {id:"a1u2-l3-x4", after:3, type:"mcq", q:"Ana: “I’ve applied for eleven jobs and heard nothing back.” Which response reflects **feeling**?", options:[
-      {t:"“Eleven applications, and no replies.”", why:"This reflects content: the facts she gave."},
-      {t:"“That sounds really discouraging.”", ok:true, why:"It names a likely feeling, and “sounds” makes it a guess she can correct."},
-      {t:"“Have you tried changing your résumé?”", why:"This is advice, offered before she has asked for it."},
-      {t:"“Which companies?”", why:"This is a closed request for detail. It may come later, but it doesn’t reflect anything yet."}
+      {t:"“Eleven applications, and no replies.”", why:"This reply reflects the content, because it repeats the facts that Ana gave."},
+      {t:"“That sounds really discouraging.”", ok:true, why:"The listener names a feeling that Ana probably has. The word “sounds” makes it a guess, so she can correct it."},
+      {t:"“Have you tried changing your résumé?”", why:"The listener gives advice before Ana has asked for it."},
+      {t:"“Which companies?”", why:"This is a closed question about a detail. It may be useful later, but it doesn’t reflect anything that Ana said."}
     ]},
     {id:"a1u2-l3-x5", after:3, type:"mcq", q:"Kemal says: “The new software is OK, I suppose. It just takes me twice as long to do the same reports.” Which reflection is most accurate?", options:[
-      {t:"“So the new software is a disaster and you hate using it.”", why:"It is too strong. He says it is “OK”. A reflection must keep the speaker’s real position."},
-      {t:"“It’s fine, but the reports take you twice as long now.”", ok:true, why:"It keeps both parts: his mild view of the software and the real problem, time."},
-      {t:"“The new software is OK, I suppose.”", why:"That is parroting. It uses his exact words, and only half of them."},
-      {t:"“You should ask your manager for some training on it.”", why:"That is advice, not a reflection."}
+      {t:"“So the new software is a disaster and you hate using it.”", why:"Kemal only says that the software is “OK”, so this is too strong. A reflection has to stay close to what the speaker really thinks."},
+      {t:"“It’s fine, but the reports take you twice as long now.”", ok:true, why:"This reflection keeps both parts: Kemal finds the software fine, and his real problem is the time."},
+      {t:"“The new software is OK, I suppose.”", why:"The listener repeats Kemal’s exact words, and only half of them. This is parroting."},
+      {t:"“You should ask your manager for some training on it.”", why:"The listener tells Kemal what to do. This is advice, not a reflection."}
     ]},
     {id:"a1u2-l3-x6", after:7, type:"match", q:"Match each blocking response to what the speaker may hear.", pairs:[
-      ["“Just look online.”","“Stop talking. Here’s the answer.”","Advice given too soon closes the conversation."],
-      ["“You should have saved more.”","“You’re wrong.”","Judging turns listening into a verdict."],
-      ["“Same thing happened to me…”","“My story matters more.”","Taking over moves the attention to the listener."],
-      ["“Don’t worry, it’ll be fine!”","“Your feeling is too big.”","Making light of it can feel like dismissal."]
+      ["“Just look online.”","“Stop talking. Here’s the answer.”","If advice comes too soon, the speaker feels that the conversation is over."],
+      ["“You should have saved more.”","“You’re wrong.”","The listener has stopped listening and started to judge."],
+      ["“Same thing happened to me…”","“My story matters more.”","The listener starts to talk about themselves, so the attention moves away from the speaker."],
+      ["“Don’t worry, it’ll be fine!”","“Your feeling is too big.”","If you make light of a problem, the speaker may feel that you don’t take it seriously."]
     ]},
     {id:"a1u2-l3-x7", after:9, type:"order", q:"Put these listener moves in a helpful order for a friend who is upset.", items:[
-      {t:"Attend: stop what you’re doing and turn toward them", why:"Attention comes first. Without it, the rest sounds automatic."},
-      {t:"Reflect what you heard: content and feeling", why:"Reflecting shows you understood and lets them correct you."},
-      {t:"Ask an open question", why:"A question helps them think further about their situation."},
-      {t:"Offer advice, if they ask for it", why:"Advice comes last, and only when it is wanted."}
+      {t:"Attend: stop what you’re doing and turn toward them", why:"Give your friend your full attention first. If you don’t, everything else will sound automatic."},
+      {t:"Reflect what you heard: content and feeling", why:"When you reflect, your friend sees that you understood and can correct you if you didn’t."},
+      {t:"Ask an open question", why:"With an open question, you help your friend to think further about the situation."},
+      {t:"Offer advice, if they ask for it", why:"Advice comes last, and only if your friend wants it."}
     ]},
     {id:"a1u2-l3-x8", after:11, type:"mcq", q:"Which response to Taini is a reflection that changes her meaning?", options:[
-      {t:"“So you’re against the new screens.”", ok:true, why:"She said she is not against the screens. Her problem is the extra work and not being asked."},
-      {t:"“So nobody asked the front desk first.”", why:"That is accurate. She said she wished someone had talked to the front desk."},
-      {t:"“You’re worried about some of the older patients.”", why:"That is a fair reflection. She said some older patients will hate the screens."},
-      {t:"“You have to train patients on top of your normal work.”", why:"That is accurate content from her second part."}
+      {t:"“So you’re against the new screens.”", ok:true, why:"Taini said that she isn’t against the screens. Her problem is the extra work, and that nobody asked her."},
+      {t:"“So nobody asked the front desk first.”", why:"This matches what Taini said. She wished that someone had talked to the front desk."},
+      {t:"“You’re worried about some of the older patients.”", why:"This is a fair reflection, because Taini said that some older patients will hate the screens."},
+      {t:"“You have to train patients on top of your normal work.”", why:"This matches the second part of what Taini said."}
     ]}
    ],
    apply:{
@@ -528,57 +528,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l4-x1", after:0, type:"sort", q:"Is each one a **paraphrase** or a **summary**?", buckets:["Paraphrase","Summary"], items:[
-      {t:"“So you’d prefer Tuesday because Monday is busy?”", b:0, why:"It says back one point, in about the same length."},
-      {t:"“To sum up the meeting: the budget is approved, Ana leads the project, and we meet again on the 9th.”", b:1, why:"It takes a whole meeting and keeps the main point, key details and next step."},
-      {t:"“In other words, the price includes delivery.”", b:0, why:"It says back one point, in the listener’s own words."},
-      {t:"“So, overall: the trip is on, we leave at six, and everyone brings their own lunch.”", b:1, why:"It condenses a longer message into its main parts."}
+      {t:"“So you’d prefer Tuesday because Monday is busy?”", b:0, why:"The listener says back one point, and the sentence is about as long as the original."},
+      {t:"“To sum up the meeting: the budget is approved, Ana leads the project, and we meet again on the 9th.”", b:1, why:"This sentence covers a whole meeting. It keeps the main point, the key details and the next step."},
+      {t:"“In other words, the price includes delivery.”", b:0, why:"The listener says back one point in their own words."},
+      {t:"“So, overall: the trip is on, we leave at six, and everyone brings their own lunch.”", b:1, why:"The listener makes a longer message shorter and keeps its main parts."}
     ]},
     {id:"a1u2-l4-x2", after:2, type:"mcq", q:"Fatima says: “I might be able to help on Saturday, if my sister can watch the kids.” Which paraphrase keeps her meaning?", options:[
-      {t:"“Great, so you’ll help on Saturday.”", why:"This drops both the “might” and the condition. Fatima hasn’t promised."},
-      {t:"“So Saturday could work, if your sister can take the kids?”", ok:true, why:"It keeps the uncertainty and the condition, in new words, and checks."},
-      {t:"“I might be able to help on Saturday, if my sister can watch the kids.”", why:"That is parroting. It uses her exact words."},
-      {t:"“So you can’t help on Saturday.”", why:"This turns a maybe into a no."}
+      {t:"“Great, so you’ll help on Saturday.”", why:"Fatima said “might”, and she gave a condition. This reply loses both, but she hasn’t promised anything."},
+      {t:"“So Saturday could work, if your sister can take the kids?”", ok:true, why:"This paraphrase uses new words, but it’s still uncertain and still has the condition. It also checks with Fatima."},
+      {t:"“I might be able to help on Saturday, if my sister can watch the kids.”", why:"The listener uses Fatima’s exact words, so this is parroting."},
+      {t:"“So you can’t help on Saturday.”", why:"Fatima said maybe, and this reply turns it into a no."}
     ]},
     {id:"a1u2-l4-x3", after:3, type:"match", q:"Match each response to the problem it has.", pairs:[
-      ["“So they hated the design.” (They said they liked it, mostly.)","Distorting the meaning","It changes the speaker’s view."],
-      ["“So they want changes, which is so annoying.”","Adding an opinion","The listener’s view gets mixed into the paraphrase."],
-      ["“The client liked the design, mostly, and they want the logo bigger…”","Parroting","It copies the speaker’s words."],
-      ["“So the layout stays, the logo gets bigger, and maybe the green changes.”","No problem: a good paraphrase","It keeps the meaning and the doubt, in fewer words."]
+      ["“So they hated the design.” (They said they liked it, mostly.)","Distorting the meaning","The speakers mostly liked the design, and this reply says that they hated it."],
+      ["“So they want changes, which is so annoying.”","Adding an opinion","The listener puts their own opinion into the paraphrase."],
+      ["“The client liked the design, mostly, and they want the logo bigger…”","Parroting","The listener only copies the speaker’s words."],
+      ["“So the layout stays, the logo gets bigger, and maybe the green changes.”","No problem: a good paraphrase","This paraphrase is shorter, but it keeps the meaning and also the doubt about the green."]
     ]},
     {id:"a1u2-l4-x4", after:5, type:"mcq", q:"Why is “probably” important to keep in a paraphrase?", options:[
-      {t:"It isn’t; small words like that can be left out.", why:"Leaving it out turns a likely result into a promise. Others may act on that."},
-      {t:"It shows how sure the speaker is, which changes what others expect.", ok:true, why:"Certainty is part of the meaning. “Probably Thursday” and “Thursday” lead to different plans."},
-      {t:"It makes the paraphrase longer, and longer answers sound more polite.", why:"Length isn’t the reason. Meaning is."},
-      {t:"Because a paraphrase must use the speaker’s exact words.", why:"A paraphrase uses your own words. But it keeps the meaning, including how sure the speaker is."}
+      {t:"It isn’t; small words like that can be left out.", why:"Without “probably”, a likely result sounds like a promise, and other people may act on it."},
+      {t:"It shows how sure the speaker is, which changes what others expect.", ok:true, why:"It’s part of the meaning how sure the speaker is. People make different plans for “probably Thursday” and for “Thursday”."},
+      {t:"It makes the paraphrase longer, and longer answers sound more polite.", why:"The word matters because of its meaning, not because it makes the sentence longer."},
+      {t:"Because a paraphrase must use the speaker’s exact words.", why:"In a paraphrase, you use your own words. But you keep the meaning, including how sure the speaker is."}
     ]},
     {id:"a1u2-l4-x5", after:6, type:"order", q:"Put the parts of a spoken summary in the recommended order.", items:[
-      {t:"The main point in one sentence", why:"Starting with the point means the listener has it even if you are interrupted."},
-      {t:"Two or three key details", why:"Details support the point: dates, numbers, places."},
-      {t:"The next step and who does it", why:"This tells people what to do now."},
-      {t:"A check-back question", why:"It lets the speaker correct anything you got wrong."}
+      {t:"The main point in one sentence", why:"If you start with the main point, the listener has it even if somebody interrupts you."},
+      {t:"Two or three key details", why:"Dates, numbers and places support the main point, so they come after it."},
+      {t:"The next step and who does it", why:"Now people know what to do."},
+      {t:"A check-back question", why:"With this question, the speaker can correct anything that you got wrong."}
     ]},
     {id:"a1u2-l4-x6", after:6, type:"spot", q:"Kofi summarizes a message for his team. Tap the parts that could be **left out** of a short summary.", ask:"could be left out", parts:[
-      {t:"“The parking lot is closed all next week”", flag:false, why:"This is the main point. Keep it."},
+      {t:"“The parking lot is closed all next week”", flag:false, why:"This is the main point of the message, so Kofi should keep it."},
       ", ",
-      {t:"“because, as you know, they’ve been talking about repainting the lines for ages”", flag:true, why:"This is background that doesn’t change what anyone does."},
+      {t:"“because, as you know, they’ve been talking about repainting the lines for ages”", flag:true, why:"People will do the same thing whether they know this or not, so Kofi can leave it out."},
       ". ",
-      {t:"“Park at the church on Green Street”", flag:false, why:"This is the action people need."},
+      {t:"“Park at the church on Green Street”", flag:false, why:"People need to know where they can park."},
       ", ",
-      {t:"“which is where my cousin got married, actually”", flag:true, why:"This is a personal aside. Nobody needs it to act."},
+      {t:"“which is where my cousin got married, actually”", flag:true, why:"Kofi’s cousin has nothing to do with the message, and nobody needs this to act."},
       ". ",
-      {t:"“Show your staff card at the gate.”", flag:false, why:"This is a key detail. Without it, people may be turned away."}
+      {t:"“Show your staff card at the gate.”", flag:false, why:"Without this detail, people may be turned away at the gate."}
     ]},
     {id:"a1u2-l4-x7", after:8, type:"mcq", q:"In Dr. Mensah’s message, why does the model summary keep “a thousand units a day for three months” exactly?", options:[
-      {t:"A wrong number here could cause real harm.", ok:true, why:"A wrong dose or time is the costliest error in this message."},
-      {t:"Doctors like patients to repeat their exact words.", why:"The summary is in the patient’s own words. Only the numbers are kept exactly."},
-      {t:"It makes the summary longer and more polite.", why:"The goal is a short summary. The numbers are kept because they matter."},
-      {t:"Because “very common in winter” was left out.", why:"That is a separate choice. Background can go; numbers needed to act must stay."}
+      {t:"A wrong number here could cause real harm.", ok:true, why:"If the patient gets the dose or the time wrong, it could hurt them. No other mistake in this message costs as much."},
+      {t:"Doctors like patients to repeat their exact words.", why:"The summary uses the patient’s own words. Only the numbers stay the same."},
+      {t:"It makes the summary longer and more polite.", why:"The summary should be short. The numbers are in it because they matter."},
+      {t:"Because “very common in winter” was left out.", why:"It was a separate choice to leave this out. You can drop background, but you have to keep the numbers that you need to act."}
     ]},
     {id:"a1u2-l4-x8", after:10, type:"mcq", q:"A colleague summarizes Hana’s update as: “Walk-ins are now only from eight to ten. After that, you need an appointment.” What important point is missing?", options:[
-      {t:"The reason: the mornings were far too crowded", why:"The reason is useful, but leaving it out doesn’t change what staff do."},
-      {t:"Urgent patients are still seen after ten", ok:true, why:"Without it, staff might turn away someone who is unwell. Keep anything that changes what people do."},
-      {t:"Hana’s name", why:"The colleague knows who gave the update. It doesn’t change any action."},
-      {t:"That patients waited over an hour", why:"That is background for the reason, not an instruction."}
+      {t:"The reason: the mornings were far too crowded", why:"The reason is useful, but the staff will do the same thing without it."},
+      {t:"Urgent patients are still seen after ten", ok:true, why:"Without this point, staff might turn away someone who’s unwell. Always keep what changes people’s actions."},
+      {t:"Hana’s name", why:"The colleague knows that Hana gave the update, and her name doesn’t change what anyone does."},
+      {t:"That patients waited over an hour", why:"The long wait explains the reason for the change. It doesn’t tell the staff what to do."}
     ]}
    ],
    apply:{
@@ -669,54 +669,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l5-x1", after:1, type:"sort", q:"Is each question **open** or **closed**?", buckets:["Open","Closed"], items:[
-      {t:"“How did you get into nursing?”", b:0, why:"“How” invites a longer answer the speaker shapes."},
-      {t:"“Is the clinic open on Sundays?”", b:1, why:"It asks for yes or no."},
-      {t:"“What’s the hardest part of the job?”", b:0, why:"“What” plus a broad topic invites explanation."},
-      {t:"“Which bus do you take?”", b:1, why:"It asks for one short fact."},
-      {t:"“Tell me about your first week.”", b:0, why:"That is not a question in form, but it opens the floor."},
-      {t:"“Did you like it?”", b:1, why:"It invites yes or no, though a speaker may add more."}
+      {t:"“How did you get into nursing?”", b:0, why:"“How” invites a longer answer, and the speaker can decide what to talk about."},
+      {t:"“Is the clinic open on Sundays?”", b:1, why:"You can answer this question with yes or no."},
+      {t:"“What’s the hardest part of the job?”", b:0, why:"“What” and a broad topic invite the speaker to explain."},
+      {t:"“Which bus do you take?”", b:1, why:"The question asks for one short fact."},
+      {t:"“Tell me about your first week.”", b:0, why:"This sentence isn’t really a question, but it lets the speaker talk freely."},
+      {t:"“Did you like it?”", b:1, why:"You can answer with yes or no, though some speakers will say more."}
     ]},
     {id:"a1u2-l5-x2", after:3, type:"mcq", q:"A pharmacist says, “Take two tablets every… hours with food.” You missed the number. What is the most helpful question?", options:[
-      {t:"“What?”", why:"It doesn’t show where the gap is, so the pharmacist may repeat everything or the wrong part."},
-      {t:"“Sorry, two tablets every how many hours?”", ok:true, why:"It repeats what you heard and asks only for the missing part."},
-      {t:"“I don’t understand.”", why:"The pharmacist can’t tell what you didn’t understand."},
-      {t:"“Can you write the whole thing down for me, please?”", why:"Asking for it in writing can help with medicine. But first, ask for the exact part you missed."}
+      {t:"“What?”", why:"The pharmacist doesn’t know what you missed, and may repeat everything or the wrong part."},
+      {t:"“Sorry, two tablets every how many hours?”", ok:true, why:"You repeat what you heard and ask only for the part that’s missing."},
+      {t:"“I don’t understand.”", why:"The pharmacist can’t tell which part you didn’t understand."},
+      {t:"“Can you write the whole thing down for me, please?”", why:"It can help to have instructions for medicine in writing. But first ask for the part that you missed."}
     ]},
     {id:"a1u2-l5-x3", after:3, type:"mcq", q:"Your colleague says the project is “a bit behind”. Which is a probing question?", options:[
-      {t:"“Is it behind?”", why:"That is closed, and it only repeats what she said."},
-      {t:"“What does ‘a bit behind’ mean in days or weeks?”", ok:true, why:"It asks for more on one vague phrase, which can mean very different things."},
-      {t:"“Why is it always late when your team is in charge?”", why:"This is a blaming question, and it assumes a pattern."},
-      {t:"“OK, thanks.”", why:"That is not a question. It ends the topic."}
+      {t:"“Is it behind?”", why:"The question is closed, and it only repeats what your colleague said."},
+      {t:"“What does ‘a bit behind’ mean in days or weeks?”", ok:true, why:"“A bit behind” could mean very different things. This question asks her to say more about it."},
+      {t:"“Why is it always late when your team is in charge?”", why:"This question blames your colleague, and it assumes that her team is always late."},
+      {t:"“OK, thanks.”", why:"This isn’t a question at all, and it ends the topic."}
     ]},
     {id:"a1u2-l5-x4", after:5, type:"order", q:"Put these questions in **funnel** order. Yuki is helping a friend who is unhappy at work.", items:[
-      {t:"“How are things at work these days?”", why:"Open: it lets the friend choose what matters."},
-      {t:"“You said the new schedule is the problem. What changed?”", why:"Follow-up and probing: it goes deeper on what the friend raised."},
-      {t:"“So you now work every second Saturday?”", why:"Clarifying: it checks a detail."},
-      {t:"“Would it help if I looked at the schedule with you?”", why:"Closed: it confirms a next step."}
+      {t:"“How are things at work these days?”", why:"The question is open, so the friend can choose what to talk about."},
+      {t:"“You said the new schedule is the problem. What changed?”", why:"Yuki goes deeper into something that the friend has mentioned. This is a follow-up question and also a probing one."},
+      {t:"“So you now work every second Saturday?”", why:"Yuki checks a detail with a clarifying question."},
+      {t:"“Would it help if I looked at the schedule with you?”", why:"At the end, a closed question confirms the next step."}
     ]},
     {id:"a1u2-l5-x5", after:6, type:"match", q:"Match each question to its problem.", pairs:[
-      ["“Was it fun, who was there, and did you stay late?”","Stacked question","It asks three questions at once, so the speaker can only answer one well."],
-      ["“You didn’t like the food, did you?”","Leading question","It suggests the answer the speaker should give."],
-      ["“Why on earth did you send that email?”","Blaming question","In this form, “why” sounds like an accusation."],
-      ["“Have you thought about just talking to HR?”","Advice as a question","It is a suggestion, not curiosity."]
+      ["“Was it fun, who was there, and did you stay late?”","Stacked question","There are three questions here at once, and the speaker can only answer one of them well."],
+      ["“You didn’t like the food, did you?”","Leading question","The question tells the speaker which answer to give."],
+      ["“Why on earth did you send that email?”","Blaming question","When you ask “why” like this, it sounds like an accusation."],
+      ["“Have you thought about just talking to HR?”","Advice as a question","The person isn’t curious about anything. They’re making a suggestion."]
     ]},
     {id:"a1u2-l5-x6", after:6, type:"mcq", q:"Which rewrite of “Why were you late again?” is least likely to sound like blame?", options:[
-      {t:"“Why are you always late?”", why:"“Always” makes it worse: it turns one event into a judgment about the person."},
-      {t:"“What happened this morning?”", ok:true, why:"It asks about the situation, openly, without assuming fault."},
-      {t:"“You were late again, weren’t you?”", why:"This is a leading question, and it still blames."},
-      {t:"“Is there a reason you can’t be on time?”", why:"It sounds like a question, but it is still an accusation."}
+      {t:"“Why are you always late?”", why:"“Always” makes it worse, because now you’re judging the person and not talking about one event."},
+      {t:"“What happened this morning?”", ok:true, why:"This open question is about the situation, and it doesn’t assume that anyone did something wrong."},
+      {t:"“You were late again, weren’t you?”", why:"This is a leading question, and it still blames the person."},
+      {t:"“Is there a reason you can’t be on time?”", why:"It has the form of a question, but it’s still an accusation."}
     ]},
     {id:"a1u2-l5-x7", after:8, type:"mcq", q:"Sione says the hard part is water, because the lot has no tap. Which question is a **follow-up question**?", options:[
-      {t:"“Do you like gardening?”", why:"It could be asked without hearing anything Sione said."},
-      {t:"“What will you do if the bakery says no to the water?”", ok:true, why:"It builds directly on the water problem he described."},
-      {t:"“How’s your week going?”", why:"It changes the topic and ignores his plan."},
-      {t:"“What vegetables do people usually grow in community gardens?”", why:"It is about gardens in general, not about anything Sione said."}
+      {t:"“Do you like gardening?”", why:"You could ask Sione this without hearing anything he said."},
+      {t:"“What will you do if the bakery says no to the water?”", ok:true, why:"Sione talked about the water problem, and this question asks him more about it."},
+      {t:"“How’s your week going?”", why:"This question changes the topic and ignores Sione’s plan."},
+      {t:"“What vegetables do people usually grow in community gardens?”", why:"This is a question about gardens in general. It doesn’t use anything that Sione said."}
     ]},
     {id:"a1u2-l5-x8", after:8, type:"mcq", q:"What did Huang and colleagues (2017) find about follow-up questions?", options:[
       {t:"They made the asker seem nosy and less likable.", why:"The study found the opposite in one-to-one chats."},
-      {t:"They were especially linked to liking.", ok:true, why:"Follow-up questions require listening, and partners noticed it."},
-      {t:"They helped only when the two people already knew each other.", why:"The partners in the study were strangers chatting online."},
-      {t:"The number of questions made no difference.", why:"People told to ask more questions were rated as more likable by their partners."}
+      {t:"They were especially linked to liking.", ok:true, why:"You can only ask a follow-up question if you listened, and the partners noticed this."},
+      {t:"They helped only when the two people already knew each other.", why:"The partners in the study were strangers who chatted online."},
+      {t:"The number of questions made no difference.", why:"The number did matter. People who were told to ask more questions were rated as more likable by their partners."}
     ]}
    ],
    apply:{
@@ -810,56 +810,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l6-x1", after:0, type:"match", q:"Match each reply to what it is.", pairs:[
-      ["“I feel so sorry for you.”","Sympathy","It focuses on the listener’s feeling about the speaker."],
-      ["“That sounds exhausting, after weeks of this.”","Empathy","It reflects the speaker’s experience as they see it."],
-      ["“You’re right, your manager is unfair.”","Agreement","It takes a side on who is right."],
-      ["“You should talk to HR tomorrow.”","Advice","It tells the speaker what to do."]
+      ["“I feel so sorry for you.”","Sympathy","The listener talks about their own feeling for the speaker."],
+      ["“That sounds exhausting, after weeks of this.”","Empathy","The listener tries to see the situation as the speaker does and says so."],
+      ["“You’re right, your manager is unfair.”","Agreement","The listener takes the speaker’s side against the manager."],
+      ["“You should talk to HR tomorrow.”","Advice","The listener tells the speaker what to do."]
     ]},
     {id:"a1u2-l6-x2", after:1, type:"mcq", q:"What did Itzchakov, Kluger and Castro (2017) find when speakers talked to an attentive, empathic, non-judging listener?", options:[
-      {t:"Speakers became more certain of their views and more extreme in them.", why:"The study found the opposite: views became less extreme."},
-      {t:"Speakers held their views less extremely and saw more sides of them.", ok:true, why:"The researchers link this to lower social anxiety, which reduces the need to defend."},
-      {t:"Speakers always agreed with the listener in the end.", why:"The listener didn’t argue a position. The change was in how speakers held their own views."},
-      {t:"The quality of listening made no difference.", why:"Across four experiments, it did make a difference."}
+      {t:"Speakers became more certain of their views and more extreme in them.", why:"The study found the opposite. The speakers’ views became less extreme."},
+      {t:"Speakers held their views less extremely and saw more sides of them.", ok:true, why:"The researchers think that good listening lowers social anxiety, so speakers don’t need to defend themselves as much."},
+      {t:"Speakers always agreed with the listener in the end.", why:"The listener didn’t argue for any position. What changed was how the speakers held their own views."},
+      {t:"The quality of listening made no difference.", why:"In four experiments, the quality of listening did make a difference."}
     ]},
     {id:"a1u2-l6-x3", after:2, type:"mcq", q:"Which emotion label is the most helpful?", options:[
-      {t:"“You’re overreacting.”", why:"This judges the feeling and closes the conversation."},
-      {t:"“You sound let down. Is that right?”", ok:true, why:"It names a specific feeling as a guess and invites correction."},
-      {t:"“You’re just jealous.”", why:"Telling someone what they feel, especially a negative label, makes them defend."},
-      {t:"“Don’t be upset, it’s really not a big deal.”", why:"This argues with the feeling rather than naming it."}
+      {t:"“You’re overreacting.”", why:"The listener judges the feeling, and the speaker won’t want to say more."},
+      {t:"“You sound let down. Is that right?”", ok:true, why:"The listener names one specific feeling. It’s only a guess, and the speaker can correct it."},
+      {t:"“You’re just jealous.”", why:"If you tell people what they feel, they’ll defend themselves, especially if the word is negative."},
+      {t:"“Don’t be upset, it’s really not a big deal.”", why:"The listener argues against the feeling and doesn’t name it."}
     ]},
     {id:"a1u2-l6-x4", after:3, type:"mcq", q:"Rashid says, “I’m so angry. My brother borrowed my car and brought it back with no fuel and a scratch.” Which reply **validates** without taking sides?", options:[
-      {t:"“Your brother is so selfish. He always does this to you.”", why:"That agrees and attacks the brother. Validation is about the feeling, not a verdict."},
-      {t:"“Of course you’re angry. You lent it as a favor and got it back worse.”", ok:true, why:"It says the feeling makes sense, using Rashid’s own details."},
-      {t:"“It’s only a scratch and a bit of fuel. Calm down.”", why:"This makes light of the feeling."},
-      {t:"“Next time, don’t lend it.”", why:"That is the fix-it reflex: advice before understanding."}
+      {t:"“Your brother is so selfish. He always does this to you.”", why:"This reply agrees with Rashid and attacks his brother. To validate someone, you only talk about the feeling, not about who’s right."},
+      {t:"“Of course you’re angry. You lent it as a favor and got it back worse.”", ok:true, why:"The reply uses Rashid’s own details to say that his feeling makes sense."},
+      {t:"“It’s only a scratch and a bit of fuel. Calm down.”", why:"The listener acts as if Rashid’s feeling weren’t important."},
+      {t:"“Next time, don’t lend it.”", why:"The listener gives advice before understanding how Rashid feels. This is the fix-it reflex."}
     ]},
     {id:"a1u2-l6-x5", after:5, type:"sort", q:"Is each reply a **shift response** or a **support response**?", buckets:["Shift response","Support response"], items:[
-      {t:"“I lost my job too, back in 2019.”", b:0, why:"It turns the topic to the listener’s own past."},
-      {t:"“You said the meeting went badly. What happened?”", b:1, why:"It picks up what the speaker said and asks them to say more."},
-      {t:"“My boss is worse, believe me.”", b:0, why:"It compares, and moves the focus to the listener."},
-      {t:"“That sounds like a shock. How are you doing?”", b:1, why:"It names a feeling and keeps the focus on the speaker."},
-      {t:"“Oh, that reminds me, did you get my message?”", b:0, why:"It changes the topic completely."}
+      {t:"“I lost my job too, back in 2019.”", b:0, why:"The listener starts to talk about their own past."},
+      {t:"“You said the meeting went badly. What happened?”", b:1, why:"The listener takes up what the speaker said and asks for more."},
+      {t:"“My boss is worse, believe me.”", b:0, why:"The listener compares the two bosses, and now the conversation is about the listener."},
+      {t:"“That sounds like a shock. How are you doing?”", b:1, why:"The listener names a feeling and stays with the speaker’s situation."},
+      {t:"“Oh, that reminds me, did you get my message?”", b:0, why:"The listener changes the topic completely."}
     ]},
     {id:"a1u2-l6-x6", after:5, type:"mcq", q:"Ji-woo tells you she is worried about her exam. You have a good study tip. What should you do first?", options:[
-      {t:"Give the tip right away; it will help her.", why:"Advice before she feels heard may sound like “stop worrying”. It also may not be what she wants."},
-      {t:"Tell her about your own worst exam.", why:"That is a shift response. It moves the focus to you."},
-      {t:"Reflect her worry, then ask if she wants ideas.", ok:true, why:"It shows you heard her and lets her choose. If she wants ideas, your tip is welcome."},
-      {t:"Say nothing about it, because empathy means never giving advice.", why:"Advice is fine when it is wanted. The point is timing and asking."}
+      {t:"Give the tip right away; it will help her.", why:"If you give advice before Ji-woo feels heard, it may sound like “stop worrying”. Perhaps she doesn’t want a tip at all."},
+      {t:"Tell her about your own worst exam.", why:"If you tell her about your exam, the conversation is about you. This is a shift response."},
+      {t:"Reflect her worry, then ask if she wants ideas.", ok:true, why:"Ji-woo notices that you heard her, and she can choose. If she wants ideas, she’ll be happy about your tip."},
+      {t:"Say nothing about it, because empathy means never giving advice.", why:"You can give advice when the other person wants it. Choose a good moment, and ask first."}
     ]},
     {id:"a1u2-l6-x7", after:5, type:"spot", q:"A friend says she might lose her apartment. Tap each **fix-it** reply (advice too soon).", ask:"is a fix-it reply", parts:[
-      {t:"“Have you looked at other listings yet?”", flag:true, why:"It is a practical question, but it jumps to solutions before she feels heard."},
+      {t:"“Have you looked at other listings yet?”", flag:true, why:"The question is practical, but it jumps to solutions before your friend feels heard."},
       " ",
-      {t:"“That’s so stressful. What did the landlord say?”", flag:false, why:"It validates and asks an open question about her situation."},
+      {t:"“That’s so stressful. What did the landlord say?”", flag:false, why:"The listener takes the feeling seriously and asks an open question about the situation."},
       " ",
-      {t:"“You should get a lawyer.”", flag:true, why:"This is advice, given before you understand what she wants or needs."},
+      {t:"“You should get a lawyer.”", flag:true, why:"The listener gives advice without knowing what the friend wants or needs."},
       " ",
-      {t:"“Do you want to talk it through, or think about options together?”", flag:false, why:"It asks what kind of help she wants."}
+      {t:"“Do you want to talk it through, or think about options together?”", flag:false, why:"The listener asks what kind of help the friend would like."}
     ]},
     {id:"a1u2-l6-x8", after:9, type:"mcq", q:"In the model reply to Amara, what does “We don’t have to work anything out today” do?", options:[
-      {t:"It ends the conversation politely.", why:"It doesn’t end it. It takes pressure off so she can keep talking."},
-      {t:"It removes the pressure to decide right now.", ok:true, why:"She said she might stop trying. The line tells her she doesn’t have to decide that in this moment."},
-      {t:"It tells her to give up nursing.", why:"It says nothing about her decision. It only says there is no rush."},
-      {t:"It is gentle advice to apply to the program again next year.", why:"It contains no advice at all."}
+      {t:"It ends the conversation politely.", why:"Amara can go on talking after this. The sentence only takes some pressure off her."},
+      {t:"It removes the pressure to decide right now.", ok:true, why:"Amara said that she might stop trying. This line tells her that she doesn’t have to decide right now."},
+      {t:"It tells her to give up nursing.", why:"The line doesn’t say what Amara should do. It only says that there’s no hurry."},
+      {t:"It is gentle advice to apply to the program again next year.", why:"There’s no advice in this line at all."}
     ]}
    ],
    apply:{
@@ -943,58 +943,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l7-x1", after:1, type:"sort", q:"Is each sentence a **claim** or **evidence**, as the speaker uses it?", buckets:["Claim","Evidence"], items:[
-      {t:"“We should build a new library.”", b:0, why:"This is a policy claim: what the speaker wants you to accept."},
-      {t:"“Visits to the old library rose 40% between 2019 and 2024, according to the city’s figures.”", b:1, why:"This is data, with a source, offered as support."},
-      {t:"“Reading is the most important skill a child can have.”", b:0, why:"This is a value claim. It can be argued, but it is not support by itself."},
-      {t:"“Last month, 60 people were on the waiting list for one computer class.”", b:1, why:"This is a specific fact offered to support the need."}
+      {t:"“We should build a new library.”", b:0, why:"The speaker wants you to accept that something should be done. This is a policy claim."},
+      {t:"“Visits to the old library rose 40% between 2019 and 2024, according to the city’s figures.”", b:1, why:"The speaker supports a claim with data and names the source."},
+      {t:"“Reading is the most important skill a child can have.”", b:0, why:"This is a value claim. You can argue for it or against it, but it doesn’t support anything by itself."},
+      {t:"“Last month, 60 people were on the waiting list for one computer class.”", b:1, why:"The speaker gives a specific fact to show that people need more classes."}
     ]},
     {id:"a1u2-l7-x2", after:1, type:"match", q:"Match each kind of claim to an example.", pairs:[
-      ["Fact","“The river flooded three times in ten years.”","It says something is true and can be checked."],
-      ["Value","“The riverside park is the town’s best feature.”","It says something is good or bad."],
-      ["Policy","“The town should build a flood wall.”","It says something should be done."]
+      ["Fact","“The river flooded three times in ten years.”","The sentence says that something is true, and you can check it."],
+      ["Value","“The riverside park is the town’s best feature.”","The sentence says that something is good. Others say that something is bad, and those are value claims too."],
+      ["Policy","“The town should build a flood wall.”","The sentence says what the town should do."]
     ]},
     {id:"a1u2-l7-x3", after:1, type:"mcq", q:"A speaker says: “My neighbor switched to this diet and lost all her back pain. It works!” What kind of evidence is this, and what is its limit?", options:[
-      {t:"Data; its limit is the sample size.", why:"It is one person’s story, not data."},
-      {t:"An anecdote; it shows something can happen, not how often or why.", ok:true, why:"One case can’t show whether the diet helps most people, or whether something else caused the change."},
-      {t:"An expert view; its limit is the expert’s field.", why:"The neighbor isn’t presented as an expert."},
-      {t:"Strong proof, because it happened to a real person she knows well.", why:"Real stories can be true and still not typical."}
+      {t:"Data; its limit is the sample size.", why:"This is a story about one person, not data."},
+      {t:"An anecdote; it shows something can happen, not how often or why.", ok:true, why:"With only one case, you can’t tell if the diet helps most people. Something else may also have caused the change."},
+      {t:"An expert view; its limit is the expert’s field.", why:"The speaker doesn’t say that the neighbor is an expert."},
+      {t:"Strong proof, because it happened to a real person she knows well.", why:"A story can be true and still not be typical."}
     ]},
     {id:"a1u2-l7-x4", after:2, type:"spot", q:"Tap each **weasel word or phrase**: wording that sounds exact but promises little.", ask:"is a weasel word or phrase", parts:[
       "“",
-      {t:"Many experts agree", flag:true, why:"Which experts? How many? The phrase gives no source."},
+      {t:"Many experts agree", flag:true, why:"The speaker doesn’t say which experts agree, or how many. There’s no source."},
       " that our filter removes ",
-      {t:"up to", flag:true, why:"“Up to” is a ceiling: the real figure could be much lower."},
+      {t:"up to", flag:true, why:"“Up to” only gives the highest number. The real figure could be much lower."},
       " 99% of bacteria. It was tested by ",
-      {t:"the National Water Laboratory in March 2025", flag:false, why:"This names a source and a date, so you can check it."},
+      {t:"the National Water Laboratory in March 2025", flag:false, why:"The speaker names a source and a date, so you can check them."},
       ", and ",
-      {t:"some people say", flag:true, why:"Who? It sounds like support but gives none."},
+      {t:"some people say", flag:true, why:"The speaker doesn’t say who these people are. It sounds like support, but it isn’t."},
       " the water tastes better. It costs ",
-      {t:"$40", flag:false, why:"This is a plain, exact price."},
+      {t:"$40", flag:false, why:"$40 is a plain, exact price."},
       ".”"
     ]},
     {id:"a1u2-l7-x5", after:2, type:"mcq", q:"A mayor says: “Under my leadership, unemployment fell by 2 points.” What is the most useful **missing comparison** to ask about?", options:[
-      {t:"How much the city spent on job programs", why:"Useful context, but it isn’t a comparison. It can’t show whether the fall was unusual."},
-      {t:"How it changed elsewhere over the same years", ok:true, why:"If it fell everywhere, the mayor may not be the cause. A comparison shows that."},
-      {t:"Whether the mayor speaks confidently about it", why:"Confidence is not evidence."},
-      {t:"Which month the figures were published", why:"This is a detail that doesn’t test whether the mayor caused the fall."}
+      {t:"How much the city spent on job programs", why:"It’s useful to know the cost, but it isn’t a comparison. It can’t show you if the fall was unusual."},
+      {t:"How it changed elsewhere over the same years", ok:true, why:"If unemployment fell everywhere, the mayor may not be the reason. You can only see this if you compare."},
+      {t:"Whether the mayor speaks confidently about it", why:"People can sound confident without having any evidence."},
+      {t:"Which month the figures were published", why:"The month is only a detail. It doesn’t help you find out if the mayor caused the fall."}
     ]},
     {id:"a1u2-l7-x6", after:4, type:"mcq", q:"You agree with a speaker’s conclusion. What does confirmation bias suggest you should do?", options:[
-      {t:"Accept the evidence, since the conclusion is right.", why:"That is exactly the habit: accepting weak support for views we already hold."},
-      {t:"Ask if you’d accept the same evidence for the other side.", ok:true, why:"This simple test checks whether you are judging the evidence or your agreement with it."},
-      {t:"Disagree on purpose to be fair.", why:"Fairness means using the same standards, not pretending to disagree."},
-      {t:"Stop listening carefully, since you already agree with it.", why:"You may miss weaknesses that matter if someone challenges the view later."}
+      {t:"Accept the evidence, since the conclusion is right.", why:"This is how confirmation bias works. We accept weak support for what we already believe."},
+      {t:"Ask if you’d accept the same evidence for the other side.", ok:true, why:"This is a simple test. It shows you whether you’re judging the evidence or only agreeing with the conclusion."},
+      {t:"Disagree on purpose to be fair.", why:"You don’t have to pretend to disagree. To be fair, use the same standards for both sides."},
+      {t:"Stop listening carefully, since you already agree with it.", why:"You may miss a weak point, and it matters if someone challenges this view later."}
     ]},
     {id:"a1u2-l7-x7", after:4, type:"order", q:"Put these steps for listening to a spoken argument in a useful order.", items:[
-      {t:"Find the main claim", why:"You need to know what you are being asked to accept."},
-      {t:"Note the evidence and its kind", why:"Data, story, expert or experience each have different limits."},
-      {t:"Listen for what’s missing", why:"Listen for missing comparisons and sources, the other side and vague words."},
-      {t:"Ask a fair question or decide", why:"Only then do you have enough to judge or to ask."}
+      {t:"Find the main claim", why:"First you need to know what the speaker wants you to accept."},
+      {t:"Note the evidence and its kind", why:"Data, a story, an expert or personal experience all have different limits, so note which kind it is."},
+      {t:"Listen for what’s missing", why:"Ask yourself if a comparison, a source or the other side is missing, and listen for vague words."},
+      {t:"Ask a fair question or decide", why:"Now you know enough to judge the argument or to ask about it."}
     ]},
     {id:"a1u2-l7-x8", after:8, type:"mcq", q:"In the town meeting, what do both speakers’ arguments have in common?", options:[
-      {t:"Both rely mainly on experience and anecdotes, not data.", ok:true, why:"Nomvula uses what she has seen and a friend’s report; Ignacio uses his own customers and three closures."},
-      {t:"Both give official traffic figures.", why:"Neither speaker gives figures for traffic."},
-      {t:"Both agree that the charge would raise money for buses.", why:"Only Nomvula mentions buses."},
-      {t:"Neither has any point worth considering.", why:"Both raise real concerns: safety and traffic, and small stores. A fair listener notes this."}
+      {t:"Both rely mainly on experience and anecdotes, not data.", ok:true, why:"Nomvula talks about what she has seen and what a friend told her. Ignacio talks about his own customers and three stores that closed."},
+      {t:"Both give official traffic figures.", why:"Neither Nomvula nor Ignacio gives any figures for traffic."},
+      {t:"Both agree that the charge would raise money for buses.", why:"Only Nomvula talks about buses."},
+      {t:"Neither has any point worth considering.", why:"Nomvula and Ignacio both have real concerns: safety and traffic, and small stores. A fair listener notices this."}
     ]}
    ],
    apply:{
@@ -1088,58 +1088,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l8-x1", after:0, type:"match", q:"Match each idea from Munro and Derwing’s research to its question.", pairs:[
-      ["Accentedness","How different does this sound from the accents I know?","It is about difference, not about understanding."],
-      ["Comprehensibility","How much effort does it take to understand?","It is about the listener’s effort."],
-      ["Intelligibility","How much do I actually understand correctly?","It is about what really gets through."]
+      ["Accentedness","How different does this sound from the accents I know?","Accentedness is about how different the speech sounds, not about how well you understand it."],
+      ["Comprehensibility","How much effort does it take to understand?","Comprehensibility is about how hard the listener has to work."],
+      ["Intelligibility","How much do I actually understand correctly?","Intelligibility is about how much the listener really understands."]
     ]},
     {id:"a1u2-l8-x2", after:0, type:"mcq", q:"Which statement fits Munro and Derwing’s research?", options:[
-      {t:"A strong accent always means low intelligibility for listeners.", why:"Their finding was that the two are only partly related. Heavily accented speech can be highly intelligible."},
-      {t:"Speech can be heavily accented and still highly intelligible.", ok:true, why:"Accent, effort and understanding are related but partly independent."},
-      {t:"Only native speakers are intelligible.", why:"Intelligibility depends on many things, and native speakers can be hard to understand too."},
-      {t:"Accent doesn’t affect listeners at all.", why:"It can affect the effort needed, at least at first. It just doesn’t decide intelligibility by itself."}
+      {t:"A strong accent always means low intelligibility for listeners.", why:"Munro and Derwing found that the two are only partly related. Speech with a heavy accent can be highly intelligible."},
+      {t:"Speech can be heavily accented and still highly intelligible.", ok:true, why:"Accent, effort and understanding are related, but each one can change without the others."},
+      {t:"Only native speakers are intelligible.", why:"Many things decide how well you understand someone. Native speakers can be hard to understand too."},
+      {t:"Accent doesn’t affect listeners at all.", why:"At least at first, an accent can make listening harder. But the accent alone doesn’t decide how much you understand."}
     ]},
     {id:"a1u2-l8-x3", after:1, type:"mcq", q:"In a meeting, Javier hears a colleague with an accent he has never heard before. After ten seconds he thinks, “I’ll never understand her.” What is the best advice?", options:[
-      {t:"Ask her to speak more like a native speaker so he can follow.", why:"That is not a fair or useful request. Many listeners adjust to a new accent within about a minute."},
-      {t:"Give it a minute, then ask about any detail he still misses.", ok:true, why:"Studies such as Clarke and Garrett (2004) found that listeners adjust quickly. A precise question fills any gap."},
-      {t:"Nod and ask someone else afterward.", why:"Nodding without understanding is pseudo-listening, and the colleague loses the chance to clarify."},
-      {t:"Tell her that her accent is strong.", why:"That comments on the person, not the words. Ask about the specific part you missed."}
+      {t:"Ask her to speak more like a native speaker so he can follow.", why:"This request isn’t fair, and it doesn’t help much. Many listeners get used to a new accent within about a minute."},
+      {t:"Give it a minute, then ask about any detail he still misses.", ok:true, why:"Studies such as Clarke and Garrett (2004) found that listeners adjust quickly. If Javier still misses something, he can ask a precise question."},
+      {t:"Nod and ask someone else afterward.", why:"If Javier nods without understanding, this is pseudo-listening. His colleague also can’t clear anything up."},
+      {t:"Tell her that her accent is strong.", why:"Javier would be commenting on the person and not on her words. He should ask about the part that he missed."}
     ]},
     {id:"a1u2-l8-x4", after:2, type:"spot", q:"In this fast sentence, tap the words that would be **stressed**: the ones that carry the meaning.", ask:"is stressed", parts:[
-      {t:"I’m gonna", flag:false, why:"These are small grammar words, usually short and unstressed in fast speech."},
+      {t:"I’m gonna", flag:false, why:"These are small grammar words. In fast speech, they’re usually short and unstressed."},
       " ",
-      {t:"call", flag:true, why:"This is the main verb: the action."},
+      {t:"call", flag:true, why:"“Call” is the main verb. It tells you what the person will do."},
       " ",
-      {t:"the", flag:false, why:"This is an article, which is almost always unstressed."},
+      {t:"the", flag:false, why:"“The” is an article, and articles are almost always unstressed."},
       " ",
-      {t:"dentist", flag:true, why:"This is a noun that carries the meaning."},
+      {t:"dentist", flag:true, why:"“Dentist” is a noun, and you need it to understand the sentence."},
       " ",
-      {t:"on", flag:false, why:"This is a short preposition, usually unstressed."},
+      {t:"on", flag:false, why:"“On” is a short preposition, and these are usually unstressed."},
       " ",
-      {t:"Monday", flag:true, why:"The day is key information, so it is stressed."}
+      {t:"Monday", flag:true, why:"You need to know the day, so the speaker stresses it."}
     ]},
     {id:"a1u2-l8-x5", after:2, type:"match", q:"Match the written form to how it often sounds in fast speech.", pairs:[
-      ["What do you want to do?","Whaddya wanna do?","“What do you” joins into one short group, and “want to” becomes “wanna”."],
-      ["I’m going to call her.","I’m gonna call ’er.","“Going to” shortens to “gonna”, and the “h” in “her” drops."],
-      ["a cup of tea","a cuppa tea","“Of” shrinks to a short “a” sound and joins the word before."],
-      ["Did you eat yet?","Jeet yet?","“Did you eat” runs together into one short syllable."]
+      ["What do you want to do?","Whaddya wanna do?","In fast speech, “What do you” becomes one short group, and “want to” becomes “wanna”."],
+      ["I’m going to call her.","I’m gonna call ’er.","“Going to” gets shorter and becomes “gonna”. The “h” in “her” disappears."],
+      ["a cup of tea","a cuppa tea","“Of” becomes a short “a” sound and joins the word before it."],
+      ["Did you eat yet?","Jeet yet?","“Did you eat” is spoken so fast that it sounds like one short syllable."]
     ]},
     {id:"a1u2-l8-x6", after:6, type:"mcq", q:"On a call, you hear “Your order number is four-one-seven… -six.” You missed the middle. What is the best question?", options:[
-      {t:"“What?”", why:"It doesn’t show which part you missed."},
-      {t:"“I got four-one-seven… six. What’s in the middle?”", ok:true, why:"It shows exactly what you have and asks only for the gap."},
-      {t:"“Sorry, your accent is a bit hard for me to follow.”", why:"It comments on the person, and doesn’t ask for anything specific."},
-      {t:"“OK, thanks. I’ll find the number in my email later.”", why:"There may be no email, and you have no way to check the number now."}
+      {t:"“What?”", why:"The other person can’t tell which part you missed."},
+      {t:"“I got four-one-seven… six. What’s in the middle?”", ok:true, why:"You say which numbers you have and ask only for the missing part."},
+      {t:"“Sorry, your accent is a bit hard for me to follow.”", why:"You comment on the person and don’t ask for what you need."},
+      {t:"“OK, thanks. I’ll find the number in my email later.”", why:"Perhaps you won’t get an email, and then you can’t check the number."}
     ]},
     {id:"a1u2-l8-x7", after:6, type:"mcq", q:"Which way of asking is most likely to keep the conversation friendly?", options:[
-      {t:"“Could you slow down a little? I want to get it right.”", ok:true, why:"It asks for one change and gives a friendly reason."},
-      {t:"“You talk way too fast. Nobody can follow that.”", why:"It sounds like a complaint about the person."},
-      {t:"“Where are you from? I can’t understand you.”", why:"It turns the speaker’s origin into the problem."},
-      {t:"“Never mind.”", why:"It ends the attempt to understand."}
+      {t:"“Could you slow down a little? I want to get it right.”", ok:true, why:"You ask for one change and give a friendly reason for it."},
+      {t:"“You talk way too fast. Nobody can follow that.”", why:"This sounds like a complaint about the person."},
+      {t:"“Where are you from? I can’t understand you.”", why:"This makes it sound as if the speaker’s origin were the problem."},
+      {t:"“Never mind.”", why:"You stop trying to understand, and the speaker can’t help you."}
     ]},
     {id:"a1u2-l8-x8", after:9, type:"mcq", q:"In the station announcement (Clip 2), which detail is most important to check with staff if you are unsure?", options:[
-      {t:"The platform number", ok:true, why:"If you go to the wrong platform, you miss the train. Numbers are easy to mishear in a fast announcement, and in a real station echo makes it worse."},
-      {t:"The word “Attention”", why:"It only signals that an announcement is starting."},
-      {t:"The word “service”", why:"It means “train” here. It doesn’t change what you do."},
-      {t:"Whether the announcer said “please”", why:"Politeness words don’t change any action."}
+      {t:"The platform number", ok:true, why:"If you go to the wrong platform, you’ll miss the train. It’s easy to mishear a number in a fast announcement, and the echo in a real station makes it even harder."},
+      {t:"The word “Attention”", why:"“Attention” only tells you that an announcement is starting."},
+      {t:"The word “service”", why:"“Service” means “train” here, so it doesn’t change what you do."},
+      {t:"Whether the announcer said “please”", why:"It doesn’t change what you do if the announcer says “please” or not."}
     ]}
    ],
    apply:{
@@ -1232,54 +1232,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l9-x1", after:0, type:"mcq", q:"Why is writing every word a problem when you take notes from a talk?", options:[
-      {t:"You fall behind and stop thinking about the meaning.", ok:true, why:"The verbatim trap uses your attention for copying, not understanding, and you miss what comes next."},
-      {t:"Exact words are never useful in notes of any kind.", why:"Sometimes they are: a quotation, a definition, a number. The problem is trying to copy everything."},
-      {t:"Speakers don’t like seeing people write down every word.", why:"Most speakers never notice. The cost is to the listener."},
-      {t:"It is only a problem on a laptop.", why:"It happens with any tool. Typing fast can make it worse, but the habit is the problem."}
+      {t:"You fall behind and stop thinking about the meaning.", ok:true, why:"This is called the verbatim trap. You use your attention to copy, so you understand less and miss what comes next."},
+      {t:"Exact words are never useful in notes of any kind.", why:"Sometimes you do need the exact words, for example for a quotation, a definition or a number. The problem is copying everything."},
+      {t:"Speakers don’t like seeing people write down every word.", why:"Most speakers never notice it. The listener is the one who loses something."},
+      {t:"It is only a problem on a laptop.", why:"It can happen with any tool. If you type fast, it may get worse, but the problem is the habit."}
     ]},
     {id:"a1u2-l9-x2", after:1, type:"match", q:"Match each signpost to what you should do in your notes.", pairs:[
-      ["“There are three main reasons…”","Write 1, 2, 3 and leave space","You know a list of three is coming."],
-      ["“For example…”","Indent and write “e.g.”","An example supports a point; it isn’t a new point."],
-      ["“On the other hand…”","Write “BUT” or ↔","A contrast is coming."],
-      ["“The most important thing is…”","Mark it ★","The speaker is telling you what is central."]
+      ["“There are three main reasons…”","Write 1, 2, 3 and leave space","You know now that three points are coming, so make room for them."],
+      ["“For example…”","Indent and write “e.g.”","An example supports the point before it, so it isn’t a new point."],
+      ["“On the other hand…”","Write “BUT” or ↔","The speaker is about to say something that contrasts with the last point."],
+      ["“The most important thing is…”","Mark it ★","The speaker is telling you what matters most."]
     ]},
     {id:"a1u2-l9-x3", after:2, type:"mcq", q:"A speaker says, “There are three reasons the project failed,” but you only have two in your notes at the end. What should you do?", options:[
-      {t:"Nothing; two is enough.", why:"The speaker said three. One is missing, and it may be important."},
-      {t:"Ask: “Sorry, what was the third reason?”", ok:true, why:"The signpost told you how many to expect, so you know exactly what you missed."},
-      {t:"Fill in a likely third reason from your own ideas.", why:"Your notes would then contain something the speaker never said."},
-      {t:"Cross out the list.", why:"The two reasons you have are still useful."}
+      {t:"Nothing; two is enough.", why:"The speaker said three. You’re missing one, and it may be important."},
+      {t:"Ask: “Sorry, what was the third reason?”", ok:true, why:"The speaker told you how many reasons to expect, so you know which one to ask for."},
+      {t:"Fill in a likely third reason from your own ideas.", why:"Your notes would then say something that the speaker never said."},
+      {t:"Cross out the list.", why:"You have two of the reasons, and they’re still useful."}
     ]},
     {id:"a1u2-l9-x4", after:5, type:"sort", q:"In DAQ notes, is each item a **Decision**, an **Action** or a **Question**?", buckets:["Decision","Action","Question"], items:[
-      {t:"The workshop will be online", b:0, why:"This is something the group agreed."},
-      {t:"Ana sends the invitation by Monday", b:1, why:"It is a task with an owner and a date."},
-      {t:"Do we need a second speaker?", b:2, why:"It is still open, because nobody has decided."},
-      {t:"Budget approved at $500", b:0, why:"It is an agreement, with a number."},
-      {t:"Tomás checks the sound system, by Thursday", b:1, why:"It has a task, an owner and a date."},
-      {t:"Which date in March? (Lena to find out)", b:2, why:"It is an open question, with someone to find the answer."}
+      {t:"The workshop will be online", b:0, why:"The group agreed on this."},
+      {t:"Ana sends the invitation by Monday", b:1, why:"The task has an owner, Ana, and a date."},
+      {t:"Do we need a second speaker?", b:2, why:"Nobody has decided this yet, so it’s still open."},
+      {t:"Budget approved at $500", b:0, why:"The group agreed on a budget, and the note gives the number."},
+      {t:"Tomás checks the sound system, by Thursday", b:1, why:"The note gives a task, an owner and a date."},
+      {t:"Which date in March? (Lena to find out)", b:2, why:"The date is still open, and Lena will find the answer."}
     ]},
     {id:"a1u2-l9-x5", after:5, type:"mcq", q:"Which note is a complete **action item**?", options:[
-      {t:"“We should update the opening hours on the website soon.”", why:"It has a task but no owner and no real date."},
-      {t:"“Website: someone, soon.”", why:"It has no real owner and no date."},
-      {t:"“Priya updates the website hours by June 2.”", ok:true, why:"It has a task, an owner and a date."},
-      {t:"“Website discussed.”", why:"This records a topic, not an action."}
+      {t:"“We should update the opening hours on the website soon.”", why:"The note has a task, but nobody owns it, and “soon” isn’t a real date."},
+      {t:"“Website: someone, soon.”", why:"“Someone” isn’t a real owner, and “soon” isn’t a date."},
+      {t:"“Priya updates the website hours by June 2.”", ok:true, why:"The note says what the task is, who does it and by when."},
+      {t:"“Website discussed.”", why:"The note only says that people talked about the website. Nobody has to do anything."}
     ]},
     {id:"a1u2-l9-x6", after:7, type:"mcq", q:"In the food fair meeting (Clip 1), what is the main gap a note-taker should ask about?", options:[
-      {t:"Whether the fair will be in the park or at the school", why:"That was decided, and the city said yes."},
-      {t:"Who will make the list of food stalls, and by when", ok:true, why:"Mai’s poster depends on it, but nobody owns it."},
-      {t:"How many tables Kwame will book", why:"He said about twenty."},
-      {t:"What day the fair is", why:"It is Saturday the ninth, which was decided last week."}
+      {t:"Whether the fair will be in the park or at the school", why:"The group already decided this, and the city said yes."},
+      {t:"Who will make the list of food stalls, and by when", ok:true, why:"Mai needs the list for her poster, but nobody has agreed to make it."},
+      {t:"How many tables Kwame will book", why:"Kwame said that he’ll book about twenty tables."},
+      {t:"What day the fair is", why:"The group decided this last week. The fair is on Saturday the ninth."}
     ]},
     {id:"a1u2-l9-x7", after:9, type:"mcq", q:"What did Urry and colleagues (2021) find when they repeated the famous laptop-versus-handwriting study?", options:[
-      {t:"Handwritten notes led to much better understanding of the lecture.", why:"That was the 2014 claim. The 2021 repeat did not find a reliable difference."},
+      {t:"Handwritten notes led to much better understanding of the lecture.", why:"This was the claim in 2014. When the study was repeated in 2021, there was no reliable difference."},
       {t:"Only small differences, which were not statistically reliable.", ok:true, why:"They reported “only small, statistically nonsignificant differences” in quiz results."},
-      {t:"Laptop notes led to much better understanding.", why:"They didn’t find a reliable advantage for laptops either."},
-      {t:"Note-taking itself doesn’t help at all.", why:"The study compared two ways of taking notes, not notes against no notes."}
+      {t:"Laptop notes led to much better understanding.", why:"The study didn’t find a reliable advantage for laptops either."},
+      {t:"Note-taking itself doesn’t help at all.", why:"The study compared two ways of taking notes. It didn’t compare notes with no notes."}
     ]},
     {id:"a1u2-l9-x8", after:9, type:"order", q:"Put the parts of a spoken meeting recap in a useful order.", items:[
-      {t:"Main point", why:"The listener gets the big picture first."},
-      {t:"Decisions", why:"Next, say what is now fixed."},
-      {t:"Actions: who, what, when", why:"Then say what people will do next."},
-      {t:"Open questions, and a request if needed", why:"Ending here makes sure nothing is left without an owner."}
+      {t:"Main point", why:"The listener first needs to know what it’s all about."},
+      {t:"Decisions", why:"Next, say what the group has decided."},
+      {t:"Actions: who, what, when", why:"Then say what each person will do."},
+      {t:"Open questions, and a request if needed", why:"If you end with open questions, you can make sure that everything has an owner."}
     ]}
    ],
    apply:{
@@ -1372,55 +1372,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l10-x1", after:0, type:"mcq", q:"On a video call, a colleague pauses before answering your question. What is the fairest first thought?", options:[
-      {t:"“She disagrees but won’t say so.”", why:"It is possible, but it ignores a common technical cause. Check before you judge."},
-      {t:"“It could be a delay, or she may still be unmuting.”", ok:true, why:"Weak cues and delay make pauses common on calls. A technical cause is often the simplest explanation."},
-      {t:"“She wasn’t really listening when I asked the question.”", why:"You don’t know that yet. The pause alone isn’t evidence."},
-      {t:"“She doesn’t like me or my idea.”", why:"A pause on a call is a weak signal. Many things can cause it."}
+      {t:"“She disagrees but won’t say so.”", why:"It’s possible, but pauses on calls often have a technical cause. Check before you judge her."},
+      {t:"“It could be a delay, or she may still be unmuting.”", ok:true, why:"On calls, there’s often a delay, and you see fewer cues, so pauses are common. A technical cause is often the simplest explanation."},
+      {t:"“She wasn’t really listening when I asked the question.”", why:"You can’t know this yet. A pause alone doesn’t show that she wasn’t listening."},
+      {t:"“She doesn’t like me or my idea.”", why:"Many things can cause a pause on a call, so it doesn’t tell you much."}
     ]},
     {id:"a1u2-l10-x2", after:1, type:"mcq", q:"Two people start speaking at the same time on a call. What is the most useful response?", options:[
-      {t:"Keep talking, but a little louder.", why:"That makes the overlap worse, and the other person loses their turn."},
-      {t:"Stop and pass the turn: “Go ahead, Kemal.”", ok:true, why:"Naming the person ends the “you go, no you go” loop."},
-      {t:"Stay silent until someone else speaks.", why:"The silence often leads to another clash. A clear handover is quicker."},
-      {t:"Leave the call and rejoin.", why:"That doesn’t solve turn-taking."}
+      {t:"Keep talking, but a little louder.", why:"If you get louder, you’ll both keep talking at once, and the other person loses their turn."},
+      {t:"Stop and pass the turn: “Go ahead, Kemal.”", ok:true, why:"When you name the person, you both know who speaks next, and you don’t get stuck in “you go, no you go”."},
+      {t:"Stay silent until someone else speaks.", why:"If you both stay silent, you’ll often start again at the same moment. It’s quicker to pass the turn clearly."},
+      {t:"Leave the call and rejoin.", why:"You’ll still have to take turns when you come back."}
     ]},
     {id:"a1u2-l10-x3", after:2, type:"match", q:"Match each of Bailenson’s proposed causes of video call fatigue to a practical change.", pairs:[
-      ["Close-up eye gaze","Make the video window smaller","Smaller faces feel less like being stared at, close up."],
-      ["Seeing yourself all day","Hide self-view after checking your camera","It removes the “mirror” effect."],
-      ["Staying still in the frame","Use a setup that lets you move","Movement is more natural, as in a room."],
-      ["Extra work to send and read cues","Take some meetings as audio only","Audio removes the need to manage visual cues."]
+      ["Close-up eye gaze","Make the video window smaller","If the faces are smaller, it feels less as if people are staring at you from close up."],
+      ["Seeing yourself all day","Hide self-view after checking your camera","You don’t have to look at yourself like in a mirror all day."],
+      ["Staying still in the frame","Use a setup that lets you move","In a real room, people move around, and this feels more natural."],
+      ["Extra work to send and read cues","Take some meetings as audio only","With audio only, nobody has to send or read visual cues."]
     ]},
     {id:"a1u2-l10-x4", after:2, type:"mcq", q:"How did Bailenson present his four causes of video call fatigue?", options:[
-      {t:"As proven results from many experiments", why:"He wrote that readers should treat them as arguments, not yet scientific findings."},
-      {t:"As arguments still to be tested directly", ok:true, why:"His 2021 paper was a theoretical argument, and he said so."},
-      {t:"As a summary of a large survey of companies", why:"It wasn’t a survey report."},
-      {t:"As rules that video apps must follow", why:"He suggested design changes, but they aren’t rules."}
+      {t:"As proven results from many experiments", why:"Bailenson told readers to treat them as arguments, not yet as scientific findings."},
+      {t:"As arguments still to be tested directly", ok:true, why:"His 2021 paper was a theoretical argument, and he said so himself."},
+      {t:"As a summary of a large survey of companies", why:"Bailenson didn’t report on a survey."},
+      {t:"As rules that video apps must follow", why:"Bailenson suggested changes to the design of the apps, but nobody has to follow them."}
     ]},
     {id:"a1u2-l10-x5", after:5, type:"spot", q:"Tap each repair request that tells the speaker **exactly where to start again**.", ask:"says where to start again", parts:[
-      {t:"“Sorry, what?”", flag:false, why:"It doesn’t say which part was lost."},
+      {t:"“Sorry, what?”", flag:false, why:"The speaker can’t tell which part you lost."},
       " ",
-      {t:"“You broke up after ‘the new budget is’. What was the figure?”", flag:true, why:"It names the last words heard and the missing piece."},
+      {t:"“You broke up after ‘the new budget is’. What was the figure?”", flag:true, why:"You name the last words that you heard and say what’s missing."},
       " ",
-      {t:"“I lost you after ‘Tuesday’. Could you repeat the rest?”", flag:true, why:"It gives a clear starting point."},
+      {t:"“I lost you after ‘Tuesday’. Could you repeat the rest?”", flag:true, why:"The speaker knows where to start again: after “Tuesday”."},
       " ",
-      {t:"“The connection is bad.”", flag:false, why:"It may be true, but it doesn’t ask for anything specific."}
+      {t:"“The connection is bad.”", flag:false, why:"This may be true, but you don’t ask for anything specific."}
     ]},
     {id:"a1u2-l10-x6", after:6, type:"mcq", q:"Why does the recap message end with “Let me know if I got anything wrong”?", options:[
-      {t:"It is a polite way to end any email.", why:"It is polite, but it has a job: inviting correction."},
-      {t:"It invites corrections while they are still easy to make.", ok:true, why:"Like a check-back question, it turns the recap into a check."},
-      {t:"It shows the writer is unsure about everything in the message.", why:"It doesn’t show doubt. It shows care about getting details right."},
-      {t:"It is required by law in business messages.", why:"No such rule applies. It is a useful habit."}
+      {t:"It is a polite way to end any email.", why:"The sentence is polite, but it also has a purpose. It invites the reader to correct mistakes."},
+      {t:"It invites corrections while they are still easy to make.", ok:true, why:"The sentence works like a check-back question, so the reader can still correct the recap in time."},
+      {t:"It shows the writer is unsure about everything in the message.", why:"The writer isn’t unsure about everything. They only want to get the details right."},
+      {t:"It is required by law in business messages.", why:"There’s no law about this. It’s a useful habit."}
     ]},
     {id:"a1u2-l10-x7", after:8, type:"mcq", q:"In Esi’s recap for Mr. Navarro, which detail is most important not to lose?", options:[
-      {t:"That one guest can’t eat nuts", ok:true, why:"An allergy mistake can make someone sick. It matters more than any other detail."},
-      {t:"That Mr. Navarro said “Perfect”", why:"That is a polite reaction, not information to act on."},
-      {t:"That the call was on the phone", why:"It doesn’t change any action."},
-      {t:"The word “deposit”", why:"The deposit matters, but a food allergy is a safety issue."}
+      {t:"That one guest can’t eat nuts", ok:true, why:"A mistake with an allergy can make someone sick, so it matters more than any other detail."},
+      {t:"That Mr. Navarro said “Perfect”", why:"“Perfect” is only a polite reaction, and Esi doesn’t have to act on it."},
+      {t:"That the call was on the phone", why:"It doesn’t change anything that people have to do."},
+      {t:"The word “deposit”", why:"The deposit matters too, but a food allergy is about someone’s safety."}
     ]},
     {id:"a1u2-l10-x8", after:10, type:"order", q:"Darius’s line broke up. Put the parts of a good repair in order, as in the model.", items:[
-      {t:"Say briefly that the line broke up", why:"It explains why you are asking."},
-      {t:"Name the last thing you heard", why:"It tells Darius where to start again."},
-      {t:"Ask for the missing part, in writing too", why:"The chat gives an exact copy of the date."},
-      {t:"Check back what you did catch", why:"It confirms the rest of the message."}
+      {t:"Say briefly that the line broke up", why:"Darius needs to know why you’re asking."},
+      {t:"Name the last thing you heard", why:"Darius then knows where to start again."},
+      {t:"Ask for the missing part, in writing too", why:"If the date is in the chat, you have an exact copy of it."},
+      {t:"Check back what you did catch", why:"You make sure that you understood the rest of the message."}
     ]}
    ],
    apply:{
@@ -1507,59 +1507,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u2-l11-x1", after:1, type:"order", q:"Put the steps of the method in order.", items:[
-      {t:"Set a purpose and clear away distractions", why:"Before: you know why you are listening."},
-      {t:"Listen for the frame and note the main point, details and numbers", why:"During: short notes keep the shape."},
-      {t:"Take 15 seconds to choose your first sentence and details", why:"After: a few seconds of planning gives a clearer summary."},
-      {t:"Speak: main point, details, ending", why:"The speaking frame keeps it short and clear."}
+      {t:"Set a purpose and clear away distractions", why:"Do this before the talk, so that you know why you’re listening."},
+      {t:"Listen for the frame and note the main point, details and numbers", why:"Take short notes during the talk. They help you to remember how it was built."},
+      {t:"Take 15 seconds to choose your first sentence and details", why:"After the talk, plan for a few seconds. Your summary will be clearer."},
+      {t:"Speak: main point, details, ending", why:"If you use the speaking frame, your summary stays short and clear."}
     ]},
     {id:"a1u2-l11-x2", after:1, type:"mcq", q:"Which first sentence is best for a 60-second summary of a talk about a new bike-share program?", options:[
-      {t:"“So the speaker started by thanking everyone for coming.”", why:"That is how the talk started, not what it was about."},
-      {t:"“The city is starting a bike-share program in June.”", ok:true, why:"It gives the main point and when, at once."},
-      {t:"“Bikes are a great way to get around.”", why:"That is an opinion, and it doesn’t say what the talk was about."},
-      {t:"“There was a lot of information.”", why:"It gives the listener nothing to hold on to."}
+      {t:"“So the speaker started by thanking everyone for coming.”", why:"This sentence tells us how the talk started, but not what it was about."},
+      {t:"“The city is starting a bike-share program in June.”", ok:true, why:"This sentence says right away what the talk was about and when the program starts."},
+      {t:"“Bikes are a great way to get around.”", why:"This is an opinion, and it doesn’t say what the talk was about."},
+      {t:"“There was a lot of information.”", why:"The listener doesn’t learn anything about the talk."}
     ]},
     {id:"a1u2-l11-x3", after:1, type:"mcq", q:"A speaker says, “I believe a four-day week would make us more productive.” How should a summary report this?", options:[
-      {t:"“A four-day week makes people more productive.”", why:"That turns the speaker’s belief into a fact."},
-      {t:"“She believes a four-day week would make people more productive.”", ok:true, why:"It keeps the view as hers, as a fair summary should."},
-      {t:"“She is wrong about the four-day week.”", why:"That is your judgment, not a summary."},
-      {t:"Leave it out of the summary, because it is only an opinion.", why:"If it is the speaker’s main point, the summary needs it, marked as her view."}
+      {t:"“A four-day week makes people more productive.”", why:"The speaker only believes this, but here it sounds like a fact."},
+      {t:"“She believes a four-day week would make people more productive.”", ok:true, why:"This summary says clearly that it’s her view, so it’s fair."},
+      {t:"“She is wrong about the four-day week.”", why:"Here you’re judging the speaker, not summarizing what she said."},
+      {t:"Leave it out of the summary, because it is only an opinion.", why:"If this is her main point, you need it in the summary. Just say that it’s her view."}
     ]},
     {id:"a1u2-l11-x4", after:3, type:"spot", q:"Tap the parts of this planning card that are **not needed** for a 60-second summary of Rosa’s talk.", ask:"is not needed", parts:[
-      {t:"★ Library of things, April", flag:false, why:"This is the main point and when it starts."},
+      {t:"★ Library of things, April", flag:false, why:"You need this, because it’s the main point and says when the program starts."},
       " · ",
-      {t:"1 wk, free w/ card", flag:false, why:"These are key rules people need."},
+      {t:"1 wk, free w/ card", flag:false, why:"These are the most important rules, and people need them."},
       " · ",
-      {t:"telescope, pressure washer, tents, drills, sewing machines", flag:true, why:"Five examples is too many; one or two are enough."},
+      {t:"telescope, pressure washer, tents, drills, sewing machines", flag:true, why:"Five examples are too many for 60 seconds. One or two are enough."},
       " · ",
-      {t:"Rosa said hello", flag:true, why:"Greetings don’t belong in a summary."},
+      {t:"Rosa said hello", flag:true, why:"You don’t need greetings in a summary."},
       " · ",
-      {t:"~60 → 200", flag:false, why:"These numbers show the size and the goal."},
+      {t:"~60 → 200", flag:false, why:"These numbers show how big the library is and how big it wants to be."},
       " · ",
-      {t:"End: donate", flag:false, why:"The ending is the speaker’s request."}
+      {t:"End: donate", flag:false, why:"Rosa ends with a request, so it belongs at the end of the summary."}
     ]},
     {id:"a1u2-l11-x5", after:6, type:"mcq", q:"Summary A of Rosa’s talk says “it’s a good idea because tools are expensive”. What is the main problem?", options:[
-      {t:"It presents Rosa’s reason as the summarizer’s own view.", ok:true, why:"Rosa gave a reason. A fair summary says “she said” and doesn’t judge the idea as good or bad."},
-      {t:"Tools are not expensive.", why:"Whether they are isn’t the point. The problem is whose view it is."},
-      {t:"It is too short to cover the talk.", why:"Summary A is long. Its problems are order, missing details and mixing in a judgment."},
-      {t:"It uses the word “because”, which a summary should avoid.", why:"Reasons are fine. They just need to be marked as the speaker’s."}
+      {t:"It presents Rosa’s reason as the summarizer’s own view.", ok:true, why:"Rosa gave this reason. A fair summary says “she said” and doesn’t judge the idea as good or bad."},
+      {t:"Tools are not expensive.", why:"It doesn’t matter here if tools are expensive. The problem is that we can’t tell whose view this is."},
+      {t:"It is too short to cover the talk.", why:"Summary A is long. Its problems are the order, the missing details and a judgment that doesn’t belong there."},
+      {t:"It uses the word “because”, which a summary should avoid.", why:"You can give reasons in a summary. Just make it clear that they’re the speaker’s."}
     ]},
     {id:"a1u2-l11-x6", after:6, type:"match", q:"Match each problem in a summary to the rubric point it fails.", pairs:[
-      ["The first sentence is about the speaker saying hello","Main point first","The listener doesn’t learn what the talk was about."],
+      ["The first sentence is about the speaker saying hello","Main point first","After this sentence, the listener still doesn’t know what the talk was about."],
       ["“From May” instead of “from March”","Numbers","Dates, times and figures must be exact."],
-      ["The summary repeats the speaker’s sentences one by one","Own words","Copying isn’t summarizing."],
-      ["The summary takes 95 seconds","Time","The task was 60 seconds or less."]
+      ["The summary repeats the speaker’s sentences one by one","Own words","If you repeat every sentence, you’re copying and not summarizing."],
+      ["The summary takes 95 seconds","Time","The summary should take 60 seconds or less."]
     ]},
     {id:"a1u2-l11-x7", after:8, type:"mcq", q:"What is the fairest way to compare your baseline and after-take?", options:[
-      {t:"Remember how the first one felt and compare it with the second.", why:"Memory is unreliable. Play both recordings."},
-      {t:"Play both and check each against the same rubric.", ok:true, why:"The same rubric for both makes the comparison fair."},
-      {t:"Only listen to the after-take, since it is newer.", why:"Without the baseline, you can’t see what changed."},
-      {t:"Ask whether the second one sounds more native.", why:"The goal is a clear, accurate summary, not a particular accent."}
+      {t:"Remember how the first one felt and compare it with the second.", why:"You can’t rely on your memory. Play both recordings."},
+      {t:"Play both and check each against the same rubric.", ok:true, why:"The comparison is fair, because you use the same rubric for both."},
+      {t:"Only listen to the after-take, since it is newer.", why:"If you don’t listen to the baseline, you can’t tell what has changed."},
+      {t:"Ask whether the second one sounds more native.", why:"Your summary should be clear and accurate. You don’t need a particular accent."}
     ]},
     {id:"a1u2-l11-x8", after:8, type:"mcq", q:"In Dalia’s talk, which of these is a key detail a summary must get right?", options:[
-      {t:"The new hours: ten in the morning until two, from March", ok:true, why:"It is the change she announced. People who come at the old time will find it closed."},
-      {t:"That a volunteer once fixed a cello", why:"It is a nice example, but nobody needs it to act."},
-      {t:"That she said “Good evening”", why:"It is a greeting, not content."},
-      {t:"That the café is at the Elm Street community center", why:"It may help, but her audience already knows where the café is. The hours and the request matter more."}
+      {t:"The new hours: ten in the morning until two, from March", ok:true, why:"Dalia announced this change. If people come at the old time, the café will be closed."},
+      {t:"That a volunteer once fixed a cello", why:"The cello is a nice example, but nobody needs it to act."},
+      {t:"That she said “Good evening”", why:"“Good evening” is a greeting. It isn’t part of what the talk is about."},
+      {t:"That the café is at the Elm Street community center", why:"The address may help, but her audience already knows where the café is. The hours and the request matter more."}
     ]}
    ],
    apply:{
@@ -1578,65 +1578,65 @@ ICA.addUnit({
   checkpoint:["a1u2-q02","a1u2-q08","a1u2-q14","a1u2-q20","a1u2-q28","a1u2-q33","a1u2-q38","a1u2-q41","a1u2-q44","a1u2-q51","a1u2-q56","a1u2-q62"],
   cpBank:[
    {id:"a1u2-cp01", lesson:"a1u2-l1", level:2, q:"Bongani’s partner says, “The plumber is coming at eight tomorrow, so don’t lock the side gate.” Bongani says “OK” while watching a match, and locks the gate that night. Which HURIER step most likely failed first?", options:[
-     {t:"Understanding: the words never became a plan he could act on", ok:true, why:"His “OK” answered the sound. Without building the meaning, there was nothing to remember."},
-     {t:"Evaluating: he judged the request and decided not to follow it", why:"Nothing suggests he decided anything. He never got as far as judging the message."},
-     {t:"Interpreting: he misread his partner’s tone", why:"The message was plain; tone wasn’t the issue."},
-     {t:"Responding: “OK” was the wrong reply", why:"He did respond (“OK”), but to the sound, not the meaning. The failure came earlier."}]},
+     {t:"Understanding: the words never became a plan he could act on", ok:true, why:"Bongani said “OK” to the sound. He never worked out what the words meant, so he had nothing to remember."},
+     {t:"Evaluating: he judged the request and decided not to follow it", why:"Bongani didn’t decide against the request. He never got as far as judging it."},
+     {t:"Interpreting: he misread his partner’s tone", why:"His partner’s message was plain, so the tone wasn’t the problem."},
+     {t:"Responding: “OK” was the wrong reply", why:"Bongani did respond, but only to the sound. Something had already gone wrong before that."}]},
    {id:"a1u2-cp02", lesson:"a1u2-l2", level:2, q:"In a team meeting, Ayumi spends Lena’s update planning her own answer to a question Lena asked earlier. What is this barrier, and what is a good fix?", options:[
-     {t:"Reply-rehearsing; note one word, then return to Lena", ok:true, why:"Her attention moved to her own next words. Writing one word to hold her idea frees her attention for Lena."},
-     {t:"Noise; she should move to a quieter room before Lena goes on", why:"Nothing outside is getting in the way."},
-     {t:"Selective listening; she should listen only for the parts about her", why:"That is a different barrier, and it is not a fix."},
-     {t:"Defensive listening; she should apologize to Lena afterward", why:"She isn’t hearing an attack."}]},
+     {t:"Reply-rehearsing; note one word, then return to Lena", ok:true, why:"Ayumi is thinking about her own next words. If she writes down one word, she can listen to Lena again."},
+     {t:"Noise; she should move to a quieter room before Lena goes on", why:"Nothing in the story says that the room is noisy."},
+     {t:"Selective listening; she should listen only for the parts about her", why:"Selective listening is a different barrier. It also doesn’t help to listen only for the parts about her."},
+     {t:"Defensive listening; she should apologize to Lena afterward", why:"Ayumi doesn’t feel attacked, so she isn’t listening defensively."}]},
    {id:"a1u2-cp03", lesson:"a1u2-l3", level:2, q:"Gustavo says, “I passed the exam, but only just. I don’t know if I’m ready for the job.” Which reflection is most accurate?", options:[
-     {t:"“You passed, but you’re not sure you feel ready.”", ok:true, why:"It keeps both parts: the pass and the doubt."},
-     {t:"“So you failed.”", why:"He passed; this distorts the facts."},
-     {t:"“Congratulations, you’re ready!”", why:"It ignores his doubt."},
-     {t:"“I passed only just too, years ago, and I was fine.”", why:"This is a shift response."}]},
+     {t:"“You passed, but you’re not sure you feel ready.”", ok:true, why:"This reflection keeps both parts: Gustavo passed, and he has doubts."},
+     {t:"“So you failed.”", why:"Gustavo did pass, so this reflection gets the facts wrong."},
+     {t:"“Congratulations, you’re ready!”", why:"Gustavo has doubts, and this reply ignores them."},
+     {t:"“I passed only just too, years ago, and I was fine.”", why:"The listener starts to talk about their own exam, so this is a shift response."}]},
    {id:"a1u2-cp04", lesson:"a1u2-l4", level:2, q:"Your manager says: “We can probably give you Friday off, as long as the report is finished by Thursday.” Which paraphrase keeps the meaning?", options:[
-     {t:"“So Friday off is likely, if the report is done by Thursday. Right?”", ok:true, why:"It keeps “probably” and the condition, in new words, with a check-back."},
-     {t:"“Great, so I have Friday off.”", why:"It loses both the “probably” and the condition."},
-     {t:"“So I can’t have Friday off.”", why:"It reverses the meaning."},
-     {t:"“We can probably give you Friday off, as long as the report is finished.”", why:"It is mostly parroting, and it drops “by Thursday”."}]},
+     {t:"“So Friday off is likely, if the report is done by Thursday. Right?”", ok:true, why:"This paraphrase uses new words but keeps “probably” and the condition. It also checks if you understood correctly."},
+     {t:"“Great, so I have Friday off.”", why:"The manager said “probably” and gave a condition. This reply loses both."},
+     {t:"“So I can’t have Friday off.”", why:"This reply says the opposite of what the manager meant."},
+     {t:"“We can probably give you Friday off, as long as the report is finished.”", why:"This is mostly parroting, and “by Thursday” is missing."}]},
    {id:"a1u2-cp05", lesson:"a1u2-l5", level:2, q:"Which set of questions follows the question funnel?", options:[
-     {t:"“How’s the new apartment?” → “You said it’s noisy. Noisy how?” → “So mainly at night?” → “Would earplugs help, or is it worse than that?”", ok:true, why:"It goes from an open question to a probing one and a clarifying one, then ends with a closed question to confirm."},
-     {t:"“Is it noisy?” → “Is it big?” → “Is it expensive?” → “Do you like it?”", why:"These are only closed questions, and none builds on the answers."},
-     {t:"“How’s the apartment, is it noisy, and what’s the rent?”", why:"This is a stacked question."},
-     {t:"“You hate it, don’t you?” → “It’s the noise, isn’t it?” → “So you’ll move?”", why:"These are leading questions."}]},
+     {t:"“How’s the new apartment?” → “You said it’s noisy. Noisy how?” → “So mainly at night?” → “Would earplugs help, or is it worse than that?”", ok:true, why:"The questions start open, then go deeper and check a detail. A closed question at the end confirms the answer."},
+     {t:"“Is it noisy?” → “Is it big?” → “Is it expensive?” → “Do you like it?”", why:"All of these questions are closed, and none of them uses the answer before it."},
+     {t:"“How’s the apartment, is it noisy, and what’s the rent?”", why:"The person asks three things in one question, so it’s a stacked question."},
+     {t:"“You hate it, don’t you?” → “It’s the noise, isn’t it?” → “So you’ll move?”", why:"Each question tells the speaker what to answer, so these are leading questions."}]},
    {id:"a1u2-cp06", lesson:"a1u2-l6", level:2, q:"A friend says she didn’t get a promotion. Which response is a support response that also avoids the fix-it reflex?", options:[
-     {t:"“Oh no. That’s so disappointing. How are you feeling about it?”", ok:true, why:"It names a feeling and keeps the focus on her, with no advice."},
-     {t:"“You should start looking for a new job, somewhere that values you.”", why:"This is advice, and it comes too early."},
-     {t:"“I didn’t get promoted for years either, so I know how it goes.”", why:"This is a shift response: it moves the attention to you."},
-     {t:"“At least you still have your job, and there’s always next year.”", why:"It makes light of the feeling."}]},
+     {t:"“Oh no. That’s so disappointing. How are you feeling about it?”", ok:true, why:"You name a feeling and ask her about it. You don’t give any advice, so the conversation stays with her."},
+     {t:"“You should start looking for a new job, somewhere that values you.”", why:"You’re giving advice, and it’s too early for that."},
+     {t:"“I didn’t get promoted for years either, so I know how it goes.”", why:"You start to talk about yourself, so this is a shift response."},
+     {t:"“At least you still have your job, and there’s always next year.”", why:"“At least” makes her feeling sound unimportant."}]},
    {id:"a1u2-cp07", lesson:"a1u2-l7", level:2, q:"A speaker says, “Since we added the new menu, sales are up 20%. The menu works.” What is the most important missing piece?", options:[
-     {t:"Whether anything else changed, and how sales moved before", ok:true, why:"Without it, the rise may come from the season or something else."},
-     {t:"How many dishes the new menu has, and what they cost", why:"That is a detail about the menu, not about whether it caused the rise."},
-     {t:"The speaker’s job title and how long she has worked there", why:"It doesn’t test the claim."},
-     {t:"Nothing; 20% proves it", why:"A rise after a change doesn’t prove the change caused it."}]},
+     {t:"Whether anything else changed, and how sales moved before", ok:true, why:"The season or something else may have caused the rise. You can’t rule this out without more information."},
+     {t:"How many dishes the new menu has, and what they cost", why:"These are details about the menu. They don’t show whether it caused the rise."},
+     {t:"The speaker’s job title and how long she has worked there", why:"Her job doesn’t tell you if the claim is right."},
+     {t:"Nothing; 20% proves it", why:"Sales went up after the change, but this doesn’t prove that they went up because of it."}]},
    {id:"a1u2-cp08", lesson:"a1u2-l7", level:3, q:"A neighbor at a meeting says, “Everyone on our street is against the new apartment building.” What is the fairest critical question?", options:[
-     {t:"“How many people on the street did you talk to?”", ok:true, why:"It tests the word “everyone” politely, without taking a side."},
-     {t:"“Why are you against progress?”", why:"It is hostile, and it takes a side."},
-     {t:"“So it shouldn’t be built.”", why:"That jumps to a conclusion."},
-     {t:"“How tall will the new building be, and how many floors?”", why:"It is a fair question about the plan, but it doesn’t test the claim about “everyone”."}]},
+     {t:"“How many people on the street did you talk to?”", ok:true, why:"You’re testing the word “everyone” in a polite way, and you don’t take a side."},
+     {t:"“Why are you against progress?”", why:"The question is hostile, and it takes a side."},
+     {t:"“So it shouldn’t be built.”", why:"You’d be jumping to a conclusion without testing the claim."},
+     {t:"“How tall will the new building be, and how many floors?”", why:"It’s fair to ask about the plan, but this doesn’t test whether “everyone” is really against it."}]},
    {id:"a1u2-cp09", lesson:"a1u2-l8", level:2, q:"On a call, a supplier says the delivery is “on the fif… of May”. Which request is most precise?", options:[
-     {t:"“Sorry, the delivery is on the fifth or the fifteenth of May?”", ok:true, why:"It says what you heard and offers the two likely options."},
-     {t:"“Sorry, could you repeat the whole thing again from the very start?”", why:"It asks for everything, when only the date was missing."},
-     {t:"“Your accent is hard to follow.”", why:"It comments on the person, not the words."},
-     {t:"“OK, thanks.”", why:"You still don’t know the date."}]},
+     {t:"“Sorry, the delivery is on the fifth or the fifteenth of May?”", ok:true, why:"You say what you heard and offer the two dates that it could be."},
+     {t:"“Sorry, could you repeat the whole thing again from the very start?”", why:"You ask for everything again, but you only missed the date."},
+     {t:"“Your accent is hard to follow.”", why:"You comment on the person and not on the word that you missed."},
+     {t:"“OK, thanks.”", why:"You still don’t know the date of the delivery."}]},
    {id:"a1u2-cp10", lesson:"a1u2-l9", level:2, q:"Which set of meeting notes follows the DAQ method?", options:[
-     {t:"“D: Fair in the park. A: Kwame, tables, Wed. Q: Stall list?”", ok:true, why:"It has a decision, an action with an owner and a date, and an open question."},
-     {t:"“Lena opened, Kwame talked about the park, Mai about posters.”", why:"This records who spoke, not what was decided."},
-     {t:"A word-for-word transcript of the whole meeting", why:"That is the verbatim trap."},
-     {t:"“Good meeting ★”", why:"It has no decisions, actions or questions."}]},
+     {t:"“D: Fair in the park. A: Kwame, tables, Wed. Q: Stall list?”", ok:true, why:"These notes have a decision, an action with an owner and a date, and an open question."},
+     {t:"“Lena opened, Kwame talked about the park, Mai about posters.”", why:"These notes say who talked about what, but not what the group decided."},
+     {t:"A word-for-word transcript of the whole meeting", why:"If you write down every word, you’re in the verbatim trap."},
+     {t:"“Good meeting ★”", why:"We don’t learn anything here about decisions, actions or questions."}]},
    {id:"a1u2-cp11", lesson:"a1u2-l10", level:2, q:"On a call with a noticeable delay, a client answers slowly. What does research on delayed calls suggest you watch out for?", options:[
-     {t:"Blaming the client for what may be a technical delay", ok:true, why:"People tend to judge the far-end partner as less attentive or less friendly when the cause is the delay."},
-     {t:"That a slow answer means the client is probably lying to you", why:"Nothing supports that."},
-     {t:"That delays make people speak faster and less carefully on calls", why:"That is not the issue described in the research."},
-     {t:"Delays have no effect on how people judge each other", why:"Research suggests they can."}]},
+     {t:"Blaming the client for what may be a technical delay", ok:true, why:"When there’s a delay, people often think that the other person is less attentive or less friendly."},
+     {t:"That a slow answer means the client is probably lying to you", why:"The research doesn’t say this, and a slow answer alone doesn’t show that someone is lying."},
+     {t:"That delays make people speak faster and less carefully on calls", why:"The research on delayed calls is about something else: how people judge each other."},
+     {t:"Delays have no effect on how people judge each other", why:"Research suggests that a delay can change how people judge each other."}]},
    {id:"a1u2-cp12", lesson:"a1u2-l11", level:2, q:"Which is the best first sentence for a 60-second summary of a talk about a new recycling rule?", options:[
-     {t:"“From July, the city will collect food waste separately, every Tuesday.”", ok:true, why:"It gives the main point, with when and how often."},
-     {t:"“The speaker began by saying the hall was cold.”", why:"How the talk began isn’t the point."},
-     {t:"“Recycling is very important.”", why:"This is an opinion, and it doesn’t say what the talk announced."},
-     {t:"“There were many slides.”", why:"It says nothing about the content."}]}
+     {t:"“From July, the city will collect food waste separately, every Tuesday.”", ok:true, why:"The sentence gives the main point and also says when it starts and how often it happens."},
+     {t:"“The speaker began by saying the hall was cold.”", why:"The summary should say what the talk was about, not how it began."},
+     {t:"“Recycling is very important.”", why:"This is an opinion, and we don’t learn what the talk announced."},
+     {t:"“There were many slides.”", why:"We don’t learn anything about the content of the talk."}]}
   ],
   codex:[
    {id:"listening-process", title:"How listening works", aka:["hearing vs listening","HURIER model","pseudo-listening"], tags:["listening","communication"],
@@ -1881,344 +1881,344 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"a1u2-q01", lesson:"a1u2-l1", level:1, q:"Which part of the ILA definition of listening is missing from plain hearing?", options:[
-     {t:"Building meaning from the message and responding to it", ok:true, why:"Hearing only takes in sound. Listening adds constructing meaning and responding."},
-     {t:"Sound reaching the ears", why:"That is hearing itself, the part both share."},
-     {t:"Being in the same room as the speaker", why:"You can listen on the phone, and hear without listening in the same room."},
-     {t:"Knowing the speaker’s language perfectly, word for word", why:"The definition says nothing about perfect language. Listening is about the active process."}]},
+     {t:"Building meaning from the message and responding to it", ok:true, why:"When you hear, you only take in sound. When you listen, you also work out the meaning and respond."},
+     {t:"Sound reaching the ears", why:"The sound reaches your ears when you hear and also when you listen, so nothing is missing here."},
+     {t:"Being in the same room as the speaker", why:"You can listen to someone on the phone. And you can be in the same room and hear a person without listening."},
+     {t:"Knowing the speaker’s language perfectly, word for word", why:"The definition doesn’t say that you need perfect language. Listening is about what you do with the message."}]},
    {id:"a1u2-q02", lesson:"a1u2-l1", level:2, q:"Leila understood every word of her manager’s instructions, but the next morning she couldn’t recall the deadline. In the HURIER model, which step failed?", options:[
-     {t:"Hearing", why:"She caught the words; the sound wasn’t the problem."},
-     {t:"Understanding", why:"She understood them at the time."},
-     {t:"Remembering", ok:true, why:"She understood but didn’t keep the information long enough to use it."},
-     {t:"Evaluating", why:"Evaluating means judging the message. Her problem was keeping it."}]},
+     {t:"Hearing", why:"Leila heard the words, so the sound wasn’t the problem."},
+     {t:"Understanding", why:"When Leila got the instructions, she understood them."},
+     {t:"Remembering", ok:true, why:"Leila understood the deadline, but she didn’t keep it in mind until she needed it."},
+     {t:"Evaluating", why:"To evaluate means to judge the message. Leila didn’t have a problem with that."}]},
    {id:"a1u2-q03", lesson:"a1u2-l1", level:2, q:"A colleague replies “Yeah, totally” to every point you make while looking at his screen. What is this most likely to be?", options:[
-     {t:"Active listening", why:"Active listening shows understanding of content. These replies show none."},
-     {t:"Pseudo-listening", ok:true, why:"He looks and sounds as if he listens, but his responses fit any message and his attention is on the screen."},
-     {t:"Critical listening", why:"Critical listening judges claims and evidence; nothing here suggests that."},
-     {t:"Empathic listening", why:"Empathic listening focuses on the speaker’s feelings; these replies don’t engage at all."}]},
+     {t:"Active listening", why:"An active listener shows that they understood the content. You can’t see that in these replies."},
+     {t:"Pseudo-listening", ok:true, why:"Your colleague sounds as if he’s listening. But his replies would fit any message, and his attention is on the screen."},
+     {t:"Critical listening", why:"A critical listener judges claims and evidence, and he doesn’t do anything like that."},
+     {t:"Empathic listening", why:"An empathic listener pays attention to the speaker’s feelings. These replies don’t respond to anything that you said."}]},
    {id:"a1u2-q04", lesson:"a1u2-l1", level:1, q:"How should you treat the figures from Nichols and Stevens’s 1957 article (about half remembered at once, about 25% after two months)?", options:[
-     {t:"As exact laws that apply to every talk", why:"They came from 1950s tests and vary with the talk and listener."},
-     {t:"As rough, historical figures that show how much listeners can lose", ok:true, why:"They are a useful warning, not precise constants."},
-     {t:"As proof that listening can’t be improved", why:"Nichols’s point was the opposite: listening can be trained."},
-     {t:"As made-up numbers with no study behind them", why:"They came from real tests, reported in the Harvard Business Review. They are just old and approximate."}]},
+     {t:"As exact laws that apply to every talk", why:"The figures come from tests in the 1950s, and they depend on the talk and on the listener."},
+     {t:"As rough, historical figures that show how much listeners can lose", ok:true, why:"The figures are a useful warning, but they aren’t exact."},
+     {t:"As proof that listening can’t be improved", why:"Nichols believed the opposite. He said that people can learn to listen better."},
+     {t:"As made-up numbers with no study behind them", why:"The figures come from real tests and were reported in the Harvard Business Review. They’re just old and approximate."}]},
    {id:"a1u2-q05", lesson:"a1u2-l1", level:3, q:"Before a parent–teacher meeting, Kwabena decides: “I’ll listen to report this to my wife: the main point and two details.” Why does this help?", options:[
-     {t:"It gives his attention a clear job.", ok:true, why:"A purpose tells spare thinking time what to look for, which reduces drifting."},
-     {t:"It means he doesn’t need to listen to the rest.", why:"He still listens to everything; the purpose guides what he keeps."},
-     {t:"Teachers speak more clearly when parents have a purpose.", why:"The purpose changes the listener, not the speaker."},
-     {t:"It guarantees he remembers everything.", why:"Nothing guarantees that. A purpose improves the odds of keeping what matters."}]},
+     {t:"It gives his attention a clear job.", ok:true, why:"If Kwabena knows what he’s listening for, his mind won’t wander so easily."},
+     {t:"It means he doesn’t need to listen to the rest.", why:"He still listens to everything. His purpose helps him to choose what to remember."},
+     {t:"Teachers speak more clearly when parents have a purpose.", why:"His purpose changes how he listens, not how the teacher speaks."},
+     {t:"It guarantees he remembers everything.", why:"Nobody can guarantee that. With a purpose, he’s more likely to remember what matters."}]},
    {id:"a1u2-q06", lesson:"a1u2-l1", level:2, q:"According to Nichols and Stevens, what do good listeners do with the time created by the gap between speech speed and thought speed?", options:[
-     {t:"Plan their reply", why:"That is reply-rehearsing, one of the ways attention drifts."},
-     {t:"Check their messages", why:"That splits attention and is a common way to miss details."},
-     {t:"Follow the speaker: predict, sum up, notice gaps", ok:true, why:"Using the spare time to stay with the talk is what separated good listeners."},
-     {t:"Nothing; there is no spare time", why:"Their argument was that thought is much faster than speech, so spare time exists."}]},
+     {t:"Plan their reply", why:"If you plan your reply, you’re rehearsing. Your attention moves away from the speaker."},
+     {t:"Check their messages", why:"If you check your messages, you divide your attention, and it’s easy to miss details."},
+     {t:"Follow the speaker: predict, sum up, notice gaps", ok:true, why:"Good listeners use the extra time to stay with the talk, according to Nichols and Stevens."},
+     {t:"Nothing; there is no spare time", why:"Nichols and Stevens said that thought is much faster than speech, so listeners do have extra time."}]},
    /* Lesson 2 */
    {id:"a1u2-q07", lesson:"a1u2-l2", level:1, q:"Which is a barrier **in the body**?", options:[
-     {t:"A noisy air conditioner", why:"That is an outside barrier."},
-     {t:"Being very hungry before lunch", ok:true, why:"Hunger, tiredness and pain reduce how long attention lasts."},
-     {t:"Assuming you know what someone will say", why:"That is a barrier in the mind."},
-     {t:"Disliking the speaker", why:"That is a barrier between people."}]},
+     {t:"A noisy air conditioner", why:"A noisy air conditioner is a barrier outside the listener."},
+     {t:"Being very hungry before lunch", ok:true, why:"When you’re hungry, tired or in pain, you can’t pay attention for very long."},
+     {t:"Assuming you know what someone will say", why:"An assumption is a barrier in the mind."},
+     {t:"Disliking the speaker", why:"If you dislike the speaker, the barrier is between people."}]},
    {id:"a1u2-q08", lesson:"a1u2-l2", level:2, q:"Hamid’s teammate says, “Can we go over the schedule?” Hamid immediately says, “I did it exactly as you asked!” What barrier does this show?", options:[
-     {t:"Selective listening", why:"Selective listening keeps only the parts you like. Hamid heard an attack instead."},
-     {t:"Defensive listening", ok:true, why:"He heard criticism in a neutral request and defended himself."},
-     {t:"An outside barrier", why:"Nothing outside interfered; the barrier is his reaction."},
-     {t:"A body barrier", why:"Nothing suggests tiredness or pain."}]},
+     {t:"Selective listening", why:"With selective listening, you only keep the parts that you like. Hamid heard an attack, and that’s different."},
+     {t:"Defensive listening", ok:true, why:"His teammate made a neutral request. Hamid heard criticism and defended himself."},
+     {t:"An outside barrier", why:"Nothing outside got in the way. The barrier is how Hamid reacted."},
+     {t:"A body barrier", why:"The story doesn’t say that Hamid was tired or in pain."}]},
    {id:"a1u2-q09", lesson:"a1u2-l2", level:2, q:"After a performance review, Noor remembers the praise in detail but can’t recall the two goals her manager set. Which barrier is most likely?", options:[
-     {t:"Selective listening", ok:true, why:"She kept the parts she liked and let the rest pass."},
-     {t:"Reply-rehearsing", why:"Nothing suggests she was planning an answer."},
-     {t:"Noise", why:"An outside barrier would affect all parts of the message, not only the goals."},
-     {t:"Failure to comprehend", why:"She didn’t say the goals were hard to understand; she didn’t keep them."}]},
+     {t:"Selective listening", ok:true, why:"Noor remembers what she liked and not the rest."},
+     {t:"Reply-rehearsing", why:"The story doesn’t say that Noor was planning an answer."},
+     {t:"Noise", why:"Noise would make it hard to hear all parts of the message, not only the goals."},
+     {t:"Failure to comprehend", why:"The story doesn’t say that the goals were hard to understand. Noor just didn’t remember them."}]},
    {id:"a1u2-q10", lesson:"a1u2-l2", level:1, q:"What does this course suggest when an idea comes to you while someone is still talking?", options:[
-     {t:"Say it right away before you forget", why:"Interrupting stops the speaker and you miss the rest."},
-     {t:"Keep repeating it in your head", why:"That is reply-rehearsing; attention leaves the speaker."},
-     {t:"Write one word to hold it, then return to the speaker", ok:true, why:"A short note frees your mind to keep listening."},
-     {t:"Forget it; ideas that come during talks are only distractions", why:"The idea may be useful; the point is not to lose the speaker."}]},
+     {t:"Say it right away before you forget", why:"If you interrupt, the speaker has to stop, and you’ll miss the rest."},
+     {t:"Keep repeating it in your head", why:"When you repeat your idea in your head, you’re rehearsing a reply and not listening anymore."},
+     {t:"Write one word to hold it, then return to the speaker", ok:true, why:"One word on paper is enough to remember the idea, and you can go on listening."},
+     {t:"Forget it; ideas that come during talks are only distractions", why:"Your idea may be useful. You can keep it and still listen to the speaker."}]},
    {id:"a1u2-q11", lesson:"a1u2-l2", level:3, q:"In her first month at a new job, Valentina’s manager often says, “That could be a challenge.” Valentina isn’t sure if this means “stop” or “go ahead carefully”. What is the best approach?", options:[
-     {t:"Assume it means “go ahead”, since no one said no", why:"In many workplaces a hint like this is a real warning. Assuming can be costly."},
-     {t:"Ask: “Do you think we should change the plan?”", ok:true, why:"It works with direct and indirect styles and avoids guessing."},
-     {t:"Decide the manager is being unclear on purpose", why:"That is an assumption about the person; asking is fairer and faster."},
-     {t:"Ignore the comment", why:"She may miss important feedback."}]},
+     {t:"Assume it means “go ahead”, since no one said no", why:"In many workplaces, a hint like this is a real warning. If Valentina guesses wrong, it can be costly."},
+     {t:"Ask: “Do you think we should change the plan?”", ok:true, why:"With this question, Valentina doesn’t have to guess. It works with direct people and with indirect ones."},
+     {t:"Decide the manager is being unclear on purpose", why:"Valentina would be making an assumption about her manager. It’s fairer and faster to ask."},
+     {t:"Ignore the comment", why:"If Valentina ignores the comment, she may miss important feedback."}]},
    {id:"a1u2-q12", lesson:"a1u2-l2", level:2, q:"Which is the best example of a **specific action** in a listening plan?", options:[
-     {t:"“I’ll try harder to concentrate.”", why:"That is a wish, not something you can clearly do or check."},
-     {t:"“I’ll put my phone in my bag before the Monday call.”", ok:true, why:"It is concrete, tied to the situation and easy to check."},
-     {t:"“I’ll be a better listener.”", why:"It is too general to act on."},
-     {t:"“I won’t have any wandering thoughts during the call.”", why:"Nobody can promise that; the skill is noticing and returning."}]},
+     {t:"“I’ll try harder to concentrate.”", why:"This is only a wish. You can’t clearly do it or check it."},
+     {t:"“I’ll put my phone in my bag before the Monday call.”", ok:true, why:"This is something you can do in one situation, and it’s easy to check if you did it."},
+     {t:"“I’ll be a better listener.”", why:"This is too general, because it doesn’t say what you’ll do."},
+     {t:"“I won’t have any wandering thoughts during the call.”", why:"Everyone’s mind wanders sometimes. You can learn to notice it and come back."}]},
    /* Lesson 3 */
    {id:"a1u2-q13", lesson:"a1u2-l3", level:1, q:"Which of these is NOT one of Rogers and Farson’s three habits of active listening?", options:[
      {t:"Listen for total meaning", why:"This is one of their three habits: you listen for both the content and the feeling."},
-     {t:"Respond to the feelings you hear", why:"This is one of their three habits."},
+     {t:"Respond to the feelings you hear", why:"This habit is one of the three from Rogers and Farson."},
      {t:"Note all cues", why:"This is one of their three habits: you notice cues like tone, hesitation and facial expression."},
-     {t:"Correct mistakes", ok:true, why:"Correcting is not part of their method; it can block the speaker."}]},
+     {t:"Correct mistakes", ok:true, why:"Rogers and Farson don’t ask you to correct people. If you do, the speaker may stop talking."}]},
    {id:"a1u2-q14", lesson:"a1u2-l3", level:2, q:"Ming says: “I’ve been doing two people’s jobs since Carla left, and nobody has said thank you.” Which response reflects **both** content and feeling?", options:[
-     {t:"“Two jobs since Carla left, and no thanks. That must feel really unfair.”", ok:true, why:"It restates the facts and names a likely feeling."},
-     {t:"“You should ask your manager for a raise, or for help.”", why:"That is advice, not a reflection."},
-     {t:"“Mm-hm.”", why:"It is an encourager, but it doesn’t reflect anything."},
-     {t:"“When exactly did Carla leave the team?”", why:"It is a closed question for detail, not a reflection."}]},
+     {t:"“Two jobs since Carla left, and no thanks. That must feel really unfair.”", ok:true, why:"The listener repeats the facts and names a feeling that Ming probably has."},
+     {t:"“You should ask your manager for a raise, or for help.”", why:"The listener tells Ming what to do, so this is advice."},
+     {t:"“Mm-hm.”", why:"“Mm-hm” encourages Ming to go on, but it doesn’t reflect anything."},
+     {t:"“When exactly did Carla leave the team?”", why:"The listener asks a closed question about a detail and doesn’t reflect anything."}]},
    {id:"a1u2-q15", lesson:"a1u2-l3", level:2, q:"Why should a reflection of feeling be phrased as a guess (“You sound…”) rather than a statement (“You are…”)?", options:[
-     {t:"So the speaker can correct it if it’s wrong", ok:true, why:"A guess invites correction, which improves your understanding."},
-     {t:"Because guesses are more polite but less useful", why:"They are also more useful, because corrections give you better information."},
-     {t:"Because feelings can never be named", why:"They can be named; the point is to leave room for the speaker’s own view."},
-     {t:"Because statements are grammatically wrong", why:"Both are correct English; the difference is in how they land with the speaker."}]},
+     {t:"So the speaker can correct it if it’s wrong", ok:true, why:"If the speaker corrects your guess, you understand them better."},
+     {t:"Because guesses are more polite but less useful", why:"Guesses are polite, but they’re also more useful. When the speaker corrects you, you learn more."},
+     {t:"Because feelings can never be named", why:"You can name a feeling. Just leave room for the speaker to see it differently."},
+     {t:"Because statements are grammatically wrong", why:"Both are correct English. The difference is how the speaker feels when they hear them."}]},
    {id:"a1u2-q16", lesson:"a1u2-l3", level:1, q:"What is a **minimal encourager**?", options:[
-     {t:"A long summary of everything the speaker said", why:"That is a summary, not a minimal signal."},
-     {t:"A tiny signal like “mm-hm” that says “go on”", ok:true, why:"It shows you are there without taking the turn."},
-     {t:"Advice given in a few words", why:"Advice is a different move, and often a blocking one."},
-     {t:"A question that changes the topic", why:"That moves away from the speaker."}]},
+     {t:"A long summary of everything the speaker said", why:"A long summary isn’t minimal."},
+     {t:"A tiny signal like “mm-hm” that says “go on”", ok:true, why:"With a tiny signal, you show that you’re listening, and the speaker can go on."},
+     {t:"Advice given in a few words", why:"Advice is something else, and it often stops the speaker."},
+     {t:"A question that changes the topic", why:"If you change the topic, you move away from what the speaker wants to say."}]},
    {id:"a1u2-q17", lesson:"a1u2-l3", level:3, q:"A friend tells you about her divorce. You reflect after every single sentence: “So you feel…”, “So you’re saying…”. She starts to look annoyed. What is the most likely problem?", options:[
-     {t:"Reflecting too often makes it sound mechanical", ok:true, why:"Reflect at natural pauses, about once per main point, not after every sentence."},
-     {t:"Reflections should never be used about feelings", why:"Feeling reflections are central to active listening."},
-     {t:"She wants you to give advice immediately", why:"Perhaps, but the clearest problem is that you use the technique too often."},
-     {t:"You should have reflected even more", why:"More would make it worse."}]},
+     {t:"Reflecting too often makes it sound mechanical", ok:true, why:"It’s enough to reflect about once for each main point, when your friend pauses."},
+     {t:"Reflections should never be used about feelings", why:"It’s an important part of active listening to reflect feelings."},
+     {t:"She wants you to give advice immediately", why:"Perhaps she does want advice. But the clearest problem is that you reflect too often."},
+     {t:"You should have reflected even more", why:"She’s already annoyed, and even more reflections would make it worse."}]},
    {id:"a1u2-q18", lesson:"a1u2-l3", level:2, q:"Which response is a **blocking** response, even though it is meant kindly?", options:[
-     {t:"“That sounds frustrating. What happened next?”", why:"This reflects and asks; it helps the speaker continue."},
-     {t:"“Don’t worry, it’ll all be fine!”", ok:true, why:"It makes light of the feeling and can close the conversation."},
-     {t:"“So the delivery is late again.”", why:"It is a content reflection, and it keeps the speaker talking."},
-     {t:"“Mm-hm, go on.”", why:"It is an encourager, which helps the speaker go on."}]},
+     {t:"“That sounds frustrating. What happened next?”", why:"The listener reflects a feeling and asks a question, so the speaker can go on."},
+     {t:"“Don’t worry, it’ll all be fine!”", ok:true, why:"The listener means well, but the speaker’s feeling sounds unimportant now. This can end the conversation."},
+     {t:"“So the delivery is late again.”", why:"The listener reflects the content, and the speaker will probably go on talking."},
+     {t:"“Mm-hm, go on.”", why:"“Mm-hm, go on” encourages the speaker to say more."}]},
    /* Lesson 4 */
    {id:"a1u2-q19", lesson:"a1u2-l4", level:1, q:"What is the main difference between a spoken paraphrase and a spoken summary?", options:[
-     {t:"A paraphrase covers one point; a summary, a whole message", ok:true, why:"Paraphrase is about one point; summary keeps the main point, key details and next step of a longer message."},
-     {t:"A paraphrase uses the speaker’s exact words", why:"Both use your own words."},
-     {t:"A summary is always longer than the original", why:"A summary is shorter by definition."},
-     {t:"Only a summary needs a check-back", why:"Both benefit from a check-back."}]},
+     {t:"A paraphrase covers one point; a summary, a whole message", ok:true, why:"In a paraphrase, you say back one point. In a summary, you give the main point, key details and next step of a longer message."},
+     {t:"A paraphrase uses the speaker’s exact words", why:"You use your own words in both of them."},
+     {t:"A summary is always longer than the original", why:"A summary is always shorter than the original."},
+     {t:"Only a summary needs a check-back", why:"It’s a good idea to check back after both of them."}]},
    {id:"a1u2-q20", lesson:"a1u2-l4", level:2, q:"Your landlord says: “We’ll paint the hallway next week, unless it rains.” Which paraphrase keeps the meaning?", options:[
-     {t:"“So the hallway gets painted next week.”", why:"It drops the condition “unless it rains”."},
-     {t:"“So next week, if the weather’s dry. Is that right?”", ok:true, why:"It keeps the condition in new words and checks."},
-     {t:"“So you’re not painting it.”", why:"That changes the meaning completely."},
-     {t:"“We’ll paint the hallway next week, unless it rains.”", why:"That is parroting."}]},
+     {t:"“So the hallway gets painted next week.”", why:"The landlord said “unless it rains”, and this is missing here."},
+     {t:"“So next week, if the weather’s dry. Is that right?”", ok:true, why:"This paraphrase says the condition in new words and then checks."},
+     {t:"“So you’re not painting it.”", why:"The landlord does want to paint the hallway, so this changes the meaning completely."},
+     {t:"“We’ll paint the hallway next week, unless it rains.”", why:"These are the landlord’s exact words, so this is parroting."}]},
    {id:"a1u2-q21", lesson:"a1u2-l4", level:2, q:"A coach says: “The match is at 10, but be there at 9:15 for warm-up, and bring both uniforms because we don’t know the other team’s colors. The parking’s terrible, so carpool if you can.” Which summary keeps what players need to act on?", options:[
-     {t:"“Arrive at 9:15 for the 10:00 match, bring both uniforms, and carpool if you can.”", ok:true, why:"It keeps the match time, the arrival time, what to bring and the advice, and it leaves out the reasons."},
-     {t:"“The parking is terrible.”", why:"This is a background detail without the actions."},
-     {t:"“The match is at 10.”", why:"It leaves out the earlier arrival and the uniforms."},
-     {t:"“We don’t know the other team’s colors.”", why:"This is the reason, not the action."}]},
+     {t:"“Arrive at 9:15 for the 10:00 match, bring both uniforms, and carpool if you can.”", ok:true, why:"The players learn when the match starts, when to arrive, what to bring and how to get there. The reasons can go."},
+     {t:"“The parking is terrible.”", why:"This is only background. The players don’t learn what to do."},
+     {t:"“The match is at 10.”", why:"The players also need to know that they should come earlier and bring both uniforms."},
+     {t:"“We don’t know the other team’s colors.”", why:"This explains why the players need both uniforms, but not what they should do."}]},
    {id:"a1u2-q22", lesson:"a1u2-l4", level:1, q:"Which is a **check-back** question?", options:[
-     {t:"“Did I get that right?”", ok:true, why:"It invites the speaker to confirm or correct your paraphrase."},
-     {t:"“Why did you do that?”", why:"That asks for a reason, not a check of your understanding."},
-     {t:"“Can I tell you what I think?”", why:"That moves to your own view."},
-     {t:"“How was your weekend?”", why:"It is an open question on a new topic."}]},
+     {t:"“Did I get that right?”", ok:true, why:"The speaker can now say yes or correct your paraphrase."},
+     {t:"“Why did you do that?”", why:"You’re asking for a reason here. You don’t check if you understood."},
+     {t:"“Can I tell you what I think?”", why:"With this question, you move on to your own opinion."},
+     {t:"“How was your weekend?”", why:"This is an open question about a new topic."}]},
    {id:"a1u2-q23", lesson:"a1u2-l4", level:3, q:"Jae-won summarizes a safety briefing for a coworker: “Wear the helmet and gloves in zone B.” The briefing also said, “except during lunch breaks, when zone B is closed”. Was it OK to leave that out?", options:[
-     {t:"Yes, because nobody works in zone B while it is closed", ok:true, why:"The rule is to keep conditions and exceptions that change what people do. When zone B is closed, nobody works there, so the action for anyone in zone B is unchanged."},
-     {t:"No, because summaries must include every single sentence", why:"Summaries leave things out on purpose; the test is whether it changes what people do."},
-     {t:"No, because every exception changes what people do", why:"Many do, like “urgent patients are still seen”. This one doesn’t change any action, so it can go."},
-     {t:"Yes, because safety briefings don’t matter", why:"They matter a lot; that is why the test is whether an omission changes actions."}]},
+     {t:"Yes, because nobody works in zone B while it is closed", ok:true, why:"Keep an exception if it changes what people do. When zone B is closed, nobody works there, so everyone who does work in the zone still wears a helmet and gloves."},
+     {t:"No, because summaries must include every single sentence", why:"A summary always leaves something out. Ask yourself if people would act differently without it."},
+     {t:"No, because every exception changes what people do", why:"Many exceptions do, like “urgent patients are still seen”. This one doesn’t change what anyone does, so Jae-won can leave it out."},
+     {t:"Yes, because safety briefings don’t matter", why:"Safety briefings matter a lot. For this reason, you should always check if something you leave out changes what people do."}]},
    {id:"a1u2-q24", lesson:"a1u2-l4", level:2, q:"Where should a spoken summary start?", options:[
-     {t:"With how the speaker began", why:"That often uses up time before the point."},
-     {t:"With the main point", ok:true, why:"If the listener only hears one sentence, it should be the point."},
-     {t:"With the funniest example", why:"Examples come after the main point, if at all."},
-     {t:"With your opinion", why:"Your view, if given, comes at the end and is marked as yours."}]},
+     {t:"With how the speaker began", why:"The beginning of a talk is often not important, and you lose time before you get to the main point."},
+     {t:"With the main point", ok:true, why:"Perhaps the listener only hears your first sentence, so put the main point there."},
+     {t:"With the funniest example", why:"If you use an example at all, it comes after the main point."},
+     {t:"With your opinion", why:"If you give your view, do it at the end, and make it clear that it’s yours."}]},
    /* Lesson 5 */
    {id:"a1u2-q25", lesson:"a1u2-l5", level:1, q:"Which is a **clarifying** question?", options:[
-     {t:"“How was the trip?”", why:"That is an open question."},
-     {t:"“Did you say the 13th or the 30th?”", ok:true, why:"It fixes a detail the listener isn’t sure of."},
-     {t:"“Do you like your job at the hospital?”", why:"It is a closed question about a new topic."},
-     {t:"“Tell me more.”", why:"It is a probing invitation, not a clarification of a specific detail."}]},
+     {t:"“How was the trip?”", why:"“How was the trip?” is an open question."},
+     {t:"“Did you say the 13th or the 30th?”", ok:true, why:"The listener isn’t sure about one detail and asks about it."},
+     {t:"“Do you like your job at the hospital?”", why:"This is a closed question about a new topic."},
+     {t:"“Tell me more.”", why:"This invites the speaker to say more, but it doesn’t clear up one specific detail."}]},
    {id:"a1u2-q26", lesson:"a1u2-l5", level:2, q:"In the question funnel, what kind of question usually comes **last**?", options:[
-     {t:"An open question", why:"Open questions come first, to explore."},
-     {t:"A probing question", why:"Probing comes in the middle, to go deeper."},
-     {t:"A closed question that confirms", ok:true, why:"The funnel narrows to a closed question that checks a fact or next step."},
-     {t:"A stacked question", why:"Stacked questions are a problem, not a step."}]},
+     {t:"An open question", why:"You start with open questions, because you want to find out what matters."},
+     {t:"A probing question", why:"Probing questions come in the middle, when you want to go deeper."},
+     {t:"A closed question that confirms", ok:true, why:"At the end of the funnel, a closed question checks a fact or a next step."},
+     {t:"A stacked question", why:"A stacked question is a mistake, not a step in the funnel."}]},
    {id:"a1u2-q27", lesson:"a1u2-l5", level:2, q:"A nurse asks a patient: “Is the pain sharp, does it come and go, and is it worse at night?” What is the problem?", options:[
-     {t:"A stacked question: the patient may answer only one part", ok:true, why:"It asks three questions at once. It is better to ask one at a time."},
-     {t:"It is too open for a quick medical check", why:"Each part is closed; the problem is asking three at once."},
-     {t:"It is a leading question", why:"It doesn’t suggest a particular answer."},
-     {t:"Nurses shouldn’t ask about pain", why:"Asking is essential; the form is the issue."}]},
+     {t:"A stacked question: the patient may answer only one part", ok:true, why:"The nurse asks three questions at once. It’s better to ask them one at a time."},
+     {t:"It is too open for a quick medical check", why:"Each part of the question is closed, so it isn’t too open. The problem is that there are three parts."},
+     {t:"It is a leading question", why:"The question doesn’t tell the patient what to answer."},
+     {t:"Nurses shouldn’t ask about pain", why:"Nurses have to ask about pain. Only the way this nurse asks is a problem."}]},
    {id:"a1u2-q28", lesson:"a1u2-l5", level:3, q:"Arjun’s colleague says, “The client was a bit difficult today.” Which question best helps Arjun understand what happened?", options:[
-     {t:"“Were they rude?”", why:"It is closed and leading: it suggests one meaning of “difficult”."},
-     {t:"“What do you mean by ‘difficult’? What happened?”", ok:true, why:"It probes a vague word, then gives an open invitation."},
-     {t:"“Why are clients always so difficult when you deal with them?”", why:"It blames, and it assumes a pattern."},
-     {t:"“OK. Anyway, about lunch…”", why:"It changes the topic."}]},
+     {t:"“Were they rude?”", why:"The question is closed, and it already suggests what “difficult” means."},
+     {t:"“What do you mean by ‘difficult’? What happened?”", ok:true, why:"Arjun first asks what a vague word means. Then an open question invites his colleague to tell the story."},
+     {t:"“Why are clients always so difficult when you deal with them?”", why:"This question blames the colleague and assumes that it always happens."},
+     {t:"“OK. Anyway, about lunch…”", why:"Arjun changes the topic, so he won’t find out what happened."}]},
    {id:"a1u2-q29", lesson:"a1u2-l5", level:1, q:"What did Huang and colleagues (2017) find about people who asked more questions in online chats?", options:[
-     {t:"Their partners liked them more", ok:true, why:"This was especially true when the questions were follow-ups to what the partner had said."},
-     {t:"Their partners found them nosy", why:"The study found the opposite for the people they were talking to."},
-     {t:"It made no difference", why:"Asking more questions was linked to more liking."},
-     {t:"Only questions about work helped", why:"The study highlighted follow-up questions, not a topic."}]},
+     {t:"Their partners liked them more", ok:true, why:"This was especially true for follow-up questions about what the partner had just said."},
+     {t:"Their partners found them nosy", why:"The study found that the partners liked them more, not less."},
+     {t:"It made no difference", why:"In the study, people who asked more questions were liked more."},
+     {t:"Only questions about work helped", why:"The study found that follow-up questions were special, not questions about one topic."}]},
    {id:"a1u2-q30", lesson:"a1u2-l5", level:2, q:"Which version of “Why didn’t you call me?” is least likely to sound like blame?", options:[
-     {t:"“What made it hard to call?”", ok:true, why:"It asks about the situation, not the person’s failure."},
-     {t:"“Why can’t you ever call?”", why:"“Ever” makes it a judgment about the person."},
-     {t:"“You didn’t call, did you?”", why:"It is leading, and it still blames."},
-     {t:"“Is there a reason you don’t care?”", why:"It is an accusation in question form."}]},
+     {t:"“What made it hard to call?”", ok:true, why:"This question asks about the situation. It doesn’t say that the person failed."},
+     {t:"“Why can’t you ever call?”", why:"With “ever”, you’re judging the person and not talking about one call."},
+     {t:"“You didn’t call, did you?”", why:"This is a leading question, and it still blames the person."},
+     {t:"“Is there a reason you don’t care?”", why:"It looks like a question, but it accuses the person of not caring."}]},
    /* Lesson 6 */
    {id:"a1u2-q31", lesson:"a1u2-l6", level:1, q:"What is the difference between empathy and agreement?", options:[
-     {t:"Empathy is about how it feels to them; agreement, about who is right", ok:true, why:"You can understand someone’s anger without agreeing with their view or plan."},
-     {t:"There is no real difference; both show you care", why:"They are different: one is about understanding, the other about judgment."},
-     {t:"Empathy means feeling sorry for someone", why:"That is closer to sympathy."},
-     {t:"Agreement is always more supportive", why:"Agreement can encourage a plan the person may regret; empathy leaves the decision to them."}]},
+     {t:"Empathy is about how it feels to them; agreement, about who is right", ok:true, why:"You can understand why someone is angry and still not agree with their view or their plan."},
+     {t:"There is no real difference; both show you care", why:"There is a difference. With empathy you try to understand, and with agreement you judge who’s right."},
+     {t:"Empathy means feeling sorry for someone", why:"If you feel sorry for someone, it’s closer to sympathy."},
+     {t:"Agreement is always more supportive", why:"If you agree, you may encourage a plan that the person regrets later. With empathy, you leave the decision to them."}]},
    {id:"a1u2-q32", lesson:"a1u2-l6", level:2, q:"A friend says, “My sister didn’t invite me to her wedding.” Which is a **support response**?", options:[
-     {t:"“My cousin did that to me once.”", why:"This is a shift response: it moves the focus to you."},
-     {t:"“That must really hurt. Do you know why?”", ok:true, why:"It names a feeling and keeps the focus on the friend."},
-     {t:"“Weddings are overrated anyway.”", why:"It makes light of the hurt."},
-     {t:"“You should call her right now and ask her why.”", why:"This gives advice before understanding."}]},
+     {t:"“My cousin did that to me once.”", why:"You start to talk about your cousin, so this is a shift response."},
+     {t:"“That must really hurt. Do you know why?”", ok:true, why:"You name a feeling and ask your friend to say more."},
+     {t:"“Weddings are overrated anyway.”", why:"Your friend is hurt, and this makes the feeling sound unimportant."},
+     {t:"“You should call her right now and ask her why.”", why:"You give advice before you understand how your friend feels."}]},
    {id:"a1u2-q33", lesson:"a1u2-l6", level:2, q:"Which reply **validates** without agreeing with a plan? (Ola says: “I’m so angry, I want to quit today.”)", options:[
-     {t:"“Yes, quit today. They don’t deserve someone as good as you.”", why:"That agrees with the plan."},
-     {t:"“Don’t be ridiculous.”", why:"That dismisses the feeling."},
-     {t:"“It makes sense you’re that angry after what happened.”", ok:true, why:"It says the feeling is understandable, and leaves the decision open."},
-     {t:"“Quitting is never a good idea.”", why:"That is a judgment on the plan."}]},
+     {t:"“Yes, quit today. They don’t deserve someone as good as you.”", why:"This reply agrees with Ola’s plan to quit."},
+     {t:"“Don’t be ridiculous.”", why:"This reply makes Ola’s feeling sound silly."},
+     {t:"“It makes sense you’re that angry after what happened.”", ok:true, why:"The listener says that the anger makes sense. Ola can still decide what to do."},
+     {t:"“Quitting is never a good idea.”", why:"The listener judges the plan and says nothing about the feeling."}]},
    {id:"a1u2-q34", lesson:"a1u2-l6", level:1, q:"What is the “fix-it reflex”?", options:[
-     {t:"The urge to solve someone’s problem right away", ok:true, why:"It is well meant, but too early it can sound like “stop feeling that”."},
-     {t:"Fixing your own mistakes quickly", why:"The term is about responding to others’ problems."},
-     {t:"Repairing a misheard word", why:"That is a clarifying question or repair request."},
-     {t:"Changing the topic to something easier to talk about", why:"That is avoidance or a shift, not the fix-it reflex."}]},
+     {t:"The urge to solve someone’s problem right away", ok:true, why:"People mean well when they do this. But if it’s too early, it can sound like “stop feeling that”."},
+     {t:"Fixing your own mistakes quickly", why:"The fix-it reflex is about other people’s problems, not about your own mistakes."},
+     {t:"Repairing a misheard word", why:"If you misheard a word, you need a clarifying question or a repair request."},
+     {t:"Changing the topic to something easier to talk about", why:"If you change the topic, you avoid the problem. The fix-it reflex tries to solve it."}]},
    {id:"a1u2-q35", lesson:"a1u2-l6", level:3, q:"While you are listening, a friend says something that suggests they might harm themselves. What does this course advise?", options:[
-     {t:"Keep reflecting feelings and change nothing else", why:"Listening matters, but this situation needs more than everyday support."},
-     {t:"Take it seriously and help them reach professional or emergency help", ok:true, why:"Empathic listening is not therapy; safety comes first."},
-     {t:"Change the subject to cheer them up", why:"That can leave them feeling unheard at a dangerous moment."},
-     {t:"Tell them it isn’t as bad as they think", why:"That dismisses the feeling and doesn’t address the risk."}]},
+     {t:"Keep reflecting feelings and change nothing else", why:"It’s important to listen, but your friend needs more help than everyday support now."},
+     {t:"Take it seriously and help them reach professional or emergency help", ok:true, why:"You can listen with empathy, but you aren’t a therapist. Your friend’s safety comes first."},
+     {t:"Change the subject to cheer them up", why:"Your friend may feel that nobody hears them, at a very dangerous moment."},
+     {t:"Tell them it isn’t as bad as they think", why:"Your friend won’t feel understood, and the danger is still there."}]},
    {id:"a1u2-q36", lesson:"a1u2-l6", level:2, q:"Why is “At least you still have a job” often unhelpful when someone is upset about a pay cut?", options:[
-     {t:"It compares and makes light of the feeling", ok:true, why:"“At least…” suggests the feeling is too big. Naming what is hard works better."},
-     {t:"It is grammatically incorrect in formal English", why:"The grammar is fine; the effect is the problem."},
-     {t:"It gives too much advice", why:"It isn’t advice; it is a comparison."},
-     {t:"It is a follow-up question", why:"It isn’t a question at all."}]},
+     {t:"It compares and makes light of the feeling", ok:true, why:"“At least…” tells the person that their feeling is too big. It’s better to say what is hard about the situation."},
+     {t:"It is grammatically incorrect in formal English", why:"The grammar is fine. The problem is how it makes the person feel."},
+     {t:"It gives too much advice", why:"The sentence doesn’t give any advice. It compares the situation with a worse one."},
+     {t:"It is a follow-up question", why:"This sentence isn’t a question at all."}]},
    /* Lesson 7 */
    {id:"a1u2-q37", lesson:"a1u2-l7", level:1, q:"“The city should build more bike lanes.” What kind of claim is this?", options:[
-     {t:"Fact", why:"It doesn’t say something is true; it says something should be done."},
-     {t:"Value", why:"It doesn’t only say something is good or bad."},
-     {t:"Policy", ok:true, why:"It says what should be done."},
-     {t:"Evidence", why:"It is what the speaker wants you to accept, not support for it."}]},
+     {t:"Fact", why:"A fact claim says that something is true. This sentence says what the city should do."},
+     {t:"Value", why:"A value claim says that something is good or bad. This sentence goes further and asks for action."},
+     {t:"Policy", ok:true, why:"The speaker says what the city should do, so it’s a policy claim."},
+     {t:"Evidence", why:"The speaker wants you to accept this sentence. It doesn’t support any other claim."}]},
    {id:"a1u2-q38", lesson:"a1u2-l7", level:2, q:"A podcast host says: “This supplement cut my colds in half last winter.” What is the best critical question?", options:[
-     {t:"“Has it been tested with many people?”", ok:true, why:"It asks about the limit of one anecdote: is this result typical?"},
-     {t:"“Where can I buy it, and how much does it cost?”", why:"That accepts the claim before testing it."},
-     {t:"“Why are you lying?”", why:"It is hostile, and it assumes bad faith."},
-     {t:"“That’s amazing. Will it work for my kids too?”", why:"It accepts the claim and moves on, instead of testing it."}]},
+     {t:"“Has it been tested with many people?”", ok:true, why:"The host only talks about one person’s winter. With this question, you find out if the result is typical."},
+     {t:"“Where can I buy it, and how much does it cost?”", why:"You’d be accepting the claim before you’ve tested it."},
+     {t:"“Why are you lying?”", why:"This question is hostile. You’re assuming that the host is lying, and you don’t know that."},
+     {t:"“That’s amazing. Will it work for my kids too?”", why:"You’d be believing the claim without testing it."}]},
    {id:"a1u2-q39", lesson:"a1u2-l7", level:2, q:"Which phrase is a **weasel word**?", options:[
-     {t:"“In a 2024 survey of 2,000 adults by the national statistics office”", why:"It is specific and checkable."},
-     {t:"“Some people say”", ok:true, why:"It sounds like support but names no one."},
-     {t:"“$12.50 per month”", why:"It is an exact figure."},
-     {t:"“From March 1”", why:"It is an exact date."}]},
+     {t:"“In a 2024 survey of 2,000 adults by the national statistics office”", why:"This phrase is specific, and you can check it."},
+     {t:"“Some people say”", ok:true, why:"It sounds as if there were support, but we don’t learn who says it."},
+     {t:"“$12.50 per month”", why:"$12.50 is an exact price."},
+     {t:"“From March 1”", why:"March 1 is an exact date."}]},
    {id:"a1u2-q40", lesson:"a1u2-l7", level:3, q:"A speaker you agree with gives only one story as evidence. What does fair critical listening ask of you?", options:[
-     {t:"Accept the story, because you already know the conclusion is right", why:"That is confirmation bias at work."},
-     {t:"Notice it is one anecdote, as you would for the other side", ok:true, why:"The same standards for both sides keep your judgment fair."},
-     {t:"Reject the conclusion, since the evidence is weak", why:"Weak evidence doesn’t make a conclusion false; it means you need better support."},
-     {t:"Say nothing, to be polite", why:"You may stay quiet, but you should still note the weakness for yourself."}]},
+     {t:"Accept the story, because you already know the conclusion is right", why:"This is confirmation bias. You believe weak evidence because you like the conclusion."},
+     {t:"Notice it is one anecdote, as you would for the other side", ok:true, why:"If you use the same standards for both sides, your judgment stays fair."},
+     {t:"Reject the conclusion, since the evidence is weak", why:"A conclusion can be true even if the evidence is weak. You just need better support for it."},
+     {t:"Say nothing, to be polite", why:"You don’t have to say anything. But notice for yourself that the evidence is weak."}]},
    {id:"a1u2-q41", lesson:"a1u2-l7", level:2, q:"“Our app users save up to $500 a year.” What does “up to” tell you?", options:[
-     {t:"Most users save $500", why:"“Up to” is a ceiling; most may save much less."},
-     {t:"At least $500", why:"That would be “at least” or “more than”."},
-     {t:"$500 is the most anyone saves", ok:true, why:"“Up to” is a ceiling. The typical saving may be far lower, so ask for the typical or average figure."},
-     {t:"Every user saves exactly $500", why:"Nothing in the phrase suggests that."}]},
+     {t:"Most users save $500", why:"“Up to” only tells you the highest amount. Most users may save much less."},
+     {t:"At least $500", why:"For this meaning, the company would say “at least” or “more than”."},
+     {t:"$500 is the most anyone saves", ok:true, why:"“Up to” only tells you the highest amount. A typical user may save far less, so ask for the average."},
+     {t:"Every user saves exactly $500", why:"The phrase doesn’t say that everyone saves the same amount."}]},
    {id:"a1u2-q42", lesson:"a1u2-l7", level:3, q:"At a public meeting, one resident argues for a new skate park and another against it. You are asked to summarize both. What makes your summary fair?", options:[
-     {t:"Each side’s claim, evidence and one gap, without your view", ok:true, why:"It uses the same structure and standards for both sides."},
-     {t:"More time for the side whose speaker was more convincing", why:"Speaking style is not evidence."},
-     {t:"Only the side you agree with", why:"That is not a fair summary."},
-     {t:"Your own opinion, so people know where you stand", why:"Your view, if wanted, should be separate and marked, not mixed in."}]},
+     {t:"Each side’s claim, evidence and one gap, without your view", ok:true, why:"You describe both sides in the same way and use the same standards for them."},
+     {t:"More time for the side whose speaker was more convincing", why:"A convincing speaker doesn’t always have better evidence."},
+     {t:"Only the side you agree with", why:"The summary has to cover both speakers, or it isn’t fair."},
+     {t:"Your own opinion, so people know where you stand", why:"If people want to hear your view, give it separately and say that it’s yours."}]},
    /* Lesson 8 */
    {id:"a1u2-q43", lesson:"a1u2-l8", level:1, q:"Which statement is accurate?", options:[
      {t:"Some English speakers have no accent", why:"Every speaker has an accent."},
-     {t:"Everyone who speaks English has an accent", ok:true, why:"Accents come from where and how people learned to speak."},
-     {t:"Only second-language speakers have accents", why:"First-language speakers have accents too."},
-     {t:"A strong accent always means poor English", why:"Accent and intelligibility are partly independent."}]},
+     {t:"Everyone who speaks English has an accent", ok:true, why:"Your accent depends on where and how you learned to speak."},
+     {t:"Only second-language speakers have accents", why:"People who speak English as their first language have accents too."},
+     {t:"A strong accent always means poor English", why:"Someone can have a strong accent and still be easy to understand."}]},
    {id:"a1u2-q44", lesson:"a1u2-l8", level:2, q:"Which idea, in Munro and Derwing’s terms, describes how much of a message a listener actually understands correctly?", options:[
-     {t:"Accentedness", why:"That is how different speech sounds from what the listener is used to."},
-     {t:"Comprehensibility", why:"That is the listener’s effort."},
-     {t:"Intelligibility", ok:true, why:"Intelligibility is what actually gets through."},
-     {t:"Fluency", why:"Fluency is about the speaker’s flow, not this measure."}]},
+     {t:"Accentedness", why:"Accentedness is how different the speech sounds from what the listener is used to."},
+     {t:"Comprehensibility", why:"Comprehensibility is how much effort the listener needs."},
+     {t:"Intelligibility", ok:true, why:"Intelligibility is how much of the message the listener really gets."},
+     {t:"Fluency", why:"Fluency is about how smoothly someone speaks, not about how much the listener understands."}]},
    {id:"a1u2-q45", lesson:"a1u2-l8", level:2, q:"In fast speech, which words are usually easiest to catch?", options:[
-     {t:"Small grammar words like “to”, “of”, “and”", why:"These are often shortened or joined."},
-     {t:"Stressed content words like nouns, main verbs and numbers", ok:true, why:"Speakers make them longer and louder, and they carry the meaning."},
-     {t:"Articles like “a” and “the”", why:"Articles are almost always unstressed."},
-     {t:"All words equally", why:"English stress makes some words much clearer than others."}]},
+     {t:"Small grammar words like “to”, “of”, “and”", why:"In fast speech, these words are often shortened or joined to other words."},
+     {t:"Stressed content words like nouns, main verbs and numbers", ok:true, why:"Speakers make these words longer and louder, because they carry the meaning."},
+     {t:"Articles like “a” and “the”", why:"“A” and “the” are almost always unstressed, so they’re hard to hear."},
+     {t:"All words equally", why:"In English, some words are stressed, and those are much clearer than the others."}]},
    {id:"a1u2-q46", lesson:"a1u2-l8", level:3, q:"Helen is on a hiring panel. She rated a candidate low on “communication”, mostly because his accent was new to her. Yet her notes show his answers were clear. What should she do?", options:[
-     {t:"Keep the rating; first impressions are reliable", why:"This is a sign of accent bias. A first impression of an unfamiliar accent is not the same as unclear speech."},
-     {t:"Re-rate him on what he said and how much she understood", ok:true, why:"That separates accentedness from intelligibility and reduces accent bias."},
-     {t:"Ask him where he is from", why:"Origin is not relevant to the rating, and the question may be inappropriate in an interview."},
-     {t:"Give him a higher rating to make up for her first impression", why:"The fix is to rate on the right basis, not to adjust in the other direction."}]},
+     {t:"Keep the rating; first impressions are reliable", why:"Helen’s first impression is a sign of accent bias. An accent can be new to her, and the speech can still be clear."},
+     {t:"Re-rate him on what he said and how much she understood", ok:true, why:"When Helen does this, the accent doesn’t count anymore, only how well she understood him. This reduces accent bias."},
+     {t:"Ask him where he is from", why:"It doesn’t matter for the rating where he’s from. The question may also be inappropriate in an interview."},
+     {t:"Give him a higher rating to make up for her first impression", why:"Helen shouldn’t add points to make up for her mistake. She should rate what he said."}]},
    {id:"a1u2-q47", lesson:"a1u2-l8", level:2, q:"You didn’t catch a word in a meeting: “We need to … the requests.” What is the best repair?", options:[
-     {t:"“What?”", why:"It is too vague: the speaker doesn’t know which part you missed."},
-     {t:"“Sorry, we need to do what with the requests?”", ok:true, why:"It repeats what you got and asks for the gap."},
-     {t:"Nod and look it up later", why:"You may act on the wrong idea, and others don’t know you missed it."},
-     {t:"“Please speak proper English so we can all follow.”", why:"It is rude, and it blames the speaker."}]},
+     {t:"“What?”", why:"“What?” is too vague. The speaker doesn’t know which part you missed."},
+     {t:"“Sorry, we need to do what with the requests?”", ok:true, why:"You repeat the part that you heard and ask for the missing word."},
+     {t:"Nod and look it up later", why:"You may do the wrong thing, and nobody knows that you missed a word."},
+     {t:"“Please speak proper English so we can all follow.”", why:"This is rude, and it blames the speaker."}]},
    {id:"a1u2-q48", lesson:"a1u2-l8", level:1, q:"According to research such as Clarke and Garrett (2004), what happens when you start listening to an unfamiliar accent?", options:[
-     {t:"You are slower at first, then you adjust, often within a minute", ok:true, why:"Much of the early slowdown disappeared in under a minute."},
-     {t:"You never adjust", why:"The research found fast adjustment."},
-     {t:"You understand perfectly from the first second", why:"Listeners were slower at first."},
-     {t:"Adjustment takes about a year", why:"It was much faster in these studies."}]},
+     {t:"You are slower at first, then you adjust, often within a minute", ok:true, why:"In the study, listeners were slower at first, but much of this had disappeared in under a minute."},
+     {t:"You never adjust", why:"The research found that listeners adjust quickly."},
+     {t:"You understand perfectly from the first second", why:"The research found that listeners were slower at first."},
+     {t:"Adjustment takes about a year", why:"In these studies, listeners adjusted much faster."}]},
    /* Lesson 9 */
    {id:"a1u2-q49", lesson:"a1u2-l9", level:1, q:"What does the “A” stand for in DAQ notes?", options:[
-     {t:"Agenda", why:"DAQ is about outcomes: Decisions, Actions, Questions."},
-     {t:"Actions", ok:true, why:"Actions say who does what, by when."},
-     {t:"Answers", why:"Open questions are the Q; there is no “answers” part."},
-     {t:"Attendees", why:"Attendance may be noted elsewhere, but it isn’t part of DAQ."}]},
+     {t:"Agenda", why:"DAQ notes record the results of a meeting, not its agenda. The letters stand for Decisions, Actions and Questions."},
+     {t:"Actions", ok:true, why:"Under “Actions”, you write who does what and by when."},
+     {t:"Answers", why:"The Q stands for open questions, but DAQ has no part for answers."},
+     {t:"Attendees", why:"You may write down who came, but it isn’t part of DAQ notes."}]},
    {id:"a1u2-q50", lesson:"a1u2-l9", level:2, q:"During a lecture you hear, “On the other hand, …”. What does this signpost tell you?", options:[
-     {t:"An example is coming", why:"That would be “for example”."},
-     {t:"A contrast is coming", ok:true, why:"Write “BUT” or ↔ in your notes."},
-     {t:"The talk is ending", why:"That would be “to sum up” or similar."},
-     {t:"The speaker made a mistake", why:"It is a normal way to introduce a contrast."}]},
+     {t:"An example is coming", why:"Before an example, the speaker would say “for example”."},
+     {t:"A contrast is coming", ok:true, why:"The speaker will now show another side, so write “BUT” or ↔ in your notes."},
+     {t:"The talk is ending", why:"At the end, the speaker would say something like “to sum up”."},
+     {t:"The speaker made a mistake", why:"The speaker didn’t make a mistake. This is a normal way to introduce a contrast."}]},
    {id:"a1u2-q51", lesson:"a1u2-l9", level:2, q:"Which note is the most useful record of an action?", options:[
-     {t:"“Budget: talk about it”", why:"It has no owner or date."},
-     {t:"“Femi sends the budget draft to the team by Thursday”", ok:true, why:"It has a task, an owner and a date."},
-     {t:"“Someone should do the budget”", why:"It has no owner and no date."},
-     {t:"“Budget = important ★”", why:"It marks importance but says nothing about who does what."}]},
+     {t:"“Budget: talk about it”", why:"We don’t know who has to do it, or by when."},
+     {t:"“Femi sends the budget draft to the team by Thursday”", ok:true, why:"The note says what the task is, who does it and by when."},
+     {t:"“Someone should do the budget”", why:"“Someone” isn’t an owner, and there’s no date."},
+     {t:"“Budget = important ★”", why:"The star shows that the budget is important, but not who does what."}]},
    {id:"a1u2-q52", lesson:"a1u2-l9", level:3, q:"A meeting ends with: “Great, so the video will be done soon.” You’re the note-taker. What should you do?", options:[
-     {t:"Write “video soon” and close the meeting", why:"It has no owner or date, which is how tasks get lost."},
-     {t:"Ask: “Who’s doing the video, and by when?”", ok:true, why:"It turns a vague intention into an action item."},
-     {t:"Assume the person who mentioned it will do it", why:"That is an assumption, so it is better to ask."},
-     {t:"Leave it out of the notes", why:"It was discussed; recording it as an open question is better than losing it."}]},
+     {t:"Write “video soon” and close the meeting", why:"The note has no owner and no date, and tasks like this often get lost."},
+     {t:"Ask: “Who’s doing the video, and by when?”", ok:true, why:"With this question, you get an owner and a date, so the video becomes a real task."},
+     {t:"Assume the person who mentioned it will do it", why:"You don’t know that, so it’s better to ask."},
+     {t:"Leave it out of the notes", why:"People did talk about the video. If nobody owns it yet, write it down as an open question."}]},
    {id:"a1u2-q53", lesson:"a1u2-l9", level:2, q:"What is the main risk of the “verbatim trap”?", options:[
-     {t:"You fall behind and stop thinking about meaning", ok:true, why:"Copying words takes the place of understanding them, and you miss what comes next."},
-     {t:"Your notes will be too short to be useful a week later", why:"Verbatim notes are usually too long."},
-     {t:"The speaker will be offended", why:"Speakers rarely notice; the cost is to you."},
-     {t:"It only matters with handwriting", why:"It happens with any tool."}]},
+     {t:"You fall behind and stop thinking about meaning", ok:true, why:"If you copy every word, you don’t have time to understand, and you miss what comes next."},
+     {t:"Your notes will be too short to be useful a week later", why:"If you write down every word, your notes will usually be too long, not too short."},
+     {t:"The speaker will be offended", why:"Speakers rarely notice it. You’re the one who loses something."},
+     {t:"It only matters with handwriting", why:"It can happen with any tool, not only with a pen."}]},
    {id:"a1u2-q54", lesson:"a1u2-l9", level:1, q:"Before using an AI tool to record and summarize a meeting, what should happen first?", options:[
-     {t:"Everyone in the meeting should know and agree", ok:true, why:"Recording people without their knowledge is unfair, and in many places it is not allowed."},
-     {t:"Nothing; the tool is private", why:"The tool records other people, so they need to know."},
-     {t:"Only the manager needs to agree, as the organizer", why:"Everyone being recorded should know."},
-     {t:"Turn off your camera", why:"Camera use is unrelated to consent for recording."}]},
+     {t:"Everyone in the meeting should know and agree", ok:true, why:"It’s unfair to record people without telling them, and in many places it isn’t allowed."},
+     {t:"Nothing; the tool is private", why:"The tool records other people too, so they need to know."},
+     {t:"Only the manager needs to agree, as the organizer", why:"Everyone who’s being recorded should know, not only the manager."},
+     {t:"Turn off your camera", why:"Even with the camera off, the tool still records people. They have to agree first."}]},
    /* Lesson 10 */
    {id:"a1u2-q55", lesson:"a1u2-l10", level:1, q:"What is “talk-over” on a call?", options:[
-     {t:"Two people starting to speak at the same moment", ok:true, why:"It is often caused by a short delay. A pause and passing the turn by name help."},
-     {t:"Talking about someone after they leave the call", why:"That is a different matter."},
-     {t:"Speaking too loudly", why:"Volume is not the issue in talk-over."},
-     {t:"Reading from a script", why:"That is about how someone speaks, not about two people speaking at once."}]},
+     {t:"Two people starting to speak at the same moment", ok:true, why:"A short delay often causes this. It helps to pause and then pass the turn by name."},
+     {t:"Talking about someone after they leave the call", why:"It isn’t nice to talk about someone who has left, but “talk-over” means something else."},
+     {t:"Speaking too loudly", why:"Talk-over has nothing to do with how loud people are."},
+     {t:"Reading from a script", why:"Someone can read from a script without any talk-over."}]},
    {id:"a1u2-q56", lesson:"a1u2-l10", level:2, q:"On a group call, the leader asks, “Any thoughts?” and nobody answers for several seconds. What would most help?", options:[
-     {t:"Ask one person by name", ok:true, why:"On calls, names pass the turn clearly."},
-     {t:"End the call", why:"The silence may be delay or unmuting; a direct question is better."},
-     {t:"Assume everyone agrees", why:"Silence on a call is a weak signal."},
-     {t:"Repeat “Any thoughts?” more loudly", why:"The problem is that nobody knows whose turn it is. A named question, such as “Sipho, what do you think?”, solves that."}]},
+     {t:"Ask one person by name", ok:true, why:"On a call, people know that it’s their turn when they hear their name."},
+     {t:"End the call", why:"Perhaps there’s a delay, or people are still unmuting. A direct question would help more."},
+     {t:"Assume everyone agrees", why:"Silence on a call doesn’t tell you much. It may not mean yes."},
+     {t:"Repeat “Any thoughts?” more loudly", why:"Nobody knows whose turn it is, and a louder question doesn’t change that. It’s better to ask one person: “Sipho, what do you think?”"}]},
    {id:"a1u2-q57", lesson:"a1u2-l10", level:2, q:"Which of these did Bailenson (2021) propose as a cause of video call fatigue?", options:[
-     {t:"Seeing yourself on screen all day", ok:true, why:"He called it an “all-day mirror”."},
-     {t:"Using a headset", why:"That is not one of his four causes."},
-     {t:"Sending recap messages", why:"That is not one of his causes."},
-     {t:"Speaking more than one language", why:"That is not one of his causes."}]},
+     {t:"Seeing yourself on screen all day", ok:true, why:"Bailenson called this an “all-day mirror”."},
+     {t:"Using a headset", why:"Bailenson didn’t name headsets as one of his four causes."},
+     {t:"Sending recap messages", why:"Recap messages aren’t one of the four causes."},
+     {t:"Speaking more than one language", why:"Bailenson’s four causes don’t include speaking several languages."}]},
    {id:"a1u2-q58", lesson:"a1u2-l10", level:3, q:"A new team member always has her camera off. A colleague says, “She clearly isn’t interested.” What is the fairest response?", options:[
-     {t:"Agree; cameras show engagement", why:"There are many reasons for a camera to be off: bandwidth, privacy, disability, norms."},
-     {t:"Judge her by what she says and does in meetings", ok:true, why:"That is better evidence than a camera setting."},
-     {t:"Tell her she must turn her camera on for every meeting", why:"That ignores possible reasons, and the team’s norms may not require it."},
-     {t:"Ignore her contributions", why:"That would be unfair and wastes her ideas."}]},
+     {t:"Agree; cameras show engagement", why:"A camera can be off for many reasons, such as bandwidth, privacy, a disability or the habits of the team."},
+     {t:"Judge her by what she says and does in meetings", ok:true, why:"What she says and does tells you much more than her camera."},
+     {t:"Tell her she must turn her camera on for every meeting", why:"She may have a good reason, and perhaps the team doesn’t require cameras at all."},
+     {t:"Ignore her contributions", why:"This would be unfair to her, and the team would lose her ideas."}]},
    {id:"a1u2-q59", lesson:"a1u2-l10", level:2, q:"What should a good recap message after a call include?", options:[
-     {t:"Decisions, actions with names and dates, and a request for corrections", ok:true, why:"It confirms the agreement and catches misunderstandings early."},
-     {t:"A word-for-word transcript of everything that everyone said on the call", why:"It is too long; people won’t read it."},
-     {t:"Only a thank-you", why:"It is polite, but it confirms nothing."},
-     {t:"Your opinion of the call", why:"That is not the purpose of a recap."}]},
+     {t:"Decisions, actions with names and dates, and a request for corrections", ok:true, why:"Everyone can see what was agreed, and mistakes are found early."},
+     {t:"A word-for-word transcript of everything that everyone said on the call", why:"A transcript is so long that people won’t read it."},
+     {t:"Only a thank-you", why:"A thank-you is polite, but it doesn’t confirm what was agreed."},
+     {t:"Your opinion of the call", why:"A recap should say what was agreed, not how you liked the call."}]},
    {id:"a1u2-q60", lesson:"a1u2-l10", level:2, q:"Why is asking someone to type a number in the chat a good habit on calls?", options:[
-     {t:"An exact written copy, so nothing is misheard", ok:true, why:"Numbers are easy to mishear on compressed audio."},
-     {t:"Typing is faster than speaking", why:"That is not necessarily true; the point is accuracy."},
-     {t:"It avoids having to talk to the person directly", why:"It supports the conversation; it doesn’t replace it."},
-     {t:"Call apps require it", why:"There is no such rule. It is a habit for accuracy."}]},
+     {t:"An exact written copy, so nothing is misheard", ok:true, why:"It’s easy to mishear numbers on a call, because the audio is compressed."},
+     {t:"Typing is faster than speaking", why:"It isn’t always faster to type. People do it because the number should be exact."},
+     {t:"It avoids having to talk to the person directly", why:"You still talk to the person. The chat only helps you."},
+     {t:"Call apps require it", why:"No app requires this. It’s a good habit, because the number will be exact."}]},
    /* Lesson 11 */
    {id:"a1u2-q61", lesson:"a1u2-l11", level:1, q:"In the before–during–after method, what happens in the 15 seconds **after** the talk?", options:[
-     {t:"Choose your first sentence and the details you will use", ok:true, why:"A short plan gives a clearer, shorter summary."},
-     {t:"Start speaking immediately", why:"Speaking with no plan often leads to a long, unclear summary."},
-     {t:"Listen to the talk again", why:"The task is to summarize after one listening."},
-     {t:"Write a full transcript", why:"There is no time, and it isn’t needed."}]},
+     {t:"Choose your first sentence and the details you will use", ok:true, why:"If you plan for a moment, your summary will be clearer and shorter."},
+     {t:"Start speaking immediately", why:"If you speak without a plan, your summary often gets long and unclear."},
+     {t:"Listen to the talk again", why:"In this task, you listen only once and then summarize."},
+     {t:"Write a full transcript", why:"You don’t have time for a transcript, and you don’t need one."}]},
    {id:"a1u2-q62", lesson:"a1u2-l11", level:2, q:"Which sentence keeps a speaker’s view as theirs in a summary?", options:[
-     {t:"“Remote work is better for everyone.”", why:"It states the view as fact."},
-     {t:"“He argued that remote work is better for most people.”", ok:true, why:"“He argued” marks it as his view."},
-     {t:"“I agree that remote work is better.”", why:"That is your view, not a summary."},
-     {t:"“Remote work: better.”", why:"It is in note form, and it loses whose view it is."}]},
+     {t:"“Remote work is better for everyone.”", why:"This sentence sounds like a fact, but it’s only the speaker’s view."},
+     {t:"“He argued that remote work is better for most people.”", ok:true, why:"“He argued” tells the listener that this is his view."},
+     {t:"“I agree that remote work is better.”", why:"This sentence gives your own view and doesn’t summarize his."},
+     {t:"“Remote work: better.”", why:"This is only a note, and we can’t tell whose view it is."}]},
    {id:"a1u2-q63", lesson:"a1u2-l11", level:2, q:"A talk gives five examples of items you can borrow. How many should a 60-second summary include?", options:[
-     {t:"All five, to be complete", why:"That uses time that the main point and key details need."},
-     {t:"One or two", ok:true, why:"That is enough to make it concrete without crowding out the rest."},
-     {t:"None, ever", why:"An example or two helps the listener picture it."},
-     {t:"As many as you remember", why:"Choosing is part of summarizing."}]},
+     {t:"All five, to be complete", why:"With five examples, you don’t have enough time for the main point and the key details."},
+     {t:"One or two", ok:true, why:"One or two examples make the idea clear, and you still have time for the rest."},
+     {t:"None, ever", why:"The listener can imagine it better if you give an example or two."},
+     {t:"As many as you remember", why:"When you summarize, you have to choose, even if you remember more."}]},
    {id:"a1u2-q64", lesson:"a1u2-l11", level:3, q:"Your baseline summary was 85 seconds and started with “So, um, she said good evening…”. Your after-take was 50 seconds and started with the main point but got one time wrong. What is the best next step?", options:[
-     {t:"Practice checking numbers and times, while keeping the new structure", ok:true, why:"The structure improved; the remaining weak point is accuracy of numbers."},
-     {t:"Go back to the old way, since the new take had an error", why:"The new structure is clearly better; fix the one weakness."},
-     {t:"Stop practicing; it is good enough", why:"One clear weakness remains and is easy to target."},
-     {t:"Focus on sounding more native", why:"The rubric is about clarity and accuracy, not accent."}]},
+     {t:"Practice checking numbers and times, while keeping the new structure", ok:true, why:"The structure is better now. You only have to work on the numbers."},
+     {t:"Go back to the old way, since the new take had an error", why:"The new structure is clearly better. Keep it, and work on the one weak point."},
+     {t:"Stop practicing; it is good enough", why:"There’s still one clear weakness, and it’s easy to work on."},
+     {t:"Focus on sounding more native", why:"The rubric looks at clarity and accuracy, not at your accent."}]},
    {id:"a1u2-q65", lesson:"a1u2-l11", level:1, q:"Why does this unit repeat the same task at the start and the end?", options:[
-     {t:"To compare two takes of the same task", ok:true, why:"The same task and rubric make the comparison fair."},
-     {t:"Because there was no other talk available", why:"The unit has many clips; the repeat is on purpose."},
-     {t:"To test your memory of the talk", why:"The aim is to compare your listening and summarizing, not memory of the first time."},
-     {t:"Because the first take doesn’t count", why:"The first take is your baseline; it counts as the starting point."}]},
+     {t:"To compare two takes of the same task", ok:true, why:"You can compare the two takes fairly, because the task and the rubric are the same."},
+     {t:"Because there was no other talk available", why:"The unit has many clips. The task is repeated on purpose."},
+     {t:"To test your memory of the talk", why:"You compare how well you listened and summarized. It isn’t about how much you remember from the first time."},
+     {t:"Because the first take doesn’t count", why:"The first take does count. It’s your baseline, the point where you started."}]},
    {id:"a1u2-q66", lesson:"a1u2-l11", level:2, q:"Which rubric point does this summary fail? “Rosa said hello, and she’s from the library, and they have drills and tents and a telescope and…”", options:[
-     {t:"Main point first", ok:true, why:"It never says what the talk was about: a new library of things."},
-     {t:"Speaker’s view kept as theirs", why:"No views are mixed in here; the bigger problem is no main point."},
-     {t:"Numbers", why:"There are no wrong numbers; there are no numbers at all, because it never reaches them."},
-     {t:"Own words", why:"It isn’t copying sentences; it is listing without a point."}]}
+     {t:"Main point first", ok:true, why:"The summary never says what the talk was about: a new library of things."},
+     {t:"Speaker’s view kept as theirs", why:"The summary doesn’t have any views in it. Something bigger is missing."},
+     {t:"Numbers", why:"No number in this summary is wrong, because it never gets to any numbers."},
+     {t:"Own words", why:"The summary doesn’t copy whole sentences. It only lists things and never gets to a point."}]}
   ]
 });

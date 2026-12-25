@@ -166,11 +166,11 @@ ICA.addUnit({
             [
               "“Hello, Mrs. Rahman. There’s a seat by the window.”",
               "Welcome",
-              "It tells a person that she’s seen, and where to go."
+              "The sentence tells Mrs. Rahman that somebody has seen her, and where she can go."
             ],
-            ["“The first task is on the board.”", "Begin", "Nobody has to wait or ask what to do."],
-            ["“What did we find out about yeast last week?”", "Bring back", "It wakes up what people already know."],
-            ["“By nine o’clock, you’ll be able to fill in this form.”", "Point ahead", "It says what the lesson is for."]
+            ["“The first task is on the board.”", "Begin", "People can start right away. Nobody has to wait or ask what to do."],
+            ["“What did we find out about yeast last week?”", "Bring back", "The question helps people remember what they already know."],
+            ["“By nine o’clock, you’ll be able to fill in this form.”", "Point ahead", "The sentence tells people what the lesson is for."]
           ]
         },
         {
@@ -180,7 +180,7 @@ ICA.addUnit({
           q:"The language volunteer has written a starter task. Tap the parts that will **stop people from beginning alone**.",
           ask:"stops people from starting",
           parts:[
-            {t:"Write the date of your last trip.", flag:false, why:"Clear, short, and everybody can answer it."},
+            {t:"Write the date of your last trip.", flag:false, why:"This is clear and short, and everybody can answer it."},
             " ",
             {
               t:"Use the form that I’ll hand out when we’re all here.",
@@ -188,15 +188,15 @@ ICA.addUnit({
               why:"Nobody can start until the last person arrives."
             },
             " ",
-            {t:"Two sentences are enough.", flag:false, why:"People know when they’re finished."},
+            {t:"Two sentences are enough.", flag:false, why:"With this sentence, people know when they’re finished."},
             " ",
             {
               t:"Ask me if you need the words.",
               flag:true,
-              why:"Now ten people are waiting for one teacher. Put the words on the board."
+              why:"Ten people may now be waiting for one teacher. Put the words on the board instead."
             },
             " ",
-            {t:"Then read it to your neighbor.", flag:false, why:"The early ones have something to do next."}
+            {t:"Then read it to your neighbor.", flag:false, why:"The people who came early have something to do next."}
           ]
         },
         {
@@ -207,16 +207,16 @@ ICA.addUnit({
           options:[
             {
               t:"People will remember everything from the lesson better",
-              why:"The benefit is mostly for the part that the question was about."
+              why:"A prequestion mostly helps with the part that it was about."
             },
             {
               t:"People will be too embarrassed by their mistakes to learn",
-              why:"It helps to say that it’s a guess. Wrong guesses don’t usually harm learning if the answer comes."
+              why:"It helps to say that it’s a guess. Wrong guesses don’t usually harm learning if people get the answer later."
             },
             {
               t:"They’ll probably remember that one answer better",
               ok:true,
-              why:"Yes. That’s why the question should be about the most important point."
+              why:"That’s why the question should be about the most important point."
             },
             {
               t:"It only works for people who guess right",
@@ -234,19 +234,19 @@ ICA.addUnit({
             {
               t:"Everybody presses a finger into two doughs and says what happens",
               b:0,
-              why:"The finger is already asking today’s question."
+              why:"When people press the dough, they’re already working on today’s question."
             },
             {t:"A quiz about bakers in famous films", b:1, why:"It’s fun, but nobody will think about dough."},
-            {t:"A photo of a flat loaf: “What went wrong here?”", b:0, why:"The answer is what the lesson will teach."},
+            {t:"A photo of a flat loaf: “What went wrong here?”", b:0, why:"The photo makes people wonder what happened, and the lesson will give them the answer."},
             {
               t:"The story of how the baker’s oven got stuck in the elevator",
               b:1,
-              why:"People will remember the elevator. Keep it for the break."
+              why:"People will remember the elevator and not the dough. Keep the story for the break."
             },
             {
               t:"“When did you last wait for something, and it got better?”",
               b:0,
-              why:"It connects their own life with the idea of resting, and it’s quick."
+              why:"The question connects people’s own lives with the idea of resting, and it’s quick."
             }
           ]
         },
@@ -258,11 +258,11 @@ ICA.addUnit({
           answer:84,
           tol:0.5,
           unit:"minutes",
-          why:"9 − 2 = 7 minutes each week, and 7 × 12 = 84 minutes. That’s more than one whole hour of learning, without a longer course.",
+          why:"9 − 2 = 7 minutes each week, and 7 × 12 = 84 minutes. The group gets more than an hour of extra learning, and the course isn’t any longer.",
           wrongs:[
-            {v:108, tol:0.5, why:"That’s 9 × 12, all the lost time. The new opening still needs 2 minutes a week."},
-            {v:24, tol:0.5, why:"That’s 2 × 12, the time that the starter task still needs."},
-            {v:7, tol:0.5, why:"That’s one evening. The course has 12."}
+            {v:108, tol:0.5, why:"You calculated 9 × 12, which is all the lost time. The new opening still needs 2 minutes a week."},
+            {v:24, tol:0.5, why:"You calculated 2 × 12. That’s the time that the starter task still needs."},
+            {v:7, tol:0.5, why:"The group wins 7 minutes in one evening, but the course has 12."}
           ]
         },
         {
@@ -271,12 +271,12 @@ ICA.addUnit({
           type:"order",
           q:"Put this opening in an order that works, from before the lesson to the main part.",
           items:[
-            {t:"Write the starter task on the board", why:"It has to be there before the first person comes in."},
-            {t:"Greet people at the door and point to the task", why:"Now welcoming and beginning happen together."},
-            {t:"Hear two or three answers", why:"People see that the task mattered, and you see what they know."},
+            {t:"Write the starter task on the board", why:"The task has to be there before the first person comes in."},
+            {t:"Greet people at the door and point to the task", why:"Now you can welcome people while the others are already working."},
+            {t:"Hear two or three answers", why:"People see that the task mattered, and you find out what they know."},
             {
               t:"Say in one sentence what they’ll be able to do today",
-              why:"It connects the answers with what comes next."
+              why:"This sentence connects the answers with what comes next."
             },
             {t:"Begin the first new part", why:"Now everybody is here, awake and thinking about the topic."}
           ]
@@ -497,12 +497,12 @@ ICA.addUnit({
           type:"order",
           q:"A learner can’t thread a sewing machine. Put these helps in order, from the smallest to the largest.",
           items:[
-            {t:"Wait a little and watch", why:"The person may find it alone."},
+            {t:"Wait a little and watch", why:"If you wait, the person may find the way alone."},
             {
               t:"“Where does the thread go after the first hook?”",
               why:"A question gives a direction, but the learner still does the thinking."
             },
-            {t:"Point to the second hook", why:"Now you’ve shown the place, but not the movement."},
+            {t:"Point to the second hook", why:"You’ve shown the place, but the learner still has to find the movement."},
             {
               t:"“Go behind the hook, from right to left”",
               why:"You’ve said the whole step. The learner only has to do it."
@@ -519,11 +519,11 @@ ICA.addUnit({
           type:"mcq",
           q:"A new nurse fits a bandage well after the trainer pointed to the starting place. What does *fitted help* suggest for the next bandage?",
           options:[
-            {t:"Point again, because it worked", why:"It worked, so now you can try with less."},
-            {t:"Explain the whole procedure once more from the start", why:"That’s much more help after a success."},
+            {t:"Point again, because it worked", why:"The bandage went well, so now you can try with less help."},
+            {t:"Explain the whole procedure once more from the start", why:"The nurse has just succeeded, so this would be much more help than needed."},
             {
               t:"Say nothing for the rest of the shift, whatever happens",
-              why:"Less help is right, but you go down again if the person gets stuck."
+              why:"It’s right to help less, but you should give more help again if the person gets stuck."
             },
             {
               t:"Wait and watch, and point only if it’s needed",
@@ -539,13 +539,13 @@ ICA.addUnit({
           q:"Someone teaches a neighbor to tie a strong knot in four steps. Match each step to what happens.",
           pairs:[
             ["Real speed", "The knot is tied once, in silence", "The learner sees what a good result looks like."],
-            ["Slowly", "The knot is tied again, and each move is explained", "Now the words join the movement."],
+            ["Slowly", "The knot is tied again, and each move is explained", "Now the learner hears the words together with the movement."],
             [
               "You tell me",
               "The teacher ties exactly what the learner says",
-              "The learner must know the order, but the hands can rest."
+              "The learner must know the order, but doesn’t have to tie anything yet."
             ],
-            ["Your turn", "The learner ties it and says each step", "Words and hands come together."]
+            ["Your turn", "The learner ties it and says each step", "The learner uses the words and the hands together."]
           ]
         },
         {
@@ -558,9 +558,9 @@ ICA.addUnit({
             {
               t:"Guess why one of two plants is yellow, before a lesson about light",
               b:0,
-              why:"It’s safe, and everybody can have an idea."
+              why:"A guess is safe here, and everybody can have an idea."
             },
-            {t:"Use a sharp slicing machine", b:1, why:"A wrong try could cost a finger."},
+            {t:"Use a sharp slicing machine", b:1, why:"If someone uses the machine the wrong way, they could lose a finger."},
             {
               t:"Split a restaurant bill fairly when people ate different things, before a lesson on percentages",
               b:0,
@@ -585,30 +585,30 @@ ICA.addUnit({
           q:"Here’s a plan for a four-week typing course. Tap the parts where the help **becomes less**.",
           ask:"reduces the help",
           parts:[
-            {t:"Week 1: a picture of the keyboard is on the screen.", flag:false, why:"This is where the support starts."},
+            {t:"Week 1: a picture of the keyboard is on the screen.", flag:false, why:"The support starts here, so it hasn’t become less yet."},
             " ",
             {
               t:"Week 2: the picture only shows the letters of the middle row.",
               flag:true,
-              why:"The others have to come from memory now."
+              why:"People have to remember the other letters now."
             },
             " ",
             {
               t:"Week 2: there’s also a new worksheet about posture.",
               flag:false,
-              why:"That’s an addition. It doesn’t take any support away."
+              why:"The worksheet is something new. It doesn’t take any support away."
             },
             " ",
             {
               t:"Week 3: the picture appears only after you press a key.",
               flag:true,
-              why:"People look when they need it, and not all the time."
+              why:"People look at the picture when they need it, and not all the time."
             },
             " ",
             {
               t:"Week 4: large letters stay on for the person who asked for them.",
               flag:false,
-              why:"That’s an adjustment. It isn’t meant to fade."
+              why:"The large letters are an adjustment for this person, so they aren’t meant to fade."
             }
           ]
         },
@@ -620,17 +620,17 @@ ICA.addUnit({
           options:[
             {
               t:"The cook reads the recipe again very carefully",
-              why:"The cook’s own head fills the gaps without noticing."
+              why:"The cook knows the steps so well that they won’t notice what’s missing."
             },
             {t:"The cook asks the trainee, “Is everything clear?”", why:"The trainee can’t know what isn’t there."},
             {
               t:"The cook does only what the trainee reads aloud from it",
               ok:true,
-              why:"A missing step shows at once, because nothing happens."
+              why:"If a step is missing, everybody sees it at once, because nothing happens."
             },
             {
               t:"The cook adds more adjectives and exact measures",
-              why:"Better words for the same steps don’t bring back the lost ones."
+              why:"If the cook only describes the same steps better, the missing ones are still missing."
             }
           ]
         },
@@ -867,13 +867,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Which version makes the most people think?",
           options:[
-            {t:"“Pedro, why is the dough sticky?”", why:"The name comes first, so the others can rest."},
+            {t:"“Pedro, why is the dough sticky?”", why:"The teacher says the name first, so the others can stop thinking."},
             {
               t:"“Why is the dough sticky?” (six seconds) “Pedro?”",
               ok:true,
-              why:"Nobody knows who’ll be asked until the thinking is done."
+              why:"Nobody knows who’ll be asked, so everybody thinks during the six seconds."
             },
-            {t:"“The dough is sticky because of the water, isn’t it?”", why:"The answer is already inside the question."},
+            {t:"“The dough is sticky because of the water, isn’t it?”", why:"The question already gives the answer."},
             {
               t:"“Why is the dough sticky?” “It’s the water, of course.”",
               why:"The teacher answered before anybody could think."
@@ -889,22 +889,22 @@ ICA.addUnit({
             [
               "You want to know quickly whether all thirty people can read the scale",
               "An all-answer question",
-              "One look shows you the whole room."
+              "You can see the answers of the whole room at once."
             ],
             [
               "A hard question for a group that’s still new in the language",
               "A warm call",
-              "Time and a note come before the speaking."
+              "People get time and can write a note before they have to speak."
             ],
             [
               "“Has anybody ever lived without electricity for a week?”",
               "Volunteers",
-              "It’s personal. People should choose whether to tell it."
+              "The question is personal, so people should choose whether to tell their story."
             ],
             [
               "A group that knows and trusts you, and a short question about yesterday",
               "A cold call",
-              "Everybody stays ready, and a mistake costs nothing."
+              "Everybody stays ready, and nobody has to be afraid of a mistake."
             ]
           ]
         },
@@ -914,11 +914,11 @@ ICA.addUnit({
           type:"order",
           q:"Put these moves in order for one good question.",
           items:[
-            {t:"Ask the whole group", why:"Now everybody could be the one who answers."},
-            {t:"Wait", why:"This is where the thinking happens."},
-            {t:"Say a name", why:"The others have already begun to think."},
+            {t:"Ask the whole group", why:"Everybody may have to answer now, so everybody listens."},
+            {t:"Wait", why:"People need this time to think."},
+            {t:"Say a name", why:"By now, the others have already begun to think."},
             {t:"Wait again after the answer", why:"The speaker can add something, and so can the others."},
-            {t:"Ask someone to build on it", why:"The answer becomes a beginning, not an end."}
+            {t:"Ask someone to build on it", why:"The group goes on thinking about the answer instead of stopping there."}
           ]
         },
         {
@@ -928,20 +928,20 @@ ICA.addUnit({
           q:"Which questions only check a word, and which ones make people think?",
           buckets:["Checks a word", "Makes people think"],
           items:[
-            {t:"“What’s the name of this tool?”", b:0, why:"You know it or you don’t."},
+            {t:"“What’s the name of this tool?”", b:0, why:"People know the name or they don’t. There’s nothing to think through."},
             {
               t:"“Which of these two tools would damage the screw, and why?”",
               b:1,
               why:"People have to compare and give a reason."
             },
-            {t:"“What happens if we leave out the salt?”", b:1, why:"That’s a prediction."},
-            {t:"“How do you spell *receipt*?”", b:0, why:"Useful, but it’s pure recall."},
+            {t:"“What happens if we leave out the salt?”", b:1, why:"People have to predict what will happen."},
+            {t:"“How do you spell *receipt*?”", b:0, why:"This is useful, but people only have to remember the spelling."},
             {
               t:"“I’ve filled in this form with one mistake. Where is it?”",
               b:1,
               why:"People have to check every part against what they know."
             },
-            {t:"“In what year did the law change?”", b:0, why:"A fact to remember or look up."}
+            {t:"“In what year did the law change?”", b:0, why:"The year is a fact that people remember or look up."}
           ]
         },
         {
@@ -951,23 +951,23 @@ ICA.addUnit({
           q:"A learner says, “You always add more flour when the dough is wet.” Tap the parts of the baker’s reply that **keep the group thinking**.",
           ask:"keeps people thinking",
           parts:[
-            {t:"“No.", flag:false, why:"It’s honest, but alone it closes the door."},
+            {t:"“No.", flag:false, why:"The baker is honest, but if this were the whole answer, the talk would be over."},
             " ",
-            {t:"When would that work?", flag:true, why:"The group looks for the case in which it’s true."},
+            {t:"When would that work?", flag:true, why:"The group has to look for a case in which the sentence is true."},
             " ",
             {
               t:"Some breads need a wet dough.",
               flag:false,
-              why:"This is a correct fact, and it’s good to say. The thinking is done by the baker here."
+              why:"This is a correct fact, and it’s good to say. But here the baker does the thinking for the group."
             },
             " ",
             {
               t:"What would happen to this one with more flour?",
               flag:true,
-              why:"A prediction that everybody can try to make."
+              why:"Everybody can try to predict what would happen."
             },
             " ",
-            {t:"Okay, page twelve.”", flag:false, why:"The question ends before anybody can answer it."}
+            {t:"Okay, page twelve.”", flag:false, why:"The baker moves on before anybody can answer the question."}
           ]
         },
         {
@@ -978,9 +978,9 @@ ICA.addUnit({
           options:[
             {
               t:"Tell the fourteen that they should have listened",
-              why:"It’s unkind, and it teaches people to hide their answers."
+              why:"This is unkind, and it teaches people to hide their answers."
             },
-            {t:"Move on, because more than half were right", why:"Almost half of the room would build on a mistake."},
+            {t:"Move on, because more than half were right", why:"Almost half of the room would go on with a mistake in their heads."},
             {
               t:"Explain everything again from the beginning",
               why:"You don’t yet know why they chose 1, and sixteen people don’t need it."
@@ -1220,9 +1220,9 @@ ICA.addUnit({
           q:"Put this pair task in order.",
           items:[
             {t:"“Look at the two labels. Say nothing yet.”", why:"Everybody needs a first look."},
-            {t:"“Write down which one you’d buy, and why.”", why:"Now both people have something to bring."},
-            {t:"“Compare with your neighbor. Find one difference.”", why:"The talk has a job."},
-            {t:"“Three pairs: what did your *neighbor* say?”", why:"People have to have listened."}
+            {t:"“Write down which one you’d buy, and why.”", why:"Now both people have something to say to each other."},
+            {t:"“Compare with your neighbor. Find one difference.”", why:"The two people know what they’re looking for when they talk."},
+            {t:"“Three pairs: what did your *neighbor* say?”", why:"People can only answer if they listened to their neighbor."}
           ]
         },
         {
@@ -1232,23 +1232,23 @@ ICA.addUnit({
           q:"Alone, in pairs, or in a group of four? Choose the smallest size that the task really needs.",
           buckets:["Alone", "In pairs", "Group of four"],
           items:[
-            {t:"Practice writing your own signature on a form", b:0, why:"Only your hand can practice it."},
-            {t:"Say a phone number while somebody writes it down", b:1, why:"It needs one speaker and one listener."},
+            {t:"Practice writing your own signature on a form", b:0, why:"You can only practice your signature with your own hand."},
+            {t:"Say a phone number while somebody writes it down", b:1, why:"This task needs one speaker and one listener."},
             {
               t:"Plan a street party: food, music, permits and cleaning",
               b:2,
-              why:"Four different jobs, one shared result."
+              why:"There are four different jobs and one shared result."
             },
-            {t:"Read a text at your own speed", b:0, why:"Reading speeds differ, and company doesn’t help here."},
+            {t:"Read a text at your own speed", b:0, why:"People read at different speeds, and a partner doesn’t help here."},
             {
               t:"Ask and answer three questions about last weekend",
               b:1,
-              why:"With two, everybody speaks half of the time."
+              why:"In a pair, each person speaks half of the time."
             },
             {
               t:"Judge a new product with one person each for price, safety, look and use",
               b:2,
-              why:"Four views are needed, and each person holds one."
+              why:"The task needs four views, and each person has one of them."
             }
           ]
         },
@@ -1259,23 +1259,23 @@ ICA.addUnit({
           q:"The engineer writes a group task. Tap the parts that make sure that **nobody can hide and nobody can do it all**.",
           ask:"gives everybody a part",
           parts:[
-            {t:"Work in groups of three.", flag:false, why:"The size helps, but it doesn’t give anyone a part yet."},
+            {t:"Work in groups of three.", flag:false, why:"The size helps, but nobody has their own part yet."},
             " ",
             {
               t:"Each of you gets one of the three photos. Describe yours; don’t show it.",
               flag:true,
-              why:"The others can’t go on without this person."
+              why:"The others can’t go on without this person’s photo."
             },
             " ",
             {
               t:"Find out what’s wrong with the bicycle.",
               flag:false,
-              why:"A clear shared result. By itself, one person could still do it."
+              why:"The group has a clear shared result, but with only this sentence, one person could still do it all."
             },
             " ",
-            {t:"You have ten minutes.", flag:false, why:"A time limit is useful, but it isn’t about who works."},
+            {t:"You have ten minutes.", flag:false, why:"A time limit is useful, but it doesn’t decide who works."},
             " ",
-            {t:"I’ll ask one of you, and I’ll choose who.", flag:true, why:"So everybody has to understand the answer."}
+            {t:"I’ll ask one of you, and I’ll choose who.", flag:true, why:"Nobody knows who’ll be asked, so everybody has to understand the answer."}
           ]
         },
         {
@@ -1286,18 +1286,18 @@ ICA.addUnit({
           options:[
             {
               t:"It’s been shown to be harmful, so nobody should use it",
-              why:"Results differ. Some studies found it helpful."
+              why:"The results of the studies differ, and some found the method helpful."
             },
             {
               t:"Results differ a lot, so check the “experts” first",
               ok:true,
-              why:"That fits the experiments and the review, and it’s practical."
+              why:"This fits the experiments and the review, and it’s practical."
             },
             {
               t:"It works for children, but never for adults",
-              why:"The studies differ even among school classes. Age alone doesn’t explain it."
+              why:"The studies differ even among school classes, so age alone doesn’t explain it."
             },
-            {t:"It’s only a game, and it was never studied", why:"It has been studied many times."}
+            {t:"It’s only a game, and it was never studied", why:"The jigsaw method has been studied many times."}
           ]
         },
         {
@@ -1309,12 +1309,12 @@ ICA.addUnit({
             [
               "“I need time to find the words in this language.”",
               "A minute to write before anybody speaks",
-              "The words can come before the pressure does."
+              "People can find the words before they feel any pressure to speak."
             ],
             [
               "“I can’t hear when four people talk at once.”",
               "One speaker at a time, facing the group",
-              "It helps lip-readers, people with hearing aids and everybody else."
+              "This helps lip-readers, people with hearing aids and everybody else."
             ],
             [
               "“They never listen to me anyway.”",
@@ -1324,7 +1324,7 @@ ICA.addUnit({
             [
               "“I was taught that it’s rude to push forward.”",
               "A fixed round in which each person has a turn",
-              "Nobody has to push."
+              "With a fixed round, nobody has to push."
             ]
           ]
         },
@@ -1336,7 +1336,7 @@ ICA.addUnit({
           options:[
             {t:"More time for coloring and design", why:"A prettier poster wouldn’t help the other three."},
             {t:"A bigger group with more ideas", why:"With more people, it’s even easier to stay out of the work."},
-            {t:"A visible part for each person", ok:true, why:"The result was shared, but the work wasn’t."},
+            {t:"A visible part for each person", ok:true, why:"All four shared the result, but they didn’t share the work."},
             {t:"A teacher who gives the answer first", why:"Then nobody would have had to think."}
           ]
         },
@@ -1558,21 +1558,21 @@ ICA.addUnit({
             {
               t:"Two people practice a conversation with a doctor’s office",
               b:0,
-              why:"A conversation needs somebody who answers."
+              why:"You need another person who answers."
             },
             {t:"Reading a two-page text about health insurance", b:1, why:"People read at different speeds."},
             {
               t:"Questions about the letter that somebody got this week",
               b:0,
-              why:"Nobody could have planned them, and others will have the same ones."
+              why:"Nobody could have planned these questions, and other people will have the same ones."
             },
-            {t:"Copying twenty new words into a notebook", b:1, why:"No one needs company for that."},
+            {t:"Copying twenty new words into a notebook", b:1, why:"People can copy words without a partner."},
             {
               t:"Finding out why half the group made the same mistake",
               b:0,
-              why:"You can ask, listen and try another explanation at once."
+              why:"In the call, you can ask, listen and try another explanation right away."
             },
-            {t:"Watching the model dialogue for the third time", b:1, why:"With a recording, people can stop and repeat."}
+            {t:"Watching the model dialogue for the third time", b:1, why:"If people have a recording, they can stop and repeat it alone."}
           ]
         },
         {
@@ -1581,13 +1581,13 @@ ICA.addUnit({
           type:"order",
           q:"Put these steps for a breakout room in order.",
           items:[
-            {t:"Write the task in the chat", why:"People can still read it when your screen is gone."},
+            {t:"Write the task in the chat", why:"People can still read the task when they no longer see your screen."},
             {
               t:"Ask one person to say the task in their own words",
               why:"You’ll hear what was unclear before the rooms open."
             },
-            {t:"Open the rooms with two or three people each", why:"In a small room, everybody is needed."},
-            {t:"Announce the last minute", why:"The rooms can finish their sentence."},
+            {t:"Open the rooms with two or three people each", why:"In a small room, everybody has to take part."},
+            {t:"Announce the last minute", why:"People in the rooms have time to finish what they’re saying."},
             {t:"Use the results right away", why:"People see why the work in the rooms mattered."}
           ]
         },
@@ -1599,14 +1599,14 @@ ICA.addUnit({
           options:[
             {
               t:"Say that people without a camera will be marked absent",
-              why:"They may have good reasons, and a face doesn’t prove understanding."
+              why:"People may have good reasons, and a face doesn’t prove that they understand."
             },
             {
               t:"Let all type an answer and send it on your signal",
               ok:true,
               why:"You get twelve answers, with or without cameras."
             },
-            {t:"Ask, “Is everybody still with me?”", why:"One person will write “yes”. You’ll know as much as before."},
+            {t:"Ask, “Is everybody still with me?”", why:"One person will write “yes”, and you’ll know as much as before."},
             {t:"Go on, and look at the results of the test next month", why:"That’s far too late to help anybody today."}
           ]
         },
@@ -1620,29 +1620,29 @@ ICA.addUnit({
             {
               t:"Our class starts at 18:00.",
               flag:false,
-              why:"Everybody needs this. Add the time zone if people live far apart."
+              why:"Everybody needs this information. Add the time zone if people live far apart."
             },
             " ",
             {
               t:"Here are the four pictures we’ll use. Save them today.",
               flag:true,
-              why:"Then the call can go on with sound only."
+              why:"If people have the pictures, the call can go on with sound only."
             },
             " ",
             {t:"Please wear something comfortable.", flag:false, why:"That’s kind, but it doesn’t help the connection."},
             " ",
-            {t:"You can also call this number and listen.", flag:true, why:"A phone call needs no fast internet."},
+            {t:"You can also call this number and listen.", flag:true, why:"People don’t need fast internet for a phone call."},
             " ",
             {
               t:"If the call breaks, do task 3 and send me one line about it.",
               flag:true,
-              why:"People know what to do without you."
+              why:"People know what to do even without you."
             },
             " ",
             {
               t:"We’ll watch a long film together.",
               flag:false,
-              why:"A film uses a lot of data. Better send the link, and talk about it live."
+              why:"A film uses a lot of data. It’s better to send the link and talk about the film live."
             }
           ]
         },
@@ -1660,12 +1660,12 @@ ICA.addUnit({
             [
               "You see different answers in people’s notebooks",
               "Type and hold: all send at the same moment",
-              "You see all the answers before anybody can copy."
+              "You see all the answers, and nobody has time to copy."
             ],
             [
               "You hear pairs working",
               "Each breakout room writes in a shared page",
-              "An empty line shows you where help is needed."
+              "If a line is empty, you know which room needs help."
             ],
             [
               "Somebody looks puzzled",
@@ -1683,15 +1683,15 @@ ICA.addUnit({
             {
               t:"It shows that cameras tired the people in this study",
               ok:true,
-              why:"The finding is useful. Your group and your purpose still matter."
+              why:"The finding is useful, but you still have to think about your group and your purpose."
             },
             {
               t:"It shows nothing, because a study with only 103 people can’t be used",
-              why:"People were compared with themselves over several weeks. That’s useful evidence."
+              why:"The researchers compared people with themselves over several weeks, so the study gives useful evidence."
             },
             {
               t:"It shows that people listen better with cameras on",
-              why:"The study found more tiredness, and tired people took part less."
+              why:"The study found more tiredness with cameras on, and tired people took part less."
             },
             {
               t:"It shows that only women should turn off their cameras",
@@ -1941,21 +1941,21 @@ ICA.addUnit({
           type:"match",
           q:"One quick task has shown you where the group is. Match the picture to the move.",
           pairs:[
-            ["Eleven of twelve have it right", "Go on, and shorten the practice", "They don’t need more of the same."],
+            ["Eleven of twelve have it right", "Go on, and shorten the practice", "Almost everybody can do it, so they don’t need more of the same."],
             [
               "Six have it right, six don’t",
               "Let neighbors explain, and then give a new example",
-              "The knowledge is in the room."
+              "Half of the group knows how it works, so they can explain it to the others."
             ],
             [
               "Two have it right",
               "Return to the last thing that nearly all could do",
-              "The step was too big, so make it smaller."
+              "The last step was too big, so make it smaller."
             ],
             [
               "All have it right, and all are yawning",
               "Do something different, or take a break",
-              "They aren’t lost. They’re tired."
+              "These people aren’t lost. They’re just tired."
             ]
           ]
         },
@@ -1966,12 +1966,12 @@ ICA.addUnit({
           q:"Is it something you **saw**, or a **guess** about the person?",
           buckets:["I saw it", "I’m guessing"],
           items:[
-            {t:"Five people didn’t open the book", b:0, why:"Anybody in the room could have seen it."},
+            {t:"Five people didn’t open the book", b:0, why:"Anybody in the room could have seen this."},
             {t:"They’re lazy", b:1, why:"This is a judgment. You don’t know the reason yet."},
-            {t:"She looked at her phone four times", b:0, why:"You can count it."},
-            {t:"He thinks that my lesson is bad", b:1, why:"You can’t see a thought. You could ask."},
-            {t:"Nobody asked a question after the film", b:0, why:"That’s what happened. What it means is still open."},
-            {t:"This group doesn’t care about safety", b:1, why:"It’s a big conclusion. Check with one task first."}
+            {t:"She looked at her phone four times", b:0, why:"You can count how often she looked."},
+            {t:"He thinks that my lesson is bad", b:1, why:"You can’t see what someone thinks, but you could ask."},
+            {t:"Nobody asked a question after the film", b:0, why:"You saw this happen, but you don’t know yet what it means."},
+            {t:"This group doesn’t care about safety", b:1, why:"This is a big conclusion. Check it with one task first."}
           ]
         },
         {
@@ -1980,8 +1980,8 @@ ICA.addUnit({
           type:"mcq",
           q:"The baker has given a wrong temperature, and notices it ten minutes later. What’s the best thing to say?",
           options:[
-            {t:"Nothing. It would only make people nervous", why:"Their bread, and their notes, would stay wrong."},
-            {t:"“Who wrote down 320 °C? Please listen better.”", why:"The mistake was the baker’s."},
+            {t:"Nothing. It would only make people nervous", why:"People’s bread would go wrong, and so would their notes."},
+            {t:"“Who wrote down 320 °C? Please listen better.”", why:"The baker made the mistake, not the group."},
             {
               t:"“I’m so sorry, I’m hopeless with numbers, I always do this…”",
               why:"Now the group has to comfort the teacher."
@@ -1989,7 +1989,7 @@ ICA.addUnit({
             {
               t:"“I gave you a wrong number. Please change it to 230 °C.”",
               ok:true,
-              why:"It’s short and clear, and everybody can fix it."
+              why:"The sentence is short and clear, and everybody can fix the number."
             }
           ]
         },
@@ -1999,11 +1999,11 @@ ICA.addUnit({
           type:"order",
           q:"Order these steps, from the first strange feeling to the next lesson.",
           items:[
-            {t:"Notice that something is wrong", why:"A feeling is a good alarm, and a poor explanation."},
+            {t:"Notice that something is wrong", why:"A feeling tells you that something is wrong, but it doesn’t explain it well."},
             {t:"Give everybody one quick task", why:"Now you can see where the group is."},
-            {t:"Choose a move, and say it", why:"People can follow a change that they’ve heard."},
-            {t:"Write three lines after the lesson", why:"What you saw, what you think, what you’ll change."},
-            {t:"Change one thing next time", why:"With one change, you’ll see whether it helped."}
+            {t:"Choose a move, and say it", why:"People can follow a change better when you tell them about it."},
+            {t:"Write three lines after the lesson", why:"Write down what you saw, what you think and what you’ll change."},
+            {t:"Change one thing next time", why:"If you only change one thing, you’ll see whether it helped."}
           ]
         },
         {
@@ -2016,20 +2016,20 @@ ICA.addUnit({
             {
               t:"I’m just not a natural teacher.",
               flag:false,
-              why:"It’s a judgment about a person. Nothing in it can be changed by Thursday."
+              why:"This is a judgment about a person, and nobody can change that by Thursday."
             },
             " ",
-            {t:"Four of ten mixed up the two forms.", flag:true, why:"It’s exact, and it was seen."},
+            {t:"Four of ten mixed up the two forms.", flag:true, why:"The teacher saw this, and the number is exact."},
             " ",
             {
               t:"They have the same color, so that may be the reason.",
               flag:true,
-              why:"It’s a guess about a cause, and it can be tested."
+              why:"This is a guess about the cause, and the teacher can test it."
             },
             " ",
-            {t:"This group is hopeless.", flag:false, why:"It closes the question instead of opening it."},
+            {t:"This group is hopeless.", flag:false, why:"If you think this, you stop looking for a way to help the group."},
             " ",
-            {t:"I’ll print one form in blue.", flag:true, why:"One change, small enough to do."}
+            {t:"I’ll print one form in blue.", flag:true, why:"This is one change, and it’s small enough to do."}
           ]
         },
         {
@@ -2041,7 +2041,7 @@ ICA.addUnit({
             {
               t:"The breaks may be useful, but the number has weak support",
               ok:true,
-              why:"Attention goes up and down all the time. Changing the activity can help."
+              why:"People’s attention goes up and down all the time, and it can help to change the activity."
             },
             {t:"The number is right, and science has settled it", why:"A review from 2016 found that the studies don’t support it."},
             {
@@ -2566,15 +2566,15 @@ ICA.addUnit({
       options:[
         {
           t:"It covers all the goals of the lesson",
-          why:"It should connect to today’s work, but a few minutes can’t cover everything."
+          why:"A starter should connect to today’s work, but you can’t cover everything in a few minutes."
         },
         {
           t:"People can begin it alone as they come in",
           ok:true,
-          why:"That’s the point: it runs while you greet the others."
+          why:"The task runs while you greet the others."
         },
-        {t:"It’s harder than the rest of the lesson", why:"A starter should be easy to begin."},
-        {t:"The teacher explains it once everybody has arrived", why:"Then the people who are on time have to wait."}
+        {t:"It’s harder than the rest of the lesson", why:"It should be easy to begin a starter task."},
+        {t:"The teacher explains it once everybody has arrived", why:"The people who are on time would have to wait."}
       ]
     },
     {
@@ -2583,11 +2583,11 @@ ICA.addUnit({
       level:1,
       q:"What’s a prequestion?",
       options:[
-        {t:"A question about whether people did their homework", why:"That checks something else."},
-        {t:"The first question in a test that counts", why:"A prequestion is a guess, not a grade."},
+        {t:"A question about whether people did their homework", why:"A question about homework checks something else."},
+        {t:"The first question in a test that counts", why:"A prequestion is a guess, and it doesn’t count for a grade."},
         {
           t:"A question that learners send to the teacher by message",
-          why:"That’s a useful habit, but it has no special name here."
+          why:"This is a useful habit, but it has no special name here."
         },
         {
           t:"A question about something that hasn’t been taught yet",
@@ -2604,17 +2604,17 @@ ICA.addUnit({
       options:[
         {
           t:"In the first minute, while people are still coming in",
-          why:"The latecomers would miss it, and they need it as much as the others."
+          why:"The latecomers would miss the rule, and they need it as much as the others."
         },
         {
           t:"Once the starter task is over and everybody is there",
           ok:true,
-          why:"Now all of them can hear it, and you can check it."
+          why:"Now everybody can hear the rule, and you can check that they understood it."
         },
         {t:"On the starter task sheet, in small print at the bottom", why:"Many people won’t read it."},
         {
           t:"At the door, to each person separately while they find a seat",
-          why:"It takes long, and people are busy arriving."
+          why:"This takes a long time, and people are busy arriving."
         }
       ]
     },
@@ -2624,10 +2624,10 @@ ICA.addUnit({
       level:2,
       q:"In the door-greeting study, students worked more and disturbed less. What did the study **not** show?",
       options:[
-        {t:"That the students learned more", ok:true, why:"It counted behavior. Learning wasn’t tested."},
-        {t:"That the teachers could learn the routine", why:"They did learn it, and used it in class."},
-        {t:"That time on work can change", why:"It did change. Students spent more of the time on their work."},
-        {t:"That teachers can greet students at the door", why:"They did, and most found it easy enough to do."}
+        {t:"That the students learned more", ok:true, why:"The researchers counted behavior. They didn’t test learning."},
+        {t:"That the teachers could learn the routine", why:"The teachers did learn the routine, and they used it in class."},
+        {t:"That time on work can change", why:"The time did change. Students spent more of it on their work."},
+        {t:"That teachers can greet students at the door", why:"The teachers did this, and most found it easy enough."}
       ]
     },
     {
@@ -2638,11 +2638,11 @@ ICA.addUnit({
       options:[
         {
           t:"The film, because people learn more when they laugh first",
-          why:"A laugh is nice, but it doesn’t teach anything about chains."
+          why:"It’s nice to laugh, but the film doesn’t teach anything about chains."
         },
         {
           t:"The film, because attention is lost in the first ten seconds",
-          why:"There’s no such rule. And attention for the race isn’t attention for the chain."
+          why:"There’s no such rule. And if people pay attention to the race, they aren’t thinking about the chain yet."
         },
         {
           t:"The two chains, because people start to think about the topic",
@@ -2651,7 +2651,7 @@ ICA.addUnit({
         },
         {
           t:"The two chains, because jokes should never be used in a lesson",
-          why:"A joke that belongs to the topic is welcome."
+          why:"A joke is welcome if it belongs to the topic."
         }
       ]
     },
@@ -2663,17 +2663,17 @@ ICA.addUnit({
       options:[
         {
           t:"Drop starter tasks, because they embarrass people",
-          why:"The task did its job. It showed something important in time."
+          why:"The task was useful, because it showed something important in time."
         },
         {
           t:"Tell the group to study harder at home, and go on with the plan",
-          why:"That doesn’t repair the gap, and today’s part may depend on it."
+          why:"The gap is still there, and today’s part may depend on it."
         },
         {t:"Give the answer quickly and turn to the next page", why:"People would hear it again and forget it again."},
         {
           t:"Go through one form together, and then begin today’s part",
           ok:true,
-          why:"The task showed where to start. A short repair now saves time later."
+          why:"The task showed where to start. If you repair the gap now, you save time later."
         }
       ]
     },
@@ -2683,14 +2683,14 @@ ICA.addUnit({
       level:1,
       q:"What does *fitted help* mean?",
       options:[
-        {t:"Everybody in the room gets the same amount of help", why:"Then some get too much and others too little."},
-        {t:"The teacher helps as soon as the learner looks unsure", why:"Looking unsure may simply be thinking."},
+        {t:"Everybody in the room gets the same amount of help", why:"Some people would get too much help and others too little."},
+        {t:"The teacher helps as soon as the learner looks unsure", why:"If someone looks unsure, they may just be thinking."},
         {
           t:"More help after a failure, less after a success",
           ok:true,
           why:"The help follows what the learner can do at that moment."
         },
-        {t:"The learner gets no help until the final test", why:"That’s leaving people alone."}
+        {t:"The learner gets no help until the final test", why:"Learners would be left alone until the test."}
       ]
     },
     {
@@ -2702,14 +2702,14 @@ ICA.addUnit({
         {
           t:"The learner tells the teacher what to do",
           ok:true,
-          why:"The learner has to know the order before the hands begin."
+          why:"The learner has to know the order before using their own hands."
         },
-        {t:"The teacher shows the skill at full speed, in silence", why:"That’s step 1."},
+        {t:"The teacher shows the skill at full speed, in silence", why:"The silent demonstration at full speed is step 1."},
         {
           t:"The learner works alone, and the teacher leaves the room",
           why:"In step 4 the learner works, but the teacher watches."
         },
-        {t:"The group votes on the best result", why:"There’s no vote in this method."}
+        {t:"The group votes on the best result", why:"Nobody votes in this method."}
       ]
     },
     {
@@ -2718,11 +2718,11 @@ ICA.addUnit({
       level:2,
       q:"A learner is stuck at step 5 of 8. Which help is the smallest?",
       options:[
-        {t:"“Step 5 is the one with the blue cable. Plug it in.”", why:"That tells the whole step."},
-        {t:"“Watch me, I’ll do steps 5 and 6 for you.”", why:"That takes two steps away from the learner."},
+        {t:"“Step 5 is the one with the blue cable. Plug it in.”", why:"This tells the learner the whole step."},
+        {t:"“Watch me, I’ll do steps 5 and 6 for you.”", why:"The teacher would take over two steps that the learner should do."},
         {
           t:"“Let’s read all the steps again from the beginning.”",
-          why:"That’s a lot of help for parts that already work."
+          why:"This is a lot of help with steps that already work."
         },
         {t:"“What did you do just before this?”", ok:true, why:"A question lets the learner find the way back alone."}
       ]
@@ -2733,16 +2733,16 @@ ICA.addUnit({
       level:2,
       q:"In week 3, the engineer takes away the picture guide, and most people fail. What’s the best next move?",
       options:[
-        {t:"Leave it away, because fading must go on", why:"The plan serves the learners. It can wait."},
+        {t:"Leave it away, because fading must go on", why:"The plan is there to help the learners, so it can wait."},
         {
           t:"Bring it back, and hide only one part of it",
           ok:true,
-          why:"A smaller step back gives people a chance to succeed."
+          why:"If you take away only one part, people have a better chance to succeed."
         },
-        {t:"Bring it back for good, because the group needs it", why:"Then nobody will learn to work without it."},
+        {t:"Bring it back for good, because the group needs it", why:"If the picture stays for good, nobody will learn to work without it."},
         {
           t:"Give the group an easier goal for the whole course",
-          why:"One hard evening is no reason to give up the goal."
+          why:"The goal can stay, even after one hard evening."
         }
       ]
     },
@@ -2754,11 +2754,11 @@ ICA.addUnit({
       options:[
         {
           t:"When the topic is so new that nobody could have any idea",
-          why:"Without any idea, people can only guess and get frustrated."
+          why:"If people have no idea at all, they can only guess, and they get frustrated."
         },
         {
           t:"When you have no time to talk about the attempts",
-          why:"The explanation afterward is what makes the attempt useful."
+          why:"The attempt is only useful because of the explanation that comes afterward."
         },
         {
           t:"When mistakes are safe, and a clear explanation follows",
@@ -2767,7 +2767,7 @@ ICA.addUnit({
         },
         {
           t:"When you want to find out who the talented ones are",
-          why:"That isn’t the purpose, and one attempt can’t show it."
+          why:"You don’t do it for that reason, and one attempt can’t show talent."
         }
       ]
     },
@@ -2779,17 +2779,17 @@ ICA.addUnit({
       options:[
         {
           t:"Agree, but only after the learner has passed a test",
-          why:"Passing a test doesn’t change what the learner needs."
+          why:"The learner still needs the captions after passing a test."
         },
         {
           t:"Keep them: they give access, and they aren’t a scaffold",
           ok:true,
-          why:"A scaffold helps until you’ve learned something. Hearing isn’t the lesson."
+          why:"You only need a scaffold until you’ve learned something. This learner will go on needing the captions."
         },
-        {t:"Agree, if the captions are taken away slowly", why:"Slow or fast, the learner would lose the content."},
+        {t:"Agree, if the captions are taken away slowly", why:"The learner would lose the content, even if it happens slowly."},
         {
           t:"Keep them for now, but tell the learner to practice without",
-          why:"That makes the learner responsible for a barrier."
+          why:"The learner didn’t create this barrier and shouldn’t have to deal with it."
         }
       ]
     },
@@ -2800,9 +2800,9 @@ ICA.addUnit({
       q:"In what order should a teacher ask a question to one person in a group?",
       options:[
         {t:"Name, question, pause", why:"The others stop thinking as soon as they hear the name."},
-        {t:"Question, name, pause", why:"The pause now helps only one person."},
+        {t:"Question, name, pause", why:"The pause comes after the name, so it only helps one person."},
         {t:"Question, pause, name", ok:true, why:"Everybody has time to think, and then one person speaks."},
-        {t:"Pause, name, question", why:"The pause comes before there’s anything to think about."}
+        {t:"Pause, name, question", why:"In the pause, people don’t have a question to think about yet."}
       ]
     },
     {
@@ -2814,10 +2814,10 @@ ICA.addUnit({
         {
           t:"Calling on somebody after they’ve had time to prepare",
           ok:true,
-          why:"They know that it’s coming, and they have something to say."
+          why:"The person knows that it’s coming and has something to say."
         },
-        {t:"Calling only on people who’ve raised a hand and look friendly", why:"Those are volunteers."},
-        {t:"Phoning learners at home when they miss a lesson", why:"That may be kind, but it’s something else."},
+        {t:"Calling only on people who’ve raised a hand and look friendly", why:"People who’ve raised a hand are volunteers."},
+        {t:"Phoning learners at home when they miss a lesson", why:"This may be kind, but it’s something else."},
         {
           t:"Praising every answer, whether it’s right or wrong",
           why:"A warm call is about how you invite people, not about praise."
@@ -2830,13 +2830,13 @@ ICA.addUnit({
       level:2,
       q:"Which question gives people the most to think about?",
       options:[
-        {t:"“What’s the English word for this fruit?”", why:"That’s recall of one word."},
+        {t:"“What’s the English word for this fruit?”", why:"People only have to remember one word."},
         {t:"“Everybody understands the difference now, right?”", why:"Most people will nod, whatever they think."},
-        {t:"“Who can read the definition on page 9 aloud?”", why:"Reading aloud needs a voice, but no decision."},
+        {t:"“Who can read the definition on page 9 aloud?”", why:"The reader needs a voice, but doesn’t have to decide anything."},
         {
           t:"“Which two labels are in the wrong place?”",
           ok:true,
-          why:"People must check each label against what they know."
+          why:"People have to check each label against what they know."
         }
       ]
     },
@@ -2848,15 +2848,15 @@ ICA.addUnit({
       options:[
         {
           t:"It shows the group that the answer is wrong",
-          why:"If you ask it after right answers too, it doesn’t mean “wrong”."
+          why:"If you also ask this after right answers, people know that it doesn’t mean “wrong”."
         },
         {
           t:"Others can learn from the reason",
           ok:true,
           why:"A right answer can have a weak reason, and the group hears how someone thinks."
         },
-        {t:"It fills time until the lesson is over", why:"It costs time. The reason is worth it."},
-        {t:"It checks whether the learner was listening", why:"The answer has already shown more than that."}
+        {t:"It fills time until the lesson is over", why:"The question does cost time, but it’s worth it because you hear the reason."},
+        {t:"It checks whether the learner was listening", why:"The answer has already shown that the learner was listening."}
       ]
     },
     {
@@ -2871,16 +2871,16 @@ ICA.addUnit({
         },
         {
           t:"Cold calls help everyone, and fear is only an excuse",
-          why:"Interviewed students described real fear of being judged in public."
+          why:"In interviews, students described a real fear of being judged in public."
         },
         {
           t:"It can raise participation, and it can frighten people",
           ok:true,
-          why:"So the way you do it, and how you treat mistakes, matters."
+          why:"That’s why it matters how you call on people and how you treat mistakes."
         },
         {
           t:"The studies cancel each other out, so nothing can be learned",
-          why:"They looked at different things. Both help you to decide."
+          why:"The studies looked at different things, and both help you decide."
         }
       ]
     },
@@ -2901,11 +2901,11 @@ ICA.addUnit({
         },
         {
           t:"Ask the most experienced person to describe an unsafe ladder",
-          why:"Then she knows what one person knows."
+          why:"The trainer would only find out what one person knows."
         },
         {
           t:"Wait until the end of the day and look at who seems confident",
-          why:"Looking confident and being right are two things."
+          why:"Someone can look confident and still be wrong."
         }
       ]
     },
@@ -2915,9 +2915,9 @@ ICA.addUnit({
       level:1,
       q:"What’s the first step of *think, pair, share*?",
       options:[
-        {t:"Everybody thinks or writes alone", ok:true, why:"So both people bring something to the pair."},
-        {t:"Two people compare their ideas", why:"That’s the second step."},
-        {t:"A few pairs report to the whole group", why:"That’s the last step."},
+        {t:"Everybody thinks or writes alone", ok:true, why:"Then both people bring something to the pair."},
+        {t:"Two people compare their ideas", why:"Comparing ideas is the second step."},
+        {t:"A few pairs report to the whole group", why:"The report to the whole group is the last step."},
         {t:"The teacher gives the answer", why:"The answer can come at the end, if it’s needed."}
       ]
     },
@@ -2927,13 +2927,13 @@ ICA.addUnit({
       level:1,
       q:"What does an *own part* mean in a group task?",
       options:[
-        {t:"Everybody writes a complete report alone, without the others", why:"Then it isn’t group work any more."},
-        {t:"One person leads, and the others may help if they like", why:"That lets people disappear."},
-        {t:"Each person sits at a separate table until the end", why:"Where people sit isn’t the point."},
+        {t:"Everybody writes a complete report alone, without the others", why:"If everybody works alone, it isn’t group work anymore."},
+        {t:"One person leads, and the others may help if they like", why:"Some people could just disappear in the group."},
+        {t:"Each person sits at a separate table until the end", why:"It doesn’t matter where people sit."},
         {
           t:"Each person must know or do something that can be seen",
           ok:true,
-          why:"It keeps everyone in, and nobody can do it all."
+          why:"Everybody has to take part, and nobody can do it all."
         }
       ]
     },
@@ -2945,8 +2945,8 @@ ICA.addUnit({
       options:[
         {t:"Two groups of seven, with one conversation in each", why:"Five people in each group would mostly listen."},
         {t:"One conversation at the front, and the rest watch", why:"Two people speak, and twelve are the audience."},
-        {t:"Seven pairs, all talking at the same time", ok:true, why:"Everybody speaks about half of the time."},
-        {t:"Going around the room, one question each", why:"Each person speaks for a few seconds."}
+        {t:"Seven pairs, all talking at the same time", ok:true, why:"In a pair, everybody speaks about half of the time."},
+        {t:"Going around the room, one question each", why:"Each person would only speak for a few seconds."}
       ]
     },
     {
@@ -2957,15 +2957,15 @@ ICA.addUnit({
       options:[
         {
           t:"Give the groups more time, so that everybody will get a turn in the end",
-          why:"More time for an empty task makes it emptier."
+          why:"The groups don’t have a real task, so more time doesn’t help."
         },
         {
           t:"Threes plan one lunch; each holds one fact sheet",
           ok:true,
-          why:"There’s a result, and every person is needed."
+          why:"The group has to produce something, and every person is needed for it."
         },
-        {t:"Ask the groups to be quieter and more serious", why:"The noise wasn’t the problem. The task was."},
-        {t:"Put the best speaker in each group in charge", why:"Then the best speaker does the work."}
+        {t:"Ask the groups to be quieter and more serious", why:"The noise wasn’t the problem. The groups need a better task."},
+        {t:"Put the best speaker in each group in charge", why:"The best speaker would end up with all the work."}
       ]
     },
     {
@@ -2976,11 +2976,11 @@ ICA.addUnit({
       options:[
         {
           t:"Say nothing, because attention would embarrass a quiet person",
-          why:"That’s possible with some people. But the group would keep its old picture of who’s able."
+          why:"Some quiet people might be embarrassed. But if you say nothing, the group keeps its old picture of who’s able."
         },
         {
           t:"Tell everybody that this learner is now the smartest person here",
-          why:"It’s neither exact nor fair, and it only turns the ranking around."
+          why:"This isn’t exact or fair. It only changes who’s at the top of the ranking."
         },
         {
           t:"Make this learner the leader of every group from now on",
@@ -2989,7 +2989,7 @@ ICA.addUnit({
         {
           t:"Name exactly what the learner did, and why the group needs it",
           ok:true,
-          why:"True, exact and public: that gives the others a reason to listen."
+          why:"The praise is true, exact and public, so the others have a reason to listen."
         }
       ]
     },
@@ -3002,7 +3002,7 @@ ICA.addUnit({
         {
           t:"Groups help on average, but the design of the task matters",
           ok:true,
-          why:"That fits Kyndt’s review, Slavin’s two conditions and the mixed results for jigsaw."
+          why:"This fits Kyndt’s review, Slavin’s two conditions and the mixed results for jigsaw."
         },
         {
           t:"Any group work is better than any work alone, in every subject",
@@ -3014,7 +3014,7 @@ ICA.addUnit({
         },
         {
           t:"Groups help only when the teacher puts a strong student in each",
-          why:"The conditions were a shared goal and an own part, not a star in each group."
+          why:"The two conditions were a shared goal and an own part. A strong student in each group wasn’t one of them."
         }
       ]
     },
@@ -3024,10 +3024,10 @@ ICA.addUnit({
       level:1,
       q:"What does *type and hold* mean?",
       options:[
-        {t:"Holding a key down until the poll closes", why:"It’s about the chat."},
-        {t:"Typing notes while the teacher holds a talk", why:"That’s taking notes."},
-        {t:"Everybody writes, and all send at the same moment", ok:true, why:"So nobody copies the first answer."},
-        {t:"Keeping your question until the last five minutes of the call", why:"Then it may be too late."}
+        {t:"Holding a key down until the poll closes", why:"“Type and hold” is about writing in the chat, not about a poll."},
+        {t:"Typing notes while the teacher holds a talk", why:"This is just taking notes."},
+        {t:"Everybody writes, and all send at the same moment", ok:true, why:"Nobody can copy the first answer, because they all appear together."},
+        {t:"Keeping your question until the last five minutes of the call", why:"At the end of the call, it may be too late for your question."}
       ]
     },
     {
@@ -3036,10 +3036,10 @@ ICA.addUnit({
       level:1,
       q:"Which size works best for most breakout rooms?",
       options:[
-        {t:"Two or three people", ok:true, why:"Everybody is needed, and nobody can wait for the others."},
+        {t:"Two or three people", ok:true, why:"In a small room, everybody is needed, and nobody can wait for the others."},
         {t:"Six to eight people", why:"Most of them will listen or wait."},
-        {t:"One person", why:"Then it’s individual work."},
-        {t:"Half of the group in each room", why:"That’s a second big call without a teacher."}
+        {t:"One person", why:"If people are alone, it’s individual work."},
+        {t:"Half of the group in each room", why:"This would be like a second big call, but without a teacher."}
       ]
     },
     {
@@ -3048,16 +3048,16 @@ ICA.addUnit({
       level:2,
       q:"A trainer explains a form for thirty minutes on a call, and at the end asks for questions. What’s the best change?",
       options:[
-        {t:"Speak more slowly and use larger slides", why:"It may be easier to read, but people still only listen."},
-        {t:"Record the call, so that people can watch it again", why:"It’s the same half hour, twice."},
+        {t:"Speak more slowly and use larger slides", why:"It may be easier to read, but people are still only listening."},
+        {t:"Record the call, so that people can watch it again", why:"People would get the same half hour twice."},
         {
           t:"Ask everybody to turn on the camera to show attention",
-          why:"A face can be polite and lost at the same time."
+          why:"Someone can look polite and be lost at the same time."
         },
         {
           t:"Explain one part, let all fill it in, and then go on",
           ok:true,
-          why:"People act after each new thing, and you see where they get stuck."
+          why:"People do something after each new part, and you see where they get stuck."
         }
       ]
     },
@@ -3067,14 +3067,14 @@ ICA.addUnit({
       level:2,
       q:"Breakout rooms open, and most people ask each other what to do. What should you change first next time?",
       options:[
-        {t:"Make the rooms bigger, so that someone will know", why:"More people who don’t know won’t help."},
+        {t:"Make the rooms bigger, so that someone will know", why:"If you add more people who don’t know the task, that won’t help."},
         {
           t:"Put the task in the chat before the rooms open",
           ok:true,
-          why:"People can read it again when your screen is gone."
+          why:"People can read the task again when they no longer see your screen."
         },
-        {t:"Give the rooms more time to find out", why:"The time isn’t the problem."},
-        {t:"Explain the task twice as fast, and send people off sooner", why:"That makes it worse."}
+        {t:"Give the rooms more time to find out", why:"Time isn’t the problem. People don’t know what to do."},
+        {t:"Explain the task twice as fast, and send people off sooner", why:"People would understand the task even less."}
       ]
     },
     {
@@ -3085,13 +3085,13 @@ ICA.addUnit({
       options:[
         {
           t:"Any video call helps students as much as a school does",
-          why:"It didn’t compare the calls with school. They were extra lessons."
+          why:"The study didn’t compare the calls with school. They were extra lessons."
         },
-        {t:"Children learn more on a screen than with a person", why:"There was a person: a trained teacher."},
+        {t:"Children learn more on a screen than with a person", why:"There was a person on the screen: a trained teacher."},
         {
           t:"Trained teachers with pairs, several times a week, helped",
           ok:true,
-          why:"The result belongs to this design, not to video calls in general."
+          why:"The result is about this kind of program and not about video calls in general."
         },
         {
           t:"Online lessons only work for families with good computers",
@@ -3105,14 +3105,14 @@ ICA.addUnit({
       level:3,
       q:"One learner lip-reads, one shares a small room with three children, and one pays for data by the megabyte. Which rule about cameras is fairest?",
       options:[
-        {t:"Cameras on for everybody during the whole lesson", why:"It’s hard for two of the three."},
+        {t:"Cameras on for everybody during the whole lesson", why:"This rule is hard for two of the three."},
         {
           t:"Whoever speaks turns the camera on, if possible",
           ok:true,
-          why:"The lip-reader sees the speaker, and nobody has to show a home all evening."
+          why:"The lip-reader can see the speaker, and nobody has to show their home all evening."
         },
-        {t:"Cameras off for everybody, so that all are treated the same", why:"Then the lip-reader can’t follow."},
-        {t:"Everybody decides alone, and nobody talks about it", why:"Then the lip-reader’s need stays invisible."}
+        {t:"Cameras off for everybody, so that all are treated the same", why:"With all cameras off, the lip-reader can’t follow."},
+        {t:"Everybody decides alone, and nobody talks about it", why:"If nobody talks about it, nobody knows what the lip-reader needs."}
       ]
     },
     {
@@ -3121,10 +3121,10 @@ ICA.addUnit({
       level:1,
       q:"When a lesson falls apart, what should you hold on to?",
       options:[
-        {t:"The order of the activities", why:"The order can change."},
-        {t:"The goal", ok:true, why:"It tells you which changes make sense."},
-        {t:"The slides that you prepared", why:"They’re a tool, and you can do without them."},
-        {t:"The time that you gave to each part", why:"Times are guesses."}
+        {t:"The order of the activities", why:"You can change the order."},
+        {t:"The goal", ok:true, why:"The goal tells you which changes make sense."},
+        {t:"The slides that you prepared", why:"The slides are only a tool, and you can teach without them."},
+        {t:"The time that you gave to each part", why:"You only guessed how long each part would take."}
       ]
     },
     {
@@ -3134,13 +3134,13 @@ ICA.addUnit({
       q:"What’s a *pocket task*?",
       options:[
         {t:"A task about money and prices", why:"The name has nothing to do with money."},
-        {t:"Homework that fits on a small card", why:"It’s done in the lesson."},
+        {t:"Homework that fits on a small card", why:"People do a pocket task in the lesson, not at home."},
         {
           t:"A task that needs no materials and fits many topics",
           ok:true,
           why:"You can use it when the power goes, or when a part ends early."
         },
-        {t:"A test that people can take on their phones at any time", why:"It needs no phone at all."}
+        {t:"A test that people can take on their phones at any time", why:"People don’t need a phone for a pocket task."}
       ]
     },
     {
@@ -3151,9 +3151,9 @@ ICA.addUnit({
       options:[
         {
           t:"All ten were careless today",
-          why:"It’s possible, but unlikely that ten people are careless in the same way."
+          why:"It’s possible, but ten people probably aren’t all careless in the same way."
         },
-        {t:"The group is too weak for this job", why:"One shared mistake doesn’t show that."},
+        {t:"The group is too weak for this job", why:"One mistake that they all make doesn’t show that the group is weak."},
         {
           t:"Ten people copied from the strongest one",
           why:"That could happen, but look first at what they all heard."
@@ -3161,7 +3161,7 @@ ICA.addUnit({
         {
           t:"Something in the teaching was unclear",
           ok:true,
-          why:"They all had the same explanation. Look there first."
+          why:"All ten heard the same explanation, so check that first."
         }
       ]
     },
@@ -3174,14 +3174,14 @@ ICA.addUnit({
         {
           t:"Return to what most can do, and take a smaller step",
           ok:true,
-          why:"The gap is behind you, so go and get the group there."
+          why:"The group is missing something from before, so go back and help them from there."
         },
         {
           t:"Let the three explain it to the other seventeen",
-          why:"That’s a lot to ask of three people. It fits better when half the group knows."
+          why:"This is a lot to ask of three people. It works better when half of the group knows."
         },
-        {t:"Go on, and hope that the next part makes it clearer", why:"The next part probably needs this one."},
-        {t:"Say the same explanation again, a little more slowly", why:"It didn’t work the first time."}
+        {t:"Go on, and hope that the next part makes it clearer", why:"People probably need this part to understand the next one."},
+        {t:"Say the same explanation again, a little more slowly", why:"This explanation didn’t work the first time."}
       ]
     },
     {
@@ -3190,16 +3190,16 @@ ICA.addUnit({
       level:3,
       q:"A teacher sees yawns and decides to explain the topic again from the beginning. What was skipped?",
       options:[
-        {t:"A joke to wake people up", why:"It might be pleasant, but it wouldn’t show what the problem is."},
+        {t:"A joke to wake people up", why:"A joke might be nice, but it wouldn’t show what the problem is."},
         {
           t:"A check: are people lost, or only tired?",
           ok:true,
           why:"If they’re tired, a second explanation makes it worse."
         },
-        {t:"A warning that the test will be hard", why:"Pressure doesn’t cure tiredness, or a gap."},
+        {t:"A warning that the test will be hard", why:"Pressure doesn’t help people who are tired or who have missed something."},
         {
           t:"Permission from the group to go back to the beginning",
-          why:"It’s polite to say it, but first you need to know if it’s needed."
+          why:"It’s polite to tell the group, but first you need to know whether they need it."
         }
       ]
     },
@@ -3211,16 +3211,16 @@ ICA.addUnit({
       options:[
         {
           t:"“It was a disaster. I should have prepared everything much better.”",
-          why:"It’s a feeling. What exactly would be better?"
+          why:"This is only a feeling. What exactly would be better?"
         },
         {
           t:"“The group was in a bad mood, so nothing could be done.”",
-          why:"It’s a guess about people, and it changes nothing."
+          why:"This is a guess about people, and it doesn’t change anything."
         },
         {
           t:"“Half didn’t know where to write. Next time: show a filled-in line.”",
           ok:true,
-          why:"It has something seen, and one change."
+          why:"The teacher wrote down something they saw, and one change."
         },
         {
           t:"“Next time: new topic, new room, new tasks, new groups.”",
@@ -3236,10 +3236,10 @@ ICA.addUnit({
       level:1,
       q:"Which sentence *points ahead* best at the start of a first-aid evening?",
       options:[
-        {t:"“Tonight we’ll look at chapter four.”", why:"It names a chapter, and not what people can do afterward."},
+        {t:"“Tonight we’ll look at chapter four.”", why:"The sentence names a chapter, but not what people will be able to do afterward."},
         {
           t:"“First aid is a very important subject for everybody in this town.”",
-          why:"That’s true, and it says nothing about tonight."
+          why:"That’s true, but it says nothing about tonight."
         },
         {
           t:"“By nine, you’ll be able to put someone in a safe position.”",
@@ -3248,7 +3248,7 @@ ICA.addUnit({
         },
         {
           t:"“I hope that you’ll all pay attention this time.”",
-          why:"It asks for something, but it doesn’t say what for."
+          why:"The speaker asks for attention but doesn’t say what it’s for."
         }
       ]
     },
@@ -3260,15 +3260,15 @@ ICA.addUnit({
       options:[
         {
           t:"A film that begins as soon as the first five people are in their seats",
-          why:"Latecomers miss the beginning."
+          why:"Latecomers would miss the beginning of the film."
         },
         {
           t:"“Write the three steps from last time. Then compare.”",
           ok:true,
           why:"People can join at any moment and work alone."
         },
-        {t:"A game that needs exactly twenty players", why:"Nobody can begin until all are there."},
-        {t:"The new rule for the fire exit, explained once", why:"The late ones would miss something important."}
+        {t:"A game that needs exactly twenty players", why:"Nobody can begin until all twenty are there."},
+        {t:"The new rule for the fire exit, explained once", why:"The people who come late would miss something important."}
       ]
     },
     {
@@ -3277,10 +3277,10 @@ ICA.addUnit({
       level:1,
       q:"What should happen to help after a learner succeeds?",
       options:[
-        {t:"It stays the same until the end of the course", why:"Then nobody learns to work without it."},
-        {t:"It gets bigger, as a reward", why:"Help isn’t a prize."},
-        {t:"It stops completely, for everybody at once", why:"That’s sudden, and people differ."},
-        {t:"It gets a little smaller", ok:true, why:"The learner takes over a bit more."}
+        {t:"It stays the same until the end of the course", why:"If the help stays the same, nobody learns to work without it."},
+        {t:"It gets bigger, as a reward", why:"You don’t give help as a prize."},
+        {t:"It stops completely, for everybody at once", why:"This is too sudden, and people don’t all learn at the same speed."},
+        {t:"It gets a little smaller", ok:true, why:"The learner can do a bit more alone each time."}
       ]
     },
     {
@@ -3292,13 +3292,13 @@ ICA.addUnit({
         {
           t:"Close the lid without the filter, if it’s safe",
           ok:true,
-          why:"The missing step becomes visible, and the learner can correct it."
+          why:"Now the learner can see that a step is missing and correct it."
         },
         {t:"Put in the filter quietly, and close the lid", why:"The learner won’t notice that something was missing."},
-        {t:"Stop, and go back to the silent demonstration", why:"One gap doesn’t need a new start."},
+        {t:"Stop, and go back to the silent demonstration", why:"The learner forgot only one step, so you don’t need to start again."},
         {
           t:"Give the machine to somebody who knows it better",
-          why:"The learner loses the chance to find the mistake."
+          why:"The learner would lose the chance to find the mistake."
         }
       ]
     },
@@ -3308,10 +3308,10 @@ ICA.addUnit({
       level:1,
       q:"What’s the *second wait*?",
       options:[
-        {t:"Waiting for the second person who raises a hand", why:"It’s about time, not about hands."},
-        {t:"Asking the same question again a minute later", why:"That’s repeating."},
-        {t:"The pause after somebody has answered", ok:true, why:"The speaker or others can add something."},
-        {t:"The break between two lessons", why:"It’s a few seconds inside a talk."}
+        {t:"Waiting for the second person who raises a hand", why:"The second wait is about time, not about hands."},
+        {t:"Asking the same question again a minute later", why:"If you ask again, you’re only repeating the question."},
+        {t:"The pause after somebody has answered", ok:true, why:"In this pause, the speaker or others can add something."},
+        {t:"The break between two lessons", why:"The second wait only takes a few seconds, in the middle of a talk."}
       ]
     },
     {
@@ -3324,13 +3324,13 @@ ICA.addUnit({
         {
           t:"Two minutes to write, a talk with a neighbor, then two names",
           ok:true,
-          why:"Time and a partner come first, and people know that names will follow."
+          why:"People get time and a partner first, and they know that names will follow."
         },
         {
           t:"Point at someone and ask at once, so that nobody has time to get nervous",
-          why:"It’s fast, and for a shy group it’s frightening."
+          why:"This is fast, but it’s frightening for a shy group."
         },
-        {t:"Leave the question out, because the group is shy", why:"Then nobody gets to think about it."}
+        {t:"Leave the question out, because the group is shy", why:"If you leave the question out, nobody gets to think about it."}
       ]
     },
     {
@@ -3339,8 +3339,8 @@ ICA.addUnit({
       level:2,
       q:"Which group task gives each of three people an own part?",
       options:[
-        {t:"“Discuss what makes a good neighbor.”", why:"One could talk while two listen."},
-        {t:"“Make a poster about water. Be creative!”", why:"One person may do all of it."},
+        {t:"“Discuss what makes a good neighbor.”", why:"One person could talk while the other two listen."},
+        {t:"“Make a poster about water. Be creative!”", why:"One person might do all of it."},
         {
           t:"“Read this page together, and then answer the five questions below it.”",
           why:"The fastest reader will answer them."
@@ -3348,7 +3348,7 @@ ICA.addUnit({
         {
           t:"“Each of you has one bus schedule. Find the fastest trip.”",
           ok:true,
-          why:"The answer needs all three schedules."
+          why:"The group can only find the answer if they have all three schedules."
         }
       ]
     },
@@ -3361,14 +3361,14 @@ ICA.addUnit({
         {
           t:"Learners may pass on mistakes, and study results vary",
           ok:true,
-          why:"So check the parts first, and don’t expect too much."
+          why:"Check first that people understand their parts, and don’t expect too much."
         },
         {
           t:"It was developed long ago, and old methods don’t work with adults",
-          why:"Age says nothing about whether a method works."
+          why:"A method can be old and still work."
         },
-        {t:"Learners never enjoy talking to each other", why:"Many do. The question is what they learn."},
-        {t:"It needs expensive materials and special rooms", why:"Paper and a little space are enough."}
+        {t:"Learners never enjoy talking to each other", why:"Many learners do enjoy it. The question is what they learn."},
+        {t:"It needs expensive materials and special rooms", why:"You only need paper and a little space."}
       ]
     },
     {
@@ -3377,10 +3377,10 @@ ICA.addUnit({
       level:1,
       q:"Which of these needs live time the most?",
       options:[
-        {t:"Reading the rules of the course", why:"People can read alone."},
-        {t:"Watching a recorded demonstration again", why:"A recording is better for that."},
-        {t:"Practicing a phone call with a partner", ok:true, why:"Somebody has to answer."},
-        {t:"Copying a list of addresses", why:"It needs no company."}
+        {t:"Reading the rules of the course", why:"People can read the rules alone."},
+        {t:"Watching a recorded demonstration again", why:"People can watch a recording alone, and stop and repeat it."},
+        {t:"Practicing a phone call with a partner", ok:true, why:"Somebody has to answer the call."},
+        {t:"Copying a list of addresses", why:"People can copy a list alone."}
       ]
     },
     {
@@ -3389,10 +3389,10 @@ ICA.addUnit({
       level:2,
       q:"The teacher’s connection breaks in the middle of a live lesson. What helps the group most?",
       options:[
-        {t:"A plan they know: wait five minutes, then do task 3", ok:true, why:"They can go on without the teacher."},
-        {t:"A message the next day with a long apology from the teacher", why:"It’s polite, but the hour is gone."},
-        {t:"A better camera", why:"The connection was the problem."},
-        {t:"A rule that nobody may leave the call", why:"Then they sit there and wait."}
+        {t:"A plan they know: wait five minutes, then do task 3", ok:true, why:"People can go on without the teacher."},
+        {t:"A message the next day with a long apology from the teacher", why:"The message is polite, but the hour is already gone."},
+        {t:"A better camera", why:"The camera wasn’t the problem. The connection was."},
+        {t:"A rule that nobody may leave the call", why:"People would just sit there and wait."}
       ]
     },
     {
@@ -3405,12 +3405,12 @@ ICA.addUnit({
         {t:"Repeat the whole lesson from the first minute", why:"Half of the people don’t need that."},
         {
           t:"Stop, and send the weaker half home with extra reading",
-          why:"It doesn’t solve the problem, and it hurts."
+          why:"This hurts people, and it doesn’t solve the problem."
         },
         {
           t:"Pair people up to explain, and then give a new example",
           ok:true,
-          why:"The knowledge is in the room, and the new example shows whether it has spread."
+          why:"Half of the group can explain it to the others, and the new example shows whether that worked."
         }
       ]
     },
@@ -3420,13 +3420,13 @@ ICA.addUnit({
       level:3,
       q:"A teacher drops half of the plan and reaches the goal with most of the group. How should we judge the lesson?",
       options:[
-        {t:"As a failure, because the plan wasn’t followed", why:"The plan was only a way to the goal."},
-        {t:"As a success: the goal was kept, and the way was changed", ok:true, why:"That’s what a plan is for."},
+        {t:"As a failure, because the plan wasn’t followed", why:"The plan was only a way to reach the goal."},
+        {t:"As a success: the goal was kept, and the way was changed", ok:true, why:"A plan should help you reach the goal, and you can change it on the way."},
         {
           t:"As luck, because good lessons can’t be changed halfway",
           why:"Teachers change lessons all the time, for good reasons."
         },
-        {t:"As a reason to stop planning in the future", why:"The clear goal came from planning."}
+        {t:"As a reason to stop planning in the future", why:"The teacher had a clear goal because of the planning."}
       ]
     }
   ]

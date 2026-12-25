@@ -121,53 +121,53 @@ ICA.addUnit({
     ],
    try:[
       {id:"t2u11-l1-x1", type:"sort", after:0, q:"Ana is writing steps for a program. Which instructions are precise enough for a computer to follow?", buckets:["Precise enough", "Too vague"], items:[
-          {t:"Repeat 10 times: add 1 to `count`", b:0, why:"A fixed number of repeats and an exact action: nothing to guess."},
-          {t:"Keep going until it looks finished", b:1, why:"“Looks finished” needs human judgment. Say what finished means, such as “until the list is empty”."},
-          {t:"If the total is over 100, print “Too high”", b:0, why:"A yes-or-no test with an exact number and an exact action."},
-          {t:"Choose a good name for the file", b:1, why:"“Good” isn’t defined. A precise version: “name it with today’s date, such as 2026-11-20.txt”."},
-          {t:"Add up all the numbers in the list", b:0, why:"Exact and finite: there’s one right answer, and Python’s `sum()` does it."},
-          {t:"Sort the photos sensibly", b:1, why:"Sensibly by what: date, name, size? A computer needs the rule spelled out."}
+          {t:"Repeat 10 times: add 1 to `count`", b:0, why:"The computer knows how many times to repeat and what to do each time, so it doesn’t have to guess."},
+          {t:"Keep going until it looks finished", b:1, why:"Only a person can judge whether something “looks finished”. Say what finished means, such as “until the list is empty”."},
+          {t:"If the total is over 100, print “Too high”", b:0, why:"The test has a yes-or-no answer and a clear number, and the step says what to print."},
+          {t:"Choose a good name for the file", b:1, why:"A computer doesn’t know what a “good” name is. You could write “name it with today’s date, such as 2026-11-20.txt”."},
+          {t:"Add up all the numbers in the list", b:0, why:"The list has an end and there’s only one right total. Python’s `sum()` can do this."},
+          {t:"Sort the photos sensibly", b:1, why:"“Sensibly” could mean by date, by name or by size. A computer needs you to spell out the rule."}
         ]},
       {id:"t2u11-l1-x2", type:"order", after:1, q:"Mei wants a program that lists which of her plants need water today. Put the decomposed steps in a sensible order.", items:[
-          {t:"Store each plant with the date it was last watered and how many days it can go without", why:"First you need the data the rest of the steps work on."},
-          {t:"For each plant, work out how many days have passed since that stored date", why:"A loop over the plants. It needs the stored dates, so it can only come after the first step."},
-          {t:"If that’s more than the plant’s limit, add it to a “needs water” list", why:"The decision happens inside the loop, once per plant."},
-          {t:"Print the “needs water” list", why:"Output comes last, once the loop has checked every plant."}
+          {t:"Store each plant with the date it was last watered and how many days it can go without", why:"All the other steps use this data, so you have to store it first."},
+          {t:"For each plant, work out how many days have passed since that stored date", why:"This step is a loop over the plants. It uses the stored dates, so it has to come after the first step."},
+          {t:"If that’s more than the plant’s limit, add it to a “needs water” list", why:"The program makes this decision inside the loop, once for each plant."},
+          {t:"Print the “needs water” list", why:"Print the list last, when the loop has checked every plant."}
         ]},
       {id:"t2u11-l1-x3", type:"match", after:3, q:"Match each flowchart shape with what it means.", pairs:[
-          ["Rounded box", "Start or end", "Every flowchart begins and ends with one."],
-          ["Diamond", "A yes-or-no question", "Two arrows leave it, one for yes and one for no. In code, it’s an `if` or a loop condition."],
-          ["Parallelogram", "Input or output", "Getting data in (like `input()`) or showing it (like `print()`)."],
-          ["Rectangle", "A step that does something", "A calculation or an assignment, such as `biggest = n`."],
-          ["An arrow pointing back up", "A loop", "The flow returns to an earlier step and repeats."]
+          ["Rounded box", "Start or end", "Every flowchart begins and ends with a rounded box."],
+          ["Diamond", "A yes-or-no question", "Two arrows leave a diamond, one for yes and one for no. In code, it’s an `if` or a loop condition."],
+          ["Parallelogram", "Input or output", "A parallelogram shows data coming in (like `input()`) or going out (like `print()`)."],
+          ["Rectangle", "A step that does something", "Rectangles hold calculations and assignments, such as `biggest = n`."],
+          ["An arrow pointing back up", "A loop", "The arrow takes you back to an earlier step, so the steps in between are repeated."]
         ]},
       {id:"t2u11-l1-x7", type:"mcq", after:3, q:"In a flowchart, the arrow from the last box leads back up to a diamond that asks “More rows?”. What does this become in Python?", options:[
-          {t:"An `if` with no `else`", why:"An `if` runs its block at most once. An arrow that goes back to repeat a question is a loop."},
-          {t:"A loop, such as `for row in rows:` or a `while` loop", ok:true, why:"Right. Going back to ask again is what loops do. The diamond is the loop’s condition: carry on while there are more rows."},
-          {t:"The end of the program", why:"The end is a rounded box with no arrow leaving it. This arrow keeps the flow going."},
-          {t:"An error, because arrows should only point down", why:"Arrows can point anywhere. Pointing back up is the standard way to draw repetition."}
+          {t:"An `if` with no `else`", why:"An `if` runs its block once at most. Here the arrow goes back and the question is asked again, so the block can run many times."},
+          {t:"A loop, such as `for row in rows:` or a `while` loop", ok:true, why:"A loop goes back and asks its question again. The diamond is the loop’s condition: the program carries on while there are more rows."},
+          {t:"The end of the program", why:"The end is a rounded box with no arrow leaving it. This arrow leads back to the diamond, so the program keeps going."},
+          {t:"An error, because arrows should only point down", why:"Arrows can point in any direction. An arrow pointing back up is the standard way to draw repetition."}
         ]},
       {id:"t2u11-l1-x4", type:"number", after:4, q:"Trace this by hand. What does it print?\n\n`def count_over(values, limit):`\n`    count = 0`\n`    for v in values:`\n`        if v > limit:`\n`            count += 1`\n`    return count`\n\n`print(count_over([12, 30, 18, 30, 45], 18))`", answer:3, tol:0, unit:"", why:"Check each value against 18 with `>`: 12 no, 30 yes (1), 18 no (18 is not *more* than 18), 30 yes (2), 45 yes (3). It prints **3**.", wrongs:[
-          {v:4, tol:0, why:"That counts 18 too, as if the test were `>=`. `>` means strictly greater, so 18 doesn’t count."},
-          {v:5, tol:0, why:"That counts every value. Only values that pass the `if` add 1."},
-          {v:2, tol:0, why:"The two 30s each count separately; the loop visits every item, repeats included. Did you skip one 30, or the 45?"}
+          {v:4, tol:0, why:"You counted 18 too, as if the test were `>=`. The sign `>` means strictly greater, so 18 doesn’t count."},
+          {v:5, tol:0, why:"You counted every value. Only the values that pass the `if` add 1."},
+          {v:2, tol:0, why:"Did you skip one 30, or the 45? The loop visits every item, so each 30 counts separately."}
         ]},
       {id:"t2u11-l1-x5", type:"spot", after:5, q:"Tomás wrote pseudocode to find the **cheapest** price in a list of prices (all above 0). Tap every line with a bug.", ask:"a bug", mono:true, parts:[
           {t:"SET cheapest TO 0", flag:true, why:"Starting at 0 is a bug. Once the test is fixed to `<`, no price is below 0, so the answer would always be 0. Start with the first price instead."},
           "\n",
-          {t:"FOR EACH price p IN prices", flag:false, why:"Fine: the loop must look at every price."},
+          {t:"FOR EACH price p IN prices", flag:false, why:"This line is fine, because the loop has to look at every price."},
           "\n    ",
-          {t:"IF p > cheapest THEN", flag:true, why:"This keeps the bigger price, so it finds the most expensive. For the cheapest, test `p < cheapest`."},
+          {t:"IF p > cheapest THEN", flag:true, why:"This test keeps the bigger price, so it finds the most expensive one. To find the cheapest, test `p < cheapest`."},
           "\n        ",
-          {t:"SET cheapest TO p", flag:false, why:"Fine: when a cheaper price turns up, remember it."},
+          {t:"SET cheapest TO p", flag:false, why:"This line is fine. When a cheaper price turns up, the program has to remember it."},
           "\n",
-          {t:"RETURN cheapest", flag:false, why:"Fine: after the loop, hand back the answer. It’s outside the loop, so every price gets checked first."}
+          {t:"RETURN cheapest", flag:false, why:"This line is fine. It comes after the loop, so every price is checked before the answer is returned."}
         ]},
       {id:"t2u11-l1-x6", type:"mcq", after:5, q:"Kenji wrote `average(numbers)`, which returns `sum(numbers) / len(numbers)`. He tested it with `[2, 4, 6]` and got 4.0. Which extra test is **most** likely to reveal a problem?", options:[
-          {t:"An empty list, `[]`", ok:true, why:"Right. `len([])` is 0, so the function divides by zero and stops with `ZeroDivisionError`. The plan needs to say what an empty list should give."},
-          {t:"`[10, 20, 30]`", why:"Another friendly list like the first. It will pass, and tell him almost nothing new."},
-          {t:"`[2, 4, 6]` again, to be sure", why:"Running the same input again gives the same answer. Tests need *different* inputs, especially the edges."},
-          {t:"A list of five different positive whole numbers", why:"Still a typical, friendly case. Edge cases are the empty, single, negative or extreme ones."}
+          {t:"An empty list, `[]`", ok:true, why:"`len([])` is 0, so the function divides by zero and stops with a `ZeroDivisionError`. Kenji’s plan needs to say what an empty list should give."},
+          {t:"`[10, 20, 30]`", why:"This list is a lot like the first one. It will pass, and Kenji will learn almost nothing new."},
+          {t:"`[2, 4, 6]` again, to be sure", why:"The same input gives the same answer every time. Kenji needs *different* inputs, especially edge cases."},
+          {t:"A list of five different positive whole numbers", why:"Five positive whole numbers are still a typical, easy case. Edge cases are lists that are empty or have a single item, or numbers that are negative or extreme."}
         ]},
       {id:"t2u11-l1-x8", type:"explain", after:5, q:"A “find the largest number” function starts with `biggest = 0`, then checks each number. Explain why it gives the wrong answer for `[-5, -2, -8]`, how to fix the plan, and how testing could have caught it.", hint:"What does starting at 0 assume about the numbers?", model:"Starting at 0 assumes that at least one number in the list is bigger than 0. With `[-5, -2, -8]`, no number beats 0. So the function returns 0, which isn’t even in the list. The right answer is -2. The bug is in the plan, not the Python. The fix is to start with the first item, `biggest = numbers[0]`. This assumes nothing about the values. It also shows why an algorithm must be tested on edge cases, not just a friendly example. Test all negatives, a single item, ties, and an empty list. For an empty list, you must decide what should happen.", points:["Says starting at 0 assumes some number is bigger than 0", "Says the function returns 0 for all-negative lists", "Fixes it by starting with the first item", "Says to test edge cases such as negatives, one item or an empty list"]}
     ],
@@ -294,58 +294,58 @@ ICA.addUnit({
         ]}
     ],
    try:[
-      {id:"t2u11-l2-x1", type:"number", after:1, q:"A club’s list of 250 member names is in no particular order. Fatima uses linear search to look for a name that **isn’t** in the list. How many names does it check before it can say “not found”?", answer:250, tol:0, unit:"names", why:"To be sure a name isn’t there, linear search must check **every** item: all **250**. That’s its worst case.", wrongs:[
-          {v:125, tol:0, why:"That’s the average for a name that *is* there. A missing name can only be ruled out by checking everything."},
-          {v:8, tol:0, why:"That’s roughly what binary search would need, but the list isn’t sorted, so binary search can’t be used."},
-          {v:249, tol:0, why:"Close, but the last name has to be checked too: it might be the one."}
+      {id:"t2u11-l2-x1", type:"number", after:1, q:"A club’s list of 250 member names is in no particular order. Fatima uses linear search to look for a name that **isn’t** in the list. How many names does it check before it can say “not found”?", answer:250, tol:0, unit:"names", why:"To be sure a name isn’t there, linear search must check **every** item, so it checks all **250**. This is its worst case.", wrongs:[
+          {v:125, tol:0, why:"125 is the average for a name that *is* there. To rule out a missing name, the search has to check everything."},
+          {v:8, tol:0, why:"Binary search would need roughly 8 checks, but it can’t be used here because the list isn’t sorted."},
+          {v:249, tol:0, why:"You’re very close, but the last name has to be checked too. It might be the one she’s looking for."}
         ]},
       {id:"t2u11-l2-x2", type:"sort", after:2, q:"Can binary search be used **directly** for each search, without sorting first?", buckets:["Yes: the data is sorted by what we search for", "No"], items:[
-          {t:"Finding a word in a dictionary’s alphabetical word list", b:0, why:"Sorted alphabetically, and we search by the word itself."},
-          {t:"Finding a score of 75 in a list of exam scores sorted from low to high", b:0, why:"Sorted by score, and we search for a score."},
-          {t:"Finding a receipt for 12.50 in receipts stored in the order they arrived", b:1, why:"Arrival order isn’t sorted by amount, so one look can’t rule out half."},
+          {t:"Finding a word in a dictionary’s alphabetical word list", b:0, why:"The words are in alphabetical order, and we search by the word itself."},
+          {t:"Finding a score of 75 in a list of exam scores sorted from low to high", b:0, why:"The list is sorted by score, and a score is what we’re looking for."},
+          {t:"Finding a receipt for 12.50 in receipts stored in the order they arrived", b:1, why:"The receipts are in order of arrival, not amount, so looking at one of them can’t rule out half of the rest."},
           {t:"Finding who owns the number 555 0199 in contacts sorted by name", b:1, why:"The list is sorted by name, but we’re searching by phone number. Binary search needs the data sorted by the thing you’re looking for."},
-          {t:"Finding a date in a list of dates sorted from oldest to newest", b:0, why:"Dates in order can be compared and halved just like numbers."},
-          {t:"Finding a song in a shuffled playlist", b:1, why:"Shuffled means no order at all. Use linear search."}
+          {t:"Finding a date in a list of dates sorted from oldest to newest", b:0, why:"Dates in order can be compared and halved in the same way as numbers."},
+          {t:"Finding a song in a shuffled playlist", b:1, why:"A shuffled playlist isn’t in any order, so you need linear search."}
         ]},
       {id:"t2u11-l2-x3", type:"order", after:3, q:"Put one round of binary search in order.", items:[
-          {t:"Work out the middle position: `mid = (low + high) // 2`", why:"Every round starts by finding the middle of what’s left."},
-          {t:"Compare the item at `mid` with the target", why:"One check decides what happens next."},
-          {t:"If it’s equal, return `mid`", why:"Found: stop straight away."},
-          {t:"Otherwise move `low` to `mid + 1` or `high` to `mid - 1`", why:"Throw away the half (and the middle) that can’t contain the target."},
-          {t:"Repeat while `low <= high`; if they cross, return `None`", why:"When no positions are left, the target isn’t there."}
+          {t:"Work out the middle position: `mid = (low + high) // 2`", why:"Every round starts by finding the middle of the part that’s left."},
+          {t:"Compare the item at `mid` with the target", why:"This one comparison decides what happens next."},
+          {t:"If it’s equal, return `mid`", why:"The target has been found, so the search can stop right away."},
+          {t:"Otherwise move `low` to `mid + 1` or `high` to `mid - 1`", why:"The target can’t be in that half, or at the middle, so the search drops both."},
+          {t:"Repeat while `low <= high`; if they cross, return `None`", why:"When `low` and `high` cross, there are no positions left to check, so the target isn’t in the list."}
         ]},
       {id:"t2u11-l2-x6", type:"mcq", after:3, q:"Using the 16 sorted ages from the lesson (3, 8, 12, 15, 21, 27, 34, 40, 46, 52, 58, 63, 70, 77, 85, 91), which numbers does binary search check, in order, when looking for **52**?", options:[
-          {t:"40, 46, 52", why:"After 40 it doesn’t step to the next item: it jumps to the middle of what’s left (positions 8 to 15), which is 63."},
-          {t:"40, 63, 52", ok:true, why:"Right. mid = 7 (40): too small, so low = 8. mid = 11 (63): too big, so high = 10. mid = 9 (52): found, in 3 checks."},
+          {t:"40, 46, 52", why:"After 40, binary search doesn’t step to the next item. It jumps to the middle of what’s left (positions 8 to 15), which is 63."},
+          {t:"40, 63, 52", ok:true, why:"First, mid = 7 (40) is too small, so low = 8. Then mid = 11 (63) is too big, so high = 10. Then mid = 9 (52) is the target, found in 3 checks."},
           {t:"46, 52", why:"The first check is always the middle of the whole list, position 7, which holds 40."},
-          {t:"3, 8, 12, 15, 21, 27, 34, 40, 46, 52", why:"That’s linear search, which checks one item after another from the start."}
+          {t:"3, 8, 12, 15, 21, 27, 34, 40, 46, 52", why:"Checking one item after another from the start is linear search."}
         ]},
       {id:"t2u11-l2-x5", type:"spot", after:3, q:"Dmitri wrote this binary search. Tap every line with a bug.", ask:"a bug", mono:true, parts:[
-          {t:"low = 0", flag:false, why:"Fine: the first position."},
+          {t:"low = 0", flag:false, why:"This line is fine. The search starts with `low` at the first position."},
           "\n",
-          {t:"high = len(items) - 1", flag:false, why:"Fine: the last position is one less than the length."},
+          {t:"high = len(items) - 1", flag:false, why:"This line is fine. Positions start at 0, so the last one is one less than the length."},
           "\n",
           {t:"while low < high:", flag:true, why:"When `low` and `high` meet, one candidate is still left, but this loop stops without checking it. Use `low <= high`."},
           "\n    ",
-          {t:"mid = (low + high) // 2", flag:false, why:"Fine: the middle position, as a whole number."},
+          {t:"mid = (low + high) // 2", flag:false, why:"This line is fine. It gives the middle position as a whole number."},
           "\n    ",
-          {t:"if items[mid] == target: return mid", flag:false, why:"Fine: found it, so stop."},
+          {t:"if items[mid] == target: return mid", flag:false, why:"This line is fine. The target has been found, so the search can stop."},
           "\n    ",
-          {t:"elif items[mid] < target: low = mid", flag:true, why:"The middle was already checked, so skip it: `low = mid + 1`. Without the + 1, `mid` can come out the same again and again, and the loop never ends."},
+          {t:"elif items[mid] < target: low = mid", flag:true, why:"The middle was already checked, so skip it with `low = mid + 1`. Without the + 1, `mid` can come out the same again and again, and the loop never ends."},
           "\n    ",
-          {t:"else: high = mid - 1", flag:false, why:"Fine: drop the middle and everything to its right."}
+          {t:"else: high = mid - 1", flag:false, why:"This line is fine. It drops the middle and everything to its right."}
         ]},
-      {id:"t2u11-l2-x4", type:"number", after:5, q:"A sorted list holds 500 product codes. What’s the **most** checks binary search can need to find a code, or to be sure it isn’t there?", answer:9, tol:0, unit:"checks", why:"Halve until one is left: 500 → 250 → 125 → 62 → 31 → 15 → 7 → 3 → 1. That’s 8 halvings, then 1 final check: **9**. (Check: 2⁸ = 256 ≤ 500 < 512 = 2⁹.)", wrongs:[
-          {v:8, tol:0, why:"That counts the halvings but not the last check of the one remaining item."},
-          {v:250, tol:0, why:"That’s linear search’s average for a code that’s there. Binary search throws away half at every check."},
-          {v:500, tol:0, why:"That’s linear search’s worst case. Binary search needs far fewer."},
-          {v:10, tol:0, why:"That’s the answer for 1,000 items (or 512 to 1,023). 500 is under 512, so 9 is enough."}
+      {id:"t2u11-l2-x4", type:"number", after:5, q:"A sorted list holds 500 product codes. What’s the **most** checks binary search can need to find a code, or to be sure it isn’t there?", answer:9, tol:0, unit:"checks", why:"Keep halving until one item is left: 500 → 250 → 125 → 62 → 31 → 15 → 7 → 3 → 1. You need 8 halvings and then 1 final check, so **9** in total. (You can check this with powers of 2: 2⁸ = 256 ≤ 500 < 512 = 2⁹.)", wrongs:[
+          {v:8, tol:0, why:"You counted the halvings, but the one item that remains needs a check too."},
+          {v:250, tol:0, why:"Linear search needs about 250 checks on average for a code that’s there. Binary search throws away half of the list at every check."},
+          {v:500, tol:0, why:"Linear search would need 500 checks in the worst case. Binary search needs far fewer."},
+          {v:10, tol:0, why:"You’d need 10 checks for 1,000 items (or anything from 512 to 1,023). 500 is under 512, so 9 is enough."}
         ]},
       {id:"t2u11-l2-x7", type:"mcq", after:6, q:"Priya has an unsorted list of 40 parcel numbers and needs to check whether **one** number is in it, once. What’s the sensible approach?", options:[
-          {t:"Use `in` (linear search) on the list as it is", ok:true, why:"Right. It’s one search on unsorted data. Sorting first would cost more work than the single linear search it saves, and 40 items take a moment either way."},
-          {t:"Sort the list, then use binary search", why:"That pays off when you search the same data many times. For one search, sorting is the expensive part."},
-          {t:"Use binary search on the list as it is", why:"Binary search on unsorted data can miss numbers that are there. It gives wrong answers without any error."},
-          {t:"Write a faster search, because `in` is slow", why:"For 40 items, `in` finishes in far less than a millisecond. Clear code beats clever code here."}
+          {t:"Use `in` (linear search) on the list as it is", ok:true, why:"Priya searches only once, and her data is unsorted. Sorting first would be more work than the single linear search it saves, and 40 items take a moment either way."},
+          {t:"Sort the list, then use binary search", why:"Sorting first is worth it when you search the same data many times. For a single search, the sorting takes more work than the search."},
+          {t:"Use binary search on the list as it is", why:"On unsorted data, binary search can miss numbers that are there. You get a wrong answer and no error message."},
+          {t:"Write a faster search, because `in` is slow", why:"With 40 items, `in` finishes in far less than a millisecond. Code that’s easy to read is worth more here than code that’s clever."}
         ]},
       {id:"t2u11-l2-x8", type:"explain", after:6, q:"Explain why binary search can find a name in a sorted list of a million names in about 20 checks. Linear search might need a million. Also explain why the list must be sorted.", hint:"How much does one look at the middle rule out? How many times can you halve a million?", model:"Linear search checks items one at a time, so in the worst case it looks at every one of the million names. Binary search looks at the middle item first. Because the list is sorted, that one comparison tells it which half the name must be in, so the other half is thrown away. Each check halves what is left, and a million can only be halved about 20 times before one item remains, so doubling the list adds just one check. On unsorted data, ruling out half is no longer safe, so binary search gives wrong answers.", points:["Says linear search may check every item (n checks)", "Says binary search checks the middle and rules out half", "Says each check halves what is left (about 20 halvings for a million)", "Says it relies on sorted data and gives wrong answers otherwise"]}
     ],
@@ -458,46 +458,46 @@ ICA.addUnit({
         ]}
     ],
    try:[
-      {id:"t2u11-l3-x9", type:"number", after:1, q:"How many lines does this print?\n\n`for a in range(4):`\n`    for b in range(3):`\n`        print(a, b)`", answer:12, tol:0, unit:"lines", why:"The inner loop runs completely, 3 times, for each of the 4 passes of the outer loop: 4 × 3 = **12** lines, from `0 0` to `3 2`.", wrongs:[
-          {v:7, tol:0, why:"That adds the two counts (4 + 3). The inner loop runs again for every outer pass, so the counts multiply."},
-          {v:3, tol:0, why:"That is one run of the inner loop. The outer loop repeats it 4 times."},
-          {v:4, tol:0, why:"That counts the outer passes only. Each one prints 3 lines."}
+      {id:"t2u11-l3-x9", type:"number", after:1, q:"How many lines does this print?\n\n`for a in range(4):`\n`    for b in range(3):`\n`        print(a, b)`", answer:12, tol:0, unit:"lines", why:"The outer loop makes 4 passes, and in each one the inner loop runs completely, 3 times. So you get 4 × 3 = **12** lines, from `0 0` to `3 2`.", wrongs:[
+          {v:7, tol:0, why:"You added the two counts (4 + 3). The inner loop runs again for every outer pass, so multiply them."},
+          {v:3, tol:0, why:"You counted one run of the inner loop. The outer loop repeats it 4 times."},
+          {v:4, tol:0, why:"You counted only the passes of the outer loop. Each pass prints 3 lines."}
         ]},
       {id:"t2u11-l3-x1", type:"order", after:3, q:"Selection sort runs on `[6, 9, 3, 8, 1]`. Put the list’s states in the order they appear (only passes that change the list are shown).", items:[
-          {t:"[6, 9, 3, 8, 1]", why:"The starting list."},
-          {t:"[1, 9, 3, 8, 6]", why:"Pass 1: the smallest item, 1, swaps with the item in position 0, which is 6."},
-          {t:"[1, 3, 9, 8, 6]", why:"Pass 2: the smallest of the rest, 3, swaps with 9 in position 1."},
-          {t:"[1, 3, 6, 8, 9]", why:"Pass 3: the smallest of the rest, 6, swaps with 9 in position 2. Pass 4 finds 8 already in place, so nothing changes."}
+          {t:"[6, 9, 3, 8, 1]", why:"This is the list before the sort begins."},
+          {t:"[1, 9, 3, 8, 6]", why:"In pass 1, the smallest item, 1, swaps with the item in position 0, which is 6."},
+          {t:"[1, 3, 9, 8, 6]", why:"In pass 2, the smallest of the rest is 3. It swaps with 9 in position 1."},
+          {t:"[1, 3, 6, 8, 9]", why:"In pass 3, the smallest of the rest is 6, and it swaps with 9 in position 2. Pass 4 finds 8 already in place, so nothing changes."}
         ]},
       {id:"t2u11-l3-x6", type:"spot", after:3, q:"Sione’s selection sort scrambles some lists. Tap every line with a bug.", ask:"a bug", mono:true, parts:[
-          {t:"for i in range(len(items) - 1):", flag:false, why:"Fine: one pass for each place except the last."},
+          {t:"for i in range(len(items) - 1):", flag:false, why:"This line is fine. The sort makes one pass for each place except the last."},
           "\n    ",
-          {t:"smallest = 0", flag:true, why:"It must start at `i`, the first unsorted position. Starting at 0 lets an already-sorted item win again."},
+          {t:"smallest = 0", flag:true, why:"`smallest` must start at `i`, the first unsorted position. If it starts at 0, an item that’s already sorted can win again."},
           "\n    ",
-          {t:"for j in range(i + 1, len(items)):", flag:false, why:"Fine: look through the rest of the list."},
+          {t:"for j in range(i + 1, len(items)):", flag:false, why:"This line is fine. It looks through the rest of the list."},
           "\n        ",
-          {t:"if items[j] < items[smallest]:", flag:false, why:"Fine: is this one smaller than the smallest so far?"},
+          {t:"if items[j] < items[smallest]:", flag:false, why:"This line is fine. It asks whether this item is smaller than the smallest one so far."},
           "\n            ",
-          {t:"smallest = j", flag:false, why:"Fine: remember its position."},
+          {t:"smallest = j", flag:false, why:"This line is fine. It remembers the position of the smaller item."},
           "\n    ",
-          {t:"items[i] = items[smallest]", flag:true, why:"This copies instead of swapping, so the item that was at `i` is lost and another appears twice. Swap: `items[i], items[smallest] = items[smallest], items[i]`."}
+          {t:"items[i] = items[smallest]", flag:true, why:"This line copies instead of swapping, so the item that was at `i` is lost and another one appears twice. To swap them, write `items[i], items[smallest] = items[smallest], items[i]`."}
         ]},
       {id:"t2u11-l3-x2", type:"mcq", after:4, q:"Insertion sort runs on `[8, 5, 7, 1, 9]`. What does the list look like after the **first two** insertions (5, then 7)?", options:[
-          {t:"[1, 5, 7, 8, 9]", why:"That’s the finished list. After two insertions, only the first three items are sorted among themselves; 1 and 9 haven’t been touched."},
-          {t:"[5, 7, 8, 1, 9]", ok:true, why:"Right. 5 slides left of 8: [5, 8, 7, 1, 9]. Then 7 slides left of 8 but stops at 5: [5, 7, 8, 1, 9]."},
-          {t:"[1, 5, 8, 7, 9]", why:"That looks like selection sort, which picks the smallest (1) first. Insertion sort takes items in order from the left."},
-          {t:"[5, 8, 7, 1, 9]", why:"That’s after only one insertion. The second insertion moves 7 in front of 8."}
+          {t:"[1, 5, 7, 8, 9]", why:"You’ve gone all the way to the finished list. After two insertions, only the first three items are sorted among themselves, and 1 and 9 haven’t been touched."},
+          {t:"[5, 7, 8, 1, 9]", ok:true, why:"First, 5 slides left of 8, which gives [5, 8, 7, 1, 9]. Then 7 slides left of 8 but stops at 5, which gives [5, 7, 8, 1, 9]."},
+          {t:"[1, 5, 8, 7, 9]", why:"Selection sort would pick the smallest item (1) first like this. Insertion sort takes the items in order from the left."},
+          {t:"[5, 8, 7, 1, 9]", why:"The list looks like this after only one insertion. The second one moves 7 in front of 8."}
         ]},
-      {id:"t2u11-l3-x3", type:"number", after:5, q:"How many comparisons does selection sort make on a list of **6** items, whatever order they start in?", answer:15, tol:0, unit:"comparisons", why:"Pass 1 makes 5 comparisons, one for each of the other 5 items. Pass 2 makes 4, then 3, 2 and 1: 5 + 4 + 3 + 2 + 1 = **15**. That’s n × (n − 1) ÷ 2 = 6 × 5 ÷ 2.", wrongs:[
-          {v:36, tol:0, why:"That’s 6 × 6. Each pass compares only against the items not yet sorted, and that number shrinks by one each pass."},
-          {v:30, tol:0, why:"That’s 6 × 5, which counts every pair twice. Each pair is compared at most once: divide by 2."},
-          {v:6, tol:0, why:"That’s one comparison per item. Finding the smallest of the rest needs a comparison with each of the remaining items."},
-          {v:21, tol:0, why:"That’s 6 + 5 + 4 + 3 + 2 + 1. The first pass compares against the other 5 items, not 6."}
+      {id:"t2u11-l3-x3", type:"number", after:5, q:"How many comparisons does selection sort make on a list of **6** items, whatever order they start in?", answer:15, tol:0, unit:"comparisons", why:"Pass 1 makes 5 comparisons, one for each of the other 5 items. Pass 2 makes 4, and then come 3, 2 and 1. So 5 + 4 + 3 + 2 + 1 = **15**, which is also n × (n − 1) ÷ 2 = 6 × 5 ÷ 2.", wrongs:[
+          {v:36, tol:0, why:"You multiplied 6 × 6. Each pass compares only the items that aren’t sorted yet, and there’s one fewer of them every time."},
+          {v:30, tol:0, why:"You multiplied 6 × 5, which counts every pair twice. Each pair is compared at most once, so divide by 2."},
+          {v:6, tol:0, why:"You counted one comparison per item. To find the smallest of the rest, a pass needs a comparison with each of the remaining items."},
+          {v:21, tol:0, why:"You added 6 + 5 + 4 + 3 + 2 + 1. The first pass compares with the other 5 items, so start from 5."}
         ]},
-      {id:"t2u11-l3-x10", type:"number", after:5, q:"Using `insertion_count` from the lesson, what does `print(insertion_count([2, 4, 6, 8, 7]))` show?", answer:5, tol:0, unit:"comparisons", why:"4, 6 and 8 each need one comparison with the item to their left, which is smaller, so they stay: 3 comparisons. Then 7 is compared with 8 (bigger: slide) and with 6 (smaller: stop): 2 more. 3 + 2 = **5**.", wrongs:[
-          {v:4, tol:0, why:"That counts one comparison per item. The last item, 7, needs two: one with 8, which slides, and one with 6, which stops it."},
-          {v:10, tol:0, why:"That is selection sort’s count for 5 items. Insertion sort does much less work on nearly sorted data."},
-          {v:6, tol:0, why:"When 7 meets 6, the loop stops (`break`), so 7 is never compared with 4 or 2."}
+      {id:"t2u11-l3-x10", type:"number", after:5, q:"Using `insertion_count` from the lesson, what does `print(insertion_count([2, 4, 6, 8, 7]))` show?", answer:5, tol:0, unit:"comparisons", why:"The numbers 4, 6 and 8 each need one comparison with the item to their left. That item is smaller, so they stay (3 comparisons). Then 7 is compared with 8, which is bigger and slides, and with 6, which is smaller, so 7 stops there (2 more). 3 + 2 = **5**.", wrongs:[
+          {v:4, tol:0, why:"You counted one comparison per item. The last item, 7, needs two: one with 8, which slides, and one with 6, which stops it."},
+          {v:10, tol:0, why:"Selection sort would make 10 comparisons for 5 items. Insertion sort does much less work when the data is nearly sorted."},
+          {v:6, tol:0, why:"The loop stops (`break`) when 7 meets 6, so 7 is never compared with 4 or 2."}
         ]}
     ],
    apply:{intro:"Sort by hand, then count what the code does.", tasks:[
@@ -581,38 +581,38 @@ ICA.addUnit({
     ],
    try:[
       {id:"t2u11-l3-x5", type:"mcq", after:1, q:"Lucía reads ticket numbers from a file as text: `nums = [\"12\", \"7\", \"110\"]`. What does `print(sorted(nums))` show?", options:[
-          {t:"['7', '12', '110']", why:"That’s numeric order. These are strings, so they’re compared character by character. `key=int` would give this."},
-          {t:"['110', '12', '7']", ok:true, why:"Right. As text, “1” comes before “7”; then “110” and “12” are compared by their second character, “1” before “2”."},
-          {t:"['12', '110', '7']", why:"Both start with “1”, so the second characters decide: “1” (from 110) comes before “2” (from 12)."},
-          {t:"An error, because you can’t sort numbers stored as text", why:"Strings sort without any error, just as text, which is why this bug is easy to miss."}
+          {t:"['7', '12', '110']", why:"This is the order for numbers, and `key=int` would give it. These items are strings, so Python compares them character by character."},
+          {t:"['110', '12', '7']", ok:true, why:"These are strings, so “1” comes before “7”. Then “110” and “12” are compared by their second character, and “1” comes before “2”."},
+          {t:"['12', '110', '7']", why:"Both start with “1”, so the second characters decide. The “1” in 110 comes before the “2” in 12."},
+          {t:"An error, because you can’t sort numbers stored as text", why:"Python sorts strings without any error, but it sorts them as text. This is why the bug is easy to miss."}
         ]},
       {id:"t2u11-l3-x4", type:"match", after:2, q:"Match each call with the order it produces for `words`, a list of words with mixed capitals.", pairs:[
-          ["`sorted(words, key=len)`", "Shortest word first", "`len` returns each word’s length, so lengths are compared."],
-          ["`sorted(words, key=str.lower)`", "A to Z, ignoring capitals", "Each word is compared in lowercase; the words themselves keep their capitals."],
-          ["`sorted(words)`", "Capitalized words first, then lowercase ones", "Plain sorting uses character codes, where A to Z come before a to z."],
-          ["`sorted(words, reverse=True)`", "Plain order, backwards", "`reverse=True` flips the result: lowercase words from z down, then capitalized ones."]
+          ["`sorted(words, key=len)`", "Shortest word first", "`len` returns the length of each word, so Python compares the lengths."],
+          ["`sorted(words, key=str.lower)`", "A to Z, ignoring capitals", "Python compares each word in lowercase, but the words themselves keep their capitals."],
+          ["`sorted(words)`", "Capitalized words first, then lowercase ones", "Without a key, Python compares character codes, and A to Z come before a to z."],
+          ["`sorted(words, reverse=True)`", "Plain order, backwards", "`reverse=True` turns the plain order around, so you get lowercase words from z down and then the capitalized ones."]
         ]},
       {id:"t2u11-l6-x1", type:"mcq", after:2, q:"`stock = {\"jam\": 5, \"tea\": 2, \"cake\": 8}`. What does `sorted(stock, key=stock.get)` give?", options:[
-          {t:"['tea', 'jam', 'cake']", ok:true, why:"Right. Sorting a dictionary gives its keys. `stock.get` turns each key into its value (5, 2, 8), and the keys are put in order of those values, smallest first."},
-          {t:"[2, 5, 8]", why:"Those are the values in order, but sorting a dictionary gives back its **keys**. The values are only used to decide the order."},
-          {t:"['cake', 'jam', 'tea']", why:"That is A to Z order, which you get without a key function."},
-          {t:"An error, because a dictionary can’t be sorted", why:"Sorting a dictionary works: it gives a list of its keys. `key=stock.get` decides their order."}
+          {t:"['tea', 'jam', 'cake']", ok:true, why:"When you sort a dictionary, you get its keys. `stock.get` turns each key into its value (5, 2, 8), and Python puts the keys in order of those values, smallest first."},
+          {t:"[2, 5, 8]", why:"These are the values in order, but sorting a dictionary gives you its **keys**. The values are only used to decide the order."},
+          {t:"['cake', 'jam', 'tea']", why:"These are in A to Z order, which you’d get without a key function."},
+          {t:"An error, because a dictionary can’t be sorted", why:"You can sort a dictionary, and you get a list of its keys. `key=stock.get` decides their order."}
         ]},
       {id:"t2u11-l3-x8", type:"explain", after:2, q:"Explain why `sorted([\"10\", \"9\", \"100\"])` gives `['10', '100', '9']`, and how a key function fixes it.", size:"2–3 sentences", hint:"Are these numbers or text? How is text compared?", model:"The items are strings, and text is sorted character by character, by each character’s code. The first characters are 1, 9 and 1, and “1” comes before “9”. “10” comes before “100” because it is shorter. So the result is in text order, not number order. Passing `key=int` tells `sorted()` to call `int()` on each item and sort by those numbers. It keeps the original strings, giving `['9', '10', '100']`.", points:["Says the items are strings, so they sort as text", "Explains character-by-character comparison (“1” before “9”)", "Says `key=int` sorts by the numeric value", "Notes the original strings are kept in the result"]},
       {id:"t2u11-l3-x7", type:"mcq", after:3, q:"`results = [(\"Ana\", 9.2), (\"Dmitri\", 8.7), (\"Priya\", 9.2)]` holds names and times in seconds. `by_time` is a key function that returns the time from each pair. What does `sorted(results, key=by_time)` give?", options:[
-          {t:"[('Dmitri', 8.7), ('Priya', 9.2), ('Ana', 9.2)]", why:"Ana and Priya tie on 9.2. Python’s sort is stable, so they keep their original order: Ana first."},
-          {t:"[('Ana', 9.2), ('Priya', 9.2), ('Dmitri', 8.7)]", why:"That’s slowest first. Without `reverse=True`, the smallest key (8.7) comes first."},
-          {t:"[('Dmitri', 8.7), ('Ana', 9.2), ('Priya', 9.2)]", ok:true, why:"Right. Smallest time first. Ana and Priya tie, and a stable sort keeps them in their original order: Ana, then Priya."},
-          {t:"It varies from run to run when times tie", why:"Python’s sort is guaranteed stable, so ties always come out in the same, original order."}
+          {t:"[('Dmitri', 8.7), ('Priya', 9.2), ('Ana', 9.2)]", why:"Ana and Priya tie on 9.2. Python’s sort is stable, so they keep their original order, with Ana first."},
+          {t:"[('Ana', 9.2), ('Priya', 9.2), ('Dmitri', 8.7)]", why:"You put the slowest first. Without `reverse=True`, the smallest key (8.7) comes first."},
+          {t:"[('Dmitri', 8.7), ('Ana', 9.2), ('Priya', 9.2)]", ok:true, why:"The smallest time comes first. Ana and Priya tie, and a stable sort keeps them in their original order, so Ana is before Priya."},
+          {t:"It varies from run to run when times tie", why:"Python guarantees that its sort is stable, so items that tie always keep their original order."}
         ]},
       {id:"t2u11-l6-x2", type:"spot", after:3, q:"Kenji wants his list of `(name, age)` tuples sorted from youngest to oldest. Tap every line with a bug.", ask:"a bug", mono:true, parts:[
-          {t:"people = [(\"Kenji\", 34), (\"Ana\", 29)]", flag:false, why:"Fine: a list of two tuples."},
+          {t:"people = [(\"Kenji\", 34), (\"Ana\", 29)]", flag:false, why:"This line is fine. It makes a list of two tuples."},
           "\n",
-          {t:"def by_age(person):", flag:false, why:"Fine: a key function takes one item."},
+          {t:"def by_age(person):", flag:false, why:"This line is fine, because a key function takes one item."},
           "\n    ",
-          {t:"return person[2]", flag:true, why:"Positions start at 0, so the age is `person[1]`. A two-item tuple has no position 2: IndexError."},
+          {t:"return person[2]", flag:true, why:"Positions start at 0, so the age is `person[1]`. A tuple with two items has no position 2, so Python stops with an IndexError."},
           "\n",
-          {t:"print(sorted(people, key=by_age()))", flag:true, why:"With parentheses, Python calls `by_age` straight away with no person, and stops with a TypeError. Pass the name: `key=by_age`."}
+          {t:"print(sorted(people, key=by_age()))", flag:true, why:"With parentheses, Python calls `by_age` right away with no person, and stops with a TypeError. Pass only the name: `key=by_age`."}
         ]}
     ],
    apply:{intro:"Sort real data the Python way.", tasks:[
@@ -725,61 +725,61 @@ ICA.addUnit({
         ]}
     ],
    try:[
-      {id:"t2u11-l4-x9", type:"number", after:1, q:"In `nested_loop.py`, you change the list to `[80]`. What number of steps does it print?", answer:6400, tol:0, unit:"steps", why:"Both loops run 80 times, so the inner line runs 80 × 80 = **6,400** times. (Or: 40 gave 1,600, and doubling n multiplies the steps by 4: 1,600 × 4 = 6,400.)", wrongs:[
-          {v:3200, tol:0, why:"That doubles the count for 40. Doubling n doubles **both** loops, so the steps go up 4 times."},
-          {v:160, tol:0, why:"That is 80 + 80. The inner loop runs completely for every outer pass, so the counts multiply."},
-          {v:80, tol:0, why:"That is the one-loop count. This program has a loop inside a loop."}
+      {id:"t2u11-l4-x9", type:"number", after:1, q:"In `nested_loop.py`, you change the list to `[80]`. What number of steps does it print?", answer:6400, tol:0, unit:"steps", why:"Both loops run 80 times, so the inner line runs 80 × 80 = **6,400** times. You can also start from 40, which gave 1,600. Doubling n multiplies the steps by 4, and 1,600 × 4 = 6,400.", wrongs:[
+          {v:3200, tol:0, why:"You doubled the count for 40. When n doubles, **both** loops double, so there are 4 times as many steps."},
+          {v:160, tol:0, why:"You added 80 + 80. The inner loop runs completely for every outer pass, so multiply the counts."},
+          {v:80, tol:0, why:"One loop on its own would take 80 steps. This program has a loop inside a loop."}
         ]},
-      {id:"t2u11-l4-x3", type:"number", after:2, q:"An O(n²) report takes 3 seconds for 5,000 rows. About how many seconds will it take for 10,000 rows?", answer:12, tol:1, unit:"seconds", why:"Twice the rows means 2 × 2 = 4 times the work for quadratic growth: 3 × 4 = **12** seconds.", wrongs:[
-          {v:6, tol:0.5, why:"That’s linear growth (double the data, double the time). Quadratic work grows with the square: 4 times."},
-          {v:9, tol:0.5, why:"That squares the time (3 × 3). It’s the *size* ratio, 2, that gets squared: 2 × 2 = 4, and 3 × 4 = 12."},
-          {v:3, tol:0.5, why:"Only O(1) work stays the same as the data grows."}
+      {id:"t2u11-l4-x3", type:"number", after:2, q:"An O(n²) report takes 3 seconds for 5,000 rows. About how many seconds will it take for 10,000 rows?", answer:12, tol:1, unit:"seconds", why:"With quadratic growth, twice the rows means 2 × 2 = 4 times the work. So the report takes 3 × 4 = **12** seconds.", wrongs:[
+          {v:6, tol:0.5, why:"You doubled the time because the data doubled, which is right for linear growth. Quadratic work grows with the square, so it takes 4 times as long."},
+          {v:9, tol:0.5, why:"You squared the time (3 × 3). Square the *size* ratio instead, which is 2: 2 × 2 = 4, and 3 × 4 = 12."},
+          {v:3, tol:0.5, why:"The time stays the same only for O(1) work. This report is O(n²), so more rows take longer."}
         ]},
       {id:"t2u11-l4-x2", type:"sort", after:2, q:"Sort each piece of code by how its work grows with n, the length of the lists.", buckets:["O(1) constant", "O(log n) logarithmic", "O(n) linear", "O(n²) quadratic"], items:[
           {t:"`first = prices[0]`", b:0, why:"Reading one position takes the same time however long the list is."},
           {t:"`phone[\"Mei\"]` in a dictionary", b:0, why:"Python finds a dictionary key directly, without checking the others."},
-          {t:"Binary search in a sorted list", b:1, why:"Each check halves what’s left: doubling n adds one check."},
-          {t:"`total = sum(prices)`", b:2, why:"Every item has to be added once."},
-          {t:"`max(scores)`", b:2, why:"The largest could be anywhere, so every item is looked at once."},
-          {t:"`for a in names:` with `for b in names:` inside it", b:3, why:"n passes of the outer loop, each doing n steps: n × n."},
-          {t:"`for x in list_a:` with `if x in list_b:` inside (both length n)", b:3, why:"`in` on a list is a hidden loop, so this is a nested loop in disguise. Make `list_b` a set to get O(n)."}
+          {t:"Binary search in a sorted list", b:1, why:"Each check halves what’s left, so if n doubles, you need just one more check."},
+          {t:"`total = sum(prices)`", b:2, why:"Python has to add every item once."},
+          {t:"`max(scores)`", b:2, why:"The largest score could be anywhere, so Python has to look at every item once."},
+          {t:"`for a in names:` with `for b in names:` inside it", b:3, why:"The outer loop makes n passes, and each pass does n steps, so the work is n × n."},
+          {t:"`for x in list_a:` with `if x in list_b:` inside (both length n)", b:3, why:"On a list, `in` has to loop through the items, so this is really a loop inside a loop. Make `list_b` a set to get O(n)."}
         ]},
       {id:"t2u11-l4-x4", type:"match", after:2, q:"Match each method or operation with its usual Big-O.", pairs:[
-          ["Linear search in a list", "O(n)", "In the worst case it checks every item."],
-          ["Binary search in a sorted list", "O(log n)", "Halving each time: a million items need about 20 checks."],
-          ["Selection sort", "O(n²)", "A nested loop: about n × n ÷ 2 comparisons on any data."],
+          ["Linear search in a list", "O(n)", "In the worst case, linear search checks every item."],
+          ["Binary search in a sorted list", "O(log n)", "Each check halves the list, so even a million items need only about 20 checks."],
+          ["Selection sort", "O(n²)", "Selection sort is a nested loop. It makes about n × n ÷ 2 comparisons, whatever the data looks like."],
           ["Looking up a key in a dictionary", "O(1)", "Python goes straight to where the key is stored."],
-          ["Python’s `sorted()`", "O(n log n)", "Much better than n², a bit more than n."]
+          ["Python’s `sorted()`", "O(n log n)", "`sorted()` is much faster than n² and only a bit slower than n."]
         ]},
       {id:"t2u11-l4-x1", type:"mcq", after:3, q:"Mei times her function once and gets 0.8 seconds. She runs it again, unchanged, and gets 0.5 seconds. What’s the most likely explanation?", options:[
-          {t:"Normal variation: other programs and the computer’s state affect each run, so she should time it several times", ok:true, why:"Right. Timings always wobble. Repeat the measurement and look at typical values before drawing conclusions."},
-          {t:"Her code got faster because Python learned it", why:"The code and its method are the same. Differences come from the conditions around the run, not from the program improving itself."},
-          {t:"`perf_counter()` is broken, because it should give the same number every time", why:"It measures real elapsed time, which varies. That’s why only differences, repeated, are meaningful."},
-          {t:"The second run must have skipped some of the work", why:"Nothing in the code changed, so it did the same work. Timing varies even when the work doesn’t."}
+          {t:"Normal variation: other programs and the computer’s state affect each run, so she should time it several times", ok:true, why:"Timings always vary a little. Mei should repeat the measurement and look at typical values before she draws a conclusion."},
+          {t:"Her code got faster because Python learned it", why:"Mei’s code didn’t change, and Python doesn’t improve it from one run to the next. The difference comes from the conditions around each run."},
+          {t:"`perf_counter()` is broken, because it should give the same number every time", why:"`perf_counter()` measures the real time that passes, and that varies from run to run. So you need to measure the difference several times."},
+          {t:"The second run must have skipped some of the work", why:"Nothing in the code changed, so it did the same work. The timing can vary even when the work doesn’t."}
         ]},
       {id:"t2u11-l4-x6", type:"mcq", after:3, q:"Which code measures how long `clean(rows)` takes, and only that?", options:[
-          {t:"`start = time.perf_counter()`, then `clean(rows)`, then `print(time.perf_counter() - start)`", ok:true, why:"Right. Two readings around exactly the code being measured, and the difference between them."},
-          {t:"`clean(rows)`, then `print(time.perf_counter())`", why:"One reading on its own means nothing: the starting point of `perf_counter()` isn’t defined. You need the difference between two readings."},
+          {t:"`start = time.perf_counter()`, then `clean(rows)`, then `print(time.perf_counter() - start)`", ok:true, why:"One reading is taken just before `clean(rows)` and one just after it, so the difference is the time that `clean(rows)` took."},
+          {t:"`clean(rows)`, then `print(time.perf_counter())`", why:"One reading on its own means nothing, because the starting point of `perf_counter()` isn’t defined. You need the difference between two readings."},
           {t:"`start = time.perf_counter()`, then load the file, then `clean(rows)`, then `print(time.perf_counter() - start)`", why:"This also times loading the file, so the result isn’t the time for `clean` alone."},
-          {t:"`print(len(rows))` before and after `clean(rows)`", why:"That shows how many rows there are, not how long anything took."}
+          {t:"`print(len(rows))` before and after `clean(rows)`", why:"This prints how many rows there are. It doesn’t measure any time."}
         ]},
       {id:"t2u11-l4-x5", type:"spot", after:5, q:"Kenji’s script finds which new sign-ups were already members. With 50,000 of each it takes a very long time. Tap the line that makes it slow.", ask:"the slow part", mono:true, parts:[
-          {t:"old = load_members()   # a list", flag:false, why:"Loading the list happens once: O(n). Not the problem on its own."},
+          {t:"old = load_members()   # a list", flag:false, why:"The list is loaded only once, which is O(n). It isn’t the problem on its own."},
           "\n",
           {t:"common = []", flag:false, why:"Making an empty list takes no time worth measuring."},
           "\n",
-          {t:"for email in new_signups:", flag:false, why:"One loop over the new sign-ups is O(n), fine by itself."},
+          {t:"for email in new_signups:", flag:false, why:"One loop over the new sign-ups is O(n), which is fine by itself."},
           "\n    ",
-          {t:"if email in old:", flag:true, why:"`in` on a list is a linear search, run once per sign-up: a hidden nested loop, O(n²). Make `old` a set first (`old = set(old)`), and each check becomes O(1)."},
+          {t:"if email in old:", flag:true, why:"On a list, `in` is a linear search, and it runs once for every sign-up. Together they’re a hidden nested loop, O(n²). Make `old` a set first (`old = set(old)`), and each check becomes O(1)."},
           "\n        ",
-          {t:"common.append(email)", flag:false, why:"Adding to the end of a list is quick: O(1) each time."}
+          {t:"common.append(email)", flag:false, why:"Adding an item to the end of a list is quick. It’s O(1) each time."}
         ]},
       {id:"t2u11-l4-x8", type:"explain", after:5, q:"A program loops over 10,000 orders and, for each one, checks `if order_id in paid_list:`, where `paid_list` is a list of 10,000 IDs. Explain why this gets very slow as the data grows, and how a set fixes it.", hint:"What kind of search does `in` do on a list? What happens when it is inside a loop?", model:"`in` on a list is a linear search: it may check every item. Inside a loop over the orders, that is a nested loop in disguise. So the work is roughly n × n, which is O(n²). If you double the data, the time roughly quadruples. A set, like a dictionary’s keys, doesn’t search through its items. Python works out where an item must be stored and looks there. So each `in` takes about the same time however big the set is. Turn `paid_list` into a set once, before the loop. This makes the whole job about O(n).", points:["Says `in` on a list is a linear search", "Says inside a loop it becomes a hidden nested loop, O(n²)", "Says doubling the data roughly quadruples the time", "Says a set finds items directly, so converting once makes the job about O(n)"]},
       {id:"t2u11-l4-x7", type:"mcq", after:6, q:"Ana’s O(n²) program handles 10,000 records in an hour. She buys a computer that’s twice as fast. About how many records can it handle in an hour now?", options:[
-          {t:"20,000", why:"That would be true for O(n). With quadratic work, twice the records means four times the work, which a computer twice as fast can’t do in the same time."},
-          {t:"About 14,000", ok:true, why:"Right. Twice the speed allows twice the work, and for O(n²) twice the work means about 1.4 times the records (1.4 × 1.4 ≈ 2). A better method would help far more."},
-          {t:"40,000", why:"That gets the relationship backwards. More records cost *more* than proportionally, so the gain is less than double, not more."},
-          {t:"10,000: speed doesn’t matter for Big-O", why:"A faster computer does help; it just helps less than people expect. Big-O describes growth, not the speed of a particular machine."}
+          {t:"20,000", why:"For an O(n) program, you’d be right. With quadratic work, twice the records means four times the work, and a computer that’s twice as fast can’t do that in the same time."},
+          {t:"About 14,000", ok:true, why:"In an hour, the new computer can do twice the work. For O(n²), that means about 1.4 times the records (1.4 × 1.4 ≈ 2). A better method would help far more."},
+          {t:"40,000", why:"You have the relationship backwards. The work grows *faster* than the number of records, so Ana gains less than double."},
+          {t:"10,000: speed doesn’t matter for Big-O", why:"A faster computer does help, but less than people expect. Big-O describes how the work grows, and says nothing about how fast a particular machine is."}
         ]}
     ],
    apply:{intro:"Measure real code and watch growth happen. On a computer you can try bigger sizes.", tasks:[
@@ -878,45 +878,45 @@ ICA.addUnit({
     ],
    try:[
       {id:"t2u11-l5-x1", type:"mcq", after:1, q:"Which line is the **base case** in this function?\n\n`def power_of_two(n):`\n`    if n == 0:`\n`        return 1`\n`    return 2 * power_of_two(n - 1)`", options:[
-          {t:"`if n == 0: return 1`", ok:true, why:"Right. It answers directly, with no further call, so every chain of calls stops there."},
-          {t:"`return 2 * power_of_two(n - 1)`", why:"That’s the recursive case: it calls the function again on a smaller `n`."},
-          {t:"`def power_of_two(n):`", why:"That line only names the function and its parameter. It doesn’t decide when to stop."},
-          {t:"There isn’t one, so this will cause a RecursionError", why:"There is one: when `n` reaches 0 it returns 1. Each call subtracts 1, so it gets there from any whole number from 0 up."}
+          {t:"`if n == 0: return 1`", ok:true, why:"This case gives its answer directly, without another call, so every chain of calls stops here."},
+          {t:"`return 2 * power_of_two(n - 1)`", why:"This line is the recursive case, because it calls the function again with a smaller `n`."},
+          {t:"`def power_of_two(n):`", why:"This line only gives the function a name and a parameter. It doesn’t decide when to stop."},
+          {t:"There isn’t one, so this will cause a RecursionError", why:"There is a base case: when `n` reaches 0, the function returns 1. Each call subtracts 1, so any whole number from 0 up gets there."}
         ]},
-      {id:"t2u11-l5-x2", type:"number", after:1, q:"What does this print?\n\n`def sum_to(n):`\n`    if n == 0:`\n`        return 0`\n`    return n + sum_to(n - 1)`\n\n`print(sum_to(4))`", answer:10, tol:0, unit:"", why:"`sum_to(4)` = 4 + `sum_to(3)` = 4 + 3 + `sum_to(2)` = 4 + 3 + 2 + 1 + `sum_to(0)`, and `sum_to(0)` is 0. Total: **10**.", wrongs:[
-          {v:24, tol:0, why:"That’s 4 × 3 × 2 × 1, the factorial. This function adds with `+`."},
-          {v:6, tol:0, why:"That leaves out the 4 from the first call: each call adds its own `n` before handing the rest on."},
-          {v:4, tol:0, why:"The first call doesn’t just return `n`; it adds `n` to the result of the smaller call."}
+      {id:"t2u11-l5-x2", type:"number", after:1, q:"What does this print?\n\n`def sum_to(n):`\n`    if n == 0:`\n`        return 0`\n`    return n + sum_to(n - 1)`\n\n`print(sum_to(4))`", answer:10, tol:0, unit:"", why:"Each call adds its own number: `sum_to(4)` = 4 + `sum_to(3)` = 4 + 3 + `sum_to(2)` = 4 + 3 + 2 + 1 + `sum_to(0)`. Since `sum_to(0)` is 0, the total is **10**.", wrongs:[
+          {v:24, tol:0, why:"You multiplied 4 × 3 × 2 × 1, which is the factorial. This function adds with `+`."},
+          {v:6, tol:0, why:"You left out the 4 from the first call. Each call adds its own `n` before it hands over the rest."},
+          {v:4, tol:0, why:"The first call returns more than `n`. It adds `n` to the result of the smaller call."}
         ]},
       {id:"t2u11-l5-x3", type:"order", after:2, q:"Put the events of `factorial(3)` in the order they happen.", items:[
           {t:"`factorial(3)` starts and needs `factorial(2)`, so it waits", why:"The first call can’t answer until it knows 2!."},
-          {t:"`factorial(2)` starts and needs `factorial(1)`, so it waits", why:"A second frame goes on top of the stack."},
-          {t:"`factorial(1)` hits the base case and returns 1", why:"The newest call is the first to finish."},
-          {t:"`factorial(2)` returns 2 × 1 = 2", why:"With the answer from above, the waiting call can finish."},
-          {t:"`factorial(3)` returns 3 × 2 = 6", why:"The first call to start is the last to finish."}
+          {t:"`factorial(2)` starts and needs `factorial(1)`, so it waits", why:"The second call gets its own frame on top of the stack."},
+          {t:"`factorial(1)` hits the base case and returns 1", why:"The call that started last is the first to finish."},
+          {t:"`factorial(2)` returns 2 × 1 = 2", why:"This call was waiting for the answer from above. Now it has it and can finish."},
+          {t:"`factorial(3)` returns 3 × 2 = 6", why:"The call that started first is the last to finish."}
         ]},
       {id:"t2u11-l5-x9", type:"explain", after:2, q:"Explain what a recursive function needs in order to stop, using factorial as an example, and what a `RecursionError` usually tells you.", hint:"Two questions: where does it stop, and does every call get closer to stopping?", model:"A recursive function solves a problem by calling itself on a smaller version of the same problem. It needs two things. One is a base case, a case small enough to answer directly with no further call. The other is a recursive case that calls itself on something closer to that base case. For factorial, `factorial(1)` returns 1, and `factorial(n)` returns `n * factorial(n - 1)`. So every call gets one step nearer to 1. Unfinished calls wait on the call stack. Suppose the base case is missing, or the calls don’t get smaller. Then the stack keeps growing until Python stops it with a `RecursionError`. So the fix is the base case, not a higher limit.", points:["Names a base case that answers without calling itself", "Names a recursive case that moves toward the base case", "Uses factorial correctly as the example", "Says a RecursionError usually means a missing base case or calls that don’t shrink"]},
       {id:"t2u11-l5-x10", type:"mcq", after:3, q:"`colors = [\"red\", \"blue\", \"green\"]`. What does `print(colors[1:])` show, and what is `colors` afterward?", options:[
-          {t:"`['blue', 'green']`, and `colors` is unchanged", ok:true, why:"Right. `[1:]` means from position 1 to the end, which leaves out the first item. A slice makes a new list; the original stays as it was."},
-          {t:"`['blue', 'green']`, and `colors` has lost `\"red\"`", why:"The printed part is right, but a slice never changes the original list. It makes a new, shorter one."},
-          {t:"`blue`", why:"That is `colors[1]`, one item. The colon makes it a slice: everything from position 1 on, as a list."},
-          {t:"`['red']`", why:"That would be `colors[:1]`, the part **before** position 1."}
+          {t:"`['blue', 'green']`, and `colors` is unchanged", ok:true, why:"`[1:]` means from position 1 to the end, so the first item is left out. A slice makes a new list, and the original stays as it was."},
+          {t:"`['blue', 'green']`, and `colors` has lost `\"red\"`", why:"You’re right about what’s printed, but a slice never changes the original list. It makes a new, shorter one."},
+          {t:"`blue`", why:"You’d get one item with `colors[1]`. The colon makes it a slice, so you get everything from position 1 on, as a list."},
+          {t:"`['red']`", why:"You’d get this from `colors[:1]`, the part **before** position 1."}
         ]},
       {id:"t2u11-l5-x4", type:"spot", after:3, q:"Hana’s recursive `total` should add up a flat list of numbers, and `total([])` should be 0. Tap every line with a bug.", ask:"a bug", mono:true, parts:[
-          {t:"def total(items):", flag:false, why:"Fine: the function and its parameter."},
+          {t:"def total(items):", flag:false, why:"This line is fine. It names the function and its parameter."},
           "\n    ",
-          {t:"if len(items) == 0:", flag:false, why:"Fine: an empty list is the right base case."},
+          {t:"if len(items) == 0:", flag:false, why:"This line is fine, because an empty list is the right base case."},
           "\n        ",
-          {t:"return 1", flag:true, why:"The total of no numbers is 0, not 1. With 1, every answer comes out one too big."},
+          {t:"return 1", flag:true, why:"If there are no numbers, the total is 0, not 1. With 1, every answer comes out one too big."},
           "\n    ",
-          {t:"return items[0] + total(items)", flag:true, why:"The list never gets smaller, so it never reaches the base case: RecursionError. Pass the rest of the list, `items[1:]`."}
+          {t:"return items[0] + total(items)", flag:true, why:"The list never gets smaller, so the function never reaches the base case and stops with a RecursionError. Pass on the rest of the list, `items[1:]`."}
         ]},
       {id:"t2u11-l5-x5", type:"sort", after:4, q:"For each task, which is the more natural fit?", buckets:["A loop", "Recursion"], items:[
-          {t:"Add up the numbers from 1 to 100", b:0, why:"A known number of simple repeats: `for` with `range()` (or just `sum(range(1, 101))`)."},
-          {t:"Total numbers in lists inside lists inside lists, to any depth", b:1, why:"Each inner list is a smaller version of the same problem."},
-          {t:"Ask for an age again until the answer is a valid number", b:0, why:"A `while` loop that repeats until the input is good."},
-          {t:"List everyone in a family tree: each person’s children, their children, and so on", b:1, why:"Each person’s descendants form a smaller family tree."},
-          {t:"Print each item in a shopping list", b:0, why:"A flat list, gone through once: a `for` loop."}
+          {t:"Add up the numbers from 1 to 100", b:0, why:"You know how many times to repeat, and each step is easy, so use `for` with `range()` (or just `sum(range(1, 101))`)."},
+          {t:"Total numbers in lists inside lists inside lists, to any depth", b:1, why:"Each inner list is a smaller version of the same problem, so the function can call itself on it."},
+          {t:"Ask for an age again until the answer is a valid number", b:0, why:"A `while` loop can repeat the question until the answer is a valid number."},
+          {t:"List everyone in a family tree: each person’s children, their children, and so on", b:1, why:"Each person’s descendants form a smaller family tree, so the same function can list them too."},
+          {t:"Print each item in a shopping list", b:0, why:"The shopping list is flat, and you go through it once, so a `for` loop is all you need."}
         ]}
     ],
    apply:{intro:"Write recursive functions and compare them with loops.", tasks:[
@@ -998,31 +998,31 @@ ICA.addUnit({
     ],
    try:[
       {id:"t2u11-l5-x6", type:"mcq", after:0, q:"Tomás runs a dice simulation twice. Both runs start with `random.seed(5)` and nothing else changes. What happens?", options:[
-          {t:"Different results, because the numbers are random", why:"Without a seed, yes. With the same seed, the pseudo-random sequence starts at the same place."},
-          {t:"Exactly the same results both times", ok:true, why:"Right. The seed fixes the starting point, so the same “random” numbers come out in the same order. That makes results repeatable."},
+          {t:"Different results, because the numbers are random", why:"Without a seed, the results would be different. With the same seed, the pseudo-random sequence starts at the same place both times."},
+          {t:"Exactly the same results both times", ok:true, why:"The seed fixes the starting point, so the same “random” numbers come out in the same order. This way, you can repeat a result."},
           {t:"An error, because a seed can only be used once", why:"You can set a seed as often as you like. Setting it again restarts the same sequence."},
           {t:"The same first number, then different ones", why:"The whole sequence repeats, not just the first number."}
         ]},
       {id:"t2u11-l7-x1", type:"number", after:2, q:"Using the method of the example, what is the exact chance of at least one six in **two** rolls of a die? Give a decimal to three places.", answer:0.306, tol:0.003, unit:"", why:"The chance that neither roll is a six is 5/6 × 5/6 = 25/36 ≈ 0.694. So the chance of at least one six is 1 − 0.694 = **0.306** (exactly 11/36).", wrongs:[
-          {v:0.333, tol:0.003, why:"That is 2 × 1/6. Adding the chances counts the case “both rolls are six” twice. Work out the chance of no six instead, then take it from 1."},
-          {v:0.694, tol:0.003, why:"That is the chance of **no** six. Take it away from 1."},
-          {v:0.028, tol:0.003, why:"That is 1/6 × 1/6, the chance that **both** rolls are six."}
+          {v:0.333, tol:0.003, why:"You multiplied 2 × 1/6. When you add the chances, the case “both rolls are six” is counted twice. Work out the chance of no six instead, then take it from 1."},
+          {v:0.694, tol:0.003, why:"You found the chance of **no** six. Now take it away from 1."},
+          {v:0.028, tol:0.003, why:"You multiplied 1/6 × 1/6, which gives the chance that **both** rolls are six."}
         ]},
       {id:"t2u11-l5-x8", type:"mcq", after:2, q:"Fatima simulates a coin landing heads with 100 flips and gets 0.56. What’s the best next step?", options:[
-          {t:"Report that the coin lands heads 56% of the time", why:"100 trials give a rough estimate; chance alone easily moves it a few percentage points either way."},
-          {t:"Use `random.seed()` to make the answer exactly 0.5", why:"A seed makes results repeatable, not correct. It wouldn’t make the estimate any closer to the truth."},
-          {t:"Run many more trials, such as 100,000, and see where the estimate settles", ok:true, why:"Right. More trials usually bring a Monte Carlo estimate closer to the true value, as the “at least one six” example showed."},
-          {t:"Switch to recursion, which is more accurate", why:"Recursion is a way of structuring code; it doesn’t change how good the estimate is."}
+          {t:"Report that the coin lands heads 56% of the time", why:"With only 100 trials, you get a rough estimate. Chance alone easily moves it a few percentage points up or down."},
+          {t:"Use `random.seed()` to make the answer exactly 0.5", why:"A seed lets you repeat a result, but it can’t make it correct. The estimate wouldn’t get any closer to the truth."},
+          {t:"Run many more trials, such as 100,000, and see where the estimate settles", ok:true, why:"More trials usually bring a Monte Carlo estimate closer to the true value, as the “at least one six” example showed."},
+          {t:"Switch to recursion, which is more accurate", why:"Recursion is a way of organizing code. It doesn’t change how good the estimate is."}
         ]},
-      {id:"t2u11-l5-x7", type:"number", after:4, q:"This question is about the optional π section. In a Monte Carlo run, 1,572 of 2,000 random points in the square land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
-          {v:0.786, tol:0.001, why:"That’s the share of points inside, which estimates π ÷ 4. Multiply by 4."},
-          {v:1.572, tol:0.001, why:"That’s the share times 2. The quarter circle is π ÷ 4 of the square, so multiply the share by 4."}
+      {id:"t2u11-l5-x7", type:"number", after:4, q:"This question is about the optional π section. In a Monte Carlo run, 1,572 of 2,000 random points in the square land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share of points inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
+          {v:0.786, tol:0.001, why:"You found the share of points inside, which estimates π ÷ 4. Now multiply it by 4."},
+          {v:1.572, tol:0.001, why:"You multiplied the share by 2. The quarter circle is π ÷ 4 of the square, so multiply the share by 4."}
         ]},
       {id:"t2u11-l7-x2", type:"mcq", after:5, q:"A town simulates its new bus schedule. The model assumes every bus leaves exactly on time. It predicts that nobody waits more than 10 minutes. What is the main weakness?", options:[
-          {t:"The assumption that buses are always on time; real delays would make waits longer", ok:true, why:"Right. A simulation is only as good as its assumptions, and this one leaves out delays, which matter most for waiting times."},
-          {t:"It should have used a seed", why:"A seed makes the run repeatable. It doesn’t fix an assumption that is wrong."},
-          {t:"It ran too many trials", why:"More trials make an estimate steadier. The problem here is what the model leaves out."},
-          {t:"Simulations can’t be used for transport", why:"They are used for traffic and transport all the time. The question is what each one assumes."}
+          {t:"The assumption that buses are always on time; real delays would make waits longer", ok:true, why:"A simulation can only be as good as its assumptions. This one leaves out delays, and delays matter most for waiting times."},
+          {t:"It should have used a seed", why:"With a seed, the town could repeat the run and get the same result. The wrong assumption would still be there."},
+          {t:"It ran too many trials", why:"More trials make an estimate steadier, so they don’t hurt. The problem here is something the model leaves out."},
+          {t:"Simulations can’t be used for transport", why:"People use simulations for traffic and transport all the time. You just need to ask what each one assumes."}
         ]}
     ],
    apply:{intro:"Run your own simulations and watch the estimates settle.", tasks:[
@@ -1037,76 +1037,76 @@ ICA.addUnit({
   checkpoint:["t2u11-q02", "t2u11-q06", "t2u11-q09", "t2u11-q11", "t2u11-q13", "t2u11-q17", "t2u11-q21", "t2u11-q25", "t2u11-q30", "t2u11-q32", "t2u11-q39", "t2u11-q43"],
   cpBank:[
     {id:"t2u11-cp01", lesson:"t2u11-l1", level:1, q:"Ama is drawing a flowchart. Which shape should hold the step “Show the total on screen”?", options:[
-        {t:"A diamond", why:"Diamonds hold yes-or-no questions. Showing a value isn’t a question."},
+        {t:"A diamond", why:"Diamonds hold yes-or-no questions, and showing a value isn’t a question."},
         {t:"A parallelogram", ok:true, why:"Showing a result is output, and parallelograms are for input and output."},
         {t:"A rounded box (oval)", why:"Rounded boxes mark only the start and the end."},
-        {t:"An arrow", why:"Arrows join shapes and show what happens next; they don’t hold steps."}
+        {t:"An arrow", why:"Arrows join the shapes and show what happens next. They don’t hold steps."}
       ]},
     {id:"t2u11-cp02", lesson:"t2u11-l2", level:2, q:"A train app keeps 2,000 station names in alphabetical order. At most, how many checks does binary search need to find one?", options:[
-        {t:"10", why:"10 checks are enough for up to 1,023 items. 2,000 needs one more halving."},
-        {t:"1,000", why:"That’s linear search’s average. Binary search halves what’s left each time."},
-        {t:"11", ok:true, why:"2,000 halves to 1,000, 500, 250, 125, 62, 31, 15, 7, 3 and 1: ten halvings, then one last check."},
-        {t:"2,000", why:"That’s linear search’s worst case, not binary search’s."}
+        {t:"10", why:"With 10 checks, you can search up to 1,023 items. A list of 2,000 needs one more halving."},
+        {t:"1,000", why:"Linear search would need about 1,000 checks on average. Binary search halves what’s left each time."},
+        {t:"11", ok:true, why:"If you keep halving 2,000, you get 1,000, 500, 250, 125, 62, 31, 15, 7, 3 and 1. You need ten halvings and then one last check."},
+        {t:"2,000", why:"Linear search would need 2,000 checks in the worst case. Binary search needs far fewer."}
       ]},
     {id:"t2u11-cp03", lesson:"t2u11-l6", level:2, q:"What does `sorted([\"kiwi\", \"Fig\", \"apple\"], key=len)` give?", options:[
-        {t:"['Fig', 'apple', 'kiwi']", why:"That’s plain text order, with capitals first. `key=len` sorts by length instead."},
-        {t:"['apple', 'Fig', 'kiwi']", why:"That ignores capitals, like `key=str.lower`. Here only the lengths matter."},
-        {t:"['apple', 'kiwi', 'Fig']", why:"That’s longest first. Without `reverse=True`, the shortest comes first."},
-        {t:"['Fig', 'kiwi', 'apple']", ok:true, why:"The key is each word’s length: 3, 4 and 5 letters, so shortest first."}
+        {t:"['Fig', 'apple', 'kiwi']", why:"This is plain text order, with capitals first. `key=len` sorts by length instead."},
+        {t:"['apple', 'Fig', 'kiwi']", why:"This order ignores capitals, like `key=str.lower`. Here only the lengths matter."},
+        {t:"['apple', 'kiwi', 'Fig']", why:"You put the longest first. Without `reverse=True`, the shortest comes first."},
+        {t:"['Fig', 'kiwi', 'apple']", ok:true, why:"The key is the length of each word. The words have 3, 4 and 5 letters, and the shortest comes first."}
       ]},
     {id:"t2u11-cp04", lesson:"t2u11-l4", level:1, q:"Which operation takes about the same time however big the collection gets?", options:[
         {t:"Looking up a key in a dictionary", ok:true, why:"Python goes straight to where the key is stored, so the lookup is O(1)."},
-        {t:"Checking `x in a_list`", why:"That’s a linear search: O(n). A longer list means more checks."},
-        {t:"Finding the largest item with `max()`", why:"The largest could be anywhere, so every item is looked at: O(n)."},
-        {t:"Sorting a list with `sorted()`", why:"Sorting is O(n log n): more data, more work."}
+        {t:"Checking `x in a_list`", why:"On a list, `in` is a linear search, O(n). A longer list means more checks."},
+        {t:"Finding the largest item with `max()`", why:"The largest item could be anywhere, so Python looks at every one. The work is O(n)."},
+        {t:"Sorting a list with `sorted()`", why:"Sorting is O(n log n), so more data means more work."}
       ]},
     {id:"t2u11-cp05", lesson:"t2u11-l5", level:2, q:"What does this print?\n\n`def stars(n):`\n`    if n == 0:`\n`        return \"\"`\n`    return \"*\" + stars(n - 1)`\n\n`print(stars(3))`", options:[
-        {t:"`*`", why:"Each call adds its own star to what the smaller call returns, so the stars add up."},
+        {t:"`*`", why:"Each call adds its own star to what the smaller call returns, so you get more than one."},
         {t:"Nothing at all", why:"Only `stars(0)` returns an empty string. The calls above it each add a star."},
-        {t:"`***`", ok:true, why:"`stars(3)` is \"*\" + `stars(2)`, which is \"*\" + \"*\" + `stars(1)`… down to `stars(0)`, which is \"\". Three stars."},
-        {t:"A RecursionError", why:"There’s a base case (`n == 0`), and each call subtracts 1, so it is reached."}
+        {t:"`***`", ok:true, why:"`stars(3)` is \"*\" + `stars(2)`, which is \"*\" + \"*\" + `stars(1)`, and so on down to `stars(0)`, which is \"\". So three stars are printed."},
+        {t:"A RecursionError", why:"The base case is `n == 0`. Each call subtracts 1, so the function gets there and stops."}
       ]},
     {id:"t2u11-cp06", lesson:"t2u11-l1", level:3, q:"Fatima’s pseudocode for “is the target in the list?” says: FOR EACH item IN list: IF item = target THEN RETURN “found” ELSE RETURN “not found”. What’s wrong?", options:[
-        {t:"It should use binary search instead, because that is always faster than a loop", why:"Binary search needs sorted data, and the bug here is in the logic, not the method."},
-        {t:"The IF should test `item > target`", why:"Equality is the right test for “is it there?”."},
-        {t:"Pseudocode can’t contain RETURN", why:"RETURN is a normal pseudocode keyword."},
-        {t:"It gives up after the first item; “not found” belongs after the loop", ok:true, why:"Trace it: if the first item doesn’t match, it returns “not found” straight away. Only after checking every item can it say that."}
+        {t:"It should use binary search instead, because that is always faster than a loop", why:"Binary search needs sorted data, and a different search method wouldn’t fix this bug. The mistake is in the logic."},
+        {t:"The IF should test `item > target`", why:"To find out whether the target is there, you have to test whether the item is equal to it."},
+        {t:"Pseudocode can’t contain RETURN", why:"RETURN is a normal word to use in pseudocode."},
+        {t:"It gives up after the first item; “not found” belongs after the loop", ok:true, why:"If you trace it, you’ll see that it returns “not found” as soon as the first item doesn’t match. It can only say that after it has checked every item."}
       ]},
     {id:"t2u11-cp07", lesson:"t2u11-l2", level:3, q:"A word game checks every typed word against a fixed list of 40,000 allowed words, all day, for thousands of players. Which plan fits best?", options:[
-        {t:"Sort the word list once, then binary search for each typed word", ok:true, why:"The sorting cost is paid once and shared by every search; each search then needs at most 16 checks. (A set of the allowed words would be another good choice.)"},
-        {t:"Linear search through the whole unsorted list, every time a word is typed", why:"Up to 40,000 checks per word, thousands of times: far more work than sorting once."},
-        {t:"Sort the list again before every single search", why:"Re-sorting a list that never changes wastes the work each time."},
-        {t:"Binary search on the list as it arrived, unsorted", why:"Binary search on unsorted data can miss allowed words without any error."}
+        {t:"Sort the word list once, then binary search for each typed word", ok:true, why:"The game sorts the list once, and every search benefits from it. Each search then needs at most 16 checks. (A set of the allowed words would be another good choice.)"},
+        {t:"Linear search through the whole unsorted list, every time a word is typed", why:"Each word could need up to 40,000 checks, thousands of times a day. That’s far more work than sorting once."},
+        {t:"Sort the list again before every single search", why:"The list never changes, so sorting it again before every search is wasted work."},
+        {t:"Binary search on the list as it arrived, unsorted", why:"On unsorted data, binary search can miss allowed words, and you won’t see any error."}
       ]},
     {id:"t2u11-cp08", lesson:"t2u11-l3", level:2, q:"Selection sort on 1,000 items makes about 500,000 comparisons. Roughly how many on 3,000 items?", options:[
-        {t:"About 1,500,000 (3 times as many)", why:"That’s linear growth. Selection sort compares pairs, so it grows with the square of n."},
-        {t:"About 4,500,000 (9 times as many)", ok:true, why:"It’s O(n²): three times the items means 3² = 9 times the comparisons."},
-        {t:"About 3,000,000 (6 times as many)", why:"There’s no doubling rule here. Squaring the size ratio gives 9."},
-        {t:"About 13,500,000 (27 times as many)", why:"That’s 3³, cubic growth. Selection sort is quadratic: 3²."}
+        {t:"About 1,500,000 (3 times as many)", why:"You multiplied by 3, which would be linear growth. Selection sort compares pairs, so its work grows with the square of n."},
+        {t:"About 4,500,000 (9 times as many)", ok:true, why:"Selection sort is O(n²), so three times the items means 3² = 9 times the comparisons."},
+        {t:"About 3,000,000 (6 times as many)", why:"You multiplied by 6, but there’s no doubling here. Square the size ratio, 3, and you get 9."},
+        {t:"About 13,500,000 (27 times as many)", why:"You used 3³, which is cubic growth. Selection sort is quadratic, so use 3²."}
       ]},
     {id:"t2u11-cp09", lesson:"t2u11-l4", level:3, q:"Dmitri’s code: `for name in guests:` then `if name in banned:` inside, with both `guests` and `banned` lists of n names. What’s its Big-O?", options:[
-        {t:"O(n), because the code has only one `for` loop, so it goes through once", why:"`in` on a list is a hidden loop, so there are really two nested loops."},
-        {t:"O(1), because `in` is a single operator", why:"One operator can still do lots of work. On a list, `in` checks items one by one."},
-        {t:"O(n²), because `in` on a list searches it on every pass", ok:true, why:"n passes, each with a linear search of up to n names. Making `banned` a set would make it O(n)."},
-        {t:"O(log n), because names can be sorted", why:"Nothing here halves the data; the lists are searched one item at a time."}
+        {t:"O(n), because the code has only one `for` loop, so it goes through once", why:"On a list, `in` has to loop through the items too, so there are really two nested loops."},
+        {t:"O(1), because `in` is a single operator", why:"A single operator can still do lots of work. On a list, `in` checks the items one by one."},
+        {t:"O(n²), because `in` on a list searches it on every pass", ok:true, why:"The loop makes n passes, and each one is a linear search of up to n names. If `banned` were a set, the code would be O(n)."},
+        {t:"O(log n), because names can be sorted", why:"The code never halves the data. It searches the lists one item at a time."}
       ]},
     {id:"t2u11-cp10", lesson:"t2u11-l7", level:1, q:"Why might someone put `random.seed(10)` at the top of a simulation?", options:[
-        {t:"To make the numbers more random", why:"A seed doesn’t make numbers more random; it makes them repeatable."},
-        {t:"To make it safe for generating passwords", why:"The `random` module isn’t for security. The `secrets` module is."},
+        {t:"To make the numbers more random", why:"The numbers aren’t any more random with a seed, but you can get the same ones again."},
+        {t:"To make it safe for generating passwords", why:"The `random` module isn’t meant for security. For passwords, use the `secrets` module."},
         {t:"To make the simulation run faster", why:"A seed has no effect on speed."},
-        {t:"So that every run gives the same results", ok:true, why:"The seed fixes where the pseudo-random sequence starts, which helps testing and sharing."}
+        {t:"So that every run gives the same results", ok:true, why:"The seed fixes where the pseudo-random sequence starts. This helps when you test a simulation or share it."}
       ]},
     {id:"t2u11-cp11", lesson:"t2u11-l5", level:3, q:"Ana writes binary search recursively and runs it on 1,000,000 sorted items. Will it hit Python’s recursion limit of about 1,000 calls?", options:[
-        {t:"Yes: recursion makes one call per item, so it will need a million calls", why:"Binary search doesn’t make one call per item. Each call halves the range."},
-        {t:"Yes: recursion always hits the limit on big data", why:"Depth is what matters. Halving keeps the depth tiny."},
-        {t:"No: each call halves the range, so it goes only about 20 calls deep", ok:true, why:"The depth is about log₂ of a million, around 20, far below the limit."},
-        {t:"No: Python has no recursion limit", why:"It does, about 1,000 by default. This search just stays well under it."}
+        {t:"Yes: recursion makes one call per item, so it will need a million calls", why:"Binary search doesn’t need one call per item, because each call halves the range."},
+        {t:"Yes: recursion always hits the limit on big data", why:"The limit is about how deep the calls go. Halving keeps the depth tiny, even with big data."},
+        {t:"No: each call halves the range, so it goes only about 20 calls deep", ok:true, why:"The depth is about log₂ of a million, which is around 20. The limit is much higher."},
+        {t:"No: Python has no recursion limit", why:"Python does have a limit, about 1,000 calls by default. This search stays well under it."}
       ]},
     {id:"t2u11-cp12", lesson:"t2u11-l5", level:2, q:"What does `count_items([\"a\", \"b\", \"c\"])` return?\n\n`def count_items(items):`\n`    if items == []:`\n`        return 0`\n`    return 1 + count_items(items[1:])`", options:[
-        {t:"2", why:"Every item adds 1 before the list shrinks, including the last one, “c”."},
+        {t:"2", why:"Every item adds 1 before the list shrinks, and that includes the last one, “c”."},
         {t:"0", why:"Only the empty list returns 0. Each call before it adds 1."},
-        {t:"4", why:"The empty list at the end adds nothing; it returns 0."},
-        {t:"3", ok:true, why:"Each call adds 1 and passes on a list one item shorter: 1 + 1 + 1 + 0 = 3."}
+        {t:"4", why:"The empty list at the end returns 0, so it doesn’t add anything."},
+        {t:"3", ok:true, why:"Each call adds 1 and passes on a list that’s one item shorter, so you get 1 + 1 + 1 + 0 = 3."}
       ]}
   ],
   codex:[
@@ -1275,316 +1275,316 @@ ICA.addUnit({
   ],
   bank:[
    {id:"t2u11-q01", lesson:"t2u11-l1", level:1, q:"What is an algorithm?", options:[
-        {t:"Precise steps from an input to an output, then stop", ok:true, why:"That’s the definition: clear input and output, precise steps, and an end. It can be written in English, pseudocode or any programming language."},
-        {t:"Any program written in Python", why:"A program is an algorithm written in one particular language. The algorithm is the method itself, and it exists before any code."},
-        {t:"A diagram made of boxes and arrows that shows a program", why:"That’s a flowchart, which is one way to *show* an algorithm, not the algorithm itself."},
-        {t:"A step that only a computer can carry out", why:"Recipes, long division and fire-drill plans are algorithms too. People can follow them as well as computers."}
+        {t:"Precise steps from an input to an output, then stop", ok:true, why:"An algorithm has a clear input and output, precise steps, and an end. You can write one in English, in pseudocode or in any programming language."},
+        {t:"Any program written in Python", why:"A program is an algorithm written in one particular language. The algorithm is the method, and you can have it before you write any code."},
+        {t:"A diagram made of boxes and arrows that shows a program", why:"A diagram like this is a flowchart. It’s one way to *show* an algorithm."},
+        {t:"A step that only a computer can carry out", why:"Recipes, long division and fire-drill plans are algorithms too, and people can follow them as well as computers."}
       ]},
    {id:"t2u11-q02", lesson:"t2u11-l1", level:2, q:"Priya must write a program that makes a weekly attendance report for her running club, and it feels too big to start. What does **decomposition** suggest?", options:[
-        {t:"Start typing code and fix things as they go wrong", why:"Without a plan, gaps in the logic turn into confusing bugs later. Planning first is quicker overall."},
-        {t:"Look for a single Python function that does the whole job", why:"There’s rarely one function for a whole task. Splitting it up shows which ready-made tools fit which step."},
-        {t:"Split it into smaller steps until each one is codeable", ok:true, why:"Right. For example: read the sign-ins, count each week, print a table. Keep breaking it down until every step is something Python can do: a list, a loop, an `if`, a `print()`."},
-        {t:"Draw what the final report should look like, then stop", why:"Knowing the output helps, but it doesn’t say how to get there. Decomposition is about the steps."}
+        {t:"Start typing code and fix things as they go wrong", why:"Without a plan, gaps in your logic turn into confusing bugs later. It’s quicker overall to plan first."},
+        {t:"Look for a single Python function that does the whole job", why:"You’ll rarely find one function for a whole task. When you split the task up, you can see which ready-made tools fit which step."},
+        {t:"Split it into smaller steps until each one is codeable", ok:true, why:"Priya could read the sign-ins, count each week, and print a table. She keeps breaking the job down until every step is something Python can do, such as a list, a loop, an `if` or a `print()`."},
+        {t:"Draw what the final report should look like, then stop", why:"It helps to know what the report should look like, but Priya still needs to know how to get there. Decomposition is about the steps."}
       ]},
    {id:"t2u11-q03", lesson:"t2u11-l1", level:2, q:"Follow this flowchart with the prices 4, 6 and 5.\n\nStart → (rectangle) set total to 0 → (diamond) More prices? If yes: (rectangle) add the next price to total, then back to the diamond. If no: (parallelogram) show total → End.\n\nWhat is shown?", options:[
-        {t:"15", ok:true, why:"Right. The loop goes round three times: total becomes 4, then 10, then 15. When no prices are left, the “no” arrow leads to the output, which shows 15."},
-        {t:"5", why:"That is only the last price. The rectangle **adds** each price to the total; it doesn’t replace it."},
-        {t:"0", why:"The total starts at 0, but the “yes” arrow adds a price on each pass before the output is reached."},
+        {t:"15", ok:true, why:"The loop goes around three times, and total becomes 4, then 10, then 15. When there are no prices left, the “no” arrow leads to the output, which shows 15."},
+        {t:"5", why:"You took only the last price. The rectangle **adds** each price to the total and doesn’t replace it."},
+        {t:"0", why:"The total starts at 0, but on each pass the “yes” arrow adds a price. The output comes after that."},
         {t:"4, then 10, then 15", why:"The parallelogram (output) comes after the “no” arrow, so it runs once, at the end. Only the final total is shown."}
       ]},
    {id:"t2u11-q04", lesson:"t2u11-l1", level:1, q:"What is pseudocode for?", options:[
-        {t:"Planning an algorithm’s logic in plain words, for people", ok:true, why:"Right. No computer runs it. It lets you plan and share the steps without worrying about colons, brackets or exact names."},
-        {t:"A simpler language that computers run faster than Python", why:"No computer runs pseudocode at all. It’s a planning tool for people."},
-        {t:"A list of the errors a program might show", why:"Errors appear in tracebacks. Pseudocode describes the steps of an algorithm."},
-        {t:"Code that is hidden from the people using an app", why:"Pseudocode isn’t part of a running app. It’s written before, or alongside, the real code."}
+        {t:"Planning an algorithm’s logic in plain words, for people", ok:true, why:"Pseudocode is written for people, and no computer runs it. You can plan and share the steps without worrying about colons, brackets or exact names."},
+        {t:"A simpler language that computers run faster than Python", why:"Computers don’t run pseudocode at all. People use it to plan."},
+        {t:"A list of the errors a program might show", why:"You see errors in tracebacks. Pseudocode describes the steps of an algorithm."},
+        {t:"Code that is hidden from the people using an app", why:"Pseudocode isn’t part of a running app. You write it before the real code, or alongside it."}
       ]},
    {id:"t2u11-q05", lesson:"t2u11-l1", level:2, q:"Trace this. What does it print?\n\n`total = 0`\n`for n in [3, 5, 2]:`\n`    total = total + n * 2`\n`print(total)`", options:[
-        {t:"10", why:"That adds the numbers but forgets the `* 2`. Each one is doubled before it’s added."},
-        {t:"20", ok:true, why:"Right. total goes 0 → 6 → 16 → 20, adding 3 × 2, then 5 × 2, then 2 × 2."},
-        {t:"4", why:"That’s only the last item doubled. `total` keeps a running sum across all three passes."},
-        {t:"16", why:"That stops before the last item. The loop runs once for every item, including the 2."}
+        {t:"10", why:"You added the numbers but forgot the `* 2`. Each one is doubled before it’s added."},
+        {t:"20", ok:true, why:"The total goes 0 → 6 → 16 → 20, because the loop adds 3 × 2, then 5 × 2, then 2 × 2."},
+        {t:"4", why:"You doubled only the last item. `total` keeps a running sum across all three passes."},
+        {t:"16", why:"You stopped before the last item. The loop runs once for every item, including the 2."}
       ]},
    {id:"t2u11-q06", lesson:"t2u11-l1", level:3, q:"Kenji’s `largest(numbers)` starts with `biggest = 0`. It gives the right answer for `[3, 8, 5]`. Which test would reveal the bug?", options:[
-        {t:"`[8, 8, 8]`", why:"Ties work: 8 > 0, so `biggest` becomes 8 and stays there. The answer is right."},
-        {t:"`[0, 5, 2]`", why:"This gives 5, which is right. A 0 in the list doesn’t expose the bug."},
-        {t:"`[-4, -9, -1]`", ok:true, why:"Right. No number is bigger than 0, so the function returns 0, which isn’t even in the list. The answer should be -1."},
-        {t:"`[100, 2]`", why:"This gives 100, which is right. Any list with a positive number hides the bug."}
+        {t:"`[8, 8, 8]`", why:"The function gets this one right: 8 > 0, so `biggest` becomes 8 and stays there."},
+        {t:"`[0, 5, 2]`", why:"The function returns 5, which is right. A 0 in the list doesn’t reveal the bug."},
+        {t:"`[-4, -9, -1]`", ok:true, why:"No number here is bigger than 0, so the function returns 0, which isn’t even in the list. The answer should be -1."},
+        {t:"`[100, 2]`", why:"The function returns 100, which is right. Any list with a positive number hides the bug."}
       ]},
    {id:"t2u11-q07", lesson:"t2u11-l1", level:3, q:"Lucía’s function passed three tests: `[4, 7]`, `[10, 2, 6]` and `[1, 1]`. Before she trusts it, what should she test next?", options:[
-        {t:"Three more lists like the ones that already passed", why:"More of the same kind of input tells her little new. Bugs hide at the edges."},
-        {t:"A very long list of similar positive numbers", why:"Length alone rarely reveals logic bugs. The strange inputs are the useful ones."},
-        {t:"Nothing: three passing tests prove it works", why:"Tests only prove that those inputs work. A program must be right for every allowed input."},
-        {t:"Edge cases: an empty list, one item, negatives", ok:true, why:"Right. Edge cases are where plans most often break, like dividing by zero on an empty list or starting a maximum at 0."}
+        {t:"Three more lists like the ones that already passed", why:"Lucía won’t learn much from more inputs of the same kind. Bugs are usually found with unusual inputs."},
+        {t:"A very long list of similar positive numbers", why:"A long list on its own rarely reveals a logic bug. Unusual inputs are more useful."},
+        {t:"Nothing: three passing tests prove it works", why:"The tests only prove that the function works for those three inputs. A program must be right for every allowed input."},
+        {t:"Edge cases: an empty list, one item, negatives", ok:true, why:"Plans break most often on edge cases. For example, a function may divide by zero on an empty list, or start a maximum at 0."}
       ]},
    {id:"t2u11-q08", lesson:"t2u11-l1", level:2, q:"Tomás fills in a table with one column per variable and one row per step of a loop, writing each value as it changes. What is he doing?", options:[
-        {t:"Tracing the algorithm by hand", ok:true, why:"Right. A trace table follows the code step by step, showing exactly why it gives its answer."},
-        {t:"Writing pseudocode", why:"Pseudocode describes the steps. A trace table records what happens when you follow them with real values."},
-        {t:"Drawing a flowchart", why:"A flowchart shows the steps as shapes and arrows. This table shows variable values over time."},
-        {t:"Decomposing the problem", why:"Decomposition splits a task into smaller parts. Tracing checks how existing steps behave."}
+        {t:"Tracing the algorithm by hand", ok:true, why:"Tomás is making a trace table. It follows the code step by step and shows why it gives its answer."},
+        {t:"Writing pseudocode", why:"Pseudocode describes the steps. In a trace table, you write down what happens when you follow them with real values."},
+        {t:"Drawing a flowchart", why:"A flowchart shows the steps as shapes and arrows. Tomás’s table shows how the values of the variables change."},
+        {t:"Decomposing the problem", why:"Decomposing means splitting a task into smaller parts. Tomás already has the steps and is checking how they behave."}
       ]},
    {id:"t2u11-q09", lesson:"t2u11-l1", level:3, q:"Amara’s flowchart for “ask for a PIN until it’s correct” has a diamond “PIN correct?”. Its “no” arrow leads to the End shape. What’s wrong?", options:[
-        {t:"The question should be in a rectangle, not a diamond", why:"A yes-or-no question belongs in a diamond. The shape is right; the arrow isn’t."},
-        {t:"A wrong PIN should loop back to “ask for PIN”, not end the program", ok:true, why:"Right. “Until it’s correct” means repeating. In a flowchart, repetition is an arrow leading back up to an earlier step."},
-        {t:"Flowcharts can’t show repetition, so this needs pseudocode", why:"They can: an arrow pointing back to an earlier shape is exactly how a loop is drawn."},
-        {t:"It needs a parallelogram at the start instead of a rounded box", why:"Start and end are rounded boxes. The problem is where the “no” arrow goes."}
+        {t:"The question should be in a rectangle, not a diamond", why:"A yes-or-no question belongs in a diamond, so the shape is right. Look at the arrow instead."},
+        {t:"A wrong PIN should loop back to “ask for PIN”, not end the program", ok:true, why:"“Until it’s correct” means that the program has to repeat the question. In a flowchart, you show this with an arrow leading back up to an earlier step."},
+        {t:"Flowcharts can’t show repetition, so this needs pseudocode", why:"Flowcharts can show repetition. You draw a loop as an arrow pointing back to an earlier shape."},
+        {t:"It needs a parallelogram at the start instead of a rounded box", why:"The start and the end are both rounded boxes, so that part is right. The problem is where the “no” arrow goes."}
       ]},
    {id:"t2u11-q10", lesson:"t2u11-l2", level:1, q:"What must be true of a list before binary search can be used on it?", options:[
-        {t:"It must contain only numbers", why:"Text can be binary searched too, as long as it’s in order (think of a dictionary)."},
-        {t:"Its length must be a power of 2, such as 16 or 1,024", why:"Any length works. The middle is found with `(low + high) // 2`, which handles odd sizes."},
-        {t:"It must be sorted by the value being searched for", ok:true, why:"Right. Sorted order is what lets one check rule out a whole half."},
-        {t:"It must have no repeated items", why:"Repeats don’t stop binary search from finding a match. Being sorted is what matters."}
+        {t:"It must contain only numbers", why:"You can use binary search on text too, as long as it’s in order. Think of a dictionary."},
+        {t:"Its length must be a power of 2, such as 16 or 1,024", why:"The list can have any length. `(low + high) // 2` finds the middle, even when the size is odd."},
+        {t:"It must be sorted by the value being searched for", ok:true, why:"When the list is in order, one check can rule out a whole half."},
+        {t:"It must have no repeated items", why:"Binary search can still find a match when there are repeats. Something else has to be true of the list."}
       ]},
    {id:"t2u11-q11", lesson:"t2u11-l2", level:2, q:"An unsorted list holds 80 parcel codes, and the code Ana wants is the **last** one. How many codes does linear search check?", options:[
-        {t:"40", why:"That’s about the average for a random position. The last item is the worst case."},
-        {t:"7", why:"That’s about what binary search would need, but binary search only works on sorted data."},
-        {t:"80", ok:true, why:"Right. Linear search checks one at a time from the start, so the last item is found on the 80th check."},
-        {t:"1", why:"That’s the best case, when the target is first."}
+        {t:"40", why:"Linear search checks about 40 codes on average, when the code could be anywhere. Here it’s the last one, which is the worst case."},
+        {t:"7", why:"Binary search would need about 7 checks, but it only works on sorted data."},
+        {t:"80", ok:true, why:"Linear search starts at the beginning and checks one code at a time, so it finds the last of 80 codes on the 80th check."},
+        {t:"1", why:"Linear search needs only 1 check in the best case, when the target is first."}
       ]},
    {id:"t2u11-q12", lesson:"t2u11-l2", level:2, q:"About how many checks does binary search need, at most, in a sorted list of 1,000,000 items?", options:[
-        {t:"20", ok:true, why:"Right. A million can be halved about 20 times before one item is left (2²⁰ is just over a million)."},
-        {t:"1,000", why:"That would be far too many. Each check halves what’s left, so the count grows very slowly."},
-        {t:"500,000", why:"That’s linear search’s average for an item that’s there. Binary search throws away half each time."},
-        {t:"1,000,000", why:"That’s linear search’s worst case."}
+        {t:"20", ok:true, why:"You can halve a million about 20 times before one item is left (2²⁰ is just over a million)."},
+        {t:"1,000", why:"Binary search needs far fewer. Each check halves what’s left, so the number of checks grows very slowly."},
+        {t:"500,000", why:"Linear search would check about 500,000 items on average for one that’s there. Binary search throws away half each time."},
+        {t:"1,000,000", why:"Linear search would need a million checks in the worst case. Binary search needs far fewer."}
       ]},
    {id:"t2u11-q13", lesson:"t2u11-l2", level:3, q:"Oluwaseun’s contacts are sorted by name. He has a phone number and wants to know whose it is. What should his program do?", options:[
-        {t:"Binary search, because the contact list is already sorted, by name", why:"It’s sorted by name, not by number. Binary search needs the data sorted by the thing you’re looking for."},
-        {t:"Check each contact’s number, or build a dictionary keyed by number", ok:true, why:"Right. The order by name is no help for numbers, so it’s linear search, or a dictionary if he’ll do this often."},
-        {t:"Binary search on the names first, then on the numbers", why:"He doesn’t know the name; that’s what he’s trying to find out."},
-        {t:"Sort by name again, then binary search", why:"It’s already sorted by name. That still isn’t the order of the phone numbers."}
+        {t:"Binary search, because the contact list is already sorted, by name", why:"The contacts are sorted by name, not by number. Binary search needs the data sorted by the thing you’re looking for."},
+        {t:"Check each contact’s number, or build a dictionary keyed by number", ok:true, why:"Sorting by name doesn’t help you find a number, so his program has to use linear search. If he’ll do this often, a dictionary is better."},
+        {t:"Binary search on the names first, then on the numbers", why:"Oluwaseun doesn’t know the name. He’s trying to find it out."},
+        {t:"Sort by name again, then binary search", why:"The contacts are already sorted by name, and the phone numbers still aren’t in order."}
       ]},
    {id:"t2u11-q14", lesson:"t2u11-l2", level:2, q:"Using the lesson’s `linear_search`, what does `linear_search([\"tea\", \"jam\"], \"milk\")` return?", options:[
-        {t:"-1", why:"Some languages use -1 for “not found”, but this version returns `None`. In Python, -1 is a real position: the last item."},
-        {t:"0", why:"0 is the position of the first item. Returning it would wrongly say “milk” is first."},
-        {t:"A ValueError", why:"That’s what `.index()` does. This function finishes its loop and returns `None`."},
-        {t:"`None`", ok:true, why:"Right. The loop finds no match, so the function reaches `return None` after the loop."}
+        {t:"-1", why:"Some languages use -1 for “not found”, but this function doesn’t. In Python, -1 is a real position: the last item."},
+        {t:"0", why:"The first item is at position 0, so a result of 0 would wrongly say that “milk” comes first."},
+        {t:"A ValueError", why:"`.index()` would give a ValueError. This function finishes its loop and returns `None`."},
+        {t:"`None`", ok:true, why:"The loop finds no match, so the function reaches `return None` after the loop."}
       ]},
    {id:"t2u11-q15", lesson:"t2u11-l2", level:3, q:"A sorted list of 1,000 names needs at most 10 binary search checks. The list grows to 2,000 names. What’s the most it can need now?", options:[
-        {t:"11", ok:true, why:"Right. Doubling adds one halving: the first check cuts 2,000 back down to about 1,000."},
-        {t:"20", why:"That doubles the checks, as linear search would. Binary search grows far more slowly."},
-        {t:"10", why:"One more halving is needed, because 2,000 is more than 1,023, the most 10 checks can handle."},
-        {t:"2,000", why:"That’s linear search’s worst case."}
+        {t:"11", ok:true, why:"When the list doubles, you need one more halving. The first check cuts 2,000 back down to about 1,000."},
+        {t:"20", why:"You doubled the checks, as you would for linear search. With binary search, the number grows far more slowly."},
+        {t:"10", why:"With 10 checks, binary search can handle at most 1,023 names. 2,000 is more than that, so it needs one more halving."},
+        {t:"2,000", why:"Linear search would need 2,000 checks in the worst case. Binary search needs far fewer."}
       ]},
    {id:"t2u11-q16", lesson:"t2u11-l2", level:2, q:"Dmitri writes `low = mid` instead of `low = mid + 1` in his binary search. What can happen?", options:[
-        {t:"It still works, only a little more slowly than usual", why:"It doesn’t always work: `mid` can come out the same on every round."},
-        {t:"It returns the wrong position", why:"The danger isn’t a wrong answer but no answer at all."},
-        {t:"The loop may never end, because `low` stops moving", ok:true, why:"Right. With two items left, `mid` equals `low`; setting `low = mid` changes nothing, so the same check repeats forever."},
-        {t:"It crashes straight away with an IndexError", why:"`mid` stays inside the list, so there’s no IndexError. It just loops."}
+        {t:"It still works, only a little more slowly than usual", why:"The search doesn’t always work, because `mid` can come out the same on every round."},
+        {t:"It returns the wrong position", why:"The danger is that Dmitri gets no answer at all, rather than a wrong one."},
+        {t:"The loop may never end, because `low` stops moving", ok:true, why:"With two items left, `mid` equals `low`. Then `low = mid` changes nothing, so the same check repeats forever."},
+        {t:"It crashes straight away with an IndexError", why:"`mid` stays inside the list, so there’s no IndexError."}
       ]},
    {id:"t2u11-q17", lesson:"t2u11-l2", level:3, q:"A library app looks up books by ISBN thousands of times a day in a list of 50,000 ISBNs that changes once a month. Which plan makes sense?", options:[
-        {t:"Linear search every time, because sorting is expensive", why:"Sorting once a month is cheap compared with thousands of slow searches a day."},
-        {t:"Sort the list before every single search", why:"Sorting each time wastes far more work than it saves."},
-        {t:"Binary search on the list as it arrives, unsorted", why:"Binary search on unsorted data gives wrong answers."},
-        {t:"Keep it sorted (re-sort monthly) and use binary search", ok:true, why:"Right. The sorting cost is shared by thousands of fast searches. (A dictionary keyed by ISBN would also work well.)"}
+        {t:"Linear search every time, because sorting is expensive", why:"The app would only need to sort once a month. That costs little compared with thousands of slow searches a day."},
+        {t:"Sort the list before every single search", why:"Sorting before every search takes far more work than it saves."},
+        {t:"Binary search on the list as it arrives, unsorted", why:"On unsorted data, binary search can give wrong answers."},
+        {t:"Keep it sorted (re-sort monthly) and use binary search", ok:true, why:"The list is sorted once, and then thousands of searches are fast. (A dictionary keyed by ISBN would also work well.)"}
       ]},
    {id:"t2u11-q18", lesson:"t2u11-l2", level:1, q:"Why does doubling a sorted list add only **one** check to binary search?", options:[
-        {t:"Python remembers earlier searches", why:"Nothing is remembered between searches. It’s the halving that makes it cheap."},
-        {t:"One extra halving brings the list back down to its old size", ok:true, why:"Right. The first check of a 2,000-item list leaves about 1,000, and from there it’s the same as before."},
-        {t:"Binary search only ever looks at half the list", why:"It looks at a few items, chosen by repeated halving: about log₂ n of them."},
-        {t:"It checks two items at every step", why:"It checks one item per step: the middle of what’s left."}
+        {t:"Python remembers earlier searches", why:"Python doesn’t remember anything between searches. Binary search is fast because it keeps halving the list."},
+        {t:"One extra halving brings the list back down to its old size", ok:true, why:"The first check of a 2,000-item list leaves about 1,000 items, and from there the search is the same as before."},
+        {t:"Binary search only ever looks at half the list", why:"Binary search looks at only a few items, about log₂ n of them. It chooses them by halving the list again and again."},
+        {t:"It checks two items at every step", why:"Binary search checks one item at every step, the one in the middle of what’s left."}
       ]},
    {id:"t2u11-q19", lesson:"t2u11-l3", level:1, q:"Which description is **selection sort**?", options:[
-        {t:"Take the next item and slide it left into place among the sorted items", why:"That’s insertion sort."},
-        {t:"Swap neighboring items that are out of order, and repeat until no swaps are needed", why:"That’s bubble sort."},
-        {t:"Split the list in half, sort each half, and merge them", why:"That describes merge sort, a faster recursive sort."},
-        {t:"Find the smallest remaining item and swap it into the next position", ok:true, why:"Right. Each pass selects the smallest of the unsorted part and moves it to the end of the sorted part."}
+        {t:"Take the next item and slide it left into place among the sorted items", why:"Sliding the next item left into its place is how insertion sort works."},
+        {t:"Swap neighboring items that are out of order, and repeat until no swaps are needed", why:"Bubble sort works this way, by swapping neighbors."},
+        {t:"Split the list in half, sort each half, and merge them", why:"Splitting, sorting and merging is how merge sort works. It’s a faster, recursive sort."},
+        {t:"Find the smallest remaining item and swap it into the next position", ok:true, why:"Each pass selects the smallest item of the unsorted part and moves it to the end of the sorted part."}
       ]},
    {id:"t2u11-q20", lesson:"t2u11-l3", level:2, q:"Insertion sort runs on `[4, 1, 3]`. What is the list after the **first** insertion?", options:[
-        {t:"`[1, 4, 3]`", ok:true, why:"Right. The first item to insert is 1; it slides left past 4. 3 hasn’t been touched yet."},
-        {t:"`[1, 3, 4]`", why:"That’s the finished list, after the second insertion."},
-        {t:"`[4, 1, 3]`", why:"Something does move: 1 is smaller than 4, so it slides left."},
-        {t:"`[3, 1, 4]`", why:"Insertion sort takes items from the left in order. Nothing swaps 4 and 3 here."}
+        {t:"`[1, 4, 3]`", ok:true, why:"The first item to insert is 1, and it slides left past 4. The 3 hasn’t been touched yet."},
+        {t:"`[1, 3, 4]`", why:"The list looks like this at the end, after the second insertion."},
+        {t:"`[4, 1, 3]`", why:"The list does change, because 1 is smaller than 4 and slides left."},
+        {t:"`[3, 1, 4]`", why:"Insertion sort takes the items in order from the left, so it doesn’t swap 4 and 3 here."}
       ]},
    {id:"t2u11-q21", lesson:"t2u11-l6", level:2, q:"Fatima writes `scores = scores.sort()` and then `print(scores)`. What is printed?", options:[
-        {t:"The scores, sorted", why:"`.sort()` does sort the list, but it returns `None`, and that `None` is what gets stored in `scores`."},
-        {t:"The scores, unsorted", why:"The list was sorted, then thrown away when `scores` was set to `None`."},
-        {t:"`None`", ok:true, why:"Right. `.sort()` sorts in place and returns `None`. Write `scores.sort()` on its own line, or `scores = sorted(scores)`."},
-        {t:"An error", why:"No error: assigning `None` is allowed. That’s what makes this slip easy to miss."}
+        {t:"The scores, sorted", why:"`.sort()` does sort the list, but it returns `None`, and then `None` is stored in `scores`."},
+        {t:"The scores, unsorted", why:"The list was sorted, but Fatima lost it when `scores` was set to `None`."},
+        {t:"`None`", ok:true, why:"`.sort()` sorts the list in place and returns `None`. Write `scores.sort()` on its own line, or `scores = sorted(scores)`."},
+        {t:"An error", why:"Python lets you assign `None` to a variable, so there’s no error. This makes the slip easy to miss."}
       ]},
    {id:"t2u11-q22", lesson:"t2u11-l6", level:2, q:"What does `sorted([\"Zoe\", \"adam\", \"Bea\"])` give?", options:[
-        {t:"`['adam', 'Bea', 'Zoe']`", why:"That’s the order people expect, which needs `key=str.lower`. Plain sorting puts capitals first."},
-        {t:"`['Bea', 'Zoe', 'adam']`", ok:true, why:"Right. Every capital letter comes before every lowercase one, so “adam” sorts last."},
-        {t:"`['Zoe', 'Bea', 'adam']`", why:"Among the capitalized names, B comes before Z."},
-        {t:"`['adam', 'Zoe', 'Bea']`", why:"That’s not any sorted order. Capitals come first, then each group is in order."}
+        {t:"`['adam', 'Bea', 'Zoe']`", why:"Most people would expect this order, but it needs `key=str.lower`. Plain sorting puts capitals first."},
+        {t:"`['Bea', 'Zoe', 'adam']`", ok:true, why:"For Python, every capital letter comes before every lowercase one, so “adam” is last."},
+        {t:"`['Zoe', 'Bea', 'adam']`", why:"You’re right that “adam” comes last, but among the capitalized names, B comes before Z."},
+        {t:"`['adam', 'Zoe', 'Bea']`", why:"Capitals come first, and then each group is in alphabetical order. This list doesn’t follow either rule."}
       ]},
    {id:"t2u11-q23", lesson:"t2u11-l3", level:3, q:"Mei’s list of 5,000 timestamps is already sorted, except for 3 new ones added at the end. Which of the two sorts from this lesson will do much less work?", options:[
-        {t:"Selection sort, because it always does the same work", why:"Doing the same work on any input means it doesn’t benefit from the existing order: about 12.5 million comparisons here."},
-        {t:"Insertion sort, since nearly every item is in place", ok:true, why:"Right. Insertion sort makes one comparison for each item already in place (about 5,000). It also makes at most about 5,000 more for each new item it slides left. That is around 20,000 at most, against about 12.5 million for selection sort."},
-        {t:"Both do the same amount", why:"Selection sort ignores existing order; insertion sort takes advantage of it."},
-        {t:"Neither: sorted data makes both slower", why:"Sorted data is insertion sort’s best case."}
+        {t:"Selection sort, because it always does the same work", why:"Selection sort does the same work on any input, so it doesn’t benefit from data that’s already in order. Here it would make about 12.5 million comparisons."},
+        {t:"Insertion sort, since nearly every item is in place", ok:true, why:"Insertion sort makes one comparison for each item already in place (about 5,000), and at most about 5,000 more for each new item it slides left. That’s around 20,000 at most. Selection sort needs about 12.5 million."},
+        {t:"Both do the same amount", why:"Selection sort ignores the order the data is already in, but insertion sort can take advantage of it."},
+        {t:"Neither: sorted data makes both slower", why:"Neither sort gets slower on sorted data. For insertion sort, it’s the best case."}
       ]},
    {id:"t2u11-q24", lesson:"t2u11-l6", level:2, q:"`def by_price(item): return item[\"price\"]`. Which line sorts the list `menu` of dictionaries from cheapest to most expensive?", options:[
-        {t:"`sorted(menu, key=by_price())`", why:"With parentheses, Python calls `by_price` straight away, with no item, and stops with a TypeError. Pass the function itself."},
-        {t:"`sorted(menu[\"price\"])`", why:"`menu` is a list, so it can’t be indexed with `\"price\"`: TypeError."},
-        {t:"`sorted(menu, key=by_price)`", ok:true, why:"Right. Python calls `by_price` on each dictionary and sorts by the prices it returns."},
-        {t:"`menu.sort(by_price)`", why:"`.sort()` only accepts `key` and `reverse` by name. It must be `menu.sort(key=by_price)`."}
+        {t:"`sorted(menu, key=by_price())`", why:"With parentheses, Python calls `by_price` right away, with no item, and stops with a TypeError. Pass the function itself."},
+        {t:"`sorted(menu[\"price\"])`", why:"`menu` is a list, so you can’t use `\"price\"` as an index. Python stops with a TypeError."},
+        {t:"`sorted(menu, key=by_price)`", ok:true, why:"Python calls `by_price` on each dictionary and sorts by the prices it returns."},
+        {t:"`menu.sort(by_price)`", why:"`.sort()` only accepts `key` and `reverse` by name, so you’d have to write `menu.sort(key=by_price)`."}
       ]},
    {id:"t2u11-q25", lesson:"t2u11-l6", level:3, q:"Sione sorts a class list by name, then sorts that result by school year with a key function. Inside each year, what order are the names in?", options:[
-        {t:"Random, because the second sort scrambles the names", why:"Python’s sort is stable, so nothing is scrambled."},
-        {t:"Reverse alphabetical", why:"Nothing reverses them. They keep the order from the first sort."},
-        {t:"The original order, from before the first sort", why:"The first sort did change the order. The second sort keeps that new order for ties."},
-        {t:"Alphabetical: a stable sort keeps the earlier order", ok:true, why:"Right. Students in the same year tie on the key, so they stay in the name order from the first sort."}
+        {t:"Random, because the second sort scrambles the names", why:"Python’s sort is stable, so the second sort doesn’t scramble the names."},
+        {t:"Reverse alphabetical", why:"Neither sort reverses the names. They keep the order from the first sort."},
+        {t:"The original order, from before the first sort", why:"The first sort changed the original order. When there’s a tie, the second sort keeps that new order."},
+        {t:"Alphabetical: a stable sort keeps the earlier order", ok:true, why:"Students in the same year tie on the key, so they stay in the name order from the first sort."}
       ]},
    {id:"t2u11-q26", lesson:"t2u11-l3", level:2, q:"How many comparisons does selection sort make on 10 items?", options:[
-        {t:"10", why:"One per item isn’t enough to find the smallest of the rest each time."},
-        {t:"100", why:"That’s 10 × 10. Each pair is compared once, and each pass looks only at the unsorted part."},
-        {t:"45", ok:true, why:"Right. 9 + 8 + 7 + … + 1 = 45, which is 10 × 9 ÷ 2."},
-        {t:"90", why:"That’s 10 × 9, which counts each pair twice."}
+        {t:"10", why:"You counted one comparison per item. That isn’t enough to find the smallest of the rest each time."},
+        {t:"100", why:"You multiplied 10 × 10. Each pair is compared only once, and each pass looks only at the unsorted part."},
+        {t:"45", ok:true, why:"The passes make 9 + 8 + 7 + … + 1 = 45 comparisons, which is 10 × 9 ÷ 2."},
+        {t:"90", why:"You multiplied 10 × 9, which counts each pair twice."}
       ]},
    {id:"t2u11-q27", lesson:"t2u11-l6", level:3, q:"Tomás reads room numbers from a file and sorts them. His output starts `'10', '8', '9'`. What’s the cause, and the fix?", options:[
-        {t:"They’re strings, compared character by character; sort with `key=int`", ok:true, why:"Right. As text, “1” comes before “8”. `key=int` sorts them as numbers while keeping the strings."},
-        {t:"The list is backwards; add `reverse=True`", why:"Reversing would give 9, 8, 10: still wrong. The values are being compared as text."},
-        {t:"The sort ran twice; sort only once", why:"Sorting twice gives the same result as sorting once."},
-        {t:"`sorted()` is unreliable; use `.sort()` instead", why:"Both compare the same way. The problem is that the values are text."}
+        {t:"They’re strings, compared character by character; sort with `key=int`", ok:true, why:"These are strings, so “1” comes before “8”. `key=int` compares them as numbers, but the items stay strings."},
+        {t:"The list is backwards; add `reverse=True`", why:"With `reverse=True`, Tomás would get 9, 8, 10, which is still wrong. The values are being compared as text."},
+        {t:"The sort ran twice; sort only once", why:"If you sort a list twice, you get the same result as sorting it once."},
+        {t:"`sorted()` is unreliable; use `.sort()` instead", why:"`sorted()` and `.sort()` compare values in the same way. The problem is that these values are text."}
       ]},
    {id:"t2u11-q28", lesson:"t2u11-l4", level:1, q:"Why do you subtract two `time.perf_counter()` readings instead of using one?", options:[
-        {t:"To convert the result from milliseconds into seconds for printing", why:"Both readings are already in seconds. Subtracting gives the time between them."},
-        {t:"Because `perf_counter()` counts down, not up", why:"It counts up. The issue is that its starting point means nothing."},
-        {t:"Its starting point is undefined; only differences mean anything", ok:true, why:"Right. Python’s documentation says exactly this: a single value can’t be interpreted; the difference measures elapsed time."},
-        {t:"To leave out the time Python took to start up", why:"Subtracting simply measures the code between the two readings, wherever they are."}
+        {t:"To convert the result from milliseconds into seconds for printing", why:"Both readings are already in seconds. When you subtract them, you get the time between them."},
+        {t:"Because `perf_counter()` counts down, not up", why:"`perf_counter()` counts up. The problem is that its starting point means nothing."},
+        {t:"Its starting point is undefined; only differences mean anything", ok:true, why:"Python’s documentation says that a single value can’t be interpreted. Only the difference between two values measures elapsed time."},
+        {t:"To leave out the time Python took to start up", why:"Subtracting gives you the time between the two readings, wherever you put them. It has nothing to do with Python starting up."}
       ]},
    {id:"t2u11-q29", lesson:"t2u11-l4", level:1, q:"What does it mean to say an algorithm is O(n)?", options:[
-        {t:"It takes exactly n seconds, on any computer", why:"Big-O doesn’t give seconds. It describes how work grows with the size of the input."},
-        {t:"It takes the same time whatever n is", why:"That’s O(1), constant."},
-        {t:"Its work grows with the square of n", why:"That’s O(n²), quadratic."},
-        {t:"Twice the data means about twice the work", ok:true, why:"Right. The work grows in step with n: linear growth, like a single loop over the data."}
+        {t:"It takes exactly n seconds, on any computer", why:"Big-O doesn’t tell you how many seconds something takes. It describes how the work grows with the size of the input."},
+        {t:"It takes the same time whatever n is", why:"Work that takes the same time whatever n is would be O(1), or constant."},
+        {t:"Its work grows with the square of n", why:"Work that grows with the square of n is O(n²), or quadratic."},
+        {t:"Twice the data means about twice the work", ok:true, why:"The work grows in step with n, as in a single loop over the data. This is called linear growth."}
       ]},
    {id:"t2u11-q30", lesson:"t2u11-l4", level:2, q:"An O(n) function takes 0.4 seconds for 1 million records. Roughly how long for 2 million?", options:[
-        {t:"About 0.8 seconds", ok:true, why:"Right. Linear work doubles when the data doubles."},
-        {t:"About 0.4 seconds", why:"Only O(1) work stays the same. This one goes through every record."},
-        {t:"About 1.6 seconds", why:"That’s quadratic growth (4 times). Linear growth is 2 times."},
-        {t:"About 0.5 seconds", why:"That’s close to logarithmic growth, which is much slower-growing than linear."}
+        {t:"About 0.8 seconds", ok:true, why:"With linear work, twice the data takes twice the time."},
+        {t:"About 0.4 seconds", why:"Only O(1) work takes the same time for any amount of data. This function goes through every record."},
+        {t:"About 1.6 seconds", why:"You multiplied by 4, which would be quadratic growth. With linear growth, multiply by 2."},
+        {t:"About 0.5 seconds", why:"Such a small increase would be close to logarithmic growth. Linear work grows much faster than that."}
       ]},
    {id:"t2u11-q31", lesson:"t2u11-l4", level:2, q:"What is the Big-O of this code, where `n` is the length of `people`?\n\n`for a in people:`\n`    for b in people:`\n`        if a != b:`\n`            print(a, \"meets\", b)`", options:[
-        {t:"O(n)", why:"There are two loops, one inside the other: n passes, each of n steps."},
-        {t:"O(log n)", why:"Nothing here halves the data."},
-        {t:"O(n²)", ok:true, why:"Right. A loop over the people inside a loop over the people: n × n."},
-        {t:"O(1)", why:"The work clearly grows with the number of people."}
+        {t:"O(n)", why:"There are two loops, one inside the other. The outer one makes n passes, and each pass has n steps."},
+        {t:"O(log n)", why:"For O(log n), the code would have to keep halving the data, and it never does."},
+        {t:"O(n²)", ok:true, why:"One loop over the people runs inside another loop over the people, so the work is n × n."},
+        {t:"O(1)", why:"With O(1), the work would stay the same, but here it grows with the number of people."}
       ]},
    {id:"t2u11-q32", lesson:"t2u11-l4", level:3, q:"Ana’s script checks 20,000 order IDs, one at a time, with `if order_id in refunded:`, where `refunded` is a list of 20,000 IDs. It takes minutes. What’s the best fix?", options:[
-        {t:"Run the same script on a computer twice as fast", why:"That only halves the time. The real problem is O(n²) work."},
-        {t:"Turn `refunded` into a set once, before the loop", ok:true, why:"Right. `in` on a list is a linear search inside a loop (O(n²)). A set makes each check O(1), so the whole job becomes O(n)."},
-        {t:"Sort the orders first", why:"The slow part is searching `refunded`, which is still a list searched one item at a time."},
-        {t:"Use a `while` loop instead of `for`", why:"The kind of loop doesn’t change how much searching each `in` does."}
+        {t:"Run the same script on a computer twice as fast", why:"A computer that’s twice as fast only halves the time. The real problem is the O(n²) work."},
+        {t:"Turn `refunded` into a set once, before the loop", ok:true, why:"On a list, `in` is a linear search, and here it runs inside a loop (O(n²)). With a set, each check is O(1), so the whole job becomes O(n)."},
+        {t:"Sort the orders first", why:"The slow part is searching `refunded`. It would still be a list that’s searched one item at a time."},
+        {t:"Use a `while` loop instead of `for`", why:"With either kind of loop, each `in` still has to do just as much searching."}
       ]},
    {id:"t2u11-q33", lesson:"t2u11-l4", level:1, q:"Which of these is O(log n)?", options:[
-        {t:"Linear search", why:"Linear search checks up to every item: O(n)."},
-        {t:"Binary search", ok:true, why:"Right. Each check halves what’s left, so doubling n adds just one check."},
-        {t:"Selection sort", why:"Selection sort compares about n × n ÷ 2 pairs: O(n²)."},
-        {t:"`sum()` of a list", why:"Every item must be added: O(n)."}
+        {t:"Linear search", why:"Linear search may have to check every item, so it’s O(n)."},
+        {t:"Binary search", ok:true, why:"Each check halves what’s left, so when n doubles, you need just one more check."},
+        {t:"Selection sort", why:"Selection sort compares about n × n ÷ 2 pairs, so it’s O(n²)."},
+        {t:"`sum()` of a list", why:"`sum()` has to add every item, so it’s O(n)."}
       ]},
    {id:"t2u11-q34", lesson:"t2u11-l4", level:3, q:"On 1,000 items, algorithm A (O(n²)) takes 1 second and algorithm B (O(n log n)) takes 3 seconds. Which is likely faster on 1,000,000 items?", options:[
-        {t:"A, because it was faster on 1,000 items", why:"Small tests can mislead. A’s work grows a million times; B’s grows only about 2,000 times."},
-        {t:"They’ll take about the same time", why:"Their growth rates are completely different, so the gap widens hugely."},
-        {t:"You can’t tell anything until you have run both on a million", why:"Big-O exists for exactly this prediction. Timing would confirm it, but the trend is clear."},
-        {t:"B, because its work grows far more slowly as the data grows", ok:true, why:"Right. A: about 1 s × 1,000,000 ≈ 11 days. B: about 3 s × 2,000 ≈ 1.7 hours. Growth beats a head start."}
+        {t:"A, because it was faster on 1,000 items", why:"A small test can mislead you. With a million items, A has a million times as much work, and B has only about 2,000 times as much."},
+        {t:"They’ll take about the same time", why:"The work grows at completely different rates, so the gap between them gets huge."},
+        {t:"You can’t tell anything until you have run both on a million", why:"You can use Big-O to predict this. Timing both would confirm it, but the trend is clear."},
+        {t:"B, because its work grows far more slowly as the data grows", ok:true, why:"A would take about 1 s × 1,000,000 ≈ 11 days, and B about 3 s × 2,000 ≈ 1.7 hours. With this much data, how fast the work grows matters more than who was faster at the start."}
       ]},
    {id:"t2u11-q35", lesson:"t2u11-l4", level:2, q:"Why should you time code several times rather than once?", options:[
-        {t:"Because Python gets faster each time you run it", why:"Python doesn’t steadily speed up your program. Runs differ because of the conditions around them."},
-        {t:"Because `perf_counter()` is only accurate on the third try", why:"It’s accurate every time. The real elapsed time is what varies."},
-        {t:"Because other programs and the computer’s state vary between runs", ok:true, why:"Right. Repeat and compare typical values; Python’s `timeit` module can do the repeating for you."},
-        {t:"Because the first run always fails", why:"Nothing fails. One run just isn’t a reliable measurement."}
+        {t:"Because Python gets faster each time you run it", why:"Python doesn’t make your program faster with every run. Runs differ because of the conditions around them."},
+        {t:"Because `perf_counter()` is only accurate on the third try", why:"`perf_counter()` is accurate every time. The time your code really takes is what varies."},
+        {t:"Because other programs and the computer’s state vary between runs", ok:true, why:"Repeat the measurement and compare typical values. Python’s `timeit` module can do the repeating for you."},
+        {t:"Because the first run always fails", why:"The first run doesn’t fail, but one run isn’t a reliable measurement."}
       ]},
    {id:"t2u11-q36", lesson:"t2u11-l4", level:3, q:"Hana’s sign-up checker has an O(n²) loop. The club has 120 members and it runs instantly. Should she rewrite it now?", options:[
-        {t:"Not yet: it’s fast enough; measure again if the club grows", ok:true, why:"Right. Big-O matters as n grows. For small data, readable code is worth more than speed nobody notices."},
-        {t:"Yes: O(n²) code must always be rewritten, whatever the data size", why:"There’s no such rule. Optimize when it matters, after measuring."},
-        {t:"No: Big-O never matters in real programs", why:"It matters a lot for big data. It just doesn’t matter much here yet."},
-        {t:"Yes: rewrite it with recursion, which is always faster", why:"Recursion is not faster than a loop in Python, and nothing needs changing while the program is already instant."}
+        {t:"Not yet: it’s fast enough; measure again if the club grows", ok:true, why:"Big-O matters more as n grows. When there’s little data, code that’s easy to read is worth more than speed nobody notices."},
+        {t:"Yes: O(n²) code must always be rewritten, whatever the data size", why:"There’s no such rule. Optimize when it matters, and measure first."},
+        {t:"No: Big-O never matters in real programs", why:"Big-O matters a lot when there’s a lot of data. With only 120 members, it doesn’t matter much yet."},
+        {t:"Yes: rewrite it with recursion, which is always faster", why:"Recursion isn’t faster than a loop in Python. Hana’s program already runs instantly, so it doesn’t need to change yet."}
       ]},
    {id:"t2u11-q37", lesson:"t2u11-l5", level:1, q:"In a recursive function, what is the **base case**?", options:[
-        {t:"The first line of the function", why:"The base case is a condition and its answer, wherever it appears."},
-        {t:"The case that answers directly, without another call", ok:true, why:"Right. It’s where the chain of calls stops. Without it, the calls never end."},
-        {t:"The case that calls the function on a smaller problem", why:"That’s the recursive case."},
-        {t:"The biggest input the function can handle", why:"It’s usually the *smallest* input, like 0, 1 or an empty list."}
+        {t:"The first line of the function", why:"The base case can be anywhere in the function. It’s a condition and its answer."},
+        {t:"The case that answers directly, without another call", ok:true, why:"The chain of calls stops at the base case. Without one, the calls would never end."},
+        {t:"The case that calls the function on a smaller problem", why:"The part that calls the function again on a smaller problem is the recursive case."},
+        {t:"The biggest input the function can handle", why:"The base case is usually the *smallest* input, like 0, 1 or an empty list."}
       ]},
    {id:"t2u11-q38", lesson:"t2u11-l5", level:2, q:"Kenji’s recursive function stops with `RecursionError: maximum recursion depth exceeded`. What’s the most likely cause?", options:[
-        {t:"His computer doesn’t have enough memory", why:"Python stops runaway recursion long before memory runs out. The limit is about 1,000 calls."},
-        {t:"Recursion doesn’t work in saved scripts, only in the REPL", why:"Recursion works the same everywhere."},
-        {t:"The function returns a value", why:"Returning a value is normal. The problem is calls that never stop."},
-        {t:"A missing base case, or calls that don’t get closer to it", ok:true, why:"Right. Check where it stops, and that every call makes the problem smaller."}
+        {t:"His computer doesn’t have enough memory", why:"Python stops runaway recursion long before the memory runs out. The limit is about 1,000 calls."},
+        {t:"Recursion doesn’t work in saved scripts, only in the REPL", why:"Recursion works the same way in saved scripts and in the REPL."},
+        {t:"The function returns a value", why:"It’s normal for a function to return a value. Kenji’s problem is that the calls never stop."},
+        {t:"A missing base case, or calls that don’t get closer to it", ok:true, why:"Kenji should check where the function stops, and that every call makes the problem smaller."}
       ]},
    {id:"t2u11-q39", lesson:"t2u11-l5", level:2, q:"What does this print?\n\n`def f(n):`\n`    if n == 1:`\n`        return 1`\n`    return n + f(n - 1)`\n\n`print(f(3))`", options:[
-        {t:"3", why:"The first call adds 3 to the result of `f(2)`; it doesn’t stop at 3."},
-        {t:"5", why:"That leaves out `f(1)`, which returns 1: 3 + 2 + 1."},
-        {t:"6", ok:true, why:"Right. `f(3)` = 3 + `f(2)` = 3 + 2 + `f(1)` = 3 + 2 + 1 = 6."},
-        {t:"A RecursionError", why:"There’s a base case (`n == 1`), and each call subtracts 1, so it’s reached."}
+        {t:"3", why:"The first call doesn’t stop at 3. It adds 3 to the result of `f(2)`."},
+        {t:"5", why:"You left out `f(1)`, which returns 1. The sum is 3 + 2 + 1."},
+        {t:"6", ok:true, why:"Each call adds its own number: `f(3)` = 3 + `f(2)` = 3 + 2 + `f(1)` = 3 + 2 + 1 = 6."},
+        {t:"A RecursionError", why:"The base case is `n == 1`. Each call subtracts 1, so the function gets there and stops."}
       ]},
    {id:"t2u11-q40", lesson:"t2u11-l5", level:3, q:"Priya wants to total a flat list of 100,000 sensor readings with a recursive function that adds the first reading to the total of the rest. What will happen?", options:[
-        {t:"It will hit the recursion limit; use a loop or `sum()`", ok:true, why:"Right. One call per reading means 100,000 calls deep, far past the limit of about 1,000. A flat list is a job for a loop."},
-        {t:"It will work, just more slowly than a loop", why:"It won’t get that far: Python stops it with a RecursionError."},
-        {t:"It will work, because recursion has no limit in Python", why:"Python limits the depth, to about 1,000 calls by default."},
-        {t:"It will work if she adds a second base case", why:"Another base case doesn’t reduce the depth. Each call still handles only one reading."}
+        {t:"It will hit the recursion limit; use a loop or `sum()`", ok:true, why:"With one call per reading, the calls would go 100,000 deep, and the limit is about 1,000. For a flat list, use a loop."},
+        {t:"It will work, just more slowly than a loop", why:"Priya’s program won’t get to the end, because Python stops it with a RecursionError."},
+        {t:"It will work, because recursion has no limit in Python", why:"Python does limit how deep the calls can go, to about 1,000 by default."},
+        {t:"It will work if she adds a second base case", why:"A second base case doesn’t make the calls any less deep. Each one still handles only one reading."}
       ]},
    {id:"t2u11-q41", lesson:"t2u11-l7", level:2, q:"Priya’s simulation starts with `random.seed(42)` and always prints 0.517. She deletes the seed line and runs it three times. What should she expect?", options:[
-        {t:"Three slightly different results, all close to 0.517", ok:true, why:"Right. Without a seed, Python starts the pseudo-random sequence at a different place each run, so the estimate changes a little each time."},
-        {t:"0.517 every time, because the program hasn’t changed", why:"The seed is what made the numbers repeat. Without it, each run uses different random numbers."},
-        {t:"An error, because `random` needs a seed", why:"A seed is optional. Without one, Python picks its own starting point."},
-        {t:"Wildly different results, such as 0.1 and 0.9", why:"The seed changes which random numbers appear, not the size of the experiment. With many trials, the results stay close to each other."}
+        {t:"Three slightly different results, all close to 0.517", ok:true, why:"Without a seed, Python starts the pseudo-random sequence at a different place in each run, so the estimate changes a little each time."},
+        {t:"0.517 every time, because the program hasn’t changed", why:"The numbers repeated because of the seed. Without it, each run uses different random numbers."},
+        {t:"An error, because `random` needs a seed", why:"You don’t have to set a seed. Without one, Python picks its own starting point."},
+        {t:"Wildly different results, such as 0.1 and 0.9", why:"The seed changes which random numbers appear, but the experiment is just as big as before. With many trials, the results stay close to each other."}
       ]},
    {id:"t2u11-q42", lesson:"t2u11-l7", level:2, q:"Which values can `random.randint(1, 6)` return?", options:[
-        {t:"1 to 5: the 6 is left out, as in `range()`", why:"Unlike `range()`, `randint` includes both ends."},
-        {t:"Any whole number from 1 to 6, including both", ok:true, why:"Right. That’s why it works as a die roll."},
+        {t:"1 to 5: the 6 is left out, as in `range()`", why:"`range()` leaves out the last number, but `randint` includes both ends."},
+        {t:"Any whole number from 1 to 6, including both", ok:true, why:"`randint` includes both ends, so you can use it to roll a die."},
         {t:"Any decimal number between 1 and 6", why:"For decimals you’d use `random.random()` or `random.uniform()`. `randint` gives whole numbers."},
-        {t:"0 to 6", why:"It starts at the first number given, 1."}
+        {t:"0 to 6", why:"`randint` starts at the first number you give it, which is 1 here."}
       ]},
    {id:"t2u11-q43", lesson:"t2u11-l7", level:3, q:"Lucía simulates an event whose true chance is 0.52. With 100 trials she gets 0.47. What’s the best explanation?", options:[
-        {t:"Her code must be wrong, because a simulation should give 0.52", why:"Not necessarily. A simulation gives an estimate, and with few trials chance moves it around."},
-        {t:"The seed was wrong", why:"Any seed gives a valid run. A different seed would give a different, equally rough, estimate."},
-        {t:"100 trials is too few; more trials should settle nearer 0.52", ok:true, why:"Right. More trials usually means a closer estimate, as the “at least one six” example showed."},
-        {t:"Monte Carlo methods only work for estimating π", why:"They work for many questions, including probabilities like this one."}
+        {t:"Her code must be wrong, because a simulation should give 0.52", why:"Lucía’s code could be fine. A simulation gives an estimate, and with few trials, chance moves it around."},
+        {t:"The seed was wrong", why:"Any seed gives a valid run. With a different one, she’d get another estimate that’s just as rough."},
+        {t:"100 trials is too few; more trials should settle nearer 0.52", ok:true, why:"More trials usually give a closer estimate, as the “at least one six” example showed."},
+        {t:"Monte Carlo methods only work for estimating π", why:"Monte Carlo methods work for many questions, including probabilities like this one."}
       ]},
    {id:"t2u11-q44", lesson:"t2u11-l5", level:2, q:"While `factorial(4)` runs, which call **finishes first**?", options:[
-        {t:"`factorial(4)`", why:"It starts first, and finishes last: it waits for every call below it."},
-        {t:"`factorial(3)`", why:"It waits for `factorial(2)`, which waits for `factorial(1)`."},
-        {t:"They all finish at the same time", why:"Each call finishes only when the call it’s waiting for has returned."},
-        {t:"`factorial(1)`", ok:true, why:"Right. It’s the base case and the newest call (the top of the call stack), so it returns first; each waiting call then finishes in turn."}
+        {t:"`factorial(4)`", why:"`factorial(4)` starts first but finishes last, because it waits for all the other calls."},
+        {t:"`factorial(3)`", why:"`factorial(3)` has to wait for `factorial(2)`, which waits for `factorial(1)`."},
+        {t:"They all finish at the same time", why:"A call can only finish when the call it’s waiting for has returned, so they finish one after another."},
+        {t:"`factorial(1)`", ok:true, why:"`factorial(1)` is the base case and the newest call (the top of the call stack), so it returns first. Then each waiting call finishes in turn."}
       ]},
    {id:"t2u11-q45", lesson:"t2u11-l7", level:3, q:"A simulation of a café assumes customers arrive steadily, one every 2 minutes all day. It says one person behind the counter is always enough. What should you question first?", options:[
-        {t:"The assumption of steady arrivals, since real cafés have rushes", ok:true, why:"Right. A simulation is only as good as its assumptions. With lunchtime rushes, the result could be very different."},
-        {t:"The choice of seed", why:"A seed changes which random numbers appear, not the model’s basic assumptions."},
-        {t:"Whether Python was the right language", why:"The language doesn’t matter. The model of the world does."},
-        {t:"Nothing: a simulation’s result is the true answer for that café", why:"They give estimates under their assumptions, which is why the assumptions need checking."}
+        {t:"The assumption of steady arrivals, since real cafés have rushes", ok:true, why:"A simulation can only be as good as its assumptions. If the café has a lunchtime rush, the result could be very different."},
+        {t:"The choice of seed", why:"A seed changes which random numbers appear. It doesn’t change the basic assumptions of the model."},
+        {t:"Whether Python was the right language", why:"You could write this model in any language and get the same problem. Look at how it describes the café."},
+        {t:"Nothing: a simulation’s result is the true answer for that café", why:"A simulation gives an estimate based on its assumptions, so you need to check them."}
       ]},
    {id:"t2u11-q46", lesson:"t2u11-l3", level:3, q:"`teams` holds 5 different team names. How many matches does this print?\n\n`for a in teams:`\n`    for b in teams:`\n`        if a < b:`\n`            print(a, \"plays\", b)`", options:[
-        {t:"10", ok:true, why:"Right. The two loops make 5 × 5 = 25 pairs. In 5 of them `a` and `b` are the same team, and `a < b` is False. Of the other 20, each pair appears twice (Ana–Kim and Kim–Ana), and `a < b` is True for only one order: 20 ÷ 2 = 10."},
-        {t:"20", why:"That counts both orders of each pair. `a < b` is True for only one of them."},
-        {t:"25", why:"That is every pair the loops make. The `if` lets only some of them through."},
-        {t:"5", why:"The inner loop runs completely for every pass of the outer loop, so the counts multiply before the `if` filters them."}
+        {t:"10", ok:true, why:"The two loops make 5 × 5 = 25 pairs. In 5 of them, `a` and `b` are the same team, so `a < b` is False. The other 20 contain each pair twice (Ana–Kim and Kim–Ana), and `a < b` is True for only one order, so 20 ÷ 2 = 10."},
+        {t:"20", why:"You counted both orders of each pair. `a < b` is True for only one of them."},
+        {t:"25", why:"You counted every pair that the loops make. The `if` lets only some of them through."},
+        {t:"5", why:"The inner loop runs completely for every pass of the outer loop, so multiply the counts first. Then the `if` filters the pairs."}
       ]},
    {id:"t2u11-q47", lesson:"t2u11-l3", level:2, q:"What does this print?\n\n`x = 3`\n`y = 8`\n`x = y`\n`y = x`\n`print(x, y)`", options:[
-        {t:"8 8", ok:true, why:"Right. `x = y` makes `x` 8, and the 3 is lost. Then `y = x` copies that 8 back. To swap, write `x, y = y, x`."},
-        {t:"8 3", why:"That is a real swap, which needs `x, y = y, x`. Two separate lines lose the first value."},
-        {t:"3 8", why:"Both lines change something: after `x = y`, `x` is 8."},
-        {t:"3 3", why:"The first line copies `y` into `x`, not the other way round."}
+        {t:"8 8", ok:true, why:"`x = y` makes `x` 8, and the 3 is lost. Then `y = x` copies that 8 back. To swap them, write `x, y = y, x`."},
+        {t:"8 3", why:"For a real swap, you’d need `x, y = y, x`. With two separate lines, the first value is lost."},
+        {t:"3 8", why:"The values don’t stay as they were. After `x = y`, `x` is 8."},
+        {t:"3 3", why:"`x = y` copies `y` into `x`, not the other way around."}
       ]},
    {id:"t2u11-q48", lesson:"t2u11-l6", level:2, q:"What does `sorted([\"fig\", \"kiwi\", \"plum\", \"date\"], key=len, reverse=True)` give?", options:[
-        {t:"['kiwi', 'plum', 'date', 'fig']", ok:true, why:"Right. Longest first. kiwi, plum and date all have 4 letters, so they tie, and a stable sort keeps them in their original order, even with `reverse=True`."},
-        {t:"['date', 'plum', 'kiwi', 'fig']", why:"That flips the ties too. `reverse=True` keeps equal items in their original order."},
-        {t:"['plum', 'kiwi', 'fig', 'date']", why:"That is reverse A to Z order. With `key=len`, only the lengths are compared."},
-        {t:"['fig', 'kiwi', 'plum', 'date']", why:"That is shortest first. `reverse=True` puts the longest first."}
+        {t:"['kiwi', 'plum', 'date', 'fig']", ok:true, why:"The longest words come first. *kiwi*, *plum* and *date* all have 4 letters, so they tie. A stable sort keeps them in their original order, even with `reverse=True`."},
+        {t:"['date', 'plum', 'kiwi', 'fig']", why:"You turned the ties around too. `reverse=True` keeps equal items in their original order."},
+        {t:"['plum', 'kiwi', 'fig', 'date']", why:"This list is in reverse A to Z order. With `key=len`, only the lengths are compared."},
+        {t:"['fig', 'kiwi', 'plum', 'date']", why:"You put the shortest first. `reverse=True` puts the longest first."}
       ]},
    {id:"t2u11-q49", lesson:"t2u11-l5", level:2, q:"In a recursive function, Hana passes `items[1:]` to the next call. Her list is `[7]`. What does the next call receive?", options:[
-        {t:"`[]`, an empty list", ok:true, why:"Right. `[1:]` is everything from position 1 on, and a one-item list has nothing there. That is why the empty list makes a good base case."},
-        {t:"`[7]`, the same list", why:"`[1:]` leaves out the item at position 0, so the 7 is not included."},
-        {t:"`7`", why:"A slice always gives a list, never a single item. `items[0]` would give 7."},
-        {t:"An IndexError", why:"Slices never cause an IndexError. Past the end, they just give an empty list."}
+        {t:"`[]`, an empty list", ok:true, why:"`[1:]` means everything from position 1 on, and a list with one item has nothing there. This is why the empty list makes a good base case."},
+        {t:"`[7]`, the same list", why:"`[1:]` leaves out the item at position 0, so the 7 isn’t included."},
+        {t:"`7`", why:"A slice of a list is always a list, never a single item. To get 7, you’d write `items[0]`."},
+        {t:"An IndexError", why:"Slices never cause an IndexError. If you go past the end, you just get an empty list."}
       ]},
    {id:"t2u11-q50", lesson:"t2u11-l7", level:2, q:"Ana wants the exact chance of getting **no** six in 3 rolls of a die. Which calculation is right?", options:[
-        {t:"5/6 × 5/6 × 5/6, about 0.579", ok:true, why:"Right. Each roll has a 5 in 6 chance of not being a six, and all three must miss: multiply the chances. The chance of at least one six is then 1 − 0.579 = 0.421."},
-        {t:"3 × 5/6, about 2.5", why:"A chance can never be more than 1. For “all three miss”, multiply the chances."},
-        {t:"1/6 × 3, 0.5", why:"That is a wrong way to work out “at least one six”, and it counts some rolls twice. The question asks for no six."},
-        {t:"1 − 5/6, about 0.167", why:"That is the chance of a six in one roll."}
+        {t:"5/6 × 5/6 × 5/6, about 0.579", ok:true, why:"Each roll has a 5 in 6 chance of not being a six, and all three must miss, so you multiply the chances. The chance of at least one six is then 1 − 0.579 = 0.421."},
+        {t:"3 × 5/6, about 2.5", why:"A chance can never be more than 1. All three rolls must miss, so multiply the chances."},
+        {t:"1/6 × 3, 0.5", why:"This is a wrong way to work out “at least one six”, because it counts some rolls twice. The question asks for no six."},
+        {t:"1 − 5/6, about 0.167", why:"You found the chance of a six in one roll."}
       ]},
    {id:"t2u11-q51", lesson:"t2u11-l7", level:1, q:"What does “pseudo-random” mean for Python’s `random` module?", options:[
-        {t:"The numbers come from a formula: they look random but follow a fixed sequence", ok:true, why:"Right. The seed decides where in the sequence Python starts. That is why the same seed gives the same numbers."},
-        {t:"The numbers are only random on some computers", why:"The formula is the same everywhere. What changes the numbers is the seed."},
-        {t:"The numbers are random, but only whole numbers", why:"`random.random()` gives decimals too. Pseudo-random is about where the numbers come from."},
-        {t:"The numbers are safe for passwords", why:"The opposite: Python’s documentation says not to use `random` for security. Use `secrets`."}
+        {t:"The numbers come from a formula: they look random but follow a fixed sequence", ok:true, why:"The seed decides where in the sequence Python starts, so the same seed gives the same numbers."},
+        {t:"The numbers are only random on some computers", why:"The formula is the same on every computer. The seed is what changes the numbers."},
+        {t:"The numbers are random, but only whole numbers", why:"`random.random()` gives decimals too. “Pseudo-random” describes where the numbers come from."},
+        {t:"The numbers are safe for passwords", why:"Python’s documentation says not to use `random` for security. Use `secrets` instead."}
       ]},
    {id:"t2u11-q52", lesson:"t2u11-l4", level:2, q:"What does this print?\n\n`tags = set()`\n`for t in [\"red\", \"blue\", \"red\", \"red\"]:`\n`    tags.add(t)`\n`print(len(tags))`", options:[
-        {t:"2", ok:true, why:"Right. A set never holds duplicates, so adding “red” again changes nothing. Only “red” and “blue” are in it."},
-        {t:"4", why:"That counts every `add`. A set keeps one copy of each item."},
+        {t:"2", ok:true, why:"A set never holds duplicates, so adding “red” again changes nothing. Only “red” and “blue” are in it."},
+        {t:"4", why:"You counted every `add`. A set keeps only one copy of each item."},
         {t:"3", why:"“red” is added three times, but a set keeps it once."},
-        {t:"An error, because “red” is already in the set", why:"Adding an item that is already there is allowed; it just has no effect."}
+        {t:"An error, because “red” is already in the set", why:"You can add an item that’s already there. It just has no effect."}
       ]}
   ]
 });

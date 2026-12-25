@@ -101,37 +101,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l1-x1", after:1, type:"sort", q:"In the garden database, is each of these a whole table, one row, or one column?", buckets:["A table","A row","A column"], items:[
-      {t:"All the harvests", b:0, why:"Every harvest together is the `harvests` table."},
-      {t:"Chen’s 8 kg of tomatoes in August", b:1, why:"One harvest is one row (harvest 5)."},
-      {t:"kg: the weight of every harvest", b:2, why:"One property, across every row, is a column."},
-      {t:"The list of plots, with their beds and sizes", b:0, why:"That’s the whole `plots` table."},
-      {t:"Member 5: Eitan, joined 2020, no plot", b:1, why:"One member, with all their values, is one row of `members`."},
-      {t:"joined: the year each member joined", b:2, why:"One property of every member is a column."}
+      {t:"All the harvests", b:0, why:"All the harvests together make up the whole `harvests` table."},
+      {t:"Chen’s 8 kg of tomatoes in August", b:1, why:"Chen’s tomatoes are one harvest, so they get one row (harvest 5)."},
+      {t:"kg: the weight of every harvest", b:2, why:"The weight is one property that every harvest has, so it’s a column."},
+      {t:"The list of plots, with their beds and sizes", b:0, why:"The full list of plots is the whole `plots` table."},
+      {t:"Member 5: Eitan, joined 2020, no plot", b:1, why:"Eitan is one member, so all the values about him sit in one row of `members`."},
+      {t:"joined: the year each member joined", b:2, why:"Every member has a joining year, so it’s a column."}
     ]},
     {id:"t3u9-l1-x2", after:2, type:"mcq", q:"Which column makes the best primary key for the members table?", options:[
-      {t:"`id`", ok:true, why:"Right. A plain number that’s unique for each member and never changes is the ideal key."},
-      {t:"`name`", why:"Names aren’t unique (two members could both be called Ana) and people sometimes change them, which would break every link to them."},
-      {t:"`joined`", why:"Several members can join in the same year, so it doesn’t identify one row."},
-      {t:"`plot_id`", why:"It’s a foreign key pointing at plots. It can be empty (Eitan has none) and could repeat if two members shared a plot."}
+      {t:"`id`", ok:true, why:"Each member gets a different number that never changes, so an `id` always leads you to the right person."},
+      {t:"`name`", why:"Two members could both be called Ana. People also sometimes change their names, which would break every link to them."},
+      {t:"`joined`", why:"Several members can join in the same year, so a year doesn’t tell you which member you mean."},
+      {t:"`plot_id`", why:"`plot_id` is a foreign key that points at plots. It can be empty (Eitan has none), and it would repeat if two members shared a plot."}
     ]},
     {id:"t3u9-l1-x3", after:2, type:"match", q:"Match each column to its role.", pairs:[
-      ["members.id","The primary key of members","It uniquely identifies each member."],
-      ["harvests.member_id","A foreign key pointing at members","It holds a member’s id, linking each harvest to its grower."],
-      ["members.plot_id","A foreign key pointing at plots","It holds a plot’s id, linking each member to their plot."],
-      ["plots.size_m2","An ordinary measurement column","It describes the plot; nothing points at it and it isn’t a key."]
+      ["members.id","The primary key of members","Every member has a different `id`, so it always identifies one person."],
+      ["harvests.member_id","A foreign key pointing at members","This column holds a member’s id, which links each harvest to the person who grew it."],
+      ["members.plot_id","A foreign key pointing at plots","This column holds a plot’s id, which links each member to their plot."],
+      ["plots.size_m2","An ordinary measurement column","The size describes the plot. It isn’t a key, and no other table points at it."]
     ]},
     {id:"t3u9-l1-x6", after:4, type:"mcq", q:"Which of these jobs suit a database better than a single spreadsheet? Choose all that apply.", options:[
-      {t:"A clinic’s appointments, used by several staff and an online booking page at the same time", ok:true, why:"Many people and programs write at the same time, and rules must hold (no double bookings). That is what a database does best."},
-      {t:"Ten years of sensor readings: about 30 million rows", ok:true, why:"Far beyond a spreadsheet’s row limit (Excel stops at 1,048,576 rows per sheet)."},
-      {t:"A club’s members, payments and events, which all refer to each other", ok:true, why:"Several linked kinds of thing is exactly what related tables and keys are for."},
-      {t:"A one-off list of 20 party guests", why:"Small, simple and kept by one person: a spreadsheet (or a piece of paper) is the better tool."},
-      {t:"A quick chart of this month’s spending", why:"A spreadsheet does this quickly. A database would be more work for no gain."}
+      {t:"A clinic’s appointments, used by several staff and an online booking page at the same time", ok:true, why:"Many people and programs write to the appointments at the same time, and the rules must hold (no double bookings). Databases are very good at this."},
+      {t:"Ten years of sensor readings: about 30 million rows", ok:true, why:"30 million rows won’t fit in a spreadsheet. Excel stops at 1,048,576 rows per sheet."},
+      {t:"A club’s members, payments and events, which all refer to each other", ok:true, why:"Members, payments and events all refer to each other. A database keeps each in its own table and links them with keys."},
+      {t:"A one-off list of 20 party guests", why:"The guest list is small and simple, and one person looks after it. A spreadsheet (or a piece of paper) is the better tool."},
+      {t:"A quick chart of this month’s spending", why:"You can make this chart quickly in a spreadsheet. A database would be more work, and you’d gain nothing."}
     ]},
     {id:"t3u9-l1-x5", after:5, type:"mcq", q:"Why can SQLite run inside a phone app, while PostgreSQL usually runs on a separate server?", options:[
-      {t:"SQLite is a library that keeps everything in one file", ok:true, why:"Right. It runs inside the app, with no server program. That design is what lets it ship inside phones, browsers and desktop apps."},
-      {t:"SQLite doesn’t use SQL, so it’s simpler", why:"It does use SQL; the name says so. You’ll write SQL for SQLite throughout this unit."},
-      {t:"SQLite can only store text", why:"It stores whole numbers, decimals, text, binary data and NULL."},
-      {t:"PostgreSQL is too expensive to put on millions of phones", why:"PostgreSQL is free, open-source software. The difference is design: it runs as a server that many clients connect to."}
+      {t:"SQLite is a library that keeps everything in one file", ok:true, why:"SQLite runs inside the app and doesn’t need a server program, so it can ship inside phones, browsers and desktop apps."},
+      {t:"SQLite doesn’t use SQL, so it’s simpler", why:"SQLite does use SQL, as its name tells you. You’ll write SQL for SQLite throughout this unit."},
+      {t:"SQLite can only store text", why:"SQLite can also store whole numbers, decimals, binary data and NULL."},
+      {t:"PostgreSQL is too expensive to put on millions of phones", why:"PostgreSQL is free, open-source software. It’s designed differently, though: it runs as a server that many clients connect to."}
     ]},
     {id:"t3u9-l1-x7", after:5, type:"explain", q:"A garden club logs every harvest in one sheet that also repeats each member’s joining year and bed on every row. Explain the problems this causes, and how a database with separate tables and keys fixes them.", model:"Repeating a member’s details on every harvest invites contradictions. A typo like “Amma” creates a second person. If Ama moves bed, every row must change, so missing one makes the sheet disagree with itself. There’s also nowhere to record a member with no harvests yet. A database gives each kind of thing its own table (members, plots, harvests) and stores each fact once. Each harvest holds a `member_id`. This is a foreign key pointing to the member’s primary key. A query joins them when needed.", points:["Names a problem with repeated facts: typos or updates that miss rows", "Mentions that members with no harvests can’t be recorded", "Says each kind of thing gets its own table, storing each fact once", "Explains that primary and foreign keys link the tables"]}
    ],
@@ -220,33 +220,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l2-x1", after:0, type:"mcq", q:"What does `SELECT crop kg FROM harvests;` return? (Notice the missing comma.)", options:[
-      {t:"One column, named kg, containing the crop names", ok:true, why:"Right. Without the comma, SQL reads `kg` as a new name (an alias) for `crop`. It runs without an error, which is why it’s a sneaky mistake."},
-      {t:"Two columns, crop and kg", why:"That needs a comma between them: `SELECT crop, kg`."},
-      {t:"A syntax error", why:"It would be easier if it did. A name after a column is allowed in SQL: it renames the column."},
-      {t:"One column of weights, named crop", why:"The first name is the column that’s read (crop); the second is only its new label."}
+      {t:"One column, named kg, containing the crop names", ok:true, why:"Without the comma, SQL reads `kg` as a new name (an alias) for `crop`. The query runs without an error, so this mistake is easy to miss."},
+      {t:"Two columns, crop and kg", why:"To get two columns, you’d need a comma between them: `SELECT crop, kg`."},
+      {t:"A syntax error", why:"An error would make the mistake easier to spot, but SQL allows a name after a column. It renames the column."},
+      {t:"One column of weights, named crop", why:"SQL reads the data from the first name (crop). The second name is only the new label for that column."}
     ]},
-    {id:"t3u9-l2-x9", after:1, type:"number", q:"How many rows does `SELECT name FROM members WHERE joined < 2022;` return? (The members joined in 2021, 2024, 2019, 2023, 2020 and 2025.) Work it out, then check in the SQL scratchpad.", answer:3, tol:0, unit:"rows", why:"Keep the years before 2022: 2021 (Ama), 2019 (Chen) and 2020 (Eitan). That’s 3 rows.", wrongs:[
-      {v:6, tol:0, why:"That’s every member. WHERE drops the rows whose year is 2022 or later."},
+    {id:"t3u9-l2-x9", after:1, type:"number", q:"How many rows does `SELECT name FROM members WHERE joined < 2022;` return? (The members joined in 2021, 2024, 2019, 2023, 2020 and 2025.) Work it out, then check in the SQL scratchpad.", answer:3, tol:0, unit:"rows", why:"Keep the years before 2022: 2021 (Ama), 2019 (Chen) and 2020 (Eitan). That makes 3 rows.", wrongs:[
+      {v:6, tol:0, why:"You counted every member. WHERE drops the rows whose year is 2022 or later."},
       {v:2, tol:0, why:"Check the list again: 2021, 2019 and 2020 are all less than 2022."},
-      {v:4, tol:0, why:"2023 is not less than 2022. `<` means strictly less than."}
+      {v:4, tol:0, why:"You may have counted 2023, but 2023 isn’t less than 2022. `<` keeps only the years before 2022."}
     ]},
     {id:"t3u9-l2-x10", after:1, type:"match", q:"Match each condition to the members it keeps. (Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020, Fatou 2025.)", pairs:[
-      ["joined > 2023","Bilal and Fatou","More than 2023: 2024 and 2025. 2023 itself is not kept."],
-      ["joined >= 2023","Bilal, Dana and Fatou","At least 2023, so Dana’s 2023 is kept too."],
-      ["joined = 2019","Chen only","Equal to 2019."],
+      ["joined > 2023","Bilal and Fatou","Only 2024 and 2025 are more than 2023. Dana joined in 2023 itself, so that row isn’t kept."],
+      ["joined >= 2023","Bilal, Dana and Fatou","`>=` means “at least”, so Dana’s 2023 is kept too."],
+      ["joined = 2019","Chen only","`=` keeps only the rows where the year is 2019, and Chen is the only member who joined then."],
       ["joined <> 2019","Everyone except Chen","`<>` (or `!=`) means “not equal to”."]
     ]},
     {id:"t3u9-l2-x11", after:1, type:"mcq", q:"Which query shows the **names** of members who joined **before 2021**?", options:[
-      {t:"`SELECT name FROM members WHERE joined < 2021;`", ok:true, why:"Right. It keeps 2019 (Chen) and 2020 (Eitan), and shows only the name column."},
+      {t:"`SELECT name FROM members WHERE joined < 2021;`", ok:true, why:"The condition keeps 2019 (Chen) and 2020 (Eitan), and SELECT shows only the name column."},
       {t:"`SELECT name FROM members WHERE joined <= 2021;`", why:"`<=` also keeps 2021, so Ama appears too. “Before 2021” leaves 2021 out."},
-      {t:"`SELECT joined FROM members WHERE joined < 2021;`", why:"The right rows, but the wrong column: it shows the years, not the names."},
-      {t:"`SELECT name FROM members WHERE joined > 2021;`", why:"`>` keeps the later years (2023, 2024, 2025). The question asks for earlier ones."}
+      {t:"`SELECT joined FROM members WHERE joined < 2021;`", why:"This query finds the right rows but shows the wrong column. You’d see the years and not the names."},
+      {t:"`SELECT name FROM members WHERE joined > 2021;`", why:"`>` keeps the later years (2023, 2024, 2025), but the question asks for the earlier ones."}
     ]},
     {id:"t3u9-l2-x3", after:2, type:"spot", q:"This query should list the members on plot 3, but it fails. Tap the mistakes.", ask:"is a mistake", mono:true, parts:[
-      {t:"SELECT name,", flag:false, why:"This part is fine: the first column, followed by a comma before the next one."}," ",
-      {t:"joined,", flag:true, why:"This is a mistake: there is a comma right before FROM. SQLite reports a syntax error near FROM. Remove the last comma."}," FROM ",
-      {t:"member", flag:true, why:"The table is called `members`. SQLite would say “no such table: member”."}," WHERE ",
-      {t:"plot_id = 3", flag:false, why:"This part is fine: a number needs no quotes."},";"
+      {t:"SELECT name,", flag:false, why:"This part is fine. `name` is the first column, and it needs a comma before the next one."}," ",
+      {t:"joined,", flag:true, why:"This is a mistake: there’s a comma right before FROM, so SQLite reports a syntax error near FROM. Remove that last comma."}," FROM ",
+      {t:"member", flag:true, why:"The table is called `members`, with an s. SQLite would say “no such table: member”."}," WHERE ",
+      {t:"plot_id = 3", flag:false, why:"This part is fine, because a number needs no quotes."},";"
     ]}
    ],
    apply:{intro:"All of this works in the Data Lab on a phone or a computer. Press ▶ **Run** to see any query’s result before you press **Check**. The result shows the first 50 rows with a row count under it. A wide result scrolls sideways inside its box. Every Run starts from a fresh copy of the garden database.", tasks:[
@@ -335,32 +335,32 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u9-l2-x2", after:0, type:"number", q:"How many rows does this query return on the garden database? `SELECT * FROM harvests WHERE kg >= 3 AND kg <= 6.5;` (The weights are 2.5, 4, 1, 3.5, 8, 3, 10.5, 1.5, 5.5 and 6.5.)", answer:5, tol:0, unit:"rows", why:"Keep weights from 3 up to 6.5, including both ends: 4, 3.5, 3, 5.5 and 6.5. That’s 5 rows. `kg BETWEEN 3 AND 6.5` means exactly the same.", wrongs:[
-      {v:3, tol:0, why:"That’s the count with `>` and `<`, which leaves out the 3 kg and 6.5 kg harvests. `>=` and `<=` include the end values."},
-      {v:7, tol:0, why:"That counts every harvest of at least 3 kg. The `AND kg <= 6.5` part also removes the 8 kg and 10.5 kg harvests."},
-      {v:10, tol:0, why:"That’s every harvest. WHERE removes the rows that fail the test."}
+    {id:"t3u9-l2-x2", after:0, type:"number", q:"How many rows does this query return on the garden database? `SELECT * FROM harvests WHERE kg >= 3 AND kg <= 6.5;` (The weights are 2.5, 4, 1, 3.5, 8, 3, 10.5, 1.5, 5.5 and 6.5.)", answer:5, tol:0, unit:"rows", why:"Keep the weights from 3 up to 6.5, including both ends: 4, 3.5, 3, 5.5 and 6.5. That makes 5 rows. You could also write `kg BETWEEN 3 AND 6.5`.", wrongs:[
+      {v:3, tol:0, why:"You’d get 3 with `>` and `<`, which leave out the 3 kg and 6.5 kg harvests. `>=` and `<=` include the end values."},
+      {v:7, tol:0, why:"You counted every harvest of at least 3 kg. The `AND kg <= 6.5` part also removes the 8 kg and 10.5 kg harvests."},
+      {v:10, tol:0, why:"You counted every harvest. WHERE removes the rows that fail the test."}
     ]},
     {id:"t3u9-l2-x5", after:1, type:"mcq", q:"Fatou’s query `WHERE crop = 'beans' OR crop = 'kale' AND kg > 2` returned 4 rows, including a 1 kg harvest of beans. Why?", options:[
-      {t:"AND is worked out before OR", ok:true, why:"Right. So it means “beans of any weight, or kale over 2 kg”. Parentheses fix it: `(crop = 'beans' OR crop = 'kale') AND kg > 2`, or use `crop IN ('beans', 'kale') AND kg > 2`."},
-      {t:"OR is worked out first, so the weight rule applies to beans only", why:"It’s the other way around: AND binds more tightly than OR, so the weight test belongs to the kale part only."},
-      {t:"SQLite ignores the second condition when there are three", why:"SQLite applies every condition; the issue is how they group."},
-      {t:"The text needs double quotes", why:"Single quotes are right for text. Quotes have nothing to do with the extra row."}
+      {t:"AND is worked out before OR", ok:true, why:"SQL reads it as “beans of any weight, or kale over 2 kg”. Parentheses fix it: `(crop = 'beans' OR crop = 'kale') AND kg > 2`, or use `crop IN ('beans', 'kale') AND kg > 2`."},
+      {t:"OR is worked out first, so the weight rule applies to beans only", why:"SQL does it the other way around. AND is worked out before OR, so the weight test belongs to the kale part only."},
+      {t:"SQLite ignores the second condition when there are three", why:"SQLite applies every condition. The extra row comes from the way the conditions are grouped."},
+      {t:"The text needs double quotes", why:"Single quotes are right for text, and the quotes didn’t cause the extra row."}
     ]},
     {id:"t3u9-l2-x6", after:3, type:"match", q:"Match each condition to what it keeps.", pairs:[
-      ["crop <> 'beans'","Every crop except beans","`<>` (or `!=`) means “not equal to”. On the garden data it keeps 7 rows."],
-      ["crop LIKE 'to%'","Crops whose name starts with “to”","`%` stands for any run of characters after “to”, so it matches tomatoes."],
-      ["kg BETWEEN 3 AND 5","Weights from 3 to 5, both ends included","BETWEEN includes both ends."],
-      ["crop IN ('kale', 'squash')","Kale or squash","IN checks whether the value is any of the listed ones."]
+      ["crop <> 'beans'","Every crop except beans","`<>` (or `!=`) means “not equal to”. In the garden data, this condition keeps 7 rows."],
+      ["crop LIKE 'to%'","Crops whose name starts with “to”","`%` stands for any characters after “to”, so this pattern matches tomatoes."],
+      ["kg BETWEEN 3 AND 5","Weights from 3 to 5, both ends included","BETWEEN includes both ends, so weights of 3 and 5 are kept too."],
+      ["crop IN ('kale', 'squash')","Kale or squash","IN checks whether the value is one of those in the list."]
     ]},
-    {id:"t3u9-l6-x1", after:3, type:"number", q:"The members are Ama, Bilal, Chen, Dana, Eitan and Fatou. How many rows does `SELECT name FROM members WHERE name LIKE '%n%';` return? Work it out, then run it to check.", answer:3, tol:0, unit:"rows", why:"`'%n%'` means “an n anywhere”. Chen, Dana and Eitan each have an n. That’s 3.", wrongs:[
-      {v:2, tol:0, why:"That counts only the names that end in n (Chen and Eitan). With `%` on both sides the n can be anywhere, so Dana counts too."},
+    {id:"t3u9-l6-x1", after:3, type:"number", q:"The members are Ama, Bilal, Chen, Dana, Eitan and Fatou. How many rows does `SELECT name FROM members WHERE name LIKE '%n%';` return? Work it out, then run it to check.", answer:3, tol:0, unit:"rows", why:"`'%n%'` means “an n anywhere”. Chen, Dana and Eitan each have an n in their name, so you get 3 rows.", wrongs:[
+      {v:2, tol:0, why:"You counted only the names that end in n (Chen and Eitan). With `%` on both sides the n can be anywhere, so Dana counts too."},
       {v:6, tol:0, why:"LIKE keeps only the names that fit the pattern. Ama, Bilal and Fatou have no n."}
     ]},
     {id:"t3u9-l6-x2", after:4, type:"mcq", q:"Hana needs to find the member called `Kofi's Garden Group` in a table. Which condition works in SQL?", options:[
-      {t:"`WHERE name = 'Kofi''s Garden Group'`", ok:true, why:"Right. Two apostrophes in a row inside single quotes stand for one apostrophe."},
-      {t:"`WHERE name = 'Kofi's Garden Group'`", why:"The apostrophe in Kofi’s ends the text early, and SQLite reports a syntax error near the next word."},
-      {t:"`WHERE name = Kofi's Garden Group`", why:"Without quotes around it, SQL tries to read the text as names and keywords. Text always needs single quotes."},
-      {t:"`WHERE name = ‘Kofi’s Garden Group’`", why:"Curly quotes aren’t SQL quotes. SQLite would read them as part of a name and stop with an error."}
+      {t:"`WHERE name = 'Kofi''s Garden Group'`", ok:true, why:"Inside single quotes, you write two apostrophes in a row to get one apostrophe in the text."},
+      {t:"`WHERE name = 'Kofi's Garden Group'`", why:"The apostrophe in Kofi’s ends the text too early, so SQLite reports a syntax error near the next word."},
+      {t:"`WHERE name = Kofi's Garden Group`", why:"Text always needs single quotes. Without them, SQL tries to read the words as names and keywords."},
+      {t:"`WHERE name = ‘Kofi’s Garden Group’`", why:"SQL doesn’t accept curly quotes. SQLite would read them as part of a name and stop with an error."}
     ]}
    ],
    apply:{intro:"This lesson’s Data Lab challenge practices IN and LIKE together. These tasks use the SQL scratchpad for the rest, including BETWEEN. Press ▶ Run and compare with the expected results below.", tasks:[
@@ -452,35 +452,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l7-x1", after:0, type:"order", q:"Put the rows of `SELECT name FROM members ORDER BY joined;` in the order they appear. (Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020, Fatou 2025.)", items:[
-      {t:"Chen", why:"2019 is the smallest year, and ASC (the default) puts the smallest first."},
-      {t:"Eitan", why:"2020 comes next."},
-      {t:"Ama", why:"Ama’s 2021 comes next."},
-      {t:"Dana", why:"Dana’s 2023 comes next."},
-      {t:"Bilal", why:"Bilal’s 2024 comes next."},
-      {t:"Fatou", why:"2025 is the largest, so she is last in ascending order."}
+      {t:"Chen", why:"Chen’s 2019 is the smallest year, and ASC (the default) puts the smallest first."},
+      {t:"Eitan", why:"Eitan joined in 2020, one year after Chen."},
+      {t:"Ama", why:"Ama joined in 2021, so she follows Eitan’s 2020."},
+      {t:"Dana", why:"Nobody joined in 2022, so Dana’s 2023 is the next year."},
+      {t:"Bilal", why:"Bilal joined in 2024, one year after Dana."},
+      {t:"Fatou", why:"Fatou’s 2025 is the largest year, so she’s last in ascending order."}
     ]},
     {id:"t3u9-l2-x7", after:1, type:"mcq", q:"In SQLite, `SELECT name, plot_id FROM members ORDER BY plot_id;` puts Eitan (whose plot_id is NULL) where?", options:[
-      {t:"First", ok:true, why:"Right. SQLite treats NULL as smaller than every value, so NULLs come first in ascending order. Some other systems put them last (Lesson 11)."},
-      {t:"Last", why:"Some other systems do that. SQLite sorts NULL as the smallest value, so it comes first in ascending order."},
-      {t:"He’s left out of the result", why:"ORDER BY only sorts; it never removes rows. All six members appear."},
-      {t:"The query fails because of the NULL", why:"Sorting a column with NULLs is fine; the NULLs just have to go somewhere."}
+      {t:"First", ok:true, why:"SQLite treats NULL as smaller than every value, so NULLs come first in ascending order. Some other systems put them last (Lesson 11)."},
+      {t:"Last", why:"Some other systems put NULLs last. SQLite sorts NULL as the smallest value, so it comes first in ascending order."},
+      {t:"He’s left out of the result", why:"ORDER BY only sorts the rows and never removes any. All six members appear."},
+      {t:"The query fails because of the NULL", why:"You can sort a column that has NULLs in it. SQLite just has a rule for where to put them."}
     ]},
-    {id:"t3u9-l7-x3", after:3, type:"number", q:"The plots table has 5 rows: North, North, South, South and East. How many rows does `SELECT DISTINCT bed FROM plots;` return?", answer:3, tol:0, unit:"rows", why:"DISTINCT keeps each value once: North, South and East. That’s 3.", wrongs:[
-      {v:5, tol:0, why:"That’s every plot. DISTINCT removes the repeated North and South rows."},
+    {id:"t3u9-l7-x3", after:3, type:"number", q:"The plots table has 5 rows: North, North, South, South and East. How many rows does `SELECT DISTINCT bed FROM plots;` return?", answer:3, tol:0, unit:"rows", why:"DISTINCT keeps each value once. That leaves North, South and East, so you get 3 rows.", wrongs:[
+      {v:5, tol:0, why:"You counted every plot. DISTINCT removes the repeated North and South rows."},
       {v:2, tol:0, why:"Count again: North, South and East are three different beds."}
     ]},
     {id:"t3u9-l7-x2", after:4, type:"mcq", q:"What does `SELECT crop, kg * 1000 AS grams FROM harvests WHERE crop = 'kale';` show?", options:[
-      {t:"Two columns, crop and grams, with kale 3500 and kale 1500", ok:true, why:"Right. `kg * 1000` is worked out on each kale row, and `AS grams` names the new column."},
-      {t:"Two columns, crop and kg, with the weights changed in the table", why:"SELECT never changes the stored data. The calculation exists only in the result, under the heading grams."},
-      {t:"One column called grams", why:"The query lists two things after SELECT: crop, and the calculation. So there are two columns."},
-      {t:"An error, because grams isn’t a column", why:"`AS` makes a new heading. It doesn’t need to be an existing column."}
+      {t:"Two columns, crop and grams, with kale 3500 and kale 1500", ok:true, why:"SQL works out `kg * 1000` for each kale row, and `AS grams` names the new column."},
+      {t:"Two columns, crop and kg, with the weights changed in the table", why:"SELECT never changes the stored data. The calculation appears only in the result, under the heading grams."},
+      {t:"One column called grams", why:"The query lists two things after SELECT, crop and the calculation, so there are two columns."},
+      {t:"An error, because grams isn’t a column", why:"`AS` makes a new heading, so grams doesn’t need to be a column in the table."}
     ]},
     {id:"t3u9-l2-x4", after:5, type:"order", q:"Put these clauses in the order you must **write** them in a query.", items:[
-      {t:"SELECT crop, kg", why:"A query starts with SELECT and the columns."},
-      {t:"FROM harvests", why:"Then the table."},
-      {t:"WHERE month = '2026-07'", why:"Then the row filter."},
-      {t:"ORDER BY kg DESC", why:"Then the sorting."},
-      {t:"LIMIT 2", why:"LIMIT is written last (and also runs last)."}
+      {t:"SELECT crop, kg", why:"A query starts with SELECT and the columns you want to see."},
+      {t:"FROM harvests", why:"After the columns, you say which table they come from."},
+      {t:"WHERE month = '2026-07'", why:"WHERE follows the table name and filters the rows."},
+      {t:"ORDER BY kg DESC", why:"ORDER BY sorts the rows, so you write it after the filter."},
+      {t:"LIMIT 2", why:"You write LIMIT last, and the database also runs it last."}
     ]},
     {id:"t3u9-l2-x8", after:5, type:"explain", q:"Explain why `SELECT crop, kg FROM harvests ORDER BY kg DESC LIMIT 3;` returns the three heaviest harvests, and why `LIMIT` has to come after `ORDER BY`.", hint:"The order clauses are written in isn’t the order they run in.", model:"The database doesn’t run clauses in the order they’re written. It first finds the table (FROM), keeps rows that pass any WHERE, chooses the columns (SELECT), sorts them (ORDER BY) and only then cuts the result (LIMIT). So `LIMIT 3` keeps the top three of the sorted list: squash 10.5, tomatoes 8 and squash 6.5. Cutting before sorting would just keep three arbitrary rows, because without ORDER BY row order is undefined. That’s why SQL requires LIMIT after ORDER BY.", points:["Gives the running order: FROM, WHERE, SELECT, ORDER BY, LIMIT", "Says LIMIT cuts the already sorted result", "Explains that without sorting, row order is undefined", "Names the three heaviest harvests (or says the top three by weight)"]}
    ],
@@ -563,40 +563,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u9-l3-x1", after:1, type:"number", q:"`SELECT COUNT(*) FROM harvests WHERE kg > 3;` What does it return on the garden database? (Weights: 2.5, 4, 1, 3.5, 8, 3, 10.5, 1.5, 5.5, 6.5.)", answer:6, tol:0, unit:"harvests", why:"More than 3 means 3 itself doesn’t count: 4, 3.5, 8, 10.5, 5.5 and 6.5. That’s 6.", wrongs:[
-      {v:7, tol:0, why:"That includes the 3 kg beans. `>` means strictly more than; `>=` would give 7."},
-      {v:10, tol:0, why:"That’s COUNT(*) of the whole table. WHERE removes the rows of 3 kg or less first."},
+    {id:"t3u9-l3-x1", after:1, type:"number", q:"`SELECT COUNT(*) FROM harvests WHERE kg > 3;` What does it return on the garden database? (Weights: 2.5, 4, 1, 3.5, 8, 3, 10.5, 1.5, 5.5, 6.5.)", answer:6, tol:0, unit:"harvests", why:"“More than 3” leaves out 3 itself. You count 4, 3.5, 8, 10.5, 5.5 and 6.5, so the answer is 6.", wrongs:[
+      {v:7, tol:0, why:"You included the 3 kg beans, but `>` means strictly more than. You’d get 7 with `>=`."},
+      {v:10, tol:0, why:"You counted the whole table. WHERE first removes the rows of 3 kg or less."},
       {v:4, tol:0, why:"Check the list again: 4, 3.5, 8, 10.5, 5.5 and 6.5 are all over 3."}
     ]},
     {id:"t3u9-l3-x7", after:0, type:"match", q:"Match each query on the harvests table to its result.", pairs:[
-      ["SELECT COUNT(*) FROM harvests","10","There are ten harvest rows."],
-      ["SELECT SUM(kg) FROM harvests","46","All the weights added up."],
-      ["SELECT AVG(kg) FROM harvests","4.6","46 kg ÷ 10 harvests."],
-      ["SELECT MAX(kg) FROM harvests","10.5","Eitan’s squash is the heaviest harvest."],
-      ["SELECT MIN(kg) FROM harvests","1","Bilal’s 1 kg of beans is the lightest."]
+      ["SELECT COUNT(*) FROM harvests","10","`COUNT(*)` counts the rows, and the table has ten harvests."],
+      ["SELECT SUM(kg) FROM harvests","46","SUM adds up all the weights, which makes 46 kg."],
+      ["SELECT AVG(kg) FROM harvests","4.6","AVG divides the total by the number of harvests: 46 kg ÷ 10."],
+      ["SELECT MAX(kg) FROM harvests","10.5","MAX finds the heaviest harvest, which is Eitan’s squash."],
+      ["SELECT MIN(kg) FROM harvests","1","MIN finds the lightest harvest, which is Bilal’s 1 kg of beans."]
     ]},
     {id:"t3u9-l3-x2", after:2, type:"mcq", q:"Which query gives each bed’s total plot area?", options:[
-      {t:"`SELECT bed, SUM(size_m2) FROM plots GROUP BY bed;`", ok:true, why:"Right: one row per bed, with the sizes added up inside each. It gives East 10, North 10, South 13."},
-      {t:"`SELECT bed, SUM(size_m2) FROM plots;`", why:"Without GROUP BY you get one row for the whole table (33). SQLite then shows one bed name taken from some row, which is misleading."},
-      {t:"`SELECT bed, size_m2 FROM plots GROUP BY bed;`", why:"`size_m2` isn’t in GROUP BY or an aggregate, so SQLite shows one plot’s size per bed, not the total."},
-      {t:"`SELECT bed, COUNT(size_m2) FROM plots GROUP BY bed;`", why:"COUNT counts plots per bed (1, 2, 2); it doesn’t add their areas."}
+      {t:"`SELECT bed, SUM(size_m2) FROM plots GROUP BY bed;`", ok:true, why:"You get one row per bed, with the sizes added up inside each: East 10, North 10 and South 13."},
+      {t:"`SELECT bed, SUM(size_m2) FROM plots;`", why:"Without GROUP BY you get one row for the whole table (33). SQLite still shows a bed name next to it, taken from one of the rows, which is misleading."},
+      {t:"`SELECT bed, size_m2 FROM plots GROUP BY bed;`", why:"`size_m2` isn’t in GROUP BY or inside an aggregate, so SQLite shows the size of one plot per bed and not the total."},
+      {t:"`SELECT bed, COUNT(size_m2) FROM plots GROUP BY bed;`", why:"COUNT tells you how many plots each bed has (1, 2, 2). It doesn’t add up their areas."}
     ]},
     {id:"t3u9-l3-x3", after:3, type:"sort", q:"WHERE or HAVING? Which clause should hold each condition?", buckets:["WHERE (rows, before grouping)","HAVING (groups, after grouping)"], items:[
-      {t:"Only harvests from July", b:0, why:"A test on each row’s month: WHERE month = '2026-07'."},
-      {t:"Crops whose total is over 10 kg", b:1, why:"A total only exists after grouping: HAVING SUM(kg) > 10."},
-      {t:"Beds with at least 2 plots", b:1, why:"Counting plots per bed needs the groups: HAVING COUNT(*) >= 2."},
-      {t:"Harvests heavier than 3 kg", b:0, why:"A test on each row’s own kg value."},
-      {t:"Members who joined after 2022", b:0, why:"Each row has its own joined year."},
-      {t:"Crops harvested more than twice", b:1, why:"The number of harvests per crop is an aggregate: HAVING COUNT(*) > 2."}
+      {t:"Only harvests from July", b:0, why:"Every row has its own month, so you can test it before grouping: WHERE month = '2026-07'."},
+      {t:"Crops whose total is over 10 kg", b:1, why:"There’s no total until the rows are grouped, so you need HAVING SUM(kg) > 10."},
+      {t:"Beds with at least 2 plots", b:1, why:"You can only count the plots per bed once they’re grouped, so you need HAVING COUNT(*) >= 2."},
+      {t:"Harvests heavier than 3 kg", b:0, why:"Every row has its own kg value, so you can test it before grouping."},
+      {t:"Members who joined after 2022", b:0, why:"Every row has its own joining year, so you can test it before grouping."},
+      {t:"Crops harvested more than twice", b:1, why:"The number of harvests per crop is an aggregate, so you need HAVING COUNT(*) > 2."}
     ]},
     {id:"t3u9-l3-x6", after:3, type:"order", q:"Put the parts of a query in the order the database actually **carries them out**.", items:[
-      {t:"FROM: find the table", why:"Everything starts with the rows of the table."},
-      {t:"WHERE: drop rows that fail the test", why:"Single rows are filtered before any grouping."},
-      {t:"GROUP BY: form the groups", why:"The remaining rows are put into groups."},
-      {t:"HAVING: drop groups that fail the test", why:"Now totals exist, so groups can be filtered."},
-      {t:"SELECT: work out the result columns", why:"The columns and aggregates are calculated for what’s left."},
-      {t:"ORDER BY: sort the result", why:"Sorting happens on the finished rows."},
-      {t:"LIMIT: keep the first few", why:"Cutting comes last, so it acts on the sorted result."}
+      {t:"FROM: find the table", why:"The database first needs the rows of the table to work with."},
+      {t:"WHERE: drop rows that fail the test", why:"WHERE tests single rows, so it runs before any grouping."},
+      {t:"GROUP BY: form the groups", why:"The rows that passed the WHERE test are put into groups."},
+      {t:"HAVING: drop groups that fail the test", why:"Now that there are groups, they have totals that HAVING can test."},
+      {t:"SELECT: work out the result columns", why:"The database calculates the columns and aggregates for the groups that are left."},
+      {t:"ORDER BY: sort the result", why:"The result rows are finished now, so they can be sorted."},
+      {t:"LIMIT: keep the first few", why:"LIMIT comes last, so it cuts a list that’s already sorted."}
     ]},
     {id:"t3u9-l3-x8", after:3, type:"explain", q:"To find crops whose harvests totaled more than 10 kg, explain why `WHERE SUM(kg) > 10` fails but `HAVING SUM(kg) > 10` after `GROUP BY crop` works.", model:"WHERE runs before grouping. It checks single rows one at a time, when no group totals exist yet. So an aggregate like `SUM(kg)` has nothing to test, and SQLite reports “misuse of aggregate”. GROUP BY then splits the rows into crops, and the aggregates are worked out per group. HAVING runs after grouping, so it can filter whole groups by their totals. Here that gives squash (17 kg) and tomatoes (17.5 kg). A query can use both: WHERE to filter rows, HAVING to filter groups.", points:["Says WHERE filters single rows before groups exist", "Says GROUP BY works out the aggregates per group", "Says HAVING filters groups after grouping", "Mentions that both can be used in one query, or names the result"]}
    ],
@@ -684,25 +684,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l3-x4", after:2, type:"mcq", q:"Kaito runs `SELECT name FROM members WHERE plot_id != 3;` expecting five names (everyone except Chen). He gets four. Who is missing, and why?", options:[
-      {t:"Eitan, because his plot_id is NULL", ok:true, why:"Right. Comparing NULL with 3 gives “unknown”, and WHERE drops unknowns. Add `OR plot_id IS NULL` if members without a plot should be included."},
-      {t:"Chen, because he’s on plot 3", why:"Chen is meant to be left out; that’s why he expected five, not six. The surprise is the sixth member."},
-      {t:"Fatou, because `!=` doesn’t work in SQLite", why:"`!=` works in SQLite (as does `<>`), and Fatou (plot 5) is in the result."},
-      {t:"Nobody; the database has a bug", why:"It’s standard SQL behavior: comparisons with NULL are neither true nor false."}
+      {t:"Eitan, because his plot_id is NULL", ok:true, why:"Comparing NULL with 3 gives “unknown”, and WHERE drops unknowns. Add `OR plot_id IS NULL` if you want to include members without a plot."},
+      {t:"Chen, because he’s on plot 3", why:"Kaito wanted to leave Chen out, so he expected five names and not six. Another member is missing too."},
+      {t:"Fatou, because `!=` doesn’t work in SQLite", why:"`!=` works in SQLite (and so does `<>`). Fatou is on plot 5, so she’s in the result."},
+      {t:"Nobody; the database has a bug", why:"The database is following standard SQL. When you compare something with NULL, the answer is neither true nor false."}
     ]},
     {id:"t3u9-l8-x1", after:2, type:"sort", q:"Eitan’s plot_id is NULL and he joined in 2020. Is his row kept by each WHERE condition?", buckets:["Eitan is kept","Eitan is dropped"], items:[
-      {t:"plot_id IS NULL", b:0, why:"IS NULL is true for a missing value."},
-      {t:"plot_id = NULL", b:1, why:"Any comparison with NULL is unknown, so the row is dropped."},
-      {t:"plot_id != 3", b:1, why:"Unknown again: “no value” isn’t known to be different from 3."},
-      {t:"plot_id != 3 OR plot_id IS NULL", b:0, why:"The second test is true, and OR needs only one true test."},
-      {t:"joined = 2020", b:0, why:"This tests his joined year, which isn’t missing. 2020 = 2020 is true."},
+      {t:"plot_id IS NULL", b:0, why:"IS NULL asks whether the value is missing. Eitan’s is, so the test is true."},
+      {t:"plot_id = NULL", b:1, why:"Any comparison with NULL is unknown, even with `=`, so his row is dropped."},
+      {t:"plot_id != 3", b:1, why:"SQL doesn’t know whether a missing value is different from 3. The answer is unknown, so his row is dropped."},
+      {t:"plot_id != 3 OR plot_id IS NULL", b:0, why:"The second test is true for Eitan, and OR needs only one true test."},
+      {t:"joined = 2020", b:0, why:"This condition tests the year he joined, which isn’t missing. 2020 = 2020 is true."},
       {t:"plot_id NOT IN (1, 2)", b:1, why:"NOT IN compares the NULL with each value, so the answer is unknown and the row is dropped."}
     ]},
-    {id:"t3u9-l3-x5", after:3, type:"number", q:"What does `SELECT COUNT(plot_id) FROM members;` return? (Six members; Eitan’s plot_id is NULL.)", answer:5, tol:0, unit:"members", why:"COUNT(column) counts only the values that aren’t NULL: five members have a plot.", wrongs:[
-      {v:6, tol:0, why:"That’s COUNT(*), which counts rows. COUNT(plot_id) skips the NULL."},
-      {v:1, tol:0, why:"That would count the NULLs. To count members without a plot, use `COUNT(*) … WHERE plot_id IS NULL`."}
+    {id:"t3u9-l3-x5", after:3, type:"number", q:"What does `SELECT COUNT(plot_id) FROM members;` return? (Six members; Eitan’s plot_id is NULL.)", answer:5, tol:0, unit:"members", why:"COUNT(column) counts only the values that aren’t NULL. Five members have a plot, so the answer is 5.", wrongs:[
+      {v:6, tol:0, why:"You’d get 6 from COUNT(*), which counts rows. COUNT(plot_id) skips the NULL."},
+      {v:1, tol:0, why:"You counted the NULLs, but COUNT(plot_id) skips them. To count members without a plot, use `COUNT(*) … WHERE plot_id IS NULL`."}
     ]},
     {id:"t3u9-l8-x2", after:3, type:"number", q:"A table of four people has an age column with the values 30, 40, NULL and 50. What does `SELECT AVG(age) FROM people;` return?", answer:40, tol:0, unit:"", why:"AVG skips the NULL: (30 + 40 + 50) ÷ 3 = 120 ÷ 3 = 40.", wrongs:[
-      {v:30, tol:0, why:"That divides 120 by 4, as if the NULL were a person with age 0. AVG skips NULLs, so it divides by 3."},
+      {v:30, tol:0, why:"You divided 120 by 4, as if the NULL were a person aged 0. AVG skips NULLs, so it divides by 3."},
       {v:0, tol:0, why:"One NULL doesn’t make the whole average NULL or 0. AVG works out the mean of the values that are there."}
     ]},
     {id:"t3u9-l8-x3", after:4, type:"explain", q:"Ana runs `SELECT AVG(score) FROM survey;` on 50 answers. 10 people left the score blank, stored as NULL, and the result is 72. Write one or two sentences that report this result honestly, and explain why the number of rows matters.", model:"“The average score was 72, based on the 40 people who answered the question (10 of 50 left it blank).” AVG skips NULLs, so the average describes only the 40 answers that exist. If the 10 who skipped are different in some way, the average could be misleading, so a reader needs the denominator to judge it.", points:["Gives the average with its denominator (40 answers, or 40 of 50)", "Says AVG skips the NULLs", "Mentions that the missing answers could make the average misleading, or that readers need the count to judge it"]}
@@ -778,31 +778,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l4-x2", after:1, type:"mcq", q:"Mei wants each harvest’s crop next to the name of the member who grew it. Which ON is right?", options:[
-      {t:"`ON harvests.member_id = members.id`", ok:true, why:"Right: the foreign key in harvests matched to the primary key it points at."},
-      {t:"`ON harvests.id = members.id`", why:"This runs, but it pairs harvest 1 with member 1, harvest 2 with member 2 and so on, which is meaningless. Ids of different tables aren’t related."},
+      {t:"`ON harvests.member_id = members.id`", ok:true, why:"The foreign key in harvests is matched to the primary key that it points at, so each harvest finds its grower."},
+      {t:"`ON harvests.id = members.id`", why:"This query runs, but it pairs harvest 1 with member 1, harvest 2 with member 2 and so on. Those pairs mean nothing, because ids in different tables aren’t related."},
       {t:"`ON members.plot_id = harvests.id`", why:"A plot number has nothing to do with a harvest number, so these pairs are nonsense."},
       {t:"No ON is needed; SQLite matches the tables automatically", why:"Without ON (or a matching WHERE), every member is paired with every harvest: 60 rows."}
     ]},
     {id:"t3u9-l4-x10", after:2, type:"mcq", q:"`SELECT m.name, p.bed FROM members AS m JOIN plots AS p ON m.plot_id = p.id;` returns 5 rows, but there are 6 members. Who is missing?", options:[
-      {t:"Eitan, whose plot_id is NULL", ok:true, why:"Right. NULL matches no plot id, and an inner join keeps only matched pairs. Lesson 8 shows how to keep him."},
-      {t:"Fatou, because the East bed has only one plot", why:"Fatou’s plot_id is 5, which matches plot 5 in the East bed, so she is in the result."},
-      {t:"Nobody: the members table has only 5 rows", why:"It has 6 rows: Ama, Bilal, Chen, Dana, Eitan and Fatou."},
-      {t:"Bilal, because two members share the North bed", why:"Sharing a bed is fine. Bilal’s plot_id 2 matches plot 2, so he is kept."}
+      {t:"Eitan, whose plot_id is NULL", ok:true, why:"NULL matches no plot id, and an inner join keeps only matched pairs. Lesson 8 shows how to keep him."},
+      {t:"Fatou, because the East bed has only one plot", why:"Fatou’s plot_id is 5, which matches plot 5 in the East bed, so she’s in the result."},
+      {t:"Nobody: the members table has only 5 rows", why:"The members table has 6 rows: Ama, Bilal, Chen, Dana, Eitan and Fatou."},
+      {t:"Bilal, because two members share the North bed", why:"Two members can share a bed. Bilal’s plot_id 2 matches plot 2, so he’s kept."}
     ]},
     {id:"t3u9-l4-x1", after:3, type:"number", q:"`SELECT * FROM members, harvests;` has no ON or WHERE. With 6 members and 10 harvests, how many rows does it return?", answer:60, tol:0, unit:"rows", why:"With no matching rule, every member is paired with every harvest: 6 × 10 = 60. Only 10 of those pairs are real.", wrongs:[
-      {v:16, tol:0, why:"That adds the tables (6 + 10). Pairing multiplies: each of the 6 members is paired with each of the 10 harvests."},
-      {v:10, tol:0, why:"That’s what a correct join returns. Without ON, nothing is thrown away."},
-      {v:6, tol:0, why:"That’s the number of members. Each one appears with all 10 harvests."}
+      {v:16, tol:0, why:"You added the tables (6 + 10). Each of the 6 members is paired with each of the 10 harvests, so multiply."},
+      {v:10, tol:0, why:"A correct join returns 10 rows. This query has no ON, so nothing is thrown away."},
+      {v:6, tol:0, why:"You counted the members, but each of them appears with all 10 harvests."}
     ]},
-    {id:"t3u9-l4-x9", after:3, type:"number", q:"The plots table has 5 rows and the members table has 6. How many rows does `SELECT COUNT(*) FROM members, plots;` return?", answer:30, tol:0, unit:"rows", why:"No matching rule, so every member is paired with every plot: 6 × 5 = 30.", wrongs:[
-      {v:11, tol:0, why:"That adds the tables. Without ON, each of the 6 members is paired with each of the 5 plots: 6 × 5."},
-      {v:5, tol:0, why:"That’s what the correct join gives (one row per member with a plot). Without ON, nothing is thrown away."}
+    {id:"t3u9-l4-x9", after:3, type:"number", q:"The plots table has 5 rows and the members table has 6. How many rows does `SELECT COUNT(*) FROM members, plots;` return?", answer:30, tol:0, unit:"rows", why:"There’s no matching rule, so every member is paired with every plot: 6 × 5 = 30.", wrongs:[
+      {v:11, tol:0, why:"You added the tables. Without ON, each of the 6 members is paired with each of the 5 plots, so multiply: 6 × 5."},
+      {v:5, tol:0, why:"The correct join gives 5 rows (one per member with a plot). Without ON, nothing is thrown away."}
     ]},
     {id:"t3u9-l4-x5", after:3, type:"spot", q:"SQLite refuses this query with “ambiguous column name”. Tap the part that causes it.", ask:"causes the error", mono:true, parts:["SELECT ",
-      {t:"name", flag:false, why:"Only members has a name column, so this is clear (writing m.name would still be clearer)."},", ",
-      {t:"crop", flag:false, why:"Only harvests has crop, so SQLite knows which table you mean."}," FROM ",
-      {t:"harvests", flag:false, why:"This part is fine: harvests is a valid table name."}," JOIN members ON ",
-      {t:"member_id", flag:false, why:"Only harvests has member_id, so this is clear."}," = ",
+      {t:"name", flag:false, why:"Only members has a name column, so SQLite knows what you mean (though m.name would be clearer still)."},", ",
+      {t:"crop", flag:false, why:"Only harvests has a crop column, so SQLite knows which table you mean."}," FROM ",
+      {t:"harvests", flag:false, why:"This part is fine, because harvests is a valid table name."}," JOIN members ON ",
+      {t:"member_id", flag:false, why:"Only harvests has a member_id column, so SQLite knows which table you mean."}," = ",
       {t:"id", flag:true, why:"Both tables have an id column, so SQLite can’t tell which you mean. Write members.id."},";"
     ]}
    ],
@@ -888,30 +888,30 @@ ICA.addUnit({
    try:[
     {id:"t3u9-l4-x3", after:1, type:"sort", q:"Does Eitan (who has harvests, but no plot: plot_id NULL) appear in the result of each query?", buckets:["Eitan appears","Eitan doesn’t appear"], items:[
       {t:"members JOIN plots ON m.plot_id = p.id", b:1, why:"An inner join keeps only matches, and NULL matches no plot."},
-      {t:"members LEFT JOIN plots ON m.plot_id = p.id", b:0, why:"A left join keeps every member; Eitan’s bed shows NULL."},
+      {t:"members LEFT JOIN plots ON m.plot_id = p.id", b:0, why:"A left join keeps every member. Eitan is there, with NULL as his bed."},
       {t:"the LEFT JOIN above, plus WHERE p.bed = 'North'", b:1, why:"Eitan’s NULL bed fails the WHERE test, so the filter removes him again."},
-      {t:"the LEFT JOIN above, plus WHERE p.id IS NULL", b:0, why:"This keeps only unmatched members: just Eitan."},
+      {t:"the LEFT JOIN above, plus WHERE p.id IS NULL", b:0, why:"This condition keeps only the members without a match, and Eitan is the only one."},
       {t:"harvests JOIN members ON h.member_id = m.id", b:0, why:"Eitan has a harvest (10.5 kg of squash), and it matches his member row."},
-      {t:"plots LEFT JOIN members ON m.plot_id = p.id", b:1, why:"Here plots is the left table, so every plot is kept. Eitan isn’t on any plot, so he never matches."}
+      {t:"plots LEFT JOIN members ON m.plot_id = p.id", b:1, why:"Here plots is the left table, so every plot is kept. Eitan isn’t on any plot, so no row brings him in."}
     ]},
     {id:"t3u9-l4-x6", after:1, type:"match", q:"Match each way of combining two tables to what it returns.", pairs:[
-      ["INNER JOIN … ON","Only the pairs that match","Rows without a partner in the other table are dropped."],
-      ["LEFT JOIN … ON","Every row of the first table, with NULLs where nothing matches","The left table is kept whole."],
-      ["A comma with no ON or WHERE","Every row paired with every row","The Cartesian product: 6 × 10 = 60 rows for members and harvests."],
-      ["FULL OUTER JOIN … ON","Matches, plus unmatched rows from both sides","It’s a left join and a right join together (in SQLite since 3.39.0)."]
+      ["INNER JOIN … ON","Only the pairs that match","An inner join drops any row that has no partner in the other table."],
+      ["LEFT JOIN … ON","Every row of the first table, with NULLs where nothing matches","A left join keeps the whole left table, even the rows without a partner."],
+      ["A comma with no ON or WHERE","Every row paired with every row","Without a matching rule you get the Cartesian product. For members and harvests, it has 6 × 10 = 60 rows."],
+      ["FULL OUTER JOIN … ON","Matches, plus unmatched rows from both sides","A full outer join is a left join and a right join together (in SQLite since 3.39.0)."]
     ]},
     {id:"t3u9-l4-x4", after:2, type:"mcq", q:"Kenji joins harvests to members, and members to plots, with two inner joins and totals kg by bed: South 21, North 9, East 5.5. That’s 35.5 kg, but the garden harvested 46 kg. What happened?", options:[
-      {t:"Eitan has no plot, so the inner join to plots dropped his 10.5 kg", ok:true, why:"Right. A LEFT JOIN to plots keeps his harvest, in a group whose bed is NULL."},
-      {t:"SUM ignores decimals", why:"SUM adds decimals correctly; 21 + 9 + 5.5 is exactly 35.5."},
-      {t:"GROUP BY loses one row from each bed", why:"Grouping never loses rows; every row belongs to some group. The rows were lost earlier, at the join."},
-      {t:"The harvests table has duplicate rows", why:"Duplicates would make the total bigger, not smaller."}
+      {t:"Eitan has no plot, so the inner join to plots dropped his 10.5 kg", ok:true, why:"Eitan’s harvest found no plot to match. A LEFT JOIN to plots keeps it, in a group whose bed is NULL."},
+      {t:"SUM ignores decimals", why:"SUM adds decimals correctly, and 21 + 9 + 5.5 really is 35.5."},
+      {t:"GROUP BY loses one row from each bed", why:"Grouping never loses rows, because every row belongs to some group. These were lost earlier, at the join."},
+      {t:"The harvests table has duplicate rows", why:"Duplicate rows would make the total bigger, but Kenji’s total is too small."}
     ]},
     {id:"t3u9-l4-x8", after:2, type:"explain", q:"Totaling the garden’s harvests by bed with two inner joins (harvests to members, then members to plots) gives 35.5 kg, but the garden harvested 46 kg in all. Explain where the missing 10.5 kg went, and how to fix it.", model:"An inner join keeps only rows that find a match. Eitan’s 10.5 kg of squash joins to members fine, but his `plot_id` is NULL, so the second join to plots finds no matching plot and drops the row. Making that join a LEFT JOIN keeps every row from the left side and fills the plot columns with NULL, so a fourth row appears: bed NULL, 10.5 kg. The general habit: compare totals and row counts before and after each join, so lost or doubled rows are a decision, not an accident.", points:["Says an inner join drops rows with no match", "Identifies Eitan’s harvest and his NULL `plot_id` as the cause", "Says a LEFT JOIN keeps the row, with NULL for the bed", "Recommends checking totals or row counts after each join"]},
     {id:"t3u9-l4-x7", after:3, type:"mcq", q:"Joining plots to members, and members to harvests, and then running `SUM(p.size_m2)` gives 56 m², but the plots cover 33 m². Why?", options:[
-      {t:"Each plot row is repeated once per harvest", ok:true, why:"Right: fan-out. Each plot’s size is added several times. Total plot area from the plots table on its own, or summarize harvests first and join afterward."},
-      {t:"The join dropped some plots", why:"Dropping plots would make the total smaller than 33, not bigger."},
-      {t:"SQLite rounds REAL numbers up when it adds them", why:"No rounding happens; the extra area comes from repeated rows."},
-      {t:"size_m2 is stored as text", why:"Text would cause odd sorting, not a larger sum. The values are numbers."}
+      {t:"Each plot row is repeated once per harvest", ok:true, why:"The join causes fan-out, so each plot’s size is added several times. Total the area from the plots table on its own, or summarize harvests first and join afterward."},
+      {t:"The join dropped some plots", why:"If the join had dropped some plots, the total would be smaller than 33, not bigger."},
+      {t:"SQLite rounds REAL numbers up when it adds them", why:"SQLite doesn’t round the numbers up. The extra area comes from repeated rows."},
+      {t:"size_m2 is stored as text", why:"Numbers stored as text would sort oddly, but they wouldn’t make the sum larger. These values are stored as numbers anyway."}
     ]}
    ],
    apply:{intro:"The Data Lab challenges in this lesson cover a LEFT JOIN and a JOIN with GROUP BY. These tasks use the SQL scratchpad.", tasks:[
@@ -1002,33 +1002,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u9-l5-x9", after:0, type:"number", q:"In the Data Lab, Kenji runs these four statements together. What does the last one show?\n\n`CREATE TABLE tools (id INTEGER, name TEXT);`\n`INSERT INTO tools VALUES (1, 'spade'), (2, 'rake');`\n`INSERT INTO tools VALUES (3, 'hoe');`\n`SELECT COUNT(*) FROM tools;`", answer:3, tol:0, unit:"rows", why:"The first INSERT adds two rows (two pairs of parentheses), the second adds one: 3 rows.", wrongs:[
-      {v:2, tol:0, why:"That counts only the INSERT statements. The first one has two pairs of parentheses, so it adds two rows."},
-      {v:0, tol:0, why:"The table starts empty, but both INSERT statements run before the SELECT, in the same Run."}
+    {id:"t3u9-l5-x9", after:0, type:"number", q:"In the Data Lab, Kenji runs these four statements together. What does the last one show?\n\n`CREATE TABLE tools (id INTEGER, name TEXT);`\n`INSERT INTO tools VALUES (1, 'spade'), (2, 'rake');`\n`INSERT INTO tools VALUES (3, 'hoe');`\n`SELECT COUNT(*) FROM tools;`", answer:3, tol:0, unit:"rows", why:"The first INSERT adds two rows (it has two pairs of parentheses), and the second adds one. That makes 3 rows.", wrongs:[
+      {v:2, tol:0, why:"You counted the INSERT statements. The first one has two pairs of parentheses, so it adds two rows."},
+      {v:0, tol:0, why:"The table starts empty, but both INSERT statements run before the SELECT, all in the same Run."}
     ]},
-    {id:"t3u9-l5-x5", after:2, type:"number", q:"A rain_mm column was imported as TEXT, holding 9, 21, 35, 48, 62 and 70. What value does `SELECT rain_mm FROM rainfall ORDER BY rain_mm DESC LIMIT 1;` return?", answer:9, tol:0, unit:"mm", why:"Text is sorted character by character, and “9” comes after “7”, “6”, “4”, “3” and “2”. So 9 is the “largest” text. Change the column to INTEGER and it correctly gives 70.", wrongs:[
-      {v:70, tol:0, why:"That’s the answer for numbers. Stored as text, “70” starts with 7, which sorts before 9."},
-      {v:21, tol:0, why:"21 is the smallest number, so it can’t come first in a descending sort, as text or as a number. As text, the value that sorts last (and so comes first with DESC) is “9”."}
+    {id:"t3u9-l5-x5", after:2, type:"number", q:"A rain_mm column was imported as TEXT, holding 9, 21, 35, 48, 62 and 70. What value does `SELECT rain_mm FROM rainfall ORDER BY rain_mm DESC LIMIT 1;` return?", answer:9, tol:0, unit:"mm", why:"Text is sorted character by character, and “9” comes after “7”, “6”, “4”, “3” and “2”, so 9 is the “largest” text. Change the column to INTEGER and you’ll get 70.", wrongs:[
+      {v:70, tol:0, why:"You’d get 70 if the values were numbers. They’re stored as text, and “70” starts with 7, which sorts before 9."},
+      {v:21, tol:0, why:"A descending sort starts with the largest value, and 21 isn’t the largest as a number or as text. As text, the value that sorts last (and so comes first with DESC) is “9”."}
     ]},
     {id:"t3u9-l5-x10", after:2, type:"mcq", q:"Bilal runs `INSERT INTO members VALUES (3, 'Gia', 2026, NULL);` on the garden database, where member 3 is Chen. What happens?", options:[
-      {t:"SQLite refuses: “UNIQUE constraint failed: members.id”", ok:true, why:"Right. `id` is the primary key, so each value may appear only once. Give Gia a new id, such as 7."},
-      {t:"Chen’s row is replaced by Gia’s", why:"An INSERT never replaces a row. The primary key stops the duplicate, and Chen’s row stays."},
-      {t:"Both rows are kept, with id 3 twice", why:"That’s what a primary key prevents: two rows with the same key couldn’t be told apart."},
-      {t:"Gia is added with the next free id, 7", why:"SQLite chooses an id only when you leave it out. Here the INSERT gives 3 directly, so it is refused."}
+      {t:"SQLite refuses: “UNIQUE constraint failed: members.id”", ok:true, why:"`id` is the primary key, so each value may appear only once. Give Gia a new id, such as 7."},
+      {t:"Chen’s row is replaced by Gia’s", why:"An INSERT never replaces a row. The primary key stops the duplicate, so Chen’s row stays as it was."},
+      {t:"Both rows are kept, with id 3 twice", why:"A primary key prevents this, because nobody could tell two rows with the same key apart."},
+      {t:"Gia is added with the next free id, 7", why:"SQLite chooses an id only when you leave it out. This INSERT asks for 3, so SQLite refuses it."}
     ]},
     {id:"t3u9-l5-x1", after:3, type:"mcq", q:"Ana imports a CSV into a new table in DB Browser, runs a few SELECT queries, and closes the program. What happens to the imported table?", options:[
-      {t:"DB Browser asks whether to save; if she says no, the table isn’t in the file", ok:true, why:"Right. Imports and other changes wait until Write Changes ([[kbd:Ctrl]] + [[kbd:S]]). DB Browser asks about unsaved changes when you close it."},
-      {t:"It was saved automatically when the import finished", why:"DB Browser keeps changes waiting until you click Write Changes, so you can still Revert."},
-      {t:"The SELECT queries deleted it", why:"SELECT only reads; it never changes or removes data."},
-      {t:"It’s saved inside the CSV file", why:"The CSV is only read. The new table is stored in the database file, once written."}
+      {t:"DB Browser asks whether to save; if she says no, the table isn’t in the file", ok:true, why:"Imports and other changes wait until you use Write Changes ([[kbd:Ctrl]] + [[kbd:S]]). DB Browser asks about unsaved changes when you close it."},
+      {t:"It was saved automatically when the import finished", why:"DB Browser doesn’t save by itself. Changes wait until you click Write Changes, so you can still Revert."},
+      {t:"The SELECT queries deleted it", why:"SELECT only reads data. It never changes or removes any."},
+      {t:"It’s saved inside the CSV file", why:"DB Browser only reads the CSV. The new table goes into the database file once you write the changes."}
     ]},
     {id:"t3u9-l5-x6", after:4, type:"order", q:"Put the steps of importing a CSV into DB Browser for SQLite in order.", items:[
-      {t:"Open or create the database file", why:"An import adds a table to an open database."},
-      {t:"Choose File → Import → Table from CSV file… and pick the file", why:"This opens the import window with a preview."},
-      {t:"Check the table name, “Column names in first line” and the separator", why:"Wrong settings give one squashed column or a heading row as data."},
-      {t:"Click OK", why:"DB Browser creates the table and adds the rows."},
-      {t:"Check the column types in Database Structure, fixing them with Modify Table if needed", why:"Numbers imported as text sort and compare wrongly."},
-      {t:"Click Write Changes", why:"Only now is the new table saved in the file."}
+      {t:"Open or create the database file", why:"The import adds a table to a database, so a database has to be open first."},
+      {t:"Choose File → Import → Table from CSV file… and pick the file", why:"The import window opens and shows you a preview of the data."},
+      {t:"Check the table name, “Column names in first line” and the separator", why:"With the wrong settings, you’d get everything squashed into one column, or the headings as a row of data."},
+      {t:"Click OK", why:"When you click OK, DB Browser creates the table and adds the rows."},
+      {t:"Check the column types in Database Structure, fixing them with Modify Table if needed", why:"Check the types, because numbers that were imported as text sort and compare wrongly."},
+      {t:"Click Write Changes", why:"The new table isn’t saved in the file until you click Write Changes."}
     ]}
    ],
    apply:{intro:"The second task needs a computer and is optional.", tasks:[
@@ -1111,34 +1111,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l5-x2", after:3, type:"sort", q:"Good table design, or a problem?", buckets:["Good design","A problem"], items:[
-      {t:"A harvests table that stores member_id rather than the member’s name", b:0, why:"The name is stored once, in members; harvests just point at it."},
-      {t:"A crop column holding “beans, kale”", b:1, why:"This isn’t atomic: there are two values in one cell. Use one row per crop."},
-      {t:"The member’s joining year copied onto every harvest row", b:1, why:"This is redundant: the joining year belongs in members, stored once."},
-      {t:"A weight column with values like “2.5 kg”", b:1, why:"The unit turns numbers into text. Name the column kg and store just the number."},
-      {t:"An attendance table with member_id and workday_id as a two-part key", b:0, why:"This is the standard way to store a many-to-many link."},
-      {t:"A bed column in members as well as in plots", b:1, why:"The bed belongs to the plot (third normal form). Two copies can disagree."}
+      {t:"A harvests table that stores member_id rather than the member’s name", b:0, why:"The name is stored once, in members, and each harvest points to it."},
+      {t:"A crop column holding “beans, kale”", b:1, why:"This cell isn’t atomic, because it holds two values. Use one row per crop."},
+      {t:"The member’s joining year copied onto every harvest row", b:1, why:"The copies are redundant. A joining year belongs in members, where it’s stored once."},
+      {t:"A weight column with values like “2.5 kg”", b:1, why:"The unit turns the number into text. Name the column kg and store just the number."},
+      {t:"An attendance table with member_id and workday_id as a two-part key", b:0, why:"A many-to-many link is usually stored this way, with one row for each pair."},
+      {t:"A bed column in members as well as in plots", b:1, why:"The bed belongs to the plot (third normal form). With two copies, one could be changed and the other not."}
     ]},
     {id:"t3u9-l1-x4", after:0, type:"spot", q:"A member logs this harvest row in the old one-big-sheet design. Which cells break the rule “one plain value per cell”?", ask:"breaks the rule", mono:true, parts:[
-      {t:"Ama", flag:false, why:"One plain value. (In the database it becomes a member_id, because the name belongs in members: that’s the “no redundant information” rule, a different one.)"}," | ",
-      {t:"North", flag:false, why:"A single bed name: one value in one cell."}," | ",
-      {t:"beans, kale", flag:true, why:"Two crops in one cell. You can’t count or total beans and kale separately. Log two rows, one per crop."}," | ",
+      {t:"Ama", flag:false, why:"The cell holds one plain value. (In the database it becomes a member_id, because the name belongs in members. That’s a different rule: “no redundant information”.)"}," | ",
+      {t:"North", flag:false, why:"The cell holds one value, the name of a single bed."}," | ",
+      {t:"beans, kale", flag:true, why:"There are two crops in this cell, so you can’t count or total beans and kale separately. Log two rows, one per crop."}," | ",
       {t:"2.5 kg", flag:true, why:"The unit turns the number into text, so SUM and AVG can’t use it. Put the unit in the column name (kg) and store just 2.5."}," | ",
-      {t:"2026-06", flag:false, why:"An ISO-style year and month: one value, and it sorts correctly as text."}
+      {t:"2026-06", flag:false, why:"The year and month are one value. In this ISO-style form, they also sort correctly as text."}
     ]},
     {id:"t3u9-l10-x1", after:2, type:"mcq", q:"A school records which students take which courses. Which design lets the database refuse the same student–course pair twice?", options:[
-      {t:"`CREATE TABLE enrollments (student_id INTEGER, course_id INTEGER, PRIMARY KEY (student_id, course_id));`", ok:true, why:"Right. The two-column primary key makes each pair unique, while each column on its own can repeat."},
-      {t:"`CREATE TABLE enrollments (student_id INTEGER PRIMARY KEY, course_id INTEGER);`", why:"Then each student could appear only once, so a student could take only one course."},
-      {t:"`CREATE TABLE enrollments (student_id INTEGER, course_id INTEGER);`", why:"This stores the pairs but has no key, so the same pair could be stored twice."},
-      {t:"A `courses` column in the students table, with values like “Math, Art”", why:"That breaks the one-value-per-cell rule, and nothing stops a course being listed twice."}
+      {t:"`CREATE TABLE enrollments (student_id INTEGER, course_id INTEGER, PRIMARY KEY (student_id, course_id));`", ok:true, why:"The two-column primary key makes each pair unique, but a student or a course on its own can still repeat."},
+      {t:"`CREATE TABLE enrollments (student_id INTEGER PRIMARY KEY, course_id INTEGER);`", why:"With this key, each student could appear only once, so they could take only one course."},
+      {t:"`CREATE TABLE enrollments (student_id INTEGER, course_id INTEGER);`", why:"This table stores the pairs but has no key, so it would accept the same pair twice."},
+      {t:"A `courses` column in the students table, with values like “Math, Art”", why:"“Math, Art” breaks the one-value-per-cell rule, and a course could still be listed twice."}
     ]},
-    {id:"t3u9-l10-x2", after:4, type:"number", q:"After `PRAGMA foreign_keys = ON;`, the members2 table (plot_id REFERENCES plots(id); plots has ids 1 to 5) is sent four separate INSERTs, with plot_id 99, NULL, 3 and 7. How many of them succeed?", answer:2, tol:0, unit:"", why:"plot_id 3 exists in plots, and NULL means “no plot”, which foreign keys allow. 99 and 7 point at plots that don’t exist, so they are refused: 2 succeed.", wrongs:[
-      {v:1, tol:0, why:"NULL is accepted too. A foreign key checks only real values; add NOT NULL if a value must be there."},
-      {v:4, tol:0, why:"That would happen with checking off. With the PRAGMA on, 99 and 7 are refused."},
+    {id:"t3u9-l10-x2", after:4, type:"number", q:"After `PRAGMA foreign_keys = ON;`, the members2 table (plot_id REFERENCES plots(id); plots has ids 1 to 5) is sent four separate INSERTs, with plot_id 99, NULL, 3 and 7. How many of them succeed?", answer:2, tol:0, unit:"", why:"plot_id 3 exists in plots, and NULL means “no plot”, which foreign keys allow. 99 and 7 point at plots that don’t exist, so they’re refused. That leaves 2.", wrongs:[
+      {v:1, tol:0, why:"NULL is accepted too, because a foreign key checks only real values. Add NOT NULL if a value must be there."},
+      {v:4, tol:0, why:"All 4 would succeed with checking off. With the PRAGMA on, 99 and 7 are refused."},
       {v:3, tol:0, why:"7 isn’t a plot id (the ids are 1 to 5), so that row is refused as well as 99."}
     ]},
     {id:"t3u9-l10-x3", after:5, type:"number", q:"The view `harvest_log` (members joined to harvests) is created when harvests has 10 rows. Then one new harvest by member 1 is added. What does `SELECT COUNT(*) FROM harvest_log;` return now?", answer:11, tol:0, unit:"rows", why:"A view reruns its query every time. The new harvest matches member 1, so the join now has 11 rows.", wrongs:[
-      {v:10, tol:0, why:"That would be true of a table saved from the query, which is a snapshot. A view stores the query and reruns it on the current data."},
-      {v:1, tol:0, why:"The view returns all joined rows, not only the new one."}
+      {v:10, tol:0, why:"You’d get 10 from a table saved from the query, because that’s a snapshot. A view stores the query and reruns it on the current data."},
+      {v:1, tol:0, why:"The view returns all the joined rows, including the old ones."}
     ]}
    ],
    apply:{intro:"Plan the tables on paper or in a notes app, then test them in the SQL scratchpad.", tasks:[
@@ -1211,26 +1211,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u9-l5-x3", after:1, type:"match", q:"Match each way of writing a query to the system it’s written for.", pairs:[
-      ["SELECT TOP 3 crop FROM harvests","SQL Server","TOP is SQL Server’s way; SQLite and PostgreSQL reject it with a syntax error."],
-      ["… ORDER BY kg DESC LIMIT 3","SQLite, PostgreSQL and MySQL","LIMIT is widely supported, though it isn’t the official standard form."],
-      ["… FETCH FIRST 3 ROWS ONLY","The SQL standard (accepted by PostgreSQL)","The standard spelling. SQLite doesn’t accept it."],
-      ["WHERE crop ILIKE 'beans'","PostgreSQL","ILIKE is PostgreSQL’s case-insensitive LIKE. SQLite’s LIKE already ignores case for English letters."]
+      ["SELECT TOP 3 crop FROM harvests","SQL Server","SQL Server uses TOP. SQLite and PostgreSQL reject it with a syntax error."],
+      ["… ORDER BY kg DESC LIMIT 3","SQLite, PostgreSQL and MySQL","Many systems support LIMIT, though it isn’t the official standard form."],
+      ["… FETCH FIRST 3 ROWS ONLY","The SQL standard (accepted by PostgreSQL)","The SQL standard spells it this way, but SQLite doesn’t accept it."],
+      ["WHERE crop ILIKE 'beans'","PostgreSQL","In PostgreSQL, ILIKE is a LIKE that ignores upper and lower case. SQLite’s LIKE already does this for English letters."]
     ]},
     {id:"t3u9-l5-x7", after:1, type:"mcq", q:"Hana copies a query from a forum: `SELECT crop, SUM(kg) AS total FROM harvests GROUP BY crop HAVING total > 10;`. It works in the Data Lab but fails on her workplace’s PostgreSQL server. What’s the likely fix?", options:[
-      {t:"Repeat the expression: `HAVING SUM(kg) > 10`", ok:true, why:"Right. PostgreSQL doesn’t let HAVING use a name made in SELECT (“column \"total\" does not exist”). Repeating the aggregate works in every system."},
+      {t:"Repeat the expression: `HAVING SUM(kg) > 10`", ok:true, why:"PostgreSQL doesn’t let HAVING use a name made in SELECT (“column \"total\" does not exist”). If you repeat the aggregate, the query works in every system."},
       {t:"Put the condition in WHERE instead", why:"WHERE runs before grouping, so it can’t test a total in any system."},
-      {t:"Write the keywords in lower case", why:"Keyword case doesn’t matter in any of these systems."},
-      {t:"Change SUM to TOTAL", why:"TOTAL() exists only in SQLite; PostgreSQL would then fail for a second reason."}
+      {t:"Write the keywords in lower case", why:"You can write keywords in upper or lower case in all of these systems."},
+      {t:"Change SUM to TOTAL", why:"TOTAL() exists only in SQLite, so PostgreSQL would then have a second reason to fail."}
     ]},
-    {id:"t3u9-l11-x1", after:3, type:"number", q:"A program glues typed text into `SELECT * FROM members WHERE name = '…';`. Someone types `x' OR '1'='1`. How many of the garden’s 6 members does the query return?", answer:6, tol:0, unit:"members", why:"The typed quote closes the text, so the query becomes `WHERE name = 'x' OR '1'='1'`. `'1'='1'` is true for every row, and OR needs only one true test: all 6.", wrongs:[
-      {v:0, tol:0, why:"That’s what happens with a placeholder, when the typed text is treated as a name. Glued into the SQL, the text changes the condition."},
-      {v:1, tol:0, why:"No member is called x. It’s the OR part that matches every row."}
+    {id:"t3u9-l11-x1", after:3, type:"number", q:"A program glues typed text into `SELECT * FROM members WHERE name = '…';`. Someone types `x' OR '1'='1`. How many of the garden’s 6 members does the query return?", answer:6, tol:0, unit:"members", why:"The typed quote closes the text, so the query becomes `WHERE name = 'x' OR '1'='1'`. `'1'='1'` is true for every row, and OR needs only one true test, so all 6 come back.", wrongs:[
+      {v:0, tol:0, why:"You’d get 0 with a placeholder, because the typed text would be treated as a name. Glued into the SQL, the text changes the condition."},
+      {v:1, tol:0, why:"No member is called x. Look at the OR part, which is true for every row."}
     ]},
     {id:"t3u9-l5-x4", after:4, type:"mcq", q:"Why do programs use placeholders (such as `?`) for values typed by users?", options:[
-      {t:"The value is sent separately, so it’s always treated as data", ok:true, why:"Right. It can’t change the query. That’s why placeholders stop SQL injection, and also why names with apostrophes (O’Neill) work."},
-      {t:"They make queries run faster for long names", why:"Speed isn’t the point; safety and correctness are."},
-      {t:"They delete apostrophes and other risky characters from the input", why:"Nothing is deleted: O’Neill is stored and found with the apostrophe."},
-      {t:"They encrypt the database file", why:"Placeholders don’t touch the file. Encryption is a separate thing."}
+      {t:"The value is sent separately, so it’s always treated as data", ok:true, why:"Data can’t change the query, so placeholders stop SQL injection. Names with apostrophes (O’Neill) work for the same reason."},
+      {t:"They make queries run faster for long names", why:"Programs use placeholders for safety and correctness, not for speed."},
+      {t:"They delete apostrophes and other risky characters from the input", why:"Placeholders don’t delete anything. O’Neill is stored and found with the apostrophe."},
+      {t:"They encrypt the database file", why:"Placeholders don’t change the database file. Encryption is a separate thing."}
     ]},
     {id:"t3u9-l5-x8", after:4, type:"explain", q:"Explain what SQL injection is. Say why a parameterized query (one using a placeholder such as `?`) prevents it.", model:"If a program glues text that someone typed straight into an SQL string, that text becomes part of the query itself. A carefully crafted entry, or even a stray apostrophe, can then change what the query does and expose or alter the database. A parameterized query sends the SQL with a placeholder, such as `WHERE name = ?`, and sends the typed value separately. The database always treats that value as data, never as SQL, whatever characters it contains. OWASP lists this as the main defense; hand-made escaping is strongly discouraged.", points:["Says typed text pasted into SQL can change the query", "Mentions the risk: exposing or changing the database", "Explains that a placeholder sends the value separately from the SQL", "Says the value is then treated as data, never as code"]}
    ],
@@ -1244,65 +1244,65 @@ ICA.addUnit({
   checkpoint:["t3u9-q02","t3u9-q11","t3u9-q50","t3u9-q13","t3u9-q24","t3u9-q22","t3u9-q36","t3u9-q30","t3u9-q38","t3u9-q41","t3u9-q39","t3u9-q35"],
   cpBank:[
    {id:"t3u9-cp01", lesson:"t3u9-l1", level:1, q:"A vet clinic’s database has `CREATE TABLE pets (id INTEGER PRIMARY KEY, name TEXT, owner_id INTEGER);` and an `owners` table with its own `id`. What is `owner_id` most likely for?", options:[
-     {t:"It is the pets table’s primary key", why:"The primary key here is `id`. A table has one primary key, and owner_id is a different column."},
-     {t:"It stores the owner’s name as a number", why:"Names belong in a TEXT column. An `_id` column holds a key, not a coded name."},
-     {t:"It is a foreign key pointing to the pet’s owner", ok:true, why:"A foreign key holds another table’s primary key. It links each pet to one owner (one owner, many pets)."},
-     {t:"It counts how many owners each pet has had", why:"A count would be a summary. An `_id` column is a pointer to one row in another table."}]},
+     {t:"It is the pets table’s primary key", why:"The primary key here is `id`. A table has only one primary key, and owner_id is a different column."},
+     {t:"It stores the owner’s name as a number", why:"A name would go in a TEXT column. An `_id` column holds a key, not a coded name."},
+     {t:"It is a foreign key pointing to the pet’s owner", ok:true, why:"A foreign key holds another table’s primary key. This one links each pet to one owner, and an owner can have many pets."},
+     {t:"It counts how many owners each pet has had", why:"An `_id` column points to one row in another table. It doesn’t count anything."}]},
    {id:"t3u9-cp02", lesson:"t3u9-l1", level:2, q:"In the garden database, which question needs the `members` and `plots` tables, but not `harvests`?", options:[
-     {t:"How many kilograms of kale were picked?", why:"Weights and crops are in harvests. This needs harvests alone."},
-     {t:"Which members are on the South bed?", ok:true, why:"Names are in members and beds in plots, linked by members.plot_id. No harvest data is needed."},
-     {t:"Who picked the heaviest tomatoes?", why:"This needs harvests (crop and weight) and members (names), not plots."},
-     {t:"How big is the East bed?", why:"Bed and size are both in plots, so plots alone answers it."}]},
+     {t:"How many kilograms of kale were picked?", why:"The weights and crops are both in harvests, so you need only that table."},
+     {t:"Which members are on the South bed?", ok:true, why:"The names are in members and the beds are in plots, linked by members.plot_id. You don’t need any harvest data."},
+     {t:"Who picked the heaviest tomatoes?", why:"You’d need harvests (crop and weight) and members (names), but not plots."},
+     {t:"How big is the East bed?", why:"The bed and the size are both in plots, so you need only that table."}]},
    {id:"t3u9-cp03", lesson:"t3u9-l6", level:1, q:"The garden’s crops are beans, kale, squash and tomatoes. Which crops does `WHERE crop LIKE '%s'` match?", options:[
-     {t:"squash only", why:"`'%s'` means “ends with s”. squash ends with h; `'s%'` would mean “starts with s”."},
-     {t:"beans and tomatoes", ok:true, why:"`%` stands for any run of characters, so `'%s'` matches text ending in s: beans and tomatoes."},
-     {t:"beans, squash and tomatoes", why:"squash contains an s but ends with h. The pattern puts s at the very end."},
-     {t:"none, because LIKE needs an exact match", why:"Exact matching is `=`. LIKE uses `%` and `_` as wildcards."}]},
+     {t:"squash only", why:"`'%s'` means “ends with s”, and squash ends with h. For “starts with s” you’d write `'s%'`."},
+     {t:"beans and tomatoes", ok:true, why:"`%` stands for any characters, so `'%s'` matches text that ends in s. In this list, that’s beans and tomatoes."},
+     {t:"beans, squash and tomatoes", why:"squash contains an s but ends with h, and this pattern needs the s at the very end."},
+     {t:"none, because LIKE needs an exact match", why:"You’d use `=` for an exact match. LIKE uses `%` and `_` as wildcards."}]},
    {id:"t3u9-cp04", lesson:"t3u9-l7", level:2, q:"Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020 and Fatou 2025. What does `SELECT name FROM members WHERE joined BETWEEN 2020 AND 2023 ORDER BY name DESC;` return?", options:[
      {t:"Eitan, Dana, Ama", ok:true, why:"BETWEEN includes both ends, so it keeps Ama (2021), Dana (2023) and Eitan (2020). ORDER BY name DESC sorts them Z to A."},
-     {t:"Ama, Dana, Eitan", why:"Those are the right three, but A to Z. DESC reverses the order."},
-     {t:"Dana, Ama, Eitan", why:"That sorts by joining year, newest first. The query sorts by name."},
-     {t:"Ama only, because BETWEEN leaves out the end years", why:"BETWEEN 2020 AND 2023 includes 2020 and 2023, so Eitan and Dana are kept too."}]},
+     {t:"Ama, Dana, Eitan", why:"You found the right three members, but this order is A to Z. DESC reverses it."},
+     {t:"Dana, Ama, Eitan", why:"This order goes by joining year, newest first, but the query sorts by name."},
+     {t:"Ama only, because BETWEEN leaves out the end years", why:"BETWEEN includes both end years, 2020 and 2023, so Eitan and Dana are kept too."}]},
    {id:"t3u9-cp05", lesson:"t3u9-l7", level:2, q:"The harvest weights, lightest first, are beans 1, kale 1.5, beans 2.5, beans 3, kale 3.5, tomatoes 4 and so on. What does `SELECT crop, kg FROM harvests ORDER BY kg LIMIT 2 OFFSET 2;` return?", options:[
-     {t:"beans 1 and kale 1.5", why:"Those are the first two rows. OFFSET 2 skips them first."},
-     {t:"kale 3.5 and tomatoes 4", why:"That skips four rows. OFFSET 2 skips two, then LIMIT keeps the next two."},
-     {t:"beans 2.5 and beans 3", ok:true, why:"Sorted lightest first, OFFSET 2 skips 1 and 1.5; LIMIT 2 keeps the next two: 2.5 and 3."},
+     {t:"beans 1 and kale 1.5", why:"These are the first two rows, and OFFSET 2 skips them."},
+     {t:"kale 3.5 and tomatoes 4", why:"You skipped four rows. OFFSET 2 skips only two, and then LIMIT keeps the next two."},
+     {t:"beans 2.5 and beans 3", ok:true, why:"With the lightest first, OFFSET 2 skips 1 and 1.5. Then LIMIT 2 keeps the next two, 2.5 and 3."},
      {t:"tomatoes 8 and squash 10.5", why:"ORDER BY kg sorts smallest first (ASC is the default), so the heaviest come last."}]},
    {id:"t3u9-cp06", lesson:"t3u9-l3", level:1, q:"In the garden database, kale was harvested twice (3.5 kg and 1.5 kg). What does `SELECT COUNT(*) FROM harvests WHERE crop = 'kale';` return?", options:[
-     {t:"5", why:"5 is the total weight, which SUM(kg) would give. COUNT(*) counts rows."},
+     {t:"5", why:"5 is the total weight in kilograms, and SUM(kg) would give you that. COUNT(*) counts rows."},
      {t:"10", why:"10 is the number of rows in the whole table. WHERE keeps only the kale rows before counting."},
-     {t:"1", why:"COUNT(*) counts every kept row, not distinct crops. There are two kale rows."},
-     {t:"2", ok:true, why:"WHERE keeps the two kale rows, then COUNT(*) counts them."}]},
+     {t:"1", why:"COUNT(*) counts every row that’s kept, not the different crops. There are two kale rows."},
+     {t:"2", ok:true, why:"WHERE keeps the two kale rows, and then COUNT(*) counts them."}]},
    {id:"t3u9-cp07", lesson:"t3u9-l3", level:2, q:"Members’ harvest totals are: member 1, 6.5 kg; 2, 2.5; 3, 11.5; 4, 9.5; 5, 10.5; 6, 5.5. How many rows does `SELECT member_id, SUM(kg) FROM harvests GROUP BY member_id HAVING SUM(kg) >= 10;` return?", options:[
      {t:"6", why:"GROUP BY gives 6 groups, but HAVING then keeps only the groups whose total is at least 10."},
-     {t:"2", ok:true, why:"HAVING filters groups after grouping: members 3 (11.5) and 5 (10.5)."},
+     {t:"2", ok:true, why:"HAVING filters the groups after they’re made. Only members 3 (11.5) and 5 (10.5) have a total of at least 10."},
      {t:"3", why:"Member 4’s 9.5 kg is below 10, so only two groups pass."},
-     {t:"None: SUM can’t be used in HAVING", why:"Aggregates can’t go in WHERE, but HAVING is exactly where they belong."}]},
+     {t:"None: SUM can’t be used in HAVING", why:"You can’t use an aggregate in WHERE, but HAVING was made for conditions on aggregates."}]},
    {id:"t3u9-cp08", lesson:"t3u9-l8", level:3, q:"Kofi wants everyone who isn’t on plot 1 or 2 and expects four names. `SELECT name FROM members WHERE plot_id NOT IN (1, 2);` returns three: Chen, Dana and Fatou. Why, and what is the fix?", options:[
      {t:"NOT IN only checks the first value in the list; list 1 and 2 separately", why:"NOT IN checks the whole list. The missing member is Eitan, whose plot_id is NULL."},
-     {t:"Eitan’s plot_id is NULL, so his row drops out; add `OR plot_id IS NULL`", ok:true, why:"Comparisons with NULL give unknown, and WHERE keeps only definite TRUE. Testing IS NULL brings Eitan back."},
+     {t:"Eitan’s plot_id is NULL, so his row drops out; add `OR plot_id IS NULL`", ok:true, why:"Comparing anything with NULL gives unknown, and WHERE keeps only rows that are definitely TRUE. Testing IS NULL brings Eitan back."},
      {t:"Eitan has no harvests, so he is left out; use a JOIN", why:"Eitan has a harvest (10.5 kg of squash), and this query doesn’t use harvests at all."},
      {t:"SQLite sorts NULL first, so his row is cut off; add ORDER BY", why:"Sorting doesn’t remove rows. The WHERE test on NULL is the cause."}]},
    {id:"t3u9-cp09", lesson:"t3u9-l9", level:3, q:"Each of the 5 plots has exactly one member; Eitan has no plot (plot_id NULL). How many rows does `SELECT p.id, m.name FROM plots AS p LEFT JOIN members AS m ON m.plot_id = p.id;` return, and is Eitan there?", options:[
-     {t:"6 rows, with Eitan’s plot shown as NULL", why:"That happens when members is the left table. Here plots is on the left, so every plot is kept, not every member."},
-     {t:"5 rows, and Eitan is not there", ok:true, why:"A LEFT JOIN keeps every row of the left table, plots. Each plot matches one member; Eitan matches no plot."},
-     {t:"30 rows, one for every plot–member pair", why:"That is a join with no ON. The ON condition keeps only matching pairs."},
-     {t:"5 rows, with Eitan added at the end as NULL", why:"Unmatched rows from the right table (members) are not added in a LEFT JOIN."}]},
+     {t:"6 rows, with Eitan’s plot shown as NULL", why:"You’d get this if members were the left table. Here plots is on the left, so every plot is kept, not every member."},
+     {t:"5 rows, and Eitan is not there", ok:true, why:"A LEFT JOIN keeps every row of the left table, plots. Each plot matches one member, and Eitan matches no plot."},
+     {t:"30 rows, one for every plot–member pair", why:"You’d get 30 rows from a join with no ON. The ON condition keeps only matching pairs."},
+     {t:"5 rows, with Eitan added at the end as NULL", why:"A LEFT JOIN doesn’t add unmatched rows from the right table (members)."}]},
    {id:"t3u9-cp10", lesson:"t3u9-l4", level:3, q:"Tomato harvests: Ama 4 kg, Chen 8 kg, Fatou 5.5 kg. What does this return? `SELECT m.name, SUM(h.kg) AS kg FROM harvests AS h JOIN members AS m ON h.member_id = m.id WHERE h.crop = 'tomatoes' GROUP BY m.name ORDER BY kg DESC LIMIT 1;`", options:[
-     {t:"Chen, 17.5", why:"17.5 is all tomatoes together. GROUP BY m.name gives each grower their own total."},
-     {t:"Ama, 4", why:"That would be the first row without sorting. ORDER BY kg DESC puts the largest total first."},
-     {t:"Fatou, 5.5", why:"Fatou is second. DESC sorts largest first, so Chen’s 8 kg comes first."},
-     {t:"Chen, 8", ok:true, why:"The join adds names, WHERE keeps tomatoes, GROUP BY totals per member, then sorting and LIMIT 1 keep the top grower."}]},
+     {t:"Chen, 17.5", why:"17.5 is the total of all the tomatoes together. GROUP BY m.name gives each grower their own total."},
+     {t:"Ama, 4", why:"Without sorting, Ama could come first. ORDER BY kg DESC puts the largest total first."},
+     {t:"Fatou, 5.5", why:"Fatou comes second. DESC sorts the largest first, so Chen’s 8 kg is above her 5.5 kg."},
+     {t:"Chen, 8", ok:true, why:"The join adds the names, WHERE keeps the tomatoes and GROUP BY makes a total per member. Sorting and LIMIT 1 then leave only the top grower."}]},
    {id:"t3u9-cp11", lesson:"t3u9-l10", level:2, q:"The attendance table has `PRIMARY KEY (member_id, workday_id)`. A volunteer records member 3 at work day 7, then accidentally records the same pair again. What happens?", options:[
-     {t:"The second row is refused: “UNIQUE constraint failed”", ok:true, why:"A two-column primary key means each member–day pair can appear only once, so nobody is counted twice."},
-     {t:"Both rows are stored, because each column alone can repeat", why:"Each column can repeat on its own, but the pair together must be unique."},
-     {t:"The first row is replaced by the second", why:"SQLite refuses the duplicate; it doesn’t silently overwrite the existing row."},
-     {t:"Member 3 is deleted from the members table", why:"A failed insert into attendance doesn’t touch other tables."}]},
+     {t:"The second row is refused: “UNIQUE constraint failed”", ok:true, why:"With a two-column primary key, each member–day pair can appear only once, so nobody is counted twice."},
+     {t:"Both rows are stored, because each column alone can repeat", why:"Each column can repeat on its own, but the two together must be unique."},
+     {t:"The first row is replaced by the second", why:"SQLite refuses the duplicate. It doesn’t overwrite the row that’s already there."},
+     {t:"Member 3 is deleted from the members table", why:"When an insert into attendance fails, the other tables stay as they were."}]},
    {id:"t3u9-cp12", lesson:"t3u9-l10", level:3, q:"Rosa stores the result of a members–harvests join as a new table. Ama saves the same query as a view. Then a new harvest is logged. Which shows it?", options:[
-     {t:"Only Rosa’s table, because a view stores a snapshot of the data", why:"It’s the other way round. A view stores the query; Rosa’s table is the snapshot, made once and now out of date."},
-     {t:"Only Ama’s view: it reruns the query on the current tables", ok:true, why:"A view saves the query, not the data, so each use reruns the join. Rosa’s table goes stale and keeps the same facts twice."},
-     {t:"Both, because the database copies new rows into each one", why:"Nothing copies rows into a stored result. Only the view, which reruns its query, sees the new harvest."},
-     {t:"Neither, until each of them reruns the query by hand", why:"Ama’s view reruns its query every time it is used. Only Rosa’s stored copy needs remaking by hand."}]},
+     {t:"Only Rosa’s table, because a view stores a snapshot of the data", why:"It’s the other way around. A view stores the query. Rosa’s table is the snapshot: it was made once and is now out of date."},
+     {t:"Only Ama’s view: it reruns the query on the current tables", ok:true, why:"A view saves the query, not the data, so it reruns the join each time you use it. Rosa’s table goes out of date and stores the same facts twice."},
+     {t:"Both, because the database copies new rows into each one", why:"The database doesn’t copy new rows into a stored result. Only the view sees the new harvest, because it reruns its query."},
+     {t:"Neither, until each of them reruns the query by hand", why:"Ama’s view reruns its query every time it’s used. Only Rosa’s stored copy has to be remade by hand."}]},
   ],
   codex:[
    {id:"relational-databases", title:"Relational databases", aka:["database","RDBMS","DBMS"], tags:["data","sql","databases"], summary:"Data kept as linked tables, each fact stored once, with keys connecting them and SQL to ask questions.",
@@ -1523,353 +1523,353 @@ ICA.addUnit({
   bank:[
    /* ---------- Lesson 1 ---------- */
    {id:"t3u9-q01", lesson:"t3u9-l1", level:1, q:"What is a foreign key?", options:[
-     {t:"A column holding another table’s primary key", ok:true, why:"Yes. It links the two tables: harvests.member_id holds members.id values, so each harvest points at its member."},
-     {t:"A column that must be unique in its own table", why:"That describes a primary key. A foreign key usually repeats (many harvests point at the same member)."},
-     {t:"A password that protects the database", why:"Keys in databases are columns, not passwords."},
-     {t:"A column copied from a spreadsheet in another language", why:"“Foreign” means it refers to another table, not another language."}]},
+     {t:"A column holding another table’s primary key", ok:true, why:"A foreign key links two tables. For example, harvests.member_id holds members.id values, so each harvest points at its member."},
+     {t:"A column that must be unique in its own table", why:"A primary key must be unique in its own table. A foreign key usually repeats, because many harvests point at the same member."},
+     {t:"A password that protects the database", why:"In a database, keys are columns. They have nothing to do with passwords."},
+     {t:"A column copied from a spreadsheet in another language", why:"“Foreign” means that the column refers to another table. It has nothing to do with languages."}]},
    {id:"t3u9-q02", lesson:"t3u9-l1", level:1, q:"In the garden database, what does one row of the harvests table stand for?", options:[
-     {t:"One harvest: one crop picked by one member in one month", ok:true, why:"Each row is one record of the thing the table holds."},
-     {t:"One member and all their harvests", why:"Members are in their own table; each of their harvests is a separate row."},
-     {t:"One crop, with its total weight", why:"Totals are calculated by queries (GROUP BY), not stored as rows."},
-     {t:"One column of weights", why:"A column runs down the table; a row runs across it."}]},
+     {t:"One harvest: one crop picked by one member in one month", ok:true, why:"The harvests table holds harvests, so each row is the record of one harvest."},
+     {t:"One member and all their harvests", why:"Members have their own table, and each of their harvests is a separate row in harvests."},
+     {t:"One crop, with its total weight", why:"The table doesn’t store totals. You calculate them with a query (GROUP BY)."},
+     {t:"One column of weights", why:"A row runs across the table, but a column runs down it."}]},
    {id:"t3u9-q03", lesson:"t3u9-l1", level:2, q:"Kenji’s book club keeps one spreadsheet of loans, with the borrower’s name and phone number typed on every loan row. What’s the main problem a database design would fix?", options:[
-     {t:"Borrower details repeat on every loan, so they can disagree", ok:true, why:"A changed phone number must be fixed on many rows, and missed rows will disagree. Redundancy invites contradictions. A members table stores each phone number once; loans store a member_id."},
-     {t:"Spreadsheets can’t store phone numbers", why:"They can (as text, to keep leading zeros). The problem is the repetition."},
-     {t:"The sheet will soon pass the spreadsheet limit of a million rows", why:"A book club is nowhere near the limit; the problem is consistency, not size."},
-     {t:"Names can’t be sorted in a spreadsheet", why:"They can. Sorting isn’t the issue."}]},
+     {t:"Borrower details repeat on every loan, so they can disagree", ok:true, why:"If a phone number changes, Kenji has to fix it on many rows, and any row that gets missed will disagree. With a members table, each phone number is stored once, and each loan just stores a member_id."},
+     {t:"Spreadsheets can’t store phone numbers", why:"A spreadsheet can store phone numbers (as text, to keep leading zeros). The trouble is that the details are repeated."},
+     {t:"The sheet will soon pass the spreadsheet limit of a million rows", why:"A book club is nowhere near the limit. The size is fine, but the details may not stay consistent."},
+     {t:"Names can’t be sorted in a spreadsheet", why:"You can sort names in a spreadsheet, so a database isn’t needed for that."}]},
    {id:"t3u9-q04", lesson:"t3u9-l1", level:3, q:"Lucía designs a database for her café: a customers table (id, name, email) and an orders table. How should each order record which customer placed it?", options:[
-     {t:"An orders.customer_id column holding the customer’s id", ok:true, why:"This is a foreign key on the “many” side (orders), pointing at the primary key of customers."},
-     {t:"Copy the customer’s name and email into every order", why:"That repeats facts. If an email changes, old orders would show the old one, or need fixing one by one."},
-     {t:"A customers.order_id column", why:"A customer can place many orders, and one column can’t hold many ids. The link goes on the orders side."},
-     {t:"Give the order the same id as the customer", why:"Then each customer could only ever have one order, and ids would collide."}]},
+     {t:"An orders.customer_id column holding the customer’s id", ok:true, why:"One customer can have many orders, so the foreign key goes on the “many” side (orders). It points at the primary key of customers."},
+     {t:"Copy the customer’s name and email into every order", why:"The same facts would be repeated in every order. If an email changed, old orders would show the old one, or you’d have to fix them one by one."},
+     {t:"A customers.order_id column", why:"A customer can place many orders, and one column can’t hold many ids. The link has to go in the orders table."},
+     {t:"Give the order the same id as the customer", why:"Each customer could then have only one order, because a second one would need the same id."}]},
    {id:"t3u9-q05", lesson:"t3u9-l1", level:2, q:"What is the main design difference between SQLite and PostgreSQL?", options:[
-     {t:"SQLite runs inside the app; PostgreSQL runs as a server", ok:true, why:"SQLite runs inside the app and keeps the database in one file; PostgreSQL runs as a server that clients connect to. That’s why SQLite fits in phones and browsers, and why busy multi-user systems usually pick a server database."},
-     {t:"SQLite doesn’t understand SQL", why:"It does; you use SQL with it throughout this unit."},
-     {t:"PostgreSQL is a spreadsheet program, not a real database", why:"PostgreSQL is a relational database system."},
+     {t:"SQLite runs inside the app; PostgreSQL runs as a server", ok:true, why:"SQLite runs inside the app and keeps the database in one file, so it fits in phones and browsers. PostgreSQL runs as a server that clients connect to, so busy systems with many users usually pick a server database like it."},
+     {t:"SQLite doesn’t understand SQL", why:"SQLite does understand SQL. You use SQL with it throughout this unit."},
+     {t:"PostgreSQL is a spreadsheet program, not a real database", why:"PostgreSQL is a real database system, and a relational one."},
      {t:"SQLite can only hold one table", why:"An SQLite file can hold many tables, as the garden database does."}]},
    {id:"t3u9-q06", lesson:"t3u9-l1", level:3, q:"A library’s table lists its physical copies of books; it owns three copies of some titles. Which makes the best primary key?", options:[
-     {t:"A copy id number given to each physical copy", ok:true, why:"It’s unique per row and never changes. Title, author and ISBN repeat across copies."},
-     {t:"The ISBN", why:"Copies of the same edition share an ISBN, so it isn’t unique in a table of copies (it fits a table of titles instead)."},
+     {t:"A copy id number given to each physical copy", ok:true, why:"Every copy has its own number, which never changes. The title, author and ISBN repeat when the library has several copies."},
+     {t:"The ISBN", why:"Copies of the same edition share an ISBN, so it isn’t unique in a table of copies. (It would fit a table of titles.)"},
      {t:"The title", why:"Titles repeat across copies and editions, and different books can share a title."},
-     {t:"The author’s name", why:"Most authors have more than one book, and many copies."}]},
+     {t:"The author’s name", why:"Most authors have written more than one book, and the library has many copies of them."}]},
    {id:"t3u9-q07", lesson:"t3u9-l1", level:3, q:"Tomás keeps a 60-row list of his workshop’s tools in a spreadsheet that only he uses. A friend says he must move it into a database. What’s the most sensible advice?", options:[
-     {t:"A spreadsheet is fine for a small list one person keeps", ok:true, why:"Databases pay off with linked tables, many users, rules that must hold or large data. None applies here."},
-     {t:"Move it: spreadsheets can’t hold more than 50 rows of data", why:"Spreadsheets hold far more than that (Excel allows 1,048,576 rows per sheet)."},
-     {t:"Move it: databases are always better", why:"They’re better for some jobs. For a small personal list a spreadsheet is quicker and simpler."},
-     {t:"Move it, because spreadsheets can’t be backed up", why:"Spreadsheet files can be backed up like any other file."}]},
+     {t:"A spreadsheet is fine for a small list one person keeps", ok:true, why:"Databases are worth the effort when you have linked tables, many users, rules that must hold or large data. Tomás has none of these."},
+     {t:"Move it: spreadsheets can’t hold more than 50 rows of data", why:"Spreadsheets hold far more than 50 rows (Excel allows 1,048,576 per sheet)."},
+     {t:"Move it: databases are always better", why:"Databases are better for some jobs. For a small personal list, a spreadsheet is quicker and simpler."},
+     {t:"Move it, because spreadsheets can’t be backed up", why:"You can back up a spreadsheet file like any other file."}]},
    {id:"t3u9-q08", lesson:"t3u9-l5", level:2, q:"In SQLite, inserting the text 'soon' into an INTEGER column worked without an error. Why?", options:[
-     {t:"SQLite uses flexible typing on ordinary tables", ok:true, why:"Right. Declared types are preferences unless the table is STRICT. Most other systems, such as PostgreSQL, reject it; STRICT tables make SQLite reject it too."},
-     {t:"SQLite turned 'soon' into the number 0 before storing it", why:"In our test it stored the text 'soon' itself, unchanged."},
-     {t:"INTEGER means text in SQLite", why:"INTEGER means whole numbers. SQLite just doesn’t force it on ordinary tables."},
-     {t:"The insert silently failed", why:"The row was stored; selecting it showed 'soon' with type text."}]},
+     {t:"SQLite uses flexible typing on ordinary tables", ok:true, why:"SQLite treats declared types as preferences unless the table is STRICT. Most other systems, such as PostgreSQL, would reject the text, and so would SQLite in a STRICT table."},
+     {t:"SQLite turned 'soon' into the number 0 before storing it", why:"When we tested it, SQLite stored the text 'soon' unchanged."},
+     {t:"INTEGER means text in SQLite", why:"INTEGER means whole numbers in SQLite too. SQLite just doesn’t force that on ordinary tables."},
+     {t:"The insert silently failed", why:"The row really was stored. When we selected it, it showed 'soon' with type text."}]},
    {id:"t3u9-q09", lesson:"t3u9-l1", level:1, q:"What is a database’s schema?", options:[
-     {t:"The description of its tables, columns, types and keys", ok:true, why:"It includes rules too. It’s written in SQL with CREATE TABLE, and the database checks rows against it."},
-     {t:"A diagram of the computer it runs on", why:"The schema describes the data’s structure, not the hardware."},
-     {t:"A backup copy of the data", why:"A backup copies data; a schema describes its structure."},
-     {t:"The list of people and programs allowed to use the database", why:"That’s about permissions, not the structure of the tables."}]},
+     {t:"The description of its tables, columns, types and keys", ok:true, why:"A schema includes the rules too. You write it in SQL with CREATE TABLE, and the database checks rows against it."},
+     {t:"A diagram of the computer it runs on", why:"The schema describes how the data is structured. It says nothing about the computer."},
+     {t:"A backup copy of the data", why:"A backup is a copy of the data. A schema describes how the data is structured."},
+     {t:"The list of people and programs allowed to use the database", why:"That list is about permissions, but a schema describes the structure of the tables."}]},
 
    /* ---------- Lesson 2 ---------- */
    {id:"t3u9-q10", lesson:"t3u9-l2", level:1, q:"In `SELECT crop, kg FROM harvests;`, what does FROM do?", options:[
-     {t:"Names the table to read from", ok:true, why:"FROM chooses the table; SELECT chooses the columns."},
-     {t:"Chooses which rows to keep", why:"That’s WHERE."},
-     {t:"Sorts the result", why:"That’s ORDER BY."},
-     {t:"Copies the data into a new table", why:"A SELECT only reads and returns a result; nothing is copied or stored."}]},
+     {t:"Names the table to read from", ok:true, why:"FROM tells SQL which table to read. SELECT tells it which columns to show."},
+     {t:"Chooses which rows to keep", why:"WHERE is the part that chooses which rows to keep."},
+     {t:"Sorts the result", why:"You’d need ORDER BY to sort the result."},
+     {t:"Copies the data into a new table", why:"A SELECT only reads data and returns a result. It doesn’t copy or store anything."}]},
    {id:"t3u9-q11", lesson:"t3u9-l2", level:2, q:"`SELECT * FROM harvests WHERE crop = 'Beans';` returns no rows, although there are beans harvests. Why?", options:[
-     {t:"The data says 'beans', and = compares text exactly", ok:true, why:"In SQLite the stored value has a small b, so write 'beans'. (LIKE would ignore the case of English letters, but matching the stored spelling is the clean fix.)"},
-     {t:"Text must be in double quotes", why:"Single quotes are correct for text in SQL."},
-     {t:"WHERE only works with numbers", why:"WHERE works with text too: crop = 'beans' finds three rows."},
-     {t:"The table name harvests should be written in capitals", why:"SQLite ignores the case of table names; the issue is the value."}]},
+     {t:"The data says 'beans', and = compares text exactly", ok:true, why:"The stored value has a small b, and = in SQLite sees 'Beans' and 'beans' as different, so write 'beans'. (LIKE would ignore the case of English letters, but it’s cleaner to match the stored spelling.)"},
+     {t:"Text must be in double quotes", why:"The single quotes are correct for text in SQL."},
+     {t:"WHERE only works with numbers", why:"WHERE works with text too. For example, crop = 'beans' finds three rows."},
+     {t:"The table name harvests should be written in capitals", why:"SQLite ignores the case of table names, so harvests is fine. Look at the value in the condition."}]},
    {id:"t3u9-q12", lesson:"t3u9-l7", level:2, q:"What does `SELECT name FROM members WHERE joined >= 2023 ORDER BY joined;` return on the garden database?", options:[
-     {t:"Dana, Bilal, Fatou", ok:true, why:"Dana 2023, Bilal 2024 and Fatou 2025 joined in 2023 or later; ascending order puts the earliest first."},
-     {t:"Fatou, Bilal, Dana", why:"That’s descending order (DESC). Without DESC, ORDER BY sorts smallest first."},
-     {t:"Bilal, Fatou", why:">= includes 2023, so Dana belongs in the result."},
-     {t:"Chen, Eitan, Ama", why:"Those members joined before 2023."}]},
+     {t:"Dana, Bilal, Fatou", ok:true, why:"Dana (2023), Bilal (2024) and Fatou (2025) joined in 2023 or later. Ascending order puts the earliest first."},
+     {t:"Fatou, Bilal, Dana", why:"You’ve put them in descending order (DESC). Without DESC, ORDER BY sorts the smallest first."},
+     {t:"Bilal, Fatou", why:"`>=` includes 2023 itself, so Dana belongs in the result too."},
+     {t:"Chen, Eitan, Ama", why:"Chen, Eitan and Ama all joined before 2023."}]},
    {id:"t3u9-q13", lesson:"t3u9-l7", level:3, q:"Oluwaseun wants the five most recent sign-ups and writes `SELECT * FROM signups LIMIT 5;`. What’s wrong?", options:[
-     {t:"Without ORDER BY, the five rows come in no set order", ok:true, why:"LIMIT cuts whatever order the rows arrive in. Sort first: ORDER BY signup_date DESC LIMIT 5."},
+     {t:"Without ORDER BY, the five rows come in no set order", ok:true, why:"LIMIT keeps the first rows in whatever order they arrive. Sort them first: ORDER BY signup_date DESC LIMIT 5."},
      {t:"LIMIT doesn’t exist in SQL", why:"LIMIT works in SQLite, PostgreSQL and MySQL. (SQL Server uses TOP.)"},
-     {t:"LIMIT must come before FROM", why:"LIMIT is written last."},
-     {t:"Nothing: LIMIT always returns the newest rows in the table", why:"Nothing makes the newest rows come first unless you sort."}]},
+     {t:"LIMIT must come before FROM", why:"LIMIT is in the right place here, because it’s written last."},
+     {t:"Nothing: LIMIT always returns the newest rows in the table", why:"LIMIT doesn’t know which rows are newest. They only come first if you sort them that way."}]},
    {id:"t3u9-q14", lesson:"t3u9-l2", level:2, q:"SQLite says “no such column: beans” for `SELECT * FROM harvests WHERE crop = beans;`. What’s the fix?", options:[
-     {t:"Put the text in single quotes: crop = 'beans'", ok:true, why:"Without quotes, SQL reads beans as a column name."},
-     {t:"Add a column called beans", why:"That would hide the mistake. beans is a value, not a column."},
+     {t:"Put the text in single quotes: crop = 'beans'", ok:true, why:"Without quotes, SQL thinks beans is the name of a column."},
+     {t:"Add a column called beans", why:"A new column would only hide the mistake, because beans is a value."},
      {t:"Use == instead of =", why:"SQLite accepts == as well, but the missing quotes are the problem."},
-     {t:"Write BEANS in capitals", why:"Unquoted, it’s still read as a column name, and the stored value is lower case."}]},
+     {t:"Write BEANS in capitals", why:"Without quotes, SQL would still read BEANS as a column name. The stored value is also in lower case."}]},
    {id:"t3u9-q15", lesson:"t3u9-l2", level:3, q:"Mei copies a query from a word-processor document and gets “no such column: ‘kale’”. The query looks right. What’s the most likely cause?", options:[
-     {t:"The quotes are curly, which SQL doesn’t accept", ok:true, why:"Retype the curly ‘ ’ as straight ' quotes. Word processors and some keyboards convert quotes. SQL only recognizes the straight apostrophe."},
-     {t:"There is no kale in the table", why:"Then the query would run and return no rows, not report a missing column."},
-     {t:"kale must be in capitals", why:"Case would change which rows match, not cause a column error."},
-     {t:"The query needs a semicolon at the start as well as the end", why:"Semicolons end statements; they don’t cause this error."}]},
+     {t:"The quotes are curly, which SQL doesn’t accept", ok:true, why:"Word processors and some keyboards turn straight quotes into curly ones, but SQL only recognizes the straight apostrophe. Retype the curly ‘ ’ as straight ' quotes."},
+     {t:"There is no kale in the table", why:"If there were no kale, the query would run and return no rows. It wouldn’t report a missing column."},
+     {t:"kale must be in capitals", why:"Capitals could change which rows match, but they wouldn’t cause an error about a column."},
+     {t:"The query needs a semicolon at the start as well as the end", why:"A semicolon goes at the end of a statement. It has nothing to do with this error."}]},
    {id:"t3u9-q16", lesson:"t3u9-l6", level:1, q:"Which weights does `WHERE kg BETWEEN 3 AND 5` keep?", options:[
-     {t:"From 3 to 5, including 3 and 5", ok:true, why:"BETWEEN is inclusive at both ends: the same as kg >= 3 AND kg <= 5."},
-     {t:"More than 3 and less than 5", why:"That would exclude the end values; BETWEEN includes them."},
-     {t:"Only exactly 3 and exactly 5", why:"That would be kg IN (3, 5)."},
-     {t:"Anything except 3 to 5", why:"That would be NOT BETWEEN."}]},
+     {t:"From 3 to 5, including 3 and 5", ok:true, why:"BETWEEN includes both ends, so the condition means the same as kg >= 3 AND kg <= 5."},
+     {t:"More than 3 and less than 5", why:"BETWEEN also keeps the two end values, 3 and 5."},
+     {t:"Only exactly 3 and exactly 5", why:"You’d write kg IN (3, 5) to keep only those two weights."},
+     {t:"Anything except 3 to 5", why:"You’d write NOT BETWEEN to keep everything outside that range."}]},
    {id:"t3u9-q17", lesson:"t3u9-l7", level:2, q:"How many rows does `SELECT DISTINCT crop FROM harvests;` return on the garden database?", options:[
-     {t:"4", ok:true, why:"Beans, kale, squash and tomatoes: each different value once."},
-     {t:"10", why:"That’s without DISTINCT, one row per harvest."},
-     {t:"1", why:"DISTINCT keeps one row per different value, not one row in total."},
-     {t:"3", why:"There are four different crops; count them in the harvests table."}]},
+     {t:"4", ok:true, why:"DISTINCT shows each different value once: beans, kale, squash and tomatoes."},
+     {t:"10", why:"You’d get 10 rows without DISTINCT, one for each harvest."},
+     {t:"1", why:"DISTINCT keeps one row for each different value, not one row in total."},
+     {t:"3", why:"The harvests table has four different crops. Count them again."}]},
    {id:"t3u9-q18", lesson:"t3u9-l6", level:3, q:"Dmitri’s query `SELECT * FROM members WHERE name = \"Ama\";` works in SQLite but fails on PostgreSQL with “column \"Ama\" does not exist”. Why?", options:[
-     {t:"In standard SQL, double quotes mean a name, not text", ok:true, why:"SQLite only treats them as text when no column matches. Use single quotes for text ('Ama'); that works everywhere."},
-     {t:"PostgreSQL has no WHERE clause", why:"It does. The quotes are the problem."},
-     {t:"Names must be in capitals in PostgreSQL", why:"Case isn’t the issue; the double quotes are."},
-     {t:"PostgreSQL doesn’t allow text comparisons in a WHERE clause", why:"It does, with single-quoted text."}]},
+     {t:"In standard SQL, double quotes mean a name, not text", ok:true, why:"SQLite treats double quotes as text only when no column has that name. Use single quotes for text ('Ama'), because they work in every system."},
+     {t:"PostgreSQL has no WHERE clause", why:"PostgreSQL does have WHERE. The quotes are causing the error."},
+     {t:"Names must be in capitals in PostgreSQL", why:"Capitals don’t matter here. The double quotes are causing the error."},
+     {t:"PostgreSQL doesn’t allow text comparisons in a WHERE clause", why:"PostgreSQL does allow them, if the text is in single quotes."}]},
 
    /* ---------- Lesson 3 ---------- */
    {id:"t3u9-q19", lesson:"t3u9-l8", level:1, q:"What’s the difference between COUNT(*) and COUNT(plot_id)?", options:[
-     {t:"COUNT(plot_id) skips rows where plot_id is NULL", ok:true, why:"COUNT(*) counts every row. On the garden members table they give 6 and 5."},
-     {t:"There is no difference", why:"They differ whenever the column has NULLs."},
-     {t:"COUNT(plot_id) adds up all the plot numbers in the column", why:"Adding is SUM. COUNT counts values."},
+     {t:"COUNT(plot_id) skips rows where plot_id is NULL", ok:true, why:"COUNT(*) counts every row. In the garden’s members table, COUNT(*) gives 6 and COUNT(plot_id) gives 5."},
+     {t:"There is no difference", why:"The two counts differ whenever the column has NULLs."},
+     {t:"COUNT(plot_id) adds up all the plot numbers in the column", why:"You’d use SUM to add numbers up. COUNT only counts how many values there are."},
      {t:"COUNT(*) counts only the first column", why:"COUNT(*) counts whole rows, whatever is in them."}]},
    {id:"t3u9-q20", lesson:"t3u9-l3", level:2, q:"In the result of `SELECT crop, SUM(kg) FROM harvests GROUP BY crop;`, what is squash’s total? (Squash harvests: 10.5 kg and 6.5 kg.)", options:[
-     {t:"17", ok:true, why:"10.5 + 6.5 = 17, in one row for the squash group."},
-     {t:"8.5", why:"That’s the average (AVG), not the total."},
-     {t:"2", why:"That’s the number of squash harvests (COUNT)."},
-     {t:"46", why:"That’s the total of all crops, without grouping."}]},
+     {t:"17", ok:true, why:"The squash group gets one row, with its two harvests added up: 10.5 + 6.5 = 17."},
+     {t:"8.5", why:"8.5 is the average of the two harvests (AVG), but SUM gives the total."},
+     {t:"2", why:"2 is the number of squash harvests, and COUNT would give you that. SUM adds up the weights."},
+     {t:"46", why:"46 is the total of all the crops together. GROUP BY crop gives each crop its own total."}]},
    {id:"t3u9-q21", lesson:"t3u9-l3", level:2, q:"Which query lists beds that have more than one plot?", options:[
-     {t:"`SELECT bed, COUNT(*) FROM plots GROUP BY bed HAVING COUNT(*) > 1;`", ok:true, why:"Group by bed, count, then filter the groups with HAVING. It returns North 2 and South 2."},
-     {t:"`SELECT bed, COUNT(*) FROM plots WHERE COUNT(*) > 1 GROUP BY bed;`", why:"An aggregate can’t go in WHERE: SQLite says “misuse of aggregate”."},
-     {t:"`SELECT bed FROM plots WHERE id > 1;`", why:"That tests plot numbers, not how many plots each bed has."},
-     {t:"`SELECT bed, COUNT(*) FROM plots HAVING COUNT(*) > 1 GROUP BY bed;`", why:"HAVING must come after GROUP BY."}]},
+     {t:"`SELECT bed, COUNT(*) FROM plots GROUP BY bed HAVING COUNT(*) > 1;`", ok:true, why:"The query groups the plots by bed and counts them, and then HAVING filters the groups. It returns North 2 and South 2."},
+     {t:"`SELECT bed, COUNT(*) FROM plots WHERE COUNT(*) > 1 GROUP BY bed;`", why:"You can’t use an aggregate in WHERE. SQLite says “misuse of aggregate”."},
+     {t:"`SELECT bed FROM plots WHERE id > 1;`", why:"This condition tests the plot numbers. It doesn’t count how many plots each bed has."},
+     {t:"`SELECT bed, COUNT(*) FROM plots HAVING COUNT(*) > 1 GROUP BY bed;`", why:"The order is wrong, because HAVING must come after GROUP BY."}]},
    {id:"t3u9-q22", lesson:"t3u9-l8", level:3, q:"Cheska has a survey table of 50 people; 10 left the score question blank, stored as NULL. What does `SELECT AVG(score) FROM survey;` give?", options:[
-     {t:"The average of the 40 scores that were given", ok:true, why:"AVG skips NULLs. Report it as “average of the 40 people who answered”."},
-     {t:"The total of the 40 scores divided by 50", why:"That would treat blanks as zeros. AVG divides by the number of non-NULL values."},
-     {t:"NULL, because some values are NULL", why:"AVG ignores NULLs; it’s only NULL if every value is NULL."},
-     {t:"An error", why:"NULLs are normal; AVG handles them by skipping them."}]},
+     {t:"The average of the 40 scores that were given", ok:true, why:"AVG skips NULLs, so Cheska should report this as the “average of the 40 people who answered”."},
+     {t:"The total of the 40 scores divided by 50", why:"Dividing by 50 would treat the blanks as zeros. AVG divides by the number of values that aren’t NULL."},
+     {t:"NULL, because some values are NULL", why:"AVG ignores NULLs. The result is NULL only if every value is NULL."},
+     {t:"An error", why:"NULLs don’t cause an error here, because AVG skips them."}]},
    {id:"t3u9-q23", lesson:"t3u9-l8", level:1, q:"Which condition finds members whose plot_id is missing?", options:[
-     {t:"WHERE plot_id IS NULL", ok:true, why:"IS NULL is the test for a missing value."},
-     {t:"WHERE plot_id = NULL", why:"Comparing with NULL gives “unknown”, so no row ever matches."},
-     {t:"WHERE plot_id = 'NULL'", why:"That looks for the text NULL, which is a different thing from a missing value."},
-     {t:"WHERE plot_id = 0", why:"Zero is a value; NULL means there is no value."}]},
+     {t:"WHERE plot_id IS NULL", ok:true, why:"IS NULL tests whether a value is missing."},
+     {t:"WHERE plot_id = NULL", why:"Comparing anything with NULL gives “unknown”, so no row ever matches."},
+     {t:"WHERE plot_id = 'NULL'", why:"With quotes, SQL looks for the text NULL. A missing value is something different."},
+     {t:"WHERE plot_id = 0", why:"Zero is a value, but NULL means that there’s no value."}]},
    {id:"t3u9-q24", lesson:"t3u9-l3", level:3, q:"Sione wants the total kilograms of each crop in each month (for example, beans in June and beans in July as separate rows). Which query gives that?", options:[
-     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop, month;`", ok:true, why:"Grouping by both columns makes one group per crop–month pair: 8 rows on the garden data, such as beans 2026-06 with 3.5 kg."},
-     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop;`", why:"This gives one row per crop. SQLite runs it, but shows just one month per crop, taken from a single row, which breaks the GROUP BY rule."},
-     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY month;`", why:"This gives one row per month, adding all crops together, with one crop name taken from a single row."},
+     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop, month;`", ok:true, why:"Grouping by both columns makes one group for each pair of crop and month. In the garden data that’s 8 rows, such as beans 2026-06 with 3.5 kg."},
+     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop;`", why:"You’d get only one row per crop. SQLite runs the query, but it shows just one month per crop, taken from a single row, which breaks the GROUP BY rule."},
+     {t:"`SELECT crop, month, SUM(kg) FROM harvests GROUP BY month;`", why:"You’d get one row per month with all the crops added together, next to one crop name taken from a single row."},
      {t:"`SELECT crop, month, SUM(kg) FROM harvests ORDER BY crop, month;`", why:"Without GROUP BY, SUM turns the whole table into one row (46 kg). ORDER BY only sorts."}]},
    {id:"t3u9-q25", lesson:"t3u9-l8", level:2, q:"What does `SELECT SUM(kg) FROM harvests WHERE crop = 'peas';` return, given there are no peas?", options:[
-     {t:"NULL", ok:true, why:"SUM of no rows is NULL in standard SQL. SQLite’s TOTAL() would give 0."},
-     {t:"0", why:"That’s what SQLite’s TOTAL() or COALESCE(SUM(kg), 0) would give; plain SUM gives NULL."},
-     {t:"An error", why:"An empty result is normal; the query runs."},
-     {t:"No row at all", why:"An aggregate without GROUP BY always returns one row, here holding NULL."}]},
+     {t:"NULL", ok:true, why:"In standard SQL, the SUM of no rows is NULL. SQLite’s TOTAL() would give 0."},
+     {t:"0", why:"You’d get 0 from SQLite’s TOTAL() or from COALESCE(SUM(kg), 0), but not from plain SUM."},
+     {t:"An error", why:"The query runs without an error, even when no rows match."},
+     {t:"No row at all", why:"An aggregate without GROUP BY always returns one row. Here that row holds NULL."}]},
    {id:"t3u9-q26", lesson:"t3u9-l8", level:3, q:"A dataset imported from another system marks missing ages as -999. Fatima runs `SELECT AVG(age) FROM people;`. What’s the risk?", options:[
-     {t:"-999 counts as a real age and drags the average down", ok:true, why:"Only NULL is skipped. Convert the code to NULL first, or exclude it with WHERE age <> -999."},
-     {t:"None: AVG skips -999 automatically, as a missing-value code", why:"AVG skips only NULL. -999 is an ordinary number to SQL."},
-     {t:"The query fails", why:"It runs and gives a wrong answer, which is worse."},
-     {t:"AVG treats -999 as zero", why:"It uses the value -999 itself."}]},
+     {t:"-999 counts as a real age and drags the average down", ok:true, why:"AVG skips only NULL. Convert the code to NULL first, or leave it out with WHERE age <> -999."},
+     {t:"None: AVG skips -999 automatically, as a missing-value code", why:"AVG skips only NULL. To SQL, -999 is an ordinary number."},
+     {t:"The query fails", why:"The query runs and gives a wrong answer. That’s worse than an error, because it’s easy to miss."},
+     {t:"AVG treats -999 as zero", why:"AVG uses the value -999 itself, so it does more damage than a zero would."}]},
    {id:"t3u9-q27", lesson:"t3u9-l3", level:2, q:"In SQLite, `SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop;` runs. What does the month column show?", options:[
-     {t:"One month per crop, taken from a single row of that group", ok:true, why:"month isn’t grouped or aggregated, so SQLite picks one row’s value. PostgreSQL would refuse the query."},
-     {t:"Every month for that crop", why:"Each group gives one row, so there’s room for only one month."},
-     {t:"The latest month for each crop", why:"Only MAX(month) would guarantee that."},
-     {t:"An error message", why:"Many databases would give an error; SQLite doesn’t."}]},
+     {t:"One month per crop, taken from a single row of that group", ok:true, why:"month isn’t grouped or aggregated, so SQLite picks the value from one row. PostgreSQL would refuse the query."},
+     {t:"Every month for that crop", why:"Each group gives only one row, so there’s room for just one month."},
+     {t:"The latest month for each crop", why:"You’d need MAX(month) to be sure of getting the latest one."},
+     {t:"An error message", why:"Many databases would give an error here, but SQLite doesn’t."}]},
 
    /* ---------- Lesson 4 ---------- */
    {id:"t3u9-q28", lesson:"t3u9-l4", level:1, q:"What does an inner JOIN … ON keep?", options:[
-     {t:"Only pairs of rows that meet the ON condition", ok:true, why:"Rows without a partner in the other table are dropped."},
-     {t:"Every row of both tables", why:"That’s a full outer join (with NULLs filled in)."},
-     {t:"Every row of the first table, with NULLs where nothing matches", why:"That’s a LEFT JOIN."},
-     {t:"Every possible pairing", why:"That’s what you get with no ON at all."}]},
+     {t:"Only pairs of rows that meet the ON condition", ok:true, why:"An inner join drops any row that has no partner in the other table."},
+     {t:"Every row of both tables", why:"A full outer join keeps every row of both tables (with NULLs filled in)."},
+     {t:"Every row of the first table, with NULLs where nothing matches", why:"A LEFT JOIN keeps every row of the first table."},
+     {t:"Every possible pairing", why:"You get every possible pairing when there’s no ON at all."}]},
    {id:"t3u9-q29", lesson:"t3u9-l9", level:2, q:"How many rows does `SELECT m.name, p.bed FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id;` return on the garden database?", options:[
-     {t:"6", ok:true, why:"Every member is kept; Eitan’s bed is NULL."},
-     {t:"5", why:"That’s the inner join, which drops Eitan."},
-     {t:"30", why:"That would be every pairing of 6 members and 5 plots, with no ON."},
-     {t:"11", why:"Joins don’t add the tables’ row counts together."}]},
+     {t:"6", ok:true, why:"A LEFT JOIN keeps every member. Eitan is there too, with NULL as his bed."},
+     {t:"5", why:"You’d get 5 rows from an inner join, because it drops Eitan."},
+     {t:"30", why:"You’d get 30 rows without ON, because all 6 members would be paired with all 5 plots."},
+     {t:"11", why:"You added 6 members and 5 plots. Joins don’t add the row counts of the two tables."}]},
    {id:"t3u9-q30", lesson:"t3u9-l9", level:3, q:"Fatima runs a bakery database. She writes `SELECT c.name FROM customers AS c LEFT JOIN orders AS o ON o.customer_id = c.id WHERE o.id IS NULL;`. What does it list?", options:[
-     {t:"Customers who have never placed an order", ok:true, why:"The left join keeps every customer; WHERE o.id IS NULL keeps only those with no matching order."},
-     {t:"Orders with no customer", why:"customers is the left table, so the unmatched rows are customers."},
+     {t:"Customers who have never placed an order", ok:true, why:"The left join keeps every customer. Then WHERE o.id IS NULL keeps only the customers with no matching order."},
+     {t:"Orders with no customer", why:"customers is the left table, so the rows without a match are customers."},
      {t:"Every customer, once per order", why:"The WHERE filter removes everyone who has an order."},
-     {t:"Nothing, because IS NULL never matches after a join", why:"A left join creates NULLs exactly where there’s no match, so IS NULL finds them."}]},
+     {t:"Nothing, because IS NULL never matches after a join", why:"A left join puts NULLs wherever there’s no match, so IS NULL finds those rows."}]},
    {id:"t3u9-q31", lesson:"t3u9-l4", level:2, q:"SQLite reports “ambiguous column name: id” for a join of harvests and members. What’s the fix?", options:[
-     {t:"Say which table: members.id (or m.id with an alias)", ok:true, why:"Both tables have an id column, so SQLite needs the table name."},
-     {t:"Rename the id columns to ID", why:"SQLite ignores the case of names, so it would still be ambiguous; and renaming isn’t needed."},
-     {t:"Use LEFT JOIN instead", why:"The join type doesn’t change which id you mean."},
-     {t:"Remove the ON condition", why:"Then every row would pair with every row."}]},
+     {t:"Say which table: members.id (or m.id with an alias)", ok:true, why:"Both tables have an id column, so you have to tell SQLite which table you mean."},
+     {t:"Rename the id columns to ID", why:"SQLite ignores the case of names, so ID would be just as ambiguous. You don’t need to rename anything."},
+     {t:"Use LEFT JOIN instead", why:"SQLite still wouldn’t know which id you mean, whatever type of join you use."},
+     {t:"Remove the ON condition", why:"Every row would then be paired with every row of the other table."}]},
    {id:"t3u9-q32", lesson:"t3u9-l9", level:3, q:"Priya joins orders (one row per order, with a delivery fee) to order_items (one row per item) and sums the delivery fees. The total is far higher than the fees really charged. Why?", options:[
-     {t:"Each order’s fee is repeated once per item", ok:true, why:"So each fee is added several times. This is called fan-out. Sum fees from the orders table on its own, or summarize items first and join afterwards."},
-     {t:"SUM doesn’t work after a join", why:"SUM works; it adds the repeated rows the join produced."},
-     {t:"The join dropped some orders that had no items", why:"Dropping rows would make the total smaller, not larger."},
-     {t:"Fees must be stored as text", why:"Text would make sums wrong in other ways; numbers are right. The repetition is the problem."}]},
+     {t:"Each order’s fee is repeated once per item", ok:true, why:"The join repeats an order’s fee for every item in it, so the fee is added several times (fan-out). Sum the fees from the orders table on its own, or summarize the items first and join afterwards."},
+     {t:"SUM doesn’t work after a join", why:"SUM does work after a join. It adds every row that the join produced, including the repeated ones."},
+     {t:"The join dropped some orders that had no items", why:"If the join had dropped orders, the total would be smaller, not larger."},
+     {t:"Fees must be stored as text", why:"Fees should be stored as numbers. As text, they could make sums go wrong in other ways, but the trouble here is the repeated fees."}]},
    {id:"t3u9-q33", lesson:"t3u9-l4", level:1, q:"In `FROM harvests AS h JOIN members AS m ON h.member_id = m.id`, what are h and m?", options:[
-     {t:"Short names (aliases) for the two tables, used as prefixes", ok:true, why:"h.kg means the kg column of harvests; m.name the name column of members."},
-     {t:"New tables created by the query", why:"Aliases are just names within the query; nothing is created."},
-     {t:"Column names", why:"They name tables; columns come after the dot."},
-     {t:"Required SQL keywords", why:"They’re names you choose; any short name works."}]},
+     {t:"Short names (aliases) for the two tables, used as prefixes", ok:true, why:"For example, h.kg means the kg column of harvests, and m.name means the name column of members."},
+     {t:"New tables created by the query", why:"Aliases are only names that you use inside the query. It doesn’t create any tables."},
+     {t:"Column names", why:"h and m stand for tables. The column name comes after the dot."},
+     {t:"Required SQL keywords", why:"You choose these names yourself, and any short name works."}]},
    {id:"t3u9-q34", lesson:"t3u9-l10", level:2, q:"A members table declares `plot_id INTEGER REFERENCES plots(id)`, but SQLite still accepts plot_id 99, which doesn’t exist. Why?", options:[
-     {t:"SQLite only checks foreign keys once they are turned on", ok:true, why:"Turn them on with PRAGMA foreign_keys = ON on that connection. Enforcement is off by default for compatibility with old databases. With it on, SQLite refuses: “FOREIGN KEY constraint failed”."},
-     {t:"REFERENCES isn’t valid SQL", why:"It’s standard SQL; SQLite parses it but doesn’t enforce it by default."},
-     {t:"Foreign keys only work on text columns, not on INTEGER ones", why:"They work on any type."},
-     {t:"99 is too large for SQLite", why:"SQLite integers go far higher than 99."}]},
+     {t:"SQLite only checks foreign keys once they are turned on", ok:true, why:"Turn them on with PRAGMA foreign_keys = ON on that connection. They’re off by default, so that old databases still work. Once they’re on, SQLite refuses the row: “FOREIGN KEY constraint failed”."},
+     {t:"REFERENCES isn’t valid SQL", why:"REFERENCES is standard SQL. SQLite reads it but doesn’t enforce it by default."},
+     {t:"Foreign keys only work on text columns, not on INTEGER ones", why:"Foreign keys work on columns of any type."},
+     {t:"99 is too large for SQLite", why:"SQLite can store whole numbers far higher than 99."}]},
    {id:"t3u9-q35", lesson:"t3u9-l9", level:3, q:"Hana joins students to grades with an inner join to print a class list with each student’s grade. Two students with no grade yet are missing from the list. What should she use?", options:[
-     {t:"students LEFT JOIN grades", ok:true, why:"The left table (students) is kept whole, so every student appears, with NULL where there’s no grade."},
-     {t:"grades LEFT JOIN students", why:"That keeps every grade, not every student; students with no grade still wouldn’t appear."},
-     {t:"Remove the ON condition", why:"That pairs every student with every grade."},
-     {t:"Add WHERE grade IS NOT NULL", why:"That removes students without grades, the opposite of what she wants."}]},
+     {t:"students LEFT JOIN grades", ok:true, why:"A left join keeps every row of the left table (students). Every student appears, with NULL where there’s no grade."},
+     {t:"grades LEFT JOIN students", why:"This join keeps every grade, but not every student. Students with no grade still wouldn’t appear."},
+     {t:"Remove the ON condition", why:"Without ON, every student would be paired with every grade."},
+     {t:"Add WHERE grade IS NOT NULL", why:"This condition removes the students without grades, but Hana wants to see them."}]},
    {id:"t3u9-q36", lesson:"t3u9-l4", level:2, q:"A query joining 6 members and 10 harvests returns 60 rows. What’s the most likely mistake?", options:[
-     {t:"The ON condition is missing", ok:true, why:"Every member was paired with every harvest: 6 × 10 = 60. The right join returns 10 rows."},
+     {t:"The ON condition is missing", ok:true, why:"Every member was paired with every harvest: 6 × 10 = 60. With the right ON, the join returns 10 rows."},
      {t:"A LEFT JOIN was used instead of an inner join", why:"A left join from harvests would still return 10 rows here."},
-     {t:"The tables have duplicate rows", why:"The numbers 6 × 10 point to every possible pairing, not to duplicates."},
-     {t:"LIMIT was left out", why:"LIMIT would hide the problem, not fix it."}]},
+     {t:"The tables have duplicate rows", why:"60 is 6 × 10, so every member was paired with every harvest. Duplicates wouldn’t explain that number."},
+     {t:"LIMIT was left out", why:"LIMIT would only hide the extra rows. They’d still be wrong."}]},
 
    /* ---------- Lesson 5 ---------- */
    {id:"t3u9-q37", lesson:"t3u9-l5", level:1, q:"In DB Browser for SQLite, when are new tables and imported data saved to the database file?", options:[
-     {t:"When you click Write Changes", ok:true, why:"Until then changes are pending, and Revert Changes can undo them."},
-     {t:"Immediately, as you make them", why:"DB Browser keeps changes pending until Write Changes."},
-     {t:"When you run a SELECT query", why:"SELECT only reads; it doesn’t save anything."},
-     {t:"Only when you export a CSV", why:"Exporting writes a separate file; it doesn’t save the database."}]},
+     {t:"When you click Write Changes", ok:true, why:"Your changes wait until you click it. Before that, you can still undo them with Revert Changes."},
+     {t:"Immediately, as you make them", why:"DB Browser doesn’t save your changes right away. They wait, so you can still undo them."},
+     {t:"When you run a SELECT query", why:"SELECT only reads data and doesn’t save anything."},
+     {t:"Only when you export a CSV", why:"Exporting a CSV writes a separate file. It doesn’t save the database."}]},
    {id:"t3u9-q38", lesson:"t3u9-l5", level:2, q:"After importing a CSV, `ORDER BY amount DESC` puts 9 above 70 and 120. What does this tell you?", options:[
-     {t:"The amount column was imported as TEXT", ok:true, why:"Text sorts character by character. Change its type to INTEGER or REAL (Modify Table) and check it again."},
-     {t:"DESC sorts smallest first", why:"DESC sorts largest first; the problem is the type."},
-     {t:"The CSV had a header row", why:"A header row would appear as data if the box were unchecked, but it wouldn’t cause this order."},
-     {t:"SQLite can’t sort numbers bigger than 9 correctly", why:"It sorts numbers correctly when they’re stored as numbers."}]},
+     {t:"The amount column was imported as TEXT", ok:true, why:"Text is sorted character by character, so 9 comes after 7 and 1. Change the column’s type to INTEGER or REAL (Modify Table) and check the order again."},
+     {t:"DESC sorts smallest first", why:"DESC sorts the largest first, so it isn’t the cause."},
+     {t:"The CSV had a header row", why:"If the box were unchecked, the header row would appear as data, but it wouldn’t cause this order."},
+     {t:"SQLite can’t sort numbers bigger than 9 correctly", why:"SQLite sorts numbers of any size correctly when they’re stored as numbers."}]},
    {id:"t3u9-q39", lesson:"t3u9-l11", level:3, q:"Priya’s community-center booking app builds its query by gluing the typed name into the SQL text. Names with apostrophes break it. What’s the right fix?", options:[
-     {t:"Use a parameterized query with a placeholder", ok:true, why:"The name is sent separately as data. It fixes the apostrophe bug and closes the SQL injection hole at the same time."},
-     {t:"Ask users not to type apostrophes", why:"Real names contain apostrophes, and attackers won’t follow instructions."},
-     {t:"Delete apostrophes from names before searching", why:"That corrupts real names and doesn’t stop other crafted input."},
-     {t:"Switch to double quotes in the SQL", why:"Then names with double quotes would break it instead, and the injection hole remains."}]},
+     {t:"Use a parameterized query with a placeholder", ok:true, why:"The name is sent separately as data. This fixes the apostrophe bug and also closes the SQL injection hole."},
+     {t:"Ask users not to type apostrophes", why:"Many real names contain apostrophes, and attackers won’t follow your instructions."},
+     {t:"Delete apostrophes from names before searching", why:"You’d spoil people’s real names, and other harmful input could still get through."},
+     {t:"Switch to double quotes in the SQL", why:"Names with double quotes would then break the query, and the SQL injection hole would still be there."}]},
    {id:"t3u9-q40", lesson:"t3u9-l10", level:1, q:"Which column breaks the rule that values should be atomic?", options:[
-     {t:"phones, holding “555-0101, 555-0199”", ok:true, why:"This cell holds two values. Use a separate phone-numbers table, one row per number."},
-     {t:"joined, holding 2021", why:"This is one value in one cell, so it follows the rule."},
-     {t:"kg, holding 2.5", why:"This is one number, with the unit in the column name. That is good design."},
-     {t:"member_id, holding 3", why:"This is a single foreign-key value, so it follows the rule."}]},
+     {t:"phones, holding “555-0101, 555-0199”", ok:true, why:"The cell holds two phone numbers. Use a separate table for them, with one row per number."},
+     {t:"joined, holding 2021", why:"2021 is one value in one cell, so this column follows the rule."},
+     {t:"kg, holding 2.5", why:"2.5 is one number, and the unit is in the column name. This is good design."},
+     {t:"member_id, holding 3", why:"3 is a single foreign-key value, so this column follows the rule."}]},
    {id:"t3u9-q41", lesson:"t3u9-l10", level:2, q:"A school database has students and courses. Each student takes many courses and each course has many students. How should enrollment be stored?", options:[
-     {t:"A linking table of student_id and course_id pairs", ok:true, why:"For example enrollments(student_id, course_id), with both columns as its primary key. Many-to-many links need their own table; the two-part key prevents duplicate enrollments."},
-     {t:"A course_id column in students", why:"One column can hold only one course per student."},
-     {t:"A list of student names in one cell of the courses table", why:"This isn’t atomic, and the names would repeat across tables."},
-     {t:"A separate table for each course", why:"Tables per course multiply with every new course, and every query has to change."}]},
+     {t:"A linking table of student_id and course_id pairs", ok:true, why:"A many-to-many link needs its own table, such as enrollments(student_id, course_id). Make both columns together the primary key, so nobody can be enrolled twice in the same course."},
+     {t:"A course_id column in students", why:"One column can hold only one course per student, but students take many."},
+     {t:"A list of student names in one cell of the courses table", why:"A cell with a whole list isn’t atomic, and the names would be repeated across tables."},
+     {t:"A separate table for each course", why:"You’d need a new table for every new course, and you’d have to change every query each time."}]},
    {id:"t3u9-q42", lesson:"t3u9-l11", level:3, q:"Lucía copies `SELECT TOP 5 name FROM customers;` from a forum and SQLite says there’s a syntax error. What should she write?", options:[
-     {t:"`SELECT name FROM customers ORDER BY … LIMIT 5;`", ok:true, why:"TOP is SQL Server’s dialect; SQLite uses LIMIT, and needs ORDER BY for “top” to mean anything."},
-     {t:"`SELECT FIRST 5 name FROM customers;`", why:"That isn’t SQLite syntax either."},
-     {t:"`SELECT name FROM customers FETCH FIRST 5 ROWS ONLY;`", why:"That’s standard SQL and works in PostgreSQL, but SQLite rejects it."},
-     {t:"`SELECT TOP(5) name FROM customers;`", why:"Parentheses don’t help: SQLite has no TOP."}]},
+     {t:"`SELECT name FROM customers ORDER BY … LIMIT 5;`", ok:true, why:"SQL Server uses TOP, but SQLite uses LIMIT. You also need ORDER BY, because without sorting there’s no “top”."},
+     {t:"`SELECT FIRST 5 name FROM customers;`", why:"SQLite doesn’t accept FIRST here either."},
+     {t:"`SELECT name FROM customers FETCH FIRST 5 ROWS ONLY;`", why:"This is standard SQL and works in PostgreSQL, but SQLite rejects it."},
+     {t:"`SELECT TOP(5) name FROM customers;`", why:"The parentheses don’t help, because SQLite has no TOP at all."}]},
    {id:"t3u9-q43", lesson:"t3u9-l10", level:2, q:"Why is storing bed in the members table (as well as in plots) poor design?", options:[
-     {t:"The bed describes the plot, so the two copies can drift apart", ok:true, why:"Third normal form: a column should depend only on its table’s key. Look the bed up through plot_id."},
-     {t:"Text columns aren’t allowed in members", why:"Any table can have text columns; the issue is the duplicate fact."},
-     {t:"Members can’t have more than four columns", why:"There’s no such limit."},
-     {t:"It makes joins impossible", why:"Joins still work; the problem is inconsistent copies."}]},
+     {t:"The bed describes the plot, so the two copies can drift apart", ok:true, why:"In third normal form, a column depends only on its own table’s key. The bed depends on the plot, so look it up through plot_id."},
+     {t:"Text columns aren’t allowed in members", why:"Any table can have text columns. The trouble is that the same fact is stored twice."},
+     {t:"Members can’t have more than four columns", why:"A table can have more than four columns, so there’s no such limit."},
+     {t:"It makes joins impossible", why:"Joins would still work, but the two copies of the bed could disagree."}]},
    {id:"t3u9-q44", lesson:"t3u9-l5", level:1, q:"What is DB Browser for SQLite?", options:[
-     {t:"A free desktop app for working with SQLite databases", ok:true, why:"It’s open source, lets you view and edit tables and run SQL, and runs on Windows, macOS and Linux; there’s no phone version."},
-     {t:"A web browser made by the SQLite developers", why:"Despite the name, it isn’t a web browser."},
-     {t:"A paid database server", why:"It’s free, and SQLite has no server."},
-     {t:"A phone app for browsing and editing databases on the go", why:"It’s a desktop program; on a phone, use the Data Lab."}]},
+     {t:"A free desktop app for working with SQLite databases", ok:true, why:"DB Browser is open source and runs on Windows, macOS and Linux, but not on phones. You can view and edit tables in it and run SQL."},
+     {t:"A web browser made by the SQLite developers", why:"It has “Browser” in its name, but it isn’t a web browser."},
+     {t:"A paid database server", why:"DB Browser is free, and SQLite has no server."},
+     {t:"A phone app for browsing and editing databases on the go", why:"DB Browser is a desktop program. On a phone, you can use the Data Lab."}]},
    {id:"t3u9-q45", lesson:"t3u9-l10", level:3, q:"Ana’s teammate wants one wide table (member, bed, crop, kg) for a chart, and suggests storing it instead of the three tables. What’s the better approach?", options:[
-     {t:"Keep the three tables and make the wide one with a query or VIEW", ok:true, why:"A view always reflects the current data; a stored copy goes stale and invites contradictions."},
-     {t:"Replace the three tables with the single wide one for simplicity", why:"That brings back the repetition and update problems normalization solved."},
-     {t:"Keep both and edit them separately", why:"Two editable copies will eventually disagree."},
-     {t:"Charts can’t use SQL results", why:"Query results export to CSV or feed charts directly."}]},
+     {t:"Keep the three tables and make the wide one with a query or VIEW", ok:true, why:"A view always shows the current data. A stored copy goes out of date and can contradict the three tables."},
+     {t:"Replace the three tables with the single wide one for simplicity", why:"A single wide table brings back the repetition and update problems that normalization solved."},
+     {t:"Keep both and edit them separately", why:"If people edit two copies, the copies will disagree sooner or later."},
+     {t:"Charts can’t use SQL results", why:"You can export query results to CSV or use them directly in a chart."}]},
    /* ---- added in the Dec 2026 redo: six per lesson ---- */
    {id:"t3u9-q46", lesson:"t3u9-l2", level:1, q:"Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020 and Fatou 2025. What does `SELECT name FROM members WHERE joined = 2024;` return?", options:[
-     {t:"Bilal", ok:true, why:"`=` keeps only the rows whose joined value is exactly 2024."},
-     {t:"Bilal and Fatou", why:"That would be `joined >= 2024`. `=` means exactly equal."},
-     {t:"Every member’s name", why:"WHERE drops the rows that fail the test; only one member joined in 2024."},
+     {t:"Bilal", ok:true, why:"`=` keeps only the rows where joined is 2024, and Bilal is the only one."},
+     {t:"Bilal and Fatou", why:"You’d get both with `joined >= 2024`. `=` keeps only members who joined in 2024 itself."},
+     {t:"Every member’s name", why:"WHERE drops the rows that fail the test. Only one member joined in 2024."},
      {t:"An error, because 2024 needs quotes", why:"Numbers are written without quotes. Only text needs single quotes."}]},
    {id:"t3u9-q47", lesson:"t3u9-l2", level:2, q:"The plots are 1 North, 2 North, 3 South, 4 South and 5 East. How many rows does `SELECT * FROM plots WHERE bed <> 'North';` return?", options:[
-     {t:"3", ok:true, why:"`<>` means “not equal to”, so it keeps plots 3, 4 and 5."},
-     {t:"2", why:"That counts only the South plots. The East plot isn’t North either, so it is kept too."},
-     {t:"5", why:"That’s every plot. The two North plots fail the test."},
+     {t:"3", ok:true, why:"`<>` means “not equal to”, so the query keeps plots 3, 4 and 5."},
+     {t:"2", why:"You counted only the South plots. The East plot isn’t North either, so it’s kept too."},
+     {t:"5", why:"You counted every plot, but the two North plots fail the test."},
      {t:"0, because `<>` isn’t SQL", why:"`<>` and `!=` both mean “not equal to” in SQL."}]},
    {id:"t3u9-q48", lesson:"t3u9-l6", level:1, q:"Which condition means the same as `crop = 'kale' OR crop = 'squash'`?", options:[
-     {t:"`crop IN ('kale', 'squash')`", ok:true, why:"IN is true when the value is any of the listed ones."},
-     {t:"`crop = 'kale' AND crop = 'squash'`", why:"No row can be kale and squash at the same time, so this keeps nothing."},
+     {t:"`crop IN ('kale', 'squash')`", ok:true, why:"IN is true when the value is one of those in the list."},
+     {t:"`crop = 'kale' AND crop = 'squash'`", why:"A crop can’t be kale and squash at the same time, so this condition keeps no rows."},
      {t:"`crop = 'kale' OR 'squash'`", why:"Each side of OR must be a full condition. SQLite reads `'squash'` on its own as false, so only kale is kept."},
-     {t:"`crop LIKE 'kale%squash'`", why:"That pattern means “starts with kale and ends with squash”, which no crop does."}]},
+     {t:"`crop LIKE 'kale%squash'`", why:"This pattern means “starts with kale and ends with squash”, and no crop does that."}]},
    {id:"t3u9-q49", lesson:"t3u9-l6", level:2, q:"The members are Ama, Bilal, Chen, Dana, Eitan and Fatou. What does `SELECT name FROM members WHERE name LIKE '_a%';` return?", options:[
-     {t:"Dana and Fatou", ok:true, why:"`_` is exactly one character and `%` is any number, so the pattern means “the second letter is a”: D-a-na and F-a-tou."},
-     {t:"Ama and Dana", why:"Those names end with a: that’s the pattern `'%a'`."},
-     {t:"Ama only", why:"Ama starts with A, but its second letter is m. The `_` takes the first letter."},
-     {t:"Nobody, because `_` means a space", why:"In LIKE, `_` stands for any one character."}]},
+     {t:"Dana and Fatou", ok:true, why:"`_` stands for one character and `%` for any number of them. The pattern means “the second letter is a”, as in D-a-na and F-a-tou."},
+     {t:"Ama and Dana", why:"Ama and Dana both end with a, and you’d find them with the pattern `'%a'`."},
+     {t:"Ama only", why:"Ama starts with A, but the second letter is m. The `_` stands for the first letter."},
+     {t:"Nobody, because `_` means a space", why:"In LIKE, `_` stands for any one character, not just a space."}]},
    {id:"t3u9-q50", lesson:"t3u9-l6", level:3, q:"Priya wants the squash and tomato harvests that weighed at least 6 kg. Which WHERE does that?", options:[
-     {t:"`WHERE (crop = 'squash' OR crop = 'tomatoes') AND kg >= 6`", ok:true, why:"The parentheses make the weight test apply to both crops. On the garden data: tomatoes 8, squash 10.5 and squash 6.5."},
-     {t:"`WHERE crop = 'squash' OR crop = 'tomatoes' AND kg >= 6`", why:"AND is worked out first, so every squash harvest is kept, whatever its weight."},
-     {t:"`WHERE crop IN ('squash', 'tomatoes') OR kg >= 6`", why:"With OR, any harvest of 6 kg or more is kept, whatever the crop, and every squash and tomato harvest too."},
-     {t:"`WHERE crop = 'squash' AND crop = 'tomatoes' AND kg >= 6`", why:"No harvest can be squash and tomatoes at the same time, so this keeps nothing."}]},
+     {t:"`WHERE (crop = 'squash' OR crop = 'tomatoes') AND kg >= 6`", ok:true, why:"The parentheses make the weight test apply to both crops. In the garden data, you’d get tomatoes 8, squash 10.5 and squash 6.5."},
+     {t:"`WHERE crop = 'squash' OR crop = 'tomatoes' AND kg >= 6`", why:"AND is worked out first, so the weight test applies only to tomatoes. Every squash harvest is kept, whatever its weight."},
+     {t:"`WHERE crop IN ('squash', 'tomatoes') OR kg >= 6`", why:"With OR, you’d get every squash and tomato harvest, and also any other harvest of 6 kg or more."},
+     {t:"`WHERE crop = 'squash' AND crop = 'tomatoes' AND kg >= 6`", why:"A harvest can’t be squash and tomatoes at the same time, so this condition keeps no rows."}]},
    {id:"t3u9-q51", lesson:"t3u9-l6", level:2, q:"How do you write the text Dana’s beans (with an apostrophe) in SQL?", options:[
-     {t:"`'Dana''s beans'`", ok:true, why:"Two apostrophes in a row inside single quotes stand for one apostrophe."},
+     {t:"`'Dana''s beans'`", ok:true, why:"Inside single quotes, you write two apostrophes in a row to get one apostrophe."},
      {t:"`'Dana's beans'`", why:"The apostrophe ends the text after Dana, and SQLite reports a syntax error near “beans”."},
      {t:"`'Dana\\'s beans'`", why:"A backslash doesn’t protect a quote in SQL, so this also gives a syntax error."},
-     {t:"`‘Dana’s beans’`", why:"Curly quotes aren’t SQL quotes; SQLite reads them as part of a name."}]},
+     {t:"`‘Dana’s beans’`", why:"SQL doesn’t accept curly quotes. SQLite reads them as part of a name."}]},
    {id:"t3u9-q52", lesson:"t3u9-l7", level:3, q:"A website shows 10 results per page, newest first. Which query gives page 3?", options:[
-     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 20`", ok:true, why:"Pages 1 and 2 use the first 20 rows, so skip 20 and keep the next 10."},
-     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 30`", why:"That skips three pages and shows page 4."},
-     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 3`", why:"OFFSET counts rows, not pages. This skips only 3 rows."},
-     {t:"`… ORDER BY day DESC LIMIT 30`", why:"That shows the first three pages together, 30 rows."}]},
+     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 20`", ok:true, why:"Pages 1 and 2 use the first 20 rows, so you skip 20 and keep the next 10."},
+     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 30`", why:"You’d skip three pages and see page 4."},
+     {t:"`… ORDER BY day DESC LIMIT 10 OFFSET 3`", why:"OFFSET counts rows, not pages, so you’d skip only 3 rows."},
+     {t:"`… ORDER BY day DESC LIMIT 30`", why:"You’d see the first three pages together, which is 30 rows."}]},
    {id:"t3u9-q53", lesson:"t3u9-l7", level:2, q:"The beans harvests weighed 2.5, 1 and 3 kg. What is the first row of `SELECT crop, kg FROM harvests ORDER BY crop, kg DESC;`?", options:[
-     {t:"beans 3", ok:true, why:"Crops come A to Z, so beans first; within beans, `kg DESC` puts the heaviest first."},
-     {t:"beans 1", why:"That would be `kg` ascending. DESC applies to kg, so the heaviest beans come first."},
-     {t:"squash 10.5", why:"That’s the heaviest harvest overall, but crop is sorted first, A to Z."},
-     {t:"tomatoes 8", why:"DESC applies only to kg, not to crop. Crops are still sorted A to Z."}]},
+     {t:"beans 3", ok:true, why:"The crops are sorted from A to Z, so beans come first. Among the beans, `kg DESC` puts the heaviest first."},
+     {t:"beans 1", why:"You’d get this row if `kg` were ascending. DESC applies to kg, so the heaviest beans come first."},
+     {t:"squash 10.5", why:"The squash is the heaviest harvest overall, but the query sorts by crop first, from A to Z."},
+     {t:"tomatoes 8", why:"DESC applies only to kg. The crops are still sorted from A to Z."}]},
    {id:"t3u9-q54", lesson:"t3u9-l7", level:2, q:"Chen joined in 2019, the earliest of the six members. What does `SELECT name, 2026 - joined AS years FROM members ORDER BY years DESC LIMIT 1;` return?", options:[
-     {t:"Chen, 7", ok:true, why:"2026 − 2019 = 7, the largest number of years, so DESC puts Chen first and LIMIT 1 keeps only him."},
-     {t:"Fatou, 1", why:"That’s the smallest number of years. DESC puts the largest first."},
-     {t:"Chen, 2019", why:"The second column is the calculation `2026 - joined`, named years, not the joined year."},
+     {t:"Chen, 7", ok:true, why:"2026 − 2019 = 7 is the largest number of years. DESC puts Chen first, and LIMIT 1 keeps only that row."},
+     {t:"Fatou, 1", why:"Fatou has the smallest number of years, but DESC puts the largest first."},
+     {t:"Chen, 2019", why:"The second column shows the calculation `2026 - joined`, which is named years. It doesn’t show the year Chen joined."},
      {t:"An error, because years isn’t a column", why:"`AS years` names the calculated column, and ORDER BY can use that name."}]},
    {id:"t3u9-q55", lesson:"t3u9-l3", level:2, q:"Which query shows each crop with its average harvest, rounded to 1 decimal place?", options:[
-     {t:"`SELECT crop, ROUND(AVG(kg), 1) FROM harvests GROUP BY crop;`", ok:true, why:"GROUP BY makes one row per crop, and ROUND(AVG(kg), 1) rounds each group’s mean: beans 2.2, kale 2.5, squash 8.5, tomatoes 5.8."},
-     {t:"`SELECT crop, ROUND(AVG(kg), 1) FROM harvests;`", why:"Without GROUP BY you get one row: the average of all harvests (4.6), next to one crop name."},
-     {t:"`SELECT crop, ROUND(SUM(kg), 1) FROM harvests GROUP BY crop;`", why:"SUM gives each crop’s total, not its average."},
-     {t:"`SELECT ROUND(AVG(kg), 1) FROM harvests GROUP BY crop;`", why:"The averages are right, but without the crop column you can’t tell which is which."}]},
+     {t:"`SELECT crop, ROUND(AVG(kg), 1) FROM harvests GROUP BY crop;`", ok:true, why:"GROUP BY makes one row per crop, and ROUND(AVG(kg), 1) rounds each crop’s average: beans 2.2, kale 2.5, squash 8.5, tomatoes 5.8."},
+     {t:"`SELECT crop, ROUND(AVG(kg), 1) FROM harvests;`", why:"Without GROUP BY you get only one row, with the average of all the harvests (4.6) next to one crop name."},
+     {t:"`SELECT crop, ROUND(SUM(kg), 1) FROM harvests GROUP BY crop;`", why:"SUM gives the total for each crop, not the average."},
+     {t:"`SELECT ROUND(AVG(kg), 1) FROM harvests GROUP BY crop;`", why:"The averages are right, but there’s no crop column, so you can’t tell which average belongs to which crop."}]},
    {id:"t3u9-q56", lesson:"t3u9-l3", level:3, q:"The monthly totals are 2026-05: 3.5 kg, 2026-06: 5, 2026-07: 12.5, 2026-08: 18.5 and 2026-09: 6.5. The heaviest single harvest, 10.5 kg, was in August. What does `SELECT month, SUM(kg) AS kg FROM harvests GROUP BY month ORDER BY kg DESC LIMIT 1;` return?", options:[
-     {t:"2026-08, 18.5", ok:true, why:"GROUP BY month makes the five totals, DESC puts the largest first, and LIMIT 1 keeps it."},
-     {t:"2026-08, 10.5", why:"That’s the heaviest single harvest. SUM adds every harvest in the month."},
-     {t:"2026-07, 12.5", why:"July is second. August’s 18.5 kg is the largest total."},
-     {t:"2026-05, 3.5", why:"That would be the result with ascending order. DESC puts the largest first."}]},
+     {t:"2026-08, 18.5", ok:true, why:"GROUP BY month makes the five totals. DESC puts the largest first, and LIMIT 1 keeps only that one."},
+     {t:"2026-08, 10.5", why:"10.5 kg is the heaviest single harvest. SUM adds up all the harvests in the month."},
+     {t:"2026-07, 12.5", why:"July has the second-largest total. August’s 18.5 kg is larger."},
+     {t:"2026-05, 3.5", why:"May has the smallest total, so it would come first in ascending order. DESC puts the largest first."}]},
    {id:"t3u9-q57", lesson:"t3u9-l8", level:2, q:"Eitan’s plot_id is NULL. What does `SELECT name, COALESCE(plot_id, 0) FROM members;` show for him?", options:[
-     {t:"0", ok:true, why:"COALESCE gives the first value that isn’t NULL. plot_id is NULL, so it gives 0."},
-     {t:"NULL", why:"That is what plain `plot_id` shows. COALESCE replaces the NULL with the next value."},
-     {t:"none yet", why:"That would need `COALESCE(plot_id, 'none yet')`. Here the second value is 0."},
-     {t:"Nothing: his row is left out", why:"COALESCE only changes what is shown. There is no WHERE, so all six rows appear."}]},
+     {t:"0", ok:true, why:"COALESCE gives the first value that isn’t NULL. Eitan’s plot_id is NULL, so you see the next value, 0."},
+     {t:"NULL", why:"You’d see NULL with plain `plot_id`. COALESCE replaces it with the next value."},
+     {t:"none yet", why:"You’d need `COALESCE(plot_id, 'none yet')` for this. Here the second value is 0."},
+     {t:"Nothing: his row is left out", why:"COALESCE only changes what is shown. The query has no WHERE, so all six rows appear."}]},
    {id:"t3u9-q58", lesson:"t3u9-l4", level:2, q:"Which query lists Chen’s harvests next to his name?", options:[
-     {t:"`SELECT m.name, h.crop, h.kg FROM harvests AS h JOIN members AS m ON h.member_id = m.id WHERE m.name = 'Chen';`", ok:true, why:"The join brings in names; WHERE then keeps Chen’s rows: kale 3.5 and tomatoes 8."},
+     {t:"`SELECT m.name, h.crop, h.kg FROM harvests AS h JOIN members AS m ON h.member_id = m.id WHERE m.name = 'Chen';`", ok:true, why:"The join adds the names, and then WHERE keeps Chen’s rows: kale 3.5 and tomatoes 8."},
      {t:"`SELECT m.name, h.crop, h.kg FROM harvests AS h JOIN members AS m ON h.member_id = m.id WHERE h.name = 'Chen';`", why:"The name column is in members (m), not harvests. SQLite says “no such column: h.name”."},
-     {t:"`SELECT m.name, h.crop, h.kg FROM harvests AS h JOIN members AS m ON h.id = m.id WHERE m.name = 'Chen';`", why:"The ON matches harvest ids to member ids, which aren’t related. It shows harvest 3 (beans), which isn’t Chen’s."},
-     {t:"`SELECT crop, kg FROM harvests WHERE name = 'Chen';`", why:"harvests has no name column. The name is in members, so you need a join."}]},
+     {t:"`SELECT m.name, h.crop, h.kg FROM harvests AS h JOIN members AS m ON h.id = m.id WHERE m.name = 'Chen';`", why:"The ON matches harvest ids to member ids, which aren’t related. You’d see harvest 3 (beans), which isn’t Chen’s."},
+     {t:"`SELECT crop, kg FROM harvests WHERE name = 'Chen';`", why:"The harvests table has no name column. The names are in members, so you need a join."}]},
    {id:"t3u9-q59", lesson:"t3u9-l4", level:3, q:"Mei joins a table of 1,000 orders to customers. Each order has exactly one customer_id. The result has 1,240 rows. What should she suspect?", options:[
-     {t:"The ON is wrong, or some customer ids appear more than once in customers", ok:true, why:"Each order should match exactly one customer, so the result should have 1,000 rows. Extra rows mean an order matched several customer rows."},
-     {t:"Nothing: joins always add the rows of the second table", why:"An inner join keeps one row per matched pair. With one customer per order, that’s one row per order."},
-     {t:"Some orders have no customer", why:"Orders without a match would make the inner join smaller than 1,000, not bigger."},
-     {t:"She forgot LIMIT", why:"LIMIT only cuts the result for display. It doesn’t explain where the extra rows come from."}]},
+     {t:"The ON is wrong, or some customer ids appear more than once in customers", ok:true, why:"If each order matches one customer, the result has 1,000 rows. Extra rows mean that some orders matched several customer rows."},
+     {t:"Nothing: joins always add the rows of the second table", why:"An inner join keeps one row per matched pair. With one customer per order, you’d get one row per order."},
+     {t:"Some orders have no customer", why:"If some orders had no match, the inner join would have fewer than 1,000 rows, not more."},
+     {t:"She forgot LIMIT", why:"LIMIT only cuts the result short. It doesn’t explain where the extra rows come from."}]},
    {id:"t3u9-q60", lesson:"t3u9-l9", level:3, q:"Kofi wants every member listed, with the bed shown only for North-bed members and NULL for everyone else. Which query does that?", options:[
-     {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id AND p.bed = 'North';`", ok:true, why:"In ON, the bed test only decides which plots count as a match. Every member stays: 6 rows, North for Ama and Bilal, NULL for the rest."},
+     {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id AND p.bed = 'North';`", ok:true, why:"In ON, the bed test only decides which plots count as a match, so every member stays. You get 6 rows: North for Ama and Bilal, and NULL for the rest."},
      {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id WHERE p.bed = 'North';`", why:"WHERE runs after the join and removes every row whose bed isn’t North, so only Ama and Bilal remain."},
-     {t:"`… FROM members AS m JOIN plots AS p ON m.plot_id = p.id WHERE p.bed = 'North';`", why:"An inner join with this WHERE also keeps only Ama and Bilal."},
-     {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id WHERE p.bed IS NULL;`", why:"This keeps only the members with no matching plot: Eitan."}]},
+     {t:"`… FROM members AS m JOIN plots AS p ON m.plot_id = p.id WHERE p.bed = 'North';`", why:"An inner join with this WHERE keeps only Ama and Bilal, but Kofi wants every member."},
+     {t:"`… FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id WHERE p.bed IS NULL;`", why:"This query keeps only the members with no matching plot, so you’d see just Eitan."}]},
    {id:"t3u9-q61", lesson:"t3u9-l9", level:2, q:"Hana LEFT JOINs members to harvests and groups by member. A member with no harvests appears with NULLs in the harvest columns. Which count shows 0 for her?", options:[
-     {t:"`COUNT(h.id)`", ok:true, why:"COUNT(column) skips NULLs, and her only row has h.id NULL, so the count is 0."},
-     {t:"`COUNT(*)`", why:"COUNT(*) counts rows, and the left join gives her one NULL-filled row, so it shows 1."},
+     {t:"`COUNT(h.id)`", ok:true, why:"COUNT(column) skips NULLs. The only row for this member has NULL in h.id, so the count is 0."},
+     {t:"`COUNT(*)`", why:"COUNT(*) counts rows. The left join gives this member one row filled with NULLs, so it shows 1."},
      {t:"`COUNT(m.id)`", why:"m.id is her member id, which isn’t NULL, so this also counts 1."},
-     {t:"`SUM(h.kg)`", why:"SUM adds weights, not rows, and with no values it gives NULL, not 0."}]},
+     {t:"`SUM(h.kg)`", why:"SUM adds up weights and doesn’t count anything. With no values to add, it gives NULL, not 0."}]},
    {id:"t3u9-q62", lesson:"t3u9-l5", level:1, q:"What does `INSERT INTO plots VALUES (6, 'East', 7);` do?", options:[
-     {t:"Adds one row to plots: plot 6, East bed, 7 m²", ok:true, why:"INSERT INTO … VALUES adds a row; the values go into the columns in order (id, bed, size_m2)."},
-     {t:"Creates a new table called plots", why:"Creating a table is CREATE TABLE. INSERT adds rows to a table that exists."},
-     {t:"Changes plot 5 to 7 m²", why:"INSERT never changes existing rows. It adds a new one with id 6."},
-     {t:"Shows all the East plots", why:"Showing rows is SELECT. INSERT changes the data."}]},
+     {t:"Adds one row to plots: plot 6, East bed, 7 m²", ok:true, why:"INSERT INTO … VALUES adds a row. The values go into the columns in order (id, bed, size_m2)."},
+     {t:"Creates a new table called plots", why:"You’d use CREATE TABLE to make a new table. INSERT adds rows to a table that already exists."},
+     {t:"Changes plot 5 to 7 m²", why:"INSERT never changes existing rows. It adds a new one, with id 6."},
+     {t:"Shows all the East plots", why:"You’d use SELECT to show rows. INSERT changes the data."}]},
    {id:"t3u9-q63", lesson:"t3u9-l5", level:2, q:"In the Data Lab, Hana runs `CREATE TABLE rainfall …` and an INSERT. Then she deletes those lines and runs only `SELECT * FROM rainfall;`. SQLite says “no such table: rainfall”. Why?", options:[
-     {t:"Each Run starts from a fresh copy of the garden database", ok:true, why:"Her table existed only during the first Run. Keep the CREATE TABLE and INSERT lines at the top of the box."},
-     {t:"She forgot to click Write Changes", why:"Write Changes is in DB Browser on a computer. The Data Lab has no saving: every Run starts fresh."},
-     {t:"rainfall is a word SQL keeps for itself", why:"rainfall is an ordinary name; the same query worked in the first Run."},
-     {t:"Table names need single quotes", why:"Single quotes are for text values. Table names are written without them."}]},
+     {t:"Each Run starts from a fresh copy of the garden database", ok:true, why:"Hana’s table existed only during the first Run. She should keep the CREATE TABLE and INSERT lines at the top of the box."},
+     {t:"She forgot to click Write Changes", why:"Write Changes belongs to DB Browser on a computer. The Data Lab doesn’t save anything, so every Run starts fresh."},
+     {t:"rainfall is a word SQL keeps for itself", why:"rainfall is an ordinary name, and it worked in the first Run."},
+     {t:"Table names need single quotes", why:"Single quotes are for text values. You write table names without them."}]},
    {id:"t3u9-q64", lesson:"t3u9-l10", level:2, q:"A tools table is created with `name TEXT NOT NULL`. What happens with `INSERT INTO tools VALUES (1, NULL, 'North');`?", options:[
-     {t:"It’s refused: “NOT NULL constraint failed: tools.name”", ok:true, why:"NOT NULL makes the column required, so a row without a name is refused."},
-     {t:"It’s stored, with the name shown as NULL", why:"That is what happens without NOT NULL. The rule exists to stop exactly this row."},
-     {t:"It’s stored, with an empty name ''", why:"SQLite doesn’t change your values. It refuses the row."},
-     {t:"It’s stored, with the name 0", why:"Nothing is filled in for you. The row is refused."}]},
+     {t:"It’s refused: “NOT NULL constraint failed: tools.name”", ok:true, why:"NOT NULL makes the column required, so SQLite refuses a row without a name."},
+     {t:"It’s stored, with the name shown as NULL", why:"Without NOT NULL, the row would be stored like this. The rule is there to stop rows without a name."},
+     {t:"It’s stored, with an empty name ''", why:"SQLite doesn’t change your NULL into empty text. It refuses the row."},
+     {t:"It’s stored, with the name 0", why:"SQLite doesn’t fill in a value for you. It refuses the row."}]},
    {id:"t3u9-q65", lesson:"t3u9-l11", level:1, q:"Which database system writes `SELECT TOP 3 …` to get the first three rows?", options:[
-     {t:"Microsoft SQL Server", ok:true, why:"TOP is SQL Server’s way. SQLite, PostgreSQL and MySQL use LIMIT."},
-     {t:"SQLite", why:"SQLite uses LIMIT 3 at the end, and gives a syntax error for TOP."},
+     {t:"Microsoft SQL Server", ok:true, why:"SQL Server uses TOP. SQLite, PostgreSQL and MySQL use LIMIT."},
+     {t:"SQLite", why:"SQLite uses LIMIT 3 at the end. It gives a syntax error for TOP."},
      {t:"PostgreSQL", why:"PostgreSQL uses LIMIT 3 or FETCH FIRST 3 ROWS ONLY. It rejects TOP."},
-     {t:"MySQL", why:"MySQL uses LIMIT 3."}]},
+     {t:"MySQL", why:"MySQL uses LIMIT 3 at the end of the query."}]},
    {id:"t3u9-q66", lesson:"t3u9-l11", level:2, q:"Ama (id 1) joined in 2021. In SQLite, what does `SELECT name || '-' || joined FROM members WHERE id = 1;` return?", options:[
-     {t:"Ama-2021", ok:true, why:"`||` joins text, and SQLite turns the year into text for you."},
+     {t:"Ama-2021", ok:true, why:"`||` joins pieces of text, and SQLite turns the year into text for you."},
      {t:"Ama 2021", why:"The query puts a hyphen between the pieces, not a space."},
-     {t:"An error, because joined is a number", why:"SQLite turns the number into text when it joins it."},
-     {t:"1, meaning true", why:"In SQLite `||` joins text. (In MySQL with its usual settings, `||` means OR.)"}]},
+     {t:"An error, because joined is a number", why:"SQLite turns the number into text when it joins the pieces, so there’s no error."},
+     {t:"1, meaning true", why:"In SQLite, `||` joins text. (In MySQL with its usual settings, `||` means OR.)"}]},
    {id:"t3u9-q67", lesson:"t3u9-l11", level:3, q:"A sign-in form glues the typed name into `WHERE name = '…'`. Why can typing one apostrophe break the query, or change what it does?", options:[
-     {t:"The apostrophe closes the program’s quote early, so the rest of the typed text is read as SQL", ok:true, why:"That is how SQL injection works: typed text becomes part of the query. Placeholders prevent it."},
-     {t:"SQL doesn’t allow apostrophes anywhere in a database", why:"Names like O’Neill can be stored. Written in SQL text, the apostrophe is doubled; sent with a placeholder, nothing special is needed."},
-     {t:"The database deletes any row whose name contains an apostrophe", why:"Nothing is deleted. The problem is how the query is built."},
-     {t:"Apostrophes make the query run too slowly", why:"Speed isn’t the issue; the query’s meaning changes."}]},
+     {t:"The apostrophe closes the program’s quote early, so the rest of the typed text is read as SQL", ok:true, why:"SQL injection works this way: the typed text becomes part of the query. Placeholders prevent it."},
+     {t:"SQL doesn’t allow apostrophes anywhere in a database", why:"Names like O’Neill can be stored. In SQL text you double the apostrophe, and with a placeholder you don’t have to do anything special."},
+     {t:"The database deletes any row whose name contains an apostrophe", why:"The database doesn’t delete anything. The trouble comes from the way the program builds the query."},
+     {t:"Apostrophes make the query run too slowly", why:"An apostrophe doesn’t slow the query down. It changes what the query means."}]},
    {id:"t3u9-q68", lesson:"t3u9-l11", level:2, q:"In SQLite, `SELECT name FROM members ORDER BY plot_id;` puts Eitan (plot_id NULL) first. Where does PostgreSQL put him with the same query?", options:[
-     {t:"Last", ok:true, why:"PostgreSQL sorts NULLs last in ascending order. Both accept `NULLS FIRST` or `NULLS LAST` to choose."},
-     {t:"First, the same as SQLite", why:"PostgreSQL’s default is the opposite: NULLs last when sorting ascending."},
-     {t:"He is left out", why:"ORDER BY never removes rows, in any system."},
-     {t:"PostgreSQL gives an error for NULLs in ORDER BY", why:"Sorting a column with NULLs works in every system; only the position differs."}]}
+     {t:"Last", ok:true, why:"PostgreSQL sorts NULLs last in ascending order. In both systems, you can choose with `NULLS FIRST` or `NULLS LAST`."},
+     {t:"First, the same as SQLite", why:"PostgreSQL does the opposite by default and puts NULLs last in ascending order."},
+     {t:"He is left out", why:"ORDER BY never removes rows in any system."},
+     {t:"PostgreSQL gives an error for NULLs in ORDER BY", why:"Every system can sort a column with NULLs. Only their position is different."}]}
   ]
 });

@@ -36,20 +36,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To make the yarn stretch evenly",
-     "why": "The needle doesn’t stretch the yarn."
+     "why": "The needle only holds the stitches. It doesn’t stretch the yarn."
     },
     {
      "t": "To hold all the live stitches of the row",
      "ok": true,
-     "why": "Each stitch stays open until the next row."
+     "why": "Each stitch stays open until the next row, so all of them need a place on the needle or the cord."
     },
     {
      "t": "To keep the ball of yarn from rolling away",
-     "why": "A bowl does that better."
+     "why": "If your yarn rolls away, put the ball in a bowl."
     },
     {
      "t": "To measure the width while you work",
-     "why": "A ruler measures the width."
+     "why": "You’d use a ruler to measure the width."
     }
    ]
   },
@@ -62,19 +62,19 @@ ICA.addUnit({
     {
      "t": "The size in millimeters",
      "ok": true,
-     "why": "The number 10 can mean different things."
+     "why": "The number 10 can mean different things in different countries, but a millimeter is always the same."
     },
     {
      "t": "The brand of the needles",
-     "why": "The brand doesn’t change the stitch size."
+     "why": "Different brands can have the same size, so the brand doesn’t change your stitches."
     },
     {
      "t": "The color of the yarn",
-     "why": "It has nothing to do with the needle size."
+     "why": "The color of the yarn has nothing to do with the needle size."
     },
     {
      "t": "The age of the pattern",
-     "why": "Old patterns can be good. The unit is the problem."
+     "why": "Old patterns can be good. The problem is that you don’t know which unit the 10 stands for."
     }
    ]
   },
@@ -86,20 +86,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Around, in, off, out",
-     "why": "The needle must go in before the yarn goes around."
+     "why": "The needle has to go into the stitch before the yarn goes around it."
     },
     {
      "t": "In, out, around, off",
-     "why": "There’s no new yarn to bring out yet."
+     "why": "At this point there’s no new yarn to bring out yet."
     },
     {
      "t": "In, around, out, off",
      "ok": true,
-     "why": "The old loop leaves last."
+     "why": "The old loop leaves the needle last, after the new loop has come out."
     },
     {
      "t": "Off, in, around, out",
-     "why": "If the loop is off, it’s a dropped stitch."
+     "why": "If the loop comes off first, you’ve dropped a stitch."
     }
    ]
   },
@@ -111,20 +111,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "8",
-     "why": "Every second row makes a ridge on this side."
+     "why": "Only every second row makes a ridge on this side."
     },
     {
      "t": "30",
-     "why": "That’s the number of stitches."
+     "why": "You cast on 30 stitches, but the ridges depend on the rows."
     },
     {
      "t": "16",
-     "why": "That’s double. You need half."
+     "why": "You doubled the number of rows. You need half."
     },
     {
      "t": "4",
      "ok": true,
-     "why": "Two rows make one ridge."
+     "why": "You need two rows for one ridge, so 8 rows make 4."
     }
    ]
   },
@@ -145,11 +145,11 @@ ICA.addUnit({
     },
     {
      "t": "A knit stitch",
-     "why": "From the front, a knit stitch is a V."
+     "why": "From the front, a knit stitch looks like a V."
     },
     {
      "t": "A cast-on stitch",
-     "why": "Those are only in the first row."
+     "why": "You find cast-on stitches only in the first row."
     }
    ]
   },
@@ -161,20 +161,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Two stitches were knitted together",
-     "why": "Then there would be one stitch fewer."
+     "why": "If two stitches were knitted together, there’d be one stitch fewer."
     },
     {
      "t": "The bind-off was too tight",
-     "why": "That’s at the end of the piece."
+     "why": "The bind-off is at the end of the piece, not in the middle of a row."
     },
     {
      "t": "The yarn went over the needle between a K and a P",
      "ok": true,
-     "why": "It must pass between the two needles."
+     "why": "The yarn has to pass between the two needles. If it goes over the needle, it makes an extra loop."
     },
     {
      "t": "The needles were too thin",
-     "why": "That makes tight stitches, not an extra one."
+     "why": "Thin needles make tight stitches, but they don’t add an extra one."
     }
    ]
   },
@@ -187,19 +187,19 @@ ICA.addUnit({
     {
      "t": "25 stitches",
      "ok": true,
-     "why": "30 ÷ 12 × 10 = 25."
+     "why": "Divide the stitches by the width, and then multiply by 10: 30 ÷ 12 × 10 = 25."
     },
     {
      "t": "36 stitches",
-     "why": "You multiplied by 1.2. In 10 cm there are fewer."
+     "why": "You multiplied by 1.2, but 10 cm is less than 12 cm, so there are fewer stitches."
     },
     {
      "t": "28 stitches",
-     "why": "Taking away 2 cm doesn’t mean taking away 2 stitches."
+     "why": "The piece you measure is 2 cm narrower, but that doesn’t mean there are 2 stitches fewer."
     },
     {
      "t": "30 stitches",
-     "why": "That’s the number in 12 cm."
+     "why": "There are 30 stitches in 12 cm. You need the number for 10 cm."
     }
    ]
   },
@@ -210,21 +210,21 @@ ICA.addUnit({
    "q": "The pattern: 24 stitches in 10 cm. You: 22. You keep the same needles, and knit the 192 stitches of a sweater. The plan was 80 cm. What do you get?",
    "options": [
     {
-     "t": "About 73 cm",
-     "why": "That’s what a gauge of about 26 would give."
+     "t": "About 74 cm",
+     "why": "You’d get this width with a gauge of about 26."
     },
     {
      "t": "About 87 cm",
      "ok": true,
-     "why": "192 ÷ 22 × 10 = 87.3."
+     "why": "Your stitches are bigger than planned, so the sweater is wider: 192 ÷ 22 × 10 = 87.3."
     },
     {
      "t": "About 82 cm",
-     "why": "Two stitches of difference grow more than that."
+     "why": "The difference is only two stitches in 10 cm, but over the whole sweater it grows to more than 2 cm."
     },
     {
      "t": "80 cm, as planned",
-     "why": "Only a gauge of 24 gives 80 cm."
+     "why": "You’d get 80 cm only with a gauge of 24."
     }
    ]
   },
@@ -236,20 +236,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pull out the needle, and start the row again",
-     "why": "All the stitches would be open."
+     "why": "Without the needle, all the stitches in the row would be open and could run."
     },
     {
      "t": "Drop the column, and use a hook",
-     "why": "That’s for mistakes some rows down."
+     "why": "A hook helps when the mistake is some rows down. Yours is in the same row."
     },
     {
      "t": "Leave a safety pin in it for the next row",
-     "why": "The pin saves a loose loop, but it repairs nothing."
+     "why": "The pin keeps a loose loop safe, but it doesn’t repair anything."
     },
     {
      "t": "Undo four stitches, one at a time",
      "ok": true,
-     "why": "That’s tinking."
+     "why": "The mistake is only four stitches back, so you can undo them one by one. Knitters call this tinking."
     }
    ]
   },
@@ -261,20 +261,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "K4, P4",
-     "why": "That’s how it reads on a right-side row."
+     "why": "You’d read it like this on a right-side row."
     },
     {
      "t": "P4, K4",
      "ok": true,
-     "why": "On the wrong side, both meanings turn around."
+     "why": "On the wrong side, both meanings turn around. An empty box is a purl, and a dot is a knit."
     },
     {
      "t": "K8",
-     "why": "The dots and the empty boxes need different stitches."
+     "why": "The chart has two symbols, so you need two kinds of stitches."
     },
     {
      "t": "P8",
-     "why": "The dots need knit stitches on this side."
+     "why": "On this side, you have to knit the dots."
     }
    ]
   },
@@ -286,20 +286,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It makes the cloth wider",
-     "why": "The number of stitches doesn’t change."
+     "why": "The cloth has the same number of stitches in every row, so it doesn’t get wider."
     },
     {
      "t": "It repairs a mistake from row 13",
-     "why": "Nothing was wrong in row 13."
+     "why": "There was no mistake in row 13."
     },
     {
      "t": "It makes the smooth and bumpy squares change places",
      "ok": true,
-     "why": "A V now stands above a bump."
+     "why": "After these two rows, each V stands above a bump, so a new layer of squares begins."
     },
     {
      "t": "It starts the garter edge at the top",
-     "why": "The top edge starts at row 47."
+     "why": "The top edge doesn’t start until row 47."
     }
    ]
   },
@@ -316,7 +316,7 @@ ICA.addUnit({
     },
     {
      "t": "The first knitting needle ever found",
-     "why": "Nobody knows which needle was first."
+     "why": "Nobody knows which needle was the first one."
     },
     {
      "t": "A cap bought at an online auction",
@@ -324,7 +324,7 @@ ICA.addUnit({
     },
     {
      "t": "The sweaters of the Aran Islands",
-     "why": "The lesson tells another story about them."
+     "why": "The lesson tells a different story about the Aran sweaters."
     }
    ]
   }
@@ -636,27 +636,27 @@ ICA.addUnit({
       {
        "t": "One hook does all the work",
        "b": 0,
-       "why": "The hook is the only tool."
+       "why": "In crochet, the hook is your only tool."
       },
       {
        "t": "Every stitch in the row stays open on the needle",
        "b": 1,
-       "why": "That’s why the needles are long, or have a cord."
+       "why": "Knitting needles are long or have a cord because they have to hold all these stitches."
       },
       {
        "t": "Usually there is just one open loop",
        "b": 0,
-       "why": "Every finished crochet stitch is already closed."
+       "why": "You close each crochet stitch before you start the next one."
       },
       {
        "t": "A loop that falls off can slip down through many rows",
        "b": 1,
-       "why": "That is a live stitch on the run."
+       "why": "In knitting, a live stitch that falls off can run down through the rows."
       },
       {
        "t": "It makes the thin, stretchy fabric of a T-shirt",
        "b": 1,
-       "why": "T-shirt fabric is machine knitting."
+       "why": "If you look closely at a T-shirt, you’re looking at machine knitting."
       }
      ]
     },
@@ -669,17 +669,17 @@ ICA.addUnit({
       [
        "A flat scarf, made at a table",
        "A pair of straight needles",
-       "A scarf is a flat piece."
+       "A scarf is a flat piece, so two straight needles are enough."
       ],
       [
        "A hat that starts as one big tube",
        "A circular needle",
-       "The cord lets the stitches meet in a circle."
+       "The needle has a cord, so the stitches can meet in a circle."
       ],
       [
        "The narrow tube of a sock",
        "A set of double-pointed needles",
-       "Four or five short needles make a small tube."
+       "With four or five short needles, you can make a very small tube."
       ]
      ]
     },
@@ -691,20 +691,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Buy them, because a 7 on a needle always means 7 mm",
-       "why": "The number may come from a national system. US 7 is 4.5 mm."
+       "why": "The number may come from a national system. In the US, for example, size 7 is 4.5 mm."
       },
       {
        "t": "Measure them with a needle gauge, or a ruler",
        "ok": true,
-       "why": "Millimeters settle it, whatever the number means."
+       "why": "Once you know the millimeters, it doesn’t matter which system the 7 comes from."
       },
       {
        "t": "Leave them, because old needles don’t work",
-       "why": "Smooth, straight old needles work very well."
+       "why": "Old needles work very well if they’re smooth and straight."
       },
       {
        "t": "Use them only with yarn that has weight 7",
-       "why": "Yarn weights and needle numbers are separate systems."
+       "why": "Yarn weights and needle numbers are two separate systems."
       }
      ]
     },
@@ -716,20 +716,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The fabric will be thin and full of holes",
-       "why": "Holes come from needles that are too big for the yarn."
+       "why": "You’d get holes if the needles were too big for the yarn."
       },
       {
        "t": "Nothing, because the yarn decides the size",
-       "why": "Yarn and needles decide it together."
+       "why": "The yarn and the needles decide the size together."
       },
       {
        "t": "The fabric will be stiff, and hard to knit",
        "ok": true,
-       "why": "The thick yarn has too little room in each stitch."
+       "why": "The yarn is thick, and with thin needles each stitch has too little room for it."
       },
       {
        "t": "The stitches will slide off by themselves",
-       "why": "Tight stitches hold on to the needle."
+       "why": "Tight stitches hold on to the needle, so they won’t slide off."
       }
      ]
     },
@@ -743,31 +743,31 @@ ICA.addUnit({
       {
        "t": "I bought smooth yarn.",
        "flag": false,
-       "why": "Smooth yarn doesn’t split or hide the loops."
+       "why": "Smooth yarn is a good choice, because it doesn’t split or hide the loops."
       },
       " ",
       {
        "t": "It’s navy blue, almost black.",
        "flag": true,
-       "why": "Dark yarn hides the stitches, above all in the evening."
+       "why": "It’s hard to see the stitches in dark yarn, above all in the evening."
       },
       " ",
       {
        "t": "The label says weight 4.",
        "flag": false,
-       "why": "Medium yarn is a good start."
+       "why": "Weight 4 is medium yarn, and it’s good for a start."
       },
       " ",
       {
        "t": "I have 2 mm needles from my aunt.",
        "flag": true,
-       "why": "They’re much too thin for weight 4. Use about 5 mm."
+       "why": "These needles are much too thin for weight 4. Your friend should use about 5 mm."
       },
       " ",
       {
        "t": "I’ll make a small square first.",
        "flag": false,
-       "why": "Small is perfect. You see a result soon."
+       "why": "A small square is a very good idea, because your friend will soon see a result."
       }
      ]
     },
@@ -779,11 +779,11 @@ ICA.addUnit({
      "options": [
       {
        "t": "A plain scarf in one stitch",
-       "why": "It looks the same from both directions."
+       "why": "A plain scarf looks the same from both directions."
       },
       {
        "t": "A striped blanket",
-       "why": "Stripes go straight across, so nothing changes."
+       "why": "The stripes go straight across, so they look the same in a mirror."
       },
       {
        "t": "A square dishcloth with ridges",
@@ -792,7 +792,7 @@ ICA.addUnit({
       {
        "t": "A hat with a word on it",
        "ok": true,
-       "why": "The word would come out backward if the chart isn’t turned."
+       "why": "The word would come out backward unless the knitter turns the chart around."
       }
      ]
     },
@@ -1188,23 +1188,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Put the working needle between the two stitches nearest the tip",
-       "why": "The new loop starts in this gap."
+       "why": "The new loop starts in this gap between the two stitches."
       },
       {
        "t": "Take the yarn around the tip of the working needle",
-       "why": "This yarn becomes the new loop."
+       "why": "This piece of yarn will become the new loop."
       },
       {
        "t": "Bring the working needle back to the front, with the new loop",
-       "why": "The loop comes out through the gap."
+       "why": "The new loop comes out through the gap."
       },
       {
        "t": "Put the new loop on the waiting needle",
-       "why": "In a cast-on, no stitch leaves this needle."
+       "why": "In a cast-on, no stitch leaves the waiting needle, so you get one more each time."
       },
       {
        "t": "Take the working needle out, and pull the yarn gently",
-       "why": "Tighten last, so the needle always has room."
+       "why": "Tighten the yarn last, so the needle always has enough room."
       }
      ]
     },
@@ -1222,17 +1222,17 @@ ICA.addUnit({
       [
        "Around",
        "The yarn lies between the two needles",
-       "It goes around the working needle only."
+       "The yarn goes around the working needle only."
       ],
       [
        "Out",
        "A new loop is on the working needle, and the old one is still on the other",
-       "The new loop has come through the old one."
+       "You’ve pulled the new loop through the old one."
       ],
       [
        "Off",
        "The waiting needle has one stitch fewer",
-       "The old loop has slipped off its tip."
+       "The old loop has slipped off the tip of the waiting needle."
       ]
      ]
     },
@@ -1244,20 +1244,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first one makes a stronger fabric",
-       "why": "The hold doesn’t change the strength of the yarn."
+       "why": "The yarn is just as strong, however you hold it."
       },
       {
        "t": "The two fabrics are made of the same stitch",
        "ok": true,
-       "why": "English and continental are two routes to one stitch."
+       "why": "The first friend knits the English way and the second the continental way, but they make the same stitch."
       },
       {
        "t": "The second one makes crochet, not knitting",
-       "why": "Picking up yarn with a needle is still knitting."
+       "why": "You can pick up the yarn with the needle and still be knitting."
       },
       {
        "t": "The first one must learn again from the start",
-       "why": "Both holds are right."
+       "why": "Both ways of holding the yarn are right."
       }
      ]
     },
@@ -1269,7 +1269,7 @@ ICA.addUnit({
      "answer": 18,
      "tol": 0,
      "unit": "rows",
-     "why": "One ridge is two rows: 9 × 2 = 18.",
+     "why": "One ridge is two rows, so you’ve knitted 9 × 2 = 18.",
      "wrongs": [
       {
        "v": 9,
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       },
       {
        "v": 19,
-       "why": "There’s no extra row to add. Just double the ridges."
+       "why": "You don’t have to add an extra row. Just double the ridges."
       }
      ],
      "hint2": "Each ridge takes one row there and one row back."
@@ -1292,31 +1292,31 @@ ICA.addUnit({
       {
        "t": "At the start of the row, the yarn went up and over the needle.",
        "flag": true,
-       "why": "The first stitch then looks like two loops, and both get knitted."
+       "why": "If the yarn goes over the needle, the first stitch looks like two loops, and it’s easy to knit both."
       },
       " ",
       {
        "t": "I held the crossed needles with one finger.",
        "flag": false,
-       "why": "That only makes the move easier."
+       "why": "The finger only makes the move easier. It doesn’t add stitches."
       },
       " ",
       {
        "t": "Before one stitch, my yarn was in front of the work.",
        "flag": true,
-       "why": "It crosses over the needle on its way back, and makes an extra loop."
+       "why": "On its way back, the yarn crosses over the needle and makes an extra loop."
       },
       " ",
       {
        "t": "I slid each old loop off the tip.",
        "flag": false,
-       "why": "That’s the last move of every stitch."
+       "why": "You should do this at the end of every stitch."
       },
       " ",
       {
        "t": "I made my stitches a bit loose.",
        "flag": false,
-       "why": "Loose stitches are bigger, but there are not more of them."
+       "why": "Loose stitches are bigger, but you don’t get more of them."
       }
      ]
     },
@@ -1328,20 +1328,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "22",
-       "why": "That gives 23 with the slip knot."
+       "why": "With the slip knot, you’d have only 23 stitches."
       },
       {
        "t": "23",
        "ok": true,
-       "why": "The slip knot is stitch number 1."
+       "why": "The slip knot counts as your first stitch, so you need 23 more."
       },
       {
        "t": "24",
-       "why": "That gives 25, because the slip knot counts too."
+       "why": "You’d have 25 stitches, because the slip knot counts too."
       },
       {
        "t": "25",
-       "why": "That gives 26. No extra stitch is needed."
+       "why": "You’d have 26 stitches, and the pattern doesn’t need any extra ones."
       }
      ]
     },
@@ -1711,12 +1711,12 @@ ICA.addUnit({
       {
        "t": "The yarn waits behind the work",
        "b": 0,
-       "why": "Behind means away from you."
+       "why": "For a knit stitch, the yarn is behind the work, away from you."
       },
       {
        "t": "The working needle’s tip ends up in front of the waiting needle",
        "b": 1,
-       "why": "You can see the whole tip on your side."
+       "why": "The needle comes out in front, so you can see the whole tip on your side."
       },
       {
        "t": "You see a V on your side when it’s done",
@@ -1731,7 +1731,7 @@ ICA.addUnit({
       {
        "t": "The needle pushes the new yarn away from you, through the loop",
        "b": 1,
-       "why": "In a knit stitch, the new yarn comes toward you."
+       "why": "In a purl stitch, the new yarn goes away from you. In a knit stitch, it comes toward you."
       }
      ]
     },
@@ -1743,20 +1743,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "You changed needles by mistake",
-       "why": "The size of the needles doesn’t cause the roll."
+       "why": "This fabric rolls with needles of any size."
       },
       {
        "t": "There are too few stitches in the last rows",
-       "why": "Then the piece would get narrower."
+       "why": "If there were too few stitches, the piece would get narrower."
       },
       {
        "t": "Nothing is wrong: this fabric always curls",
        "ok": true,
-       "why": "Knit and purl pull differently, and all the Vs are on one side."
+       "why": "Knit and purl pull differently, and in stockinette all the Vs are on one side."
       },
       {
        "t": "The yarn is too old",
-       "why": "Old yarn can knit up very well."
+       "why": "Old yarn can knit up very well, and its age doesn’t make the edge roll."
       }
      ]
     },
@@ -1769,19 +1769,19 @@ ICA.addUnit({
       {
        "t": "Bring the yarn to the front, between the needles",
        "ok": true,
-       "why": "For purl, the yarn must be on your side."
+       "why": "The yarn has to be on your side before you can purl."
       },
       {
        "t": "Take the yarn over the top of the needle to the front",
-       "why": "That adds an extra loop."
+       "why": "The yarn would make an extra loop on the needle."
       },
       {
        "t": "Turn the work around to the other side",
-       "why": "You turn only at the end of a row."
+       "why": "You only turn the work at the end of a row."
       },
       {
        "t": "Leave the yarn behind, and purl from there",
-       "why": "Then the yarn would cross over the stitch."
+       "why": "If the yarn stays behind, it’ll cross over the stitch when you purl."
       }
      ]
     },
@@ -1793,19 +1793,19 @@ ICA.addUnit({
      "answer": 38,
      "tol": 0,
      "unit": "stitches",
-     "why": "9 × 4 = 36, and 2 more: 38.",
+     "why": "The 9 repeats have 9 × 4 = 36 stitches. Add the last 2, and you get 38.",
      "wrongs": [
       {
        "v": 36,
-       "why": "That’s right for the 9 repeats. Now add the last K2."
+       "why": "You have the right number for the 9 repeats. Now add the last K2."
       },
       {
        "v": 40,
-       "why": "That’s 10 full repeats. The row would end with P2."
+       "why": "You counted 10 full repeats, so the row would end with P2."
       },
       {
        "v": 20,
-       "why": "One repeat has four stitches: two knit and two purl."
+       "why": "Each repeat has four stitches, two knit and two purl."
       }
      ],
      "hint2": "One repeat is 2 + 2 stitches."
@@ -1818,23 +1818,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Knit two stitches loosely",
-       "why": "You need a pair before one can jump over the other."
+       "why": "You need two stitches before you can lift one over the other."
       },
       {
        "t": "Put the tip of the waiting needle into the older stitch",
-       "why": "The older one is farther from the tip."
+       "why": "The older stitch is the one farther from the tip."
       },
       {
        "t": "Lift it over the newer stitch and off the needle",
-       "why": "Now it’s locked around the foot of its neighbor."
+       "why": "The old stitch now sits around the foot of its neighbor and can’t open anymore."
       },
       {
        "t": "Knit one more stitch, and lift again, to the end of the row",
-       "why": "There are always two, then one, then two."
+       "why": "You always have two stitches, then one, then two again."
       },
       {
        "t": "Cut the yarn, and pull the end through the last loop",
-       "why": "This closes the very last live stitch."
+       "why": "When you pull the end through, you close the very last live stitch."
       }
      ]
     },
@@ -1848,31 +1848,31 @@ ICA.addUnit({
       {
        "t": "I moved the yarn between the needles each time.",
        "flag": false,
-       "why": "That’s the clean way to change."
+       "why": "This is the clean way to change between knit and purl."
       },
       " ",
       {
        "t": "In row 6 I began with K2, although I saw two bumps.",
        "flag": true,
-       "why": "Bumps mean purl. Now that column changes from smooth to bumpy."
+       "why": "The bumps tell you to purl. If you knit there, the column changes from smooth to bumpy."
       },
       " ",
       {
        "t": "I counted 18 stitches after every row.",
        "flag": false,
-       "why": "Counting keeps you safe."
+       "why": "If you count after every row, you’ll notice a mistake early."
       },
       " ",
       {
        "t": "Once I purled three in a row, because I was talking.",
        "flag": true,
-       "why": "Every column after that moves one stitch sideways."
+       "why": "After the extra purl, every column in that row moves one stitch sideways."
       },
       " ",
       {
        "t": "I bound off with a thicker needle.",
        "flag": false,
-       "why": "That keeps the edge stretchy."
+       "why": "A thicker needle makes a looser bind-off, so the edge stays stretchy."
       }
      ]
     },
@@ -2152,20 +2152,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "One of them used the wrong stitch in the whole hat",
-       "why": "Then the hats would look different, too."
+       "why": "With a different stitch, the hats would also look different."
       },
       {
        "t": "Their hands make stitches of different sizes",
        "ok": true,
-       "why": "That’s why everybody checks their own gauge."
+       "why": "Everyone’s hands are a little different, so you should always check your own gauge."
       },
       {
        "t": "The pattern has a printing mistake",
-       "why": "Both used the same pattern."
+       "why": "Both people used the same pattern, so a mistake in it would be in both hats."
       },
       {
        "t": "One person knitted more slowly",
-       "why": "Speed alone doesn’t set the size."
+       "why": "You can knit slowly or quickly and still get stitches of the same size."
       }
      ]
     },
@@ -2177,23 +2177,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Cast on about twice as many stitches as the gauge says",
-       "why": "The square must be bigger than the part that you measure."
+       "why": "The square has to be bigger than the part you measure."
       },
       {
        "t": "Knit at least 15 cm in the stitch of the project",
-       "why": "Another stitch would have another gauge."
+       "why": "If you use another stitch for the swatch, you’ll get another gauge."
       },
       {
        "t": "Bind off, and soak it in lukewarm water",
-       "why": "The yarn relaxes now, and not later in the sweater."
+       "why": "The yarn relaxes in the water. It’s better if this happens now and not later in the sweater."
       },
       {
        "t": "Let it dry flat, without stretching",
-       "why": "Wet stitches keep the shape that you give them."
+       "why": "Wet stitches keep the shape you give them, so don’t pull."
       },
       {
        "t": "Count the stitches in the middle",
-       "why": "Edge stitches are often a different size."
+       "why": "The stitches at the edge often have a different size."
       }
      ]
     },
@@ -2205,19 +2205,19 @@ ICA.addUnit({
      "answer": 22,
      "tol": 0,
      "unit": "stitches",
-     "why": "33 ÷ 15 × 10 = 22.",
+     "why": "Divide the stitches by the width, and then multiply by 10: 33 ÷ 15 × 10 = 22.",
      "wrongs": [
       {
        "v": 33,
-       "why": "That’s the number in 15 cm. You need the number in 10 cm."
+       "why": "You counted 33 stitches in 15 cm. You need the number for 10 cm."
       },
       {
        "v": 49.5,
-       "why": "You multiplied by 1.5. In a shorter width, there are fewer stitches."
+       "why": "You multiplied by 1.5, but a shorter width has fewer stitches."
       },
       {
        "v": 2.2,
-       "why": "That’s the number in 1 cm. Multiply by 10."
+       "why": "You found the number for 1 cm. Multiply it by 10."
       }
      ],
      "hint2": "First find the stitches in 1 cm."
@@ -2230,11 +2230,11 @@ ICA.addUnit({
      "answer": 50,
      "tol": 0,
      "unit": "cm",
-     "why": "90 ÷ 18 × 10 = 50.",
+     "why": "Divide the stitches by the gauge, and then multiply by 10 cm: 90 ÷ 18 × 10 = 50.",
      "wrongs": [
       {
        "v": 5,
-       "why": "That’s 90 ÷ 18. Each group of 18 stitches is 10 cm wide, so multiply by 10."
+       "why": "You divided 90 by 18. Each group of 18 stitches is 10 cm wide, so multiply by 10."
       },
       {
        "v": 162,
@@ -2252,17 +2252,17 @@ ICA.addUnit({
       [
        "20 stitches in 10 cm",
        "Start the project",
-       "The stitches are the same size as in the pattern."
+       "Your stitches are the same size as in the pattern, so you can begin."
       ],
       [
        "23 stitches in 10 cm",
        "Try thicker needles",
-       "More stitches fit, so each one is too small."
+       "You have more stitches in 10 cm, so each one is too small."
       ],
       [
        "17 stitches in 10 cm",
        "Try thinner needles",
-       "Fewer stitches fit, so each one is too big."
+       "You have fewer stitches in 10 cm, so each one is too big."
       ]
      ]
     },
@@ -2274,20 +2274,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Start again with three new swatches",
-       "why": "That’s a lot of work for a scarf."
+       "why": "Three new swatches are a lot of work for a scarf."
       },
       {
        "t": "Go on: it’ll be a little narrower, and that’s fine",
        "ok": true,
-       "why": "A scarf of 30 cm would be about 28.6 cm wide."
+       "why": "If the pattern gives a scarf of 30 cm, yours will be about 28.6 cm wide. You’ll hardly notice."
       },
       {
        "t": "Pull each stitch to make it bigger",
-       "why": "It won’t stay, and the fabric gets uneven."
+       "why": "The stitches won’t stay that way, and your fabric will get uneven."
       },
       {
        "t": "Buy a new pattern with a gauge of 21",
-       "why": "This one works for a scarf."
+       "why": "The pattern you have works well enough for a scarf."
       }
      ]
     },
@@ -2669,23 +2669,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Put a safety pin through the loose loop",
-       "why": "First, stop it from going further."
+       "why": "The pin stops the loop, so it can’t run down any further."
       },
       {
        "t": "Put the crochet hook into the loop, from front to back",
-       "why": "The V side faces you."
+       "why": "You’re looking at the V side, so the hook goes in from the front."
       },
       {
        "t": "Catch the lowest bar of the ladder",
-       "why": "The lowest bar is the next row up."
+       "why": "The lowest bar belongs to the next row up."
       },
       {
        "t": "Pull the bar through the loop, and repeat with each bar",
-       "why": "Every bar becomes one new V."
+       "why": "Each bar becomes one new V."
       },
       {
        "t": "Put the top loop back on the needle",
-       "why": "Now it’s a normal live stitch again."
+       "why": "The loop is a normal live stitch again, and you can keep knitting."
       }
      ]
     },
@@ -2697,7 +2697,7 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "stitches",
-     "why": "Each bar becomes one stitch in that column: 4 bars, 4 stitches.",
+     "why": "Each bar becomes one stitch in this column, so 4 bars make 4 stitches.",
      "wrongs": [
       {
        "v": 5,
@@ -2705,7 +2705,7 @@ ICA.addUnit({
       },
       {
        "v": 8,
-       "why": "Each bar is used once, not twice."
+       "why": "You use each bar once, not twice."
       }
      ],
      "hint2": "One bar is one row."
@@ -2719,17 +2719,17 @@ ICA.addUnit({
       [
        "Three stitches ago, you purled and wanted to knit",
        "Tink back three stitches",
-       "It’s in the same row and very near."
+       "The mistake is in the same row and very near, so you can undo it stitch by stitch."
       ],
       [
        "One bump where a V should be, eight rows down",
        "Drop that one column, and rebuild it with a hook",
-       "Only one column needs work."
+       "Only one column is wrong, so you can leave the others alone."
       ],
       [
        "You forgot the ribbing, and knitted ten plain rows",
        "Pull out the rows down to the ribbing",
-       "The change goes across the whole width."
+       "The mistake goes across the whole width, so you’d have to repair every column."
       ]
      ]
     },
@@ -2741,20 +2741,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "4 times",
-       "why": "4 × 4 = 16, and 2 more is 18. There are 8 stitches left."
+       "why": "With 4 repeats you’d use 4 × 4 = 16 stitches, and 2 more make 18. You’d still have 8 left."
       },
       {
        "t": "6 times",
        "ok": true,
-       "why": "26 − 2 = 24, and 24 ÷ 4 = 6."
+       "why": "Take away the last 2 stitches: 26 − 2 = 24. Each repeat has 4 stitches, and 24 ÷ 4 = 6."
       },
       {
        "t": "8 times",
-       "why": "That would need 34 stitches."
+       "why": "You’d need 34 stitches for 8 repeats."
       },
       {
        "t": "26 times",
-       "why": "26 is the number of stitches, not of repeats."
+       "why": "You cast on 26 stitches, but the question asks about repeats."
       }
      ]
     },
@@ -2766,20 +2766,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Purl, because a dot means purl in every row of a chart",
-       "why": "That’s true only on right-side rows."
+       "why": "A dot means purl only on right-side rows."
       },
       {
        "t": "Slip the stitch without working it",
-       "why": "Nothing in the chart asks for that."
+       "why": "The chart doesn’t ask you to slip a stitch."
       },
       {
        "t": "Knit, because the bump will be on the other side",
        "ok": true,
-       "why": "The back of your knit stitch is the bump on the front."
+       "why": "When you knit on this side, you make a bump on the other side, and that’s the front."
       },
       {
        "t": "Turn the work, and then purl",
-       "why": "You turn only at the end of a row."
+       "why": "You only turn the work at the end of a row."
       }
      ]
     },
@@ -2793,31 +2793,31 @@ ICA.addUnit({
       {
        "t": "Begin with the bottom row.",
        "flag": false,
-       "why": "Knitting grows from the bottom up."
+       "why": "Knitting grows from the bottom up, so the chart starts there too."
       },
       " ",
       {
        "t": "One box is one row.",
        "flag": true,
-       "why": "One box is one stitch. One line of boxes is a row."
+       "why": "One box is only one stitch. A whole line of boxes is a row."
       },
       " ",
       {
        "t": "Look at the key for the symbols.",
        "flag": false,
-       "why": "Symbols can be different from chart to chart."
+       "why": "Each chart can have different symbols, so it’s a good idea to check the key."
       },
       " ",
       {
        "t": "When you turn the work, keep reading in the same direction.",
        "flag": true,
-       "why": "The direction changes with every turn."
+       "why": "You change direction every time you turn the work."
       },
       " ",
       {
        "t": "The chart shows the right side.",
        "flag": false,
-       "why": "That’s why symbols change meaning on the wrong side."
+       "why": "A chart shows the front, so the symbols change their meaning on the wrong side."
       }
      ]
     },
@@ -3215,23 +3215,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Cast on 36 stitches",
-       "why": "The width is set from the beginning."
+       "why": "The number of stitches you cast on decides how wide the cloth will be."
       },
       {
        "t": "Knit rows 1 to 6",
-       "why": "They make the lower edge."
+       "why": "These rows make the lower edge."
       },
       {
        "t": "Work the squares, rows 7 to 46",
-       "why": "Five layers of squares, with eight rows each: 40 rows."
+       "why": "There are five layers of squares with eight rows each, so you work 40 rows."
       },
       {
        "t": "Knit rows 47 to 52",
-       "why": "The upper edge matches the lower one."
+       "why": "These rows make the upper edge, and it matches the lower one."
       },
       {
        "t": "Bind off loosely, and weave in the ends",
-       "why": "Now it can go into the sink."
+       "why": "The dishcloth is finished, and you can use it at the sink."
       }
      ]
     },
@@ -3243,20 +3243,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Row A, because A and B always take turns",
-       "why": "They take turns inside a square. Here the squares change."
+       "why": "A and B take turns inside a square, but after row 14 the squares change."
       },
       {
        "t": "Six rows of plain knitting",
-       "why": "That’s the edge, at the very end."
+       "why": "The plain rows are for the edge, at the very end."
       },
       {
        "t": "Row B again, to make the squares change places",
        "ok": true,
-       "why": "Two B rows together turn smooth squares into bumpy ones."
+       "why": "If you work row B twice, the smooth squares become bumpy and the bumpy ones become smooth."
       },
       {
        "t": "The bind-off",
-       "why": "There are 38 more rows to go."
+       "why": "You still have 38 rows to go."
       }
      ]
     },
@@ -3268,19 +3268,19 @@ ICA.addUnit({
      "answer": 34,
      "tol": 0,
      "unit": "stitches",
-     "why": "20 ÷ 10 × 17 = 34.",
+     "why": "Your scarf is two times 10 cm wide, so you need two times 17 stitches: 20 ÷ 10 × 17 = 34.",
      "wrongs": [
       {
        "v": 17,
-       "why": "That’s only 10 cm wide. You need two times that."
+       "why": "With 17 stitches, the scarf would be only 10 cm wide. You need twice as many."
       },
       {
        "v": 37,
-       "why": "You added 20 and 17. Multiply the gauge by the number of tens."
+       "why": "You added 20 and 17. Find out how many times 10 cm fits into 20 cm, and multiply that by the gauge."
       },
       {
        "v": 340,
-       "why": "You multiplied 20 by 17. Then divide by 10."
+       "why": "You multiplied 20 by 17. Now divide by 10."
       }
      ],
      "hint2": "How many times does 10 cm fit into 20 cm?"
@@ -3294,19 +3294,19 @@ ICA.addUnit({
       {
        "t": "The floats on the back are too tight",
        "ok": true,
-       "why": "They hold the stitches together like a string."
+       "why": "The tight floats hold the stitches together like a string, so the hat can’t stretch."
       },
       {
        "t": "Two colors always make a hat too small",
-       "why": "With loose floats, it stretches."
+       "why": "A two-color hat stretches if the floats are loose."
       },
       {
        "t": "The colors are too much alike",
-       "why": "That changes the look, not the size."
+       "why": "Similar colors change how the hat looks, not how big it is."
       },
       {
        "t": "The hat was knitted in the round",
-       "why": "Many two-color hats are made that way."
+       "why": "Many two-color hats are made in the round, and they fit well."
       }
      ]
     },
@@ -3318,15 +3318,15 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0,
      "unit": "stitches",
-     "why": "The repeat has 6 stitches. One is gold, so 5 are teal.",
+     "why": "The pattern repeats after 6 stitches. One of them is gold, so 5 are teal.",
      "wrongs": [
       {
        "v": 6,
-       "why": "6 is the whole repeat, with the gold stitch."
+       "why": "You counted the gold stitch too. All 6 stitches together are the whole repeat."
       },
       {
        "v": 3,
-       "why": "That’s the gold part of row 2."
+       "why": "You looked at row 2, where 3 stitches are gold."
       }
      ],
      "hint2": "One repeat is 6 stitches."
@@ -3345,12 +3345,12 @@ ICA.addUnit({
       [
        "Taquile, Peru",
        "A hat with earflaps, called a chullo",
-       "Women and men both make textiles on the island."
+       "Women and men on the island both make textiles."
       ],
       [
        "Latvia",
        "Thousands of mittens in one national museum",
-       "The collection has more than 3,500 pieces."
+       "The museum’s collection has more than 3,500 pieces."
       ],
       [
        "Fair Isle, Scotland",
@@ -3440,20 +3440,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A stitch that somebody has knitted very quickly",
-     "why": "Speed has nothing to do with it."
+     "why": "A live stitch can be made slowly or quickly."
     },
     {
      "t": "A loop that is still open, on the needle",
      "ok": true,
-     "why": "It isn’t closed by another loop yet."
+     "why": "The loop isn’t closed by another loop yet, so it could still slip and run."
     },
     {
      "t": "A stitch in wool from a living sheep",
-     "why": "The word describes the loop, not the fiber."
+     "why": "“Live” describes the loop, not the wool."
     },
     {
      "t": "The first loop that you ever make",
-     "why": "Every open loop is live, in any row."
+     "why": "Every open loop is live, whichever row it’s in."
     }
    ]
   },
@@ -3470,15 +3470,15 @@ ICA.addUnit({
     },
     {
      "t": "The number printed on the stopper",
-     "why": "It may belong to a national system."
+     "why": "The number may belong to a national system, so it can mean something else in another country."
     },
     {
      "t": "The length of the needle",
-     "why": "Length doesn’t tell you the thickness."
+     "why": "The length doesn’t tell you how thick the needle is."
     },
     {
      "t": "The color of the needle",
-     "why": "Colors change from brand to brand."
+     "why": "Each brand has its own colors."
     }
    ]
   },
@@ -3490,20 +3490,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "2.5 mm",
-     "why": "These suit very thin yarn."
+     "why": "Needles of 2.5 mm are for very thin yarn."
     },
     {
      "t": "3 mm",
-     "why": "Still too thin for medium yarn."
+     "why": "Needles of 3 mm are still too thin for medium yarn."
     },
     {
      "t": "5 mm",
      "ok": true,
-     "why": "It’s in the usual range of 4.5 to 5.5 mm."
+     "why": "For medium yarn, people usually use needles of 4.5 to 5.5 mm."
     },
     {
      "t": "10 mm",
-     "why": "The fabric would be very loose, with big holes."
+     "why": "With 10 mm needles, the fabric would be very loose and have big holes."
     }
    ]
   },
@@ -3515,11 +3515,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "It holds the stitches from the last row",
-     "why": "That’s the waiting needle."
+     "why": "The waiting needle holds the stitches from the last row."
     },
     {
      "t": "It measures the yarn before you start",
-     "why": "A needle gauge or ruler measures things."
+     "why": "If you want to measure something, use a needle gauge or a ruler."
     },
     {
      "t": "It stays still while the other one moves",
@@ -3528,7 +3528,7 @@ ICA.addUnit({
     {
      "t": "It makes the new stitches of this row",
      "ok": true,
-     "why": "The new loops end up on it."
+     "why": "You make the new loops with this needle, and they stay on it."
     }
    ]
   },
@@ -3541,19 +3541,19 @@ ICA.addUnit({
     {
      "t": "A circular needle, used back and forth in rows",
      "ok": true,
-     "why": "The ends are short, and the cord holds the weight."
+     "why": "The ends are short, so you won’t hit anyone, and the cord holds the weight."
     },
     {
      "t": "Extra-long straight needles with big, round stoppers",
-     "why": "Long ends move into your neighbor’s space."
+     "why": "The long ends would move into your neighbor’s space."
     },
     {
      "t": "Very thick straight needles with bulky yarn",
-     "why": "They’re long, and they take up more room."
+     "why": "These needles are long, and with bulky yarn they take up even more room."
     },
     {
      "t": "A set of five double-pointed needles",
-     "why": "Loose needles are easy to drop on a train."
+     "why": "It’s easy to drop a loose needle on a train."
     }
    ]
   },
@@ -3565,20 +3565,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Left-handed people need special needles",
-     "why": "The same needles work in both directions."
+     "why": "You can use the same needles in both directions."
     },
     {
      "t": "Left-handed people must always learn to knit in the mirror",
-     "why": "Many are happy with the usual way."
+     "why": "Many left-handed people are happy with the usual way."
     },
     {
      "t": "Both ways work, and some patterns need care in the mirror",
      "ok": true,
-     "why": "Letters and slanted shapes change direction."
+     "why": "Letters and slanted shapes change direction when you knit in the mirror."
     },
     {
      "t": "Mirror knitting makes a weaker fabric",
-     "why": "The stitches are just as strong."
+     "why": "Stitches made in the mirror are just as strong."
     }
    ]
   },
@@ -3590,20 +3590,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In front of the work, near you",
-     "why": "That’s the place for the purl stitch."
+     "why": "The yarn is in front when you purl."
     },
     {
      "t": "Wrapped twice around the needle",
-     "why": "One time around is enough, and it comes later."
+     "why": "The yarn goes around the needle only once, and that comes later."
     },
     {
      "t": "Behind the work, away from you",
      "ok": true,
-     "why": "From there it can go around the needle."
+     "why": "If the yarn is behind the work, it can then go around the needle."
     },
     {
      "t": "In your lap, not in your hand",
-     "why": "Your fingers need to guide it."
+     "why": "Your fingers have to guide the yarn."
     }
    ]
   },
@@ -3616,19 +3616,19 @@ ICA.addUnit({
     {
      "t": "Garter stitch",
      "ok": true,
-     "why": "Ridges on both sides, and it lies flat."
+     "why": "Garter stitch has ridges on both sides, and it lies flat."
     },
     {
      "t": "Ribbing, like a cuff",
-     "why": "Ribbing needs knit and purl columns."
+     "why": "Ribbing has knit columns and purl columns."
     },
     {
      "t": "A tube",
-     "why": "You turn the work after each row, so it stays flat."
+     "why": "You turn the work after each row, so the piece stays flat."
     },
     {
      "t": "Lace",
-     "why": "Lace has planned holes."
+     "why": "Lace has holes that are planned."
     }
    ]
   },
@@ -3640,20 +3640,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The yarn goes around in the other direction",
-     "why": "It goes around in the same way."
+     "why": "The yarn goes around the needle in the same way for both."
     },
     {
      "t": "In the cast-on, no old stitch slides off",
      "ok": true,
-     "why": "Every loop stays on the waiting needle, so the number grows."
+     "why": "Every loop stays on the waiting needle, so you get more and more stitches."
     },
     {
      "t": "The cast-on needs a crochet hook",
-     "why": "Two needles are enough."
+     "why": "You only need your two needles for this cast-on."
     },
     {
      "t": "The knit stitch adds one new stitch every time",
-     "why": "It replaces an old stitch with a new one."
+     "why": "A knit stitch replaces an old stitch with a new one, so the number stays the same."
     }
    ]
   },
@@ -3665,20 +3665,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut the yarn, and tie it on again",
-     "why": "The yarn goes on without a break."
+     "why": "You keep using the same yarn without a break."
     },
     {
      "t": "Cast on one more stitch",
-     "why": "That would make the piece wider."
+     "why": "One more stitch would make the piece wider."
     },
     {
      "t": "Pull the needle out of the stitches, and start on the other side",
-     "why": "Then every loop is open and unsafe."
+     "why": "If you pull out the needle, every loop is open and can run."
     },
     {
      "t": "Swap the needles, and move the yarn behind the work",
      "ok": true,
-     "why": "The full needle becomes the waiting needle."
+     "why": "The full needle now becomes the waiting needle."
     }
    ]
   },
@@ -3690,11 +3690,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cast-on was too tight",
-     "why": "That makes the lower edge pull in."
+     "why": "If the cast-on is too tight, the lower edge pulls in."
     },
     {
      "t": "You need bigger needles",
-     "why": "The size doesn’t double a stitch."
+     "why": "The size of the needle can’t make one stitch look like two."
     },
     {
      "t": "You skipped a stitch in the row before",
@@ -3703,7 +3703,7 @@ ICA.addUnit({
     {
      "t": "The yarn is pulled up over the needle",
      "ok": true,
-     "why": "Bring it down and to the back, and you’ll see one loop."
+     "why": "Bring the yarn down and to the back, and you’ll see one loop."
     }
    ]
   },
@@ -3716,11 +3716,11 @@ ICA.addUnit({
     {
      "t": "Keep knitting, and let your hands find a rhythm",
      "ok": true,
-     "why": "Even stitches come with practice."
+     "why": "Your stitches will get more even with practice."
     },
     {
      "t": "Pull it all out, because it’s wrong",
-     "why": "The count is right, so the stitches are right."
+     "why": "You have the right number of stitches, so there’s no reason to start again."
     },
     {
      "t": "Buy a more expensive yarn",
@@ -3728,7 +3728,7 @@ ICA.addUnit({
     },
     {
      "t": "Skip the small stitches in the next row",
-     "why": "Then you’d lose stitches."
+     "why": "If you skip stitches, you’ll lose them."
     }
    ]
   },
@@ -3740,20 +3740,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Behind the work",
-     "why": "That’s for the knit stitch."
+     "why": "The yarn is behind the work when you knit."
     },
     {
      "t": "In front of the work",
      "ok": true,
-     "why": "From there it goes around the needle."
+     "why": "When the yarn is in front, it can go around the needle for the purl."
     },
     {
      "t": "Under your chair",
-     "why": "The ball may roll there, but your hand guides the yarn."
+     "why": "The ball may roll under your chair, but your hand still guides the yarn."
     },
     {
      "t": "Around both needles at once",
-     "why": "It goes around the working needle only."
+     "why": "The yarn goes around the working needle only."
     }
    ]
   },
@@ -3765,20 +3765,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start the first row",
-     "why": "That’s casting on."
+     "why": "When you start the first row, you cast on."
     },
     {
      "t": "Change to a new color",
-     "why": "That’s joining a new yarn."
+     "why": "If you change the color, you join a new yarn."
     },
     {
      "t": "Close the live stitches",
      "ok": true,
-     "why": "Then the piece can leave the needle. It’s also called casting off."
+     "why": "When all the stitches are closed, you can take the piece off the needle. Some people call this casting off."
     },
     {
      "t": "Tie the two needles together",
-     "why": "The needles stay separate."
+     "why": "The two needles always stay separate."
     }
    ]
   },
@@ -3791,19 +3791,19 @@ ICA.addUnit({
     {
      "t": "Purl both",
      "ok": true,
-     "why": "Bumps on your side continue with purl."
+     "why": "If you see bumps on your side, keep purling there."
     },
     {
      "t": "Knit both",
-     "why": "Then the bumpy column turns smooth."
+     "why": "If you knit both, the bumpy column turns smooth."
     },
     {
      "t": "Knit one and purl one",
-     "why": "That breaks the column."
+     "why": "One of the two columns would change, and you’d break the rib."
     },
     {
      "t": "Slip both without working them",
-     "why": "They would stay one row too short."
+     "why": "If you slip them, they stay one row too short."
     }
    ]
   },
@@ -3815,20 +3815,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Knit every row",
-     "why": "That’s garter stitch."
+     "why": "If you knit every row, you get garter stitch."
     },
     {
      "t": "Purl every row",
-     "why": "That’s garter stitch too. Bumps on both sides."
+     "why": "If you purl every row, you also get garter stitch, with bumps on both sides."
     },
     {
      "t": "Knit 2, purl 2, and repeat that across every row",
-     "why": "That gives ribbing."
+     "why": "With K2, P2 in every row, you get ribbing."
     },
     {
      "t": "Knit one row, purl the next row, and repeat",
      "ok": true,
-     "why": "All the Vs come to the same side."
+     "why": "This way, all the Vs are on the same side."
     }
    ]
   },
@@ -3840,12 +3840,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Use the same stitch with thinner yarn",
-     "why": "It would still curl."
+     "why": "Thinner yarn would curl too if you use the same stitch."
     },
     {
      "t": "Knit it in garter stitch",
      "ok": true,
-     "why": "Vs and bumps are balanced on both sides."
+     "why": "Garter stitch has the same mix of Vs and bumps on both sides, so it stays flat."
     },
     {
      "t": "Cast on fewer stitches",
@@ -3853,7 +3853,7 @@ ICA.addUnit({
     },
     {
      "t": "Bind off more tightly",
-     "why": "That pulls in one edge and doesn’t stop the curl."
+     "why": "A tight bind-off pulls in one edge, and the scarf still curls."
     }
    ]
   },
@@ -3865,20 +3865,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The last rows were stockinette",
-     "why": "The stitch doesn’t shorten one edge like this."
+     "why": "Stockinette doesn’t make just one edge shorter like this."
     },
     {
      "t": "The cast-on was too loose",
-     "why": "That’s the other end of the piece."
+     "why": "The cast-on is at the other end of the piece."
     },
     {
      "t": "A new ball of yarn was joined in the middle",
-     "why": "A join doesn’t pull in the whole edge."
+     "why": "A new ball of yarn doesn’t pull in the whole edge."
     },
     {
      "t": "The bind-off stitches were too tight",
      "ok": true,
-     "why": "Undo them, and use a thicker needle."
+     "why": "Tight stitches make the edge shorter. Undo them, and bind off again with a thicker needle."
     }
    ]
   },
@@ -3891,15 +3891,15 @@ ICA.addUnit({
     {
      "t": "How many stitches and rows fit in 10 cm",
      "ok": true,
-     "why": "It’s the size of your stitches."
+     "why": "Gauge tells you the size of your stitches."
     },
     {
      "t": "How heavy the finished sweater is going to be",
-     "why": "Weight depends on the yarn, too."
+     "why": "The weight also depends on the yarn."
     },
     {
      "t": "How long the ball of yarn is",
-     "why": "That’s on the label, in meters."
+     "why": "The label tells you how many meters are in the ball."
     },
     {
      "t": "How fast you can finish a row",
@@ -3915,20 +3915,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Along the cast-on edge",
-     "why": "This edge is often tighter."
+     "why": "The cast-on edge is often tighter than the rest."
     },
     {
      "t": "In the middle, away from the edges",
      "ok": true,
-     "why": "The stitches there are the most typical."
+     "why": "The stitches in the middle are the most typical ones."
     },
     {
      "t": "Along the side, from top to bottom",
-     "why": "Edge stitches are uneven."
+     "why": "The stitches at the edge are uneven."
     },
     {
      "t": "Only on the needle, before binding off",
-     "why": "The needle holds the stitches open."
+     "why": "The needle holds the stitches open, so they look wider than they’ll be later."
     }
    ]
   },
@@ -3940,20 +3940,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Thinner needles",
-     "why": "That gives even more stitches in 10 cm."
+     "why": "With thinner needles, you’d get even more stitches in 10 cm."
     },
     {
      "t": "Thinner yarn",
-     "why": "That changes the fabric, and not in this direction."
+     "why": "Thinner yarn changes the fabric, but it won’t give you fewer stitches in 10 cm."
     },
     {
      "t": "Thicker needles",
      "ok": true,
-     "why": "Bigger stitches: fewer of them fit in 10 cm."
+     "why": "Thicker needles make bigger stitches, so fewer of them fit in 10 cm."
     },
     {
      "t": "Pulling the yarn harder",
-     "why": "That makes the stitches smaller."
+     "why": "If you pull harder, your stitches get even smaller."
     }
    ]
   },
@@ -3965,20 +3965,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "55",
-     "why": "You added the numbers."
+     "why": "You added 20 and 35."
     },
     {
      "t": "175",
-     "why": "You multiplied by 5, not by 2."
+     "why": "You multiplied 35 by 5, not by 2."
     },
     {
      "t": "57",
-     "why": "You divided 20 by 35, and moved the point."
+     "why": "You divided 20 by 35 and then moved the decimal point."
     },
     {
      "t": "70",
      "ok": true,
-     "why": "35 ÷ 10 × 20 = 70."
+     "why": "The piece is 3.5 times 10 cm wide, so 35 ÷ 10 × 20 = 70."
     }
    ]
   },
@@ -3991,19 +3991,19 @@ ICA.addUnit({
     {
      "t": "About 95 cm",
      "ok": true,
-     "why": "200 ÷ 21 × 10 = 95.2."
+     "why": "Your stitches are a little too small, so the sweater is too: 200 ÷ 21 × 10 = 95.2."
     },
     {
      "t": "About 105 cm",
-     "why": "More stitches in 10 cm makes it smaller, not bigger."
+     "why": "If more stitches fit in 10 cm, the sweater gets smaller, not bigger."
     },
     {
      "t": "About 99 cm",
-     "why": "One stitch in 10 cm makes a bigger difference."
+     "why": "One more stitch in every 10 cm makes a bigger difference than that."
     },
     {
      "t": "Exactly 100 cm",
-     "why": "Only a gauge of 20 gives 100 cm."
+     "why": "You’d get 100 cm only with a gauge of 20."
     }
    ]
   },
@@ -4015,16 +4015,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number before washing, because it matched",
-     "why": "The sweater will be washed too."
+     "why": "You’ll wash the sweater too, so its size will change."
     },
     {
      "t": "The average of both numbers",
-     "why": "The sweater won’t be half washed."
+     "why": "A sweater is either washed or not, so the average doesn’t help you."
     },
     {
      "t": "The number after washing",
      "ok": true,
-     "why": "The yarn has relaxed, and your sweater will do the same."
+     "why": "The yarn relaxed in the water, and your sweater will do the same."
     },
     {
      "t": "Neither, because the yarn is bad",
@@ -4040,20 +4040,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pull the yarn, to close the hole",
-     "why": "That makes the neighbors tight, and the loop can still run."
+     "why": "If you pull the yarn, the stitches next to the hole get tight, and the loop can still run."
     },
     {
      "t": "Cut the loop, so that it can’t move",
-     "why": "Cutting makes a real hole."
+     "why": "If you cut the loop, you get a real hole."
     },
     {
      "t": "Secure the loop with a pin or some yarn",
      "ok": true,
-     "why": "Then it can’t slip down any more rows."
+     "why": "With a pin in it, the loop can’t slip down any more rows."
     },
     {
      "t": "Knit to the end of the row, and forget it",
-     "why": "It can run further with every pull."
+     "why": "The loop can run further each time you pull on the piece."
     }
    ]
   },
@@ -4066,19 +4066,19 @@ ICA.addUnit({
     {
      "t": "At the bottom",
      "ok": true,
-     "why": "The first row is the lowest one."
+     "why": "The first row of the chart is the lowest one."
     },
     {
      "t": "At the top",
-     "why": "That’s the last row."
+     "why": "The last row is at the top."
     },
     {
      "t": "In the middle",
-     "why": "Then the picture would be in the wrong place."
+     "why": "If you start in the middle, the picture will be in the wrong place."
     },
     {
      "t": "At the row that looks easiest",
-     "why": "Rows build on each other, in order."
+     "why": "Each row builds on the one below, so you have to work them in order."
     }
    ]
   },
@@ -4090,20 +4090,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5",
-     "why": "That’s 25 stitches."
+     "why": "In 5 repeats, there are only 25 stitches."
     },
     {
      "t": "9",
-     "why": "That’s 45 stitches."
+     "why": "You’d need 45 stitches for 9 repeats."
     },
     {
      "t": "35",
-     "why": "That’s the number of stitches."
+     "why": "You have 35 stitches, but the question asks about repeats."
     },
     {
      "t": "7",
      "ok": true,
-     "why": "4 + 1 = 5, and 35 ÷ 5 = 7."
+     "why": "One repeat has 4 + 1 = 5 stitches, and 35 ÷ 5 = 7."
     }
    ]
   },
@@ -4120,11 +4120,11 @@ ICA.addUnit({
     {
      "t": "Because you read those rows from left to right",
      "ok": true,
-     "why": "You’ve turned the work, so the direction changes."
+     "why": "You’ve turned the work, so you read these rows in the other direction."
     },
     {
      "t": "Because you skip those rows",
-     "why": "Every row is worked."
+     "why": "You work every row in the chart."
     },
     {
      "t": "Because left-handed people read only the even rows",
@@ -4140,20 +4140,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing at all, because the number of stitches is right",
-     "why": "The count is right, but the fabric shows it."
+     "why": "The number of stitches is right, but you can see the mistake in the fabric."
     },
     {
      "t": "A hole at the cast-on edge",
-     "why": "The start of the piece isn’t touched."
+     "why": "The mistake is in the column, so the cast-on edge doesn’t change."
     },
     {
      "t": "A loose bar across the back or front of that column",
      "ok": true,
-     "why": "That row has yarn, but no stitch in this place."
+     "why": "The yarn of that row is there, but it didn’t become a stitch in this column."
     },
     {
      "t": "A much wider piece",
-     "why": "One column doesn’t add width."
+     "why": "One column can’t make the piece wider."
     }
    ]
   },
@@ -4166,19 +4166,19 @@ ICA.addUnit({
     {
      "t": "P3, K2, P3",
      "ok": true,
-     "why": "On the wrong side, a V on the front is a purl."
+     "why": "On the wrong side, you purl to make a V on the front and knit to make a bump."
     },
     {
      "t": "K3, P2, K3",
-     "why": "That’s right for a right-side row."
+     "why": "You’d work it like this on a right-side row."
     },
     {
      "t": "P8",
-     "why": "The dots need the other stitch."
+     "why": "The dots are a different symbol, so they need a different stitch."
     },
     {
      "t": "K2, P3, K3",
-     "why": "The order and the stitches don’t match the boxes."
+     "why": "Neither the order nor the stitches match the boxes."
     }
    ]
   },
@@ -4191,19 +4191,19 @@ ICA.addUnit({
     {
      "t": "The yarn that waits, and travels across the back",
      "ok": true,
-     "why": "It runs behind the stitches of the other color."
+     "why": "The waiting yarn runs behind the stitches of the other color."
     },
     {
      "t": "A stitch that fell off the needle",
-     "why": "That’s a dropped stitch."
+     "why": "If a stitch falls off the needle, it’s a dropped stitch."
     },
     {
      "t": "The first row of a new color",
-     "why": "A new color can start anywhere."
+     "why": "A new color can start anywhere, and it isn’t called a float."
     },
     {
      "t": "A piece of cork that keeps two needles safely together",
-     "why": "Handy, but it isn’t what the word means."
+     "why": "A piece of cork like this is handy, but it isn’t a float."
     }
    ]
   },
@@ -4215,20 +4215,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In the middle of a long row",
-     "why": "It works, but the ends are harder to hide."
+     "why": "You can do this, but the ends are harder to hide."
     },
     {
      "t": "After the bind-off",
-     "why": "Then the scarf is finished."
+     "why": "After the bind-off, the scarf is already finished."
     },
     {
      "t": "At the beginning of a row",
      "ok": true,
-     "why": "The ends hang at the edge, and are easy to weave in."
+     "why": "The ends hang at the edge, so it’s easy to weave them in."
     },
     {
      "t": "Only after washing",
-     "why": "The yarn is needed long before that."
+     "why": "You need the new yarn long before you wash the scarf."
     }
    ]
   },
@@ -4240,7 +4240,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "16 cm",
-     "why": "That’s the gauge, not the width."
+     "why": "You have 16 stitches in 10 cm, but the question asks how wide the cloth is."
     },
     {
      "t": "57.6 cm",
@@ -4248,12 +4248,12 @@ ICA.addUnit({
     },
     {
      "t": "20 cm",
-     "why": "That’s for a gauge of 18."
+     "why": "You’d get 20 cm with a gauge of 18."
     },
     {
      "t": "22.5 cm",
      "ok": true,
-     "why": "36 ÷ 16 × 10 = 22.5."
+     "why": "Divide the stitches by the gauge, and then multiply by 10: 36 ÷ 16 × 10 = 22.5."
     }
    ]
   },
@@ -4265,12 +4265,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cotton can never curl",
-     "why": "Cotton stockinette curls too."
+     "why": "Cotton curls too if you knit it in stockinette."
     },
     {
      "t": "Smooth and bumpy squares pull in opposite directions",
      "ok": true,
-     "why": "The pulls balance, and the garter edge helps."
+     "why": "The smooth and the bumpy squares balance each other, and the garter edge helps too."
     },
     {
      "t": "It’s too small to curl",
@@ -4278,7 +4278,7 @@ ICA.addUnit({
     },
     {
      "t": "The bind-off holds it down",
-     "why": "A bind-off is only one edge."
+     "why": "The bind-off holds only one edge."
     }
    ]
   },
@@ -4291,19 +4291,19 @@ ICA.addUnit({
     {
      "t": "The float is long",
      "ok": true,
-     "why": "The gold yarn runs behind 9 stitches, and fingers can catch in it."
+     "why": "The gold yarn runs behind 9 stitches, and fingers can get caught in it."
     },
     {
      "t": "Nine is an odd number",
-     "why": "Odd numbers are fine."
+     "why": "A chart can have an odd number of stitches between two colors."
     },
     {
      "t": "Gold yarn is too heavy for a mitten",
-     "why": "The color doesn’t change the weight."
+     "why": "Gold yarn isn’t heavier than yarn in another color."
     },
     {
      "t": "A chart can’t show 9 stitches",
-     "why": "A chart can have any width."
+     "why": "A chart can be as wide as you like."
     }
    ]
   },
@@ -4315,11 +4315,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Knitters can’t remember patterns",
-     "why": "Many knit from memory all their lives."
+     "why": "Many people knit from memory all their lives."
     },
     {
      "t": "The Aran Islands had no sheep",
-     "why": "The lesson doesn’t say that, and it isn’t the reason."
+     "why": "The lesson doesn’t say this, and it isn’t the reason."
     },
     {
      "t": "Fishermen never wore wool",

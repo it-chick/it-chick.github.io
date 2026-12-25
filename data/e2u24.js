@@ -106,37 +106,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l1-x1", after:0, type:"mcq", q:"In one calendar year, fighting between the government of a country and a rebel group causes about 400 battle-related deaths. Using UCDP’s definitions, how is it recorded for that year?", options:[
-      {t:"As a state-based armed conflict, but not a war", ok:true, why:"Right. It passes the 25-death threshold for an armed conflict, with a government on one side, but stays below the 1,000 deaths needed for a war."},
-      {t:"As a war, because a government is fighting", why:"A government being involved makes it state-based. But a war needs at least 1,000 battle-related deaths in one calendar year. 400 is below that."},
+      {t:"As a state-based armed conflict, but not a war", ok:true, why:"With about 400 deaths, the conflict is over the 25-death threshold for an armed conflict, and a government is on one side. It’s still below the 1,000 deaths needed for a war."},
+      {t:"As a war, because a government is fighting", why:"Because a government is involved, the conflict is state-based. But a war needs at least 1,000 battle-related deaths in one calendar year, and 400 is below that."},
       {t:"Not at all, because only wars between countries are counted", why:"UCDP counts fighting inside countries too. In fact, most conflicts in its data are intrastate."},
-      {t:"As a non-state conflict, because rebels are not a state", why:"Non-state conflict means neither side is a government. Here the government is one side, so it is state-based."}
+      {t:"As a non-state conflict, because rebels are not a state", why:"In a non-state conflict, neither side is a government. Here the government is one side, so the conflict is state-based."}
     ]},
-    {id:"e2u24-l1-x9", after:0, type:"number", q:"An imaginary conflict between a government and a rebel group caused 18 battle-related deaths in its first year, 640 in its second year and 1,150 in its third. In how many of the three years does UCDP count it as a **war**?", answer:1, tol:0, unit:"years", why:"Only the third year reaches 1,000 battle-related deaths. Year 2 (640) is an armed conflict but not a war. Year 1 (18) is below 25, so it isn’t recorded as an armed conflict at all.", wrongs:[
-      {v:2, why:"You probably counted year 2. 640 deaths make it an armed conflict, but a war needs at least 1,000 in one calendar year."},
+    {id:"e2u24-l1-x9", after:0, type:"number", q:"An imaginary conflict between a government and a rebel group caused 18 battle-related deaths in its first year, 640 in its second year and 1,150 in its third. In how many of the three years does UCDP count it as a **war**?", answer:1, tol:0, unit:"years", why:"Only the third year reaches 1,000 battle-related deaths. Year 2 (640) is an armed conflict but not a war. Year 1 (18) is below 25, so UCDP doesn’t record an armed conflict for that year at all.", wrongs:[
+      {v:2, why:"You probably counted year 2. Its 640 deaths make it an armed conflict, but a war needs at least 1,000 in one calendar year."},
       {v:3, why:"UCDP looks at each calendar year on its own. Only one of the three years reaches 1,000."},
-      {v:0, why:"Year 3 had 1,150 battle-related deaths. That is over the 1,000 threshold, so that year counts as a war."}
+      {v:0, why:"Year 3 had 1,150 battle-related deaths. That’s over the 1,000 threshold, so that year counts as a war."}
     ], hint2:"Check each year against 1,000 on its own."},
     {id:"e2u24-l1-x2", after:2, type:"sort", q:"Sort these practice cases into UCDP’s categories. Assume each one causes at least 25 deaths in a year.", buckets:["Interstate","Intrastate","Internationalized intrastate","Non-state conflict"], items:[
       {t:"The armies of two neighboring countries fight over a border valley.", b:0, why:"Two governments fighting each other is an interstate conflict."},
-      {t:"A government’s army fights separatists in the north; no other country takes part.", b:1, why:"A government against an armed group inside its own country, with no foreign troops, is intrastate."},
-      {t:"A government fights rebels, and a neighbor’s troops fight on the government’s side.", b:2, why:"Foreign troops actively taking part make an intrastate conflict internationalized."},
-      {t:"Two militias fight over a gold-mining area; the army stays out.", b:3, why:"Neither side is a government, so it is a non-state conflict."},
-      {t:"Rebels fight the government, and foreign troops fight alongside the rebels.", b:2, why:"It doesn’t matter which side the foreign troops support. Their active part in the fighting makes the conflict internationalized."},
-      {t:"Two rival armed gangs fight over smuggling routes in a border region.", b:3, why:"Two organized armed groups, neither a government, fighting each other is non-state conflict."}
+      {t:"A government’s army fights separatists in the north; no other country takes part.", b:1, why:"The government is fighting an armed group inside its own country, and no foreign troops take part, so the conflict is intrastate."},
+      {t:"A government fights rebels, and a neighbor’s troops fight on the government’s side.", b:2, why:"The neighbor’s troops are actively fighting, and that turns an intrastate conflict into an internationalized one."},
+      {t:"Two militias fight over a gold-mining area; the army stays out.", b:3, why:"Neither militia is a government and the army stays out, so this is a non-state conflict."},
+      {t:"Rebels fight the government, and foreign troops fight alongside the rebels.", b:2, why:"It doesn’t matter which side the foreign troops support. Because they take an active part in the fighting, the conflict is internationalized."},
+      {t:"Two rival armed gangs fight over smuggling routes in a border region.", b:3, why:"Two organized armed groups are fighting each other, and neither one is a government. UCDP calls this a non-state conflict."}
     ]},
     {id:"e2u24-l1-x8", after:2, type:"mcq", q:"A government fights an armed group at home. A neighboring state sends weapons, money and military advisers, but none of its soldiers take part in the fighting. How does UCDP record the conflict?", options:[
-      {t:"Intrastate", ok:true, why:"Right. Help with weapons, money or advice doesn’t change the category. Only foreign troops who take part in the fighting make it internationalized."},
-      {t:"Internationalized intrastate", why:"That needs another state’s troops to take an active part in the fighting. Weapons and advisers alone are not enough."},
-      {t:"Interstate", why:"Interstate means two governments fight each other. Here the neighbor helps from outside and doesn’t fight."},
-      {t:"Non-state conflict", why:"Non-state conflict has no government on either side. Here a government is one of the two sides."}
+      {t:"Intrastate", ok:true, why:"Help with weapons, money or advice doesn’t change the category. The conflict would only become internationalized if foreign troops took part in the fighting."},
+      {t:"Internationalized intrastate", why:"A conflict is internationalized only when another state’s troops take an active part in the fighting. Weapons and advisers alone aren’t enough."},
+      {t:"Interstate", why:"In an interstate conflict, two governments fight each other. Here the neighbor helps from outside and doesn’t fight."},
+      {t:"Non-state conflict", why:"In a non-state conflict, there’s no government on either side. Here a government is one of the two sides."}
     ]},
     {id:"e2u24-l1-x10", after:3, type:"sort", q:"How does UCDP record each imaginary event? Each one happens within one calendar year.", buckets:["State-based armed conflict","Non-state conflict","One-sided violence","Not recorded"], items:[
-      {t:"A government’s army fights a rebel group; 300 people die in battles.", b:0, why:"A government is one side, and 300 battle deaths is over 25. It is a state-based armed conflict (but not a war)."},
-      {t:"Two armed groups fight over a smuggling route; 90 fighters die; the army stays out.", b:1, why:"Two organized armed groups fight, and neither is a government: non-state conflict."},
-      {t:"An armed group attacks unarmed villagers it accuses of supporting the government, killing 60.", b:2, why:"Deliberately killing unarmed civilians is one-sided violence, whoever does it."},
-      {t:"A border clash between two armies kills 12 soldiers, and then both sides stop.", b:3, why:"Two governments fought, but 12 deaths is below the 25-death threshold, so no armed conflict is recorded that year."},
-      {t:"A government’s army fights the army of a neighboring state; 2,000 die in battles.", b:0, why:"Two governments fight, with more than 1,000 battle deaths: a state-based conflict, and a war."},
-      {t:"Fights between rival soccer fans after a match leave 3 people dead.", b:3, why:"This is tragic, but the fans are not organized armed groups fighting over government or territory."}
+      {t:"A government’s army fights a rebel group; 300 people die in battles.", b:0, why:"A government is one side, and 300 battle deaths is well over 25. UCDP records a state-based armed conflict, but not a war."},
+      {t:"Two armed groups fight over a smuggling route; 90 fighters die; the army stays out.", b:1, why:"Two organized armed groups are fighting, and neither is a government, so this is a non-state conflict."},
+      {t:"An armed group attacks unarmed villagers it accuses of supporting the government, killing 60.", b:2, why:"When unarmed civilians are killed deliberately, UCDP records one-sided violence, whoever does the killing."},
+      {t:"A border clash between two armies kills 12 soldiers, and then both sides stop.", b:3, why:"Two governments fought, but 12 deaths is below the 25-death threshold, so UCDP records no armed conflict for that year."},
+      {t:"A government’s army fights the army of a neighboring state; 2,000 die in battles.", b:0, why:"Two governments are fighting, so the conflict is state-based. With more than 1,000 battle deaths, it’s also a war."},
+      {t:"Fights between rival soccer fans after a match leave 3 people dead.", b:3, why:"These deaths are tragic, but the fans aren’t organized armed groups fighting over government or territory."}
     ]}
    ],
    apply:{intro:"Look at conflict data and conflict reporting for yourself. Everything here is free and needs no account. Some of this material is upsetting; take breaks, and skip any task you would rather not do.", tasks:[
@@ -228,43 +228,43 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l1-x3", after:1, type:"number", q:"UCDP reported about 244,600 deaths in organized violence in 2025, of which about 76,500 were from one-sided violence (deliberate killing of civilians). What percentage of all deaths in organized violence was one-sided? Round to a whole number.", answer:31, tol:1, unit:"%", why:"76,500 ÷ 244,600 = 0.313, and 0.313 × 100 ≈ 31%. Almost a third of the people killed in organized violence in 2025 were civilians deliberately targeted.", wrongs:[
-      {v:69, tol:1, why:"That is the share that was **not** one-sided: 100 − 31. Divide the one-sided deaths by the total."},
-      {v:320, tol:5, why:"That divides the wrong way round (244,600 ÷ 76,500 ≈ 3.2, then × 100). The part goes on top: 76,500 ÷ 244,600."},
+    {id:"e2u24-l1-x3", after:1, type:"number", q:"UCDP reported about 244,600 deaths in organized violence in 2025, of which about 76,500 were from one-sided violence (deliberate killing of civilians). What percentage of all deaths in organized violence was one-sided? Round to a whole number.", answer:31, tol:1, unit:"%", why:"76,500 ÷ 244,600 = 0.313, and 0.313 × 100 ≈ 31%. Almost a third of the people killed in organized violence in 2025 were civilians who were deliberately targeted.", wrongs:[
+      {v:69, tol:1, why:"69% is the share that was **not** one-sided (100 − 31). Divide the one-sided deaths by the total."},
+      {v:320, tol:5, why:"You divided the wrong way around (244,600 ÷ 76,500 ≈ 3.2, then × 100). The part goes on top: 76,500 ÷ 244,600."},
       {v:0.31, tol:0.02, why:"You divided correctly (0.31) but stopped one step early. Multiply by 100 to get a percentage: 0.313 × 100 ≈ 31."}
     ], hint2:"Percentage = part ÷ whole × 100."},
-    {id:"e2u24-l6-x1", after:2, type:"number", q:"An imaginary country of 20 million people had 3,000 deaths in organized violence in one year. What was the rate per 100,000 people?", answer:15, tol:0.1, unit:"per 100,000", why:"3,000 ÷ 20,000,000 = 0.00015, and 0.00015 × 100,000 = 15. Fifteen people in every 100,000 died in organized violence that year.", wrongs:[
-      {v:0.00015, tol:0.00001, why:"You divided correctly but stopped early. Multiply by 100,000 to get the rate per 100,000."},
-      {v:0.015, tol:0.001, why:"That multiplies by 100, which gives a percentage. A rate per 100,000 multiplies by 100,000."},
-      {v:6667, tol:5, why:"That divides the population by the deaths. Put the deaths on top: 3,000 ÷ 20,000,000 × 100,000."}
+    {id:"e2u24-l6-x1", after:2, type:"number", q:"An imaginary country of 20 million people had 3,000 deaths in organized violence in one year. What was the rate per 100,000 people?", answer:15, tol:0.1, unit:"per 100,000", why:"3,000 ÷ 20,000,000 = 0.00015, and 0.00015 × 100,000 = 15. This means that 15 people in every 100,000 died in organized violence that year.", wrongs:[
+      {v:0.00015, tol:0.00001, why:"You divided correctly but stopped early. Multiply by 100,000 to get the rate per 100,000 people."},
+      {v:0.015, tol:0.001, why:"You multiplied by 100, which gives a percentage. For a rate per 100,000, multiply by 100,000."},
+      {v:6667, tol:5, why:"You divided the population by the deaths. Put the deaths on top: 3,000 ÷ 20,000,000 × 100,000."}
     ], hint2:"Rate = deaths ÷ population × 100,000."},
     {id:"e2u24-l1-x4", after:3, type:"spot", q:"A blog post about conflict data. Tap the claims that misread or overstate the numbers.", ask:"misreads or overstates the data", parts:[
       "According to UCDP’s June 2026 release, ",
-      {t:"there were 65 state-based armed conflicts in 2025, a record", flag:false, why:"This matches what UCDP reported, with the source and year. It is fine."},
+      {t:"there were 65 state-based armed conflicts in 2025, a record", flag:false, why:"This sentence matches what UCDP reported, and it gives the year, so you don’t need to flag it."},
       ". ",
       {t:"This proves the world has never been more violent", flag:true, why:"A record **count** of conflicts isn’t a record level of violence. UCDP itself called 2025 the second-deadliest year since 1994, and death rates per person were far higher in the world wars."},
       ". ",
-      {t:"Eight were between states", flag:false, why:"This matches UCDP’s figure for interstate conflicts in 2025."},
+      {t:"Eight were between states", flag:false, why:"UCDP did record eight interstate conflicts in 2025, so this number is right."},
       ", and ",
-      {t:"all 65 are wars, each with 1,000 or more deaths", flag:true, why:"Wrong: UCDP classified 13 of the 65 as wars. The rest passed the 25-death threshold for armed conflict without reaching 1,000 battle deaths."},
+      {t:"all 65 are wars, each with 1,000 or more deaths", flag:true, why:"UCDP classified only 13 of the 65 conflicts as wars. The rest passed the 25-death threshold for armed conflict without reaching 1,000 battle deaths."},
       ". ",
-      {t:"The figures include deaths from war-caused hunger and disease", flag:true, why:"UCDP counts deaths caused directly by violence. Indirect deaths from hunger, disease and destroyed services are not in these numbers."},
+      {t:"The figures include deaths from war-caused hunger and disease", flag:true, why:"UCDP counts deaths caused directly by violence. Indirect deaths from hunger, disease and destroyed services aren’t in these numbers."},
       ". ",
-      {t:"UCDP gives best estimates, with low and high figures", flag:false, why:"True. Because counting deaths in war zones is hard, UCDP gives a range around its best estimate."},
+      {t:"UCDP gives best estimates, with low and high figures", flag:false, why:"Counting deaths in war zones is hard, so UCDP does give a range around its best estimate."},
       "."
     ]},
     {id:"e2u24-l6-x2", after:3, type:"mcq", q:"Suppose UCDP’s 2025 release gives 2,100 deaths for one conflict in 2024. Its 2026 release gives 2,400 for the same conflict and year. What is the most likely reason?", options:[
-      {t:"UCDP revised the earlier year as better information arrived", ok:true, why:"Right. UCDP updates earlier years when new sources appear. That is why you always cite the release as well as the year."},
-      {t:"One of the two figures must be a typing mistake", why:"Changes like this are normal and expected. Conflict data are revised as information improves."},
-      {t:"The 2026 release counts indirect deaths from hunger and disease", why:"UCDP counts direct deaths from violence in every release. The change comes from revision, not a new definition."},
-      {t:"The conflict became a war between the two releases", why:"Both figures are above 1,000, so it was a war in 2024 either way. The difference is a revised estimate."}
+      {t:"UCDP revised the earlier year as better information arrived", ok:true, why:"UCDP updates earlier years when new sources appear, so the same year can have different figures. Always cite the release as well as the year."},
+      {t:"One of the two figures must be a typing mistake", why:"Changes like this are normal. Researchers revise conflict data as their information improves."},
+      {t:"The 2026 release counts indirect deaths from hunger and disease", why:"UCDP counts direct deaths from violence in every release, so the definition hasn’t changed between these two."},
+      {t:"The conflict became a war between the two releases", why:"Both figures are above 1,000, so UCDP would count 2024 as a war either way. Something else explains the different numbers."}
     ]},
     {id:"e2u24-l1-x7", after:3, type:"explain", q:"A headline reads: ‘Conflicts hit record high: the world has never been more violent.’ Explain why the first half can be true while the second half doesn’t follow.", size:"3–5 sentences", model:"The first half can be true: UCDP counted 65 state-based armed conflicts in 2025, the highest number since its records began in 1946. But a count of conflicts is not a measure of violence. Many conflicts may be small, just over the 25-death threshold, and a year with fewer conflicts can still be deadlier. By deaths, UCDP called 2025 the second-deadliest year since 1994, not a record. Rates matter too: the world’s population is more than three times larger than in 1950, and rates per person were far higher in the world wars.", points:["Says the record count of conflicts can be true", "Explains that counting conflicts is not the same as counting deaths", "Uses the death figures to show 2025 was not the most violent", "Mentions rates per person or the larger population"]},
     {id:"e2u24-l1-x5", after:4, type:"mcq", q:"A classmate says: “Pinker showed war is declining, so the debate is over.” Which reply describes the debate most fairly?", options:[
-      {t:"It is about method: critics found no clear fall in how often wars start.", ok:true, why:"Yes. Critics such as Braumoeller made this point, and rare huge wars make short trends hard to read. Both sides use real data. They disagree about what to measure. They also disagree about how much a few calm decades can tell us about the risk of rare, very large wars."},
-      {t:"Pinker was simply wrong; war deaths have risen steadily every decade since 1945.", why:"That overstates the critics. Deaths relative to population were far lower after 1945 than in the world wars; the dispute is about what this means and whether it will last."},
-      {t:"The debate is over because the UCDP 2025 figures settled it.", why:"One year of data can’t settle a long-run debate in either direction. A single high year doesn’t show a trend has reversed, and calm years don’t prove it has ended."},
-      {t:"Nobody disputes that great-power war has become impossible.", why:"Many scholars dispute it. Gaddis’s “long peace” describes the absence of great-power war since 1945, not proof that it cannot happen."}
+      {t:"It is about method: critics found no clear fall in how often wars start.", ok:true, why:"Critics such as Braumoeller made this point. Both sides use real data, but they disagree about what to measure. They also disagree about how much a few calm decades can tell us about the risk of very large wars, because these wars are so rare that short trends are hard to read."},
+      {t:"Pinker was simply wrong; war deaths have risen steadily every decade since 1945.", why:"This reply goes further than the critics do. Deaths relative to population were far lower after 1945 than in the world wars. The dispute is about what this means and whether it will last."},
+      {t:"The debate is over because the UCDP 2025 figures settled it.", why:"One year of data can’t settle a debate about long-term trends. A single high year doesn’t show that a trend has reversed, and a few calm years don’t prove that war is declining."},
+      {t:"Nobody disputes that great-power war has become impossible.", why:"Many scholars dispute it. Gaddis’s “long peace” describes the absence of great-power war since 1945. It doesn’t prove that such a war can’t happen."}
     ]}
    ],
    apply:{intro:"Practice reading conflict numbers on real sources. You can stop after any task and come back later.", tasks:[
@@ -355,37 +355,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l7-x1", after:0, type:"sort", q:"Does each question belong to jus ad bellum or jus in bello?", buckets:["Jus ad bellum","Jus in bello"], items:[
-      {t:"Did the state act in self-defense under Article 51?", b:0, why:"Whether force was allowed at all is jus ad bellum."},
-      {t:"Were prisoners of war given food and medical care?", b:1, why:"How enemy fighters who are captured are treated is a rule of conduct: jus in bello."},
-      {t:"Did the Security Council authorize the operation?", b:0, why:"Authorization concerns the right to use force: jus ad bellum."},
-      {t:"Did the army warn civilians before the attack?", b:1, why:"Warnings are a precaution in the conduct of fighting: jus in bello."},
-      {t:"Was the invasion a breach of the UN Charter’s ban on force?", b:0, why:"The ban on force in Article 2(4) is the core of jus ad bellum."},
-      {t:"Did the attack target a hospital?", b:1, why:"Who and what may be attacked is the rule of distinction: jus in bello."}
+      {t:"Did the state act in self-defense under Article 51?", b:0, why:"Self-defense under Article 51 is about whether the state was allowed to use force at all, so the question belongs to jus ad bellum."},
+      {t:"Were prisoners of war given food and medical care?", b:1, why:"The treatment of captured fighters is part of how a war is conducted, so this is a jus in bello question."},
+      {t:"Did the Security Council authorize the operation?", b:0, why:"The Security Council’s authorization is about the right to use force, so this question belongs to jus ad bellum."},
+      {t:"Did the army warn civilians before the attack?", b:1, why:"A warning is a precaution that an army takes while it’s fighting, so this is a jus in bello question."},
+      {t:"Was the invasion a breach of the UN Charter’s ban on force?", b:0, why:"Article 2(4) of the UN Charter bans the use of force, and this ban is the core of jus ad bellum."},
+      {t:"Did the attack target a hospital?", b:1, why:"The rule of distinction says who and what may be attacked. It’s one of the rules for fighting, so this is jus in bello."}
     ]},
     {id:"e2u24-l1-x6", after:1, type:"match", q:"Match each rule of the law of armed conflict to what it requires.", pairs:[
-      ["Jus ad bellum","Rules on when a state may use force at all","Jus ad bellum (“right to war”) governs resort to force, mainly through the UN Charter."],
-      ["Jus in bello","Rules on how fighting must be conducted, by every side","Jus in bello (“law in war”) applies to everyone in a conflict, whoever started it."],
-      ["Distinction","Attack only combatants and military targets, never civilians as such","Distinction separates combatants from civilians."],
-      ["Proportionality","Expected harm to civilians must not be excessive compared with the military advantage expected","Proportionality weighs expected civilian harm against the expected military gain."],
-      ["Precaution","Take feasible steps to spare civilians, such as giving warnings","Precaution means doing what is practically possible to avoid or reduce civilian harm."]
+      ["Jus ad bellum","Rules on when a state may use force at all","Jus ad bellum means “right to war”. It covers the decision to use force, mainly through the UN Charter."],
+      ["Jus in bello","Rules on how fighting must be conducted, by every side","Jus in bello means “law in war”. It applies to everyone in a conflict, whoever started it."],
+      ["Distinction","Attack only combatants and military targets, never civilians as such","An army has to tell combatants and civilians apart. It may attack only combatants and military targets."],
+      ["Proportionality","Expected harm to civilians must not be excessive compared with the military advantage expected","Commanders have to weigh the harm they expect to civilians against the military gain they expect."],
+      ["Precaution","Take feasible steps to spare civilians, such as giving warnings","An army has to do what is practically possible to avoid or reduce harm to civilians."]
     ]},
     {id:"e2u24-l7-x2", after:1, type:"mcq", q:"An army strikes an enemy ammunition depot at night, after warning nearby residents. Two civilians who stayed nearby are killed. Investigators find that the military gain was large and the expected civilian harm was small. What does humanitarian law say?", options:[
-      {t:"It may be lawful: civilian harm is not banned if it is not excessive", ok:true, why:"Right. Civilian harm near a lawful target is not banned if it is not excessive. The depot is a military target, precautions were taken, and the harm was not excessive compared with the gain. The deaths are still a tragedy, but the law may not have been broken."},
+      {t:"It may be lawful: civilian harm is not banned if it is not excessive", ok:true, why:"The depot is a military target, the army took precautions, and the harm wasn’t excessive compared with the gain. The two deaths are still a tragedy, but the law may not have been broken."},
       {t:"It is a war crime, because civilians died", why:"The law forbids attacking civilians and causing excessive harm. It doesn’t treat every civilian death as a crime."},
       {t:"The law doesn’t apply at night", why:"Humanitarian law applies at all times during an armed conflict."},
-      {t:"Only the question of which side started the war matters, not how the attack was done", why:"Who started the war is a jus ad bellum question. The conduct of this attack is judged by jus in bello, whoever started it."}
+      {t:"Only the question of which side started the war matters, not how the attack was done", why:"Who started the war is a jus ad bellum question. This attack is judged by jus in bello, whoever started the war."}
     ]},
     {id:"e2u24-l7-x3", after:2, type:"mcq", q:"Which statement describes the “new wars” debate fairly?", options:[
-      {t:"Kaldor saw new aims, methods and funding; Kalyvas said most features are old.", ok:true, why:"Yes. Kaldor argued that many wars after the Cold War were new in these ways. Kalyvas replied that better reporting made old features look new. It names both sides and the core of each argument."},
+      {t:"Kaldor saw new aims, methods and funding; Kalyvas said most features are old.", ok:true, why:"This statement names both sides and the main point of each. Kaldor argued that many wars after the Cold War were new in their aims, methods and funding. Kalyvas replied that better reporting made old features look new."},
       {t:"Everyone now agrees that wars after 1990 are a completely new type, so the debate is over.", why:"Kalyvas and others disputed this. The debate is still open."},
-      {t:"Kaldor argued that wars no longer harm civilians.", why:"The opposite: she argued that new wars are fought mostly against civilians."},
-      {t:"Kalyvas argued that civil wars never target civilians.", why:"He argued that civilians suffered in older civil wars too, which is why he doubted that the pattern was new."}
+      {t:"Kaldor argued that wars no longer harm civilians.", why:"Kaldor argued the opposite. She said that new wars are fought mostly against civilians."},
+      {t:"Kalyvas argued that civil wars never target civilians.", why:"Kalyvas argued that civilians suffered in older civil wars too. For this reason, he doubted that the pattern was new."}
     ]},
     {id:"e2u24-l7-x4", after:3, type:"mcq", q:"Which argument is made by states that oppose a new treaty on lethal autonomous weapons?", options:[
-      {t:"Existing law already covers these weapons, and new limits could block useful technology", ok:true, why:"Right. That is the main argument of several major military powers in the talks."},
+      {t:"Existing law already covers these weapons, and new limits could block useful technology", ok:true, why:"Several major military powers have used this as their main argument in the talks."},
       {t:"Humanitarian law doesn’t apply to any weapon invented after 1977", why:"The law applies to all weapons, old and new. Article 36 of Additional Protocol I even asks states to review new ones."},
-      {t:"A human must keep meaningful control over every decision to kill", why:"That is the argument of states and groups that **want** a new treaty."},
-      {t:"The CCW adopted a binding ban in November 2026, so no more talks are needed", why:"In November 2026 states agreed only to keep working on an instrument for two more years. There was no binding treaty."}
+      {t:"A human must keep meaningful control over every decision to kill", why:"States and groups that **want** a new treaty make this argument."},
+      {t:"The CCW adopted a binding ban in November 2026, so no more talks are needed", why:"In November 2026, states agreed only to keep working on an instrument for two more years. They didn’t adopt a binding treaty."}
     ]}
    ],
    apply:{intro:"Look at the rules of war in their own words, and at how they are applied to new weapons. Some of this material is upsetting; skip any task you would rather not do.", tasks:[
@@ -495,46 +495,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l2-x1", after:3, type:"sort", q:"At which level of analysis does each explanation of a war work?", buckets:["Individual","State","International system"], items:[
-      {t:"The prime minister’s deep personal distrust of the rival leader made her dismiss every peace offer.", b:0, why:"This focuses on one leader’s personal beliefs and feelings, the first level."},
-      {t:"Under military rule, no parliament or free press could stop the generals from attacking.", b:1, why:"How a country is governed and who can check its decisions is a second-level, state explanation."},
-      {t:"The challenger’s economy had nearly caught up with the leading power’s, and each feared the other.", b:2, why:"A shift in how power is spread between states is a system-level explanation."},
-      {t:"Against all advice, the defense minister was sure the enemy would collapse in a week.", b:0, why:"One person’s misperception is a classic individual-level explanation (Jervis)."},
-      {t:"With no world government, each side’s arms build-up looked like a threat to the other.", b:2, why:"Anarchy and the security dilemma are features of the whole system."},
-      {t:"A powerful nationalist movement made any compromise over the border look like treason.", b:1, why:"Domestic politics and national identity inside the state shape what leaders can accept. This is the second level."}
+      {t:"The prime minister’s deep personal distrust of the rival leader made her dismiss every peace offer.", b:0, why:"The explanation is about one leader’s personal beliefs and feelings, so it works at the first level."},
+      {t:"Under military rule, no parliament or free press could stop the generals from attacking.", b:1, why:"The way a country is governed, and who can check its leaders, belongs to the second level, the state."},
+      {t:"The challenger’s economy had nearly caught up with the leading power’s, and each feared the other.", b:2, why:"Here power is shifting between two states, so the explanation works at the level of the whole system."},
+      {t:"Against all advice, the defense minister was sure the enemy would collapse in a week.", b:0, why:"One person misjudged the enemy. Jervis is known for individual-level explanations like this one."},
+      {t:"With no world government, each side’s arms build-up looked like a threat to the other.", b:2, why:"Having no world government (anarchy) and the security dilemma are both features of the whole system."},
+      {t:"A powerful nationalist movement made any compromise over the border look like treason.", b:1, why:"A movement inside the country limits what its leaders can accept. Domestic politics and national identity belong to the second level."}
     ]},
     {id:"e2u24-l2-x9", after:3, type:"mcq", q:"Why do critics say the system level struggles to explain why a particular war started?", options:[
-      {t:"The system changes slowly, so it can’t easily explain the timing of one war", ok:true, why:"Right. A shift in power can take decades. It explains pressure, but not why war began in one month rather than another."},
-      {t:"The system level only looks at one leader’s personality", why:"That describes the individual level. The system level looks at the structure all states share."},
-      {t:"There is no anarchy in the international system", why:"Anarchy, meaning no world government, is the starting point of system-level explanations."},
-      {t:"Every shift in power has ended in war, so there is nothing to explain", why:"Most shifts in power have not ended in war between great powers. That is part of the critique."}
+      {t:"The system changes slowly, so it can’t easily explain the timing of one war", ok:true, why:"A shift in power can take decades. It can explain why tension grew, but not why war began in one month rather than another."},
+      {t:"The system level only looks at one leader’s personality", why:"The individual level looks at a leader’s personality. The system level looks at the structure that all states share."},
+      {t:"There is no anarchy in the international system", why:"System-level explanations start from anarchy, which means that there is no world government."},
+      {t:"Every shift in power has ended in war, so there is nothing to explain", why:"Most shifts in power haven’t ended in war between great powers, and critics use this as part of their argument."}
     ]},
     {id:"e2u24-l2-x2", after:4, type:"order", q:"Put the July Crisis of 1914 in order, from the spark to the widening war.", items:[
       {t:"June 28: Archduke Franz Ferdinand is assassinated in Sarajevo", why:"The assassination was the spark that started the crisis."},
-      {t:"July 23: Austria-Hungary sends Serbia an ultimatum", why:"After weeks of consultation, including German backing, Vienna made demands it expected Serbia to reject."},
-      {t:"July 28: Austria-Hungary declares war on Serbia", why:"Austria-Hungary judged Serbia’s reply inadequate and declared war."},
-      {t:"July 30: Russia orders general mobilization", why:"Russia, Serbia’s protector, mobilized its army, which triggered Germany’s war plans."},
-      {t:"August 1: Germany declares war on Russia", why:"Germany responded to Russian mobilization. It declared war on France two days later."},
-      {t:"August 4: Britain declares war after Germany invades Belgium", why:"Germany’s plan meant attacking France through neutral Belgium, which brought Britain in."}
+      {t:"July 23: Austria-Hungary sends Serbia an ultimatum", why:"Austria-Hungary spent weeks consulting and got Germany’s backing. Then Vienna made demands that it expected Serbia to reject."},
+      {t:"July 28: Austria-Hungary declares war on Serbia", why:"Austria-Hungary decided that Serbia’s reply wasn’t good enough and declared war."},
+      {t:"July 30: Russia orders general mobilization", why:"Russia saw itself as Serbia’s protector and mobilized its army, and this triggered Germany’s war plans."},
+      {t:"August 1: Germany declares war on Russia", why:"Germany was responding to Russia’s mobilization. Two days later, it declared war on France too."},
+      {t:"August 4: Britain declares war after Germany invades Belgium", why:"Germany planned to attack France by going through neutral Belgium, and this brought Britain into the war."}
     ]},
     {id:"e2u24-l2-x5", after:4, type:"spot", q:"An opinion column about the First World War. Tap the claims that oversimplify or go beyond the evidence.", ask:"oversimplifies or overreaches", parts:[
       "The First World War began after ",
-      {t:"Archduke Franz Ferdinand was assassinated in Sarajevo on June 28, 1914", flag:false, why:"This is accurate: it was the immediate cause."},
+      {t:"Archduke Franz Ferdinand was assassinated in Sarajevo on June 28, 1914", flag:false, why:"The place and date are right, and the assassination was the immediate cause of the war."},
       ". ",
-      {t:"The assassination was the only real cause of the war", flag:true, why:"This confuses the spark with the fuel. Alliances, war plans, rivalry and misjudgments all mattered."},
+      {t:"The assassination was the only real cause of the war", flag:true, why:"The assassination was only the spark. Alliances, war plans, rivalry and misjudgments had already made a big war possible."},
       ". Europe was split into ",
-      {t:"two alliance blocs", flag:false, why:"Accurate: the Triple Alliance and the Triple Entente."},
+      {t:"two alliance blocs", flag:false, why:"There were two blocs, the Triple Alliance and the Triple Entente, so this is accurate."},
       ", and ",
-      {t:"one man, the Kaiser, decided everything", flag:true, why:"An explanation based on one person ignores the other governments, the military plans and the system-level pressures. Historians still debate how much each capital was responsible."},
+      {t:"one man, the Kaiser, decided everything", flag:true, why:"An explanation based on one person ignores the other governments, the military plans and the pressures of the system. Historians still debate how much each capital was responsible."},
       ". ",
-      {t:"Historians have long debated how to share out responsibility", flag:false, why:"True: from Fischer in the 1960s to Clark in 2012, the debate continues."},
+      {t:"Historians have long debated how to share out responsibility", flag:false, why:"Historians have argued about this for a long time, from Fischer in the 1960s to Clark in 2012, and they still do."},
       ". ",
-      {t:"Because this is how wars always start, any rising power today will certainly go to war", flag:true, why:"One case can’t show what always happens, and most power shifts haven’t ended in great-power war. Even Allison found war in 12 of his 16 cases, not all."},
+      {t:"Because this is how wars always start, any rising power today will certainly go to war", flag:true, why:"One case can’t show what always happens, and most power shifts haven’t ended in great-power war. Even Allison found war in 12 of his 16 cases, not in all of them."},
       "."
     ]},
     {id:"e2u24-l2-x8", after:5, type:"match", q:"Match each fact about the 1982 Falklands (Malvinas) War to its level of analysis.", pairs:[
-      ["Argentina’s leaders expected that Britain would not fight","Individual","A leader’s belief about a rival, and a misjudgment, is a first-level explanation."],
-      ["Argentina’s military government faced an economic crisis and protests","State","Trouble at home, and the diversion idea, belong to the second level."],
-      ["British signals were read abroad as a lack of commitment, and no outside power could make a deal stick","International system","Signals between states and the lack of an authority above them are third-level factors."]
+      ["Argentina’s leaders expected that Britain would not fight","Individual","Argentina’s leaders misjudged what their rival would do. A leader’s mistaken belief is a first-level explanation."],
+      ["Argentina’s military government faced an economic crisis and protests","State","Economic crisis and protests are trouble inside the country. The idea that leaders start a war to divert attention from such trouble also belongs to the second level."],
+      ["British signals were read abroad as a lack of commitment, and no outside power could make a deal stick","International system","This fact is about signals between states and about having no authority above them, so it belongs to the third level."]
     ]}
    ],
    apply:{intro:"Use the three levels on a real war and on two accounts of it.", tasks:[
@@ -615,31 +615,31 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u24-l8-x1", after:0, type:"number", q:"In an imaginary dispute, State A expects to win 55% of a territory by war. War would cost each side the equivalent of 8%. What is the lowest share A should accept in a deal?", answer:47, tol:0, unit:"%", why:"A’s value of war is its expected share minus its cost: 55 − 8 = 47. Any deal that gives A 47% or more is at least as good for A as fighting.", wrongs:[
-      {v:63, why:"You added the cost. War costs A something, so A’s value of fighting is lower than 55%: subtract the 8."},
-      {v:55, why:"That is what A expects from war before costs. Because war is costly, A should accept a little less: 55 − 8."},
-      {v:37, why:"That is B’s value of war (45 − 8). The question asks about A."}
+    {id:"e2u24-l8-x1", after:0, type:"number", q:"In an imaginary dispute, State A expects to win 55% of a territory by war. War would cost each side the equivalent of 8%. What is the lowest share A should accept in a deal?", answer:47, tol:0, unit:"%", why:"To find A’s value of war, take its expected share and subtract its cost: 55 − 8 = 47. Any deal that gives A 47% or more is at least as good for A as fighting.", wrongs:[
+      {v:63, why:"You added the cost. War costs A something, so fighting is worth less than 55% to A. Subtract the 8."},
+      {v:55, why:"A expects 55% from war before its costs. Because war is costly, A should accept a little less: 55 − 8."},
+      {v:37, why:"You found B’s value of war (45 − 8). The question asks about A."}
     ], hint2:"A’s value of war = what A expects to win − what war costs A."},
     {id:"e2u24-l2-x3", after:1, type:"mcq", q:"According to the bargaining model, why might two rational governments fight even though war is costly for both? Choose all that apply.", options:[
-      {t:"Each knows things about its own strength that the other doesn’t, and has reasons to bluff", ok:true, why:"Private information, plus incentives to misrepresent it, is the first of Fearon’s explanations."},
-      {t:"One side fears the other will break any deal once it becomes stronger", ok:true, why:"That is a commitment problem, the second explanation."},
-      {t:"The issue is treated as impossible to divide, like a sacred site", ok:true, why:"Indivisible issues are the third explanation, though Fearon thought them rarer."},
-      {t:"War is usually cheaper than any negotiated deal", why:"The model starts from the opposite: war is costly, which is exactly why a deal both prefer should exist."},
-      {t:"Leaders who start wars are always irrational", why:"The point of the model is that war can happen even between rational actors. It doesn’t rely on madness."}
+      {t:"Each knows things about its own strength that the other doesn’t, and has reasons to bluff", ok:true, why:"Each side has private information about its own strength and a reason to misrepresent it. This is the first of Fearon’s explanations."},
+      {t:"One side fears the other will break any deal once it becomes stronger", ok:true, why:"When one side can’t trust the other to keep a deal later, there’s a commitment problem. It’s Fearon’s second explanation."},
+      {t:"The issue is treated as impossible to divide, like a sacred site", ok:true, why:"Indivisible issues are Fearon’s third explanation, though he thought they were rarer."},
+      {t:"War is usually cheaper than any negotiated deal", why:"The model starts from the opposite idea. War is costly, so there should be a deal that both sides prefer to fighting."},
+      {t:"Leaders who start wars are always irrational", why:"The model shows that war can happen even between rational governments, so it doesn’t need irrational leaders."}
     ]},
     {id:"e2u24-l2-x7", after:1, type:"explain", q:"Two states dispute an island. Both know that a war would be very costly and could roughly guess who would win. Explain, using Fearon’s bargaining model, why they might still go to war.", size:"4–5 sentences", model:"James Fearon started from the fact that war destroys lives and wealth, so in theory both sides should prefer a deal that reflects the likely result. He identified reasons why they fail to find one. Private information: each side knows its own strength and resolve better than its rival does, and has reasons to bluff, so they can misjudge each other. Commitment problems: a side may fear that a promise made today will be broken tomorrow, especially if power is shifting. And some issues, such as a sacred site, are treated as indivisible. The model doesn’t assume leaders are mad or evil.", points:["Explains that war’s costs mean a deal should exist in theory", "Explains private information and bluffing", "Explains commitment problems", "Notes that the model treats leaders as rational, or mentions indivisible issues"]},
     {id:"e2u24-l2-x4", after:2, type:"mcq", q:"After years of civil war, a peace deal asks rebels to hand in their weapons. Their leaders refuse, saying the government could simply arrest them once they are disarmed. Which idea best describes their worry?", options:[
-      {t:"A commitment problem", ok:true, why:"Yes. The government can’t credibly promise to keep the deal once the rebels have lost their power to resist. Outside guarantees, such as peacekeepers, are one solution."},
-      {t:"Groupthink", why:"Groupthink is about a decision-making group silencing doubts. The rebels’ fear here is about whether promises can be trusted."},
-      {t:"The democratic peace", why:"The democratic peace is about democracies rarely fighting each other. It doesn’t describe this situation."},
-      {t:"Diversionary war", why:"Diversionary war is when leaders start foreign conflicts to distract from trouble at home. Nothing here involves distraction."}
+      {t:"A commitment problem", ok:true, why:"Once the rebels have given up their weapons, they can’t defend themselves, so the government’s promise isn’t credible. Outside guarantees, such as peacekeepers, are one solution."},
+      {t:"Groupthink", why:"Groupthink happens when a decision-making group silences doubts. These rebels are worried about whether they can trust a promise."},
+      {t:"The democratic peace", why:"The democratic peace is the idea that democracies rarely fight each other. It doesn’t describe this situation."},
+      {t:"Diversionary war", why:"In a diversionary war, leaders start a foreign conflict to distract people from trouble at home. The rebels here aren’t worried about that."}
     ]},
     {id:"e2u24-l2-x6", after:4, type:"match", q:"Match each thinker to the explanation of war they are known for.", pairs:[
-      ["Thucydides","Fear caused by a rival’s growing power","He explained the Peloponnesian War by Athens’ rise and the fear it caused in Sparta."],
-      ["Robert Jervis","Leaders’ misperceptions of each other","His 1976 book showed how leaders misread rivals’ intentions."],
-      ["James Fearon","Bargaining failures: private information, commitment problems, indivisible issues","His 1995 article asked why rational states fail to find a deal."],
-      ["Paul Collier and Anke Hoeffler","Rebellion where it is feasible and can pay for itself","Their work stressed opportunity factors such as lootable resources."],
-      ["A. F. K. Organski","Power transition: war when a challenger nears the leading power","He set out power transition theory in 1958."]
+      ["Thucydides","Fear caused by a rival’s growing power","Thucydides explained the Peloponnesian War by the rise of Athens and the fear it caused in Sparta."],
+      ["Robert Jervis","Leaders’ misperceptions of each other","Jervis’s 1976 book showed how leaders misread their rivals’ intentions."],
+      ["James Fearon","Bargaining failures: private information, commitment problems, indivisible issues","In a 1995 article, Fearon asked why rational states fail to find a deal."],
+      ["Paul Collier and Anke Hoeffler","Rebellion where it is feasible and can pay for itself","Collier and Hoeffler stressed what gives rebels an opportunity, such as resources that they can loot."],
+      ["A. F. K. Organski","Power transition: war when a challenger nears the leading power","Organski set out power transition theory in 1958."]
     ]}
    ],
    apply:{intro:"Try this lesson’s ideas on an everyday dispute and on a real civil war.", tasks:[
@@ -734,34 +734,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l3-x9", after:0, type:"sort", q:"Is each imaginary threat deterrence or compellence?", buckets:["Deterrence","Compellence"], items:[
-      {t:"“If your army crosses the border, we will strike back.”", b:0, why:"It tries to prevent an action that hasn’t happened: deterrence."},
-      {t:"“Release our sailors by Monday, or we will blockade your ports.”", b:1, why:"It tries to make the other side stop or undo something: compellence."},
-      {t:"“Any attack on our ally will be treated as an attack on us.”", b:0, why:"An alliance promise tries to prevent an attack: deterrence."},
-      {t:"“Withdraw your troops from the island, or face sanctions.”", b:1, why:"It demands that the other side reverse an action already taken: compellence."}
+      {t:"“If your army crosses the border, we will strike back.”", b:0, why:"The army hasn’t crossed the border yet, and the threat tries to keep it that way. Preventing an action is deterrence."},
+      {t:"“Release our sailors by Monday, or we will blockade your ports.”", b:1, why:"The other side already holds the sailors, and the threat tries to make it release them. Making someone stop or undo something is compellence."},
+      {t:"“Any attack on our ally will be treated as an attack on us.”", b:0, why:"With this promise, an alliance tries to prevent an attack that hasn’t happened, so it’s deterrence."},
+      {t:"“Withdraw your troops from the island, or face sanctions.”", b:1, why:"The troops are already on the island, and the threat demands that they leave. Making someone reverse an action is compellence."}
     ]},
     {id:"e2u24-l3-x2", after:0, type:"mcq", q:"Country A warns Country B: “If you attack our ally, we will respond with force.” Which change would most weaken this deterrent threat?", options:[
-      {t:"Country A’s leaders say in public that they would never actually risk war for that ally", ok:true, why:"Right. Deterrence needs credibility. If B believes A won’t carry out the threat, the threat deters nothing, however strong A’s forces are."},
-      {t:"Country A repeats the warning in a televised speech", why:"Repeating the threat publicly usually makes communication and credibility stronger. Backing down would then be embarrassing."},
-      {t:"Country A stations some troops in the ally’s territory", why:"Troops on the ground are a classic way to make a threat more credible: an attack would hit A’s own forces too."},
-      {t:"Country B learns exactly how strong Country A’s armed forces are", why:"If A is strong, B knowing this supports deterrence, because capability has been communicated."}
+      {t:"Country A’s leaders say in public that they would never actually risk war for that ally", ok:true, why:"Deterrence needs credibility. If B believes that A won’t carry out the threat, the threat won’t deter B, however strong A’s forces are."},
+      {t:"Country A repeats the warning in a televised speech", why:"Repeating the threat in public usually strengthens communication and credibility, because backing down would then be embarrassing."},
+      {t:"Country A stations some troops in the ally’s territory", why:"Placing troops there is a classic way to make a threat more credible, because an attack on the ally would hit A’s own forces too."},
+      {t:"Country B learns exactly how strong Country A’s armed forces are", why:"If A is strong, it helps deterrence when B knows this, because A has communicated its capability."}
     ]},
     {id:"e2u24-l3-x3", after:3, type:"match", q:"Match each agreement to what it does.", pairs:[
-      ["Non-Proliferation Treaty (1968)","A bargain: no new nuclear-armed states, disarmament talks, peaceful nuclear use for all","The NPT’s three pillars."],
-      ["Partial Test Ban Treaty (1963)","Bans nuclear tests in the atmosphere, in space and under water","It was one of the first arms control steps after the Cuban Missile Crisis."],
-      ["INF Treaty (1987)","Removed a class of US and Soviet ground-launched missiles","It ended in 2019 after the US withdrew."],
-      ["Treaty of Tlatelolco (1967)","Makes Latin America and the Caribbean a nuclear-weapon-free zone","It created the first such zone in a populated region."],
-      ["Treaty on the Prohibition of Nuclear Weapons (2017)","Bans nuclear weapons outright for its parties","None of the nine nuclear-armed states has joined it."]
+      ["Non-Proliferation Treaty (1968)","A bargain: no new nuclear-armed states, disarmament talks, peaceful nuclear use for all","These three parts of the bargain are called the three pillars of the NPT."],
+      ["Partial Test Ban Treaty (1963)","Bans nuclear tests in the atmosphere, in space and under water","The Partial Test Ban Treaty was one of the first arms control steps after the Cuban Missile Crisis."],
+      ["INF Treaty (1987)","Removed a class of US and Soviet ground-launched missiles","The INF Treaty ended in 2019 after the US withdrew."],
+      ["Treaty of Tlatelolco (1967)","Makes Latin America and the Caribbean a nuclear-weapon-free zone","The Treaty of Tlatelolco created the first such zone in a region where people live."],
+      ["Treaty on the Prohibition of Nuclear Weapons (2017)","Bans nuclear weapons outright for its parties","None of the nine nuclear-armed states has joined this treaty."]
     ]},
-    {id:"e2u24-l3-x6", after:4, type:"number", q:"SIPRI estimated that in January 2026 there were about 12,187 nuclear warheads in the world. About 9,745 of them were in military stockpiles. The rest were retired and waiting to be taken apart. What percentage were in military stockpiles? Round to a whole number.", answer:80, tol:1, unit:"%", why:"9,745 ÷ 12,187 = 0.7996, and 0.7996 × 100 ≈ 80%. The other 20% or so were retired warheads awaiting dismantlement.", wrongs:[
-      {v:20, tol:1, why:"That is the share of retired warheads (100 − 80). The question asks about those in military stockpiles."},
-      {v:125, tol:2, why:"That divides the total by the stockpile (12,187 ÷ 9,745 ≈ 1.25). Put the part on top: 9,745 ÷ 12,187."},
-      {v:0.8, tol:0.02, why:"You divided correctly but didn’t multiply by 100 to turn 0.80 into a percentage."}
+    {id:"e2u24-l3-x6", after:4, type:"number", q:"SIPRI estimated that in January 2026 there were about 12,187 nuclear warheads in the world. About 9,745 of them were in military stockpiles. The rest were retired and waiting to be taken apart. What percentage were in military stockpiles? Round to a whole number.", answer:80, tol:1, unit:"%", why:"9,745 ÷ 12,187 = 0.7996, and 0.7996 × 100 ≈ 80%. The other 20% or so were retired warheads waiting to be taken apart.", wrongs:[
+      {v:20, tol:1, why:"20% is the share of retired warheads (100 − 80). The question asks about the warheads in military stockpiles."},
+      {v:125, tol:2, why:"You divided the total by the stockpile (12,187 ÷ 9,745 ≈ 1.25). Put the part on top: 9,745 ÷ 12,187."},
+      {v:0.8, tol:0.02, why:"You divided correctly, but you still need to multiply 0.80 by 100 to get a percentage."}
     ]},
     {id:"e2u24-l3-x8", after:4, type:"mcq", q:"One article says Russia and the United States hold “around 83%” of nuclear warheads. Another gives a higher share. Both cite SIPRI’s 2026 figures. What is the most likely explanation?", options:[
-      {t:"They use different bases: stockpiled warheads in one, all warheads in the other", ok:true, why:"Right. SIPRI’s 83% is a share of stockpiled warheads. The total includes retired warheads, which also mostly belong to the two states, so a share of the total comes out higher."},
-      {t:"One of the articles must have made up its number", why:"Both can be correct. A share depends on its base, so check what each one divides by."},
-      {t:"The two states built many new warheads in the short time between the two articles appearing", why:"Both use the same January 2026 figures. The difference comes from the base, not from new warheads."},
-      {t:"Percentages can’t be compared at all", why:"They can, when they share a base. That is why you check the base first."}
+      {t:"They use different bases: stockpiled warheads in one, all warheads in the other", ok:true, why:"SIPRI’s 83% is a share of stockpiled warheads. The total also includes retired warheads, and most of those belong to the two states too, so their share of the total comes out higher."},
+      {t:"One of the articles must have made up its number", why:"Both numbers can be correct. A share depends on its base, so check what each article divides by."},
+      {t:"The two states built many new warheads in the short time between the two articles appearing", why:"Both articles use the same January 2026 figures, so new warheads can’t explain the difference."},
+      {t:"Percentages can’t be compared at all", why:"You can compare percentages when they share a base, so always check the base first."}
     ]}
    ],
    apply:{intro:"Read nuclear agreements and numbers in their own words.", tasks:[
@@ -862,39 +862,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l3-x1", after:2, type:"sort", q:"Is each concern part of the traditional security agenda? Or is it a human security concern, added by the widened view?", buckets:["Traditional security","Human security"], items:[
-      {t:"A neighboring state moves tanks to the border.", b:0, why:"A military threat from another state to the state’s territory is the classic traditional concern."},
-      {t:"Drought wipes out a region’s harvest and families go hungry.", b:1, why:"Food security is a threat to people’s survival and livelihood. It belongs to the widened, human security agenda."},
-      {t:"A rival state tests a new long-range missile.", b:0, why:"A rival’s growing military capability is a traditional state security concern."},
-      {t:"Women in a city are afraid to walk home at night because of violence.", b:1, why:"Personal security, freedom from fear in daily life, is one of the UNDP’s seven human security areas."},
-      {t:"An epidemic overwhelms hospitals across a country.", b:1, why:"Health security, threats to people’s lives and wellbeing, is part of the human security agenda."},
-      {t:"Two alliances compete over a strategic strait.", b:0, why:"Competition between states and alliances over strategic territory is traditional security."}
+      {t:"A neighboring state moves tanks to the border.", b:0, why:"Another state is threatening the country’s territory with its military. The traditional security agenda is about threats like this."},
+      {t:"Drought wipes out a region’s harvest and families go hungry.", b:1, why:"Hunger threatens people’s survival and livelihoods. Food security belongs to the wider human security agenda."},
+      {t:"A rival state tests a new long-range missile.", b:0, why:"A rival state is building up its military capability, which is a traditional concern of state security."},
+      {t:"Women in a city are afraid to walk home at night because of violence.", b:1, why:"These women can’t live their daily lives free from fear. Personal security is one of the UNDP’s seven areas of human security."},
+      {t:"An epidemic overwhelms hospitals across a country.", b:1, why:"An epidemic threatens people’s lives and wellbeing. Health security is part of the human security agenda."},
+      {t:"Two alliances compete over a strategic strait.", b:0, why:"States and alliances are competing over an important piece of territory, which is a traditional security concern."}
     ]},
     {id:"e2u24-l9-x1", after:2, type:"mcq", q:"A critic says: “If hunger, unemployment and crime are all ‘security’, the word means nothing.” Which reply do supporters of human security give?", options:[
-      {t:"For most people, daily threats to life are hunger, disease and violence", ok:true, why:"Right. Invasion is a rarer threat. Supporters argue that security policy should follow what actually threatens people’s lives."},
-      {t:"Human security only covers military threats, so the critic has misunderstood it", why:"Human security covers far more than military threats. That breadth is exactly what the critic objects to."},
-      {t:"Human security has replaced state security everywhere", why:"It hasn’t. Human security exists alongside state security; it doesn’t replace it."},
-      {t:"The UN has never accepted the idea", why:"The UN General Assembly agreed on a common understanding of it in 2012 (resolution 66/290)."}
+      {t:"For most people, daily threats to life are hunger, disease and violence", ok:true, why:"For most people, an invasion is a rarer threat than these. Supporters argue that security policy should follow what really threatens people’s lives."},
+      {t:"Human security only covers military threats, so the critic has misunderstood it", why:"Human security covers far more than military threats, and the critic is objecting to how broad it is."},
+      {t:"Human security has replaced state security everywhere", why:"Human security exists alongside state security and hasn’t replaced it."},
+      {t:"The UN has never accepted the idea", why:"The UN General Assembly agreed on a common understanding of human security in 2012 (resolution 66/290)."}
     ]},
     {id:"e2u24-l3-x4", after:3, type:"order", q:"Put the steps of a successful securitization in order.", items:[
-      {t:"A leader names something the nation values (the referent object)", why:"Securitization starts with something presented as worth protecting."},
-      {t:"The leader declares that it faces an existential threat", why:"The speech act frames the issue as a matter of survival."},
-      {t:"The leader argues that normal rules must be set aside to deal with it", why:"The claim is that ordinary politics is too slow or too weak for this threat."},
-      {t:"The public and parliament accept the claim", why:"Without the audience’s acceptance, it remains only a securitizing move."},
-      {t:"Emergency measures are adopted", why:"Extraordinary measures follow once the audience has accepted the threat."}
+      {t:"A leader names something the nation values (the referent object)", why:"Securitization starts with something that the leader presents as worth protecting."},
+      {t:"The leader declares that it faces an existential threat", why:"By saying this, the leader turns the issue into a matter of survival. This step is called the speech act."},
+      {t:"The leader argues that normal rules must be set aside to deal with it", why:"The leader claims that ordinary politics is too slow or too weak for this threat."},
+      {t:"The public and parliament accept the claim", why:"If the audience doesn’t accept the claim, it remains only a securitizing move."},
+      {t:"Emergency measures are adopted", why:"Emergency measures come last, once the audience has accepted the threat."}
     ]},
     {id:"e2u24-l3-x7", after:3, type:"explain", q:"A government declares that water shortages are ‘a threat to the nation’s survival’. It asks parliament for emergency powers. Use the Copenhagen School’s idea of securitization to explain what is happening. Also name one risk the theory points to.", size:"4–5 sentences", model:"The Copenhagen School argued that security is partly something we say. Securitization happens when an actor presents an issue as an existential threat and an audience accepts that extraordinary measures are justified. Here the government is the securitizing actor. The nation is the referent object, the thing said to be threatened. If parliament and the public accept the emergency powers, water has been securitized. If they reject the claim, it was only a securitizing move. This can mobilize resources quickly. But it can also suspend normal debate and rights. This is why Wæver argued that it is often better to desecuritize.", points:["Defines securitization as presenting an issue as an existential threat", "Identifies the actor or the referent object in the case", "Explains that the audience must accept it", "Names a risk, such as suspending debate or rights"]},
     {id:"e2u24-l3-x5", after:4, type:"spot", q:"A student’s summary about terrorism. Tap the statements that are inaccurate.", ask:"is inaccurate", parts:[
-      {t:"The United Nations adopted a single binding definition of terrorism in 1996.", flag:true, why:"No. A UN committee was set up in 1996, but the comprehensive convention with a general definition has never been finished."},
+      {t:"The United Nations adopted a single binding definition of terrorism in 1996.", flag:true, why:"The UN set up a committee in 1996, but the comprehensive convention with a general definition has never been finished."},
       " ",
-      {t:"Many universal legal instruments instead ban specific acts, such as hijacking and taking hostages.", flag:false, why:"Correct: 19 universal instruments (1963–2014) target specific acts."},
+      {t:"Many universal legal instruments instead ban specific acts, such as hijacking and taking hostages.", flag:false, why:"This statement is accurate. There are 19 universal instruments (1963–2014) that target specific acts."},
       " ",
-      {t:"Most scholarly definitions include deliberate attacks on civilians that are meant to spread fear among a wider audience.", flag:false, why:"Correct: targeting non-combatants and aiming at a wider audience are common elements."},
+      {t:"Most scholarly definitions include deliberate attacks on civilians that are meant to spread fear among a wider audience.", flag:false, why:"This statement is accurate. Many definitions share these two elements: the targets are non-combatants, and the attackers want to reach a wider audience."},
       " ",
-      {t:"States agree that national armed forces can never be accused of terrorism.", flag:true, why:"This is one of the main disagreements, not a point of agreement. Whether state forces can commit terrorism is a key sticking point."},
+      {t:"States agree that national armed forces can never be accused of terrorism.", flag:true, why:"States don’t agree on this. Whether state forces can commit terrorism is one of the main sticking points."},
       " ",
-      {t:"The label has legal and political consequences. So careful writers say who applies it.", flag:false, why:"Correct: saying “designated as terrorist by…” is good practice."},
+      {t:"The label has legal and political consequences. So careful writers say who applies it.", flag:false, why:"This statement is accurate. It’s good practice to write “designated as terrorist by…”."},
       " ",
-      {t:"Nelson Mandela was never on any terrorism list.", flag:true, why:"Inaccurate: apartheid South Africa labeled his ANC as terrorist. He remained on a US watch list until 2008."}
+      {t:"Nelson Mandela was never on any terrorism list.", flag:true, why:"Apartheid South Africa labeled Mandela’s organization, the ANC, as terrorist. He remained on a US watch list until 2008."}
     ]}
    ],
    apply:{intro:"Look at security in your own life and in the news around you. You can do the first task today and the second over a few days, then come back.", tasks:[
@@ -982,39 +982,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l4-x3", after:0, type:"mcq", q:"Ten years after a ceasefire, there is no fighting in a country. But one region still has no schools. Its people are shut out of government jobs, and resentment is growing. How would Galtung describe the situation?", options:[
-      {t:"Negative peace without positive peace", ok:true, why:"Right. Direct violence has stopped (negative peace), but structural violence, exclusion and inequality, remains, so positive peace is missing."},
-      {t:"Positive peace, because there is no fighting", why:"No fighting is negative peace. Positive peace requires fair institutions that remove the reasons for violence."},
-      {t:"An ongoing war", why:"With no fighting for ten years, it is not a war; the problem is the absence of positive peace."},
-      {t:"A successful securitization", why:"Securitization is about framing issues as threats. It doesn’t describe this situation."}
+      {t:"Negative peace without positive peace", ok:true, why:"The direct violence has stopped, so there is negative peace. But the region still suffers from exclusion and inequality, which Galtung calls structural violence, so positive peace is missing."},
+      {t:"Positive peace, because there is no fighting", why:"When there’s no fighting, Galtung speaks of negative peace. Positive peace also needs fair institutions that remove the reasons for violence."},
+      {t:"An ongoing war", why:"Nobody has fought for ten years, so this isn’t a war. The problem here is the unfair treatment of one region."},
+      {t:"A successful securitization", why:"Securitization means presenting an issue as a threat. It doesn’t describe this situation."}
     ]},
     {id:"e2u24-l4-x1", after:2, type:"sort", q:"Is each activity peacemaking, peacekeeping or peacebuilding?", buckets:["Peacemaking","Peacekeeping","Peacebuilding"], items:[
-      {t:"A former president shuttles between rebel leaders and the government to agree on a ceasefire text.", b:0, why:"Mediating an agreement to stop fighting is peacemaking."},
-      {t:"Unarmed military observers patrol a ceasefire line and report violations.", b:1, why:"Monitoring a ceasefire after the fighting stops is classic peacekeeping."},
-      {t:"Former fighters join a training scheme so they can earn a living as builders and farmers.", b:2, why:"Helping former fighters back into ordinary life makes a return to war less likely. That is peacebuilding."},
-      {t:"A UN mission’s troops guard a camp where displaced families shelter.", b:1, why:"Protecting civilians is part of many modern peacekeeping mandates."},
-      {t:"A new national police force is trained to serve all communities fairly.", b:2, why:"Reforming the police to rebuild trust is long-term peacebuilding."},
-      {t:"A religious community hosts secret talks between the two sides’ negotiators.", b:0, why:"Hosting and helping negotiations to reach an agreement is peacemaking."}
+      {t:"A former president shuttles between rebel leaders and the government to agree on a ceasefire text.", b:0, why:"The former president is mediating an agreement to stop the fighting, and that’s peacemaking."},
+      {t:"Unarmed military observers patrol a ceasefire line and report violations.", b:1, why:"The fighting has stopped and the observers are watching the ceasefire, which is a classic peacekeeping task."},
+      {t:"Former fighters join a training scheme so they can earn a living as builders and farmers.", b:2, why:"When former fighters can earn a living in ordinary life, a return to war is less likely. Work like this is peacebuilding."},
+      {t:"A UN mission’s troops guard a camp where displaced families shelter.", b:1, why:"Many modern peacekeeping missions have the job of protecting civilians."},
+      {t:"A new national police force is trained to serve all communities fairly.", b:2, why:"A fairer police force helps people trust the state again. This long-term work is peacebuilding."},
+      {t:"A religious community hosts secret talks between the two sides’ negotiators.", b:0, why:"The religious community is helping the two sides negotiate an agreement, so this is peacemaking."}
     ]},
     {id:"e2u24-l4-x8", after:4, type:"mcq", q:"One side in a war believes it will win within a few months. A mediator invites both sides to talks. What would Zartman expect?", options:[
-      {t:"Talks are unlikely to succeed yet, because the conflict isn’t ripe", ok:true, why:"Right. Ripeness needs a mutually hurting stalemate. A side that expects to win soon has little reason to compromise."},
-      {t:"Talks will succeed, because any mediator can impose a deal", why:"A mediator has no power to impose a decision. That is what makes mediation different from a court."},
-      {t:"Talks will succeed, because one side is winning", why:"Zartman argued the opposite: talks work best when neither side can win and continuing hurts."},
-      {t:"The war will end through securitization", why:"Securitization is about presenting an issue as a threat to justify emergency measures. It isn’t a theory of when talks succeed."}
+      {t:"Talks are unlikely to succeed yet, because the conflict isn’t ripe", ok:true, why:"For Zartman, a conflict is ripe when both sides are stuck in a mutually hurting stalemate. A side that expects to win soon has little reason to compromise."},
+      {t:"Talks will succeed, because any mediator can impose a deal", why:"A mediator has no power to impose a decision. This makes mediation different from a court."},
+      {t:"Talks will succeed, because one side is winning", why:"Zartman argued the opposite. Talks work best when neither side can win and going on hurts both."},
+      {t:"The war will end through securitization", why:"Securitization means presenting an issue as a threat to justify emergency measures. It doesn’t explain when talks succeed."}
     ]},
     {id:"e2u24-l4-x6", after:4, type:"order", q:"Put the main steps of Colombia’s peace process with the FARC in order.", items:[
       {t:"2012: formal talks open in Oslo, then move to Havana", why:"Cuba and Norway acted as guarantors from the start."},
-      {t:"August 2016: negotiators announce a final agreement", why:"After four years of talks, the full text was agreed."},
-      {t:"October 2, 2016: voters narrowly reject the deal in a referendum", why:"The “No” vote forced negotiators back to the table."},
-      {t:"November 24, 2016: a revised agreement is signed", why:"Changes responded to some critics’ concerns; Congress then approved it."},
-      {t:"2017: the FARC hands its weapons to a UN mission", why:"Disarmament followed the signing, under UN verification."}
+      {t:"August 2016: negotiators announce a final agreement", why:"The negotiators agreed on the full text after four years of talks."},
+      {t:"October 2, 2016: voters narrowly reject the deal in a referendum", why:"When the “No” side won, the negotiators had to go back to the table."},
+      {t:"November 24, 2016: a revised agreement is signed", why:"The new version responded to some of the critics’ concerns, and Congress then approved it."},
+      {t:"2017: the FARC hands its weapons to a UN mission", why:"The FARC gave up its weapons after the signing, and the UN verified it."}
     ]},
     {id:"e2u24-l4-x5", after:5, type:"sort", q:"Hard power or soft power?", buckets:["Hard power","Soft power"], items:[
-      {t:"A government threatens trade sanctions unless a neighbor changes its policy.", b:0, why:"Threatening economic punishment is coercion: hard power."},
-      {t:"Students around the world apply for a country’s scholarships because its universities are well known.", b:1, why:"Attraction to a country’s institutions and opportunities is soft power."},
-      {t:"A state offers a large aid package if another state signs a deal.", b:0, why:"Payment and inducement are also hard power in Nye’s terms: carrots as well as sticks."},
-      {t:"A country’s films and music are popular abroad and make people curious about it.", b:1, why:"Cultural attraction is the most familiar source of soft power."},
-      {t:"A navy deploys warships near a disputed coast.", b:0, why:"A show of military force is hard power."},
-      {t:"A small country is trusted by both sides as an impartial host for peace talks.", b:1, why:"A reputation for fairness and legitimate foreign policy draws others to it: soft power."}
+      {t:"A government threatens trade sanctions unless a neighbor changes its policy.", b:0, why:"The government is trying to force its neighbor by threatening economic punishment. Coercion like this is hard power."},
+      {t:"Students around the world apply for a country’s scholarships because its universities are well known.", b:1, why:"The students are attracted by the country’s universities and the opportunities there, and nobody forces them. This is soft power."},
+      {t:"A state offers a large aid package if another state signs a deal.", b:0, why:"In Nye’s terms, payments and other inducements are hard power too. Hard power includes carrots as well as sticks."},
+      {t:"A country’s films and music are popular abroad and make people curious about it.", b:1, why:"People are drawn to the country by its films and music. Culture is the most familiar source of soft power."},
+      {t:"A navy deploys warships near a disputed coast.", b:0, why:"The warships are a show of military force, so this is hard power."},
+      {t:"A small country is trusted by both sides as an impartial host for peace talks.", b:1, why:"Other countries come to this one because it has a reputation for being fair. Attraction like this is soft power."}
     ]}
    ],
    apply:{intro:"Look at how peace is made, in your own experience and in the culture around you. The second task runs over a week; come back to it when you have your notes.", tasks:[
@@ -1107,29 +1107,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l4-x2", after:1, type:"mcq", q:"A UN mission is ordered to launch offensive operations to defeat one particular armed group. It must stay neutral toward the others. Which traditional peacekeeping principle does this most clearly strain?", options:[
-      {t:"Impartiality", ok:true, why:"Yes. Fighting to defeat one party makes it hard to be seen as even-handed. The UN has given a few missions such offensive tasks, and the strain on impartiality is a central reason they are controversial."},
-      {t:"Consent of the parties", why:"Consent may also be affected. But the defining problem is that the mission is now taking sides against one group. That is the impartiality principle."},
-      {t:"Universal membership of the UN", why:"That isn’t a peacekeeping principle. The three are consent, impartiality and limited use of force."},
-      {t:"The veto", why:"The veto is a Security Council voting rule. It is not a principle for how peacekeepers act on the ground."}
+      {t:"Impartiality", ok:true, why:"If the mission fights to defeat one party, it’s hard for others to see it as even-handed. The UN has given a few missions offensive tasks like this. The strain on impartiality is a central reason they’re controversial."},
+      {t:"Consent of the parties", why:"Consent may be affected too. But the main problem is that the mission is now taking sides against one group."},
+      {t:"Universal membership of the UN", why:"UN membership isn’t a peacekeeping principle. The three principles are consent, impartiality and limited use of force."},
+      {t:"The veto", why:"The veto is a voting rule in the Security Council. It doesn’t tell peacekeepers how to act on the ground."}
     ]},
     {id:"e2u24-l10-x2", after:2, type:"mcq", q:"A friend says: “Peace lasts longer where peacekeepers go, but that’s only because they are sent to easy cases.” What did Fortna’s research find?", options:[
-      {t:"Missions were usually sent to harder cases, and peace still tended to last longer", ok:true, why:"Right. Because missions went to harder cases, the selection worry doesn’t explain the result away. If anything, it makes the finding stronger."},
-      {t:"Missions went only to easy cases, so the friend is right", why:"Fortna found the opposite: peacekeepers were usually sent where peace was harder to keep."},
-      {t:"Peacekeepers make peace end sooner", why:"Her findings suggest that peace lasts longer where peacekeepers are deployed."},
-      {t:"No one can study this question with evidence", why:"Researchers can compare cases and check how hard they were before missions arrived. Fortna did this."}
+      {t:"Missions were usually sent to harder cases, and peace still tended to last longer", ok:true, why:"Your friend is worried about selection, but missions usually went to harder cases, so easy cases can’t explain the result. If anything, this makes the finding stronger."},
+      {t:"Missions went only to easy cases, so the friend is right", why:"Fortna found the opposite. Peacekeepers were usually sent where peace was harder to keep."},
+      {t:"Peacekeepers make peace end sooner", why:"Fortna’s findings suggest that peace lasts longer where peacekeepers are deployed."},
+      {t:"No one can study this question with evidence", why:"Researchers can compare cases and check how hard they were before missions arrived, as Fortna did."}
     ]},
     {id:"e2u24-l10-x1", after:4, type:"order", q:"Put the three steps of DDR in their usual order.", items:[
-      {t:"Disarmament: fighters hand in their weapons", why:"Collecting weapons comes first, so that fighting can’t easily restart."},
-      {t:"Demobilization: fighters formally leave their armed groups", why:"Once disarmed, fighters are released from their units, often through short stays in camps."},
-      {t:"Reintegration: former fighters get training and jobs in their communities", why:"The longest step helps people return to ordinary life, so they don’t go back to fighting."}
+      {t:"Disarmament: fighters hand in their weapons", why:"The weapons are collected first, so that fighting can’t easily start again."},
+      {t:"Demobilization: fighters formally leave their armed groups", why:"After giving up their weapons, fighters are released from their units, often through short stays in camps."},
+      {t:"Reintegration: former fighters get training and jobs in their communities", why:"Reintegration takes the longest. It helps people return to ordinary life, so they don’t go back to fighting."}
     ]},
     {id:"e2u24-l4-x7", after:4, type:"explain", q:"After a ceasefire, the guns in a country fall silent, but the land dispute that started the fighting is unresolved. Using Galtung’s distinction, explain why this peace may not last, and what peacebuilding would add.", size:"3–4 sentences", model:"Johan Galtung separated negative peace from positive peace. Negative peace is the absence of direct violence. Positive peace is the presence of fair institutions and relationships that remove the reasons for violence. The ceasefire brings negative peace: the guns are silent. But a ceasefire that leaves the original grievances untouched can collapse. So the land dispute could restart the fighting. Peacebuilding addresses the causes of conflict so that peace lasts. It means disarming and reintegrating fighters, reforming the army and police, and rebuilding courts and trust. Here, it also means finding a fair way to settle land claims.", points:["Defines negative peace", "Defines positive peace", "Explains that untouched grievances can make a ceasefire collapse", "Gives peacebuilding steps that address causes, including the land dispute"]},
     {id:"e2u24-l4-x4", after:5, type:"match", q:"Match each transitional justice tool to an example.", pairs:[
-      ["International criminal trial","The UN tribunal for Rwanda tries organizers of the 1994 genocide","Trials hold individuals criminally responsible."],
-      ["Truth commission","Argentina’s commission publishes a report on people who disappeared under military rule","Truth commissions establish and publish what happened. Argentina’s report was called *Nunca Más* (“Never Again”)."],
-      ["Community justice","Rwanda’s gacaca courts hear local cases in villages","Gacaca handled very large numbers of cases close to communities."],
-      ["Conditional amnesty","South Africa’s commission grants amnesty for full disclosure of political crimes","It traded prosecution for truth, one side of the peace versus justice dilemma."],
-      ["Memorialization","A museum records the names and stories of victims","Memory work acknowledges victims and the past."]
+      ["International criminal trial","The UN tribunal for Rwanda tries organizers of the 1994 genocide","A criminal trial holds individual people responsible for what they did."],
+      ["Truth commission","Argentina’s commission publishes a report on people who disappeared under military rule","A truth commission establishes and publishes what happened. Argentina’s report was called *Nunca Más* (“Never Again”)."],
+      ["Community justice","Rwanda’s gacaca courts hear local cases in villages","The gacaca courts handled very large numbers of cases close to where people lived."],
+      ["Conditional amnesty","South Africa’s commission grants amnesty for full disclosure of political crimes","South Africa gave up some prosecutions in order to learn the truth. This is one side of the peace versus justice dilemma."],
+      ["Memorialization","A museum records the names and stories of victims","Museums and memorials recognize the victims and keep the memory of what happened to them."]
     ]}
    ],
    apply:{intro:"Look at how peace is kept and built, using official sources.", tasks:[
@@ -1551,32 +1551,32 @@ ICA.addUnit({
     {
      "t": "The 141–5 vote on Ukraine, March 2, 2022",
      "b": 0,
-     "why": "A General Assembly resolution shows what most states think. It doesn’t bind like a court order."
+     "why": "In a General Assembly resolution, you can see what most states think. It doesn’t bind anyone like a court order."
     },
     {
      "t": "The March 2022 order that Russia suspend its military operations",
      "b": 1,
-     "why": "This was an ICJ provisional measures order: binding and urgent, but not a final ruling."
+     "why": "The ICJ ordered these provisional measures. They were binding and urgent, but they weren’t a final ruling."
     },
     {
      "t": "The report on Hamas-led attacks and Israel’s conduct, June 2024",
      "b": 2,
-     "why": "A UN commission of inquiry wrote it. Its members are independent experts, not judges."
+     "why": "A UN commission of inquiry wrote this report. Its members are independent experts, not judges."
     },
     {
      "t": "The 153–10 vote on a ceasefire in Gaza, December 12, 2023",
      "b": 0,
-     "why": "This too was a General Assembly resolution."
+     "why": "The General Assembly passed this resolution too, so it’s a recommendation by states."
     },
     {
      "t": "The 2024 warrants for Benjamin Netanyahu and Mohammed Deif",
      "b": 1,
-     "why": "ICC judges issued them. A warrant is an early step, before any trial."
+     "why": "ICC judges issued these warrants. A warrant is an early step, before any trial."
     },
     {
      "t": "The UN experts’ report on killings in El Fasher, Sudan, 2026",
      "b": 2,
-     "why": "The UN fact-finding mission on Sudan wrote it. It found “hallmarks of genocide”, but it is not a court."
+     "why": "The UN fact-finding mission on Sudan wrote this report. It found “hallmarks of genocide”, but it isn’t a court."
     }
    ]
   },
@@ -1588,7 +1588,7 @@ ICA.addUnit({
    "answer": 59.3,
    "tol": 0.1,
    "unit": "%",
-   "why": "Yes and no votes together: 89 + 61 = 150. Then 89 ÷ 150 × 100 = 59.33…, so about **59.3%**. Two-thirds is about 66.7%, so the change failed even though most voters supported it.",
+   "why": "First add the yes and no votes: 89 + 61 = 150. Then 89 ÷ 150 × 100 = 59.33…, so about **59.3%**. Two-thirds is about 66.7%, so the change failed even though more states voted for it than against it.",
    "wrongs": [
     {
      "v": 52.4,
@@ -1598,7 +1598,7 @@ ICA.addUnit({
     {
      "v": 145.9,
      "tol": 0.2,
-     "why": "You divided the yes votes by the no votes. Divide by the total of both: 150."
+     "why": "You divided the yes votes by the no votes. Divide by the total of both, which is 150."
     }
    ],
    "hint2": "Add the yes and no votes first. Then divide 89 by that total."
@@ -1611,23 +1611,23 @@ ICA.addUnit({
    "items": [
     {
      "t": "Israel takes the West Bank and Gaza in a war with its Arab neighbors",
-     "why": "1967. The territory has been at the center of the conflict since then."
+     "why": "Israel took these territories in 1967, and they’ve been at the center of the conflict since then."
     },
     {
      "t": "Russia annexes Crimea",
-     "why": "2014, eight years before the full-scale invasion."
+     "why": "Russia annexed Crimea in 2014, eight years before the full-scale invasion."
     },
     {
      "t": "Russia launches its full-scale invasion of Ukraine",
-     "why": "February 24, 2022."
+     "why": "The full-scale invasion began on February 24, 2022."
     },
     {
      "t": "Hamas and other groups attack Israel and take hostages",
-     "why": "October 7, 2023."
+     "why": "The attack happened on October 7, 2023."
     },
     {
      "t": "A ceasefire begins in Gaza",
-     "why": "October 10, 2025. Deadly strikes continued after it."
+     "why": "The ceasefire began on October 10, 2025, but deadly strikes continued after it."
     }
    ]
   },
@@ -1640,11 +1640,11 @@ ICA.addUnit({
     {
      "t": "Name who did what, with a source for each finding",
      "ok": true,
-     "why": "Right. For example, UN investigators tied the killings in El Fasher to the RSF. The UN rights chief also reported explosive weapons in crowded areas by both sides."
+     "why": "Hana can say much more than this. For example, UN investigators tied the killings in El Fasher to the RSF. The UN rights chief also reported that both sides used explosive weapons in crowded areas."
     },
     {
      "t": "Leave out the army, because only the RSF was investigated",
-     "why": "The UN rights chief reported on both sides. Leaving one out hides part of the record."
+     "why": "The UN rights chief reported on both sides. If Hana leaves one out, she hides part of the record."
     },
     {
      "t": "Say that the facts can’t be known until the war is over",
@@ -1652,7 +1652,7 @@ ICA.addUnit({
     },
     {
      "t": "Replace “both sides” with “some people”",
-     "why": "That is even less clear. It hides who was responsible."
+     "why": "“Some people” is even less clear than “both sides”, and it hides who was responsible."
     }
    ]
   },
@@ -1666,43 +1666,43 @@ ICA.addUnit({
     {
      "t": "Norland’s parliament voted on May 4 to send troops.",
      "flag": false,
-     "why": "This names the actor, the act and the date. It is easy to confirm in a public record."
+     "why": "The sentence names who acted, what they did and when. You can easily confirm it in a public record."
     },
     " ",
     {
      "t": "Everyone knows Sudmark started it.",
      "flag": true,
-     "why": "“Everyone knows” is not a source. Ask what happened first, and who says so."
+     "why": "“Everyone knows” isn’t a source. Ask what happened first, and who says so."
     },
     " ",
     {
      "t": "Sudmark’s health ministry reported 40 deaths by May 10.",
      "flag": false,
-     "why": "The figure has a source and a date. You may still want a second source."
+     "why": "This figure has a source and a date, though you may still want a second source."
     },
     " ",
     {
      "t": "The real number is ten times higher.",
      "flag": true,
-     "why": "Higher according to whom? No source or method is given."
+     "why": "The post doesn’t say who claims this or how they counted."
     },
     " ",
     {
      "t": "This video shows the attack.",
      "flag": true,
-     "why": "There is no place, date or origin. Old video is often shared again with a new caption."
+     "why": "The post doesn’t say where or when the video was filmed, or who made it. People often share old videos again with a new caption."
     },
     " ",
     {
      "t": "Norland says it acted in self-defense; Sudmark denies attacking first.",
      "flag": false,
-     "why": "A disputed point, with each claim given to the side that makes it."
+     "why": "The two countries disagree on this point, and the post says clearly which side makes each claim."
     },
     " ",
     {
      "t": "The world court found Norland guilty after issuing an urgent order.",
      "flag": true,
-     "why": "An urgent order (provisional measures) is not a decision on who broke the law."
+     "why": "An urgent order (provisional measures) doesn’t decide who broke the law, so the court hasn’t found Norland guilty."
     }
    ]
   },
@@ -1715,7 +1715,7 @@ ICA.addUnit({
     [
      "Almost 18,000 civilians killed in Ukraine by October 2026",
      "UN human rights monitors",
-     "They count civilian deaths that they can verify."
+     "UN monitors count only the civilian deaths that they can verify."
     ],
     [
      "74,903 people killed in Gaza by December 14, 2026",
@@ -1725,12 +1725,12 @@ ICA.addUnit({
     [
      "About 1,200 people killed on October 7, 2023",
      "Israeli authorities",
-     "They say that most of the dead were civilians."
+     "According to the Israeli authorities, most of the dead were civilians."
     ],
     [
      "More than 200,000 deaths in Sudan by December 2026",
      "Estimate by UN aid officials",
-     "It is an estimate, not a list of confirmed deaths."
+     "UN aid officials estimated this number. It isn’t a list of confirmed deaths."
     ]
    ]
   },
@@ -1892,29 +1892,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l5-x11", after:0, type:"mcq", q:"According to Mancur Olson, why do large groups find it harder to cooperate than small ones?", options:[
-      {t:"Each member’s contribution seems tiny, and free riding is hard to spot", ok:true, why:"Right. In a small group, everyone notices who did nothing. In a large group, free riders are hard to see, and each person feels their effort doesn’t matter."},
+      {t:"Each member’s contribution seems tiny, and free riding is hard to spot", ok:true, why:"In a small group, everyone notices who did nothing. In a large group, free riders are hard to see, and each person feels that their own effort doesn’t matter."},
       {t:"Large groups always have worse leaders", why:"Olson’s argument is about the structure of large groups, not the quality of their leaders."},
       {t:"Large groups never share any goals", why:"Large groups can share goals. The problem is that each member is tempted to let others pay for them."},
       {t:"Small groups have no free riders at all", why:"Small groups can have free riders too, but they are easier to notice and to pressure."}
     ]},
     {id:"e2u24-l5-x1", after:0, type:"mcq", q:"A regional fishing agreement caps each country’s catch. Country K secretly keeps fishing above its quota, knowing the others’ restraint will keep fish stocks healthy enough. What is Country K doing?", options:[
-      {t:"Free riding", ok:true, why:"Yes. K enjoys the shared benefit (healthy stocks) without paying its share of the cost (restraint)."},
-      {t:"Securitizing the fish stocks", why:"Securitization is presenting an issue as an existential threat to justify emergency measures. K is simply cheating on a shared rule."},
-      {t:"Practicing soft power", why:"Soft power is influence through attraction. Secret overfishing attracts no one; it exploits others’ cooperation."},
-      {t:"Exercising positive peace", why:"Positive peace is about fair institutions that remove causes of violence. This is about cheating on a shared resource."}
+      {t:"Free riding", ok:true, why:"Country K enjoys the healthy fish stocks, but it doesn’t do its share of holding back. It leaves that cost to the others."},
+      {t:"Securitizing the fish stocks", why:"Securitization means presenting an issue as an existential threat to justify emergency measures. Country K is just breaking a shared rule in secret."},
+      {t:"Practicing soft power", why:"Soft power is influence through attraction. Nobody is attracted by secret overfishing, and K is taking advantage of the others’ cooperation."},
+      {t:"Exercising positive peace", why:"Positive peace is about fair institutions that remove the causes of violence. Country K is cheating on a shared resource."}
     ]},
     {id:"e2u24-l5-x9", after:1, type:"mcq", q:"In a prisoner’s dilemma table, cooperating gives each side 3 points if the other also cooperates. Defecting (holding back) gives 5 if the other cooperates, and 1 if both defect. Cooperating alone gives 0. Why do both sides tend to end up defecting?", options:[
-      {t:"Whatever the other side does, each side scores more by defecting", ok:true, why:"Right. If the other cooperates, defecting gives 5 instead of 3. If the other defects, defecting gives 1 instead of 0. So each defects, and both get 1 instead of 3."},
-      {t:"Defecting gives the highest total for both sides together", why:"The highest total is when both cooperate (3 + 3 = 6). Both defecting gives only 2."},
-      {t:"Both sides want the other to score as little as possible", why:"The dilemma doesn’t need any ill will. Each side simply follows its own best choice."},
-      {t:"Cooperating is against the rules of the game", why:"Cooperating is allowed. It just never gives a side more points than defecting, whatever the other does."}
+      {t:"Whatever the other side does, each side scores more by defecting", ok:true, why:"If the other side cooperates, defecting gives 5 instead of 3. If the other side defects, defecting gives 1 instead of 0. So each side defects, and both get 1 instead of 3."},
+      {t:"Defecting gives the highest total for both sides together", why:"The total is highest when both cooperate (3 + 3 = 6). If both defect, the total is only 2."},
+      {t:"Both sides want the other to score as little as possible", why:"Neither side needs to wish the other any harm. Each one is only choosing what’s best for itself."},
+      {t:"Cooperating is against the rules of the game", why:"Cooperating is allowed, but it never gives a side more points than defecting, whatever the other side does."}
     ]},
     {id:"e2u24-l5-x10", after:3, type:"match", q:"Match each of Ostrom’s features to an example from a shared forest.", pairs:[
-      ["Clear boundaries","Only families from three named villages may collect wood, and markers show the forest’s edge","Everyone knows who may use the resource and where it ends."],
-      ["Local rules","The villages agree that wood may be cut only in winter, when trees grow back best","Rules fit local conditions and are made by the users."],
-      ["Monitoring","Each week, two villagers walk the forest and count fresh stumps","Users themselves check who takes what."],
-      ["Gradual penalties","A first offense costs one day of work; a third offense bans the family for a season","Small penalties first, larger ones for repeat cheats."],
-      ["Easy dispute settlement","Quarrels go to a monthly meeting of village elders","Cheap, quick ways to settle disputes."]
+      ["Clear boundaries","Only families from three named villages may collect wood, and markers show the forest’s edge","The markers show everyone where the forest ends, and it’s clear which families may use it."],
+      ["Local rules","The villages agree that wood may be cut only in winter, when trees grow back best","The villages made this rule themselves, and it suits the way their trees grow."],
+      ["Monitoring","Each week, two villagers walk the forest and count fresh stumps","The villagers check for themselves how much wood has been taken."],
+      ["Gradual penalties","A first offense costs one day of work; a third offense bans the family for a season","A first offense gets a small penalty, and people who cheat again get a bigger one."],
+      ["Easy dispute settlement","Quarrels go to a monthly meeting of village elders","With a monthly meeting, people can settle their disputes cheaply and quickly."]
     ]},
     {id:"e2u24-l5-x8", after:3, type:"explain", q:"Farmers in several villages pump water from one underground aquifer, and the water level keeps falling. Explain why this is a tragedy of the commons, and what Elinor Ostrom showed about how such problems can be solved.", size:"4–5 sentences", model:"Garrett Hardin described a commons open to all. Each user gains the full benefit of taking a little more, but shares the cost with everyone. Here each farmer gains from pumping more, while the falling water level is shared. So all keep pumping until the aquifer runs low. Hardin thought only government control or private property could stop this. Elinor Ostrom showed a third way: communities have managed shared resources for centuries. They succeed with clear boundaries and rules suited to local conditions. They also use monitoring by the users themselves, penalties that rise gradually and cheap ways to settle disputes.", points:["Explains that each user gains fully but shares the cost", "Applies this to the farmers and the aquifer", "States Hardin’s two answers (government control or private property)", "Describes Ostrom’s third way and at least two of its features"]}
    ],
@@ -1992,36 +1992,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l5-x2", after:0, type:"mcq", q:"Why was protecting the ozone layer easier than tackling climate change? Choose all that apply.", options:[
-      {t:"Ozone-destroying chemicals were made by relatively few producers", ok:true, why:"Few producers meant fewer actors to coordinate and easier monitoring."},
-      {t:"Substitute chemicals were available at a manageable cost", ok:true, why:"Cheap alternatives lowered the cost of cooperating."},
-      {t:"The Montreal Protocol offered funding to help developing countries switch", ok:true, why:"Support for developing countries helped bring everyone in."},
-      {t:"Ozone depletion had no effect on human health", why:"The opposite: a thinner ozone layer lets in more ultraviolet radiation, which raises skin cancer risks. That visible danger helped motivate action."},
-      {t:"The atmosphere is not a commons, so there were no free riders", why:"The atmosphere is a classic global commons. The ozone treaty succeeded despite this, through rules, funding and trade measures."}
+      {t:"Ozone-destroying chemicals were made by relatively few producers", ok:true, why:"With only a few producers, there were fewer companies to coordinate and it was easier to monitor them."},
+      {t:"Substitute chemicals were available at a manageable cost", ok:true, why:"Because the substitutes were affordable, cooperating didn’t cost countries too much."},
+      {t:"The Montreal Protocol offered funding to help developing countries switch", ok:true, why:"The funding helped developing countries take part, so it was easier to bring everyone in."},
+      {t:"Ozone depletion had no effect on human health", why:"A thinner ozone layer lets in more ultraviolet radiation, which raises the risk of skin cancer. People could see this danger, and it helped motivate action."},
+      {t:"The atmosphere is not a commons, so there were no free riders", why:"The atmosphere is a classic global commons. The ozone treaty succeeded anyway, with the help of rules, funding and trade measures."}
     ]},
     {id:"e2u24-l5-x3", after:1, type:"order", q:"Put these steps in climate diplomacy in order.", items:[
-      {t:"The IPCC is set up to assess climate science", why:"1988: the science body came first."},
-      {t:"The UNFCCC is agreed and signed at the Rio Earth Summit", why:"1992: the framework treaty set the goal and principles."},
-      {t:"The Kyoto Protocol sets binding targets for developed countries", why:"1997: the first protocol under the Convention."},
-      {t:"The Paris Agreement asks every party for its own target (NDC)", why:"2015: the bottom-up design replaced the Kyoto Protocol’s approach."},
-      {t:"The first global stocktake reviews collective progress", why:"2023: concluded at COP28 in Dubai."}
+      {t:"The IPCC is set up to assess climate science", why:"The IPCC was set up in 1988, before any of the climate treaties."},
+      {t:"The UNFCCC is agreed and signed at the Rio Earth Summit", why:"This framework treaty from 1992 set the goal and the principles."},
+      {t:"The Kyoto Protocol sets binding targets for developed countries", why:"The Kyoto Protocol came in 1997 and was the first protocol under the Convention."},
+      {t:"The Paris Agreement asks every party for its own target (NDC)", why:"In 2015, the Paris Agreement replaced Kyoto’s approach with a bottom-up design, in which each party sets its own target."},
+      {t:"The first global stocktake reviews collective progress", why:"The first stocktake was concluded in 2023, at COP28 in Dubai."}
     ]},
     {id:"e2u24-l11-x1", after:3, type:"number", q:"An imaginary country emitted 800 million tonnes (Mt) in its base year and pledges a 35% cut. What is its target, in Mt?", answer:520, tol:0.5, unit:"Mt", why:"800 × (1 − 0.35) = 800 × 0.65 = 520 Mt. The cut itself is 800 × 0.35 = 280 Mt, and 800 − 280 = 520.", wrongs:[
       {v:280, tol:0.5, why:"280 Mt is the size of the cut, not the target. Subtract it from 800: 800 − 280 = 520."},
-      {v:765, tol:0.5, why:"That subtracts 35 from 800. A 35% cut means 35 out of every 100, so multiply 800 by 0.65."},
-      {v:1080, tol:0.5, why:"That adds 35% instead of cutting it. A cut makes the number smaller: 800 × 0.65."}
+      {v:765, tol:0.5, why:"You subtracted 35 from 800. A 35% cut means 35 out of every 100, so multiply 800 by 0.65."},
+      {v:1080, tol:0.5, why:"You added 35% instead of cutting it. A cut makes the number smaller: 800 × 0.65."}
     ], hint2:"Target = base-year emissions × (1 − cut ÷ 100)."},
     {id:"e2u24-l11-x2", after:3, type:"mcq", q:"Which statement about the United States and the climate treaties is accurate as of December 2026?", options:[
-      {t:"It left the Paris Agreement in January 2026 and is leaving the UNFCCC", ok:true, why:"Right. The Paris exit took effect on January 27, 2026. The UNFCCC withdrawal, notified in February 2026, takes effect one year later, on February 27, 2027."},
-      {t:"It never joined the Paris Agreement", why:"It joined in 2016, left in 2020, rejoined in 2021 and left again in 2026."},
-      {t:"Its withdrawal ended the Paris Agreement for every other country as well", why:"The Agreement continues for its other parties. One party leaving doesn’t end a treaty."},
-      {t:"It left the UNFCCC in 2020", why:"In 2020 it left the Paris Agreement, not the UNFCCC. The UNFCCC withdrawal was notified in 2026."}
+      {t:"It left the Paris Agreement in January 2026 and is leaving the UNFCCC", ok:true, why:"The US left the Paris Agreement on January 27, 2026. It gave notice in February 2026 that it’s leaving the UNFCCC too, and this takes effect one year later, on February 27, 2027."},
+      {t:"It never joined the Paris Agreement", why:"The US joined in 2016, left in 2020, rejoined in 2021 and left again in 2026."},
+      {t:"Its withdrawal ended the Paris Agreement for every other country as well", why:"The Agreement continues for its other parties. A treaty like this doesn’t end when one party leaves."},
+      {t:"It left the UNFCCC in 2020", why:"In 2020, the US left the Paris Agreement, not the UNFCCC. It gave notice of its UNFCCC withdrawal in 2026."}
     ]},
     {id:"e2u24-l5-x4", after:4, type:"match", q:"Match each agreement to its key feature.", pairs:[
-      ["UNFCCC (1992)","Common but differentiated responsibilities and respective capabilities","The framework convention’s core principle."],
+      ["UNFCCC (1992)","Common but differentiated responsibilities and respective capabilities","This idea is the core principle of the framework convention."],
       ["Kyoto Protocol (1997)","Binding emission targets for developed countries only","Developing countries had no binding targets under the Kyoto Protocol."],
-      ["Paris Agreement (2015)","Every party sets its own target and updates it every five years","Nationally determined contributions are the heart of Paris."],
-      ["Montreal Protocol (1987)","Phases out ozone-destroying chemicals; ratified by every country","It reached universal ratification in 2009."],
-      ["International Health Regulations","Countries must detect and report health events that could spread abroad","The IHR are binding rules administered through the WHO."]
+      ["Paris Agreement (2015)","Every party sets its own target and updates it every five years","These targets are called nationally determined contributions, and they’re the heart of the Paris Agreement."],
+      ["Montreal Protocol (1987)","Phases out ozone-destroying chemicals; ratified by every country","By 2009, every country had ratified the Montreal Protocol."],
+      ["International Health Regulations","Countries must detect and report health events that could spread abroad","The International Health Regulations (IHR) are binding rules, and the WHO administers them."]
     ]}
    ],
    apply:{intro:"Read real climate and health commitments. Official sites change their layout from time to time; if a step doesn’t match, search for the words in quotes.", tasks:[
@@ -2119,45 +2119,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u24-l12-x1", after:1, type:"mcq", q:"Two reports describe the same event. One says “the regime’s forces”, the other “government forces”. What is the best way to understand the difference?", options:[
-      {t:"The word choice frames the event: “regime” suggests illegitimacy", ok:true, why:"Right. Both may describe the same facts, but the word choice leads readers toward a view. A careful reader notices it."},
-      {t:"The two reports must describe different events", why:"Different words can describe the same event. That is what framing is about."},
-      {t:"“Regime” and “government” mean exactly the same thing", why:"They overlap, but “regime” usually suggests disapproval. That is why the choice matters."},
-      {t:"Only the report that says “regime” has a point of view; the other is fully neutral", why:"Every report makes choices. “Government” is more neutral, but the reader should still check what is left out."}
+      {t:"The word choice frames the event: “regime” suggests illegitimacy", ok:true, why:"Both reports may describe the same facts, but the word “regime” leads readers toward a negative view. Careful readers notice choices like this."},
+      {t:"The two reports must describe different events", why:"Two reports can use different words for the same event. The choice of words is part of framing."},
+      {t:"“Regime” and “government” mean exactly the same thing", why:"The meanings overlap, but “regime” usually suggests disapproval, so the choice matters."},
+      {t:"Only the report that says “regime” has a point of view; the other is fully neutral", why:"Every report makes choices. “Government” is more neutral, but you should still check what the report leaves out."}
     ]},
     {id:"e2u24-l12-x2", after:2, type:"match", q:"Match each source to what you find there.", pairs:[
-      ["S/RES/1325 (2000)","A Security Council resolution","S means Security Council; RES means resolution; 1325 is its number; 2000 is the year."],
-      ["A/RES/66/290","A General Assembly resolution","A means the General Assembly; 66 is the session; 290 is the resolution number."],
-      ["press.un.org","Fast summaries of UN meetings, which are not official records","Useful for a quick overview, but read the document itself."],
-      ["treaties.un.org","Treaty texts and lists of which states have joined","The UN’s treaty collection shows signatures, ratifications and withdrawals."]
+      ["S/RES/1325 (2000)","A Security Council resolution","In the symbol, S means Security Council, RES means resolution, 1325 is the number and 2000 is the year."],
+      ["A/RES/66/290","A General Assembly resolution","In the symbol, A means General Assembly, 66 is the session and 290 is the number of the resolution."],
+      ["press.un.org","Fast summaries of UN meetings, which are not official records","These summaries are useful for a quick overview, but you should read the document itself too."],
+      ["treaties.un.org","Treaty texts and lists of which states have joined","In this UN collection, you can see which states have signed, ratified or left a treaty."]
     ]},
     {id:"e2u24-l5-x7", after:2, type:"mcq", q:"You want to know exactly what the Security Council decided in a vote yesterday. Which is the best source to read first?", options:[
-      {t:"The text of the resolution itself, from the UN Digital Library or UN website", ok:true, why:"Right. Look for its S/RES symbol. The resolution is the primary document: the actual words the Council adopted."},
-      {t:"A think tank’s detailed commentary on the vote, published on the same evening", why:"Commentary can help you understand it, but it is an interpretation, written from a point of view. Read the text first."},
-      {t:"A social media post by a politician", why:"A post is someone’s reaction, often selective. It isn’t the decision itself."},
-      {t:"The UN’s meetings coverage summary", why:"Useful and quick, but the UN notes that these summaries are not official records. The resolution text is."}
+      {t:"The text of the resolution itself, from the UN Digital Library or UN website", ok:true, why:"The resolution is the primary document, with the actual words that the Council adopted. Look for its S/RES symbol."},
+      {t:"A think tank’s detailed commentary on the vote, published on the same evening", why:"Commentary can help you understand the decision, but it’s an interpretation, written from a point of view. Read the text first."},
+      {t:"A social media post by a politician", why:"A post shows someone’s reaction, and it often leaves things out. It isn’t the decision itself."},
+      {t:"The UN’s meetings coverage summary", why:"The summary is useful and quick, but the UN notes that these summaries aren’t official records. The resolution text is."}
     ]},
     {id:"e2u24-l5-x6", after:4, type:"spot", q:"A news report on a UN vote. Tap the places where an IR student should stop and check, ask for a source or notice missing voices.", ask:"needs checking or a source", parts:[
       "The UN Security Council ",
-      {t:"adopted a resolution on Tuesday", flag:false, why:"A plain factual statement you can verify in the UN Digital Library; nothing to flag yet."},
+      {t:"adopted a resolution on Tuesday", flag:false, why:"This is a plain factual statement, and you can check it in the UN Digital Library. You don’t need to flag it."},
       ". ",
-      {t:"Experts agree it will end the conflict within months", flag:true, why:"Which experts? A sweeping prediction needs named sources, and “experts agree” hides disagreement."},
+      {t:"Experts agree it will end the conflict within months", flag:true, why:"The report doesn’t say which experts it means. A prediction this big needs named sources, and “experts agree” hides any disagreement."},
       ". The text ",
-      {t:"calls for a ceasefire and humanitarian access", flag:false, why:"This is checkable against the resolution text itself, the primary document."},
+      {t:"calls for a ceasefire and humanitarian access", flag:false, why:"You can check this against the text of the resolution, which is the primary document."},
       ". ",
-      {t:"A senior analyst at a think tank said the vote was a triumph", flag:true, why:"Who funds that think tank, and what is its point of view? An unnamed analyst from an unnamed think tank can’t be checked."},
+      {t:"A senior analyst at a think tank said the vote was a triumph", flag:true, why:"Neither the analyst nor the think tank is named, so you can’t check who funds it or what its point of view is."},
       ". ",
-      {t:"Diplomats from the five permanent members were quoted at length", flag:true, why:"Notice whose voices are missing: no one from the affected country, its civilians or its neighbors is quoted."},
+      {t:"Diplomats from the five permanent members were quoted at length", flag:true, why:"The report quotes nobody from the affected country, its civilians or its neighbors, so ask whose voices are missing."},
       ". ",
-      {t:"Fighting has killed thousands", flag:true, why:"A casualty figure needs a source and a date, as Lesson 2 showed."},
+      {t:"Fighting has killed thousands", flag:true, why:"As you saw in Lesson 2, a number of deaths needs a source and a date."},
       "."
     ]},
     {id:"e2u24-l5-x5", after:5, type:"sort", q:"An article about a dispute over a shared river uses several lenses. Sort each sentence by the lens it reflects.", buckets:["Realist","Liberal","Constructivist","Critical"], items:[
-      {t:"The upstream country, with the larger army, decides how much water flows down.", b:0, why:"Explaining the outcome by military power and relative strength is realist."},
-      {t:"A joint commission publishes water data monthly, so cheating is visible.", b:1, why:"Institutions that share information and make cooperation checkable are a liberal theme."},
-      {t:"Both governments now call themselves “river partners”, unthinkable twenty years ago.", b:2, why:"Changing identities and shared meanings are constructivist."},
-      {t:"Small farmers were never asked, but large agribusiness firms helped draft the deal.", b:3, why:"Asking whose interests are served and who is excluded is the critical lens."},
-      {t:"Each government worries the other will gain more from the dam.", b:0, why:"Concern about relative gains is a realist theme."},
-      {t:"Growing trade makes conflict costly for both countries.", b:1, why:"Interdependence raising the cost of conflict is a liberal argument."}
+      {t:"The upstream country, with the larger army, decides how much water flows down.", b:0, why:"The sentence explains the outcome by the size of the army. Realists look at military power and relative strength."},
+      {t:"A joint commission publishes water data monthly, so cheating is visible.", b:1, why:"The commission shares information, so each side can check that the other is cooperating. Liberals stress institutions like this."},
+      {t:"Both governments now call themselves “river partners”, unthinkable twenty years ago.", b:2, why:"The two governments see themselves and each other differently now. Constructivists look at changing identities and shared meanings."},
+      {t:"Small farmers were never asked, but large agribusiness firms helped draft the deal.", b:3, why:"The sentence shows who was left out and whose interests the deal serves. The critical lens asks about both."},
+      {t:"Each government worries the other will gain more from the dam.", b:0, why:"Each government cares about who gains more, not only about its own gain. Realists call this a concern about relative gains."},
+      {t:"Growing trade makes conflict costly for both countries.", b:1, why:"The two economies depend on each other, so a conflict would cost both of them more. Liberals often make this argument."}
     ]}
    ],
    apply:{intro:"Practice on the real world: primary documents and the news you read. The second task takes a few days; come back when you have both articles.", tasks:[
@@ -2173,65 +2173,65 @@ ICA.addUnit({
   checkpoint:["e2u24-q02","e2u24-q05","e2u24-q50","e2u24-q11","e2u24-q14","e2u24-q20","e2u24-q23","e2u24-q30","e2u24-q33","e2u24-q38","e2u24-q41","e2u24-q45"],
   cpBank:[
    {id:"e2u24-cp01", lesson:"e2u24-l1", level:1, q:"Government soldiers deliberately kill 60 unarmed villagers. No armed group is present or fighting back. In UCDP’s categories, what kind of organized violence is this?", options:[
-     {t:"An intrastate conflict", why:"An intrastate conflict is fighting between a government and an armed group. Here no armed group is fighting."},
-     {t:"A non-state conflict", why:"Non-state conflict is fighting between two armed groups, neither of them a government. Here a government does the killing."},
-     {t:"An interstate conflict", why:"An interstate conflict is between two or more governments."},
-     {t:"One-sided violence", ok:true, why:"Correct. Deliberate killing of unarmed civilians by a government or an organized group is recorded as one-sided violence."}]},
+     {t:"An intrastate conflict", why:"In an intrastate conflict, a government and an armed group fight each other. Here no armed group is fighting."},
+     {t:"A non-state conflict", why:"In a non-state conflict, two armed groups fight and neither is a government. Here a government does the killing."},
+     {t:"An interstate conflict", why:"In an interstate conflict, two or more governments fight each other."},
+     {t:"One-sided violence", ok:true, why:"When a government or an organized group deliberately kills unarmed civilians, UCDP records it as one-sided violence."}]},
    {id:"e2u24-cp02", lesson:"e2u24-l10", level:1, q:"After a civil war, a country sets up local hearings in villages so that tens of thousands of lower-level cases can be handled close to where they happened. Which transitional justice tool is this?", options:[
-     {t:"An international criminal trial", why:"International trials, like the UN tribunals, hold a small number of individuals responsible. They can’t handle tens of thousands of local cases."},
-     {t:"A truth commission", why:"A truth commission establishes and publishes what happened, like Argentina’s *Nunca Más*. It doesn’t hold local hearings on each case."},
-     {t:"Reparations", why:"Reparations compensate victims and remember the dead. They don’t hear cases."},
-     {t:"Community justice", ok:true, why:"Yes. Local hearings for large numbers of cases are community justice, as with Rwanda’s gacaca courts (2002–2012)."}]},
+     {t:"An international criminal trial", why:"International trials, like those at the UN tribunals, hold a small number of individuals responsible. They can’t handle tens of thousands of local cases."},
+     {t:"A truth commission", why:"A truth commission establishes and publishes what happened, as Argentina’s did with *Nunca Más*. It doesn’t hold local hearings on each case."},
+     {t:"Reparations", why:"Reparations compensate victims and remember the dead. They don’t deal with cases against individual people."},
+     {t:"Community justice", ok:true, why:"Community justice uses local hearings to deal with large numbers of cases. Rwanda’s gacaca courts (2002–2012) are an example."}]},
    {id:"e2u24-cp03", lesson:"e2u24-l3", level:1, q:"Country A tells Country B: “Stop building that dam on our shared river by the end of the month, or we will cut off the electricity we sell you.” What is A attempting?", options:[
-     {t:"Deterrence", why:"Deterrence says “don’t do this” to prevent an action that hasn’t happened. A wants B to stop building, which B is already doing."},
-     {t:"Compellence", ok:true, why:"Right. Compellence says “stop doing this, or else”. Schelling noted it is usually harder than deterrence."},
-     {t:"Mutually assured destruction", why:"MAD describes two nuclear rivals that can each strike back after any attack. It isn’t a demand."},
-     {t:"Second-strike capability", why:"Second-strike capability is the ability to strike back after being attacked. It is a capability, not a demand."}]},
+     {t:"Deterrence", why:"Deterrence says “don’t do this” to prevent an action that hasn’t happened. B is already building the dam, and A wants it to stop."},
+     {t:"Compellence", ok:true, why:"Compellence says “stop doing this, or else”. Schelling noted that it’s usually harder than deterrence."},
+     {t:"Mutually assured destruction", why:"MAD describes two nuclear rivals that can each strike back after any attack. Country A is making a demand about a dam."},
+     {t:"Second-strike capability", why:"Second-strike capability means that a state can strike back after it has been attacked. Country A is making a demand here."}]},
    {id:"e2u24-cp04", lesson:"e2u24-l7", level:2, q:"An army plans to strike a small supply depot, a military target, next to a crowded market. It warns residents hours ahead, but still expects civilian deaths far greater than the small military gain. Which rule is most clearly breached?", options:[
      {t:"Distinction", why:"Distinction means attacking only military targets, never civilians as such. The depot is a military target, so this rule isn’t the main problem."},
      {t:"Jus ad bellum", why:"Jus ad bellum is about whether a state may use force at all. This question is about how the fighting is conducted."},
-     {t:"Proportionality", ok:true, why:"Correct. Proportionality forbids attacks where the expected harm to civilians is too great for the military gain expected."},
-     {t:"Taking precautions", why:"The army took a precaution by warning residents. The breach is that the expected harm is still excessive for the gain."}]},
+     {t:"Proportionality", ok:true, why:"Proportionality forbids an attack when the expected harm to civilians is too great for the military gain that’s expected."},
+     {t:"Taking precautions", why:"The army did take a precaution when it warned residents. The problem is that the expected harm is still too great for the gain."}]},
    {id:"e2u24-cp05", lesson:"e2u24-l2", level:2, q:"A president facing mass protests over food prices orders a confrontation with a neighbor over a disputed island, hoping the public will rally behind the government. Which explanation of war does this fit?", options:[
-     {t:"Diversionary war", ok:true, why:"Yes. The diversionary war idea says leaders in trouble at home start foreign conflicts to rally the public. It is a state-level explanation, and the evidence across cases is mixed."},
-     {t:"The Thucydides trap", why:"The Thucydides trap is about a rising power nearing a leading one, a system-level idea. This case is about a leader’s problems at home."},
-     {t:"Groupthink", why:"Groupthink is about a small group of advisers silencing doubts. The president’s motive here is support at home."},
-     {t:"The cult of the offensive", why:"The cult of the offensive was armies’ belief that attacking first is decisive. The president’s motive here is domestic support."}]},
+     {t:"Diversionary war", ok:true, why:"In a diversionary war, leaders in trouble at home start a foreign conflict to rally the public. It’s a state-level explanation, and the evidence across cases is mixed."},
+     {t:"The Thucydides trap", why:"The Thucydides trap is about a rising power nearing a leading one, which is a system-level idea. This president’s problems are at home."},
+     {t:"Groupthink", why:"In groupthink, a small group of advisers silences doubts. This president wants support at home."},
+     {t:"The cult of the offensive", why:"The cult of the offensive was the belief in many armies that attacking first is decisive. This president wants support at home."}]},
    {id:"e2u24-cp06", lesson:"e2u24-l9", level:2, q:"A minister declares that a foreign streaming service is “an existential threat to our national culture” and asks for emergency powers to ban it. Parliament and the public reject the claim. In Copenhagen School terms, what happened?", options:[
-     {t:"A successful act of securitization", why:"Securitization succeeds only when the audience accepts that extraordinary measures are justified. Here the audience rejected it."},
-     {t:"Desecuritization", why:"Desecuritization means bringing an issue that was treated as security back into ordinary politics. This issue was never accepted as security."},
-     {t:"A securitizing move that failed", ok:true, why:"Right. The minister made the speech act, but without the audience’s acceptance it remains only a securitizing move."},
-     {t:"Human security", why:"Human security is about people’s freedom from fear and want. The minister was trying to frame culture as a threat to the nation."}]},
+     {t:"A successful act of securitization", why:"Securitization succeeds only when the audience accepts that extraordinary measures are justified. Here Parliament and the public said no."},
+     {t:"Desecuritization", why:"Desecuritization means bringing an issue that was treated as security back into ordinary politics. This issue was never accepted as a security issue."},
+     {t:"A securitizing move that failed", ok:true, why:"The minister made the speech act, but the audience didn’t accept it. Without that acceptance, it remains only a securitizing move."},
+     {t:"Human security", why:"Human security is about people’s freedom from fear and want. The minister was trying to present a streaming service as a threat to the nation’s culture."}]},
    {id:"e2u24-cp07", lesson:"e2u24-l10", level:2, q:"A host government withdraws its permission for a UN peacekeeping mission and asks it to leave. Which basic principle of peacekeeping is most directly affected?", options:[
-     {t:"Impartiality", why:"Impartiality is about treating the parties even-handedly. The problem here is that a main party no longer agrees to the mission’s presence."},
-     {t:"No use of force except in self-defense", why:"This principle limits what peacekeepers may do with force. Nothing here involves fighting."},
-     {t:"Peacebuilding", why:"Peacebuilding is the longer work of making peace last. It is not one of peacekeeping’s three basic principles."},
-     {t:"Consent of the main parties", ok:true, why:"Correct. Peacekeeping rests on the consent of the main parties. When the host government withdraws consent, the mission’s basis is undermined."}]},
+     {t:"Impartiality", why:"Impartiality is about treating the parties even-handedly. The problem here is that one main party no longer agrees to the mission’s presence."},
+     {t:"No use of force except in self-defense", why:"This principle limits when peacekeepers may use force. The case doesn’t mention any fighting."},
+     {t:"Peacebuilding", why:"Peacebuilding is the longer work of making peace last. It isn’t one of the three basic principles of peacekeeping."},
+     {t:"Consent of the main parties", ok:true, why:"Peacekeeping rests on the consent of the main parties. When the host government withdraws it, the mission loses an important part of its basis."}]},
    {id:"e2u24-cp08", lesson:"e2u24-l5", level:2, q:"Villages around a lake agree catch rules that suit local fish, choose their own members to check catches, and fine repeat cheats more each time. Overfishing stops. Whose work does this support?", options:[
-     {t:"Garrett Hardin’s: shared resources are always ruined", why:"Hardin thought commons would be ruined without state control or private property. These users managed the lake themselves."},
-     {t:"Mancur Olson’s: groups can never cooperate", why:"Olson showed that large groups find cooperation hard, not impossible. And this case shows a community succeeding."},
-     {t:"Elinor Ostrom’s: users can run a commons themselves", ok:true, why:"Yes. Local rules, monitoring by users and gradually rising penalties are among the features Ostrom found in commons that lasted for centuries."},
-     {t:"Thomas Schelling’s: threats prevent attacks", why:"Schelling wrote about deterrence and compellence between states. He did not write about managing shared resources."}]},
+     {t:"Garrett Hardin’s: shared resources are always ruined", why:"Hardin thought that commons would be ruined without state control or private property. These villages managed the lake themselves."},
+     {t:"Mancur Olson’s: groups can never cooperate", why:"Olson showed that cooperation is hard for large groups, not that it’s impossible. In this case, the villages do succeed."},
+     {t:"Elinor Ostrom’s: users can run a commons themselves", ok:true, why:"The villages use local rules, monitoring by users and gradually rising penalties. Ostrom found these features in commons that lasted for centuries."},
+     {t:"Thomas Schelling’s: threats prevent attacks", why:"Schelling wrote about deterrence and compellence between states. He didn’t write about managing shared resources."}]},
    {id:"e2u24-cp09", lesson:"e2u24-l12", level:3, q:"Imagine a headline that says: “Deadliest year ever for war, warns analyst at leading think tank.” The article gives no dataset or year. What should an IR student check first?", options:[
-     {t:"Nothing more: an analyst at a leading think tank is a good enough source", why:"Experts are useful but speak from a point of view. A claim about numbers needs a source and a year."},
-     {t:"Only whether this year’s total is bigger than last year’s total", why:"That skips the key questions: which dataset, which definitions, and whether it counts deaths, rates or conflicts."},
-     {t:"Which dataset and year it uses, and whether it counts deaths or rates", ok:true, why:"Right. Conflict figures depend on the dataset’s definitions and on whether they count deaths or rates, and every number needs a source and a year. Checking who funds the think tank is a good next step."},
-     {t:"Whether several other news sites have repeated the same headline", why:"Repetition doesn’t check accuracy. Many sites can copy the same unsourced claim."}]},
+     {t:"Nothing more: an analyst at a leading think tank is a good enough source", why:"Experts are useful, but they speak from a point of view. A claim about numbers needs a source and a year."},
+     {t:"Only whether this year’s total is bigger than last year’s total", why:"This check leaves out the most important questions: which dataset and definitions were used, and whether the headline is about deaths, rates or conflicts."},
+     {t:"Which dataset and year it uses, and whether it counts deaths or rates", ok:true, why:"Conflict figures depend on the dataset’s definitions and on whether they show deaths or rates, and every number needs a source and a year. As a good next step, check who funds the think tank."},
+     {t:"Whether several other news sites have repeated the same headline", why:"A claim doesn’t become accurate because it’s repeated. Many sites can copy the same unsourced headline."}]},
    {id:"e2u24-cp10", lesson:"e2u24-l3", level:3, q:"A rising power’s navy grows close to the size of the leading power’s. Each side’s new ships alarm the other, which builds more. Which pair of ideas describes this best?", options:[
-     {t:"Power transition, and an arms race driven by the security dilemma", ok:true, why:"Correct. A challenger nearing the leader is power transition theory (a system-level idea). Each side building in response to the other is an arms race, the security dilemma in motion."},
-     {t:"Diversionary war, and compellence", why:"Diversion is about leaders rallying the public at home, and compellence is a demand to stop something. Neither describes two navies racing."},
-     {t:"The greed explanation of civil war, and a commitment problem", why:"Greed (opportunity) explains rebellions inside countries. This is a rivalry between two states building ships."},
-     {t:"Groupthink at the individual level, and mutually assured destruction", why:"Nothing here describes a small group silencing doubts, and MAD refers to nuclear second-strike forces, not a naval race."}]},
+     {t:"Power transition, and an arms race driven by the security dilemma", ok:true, why:"When a challenger nears the leading power, power transition theory applies, which is a system-level idea. Each side also builds more ships because the other does, and that’s an arms race driven by the security dilemma."},
+     {t:"Diversionary war, and compellence", why:"In a diversionary war, leaders want to rally the public at home, and compellence is a demand to stop something. Neither one describes two navies racing."},
+     {t:"The greed explanation of civil war, and a commitment problem", why:"Greed (opportunity) explains rebellions inside countries. This case is about a rivalry between two states that are building ships."},
+     {t:"Groupthink at the individual level, and mutually assured destruction", why:"The case doesn’t mention a small group silencing doubts, and MAD refers to nuclear second-strike forces, not a naval race."}]},
    {id:"e2u24-cp11", lesson:"e2u24-l10", level:3, q:"In peace talks, rebel leaders say they will sign only if they are promised amnesty. Human rights groups warn that amnesty invites future abuse. Which dilemma is this, and why might the rebels insist?", options:[
-     {t:"Positive versus negative peace; the rebel leaders are caught in groupthink", why:"Galtung’s terms describe kinds of peace, not this trade-off. And nothing suggests a small group silencing doubts."},
-     {t:"Peace versus justice; disarmed rebels fear later punishment (a commitment problem)", ok:true, why:"Right. Trading prosecution for peace is the peace versus justice dilemma. Rebels asked to give up their weapons fear the government will break its promises later."},
-     {t:"There is no dilemma: research proves that amnesty always ends civil wars", why:"The unit says this dilemma has no single answer. Some argue amnesties help end wars; others argue impunity invites future abuse."},
-     {t:"Hard versus soft power; amnesty is an indivisible issue for both sides", why:"Amnesty can be offered or not, in many forms, so it isn’t indivisible. And the trade-off is about justice, not kinds of power."}]},
+     {t:"Positive versus negative peace; the rebel leaders are caught in groupthink", why:"Galtung’s terms describe kinds of peace, not this trade-off. The case also doesn’t mention a small group silencing doubts."},
+     {t:"Peace versus justice; disarmed rebels fear later punishment (a commitment problem)", ok:true, why:"Giving up prosecution to get peace is the peace versus justice dilemma. The rebels have to hand in their weapons, and they’re afraid that the government will break its promises afterward."},
+     {t:"There is no dilemma: research proves that amnesty always ends civil wars", why:"Research hasn’t settled this dilemma. Some people argue that amnesties help end wars, and others argue that impunity invites future abuse."},
+     {t:"Hard versus soft power; amnesty is an indivisible issue for both sides", why:"Amnesty can take many forms, so it isn’t indivisible. The trade-off here is also about justice, not about kinds of power."}]},
    {id:"e2u24-cp12", lesson:"e2u24-l11", level:3, q:"A government calls climate change “an existential threat to our nation” and passes emergency laws that cut its emissions fast. Its neighbors keep emitting, saving money while still enjoying any benefit to the climate. Which two concepts fit?", options:[
-     {t:"Desecuritization, and a solved tragedy of the commons", why:"The government moved climate into emergency politics, the opposite of desecuritization. And with neighbors still emitting, the commons problem isn’t solved."},
-     {t:"Deterrence, and Ostrom’s local rules for managing a commons", why:"Deterrence prevents attacks by threatening costs. Ostrom’s rules are about users jointly managing a commons, which is missing here."},
-     {t:"Human security, and compellence aimed at the neighbors", why:"Nothing threatens the neighbors to make them stop. And the government framed the issue as a threat to the nation, not to people’s daily lives."},
-     {t:"Securitization, and neighbors free riding on a global public good", ok:true, why:"Yes. Calling climate an existential threat to justify emergency measures is securitization. The neighbors enjoy a shared benefit without paying for it: free riding."}]}
+     {t:"Desecuritization, and a solved tragedy of the commons", why:"Desecuritization would move climate back into ordinary politics, but this government moved it into emergency politics. The commons problem isn’t solved either, because the neighbors are still emitting."},
+     {t:"Deterrence, and Ostrom’s local rules for managing a commons", why:"Deterrence prevents attacks by threatening costs. Ostrom’s rules need users who manage a commons together, and these neighbors don’t."},
+     {t:"Human security, and compellence aimed at the neighbors", why:"Nobody is threatening the neighbors to make them stop. The government also spoke of a threat to the nation, not to people’s daily lives."},
+     {t:"Securitization, and neighbors free riding on a global public good", ok:true, why:"The government calls climate change an existential threat to justify emergency measures, which is securitization. The neighbors are free riding because they enjoy a shared benefit without paying for it."}]}
   ],
   codex:[
 {
@@ -2899,7 +2899,7 @@ ICA.addUnit({
   {
    "t": "Judges see reasonable grounds to believe the person committed a crime",
    "ok": true,
-   "why": "Correct. It is an early step in a case, and guilt must still be proved at trial."
+   "why": "A warrant is an early step in a case, and guilt must still be proved at trial."
   },
   {
    "t": "The Security Council has voted to punish the person’s home state",
@@ -2907,7 +2907,7 @@ ICA.addUnit({
   },
   {
    "t": "Most UN member states consider the person guilty",
-   "why": "States don’t vote on ICC warrants. Judges decide."
+   "why": "States don’t vote on ICC warrants. The Court’s judges decide."
   }
  ]
 },
@@ -2920,7 +2920,7 @@ ICA.addUnit({
   {
    "t": "The army and the Rapid Support Forces (RSF)",
    "ok": true,
-   "why": "Correct. The RSF is a paramilitary force. The two took power together in a coup in 2021."
+   "why": "The RSF is a paramilitary force. It took power together with the army in a coup in 2021, and the two later turned against each other."
   },
   {
    "t": "The governments of Sudan and South Sudan",
@@ -2948,12 +2948,12 @@ ICA.addUnit({
   },
   {
    "t": "“Nobody can say anything about the number of deaths in Gaza.”",
-   "why": "There is a published count with a named source. Its limits should be stated, not used to dismiss it."
+   "why": "There is a published count with a named source. You should state its limits, but they aren’t a reason to ignore it."
   },
   {
    "t": "“Gaza’s Ministry of Health had recorded 74,903 deaths by December 14, 2026.”",
    "ok": true,
-   "why": "Correct. It gives the source, the figure and the date, and claims no more than the source does."
+   "why": "This sentence gives the source, the figure and the date, and it claims no more than the source does."
   },
   {
    "t": "“Some 74,903 people died in Gaza, mostly soldiers of the two armies.”",
@@ -2973,7 +2973,7 @@ ICA.addUnit({
   },
   {
    "t": "A final judgment that ended the case",
-   "why": "The case was still going on in December 2026."
+   "why": "There was no final judgment yet. The case was still going on in December 2026."
   },
   {
    "t": "A recommendation that Russia was free to ignore",
@@ -2982,7 +2982,7 @@ ICA.addUnit({
   {
    "t": "A binding, urgent order while the case went on",
    "ok": true,
-   "why": "Correct. These orders are called provisional measures. They don’t decide who is right in the end."
+   "why": "Orders like this are called provisional measures. They don’t decide who is right in the end."
   }
  ]
 },
@@ -2994,20 +2994,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "Russia launched a full-scale invasion of Ukraine on February 24, 2022.",
-   "why": "This is a documented fact. It can be stated plainly."
+   "why": "The invasion and its date are documented facts, so Tomás can state them plainly."
   },
   {
    "t": "NATO’s growth forced Russia to act.",
    "ok": true,
-   "why": "Correct. This is an argument about causes. Russia’s government makes it, Ukraine rejects it and scholars disagree, so he should name who says it."
+   "why": "This sentence makes an argument about causes. Russia’s government says it, Ukraine rejects it and scholars disagree, so Tomás should name who says it."
   },
   {
    "t": "Hamas and other groups took hostages on October 7, 2023.",
-   "why": "This is a documented fact. It can be stated plainly."
+   "why": "The hostage-taking is a documented fact, so Tomás can state it plainly."
   },
   {
    "t": "The General Assembly voted 153 to 10 for a ceasefire in Gaza in December 2023.",
-   "why": "This is in the UN’s public voting record. It can be stated plainly."
+   "why": "The UN’s public voting record shows this result, so Tomás can state it plainly."
   }
  ]
 },
@@ -3019,465 +3019,465 @@ ICA.addUnit({
  "options": [
   {
    "t": "Which report was shared by more people online",
-   "why": "Popularity says nothing about how the deaths were counted."
+   "why": "The number of shares tells Priya nothing about how the deaths were counted."
   },
   {
    "t": "Which of the two wars gets more attention in her own country’s news",
-   "why": "Coverage is a poor guide to scale, as Sudan’s war shows."
+   "why": "The amount of news coverage is a poor guide to how deadly a war is, as Sudan’s war shows."
   },
   {
    "t": "Whether both counts include the same groups and the same period",
    "ok": true,
-   "why": "Correct. One count may include only verified civilian deaths and the other all deaths. Then they can’t be compared directly."
+   "why": "One report may count only verified civilian deaths, and the other may count all deaths. In that case, Priya can’t compare them directly."
   },
   {
    "t": "Whether the numbers have been rounded to the nearest thousand",
-   "why": "Rounding changes little here. What was counted matters far more."
+   "why": "Rounding changes these numbers very little. What was counted matters far more."
   }
  ]
 },
    /* ---- Lesson 1 · What counts as armed conflict ---- */
    {id:"e2u24-q01", lesson:"e2u24-l1", level:1, q:"In UCDP’s definitions, what is the minimum for a state-based armed conflict to be recorded in a given year?", options:[
-     {t:"At least 25 battle-related deaths in one calendar year", ok:true, why:"That is UCDP’s threshold for a state-based armed conflict, which must have a government on at least one side."},
-     {t:"At least 1,000 battle-related deaths in one calendar year", why:"1,000 is the threshold for a war, not for an armed conflict."},
-     {t:"A formal declaration of war by a government", why:"Formal declarations are rare today; UCDP counts deaths and parties, not declarations."},
-     {t:"Fighting between two armed groups, neither of them a government", why:"That is non-state conflict, which is recorded separately. State-based conflict needs a government on one side."}
+     {t:"At least 25 battle-related deaths in one calendar year", ok:true, why:"UCDP uses this threshold for a state-based armed conflict, which must also have a government on at least one side."},
+     {t:"At least 1,000 battle-related deaths in one calendar year", why:"A war needs 1,000 battle-related deaths. An armed conflict is recorded at a lower number."},
+     {t:"A formal declaration of war by a government", why:"Governments rarely declare war formally today. UCDP looks at the number of deaths and at who is fighting."},
+     {t:"Fighting between two armed groups, neither of them a government", why:"UCDP calls this a non-state conflict and records it separately. A state-based conflict needs a government on one side."}
    ]},
    {id:"e2u24-q02", lesson:"e2u24-l1", level:2, q:"A government fights rebels at home. In 2022 a neighboring state’s troops fight beside the government. In 2024 those troops go home, and the neighbor sends only weapons. How does UCDP classify the conflict in 2024?", options:[
-     {t:"Intrastate", ok:true, why:"Right. UCDP classifies each year. Once foreign troops stop fighting, weapons alone don’t make it internationalized, so in 2024 it is intrastate again."},
-     {t:"Internationalized intrastate, because it was in 2022", why:"The category can change from year to year. In 2024 no foreign troops take part in the fighting."},
-     {t:"Interstate", why:"Interstate means two governments fight each other. Here a government fights rebels."},
-     {t:"Non-state conflict", why:"Non-state means neither side is a government. Here the government is a main party."}
+     {t:"Intrastate", ok:true, why:"UCDP classifies each year separately. Once the foreign troops stop fighting, weapons alone don’t make the conflict internationalized, so in 2024 it’s intrastate again."},
+     {t:"Internationalized intrastate, because it was in 2022", why:"The category can change from year to year. In 2024, no foreign troops take part in the fighting."},
+     {t:"Interstate", why:"In an interstate conflict, two governments fight each other. Here a government fights rebels."},
+     {t:"Non-state conflict", why:"In a non-state conflict, neither side is a government. Here the government is a main party."}
    ]},
    {id:"e2u24-q03", lesson:"e2u24-l1", level:1, q:"Which kind of armed conflict has been the most common in UCDP’s records since 1946?", options:[
-     {t:"Conflicts inside countries between a government and armed groups", ok:true, why:"Intrastate conflicts, many internationalized, make up most conflicts since 1946."},
+     {t:"Conflicts inside countries between a government and armed groups", ok:true, why:"Most conflicts since 1946 have been intrastate, and many of those were internationalized."},
      {t:"Wars between states", why:"Interstate wars became rare after 1945, even though 2025 had an unusually high number of interstate conflicts (8)."},
-     {t:"Colonial (extrasystemic) wars", why:"These were important until decolonization but have been rare for decades."},
+     {t:"Colonial (extrasystemic) wars", why:"Colonial wars were important until decolonization, but they’ve been rare for decades."},
      {t:"Wars between great powers", why:"No great powers have fought each other directly since 1945."}
    ]},
    {id:"e2u24-q46", lesson:"e2u24-l1", level:2, q:"Suppose a conflict between a government and rebels caused 700 battle deaths in 2023 and 1,100 in 2024. How does UCDP record it?", options:[
-     {t:"An armed conflict in 2023, and a war in 2024", ok:true, why:"Right. UCDP checks each calendar year. 700 passes the 25-death threshold but not 1,000; 1,100 passes 1,000."},
-     {t:"A war in both years, because 1,800 people died in total", why:"UCDP doesn’t add years together. Each calendar year is checked on its own."},
-     {t:"Not recorded in 2023, because only wars are recorded", why:"Armed conflicts from 25 battle deaths a year are recorded. Wars are the subset with 1,000 or more."},
-     {t:"A war in neither year, because no one declared war", why:"UCDP counts deaths and sides, not declarations of war."}
+     {t:"An armed conflict in 2023, and a war in 2024", ok:true, why:"UCDP checks each calendar year. In 2023, 700 deaths is over the 25-death threshold but under 1,000. In 2024, 1,100 deaths is over 1,000."},
+     {t:"A war in both years, because 1,800 people died in total", why:"UCDP doesn’t add years together. It checks each calendar year on its own."},
+     {t:"Not recorded in 2023, because only wars are recorded", why:"UCDP records armed conflicts from 25 battle deaths a year. Wars are the ones with 1,000 or more."},
+     {t:"A war in neither year, because no one declared war", why:"UCDP counts deaths and looks at the sides. It doesn’t need a declaration of war."}
    ]},
    {id:"e2u24-q47", lesson:"e2u24-l1", level:2, q:"A wave of street riots, with no organized armed group behind them, leaves 40 people dead in a year. Does UCDP record a state-based armed conflict?", options:[
-     {t:"No: there is no organized armed side fighting over government or territory", ok:true, why:"Right. The deaths are serious, but an armed conflict needs organized sides and a dispute over government or territory."},
-     {t:"Yes, because 40 is more than 25", why:"The number passes 25, but the other conditions are missing: organized armed sides and a political dispute."},
+     {t:"No: there is no organized armed side fighting over government or territory", ok:true, why:"The deaths are serious, but an armed conflict needs organized sides and a dispute over government or territory."},
+     {t:"Yes, because 40 is more than 25", why:"The number is over 25, but the other conditions are missing. There are no organized armed sides and no dispute over government or territory."},
      {t:"Yes, as a war", why:"A war needs 1,000 battle-related deaths in a year, as well as organized sides."},
-     {t:"Yes, as an interstate conflict", why:"Interstate means two governments fight each other. Nothing like that happens here."}
+     {t:"Yes, as an interstate conflict", why:"In an interstate conflict, two governments fight each other. These riots don’t involve a second government."}
    ]},
    {id:"e2u24-q48", lesson:"e2u24-l1", level:1, q:"What does UCDP call a conflict between a state and a group outside its own territory, such as most colonial wars?", options:[
-     {t:"Extrasystemic", ok:true, why:"Right. Extrasystemic conflicts, mostly colonial wars, were common until decolonization."},
-     {t:"Interstate", why:"Interstate conflicts are between two or more governments."},
-     {t:"Non-state", why:"Non-state conflicts have no government on either side."},
-     {t:"Internationalized intrastate", why:"That is fighting inside a country with foreign troops taking part, not a state fighting a group abroad."}
+     {t:"Extrasystemic", ok:true, why:"Extrasystemic conflicts were mostly colonial wars, and they were common until decolonization."},
+     {t:"Interstate", why:"In an interstate conflict, two or more governments fight each other."},
+     {t:"Non-state", why:"In a non-state conflict, there’s no government on either side."},
+     {t:"Internationalized intrastate", why:"In an internationalized intrastate conflict, the fighting is inside a country and foreign troops take part. Here a state fights a group abroad."}
    ]},
    /* ---- Lesson 2 · Reading conflict numbers ---- */
    {id:"e2u24-q04", lesson:"e2u24-l6", level:2, q:"Which statement about UCDP’s figures for 2025 (released June 2026) is accurate?", options:[
-     {t:"It recorded 65 conflicts, 13 of them wars", ok:true, why:"Those are UCDP’s reported figures for 2025: 65 state-based conflicts, the most since 1946."},
+     {t:"It recorded 65 conflicts, 13 of them wars", ok:true, why:"UCDP reported 65 state-based conflicts for 2025, the most since 1946, and 13 of them were wars."},
      {t:"It recorded 65 wars, each with at least 1,000 deaths", why:"Only 13 of the 65 conflicts reached the 1,000-death level of a war."},
-     {t:"It found 2025 was the deadliest year in human history", why:"UCDP called it the second-deadliest year since 1994; the world wars were far deadlier."},
-     {t:"It found there were no wars between states", why:"UCDP recorded 8 interstate conflicts in 2025, the highest since 1946."}
+     {t:"It found 2025 was the deadliest year in human history", why:"UCDP called 2025 the second-deadliest year since 1994, and the world wars were far deadlier."},
+     {t:"It found there were no wars between states", why:"UCDP recorded 8 interstate conflicts in 2025, the highest number since 1946."}
    ]},
    {id:"e2u24-q05", lesson:"e2u24-l6", level:3, q:"Amara reads: “Conflict deaths in 2025 were lower than in some years of the 1980s, so the world is safer now.” What is the most important question to ask first?", options:[
-     {t:"Are they totals or rates, and from which dataset?", ok:true, why:"Check whether figures are absolute numbers or rates per person, and which definitions are used. Population has grown a lot and datasets differ, so comparing years needs the same definitions and, ideally, rates."},
-     {t:"Which side was right in the 1980s wars?", why:"Judging sides doesn’t help check a statistical comparison."},
-     {t:"Whether the writer likes the United Nations or not", why:"The writer’s opinions don’t tell you whether the numbers are comparable."},
-     {t:"Whether any wars at all have happened since 2000", why:"Obviously they have; that doesn’t test the claim about comparing death levels."}
+     {t:"Are they totals or rates, and from which dataset?", ok:true, why:"Population has grown a lot since the 1980s, and datasets use different definitions. To compare years fairly, Amara needs the same definitions and, ideally, rates per person."},
+     {t:"Which side was right in the 1980s wars?", why:"Deciding which side was right doesn’t help Amara check a comparison of numbers."},
+     {t:"Whether the writer likes the United Nations or not", why:"The writer’s opinions don’t tell Amara whether the numbers can be compared."},
+     {t:"Whether any wars at all have happened since 2000", why:"There have clearly been wars since 2000, but this doesn’t test the claim about how many people died."}
    ]},
    {id:"e2u24-q06", lesson:"e2u24-l6", level:1, q:"What does UCDP’s count of battle-related deaths leave out?", options:[
-     {t:"Deaths caused indirectly by war, such as from hunger or disease", ok:true, why:"UCDP counts deaths from violence itself; indirect deaths are much harder to measure and are not included."},
-     {t:"Civilians killed in crossfire during battles", why:"Civilians caught in the fighting are included in battle-related deaths."},
-     {t:"Soldiers killed in fighting", why:"Soldiers killed in battle are the core of the count."},
-     {t:"Deaths in internationalized conflicts", why:"Internationalized conflicts are state-based and their battle deaths are counted."}
+     {t:"Deaths caused indirectly by war, such as from hunger or disease", ok:true, why:"UCDP counts deaths from the violence itself. Indirect deaths are much harder to measure, so they aren’t included."},
+     {t:"Civilians killed in crossfire during battles", why:"Civilians who are caught in the fighting are included in battle-related deaths."},
+     {t:"Soldiers killed in fighting", why:"Soldiers killed in battle are the main part of this count."},
+     {t:"Deaths in internationalized conflicts", why:"Internationalized conflicts are state-based, so their battle deaths are counted."}
    ]},
    {id:"e2u24-q07", lesson:"e2u24-l6", level:2, q:"Which pair of works represents the two sides of the debate about whether war is declining?", options:[
-     {t:"Pinker’s *The Better Angels of Our Nature* and Braumoeller’s *Only the Dead*", ok:true, why:"Pinker (2011) argued for a long-run decline; Braumoeller (2019) found no clear decline in how often wars start."},
-     {t:"Pinker’s *The Better Angels of Our Nature* and Goldstein’s *Winning the War on War*", why:"Both books argued that war has declined. They are on the same side of the debate."},
-     {t:"Braumoeller’s *Only the Dead* and the work of Cirillo and Taleb", why:"Both are on the skeptical side. Neither argues that war has declined."},
-     {t:"The UN Charter and the UCDP definitions", why:"One is a treaty and the other a set of coding rules. Neither is research on trends in war."}
+     {t:"Pinker’s *The Better Angels of Our Nature* and Braumoeller’s *Only the Dead*", ok:true, why:"Pinker (2011) argued that war has declined over the long run. Braumoeller (2019) found no clear decline in how often wars start."},
+     {t:"Pinker’s *The Better Angels of Our Nature* and Goldstein’s *Winning the War on War*", why:"Pinker and Goldstein both argued that war has declined, so they’re on the same side of the debate."},
+     {t:"Braumoeller’s *Only the Dead* and the work of Cirillo and Taleb", why:"Braumoeller, Cirillo and Taleb are all on the skeptical side. None of them argues that war has declined."},
+     {t:"The UN Charter and the UCDP definitions", why:"The UN Charter is a treaty, and the UCDP definitions are a set of coding rules. Neither one is research on trends in war."}
    ]},
    {id:"e2u24-q09", lesson:"e2u24-l6", level:3, q:"Kenji reads that a conflict’s best estimate is 2,000 deaths in one year, with a low estimate of 1,600 and a high estimate of 3,100. How should he report it?", options:[
-     {t:"About 2,000 (the best estimate), with a range of 1,600 to 3,100, and the source", ok:true, why:"Right. The best estimate is the most likely figure, and the range shows how uncertain it is. The source and its release show where the figure comes from."},
-     {t:"Exactly 3,100 deaths, because the highest figure is always the safest one to report", why:"The high estimate is the upper end of a range, not the most likely figure. Reporting it alone overstates what is known."},
-     {t:"Exactly 1,600 deaths, because only confirmed deaths count", why:"The low estimate is the lower end of the range. UCDP’s best estimate is 2,000."},
-     {t:"No number at all, because estimates are useless", why:"Estimates with a range are useful. They tell you both the likely figure and how sure researchers are."}
+     {t:"About 2,000 (the best estimate), with a range of 1,600 to 3,100, and the source", ok:true, why:"The best estimate is the most likely figure, and the range shows how uncertain it is. With the source and its release, readers can see where the figure comes from."},
+     {t:"Exactly 3,100 deaths, because the highest figure is always the safest one to report", why:"The high estimate is the upper end of a range, not the most likely figure. If Kenji reports it alone, he overstates what is known."},
+     {t:"Exactly 1,600 deaths, because only confirmed deaths count", why:"The low estimate is only the lower end of the range. UCDP’s best estimate is 2,000."},
+     {t:"No number at all, because estimates are useless", why:"Estimates with a range are useful. They tell you the likely figure and how sure the researchers are."}
    ]},
    {id:"e2u24-q49", lesson:"e2u24-l6", level:2, q:"Why do researchers often compare conflict deaths per 100,000 people, rather than total deaths, across decades?", options:[
-     {t:"The world’s population has more than tripled since 1950, so totals mislead", ok:true, why:"Right. The same total is a smaller share of people today. A rate per 100,000 adjusts for population, so years with very different populations can be compared fairly."},
-     {t:"Total deaths are never reported", why:"UCDP reports totals, with best, low and high estimates. Rates add a second view."},
-     {t:"Rates include the indirect deaths from hunger and disease that totals leave out", why:"A rate uses the same deaths as the total. It only divides them by the population."},
-     {t:"Rates always make the present look worse", why:"A rate can make a period look better or worse. It shows the share of people affected."}
+     {t:"The world’s population has more than tripled since 1950, so totals mislead", ok:true, why:"Because there are more people today, the same total is a smaller share of them. A rate per 100,000 adjusts for population, so you can fairly compare years with very different populations."},
+     {t:"Total deaths are never reported", why:"UCDP does report totals, with best, low and high estimates. Rates give a second view."},
+     {t:"Rates include the indirect deaths from hunger and disease that totals leave out", why:"A rate uses the same deaths as the total and only divides them by the population."},
+     {t:"Rates always make the present look worse", why:"A rate can make a period look better or worse. It shows what share of people was affected."}
    ]},
    /* ---- Lesson 3 · The rules of war ---- */
    {id:"e2u24-q08", lesson:"e2u24-l7", level:2, q:"In international humanitarian law, what does the principle of distinction require?", options:[
-     {t:"Attacking only combatants and military targets", ok:true, why:"Civilians as such must never be attacked. Distinction separates those who may be targeted from those who are protected."},
-     {t:"Declaring war before fighting", why:"Declarations aren’t what distinction is about; it concerns who and what may be attacked."},
+     {t:"Attacking only combatants and military targets", ok:true, why:"Distinction separates the people who may be attacked from the people who are protected. Civilians as such must never be attacked."},
+     {t:"Declaring war before fighting", why:"Distinction isn’t about declaring war. It’s about who and what may be attacked."},
      {t:"Only the side that was attacked first must follow the rules", why:"The law of armed conflict binds every side, whoever started the war."},
-     {t:"Using the same weapons as the enemy", why:"Distinction doesn’t require matching weapons; it requires telling combatants from civilians."}
+     {t:"Using the same weapons as the enemy", why:"An army doesn’t need the same weapons as its enemy. Distinction is about telling combatants from civilians."}
    ]},
    {id:"e2u24-q50", lesson:"e2u24-l7", level:2, q:"State A invades State B without any lawful reason. B’s soldiers then shell a town in A full of civilians, saying A started the war. What does humanitarian law say?", options:[
-     {t:"B’s soldiers break jus in bello: the rules for fighting bind every side, whoever started the war", ok:true, why:"Right. A broke jus ad bellum, but that doesn’t free B from jus in bello. Attacking civilians is forbidden for every side."},
-     {t:"B is allowed to do anything, because it is defending itself", why:"Self-defense makes B’s use of force lawful. But every attack must still follow the three rules for fighting."},
-     {t:"Only A can break humanitarian law, because A started the war", why:"The rules apply equally to every side. That is the equal application of the law."},
-     {t:"Humanitarian law doesn’t apply to wars between states", why:"It applies to all armed conflicts, between states and inside them."}
+     {t:"B’s soldiers break jus in bello: the rules for fighting bind every side, whoever started the war", ok:true, why:"A broke jus ad bellum when it invaded, but B still has to follow jus in bello. Attacking civilians is forbidden for every side."},
+     {t:"B is allowed to do anything, because it is defending itself", why:"B may lawfully use force to defend itself, but every attack must still follow the three rules for fighting."},
+     {t:"Only A can break humanitarian law, because A started the war", why:"The rules bind every side in the same way. This is called the equal application of the law."},
+     {t:"Humanitarian law doesn’t apply to wars between states", why:"Humanitarian law applies to all armed conflicts, both between states and inside them."}
    ]},
    {id:"e2u24-q51", lesson:"e2u24-l7", level:1, q:"Which treaties has every state in the world joined?", options:[
-     {t:"The four Geneva Conventions of 1949", ok:true, why:"Right. They are among the very few treaties with universal membership."},
-     {t:"The Additional Protocols of 1977", why:"They are widely joined, but not by every state."},
-     {t:"The Rome Statute of the International Criminal Court", why:"Many states, including several large ones, have not joined the ICC."},
-     {t:"The UCDP definitions", why:"These are a research project’s coding rules, not a treaty."}
+     {t:"The four Geneva Conventions of 1949", ok:true, why:"The Geneva Conventions are among the very few treaties that every state has joined."},
+     {t:"The Additional Protocols of 1977", why:"Many states have joined the Additional Protocols, but not all of them."},
+     {t:"The Rome Statute of the International Criminal Court", why:"Many states, including several large ones, haven’t joined the ICC."},
+     {t:"The UCDP definitions", why:"The UCDP definitions are a research project’s coding rules, not a treaty."}
    ]},
    {id:"e2u24-q52", lesson:"e2u24-l7", level:2, q:"Before striking an enemy radar station, an army warns nearby residents by radio and attacks at night, when the nearby market is closed. Which rule is it mainly following?", options:[
-     {t:"Precaution", ok:true, why:"Right. Warnings and choosing the time of an attack are steps to spare civilians: precaution."},
-     {t:"Jus ad bellum", why:"Jus ad bellum is about whether force may be used at all. This is about how an attack is carried out."},
-     {t:"The “new wars” argument", why:"Kaldor’s “new wars” argument is a claim about how wars changed after the Cold War. It isn’t a rule of conduct."},
-     {t:"Equal application", why:"Equal application means both sides must follow jus in bello, whoever started the war. It doesn’t name the steps this army took to spare civilians."}
+     {t:"Precaution", ok:true, why:"The army warned the residents and chose a time when the market was closed. Precaution means taking steps like these to spare civilians."},
+     {t:"Jus ad bellum", why:"Jus ad bellum is about whether force may be used at all. This case is about how an attack is carried out."},
+     {t:"The “new wars” argument", why:"Kaldor’s “new wars” argument is a claim about how wars changed after the Cold War. It isn’t a rule for fighting."},
+     {t:"Equal application", why:"Equal application means that both sides must follow jus in bello, whoever started the war. It doesn’t name the steps this army took to spare civilians."}
    ]},
    {id:"e2u24-q53", lesson:"e2u24-l7", level:2, q:"Which statement fits Mary Kaldor’s “new wars” argument?", options:[
-     {t:"Wars over identity, fought by networks of armed groups, mostly against civilians", ok:true, why:"Right. Kaldor also argued that these wars were funded through global criminal economies."},
+     {t:"Wars over identity, fought by networks of armed groups, mostly against civilians", ok:true, why:"Kaldor also argued that these wars were paid for through global criminal economies."},
      {t:"Wars between great powers became more common after the Cold War ended", why:"Kaldor wrote about conflicts inside countries, not wars between great powers."},
-     {t:"Wars after 1990 were mainly about ideology, just as in the Cold War", why:"She argued the opposite: identity more than ideology."},
-     {t:"Civilians suffer less in new wars than in the old wars between states", why:"She argued that new wars are fought mostly against civilians."}
+     {t:"Wars after 1990 were mainly about ideology, just as in the Cold War", why:"Kaldor argued the opposite. In her view, new wars are more about identity than ideology."},
+     {t:"Civilians suffer less in new wars than in the old wars between states", why:"Kaldor argued that new wars are fought mostly against civilians."}
    ]},
    {id:"e2u24-q54", lesson:"e2u24-l7", level:1, q:"What is a lethal autonomous weapons system?", options:[
-     {t:"A weapon that can select and attack a target without a person deciding", ok:true, why:"Right. No person decides each attack. That is why the debate centers on human control over decisions to kill."},
-     {t:"A drone flown by a pilot who sits at a screen thousands of kilometers away", why:"A remotely piloted drone still has a person deciding each attack."},
-     {t:"Any weapon that uses a computer", why:"Many weapons use computers. What makes a system autonomous is that it chooses and attacks targets by itself."},
-     {t:"A nuclear missile", why:"Nuclear missiles are a different category. Autonomy is about who decides each attack."}
+     {t:"A weapon that can select and attack a target without a person deciding", ok:true, why:"With these systems, no person decides on each attack. For this reason, the debate centers on human control over decisions to kill."},
+     {t:"A drone flown by a pilot who sits at a screen thousands of kilometers away", why:"With a remotely piloted drone, a person still decides on each attack."},
+     {t:"Any weapon that uses a computer", why:"Many weapons use computers. A weapon is autonomous only if it chooses and attacks targets by itself."},
+     {t:"A nuclear missile", why:"A nuclear missile belongs to a different category. Autonomy is about who decides on each attack."}
    ]},
    /* ---- Lesson 4 · Why wars start ---- */
    {id:"e2u24-q10", lesson:"e2u24-l2", level:1, q:"What is the difference between the immediate and the underlying causes of a war?", options:[
-     {t:"The immediate cause is the spark; underlying causes are the fuel", ok:true, why:"The immediate cause sets the war off; underlying causes are the conditions that made the spark dangerous, like a cigarette in a dry forest."},
-     {t:"Immediate causes are economic; underlying causes are political", why:"Either kind of cause can be economic, political or something else; the difference is about timing and depth."},
-     {t:"Immediate causes really matter; underlying causes are just background", why:"Without the underlying causes, the spark would usually not have started a war."},
-     {t:"They are two names for the same thing", why:"Historians distinguish them carefully, as in 1914."}
+     {t:"The immediate cause is the spark; underlying causes are the fuel", ok:true, why:"The immediate cause sets the war off, like a cigarette dropped in a dry forest. The underlying causes are the conditions that made the spark so dangerous."},
+     {t:"Immediate causes are economic; underlying causes are political", why:"Both kinds of cause can be economic, political or something else. They differ in timing and in how deep they go."},
+     {t:"Immediate causes really matter; underlying causes are just background", why:"Without the underlying causes, the spark usually wouldn’t have started a war."},
+     {t:"They are two names for the same thing", why:"Historians carefully separate the two, for example when they write about 1914."}
    ]},
    {id:"e2u24-q11", lesson:"e2u24-l2", level:2, q:"“The war happened because a rising power’s growth frightened the established power.” At which level of analysis is this explanation?", options:[
-     {t:"The international system", ok:true, why:"A shift in how power is spread between states is a system-level (third image) explanation."},
-     {t:"The individual", why:"It isn’t about any one leader’s personality or beliefs."},
-     {t:"The state", why:"It isn’t about how either country is governed inside."},
-     {t:"No level: it is an immediate cause", why:"A long-term power shift is an underlying cause, at the system level."}
+     {t:"The international system", ok:true, why:"Power is shifting between two states, so this is a system-level (third image) explanation."},
+     {t:"The individual", why:"The sentence doesn’t mention any leader’s personality or beliefs."},
+     {t:"The state", why:"The sentence doesn’t say how either country is governed inside."},
+     {t:"No level: it is an immediate cause", why:"A long-term power shift is an underlying cause, and it does belong to one of the three levels."}
    ]},
    {id:"e2u24-q15", lesson:"e2u24-l2", level:1, q:"Which alliance bloc did France, Russia and Britain form before 1914?", options:[
      {t:"The Triple Entente", ok:true, why:"France, Russia and Britain made up the Triple Entente."},
-     {t:"The Triple Alliance", why:"The Triple Alliance was Germany, Austria-Hungary and Italy."},
+     {t:"The Triple Alliance", why:"Germany, Austria-Hungary and Italy formed the Triple Alliance."},
      {t:"NATO", why:"NATO was founded in 1949, long after the First World War."},
-     {t:"The Concert of Europe", why:"The Concert of Europe was the 19th-century system of great-power consultation after 1815."}
+     {t:"The Concert of Europe", why:"The Concert of Europe was a 19th-century system in which the great powers consulted each other after 1815."}
    ]},
    {id:"e2u24-q17", lesson:"e2u24-l2", level:2, q:"At which level does Robert Jervis’s *Perception and Misperception in International Politics* (1976) mainly explain war?", options:[
-     {t:"The individual level", ok:true, why:"It focuses on how leaders perceive and misjudge rivals."},
-     {t:"The state level", why:"Jervis’s focus is on decision-makers’ minds, not the type of government."},
-     {t:"The system level", why:"Misperception is about individuals, not the distribution of power."},
-     {t:"It isn’t about the causes of war", why:"Misperception is one of the best-known individual-level explanations of war."}
+     {t:"The individual level", ok:true, why:"The book focuses on how leaders see their rivals and misjudge them."},
+     {t:"The state level", why:"Jervis looks at the minds of decision-makers, not at the type of government."},
+     {t:"The system level", why:"Misperception happens in the minds of individuals. The system level is about how power is spread between states."},
+     {t:"It isn’t about the causes of war", why:"The book does explain war. Its idea of misperception is one of the best-known explanations of why wars happen."}
    ]},
    {id:"e2u24-q55", lesson:"e2u24-l2", level:2, q:"Many historians see Argentina’s 1982 landing on the Falkland Islands (Islas Malvinas) partly as a move by a government in crisis. In their view, the military government wanted to win public support. Which level and idea does this use?", options:[
-     {t:"The state level: diversionary war", ok:true, why:"Right. Trouble at home and a foreign conflict to rally the public is the diversionary idea, a second-level explanation."},
-     {t:"The system level: power transition", why:"Power transition is about a rising challenger nearing the leading power. That doesn’t fit this case."},
-     {t:"The individual level: human nature", why:"Human nature is constant, and the explanation here is about the government’s situation at home."},
-     {t:"The system level: the security dilemma", why:"The security dilemma is about defensive build-ups that look threatening. This explanation is about domestic politics."}
+     {t:"The state level: diversionary war", ok:true, why:"The government had trouble at home and used a foreign conflict to rally the public. This is the diversionary idea, a second-level explanation."},
+     {t:"The system level: power transition", why:"Power transition is about a rising challenger nearing the leading power, and this explanation doesn’t mention one."},
+     {t:"The individual level: human nature", why:"Human nature is always the same. The explanation here is about the government’s situation at home."},
+     {t:"The system level: the security dilemma", why:"In the security dilemma, defensive build-ups look threatening to others. This explanation is about politics inside Argentina."}
    ]},
    {id:"e2u24-q56", lesson:"e2u24-l2", level:2, q:"Why can’t human nature alone explain why a war broke out in a particular year?", options:[
-     {t:"Human nature stays the same, but wars come and go", ok:true, why:"Right. Something constant can’t explain why war happens at one time and not another."},
-     {t:"Human nature has nothing to do with conflict", why:"Classical realists argued that it does. The problem is only that it can’t explain timing."},
-     {t:"Only the system level can ever explain wars", why:"Each level adds something. Good explanations usually combine levels."},
-     {t:"Leaders never make mistakes", why:"Leaders often misjudge, which is an individual-level explanation in its own right."}
+     {t:"Human nature stays the same, but wars come and go", ok:true, why:"Something that never changes can’t explain why war happens at one time and not at another."},
+     {t:"Human nature has nothing to do with conflict", why:"Classical realists argued that human nature does matter for conflict. It just can’t explain the timing of a war."},
+     {t:"Only the system level can ever explain wars", why:"Each level adds something, and good explanations usually combine levels."},
+     {t:"Leaders never make mistakes", why:"Leaders often misjudge things, and their mistakes can be an individual-level explanation of war."}
    ]},
    /* ---- Lesson 5 · Why talks fail ---- */
    {id:"e2u24-q12", lesson:"e2u24-l8", level:1, q:"In a 1995 article, one political scientist argued that because war is costly, there is almost always a deal both sides prefer. So why do wars happen? Who asked this question?", options:[
-     {t:"James Fearon", ok:true, why:"His “Rationalist Explanations for War” set out the bargaining puzzle."},
-     {t:"Thucydides", why:"Thucydides explained one ancient war by power and fear; he didn’t write the bargaining model."},
-     {t:"Robert Jervis", why:"Jervis wrote about how leaders misperceive each other, an individual-level explanation."},
-     {t:"Kenneth Waltz", why:"Waltz sorted explanations of war into three levels in 1959. The bargaining puzzle came later, from Fearon."}
+     {t:"James Fearon", ok:true, why:"Fearon set out this bargaining puzzle in “Rationalist Explanations for War”."},
+     {t:"Thucydides", why:"Thucydides explained one ancient war by power and fear. He didn’t write the bargaining model."},
+     {t:"Robert Jervis", why:"Jervis wrote about how leaders misperceive each other, which is an individual-level explanation."},
+     {t:"Kenneth Waltz", why:"Waltz sorted explanations of war into three levels in 1959. The bargaining puzzle came later, from someone else."}
    ]},
    {id:"e2u24-q13", lesson:"e2u24-l8", level:3, q:"A declining power knows its rival will be much stronger in ten years and fears it will then make harsh demands. It attacks now, although a deal is on the table. Which bargaining problem does this illustrate?", options:[
-     {t:"A commitment problem: the rival can’t credibly promise to stay moderate", ok:true, why:"Today’s deal can’t bind tomorrow’s stronger rival, so fighting now can look better. This is the logic of preventive war."},
-     {t:"An indivisible issue: the dispute can’t be split into shares", why:"Nothing here is said to be impossible to divide; the problem is trusting future behavior."},
-     {t:"Groupthink: a small circle of advisers silenced all doubts", why:"Groupthink is about a small group silencing doubts. The scenario is about the logic of shifting power."},
-     {t:"Diversionary war: the leaders need a victory to rally the public", why:"There is no crisis at home being distracted from."}
+     {t:"A commitment problem: the rival can’t credibly promise to stay moderate", ok:true, why:"A deal today can’t bind a rival that will be stronger tomorrow, so fighting now can look better. This is the logic of preventive war."},
+     {t:"An indivisible issue: the dispute can’t be split into shares", why:"The case doesn’t say that the issue can’t be divided. The problem is trusting how the rival will behave later."},
+     {t:"Groupthink: a small circle of advisers silenced all doubts", why:"In groupthink, a small group silences doubts. This case is about shifting power between two states."},
+     {t:"Diversionary war: the leaders need a victory to rally the public", why:"The case doesn’t mention any trouble at home that the leaders want to distract people from."}
    ]},
    {id:"e2u24-q14", lesson:"e2u24-l8", level:2, q:"What did Fearon and Laitin (2003) find about civil war?", options:[
-     {t:"Conditions for insurgency predict civil war better than diversity", ok:true, why:"Conditions such as poor, weak states and rough terrain predicted civil war better than ethnic diversity alone. Their study stressed state weakness and opportunity for insurgency."},
-     {t:"Ethnic diversity on its own is the strongest predictor of civil war", why:"That is the view their findings challenged."},
-     {t:"Civil wars only happen in democracies", why:"Their work doesn’t say this, and civil wars occur under many kinds of government."},
-     {t:"Natural resources have no link to civil war", why:"Research, including Collier and Hoeffler’s, links some resources to conflict financing."}
+     {t:"Conditions for insurgency predict civil war better than diversity", ok:true, why:"Conditions such as poor, weak states and rough terrain predicted civil war better than ethnic diversity alone. The study stressed state weakness and opportunities for insurgency."},
+     {t:"Ethnic diversity on its own is the strongest predictor of civil war", why:"Fearon and Laitin’s findings challenged this view."},
+     {t:"Civil wars only happen in democracies", why:"Fearon and Laitin’s work doesn’t say this, and civil wars happen under many kinds of government."},
+     {t:"Natural resources have no link to civil war", why:"Fearon and Laitin didn’t find this. Research such as Collier and Hoeffler’s links some resources to how conflicts are financed."}
    ]},
    {id:"e2u24-q16", lesson:"e2u24-l8", level:3, q:"Lucía writes: “Ancient ethnic hatreds explain why this civil war started.” Based on research, what is the best response?", options:[
-     {t:"Ethnicity alone predicts civil war poorly; look for political causes", ok:true, why:"Political causes include exclusion, fear and leaders who stir up identity. Most researchers reject “ancient hatreds” as an explanation."},
-     {t:"She is right; ethnic diversity is the main cause of civil wars everywhere", why:"Studies such as Fearon and Laitin’s found ethnic diversity alone a weak predictor."},
-     {t:"Ethnicity never has anything to do with civil wars", why:"That goes too far the other way. Political exclusion of ethnic groups does raise the risk (Cederman, Gleditsch and Buhaug)."},
-     {t:"Only economic greed matters, never identity", why:"Grievance, identity and opportunity can combine; no single factor explains everything."}
+     {t:"Ethnicity alone predicts civil war poorly; look for political causes", ok:true, why:"Lucía could look for causes such as exclusion, fear and leaders who stir up identity. Most researchers reject “ancient hatreds” as an explanation."},
+     {t:"She is right; ethnic diversity is the main cause of civil wars everywhere", why:"Studies such as Fearon and Laitin’s found that ethnic diversity alone is a weak predictor."},
+     {t:"Ethnicity never has anything to do with civil wars", why:"This goes too far the other way. When ethnic groups are shut out of politics, the risk does rise (Cederman, Gleditsch and Buhaug)."},
+     {t:"Only economic greed matters, never identity", why:"Grievance, identity and opportunity can combine, and no single factor explains everything."}
    ]},
    {id:"e2u24-q18", lesson:"e2u24-l8", level:3, q:"Two governments know war would cost both heavily, but each secretly believes the other is bluffing about its strength, and talks break down. Which explanation from the bargaining model fits best?", options:[
-     {t:"Private information combined with incentives to bluff", ok:true, why:"Each knows its own strength better and has reasons to exaggerate, so they can’t agree on where the deal lies."},
-     {t:"An indivisible issue", why:"Nothing here is said to be impossible to share. The problem is that each side doubts the other’s claims."},
-     {t:"Groupthink", why:"Groupthink is about a small group silencing doubts. This case is about two sides misjudging each other."},
-     {t:"Diversionary war", why:"Diversion is about leaders using war to win support at home. Nothing here mentions trouble at home."}
+     {t:"Private information combined with incentives to bluff", ok:true, why:"Each government knows its own strength better than the other does and has reasons to exaggerate it. So they can’t agree on where a fair deal lies."},
+     {t:"An indivisible issue", why:"The case doesn’t say that the issue is impossible to share. The problem is that each side doubts the other’s claims."},
+     {t:"Groupthink", why:"In groupthink, a small group silences doubts. In this case, two sides misjudge each other."},
+     {t:"Diversionary war", why:"In a diversionary war, leaders use war to win support at home. This case doesn’t mention any trouble at home."}
    ]},
    {id:"e2u24-q57", lesson:"e2u24-l8", level:3, q:"State A expects to win 40% of a disputed area by war, and State B expects 60%. War costs each side the equivalent of 5%. Which deal should both prefer to fighting?", options:[
-     {t:"A gets 42%", ok:true, why:"Right. A accepts anything from 40 − 5 = 35%. B accepts anything that leaves it 60 − 5 = 55%, so A may get up to 45%. 42% is inside the range of 35% to 45%."},
-     {t:"A gets 30%", why:"A’s value of war is 35%, so A would rather fight than accept only 30%."},
-     {t:"A gets 50%", why:"That leaves B only 50%, less than its value of war (55%). B would rather fight."},
-     {t:"No deal, because both expect to gain from war", why:"Because war is costly, a range of deals (35% to 45% for A) is better for both than fighting."}
+     {t:"A gets 42%", ok:true, why:"A accepts anything from 40 − 5 = 35%. B accepts anything that leaves it 60 − 5 = 55%, so A may get up to 45%. A share of 42% is inside this range of 35% to 45%."},
+     {t:"A gets 30%", why:"For A, war is worth 35%, so A would rather fight than accept only 30%."},
+     {t:"A gets 50%", why:"This deal leaves B only 50%, which is less than its value of war (55%). B would rather fight."},
+     {t:"No deal, because both expect to gain from war", why:"Because war is costly, there’s a range of deals (35% to 45% for A) that both sides should prefer to fighting."}
    ]},
    /* ---- Lesson 6 · Deterrence and nuclear weapons ---- */
    {id:"e2u24-q19", lesson:"e2u24-l3", level:1, q:"Which three elements does deterrence need?", options:[
-     {t:"Capability, credibility and communication", ok:true, why:"The means to carry out the threat, the other side believing you would, and their knowing about it."},
-     {t:"Distinction, proportionality and precaution", why:"Those are the three core rules for fighting under humanitarian law."},
-     {t:"Individual, state and system", why:"Those are the three levels of analysis."},
-     {t:"Signature, ratification and entry into force", why:"Those are stages of a treaty’s life."}
+     {t:"Capability, credibility and communication", ok:true, why:"A state needs the means to carry out its threat. The other side also has to know about the threat and believe that the state would really do it."},
+     {t:"Distinction, proportionality and precaution", why:"These are the three core rules for fighting under humanitarian law."},
+     {t:"Individual, state and system", why:"These are the three levels of analysis for explaining war."},
+     {t:"Signature, ratification and entry into force", why:"A treaty goes through these three stages before it applies."}
    ]},
    {id:"e2u24-q20", lesson:"e2u24-l3", level:2, q:"Under the NPT, which states are recognized as nuclear-weapon states?", options:[
-     {t:"The five that tested a nuclear device before 1967", ok:true, why:"They had exploded a nuclear device before January 1, 1967: the US, Russia (as the Soviet Union), the UK, France and China. That cut-off date defines the five nuclear-weapon states in the treaty."},
-     {t:"All nine states that have nuclear weapons today", why:"India, Pakistan, Israel and North Korea are not recognized as nuclear-weapon states under the NPT."},
-     {t:"The permanent members plus India", why:"India never joined the NPT and is not recognized as a nuclear-weapon state under it."},
-     {t:"Any state that publicly announces it has nuclear weapons", why:"Recognition depends on the treaty’s 1967 cut-off, not on announcements."}
+     {t:"The five that tested a nuclear device before 1967", ok:true, why:"The treaty’s cut-off date is January 1, 1967. By then, the US, Russia (as the Soviet Union), the UK, France and China had exploded a nuclear device, so they’re the five nuclear-weapon states."},
+     {t:"All nine states that have nuclear weapons today", why:"The NPT doesn’t recognize India, Pakistan, Israel or North Korea as nuclear-weapon states."},
+     {t:"The permanent members plus India", why:"India never joined the NPT, and the treaty doesn’t recognize it as a nuclear-weapon state."},
+     {t:"Any state that publicly announces it has nuclear weapons", why:"Announcing nuclear weapons isn’t enough. Recognition depends on the treaty’s 1967 cut-off date."}
    ]},
    {id:"e2u24-q24", lesson:"e2u24-l3", level:2, q:"What ended the Cuban Missile Crisis of October 1962?", options:[
-     {t:"The Soviets removed their missiles in return for US pledges", ok:true, why:"The US pledged not to invade Cuba and secretly agreed to remove its missiles from Turkey. That deal ended the thirteen days of crisis."},
-     {t:"A US invasion of Cuba", why:"The United States did not invade; it imposed a naval quarantine."},
-     {t:"A UN Security Council resolution ordering both sides to disarm", why:"The crisis ended through a deal between the two superpowers, not a Council order."},
-     {t:"Cuba’s leaders negotiated the settlement directly with both powers", why:"Cuba’s leaders were not part of the final deal."}
+     {t:"The Soviets removed their missiles in return for US pledges", ok:true, why:"The US pledged not to invade Cuba and secretly agreed to remove its missiles from Turkey. This deal ended the thirteen days of crisis."},
+     {t:"A US invasion of Cuba", why:"The United States didn’t invade Cuba. It imposed a naval quarantine."},
+     {t:"A UN Security Council resolution ordering both sides to disarm", why:"The two superpowers ended the crisis with a deal. The Security Council didn’t order it."},
+     {t:"Cuba’s leaders negotiated the settlement directly with both powers", why:"Cuba’s leaders weren’t part of the final deal."}
    ]},
    {id:"e2u24-q25", lesson:"e2u24-l3", level:3, q:"After a cyber attack shuts down a city’s hospitals, it takes months to show which group was behind it. Why does this make cyber conflict hard to deter?", options:[
-     {t:"A threat of punishment is weak if the attacker can’t be identified", ok:true, why:"Deterrence needs a credible threat of punishment. The attribution problem undercuts credibility: if you can’t say who did it, you can’t credibly threaten them."},
-     {t:"Because cyber attacks always count as armed attacks under the UN Charter", why:"Most cyber operations fall below the threshold of armed attack, which is part of the difficulty."},
-     {t:"Because there are no international norms on cyber at all", why:"There are voluntary UN norms (2015) and expert studies such as the Tallinn Manual."},
+     {t:"A threat of punishment is weak if the attacker can’t be identified", ok:true, why:"Deterrence needs a credible threat of punishment. If you can’t say who attacked you, you can’t credibly threaten them. This is called the attribution problem."},
+     {t:"Because cyber attacks always count as armed attacks under the UN Charter", why:"Most cyber operations fall below the threshold of an armed attack, and this is part of the difficulty."},
+     {t:"Because there are no international norms on cyber at all", why:"There are some norms, such as the voluntary UN norms (2015), and expert studies such as the Tallinn Manual."},
      {t:"Because hospitals are not part of critical infrastructure", why:"Hospitals are widely treated as critical infrastructure."}
    ]},
    {id:"e2u24-q26", lesson:"e2u24-l3", level:2, q:"According to SIPRI’s estimates for January 2026, which statement is accurate?", options:[
-     {t:"Nine states had nuclear weapons, with about 12,187 warheads in total", ok:true, why:"Those are SIPRI’s January 2026 figures."},
-     {t:"Only the five NPT nuclear-weapon states had nuclear weapons", why:"India, Pakistan, North Korea and Israel also have them, making nine."},
-     {t:"All nuclear weapons had been eliminated under New START", why:"New START limited US and Russian strategic forces and expired in February 2026. It did not eliminate weapons."},
+     {t:"Nine states had nuclear weapons, with about 12,187 warheads in total", ok:true, why:"SIPRI published both of these figures for January 2026."},
+     {t:"Only the five NPT nuclear-weapon states had nuclear weapons", why:"India, Pakistan, North Korea and Israel have them too, so there are nine."},
+     {t:"All nuclear weapons had been eliminated under New START", why:"New START limited US and Russian strategic forces and expired in February 2026. It didn’t eliminate nuclear weapons."},
      {t:"China held most of the world’s warheads", why:"Russia and the United States together held around 83% of the stockpiled (usable) warheads."}
    ]},
    {id:"e2u24-q27", lesson:"e2u24-l3", level:1, q:"What is an arms race?", options:[
-     {t:"A spiral in which rivals keep building up weapons in response to each other", ok:true, why:"It is the security dilemma in motion."},
-     {t:"A treaty to reduce weapons", why:"That is arms control or disarmament, the opposite."},
-     {t:"A competition to sell weapons to other countries", why:"Arms trade is a different topic; an arms race is about rivals building up against each other."},
-     {t:"A surprise attack to strike first", why:"A first strike is a use of force. An arms race is a build-up over time."}
+     {t:"A spiral in which rivals keep building up weapons in response to each other", ok:true, why:"Each side builds because the other one does, so an arms race is the security dilemma in motion."},
+     {t:"A treaty to reduce weapons", why:"A treaty like this is arms control or disarmament, which is the opposite of an arms race."},
+     {t:"A competition to sell weapons to other countries", why:"Selling weapons is the arms trade. In an arms race, rivals build up weapons against each other."},
+     {t:"A surprise attack to strike first", why:"A surprise first strike is a use of force. An arms race is a build-up over time."}
    ]},
    /* ---- Lesson 7 · Security for whom? ---- */
    {id:"e2u24-q21", lesson:"e2u24-l9", level:1, q:"Which report launched the idea of human security in 1994?", options:[
-     {t:"The UNDP’s *Human Development Report 1994*", ok:true, why:"Its subtitle was “New Dimensions of Human Security”."},
-     {t:"The SIPRI Yearbook", why:"SIPRI’s yearbook covers armaments and disarmament data."},
-     {t:"The Non-Proliferation Treaty", why:"The NPT is a 1968 treaty on nuclear weapons, not a report on human security."},
+     {t:"The UNDP’s *Human Development Report 1994*", ok:true, why:"The report’s subtitle was “New Dimensions of Human Security”."},
+     {t:"The SIPRI Yearbook", why:"SIPRI’s yearbook has data on armaments and disarmament."},
+     {t:"The Non-Proliferation Treaty", why:"The NPT is a treaty on nuclear weapons from 1968, not a report on human security."},
      {t:"The Geneva Conventions", why:"The Geneva Conventions (1949) are the core treaties of humanitarian law."}
    ]},
    {id:"e2u24-q22", lesson:"e2u24-l9", level:3, q:"A minister declares that a new strain of disease “threatens our nation’s survival” and asks parliament for emergency powers to close borders without debate. Parliament agrees. In Copenhagen School terms, what has happened?", options:[
-     {t:"Successful securitization: the audience accepted emergency powers", ok:true, why:"An actor framed a threat to survival, and the audience accepted emergency measures. All the parts are present: actor, referent object, speech act, audience and measures."},
-     {t:"Desecuritization, because health is not a military issue", why:"Desecuritization means moving an issue back to normal politics. This moved it out of normal politics."},
-     {t:"Only a securitizing move, because health can never be a security issue", why:"Any issue can be securitized; the audience accepted, so the move succeeded."},
-     {t:"Deterrence, because the minister threatened the disease", why:"Deterrence is about threatening an actor’s choices; a disease can’t be deterred."}
+     {t:"Successful securitization: the audience accepted emergency powers", ok:true, why:"The minister spoke of a threat to the nation’s survival, and parliament accepted emergency measures. All the parts are there: actor, referent object, speech act, audience and measures."},
+     {t:"Desecuritization, because health is not a military issue", why:"Desecuritization means moving an issue back into normal politics. The minister moved this one out of normal politics."},
+     {t:"Only a securitizing move, because health can never be a security issue", why:"Any issue can be securitized. Parliament was the audience here, and it accepted the claim."},
+     {t:"Deterrence, because the minister threatened the disease", why:"Deterrence tries to influence what an actor chooses to do. A disease doesn’t make choices, so it can’t be deterred."}
    ]},
    {id:"e2u24-q23", lesson:"e2u24-l9", level:2, q:"Why is there still no agreed international definition of terrorism?", options:[
-     {t:"States disagree over occupation struggles and state terrorism", ok:true, why:"States disagree on whether struggles against foreign occupation are excluded and whether state forces can commit terrorism. These two sticking points have blocked the comprehensive convention."},
-     {t:"Because no country has ever experienced terrorism", why:"Many countries have; the problem is political disagreement about the definition."},
-     {t:"Because the UN has never tried", why:"A UN committee has worked on a draft comprehensive convention since 2000."},
+     {t:"States disagree over occupation struggles and state terrorism", ok:true, why:"States disagree on whether struggles against foreign occupation should be excluded and whether state forces can commit terrorism. These two points have blocked the comprehensive convention."},
+     {t:"Because no country has ever experienced terrorism", why:"Many countries have experienced terrorism. States can’t agree on a definition for political reasons."},
+     {t:"Because the UN has never tried", why:"A UN committee has been working on a draft comprehensive convention since 2000."},
      {t:"Because terrorism is already fully defined in the UN Charter itself", why:"The UN Charter does not define terrorism."}
    ]},
    {id:"e2u24-q58", lesson:"e2u24-l9", level:2, q:"After a cyclone, a coastal town has no clean water, and many people lose the boats they fish from. Which two human security areas are most clearly at stake?", options:[
-     {t:"Health and economic", ok:true, why:"Right. Dirty water threatens health, and losing fishing boats takes away people’s income."},
-     {t:"Political and community", why:"Nothing in the case is about rights, repression or threats to a group’s identity."},
-     {t:"Military and territorial", why:"These are traditional state concerns, not among the seven areas of human security."},
-     {t:"Only personal security", why:"Personal security is about freedom from violence. The main threats here are to health and income."}
+     {t:"Health and economic", ok:true, why:"Dirty water threatens people’s health, and those who lose their fishing boats lose their income."},
+     {t:"Political and community", why:"The case doesn’t mention rights, repression or threats to a group’s identity."},
+     {t:"Military and territorial", why:"Military and territorial threats are traditional state concerns. They aren’t among the seven areas of human security."},
+     {t:"Only personal security", why:"Personal security is about freedom from violence, and the case doesn’t mention any violence."}
    ]},
    {id:"e2u24-q59", lesson:"e2u24-l9", level:1, q:"In the Copenhagen School’s terms, what does desecuritization mean?", options:[
-     {t:"Bringing an issue back from emergency measures into ordinary politics", ok:true, why:"Right. Wæver argued that this is often better than keeping an issue in emergency mode."},
-     {t:"Presenting an issue as an existential threat", why:"That is securitization, the opposite move."},
-     {t:"Removing all police and soldiers from a country", why:"Desecuritization is about how an issue is handled in politics. It has nothing to do with removing police or soldiers."},
-     {t:"A treaty that bans a weapon", why:"A weapons ban is arms control. Desecuritization is about framing."}
+     {t:"Bringing an issue back from emergency measures into ordinary politics", ok:true, why:"Wæver argued that this is often better than keeping an issue in emergency mode."},
+     {t:"Presenting an issue as an existential threat", why:"Presenting an issue this way is securitization, which is the opposite move."},
+     {t:"Removing all police and soldiers from a country", why:"Desecuritization is about how politicians handle an issue. It has nothing to do with removing police or soldiers."},
+     {t:"A treaty that bans a weapon", why:"A weapons ban is arms control. Desecuritization is about how an issue is framed."}
    ]},
    {id:"e2u24-q60", lesson:"e2u24-l9", level:3, q:"A reporter’s draft says: “Terrorists attacked the convoy.” Which revision follows good practice?", options:[
-     {t:"“An armed group, which the government designates as terrorist, attacked the convoy.”", ok:true, why:"Right. It keeps the facts and shows who applies the contested label."},
-     {t:"“Freedom fighters attacked the convoy.”", why:"That swaps one side’s label for the other side’s. It still doesn’t show whose word it is."},
-     {t:"“Evil terrorists attacked the convoy.”", why:"That adds a judgment and still doesn’t say who uses the label."},
-     {t:"Leave the draft as it is, because the word is always neutral", why:"“Terrorist” is a contested legal and political label, so careful writers attribute it."}
+     {t:"“An armed group, which the government designates as terrorist, attacked the convoy.”", ok:true, why:"This revision keeps the facts and shows who uses the contested label."},
+     {t:"“Freedom fighters attacked the convoy.”", why:"This revision swaps one side’s label for the other side’s. It still doesn’t show who uses the word."},
+     {t:"“Evil terrorists attacked the convoy.”", why:"This revision adds a judgment, and it still doesn’t say who uses the label."},
+     {t:"Leave the draft as it is, because the word is always neutral", why:"“Terrorist” is a contested legal and political label, so careful writers say who uses it."}
    ]},
    /* ---- Lesson 8 · Making peace ---- */
    {id:"e2u24-q28", lesson:"e2u24-l4", level:1, q:"What did Johan Galtung mean by positive peace?", options:[
-     {t:"Fair institutions and relationships that remove the causes of violence", ok:true, why:"Positive peace goes beyond the absence of fighting to address structural violence."},
-     {t:"Simply the absence of fighting", why:"That is negative peace."},
-     {t:"A peace imposed by the winning side after it defeats the other completely", why:"An imposed peace may be only negative peace if grievances remain."},
-     {t:"A peace treaty signed by the UN", why:"Positive peace is a condition of a society, not a type of document."}
+     {t:"Fair institutions and relationships that remove the causes of violence", ok:true, why:"In positive peace, the fighting has stopped and people have also dealt with structural violence, such as unfair institutions."},
+     {t:"Simply the absence of fighting", why:"Galtung called this negative peace."},
+     {t:"A peace imposed by the winning side after it defeats the other completely", why:"If people still have grievances, a peace that the winner imposed may be only negative peace."},
+     {t:"A peace treaty signed by the UN", why:"Positive peace describes the condition of a society. It isn’t a type of document."}
    ]},
    {id:"e2u24-q30", lesson:"e2u24-l4", level:2, q:"Which example shows a religious group acting as a mediator?", options:[
-     {t:"The Community of Sant’Egidio hosting Mozambique’s peace talks", ok:true, why:"Sant’Egidio, a Catholic lay community in Rome, helped run the talks that ended Mozambique’s civil war in 1992."},
-     {t:"Jimmy Carter at Camp David in 1978", why:"That was a state, the United States, acting as mediator."},
-     {t:"Martti Ahtisaari’s Crisis Management Initiative in Aceh, Indonesia", why:"That was a private organization, not a religious group."},
-     {t:"An African Union envoy", why:"That is a regional intergovernmental body."}
+     {t:"The Community of Sant’Egidio hosting Mozambique’s peace talks", ok:true, why:"Sant’Egidio is a Catholic lay community in Rome. It helped run the talks that ended Mozambique’s civil war in 1992."},
+     {t:"Jimmy Carter at Camp David in 1978", why:"Carter was the US president, so a state was the mediator at Camp David."},
+     {t:"Martti Ahtisaari’s Crisis Management Initiative in Aceh, Indonesia", why:"Ahtisaari’s Crisis Management Initiative was a private organization, not a religious group."},
+     {t:"An African Union envoy", why:"The African Union is a regional organization of governments, not a religious group."}
    ]},
    {id:"e2u24-q31", lesson:"e2u24-l4", level:3, q:"Peace talks have dragged on for years. Then both sides suffer heavy losses with no prospect of winning, and suddenly both show interest in a deal. Which idea explains this?", options:[
-     {t:"A mutually hurting stalemate making the conflict “ripe” for settlement", ok:true, why:"Zartman argued that when neither side can win and continuing hurts, conflicts become ripe for talks."},
-     {t:"Diversionary war", why:"Diversion is about starting a conflict to win support at home, not about why talks start to work."},
-     {t:"Soft power", why:"Soft power is attraction; the change here comes from the costs of fighting."},
-     {t:"Mutually assured destruction", why:"MAD is about nuclear deterrence, not ripeness for peace talks."}
+     {t:"A mutually hurting stalemate making the conflict “ripe” for settlement", ok:true, why:"Zartman argued that conflicts become ripe for talks when neither side can win and going on hurts both."},
+     {t:"Diversionary war", why:"In a diversionary war, leaders start a conflict to win support at home. It doesn’t explain why talks start to work."},
+     {t:"Soft power", why:"Soft power is attraction. These two sides changed their minds because of the costs of fighting."},
+     {t:"Mutually assured destruction", why:"MAD is about nuclear deterrence, not about when a conflict is ready for peace talks."}
    ]},
    {id:"e2u24-q34", lesson:"e2u24-l4", level:2, q:"Which is an example of soft power in Joseph Nye’s sense?", options:[
-     {t:"Young people abroad follow a country’s soccer league and learn its language", ok:true, why:"Right. Interest and admiration that draw people toward a country, through its culture, are soft power."},
-     {t:"A state threatens sanctions if its demands aren’t met", why:"Threats of economic punishment are hard power."},
-     {t:"A state offers aid in return for a vote at the UN", why:"Payment or inducement is hard power in Nye’s terms."},
-     {t:"A navy blockades a port for weeks to force a foreign government to give in to its demands", why:"Military pressure is hard power."}
+     {t:"Young people abroad follow a country’s soccer league and learn its language", ok:true, why:"The young people admire the country’s culture and feel drawn to it. Attraction like this is soft power."},
+     {t:"A state threatens sanctions if its demands aren’t met", why:"Threatening economic punishment is hard power."},
+     {t:"A state offers aid in return for a vote at the UN", why:"In Nye’s terms, paying for a vote or offering another inducement is hard power."},
+     {t:"A navy blockades a port for weeks to force a foreign government to give in to its demands", why:"Using military pressure like this is hard power."}
    ]},
    {id:"e2u24-q61", lesson:"e2u24-l4", level:1, q:"In the UN’s vocabulary from *An Agenda for Peace* (1992), which tool aims to get the sides in a conflict to agree to stop fighting?", options:[
-     {t:"Peacemaking", ok:true, why:"Right. Peacemaking uses negotiation and mediation to reach an agreement."},
-     {t:"Peacekeeping", why:"Peacekeeping helps carry out a ceasefire or agreement once it exists."},
-     {t:"Peacebuilding", why:"Peacebuilding is the long work after an agreement, addressing the causes of conflict."},
+     {t:"Peacemaking", ok:true, why:"Peacemaking uses negotiation and mediation to help the sides reach an agreement."},
+     {t:"Peacekeeping", why:"Peacekeeping helps to carry out a ceasefire or an agreement once it exists."},
+     {t:"Peacebuilding", why:"Peacebuilding is the long work after an agreement, when people deal with the causes of the conflict."},
      {t:"Deterrence", why:"Deterrence prevents an attack by threatening costs. It isn’t one of the UN’s peace tools."}
    ]},
    {id:"e2u24-q62", lesson:"e2u24-l4", level:2, q:"Peace talks include only government and rebel commanders. A women’s peace movement stages a sit-in outside, as Liberian women did in 2003, and asks for seats at the table. Which idea from the lesson supports their demand?", options:[
-     {t:"Who takes part in talks matters; the UN calls for women to take part fully", ok:true, why:"Right. The lesson’s Liberia case shows women pressing negotiators, and Security Council resolution 1325 (2000) called for women’s full participation."},
-     {t:"Talks succeed only when one side still believes it can win soon", why:"Zartman argued the opposite: talks tend to succeed when both sides feel stuck in a mutually hurting stalemate."},
-     {t:"Mediators should always be states, never religious or civil groups", why:"The lesson shows many kinds of mediators. One is Sant’Egidio, a religious group. Another is a private group that helped end the war in Aceh."},
-     {t:"Soft power works only through military force and payments", why:"That describes hard power. Soft power works through attraction, and it doesn’t decide who takes part in talks."}
+     {t:"Who takes part in talks matters; the UN calls for women to take part fully", ok:true, why:"In Liberia, women pressed the negotiators for a deal. Security Council resolution 1325 (2000) also called for women’s full participation."},
+     {t:"Talks succeed only when one side still believes it can win soon", why:"Zartman argued the opposite. Talks tend to succeed when both sides feel stuck in a mutually hurting stalemate."},
+     {t:"Mediators should always be states, never religious or civil groups", why:"The lesson shows many kinds of mediators. Sant’Egidio is a religious group, and a private group helped end the war in Aceh."},
+     {t:"Soft power works only through military force and payments", why:"Force and payments are hard power. Soft power works through attraction, and it doesn’t decide who takes part in talks."}
    ]},
    /* ---- Lesson 9 · Keeping and building peace ---- */
    {id:"e2u24-q29", lesson:"e2u24-l10", level:2, q:"UN peacekeepers guarding a camp for displaced families are fired on, and they fire back. Which peacekeeping principle allows this?", options:[
-     {t:"No use of force except in self-defense and defense of the mandate", ok:true, why:"Right. Peacekeepers may use force to defend themselves and to carry out their mandate, such as protecting civilians in the camp."},
-     {t:"Consent of the main parties", why:"Consent is about the parties accepting the mission. It doesn’t say when force may be used."},
+     {t:"No use of force except in self-defense and defense of the mandate", ok:true, why:"Peacekeepers may use force to defend themselves and to carry out their mandate, for example to protect the civilians in the camp."},
+     {t:"Consent of the main parties", why:"Consent means that the parties accept the mission. It doesn’t say when force may be used."},
      {t:"Impartiality", why:"Impartiality is about treating the parties even-handedly. It doesn’t cover self-defense."},
-     {t:"Defeating the side that started the war", why:"That isn’t a peacekeeping principle. Peacekeepers are not sent to win a war."}
+     {t:"Defeating the side that started the war", why:"Peacekeeping has no such principle. Peacekeepers aren’t sent to win a war."}
    ]},
    {id:"e2u24-q32", lesson:"e2u24-l10", level:2, q:"What was the Brahimi Report (2000) about?", options:[
-     {t:"Reforming UN peacekeeping", ok:true, why:"It called for clear, achievable mandates and adequate resources. It responded to failures such as Rwanda and Srebrenica."},
-     {t:"Defining terrorism", why:"Terrorism definitions are handled in other UN processes."},
-     {t:"Limiting nuclear weapons", why:"Nuclear limits come from treaties such as the NPT and New START."},
-     {t:"Launching the idea of human security", why:"That was the UNDP’s 1994 report."}
+     {t:"Reforming UN peacekeeping", ok:true, why:"The report called for clear, achievable mandates and enough resources. It responded to failures such as Rwanda and Srebrenica."},
+     {t:"Defining terrorism", why:"The UN deals with the definition of terrorism in other processes."},
+     {t:"Limiting nuclear weapons", why:"Limits on nuclear weapons come from treaties such as the NPT and New START."},
+     {t:"Launching the idea of human security", why:"The UNDP’s 1994 report launched the idea of human security."}
    ]},
    {id:"e2u24-q33", lesson:"e2u24-l10", level:3, q:"After a dictatorship ends, a country’s new government wants an official, public account of disappearances, but courts are weak and many officials are still in post. Which transitional justice tool fits this aim best as a first step?", options:[
-     {t:"A truth commission", ok:true, why:"Truth commissions establish and publish what happened, as Argentina’s did with *Nunca Más* (1984)."},
-     {t:"Peacekeeping", why:"Peacekeeping helps keep a ceasefire; it doesn’t establish an account of past abuses."},
+     {t:"A truth commission", ok:true, why:"A truth commission establishes and publishes what happened, as Argentina’s did with *Nunca Más* (1984)."},
+     {t:"Peacekeeping", why:"Peacekeeping helps to keep a ceasefire. It doesn’t give an account of past abuses."},
      {t:"Securitization", why:"Securitization means presenting an issue as an existential threat. It doesn’t document past abuses."},
-     {t:"Deterrence", why:"Deterrence prevents future attacks by threatening costs; it doesn’t document past abuses."}
+     {t:"Deterrence", why:"Deterrence prevents future attacks by threatening costs. It doesn’t document past abuses."}
    ]},
    {id:"e2u24-q35", lesson:"e2u24-l10", level:2, q:"What did Roland Paris argue in *At War’s End* (2004)?", options:[
-     {t:"Build institutions before liberalizing", ok:true, why:"In his view, rushed elections and market reforms can destabilize post-war societies. His phrase was “institutionalization before liberalization”."},
-     {t:"Peacekeeping never works", why:"Paris criticized how peacebuilding was done, not peacekeeping as such."},
-     {t:"Wars are caused by ancient hatreds between groups", why:"That isn’t his argument; he wrote about the design of peacebuilding."},
-     {t:"Truth commissions should replace all trials", why:"His book is about the order of reforms after war, not about choosing between transitional justice tools."}
+     {t:"Build institutions before liberalizing", ok:true, why:"Paris thought that rushed elections and market reforms can destabilize a society after a war. He called his approach “institutionalization before liberalization”."},
+     {t:"Peacekeeping never works", why:"Paris criticized how peacebuilding was done. He didn’t reject peacekeeping as such."},
+     {t:"Wars are caused by ancient hatreds between groups", why:"Paris didn’t argue this. He wrote about how peacebuilding should be designed."},
+     {t:"Truth commissions should replace all trials", why:"The book is about the order of reforms after a war. It doesn’t choose between transitional justice tools."}
    ]},
    {id:"e2u24-q36", lesson:"e2u24-l10", level:3, q:"Oluwaseun is testing whether peacekeeping works. Before comparing how long peace lasted, she checks how hard each case was before the peacekeepers arrived. Why is this step important?", options:[
-     {t:"Missions might go only to easy cases, making them look better than they are", ok:true, why:"Right. This is the selection problem. Fortna checked it and found that missions usually went to harder cases, which makes the finding stronger."},
-     {t:"The UN Charter requires every study of peacekeeping to do this step before anything else", why:"Peacekeeping isn’t even mentioned in the Charter. The step is a research habit, not a legal rule."},
-     {t:"It shows which side in each war was to blame for the fighting", why:"How hard a case was says nothing about blame. It shows whether missions were sent to easy or hard situations."},
-     {t:"It tells her how many peacekeepers each of the missions had", why:"Mission size is a different question. This step checks whether the cases differed before the missions arrived."}
+     {t:"Missions might go only to easy cases, making them look better than they are", ok:true, why:"This is called the selection problem. Fortna checked it and found that missions usually went to harder cases, which makes the finding stronger."},
+     {t:"The UN Charter requires every study of peacekeeping to do this step before anything else", why:"The Charter doesn’t even mention peacekeeping. Researchers take this step out of good habit, not because a law requires it."},
+     {t:"It shows which side in each war was to blame for the fighting", why:"A hard case doesn’t show who was to blame. This step shows whether missions were sent to easy or hard situations."},
+     {t:"It tells her how many peacekeepers each of the missions had", why:"The size of a mission is a different question. In this step, Oluwaseun checks whether the cases already differed before the missions arrived."}
    ]},
    {id:"e2u24-q63", lesson:"e2u24-l10", level:1, q:"In DDR, what does the R stand for, and what does it involve?", options:[
-     {t:"Reintegration: helping former fighters back into ordinary life", ok:true, why:"Right. It includes training and jobs. It is the longest step, and it helps stop former fighters from going back to war."},
-     {t:"Retaliation: punishing whichever side broke the ceasefire first", why:"DDR has no such step. It is about former fighters returning to civilian life."},
-     {t:"Rearmament: giving the new army better weapons", why:"DDR is about taking weapons out of a conflict, not adding them."},
-     {t:"Reporting: sending news of the ceasefire to the UN", why:"The R is reintegration, the step that follows disarmament and demobilization."}
+     {t:"Reintegration: helping former fighters back into ordinary life", ok:true, why:"Reintegration includes training and jobs. It’s the longest step, and it helps to stop former fighters from going back to war."},
+     {t:"Retaliation: punishing whichever side broke the ceasefire first", why:"DDR doesn’t punish anyone for breaking a ceasefire. It helps former fighters return to civilian life."},
+     {t:"Rearmament: giving the new army better weapons", why:"DDR takes weapons out of a conflict. It doesn’t add new ones."},
+     {t:"Reporting: sending news of the ceasefire to the UN", why:"DDR is about former fighters, not about sending news. The R is the step that follows disarmament and demobilization."}
    ]},
    /* ---- Lesson 10 · Collective action problems ---- */
    {id:"e2u24-q37", lesson:"e2u24-l5", level:1, q:"What is a free rider?", options:[
-     {t:"Someone who benefits without paying their share", ok:true, why:"A free rider enjoys a shared benefit without paying their share of the cost. Free riding is the core temptation in collective action problems."},
-     {t:"A mediator who works without pay for both sides", why:"Unpaid mediation isn’t free riding. Free riding means taking benefits without contributing."},
-     {t:"A country that leaves a treaty when it gets hard", why:"Leaving may enable free riding, but the term means benefiting without contributing."},
-     {t:"A peacekeeper from a neutral country", why:"That has nothing to do with free riding."}
+     {t:"Someone who benefits without paying their share", ok:true, why:"A free rider enjoys a shared benefit but leaves the cost to others. This temptation is the core of collective action problems."},
+     {t:"A mediator who works without pay for both sides", why:"This mediator gives something for free. A free rider takes benefits without contributing."},
+     {t:"A country that leaves a treaty when it gets hard", why:"Leaving a treaty may make free riding possible, but the term means benefiting without contributing."},
+     {t:"A peacekeeper from a neutral country", why:"A peacekeeper is contributing to a shared effort. The term has nothing to do with being neutral."}
    ]},
    {id:"e2u24-q38", lesson:"e2u24-l5", level:2, q:"What did Elinor Ostrom show about the tragedy of the commons?", options:[
-     {t:"Communities often manage commons well themselves", ok:true, why:"Many communities manage shared resources well for centuries with their own rules, monitoring and sanctions. Her 1990 book *Governing the Commons* challenged Hardin’s view that only the state or private property could help."},
-     {t:"Shared resources are always destroyed in the end", why:"That is Hardin’s pessimistic story, which Ostrom’s evidence qualified."},
-     {t:"Only governments can protect commons from overuse", why:"Ostrom showed a third way: self-governing communities."},
-     {t:"Private property is the only solution", why:"Ostrom showed that community governance often works without privatization."}
+     {t:"Communities often manage commons well themselves", ok:true, why:"Many communities have managed shared resources well for centuries with their own rules, monitoring and sanctions. Ostrom’s 1990 book *Governing the Commons* challenged Hardin’s view that only the state or private property could help."},
+     {t:"Shared resources are always destroyed in the end", why:"This is Hardin’s pessimistic story. Ostrom’s evidence showed that it isn’t always true."},
+     {t:"Only governments can protect commons from overuse", why:"Ostrom showed that governments aren’t the only answer, because communities can also govern themselves."},
+     {t:"Private property is the only solution", why:"Ostrom showed that communities can often manage a commons without turning it into private property."}
    ]},
    {id:"e2u24-q64", lesson:"e2u24-l5", level:2, q:"Suppose that in a game, both sides cooperating gives 4 points each. Both defecting gives 2 each. Defecting alone gives 6, and cooperating alone gives 1. Which outcome gives the highest total for both sides together?", options:[
-     {t:"Both cooperate (4 + 4 = 8)", ok:true, why:"Right. 8 is more than one defecting alone (6 + 1 = 7) and both defecting (2 + 2 = 4)."},
-     {t:"One defects and the other cooperates (6 + 1 = 7)", why:"7 is less than 8. The defector gains, but the pair as a whole loses."},
-     {t:"Both defect (2 + 2 = 4)", why:"This is the lowest total, though it is where both may end up."},
-     {t:"All outcomes give the same total", why:"The totals are 8, 7 and 4, so they differ."}
+     {t:"Both cooperate (4 + 4 = 8)", ok:true, why:"The total of 8 is higher than when one side defects alone (6 + 1 = 7) or when both defect (2 + 2 = 4)."},
+     {t:"One defects and the other cooperates (6 + 1 = 7)", why:"A total of 7 is less than 8. The defector gains, but the two sides together lose."},
+     {t:"Both defect (2 + 2 = 4)", why:"This is the lowest total, although both sides may end up here."},
+     {t:"All outcomes give the same total", why:"The totals are 8, 7 and 4, so they aren’t the same."}
    ]},
    {id:"e2u24-q65", lesson:"e2u24-l5", level:1, q:"Which is an example of a global public good?", options:[
-     {t:"The control of an infectious disease", ok:true, why:"Right. Everyone benefits, and no one can be shut out of the benefit."},
-     {t:"A private car", why:"A car benefits its owner, and others can be kept out of it."},
+     {t:"The control of an infectious disease", ok:true, why:"Everyone benefits when a disease is under control, and nobody can be shut out of the benefit."},
+     {t:"A private car", why:"A car benefits its owner, and other people can be kept out of it."},
      {t:"A ticket to a concert", why:"Only people with tickets get in, so others can be shut out."},
-     {t:"A pension paid only to one country’s citizens", why:"Others can be shut out of it, so it isn’t a global public good."}
+     {t:"A pension paid only to one country’s citizens", why:"People from other countries can be shut out of this pension, so it isn’t a global public good."}
    ]},
    {id:"e2u24-q66", lesson:"e2u24-l5", level:1, q:"Garrett Hardin saw two ways to stop a tragedy of the commons. What were they?", options:[
-     {t:"Government control or private property", ok:true, why:"Right. Ostrom later showed a third way: users managing the resource themselves."},
-     {t:"Users’ own rules and monitoring", why:"That was Elinor Ostrom’s answer, which challenged Hardin."},
-     {t:"Deterrence or compellence", why:"These are kinds of threats between states, from security studies."},
-     {t:"Doing nothing, because commons look after themselves", why:"Hardin argued the opposite: an open commons tends to be overused."}
+     {t:"Government control or private property", ok:true, why:"Ostrom later showed a third way, in which the users manage the resource themselves."},
+     {t:"Users’ own rules and monitoring", why:"Elinor Ostrom gave this answer, and it challenged Hardin."},
+     {t:"Deterrence or compellence", why:"Deterrence and compellence are kinds of threats between states. The terms come from security studies."},
+     {t:"Doing nothing, because commons look after themselves", why:"Hardin argued the opposite. He thought that an open commons tends to be overused."}
    ]},
    {id:"e2u24-q67", lesson:"e2u24-l5", level:3, q:"A fishing community has clear boundaries and good local rules, but nobody checks catches, and cheating is growing. Which of Ostrom’s features should it add first?", options:[
-     {t:"Monitoring by the users themselves", ok:true, why:"Right. Without anyone checking, cheating can’t be seen, so the rules lose force."},
-     {t:"Clear boundaries", why:"The community already has them."},
-     {t:"More rules from a distant government", why:"Ostrom found that rules made by the users and fitted to local conditions work well. The missing piece here is checking."},
-     {t:"Dividing the fishing ground into private plots", why:"That is one of Hardin’s answers. Ostrom showed a community can fix this by adding monitoring."}
+     {t:"Monitoring by the users themselves", ok:true, why:"If nobody checks the catches, nobody can see who is cheating, and people stop taking the rules seriously."},
+     {t:"Clear boundaries", why:"The community already has clear boundaries."},
+     {t:"More rules from a distant government", why:"Ostrom found that rules work well when the users make them and they fit local conditions. This community already has good local rules."},
+     {t:"Dividing the fishing ground into private plots", why:"Private plots are one of Hardin’s answers. Ostrom showed that a community can solve this problem without them."}
    ]},
    /* ---- Lesson 11 · Climate and health ---- */
    {id:"e2u24-q39", lesson:"e2u24-l11", level:2, q:"How does the Paris Agreement differ from the Kyoto Protocol?", options:[
-     {t:"Every party sets its own target; the Kyoto Protocol bound only developed countries", ok:true, why:"Under Paris each party sets its own target, called an NDC. Paris gave up binding targets set from above in return for pledges from every party."},
-     {t:"Paris sets binding emission targets for every country, enforced by fines", why:"Paris’s targets aren’t legally binding and there are no fines; the duties to submit and report are binding."},
-     {t:"Paris covers only developed countries", why:"Paris covers all parties; it was the Kyoto Protocol that set targets only for developed countries."},
-     {t:"Paris replaced the UNFCCC", why:"Paris operates under the UNFCCC, which still exists."}
+     {t:"Every party sets its own target; the Kyoto Protocol bound only developed countries", ok:true, why:"Each party’s own target under Paris is called an NDC. Paris gave up binding targets that were set from above, and in return every party made a pledge."},
+     {t:"Paris sets binding emission targets for every country, enforced by fines", why:"The targets in the Paris Agreement aren’t legally binding, and there are no fines. What’s binding is the duty to submit targets and report on them."},
+     {t:"Paris covers only developed countries", why:"Paris covers all parties. The Kyoto Protocol was the one that set targets only for developed countries."},
+     {t:"Paris replaced the UNFCCC", why:"The UNFCCC still exists, and the Paris Agreement operates under it."}
    ]},
    {id:"e2u24-q40", lesson:"e2u24-l11", level:1, q:"What is the temperature goal of the Paris Agreement?", options:[
-     {t:"Well below 2°C, aiming for 1.5°C", ok:true, why:"The Agreement’s wording is to hold warming well below 2°C above pre-industrial levels and pursue efforts to limit it to 1.5°C."},
-     {t:"Stop all warming by 2020", why:"No such goal exists in the Agreement."},
-     {t:"Keep warming below 4°C", why:"Paris aims much lower: well below 2°C."},
-     {t:"Return to pre-industrial temperatures by 2030", why:"That isn’t a Paris goal."}
+     {t:"Well below 2°C, aiming for 1.5°C", ok:true, why:"The Agreement says that countries should hold warming well below 2°C above pre-industrial levels and pursue efforts to limit it to 1.5°C."},
+     {t:"Stop all warming by 2020", why:"The Agreement doesn’t contain a goal like this."},
+     {t:"Keep warming below 4°C", why:"The Paris Agreement aims much lower than this."},
+     {t:"Return to pre-industrial temperatures by 2030", why:"The Paris Agreement doesn’t ask countries to do this."}
    ]},
    {id:"e2u24-q41", lesson:"e2u24-l11", level:3, q:"During a pandemic, several rich countries ban exports of vaccines and buy far more doses than they need, while poorer countries wait. Which concept best describes the problem?", options:[
-     {t:"A collective action problem: each country protects itself first", ok:true, why:"Disease control is a global public good, and “vaccine nationalism” is a form of defecting from cooperation."},
-     {t:"Positive peace, because poorer countries lack fair institutions", why:"Positive peace concerns fair institutions after conflict, not vaccine distribution."},
-     {t:"Deterrence, because rich countries threatened the poorer ones", why:"No one is threatening costs to prevent an action."},
-     {t:"Mediation, because a third party had to divide the doses", why:"Mediation is third-party help in negotiation; it doesn’t describe the problem."}
+     {t:"A collective action problem: each country protects itself first", ok:true, why:"Disease control is a global public good, because everyone benefits. Countries that keep vaccines for themselves are defecting from cooperation, and this is called “vaccine nationalism”."},
+     {t:"Positive peace, because poorer countries lack fair institutions", why:"Positive peace is about fair institutions after a conflict, not about how vaccines are shared."},
+     {t:"Deterrence, because rich countries threatened the poorer ones", why:"In deterrence, one side threatens costs to prevent an action. The rich countries here aren’t threatening anyone."},
+     {t:"Mediation, because a third party had to divide the doses", why:"In mediation, a third party helps with negotiations. The case doesn’t mention one, and the term doesn’t describe the problem."}
    ]},
    {id:"e2u24-q42", lesson:"e2u24-l11", level:2, q:"What do the International Health Regulations require countries to do?", options:[
-     {t:"Detect and report health events that could spread internationally", ok:true, why:"The IHR are binding rules on surveillance and reporting, administered through the WHO."},
-     {t:"Accept WHO inspectors entering their territory at any time without permission", why:"The WHO has no power to enter a country or enforce compliance."},
-     {t:"Close borders whenever any disease appears", why:"The IHR aim to avoid unnecessary interference with travel and trade."},
-     {t:"Give all their health budgets to the WHO", why:"Nothing like this is in the IHR."}
+     {t:"Detect and report health events that could spread internationally", ok:true, why:"The IHR are binding rules on watching for health events and reporting them. The WHO administers them."},
+     {t:"Accept WHO inspectors entering their territory at any time without permission", why:"The WHO has no power to enter a country or to force it to follow the rules."},
+     {t:"Close borders whenever any disease appears", why:"The IHR try to avoid unnecessary interference with travel and trade."},
+     {t:"Give all their health budgets to the WHO", why:"The IHR don’t ask countries for their health budgets."}
    ]},
    {id:"e2u24-q68", lesson:"e2u24-l11", level:2, q:"What does the UNFCCC’s principle of “common but differentiated responsibilities and respective capabilities” mean?", options:[
-     {t:"All countries should act, but richer, higher-emitting countries should lead", ok:true, why:"Right. The responsibility is shared (common), but the duties differ with past emissions and ability to pay."},
-     {t:"Only developed countries need to act at all", why:"The responsibility is common to all. The Kyoto Protocol set targets only for developed countries, but that was one treaty’s design."},
-     {t:"Every country must cut emissions by the same percentage", why:"“Differentiated” means duties differ between countries."},
-     {t:"Countries may choose whether climate change is a problem", why:"The principle assumes a shared problem and divides the work of solving it."}
+     {t:"All countries should act, but richer, higher-emitting countries should lead", ok:true, why:"All countries share the responsibility, so it’s “common”. Their duties differ with their past emissions and their ability to pay."},
+     {t:"Only developed countries need to act at all", why:"All countries share the responsibility. The Kyoto Protocol set targets only for developed countries, but that was the design of one treaty."},
+     {t:"Every country must cut emissions by the same percentage", why:"The word “differentiated” means that countries have different duties."},
+     {t:"Countries may choose whether climate change is a problem", why:"The principle assumes that climate change is a shared problem, and it divides the work of solving it."}
    ]},
    {id:"e2u24-q69", lesson:"e2u24-l11", level:2, q:"An imaginary country emitted 600 million tonnes (Mt) in its base year and pledges a 25% cut. What is its target?", options:[
-     {t:"450 Mt", ok:true, why:"Right. 600 × (1 − 0.25) = 600 × 0.75 = 450 Mt."},
+     {t:"450 Mt", ok:true, why:"A 25% cut leaves 75% of the emissions: 600 × (1 − 0.25) = 600 × 0.75 = 450 Mt."},
      {t:"150 Mt", why:"150 Mt is the size of the cut (600 × 0.25), not the target. Subtract it: 600 − 150 = 450."},
-     {t:"575 Mt", why:"That subtracts 25 from 600. A 25% cut is 25 out of every 100, so multiply by 0.75."},
-     {t:"750 Mt", why:"That adds 25% instead of cutting it."}
+     {t:"575 Mt", why:"You subtracted 25 from 600. A 25% cut means 25 out of every 100, so multiply by 0.75."},
+     {t:"750 Mt", why:"You added 25% instead of cutting it."}
    ]},
    /* ---- Lesson 12 · Reading world news ---- */
    {id:"e2u24-q43", lesson:"e2u24-l12", level:3, q:"Priya reads an article that explains a fishing dispute through each country’s idea of itself as a “maritime nation” and a new shared norm of protecting the sea. Which lens is the article mainly using?", options:[
-     {t:"Constructivist", ok:true, why:"Identities (“maritime nation”) and norms are the constructivist lens."},
+     {t:"Constructivist", ok:true, why:"The article explains the dispute by an identity (“maritime nation”) and a shared norm. Constructivists look at both."},
      {t:"Realist", why:"A realist article would stress power, threats and relative strength."},
      {t:"Liberal", why:"A liberal article would stress institutions, trade or information sharing."},
      {t:"Critical", why:"A critical article would ask whose interests are served and who is left out."}
    ]},
    {id:"e2u24-q44", lesson:"e2u24-l12", level:2, q:"A news story quotes “a senior analyst at a leading think tank”. What is the most useful thing to check?", options:[
-     {t:"Which think tank, who funds it and its usual viewpoint", ok:true, why:"Think tanks are useful but have funders and perspectives; knowing them helps you weigh the quote."},
-     {t:"Whether the think tank has a modern, well-designed website", why:"Design says nothing about the reliability or perspective of the analysis."},
-     {t:"Nothing: think tanks are always neutral", why:"Think tanks often have clear points of view and varied funding."},
-     {t:"Whether the analyst agrees with you", why:"Agreeing with your own view is not a test of reliability. It can make a weak claim feel stronger than it is."}
+     {t:"Which think tank, who funds it and its usual viewpoint", ok:true, why:"Think tanks are useful, but they have funders and points of view. If you know them, you can judge better how much the quote is worth."},
+     {t:"Whether the think tank has a modern, well-designed website", why:"A website’s design doesn’t tell you whether the analysis is reliable or what its point of view is."},
+     {t:"Nothing: think tanks are always neutral", why:"Think tanks often have clear points of view, and their money comes from different places."},
+     {t:"Whether the analyst agrees with you", why:"An analyst who agrees with you isn’t more reliable for that reason. Agreement can make a weak claim feel stronger than it is."}
    ]},
    {id:"e2u24-q45", lesson:"e2u24-l12", level:3, q:"Tomás reads that “the General Assembly ordered all states to cut trade with a country”. What should he check first?", options:[
-     {t:"The resolution text, since most General Assembly resolutions only recommend", ok:true, why:"Right. Its symbol starts with A/RES. The text shows what was actually adopted. “Ordered” is probably wrong for the General Assembly, which mostly recommends."},
-     {t:"Nothing: the General Assembly’s resolutions always bind every state that is a UN member", why:"Most General Assembly resolutions are recommendations. It is Security Council decisions that can bind every member."},
-     {t:"A think tank blog post about the vote", why:"Commentary is useful after reading the source, not instead of it."},
-     {t:"How many news sites repeated the word “ordered”", why:"Repetition doesn’t check accuracy. Many sites can copy the same mistake."}
+     {t:"The resolution text, since most General Assembly resolutions only recommend", ok:true, why:"In the text, Tomás can see what was really adopted. Its symbol starts with A/RES. “Ordered” is probably wrong, because the General Assembly mostly recommends."},
+     {t:"Nothing: the General Assembly’s resolutions always bind every state that is a UN member", why:"Most General Assembly resolutions are recommendations. The Security Council is the body whose decisions can bind every member."},
+     {t:"A think tank blog post about the vote", why:"Commentary is useful after Tomás has read the source, but it can’t replace the source."},
+     {t:"How many news sites repeated the word “ordered”", why:"A word doesn’t become accurate because it’s repeated. Many sites can copy the same mistake."}
    ]},
    {id:"e2u24-q70", lesson:"e2u24-l12", level:2, q:"A news story about a new dam quotes three ministers and one engineer. People who live along the river are mentioned but never quoted. Which of the six questions does this raise most clearly?", options:[
-     {t:"Whose voices are heard, and whose are missing?", ok:true, why:"Right. The people most affected are talked about but not heard."},
-     {t:"Where are the numbers from?", why:"No numbers are mentioned in this description. The problem is who gets to speak."},
-     {t:"What does the primary document say?", why:"That is always worth asking, but the clearest gap here is the missing voices."},
-     {t:"Which level is the story using?", why:"The level matters, but the description points mainly to who is and isn’t quoted."}
+     {t:"Whose voices are heard, and whose are missing?", ok:true, why:"The dam affects the people along the river most, but the story only talks about them and never lets them speak."},
+     {t:"Where are the numbers from?", why:"The description doesn’t mention any numbers. The problem is who gets to speak."},
+     {t:"What does the primary document say?", why:"It’s always worth asking what the document says, but something else is clearly missing from this story."},
+     {t:"Which level is the story using?", why:"The level matters, but the description is mainly about who is quoted and who isn’t."}
    ]},
    {id:"e2u24-q71", lesson:"e2u24-l12", level:2, q:"Which of these is evidence rather than a claim?", options:[
-     {t:"“Exports fell 20% last year, according to the customs office.”", ok:true, why:"Right. It is a figure with a named source, which can be checked."},
-     {t:"“Sanctions are clearly working.”", why:"That is a claim. It needs evidence to support it."},
-     {t:"“The deal will collapse within a year.”", why:"That is a prediction, a kind of claim, with no support given."},
-     {t:"“Everyone in the region already knows that the peace talks are going to fail.”", why:"“Everyone knows” is not evidence. It doesn’t say who, or how they know."}
+     {t:"“Exports fell 20% last year, according to the customs office.”", ok:true, why:"The sentence gives a figure and names its source, so you can check it."},
+     {t:"“Sanctions are clearly working.”", why:"This sentence is a claim, and it needs evidence to support it."},
+     {t:"“The deal will collapse within a year.”", why:"This sentence is a prediction, which is a kind of claim, and it gives no support."},
+     {t:"“Everyone in the region already knows that the peace talks are going to fail.”", why:"“Everyone knows” isn’t evidence. The sentence doesn’t say who knows this, or how."}
    ]},
    {id:"e2u24-q72", lesson:"e2u24-l12", level:1, q:"In a UN resolution, what are the operative paragraphs?", options:[
-     {t:"The numbered paragraphs that say what the body decides or asks", ok:true, why:"Right. They begin with verbs such as “Decides” or “Urges”. They are the part to read first if you want to know what was actually adopted."},
-     {t:"The list of countries that voted for it", why:"Voting records are separate from the text of the resolution."},
-     {t:"The UN’s press summary of the meeting", why:"Meetings summaries are not official records and are not part of the resolution."},
+     {t:"The numbered paragraphs that say what the body decides or asks", ok:true, why:"These paragraphs begin with verbs such as “Decides” or “Urges”. Read them first if you want to know what was really adopted."},
+     {t:"The list of countries that voted for it", why:"The record of who voted for a resolution is separate from its text."},
+     {t:"The UN’s press summary of the meeting", why:"The UN’s meeting summaries aren’t official records, and they aren’t part of the resolution."},
      {t:"The title and the symbol at the top, such as S/RES/1325 (2000), with the date", why:"The symbol identifies the document. The operative paragraphs contain its decisions and requests."}
    ]}
   ]

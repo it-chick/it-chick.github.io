@@ -111,10 +111,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l1-x1", after:0, type:"mcq", q:"Ana says: “Nobody would bother hacking me. I’m not rich or famous.” What is the best reply?", options:[
-      {t:"Most attacks are automatic, so being ordinary doesn’t make you safe.", ok:true, why:"Right. Most attacks are aimed at huge numbers of people at once. Programs try millions of people, stolen passwords and devices. They don’t need to know or care who you are."},
-      {t:"She’s right: attackers only spend their time on rich or famous people.", why:"Attacks on chosen people exist, but most attacks are mass attacks. Thinking you aren’t worth attacking is the gap they use."},
-      {t:"She’s safe as long as she has antivirus installed.", why:"Antivirus finds harmful programs, but it can’t stop a fake message or someone signing in with a stolen password."},
-      {t:"She’s safe as long as she never shares her password on social media.", why:"Passwords mostly leak through data breaches and fake sign-in pages, not because people post them."}
+      {t:"Most attacks are automatic, so being ordinary doesn’t make you safe.", ok:true, why:"Most attacks are aimed at huge numbers of people at once. Programs try millions of people, stolen passwords and devices, and they don’t need to know or care who Ana is."},
+      {t:"She’s right: attackers only spend their time on rich or famous people.", why:"Some attacks do target chosen people, but most are mass attacks. If you think you aren’t worth attacking, you may not protect yourself."},
+      {t:"She’s safe as long as she has antivirus installed.", why:"Antivirus finds harmful programs, but it can’t stop a fake message or someone who signs in with a stolen password."},
+      {t:"She’s safe as long as she never shares her password on social media.", why:"Most passwords leak through data breaches and fake sign-in pages, not because people post them."}
     ]},
     {id:"t1u3-l1-x4", after:1, type:"order", q:"Put this attack in the order it happens.", items:[
       {t:"A forum Oluwaseun used years ago is breached and its password list leaks.", why:"First, criminals break into the forum and copy its passwords. The forum isn’t even one of his important accounts."},
@@ -124,11 +124,11 @@ ICA.addUnit({
       {t:"His contacts get messages from “him” asking for urgent money.", why:"At the end, the attacker writes to people who trust him."}
     ]},
     {id:"t1u3-l1-x5", after:2, type:"mcq", q:"Which of these habits appear in CISA’s and the UK NCSC’s basic advice for the public? Choose all that apply.", options:[
-      {t:"Use strong passwords, with a password manager to help", ok:true, why:"Both agencies recommend strong, separate passwords and suggest a password manager."},
-      {t:"Turn on two-step verification (multifactor authentication)", ok:true, why:"Both list it: CISA as “Turn on MFA”, the NCSC as “Turn on 2-step verification (2SV)”."},
-      {t:"Install software updates promptly", ok:true, why:"Both agencies list updates, because they fix security flaws."},
-      {t:"Change all your passwords every 30 days", why:"Neither recommends routine forced changes. Change a password when there is a reason, such as a breach. Lesson 3 explains why."},
-      {t:"Avoid the internet on public Wi-Fi completely", why:"This isn’t part of their basic advice. Most connections are scrambled today; Lesson 11 explains what public Wi-Fi does and doesn’t risk."}
+      {t:"Use strong passwords, with a password manager to help", ok:true, why:"Both agencies recommend strong, separate passwords and suggest using a password manager."},
+      {t:"Turn on two-step verification (multifactor authentication)", ok:true, why:"Both agencies list this. CISA calls it “Turn on MFA”, and the NCSC calls it “Turn on 2-step verification (2SV)”."},
+      {t:"Install software updates promptly", ok:true, why:"Both agencies recommend updates, because they fix security flaws."},
+      {t:"Change all your passwords every 30 days", why:"Neither agency tells you to change passwords on a schedule. Change one when there’s a reason, such as a breach. You’ll learn why in Lesson 3."},
+      {t:"Avoid the internet on public Wi-Fi completely", why:"Neither agency has this in its basic advice. Most connections are scrambled today. In Lesson 11, you’ll learn what is and isn’t risky about public Wi-Fi."}
     ]},
     {id:"t1u3-l1-x7", after:3, type:"explain", q:"A neighbor says: “Hackers won’t bother with me. I’m nobody important.” Explain why that is mistaken, and why the truth is partly good news.", hint:"Think of the burglar trying every door handle on the street.", model:"Most attacks aren’t aimed at anyone in particular. Programs send millions of scam messages, try millions of leaked passwords and check millions of devices. The attacker only needs a few to work, like a burglar trying every door handle. An ordinary person still has things worth taking: money, and accounts such as email, which can reset almost every other account. Attackers look for the unlocked doors. A few good habits put you out of reach of most attacks: separate passwords, two-step verification, pausing before you act on messages, updates and backups.", points:["Says attacks are automatic and sent to huge numbers of people", "Names something an ordinary person has that is worth stealing", "Says a few basic habits stop most attacks"]}
    ],
@@ -223,10 +223,10 @@ ICA.addUnit({
       ["A caller says they’re from your internet provider’s “security team” and asks you to read out a code you just received.","Social engineering","Social engineering means tricking a person. The caller sounds important and says that it’s urgent. The code is probably the key to your account."]
     ]},
     {id:"t1u3-l1-x6", after:0, type:"mcq", q:"Dmitri uses a Mac and says he doesn’t need to worry about security because “Macs don’t get viruses.” What is the main flaw in that thinking?", options:[
-      {t:"Phishing and scams target the person, not the device.", ok:true, why:"Right. They work on any computer or phone. Even a device with no malware can’t stop him typing his password into a fake page or paying a scammer. (Malware for Macs also exists.)"},
-      {t:"Macs get more viruses than any other computer.", why:"There is no basis for that claim. The point is that many attacks don’t need malware at all."},
-      {t:"Macs have no built-in malware protection.", why:"They do. The flaw is thinking malware is the only threat."},
-      {t:"Mac viruses are the only threat he needs to think about.", why:"Phishing, scams, data breaches and reused passwords affect Mac users as much as anyone."}
+      {t:"Phishing and scams target the person, not the device.", ok:true, why:"Phishing and scams work on any computer or phone. Even if Dmitri’s Mac has no malware, it can’t stop him from typing his password into a fake page or paying a scammer. (Malware for Macs also exists.)"},
+      {t:"Macs get more viruses than any other computer.", why:"We have no evidence for that. Think about the many attacks that don’t need malware at all."},
+      {t:"Macs have no built-in malware protection.", why:"Macs do have built-in protection. Dmitri’s mistake is thinking that malware is the only threat."},
+      {t:"Mac viruses are the only threat he needs to think about.", why:"Mac users have to deal with phishing, scams, data breaches and reused passwords as much as anyone else."}
     ]},
     {id:"t1u3-l1-x3", after:2, type:"sort", q:"Which corner of the CIA triad does each problem damage most directly?", buckets:["Confidentiality (seen by the wrong people)","Integrity (changed or wrong)","Availability (can’t use it)"], items:[
       {t:"A stranger reads Priya’s private messages after guessing her password.", b:0, why:"A stranger saw information that should be private, so confidentiality is damaged."},
@@ -349,10 +349,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l2-x1", after:1, type:"mcq", q:"Which of these passwords is strongest?", options:[
-      {t:"`kettle orbit maple lantern` (four words picked at random)", ok:true, why:"It is long, and the words were chosen at random, so it isn’t on any guess list. Length plus randomness is what makes a password strong."},
-      {t:"`P@ssw0rd2025!`", why:"It looks complicated, but it is the word “password” with common swaps and a year. Guessing programs try exactly these patterns first."},
-      {t:"`Xq7#t`", why:"It uses random characters, but only five of them. Short passwords have too few possibilities, so they fall quickly."},
-      {t:"`Tomas1990Lisbon`", why:"Name, birth year and city are personal details that can often be found online, and this pattern is common."}
+      {t:"`kettle orbit maple lantern` (four words picked at random)", ok:true, why:"This password is long, and its words were chosen at random, so it isn’t on any guess list. A password is strong when it’s both long and random."},
+      {t:"`P@ssw0rd2025!`", why:"This looks complicated, but it’s only the word “password” with common swaps and a year. Guessing programs try patterns like this first."},
+      {t:"`Xq7#t`", why:"These characters are random, but there are only five of them. A short password has too few possibilities, so a program can guess it quickly."},
+      {t:"`Tomas1990Lisbon`", why:"A name, a birth year and a city are personal details that people can often find online. This pattern is also very common."}
     ]},
     {id:"t1u3-l2-x2", after:1, type:"sort", q:"Sort each rule by what NIST SP 800-63B (2025) says services should do.", buckets:["Recommended","Not recommended"], items:[
       {t:"Allow passwords of at least 64 characters", b:0, why:"When long passwords are allowed, people can use passphrases and passwords from a password manager."},
@@ -367,13 +367,13 @@ ICA.addUnit({
       {v:1.33, tol:0.01, why:"You compared the number of words (4 ÷ 3). But each extra word multiplies the number of possible passphrases."},
       {v:8000, tol:0, why:"You multiplied 2,000 by the number of words (4). The extra word multiplies the total by 2,000 only once."},
       {v:2001, tol:0, why:"You’re close, but you have to multiply, not add. Any of the 2,000 words can follow each passphrase, so there are exactly 2,000 times as many."},
-      {v:7776, tol:0, why:"7,776 is the size of the EFF list. This generator uses a list of 2,000 words, so each extra word multiplies by 2,000."}
+      {v:7776, tol:0, why:"The EFF list has 7,776 words, but this generator uses a list of 2,000 words. Each extra word multiplies the possibilities by 2,000."}
     ], hint2:"Write the total for 3 words as 2,000 × 2,000 × 2,000, then add one more word."},
     {id:"t1u3-l2-x8", after:4, type:"mcq", q:"Wen is choosing passphrases. For which account should she use **five** random words rather than three?", options:[
-      {t:"Her password manager, which protects all her other passwords", ok:true, why:"Right. If this one is cracked, every saved password is exposed. Your turn 2 showed how much each extra word adds."},
-      {t:"A recipe website she rarely uses", why:"Three random words, used only there and saved in a manager, are fine for an everyday account."},
-      {t:"Every account the same, so she only has to remember one", why:"One passphrase used everywhere is reuse. A leak at one site would open all the others."},
-      {t:"None: the number of words makes no difference", why:"Each random word multiplies the possibilities by the size of the word list, as the code showed."}
+      {t:"Her password manager, which protects all her other passwords", ok:true, why:"If someone cracks this passphrase, they can see every password Wen has saved. In Your turn 2, you saw how much each extra word adds."},
+      {t:"A recipe website she rarely uses", why:"For an everyday account like this one, three random words are fine, as long as Wen uses them only there and saves them in her manager."},
+      {t:"Every account the same, so she only has to remember one", why:"If Wen uses one passphrase everywhere, she’s reusing it. A leak at one site would open all her other accounts."},
+      {t:"None: the number of words makes no difference", why:"The number of words makes a big difference. As the code showed, each random word multiplies the possibilities by the size of the word list."}
     ]}
    ],
    apply:{intro:"Practice with made-up passphrases only. Your real one comes in Lesson 4.", tasks:[
@@ -460,25 +460,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l2-x4", after:0, type:"mcq", q:"Kenji uses one 20-character random password for every account. A small online store he once used is breached, and the store had stored passwords in a readable form. What is the real risk?", options:[
-      {t:"That exact password now works everywhere he used it.", ok:true, why:"Right. The breach handed over the password itself, so attackers can try it on his email and other accounts. Its length doesn’t matter once it is known."},
-      {t:"There is little risk, because a 20-character password can’t be cracked.", why:"No cracking is needed: the store stored it readably. Length only protects against guessing."},
-      {t:"Only his account at that store is at risk.", why:"That would be true only if the password were used only at the store. Because it is reused, every account that shares it is exposed."},
-      {t:"He should only worry if the store had his credit card.", why:"Card details matter, but the bigger danger is the reused password opening his email and other accounts."}
+      {t:"That exact password now works everywhere he used it.", ok:true, why:"The attackers now have the password itself, so they can try it on Kenji’s email and other accounts. Once they know it, its length doesn’t help him."},
+      {t:"There is little risk, because a 20-character password can’t be cracked.", why:"Nobody needs to crack it, because the store saved it in a readable form. A long password only protects you against guessing."},
+      {t:"Only his account at that store is at risk.", why:"This would be true if Kenji had used the password only at the store. He reused it, so every account with that password is at risk."},
+      {t:"He should only worry if the store had his credit card.", why:"Card details matter, but there’s a bigger danger. Attackers can use the same password to open Kenji’s email and other accounts."}
     ]},
     {id:"t1u3-l2-x7", after:0, type:"explain", q:"Explain why one long, clever password used on five websites is weaker in practice than five different, ordinary passwords.", hint:"What happens to passwords after a data breach at one of those sites?", model:"You can’t control whether a website gets breached. When one does, lists of email addresses and passwords are sold, and some companies store passwords so badly that they can be read directly. Attackers run credential stuffing: programs that try those same pairs on many other sites. If the clever password is used on all five sites, one leak at the weakest site opens the other four, and its length doesn’t help once it is known. With five different passwords, a breach exposes only that one account.", points:["Mentions a data breach leaking the password", "Explains credential stuffing (trying the leaked pair on other sites)", "Says strength doesn’t help once the password is known", "Says separate passwords limit the damage to one account"]},
     {id:"t1u3-l2-x5", after:1, type:"order", q:"Priya is moving to a password manager. Put the steps in a sensible order.", items:[
-      {t:"Choose a manager (built into her phone or a separate app) and set it up.", why:"First, the tool itself."},
-      {t:"Create a strong passphrase for the manager that she uses nowhere else, and keep a paper copy safely at home.", why:"The primary passphrase protects everything else, so it comes before any passwords go in. If she forgets it, the paper copy is her way back."},
-      {t:"Turn on two-step verification for the manager account.", why:"This protects the vault even if the primary passphrase is ever stolen."},
-      {t:"Change her main email password to a new one used nowhere else.", why:"Email resets other accounts, so it is the most important password to make separate first."},
-      {t:"Gradually replace reused passwords on other accounts, starting with money and chat accounts.", why:"After email, fix the accounts that could cost money or be used to scam her contacts, then the rest over time."}
+      {t:"Choose a manager (built into her phone or a separate app) and set it up.", why:"Priya needs the password manager itself before she can do anything else."},
+      {t:"Create a strong passphrase for the manager that she uses nowhere else, and keep a paper copy safely at home.", why:"This passphrase protects everything else, so Priya creates it before she puts any passwords in. If she forgets it, she can still get back in with the paper copy."},
+      {t:"Turn on two-step verification for the manager account.", why:"With this second step, the vault is protected even if someone steals the main passphrase."},
+      {t:"Change her main email password to a new one used nowhere else.", why:"Anyone who gets into Priya’s email can reset her other accounts. That’s why this password should be the first one she changes."},
+      {t:"Gradually replace reused passwords on other accounts, starting with money and chat accounts.", why:"After email, Priya should fix the accounts that could cost her money or be used to scam her contacts. She can change the rest over time."}
     ]},
     {id:"t1u3-l2-x6", after:3, type:"mcq", q:"Hana checks Have I Been Pwned and sees her email address in a breach of a fitness app she used two years ago. What should she do? Choose all that apply.", options:[
-      {t:"Change her password on that app if she still uses it", ok:true, why:"The leaked password should no longer work there."},
-      {t:"Change the password on any other account where she used the same one", ok:true, why:"This is the most important step, because credential stuffing will try that password elsewhere."},
-      {t:"Be extra alert for emails that mention the fitness app or her details", ok:true, why:"Leaked details are often used to make fake messages more convincing."},
-      {t:"Delete her email account and start a new one", why:"Not needed. Appearing in a breach is very common. Changing reused passwords and turning on two-step verification is the right response."},
-      {t:"Type her current passwords into a website that says it can check whether they leaked", why:"Never type real passwords into unknown sites. Her password manager’s own check can do this safely."}
+      {t:"Change her password on that app if she still uses it", ok:true, why:"After Hana changes it, nobody can use the leaked password to get into the app."},
+      {t:"Change the password on any other account where she used the same one", ok:true, why:"This is the most important step. With credential stuffing, attackers will try the leaked password on other sites too."},
+      {t:"Be extra alert for emails that mention the fitness app or her details", ok:true, why:"Scammers often use leaked details to make their fake messages more convincing."},
+      {t:"Delete her email account and start a new one", why:"Hana doesn’t need to go that far, because many people’s addresses appear in breaches. It’s enough to change reused passwords and turn on two-step verification."},
+      {t:"Type her current passwords into a website that says it can check whether they leaked", why:"Never type your real passwords into a site you don’t know. Hana’s password manager can check them safely."}
     ]}
    ],
    apply:{intro:"Make your main email password separate and strong. Never type a real password anywhere except the real sign-in page or your password manager.", tasks:[
@@ -574,28 +574,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l3-x3", after:3, type:"match", q:"Match each sign-in method to its main weakness.", pairs:[
-      ["Code by text message","A criminal can move your phone number to their SIM (a SIM swap)","Text codes depend on your phone number, which can be taken over through the phone company."],
-      ["Phone prompt without number matching","Repeated prompts can wear you down until you tap Approve","This is MFA fatigue, also called push bombing."],
-      ["Code from an authenticator app","You could still type it into a fake website","The code works for whoever types it in within its short life, including a fake site."],
-      ["A single security key","If you lose it without a backup, you could be locked out","Security keys are very hard to trick, so the main risk is losing your only one. Register two."]
+      ["Code by text message","A criminal can move your phone number to their SIM (a SIM swap)","Text codes go to your phone number, and a criminal can take over that number through the phone company."],
+      ["Phone prompt without number matching","Repeated prompts can wear you down until you tap Approve","People call this MFA fatigue, or push bombing."],
+      ["Code from an authenticator app","You could still type it into a fake website","The code works for a short time, for anyone who types it in. If you enter it on a fake site, the scammers can use it."],
+      ["A single security key","If you lose it without a backup, you could be locked out","It’s very hard to trick a security key, so the main risk is losing the only one you have. Register two."]
     ]},
-    {id:"t1u3-l3-x4", after:2, type:"number", q:"An authenticator app shows a 6-digit code, and each digit can be 0–9. How many different codes are possible? Type the number without spaces (commas are fine).", answer:1000000, tol:0, unit:"codes", why:"Each of the 6 positions has 10 choices: 10 × 10 × 10 × 10 × 10 × 10 = 1,000,000 (from 000000 to 999999). In code: `print(10 ** 6)`. Guessing is impractical because the code changes about every 30 seconds and services limit tries. That is why attackers try to trick you into sharing it instead.", wrongs:[
-      {v:60, tol:0, why:"That is 6 × 10. Choices multiply for each position; they don’t add up."},
-      {v:999999, tol:0, why:"999,999 is the highest code, but 000000 also counts, so there is one more: 1,000,000."},
-      {v:900000, tol:0, why:"That assumes the first digit can’t be 0. Codes like 042917 are valid, so all 10 digits are allowed in every position."},
-      {v:10000, tol:0, why:"10,000 is for a 4-digit code, as in Your turn 1. Two more digits multiply it by 10 × 10."}
+    {id:"t1u3-l3-x4", after:2, type:"number", q:"An authenticator app shows a 6-digit code, and each digit can be 0–9. How many different codes are possible? Type the number without spaces (commas are fine).", answer:1000000, tol:0, unit:"codes", why:"Each of the 6 positions has 10 choices: 10 × 10 × 10 × 10 × 10 × 10 = 1,000,000 (from 000000 to 999999). In code: `print(10 ** 6)`. Guessing isn’t practical, because the code changes about every 30 seconds and services limit how often you can try. So attackers try to trick you into telling them the code.", wrongs:[
+      {v:60, tol:0, why:"You calculated 6 × 10. Every position has 10 choices of its own, so multiply the choices instead of adding them up."},
+      {v:999999, tol:0, why:"999,999 is the highest code, but 000000 is a code too. That makes one more: 1,000,000."},
+      {v:900000, tol:0, why:"You left out the codes that start with 0. Codes like 042917 are valid, so every position can have any of the 10 digits."},
+      {v:10000, tol:0, why:"A 4-digit code has 10,000 possibilities, as you saw in Your turn 1. This code has two more digits, so multiply by 10 × 10."}
     ]},
     {id:"t1u3-l3-x2", after:3, type:"mcq", q:"Late at night, Sione’s phone shows three “Approve sign-in?” prompts for his email. He isn’t signing in anywhere. What is the best response?", options:[
-      {t:"Deny them, then change his email password.", ok:true, why:"The prompts mean someone has his password and is trying to get past the second step. Denying blocks them; changing the password from a trusted device removes what they have. Then he should check recent sign-in activity."},
-      {t:"Approve one so the prompts stop, then change his password in the morning.", why:"Approving lets the attacker in at once. They could change his password and recovery details before morning."},
-      {t:"Ignore them; it is probably a glitch.", why:"Prompts you didn’t start are a warning sign. Ignoring them leaves the attacker with a working password."},
-      {t:"Turn off two-step verification so the prompts stop.", why:"That removes the one thing currently stopping the attacker."}
+      {t:"Deny them, then change his email password.", ok:true, why:"Someone has Sione’s password and is trying to get past the second step. When he taps Deny, they can’t get in. When he changes the password on a trusted device, the one they have stops working. After that, he should check his recent sign-in activity."},
+      {t:"Approve one so the prompts stop, then change his password in the morning.", why:"If Sione approves one, the attacker gets in immediately. They could change his password and recovery details before morning."},
+      {t:"Ignore them; it is probably a glitch.", why:"If you see prompts that you didn’t start, take them as a warning. When Sione ignores them, the attacker still has a password that works."},
+      {t:"Turn off two-step verification so the prompts stop.", why:"At the moment, two-step verification is the only thing stopping the attacker."}
     ]},
     {id:"t1u3-l3-x7", after:3, type:"mcq", q:"Tomás gets a call: “This is your bank’s fraud team. We’ve blocked a payment. You’ll get a code by text now; please read it to me so we can confirm it’s you.” What should he do?", options:[
-      {t:"Refuse, hang up, and call his bank on the number printed on his card or in its official app.", ok:true, why:"A real bank won’t ask you to read out a sign-in or approval code. The caller is almost certainly trying to sign in or approve a payment as him right now."},
-      {t:"Read out the code, since the caller already knows his name and bank.", why:"Scammers often have details from data breaches. Knowing his name proves nothing, and the code would let them in."},
-      {t:"Ask the caller for their staff number first, then read the code.", why:"A scammer can invent a staff number. No real check involves reading out a code that was sent to you."},
-      {t:"Call back on the number the caller gives him.", why:"That number may lead straight back to the scammer. Use a number from the card, a statement or the official app."}
+      {t:"Refuse, hang up, and call his bank on the number printed on his card or in its official app.", ok:true, why:"A real bank won’t ask you to read out a sign-in or approval code. The caller is almost certainly trying to sign in as Tomás or approve a payment in his name right now."},
+      {t:"Read out the code, since the caller already knows his name and bank.", why:"Scammers often get details like these from data breaches, so knowing Tomás’s name proves nothing. The code would let them in."},
+      {t:"Ask the caller for their staff number first, then read the code.", why:"A scammer can make up a staff number. In a real check, nobody asks you to read out a code that was sent to you."},
+      {t:"Call back on the number the caller gives him.", why:"This number may lead straight back to the scammer. Use the number on your card, on a statement or in the official app."}
     ]},
     {id:"t1u3-l3-x6", after:4, type:"sort", q:"Amara just turned on two-step verification and got 10 recovery codes. Where is it sensible to keep them?", buckets:["Sensible","Not sensible"], items:[
       {t:"Printed and kept with important papers at home", b:0, why:"She can still get to the codes if she loses her phone, and nobody can steal them online."},
@@ -681,10 +681,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l3-x5", after:1, type:"mcq", q:"Lucía taps a link in a convincing email and arrives on `northwind-bank-secure.example`, a copy of her bank’s sign-in page. She normally signs in with a passkey. What happens?", options:[
-      {t:"Her device has no passkey for that address to use.", ok:true, why:"Passkeys are tied to the exact website they were made for, and the device checks the address. A look-alike address gets nothing."},
-      {t:"The fake site receives her passkey and can use it on the real bank.", why:"The private key never leaves her device or password manager, and it only answers puzzles for the real address."},
-      {t:"The fake site receives her fingerprint.", why:"Her fingerprint only unlocks her own device. It is never sent to any website, real or fake."},
-      {t:"She is safe only if she notices the address is wrong.", why:"For the passkey, her device checks the address for her, so she doesn’t have to notice. But if the fake page shows a password box instead, she must notice and stop: that is the warning sign."}
+      {t:"Her device has no passkey for that address to use.", ok:true, why:"A passkey belongs to the one website it was made for, and the device checks the address. On a look-alike address, there’s no passkey to use."},
+      {t:"The fake site receives her passkey and can use it on the real bank.", why:"The private key never leaves Lucía’s device or password manager. It only answers puzzles from the real address."},
+      {t:"The fake site receives her fingerprint.", why:"Lucía’s fingerprint only unlocks her own device. It’s never sent to a website, real or fake."},
+      {t:"She is safe only if she notices the address is wrong.", why:"With a passkey, Lucía’s device checks the address for her, so she doesn’t have to notice. But if the fake page asks for a password instead, she should take that as a warning and stop."}
     ]},
     {id:"t1u3-l3-x1", after:2, type:"order", q:"Put these sign-in setups in order from **weakest** to **strongest** against fake websites and account takeover.", items:[
       {t:"Password only", why:"A password alone is the weakest choice, because anybody who has it can sign in."},
@@ -791,19 +791,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l4-x1", after:2, type:"spot", q:"A text links to this address. Tap the parts that are warning signs.", ask:"is a warning sign", mono:true, parts:[
-      {t:"https://", flag:false, why:"HTTPS only means the connection is scrambled. Scam sites use it too, so it is neither a warning sign nor proof of safety."},
-      {t:"northwindbank.example", flag:true, why:"This looks like the bank’s domain, but here it is only a subdomain on the left. Someone else chose these letters."},
+      {t:"https://", flag:false, why:"HTTPS only means that the connection is scrambled. Scam sites use it too, so it isn’t a warning sign, but it doesn’t prove that a site is safe either."},
+      {t:"northwindbank.example", flag:true, why:"This looks like the bank’s domain, but here it’s only a subdomain on the left. Someone else chose to put these letters there."},
       ".",
-      {t:"account-check.example", flag:true, why:"This is the real domain: the end of the host name, just before the first single slash. It has nothing to do with the bank."},
-      {t:"/login", flag:false, why:"The path is just a page name. It can say anything, so it doesn’t tell you who runs the site either way."}
-    ], why:"Read the host name from the right: `.example`, then `account-check`. That is who owns this site."},
+      {t:"account-check.example", flag:true, why:"This is the real domain, because it’s at the end of the host name, just before the first single slash. It has no connection to the bank."},
+      {t:"/login", flag:false, why:"The path is only the name of a page. It can say anything, so it doesn’t tell you who runs the site."}
+    ], why:"Read the host name from the right: first `.example`, then `account-check`. This tells you who owns the site."},
     {id:"t1u3-l4-x2", after:3, type:"mcq", q:"Northwind Bank’s real domain is `northwindbank.example`. Which of these addresses belong to the bank? Choose all that apply.", options:[
-      {t:"`https://help.northwindbank.example/lost-card`", ok:true, why:"The host name ends in `northwindbank.example`; `help` is a subdomain the bank chose."},
-      {t:"`https://www.northwindbank.example/login`", ok:true, why:"`www` is a common subdomain, and the domain is `northwindbank.example`."},
-      {t:"`https://northwindbank.example.help-desk.example/login`", why:"The real domain is `help-desk.example`. “northwindbank.example” is only a subdomain someone else added."},
-      {t:"`https://northwind-bank.example/login`", why:"A hyphen makes a completely different domain, which could belong to anyone."},
-      {t:"`https://northwlndbank.example/login`", why:"Look closely: an `l` replaces the `i` in “wind”. A look-alike domain is a different domain."},
-      {t:"`https://secure-pay.example/northwindbank.example`", why:"The bank’s name appears only in the path. The domain is `secure-pay.example`."}
+      {t:"`https://help.northwindbank.example/lost-card`", ok:true, why:"The host name ends in `northwindbank.example`, so the bank owns it. The bank chose `help` as a subdomain."},
+      {t:"`https://www.northwindbank.example/login`", ok:true, why:"The domain is `northwindbank.example`, and `www` is a common subdomain."},
+      {t:"`https://northwindbank.example.help-desk.example/login`", why:"The real domain is `help-desk.example`. Someone else added “northwindbank.example” as a subdomain."},
+      {t:"`https://northwind-bank.example/login`", why:"The hyphen makes this a completely different domain. It could belong to anyone."},
+      {t:"`https://northwlndbank.example/login`", why:"Look closely at “wind”: there’s an `l` where the `i` should be. A look-alike domain is a different domain."},
+      {t:"`https://secure-pay.example/northwindbank.example`", why:"The bank’s name is only in the path. The domain is `secure-pay.example`."}
     ]},
     {id:"t1u3-l4-x10", after:3, type:"sort", q:"Read each host name from the right. Is its real domain `northwindbank.example`?", buckets:["The bank’s domain","A different domain"], items:[
       {t:"`app.northwindbank.example`", b:0, why:"Read it from the right: first `example`, then `northwindbank`. The `app` in front is a subdomain that the bank chose."},
@@ -916,34 +916,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l4-x3", after:1, type:"spot", q:"Fatima receives this email. Tap every part that is a warning sign.", ask:"is a warning sign", parts:[
-      "From: ", {t:"Northwind Bank", flag:false, why:"A display name matching the bank isn’t a warning sign by itself. It just isn’t proof, because anyone can type any display name. Check the address."},
-      " <alerts@", {t:"northwind-bank-support.example", flag:true, why:"The sender’s domain isn’t `northwindbank.example`. A look-alike domain is a classic phishing sign."},
-      ">\nTo: ", {t:"fatima.k@example.com", flag:false, why:"It is her real address, which is normal. Scammers often have real addresses from breaches, so it proves nothing either way."},
-      "\nSubject: ", {t:"Final notice: account suspension", flag:true, why:"The subject line uses a threat and urgency, to make her act before thinking."},
-      "\n\n", {t:"Dear valued customer,", flag:true, why:"It is a general greeting. Her bank normally knows her name. (A greeting with her name wouldn’t prove it is real, though.)"},
-      "\nWe noticed a sign-in from a new device. ", {t:"If this was you, no action is needed.", flag:false, why:"Real security alerts often say this. On its own it isn’t suspicious."},
-      " Otherwise ", {t:"confirm your card number and PIN within 12 hours", flag:true, why:"No bank asks for your PIN, and the deadline is pressure. This is the real goal of the email."},
-      " using the attached form: ", {t:"Secure_Form.html", flag:true, why:"An `.html` attachment opens a web page from her device, often a fake sign-in or card form."}
-    ], why:"Whatever the email says, the safe move is the same: open the bank’s app or call the number on her card."},
+      "From: ", {t:"Northwind Bank", flag:false, why:"It isn’t a warning sign that the display name matches the bank, but it doesn’t prove anything either. Anyone can type any display name, so check the address."},
+      " <alerts@", {t:"northwind-bank-support.example", flag:true, why:"The sender’s domain isn’t `northwindbank.example`. Phishing emails often come from a look-alike domain like this one."},
+      ">\nTo: ", {t:"fatima.k@example.com", flag:false, why:"This is Fatima’s real address, which is normal. Scammers often have real addresses from breaches, so it doesn’t tell you whether the email is real."},
+      "\nSubject: ", {t:"Final notice: account suspension", flag:true, why:"The subject line threatens Fatima and puts her under time pressure, so that she acts before she thinks."},
+      "\n\n", {t:"Dear valued customer,", flag:true, why:"This greeting could be for anyone, and Fatima’s bank normally knows her name. (Even a greeting with her name wouldn’t prove that the email is real, though.)"},
+      "\nWe noticed a sign-in from a new device. ", {t:"If this was you, no action is needed.", flag:false, why:"Real security alerts often say this, so it isn’t suspicious on its own."},
+      " Otherwise ", {t:"confirm your card number and PIN within 12 hours", flag:true, why:"No bank asks for your PIN, and the deadline puts Fatima under pressure. The scammers sent the whole email to get these numbers."},
+      " using the attached form: ", {t:"Secure_Form.html", flag:true, why:"An `.html` attachment opens a web page from Fatima’s device. It’s often a fake form for signing in or entering card details."}
+    ], why:"Whatever the email says, Fatima can do the same safe thing: open the bank’s app or call the number on her card."},
     {id:"t1u3-l4-x4", after:2, type:"spot", q:"Mei gets this text. Tap the warning signs.", ask:"is a warning sign", parts:[
-      {t:"ParcelPost:", flag:false, why:"A sender name is shown on many real texts. It isn’t a warning sign by itself, though it can be faked, so it isn’t proof either."},
-      " Your parcel is on hold ", {t:"due to an unpaid fee of 1.45", flag:true, why:"A tiny fee seems harmless, which is the point: the real aim is your card details."},
-      ". ", {t:"Pay within 12 hours", flag:true, why:"A short deadline creates urgency so you don’t stop to check."},
-      " or it will be returned: ", {t:"parcelpost.redelivery-fee.example/p/88", flag:true, why:"The real domain is `redelivery-fee.example`, not the delivery company’s. “parcelpost” is only a subdomain."},
-      ". ", {t:"Reply STOP to opt out.", flag:false, why:"Real marketing texts include this too, so it isn’t a warning sign. (Don’t reply to a suspected scam, though; replying shows your number is active.)"}
+      {t:"ParcelPost:", flag:false, why:"Many real texts show a sender name, so it isn’t a warning sign by itself. But scammers can fake it, so it doesn’t prove that the text is real either."},
+      " Your parcel is on hold ", {t:"due to an unpaid fee of 1.45", flag:true, why:"A tiny fee seems harmless, and that’s why scammers use it. What they really want is Mei’s card details."},
+      ". ", {t:"Pay within 12 hours", flag:true, why:"The short deadline puts Mei under pressure, so that she doesn’t stop to check."},
+      " or it will be returned: ", {t:"parcelpost.redelivery-fee.example/p/88", flag:true, why:"The real domain is `redelivery-fee.example`, which doesn’t belong to the delivery company. “parcelpost” is only a subdomain."},
+      ". ", {t:"Reply STOP to opt out.", flag:false, why:"Real marketing texts say this too, so it isn’t a warning sign. (Still, don’t reply if you think a text is a scam. A reply shows that your number is active.)"}
     ], why:"If Mei is really waiting for a parcel, she can check it on the store’s or the courier’s own site or app. She shouldn’t use this link."},
     {id:"t1u3-l4-x5", after:2, type:"spot", q:"A message arrives in a chat app from an unknown number. Tap the warning signs.", ask:"is a warning sign", parts:[
-      {t:"Hi Dad, it’s me!", flag:true, why:"From an unknown number, a greeting that never says who is writing is the usual opening of this scam. Notice that “me” is never named."},
-      " ", {t:"I dropped my phone, this is my new number.", flag:true, why:"A “new number” story explains why the message isn’t from the usual contact. It is the opening of a very common family scam."},
-      " ", {t:"Can you pay a bill for me today? I’ll pay you back tomorrow.", flag:true, why:"An urgent request for money is the goal."},
-      " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"It is an excuse to stop you checking by voice, which would show the scam."},
-      " ", {t:"Love you x", flag:false, why:"Affection is normal and also used by scammers, so on its own it proves nothing."}
+      {t:"Hi Dad, it’s me!", flag:true, why:"This scam usually starts with a greeting from an unknown number that never says who is writing. The sender says “me” but doesn’t give a name."},
+      " ", {t:"I dropped my phone, this is my new number.", flag:true, why:"The “new number” story explains why the message doesn’t come from the usual contact. A very common family scam starts like this."},
+      " ", {t:"Can you pay a bill for me today? I’ll pay you back tomorrow.", flag:true, why:"The scammer wants money, and wants it quickly. The whole message leads up to this request."},
+      " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"If Dad could hear the voice, he’d notice the scam. This excuse keeps him from checking with a call."},
+      " ", {t:"Love you x", flag:false, why:"It’s normal for family to write this, but scammers do it too. On its own, it proves nothing."}
     ], why:"To check the message, call the child on the **old number that you know**, or ask a question that only the child can answer."},
     {id:"t1u3-l4-x7", after:2, type:"mcq", q:"Ana’s phone rings. It sounds exactly like her nephew: he has been in an accident, is scared, and needs money sent now by gift card. What should she do?", options:[
-      {t:"Hang up and call her nephew, or another relative, on a number she already has.", ok:true, why:"Voices can be copied from short clips, so the voice proves nothing. Calling a known number is the check the FTC recommends. The gift-card request is another strong scam sign."},
-      {t:"Send the money; the voice is definitely his.", why:"AI tools can copy a voice from a short recording. Urgency and gift cards are classic scam signs."},
-      {t:"Ask the caller to confirm his birthday before sending money.", why:"Birthdays are often on social media or in breached data, so a scammer may know it. A call to a known number is a far stronger check."},
-      {t:"Call back the number that just called her.", why:"Caller ID can be faked, and calling back that number may reach the scammer. Use a number she already has saved."}
+      {t:"Hang up and call her nephew, or another relative, on a number she already has.", ok:true, why:"Scammers can copy a voice from a short clip, so the voice proves nothing. The FTC recommends calling a number you already know. The request for a gift card is another strong sign of a scam."},
+      {t:"Send the money; the voice is definitely his.", why:"AI tools can copy a voice from a short recording. Scammers also often say it’s urgent and ask for gift cards."},
+      {t:"Ask the caller to confirm his birthday before sending money.", why:"Birthdays are often on social media or in leaked data, so a scammer may know this one. Ana can check much better by calling a number she already knows."},
+      {t:"Call back the number that just called her.", why:"Caller ID can be faked, so Ana may reach the scammer if she calls this number back. She should use a number she already has saved."}
     ]},
     {id:"t1u3-l4-x8", after:3, type:"sort", q:"Sort each action: is it a safe way to check a message, or does it rely on the message itself?", buckets:["Safe way to check","Relies on the message (unsafe)"], items:[
       {t:"Calling the number printed on the back of your bank card", b:0, why:"Your bank printed this number on the card, so it can’t come from the scammer."},
@@ -1047,10 +1047,10 @@ ICA.addUnit({
     ]},
     {id:"t1u3-l5-x8", after:1, type:"explain", q:"Your friend keeps tapping “Remind me later” on security updates. Explain why installing them soon matters, and how to make that easy.", hint:"What can attackers learn from a fix once it is published?", model:"Every app and operating system has mistakes, and some are security holes. An update (a patch) fixes a flaw the company has found, like a lock maker sending a replacement part for a lock that opens with a hairpin. Once the fix is published, attackers can study it to work out what the flaw was, then target everyone who hasn’t installed it. So every day of delay leaves a known hole open. Turning on automatic updates and restarting when asked closes it quickly.", points:["Says updates fix security holes (flaws) in software", "Says attackers study a published fix to find the flaw", "Says devices that aren’t updated are the ones they target", "Suggests automatic updates or restarting when asked"]},
     {id:"t1u3-l5-x6", after:2, type:"mcq", q:"While reading a news site, Dmitri’s browser fills with a flashing page: “WARNING! Your computer is infected. Call support now on this number.” What is the best action?", options:[
-      {t:"Close the tab or browser and don’t call the number.", ok:true, why:"This is scareware, a tech-support scam. Real protection warns through its own app or system notifications, not a web page with a phone number. He can run a scan with his built-in security app if he is worried."},
-      {t:"Call the number, since it might be real Microsoft or Apple support.", why:"Real companies don’t put phone numbers in pop-up warnings. The caller would likely ask for payment or for control of his device."},
-      {t:"Download the cleaning tool the page offers.", why:"The “tool” is often the malware itself."},
-      {t:"Turn the computer off and never use that browser again.", why:"That goes too far. Closing the browser removes the page. The browser isn’t infected by a page like this."}
+      {t:"Close the tab or browser and don’t call the number.", ok:true, why:"This page is scareware, which is a kind of tech-support scam. Real protection warns you through its own app or system notifications, not on a web page with a phone number. If Dmitri is worried, he can run a scan with his built-in security app."},
+      {t:"Call the number, since it might be real Microsoft or Apple support.", why:"Real companies don’t put phone numbers in pop-up warnings. The person who answers would probably ask Dmitri to pay or to let them control his device."},
+      {t:"Download the cleaning tool the page offers.", why:"This “tool” is often the malware itself."},
+      {t:"Turn the computer off and never use that browser again.", why:"Dmitri doesn’t need to do that much. When he closes the browser, the page is gone, and a page like this doesn’t infect the browser."}
     ]},
     {id:"t1u3-l5-x3", after:2, type:"match", q:"Match each device to where you check its built-in protection.", pairs:[
       ["A Windows 10 laptop","The Windows Security app, from the Start menu","The Windows Security app is on Windows 10 and on Windows 11. Microsoft Defender Antivirus is part of it."],
@@ -1059,10 +1059,10 @@ ICA.addUnit({
       ["Any device showing a pop-up “virus warning” in the browser","Close the page; it isn’t your real protection","Real protection warns you in its own app or in a system message. It never warns you on a web page."]
     ]},
     {id:"t1u3-l5-x4", after:3, type:"mcq", q:"Sione installs a free flashlight app. It asks for access to his contacts and his exact location. What should he do?", options:[
-      {t:"Deny both, because a flashlight doesn’t need either.", ok:true, why:"Permissions should match what the app does. Contacts and location have nothing to do with a flashlight, so the app may be collecting data. If it won’t work without them, he can uninstall it and pick another."},
-      {t:"Allow both; apps only ask for what they need.", why:"Apps often ask for more than they need, sometimes to collect and sell data. He decides."},
-      {t:"Allow location but deny contacts.", why:"A flashlight needs neither. Location shows where he lives and goes."},
-      {t:"Allow both, but only while he is using the app.", why:"“While using” is a good habit for permissions an app needs. A flashlight doesn’t need these at all."}
+      {t:"Deny both, because a flashlight doesn’t need either.", ok:true, why:"An app’s permissions should match what it does, and a flashlight doesn’t need contacts or location. It may be collecting data. If it won’t work without them, Sione can uninstall it and choose another one."},
+      {t:"Allow both; apps only ask for what they need.", why:"Apps often ask for more than they need, sometimes to collect and sell data. Sione can decide what to allow."},
+      {t:"Allow location but deny contacts.", why:"A flashlight doesn’t need either of them. Location shows where Sione lives and where he goes."},
+      {t:"Allow both, but only while he is using the app.", why:"“While using” is a good choice for permissions that an app really needs. A flashlight doesn’t need these at all."}
     ]}
    ],
    apply:{intro:"Check your phone and computer. You can do the phone today and the computer tomorrow.", tasks:[
@@ -1164,10 +1164,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l10-x1", after:0, type:"mcq", q:"Which screen-lock setup protects Kenji’s phone best if it is stolen?", options:[
-      {t:"A 6-digit PIN with fingerprint unlock, and auto-lock after 30 seconds", ok:true, why:"Right. The longer PIN is what the fingerprint falls back to, and a short auto-lock means the phone is rarely left open."},
-      {t:"A 4-digit PIN with fingerprint unlock, and auto-lock after 10 minutes", why:"A 4-digit PIN has 100 times fewer possibilities, and 10 minutes leaves the phone open for a long time."},
-      {t:"A swipe pattern, because it is quick to draw", why:"Patterns can be watched over your shoulder or read from finger marks on the screen."},
-      {t:"No lock, but a strong password on every app", why:"An open phone gives the thief your messages, email codes and password manager prompts. The screen lock comes first."}
+      {t:"A 6-digit PIN with fingerprint unlock, and auto-lock after 30 seconds", ok:true, why:"When the fingerprint doesn’t work, the phone asks for the PIN, so a longer PIN is safer. With a short auto-lock time, the phone is rarely left open."},
+      {t:"A 4-digit PIN with fingerprint unlock, and auto-lock after 10 minutes", why:"A 4-digit PIN has 100 times fewer possibilities, and with a 10-minute auto-lock the phone stays open for a long time."},
+      {t:"A swipe pattern, because it is quick to draw", why:"Someone can watch you draw the pattern or see it from the finger marks on the screen."},
+      {t:"No lock, but a strong password on every app", why:"On an open phone, a thief can get to your messages, your email codes and the prompts from your password manager. Set up the screen lock first."}
     ]},
     {id:"t1u3-l10-x2", after:1, type:"sort", q:"Ifeoma turns on FileVault on her Mac and gets a recovery key. Where is it sensible to keep it?", buckets:["Sensible","Not sensible"], items:[
       {t:"Printed and kept with her important papers at home", b:0, why:"She can still get to the key if she can’t open the Mac, and it isn’t stored online."},
@@ -1246,10 +1246,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l5-x1", after:0, type:"mcq", q:"At an airport, Kofi signs in to his email website over the free Wi-Fi. The page shows a padlock. What can the airport’s network owner generally see?", options:[
-      {t:"Which site he connected to, but not his password.", ok:true, why:"HTTPS encrypts the content between his device and the email site. The network can generally see that he connected to that site and roughly when, but not what he typed or read."},
-      {t:"Everything, including his password, because public Wi-Fi isn’t encrypted.", why:"Even if the Wi-Fi itself has no password, HTTPS encrypts the connection from his device all the way to the site."},
-      {t:"Nothing at all, not even which site he visited.", why:"The site name is usually still visible to the network. Hiding that is what a VPN adds."},
-      {t:"Only his password, but not the site name.", why:"It is the other way round: the site name is visible, but the password is encrypted."}
+      {t:"Which site he connected to, but not his password.", ok:true, why:"HTTPS encrypts everything between Kofi’s device and the email site. The network can generally see that he connected to the site and roughly when, but not what he typed or read."},
+      {t:"Everything, including his password, because public Wi-Fi isn’t encrypted.", why:"Even if the Wi-Fi has no password, HTTPS encrypts the connection all the way from Kofi’s device to the site."},
+      {t:"Nothing at all, not even which site he visited.", why:"The network can usually still see the name of the site. A VPN would hide that too."},
+      {t:"Only his password, but not the site name.", why:"You have these two switched. The network can see the site name, but the password is encrypted."}
     ]},
     {id:"t1u3-l11-x1", after:1, type:"sort", q:"Femi joins a hotel’s Wi-Fi and sees a sign-in page. Which requests are normal, and which are warning signs?", buckets:["Normal for Wi-Fi sign-in","Warning sign"], items:[
       {t:"Your room number and last name", b:0, why:"Many hotels check in this way that you’re really a guest."},
@@ -1262,7 +1262,7 @@ ICA.addUnit({
       {t:"Hides which sites you visit from the local Wi-Fi network", b:0, why:"The local network sees only an encrypted connection to the VPN company."},
       {t:"Stops you from typing your password into a phishing site", b:1, why:"A VPN only protects your connection. A fake site can still trick you."},
       {t:"Makes you completely anonymous online", b:1, why:"The sites that you sign in to still know who you are. And the VPN company can see which sites you visit."},
-      {t:"Changes the internet address (IP address) that websites see", b:0, why:"Websites see the VPN server’s address instead of yours."},
+      {t:"Changes the internet address (IP address) that websites see", b:0, why:"Websites see the address of the VPN server instead of yours."},
       {t:"Protects you from malware in a file you download", b:1, why:"A harmful file can also come through a VPN. The protection on your device helps, and so does downloading only from places you trust."},
       {t:"Means trusting the VPN company with information about your browsing", b:0, why:"Without a VPN, the Wi-Fi owner or your internet provider can see which sites you visit. With a VPN, the VPN company can see it instead."}
     ]}
@@ -1354,22 +1354,22 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l12-x1", after:0, type:"mcq", q:"Which of these are signs that someone else may be in your email account? Choose all that apply.", options:[
-      {t:"Friends get messages from you that you didn’t send", ok:true, why:"A classic sign: the attacker is using your account to scam people who trust you."},
-      {t:"A sign-in alert from a city you have never been to", ok:true, why:"Unknown sign-ins are worth checking at once in your security page."},
-      {t:"Password-reset emails you were expecting never arrive", ok:true, why:"A filter may be deleting them before you see them."},
-      {t:"Your inbox has more newsletters than last month", why:"More newsletters usually means you signed up for more, not that someone is in your account."},
-      {t:"The email app asks you to update it from the app store", why:"App updates from the official store are normal."}
+      {t:"Friends get messages from you that you didn’t send", ok:true, why:"This often happens when an account is taken over. The attacker uses it to scam people who trust you."},
+      {t:"A sign-in alert from a city you have never been to", ok:true, why:"If you see a sign-in you don’t recognize, check it right away on your account’s security page."},
+      {t:"Password-reset emails you were expecting never arrive", ok:true, why:"The attacker may have set up a filter that deletes these emails before you see them."},
+      {t:"Your inbox has more newsletters than last month", why:"If you get more newsletters, you probably signed up for more. It doesn’t usually mean that someone is in your account."},
+      {t:"The email app asks you to update it from the app store", why:"It’s normal to get app updates from the official store."}
     ]},
     {id:"t1u3-l4-x6", after:3, type:"order", q:"Kenji realizes he typed his email password into a fake sign-in page five minutes ago. He can still sign in. Put these three steps in the order the plan gives.", items:[
-      {t:"Open his email provider’s real site by typing the address himself, and sign in.", why:"Step 1 of the plan: get in through a route he controls, never the link from the fake message."},
-      {t:"Change the password to a new one used nowhere else.", why:"This makes the stolen password useless."},
-      {t:"Sign out all other devices and sessions.", why:"This has to come after the change. If he signed everyone out first, the attacker could sign straight back in with the old password."}
+      {t:"Open his email provider’s real site by typing the address himself, and sign in.", why:"In step 1, Kenji gets into his account by typing the address himself. He should never use the link from the fake message."},
+      {t:"Change the password to a new one used nowhere else.", why:"After this step, the stolen password doesn’t work anymore."},
+      {t:"Sign out all other devices and sessions.", why:"Kenji does this after he changes the password. If he signed everyone out first, the attacker could sign straight back in with the old password."}
     ]},
     {id:"t1u3-l5-x5", after:3, type:"order", q:"Lucía’s email account has been taken over and she is locked out. Put these four steps in the order of the first-hour plan.", items:[
-      {t:"Use the provider’s official recovery page to get back into the account", why:"Everything else depends on having control of the account."},
-      {t:"Remove forwarding rules and recovery details she doesn’t recognize", why:"Attackers add these to keep access. Clear them so nothing is secretly copied to the attacker."},
-      {t:"Change the password, and any other account that used the same one", why:"This makes the stolen password useless everywhere."},
-      {t:"Tell her contacts that recent messages may not be from her", why:"Once the account is secure, limit the harm to people who may get scam messages."}
+      {t:"Use the provider’s official recovery page to get back into the account", why:"Lucía can only do the other steps when she’s back in her account."},
+      {t:"Remove forwarding rules and recovery details she doesn’t recognize", why:"Attackers add these so that they can get back in. Once Lucía removes them, her mail is no longer secretly copied to the attacker."},
+      {t:"Change the password, and any other account that used the same one", why:"After this, the stolen password doesn’t work anywhere anymore."},
+      {t:"Tell her contacts that recent messages may not be from her", why:"Now that the account is safe, Lucía can warn the people who may get scam messages from it."}
     ]},
     {id:"t1u3-l12-x2", after:4, type:"match", q:"Match each slip to the best first move.", pairs:[
       ["Typed card details into a fake parcel page","Call the bank on the number on the card","Call as fast as you can. Then the bank can probably still block the card and stop payments."],
@@ -1391,76 +1391,76 @@ ICA.addUnit({
   checkpoint:["t1u3-q02","t1u3-q04","t1u3-q10","t1u3-q15","t1u3-q21","t1u3-q52","t1u3-q28","t1u3-q30","t1u3-q39","t1u3-q43","t1u3-q41","t1u3-q44"],
   cpBank:[
     {id:"t1u3-cp01", lesson:"t1u3-l6", level:1, q:"During exam week, a school’s online schedule system is knocked offline for a whole day. Nobody’s data was read or changed. Which corner of the CIA triad was damaged?", options:[
-      {t:"Confidentiality", why:"Confidentiality is broken when the wrong people can see information. Here nobody read anything."},
-      {t:"Integrity", why:"Integrity is broken when information is changed or made wrong. Nothing was changed."},
-      {t:"Availability", ok:true, why:"Availability means you can use the information when you need it. Students and staff couldn’t reach the schedule."},
-      {t:"None, because no data was stolen", why:"An attack doesn’t have to steal data to do harm. Stopping people using a system damages availability."}
+      {t:"Confidentiality", why:"Confidentiality is damaged when the wrong people can see information. In this case, nobody read anything."},
+      {t:"Integrity", why:"Integrity is damaged when information is changed or made wrong. In this case, nobody changed anything."},
+      {t:"Availability", ok:true, why:"Availability means that you can use information when you need it. For a whole day, students and staff couldn’t get to the schedule."},
+      {t:"None, because no data was stolen", why:"An attack can do harm without stealing data. If people can’t use a system, one corner of the triad is damaged."}
     ]},
     {id:"t1u3-cp02", lesson:"t1u3-l3", level:1, q:"Lin signs in to her bank with a password, then types a code from an authenticator app on her phone. Which two kinds of factor is she using?", options:[
-      {t:"Something she knows and something she is", why:"Nothing here uses her face or fingerprint. The code comes from the phone she carries."},
-      {t:"Something she knows and something she has", ok:true, why:"The password is something she knows. The authenticator app on her phone is something she has."},
-      {t:"Two things she knows: a password and a code", why:"She doesn’t memorize the code. It is produced by the app on the phone she has with her."},
-      {t:"Two things she has", why:"The password is a secret in her head, so it counts as something she knows."}
+      {t:"Something she knows and something she is", why:"Lin doesn’t use her face or fingerprint here. The code comes from the phone she carries."},
+      {t:"Something she knows and something she has", ok:true, why:"Lin knows the password, and she has the phone with the authenticator app on it. These are two different kinds of factor."},
+      {t:"Two things she knows: a password and a code", why:"Lin doesn’t memorize the code. The app makes it on the phone she has with her."},
+      {t:"Two things she has", why:"The password is a secret that Lin remembers, so it counts as something she knows."}
     ]},
     {id:"t1u3-cp03", lesson:"t1u3-l10", level:1, q:"Ifeoma’s laptop is stolen from her car. Which setting means the thief can’t read her files, even by taking out the drive?", options:[
-      {t:"Device encryption, such as FileVault or BitLocker", ok:true, why:"Encryption scrambles everything on the device. Without her sign-in or recovery key, the data is unreadable."},
-      {t:"Built-in antivirus, such as Microsoft Defender", why:"Antivirus finds and blocks malware. It doesn’t stop someone reading a removed drive."},
-      {t:"A VPN app that hides her internet traffic", why:"A VPN protects traffic as it travels over a network. It does nothing for files stored on a stolen laptop."},
-      {t:"Automatic updates", why:"Updates fix security holes in software. They don’t scramble stored files."}
+      {t:"Device encryption, such as FileVault or BitLocker", ok:true, why:"Encryption scrambles everything on the laptop. Without Ifeoma’s sign-in or recovery key, nobody can read the data."},
+      {t:"Built-in antivirus, such as Microsoft Defender", why:"Antivirus finds and blocks malware. It doesn’t stop someone from taking out the drive and reading it."},
+      {t:"A VPN app that hides her internet traffic", why:"A VPN protects data while it travels over a network. It doesn’t protect files that are stored on a stolen laptop."},
+      {t:"Automatic updates", why:"Updates fix security holes in software, but they don’t scramble the files on the laptop."}
     ]},
     {id:"t1u3-cp04", lesson:"t1u3-l2", level:2, q:"A generator gives Gaurav the passphrase `violin tundra pepper socket`. He swaps “socket” for “cricket”, because he loves cricket. What is the problem?", options:[
-      {t:"No problem; any four words make an equally strong passphrase, whatever they are", why:"The strength math only holds when the words are picked by chance. Chosen words are easier to predict."},
-      {t:"The passphrase is now too short", why:"It still has four words. The issue is that one word was chosen for meaning, not at random."},
-      {t:"Passphrases must include a symbol to count as strong", why:"Current guidance says length and randomness do the real work. Symbols are optional."},
-      {t:"A word chosen for its meaning is less random, so it is easier to guess", ok:true, why:"Words must be kept as the generator chose them. Swapping in a favorite word adds something an attacker might predict."}
+      {t:"No problem; any four words make an equally strong passphrase, whatever they are", why:"The math for the strength of a passphrase only works when the words are picked by chance. If you choose a word yourself, it’s easier to predict."},
+      {t:"The passphrase is now too short", why:"The passphrase still has four words, so it’s long enough. Think about how the new word was chosen."},
+      {t:"Passphrases must include a symbol to count as strong", why:"Current guidance says that length and randomness matter most. You can add symbols, but you don’t have to."},
+      {t:"A word chosen for its meaning is less random, so it is easier to guess", ok:true, why:"Gaurav should keep the words that the generator chose. An attacker might be able to predict his favorite word."}
     ]},
     {id:"t1u3-cp05", lesson:"t1u3-l7", level:2, q:"Nour taps a link in an email to sign in to her streaming account. Her password manager usually fills in the password, but this time it offers nothing. What is the most sensible conclusion?", options:[
-      {t:"The manager is broken, so she should type the password from memory", why:"Typing it in would hand the password to the site if it is fake. The silence is the warning to stop and check."},
-      {t:"It may be a look-alike site, so she should open the real app instead", ok:true, why:"A password manager fills only on the site the password was saved for. When it stays quiet, check the address and use a route you trust."},
-      {t:"She should copy the password from her vault and paste it in", why:"Copying it by hand gets around the very check that just warned her."},
-      {t:"She should turn off the password manager, because it blocks some sites", why:"The manager wasn’t blocking anything. It didn’t recognize the address, which is useful information."}
+      {t:"The manager is broken, so she should type the password from memory", why:"If the site is fake, Nour would give it her password. When the manager offers nothing, she should stop and check."},
+      {t:"It may be a look-alike site, so she should open the real app instead", ok:true, why:"A password manager only fills in a password on the site it was saved for. If it offers nothing, check the address and open the site or app in a way you trust."},
+      {t:"She should copy the password from her vault and paste it in", why:"The manager’s check has just warned Nour. If she copies the password by hand, she ignores that warning."},
+      {t:"She should turn off the password manager, because it blocks some sites", why:"The manager wasn’t blocking the site. It didn’t recognize the address, and that’s useful for Nour to know."}
     ]},
     {id:"t1u3-cp06", lesson:"t1u3-l9", level:2, q:"Joaquín scans a QR sticker on a parking lot pay machine. His phone shows the address `parkpay-citycenter.help` before opening it. He doesn’t recognize it. What should he do?", options:[
-      {t:"Open it, because QR codes on official pay machines are always safe", why:"Fake stickers can be placed over real codes. A QR code is just a link you can’t read."},
-      {t:"Open it but pay only a small amount to test it", why:"Any card details typed into a fake page are at risk, whatever the amount."},
-      {t:"Don’t open it; pay at the machine itself or in the official app", ok:true, why:"An address he doesn’t recognize is a warning sign. Use a route he already trusts instead of the sticker."},
-      {t:"Open it, and pay only if the page shows a padlock", why:"A padlock means the connection is encrypted, not that the site is honest. Scam sites use HTTPS too."}
+      {t:"Open it, because QR codes on official pay machines are always safe", why:"Scammers can put fake stickers over the real codes. A QR code is only a link that you can’t read yourself."},
+      {t:"Open it but pay only a small amount to test it", why:"If Joaquín types his card details into a fake page, they’re at risk, even if he pays only a small amount."},
+      {t:"Don’t open it; pay at the machine itself or in the official app", ok:true, why:"Joaquín doesn’t recognize the address, and that’s a warning sign. It’s safer to pay in a way he already trusts."},
+      {t:"Open it, and pay only if the page shows a padlock", why:"A padlock means that the connection is encrypted. It doesn’t mean that you can trust the site, because scam sites use HTTPS too."}
     ]},
     {id:"t1u3-cp07", lesson:"t1u3-l5", level:2, q:"Elena’s old tablet still works well, but the maker has stopped sending it security updates. She uses it for recipes and for online banking. What is the best advice?", options:[
-      {t:"Keep using it for everything; if it works, it’s safe", why:"Working fine doesn’t mean safe. After end of support, new security flaws are never fixed."},
-      {t:"Install a VPN app, and then it is as safe as a device that gets updates", why:"A VPN protects the connection, not the device. It can’t fix the tablet’s unpatched flaws."},
-      {t:"Look for update files on websites instead", why:"Updates should come only from the device’s own settings or official store. Download pages are a common way to spread malware."},
-      {t:"Move banking to a supported device, because new flaws won’t be fixed", ok:true, why:"An unsupported device collects known, unfixed weaknesses. Keep important accounts on devices that still get updates."}
+      {t:"Keep using it for everything; if it works, it’s safe", why:"A device can work well and still not be safe. After support ends, new security flaws are never fixed."},
+      {t:"Install a VPN app, and then it is as safe as a device that gets updates", why:"A VPN protects the connection, not the device. It can’t fix the security flaws in the tablet."},
+      {t:"Look for update files on websites instead", why:"Get updates only from the device’s own settings or its official store. Criminals often spread malware through download pages."},
+      {t:"Move banking to a supported device, because new flaws won’t be fixed", ok:true, why:"A device without support has more and more known flaws that nobody fixes. Use a device that still gets updates for your important accounts."}
     ]},
     {id:"t1u3-cp08", lesson:"t1u3-l3", level:2, q:"Ji-woo’s only second step for her email is an authenticator app on her phone. She is about to travel for a month. What should she set up before she leaves?", options:[
-      {t:"Save her recovery codes away from the phone, and add a second method", ok:true, why:"If the phone is lost or stolen, recovery codes and a backup method let her back in. Keep them where she can reach them without that phone."},
-      {t:"Turn off two-step verification until she gets home", why:"That removes protection exactly when she is more likely to use new networks and devices."},
-      {t:"Take a screenshot of her recovery codes and keep it safe on that phone", why:"If she loses the phone, she loses the codes too. Keep them somewhere else."},
-      {t:"Nothing; the service can always text her old phone number", why:"An old number she no longer owns is a risk, not a plan. Check recovery details are up to date."}
+      {t:"Save her recovery codes away from the phone, and add a second method", ok:true, why:"If the phone is lost or stolen, Ji-woo can get back in with the recovery codes or the second method. She should keep the codes where she can reach them without that phone."},
+      {t:"Turn off two-step verification until she gets home", why:"Ji-woo is more likely to use new networks and devices while she travels, so that’s when she needs this protection most."},
+      {t:"Take a screenshot of her recovery codes and keep it safe on that phone", why:"If Ji-woo loses the phone, she loses the codes too. She should keep them somewhere else."},
+      {t:"Nothing; the service can always text her old phone number", why:"If the old number no longer belongs to Ji-woo, it’s a risk and won’t help her. She should check that her recovery details are up to date."}
     ]},
     {id:"t1u3-cp09", lesson:"t1u3-l2", level:3, q:"A website forces Yaw to change his password every 60 days and demands a symbol each time. He changes `Kettle1!` to `Kettle2!`. What does current official guidance say about this?", options:[
-      {t:"The site is right; frequent forced changes keep every password fresh and much safer", why:"Research showed scheduled changes backfire. Guidance now says change a password when there is evidence it was compromised."},
-      {t:"Yaw is the only problem; he should have added two symbols", why:"More symbols don’t fix a predictable pattern. Length and randomness matter more."},
-      {t:"Such rules push people to tiny, guessable tweaks, so services shouldn’t force them", ok:true, why:"NIST guidance tells services not to force scheduled changes or character mixtures. People respond with tiny, guessable edits like this one."},
-      {t:"It doesn’t matter, because attackers never guess patterns like this", why:"Cracking programs try common tweaks such as adding or changing a final number. `Kettle2!` is easy to predict."}
+      {t:"The site is right; frequent forced changes keep every password fresh and much safer", why:"Research showed that changing passwords on a schedule makes things worse. Guidance now says to change a password when there’s evidence that someone else has it."},
+      {t:"Yaw is the only problem; he should have added two symbols", why:"More symbols don’t help if the pattern is easy to predict. Length and randomness matter more."},
+      {t:"Such rules push people to tiny, guessable tweaks, so services shouldn’t force them", ok:true, why:"NIST tells services not to force scheduled changes or mixtures of characters. People react with small changes like this one, which are easy to guess."},
+      {t:"It doesn’t matter, because attackers never guess patterns like this", why:"Cracking programs try common changes, such as adding a number at the end or changing it. `Kettle2!` is easy to predict."}
     ]},
     {id:"t1u3-cp10", lesson:"t1u3-l11", level:3, q:"In a hotel lobby, Femi joins a network called “Hotel_Guest_Free_Fast”. A page asks for his card number “to confirm you are a guest”. He has a VPN app. What is the best judgment?", options:[
-      {t:"It’s safe if he turns on the VPN before typing his card number", why:"A VPN encrypts traffic, but it can’t stop a fake page from collecting what he types."},
-      {t:"It may be a fake hotspot; he should ask reception for the real network name", ok:true, why:"Anyone can give a network a hotel’s name. A Wi-Fi sign-in page that wants card details is a warning sign, and a VPN doesn’t change that. Mobile data is another safe choice."},
-      {t:"Public Wi-Fi is never safe, so he should never use any hotel network again", why:"That advice is out of date. With HTTPS, public Wi-Fi is usually fine. The problem here is a suspicious sign-in page."},
-      {t:"It’s fine as long as the sign-in page shows a padlock", why:"Scam pages can have padlocks too. HTTPS protects the connection; it doesn’t prove who runs the page."}
+      {t:"It’s safe if he turns on the VPN before typing his card number", why:"A VPN encrypts Femi’s data on the way, but a fake page can still collect what he types into it."},
+      {t:"It may be a fake hotspot; he should ask reception for the real network name", ok:true, why:"Anyone can give a network a hotel’s name. When a Wi-Fi sign-in page asks for card details, that’s a warning sign, and a VPN doesn’t change that. Femi could also safely use his mobile data."},
+      {t:"Public Wi-Fi is never safe, so he should never use any hotel network again", why:"This advice is out of date. With HTTPS, public Wi-Fi is usually fine. The problem here is the suspicious sign-in page."},
+      {t:"It’s fine as long as the sign-in page shows a padlock", why:"Scam pages can have padlocks too. HTTPS protects the connection, but it doesn’t prove who runs the page."}
     ]},
     {id:"t1u3-cp11", lesson:"t1u3-l8", level:3, q:"Rhys and Mona both tap a phishing link to a copy of their email sign-in page. Rhys uses a password plus an authenticator code. Mona uses a passkey. What is most likely?", options:[
-      {t:"Both are safe, because any second step stops phishing", why:"Codes can still be phished. A fake site can ask Rhys to type his code and pass it on quickly."},
-      {t:"Both are at equal risk, because the fake page looks identical", why:"Looks don’t matter to a passkey. Mona’s device checks the real address, not how the page looks."},
-      {t:"Mona is at more risk, because the fake site can copy her fingerprint as she signs in", why:"A passkey never sends a fingerprint anywhere. It only unlocks her own device."},
-      {t:"Rhys’s code can be phished; Mona’s device has no passkey for the fake address", ok:true, why:"Codes can be typed into a fake page and used at once. A passkey is tied to the exact real website, so there is nothing to hand over."}
+      {t:"Both are safe, because any second step stops phishing", why:"Scammers can steal codes too. A fake site can ask Rhys to type his code and then quickly use it on the real site."},
+      {t:"Both are at equal risk, because the fake page looks identical", why:"It doesn’t matter how the page looks when you use a passkey. Mona’s device checks the real address."},
+      {t:"Mona is at more risk, because the fake site can copy her fingerprint as she signs in", why:"A passkey never sends a fingerprint anywhere. Mona’s fingerprint only unlocks her own device."},
+      {t:"Rhys’s code can be phished; Mona’s device has no passkey for the fake address", ok:true, why:"If Rhys types his code into the fake page, the scammers can use it right away. Mona’s passkey belongs to the real website only, so she has nothing to give to the fake one."}
     ]},
     {id:"t1u3-cp12", lesson:"t1u3-l12", level:3, q:"A friend asks Omar about a strange message “from him”. In his email settings, he finds a rule forwarding all his mail to an address he doesn’t know. What does this mean, and what should he do?", options:[
-      {t:"Someone got in: remove the rule, change the password, sign out other sessions", ok:true, why:"Attackers add forwarding rules to keep reading your mail. Remove it, change the password, sign out other sessions and turn on two-step verification."},
-      {t:"It’s probably a setting the email provider added during an update; he can ignore it", why:"Providers don’t forward your mail to strangers. An unknown forwarding rule is a classic sign of a hacked account."},
-      {t:"He only needs to change his password; the rule will stop by itself", why:"A rule keeps working after a password change. He must remove it as well as change the password."},
-      {t:"He should reply to the unknown address and ask them to stop", why:"Contacting the attacker achieves nothing. He should remove the rule and secure the account."}
+      {t:"Someone got in: remove the rule, change the password, sign out other sessions", ok:true, why:"Attackers add forwarding rules so that they can keep reading your mail. Omar should do all three steps and then turn on two-step verification."},
+      {t:"It’s probably a setting the email provider added during an update; he can ignore it", why:"Email providers don’t forward your mail to strangers. If you find a forwarding rule you don’t know, someone has probably hacked your account."},
+      {t:"He only needs to change his password; the rule will stop by itself", why:"The rule keeps working after Omar changes his password, so he has to remove it too."},
+      {t:"He should reply to the unknown address and ask them to stop", why:"It won’t help Omar to write to the attacker. He needs to secure his account."}
     ]},
   ],
   codex:[
@@ -2141,447 +2141,447 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (t1u3-l1) · How attacks happen ---- */
    {id:"t1u3-q01", lesson:"t1u3-l1", level:1, q:"What is credential stuffing?", options:[
-     {t:"Trying email addresses and passwords leaked from one site on many other sites", ok:true, why:"Attackers take leaked pairs and test them elsewhere. It works wherever a password was reused."},
-     {t:"Guessing a password by trying every possible combination of letters, numbers and symbols", why:"That is guessing. Credential stuffing uses real passwords that have already leaked."},
-     {t:"Filling a website’s sign-up form with many fake accounts", why:"That describes spam sign-ups, not credential stuffing."},
-     {t:"Storing too many passwords in one password manager", why:"A password manager is a defense against credential stuffing, not a form of it."}
+     {t:"Trying email addresses and passwords leaked from one site on many other sites", ok:true, why:"Attackers take leaked email addresses and passwords and test them on other sites. It works wherever someone has reused a password."},
+     {t:"Guessing a password by trying every possible combination of letters, numbers and symbols", why:"This is guessing. In credential stuffing, attackers use real passwords that have already leaked."},
+     {t:"Filling a website’s sign-up form with many fake accounts", why:"This describes spam sign-ups. In credential stuffing, attackers try to get into accounts that already exist."},
+     {t:"Storing too many passwords in one password manager", why:"A password manager helps protect you from credential stuffing."}
    ]},
    {id:"t1u3-q02", lesson:"t1u3-l1", level:2, q:"Why is your main email account especially valuable to an attacker?", options:[
-     {t:"“Forgot password?” links for your other accounts are sent to it", ok:true, why:"If an attacker controls your email, they can use “Forgot password?” to take over many of your other accounts."},
-     {t:"Email providers store a copy of your bank card number in every account", why:"They don’t. The danger is the power to reset other accounts."},
-     {t:"Email passwords are always shorter than other passwords", why:"There is no such rule. Email is valuable for what it opens, not for its password length."},
-     {t:"An email account can’t have two-step verification", why:"It can, and should. Email is the first account to protect."}
+     {t:"“Forgot password?” links for your other accounts are sent to it", ok:true, why:"If attackers control your email, they can use “Forgot password?” to take over many of your other accounts."},
+     {t:"Email providers store a copy of your bank card number in every account", why:"Email providers don’t do this. The danger is that someone in your email can reset your other accounts."},
+     {t:"Email passwords are always shorter than other passwords", why:"There’s no such rule. Your email is valuable because it can open other accounts."},
+     {t:"An email account can’t have two-step verification", why:"Email accounts can have two-step verification, and yours should. Protect your email before your other accounts."}
    ]},
    {id:"t1u3-q06", lesson:"t1u3-l1", level:2, q:"Mei’s friend says she has nothing worth stealing. Which of her things would an attacker most want?", options:[
-     {t:"Her email account, which can reset her other accounts", ok:true, why:"Email opens money, shopping and chat accounts, and her contacts trust messages from it."},
-     {t:"Her browser history, to sell to advertisers", why:"Data is traded, but access to her email is worth far more to an attacker."},
-     {t:"Only her phone’s processing power", why:"Devices can be misused, but her accounts and contacts are the bigger prize."},
-     {t:"Nothing, because attacks only hit companies", why:"Most attacks are automatic and aimed at huge numbers of ordinary people."}
+     {t:"Her email account, which can reset her other accounts", ok:true, why:"With her email, an attacker can get into Mei’s money, shopping and chat accounts. Her contacts also trust messages that come from it."},
+     {t:"Her browser history, to sell to advertisers", why:"People do buy and sell data like this, but something else is worth far more to an attacker."},
+     {t:"Only her phone’s processing power", why:"Attackers can misuse devices, but Mei’s accounts and contacts are worth more to them."},
+     {t:"Nothing, because attacks only hit companies", why:"Most attacks are automatic, and they’re aimed at huge numbers of ordinary people."}
    ]},
    {id:"t1u3-q07", lesson:"t1u3-l1", level:2, q:"Which habit would have stopped a credential-stuffing attack on Tomás’s email even though his reused password had leaked?", options:[
-     {t:"Two-step verification on the email account", ok:true, why:"With a second step, the leaked password alone isn’t enough to sign in."},
-     {t:"Installing antivirus on his laptop", why:"Antivirus finds malware on his device. The attacker signs in from their own computer with the real password."},
-     {t:"Using a longer version of the same reused password", why:"If it is reused and leaked, its length doesn’t matter: attackers have the password itself."},
-     {t:"Only visiting websites with a padlock", why:"The padlock protects the connection. Credential stuffing uses the real sign-in page."}
+     {t:"Two-step verification on the email account", ok:true, why:"With a second step, the attacker can’t sign in with only the leaked password."},
+     {t:"Installing antivirus on his laptop", why:"Antivirus finds malware on Tomás’s own device. The attacker signs in from a different computer with the real password."},
+     {t:"Using a longer version of the same reused password", why:"When a reused password leaks, its length doesn’t matter. Attackers have the password itself."},
+     {t:"Only visiting websites with a padlock", why:"The padlock protects the connection. In credential stuffing, attackers use the real sign-in page."}
    ]},
    {id:"t1u3-q09", lesson:"t1u3-l1", level:3, q:"Oluwaseun’s friends receive loan requests from his account. It started when an old forum leaked the password he also used for his email. Which habit would have stopped the chain at the **earliest** step?", options:[
-     {t:"A separate password for the forum", ok:true, why:"Then the leaked password would open nothing else, and credential stuffing fails at once."},
-     {t:"Friends calling him before sending money", why:"That stops the last step, but by then his account is already taken over."},
-     {t:"Two-step verification on his email", why:"That stops a later step: the password would still be tried, but the second step would block it."},
-     {t:"Checking his email settings for unknown rules", why:"That finds the attacker after they are already in."}
+     {t:"A separate password for the forum", ok:true, why:"With a separate password, the one that leaked from the forum wouldn’t open any other account. Credential stuffing would fail right away."},
+     {t:"Friends calling him before sending money", why:"This would stop the very last step, but by then someone has already taken over Oluwaseun’s account."},
+     {t:"Two-step verification on his email", why:"This would stop a later step. The attacker could still try the password, and then the second step would block them."},
+     {t:"Checking his email settings for unknown rules", why:"This would only help Oluwaseun find the attacker after they’re already in."}
    ]},
    {id:"t1u3-q46", lesson:"t1u3-l1", level:1, q:"Which of the five basic habits stops a scam message to your contacts at the very last step?", options:[
-     {t:"Contacts checking by calling you on a number they know", ok:true, why:"Even if your account is taken over, a call to your known number shows the request is fake."},
-     {t:"Installing updates on every phone and computer you use", why:"Updates fix software flaws. They don’t help once someone is using your account to message people."},
-     {t:"Backups", why:"Backups protect your files, not your contacts’ money."},
-     {t:"A long password", why:"Once the account is taken over, the password has already failed. The last defense is your contacts checking."}
+     {t:"Contacts checking by calling you on a number they know", ok:true, why:"Even if someone takes over your account, your contacts can call the number they know and find out that the request is fake."},
+     {t:"Installing updates on every phone and computer you use", why:"Updates fix flaws in software. They don’t help once someone is already using your account to message people."},
+     {t:"Backups", why:"Backups protect your files, but not your contacts’ money."},
+     {t:"A long password", why:"If someone has taken over your account, the password didn’t stop them. Think about what your contacts can do."}
    ]},
    /* ---- Lesson 2 (t1u3-l6) · The main threats ---- */
    {id:"t1u3-q03", lesson:"t1u3-l6", level:1, q:"In the CIA triad, what does “integrity” mean?", options:[
-     {t:"The information is correct and nobody changed it without permission", ok:true, why:"Integrity is about information staying correct."},
-     {t:"Only the right people can see the information", why:"That is confidentiality."},
-     {t:"You can use the information when you need it", why:"That is availability."},
-     {t:"The people who handle the information are honest and properly trained", why:"Honesty is a good quality, but in the CIA triad integrity refers to the information itself being correct."}
+     {t:"The information is correct and nobody changed it without permission", ok:true, why:"Information has integrity when it’s correct and nobody has changed it without permission."},
+     {t:"Only the right people can see the information", why:"This is what confidentiality means."},
+     {t:"You can use the information when you need it", why:"This is what availability means."},
+     {t:"The people who handle the information are honest and properly trained", why:"In everyday language, integrity can mean honesty. In the CIA triad, it’s about the information itself."}
    ]},
    {id:"t1u3-q04", lesson:"t1u3-l6", level:3, q:"Fatima’s small business receives an email from a regular supplier saying their bank details have changed, with new details for the next payment. Which corner is at risk, and what is the right defense?", options:[
-     {t:"Integrity: phone the supplier on a number she already has", ok:true, why:"The danger is acting on changed information. A call to a number she already has checks the change through a route the attacker doesn’t control."},
-     {t:"Availability: make a backup of the email", why:"A backup keeps a copy, but it doesn’t check whether the new details are real."},
-     {t:"Confidentiality: encrypt the email", why:"Encryption hides content from others; it can’t tell her whether the request is real."},
-     {t:"Integrity: reply to the email and ask if the change is real", why:"If the supplier’s account was taken over or faked, the attacker will simply reply “yes”."}
+     {t:"Integrity: phone the supplier on a number she already has", ok:true, why:"The danger is that Fatima acts on information that someone has changed. If she calls a number she already has, she can check it in a way the attacker doesn’t control."},
+     {t:"Availability: make a backup of the email", why:"A backup gives Fatima a copy of the email, but it doesn’t tell her whether the new details are real."},
+     {t:"Confidentiality: encrypt the email", why:"Encryption hides information from other people. It can’t tell Fatima whether the request is real."},
+     {t:"Integrity: reply to the email and ask if the change is real", why:"If someone has taken over or faked the supplier’s account, the attacker will answer the email and say “yes”."}
    ]},
    {id:"t1u3-q05", lesson:"t1u3-l6", level:1, q:"Which of these is the best description of malware?", options:[
-     {t:"Any software made to harm you or your device", ok:true, why:"Malware means malicious software, and includes viruses, spyware and ransomware."},
-     {t:"Any software with bugs in it", why:"All software has bugs. Malware is software made to do harm on purpose."},
-     {t:"A fake email that asks for your password or bank details", why:"That is phishing. Phishing can deliver malware, but they are different things."},
-     {t:"Any program you got for free", why:"Many free programs are fine. Malware is defined by the harm it is made to do, not by its price."}
+     {t:"Any software made to harm you or your device", ok:true, why:"Malware means malicious software. Viruses, spyware and ransomware are all malware."},
+     {t:"Any software with bugs in it", why:"All software has bugs. Malware is made to do harm on purpose."},
+     {t:"A fake email that asks for your password or bank details", why:"This is phishing. A phishing email can bring malware, but the two are different things."},
+     {t:"Any program you got for free", why:"Many free programs are fine. Software is malware when it’s made to do harm, whatever it costs."}
    ]},
    {id:"t1u3-q08", lesson:"t1u3-l6", level:2, q:"A caller says he is from “IT support” and asks Mei to read out a code that just arrived on her phone. Which threat is this?", options:[
-     {t:"Social engineering", ok:true, why:"He is tricking a person, using authority and urgency, instead of breaking technology."},
-     {t:"Ransomware", why:"Ransomware locks files and asks for payment. Nothing here touches her files."},
-     {t:"A data breach", why:"A breach is data stolen from a company. Here a person is being tricked directly."},
-     {t:"A virus", why:"No harmful program is involved; the attack is a conversation."}
+     {t:"Social engineering", ok:true, why:"The caller isn’t breaking any technology. He uses authority and time pressure to trick a person."},
+     {t:"Ransomware", why:"Ransomware locks files and asks for money. This caller doesn’t touch Mei’s files."},
+     {t:"A data breach", why:"In a data breach, someone steals data from a company. This caller is trying to trick Mei directly."},
+     {t:"A virus", why:"This attack doesn’t use a harmful program. It’s a conversation."}
    ]},
    {id:"t1u3-q47", lesson:"t1u3-l6", level:2, q:"Someone changes a clinic’s booking system so that some appointments show the wrong times. Which corner of the CIA triad is damaged most directly?", options:[
-     {t:"Integrity", ok:true, why:"The information has been changed and is now wrong."},
-     {t:"Confidentiality", why:"Nothing was shown to the wrong people. The times were changed."},
-     {t:"Availability", why:"The system still works and can be used; the problem is that its information is wrong."},
-     {t:"None, because no data was stolen", why:"An attack doesn’t have to steal anything. Changing data damages integrity."}
+     {t:"Integrity", ok:true, why:"Someone has changed the information, and now it’s wrong."},
+     {t:"Confidentiality", why:"Nobody saw information that they shouldn’t see. The appointment times were changed."},
+     {t:"Availability", why:"People can still use the system. The problem is that the information in it is wrong."},
+     {t:"None, because no data was stolen", why:"An attack can do damage without stealing anything. In this case, someone changed the data."}
    ]},
    {id:"t1u3-q48", lesson:"t1u3-l6", level:3, q:"Ransomware locks a community club’s member list. Which defense lets the club get its list back without paying?", options:[
-     {t:"A backup copy kept separately from the computer", ok:true, why:"Ransomware damages availability. A separate backup restores it."},
+     {t:"A backup copy kept separately from the computer", ok:true, why:"Ransomware damages availability, because the club can’t open its list anymore. With a separate backup, it can get the list back."},
      {t:"Encrypting the list", why:"Encryption protects confidentiality. It doesn’t bring back files that are already locked."},
-     {t:"A VPN on the club’s computer", why:"A VPN protects the connection. It does nothing for locked files."},
-     {t:"Changing the club’s email password and the computer’s password", why:"That is worth doing if an account was involved, but it doesn’t unlock the files."}
+     {t:"A VPN on the club’s computer", why:"A VPN protects the connection. It doesn’t help with locked files."},
+     {t:"Changing the club’s email password and the computer’s password", why:"The club should do this if an account was involved, but it doesn’t unlock the files."}
    ]},
    /* ---- Lesson 3 (t1u3-l2) · Passwords and passphrases ---- */
    {id:"t1u3-q10", lesson:"t1u3-l2", level:2, q:"A website refuses passwords longer than 12 characters and won’t let you paste. What does that tell you?", options:[
-     {t:"Its rules are out of date: current guidance says services should allow long passwords and pasting", ok:true, why:"NIST SP 800-63B says services should allow at least 64 characters and let you paste and use a password manager."},
-     {t:"It is extra secure, because short passwords are harder to steal", why:"Short passwords have fewer possibilities, so they are easier to guess or crack."},
-     {t:"You should use the same short password everywhere", why:"That is reuse, the biggest danger. Use a separate password for this site, as long as it allows."},
-     {t:"Pasting is unsafe, so the site is right", why:"Blocking paste makes people choose short passwords they can type. The guidance says to allow it."}
+     {t:"Its rules are out of date: current guidance says services should allow long passwords and pasting", ok:true, why:"NIST SP 800-63B says that services should allow at least 64 characters. They should also let you paste and use a password manager."},
+     {t:"It is extra secure, because short passwords are harder to steal", why:"Short passwords have fewer possibilities, so they’re easier to guess or crack."},
+     {t:"You should use the same short password everywhere", why:"This is password reuse, which is the biggest danger. Use a separate password for this site, as long as the site allows."},
+     {t:"Pasting is unsafe, so the site is right", why:"If people can’t paste, they choose short passwords that are easy to type. The guidance says that services should allow pasting."}
    ]},
    {id:"t1u3-q11", lesson:"t1u3-l2", level:2, q:"Ravi’s generator gives him `lantern pebble violin harbor`. Which change keeps it strong or makes it stronger?", options:[
      {t:"Adding a fifth word from the generator", ok:true, why:"Each extra random word multiplies the possibilities by the size of the word list."},
-     {t:"Swapping “harbor” for his cat’s name", why:"A word chosen for meaning is easier to predict, and pet names can be found online."},
+     {t:"Swapping “harbor” for his cat’s name", why:"A word that means something to Ravi is easier to predict, and people can find pet names online."},
      {t:"Changing letters to symbols, like `l@ntern`", why:"Guessing programs try these swaps automatically, so they add very little."},
-     {t:"Shortening it to the first letters, `lpvh`", why:"Four characters have far too few possibilities."}
+     {t:"Shortening it to the first letters, `lpvh`", why:"This has only four characters, so it has far too few possibilities."}
    ]},
    {id:"t1u3-q12", lesson:"t1u3-l2", level:1, q:"What does current NIST guidance say about forcing users to change passwords every 90 days?", options:[
-     {t:"Services should not force it; a change is needed only when a password may have leaked", ok:true, why:"Scheduled changes produce predictable tweaks. Services should require a change only when there is evidence of a leak."},
-     {t:"It is required for all services", why:"The current guidance says the opposite: no forced changes on a schedule."},
-     {t:"It is required only for email accounts", why:"There is no such rule. Changes are tied to evidence of a leak, not to account type or a schedule."},
-     {t:"Passwords should be changed every 30 days instead of every 90", why:"More frequent forced changes would make the problem worse."}
+     {t:"Services should not force it; a change is needed only when a password may have leaked", ok:true, why:"When people have to change passwords on a schedule, they make small changes that are easy to predict. Services should require a change only when there’s evidence of a leak."},
+     {t:"It is required for all services", why:"The current guidance says the opposite. Services shouldn’t force people to change passwords on a schedule."},
+     {t:"It is required only for email accounts", why:"There’s no such rule. The type of account doesn’t matter. What matters is whether there’s evidence of a leak."},
+     {t:"Passwords should be changed every 30 days instead of every 90", why:"If people had to change their passwords even more often, the problem would get worse."}
    ]},
    {id:"t1u3-q16", lesson:"t1u3-l2", level:1, q:"What does the UK NCSC recommend for making a password you need to remember?", options:[
-     {t:"Three random words", ok:true, why:"The NCSC says three random words are strong enough and easy enough to remember."},
-     {t:"Your pet’s name followed by your birth year", why:"Personal details are often findable, and the pattern is predictable."},
-     {t:"A single dictionary word with numbers replacing letters", why:"The NCSC notes criminals know these swaps, so they add little strength."},
-     {t:"A different 6-character password each week", why:"Short passwords are weak, and constant changes aren’t recommended."}
+     {t:"Three random words", ok:true, why:"The NCSC says that three random words are strong enough and also easy enough to remember."},
+     {t:"Your pet’s name followed by your birth year", why:"People can often find your personal details, and this pattern is easy to predict."},
+     {t:"A single dictionary word with numbers replacing letters", why:"The NCSC points out that criminals know these swaps, so they don’t make a password much stronger."},
+     {t:"A different 6-character password each week", why:"Short passwords are weak, and the NCSC doesn’t recommend changing them all the time."}
    ]},
    {id:"t1u3-q18", lesson:"t1u3-l2", level:2, q:"A learning app has a practice box labeled “Test your password strength here.” What should you type?", options:[
-     {t:"A made-up example password, never a real one", ok:true, why:"Never type real passwords into practice tools or sites you don’t fully trust."},
-     {t:"Your real email password, to see how strong it is", why:"You can’t know where that box sends what you type. Use made-up examples."},
-     {t:"Your real password with one letter changed", why:"A near-copy gives away most of your password."},
-     {t:"Your password manager’s primary passphrase", why:"That is your most important secret. Never type it anywhere except the manager itself."}
+     {t:"A made-up example password, never a real one", ok:true, why:"Never type a real password into a practice tool or a site that you don’t fully trust."},
+     {t:"Your real email password, to see how strong it is", why:"You can’t know where this box sends what you type, so don’t use a real password."},
+     {t:"Your real password with one letter changed", why:"If someone sees a password that’s almost the same, they know most of your real one."},
+     {t:"Your password manager’s primary passphrase", why:"This is your most important secret. Never type it anywhere except in the password manager itself."}
    ]},
    {id:"t1u3-q49", lesson:"t1u3-l2", level:1, q:"In the Python Lab, what does `print(7776 ** 2)` show?", options:[
-     {t:"`60466176`", ok:true, why:"`**` means “to the power of”, so this is 7,776 × 7,776: the number of two-word passphrases from the EFF list."},
-     {t:"`15552`", why:"That is 7,776 × 2. One `*` multiplies; two `**` raise to a power."},
-     {t:"`77762`", why:"Python doesn’t join the digits together; it calculates."},
-     {t:"An error, because `**` isn’t allowed", why:"`**` is Python’s power sign, as in Your turn 1."}
+     {t:"`60466176`", ok:true, why:"`**` means “to the power of”, so Python calculates 7,776 × 7,776. This is the number of two-word passphrases from the EFF list."},
+     {t:"`15552`", why:"You multiplied 7,776 × 2. One `*` multiplies, but two `**` raise a number to a power."},
+     {t:"`77762`", why:"Python doesn’t write the 2 after the other digits. It calculates with the numbers."},
+     {t:"An error, because `**` isn’t allowed", why:"`**` is Python’s sign for a power. You used it in Your turn 1."}
    ]},
    /* ---- Lesson 4 (t1u3-l7) · Password managers and breaches ---- */
    {id:"t1u3-q13", lesson:"t1u3-l7", level:2, q:"How does a password manager help protect you from phishing?", options:[
-     {t:"It fills in passwords only on the exact site they were saved for", ok:true, why:"That means it offers nothing on a look-alike site. When autofill stays quiet, that is a strong hint you are not on the real site."},
-     {t:"It blocks all emails that contain links", why:"Password managers don’t filter email."},
-     {t:"It makes fake websites show a red warning screen before they load", why:"That is a browser or security feature, not the password manager’s main protection."},
+     {t:"It fills in passwords only on the exact site they were saved for", ok:true, why:"On a look-alike site, the password manager offers nothing. If autofill doesn’t work, you may not be on the real site."},
+     {t:"It blocks all emails that contain links", why:"Password managers don’t filter your email."},
+     {t:"It makes fake websites show a red warning screen before they load", why:"Your browser or a security feature may show a warning like this. A password manager mainly protects you in a different way."},
      {t:"It changes all your passwords every day", why:"Password managers don’t do this, and it wouldn’t stop phishing."}
    ]},
    {id:"t1u3-q14", lesson:"t1u3-l7", level:3, q:"Tomás finds his email address in three breaches. He stopped using two of those sites years ago. Which accounts does he most need to change?", options:[
-     {t:"Any account that still uses the same password as those breached sites", ok:true, why:"Credential stuffing tries the leaked passwords everywhere. Accounts sharing them are the ones at risk now."},
-     {t:"Only the one breached site he still uses", why:"That one matters, but other accounts with the same password are also exposed."},
-     {t:"Only his email account, and nothing else", why:"Email is the most important, but every account sharing a leaked password needs a change."},
-     {t:"None of them, because breaches from years ago no longer matter at all", why:"Old leaked passwords are still tried for years if they were reused."}
+     {t:"Any account that still uses the same password as those breached sites", ok:true, why:"In credential stuffing, attackers try leaked passwords everywhere. So every account that still has one of these passwords is at risk now."},
+     {t:"Only the one breached site he still uses", why:"Tomás should change this one, but other accounts with the same password are also at risk."},
+     {t:"Only his email account, and nothing else", why:"Email is the most important account, but Tomás needs to change every account that has a leaked password."},
+     {t:"None of them, because breaches from years ago no longer matter at all", why:"Attackers keep trying old leaked passwords for years, and they work wherever a password was reused."}
    ]},
    {id:"t1u3-q15", lesson:"t1u3-l7", level:3, q:"Kenji used one long, random password for every account, and a small store that stored it readably was breached. Which single change would have kept the damage to the store alone?", options:[
-     {t:"A different password for every account", ok:true, why:"Then the leaked password would open nothing else. Reuse is what spread one leak to every account."},
-     {t:"An even longer password", why:"Length doesn’t help once the password itself has leaked."},
-     {t:"Adding a symbol to the password", why:"A symbol doesn’t change anything once the real password is known."},
-     {t:"Changing the password every 90 days", why:"It would still be the same password everywhere between changes, and attackers try leaks quickly."}
+     {t:"A different password for every account", ok:true, why:"With different passwords, the leaked one wouldn’t open any other account. One leak reached all of Kenji’s accounts because he reused his password."},
+     {t:"An even longer password", why:"Once the password itself has leaked, its length doesn’t help."},
+     {t:"Adding a symbol to the password", why:"Once attackers know the real password, a symbol in it doesn’t change anything."},
+     {t:"Changing the password every 90 days", why:"Kenji would still have the same password everywhere until the next change, and attackers try leaked passwords quickly."}
    ]},
    {id:"t1u3-q17", lesson:"t1u3-l7", level:2, q:"Priya is setting up a password manager. What should protect the manager itself?", options:[
-     {t:"A strong passphrase used nowhere else, plus two-step verification", ok:true, why:"The manager guards everything, so it deserves a separate passphrase and a second step."},
-     {t:"The same password she uses for her email, so it is easy to remember", why:"Reusing the email password means one leak could open both."},
-     {t:"No password, since it is already encrypted", why:"The encryption depends on her primary passphrase. Without a strong one the vault is weak."},
-     {t:"A 4-digit PIN", why:"That is far too short to protect a vault holding every password."}
+     {t:"A strong passphrase used nowhere else, plus two-step verification", ok:true, why:"The password manager protects all of Priya’s other passwords, so it needs its own passphrase and a second step."},
+     {t:"The same password she uses for her email, so it is easy to remember", why:"If Priya uses the same password for both, one leak could open her email and her password manager."},
+     {t:"No password, since it is already encrypted", why:"The encryption depends on Priya’s main passphrase. Without a strong one, the vault is weak."},
+     {t:"A 4-digit PIN", why:"A 4-digit PIN is far too short to protect a vault with all of Priya’s passwords."}
    ]},
    {id:"t1u3-q50", lesson:"t1u3-l7", level:3, q:"Ana’s Google account is her email and also holds all her saved passwords in Google Password Manager. What kind of password should the Google account have?", options:[
-     {t:"A passphrase of random words she remembers, also written down at home", ok:true, why:"This password opens the safe. If it exists only inside the manager, she could be locked out on a new phone."},
-     {t:"A long random password, stored only in Google Password Manager itself", why:"She needs this password to open the manager. On a new or reset phone she would be stuck."},
-     {t:"The same password as her old email, so she won’t forget it", why:"That is reuse; a leak of the old one would open everything."},
-     {t:"Her birthday with a symbol added", why:"Personal details and simple patterns are on attackers’ guess lists."}
+     {t:"A passphrase of random words she remembers, also written down at home", ok:true, why:"Ana needs this password to open her password manager. If she saved it only inside the manager, she could be locked out on a new phone."},
+     {t:"A long random password, stored only in Google Password Manager itself", why:"Ana needs this password to open the manager. On a new phone, or after a reset, she couldn’t get in."},
+     {t:"The same password as her old email, so she won’t forget it", why:"This is password reuse. If the old password leaked, someone could open everything."},
+     {t:"Her birthday with a symbol added", why:"Attackers have personal details and simple patterns like this on their guess lists."}
    ]},
    {id:"t1u3-q51", lesson:"t1u3-l7", level:1, q:"What do you type into Have I Been Pwned to check for breaches?", options:[
-     {t:"Your email address only", ok:true, why:"It lists known breaches that included that address. Never type a password there."},
-     {t:"Your email address and password", why:"Never type a real password into a website to check it. The service only needs your address."},
-     {t:"Your bank card number", why:"The service checks email addresses, not card numbers."},
-     {t:"Your password manager’s primary passphrase", why:"Never type it anywhere except the manager itself."}
+     {t:"Your email address only", ok:true, why:"The site lists the known breaches that included your address. Never type a password there."},
+     {t:"Your email address and password", why:"Never type a real password into a website to check it. This site only needs your address."},
+     {t:"Your bank card number", why:"The site checks email addresses, not card numbers."},
+     {t:"Your password manager’s primary passphrase", why:"Never type this passphrase anywhere except in the password manager itself."}
    ]},
    /* ---- Lesson 5 (t1u3-l3) · Two-step verification ---- */
    {id:"t1u3-q19", lesson:"t1u3-l3", level:1, q:"Which pair is an example of two different kinds of factor?", options:[
-     {t:"A password and a code from an app on your phone", ok:true, why:"A password is something you know and the app code is something you have: two different kinds of proof, so a thief needs both."},
-     {t:"A password and a second password you also have to remember", why:"Both are things you know, so one fake page could capture both."},
-     {t:"A PIN and a security question", why:"Both are things you know."},
-     {t:"Your username and your password", why:"A username isn’t secret, so it isn’t a factor."}
+     {t:"A password and a code from an app on your phone", ok:true, why:"You know the password and you have the phone with the app. A thief would need both."},
+     {t:"A password and a second password you also have to remember", why:"You know both of these, so one fake page could catch both."},
+     {t:"A PIN and a security question", why:"You know both of these, so they’re the same kind of factor."},
+     {t:"Your username and your password", why:"Your username isn’t secret, so it doesn’t count as a factor."}
    ]},
    {id:"t1u3-q21", lesson:"t1u3-l3", level:2, q:"Ana keeps getting “Approve sign-in?” prompts at midnight for her work account. Which feature would make it much harder for her to approve one by mistake?", options:[
-     {t:"Number matching: she must type the number shown on the sign-in screen", ok:true, why:"She can’t see the attacker’s sign-in screen, so she can’t match the number."},
-     {t:"A longer password", why:"The attacker already has her password; length doesn’t stop the prompts."},
-     {t:"Switching to codes by text message", why:"Text codes are weaker, and can be tricked out of her or taken by a SIM swap."},
-     {t:"Turning off phone notifications at night so the prompts can’t wake her", why:"The prompts would still wait for her in the morning, and the attacker still has her password."}
+     {t:"Number matching: she must type the number shown on the sign-in screen", ok:true, why:"Ana can’t see the attacker’s sign-in screen, so she doesn’t know which number to type."},
+     {t:"A longer password", why:"The attacker already has Ana’s password. A longer one wouldn’t stop her from tapping Approve by mistake."},
+     {t:"Switching to codes by text message", why:"Codes by text message are weaker. Someone could trick Ana into giving them away or take them with a SIM swap."},
+     {t:"Turning off phone notifications at night so the prompts can’t wake her", why:"Ana would still see the prompts in the morning, and the attacker would still have her password."}
    ]},
    {id:"t1u3-q23", lesson:"t1u3-l3", level:1, q:"What are recovery codes for?", options:[
-     {t:"Signing in if you lose your usual second step", ok:true, why:"For example, they help if you lose your phone. Each one-time code replaces your second step once."},
-     {t:"Recovering deleted files", why:"That is what backups are for."},
-     {t:"Unlocking your phone if you forget its PIN", why:"Recovery codes belong to online accounts, not your phone’s screen lock."},
-     {t:"Proving your identity to your bank over the phone", why:"Never read out codes on the phone. Recovery codes are only for signing in to the service that gave them."}
+     {t:"Signing in if you lose your usual second step", ok:true, why:"You need them if you lose your phone, for example. Each code works once in place of your second step."},
+     {t:"Recovering deleted files", why:"You get deleted files back from a backup."},
+     {t:"Unlocking your phone if you forget its PIN", why:"Recovery codes are for online accounts, not for the screen lock on your phone."},
+     {t:"Proving your identity to your bank over the phone", why:"Never read out codes on the phone. Use recovery codes only to sign in to the service that gave them to you."}
    ]},
    {id:"t1u3-q24", lesson:"t1u3-l3", level:2, q:"Which is the main weakness of codes sent by text message?", options:[
-     {t:"Your number can be moved to a criminal’s SIM card", ok:true, why:"This is a SIM swap. Text codes depend on your phone number, which can be taken over through the phone company. They can also be tricked out of you."},
-     {t:"They need an internet connection", why:"Text messages arrive over the mobile network; that isn’t their weakness."},
-     {t:"They are too long to type", why:"They are usually 6 digits. The issue is security, not length."},
-     {t:"They don’t work as a second step for most accounts", why:"They do work and are much better than nothing. They are just the weakest option."}
+     {t:"Your number can be moved to a criminal’s SIM card", ok:true, why:"This is called a SIM swap. Text codes go to your phone number, and a criminal can take over that number through the phone company. They can also trick you into telling them the code."},
+     {t:"They need an internet connection", why:"Text messages come over the mobile network, so you don’t need the internet for them."},
+     {t:"They are too long to type", why:"The codes usually have only 6 digits. The problem is how safe they are, not how long."},
+     {t:"They don’t work as a second step for most accounts", why:"They do work, and they’re much better than nothing, even though they’re the weakest kind of second step."}
    ]},
    {id:"t1u3-q25", lesson:"t1u3-l3", level:3, q:"Sione gets a text: “Your bank: a code is on its way. Our agent will call to confirm it.” Then someone calls asking for the code. Why does the caller need it?", options:[
-     {t:"They have his password and need the code to sign in or pay as him", ok:true, why:"The code is the last thing between the scammer and his account. A real bank never asks for it."},
-     {t:"To check that his phone is working", why:"No bank checks phones this way. Asking for a code is the scam."},
-     {t:"To send him a refund", why:"Refunds never need a sign-in code read out to a caller."},
-     {t:"To cancel the code so that nobody else can use it to reach his account", why:"Codes expire by themselves. Reading it out would let the caller use it."}
+     {t:"They have his password and need the code to sign in or pay as him", ok:true, why:"The code is the only thing that still keeps the scammer out of Sione’s account. A real bank never asks for it."},
+     {t:"To check that his phone is working", why:"Banks don’t check phones like this. When a caller asks for a code, it’s a scam."},
+     {t:"To send him a refund", why:"You never need to read out a sign-in code to get a refund."},
+     {t:"To cancel the code so that nobody else can use it to reach his account", why:"Codes stop working by themselves after a while. If Sione reads it out, the caller can use it."}
    ]},
    {id:"t1u3-q26", lesson:"t1u3-l3", level:2, q:"Ji-woo uses an iPhone and wants a way back into her Apple Account if she loses her phone. She can’t find any backup codes. What should she set up?", options:[
-     {t:"A recovery contact in Settings → [her name] → Sign-In & Security", ok:true, why:"Apple Accounts don’t use backup codes. A trusted recovery contact can help her get back in."},
-     {t:"A screenshot of her passcode saved on the phone", why:"If she loses the phone, she loses the screenshot too, and anyone with the phone could read it."},
-     {t:"Turn off two-factor authentication", why:"That removes protection. Apple keeps it on for most accounts."},
-     {t:"Her password in a note in the same Apple Account", why:"She would need to get into the account to read the note."}
+     {t:"A recovery contact in Settings → [her name] → Sign-In & Security", ok:true, why:"Apple Accounts don’t use backup codes. Instead, Ji-woo can choose someone she trusts as a recovery contact, and that person can help her get back in."},
+     {t:"A screenshot of her passcode saved on the phone", why:"If Ji-woo loses the phone, the screenshot is gone too. Anyone who has the phone could also read it."},
+     {t:"Turn off two-factor authentication", why:"This would make the account less safe. Apple keeps two-factor authentication on for most accounts."},
+     {t:"Her password in a note in the same Apple Account", why:"To read the note, Ji-woo would first need to get into the account."}
    ]},
    /* ---- Lesson 6 (t1u3-l8) · Passkeys ---- */
    {id:"t1u3-q20", lesson:"t1u3-l8", level:1, q:"Which methods does CISA call phishing-resistant?", options:[
-     {t:"Security keys and passkeys", ok:true, why:"They check the real website automatically and give you nothing to type or read out."},
-     {t:"Codes sent by text message", why:"Text codes can be tricked out of you and are exposed to SIM swaps. They are the weakest option."},
-     {t:"Codes from an authenticator app", why:"Better than text codes, but a fake site can still ask you to type the code."},
-     {t:"Security questions", why:"These aren’t a second factor at all; answers can often be found or guessed."}
+     {t:"Security keys and passkeys", ok:true, why:"These methods check the real website automatically. You never get a code that you could type into a fake site or read out to someone."},
+     {t:"Codes sent by text message", why:"Someone can trick you into giving them the code or take over your number with a SIM swap. Text codes are the weakest option."},
+     {t:"Codes from an authenticator app", why:"These codes are better than text codes, but a fake site can still ask you to type one in."},
+     {t:"Security questions", why:"Security questions don’t count as a second factor at all. People can often find or guess the answers."}
    ]},
    {id:"t1u3-q22", lesson:"t1u3-l8", level:2, q:"Why can’t a fake look-alike website use your passkey?", options:[
-     {t:"Each passkey works only on the exact site it was made for", ok:true, why:"Your device checks the address. The fake address has no passkey to ask for, so nothing is handed over."},
-     {t:"Fake websites can’t use HTTPS", why:"Fake websites often use HTTPS. Protection comes from the passkey being tied to the real address."},
-     {t:"Your fingerprint is sent to the real site to compare first", why:"Your fingerprint never leaves your device; it only unlocks the device."},
-     {t:"Passkeys expire every 30 seconds", why:"That describes authenticator app codes, not passkeys."}
+     {t:"Each passkey works only on the exact site it was made for", ok:true, why:"Your device checks the address. It has no passkey for the fake address, so the fake site gets nothing."},
+     {t:"Fake websites can’t use HTTPS", why:"Fake websites often use HTTPS. You’re protected because the passkey belongs to the real address."},
+     {t:"Your fingerprint is sent to the real site to compare first", why:"Your fingerprint never leaves your device. You only use it to unlock the device."},
+     {t:"Passkeys expire every 30 seconds", why:"Codes in an authenticator app change like this, but passkeys don’t."}
    ]},
    {id:"t1u3-q27", lesson:"t1u3-l8", level:1, q:"When you sign in with a passkey using your fingerprint, what happens to your fingerprint?", options:[
-     {t:"It stays on your device and only lets you use the passkey there", ok:true, why:"Your fingerprint unlocks your own device; it is never sent to the website."},
-     {t:"It is sent to the website to compare with a stored copy", why:"Websites never receive your fingerprint with passkeys."},
+     {t:"It stays on your device and only lets you use the passkey there", ok:true, why:"Your fingerprint unlocks your own device. It’s never sent to the website."},
+     {t:"It is sent to the website to compare with a stored copy", why:"When you use a passkey, the website never gets your fingerprint."},
      {t:"The website keeps a copy as a backup", why:"The website keeps only the public key, never your fingerprint."},
-     {t:"It is sent to the website only the first time you create the passkey", why:"It is never sent, not even when the passkey is created."}
+     {t:"It is sent to the website only the first time you create the passkey", why:"Your fingerprint is never sent, not even when you create the passkey."}
    ]},
    {id:"t1u3-q52", lesson:"t1u3-l8", level:3, q:"Alana always signs in to her bank with a passkey. Today a page she reached from a text asks for her password instead. What should she do?", options:[
-     {t:"Stop, close the page and open the bank’s app herself", ok:true, why:"A password box where she normally uses a passkey is the warning sign. Most banks keep a password next to the passkey, and a fake page can ask for it."},
-     {t:"Type the password, because the passkey protects her anyway", why:"The passkey can’t protect a password she types herself. The fake page would get it."},
-     {t:"Type the password but not the passkey", why:"Typing the password is exactly what the fake page wants."},
-     {t:"Check for the padlock, then type the password", why:"Scam sites have padlocks too. The padlock doesn’t say who runs the page."}
+     {t:"Stop, close the page and open the bank’s app herself", ok:true, why:"Alana normally uses a passkey here, so a password box is a warning sign. Most banks still keep a password next to the passkey, and a fake page can ask for it."},
+     {t:"Type the password, because the passkey protects her anyway", why:"The passkey can’t protect a password that Alana types herself. If the page is fake, the scammers get it."},
+     {t:"Type the password but not the passkey", why:"A fake page wants Alana to type her password. She shouldn’t give it anything."},
+     {t:"Check for the padlock, then type the password", why:"Scam sites have padlocks too. The padlock doesn’t tell Alana who runs the page."}
    ]},
    {id:"t1u3-q53", lesson:"t1u3-l8", level:1, q:"Where is the private key of a passkey kept?", options:[
-     {t:"On your device or in your password manager", ok:true, why:"It never leaves your side. The website only gets the public key."},
-     {t:"On the website’s server", why:"The website keeps only the public key, which can check answers but not make them."},
-     {t:"With your phone company", why:"Phone companies have nothing to do with passkeys."},
+     {t:"On your device or in your password manager", ok:true, why:"The private key never leaves your device or password manager. The website only gets the public key."},
+     {t:"On the website’s server", why:"The website keeps only the public key. It can check answers with it, but it can’t create them."},
+     {t:"With your phone company", why:"Phone companies don’t have anything to do with passkeys."},
      {t:"In an email the website sends you", why:"Passkeys are never sent by email."}
    ]},
    {id:"t1u3-q54", lesson:"t1u3-l8", level:2, q:"Mateo loses his Android phone. His passkeys were saved in Google Password Manager. What happens to them?", options:[
-     {t:"They are synced and come back when he signs in on a new phone", ok:true, why:"Synced passkeys move with the account. He should still keep recovery codes in case he can’t sign in."},
-     {t:"They are lost forever, and every account linked to them is closed", why:"Synced passkeys are backed up with his account."},
-     {t:"Whoever finds the phone can use them without unlocking it", why:"Passkeys can only be used after the phone is unlocked with his face, fingerprint or PIN."},
-     {t:"The websites delete them automatically", why:"Websites don’t know the phone was lost. He can remove old passkeys himself in each account."}
+     {t:"They are synced and come back when he signs in on a new phone", ok:true, why:"These passkeys are synced, so they come back with Mateo’s account. He should still keep recovery codes in case he can’t sign in."},
+     {t:"They are lost forever, and every account linked to them is closed", why:"Google Password Manager syncs passkeys and backs them up with Mateo’s account."},
+     {t:"Whoever finds the phone can use them without unlocking it", why:"To use the passkeys, someone would first have to unlock the phone with Mateo’s face, fingerprint or PIN."},
+     {t:"The websites delete them automatically", why:"The websites don’t know that Mateo lost his phone. He can remove old passkeys himself in each account."}
    ]},
    /* ---- Lesson 7 (t1u3-l4) · Reading web addresses ---- */
    {id:"t1u3-q28", lesson:"t1u3-l4", level:2, q:"What is the real domain in `https://login.northwindbank.example.verify-id.example/start`?", options:[
-     {t:"verify-id.example", ok:true, why:"Read the host name from the right: `.example`, then `verify-id`. Everything to the left is a subdomain."},
-     {t:"northwindbank.example", why:"Here it is only part of the subdomain. Whoever owns `verify-id.example` chose those letters."},
-     {t:"login.northwindbank", why:"These are subdomains on the left; they prove nothing."},
-     {t:"start", why:"`/start` is the path, after the first single slash. It is just a page name."}
+     {t:"verify-id.example", ok:true, why:"Read the host name from the right: first `.example`, then `verify-id`. Everything to the left of that is a subdomain."},
+     {t:"northwindbank.example", why:"In this address, it’s only part of the subdomain. The owner of `verify-id.example` chose to put it there."},
+     {t:"login.northwindbank", why:"These are subdomains on the left, and they prove nothing. Read the host name from the right."},
+     {t:"start", why:"`/start` is the path, because it comes after the first single slash. It’s only the name of a page."}
    ]},
    {id:"t1u3-q29", lesson:"t1u3-l4", level:1, q:"What does the padlock (HTTPS) in a browser tell you?", options:[
-     {t:"The connection between your device and the site is encrypted", ok:true, why:"That is all it means. It says nothing about whether the site is honest."},
+     {t:"The connection between your device and the site is encrypted", ok:true, why:"This is all that the padlock tells you. You still don’t know whether you can trust the site."},
      {t:"The site is run by a trustworthy company", why:"Scam sites use HTTPS too."},
-     {t:"The site has been checked and approved by your country’s government", why:"No such check is implied by the padlock."},
-     {t:"The site can’t contain malware", why:"HTTPS protects the connection; it doesn’t vouch for the content."}
+     {t:"The site has been checked and approved by your country’s government", why:"The padlock doesn’t mean that a government has checked or approved the site."},
+     {t:"The site can’t contain malware", why:"HTTPS protects the connection. It doesn’t tell you whether the content is safe."}
    ]},
    {id:"t1u3-q55", lesson:"t1u3-l4", level:1, q:"In `https://shop.greenleaf.example/cart`, which part is the path?", options:[
-     {t:"`/cart`", ok:true, why:"The path is everything after the first single slash. It is just a page name."},
-     {t:"`shop.`", why:"That is a subdomain, part of the host name."},
-     {t:"`greenleaf.example`", why:"That is the domain, which tells you who runs the site."},
-     {t:"`https://`", why:"That is the scheme, which says how the browser connects."}
+     {t:"`/cart`", ok:true, why:"The path starts at the first single slash. It’s only the name of a page."},
+     {t:"`shop.`", why:"`shop.` is a subdomain, which is part of the host name."},
+     {t:"`greenleaf.example`", why:"`greenleaf.example` is the domain. It tells you who runs the site."},
+     {t:"`https://`", why:"`https://` is the scheme. It says how the browser connects."}
    ]},
    {id:"t1u3-q56", lesson:"t1u3-l4", level:2, q:"Why is the real domain of `www.northwind.co.uk` three parts long (`northwind.co.uk`) instead of two?", options:[
-     {t:"`.co.uk` is a two-part ending, so the name before it is the third part", ok:true, why:"Some countries use two-part endings such as `.co.uk`, `.com.au` and `.co.jp`."},
-     {t:"All British domains have three parts, because every one of them starts with `www`", why:"`www` is a subdomain. The ending `.co.uk` is what makes the domain three parts long."},
-     {t:"It is a look-alike domain", why:"Nothing here imitates another name. It is a normal two-part ending."},
-     {t:"The domain is only `co.uk`", why:"`co.uk` is the ending, used by many companies. The name before it is what identifies the owner."}
+     {t:"`.co.uk` is a two-part ending, so the name before it is the third part", ok:true, why:"Some countries use endings with two parts, such as `.co.uk`, `.com.au` and `.co.jp`."},
+     {t:"All British domains have three parts, because every one of them starts with `www`", why:"`www` is a subdomain, so it doesn’t count here. Look at the ending, `.co.uk`."},
+     {t:"It is a look-alike domain", why:"This domain doesn’t imitate another name. Look at its ending, which is a normal one."},
+     {t:"The domain is only `co.uk`", why:"`co.uk` is only the ending, and many companies use it. The name before it tells you who the owner is."}
    ]},
    {id:"t1u3-q57", lesson:"t1u3-l4", level:2, q:"In the Python Lab, what does `print(\"www.greenleaf.example\".split(\".\"))` show?", options:[
-     {t:"`['www', 'greenleaf', 'example']`", ok:true, why:"`.split(\".\")` cuts the text at every dot and shows the pieces as a list. From the right: `example`, then `greenleaf`."},
-     {t:"`['www.greenleaf.example']`", why:"That would be the result with nothing to cut. Here there are two dots, so there are three pieces."},
-     {t:"`['www', 'greenleaf.example']`", why:"`.split` cuts at every dot, including the second one."},
-     {t:"`greenleaf.example`", why:"`.split` doesn’t find the domain for you; it shows all the pieces. You read the domain from the right."}
+     {t:"`['www', 'greenleaf', 'example']`", ok:true, why:"`.split(\".\")` cuts the text at every dot and shows the pieces as a list. If you read it from the right, you see `example` first, then `greenleaf`."},
+     {t:"`['www.greenleaf.example']`", why:"You’d get this if the text had no dots. This one has two dots, so Python cuts it into three pieces."},
+     {t:"`['www', 'greenleaf.example']`", why:"`.split` cuts at every dot, so it cuts at the second one too."},
+     {t:"`greenleaf.example`", why:"`.split` shows all the pieces, but it doesn’t find the domain for you. You do that yourself by reading from the right."}
    ]},
    {id:"t1u3-q58", lesson:"t1u3-l4", level:2, q:"A text that says it is from your bank contains a short link such as `https://sho.rt/3xYz`. What can you tell about where it goes?", options:[
-     {t:"Nothing: you can’t see the destination, so open the bank’s app yourself", ok:true, why:"Short links hide the real address. Real organizations use them too, so the safe move is a route you already trust."},
+     {t:"Nothing: you can’t see the destination, so open the bank’s app yourself", ok:true, why:"A short link hides the real address. Real organizations use them too, so it’s safest to open the app or site that you already trust."},
      {t:"It must go to the bank, because the text says so", why:"Anyone can write “your bank” in a text. The link could go anywhere."},
-     {t:"It is certainly a scam, because real banks never use short links in texts", why:"Some real organizations use them. You just can’t check where they go."},
-     {t:"It is safe if it starts with `https://`", why:"HTTPS only means the connection is encrypted. Scam sites use it too."}
+     {t:"It is certainly a scam, because real banks never use short links in texts", why:"Some real organizations do use short links. But you can’t check where they go."},
+     {t:"It is safe if it starts with `https://`", why:"HTTPS only means that the connection is encrypted. Scam sites use it too."}
    ]},
    /* ---- Lesson 8 (t1u3-l9) · Spotting phishing and scams ---- */
    {id:"t1u3-q30", lesson:"t1u3-l9", level:3, q:"Hana gets an email from “Northwind Bank” <service@northwind-bank-help.example> saying her account will be closed in 24 hours unless she verifies it. What is the clearest sign it is phishing?", options:[
-     {t:"The sender’s domain isn’t the bank’s, and there is a deadline", ok:true, why:"The address after `@` shows a look-alike domain, and the 24-hour deadline is a classic pressure trick."},
-     {t:"The display name says “Northwind Bank”", why:"Display names can say anything; that is why you check the address instead. On its own it isn’t a sign either way."},
-     {t:"It was sent to her correct email address, which only her bank knows", why:"Scammers often have real addresses from breaches; this proves nothing."},
-     {t:"It shows the bank’s logo", why:"Logos are easy to copy, so a logo proves nothing either way."}
+     {t:"The sender’s domain isn’t the bank’s, and there is a deadline", ok:true, why:"The address after the `@` is a look-alike domain. Scammers also often use a deadline, like these 24 hours, to put you under pressure."},
+     {t:"The display name says “Northwind Bank”", why:"A display name can say anything, so check the address instead. On its own, the name doesn’t tell Hana whether the email is real."},
+     {t:"It was sent to her correct email address, which only her bank knows", why:"Scammers often have real addresses from breaches, so this doesn’t prove anything."},
+     {t:"It shows the bank’s logo", why:"Anyone can copy a logo, so it doesn’t tell Hana whether the email is real."}
    ]},
    {id:"t1u3-q31", lesson:"t1u3-l9", level:2, q:"A café table has a QR code sticker for paying your bill. What should you check before you pay?", options:[
-     {t:"The address your phone shows after scanning, read from the right", ok:true, why:"A QR code is a link you can’t read. Fake stickers can cover real ones, so check the domain before you open it."},
-     {t:"That the sticker looks new and clean", why:"A fake sticker can look brand new. Only the address tells you where it goes."},
+     {t:"The address your phone shows after scanning, read from the right", ok:true, why:"A QR code is a link that you can’t read yourself, and a fake sticker can cover the real one. Check the domain before you open it."},
+     {t:"That the sticker looks new and clean", why:"A fake sticker can look brand new. It doesn’t tell you where the link goes."},
      {t:"That the payment page has a padlock", why:"Scam pages have padlocks too."},
-     {t:"Nothing: QR codes in stores and cafés are checked by the store itself", why:"Anyone can put a sticker on a table."}
+     {t:"Nothing: QR codes in stores and cafés are checked by the store itself", why:"Anyone can put a sticker on a table, and the café may not notice."}
    ]},
    {id:"t1u3-q32", lesson:"t1u3-l9", level:2, q:"Which of the NCSC’s scam tricks are used in “Only 3 tickets left at this price, buy in the next 10 minutes!”?", options:[
-     {t:"Scarcity and urgency", ok:true, why:"“Only 3 left” is scarcity; “in the next 10 minutes” is urgency."},
-     {t:"Authority", why:"Nothing here claims to be from an official body."},
-     {t:"Current events", why:"No news event or season is mentioned."},
-     {t:"No trick; it is a normal offer", why:"Real stores can run offers, but this pressure pattern is what scams rely on. Pause and check."}
+     {t:"Scarcity and urgency", ok:true, why:"“Only 3 tickets left” is scarcity, and “in the next 10 minutes” is urgency."},
+     {t:"Authority", why:"The message doesn’t say that it’s from an official organization."},
+     {t:"Current events", why:"The message doesn’t mention the news or a season."},
+     {t:"No trick; it is a normal offer", why:"Real stores have offers too, but scammers often put you under pressure like this. Stop for a moment and check."}
    ]},
    {id:"t1u3-q33", lesson:"t1u3-l9", level:3, q:"A caller who sounds exactly like Dmitri’s sister asks for money by cryptocurrency, right now. Why do scammers ask for cryptocurrency or gift cards?", options:[
-     {t:"The money is very hard to trace or get back", ok:true, why:"That is why these payment methods are a strong scam signal, whoever seems to be asking."},
-     {t:"They are faster for family emergencies", why:"A real relative can wait while you call them back on a known number."},
-     {t:"Banks require them for urgent payments", why:"Banks don’t require gift cards or cryptocurrency for anything."},
-     {t:"They protect the sender from fraud", why:"The opposite: they give the sender almost no protection."}
+     {t:"The money is very hard to trace or get back", ok:true, why:"If anyone asks you to pay with cryptocurrency or gift cards, it’s a strong sign of a scam, whoever they seem to be."},
+     {t:"They are faster for family emergencies", why:"A real relative can wait while Dmitri calls them back on a number he knows."},
+     {t:"Banks require them for urgent payments", why:"Banks never require gift cards or cryptocurrency."},
+     {t:"They protect the sender from fraud", why:"These ways of paying give the person who sends the money almost no protection."}
    ]},
    {id:"t1u3-q35", lesson:"t1u3-l9", level:1, q:"Where do you find your own country’s official scam-reporting service?", options:[
-     {t:"On your government’s official website", ok:true, why:"Search the government’s own site for scam, fraud or cybercrime reporting. In the UK and US, scam texts can also be forwarded to 7726."},
-     {t:"In a link inside the scam message", why:"Never use anything in the message itself."},
-     {t:"By replying STOP to the scam text", why:"Replying shows your number is active and reports nothing."},
-     {t:"On a website a caller gives you", why:"A caller’s website may belong to the scammers."}
+     {t:"On your government’s official website", ok:true, why:"Search your government’s site for how to report scams, fraud or cybercrime. In the UK and US, you can also forward scam texts to 7726."},
+     {t:"In a link inside the scam message", why:"Never use a link, a phone number or anything else from the scam message."},
+     {t:"By replying STOP to the scam text", why:"A reply shows the scammers that your number is active, and it doesn’t report anything."},
+     {t:"On a website a caller gives you", why:"The website that a caller gives you may belong to the scammers."}
    ]},
    {id:"t1u3-q36", lesson:"t1u3-l9", level:3, q:"Amara meets someone on a marketplace app who quickly asks to “continue on a private chat app” and then recommends a cryptocurrency investment with guaranteed returns. What does this pattern suggest?", options:[
-     {t:"An investment scam that moves her off the platform", ok:true, why:"Moving you off the platform takes you away from its protections. “Guaranteed” returns plus cryptocurrency are classic investment-scam signs."},
-     {t:"A normal business contact being efficient", why:"Real contacts rarely push guaranteed-profit investments, especially in cryptocurrency."},
-     {t:"Safe, as long as the chat app is encrypted", why:"Encryption protects messages on the way; it can’t make the person honest."},
-     {t:"Safe, if they share a screenshot of their profits first", why:"Screenshots are easy to fake and are a common part of the scam."}
+     {t:"An investment scam that moves her off the platform", ok:true, why:"When Amara leaves the marketplace app, she loses its protection. A “guaranteed” profit with cryptocurrency is also a common sign of an investment scam."},
+     {t:"A normal business contact being efficient", why:"Real business contacts rarely push investments with guaranteed profits, especially in cryptocurrency."},
+     {t:"Safe, as long as the chat app is encrypted", why:"Encryption protects messages on the way. It doesn’t tell Amara whether she can trust the person."},
+     {t:"Safe, if they share a screenshot of their profits first", why:"Screenshots are easy to fake, and scammers often use them."}
    ]},
    /* ---- Lesson 9 (t1u3-l5) · Updates, safe apps and permissions ---- */
    {id:"t1u3-q37", lesson:"t1u3-l5", level:1, q:"What is a patch?", options:[
-     {t:"A fix for a flaw in software, delivered in an update", ok:true, why:"Patches close security holes and fix bugs."},
-     {t:"A new feature added to an app, delivered in an update", why:"Updates may add features too, but a patch is the fix for a flaw."},
-     {t:"A type of malware", why:"A patch is the fix, not the threat."},
-     {t:"A backup copy of your files", why:"That is a backup."}
+     {t:"A fix for a flaw in software, delivered in an update", ok:true, why:"A patch closes a security hole or fixes a bug."},
+     {t:"A new feature added to an app, delivered in an update", why:"An update may add new features too, but these aren’t called patches."},
+     {t:"A type of malware", why:"Malware does harm, but a patch helps to protect you."},
+     {t:"A backup copy of your files", why:"This is a backup, not a patch."}
    ]},
    {id:"t1u3-q38", lesson:"t1u3-l5", level:2, q:"Why is it important to install updates soon after they are released?", options:[
-     {t:"Attackers study the fix and target devices that haven’t updated", ok:true, why:"Once a fix is public, attackers can study it to find the flaw, so devices that aren’t updated become easier targets."},
-     {t:"Old updates expire after a week and can’t be installed after that", why:"Updates don’t expire like this; the risk is the time your device stays without the fix."},
-     {t:"Updates only work if installed on the day of release", why:"They work whenever installed; delay leaves you exposed longer."},
-     {t:"Installing quickly makes the device run faster", why:"Some updates improve speed, but the security reason is the important one."}
+     {t:"Attackers study the fix and target devices that haven’t updated", ok:true, why:"When a fix is public, attackers can study it to find the flaw. Then devices without the update become easier targets."},
+     {t:"Old updates expire after a week and can’t be installed after that", why:"Updates don’t expire like this. The risk is the time that your device spends without the fix."},
+     {t:"Updates only work if installed on the day of release", why:"Updates work whenever you install them, but your device is at risk for longer if you wait."},
+     {t:"Installing quickly makes the device run faster", why:"Some updates do make a device faster, but security is the more important reason."}
    ]},
    {id:"t1u3-q39", lesson:"t1u3-l5", level:2, q:"Lin’s Android phone shows a web page: “Virus found! Install CleanerPro now.” Where should she check her phone’s real protection?", options:[
-     {t:"Play Protect, in the Google Play app", ok:true, why:"Android’s built-in protection is Google Play Protect. Real warnings never come as web pages with install buttons."},
-     {t:"The install button on the web page", why:"That button is likely to install the malware itself."},
-     {t:"A phone number shown on the page", why:"A phone number in a pop-up is a classic tech-support scam."},
-     {t:"FileVault", why:"FileVault is Mac disk encryption, not Android protection."}
+     {t:"Play Protect, in the Google Play app", ok:true, why:"Google Play Protect is the protection built into Android. A real warning never comes as a web page with an install button."},
+     {t:"The install button on the web page", why:"If Lin taps this button, she’ll probably install the malware itself."},
+     {t:"A phone number shown on the page", why:"A phone number in a pop-up is a typical sign of a tech-support scam."},
+     {t:"FileVault", why:"FileVault encrypts the disk of a Mac. It doesn’t protect an Android phone."}
    ]},
    {id:"t1u3-q42", lesson:"t1u3-l5", level:2, q:"A free photo-filter app asks for contacts, microphone, exact location and photos. Which of these could it reasonably need?", options:[
-     {t:"Access to the photos she chooses to edit", ok:true, why:"A photo filter needs photos to work, and “selected photos only” is often enough."},
-     {t:"Her contacts", why:"Editing photos doesn’t need her contacts."},
-     {t:"Her exact location all the time", why:"A filter doesn’t need to know where she is."},
-     {t:"The microphone", why:"Photo editing doesn’t use sound."}
+     {t:"Access to the photos she chooses to edit", ok:true, why:"A photo filter can’t work without photos. It’s often enough to allow “selected photos only”."},
+     {t:"Her contacts", why:"The app doesn’t need contacts to edit photos."},
+     {t:"Her exact location all the time", why:"A photo filter doesn’t need to know where someone is."},
+     {t:"The microphone", why:"The app doesn’t need sound to edit photos."}
    ]},
    {id:"t1u3-q59", lesson:"t1u3-l5", level:3, q:"It is December 2026. Wei’s home laptop runs Windows 10, and Windows Update says it no longer gets security updates. It still works well. What is the best advice?", options:[
-     {t:"Do banking and email on a device that still gets security updates", ok:true, why:"Without updates, new flaws on the laptop are never fixed. Important accounts belong on supported devices."},
-     {t:"Install a VPN, and then it is as safe as a computer that gets updates", why:"A VPN protects the connection, not the laptop’s own unfixed flaws."},
-     {t:"Turn off Windows Update so it stops showing messages", why:"That makes things worse, and hides any fixes that do arrive."},
-     {t:"Download Windows updates from websites instead", why:"Update downloads from websites are a common way to spread malware."}
+     {t:"Do banking and email on a device that still gets security updates", ok:true, why:"Without updates, new flaws on the laptop are never fixed. Use a device that still gets updates for your important accounts."},
+     {t:"Install a VPN, and then it is as safe as a computer that gets updates", why:"A VPN protects the connection. The flaws in the laptop itself still wouldn’t be fixed."},
+     {t:"Turn off Windows Update so it stops showing messages", why:"This would make things worse, because Wei wouldn’t see any fixes that do arrive."},
+     {t:"Download Windows updates from websites instead", why:"Criminals often spread malware through update downloads on websites."}
    ]},
    {id:"t1u3-q60", lesson:"t1u3-l5", level:1, q:"What is a zero-day?", options:[
-     {t:"A flaw that attackers use before the maker has released a fix", ok:true, why:"The maker has had “zero days” to fix it. These are rare and usually aimed at important targets."},
-     {t:"A day when no updates are released", why:"The term describes a flaw, not a calendar day."},
-     {t:"The first day after you buy a device", why:"That isn’t what the term means."},
-     {t:"A flaw that the maker has already fixed in an update for everyone", why:"Fixed flaws are the everyday risk on devices that aren’t updated; a zero-day has no fix yet."}
+     {t:"A flaw that attackers use before the maker has released a fix", ok:true, why:"The name means that the maker has had “zero days” to fix the flaw. Zero-days are rare, and attackers usually use them on important targets."},
+     {t:"A day when no updates are released", why:"The term is the name for a kind of flaw, not for a day."},
+     {t:"The first day after you buy a device", why:"The term has nothing to do with buying a device."},
+     {t:"A flaw that the maker has already fixed in an update for everyone", why:"If there’s already a fix, the flaw is no longer a zero-day. Flaws like that are the everyday risk on devices that aren’t updated."}
    ]},
    /* ---- Lesson 10 (t1u3-l10) · Locks, encryption and a lost phone ---- */
    {id:"t1u3-q43", lesson:"t1u3-l10", level:2, q:"Kai turns on FileVault on his Mac and is shown a recovery key. What is it for?", options:[
-     {t:"Opening the Mac’s data if he forgets his password", ok:true, why:"That is why it must be kept somewhere other than the Mac."},
-     {t:"Signing in to his Apple Account on a new phone", why:"The recovery key belongs to the Mac’s encryption, not to his online account."},
-     {t:"Unlocking the screen faster", why:"It isn’t used for everyday unlocking."},
-     {t:"Removing malware", why:"Encryption keeps stored data unreadable; it doesn’t remove malware."}
+     {t:"Opening the Mac’s data if he forgets his password", ok:true, why:"Because Kai may need the key when he can’t open the Mac, he must keep it somewhere else."},
+     {t:"Signing in to his Apple Account on a new phone", why:"The recovery key is for the encryption on the Mac, not for Kai’s online account."},
+     {t:"Unlocking the screen faster", why:"You don’t use the recovery key to unlock the screen every day."},
+     {t:"Removing malware", why:"Encryption makes stored data unreadable to others, but it doesn’t remove malware."}
    ]},
    {id:"t1u3-q45", lesson:"t1u3-l10", level:2, q:"Why should you store your encryption recovery key somewhere other than the encrypted device?", options:[
-     {t:"It is the way back in if you forget your password", ok:true, why:"If it is locked inside the device, you can’t reach it when you need it. Apple advises keeping the FileVault key away from the Mac; the same applies to BitLocker keys."},
-     {t:"The recovery key slows down the device if stored on it", why:"Where you keep it doesn’t affect speed. The issue is being able to reach it when locked out."},
-     {t:"Recovery keys expire if kept on the device", why:"They don’t expire. They are just unreachable when you are locked out."},
-     {t:"So that anyone who finds the device can unlock it", why:"The opposite: it should be kept safely away from the device."}
+     {t:"It is the way back in if you forget your password", ok:true, why:"If the key is locked inside the device, you can’t get it when you need it. Apple says to keep the FileVault key away from the Mac, and the same is true for BitLocker keys."},
+     {t:"The recovery key slows down the device if stored on it", why:"It doesn’t affect the speed of the device. Think about what happens when you’re locked out."},
+     {t:"Recovery keys expire if kept on the device", why:"Recovery keys don’t expire. But if you’re locked out of the device, you can’t get to them."},
+     {t:"So that anyone who finds the device can unlock it", why:"A stranger who finds the device shouldn’t be able to unlock it, so keep the key safely away from it."}
    ]},
    {id:"t1u3-q61", lesson:"t1u3-l10", level:1, q:"How many times more possible PINs does a 6-digit PIN have than a 4-digit PIN?", options:[
-     {t:"100 times", ok:true, why:"10 ** 6 is 1,000,000 and 10 ** 4 is 10,000. Dividing gives 100, as in Your turn 1."},
-     {t:"2 times", why:"Two extra digits don’t add; each one multiplies by 10."},
-     {t:"20 times", why:"That is 2 × 10. Each extra digit multiplies by 10, so two extra digits multiply by 10 × 10."},
-     {t:"1,000,000 times", why:"1,000,000 is the number of 6-digit PINs, not how many times more."}
+     {t:"100 times", ok:true, why:"10 ** 6 is 1,000,000 and 10 ** 4 is 10,000. When you divide them, you get 100, as in Your turn 1."},
+     {t:"2 times", why:"A 6-digit PIN has two more digits, but each one multiplies the possibilities by 10."},
+     {t:"20 times", why:"You calculated 2 × 10. Each extra digit multiplies by 10, so for two extra digits you need 10 × 10."},
+     {t:"1,000,000 times", why:"There are 1,000,000 possible 6-digit PINs. The question asks how many times more that is than with 4 digits."}
    ]},
    {id:"t1u3-q62", lesson:"t1u3-l10", level:2, q:"Mia’s phone is stolen. What should she do first?", options:[
-     {t:"Lock or erase it from another device with Find My or Find Hub", ok:true, why:"First stop anyone using the phone itself. Then call the phone company and change her email password."},
-     {t:"Change every password on every account, one by one, starting now", why:"That is important, but slow. Locking the phone and changing her email password come first."},
-     {t:"Wait a day to see if it turns up", why:"Waiting gives a thief time. Lock it now; she can unlock it if it comes back."},
-     {t:"Buy a new phone with the same number", why:"Blocking the SIM comes soon, but first lock the phone from another device."}
+     {t:"Lock or erase it from another device with Find My or Find Hub", ok:true, why:"First, Mia needs to stop anyone from using the phone. After that, she should call the phone company and change her email password."},
+     {t:"Change every password on every account, one by one, starting now", why:"This is important, but it takes a long time. Mia should lock the phone and change her email password first."},
+     {t:"Wait a day to see if it turns up", why:"If Mia waits, the thief has more time. She should lock the phone now, and she can unlock it if it comes back."},
+     {t:"Buy a new phone with the same number", why:"Mia should have the SIM blocked soon. But first, she needs to lock the phone from another device."}
    ]},
    {id:"t1u3-q63", lesson:"t1u3-l10", level:2, q:"Why must Find My or Find Hub be turned on **before** a phone is lost?", options:[
      {t:"It can’t be switched on from another device once the phone is gone", ok:true, why:"The setting is on the phone itself, so check it now (Your turn 3)."},
-     {t:"It only works in the first hour after it is turned on", why:"It keeps working as long as it is on."},
-     {t:"It slows the phone down if turned on later", why:"Turning it on doesn’t affect speed."},
-     {t:"The phone company turns it on only for new phones", why:"You control the setting, not the phone company."}
+     {t:"It only works in the first hour after it is turned on", why:"It works for as long as it’s turned on."},
+     {t:"It slows the phone down if turned on later", why:"Your phone won’t get slower when you turn it on."},
+     {t:"The phone company turns it on only for new phones", why:"You control this setting yourself. The phone company doesn’t."}
    ]},
    {id:"t1u3-q64", lesson:"t1u3-l10", level:1, q:"Your phone opens with your fingerprint. What is the real lock behind it?", options:[
-     {t:"The PIN or password the fingerprint falls back to", ok:true, why:"If the fingerprint fails, the phone asks for the PIN or password, so that is what must be strong."},
-     {t:"The fingerprint itself, so the PIN doesn’t matter", why:"Anyone can choose “use PIN” instead, so a weak PIN weakens the whole lock."},
-     {t:"The SIM card", why:"The SIM carries your phone number; it doesn’t lock the screen."},
-     {t:"Your email password", why:"Your email password protects your email account, not the phone’s screen."}
+     {t:"The PIN or password the fingerprint falls back to", ok:true, why:"If the fingerprint doesn’t work, the phone asks for the PIN or password, so choose a strong one."},
+     {t:"The fingerprint itself, so the PIN doesn’t matter", why:"Anyone can choose “use PIN” instead of the fingerprint. With a weak PIN, the whole lock is weak."},
+     {t:"The SIM card", why:"The SIM card holds your phone number. It doesn’t lock the screen."},
+     {t:"Your email password", why:"Your email password protects your email account, not the screen of your phone."}
    ]},
    /* ---- Lesson 11 (t1u3-l11) · Public Wi-Fi ---- */
    {id:"t1u3-q40", lesson:"t1u3-l11", level:2, q:"On café Wi-Fi, Hana opens a page that her browser marks “Not secure”. What is the risk?", options:[
-     {t:"What she types or reads on that page could be read on the network", ok:true, why:"Without HTTPS, the connection isn’t encrypted. Don’t type anything private there."},
-     {t:"There is no risk; the café’s Wi-Fi protects her", why:"The Wi-Fi itself doesn’t encrypt what she sends to the website."},
-     {t:"Only the site’s name can be seen", why:"That is what the network sees **with** HTTPS. Without it, the content can be read too."},
-     {t:"Her phone will get a virus just from opening it", why:"The warning is about the connection being readable, not about malware."}
+     {t:"What she types or reads on that page could be read on the network", ok:true, why:"Without HTTPS, the connection to the page isn’t encrypted, so Hana shouldn’t type anything private there."},
+     {t:"There is no risk; the café’s Wi-Fi protects her", why:"The café’s Wi-Fi doesn’t encrypt what Hana sends to the website."},
+     {t:"Only the site’s name can be seen", why:"This is what the network can see **with** HTTPS. Without it, the content can be read too."},
+     {t:"Her phone will get a virus just from opening it", why:"The warning is about the connection, which other people may be able to read. It isn’t about malware."}
    ]},
    {id:"t1u3-q41", lesson:"t1u3-l11", level:3, q:"Kenji’s VPN is on. He taps a link in a text and types his bank password into the page that opens. Why doesn’t the VPN protect him?", options:[
-     {t:"A VPN protects the route, not against fake websites", ok:true, why:"The fake page works just as well through the VPN tunnel. Only checking the address, or using the bank’s app, would help."},
-     {t:"VPNs only work on Wi-Fi, not on mobile data, so his was off", why:"VPNs work on both. The problem is the fake page, not the network."},
-     {t:"The VPN company can read his password", why:"With HTTPS, it can’t. The problem is that the fake site gets the password directly."},
-     {t:"It does protect him: VPNs block fake sites", why:"Most VPNs don’t, and none can catch every scam."}
+     {t:"A VPN protects the route, not against fake websites", ok:true, why:"The fake page also works through the VPN. Kenji could only protect himself by checking the address or using the bank’s app."},
+     {t:"VPNs only work on Wi-Fi, not on mobile data, so his was off", why:"VPNs work on Wi-Fi and on mobile data. The problem is the fake page, not the network."},
+     {t:"The VPN company can read his password", why:"If the page uses HTTPS, the VPN company can’t read the password. The problem is that Kenji gave it to the fake site himself."},
+     {t:"It does protect him: VPNs block fake sites", why:"Most VPNs don’t block fake sites, and none of them can catch every scam."}
    ]},
    {id:"t1u3-q65", lesson:"t1u3-l11", level:1, q:"What is a simple safe alternative to public Wi-Fi when you want to check your bank?", options:[
-     {t:"Your phone’s own mobile data", ok:true, why:"It avoids the shared network and any fake hotspot."},
-     {t:"Any open network with a strong signal", why:"A strong signal says nothing about who runs the network."},
-     {t:"The network with “Free” in its name", why:"Anyone can name a network; that is how fake hotspots work."},
-     {t:"Turning off the padlock", why:"You can’t turn off HTTPS, and you wouldn’t want to."}
+     {t:"Your phone’s own mobile data", ok:true, why:"With mobile data, you don’t use the shared network, and you can’t end up on a fake hotspot."},
+     {t:"Any open network with a strong signal", why:"A strong signal doesn’t tell you who runs the network."},
+     {t:"The network with “Free” in its name", why:"Anyone can choose any name for a network, and criminals do this with fake hotspots."},
+     {t:"Turning off the padlock", why:"You can’t turn off HTTPS, and it wouldn’t be a good idea if you could."}
    ]},
    {id:"t1u3-q66", lesson:"t1u3-l11", level:2, q:"Amara turns on a VPN on café Wi-Fi. What can the café’s network now see?", options:[
-     {t:"Only that she is connected to the VPN company", ok:true, why:"The tunnel hides which sites she visits from the café. The VPN company can now see them instead."},
-     {t:"Every site she visits and everything she types", why:"The tunnel is encrypted, so the café sees only the connection to the VPN."},
-     {t:"Nothing at all, not even that she is online", why:"The café still sees her device connected and sending encrypted data to the VPN."},
-     {t:"Her passwords, because VPNs remove HTTPS", why:"A VPN adds a layer; HTTPS still protects her passwords."}
+     {t:"Only that she is connected to the VPN company", ok:true, why:"The VPN hides from the café which sites Amara visits. But now the VPN company can see them instead."},
+     {t:"Every site she visits and everything she types", why:"The VPN connection is encrypted, so the café can’t see the sites or what Amara types."},
+     {t:"Nothing at all, not even that she is online", why:"The café still sees that Amara’s device is connected and is sending encrypted data to the VPN."},
+     {t:"Her passwords, because VPNs remove HTTPS", why:"A VPN adds another layer of protection. HTTPS still protects Amara’s passwords."}
    ]},
    {id:"t1u3-q67", lesson:"t1u3-l11", level:1, q:"Which network type should a Windows laptop use on a café’s Wi-Fi?", options:[
-     {t:"Public network", ok:true, why:"Public hides the laptop from other devices on the network. It is the safe default."},
-     {t:"Private network", why:"Private is only for your home network, where you trust the other devices."},
-     {t:"Shared network", why:"Windows doesn’t have this option, and sharing is what you want to avoid."},
-     {t:"It doesn’t matter on Wi-Fi", why:"It matters: the network type controls whether others can see your laptop."}
+     {t:"Public network", ok:true, why:"With this setting, other devices on the network can’t see the laptop. It’s the safe choice if you aren’t sure."},
+     {t:"Private network", why:"Use Private only for your home network, where you trust the other devices."},
+     {t:"Shared network", why:"Windows doesn’t have this option. In a café, you also don’t want to share anything."},
+     {t:"It doesn’t matter on Wi-Fi", why:"It does matter, because the network type controls whether other devices can see your laptop."}
    ]},
    {id:"t1u3-q68", lesson:"t1u3-l11", level:2, q:"Most websites use HTTPS now. Which risk remains on public Wi-Fi?", options:[
-     {t:"A fake hotspot with a sign-in page that asks for card details", ok:true, why:"HTTPS can’t help if you type your details into a page run by the criminal."},
-     {t:"The café reading the passwords you type on HTTPS sites", why:"HTTPS encrypts what you type, so the network can’t read it."},
-     {t:"The Wi-Fi changing the balance in your bank account", why:"The network can’t change your bank’s records."},
-     {t:"Your phone’s encryption being turned off", why:"Joining Wi-Fi doesn’t change your device’s encryption."}
+     {t:"A fake hotspot with a sign-in page that asks for card details", ok:true, why:"HTTPS can’t help you if you type your details into a page that a criminal runs."},
+     {t:"The café reading the passwords you type on HTTPS sites", why:"HTTPS encrypts what you type, so the café’s network can’t read it."},
+     {t:"The Wi-Fi changing the balance in your bank account", why:"The Wi-Fi network can’t change your bank’s records."},
+     {t:"Your phone’s encryption being turned off", why:"Your device’s encryption stays on when you join a Wi-Fi network."}
    ]},
    /* ---- Lesson 12 (t1u3-l12) · When something goes wrong ---- */
    {id:"t1u3-q34", lesson:"t1u3-l12", level:2, q:"Lucía typed her card details into a fake parcel-fee page. What should she do first?", options:[
-     {t:"Call her bank or card company right away", ok:true, why:"She should use the number on her card. Speed gives the best chance of blocking the card and stopping payments."},
-     {t:"Wait to see if any strange payments appear", why:"Waiting gives the scammers time to spend. Act right away."},
-     {t:"Reply to the scam text asking for a refund", why:"Replying only shows her number is active and invites more scams."},
-     {t:"Call the phone number shown on the fake page", why:"That number belongs to the scammers."}
+     {t:"Call her bank or card company right away", ok:true, why:"Lucía should call the number on her card. The faster she calls, the better the chance that the bank can block the card and stop payments."},
+     {t:"Wait to see if any strange payments appear", why:"If Lucía waits, the scammers have more time to spend her money."},
+     {t:"Reply to the scam text asking for a refund", why:"A reply only shows that Lucía’s number is active, and then she may get even more scams."},
+     {t:"Call the phone number shown on the fake page", why:"The phone number on the fake page belongs to the scammers."}
    ]},
    {id:"t1u3-q44", lesson:"t1u3-l12", level:3, q:"Priya’s email account was hacked, and she has just got back in. Following this lesson’s plan, what should she check before changing the password?", options:[
-     {t:"Forwarding rules, filters and recovery details she doesn’t recognize", ok:true, why:"Attackers add these to keep access. Removing them first means nothing is secretly copied to the attacker. (The NCSC lists checking for rules and forwarding before changing passwords; checking recovery details is a sensible addition.)"},
-     {t:"Whether her antivirus is up to date", why:"Updating devices matters, but it comes later in the plan. First remove the attacker’s hidden access."},
-     {t:"Her social media privacy settings", why:"They are worth reviewing another day, but they don’t stop an attacker who set up forwarding on her email."},
-     {t:"Whether her new password meets all of the site’s length and symbol rules", why:"The new password matters, but if forwarding rules remain, the attacker keeps reading her mail."}
+     {t:"Forwarding rules, filters and recovery details she doesn’t recognize", ok:true, why:"Attackers add these so that they can get back in. If Priya removes them first, her mail is no longer secretly copied to the attacker. (The NCSC says to check rules and forwarding before you change passwords. It’s also a good idea to check the recovery details.)"},
+     {t:"Whether her antivirus is up to date", why:"Priya should update her devices, but that comes later in the plan. First, she has to take away the attacker’s hidden access."},
+     {t:"Her social media privacy settings", why:"Priya can check these another day. They don’t stop an attacker who has set up forwarding on her email."},
+     {t:"Whether her new password meets all of the site’s length and symbol rules", why:"The new password matters, but if there are still forwarding rules, the attacker can keep reading Priya’s mail."}
    ]},
    {id:"t1u3-q69", lesson:"t1u3-l12", level:2, q:"Why does the plan say to sign out other devices **after** changing the password, not before?", options:[
-     {t:"Otherwise the attacker could sign straight back in with the old password", ok:true, why:"Signing out only helps once the old password no longer works."},
-     {t:"Signing out first would delete her emails", why:"Signing out devices doesn’t delete any email."},
-     {t:"The email provider doesn’t allow sign-outs until the password has been changed", why:"You can sign out at any time; the order matters for safety."},
-     {t:"It doesn’t matter which comes first", why:"It does: with the old password still working, the attacker could sign back in."}
+     {t:"Otherwise the attacker could sign straight back in with the old password", ok:true, why:"Signing out other devices only helps when the old password no longer works."},
+     {t:"Signing out first would delete her emails", why:"Your emails aren’t deleted when you sign out devices."},
+     {t:"The email provider doesn’t allow sign-outs until the password has been changed", why:"You can sign out devices at any time. The plan puts the new password first because that’s safer."},
+     {t:"It doesn’t matter which comes first", why:"The order does matter. While the old password still works, the attacker could sign back in."}
    ]},
    {id:"t1u3-q70", lesson:"t1u3-l12", level:1, q:"Where do you check for forwarding in Gmail?", options:[
-     {t:"In a browser: Settings → See all settings → Forwarding and POP/IMAP", ok:true, why:"These settings are easiest to reach in a browser, or in the desktop view on a phone."},
-     {t:"In the phone’s Wi-Fi settings", why:"Wi-Fi settings have nothing to do with email forwarding."},
-     {t:"In the Spam folder", why:"The Spam folder holds messages, not settings."},
-     {t:"In Google Password Manager", why:"The password manager stores passwords, not email rules."}
+     {t:"In a browser: Settings → See all settings → Forwarding and POP/IMAP", ok:true, why:"You can reach these settings most easily in a browser, or in the desktop view on a phone."},
+     {t:"In the phone’s Wi-Fi settings", why:"Wi-Fi settings don’t have anything to do with forwarding your email."},
+     {t:"In the Spam folder", why:"The Spam folder holds messages. You can’t find any settings there."},
+     {t:"In Google Password Manager", why:"The password manager stores your passwords, not the rules for your email."}
    ]},
    {id:"t1u3-q71", lesson:"t1u3-l12", level:2, q:"A week after Ana lost money to a scam, someone contacts her offering to get it back for a fee. What is most likely?", options:[
-     {t:"It is another scam, often by the same people", ok:true, why:"Fake “recovery” offers are a common follow-up. Talk only to her bank and the official reporting service."},
-     {t:"It is the police, who charge a small fee", why:"Police don’t charge victims to recover money."},
-     {t:"It is her bank’s normal recovery service", why:"Her bank won’t ask for a fee by message. She should call the number on her card."},
-     {t:"It is safe if they already know details of her case", why:"Scammers already know the details, because they ran the first scam."}
+     {t:"It is another scam, often by the same people", ok:true, why:"After a scam, people often get fake offers to “recover” their money. Ana should talk only to her bank and the official reporting service."},
+     {t:"It is the police, who charge a small fee", why:"The police don’t charge you to get your money back."},
+     {t:"It is her bank’s normal recovery service", why:"Ana’s bank won’t send a message asking for a fee. If she isn’t sure, she should call the number on her card."},
+     {t:"It is safe if they already know details of her case", why:"Scammers may know the details because they ran the first scam."}
    ]},
    {id:"t1u3-q72", lesson:"t1u3-l12", level:3, q:"Omar finds a filter in his email that deletes every message containing “password reset” or “new sign-in”. Why would an attacker add this?", options:[
-     {t:"To hide the alerts that would tell him someone is in his account", ok:true, why:"Deleting alerts and reset emails keeps the attacker hidden. Remove the filter and follow the plan."},
-     {t:"To save space in his inbox", why:"A filter that hides security alerts isn’t about space. It is a sign of takeover."},
-     {t:"Email providers add it automatically", why:"Providers don’t hide security alerts from you."},
-     {t:"To block spam", why:"Real security alerts aren’t spam. Deleting them helps only an attacker."}
+     {t:"To hide the alerts that would tell him someone is in his account", ok:true, why:"If the alerts and reset emails are deleted, Omar doesn’t notice the attacker. He should remove the filter and follow the plan."},
+     {t:"To save space in his inbox", why:"A filter that hides security alerts isn’t there to save space. It’s a sign that someone has taken over the account."},
+     {t:"Email providers add it automatically", why:"Email providers don’t hide security alerts from you."},
+     {t:"To block spam", why:"Real security alerts aren’t spam. If they’re deleted, it only helps an attacker."}
    ]}
   ]
 });

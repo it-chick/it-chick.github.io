@@ -85,54 +85,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u16-l1-x1", type:"mcq", q:"Hana compares two countries with the same GNI per person. In one, life expectancy is nine years higher. Which statement fits the lesson best?", options:[
-      {t:"Income is a means; how far it becomes longer lives depends on other conditions", ok:true, why:"Right: conditions such as health systems and who gets the income. That is the core of the capability approach, and the reason the HDI adds health and education to income."},
-      {t:"The measurements must be wrong, because equal income always means equal development", why:"That assumes what is in question. Countries with similar incomes really do differ widely in health and schooling."},
-      {t:"The country with longer lives must have higher GDP growth", why:"Growth rates and income levels are different things, and neither guarantees longer lives."},
-      {t:"Life expectancy is not a development indicator", why:"It is one of the HDI’s three dimensions and one of Sen’s favorite examples of a basic capability."}
+      {t:"Income is a means; how far it becomes longer lives depends on other conditions", ok:true, why:"Other conditions also matter, such as health systems and who gets the income. The capability approach is built on this idea, and it’s the reason the HDI adds health and education to income."},
+      {t:"The measurements must be wrong, because equal income always means equal development", why:"You can’t take this for granted, because it’s the very point in question. Countries with similar incomes really do differ widely in health and schooling."},
+      {t:"The country with longer lives must have higher GDP growth", why:"A growth rate tells you how fast income is changing, and an income level tells you how high it is. Neither one guarantees longer lives."},
+      {t:"Life expectancy is not a development indicator", why:"Life expectancy belongs to one of the HDI’s three dimensions, and it’s one of Sen’s favorite examples of a basic capability."}
     ]},
     {id:"e4u16-l1-x2", type:"sort", q:"In the capability approach, is each item a **resource**, a **capability** or a **functioning**?", buckets:["Resource (means)","Capability (real freedom)","Functioning (achieved)"], items:[
-      {t:"A monthly cash transfer of a fixed amount", b:0, why:"Money is a means; what it becomes depends on conversion factors."},
-      {t:"Being able to attend secondary school if she chooses", b:1, why:"A real, effective opportunity: a capability."},
-      {t:"Being well nourished this year", b:2, why:"A state of being actually achieved: a functioning."},
-      {t:"A sack of rice from a food bank", b:0, why:"A good, so a resource; whether it becomes being well nourished depends on conversion factors such as health and cooking fuel."},
-      {t:"Being free to take part in the life of the community", b:1, why:"An opportunity the person may or may not use: a capability."},
-      {t:"Voting in last month’s election", b:2, why:"Something actually done: a functioning (the freedom to vote is the capability)."}
+      {t:"A monthly cash transfer of a fixed amount", b:0, why:"Money is a means. What a person can do with it depends on conversion factors."},
+      {t:"Being able to attend secondary school if she chooses", b:1, why:"She has a real, effective opportunity to go to school, whether or not she uses it. Sen calls this a capability."},
+      {t:"Being well nourished this year", b:2, why:"Being well nourished is a state that the person has actually achieved, so it’s a functioning."},
+      {t:"A sack of rice from a food bank", b:0, why:"Rice is a good, so it’s a resource. Whether it makes someone well nourished depends on conversion factors such as health and cooking fuel."},
+      {t:"Being free to take part in the life of the community", b:1, why:"The person has this opportunity and may or may not use it, so it’s a capability."},
+      {t:"Voting in last month’s election", b:2, why:"The person really did vote, so voting is a functioning here. The freedom to vote is the capability."}
     ]},
     {id:"e4u16-l1-x3", type:"mcq", q:"Why has the HDI combined its three dimension indices with a geometric mean since 2010, rather than a simple average?", options:[
-      {t:"So that a very low score in one dimension can’t be fully offset by a high score in another", ok:true, why:"Right. With a geometric mean, a country with high income but very poor health scores lower than a simple average would give it."},
-      {t:"To give income twice the weight of health and education", why:"The three dimensions are treated symmetrically; income is already logged to reduce its weight."},
+      {t:"So that a very low score in one dimension can’t be fully offset by a high score in another", ok:true, why:"With a geometric mean, a country with high income but very poor health scores lower than it would with a simple average."},
+      {t:"To give income twice the weight of health and education", why:"The HDI treats its three dimensions symmetrically. Income is already logged to reduce its weight."},
       {t:"Because geometric means are always higher, making progress look better", why:"A geometric mean is never higher than the simple average of the same numbers."},
-      {t:"To add inequality and the environment to the index", why:"Companion indices handle those (the inequality-adjusted and planetary pressures-adjusted HDIs). The mean does not."}
+      {t:"To add inequality and the environment to the index", why:"Other indices deal with inequality and the environment: the inequality-adjusted HDI and the planetary pressures-adjusted HDI. The geometric mean doesn’t add either of them."}
     ]},
     {id:"e4u16-l1-x4", type:"match", q:"Match each measure to what it counts.", pairs:[
-      ["International poverty line","Whether a person’s daily consumption or income is below $3.00 in 2021 PPP dollars","The World Bank’s extreme poverty line since June 2025."],
-      ["Multidimensional Poverty Index","Overlapping household deprivations in health, education and living standards","Ten indicators; poor if deprived in a third or more of them (weighted)."],
-      ["Human Development Index","A country’s average achievement in health, knowledge and living standards","Three dimensions combined by a geometric mean."],
-      ["GNI per person","Average income of a country’s residents in money terms","The basis of the World Bank’s income groups."],
-      ["Societal poverty line","A poverty line that rises with a country’s median income","It reflects the idea that needs grow as societies get richer."]
+      ["International poverty line","Whether a person’s daily consumption or income is below $3.00 in 2021 PPP dollars","The World Bank has used $3.00 as its extreme poverty line since June 2025."],
+      ["Multidimensional Poverty Index","Overlapping household deprivations in health, education and living standards","The MPI uses ten indicators. People count as poor if they’re deprived in a third or more of them (weighted)."],
+      ["Human Development Index","A country’s average achievement in health, knowledge and living standards","The HDI combines these three dimensions with a geometric mean."],
+      ["GNI per person","Average income of a country’s residents in money terms","The World Bank sorts countries into income groups by their GNI per person."],
+      ["Societal poverty line","A poverty line that rises with a country’s median income","The idea behind this line is that people’s needs grow as their society gets richer."]
     ]},
-    {id:"e4u16-l1-x5", type:"number", q:"Practice figures: in a district survey, 30% of people are multidimensionally poor (H), and on average they are deprived in 50% of the weighted indicators (A). What is the district’s MPI value? (Give it as a decimal between 0 and 1.)", answer:0.15, tol:0.005, unit:"", why:"MPI = H × A = 0.30 × 0.50 = **0.15**. The index rises if more people are poor (H) or if the poor are more deprived (A), which is why it is called an adjusted headcount.", wrongs:[
-      {v:0.8, tol:0.005, why:"That adds H and A (0.30 + 0.50). The MPI multiplies them."},
-      {v:15, tol:0.5, why:"That mixes a percentage with a decimal (30 × 0.5). Use 0.30 × 0.50."},
-      {v:0.6, tol:0.005, why:"That divides H by A (0.30 ÷ 0.50). The formula multiplies incidence by intensity."}
+    {id:"e4u16-l1-x5", type:"number", q:"Practice figures: in a district survey, 30% of people are multidimensionally poor (H), and on average they are deprived in 50% of the weighted indicators (A). What is the district’s MPI value? (Give it as a decimal between 0 and 1.)", answer:0.15, tol:0.005, unit:"", why:"MPI = H × A = 0.30 × 0.50 = **0.15**. The index rises if more people are poor (H) or if the poor are more deprived (A), so it’s called an adjusted headcount.", wrongs:[
+      {v:0.8, tol:0.005, why:"You added H and A (0.30 + 0.50). To get the MPI, multiply them."},
+      {v:15, tol:0.5, why:"You mixed a percentage with a decimal (30 × 0.5). Write both as decimals: 0.30 × 0.50."},
+      {v:0.6, tol:0.005, why:"You divided H by A (0.30 ÷ 0.50). The formula multiplies incidence by intensity."}
     ], hint2:"Write both as decimals, then multiply."},
     {id:"e4u16-l1-x6", type:"spot", q:"A practice news story reports the World Bank’s poverty update. Tap each sentence that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      {t:"The World Bank now draws the extreme poverty line at $3.00 a day.", flag:false, why:"Correct, since June 2025, in 2021 PPP dollars."},
+      {t:"The World Bank now draws the extreme poverty line at $3.00 a day.", flag:false, why:"The World Bank has used this line since June 2025. It’s in 2021 PPP dollars."},
       " ",
-      {t:"When the line rose in 2025, the count for 2022 jumped by about 125 million, which shows that poverty got much worse that year.", flag:true, why:"Misleading. The jump came from a new line and new price data applied to the same year, not from changes in people’s lives."},
+      {t:"When the line rose in 2025, the count for 2022 jumped by about 125 million, which shows that poverty got much worse that year.", flag:true, why:"This sentence is misleading. The count jumped because the World Bank applied a new line and new price data to the same year. People’s lives hadn’t changed."},
       " ",
-      {t:"The $3.00 is converted at market exchange rates, so it buys the same everywhere.", flag:true, why:"Wrong. The line is in purchasing power parity dollars, which adjust for price levels; market exchange rates would not."},
+      {t:"The $3.00 is converted at market exchange rates, so it buys the same everywhere.", flag:true, why:"The line is in purchasing power parity dollars, which adjust for price levels. Market exchange rates don’t do that, so $3.00 wouldn’t buy the same everywhere."},
       " ",
-      {t:"Its September 2026 update puts extreme poverty at about one person in ten in 2024.", flag:false, why:"Correct: about 824 million people, 10.1%."},
+      {t:"Its September 2026 update puts extreme poverty at about one person in ten in 2024.", flag:false, why:"The update gives about 824 million people, or 10.1%."},
       " ",
-      {t:"Measures such as the MPI count deprivations in health, schooling and living standards that a money line can miss.", flag:false, why:"Correct. That is why the two counts identify partly different people."}
+      {t:"Measures such as the MPI count deprivations in health, schooling and living standards that a money line can miss.", flag:false, why:"The MPI looks at these deprivations directly, so it identifies partly different people from those below a money line."}
     ]},
     {id:"e4u16-l1-x7", type:"order", q:"Put these milestones in the search for measures beyond GDP in order, from earliest to latest.", items:[
-      {t:"Kuznets warns that a nation’s welfare can scarcely be inferred from national income", why:"1934, in the report that founded US national accounts."},
-      {t:"Bhutan’s king is credited with the idea of Gross National Happiness", why:"The 1970s."},
-      {t:"The first Human Development Report introduces the HDI", why:"1990, led by Mahbub ul Haq."},
-      {t:"The Stiglitz–Sen–Fitoussi Commission recommends well-being dashboards", why:"2009."},
-      {t:"A UN expert group proposes a 31-indicator Beyond GDP dashboard", why:"Presented on May 7, 2026."}
+      {t:"Kuznets warns that a nation’s welfare can scarcely be inferred from national income", why:"Kuznets wrote this in 1934, in the report that founded US national accounts."},
+      {t:"Bhutan’s king is credited with the idea of Gross National Happiness", why:"The idea of Gross National Happiness dates from the 1970s."},
+      {t:"The first Human Development Report introduces the HDI", why:"The first report came out in 1990, and Mahbub ul Haq led the work."},
+      {t:"The Stiglitz–Sen–Fitoussi Commission recommends well-being dashboards", why:"The commission made its recommendations in 2009."},
+      {t:"A UN expert group proposes a 31-indicator Beyond GDP dashboard", why:"The expert group’s report was presented on May 7, 2026."}
     ]},
     {id:"e4u16-l1-x8", type:"explain", q:"Two people earn exactly the same income. Use Sen’s capability approach to explain why they may not be equally “developed”, with an example of your own. Then say why GDP per person would miss the difference.", size:"3–5 sentences", hint:"Separate the means (income) from the ends (real freedoms). What turns one into the other?", model:"Sen separates resources, such as income, from capabilities: the real freedoms a person has to be and do things they value. Conversion factors, which can be personal, social or environmental, decide how far resources turn into freedoms. Suppose Amara and Kofi earn the same, but Amara lives where the nearest clinic is out of reach and local norms stop women traveling alone. Her income buys her fewer real freedoms, such as seeing a doctor. GDP per person counts only money, as an average, so it would show them as equally well off. For Sen, development means expanding capabilities, not only income.", points:["Separates resources (income) from capabilities (real freedoms)", "Names conversion factors as what turns resources into freedoms", "Gives an example where equal incomes give unequal freedoms", "Explains that GDP per person counts only money, as an average", "States that, for Sen, development means expanding capabilities"]}
    ],
@@ -225,53 +225,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u16-l2-x1", type:"mcq", q:"Why do critics such as Escobar and Esteva treat Truman’s 1949 Point Four speech as a turning point?", options:[
-      {t:"It framed much of the world as “underdeveloped”", ok:true, why:"Right: defined by what it lacked, with development as a program run by outside experts. Post-development writers date the development era from this framing, not from any change in people’s lives."},
-      {t:"It created the World Bank", why:"The World Bank was agreed at Bretton Woods in 1944."},
-      {t:"It announced the end of colonial empires", why:"Decolonization was a separate, longer process driven largely by independence movements."},
-      {t:"It introduced the Human Development Index to the UN", why:"The HDI dates from 1990."}
+      {t:"It framed much of the world as “underdeveloped”", ok:true, why:"The speech defined much of the world by what it lacked, and it made development a program run by outside experts. Post-development writers date the development era from this framing, not from any change in people’s lives."},
+      {t:"It created the World Bank", why:"The World Bank is older than the speech. It was agreed at Bretton Woods in 1944."},
+      {t:"It announced the end of colonial empires", why:"Decolonization was a separate and longer process, and independence movements were its main driving force."},
+      {t:"It introduced the Human Development Index to the UN", why:"The HDI came much later, in 1990."}
     ]},
     {id:"e4u16-l2-x2", type:"sort", q:"Which theory would make each claim?", buckets:["Modernization","Structuralism or dependency","Post-development"], items:[
-      {t:"Poor countries need higher savings, new technology and modern values to reach take-off.", b:0, why:"Rostow’s internal obstacles and stages."},
-      {t:"Falling commodity prices relative to manufactures drain gains from exporters of raw materials.", b:1, why:"The Prebisch–Singer hypothesis."},
-      {t:"Underdevelopment was produced by the same world capitalism that developed the core.", b:1, why:"Frank’s “development of underdevelopment”."},
-      {t:"“Development” is a discourse that defines people by lack and hands their lives to experts.", b:2, why:"Escobar’s argument in *Encountering Development*."},
-      {t:"Mass literacy, urbanization and media turn traditional societies into modern ones.", b:0, why:"Sociological modernization theory, for example Lerner (1958)."},
-      {t:"Alternatives to development can be found in social movements and ideas such as buen vivir.", b:2, why:"Post-development looks for alternatives to development, not alternative development."}
+      {t:"Poor countries need higher savings, new technology and modern values to reach take-off.", b:0, why:"Rostow explained poverty by obstacles inside a country, which it overcomes as it moves through the stages."},
+      {t:"Falling commodity prices relative to manufactures drain gains from exporters of raw materials.", b:1, why:"This is the Prebisch–Singer hypothesis, a central idea of structuralism."},
+      {t:"Underdevelopment was produced by the same world capitalism that developed the core.", b:1, why:"Frank called this “the development of underdevelopment”."},
+      {t:"“Development” is a discourse that defines people by lack and hands their lives to experts.", b:2, why:"Escobar makes this argument in *Encountering Development*."},
+      {t:"Mass literacy, urbanization and media turn traditional societies into modern ones.", b:0, why:"Sociologists of modernization such as Lerner (1958) argued this."},
+      {t:"Alternatives to development can be found in social movements and ideas such as buen vivir.", b:2, why:"Post-development writers don’t want a better version of development. They look for something to replace it."}
     ]},
-    {id:"e4u16-l2-x3", type:"number", q:"A country exports cocoa to buy trucks. At first a truck costs $40,000 and a tonne of cocoa sells for $2,000. Later the truck costs $45,000 and cocoa $1,500 a tonne. How many tonnes of cocoa does one truck cost now? (Practice figures.)", answer:30, tol:0.1, unit:"tonnes", why:"$45,000 ÷ $1,500 = **30 tonnes**, up from $40,000 ÷ $2,000 = 20 tonnes. The terms of trade have moved against the cocoa exporter: each tonne buys less machinery, the Prebisch–Singer worry.", wrongs:[
-      {v:20, tol:0.1, why:"That is the original price in tonnes. Use the new prices."},
-      {v:22.5, tol:0.1, why:"That divides the new truck price by the old cocoa price ($45,000 ÷ $2,000). Both prices changed."},
-      {v:26.7, tol:0.1, why:"That divides the old truck price by the new cocoa price ($40,000 ÷ $1,500). Use the new truck price too."}
+    {id:"e4u16-l2-x3", type:"number", q:"A country exports cocoa to buy trucks. At first a truck costs $40,000 and a tonne of cocoa sells for $2,000. Later the truck costs $45,000 and cocoa $1,500 a tonne. How many tonnes of cocoa does one truck cost now? (Practice figures.)", answer:30, tol:0.1, unit:"tonnes", why:"$45,000 ÷ $1,500 = **30 tonnes**, up from $40,000 ÷ $2,000 = 20 tonnes. The terms of trade have moved against the cocoa exporter, because each tonne now buys less machinery. Prebisch and Singer worried about this kind of change.", wrongs:[
+      {v:20, tol:0.1, why:"A truck cost 20 tonnes at the original prices. Use the new prices."},
+      {v:22.5, tol:0.1, why:"You divided the new truck price by the old cocoa price ($45,000 ÷ $2,000). Both prices changed, so use both new ones."},
+      {v:26.7, tol:0.1, why:"You divided the old truck price by the new cocoa price ($40,000 ÷ $1,500). Use the new truck price too."}
     ], hint2:"Divide the new truck price by the new cocoa price."},
     {id:"e4u16-l2-x4", type:"match", q:"Match each author to the argument.", pairs:[
-      ["Raúl Prebisch","The world economy has a center and a periphery, and the periphery’s terms of trade tend to decline","ECLA, 1949–50."],
-      ["Andre Gunder Frank","Underdevelopment is produced by a chain of metropolis–satellite exploitation","“The Development of Underdevelopment” (1966)."],
-      ["Cardoso and Faletto","Industrial growth can happen inside dependency, shaped by alliances of state, local and foreign capital","*Dependency and Development in Latin America* (1969)."],
-      ["Walt Rostow","Societies pass through five stages, with a decisive take-off","*The Stages of Economic Growth* (1960)."],
-      ["James Ferguson","A failing project can still expand state power while presenting politics as technical problems","*The Anti-Politics Machine* (1990), on Lesotho."]
+      ["Raúl Prebisch","The world economy has a center and a periphery, and the periphery’s terms of trade tend to decline","Prebisch made this argument at ECLA in 1949–50."],
+      ["Andre Gunder Frank","Underdevelopment is produced by a chain of metropolis–satellite exploitation","Frank wrote this in his essay “The Development of Underdevelopment” (1966)."],
+      ["Cardoso and Faletto","Industrial growth can happen inside dependency, shaped by alliances of state, local and foreign capital","They argued this in *Dependency and Development in Latin America* (1969)."],
+      ["Walt Rostow","Societies pass through five stages, with a decisive take-off","Rostow set out the five stages in *The Stages of Economic Growth* (1960)."],
+      ["James Ferguson","A failing project can still expand state power while presenting politics as technical problems","Ferguson studied a project in Lesotho for his book *The Anti-Politics Machine* (1990)."]
     ]},
     {id:"e4u16-l2-x5", type:"mcq", q:"Cardoso and Faletto’s “dependent development” differs from Frank’s version of dependency mainly because it…", options:[
-      {t:"accepts that dependent countries can industrialize", ok:true, why:"Right, and it stresses local class alliances and the state. They rejected the idea that dependency simply blocks growth, and looked at how internal coalitions shape it."},
-      {t:"denies that the world economy has a core and a periphery", why:"They kept the structural picture; they changed what it predicts."},
-      {t:"argues that free trade will make all countries converge", why:"That is closer to liberal economics than to any dependency writer."},
-      {t:"was written by Wallerstein", why:"Wallerstein developed world-systems theory from 1974."}
+      {t:"accepts that dependent countries can industrialize", ok:true, why:"Cardoso and Faletto rejected the idea that dependency always blocks growth. They looked at how the state and alliances between local classes shape it."},
+      {t:"denies that the world economy has a core and a periphery", why:"Cardoso and Faletto still saw a core and a periphery. They disagreed with Frank about what follows from that structure."},
+      {t:"argues that free trade will make all countries converge", why:"A liberal economist might say this, but none of the dependency writers would."},
+      {t:"was written by Wallerstein", why:"Wallerstein is known for world-systems theory, which he developed from 1974."}
     ]},
     {id:"e4u16-l2-x6", type:"spot", q:"A student’s essay summarizes the theories. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Rostow subtitled his book “A Non-Communist Manifesto”, signaling its Cold War purpose.", flag:false, why:"Correct."},
+      {t:"Rostow subtitled his book “A Non-Communist Manifesto”, signaling its Cold War purpose.", flag:false, why:"Rostow’s subtitle really was “A Non-Communist Manifesto”, and he wrote the book during the Cold War."},
       " ",
-      {t:"Dependency theory was founded by Immanuel Wallerstein in the 1980s.", flag:true, why:"Wrong. Dependency grew from Latin American structuralism in the 1950s–60s (Prebisch, Frank, Cardoso and Faletto); Wallerstein’s world-systems theory came from 1974."},
+      {t:"Dependency theory was founded by Immanuel Wallerstein in the 1980s.", flag:true, why:"Dependency theory grew out of Latin American structuralism in the 1950s–60s, with Prebisch, Frank, Cardoso and Faletto. Wallerstein’s world-systems theory came later, from 1974."},
       " ",
-      {t:"The Prebisch–Singer hypothesis predicts that raw-material prices tend to fall relative to manufactures.", flag:false, why:"Correct."},
+      {t:"The Prebisch–Singer hypothesis predicts that raw-material prices tend to fall relative to manufactures.", flag:false, why:"The student describes the hypothesis correctly. Raw-material exporters lose out because their goods buy fewer and fewer manufactures."},
       " ",
-      {t:"Post-development scholars argue that poor countries should simply copy Western growth more quickly.", flag:true, why:"Wrong. Post-development questions the whole idea of catching up and looks for alternatives to development."},
+      {t:"Post-development scholars argue that poor countries should simply copy Western growth more quickly.", flag:true, why:"Post-development scholars question the whole idea of catching up, and they look for alternatives to development."},
       " ",
-      {t:"Critics of post-development say it romanticizes the local and offers little to people who want health care and schooling.", flag:false, why:"Correct: the critique made by Kiely (1999) and Nederveen Pieterse (2000)."}
+      {t:"Critics of post-development say it romanticizes the local and offers little to people who want health care and schooling.", flag:false, why:"Kiely (1999) and Nederveen Pieterse (2000) both made this criticism."}
     ]},
     {id:"e4u16-l2-x7", type:"mcq", q:"Which fact fits least well with the strong form of dependency theory?", options:[
-      {t:"South Korea and Taiwan industrialized rapidly while closely tied to the US and Japanese economies", ok:true, why:"Right. Strong dependency predicted that close ties to the core would block development; East Asia grew through them (though with heavy state guidance)."},
-      {t:"Many Latin American countries exported raw materials in the 1950s", why:"That is consistent with the theory’s starting point."},
-      {t:"Commodity prices have fluctuated with booms and busts", why:"Booms complicate the trend but don’t refute the structural argument."},
-      {t:"UNCTAD was created in 1964", why:"That was an institutional success for structuralist ideas, not a test of them."}
+      {t:"South Korea and Taiwan industrialized rapidly while closely tied to the US and Japanese economies", ok:true, why:"Strong dependency theory predicted that close ties to the core would block development. East Asia grew through these ties, though with heavy state guidance."},
+      {t:"Many Latin American countries exported raw materials in the 1950s", why:"Dependency theory starts from this situation, so the fact fits it well."},
+      {t:"Commodity prices have fluctuated with booms and busts", why:"Booms make the trend harder to see, but they don’t refute the structural argument."},
+      {t:"UNCTAD was created in 1964", why:"UNCTAD’s creation was a success for structuralist ideas, but it doesn’t test whether they’re true."}
     ]},
     {id:"e4u16-l2-x8", type:"explain", q:"Compare how modernization theory and dependency theory explain why a country stays poor. Then explain how East Asia’s growth has been used against the strong version of dependency theory.", size:"3–5 sentences", hint:"One theory looks for causes inside poor countries; the other looks at their place in the world economy.", model:"Modernization theory, as in Rostow, looks for obstacles inside poor countries, such as low investment or “traditional” values, and assumes every society can follow the first industrializers to take-off. Dependency theory looks at the world economy instead. Building on Prebisch and Singer’s claim that commodity prices tend to fall relative to manufactures, Frank argued that world capitalism produces underdevelopment in the periphery. Critics reply that East Asia’s export-led growth, and later China’s, fits badly with the strong claim that ties to the core block development. Cardoso and Faletto’s “dependent development” allows growth, but on terms shaped by outsiders.", points:["Says modernization theory finds the causes inside poor countries", "Says dependency theory finds them in the world economy (center and periphery)", "Mentions the Prebisch–Singer terms-of-trade argument or Frank", "Explains why East Asia’s export-led growth challenges the strong version", "Mentions Cardoso and Faletto’s dependent development as a subtler version"]}
    ],
@@ -365,58 +365,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u16-l3-x1", type:"match", q:"Match each scholar to the idea.", pairs:[
-      ["Alexander Gerschenkron","The more backward a country, the bigger the role of banks or the state in its industrial spurt","*Economic Backwardness in Historical Perspective* (1962)."],
-      ["Alice Amsden","Subsidies in exchange for performance standards, especially export targets","*Asia’s Next Giant* (1989), on South Korea."],
-      ["Robert Wade","A governed market, in which the state sometimes leads and sometimes follows","*Governing the Market* (1990), on Taiwan."],
-      ["Peter Evans","Embedded autonomy: a coherent bureaucracy with close ties to business","*Embedded Autonomy* (1995)."],
-      ["Doner, Ritchie and Slater","Developmental states emerge under systemic vulnerability","*International Organization* (2005)."]
+      ["Alexander Gerschenkron","The more backward a country, the bigger the role of banks or the state in its industrial spurt","Gerschenkron argued this in *Economic Backwardness in Historical Perspective* (1962)."],
+      ["Alice Amsden","Subsidies in exchange for performance standards, especially export targets","Amsden described this exchange in *Asia’s Next Giant* (1989), her book on South Korea."],
+      ["Robert Wade","A governed market, in which the state sometimes leads and sometimes follows","Wade’s book on Taiwan is called *Governing the Market* (1990)."],
+      ["Peter Evans","Embedded autonomy: a coherent bureaucracy with close ties to business","Evans named his 1995 book after the idea: *Embedded Autonomy*."],
+      ["Doner, Ritchie and Slater","Developmental states emerge under systemic vulnerability","The three authors published this argument in the journal *International Organization* in 2005."]
     ]},
     {id:"e4u16-l3-x2", type:"mcq", q:"In Evans’s terms, a government whose officials are appointed through patronage and which extracts wealth from society while providing little in return is…", options:[
-      {t:"a predatory state", ok:true, why:"Right. Evans’s example was Mobutu’s Zaire."},
-      {t:"a developmental state", why:"Developmental states have coherent, merit-based bureaucracies that pursue transformation."},
-      {t:"an intermediate state", why:"Intermediate states such as Brazil and India have pockets of competence mixed with patronage. They do sometimes help development."},
-      {t:"a governed market", why:"That is Wade’s description of how Taiwan’s state worked with markets, not a type of failed state."}
+      {t:"a predatory state", ok:true, why:"Evans’s example of a predatory state was Zaire under Mobutu."},
+      {t:"a developmental state", why:"Developmental states have coherent bureaucracies that hire on merit and work to transform the economy."},
+      {t:"an intermediate state", why:"Intermediate states such as Brazil and India have pockets of competence mixed with patronage, and they do sometimes help development."},
+      {t:"a governed market", why:"Wade used this term for the way Taiwan’s state worked with markets. It doesn’t describe a failed state."}
     ]},
     {id:"e4u16-l3-x3", type:"sort", q:"Which reading of East Asia’s growth does each piece of evidence support more?", buckets:["A strong state role","Market fundamentals"], items:[
-      {t:"Korean business groups lost cheap credit when they missed export targets.", b:0, why:"Discipline tied to subsidies is Amsden’s central evidence."},
-      {t:"Saving and investment rates were very high.", b:1, why:"High saving and investment are among the World Bank’s fundamentals."},
-      {t:"Taiwan used public enterprises to enter petrochemicals and steel.", b:0, why:"Wade’s state leading the market."},
-      {t:"Inflation and budget deficits were mostly kept low.", b:1, why:"Macroeconomic stability, a core fundamental in *The East Asian Miracle*."},
-      {t:"Schooling spread quickly, first at primary and then at secondary level.", b:1, why:"Broad-based education is one of the fundamentals in *The East Asian Miracle*."},
-      {t:"Planners chose target industries in successive five-year plans.", b:0, why:"Deliberate sectoral targeting is industrial policy."}
+      {t:"Korean business groups lost cheap credit when they missed export targets.", b:0, why:"The state gave cheap credit but took it away from firms that didn’t perform. This discipline is Amsden’s central evidence."},
+      {t:"Saving and investment rates were very high.", b:1, why:"The World Bank counts high saving and investment among the fundamentals."},
+      {t:"Taiwan used public enterprises to enter petrochemicals and steel.", b:0, why:"Here the state itself took the economy into new industries. Wade describes this as the state leading the market."},
+      {t:"Inflation and budget deficits were mostly kept low.", b:1, why:"Low inflation and small deficits keep the economy stable, which is a core fundamental in *The East Asian Miracle*."},
+      {t:"Schooling spread quickly, first at primary and then at secondary level.", b:1, why:"*The East Asian Miracle* lists broad-based education as one of the fundamentals."},
+      {t:"Planners chose target industries in successive five-year plans.", b:0, why:"When planners choose which industries to support, they’re using industrial policy."}
     ]},
     {id:"e4u16-l3-x4", type:"mcq", q:"According to Doner, Ritchie and Slater, why did South Korea and Taiwan build stronger developmental institutions than Thailand or the Philippines?", options:[
-      {t:"Their leaders faced unrest, external threats and scarce resources at once", ok:true, why:"Right: the threat of mass unrest, serious external security threats and tight resource constraints. Systemic vulnerability gave elites strong reasons to build capable institutions that delivered broad growth."},
-      {t:"Their cultures valued hard work more", why:"The article explains the difference through political conditions, not cultural traits. It does this on purpose."},
-      {t:"They followed the Washington Consensus more closely than their neighbors", why:"The Washington Consensus came much later (1989) and these states were interventionist."},
-      {t:"They had larger natural resource exports", why:"The opposite: scarce resources were one of the pressures."}
+      {t:"Their leaders faced unrest, external threats and scarce resources at once", ok:true, why:"The leaders faced the threat of mass unrest, serious external security threats and tight resource constraints. This systemic vulnerability gave elites strong reasons to build capable institutions that delivered broad growth."},
+      {t:"Their cultures valued hard work more", why:"The authors deliberately explain the difference through political conditions and not through cultural traits."},
+      {t:"They followed the Washington Consensus more closely than their neighbors", why:"The Washington Consensus came much later (1989), and these states intervened a lot in their economies."},
+      {t:"They had larger natural resource exports", why:"South Korea and Taiwan had few natural resources, and this was one of the pressures on their leaders."}
     ]},
     {id:"e4u16-l3-x5", type:"sort", q:"Was each policy on Williamson’s original 1989–90 list?", buckets:["On the list","Not on the list"], items:[
-      {t:"Fiscal discipline", b:0, why:"Item 1."},
-      {t:"Competitive exchange rates", b:0, why:"Item 5."},
-      {t:"Full, rapid opening to short-term capital flows", b:1, why:"Williamson listed openness to foreign direct investment only. Later he stressed that capital account liberalization was not part of his list."},
-      {t:"Secure property rights", b:0, why:"Item 10."},
-      {t:"Targeted subsidies for chosen industries", b:1, why:"Industrial policy was not on the list; deregulation and trade liberalization were."},
-      {t:"Redirecting public spending toward health, education and infrastructure", b:0, why:"Item 2, often forgotten by critics and supporters alike."}
+      {t:"Fiscal discipline", b:0, why:"Fiscal discipline is item 1 on Williamson’s list."},
+      {t:"Competitive exchange rates", b:0, why:"Competitive exchange rates are item 5 on the list."},
+      {t:"Full, rapid opening to short-term capital flows", b:1, why:"Williamson listed only openness to foreign direct investment. He later stressed that capital account liberalization was not part of his list."},
+      {t:"Secure property rights", b:0, why:"Secure property rights are item 10, the last on the list."},
+      {t:"Targeted subsidies for chosen industries", b:1, why:"Williamson’s list included deregulation and trade liberalization, but no industrial policy."},
+      {t:"Redirecting public spending toward health, education and infrastructure", b:0, why:"This is item 2 on the list. Both critics and supporters often forget it."}
     ]},
     {id:"e4u16-l3-x6", type:"order", q:"Put these events in the states-versus-markets debate in order.", items:[
-      {t:"Williamson names the Washington Consensus", why:"1989 conference paper, published 1990."},
-      {t:"The World Bank publishes *The East Asian Miracle*", why:"1993."},
-      {t:"The Asian financial crisis begins in Thailand", why:"July 1997."},
-      {t:"Ramo describes a “Beijing Consensus”", why:"2004."},
-      {t:"The Growth Commission publishes *The Growth Report*", why:"2008."},
-      {t:"The World Bank’s World Development Report focuses on the middle-income trap", why:"2024."}
+      {t:"Williamson names the Washington Consensus", why:"Williamson used the name in a 1989 conference paper, which was published in 1990."},
+      {t:"The World Bank publishes *The East Asian Miracle*", why:"The World Bank published this study in 1993."},
+      {t:"The Asian financial crisis begins in Thailand", why:"The crisis began in July 1997."},
+      {t:"Ramo describes a “Beijing Consensus”", why:"Ramo wrote about the “Beijing Consensus” in 2004."},
+      {t:"The Growth Commission publishes *The Growth Report*", why:"*The Growth Report* came out in 2008."},
+      {t:"The World Bank’s World Development Report focuses on the middle-income trap", why:"The report on the middle-income trap is from 2024."}
     ]},
     {id:"e4u16-l3-x7", type:"spot", q:"An op-ed draws lessons from East Asia. Tap each sentence that is **wrong or unsupported**.", ask:"wrong or unsupported", parts:[
-      {t:"East Asia proves that free markets alone, with no state guidance, produce miracles.", flag:true, why:"Unsupported. Even the World Bank’s market-friendly account acknowledged selective interventions. Amsden and Wade documented extensive state guidance."},
+      {t:"East Asia proves that free markets alone, with no state guidance, produce miracles.", flag:true, why:"The evidence doesn’t support this claim. Even the World Bank’s market-friendly account acknowledged selective interventions, and Amsden and Wade documented extensive state guidance."},
       " ",
-      {t:"Most of the high-performing economies kept inflation and deficits under control.", flag:false, why:"Broadly accepted by all sides."},
+      {t:"Most of the high-performing economies kept inflation and deficits under control.", flag:false, why:"All sides of the debate broadly accept this."},
       " ",
-      {t:"The Washington Consensus told governments to cut all spending on health and education.", flag:true, why:"Wrong. Williamson’s list called for reordering spending toward health, education and infrastructure, though adjustment programs in practice sometimes cut them."},
+      {t:"The Washington Consensus told governments to cut all spending on health and education.", flag:true, why:"Williamson’s list called for moving public spending toward health, education and infrastructure. In practice, though, adjustment programs sometimes cut it."},
       " ",
-      {t:"Scholars disagree about whether the developmental state can be copied today.", flag:false, why:"Correct: one of the live questions."},
+      {t:"Scholars disagree about whether the developmental state can be copied today.", flag:false, why:"Scholars are still debating this question."},
       " ",
-      {t:"Because Korea grew under authoritarian rule, dictatorship causes growth.", flag:true, why:"Unsupported. Many authoritarian states stagnated; one case can’t establish a general causal claim."}
+      {t:"Because Korea grew under authoritarian rule, dictatorship causes growth.", flag:true, why:"One case can’t establish a general causal claim, and many authoritarian states stagnated."}
     ]},
     {id:"e4u16-l3-x8", type:"explain", q:"Critics found that protection often bred complacent, uncompetitive firms in some import-substituting economies. According to Amsden and other developmental-state scholars, South Korea’s cheap credit and protection did not have that effect. Explain why.", size:"3–5 sentences", hint:"Support came with conditions. What did firms have to give in return?", model:"Amsden argued that Korea’s state deliberately “got prices wrong”: it gave chosen industries cheap credit and protection so that new industries were profitable while firms learned borrowed technology. But the support came with conditions. The big business groups had to meet performance standards, above all export targets, and firms that missed them could lose credit. Amsden called this two-way exchange reciprocity, and exporting also forced firms to compete in world markets. That discipline, she, Wade and Evans argue, is why protection did not breed complacency. The World Bank’s 1993 report accepted that some interventions worked, but said the conditions were hard to copy.", points:["Explains “getting prices wrong”: cheap credit and protection for chosen industries", "Says support came with performance standards, especially export targets", "Says firms that missed targets could lose credit (discipline or reciprocity)", "Attributes the argument to Amsden or other developmental-state scholars", "Notes a different reading, such as the World Bank’s view that the conditions were hard to copy"]}
    ],
@@ -518,53 +518,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u16-l4-x1", type:"spot", q:"A blog post comments on the 2025 aid figures. Tap each sentence that is **wrong or unsupported**.", ask:"wrong or unsupported", parts:[
-      {t:"The OECD’s preliminary data show DAC aid fell by about 23% in 2025.", flag:false, why:"Correct: 23.1%, to US$174.3 billion."},
+      {t:"The OECD’s preliminary data show DAC aid fell by about 23% in 2025.", flag:false, why:"The OECD’s figure is a fall of 23.1%, to US$174.3 billion."},
       " ",
-      {t:"Aid fell because extreme poverty had ended.", flag:true, why:"Wrong. About one person in ten was still in extreme poverty in 2024; the fall reflects donors’ budget and policy decisions, above all in the United States."},
+      {t:"Aid fell because extreme poverty had ended.", flag:true, why:"About one person in ten was still in extreme poverty in 2024. Aid fell because of donors’ budget and policy decisions, above all in the United States."},
       " ",
-      {t:"The OECD says the United States accounted for about three-quarters of the decline.", flag:false, why:"Correct."},
+      {t:"The OECD says the United States accounted for about three-quarters of the decline.", flag:false, why:"The blog post reports the OECD’s statement accurately."},
       " ",
-      {t:"Research has proved that all aid is wasted, so the cuts will make no difference.", flag:true, why:"Unsupported. The evidence is mixed at the macro level and strongly positive for some specific programs, such as vaccination."},
+      {t:"Research has proved that all aid is wasted, so the cuts will make no difference.", flag:true, why:"Research hasn’t proved this. The evidence is mixed at the macro level and strongly positive for some specific programs, such as vaccination."},
       " ",
-      {t:"Germany became the largest DAC provider for the first time.", flag:false, why:"Correct, with US$29.1 billion."}
+      {t:"Germany became the largest DAC provider for the first time.", flag:false, why:"Germany provided US$29.1 billion."}
     ]},
     {id:"e4u16-l4-x2", type:"match", q:"Match each author to the argument.", pairs:[
-      ["Jeffrey Sachs","The poorest are in a poverty trap that a coordinated big push of aid can break","*The End of Poverty* (2005)."],
-      ["William Easterly","Searchers who get feedback from the people served beat planners with grand goals","*The White Man’s Burden* (2006)."],
-      ["Dambisa Moyo","Open-ended aid to African governments breeds dependency and should be phased out","*Dead Aid* (2009)."],
-      ["Banerjee and Duflo","Test specific interventions, one at a time, with field experiments","*Poor Economics* (2011)."],
-      ["Deaton and Cartwright","Randomized trials are not automatically the gold standard; results may not travel","Their 2018 article."]
+      ["Jeffrey Sachs","The poorest are in a poverty trap that a coordinated big push of aid can break","Sachs made this case in *The End of Poverty* (2005)."],
+      ["William Easterly","Searchers who get feedback from the people served beat planners with grand goals","Easterly compared planners and searchers in *The White Man’s Burden* (2006)."],
+      ["Dambisa Moyo","Open-ended aid to African governments breeds dependency and should be phased out","Moyo argued this in *Dead Aid* (2009)."],
+      ["Banerjee and Duflo","Test specific interventions, one at a time, with field experiments","Banerjee and Duflo explained their approach in *Poor Economics* (2011)."],
+      ["Deaton and Cartwright","Randomized trials are not automatically the gold standard; results may not travel","Deaton and Cartwright made this argument in a 2018 article."]
     ]},
     {id:"e4u16-l4-x3", type:"mcq", q:"A donor funds a national health plan, sends one joint mission with other donors a year, and channels money through the recipient’s own budget. Which Paris principles does this mostly illustrate?", options:[
-      {t:"Ownership, alignment and harmonization", ok:true, why:"Right. The plan is the recipient’s (ownership), the donor uses its systems (alignment) and coordinates with others (harmonization)."},
-      {t:"Tied aid, spent through the donor’s firms", why:"Tied aid requires buying from the donor’s firms, the opposite of using country systems."},
-      {t:"A big push through large-scale funding", why:"The big push is Sachs’s argument about scale, not about delivery."},
-      {t:"Conditionality", why:"Conditionality attaches policy demands; the scenario is about who leads and how aid is channeled."}
+      {t:"Ownership, alignment and harmonization", ok:true, why:"The plan belongs to the recipient (ownership). The donor uses the recipient’s systems (alignment) and coordinates with other donors (harmonization)."},
+      {t:"Tied aid, spent through the donor’s firms", why:"With tied aid, the recipient has to buy from the donor’s firms. This donor uses the country’s own systems instead."},
+      {t:"A big push through large-scale funding", why:"Sachs’s big push is about how much aid to give. The question is about how the aid is delivered."},
+      {t:"Conditionality", why:"Conditionality means that a donor attaches policy demands to its aid. The example is about who leads and how the aid is channeled."}
     ]},
-    {id:"e4u16-l4-x4", type:"number", q:"Practice figures: in a school trial, children in randomly chosen treatment schools attended 82% of school days and children in control schools 76%. What is the estimated effect of the program on attendance, in percentage points?", answer:6, tol:0.1, unit:"percentage points", why:"82 − 76 = **6 percentage points**. Because schools were assigned by lottery, the groups differ only by chance, so the difference estimates the program’s effect in this setting.", wrongs:[
-      {v:7.9, tol:0.1, why:"That is the relative increase (6 ÷ 76 = 7.9%), not the difference in percentage points."},
-      {v:82, tol:0.1, why:"That is the treatment group’s attendance, not the effect. You need the comparison with the control group."},
-      {v:158, tol:0.1, why:"That adds the two groups. The effect is the difference."}
+    {id:"e4u16-l4-x4", type:"number", q:"Practice figures: in a school trial, children in randomly chosen treatment schools attended 82% of school days and children in control schools 76%. What is the estimated effect of the program on attendance, in percentage points?", answer:6, tol:0.1, unit:"percentage points", why:"82 − 76 = **6 percentage points**. The schools were assigned by lottery, so the groups differ only by chance. The difference between them estimates the program’s effect in this setting.", wrongs:[
+      {v:7.9, tol:0.1, why:"You found the relative increase (6 ÷ 76 = 7.9%). The question asks for the difference in percentage points."},
+      {v:82, tol:0.1, why:"82% is the attendance in the treatment group. To find the effect, compare it with the control group."},
+      {v:158, tol:0.1, why:"You added the two groups. The effect is the difference between them."}
     ], hint2:"Subtract the control group’s rate from the treatment group’s rate."},
     {id:"e4u16-l4-x5", type:"mcq", q:"Suppose a tutoring program run by an NGO raised test scores in a randomized trial in one region. A ministry wants to roll it out nationally with its own staff. Which concern from the RCT critics matters most?", options:[
-      {t:"External validity: the result may not hold when a different organization runs it at scale in other places", ok:true, why:"Right. In one Kenyan study, contract teachers raised scores under an NGO but not under the government."},
-      {t:"Internal validity: random assignment means the trial’s own result can’t be trusted", why:"Randomization is what makes the trial’s internal comparison credible. The worry is about transferring the result elsewhere."},
-      {t:"The program can’t have worked because aid never works", why:"The trial showed an effect; the question is whether it travels."},
-      {t:"Trials only measure growth, not test scores", why:"Trials measure specific outcomes such as test scores; it is growth they can’t easily study."}
+      {t:"External validity: the result may not hold when a different organization runs it at scale in other places", ok:true, why:"A result from one setting may not carry over to another. In one Kenyan study, contract teachers raised scores under an NGO but not under the government."},
+      {t:"Internal validity: random assignment means the trial’s own result can’t be trusted", why:"Random assignment is what makes the trial’s own comparison credible. The critics worry about using the result somewhere else."},
+      {t:"The program can’t have worked because aid never works", why:"The trial did show an effect. The open question is whether the program would also work elsewhere."},
+      {t:"Trials only measure growth, not test scores", why:"Trials are good at measuring specific outcomes such as test scores. Growth is much harder to study with them."}
     ]},
     {id:"e4u16-l4-x6", type:"sort", q:"Is each claim about non-DAC providers, such as China or Gulf funds, more often made by **supporters** or by **critics**?", buckets:["Supporters often say","Critics often say"], items:[
-      {t:"They build roads, ports and power plants quickly.", b:0, why:"Speed and infrastructure are the most common praise from recipient governments."},
-      {t:"They publish less information about loan terms.", b:1, why:"Transparency is a frequent criticism, which AidData’s work tries to address."},
-      {t:"They attach fewer policy conditions and respect sovereignty.", b:0, why:"Non-interference is a central theme of South–South cooperation."},
-      {t:"Projects are often tied to the provider’s own firms.", b:1, why:"A common criticism, though researchers note DAC donors also tie aid."},
-      {t:"They treat recipients as equal partners with shared experience of development.", b:0, why:"The language of partnership is central to South–South cooperation."},
-      {t:"They pay less attention to environmental and social safeguards.", b:1, why:"A criticism made by some civil society groups and DAC donors."}
+      {t:"They build roads, ports and power plants quickly.", b:0, why:"Recipient governments praise the speed and the infrastructure most often."},
+      {t:"They publish less information about loan terms.", b:1, why:"Critics often complain about a lack of transparency. AidData’s work tries to fill this gap."},
+      {t:"They attach fewer policy conditions and respect sovereignty.", b:0, why:"Supporters stress non-interference, which is a central theme of South–South cooperation."},
+      {t:"Projects are often tied to the provider’s own firms.", b:1, why:"Critics say this often, though researchers note that DAC donors also tie aid."},
+      {t:"They treat recipients as equal partners with shared experience of development.", b:0, why:"Supporters of South–South cooperation like to speak of partnership between equals."},
+      {t:"They pay less attention to environmental and social safeguards.", b:1, why:"Some civil society groups and DAC donors make this criticism."}
     ]},
     {id:"e4u16-l4-x7", type:"mcq", q:"What did the Busan Partnership (2011) do that earlier aid effectiveness agreements had not?", options:[
-      {t:"It brought in South–South providers, on a voluntary basis", ok:true, why:"Right. Busan’s outcome document is a reference for South–South partners on a voluntary basis, and it led to the Global Partnership for Effective Development Co-operation."},
-      {t:"It created the 0.7% target", why:"The 0.7% target dates from a UN General Assembly resolution of 1970."},
-      {t:"It abolished tied aid worldwide", why:"No agreement abolished tied aid; the DAC has recommendations to untie parts of it."},
-      {t:"It set up the OECD’s Development Assistance Committee (DAC)", why:"The DAC dates from the early 1960s."}
+      {t:"It brought in South–South providers, on a voluntary basis", ok:true, why:"Busan’s outcome document is a reference for South–South partners on a voluntary basis. It led to the Global Partnership for Effective Development Co-operation."},
+      {t:"It created the 0.7% target", why:"The 0.7% target is much older. It comes from a UN General Assembly resolution of 1970."},
+      {t:"It abolished tied aid worldwide", why:"No agreement has abolished tied aid. The DAC only recommends untying parts of it."},
+      {t:"It set up the OECD’s Development Assistance Committee (DAC)", why:"The DAC already existed by then. It dates from the early 1960s."}
     ]},
     {id:"e4u16-l4-x8", type:"explain", q:"A politician says: “Research proves that aid doesn’t work.” Explain why scholars call “Does aid work?” too big a question, using the Burnside and Dollar debate and the randomized trials as examples.", size:"3–5 sentences", hint:"Which aid, for what goal, delivered how, compared with what?", model:"Scholars say the question should be split: which aid, for what goal, delivered how, and compared with what? Cross-country studies show why. Burnside and Dollar (2000) found that aid raised growth where policies were good, but when Easterly, Levine and Roodman (2004) added data, the result disappeared, and later studies still disagree about the average effect. Most agree that growth is the wrong yardstick for aid aimed at health or schooling. Randomized trials ask smaller questions, and some specific programs, such as bed nets or remedial teaching, worked in the settings tested. So the evidence is mixed, not proof either way.", points:["Splits the question: which aid, for what goal, delivered how, compared with what", "Describes the Burnside and Dollar finding and how it disappeared with more data", "Says growth is the wrong yardstick for health or schooling aid", "Gives an example of a specific program that trials found worked", "Concludes that the evidence is mixed rather than proving either side"]}
    ],
@@ -652,53 +652,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u16-l5-x1", type:"sort", q:"Which family of explanation does each claim belong to?", buckets:["Institutions","Geography","Culture"], items:[
-      {t:"Secure property rights and limits on rulers encourage people to invest.", b:0, why:"The core institutional mechanism."},
-      {t:"Malaria and tropical diseases reduce productivity and life spans.", b:1, why:"Sachs’s geography argument (though disease also affected colonial institutions)."},
-      {t:"Higher levels of trust make trade and cooperation cheaper.", b:2, why:"A cultural trait, measured as a changeable norm."},
-      {t:"Landlocked countries pay more to reach world markets.", b:1, why:"Location and transport costs are geographical."},
-      {t:"Elites who control both politics and the economy block new competitors.", b:0, why:"Extractive institutions in Acemoglu and Robinson’s sense."},
-      {t:"Religious ideas shape attitudes to work and saving.", b:2, why:"Weber’s classic cultural argument."}
+      {t:"Secure property rights and limits on rulers encourage people to invest.", b:0, why:"Institutions work this way: people invest when their property is safe and rulers can’t just take it."},
+      {t:"Malaria and tropical diseases reduce productivity and life spans.", b:1, why:"Sachs makes this geography argument, though disease also affected colonial institutions."},
+      {t:"Higher levels of trust make trade and cooperation cheaper.", b:2, why:"Trust is a cultural trait. Researchers can measure it, and it can change over time."},
+      {t:"Landlocked countries pay more to reach world markets.", b:1, why:"A country’s location and its transport costs are part of its geography."},
+      {t:"Elites who control both politics and the economy block new competitors.", b:0, why:"Acemoglu and Robinson call institutions like these extractive."},
+      {t:"Religious ideas shape attitudes to work and saving.", b:2, why:"Weber made the classic argument that culture works this way."}
     ]},
     {id:"e4u16-l5-x2", type:"order", q:"Put the links in Acemoglu, Johnson and Robinson’s colonial-origins chain in order.", items:[
-      {t:"Disease risk for European settlers", why:"The starting point, measured by settler mortality."},
-      {t:"Whether Europeans settled or set up extractive colonies", why:"High mortality discouraged settlement."},
-      {t:"Early institutions, with or without protections for most people", why:"Settlers built institutions that protected themselves; extractive colonies did not."},
-      {t:"Institutions today", why:"Early institutions persisted."},
-      {t:"Income per person today", why:"The outcome to be explained."}
+      {t:"Disease risk for European settlers", why:"The chain starts with disease risk, which the authors measured by settler mortality."},
+      {t:"Whether Europeans settled or set up extractive colonies", why:"Where many settlers died, fewer Europeans wanted to settle."},
+      {t:"Early institutions, with or without protections for most people", why:"Settlers built institutions that protected themselves. In extractive colonies, most people had no such protection."},
+      {t:"Institutions today", why:"The authors argue that the early institutions persisted until today."},
+      {t:"Income per person today", why:"Income today is the outcome that the authors want to explain."}
     ]},
     {id:"e4u16-l5-x3", type:"mcq", q:"Glaeser and co-authors (2004) accept that former settler colonies are richer today. What alternative explanation do they offer?", options:[
-      {t:"Settlers brought skills, and good institutions followed growth", ok:true, why:"Right: human capital (skills and schooling), with better institutions often following growth. If skills, not institutions, traveled with settlers, the settler-mortality evidence can’t separate the two."},
-      {t:"Settler colonies had better climates and soils for growing crops", why:"That is closer to the geography argument of Sachs."},
-      {t:"Settler mortality figures were invented", why:"Albouy questioned how the figures were assembled; Glaeser and co-authors made a different point."},
-      {t:"Culture determines everything", why:"Their argument is about human capital and the order of causation."}
+      {t:"Settlers brought skills, and good institutions followed growth", ok:true, why:"Glaeser and his co-authors point to human capital (skills and schooling), and say that better institutions often follow growth. If settlers brought skills and not institutions, the settler-mortality evidence can’t separate the two."},
+      {t:"Settler colonies had better climates and soils for growing crops", why:"Climate and soils belong to the geography argument, which is closer to Sachs."},
+      {t:"Settler mortality figures were invented", why:"Albouy questioned how the figures were put together. Glaeser and his co-authors made a different point."},
+      {t:"Culture determines everything", why:"Glaeser and his co-authors write about human capital and about which came first, not about culture."}
     ]},
     {id:"e4u16-l5-x4", type:"match", q:"On the stylized elephant curve for 1988–2008, match each point to the group it mainly represents.", pairs:[
-      ["The high point in the middle","The global middle, much of it in China and elsewhere in Asia","Large real gains for hundreds of millions of people."],
-      ["The dip near the 80th percentile","Many in rich countries’ lower middle class, plus some weak performers","Corlett (2016) stresses that this point mixes different countries."],
-      ["The rising trunk at the far right","The global top 1%","Strong relative gains and very large absolute gains."],
-      ["The far left","The world’s poorest","Gains there were smaller than in the middle, in percentage terms."]
+      ["The high point in the middle","The global middle, much of it in China and elsewhere in Asia","Hundreds of millions of people in this group had large real gains."],
+      ["The dip near the 80th percentile","Many in rich countries’ lower middle class, plus some weak performers","Corlett (2016) stresses that people from different kinds of countries are mixed together at this point."],
+      ["The rising trunk at the far right","The global top 1%","The top 1% had strong relative gains and very large absolute gains."],
+      ["The far left","The world’s poorest","In percentage terms, the poorest gained less than people in the middle."]
     ]},
     {id:"e4u16-l5-x5", type:"mcq", q:"In plain words, what does Piketty’s inequality r > g imply?", options:[
-      {t:"Inherited wealth tends to grow faster than incomes from work", ok:true, why:"Right. When the return on wealth exceeds the economy’s growth rate, inherited wealth tends to grow faster than incomes from work, so wealth concentrates. Piketty argues policy, such as progressive taxes on wealth, is needed to counter the tendency."},
-      {t:"Rich countries always grow faster than poor ones", why:"r > g compares the return on capital with growth inside an economy, not growth across countries."},
-      {t:"Interest rates should always be kept higher than the growth rate", why:"It is a description of a tendency, not a policy rule."},
-      {t:"Inequality between countries must rise", why:"His book focuses mainly on inequality within countries."}
+      {t:"Inherited wealth tends to grow faster than incomes from work", ok:true, why:"When the return on wealth is higher than the economy’s growth rate, inherited wealth tends to pull ahead of wages, so wealth concentrates. Piketty argues that policy, such as progressive taxes on wealth, is needed to counter this tendency."},
+      {t:"Rich countries always grow faster than poor ones", why:"Piketty compares the return on capital with growth inside one economy. He isn’t comparing the growth of different countries here."},
+      {t:"Interest rates should always be kept higher than the growth rate", why:"Piketty is describing a tendency. He isn’t recommending it as a policy."},
+      {t:"Inequality between countries must rise", why:"Piketty’s book focuses mainly on inequality within countries."}
     ]},
     {id:"e4u16-l5-x6", type:"spot", q:"A seminar paragraph argues about development. Tap each sentence that has a **flaw in its reasoning**.", ask:"a flaw in its reasoning", parts:[
-      {t:"Country A is poor because its people are naturally less hard-working.", flag:true, why:"A national-character claim with no evidence; it explains nothing that can be tested and repeats an old stereotype."},
+      {t:"Country A is poor because its people are naturally less hard-working.", flag:true, why:"This sentence makes a claim about national character without any evidence. It can’t be tested, and it repeats an old stereotype."},
       " ",
-      {t:"Countries with stronger property rights are richer, so property rights always cause growth.", flag:true, why:"Correlation read as causation. Richer countries may afford better institutions. This is the reverse causation problem that settler mortality was meant to solve."},
+      {t:"Countries with stronger property rights are richer, so property rights always cause growth.", flag:true, why:"The writer sees a correlation and calls it a cause. Richer countries may be able to afford better institutions, so the cause could run the other way. Settler mortality was meant to solve this problem of reverse causation."},
       " ",
-      {t:"To test the institutions argument, I compare it with geography and human-capital explanations.", flag:false, why:"Good practice: testing rivals."},
+      {t:"To test the institutions argument, I compare it with geography and human-capital explanations.", flag:false, why:"It’s good practice to test your argument against rival explanations."},
       " ",
-      {t:"I define development here as income per person, while noting that capabilities might give a different answer.", flag:false, why:"Good practice: define the outcome and its limits."},
+      {t:"I define development here as income per person, while noting that capabilities might give a different answer.", flag:false, why:"The writer defines the outcome and says what it leaves out, which is good practice."},
       " ",
-      {t:"Because Korea’s two halves differ, institutions explain the whole of every country’s income.", flag:true, why:"Over-generalization from one natural experiment. Korea is strong evidence for one case, not a universal law."}
+      {t:"Because Korea’s two halves differ, institutions explain the whole of every country’s income.", flag:true, why:"The writer generalizes too much from one natural experiment. Korea is strong evidence for one case, but it doesn’t give us a universal law."}
     ]},
-    {id:"e4u16-l5-x7", type:"number", q:"Using the rule of 70, roughly how many years does it take for income per person to double if it grows at 3.5% a year?", answer:20, tol:1, unit:"years", why:"70 ÷ 3.5 = **20 years** (the exact figure with compounding is about 20.1). Small differences in growth rates matter: at 7% a year, income doubles in about 10 years.", wrongs:[
-      {v:28.6, tol:0.6, why:"That is 100 ÷ 3.5, which ignores compounding (growth on growth). The rule of 70 accounts for it."},
-      {v:35, tol:1, why:"That is 70 ÷ 2, the doubling time at 2% a year. Divide by the growth rate given, 3.5."},
-      {v:245, tol:2, why:"That multiplies 70 by 3.5. Divide instead."}
+    {id:"e4u16-l5-x7", type:"number", q:"Using the rule of 70, roughly how many years does it take for income per person to double if it grows at 3.5% a year?", answer:20, tol:1, unit:"years", why:"70 ÷ 3.5 = **20 years** (the exact figure with compounding is about 20.1). Small differences in growth rates matter. At 7% a year, income doubles in about 10 years.", wrongs:[
+      {v:28.6, tol:0.6, why:"You divided 100 by 3.5, which ignores compounding (growth on growth). The rule of 70 takes it into account."},
+      {v:35, tol:1, why:"You divided 70 by 2, which gives the doubling time at 2% a year. Divide by the growth rate in the question, 3.5."},
+      {v:245, tol:2, why:"You multiplied 70 by 3.5. Divide instead."}
     ], hint2:"Divide 70 by the growth rate in percent."},
     {id:"e4u16-l5-x8", type:"explain", q:"Explain why Acemoglu, Johnson and Robinson used the death rates of early European settlers to study whether institutions cause prosperity. Then give one criticism of their argument, with its author.", size:"3–5 sentences", hint:"Start with the problem: institutions and income go together, but which causes which?", model:"Institutions and income go together, but that alone cannot show that institutions cause prosperity: rich countries might simply afford better institutions, which is reverse causation. So the authors needed something that shaped institutions but did not directly affect income today. They chose settler death rates. Where settlers died in large numbers, Europeans set up colonies to extract resources; where they survived, they built property rights and checks on power, and those institutions persisted. Critics disagree: Albouy argued that many mortality figures came from other places, Glaeser and co-authors that settlers also brought skills, and Sachs that geography affects income directly.", points:["Names the reverse-causation problem", "Explains why they needed something that shaped institutions but not income directly", "Describes the chain: settler deaths, type of colony, early institutions that persisted", "Gives one criticism and attributes it (Albouy, Glaeser or Sachs)"]}
    ],
@@ -735,64 +735,64 @@ ICA.addUnit({
   cpBank:[
    {id:"e4u16-cp01", lesson:"e4u16-l1", level:2, q:"Neither Ravi nor Esi eats today. Ravi is fasting for religious reasons and has food at home. Esi has no money for food. In Sen’s terms, what is the key difference?", options:[
      {t:"Their functionings differ: one eats and the other does not", why:"Today neither of them eats, so their functioning (what they actually do) is the same."},
-     {t:"Their capabilities differ: Ravi could eat if he chose, Esi could not", ok:true, why:"Yes. A capability is a real freedom. Ravi has the freedom to be well fed and uses his agency to fast; Esi lacks it."},
-     {t:"Their conversion factors are the same, so there is no difference", why:"The difference is not in conversion factors but in the real freedom each person has."},
-     {t:"There is no difference, because development is measured by what people actually do", why:"Sen’s point is the reverse: development is the expansion of capabilities, so the freedom to choose matters, not just the outcome."}]},
+     {t:"Their capabilities differ: Ravi could eat if he chose, Esi could not", ok:true, why:"A capability is a real freedom. Ravi has the freedom to be well fed and uses his agency to fast. Esi doesn’t have that freedom."},
+     {t:"Their conversion factors are the same, so there is no difference", why:"Conversion factors don’t explain the difference here. Look at the real freedom that each person has."},
+     {t:"There is no difference, because development is measured by what people actually do", why:"Sen says the reverse. For him, development is the expansion of capabilities, so the freedom to choose matters and not just the outcome."}]},
    {id:"e4u16-cp02", lesson:"e4u16-l1", level:2, q:"Imagine two countries. **A** scores 0.9 on health, 0.9 on education and 0.3 on income. **B** scores 0.7 on all three. Both have a simple average of 0.7. On today’s HDI method, which scores higher?", options:[
-     {t:"A, because its health and education scores are higher", why:"High scores in two dimensions cannot fully make up for a very low one under a geometric mean."},
+     {t:"A, because its health and education scores are higher", why:"With a geometric mean, high scores in two dimensions can’t fully make up for a very low one."},
      {t:"They tie, because the HDI uses a simple average", why:"Since 2010 the HDI has used a geometric mean, not a simple average."},
-     {t:"B, because a geometric mean penalizes one very low score", ok:true, why:"Right. A’s geometric mean is about 0.62, B’s is 0.7: the method stops a very low score in one dimension being fully offset by the others."},
-     {t:"A, because income is given double weight in the HDI formula", why:"Income is one of three dimensions and is not double-weighted; the HDI uses the logarithm of GNI per person."}]},
+     {t:"B, because a geometric mean penalizes one very low score", ok:true, why:"A’s geometric mean is about 0.62 and B’s is 0.7. With this method, the other scores can’t fully offset a very low score in one dimension."},
+     {t:"A, because income is given double weight in the HDI formula", why:"Income is one of three dimensions and doesn’t count double. The HDI uses the logarithm of GNI per person."}]},
    {id:"e4u16-cp03", lesson:"e4u16-l1", level:1, q:"Two students argue about whether trade made one country “develop”. One looks only at GDP per person; the other at schooling and life expectancy. What should they settle first?", options:[
-     {t:"Which grand theory of development is correct for every country", why:"Theories answer “what causes development?”, which they cannot test until they agree on what they are explaining."},
-     {t:"Which dataset has the most countries", why:"Data coverage matters, but it does not solve the real problem: they are measuring different things."},
-     {t:"Whether trade is good or bad in general", why:"That is a broader and more normative question; it skips over their hidden disagreement about the outcome."},
-     {t:"What they mean by development and how they will measure it", ok:true, why:"Yes. The lesson warns that many arguments about causes go wrong because people disagree, without noticing, about the definition and measure."}]},
+     {t:"Which grand theory of development is correct for every country", why:"Theories try to answer the question “what causes development?” The students can’t test any of them until they agree on what they’re explaining."},
+     {t:"Which dataset has the most countries", why:"Data coverage matters, but it doesn’t solve the real problem. The two students are measuring different things."},
+     {t:"Whether trade is good or bad in general", why:"This question is broader and more normative. It also skips over their hidden disagreement about the outcome."},
+     {t:"What they mean by development and how they will measure it", ok:true, why:"The lesson warns that many arguments about causes go wrong because people define and measure development differently and don’t notice it."}]},
    {id:"e4u16-cp04", lesson:"e4u16-l5", level:3, q:"A paper concludes that “institutions explain development”. Its only outcome variable is GDP per person in one year. Drawing on Lessons 1 and 5, what is the sharpest critique?", options:[
-     {t:"It defines development narrowly. Other outcomes, such as life expectancy, might differ", ok:true, why:"Right. Lesson 5 notes that “rich” usually means GDP per person, and Lesson 1 shows that any one measure leaves things out."},
-     {t:"GDP is never a useful measure, so the paper’s data and findings should be discarded", why:"Too strong. GDP answers a narrower question well; the point is that it is one measure among several."},
-     {t:"Institutions cannot be measured at all, so no cross-country study of them is ever possible", why:"Researchers do measure institutions, and the colonial-origins debate is about how well. The problem here is the outcome variable."},
-     {t:"It should have used the elephant curve of global income growth instead of GDP", why:"The elephant curve shows growth across the global income distribution. It is not an alternative outcome for a cross-country study."}]},
+     {t:"It defines development narrowly. Other outcomes, such as life expectancy, might differ", ok:true, why:"Lesson 5 notes that “rich” usually means GDP per person, and Lesson 1 shows that any single measure leaves things out."},
+     {t:"GDP is never a useful measure, so the paper’s data and findings should be discarded", why:"This goes too far. GDP answers a narrower question well, but it’s only one measure among several."},
+     {t:"Institutions cannot be measured at all, so no cross-country study of them is ever possible", why:"Researchers do measure institutions, and the colonial-origins debate is about how well they do it. The problem in this paper is the outcome variable."},
+     {t:"It should have used the elephant curve of global income growth instead of GDP", why:"The elephant curve shows growth across the global income distribution, so it can’t replace the outcome variable in a cross-country study."}]},
    {id:"e4u16-cp05", lesson:"e4u16-l2", level:2, q:"A government moves scattered farmers into planned grid villages so that it can deliver services and collect taxes more easily. It ignores local farming knowledge, and harvests fall. Which work analyzes this kind of scheme?", options:[
-     {t:"Rostow, *The Stages of Economic Growth*", why:"Rostow described stages toward take-off. He did not analyze why state plans fail when imposed on complex lives."},
-     {t:"Scott, *Seeing Like a State*", ok:true, why:"Yes. Scott argued that “high-modernist” schemes, such as Tanzania’s villagization, fail when states impose simplified plans."},
-     {t:"Prebisch, on the terms of trade", why:"Prebisch analyzed the falling prices of commodity exports relative to manufactures. He did not analyze resettlement schemes."},
-     {t:"Lewis, on the dual economy", why:"Lewis described labor moving from a traditional to a modern sector. He did not study failed state planning."}]},
+     {t:"Rostow, *The Stages of Economic Growth*", why:"Rostow described stages toward take-off. He didn’t analyze why state plans fail when they’re imposed on complex lives."},
+     {t:"Scott, *Seeing Like a State*", ok:true, why:"Scott argued that “high-modernist” schemes, such as Tanzania’s villagization, fail when states impose simplified plans."},
+     {t:"Prebisch, on the terms of trade", why:"Prebisch analyzed how the prices of commodity exports fall relative to manufactures. He didn’t analyze resettlement schemes."},
+     {t:"Lewis, on the dual economy", why:"Lewis described how labor moves from a traditional to a modern sector. He didn’t study failed state planning."}]},
    {id:"e4u16-cp06", lesson:"e4u16-l2", level:1, q:"An adviser says one clinic or one road fails on its own, so donors should fund health, farming, schools and roads together, at scale. Which idea is this, and where does it come from?", options:[
-     {t:"Searchers, Easterly’s idea of small, tested projects", why:"Easterly argued the opposite: small, specific steps with feedback, not a large coordinated plan."},
-     {t:"Getting prices wrong, Amsden’s idea about Korean industrial policy", why:"That describes cheap credit and protection for new industries in return for performance standards."},
-     {t:"The big push, from Rosenstein-Rodan, which Sachs applied to aid", ok:true, why:"Right. Rosenstein-Rodan (1943) argued for coordinated investment; Sachs’s *The End of Poverty* called for a big push of aid."},
-     {t:"Dependent development, from Cardoso and Faletto", why:"That is a version of dependency theory about growth on terms shaped by outsiders, not a plan for aid."}]},
+     {t:"Searchers, Easterly’s idea of small, tested projects", why:"Easterly argued the opposite. He wanted small, specific steps with feedback, not a large coordinated plan."},
+     {t:"Getting prices wrong, Amsden’s idea about Korean industrial policy", why:"Amsden used this phrase for cheap credit and protection that new industries got in return for meeting performance standards."},
+     {t:"The big push, from Rosenstein-Rodan, which Sachs applied to aid", ok:true, why:"Rosenstein-Rodan (1943) argued for coordinated investment. In *The End of Poverty*, Sachs called for a big push of aid."},
+     {t:"Dependent development, from Cardoso and Faletto", why:"Dependent development is a version of dependency theory. It’s about growth on terms shaped by outsiders, not about a plan for aid."}]},
    {id:"e4u16-cp07", lesson:"e4u16-l3", level:2, q:"Ji-woo argues that every country must follow the same stages of growth that Britain did. Which scholar’s work, from Lesson 3, most directly challenges this?", options:[
-     {t:"Williamson, because the Washington Consensus set one path for every country to follow", why:"Williamson listed policy reforms. He did not study whether industrialization follows one historical path."},
-     {t:"Gerschenkron: late developers industrialize differently, using banks or the state", ok:true, why:"Yes. Gerschenkron showed that the further behind a country is, the bigger the role of banks or the state. There is no single path, against Rostow."},
-     {t:"Krugman, because East Asian growth came mostly from more inputs", why:"Krugman’s argument is about the sources of East Asia’s growth, not about whether all countries follow Britain’s path."},
-     {t:"Piketty, because r > g means wealth concentrates", why:"Piketty is about inequality within countries, not about paths of industrialization."}]},
+     {t:"Williamson, because the Washington Consensus set one path for every country to follow", why:"Williamson listed policy reforms. He didn’t study whether industrialization follows one historical path."},
+     {t:"Gerschenkron: late developers industrialize differently, using banks or the state", ok:true, why:"Gerschenkron showed that the further behind a country is, the bigger the role of banks or the state. This contradicts Rostow, because it means there’s no single path."},
+     {t:"Krugman, because East Asian growth came mostly from more inputs", why:"Krugman wrote about the sources of East Asia’s growth. He didn’t ask whether all countries follow Britain’s path."},
+     {t:"Piketty, because r > g means wealth concentrates", why:"Piketty writes about inequality within countries, not about paths of industrialization."}]},
    {id:"e4u16-cp08", lesson:"e4u16-l3", level:2, q:"A ministry does not make chips itself. It offers shared laboratories, training and early loans so that new private chip firms can start. Which of Evans’s state roles is this?", options:[
-     {t:"Custodian", why:"A custodian regulates. This ministry is helping firms come into being, not just setting rules."},
-     {t:"Demiurge", why:"A demiurge produces goods itself, for example through a state company. This ministry does not make chips."},
-     {t:"Husbandry", why:"Husbandry nurses firms that already exist. Here the aim is to help new firms emerge."},
-     {t:"Midwife", ok:true, why:"Right. The midwife role helps new private firms emerge, as Evans found in the computer industries he studied."}]},
+     {t:"Custodian", why:"A custodian regulates. This ministry does more than set rules, because it helps new firms come into being."},
+     {t:"Demiurge", why:"A demiurge produces goods itself, for example through a state company. This ministry doesn’t make chips."},
+     {t:"Husbandry", why:"Husbandry means nursing firms that already exist. This ministry wants to help new firms emerge."},
+     {t:"Midwife", ok:true, why:"A state acts as a midwife when it helps new private firms emerge. Evans found this role in the computer industries he studied."}]},
    {id:"e4u16-cp09", lesson:"e4u16-l3", level:3, q:"A finance minister fully opens the country to short-term capital flows, without new bank regulation, “as the Washington Consensus requires”. How would Williamson and Stiglitz each respond?", options:[
-     {t:"Both would approve, because opening to capital flows was the very core of the consensus", why:"Williamson objected that full liberalization of short-term capital flows was not on his list, and Stiglitz warned against it."},
-     {t:"Williamson would approve; Stiglitz would say the problem is too much regulation", why:"Both halves are wrong: Williamson left this off his list, and Stiglitz called for stronger regulation."},
-     {t:"Williamson: not on his list. Stiglitz: liberalization without regulation is dangerous", ok:true, why:"Yes. Williamson resisted reading his list as full neoliberalism. Stiglitz’s post-Washington Consensus stressed institutions and regulation."},
+     {t:"Both would approve, because opening to capital flows was the very core of the consensus", why:"Williamson objected that full liberalization of short-term capital flows wasn’t on his list, and Stiglitz warned against it."},
+     {t:"Williamson would approve; Stiglitz would say the problem is too much regulation", why:"Both halves are wrong. Williamson left this off his list, and Stiglitz called for stronger regulation."},
+     {t:"Williamson: not on his list. Stiglitz: liberalization without regulation is dangerous", ok:true, why:"Williamson didn’t want his list to be read as full neoliberalism. Stiglitz’s post-Washington Consensus stressed institutions and regulation."},
      {t:"Neither would comment, because capital flows are not a development issue", why:"Both wrote directly about it, and the 1997–98 Asian financial crisis made it a central development debate."}]},
    {id:"e4u16-cp10", lesson:"e4u16-l4", level:1, q:"Agency X announces a master plan from headquarters to end hunger in a region within ten years. Team Y tests seed varieties with farmers and keeps only what works for them. In Easterly’s terms, what are X and Y?", options:[
-     {t:"X is a planner, Y is a searcher", ok:true, why:"Right. Planners announce grand goals and answer to donors; searchers find what works through trial and feedback from the people served."},
-     {t:"X is a searcher, Y is a planner", why:"This reverses Easterly’s terms. The grand plan from headquarters is the planner."},
-     {t:"Both are planners, because both have goals", why:"Having a goal is not the test. The difference is top-down plans versus trial and feedback."},
-     {t:"Both are examples of Moyo’s aid dependency", why:"Moyo criticized open-ended aid to governments. The scenario contrasts two ways of working, which is Easterly’s distinction."}]},
+     {t:"X is a planner, Y is a searcher", ok:true, why:"Planners announce grand goals and answer to donors. Searchers find out what works through trial and feedback from the people they serve."},
+     {t:"X is a searcher, Y is a planner", why:"You’ve swapped Easterly’s two terms. The agency with the grand plan from headquarters is the planner."},
+     {t:"Both are planners, because both have goals", why:"Both planners and searchers can have goals. The difference is whether they work from a top-down plan or through trial and feedback."},
+     {t:"Both are examples of Moyo’s aid dependency", why:"Moyo criticized open-ended aid to governments. The question contrasts two ways of working, which is Easterly’s distinction."}]},
    {id:"e4u16-cp11", lesson:"e4u16-l4", level:3, q:"A donor cites one study finding that aid raises growth only in countries with good policies, and cuts all aid, including vaccination, to the others. What is the best caution?", options:[
-     {t:"The study is final, because it was published in a top journal", why:"Publication is not proof. When Easterly, Levine and Roodman added more data, the result disappeared."},
-     {t:"It did not survive more data, and growth is the wrong yardstick for health aid", ok:true, why:"Right. Burnside and Dollar’s result weakened with new data, and most researchers agree that health aid should be judged by health outcomes, not growth."},
-     {t:"Aid always raises growth everywhere, so donors never need to be selective at all", why:"The research is mixed. Later studies disagree about whether aid’s effect on growth is small and positive or close to zero."},
-     {t:"Vaccination should be judged by GDP growth, like all aid", why:"This repeats the donor’s mistake. Lesson 1 warns that a measure carries a view of what matters, and vaccines aim at health."}]},
+     {t:"The study is final, because it was published in a top journal", why:"A published study can still be wrong. When Easterly, Levine and Roodman added more data, the result disappeared."},
+     {t:"It did not survive more data, and growth is the wrong yardstick for health aid", ok:true, why:"Burnside and Dollar’s result weakened with new data. Most researchers agree that health aid should be judged by health outcomes, not by growth."},
+     {t:"Aid always raises growth everywhere, so donors never need to be selective at all", why:"The research is mixed. Later studies disagree about whether aid has a small positive effect on growth or almost none."},
+     {t:"Vaccination should be judged by GDP growth, like all aid", why:"This repeats the donor’s mistake. Lesson 1 warns that every measure carries a view of what matters, and the aim of vaccines is health."}]},
    {id:"e4u16-cp12", lesson:"e4u16-l5", level:3, q:"A critic says that places where European settlers died of malaria may still be poor today **because of malaria itself**. Which assumption of the colonial-origins argument does this challenge?", options:[
-     {t:"That institutions and income are correlated", why:"The critic does not deny the correlation. The question is what causes what."},
+     {t:"That institutions and income are correlated", why:"The critic doesn’t deny the correlation. The question is what causes what."},
      {t:"That colonies were either settled by Europeans or used for extracting resources", why:"The critic accepts the colonial history and questions a later link in the argument."},
-     {t:"That richer countries can afford better institutions", why:"That is the reverse-causation problem the instrument was meant to solve, not the assumption under attack."},
-     {t:"That settler mortality affects income today only through institutions", ok:true, why:"Yes. An instrument must not affect the outcome directly. Sachs and other geography critics argue that disease holds incomes down directly."}]}
+     {t:"That richer countries can afford better institutions", why:"The instrument was meant to solve this problem of reverse causation. The critic is attacking a different assumption."},
+     {t:"That settler mortality affects income today only through institutions", ok:true, why:"An instrument must not affect the outcome directly. Sachs and other geography critics argue that disease does hold incomes down directly."}]}
   ],
   codex:[
    {id:"capability-approach", title:"The capability approach", aka:["capabilities approach","development as freedom","functionings and capabilities"], tags:["development","theory","well-being"],
@@ -1239,233 +1239,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u16-q01", lesson:"e4u16-l1", level:1, q:"In Sen’s capability approach, what is a “capability”?", options:[
-     {t:"A real freedom to achieve valuable beings and doings", ok:true, why:"Right, such as being healthy or taking part in community life. Capabilities are effective opportunities; functionings are what is actually achieved."},
-     {t:"A person’s income, wealth and other resources", why:"Those are resources, the means that may or may not turn into capabilities."},
-     {t:"A skill learned at school", why:"Skills can be conversion factors, but a capability is a real freedom to be or do something."},
-     {t:"A government’s capacity to deliver services to its people", why:"That is state capacity, a different idea."}]},
+     {t:"A real freedom to achieve valuable beings and doings", ok:true, why:"Being healthy and taking part in community life are examples. A capability is an effective opportunity, and a functioning is what a person actually achieves."},
+     {t:"A person’s income, wealth and other resources", why:"Income and wealth are resources. They’re means that may or may not turn into capabilities."},
+     {t:"A skill learned at school", why:"A skill can be a conversion factor, but a capability is a real freedom to be or do something."},
+     {t:"A government’s capacity to deliver services to its people", why:"This is called state capacity, and it’s a different idea."}]},
    {id:"e4u16-q02", lesson:"e4u16-l1", level:2, q:"Kenji and Amara receive the same monthly income. Amara uses a wheelchair and her town has no accessible transport, so she can’t reach work or the clinic. What does the capability approach call the factors that make the difference?", options:[
-     {t:"Conversion factors", ok:true, why:"Right. Personal (disability), social and environmental (transport) conditions affect how far the same resources become real freedoms."},
-     {t:"Functionings", why:"Functionings are what people actually achieve; the question asks what shapes the gap."},
-     {t:"Terms of trade", why:"That is a concept from trade economics."},
-     {t:"Instrumental freedoms", why:"Sen’s instrumental freedoms are broad social arrangements, such as political freedoms and protective security. The specific barriers here are conversion factors."}]},
+     {t:"Conversion factors", ok:true, why:"Personal conditions (disability), social conditions and environmental ones (transport) affect how far the same resources become real freedoms."},
+     {t:"Functionings", why:"Functionings are what people actually achieve. The question asks what causes the gap between Kenji and Amara."},
+     {t:"Terms of trade", why:"Terms of trade is a concept from trade economics. It compares export prices with import prices."},
+     {t:"Instrumental freedoms", why:"Sen’s instrumental freedoms are broad social arrangements, such as political freedoms and protective security. Amara’s specific barriers are conversion factors."}]},
    {id:"e4u16-q03", lesson:"e4u16-l1", level:1, q:"Which three dimensions does the Human Development Index combine?", options:[
-     {t:"A long and healthy life, knowledge, and a decent standard of living", ok:true, why:"Right: life expectancy, schooling and GNI per person."},
-     {t:"Income, inequality and the environment", why:"Inequality and environmental pressures are handled by companion indices."},
-     {t:"Health, democracy and happiness", why:"The HDI does not measure democracy or happiness."},
-     {t:"GDP growth, inflation and unemployment", why:"Those are macroeconomic indicators, not the HDI."}]},
+     {t:"A long and healthy life, knowledge, and a decent standard of living", ok:true, why:"The HDI measures them through life expectancy, schooling and GNI per person."},
+     {t:"Income, inequality and the environment", why:"The HDI has companion indices for inequality and environmental pressures."},
+     {t:"Health, democracy and happiness", why:"The HDI includes health, but it doesn’t measure democracy or happiness."},
+     {t:"GDP growth, inflation and unemployment", why:"These three are macroeconomic indicators, and the HDI doesn’t use them."}]},
    {id:"e4u16-q04", lesson:"e4u16-l1", level:1, q:"As of November 2026, what is the World Bank’s international (extreme) poverty line?", options:[
-     {t:"$3.00 a day per person in 2021 PPP dollars", ok:true, why:"Right, since the June 2025 update; it replaced $2.15 in 2017 PPP dollars."},
-     {t:"$1.90 a day in 2011 PPP dollars", why:"That line was used from 2015 to 2022."},
-     {t:"$2.15 a day at market exchange rates", why:"$2.15 was the previous line, and it was in PPP dollars, not exchange rates."},
-     {t:"$8.30 a day", why:"That is the higher line used for upper-middle-income countries."}]},
+     {t:"$3.00 a day per person in 2021 PPP dollars", ok:true, why:"The World Bank introduced this line in its June 2025 update. It replaced $2.15 in 2017 PPP dollars."},
+     {t:"$1.90 a day in 2011 PPP dollars", why:"The World Bank used this line from 2015 to 2022."},
+     {t:"$2.15 a day at market exchange rates", why:"$2.15 was the previous line, and it was in PPP dollars. The World Bank didn’t use market exchange rates."},
+     {t:"$8.30 a day", why:"The World Bank uses this higher line for upper-middle-income countries."}]},
    {id:"e4u16-q05", lesson:"e4u16-l1", level:2, q:"Suppose a survey finds that 40% of people in a region are MPI-poor, and they are deprived on average in 45% of weighted indicators. What is the MPI?", options:[
-     {t:"0.18", ok:true, why:"Right: MPI = H × A = 0.40 × 0.45 = 0.18."},
-     {t:"0.85", why:"That adds the two numbers; the MPI multiplies them."},
-     {t:"0.40", why:"That is only the incidence (H); the MPI adjusts it for intensity."},
-     {t:"1.8", why:"Check the decimals: 0.40 × 0.45 = 0.18."}]},
+     {t:"0.18", ok:true, why:"MPI = H × A = 0.40 × 0.45 = 0.18."},
+     {t:"0.85", why:"You added the two numbers. To get the MPI, multiply them."},
+     {t:"0.40", why:"0.40 is only the incidence (H). The MPI also adjusts it for intensity."},
+     {t:"1.8", why:"Your decimal point is in the wrong place: 0.40 × 0.45 = 0.18."}]},
    {id:"e4u16-q06", lesson:"e4u16-l1", level:3, q:"Suppose a newspaper says: “The World Bank admits extreme poverty rose by 125 million in 2025.” What is the best correction?", options:[
-     {t:"The revision raised the estimate for the same year (2022), using new prices and a $3.00 line", ok:true, why:"Right. It reflects new price data and a higher $3.00 line, and does not show that poverty rose in 2025: the revision changed the measuring stick, not people’s lives."},
-     {t:"The figure is correct: a global recession pushed 125 million people into poverty", why:"The jump came from revising the line and price data for the same year."},
-     {t:"Poverty can’t be measured, so the figure means nothing", why:"Measures have limits, but the issue here is a specific misreading of a revision."},
-     {t:"The World Bank measures poverty at market exchange rates, so currency changes in 2025 caused it", why:"The line is in PPP dollars."}]},
+     {t:"The revision raised the estimate for the same year (2022), using new prices and a $3.00 line", ok:true, why:"The World Bank used new price data and a higher $3.00 line, so its estimate went up. Only the measurement changed. The figure doesn’t show that poverty rose in 2025."},
+     {t:"The figure is correct: a global recession pushed 125 million people into poverty", why:"The number jumped because the World Bank revised the line and the price data for the same year."},
+     {t:"Poverty can’t be measured, so the figure means nothing", why:"Measures do have limits, but the newspaper’s mistake is more specific. It misread a revision."},
+     {t:"The World Bank measures poverty at market exchange rates, so currency changes in 2025 caused it", why:"The World Bank’s line is in PPP dollars, not at market exchange rates."}]},
    {id:"e4u16-q07", lesson:"e4u16-l1", level:1, q:"Who led the team that produced the first Human Development Report in 1990?", options:[
-     {t:"Mahbub ul Haq", ok:true, why:"Right, the Pakistani economist working at UNDP, with Amartya Sen among his collaborators."},
-     {t:"Raúl Prebisch", why:"Prebisch led ECLA and UNCTAD decades earlier."},
+     {t:"Mahbub ul Haq", ok:true, why:"Mahbub ul Haq was a Pakistani economist working at UNDP. Amartya Sen was one of his collaborators."},
+     {t:"Raúl Prebisch", why:"Prebisch led ECLA and UNCTAD, and that was decades earlier."},
      {t:"Jeffrey Sachs", why:"Sachs is known for *The End of Poverty* (2005) and the Millennium Villages."},
      {t:"Esther Duflo", why:"Duflo is known for randomized trials in development."}]},
    {id:"e4u16-q08", lesson:"e4u16-l1", level:2, q:"What did the UN’s High-Level Expert Group on Beyond GDP propose in its report presented on May 7, 2026?", options:[
-     {t:"A dashboard of 31 indicators of well-being", ok:true, why:"Right: 31 indicators of equitable, inclusive and sustainable well-being, about half drawn from the SDGs. Governments then began consultations and remain divided on whether to add a headline number."},
-     {t:"Abolishing GDP statistics", why:"The aim is to complement GDP, not abolish it."},
-     {t:"Replacing the HDI with Gross National Happiness", why:"No such proposal was made."},
-     {t:"A single global happiness score for every country", why:"The report proposed a dashboard; whether to add a headline number is still debated."}]},
+     {t:"A dashboard of 31 indicators of well-being", ok:true, why:"The 31 indicators cover equitable, inclusive and sustainable well-being, and about half come from the SDGs. Governments then began consultations. They’re still divided on whether to add a headline number."},
+     {t:"Abolishing GDP statistics", why:"The group wants to complement GDP, not abolish it."},
+     {t:"Replacing the HDI with Gross National Happiness", why:"The expert group made no such proposal."},
+     {t:"A single global happiness score for every country", why:"The report didn’t propose a single score. Whether to add a headline number is still debated."}]},
    {id:"e4u16-q09", lesson:"e4u16-l1", level:3, q:"Lucía’s country ranks much higher on GNI per person than on the HDI. Which conclusion is best supported?", options:[
-     {t:"Its income converts weakly into health and schooling", ok:true, why:"Right. A gap between the GNI and HDI ranks points to unusually weak conversion of income into health and education. So she should look at how income is distributed and how services work."},
-     {t:"The HDI must be wrong, because income alone determines development", why:"That assumes the conclusion; the HDI exists to show such gaps."},
-     {t:"The country is in extreme poverty", why:"Neither ranking measures the extreme poverty headcount."},
-     {t:"The country has high multidimensional poverty", why:"Possibly, but the ranking gap alone doesn’t show it; she would need MPI data."}]},
+     {t:"Its income converts weakly into health and schooling", ok:true, why:"A gap between the two ranks suggests that income turns into health and education unusually weakly. So Lucía should look at how income is distributed and how well services work."},
+     {t:"The HDI must be wrong, because income alone determines development", why:"This takes for granted what it should prove. The HDI exists to show gaps like this one."},
+     {t:"The country is in extreme poverty", why:"Neither ranking measures how many people live in extreme poverty."},
+     {t:"The country has high multidimensional poverty", why:"This is possible, but the gap between the ranks doesn’t show it. Lucía would need MPI data."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u16-q10", lesson:"e4u16-l2", level:1, q:"What was the subtitle of Rostow’s *The Stages of Economic Growth* (1960)?", options:[
-     {t:"A Non-Communist Manifesto", ok:true, why:"Right, signaling its Cold War purpose as an alternative to Marxism."},
-     {t:"The Development of Underdevelopment", why:"That was Frank’s 1966 essay title."},
-     {t:"Dependency and Development", why:"That is close to Cardoso and Faletto’s title."},
-     {t:"The Making and Unmaking of the Third World", why:"That is the subtitle of Escobar’s *Encountering Development* (1995)."}]},
+     {t:"A Non-Communist Manifesto", ok:true, why:"The subtitle signaled the book’s Cold War purpose. Rostow offered it as an alternative to Marxism."},
+     {t:"The Development of Underdevelopment", why:"Frank gave this title to his 1966 essay."},
+     {t:"Dependency and Development", why:"Cardoso and Faletto’s book has a title very close to this one."},
+     {t:"The Making and Unmaking of the Third World", why:"This is the subtitle of Escobar’s *Encountering Development* (1995)."}]},
    {id:"e4u16-q11", lesson:"e4u16-l2", level:1, q:"What does the Prebisch–Singer hypothesis claim?", options:[
-     {t:"Primary commodity prices tend to fall relative to manufactures", ok:true, why:"Right: over time, so the terms of trade tend to move against exporters of raw materials."},
-     {t:"Free trade always benefits all countries equally, rich and poor", why:"Prebisch and Singer challenged that view."},
-     {t:"Aid should be doubled to create a big push", why:"That is closer to Sachs or Rosenstein-Rodan."},
-     {t:"Institutions are the main cause of prosperity", why:"That is Acemoglu, Johnson and Robinson."}]},
+     {t:"Primary commodity prices tend to fall relative to manufactures", ok:true, why:"This happens over time, so the terms of trade tend to move against countries that export raw materials."},
+     {t:"Free trade always benefits all countries equally, rich and poor", why:"Prebisch and Singer challenged this view."},
+     {t:"Aid should be doubled to create a big push", why:"Sachs or Rosenstein-Rodan would be closer to this idea."},
+     {t:"Institutions are the main cause of prosperity", why:"Acemoglu, Johnson and Robinson argue this."}]},
    {id:"e4u16-q12", lesson:"e4u16-l2", level:2, q:"A country exports copper. Over ten years copper prices fall by a third while the price of imported machinery rises. What has happened to its terms of trade, and which theory predicted this kind of trend?", options:[
-     {t:"They have worsened; structuralism (the Prebisch–Singer hypothesis)", ok:true, why:"Right. Each tonne of copper now buys less machinery."},
-     {t:"They have improved; modernization theory", why:"Falling export prices and rising import prices worsen the terms of trade."},
-     {t:"They are unchanged; world-systems theory", why:"Both price movements change the ratio."},
-     {t:"They have worsened; post-development", why:"The terms are worse, but the prediction comes from structuralism, not post-development."}]},
+     {t:"They have worsened; structuralism (the Prebisch–Singer hypothesis)", ok:true, why:"Each tonne of copper now buys less machinery than ten years ago."},
+     {t:"They have improved; modernization theory", why:"When export prices fall and import prices rise, the terms of trade get worse."},
+     {t:"They are unchanged; world-systems theory", why:"Both price changes affect the ratio between export and import prices, so it can’t have stayed the same."},
+     {t:"They have worsened; post-development", why:"The terms of trade did get worse, but this prediction doesn’t come from post-development."}]},
    {id:"e4u16-q13", lesson:"e4u16-l2", level:1, q:"Which book studied a development project in Lesotho and called development an “anti-politics machine”?", options:[
-     {t:"James Ferguson, *The Anti-Politics Machine* (1990)", ok:true, why:"Right. The project failed in its aims but expanded state bureaucratic power."},
-     {t:"Arturo Escobar, *Encountering Development* (1995)", why:"Escobar’s main case was Colombia."},
-     {t:"Walter Rodney, *How Europe Underdeveloped Africa* (1972)", why:"Rodney wrote a dependency history of Africa."},
-     {t:"Dambisa Moyo, *Dead Aid* (2009)", why:"Moyo criticized aid to African governments, but not with this concept."}]},
+     {t:"James Ferguson, *The Anti-Politics Machine* (1990)", ok:true, why:"Ferguson showed that the project failed in its aims but expanded the power of the state bureaucracy."},
+     {t:"Arturo Escobar, *Encountering Development* (1995)", why:"Escobar’s book is mainly about Colombia."},
+     {t:"Walter Rodney, *How Europe Underdeveloped Africa* (1972)", why:"Rodney’s book is a history of Africa from the viewpoint of dependency theory."},
+     {t:"Dambisa Moyo, *Dead Aid* (2009)", why:"Moyo criticized aid to African governments, but she didn’t use this concept."}]},
    {id:"e4u16-q14", lesson:"e4u16-l2", level:2, q:"How does Cardoso and Faletto’s “dependent development” differ from Frank’s “development of underdevelopment”?", options:[
-     {t:"It allows industrial growth in dependent countries", ok:true, why:"Right: growth shaped by local class alliances and foreign capital. Frank stressed blocked development; Cardoso and Faletto stressed growth on dependent terms."},
-     {t:"It denies that colonialism mattered", why:"They kept the historical-structural view."},
-     {t:"It argues that poor countries should copy Rostow’s stages", why:"That is modernization theory."},
-     {t:"It was based on studies of East Asia", why:"Their work was on Latin America."}]},
+     {t:"It allows industrial growth in dependent countries", ok:true, why:"Local class alliances and foreign capital shape this growth. Frank stressed that development was blocked, while Cardoso and Faletto stressed growth on dependent terms."},
+     {t:"It denies that colonialism mattered", why:"Cardoso and Faletto kept the historical-structural view, so colonialism still mattered to them."},
+     {t:"It argues that poor countries should copy Rostow’s stages", why:"Rostow’s stages belong to modernization theory."},
+     {t:"It was based on studies of East Asia", why:"Cardoso and Faletto studied Latin America."}]},
    {id:"e4u16-q15", lesson:"e4u16-l2", level:3, q:"Mei is writing about a hydropower project. It was meant to supply villages with electricity. Mainly it expanded the national power agency’s control of a region. Officials described local protests as “technical delays”. Which concept fits best?", options:[
-     {t:"The anti-politics machine (Ferguson)", ok:true, why:"Right. A project that recasts political conflict as technical problems and extends state power is Ferguson’s anti-politics machine."},
-     {t:"Take-off (Rostow)", why:"Take-off describes rapid investment-led growth, not this political effect."},
-     {t:"The Prebisch–Singer hypothesis", why:"That is about commodity prices."},
-     {t:"Embedded autonomy", why:"That describes effective developmental states, not depoliticization."}]},
+     {t:"The anti-politics machine (Ferguson)", ok:true, why:"The officials turned a political conflict into a technical problem, and the project extended the state’s power. Ferguson called this the anti-politics machine."},
+     {t:"Take-off (Rostow)", why:"Take-off means rapid growth led by investment. It doesn’t describe this political effect."},
+     {t:"The Prebisch–Singer hypothesis", why:"The Prebisch–Singer hypothesis is about commodity prices."},
+     {t:"Embedded autonomy", why:"Embedded autonomy describes effective developmental states. It doesn’t explain how a political conflict gets treated as a technical one."}]},
    {id:"e4u16-q16", lesson:"e4u16-l2", level:2, q:"Which is a standard criticism of post-development?", options:[
-     {t:"It romanticizes the local", ok:true, why:"Right. It also offers little to people who want health care, schooling and electricity. This is the critique of Kiely (1999) and Nederveen Pieterse (2000)."},
-     {t:"It relies too heavily on randomized trials", why:"Post-development is critical and qualitative; it doesn’t use RCTs."},
-     {t:"It ignores discourse and power", why:"Discourse and power are its central themes."},
-     {t:"It treats GDP growth as the only goal", why:"It rejects that view."}]},
+     {t:"It romanticizes the local", ok:true, why:"Critics add that it offers little to people who want health care, schooling and electricity. Kiely (1999) and Nederveen Pieterse (2000) both argued this."},
+     {t:"It relies too heavily on randomized trials", why:"Post-development is critical and qualitative, and it doesn’t use RCTs."},
+     {t:"It ignores discourse and power", why:"Discourse and power are central themes of post-development."},
+     {t:"It treats GDP growth as the only goal", why:"Post-development rejects this view."}]},
    {id:"e4u16-q17", lesson:"e4u16-l2", level:1, q:"Which concept did W. Arthur Lewis contribute to development economics in 1954?", options:[
-     {t:"The dual economy", ok:true, why:"Right: a dual economy in which workers move from a traditional sector into a modern one. Lewis shared the 1979 economics Nobel prize."},
-     {t:"Embedded autonomy", why:"That is Peter Evans (1995)."},
-     {t:"The capability approach", why:"That is Amartya Sen."},
-     {t:"The elephant curve", why:"That is Lakner and Milanovic (2016)."}]},
+     {t:"The dual economy", ok:true, why:"In a dual economy, workers move from a traditional sector into a modern one. Lewis shared the 1979 economics Nobel prize."},
+     {t:"Embedded autonomy", why:"Embedded autonomy is Peter Evans’s concept (1995)."},
+     {t:"The capability approach", why:"Amartya Sen developed the capability approach."},
+     {t:"The elephant curve", why:"The elephant curve comes from Lakner and Milanovic (2016)."}]},
    {id:"e4u16-q18", lesson:"e4u16-l2", level:3, q:"Tomás argues: “South Korea’s rise disproves every version of dependency theory.” What is the most accurate response?", options:[
-     {t:"It challenges the strong version, but other versions allow growth on dependent terms", ok:true, why:"Right. It fits badly with the strong claim that ties to the core block development. But Cardoso and Faletto’s version allowed growth on dependent terms, and world-systems theory allows mobility. Distinguish versions of a theory before declaring it refuted."},
-     {t:"He is right: every scholar has abandoned dependency theory because of Korea and Taiwan", why:"Dependency ideas still inform debates on value chains, commodities and debt."},
+     {t:"It challenges the strong version, but other versions allow growth on dependent terms", ok:true, why:"Korea’s rise fits badly with the strong claim that ties to the core block development. But Cardoso and Faletto’s version allowed growth on dependent terms, and world-systems theory allows mobility. Check which version of a theory you mean before you call it refuted."},
+     {t:"He is right: every scholar has abandoned dependency theory because of Korea and Taiwan", why:"Scholars still use dependency ideas in debates on value chains, commodities and debt."},
      {t:"Korea is not relevant because it was never a colony", why:"Korea was a Japanese colony from 1910 to 1945."},
-     {t:"Korea grew by delinking from world markets", why:"It grew through exports to world markets."}]},
+     {t:"Korea grew by delinking from world markets", why:"Korea grew by exporting to world markets."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u16-q19", lesson:"e4u16-l3", level:1, q:"Who argued that late developers need bigger roles for banks or the state, in *Economic Backwardness in Historical Perspective* (1962)?", options:[
-     {t:"Alexander Gerschenkron", ok:true, why:"Right: the idea of late development."},
+     {t:"Alexander Gerschenkron", ok:true, why:"Gerschenkron developed the idea of late development in this book."},
      {t:"Walt Rostow", why:"Rostow proposed universal stages of growth."},
      {t:"John Williamson", why:"Williamson named the Washington Consensus in 1989."},
      {t:"Chalmers Johnson", why:"Johnson coined “developmental state” for Japan in 1982."}]},
    {id:"e4u16-q20", lesson:"e4u16-l3", level:2, q:"In South Korea, a business group received cheap loans to build a shipyard but lost them when it failed to meet export targets. Which idea does this illustrate?", options:[
-     {t:"Amsden’s reciprocity", ok:true, why:"Right: subsidies in exchange for performance standards. Discipline tied to support is the core of Amsden’s account of Korea."},
-     {t:"Tied aid", why:"Tied aid is donor aid that must be spent in the donor country."},
-     {t:"The Washington Consensus", why:"Williamson’s list did not include targeted subsidies."},
-     {t:"The anti-politics machine", why:"That is Ferguson’s concept about development projects."}]},
+     {t:"Amsden’s reciprocity", ok:true, why:"The state gives subsidies in exchange for performance standards. This link between support and discipline is the core of Amsden’s account of Korea."},
+     {t:"Tied aid", why:"Tied aid comes from a donor and must be spent in the donor country."},
+     {t:"The Washington Consensus", why:"Williamson’s list didn’t include targeted subsidies."},
+     {t:"The anti-politics machine", why:"Ferguson used this concept for development projects."}]},
    {id:"e4u16-q21", lesson:"e4u16-l3", level:1, q:"Which economies did the World Bank’s *East Asian Miracle* (1993) study?", options:[
-     {t:"Japan, the four tigers, Indonesia, Malaysia and Thailand", ok:true, why:"Right: eight high-performing Asian economies, 1965–1990. They were Japan, Hong Kong, South Korea, Singapore, Taiwan, Indonesia, Malaysia and Thailand."},
-     {t:"China, India, Japan, South Korea, Taiwan, Vietnam and the Philippines", why:"China and India were not among the eight HPAEs."},
-     {t:"Only the four tigers", why:"It also included Japan and three Southeast Asian economies."},
-     {t:"All members of ASEAN", why:"It covered eight economies, three of them in Southeast Asia."}]},
+     {t:"Japan, the four tigers, Indonesia, Malaysia and Thailand", ok:true, why:"The study covered eight high-performing Asian economies from 1965 to 1990: Japan, Hong Kong, South Korea, Singapore, Taiwan, Indonesia, Malaysia and Thailand."},
+     {t:"China, India, Japan, South Korea, Taiwan, Vietnam and the Philippines", why:"China and India weren’t among the eight high-performing Asian economies (HPAEs)."},
+     {t:"Only the four tigers", why:"The study also included Japan and three Southeast Asian economies."},
+     {t:"All members of ASEAN", why:"The study covered eight economies, and only some of them were in Southeast Asia."}]},
    {id:"e4u16-q22", lesson:"e4u16-l3", level:2, q:"Peter Evans’s idea of “embedded autonomy” describes a state that…", options:[
-     {t:"has a coherent, merit-based bureaucracy and also close ties to business", ok:true, why:"Right. Autonomy without ties is aloof; ties without autonomy invite capture."},
-     {t:"is cut off from all social groups", why:"That would be autonomy without embeddedness, which Evans argued is ineffective."},
-     {t:"is captured by business groups", why:"That is embeddedness without autonomy."},
-     {t:"extracts resources without developing the economy", why:"That is his predatory state."}]},
+     {t:"has a coherent, merit-based bureaucracy and also close ties to business", ok:true, why:"A state with autonomy but no ties is aloof. A state with ties but no autonomy can be captured by business."},
+     {t:"is cut off from all social groups", why:"A state like this has autonomy without embeddedness. Evans argued that this is ineffective."},
+     {t:"is captured by business groups", why:"A state like this has embeddedness without autonomy."},
+     {t:"extracts resources without developing the economy", why:"Evans calls a state like this predatory."}]},
    {id:"e4u16-q23", lesson:"e4u16-l3", level:3, q:"Fatima compares two Southeast Asian countries with large natural resources and few external threats, and finds weaker developmental institutions than in Taiwan. Which explanation fits best?", options:[
-     {t:"Doner, Ritchie and Slater’s systemic vulnerability", ok:true, why:"Right. Without mass pressure, security threats and scarce resources together, elites had less reason to build capable institutions. Their 2005 article explains exactly this Northeast–Southeast Asian contrast."},
-     {t:"Rostow’s stages: they had not reached take-off", why:"Stages don’t explain institutional quality."},
-     {t:"Dependency: ties to the core blocked them", why:"Taiwan was at least as tied to the core."},
-     {t:"Cultural differences in work ethic between the regions", why:"The lesson warns against untested cultural claims. The systemic vulnerability argument is about political conditions."}]},
+     {t:"Doner, Ritchie and Slater’s systemic vulnerability", ok:true, why:"These elites didn’t face mass pressure, security threats and scarce resources together, so they had less reason to build capable institutions. The authors’ 2005 article explains this contrast between Northeast and Southeast Asia."},
+     {t:"Rostow’s stages: they had not reached take-off", why:"Rostow’s stages don’t explain why some countries have better institutions."},
+     {t:"Dependency: ties to the core blocked them", why:"Taiwan was at least as closely tied to the core, so this can’t explain the difference."},
+     {t:"Cultural differences in work ethic between the regions", why:"The lesson warns against cultural claims that nobody has tested. Look for an explanation based on political conditions."}]},
    {id:"e4u16-q24", lesson:"e4u16-l3", level:1, q:"In Williamson’s original Washington Consensus, which reform was NOT on the list?", options:[
-     {t:"Freeing short-term capital flows", ok:true, why:"Right: full liberalization of short-term capital flows was not on it. He listed openness to foreign direct investment only."},
-     {t:"Fiscal discipline", why:"Item 1 on the list."},
-     {t:"Privatization of state enterprises", why:"Item 8 on the list."},
-     {t:"Trade liberalization", why:"Item 6 on the list."}]},
+     {t:"Freeing short-term capital flows", ok:true, why:"Full liberalization of short-term capital flows wasn’t on the list. Williamson included only openness to foreign direct investment."},
+     {t:"Fiscal discipline", why:"Fiscal discipline is item 1 on the list."},
+     {t:"Privatization of state enterprises", why:"Privatization is item 8 on the list."},
+     {t:"Trade liberalization", why:"Trade liberalization is item 6 on the list."}]},
    {id:"e4u16-q25", lesson:"e4u16-l3", level:2, q:"What is Rodrik’s “one economics, many recipes” argument?", options:[
-     {t:"Common principles, but different policies for each country", ok:true, why:"Right. Sound economic principles can be met through very different policies, so countries should diagnose their own binding constraints. It rejects a single blueprint while keeping common principles."},
-     {t:"All countries should follow the same ten reforms in the same order", why:"That is closer to how the Washington Consensus was often applied."},
-     {t:"Economics is irrelevant to development", why:"Rodrik says the opposite: the principles matter, the policies vary."},
-     {t:"China’s model should be copied everywhere", why:"Rodrik is skeptical of any universal model."}]},
+     {t:"Common principles, but different policies for each country", ok:true, why:"Very different policies can follow the same sound economic principles, so each country should diagnose its own binding constraints. Rodrik rejects a single blueprint but keeps the common principles."},
+     {t:"All countries should follow the same ten reforms in the same order", why:"The Washington Consensus was often applied in roughly this way."},
+     {t:"Economics is irrelevant to development", why:"Rodrik says the opposite. For him the principles matter, and the policies vary."},
+     {t:"China’s model should be copied everywhere", why:"Rodrik is skeptical of any universal model, and that includes China’s."}]},
    {id:"e4u16-q26", lesson:"e4u16-l3", level:2, q:"How did Robert Wade read *The East Asian Miracle* in 1996?", options:[
-     {t:"As “paradigm maintenance” by the World Bank", ok:true, why:"Right. The report acknowledged industrial policy, under Japanese pressure, but kept the market-friendly framework. Wade analyzed the politics behind it."},
-     {t:"As proof that free markets alone explain East Asia", why:"Wade argued for a governed market, not free markets alone."},
-     {t:"As a study of China’s reforms", why:"China was not among the eight economies studied."},
-     {t:"As a critique of Japan’s aid", why:"His argument was about the World Bank’s framework."}]},
+     {t:"As “paradigm maintenance” by the World Bank", ok:true, why:"Under Japanese pressure, the report acknowledged industrial policy, but it kept the market-friendly framework. Wade analyzed the politics behind it."},
+     {t:"As proof that free markets alone explain East Asia", why:"Wade argued for a governed market, so he didn’t think free markets alone were the explanation."},
+     {t:"As a study of China’s reforms", why:"The report didn’t study China. It wasn’t one of the eight economies."},
+     {t:"As a critique of Japan’s aid", why:"Wade was writing about the World Bank’s framework, not about Japan’s aid."}]},
    {id:"e4u16-q27", lesson:"e4u16-l3", level:3, q:"Oluwaseun’s government plans subsidies for a new electronics industry. Drawing on the developmental state literature, which design is most likely to win scholars’ approval?", options:[
-     {t:"Support tied to performance targets, run by a capable agency", ok:true, why:"Right: targets such as exports or productivity, and an agency that can withdraw support. Amsden and Evans stress discipline and bureaucratic capacity, not subsidies alone."},
-     {t:"Open-ended subsidies to whichever firms are politically connected", why:"That risks the capture Evans and others warn against."},
-     {t:"Permanent protection from all imports", why:"East Asian states pushed firms to compete in export markets."},
-     {t:"No conditions, because markets will discipline firms automatically", why:"The debate is about how states create discipline when protection removes market pressure."}]},
+     {t:"Support tied to performance targets, run by a capable agency", ok:true, why:"The targets could be exports or productivity, and the agency must be able to withdraw support. Amsden and Evans stress discipline and bureaucratic capacity, not subsidies alone."},
+     {t:"Open-ended subsidies to whichever firms are politically connected", why:"With this design, businesses could capture the state. Evans and others warn against it."},
+     {t:"Permanent protection from all imports", why:"East Asian states did the opposite and pushed firms to compete in export markets."},
+     {t:"No conditions, because markets will discipline firms automatically", why:"Protection removes the pressure of the market. The debate is about how states can create discipline when that happens."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u16-q28", lesson:"e4u16-l4", level:1, q:"The OECD published preliminary data. How much official development assistance did DAC members provide in 2025?", options:[
-     {t:"US$174.3 billion, 23.1% less than in 2024", ok:true, why:"Right: the largest annual contraction on record."},
-     {t:"US$174.3 billion, 23.1% more than in 2024", why:"It was a fall, not a rise."},
-     {t:"US$2.3 trillion", why:"That is far above any ODA total."},
-     {t:"US$29.1 billion", why:"That is Germany’s ODA, the largest single DAC provider in 2025."}]},
+     {t:"US$174.3 billion, 23.1% less than in 2024", ok:true, why:"This was the largest annual contraction on record."},
+     {t:"US$174.3 billion, 23.1% more than in 2024", why:"The amount is right, but aid fell in 2025. It didn’t rise."},
+     {t:"US$2.3 trillion", why:"This is far more than ODA has ever been."},
+     {t:"US$29.1 billion", why:"Germany alone gave this much. It was the largest single DAC provider in 2025."}]},
    {id:"e4u16-q29", lesson:"e4u16-l4", level:1, q:"Which author contrasted aid “planners” with “searchers”?", options:[
-     {t:"William Easterly", ok:true, why:"Right, in *The White Man’s Burden* (2006)."},
+     {t:"William Easterly", ok:true, why:"Easterly made this contrast in *The White Man’s Burden* (2006)."},
      {t:"Jeffrey Sachs", why:"Sachs argued for a planned big push."},
      {t:"Dambisa Moyo", why:"Moyo argued for phasing out aid to African governments."},
      {t:"Esther Duflo", why:"Duflo is known for randomized trials."}]},
    {id:"e4u16-q30", lesson:"e4u16-l4", level:1, q:"Which of these is one of the five principles of the Paris Declaration (2005)?", options:[
-     {t:"Harmonization", ok:true, why:"Right. The five are ownership, alignment, harmonization, managing for results and mutual accountability."},
-     {t:"Tied procurement", why:"The aid effectiveness agenda sought to reduce tied aid."},
-     {t:"Structural adjustment", why:"That was 1980s–90s lending conditionality, not a Paris principle."},
-     {t:"Non-interference", why:"That is a principle of South–South cooperation, not of the Paris Declaration."}]},
+     {t:"Harmonization", ok:true, why:"The five principles are ownership, alignment, harmonization, managing for results and mutual accountability."},
+     {t:"Tied procurement", why:"The aid effectiveness agenda tried to reduce tied aid."},
+     {t:"Structural adjustment", why:"Structural adjustment was a form of conditional lending in the 1980s–90s. It isn’t a Paris principle."},
+     {t:"Non-interference", why:"Non-interference is a principle of South–South cooperation. It isn’t in the Paris Declaration."}]},
    {id:"e4u16-q31", lesson:"e4u16-l4", level:2, q:"A ministry of health in a low-income country hosts 40 donor missions a year, each with its own reporting rules. Which Paris principle are the donors failing most clearly?", options:[
-     {t:"Harmonization", ok:true, why:"Right. Donors coordinating and simplifying their procedures is harmonization."},
-     {t:"Managing for results", why:"Possibly too, but the problem described is duplication among donors."},
+     {t:"Harmonization", ok:true, why:"Harmonization means that donors coordinate and simplify their procedures. These 40 missions with their own rules do neither."},
+     {t:"Managing for results", why:"The donors may be failing here too, but the problem described is that they duplicate each other’s work."},
      {t:"Ownership", why:"Ownership is about who sets the strategy."},
-     {t:"Mutual accountability", why:"That is about donors and recipients holding each other to commitments."}]},
+     {t:"Mutual accountability", why:"Mutual accountability means that donors and recipients hold each other to their commitments."}]},
    {id:"e4u16-q32", lesson:"e4u16-l4", level:1, q:"For what did Banerjee, Duflo and Kremer receive the 2019 economics Nobel prize?", options:[
-     {t:"Their experimental approach to alleviating global poverty", ok:true, why:"Right: the prize motivation."},
-     {t:"Studies of how institutions are formed and affect prosperity", why:"That was the 2024 prize, to Acemoglu, Johnson and Robinson."},
-     {t:"Contributions to welfare economics", why:"That was Amartya Sen’s 1998 prize."},
-     {t:"Analysis of consumption, poverty and welfare", why:"That was Angus Deaton’s 2015 prize."}]},
+     {t:"Their experimental approach to alleviating global poverty", ok:true, why:"The prize committee gave this as its reason for the award."},
+     {t:"Studies of how institutions are formed and affect prosperity", why:"Acemoglu, Johnson and Robinson received the 2024 prize for this."},
+     {t:"Contributions to welfare economics", why:"Amartya Sen received the 1998 prize for this."},
+     {t:"Analysis of consumption, poverty and welfare", why:"Angus Deaton received the 2015 prize for this."}]},
    {id:"e4u16-q33", lesson:"e4u16-l4", level:2, q:"Practice figures: in a trial, 60% of households in randomly chosen treatment villages used clean cookstoves, against 45% in control villages. What is the estimated effect?", options:[
-     {t:"15 percentage points", ok:true, why:"Right: 60 − 45 = 15 percentage points, attributable to the program in this setting because of random assignment."},
-     {t:"60%", why:"That is the treatment group’s rate, not the effect."},
-     {t:"33%", why:"That is the relative increase (15 ÷ 45), which should be labeled as such."},
-     {t:"105 percentage points", why:"That adds the two groups; the effect is the difference."}]},
+     {t:"15 percentage points", ok:true, why:"60 − 45 = 15 percentage points. The villages were assigned at random, so this difference can be attributed to the program in this setting."},
+     {t:"60%", why:"60% is the rate in the treatment group. To find the effect, compare it with the control group."},
+     {t:"33%", why:"You found the relative increase (15 ÷ 45). If you report it, you should label it as relative."},
+     {t:"105 percentage points", why:"You added the two groups. The effect is the difference between them."}]},
    {id:"e4u16-q34", lesson:"e4u16-l4", level:3, q:"A minister wants to copy a program that worked in a well-run NGO trial in another country. Which question, raised by critics such as Deaton and Cartwright, should come first?", options:[
-     {t:"Do the conditions that made it work exist here, at scale?", ok:true, why:"Right: why did it work there, and would it work here, at scale and run by government? That is the external-validity problem: the trial shows an effect in one setting, not everywhere."},
-     {t:"Was the original trial randomized?", why:"It was; the question is whether the result travels."},
-     {t:"Can we skip evaluation because the trial proved it works?", why:"Critics argue for local testing, especially at scale."},
-     {t:"Did the trial use enough decimal places?", why:"Precision isn’t the main problem; context is."}]},
+     {t:"Do the conditions that made it work exist here, at scale?", ok:true, why:"The minister should ask why the program worked there, and whether it would work here, at scale and run by government. This is the problem of external validity: a trial shows an effect in one setting, not everywhere."},
+     {t:"Was the original trial randomized?", why:"The trial was randomized. The open question is whether the result carries over to another country."},
+     {t:"Can we skip evaluation because the trial proved it works?", why:"Critics argue for testing the program locally, especially at scale."},
+     {t:"Did the trial use enough decimal places?", why:"The precision of the numbers isn’t the main problem. The minister should think about the different context."}]},
    {id:"e4u16-q35", lesson:"e4u16-l4", level:2, q:"What did the Busan Partnership (2011) say about South–South providers such as China, India and Brazil?", options:[
-     {t:"Its principles were a reference for them on a voluntary basis", ok:true, why:"Right. This brought them into the framework without binding them to DAC-style commitments."},
-     {t:"They were required to join the DAC", why:"No such requirement exists."},
-     {t:"They were excluded from the forum", why:"They took part; the outcome document addressed them."},
-     {t:"Their aid would be counted as ODA from 2012", why:"Busan did not change ODA rules."}]},
+     {t:"Its principles were a reference for them on a voluntary basis", ok:true, why:"This brought South–South providers into the framework without binding them to the kind of commitments that DAC donors make."},
+     {t:"They were required to join the DAC", why:"Busan didn’t require anyone to join the DAC."},
+     {t:"They were excluded from the forum", why:"South–South providers took part in the forum, and the outcome document addressed them."},
+     {t:"Their aid would be counted as ODA from 2012", why:"Busan didn’t change the rules for what counts as ODA."}]},
    {id:"e4u16-q36", lesson:"e4u16-l4", level:3, q:"Ana must present the debate on China’s development finance neutrally in a seminar. Which framing does that best?", options:[
-     {t:"Recipients value its speed; critics cite poor transparency; researchers compare it with DAC donors", ok:true, why:"Right. Recipients often value its speed, infrastructure and fewer policy conditions. Critics point to limited transparency and loans tied to Chinese firms. Researchers stress comparing it with DAC donors on the same measures. These are attributed positions plus a methodological point, with no side taken."},
-     {t:"China’s finance is a debt trap designed to seize assets, as critics and many Western governments have shown", why:"That is one contested claim; Unit 15 shows the evidence is disputed. Presenting it as fact is not neutral."},
-     {t:"China’s finance is purely generous and serves no strategic goals of any kind", why:"That is also one-sided; all providers pursue interests."},
-     {t:"There is no information about China’s finance at all", why:"Researchers such as AidData estimate it from project records."}]},
+     {t:"Recipients value its speed; critics cite poor transparency; researchers compare it with DAC donors", ok:true, why:"Recipients often value its speed, infrastructure and fewer policy conditions. Critics point to limited transparency and loans tied to Chinese firms. Researchers stress comparing it with DAC donors on the same measures. Ana says who holds each position and adds a point about method, so she doesn’t take a side."},
+     {t:"China’s finance is a debt trap designed to seize assets, as critics and many Western governments have shown", why:"The debt trap is one contested claim, and Unit 15 shows that the evidence is disputed. If Ana presents it as fact, she isn’t neutral."},
+     {t:"China’s finance is purely generous and serves no strategic goals of any kind", why:"This framing is one-sided too, because all providers pursue interests."},
+     {t:"There is no information about China’s finance at all", why:"There is some information. Researchers such as AidData estimate China’s finance from project records."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u16-q37", lesson:"e4u16-l5", level:1, q:"What did Acemoglu, Johnson and Robinson use to separate the effect of institutions from the effect of income in their 2001 article?", options:[
-     {t:"Historical death rates of European settlers", ok:true, why:"Right: in the colonies. Settler mortality shaped the type of colony and its institutions, but should not affect income today directly, they argued."},
-     {t:"Randomized trials in former colonies", why:"Institutions can’t be randomized; they used history."},
-     {t:"Surveys of business confidence in former colonies", why:"They used historical data on settler mortality."},
-     {t:"The HDI", why:"The outcome was income per person, and the HDI didn’t exist for the colonial period."}]},
+     {t:"Historical death rates of European settlers", ok:true, why:"These were deaths in the colonies. The authors argued that settler mortality shaped the type of colony and its institutions, but should not affect income today directly."},
+     {t:"Randomized trials in former colonies", why:"Nobody can assign institutions to countries at random, so the authors used history."},
+     {t:"Surveys of business confidence in former colonies", why:"The authors didn’t use surveys. They worked with historical data."},
+     {t:"The HDI", why:"The outcome they studied was income per person, and the HDI didn’t exist in the colonial period."}]},
    {id:"e4u16-q38", lesson:"e4u16-l5", level:1, q:"For what did Acemoglu, Johnson and Robinson receive the 2024 economics Nobel prize?", options:[
-     {t:"Studies of how institutions are formed and affect prosperity", ok:true, why:"Right: the prize motivation."},
-     {t:"Their experimental approach to alleviating poverty", why:"That was the 2019 prize."},
-     {t:"Measuring global poverty", why:"Not the prize motivation."},
-     {t:"Theories of international trade", why:"Not the prize motivation."}]},
+     {t:"Studies of how institutions are formed and affect prosperity", ok:true, why:"The prize committee gave this as its reason for the award."},
+     {t:"Their experimental approach to alleviating poverty", why:"The 2019 prize was given for this."},
+     {t:"Measuring global poverty", why:"The committee didn’t give this as its reason for the 2024 prize."},
+     {t:"Theories of international trade", why:"The committee gave the 2024 prize for something else, not for trade theory."}]},
    {id:"e4u16-q39", lesson:"e4u16-l5", level:2, q:"Which critique argues that settlers brought skills and schooling as well as institutions, so settler mortality can’t isolate the effect of institutions?", options:[
-     {t:"The human capital critique (Glaeser and others)", ok:true, why:"Right: Glaeser and co-authors (2004). If settlers carried human capital, the same historical variable affects both."},
+     {t:"The human capital critique (Glaeser and others)", ok:true, why:"Glaeser and his co-authors made this point in 2004. If settlers carried human capital with them, settler mortality affects both skills and institutions."},
      {t:"Albouy’s 2012 critique of the settler mortality data", why:"Albouy questioned how the mortality data were assembled."},
      {t:"Sachs’s geography critique", why:"Sachs stressed disease, soils and location."},
-     {t:"Piketty’s r > g", why:"That is about wealth concentration within countries."}]},
+     {t:"Piketty’s r > g", why:"Piketty’s formula is about how wealth concentrates within countries."}]},
    {id:"e4u16-q40", lesson:"e4u16-l5", level:2, q:"On the elephant curve for 1988–2008, which group is at the dip near the 80th global percentile?", options:[
-     {t:"Many in rich countries’ lower middle class", ok:true, why:"Right, together with some weak performers, though Corlett (2016) warns that the point mixes different countries."},
-     {t:"The global top 1%", why:"They are at the rising trunk on the far right."},
-     {t:"The rising middle classes of China and other Asian economies", why:"They are at the high point in the middle."},
-     {t:"The world’s poorest", why:"They are at the far left."}]},
+     {t:"Many in rich countries’ lower middle class", ok:true, why:"Some weak performers are at this point too, and Corlett (2016) warns that it mixes different countries."},
+     {t:"The global top 1%", why:"The global top 1% are at the rising trunk on the far right."},
+     {t:"The rising middle classes of China and other Asian economies", why:"These middle classes are at the high point in the middle of the curve."},
+     {t:"The world’s poorest", why:"The world’s poorest are at the far left of the curve."}]},
    {id:"e4u16-q41", lesson:"e4u16-l5", level:1, q:"In Piketty’s shorthand r > g, what are r and g?", options:[
-     {t:"The return on capital and the growth rate of the economy", ok:true, why:"Right. When r exceeds g, inherited wealth tends to grow faster than incomes from work."},
-     {t:"The rate of inflation and government spending", why:"Neither is what the symbols stand for."},
-     {t:"Remittances and grants", why:"No; r is the return on capital."},
-     {t:"The poverty rate and the Gini coefficient", why:"Those are inequality and poverty measures, not Piketty’s r and g."}]},
+     {t:"The return on capital and the growth rate of the economy", ok:true, why:"When r is higher than g, inherited wealth tends to grow faster than incomes from work."},
+     {t:"The rate of inflation and government spending", why:"Piketty’s r and g don’t stand for either of these."},
+     {t:"Remittances and grants", why:"Remittances and grants aren’t part of Piketty’s formula. The r stands for the return on capital."},
+     {t:"The poverty rate and the Gini coefficient", why:"The poverty rate and the Gini coefficient measure poverty and inequality, but they aren’t Piketty’s r and g."}]},
    {id:"e4u16-q42", lesson:"e4u16-l5", level:3, q:"Dmitri writes: “Confucian culture explains East Asia’s growth.” Which reply best reflects the lesson?", options:[
-     {t:"Test it: name a measured trait and a mechanism, and compare other explanations", ok:true, why:"Right. Weber once used Confucianism to explain stagnation; when the same culture explains opposite outcomes, it may be explaining neither. A cultural claim needs a measured, changeable trait and a mechanism, tested against institutional and policy explanations."},
-     {t:"Culture can never matter for development, so the claim should be dropped from the paper", why:"Some cultural traits, such as trust, have been measured and linked to outcomes; the issue is how to study them."},
-     {t:"He is right because the region grew fast", why:"Correlation with growth doesn’t establish a cultural cause."},
-     {t:"Culture is fixed by geography", why:"That conflates two different explanations."}]},
+     {t:"Test it: name a measured trait and a mechanism, and compare other explanations", ok:true, why:"Weber once used Confucianism to explain stagnation. If the same culture explains opposite outcomes, it may explain neither. A cultural claim needs a measured, changeable trait and a mechanism, and it should be tested against institutional and policy explanations."},
+     {t:"Culture can never matter for development, so the claim should be dropped from the paper", why:"Some cultural traits, such as trust, have been measured and linked to outcomes. The question is how to study them well."},
+     {t:"He is right because the region grew fast", why:"The region did grow fast, but this correlation doesn’t show that culture was the cause."},
+     {t:"Culture is fixed by geography", why:"This mixes up two different explanations, culture and geography."}]},
    {id:"e4u16-q43", lesson:"e4u16-l5", level:2, q:"Using the rule of 70, about how long does it take income per person to double at 7% growth a year?", options:[
-     {t:"About 10 years", ok:true, why:"Right: 70 ÷ 7 = 10."},
-     {t:"About 7 years", why:"That divides 70 by 10, not by 7."},
-     {t:"About 14 years", why:"That is 100 ÷ 7, which ignores compounding."},
-     {t:"About 49 years", why:"That multiplies 7 by 7."}]},
+     {t:"About 10 years", ok:true, why:"Divide 70 by the growth rate: 70 ÷ 7 = 10."},
+     {t:"About 7 years", why:"You divided 70 by 10. Divide it by the growth rate, 7."},
+     {t:"About 14 years", why:"You divided 100 by 7, which ignores compounding."},
+     {t:"About 49 years", why:"You multiplied 7 by 7. The rule of 70 divides 70 by the growth rate."}]},
    {id:"e4u16-q44", lesson:"e4u16-l5", level:3, q:"Priya argues in a seminar that Botswana proves institutions matter more than geography. What would make her argument strongest?", options:[
-     {t:"A mechanism, a comparison with a similar neighbor, and replies to counter-arguments", ok:true, why:"Right: it names the mechanism (how its institutions shaped decisions about diamond revenue), makes a comparison, and answers the resource and inequality counter-arguments, following the lesson’s steps."},
-     {t:"Noting that Botswana is landlocked and stopping there", why:"That only rules out one simple geographic story."},
-     {t:"Citing the 2024 Nobel prize as proof", why:"A prize recognizes research; it doesn’t settle a specific case."},
-     {t:"Arguing that Botswana’s people are naturally more honest than people in neighboring states", why:"An untestable national-character claim, which the lesson warns against."}]},
+     {t:"A mechanism, a comparison with a similar neighbor, and replies to counter-arguments", ok:true, why:"The argument then explains how Botswana’s institutions shaped decisions about diamond revenue. It also makes a comparison and answers the counter-arguments about resources and inequality. These are the steps from the lesson."},
+     {t:"Noting that Botswana is landlocked and stopping there", why:"This fact only rules out one simple story about geography."},
+     {t:"Citing the 2024 Nobel prize as proof", why:"A prize recognizes research, but it doesn’t settle a specific case."},
+     {t:"Arguing that Botswana’s people are naturally more honest than people in neighboring states", why:"This is a claim about national character that nobody can test. The lesson warns against claims like this."}]},
    {id:"e4u16-q45", lesson:"e4u16-l5", level:1, q:"Which statement about global inequality is most accurate?", options:[
-     {t:"Gaps between countries mostly widened until about 2000, then began to narrow", ok:true, why:"Right: for most of the last two centuries the gap widened (Pritchett’s “divergence, big time”), but since about 2000 many poorer countries have grown faster than rich ones."},
-     {t:"Inequality between countries has fallen steadily since 1800", why:"Between-country gaps grew for most of that period."},
-     {t:"Global inequality means only inequality within countries", why:"It can mean between countries, within them, or among all the world’s people."},
-     {t:"The elephant curve shows that everyone gained equally from globalization since 1988", why:"It shows very unequal gains across the distribution."}]}
+     {t:"Gaps between countries mostly widened until about 2000, then began to narrow", ok:true, why:"The gap widened for most of the last two centuries, which Pritchett called “divergence, big time”. Since about 2000, many poorer countries have grown faster than rich ones."},
+     {t:"Inequality between countries has fallen steadily since 1800", why:"The gaps between countries grew for most of that period."},
+     {t:"Global inequality means only inequality within countries", why:"Global inequality can mean inequality between countries, within them, or among all the world’s people."},
+     {t:"The elephant curve shows that everyone gained equally from globalization since 1988", why:"The elephant curve shows that the gains were very unequal across the distribution."}]}
   ]
 });

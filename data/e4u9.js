@@ -86,55 +86,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u9-l1-x1", type:"sort", q:"Which theory makes each claim?", buckets:["Functionalism (Mitrany)","Neofunctionalism (Haas)","Rational design","Principal–agent theory"], items:[
-      {t:"Peace grows best from separate agencies, each shaped by a practical task such as health or transport.", b:0, why:"That is Mitrany’s working peace system: task by task, with the function deciding the form."},
-      {t:"Integrating coal and steel creates pressure from business groups to integrate transport and trade too.", b:1, why:"Spillover driven by self-interested groups is Haas’s neofunctionalism."},
-      {t:"When the future is very uncertain, states write more escape clauses into agreements.", b:2, why:"This links a cooperation problem (uncertainty) to a design feature (flexibility). That link is the rational design argument."},
-      {t:"An agency’s staff may pursue their own goals unless states monitor them through reports and budgets.", b:3, why:"Agency slack and control mechanisms are the core of principal–agent theory."},
-      {t:"Weighted voting gives the biggest contributors more control so that they are willing to pay.", b:2, why:"Voting rules solve a problem of distribution and participation. Choosing them is a design choice in the sense of Koremenos, Lipson and Snidal."},
-      {t:"Supranational officials actively propose the next step of integration.", b:1, why:"“Cultivated spillover” by supranational actors is a neofunctionalist mechanism."}
+      {t:"Peace grows best from separate agencies, each shaped by a practical task such as health or transport.", b:0, why:"Mitrany described a “working peace system” that grows task by task. In his view, the function of an agency decides its form."},
+      {t:"Integrating coal and steel creates pressure from business groups to integrate transport and trade too.", b:1, why:"Self-interested groups push integration into the next sector here. Haas’s neofunctionalism calls this spillover."},
+      {t:"When the future is very uncertain, states write more escape clauses into agreements.", b:2, why:"This claim links a cooperation problem (uncertainty) to a design feature (flexibility), and that’s how the rational design argument works."},
+      {t:"An agency’s staff may pursue their own goals unless states monitor them through reports and budgets.", b:3, why:"Principal–agent theory asks how much slack an agency has and how states can control it."},
+      {t:"Weighted voting gives the biggest contributors more control so that they are willing to pay.", b:2, why:"Voting rules help to solve a problem of distribution and participation. Koremenos, Lipson and Snidal treat them as a choice of design."},
+      {t:"Supranational officials actively propose the next step of integration.", b:1, why:"When supranational officials push integration forward, neofunctionalists call it “cultivated spillover”."}
     ]},
     {id:"e4u9-l1-x2", type:"match", q:"Match each work to its author or editors.", pairs:[
-      ["*A Working Peace System* (1943)","David Mitrany","The founding text of functionalism, written during the Second World War."],
-      ["*The Uniting of Europe* (1958)","Ernst B. Haas","Haas’s study of the European Coal and Steel Community, the basis of neofunctionalism."],
-      ["*The Choice for Europe* (1998)","Andrew Moravcsik","The main statement of liberal intergovernmentalism."],
-      ["“The Rational Design of International Institutions” (2001)","Koremenos, Lipson & Snidal","Their special issue of *International Organization*."],
-      ["*Delegation and Agency in International Organizations* (2006)","Hawkins, Lake, Nielson & Tierney","The standard edited volume applying principal–agent theory to IOs."]
+      ["*A Working Peace System* (1943)","David Mitrany","Mitrany wrote it during the Second World War, and functionalism was founded on it."],
+      ["*The Uniting of Europe* (1958)","Ernst B. Haas","Haas studied the European Coal and Steel Community in this book, and it became the basis of neofunctionalism."],
+      ["*The Choice for Europe* (1998)","Andrew Moravcsik","This book is the main statement of liberal intergovernmentalism."],
+      ["“The Rational Design of International Institutions” (2001)","Koremenos, Lipson & Snidal","It appeared in the special issue of *International Organization* that they edited."],
+      ["*Delegation and Agency in International Organizations* (2006)","Hawkins, Lake, Nielson & Tierney","This is the standard edited volume that applies principal–agent theory to IOs."]
     ]},
     {id:"e4u9-l1-x3", type:"mcq", q:"Negotiators of a new regional fisheries agreement cannot predict how fish stocks will respond to warming seas. Rational design theory predicts they will most likely include…", options:[
-      {t:"Flexibility provisions, such as review clauses and the right to adjust catch limits", ok:true, why:"Right. Uncertainty about the state of the world is the classic reason for flexibility in Koremenos, Lipson and Snidal’s framework."},
-      {t:"Universal membership open to every state in the world", why:"Membership is driven by other problems, such as who must take part for the deal to work. Uncertainty points to flexibility."},
-      {t:"No secretariat at all, because experts cannot help", why:"Uncertainty is usually a reason to centralize information, for example in a scientific committee. It is not a reason to abolish information."},
-      {t:"A permanent ban on changing the agreement", why:"A rigid agreement is the opposite of what uncertainty calls for: it would break when conditions change."}
+      {t:"Flexibility provisions, such as review clauses and the right to adjust catch limits", ok:true, why:"The negotiators don’t know what the world will look like. In Koremenos, Lipson and Snidal’s framework, this kind of uncertainty is the classic reason for flexibility."},
+      {t:"Universal membership open to every state in the world", why:"Other problems decide the membership, such as who must take part for the deal to work. Uncertainty points to flexibility."},
+      {t:"No secretariat at all, because experts cannot help", why:"When things are uncertain, states usually want to collect information in one place, for example in a scientific committee. They still need the experts."},
+      {t:"A permanent ban on changing the agreement", why:"If nobody can change the agreement, it will break when conditions change. Uncertainty calls for the opposite."}
     ]},
     {id:"e4u9-l1-x4", type:"order", q:"Put this neofunctionalist story of integration in order.", items:[
-      {t:"Six states pool their coal and steel industries under a common authority.", why:"The first sectoral step, as in the European Coal and Steel Community of 1951."},
-      {t:"Firms find that different national transport rules and tariffs get in the way of the shared market.", why:"Functional spillover: the first step creates problems in linked sectors."},
-      {t:"Business associations start lobbying at the new European level, not only at home.", why:"Political spillover: groups shift their expectations and activities to the new center."},
-      {t:"Responding to this pressure, supranational officials propose rules for the linked sectors and broker a deal.", why:"Cultivated spillover: the new institution pushes the process forward."},
-      {t:"Governments agree to extend integration to a wider common market.", why:"The result: a deeper and wider union, as with the treaties of 1957."}
+      {t:"Six states pool their coal and steel industries under a common authority.", why:"This is the first step, in just one sector. The European Coal and Steel Community of 1951 began like this."},
+      {t:"Firms find that different national transport rules and tariffs get in the way of the shared market.", why:"This is functional spillover. The first step creates problems in sectors that are linked to it."},
+      {t:"Business associations start lobbying at the new European level, not only at home.", why:"This is political spillover. Groups now expect more from the new center, and they move their activities there."},
+      {t:"Responding to this pressure, supranational officials propose rules for the linked sectors and broker a deal.", why:"This is cultivated spillover. The new institution itself pushes the process forward."},
+      {t:"Governments agree to extend integration to a wider common market.", why:"In the end, the union is deeper and wider, as with the treaties of 1957."}
     ]},
     {id:"e4u9-l1-x5", type:"mcq", q:"Members of an international agency complain that its staff keep starting projects the governing board never approved. In principal–agent terms, which response targets the problem most directly?", options:[
-      {t:"Require prior approval and add independent evaluation", ok:true, why:"Yes. Prior board approval for new projects and an evaluation office reporting to the board tighten the mandate and add monitoring, two standard controls against slippage."},
-      {t:"Double the agency’s unearmarked budget", why:"More unconditional money usually increases the agent’s room to act; it does not control slack."},
-      {t:"Let the agency’s head choose who sits on the board", why:"That would let the agent pick its own principals, weakening control even further."},
-      {t:"Do nothing, because agents always follow their principals", why:"The whole theory starts from the risk that agents have their own preferences."}
+      {t:"Require prior approval and add independent evaluation", ok:true, why:"If the board must approve new projects first, the mandate gets tighter. An evaluation office that reports to the board adds monitoring. Both are standard controls against slippage."},
+      {t:"Double the agency’s unearmarked budget", why:"With more money and no conditions, the staff usually get more room to act. This doesn’t control slack."},
+      {t:"Let the agency’s head choose who sits on the board", why:"Then the agent could pick its own principals, and their control would get even weaker."},
+      {t:"Do nothing, because agents always follow their principals", why:"Agents don’t always follow their principals. The whole theory starts from the risk that they have preferences of their own."}
     ]},
     {id:"e4u9-l1-x6", type:"spot", q:"A student essay explains why an international organization exists. Tap the claims that **commit the functionalist fallacy or ignore power**.", ask:"weak reasoning", parts:[
-      {t:"The organization lowers the cost of sharing weather data among its members.", flag:false, why:"A reasonable description of a function it performs. The problem only arises if you conclude it was created for that reason without evidence."},
+      {t:"The organization lowers the cost of sharing weather data among its members.", flag:false, why:"This is a reasonable description of a function. It only becomes a problem if you conclude, without evidence, that the organization was created for this reason."},
       " ",
-      {t:"Because it lowers these costs, this must be the reason states created it.", flag:true, why:"The functionalist fallacy: a useful effect today is not proof of the founders’ intentions. Check the negotiating record."},
+      {t:"Because it lowers these costs, this must be the reason states created it.", flag:true, why:"This is the functionalist fallacy. A useful effect today doesn’t prove what the founders intended, so check the negotiating record."},
       " ",
-      {t:"The founding conference records show that delegates argued mainly about data sharing.", flag:false, why:"This is exactly the kind of evidence that can support a functional explanation."},
+      {t:"The founding conference records show that delegates argued mainly about data sharing.", flag:false, why:"Records like these are the kind of evidence that can support a functional explanation."},
       " ",
-      {t:"Since the issue is technical, no state had anything to win or lose.", flag:true, why:"Technical issues still have distributional stakes (who pays, whose standards win). This is the classic critique of Mitrany."},
+      {t:"Since the issue is technical, no state had anything to win or lose.", flag:true, why:"Even on technical issues, states can win or lose, because somebody has to pay and somebody’s standards are chosen. This is the classic critique of Mitrany."},
       " ",
-      {t:"The two largest contributors insisted on weighted voting before they would join.", flag:false, why:"Evidence about power and bargaining over design: a strong point, not a flaw."}
+      {t:"The two largest contributors insisted on weighted voting before they would join.", flag:false, why:"This sentence gives evidence about power and about bargaining over the design, so it makes the essay stronger."}
     ]},
     {id:"e4u9-l1-x7", type:"mcq", q:"Why can an IO secretariat sometimes act more freely on the very issues where its member states disagree most?", options:[
-      {t:"Because divided principals cannot agree on instructions or sanctions", ok:true, why:"Right. With many principals, reining in the agent needs agreement among them; division weakens control."},
-      {t:"Because international law gives secretariats a veto over divisive issues", why:"No secretariat has such a veto. The freedom comes from the politics of control, not from a legal power."},
-      {t:"Because divided states stop paying, so the agency has more money", why:"Funding cuts usually reduce an agency’s capacity; they do not explain greater freedom."},
-      {t:"Because agents only obey principals who agree with each other in advance", why:"Agents are formally bound either way; the point is that disagreement makes it hard for principals to enforce their will."}
+      {t:"Because divided principals cannot agree on instructions or sanctions", ok:true, why:"An IO has many principals. They have to agree before they can rein in the agent, so their control is weaker when they’re divided."},
+      {t:"Because international law gives secretariats a veto over divisive issues", why:"No secretariat has a veto like this. The freedom comes from the politics of control, not from a legal power."},
+      {t:"Because divided states stop paying, so the agency has more money", why:"When states cut the funding, an agency can usually do less. That doesn’t explain why it would be freer."},
+      {t:"Because agents only obey principals who agree with each other in advance", why:"Agents are formally bound in both cases. But when the principals disagree, it’s hard for them to enforce their will."}
     ]},
     {id:"e4u9-l1-x8", type:"explain", q:"Why would governments that prize their sovereignty give an international organization’s staff the power to act? Explain using principal–agent theory, including what can go wrong and how states try to keep control.", size:"3–5 sentences", hint:"Who hires whom, what does the agent offer, and what does it cost?", model:"In principal–agent theory, member states are principals who hire an IO as their agent through a treaty, a mandate and a budget. They delegate because agents bring expertise, save time, make promises credible and let states avoid blame for unpopular decisions. The cost is agency slack: the agent may shirk or pursue its own preferences. States reduce slack with controls such as appointing leaders, tight mandates, budgets, reporting rules and evaluation offices. But an IO answers to many states at once. When this collective principal disagrees, it can’t agree to rein the agent in, so secretariats often have most room where members are most divided.", points:["Identifies states as principals and the IO as agent", "Gives at least two reasons to delegate, such as expertise or credibility", "Explains agency slack (shirking or slipping)", "Names at least one control", "Explains how a divided collective principal gives the agent room"]}
    ],
@@ -235,52 +235,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u9-l2-x1", type:"sort", q:"Which source of authority does each claim mainly rest on?", buckets:["Rational-legal","Delegated","Moral","Expert"], items:[
-      {t:"“Our decision followed the procedure set out in the rules, applied the same way to every member.”", b:0, why:"Authority from impersonal, impartial rules is rational-legal."},
-      {t:"“The member states gave us this mandate in last year’s resolution.”", b:1, why:"Authority lent by states for a task is delegated authority."},
-      {t:"“We speak for refugees, who have no state to speak for them.”", b:2, why:"Claiming to defend shared values above national interests is moral authority."},
-      {t:"“Our statisticians’ model shows that the debt is unsustainable.”", b:3, why:"Specialized knowledge and data are the basis of expert authority."},
-      {t:"“Our epidemiologists judge that the outbreak meets the criteria.”", b:3, why:"Professional scientific judgment is expert authority."}
+      {t:"“Our decision followed the procedure set out in the rules, applied the same way to every member.”", b:0, why:"This claim rests on impersonal rules that are the same for everyone, so the authority is rational-legal."},
+      {t:"“The member states gave us this mandate in last year’s resolution.”", b:1, why:"The states lent the organization their authority for a task, so it’s delegated."},
+      {t:"“We speak for refugees, who have no state to speak for them.”", b:2, why:"The speaker claims to defend shared values above national interests, and that’s moral authority."},
+      {t:"“Our statisticians’ model shows that the debt is unsustainable.”", b:3, why:"This claim rests on specialized knowledge and data, so the authority comes from experts."},
+      {t:"“Our epidemiologists judge that the outbreak meets the criteria.”", b:3, why:"The decision rests on the professional judgment of scientists, so this is expert authority."}
     ]},
     {id:"e4u9-l2-x2", type:"match", q:"Match each pathology to the example that illustrates it.", pairs:[
-      ["Irrationality of rationalization","Staff complete every checklist step while a crisis outruns the procedure","Rules followed for their own sake, even when they defeat the mission."],
-      ["Universalism","One reform template is applied to very different economies","A single general model ignoring local context."],
-      ["Normalization of deviance","Repeated small exceptions to safety rules become standard practice","Deviance turns into routine, raising risk."],
-      ["Insulation","An agency judges success only by its own indicators and ignores outside criticism","No feedback from the environment."],
-      ["Cultural contestation","Economists and human rights specialists inside one agency push opposite priorities","Clashing sub-cultures inside the organization."]
+      ["Irrationality of rationalization","Staff complete every checklist step while a crisis outruns the procedure","The staff follow the rules for their own sake, even when this defeats the mission."],
+      ["Universalism","One reform template is applied to very different economies","The agency uses a single general model and ignores the local context."],
+      ["Normalization of deviance","Repeated small exceptions to safety rules become standard practice","Breaking the rules has become routine, and that raises the risk."],
+      ["Insulation","An agency judges success only by its own indicators and ignores outside criticism","The agency doesn’t get any feedback from the world around it."],
+      ["Cultural contestation","Economists and human rights specialists inside one agency push opposite priorities","Two groups inside the organization have different cultures, and these clash."]
     ]},
     {id:"e4u9-l2-x3", type:"mcq", q:"Mei reads that a UN agency’s new definition of “internally displaced person” changed which people received aid. Which kind of IO power does this illustrate best?", options:[
-      {t:"The power to classify", ok:true, why:"Right. Defining a category decides who counts and who is helped, one of Barnett and Finnemore’s three mechanisms."},
-      {t:"The power to impose sanctions", why:"Only the Security Council can impose UN sanctions; a definition works through categories, not coercion."},
-      {t:"Delegated military power", why:"Nothing in the case involves force. The effect comes from a label."},
-      {t:"Weighted voting", why:"Weighted voting is a rule for decisions among states, not a way of defining categories of people."}
+      {t:"The power to classify", ok:true, why:"When you define a category, you decide who counts and who gets help. This is one of Barnett and Finnemore’s three mechanisms."},
+      {t:"The power to impose sanctions", why:"Only the Security Council can impose UN sanctions. A definition doesn’t force anyone, but works through categories."},
+      {t:"Delegated military power", why:"The case doesn’t involve any force. The definition is a label, and the label had this effect."},
+      {t:"Weighted voting", why:"Weighted voting is a rule for how states decide. It doesn’t define categories of people."}
     ]},
-    {id:"e4u9-l2-x4", type:"number", q:"At the IMF, the United States holds about 16.49% of votes and major decisions need 85%. If the US votes no, what is the **largest share of votes**, in percent, that a “yes” side could reach?", answer:83.51, tol:0.02, unit:"%", why:"100 − 16.49 = 83.51%. That is below 85%, which is why the US can block major decisions alone.", wrongs:[
-      {v:68.51, tol:0.02, why:"That is 85 − 16.49. It doesn’t answer the question: the maximum “yes” share is everything except the US vote."},
-      {v:16.49, tol:0.02, why:"That is the US share itself, not what the others can reach."},
-      {v:1.49, tol:0.02, why:"That is 16.49 − 15, how far the US is above the 15% blocking line, not the size of the “yes” side."}
+    {id:"e4u9-l2-x4", type:"number", q:"At the IMF, the United States holds about 16.49% of votes and major decisions need 85%. If the US votes no, what is the **largest share of votes**, in percent, that a “yes” side could reach?", answer:83.51, tol:0.02, unit:"%", why:"100 − 16.49 = 83.51%. This is below 85%, so the US can block major decisions alone.", wrongs:[
+      {v:68.51, tol:0.02, why:"You calculated 85 − 16.49. The largest “yes” side is everyone except the US, so take the US share away from all the votes."},
+      {v:16.49, tol:0.02, why:"You gave the share of the US itself. The question asks what all the others can reach together."},
+      {v:1.49, tol:0.02, why:"You calculated 16.49 − 15, which shows how far the US is above the 15% it needs for blocking. The question asks for the size of the “yes” side."}
     ], hint2:"Subtract the US share from 100%."},
     {id:"e4u9-l2-x5", type:"mcq", q:"Which statement best captures Barnett and Finnemore’s argument about the UN Secretariat and Rwanda in 1994?", options:[
-      {t:"Its culture of impartiality helped block a strong response", ok:true, why:"Yes. It presented the situation as a two-sided civil war rather than genocide. They locate part of the failure in the Secretariat’s bureaucratic culture, alongside the choices of states."},
-      {t:"The Secretariat secretly wanted the genocide to happen", why:"No. Their point is that normal bureaucratic features can produce terrible outcomes without any such intention."},
-      {t:"Only the Security Council’s members were to blame, never the staff", why:"They argue the Secretariat itself contributed; the UN’s 1999 inquiry also criticized both."},
-      {t:"The Secretariat had the legal power to send troops but refused", why:"The Secretariat cannot deploy troops on its own; only the Council authorizes missions."}
+      {t:"Its culture of impartiality helped block a strong response", ok:true, why:"The Secretariat presented the situation as a two-sided civil war and not as genocide. Barnett and Finnemore see part of the failure in its bureaucratic culture, alongside the choices of states."},
+      {t:"The Secretariat secretly wanted the genocide to happen", why:"Barnett and Finnemore don’t claim this. Their point is that normal features of a bureaucracy can lead to terrible outcomes without any such intention."},
+      {t:"Only the Security Council’s members were to blame, never the staff", why:"Barnett and Finnemore argue that the Secretariat itself contributed. The UN’s 1999 inquiry also criticized both."},
+      {t:"The Secretariat had the legal power to send troops but refused", why:"The Secretariat can’t send troops on its own. Only the Council can authorize a mission."}
     ]},
     {id:"e4u9-l2-x6", type:"spot", q:"A briefing paper describes the World Bank. Tap the claims that are **inaccurate or unsupported**.", ask:"inaccurate or unsupported", parts:[
-      {t:"The Bank began by lending for post-war reconstruction.", flag:false, why:"Correct: reconstruction was its first task in the 1940s."},
+      {t:"The Bank began by lending for post-war reconstruction.", flag:false, why:"The paper is right about this. Reconstruction was the Bank’s first task in the 1940s."},
       " ",
-      {t:"Every member has an equal vote on its board.", flag:true, why:"Incorrect. Votes are weighted by shareholding, so large shareholders have more."},
+      {t:"Every member has an equal vote on its board.", flag:true, why:"Votes depend on how many shares a member holds, so large shareholders have more of them."},
       " ",
-      {t:"It created an Inspection Panel in 1993, after controversy over the Narmada dam project.", flag:false, why:"Correct, and a good example of protest reshaping an IO."},
+      {t:"It created an Inspection Panel in 1993, after controversy over the Narmada dam project.", flag:false, why:"The date and the reason are both right. This is a good example of how protest can reshape an IO."},
       " ",
-      {t:"Its move into governance and climate proves it no longer listens to shareholders.", flag:true, why:"Unsupported. Mission expansion can reflect shareholder demands, staff ideas or both; it proves nothing on its own."},
+      {t:"Its move into governance and climate proves it no longer listens to shareholders.", flag:true, why:"The paper can’t support this. A mission can grow because of what shareholders want, because of staff ideas or because of both, so the growth proves nothing on its own."},
       " ",
-      {t:"Critics such as Weaver argue that a gap between its rhetoric and its practice is built into its situation.", flag:false, why:"A fair summary of the “hypocrisy trap” argument, attributed to its author."}
+      {t:"Critics such as Weaver argue that a gap between its rhetoric and its practice is built into its situation.", flag:false, why:"This is a fair summary of the “hypocrisy trap” argument, and it names the author."}
     ]},
     {id:"e4u9-l2-x7", type:"mcq", q:"A principal–agent scholar and a constructivist both study why an IO kept recommending the same reforms after they failed. What would the constructivist most likely add?", options:[
-      {t:"That the staff’s shared ideas made the reforms look right", ok:true, why:"Right. Professional culture made them look right from inside, regardless of what members wanted. Constructivists look at ideas, culture and expertise inside the bureaucracy, not only at state control."},
-      {t:"That the member states must have secretly ordered the failed reforms", why:"That is an extreme principal–agent reading and needs evidence; it is not what a constructivist adds."},
-      {t:"That bureaucracies never have their own ideas", why:"The opposite: constructivists argue that they do."},
-      {t:"That the reforms failed because the IO had no budget", why:"Budget is a control lever; it does not explain why the same advice persisted."}
+      {t:"That the staff’s shared ideas made the reforms look right", ok:true, why:"The staff’s professional culture made the reforms look right from the inside, whatever the members wanted. Constructivists look at ideas, culture and expertise in the bureaucracy, and not only at state control."},
+      {t:"That the member states must have secretly ordered the failed reforms", why:"This is an extreme principal–agent reading, and it would need evidence. A constructivist would add something else."},
+      {t:"That bureaucracies never have their own ideas", why:"Constructivists argue the opposite. They say that bureaucracies do have ideas of their own."},
+      {t:"That the reforms failed because the IO had no budget", why:"States can use the budget to control an IO, but it doesn’t explain why the same advice kept coming."}
     ]},
     {id:"e4u9-l2-x8", type:"explain", q:"Barnett and Finnemore argue that IO failures often come from normal bureaucratic features, not only from bad people or bad states. Explain this idea, using one of their cases: UNHCR’s “repatriation culture” or the UN Secretariat and Rwanda in 1994.", size:"3–5 sentences", hint:"Could ordinary rules, applied faithfully, produce the harm?", model:"Barnett and Finnemore see IOs as bureaucracies with authority of their own, drawn from rules, delegation, moral claims and expertise. The same features that make them powerful can make them fail, and they call these failures pathologies. In 1994 the UN Secretariat, guided by an institutional ideology of impartiality, presented Rwanda to the Security Council as a civil war between two sides. They argue that this framing helped prevent a quick or strong response to the genocide against the Tutsi. Nobody needs to intend harm: in their argument, ordinary rules, applied faithfully, can produce it. So the remedy lies in changing how the bureaucracy works, not only in blaming individuals.", points:["Explains that IOs are bureaucracies with their own authority", "Explains that their strengths can become pathologies", "Describes one of the cases accurately, attributed to Barnett and Finnemore", "Says harm can come from ordinary rules, not bad intentions", "Draws a conclusion about remedies"]}
    ],
@@ -369,54 +369,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u9-l3-x1", type:"match", q:"Match each piece of UN vocabulary to its meaning.", pairs:[
-      ["Penholder","The Council member that drafts texts on a file","Usually France, the UK or the US, sometimes with an elected co-penholder."],
-      ["Arria-formula meeting","An informal Council meeting to hear outside voices","Named after Venezuela’s ambassador Diego Arria (1992)."],
-      ["E10","The ten elected Council members","They serve two-year terms, elected by the General Assembly."],
-      ["Veto initiative","An automatic Assembly debate after any veto","Created by resolution 76/262 in April 2022."],
-      ["Straw poll","An informal Council vote to encourage or discourage a candidate","Used in Secretary-General selection since 1981."]
+      ["Penholder","The Council member that drafts texts on a file","The penholder is usually France, the UK or the US, sometimes together with an elected member."],
+      ["Arria-formula meeting","An informal Council meeting to hear outside voices","The name comes from Venezuela’s ambassador Diego Arria (1992)."],
+      ["E10","The ten elected Council members","The General Assembly elects them, and each one serves for two years."],
+      ["Veto initiative","An automatic Assembly debate after any veto","Resolution 76/262 created it in April 2022."],
+      ["Straw poll","An informal Council vote to encourage or discourage a candidate","The Council has used straw polls in the selection of the Secretary-General since 1981."]
     ]},
     {id:"e4u9-l3-x2", type:"sort", q:"Which reform group is most likely to make each statement?", buckets:["G4","Uniting for Consensus","African Common Position"], items:[
-      {t:"“We seek permanent seats for Brazil, Germany, India and Japan.”", b:0, why:"The G4 support one another’s bids for permanent seats."},
-      {t:"“Adding permanent members would only multiply privilege; expand the elected seats instead.”", b:1, why:"Opposition to new permanent seats is Uniting for Consensus’s core position."},
-      {t:"“Our continent must have two permanent seats with the same rights as the current five.”", b:2, why:"This is the Ezulwini Consensus of 2005."},
-      {t:"“Longer, renewable elected terms are a fair compromise.”", b:1, why:"Uniting for Consensus proposes elected seats with longer terms. It offers them as an alternative to new permanent seats."},
-      {t:"“As long as the veto exists, new permanent members should have it too.”", b:2, why:"The African position asks for all prerogatives, including the veto, while it exists."}
+      {t:"“We seek permanent seats for Brazil, Germany, India and Japan.”", b:0, why:"These four countries are the G4, and they support one another’s bids for permanent seats."},
+      {t:"“Adding permanent members would only multiply privilege; expand the elected seats instead.”", b:1, why:"The core position of Uniting for Consensus is that it opposes new permanent seats."},
+      {t:"“Our continent must have two permanent seats with the same rights as the current five.”", b:2, why:"The African states agreed on this in the Ezulwini Consensus of 2005."},
+      {t:"“Longer, renewable elected terms are a fair compromise.”", b:1, why:"Uniting for Consensus offers elected seats with longer terms as an alternative to new permanent seats."},
+      {t:"“As long as the veto exists, new permanent members should have it too.”", b:2, why:"The African position asks for all the rights of the current permanent members. That includes the veto for as long as it exists."}
     ]},
-    {id:"e4u9-l3-x3", type:"number", q:"Under Article 108, a Charter amendment must first be adopted by two-thirds of the **members** of the General Assembly. With 193 members, what is the **smallest number** of “yes” votes needed?", answer:129, tol:0, unit:"votes", why:"Two-thirds of 193 is 128.67. You cannot cast a fraction of a vote, so you need the next whole number: 129. Then two-thirds of members, including all five permanent members, must ratify.", wrongs:[
-      {v:128, tol:0, why:"128 is less than two-thirds of 193 (128.67). Round up, not down."},
-      {v:97, tol:0, why:"97 is a simple majority of 193, not two-thirds."},
-      {v:9, tol:0, why:"Nine is the Security Council threshold for adopting a resolution, not the Assembly threshold for an amendment."}
+    {id:"e4u9-l3-x3", type:"number", q:"Under Article 108, a Charter amendment must first be adopted by two-thirds of the **members** of the General Assembly. With 193 members, what is the **smallest number** of “yes” votes needed?", answer:129, tol:0, unit:"votes", why:"Two-thirds of 193 is 128.67. Nobody can cast part of a vote, so take the next whole number, 129. After that, two-thirds of the members must ratify the amendment, including all five permanent members.", wrongs:[
+      {v:128, tol:0, why:"128 is a little less than two-thirds of 193 (128.67), so you need to round up, not down."},
+      {v:97, tol:0, why:"You worked out a simple majority of 193, but an amendment needs two-thirds."},
+      {v:9, tol:0, why:"The Security Council needs nine votes to adopt a resolution. The question asks about an amendment in the Assembly."}
     ], hint2:"Multiply 193 by 2/3 and round up to a whole vote."},
     {id:"e4u9-l3-x4", type:"order", q:"Put the steps of the Secretary-General’s selection in order.", items:[
-      {t:"The presidents of the General Assembly and the Security Council send a joint letter opening the process.", why:"The formal start; in the current race it was sent in November 2025."},
-      {t:"States nominate candidates, whose CVs and vision statements are made public.", why:"Public nomination has been the practice since the 2015 reforms."},
-      {t:"Candidates take part in public dialogues with member states.", why:"Introduced in 2016 to make the process more transparent."},
-      {t:"The Council holds straw polls, later with color-coded ballots for the permanent members.", why:"Informal votes that reveal who might be vetoed."},
-      {t:"The Council adopts a resolution recommending one candidate.", why:"Article 97: the recommendation comes from the Council."},
-      {t:"The General Assembly appoints the new Secretary-General.", why:"The final, formal step."}
+      {t:"The presidents of the General Assembly and the Security Council send a joint letter opening the process.", why:"The process formally starts with this letter. In the current race, it was sent in November 2025."},
+      {t:"States nominate candidates, whose CVs and vision statements are made public.", why:"States have nominated their candidates publicly since the reforms of 2015."},
+      {t:"Candidates take part in public dialogues with member states.", why:"These dialogues were introduced in 2016 to make the process more transparent."},
+      {t:"The Council holds straw polls, later with color-coded ballots for the permanent members.", why:"These informal votes show which candidates might be vetoed."},
+      {t:"The Council adopts a resolution recommending one candidate.", why:"Under Article 97, the Council recommends a candidate."},
+      {t:"The General Assembly appoints the new Secretary-General.", why:"The Assembly formally appoints the new Secretary-General, and that’s the last step."}
     ]},
     {id:"e4u9-l3-x5", type:"mcq", q:"An agency receives most of its money as voluntary contributions earmarked for donors’ chosen projects. What is the most likely consequence?", options:[
-      {t:"Donors gain more say, and core work may be underfunded", ok:true, why:"Right. Earmarking shifts control toward donors and away from the governing body’s overall plan."},
-      {t:"Every member gains an equal say over how money is spent", why:"Earmarking does the opposite: the donor decides where its money goes."},
-      {t:"The agency becomes legally independent of its members", why:"Funding type does not change the agency’s legal status."},
-      {t:"Its budget becomes more predictable than an assessed budget", why:"Voluntary money is usually less predictable, since donors decide each year."}
+      {t:"Donors gain more say, and core work may be underfunded", ok:true, why:"With earmarked money, donors get more control over the work, and the governing body’s overall plan has less influence."},
+      {t:"Every member gains an equal say over how money is spent", why:"Earmarking does the opposite, because each donor decides where its own money goes."},
+      {t:"The agency becomes legally independent of its members", why:"The type of funding doesn’t change the legal status of an agency."},
+      {t:"Its budget becomes more predictable than an assessed budget", why:"Voluntary money is usually less predictable, because donors decide again every year."}
     ]},
     {id:"e4u9-l3-x6", type:"spot", q:"A practice news story reports on the UN. Tap the claims that are **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"The UN ordered all countries to adopt the new climate targets, the Assembly resolution said.", flag:true, why:"Misleading. General Assembly resolutions on such matters are recommendations; on matters like this, only Security Council decisions can bind all members."},
+      {t:"The UN ordered all countries to adopt the new climate targets, the Assembly resolution said.", flag:true, why:"On matters like this, resolutions of the General Assembly are only recommendations. Only decisions of the Security Council can bind all members."},
       " ",
-      {t:"The General Assembly appoints the Secretary-General. It acts on the Security Council’s recommendation.", flag:false, why:"Correct: this is Article 97."},
+      {t:"The General Assembly appoints the Secretary-General. It acts on the Security Council’s recommendation.", flag:false, why:"The story gets this right. The rule is in Article 97."},
       " ",
-      {t:"Because the US pays 22% of the regular budget, it has 22% of the votes in the Assembly.", flag:true, why:"Wrong. Every member has one vote in the Assembly, whatever it pays."},
+      {t:"Because the US pays 22% of the regular budget, it has 22% of the votes in the Assembly.", flag:true, why:"In the Assembly, every member has one vote, whatever it pays."},
       " ",
-      {t:"Peacekeeping is financed by a separate assessed budget.", flag:false, why:"Correct, with a special scale in which the permanent members pay a premium."},
+      {t:"Peacekeeping is financed by a separate assessed budget.", flag:false, why:"The story gets this right. There’s a special scale for peacekeeping, and the permanent members pay a premium."},
       " ",
-      {t:"The UN80 initiative was launched by the Secretary-General in 2025.", flag:false, why:"Correct: it was launched in March 2025."}
+      {t:"The UN80 initiative was launched by the Secretary-General in 2025.", flag:false, why:"The story gets this right. The initiative was launched in March 2025."}
     ]},
     {id:"e4u9-l3-x7", type:"mcq", q:"Why has Security Council reform made so little progress despite broad agreement that the Council should change?", options:[
-      {t:"High thresholds plus regional rivalries", ok:true, why:"Yes. Reform needs every permanent member’s ratification, and rival groups prefer no deal to one that favors their neighbors. The Article 108 rules and regional rivalries together create the deadlock."},
-      {t:"No state has ever proposed a reform model", why:"Many models exist (G4, Uniting for Consensus, the African position, L.69 and others)."},
-      {t:"The Charter forbids any change to the Security Council", why:"The Charter can be amended; it was in 1965, when the Council grew from 11 to 15 members."},
-      {t:"The Secretary-General has vetoed every proposal", why:"The Secretary-General has no vote or veto on Charter amendments."}
+      {t:"High thresholds plus regional rivalries", ok:true, why:"Every permanent member must ratify a reform, and the rival groups would rather have no deal than one that favors their neighbors. The Article 108 rules and these rivalries together cause the deadlock."},
+      {t:"No state has ever proposed a reform model", why:"There are many models, from the G4, Uniting for Consensus, the African states, L.69 and others."},
+      {t:"The Charter forbids any change to the Security Council", why:"The Charter can be amended. This happened in 1965, when the Council grew from 11 to 15 members."},
+      {t:"The Secretary-General has vetoed every proposal", why:"The Secretary-General has no vote and no veto on Charter amendments."}
     ]},
     {id:"e4u9-l3-x8", type:"explain", q:"Ian Hurd argues that the Security Council’s power rests partly on its legitimacy. Use this to explain why elected members argue over informal practices such as penholding, and why the permanent five hold an advantage beyond the veto.", size:"3–5 sentences", hint:"Procedures that look fair add authority. Who drafts, and who stays long enough to learn the system?", model:"Hurd argues that the Council’s power rests partly on legitimacy. States seek its approval because others see it as the rightful voice on peace and security. So procedures matter. Those that look fair add to its authority, and those that look rigged drain it. That is why elected members criticize the practice by which France, the United Kingdom and the United States hold most pens. They draft resolutions and lead negotiations. It also explains why more files now have an elected co-penholder. Elected members serve only two years and leave just as they learn the system. The P5 build up decades of expertise. This is an informal advantage on top of the veto.", points:["States Hurd’s argument that the Council’s power rests partly on legitimacy", "Explains that fair-looking procedures add authority and rigged-looking ones drain it", "Explains penholding and why elected members criticize it", "Explains the P5’s informal advantage of accumulated expertise"]}
    ],
@@ -507,53 +507,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u9-l4-x1", type:"match", q:"Match each regional body to the feature that most distinguishes it.", pairs:[
-      ["European Union","Court rulings that its law takes precedence over national law","*Costa v ENEL* (1964) established primacy."],
-      ["ASEAN","Decisions by consultation and consensus, with a commitment to its own centrality","Article 20 of the ASEAN Charter."],
-      ["African Union","A treaty right to intervene in a member for genocide or war crimes","Article 4(h) of the Constitutive Act."],
-      ["Organization of American States","A democracy clause allowing suspension by a two-thirds vote","The Inter-American Democratic Charter (2001)."],
-      ["Shanghai Cooperation Organisation","A Regional Anti-Terrorist Structure and the “Shanghai Spirit”","Founded in 2001; its anti-terrorism body is based in Tashkent."]
+      ["European Union","Court rulings that its law takes precedence over national law","The court established this primacy in *Costa v ENEL* (1964)."],
+      ["ASEAN","Decisions by consultation and consensus, with a commitment to its own centrality","The rule about consultation and consensus is in Article 20 of the ASEAN Charter."],
+      ["African Union","A treaty right to intervene in a member for genocide or war crimes","This right is in Article 4(h) of the Constitutive Act."],
+      ["Organization of American States","A democracy clause allowing suspension by a two-thirds vote","The clause is in the Inter-American Democratic Charter (2001)."],
+      ["Shanghai Cooperation Organisation","A Regional Anti-Terrorist Structure and the “Shanghai Spirit”","The organization was founded in 2001, and its anti-terrorism body is based in Tashkent."]
     ]},
     {id:"e4u9-l4-x2", type:"sort", q:"Is each EU feature an example of pooling or of delegation, in Moravcsik’s sense?", buckets:["Pooling (deciding together by majority)","Delegation (powers given to an independent body)"], items:[
-      {t:"Ministers adopt a law by qualified majority, outvoting two governments.", b:0, why:"States decide together and can be outvoted: pooling."},
-      {t:"The Commission alone may propose most legislation.", b:1, why:"An agenda power handed to an independent body is delegation."},
-      {t:"The Court of Justice rules that a national law conflicts with EU law.", b:1, why:"Giving judgment to an independent court is delegation."},
-      {t:"Members agree single-market rules by majority vote rather than unanimity.", b:0, why:"Majority voting among governments is pooling."}
+      {t:"Ministers adopt a law by qualified majority, outvoting two governments.", b:0, why:"The states decide together, and each of them can be outvoted, so this is pooling."},
+      {t:"The Commission alone may propose most legislation.", b:1, why:"The states gave an independent body the power to set the agenda, so this is delegation."},
+      {t:"The Court of Justice rules that a national law conflicts with EU law.", b:1, why:"The states let an independent court give judgment, so this is delegation."},
+      {t:"Members agree single-market rules by majority vote rather than unanimity.", b:0, why:"Governments vote and the majority decides, so this is pooling."}
     ]},
     {id:"e4u9-l4-x3", type:"mcq", q:"Lucía writes that “ASEAN has failed because it has not built institutions like the EU’s.” What is the strongest scholarly objection?", options:[
-      {t:"It wrongly treats the EU as the yardstick for ASEAN", ok:true, why:"Right. ASEAN’s members deliberately chose a consensus design, and its success should be judged against its own aims. Comparative regionalists criticize this Eurocentric yardstick; whether ASEAN meets its own goals is a separate, debatable question."},
-      {t:"ASEAN actually has a supranational court more powerful than the EU’s", why:"Factually wrong: ASEAN has no supranational court."},
-      {t:"ASEAN has no members, so it cannot fail", why:"ASEAN has eleven members since Timor-Leste joined in 2025."},
-      {t:"No scholar has ever criticized ASEAN", why:"Jones and Smith (2007) and others criticize it sharply; the objection is to the yardstick, not to criticism."}
+      {t:"It wrongly treats the EU as the yardstick for ASEAN", ok:true, why:"ASEAN’s members chose a consensus design on purpose, so you should judge ASEAN by its own aims. Comparative regionalists criticize the Eurocentric yardstick. Whether ASEAN meets its own goals is a separate question that you can debate."},
+      {t:"ASEAN actually has a supranational court more powerful than the EU’s", why:"ASEAN has no supranational court at all."},
+      {t:"ASEAN has no members, so it cannot fail", why:"ASEAN has had eleven members since Timor-Leste joined in 2025."},
+      {t:"No scholar has ever criticized ASEAN", why:"Jones and Smith (2007) and others criticize ASEAN sharply. The objection here is only to using the EU as the yardstick."}
     ]},
     {id:"e4u9-l4-x4", type:"mcq", q:"Which statement about the AU’s Article 4(h) is accurate as of 2026?", options:[
-      {t:"It has never been used against a government’s will", ok:true, why:"Correct. It gives the Union a right to intervene in grave circumstances. The text is strong, but practice has been cautious; the AU has relied on suspensions, mediation and missions with consent."},
-      {t:"It obliges the AU to intervene whenever a coup happens", why:"Coups lead to suspension under separate rules; 4(h) covers war crimes, genocide and crimes against humanity, and it is a right, not a duty."},
-      {t:"It was copied from the ASEAN Charter", why:"ASEAN’s Charter has no such provision; it keeps non-interference."},
-      {t:"It was removed from the Constitutive Act in 2015", why:"It remains in the Act."}
+      {t:"It has never been used against a government’s will", ok:true, why:"The article gives the Union a right to intervene in grave circumstances. The text is strong, but the AU has been cautious in practice. It has relied on suspensions, mediation and missions with consent."},
+      {t:"It obliges the AU to intervene whenever a coup happens", why:"After a coup, separate rules lead to a suspension. Article 4(h) covers war crimes, genocide and crimes against humanity, and it gives the AU a right, not a duty."},
+      {t:"It was copied from the ASEAN Charter", why:"ASEAN’s Charter has no provision like this. It keeps to non-interference."},
+      {t:"It was removed from the Constitutive Act in 2015", why:"The article is still in the Act."}
     ]},
     {id:"e4u9-l4-x5", type:"spot", q:"A comparison paragraph describes regional bodies. Tap the claims that are **inaccurate or loaded**.", ask:"inaccurate or loaded", parts:[
-      {t:"The OAS’s democracy clause was adopted in 2001.", flag:false, why:"Correct: the Inter-American Democratic Charter of September 11, 2001."},
+      {t:"The OAS’s democracy clause was adopted in 2001.", flag:false, why:"The year is right. The Inter-American Democratic Charter was adopted on September 11, 2001."},
       " ",
-      {t:"The SCO is obviously nothing but a club of dictators.", flag:true, why:"Loaded and one-sided. Some scholars call it authoritarian regionalism; others see a stability forum. Attribute views instead of asserting them."},
+      {t:"The SCO is obviously nothing but a club of dictators.", flag:true, why:"This is loaded and one-sided. Some scholars call the SCO authoritarian regionalism, and others see a forum for stability. The paragraph should say who holds which view."},
       " ",
-      {t:"Belarus became the SCO’s tenth member in 2024.", flag:false, why:"Correct as of 2026."},
+      {t:"Belarus became the SCO’s tenth member in 2024.", flag:false, why:"This is accurate as of 2026."},
       " ",
-      {t:"ASEAN expels members that break its rules.", flag:true, why:"Inaccurate. ASEAN has no expulsion or suspension procedure; with Myanmar it limited representation at summits instead."},
+      {t:"ASEAN expels members that break its rules.", flag:true, why:"ASEAN has no procedure for expelling or suspending a member. In the case of Myanmar, it limited who could represent the country at summits."},
       " ",
-      {t:"Mali, Burkina Faso and Niger left ECOWAS in January 2025.", flag:false, why:"Correct."}
+      {t:"Mali, Burkina Faso and Niger left ECOWAS in January 2025.", flag:false, why:"The paragraph has the right three countries and the right date."}
     ]},
     {id:"e4u9-l4-x6", type:"sort", q:"Which theory of European integration does each explanation reflect?", buckets:["Neofunctionalism","Liberal intergovernmentalism","Postfunctionalism"], items:[
-      {t:"A single market created pressure for a single currency.", b:0, why:"One step creating pressure for the next is spillover."},
-      {t:"France and Germany agreed the deal because it suited their exporters.", b:1, why:"National economic interests driving bargains among big states is Moravcsik’s view."},
-      {t:"Referendums and identity politics now block further transfers of power.", b:2, why:"Hooghe and Marks’s “constraining dissensus”."},
-      {t:"The Commission brokered a compromise and pushed the next step.", b:0, why:"Cultivated spillover by supranational actors."},
-      {t:"Governments delegated to a court to make each other’s promises credible.", b:1, why:"Delegation for credible commitments is a liberal intergovernmentalist argument."}
+      {t:"A single market created pressure for a single currency.", b:0, why:"One step creates pressure for the next one, and that’s called spillover."},
+      {t:"France and Germany agreed the deal because it suited their exporters.", b:1, why:"In Moravcsik’s view, big states bargain with each other, and their national economic interests drive the deal."},
+      {t:"Referendums and identity politics now block further transfers of power.", b:2, why:"Hooghe and Marks call this a “constraining dissensus”."},
+      {t:"The Commission brokered a compromise and pushed the next step.", b:0, why:"Supranational actors push integration forward here, which is called cultivated spillover."},
+      {t:"Governments delegated to a court to make each other’s promises credible.", b:1, why:"In liberal intergovernmentalism, governments delegate powers so that they can believe each other’s promises."}
     ]},
     {id:"e4u9-l4-x7", type:"mcq", q:"Why might a newly independent group of states choose a regional body that is intergovernmental and based on consensus, rather than a supranational one?", options:[
-      {t:"Because states that recently won sovereignty guard it closely", ok:true, why:"Right. Often after colonial rule, they tend to prefer bodies they can each block. History and identity are central explanations of design in comparative regionalism."},
-      {t:"Because supranational bodies are illegal under the UN Charter", why:"The Charter does not forbid them; the EU exists alongside it, and Chapter VIII welcomes regional arrangements."},
-      {t:"Because consensus bodies can never achieve anything", why:"Consensus slows decisions but does not make them impossible; this is not why states choose it."},
-      {t:"Because the EU forbids other regions from copying it", why:"No such rule exists."}
+      {t:"Because states that recently won sovereignty guard it closely", ok:true, why:"Many of these states won their sovereignty after colonial rule, so they tend to prefer a body where each of them can block decisions. In comparative regionalism, history and identity are central explanations of design."},
+      {t:"Because supranational bodies are illegal under the UN Charter", why:"The Charter doesn’t forbid them. The EU exists alongside the UN, and Chapter VIII welcomes regional arrangements."},
+      {t:"Because consensus bodies can never achieve anything", why:"Consensus makes decisions slower, but it doesn’t make them impossible. It also wouldn’t explain why states choose it."},
+      {t:"Because the EU forbids other regions from copying it", why:"The EU has no rule like this."}
     ]},
     {id:"e4u9-l4-x8", type:"explain", q:"A classmate says: “East Asia has few strong regional institutions, so it is hardly integrated at all.” Using the difference between regionalism and regionalization, explain what is wrong with this, and where RCEP fits in the story.", size:"3–5 sentences", hint:"Who builds each one: states, or firms and people?", model:"Regionalism is a political project led by states: treaties, organizations and rules. Regionalization is the growth of trade, investment and travel within a region, driven by firms and people. The classmate treats the first as the only measure of integration. East Asia was long described as highly regionalized but lightly institutionalized: production networks linking Japan, South Korea, China and Southeast Asia grew faster than formal bodies. Formal rules followed later, for example in the Regional Comprehensive Economic Partnership (RCEP), signed by fifteen Asia-Pacific states in 2020 and in force from 2022. So a region can be closely knit in practice before its states build institutions.", points:["Defines regionalism as a political project led by states", "Defines regionalization as trade, investment and travel driven by firms and people", "Applies this to East Asia: production networks grew faster than formal bodies", "Uses RCEP as an example of formal rules following later"]}
    ],
@@ -644,55 +644,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u9-l5-x1", type:"sort", q:"Which kind of legitimacy does each criticism target?", buckets:["Input","Throughput","Output"], items:[
-      {t:"“A continent of 54 states has no permanent seat.”", b:0, why:"Who is represented is input legitimacy."},
-      {t:"“Its board meets in secret and publishes no minutes.”", b:1, why:"Transparency of the decision process is throughput legitimacy."},
-      {t:"“Its programs have not reduced the problem they were meant to solve.”", b:2, why:"Results are output legitimacy."},
-      {t:"“Votes depend on how much money a member puts in.”", b:0, why:"Who has a voice, and how much, is input legitimacy."},
-      {t:"“No independent body reviews complaints about how its decisions were made.”", b:1, why:"Accountability and review of how a decision is made are part of throughput legitimacy."}
+      {t:"“A continent of 54 states has no permanent seat.”", b:0, why:"This criticism asks who is represented, so it’s about input legitimacy."},
+      {t:"“Its board meets in secret and publishes no minutes.”", b:1, why:"This criticism asks how open the decision process is, so it’s about throughput legitimacy."},
+      {t:"“Its programs have not reduced the problem they were meant to solve.”", b:2, why:"This criticism is about results, so it targets output legitimacy."},
+      {t:"“Votes depend on how much money a member puts in.”", b:0, why:"This criticism asks who has a voice and how strong it is, so it’s about input legitimacy."},
+      {t:"“No independent body reviews complaints about how its decisions were made.”", b:1, why:"This criticism is about how decisions are made and reviewed, which belongs to throughput legitimacy."}
     ]},
     {id:"e4u9-l5-x2", type:"match", q:"Match each concept to its meaning.", pairs:[
-      ["Regime shifting","Moving an issue to a different existing institution","Morse and Keohane’s first form; Helfer’s TRIPS case."],
-      ["Competitive regime creation","Building a new institution with different rules","Morse and Keohane’s second form."],
-      ["Forum shopping","Choosing, case by case, the forum most likely to favor you","A tactic available wherever forums overlap."],
-      ["Regime complex","Overlapping institutions governing one issue","Raustiala and Victor (2004)."],
-      ["Orchestration","An IO steering other actors toward shared goals","Abbott, Genschel, Snidal and Zangl (2015)."]
+      ["Regime shifting","Moving an issue to a different existing institution","This is the first form that Morse and Keohane describe. Helfer’s example is the TRIPS case."],
+      ["Competitive regime creation","Building a new institution with different rules","This is the second form that Morse and Keohane describe."],
+      ["Forum shopping","Choosing, case by case, the forum most likely to favor you","States can use this tactic wherever forums overlap."],
+      ["Regime complex","Overlapping institutions governing one issue","The term comes from Raustiala and Victor (2004)."],
+      ["Orchestration","An IO steering other actors toward shared goals","The term comes from Abbott, Genschel, Snidal and Zangl (2015)."]
     ]},
     {id:"e4u9-l5-x3", type:"mcq", q:"Suppose a study finds that countries in a UN program still had high rates of a disease, and concludes the program failed. What is the main methodological problem?", options:[
-      {t:"Selection effects: no counterfactual comparison", ok:true, why:"Right. The program may have been sent to the hardest cases. Without asking what would have happened otherwise, a high rate cannot show failure."},
-      {t:"Disease rates can never be measured", why:"They can be measured; the problem is interpreting them without a comparison."},
-      {t:"UN programs are always effective by definition", why:"No. The point is that the study’s design cannot tell either way."},
-      {t:"The study should have asked only the program’s staff", why:"Staff views would add bias, not solve the comparison problem."}
+      {t:"Selection effects: no counterfactual comparison", ok:true, why:"The program may have been sent to the hardest cases. A high rate can’t show that it failed unless you also ask what would have happened without it."},
+      {t:"Disease rates can never be measured", why:"Disease rates can be measured. The problem is that you can’t interpret them without a comparison."},
+      {t:"UN programs are always effective by definition", why:"UN programs can fail like any others. But with this design, the study can’t tell you either way."},
+      {t:"The study should have asked only the program’s staff", why:"The staff’s views would add bias, and the study still wouldn’t have a comparison."}
     ]},
     {id:"e4u9-l5-x4", type:"order", q:"Put these events in chronological order.", items:[
-      {t:"Indonesia announces its withdrawal from the UN.", why:"January 1965."},
-      {t:"The United States leaves UNESCO for the first time.", why:"1984; it rejoined in 2003."},
-      {t:"The United Kingdom leaves the European Union.", why:"January 31, 2020."},
-      {t:"Russia is expelled from the Council of Europe.", why:"March 2022."},
-      {t:"Mali, Burkina Faso and Niger leave ECOWAS.", why:"January 2025."},
-      {t:"The US withdrawal from WHO is completed.", why:"January 22, 2026."}
+      {t:"Indonesia announces its withdrawal from the UN.", why:"Indonesia announced this in January 1965."},
+      {t:"The United States leaves UNESCO for the first time.", why:"The United States left in 1984 and rejoined in 2003."},
+      {t:"The United Kingdom leaves the European Union.", why:"The UK left on January 31, 2020."},
+      {t:"Russia is expelled from the Council of Europe.", why:"Russia was expelled in March 2022."},
+      {t:"Mali, Burkina Faso and Niger leave ECOWAS.", why:"The three states left in January 2025."},
+      {t:"The US withdrawal from WHO is completed.", why:"The withdrawal was completed on January 22, 2026."}
     ]},
     {id:"e4u9-l5-x5", type:"mcq", q:"Several governments, unhappy with their small voting shares at an existing development bank, create a new bank in which they hold most of the votes. In Morse and Keohane’s terms this is…", options:[
-      {t:"Competitive regime creation", ok:true, why:"Yes. A dissatisfied coalition builds a new institution with different rules."},
-      {t:"Regime shifting", why:"Regime shifting moves an issue to another existing body; here a new body is created."},
-      {t:"Withdrawal", why:"They may stay in the old bank; creating a new one is not the same as leaving."},
-      {t:"Orchestration", why:"Orchestration is an IO steering others toward shared goals, not states creating a rival body."}
+      {t:"Competitive regime creation", ok:true, why:"A group of dissatisfied states builds a new institution with different rules."},
+      {t:"Regime shifting", why:"In regime shifting, states move an issue to another body that already exists. Here they create a new one."},
+      {t:"Withdrawal", why:"They can create a new bank and still stay in the old one, so they haven’t necessarily left."},
+      {t:"Orchestration", why:"In orchestration, an IO steers others toward shared goals. Here, states create a rival body."}
     ]},
     {id:"e4u9-l5-x6", type:"spot", q:"A draft seminar paper evaluates an IO. Tap the sentences that **would weaken it**.", ask:"weakens the paper", parts:[
-      {t:"The organization was created in 1995 to promote cooperation on a shared river.", flag:false, why:"A clear statement of mandate: the right place to start."},
+      {t:"The organization was created in 1995 to promote cooperation on a shared river.", flag:false, why:"This sentence states the mandate clearly, and that’s a good place to start."},
       " ",
-      {t:"It is obviously useless and should be abolished.", flag:true, why:"Advocacy without evidence. State a conditional verdict and support it."},
+      {t:"It is obviously useless and should be abolished.", flag:true, why:"This is an opinion without any evidence. The paper should give a conditional verdict and support it."},
       " ",
-      {t:"Its data reports are widely used by governments and researchers.", flag:false, why:"Evidence of one kind of performance, clearly stated."},
+      {t:"Its data reports are widely used by governments and researchers.", flag:false, why:"This sentence clearly states one kind of evidence for how well the organization performs."},
       " ",
-      {t:"One member built a disputed dam after consultations ended without consensus.", flag:false, why:"A concrete case that shows a design limit."},
+      {t:"One member built a disputed dam after consultations ended without consensus.", flag:false, why:"This is a concrete case, and it shows a limit of the organization’s design."},
       " ",
-      {t:"Everyone agrees that the rival forum was set up to destroy it.", flag:true, why:"An unsupported claim about motives. Attribute views: “some analysts argue…; its members say…”."}
+      {t:"Everyone agrees that the rival forum was set up to destroy it.", flag:true, why:"The writer claims to know the motives but doesn’t support this. It’s better to say whose view it is: “some analysts argue…; its members say…”."}
     ]},
     {id:"e4u9-l5-x7", type:"mcq", q:"Fatima argues that a government’s large cut to an agency’s voluntary funding, without leaving it, is a form of voice. Which point best supports her?", options:[
-      {t:"The government stays a member and uses financial pressure to push for changes it wants", ok:true, why:"Right. In Hirschman’s terms, staying while protesting is voice; money is the lever."},
-      {t:"Funding cuts are the same as formal withdrawal", why:"Withdrawal ends membership; a cut does not, which is why it can be voice."},
-      {t:"Voluntary funding is a legal obligation", why:"Voluntary contributions are not legal obligations; assessed contributions are."},
-      {t:"Voice means leaving quietly", why:"That describes exit; voice means staying and protesting."}
+      {t:"The government stays a member and uses financial pressure to push for changes it wants", ok:true, why:"For Hirschman, you use your voice when you stay and protest. This government does it with money."},
+      {t:"Funding cuts are the same as formal withdrawal", why:"If a government withdraws, it’s no longer a member. After a cut it still is, and that’s why the cut can be voice."},
+      {t:"Voluntary funding is a legal obligation", why:"Members don’t have to pay voluntary contributions. Assessed contributions are the ones that are a legal obligation."},
+      {t:"Voice means leaving quietly", why:"If you leave, that’s exit. Voice means that you stay and protest."}
     ]},
     {id:"e4u9-l5-x8", type:"explain", q:"An international organization can’t arrest or tax anyone. Explain why legitimacy matters so much to it. Use input, throughput and output legitimacy to show how the Security Council and the IMF are criticized in different ways.", size:"3–5 sentences", hint:"Who has a voice, how decisions are made, and what is delivered.", model:"Without armies or taxes, an IO depends on people believing it has the right to rule. Ian Hurd argued that states comply with rules they see as legitimate, not only out of fear or self-interest. Scholars split legitimacy into three sources: input (who has a voice), throughput (how decisions are made) and output (what is delivered). The Security Council is criticized mainly on input, because of who sits on it. The IMF is criticized on input, because votes follow money, and on output, because of its record in crises. Many agencies are also criticized on throughput, for closed decisions.", points:["Explains why legitimacy matters to a body without force (Hurd)", "Defines input, throughput and output legitimacy", "Applies input legitimacy to the Security Council", "Applies input or output legitimacy to the IMF"]}
    ],
@@ -728,65 +728,65 @@ ICA.addUnit({
   checkpoint:["e4u9-q02","e4u9-q05","e4u9-q08","e4u9-q11","e4u9-q15","e4u9-q18","e4u9-q21","e4u9-q25","e4u9-q29","e4u9-q33","e4u9-q38","e4u9-q43"],
   cpBank:[
    {id:"e4u9-cp01", lesson:"e4u9-l1", level:1, q:"Farmers’ unions from five member states used to protest only at home. Once a regional farm fund starts work, they hold joint protests at its headquarters instead. Which kind of spillover is this?", options:[
-     {t:"Functional spillover", why:"Functional spillover comes from linked tasks, such as a coal market needing shared transport rules. Here the change is in where groups direct their pressure."},
-     {t:"Cultivated spillover", why:"Cultivated spillover is pushed by supranational officials themselves. Here it is interest groups that move."},
-     {t:"Political spillover", ok:true, why:"Right. Political spillover happens when interest groups and parties shift their lobbying to the new center, as Haas described."},
-     {t:"Ramification", why:"Ramification is Mitrany’s term for cooperation spreading from one technical field to another through experts. It isn’t about where interest groups press their demands."}]},
+     {t:"Functional spillover", why:"Functional spillover comes from tasks that are linked, such as a coal market that needs shared transport rules. Here, the farmers’ groups put their pressure on a new place."},
+     {t:"Cultivated spillover", why:"In cultivated spillover, supranational officials push the process themselves. Here, interest groups make the move."},
+     {t:"Political spillover", ok:true, why:"The farmers’ unions now lobby at the new center. Haas described this as political spillover, when interest groups and parties shift their activities there."},
+     {t:"Ramification", why:"Ramification is Mitrany’s term for cooperation that experts spread from one technical field to another. It isn’t about where interest groups press their demands."}]},
    {id:"e4u9-cp02", lesson:"e4u9-l3", level:2, q:"Article 100 of the UN Charter forbids UN staff to seek or receive instructions from any government. Which design logic best explains why states accept this?", options:[
-     {t:"Abbott and Snidal’s “independence”: a neutral monitor or mediator is useful only if no state steers it", ok:true, why:"Right. This combines Lesson 1 (IOs offer centralization and independence) with Lesson 2 (the ideal of an international civil service in Article 100)."},
-     {t:"The collective principal: states wanted to give up all control over the UN’s work", why:"A collective principal gives agents room when members disagree. States still control budgets and mandates; Article 100 protects impartiality, not loss of control."},
-     {t:"Weighted voting: the largest budget contributors are meant to direct UN staff", why:"Article 100 says the opposite: staff take instructions from no government, large or small."},
-     {t:"Pooling: states agree to take decisions by majority vote rather than unanimity", why:"Pooling is about how members vote. Article 100 is about staff independence from governments."}]},
+     {t:"Abbott and Snidal’s “independence”: a neutral monitor or mediator is useful only if no state steers it", ok:true, why:"IOs offer states centralization and independence (Lesson 1). Article 100 protects that independence with the ideal of an international civil service (Lesson 2)."},
+     {t:"The collective principal: states wanted to give up all control over the UN’s work", why:"A collective principal gives agents room when its members disagree. But states still control the budgets and mandates, and Article 100 is there to protect impartiality."},
+     {t:"Weighted voting: the largest budget contributors are meant to direct UN staff", why:"Article 100 says the opposite. The staff take no instructions from any government, large or small."},
+     {t:"Pooling: states agree to take decisions by majority vote rather than unanimity", why:"Pooling is about how the members vote, while Article 100 is about the staff’s independence from governments."}]},
    {id:"e4u9-cp03", lesson:"e4u9-l2", level:2, q:"Over twenty years, a global health agency moves from delivering vaccines into nutrition, health data systems and climate projects. Which pair of readings fits the unit?", options:[
-     {t:"Both lenses agree that it was simply what the agency’s largest donor ordered", why:"Only one lens stresses the principals’ wishes. The constructivist lens looks at how staff expertise reshaped the agency’s goals."},
-     {t:"Functionalism says it proves loyalty has shifted from states to the agency", why:"Mitrany expected loyalty to shift over time, but the expansion itself doesn’t show that. The unit’s debate here is between principal–agent and constructivist readings."},
-     {t:"Rational design says such growth is impossible without a new founding treaty", why:"Mandates often grow without treaty changes, as the World Bank’s history shows."},
-     {t:"Principal–agent: donors wanted it or staff used slack; constructivist: experts redefined the problem", ok:true, why:"Right. This combines Lesson 1 (principal–agent theory) with Lesson 2 (IOs as bureaucracies that redefine problems) on a new case. Critics would call it mission creep; supporters would call it learning."}]},
+     {t:"Both lenses agree that it was simply what the agency’s largest donor ordered", why:"The wishes of the principals are central to only one of the two lenses. The constructivist one looks at how the staff’s expertise reshaped the agency’s goals."},
+     {t:"Functionalism says it proves loyalty has shifted from states to the agency", why:"Mitrany expected loyalty to shift over time, but the expansion itself doesn’t show that. The unit compares principal–agent and constructivist readings here."},
+     {t:"Rational design says such growth is impossible without a new founding treaty", why:"Mandates often grow without any change to the treaty, as the history of the World Bank shows."},
+     {t:"Principal–agent: donors wanted it or staff used slack; constructivist: experts redefined the problem", ok:true, why:"This uses principal–agent theory (Lesson 1) and the view of IOs as bureaucracies that redefine problems (Lesson 2) for a new case. Critics would call it mission creep, and supporters would call it learning."}]},
    {id:"e4u9-cp04", lesson:"e4u9-l2", level:2, q:"An IO’s annual reports slowly define “good governance” as including independent central banks and anti-corruption agencies. Donors start using that definition. Which kind of IO power is this?", options:[
-     {t:"Classifying", why:"Classifying sorts cases into categories, such as who counts as a refugee. Here the IO is setting what a concept means in practice."},
-     {t:"Fixing meanings", ok:true, why:"Right. Barnett and Finnemore say IOs fix meanings, such as what “development” or “good governance” means in practice, and others then act on them."},
-     {t:"Delegated authority", why:"Delegated authority is lent by states for a task. The power here comes from the IO’s reports shaping others’ understanding."},
-     {t:"Agency slack", why:"Slack is an agent shirking or slipping from its principals’ wishes. Defining a concept that donors adopt is a form of power, not shirking."}]},
+     {t:"Classifying", why:"When an IO classifies, it sorts cases into categories, such as who counts as a refugee. Here it decides what a concept means in practice."},
+     {t:"Fixing meanings", ok:true, why:"Barnett and Finnemore say that IOs fix meanings, such as what “development” or “good governance” means in practice. Others then act on these meanings."},
+     {t:"Delegated authority", why:"States lend delegated authority to an IO for a task. Here, the power comes from the IO’s reports, which shape how others understand a concept."},
+     {t:"Agency slack", why:"Slack means that an agent shirks or slips away from what its principals want. An IO that defines a concept for donors isn’t shirking. It’s using a form of power."}]},
    {id:"e4u9-cp05", lesson:"e4u9-l3", level:1, q:"Several Security Council members invite a women’s rights group and two academics to brief them informally, outside the Council’s formal meetings. What is this kind of meeting called?", options:[
-     {t:"A straw poll", why:"Straw polls are informal votes on Secretary-General candidates. They are not briefings by civil society."},
-     {t:"An Arria-formula meeting", ok:true, why:"Right. Arria-formula meetings, started in 1992, let members hear informally from civil society and experts."},
-     {t:"A penholder meeting", why:"A penholder is the member who drafts resolutions on a file. That is a role, not a type of informal briefing."},
-     {t:"A veto-initiative debate", why:"Under the 2022 veto initiative, the General Assembly meets after a veto. It is not an informal Council briefing."}]},
+     {t:"A straw poll", why:"In a straw poll, the Council votes informally on candidates for Secretary-General. It isn’t a briefing by civil society."},
+     {t:"An Arria-formula meeting", ok:true, why:"These meetings started in 1992. They let members listen to civil society and experts informally."},
+     {t:"A penholder meeting", why:"The penholder is the member who drafts the resolutions on a file. It’s a role, not a type of informal briefing."},
+     {t:"A veto-initiative debate", why:"Under the 2022 veto initiative, the General Assembly meets after a veto. That isn’t an informal briefing of the Council."}]},
    {id:"e4u9-cp06", lesson:"e4u9-l3", level:3, q:"A powerful state dislikes parts of a Security Council draft. Yet it still lobbies hard for a resolution instead of acting alone, because other states see the Council as the rightful voice on peace and security. Which reading fits best?", options:[
-     {t:"The Council is purely a tool of the P5; this is output legitimacy", why:"Hurd’s point is that the Council’s power rests partly on legitimacy, not only on the P5’s power. And the state is responding to beliefs, not to results."},
-     {t:"Article 108 forces states to seek the Council’s approval; this is normative legitimacy", why:"Article 108 is about amending the Charter. Normative legitimacy asks whether an IO deserves belief; the scenario is about what states actually believe."},
-     {t:"Hurd: the Council’s power rests partly on legitimacy, here sociological legitimacy", ok:true, why:"Right. This combines Lesson 3 (Hurd’s *After Anarchy*) with Lesson 5 (sociological and normative legitimacy)."},
-     {t:"The Council has become a zombie organization", why:"Zombie IOs are formally alive but do little. A body whose approval states fight for is the opposite."}]},
+     {t:"The Council is purely a tool of the P5; this is output legitimacy", why:"Hurd’s point is that the Council’s power rests partly on legitimacy, and not only on the power of the P5. Also, this state responds to what others believe, not to results."},
+     {t:"Article 108 forces states to seek the Council’s approval; this is normative legitimacy", why:"Article 108 is about amending the Charter. Normative legitimacy asks whether an IO deserves to be believed in, but this case is about what states really believe."},
+     {t:"Hurd: the Council’s power rests partly on legitimacy, here sociological legitimacy", ok:true, why:"The state cares about the Council because others believe in it. This connects Hurd’s *After Anarchy* (Lesson 3) with the difference between sociological and normative legitimacy (Lesson 5)."},
+     {t:"The Council has become a zombie organization", why:"Zombie IOs still exist formally but do very little. This Council is the opposite, because states fight for its approval."}]},
    {id:"e4u9-cp07", lesson:"e4u9-l4", level:1, q:"Six ASEAN members want to open their digital-trade markets now; four are not ready. Which ASEAN Charter provision lets the willing members move first?", options:[
-     {t:"Qualified majority voting", why:"That is an EU rule. ASEAN’s basic rule is consultation and consensus."},
-     {t:"The right to intervene in grave circumstances", why:"That is Article 4(h) of the AU’s Constitutive Act, not an ASEAN economic rule."},
-     {t:"A democracy clause allowing suspension", why:"That is the OAS’s Inter-American Democratic Charter. ASEAN has no suspension rule of that kind."},
-     {t:"The “ASEAN minus X” formula", ok:true, why:"Right. For some economic commitments the Charter allows “ASEAN minus X”, letting willing members go ahead while consensus remains the basic rule."}]},
+     {t:"Qualified majority voting", why:"This is a rule of the EU. ASEAN’s basic rule is consultation and consensus."},
+     {t:"The right to intervene in grave circumstances", why:"This right is in Article 4(h) of the AU’s Constitutive Act. It isn’t an economic rule of ASEAN."},
+     {t:"A democracy clause allowing suspension", why:"This clause is in the OAS’s Inter-American Democratic Charter. ASEAN has no such rule for suspensions."},
+     {t:"The “ASEAN minus X” formula", ok:true, why:"For some economic commitments, the Charter lets the willing members go ahead with “ASEAN minus X”. Consensus is still the basic rule."}]},
    {id:"e4u9-cp08", lesson:"e4u9-l4", level:2, q:"In the EU Council, a proposal is backed by 16 of the 27 member states, which together hold 60% of the EU’s population. Does it reach a qualified majority?", options:[
-     {t:"No: 16 states clear 55%, but 60% of the population is below the 65% needed", ok:true, why:"Right. A qualified majority needs 55% of member states (15 of 27) representing at least 65% of the EU’s population. The population test fails."},
-     {t:"Yes: 16 states is a majority, and a majority of the 27 states is enough on its own", why:"A qualified majority has two tests, states and population. A majority of states alone is not enough."},
-     {t:"Yes: 60% of the population is above the 55% threshold for passing", why:"This mixes up the thresholds: 55% applies to the number of states, 65% to population."},
-     {t:"No: a qualified majority needs every one of the 27 states to agree", why:"That describes unanimity, which applies only to some areas, such as foreign policy and taxation."}]},
+     {t:"No: 16 states clear 55%, but 60% of the population is below the 65% needed", ok:true, why:"A qualified majority needs 55% of the member states (15 of 27), and they must represent at least 65% of the EU’s population. This proposal fails the population test."},
+     {t:"Yes: 16 states is a majority, and a majority of the 27 states is enough on its own", why:"A qualified majority has two tests, one for states and one for population. It isn’t enough to have a majority of the states."},
+     {t:"Yes: 60% of the population is above the 55% threshold for passing", why:"These thresholds are mixed up. The 55% is for the number of states, and the 65% is for the population."},
+     {t:"No: a qualified majority needs every one of the 27 states to agree", why:"This would be unanimity, which only applies in some areas, such as foreign policy and taxation."}]},
    {id:"e4u9-cp09", lesson:"e4u9-l4", level:3, q:"Organization A is a regional body with a broad agenda. Organization B handles only one commodity’s trade rules. According to Hooghe, Marks and colleagues, which pattern is most likely?", options:[
-     {t:"A pools more by majority voting, and B delegates more power to its secretariat and court", why:"This reverses the finding. Broad, general-purpose bodies tend to delegate more but pool less."},
-     {t:"Both delegate and pool to the same degree, because the two always go together", why:"Their data show that delegation and pooling do not simply go together."},
-     {t:"A delegates more to its secretariat and court but pools less; B decides more by majority", ok:true, why:"Right. This combines Lesson 2 (measuring IO authority) with Lesson 4 (pooling and delegation). No treaty can settle a broad agenda in advance, but governments fear being outvoted on sensitive matters."},
-     {t:"Neither has any authority, because IOs are just their members", why:"The lesson lists this as a misconception. Authority varies hugely, and it can be measured."}]},
+     {t:"A pools more by majority voting, and B delegates more power to its secretariat and court", why:"It’s the other way round. Bodies with a broad, general purpose tend to delegate more but pool less."},
+     {t:"Both delegate and pool to the same degree, because the two always go together", why:"The data of Hooghe, Marks and colleagues show that delegation and pooling don’t just go together."},
+     {t:"A delegates more to its secretariat and court but pools less; B decides more by majority", ok:true, why:"No treaty can settle a broad agenda in advance, so A delegates more. But governments are afraid of being outvoted on sensitive matters, so it pools less. This combines IO authority (Lesson 2) with pooling and delegation (Lesson 4)."},
+     {t:"Neither has any authority, because IOs are just their members", why:"The lesson lists this as a misconception. Some IOs have much more authority than others, and you can measure it."}]},
    {id:"e4u9-cp10", lesson:"e4u9-l5", level:2, q:"Within a year after a leading power leaves an IO, two of its close allies leave too. What do von Borzyskowski and Vabulas’s findings suggest about this pattern?", options:[
-     {t:"Exits are driven mainly by rising nationalism in the allied states", why:"Their study found exits linked mainly to geopolitics rather than nationalism."},
-     {t:"Exits are linked mainly to geopolitics: others follow a leading power out", ok:true, why:"Right. Their dataset of more than 200 withdrawals found that others often follow when a leading power leaves."},
-     {t:"Withdrawals are so rare that this case has no real precedent at all", why:"Withdrawal is more common than often assumed: they found more than 200 between 1945 and 2014."},
-     {t:"The IO will now certainly have to close down within a few years", why:"Many IOs survive the exit of large members by cutting costs, finding new donors or reforming; some become zombies."}]},
+     {t:"Exits are driven mainly by rising nationalism in the allied states", why:"The study found that exits were mainly linked to geopolitics and not to nationalism."},
+     {t:"Exits are linked mainly to geopolitics: others follow a leading power out", ok:true, why:"They collected more than 200 withdrawals and found that others often follow when a leading power leaves."},
+     {t:"Withdrawals are so rare that this case has no real precedent at all", why:"Withdrawals are more common than people often think. The study found more than 200 between 1945 and 2014."},
+     {t:"The IO will now certainly have to close down within a few years", why:"Many IOs survive when a large member leaves. They cut costs, find new donors or reform, although some become zombies."}]},
    {id:"e4u9-cp11", lesson:"e4u9-l5", level:3, q:"Two environmental regimes have similar budgets. In Regime 1, cutting the pollutant is cheap and benefits everyone. In Regime 2, costs fall heavily on a few states that gain little. Which prediction fits Miles, Underdal and colleagues?", options:[
-     {t:"Both should be equally effective, because their budgets are equal", why:"Their study found that success depended on the kind of problem, not on budget alone."},
-     {t:"Regime 2 should be more effective, because conflict between states creates urgency", why:"Conflict-laden (“malign”) problems made success harder, not easier."},
-     {t:"Neither can be judged, because effectiveness can’t be measured", why:"They did measure it, against a no-regime counterfactual and a collective optimum."},
-     {t:"Regime 1 is more likely to change behavior, because its problem is benign", ok:true, why:"Right. They found regimes often made a real difference, but success depended on how malign or benign the problem was."}]},
+     {t:"Both should be equally effective, because their budgets are equal", why:"The study found that success depended on the kind of problem and not on the budget alone."},
+     {t:"Regime 2 should be more effective, because conflict between states creates urgency", why:"When a problem was full of conflict (“malign”), it was harder to succeed, not easier."},
+     {t:"Neither can be judged, because effectiveness can’t be measured", why:"The authors did measure it. They compared the results with what would have happened without a regime, and with the best possible result for everyone."},
+     {t:"Regime 1 is more likely to change behavior, because its problem is benign", ok:true, why:"They found that regimes often made a real difference. But their success depended on how malign or benign the problem was."}]},
    {id:"e4u9-cp12", lesson:"e4u9-l5", level:3, q:"In the same year, one large member leaves an IO and three other states apply to join it. What does the unit suggest an analyst should conclude?", options:[
-     {t:"Who wants in says as much about legitimacy as who wants out; study what triggered the exit and how the IO adapts, since withdrawal rarely kills an IO", ok:true, why:"Right. The lesson treats entry as the mirror image of exit and warns that many IOs survive large exits."},
-     {t:"The IO has lost all legitimacy, because a large member left", why:"One exit doesn’t settle legitimacy, especially when others are lining up to join."},
-     {t:"The applications prove the IO solves its problem well", why:"States join for voice, markets and status. Entry is a sign about legitimacy, not proof of effectiveness."},
-     {t:"Exit and entry cancel out, so there is nothing to explain", why:"Both moves need explaining: what triggered the exit, and what draws the applicants."}]},
+     {t:"Who wants in says as much about legitimacy as who wants out; study what triggered the exit and how the IO adapts, since withdrawal rarely kills an IO", ok:true, why:"In the lesson, entry is the mirror image of exit, and you learned that many IOs survive the exit of a large member."},
+     {t:"The IO has lost all legitimacy, because a large member left", why:"One exit doesn’t settle whether an IO is legitimate, especially when other states are waiting to join."},
+     {t:"The applications prove the IO solves its problem well", why:"States join to get a voice, markets and status. Their applications tell you something about legitimacy, but they don’t prove that the IO is effective."},
+     {t:"Exit and entry cancel out, so there is nothing to explain", why:"You need to explain both moves, so ask what triggered the exit and what draws the applicants."}]},
   ],
   codex:[
    {id:"theories-of-international-organization", title:"Theories of international organization", aka:["why states create IOs","IO theory","functionalism and its successors"], tags:["international organizations","theory","cooperation"],
@@ -1222,233 +1222,233 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"e4u9-q01", lesson:"e4u9-l1", level:1, q:"What is the title of David Mitrany’s 1943 work that founded functionalism?", options:[
-     {t:"*A Working Peace System*", ok:true, why:"Right. Written during the Second World War, it argued for peace built task by task through functional agencies."},
-     {t:"*The Uniting of Europe*", why:"That was Ernst Haas’s 1958 study, which founded neofunctionalism."},
-     {t:"*After Hegemony*", why:"That was Robert Keohane’s 1984 book on institutions after US dominance."},
-     {t:"*Rules for the World*", why:"That was Barnett and Finnemore’s 2004 book on IOs as bureaucracies."}]},
+     {t:"*A Working Peace System*", ok:true, why:"Mitrany wrote it during the Second World War. The book argued that functional agencies could build peace task by task."},
+     {t:"*The Uniting of Europe*", why:"This is Ernst Haas’s study from 1958, which founded neofunctionalism."},
+     {t:"*After Hegemony*", why:"This is Robert Keohane’s book from 1984 about institutions after US dominance."},
+     {t:"*Rules for the World*", why:"This is Barnett and Finnemore’s book from 2004 about IOs as bureaucracies."}]},
    {id:"e4u9-q02", lesson:"e4u9-l1", level:2, q:"Which statement best captures how Haas’s neofunctionalism differed from Mitrany’s functionalism?", options:[
-     {t:"Haas stressed self-interested political actors, not only experts", ok:true, why:"Yes. Haas added interest groups, parties and supranational officials as the engines of spillover."},
-     {t:"Haas rejected any idea that cooperation could spread from one sector to another", why:"The opposite: spillover between sectors is the core of his theory."},
-     {t:"Haas favored world government over regional integration", why:"Haas studied regional integration, especially in Europe; he did not advocate world government."},
-     {t:"Haas believed only great powers could create international organizations", why:"That is closer to some realist views, not neofunctionalism."}]},
+     {t:"Haas stressed self-interested political actors, not only experts", ok:true, why:"In Haas’s theory, interest groups, parties and supranational officials drive spillover forward."},
+     {t:"Haas rejected any idea that cooperation could spread from one sector to another", why:"Haas said the opposite. Spillover between sectors is at the core of his theory."},
+     {t:"Haas favored world government over regional integration", why:"Haas studied regional integration, especially in Europe, and didn’t argue for a world government."},
+     {t:"Haas believed only great powers could create international organizations", why:"This is closer to some realist views than to neofunctionalism."}]},
    {id:"e4u9-q03", lesson:"e4u9-l1", level:1, q:"Which is **not** one of the five design dimensions in Koremenos, Lipson and Snidal’s rational design framework?", options:[
-     {t:"Ideology", ok:true, why:"Right. The five are membership, scope, centralization, control and flexibility; ideology is not one of them."},
-     {t:"Membership", why:"Membership (who can join) is one of the five."},
-     {t:"Centralization", why:"Centralization (whether a central body gathers information, decides or enforces) is one of the five."},
-     {t:"Flexibility", why:"Flexibility (whether rules can be adapted or escaped) is one of the five."}]},
+     {t:"Ideology", ok:true, why:"The five dimensions are membership, scope, centralization, control and flexibility, so ideology isn’t one of them."},
+     {t:"Membership", why:"Membership is one of the five. It’s about who can join."},
+     {t:"Centralization", why:"Centralization is one of the five. It’s about whether a central body gathers information, decides or enforces."},
+     {t:"Flexibility", why:"Flexibility is one of the five. It’s about whether rules can be adapted or escaped."}]},
    {id:"e4u9-q04", lesson:"e4u9-l1", level:2, q:"In the 1980s a group of states created a commission to share scientific data on a fish stock. Today the commission is useful for data sharing, so a student concludes “states created it to share data”. What is the main weakness of this reasoning?", options:[
-     {t:"It reads intentions from a current effect", ok:true, why:"Right. It infers the founders’ intentions without checking the historical record. This is the functionalist fallacy Wendt and others warned about; the negotiating record would show the actual purpose."},
-     {t:"Commissions can never share data", why:"They can and do; the problem is the inference about intentions."},
-     {t:"Rational design theory forbids explaining IOs by their functions", why:"Rational design does explain IOs by the problems they solve; the weakness is assuming without evidence."},
-     {t:"Only realists may study fisheries", why:"Any theory can be applied; this is not the issue."}]},
+     {t:"It reads intentions from a current effect", ok:true, why:"The student says what the founders intended without checking the historical record. Wendt and others warned about this functionalist fallacy. The negotiating record would show the real purpose."},
+     {t:"Commissions can never share data", why:"Commissions can share data, and they do. The problem is what the student concludes about the founders’ intentions."},
+     {t:"Rational design theory forbids explaining IOs by their functions", why:"Rational design does explain IOs by the problems they solve. The weakness is that the student assumes this without evidence."},
+     {t:"Only realists may study fisheries", why:"Any theory can be used for fisheries, so this isn’t the weakness."}]},
    {id:"e4u9-q05", lesson:"e4u9-l1", level:2, q:"In principal–agent theory, what is “slippage”?", options:[
-     {t:"An agent moving policy toward its own preferences", ok:true, why:"Right. Slippage and shirking are the two forms of agency slack."},
-     {t:"An agent putting in less effort than its principals agreed", why:"That is shirking, the other form of agency slack."},
-     {t:"Principals cutting an agent’s budget", why:"That is a control mechanism, not a form of slack."},
-     {t:"States leaving an organization", why:"That is withdrawal, a different concept."}]},
+     {t:"An agent moving policy toward its own preferences", ok:true, why:"Agency slack has two forms, slippage and shirking. In slippage, the agent moves policy toward what it wants itself."},
+     {t:"An agent putting in less effort than its principals agreed", why:"This is called shirking, and it’s the other form of agency slack."},
+     {t:"Principals cutting an agent’s budget", why:"Principals use this to control an agent. It isn’t a form of slack."},
+     {t:"States leaving an organization", why:"This is called withdrawal, and it’s a different concept."}]},
    {id:"e4u9-q06", lesson:"e4u9-l1", level:3, q:"An agency’s members are deeply split over a controversial program. Its secretariat continues the program, and members cannot agree on a resolution to stop it. Which concept best explains the secretariat’s freedom?", options:[
-     {t:"The collective principal problem", ok:true, why:"Right. With many principals who disagree, no instruction or sanction can be agreed, so the agent gains room to act."},
-     {t:"Mitrany’s ramification", why:"Ramification is Mitrany’s idea that cooperation spreads between fields. It is not about controlling staff."},
-     {t:"Weighted voting on the board", why:"Voting rules matter, but the main point is that divided principals cannot act together."},
-     {t:"Functional spillover between sectors", why:"Spillover concerns integration spreading across sectors, not agency autonomy."}]},
+     {t:"The collective principal problem", ok:true, why:"The agency has many principals, and they disagree. They can’t agree on an instruction or a sanction, so the agent has more room to act."},
+     {t:"Mitrany’s ramification", why:"Ramification is Mitrany’s idea that cooperation spreads from one field to another. It isn’t about controlling staff."},
+     {t:"Weighted voting on the board", why:"Voting rules do matter, but the main point here is that divided principals can’t act together."},
+     {t:"Functional spillover between sectors", why:"Spillover is about integration that spreads across sectors. It isn’t about how free an agency is."}]},
    {id:"e4u9-q07", lesson:"e4u9-l1", level:3, q:"Negotiators expect large shocks in a commodity market but cannot predict when. According to rational design, which feature are they most likely to include in a new agreement?", options:[
-     {t:"Safeguard or escape clauses", ok:true, why:"Right. They let members suspend commitments temporarily. Uncertainty about the state of the world predicts more flexibility."},
-     {t:"A ban on any future amendment", why:"Rigidity is what uncertainty argues against."},
-     {t:"Membership limited to one state", why:"An agreement needs several members; uncertainty does not predict this."},
-     {t:"A permanent veto for the smallest member", why:"Nothing in the uncertainty argument predicts this control rule."}]},
+     {t:"Safeguard or escape clauses", ok:true, why:"With these clauses, members can suspend their commitments for a time. The theory predicts more flexibility when nobody knows what the world will look like."},
+     {t:"A ban on any future amendment", why:"When the future is uncertain, a rigid agreement is a bad idea."},
+     {t:"Membership limited to one state", why:"You need several members for an agreement, and uncertainty doesn’t predict a limit like this."},
+     {t:"A permanent veto for the smallest member", why:"The argument about uncertainty doesn’t predict a control rule like this."}]},
    {id:"e4u9-q08", lesson:"e4u9-l1", level:2, q:"Which theory of European integration would explain the 2016 UK referendum and its exit in 2020? It points to the rise of identity politics and mass public debate about integration.", options:[
-     {t:"Postfunctionalism (Hooghe and Marks)", ok:true, why:"Right. Their “constraining dissensus” describes how politicized identity can block or reverse integration."},
-     {t:"Mitrany’s functionalism", why:"Functionalism expected loyalties to shift toward agencies; it does not explain a populist exit."},
-     {t:"Rational design", why:"Rational design explains institutional features, not referendum politics."},
-     {t:"Neofunctionalism", why:"Neofunctionalism predicts spreading integration; Haas himself struggled to explain reversals."}]},
+     {t:"Postfunctionalism (Hooghe and Marks)", ok:true, why:"Hooghe and Marks speak of a “constraining dissensus”. When identity becomes a political issue, it can block or reverse integration."},
+     {t:"Mitrany’s functionalism", why:"Functionalism expected people to become more loyal to agencies, so it doesn’t explain a populist exit."},
+     {t:"Rational design", why:"Rational design explains the features of institutions, not the politics of a referendum."},
+     {t:"Neofunctionalism", why:"Neofunctionalism predicts that integration will spread. Haas himself found it hard to explain reversals."}]},
    {id:"e4u9-q09", lesson:"e4u9-l1", level:1, q:"Which is usually called the oldest international organization still working today?", options:[
-     {t:"The Rhine navigation commission (1815)", ok:true, why:"Right. The Central Commission for the Navigation of the Rhine was created by the Congress of Vienna; it still meets in Strasbourg."},
-     {t:"The United Nations (1945)", why:"The UN is much younger than several technical bodies."},
-     {t:"The World Health Organization in Geneva (1948)", why:"WHO was created after the Second World War."},
-     {t:"The League of Nations (1920)", why:"The League was dissolved in 1946."}]},
+     {t:"The Rhine navigation commission (1815)", ok:true, why:"The Congress of Vienna created the Central Commission for the Navigation of the Rhine, and it still meets in Strasbourg."},
+     {t:"The United Nations (1945)", why:"Several technical bodies are much older than the UN."},
+     {t:"The World Health Organization in Geneva (1948)", why:"The WHO was only created after the Second World War."},
+     {t:"The League of Nations (1920)", why:"The League doesn’t exist any more. It was dissolved in 1946."}]},
    /* Lesson 2 */
    {id:"e4u9-q10", lesson:"e4u9-l2", level:1, q:"In which book did Barnett and Finnemore fully develop their view of IOs as bureaucracies?", options:[
-     {t:"*Rules for the World* (2004)", ok:true, why:"Right. It built on their 1999 article in *International Organization*."},
-     {t:"*The Anarchical Society* (1977)", why:"That is Hedley Bull’s classic of the English School."},
-     {t:"*Hypocrisy Trap* (2008)", why:"That is Catherine Weaver’s study of the World Bank, which builds on their ideas."},
-     {t:"*Capital Ideas* (2010)", why:"That is Jeffrey Chwieroth’s study of the IMF."}]},
+     {t:"*Rules for the World* (2004)", ok:true, why:"The book grew out of their 1999 article in *International Organization*."},
+     {t:"*The Anarchical Society* (1977)", why:"This is Hedley Bull’s classic work of the English School."},
+     {t:"*Hypocrisy Trap* (2008)", why:"This is Catherine Weaver’s study of the World Bank, which builds on the ideas of Barnett and Finnemore."},
+     {t:"*Capital Ideas* (2010)", why:"This is Jeffrey Chwieroth’s study of the IMF."}]},
    {id:"e4u9-q11", lesson:"e4u9-l2", level:2, q:"Which list gives the four sources of IO authority in Barnett and Finnemore’s account?", options:[
-     {t:"Rational-legal, delegated, moral and expert", ok:true, why:"Right. Each can give an IO power beyond what states explicitly ordered."},
-     {t:"Military, economic, cultural and religious", why:"These are kinds of national power resources, not their sources of IO authority."},
-     {t:"Input, throughput, output and outcome", why:"These relate to legitimacy, a different scheme."},
+     {t:"Rational-legal, delegated, moral and expert", ok:true, why:"Each of these four can give an IO more power than states explicitly gave it."},
+     {t:"Military, economic, cultural and religious", why:"These are resources of national power, not the sources of an IO’s authority."},
+     {t:"Input, throughput, output and outcome", why:"These words belong to a different scheme, which is about legitimacy."},
      {t:"Coercion, inducement, agenda-setting and attraction", why:"This is Nye’s spectrum of power behavior."}]},
    {id:"e4u9-q12", lesson:"e4u9-l2", level:3, q:"A health agency adds a country to a list of places with an “emergency”. Airlines cancel flights and investors pull out, though no state was legally ordered to act. What does this illustrate best?", options:[
-     {t:"The IO’s power to classify", ok:true, why:"Right. A label changes others’ expectations and behavior, one of the three mechanisms of IO power."},
-     {t:"Weighted voting", why:"No vote among states is involved here."},
-     {t:"Agency slack", why:"Nothing suggests the agency acted against its members’ wishes."},
-     {t:"Competitive regime creation", why:"No new institution is being created."}]},
+     {t:"The IO’s power to classify", ok:true, why:"The label changed what others expected and how they behaved. This is one of the three mechanisms of IO power."},
+     {t:"Weighted voting", why:"States don’t vote on anything in this case."},
+     {t:"Agency slack", why:"The question doesn’t say that the agency acted against the wishes of its members."},
+     {t:"Competitive regime creation", why:"Nobody creates a new institution in this case."}]},
    {id:"e4u9-q13", lesson:"e4u9-l2", level:2, q:"Which pathology describes small departures from rules becoming routine until they create serious risk?", options:[
-     {t:"Normalization of deviance", ok:true, why:"Right. Exceptions accumulate until they are standard practice."},
-     {t:"Universalism", why:"Universalism means applying one template everywhere."},
-     {t:"Insulation", why:"Insulation means having no feedback from the outside world."},
-     {t:"Cultural contestation", why:"That is about clashing sub-cultures inside the organization."}]},
+     {t:"Normalization of deviance", ok:true, why:"People make one exception after another, until the exceptions are standard practice."},
+     {t:"Universalism", why:"Universalism means that an IO uses the same template everywhere."},
+     {t:"Insulation", why:"Insulation means that an IO gets no feedback from the outside world."},
+     {t:"Cultural contestation", why:"Cultural contestation is about groups inside the organization whose cultures clash."}]},
    {id:"e4u9-q14", lesson:"e4u9-l2", level:1, q:"By informal convention, what have the nationalities of the heads of the IMF and the World Bank been?", options:[
-     {t:"A European at the IMF and a US national at the World Bank", ok:true, why:"Right. The convention dates from the 1940s and is widely criticized."},
-     {t:"A US national at the IMF and a European at the World Bank", why:"It is the other way round."},
-     {t:"Always from the largest borrower country", why:"No such rule exists."},
-     {t:"Rotating among all regions every five years", why:"There is no formal rotation; the convention has favored Europe and the US."}]},
+     {t:"A European at the IMF and a US national at the World Bank", ok:true, why:"This convention goes back to the 1940s, and it’s widely criticized."},
+     {t:"A US national at the IMF and a European at the World Bank", why:"These two are the wrong way round."},
+     {t:"Always from the largest borrower country", why:"There’s no rule like this at either institution."},
+     {t:"Rotating among all regions every five years", why:"No formal rotation exists. The convention has favored Europe and the US."}]},
    {id:"e4u9-q15", lesson:"e4u9-l2", level:3, q:"Priya argues that the IMF’s strict conditions in Asia in 1997–98 simply reflected what its largest shareholders wanted. Which response is most in the spirit of Barnett and Finnemore?", options:[
-     {t:"Staff ideas and culture also shaped them", ok:true, why:"Right. Staff economists’ shared ideas and professional culture shaped what conditions looked necessary. Constructivists look at expertise and culture inside the IO, not only at shareholder control."},
-     {t:"The IMF had no staff in 1997", why:"Factually wrong, and beside the point."},
-     {t:"Shareholders have no influence on the IMF", why:"Too strong; constructivists accept state influence but add the bureaucracy’s own role."},
-     {t:"The conditions were chosen by the borrowers alone", why:"Conditions were negotiated with the Fund; this does not engage the argument."}]},
+     {t:"Staff ideas and culture also shaped them", ok:true, why:"The staff economists shared ideas and a professional culture, and these shaped which conditions looked necessary. Constructivists look at expertise and culture inside the IO, and not only at control by shareholders."},
+     {t:"The IMF had no staff in 1997", why:"The IMF did have staff in 1997, and this doesn’t answer Priya’s argument either."},
+     {t:"Shareholders have no influence on the IMF", why:"This goes too far. Constructivists accept that states have influence, but they add the bureaucracy’s own role."},
+     {t:"The conditions were chosen by the borrowers alone", why:"The conditions were negotiated with the Fund, and this response doesn’t deal with Priya’s argument."}]},
    {id:"e4u9-q16", lesson:"e4u9-l2", level:2, q:"Why was the 50% IMF quota increase approved in December 2023 still not in effect in early November 2026?", options:[
-     {t:"The US had not yet given its consent", ok:true, why:"Right. It needs consent from members holding 85% of quotas. Without US consent that threshold cannot be reached, and Congress had not authorized it."},
-     {t:"The Managing Director vetoed it", why:"The Managing Director has no veto over quota reform."},
-     {t:"The Security Council blocked it", why:"The Security Council has no role in IMF quotas."},
-     {t:"It needed every member’s unanimous consent", why:"It needs consent from members with 85% of quotas, not unanimity."}]},
+     {t:"The US had not yet given its consent", ok:true, why:"The increase needs consent from members that hold 85% of the quotas. This isn’t possible without the US, and Congress had not authorized it."},
+     {t:"The Managing Director vetoed it", why:"The Managing Director has no veto over a reform of the quotas."},
+     {t:"The Security Council blocked it", why:"The Security Council has no say in IMF quotas."},
+     {t:"It needed every member’s unanimous consent", why:"It doesn’t need every member. It needs consent from members with 85% of the quotas."}]},
    {id:"e4u9-q17", lesson:"e4u9-l2", level:2, q:"What did Catherine Weaver mean by the World Bank’s “hypocrisy trap”?", options:[
-     {t:"A lasting gap between what the Bank says and does", ok:true, why:"Right. Contradictory demands from shareholders and a staff culture rewarding lending create the gap. She calls it organized hypocrisy, built into its situation."},
-     {t:"The Bank secretly refuses to lend to anyone who asks", why:"The Bank lends large sums; the gap is between stated goals and practice."},
-     {t:"Borrowers lie about their economies", why:"Her argument is about the Bank itself, not borrowers."},
-     {t:"The Bank was created by mistake", why:"Not her claim."}]},
+     {t:"A lasting gap between what the Bank says and does", ok:true, why:"The shareholders’ demands contradict each other, and the staff culture rewards lending. This creates the gap. Weaver calls it organized hypocrisy and says it’s built into the Bank’s situation."},
+     {t:"The Bank secretly refuses to lend to anyone who asks", why:"The Bank lends large sums of money. The gap is between its stated goals and what it does in practice."},
+     {t:"Borrowers lie about their economies", why:"Weaver writes about the Bank itself, not about the borrowers."},
+     {t:"The Bank was created by mistake", why:"Weaver doesn’t claim this."}]},
    {id:"e4u9-q18", lesson:"e4u9-l2", level:3, q:"An agency judges its success only by indicators its own staff designed and dismisses outside evaluations as uninformed. Which pathology is this, and what reform fits it best?", options:[
-     {t:"Insulation; create independent evaluation and channels for outside feedback", ok:true, why:"Right. Insulation means no feedback from the environment; independent evaluation reopens that channel."},
-     {t:"Universalism; apply one template to all countries", why:"That would worsen a different pathology."},
-     {t:"Cultural contestation; merge all departments", why:"The problem described is lack of outside feedback, not clashing internal cultures."},
-     {t:"Mission creep; double the mandate", why:"Expanding the mandate does nothing about feedback."}]},
+     {t:"Insulation; create independent evaluation and channels for outside feedback", ok:true, why:"Insulation means that an agency gets no feedback from the world around it. An independent evaluation lets that feedback in again."},
+     {t:"Universalism; apply one template to all countries", why:"Universalism is a different pathology, and this reform would make it worse."},
+     {t:"Cultural contestation; merge all departments", why:"This agency’s problem is that it ignores feedback from outside. It doesn’t have clashing cultures inside."},
+     {t:"Mission creep; double the mandate", why:"With a bigger mandate, the agency still wouldn’t get any feedback."}]},
    /* Lesson 3 */
    {id:"e4u9-q19", lesson:"e4u9-l3", level:1, q:"Under Article 97 of the UN Charter, how is the Secretary-General appointed?", options:[
-     {t:"By the Assembly, on the Council’s recommendation", ok:true, why:"Right. The General Assembly appoints on the Security Council’s recommendation, which means any permanent member can block a candidate."},
-     {t:"By the Security Council alone", why:"The Council recommends; the Assembly appoints."},
-     {t:"By a vote of all UN staff", why:"Staff have no vote in the selection."},
-     {t:"By the judges of the International Court of Justice", why:"The Court has no role in the selection."}]},
+     {t:"By the Assembly, on the Council’s recommendation", ok:true, why:"The General Assembly appoints the Secretary-General, but the Security Council has to recommend the candidate first. That’s why any permanent member can block one."},
+     {t:"By the Security Council alone", why:"The Council only recommends a candidate, and then the Assembly makes the appointment."},
+     {t:"By a vote of all UN staff", why:"The UN’s staff don’t vote on this."},
+     {t:"By the judges of the International Court of Justice", why:"The Court has no part in the selection."}]},
    {id:"e4u9-q20", lesson:"e4u9-l3", level:2, q:"What is a “penholder” in the Security Council?", options:[
-     {t:"The member that drafts texts on a particular file", ok:true, why:"Right. It drafts resolutions and leads negotiations. France, the UK and the US hold most pens, sometimes with an elected co-penholder."},
-     {t:"The member holding the monthly presidency", why:"The presidency rotates monthly; the pen on a file is a different role."},
-     {t:"The Secretary-General’s chief of staff", why:"Penholders are Council members, not Secretariat officials."},
-     {t:"The member that signs treaties on behalf of the whole UN", why:"No such role exists."}]},
+     {t:"The member that drafts texts on a particular file", ok:true, why:"The penholder drafts the resolutions and leads the negotiations. France, the UK and the US hold most pens, sometimes together with an elected member."},
+     {t:"The member holding the monthly presidency", why:"The presidency changes every month, but holding the pen on a file is a different role."},
+     {t:"The Secretary-General’s chief of staff", why:"A penholder is a member of the Council, not an official of the Secretariat."},
+     {t:"The member that signs treaties on behalf of the whole UN", why:"The UN has no role like this."}]},
    {id:"e4u9-q21", lesson:"e4u9-l3", level:2, q:"Which group opposes new permanent Security Council seats and prefers more elected seats, some with longer terms?", options:[
-     {t:"Uniting for Consensus", ok:true, why:"Right. Members include Italy, Pakistan, Argentina, Mexico and the Republic of Korea."},
-     {t:"The G4", why:"The G4 seek permanent seats for Brazil, Germany, India and Japan."},
-     {t:"The African Union", why:"The AU’s Ezulwini Consensus asks for two permanent African seats."},
-     {t:"The permanent five", why:"The P5 are not a reform group with this platform."}]},
+     {t:"Uniting for Consensus", ok:true, why:"Italy, Pakistan, Argentina, Mexico and the Republic of Korea are among its members."},
+     {t:"The G4", why:"The G4 want permanent seats for Brazil, Germany, India and Japan."},
+     {t:"The African Union", why:"In its Ezulwini Consensus, the AU asks for two permanent seats for Africa."},
+     {t:"The permanent five", why:"The P5 aren’t a reform group, and they don’t have this program."}]},
    {id:"e4u9-q22", lesson:"e4u9-l3", level:3, q:"A commentator says Security Council reform will pass once two-thirds of the General Assembly votes for a model. What is missing from this account?", options:[
-     {t:"Ratification by two-thirds, including the P5", ok:true, why:"Right. Two-thirds of members, including all five permanent members, must also ratify. Article 108 requires both adoption and ratification, giving each permanent member a veto over reform."},
-     {t:"The Secretary-General must also sign it into force", why:"The Secretary-General has no such role."},
-     {t:"The ICJ must approve it", why:"The Court plays no part in Charter amendments."},
-     {t:"Nothing: an Assembly vote is enough", why:"An Assembly vote alone does not amend the Charter."}]},
+     {t:"Ratification by two-thirds, including the P5", ok:true, why:"Article 108 asks for two steps. After the Assembly adopts the change, two-thirds of the members must ratify it, including all five permanent members. So each of these five can stop a reform."},
+     {t:"The Secretary-General must also sign it into force", why:"The Secretary-General doesn’t sign amendments into force."},
+     {t:"The ICJ must approve it", why:"The Court isn’t involved in amending the Charter."},
+     {t:"Nothing: an Assembly vote is enough", why:"A vote of the Assembly isn’t enough to amend the Charter."}]},
    {id:"e4u9-q23", lesson:"e4u9-l3", level:2, q:"In Secretary-General selection, why do later straw polls use color-coded ballots?", options:[
-     {t:"To show which “discourage” votes come from permanent members, who could veto", ok:true, why:"Right. A discourage from a permanent member signals a likely veto."},
-     {t:"To let the General Assembly vote at the same time", why:"Straw polls are held in the Council only."},
-     {t:"To separate candidates by region", why:"The colors identify voters, not candidates’ regions."},
-     {t:"Because the Charter requires it", why:"Straw polls are an informal practice, not a Charter rule."}]},
+     {t:"To show which “discourage” votes come from permanent members, who could veto", ok:true, why:"If a permanent member votes “discourage”, it will probably use its veto."},
+     {t:"To let the General Assembly vote at the same time", why:"Only the Council holds straw polls."},
+     {t:"To separate candidates by region", why:"The colors show who is voting. They don’t tell you a candidate’s region."},
+     {t:"Because the Charter requires it", why:"The Charter doesn’t mention straw polls. They’re an informal practice."}]},
    {id:"e4u9-q24", lesson:"e4u9-l3", level:1, q:"Which kind of funding is a legal obligation for every UN member?", options:[
-     {t:"Assessed contributions", ok:true, why:"Right. They follow the scale set by the General Assembly."},
-     {t:"Voluntary contributions", why:"These are given by choice."},
-     {t:"Earmarked donations", why:"Earmarked money is voluntary, tied to donor-chosen purposes."},
-     {t:"Private philanthropy", why:"Private gifts are voluntary and not paid by members."}]},
+     {t:"Assessed contributions", ok:true, why:"The General Assembly sets a scale, and every member has to pay its share."},
+     {t:"Voluntary contributions", why:"Members choose whether they want to give this money."},
+     {t:"Earmarked donations", why:"Earmarked money is voluntary, and the donor chooses what it’s for."},
+     {t:"Private philanthropy", why:"Private gifts are voluntary, and they don’t come from members."}]},
    {id:"e4u9-q25", lesson:"e4u9-l3", level:3, q:"Suppose an agency finds that its emergency budget is well funded but its core research unit is starving, though members approved both. Which explanation is most likely?", options:[
-     {t:"Donors earmark voluntary money for emergencies", ok:true, why:"Right. Donors choose emergencies, leaving unearmarked core work underfunded. Earmarking shifts priorities toward what donors want to fund."},
-     {t:"Assessed contributions can only be spent on research", why:"Assessed funds are not restricted this way."},
-     {t:"The Security Council has frozen research", why:"The Council does not manage agency research budgets."},
-     {t:"The research unit is funded by weighted votes", why:"Weighted voting is a decision rule, not a source of money."}]},
+     {t:"Donors earmark voluntary money for emergencies", ok:true, why:"Donors like to pay for emergencies, so there’s too little money left for core work that nobody earmarks. In this way, earmarking shifts priorities toward what donors want."},
+     {t:"Assessed contributions can only be spent on research", why:"There’s no such limit on how assessed money can be spent."},
+     {t:"The Security Council has frozen research", why:"The Council doesn’t manage an agency’s research budget."},
+     {t:"The research unit is funded by weighted votes", why:"Weighted voting is a rule for decisions. No money comes from it."}]},
    {id:"e4u9-q26", lesson:"e4u9-l3", level:2, q:"What did the General Assembly approve for the UN regular budget in December 2025?", options:[
-     {t:"About US$3.45 billion, with deep cuts to posts", ok:true, why:"Right. The 2026 budget followed a revised proposal with deep cuts to resources and posts. UN News reported that it largely reflected a proposal with about 15% less in resources and nearly 19% fewer staff."},
-     {t:"A doubling of the budget to fund new peace operations", why:"The opposite: 2026 brought deep cuts."},
-     {t:"Abolition of assessed contributions", why:"Assessed contributions remain the basis of the regular budget."},
-     {t:"A budget paid entirely by the five permanent members", why:"All members pay according to the scale of assessments."}]},
+     {t:"About US$3.45 billion, with deep cuts to posts", ok:true, why:"The 2026 budget followed a revised proposal with deep cuts to resources and posts. UN News reported that it was largely the same as a proposal with about 15% less in resources and nearly 19% fewer staff."},
+     {t:"A doubling of the budget to fund new peace operations", why:"It went the other way, because the 2026 budget brought deep cuts."},
+     {t:"Abolition of assessed contributions", why:"The regular budget is still based on assessed contributions."},
+     {t:"A budget paid entirely by the five permanent members", why:"All members pay, and the scale of assessments sets how much."}]},
    {id:"e4u9-q27", lesson:"e4u9-l3", level:1, q:"Since a 2022 General Assembly resolution, what happens after a permanent member casts a veto?", options:[
-     {t:"The General Assembly meets to debate it", ok:true, why:"Right. The state that vetoed is invited to explain. This is the “veto initiative”, resolution 76/262 of April 2022."},
-     {t:"The veto is automatically overturned", why:"Nothing overturns a veto; the debate adds accountability only."},
-     {t:"The state loses its permanent seat", why:"No such rule exists."},
-     {t:"The Secretary-General decides the matter", why:"The Secretary-General has no power to decide in place of the Council."}]},
+     {t:"The General Assembly meets to debate it", ok:true, why:"This is called the “veto initiative”, from resolution 76/262 of April 2022. The state that used its veto is invited to explain it."},
+     {t:"The veto is automatically overturned", why:"The veto still counts. The debate only adds accountability."},
+     {t:"The state loses its permanent seat", why:"The UN has no rule like this."},
+     {t:"The Secretary-General decides the matter", why:"The Secretary-General can’t decide in place of the Council."}]},
    /* Lesson 4 */
    {id:"e4u9-q28", lesson:"e4u9-l4", level:1, q:"Which court rulings established two points? First, European Community law can give rights directly to individuals. Second, it takes precedence over conflicting national law.", options:[
-     {t:"*Van Gend en Loos* (1963) and *Costa v ENEL* (1964)", ok:true, why:"Right. Direct effect and primacy, two foundations of EU supranationalism."},
-     {t:"The *Lotus* case (1927) and *Nicaragua v United States* (1986)", why:"These are cases of the Permanent Court and the ICJ on general international law."},
-     {t:"The Bangkok and Vienna Declarations (1993)", why:"These are human rights declarations, not court rulings."},
-     {t:"The Maastricht and Lisbon Treaties", why:"These are treaties, not court rulings."}]},
+     {t:"*Van Gend en Loos* (1963) and *Costa v ENEL* (1964)", ok:true, why:"These points are called direct effect and primacy. They’re two foundations of EU supranationalism."},
+     {t:"The *Lotus* case (1927) and *Nicaragua v United States* (1986)", why:"These cases were decided by the Permanent Court and the ICJ, and they’re about general international law."},
+     {t:"The Bangkok and Vienna Declarations (1993)", why:"These two are declarations on human rights, not court rulings."},
+     {t:"The Maastricht and Lisbon Treaties", why:"These are treaties that the member states agreed on, not rulings by a court."}]},
    {id:"e4u9-q29", lesson:"e4u9-l4", level:2, q:"Under the ASEAN Charter, what is the basic rule for decision-making?", options:[
-     {t:"Consultation and consensus", ok:true, why:"Right. Article 20 sets consensus; an “ASEAN minus X” option lets willing members move first on some economic commitments."},
-     {t:"Qualified majority voting weighted by population", why:"That is an EU rule, not ASEAN’s."},
-     {t:"Decisions by the ASEAN Secretary-General alone", why:"The Secretary-General has no such power."},
-     {t:"Weighted votes according to GDP", why:"ASEAN does not weight votes."}]},
+     {t:"Consultation and consensus", ok:true, why:"The rule is in Article 20. With the “ASEAN minus X” option, willing members can move first on some economic commitments."},
+     {t:"Qualified majority voting weighted by population", why:"This is how the EU votes, but not ASEAN."},
+     {t:"Decisions by the ASEAN Secretary-General alone", why:"The ASEAN Secretary-General doesn’t have this power."},
+     {t:"Weighted votes according to GDP", why:"ASEAN doesn’t give some members more votes than others."}]},
    {id:"e4u9-q30", lesson:"e4u9-l4", level:2, q:"What does “ASEAN centrality” mean?", options:[
-     {t:"ASEAN, not an outside power, should be at the center of the wider region’s forums", ok:true, why:"Right. It is written into the ASEAN Charter and underpins forums such as the East Asia Summit."},
-     {t:"Jakarta is the geographical center of Southeast Asia", why:"The term is political, not geographical."},
-     {t:"ASEAN law takes precedence over national law", why:"ASEAN has no such supranational primacy."},
-     {t:"All members must use one currency", why:"ASEAN has no common currency."}]},
+     {t:"ASEAN, not an outside power, should be at the center of the wider region’s forums", ok:true, why:"This idea is written into the ASEAN Charter, and forums such as the East Asia Summit are built on it."},
+     {t:"Jakarta is the geographical center of Southeast Asia", why:"The word “centrality” is meant politically here, not geographically."},
+     {t:"ASEAN law takes precedence over national law", why:"ASEAN isn’t supranational in this way, and its rules have no primacy over national law."},
+     {t:"All members must use one currency", why:"ASEAN’s members don’t share a currency."}]},
    {id:"e4u9-q31", lesson:"e4u9-l4", level:3, q:"A military takes power in an African state. Which AU response is most consistent with its rules and practice?", options:[
-     {t:"Suspension of the state from AU activities until constitutional order returns", ok:true, why:"Right. Unconstitutional changes of government lead to suspension, as several cases in the 2020s show."},
-     {t:"An automatic invasion under Article 4(h)", why:"Article 4(h) concerns war crimes, genocide and crimes against humanity. It needs an Assembly decision. It has never been used against a government’s will."},
-     {t:"Nothing, because the AU follows strict non-interference", why:"That was the OAU’s rule; the AU moved toward non-indifference."},
-     {t:"Expulsion from the United Nations", why:"The AU cannot expel anyone from the UN."}]},
+     {t:"Suspension of the state from AU activities until constitutional order returns", ok:true, why:"If a government changes in an unconstitutional way, the AU suspends the state. Several cases in the 2020s show this."},
+     {t:"An automatic invasion under Article 4(h)", why:"Article 4(h) is about war crimes, genocide and crimes against humanity, and the Assembly has to decide on it. It has never been used against a government’s will."},
+     {t:"Nothing, because the AU follows strict non-interference", why:"The OAU had this rule. The AU has moved toward non-indifference."},
+     {t:"Expulsion from the United Nations", why:"The AU can’t expel a state from the UN."}]},
    {id:"e4u9-q32", lesson:"e4u9-l4", level:1, q:"Which members joined the SCO in 2017?", options:[
-     {t:"India and Pakistan", ok:true, why:"Right. Iran followed in 2023 and Belarus in 2024."},
-     {t:"Japan and South Korea", why:"Neither is an SCO member."},
-     {t:"Indonesia and Malaysia", why:"Neither is an SCO member."},
-     {t:"Turkey and Egypt", why:"They are dialogue partners, not members."}]},
+     {t:"India and Pakistan", ok:true, why:"These two joined in 2017. Iran followed in 2023 and Belarus in 2024."},
+     {t:"Japan and South Korea", why:"Neither of these two is a member of the SCO."},
+     {t:"Indonesia and Malaysia", why:"Neither Indonesia nor Malaysia is a member of the SCO."},
+     {t:"Turkey and Egypt", why:"These two are dialogue partners of the SCO, but they aren’t members."}]},
    {id:"e4u9-q33", lesson:"e4u9-l4", level:3, q:"Tomás writes that “the SCO is an authoritarian club, period”. How should a neutral seminar paper handle this claim?", options:[
-     {t:"Attribute it and set it beside other readings", ok:true, why:"Right. Attribute it, for example to scholars such as Ambrosio, and set it beside members’ own account. Contested labels should be attributed and balanced with other views."},
-     {t:"Repeat it as fact, since some scholars agree", why:"Agreement by some scholars does not make a contested label a fact."},
-     {t:"Leave the SCO out entirely", why:"Avoiding a topic is not neutrality; describing the debate is."},
-     {t:"Replace it with the members’ official view as fact", why:"That simply swaps one side for the other."}]},
+     {t:"Attribute it and set it beside other readings", ok:true, why:"Tomás can attribute the claim, for example to scholars such as Ambrosio, and then add how the members describe the SCO. When a label is contested, the paper should say who uses it and give other views too."},
+     {t:"Repeat it as fact, since some scholars agree", why:"A contested label doesn’t become a fact because some scholars agree with it."},
+     {t:"Leave the SCO out entirely", why:"Tomás wouldn’t be neutral by avoiding the topic. A neutral paper describes the debate."},
+     {t:"Replace it with the members’ official view as fact", why:"Then the paper would just take the other side instead."}]},
    {id:"e4u9-q34", lesson:"e4u9-l4", level:2, q:"In Moravcsik’s terms, what is the difference between pooling and delegation?", options:[
-     {t:"Pooling is majority voting; delegation empowers independent bodies", ok:true, why:"Right. Pooling is deciding together by majority; delegation is handing powers to independent bodies. EU qualified majority voting is pooling; the Commission’s agenda power and the Court are delegation."},
-     {t:"Pooling is sharing money; delegation is sharing armies", why:"Neither definition matches his use of the terms."},
+     {t:"Pooling is majority voting; delegation empowers independent bodies", ok:true, why:"In pooling, states decide together by majority, as with qualified majority voting in the EU. In delegation, they hand powers to independent bodies, such as the Commission with its agenda power or the Court."},
+     {t:"Pooling is sharing money; delegation is sharing armies", why:"Moravcsik doesn’t use the two terms in this way."},
      {t:"Pooling happens only in ASEAN, and delegation only in the AU", why:"Both concepts were developed mainly with the EU in mind."},
-     {t:"They mean the same thing", why:"They are distinct ways of transferring sovereignty."}]},
+     {t:"They mean the same thing", why:"They’re two different ways of transferring sovereignty."}]},
    {id:"e4u9-q35", lesson:"e4u9-l4", level:2, q:"What does the OAS’s Inter-American Democratic Charter (2001) allow?", options:[
-     {t:"Suspending a member whose democracy is interrupted", ok:true, why:"Right. Suspension needs a two-thirds vote. Honduras was suspended after its 2009 coup and readmitted in 2011."},
-     {t:"Military intervention to restore democracy without any vote", why:"The Charter provides diplomatic steps and suspension, not automatic force."},
-     {t:"Expulsion of any member that criticizes the OAS", why:"No such rule exists."},
-     {t:"A common currency for the Americas", why:"The Charter concerns democracy, not money."}]},
+     {t:"Suspending a member whose democracy is interrupted", ok:true, why:"A suspension needs a two-thirds vote. Honduras was suspended after its coup in 2009 and readmitted in 2011."},
+     {t:"Military intervention to restore democracy without any vote", why:"The Charter allows diplomatic steps and suspension, but not automatic force."},
+     {t:"Expulsion of any member that criticizes the OAS", why:"The OAS has no rule like this."},
+     {t:"A common currency for the Americas", why:"The Charter is about democracy and doesn’t deal with money."}]},
    {id:"e4u9-q36", lesson:"e4u9-l4", level:3, q:"East Asian trade and investment networks grew strongly for decades before formal agreements such as RCEP came into force in 2022. Which distinction does this illustrate?", options:[
-     {t:"Regionalization can run ahead of regionalism", ok:true, why:"Right. Market-driven integration (regionalization) can run ahead of state-led projects (regionalism). East Asia was long called highly regionalized but lightly institutionalized."},
-     {t:"Pooling versus delegation", why:"That distinction concerns ways of sharing sovereignty in institutions."},
-     {t:"Input versus output legitimacy of institutions", why:"That concerns how institutions are judged."},
-     {t:"Regime shifting versus competitive creation", why:"That concerns contesting institutions."}]},
+     {t:"Regionalization can run ahead of regionalism", ok:true, why:"Regionalization is driven by markets, and regionalism is led by states. The markets can be faster. For a long time, people described East Asia as highly regionalized but lightly institutionalized."},
+     {t:"Pooling versus delegation", why:"Pooling and delegation are ways of sharing sovereignty in institutions."},
+     {t:"Input versus output legitimacy of institutions", why:"Input and output legitimacy are about how people judge institutions."},
+     {t:"Regime shifting versus competitive creation", why:"These two are ways in which states contest institutions."}]},
    /* Lesson 5 */
    {id:"e4u9-q37", lesson:"e4u9-l5", level:1, q:"Which state is the only one ever to have announced its withdrawal from the UN itself?", options:[
-     {t:"Indonesia, in 1965", ok:true, why:"Right. It resumed cooperation in 1966. It protested at Malaysia’s election to the Security Council."},
-     {t:"The United States, in 2026", why:"The US withdrew from several UN bodies and agencies in 2025–26, but not from the UN itself."},
-     {t:"Russia, in 2022", why:"Russia was expelled from the Council of Europe in 2022, not the UN."},
-     {t:"The United Kingdom, in 2020", why:"The UK left the EU in 2020, not the UN."}]},
+     {t:"Indonesia, in 1965", ok:true, why:"Indonesia was protesting because Malaysia had been elected to the Security Council. It resumed cooperation in 1966."},
+     {t:"The United States, in 2026", why:"The US withdrew from several UN bodies and agencies in 2025–26, but it didn’t leave the UN itself."},
+     {t:"Russia, in 2022", why:"In 2022, Russia was expelled from the Council of Europe, not from the UN."},
+     {t:"The United Kingdom, in 2020", why:"The UK left the EU in 2020 and stayed in the UN."}]},
    {id:"e4u9-q38", lesson:"e4u9-l5", level:2, q:"A critic says an IO’s board meets behind closed doors and publishes no minutes. Which kind of legitimacy is being questioned?", options:[
-     {t:"Throughput legitimacy", ok:true, why:"Right. Throughput concerns how decisions are made: transparency, accountability and due process."},
-     {t:"Input legitimacy", why:"Input concerns who has a voice, not how open the process is."},
-     {t:"Output legitimacy", why:"Output concerns results."},
-     {t:"Legal personality", why:"That is a legal status, not a type of legitimacy."}]},
+     {t:"Throughput legitimacy", ok:true, why:"Throughput legitimacy is about how decisions are made. It covers transparency, accountability and due process."},
+     {t:"Input legitimacy", why:"Input legitimacy is about who has a voice. It doesn’t cover how open the process is."},
+     {t:"Output legitimacy", why:"Output legitimacy is about results."},
+     {t:"Legal personality", why:"Legal personality is a status in law. It isn’t a type of legitimacy."}]},
    {id:"e4u9-q39", lesson:"e4u9-l5", level:1, q:"Who introduced the concept of “contested multilateralism” in a 2014 article?", options:[
-     {t:"Julia Morse and Robert Keohane", ok:true, why:"Right, in the *Review of International Organizations*."},
-     {t:"Michael Barnett and Martha Finnemore", why:"They wrote on IOs as bureaucracies."},
-     {t:"Kal Raustiala and David Victor", why:"They coined the term “regime complex” (2004)."},
-     {t:"Albert Hirschman", why:"He wrote *Exit, Voice, and Loyalty* (1970)."}]},
+     {t:"Julia Morse and Robert Keohane", ok:true, why:"Their article appeared in the *Review of International Organizations*."},
+     {t:"Michael Barnett and Martha Finnemore", why:"These two wrote about IOs as bureaucracies."},
+     {t:"Kal Raustiala and David Victor", why:"These two coined a different term, “regime complex” (2004)."},
+     {t:"Albert Hirschman", why:"Hirschman is the author of *Exit, Voice, and Loyalty* (1970)."}]},
    {id:"e4u9-q40", lesson:"e4u9-l5", level:3, q:"In the 1980s, states unhappy with intellectual property rules at WIPO moved negotiations into the trade regime, producing the WTO’s TRIPS agreement. This is an example of…", options:[
-     {t:"Regime shifting", ok:true, why:"Right. An issue moved to a different existing forum (Helfer, 2004)."},
-     {t:"Competitive regime creation", why:"No brand-new institution was created to rival WIPO; the issue moved to the trade forum."},
-     {t:"Orchestration", why:"Orchestration is an IO steering other actors, not states moving an issue."},
-     {t:"Withdrawal", why:"No state left WIPO."}]},
+     {t:"Regime shifting", ok:true, why:"The states moved the issue to a different forum that already existed (Helfer, 2004)."},
+     {t:"Competitive regime creation", why:"Nobody created a new institution as a rival to WIPO. The issue moved to the trade forum."},
+     {t:"Orchestration", why:"In orchestration, an IO steers other actors. Here, states move an issue."},
+     {t:"Withdrawal", why:"No state left WIPO in this case."}]},
    {id:"e4u9-q41", lesson:"e4u9-l5", level:2, q:"What did Julia Gray (2018) mean by “zombie” international organizations?", options:[
-     {t:"IOs that continue formally but do little", ok:true, why:"Right. They keep meetings and staff. Institutions are easier to create than to close."},
-     {t:"IOs that have been formally dissolved", why:"Those are dead IOs, a different category."},
-     {t:"IOs that have expanded their mandates rapidly", why:"That is closer to mission creep."},
-     {t:"IOs run by former heads of state", why:"Not her meaning."}]},
+     {t:"IOs that continue formally but do little", ok:true, why:"They still hold meetings and have staff. It’s easier to create an institution than to close one."},
+     {t:"IOs that have been formally dissolved", why:"Once an IO is dissolved, it’s dead. That’s a different category."},
+     {t:"IOs that have expanded their mandates rapidly", why:"This is closer to what people call mission creep."},
+     {t:"IOs run by former heads of state", why:"Gray didn’t use the word in this sense."}]},
    {id:"e4u9-q42", lesson:"e4u9-l5", level:3, q:"Suppose a study finds that countries in a regional disease program still had high infection rates and concludes the program failed. What should a careful evaluator ask first?", options:[
-     {t:"What rates would have been without the program", ok:true, why:"Right. It may have targeted the hardest-hit countries. Selection effects mean you need a counterfactual comparison before judging effectiveness."},
-     {t:"How many staff the program employs", why:"Staff numbers say little about effects."},
-     {t:"Whether the program’s logo is well known", why:"Visibility is not effectiveness."},
-     {t:"Whether its budget comes from assessed or voluntary funds", why:"Funding type matters for control, but it is not the first question about effects."}]},
+     {t:"What rates would have been without the program", ok:true, why:"The program may have gone to the countries that were hit hardest. Because of such selection effects, you need a comparison before you can judge whether it worked."},
+     {t:"How many staff the program employs", why:"The number of staff doesn’t say much about the effects."},
+     {t:"Whether the program’s logo is well known", why:"People may know the logo well even if the program has no effect."},
+     {t:"Whether its budget comes from assessed or voluntary funds", why:"The type of funding matters for who has control, but it isn’t the first question to ask about effects."}]},
    {id:"e4u9-q43", lesson:"e4u9-l5", level:3, q:"Ana evaluates the Mekong River Commission. Which verdict is best written for a seminar?", options:[
-     {t:"“Useful for shared data, weak on dams, given its design.”", ok:true, why:"Right. Conditional and specific; a full verdict would explain that it has no veto and key upstream states are not members."},
-     {t:"“A useless debating club.”", why:"Loaded and unsupported; it ignores evidence of its data role."},
-     {t:"“A perfect model for every river.”", why:"Sweeping and unsupported; it ignores its known limits."},
-     {t:"“Impossible to judge fairly, so no verdict of any kind is possible.”", why:"Evaluation is hard but possible with clear criteria and evidence."}]},
+     {t:"“Useful for shared data, weak on dams, given its design.”", ok:true, why:"This verdict is specific, and it names its conditions. A full version would explain that the Commission has no veto and that key upstream states are not members."},
+     {t:"“A useless debating club.”", why:"This is loaded, and Ana gives no support for it. It also ignores the evidence that the Commission is useful for data."},
+     {t:"“A perfect model for every river.”", why:"This goes much too far without support, and it ignores the limits that are known."},
+     {t:"“Impossible to judge fairly, so no verdict of any kind is possible.”", why:"It’s hard to evaluate an IO, but with clear criteria and evidence it’s possible."}]},
    {id:"e4u9-q44", lesson:"e4u9-l5", level:2, q:"In Hirschman’s vocabulary, a member that stays in an IO but cuts its voluntary funding to press for reform is mainly using…", options:[
-     {t:"Voice", ok:true, why:"Right. It stays a member and uses pressure to change the organization."},
-     {t:"Exit", why:"Exit means leaving, which the member has not done."},
-     {t:"Loyalty", why:"Loyalty means staying without protest."},
-     {t:"Orchestration", why:"Orchestration describes an IO steering others, not a member’s pressure."}]},
+     {t:"Voice", ok:true, why:"The state stays a member and uses pressure to change the organization."},
+     {t:"Exit", why:"Exit means leaving, but this state is still a member."},
+     {t:"Loyalty", why:"With loyalty, a member stays and doesn’t protest."},
+     {t:"Orchestration", why:"In orchestration, an IO steers others. Here, a member puts pressure on the IO."}]},
    {id:"e4u9-q45", lesson:"e4u9-l5", level:1, q:"As of November 2026, which US withdrawal had already been completed?", options:[
-     {t:"Withdrawal from WHO, completed on January 22, 2026", ok:true, why:"Right. The UNESCO withdrawal announced in July 2025 takes effect only at the end of 2026."},
-     {t:"Withdrawal from the United Nations itself", why:"The US remains a UN member."},
-     {t:"Withdrawal from the IMF", why:"The US remains the IMF’s largest shareholder."},
-     {t:"Withdrawal from the Security Council", why:"The US remains a permanent member."}]}
+     {t:"Withdrawal from WHO, completed on January 22, 2026", ok:true, why:"The other withdrawal, from UNESCO, was announced in July 2025 and only takes effect at the end of 2026."},
+     {t:"Withdrawal from the United Nations itself", why:"The US is still a member of the UN."},
+     {t:"Withdrawal from the IMF", why:"The US is still the largest shareholder of the IMF."},
+     {t:"Withdrawal from the Security Council", why:"The US is still a permanent member of the Council."}]}
   ]
 });

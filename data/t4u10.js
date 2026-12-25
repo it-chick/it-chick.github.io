@@ -117,46 +117,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u10-l1-x1", type:"mcq", q:"Which of these is an arguable thesis statement?", options:[
-      {t:"In rural clinics, text-message reminders reduced missed vaccination appointments more than paper cards, but only where phone coverage was reliable.", ok:true, why:"It makes a specific claim that someone could question (“how do you know?”, “in which clinics?”), and it can be supported with evidence. The condition about phone coverage makes it precise, not weak."},
-      {t:"This essay will look at vaccination reminders.", why:"This is an announcement of a topic. It doesn’t say what the writer will argue about vaccination reminders."},
-      {t:"Vaccines are an important part of public health.", why:"Nobody seriously disputes this, so there is nothing to argue. A thesis has to take a position that needs support."},
-      {t:"Text messages and paper cards.", why:"This is just a topic. It doesn’t make any claim at all."}
+      {t:"In rural clinics, text-message reminders reduced missed vaccination appointments more than paper cards, but only where phone coverage was reliable.", ok:true, why:"The sentence makes a specific claim. A reader could question it (“How do you know?”, “In which clinics?”), and the writer can support it with evidence. The condition about phone coverage makes the claim more precise."},
+      {t:"This essay will look at vaccination reminders.", why:"This sentence only announces a topic. The writer doesn’t tell us what they’ll argue about vaccination reminders."},
+      {t:"Vaccines are an important part of public health.", why:"Hardly anyone would disagree with this, so the writer has nothing to argue. A thesis needs a position that has to be supported."},
+      {t:"Text messages and paper cards.", why:"These words name a topic, but they don’t make any claim about it."}
     ]},
     {id:"t4u10-l1-x2", type:"order", q:"Imagine that Kenji’s paragraph got shuffled. Put its sentences back in the usual order: topic sentence, evidence, analysis, link.", items:[
-      {t:"Community radio was the main source of flood warnings in the three villages we studied.", why:"First: the topic sentence states the paragraph’s single point."},
-      {t:"In interviews, 22 of 30 households said they first heard the warning on the local station.", why:"Second: evidence that supports the point."},
-      {t:"This matters because mobile coverage often fails in storms, while battery radios keep working.", why:"Third: analysis explains why the evidence is significant."},
-      {t:"Any new warning system should therefore build on radio rather than replace it, as the next section argues.", why:"Last: the link connects the point back to the thesis and forward to the next section."}
+      {t:"Community radio was the main source of flood warnings in the three villages we studied.", why:"The topic sentence comes first, because it tells the reader the one point of the paragraph."},
+      {t:"In interviews, 22 of 30 households said they first heard the warning on the local station.", why:"After the point, the reader needs evidence for it, and the interviews provide that."},
+      {t:"This matters because mobile coverage often fails in storms, while battery radios keep working.", why:"Once the reader has seen the evidence, the analysis explains why it matters."},
+      {t:"Any new warning system should therefore build on radio rather than replace it, as the next section argues.", why:"The link comes last. It connects the point to the thesis and leads the reader into the next section."}
     ]},
     {id:"t4u10-l1-x3", type:"match", q:"Match each signpost to the relationship it signals.", pairs:[
-      ["However,","Contrast","“However” warns the reader that the next idea pulls against the last one."],
-      ["As a result,","Cause and effect","It claims the next idea follows from the previous one."],
-      ["For instance,","Example","It introduces a specific case of a general point."],
-      ["Admittedly,","Concession","It grants a point to the other side before answering it."],
-      ["Taken together,","Summing up","It signals a summary of several points."]
+      ["However,","Contrast","“However” tells the reader that the next idea contrasts with the last one."],
+      ["As a result,","Cause and effect","“As a result” tells the reader that the next idea follows from the one before."],
+      ["For instance,","Example","“For instance” introduces a specific case of a general point."],
+      ["Admittedly,","Concession","With “admittedly”, you accept a point from the other side before you answer it."],
+      ["Taken together,","Summing up","“Taken together” tells the reader that you’re about to sum up several points."]
     ]},
     {id:"t4u10-l1-x4", type:"spot", q:"Ana is checking her draft abstract for **overclaiming**. Tap every phrase that claims more than the study could show.", ask:"overclaims", parts:[
-      "We surveyed ",{t:"112 first-year students at one university", flag:false, why:"This is a plain description of the sample. Being specific is good practice, not an overclaim."}," about study habits. Students who used spaced practice ",{t:"reported higher exam confidence", flag:false, why:"This accurately describes what a survey measures: what students reported."},". This ",{t:"proves", flag:true, why:"A one-off survey at one university can show an association, not proof. “Suggests” or “is consistent with” fits the evidence."}," that spaced practice ",{t:"causes better grades in all students", flag:true, why:"Two overclaims: a survey of confidence can’t show cause, and it didn’t measure grades at all. “All students” also generalizes far beyond one university."},". ",{t:"These findings may not apply to other institutions", flag:false, why:"This is an honest limitation: an appropriate hedge."},", and ",{t:"universities must immediately redesign every course", flag:true, why:"This is a sweeping recommendation that the data can’t support. A cautious version: “universities could consider testing spaced practice in their own courses.”"},"."
+      "We surveyed ",{t:"112 first-year students at one university", flag:false, why:"Ana describes her sample plainly here. She’s being specific, which is good practice and doesn’t claim too much."}," about study habits. Students who used spaced practice ",{t:"reported higher exam confidence", flag:false, why:"A survey measures what people report, so “reported” describes the result accurately."},". This ",{t:"proves", flag:true, why:"One survey at one university can show an association, but that isn’t proof. “Suggests” or “is consistent with” would fit the evidence."}," that spaced practice ",{t:"causes better grades in all students", flag:true, why:"Ana claims too much in two ways. A survey of confidence can’t show a cause, and it didn’t measure grades at all. “All students” also goes far beyond one university."},". ",{t:"These findings may not apply to other institutions", flag:false, why:"Ana is honest about a limitation here, so this is a good hedge."},", and ",{t:"universities must immediately redesign every course", flag:true, why:"The data can’t support such a sweeping recommendation. Ana could write more cautiously: “universities could consider testing spaced practice in their own courses.”"},"."
     ]},
     {id:"t4u10-l1-x5", type:"sort", q:"Sort each sentence: is the strength of the claim about right, overclaimed or over-hedged?", buckets:["About right","Overclaimed","Over-hedged"], items:[
-      {t:"In our sample, tutoring was associated with higher attendance.", b:0, why:"It reports what was found, in the sample where it was found, without claiming cause."},
-      {t:"Tutoring eliminates absenteeism.", b:1, why:"“Eliminates” is absolute, and no single study could show that for everyone."},
-      {t:"It could perhaps possibly be the case that tutoring might help.", b:2, why:"It has four hedges in one sentence. One well-placed hedge (“tutoring may help”) says the same thing more clearly."},
-      {t:"These results suggest that tutoring may improve attendance, although the study was not randomized.", b:0, why:"It uses a reasonable hedge and adds an honest limitation: the strength matches the design."},
-      {t:"Everyone agrees that tutoring is the best intervention.", b:1, why:"“Everyone agrees” and “the best” are over-generalizations. They need evidence that most papers can’t give."},
-      {t:"Attendance was maybe somewhat slightly higher, possibly.", b:2, why:"If the data show a difference, report it with its size; piling up vague words hides the finding."}
+      {t:"In our sample, tutoring was associated with higher attendance.", b:0, why:"The writer reports what they found and in which sample they found it. They don’t claim that tutoring was the cause."},
+      {t:"Tutoring eliminates absenteeism.", b:1, why:"“Eliminates” means that no absenteeism is left at all, and no single study could show that for everyone."},
+      {t:"It could perhaps possibly be the case that tutoring might help.", b:2, why:"There are four hedges in this one sentence. A single hedge in the right place (“tutoring may help”) says the same thing more clearly."},
+      {t:"These results suggest that tutoring may improve attendance, although the study was not randomized.", b:0, why:"The writer uses a reasonable hedge and names an honest limitation, so the claim is as strong as the study design allows."},
+      {t:"Everyone agrees that tutoring is the best intervention.", b:1, why:"“Everyone agrees” and “the best” are over-generalizations. Most papers can’t give enough evidence for claims like these."},
+      {t:"Attendance was maybe somewhat slightly higher, possibly.", b:2, why:"If the data show a difference, the writer should report it and say how big it is. So many vague words hide the finding."}
     ]},
     {id:"t4u10-l1-x6", type:"mcq", q:"Which rewrite of this sentence is the most concise **without losing meaning**? “It is important to note that, due to the fact that the survey was conducted online, a total of 12 older residents did not take part in the study.”", options:[
-      {t:"Because the survey was online, 12 older residents did not take part.", ok:true, why:"It removes the empty opener (“It is important to note that”). It replaces “due to the fact that” with “because”. It drops “a total of”. It keeps every piece of meaning."},
-      {t:"The survey was online.", why:"This is shorter but loses the important point: 12 older residents were left out because of it. Concision keeps the meaning."},
-      {t:"Notably, owing to the online nature of the survey methodology, 12 older residents did not participate.", why:"This swaps one set of wordy phrases for another (“owing to the online nature of the survey methodology”)."},
-      {t:"Older people don’t use the internet, so they didn’t take part.", why:"This adds an over-generalized claim about all older people, which the data don’t support. It also uses an informal register."}
+      {t:"Because the survey was online, 12 older residents did not take part.", ok:true, why:"The empty opener (“It is important to note that”) is gone, “due to the fact that” has become “because”, and “a total of” isn’t needed. The sentence still says everything that matters."},
+      {t:"The survey was online.", why:"This version is shorter, but it loses the important point: 12 older residents were left out because the survey was online. A concise sentence keeps the meaning."},
+      {t:"Notably, owing to the online nature of the survey methodology, 12 older residents did not participate.", why:"The writer has only replaced one set of wordy phrases with another (“owing to the online nature of the survey methodology”)."},
+      {t:"Older people don’t use the internet, so they didn’t take part.", why:"The writer now makes a claim about all older people, which the data don’t support. The register is also informal."}
     ]},
     {id:"t4u10-l1-x7", type:"mcq", q:"Lucía, writing in her second language, copies the phrase “There is some evidence to suggest that…” from the Academic Phrasebank into her discussion section. Is that plagiarism?", options:[
-      {t:"No. It is a general phrase that carries no one’s ideas.", ok:true, why:"The Phrasebank says reusing such phrases is not plagiarism. Plagiarism is presenting someone else’s ideas or words as your own. Stock academic phrases are shared tools of the language, which is exactly why the Phrasebank collects them."},
-      {t:"Yes. Any phrase taken from a website must be quoted and cited.", why:"That rule applies to content: someone’s idea, finding or distinctive wording. General phrases like this one belong to everyone who writes in the language."},
-      {t:"Yes, unless she changes every word to avoid matching software.", why:"Similarity software would flag lots of common phrases in every paper. Tutors and editors look at whether ideas and content are copied, not whether stock phrases appear."},
-      {t:"Only if her paper is in English; other languages have different rules.", why:"The principle (credit others’ ideas and words; shared stock phrases are fine) applies in any language."}
+      {t:"No. It is a general phrase that carries no one’s ideas.", ok:true, why:"The Phrasebank itself says that reusing its phrases is not plagiarism. You plagiarize when you present someone else’s ideas or words as your own. Everyone who writes academic texts shares stock phrases like this one, and the Phrasebank collects them for that reason."},
+      {t:"Yes. Any phrase taken from a website must be quoted and cited.", why:"You do need to cite someone’s idea, finding or distinctive wording. But a general phrase like this one belongs to everyone who writes in the language."},
+      {t:"Yes, unless she changes every word to avoid matching software.", why:"Similarity software flags lots of common phrases in every paper. Tutors and editors check whether ideas and content were copied, and stock phrases don’t matter to them."},
+      {t:"Only if her paper is in English; other languages have different rules.", why:"You give credit for other people’s ideas and words, and you can share stock phrases freely. This is true in any language."}
     ]},
     {id:"t4u10-l1-x8", type:"explain", q:"A student writes: “This study proves that the reading app improves children’s reading.” Explain why you would hedge this claim, how you would rewrite it, and how you would avoid over-hedging.", size:"3–4 sentences", hint:"Match the strength of the words to the strength of the evidence.", model:"“Proves” is almost never justified outside math and logic, and one study can’t show that an app improves reading everywhere, so the claim is stronger than the evidence. I’d say what was found and then hedge once: “In this study, children who used the app made larger reading gains than the comparison group, which suggests it may help.” But I wouldn’t stack hedges like “might possibly perhaps”, because that makes solid findings sound unsure. Hedging is precision about how sure you are.", points:["Says “proves” overstates what one study can show", "Rewrites with a suitable hedge (suggests, may, indicates)", "States the actual finding plainly in the rewrite", "Warns against over-hedging"]}
    ],
@@ -266,45 +266,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u10-l2-x1", type:"order", q:"Put these stages of writing a report in the most efficient order.", items:[
-      {t:"Write a working thesis and an outline", why:"First: a plan of the argument guides everything that follows (and can change later)."},
-      {t:"Write a rough first draft, leaving [CITE] markers", why:"Second: get the whole argument down before polishing any of it."},
-      {t:"Make a reverse outline and fix the structure", why:"Third: check the structure you actually wrote before investing in sentences."},
-      {t:"Edit paragraphs and sentences for clarity", why:"Fourth: once the structure is stable, make each paragraph and sentence clear."},
-      {t:"Proofread spelling, numbers and references", why:"Last: polishing text that might still be cut wastes effort, so proofreading comes at the end."}
+      {t:"Write a working thesis and an outline", why:"Start with a plan of your argument. It guides everything that follows, and you can still change it later."},
+      {t:"Write a rough first draft, leaving [CITE] markers", why:"Next, get the whole argument down before you polish any part of it."},
+      {t:"Make a reverse outline and fix the structure", why:"Check the structure of what you’ve really written before you spend time on the sentences."},
+      {t:"Edit paragraphs and sentences for clarity", why:"When the structure is stable, you can make each paragraph and sentence clear."},
+      {t:"Proofread spelling, numbers and references", why:"Leave proofreading until the end. If you polish a text that might still be cut, you waste your effort."}
     ]},
     {id:"t4u10-l2-x2", type:"sort", q:"Sort these feedback comments: is each a **global** concern (argument, structure, evidence) or a **local** one (sentences, grammar, format)?", buckets:["Global","Local"], items:[
-      {t:"I can’t tell what your main argument is.", b:0, why:"The thesis is the core of the whole piece: a global concern."},
-      {t:"Section 3 seems to belong before Section 2.", b:0, why:"The order of sections is structure, so it is global."},
-      {t:"There’s a comma splice in paragraph 4.", b:1, why:"This is a sentence-level grammar issue, so it is local."},
-      {t:"Your claim about costs has no evidence.", b:0, why:"Missing evidence weakens the argument itself: global."},
-      {t:"“Data” is used as singular and plural inconsistently.", b:1, why:"This is word-level consistency, so it is local."},
-      {t:"The reference list uses two different date formats.", b:1, why:"Reference formatting is local, and it is fixed during proofreading."}
+      {t:"I can’t tell what your main argument is.", b:0, why:"The main argument is the core of the whole text, so this is a global concern."},
+      {t:"Section 3 seems to belong before Section 2.", b:0, why:"The order of the sections is part of the structure, so this comment is global."},
+      {t:"There’s a comma splice in paragraph 4.", b:1, why:"A comma splice is a grammar mistake in one sentence, so this comment is local."},
+      {t:"Your claim about costs has no evidence.", b:0, why:"Without evidence, the argument itself is weaker, so this comment is global."},
+      {t:"“Data” is used as singular and plural inconsistently.", b:1, why:"This comment is about using one word consistently, so it’s local."},
+      {t:"The reference list uses two different date formats.", b:1, why:"The format of the references is a local concern, and you can fix it when you proofread."}
     ]},
     {id:"t4u10-l2-x3", type:"spot", q:"Here is Mei’s reverse outline of an essay whose thesis is “Free bus passes increased older residents’ attendance at community centers.” Tap the paragraphs that show a **problem**.", ask:"shows a problem", parts:[
-      {t:"Paragraph 1: Older residents can feel isolated without transport.", flag:false, why:"This is background that sets up the thesis, which is fine."},"\n",
-      {t:"Paragraph 2: Center attendance by over-65s rose after passes began.", flag:false, why:"This is the main evidence for the thesis, which is fine."},"\n",
-      {t:"Paragraph 3: Attendance rose; also, the centers’ heating was replaced.", flag:true, why:"Two points in one paragraph. And the heating change is a possible alternative explanation that deserves its own paragraph."},"\n",
-      {t:"Paragraph 4: The history of the city’s tram network.", flag:true, why:"Interesting, but it doesn’t support the thesis about bus passes and attendance. Cut or move it."},"\n",
-      {t:"Paragraph 5: Attendance by over-65s rose after passes began (again).", flag:true, why:"This repeats paragraph 2. Merge the two."},"\n",
-      {t:"Paragraph 6: Limits: one city, no comparison group.", flag:false, why:"An honest limitations paragraph strengthens an argument."}
+      {t:"Paragraph 1: Older residents can feel isolated without transport.", flag:false, why:"This paragraph gives background that prepares the reader for the thesis, so it’s fine."},"\n",
+      {t:"Paragraph 2: Center attendance by over-65s rose after passes began.", flag:false, why:"This paragraph has the main evidence for the thesis, so it’s fine."},"\n",
+      {t:"Paragraph 3: Attendance rose; also, the centers’ heating was replaced.", flag:true, why:"Mei makes two points in one paragraph here. The new heating could also explain why more people came, so it needs a paragraph of its own."},"\n",
+      {t:"Paragraph 4: The history of the city’s tram network.", flag:true, why:"The tram network may be interesting, but it doesn’t support the thesis about bus passes and attendance. Mei should cut this paragraph or move it."},"\n",
+      {t:"Paragraph 5: Attendance by over-65s rose after passes began (again).", flag:true, why:"Mei already said this in paragraph 2, so she should merge the two."},"\n",
+      {t:"Paragraph 6: Limits: one city, no comparison group.", flag:false, why:"This paragraph is fine. An argument gets stronger when the writer is honest about its limits."}
     ], mono:false},
     {id:"t4u10-l2-x4", type:"mcq", q:"Fatima asks a colleague to read her draft grant proposal. Which request will get her the **most useful** feedback at the early-draft stage?", options:[
-      {t:"“In one sentence, what am I asking for, and where did you get lost?”", ok:true, why:"Specific questions about the argument and clarity are what an early draft needs. If the reader can’t state her aim, nothing else matters yet."},
-      {t:"“Any thoughts?”", why:"Vague requests get vague answers. The reader doesn’t know what kind of help is useful now."},
-      {t:"“Please fix all the typos.”", why:"Proofreading an early draft wastes the reader’s time: whole paragraphs may still change or disappear."},
-      {t:"“Just tell me it’s good so I can submit it before the deadline tonight.”", why:"This asks for reassurance, not feedback, and would hide problems a funder will spot."}
+      {t:"“In one sentence, what am I asking for, and where did you get lost?”", ok:true, why:"Fatima asks specific questions about her argument and its clarity, and an early draft needs that most. If the reader can’t say what she’s asking for, she has to fix that first."},
+      {t:"“Any thoughts?”", why:"If Fatima asks a vague question, she’ll get a vague answer. Her colleague doesn’t know what kind of help she needs now."},
+      {t:"“Please fix all the typos.”", why:"It’s too early for proofreading. Whole paragraphs may still change or disappear, so her colleague would waste time on them."},
+      {t:"“Just tell me it’s good so I can submit it before the deadline tonight.”", why:"Fatima would get reassurance but no feedback, and she wouldn’t hear about problems that a funder will notice."}
     ]},
     {id:"t4u10-l2-x5", type:"mcq", q:"Dmitri’s supervisor comments: “The discussion overstates what the data show.” Dmitri disagrees at first. What is the best next step?", options:[
-      {t:"Check the discussion against the results, then revise or explain his view.", ok:true, why:"He should note which claims go beyond the results. Treat feedback as information about the text. Check it against the evidence; if he still disagrees, he can explain why, politely and with reasons."},
-      {t:"Ignore it: he is the author.", why:"He is the author. But if he ignores a specific concern from an expert reader, examiners or reviewers may raise the same objection later."},
-      {t:"Delete the whole discussion section.", why:"That is an overreaction. The comment is about the strength of some claims, which hedging and clearer links to the data can fix."},
-      {t:"Ask different people to read it until someone says the discussion is fine.", why:"Looking for someone who agrees doesn’t fix the problem. If several readers disagree, he should weigh their reasons, not count votes."}
+      {t:"Check the discussion against the results, then revise or explain his view.", ok:true, why:"Dmitri can use the comment as information about his text. He should look for claims that go beyond the results. If he still disagrees, he can explain why, politely and with reasons."},
+      {t:"Ignore it: he is the author.", why:"Dmitri is the author, but an expert reader has raised a specific concern. If he ignores it, examiners or reviewers may raise the same point later."},
+      {t:"Delete the whole discussion section.", why:"Dmitri doesn’t have to go that far. The comment is about how strong some claims are, and he can fix that with hedging and clearer links to the data."},
+      {t:"Ask different people to read it until someone says the discussion is fine.", why:"The problem is still there even if someone agrees with him. If several readers disagree, Dmitri should think about their reasons and not count votes."}
     ]},
     {id:"t4u10-l2-x6", type:"match", q:"Match each revision pass to the job it does.", pairs:[
-      ["Revising","Rethinking the argument and structure","Revision is large-scale: thesis, sections, evidence."],
-      ["Editing","Making paragraphs and sentences clear","Editing works on topic sentences, transitions, concision and register."],
-      ["Proofreading","Catching typos, wrong numbers and citation errors","Proofreading is the final check for correctness."],
-      ["Reverse outlining","Showing the structure you actually wrote","It lists each paragraph’s point so structural problems stand out."]
+      ["Revising","Rethinking the argument and structure","When you revise, you look at the big things: the thesis, the sections and the evidence."],
+      ["Editing","Making paragraphs and sentences clear","When you edit, you work on topic sentences, transitions, concision and register."],
+      ["Proofreading","Catching typos, wrong numbers and citation errors","When you proofread, you check one last time that everything is correct."],
+      ["Reverse outlining","Showing the structure you actually wrote","In a reverse outline, you list the point of each paragraph, so problems with the structure are easy to see."]
     ]},
     {id:"t4u10-l2-x7", type:"explain", q:"Explain what a reverse outline is, and what kinds of problems it reveals in a draft that are hard to see while reading the draft itself.", size:"3–4 sentences", hint:"You make it after drafting, one line per paragraph.", model:"A reverse outline is made after drafting: you number each paragraph and write its main point in one short sentence, then read that list on its own. Because ten pages shrink to ten lines, structural problems become visible: paragraphs that repeat each other, a paragraph doing two jobs (or with no clear point at all), points that don’t support the thesis, a confusing order, and gaps such as a missing limitations section. It shows the draft you actually wrote, not the one you planned.", points:["Says it is made after drafting, one main point per paragraph", "Says you read the list of points on its own", "Names at least two problems it reveals (repetition, two jobs, off-thesis, order, gaps)", "Explains why it works: the whole structure is visible at once"]}
    ],
@@ -421,46 +421,46 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t4u10-l3-x1", type:"number", q:"Sione’s slot is 15 minutes. The chair’s email says each slot includes 4 minutes for questions and about 1 minute for the next speaker to set up. How many minutes should his talk itself last, at most?", answer:10, tol:0, unit:"minutes", why:"15 − 4 (questions) − 1 (changeover) = 10 minutes. Many speakers rehearse to a little under that, because the real thing usually runs longer than rehearsal.", wrongs:[{v:15, tol:0, why:"That’s the whole slot. It includes the questions and the changeover, so talking for 15 minutes would leave no time for either."},{v:11, tol:0, why:"This takes off the 4 minutes of questions but forgets the 1-minute changeover."},{v:14, tol:0, why:"This takes off the changeover but forgets the 4 minutes for questions."}]},
+    {id:"t4u10-l3-x1", type:"number", q:"Sione’s slot is 15 minutes. The chair’s email says each slot includes 4 minutes for questions and about 1 minute for the next speaker to set up. How many minutes should his talk itself last, at most?", answer:10, tol:0, unit:"minutes", why:"Take away the questions and the changeover: 15 − 4 − 1 = 10 minutes. Many speakers aim for a little less when they rehearse, because the real talk usually takes longer.", wrongs:[{v:15, tol:0, why:"15 minutes is the whole slot, and it includes the questions and the changeover. If Sione talked for all of it, there’d be no time for either."},{v:11, tol:0, why:"You took off the 4 minutes for questions, but you forgot the 1 minute for the changeover."},{v:14, tol:0, why:"You took off the minute for the changeover, but you forgot the 4 minutes for questions."}]},
     {id:"t4u10-l3-x2", type:"mcq", q:"Which slide headline follows the assertion–evidence approach?", options:[
-      {t:"Rural clinics using text reminders had fewer missed vaccination appointments", ok:true, why:"It is a full-sentence claim. The audience knows the point before you speak, and the visual below can show the evidence."},
-      {t:"Results", why:"This is a topic label, not a claim. The audience has to work out the point for themselves."},
-      {t:"Figure 3 from the paper", why:"This names where the figure came from, not what it shows. And paper figures usually need redrawing for slides."},
-      {t:"Some interesting findings about reminders", why:"This is vague: “interesting” tells the audience nothing about what was found."}
+      {t:"Rural clinics using text reminders had fewer missed vaccination appointments", ok:true, why:"This headline is a full sentence that makes a claim. The audience knows the point before you speak, and the picture below it can show the evidence."},
+      {t:"Results", why:"“Results” is only a topic label. The audience has to work out the point for themselves."},
+      {t:"Figure 3 from the paper", why:"This headline tells the audience where the figure came from, but not what it shows. Figures from a paper usually need to be redrawn for slides, too."},
+      {t:"Some interesting findings about reminders", why:"This headline is vague. “Interesting” tells the audience nothing about what you found."}
     ]},
     {id:"t4u10-l3-x3", type:"sort", q:"Amara is designing her poster. Sort each item: put it **on the poster**, or **in the linked PDF or handout**?", buckets:["On the poster","In the linked PDF or handout"], items:[
-      {t:"A title that states the main finding", b:0, why:"The title is the first, and sometimes only, thing passers-by read. It belongs on the poster, big."},
-      {t:"One large, clearly labeled chart of the main result", b:0, why:"The main evidence, shown visually, is the heart of a poster."},
-      {t:"The full 40-item questionnaire", b:1, why:"It is far too detailed to read standing up. Link it for people who want to check the method."},
-      {t:"A table of every regression coefficient", b:1, why:"This is detail for specialists who will read it later. The poster can show the key effect visually."},
-      {t:"A QR code and an email address", b:0, why:"These are how interested people follow up after the session."},
-      {t:"The complete reference list of 35 sources", b:1, why:"Cite the few key sources briefly on the poster; the full list fits better in the linked PDF."}
+      {t:"A title that states the main finding", b:0, why:"People walking past read the title first, and sometimes they read nothing else. So the main finding should be there in big letters."},
+      {t:"One large, clearly labeled chart of the main result", b:0, why:"The chart shows people the main evidence quickly, so it’s the most important part of the poster."},
+      {t:"The full 40-item questionnaire", b:1, why:"Nobody can read 40 items while standing at a poster. Amara can link the questionnaire for people who want to check the method."},
+      {t:"A table of every regression coefficient", b:1, why:"Specialists may want these details, but they’ll read them later. On the poster, Amara can show the key effect in a chart."},
+      {t:"A QR code and an email address", b:0, why:"People who are interested can use these to get in touch after the session."},
+      {t:"The complete reference list of 35 sources", b:1, why:"Amara can cite the few most important sources briefly on the poster. The full list fits better in the linked PDF."}
     ]},
     {id:"t4u10-l3-x4", type:"mcq", q:"Aoi, a master’s student in regional disaster and community studies, gives a talk at her seminar. Afterwards, someone asks about a statistical method she didn’t use and doesn’t know well. What is the best response?", options:[
-      {t:"Say she doesn’t know that method well, explain her own choice, and offer to follow up.", ok:true, why:"This is honest and constructive. It keeps her credibility, explains her own choice and leaves room to learn something useful."},
-      {t:"Give a confident answer anyway, so that she doesn’t look unprepared in front of everyone.", why:"A confident wrong answer in front of specialists does far more damage than an honest “I don’t know”."},
-      {t:"Say the question isn’t relevant to her talk.", why:"It may well be relevant: the questioner may be pointing to a better analysis. Dismissing it closes off useful feedback."},
-      {t:"Ignore it and take the next question.", why:"Ignoring a question is discourteous and suggests she has something to hide."}
+      {t:"Say she doesn’t know that method well, explain her own choice, and offer to follow up.", ok:true, why:"Aoi is honest here, so people will still trust her. She explains her own choice, and she may learn something useful when she follows up."},
+      {t:"Give a confident answer anyway, so that she doesn’t look unprepared in front of everyone.", why:"If Aoi gives a confident wrong answer in front of specialists, she’ll look much worse than if she honestly says “I don’t know”."},
+      {t:"Say the question isn’t relevant to her talk.", why:"The question may well be relevant, because the person could be pointing to a better analysis. If Aoi dismisses it, she loses useful feedback."},
+      {t:"Ignore it and take the next question.", why:"It’s impolite to ignore a question, and people may think that Aoi has something to hide."}
     ]},
     {id:"t4u10-l3-x5", type:"mcq", q:"Which of these make a research talk more accessible? Choose all that apply.", options:[
-      {t:"Describing what each chart shows out loud", ok:true, why:"People who can’t see the screen well, or are listening online or later, still get the evidence."},
-      {t:"Using the microphone, even in a small room", ok:true, why:"Hearing systems, interpreters and recordings depend on the microphone. Asking “can everyone hear me?” doesn’t work: people who can’t hear may not want to say so."},
-      {t:"Sharing the slides with alt text before or during the talk", ok:true, why:"People can follow on their own device, zoom in, and use screen readers."},
-      {t:"Showing lines on a chart only by red and green color", why:"Red and green are the colors most often confused by people with common forms of color vision deficiency. Label lines directly or add patterns."},
-      {t:"Speaking faster so there’s time for more slides", why:"Speed makes talks harder for everyone, especially for listeners who use captions, interpreters or a second language."}
+      {t:"Describing what each chart shows out loud", ok:true, why:"Some people can’t see the screen well, or they’re listening online or later. If you describe the chart, they still get the evidence."},
+      {t:"Using the microphone, even in a small room", ok:true, why:"Hearing systems, interpreters and recordings all need the microphone. It doesn’t help to ask “can everyone hear me?”, because people who can’t hear may not want to say so."},
+      {t:"Sharing the slides with alt text before or during the talk", ok:true, why:"With the slides on their own device, people can follow along, zoom in, and use a screen reader."},
+      {t:"Showing lines on a chart only by red and green color", why:"Many people with common forms of color vision deficiency confuse red and green. Label the lines directly or add patterns."},
+      {t:"Speaking faster so there’s time for more slides", why:"A fast talk is harder for everyone to follow, especially for people who use captions, an interpreter or a second language."}
     ]},
     {id:"t4u10-l3-x6", type:"order", q:"Put these steps for preparing a conference poster in a sensible order.", items:[
-      {t:"Read the conference’s poster instructions (size, orientation, deadlines)", why:"First: size and orientation affect every design decision, and some conferences have early upload deadlines."},
-      {t:"Write the one-sentence finding and sketch the layout on paper", why:"Next: decide the message and reading path before opening any software."},
-      {t:"Build the poster with large text and redrawn figures", why:"Then build it, using the sketch as a guide."},
-      {t:"Get feedback from someone outside your field and revise", why:"A non-specialist reader quickly shows what is unclear or too dense."},
-      {t:"Print (or upload) with time to spare, and rehearse a 30-second pitch", why:"Last: printing can take days, and the pitch is what you’ll actually say at the session."}
+      {t:"Read the conference’s poster instructions (size, orientation, deadlines)", why:"Read the instructions first, because the size and orientation affect the whole design. Some conferences also want your poster early."},
+      {t:"Write the one-sentence finding and sketch the layout on paper", why:"Before you open any software, decide on your message and on the order in which people should read the poster."},
+      {t:"Build the poster with large text and redrawn figures", why:"With the sketch as your guide, you can now build the poster."},
+      {t:"Get feedback from someone outside your field and revise", why:"Someone from outside your field will quickly show you what’s unclear or too dense."},
+      {t:"Print (or upload) with time to spare, and rehearse a 30-second pitch", why:"Printing can take days, so leave enough time at the end. Rehearse the pitch too, because you’ll really say it at the session."}
     ]},
     {id:"t4u10-l3-x7", type:"match", q:"Match each presentation format to its typical purpose.", pairs:[
-      ["Conference talk","One study or result for specialists, often 10–20 minutes","A focused presentation of one piece of work, usually with a short Q&A."],
-      ["Seminar","A body of work with long discussion","Seminars and colloquia allow depth and extended questions."],
-      ["Poster session","Conversations with people walking past your poster","A poster session is interactive and informal."],
-      ["Three-minute thesis","Explaining research to non-specialists in three minutes","The format, with one static slide, trains plain explanation."]
+      ["Conference talk","One study or result for specialists, often 10–20 minutes","In a conference talk, you present one piece of work, usually with a short Q&A."],
+      ["Seminar","A body of work with long discussion","A seminar or colloquium gives you time to go into depth and answer longer questions."],
+      ["Poster session","Conversations with people walking past your poster","At a poster session, people stop and talk with you informally."],
+      ["Three-minute thesis","Explaining research to non-specialists in three minutes","You have three minutes and one static slide, so you learn to explain your research in plain words."]
     ]},
     {id:"t4u10-l3-x8", type:"explain", q:"Explain why a slide headline such as “Shaded bus stops were about 3 °C cooler than open ones” usually works better in a research talk than “Results”.", size:"2–4 sentences", hint:"Think about the assertion–evidence approach: what does each part of the slide do?", model:"A full-sentence headline states the claim, so the audience knows the point of the slide even if they miss what you say or are listening in a second language. The body of the slide can then be the visual evidence for that claim, such as a simplified chart, and you do the explaining out loud. “Results” only names a topic: people have to work out the message themselves, and they can’t judge whether the evidence on the slide supports it.", points:["Says the sentence headline states the claim or message", "Says the body then shows visual evidence for it", "Explains that a topic label leaves the audience to work out the point", "Mentions a benefit for listeners (missed words, second language, judging the evidence)"]}
    ],
@@ -593,47 +593,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u10-l4-x1", type:"spot", q:"Hana receives this email. Tap every part that is a **warning sign** of a predatory journal, using the Think. Check. Submit. questions.", ask:"is a warning sign", parts:[
-      {t:"Dear Esteemed Researcher,", flag:true, why:"This is a generic, flattering greeting: the sender doesn’t know who you are or what you research. Genuine editors usually write to specific people about specific work."}," We invite you to submit to the ",{t:"International Journal of Advanced Global Research Studies", flag:true, why:"A vague, grand title with no clear subject is a common sign. Check that the name isn’t a near-copy of a real journal, and that its ISSN checks out."},". ",{t:"Acceptance guaranteed within 72 hours", flag:true, why:"Think. Check. Submit. warns against journals that guarantee acceptance or very short review times. Real peer review can’t promise either."},". ",{t:"The publication fee will be confirmed after acceptance", flag:true, why:"Trustworthy journals state their fees, amount and currency upfront, and say whether waivers exist."},". Our editor-in-chief is ",{t:"named on our website, with an institutional email address", flag:false, why:"This is what a genuine journal provides. On its own it doesn’t prove trust, but it isn’t a warning sign; check that the person really is the editor."}," and ",{t:"articles carry DOIs", flag:false, why:"Persistent identifiers are one of the checklist’s positive signs. But check that the DOI really works."},"."
+      {t:"Dear Esteemed Researcher,", flag:true, why:"This greeting is flattering but general, because the sender doesn’t know who Hana is or what she researches. Genuine editors usually write to a specific person about specific work."}," We invite you to submit to the ",{t:"International Journal of Advanced Global Research Studies", flag:true, why:"The title sounds grand, but it doesn’t tell you what the journal is about. This is a common sign. Check that the name isn’t almost the same as a real journal’s, and that the ISSN is correct."},". ",{t:"Acceptance guaranteed within 72 hours", flag:true, why:"Think. Check. Submit. warns you about journals that guarantee acceptance or promise very short review times. Real peer review can’t promise either one."},". ",{t:"The publication fee will be confirmed after acceptance", flag:true, why:"A trustworthy journal tells you the fees, the amount and the currency before you submit. It also says whether waivers exist."},". Our editor-in-chief is ",{t:"named on our website, with an institutional email address", flag:false, why:"A genuine journal gives you this information, so it isn’t a warning sign. It doesn’t prove that you can trust the journal, though, so check that the person really is the editor."}," and ",{t:"articles carry DOIs", flag:false, why:"Persistent identifiers such as DOIs are one of the good signs on the checklist. But check that the DOI really works."},"."
     ]},
     {id:"t4u10-l4-x2", type:"match", q:"Match each peer review model or format to how it works.", pairs:[
-      ["Single-anonymous","Reviewers know the authors; authors don’t know the reviewers","This model hides only the reviewers’ names."],
-      ["Double-anonymous","Neither authors nor reviewers know each other’s identity","Both sides are anonymized."],
-      ["Open peer review","Reviewer names, reports or both may be made public","Definitions vary, but openness about reviewers or reports is the common thread."],
-      ["Registered Report","The study plan is reviewed before data are collected","Review of the plan can lead to in-principle acceptance."]
+      ["Single-anonymous","Reviewers know the authors; authors don’t know the reviewers","In this model, only the names of the reviewers are hidden."],
+      ["Double-anonymous","Neither authors nor reviewers know each other’s identity","In this model, the names on both sides are hidden."],
+      ["Open peer review","Reviewer names, reports or both may be made public","People define it in different ways, but in every version something about the reviewers or their reports is open."],
+      ["Registered Report","The study plan is reviewed before data are collected","Reviewers look at the plan first, and if it’s good, the journal can give it in-principle acceptance."]
     ]},
     {id:"t4u10-l4-x3", type:"order", q:"Put the steps of Tomás’s first journal submission in order.", items:[
-      {t:"Check the journal’s scope and run the Think. Check. Submit. checklist", why:"First: make sure the journal fits and is trustworthy before investing in formatting."},
-      {t:"Format the manuscript to the author guidelines and write a cover letter", why:"Second: each journal has its own rules, and the cover letter introduces the paper to the editor."},
-      {t:"Editor screens the paper (it could be desk-rejected here)", why:"Third: the editor checks scope and basic quality before inviting reviewers."},
-      {t:"Independent reviewers send reports", why:"Fourth: usually at least two experts review the manuscript."},
-      {t:"Tomás revises and sends a point-by-point response letter", why:"Fifth: a request for revisions is very common, and the response letter explains every change."},
-      {t:"The paper is accepted and goes into production", why:"Last: after acceptance come copyediting, proofs and publication."}
+      {t:"Check the journal’s scope and run the Think. Check. Submit. checklist", why:"Tomás should first make sure that the journal fits his paper and that he can trust it. Then he can spend time on the formatting."},
+      {t:"Format the manuscript to the author guidelines and write a cover letter", why:"Each journal has its own rules for the manuscript. The cover letter introduces the paper to the editor."},
+      {t:"Editor screens the paper (it could be desk-rejected here)", why:"Before the editor invites any reviewers, they check that the paper fits the journal and that its basic quality is good enough."},
+      {t:"Independent reviewers send reports", why:"If the paper passes this check, experts review it, and usually there are at least two of them."},
+      {t:"Tomás revises and sends a point-by-point response letter", why:"Journals ask for revisions very often. In the response letter, Tomás explains every change he made."},
+      {t:"The paper is accepted and goes into production", why:"Once the paper is accepted, only copyediting, proofs and publication are left."}
     ]},
     {id:"t4u10-l4-x4", type:"mcq", q:"Reviewer 1 asks Oluwaseun to analyze a variable that his study didn’t collect. Which response is best?", options:[
-      {t:"“Thank you. We did not collect this variable; we now discuss it as a limitation (p. 12).”", ok:true, why:"This is polite, honest and specific: it explains why the change isn’t possible, shows what was done instead and says exactly where."},
-      {t:"“This comment shows the reviewer did not read our paper carefully.”", why:"This is defensive and personal. Even if the reviewer missed something, editors respond better to a calm explanation."},
-      {t:"Leave the comment unanswered and hope the editor doesn’t notice.", why:"Every comment should be answered. Unanswered comments are a common reason for another round of revisions, or rejection."},
-      {t:"Invent plausible values for the missing variable so that the requested analysis can be done.", why:"That would be [[fabrication]], which is research misconduct. Never create data that weren’t collected."}
+      {t:"“Thank you. We did not collect this variable; we now discuss it as a limitation (p. 12).”", ok:true, why:"Oluwaseun is polite, honest and specific. He explains why he can’t make the change, what he did instead, and where the editor can find it."},
+      {t:"“This comment shows the reviewer did not read our paper carefully.”", why:"This answer is defensive and personal. Even if the reviewer missed something, a calm explanation works better with editors."},
+      {t:"Leave the comment unanswered and hope the editor doesn’t notice.", why:"Oluwaseun should answer every comment. If he leaves one out, the paper may well need another round of revisions, or it may be rejected."},
+      {t:"Invent plausible values for the missing variable so that the requested analysis can be done.", why:"This would be [[fabrication]], which is research misconduct. Never make up data that you didn’t collect."}
     ]},
     {id:"t4u10-l4-x5", type:"sort", q:"Sort each statement about preprints: **accurate** or **a misconception**?", buckets:["Accurate","Misconception"], items:[
-      {t:"A preprint has usually not been peer reviewed.", b:0, why:"That’s the definition: servers may do quick checks, but not peer review."},
-      {t:"Posting a preprint always prevents journal publication.", b:1, why:"In many fields most journals accept preprinted work, though some don’t. Check the specific journal’s policy."},
-      {t:"Most preprints can be cited, often using a DOI.", b:0, why:"Most servers give preprints a DOI or another permanent identifier. Citations should say that the work is a preprint."},
-      {t:"You can delete earlier versions whenever you like.", b:1, why:"Most servers keep all versions to preserve the record; withdrawal usually adds a notice rather than erasing the paper."},
-      {t:"Preprint servers exist only for physics.", b:1, why:"arXiv started in physics. But there are servers for biology, medicine, social sciences, law and more, including regional servers."},
-      {t:"News reports sometimes treat preprints as final findings.", b:0, why:"ASAPbio lists this as a real concern, which is why the status should be stated clearly."}
+      {t:"A preprint has usually not been peer reviewed.", b:0, why:"A preprint server may do some quick checks, but it doesn’t do peer review."},
+      {t:"Posting a preprint always prevents journal publication.", b:1, why:"In many fields, most journals accept work that was posted as a preprint, though some don’t. Check the policy of the journal you want."},
+      {t:"Most preprints can be cited, often using a DOI.", b:0, why:"Most servers give each preprint a DOI or another permanent identifier. When you cite one, say that it’s a preprint."},
+      {t:"You can delete earlier versions whenever you like.", b:1, why:"Most servers keep every version, so that the record stays complete. If you withdraw a preprint, the server usually adds a notice and doesn’t erase the paper."},
+      {t:"Preprint servers exist only for physics.", b:1, why:"arXiv started with physics, but there are also servers for biology, medicine, social sciences, law and more. Some servers are for a particular region."},
+      {t:"News reports sometimes treat preprints as final findings.", b:0, why:"ASAPbio lists this as a real concern. So always say clearly that a preprint is a preprint."}
     ]},
     {id:"t4u10-l4-x6", type:"mcq", q:"Fatima wants her article to be free to read, but she has no funding for fees. Which open access route needs **no fee from authors or readers**?", options:[
-      {t:"Diamond open access", ok:true, why:"Diamond journals publish openly, with no fees for authors or readers. Institutions or communities fund them."},
-      {t:"Hybrid open access", why:"Hybrid means paying an APC to make one article open in a subscription journal."},
-      {t:"Gold open access in a journal with an APC", why:"Many gold journals charge APCs. Waivers may exist, but the route itself usually involves a fee."},
-      {t:"Paying a fee to a site that promises fast publication", why:"This isn’t a route at all: it’s a warning sign of a predatory outlet."}
+      {t:"Diamond open access", ok:true, why:"Diamond journals are open to everyone, and neither authors nor readers pay. Institutions or communities fund them."},
+      {t:"Hybrid open access", why:"With the hybrid route, Fatima would pay an APC to make her one article open in a subscription journal."},
+      {t:"Gold open access in a journal with an APC", why:"Many gold journals charge an APC. Fatima might get a waiver, but this route usually involves a fee."},
+      {t:"Paying a fee to a site that promises fast publication", why:"A promise like this is a warning sign of a predatory outlet, so it isn’t an open access route at all."}
     ]},
     {id:"t4u10-l4-x7", type:"mcq", q:"Which statement about ORCID iDs is correct?", options:[
-      {t:"It is free, stays with you if you change job or name, and is shown as an https://orcid.org/ address.", ok:true, why:"ORCID’s own support pages confirm all three: free for researchers, yours throughout your career, and displayed as a full https address."},
-      {t:"Only researchers at member universities can get one.", why:"Anyone can register free; no institutional affiliation is needed."},
-      {t:"It replaces the DOI of each of your papers.", why:"A DOI identifies a work; an ORCID iD identifies a person. They work together."},
-      {t:"It costs a yearly fee, which your publisher or your university will usually pay on your behalf.", why:"Member organizations fund ORCID. But individuals register and use it free."}
+      {t:"It is free, stays with you if you change job or name, and is shown as an https://orcid.org/ address.", ok:true, why:"ORCID’s own support pages confirm all three points. The iD is free for researchers, you keep it for your whole career, and it’s shown as a full https address."},
+      {t:"Only researchers at member universities can get one.", why:"Anyone can register for free, and you don’t need to belong to an institution."},
+      {t:"It replaces the DOI of each of your papers.", why:"A DOI identifies a work, and an ORCID iD identifies a person. You can use both together."},
+      {t:"It costs a yearly fee, which your publisher or your university will usually pay on your behalf.", why:"The member organizations pay for ORCID, so individuals can register and use it for free."}
     ]},
     {id:"t4u10-l4-x8", type:"explain", q:"A reviewer asks you to add a control for household income, but you never collected income data. Explain how you would respond in your response letter, and why that approach works.", size:"3–4 sentences", hint:"You may disagree or decline, with reasons; say exactly what you changed and where.", model:"I’d answer the comment point by point, politely and without being defensive: thank the reviewer, explain that income data weren’t collected so the control can’t be added, and say what I did instead, for example adding it as a limitation in the Discussion, with the page and line numbers, and suggesting it for future studies. Editors accept a well-argued “we did not make this change because…”, and saying exactly what changed and where makes the revision easy to check.", points:["Responds politely and specifically to the comment", "Explains why the change can’t be made", "Describes an alternative change, such as adding a limitation", "Says exactly where the change appears (page, line or section)"]}
    ],
@@ -763,49 +763,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u10-l5-x1", type:"mcq", q:"Sione reads an online forum saying “every PhD starts with two years of courses and a qualifying exam”. What’s the most accurate response?", options:[
-      {t:"That’s common in the US and Canada; many other systems start with research from day one.", ok:true, why:"It depends on the program. Coursework-first doctorates are common in North America, but research-first models (for example in the UK, Australia and many other places) usually have little or no required coursework. Advice must be matched to the system."},
-      {t:"It’s true everywhere, because all doctorates follow the same international rules and stages.", why:"There are no international rules that apply everywhere. Structure, names, length and examination all vary by country and university."},
-      {t:"It’s false everywhere: no doctorate includes coursework.", why:"Many do, especially in North America, and research-first programs often include training courses too."},
-      {t:"Only professional doctorates have coursework.", why:"Professional doctorates often include taught elements, but so do many PhD programs."}
+      {t:"That’s common in the US and Canada; many other systems start with research from day one.", ok:true, why:"It depends on the program. Many doctorates in North America start with coursework. In the UK, Australia and many other places, research-first programs usually have little or no required coursework. So check which system the advice is about."},
+      {t:"It’s true everywhere, because all doctorates follow the same international rules and stages.", why:"There are no international rules for all doctorates. The structure, names, length and examination are different from country to country and from university to university."},
+      {t:"It’s false everywhere: no doctorate includes coursework.", why:"Many doctorates do include coursework, especially in North America. Research-first programs often have training courses too."},
+      {t:"Only professional doctorates have coursework.", why:"Professional doctorates often include taught parts, but so do many PhD programs."}
     ]},
     {id:"t4u10-l5-x2", type:"sort", q:"Sort each feature: is it typical of the **research-first** model or the **coursework-first** model? (Real programs can mix them.)", buckets:["Research first","Coursework first"], items:[
-      {t:"Applying with a specific project, often to a named supervisor", b:0, why:"In research-first systems you usually apply to do a particular project with particular supervisors."},
-      {t:"A comprehensive or qualifying exam after one or two years of courses", b:1, why:"The US Council of Graduate Schools describes this exam as the gateway to candidacy in North American programs."},
-      {t:"Confirmation of doctoral status at the first annual review", b:0, why:"QAA describes this early review in UK doctorates. Other research-first systems have similar confirmation milestones."},
-      {t:"Admission to candidacy, often around the end of the second year", b:1, why:"Candidacy follows coursework and the qualifying exam in the North American model."},
-      {t:"A dissertation committee of three to five faculty", b:1, why:"The CGS describes committees of this size, chaired by the main advisor."},
-      {t:"A closed viva with an internal and an external examiner", b:0, why:"QAA describes a closed oral examination with internal and external examiners as the usual UK format."}
+      {t:"Applying with a specific project, often to a named supervisor", b:0, why:"In research-first systems, you usually apply for a particular project with particular supervisors."},
+      {t:"A comprehensive or qualifying exam after one or two years of courses", b:1, why:"The US Council of Graduate Schools describes this exam as the step that leads to candidacy in North American programs."},
+      {t:"Confirmation of doctoral status at the first annual review", b:0, why:"QAA describes this early review in UK doctorates. Other research-first systems have a similar step."},
+      {t:"Admission to candidacy, often around the end of the second year", b:1, why:"In the North American model, you become a candidate after the coursework and the qualifying exam."},
+      {t:"A dissertation committee of three to five faculty", b:1, why:"The CGS describes committees of this size, and the main advisor chairs them."},
+      {t:"A closed viva with an internal and an external examiner", b:0, why:"QAA describes this as the usual format in the UK: a closed oral exam with one examiner from the university and one from outside."}
     ]},
     {id:"t4u10-l5-x3", type:"match", q:"Match each degree or term to what it usually means.", pairs:[
-      ["Taught master’s","Modules plus, often, a research project and a research paper","Taught master’s degrees are mostly coursework, often with a substantial project."],
-      ["Research master’s (for example, MRes or MPhil)","Mostly an individual research project assessed by a thesis","QAA lists MPhil, MLitt and MRes as research master’s."],
-      ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","QAA describes professional doctorates this way."],
-      ["PhD by publication","Published peer-reviewed papers plus a linking commentary","QAA describes this route, usually followed by an oral exam."]
+      ["Taught master’s","Modules plus, often, a research project and a research paper","In a taught master’s, you mostly take courses, and there’s often a large project too."],
+      ["Research master’s (for example, MRes or MPhil)","Mostly an individual research project assessed by a thesis","QAA counts the MPhil, MLitt and MRes as research master’s degrees."],
+      ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","QAA describes professional doctorates like this."],
+      ["PhD by publication","Published peer-reviewed papers plus a linking commentary","QAA describes this route, and there’s usually an oral exam afterwards."]
     ]},
     {id:"t4u10-l5-x4", type:"order", q:"Put these milestones of a typical research-first doctorate in order. (Names and timing vary; ethics approval, where needed, fits in wherever data collection starts.)", items:[
-      {t:"Write and agree a research proposal", why:"First: the proposal sets out the question, methods and plan."},
-      {t:"Pass the early confirmation or transfer review", why:"Often near the end of the first year, this confirms doctoral status."},
-      {t:"Complete research, with annual progress reviews", why:"This is the longest stage, checked by yearly reviews."},
-      {t:"Submit the thesis", why:"Submission comes when the supervisors agree it’s ready (or as the regulations allow)."},
-      {t:"Oral examination, then any corrections", why:"Last: examination, often followed by minor or major amendments before the award."}
+      {t:"Write and agree a research proposal", why:"The proposal comes first, because it sets out the question, the methods and the plan."},
+      {t:"Pass the early confirmation or transfer review", why:"This review often comes near the end of the first year, and it confirms that you’re a doctoral student."},
+      {t:"Complete research, with annual progress reviews", why:"The research itself takes the longest, and there’s a review every year to check how it’s going."},
+      {t:"Submit the thesis", why:"You submit the thesis when your supervisors agree that it’s ready (or when the regulations allow it)."},
+      {t:"Oral examination, then any corrections", why:"The exam comes last. You often have to make minor or major corrections before you get the degree."}
     ]},
     {id:"t4u10-l5-x5", type:"mcq", q:"Mei passes her UK viva “with minor amendments”. What does that usually mean?", options:[
-      {t:"She will be awarded the doctorate once she makes small corrections, usually within a few months.", ok:true, why:"QAA lists minor amendments as a common outcome, typically with three to six months to complete them."},
-      {t:"She has failed and must start again.", why:"Outright failure is rare and is a different outcome. Minor amendments is a pass, subject to small fixes."},
-      {t:"She receives a grade of B instead of A.", why:"UK doctorates aren’t graded; they are pass or fail."},
-      {t:"She must take a year of extra coursework.", why:"Amendments are corrections to the thesis, not new coursework."}
+      {t:"She will be awarded the doctorate once she makes small corrections, usually within a few months.", ok:true, why:"QAA lists minor amendments as a common result. Candidates typically get three to six months to make them."},
+      {t:"She has failed and must start again.", why:"Mei has passed, and she only has to fix small things. Failing outright is a different result, and it’s rare."},
+      {t:"She receives a grade of B instead of A.", why:"UK doctorates don’t get grades. You either pass or fail."},
+      {t:"She must take a year of extra coursework.", why:"Amendments are corrections to the thesis, so Mei doesn’t have to take any courses."}
     ]},
     {id:"t4u10-l5-x6", type:"mcq", q:"Ana receives an email from an “agency” offering a guaranteed fully funded doctoral place for a processing fee. What should she do?", options:[
-      {t:"Not pay, and check funding only on the university’s or funder’s own website.", ok:true, why:"Genuine funders explain on their own sites how to apply, and none can be “guaranteed” through a paid agent. This pattern is a common scam."},
-      {t:"Pay quickly before the place goes to someone else.", why:"Urgency plus an upfront fee is a classic scam pattern."},
-      {t:"Reply with her passport and bank details so that they can check her eligibility first.", why:"Never send identity or bank documents to an unverified sender; they can be used for fraud."},
-      {t:"Pay, as long as the fee is small.", why:"The size of the fee doesn’t make it genuine, and paying may lead to more demands."}
+      {t:"Not pay, and check funding only on the university’s or funder’s own website.", ok:true, why:"Genuine funders explain on their own websites how to apply. Nobody can guarantee Ana a place through an agent she pays. Offers like this are a common scam."},
+      {t:"Pay quickly before the place goes to someone else.", why:"When somebody rushes you and wants a fee before you get anything, it’s very often a scam."},
+      {t:"Reply with her passport and bank details so that they can check her eligibility first.", why:"Ana should never send identity or bank documents to a sender she hasn’t checked. They could be used for fraud."},
+      {t:"Pay, as long as the fee is small.", why:"A small fee doesn’t make the offer genuine. If Ana pays, they may ask for more."}
     ]},
     {id:"t4u10-l5-x7", type:"mcq", q:"Kenji, in the second year of a doctorate, feels stuck and isolated, and his meetings with his supervisor have become tense. Which step is the best place to start?", options:[
-      {t:"Talk to someone, such as his second supervisor or the wellbeing service.", ok:true, why:"The graduate school or postgraduate tutor can help too, and he should agree on expectations with his supervisor. Universities have these routes because these problems are common. Getting support early, and clarifying expectations, helps most."},
-      {t:"Say nothing to anyone, and work longer hours until things improve by themselves.", why:"Isolation and conflict rarely fix themselves, and overwork tends to make both worse."},
-      {t:"Quit immediately without telling anyone.", why:"Leaving may sometimes be right, but it’s a big decision best made with information and support. Options such as a break, a change of supervisor or part-time study may exist."},
-      {t:"Post about his supervisor by name on social media.", why:"This could harm both of them and his career, and it doesn’t use the routes designed to solve the problem."}
+      {t:"Talk to someone, such as his second supervisor or the wellbeing service.", ok:true, why:"Kenji can also ask the graduate school or a postgraduate tutor for help, and he should agree on expectations with his supervisor. These problems are common, so universities have people for them. It helps most to get support early."},
+      {t:"Say nothing to anyone, and work longer hours until things improve by themselves.", why:"Isolation and conflict rarely go away by themselves, and too much work tends to make both worse."},
+      {t:"Quit immediately without telling anyone.", why:"It can sometimes be right to leave, but it’s a big decision, and Kenji needs information and support first. He may be able to take a break, change supervisors or study part-time."},
+      {t:"Post about his supervisor by name on social media.", why:"This could harm Kenji, his supervisor and his career. The university has other ways to solve the problem, and he wouldn’t be using them."}
     ]},
     {id:"t4u10-l5-x8", type:"explain", q:"Compare the “research first” and “coursework first” models of a doctorate. What would a new doctoral student experience in the first two years of each?", size:"3–4 sentences", hint:"Think about admission, early milestones and when the research project starts.", model:"In a research-first doctorate, common in the UK, Australia and many other places, you are admitted with a project and a supervisor or team and start researching straight away, with some training and an early formal review such as confirmation or transfer around the end of year one. In a coursework-first doctorate, common in the US and Canada, you spend a year or two on courses and seminars, then pass a qualifying exam and get a proposal approved before admission to candidacy. Many systems mix the two.", points:["Describes research first: project and supervisor from the start", "Names an early milestone for research first (confirmation, transfer or review)", "Describes coursework first: courses, then a qualifying exam", "Mentions proposal approval or candidacy in the coursework-first model"]}
    ],
@@ -824,65 +824,65 @@ ICA.addUnit({
   checkpoint:["t4u10-q02","t4u10-q05","t4u10-q08","t4u10-q12","t4u10-q15","t4u10-q20","t4u10-q23","t4u10-q26","t4u10-q30","t4u10-q33","t4u10-q38","t4u10-q42"],
   cpBank:[
    {id:"t4u10-cp01", lesson:"t4u10-l1", level:1, q:"Which transition fits the gap? “Most of the 20 clinics extended their opening hours. ___, two rural clinics reduced theirs.”", options:[
-     {t:"Therefore", why:"“Therefore” claims the second sentence follows from the first. Other clinics extending hours didn’t cause the rural clinics to cut theirs."},
-     {t:"For example", why:"“For example” introduces a case of the point just made. Two clinics reducing hours is the opposite of the point."},
-     {t:"In contrast", ok:true, why:"The second sentence goes against the first, so a contrast word such as “In contrast” or “However” is true to the logic."},
-     {t:"Furthermore", why:"“Furthermore” adds a point in the same direction. This sentence points the other way."}]},
+     {t:"Therefore", why:"“Therefore” says that the second sentence follows from the first. But the two rural clinics didn’t cut their hours because other clinics extended theirs."},
+     {t:"For example", why:"After “for example”, readers expect a case of the point you just made. Two clinics that reduced their hours show the opposite."},
+     {t:"In contrast", ok:true, why:"The second sentence goes against the first, so you need a word that shows contrast, such as “In contrast” or “However”."},
+     {t:"Furthermore", why:"“Furthermore” adds another point in the same direction, but this sentence goes the other way."}]},
    {id:"t4u10-cp02", lesson:"t4u10-l2", level:1, q:"Ines replaces “due to the fact that” with “because”, splits two very long sentences and adds a clearer topic sentence to one paragraph. Which pass is she doing?", options:[
-     {t:"Revising", why:"Revising works on the argument and structure: sharpening the thesis, moving or cutting sections. Her changes are within paragraphs and sentences."},
-     {t:"Editing", ok:true, why:"Editing asks whether each paragraph and sentence is clear. It looks at topic sentences, transitions, hedging, concision and register."},
-     {t:"Proofreading", why:"Proofreading checks correctness: spelling, numbers, labels and citations. Her changes improve clarity, not correctness."},
-     {t:"Reverse outlining", why:"A reverse outline lists each paragraph’s main point to check the structure. She is rewriting sentences."}]},
+     {t:"Revising", why:"When you revise, you work on the argument and the structure. You sharpen the thesis, for example, or move and cut sections. Ines is changing things within paragraphs and sentences."},
+     {t:"Editing", ok:true, why:"When you edit, you ask whether each paragraph and sentence is clear. You look at topic sentences, transitions, hedging, concision and register, as Ines does here."},
+     {t:"Proofreading", why:"When you proofread, you check that spelling, numbers, labels and citations are correct. Ines is making her text clearer."},
+     {t:"Reverse outlining", why:"In a reverse outline, you list the main point of each paragraph to check the structure. Ines is rewriting sentences."}]},
    {id:"t4u10-cp03", lesson:"t4u10-l4", level:1, q:"Rui is impatient with slow journals. She wants to send the same manuscript to two journals at once and accept whichever replies first. Is that acceptable?", options:[
-     {t:"Yes, as long as she doesn’t tell either journal", why:"Hiding it makes it worse. Most cover letters must state that the paper isn’t under consideration elsewhere."},
-     {t:"No: submit to one journal at a time, withdrawing before moving on", ok:true, why:"Simultaneous submission breaches publishing ethics (the ICMJE, for example, says authors shouldn’t do it). Withdraw formally before moving on."},
-     {t:"Yes, if the two journals are in different countries", why:"The rule applies everywhere. Where the journals are based makes no difference."},
-     {t:"Yes, because she has already posted a preprint, so the work is public anyway", why:"A preprint is a separate question, governed by each journal’s preprint policy. It doesn’t permit submitting to two journals at once."}]},
+     {t:"Yes, as long as she doesn’t tell either journal", why:"It would be even worse to hide it. In most cover letters, Rui has to state that no other journal is considering the paper."},
+     {t:"No: submit to one journal at a time, withdrawing before moving on", ok:true, why:"It’s against publishing ethics to submit to two journals at once (the ICMJE, for example, says authors shouldn’t do it). Rui has to withdraw the paper formally before she sends it to another journal."},
+     {t:"Yes, if the two journals are in different countries", why:"The rule is the same everywhere, so it doesn’t matter where the journals are based."},
+     {t:"Yes, because she has already posted a preprint, so the work is public anyway", why:"Preprints are a separate question, and each journal has its own policy on them. A preprint doesn’t allow Rui to submit to two journals at once."}]},
    {id:"t4u10-cp04", lesson:"t4u10-l1", level:2, q:"Visits rose in all eight libraries in the year after their opening hours were extended. Akosua’s draft says: “It could perhaps be possible that longer hours might increase visits.” Which rewrite fits the evidence best?", options:[
-     {t:"“Longer opening hours prove that libraries attract more visitors.”", why:"“Prove” overclaims. A rise after a change, in eight libraries, doesn’t prove what caused it."},
-     {t:"“Visits rose in all eight libraries in the year after opening hours were extended.”", ok:true, why:"It says plainly what was found, without stacked hedges or a causal claim the evidence can’t carry."},
-     {t:"“It may possibly be that longer hours could perhaps increase visits.”", why:"This is still over-hedged. Stacking “may possibly… could perhaps” makes solid findings sound unsure."},
-     {t:"“Libraries everywhere should extend their hours.”", why:"This jumps from eight libraries to everywhere, and from a finding to a recommendation the data don’t support."}]},
+     {t:"“Longer opening hours prove that libraries attract more visitors.”", why:"“Prove” is too strong. Visits rose after the change in eight libraries, but that doesn’t prove what caused the rise."},
+     {t:"“Visits rose in all eight libraries in the year after opening hours were extended.”", ok:true, why:"The rewrite says plainly what happened. It doesn’t pile up hedges, and it doesn’t claim a cause that the evidence can’t support."},
+     {t:"“It may possibly be that longer hours could perhaps increase visits.”", why:"There are still too many hedges. With “may possibly” and “could perhaps” together, a solid finding sounds unsure."},
+     {t:"“Libraries everywhere should extend their hours.”", why:"The draft is about eight libraries, so it can’t speak for libraries everywhere. This rewrite also makes a recommendation that the data don’t support."}]},
    {id:"t4u10-cp05", lesson:"t4u10-l2", level:2, q:"Kai has finished his data analysis, but he has been stuck on the first sentence of his paper’s introduction for a week. What is the most useful advice?", options:[
-     {t:"Keep working on the introduction until it’s perfect, since it comes first", why:"A first draft only needs to exist. Waiting for a perfect opening stalls everything else."},
-     {t:"Polish every sentence before moving on to the next", why:"Separate drafting from polishing. Fixing sentences he may later cut wastes time."},
-     {t:"Draft the methods and results first, then the introduction", ok:true, why:"Many writers start where it’s easiest: describing what was done and found. Markers like [CITE] keep the flow going, and the introduction is easier once the rest exists."},
-     {t:"Wait until he has a free week to write the whole paper", why:"Short, regular sessions usually beat waiting for a free week that never comes."}]},
+     {t:"Keep working on the introduction until it’s perfect, since it comes first", why:"A first draft doesn’t have to be good yet. If Kai waits for a perfect opening, he won’t get anything else written."},
+     {t:"Polish every sentence before moving on to the next", why:"It’s better to draft first and polish later. Kai might spend time on sentences that he cuts in the end."},
+     {t:"Draft the methods and results first, then the introduction", ok:true, why:"Many writers start with the easiest part and describe what they did and found. With markers like [CITE], Kai can keep writing without stopping. The introduction will be easier when the rest is there."},
+     {t:"Wait until he has a free week to write the whole paper", why:"The free week may never come. Short, regular sessions usually work better."}]},
    {id:"t4u10-cp06", lesson:"t4u10-l3", level:2, q:"Lea prints her A0 poster design on an A4 sheet. At arm’s length the headings are clear, but she must bring the page close to read the body text. What does this tell her?", options:[
-     {t:"Nothing: A4 is so much smaller that it can’t predict A0", why:"Every A size has the same shape, so an A4 print is the poster scaled down exactly. That is why this quick test works."},
-     {t:"The body text will be too small on the poster too", ok:true, why:"Text that isn’t readable at arm’s length on paper won’t be comfortable at full size from a step or two away. Larger text usually means fewer words, with details in a linked PDF."},
-     {t:"The body text is fine, because people read posters up close", why:"Visitors usually stand a step or two away, often in a crowd. The arm’s-length test stands in for that distance."},
-     {t:"Only the headings matter, because visitors just skim posters", why:"Headings draw people in, but the body text carries the result, so it must be readable at a distance too."}]},
+     {t:"Nothing: A4 is so much smaller that it can’t predict A0", why:"All the A sizes have the same shape, so an A4 print shows the whole poster, only smaller. This makes it a good quick test."},
+     {t:"The body text will be too small on the poster too", ok:true, why:"If Lea can’t read the text on paper at arm’s length, people won’t read the poster comfortably from a step or two away. Larger text usually means fewer words, so she can put the details in a linked PDF."},
+     {t:"The body text is fine, because people read posters up close", why:"Visitors usually stand a step or two away, often in a crowd. When Lea holds the page at arm’s length, she sees the text about as they will."},
+     {t:"Only the headings matter, because visitors just skim posters", why:"The headings attract people, but they read about the result in the body text. So that has to be readable from a distance too."}]},
    {id:"t4u10-cp07", lesson:"t4u10-l4", level:2, q:"In Noor’s qualitative paper, Reviewer 1 asks her to remove all participant quotes “to save space”. The quotes are the main evidence for her themes. What should her response letter do?", options:[
-     {t:"Skip that comment and answer the others", why:"A response letter answers every comment, point by point, even ones the author disagrees with."},
-     {t:"Remove the quotes without saying so to keep the reviewer happy", why:"She is still the author. She doesn’t have to accept a change that would remove her evidence."},
-     {t:"Point out that the reviewer clearly doesn’t understand qualitative research", why:"Responses should be polite and specific, not defensive. Criticizing the reviewer won’t persuade the editor."},
-     {t:"Thank the reviewer and explain, politely, why the quotes are needed", ok:true, why:"Authors may disagree, with reasons. A polite, well-argued reply, plus any compromise (such as shortening some quotes), is what editors accept."}]},
+     {t:"Skip that comment and answer the others", why:"Noor’s letter should answer every comment, point by point, even the ones she disagrees with."},
+     {t:"Remove the quotes without saying so to keep the reviewer happy", why:"Noor is still the author. She doesn’t have to accept a change that would take away her evidence."},
+     {t:"Point out that the reviewer clearly doesn’t understand qualitative research", why:"Noor’s response should be polite and specific. She won’t convince the editor if she criticizes the reviewer."},
+     {t:"Thank the reviewer and explain, politely, why the quotes are needed", ok:true, why:"Authors may disagree if they give reasons. Editors accept a polite reply with good arguments, and Noor could also offer a compromise, such as making some quotes shorter."}]},
    {id:"t4u10-cp08", lesson:"t4u10-l5", level:2, q:"Diego is doing a PhD in the UK. He finds a long blog post about preparing for a public defense “where the result is already decided”. How useful is it for him?", options:[
-     {t:"Very useful: doctoral exams work the same way everywhere", why:"Examination differs strikingly between systems. Advice must be checked against the system it was written for."},
-     {t:"Not very: a UK viva is a private oral exam, not a public defense", ok:true, why:"Public defenses after approval are common in several continental European countries. In the UK, examiners question the candidate in private in a viva."},
-     {t:"Very useful: UK vivas are public ceremonies after the thesis is approved", why:"That describes a public defense. A UK viva is a closed oral exam."},
-     {t:"Not at all, because UK doctorates are examined only by written reports", why:"Examination mainly by written reports is typical of most Australian universities, not of the UK."}]},
+     {t:"Very useful: doctoral exams work the same way everywhere", why:"Doctoral exams are very different from one system to another. Diego should check which system the advice was written for."},
+     {t:"Not very: a UK viva is a private oral exam, not a public defense", ok:true, why:"In several countries in continental Europe, the public defense comes after the thesis is approved. In the UK, the examiners question the candidate in private, in a viva."},
+     {t:"Very useful: UK vivas are public ceremonies after the thesis is approved", why:"A ceremony like this is a public defense. A UK viva is a closed oral exam."},
+     {t:"Not at all, because UK doctorates are examined only by written reports", why:"Most Australian universities examine doctorates mainly by written reports, but the UK has a viva."}]},
    {id:"t4u10-cp09", lesson:"t4u10-l3", level:3, q:"Femi is presenting a small pilot of a tutoring scheme in one school. Which slide headline is best?", options:[
-     {t:"“Results”", why:"A topic label tells the audience nothing. The assertion–evidence approach uses a full-sentence claim as the headline."},
-     {t:"“Tutoring transforms children’s reading”", why:"This is a claim, but far stronger than one small pilot can support, and it generalizes beyond one school."},
-     {t:"“In one pilot school, tutored students read slightly more fluently”", ok:true, why:"This is a full-sentence assertion that matches the evidence: specific about where, and hedged to its size."},
-     {t:"“Tutoring might possibly perhaps help some reading a little”", why:"This is over-hedged. One clear, honest claim works better than stacked doubts."}]},
+     {t:"“Results”", why:"“Results” is only a topic label, so it tells the audience nothing. In the assertion–evidence approach, the headline is a full sentence that makes a claim."},
+     {t:"“Tutoring transforms children’s reading”", why:"Femi does make a claim here, but one small pilot can’t support such a strong one. It also goes beyond the one school."},
+     {t:"“In one pilot school, tutored students read slightly more fluently”", ok:true, why:"The headline is a full sentence, and it fits the evidence. It says where the study took place, and “slightly” shows how small the effect was."},
+     {t:"“Tutoring might possibly perhaps help some reading a little”", why:"There are too many hedges here. One clear, honest claim works better."}]},
    {id:"t4u10-cp10", lesson:"t4u10-l4", level:3, q:"Oscar’s preprint reports a survey of 900 workers: those working remotely reported higher wellbeing. His draft social media post says: “Our new study proves remote work makes people happier!” Which version is best?", options:[
-     {t:"The same post, with a link to the preprint added", why:"A link doesn’t fix the claim. “Proves” overclaims, and readers may not realize a preprint hasn’t been reviewed."},
-     {t:"“Peer-reviewed research proves remote work makes people happier!”", why:"A preprint hasn’t been peer reviewed, so this is false as well as overclaimed."},
-     {t:"“Remote work might possibly perhaps make some people slightly happier, maybe.”", why:"This is over-hedged, and it still doesn’t say the work is an unreviewed preprint."},
-     {t:"“Our preprint (not yet reviewed): remote workers reported higher wellbeing.”", ok:true, why:"It states the preprint status clearly and reports the finding at its real strength: a survey association, not proof."}]},
+     {t:"The same post, with a link to the preprint added", why:"The link doesn’t make the claim any better. “Proves” is still too strong, and readers may not realize that nobody has reviewed a preprint."},
+     {t:"“Peer-reviewed research proves remote work makes people happier!”", why:"A preprint hasn’t been peer reviewed, so the post isn’t true. “Proves” is also too strong."},
+     {t:"“Remote work might possibly perhaps make some people slightly happier, maybe.”", why:"There are too many hedges, and the post still doesn’t tell readers that the work is an unreviewed preprint."},
+     {t:"“Our preprint (not yet reviewed): remote workers reported higher wellbeing.”", ok:true, why:"Oscar says clearly that this is a preprint. He also doesn’t make the finding stronger than it is: a survey can show an association, but it can’t prove a cause."}]},
    {id:"t4u10-cp11", lesson:"t4u10-l5", level:3, q:"Lina is comparing two master’s offers: a Dutch program worth 120 ECTS credits and a UK taught MSc worth 180 UK credits. Which statement is accurate?", options:[
-     {t:"120 ECTS is about two years full time; the UK MSc usually takes one", ok:true, why:"In the Bologna system, 60 ECTS is about one year full time, so 120 is about two. QAA gives 180 UK credits as the typical minimum for a one-year taught master’s."},
-     {t:"The UK course is longer, because 180 is more than 120", why:"UK credits and ECTS credits are different units. The UK taught master’s usually takes one year; 120 ECTS is about two."},
-     {t:"120 ECTS means 120 weeks of study", why:"An ECTS credit isn’t a week. About 60 credits make one year of full-time study."},
-     {t:"Only the UK course is a real master’s; Bologna degrees are bachelor’s degrees", why:"The Bologna Process has three cycles: bachelor’s, master’s and doctorate. A 120-ECTS master’s is a master’s."}]},
+     {t:"120 ECTS is about two years full time; the UK MSc usually takes one", ok:true, why:"In the Bologna system, 60 ECTS is about one year full time, so 120 is about two years. QAA gives 180 UK credits as the typical minimum for a taught master’s, which takes one year."},
+     {t:"The UK course is longer, because 180 is more than 120", why:"UK credits and ECTS credits are different units, so you can’t compare the numbers. The UK taught master’s usually takes one year, and 120 ECTS is about two."},
+     {t:"120 ECTS means 120 weeks of study", why:"A credit isn’t a week. One year of full-time study is about 60 ECTS credits."},
+     {t:"Only the UK course is a real master’s; Bologna degrees are bachelor’s degrees", why:"The Bologna Process has three levels: bachelor’s, master’s and doctorate. The Dutch program with 120 ECTS is a real master’s."}]},
    {id:"t4u10-cp12", lesson:"t4u10-l3", level:3, q:"After Grace’s talk on bus-stop temperatures in one city, someone says bluntly: “It’s only one city, so your findings are meaningless.” What is the best response?", options:[
-     {t:"Argue that one city is enough to represent every city in the world", why:"That overclaims. A single city can’t stand for all climates and street layouts."},
-     {t:"Say “I don’t know” and move on", why:"“I don’t know” is fine when you don’t know. Here she does know her study’s limits and what it shows, so she should say so."},
-     {t:"Ask the chair to skip the question, because it was put rudely", why:"Critical questions are useful, even when put bluntly. A calm answer is stronger than avoiding it."},
-     {t:"Agree it’s a limit, and say what the findings show for this city", ok:true, why:"Treat critical questions as useful. Acknowledging the limit while stating the claim at its true strength is a strong answer."}]},
+     {t:"Argue that one city is enough to represent every city in the world", why:"This claim is too strong. One city can’t stand for every climate and every street layout."},
+     {t:"Say “I don’t know” and move on", why:"“I don’t know” is a good answer when you really don’t know. But Grace knows the limits of her study and what it shows, so she should say so."},
+     {t:"Ask the chair to skip the question, because it was put rudely", why:"A critical question can be useful even if someone asks it bluntly. A calm answer looks stronger than avoiding the question."},
+     {t:"Agree it’s a limit, and say what the findings show for this city", ok:true, why:"Critical questions are useful. Grace admits the limit and claims only what her study can show, which makes a strong answer."}]},
   ],
   codex:[
    {id:"academic-writing", title:"Academic writing", aka:["scholarly writing","writing a paper","writing for research"], tags:["writing","research"],
@@ -1360,233 +1360,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t4u10-q01", lesson:"t4u10-l1", level:1, q:"What is a thesis statement?", options:[
-     {t:"A sentence or two stating the main claim of the piece", ok:true, why:"The thesis is the central claim; every section should serve it."},
-     {t:"The title of the paper", why:"A title names the piece; it may hint at the claim but isn’t the argument itself."},
-     {t:"A list of the sources used", why:"That’s a reference list or bibliography."},
-     {t:"The final paragraph, which summarizes all of the results", why:"A conclusion may restate the thesis, but the thesis is normally stated early."}]},
+     {t:"A sentence or two stating the main claim of the piece", ok:true, why:"The thesis is the central claim, and every section of the piece should support it."},
+     {t:"The title of the paper", why:"The title gives the piece its name. It may hint at the claim, but it doesn’t make the argument."},
+     {t:"A list of the sources used", why:"A list of sources is called a reference list or bibliography."},
+     {t:"The final paragraph, which summarizes all of the results", why:"A conclusion may repeat the thesis, but you normally state the thesis early in the piece."}]},
    {id:"t4u10-q02", lesson:"t4u10-l1", level:2, q:"Which sentence is the most arguable thesis?", options:[
-     {t:"Weekly sharing sessions between night and day shifts reduced medication errors more than written handover notes alone.", ok:true, why:"It is specific, debatable and testable: someone could ask for the evidence."},
-     {t:"Medication errors are bad.", why:"Nobody disputes this; there’s nothing to argue."},
-     {t:"This report is about handovers.", why:"This is an announcement of the topic, not a claim."},
-     {t:"Hospitals have day and night shifts.", why:"This is a fact, not an argument."}]},
+     {t:"Weekly sharing sessions between night and day shifts reduced medication errors more than written handover notes alone.", ok:true, why:"The claim is specific, and people could disagree with it. A reader could ask for the evidence, and you could test it."},
+     {t:"Medication errors are bad.", why:"Everyone agrees that medication errors are bad, so the writer has nothing to argue."},
+     {t:"This report is about handovers.", why:"The writer only announces the topic here and doesn’t make a claim about it."},
+     {t:"Hospitals have day and night shifts.", why:"It’s simply a fact that hospitals have day and night shifts, so there’s no argument here."}]},
    {id:"t4u10-q03", lesson:"t4u10-l1", level:1, q:"In the four-move paragraph pattern, what does the **analysis** sentence do?", options:[
-     {t:"Explains what the evidence means for the point", ok:true, why:"Analysis connects evidence to the claim; without it, a paragraph is just a summary."},
-     {t:"States the paragraph’s main point in the writer’s own words", why:"That’s the topic sentence."},
-     {t:"Gives the data or quotation", why:"That’s the evidence."},
-     {t:"Lists the references", why:"References go in citations and the reference list, not an analysis sentence."}]},
+     {t:"Explains what the evidence means for the point", ok:true, why:"The analysis connects the evidence to the claim. Without it, a paragraph is just a summary."},
+     {t:"States the paragraph’s main point in the writer’s own words", why:"The main point of a paragraph goes in the topic sentence."},
+     {t:"Gives the data or quotation", why:"Data and quotations are the evidence. The analysis comes after them."},
+     {t:"Lists the references", why:"References go in the citations and the reference list."}]},
    {id:"t4u10-q04", lesson:"t4u10-l1", level:2, q:"Which transition is used **incorrectly**? “Rainfall fell by 20%. **Therefore**, the village elected a new chief.”", options:[
-     {t:"“Therefore”, because nothing shows the rainfall caused the election", ok:true, why:"“Therefore” claims a consequence. Unless the text shows a causal link, it misrepresents the logic."},
-     {t:"Nothing is wrong: any transition word helps to make academic writing flow", why:"Transitions carry logical claims; the wrong one makes the reasoning false."},
-     {t:"The problem is the percentage sign", why:"Percentages are fine in academic writing."},
-     {t:"The problem is the period between the sentences", why:"Punctuation isn’t the issue; the claimed relationship is."}]},
+     {t:"“Therefore”, because nothing shows the rainfall caused the election", ok:true, why:"“Therefore” says that one thing happened because of the other. The text doesn’t show that the rainfall led to the election, so the word gives readers the wrong idea."},
+     {t:"Nothing is wrong: any transition word helps to make academic writing flow", why:"A transition tells the reader how two ideas are connected. If you choose the wrong one, your reasoning becomes false."},
+     {t:"The problem is the percentage sign", why:"You can use percentages in academic writing."},
+     {t:"The problem is the period between the sentences", why:"The period is fine. The problem is the connection that the writer claims between the two sentences."}]},
    {id:"t4u10-q05", lesson:"t4u10-l1", level:3, q:"Priya’s study of 30 small cafés in one city found that those with loyalty cards reported more repeat customers. Which sentence best fits the evidence?", options:[
-     {t:"Cafés with cards reported more repeat customers, so cards may help; a larger study should test this.", ok:true, why:"It reports the finding precisely, hedges the interpretation once and names a limitation."},
-     {t:"Loyalty cards cause customers to return to cafés everywhere.", why:"It overclaims twice: a correlational study can’t show cause, and one city can’t speak for “everywhere”."},
-     {t:"It could perhaps possibly be that loyalty cards might maybe help some cafés a little, in some way, sometimes.", why:"It is over-hedged: stacked hedges hide the actual finding."},
-     {t:"Loyalty cards are clearly the best marketing strategy.", why:"“Clearly” and “the best” go far beyond comparing cafés with and without cards."}]},
+     {t:"Cafés with cards reported more repeat customers, so cards may help; a larger study should test this.", ok:true, why:"Priya reports the finding precisely, uses one hedge for what it might mean, and says that a larger study is needed."},
+     {t:"Loyalty cards cause customers to return to cafés everywhere.", why:"The claim is too strong in two ways. A correlational study can’t show a cause, and one city can’t tell you about “everywhere”."},
+     {t:"It could perhaps possibly be that loyalty cards might maybe help some cafés a little, in some way, sometimes.", why:"There are so many hedges in this sentence that you can hardly find the result."},
+     {t:"Loyalty cards are clearly the best marketing strategy.", why:"Priya’s study only compared cafés with and without cards. It’s not enough to say “clearly” or “the best”."}]},
    {id:"t4u10-q06", lesson:"t4u10-l1", level:2, q:"Which rewrite is most concise while keeping the meaning of “The researchers made a decision to conduct an analysis of the data”?", options:[
-     {t:"The researchers decided to analyze the data.", ok:true, why:"It turns the nouns “decision” and “analysis” back into verbs and keeps every piece of meaning."},
-     {t:"The data.", why:"This is too short: it loses who did what."},
-     {t:"An analysis of the data was decided upon by the researchers.", why:"This is still wordy, and the passive makes it longer."},
-     {t:"The researchers made the decision of analyzing the data.", why:"Still uses a noun (“decision”) where a verb is clearer."}]},
+     {t:"The researchers decided to analyze the data.", ok:true, why:"The nouns “decision” and “analysis” have become verbs again, and the sentence still says everything it said before."},
+     {t:"The data.", why:"This is too short. The reader no longer knows who did what."},
+     {t:"An analysis of the data was decided upon by the researchers.", why:"The sentence is still wordy, and the passive makes it longer."},
+     {t:"The researchers made the decision of analyzing the data.", why:"The writer still uses a noun (“decision”) where a verb would be clearer."}]},
    {id:"t4u10-q07", lesson:"t4u10-l1", level:1, q:"According to its homepage, who was the Academic Phrasebank designed primarily for?", options:[
-     {t:"Academic writers whose first language is not English", ok:true, why:"The homepage says this, and adds that many users are native speakers."},
-     {t:"Only students and staff at the University of Manchester", why:"It is freely available online to anyone."},
-     {t:"Only journal editors", why:"It is a general resource for academic writers."},
-     {t:"People writing fiction", why:"Its phrases are organized around academic papers and functions such as being cautious."}]},
+     {t:"Academic writers whose first language is not English", ok:true, why:"The homepage says so. It adds that many users are native speakers."},
+     {t:"Only students and staff at the University of Manchester", why:"Anyone can use the Phrasebank online for free."},
+     {t:"Only journal editors", why:"The Phrasebank is a general resource for people who write academic texts."},
+     {t:"People writing fiction", why:"The phrases are arranged by the parts of an academic paper and by functions such as being cautious."}]},
    {id:"t4u10-q08", lesson:"t4u10-l1", level:3, q:"Tomás uses an AI tool to polish the English of his discussion section. Which is the best practice?", options:[
-     {t:"Check every change and add nothing unchecked, keep confidential data out, and disclose as required.", ok:true, why:"Every change must keep his meaning, with no unchecked claims or citations. AI tools can change meaning or invent references, and institutions and journals have rules about data and disclosure."},
-     {t:"Accept all changes, because the tool’s English is better.", why:"Smoother wording can still alter meaning, hedging or facts."},
-     {t:"Paste in the unpublished interview transcripts so the tool fully understands the context of his study.", why:"That may breach confidentiality and ethics approval."},
-     {t:"Let the tool add references to support his points.", why:"AI tools can invent references; every citation must be one he has read and checked."}]},
+     {t:"Check every change and add nothing unchecked, keep confidential data out, and disclose as required.", ok:true, why:"Tomás has to make sure that every change keeps his meaning and adds no unchecked claims or citations. AI tools can change the meaning or invent references. Institutions and journals also have rules about data and disclosure."},
+     {t:"Accept all changes, because the tool’s English is better.", why:"A sentence can sound smoother and still say something different. The tool may change the meaning, the hedging or the facts."},
+     {t:"Paste in the unpublished interview transcripts so the tool fully understands the context of his study.", why:"The transcripts are confidential, so this may break his promise to the participants and the rules of his ethics approval."},
+     {t:"Let the tool add references to support his points.", why:"AI tools can invent references. Tomás should cite only sources that he has read and checked."}]},
    {id:"t4u10-q09", lesson:"t4u10-l1", level:2, q:"Which choice best fits a formal academic register in most fields?", options:[
-     {t:"“Adults aged 65 and over were less likely to use the app.”", ok:true, why:"This is precise, respectful and formal."},
-     {t:"“Old folks didn’t really get the app.”", why:"This wording is informal, imprecise and disrespectful."},
-     {t:"“The elderly are bad with technology.”", why:"This is a sweeping stereotype with vague wording, not a finding."},
-     {t:"“Seniors were, like, totally confused by it.”", why:"Slang and exaggeration have no place in a formal report."}]},
+     {t:"“Adults aged 65 and over were less likely to use the app.”", ok:true, why:"The sentence is precise, respectful and formal."},
+     {t:"“Old folks didn’t really get the app.”", why:"“Old folks” and “didn’t really get” are informal and imprecise, and the sentence is disrespectful."},
+     {t:"“The elderly are bad with technology.”", why:"This sentence is a vague stereotype about all older people. It doesn’t report a finding."},
+     {t:"“Seniors were, like, totally confused by it.”", why:"Slang and exaggeration don’t belong in a formal report."}]},
    /* ---- Lesson 2 ---- */
    {id:"t4u10-q10", lesson:"t4u10-l2", level:1, q:"What is a reverse outline?", options:[
-     {t:"An outline made after drafting, listing each paragraph’s main point", ok:true, why:"It shows the structure you actually wrote, so gaps and repeats stand out."},
-     {t:"An outline written backwards, starting with the conclusion and ending with the introduction", why:"Order isn’t the point; it’s made from the finished draft."},
-     {t:"The reference list sorted in reverse order", why:"It has nothing to do with references."},
-     {t:"A plan made before any research", why:"That’s an ordinary outline or a proposal."}]},
+     {t:"An outline made after drafting, listing each paragraph’s main point", ok:true, why:"A reverse outline shows you the structure of what you really wrote, so you can easily see gaps and repeats."},
+     {t:"An outline written backwards, starting with the conclusion and ending with the introduction", why:"A reverse outline doesn’t go backwards. You make it from the finished draft."},
+     {t:"The reference list sorted in reverse order", why:"A reverse outline has nothing to do with the reference list."},
+     {t:"A plan made before any research", why:"If you plan before the research, you make an ordinary outline or a proposal."}]},
    {id:"t4u10-q11", lesson:"t4u10-l2", level:1, q:"Which is the best order for later passes on a draft?", options:[
-     {t:"Revise, then edit, then proofread", ok:true, why:"Revise the argument and structure first, then edit sentences, then proofread for typos. Big changes come first, so you don’t polish text you’ll later cut."},
-     {t:"Proofread, then edit, then revise", why:"Proofreading first wastes effort on text that may disappear."},
-     {t:"Edit, then proofread, then revise", why:"Revision can change whole sections, undoing earlier editing."},
-     {t:"Only proofread; revising is optional", why:"Most improvement in academic writing comes from revision."}]},
+     {t:"Revise, then edit, then proofread", ok:true, why:"Start with the argument and the structure, then edit the sentences, and look for typos last. If you make the big changes first, you don’t polish text that you’ll cut later."},
+     {t:"Proofread, then edit, then revise", why:"If you proofread first, you waste effort on text that may disappear."},
+     {t:"Edit, then proofread, then revise", why:"When you revise, you may change whole sections. Then you’d lose some of the editing you’ve already done."},
+     {t:"Only proofread; revising is optional", why:"Academic writing improves most when you revise it."}]},
    {id:"t4u10-q12", lesson:"t4u10-l2", level:3, q:"Mei’s reverse outline shows paragraphs 3 and 7 make the same point, and paragraph 5 is about a topic unrelated to her thesis. What should she do?", options:[
-     {t:"Merge 3 and 7, and cut or move paragraph 5", ok:true, why:"Repetition should be merged; material that doesn’t serve the thesis belongs elsewhere."},
-     {t:"Fix the spelling in all three paragraphs first", why:"Proofreading paragraphs that will change or go is wasted effort."},
-     {t:"Leave them: repetition helps readers remember", why:"Summaries that you plan can help. But repetition by accident makes the argument look disorganized."},
-     {t:"Add more paragraphs about the unrelated topic", why:"That pulls the piece further away from its thesis."}]},
+     {t:"Merge 3 and 7, and cut or move paragraph 5", ok:true, why:"Paragraphs 3 and 7 say the same thing, so Mei can make them into one. Paragraph 5 doesn’t support her thesis, so it doesn’t belong here."},
+     {t:"Fix the spelling in all three paragraphs first", why:"These paragraphs will change or disappear, so it’s a waste of effort to proofread them now."},
+     {t:"Leave them: repetition helps readers remember", why:"A summary that you plan can help readers. But if you repeat something by accident, your argument looks disorganized."},
+     {t:"Add more paragraphs about the unrelated topic", why:"With more paragraphs like these, Mei would move even further away from her thesis."}]},
    {id:"t4u10-q13", lesson:"t4u10-l2", level:2, q:"Which feedback request best suits an **early** draft?", options:[
-     {t:"“What do you think my main argument is, and where did you get lost?”", ok:true, why:"Early drafts need global feedback on argument and structure."},
-     {t:"“Please check my commas.”", why:"Local feedback is better saved for late drafts."},
-     {t:"“Does the font look professional?”", why:"Formatting is the last thing to settle."},
-     {t:"“Is the reference list in perfect APA style, with every DOI written correctly?”", why:"Reference formatting comes during proofreading."}]},
+     {t:"“What do you think my main argument is, and where did you get lost?”", ok:true, why:"At an early stage, you need feedback on the argument and the structure."},
+     {t:"“Please check my commas.”", why:"It’s better to ask about commas when the draft is nearly finished."},
+     {t:"“Does the font look professional?”", why:"You can leave the formatting until the very end."},
+     {t:"“Is the reference list in perfect APA style, with every DOI written correctly?”", why:"You check the format of the references when you proofread."}]},
    {id:"t4u10-q14", lesson:"t4u10-l2", level:2, q:"Why do many writers type a marker like [CITE] while drafting instead of stopping to find the reference?", options:[
-     {t:"It keeps the drafting flowing; the markers are easy to find later", ok:true, why:"Searching mid-sentence breaks concentration, and a consistent marker is easy to search for."},
-     {t:"Because references are optional in drafts that are submitted to journals", why:"Submitted manuscripts need complete references; markers are only for private drafts."},
-     {t:"Because reference managers require it", why:"Reference managers don’t need markers; this is a drafting habit."},
-     {t:"To hide which ideas came from other people", why:"The opposite: markers remind you to credit sources."}]},
+     {t:"It keeps the drafting flowing; the markers are easy to find later", ok:true, why:"If you stop in the middle of a sentence to search for a source, you lose your concentration. You can find a marker again easily if you always write it the same way."},
+     {t:"Because references are optional in drafts that are submitted to journals", why:"A manuscript that you submit needs complete references. Markers are only for your own drafts."},
+     {t:"Because reference managers require it", why:"Reference managers don’t need these markers. Writers use them as a habit while they draft."},
+     {t:"To hide which ideas came from other people", why:"The markers do the opposite: they remind you to credit your sources."}]},
    {id:"t4u10-q15", lesson:"t4u10-l2", level:3, q:"Two readers say Amara’s methods section is confusing, but suggest different fixes. What does this most likely mean?", options:[
-     {t:"There is a real problem there, but the fix still needs her judgment", ok:true, why:"When several readers stumble at the same place, the problem is real; their suggested solutions are only options."},
-     {t:"The readers are wrong, because they disagree with each other about the fix", why:"They agree on the problem; they differ only on the fix."},
-     {t:"She must apply both fixes", why:"Applying contradictory fixes could make it worse. She chooses the best one."},
-     {t:"She should delete the methods section", why:"Methods are needed so readers can judge the results."}]},
+     {t:"There is a real problem there, but the fix still needs her judgment", ok:true, why:"When several readers get confused at the same place, there’s a real problem. But Amara can decide which solution to use."},
+     {t:"The readers are wrong, because they disagree with each other about the fix", why:"The readers agree that there’s a problem. They only disagree about how to fix it."},
+     {t:"She must apply both fixes", why:"The two fixes are different, so doing both could make the section worse. Amara should choose the better one."},
+     {t:"She should delete the methods section", why:"Readers need the methods section to judge the results."}]},
    {id:"t4u10-q16", lesson:"t4u10-l2", level:1, q:"Which is an example of a **global** concern in feedback?", options:[
-     {t:"The conclusion makes a claim the results don’t support", ok:true, why:"It’s about the argument and evidence: a global issue."},
-     {t:"A missing apostrophe", why:"This is a local, surface issue."},
-     {t:"Inconsistent capitalization of headings", why:"This is a local formatting issue."},
-     {t:"A typo in a reference", why:"This is a local issue, fixed during proofreading."}]},
+     {t:"The conclusion makes a claim the results don’t support", ok:true, why:"This comment is about the argument and the evidence, so it’s a global issue."},
+     {t:"A missing apostrophe", why:"A missing apostrophe is a small mistake on the surface, so it’s a local issue."},
+     {t:"Inconsistent capitalization of headings", why:"The capital letters in headings are part of the formatting, so this is a local issue."},
+     {t:"A typo in a reference", why:"A typo is a local issue, and you fix it when you proofread."}]},
    {id:"t4u10-q17", lesson:"t4u10-l2", level:2, q:"Kenji wants to cut a long section but worries he may need it later. What’s a good habit?", options:[
-     {t:"Paste it into a separate ‘cuttings’ file, or keep dated versions", ok:true, why:"Version history works too. Saving cut text makes bold revision safe and painless."},
-     {t:"Keep it in the paper in a smaller font", why:"Readers still have to wade through it; it doesn’t solve the problem."},
+     {t:"Paste it into a separate ‘cuttings’ file, or keep dated versions", ok:true, why:"Version history works too. When Kenji knows that the text is safe, it’s much easier for him to cut it."},
+     {t:"Keep it in the paper in a smaller font", why:"Readers would still have to get through the long section, so the problem isn’t solved."},
      {t:"Never cut anything once written", why:"Cutting is a normal and important part of revision."},
-     {t:"Delete it and empty the recycle bin immediately, so he isn’t tempted", why:"That removes the safety net he wants."}]},
+     {t:"Delete it and empty the recycle bin immediately, so he isn’t tempted", why:"Then Kenji couldn’t get the section back, and he’s worried that he may need it."}]},
    {id:"t4u10-q18", lesson:"t4u10-l2", level:3, q:"Fatima gives a classmate feedback. Which comment is most helpful?", options:[
-     {t:"“Paragraph 2 convinced me. In paragraph 3, could you explain how the survey supports your thesis?”", ok:true, why:"It is specific, kind and about the text, and it says both what works and what to change."},
-     {t:"“Good, but unclear.”", why:"This is too vague to act on."},
-     {t:"“You’re not a good writer.”", why:"This is about the person, not the text, and it gives nothing to fix."},
-     {t:"“I would have chosen a different topic, because I don’t think this one is very interesting to most readers.”", why:"This isn’t useful feedback on the draft they actually wrote."}]},
+     {t:"“Paragraph 2 convinced me. In paragraph 3, could you explain how the survey supports your thesis?”", ok:true, why:"Fatima’s comment is specific, kind and about the text. She says what works and what could be better."},
+     {t:"“Good, but unclear.”", why:"The comment is too vague. The classmate doesn’t know what to change."},
+     {t:"“You’re not a good writer.”", why:"Fatima would be judging the person and not the text, and the classmate wouldn’t know what to fix."},
+     {t:"“I would have chosen a different topic, because I don’t think this one is very interesting to most readers.”", why:"The classmate has already written about this topic, so the comment doesn’t help with the draft."}]},
    /* ---- Lesson 3 ---- */
    {id:"t4u10-q19", lesson:"t4u10-l3", level:1, q:"What usually happens in a poster session?", options:[
-     {t:"Presenters stand by their posters and talk with visitors", ok:true, why:"It’s an interactive, conversational format."},
-     {t:"Each presenter gives a 20-minute lecture to a seated audience", why:"That describes a talk session."},
-     {t:"Posters are judged with nobody present", why:"Presenters are usually expected to be there for discussion."},
-     {t:"Posters are only sent to reviewers by mail", why:"Posters are displayed at the conference, in print or on screens."}]},
+     {t:"Presenters stand by their posters and talk with visitors", ok:true, why:"A poster session is a place for conversations between presenters and visitors."},
+     {t:"Each presenter gives a 20-minute lecture to a seated audience", why:"A lecture to a seated audience is a talk session."},
+     {t:"Posters are judged with nobody present", why:"Presenters are usually expected to be there, so that people can discuss the poster with them."},
+     {t:"Posters are only sent to reviewers by mail", why:"Posters are shown at the conference, on paper or on a screen."}]},
    {id:"t4u10-q20", lesson:"t4u10-l3", level:2, q:"A conference slot is 20 minutes, including 5 minutes for questions. How long should the talk be?", options:[
-     {t:"No more than 15 minutes", ok:true, why:"Ideally, rehearse it to a little less. 20 − 5 = 15, and real talks tend to run longer than rehearsals."},
-     {t:"20 minutes, the full slot", why:"That leaves no time for the questions included in the slot."},
-     {t:"25 minutes", why:"That overruns the slot and takes time from other speakers."},
-     {t:"5 minutes", why:"That confuses the question time with the talk time."}]},
+     {t:"No more than 15 minutes", ok:true, why:"20 − 5 = 15 minutes. It’s even better if you need a little less when you rehearse, because real talks tend to take longer."},
+     {t:"20 minutes, the full slot", why:"If you talk for 20 minutes, there’s no time left for the questions, which are part of the slot."},
+     {t:"25 minutes", why:"A talk of 25 minutes is longer than the slot, so you’d take time from other speakers."},
+     {t:"5 minutes", why:"5 minutes is the time for questions, not for the talk."}]},
    {id:"t4u10-q21", lesson:"t4u10-l3", level:2, q:"In the assertion–evidence approach, what goes in a slide’s headline?", options:[
-     {t:"A full-sentence claim stating the slide’s point", ok:true, why:"For example: “Trees cooled bus stops more than shelters did.” The headline states the point; the visual below shows the evidence."},
-     {t:"A one-word topic, such as “Results” or “Methods”", why:"Topic labels make the audience work out the point."},
-     {t:"The full paragraph from the paper", why:"Walls of text compete with the speaker."},
-     {t:"The slide number only", why:"Numbering is useful, but the headline should carry the message."}]},
+     {t:"A full-sentence claim stating the slide’s point", ok:true, why:"The headline could be “Trees cooled bus stops more than shelters did.” It states the point, and the picture below it shows the evidence."},
+     {t:"A one-word topic, such as “Results” or “Methods”", why:"With a topic label, the audience has to work out the point for themselves."},
+     {t:"The full paragraph from the paper", why:"If there’s a lot of text on the slide, people read it and stop listening to you."},
+     {t:"The slide number only", why:"Slide numbers are useful, but the headline should tell people your message."}]},
    {id:"t4u10-q22", lesson:"t4u10-l3", level:1, q:"Why should a presenter repeat an audience member’s question before answering?", options:[
-     {t:"So everyone hears it, and to check it was understood", ok:true, why:"Everyone includes people online or on a recording. Questions from the floor often aren’t audible to all, and rephrasing confirms understanding."},
-     {t:"To use up time", why:"Repeating briefly is about clarity, not filling time."},
-     {t:"Because it is a formal rule at every academic conference", why:"It’s good practice, not a universal rule."},
-     {t:"To avoid answering", why:"Repeating comes before answering, not instead of it."}]},
+     {t:"So everyone hears it, and to check it was understood", ok:true, why:"People in the room, online or listening to a recording often can’t hear a question from the audience. When you say it again in your own words, you can also check that you’ve understood it."},
+     {t:"To use up time", why:"You repeat the question briefly to make it clear, not to fill time."},
+     {t:"Because it is a formal rule at every academic conference", why:"It’s good practice, but not every conference has a rule about it."},
+     {t:"To avoid answering", why:"You repeat the question first, and then you still answer it."}]},
    {id:"t4u10-q23", lesson:"t4u10-l3", level:3, q:"Dmitri’s chart shows two groups only as a red line and a green line. Which change makes it most accessible?", options:[
-     {t:"Label each line directly and use different line styles as well as colors", ok:true, why:"Markers work as well as line styles. Meaning no longer depends on telling red from green, which many people with color vision deficiency find hard."},
-     {t:"Make both lines brighter", why:"Brighter red and green can still be confused."},
-     {t:"Add a legend in red and green text so readers can match each line to a group", why:"The legend has the same color problem."},
-     {t:"Remove the axis labels to reduce clutter", why:"That makes the chart harder for everyone to read."}]},
+     {t:"Label each line directly and use different line styles as well as colors", ok:true, why:"Markers work as well as line styles. Many people with color vision deficiency find it hard to tell red from green, and now they don’t need to."},
+     {t:"Make both lines brighter", why:"People can still confuse red and green when the colors are brighter."},
+     {t:"Add a legend in red and green text so readers can match each line to a group", why:"The legend uses the same two colors, so it has the same problem."},
+     {t:"Remove the axis labels to reduce clutter", why:"Without axis labels, the chart is harder to read for everyone."}]},
    {id:"t4u10-q24", lesson:"t4u10-l3", level:2, q:"Which item belongs in a linked PDF rather than on the poster itself?", options:[
-     {t:"The full questionnaire and every statistical table", ok:true, why:"It is too detailed to read standing up; link it for those who want it."},
-     {t:"A title stating the main finding", why:"The title is the most important element on the poster."},
-     {t:"One large chart of the main result", why:"The key evidence belongs on the poster, big and clear."},
-     {t:"A QR code and contact details", why:"These help people follow up, so they belong on the poster."}]},
+     {t:"The full questionnaire and every statistical table", ok:true, why:"Nobody can read this much detail while standing at a poster. If you link it, people who want it can still find it."},
+     {t:"A title stating the main finding", why:"The title is the most important part of the poster, so it has to be on it."},
+     {t:"One large chart of the main result", why:"The chart shows your main evidence, so put it on the poster and make it big and clear."},
+     {t:"A QR code and contact details", why:"People need the code and the contact details to get in touch with you later, so they belong on the poster."}]},
    {id:"t4u10-q25", lesson:"t4u10-l3", level:1, q:"What should you check **first** when preparing a conference poster?", options:[
-     {t:"The conference’s instructions on size and orientation", ok:true, why:"The organizers set these, and a wrong size is hard to fix on the day."},
-     {t:"Which font is most fashionable", why:"Readability matters more than fashion, and size comes first."},
-     {t:"How many colors you can fit", why:"Color choices come later and should be restrained."},
-     {t:"Whether you can include your whole paper", why:"Posters summarize; the paper can be linked."}]},
+     {t:"The conference’s instructions on size and orientation", ok:true, why:"The organizers decide on the size and orientation. If your poster has the wrong size, it’s hard to fix on the day."},
+     {t:"Which font is most fashionable", why:"It’s more important that people can read the text easily than that the font is fashionable. And you need to know the size first."},
+     {t:"How many colors you can fit", why:"You can choose the colors later, and it’s best to use only a few."},
+     {t:"Whether you can include your whole paper", why:"A poster is a summary, and you can link the paper."}]},
    {id:"t4u10-q26", lesson:"t4u10-l3", level:3, q:"Halfway through Lucía’s talk, she realizes she will run over by about three minutes. What is the best response?", options:[
-     {t:"Skip the slides she marked as optional and finish on time", ok:true, why:"Planned cuts protect the main message and the question time."},
-     {t:"Speak much faster to fit everything in", why:"If you rush, you lose the audience, especially people who use captions, interpreters or a second language."},
-     {t:"Carry on at the same pace and ignore the chair’s time signals", why:"Overrunning takes time from others and from her own questions."},
-     {t:"Stop immediately without a conclusion", why:"The audience leaves without her main message."}]},
+     {t:"Skip the slides she marked as optional and finish on time", ok:true, why:"Lucía planned what she could cut, so she still has time for her main message and for questions."},
+     {t:"Speak much faster to fit everything in", why:"If Lucía rushes, the audience can’t follow her, especially people who use captions, interpreters or a second language."},
+     {t:"Carry on at the same pace and ignore the chair’s time signals", why:"If Lucía takes too long, the next speakers lose time, and so do the questions about her own talk."},
+     {t:"Stop immediately without a conclusion", why:"The audience would leave without hearing Lucía’s main message."}]},
    {id:"t4u10-q27", lesson:"t4u10-l3", level:2, q:"Which practice helps people who can’t see the slides follow a talk?", options:[
-     {t:"Describing the key point of each chart or image aloud", ok:true, why:"The evidence then reaches people listening, using screen readers on shared slides, or watching later."},
-     {t:"Saying “as you can see here” and pointing", why:"That assumes everyone can see the screen."},
-     {t:"Adding more animation", why:"Animation doesn’t help people who can’t see it and can distract others."},
-     {t:"Turning off the microphone in a small room so the sound is clearer", why:"That excludes people who rely on hearing systems or recordings."}]},
+     {t:"Describing the key point of each chart or image aloud", ok:true, why:"People get the evidence even if they’re only listening, using a screen reader on the shared slides, or watching later."},
+     {t:"Saying “as you can see here” and pointing", why:"This only works for people who can see the screen."},
+     {t:"Adding more animation", why:"Animation doesn’t help people who can’t see it, and it can distract the others."},
+     {t:"Turning off the microphone in a small room so the sound is clearer", why:"Without the microphone, people who rely on hearing systems or recordings can’t follow the talk."}]},
    /* ---- Lesson 4 ---- */
    {id:"t4u10-q28", lesson:"t4u10-l4", level:1, q:"What is a desk rejection?", options:[
-     {t:"A rejection by the editor before the manuscript is sent to peer reviewers", ok:true, why:"Editors screen for scope, completeness and basic quality first."},
-     {t:"A rejection by the editor after three full rounds of peer review by experts", why:"That’s a rejection after review, not at the desk-screening stage."},
-     {t:"A rejection because the paper was submitted from a desk computer", why:"The name refers to the editor’s desk, not the device."},
-     {t:"A request for minor revisions", why:"That’s a revise-and-resubmit decision."}]},
+     {t:"A rejection by the editor before the manuscript is sent to peer reviewers", ok:true, why:"The editor first checks whether the paper fits the journal, is complete and has good enough basic quality."},
+     {t:"A rejection by the editor after three full rounds of peer review by experts", why:"If reviewers have already read the paper, it’s a rejection after review. A desk rejection comes earlier."},
+     {t:"A rejection because the paper was submitted from a desk computer", why:"The name comes from the editor’s desk and has nothing to do with a computer."},
+     {t:"A request for minor revisions", why:"If the editor asks for revisions, the paper hasn’t been rejected. The decision is called revise-and-resubmit."}]},
    {id:"t4u10-q29", lesson:"t4u10-l4", level:1, q:"In double-anonymous peer review, who knows whose identity?", options:[
-     {t:"Neither the authors nor the reviewers know each other’s identity", ok:true, why:"Both sides are anonymized."},
-     {t:"Reviewers know the authors, but not the reverse", why:"That’s single-anonymous review."},
-     {t:"Everyone’s names are published with the article", why:"That describes some forms of open review."},
-     {t:"Only the reader knows", why:"That isn’t a peer review model."}]},
+     {t:"Neither the authors nor the reviewers know each other’s identity", ok:true, why:"“Double” means that the names on both sides are hidden."},
+     {t:"Reviewers know the authors, but not the reverse", why:"If only the reviewers’ names are hidden, it’s called single-anonymous review."},
+     {t:"Everyone’s names are published with the article", why:"In some forms of open review, the names are published."},
+     {t:"Only the reader knows", why:"No peer review model works like this."}]},
    {id:"t4u10-q30", lesson:"t4u10-l4", level:3, q:"Oluwaseun gets an email: “Dear Esteemed Scholar, publish in our journal with acceptance guaranteed in 5 days. Fee details on acceptance.” What should he do?", options:[
-     {t:"Treat it as likely predatory and check it with Think. Check. Submit.", ok:true, why:"Guaranteed acceptance, very fast review and hidden fees are warning signs listed by the checklist."},
-     {t:"Submit quickly, since fast publication in any journal will help his career", why:"Publishing in a predatory outlet can harm his work’s credibility and may cost money."},
-     {t:"Reply asking for the fee first, then decide", why:"The other warning signs already show it doesn’t provide real peer review."},
-     {t:"Forward it to colleagues as a good opportunity", why:"That spreads a likely predatory invitation."}]},
+     {t:"Treat it as likely predatory and check it with Think. Check. Submit.", ok:true, why:"The email guarantees acceptance, promises a very fast decision and doesn’t name the fee. All of these are warning signs on the checklist."},
+     {t:"Submit quickly, since fast publication in any journal will help his career", why:"If Oluwaseun publishes in a predatory outlet, people may trust his work less, and he may lose money."},
+     {t:"Reply asking for the fee first, then decide", why:"Oluwaseun doesn’t need to know the fee. The other warning signs already show that this journal doesn’t offer real peer review."},
+     {t:"Forward it to colleagues as a good opportunity", why:"His colleagues would then get an invitation that’s probably predatory."}]},
    {id:"t4u10-q31", lesson:"t4u10-l4", level:2, q:"Which belongs in a journal cover letter?", options:[
-     {t:"A statement that the paper isn’t under consideration elsewhere", ok:true, why:"That means it isn’t published or under review anywhere else. Taylor & Francis’s guidance lists this; journals require exclusive submission."},
-     {t:"The full abstract pasted in", why:"The guidance says not to copy the abstract; explain significance and fit in your own words."},
-     {t:"Three pages of extra methods detail that didn’t fit in the paper", why:"Cover letters should be one page at most."},
-     {t:"A request for guaranteed acceptance", why:"No genuine journal can guarantee acceptance."}]},
+     {t:"A statement that the paper isn’t under consideration elsewhere", ok:true, why:"The statement means that the paper isn’t published or under review anywhere else. It’s on the list in Taylor & Francis’s guidance, because a journal wants to be the only one that has your paper."},
+     {t:"The full abstract pasted in", why:"The guidance tells you not to copy the abstract. Explain in your own words why the paper matters and why it fits the journal."},
+     {t:"Three pages of extra methods detail that didn’t fit in the paper", why:"A cover letter should be one page at most."},
+     {t:"A request for guaranteed acceptance", why:"No genuine journal can guarantee that it will accept your paper."}]},
    {id:"t4u10-q32", lesson:"t4u10-l4", level:2, q:"A reviewer asks Ana to add a control variable she didn’t collect. What should her response letter say?", options:[
-     {t:"That it wasn’t collected, and where she now discusses this as a limitation", ok:true, why:"So the analysis isn’t possible. This answer is honest and specific, and it points to the change she made."},
-     {t:"Nothing: skip that comment", why:"Every comment should be answered."},
-     {t:"That the reviewer clearly doesn’t understand the field or the study’s design", why:"This is defensive and personal; it won’t persuade the editor."},
-     {t:"Invented values estimated from memory", why:"That would be fabrication."}]},
+     {t:"That it wasn’t collected, and where she now discusses this as a limitation", ok:true, why:"Ana can’t do the analysis without this variable. Her answer is honest and specific, and it shows the reviewer what she changed."},
+     {t:"Nothing: skip that comment", why:"Ana should answer every comment."},
+     {t:"That the reviewer clearly doesn’t understand the field or the study’s design", why:"This is defensive and personal, and it won’t convince the editor."},
+     {t:"Invented values estimated from memory", why:"If Ana invents values, that’s fabrication."}]},
    {id:"t4u10-q33", lesson:"t4u10-l4", level:3, q:"Hana wants to post her paper on a preprint server and also submit it to a journal. What should she check first?", options:[
-     {t:"The journal’s preprint policy, because policies vary", ok:true, why:"Most journals in many fields allow preprints. ASAPbio advises checking each journal’s current policy before posting."},
-     {t:"Nothing: no journal ever accepts preprinted work", why:"In many fields most journals do accept preprinted work."},
-     {t:"Whether she can delete the preprint later if she changes her mind", why:"Most servers keep all versions; that isn’t the deciding check."},
-     {t:"Whether the preprint will count as peer reviewed", why:"Preprints aren’t peer reviewed, whatever the server."}]},
+     {t:"The journal’s preprint policy, because policies vary", ok:true, why:"In many fields, most journals allow preprints. ASAPbio advises you to check the journal’s current policy before you post."},
+     {t:"Nothing: no journal ever accepts preprinted work", why:"In many fields, most journals do accept work that was posted as a preprint."},
+     {t:"Whether she can delete the preprint later if she changes her mind", why:"Most servers keep all the versions. But Hana needs to check something else first, because it decides whether she can post at all."},
+     {t:"Whether the preprint will count as peer reviewed", why:"Preprints aren’t peer reviewed, whichever server you use."}]},
    {id:"t4u10-q34", lesson:"t4u10-l4", level:1, q:"Which open access route usually charges no fee to authors or readers?", options:[
-     {t:"Diamond open access", ok:true, why:"Diamond journals charge no fees to readers or authors; institutions, societies or communities fund them."},
-     {t:"Hybrid open access", why:"Hybrid involves paying an APC in a subscription journal."},
-     {t:"Gold open access with an APC", why:"Many gold journals fund publication through APCs."},
-     {t:"Subscription-only publishing", why:"Readers or libraries pay; it isn’t open access."}]},
+     {t:"Diamond open access", ok:true, why:"In a diamond journal, neither readers nor authors pay a fee. Institutions, societies or communities fund it."},
+     {t:"Hybrid open access", why:"With the hybrid route, you pay an APC in a subscription journal."},
+     {t:"Gold open access with an APC", why:"Many gold journals pay for publication with APCs."},
+     {t:"Subscription-only publishing", why:"With a subscription, readers or libraries pay, so it isn’t open access."}]},
    {id:"t4u10-q35", lesson:"t4u10-l4", level:2, q:"What is the green route to open access?", options:[
-     {t:"Depositing a version of the article in an open repository", ok:true, why:"It is often the accepted manuscript, sometimes after an embargo. That’s self-archiving; publishers’ policies say which version and when."},
-     {t:"Paying an APC to a fully open journal", why:"That’s typically gold."},
-     {t:"Publishing only on environmental topics", why:"“Green” here has nothing to do with the topic."},
-     {t:"Posting the publisher’s final PDF on any website you like, at any time", why:"Many publishers restrict which version can be shared and where; check the policy."}]},
+     {t:"Depositing a version of the article in an open repository", ok:true, why:"It’s often the accepted manuscript, and sometimes you have to wait until an embargo ends. This is called self-archiving. The publisher’s policy tells you which version you can share and when."},
+     {t:"Paying an APC to a fully open journal", why:"If you pay an APC to a fully open journal, you’re usually using the gold route."},
+     {t:"Publishing only on environmental topics", why:"“Green” is only the name of the route. The topic of the article doesn’t matter."},
+     {t:"Posting the publisher’s final PDF on any website you like, at any time", why:"Many publishers limit which version you can share and where, so check the policy."}]},
    {id:"t4u10-q36", lesson:"t4u10-l4", level:2, q:"Which statement about an ORCID iD is true?", options:[
-     {t:"It identifies a person and stays the same through changes of name or institution", ok:true, why:"That’s its purpose: a persistent identifier for researchers."},
-     {t:"It identifies a single article", why:"Articles have DOIs; people have ORCID iDs."},
-     {t:"It is only available to professors", why:"Anyone can register free, with no affiliation needed."},
-     {t:"It guarantees the quality of your research", why:"It identifies who you are, not how good your work is."}]},
+     {t:"It identifies a person and stays the same through changes of name or institution", ok:true, why:"An ORCID iD is a persistent identifier for researchers, so it stays with you for good."},
+     {t:"It identifies a single article", why:"An article gets a DOI. An ORCID iD belongs to a person."},
+     {t:"It is only available to professors", why:"Anyone can register for free, and you don’t need to work at an institution."},
+     {t:"It guarantees the quality of your research", why:"An ORCID iD tells people who you are. It doesn’t say how good your work is."}]},
    /* ---- Lesson 5 ---- */
    {id:"t4u10-q37", lesson:"t4u10-l5", level:1, q:"Which is an example of a research master’s degree, according to the UK’s QAA?", options:[
      {t:"MPhil", ok:true, why:"QAA lists the MPhil, MLitt and MRes as examples of research master’s degrees."},
-     {t:"A bachelor’s degree with honors", why:"That’s an undergraduate degree."},
-     {t:"A professional doctorate", why:"That is a doctoral-level degree, not a master’s."},
-     {t:"A high school diploma", why:"That’s pre-university."}]},
+     {t:"A bachelor’s degree with honors", why:"A bachelor’s degree with honors is an undergraduate degree."},
+     {t:"A professional doctorate", why:"A professional doctorate is one level higher than a master’s."},
+     {t:"A high school diploma", why:"You get a high school diploma before you go to university."}]},
    {id:"t4u10-q38", lesson:"t4u10-l5", level:2, q:"Tomás starts a coursework-first doctorate in North America. What usually comes before admission to candidacy?", options:[
-     {t:"Coursework, a qualifying exam and an approved proposal", ok:true, why:"A qualifying exam is also called a comprehensive exam. The Council of Graduate Schools and UBC both describe these steps before candidacy."},
-     {t:"The final dissertation defense", why:"The defense comes at the end, after candidacy and research."},
-     {t:"Publication of three journal articles in high-ranking journals", why:"That isn’t a general requirement for candidacy."},
-     {t:"A UK-style viva", why:"That’s the usual final exam in the UK system, not a North American candidacy step."}]},
+     {t:"Coursework, a qualifying exam and an approved proposal", ok:true, why:"The qualifying exam is also called a comprehensive exam. The Council of Graduate Schools and UBC both describe these steps before candidacy."},
+     {t:"The final dissertation defense", why:"The defense comes at the very end, after Tomás has become a candidate and done his research."},
+     {t:"Publication of three journal articles in high-ranking journals", why:"There’s no general rule that you need published articles to become a candidate."},
+     {t:"A UK-style viva", why:"A viva is usually the final exam in the UK. It isn’t a step to candidacy in North America."}]},
    {id:"t4u10-q39", lesson:"t4u10-l5", level:1, q:"How do the UK and the US typically use “thesis” and “dissertation”?", options:[
-     {t:"The other way round: a UK doctorate has a thesis, a US one a dissertation", ok:true, why:"Oxford guidance notes that the two countries use the words the opposite way round. Individual universities vary."},
-     {t:"Exactly the same way in both", why:"The usage is typically inverted."},
-     {t:"Neither country uses the word “thesis”", why:"Both use both words, for different levels."},
-     {t:"“Dissertation” always means a short undergraduate essay, in every country", why:"Usage varies by country and university."}]},
+     {t:"The other way round: a UK doctorate has a thesis, a US one a dissertation", ok:true, why:"Oxford’s guidance says that the two countries use the words the opposite way around. Some universities do it differently."},
+     {t:"Exactly the same way in both", why:"The two countries typically use the words the opposite way around."},
+     {t:"Neither country uses the word “thesis”", why:"Both countries use both words, but for different levels."},
+     {t:"“Dissertation” always means a short undergraduate essay, in every country", why:"The meaning depends on the country and the university."}]},
    {id:"t4u10-q40", lesson:"t4u10-l5", level:2, q:"In a UK viva, who is usually present, according to QAA?", options:[
-     {t:"At least two examiners, usually one internal and one external", ok:true, why:"The candidate attends too. That’s QAA’s description; an independent chair, or the supervisor as observer, may also attend."},
-     {t:"A public audience of family, friends and other doctoral students", why:"That describes public defenses in some other European systems. UK vivas are normally closed."},
+     {t:"At least two examiners, usually one internal and one external", ok:true, why:"The candidate is there too, of course. According to QAA, an independent chair may also attend, or the supervisor as an observer."},
+     {t:"A public audience of family, friends and other doctoral students", why:"Some other European countries have public defenses with an audience like this. A UK viva is normally closed."},
      {t:"Only the supervisor", why:"Supervisors don’t examine their own students."},
-     {t:"A committee of ten professors", why:"That isn’t the usual UK format."}]},
+     {t:"A committee of ten professors", why:"Ten professors would be very unusual in the UK."}]},
    {id:"t4u10-q41", lesson:"t4u10-l5", level:1, q:"Which outcome does QAA describe as happening for only a minority of UK doctoral candidates?", options:[
-     {t:"Failing the doctoral assessment outright", ok:true, why:"Most candidates pass, often with amendments."},
-     {t:"Passing with minor amendments", why:"That is a common outcome."},
-     {t:"Passing with major amendments", why:"That is also a recognized and fairly common outcome."},
-     {t:"Having examiners read the thesis", why:"Examiners always read the thesis."}]},
+     {t:"Failing the doctoral assessment outright", ok:true, why:"Most candidates pass, and they often have to make some amendments."},
+     {t:"Passing with minor amendments", why:"Many candidates pass with minor amendments, so this is common."},
+     {t:"Passing with major amendments", why:"Passing with major amendments is also a recognized result, and it’s fairly common."},
+     {t:"Having examiners read the thesis", why:"The examiners read the thesis every time."}]},
    {id:"t4u10-q42", lesson:"t4u10-l5", level:3, q:"Fatima is comparing two offers: a three-year research-first PhD and a coursework-first PhD that typically takes five to six years after a bachelor’s. What is the fairest conclusion?", options:[
-     {t:"The lengths aren’t directly comparable; she should compare structure, funding and fit", ok:true, why:"The longer program includes coursework that elsewhere might be a separate master’s. Headline durations hide different structures; neither model is better in itself."},
-     {t:"The shorter one is obviously a lower-quality degree", why:"Length reflects structure, not quality."},
-     {t:"The longer one is obviously better, because more years means more training and research skill", why:"More time doesn’t mean higher quality; it reflects a different design."},
-     {t:"All doctorates are identical, so length doesn’t matter", why:"Structure, funding and examination differ a lot."}]},
+     {t:"The lengths aren’t directly comparable; she should compare structure, funding and fit", ok:true, why:"The longer program includes coursework, which could be a separate master’s somewhere else. If you look only at the number of years, you miss this. Neither model is better in itself."},
+     {t:"The shorter one is obviously a lower-quality degree", why:"The length depends on how the program is built, so it tells you nothing about its quality."},
+     {t:"The longer one is obviously better, because more years means more training and research skill", why:"More years don’t mean a better degree. The longer program is just designed in a different way."},
+     {t:"All doctorates are identical, so length doesn’t matter", why:"Doctorates can be very different in their structure, funding and examination."}]},
    {id:"t4u10-q43", lesson:"t4u10-l5", level:2, q:"Which of these is a sensible thing to agree with a new supervisor?", options:[
-     {t:"How often you’ll meet and how quickly drafts will be read", ok:true, why:"Clear expectations prevent many common problems."},
-     {t:"That the supervisor will write the thesis", why:"The thesis must be the candidate’s own work."},
-     {t:"That you will never ask questions", why:"Asking questions is part of good supervision."},
-     {t:"That milestones don’t apply to you", why:"Milestones are set by regulations, not private agreement."}]},
+     {t:"How often you’ll meet and how quickly drafts will be read", ok:true, why:"If you both know what to expect, you can avoid many common problems."},
+     {t:"That the supervisor will write the thesis", why:"The thesis must be your own work."},
+     {t:"That you will never ask questions", why:"Questions are part of good supervision, so you should ask them."},
+     {t:"That milestones don’t apply to you", why:"The milestones are in the regulations, so you and your supervisor can’t agree to skip them."}]},
    {id:"t4u10-q44", lesson:"t4u10-l5", level:3, q:"Sione is offered a funded place by a university. What should he check about the funding?", options:[
-     {t:"What it covers, for how long, and what happens if he needs more time", ok:true, why:"Coverage might include fees, living costs, insurance and research costs. Funding packages vary widely; these details decide whether the offer works."},
-     {t:"Only the headline amount", why:"The amount means little without knowing what it covers and for how long."},
-     {t:"Nothing: all funding is the same", why:"Funding differs a lot between countries and universities."},
-     {t:"Whether he can pay an agent a fee to increase the amount he receives", why:"Genuine funding isn’t increased through paid agents; this is a scam pattern."}]},
+     {t:"What it covers, for how long, and what happens if he needs more time", ok:true, why:"Funding might cover fees, living costs, insurance and research costs, but offers vary widely. These details decide whether Sione can really live and study with the offer."},
+     {t:"Only the headline amount", why:"The amount doesn’t tell Sione much if he doesn’t know what it covers and for how long."},
+     {t:"Nothing: all funding is the same", why:"Funding is very different from one country or university to another."},
+     {t:"Whether he can pay an agent a fee to increase the amount he receives", why:"You can’t get more genuine funding by paying an agent. Offers like this are a typical scam."}]},
    {id:"t4u10-q45", lesson:"t4u10-l5", level:2, q:"Which is a good first source of support for a graduate student who is struggling with wellbeing?", options:[
-     {t:"The university’s counseling or wellbeing service, or a doctor", ok:true, why:"A local health service is another option. These services exist for exactly this; talking early helps."},
-     {t:"Nobody: struggling means they don’t belong in graduate study at all", why:"Struggling at times is common, not a sign of not belonging."},
-     {t:"Working longer hours until it passes", why:"Overwork usually makes things worse."},
-     {t:"Only an anonymous online forum", why:"Peers online can help, but they can’t replace professional support."}]}
+     {t:"The university’s counseling or wellbeing service, or a doctor", ok:true, why:"A local health service is another option. These people are there to help students in this situation, and it’s good to talk to them early."},
+     {t:"Nobody: struggling means they don’t belong in graduate study at all", why:"Many graduate students struggle at times. It doesn’t mean that they don’t belong there."},
+     {t:"Working longer hours until it passes", why:"Working too much usually makes things worse."},
+     {t:"Only an anonymous online forum", why:"Other people online can help, but they can’t replace professional support."}]}
   ]
 });

@@ -86,42 +86,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l1-x1", after:0, type:"mcq", q:"After an election, the defeated government hands power to the opposition without any violence. Which job of elections does this show most clearly?", options:[
-      {t:"A peaceful change of power", ok:true, why:"Right. Power passed from one group to another through votes, not force."},
-      {t:"Choosing representatives", why:"Voters did choose representatives, but the question asks about the handover from one group to another."},
-      {t:"Protecting the secret ballot", why:"The secret ballot is a condition for a fair election, not a job that elections do."},
-      {t:"Measuring public opinion between elections", why:"Polls do that. Elections happen only every few years."}
+      {t:"A peaceful change of power", ok:true, why:"The opposition took over from the government because of votes, and nobody used force."},
+      {t:"Choosing representatives", why:"Voters did choose representatives, but the question asks about the moment when one group hands power to another."},
+      {t:"Protecting the secret ballot", why:"An election needs a secret ballot to be fair, but the ballot isn’t one of the jobs that elections do."},
+      {t:"Measuring public opinion between elections", why:"Polls do that. Elections only happen every few years."}
     ]},
     {id:"e2u19-l1-x2", after:1, type:"mcq", q:"Which statement fits the minimalist definition of democracy (Schumpeter, Przeworski)?", options:[
-      {t:"A country is democratic if leaders win power in competitive elections that they could lose.", ok:true, why:"Right. Minimalists focus on real competition for votes, and on the possibility that the people in power lose."},
-      {t:"A country is democratic only if it also protects every social right, such as health care and housing.", why:"That is a much wider definition. Minimalists set the bar at competitive elections."},
-      {t:"Any country that holds elections is democratic.", why:"Even minimalists require real competition. Elections that the government can’t lose don’t count."},
-      {t:"Democracy means that the largest party always governs alone.", why:"The narrow definition says nothing about one party ruling alone. Many democracies have coalitions."}
+      {t:"A country is democratic if leaders win power in competitive elections that they could lose.", ok:true, why:"Minimalists look for real competition, in which the people in power could lose."},
+      {t:"A country is democratic only if it also protects every social right, such as health care and housing.", why:"That’s a much wider definition. For minimalists, competitive elections are enough."},
+      {t:"Any country that holds elections is democratic.", why:"Even minimalists want real competition. If the government can’t lose, the election doesn’t count for them."},
+      {t:"Democracy means that the largest party always governs alone.", why:"The narrow definition doesn’t say that one party must rule alone. Many democracies have coalitions."}
     ]},
     {id:"e2u19-l1-x3", after:2, type:"sort", q:"When does each problem happen in the electoral cycle?", buckets:["Before voting day","On voting day","After voting day"], items:[
-      {t:"A popular candidate is banned from running", b:0, why:"Candidate registration happens before voting. Banning a candidate removes real choice."},
-      {t:"Only government parties get airtime on state TV", b:0, why:"The campaign happens before voting day. Unequal media access tilts the field."},
-      {t:"Party agents stand next to the voting booth", b:1, why:"This happens during voting. It breaks the secret ballot and can frighten voters."},
-      {t:"Some people are turned away because their names are missing", b:1, why:"It shows up on voting day, though the cause (a bad voter list) started earlier."},
-      {t:"Results are announced with no breakdown by polling station", b:2, why:"Without detailed results, nobody can check the count."},
-      {t:"Complaints about the count are never heard", b:2, why:"Dispute resolution happens after voting. Without it, errors can’t be fixed."}
+      {t:"A popular candidate is banned from running", b:0, why:"Candidates register before voting day. If one of them is banned, voters lose a real choice."},
+      {t:"Only government parties get airtime on state TV", b:0, why:"The campaign takes place before voting day. If only some parties get airtime, the race isn’t fair."},
+      {t:"Party agents stand next to the voting booth", b:1, why:"This happens while people are voting. The ballot is no longer secret, and voters may be frightened."},
+      {t:"Some people are turned away because their names are missing", b:1, why:"The problem shows up on voting day, though its cause, a bad voter list, started earlier."},
+      {t:"Results are announced with no breakdown by polling station", b:2, why:"The results come after voting. Without the details for each polling station, nobody can check the count."},
+      {t:"Complaints about the count are never heard", b:2, why:"Complaints about the count are dealt with after voting. If nobody hears them, mistakes can’t be fixed."}
     ]},
     {id:"e2u19-l1-x4", after:3, type:"match", q:"Match each term with its example.", pairs:[
-      ["Independent electoral management body","A commission set up by the constitution and separate from the government","An independent body is separate from the government. India’s Election Commission is one example."],
-      ["Governmental model","The interior ministry organizes polling stations and counts votes","In this model a ministry runs elections, which works where civil servants are trusted to be neutral."],
-      ["Domestic observers","A citizens’ group trains volunteers to watch polling stations","Domestic observers are groups from inside the country."],
+      ["Independent electoral management body","A commission set up by the constitution and separate from the government","This commission is separate from the government, so it’s independent. India’s Election Commission is one example."],
+      ["Governmental model","The interior ministry organizes polling stations and counts votes","In this model, a ministry runs the elections. It works where people trust civil servants to be neutral."],
+      ["Domestic observers","A citizens’ group trains volunteers to watch polling stations","Domestic observers come from groups inside the country."],
       ["International observers","A regional organization sends a mission and publishes a report","These missions come from abroad. They compare the election with standards that most countries accept."]
     ]},
     {id:"e2u19-l1-x5", after:3, type:"spot", q:"Riverland is an imaginary country. Tap the parts of this report on its election that show a **problem** for a free and fair election.", ask:"a problem", parts:[
       "Riverland’s election: ",
-      {t:"all registered parties appeared on the ballot.", flag:false, why:"This supports real choice. It is fine."},
+      {t:"all registered parties appeared on the ballot.", flag:false, why:"This is fine. When all the registered parties are on the ballot, voters have a real choice."},
       " ",
-      {t:"Voters in two provinces were told that their village would lose its school if it voted for the opposition.", flag:true, why:"This is pressure on voters. It makes the choice unfree, even if the ballot was secret."},
+      {t:"Voters in two provinces were told that their village would lose its school if it voted for the opposition.", flag:true, why:"Somebody put pressure on these voters. Their choice wasn’t free, even if the ballot was secret."},
       " ",
-      {t:"Ballots were counted in front of party agents and observers.", flag:false, why:"An open count is a good sign."},
+      {t:"Ballots were counted in front of party agents and observers.", flag:false, why:"It’s a good sign when party agents and observers can watch the count."},
       " ",
-      {t:"The election commission’s chair is also the ruling party’s treasurer.", flag:true, why:"The body running the election is not neutral. This harms trust in the whole process."},
+      {t:"The election commission’s chair is also the ruling party’s treasurer.", flag:true, why:"The chair works for the ruling party, so the commission isn’t neutral. That makes it hard to trust the whole process."},
       " ",
-      {t:"Results for each polling station were posted online.", flag:false, why:"Detailed results let anyone check the count. That is good practice."}
+      {t:"Results for each polling station were posted online.", flag:false, why:"This is good practice, because anyone can check the count when the results are this detailed."}
     ]},
     {id:"e2u19-l1-x6", after:4, type:"explain", q:"Explain to a friend why the secret ballot matters for a free election.", size:"2–3 sentences", prompt:"If other people can see how you vote…", model:"If other people can see how you vote, they can punish you for the “wrong” choice or pay you for the “right” one. Employers, landlords, officials or even family could put pressure on you. A secret ballot protects voters from this, so the result shows what people really want. That is why it spread around the world after 1856, and why international law requires it.", points:["Says that open voting allows pressure, punishment or vote buying","Names who might apply pressure (employers, officials, family…)","Links secrecy to results that show what people really want"]}
    ],
@@ -199,36 +199,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l2-x1", after:0, type:"sort", q:"What kind of rule is each historical voting restriction?", buckets:["Property or tax","Sex","Literacy","Age"], items:[
-      {t:"Only men who own land worth a set amount can vote", b:0, why:"This links the vote to owning property."},
-      {t:"Voters must pay a fee before they can vote", b:0, why:"A poll tax is a money rule, like a property rule."},
-      {t:"Only men may vote", b:1, why:"This excludes women: a rule based on sex."},
-      {t:"Voters must read a passage of the constitution aloud", b:2, why:"This is a literacy test, often used to exclude certain groups."},
-      {t:"Voters must be at least 21 years old", b:3, why:"This is an age rule. Many countries later lowered it to 18."}
+      {t:"Only men who own land worth a set amount can vote", b:0, why:"Under this rule, you can only vote if you own property."},
+      {t:"Voters must pay a fee before they can vote", b:0, why:"A fee like this is called a poll tax. It’s a rule about money, as a property rule is."},
+      {t:"Only men may vote", b:1, why:"This rule excludes women, so it’s based on sex."},
+      {t:"Voters must read a passage of the constitution aloud", b:2, why:"This is a literacy test. Tests like this were often used to exclude certain groups."},
+      {t:"Voters must be at least 21 years old", b:3, why:"This rule is about age. Many countries later lowered the voting age to 18."}
     ]},
-    {id:"e2u19-l2-x2", after:1, type:"number", q:"In an imaginary country in 1900, there are 3,000,000 adults. A property rule means only 450,000 of them can vote. What percentage of adults can vote?", answer:15, tol:0.1, unit:"%", why:"Share = 450,000 ÷ 3,000,000 = 0.15. As a percentage: 0.15 × 100 = **15%**. So 85% of adults have no vote.", wrongs:[
-      {v:85, tol:0.1, why:"85% is the share who **cannot** vote. The question asks for the share who can: 450,000 ÷ 3,000,000 = 15%."},
-      {v:30, tol:0.1, why:"30% is the share of men, if about half of adults are men (450,000 ÷ 1,500,000). The question asks about all adults."},
-      {v:0.15, tol:0.001, why:"0.15 is the share as a decimal. Multiply by 100 to give a percentage: 15%."}
+    {id:"e2u19-l2-x2", after:1, type:"number", q:"In an imaginary country in 1900, there are 3,000,000 adults. A property rule means only 450,000 of them can vote. What percentage of adults can vote?", answer:15, tol:0.1, unit:"%", why:"450,000 ÷ 3,000,000 = 0.15, and 0.15 × 100 = **15%**. So 85% of adults have no vote.", wrongs:[
+      {v:85, tol:0.1, why:"You found the share who **cannot** vote, 85%. The question asks for the share who can: 450,000 ÷ 3,000,000 = 15%."},
+      {v:30, tol:0.1, why:"You found the share of men, if about half of the adults are men (450,000 ÷ 1,500,000). The question asks about all adults."},
+      {v:0.15, tol:0.001, why:"You have the share as a decimal, 0.15. Multiply by 100 to get a percentage: 15%."}
     ], hint2:"Divide the voters by all adults, then multiply by 100."},
     {id:"e2u19-l2-x3", after:2, type:"order", q:"Put these countries in the order in which women got the vote in national elections (earliest first), using the IPU dates in this lesson.", items:[
-      {t:"New Zealand", why:"1893: the first country where women could vote in national elections."},
-      {t:"Finland", why:"1906: the first in Europe, and with the right to stand at the same time."},
-      {t:"United States", why:"1920, through the Nineteenth Amendment."},
-      {t:"France", why:"1944."},
-      {t:"Switzerland", why:"1971, for federal elections."},
-      {t:"Kuwait", why:"2005."}
+      {t:"New Zealand", why:"In 1893, New Zealand became the first country where women could vote in national elections."},
+      {t:"Finland", why:"Finland followed in 1906. It was the first country in Europe, and women there got the right to stand at the same time."},
+      {t:"United States", why:"American women got the vote in 1920, through the Nineteenth Amendment."},
+      {t:"France", why:"Women in France got the vote in 1944."},
+      {t:"Switzerland", why:"Swiss women got the vote in federal elections in 1971."},
+      {t:"Kuwait", why:"Women in Kuwait got the vote in 2005, so this is the latest date here."}
     ]},
     {id:"e2u19-l2-x4", after:2, type:"mcq", q:"Someone says: “New Zealand was the first country where women had full political rights in 1893.” What is the most accurate correction?", options:[
-      {t:"Women there could vote from 1893 but could not stand for Parliament until 1919.", ok:true, why:"Right. The right to vote and the right to stand came at different times."},
-      {t:"New Zealand women did not get the vote until 1928.", why:"1928 is the year UK women got equal voting rights. New Zealand women voted from 1893."},
-      {t:"Finland gave women the vote before New Zealand did.", why:"Finland came in 1906, after New Zealand. It was the first to give both rights at once."},
-      {t:"There is nothing to correct: the claim about New Zealand is accurate as written.", why:"The claim says “full political rights”, but standing for Parliament came 26 years later."}
+      {t:"Women there could vote from 1893 but could not stand for Parliament until 1919.", ok:true, why:"Women in New Zealand got the right to vote and the right to stand at different times."},
+      {t:"New Zealand women did not get the vote until 1928.", why:"In 1928, women in the UK got equal voting rights. Women in New Zealand had voted since 1893."},
+      {t:"Finland gave women the vote before New Zealand did.", why:"Finland came after New Zealand, in 1906. It was the first country to give women both rights at once."},
+      {t:"There is nothing to correct: the claim about New Zealand is accurate as written.", why:"The claim says “full political rights”, but women could only stand for Parliament 26 years later."}
     ]},
     {id:"e2u19-l2-x5", after:3, type:"mcq", q:"Why did India’s ballots use party symbols when universal suffrage began in 1950?", options:[
-      {t:"So that voters who could not read could still choose a party", ok:true, why:"Right. Every adult could vote, including many who could not read, so pictures helped them find their choice."},
-      {t:"Because the law banned party names on ballots", why:"Names appear too. Symbols were added to help voters who could not read."},
-      {t:"To make the ballot secret", why:"Secrecy comes from voting in private, not from symbols."},
-      {t:"Because only literate people were allowed to vote", why:"The opposite: India gave the vote to all adults, with no literacy test."}
+      {t:"So that voters who could not read could still choose a party", ok:true, why:"Every adult could vote, including many who couldn’t read. The pictures helped them find the party they wanted."},
+      {t:"Because the law banned party names on ballots", why:"The ballots show names too. The symbols were added to help voters who couldn’t read."},
+      {t:"To make the ballot secret", why:"A ballot is secret because people vote in private. Symbols don’t change that."},
+      {t:"Because only literate people were allowed to vote", why:"India did the opposite. It gave the vote to all adults, with no literacy test."}
     ]},
     {id:"e2u19-l2-x6", after:5, type:"explain", q:"Explain why the date when a law gave people the vote can be different from the date when they could really use it. Give one example from the lesson.", size:"2–3 sentences", model:"A law can promise the vote, but other rules or actions can still keep people away from the ballot box. In the United States the Fifteenth Amendment (1870) banned denying the vote because of race. Yet literacy tests, poll taxes and violence kept many Black citizens from voting until the Voting Rights Act of 1965. So historians look at who could really vote, not only at the law.", points:["Says that other rules or practices can block people even when a law gives the vote","Gives an example (US 1870 and 1965, Australia 1902 and 1962, or another from the lesson)","Concludes that we should check who could really vote"]}
    ],
@@ -316,37 +316,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l3-x1", after:1, type:"mcq", q:"Under first past the post, candidates win 34%, 33%, 20% and 13% of the votes in one district. What happens?", options:[
-      {t:"The candidate with 34% wins the seat.", ok:true, why:"Right. FPTP needs only a plurality: more votes than any other candidate."},
-      {t:"A second round is held, because nobody has a majority.", why:"That is the two-round system. FPTP has a single round."},
-      {t:"The last candidate is removed and the votes are counted again.", why:"That is the alternative vote. FPTP uses one count."},
-      {t:"The seat is shared between the top two candidates.", why:"A single-member district elects one person."}
+      {t:"The candidate with 34% wins the seat.", ok:true, why:"Under FPTP, a candidate only needs a plurality, which means more votes than any other candidate."},
+      {t:"A second round is held, because nobody has a majority.", why:"The two-round system works like that. FPTP has only one round."},
+      {t:"The last candidate is removed and the votes are counted again.", why:"The alternative vote works like that. Under FPTP, the votes are counted once."},
+      {t:"The seat is shared between the top two candidates.", why:"A single-member district elects only one person, so the seat can’t be shared."}
     ]},
-    {id:"e2u19-l3-x2", after:1, type:"number", q:"Alternative vote count. First choices: Dana 41%, Eli 37%, Femi 22%. Femi is removed. Of Femi’s 22 points, 15 rank Eli next and 7 rank Dana next. What is **Eli’s** final share?", answer:52, tol:0, unit:"%", why:"Eli’s first choices (37) plus Femi’s transfers to Eli (15) = 37 + 15 = **52%**. Dana has 41 + 7 = 48%, so Eli wins with a majority.", wrongs:[
+    {id:"e2u19-l3-x2", after:1, type:"number", q:"Alternative vote count. First choices: Dana 41%, Eli 37%, Femi 22%. Femi is removed. Of Femi’s 22 points, 15 rank Eli next and 7 rank Dana next. What is **Eli’s** final share?", answer:52, tol:0, unit:"%", why:"Eli has 37 points from first choices and gets 15 more from Femi: 37 + 15 = **52%**. Dana has 41 + 7 = 48%, so Eli wins with a majority.", wrongs:[
       {v:37, tol:0, why:"37% is Eli’s share before the transfer. Add the 15 points from Femi’s ballots."},
-      {v:48, tol:0, why:"48% is Dana’s final share (41 + 7). The question asks about Eli."},
-      {v:59, tol:0, why:"This adds all 22 of Femi’s points to Eli. Only 15 of them rank Eli next."}
+      {v:48, tol:0, why:"48% is Dana’s final share (41 + 7), but the question asks about Eli."},
+      {v:59, tol:0, why:"You gave all 22 of Femi’s points to Eli. Only 15 of them rank Eli next."}
     ], hint2:"Add the transfers that go to Eli to Eli’s first choices."},
     {id:"e2u19-l3-x3", after:3, type:"sort", q:"Which family does each system belong to?", buckets:["Plurality or majority","Proportional","Mixed"], items:[
-      {t:"First past the post", b:0, why:"One member per district; the most votes wins."},
-      {t:"Two-round system", b:0, why:"A majority system: a second round if nobody wins over half."},
-      {t:"Alternative vote", b:0, why:"A majority system in single-member districts, using ranked ballots."},
-      {t:"Closed-list PR", b:1, why:"Parties win seats in proportion to votes, filled from their lists."},
-      {t:"Single transferable vote", b:1, why:"Ranked votes in multi-member districts produce a proportional result."},
-      {t:"Mixed-member proportional", b:2, why:"District seats plus list seats that correct the result."},
-      {t:"Parallel system", b:2, why:"District seats plus separately counted list seats."}
+      {t:"First past the post", b:0, why:"Each district has one member, and the candidate with the most votes wins."},
+      {t:"Two-round system", b:0, why:"This is a majority system. If nobody wins more than half of the votes, there’s a second round."},
+      {t:"Alternative vote", b:0, why:"This is a majority system too. Voters in single-member districts rank the candidates."},
+      {t:"Closed-list PR", b:1, why:"Parties win seats in proportion to their votes and fill them from their lists."},
+      {t:"Single transferable vote", b:1, why:"Voters rank candidates in districts with several members, and the result is proportional."},
+      {t:"Mixed-member proportional", b:2, why:"There are district seats, and the list seats correct the result."},
+      {t:"Parallel system", b:2, why:"There are district seats and list seats, but the two are counted separately."}
     ]},
     {id:"e2u19-l3-x4", after:3, type:"match", q:"Match each country’s parliament with its electoral system. Use the systems in this lesson (from International IDEA, December 2026).", pairs:[
-      ["India","First past the post","India elects one member per district by plurality."],
-      ["South Africa","List proportional representation","South Africa’s National Assembly is listed as List PR."],
-      ["Ireland","Single transferable vote","Ireland uses STV in multi-member districts."],
-      ["New Zealand","Mixed-member proportional","New Zealand moved from FPTP to MMP after its 1993 referendum."],
-      ["Japan (House of Representatives)","Parallel","Japan’s district and list seats are counted separately."]
+      ["India","First past the post","In India, each district elects one member, and the candidate with the most votes wins."],
+      ["South Africa","List proportional representation","International IDEA lists South Africa’s National Assembly as List PR."],
+      ["Ireland","Single transferable vote","Ireland uses STV in districts that elect several members."],
+      ["New Zealand","Mixed-member proportional","New Zealand changed from FPTP to MMP after a referendum in 1993."],
+      ["Japan (House of Representatives)","Parallel","Japan counts its district seats and its list seats separately."]
     ]},
     {id:"e2u19-l3-x5", after:3, type:"mcq", q:"In a 200-seat MMP parliament, a party wins 20% of the party votes and 15 district seats. How many list seats does it get?", options:[
-      {t:"25", ok:true, why:"Right. 20% of 200 = 40 seats in total. It already has 15 district seats, so it gets 40 − 15 = 25 list seats."},
-      {t:"40", why:"40 is its total share of seats. Subtract the 15 district seats it already holds."},
-      {t:"20", why:"20 is its share of the votes in percent, not a number of seats."},
-      {t:"55", why:"This adds 15 to 40. Under MMP, list seats top up the district seats to reach the total, so subtract."}
+      {t:"25", ok:true, why:"20% of 200 seats is 40 seats in total. The party already has 15 district seats, so it gets 40 − 15 = 25 list seats."},
+      {t:"40", why:"40 is the total number of seats the party should have. Subtract the 15 district seats it already holds."},
+      {t:"20", why:"20 is the party’s share of the votes in percent, not a number of seats."},
+      {t:"55", why:"You added 15 to 40. Under MMP, the list seats fill up the district seats until the party reaches its total, so subtract."}
     ]},
     {id:"e2u19-l3-x6", after:5, type:"explain", q:"Explain why a party can win most of the seats with less than half of the votes under first past the post. Use the Norland example.", size:"2–4 sentences", model:"Under FPTP each district elects one member, and the candidate with the most votes wins, even with much less than half. In Norland, Party A comes first in 7 of the 10 districts with about 45%, so it wins all 7. The other parties’ votes in those districts win nothing. So A gets 70% of the seats with only 42% of the votes.", points:["Says each district elects one member by plurality","Says votes for losing candidates win no seats","Uses Norland’s numbers (7 of 10 seats with 42% of votes)"]}
    ],
@@ -428,33 +428,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u19-l4-x1", after:1, type:"number", q:"A district elects 5 members by D’Hondt. Votes: **A 48,000, B 30,000, C 14,000, D 8,000**. How many seats does **Party A** win?", answer:3, tol:0, unit:"seats", why:"Divide and sort: 48,000 (A), 30,000 (B), 24,000 (A), 16,000 (A), 15,000 (B). Those are the 5 seats. Next would be 14,000 (C), too late. So A wins **3**, B 2, C 0, D 0.", wrongs:[
-      {v:2, tol:0, why:"A rough proportional share (48% of 5 = 2.4) rounds to 2. But D’Hondt gives A a third seat: 48,000 ÷ 3 = 16,000 is bigger than B’s second result (15,000) and C’s first (14,000)."},
-      {v:4, tol:0, why:"A’s fourth result is 48,000 ÷ 4 = 12,000. That is smaller than B’s 15,000, so the fifth seat goes to B."},
-      {v:5, tol:0, why:"Only FPTP-style rules would give one party every seat. D’Hondt shares seats by the biggest results."}
+    {id:"e2u19-l4-x1", after:1, type:"number", q:"A district elects 5 members by D’Hondt. Votes: **A 48,000, B 30,000, C 14,000, D 8,000**. How many seats does **Party A** win?", answer:3, tol:0, unit:"seats", why:"Divide each party’s votes and sort the results: 48,000 (A), 30,000 (B), 24,000 (A), 16,000 (A), 15,000 (B). These get the 5 seats, and C’s 14,000 comes too late. So A wins **3**, B 2, C 0 and D 0.", wrongs:[
+      {v:2, tol:0, why:"48% of 5 seats is 2.4, and that rounds to 2. But D’Hondt gives A a third seat, because 48,000 ÷ 3 = 16,000 is bigger than B’s second result (15,000) and C’s first (14,000)."},
+      {v:4, tol:0, why:"A’s fourth result is 48,000 ÷ 4 = 12,000. B’s 15,000 is bigger, so B gets the fifth seat."},
+      {v:5, tol:0, why:"One party would only get every seat under rules like FPTP. D’Hondt gives the seats to the biggest results."}
     ], hint2:"Divide each party’s votes by 1, 2, 3 and give the 5 seats to the 5 biggest results."},
     {id:"e2u19-l4-x2", after:2, type:"mcq", q:"Two countries both use list PR with D’Hondt. Country P has one national district of 150 seats. Country Q has 50 districts of 3 seats each. Which is likely to give small parties more seats?", options:[
-      {t:"Country P, because its district magnitude is much larger", ok:true, why:"Right. The larger the district magnitude, the lower the share of votes a party needs for a seat."},
-      {t:"Country Q, because it has more districts", why:"More districts with few seats each means a higher natural threshold, which hurts small parties."},
-      {t:"They will give the same result, because both use PR", why:"District magnitude changes results a lot, even with the same formula."},
-      {t:"Country Q, because 3-seat districts are closer to FPTP", why:"Being closer to FPTP hurts small parties."}
+      {t:"Country P, because its district magnitude is much larger", ok:true, why:"When a district has more seats, a party needs a smaller share of the votes to win one."},
+      {t:"Country Q, because it has more districts", why:"If a district has only a few seats, its natural threshold is higher, and that hurts small parties."},
+      {t:"They will give the same result, because both use PR", why:"The number of seats in a district changes the results a lot, even when the formula is the same."},
+      {t:"Country Q, because 3-seat districts are closer to FPTP", why:"The closer a system is to FPTP, the harder it is for small parties."}
     ]},
     {id:"e2u19-l4-x3", after:3, type:"number", q:"A country has a 5% national threshold. 2,400,000 valid votes are cast. What is the minimum number of votes a party needs to win any seats?", answer:120000, tol:0, unit:"votes", why:"5% of 2,400,000 = 0.05 × 2,400,000 = **120,000** votes.", wrongs:[
-      {v:12000, tol:0, why:"This is 0.5%, not 5%. 0.05 × 2,400,000 = 120,000."},
-      {v:480000, tol:0, why:"This is 20% of the votes. 5% is one twentieth: 2,400,000 ÷ 20 = 120,000."},
-      {v:5, tol:0, why:"5 is the threshold in percent. The question asks for the number of votes."}
+      {v:12000, tol:0, why:"You found 0.5%, not 5%. The calculation is 0.05 × 2,400,000 = 120,000."},
+      {v:480000, tol:0, why:"You found 20% of the votes. 5% is one twentieth, so divide by 20: 2,400,000 ÷ 20 = 120,000."},
+      {v:5, tol:0, why:"5 is the threshold in percent, but the question asks for the number of votes."}
     ], hint2:"Multiply the votes by 0.05."},
     {id:"e2u19-l4-x4", after:4, type:"match", q:"Match each idea with its description.", pairs:[
-      ["Mechanical effect","Counting rules give small parties fewer seats than votes","This comes from the rules themselves, before anyone changes behavior."],
-      ["Psychological effect","Voters avoid small parties because they fear wasting their vote","This is how people react to the mechanical effect."],
-      ["Strategic voting","Choosing a less-preferred candidate who has a real chance","Voters do this to influence who wins."],
-      ["M + 1 rule","A district with M seats tends to have about M + 1 serious competitors","Cox’s generalization of Duverger’s logic."]
+      ["Mechanical effect","Counting rules give small parties fewer seats than votes","The counting rules do this by themselves, even if nobody changes how they vote."],
+      ["Psychological effect","Voters avoid small parties because they fear wasting their vote","Here people react to the mechanical effect and change how they vote."],
+      ["Strategic voting","Choosing a less-preferred candidate who has a real chance","People vote this way because they want to influence who wins."],
+      ["M + 1 rule","A district with M seats tends to have about M + 1 serious competitors","This is Cox’s more general version of Duverger’s idea."]
     ]},
     {id:"e2u19-l4-x5", after:4, type:"mcq", q:"Which fact is the best evidence that Duverger’s law is a tendency, not a fixed rule?", options:[
-      {t:"Several FPTP countries, such as India and Canada, have more than two parties with seats.", ok:true, why:"Right. Regionally concentrated parties win seats under FPTP, so FPTP doesn’t always produce two parties."},
-      {t:"Israel uses PR with a single national district and has many parties in its parliament, the Knesset.", why:"This fits Duverger’s hypothesis. It doesn’t show an exception."},
-      {t:"FPTP elects one member per district.", why:"That is how FPTP works, not evidence about how many parties it produces."},
-      {t:"D’Hondt helps larger parties.", why:"This is about a PR formula, not about FPTP and two-party systems."}
+      {t:"Several FPTP countries, such as India and Canada, have more than two parties with seats.", ok:true, why:"Under FPTP, a party can win seats if its voters live close together in one region. So FPTP doesn’t always lead to two parties."},
+      {t:"Israel uses PR with a single national district and has many parties in its parliament, the Knesset.", why:"This fits Duverger’s hypothesis, so it isn’t an exception."},
+      {t:"FPTP elects one member per district.", why:"This tells you how FPTP works, but not how many parties it leads to."},
+      {t:"D’Hondt helps larger parties.", why:"This is about a formula for PR. It doesn’t tell you anything about FPTP and two-party systems."}
     ]},
     {id:"e2u19-l4-x6", after:5, type:"explain", q:"Explain why a proportional system with very small districts (for example, 2 or 3 seats each) may not be very proportional.", size:"2–3 sentences", model:"With only 2 or 3 seats in a district, a party needs a large share of the votes, often 25% or more, to win even one seat. Smaller parties get nothing there, and the largest party can win most of the seats. So the overall result can look more like a majority system, even though the formula is proportional.", points:["Says small districts need a large share of votes for one seat (a high natural threshold)","Says small parties win few or no seats there","Concludes that results move away from proportionality"]}
    ],
@@ -537,34 +537,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l5-x1", after:1, type:"match", q:"Match each technique or idea with its example.", pairs:[
-      ["Cracking","Orange voters are spread so they are 40% in every district","Cracking spreads the other side thinly, so it loses everywhere."],
-      ["Packing","Blue voters are crowded into two districts that Blue wins with 100%","Packing wastes the other side’s extra votes in a few districts."],
-      ["Malapportionment","One district has 3 times as many voters as another, and each elects one member","This is about unequal numbers of voters, not the shape of districts."],
-      ["Redrawing after a census","Lines are moved because a city has grown","This is normal and necessary. It becomes a problem only if done to favor a side."]
+      ["Cracking","Orange voters are spread so they are 40% in every district","When one side’s voters are spread this thinly, they lose in every district."],
+      ["Packing","Blue voters are crowded into two districts that Blue wins with 100%","When one side’s voters are packed together, their extra votes in these few districts are wasted."],
+      ["Malapportionment","One district has 3 times as many voters as another, and each elects one member","The problem here is the unequal number of voters, not the shape of the districts."],
+      ["Redrawing after a census","Lines are moved because a city has grown","This is normal and necessary. It only becomes a problem if someone does it to help one side."]
     ]},
     {id:"e2u19-l5-x2", after:1, type:"mcq", q:"A party wins 55% of the votes in a region with 6 districts but wins only 2 districts. Which map would most likely produce this?", options:[
-      {t:"Its voters are packed into 2 districts it wins by huge margins, and cracked across the other 4", ok:true, why:"Right. Packing wastes its extra votes, and cracking makes it lose narrowly elsewhere."},
-      {t:"Each district has exactly 55% of its voters", why:"Then it would win all 6 districts."},
-      {t:"The region uses one district with 6 seats, shared out among parties by PR in proportion to their votes", why:"PR would give it about 55% of the seats, not 2 of 6."},
-      {t:"Turnout was high in every district", why:"Turnout alone doesn’t explain winning fewer seats with more votes."}
+      {t:"Its voters are packed into 2 districts it wins by huge margins, and cracked across the other 4", ok:true, why:"The party wastes its extra votes in the packed districts and loses narrowly in the cracked ones."},
+      {t:"Each district has exactly 55% of its voters", why:"With 55% in each district, the party would win all 6."},
+      {t:"The region uses one district with 6 seats, shared out among parties by PR in proportion to their votes", why:"Under PR, the party would get about 55% of the seats, not 2 of 6."},
+      {t:"Turnout was high in every district", why:"High turnout alone doesn’t explain why a party gets fewer seats with more votes."}
     ]},
-    {id:"e2u19-l5-x3", after:2, type:"number", q:"District K has 120,000 voters. District L has 40,000. Each elects one member. How many times more weight does a vote in L have than a vote in K?", answer:3, tol:0.01, unit:"times", why:"120,000 ÷ 40,000 = **3**. Each member in L represents a third as many voters, so each L vote counts about three times as much.", wrongs:[
-      {v:0.33, tol:0.01, why:"0.33 is 40,000 ÷ 120,000: the weight of a K vote compared with an L vote. The question asks the other way round."},
-      {v:80000, tol:0, why:"80,000 is the difference in voters. The question asks for a ratio: divide, don’t subtract."},
-      {v:4, tol:0, why:"Check the division: 120,000 ÷ 40,000 = 3, not 4."}
+    {id:"e2u19-l5-x3", after:2, type:"number", q:"District K has 120,000 voters. District L has 40,000. Each elects one member. How many times more weight does a vote in L have than a vote in K?", answer:3, tol:0.01, unit:"times", why:"120,000 ÷ 40,000 = **3**. The member in L represents a third as many voters, so each vote in L counts about three times as much.", wrongs:[
+      {v:0.33, tol:0.01, why:"You calculated 40,000 ÷ 120,000. That’s the weight of a vote in K compared with one in L, but the question asks the other way around."},
+      {v:80000, tol:0, why:"You subtracted and got the difference in voters. The question asks for a ratio, so divide."},
+      {v:4, tol:0, why:"Check your division: 120,000 ÷ 40,000 = 3, not 4."}
     ], hint2:"Divide the larger number of voters by the smaller."},
     {id:"e2u19-l5-x4", after:3, type:"sort", q:"Does each rule tend to **reduce** the risk of gerrymandering, or does it **increase** it?", buckets:["Reduces the risk","Increases the risk"], items:[
-      {t:"An independent commission draws the lines", b:0, why:"People without a stake in the result are less likely to favor a party."},
-      {t:"Draft maps are published for public comment", b:0, why:"Openness lets anyone spot and challenge biased lines."},
-      {t:"Districts must follow existing town and county lines where possible", b:0, why:"Fixed rules leave less room to draw lines for advantage."},
-      {t:"The governing party draws the map in private", b:1, why:"The people with the most to gain have full control and nobody can check."},
-      {t:"The map is drawn using detailed data on how each street voted", b:1, why:"Precise party data makes packing and cracking much easier."}
+      {t:"An independent commission draws the lines", b:0, why:"The members of the commission don’t win or lose anything, so they’re less likely to favor a party."},
+      {t:"Draft maps are published for public comment", b:0, why:"When the maps are public, anyone can spot unfair lines and challenge them."},
+      {t:"Districts must follow existing town and county lines where possible", b:0, why:"With fixed rules, there’s less room to draw lines that help one side."},
+      {t:"The governing party draws the map in private", b:1, why:"The people who can gain the most have full control, and nobody can check what they do."},
+      {t:"The map is drawn using detailed data on how each street voted", b:1, why:"If you know how each street voted, it’s much easier to pack and crack voters."}
     ]},
     {id:"e2u19-l5-x5", after:4, type:"mcq", q:"Researchers simulate 10,000 legal maps for a region, with no party data. In 9,900 of them, Party M wins 5 or more of 10 seats. On the real map it wins 3. What does this suggest?", options:[
-      {t:"The real map is more one-sided than almost all neutral maps, so it was probably drawn to hurt M.", ok:true, why:"Right. Simulations show what geography alone produces. The real map is an outlier."},
-      {t:"Geography alone explains M’s result, because its voters are packed into cities by where they live.", why:"If geography explained it, many neutral maps would also give M about 3 seats."},
-      {t:"M must have had low turnout.", why:"The simulations use the same votes, so turnout doesn’t explain the gap."},
-      {t:"Simulations can’t say anything about maps.", why:"They are one of the main tools for separating geography from design."}
+      {t:"The real map is more one-sided than almost all neutral maps, so it was probably drawn to hurt M.", ok:true, why:"The simulations show what kind of result geography alone would lead to. The real map is far outside that."},
+      {t:"Geography alone explains M’s result, because its voters are packed into cities by where they live.", why:"If geography were the reason, many of the neutral maps would also give M about 3 seats."},
+      {t:"M must have had low turnout.", why:"The simulations use the same votes as the real map, so turnout doesn’t explain the difference."},
+      {t:"Simulations can’t say anything about maps.", why:"Simulations are one of the main tools for this. They help to separate the effect of geography from the effect of the map’s design."}
     ]},
     {id:"e2u19-l5-x6", after:5, type:"explain", q:"How is gerrymandering different from malapportionment? Give one example of each.", size:"2–4 sentences", model:"Gerrymandering is drawing boundaries to help one side, for example by packing the other side’s voters into a few districts and cracking the rest. It can happen even when every district has the same number of voters. Malapportionment means districts have very different numbers of voters, for example 150,000 in one and 50,000 in another, so a vote in the small district counts more.", points:["Defines gerrymandering as drawing lines for advantage (packing or cracking)","Defines malapportionment as unequal numbers of voters per member","Notes that gerrymandering can happen with equal-sized districts","Gives an example of each"]}
    ],
@@ -640,39 +640,39 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u19-l6-x1", after:0, type:"number", q:"An imaginary country has 8,000,000 people of voting age. 6,400,000 are registered, and 4,160,000 vote. What is the turnout of **registered** voters?", answer:65, tol:0.1, unit:"%", why:"4,160,000 ÷ 6,400,000 = 0.65, so turnout of registered voters is **65%**. (Turnout of the voting-age population would be 4,160,000 ÷ 8,000,000 = 52%.)", wrongs:[
-      {v:52, tol:0.1, why:"52% is turnout of the voting-age population (÷ 8,000,000). The question asks about registered voters (÷ 6,400,000)."},
-      {v:80, tol:0.1, why:"80% is the share of adults who are registered (6,400,000 ÷ 8,000,000), not turnout."},
-      {v:35, tol:0.1, why:"35% is the share of registered voters who did **not** vote."}
+    {id:"e2u19-l6-x1", after:0, type:"number", q:"An imaginary country has 8,000,000 people of voting age. 6,400,000 are registered, and 4,160,000 vote. What is the turnout of **registered** voters?", answer:65, tol:0.1, unit:"%", why:"4,160,000 ÷ 6,400,000 = 0.65, so **65%** of registered voters voted. (For the voting-age population, it would be 4,160,000 ÷ 8,000,000 = 52%.)", wrongs:[
+      {v:52, tol:0.1, why:"You divided by the voting-age population (8,000,000) and got 52%. The question asks about registered voters (6,400,000)."},
+      {v:80, tol:0.1, why:"80% is the share of adults who are registered (6,400,000 ÷ 8,000,000), but the question asks about turnout."},
+      {v:35, tol:0.1, why:"You found the share of registered voters who did **not** vote."}
     ], hint2:"Divide votes cast by registered voters, then multiply by 100."},
     {id:"e2u19-l6-x2", after:1, type:"mcq", q:"What is the “paradox of voting”?", options:[
-      {t:"One vote almost never decides a big election and voting has costs, yet millions of people vote.", ok:true, why:"Right. Downs (1957) showed that a purely self-interested voter would often stay home, which doesn’t match what people do."},
-      {t:"The candidate with the most votes sometimes loses, because seats or electoral votes decide the result.", why:"That can happen in some systems, but it isn’t the paradox of voting."},
-      {t:"Turnout is always higher in rich countries.", why:"That isn’t always true, and it isn’t the paradox."},
-      {t:"People vote for parties they don’t like.", why:"That is closer to strategic voting (Lesson 4)."}
+      {t:"One vote almost never decides a big election and voting has costs, yet millions of people vote.", ok:true, why:"Downs (1957) showed that someone who only thinks of their own benefit would often stay home. But that isn’t what people do."},
+      {t:"The candidate with the most votes sometimes loses, because seats or electoral votes decide the result.", why:"This can happen in some systems, but it isn’t what people call the paradox of voting."},
+      {t:"Turnout is always higher in rich countries.", why:"Turnout isn’t always higher in rich countries, and the paradox is about something else."},
+      {t:"People vote for parties they don’t like.", why:"This is closer to strategic voting, which you saw in Lesson 4."}
     ]},
     {id:"e2u19-l6-x3", after:2, type:"sort", q:"Which part of the civic voluntarism model does each reason for not voting fit?", buckets:["Can’t (resources)","Don’t want to (engagement)","Nobody asked (recruitment)"], items:[
-      {t:"Lin can’t take time off work on voting day", b:0, why:"Time is a resource."},
-      {t:"Tomás finds the forms and instructions confusing", b:0, why:"Civic skills are resources."},
-      {t:"Fatima feels her vote can’t make a difference", b:1, why:"Feeling effective is part of engagement."},
-      {t:"Kenji has no interest in politics", b:1, why:"Interest is part of engagement."},
-      {t:"Sione’s friends, family and coworkers never discuss elections", b:2, why:"Nobody in his networks invites him to take part."},
-      {t:"No party or group contacts Ana before the vote", b:2, why:"Being asked by parties or groups is recruitment."}
+      {t:"Lin can’t take time off work on voting day", b:0, why:"Lin doesn’t have the time, and time is a resource."},
+      {t:"Tomás finds the forms and instructions confusing", b:0, why:"To fill in forms, you need civic skills, and those are resources too."},
+      {t:"Fatima feels her vote can’t make a difference", b:1, why:"If people feel that their vote matters, they’re more engaged. Fatima doesn’t feel that."},
+      {t:"Kenji has no interest in politics", b:1, why:"Interest in politics is part of engagement, and Kenji has none."},
+      {t:"Sione’s friends, family and coworkers never discuss elections", b:2, why:"Nobody in Sione’s circle encourages him to take part."},
+      {t:"No party or group contacts Ana before the vote", b:2, why:"When a party or a group asks someone to vote, that’s recruitment. Nobody asked Ana."}
     ]},
     {id:"e2u19-l6-x4", after:3, type:"mcq", q:"Two neighboring countries are similar, but Country A has enforced compulsory voting and automatic registration, while Country B has neither. What would you expect?", options:[
-      {t:"Higher turnout in Country A", ok:true, why:"Right. Both rules are linked with higher turnout, and enforced compulsory voting has the largest effect."},
-      {t:"Higher turnout in Country B", why:"Both rules in A tend to raise turnout, not lower it."},
-      {t:"No difference, because turnout depends only on interest", why:"Interest matters, but rules have large effects too."},
-      {t:"Lower turnout in A, because people resent being forced", why:"Some people may resent it, but countries with enforced compulsory voting usually have much higher turnout."}
+      {t:"Higher turnout in Country A", ok:true, why:"Both rules are linked with higher turnout. Enforced compulsory voting has the largest effect."},
+      {t:"Higher turnout in Country B", why:"Both of the rules in Country A tend to raise turnout, not lower it."},
+      {t:"No difference, because turnout depends only on interest", why:"People’s interest matters, but rules have large effects too."},
+      {t:"Lower turnout in A, because people resent being forced", why:"Some people may resent it. But countries that enforce compulsory voting usually have much higher turnout."}
     ]},
     {id:"e2u19-l6-x5", after:4, type:"spot", q:"Tap the claims in this opinion piece that go **beyond the evidence** in this lesson.", ask:"goes beyond the evidence", parts:[
-      {t:"Turnout fell from 72% to 61% in our country over twenty years.", flag:false, why:"This is a factual claim that can be checked, if the figures use the same denominator."},
+      {t:"Turnout fell from 72% to 61% in our country over twenty years.", flag:false, why:"You can check this claim, as long as both figures use the same denominator."},
       " ",
-      {t:"This proves that young people today are lazy.", flag:true, why:"The lesson gives many reasons people don’t vote: lack of time, feeling unrepresented, nobody asking. “Lazy” is an insult, not an explanation backed by evidence."},
+      {t:"This proves that young people today are lazy.", flag:true, why:"The lesson gives many reasons why people don’t vote. They may lack time, feel unrepresented or never be asked. “Lazy” is an insult, not an explanation backed by evidence."},
       " ",
-      {t:"Studies in many countries find that people who voted once are more likely to vote again.", flag:false, why:"This matches the research on voting as a habit."},
+      {t:"Studies in many countries find that people who voted once are more likely to vote again.", flag:false, why:"This matches the research, which finds that voting can become a habit."},
       " ",
-      {t:"Compulsory voting would solve every problem of our democracy.", flag:true, why:"Compulsory voting raises turnout. But nothing shows it solves every problem, and some people object to it because they value the freedom not to vote."}
+      {t:"Compulsory voting would solve every problem of our democracy.", flag:true, why:"Compulsory voting does raise turnout, but no evidence shows that it solves every problem. Some people object to it because they value the freedom not to vote."}
     ]},
     {id:"e2u19-l6-x6", after:5, type:"explain", q:"Explain how Riker and Ordeshook’s “D” term helps solve the paradox of voting, and give one criticism of it.", size:"2–4 sentences", model:"Downs’s puzzle is that the chance of one vote deciding the result is tiny, so the costs of voting seem bigger than the benefits. Riker and Ordeshook added D: the satisfaction of doing your duty, supporting democracy or your side, and being seen as a good citizen. If D is large enough, voting makes sense. Critics say adding a feeling can explain any choice, so the model risks explaining nothing.", points:["Explains the original puzzle (tiny chance, real costs)","Defines D as duty or satisfaction from voting","Gives a criticism (it can explain anything)"]}
    ],
@@ -755,35 +755,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l7-x1", after:0, type:"match", q:"Match each activity with the party job it shows.", pairs:[
-      ["A party writes one program that includes farmers’, teachers’ and small-business owners’ demands","Bringing interests together","Combining many demands into one program is interest aggregation."],
-      ["A party runs training for people who want to stand for local council","Recruiting and training leaders","Parties prepare future office-holders."],
-      ["A voter picks a candidate she knows nothing about because of the party label","Giving voters a shortcut","The label tells her roughly what the candidate stands for."],
-      ["Opposition members question ministers about a failed project","Organizing government and opposition","Parties out of power check those in power."]
+      ["A party writes one program that includes farmers’, teachers’ and small-business owners’ demands","Bringing interests together","The party combines many demands into one program. This is called interest aggregation."],
+      ["A party runs training for people who want to stand for local council","Recruiting and training leaders","With this training, the party prepares people who may hold office in the future."],
+      ["A voter picks a candidate she knows nothing about because of the party label","Giving voters a shortcut","The label tells the voter roughly what the candidate stands for."],
+      ["Opposition members question ministers about a failed project","Organizing government and opposition","The parties that are out of power check what the government does."]
     ]},
     {id:"e2u19-l7-x2", after:1, type:"mcq", q:"In a country, one party draws most of its votes from a region with its own language, and calls for more powers for that region. Which of Lipset and Rokkan’s cleavages does this show?", options:[
-      {t:"Center and periphery", ok:true, why:"Right. A region with its own language and identity against the national center is the classic center–periphery cleavage."},
-      {t:"Owners and workers", why:"That cleavage is about class and wages, not region and language."},
+      {t:"Center and periphery", ok:true, why:"The region has its own language and identity, and it stands against the national center. This is the classic center–periphery cleavage."},
+      {t:"Owners and workers", why:"That cleavage is about class and wages, not about regions and languages."},
       {t:"State and church", why:"That cleavage is about religion and its role in public life."},
-      {t:"Land and industry", why:"That cleavage is about farms against cities. This case is about language and regional identity."}
+      {t:"Land and industry", why:"That cleavage sets farms against cities. This case is about language and regional identity."}
     ]},
     {id:"e2u19-l7-x3", after:2, type:"sort", q:"Which explanation of voting fits each statement best?", buckets:["Party identification","Retrospective voting","Social group voting"], items:[
-      {t:"“My family has always supported this party, and so do I.”", b:0, why:"A lasting attachment, often learned at home."},
-      {t:"“I’ve always felt like one of them.”", b:0, why:"A feeling of belonging to the party is party identification."},
-      {t:"“Prices rose a lot under this government, so I’m voting against it.”", b:1, why:"Judging the government by its record."},
-      {t:"“The schools improved in the last five years; they deserve another term.”", b:1, why:"Looking back at results."},
-      {t:"“Everyone in our religious community votes for this party.”", b:2, why:"Voting with a group that shares your religion."},
-      {t:"“People in my town, workers like me, back this party.”", b:2, why:"Voting with a class and local group."}
+      {t:"“My family has always supported this party, and so do I.”", b:0, why:"This voter has a lasting attachment to the party. People often learn it at home."},
+      {t:"“I’ve always felt like one of them.”", b:0, why:"This voter feels that they belong to the party, and that’s party identification."},
+      {t:"“Prices rose a lot under this government, so I’m voting against it.”", b:1, why:"This voter judges the government by its record."},
+      {t:"“The schools improved in the last five years; they deserve another term.”", b:1, why:"This voter looks back at the government’s results before deciding."},
+      {t:"“Everyone in our religious community votes for this party.”", b:2, why:"This voter votes together with a group that shares their religion."},
+      {t:"“People in my town, workers like me, back this party.”", b:2, why:"This voter votes together with others from the same class and the same town."}
     ]},
-    {id:"e2u19-l7-x4", after:3, type:"number", q:"A parliament has seat shares of 60%, 25% and 15%. What is the effective number of parties? (Round to 2 decimal places.)", answer:2.25, tol:0.02, unit:"parties", why:"Squares of the decimals: 0.6² = 0.36, 0.25² = 0.0625, 0.15² = 0.0225. Total = 0.445. 1 ÷ 0.445 = **2.25** (to 2 decimal places).", wrongs:[
-      {v:3, tol:0.01, why:"3 is the number of parties. The effective number counts the big party more, so it is smaller."},
-      {v:0.445, tol:0.001, why:"0.445 is the sum of the squares. Divide 1 by it."},
-      {v:1.67, tol:0.02, why:"This is 1 ÷ 0.6, using only the largest party. Include all three squared shares."}
+    {id:"e2u19-l7-x4", after:3, type:"number", q:"A parliament has seat shares of 60%, 25% and 15%. What is the effective number of parties? (Round to 2 decimal places.)", answer:2.25, tol:0.02, unit:"parties", why:"Square each share as a decimal: 0.6² = 0.36, 0.25² = 0.0625 and 0.15² = 0.0225. Together that’s 0.445, and 1 ÷ 0.445 = **2.25** (to 2 decimal places).", wrongs:[
+      {v:3, tol:0.01, why:"3 is the actual number of parties. The effective number is smaller, because it gives the big party more weight."},
+      {v:0.445, tol:0.001, why:"You found the sum of the squares, 0.445. Now divide 1 by it."},
+      {v:1.67, tol:0.02, why:"You calculated 1 ÷ 0.6, so you only used the largest party. Include the squared shares of all three."}
     ], hint2:"Square each share as a decimal, add the squares, then divide 1 by the total."},
     {id:"e2u19-l7-x5", after:3, type:"mcq", q:"In an imaginary country, opposition parties are legal and win seats, but the same party has won every national election for 40 years. Which type of party system is this?", options:[
-      {t:"A dominant-party system", ok:true, why:"Right. Others compete, but one party keeps winning for decades."},
-      {t:"A one-party state", why:"In a one-party state, other parties are not allowed. Here they are legal and win seats."},
+      {t:"A dominant-party system", ok:true, why:"Other parties compete, but the same one has kept winning for decades."},
+      {t:"A one-party state", why:"In a one-party state, other parties aren’t allowed. Here they’re legal and win seats."},
       {t:"A two-party system", why:"In a two-party system, two parties take turns in power."},
-      {t:"A polarized multiparty system", why:"That needs several large parties that share or change power. Here one party always wins."}
+      {t:"A polarized multiparty system", why:"For that, several large parties would have to share power or take turns. Here one party always wins."}
     ]},
     {id:"e2u19-l7-x6", after:5, type:"explain", q:"Explain why the effective number of parties can be more useful than simply counting the parties in parliament. Use an example.", size:"2–4 sentences", model:"Simply counting gives every party the same weight, so a party with one seat counts as much as a party with half the seats. The effective number squares each party’s share, so big parties count much more. For example, a parliament with shares of 85%, 6%, 4%, 3% and 2% has five parties but an effective number of only about 1.4. That shows it works almost like a one-party-dominant system.", points:["Says a simple count treats tiny and large parties the same","Explains that the measure weights parties by size","Gives an example with numbers"]}
    ],
@@ -867,34 +867,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l8-x1", after:0, type:"sort", q:"Is each organization a **political party** or an **interest group**?", buckets:["Political party","Interest group"], items:[
-      {t:"Puts forward candidates for parliament under its own name", b:0, why:"Seeking office through elections makes it a party."},
+      {t:"Puts forward candidates for parliament under its own name", b:0, why:"It wants to win office through elections, and that makes it a party."},
       {t:"Forms a government after winning a majority of seats", b:0, why:"Only parties (or their members) win seats and form governments."},
-      {t:"A teachers’ union that asks the ministry for smaller classes", b:1, why:"It seeks influence without running candidates."},
-      {t:"A river-protection group that runs a media campaign", b:1, why:"A cause group using an outsider strategy."},
-      {t:"An association of cities asking for more road funding", b:1, why:"Governments can be interest groups too, when they lobby other levels."}
+      {t:"A teachers’ union that asks the ministry for smaller classes", b:1, why:"The union wants to influence the ministry, but it doesn’t run candidates."},
+      {t:"A river-protection group that runs a media campaign", b:1, why:"This is a cause group, and its media campaign is an outsider strategy."},
+      {t:"An association of cities asking for more road funding", b:1, why:"Even governments can be interest groups when they lobby another level of government."}
     ]},
-    {id:"e2u19-l8-x2", after:1, type:"number", q:"A rule raises the price of rice by 0.05 per kilogram. Each of 40,000,000 shoppers buys 60 kilograms a year. What does the rule cost **each shopper** per year?", answer:3, tol:0.001, unit:"a year", why:"0.05 × 60 = **3** a year per shopper. (In total, 3 × 40,000,000 = 120,000,000.) The cost per person is small, so few shoppers will organize against it.", wrongs:[
-      {v:120000000, tol:0, why:"That is the total cost to all shoppers. The question asks about each one."},
-      {v:0.05, tol:0.001, why:"That is the extra price per kilogram. Multiply by 60 kilograms."},
-      {v:30, tol:0.01, why:"This uses 0.5 instead of 0.05: a decimal slip. 0.05 × 60 = 3."}
+    {id:"e2u19-l8-x2", after:1, type:"number", q:"A rule raises the price of rice by 0.05 per kilogram. Each of 40,000,000 shoppers buys 60 kilograms a year. What does the rule cost **each shopper** per year?", answer:3, tol:0.001, unit:"a year", why:"0.05 × 60 = **3** a year for each shopper. (All shoppers together pay 3 × 40,000,000 = 120,000,000.) Each person loses very little, so few of them will organize against the rule.", wrongs:[
+      {v:120000000, tol:0, why:"You found the total cost for all shoppers. The question asks about each one."},
+      {v:0.05, tol:0.001, why:"0.05 is the extra price for one kilogram. Multiply it by 60 kilograms."},
+      {v:30, tol:0.01, why:"You used 0.5 instead of 0.05, so check the decimal point: 0.05 × 60 = 3."}
     ], hint2:"Multiply the extra price per kilogram by the kilograms each shopper buys."},
     {id:"e2u19-l8-x3", after:1, type:"mcq", q:"A farmers’ association offers members cheap insurance and a monthly market report. According to Olson, why does it do this?", options:[
-      {t:"These are selective incentives: benefits only members get. They help solve free riding.", ok:true, why:"Right. People join for the private benefits, and their fees also pay for lobbying."},
-      {t:"Because the law requires every association to sell insurance and market reports to its members", why:"There is no such general rule. Olson explains it as a way to attract members."},
-      {t:"To win seats in parliament", why:"Interest groups don’t run candidates."},
-      {t:"Because large groups never have free riders", why:"Olson argued the opposite: large groups have the biggest free-rider problems."}
+      {t:"These are selective incentives: benefits only members get. They help solve free riding.", ok:true, why:"Only members get these benefits, so people have a reason to join. Their fees then also pay for lobbying."},
+      {t:"Because the law requires every association to sell insurance and market reports to its members", why:"There’s no general rule like that. Olson explains it as a way to attract members."},
+      {t:"To win seats in parliament", why:"Interest groups don’t run candidates, so they can’t win seats."},
+      {t:"Because large groups never have free riders", why:"Olson argued the opposite. In his view, large groups have the biggest problems with free riders."}
     ]},
     {id:"e2u19-l8-x4", after:2, type:"match", q:"Match each term with its example.", pairs:[
-      ["Insider strategy","A business association sends data to an official consultation","Working through direct channels to officials."],
-      ["Outsider strategy","An environmental group organizes a public petition","Trying to change public opinion to create pressure."],
-      ["Revolving door","A former minister becomes a lobbyist for the industry she regulated","Moving between government and lobbying jobs."],
-      ["Regulatory capture","A safety agency starts making rules that mainly suit the companies it inspects","The regulator serves the regulated industry."]
+      ["Insider strategy","A business association sends data to an official consultation","The association uses a direct channel to officials."],
+      ["Outsider strategy","An environmental group organizes a public petition","The group tries to change public opinion, so that decision makers feel the pressure."],
+      ["Revolving door","A former minister becomes a lobbyist for the industry she regulated","The former minister has moved from a government job to a lobbying job."],
+      ["Regulatory capture","A safety agency starts making rules that mainly suit the companies it inspects","The agency should control these companies, but now it mostly helps them."]
     ]},
     {id:"e2u19-l8-x5", after:3, type:"mcq", q:"In an imaginary country, the government meets one national employers’ federation and one national union federation every two years. Together they agree on wage guidelines and pension changes. Which model does this describe?", options:[
-      {t:"Corporatism", ok:true, why:"Right. A few peak organizations negotiate policy with the government."},
-      {t:"Pluralism", why:"Pluralism pictures many groups competing from outside, not a few partners at a table."},
-      {t:"Regulatory capture", why:"Capture means a regulator serving an industry. Here, employers and workers bargain together."},
-      {t:"A dominant-party system", why:"That is a type of party system, not a way of including interest groups."}
+      {t:"Corporatism", ok:true, why:"A few large organizations sit down with the government and negotiate policy."},
+      {t:"Pluralism", why:"In pluralism, many groups compete from outside. Here only a few partners sit at the table."},
+      {t:"Regulatory capture", why:"In regulatory capture, a regulator serves an industry. Here employers and workers bargain together."},
+      {t:"A dominant-party system", why:"That’s a type of party system. It isn’t a way to include interest groups."}
     ]},
     {id:"e2u19-l8-x6", after:5, type:"explain", q:"Explain Schattschneider’s criticism of pluralism, and connect it to Olson’s argument.", size:"2–4 sentences", model:"Pluralists such as Dahl argued that many groups compete and none dominates. Schattschneider replied that the “heavenly chorus” of groups “sings with a strong upper-class accent”: groups with money, education and contacts are heard more. Olson’s logic supports this, because small groups with a lot at stake organize more easily than large groups with scattered interests, such as consumers or the poor.", points:["States the pluralist claim (many competing groups)","Explains Schattschneider’s point about unequal voices","Links it to Olson’s small-group advantage or free riding"]}
    ],
@@ -973,39 +973,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l9-x1", after:0, type:"sort", q:"Is each activity done mainly **through official channels** or **outside official channels**?", buckets:["Through official channels","Outside official channels"], items:[
-      {t:"Voting in a local election", b:0, why:"Voting is the main official channel."},
-      {t:"Answering a ministry’s public consultation", b:0, why:"Consultations are an official process."},
-      {t:"Serving in a citizens’ assembly set up by parliament", b:0, why:"It is an official body, though its members are ordinary people."},
-      {t:"Refusing to buy a company’s products", b:1, why:"A boycott acts on companies and public opinion, outside official channels."},
-      {t:"Joining a street demonstration", b:1, why:"Demonstrations are outside the formal decision process."},
-      {t:"Signing an online petition run by a private group", b:1, why:"Unless it is part of an official petition system, it works through public pressure."}
+      {t:"Voting in a local election", b:0, why:"Voting is the most important official channel."},
+      {t:"Answering a ministry’s public consultation", b:0, why:"The ministry organizes the consultation, so it’s an official process."},
+      {t:"Serving in a citizens’ assembly set up by parliament", b:0, why:"Parliament set up the assembly, so it’s an official body, even though its members are ordinary people."},
+      {t:"Refusing to buy a company’s products", b:1, why:"This is a boycott. It puts pressure on companies and public opinion, not through an official channel."},
+      {t:"Joining a street demonstration", b:1, why:"Demonstrations aren’t part of the formal process of making decisions."},
+      {t:"Signing an online petition run by a private group", b:1, why:"A private group runs this petition, so it works through public pressure. Some petitions are part of an official system, but this one isn’t."}
     ]},
     {id:"e2u19-l9-x2", after:1, type:"match", q:"Match each part of Tilly’s description with its example.", pairs:[
-      ["Sustained campaign","A group makes demands to the government every year for a decade","Movements last over time, beyond one event."],
-      ["Repertoire of contention","Marches, petitions and sit-ins that people already know how to organize","The familiar methods available in a time and place."],
-      ["Unity","Participants wear the same color and use the same slogan","WUNC includes showing that the group is united."],
-      ["Numbers","Organizers count 40,000 people at a rally","Size shows public support."]
+      ["Sustained campaign","A group makes demands to the government every year for a decade","A movement lasts for a long time. It’s more than a single event."],
+      ["Repertoire of contention","Marches, petitions and sit-ins that people already know how to organize","These are the methods that people in a certain time and place already know."],
+      ["Unity","Participants wear the same color and use the same slogan","The U in WUNC stands for unity, so participants show that they belong together."],
+      ["Numbers","Organizers count 40,000 people at a rally","A large crowd shows how many people support the movement."]
     ]},
     {id:"e2u19-l9-x3", after:2, type:"mcq", q:"For decades, workers in an industry had low pay but no movement formed. Then a new union gained funding, trained organizers and built a national network, and a movement grew. Which explanation fits best?", options:[
-      {t:"Resource mobilization", ok:true, why:"Right. The grievance was old; what changed was money, skills and networks."},
-      {t:"Relative deprivation", why:"The low pay was there all along. The change was in resources, not in feelings of deprivation."},
-      {t:"New social movements", why:"This movement is about pay, a classic economic issue, and its rise followed new resources."},
+      {t:"Resource mobilization", ok:true, why:"The workers had been unhappy for a long time. What changed was that they now had money, skills and a network."},
+      {t:"Relative deprivation", why:"The low pay had been there all along. The union’s resources changed, not how deprived the workers felt."},
+      {t:"New social movements", why:"This movement is about pay, a classic economic issue, and it grew because of new resources."},
       {t:"Duverger’s law", why:"Duverger’s law is about electoral systems and parties."}
     ]},
     {id:"e2u19-l9-x4", after:3, type:"mcq", q:"Which statement about Chenoweth and Stephan’s research is accurate?", options:[
-      {t:"From 1900 to 2006, large nonviolent campaigns succeeded more than twice as often as violent ones.", ok:true, why:"Right. This is their main finding, and other researchers still debate how to interpret it."},
-      {t:"They proved that every nonviolent protest succeeds, whatever the country or the government it faces.", why:"Many nonviolent campaigns failed. The finding is about relative rates."},
+      {t:"From 1900 to 2006, large nonviolent campaigns succeeded more than twice as often as violent ones.", ok:true, why:"This is their main finding. Other researchers still debate how to interpret it."},
+      {t:"They proved that every nonviolent protest succeeds, whatever the country or the government it faces.", why:"Many nonviolent campaigns failed. The finding compares how often the two kinds succeeded."},
       {t:"They studied only protests in one country.", why:"They studied campaigns in many countries."},
-      {t:"They found that success rates kept rising after 2010.", why:"Chenoweth later reported that success became less common in the 2010s."}
+      {t:"They found that success rates kept rising after 2010.", why:"Chenoweth later reported that campaigns succeeded less often in the 2010s."}
     ]},
     {id:"e2u19-l9-x5", after:4, type:"spot", q:"Tap the claims in this short article that go **beyond the evidence** in this lesson.", ask:"goes beyond the evidence", parts:[
-      {t:"Party membership has fallen in many countries.", flag:false, why:"Studies support this (Lesson 7)."},
+      {t:"Party membership has fallen in many countries.", flag:false, why:"Studies support this claim, as you saw in Lesson 7."},
       " ",
-      {t:"So nobody cares about politics anymore.", flag:true, why:"Research suggests participation has changed form, toward petitions, causes and online action. Falling membership doesn’t prove that people don’t care."},
+      {t:"So nobody cares about politics anymore.", flag:true, why:"People may have moved to other forms of participation, such as petitions, causes and online action. Falling membership doesn’t prove that they don’t care."},
       " ",
-      {t:"Ireland’s Citizens’ Assembly met from 2016 to 2018.", flag:false, why:"This is a checkable fact given in the lesson."},
+      {t:"Ireland’s Citizens’ Assembly met from 2016 to 2018.", flag:false, why:"The lesson gives this fact, and you can check it."},
       " ",
-      {t:"Online petitions always force governments to change their minds.", flag:true, why:"Many petitions have no effect. Online tools lower the cost of joining, but outcomes vary."}
+      {t:"Online petitions always force governments to change their minds.", flag:true, why:"Many petitions have no effect. Online tools make it easier to join, but the results vary."}
     ]},
     {id:"e2u19-l9-x6", after:5, type:"explain", q:"Explain how a social movement differs from an interest group and from a political party.", size:"2–4 sentences", model:"A party puts forward candidates and tries to win office. An interest group tries to influence decisions without running candidates, often through insider lobbying. A social movement also doesn’t run for office. It is a long campaign by many people. It relies mainly on numbers, public action and shows of commitment, such as marches and petitions. Movements sometimes create interest groups or parties later.", points:["Says parties seek office through elections","Says interest groups influence decisions, often through lobbying","Says movements are sustained campaigns relying on numbers and public action"]}
    ],
@@ -1093,38 +1093,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l10-x1", after:1, type:"mcq", q:"A TV channel asks viewers to vote by text message on a policy, and 80,000 people reply. Why is this a poor measure of public opinion?", options:[
-      {t:"The people who reply chose themselves, so they may differ a lot from the population.", ok:true, why:"Right. A self-selected sample shows what keen viewers think, not the whole population."},
-      {t:"80,000 is too small a sample.", why:"80,000 is very large. The problem is how the people were selected, not how many."},
-      {t:"Text messages are always counted wrongly, so the channel can’t know how many people replied.", why:"The counting may be accurate. The problem is who replies."},
-      {t:"Polls can only be done in person.", why:"Phone and online polls can be good if the sample is well chosen."}
+      {t:"The people who reply chose themselves, so they may differ a lot from the population.", ok:true, why:"This is a self-selected sample. It shows what keen viewers think, not what the whole population thinks."},
+      {t:"80,000 is too small a sample.", why:"80,000 is a very large sample. The problem is how these people were selected, not how many there are."},
+      {t:"Text messages are always counted wrongly, so the channel can’t know how many people replied.", why:"The channel may count the messages correctly. The problem is who sends them."},
+      {t:"Polls can only be done in person.", why:"Polls by phone or online can be good if the sample is well chosen."}
     ]},
-    {id:"e2u19-l10-x2", after:2, type:"number", q:"Use the rule of thumb (100 ÷ √sample size). What is the approximate margin of error, in percentage points, for a random sample of **2,500** people?", answer:2, tol:0.1, unit:"points", why:"√2,500 = 50. 100 ÷ 50 = **2** points. So a party on 40% is probably between about 38% and 42%.", wrongs:[
-      {v:4, tol:0.1, why:"That is the margin for a sample of about 625 (√625 = 25). For 2,500: √2,500 = 50, and 100 ÷ 50 = 2."},
-      {v:0.04, tol:0.005, why:"This is 100 ÷ 2,500, without the square root. Take the square root first: √2,500 = 50."},
-      {v:50, tol:0.1, why:"50 is √2,500. Divide 100 by it."}
+    {id:"e2u19-l10-x2", after:2, type:"number", q:"Use the rule of thumb (100 ÷ √sample size). What is the approximate margin of error, in percentage points, for a random sample of **2,500** people?", answer:2, tol:0.1, unit:"points", why:"√2,500 = 50, and 100 ÷ 50 = **2** points. So a party on 40% is probably between about 38% and 42%.", wrongs:[
+      {v:4, tol:0.1, why:"4 points would be the margin for about 625 people (√625 = 25). Here √2,500 = 50, and 100 ÷ 50 = 2."},
+      {v:0.04, tol:0.005, why:"You calculated 100 ÷ 2,500. Take the square root of the sample size first: √2,500 = 50."},
+      {v:50, tol:0.1, why:"You found √2,500 = 50. Now divide 100 by it."}
     ], hint2:"Find the square root of 2,500, then divide 100 by it."},
     {id:"e2u19-l10-x3", after:2, type:"mcq", q:"A poll of 1,000 people shows Candidate X on 48% and Candidate Y on 46%. What is the best summary?", options:[
-      {t:"The race is close: the 2-point gap is smaller than the margin of error.", ok:true, why:"Right. With about ±3 points on each, and more on the gap, the poll can’t say who is ahead."},
-      {t:"X is clearly ahead.", why:"A 2-point lead is well inside the margin of error."},
-      {t:"Y will win, because polls always overestimate the leader.", why:"There is no such rule. Polls can miss in either direction."},
-      {t:"The poll is useless.", why:"It tells us the race is close, which is useful."}
+      {t:"The race is close: the 2-point gap is smaller than the margin of error.", ok:true, why:"Each result has a margin of about ±3 points, and the margin for the gap is even larger. So the poll can’t say who is ahead."},
+      {t:"X is clearly ahead.", why:"A lead of 2 points is well inside the margin of error."},
+      {t:"Y will win, because polls always overestimate the leader.", why:"There’s no rule like that. Polls can be wrong in either direction."},
+      {t:"The poll is useless.", why:"The poll does tell us that the race is close, and that’s useful."}
     ]},
-    {id:"e2u19-l10-x4", after:3, type:"number", q:"In a country, 30% of adults have a university degree. In a poll, 45% of respondents do. What weight should each respondent **with** a degree get? (Round to 2 decimal places.)", answer:0.67, tol:0.01, unit:"", why:"Weight = population share ÷ sample share = 30 ÷ 45 = **0.67**. Graduates are over-represented, so each one counts a bit less than 1.", wrongs:[
-      {v:1.5, tol:0.01, why:"This is 45 ÷ 30, upside down. Divide the population share by the sample share: 30 ÷ 45."},
-      {v:15, tol:0.1, why:"15 is the difference in percentage points. Weights are ratios: divide, don’t subtract."},
-      {v:1.27, tol:0.01, why:"1.27 is the weight for people **without** a degree (70 ÷ 55). The question asks about graduates."}
+    {id:"e2u19-l10-x4", after:3, type:"number", q:"In a country, 30% of adults have a university degree. In a poll, 45% of respondents do. What weight should each respondent **with** a degree get? (Round to 2 decimal places.)", answer:0.67, tol:0.01, unit:"", why:"Divide the population share by the sample share: 30 ÷ 45 = **0.67**. The poll has too many graduates, so each of them counts a bit less than 1.", wrongs:[
+      {v:1.5, tol:0.01, why:"You calculated 45 ÷ 30, which is upside down. Divide the population share by the sample share: 30 ÷ 45."},
+      {v:15, tol:0.1, why:"You subtracted and got 15 percentage points. A weight is a ratio, so divide."},
+      {v:1.27, tol:0.01, why:"1.27 is the weight for people **without** a degree (70 ÷ 55). The question asks about people with one."}
     ], hint2:"Population share ÷ sample share."},
     {id:"e2u19-l10-x5", after:4, type:"spot", q:"Tap the parts of this poll report that are **warning signs**.", ask:"a warning sign", parts:[
       "Poll: ",
-      {t:"1,200 adults were interviewed by phone, using random numbers,", flag:false, why:"A random method and a clear sample size are good signs."},
+      {t:"1,200 adults were interviewed by phone, using random numbers,", flag:false, why:"It’s a good sign that the pollsters used a random method and tell us the size of the sample."},
       " ",
-      {t:"between 3 and 5 March.", flag:false, why:"Dates are good to report: they show when the snapshot was taken."},
+      {t:"between 3 and 5 March.", flag:false, why:"It’s good to report the dates, because opinions can change. Readers can see when the poll was done."},
       " ",
-      {t:"The poll was paid for by a group campaigning for the policy, which did not publish the question.", flag:true, why:"A sponsor with a stake, plus a hidden question, means the wording might have been leading."},
+      {t:"The poll was paid for by a group campaigning for the policy, which did not publish the question.", flag:true, why:"The group has a stake in the result, and it’s hiding the question. The wording might have been leading."},
       " ",
-      {t:"Among the 90 respondents aged 18–24, support was 71%.", flag:true, why:"A subgroup of 90 has a margin of error of about ±10 points, so this figure is very uncertain."},
+      {t:"Among the 90 respondents aged 18–24, support was 71%.", flag:true, why:"With only 90 people, the margin of error is about ±10 points, so this figure is very uncertain."},
       " ",
-      {t:"Results were weighted by age, sex and region.", flag:false, why:"Weighting to known population facts is normal good practice."}
+      {t:"Results were weighted by age, sex and region.", flag:false, why:"It’s normal and good to weight results so that they match known facts about the population."}
     ]},
     {id:"e2u19-l10-x6", after:5, type:"explain", q:"Explain why the 1936 Literary Digest poll was wrong, even though it had more than two million replies.", size:"2–3 sentences", model:"The magazine’s sample came mainly from lists of car owners, telephone users and its own readers, and only some of them mailed back a ballot. These people were not a fair mix of all voters, so the huge sample was biased. A smaller sample chosen to resemble the population, like Gallup’s, gave a better answer, because who is in a sample matters more than how many.", points:["Says the sample came from unrepresentative lists or self-selected replies","Says size can’t fix a biased sample","Contrasts with a smaller, representative sample"]}
    ],
@@ -1204,35 +1204,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l11-x1", after:0, type:"mcq", q:"Ana rarely reads the news, but her cousin follows politics closely and often explains issues to her. In the two-step flow model, what is the cousin?", options:[
-      {t:"An opinion leader", ok:true, why:"Right. Ideas flow from the media to opinion leaders, and from them to others."},
+      {t:"An opinion leader", ok:true, why:"Ideas go from the media to opinion leaders like the cousin, and from them to other people."},
       {t:"A lobbyist", why:"A lobbyist tries to influence officials, not family members."},
       {t:"A gatekeeper of a newsroom", why:"Gatekeepers decide what a news outlet publishes."},
-      {t:"An echo chamber", why:"An echo chamber is an environment where people hear only views like their own, not a person."}
+      {t:"An echo chamber", why:"An echo chamber isn’t a person. It’s an environment where people only hear views like their own."}
     ]},
     {id:"e2u19-l11-x2", after:1, type:"match", q:"Match each effect with its example.", pairs:[
-      ["Agenda-setting","After weeks of news about housing, more people name housing as the top problem","Media coverage makes an issue seem more important."],
-      ["Priming","Voters judge the government mainly by its housing record, the issue in the news","The issue in the news becomes the standard for judging leaders."],
-      ["Equivalence framing","“90% employment” versus “10% unemployment” leads to different reactions","The same fact in logically equal wording."],
-      ["Emphasis framing","A story about a dam stresses either clean energy or flooded villages","Different true considerations are highlighted."]
+      ["Agenda-setting","After weeks of news about housing, more people name housing as the top problem","People think an issue is more important when the media report on it a lot."],
+      ["Priming","Voters judge the government mainly by its housing record, the issue in the news","Voters use the issue in the news as their standard for judging leaders."],
+      ["Equivalence framing","“90% employment” versus “10% unemployment” leads to different reactions","The two phrases are logically equal and give the same fact in different words."],
+      ["Emphasis framing","A story about a dam stresses either clean energy or flooded villages","Both sides of the story are true, but each version highlights a different one."]
     ]},
     {id:"e2u19-l11-x3", after:2, type:"sort", q:"Is each headline an **equivalence** frame or an **emphasis** frame of its pair?", buckets:["Equivalence frame","Emphasis frame"], items:[
-      {t:"“Treatment has a 95% survival rate” versus “Treatment has a 5% death rate”", b:0, why:"The same number described in two logically equal ways."},
-      {t:"“Half the budget is spent” versus “Half the budget is left”", b:0, why:"Logically equal descriptions of one fact."},
-      {t:"“New road cuts travel time” versus “New road cuts through forest”", b:1, why:"Two different true considerations about one road."},
-      {t:"“Tax change helps small firms” versus “Tax change reduces school funding”", b:1, why:"Each highlights a different effect."},
-      {t:"“Festival brings visitors” versus “Festival brings noise”", b:1, why:"Different considerations, not the same fact reworded."}
+      {t:"“Treatment has a 95% survival rate” versus “Treatment has a 5% death rate”", b:0, why:"Both headlines give the same number in two logically equal ways."},
+      {t:"“Half the budget is spent” versus “Half the budget is left”", b:0, why:"The two headlines are logically equal, because if half is spent, half is left."},
+      {t:"“New road cuts travel time” versus “New road cuts through forest”", b:1, why:"The headlines mention two different facts about the same road, and both are true."},
+      {t:"“Tax change helps small firms” versus “Tax change reduces school funding”", b:1, why:"Each headline highlights a different effect of the tax change."},
+      {t:"“Festival brings visitors” versus “Festival brings noise”", b:1, why:"Visitors and noise are different things. The second headline doesn’t say the same fact in other words."}
     ]},
     {id:"e2u19-l11-x4", after:3, type:"mcq", q:"What did large 2020 experiments with Facebook and Instagram users in the United States (published in 2023) find?", options:[
-      {t:"Changing people’s feeds for three months changed what they saw but did not measurably change their political attitudes in that period.", ok:true, why:"Right. This is one reason researchers describe the evidence on algorithms and polarization as mixed."},
-      {t:"Algorithms made all users much more extreme within a week.", why:"The studies did not find this."},
-      {t:"Social media has no effect on what people see.", why:"Changing feeds did change what people saw."},
-      {t:"Nobody uses social media for news.", why:"Many people do. The studies looked at effects on attitudes."}
+      {t:"Changing people’s feeds for three months changed what they saw but did not measurably change their political attitudes in that period.", ok:true, why:"This is one reason why researchers say that the evidence on algorithms and polarization is mixed."},
+      {t:"Algorithms made all users much more extreme within a week.", why:"The studies didn’t find this."},
+      {t:"Social media has no effect on what people see.", why:"When the researchers changed the feeds, people did see different things."},
+      {t:"Nobody uses social media for news.", why:"Many people do use social media for news. The studies looked at how it affects attitudes."}
     ]},
     {id:"e2u19-l11-x5", after:3, type:"mcq", q:"Supporters of two rival parties watch the same TV debate coverage. Each group says it was biased against their party. Which idea explains this?", options:[
-      {t:"The hostile media effect", ok:true, why:"Right. Vallone, Ross and Lepper (1985) found that strong supporters of each side see the same coverage as unfair to them."},
-      {t:"Agenda-setting", why:"Agenda-setting is about which issues seem important."},
-      {t:"The two-step flow", why:"That is about ideas passing through opinion leaders."},
-      {t:"Equivalence framing", why:"Equivalence framing means saying the same fact in two ways. It doesn’t explain how supporters judge coverage."}
+      {t:"The hostile media effect", ok:true, why:"Vallone, Ross and Lepper (1985) found that strong supporters of each side think the same coverage is unfair to them."},
+      {t:"Agenda-setting", why:"Agenda-setting is about which issues seem important to people."},
+      {t:"The two-step flow", why:"In the two-step flow, ideas reach people through opinion leaders."},
+      {t:"Equivalence framing", why:"With equivalence framing, you say the same fact in two ways. It doesn’t explain how supporters judge the coverage."}
     ]},
     {id:"e2u19-l11-x6", after:5, type:"explain", q:"How is agenda-setting different from framing? Give one example of each.", size:"2–4 sentences", model:"Agenda-setting is about which issues people think are important: if news covers water shortages for weeks, more people name water as a top problem. Framing is about how an issue is described: the same factory closure can be framed as hardship for families or as old industry giving way to new. Agenda-setting affects what people think about; framing affects how they think about it.", points:["Defines agenda-setting as making issues seem important","Defines framing as how an issue is described or which aspects are highlighted","Gives an example of each"]}
    ],
@@ -1321,34 +1321,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u19-l12-x1", after:0, type:"sort", q:"Which kind of polarization does each finding show?", buckets:["Ideological","Affective","Sorting"], items:[
-      {t:"More voters place themselves at 0 or 10 on a 0–10 left–right scale", b:0, why:"Opinions moving to the ends is ideological polarization."},
-      {t:"Fewer people support middle positions on immigration policy", b:0, why:"Issue opinions moving apart."},
-      {t:"People rate the other party much more coldly than ten years ago", b:1, why:"Feelings toward the other side: affective."},
-      {t:"More people say they would not want a supporter of the other party as a neighbor", b:1, why:"Social distance is a measure of affective polarization."},
-      {t:"Religious voters now mostly back one party and non-religious voters the other", b:2, why:"Party support lining up with a social group is sorting."}
+      {t:"More voters place themselves at 0 or 10 on a 0–10 left–right scale", b:0, why:"People’s opinions are moving to the two ends of the scale, so this is ideological polarization."},
+      {t:"Fewer people support middle positions on immigration policy", b:0, why:"People’s opinions on an issue are moving apart, so this is ideological polarization."},
+      {t:"People rate the other party much more coldly than ten years ago", b:1, why:"This is about how people feel toward the other side, so it’s affective polarization."},
+      {t:"More people say they would not want a supporter of the other party as a neighbor", b:1, why:"When people want to keep their distance from the other side, that’s a sign of affective polarization."},
+      {t:"Religious voters now mostly back one party and non-religious voters the other", b:2, why:"When each party’s supporters come from a different social group, researchers call it sorting."}
     ]},
-    {id:"e2u19-l12-x2", after:1, type:"number", q:"Supporters rate their own party at 72 and other parties at 27 on a 0–100 thermometer. What is the affective gap, in points?", answer:45, tol:0, unit:"points", why:"Gap = own-party rating − other-party rating = 72 − 27 = **45** points.", wrongs:[
-      {v:99, tol:0, why:"This adds the two ratings. The gap is the difference: 72 − 27."},
-      {v:72, tol:0, why:"72 is the own-party rating only. Subtract the other-party rating."},
-      {v:35, tol:0, why:"Check the subtraction: 72 − 27 = 45."}
+    {id:"e2u19-l12-x2", after:1, type:"number", q:"Supporters rate their own party at 72 and other parties at 27 on a 0–100 thermometer. What is the affective gap, in points?", answer:45, tol:0, unit:"points", why:"Subtract the rating for other parties from the rating for their own party: 72 − 27 = **45** points.", wrongs:[
+      {v:99, tol:0, why:"You added the two ratings. The gap is the difference: 72 − 27."},
+      {v:72, tol:0, why:"72 is only the rating for their own party. Subtract the rating for other parties."},
+      {v:35, tol:0, why:"Check your subtraction: 72 − 27 = 45."}
     ], hint2:"Subtract the other-party rating from the own-party rating."},
     {id:"e2u19-l12-x3", after:1, type:"mcq", q:"What did Boxell, Gentzkow and Shapiro (2024) find about affective polarization in twelve OECD countries?", options:[
-      {t:"It rose most in the United States, rose less in five countries, and fell in six.", ok:true, why:"Right. Trends differed a lot between countries."},
-      {t:"It rose by the same amount in every country.", why:"The trends were very different."},
-      {t:"It fell in the United States.", why:"The United States had the largest rise."},
-      {t:"They couldn’t measure it.", why:"They used feeling-thermometer and similar survey questions."}
+      {t:"It rose most in the United States, rose less in five countries, and fell in six.", ok:true, why:"The trends were very different from country to country."},
+      {t:"It rose by the same amount in every country.", why:"The trends were very different from country to country, so it wasn’t the same amount."},
+      {t:"It fell in the United States.", why:"The United States had the largest rise of all."},
+      {t:"They couldn’t measure it.", why:"They could measure it, with feeling thermometers and similar survey questions."}
     ]},
     {id:"e2u19-l12-x4", after:3, type:"match", q:"Match each explanation of polarization with its example.", pairs:[
-      ["Elite cues","Party leaders take sharper positions, and their supporters follow","Voters follow signals from politicians."],
-      ["Sorting and identity","Religion, region and party now line up, so party becomes a strong identity","Mason’s argument about aligned identities."],
-      ["Media","People increasingly choose outlets that share their views","Partisan media make it easier to hear one side; evidence on effects is mixed."],
-      ["Institutions","A two-party, winner-take-all system turns politics into “us against them”","Electoral rules may shape how competition feels. This is debated."]
+      ["Elite cues","Party leaders take sharper positions, and their supporters follow","Voters often follow the signals that politicians give them."],
+      ["Sorting and identity","Religion, region and party now line up, so party becomes a strong identity","This is Mason’s argument. When several identities line up with a party, the party becomes a strong identity too."],
+      ["Media","People increasingly choose outlets that share their views","Partisan media make it easier to hear only one side. The evidence on their effects is mixed."],
+      ["Institutions","A two-party, winner-take-all system turns politics into “us against them”","Electoral rules may change how competition feels to people. Researchers debate this."]
     ]},
     {id:"e2u19-l12-x5", after:3, type:"mcq", q:"Imagine a study finds that people think 40% of the other party’s supporters hold an extreme view, when the true figure is 15%. Why does this matter?", options:[
-      {t:"Believing the other side is extreme can reduce trust and compromise, which can deepen division.", ok:true, why:"Right. Misperceptions can feed affective polarization. Correcting them sometimes reduces dislike."},
-      {t:"It proves the other party is extreme.", why:"The true figure is 15%. The belief is an overestimate."},
-      {t:"It shows that surveys can’t measure opinions.", why:"The study used surveys to measure both the real and the perceived figures."},
-      {t:"It doesn’t matter, because only people’s real views, not their beliefs about others, affect behavior.", why:"Perceptions affect how people treat others, even when they are wrong."}
+      {t:"Believing the other side is extreme can reduce trust and compromise, which can deepen division.", ok:true, why:"Wrong beliefs like this can feed affective polarization. When people learn the true figure, they sometimes dislike the other side less."},
+      {t:"It proves the other party is extreme.", why:"The true figure is only 15%, so people overestimate how many hold this view."},
+      {t:"It shows that surveys can’t measure opinions.", why:"The study did measure opinions with surveys, both the real figure and what people believed."},
+      {t:"It doesn’t matter, because only people’s real views, not their beliefs about others, affect behavior.", why:"What people believe about others affects how they treat them, even when the belief is wrong."}
     ]},
     {id:"e2u19-l12-x6", after:4, type:"explain", q:"Explain how an idea from the lessons on electoral systems can connect to polarization.", size:"2–4 sentences", model:"Under first past the post, Duverger’s law suggests that two large parties tend to dominate, because small parties win few seats and voters avoid wasting votes. With only two serious sides, politics can become “us against them”, which some researchers link to stronger affective polarization. In multiparty systems with coalitions, today’s rival may be tomorrow’s partner. This link is debated, and other causes matter too.", points:["Names an electoral-system idea (FPTP, Duverger’s law, coalitions)","Explains how it could affect polarization","Notes that the link is debated or that other causes matter"]}
    ],
@@ -1362,76 +1362,76 @@ ICA.addUnit({
   checkpoint:["e2u19-q02","e2u19-q09","e2u19-q15","e2u19-q20","e2u19-q27","e2u19-q34","e2u19-q39","e2u19-q45","e2u19-q51","e2u19-q57","e2u19-q63","e2u19-q69"],
   cpBank:[
     {id:"e2u19-cp01", lesson:"e2u19-l1", level:1, q:"Imagine that in Westvale, voting day is calm, but a week earlier the only opposition newspaper was shut down. Which condition of a free and fair election is most clearly harmed?", options:[
-      {t:"A secret ballot for every voter on voting day", why:"Nothing suggests voters’ choices could be seen. The problem happened before voting day."},
-      {t:"Free information during the campaign", ok:true, why:"Right. Closing the opposition newspaper limits what voters can learn before they choose."},
-      {t:"An honest and open count", why:"The case says nothing about the count, which happens after voting."},
+      {t:"A secret ballot for every voter on voting day", why:"Nothing suggests that anyone could see how people voted. The problem happened before voting day."},
+      {t:"Free information during the campaign", ok:true, why:"Without the opposition newspaper, voters can’t learn as much before they choose."},
+      {t:"An honest and open count", why:"The count happens after voting, and the question doesn’t mention it."},
       {t:"Universal suffrage for adults", why:"Nobody lost the right to vote here."}
     ]},
     {id:"e2u19-cp02", lesson:"e2u19-l2", level:1, q:"A country’s 1920 law lets all adults vote, but local officials make some groups pass a hard reading test until 1960. When could those groups really use the vote?", options:[
-      {t:"From 1920, because that is when the law changed", why:"The law gave the vote on paper, but the test kept people out in practice."},
-      {t:"Only from about 1960, when the test ended", ok:true, why:"Right. Lesson 2 shows that a law and real access can be decades apart."},
-      {t:"Never, because tests are always legal", why:"Such tests were banned in many places, for example by the US Voting Rights Act of 1965."},
-      {t:"Before 1920, when there were no tests", why:"Before 1920 the law itself excluded them."}
+      {t:"From 1920, because that is when the law changed", why:"The law gave these groups the vote on paper, but in practice the test kept them out."},
+      {t:"Only from about 1960, when the test ended", ok:true, why:"As you saw in Lesson 2, decades can pass between a law and real access to the vote."},
+      {t:"Never, because tests are always legal", why:"Tests like this were banned in many places, for example by the US Voting Rights Act of 1965."},
+      {t:"Before 1920, when there were no tests", why:"Before 1920, the law itself excluded these groups."}
     ]},
     {id:"e2u19-cp03", lesson:"e2u19-l3", level:2, q:"In a 100-seat MMP parliament, Party Q wins 30% of the party votes and 10 district seats. In a parallel system with 50 list seats, the same votes would give it how many seats in total?", options:[
-      {t:"25 (10 district + 15 list)", ok:true, why:"Right. Parallel: 30% of the 50 list seats = 15, added to its 10 district seats. Under MMP it would get 30 in total."},
-      {t:"30 seats, the same as under MMP", why:"That is the MMP result. Parallel list seats don’t top up the district seats."},
-      {t:"40 seats (10 + 30)", why:"This adds a full 30% of 100 seats to the district seats, which neither system does."},
+      {t:"25 (10 district + 15 list)", ok:true, why:"In the parallel system, the party gets 30% of the 50 list seats. That’s 15, plus its 10 district seats. Under MMP, it would have 30 seats in total."},
+      {t:"30 seats, the same as under MMP", why:"That’s the result under MMP. In a parallel system, the list seats don’t correct the district seats."},
+      {t:"40 seats (10 + 30)", why:"You added 30% of all 100 seats to the district seats. Neither system does that."},
       {t:"10 seats, because only district seats count in a parallel system", why:"List seats count in both systems."}
     ]},
     {id:"e2u19-cp04", lesson:"e2u19-l4", level:2, q:"A 4-seat district uses D’Hondt. Votes: P 52,000, Q 26,000, R 22,000. Which result is correct?", options:[
-      {t:"P 3, Q 1, R 0", why:"P’s third result is 52,000 ÷ 3 ≈ 17,333, smaller than R’s 22,000."},
-      {t:"P 2, Q 1, R 1", ok:true, why:"Right. In order: 52,000 (P), 26,000 (P ÷ 2 and Q tie at 26,000, both win), then 22,000 (R). Next would be 17,333 (P), too late."},
-      {t:"P 2, Q 2, R 0", why:"Q’s second result is 13,000, smaller than R’s 22,000."},
-      {t:"P 1, Q 1, R 2", why:"R’s second result is only 11,000."}
+      {t:"P 3, Q 1, R 0", why:"P’s third result is 52,000 ÷ 3 ≈ 17,333, and R’s 22,000 is bigger."},
+      {t:"P 2, Q 1, R 1", ok:true, why:"The biggest result is 52,000 (P). Then come 26,000 (P ÷ 2) and 26,000 (Q), which both win a seat, and 22,000 (R) gets the last one. P’s 17,333 comes too late."},
+      {t:"P 2, Q 2, R 0", why:"Q’s second result is 13,000, and R’s 22,000 is bigger."},
+      {t:"P 1, Q 1, R 2", why:"R’s second result is only 11,000, so it doesn’t win a second seat."}
     ]},
     {id:"e2u19-cp05", lesson:"e2u19-l5", level:2, q:"Ten districts have equal numbers of voters. A map gives Party M 80% of the votes in three districts and 40% in the seven others. M wins 3 of 10 seats with 52% of the votes overall. What has the map done?", options:[
-      {t:"Created malapportionment", why:"Malapportionment is about unequal numbers of voters. The case is about how M’s voters are spread."},
-      {t:"Packed and cracked M’s voters", ok:true, why:"Right. M’s votes are wasted in three packed districts and spread thinly across the rest."},
-      {t:"Applied a legal threshold", why:"Thresholds belong to PR systems and keep small parties out."},
-      {t:"Produced a fair, proportional result", why:"52% of the votes winning 30% of the seats is far from proportional."}
+      {t:"Created malapportionment", why:"Malapportionment means that districts have unequal numbers of voters. Here the numbers are equal, and the problem is how M’s voters are spread."},
+      {t:"Packed and cracked M’s voters", ok:true, why:"M wastes many votes in the three packed districts, and its other voters are spread thinly over the rest."},
+      {t:"Applied a legal threshold", why:"PR systems use thresholds to keep small parties out. The question doesn’t mention one."},
+      {t:"Produced a fair, proportional result", why:"M won 52% of the votes but only 30% of the seats, so the result is far from proportional."}
     ]},
     {id:"e2u19-cp06", lesson:"e2u19-l6", level:1, q:"Turnout rose after an imaginary country started sending every voter a letter listing whether their neighbors had voted. Which finding does this match?", options:[
-      {t:"Social pressure raises turnout", ok:true, why:"Right. Gerber, Green and Larimer (2008) found a similar effect."},
-      {t:"Compulsory voting raises turnout", why:"Nothing here makes voting compulsory."},
-      {t:"Turnout depends only on close races", why:"The letter changed turnout, so it doesn’t depend only on how close the race is."},
-      {t:"The paradox of voting is solved by money", why:"No money was involved; the letter used social pressure."}
+      {t:"Social pressure raises turnout", ok:true, why:"Gerber, Green and Larimer (2008) found a similar effect."},
+      {t:"Compulsory voting raises turnout", why:"The country didn’t make voting compulsory. It only sent letters."},
+      {t:"Turnout depends only on close races", why:"The letter raised turnout, so turnout can’t depend only on how close the race is."},
+      {t:"The paradox of voting is solved by money", why:"Nobody was paid here. The letter worked through social pressure."}
     ]},
     {id:"e2u19-cp07", lesson:"e2u19-l7", level:2, q:"After a country switches from FPTP to large-district PR, the effective number of parties rises from 2.1 to 4.3. Which two ideas from this unit explain this best?", options:[
-      {t:"Gerrymandering and malapportionment of the districts", why:"These are about district lines. Large-district PR mostly removes their effects."},
-      {t:"Weaker Duverger effects (mechanical, psychological)", ok:true, why:"Right. Small parties now win seats, and voters no longer fear wasting votes, so more parties gain support."},
-      {t:"Agenda-setting and priming", why:"These are media effects, not effects of electoral rules."},
-      {t:"Selective incentives and free riding", why:"These explain interest-group membership, not the number of parties."}
+      {t:"Gerrymandering and malapportionment of the districts", why:"These are about how district lines are drawn. PR with large districts removes most of their effects."},
+      {t:"Weaker Duverger effects (mechanical, psychological)", ok:true, why:"Small parties can now win seats, and voters no longer fear that their votes are wasted. So more parties gain support."},
+      {t:"Agenda-setting and priming", why:"These are effects of the media, not of electoral rules."},
+      {t:"Selective incentives and free riding", why:"These ideas explain why people join interest groups, not how many parties there are."}
     ]},
     {id:"e2u19-cp08", lesson:"e2u19-l8", level:2, q:"A trade rule costs each of 30 million households a few coins a year and gives 200 importers a large profit. Few households complain. Which idea explains their silence?", options:[
-      {t:"The hostile media effect", why:"That explains how partisans see coverage, not why scattered groups stay silent."},
-      {t:"Regulatory capture of the trade ministry by importers", why:"Capture is about regulators serving an industry. The question is why households don’t organize."},
-      {t:"Olson’s collective action problem", ok:true, why:"Right. Each household loses little, so few will spend time organizing, while the small group gains a lot."},
-      {t:"Strategic voting", why:"This is about lobbying and organizing, not choosing a candidate."}
+      {t:"The hostile media effect", why:"That effect explains how partisans see news coverage, not why scattered groups stay silent."},
+      {t:"Regulatory capture of the trade ministry by importers", why:"In regulatory capture, a regulator serves an industry. The question here is why households don’t organize."},
+      {t:"Olson’s collective action problem", ok:true, why:"Each household loses very little, so few of them will spend time on organizing. The small group of importers gains a lot."},
+      {t:"Strategic voting", why:"Strategic voting is about choosing a candidate. Here the question is who organizes and lobbies."}
     ]},
     {id:"e2u19-cp09", lesson:"e2u19-l9", level:3, q:"A neighborhood group meets officials at budget hearings and also holds yearly marches. A researcher wants to know if it is a social movement or an interest group. What should she check first?", options:[
-      {t:"Whether it runs candidates for office under its own name", why:"Neither movements nor interest groups run candidates, so this doesn’t separate them."},
-      {t:"Whether it relies mainly on public action over time or on insider access", ok:true, why:"Right. Movements rely on sustained public action and WUNC; interest groups lean more on lobbying."},
+      {t:"Whether it runs candidates for office under its own name", why:"Movements don’t run candidates and interest groups don’t either, so this won’t help her to tell them apart."},
+      {t:"Whether it relies mainly on public action over time or on insider access", ok:true, why:"Movements rely on public action over a long time and on WUNC. Interest groups rely more on lobbying."},
       {t:"Whether its members vote in national and local elections", why:"Members of both kinds of group may vote."},
-      {t:"How many polls mention it", why:"Media attention doesn’t define what kind of group it is."}
+      {t:"How many polls mention it", why:"A group can get a lot of attention or very little. That doesn’t tell her what kind of group it is."}
     ]},
     {id:"e2u19-cp10", lesson:"e2u19-l10", level:3, q:"A poll of 1,600 people, weighted by age and region, shows 44% to 41%. A news site calls it a “clear lead”. Using Lessons 10 and 11, what is the best criticism?", options:[
-      {t:"The 3-point gap is within the margin of error (about ±2.5 each), and calling it “clear” frames it as decisive", ok:true, why:"Right. 100 ÷ √1,600 = 2.5 points per party, more on the gap, and the headline adds a frame."},
-      {t:"The poll is useless, because it was weighted", why:"Weighting is normal good practice."},
-      {t:"1,600 people is too few to say anything at all", why:"It tells us the race is close, which is useful."},
-      {t:"Headlines never frame poll results", why:"Choosing “clear lead” is a frame."}
+      {t:"The 3-point gap is within the margin of error (about ±2.5 each), and calling it “clear” frames it as decisive", ok:true, why:"100 ÷ √1,600 = 2.5 points for each party, and the margin for the gap is larger. The headline also adds a frame."},
+      {t:"The poll is useless, because it was weighted", why:"It’s normal and good to weight a poll."},
+      {t:"1,600 people is too few to say anything at all", why:"A poll of this size does tell us that the race is close, and that’s useful."},
+      {t:"Headlines never frame poll results", why:"The words “clear lead” are a frame, so this headline does frame the result."}
     ]},
     {id:"e2u19-cp11", lesson:"e2u19-l11", level:3, q:"Suppose that for two months, news focuses on hospital waiting times. A poll then finds that health is voters’ top issue, though views on what to do are unchanged. Which reading fits Lessons 10 and 11?", options:[
-      {t:"Framing changed people’s opinions on health policy", why:"Views on what to do did not change, so this is not a change of opinion."},
-      {t:"Agenda-setting made health seem more important", ok:true, why:"Right. Coverage changed what people think about, not what they think should be done."},
-      {t:"The poll must have used a leading question", why:"Nothing suggests the wording was leading; the result fits agenda-setting."},
-      {t:"The hostile media effect created the result", why:"That effect is about partisans seeing bias, not issue importance."}
+      {t:"Framing changed people’s opinions on health policy", why:"People’s views on what to do didn’t change, so their opinions didn’t change either."},
+      {t:"Agenda-setting made health seem more important", ok:true, why:"The coverage changed what people think about, but not what they think should be done."},
+      {t:"The poll must have used a leading question", why:"Nothing suggests that the question was leading. Agenda-setting explains the result well."},
+      {t:"The hostile media effect created the result", why:"That effect is about partisans who see bias in the news, not about how important an issue seems."}
     ]},
     {id:"e2u19-cp12", lesson:"e2u19-l12", level:3, q:"In an imaginary country, thermometer gaps rose from 20 to 38 points while issue opinions stayed similar, and religion and region now line up with party. What best describes this?", options:[
-      {t:"Ideological polarization driven by new issues", why:"Issue opinions stayed similar, so it isn’t mainly ideological."},
-      {t:"Affective polarization plus partisan sorting", ok:true, why:"Right. Feelings moved apart and identities lined up with party, without bigger policy disagreement."},
-      {t:"Lower polarization, since opinions didn’t change", why:"A bigger thermometer gap means more affective polarization."},
-      {t:"A dominant-party system in which one party always wins", why:"Nothing says one party keeps winning."}
+      {t:"Ideological polarization driven by new issues", why:"Opinions on issues stayed similar, so this isn’t mainly ideological."},
+      {t:"Affective polarization plus partisan sorting", ok:true, why:"People’s feelings moved apart, and religion and region lined up with party. But they don’t disagree more about policy."},
+      {t:"Lower polarization, since opinions didn’t change", why:"When the thermometer gap gets bigger, affective polarization has grown."},
+      {t:"A dominant-party system in which one party always wins", why:"The question doesn’t say that one party keeps winning."}
     ]}
   ],
   codex:[
@@ -1686,436 +1686,436 @@ ICA.addUnit({
   ],
   bank:[
     {id:"e2u19-q01", lesson:"e2u19-l1", level:1, q:"Which of these is one of the main jobs that elections do?", options:[
-      {t:"Giving the winners legitimacy, so people accept their right to govern", ok:true, why:"Correct. Legitimacy is one of the four jobs, with choosing representatives, accountability and a peaceful change of power."},
-      {t:"Guaranteeing that the best-qualified person always wins, because voters compare every candidate’s record", why:"Elections let voters choose. They don’t guarantee any particular quality in the winner."},
-      {t:"Replacing the need for courts and laws", why:"Elections choose people and sometimes decide questions. Courts and laws are still needed."},
-      {t:"Making sure every voter gets the result they wanted", why:"In any election some voters lose. Elections turn many choices into one decision."}
+      {t:"Giving the winners legitimacy, so people accept their right to govern", ok:true, why:"Legitimacy is one of the four jobs. The others are choosing representatives, accountability and a peaceful change of power."},
+      {t:"Guaranteeing that the best-qualified person always wins, because voters compare every candidate’s record", why:"Voters can choose whoever they like, so elections can’t guarantee that the winner is the best-qualified person."},
+      {t:"Replacing the need for courts and laws", why:"In elections, people choose representatives and sometimes decide questions. A country still needs courts and laws."},
+      {t:"Making sure every voter gets the result they wanted", why:"In every election, some voters lose. An election turns many choices into one decision."}
     ]},
     {id:"e2u19-q02", lesson:"e2u19-l1", level:1, q:"What does the Universal Declaration of Human Rights (1948) say about how elections should be held?", options:[
-      {t:"By universal and equal suffrage, with a secret vote or an equivalent free procedure", ok:true, why:"Correct. Article 21 calls for periodic and genuine elections with universal and equal suffrage and a secret vote."},
-      {t:"Only by proportional representation", why:"The Declaration doesn’t choose an electoral system. Countries use many systems."},
-      {t:"Every year, on the same day in every country", why:"It says “periodic”, not yearly, and sets no common date."},
-      {t:"Only for citizens who own property", why:"It says “universal and equal suffrage”, the opposite of a property rule."}
+      {t:"By universal and equal suffrage, with a secret vote or an equivalent free procedure", ok:true, why:"Article 21 calls for periodic and genuine elections, with universal and equal suffrage and a secret vote."},
+      {t:"Only by proportional representation", why:"The Declaration doesn’t choose an electoral system, and countries use many different ones."},
+      {t:"Every year, on the same day in every country", why:"The Declaration says “periodic”, not yearly, and it doesn’t set a common date."},
+      {t:"Only for citizens who own property", why:"The Declaration says “universal and equal suffrage”, which is the opposite of a property rule."}
     ]},
     {id:"e2u19-q03", lesson:"e2u19-l1", level:2, q:"Kofi reads that an election in an imaginary country had “no incidents on voting day”. What should he check before calling it free and fair?", options:[
-      {t:"Whether opposition candidates could run and campaign, and whether the count was open", ok:true, why:"Right. Many problems happen before or after voting day, so a calm voting day is not enough."},
-      {t:"Only how many people voted", why:"High turnout can happen in unfair elections too. It says nothing about choice or the count."},
+      {t:"Whether opposition candidates could run and campaign, and whether the count was open", ok:true, why:"Many problems happen before or after voting day, so it isn’t enough if voting day is calm."},
+      {t:"Only how many people voted", why:"Turnout can be high in unfair elections too. It doesn’t show whether voters had a real choice or whether the count was honest."},
       {t:"Whether the winning party got more than half the votes", why:"The size of the win doesn’t show whether the process was fair."},
-      {t:"Nothing else: a calm voting day with no reported incidents proves the whole election was fair", why:"Voting day is one stage. Candidate bans or a hidden count can make an election unfair."}
+      {t:"Nothing else: a calm voting day with no reported incidents proves the whole election was fair", why:"Voting day is only one stage. An election can still be unfair if candidates were banned or the count was hidden."}
     ]},
     {id:"e2u19-q04", lesson:"e2u19-l1", level:2, q:"In which case is the secret ballot clearly broken?", options:[
-      {t:"Factory workers must show a photo of their marked ballot to a manager.", ok:true, why:"Correct. Others can now see each worker’s vote, which allows pressure and punishment."},
-      {t:"Voters mark their ballots alone behind a screen.", why:"That is how the secret ballot is supposed to work."},
-      {t:"Officials count the ballots in front of observers.", why:"The count is public, but individual ballots are not linked to names. Secrecy is kept."},
-      {t:"The voter list is published so people can check that their own names are on it.", why:"Publishing who may vote doesn’t show how anyone voted."}
+      {t:"Factory workers must show a photo of their marked ballot to a manager.", ok:true, why:"The manager can see how each worker voted, and can put pressure on them or punish them."},
+      {t:"Voters mark their ballots alone behind a screen.", why:"The secret ballot is supposed to work like this."},
+      {t:"Officials count the ballots in front of observers.", why:"The count is public, but nobody can tell who marked which ballot, so the vote is still secret."},
+      {t:"The voter list is published so people can check that their own names are on it.", why:"The list shows who may vote, but not how anyone voted."}
     ]},
     {id:"e2u19-q05", lesson:"e2u19-l1", level:3, q:"In an imaginary country, the government has never lost an election. Observers report free voting and an honest count, but also that opposition leaders are often arrested and TV stations are state-owned. How would many political scientists describe this regime?", options:[
-      {t:"An electoral autocracy, or competitive authoritarian regime", ok:true, why:"Right. Elections are held and the count may be honest, but the field is tilted so much that the government can’t really lose."},
+      {t:"An electoral autocracy, or competitive authoritarian regime", ok:true, why:"The country holds elections, and the count may be honest. But the race is so unfair that the government can’t really lose."},
       {t:"A full democracy, because the count was honest", why:"An honest count isn’t enough if opponents are arrested and the media are controlled."},
-      {t:"A system with no elections at all", why:"Elections are held, so this isn’t a regime without elections."},
+      {t:"A system with no elections at all", why:"This country does hold elections."},
       {t:"A democracy that has a minimalist definition", why:"Even the minimalist definition needs real competition. Here the government can’t really lose."}
     ]},
     {id:"e2u19-q06", lesson:"e2u19-l1", level:3, q:"A citizens’ group trains 5,000 volunteers to watch polling stations and publishes its own count. A minister says this group is “deciding the election”. Which reply is most accurate?", options:[
-      {t:"Domestic observers report on the process; the election body and courts decide results and disputes.", ok:true, why:"Correct. Observers describe what they saw. They don’t declare winners or settle disputes."},
-      {t:"Observers are only allowed if they come from abroad.", why:"Domestic observation by citizens’ groups is common and widely accepted."},
-      {t:"An independent count by observers replaces the official count.", why:"A parallel count is a check on the official one, not a replacement."},
-      {t:"Observers have the final say on the winner whenever their own count differs from the official count.", why:"Differences are reported and can lead to complaints, but observers don’t decide the result."}
+      {t:"Domestic observers report on the process; the election body and courts decide results and disputes.", ok:true, why:"Observers describe what they saw. They don’t declare winners or settle disputes."},
+      {t:"Observers are only allowed if they come from abroad.", why:"Citizens’ groups often observe elections in their own country, and this is widely accepted."},
+      {t:"An independent count by observers replaces the official count.", why:"A parallel count is a way to check the official one. It doesn’t replace it."},
+      {t:"Observers have the final say on the winner whenever their own count differs from the official count.", why:"Observers can report a difference, and that may lead to a complaint. But they don’t decide the result."}
     ]},
     {id:"e2u19-q07", lesson:"e2u19-l2", level:1, q:"What does “universal suffrage” mean?", options:[
-      {t:"Almost all adult citizens can vote, whatever their sex, wealth, race or education.", ok:true, why:"Correct. Countries still set some limits, such as age and citizenship."},
-      {t:"Every person in the world can vote in the elections of every country they live in or visit.", why:"“Universal” refers to adult citizens of one country, not everyone everywhere."},
-      {t:"Voting is required by law.", why:"That is compulsory voting. Universal suffrage is about who may vote, not who must."},
-      {t:"Only people who own property can vote.", why:"That is a property rule, the opposite of universal suffrage."}
+      {t:"Almost all adult citizens can vote, whatever their sex, wealth, race or education.", ok:true, why:"Countries still set some limits, such as age and citizenship."},
+      {t:"Every person in the world can vote in the elections of every country they live in or visit.", why:"“Universal” means the adult citizens of one country, not everyone everywhere."},
+      {t:"Voting is required by law.", why:"That’s compulsory voting. Universal suffrage is about who may vote, not who must."},
+      {t:"Only people who own property can vote.", why:"That’s a property rule, which is the opposite of universal suffrage."}
     ]},
     {id:"e2u19-q08", lesson:"e2u19-l2", level:1, q:"According to the IPU chronology, in which year could women in the United Kingdom vote on the same terms as men?", options:[
-      {t:"1928", ok:true, why:"Correct. In 1918 women got the vote with conditions (over 30, property rules). Equal terms came in 1928."},
-      {t:"1893", why:"1893 is New Zealand."},
-      {t:"1918", why:"1918 brought a limited vote for women. Equal terms came ten years later."},
-      {t:"1971", why:"1971 is Switzerland."}
+      {t:"1928", ok:true, why:"In 1918 women got the vote with conditions: they had to be over 30, and there were property rules. Equal terms came in 1928."},
+      {t:"1893", why:"Women in New Zealand got the vote in 1893."},
+      {t:"1918", why:"In 1918 only some women in the UK got the vote. Equal terms came ten years later."},
+      {t:"1971", why:"Women in Switzerland got the vote in federal elections in 1971."}
     ]},
     {id:"e2u19-q09", lesson:"e2u19-l2", level:2, q:"Amara reads that a country “introduced universal suffrage in 1902”, yet one group could not vote in federal elections until 1962. What should she conclude?", options:[
-      {t:"The 1902 law left out a group, so suffrage was not yet universal for everyone.", ok:true, why:"Right. Australia in 1902 is an example: Aboriginal people were excluded until 1962."},
-      {t:"The source must be wrong about one of the dates.", why:"Both dates can be right. Many countries widened the vote in steps."},
+      {t:"The 1902 law left out a group, so suffrage was not yet universal for everyone.", ok:true, why:"This happened in Australia. The law was passed in 1902, but Aboriginal people were excluded until 1962."},
+      {t:"The source must be wrong about one of the dates.", why:"Both dates can be right. Many countries gave people the vote step by step."},
       {t:"Suffrage only counts once a country has compulsory voting.", why:"Compulsory voting is a separate rule. Universal suffrage is about who may vote."},
-      {t:"The group must have chosen not to vote.", why:"They were excluded by law, not by choice."}
+      {t:"The group must have chosen not to vote.", why:"The law excluded this group. It wasn’t their own choice."}
     ]},
     {id:"e2u19-q10", lesson:"e2u19-l2", level:2, q:"Which of these was a way of blocking voters even after the law said the vote could not be denied because of race?", options:[
-      {t:"A literacy test applied unfairly by local officials", ok:true, why:"Correct. In the US South, literacy tests and poll taxes kept many Black citizens from voting until 1965."},
-      {t:"A secret ballot", why:"A secret ballot protects voters. It doesn’t block them."},
-      {t:"Universal suffrage", why:"Universal suffrage widens the vote."},
-      {t:"An independent electoral commission", why:"Such bodies run elections. They aren’t a way of blocking voters."}
+      {t:"A literacy test applied unfairly by local officials", ok:true, why:"In the US South, literacy tests and poll taxes kept many Black citizens from voting until 1965."},
+      {t:"A secret ballot", why:"A secret ballot protects voters and doesn’t block them."},
+      {t:"Universal suffrage", why:"With universal suffrage, more people can vote, not fewer."},
+      {t:"An independent electoral commission", why:"A commission like this runs elections. It isn’t a way to block voters."}
     ]},
     {id:"e2u19-q11", lesson:"e2u19-l2", level:3, q:"A history quiz says: “Women got the vote first in the West and last in Asia and Africa.” Which facts from this lesson best show this is wrong?", options:[
-      {t:"Sri Lanka gave women the vote in 1931 and Senegal in 1945, while Switzerland waited until 1971.", ok:true, why:"Right. These dates show that some Asian and African countries were ahead of some Western ones."},
+      {t:"Sri Lanka gave women the vote in 1931 and Senegal in 1945, while Switzerland waited until 1971.", ok:true, why:"These dates show that some countries in Asia and Africa were ahead of some Western ones."},
       {t:"New Zealand gave women the vote in 1893.", why:"This is true, but it doesn’t contradict the claim about Asia and Africa."},
-      {t:"The United Kingdom gave women equal votes in 1928, many years after some other Western countries had.", why:"This is a Western date. It doesn’t show anything about Asia or Africa."},
-      {t:"Ancient Athens did not let women vote.", why:"This is about ancient history and doesn’t compare modern regions."}
+      {t:"The United Kingdom gave women equal votes in 1928, many years after some other Western countries had.", why:"This date is from a Western country, so it doesn’t show anything about Asia or Africa."},
+      {t:"Ancient Athens did not let women vote.", why:"This is about ancient history, so it doesn’t compare the regions of today."}
     ]},
     {id:"e2u19-q12", lesson:"e2u19-l2", level:3, q:"A country debates letting 16-year-olds vote. Which piece of evidence would help most to judge one claim in the debate, that voting early builds a lifelong habit?", options:[
-      {t:"A study that follows people who first voted at 16 and compares how often they vote later", ok:true, why:"Correct. A claim about habits over time needs evidence that follows people over time."},
-      {t:"A poll asking adults whether they like the idea", why:"Opinions about the idea don’t test whether it builds a voting habit."},
-      {t:"The number of 16-year-olds in the country", why:"This tells how many people would be affected, not whether a habit forms."},
-      {t:"The year when the voting age was last changed, and what the voting age was before that change", why:"The date doesn’t show anything about later voting habits."}
+      {t:"A study that follows people who first voted at 16 and compares how often they vote later", ok:true, why:"The claim is about a habit over time, so you need evidence that follows people over time."},
+      {t:"A poll asking adults whether they like the idea", why:"The poll shows whether people like the idea, but not whether it builds a voting habit."},
+      {t:"The number of 16-year-olds in the country", why:"This tells you how many people would be affected, but not whether they’d form a habit."},
+      {t:"The year when the voting age was last changed, and what the voting age was before that change", why:"The date of the last change doesn’t tell you anything about voting habits."}
     ]},
     {id:"e2u19-q13", lesson:"e2u19-l3", level:1, q:"What is an electoral system?", options:[
-      {t:"The set of rules that turns votes into seats", ok:true, why:"Correct. It covers how people vote, how districts are drawn and how votes are counted."},
-      {t:"The organization that runs elections", why:"That is the electoral management body (Lesson 1)."},
-      {t:"The list of all registered voters", why:"That is the voter list or register."},
-      {t:"The group of parties in parliament", why:"That is closer to the party system (Lesson 7)."}
+      {t:"The set of rules that turns votes into seats", ok:true, why:"The rules cover how people vote, how districts are drawn and how votes are counted."},
+      {t:"The organization that runs elections", why:"That’s the electoral management body, which you met in Lesson 1."},
+      {t:"The list of all registered voters", why:"That’s called the voter list or the register."},
+      {t:"The group of parties in parliament", why:"That’s closer to the party system, which you met in Lesson 7."}
     ]},
     {id:"e2u19-q14", lesson:"e2u19-l3", level:1, q:"In a closed-list PR system, what does the voter choose?", options:[
-      {t:"A party only; the party’s ranking decides which candidates take its seats", ok:true, why:"Correct. In an open list, voters can also mark candidates."},
-      {t:"A single candidate in a one-member district", why:"That is first past the post."},
-      {t:"A ranking of all candidates", why:"Ranking candidates is used in STV and the alternative vote."},
+      {t:"A party only; the party’s ranking decides which candidates take its seats", ok:true, why:"In an open list, voters can also mark candidates."},
+      {t:"A single candidate in a one-member district", why:"That’s how first past the post works."},
+      {t:"A ranking of all candidates", why:"Voters rank candidates under STV and the alternative vote."},
       {t:"Two candidates, one in the first round and one in a runoff between the top two", why:"That describes the two-round system."}
     ]},
     {id:"e2u19-q15", lesson:"e2u19-l3", level:2, q:"In the first round of a two-round election, Ines wins 44%, Jamal 31% and Ko 25%. The rules send the top two to a second round if nobody wins over half. What happens next?", options:[
-      {t:"Ines and Jamal face each other in a second round.", ok:true, why:"Right. Nobody has over 50%, so the top two go through."},
-      {t:"Ines wins at once, because she has the most votes.", why:"That would be first past the post. This system needs a majority."},
-      {t:"Ko’s votes are moved to voters’ second choices on the same ballots.", why:"That is the alternative vote. The two-round system holds a new vote."},
-      {t:"All three candidates are elected.", why:"The district elects one person."}
+      {t:"Ines and Jamal face each other in a second round.", ok:true, why:"Nobody has more than 50%, so the top two go to a second round."},
+      {t:"Ines wins at once, because she has the most votes.", why:"That would happen under first past the post. In this system, the winner needs a majority."},
+      {t:"Ko’s votes are moved to voters’ second choices on the same ballots.", why:"The alternative vote works like that. In the two-round system, people vote again."},
+      {t:"All three candidates are elected.", why:"The district only elects one person."}
     ]},
     {id:"e2u19-q16", lesson:"e2u19-l3", level:2, q:"Lucía votes twice: once for a candidate in her district and once for a party. The party votes are used only to share out a separate set of list seats, without correcting the district results. Which system is this?", options:[
-      {t:"A parallel (mixed-member majoritarian) system", ok:true, why:"Correct. The two parts are counted separately, as in Japan’s House of Representatives."},
-      {t:"Mixed-member proportional", why:"In MMP the list seats correct the district results. Here they don’t."},
-      {t:"First past the post", why:"FPTP has one vote for a district candidate and no list seats."},
-      {t:"Single transferable vote", why:"STV uses ranked votes for candidates, not a separate party vote."}
+      {t:"A parallel (mixed-member majoritarian) system", ok:true, why:"The two parts are counted separately, as in Japan’s House of Representatives."},
+      {t:"Mixed-member proportional", why:"Under MMP, the list seats correct the district results. Here they don’t."},
+      {t:"First past the post", why:"Under FPTP, voters only choose a candidate for their district, and there are no list seats."},
+      {t:"Single transferable vote", why:"Under STV, voters rank candidates and don’t have a separate vote for a party."}
     ]},
     {id:"e2u19-q17", lesson:"e2u19-l3", level:3, q:"In an imaginary country using FPTP, Party X wins 39% of the votes and 61% of the seats. A commentator says this “proves the election was rigged”. What is the best response?", options:[
-      {t:"FPTP often gives the leading party many more seats than votes, so this result alone doesn’t show cheating.", ok:true, why:"Right. Winning many districts by small margins produces this pattern under fair rules."},
-      {t:"The result is impossible under FPTP, so cheating is certain.", why:"It is quite possible, as the Norland example shows."},
-      {t:"Under FPTP, seats always match votes exactly.", why:"FPTP is not proportional. Seats and votes often differ a lot."},
-      {t:"The result shows that the country really uses proportional representation, not FPTP as its officials claim.", why:"PR would give seats close to 39%. This gap points to a plurality system."}
+      {t:"FPTP often gives the leading party many more seats than votes, so this result alone doesn’t show cheating.", ok:true, why:"If a party wins many districts by small margins, you get a result like this, even under fair rules."},
+      {t:"The result is impossible under FPTP, so cheating is certain.", why:"This result is quite possible under FPTP, as the Norland example shows."},
+      {t:"Under FPTP, seats always match votes exactly.", why:"FPTP isn’t proportional, so seats and votes often differ a lot."},
+      {t:"The result shows that the country really uses proportional representation, not FPTP as its officials claim.", why:"PR would give the party close to 39% of the seats. A gap like this points to a plurality system."}
     ]},
     {id:"e2u19-q18", lesson:"e2u19-l3", level:3, q:"A country wants three things: one local member per district, seats that match party votes, and every voter’s party vote to count. Which system fits best?", options:[
-      {t:"Mixed-member proportional", ok:true, why:"Correct. MMP keeps district members and uses list seats to make the totals proportional."},
-      {t:"First past the post", why:"It has local members but doesn’t make seats match votes."},
-      {t:"Closed-list PR in one national district", why:"Seats match votes, but there are no local district members."},
-      {t:"A parallel system", why:"It has local members, but the list seats don’t correct the result, so seats may not match votes."}
+      {t:"Mixed-member proportional", ok:true, why:"MMP keeps a member for each district, and the list seats make the totals proportional."},
+      {t:"First past the post", why:"FPTP gives each district a local member, but the seats don’t match the votes."},
+      {t:"Closed-list PR in one national district", why:"The seats would match the votes, but there would be no local members."},
+      {t:"A parallel system", why:"There are local members, but the list seats don’t correct the result. So the seats may not match the votes."}
     ]},
     {id:"e2u19-q19", lesson:"e2u19-l4", level:1, q:"What is district magnitude?", options:[
-      {t:"The number of seats a district elects", ok:true, why:"Correct. It is written M. Under FPTP, M = 1."},
-      {t:"The number of voters in a district", why:"That is the district’s population or electorate."},
-      {t:"The physical size of a district on a map", why:"“Magnitude” here means seats, not land area."},
-      {t:"The share of votes a party needs to win a seat", why:"That is a threshold, which depends partly on district magnitude."}
+      {t:"The number of seats a district elects", ok:true, why:"District magnitude is written M. Under FPTP, M = 1."},
+      {t:"The number of voters in a district", why:"The number of voters is called the district’s electorate."},
+      {t:"The physical size of a district on a map", why:"The word “magnitude” is about the number of seats here, not the area of land."},
+      {t:"The share of votes a party needs to win a seat", why:"That’s a threshold, and it depends partly on the district magnitude."}
     ]},
     {id:"e2u19-q20", lesson:"e2u19-l4", level:2, q:"A district elects 4 members by D’Hondt. Votes: A 45,000, B 35,000, C 20,000. What is the result?", options:[
-      {t:"A 2, B 1, C 1", ok:true, why:"Correct. Results in order: 45,000 (A), 35,000 (B), 22,500 (A), 20,000 (C). The next would be 17,500 (B), too late."},
-      {t:"A 2, B 2, C 0", why:"B’s second result is 35,000 ÷ 2 = 17,500, smaller than C’s 20,000. So C wins the fourth seat."},
-      {t:"A 3, B 1, C 0", why:"A’s third result is 45,000 ÷ 3 = 15,000, smaller than C’s 20,000."},
-      {t:"A 1, B 1, C 2", why:"C’s second result is only 10,000. The biggest results belong to A and B."}
+      {t:"A 2, B 1, C 1", ok:true, why:"The biggest results are 45,000 (A), 35,000 (B), 22,500 (A) and 20,000 (C), so these four win. B’s next result, 17,500, comes too late."},
+      {t:"A 2, B 2, C 0", why:"B’s second result is 35,000 ÷ 2 = 17,500, and C’s 20,000 is bigger. So C wins the fourth seat."},
+      {t:"A 3, B 1, C 0", why:"A’s third result is 45,000 ÷ 3 = 15,000, and C’s 20,000 is bigger."},
+      {t:"A 1, B 1, C 2", why:"C’s second result is only 10,000. A and B have bigger results."}
     ]},
     {id:"e2u19-q21", lesson:"e2u19-l4", level:1, q:"According to Duverger’s law, what does a plurality system with single-member districts tend to produce?", options:[
-      {t:"A two-party system", ok:true, why:"Correct. Duverger (1951) said such systems tend toward two main parties, through mechanical and psychological effects."},
+      {t:"A two-party system", ok:true, why:"Duverger (1951) said that systems like this tend toward two main parties, through mechanical and psychological effects."},
       {t:"Many small parties", why:"Duverger linked many parties to proportional representation."},
-      {t:"No parties at all", why:"Parties exist under every common electoral system."},
-      {t:"One dominant party that never loses", why:"Duverger’s law is about two parties competing."}
+      {t:"No parties at all", why:"There are parties under every common electoral system."},
+      {t:"One dominant party that never loses", why:"Duverger’s law is about two parties that compete with each other."}
     ]},
     {id:"e2u19-q22", lesson:"e2u19-l4", level:2, q:"Hana prefers a small party but votes for one of the two big parties, because she thinks her favorite can’t win in her district. What is this called?", options:[
-      {t:"Strategic voting", ok:true, why:"Correct. It is part of Duverger’s psychological effect."},
-      {t:"The mechanical effect", why:"The mechanical effect is about how counting rules treat votes, not about voters’ choices."},
-      {t:"A natural threshold", why:"A threshold is about seats and vote shares, not a voter’s decision."},
-      {t:"Gerrymandering", why:"Gerrymandering is about drawing district boundaries (Lesson 5)."}
+      {t:"Strategic voting", ok:true, why:"It’s part of the psychological effect that Duverger described."},
+      {t:"The mechanical effect", why:"The mechanical effect is about how the counting rules treat votes, not about what voters choose."},
+      {t:"A natural threshold", why:"A threshold is about seats and vote shares, not about how a voter decides."},
+      {t:"Gerrymandering", why:"Gerrymandering is about drawing district boundaries, as you saw in Lesson 5."}
     ]},
     {id:"e2u19-q23", lesson:"e2u19-l4", level:3, q:"A country with list PR changes from one national district of 100 seats to 25 districts of 4 seats each, using the same formula. What is the most likely effect?", options:[
-      {t:"Small parties win fewer seats, and the largest parties win more than their share.", ok:true, why:"Correct. Smaller district magnitude raises the natural threshold, which hurts small parties."},
-      {t:"The result becomes more proportional.", why:"Smaller districts make results less proportional, not more."},
-      {t:"Nothing changes, because the formula is the same.", why:"District magnitude changes results even with the same formula."},
-      {t:"The country now uses first past the post.", why:"Each district still elects 4 members by PR. It isn’t FPTP, though it moves a little toward its effects."}
+      {t:"Small parties win fewer seats, and the largest parties win more than their share.", ok:true, why:"When each district has fewer seats, the natural threshold goes up, and that hurts small parties."},
+      {t:"The result becomes more proportional.", why:"With smaller districts, results become less proportional, not more."},
+      {t:"Nothing changes, because the formula is the same.", why:"The size of the districts changes the results, even when the formula is the same."},
+      {t:"The country now uses first past the post.", why:"Each district still elects 4 members by PR, so it isn’t FPTP. It only moves a little closer to FPTP’s effects."}
     ]},
     {id:"e2u19-q24", lesson:"e2u19-l4", level:3, q:"In an FPTP country, a party with 8% of the national vote wins 15% of the seats. Which explanation is most likely?", options:[
-      {t:"Its votes are concentrated in one region, where it comes first in many districts.", ok:true, why:"Right. Concentrated support turns a small national share into many district wins under FPTP."},
-      {t:"The country secretly uses PR.", why:"PR would give it close to 8% of the seats, not 15%."},
-      {t:"D’Hondt gave it extra seats.", why:"D’Hondt is a PR formula. FPTP doesn’t use it."},
-      {t:"A legal threshold helped it.", why:"Thresholds keep parties out. They don’t give extra seats."}
+      {t:"Its votes are concentrated in one region, where it comes first in many districts.", ok:true, why:"Under FPTP, a party with a small national share can win many districts if its voters live in one region."},
+      {t:"The country secretly uses PR.", why:"PR would give the party close to 8% of the seats, not 15%."},
+      {t:"D’Hondt gave it extra seats.", why:"D’Hondt is a formula for PR, and FPTP doesn’t use it."},
+      {t:"A legal threshold helped it.", why:"Thresholds keep parties out. They don’t give anyone extra seats."}
     ]},
     {id:"e2u19-q25", lesson:"e2u19-l5", level:1, q:"What is gerrymandering?", options:[
-      {t:"Drawing district boundaries to give an advantage to one party or group", ok:true, why:"Correct. The name comes from a 1812 map signed by Governor Elbridge Gerry of Massachusetts."},
-      {t:"Counting votes twice", why:"That would be fraud in the count, not boundary drawing."},
-      {t:"Giving every district exactly the same number of voters, so that every vote has equal weight", why:"Equal districts prevent malapportionment, but they can still be gerrymandered."},
-      {t:"Voting for a candidate who is not your first choice", why:"That is strategic voting (Lesson 4)."}
+      {t:"Drawing district boundaries to give an advantage to one party or group", ok:true, why:"The name comes from an 1812 map that Governor Elbridge Gerry of Massachusetts signed."},
+      {t:"Counting votes twice", why:"That would be cheating in the count. Gerrymandering is about drawing boundaries."},
+      {t:"Giving every district exactly the same number of voters, so that every vote has equal weight", why:"Equal districts prevent malapportionment, but someone can still gerrymander them."},
+      {t:"Voting for a candidate who is not your first choice", why:"That’s strategic voting, which you saw in Lesson 4."}
     ]},
     {id:"e2u19-q26", lesson:"e2u19-l5", level:1, q:"What does “packing” mean in gerrymandering?", options:[
-      {t:"Crowding the other side’s voters into a few districts they win by huge margins", ok:true, why:"Correct. Their extra votes in those districts are wasted."},
-      {t:"Spreading the other side’s voters thinly across many districts so they lose everywhere", why:"That is cracking."},
-      {t:"Adding more seats to a district", why:"That changes district magnitude, not packing."},
-      {t:"Moving polling stations far from voters", why:"That is a different way to discourage voting, not boundary drawing."}
+      {t:"Crowding the other side’s voters into a few districts they win by huge margins", ok:true, why:"The other side’s extra votes in those few districts are wasted."},
+      {t:"Spreading the other side’s voters thinly across many districts so they lose everywhere", why:"Spreading voters thinly like that is called cracking."},
+      {t:"Adding more seats to a district", why:"More seats would change the district magnitude, and that isn’t packing."},
+      {t:"Moving polling stations far from voters", why:"That’s another way to discourage people from voting. It has nothing to do with drawing boundaries."}
     ]},
     {id:"e2u19-q27", lesson:"e2u19-l5", level:2, q:"In a country, rural districts have about 40,000 voters each and city districts about 120,000. Each elects one member. What is the main problem?", options:[
-      {t:"Malapportionment: rural votes carry about 3 times the weight of city votes", ok:true, why:"Correct. 120,000 ÷ 40,000 = 3."},
-      {t:"Cracking of rural voters", why:"Cracking is about how one side’s voters are spread, not about district sizes."},
-      {t:"A high legal threshold", why:"Thresholds are a PR rule about vote shares."},
-      {t:"There is no problem, as long as every district elects exactly one member to the legislature", why:"Unequal numbers of voters per member make votes unequal."}
+      {t:"Malapportionment: rural votes carry about 3 times the weight of city votes", ok:true, why:"A city district has 120,000 ÷ 40,000 = 3 times as many voters, but both elect one member."},
+      {t:"Cracking of rural voters", why:"Cracking is about how one side’s voters are spread, not about how many voters a district has."},
+      {t:"A high legal threshold", why:"A threshold is a rule in PR systems about a party’s share of the votes."},
+      {t:"There is no problem, as long as every district elects exactly one member to the legislature", why:"When one member represents far more voters than another, the votes aren’t equal."}
     ]},
     {id:"e2u19-q28", lesson:"e2u19-l5", level:2, q:"Which change would most reduce the effect of boundary drawing on results?", options:[
-      {t:"Switching to PR with a few large multi-member districts", ok:true, why:"Correct. Seats are shared within each district, so moving lines changes much less."},
-      {t:"Adding more single-member districts", why:"There would still be lines to draw, and each one decides a winner-take-all seat."},
-      {t:"Holding elections more often", why:"Frequency doesn’t change how lines turn votes into seats."},
-      {t:"Letting the governing party draw the lines", why:"That increases the risk of gerrymandering."}
+      {t:"Switching to PR with a few large multi-member districts", ok:true, why:"The seats are shared within each district, so it matters much less where the lines are."},
+      {t:"Adding more single-member districts", why:"Someone would still have to draw the lines, and in each district the winner would still take the only seat."},
+      {t:"Holding elections more often", why:"If you hold elections more often, the lines still turn votes into seats in the same way."},
+      {t:"Letting the governing party draw the lines", why:"If the governing party draws the lines, the risk of gerrymandering grows."}
     ]},
     {id:"e2u19-q29", lesson:"e2u19-l5", level:3, q:"A party’s voters live mainly in big cities. Under a map drawn by an independent commission, it still wins fewer seats than its vote share. What is the best explanation?", options:[
-      {t:"Where its voters live packs them into city districts, even with no plan to do so", ok:true, why:"Correct. Chen and Rodden (2013) showed that concentrated voters can be packed by geography alone."},
-      {t:"The commission must have been secretly biased", why:"That is possible, but the lesson shows that geography alone can produce this result. You would need more evidence."},
-      {t:"The party must have had fewer votes than reported", why:"The question says its vote share is higher than its seat share."},
-      {t:"PR always produces this pattern", why:"PR with large districts reduces this pattern. It is typical of single-member districts."}
+      {t:"Where its voters live packs them into city districts, even with no plan to do so", ok:true, why:"Chen and Rodden (2013) showed that geography alone can pack voters who live close together."},
+      {t:"The commission must have been secretly biased", why:"This is possible, but the lesson shows that geography alone can lead to this result. You’d need more evidence."},
+      {t:"The party must have had fewer votes than reported", why:"The question says that the party’s vote share is higher than its seat share."},
+      {t:"PR always produces this pattern", why:"PR with large districts makes this pattern weaker. It’s typical of single-member districts."}
     ]},
     {id:"e2u19-q30", lesson:"e2u19-l5", level:3, q:"A government says its new map is fair because every district has exactly the same number of voters. Why might critics still object?", options:[
-      {t:"Equal-sized districts can still be drawn to pack and crack the other side’s voters.", ok:true, why:"Right. Equal size prevents malapportionment but not gerrymandering."},
-      {t:"Equal-sized districts are always unconstitutional.", why:"Equal population is usually a legal requirement, not a problem."},
-      {t:"Equal-sized districts make malapportionment worse, because city votes then carry less weight.", why:"Equal size is the cure for malapportionment."},
-      {t:"Critics always object to every map.", why:"That is not an argument. The point is that equal size doesn’t rule out gerrymandering."}
+      {t:"Equal-sized districts can still be drawn to pack and crack the other side’s voters.", ok:true, why:"Equal size prevents malapportionment, but not gerrymandering."},
+      {t:"Equal-sized districts are always unconstitutional.", why:"The law usually requires districts to have equal numbers of voters, so that isn’t a problem."},
+      {t:"Equal-sized districts make malapportionment worse, because city votes then carry less weight.", why:"Equal size is the solution to malapportionment, so it can’t make it worse."},
+      {t:"Critics always object to every map.", why:"This doesn’t answer the question. Critics can have a good reason, because maps with equal districts can still be gerrymandered."}
     ]},
     {id:"e2u19-q31", lesson:"e2u19-l6", level:1, q:"Which formula gives turnout of registered voters?", options:[
-      {t:"Votes cast ÷ people on the voter list", ok:true, why:"Correct. Turnout of the voting-age population divides by everyone old enough to vote instead."},
-      {t:"People on the voter list ÷ all adults", why:"That is the registration rate, not turnout."},
-      {t:"Votes for the winner ÷ votes cast", why:"That is the winner’s vote share."},
-      {t:"Votes cast ÷ total population, including children", why:"Turnout divides by people who could vote, not the whole population."}
+      {t:"Votes cast ÷ people on the voter list", ok:true, why:"For turnout of the voting-age population, you divide by everyone who is old enough to vote instead."},
+      {t:"People on the voter list ÷ all adults", why:"This gives you the registration rate, not the turnout."},
+      {t:"Votes for the winner ÷ votes cast", why:"This gives you the winner’s share of the votes."},
+      {t:"Votes cast ÷ total population, including children", why:"For turnout, you divide by people who could vote, not by the whole population."}
     ]},
     {id:"e2u19-q32", lesson:"e2u19-l6", level:1, q:"According to the civic voluntarism model (Verba, Schlozman and Brady, 1995), people don’t take part because…", options:[
-      {t:"they can’t, they don’t want to, or nobody asked them", ok:true, why:"Correct. These match resources, engagement and recruitment."},
-      {t:"the law forbids them", why:"Legal exclusion is about suffrage (Lesson 2). The model explains why eligible people don’t take part."},
-      {t:"they are paid not to", why:"This is not part of the model."},
-      {t:"elections are always unfair", why:"The model is about individuals’ resources, motivation and networks."}
+      {t:"they can’t, they don’t want to, or nobody asked them", ok:true, why:"These three reasons match resources, engagement and recruitment."},
+      {t:"the law forbids them", why:"If the law excludes people, that’s a question of suffrage (Lesson 2). The model explains why people who may vote don’t take part."},
+      {t:"they are paid not to", why:"The model doesn’t mention payment."},
+      {t:"elections are always unfair", why:"The model is about people’s resources, motivation and networks."}
     ]},
     {id:"e2u19-q33", lesson:"e2u19-l6", level:2, q:"Researchers send three kinds of letter before an election. Which one would earlier experiments lead you to expect to raise turnout most?", options:[
-      {t:"A letter showing whether the household and its neighbors voted in past elections", ok:true, why:"Right. Gerber, Green and Larimer (2008) found that this social-pressure letter had a much larger effect than a simple reminder."},
-      {t:"A letter that says “Remember to vote” and gives the date and opening hours of polling stations", why:"Simple reminders had small effects compared with social pressure."},
-      {t:"A letter with the election date only", why:"This adds little information or motivation."},
-      {t:"No letter at all", why:"This is the comparison group in an experiment."}
+      {t:"A letter showing whether the household and its neighbors voted in past elections", ok:true, why:"Gerber, Green and Larimer (2008) found that this social-pressure letter had a much larger effect than a simple reminder."},
+      {t:"A letter that says “Remember to vote” and gives the date and opening hours of polling stations", why:"Simple reminders only had small effects compared with social pressure."},
+      {t:"A letter with the election date only", why:"This letter doesn’t give people much information or motivation."},
+      {t:"No letter at all", why:"In an experiment, people without a letter are the comparison group."}
     ]},
     {id:"e2u19-q34", lesson:"e2u19-l6", level:2, q:"Country P reports 82% turnout and Country Q reports 64%. P uses registered voters and Q uses the voting-age population. What can you conclude?", options:[
-      {t:"Nothing reliable yet: the two figures use different denominators.", ok:true, why:"Correct. You need both figures on the same basis before comparing."},
-      {t:"P’s citizens care much more about politics.", why:"The gap may come partly from the different denominators."},
-      {t:"Q must have compulsory voting.", why:"Nothing here says so, and compulsory voting usually raises turnout."},
-      {t:"P’s figure must be wrong.", why:"Both may be correct, just measured differently."}
+      {t:"Nothing reliable yet: the two figures use different denominators.", ok:true, why:"Before you compare them, both figures must be calculated in the same way."},
+      {t:"P’s citizens care much more about politics.", why:"A part of the gap may only come from the different denominators."},
+      {t:"Q must have compulsory voting.", why:"Nothing in the question says so, and compulsory voting usually raises turnout."},
+      {t:"P’s figure must be wrong.", why:"Both figures may be correct. They were just calculated differently."}
     ]},
     {id:"e2u19-q35", lesson:"e2u19-l6", level:3, q:"A country starts automatic voter registration. Turnout of the voting-age population then rises by 4 points, but turnout of registered voters falls a little. How can both be true?", options:[
-      {t:"Many new people join the list and some don’t vote, so more people vote, but a smaller share of the list does.", ok:true, why:"Right. The registered-voter denominator grew faster than the number of voters."},
-      {t:"One of the figures must be an error.", why:"Both can be correct, because they divide by different numbers."},
-      {t:"Automatic registration lowers the number of people who vote, because people stop making the effort to register.", why:"The voting-age figure shows more people voted."},
-      {t:"The population got younger.", why:"Nothing in the question suggests this. The change in the list explains it."}
+      {t:"Many new people join the list and some don’t vote, so more people vote, but a smaller share of the list does.", ok:true, why:"The list of registered voters grew faster than the number of people who voted."},
+      {t:"One of the figures must be an error.", why:"Both figures can be correct, because they divide by different numbers."},
+      {t:"Automatic registration lowers the number of people who vote, because people stop making the effort to register.", why:"The figure for the voting-age population shows that more people voted."},
+      {t:"The population got younger.", why:"Nothing in the question suggests this. The longer voter list explains the change."}
     ]},
     {id:"e2u19-q36", lesson:"e2u19-l6", level:3, q:"Priya argues that low turnout doesn’t matter because non-voters would vote the same way as voters. What evidence would test her claim best?", options:[
-      {t:"Surveys comparing the policy views of voters and non-voters", ok:true, why:"Correct. If their views differ, low turnout may change which views politicians hear."},
-      {t:"The number of polling stations", why:"This might affect turnout, but it doesn’t test whether non-voters think differently."},
+      {t:"Surveys comparing the policy views of voters and non-voters", ok:true, why:"If their views differ, politicians may hear different opinions because turnout is low."},
+      {t:"The number of polling stations", why:"This might affect turnout, but it doesn’t show whether non-voters think differently."},
       {t:"The election date", why:"The date doesn’t tell us what non-voters think."},
       {t:"The winner’s share of the vote in the last few national elections", why:"This shows how voters chose, not how non-voters would have chosen."}
     ]},
     {id:"e2u19-q37", lesson:"e2u19-l7", level:1, q:"Which of these is a political party?", options:[
-      {t:"An organized group that puts forward candidates under a shared name to win public office", ok:true, why:"Correct. Seeking office through elections is what separates a party from other groups."},
-      {t:"A group of doctors that lobbies the health ministry and endorses friendly candidates at election time", why:"That is an interest group (Lesson 8). It tries to influence decisions without running candidates."},
-      {t:"The body that runs elections", why:"That is the electoral management body (Lesson 1)."},
-      {t:"A newspaper that supports one side", why:"Media can be partisan, but they don’t put forward candidates."}
+      {t:"An organized group that puts forward candidates under a shared name to win public office", ok:true, why:"A party tries to win office through elections, and other groups don’t."},
+      {t:"A group of doctors that lobbies the health ministry and endorses friendly candidates at election time", why:"That’s an interest group (Lesson 8). It tries to influence decisions but doesn’t run its own candidates."},
+      {t:"The body that runs elections", why:"That’s the electoral management body, which you met in Lesson 1."},
+      {t:"A newspaper that supports one side", why:"A newspaper can support one side, but it doesn’t put forward candidates."}
     ]},
     {id:"e2u19-q38", lesson:"e2u19-l7", level:1, q:"What did Otto Kirchheimer mean by a “catch-all party” (1966)?", options:[
-      {t:"A party that tries to win votes from many social groups, with a less sharp ideology", ok:true, why:"Correct. It moves away from the mass party tied to one group."},
-      {t:"A party based on one religion", why:"That is closer to a mass party rooted in one cleavage."},
-      {t:"A party that depends mostly on state funding", why:"That describes Katz and Mair’s cartel party (1995)."},
+      {t:"A party that tries to win votes from many social groups, with a less sharp ideology", ok:true, why:"A party like this moves away from the older mass party, which was tied to one group."},
+      {t:"A party based on one religion", why:"That’s closer to a mass party that grew out of one cleavage."},
+      {t:"A party that depends mostly on state funding", why:"That describes the cartel party of Katz and Mair (1995)."},
       {t:"A party that is legally the only party", why:"That describes a one-party state."}
     ]},
     {id:"e2u19-q39", lesson:"e2u19-l7", level:2, q:"In a survey, Fatima says she has supported the same party since childhood and trusts its candidates more than others. Which idea describes this best?", options:[
-      {t:"Party identification", ok:true, why:"Correct. A lasting attachment, often learned in the family, as described in The American Voter (1960)."},
-      {t:"Retrospective voting", why:"That means judging the government’s record, not a lifelong attachment."},
-      {t:"Strategic voting", why:"That means voting for a second choice with a better chance of winning."},
-      {t:"Dealignment", why:"Dealignment is the weakening of such attachments."}
+      {t:"Party identification", ok:true, why:"Fatima has a lasting attachment of the kind described in The American Voter (1960). People often learn it in their family."},
+      {t:"Retrospective voting", why:"A retrospective voter judges the government’s record. Fatima has a lifelong attachment."},
+      {t:"Strategic voting", why:"A strategic voter chooses their second choice because it has a better chance of winning."},
+      {t:"Dealignment", why:"Dealignment means that attachments like Fatima’s get weaker."}
     ]},
     {id:"e2u19-q40", lesson:"e2u19-l7", level:2, q:"A parliament has seat shares of 35%, 35% and 30%. About what is the effective number of parties?", options:[
-      {t:"About 3", ok:true, why:"Correct. 0.35² + 0.35² + 0.30² = 0.335, and 1 ÷ 0.335 ≈ 2.99. Three parties of similar size give an effective number close to 3."},
-      {t:"About 1.5", why:"That would fit one very large party and some small ones."},
-      {t:"About 2", why:"That would fit two large parties and a tiny third."},
-      {t:"About 0.34", why:"0.335 is the sum of the squares. Divide 1 by it."}
+      {t:"About 3", ok:true, why:"0.35² + 0.35² + 0.30² = 0.335, and 1 ÷ 0.335 ≈ 2.99. When three parties are about the same size, the effective number is close to 3."},
+      {t:"About 1.5", why:"1.5 would fit a parliament with one very large party and some small ones."},
+      {t:"About 2", why:"2 would fit a parliament with two large parties and a tiny third one."},
+      {t:"About 0.34", why:"You found the sum of the squares, 0.335. Now divide 1 by it."}
     ]},
     {id:"e2u19-q41", lesson:"e2u19-l7", level:3, q:"Over 30 years, the share of voters who say they feel close to any party falls from 70% to 40%, and more voters switch between elections. What is this trend called, and what might follow?", options:[
-      {t:"Dealignment; new parties may grow quickly and results may change more between elections", ok:true, why:"Correct. Weaker loyalties make voters more willing to switch."},
-      {t:"Party identification; the same parties will keep winning, because voters stay loyal for life", why:"Party identification is the attachment itself. A fall in it points the other way."},
-      {t:"Gerrymandering; districts will be redrawn", why:"Gerrymandering is about boundaries, not voters’ attachments."},
-      {t:"A one-party state; other parties will be banned", why:"Nothing here involves banning parties."}
+      {t:"Dealignment; new parties may grow quickly and results may change more between elections", ok:true, why:"When people feel less loyal to a party, they’re more willing to switch."},
+      {t:"Party identification; the same parties will keep winning, because voters stay loyal for life", why:"Party identification is the attachment itself. If fewer people feel it, the same parties are less sure to win."},
+      {t:"Gerrymandering; districts will be redrawn", why:"Gerrymandering is about boundaries, not about how close voters feel to a party."},
+      {t:"A one-party state; other parties will be banned", why:"The question doesn’t say anything about banning parties."}
     ]},
     {id:"e2u19-q42", lesson:"e2u19-l7", level:3, q:"A new country’s parties are organized mainly by ethnic and regional groups rather than class. How would Lipset and Rokkan’s approach explain this?", options:[
-      {t:"Party systems reflect the deepest conflicts in a society when people get the vote, and here those are ethnic and regional.", ok:true, why:"Right. The approach says parties grow from the main social cleavages, which differ between countries."},
+      {t:"Party systems reflect the deepest conflicts in a society when people get the vote, and here those are ethnic and regional.", ok:true, why:"In this approach, parties grow out of the main social cleavages, and these differ from country to country."},
       {t:"Their theory says parties must always be based on class.", why:"Class (owners and workers) was one of four cleavages, not the only one."},
-      {t:"Their theory says parties come only from electoral systems.", why:"They focused on social conflicts. Electoral systems matter too, but that is Duverger’s focus."},
-      {t:"Their theory says parties are random.", why:"They argued the opposite: parties follow lasting social divisions."}
+      {t:"Their theory says parties come only from electoral systems.", why:"Lipset and Rokkan looked at social conflicts. Electoral systems matter too, but that was Duverger’s subject."},
+      {t:"Their theory says parties are random.", why:"They argued the opposite. In their view, parties follow lasting divisions in society."}
     ]},
     {id:"e2u19-q43", lesson:"e2u19-l8", level:1, q:"What separates an interest group from a political party?", options:[
-      {t:"An interest group tries to influence decisions without putting forward its own candidates.", ok:true, why:"Correct. Parties seek office through elections; interest groups seek influence."},
-      {t:"An interest group is always a business.", why:"Unions, professions, cause groups and cities are interest groups too."},
-      {t:"An interest group is always illegal.", why:"Interest groups are legal and common in most democracies."},
-      {t:"An interest group always has more members than a party, so it can speak for more of the public.", why:"Size varies. The difference is about running for office."}
+      {t:"An interest group tries to influence decisions without putting forward its own candidates.", ok:true, why:"A party wants to win office through elections. An interest group wants to influence the people in office."},
+      {t:"An interest group is always a business.", why:"Unions, professions, cause groups and cities can be interest groups too."},
+      {t:"An interest group is always illegal.", why:"In most democracies, interest groups are legal and common."},
+      {t:"An interest group always has more members than a party, so it can speak for more of the public.", why:"Interest groups can be large or small. The difference is that they don’t run for office."}
     ]},
     {id:"e2u19-q44", lesson:"e2u19-l8", level:1, q:"What is lobbying?", options:[
-      {t:"Communicating with officials to influence a decision", ok:true, why:"Correct. It can be done by a group’s own staff or by professional lobbyists."},
-      {t:"Paying officials in secret for a decision", why:"That is bribery, a crime. Lobbying is legal communication."},
-      {t:"Drawing district boundaries", why:"That is boundary drawing (Lesson 5)."},
-      {t:"Running for office", why:"That is what candidates and parties do."}
+      {t:"Communicating with officials to influence a decision", ok:true, why:"A group’s own staff can do this, or it can hire professional lobbyists."},
+      {t:"Paying officials in secret for a decision", why:"That’s bribery, and it’s a crime. Lobbying is a legal way to communicate with officials."},
+      {t:"Drawing district boundaries", why:"Drawing district boundaries was the topic of Lesson 5. It isn’t lobbying."},
+      {t:"Running for office", why:"Candidates and parties run for office. Lobbyists don’t."}
     ]},
     {id:"e2u19-q45", lesson:"e2u19-l8", level:2, q:"A tax break saves 300 airlines a large amount each, and costs each of 60 million taxpayers a few cents. Using Olson’s logic, who is more likely to lobby?", options:[
-      {t:"The airlines, because each has a lot at stake and they are few", ok:true, why:"Correct. Concentrated gains and scattered costs favor the small group."},
-      {t:"The taxpayers, because there are more of them", why:"Each taxpayer loses only a few cents, so few will organize."},
-      {t:"Both equally", why:"The incentives are very unequal."},
-      {t:"Neither, because tax rules can’t be lobbied", why:"Tax rules are a common subject of lobbying."}
+      {t:"The airlines, because each has a lot at stake and they are few", ok:true, why:"The small group gains a lot, while the costs are scattered over millions of people. That gives the airlines a stronger reason to act."},
+      {t:"The taxpayers, because there are more of them", why:"Each taxpayer only loses a few cents, so few of them will organize."},
+      {t:"Both equally", why:"One side has much more at stake per member, so the two aren’t equally likely to lobby."},
+      {t:"Neither, because tax rules can’t be lobbied", why:"Many groups lobby about tax rules."}
     ]},
     {id:"e2u19-q46", lesson:"e2u19-l8", level:2, q:"Which rule is mainly meant to slow the revolving door?", options:[
-      {t:"Former ministers must wait two years before lobbying their old ministry.", ok:true, why:"Correct. A cooling-off period targets movement between government and lobbying jobs."},
-      {t:"Polling stations must open at 7 a.m.", why:"This is an election rule, unrelated to lobbying."},
-      {t:"Parties must publish their programs and their lists of donors before every election.", why:"This is about parties, not former officials."},
-      {t:"District sizes must be nearly equal.", why:"That is about boundaries (Lesson 5)."}
+      {t:"Former ministers must wait two years before lobbying their old ministry.", ok:true, why:"This is called a cooling-off period. It slows down people who move between government and lobbying jobs."},
+      {t:"Polling stations must open at 7 a.m.", why:"This is a rule about elections and has nothing to do with lobbying."},
+      {t:"Parties must publish their programs and their lists of donors before every election.", why:"This rule is about parties, not about former officials."},
+      {t:"District sizes must be nearly equal.", why:"That rule is about boundaries, as you saw in Lesson 5."}
     ]},
     {id:"e2u19-q47", lesson:"e2u19-l8", level:3, q:"Suppose a government publishes every meeting between ministers and outside groups. Researchers find that 80% of meetings on energy policy were with energy companies. Which conclusion is best supported?", options:[
-      {t:"Some groups get more meetings, but meetings alone don’t prove the companies got what they wanted.", ok:true, why:"Right. Meeting counts show access. To show influence, you also need to compare decisions with what each side asked for."},
-      {t:"The ministers were bribed.", why:"Meetings are legal. There is no evidence here of bribery."},
-      {t:"Energy companies wrote the law.", why:"The data show meetings, not who wrote the law."},
-      {t:"Cause groups such as environmental groups have no interest in energy policy, so they never asked for meetings.", why:"They may have fewer resources, as Olson predicts, not less interest."}
+      {t:"Some groups get more meetings, but meetings alone don’t prove the companies got what they wanted.", ok:true, why:"The number of meetings shows who gets access. To show influence, you’d also have to compare the decisions with what each side asked for."},
+      {t:"The ministers were bribed.", why:"It’s legal to meet a minister, and nothing here shows that anyone was bribed."},
+      {t:"Energy companies wrote the law.", why:"The data show who met the ministers, not who wrote the law."},
+      {t:"Cause groups such as environmental groups have no interest in energy policy, so they never asked for meetings.", why:"Cause groups may have fewer resources, as Olson predicts. That doesn’t mean they’re less interested."}
     ]},
     {id:"e2u19-q48", lesson:"e2u19-l8", level:3, q:"A large environmental group has millions of members, although each member gains little personally from its campaigns. How does this challenge Olson, and how might he reply?", options:[
-      {t:"People join for belief too. Olson might reply that members also get things like magazines or events.", ok:true, why:"Right. Cause groups show that values matter, while selective incentives still help explain membership."},
-      {t:"It proves Olson wrong about everything.", why:"It challenges one part of his argument. His logic still explains many patterns."},
-      {t:"It shows that large groups have no free riders, since everyone who cares about a cause pays to join it.", why:"Most people who care about the environment are not members: there are many free riders."},
-      {t:"It shows the group is really a political party.", why:"It doesn’t run candidates, so it is an interest group."}
+      {t:"People join for belief too. Olson might reply that members also get things like magazines or events.", ok:true, why:"Cause groups show that values matter. Selective incentives still help to explain why people become members."},
+      {t:"It proves Olson wrong about everything.", why:"This challenges one part of his argument. His logic still explains many patterns."},
+      {t:"It shows that large groups have no free riders, since everyone who cares about a cause pays to join it.", why:"Most people who care about the environment aren’t members, so there are many free riders."},
+      {t:"It shows the group is really a political party.", why:"The group doesn’t run candidates, so it’s an interest group."}
     ]},
     {id:"e2u19-q49", lesson:"e2u19-l9", level:1, q:"What is political participation?", options:[
-      {t:"Activities by ordinary people that aim to influence government, its decisions or who holds power", ok:true, why:"Correct. Voting is the most common form, but there are many others."},
-      {t:"Only voting in national elections", why:"Voting is one form among many."},
-      {t:"Working as a civil servant", why:"That is a job in government, not participation by citizens."},
-      {t:"Reading about politics in private and forming opinions about the government, without telling anyone", why:"Following politics can lead to participation, but on its own it doesn’t try to influence anything."}
+      {t:"Activities by ordinary people that aim to influence government, its decisions or who holds power", ok:true, why:"Voting is the most common form, but there are many others."},
+      {t:"Only voting in national elections", why:"Voting is only one of many forms."},
+      {t:"Working as a civil servant", why:"A civil servant has a job in government. That isn’t participation by citizens."},
+      {t:"Reading about politics in private and forming opinions about the government, without telling anyone", why:"People who follow politics may start to take part later. But if you only read and think, you aren’t trying to influence anything."}
     ]},
     {id:"e2u19-q50", lesson:"e2u19-l9", level:1, q:"In Tilly’s work, what is a “repertoire of contention”?", options:[
-      {t:"The set of methods people in a time and place know how to use to make claims, such as marches and petitions", ok:true, why:"Correct. Repertoires change slowly over time."},
-      {t:"A list of a movement’s members", why:"Membership lists are not repertoires."},
-      {t:"A theatre’s program of political plays, performed each season to make audiences think about public questions", why:"The word is borrowed from theatre, but here it means a set of protest methods."},
-      {t:"The laws that ban protest", why:"Laws shape repertoires, but the repertoire is the set of methods."}
+      {t:"The set of methods people in a time and place know how to use to make claims, such as marches and petitions", ok:true, why:"The repertoire of a time and place changes slowly."},
+      {t:"A list of a movement’s members", why:"A repertoire is about what people do to protest, not about who the members are."},
+      {t:"A theatre’s program of political plays, performed each season to make audiences think about public questions", why:"The word does come from theatre, but here it means a set of protest methods."},
+      {t:"The laws that ban protest", why:"Laws can shape a repertoire, but the repertoire itself is the set of methods."}
     ]},
     {id:"e2u19-q51", lesson:"e2u19-l9", level:2, q:"A city lets residents vote on how to spend 10% of its building budget, after neighborhood meetings. What is this?", options:[
-      {t:"Participatory budgeting", ok:true, why:"Correct. It began in Porto Alegre, Brazil, in 1989."},
-      {t:"A citizens’ assembly", why:"A citizens’ assembly is a small group chosen by lottery to recommend a decision."},
-      {t:"Lobbying", why:"Lobbying is communication with officials by groups, not residents deciding spending."},
-      {t:"Gerrymandering", why:"That is about district boundaries."}
+      {t:"Participatory budgeting", ok:true, why:"Participatory budgeting began in Porto Alegre, Brazil, in 1989."},
+      {t:"A citizens’ assembly", why:"A citizens’ assembly is a small group that’s chosen by lottery and recommends a decision."},
+      {t:"Lobbying", why:"In lobbying, groups talk to officials. Here the residents decide on the spending themselves."},
+      {t:"Gerrymandering", why:"Gerrymandering is about district boundaries, not about budgets."}
     ]},
     {id:"e2u19-q52", lesson:"e2u19-l9", level:2, q:"Mei cleans a beach every month with neighbors and never contacts any official. Which term fits best?", options:[
-      {t:"Civic engagement", ok:true, why:"Correct. She works with others to improve community life, without trying to influence government."},
-      {t:"Lobbying", why:"Lobbying means communicating with officials to influence a decision."},
-      {t:"Civil disobedience", why:"Civil disobedience means openly breaking a law seen as unjust."},
-      {t:"Strategic voting", why:"Strategic voting is about choosing a candidate at an election."}
+      {t:"Civic engagement", ok:true, why:"Mei works with others to improve life in her community, but she isn’t trying to influence the government."},
+      {t:"Lobbying", why:"A lobbyist talks to officials to influence a decision. Mei never contacts them."},
+      {t:"Civil disobedience", why:"In civil disobedience, people openly break a law that they think is unjust."},
+      {t:"Strategic voting", why:"Strategic voting is about choosing a candidate in an election."}
     ]},
     {id:"e2u19-q53", lesson:"e2u19-l9", level:3, q:"A grievance existed for 20 years without protest. After a split inside the ruling elite and an easing of police restrictions, a movement grew within months. Which explanation fits best, and why?", options:[
-      {t:"Political opportunities: the system opened up, so acting became possible", ok:true, why:"Correct. The grievance was old; what changed was the political environment."},
-      {t:"Relative deprivation: people suddenly felt deprived", why:"The grievance had existed for 20 years. The trigger was a change in the system."},
-      {t:"Selective incentives: members got insurance", why:"Nothing in the case mentions private benefits for members."},
-      {t:"Duverger’s law: the electoral system changed", why:"The case says nothing about the electoral system."}
+      {t:"Political opportunities: the system opened up, so acting became possible", ok:true, why:"People had been unhappy for 20 years. What changed was the political situation around them."},
+      {t:"Relative deprivation: people suddenly felt deprived", why:"The grievance had existed for 20 years. What started the movement was a change in the system."},
+      {t:"Selective incentives: members got insurance", why:"The question doesn’t mention any private benefits for members."},
+      {t:"Duverger’s law: the electoral system changed", why:"The question doesn’t say anything about the electoral system."}
     ]},
     {id:"e2u19-q54", lesson:"e2u19-l9", level:3, q:"A writer says online activism is “useless slacktivism”. Which reply fits the evidence in this lesson best?", options:[
-      {t:"Some online actions change little, but online tools also help movements recruit and grow, so effects vary.", ok:true, why:"Right. The lesson gives both the criticism and the reply."},
-      {t:"Online activism always succeeds.", why:"There is no evidence that it always succeeds."},
-      {t:"Online activism is not political participation, because posting and signing online can never influence decisions.", why:"Posting, petitions and online campaigns can aim to influence decisions, so they count."},
+      {t:"Some online actions change little, but online tools also help movements recruit and grow, so effects vary.", ok:true, why:"The lesson gives both the criticism and the reply to it."},
+      {t:"Online activism always succeeds.", why:"There’s no evidence that it always succeeds."},
+      {t:"Online activism is not political participation, because posting and signing online can never influence decisions.", why:"With posts, petitions and online campaigns, people can try to influence decisions, so these do count as participation."},
       {t:"Only parties can use the internet.", why:"Individuals, groups and movements all use digital tools."}
     ]},
     {id:"e2u19-q55", lesson:"e2u19-l10", level:1, q:"In polling, what is the difference between a sample and a population?", options:[
-      {t:"The population is the whole group of interest; the sample is the smaller group actually asked.", ok:true, why:"Correct. The sample is used to estimate what the population thinks."},
-      {t:"They mean the same thing.", why:"The sample is a part of the population."},
-      {t:"The sample is always bigger than the population.", why:"A sample is a subset, so it is smaller."},
-      {t:"The population is the people who refused to answer; the sample is the people who agreed to answer.", why:"Refusals are nonresponse. The population is everyone the poll aims to describe."}
+      {t:"The population is the whole group of interest; the sample is the smaller group actually asked.", ok:true, why:"Pollsters use the sample to estimate what the whole population thinks."},
+      {t:"They mean the same thing.", why:"They don’t mean the same thing, because the sample is only a part of the population."},
+      {t:"The sample is always bigger than the population.", why:"The sample is a part of the population, so it’s smaller."},
+      {t:"The population is the people who refused to answer; the sample is the people who agreed to answer.", why:"When people refuse to answer, that’s called nonresponse. The population is everyone that the poll wants to describe."}
     ]},
     {id:"e2u19-q56", lesson:"e2u19-l10", level:1, q:"What does the margin of error of a poll cover?", options:[
-      {t:"Differences between sample and population caused by chance", ok:true, why:"Correct. It doesn’t cover biased samples, bad wording or nonresponse."},
-      {t:"All possible mistakes in the poll", why:"It covers chance only."},
-      {t:"How many people refused to answer", why:"That is the response rate."},
-      {t:"How much opinions will change before the election", why:"A poll is a snapshot. The margin of error says nothing about future change."}
+      {t:"Differences between sample and population caused by chance", ok:true, why:"The margin of error doesn’t cover biased samples, bad wording or nonresponse."},
+      {t:"All possible mistakes in the poll", why:"The margin of error only covers chance."},
+      {t:"How many people refused to answer", why:"The response rate tells you that."},
+      {t:"How much opinions will change before the election", why:"A poll is a snapshot of one moment. The margin of error can’t tell you what will change later."}
     ]},
     {id:"e2u19-q57", lesson:"e2u19-l10", level:2, q:"A pollster wants to halve its margin of error from about ±4 points. Roughly how must the sample size change?", options:[
-      {t:"It must be about four times larger.", ok:true, why:"Correct. The margin shrinks with the square root of the sample size, so halving it needs four times the people."},
-      {t:"It must be twice as large.", why:"Doubling the sample reduces the margin by only about 30%, not half."},
-      {t:"It must be half as large.", why:"A smaller sample gives a larger margin of error."},
-      {t:"Sample size doesn’t affect the margin of error.", why:"It does: bigger random samples have smaller margins."}
+      {t:"It must be about four times larger.", ok:true, why:"The margin shrinks with the square root of the sample size. To halve it, you need four times as many people."},
+      {t:"It must be twice as large.", why:"If you double the sample, the margin only gets about 30% smaller, not half as large."},
+      {t:"It must be half as large.", why:"With a smaller sample, the margin of error gets larger."},
+      {t:"Sample size doesn’t affect the margin of error.", why:"The sample size does matter. Bigger random samples have smaller margins."}
     ]},
     {id:"e2u19-q58", lesson:"e2u19-l10", level:2, q:"In a poll, 25% of respondents are over 65, but only 20% of adults are. What does weighting do?", options:[
-      {t:"Counts each older respondent’s answers a little less, so the sample matches the population", ok:true, why:"Correct. Weight = 20 ÷ 25 = 0.8."},
-      {t:"Removes all older respondents", why:"Weighting adjusts, it doesn’t delete people."},
-      {t:"Counts older respondents more", why:"They are over-represented, so they count less."},
-      {t:"Fixes every possible bias in the poll, including differences between people who answer and who don’t", why:"Weighting fixes the age mix. It can’t fix differences between people who answer and those who don’t, within each group."}
+      {t:"Counts each older respondent’s answers a little less, so the sample matches the population", ok:true, why:"Each older respondent gets a weight of 20 ÷ 25 = 0.8."},
+      {t:"Removes all older respondents", why:"Weighting changes how much people count, but it doesn’t remove anyone."},
+      {t:"Counts older respondents more", why:"There are too many older people in this poll, so each one should count less."},
+      {t:"Fixes every possible bias in the poll, including differences between people who answer and who don’t", why:"Weighting corrects the age mix. Within each group, people who answer may still differ from people who don’t."}
     ]},
     {id:"e2u19-q59", lesson:"e2u19-l10", level:3, q:"After an election, a review finds that polls were wrong because the people who agreed to answer were more interested in politics than other voters, even after weighting. What was the main problem?", options:[
-      {t:"Unrepresentative samples caused by nonresponse", ok:true, why:"Correct. This is similar to what the UK’s 2015 inquiry concluded."},
-      {t:"The margin of error was too small", why:"The margin covers chance. The problem here is who answered."},
-      {t:"Leading questions", why:"Nothing in the review mentions wording."},
-      {t:"Too few polls were published", why:"More polls with the same problem would miss in the same way."}
+      {t:"Unrepresentative samples caused by nonresponse", ok:true, why:"The UK’s inquiry in 2015 came to a similar conclusion."},
+      {t:"The margin of error was too small", why:"The margin of error only covers chance. Here the problem was who answered."},
+      {t:"Leading questions", why:"The review doesn’t mention the wording of the questions."},
+      {t:"Too few polls were published", why:"If there had been more polls with the same problem, they would have been wrong in the same way."}
     ]},
     {id:"e2u19-q60", lesson:"e2u19-l10", level:3, q:"Sione sees two headlines on the same day. One poll of 1,500 people puts a party on 41%; another of 900 people puts it on 37%. What is the most reasonable reading?", options:[
-      {t:"Both are consistent with support around 38–40%; check their methods and dates before choosing between them.", ok:true, why:"Right. Their margins of error (about ±2.6 and ±3.3 points) overlap, and method differences can matter too."},
-      {t:"Support fell by 4 points in one day.", why:"These are different polls, not a change over time, and the gap is within the combined margins."},
-      {t:"The bigger poll must be right and the other one wrong, because a larger sample always removes every kind of error.", why:"Size helps with chance error but not with bias. Both could be reasonable."},
-      {t:"Polls are useless because they disagree.", why:"Differences within the margins of error are expected."}
+      {t:"Both are consistent with support around 38–40%; check their methods and dates before choosing between them.", ok:true, why:"The margins of error (about ±2.6 and ±3.3 points) overlap, and the methods may differ too."},
+      {t:"Support fell by 4 points in one day.", why:"These are two different polls, not a change over time. The gap is also within the combined margins."},
+      {t:"The bigger poll must be right and the other one wrong, because a larger sample always removes every kind of error.", why:"A bigger sample means less chance error, but it doesn’t remove bias. Both polls could be reasonable."},
+      {t:"Polls are useless because they disagree.", why:"It’s normal for polls to differ a little, within their margins of error."}
     ]},
     {id:"e2u19-q61", lesson:"e2u19-l11", level:1, q:"Which idea is summed up by Bernard Cohen’s 1963 remark that the press tells readers “what to think about”?", options:[
-      {t:"Agenda-setting", ok:true, why:"Correct. McCombs and Shaw tested the idea in 1968 and published it in 1972."},
-      {t:"The hostile media effect", why:"That is about partisans seeing bias against their side."},
-      {t:"The paradox of voting", why:"That is about why people vote."},
-      {t:"Gerrymandering", why:"That is about district boundaries."}
+      {t:"Agenda-setting", ok:true, why:"McCombs and Shaw tested the idea in 1968 and published it in 1972."},
+      {t:"The hostile media effect", why:"That effect is about partisans who see bias against their own side."},
+      {t:"The paradox of voting", why:"That paradox is about why people vote at all."},
+      {t:"Gerrymandering", why:"Gerrymandering is about district boundaries, not about the press."}
     ]},
     {id:"e2u19-q62", lesson:"e2u19-l11", level:1, q:"What is framing, in political communication?", options:[
-      {t:"Choosing which parts of an issue to highlight, so some causes and solutions seem more natural", ok:true, why:"Correct. Entman (1993) described it as selecting some aspects and making them more salient."},
-      {t:"Inventing false facts about an issue and spreading them on purpose so that many voters are misled", why:"Frames can use only true facts. Inventing facts is disinformation or misinformation."},
-      {t:"Deciding which party wins", why:"Framing is about how messages are presented."},
-      {t:"Putting a picture in a frame", why:"The word is a metaphor here: a frame shapes what we notice."}
+      {t:"Choosing which parts of an issue to highlight, so some causes and solutions seem more natural", ok:true, why:"Entman (1993) described framing as selecting some aspects of an issue and making them more salient."},
+      {t:"Inventing false facts about an issue and spreading them on purpose so that many voters are misled", why:"A frame can use only true facts. If someone invents facts, that’s disinformation or misinformation."},
+      {t:"Deciding which party wins", why:"Framing is about how a message is presented, not about who wins."},
+      {t:"Putting a picture in a frame", why:"The word is a metaphor here, because a frame shapes what we notice."}
     ]},
     {id:"e2u19-q63", lesson:"e2u19-l11", level:2, q:"A news site reports a new mine as “500 new jobs for the region”. Another reports it as “mine threatens river used by 20 villages”. Both facts are true. What is this?", options:[
-      {t:"Emphasis framing", ok:true, why:"Correct. Each highlights a different true consideration."},
-      {t:"Equivalence framing", why:"Equivalence frames reword the same fact. These are different facts."},
-      {t:"Agenda-setting", why:"Both cover the same issue. The difference is how they describe it."},
-      {t:"Disinformation", why:"Both facts are true, so this is not false information."}
+      {t:"Emphasis framing", ok:true, why:"Each site highlights a different fact about the mine, and both facts are true."},
+      {t:"Equivalence framing", why:"In equivalence framing, the same fact is said in different words. Here there are two different facts."},
+      {t:"Agenda-setting", why:"Both sites cover the same issue. The difference is in how they describe it."},
+      {t:"Disinformation", why:"Both facts are true, so neither site gives false information."}
     ]},
     {id:"e2u19-q64", lesson:"e2u19-l11", level:2, q:"In Tversky and Kahneman’s 1981 experiment, why did people choose differently between “200 of 600 will be saved” and “400 of 600 will die”?", options:[
-      {t:"The same facts were framed as gains or as losses, which changed choices.", ok:true, why:"Correct. This is an equivalence frame: logically equal, psychologically different."},
-      {t:"The two plans had different numbers of survivors.", why:"Both described 200 survivors out of 600."},
-      {t:"One group was paid more.", why:"Payment was not the difference. Only the wording changed."},
+      {t:"The same facts were framed as gains or as losses, which changed choices.", ok:true, why:"This is an equivalence frame. The two sentences are logically equal, but they don’t feel the same."},
+      {t:"The two plans had different numbers of survivors.", why:"Both sentences describe 200 survivors out of 600."},
+      {t:"One group was paid more.", why:"Payment wasn’t the difference. Only the wording changed."},
       {t:"One group read a false fact.", why:"Both descriptions were true."}
     ]},
     {id:"e2u19-q65", lesson:"e2u19-l11", level:3, q:"A commentator claims: “Social media algorithms have trapped almost everyone in an echo chamber.” What does the evidence in this lesson suggest?", options:[
-      {t:"The evidence is mixed: most people see varied news, and big feed experiments found no clear short-term change in attitudes.", ok:true, why:"Right. One-sided news diets exist, but mostly among a small, very interested minority."},
-      {t:"The claim is fully proven by research.", why:"The research doesn’t support “almost everyone”."},
-      {t:"Algorithms have no effect at all on what people see, because users themselves choose every account and page in their feeds.", why:"They do affect what people see. The question is their effect on attitudes."},
-      {t:"Echo chambers can’t exist.", why:"They can, but they appear to be less common than the claim suggests."}
+      {t:"The evidence is mixed: most people see varied news, and big feed experiments found no clear short-term change in attitudes.", ok:true, why:"Some people do get one-sided news, but they’re mostly a small minority who are very interested in politics."},
+      {t:"The claim is fully proven by research.", why:"The research doesn’t support the words “almost everyone”."},
+      {t:"Algorithms have no effect at all on what people see, because users themselves choose every account and page in their feeds.", why:"Algorithms do affect what people see. The question is how much they affect attitudes."},
+      {t:"Echo chambers can’t exist.", why:"Echo chambers can exist, but they seem to be less common than the claim suggests."}
     ]},
     {id:"e2u19-q66", lesson:"e2u19-l11", level:3, q:"During an election campaign, TV news covers corruption cases almost every night. Afterwards, voters say corruption was the main reason for their choice. Which two effects does this show?", options:[
-      {t:"Agenda-setting and priming", ok:true, why:"Right. Coverage made corruption seem important (agenda-setting) and made it the standard for judging candidates (priming)."},
-      {t:"Gerrymandering and malapportionment", why:"These are about district boundaries."},
-      {t:"The hostile media effect and the two-step flow", why:"Nothing here is about partisans seeing bias or opinion leaders."},
-      {t:"Equivalence framing and strategic voting", why:"The case is about which issue gets attention and how voters judge, not about wording or second choices."}
+      {t:"Agenda-setting and priming", ok:true, why:"The coverage made corruption seem important, which is agenda-setting. It also became the standard for judging candidates, which is priming."},
+      {t:"Gerrymandering and malapportionment", why:"Both of these are about district boundaries."},
+      {t:"The hostile media effect and the two-step flow", why:"The question doesn’t mention opinion leaders or partisans who see bias."},
+      {t:"Equivalence framing and strategic voting", why:"The question is about which issue gets attention and how voters judge. It isn’t about wording or second choices."}
     ]},
     {id:"e2u19-q67", lesson:"e2u19-l12", level:1, q:"What is affective polarization?", options:[
-      {t:"Growing dislike and distrust between supporters of different parties", ok:true, why:"Correct. It is about feelings, which can grow even without bigger disagreements on issues."},
-      {t:"Growing disagreement on issues", why:"That is ideological polarization."},
-      {t:"Politicians voting more along party lines in the national legislature", why:"That is a sign of elite polarization."},
-      {t:"Falling turnout", why:"Turnout is a different topic (Lesson 6)."}
+      {t:"Growing dislike and distrust between supporters of different parties", ok:true, why:"Affective polarization is about feelings, and they can get colder even when people don’t disagree more on issues."},
+      {t:"Growing disagreement on issues", why:"Disagreement about issues is called ideological polarization."},
+      {t:"Politicians voting more along party lines in the national legislature", why:"When politicians do this, it’s a sign of elite polarization."},
+      {t:"Falling turnout", why:"Turnout was the topic of Lesson 6, and it’s something different."}
     ]},
     {id:"e2u19-q68", lesson:"e2u19-l12", level:1, q:"What does a “feeling thermometer” in a survey measure?", options:[
-      {t:"How warmly or coldly people feel toward a party or group, from 0 to 100", ok:true, why:"Correct. The gap between own-party and other-party ratings measures affective polarization."},
-      {t:"The temperature on election day", why:"It is a metaphor for feelings."},
-      {t:"How often people vote", why:"That is measured by turnout."},
-      {t:"How closely legislators’ voting records follow their party, from 0 to 100", why:"Scores such as DW-NOMINATE use voting records. Thermometers are survey questions for citizens."}
+      {t:"How warmly or coldly people feel toward a party or group, from 0 to 100", ok:true, why:"The gap between the ratings for people’s own party and for other parties measures affective polarization."},
+      {t:"The temperature on election day", why:"The word “thermometer” is a metaphor for feelings here."},
+      {t:"How often people vote", why:"Turnout tells you how often people vote."},
+      {t:"How closely legislators’ voting records follow their party, from 0 to 100", why:"Scores such as DW-NOMINATE use the voting records of politicians. A feeling thermometer is a survey question for citizens."}
     ]},
     {id:"e2u19-q69", lesson:"e2u19-l12", level:2, q:"In a country, own-party ratings stayed at 70 over ten years, while ratings of other parties fell from 45 to 30. What happened?", options:[
-      {t:"Affective polarization rose, because the gap grew from 25 to 40 points.", ok:true, why:"Correct. All of the change came from colder feelings toward the other side."},
-      {t:"Nothing, because own-party ratings didn’t change over the whole ten years.", why:"The gap is what matters, and it grew."},
-      {t:"Affective polarization fell.", why:"A bigger gap means more affective polarization."},
-      {t:"Ideological polarization rose.", why:"Thermometers measure feelings, not issue positions."}
+      {t:"Affective polarization rose, because the gap grew from 25 to 40 points.", ok:true, why:"The whole change came from colder feelings toward the other side."},
+      {t:"Nothing, because own-party ratings didn’t change over the whole ten years.", why:"You need to look at the gap between the two ratings, and it grew."},
+      {t:"Affective polarization fell.", why:"A bigger gap means more affective polarization, not less."},
+      {t:"Ideological polarization rose.", why:"Thermometers measure feelings, not positions on issues."}
     ]},
     {id:"e2u19-q70", lesson:"e2u19-l12", level:2, q:"In an imaginary country, voters’ issue opinions haven’t changed, but city dwellers now almost all support Party A and rural people Party B. What is this?", options:[
-      {t:"Partisan sorting", ok:true, why:"Correct. Party support has lined up with a social group without opinions moving."},
-      {t:"Ideological polarization", why:"Opinions didn’t move apart."},
-      {t:"Gerrymandering", why:"Gerrymandering is about district lines, not who supports which party."},
-      {t:"The two-step flow", why:"That is about how media messages spread."}
+      {t:"Partisan sorting", ok:true, why:"Each party’s supporters now come from a different group, but nobody’s opinions have moved."},
+      {t:"Ideological polarization", why:"People’s opinions on issues didn’t move apart."},
+      {t:"Gerrymandering", why:"Gerrymandering is about district lines, not about who supports which party."},
+      {t:"The two-step flow", why:"The two-step flow is about how messages from the media spread."}
     ]},
     {id:"e2u19-q71", lesson:"e2u19-l12", level:3, q:"A writer claims: “Social media alone caused polarization everywhere.” Which response is best supported by this unit?", options:[
-      {t:"Trends differ by country, the evidence on social media is mixed, and there are other possible causes.", ok:true, why:"Right. This brings together evidence from Lessons 11 and 12."},
-      {t:"The claim is proven by the 2023 feed experiments.", why:"Those experiments found no measurable short-term change in attitudes."},
-      {t:"Polarization has never been measured.", why:"It is measured in several ways, such as thermometers and voting scores."},
-      {t:"Polarization fell in every country, so there is nothing for social media or anything else to explain.", why:"It rose in some countries and fell in others."}
+      {t:"Trends differ by country, the evidence on social media is mixed, and there are other possible causes.", ok:true, why:"This response uses evidence from both Lesson 11 and Lesson 12."},
+      {t:"The claim is proven by the 2023 feed experiments.", why:"In those experiments, attitudes didn’t change measurably in the short term."},
+      {t:"Polarization has never been measured.", why:"Researchers do measure polarization, for example with feeling thermometers and voting scores."},
+      {t:"Polarization fell in every country, so there is nothing for social media or anything else to explain.", why:"Polarization rose in some countries and fell in others."}
     ]},
     {id:"e2u19-q72", lesson:"e2u19-l12", level:3, q:"Politicians in a parliament vote along party lines far more than 30 years ago, but surveys show most citizens’ issue opinions have changed little. How should this be described?", options:[
-      {t:"Elite polarization has grown more than mass polarization.", ok:true, why:"Correct. Politicians and citizens can polarize at different rates."},
-      {t:"Mass ideological polarization has grown sharply.", why:"Citizens’ opinions changed little."},
-      {t:"There is no polarization of any kind.", why:"Politicians’ voting shows elite polarization."},
-      {t:"The country has a dominant-party system.", why:"Nothing here says one party always wins."}
+      {t:"Elite polarization has grown more than mass polarization.", ok:true, why:"Politicians and citizens don’t have to polarize at the same rate."},
+      {t:"Mass ideological polarization has grown sharply.", why:"The citizens’ opinions have changed very little."},
+      {t:"There is no polarization of any kind.", why:"The politicians’ votes show elite polarization."},
+      {t:"The country has a dominant-party system.", why:"The question doesn’t say that one party always wins."}
     ]}
   ]
 });

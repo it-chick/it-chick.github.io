@@ -122,44 +122,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l1-x8", type:"spot", q:"Here is one line of HTML. Tap every **tag**: the instructions for the browser that visitors never see.", ask:"a tag", mono:true, after:1, parts:[
-      {t:"<h1>", flag:true, why:"The opening tag. It says a main heading starts here."},
-      {t:"Spring", flag:false, why:"Text that visitors see, part of the heading."},
+      {t:"<h1>", flag:true, why:"`<h1>` is the opening tag. It tells the browser that a main heading starts here."},
+      {t:"Spring", flag:false, why:"Visitors see the word “Spring” on the page. It’s part of the heading’s text."},
       " ",
-      {t:"plant", flag:false, why:"Text that visitors see."},
+      {t:"plant", flag:false, why:"“plant” is ordinary text that visitors read on the page."},
       " ",
-      {t:"swap", flag:false, why:"Text that visitors see."},
-      {t:"</h1>", flag:true, why:"The closing tag: the same word with a slash in front. It ends the heading."}
+      {t:"swap", flag:false, why:"“swap” is part of the heading’s text, so visitors see it."},
+      {t:"</h1>", flag:true, why:"`</h1>` is the closing tag. It has the same word with a slash in front, and it ends the heading."}
     ]},
     {id:"t2u1-l1-x9", type:"mcq", q:"Ana types `<p>Open every Saturday.<p>` and the page doesn’t look the way she expected. What is wrong with the second `<p>`?", after:1, options:[
-      {t:"It needs a slash, `</p>`, to close the paragraph", ok:true, why:"Right. A closing tag is the same word with a slash in front. Without the slash, `<p>` opens a second, empty paragraph instead of closing the first."},
-      {t:"It should be `<h1>`, because every line needs a heading", why:"A page can have many paragraphs and only one main heading. The problem is the missing slash."},
-      {t:"Tags must be written in capitals, `<P>`", why:"HTML tags are usually written in lowercase, and capitals don’t change their meaning. The slash is what’s missing."},
-      {t:"Nothing: an opening and a closing tag are written the same way", why:"They differ by one character: the closing tag has a `/` after the `<`."}
+      {t:"It needs a slash, `</p>`, to close the paragraph", ok:true, why:"A closing tag is the same word with a slash in front. Without the slash, `<p>` opens a second, empty paragraph instead of closing the first."},
+      {t:"It should be `<h1>`, because every line needs a heading", why:"A page can have many paragraphs but only one main heading, so this line is fine as a paragraph. The problem is the missing slash."},
+      {t:"Tags must be written in capitals, `<P>`", why:"HTML tags are usually written in lowercase, and capitals wouldn’t change their meaning. What’s missing is the slash."},
+      {t:"Nothing: an opening and a closing tag are written the same way", why:"The two tags differ by one character: the closing tag has a `/` after the `<`."}
     ]},
     {id:"t2u1-l1-x4", type:"sort", q:"MDN divides a website’s files into code, which the browser reads and follows, and assets, which it shows or offers. Sort these files.", buckets:["Code","Asset"], after:3, items:[
-      {t:"index.html", b:0, why:"HTML is code: the browser reads it to build the page’s structure."},
-      {t:"style.css", b:0, why:"CSS is code: the browser follows its rules to decide how things look."},
-      {t:"menu.js", b:0, why:"JavaScript is code: the browser runs it."},
-      {t:"cake.jpg", b:1, why:"A photo is an asset: shown on the page, not followed as instructions."},
-      {t:"opening-hours.pdf", b:1, why:"A PDF is an asset that the page links to or shows."},
-      {t:"title-font.woff2", b:1, why:"A font file is an asset. CSS (code) tells the browser to fetch and use it."}
+      {t:"index.html", b:0, why:"The browser reads HTML to build the page’s structure, so this file is code."},
+      {t:"style.css", b:0, why:"The browser follows the rules in a CSS file to decide how things look, so it’s code."},
+      {t:"menu.js", b:0, why:"The browser runs JavaScript, so this file is code."},
+      {t:"cake.jpg", b:1, why:"The browser shows a photo on the page but doesn’t follow it as instructions, so it’s an asset."},
+      {t:"opening-hours.pdf", b:1, why:"The page links to a PDF or shows it, so it’s an asset."},
+      {t:"title-font.woff2", b:1, why:"A font file is an asset. The CSS, which is code, tells the browser to fetch the font and use it."}
     ]},
-    {id:"t2u1-l1-x5", type:"number", q:"A page’s HTML links one style sheet and two script files, and contains five images. The style sheet asks for two font files. On a first visit with nothing saved from before, how many files does the browser request in total? (Ignore the small site icon many browsers ask for automatically.)", answer:11, tol:0, unit:"files", after:3, why:"1 HTML file + 1 style sheet + 2 scripts + 5 images + 2 fonts = **11**. Every file is a separate request, including the HTML itself and files named inside other files.", wrongs:[
-      {v:10, tol:0, why:"That misses one file, most likely the HTML page itself. It’s the first request of all."},
-      {v:9, tol:0, why:"That leaves out the two fonts. Files named inside the CSS need their own requests too."},
-      {v:8, tol:0, why:"That counts only the files named in the HTML (1 + 2 + 5). Add the HTML itself and the two fonts the CSS asks for."}
+    {id:"t2u1-l1-x5", type:"number", q:"A page’s HTML links one style sheet and two script files, and contains five images. The style sheet asks for two font files. On a first visit with nothing saved from before, how many files does the browser request in total? (Ignore the small site icon many browsers ask for automatically.)", answer:11, tol:0, unit:"files", after:3, why:"Add them up: 1 HTML file + 1 style sheet + 2 scripts + 5 images + 2 fonts = **11**. Every file is a separate request, including the HTML itself and the files named inside other files.", wrongs:[
+      {v:10, tol:0, why:"You’re missing one file. It’s most likely the HTML page itself, which is the first request of all."},
+      {v:9, tol:0, why:"You left out the two fonts. Files named inside the CSS need their own requests too."},
+      {v:8, tol:0, why:"You counted only the files named in the HTML (1 + 2 + 5). Add the HTML itself and the two fonts that the CSS asks for."}
     ], hint2:"Count the HTML too, and the files that the CSS file asks for."},
     {id:"t2u1-l1-x10", type:"mcq", q:"Kenji’s page has a heading, two paragraphs and `<img src=\"band.jpg\" alt=\"Our band on stage\">`. He forgot to put band.jpg on the server. What do visitors see?", after:3, options:[
-      {t:"The heading and paragraphs, and the words “Our band on stage” where the photo should be", ok:true, why:"Right. Each file is a separate request. Only the photo’s request fails, so only its part of the page is missing, and the browser shows the alt words instead."},
-      {t:"A blank page, because one file is missing", why:"The HTML arrived, so its heading and paragraphs still show. A missing photo affects only its own part."},
-      {t:"An error message in place of the whole page", why:"Browsers don’t replace a page because one image is missing. They show what they have."},
-      {t:"An old photo that the server picks instead", why:"The server can’t guess a different file. The browser shows the alt text in place of the missing photo."}
+      {t:"The heading and paragraphs, and the words “Our band on stage” where the photo should be", ok:true, why:"Each file is a separate request, and here only the photo’s request fails. The rest of the page still shows, and the browser puts the alt words where the photo should be."},
+      {t:"A blank page, because one file is missing", why:"The HTML arrived, so its heading and paragraphs still show. A missing photo only affects the spot where it should be."},
+      {t:"An error message in place of the whole page", why:"Browsers don’t replace a whole page because one image is missing. They show everything they did receive."},
+      {t:"An old photo that the server picks instead", why:"The server can’t guess a different file. The browser shows the alt text where the photo should be."}
     ]},
     {id:"t2u1-l1-x2", type:"mcq", q:"Lucía’s café page shows the menu in two columns on her laptop and one column on her phone. She didn’t make two versions. What explains it?", after:4, options:[
-      {t:"Each browser lays out the same files for its own screen width", ok:true, why:"Right. The server sends the same HTML and CSS to both devices. Layout happens in each browser, so the CSS can adapt to the space available (Unit 3 shows how)."},
-      {t:"The server sends a different picture of the page to each device", why:"Servers send files of code and assets, not pictures of pages. Both devices got the same files."},
-      {t:"Her phone is showing an old copy that it saved earlier", why:"An old copy would be the same files, laid out the same way for the same screen. The difference comes from the screen width."},
-      {t:"Phones can’t display two columns", why:"Phones can show columns perfectly well. The page’s CSS chose one column because the screen is narrow."}
+      {t:"Each browser lays out the same files for its own screen width", ok:true, why:"The server sends the same HTML and CSS to both devices. Each browser does its own layout, so the CSS can adapt to the space available (Unit 3 shows how)."},
+      {t:"The server sends a different picture of the page to each device", why:"Servers send files of code and assets, not pictures of pages. Both of her devices got the same files."},
+      {t:"Her phone is showing an old copy that it saved earlier", why:"An old copy would contain the same files, and her phone would lay them out in the same way. The difference comes from the screen width."},
+      {t:"Phones can’t display two columns", why:"Phones can show columns perfectly well. Lucía’s CSS chose one column because the screen is narrow."}
     ]},
     {id:"t2u1-l1-x7", type:"explain", q:"Explain why the same web page can look different on a phone and on a laptop, using what the server actually sends.", hint:"Think of a recipe sent by mail: where is the cake actually baked?", model:"The server doesn’t send a finished page. It sends files. These are the HTML, plus the CSS, JavaScript, images and fonts that the HTML names. Each file has its own request. The visitor’s browser then builds the page itself. This process is called rendering. It is like a cake baked from a mailed recipe in the visitor’s own kitchen. Each browser lays out the page for its own screen size, fonts and settings. So a narrow phone and a wide laptop show different layouts from the very same files.", points:["Says the server sends files, not a finished page","Says the browser fetches the other files the HTML names","Says the browser builds (renders) the page on the visitor’s device","Links the difference to each device’s screen, fonts or settings"]}
    ],
@@ -293,42 +293,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l1-x1", type:"order", q:"Put these steps in the order they happen when Kenji opens `https://garden.example/events/` for the first time.", after:0, items:[
-      {t:"The browser looks up the IP address of garden.example", why:"Before it can send anything, the browser needs the server’s address; DNS turns the name into one."},
-      {t:"The browser sends GET /events/ to the server", why:"With a secure connection open, it asks for the page at that path."},
-      {t:"The server replies 200 OK with the HTML of events/index.html", why:"The address ends in a folder, so the server sends that folder’s index.html."},
-      {t:"The browser reads the HTML and requests the style sheet and photos it names", why:"Only after reading the HTML does the browser know which other files the page needs."},
-      {t:"The browser lays out and paints the page", why:"Layout needs the HTML and the CSS, so drawing comes after they’ve arrived (browsers start as early as they can, but this is the final step)."}
+      {t:"The browser looks up the IP address of garden.example", why:"The browser needs the server’s address before it can send anything. DNS turns the name garden.example into that address."},
+      {t:"The browser sends GET /events/ to the server", why:"Once a secure connection is open, the browser asks for the page at that path."},
+      {t:"The server replies 200 OK with the HTML of events/index.html", why:"Kenji’s address ends in a folder, so the server sends that folder’s index.html."},
+      {t:"The browser reads the HTML and requests the style sheet and photos it names", why:"The browser only finds out which other files the page needs by reading the HTML."},
+      {t:"The browser lays out and paints the page", why:"The browser needs the HTML and the CSS for the layout, so it draws the page after they’ve arrived. (Browsers start as early as they can, but this is the final step.)"}
     ]},
     {id:"t2u1-l1-x6", type:"mcq", q:"Tomás publishes his site’s folder as it is on his laptop. Which file does a simple web server send for `https://tomas-art.example/gallery/`?", after:1, options:[
-      {t:"gallery/index.html", ok:true, why:"Right. An address ending in a folder makes most servers send that folder’s index.html."},
-      {t:"gallery.html at the top of the site", why:"That file would have the address /gallery.html. The slash at the end points into a folder called gallery."},
-      {t:"A list of every file in the gallery folder", why:"Some servers can show folder lists, but they normally send index.html when it exists, and many hosts never show lists."},
-      {t:"The site’s home page, index.html at the top", why:"The home page is the index.html at the top. /gallery/ asks for the one inside the gallery folder."}
+      {t:"gallery/index.html", ok:true, why:"When an address ends in a folder, most servers send that folder’s index.html."},
+      {t:"gallery.html at the top of the site", why:"That file would have the address /gallery.html. The slash at the end of Tomás’s address points into a folder called gallery."},
+      {t:"A list of every file in the gallery folder", why:"Some servers can show a list of the files, but they normally send index.html when it exists. Many hosts never show lists."},
+      {t:"The site’s home page, index.html at the top", why:"The home page is the index.html at the top of the site. The address /gallery/ asks for the one inside the gallery folder."}
     ]},
     {id:"t2u1-l6-x1", type:"mcq", q:"Zainab uploads her price list as `prices`, with no extension. Visitors who open its address get a download instead of a page. Why?", after:2, options:[
-      {t:"Without `.html`, the host doesn’t label it as `text/html`", ok:true, why:"Right. Hosts choose the content type from the extension. With no extension, the label is unknown, so the browser downloads the file. Rename it `prices.html`."},
-      {t:"The file is too large to show in a browser", why:"Size doesn’t make a browser download a page. The missing extension gives it the wrong label."},
-      {t:"Her HTML has a mistake in the first line", why:"HTML mistakes change how a page looks; they don’t turn it into a download. The browser never read it as HTML."},
-      {t:"Browsers only show files called index.html", why:"Browsers show any file labeled `text/html`, whatever its name."}
+      {t:"Without `.html`, the host doesn’t label it as `text/html`", ok:true, why:"Hosts choose the content type from the extension. Zainab’s file has none, so its label is unknown and the browser downloads it. She should rename it `prices.html`."},
+      {t:"The file is too large to show in a browser", why:"A large file can still open as a page. Her file has the wrong label because its extension is missing."},
+      {t:"Her HTML has a mistake in the first line", why:"Mistakes in the HTML can change how a page looks, but they don’t turn it into a download. The browser never read this file as HTML."},
+      {t:"Browsers only show files called index.html", why:"Browsers show any file that’s labeled `text/html`, whatever its name is."}
     ]},
     {id:"t2u1-l1-x3", type:"match", q:"Priya opens her browser’s tools and sees these status codes next to files from her own site. Match each code to what it most likely means.", after:3, pairs:[
-      ["`200`","The file was found and sent","200 OK is the normal, successful answer."],
-      ["`304`","The browser’s saved copy is still current","304 Not Modified tells the browser to reuse its saved copy. Not an error."],
-      ["`404`","Her code points to a file that isn’t there","Not Found: the address in her HTML or CSS doesn’t match a real file name or folder."],
-      ["`301`","The file has moved to a new address","Moved Permanently: the browser follows the new address by itself, but she should update her link."],
-      ["`500`","A program on the server failed","5xx codes are server-side problems, not mistakes in a path."]
+      ["`200`","The file was found and sent","200 OK is the normal answer when everything worked."],
+      ["`304`","The browser’s saved copy is still current","304 Not Modified tells the browser to reuse the copy it saved earlier. It isn’t an error."],
+      ["`404`","Her code points to a file that isn’t there","404 means Not Found. The address in Priya’s HTML or CSS doesn’t match a real file name or folder."],
+      ["`301`","The file has moved to a new address","301 means Moved Permanently. The browser goes to the new address by itself, but Priya should still update her link."],
+      ["`500`","A program on the server failed","Codes that start with 5 mean that something went wrong on the server. A mistake in a path wouldn’t cause them."]
     ]},
     {id:"t2u1-l6-x2", type:"sort", q:"Which family does each status code belong to? Use the first digit.", buckets:["Success (2xx)","Redirect (3xx)","Request problem (4xx)","Server problem (5xx)"], after:3, items:[
-      {t:"200", b:0, why:"It starts with 2: success."},
-      {t:"301", b:1, why:"It starts with 3: the file is at another address."},
-      {t:"304", b:1, why:"It starts with 3. The browser is sent to its own saved copy instead of a new download."},
-      {t:"404", b:2, why:"It starts with 4: a problem with the request, here an address with no file."},
-      {t:"403", b:2, why:"It starts with 4: the request isn’t allowed (403 Forbidden). You don’t need to learn this one, only its family."},
-      {t:"503", b:3, why:"It starts with 5: a problem on the server, here that it is too busy or down for maintenance."}
+      {t:"200", b:0, why:"200 starts with 2, so the request was a success."},
+      {t:"301", b:1, why:"301 starts with 3. The file is now at another address, so the browser is redirected there."},
+      {t:"304", b:1, why:"304 starts with 3. The browser is sent to its own saved copy and doesn’t need a new download."},
+      {t:"404", b:2, why:"404 starts with 4, so the problem is in the request. Here, there’s no file at the address it asked for."},
+      {t:"403", b:2, why:"403 starts with 4. It means Forbidden: the server doesn’t allow this request. You don’t need to learn this code, only its family."},
+      {t:"503", b:3, why:"503 starts with 5, so the problem is on the server. Here, the server is too busy or down for maintenance."}
     ]},
-    {id:"t2u1-l6-x3", type:"number", q:"A page’s HTML names one style sheet, one script and four images. How many requests does the browser make on a first visit with nothing saved from before?", answer:7, tol:0, unit:"requests", after:4, why:"1 for the HTML itself + 1 style sheet + 1 script + 4 images = **7**.", wrongs:[
-      {v:6, tol:0, why:"That counts only the files the HTML names. The HTML page is a request too, the first one."},
-      {v:4, tol:0, why:"That counts only the images. The style sheet, the script and the HTML each need a request too."}
+    {id:"t2u1-l6-x3", type:"number", q:"A page’s HTML names one style sheet, one script and four images. How many requests does the browser make on a first visit with nothing saved from before?", answer:7, tol:0, unit:"requests", after:4, why:"Count 1 for the HTML itself + 1 style sheet + 1 script + 4 images = **7**.", wrongs:[
+      {v:6, tol:0, why:"You counted only the files that the HTML names. The HTML page is a request too, and it’s the first one."},
+      {v:4, tol:0, why:"You counted only the images. The style sheet, the script and the HTML each need a request too."}
     ], hint2:"Start with 1 for the HTML file, then add one for each file it names."},
     {id:"t2u1-l6-x4", type:"explain", q:"Sione’s page shows a photo of his club’s logo on his laptop, but online the logo is missing. His browser’s tools show `404` next to `Logo.png`. Explain what 404 means and how he should start looking for the cause.", size:"2–3 sentences", hint:"What is the server saying with 404? What should he compare?", model:"404 Not Found means the server looked at the address the browser asked for and found no file there. It is the server answering correctly, not the site being broken or hacked. Sione should compare the address in his code, letter by letter, with the real file name and folder on the server, including capital letters and the extension. He should also check that he uploaded the file.", points:["Says 404 means no file at that address","Says it is not a broken or hacked site","Says to compare the address in the code with the real file name and folder","Mentions capital letters, the extension, or checking the upload"]}
    ],
@@ -452,50 +452,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l2-x1", type:"sort", q:"Ana is building a page for her community choir. Which language does each job?", buckets:["HTML","CSS","JavaScript"], after:0, items:[
-      {t:"Mark “Spring concert” as the main heading", b:0, why:"Saying what a piece of content **is** (the main heading) is HTML’s job: `<h1>`."},
-      {t:"Make every heading dark green", b:1, why:"Color is presentation, so it belongs in a CSS rule."},
-      {t:"Show the list of rehearsal dates as a list", b:0, why:"Structure (this is a list, these are its items) is HTML."},
-      {t:"Use a larger font on wide screens", b:1, why:"Appearance that adapts to screen size is done with CSS."},
-      {t:"Show “Thanks!” when someone taps the Join button", b:2, why:"Reacting to a tap by changing the page is behavior: JavaScript."},
-      {t:"Count how many tickets are in the cart and show the total", b:2, why:"Calculating and updating is programming, which only JavaScript of the three can do."}
+      {t:"Mark “Spring concert” as the main heading", b:0, why:"HTML says what a piece of content **is**. Here it’s the main heading, so Ana marks it with `<h1>`."},
+      {t:"Make every heading dark green", b:1, why:"Color is about how things look, so it belongs in a CSS rule."},
+      {t:"Show the list of rehearsal dates as a list", b:0, why:"HTML gives the page its structure. It tells the browser that this is a list and that these are its items."},
+      {t:"Use a larger font on wide screens", b:1, why:"CSS controls how a page looks, and it can also adapt the look to the size of the screen."},
+      {t:"Show “Thanks!” when someone taps the Join button", b:2, why:"The page has to change when someone taps the button. That’s behavior, so it needs JavaScript."},
+      {t:"Count how many tickets are in the cart and show the total", b:2, why:"Counting tickets and updating the total takes programming, and JavaScript is the only one of the three that can do it."}
     ]},
     {id:"t2u1-l2-x8", type:"spot", q:"Tap every **property** in these two CSS rules: the name of the thing a declaration changes.", ask:"a property", mono:true, after:2, parts:[
-      {t:"h1", flag:false, why:"The selector: it chooses which elements the rule styles."},
+      {t:"h1", flag:false, why:"`h1` is the selector. It chooses which elements the rule styles."},
       " { ",
-      {t:"color", flag:true, why:"A property: the text color is what this declaration changes."},
+      {t:"color", flag:true, why:"`color` is a property. This declaration changes the text color."},
       ": ",
-      {t:"teal", flag:false, why:"A value: what the color changes to."},
+      {t:"teal", flag:false, why:"`teal` is a value. It says what the color changes to."},
       "; }\n",
-      {t:"button", flag:false, why:"The selector of the second rule."},
+      {t:"button", flag:false, why:"`button` is the selector of the second rule. It chooses the elements to style."},
       " { ",
-      {t:"background", flag:true, why:"A property: the color behind the button’s label."},
+      {t:"background", flag:true, why:"`background` is a property. It’s the color behind the button’s label."},
       ": ",
-      {t:"gold", flag:false, why:"A value: what the background changes to."},
+      {t:"gold", flag:false, why:"`gold` is a value. It says what the background changes to."},
       "; }"
     ]},
     {id:"t2u1-l2-x9", type:"match", q:"Match each part of the rule `p { color: navy; }` to its job.", after:2, pairs:[
-      ["`p`","Chooses which elements to style","The selector: here, every paragraph."],
-      ["`color`","Names what to change","The property, before the colon."],
-      ["`navy`","Says what to change it to","The value, after the colon."],
-      ["`;`","Ends the declaration","The semicolon separates one declaration from the next."]
+      ["`p`","Chooses which elements to style","`p` is the selector. In this rule it chooses every paragraph."],
+      ["`color`","Names what to change","`color` is the property. It comes before the colon and names what you want to change."],
+      ["`navy`","Says what to change it to","`navy` is the value. It comes after the colon and says what the new color is."],
+      ["`;`","Ends the declaration","The semicolon separates this declaration from the next one."]
     ]},
     {id:"t2u1-l2-x11", type:"mcq", q:"In `document.querySelector(\"#msg\")`, what does the `#` mean?", after:3, options:[
-      {t:"Find the element whose id is msg", ok:true, why:"Right. In `querySelector`, `#` means id, so this finds the element with `id=\"msg\"`."},
-      {t:"Turn msg into a number", why:"`#` has nothing to do with numbers here. It means id."},
+      {t:"Find the element whose id is msg", ok:true, why:"In `querySelector`, `#` means id, so this line finds the element with `id=\"msg\"`."},
+      {t:"Turn msg into a number", why:"`#` can stand for a number in everyday writing, but here it means id."},
       {t:"Ignore the rest of the line", why:"`#` doesn’t switch anything off in JavaScript. Inside these quotes it means id."},
-      {t:"Find every paragraph on the page", why:"That would be `querySelector(\"p\")`, and it finds only the first one. `#msg` finds the element named msg."}
+      {t:"Find every paragraph on the page", why:"To look for a paragraph you’d write `querySelector(\"p\")`, and even that finds only the first one. `#msg` finds the element with the id msg."}
     ]},
     {id:"t2u1-l2-x10", type:"mcq", q:"Hana’s page has `<p id=\"out\">…</p>` and `<button id=\"go\">Join</button>`, plus this script. What happens when a visitor taps **Join**?\n\n`const go = document.querySelector(\"#go\");`\n`const out = document.querySelector(\"#out\");`\n`go.addEventListener(\"click\", () => { out.textContent = \"Thanks!\"; });`", after:3, options:[
-      {t:"The paragraph’s text changes to Thanks!", ok:true, why:"Right. The script finds the button and the paragraph, waits for a click, then replaces the paragraph’s text."},
-      {t:"The button’s label changes to Thanks!", why:"The code changes `out`, the paragraph. The button only starts the change."},
-      {t:"A new page called Thanks opens", why:"`textContent` changes text on this page; nothing opens."},
-      {t:"Nothing, because the script runs only once when the page opens", why:"`addEventListener` makes the code between the braces run on every click."}
+      {t:"The paragraph’s text changes to Thanks!", ok:true, why:"The script finds the button and the paragraph, then waits for a click. When the click comes, it replaces the paragraph’s text."},
+      {t:"The button’s label changes to Thanks!", why:"The code changes `out`, which is the paragraph. The button only starts the change."},
+      {t:"A new page called Thanks opens", why:"`textContent` changes text on the page that’s already open. It doesn’t open a new one."},
+      {t:"Nothing, because the script runs only once when the page opens", why:"The script does run once when the page opens, but `addEventListener` makes the code between the braces run on every click."}
     ]},
     {id:"t2u1-l2-x12", type:"order", q:"Put the jobs of the café script in the order the script does them.", after:3, items:[
-      {t:"Find the button with id btn", why:"First the script needs the button, so it can listen to it."},
-      {t:"Find the paragraph with id msg", why:"It also needs the paragraph it will change."},
-      {t:"Wait for a click on the button", why:"`addEventListener` sets up the waiting."},
-      {t:"Change the paragraph’s text to Good morning!", why:"The change happens only after a click: find, wait, change."}
+      {t:"Find the button with id btn", why:"The script has to find the button first, so that it can listen to it."},
+      {t:"Find the paragraph with id msg", why:"The script also needs to find the paragraph that it’s going to change."},
+      {t:"Wait for a click on the button", why:"`addEventListener` tells the script to wait for a click."},
+      {t:"Change the paragraph’s text to Good morning!", why:"The text changes only after a click, so this step comes last."}
     ]}
    ],
    apply:{intro:"Build a tiny page of your own in all three languages. You can do all of it in the Web Lab.", tasks:[
@@ -617,42 +617,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l2-x2", type:"match", q:"Match each line of code to what it does.", after:0, pairs:[
-      ["`<h1>Café Luna</h1>`","Marks the page’s main heading","HTML tags say what content is; `h1` is the top-level heading."],
-      ["`h1 { color: teal; }`","Colors main headings teal","A CSS rule: the selector `h1`, then a declaration setting `color`."],
-      ["`<link rel=\"stylesheet\" href=\"style.css\">`","Connects a CSS file to the page","The `link` element in the head loads a style sheet."],
-      ["`<script src=\"script.js\" defer><\/script>`","Loads JavaScript and runs it after the HTML is read","`src` names the file; `defer` waits until the HTML has been read."],
-      ["`button.addEventListener(\"click\", …)`","Runs code whenever the button is clicked","JavaScript: wait for an event, then react."]
+      ["`<h1>Café Luna</h1>`","Marks the page’s main heading","HTML tags say what each piece of content is, and `h1` is the top-level heading."],
+      ["`h1 { color: teal; }`","Colors main headings teal","In this CSS rule, the selector `h1` comes first, and then a declaration sets the `color`."],
+      ["`<link rel=\"stylesheet\" href=\"style.css\">`","Connects a CSS file to the page","The `link` element in the head of the page loads a style sheet."],
+      ["`<script src=\"script.js\" defer><\/script>`","Loads JavaScript and runs it after the HTML is read","`src` names the file to load, and `defer` makes the script wait until the HTML has been read."],
+      ["`button.addEventListener(\"click\", …)`","Runs code whenever the button is clicked","This line of JavaScript waits for an event, here a click, and then reacts to it."]
     ]},
     {id:"t2u1-l2-x3", type:"mcq", q:"Tomás opens his page and sees a plain serif font, blue underlined links and none of his colors, though the text is all there. What’s the most likely cause?", after:1, options:[
-      {t:"The browser didn’t load his CSS file", ok:true, why:"Right. All content present but default styles is the sign of missing CSS, often from a wrong path or file name. Check the `href` in the `<link>` against the real file name and folder."},
-      {t:"His JavaScript has a syntax error", why:"A broken script stops behavior, but it doesn’t remove CSS. The colors would still show."},
-      {t:"His HTML file is missing", why:"Without HTML there would be no text at all. The content is there, so the HTML loaded."},
-      {t:"His internet connection is too slow for colors", why:"Colors aren’t separate downloads; they’re in the CSS. If the CSS arrived, they’d appear."}
+      {t:"The browser didn’t load his CSS file", ok:true, why:"If all the content is there but the styles are the browser’s default ones, the CSS is missing. The cause is often a wrong path or file name. Tomás should check the `href` in the `<link>` against the real file name and folder."},
+      {t:"His JavaScript has a syntax error", why:"A broken script stops the page’s behavior, but it doesn’t remove the CSS. His colors would still show."},
+      {t:"His HTML file is missing", why:"Without the HTML, Tomás wouldn’t see any text at all. The content is there, so the HTML loaded."},
+      {t:"His internet connection is too slow for colors", why:"Colors aren’t downloaded separately, because they’re written in the CSS. If the CSS had arrived, his colors would appear."}
     ]},
     {id:"t2u1-l2-x4", type:"spot", q:"Mei’s heading is neither brown nor the size she set, but her paragraphs do have the right line spacing. Tap every declaration that the browser ignores.", ask:"ignored by the browser", mono:true, after:3, parts:[
-      {t:"h1 {", flag:false, why:"The selector is fine: it targets the main heading."}, "\n  ",
-      {t:"color: #8a3b12", flag:true, why:"There’s no semicolon after the color, so the browser reads it together with the next line as one invalid value, and drops it."}, "\n  ",
-      {t:"font-size: 40px;", flag:true, why:"This line is correct on its own, but it was swallowed into the broken `color` value above, so it’s ignored too."}, "\n}\n",
-      {t:"p {", flag:false, why:"A valid selector for paragraphs."}, "\n  ",
-      {t:"line-height: 1.5;", flag:false, why:"Valid and in its own rule, so it applies. That’s why the paragraphs look right."}, "\n}"
+      {t:"h1 {", flag:false, why:"This selector is fine. It chooses the main heading."}, "\n  ",
+      {t:"color: #8a3b12", flag:true, why:"There’s no semicolon after the color, so the browser reads it together with the next line as one invalid value and ignores both."}, "\n  ",
+      {t:"font-size: 40px;", flag:true, why:"This line is correct on its own. But the semicolon above it is missing, so the browser reads it as part of the broken `color` value and ignores it too."}, "\n}\n",
+      {t:"p {", flag:false, why:"`p` is a valid selector for paragraphs."}, "\n  ",
+      {t:"line-height: 1.5;", flag:false, why:"This declaration is valid and sits in its own rule, so the browser applies it. You can see that in Mei’s paragraphs, which look right."}, "\n}"
     ]},
     {id:"t2u1-l7-x1", type:"mcq", q:"What does `console.log(\"Saved\");` do?", after:4, options:[
-      {t:"Writes the word Saved into the browser’s Console, for the maker to read", ok:true, why:"Right. Visitors don’t see the Console. Makers use `console.log` to check what their code is doing."},
-      {t:"Shows Saved on the page for visitors", why:"To change the page, a script sets something like `textContent`. `console.log` writes only to the Console."},
-      {t:"Saves the page to the server", why:"It only writes a message. Nothing is saved anywhere."},
-      {t:"Stops the script", why:"It writes a message and the script carries on with the next line."}
+      {t:"Writes the word Saved into the browser’s Console, for the maker to read", ok:true, why:"Visitors don’t normally see the Console. The people who make a page use `console.log` to check what their code is doing."},
+      {t:"Shows Saved on the page for visitors", why:"To change the page, a script has to set something like `textContent`. `console.log` writes only to the Console."},
+      {t:"Saves the page to the server", why:"`console.log` only writes a message. It doesn’t save anything anywhere, even though the message says “Saved”."},
+      {t:"Stops the script", why:"`console.log` writes its message, and then the script carries on with the next line."}
     ]},
     {id:"t2u1-l2-x5", type:"mcq", q:"Kenji puts `<script src=\"script.js\"><\/script>` in his page’s `<head>`. Chrome’s Console says: `Cannot read properties of null (reading 'addEventListener')`. What happened?", after:4, options:[
-      {t:"The script ran before the browser had read the button", ok:true, why:"Right. Without `defer`, a script in the head runs as soon as it arrives, before the body is read. `querySelector` returned `null`. Add `defer`, or move the script to the end of the body."},
-      {t:"The file script.js doesn’t exist, so the browser can’t find it", why:"If the file were missing, none of it would run, and the Console would say that the file failed to load. This error came from code that did run."},
-      {t:"Buttons can’t be used with JavaScript", why:"They can; this error is about timing, not about buttons."},
-      {t:"There’s a missing semicolon in the CSS", why:"CSS mistakes never produce JavaScript errors; the browser skips them silently."}
+      {t:"The script ran before the browser had read the button", ok:true, why:"Without `defer`, a script in the head runs as soon as it arrives, before the browser reads the body. So `querySelector` found no button and returned `null`. Kenji can add `defer` or move the script to the end of the body."},
+      {t:"The file script.js doesn’t exist, so the browser can’t find it", why:"If the file were missing, none of its code would run, and the Console would say that the file failed to load. This error came from code that did run."},
+      {t:"Buttons can’t be used with JavaScript", why:"JavaScript works with buttons all the time. Kenji’s error has to do with timing."},
+      {t:"There’s a missing semicolon in the CSS", why:"A CSS mistake never causes a JavaScript error. The browser skips the bad CSS without telling you."}
     ]},
     {id:"t2u1-l2-x6", type:"mcq", q:"Line 5 of a 20-line script is missing a closing bracket. Which lines run?", after:4, options:[
-      {t:"None of them: a syntax error stops the whole script from running", ok:true, why:"Right. The browser must understand the whole file before running any of it. A syntax error means it can’t, so nothing in that script runs. Other, separate scripts on the page still run."},
-      {t:"Lines 1 to 4, then it stops", why:"That’s how an error **while running** behaves. A syntax error is found before running starts, so even lines 1 to 4 don’t run."},
-      {t:"All except line 5", why:"JavaScript doesn’t skip a bad line the way CSS skips a bad declaration."},
-      {t:"All of them; the browser repairs the bracket", why:"Browsers repair broken HTML, but not broken JavaScript."}
+      {t:"None of them: a syntax error stops the whole script from running", ok:true, why:"The browser has to understand the whole file before it runs any of it. With a syntax error it can’t, so nothing in that script runs. Other, separate scripts on the page still run."},
+      {t:"Lines 1 to 4, then it stops", why:"You’re thinking of an error that happens **while running**. The browser finds a syntax error before it starts, so even lines 1 to 4 don’t run."},
+      {t:"All except line 5", why:"CSS skips a bad declaration and carries on, but JavaScript doesn’t skip a bad line like that."},
+      {t:"All of them; the browser repairs the bracket", why:"Browsers repair broken HTML, but they don’t repair broken JavaScript."}
     ]},
     {id:"t2u1-l2-x7", type:"explain", q:"On a slow connection, a café’s CSS and JavaScript files fail to load, but the HTML arrives. Explain what visitors see, and why makers put essential content such as opening hours in the HTML.", hint:"What is each language’s job? Which one is the page itself?", model:"Each language has its own job. HTML says what the content is. CSS decides how it looks. JavaScript makes it respond. Because they are separate, the page degrades instead of disappearing. Without CSS, visitors still get all the content in the browser’s default styles: a basic font, big headings, blue underlined links, one long column. Without JavaScript, buttons don’t respond. That is why essential content goes in the HTML. Opening hours written there reach every visitor. Hours added only by a script are lost if the script fails. This is progressive enhancement.", points:["Names the three jobs: content (HTML), look (CSS), behavior (JavaScript)","Says the content still shows, plainly styled, without CSS","Says interactive parts stop working without JavaScript","Says essential content belongs in the HTML (progressive enhancement)"]}
    ],
@@ -770,37 +770,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l3-x1", type:"sort", q:"Rodrigo, who studied art and is putting his drawings online, is tidying his portfolio folder before publishing. Which names are safe as they are, and which should he rename?", buckets:["Safe as it is","Rename it"], after:3, items:[
-      {t:"index.html", b:0, why:"The standard home-page name, lowercase, with its extension."},
-      {t:"Team Photo.JPG", b:1, why:"A space and capital letters: rename to something like `team-photo.jpg`."},
-      {t:"contact-us.html", b:0, why:"Lowercase, words joined by a hyphen, correct extension."},
-      {t:"café-menu.html", b:1, why:"The accented é is changed into a code in addresses and can be stored differently by different systems. `cafe-menu.html` is safer."},
+      {t:"index.html", b:0, why:"`index.html` is the standard name for a home page. It’s in lowercase and has its extension."},
+      {t:"Team Photo.JPG", b:1, why:"This name has a space and capital letters. Rodrigo could rename it to something like `team-photo.jpg`."},
+      {t:"contact-us.html", b:0, why:"This name is in lowercase, a hyphen joins the words, and the extension is right."},
+      {t:"café-menu.html", b:1, why:"In an address, the accented é is changed into a code, and different systems can store it differently. `cafe-menu.html` is safer."},
       {t:"spring-fair-2026.jpg", b:0, why:"Lowercase letters, digits and hyphens are all safe in addresses."},
-      {t:"q&a.html", b:1, why:"`&` has a special meaning in URLs. Use `faq.html`."},
-      {t:"about", b:1, why:"No extension, so a host may not know it’s HTML. Name it `about.html`."}
+      {t:"q&a.html", b:1, why:"`&` has a special meaning in URLs, so `faq.html` would be a better name."},
+      {t:"about", b:1, why:"This name has no extension, so a host may not know that the file is HTML. Rodrigo should name it `about.html`."}
     ]},
     {id:"t2u1-l3-x9", type:"mcq", q:"Mei double-clicks `index.html` in her project folder. The address bar shows `file:///Users/mei/site/index.html`. She sends this address to her brother. What happens when he opens it?", after:2, options:[
-      {t:"It doesn’t work: a file URL points into Mei’s own computer", ok:true, why:"Right. A `file:///` address reads straight from the drive of the device it is opened on. Her brother’s browser looks on his device and finds nothing. Mei needs to publish the site first."},
-      {t:"He sees the page, because it’s a valid address", why:"It’s valid only on Mei’s computer. No server is involved."},
-      {t:"He sees it after Mei’s computer uploads it for him automatically", why:"Nothing is uploaded; a file URL never involves a server."},
-      {t:"It works if they use the same browser", why:"The browser doesn’t matter; the file isn’t on his device."}
+      {t:"It doesn’t work: a file URL points into Mei’s own computer", ok:true, why:"A `file:///` address reads from the drive of the device you open it on. Her brother’s browser looks on his own device and finds nothing. Mei needs to publish the site first."},
+      {t:"He sees the page, because it’s a valid address", why:"This address works only on Mei’s own computer, because it doesn’t lead to a server."},
+      {t:"He sees it after Mei’s computer uploads it for him automatically", why:"Opening a file URL doesn’t upload anything, and there’s no server involved."},
+      {t:"It works if they use the same browser", why:"Using the same browser doesn’t help, because the file isn’t on his device."}
     ]},
     {id:"t2u1-l3-x10", type:"match", q:"Each file name causes a different problem online. Match the name to its problem.", after:3, pairs:[
-      ["`Banner.JPG` (HTML says `banner.jpg`)","The capitals don’t match, so most servers answer 404","Most web servers are case-sensitive."],
-      ["`event photos.html`","The space turns into %20 in the address","Spaces are encoded, which makes links easy to get wrong."],
-      ["`tips#3.html`","Everything from # is treated as a place inside a page","The browser asks the server only for `tips`."],
-      ["`contact`","The host can’t tell it’s an HTML page","No extension, so no `text/html` content type."]
+      ["`Banner.JPG` (HTML says `banner.jpg`)","The capitals don’t match, so most servers answer 404","Most web servers are case-sensitive, so they see `Banner.JPG` and `banner.jpg` as two different names."],
+      ["`event photos.html`","The space turns into %20 in the address","Spaces are turned into a code in addresses, and that makes links easy to get wrong."],
+      ["`tips#3.html`","Everything from # is treated as a place inside a page","The browser stops at the # and asks the server only for `tips`."],
+      ["`contact`","The host can’t tell it’s an HTML page","This name has no extension, so the host doesn’t give it the content type `text/html`."]
     ]},
     {id:"t2u1-l3-x6", type:"mcq", q:"Oluwaseun right-clicked in File Explorer, chose **New → Text Document**, renamed it `index.html` and typed his page into it with Notepad. File Explorer shows `index.html`, but when he opens it, the browser shows his tags as plain text instead of a page. What’s the most likely cause?", after:4, options:[
-      {t:"It’s really index.html.txt, with the .txt hidden", ok:true, why:"Right. Windows hides known extensions by default, so renaming “New Text Document.txt” only changed the part before the hidden .txt. The browser sees .txt and shows plain text. Turn on file name extensions and rename it to index.html (or save from Notepad with Save as type set to All files)."},
-      {t:"Notepad can’t write HTML", why:"Notepad saves plain text, which is exactly what HTML is. The problem is the hidden extension."},
-      {t:"He needs to upload it before it works", why:"HTML files open fine from your own computer. This is about the file’s real name."},
-      {t:"The browser doesn’t support HTML files from Windows", why:"Every browser opens local HTML files; it’s treating this one as text because of its extension."}
+      {t:"It’s really index.html.txt, with the .txt hidden", ok:true, why:"Windows hides known extensions by default. Oluwaseun renamed “New Text Document.txt”, but he only changed the part before the hidden .txt. The browser sees .txt and shows plain text. He should turn on file name extensions and rename it to index.html (or save from Notepad with Save as type set to All files)."},
+      {t:"Notepad can’t write HTML", why:"Notepad saves plain text, and HTML is plain text, so Notepad is fine. The problem is the hidden extension."},
+      {t:"He needs to upload it before it works", why:"HTML files open fine from your own computer. Here, the file’s real name is the problem."},
+      {t:"The browser doesn’t support HTML files from Windows", why:"Every browser opens HTML files from your own computer. This one is shown as text because of its extension."}
     ]},
     {id:"t2u1-l3-x11", type:"mcq", q:"Kofi’s page works on his Mac. Online, the photo `Beach.jpg` is missing. His HTML says `<img src=\"beach.jpg\" alt=\"The beach at sunset\">`. What is the best fix?", after:4, options:[
-      {t:"Rename the file to `beach.jpg`, all lowercase, and upload it again", ok:true, why:"Right. On most servers, `Beach.jpg` and `beach.jpg` are different names. Lowercase names avoid the mismatch for good."},
-      {t:"Change the alt text to match the file name", why:"The alt text is only the description. The browser looks for the file named in `src`."},
-      {t:"Use a different browser to test the page", why:"Every visitor’s browser asks the server for `beach.jpg`, and the server doesn’t have a file with exactly that name."},
-      {t:"Nothing: it works on his Mac, so the problem must be on the host’s side", why:"His Mac ignores capital letters in names; most servers don’t. The mismatch is in his files."}
+      {t:"Rename the file to `beach.jpg`, all lowercase, and upload it again", ok:true, why:"On most servers, `Beach.jpg` and `beach.jpg` are different names. If Kofi always uses lowercase names, this can’t happen again."},
+      {t:"Change the alt text to match the file name", why:"The alt text only describes the photo. The browser looks for the file that’s named in `src`."},
+      {t:"Use a different browser to test the page", why:"Every visitor’s browser asks the server for `beach.jpg`, and the server doesn’t have a file with that name. A different browser would ask for the same thing."},
+      {t:"Nothing: it works on his Mac, so the problem must be on the host’s side", why:"Kofi’s Mac ignores capital letters in file names, but most servers don’t. The two names in his own files don’t match."}
     ]}
    ],
    apply:{intro:"Make the project folder ready for real work, and practice safe names.", tasks:[
@@ -922,35 +922,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l3-x2", type:"match", q:"The garden club’s page `events/spring.html` needs to point at each of these files. Match each target to the path written in spring.html.", after:0, pairs:[
-      ["The home page, `index.html` at the top of the site","`../index.html`","Up one folder from events/ to the top, then the file."],
-      ["The logo, in `images/` at the top","`../images/logo.png`","Up one folder, then down into images."],
-      ["A photo in `events/photos/`","`photos/stall.jpg`","photos/ is inside events/, where spring.html already is, so go straight down."],
-      ["Another page in `events/`","`autumn.html`","Same folder: just the file name."],
-      ["A seed guide on another website","`https://example.org/seeds`","Other sites need a complete, absolute URL."]
+      ["The home page, `index.html` at the top of the site","`../index.html`","From events/, go up one folder to the top of the site. The home page is right there."],
+      ["The logo, in `images/` at the top","`../images/logo.png`","Go up one folder from events/, and then down into images/."],
+      ["A photo in `events/photos/`","`photos/stall.jpg`","The photos/ folder is inside events/, where spring.html already is, so you go straight down into it."],
+      ["Another page in `events/`","`autumn.html`","Both pages are in the same folder, so the file name is enough."],
+      ["A seed guide on another website","`https://example.org/seeds`","A link to another website needs the complete, absolute URL."]
     ]},
-    {id:"t2u1-l3-x3", type:"number", q:"A page is at `site/events/2026/spring/index.html`. Its link to the home page `site/index.html` must start with `../` repeated how many times?", answer:3, tol:0, unit:"times", after:1, why:"Start in the page’s own folder, spring/. One `../` reaches 2026/, two reach events/, three reach site/. So the link is `../../../index.html`.", wrongs:[
-      {v:4, tol:0, why:"That counts the file’s own name as a level. Paths start from the folder the file is in (spring/), so three steps reach site/."},
-      {v:2, tol:0, why:"Two steps up from spring/ only reach events/. One more is needed to reach site/."}
+    {id:"t2u1-l3-x3", type:"number", q:"A page is at `site/events/2026/spring/index.html`. Its link to the home page `site/index.html` must start with `../` repeated how many times?", answer:3, tol:0, unit:"times", after:1, why:"Start in the page’s own folder, spring/. One `../` takes you to 2026/, two take you to events/, and three take you to site/. So the link is `../../../index.html`.", wrongs:[
+      {v:4, tol:0, why:"You counted the file’s own name as a level. Paths start from the folder the file is in (spring/), so you need three steps to reach site/."},
+      {v:2, tol:0, why:"Two steps up from spring/ only take you to events/. You need one more to reach site/."}
     ], hint2:"Count folders, starting from spring/: spring → 2026 → events → site."},
     {id:"t2u1-l3-x5", type:"mcq", q:"Kenji links his style sheet as `href=\"/styles/style.css\"`. It works on his test server, but on his GitHub Pages project site at `kenji.github.io/recipes/` the page has no styles. Why?", after:2, options:[
-      {t:"The leading `/` points outside the recipes project", ok:true, why:"Right. A root-relative path starts at the top of the domain. So the browser asks for kenji.github.io/styles/style.css, which isn’t there, because his site is in /recipes/. `styles/style.css` (relative) works in both places."},
-      {t:"GitHub Pages doesn’t allow CSS files in project sites", why:"GitHub Pages serves CSS like any other host. The path pointed to the wrong place."},
-      {t:"The file must be called index.css", why:"Style sheets can have any sensible name; only the home page has to be index.html."},
-      {t:"The browser reused an old saved copy", why:"An old saved copy would show old styles, not none at all. A missing style sheet points at the path."}
+      {t:"The leading `/` points outside the recipes project", ok:true, why:"A root-relative path starts at the top of the domain. So the browser asks for kenji.github.io/styles/style.css, which doesn’t exist, because his site is in /recipes/. The relative path `styles/style.css` works in both places."},
+      {t:"GitHub Pages doesn’t allow CSS files in project sites", why:"GitHub Pages serves CSS files like any other host. Kenji’s path pointed to the wrong place."},
+      {t:"The file must be called index.css", why:"You can give a style sheet any sensible name. Only the home page has to be called index.html."},
+      {t:"The browser reused an old saved copy", why:"With an old saved copy, Kenji would see old styles, but he sees none at all. When the whole style sheet is missing, check the path."}
     ]},
     {id:"t2u1-l3-x4", type:"spot", q:"This code is in `index.html` at the top of Amara’s site folder. Her folder holds `about.html`, `images/logo.png` and `images/cake.jpg`. Tap every path that will be broken once the site is online.", ask:"broken online", mono:true, after:3, parts:[
-      "<a href=\"", {t:"about.html", flag:false, why:"about.html is in the same folder as index.html, so the bare file name is right."}, "\">About</a>\n<img src=\"",
-      {t:"images/Logo.PNG", flag:true, why:"The real file is `logo.png`. Most servers are case-sensitive, so `Logo.PNG` is a different name and gives a 404."}, "\" alt=\"Logo\">\n<img src=\"",
-      {t:"file:///C:/Users/amara/site/images/cake.jpg", flag:true, why:"A file URL points into Amara’s own computer. Visitors’ browsers look on their own devices and find nothing. Use `images/cake.jpg`."}, "\" alt=\"A cake\">\n<a href=\"",
-      {t:"https://example.org/recipes", flag:false, why:"A complete absolute URL to another site: correct."}, "\">Recipes</a>\n<img src=\"",
-      {t:"image/cake.jpg", flag:true, why:"The folder is called `images`, not `image`. One missing letter, one 404."}, "\" alt=\"A cake\">"
+      "<a href=\"", {t:"about.html", flag:false, why:"about.html is in the same folder as index.html, so the file name alone is right."}, "\">About</a>\n<img src=\"",
+      {t:"images/Logo.PNG", flag:true, why:"The real file is called `logo.png`. Most servers are case-sensitive, so `Logo.PNG` is a different name to them and gives a 404."}, "\" alt=\"Logo\">\n<img src=\"",
+      {t:"file:///C:/Users/amara/site/images/cake.jpg", flag:true, why:"A file URL points into Amara’s own computer. Visitors’ browsers look on their own devices and find nothing. She should use `images/cake.jpg`."}, "\" alt=\"A cake\">\n<a href=\"",
+      {t:"https://example.org/recipes", flag:false, why:"This link goes to another site and has the complete, absolute URL, so it works."}, "\">Recipes</a>\n<img src=\"",
+      {t:"image/cake.jpg", flag:true, why:"Amara’s folder is called `images`, not `image`. One missing letter is enough to cause a 404."}, "\" alt=\"A cake\">"
     ]},
     {id:"t2u1-l3-x7", type:"order", q:"Lucía’s page `recipes/soup.html` shows a broken image. Put the steps of her fix in order.", after:3, items:[
-      {t:"Read the img’s src in soup.html: it says images/soup.jpg", why:"Everything starts from the path actually written in the code."},
-      {t:"Work out where that leads from the recipes folder: an images folder inside recipes", why:"A relative path starts from the folder of the file it’s written in (recipes/), so the browser looks for recipes/images/soup.jpg."},
-      {t:"Compare that with where the photo really is: in images/ at the top of the site", why:"Only once she knows where the path leads can she see that it’s one folder too deep."},
-      {t:"Add ../ to the start of the src, to go up one folder first", why:"`../images/soup.jpg` climbs from recipes/ to the top of the site, then goes into the real images folder."},
-      {t:"Save, reload the page and check that the photo appears", why:"Testing comes last, after the fix, to confirm it worked."}
+      {t:"Read the img’s src in soup.html: it says images/soup.jpg", why:"Lucía starts by reading the path that’s written in the code, because the browser follows that path."},
+      {t:"Work out where that leads from the recipes folder: an images folder inside recipes", why:"A relative path starts from the folder of the file it’s written in. For soup.html that’s recipes/, so the browser looks for recipes/images/soup.jpg."},
+      {t:"Compare that with where the photo really is: in images/ at the top of the site", why:"Once Lucía knows where the path leads, she can compare the two places and see that it goes one folder too deep."},
+      {t:"Add ../ to the start of the src, to go up one folder first", why:"`../images/soup.jpg` goes up from recipes/ to the top of the site, and then down into the real images folder."},
+      {t:"Save, reload the page and check that the photo appears", why:"Lucía tests the page last, after the fix, to make sure that it worked."}
     ]},
     {id:"t2u1-l3-x8", type:"explain", q:"Explain why relative paths such as `images/logo.png` are the safest way to link your own files, compared with `C:\\Users\\amara\\Pictures\\logo.png` or `/images/logo.png`.", hint:"Where does each kind of path start from? What happens when the folder moves?", model:"A relative path gives directions from the folder of the file it is written in. The files keep the same positions relative to each other. So the whole project folder can move to a USB stick or a web host, and every link still works. A path to your own computer, such as `C:\\Users\\…`, only works on that computer. Each visitor’s browser looks on their own device. A root-relative path starting with `/` begins at the top of the domain. When you open the file locally, it begins at the top of the drive. So it can break while testing or in a sub-folder site.", points:["Says a relative path starts from the current file’s folder","Says the project folder can move and links still work","Says a path to your own computer fails for everyone else","Says a leading `/` starts from the top of the domain or drive, which can break"]}
    ],
@@ -1089,43 +1089,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l4-x1", type:"sort", q:"Which of these files are plain text that you could open and read in any text editor?", buckets:["Plain text","Not plain text"], after:0, items:[
-      {t:"index.html", b:0, why:"HTML is plain text with a .html extension."},
-      {t:"style.css", b:0, why:"CSS files are plain text."},
-      {t:"members.csv", b:0, why:"A CSV is a table stored as plain text: one row per line, with commas between the values."},
-      {t:"report.docx", b:1, why:"A .docx is a zipped package of files describing text and formatting. A text editor shows nonsense characters."},
-      {t:"logo.png", b:1, why:"An image is binary data: numbers for pixels, not characters."},
-      {t:"notes.txt", b:0, why:".txt is the classic plain-text file."}
+      {t:"index.html", b:0, why:"An HTML file is plain text with the extension .html."},
+      {t:"style.css", b:0, why:"A CSS file contains only plain text, so any text editor can open it."},
+      {t:"members.csv", b:0, why:"A CSV is a table stored as plain text. Each row is on its own line, with commas between the values."},
+      {t:"report.docx", b:1, why:"A .docx is a zipped package of files that describe the text and its formatting. In a text editor you’d see nonsense characters."},
+      {t:"logo.png", b:1, why:"An image is binary data. It stores numbers for its pixels, not characters."},
+      {t:"notes.txt", b:0, why:"A .txt file is the classic example of plain text."}
     ]},
     {id:"t2u1-l4-x2", type:"spot", q:"Mei copied this code from a shared document. Tap every part that will break because of a character change.", ask:"will break", mono:true, after:1, parts:[
-      "<p class=", {t:"\"intro\"", flag:false, why:"Straight double quotes: fine."}, ">Hi</p>\n<a href=",
-      {t:"“menu.html”", flag:true, why:"Curly quotes. The browser treats them as part of the address, so the link goes nowhere."}, ">Menu</a>\n<script>\n",
-      {t:"const name = ‘Amara’;", flag:true, why:"Curly single quotes aren’t string quotes in JavaScript: a syntax error that stops the whole script."}, "\n",
-      {t:"console.log(\"Hi \" + name);", flag:false, why:"Straight quotes and correct parentheses: fine (if the line above were fixed)."}, "\n<\/script>"
+      "<p class=", {t:"\"intro\"", flag:false, why:"These are straight double quotes, so this part is fine."}, ">Hi</p>\n<a href=",
+      {t:"“menu.html”", flag:true, why:"These quotes are curly. The browser treats them as part of the address, so the link doesn’t lead anywhere."}, ">Menu</a>\n<script>\n",
+      {t:"const name = ‘Amara’;", flag:true, why:"JavaScript doesn’t accept curly single quotes around a string. They cause a syntax error, and that stops the whole script."}, "\n",
+      {t:"console.log(\"Hi \" + name);", flag:false, why:"The quotes are straight and the parentheses are correct, so this line would work if the line above were fixed."}, "\n<\/script>"
     ]},
     {id:"t2u1-l4-x3", type:"mcq", q:"Lucía typed her first page in TextEdit on her Mac, saved it as index.html, and opened it in a browser. The page shows her tags, like `<h1>`, as visible text. What went wrong?", after:2, options:[
-      {t:"She typed in rich-text mode, so TextEdit saved her tags as text to display", ok:true, why:"Right. In rich-text mode TextEdit treats what you type as words to show, so the saved page displays her code as text. Choose **Format → Make Plain Text** first, then save."},
-      {t:"Macs can’t create HTML files", why:"They can: TextEdit in plain-text mode, or any code editor, saves perfectly good HTML."},
-      {t:"She needed to upload the file before the tags would work", why:"Local HTML files work fine. The file itself contains code that displays the tags."},
-      {t:"Her browser doesn’t support the h1 tag", why:"Every browser supports h1. The tags are being shown because they were saved as text, not as code."}
+      {t:"She typed in rich-text mode, so TextEdit saved her tags as text to display", ok:true, why:"In rich-text mode, TextEdit treats everything you type as words to show, so the saved page displays her code as text. Lucía should choose **Format → Make Plain Text** first, and then save."},
+      {t:"Macs can’t create HTML files", why:"Macs can create HTML files. TextEdit in plain-text mode works well for it, and so does any code editor."},
+      {t:"She needed to upload the file before the tags would work", why:"HTML files on your own computer work fine without uploading. Lucía’s file itself contains code that displays the tags."},
+      {t:"Her browser doesn’t support the h1 tag", why:"Every browser supports h1. Her tags show up because they were saved as text and not as code."}
     ]},
     {id:"t2u1-l4-x4", type:"match", q:"Match each code-editor feature to how it helps.", after:3, pairs:[
-      ["Syntax highlighting","Colors tags, properties and text differently so an unclosed quote stands out","Color by meaning makes mistakes visible."],
-      ["Completion","Offers `<h1>` after you type `<h`","Saves typing and spelling mistakes."],
-      ["Error hints","Underlines code it can tell is wrong","Catches problems before you open the browser."],
-      ["Folder view","Shows the whole project in a sidebar","Helps you see structure and get paths right."],
-      ["Extensions","Add formatting, checking or live previews","Add-ons extend what the editor can do."]
+      ["Syntax highlighting","Colors tags, properties and text differently so an unclosed quote stands out","When each kind of code has its own color, mistakes are easier to see."],
+      ["Completion","Offers `<h1>` after you type `<h`","The editor finishes the tag for you, so you type less and make fewer spelling mistakes."],
+      ["Error hints","Underlines code it can tell is wrong","The editor shows you some problems before you even open the browser."],
+      ["Folder view","Shows the whole project in a sidebar","When you can see all the folders, it’s easier to understand the structure and get your paths right."],
+      ["Extensions","Add formatting, checking or live previews","Extensions are add-ons that give the editor new features."]
     ]},
     {id:"t2u1-l4-x5", type:"mcq", q:"Dmitri’s school Chromebook is managed, and the Linux development environment is switched off. He wants to edit HTML files with a proper code editor. What can he do?", after:4, options:[
-      {t:"Use an editor that runs in the browser, such as vscode.dev", ok:true, why:"Right. Browser editors such as vscode.dev, or the Web Lab, run in Chrome with nothing to install. So they work even when Linux apps are blocked. vscode.dev can open folders in Chrome."},
-      {t:"Write the code in Google Docs and download it as .html", why:"Docs curls quotes and adds its own formatting; it’s the wrong kind of tool for code."},
-      {t:"Nothing: Chromebooks can’t be used for coding", why:"They can, through browser editors, or through Linux where it’s allowed."},
-      {t:"Ask a friend to email him a copy of VS Code’s Windows installer", why:"Windows programs don’t run on ChromeOS, and installing unknown files on a school device is against most policies anyway."}
+      {t:"Use an editor that runs in the browser, such as vscode.dev", ok:true, why:"Browser editors such as vscode.dev, or the Web Lab, run in Chrome with nothing to install. So Dmitri can use them even when Linux apps are blocked. In Chrome, vscode.dev can open folders too."},
+      {t:"Write the code in Google Docs and download it as .html", why:"Google Docs makes quotes curly and adds its own formatting, so it isn’t a good tool for writing code."},
+      {t:"Nothing: Chromebooks can’t be used for coding", why:"You can code on a Chromebook with a browser editor, or with Linux where it’s allowed."},
+      {t:"Ask a friend to email him a copy of VS Code’s Windows installer", why:"Windows programs don’t run on ChromeOS. Most schools also don’t allow you to install unknown files on their devices."}
     ]},
     {id:"t2u1-l4-x6", type:"mcq", q:"Sione is practicing JavaScript in the Web Lab on his iPhone. He types quotes with his keyboard, and every string he types fails with a syntax error, although his code looks the same as the lesson’s. What’s the likeliest fix?", after:4, options:[
-      {t:"Turn off Smart Punctuation in Settings → General → Keyboard, or use the Lab’s own quote key", ok:true, why:"Right. Smart Punctuation turns his straight quotes into curly ones as he types. With it off, the keyboard types the quotes JavaScript expects. The `\"` key in the Web Lab’s symbol row always types a straight quote."},
-      {t:"Switch to a different browser", why:"The browser runs code the same way; the problem is the characters the keyboard produces."},
+      {t:"Turn off Smart Punctuation in Settings → General → Keyboard, or use the Lab’s own quote key", ok:true, why:"Smart Punctuation turns Sione’s straight quotes into curly ones as he types. When it’s off, the keyboard types the quotes that JavaScript expects. The `\"` key in the Web Lab’s symbol row always types a straight quote."},
+      {t:"Switch to a different browser", why:"Another browser would run the code the same way. The problem is the characters that the keyboard produces."},
       {t:"Add semicolons to every line", why:"Missing semicolons don’t usually cause errors in JavaScript. They also wouldn’t explain why every string fails."},
-      {t:"Use single quotes instead of double quotes", why:"The keyboard would curl single quotes too."}
+      {t:"Use single quotes instead of double quotes", why:"The keyboard would make single quotes curly too."}
     ]},
     {id:"t2u1-l4-x7", type:"explain", q:"Explain why HTML or JavaScript typed in a word processor often doesn’t work, even when it looks exactly right, and where to write it instead.", hint:"Look closely at the quotation marks. And what kind of file does a word processor save?", model:"Code has to be plain text: just the characters, nothing else. A word processor saves a package full of formatting. As you type, it “helps” by changing characters. The worst is smart quotes. Straight quotes become curly ones. They look similar, but they are completely different characters to a browser. So an `href` no longer works. A JavaScript line with curly quotes is a syntax error that stops the whole script. Dashes and automatic capitals, such as `const` becoming `Const`, break code too. So write code in a text editor or code editor, never a word processor.", points:["Says code must be plain text","Says word processors change characters automatically","Explains smart (curly) quotes are different characters that break code","Recommends a text or code editor"]}
    ],
@@ -1250,29 +1250,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l5-x3", type:"mcq", q:"Tomás views the source of a busy news site and sees almost nothing: `<div id=\"app\"></div>` and a few script tags. The page itself is full of articles. Why?", after:1, options:[
-      {t:"JavaScript adds the content after the page loads", ok:true, why:"Right. View source shows the HTML file as sent. Here the scripts fetch and add the articles afterwards, so they appear only in the live DOM, which the Inspector shows."},
-      {t:"The site is hiding its code to keep it secret from visitors", why:"Everything the browser runs can be read. The content is added later by scripts, which are visible too."},
-      {t:"View source is broken in his browser", why:"It’s working: it shows exactly what the server sent, which is a small file that relies on JavaScript."},
-      {t:"News sites are made with images, not HTML", why:"The articles are HTML; they’re just added by JavaScript after loading."}
+      {t:"JavaScript adds the content after the page loads", ok:true, why:"View source shows the HTML file as it was sent. On this site, the scripts fetch the articles and add them afterwards. So the articles appear only in the live DOM, which the Inspector shows."},
+      {t:"The site is hiding its code to keep it secret from visitors", why:"You can read everything that the browser runs, so a site can’t keep it secret. Here, scripts add the content later, and you can see those scripts too."},
+      {t:"View source is broken in his browser", why:"View source is working. It shows what the server sent, which is a small file that relies on JavaScript."},
+      {t:"News sites are made with images, not HTML", why:"The articles are HTML too, but JavaScript adds them after the page loads."}
     ]},
     {id:"t2u1-l5-x2", type:"mcq", q:"Hana uses the Inspector to change a store’s price from 40 to 1, then takes a screenshot. What has she changed?", after:2, options:[
-      {t:"Only the copy of the page in her own browser, until she reloads", ok:true, why:"Right. The store’s server and every other visitor see the real price. It also shows why a screenshot of a web page proves nothing."},
-      {t:"The price for everyone who visits the store", why:"The Inspector edits the page your browser is showing, not the files on the server."},
-      {t:"The price for her own account, so that she can now buy the item at 1", why:"Prices are set on the store’s server, which never sees her edit. Checkout uses the real price."},
-      {t:"Nothing: you can’t edit pages in DevTools", why:"You can edit your local copy; that’s a feature for testing. It just doesn’t reach the server."}
+      {t:"Only the copy of the page in her own browser, until she reloads", ok:true, why:"The store’s server and every other visitor still see the real price. This is also a good reason not to trust a screenshot of a web page as proof."},
+      {t:"The price for everyone who visits the store", why:"The Inspector changes the page in Hana’s own browser. It doesn’t touch the files on the server."},
+      {t:"The price for her own account, so that she can now buy the item at 1", why:"Prices are set on the store’s server, which never sees Hana’s change. At checkout she’d still pay the real price."},
+      {t:"Nothing: you can’t edit pages in DevTools", why:"You can edit your own copy of a page in DevTools, and that’s useful for testing. The change just doesn’t reach the server."}
     ]},
     {id:"t2u1-l5-x10", type:"sort", q:"Which tool shows each of these: view source, or the Inspector?", buckets:["View source","Inspector"], after:3, items:[
-      {t:"The HTML exactly as the server sent it", b:0, why:"View source shows the original file."},
-      {t:"Content that JavaScript added after loading", b:1, why:"Only the live page, the DOM, includes what scripts added."},
-      {t:"A closing tag the browser added while repairing a mistake", b:1, why:"Repairs exist only in the DOM, which the Inspector shows."},
-      {t:"Your original typing mistakes, unrepaired", b:0, why:"Source shows the file as written, mistakes and all."},
-      {t:"The CSS rules that style the selected heading", b:1, why:"The Inspector’s styles pane lists them, with the file each comes from."}
+      {t:"The HTML exactly as the server sent it", b:0, why:"View source shows the original file, before anything changed it."},
+      {t:"Content that JavaScript added after loading", b:1, why:"Content added by scripts is only in the live page, the DOM, and the Inspector shows the DOM."},
+      {t:"A closing tag the browser added while repairing a mistake", b:1, why:"The browser makes its repairs in the DOM and not in the file, so you see them in the Inspector."},
+      {t:"Your original typing mistakes, unrepaired", b:0, why:"View source shows the file as you wrote it, with all its mistakes."},
+      {t:"The CSS rules that style the selected heading", b:1, why:"The Inspector’s styles pane lists these rules, and also the file that each one comes from."}
     ]},
     {id:"t2u1-l5-x11", type:"mcq", q:"Ji-woo’s page has `<h1>Menu` with no `</h1>`, followed by two paragraphs. In the Inspector, where are the paragraphs?", after:3, options:[
-      {t:"Inside the h1, with a closing tag the browser added", ok:true, why:"Right. HTML guesses: the browser keeps the heading open, puts the paragraphs inside it, and closes it at the end. The Inspector shows that repaired tree."},
-      {t:"After the h1, exactly as she meant", why:"That’s what she meant, but the browser can’t know that. It followed its repair rules instead."},
-      {t:"Nowhere: the browser deleted them", why:"HTML mistakes don’t delete content. The paragraphs are there, just inside the heading."},
-      {t:"In a red error message", why:"HTML never shows error messages. The Inspector shows what the browser built."}
+      {t:"Inside the h1, with a closing tag the browser added", ok:true, why:"The browser has to guess where the heading ends. It keeps the heading open, puts the paragraphs inside it, and closes it at the end. The Inspector shows you this repaired version."},
+      {t:"After the h1, exactly as she meant", why:"Ji-woo meant it that way, but the browser can’t know that. It followed its own repair rules."},
+      {t:"Nowhere: the browser deleted them", why:"A mistake in the HTML doesn’t delete any content. The paragraphs are still there, but they’re inside the heading."},
+      {t:"In a red error message", why:"HTML never shows error messages. The Inspector shows what the browser built from her code."}
     ]},
     {id:"t2u1-l5-x8", type:"explain", q:"Someone sends you a screenshot of a well-known website showing that you’ve “won a prize”. Explain, using what you know about the browser’s Inspector, why that screenshot proves nothing, and how to check instead.", size:"2–4 sentences", after:4, hint:"Whose copy of the page does the Inspector change?", model:"In the browser’s developer tools, the Inspector lets anyone edit the HTML and CSS of a page: change text, numbers or colors, and the page updates at once. Those changes affect only their own copy, in their own browser, until they reload; the real website doesn’t change and nobody else sees it. So anyone can make any page show anything and take a screenshot, which is why scammers fake balances and confirmations this way. To check, visit the real site yourself.", points:["Says the Inspector lets anyone edit a page’s HTML or CSS","Says the changes affect only their own copy until reload","Says the real website is unchanged","Suggests checking the real site directly"]}
    ],
@@ -1400,51 +1400,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u1-l9-x1", type:"mcq", q:"Amara types `let total = 5` in the Console and presses Enter. The Console answers `undefined`. What does that mean?", after:0, options:[
-      {t:"Nothing went wrong: creating a name gives no value back", ok:true, why:"Right. `let` creates the name `total`, and the line itself has no result to show, so the Console shows `undefined`. Typing `total` next would answer 5."},
-      {t:"The line failed, so total doesn’t exist", why:"A failure appears as a red error. `undefined` here just means the line had nothing to give back."},
-      {t:"total now holds the value undefined, instead of the number 5", why:"total holds 5. The `undefined` is the Console’s answer about the line, not about total."},
-      {t:"She must use const instead of let", why:"Both create names, and both show `undefined` in the Console."}
+      {t:"Nothing went wrong: creating a name gives no value back", ok:true, why:"`let` creates the name `total`, but the line itself has no result to show, so the Console answers `undefined`. If Amara typed `total` next, it would answer 5."},
+      {t:"The line failed, so total doesn’t exist", why:"If the line had failed, Amara would see a red error. Here `undefined` just means that the line had nothing to give back."},
+      {t:"total now holds the value undefined, instead of the number 5", why:"total holds 5. The Console’s `undefined` is about the line she typed, not about total."},
+      {t:"She must use const instead of let", why:"Both `let` and `const` create names, and both show `undefined` in the Console."}
     ]},
     {id:"t2u1-l5-x5", type:"mcq", q:"In a gaming chat, someone says: “Open the Console on the game’s website, type allow pasting, then paste this code to get free coins.” What should Kenji do?", after:0, options:[
-      {t:"Refuse: running unknown code on a site where he’s signed in can hand over his account", ok:true, why:"Right. Code run in the Console acts as him on that site. This is a well-known scam, and the “allow pasting” step exists to make people stop and think."},
-      {t:"Try it in a private window to be safe", why:"If he signs in there, the code still runs with his account. The danger is the code, not the window."},
-      {t:"Paste it, but only once", why:"Once is enough to steal an account."},
-      {t:"Paste it into the Inspector instead of the Console", why:"Any way of running unknown code on the site carries the same risk."}
+      {t:"Refuse: running unknown code on a site where he’s signed in can hand over his account", ok:true, why:"Code that Kenji runs in the Console acts as him on that site. This is a well-known scam, and Chrome’s “allow pasting” step is there to make people stop and think."},
+      {t:"Try it in a private window to be safe", why:"If Kenji signs in there, the code still runs with his account. The code is dangerous in any window."},
+      {t:"Paste it, but only once", why:"The code only has to run once to steal his account."},
+      {t:"Paste it into the Inspector instead of the Console", why:"Unknown code is just as risky on this site wherever Kenji runs it."}
     ]},
     {id:"t2u1-l5-x4", type:"spot", q:"Priya’s gallery page looks wrong. She opens the Network panel and reloads. Tap the rows that point to a problem she should fix.", ask:"a problem to fix", mono:true, after:2, parts:[
-      "Name          Status  Type\n", {t:"gallery.html  200     document", flag:false, why:"The page itself loaded fine."}, "\n",
-      {t:"style.css     200     stylesheet", flag:false, why:"The style sheet arrived: 200 OK."}, "\n",
-      {t:"Photo-1.JPG   404     image", flag:true, why:"Not found. Probably a capital-letter or extension mismatch: is the real file photo-1.jpg?"}, "\n",
-      {t:"photo-2.jpg   304     image", flag:false, why:"304 Not Modified: the browser reused its saved copy. Not an error."}, "\n",
-      {t:"gallery.js    404     script", flag:true, why:"Not found, so none of the gallery’s behavior will work. Check the script’s path and that the file was uploaded."}, "\n",
-      {t:"font.woff2    200     font", flag:false, why:"Loaded fine."}
+      "Name          Status  Type\n", {t:"gallery.html  200     document", flag:false, why:"The status is 200, so the page itself loaded fine."}, "\n",
+      {t:"style.css     200     stylesheet", flag:false, why:"The style sheet arrived with 200 OK."}, "\n",
+      {t:"Photo-1.JPG   404     image", flag:true, why:"404 means the photo wasn’t found. The capital letters or the extension probably don’t match. Is the real file called photo-1.jpg?"}, "\n",
+      {t:"photo-2.jpg   304     image", flag:false, why:"304 Not Modified means the browser reused its saved copy. It isn’t an error."}, "\n",
+      {t:"gallery.js    404     script", flag:true, why:"The script wasn’t found, so none of the gallery’s behavior will work. Priya should check the script’s path and make sure that she uploaded the file."}, "\n",
+      {t:"font.woff2    200     font", flag:false, why:"The font loaded fine with status 200."}
     ]},
     {id:"t2u1-l5-x6", type:"order", q:"Amara’s published page is missing its photo. Put her DevTools steps in order.", after:2, items:[
-      {t:"Open DevTools and choose the Network panel", why:"The Network panel records requests, so open it first."},
-      {t:"Reload the page", why:"It records only while open, so reload to capture every request."},
-      {t:"Find the row with status 404", why:"The failed file stands out by its status, often in red."},
-      {t:"Read the full address the browser requested", why:"This shows exactly which name and folder the browser looked for."},
-      {t:"Compare it with the real file name and folder, fix the path, and reload", why:"Matching the path to the real file, letter by letter, fixes the 404."}
+      {t:"Open DevTools and choose the Network panel", why:"The Network panel records the requests, so Amara opens it first."},
+      {t:"Reload the page", why:"The panel records only while it’s open, so Amara reloads the page to see every request."},
+      {t:"Find the row with status 404", why:"The status makes the failed file easy to spot, and it’s often shown in red."},
+      {t:"Read the full address the browser requested", why:"The full address tells Amara which name and folder the browser looked for."},
+      {t:"Compare it with the real file name and folder, fix the path, and reload", why:"Amara compares the path with the real file letter by letter. Once they match, the 404 is gone."}
     ]},
     {id:"t2u1-l9-x2", type:"mcq", q:"Leo opens his page by double-clicking index.html. The photo is missing. In the Network panel, its row is red, but the Status column says “(failed)”, not 404. Why?", after:3, options:[
-      {t:"No server is involved for a file:/// page, so there is no status code", ok:true, why:"Right. Status codes come from servers. Opened from his drive, the browser just failed to find the file. The fix is the same: compare the path with the real file name."},
-      {t:"His photo is too large to load", why:"A large file still loads, slowly. “(failed)” means the browser found no file at that path."},
-      {t:"The Network panel is broken on his computer", why:"It’s working. Without a server, there is simply no 404 to show."},
-      {t:"He must upload the page to a server before missing files can be found", why:"He can fix the path on his own computer first. The missing file is a path or name problem."}
+      {t:"No server is involved for a file:/// page, so there is no status code", ok:true, why:"Status codes come from servers. Leo opened the page from his own drive, so the browser just couldn’t find the file. The fix is the same as for a 404: compare the path with the real file name."},
+      {t:"His photo is too large to load", why:"A large file still loads, but slowly. “(failed)” means that the browser found no file at that path."},
+      {t:"The Network panel is broken on his computer", why:"The panel is working. There’s no server here, so nothing can send a 404."},
+      {t:"He must upload the page to a server before missing files can be found", why:"Leo can fix the path on his own computer first. The photo is missing because of a wrong path or name."}
     ]},
     {id:"t2u1-l5-x1", type:"match", q:"Match each question a maker might ask with the best tool to answer it.", after:4, pairs:[
-      ["What HTML did the server actually send?","View source","Source shows the file exactly as it arrived, before JavaScript or repairs."],
-      ["Why is this heading purple?","The Inspector’s styles pane","Select the heading and read the CSS rules applied to it, with the file each comes from."],
-      ["Why does my button do nothing?","The Console","JavaScript errors appear there with a file name and line number."],
-      ["Which image failed to load?","The Network panel","It lists every request; the failed one is shown in red."],
-      ["How does my page look on a narrow screen?","Device mode or Responsive Design Mode","These resize the page to phone widths on a computer."]
+      ["What HTML did the server actually send?","View source","View source shows the file as it arrived, before JavaScript or the browser’s repairs changed anything."],
+      ["Why is this heading purple?","The Inspector’s styles pane","Select the heading and you can read the CSS rules that apply to it, with the file that each one comes from."],
+      ["Why does my button do nothing?","The Console","JavaScript errors appear in the Console with a file name and a line number."],
+      ["Which image failed to load?","The Network panel","The Network panel lists every request, and the one that failed is shown in red."],
+      ["How does my page look on a narrow screen?","Device mode or Responsive Design Mode","These modes shrink the page to the width of a phone while you work on a computer."]
     ]},
     {id:"t2u1-l5-x7", type:"sort", q:"Sione has only an iPhone today; Ana has an Android phone and a laptop with a cable. Which of these can be done on a phone alone, and which need a computer as well?", buckets:["A phone alone","Needs a computer too"], after:4, items:[
-      {t:"See a page’s source in Chrome on Android with view-source:", b:0, why:"Chrome on Android supports the view-source: prefix in the address bar."},
-      {t:"Run HTML, CSS and JavaScript and read error messages in the Web Lab", b:0, why:"The Web Lab runs in any phone browser."},
-      {t:"Open full DevTools for a page on an iPhone", b:1, why:"Safari’s Web Inspector for an iPhone runs on a Mac, connected to the phone."},
-      {t:"Inspect a page on an Android phone with chrome://inspect", b:1, why:"chrome://inspect runs in Chrome on a computer, with the phone connected by USB."},
-      {t:"Edit a file in vscode.dev", b:0, why:"vscode.dev runs in a phone’s browser too, with less screen space."}
+      {t:"See a page’s source in Chrome on Android with view-source:", b:0, why:"In Chrome on Android, you can type view-source: in front of an address in the address bar."},
+      {t:"Run HTML, CSS and JavaScript and read error messages in the Web Lab", b:0, why:"The Web Lab runs in any phone browser, so you don’t need a computer."},
+      {t:"Open full DevTools for a page on an iPhone", b:1, why:"To inspect a page on an iPhone, you need Safari’s Web Inspector, which runs on a Mac connected to the phone."},
+      {t:"Inspect a page on an Android phone with chrome://inspect", b:1, why:"You open chrome://inspect in Chrome on a computer, and connect the phone by USB."},
+      {t:"Edit a file in vscode.dev", b:0, why:"vscode.dev runs in a phone’s browser too, but you have less space on the screen."}
     ]}
    ],
    apply:{intro:"Use the two panels on real pages, or the Web Lab on a phone.", tasks:[
@@ -1467,18 +1467,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u1-q02","t2u1-q05","t2u1-q09","t2u1-q11","t2u1-q14","t2u1-q17","t2u1-q22","t2u1-q21","t2u1-q24","t2u1-q45","t2u1-q40","t2u1-q57"],
   cpBank:[
-    {id:"t2u1-cp01", lesson:"t2u1-l6", level:2, q:"Zara uploads a page called `menu`, with no extension. When visitors open its address, their browsers download the file instead of showing it. What is the best fix?", options:[{t:"Add `<!doctype html>` at the top so the browser knows", why:"The browser decides what to do with a file from its `Content-Type` label. The doctype is fine to have, but the missing extension is what gives the wrong label."}, {t:"Tell visitors to try a different browser", why:"Every browser trusts the label the server sends. The problem is the missing extension, so it is the same for every visitor."}, {t:"Rename it `menu.html`, so the host labels it as HTML", ok:true, why:"Hosts choose the `Content-Type` label from the file’s extension. With `.html`, the response says `text/html`, and the browser shows it as a page."}, {t:"Retype the page in a word processor to fix its format", why:"A word processor would add hidden changes and curly quotes. The file is fine; the host just needs the `.html` extension to label it."}]},
-    {id:"t2u1-cp02", lesson:"t2u1-l8", level:3, q:"Leo double-clicks `index.html` in his `shop` folder. His photo `images/hat.jpg` appears, but the style sheet linked as `/styles/main.css` doesn’t load. Why?", options:[{t:"Style sheets only load when a real web server sends them", why:"CSS loads from a file URL just as his photo does. The leading `/` is what sends the browser to the wrong place."}, {t:"Browsers block all CSS on file URLs for security reasons", why:"Some JavaScript features, such as modules, are blocked on file URLs, but style sheets are not. The path’s starting point is the problem."}, {t:"On a `file:///` page, `/` starts at the top of the drive", ok:true, why:"With no server involved, a path that starts with `/` begins at the top of the whole drive. `styles/main.css` would start from the page’s own folder and work."}, {t:"The style sheet must be called `style.css` to load", why:"Any safe file name works. The browser is looking in the wrong folder because the path starts with `/`."}]},
-    {id:"t2u1-cp03", lesson:"t2u1-l1", level:2, q:"On Ines’s page, tapping a button makes JavaScript add a new paragraph under it. What does the browser do next?", options:[{t:"Asks the server for a fresh copy of the HTML file", why:"The change happens in the browser’s own copy of the page, the DOM. No new request for the HTML is needed."}, {t:"Redoes the layout and painting for what changed", ok:true, why:"Scripts can change the DOM tree at any moment. The browser then works out sizes and positions again and repaints what was affected."}, {t:"Nothing changes on screen until the page is reloaded", why:"The visitor sees the new paragraph at once. The browser updates the page whenever a script changes the tree."}, {t:"Waits for the server to send a new picture of the page", why:"Servers never send pictures of pages. The visitor’s browser does all the building and drawing itself."}]},
-    {id:"t2u1-cp04", lesson:"t2u1-l2", level:1, q:"Hamid’s order page must add up the prices a visitor picks and show the total. Which language does the adding?", options:[{t:"HTML, because the prices are written in the HTML", why:"HTML marks up content: it says what each part is. It isn’t a programming language, so it can’t calculate anything."}, {t:"CSS, because it controls how the total looks", why:"CSS decides appearance only. It can style the total, but it can’t work it out."}, {t:"JavaScript, because it can do sums", ok:true, why:"JavaScript is the page’s programming language: it can calculate, make decisions and change the page while it’s open."}, {t:"Java, which JavaScript is short for", why:"Java and JavaScript are different languages that happen to share part of a name. Browsers run JavaScript."}]},
-    {id:"t2u1-cp05", lesson:"t2u1-l7", level:2, q:"A visitor’s browser blocks all scripts. Ravi’s recipe page has its recipes in the HTML, a style sheet, and a **Print list** button that uses JavaScript. What does this visitor get?", options:[{t:"A blank page, because the script never ran", why:"Only the HTML is essential. Without JavaScript, the HTML and CSS still arrive and show."}, {t:"The recipes in the browser’s plain default styles", why:"The style sheet is a separate file, and it still loads. Only the JavaScript layer is missing."}, {t:"An error page from the browser instead of the recipes", why:"Browsers don’t replace a page with an error when scripts are blocked. The page still shows; it just doesn’t respond."}, {t:"Styled recipes, but the button does nothing", ok:true, why:"The layers are separate, so the page degrades: the content and the styles still work, and only the behavior is lost."}]},
-    {id:"t2u1-cp06", lesson:"t2u1-l7", level:3, q:"Tunde’s heading won’t turn green. He opens the Console and sees no errors at all. What should he conclude?", options:[{t:"CSS fails silently, so he should check the heading in the Inspector", ok:true, why:"CSS problems are silent, and the Console mainly reports JavaScript errors. The Inspector shows which CSS rules reach the heading, and from which file and line."}, {t:"His CSS must be correct, because no error appeared", why:"A common misconception. HTML and CSS almost never show error messages: HTML guesses and CSS skips. No message proves nothing."}, {t:"The browser has a bug, because a CSS mistake would show in the Console", why:"Browsers skip CSS they can’t read without a warning, by design. Silence in the Console is normal for a CSS mistake."}, {t:"His JavaScript must have stopped before it could color the heading", why:"A color in a CSS file doesn’t depend on JavaScript. And a stopped script would normally leave an error in the Console."}]},
-    {id:"t2u1-cp07", lesson:"t2u1-l8", level:2, q:"Amara moves `contact.html` from the top of her site into a new `pages/` folder. Its logo used `src=\"images/logo.png\"`, and `images/` stays at the top. What should the `src` be now?", options:[{t:"`images/logo.png`, unchanged", why:"Relative paths start from the page’s own folder. From `pages/`, this asks for `pages/images/logo.png`, which doesn’t exist."}, {t:"`../images/logo.png`", ok:true, why:"`../` climbs from `pages/` up to the top of the site; then the path goes down into `images/`."}, {t:"`pages/images/logo.png`", why:"This would ask for `pages/pages/images/logo.png`. The path has to go up a level, not deeper."}, {t:"`../logo.png`", why:"This climbs to the top of the site but skips the `images/` folder, where the logo actually is."}]},
-    {id:"t2u1-cp08", lesson:"t2u1-l3", level:3, q:"The address `https://lena.example/recipes/Index.html` works, but `https://lena.example/recipes/` gives a 404. What should Lena change?", options:[{t:"Add a link to `/recipes/` from her home page", why:"A link would lead to the same 404. The folder needs a file the server will send for it."}, {t:"Wait a day for the server to notice the folder", why:"The server isn’t slow: it looked for `index.html` and found nothing. A 404 means the address didn’t match a file."}, {t:"Rename the folder to `Recipes/`, with a capital", why:"That would break the address that works now. The capital letter causing trouble is in the file name."}, {t:"Rename `Index.html` to `index.html`", ok:true, why:"For an address ending in a folder, the server sends exactly `index.html`. Most servers are case-sensitive, so `Index.html` doesn’t count."}]},
-    {id:"t2u1-cp09", lesson:"t2u1-l4", level:1, q:"Which is a good way to write a CSS file on a Windows laptop with nothing extra installed?", options:[{t:"Word, then **Save as Web Page**", why:"Word’s web export adds Word-specific extras, and its smart quotes break code. Use a text editor or code editor."}, {t:"Notepad, choosing **All files** as the type and saving it as `style.css`", ok:true, why:"Notepad saves plain text. Choosing **All files** and typing the full name stops the name ending up as something else, such as `style.css.txt`."}, {t:"Google Docs, then download the document", why:"Google Docs keeps documents in its own format and curls your quotes. Code needs a plain-text file."}, {t:"Any app at all, if the code looks right on screen", why:"Code that looks right can still hide curly quotes or invisible characters. The app must save plain text."}]},
-    {id:"t2u1-cp10", lesson:"t2u1-l4", level:3, q:"Ji-ho types a script on his phone. Line 1 should be `const total = 0;`, but the keyboard made it `Const total = 0;`. Lines 2 to 10 are correct. What happens when the page loads?", options:[{t:"Only line 1 fails; lines 2 to 10 still run", why:"With a syntax mistake, the browser can’t understand the script at all, so even the correct lines never run."}, {t:"The browser guesses he meant `const` and carries on", why:"Guessing is how browsers treat HTML mistakes. JavaScript doesn’t guess; it stops."}, {t:"None of it runs, because it’s a syntax error", ok:true, why:"JavaScript doesn’t recognize `Const`. A syntax mistake means the browser can’t understand the file, so no line of it runs."}, {t:"Line 1 is skipped, the way a bad CSS declaration is", why:"Skipping is how CSS reacts. A JavaScript syntax error stops the whole script."}]},
-    {id:"t2u1-cp11", lesson:"t2u1-l9", level:2, q:"Elena’s gallery page loads slowly on phones, although every image appears. Which check will show the cause most quickly?", options:[{t:"View source, to count the `<img>` tags", why:"Source shows the HTML, not how heavy each file is. A page with few images can still be slow."}, {t:"The Console, looking for red errors", why:"Every image loaded, so there may be no errors at all. Large files don’t cause error messages."}, {t:"The Inspector, unchecking CSS declarations one by one", why:"The Inspector changes how your copy looks, not what is downloaded. File sizes are in the Network panel."}, {t:"The Network panel: reload, then sort by Size", ok:true, why:"Every file gets a row with its size. A huge photo shown as a small thumbnail stands out at once."}]},
-    {id:"t2u1-cp12", lesson:"t2u1-l5", level:1, q:"Chen checked his layout with Chrome’s device toolbar at phone width, and it looks good. What’s the best next step before publishing?", options:[{t:"Also test the page on a real phone", ok:true, why:"Device mode imitates phone widths very well, but not perfectly. A real phone catches what it misses."}, {t:"Nothing: device mode is identical to a real phone", why:"Device modes are very good but not perfect. The advice is to test on a real phone before you publish."}, {t:"Remove the wide-screen styles, since phones matter most", why:"One page should work on every screen. Checking phones doesn’t mean dropping the laptop layout."}, {t:"Make a second copy of the site just for phones", why:"One page can adapt to every screen, because each browser lays it out for its own screen size."}]}
+    {id:"t2u1-cp01", lesson:"t2u1-l6", level:2, q:"Zara uploads a page called `menu`, with no extension. When visitors open its address, their browsers download the file instead of showing it. What is the best fix?", options:[{t:"Add `<!doctype html>` at the top so the browser knows", why:"The browser decides what to do with a file from its `Content-Type` label. A doctype is good to have, but the label is wrong because the extension is missing."}, {t:"Tell visitors to try a different browser", why:"Every browser trusts the label that the server sends, so all visitors have the same problem. It comes from the missing extension."}, {t:"Rename it `menu.html`, so the host labels it as HTML", ok:true, why:"Hosts choose the `Content-Type` label from the file’s extension. With `.html`, the response says `text/html`, so the browser shows the file as a page."}, {t:"Retype the page in a word processor to fix its format", why:"A word processor would add hidden changes and curly quotes. Zara’s file is fine, but the host needs the `.html` extension to label it."}]},
+    {id:"t2u1-cp02", lesson:"t2u1-l8", level:3, q:"Leo double-clicks `index.html` in his `shop` folder. His photo `images/hat.jpg` appears, but the style sheet linked as `/styles/main.css` doesn’t load. Why?", options:[{t:"Style sheets only load when a real web server sends them", why:"CSS loads from a file URL just as his photo does. The `/` at the start of the path sends the browser to the wrong place."}, {t:"Browsers block all CSS on file URLs for security reasons", why:"Browsers do block some JavaScript features on file URLs, such as modules, but they don’t block style sheets. The problem is where the path starts."}, {t:"On a `file:///` page, `/` starts at the top of the drive", ok:true, why:"No server is involved here, so a path that starts with `/` begins at the top of the whole drive. `styles/main.css` would start from the page’s own folder and work."}, {t:"The style sheet must be called `style.css` to load", why:"A style sheet can have any safe file name. The browser is looking in the wrong folder because the path starts with `/`."}]},
+    {id:"t2u1-cp03", lesson:"t2u1-l1", level:2, q:"On Ines’s page, tapping a button makes JavaScript add a new paragraph under it. What does the browser do next?", options:[{t:"Asks the server for a fresh copy of the HTML file", why:"The change happens in the browser’s own copy of the page, the DOM, so it doesn’t need to ask for the HTML again."}, {t:"Redoes the layout and painting for what changed", ok:true, why:"Scripts can change the DOM tree at any moment. The browser then works out sizes and positions again and repaints the parts that were affected."}, {t:"Nothing changes on screen until the page is reloaded", why:"The visitor sees the new paragraph at once, because the browser updates the page whenever a script changes the tree."}, {t:"Waits for the server to send a new picture of the page", why:"Servers don’t send pictures of pages. The visitor’s browser builds and draws the page itself."}]},
+    {id:"t2u1-cp04", lesson:"t2u1-l2", level:1, q:"Hamid’s order page must add up the prices a visitor picks and show the total. Which language does the adding?", options:[{t:"HTML, because the prices are written in the HTML", why:"HTML marks up content, which means it says what each part is. It isn’t a programming language, so it can’t calculate anything."}, {t:"CSS, because it controls how the total looks", why:"CSS only decides how things look. It can style the total, but it can’t work it out."}, {t:"JavaScript, because it can do sums", ok:true, why:"JavaScript is the page’s programming language: it can calculate, make decisions and change the page while it’s open."}, {t:"Java, which JavaScript is short for", why:"Java and JavaScript are two different languages with similar names. Browsers run JavaScript."}]},
+    {id:"t2u1-cp05", lesson:"t2u1-l7", level:2, q:"A visitor’s browser blocks all scripts. Ravi’s recipe page has its recipes in the HTML, a style sheet, and a **Print list** button that uses JavaScript. What does this visitor get?", options:[{t:"A blank page, because the script never ran", why:"A page only needs its HTML to show something. Even without JavaScript, the HTML and the CSS still arrive."}, {t:"The recipes in the browser’s plain default styles", why:"The style sheet is a separate file, and it still loads. Only the JavaScript is missing."}, {t:"An error page from the browser instead of the recipes", why:"Browsers don’t show an error page when scripts are blocked. Ravi’s page still appears, but it can’t react to taps."}, {t:"Styled recipes, but the button does nothing", ok:true, why:"The HTML, the CSS and the JavaScript are separate layers. When the scripts are blocked, the content and the styles still work, and this visitor only loses the behavior."}]},
+    {id:"t2u1-cp06", lesson:"t2u1-l7", level:3, q:"Tunde’s heading won’t turn green. He opens the Console and sees no errors at all. What should he conclude?", options:[{t:"CSS fails silently, so he should check the heading in the Inspector", ok:true, why:"The browser doesn’t report CSS problems, and the Console mainly shows JavaScript errors. In the Inspector, Tunde can see which CSS rules reach the heading, and from which file and line."}, {t:"His CSS must be correct, because no error appeared", why:"Many people think so, but HTML and CSS almost never show error messages. The browser guesses when HTML is wrong and skips CSS that’s wrong. So an empty Console doesn’t tell Tunde that his CSS is correct."}, {t:"The browser has a bug, because a CSS mistake would show in the Console", why:"Browsers are designed to skip CSS they can’t read without any warning. If there’s a mistake in the CSS, it’s normal that the Console shows nothing."}, {t:"His JavaScript must have stopped before it could color the heading", why:"A color in a CSS file doesn’t depend on JavaScript. A script that stopped would also normally leave an error in the Console."}]},
+    {id:"t2u1-cp07", lesson:"t2u1-l8", level:2, q:"Amara moves `contact.html` from the top of her site into a new `pages/` folder. Its logo used `src=\"images/logo.png\"`, and `images/` stays at the top. What should the `src` be now?", options:[{t:"`images/logo.png`, unchanged", why:"Relative paths start from the page’s own folder. From `pages/`, this one asks for `pages/images/logo.png`, which doesn’t exist."}, {t:"`../images/logo.png`", ok:true, why:"`../` goes up from `pages/` to the top of the site. From there, the path goes down into `images/`."}, {t:"`pages/images/logo.png`", why:"From `pages/`, this path asks for `pages/pages/images/logo.png`. It has to go up a level first, and this one goes deeper."}, {t:"`../logo.png`", why:"This path goes up to the top of the site, but it leaves out the `images/` folder, where the logo is."}]},
+    {id:"t2u1-cp08", lesson:"t2u1-l3", level:3, q:"The address `https://lena.example/recipes/Index.html` works, but `https://lena.example/recipes/` gives a 404. What should Lena change?", options:[{t:"Add a link to `/recipes/` from her home page", why:"The link would lead to the same 404. The folder needs a file that the server will send for it."}, {t:"Wait a day for the server to notice the folder", why:"Waiting won’t help. The server already looked for `index.html` and found nothing. A 404 means that the address didn’t match a file."}, {t:"Rename the folder to `Recipes/`, with a capital", why:"If Lena renamed the folder, the address that works now would break too. The capital letter that causes the trouble is in the file name."}, {t:"Rename `Index.html` to `index.html`", ok:true, why:"When an address ends in a folder, the server looks for a file called `index.html`. Most servers are case-sensitive, so `Index.html` is a different name to them."}]},
+    {id:"t2u1-cp09", lesson:"t2u1-l4", level:1, q:"Which is a good way to write a CSS file on a Windows laptop with nothing extra installed?", options:[{t:"Word, then **Save as Web Page**", why:"Word’s web export adds extra code of its own, and its smart quotes break your code. Use a text editor or a code editor."}, {t:"Notepad, choosing **All files** as the type and saving it as `style.css`", ok:true, why:"Notepad saves plain text. If you choose **All files** and type the full name, the file won’t end up with a different name, such as `style.css.txt`."}, {t:"Google Docs, then download the document", why:"Google Docs keeps documents in its own format and makes your quotes curly. Code needs a plain-text file."}, {t:"Any app at all, if the code looks right on screen", why:"Code that looks right can still contain curly quotes or invisible characters. You need an app that saves plain text."}]},
+    {id:"t2u1-cp10", lesson:"t2u1-l4", level:3, q:"Ji-ho types a script on his phone. Line 1 should be `const total = 0;`, but the keyboard made it `Const total = 0;`. Lines 2 to 10 are correct. What happens when the page loads?", options:[{t:"Only line 1 fails; lines 2 to 10 still run", why:"With a syntax mistake, the browser can’t understand the script at all, so even the correct lines never run."}, {t:"The browser guesses he meant `const` and carries on", why:"Browsers guess when they find a mistake in HTML. When they find one in JavaScript, they stop."}, {t:"None of it runs, because it’s a syntax error", ok:true, why:"JavaScript doesn’t recognize `Const` with a capital C. A syntax mistake means that the browser can’t understand the file, so no line of it runs."}, {t:"Line 1 is skipped, the way a bad CSS declaration is", why:"The browser does skip mistakes in CSS, but a syntax error in JavaScript stops the whole script."}]},
+    {id:"t2u1-cp11", lesson:"t2u1-l9", level:2, q:"Elena’s gallery page loads slowly on phones, although every image appears. Which check will show the cause most quickly?", options:[{t:"View source, to count the `<img>` tags", why:"The source shows the HTML, but not how big each file is. A page with only a few images can still be slow."}, {t:"The Console, looking for red errors", why:"Every image loaded, so there may be no errors at all. Large files don’t cause error messages."}, {t:"The Inspector, unchecking CSS declarations one by one", why:"In the Inspector, Elena changes how her own copy looks, but not what is downloaded. File sizes are in the Network panel."}, {t:"The Network panel: reload, then sort by Size", ok:true, why:"The Network panel has a row for every file, with its size. If a huge photo is shown as a small thumbnail, Elena will spot it right away."}]},
+    {id:"t2u1-cp12", lesson:"t2u1-l5", level:1, q:"Chen checked his layout with Chrome’s device toolbar at phone width, and it looks good. What’s the best next step before publishing?", options:[{t:"Also test the page on a real phone", ok:true, why:"Device mode imitates phone widths very well, but not perfectly. On a real phone, Chen can find the problems that it misses."}, {t:"Nothing: device mode is identical to a real phone", why:"Device mode is very good, but it isn’t identical to a phone. Chen should do one more check before publishing."}, {t:"Remove the wide-screen styles, since phones matter most", why:"The same page should work on every screen. Checking the phone view doesn’t mean that Chen has to give up the laptop layout."}, {t:"Make a second copy of the site just for phones", why:"Chen doesn’t need a second copy. Each browser lays out the page for its own screen size, so one page can adapt to all of them."}]}
   ],
   codex:[
    {id:"how-a-page-loads", title:"How a web page loads", aka:["rendering","page load","critical rendering path","DOM","render tree","layout","paint"], tags:["web","making"],
@@ -1754,354 +1754,354 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · files ---- */
    {id:"t2u1-q01", lesson:"t2u1-l1", level:2, q:"Lena’s browser has received the HTML of a page, but no other file yet. What does it know at this point?", options:[
-     {t:"Which other files the page needs, because the HTML names them", ok:true, why:"The HTML comes first. Reading it tells the browser which style sheets, scripts and images to request next."},
-     {t:"Exactly how the finished page will look on every screen and device", why:"Layout depends on the CSS, which hasn’t arrived yet, and on each visitor’s screen."},
-     {t:"Nothing at all, until every file has arrived", why:"The browser starts reading the HTML straight away. That is how it discovers the other files."},
+     {t:"Which other files the page needs, because the HTML names them", ok:true, why:"The HTML always arrives first. When the browser reads it, it learns which style sheets, scripts and images to request next."},
+     {t:"Exactly how the finished page will look on every screen and device", why:"The layout depends on the CSS, which hasn’t arrived yet, and on each visitor’s screen."},
+     {t:"Nothing at all, until every file has arrived", why:"The browser starts reading the HTML right away, and that’s how it finds out about the other files."},
      {t:"The contents of the site’s database", why:"Databases stay on the server. The browser only receives files such as HTML, CSS, JavaScript and images."}
    ]},
    {id:"t2u1-q02", lesson:"t2u1-l1", level:2, q:"A page’s HTML names one CSS file, one JavaScript file and three images. Nothing is cached. How many requests does the browser make, at minimum?", options:[
-     {t:"6", ok:true, why:"1 for the HTML, then 1 + 1 + 3 for the files it names."},
-     {t:"5", why:"That forgets the request for the HTML page itself."},
-     {t:"1", why:"Each file is fetched separately; one request brings only the HTML."},
-     {t:"3", why:"Images are only part of it: the CSS, the JavaScript and the HTML each need a request too."}
+     {t:"6", ok:true, why:"The browser makes 1 request for the HTML, and then 1 + 1 + 3 for the files that it names."},
+     {t:"5", why:"You forgot the request for the HTML page itself."},
+     {t:"1", why:"Each file is fetched separately, so one request brings only the HTML."},
+     {t:"3", why:"You counted only the images. The CSS, the JavaScript and the HTML each need a request too."}
    ]},
    {id:"t2u1-q07", lesson:"t2u1-l1", level:2, q:"Put simply, what’s the order of the browser’s main rendering steps after the files arrive?", options:[
-     {t:"Build the tree from HTML, match CSS, lay out, paint", ok:true, why:"Structure first, then styles, then sizes and positions, then pixels. JavaScript can change things afterwards, repeating the affected steps."},
-     {t:"Paint, lay out, match CSS, build the tree", why:"That’s backwards: the browser can’t paint what it hasn’t laid out, or lay out what it hasn’t built."},
-     {t:"Run JavaScript, then download the HTML", why:"The HTML comes first; it’s what names the JavaScript."},
-     {t:"Match CSS, then download the HTML", why:"The browser can’t know which CSS to use until it has read the HTML."}
+     {t:"Build the tree from HTML, match CSS, lay out, paint", ok:true, why:"The browser builds the structure first, then adds the styles, works out sizes and positions, and finally paints the pixels. JavaScript can change things afterwards, and then the browser repeats the steps that are affected."},
+     {t:"Paint, lay out, match CSS, build the tree", why:"This order is backwards. The browser can’t paint something before it has laid it out, and it can’t lay out something before it has built it."},
+     {t:"Run JavaScript, then download the HTML", why:"The HTML has to come first, because it names the JavaScript file."},
+     {t:"Match CSS, then download the HTML", why:"The browser doesn’t know which CSS to use until it has read the HTML."}
    ]},
    {id:"t2u1-q08", lesson:"t2u1-l1", level:3, q:"Kenji set his phone’s browser to show text larger. A page looks different on his phone than on his friend’s identical phone. His friend says the server must be sending Kenji a different page. What’s the better explanation?", options:[
-     {t:"The same files arrive at both; each browser uses its own settings", ok:true, why:"Layout happens in each browser, using its screen and settings, so one set of HTML and CSS can look different."},
-     {t:"Kenji’s phone is showing an old copy from last week", why:"An old copy would still be laid out with the same settings. His larger text setting explains the difference."},
-     {t:"The server recognized Kenji and changed the HTML for him", why:"A simple server sends the same files to everyone. The browser does the layout."},
-     {t:"His phone downloaded a different style sheet automatically for big text", why:"The browser fetches the style sheet the HTML names, the same one on both phones."}
+     {t:"The same files arrive at both; each browser uses its own settings", ok:true, why:"Each browser lays out the page with its own screen and settings, so the same HTML and CSS can look different on two phones."},
+     {t:"Kenji’s phone is showing an old copy from last week", why:"Kenji’s phone would lay out an old copy with the same settings. The difference comes from his larger text setting."},
+     {t:"The server recognized Kenji and changed the HTML for him", why:"A simple server sends the same files to everyone, and the browser does the layout."},
+     {t:"His phone downloaded a different style sheet automatically for big text", why:"The browser fetches the style sheet that the HTML names, and it’s the same one on both phones."}
    ]},
    {id:"t2u1-q46", lesson:"t2u1-l1", level:1, q:"Which line is a correctly written paragraph?", options:[
-     {t:"`<p>Open on Sundays.</p>`", ok:true, why:"An opening tag, the text, and a closing tag with a slash."},
-     {t:"`<p>Open on Sundays.<p>`", why:"The second tag has no slash, so it opens a new paragraph instead of closing this one."},
-     {t:"`</p>Open on Sundays.<p>`", why:"The tags are the wrong way round: the opening tag comes first, the closing tag with the slash comes last."},
+     {t:"`<p>Open on Sundays.</p>`", ok:true, why:"This line has an opening tag, then the text, and then a closing tag with a slash."},
+     {t:"`<p>Open on Sundays.<p>`", why:"The second tag has no slash, so it opens a new paragraph and doesn’t close this one."},
+     {t:"`</p>Open on Sundays.<p>`", why:"These tags are the wrong way around. The opening tag comes first, and the closing tag with the slash comes last."},
      {t:"`p>Open on Sundays.</p`", why:"Each tag needs both angle brackets, `<` and `>`."}
    ]},
    {id:"t2u1-q47", lesson:"t2u1-l1", level:1, q:"In `<img src=\"cake.jpg\" alt=\"A lemon cake\">`, what is the alt text for?", options:[
-     {t:"Words to show or read aloud when the photo can’t be seen", ok:true, why:"If the file is missing, or a visitor uses a screen reader, the alt words take the photo’s place."},
-     {t:"The name of the file to fetch", why:"That’s `src`. The browser requests `cake.jpg`."},
-     {t:"A caption shown under the photo for everyone", why:"Alt text is shown only when the photo can’t be seen, or read aloud by screen readers."},
-     {t:"The size of the photo", why:"Alt text is a description in words, not a size."}
+     {t:"Words to show or read aloud when the photo can’t be seen", ok:true, why:"If the file is missing, visitors see the alt words where the photo should be. A screen reader reads them aloud."},
+     {t:"The name of the file to fetch", why:"The file name is in `src`, so the browser requests `cake.jpg`."},
+     {t:"A caption shown under the photo for everyone", why:"Most visitors never see the alt text. It appears only when the photo can’t be seen, or a screen reader reads it aloud."},
+     {t:"The size of the photo", why:"The alt text describes the photo in words and says nothing about its size."}
    ]},
    /* ---- Lesson 2 · requests ---- */
    {id:"t2u1-q03", lesson:"t2u1-l6", level:1, q:"Which status code means “there’s no file at that address”?", options:[
-     {t:"404", ok:true, why:"404 Not Found: the server looked and found nothing at that path."},
-     {t:"200", why:"200 OK means success: the file was found and sent."},
-     {t:"304", why:"304 Not Modified means the browser’s cached copy is still current."},
-     {t:"500", why:"500 is a server error: something broke on the server, not a missing file."}
+     {t:"404", ok:true, why:"404 means Not Found. The server looked at that path and there was no file."},
+     {t:"200", why:"200 OK means success. The file was found and sent."},
+     {t:"304", why:"304 Not Modified means that the browser’s cached copy is still current."},
+     {t:"500", why:"500 is a server error. Something broke on the server, which is different from a missing file."}
    ]},
    {id:"t2u1-q04", lesson:"t2u1-l6", level:1, q:"What does the `Content-Type` header in a response do?", options:[
-     {t:"Says what kind of file is being sent", ok:true, why:"It labels the file, such as text/html or image/png, so the browser knows how to handle it. Hosts usually set it from the extension."},
-     {t:"Lists the words that appear on the page", why:"Headers describe the response; the content itself is in the body."},
-     {t:"Sets the page’s font", why:"Fonts are set in CSS, not in response headers."},
-     {t:"Tells the server which browser is asking", why:"That information travels in the request, not the response."}
+     {t:"Says what kind of file is being sent", ok:true, why:"`Content-Type` labels the file, for example as text/html or image/png, so the browser knows how to handle it. Hosts usually choose the label from the extension."},
+     {t:"Lists the words that appear on the page", why:"Headers describe the response, but the content itself is in the body."},
+     {t:"Sets the page’s font", why:"You set fonts in CSS, not in response headers."},
+     {t:"Tells the server which browser is asking", why:"The browser sends that information in its request. `Content-Type` is part of the server’s response here."}
    ]},
    {id:"t2u1-q05", lesson:"t2u1-l6", level:2, q:"Which address makes a simple web server send the file `shop/index.html`?", options:[
-     {t:"https://bea.example/shop/", ok:true, why:"An address ending in a folder and a slash makes most servers send that folder’s index.html."},
-     {t:"https://bea.example/shop.html", why:"That asks for a file called shop.html at the top of the site."},
-     {t:"https://bea.example/index.html", why:"That asks for the index.html at the top, the home page."},
-     {t:"https://bea.example/shop/index", why:"That asks for a file called index with no extension, inside shop."}
+     {t:"https://bea.example/shop/", ok:true, why:"When an address ends in a folder and a slash, most servers send that folder’s index.html."},
+     {t:"https://bea.example/shop.html", why:"This address asks for a file called shop.html at the top of the site."},
+     {t:"https://bea.example/index.html", why:"With this address you get the index.html at the top of the site, which is the home page."},
+     {t:"https://bea.example/shop/index", why:"This address asks for a file inside shop that’s called index and has no extension."}
    ]},
    {id:"t2u1-q09", lesson:"t2u1-l6", level:3, q:"Priya sees `304` next to her logo in her browser’s tools after reloading. What should she do?", options:[
-     {t:"Nothing: its cached copy is current and was reused", ok:true, why:"304 Not Modified means the browser confirmed its cached copy is current and reused it. That’s normal caching, not an error."},
-     {t:"Re-upload the logo, because it’s broken", why:"A broken logo would show 404. 304 means the server confirmed the saved copy is still good."},
-     {t:"Rename the logo file", why:"Nothing is wrong with the name; the file was found."},
-     {t:"Contact her host, because 304 means a server failure", why:"Server failures are 5xx codes. 304 is part of normal operation."}
+     {t:"Nothing: its cached copy is current and was reused", ok:true, why:"304 Not Modified means the browser confirmed that its cached copy is current and used it again. This is normal caching, so Priya has nothing to fix."},
+     {t:"Re-upload the logo, because it’s broken", why:"If the server couldn’t find the logo, Priya would see 404. 304 means that the server confirmed the saved copy is still good."},
+     {t:"Rename the logo file", why:"The logo’s name is fine, because the file was found."},
+     {t:"Contact her host, because 304 means a server failure", why:"Codes for server failures start with 5. Priya will often see 304 when everything is working normally."}
    ]},
    {id:"t2u1-q26", lesson:"t2u1-l6", level:1, q:"Why is the home page of a simple site usually called `index.html`?", options:[
-     {t:"Servers send it when an address ends in a folder", ok:true, why:"It’s the default file name servers look for when an address ends in a folder, such as the bare domain. So the top-level index.html is what visitors to the domain get."},
-     {t:"Browsers can only open files that are called index.html", why:"Browsers open any HTML file; index.html matters to servers."},
-     {t:"It loads faster than other names", why:"The name doesn’t affect speed."},
-     {t:"Search engines require it", why:"It’s a server convention, not a search-engine rule."}
+     {t:"Servers send it when an address ends in a folder", ok:true, why:"Servers look for this file name by default when an address ends in a folder, and the bare domain counts as one. So visitors to the domain get the index.html at the top of the site."},
+     {t:"Browsers can only open files that are called index.html", why:"Browsers can open any HTML file. It’s servers that care about the name index.html."},
+     {t:"It loads faster than other names", why:"A file’s name doesn’t change how fast it loads."},
+     {t:"Search engines require it", why:"The name comes from a convention for servers. Search engines don’t require it."}
    ]},
    {id:"t2u1-q48", lesson:"t2u1-l6", level:2, q:"Before Amara’s browser can send `GET /menu/` to cafe-luna.example, what must it find out?", options:[
-     {t:"The server’s IP address, using DNS", ok:true, why:"DNS works like the internet’s address book: it turns the domain name into the IP address of the server."},
-     {t:"Which style sheet the page uses", why:"The browser learns that later, by reading the HTML."},
-     {t:"Whether the page has any images", why:"It can only know that after the HTML arrives."},
-     {t:"The status code of the page", why:"The status code comes back in the response, after the request is sent."}
+     {t:"The server’s IP address, using DNS", ok:true, why:"DNS works like the internet’s address book. It turns the domain name into the IP address of the server."},
+     {t:"Which style sheet the page uses", why:"The browser learns that later, when it reads the HTML."},
+     {t:"Whether the page has any images", why:"The browser can only know that after the HTML has arrived."},
+     {t:"The status code of the page", why:"The status code comes back with the response, after the browser has sent its request."}
    ]},
    /* ---- Lesson 3 · three languages ---- */
    {id:"t2u1-q10", lesson:"t2u1-l2", level:1, q:"Which language gives a web page its content and structure?", options:[
-     {t:"HTML", ok:true, why:"HTML marks up content: this is a heading, this is a paragraph, this is a link."},
-     {t:"CSS", why:"CSS describes how content looks, not what it is."},
-     {t:"JavaScript", why:"JavaScript adds behavior; the content and structure come from HTML."},
-     {t:"Java", why:"Java is a different programming language that browsers don’t use for pages."}
+     {t:"HTML", ok:true, why:"HTML marks up the content. It says that this is a heading, this is a paragraph and this is a link."},
+     {t:"CSS", why:"CSS describes how the content looks, not what it is."},
+     {t:"JavaScript", why:"JavaScript adds behavior to a page. The content and the structure come from a different language."},
+     {t:"Java", why:"Java is a different programming language, and browsers don’t use it for pages."}
    ]},
    {id:"t2u1-q11", lesson:"t2u1-l2", level:2, q:"Lucía wants her café’s prices shown in bold red. Which language should she change?", options:[
-     {t:"CSS", ok:true, why:"Color and weight are presentation, which CSS controls."},
-     {t:"HTML", why:"HTML says what the content is (a price in a list, say); how it looks belongs in CSS."},
-     {t:"JavaScript", why:"JavaScript could do it, but appearance belongs in CSS; it’s simpler and still works when scripts fail."},
-     {t:"The server’s settings", why:"Appearance is decided by the page’s CSS in the browser, not by the server."}
+     {t:"CSS", ok:true, why:"Color and bold text are part of how a page looks, and CSS controls that."},
+     {t:"HTML", why:"HTML says what the content is, for example a price in a list. How it looks belongs in CSS."},
+     {t:"JavaScript", why:"JavaScript could do it, but the look of a page belongs in CSS. That’s simpler, and it still works when scripts fail."},
+     {t:"The server’s settings", why:"The browser decides how a page looks by reading its CSS. The server’s settings don’t change that."}
    ]},
    {id:"t2u1-q12", lesson:"t2u1-l2", level:1, q:"In the CSS rule `h1 { color: teal; }`, what is `h1`?", options:[
-     {t:"The selector", ok:true, why:"It says which elements the rule applies to. Selectors pick the parts of the page; declarations in the braces say what to do to them."},
-     {t:"A property", why:"The property is `color`; `h1` picks the elements."},
-     {t:"A value", why:"The value is `teal`."},
-     {t:"A JavaScript variable", why:"This is CSS; `h1` targets every main heading."}
+     {t:"The selector", ok:true, why:"`h1` says which elements the rule applies to. A selector picks parts of the page, and the declarations in the braces say what to do with them."},
+     {t:"A property", why:"The property in this rule is `color`. `h1` picks the elements."},
+     {t:"A value", why:"The value in this rule is `teal`."},
+     {t:"A JavaScript variable", why:"This rule is CSS, not JavaScript, and `h1` picks every main heading."}
    ]},
    {id:"t2u1-q49", lesson:"t2u1-l2", level:1, q:"Which attribute gives an element a name that CSS and JavaScript can use to find it?", options:[
-     {t:"`id`, as in `<p id=\"msg\">`", ok:true, why:"An id names one element. JavaScript finds it with `querySelector(\"#msg\")`."},
+     {t:"`id`, as in `<p id=\"msg\">`", ok:true, why:"An id gives one element a name. JavaScript can then find it with `querySelector(\"#msg\")`."},
      {t:"`alt`, as in `<img alt=\"…\">`", why:"`alt` describes an image for people who can’t see it."},
-     {t:"`src`, as in `<img src=\"…\">`", why:"`src` names a file to fetch, not the element itself."},
+     {t:"`src`, as in `<img src=\"…\">`", why:"`src` names a file to fetch. It doesn’t name the element itself."},
      {t:"`href`, as in `<a href=\"…\">`", why:"`href` says where a link goes."}
    ]},
    {id:"t2u1-q50", lesson:"t2u1-l2", level:2, q:"What does the CSS rule `p { color: navy; }` do?", options:[
-     {t:"Makes the text of every paragraph navy", ok:true, why:"The selector `p` chooses every paragraph; the declaration sets their text color to navy."},
-     {t:"Makes only the first paragraph navy", why:"A selector like `p` applies to every matching element, not only the first."},
-     {t:"Makes the page’s background navy", why:"`color` sets the text color. A background uses the `background` property."},
+     {t:"Makes the text of every paragraph navy", ok:true, why:"The selector `p` chooses every paragraph, and the declaration sets their text color to navy."},
+     {t:"Makes only the first paragraph navy", why:"A selector like `p` applies to every matching element, not only to the first one."},
+     {t:"Makes the page’s background navy", why:"`color` sets the color of the text. For a background, you’d use the `background` property."},
      {t:"Adds a new navy paragraph to the page", why:"CSS changes how existing elements look. It doesn’t add content."}
    ]},
    {id:"t2u1-q51", lesson:"t2u1-l2", level:2, q:"In the café script, when does the line `msg.textContent = \"Good morning!\";` run?", options:[
-     {t:"Each time the button is clicked or tapped", ok:true, why:"It is inside the braces of `addEventListener(\"click\", …)`, so it runs on every click."},
-     {t:"Once, as soon as the page opens", why:"Lines inside the click listener wait for a click."},
-     {t:"Only the first time the button is clicked", why:"The listener stays in place, so the code runs on every click."},
-     {t:"Never, because it is inside braces", why:"Braces group the code to run on a click. They don’t switch it off."}
+     {t:"Each time the button is clicked or tapped", ok:true, why:"This line is inside the braces of `addEventListener(\"click\", …)`, so it runs on every click."},
+     {t:"Once, as soon as the page opens", why:"The lines inside the click listener don’t run until someone clicks."},
+     {t:"Only the first time the button is clicked", why:"The listener stays in place after the first click, so the code runs every time."},
+     {t:"Never, because it is inside braces", why:"The braces group the code that should run on a click. They don’t switch it off."}
    ]},
    /* ---- Lesson 4 · three files ---- */
    {id:"t2u1-q13", lesson:"t2u1-l7", level:1, q:"What does `defer` do in `<script src=\"script.js\" defer><\/script>`?", options:[
-     {t:"Runs the script after all the HTML has been read", ok:true, why:"The script downloads straight away but waits to run, so it can find every element on the page."},
-     {t:"Stops the script from running at all", why:"Deferred scripts do run, just later."},
-     {t:"Makes the script run before the HTML is read", why:"That’s the opposite: a plain script in the head runs before the body is read; defer delays it."},
-     {t:"Hides the script’s code from people who visit the page", why:"Nothing hides code that runs in a browser; defer only changes timing."}
+     {t:"Runs the script after all the HTML has been read", ok:true, why:"The script starts downloading right away but waits to run. By then, it can find every element on the page."},
+     {t:"Stops the script from running at all", why:"A script with `defer` still runs, only later."},
+     {t:"Makes the script run before the HTML is read", why:"A plain script in the head runs before the body is read. `defer` does the opposite and makes the script wait."},
+     {t:"Hides the script’s code from people who visit the page", why:"You can’t hide code that runs in a browser. `defer` only changes when it runs."}
    ]},
    {id:"t2u1-q14", lesson:"t2u1-l7", level:3, q:"Ana’s page shows all its content, but in plain default styles: a basic font, blue underlined links, none of her colors. Which line should she check first?", options:[
-     {t:"`<link rel=\"stylesheet\" href=\"…\">` in the head", ok:true, why:"Content with default styles is the sign of a style sheet that didn’t load. Compare the `href` with the real file name and folder."},
-     {t:"`<script src=\"…\" defer><\/script>` in the head", why:"A missing script stops behavior, not styles. Her colors would still show."},
-     {t:"The `<h1>` line", why:"A heading mistake changes the layout around it; it doesn’t remove every style on the page."},
+     {t:"`<link rel=\"stylesheet\" href=\"…\">` in the head", ok:true, why:"When a page has its content but only default styles, the style sheet probably didn’t load. Ana should compare the `href` with the real file name and folder."},
+     {t:"`<script src=\"…\" defer><\/script>` in the head", why:"If a script is missing, the page loses its behavior but keeps its styles. Ana’s colors would still show."},
+     {t:"The `<h1>` line", why:"A mistake in the heading changes the layout around it. It doesn’t remove every style on the page."},
      {t:"The page’s `<title>`", why:"The title appears on the browser tab and has nothing to do with styles."}
    ]},
    {id:"t2u1-q15", lesson:"t2u1-l7", level:2, q:"What happens when a CSS declaration contains a value the browser doesn’t understand?", options:[
-     {t:"It ignores that declaration and carries on", ok:true, why:"CSS skips what it can’t read and carries on with the rest, which is why a typo silently fails to apply."},
-     {t:"The whole style sheet stops working", why:"Only the bad declaration is skipped. Anything swallowed into it, such as after a missing semicolon, is skipped too."},
-     {t:"The page shows an error message", why:"CSS mistakes never show messages to visitors."},
-     {t:"The browser guesses the nearest valid value", why:"Browsers repair broken HTML, but invalid CSS values are dropped, not guessed."}
+     {t:"It ignores that declaration and carries on", ok:true, why:"The browser skips CSS that it can’t read and carries on with the rest. So if you make a typo, the style just doesn’t appear, and you get no warning."},
+     {t:"The whole style sheet stops working", why:"The browser skips only the bad declaration. If a semicolon is missing, the next line becomes part of that declaration and is skipped too."},
+     {t:"The page shows an error message", why:"Visitors never see a message about a CSS mistake."},
+     {t:"The browser guesses the nearest valid value", why:"Browsers do repair broken HTML. When a CSS value is invalid, they ignore it and don’t guess."}
    ]},
    {id:"t2u1-q16", lesson:"t2u1-l7", level:3, q:"Tomás forgets the closing `</h1>` after his heading. What does the browser do?", options:[
-     {t:"Shows the page anyway, guessing where the heading ends", ok:true, why:"HTML never stops on errors. The browser follows repair rules, and here the following paragraphs end up inside the heading, so they turn big and bold."},
-     {t:"Refuses to show the page", why:"Browsers always show HTML pages, repairing mistakes as they go."},
-     {t:"Shows an error in place of the heading", why:"HTML mistakes don’t produce visible errors; you see odd results instead."},
-     {t:"Removes the heading entirely", why:"The heading stays; the problem is where it ends."}
+     {t:"Shows the page anyway, guessing where the heading ends", ok:true, why:"Browsers never stop at an HTML error. They follow repair rules, and here the paragraphs after the heading end up inside it, so they turn big and bold."},
+     {t:"Refuses to show the page", why:"Browsers always show HTML pages, and they repair mistakes as they go."},
+     {t:"Shows an error in place of the heading", why:"HTML mistakes don’t cause error messages on the page. Tomás will just see something odd."},
+     {t:"Removes the heading entirely", why:"The heading stays on the page. The browser just doesn’t know where it ends."}
    ]},
    {id:"t2u1-q17", lesson:"t2u1-l7", level:3, q:"Fatima adds `console.log(\"start\");` as line 1 of her 30-line script. The Console shows a syntax error on line 12, and no “start”. Why didn’t line 1 run?", options:[
-     {t:"A syntax error stops the whole script before any line runs", ok:true, why:"The browser must understand the whole file before it runs any of it. Fix line 12, and “start” will appear."},
+     {t:"A syntax error stops the whole script before any line runs", ok:true, why:"The browser has to understand the whole file before it runs any of it. When Fatima fixes line 12, “start” will appear."},
      {t:"console.log only works on the last line", why:"`console.log` works on any line. Nothing in this script ran at all."},
-     {t:"Lines 1 to 11 ran, but the Console hides messages from before an error", why:"That’s how an error while running behaves. A syntax error stops the file before it starts."},
-     {t:"The browser repaired line 12 and skipped line 1 instead", why:"Browsers repair broken HTML, not JavaScript. They report a syntax error and run nothing."}
+     {t:"Lines 1 to 11 ran, but the Console hides messages from before an error", why:"That can happen with an error that comes up while a script is running. A syntax error stops the file before it starts."},
+     {t:"The browser repaired line 12 and skipped line 1 instead", why:"Browsers repair broken HTML, but not JavaScript. When they find a syntax error, they report it and run nothing."}
    ]},
    {id:"t2u1-q18", lesson:"t2u1-l7", level:2, q:"Why should a café put its opening hours in the HTML rather than adding them only with JavaScript?", options:[
-     {t:"Visitors still see it if a script fails or is blocked", ok:true, why:"That’s progressive enhancement: the essential content works for everyone; scripts add extras."},
-     {t:"JavaScript can’t show text", why:"It can; the point is reliability, not ability."},
-     {t:"HTML loads more slowly, so it should hold less", why:"HTML arrives first. Putting essentials there makes them appear sooner, not later."},
-     {t:"Search engines refuse to read sites built with JavaScript", why:"Many can run JavaScript; HTML is still the most reliable home for content."}
+     {t:"Visitors still see it if a script fails or is blocked", ok:true, why:"This is called progressive enhancement. The essential content works for everyone, and scripts add extras."},
+     {t:"JavaScript can’t show text", why:"JavaScript can show text. The question is whether visitors can rely on it."},
+     {t:"HTML loads more slowly, so it should hold less", why:"The HTML arrives first, so anything you put in it appears sooner."},
+     {t:"Search engines refuse to read sites built with JavaScript", why:"Many search engines can run JavaScript. HTML is still the most reliable place for your content."}
    ]},
    {id:"t2u1-q52", lesson:"t2u1-l7", level:1, q:"Inés adds `console.log(\"step 2\");` to her script. Where does “step 2” appear?", options:[
-     {t:"In the browser’s Console, where only the maker looks", ok:true, why:"`console.log` writes to the Console, a panel visitors don’t see. Makers use it to check what code is doing."},
-     {t:"On the page itself, just under the last paragraph, for visitors", why:"To change the page, a script sets something like `textContent`. `console.log` writes only to the Console."},
+     {t:"In the browser’s Console, where only the maker looks", ok:true, why:"`console.log` writes to the Console, a panel that visitors don’t normally see. Inés can use it to check what her code is doing."},
+     {t:"On the page itself, just under the last paragraph, for visitors", why:"To change the page, a script has to set something like `textContent`. `console.log` writes only to the Console."},
      {t:"In a pop-up box for every visitor", why:"`console.log` never shows anything to visitors."},
-     {t:"In the server’s files", why:"It runs in the browser and writes to the browser’s Console."}
+     {t:"In the server’s files", why:"`console.log` runs in the browser, so its message goes to the browser’s Console and not to the server."}
    ]},
    /* ---- Lesson 5 · folders and names ---- */
    {id:"t2u1-q06", lesson:"t2u1-l3", level:3, q:"Tariq built his page on his laptop and wants a friend in another city to see it. What does he need to do?", options:[
-     {t:"Publish the files on a web server or host, then send that address", ok:true, why:"A page opened from his drive has a `file:///` address that works only on his laptop. Publishing gives it an address anyone can open."},
-     {t:"Send his friend the `file:///` address shown in his own address bar", why:"That address points into Tariq’s own drive. On his friend’s device it leads nowhere."},
-     {t:"Rename the page to index.html", why:"The name matters for servers, but without a server nobody else can reach the file."},
-     {t:"Open the page in a different browser first", why:"Every browser on his laptop reads the same local file. None of them makes it public."}
+     {t:"Publish the files on a web server or host, then send that address", ok:true, why:"When Tariq opens the page from his drive, it has a `file:///` address that works only on his laptop. Once he publishes it, it has an address that anyone can open."},
+     {t:"Send his friend the `file:///` address shown in his own address bar", why:"The `file:///` address points into Tariq’s own drive, so his friend’s device won’t find anything there."},
+     {t:"Rename the page to index.html", why:"Servers do care about the name, but Tariq’s page isn’t on a server yet, so nobody else can reach it."},
+     {t:"Open the page in a different browser first", why:"Every browser on Tariq’s laptop reads the same local file. Opening it in another one doesn’t make it public."}
    ]},
    {id:"t2u1-q19", lesson:"t2u1-l3", level:1, q:"Which file name is safest for a web page?", options:[
-     {t:"spring-fair.html", ok:true, why:"Lowercase, words joined by a hyphen, and the right extension."},
-     {t:"Spring Fair.html", why:"A space becomes %20 in addresses, and the capitals must then be matched exactly."},
-     {t:"spring fair final (2).html", why:"Spaces and parentheses cause trouble in addresses; versions belong in version history."},
-     {t:"spring-fair", why:"Without an extension, a host may not send it as HTML."}
+     {t:"spring-fair.html", ok:true, why:"This name is in lowercase, a hyphen joins the words, and the extension is right."},
+     {t:"Spring Fair.html", why:"In an address, the space becomes %20. Everyone who types the address also has to get the capitals right."},
+     {t:"spring fair final (2).html", why:"Spaces and parentheses cause trouble in addresses. Keep track of versions in your version history, not in the file name."},
+     {t:"spring-fair", why:"This name has no extension, so a host may not send the file as HTML."}
    ]},
    {id:"t2u1-q22", lesson:"t2u1-l3", level:2, q:"Sione’s logo works on his laptop but is broken online, because of one capital letter. Which habit would have prevented this kind of bug?", options:[
-     {t:"Naming every file and folder in lowercase", ok:true, why:"Most web servers treat capital and small letters as different. With everything lowercase, there is nothing to mismatch."},
-     {t:"Making the logo file smaller", why:"File size affects speed, not whether a name matches."},
-     {t:"Putting spaces between the words in file names", why:"Spaces make things worse: they turn into %20 in addresses."},
-     {t:"Testing only on his own laptop", why:"His laptop ignores capital letters, which is why he didn’t notice."}
+     {t:"Naming every file and folder in lowercase", ok:true, why:"Most web servers treat capital and small letters as different. If every name is in lowercase, this kind of mismatch can’t happen."},
+     {t:"Making the logo file smaller", why:"A smaller file loads faster, but that doesn’t help when the name doesn’t match."},
+     {t:"Putting spaces between the words in file names", why:"Spaces in file names make things worse, because they turn into %20 in addresses."},
+     {t:"Testing only on his own laptop", why:"Sione’s laptop ignores capital letters in file names, so he couldn’t notice the problem there."}
    ]},
    {id:"t2u1-q25", lesson:"t2u1-l3", level:2, q:"Why is `notes#2.html` a bad file name?", options:[
-     {t:"In a URL, # starts a fragment", ok:true, why:"Everything after # is treated as a place within a page and isn’t sent to the server, so the browser requests `notes` and never the real file."},
-     {t:"Numbers aren’t allowed in file names", why:"Digits are fine; the # is the problem."},
-     {t:"It’s too short", why:"Length isn’t the issue; the special character is."},
-     {t:"It has no extension", why:"It ends in .html, but the # cuts the address off before it."}
+     {t:"In a URL, # starts a fragment", ok:true, why:"The browser treats everything after # as a place within a page and doesn’t send it to the server. So it requests `notes` and never gets the real file."},
+     {t:"Numbers aren’t allowed in file names", why:"Digits are fine in file names. The # causes the problem."},
+     {t:"It’s too short", why:"A short name is fine. The trouble comes from the special character."},
+     {t:"It has no extension", why:"The name does end in .html, but the # cuts the address off before that."}
    ]},
    {id:"t2u1-q33", lesson:"t2u1-l3", level:3, q:"Yuki saves her page in Notepad as `index.html`, but leaves **Save as type** on **Text Documents (*.txt)**. File Explorer still hides extensions. What is the file’s real name likely to be?", options:[
-     {t:"index.html.txt", ok:true, why:"With Text Documents chosen, Notepad can add .txt to the name, and hidden extensions hide it. Choose All files, or turn on file name extensions and rename it."},
-     {t:"index.html", why:"That’s what File Explorer shows, but with extensions hidden the .txt can be invisible."},
-     {t:"index.txt", why:"Notepad doesn’t remove the .html she typed. If it adds anything, it adds .txt at the end."},
-     {t:"index", why:"Notepad keeps the name she typed. The risk is an extra extension, not a missing one."}
+     {t:"index.html.txt", ok:true, why:"When Text Documents is chosen, Notepad can add .txt to the name, and Yuki doesn’t see it because extensions are hidden. She should choose All files, or turn on file name extensions and rename the file."},
+     {t:"index.html", why:"File Explorer shows this name, but it’s hiding extensions, so there may be another one that Yuki can’t see."},
+     {t:"index.txt", why:"Notepad doesn’t remove the .html that Yuki typed. If it adds anything, it adds .txt at the end."},
+     {t:"index", why:"Notepad keeps the name that Yuki typed. It might add an extension, but it won’t take one away."}
    ]},
    {id:"t2u1-q53", lesson:"t2u1-l3", level:2, q:"Elena names a page `crème-brûlée.html`. What will its web address look like?", options:[
-     {t:"The accented letters are changed into codes, such as `cr%C3%A8me`", ok:true, why:"Letters outside the basic set are encoded in addresses. That makes links long and easy to get wrong. `creme-brulee.html` avoids it."},
-     {t:"Exactly `crème-brûlée.html`, with no change", why:"Some browsers display it that way, but the address that is sent and shared uses codes for the accents."},
-     {t:"The accents are deleted", why:"Nothing deletes them. They are encoded as % codes."},
-     {t:"The page can’t have an address at all", why:"It can, but the accents are turned into % codes. Plain letters are safer."}
+     {t:"The accented letters are changed into codes, such as `cr%C3%A8me`", ok:true, why:"Letters outside the basic set are changed into codes in addresses. That makes links long and easy to get wrong. With `creme-brulee.html`, Elena avoids the problem."},
+     {t:"Exactly `crème-brûlée.html`, with no change", why:"Some browsers display it that way, but the address that’s sent and shared has codes for the accents."},
+     {t:"The accents are deleted", why:"The accents aren’t deleted. They’re turned into % codes."},
+     {t:"The page can’t have an address at all", why:"The page can have an address, but the accents are turned into % codes. Plain letters are safer."}
    ]},
    /* ---- Lesson 6 · paths ---- */
    {id:"t2u1-q20", lesson:"t2u1-l8", level:1, q:"In a path, what does `../` mean?", options:[
-     {t:"Go up one folder", ok:true, why:"Two dots mean the parent: the folder above the one this file is in."},
-     {t:"Go to the home page", why:"It goes up one folder, whatever is there; that’s only the home folder if you were one level down."},
-     {t:"Go to the top of the domain", why:"That’s what a leading `/` does."},
-     {t:"Stay in the same folder", why:"That’s `./`, or just the file name on its own."}
+     {t:"Go up one folder", ok:true, why:"The two dots stand for the parent folder, which is the one above the folder this file is in."},
+     {t:"Go to the home page", why:"`../` goes up one folder, whatever is there. You only reach the home page’s folder if you were one level below it."},
+     {t:"Go to the top of the domain", why:"To start at the top of the domain, you’d write a `/` at the beginning of the path."},
+     {t:"Stay in the same folder", why:"To stay in the same folder, you’d write `./`, or just the file name."}
    ]},
    {id:"t2u1-q21", lesson:"t2u1-l8", level:2, q:"`about/team.html` needs to show `images/group.jpg`, where both `about` and `images` are at the top of the site. Which `src` works?", options:[
-     {t:"../images/group.jpg", ok:true, why:"Up one folder from about/ to the top, then into images."},
-     {t:"images/group.jpg", why:"That looks for about/images/group.jpg, which doesn’t exist."},
-     {t:"group.jpg", why:"That looks for about/group.jpg."},
-     {t:"C:/site/images/group.jpg", why:"A path on your own drive fails for every visitor."}
+     {t:"../images/group.jpg", ok:true, why:"The path goes up one folder from about/ to the top of the site, and then into images/."},
+     {t:"images/group.jpg", why:"The browser would look for about/images/group.jpg, which doesn’t exist."},
+     {t:"group.jpg", why:"With only the file name, the browser looks for about/group.jpg."},
+     {t:"C:/site/images/group.jpg", why:"This path leads to your own drive, so it fails for every visitor."}
    ]},
    {id:"t2u1-q23", lesson:"t2u1-l8", level:2, q:"Which link correctly points to another website?", options:[
-     {t:"href=\"https://example.org/seeds\"", ok:true, why:"Other sites need a complete, absolute URL including https://."},
-     {t:"href=\"example.org/seeds\"", why:"Without the scheme, the browser treats it as a relative path: a folder called example.org in your own site."},
-     {t:"href=\"/example.org/seeds\"", why:"A leading slash means the top of your own domain, so this stays on your site."},
-     {t:"href=\"../example.org/seeds\"", why:"That’s a relative path inside your own site."}
+     {t:"href=\"https://example.org/seeds\"", ok:true, why:"A link to another site needs the complete, absolute URL, including https://."},
+     {t:"href=\"example.org/seeds\"", why:"Without https://, the browser treats this as a relative path and looks for a folder called example.org in your own site."},
+     {t:"href=\"/example.org/seeds\"", why:"A slash at the start means the top of your own domain, so this link stays on your site."},
+     {t:"href=\"../example.org/seeds\"", why:"This is a relative path, so it stays inside your own site."}
    ]},
    {id:"t2u1-q24", lesson:"t2u1-l8", level:3, q:"Ana’s site will be published inside a sub-folder, at `ana.github.io/portfolio/`. Which way of writing her photo’s path keeps working there and on her own computer?", options:[
-     {t:"`images/me.jpg`", ok:true, why:"A relative path starts from the page’s own folder, so it works wherever the whole project folder goes."},
-     {t:"`/images/me.jpg`", why:"A leading `/` starts at the top of the domain (or of her drive), which is outside her portfolio folder."},
-     {t:"`C:/portfolio/images/me.jpg`", why:"A path to her own drive fails for every visitor."},
+     {t:"`images/me.jpg`", ok:true, why:"A relative path starts from the page’s own folder. It keeps working wherever Ana moves the whole project folder."},
+     {t:"`/images/me.jpg`", why:"A `/` at the start means the top of the domain (or of her drive), and that’s outside Ana’s portfolio folder."},
+     {t:"`C:/portfolio/images/me.jpg`", why:"This path leads to Ana’s own drive, so it fails for every visitor."},
      {t:"`file:///portfolio/images/me.jpg`", why:"A file URL points into a computer’s drive, never to the published site."}
    ]},
    {id:"t2u1-q27", lesson:"t2u1-l8", level:3, q:"Kenji’s page has `<img src=\"C:\\Users\\kenji\\Pictures\\cat.jpg\" alt=\"Our cat\">`. It works for him. What should he do before publishing?", options:[
-     {t:"Copy the photo into the project and use a relative path", ok:true, why:"A path to his own drive works only on his computer. With the photo in the project’s images folder and `src=\"images/cat.jpg\"`, it travels with the site."},
-     {t:"Nothing, since it works", why:"It works only because the file is on his computer; visitors’ browsers look on their own devices."},
-     {t:"Change the backslashes to forward slashes, as the web uses", why:"The slashes aren’t the main problem: the path still points to his own drive."},
-     {t:"Add file:/// in front", why:"A file URL still points to his own computer."}
+     {t:"Copy the photo into the project and use a relative path", ok:true, why:"A path to Kenji’s own drive works only on his computer. If he puts the photo in the project’s images folder and writes `src=\"images/cat.jpg\"`, the photo goes online together with the site."},
+     {t:"Nothing, since it works", why:"The page works for Kenji only because the photo is on his computer. Visitors’ browsers look on their own devices."},
+     {t:"Change the backslashes to forward slashes, as the web uses", why:"The slashes aren’t the main problem. The path would still point to Kenji’s own drive."},
+     {t:"Add file:/// in front", why:"With file:/// in front, the address still points to Kenji’s own computer."}
    ]},
    {id:"t2u1-q54", lesson:"t2u1-l8", level:2, q:"Kenji’s page is `blog/2026/post.html`. His photo is `images/cat.jpg`, where `images` is at the top of the site, next to `blog`. Which `src` works?", options:[
-     {t:"`../../images/cat.jpg`", ok:true, why:"Up from 2026/ to blog/, up again to the top of the site, then into images."},
-     {t:"`../images/cat.jpg`", why:"One `../` reaches only blog/, so this looks for blog/images/cat.jpg."},
-     {t:"`images/cat.jpg`", why:"This looks for blog/2026/images/cat.jpg."},
-     {t:"`cat.jpg`", why:"This looks in blog/2026/ itself."}
+     {t:"`../../images/cat.jpg`", ok:true, why:"Go up from 2026/ to blog/, then up again to the top of the site, and then down into images/."},
+     {t:"`../images/cat.jpg`", why:"One `../` only takes you up to blog/, so the browser looks for blog/images/cat.jpg."},
+     {t:"`images/cat.jpg`", why:"From this page, the browser would look for blog/2026/images/cat.jpg."},
+     {t:"`cat.jpg`", why:"The browser would look for the photo right next to the page, in blog/2026/."}
    ]},
    /* ---- Lesson 7 · editors ---- */
    {id:"t2u1-q28", lesson:"t2u1-l4", level:1, q:"Why is a word processor the wrong tool for writing HTML?", options:[
-     {t:"It changes characters and adds formatting", ok:true, why:"Word processors change characters, such as straight quotes into curly ones, and save formatting with the text. Code must be saved as exactly the characters you type."},
-     {t:"It has no way to type the angle brackets of tags", why:"It can type them; the trouble is what else it changes and how it saves."},
-     {t:"It’s too slow", why:"Speed isn’t the issue; the file it saves is."},
-     {t:"HTML must be written in capital letters", why:"HTML is usually written in lowercase, and any editor can type either."}
+     {t:"It changes characters and adds formatting", ok:true, why:"Word processors change some characters, for example straight quotes into curly ones, and they save formatting with the text. Code has to be saved with the same characters that you typed."},
+     {t:"It has no way to type the angle brackets of tags", why:"You can type angle brackets in a word processor. The trouble is what else it changes and how it saves the file."},
+     {t:"It’s too slow", why:"A word processor may be fast enough, but the file that it saves is the problem."},
+     {t:"HTML must be written in capital letters", why:"HTML is usually written in lowercase, and you can type small or capital letters in any editor."}
    ]},
    {id:"t2u1-q29", lesson:"t2u1-l4", level:1, q:"What does “plain text” mean?", options:[
-     {t:"Only characters, with no fonts or formatting stored", ok:true, why:"That’s exactly what HTML, CSS and JavaScript files are."},
-     {t:"Text without any punctuation", why:"Plain text can include any characters; it just stores no formatting."},
-     {t:"Text written in a simple font, such as Arial or Verdana", why:"A plain-text file stores no font at all; the app showing it chooses one."},
+     {t:"Only characters, with no fonts or formatting stored", ok:true, why:"HTML, CSS and JavaScript files are all plain text."},
+     {t:"Text without any punctuation", why:"Plain text can include any characters, and that includes punctuation. It just doesn’t store any formatting."},
+     {t:"Text written in a simple font, such as Arial or Verdana", why:"A plain-text file doesn’t store a font at all. The app that shows the file chooses one."},
      {t:"A file that only contains English", why:"Plain text in UTF-8 can hold every writing system."}
    ]},
    {id:"t2u1-q30", lesson:"t2u1-l4", level:3, q:"Mei pastes a line of JavaScript from a shared document into her editor: `console.log(“Hi”);`. It fails with “Invalid or unexpected token”. What’s wrong?", options:[
-     {t:"The quotes are curly smart quotes, which JavaScript doesn’t accept", ok:true, why:"JavaScript strings need straight quotes. Retype them in the code editor."},
-     {t:"console.log can’t print short words", why:"It prints anything; the characters around the word are the problem."},
-     {t:"The line needs to be in capitals", why:"JavaScript is case-sensitive and `console.log` must be lowercase."},
-     {t:"Her browser is out of date", why:"No browser accepts curly quotes as string delimiters."}
+     {t:"The quotes are curly smart quotes, which JavaScript doesn’t accept", ok:true, why:"JavaScript strings need straight quotes. Mei should type the quotes again in her code editor."},
+     {t:"console.log can’t print short words", why:"`console.log` can print a word of any length. The problem is the characters around the word."},
+     {t:"The line needs to be in capitals", why:"JavaScript is case-sensitive, and `console.log` has to be in lowercase."},
+     {t:"Her browser is out of date", why:"No browser accepts curly quotes around a JavaScript string, not even the newest one."}
    ]},
    {id:"t2u1-q31", lesson:"t2u1-l4", level:2, q:"What does syntax highlighting do?", options:[
-     {t:"Colors parts of code to make mistakes easier to spot", ok:true, why:"Tags, properties, strings and numbers get their own colors, so an unclosed quote shows up as a run of the wrong color."},
-     {t:"Fixes errors automatically", why:"It points at structure; it doesn’t change your code."},
-     {t:"Makes the website colorful", why:"The colors are only in the editor, not on the page."},
-     {t:"Translates your code into another programming language", why:"It only colors code."}
+     {t:"Colors parts of code to make mistakes easier to spot", ok:true, why:"Tags, properties, strings and numbers each get their own color. If you forget to close a quote, a long stretch of code has the wrong color and you notice it."},
+     {t:"Fixes errors automatically", why:"Syntax highlighting helps you see the structure, but it doesn’t change your code."},
+     {t:"Makes the website colorful", why:"You see these colors only in the editor, not on the page."},
+     {t:"Translates your code into another programming language", why:"Syntax highlighting colors your code and leaves the language as it is."}
    ]},
    {id:"t2u1-q32", lesson:"t2u1-l4", level:2, q:"Which statement about vscode.dev is accurate?", options:[
-     {t:"It runs VS Code in a browser with nothing to install", ok:true, why:"Microsoft describes it as a zero-install VS Code in the browser for lightweight editing. Some features, like the terminal and debugger, are missing."},
-     {t:"It only works on Windows", why:"It runs in current Chrome, Edge, Firefox and Safari, including on Chromebooks and tablets."},
-     {t:"It’s a paid service", why:"It’s free to use; no payment or subscription is needed."},
-     {t:"It can open whole local folders in every browser, including Safari", why:"Opening folders needs the File System Access API, which Chrome and Edge support; other browsers can open single files."}
+     {t:"It runs VS Code in a browser with nothing to install", ok:true, why:"Microsoft describes it as a zero-install VS Code in the browser for lightweight editing. Some features are missing, like the terminal and the debugger."},
+     {t:"It only works on Windows", why:"vscode.dev runs in current versions of Chrome, Edge, Firefox and Safari, and also on Chromebooks and tablets."},
+     {t:"It’s a paid service", why:"vscode.dev is free. You don’t need to pay or subscribe."},
+     {t:"It can open whole local folders in every browser, including Safari", why:"To open whole folders, vscode.dev needs the File System Access API, which Chrome and Edge support. In other browsers you can open single files."}
    ]},
    {id:"t2u1-q34", lesson:"t2u1-l4", level:2, q:"Every quote Sione types on his iPhone comes out curly, so his JavaScript keeps failing. Which setting should he change?", options:[
-     {t:"Settings → General → Keyboard → Smart Punctuation, switched off", ok:true, why:"Smart Punctuation is the keyboard setting that curls quotes. With it off, his keyboard types straight quotes. (The Web Lab’s own `\"` key always types a straight one.)"},
-     {t:"Safari’s developer features", why:"Those add the Develop menu on a Mac. They don’t change what the keyboard types."},
-     {t:"The phone’s text size", why:"Text size changes how big letters look, not which characters are typed."},
-     {t:"Nothing can be changed: iPhones always curl quotes", why:"Smart Punctuation can be switched off in the Keyboard settings."}
+     {t:"Settings → General → Keyboard → Smart Punctuation, switched off", ok:true, why:"Smart Punctuation is the keyboard setting that makes quotes curly. When Sione turns it off, his keyboard types straight quotes. (The Web Lab’s own `\"` key always types a straight one.)"},
+     {t:"Safari’s developer features", why:"Safari’s developer features add the Develop menu on a Mac. They don’t change what the keyboard types."},
+     {t:"The phone’s text size", why:"The text size changes how big the letters look, not which characters Sione types."},
+     {t:"Nothing can be changed: iPhones always curl quotes", why:"iPhones do this by default, but Sione can switch it off in the Keyboard settings."}
    ]},
    {id:"t2u1-q35", lesson:"t2u1-l4", level:3, q:"Priya wants to try an online code playground to share a demo. Which habit is most important?", options:[
-     {t:"Never paste passwords, keys or private data into it", ok:true, why:"Saved work may be public: some playgrounds make it public by default. Treat anything you paste as potentially visible."},
-     {t:"Always use the playground’s AI to write the code for you", why:"Writing it yourself is how you learn; AI suggestions need checking either way."},
-     {t:"Turn off HTTPS so the editor runs faster", why:"HTTPS protects your connection; never turn it off."},
-     {t:"Only use playgrounds on a phone", why:"Playgrounds work on any device; the device isn’t the risk."}
+     {t:"Never paste passwords, keys or private data into it", ok:true, why:"Other people may be able to see saved work, because some playgrounds make it public by default. Priya should assume that anything she pastes could be seen."},
+     {t:"Always use the playground’s AI to write the code for you", why:"Priya learns more when she writes the code herself, and AI suggestions need checking either way."},
+     {t:"Turn off HTTPS so the editor runs faster", why:"HTTPS protects your connection, so never turn it off."},
+     {t:"Only use playgrounds on a phone", why:"Playgrounds work on any device, and using a phone doesn’t make them safer."}
    ]},
    {id:"t2u1-q45", lesson:"t2u1-l4", level:3, q:"Tomás copies the line `color: teal;` from a PDF into his CSS. It looks perfect, but the color doesn’t apply. When he retypes the line by hand, it works. What was most likely in the copied text?", options:[
-     {t:"An invisible character, such as a non-breaking space", ok:true, why:"Text copied from PDFs, documents and chat apps can carry characters that look like spaces but aren’t. CSS doesn’t treat a non-breaking space as a space, so the value is invalid and the declaration is skipped. Retyping replaces it."},
-     {t:"The PDF’s font, which CSS can’t read", why:"Pasting into a code editor keeps only characters, never fonts. The trouble is a character that looks normal but isn’t."},
-     {t:"Too many ordinary spaces between the words", why:"CSS ignores extra ordinary spaces and line breaks, so they couldn’t stop the rule working."},
-     {t:"A hidden lock copied from the PDF that makes the line read-only", why:"Once pasted, the text is ordinary characters in his file; nothing from the PDF locks it."}
+     {t:"An invisible character, such as a non-breaking space", ok:true, why:"Text from PDFs, documents and chat apps can contain characters that look like spaces but aren’t. CSS doesn’t accept a non-breaking space as a space, so the value is invalid and the declaration is skipped. When Tomás retypes the line, he replaces it."},
+     {t:"The PDF’s font, which CSS can’t read", why:"When you paste into a code editor, you get only the characters and never the font. One of these characters looks normal but isn’t."},
+     {t:"Too many ordinary spaces between the words", why:"CSS ignores extra ordinary spaces and line breaks, so they couldn’t stop the rule from working."},
+     {t:"A hidden lock copied from the PDF that makes the line read-only", why:"Once Tomás has pasted the text, it’s just characters in his own file. A PDF can’t lock it."}
    ]},
    /* ---- Lesson 8 · source and Inspector ---- */
    {id:"t2u1-q36", lesson:"t2u1-l5", level:1, q:"What does view source show?", options:[
-     {t:"The HTML file as the server sent it", ok:true, why:"It’s the original file, before JavaScript or the browser’s repairs change the page."},
-     {t:"The website’s server programs and database", why:"Those never leave the server; the browser receives only HTML, CSS, JavaScript and assets."},
-     {t:"The live page after JavaScript has changed it", why:"That’s the Inspector."},
-     {t:"The site’s passwords", why:"Passwords stay on the server; they’re never part of a page’s code."}
+     {t:"The HTML file as the server sent it", ok:true, why:"You see the original file, before JavaScript or the browser’s repairs change the page."},
+     {t:"The website’s server programs and database", why:"The server’s programs and database never leave the server. The browser receives only HTML, CSS, JavaScript and assets."},
+     {t:"The live page after JavaScript has changed it", why:"To see the live page, you’d open the Inspector."},
+     {t:"The site’s passwords", why:"Passwords stay on the server and are never part of a page’s code."}
    ]},
    {id:"t2u1-q37", lesson:"t2u1-l5", level:1, q:"Mateo’s Chromebook keyboard has no F12 key. Which way opens the Inspector on a heading?", options:[
-     {t:"Right-click the heading and choose Inspect", ok:true, why:"This works in Chrome, Edge and Firefox on every computer, and opens DevTools with that heading selected. Ctrl + Shift + I also works."},
-     {t:"Press Ctrl + U", why:"That opens view source, the HTML as it arrived, not the Inspector."},
-     {t:"Press Ctrl + Alt + Delete", why:"That is a Windows system shortcut, unrelated to the browser."},
-     {t:"It can’t be done on a Chromebook", why:"Chrome on a Chromebook has full DevTools."}
+     {t:"Right-click the heading and choose Inspect", ok:true, why:"You can do this in Chrome, Edge and Firefox on every computer. DevTools opens with that heading selected. Ctrl + Shift + I also works."},
+     {t:"Press Ctrl + U", why:"Ctrl + U opens view source, which shows the HTML as it arrived. Mateo wants the Inspector."},
+     {t:"Press Ctrl + Alt + Delete", why:"Ctrl + Alt + Delete is a Windows system shortcut and has nothing to do with the browser."},
+     {t:"It can’t be done on a Chromebook", why:"Chrome on a Chromebook has full DevTools, so Mateo can open the Inspector there too."}
    ]},
    {id:"t2u1-q39", lesson:"t2u1-l5", level:2, q:"Kofi unchecks a CSS declaration in the Inspector, and the heading on his screen changes color. His colleague then opens the same page on her laptop. What does she see?", options:[
-     {t:"The original color, because Kofi changed only his own copy", ok:true, why:"Inspector edits stay in that one browser tab and vanish on reload. The files on the server are unchanged."},
+     {t:"The original color, because Kofi changed only his own copy", ok:true, why:"Changes in the Inspector stay in that one browser tab and disappear when Kofi reloads. The files on the server are still the same."},
      {t:"The new color, because the Inspector saved the change to the site", why:"DevTools never edits the files on the server."},
-     {t:"The new color, but only if she uses the same browser", why:"The browser doesn’t matter: his change never left his computer."},
-     {t:"A warning that the page was changed", why:"Nothing was changed on the site, so there is nothing to warn about."}
+     {t:"The new color, but only if she uses the same browser", why:"His colleague’s browser doesn’t matter, because Kofi’s change never left his computer."},
+     {t:"A warning that the page was changed", why:"Kofi didn’t change the site itself, so there’s nothing to warn her about."}
    ]},
    {id:"t2u1-q40", lesson:"t2u1-l5", level:3, q:"Ana can see a product name on a store’s page. She searches the view-source tab for it and finds nothing. What is the most likely reason, and where should she look?", options:[
-     {t:"JavaScript added it after loading; look in the Inspector", ok:true, why:"View source shows only the HTML file as it arrived. Content added later by scripts exists only in the live page, the DOM, which the Inspector shows."},
-     {t:"The store has hidden it; it can’t be found anywhere", why:"Anything the browser shows can be found in the live page, through the Inspector."},
-     {t:"View source needs a minute to update; search again later", why:"View source always shows the original file, however long you wait."},
-     {t:"The product name is in the Network panel’s waterfall", why:"The waterfall shows timing of requests, not the page’s current HTML."}
+     {t:"JavaScript added it after loading; look in the Inspector", ok:true, why:"View source shows only the HTML file as it arrived. Content that scripts add later is only in the live page, the DOM, and the Inspector shows that."},
+     {t:"The store has hidden it; it can’t be found anywhere", why:"If the browser shows something, Ana can find it in the live page with the Inspector."},
+     {t:"View source needs a minute to update; search again later", why:"View source always shows the original file, however long Ana waits."},
+     {t:"The product name is in the Network panel’s waterfall", why:"The waterfall shows the timing of requests, not the page’s current HTML."}
    ]},
    {id:"t2u1-q42", lesson:"t2u1-l5", level:2, q:"How can you view a page’s source in Chrome on an Android phone?", options:[
-     {t:"Type view-source: in front of the page’s address", ok:true, why:"Chrome on Android supports the view-source: prefix in the address bar."},
-     {t:"Press Ctrl + U", why:"Phones have no Ctrl key, and that shortcut is for computers."},
-     {t:"Open Settings → Developer tools in Chrome", why:"Mobile Chrome has no built-in DevTools panel."},
-     {t:"It’s impossible on Android", why:"The view-source: prefix works in Chrome on Android."}
+     {t:"Type view-source: in front of the page’s address", ok:true, why:"Chrome on Android understands view-source: when you type it in the address bar."},
+     {t:"Press Ctrl + U", why:"Ctrl + U is a shortcut for computers, and phones have no Ctrl key."},
+     {t:"Open Settings → Developer tools in Chrome", why:"Chrome on a phone has no built-in DevTools panel, so you won’t find it in the settings."},
+     {t:"It’s impossible on Android", why:"Chrome on Android does have a way to show the source, and you use it in the address bar."}
    ]},
    {id:"t2u1-q55", lesson:"t2u1-l5", level:3, q:"A seller sends Hana a screenshot of a bank page that says her payment was received. What does the screenshot prove?", options:[
-     {t:"Nothing: anyone can change their own copy of a page and take a screenshot", ok:true, why:"With the Inspector, or two lines of HTML, a page can show anything. Hana should check in her own bank account, by typing the bank’s address herself."},
-     {t:"That the payment arrived, because banks’ pages can’t be changed", why:"The bank’s files can’t be changed, but anyone’s own copy of the page can, in their browser."},
-     {t:"That the payment arrived, if the screenshot shows the bank’s logo and address", why:"Logos are part of the page and appear in any edited copy too."},
-     {t:"That the seller hacked the bank", why:"No hacking is needed. Editing your own copy of a page is easy and changes nothing on the server."}
+     {t:"Nothing: anyone can change their own copy of a page and take a screenshot", ok:true, why:"With the Inspector, or two lines of HTML, anyone can make a page show anything. Hana should type her bank’s address herself and check her own account."},
+     {t:"That the payment arrived, because banks’ pages can’t be changed", why:"Nobody can change the bank’s files this way, but anyone can change their own copy of the page in their browser."},
+     {t:"That the payment arrived, if the screenshot shows the bank’s logo and address", why:"The logo is part of the page, so it appears in an edited copy too."},
+     {t:"That the seller hacked the bank", why:"The seller doesn’t have to hack anything. It’s easy to edit your own copy of a page, and nothing changes on the server."}
    ]},
    /* ---- Lesson 9 · Console and Network ---- */
    {id:"t2u1-q38", lesson:"t2u1-l9", level:1, q:"Which DevTools panel lists every file a page loaded, with status codes?", options:[
-     {t:"Network", ok:true, why:"Each request gets a row with its name, status, type, size and timing."},
-     {t:"Console", why:"The Console shows messages and errors and runs JavaScript; Network lists requests."},
-     {t:"Elements / Inspector", why:"That shows HTML and CSS, not the list of downloads."},
-     {t:"Sources / Debugger", why:"That’s for reading and stepping through scripts."}
+     {t:"Network", ok:true, why:"In the Network panel, each request has a row with its name, status, type, size and timing."},
+     {t:"Console", why:"The Console shows messages and errors, and you can run JavaScript in it. The list of requests is in Network."},
+     {t:"Elements / Inspector", why:"This panel shows the HTML and CSS, but not the list of downloads."},
+     {t:"Sources / Debugger", why:"You use this panel to read scripts and go through them step by step."}
    ]},
    {id:"t2u1-q41", lesson:"t2u1-l9", level:3, q:"Why does Chrome ask you to type `allow pasting` before your first paste into the Console?", options:[
-     {t:"To make you stop and think, because pasted code runs as you on that site", ok:true, why:"Scammers trick people into pasting code that takes over their accounts. The extra step is a warning; if someone tells you to type it, stop."},
-     {t:"To check that you can spell", why:"It’s a safety step, not a test."},
-     {t:"Because pasting is slower than typing", why:"Speed has nothing to do with it. It protects you from running a stranger’s code."},
-     {t:"To accept a license agreement", why:"No license is involved. It is a warning against a common scam."}
+     {t:"To make you stop and think, because pasted code runs as you on that site", ok:true, why:"Scammers trick people into pasting code that takes over their accounts. This extra step is a warning. If someone tells you to type it, stop."},
+     {t:"To check that you can spell", why:"Chrome isn’t testing your spelling. This step is there to keep you safe."},
+     {t:"Because pasting is slower than typing", why:"Chrome doesn’t care how fast you are. This step protects you from running a stranger’s code."},
+     {t:"To accept a license agreement", why:"You aren’t agreeing to any license here. The step warns you about a common scam."}
    ]},
    {id:"t2u1-q43", lesson:"t2u1-l9", level:3, q:"Kenji opens the Network panel on his page and sees no rows at all. What should he do?", options:[
-     {t:"Reload the page with the panel open; it only records while open", ok:true, why:"Requests made before the panel was opened aren’t listed."},
-     {t:"Conclude that his page loaded no files", why:"It must have loaded at least its HTML; the panel just wasn’t recording."},
-     {t:"Reinstall the browser", why:"Nothing is broken; the panel needs a reload."},
-     {t:"Switch to the Console to see the files", why:"The Console shows messages; the list of files is in Network, after a reload."}
+     {t:"Reload the page with the panel open; it only records while open", ok:true, why:"The panel doesn’t list requests that were made before Kenji opened it."},
+     {t:"Conclude that his page loaded no files", why:"Kenji’s page must have loaded at least its HTML. The panel just wasn’t recording at that moment."},
+     {t:"Reinstall the browser", why:"The browser isn’t broken. Kenji only needs to reload the page with the panel open."},
+     {t:"Switch to the Console to see the files", why:"The Console shows messages. Kenji will find the list of files in Network after a reload."}
    ]},
    {id:"t2u1-q44", lesson:"t2u1-l9", level:2, q:"Sione has only an iPhone. Which is the best way for him to practice reading errors in his own HTML, CSS and JavaScript today?", options:[
-     {t:"Practice in the Web Lab", ok:true, why:"Safari on iPhone has no DevTools or view source on the device; the Web Lab gives him a live preview and explains errors with line numbers."},
-     {t:"Open Safari’s Console on the iPhone", why:"Safari on iPhone has no built-in Console; Web Inspector needs a connected Mac."},
-     {t:"Use view-source: in Safari", why:"Safari on iPhone doesn’t support view source."},
-     {t:"Wait until he buys a computer", why:"He can learn and practice now in the Web Lab."}
+     {t:"Practice in the Web Lab", ok:true, why:"Safari on an iPhone has no DevTools or view source. In the Web Lab, Sione gets a live preview, and it explains errors with line numbers."},
+     {t:"Open Safari’s Console on the iPhone", why:"Safari on an iPhone has no built-in Console. For Web Inspector, Sione would need a connected Mac."},
+     {t:"Use view-source: in Safari", why:"Safari on an iPhone doesn’t support view source."},
+     {t:"Wait until he buys a computer", why:"Sione doesn’t have to wait. He can already practice on his iPhone."}
    ]},
    {id:"t2u1-q56", lesson:"t2u1-l9", level:1, q:"Leo types `document.title` in the Console on a news site and presses Enter. What does he get?", options:[
-     {t:"The page’s title: the words on the browser tab", ok:true, why:"The Console works out what you type and shows the answer."},
-     {t:"The main heading’s text, changed to “title”", why:"Nothing is changed. The line only asks for the title."},
-     {t:"An error, because the Console can’t read pages", why:"The Console can read and change the current page."},
-     {t:"The site’s password", why:"Passwords stay on the server; the page doesn’t contain them."}
+     {t:"The page’s title: the words on the browser tab", ok:true, why:"The Console works out the value of what Leo typed and shows him the answer."},
+     {t:"The main heading’s text, changed to “title”", why:"This line doesn’t change anything. It only asks for the title."},
+     {t:"An error, because the Console can’t read pages", why:"The Console can read the current page and even change it."},
+     {t:"The site’s password", why:"Passwords stay on the server, so the page doesn’t contain them."}
    ]},
    {id:"t2u1-q57", lesson:"t2u1-l9", level:3, q:"Elif opened her own page by double-clicking index.html. Its photo is missing, and the Network panel shows the photo’s row in red with “(failed)”. What should she do?", options:[
-     {t:"Compare the photo’s path in the HTML with the real file name and folder", ok:true, why:"“(failed)” means no file was found at that path, just like a 404 on a server. The cause is the same: a name, a capital letter, a folder or an extension."},
-     {t:"Upload the site first, so that the panel can show a real 404 status code", why:"She can find the problem now. Uploading a wrong path just moves the same problem online."},
-     {t:"Ignore it, because it isn’t a 404", why:"It is the same kind of problem. Pages opened from a drive have no server, so no status code."},
-     {t:"Restart the browser", why:"Nothing is wrong with the browser. It looked where the path told it and found nothing."}
+     {t:"Compare the photo’s path in the HTML with the real file name and folder", ok:true, why:"“(failed)” means that no file was found at that path, just like a 404 on a server. The cause is also the same: a wrong name, capital letter, folder or extension."},
+     {t:"Upload the site first, so that the panel can show a real 404 status code", why:"Elif can find the problem now. If she uploads a wrong path, she’ll have the same problem online."},
+     {t:"Ignore it, because it isn’t a 404", why:"“(failed)” is the same kind of problem as a 404. A page opened from a drive has no server, so there’s no status code."},
+     {t:"Restart the browser", why:"The browser is fine. It looked in the place that the path gave and found nothing."}
    ]}
   ]
 });

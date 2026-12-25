@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Promise a result, so that people feel safe about joining",
-     "why": "A teacher can say what the course contains, not what each person will reach."
+     "why": "A teacher can say what’s in the course, but can’t promise what each person will reach."
     },
     {
      "t": "Do the learning for people who have little time after work",
-     "why": "Nobody can learn for somebody else."
+     "why": "A teacher can help, but nobody can learn for somebody else."
     },
     {
      "t": "Notice where a try goes wrong, and say what to change",
      "ok": true,
-     "why": "It’s the fourth job, right after giving tries."
+     "why": "Noticing is the fourth job. It comes right after giving people tries."
     },
     {
      "t": "Talk for as long as the room is booked",
-     "why": "Talking is one way to show something. It’s rarely the whole lesson."
+     "why": "A teacher can show something by talking, but talking is rarely the whole lesson."
     }
    ]
   },
@@ -63,19 +63,19 @@ ICA.addUnit({
     {
      "t": "A room already contains an idea about learning",
      "ok": true,
-     "why": "Those desks were made for listening. He wanted children to work."
+     "why": "The desks were made for children who sit and listen. Dewey wanted children to work."
     },
     {
      "t": "Good desks were too expensive for most schools at that time",
-     "why": "The problem wasn’t the price."
+     "why": "Dewey didn’t complain about the price of the desks."
     },
     {
      "t": "Children don’t need any furniture",
-     "why": "Dewey was looking for furniture, only of another kind."
+     "why": "Dewey did want furniture for the children. He just wanted a different kind."
     },
     {
      "t": "Dealers know more about teaching than teachers do",
-     "why": "The dealer made one good remark about his desks."
+     "why": "The dealer made one good remark about his desks. That doesn’t mean dealers know more about teaching."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first chapter of a book, which everybody has to read first",
-     "why": "That’s preparation, and people may not have done it."
+     "why": "Reading a chapter first is preparation, and some people may not have done it."
     },
     {
      "t": "What a teacher should know before the first lesson begins",
-     "why": "The term is about the learners."
+     "why": "*Prior knowledge* is about the learners, not about the teacher."
     },
     {
      "t": "What people already know or can do when they arrive",
      "ok": true,
-     "why": "You build on it, and sometimes it gets in the way."
+     "why": "You build on what people already know, but sometimes it gets in the way."
     },
     {
      "t": "Talent that a person is born with",
-     "why": "Nobody is born knowing about yeast."
+     "why": "People aren’t born with prior knowledge. Nobody is born knowing about yeast."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which country had the highest test results last year?",
-     "why": "Results have many causes. They don’t show which habit to copy."
+     "why": "Test results have many causes, so they don’t show you which habit to copy."
     },
     {
      "t": "What does it need in order to work?",
      "ok": true,
-     "why": "A method without its time, people and trust may do nothing."
+     "why": "A method may need time, people and trust. Without them, it may not work at all."
     },
     {
      "t": "Is it older or newer than what I do now?",
-     "why": "Age doesn’t tell you whether it helps."
+     "why": "A method can be old or new and still help, so its age doesn’t tell you much."
     },
     {
      "t": "Does it look good when visitors come to see the class?",
-     "why": "Looks aren’t learning."
+     "why": "A class can look good to visitors even if people aren’t learning much."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "Two ingredients are missing. Change the recipe",
      "ok": true,
-     "why": "It’s the same task, taken further into real life."
+     "why": "People still read a recipe and cook from it, but now they have to solve a problem from real life."
     },
     {
      "t": "Read four more recipes aloud, one after the other",
-     "why": "That’s more of the same."
+     "why": "Four more recipes are just more of the same. The task doesn’t get any deeper."
     },
     {
      "t": "Match pictures of pans with their names",
-     "why": "It could be support, but it isn’t deeper."
+     "why": "Matching pictures could be support for someone who needs it, but it isn’t a deeper task."
     },
     {
      "t": "Wait until the others have finished",
-     "why": "Waiting isn’t a task."
+     "why": "People who are waiting don’t have anything to do."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Please list your illnesses and disabilities here",
-     "why": "The engineer needs to know what helps, not a diagnosis."
+     "why": "The engineer needs to know what would help people, not which illness they have."
     },
     {
      "t": "On a scale from 1 to 10, how clever are you with machines?",
-     "why": "Self-ratings say little, and this one isn’t kind."
+     "why": "People’s ratings of themselves don’t tell you much, and this question isn’t kind."
     },
     {
      "t": "Please don’t join if you’re a complete beginner",
-     "why": "A starting check would be more useful, and friendlier."
+     "why": "A starting check would tell the engineer more, and it’s friendlier."
     },
     {
      "t": "Is there anything that would help you take part?",
      "ok": true,
-     "why": "It asks what helps, and nobody has to explain why."
+     "why": "The question asks what would help, and nobody has to explain why they need it."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Show the mistakes on a slide, and explain each one",
-     "why": "That’s explicit teaching. It’s a fair choice, but a different one."
+     "why": "If you show and explain everything, it’s explicit teaching. That’s a fair choice too, but a different one."
     },
     {
      "t": "Say how many mistakes there are, and let pairs look",
      "ok": true,
-     "why": "They search for themselves, and the hint keeps them on track."
+     "why": "The pairs search for themselves, and the number helps them to keep looking."
     },
     {
      "t": "Give out the chart without a word, and come back in an hour",
-     "why": "That’s discovery without help."
+     "why": "The new staff would have to discover everything without any help."
     },
     {
      "t": "Tell them that charts are important and must be correct",
-     "why": "Nobody finds anything, and nobody looks at a chart."
+     "why": "The new staff don’t look at a chart, so they can’t find any mistakes."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In the trainer’s hands, because the course was too short",
-     "why": "A longer course would meet the same two sinks."
+     "why": "Even after a longer course, the staff would come back to two broken sinks."
     },
     {
      "t": "Shared, because the staff didn’t practice at home",
-     "why": "They can’t practice on this ward either."
+     "why": "The staff can’t practice on this ward either, because the sinks are broken."
     },
     {
      "t": "In nobody’s hands",
-     "why": "Somebody can repair the sinks. The trainer can tell them."
+     "why": "Somebody can repair the sinks, and the trainer can tell them about the problem."
     },
     {
      "t": "Outside the trainer’s hands",
      "ok": true,
-     "why": "No course repairs a sink. The trainer can report it."
+     "why": "A course can’t repair a sink. The trainer can only report it."
     }
    ]
   },
@@ -238,19 +238,19 @@ ICA.addUnit({
     {
      "t": "More gain in School A, because the work fits the groups",
      "ok": true,
-     "why": "The grouping only helps through what happens afterward."
+     "why": "Grouping only helps if the teaching afterward fits each group, and in School A it does."
     },
     {
      "t": "The same gain in both, because both schools group by level",
-     "why": "The groups are the same, but the teaching isn’t."
+     "why": "Both schools have the same kind of groups, but they don’t teach them in the same way."
     },
     {
      "t": "More gain in School B, because the same page is fair to everyone",
-     "why": "For some children it’s too hard, and for others too easy."
+     "why": "The same page is too hard for some children and too easy for others."
     },
     {
      "t": "No gain in either, because grouping has never helped anyone",
-     "why": "In several trials, it helped when the teaching fitted."
+     "why": "In several trials, grouping helped when the teaching fitted the groups."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The teacher is right, since eye contact means respect everywhere",
-     "why": "It doesn’t. In some places, looking down is the polite way."
+     "why": "Eye contact doesn’t mean respect everywhere. In some places, it’s polite to look down."
     },
     {
      "t": "The students should change, because they have a new teacher now",
-     "why": "First somebody has to say how things work in this room."
+     "why": "The students can’t know the new customs yet. First, somebody has to explain how things work in this room."
     },
     {
      "t": "That’s one guess. Looking down may even be respect",
      "ok": true,
-     "why": "The same behavior can mean different things in different places."
+     "why": "People can do the same thing for different reasons, and it may mean something else in another place."
     },
     {
      "t": "The teacher should never write about a class to people at home",
-     "why": "The problem is the conclusion, not the letter."
+     "why": "It’s fine to write a letter home. The problem is what the teacher concludes in it."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "You’re right, because a low start nearly always means a low gain",
-     "why": "The review didn’t find that."
+     "why": "The review didn’t find that a low start means a low gain."
     },
     {
      "t": "The check must be wrong, so let’s not look at it again",
-     "why": "It may be quite right about today."
+     "why": "The check may be right about what the person can do today."
     },
     {
      "t": "Low starters always learn faster than all the others do",
-     "why": "That says too much in the other direction."
+     "why": "The research doesn’t say that either. Low starters don’t always learn faster."
     },
     {
      "t": "The start shows where to begin, not how much someone will gain",
      "ok": true,
-     "why": "On average, gains hardly depended on the starting point."
+     "why": "On average, how much people gained hardly depended on where they started."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whether people liked it",
-     "why": "It’s pleasant to know, but it doesn’t explain the sales."
+     "why": "It’s nice to know if people liked the course, but it doesn’t explain the sales."
     },
     {
      "t": "What else changed in that year",
      "ok": true,
-     "why": "Prices, staff or the season could explain it as well."
+     "why": "New prices, new staff or a good season could also explain why sales went up."
     },
     {
      "t": "How soon the company can give the same course again",
-     "why": "That takes the claim for granted."
+     "why": "If you ask this, you already believe the claim. First, find out if the course caused the change."
     },
     {
      "t": "Whether the trainer has a good voice and nice slides",
-     "why": "This doesn’t show whether the course caused anything."
+     "why": "A good voice and nice slides don’t show if the course caused the higher sales."
     }
    ]
   }
@@ -919,19 +919,19 @@ ICA.addUnit({
     {
      "t": "Arranging things so that somebody else can learn",
      "ok": true,
-     "why": "The learning itself happens in the other person."
+     "why": "The teacher arranges things, but the learning itself happens in the other person."
     },
     {
      "t": "Telling people everything that you know about a subject",
-     "why": "Telling is one small part, and leaving things out is a part too."
+     "why": "Telling people things is only a small part of teaching. Choosing what to leave out is also a part."
     },
     {
      "t": "Putting knowledge into the heads of other people, step by step",
-     "why": "Nobody can put it in. People build on what they already know."
+     "why": "Nobody can put knowledge into someone else’s head. People build on what they already know."
     },
     {
      "t": "Working in a school with a license",
-     "why": "That’s one important job. People also teach in kitchens, on wards and online."
+     "why": "Working in a school is one important kind of teaching. People also teach in kitchens, on wards and online."
     }
    ]
   },
@@ -943,11 +943,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Courses changed the daily work of nearly everyone who took part",
-     "why": "The usual difference was much smaller."
+     "why": "The usual difference was much smaller than that."
     },
     {
      "t": "Courses made no difference at work",
-     "why": "There was a difference, though a small one."
+     "why": "The courses did make a difference, though a small one."
     },
     {
      "t": "Courses usually helped, but only a little",
@@ -956,7 +956,7 @@ ICA.addUnit({
     },
     {
      "t": "Courses did harm, because people were away from their patients",
-     "why": "The review didn’t find this."
+     "why": "The review didn’t find that courses did harm."
     }
    ]
   },
@@ -968,20 +968,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Record the same explanation again with a better microphone",
-     "why": "It may be nicer to hear, but nobody touches a wheel."
+     "why": "The video may sound nicer, but the viewers still don’t touch a wheel."
     },
     {
      "t": "Add ten minutes about who invented the air-filled bicycle tire",
-     "why": "That’s more telling, and it isn’t needed to fix a flat."
+     "why": "The engineer would only tell people more, and they don’t need it to fix a flat tire."
     },
     {
      "t": "Thank the viewers at the end",
-     "why": "That’s kind, and it belongs to keeping people going."
+     "why": "It’s kind to thank people. That helps to keep them going, which is a different job."
     },
     {
      "t": "Ask viewers to stop the video and take off a wheel themselves",
      "ok": true,
-     "why": "They get a chance to do it while the steps are fresh."
+     "why": "Viewers get a chance to do it themselves while they still remember the steps."
     }
    ]
   },
@@ -993,20 +993,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Repeat the course",
-     "why": "They know how. They can’t get to the aid."
+     "why": "The staff already know how to lift safely. They just can’t get to the lifting aid."
     },
     {
      "t": "Ask the ward manager about the locked cupboard",
      "ok": true,
-     "why": "The course can’t work while the aid can’t be reached."
+     "why": "The course can’t change anything as long as nobody can reach the lifting aid."
     },
     {
      "t": "Test the staff every week until they lift correctly",
-     "why": "A test doesn’t open a cupboard."
+     "why": "A test doesn’t open the cupboard, so the staff still can’t use the aid."
     },
     {
      "t": "Decide that some people don’t want to learn",
-     "why": "Nothing here suggests that."
+     "why": "The story doesn’t say anything about people who don’t want to learn."
     }
    ]
   },
@@ -1018,20 +1018,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Why don’t all trainers use your method, if the results are so good?",
-     "why": "That takes the claim for granted."
+     "why": "If you ask this, you already believe the claim. First, find out if the method caused the result."
     },
     {
      "t": "Did everybody in the group enjoy your sessions?",
-     "why": "Enjoying it is pleasant, but it doesn’t show what caused the result."
+     "why": "It’s nice if people enjoy the sessions, but that doesn’t show what caused the result."
     },
     {
      "t": "What else was different this year?",
      "ok": true,
-     "why": "Other people, more staff or a new tool could explain some of it."
+     "why": "A different group, more staff or a new tool could explain part of the result."
     },
     {
      "t": "How many years have you been a trainer?",
-     "why": "Experience is worth something, but it doesn’t test this claim."
+     "why": "Experience is worth something, but it doesn’t show if this claim is true."
     }
    ]
   },
@@ -1044,19 +1044,19 @@ ICA.addUnit({
     {
      "t": "The room limits what one person can do, and some choices remain",
      "ok": true,
-     "why": "Both halves are true: there’s less in the teacher’s hands, and there’s still something."
+     "why": "With 70 pupils and few books, the teacher can’t do everything, but can still make some useful choices."
     },
     {
      "t": "The sentence is right, and the teacher should work longer hours",
-     "why": "Effort alone doesn’t turn twelve books into seventy."
+     "why": "The teacher can work harder, but that doesn’t turn twelve books into seventy."
     },
     {
      "t": "Nothing can be done in such a class, so the choices don’t matter",
-     "why": "The order, the examples and the tries still matter a great deal."
+     "why": "The teacher can still choose the order, the examples and the tries, and these matter a lot."
     },
     {
      "t": "The size of a class has no effect on what a teacher can do",
-     "why": "It clearly changes how much time there is for each child."
+     "why": "In a big class, there’s clearly less time for each child."
     }
    ]
   },
@@ -1069,11 +1069,11 @@ ICA.addUnit({
     {
      "t": "A permission to teach a text, given by a teacher",
      "ok": true,
-     "why": "It also named the chain of earlier teachers."
+     "why": "An ijaza also named the teachers who had passed the text on before."
     },
     {
      "t": "A large building with rows of desks where students lived",
-     "why": "It was given by a person, and didn’t depend on a building."
+     "why": "A teacher gave the ijaza to a student. It didn’t depend on a building."
     },
     {
      "t": "A punishment for students who recited a text with mistakes",
@@ -1081,7 +1081,7 @@ ICA.addUnit({
     },
     {
      "t": "A list of the fees for each course",
-     "why": "It had nothing to do with fees."
+     "why": "An ijaza had nothing to do with fees."
     }
    ]
   },
@@ -1093,20 +1093,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Lessons about money for adults",
-     "why": "The picture was about teaching, not about money."
+     "why": "Freire was talking about teaching, not about money."
     },
     {
      "t": "A fund that paid for evening courses in northeastern Brazil",
-     "why": "He used the word as a criticism."
+     "why": "Freire used the word “bank” to criticize a kind of teaching."
     },
     {
      "t": "Saving good lesson plans, so that other teachers can use them later",
-     "why": "That’s useful, but it isn’t his picture."
+     "why": "It’s useful to save lesson plans, but Freire’s picture is about something else."
     },
     {
      "t": "Teaching that treats students as empty accounts",
      "ok": true,
-     "why": "Knowledge is paid in, and what people already know doesn’t count."
+     "why": "The teacher pays knowledge in, as if into a bank, and nobody asks what the students already know."
     }
    ]
   },
@@ -1118,20 +1118,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Give them a bicycle and an hour, and leave the room",
-     "why": "That’s discovery without help. It did worse in the 2011 review."
+     "why": "The beginners would get no help at all. In the 2011 review, discovery without help did worse."
     },
     {
      "t": "Give them a bicycle, and three questions to look for",
      "ok": true,
-     "why": "They find out for themselves, with help that points their eyes."
+     "why": "The beginners find out for themselves, and the three questions show them where to look."
     },
     {
      "t": "Explain the three reasons, and show each one on a slide",
-     "why": "That’s explicit teaching. It can be a good choice, too."
+     "why": "If the engineer explains the reasons, it’s explicit teaching. That can be a good choice too."
     },
     {
      "t": "Ask them to learn a text about chains by heart at home",
-     "why": "Nobody finds anything out here."
+     "why": "If people learn a text by heart, they don’t find anything out for themselves."
     }
    ]
   },
@@ -1143,20 +1143,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A longer talk about why forms are important in modern life",
-     "why": "The adult talks more, not less."
+     "why": "In Montessori’s idea, the adult talks less, not more."
     },
     {
      "t": "A prize for the quickest person",
-     "why": "Speed and prizes aren’t part of this idea."
+     "why": "Montessori’s idea isn’t about being the quickest or winning a prize."
     },
     {
      "t": "A strict rule that nobody may touch the forms before the teacher says so",
-     "why": "It takes the material out of people’s hands."
+     "why": "Montessori wanted people to work with the material themselves, and this rule stops them."
     },
     {
      "t": "A practice form where a wrong total can’t match the last box",
      "ok": true,
-     "why": "The material itself shows that something is wrong."
+     "why": "People can see from the form itself that something is wrong."
     }
    ]
   },
@@ -1169,19 +1169,19 @@ ICA.addUnit({
     {
      "t": "The results were somewhat better on average, with real limits",
      "ok": true,
-     "why": "It’s an average, and the evidence was weaker for some outcomes than for others."
+     "why": "The results were better on average, but the evidence was weaker for some outcomes than for others."
     },
     {
      "t": "The studies found no difference at all, so the claim is made up",
-     "why": "There was a difference on average."
+     "why": "On average, the studies did find a difference."
     },
     {
      "t": "Thirty-two studies are enough to settle a question like this one",
-     "why": "The number of studies doesn’t remove their limits, and “every child” goes too far."
+     "why": "Even 32 studies have limits, and “every child” goes too far."
     },
     {
      "t": "Studies can’t test ideas like hers",
-     "why": "They can test parts of them, by comparing schools that use them."
+     "why": "Studies can test parts of her ideas. They compare schools that use them with schools that don’t."
     }
    ]
   },
@@ -1193,20 +1193,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A circle, so that people can share what they already know",
-     "why": "They’ve never seen the system, so there’s little to share yet."
+     "why": "They’ve never seen the system, so they don’t have much to share yet."
     },
     {
      "t": "An empty room, where each person finds the code alone",
-     "why": "That’s discovery without help, with an alarm."
+     "why": "Everyone would have to discover the code without help, and it’s for an alarm."
     },
     {
      "t": "Rows, for listening",
      "ok": true,
-     "why": "One short, clear message goes to many beginners. Tries can follow."
+     "why": "In rows, 60 beginners can all hear one short, clear message. They can try it afterward."
     },
     {
      "t": "It doesn’t matter, because rooms have no effect on what people do",
-     "why": "The room decides who can see, hear, touch and speak."
+     "why": "The room does have an effect. It decides who can see, hear, touch and speak."
     }
    ]
   },
@@ -1219,19 +1219,19 @@ ICA.addUnit({
     {
      "t": "A small task that shows where people are",
      "ok": true,
-     "why": "It’s short, it isn’t graded, and it can change your plan."
+     "why": "A starting check is short and has no grade, and you can change your plan because of it."
     },
     {
      "t": "An exam that decides who’s allowed to join the course",
-     "why": "Nobody is turned away by a starting check."
+     "why": "A starting check doesn’t keep anybody out of the course."
     },
     {
      "t": "A list of rules that everybody signs on the first day",
-     "why": "Rules may be useful, but they show nothing about what people can do."
+     "why": "Rules may be useful, but they don’t show you what people can do."
     },
     {
      "t": "A question: “Is everybody ready?”",
-     "why": "People will say yes. You won’t see anything."
+     "why": "People will just say yes, and you still won’t know what they can do."
     }
    ]
   },
@@ -1243,20 +1243,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People nearly always know exactly how good they are",
-     "why": "If that were true, a sign-up form would be enough."
+     "why": "If people knew this so well, a sign-up form would be enough."
     },
     {
      "t": "People always rate themselves too low",
-     "why": "The mistakes go in both directions."
+     "why": "Some people rate themselves too low, and others rate themselves too high."
     },
     {
      "t": "The ratings match real ability only loosely",
      "ok": true,
-     "why": "They can be a hint, but not a map."
+     "why": "A rating can give you a hint, but don’t rely on it when you plan."
     },
     {
      "t": "Ratings are useful for sports, and useless for everything else",
-     "why": "The review looked at many kinds of ability. The match was loose overall."
+     "why": "The review looked at many kinds of ability, and overall the ratings matched only loosely."
     }
    ]
   },
@@ -1268,20 +1268,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which papers does the employer ask for in this country?",
-     "why": "That’s about what they need."
+     "why": "The papers are something that the person needs."
     },
     {
      "t": "Which job would you love to apply for?",
      "ok": true,
-     "why": "It asks for the person’s own reason."
+     "why": "The answer tells you the person’s own reason for coming."
     },
     {
      "t": "Can you show me a letter that you’ve already written?",
-     "why": "That shows what they know."
+     "why": "The letter shows you what the person already knows."
     },
     {
      "t": "How many years did you go to school?",
-     "why": "It tells you neither, and it may hurt."
+     "why": "The answer doesn’t show what they can do or what they want, and the question may hurt."
     }
    ]
   },
@@ -1294,19 +1294,19 @@ ICA.addUnit({
     {
      "t": "Talk for two minutes in private, and offer another way",
      "ok": true,
-     "why": "A voice message or a short talk may suit them better."
+     "why": "In private, you can find out what the person would like. Maybe a voice message or a short talk suits them better."
     },
     {
      "t": "Ask them about it in front of the group",
-     "why": "It could shame them, and they may not come back."
+     "why": "The question could shame them, and they may not come back."
     },
     {
      "t": "Take no notice, because adults must speak up for themselves",
-     "why": "Many people won’t. A quiet offer costs nothing."
+     "why": "Many people won’t say anything. It costs you nothing to make a quiet offer."
     },
     {
      "t": "Move them to an easier group before the next meeting",
-     "why": "You don’t know the reason yet. It may be sore hands or forgotten glasses."
+     "why": "You don’t know the reason yet. Maybe their hands are sore, or they forgot their glasses."
     }
    ]
   },
@@ -1318,20 +1318,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The check must have been wrong, because nobody knows that much",
-     "why": "People often know more than a teacher expects."
+     "why": "People often know more than a teacher expects, so the check may well be right."
     },
     {
      "t": "The teacher should have made the check longer and harder",
-     "why": "It has already shown what it needed to show."
+     "why": "The check was long enough. It already showed what people can do."
     },
     {
      "t": "There’s no problem, since repeating is always useful for everybody",
-     "why": "A short repeat can help. Two full lessons of it will send people home."
+     "why": "A short repeat can help. If it lasts two whole lessons, people will stop coming."
     },
     {
      "t": "The check can’t help if nothing is allowed to change",
      "ok": true,
-     "why": "Finding out only pays off when the plan can move."
+     "why": "It only helps to find out what people know if you’re ready to change the plan."
     }
    ]
   },
@@ -1343,20 +1343,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Teach the eight, and send the other two to a different course",
-     "why": "Those two may be the careful ones who know a lot."
+     "why": "The two who didn’t raise a hand may know a lot and just be careful."
     },
     {
      "t": "Give all ten a small task before you plan",
      "ok": true,
-     "why": "It shows skill, while raised hands show feelings and politeness."
+     "why": "A task shows what people can do. Raised hands only show how people feel, or that they’re polite."
     },
     {
      "t": "Ask again, and ask for honesty",
-     "why": "They may have been honest. They may not know."
+     "why": "They may have been honest the first time. People don’t always know their own level."
     },
     {
      "t": "Wait for the final test, because levels only show at the end",
-     "why": "By then, it’s too late to change the plan."
+     "why": "After the final test, it’s too late to change the plan."
     }
    ]
   },
@@ -1368,20 +1368,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The age of each child on the first day of school",
-     "why": "That’s the usual way, which this approach changes for part of the day."
+     "why": "Schools usually group children by age. This approach changes that for part of the day."
     },
     {
      "t": "Which children are friends",
-     "why": "Friends may be in one group, but that isn’t the rule."
+     "why": "Friends may be in the same group, but the groups aren’t made that way."
     },
     {
      "t": "What each child can do now",
      "ok": true,
-     "why": "A quick, simple check shows it."
+     "why": "The teacher uses a quick, simple check to see what each child can do."
     },
     {
      "t": "The grades from the end of last year",
-     "why": "Old grades may say little about today."
+     "why": "Last year’s grades may not tell you much about what a child can do today."
     }
    ]
   },
@@ -1393,20 +1393,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "More exercises of the same kind for people who are quick",
-     "why": "That fills time, but it goes no deeper."
+     "why": "More exercises fill the time, but the task doesn’t get any deeper."
     },
     {
      "t": "Extra time at the end for people who haven’t finished",
-     "why": "That can be a kind help, but it isn’t extension."
+     "why": "Extra time can be a kind help, but it isn’t what *extension* means."
     },
     {
      "t": "A second course for people who’ve passed the first one",
-     "why": "Extension happens inside the lesson."
+     "why": "Extension happens inside the same lesson, not in a second course."
     },
     {
      "t": "A deeper version of the same task",
      "ok": true,
-     "why": "It goes further toward real use."
+     "why": "An extension goes further, so the task gets closer to real use."
     }
    ]
   },
@@ -1418,20 +1418,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A worksheet for coloring in the parts of the body",
-     "why": "Nobody explains anything to a doctor here."
+     "why": "Coloring is a different goal, because people don’t explain anything to a doctor."
     },
     {
      "t": "A picture of the body with the words on it",
      "ok": true,
-     "why": "The person still explains the symptoms."
+     "why": "The picture gives them the words, but they still explain the symptoms themselves."
     },
     {
      "t": "A list of rare diseases",
-     "why": "It adds a load, and it doesn’t help with the talk."
+     "why": "The list gives people more to learn, and it doesn’t help them talk to the doctor."
     },
     {
      "t": "A friend who does all the talking",
-     "why": "That may help at the real clinic, but the person isn’t learning to explain."
+     "why": "A friend may help at the real clinic, but the person doesn’t learn to explain anything."
     }
    ]
   },
@@ -1443,20 +1443,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A strict rule that everyone else must be silent",
-     "why": "It’s quiet, but the older ones learn nothing."
+     "why": "The room would be quiet, but the older children wouldn’t learn anything."
     },
     {
      "t": "A lesson for everybody, at a level in the middle",
-     "why": "For the beginners it’s still too hard, and for the older ones too easy."
+     "why": "A lesson in the middle is still too hard for the beginners, and too easy for the older ones."
     },
     {
      "t": "A task with written steps for the older ones",
      "ok": true,
-     "why": "They can go on without the teacher for a while."
+     "why": "With written steps, the older children can work without the teacher for a while."
     },
     {
      "t": "More homework for the beginners",
-     "why": "They’re the ones who need the teacher most."
+     "why": "The beginners need the teacher more than anyone, and homework doesn’t give them that."
     }
    ]
   },
@@ -1469,19 +1469,19 @@ ICA.addUnit({
     {
      "t": "Little gain, and a risk of lasting labels",
      "ok": true,
-     "why": "The teaching doesn’t fit the groups, and nobody can move."
+     "why": "The book doesn’t fit the groups, and nobody can move to another group for four years."
     },
     {
      "t": "Large gains, because grouping by level is what worked in Kenya and India",
-     "why": "There, the teaching could fit the group. Here it’s the same book for all."
+     "why": "In Kenya and India, the teaching could fit the group. In this school, everyone has the same book."
     },
     {
      "t": "Gains for the lowest group, since they’re among people like themselves",
-     "why": "The 2018 review found the opposite for grouping by itself."
+     "why": "The 2018 review looked at grouping by itself, and found the opposite."
     },
     {
      "t": "No effect of any kind",
-     "why": "Labels over four years can do something, though not something good."
+     "why": "A label that lasts four years can have an effect, though not a good one."
     }
    ]
   },
@@ -1493,20 +1493,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The same gains as in the trials, since the method is the same",
-     "why": "The booklet is the same. The time and the help aren’t."
+     "why": "The schools get the same method on paper, but they don’t get the time and the help."
     },
     {
      "t": "Worse results than before",
-     "why": "Some can. But nothing in the lesson suggests that results fall."
+     "why": "A change can make things worse, but the lesson doesn’t suggest that results fall here."
     },
     {
      "t": "Not much, without set time and support",
      "ok": true,
-     "why": "In the trials, sending materials wasn’t enough by itself."
+     "why": "In the trials, it wasn’t enough just to send materials."
     },
     {
      "t": "Better results than in the trials, because more schools take part",
-     "why": "The number of schools doesn’t make the method work better in each."
+     "why": "More schools take part, but that doesn’t make the method work better in each of them."
     }
    ]
   },
@@ -1518,20 +1518,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One pupil sings the answer",
-     "why": "It’s about answering together, and nobody has to sing."
+     "why": "Nobody has to sing for a choral answer, and it isn’t given by one pupil."
     },
     {
      "t": "The whole class answers together",
      "ok": true,
-     "why": "It gives everybody a turn in the same second."
+     "why": "Every pupil gets to answer in the same second."
     },
     {
      "t": "Pupils write their answers, and the teacher reads them aloud",
-     "why": "Here the voices belong to the pupils."
+     "why": "In a choral answer, you hear the pupils’ voices, not the teacher’s."
     },
     {
      "t": "Two groups take turns and argue for different sides of a question",
-     "why": "That’s a debate."
+     "why": "When two groups argue for different sides, they’re having a debate."
     }
    ]
   },
@@ -1543,20 +1543,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Mistakes that their colleague makes at the board",
-     "why": "It isn’t a test of the colleague."
+     "why": "The visitors aren’t there to test their colleague."
     },
     {
      "t": "Whether the lesson ends at exactly the planned minute",
-     "why": "Time matters a little, but it isn’t the main point."
+     "why": "The time matters a little, but the visitors are looking for something more important."
     },
     {
      "t": "How the classroom is decorated",
-     "why": "Decoration tells them nothing about learning."
+     "why": "The decorations don’t tell the visitors anything about learning."
     },
     {
      "t": "What the pupils do and say",
      "ok": true,
-     "why": "The talk afterward is about learning, not about style."
+     "why": "Afterward, the teachers talk about how the pupils learned, not about the teacher’s style."
     }
    ]
   },
@@ -1569,19 +1569,19 @@ ICA.addUnit({
     {
      "t": "Say how questions work here, and give a small task",
      "ok": true,
-     "why": "People learn the rule, and the task shows what they’ve understood."
+     "why": "People learn how questions work in this room, and the task shows what they’ve understood."
     },
     {
      "t": "Go faster, since the group has clearly understood everything",
-     "why": "Nodding may only be polite."
+     "why": "People may only nod to be polite, so you can’t be sure that they’ve understood."
     },
     {
      "t": "Tell them that silence is rude",
-     "why": "It blames people for a custom that you haven’t explained."
+     "why": "You’d blame people for a custom that you haven’t explained."
     },
     {
      "t": "Ask one quiet person to explain it all to the others",
-     "why": "It may embarrass someone who was taught not to stand out."
+     "why": "You may embarrass someone who was taught not to stand out."
     }
    ]
   },
@@ -1593,20 +1593,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pupils answer more loudly",
-     "why": "Loud voices hide silent ones even better."
+     "why": "If the class gets louder, it’s even harder to notice who isn’t answering."
     },
     {
      "t": "The three quickest pupils answer for the rest of the class",
-     "why": "Then 62 children only listen."
+     "why": "Three children would answer, and the other 62 would only listen."
     },
     {
      "t": "Pupils tell a neighbor how they know the answer",
      "ok": true,
-     "why": "Now each child has to think and speak."
+     "why": "Now each child has to think about the answer and say something."
     },
     {
      "t": "Each pupil comes to the board in turn, one after the other",
-     "why": "With 65 pupils, it takes far too long."
+     "why": "With 65 pupils, it takes far too long to call each one to the board."
     }
    ]
   },
@@ -1618,20 +1618,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cleaning is bad for children, so it can’t have good results",
-     "why": "Nothing here shows that. There may even be good reasons for it."
+     "why": "The article doesn’t show that cleaning is bad for children. There may even be good reasons for it."
     },
     {
      "t": "Test results are never useful",
-     "why": "They can be useful. They just don’t point to one habit."
+     "why": "Test results can be useful. They just can’t tell you which habit caused them."
     },
     {
      "t": "Customs from another country can never be borrowed",
-     "why": "Some travel well. You need to ask what they’re for and what they need."
+     "why": "Some customs work well in other places. You need to ask what they’re for and what they need."
     },
     {
      "t": "Two things in one place aren’t cause and effect",
      "ok": true,
-     "why": "Many other things in that country could explain the results."
+     "why": "The country has clean schools and good results, but many other things there could explain the results."
     }
    ]
   },
@@ -1643,20 +1643,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The method comes from a country with a different alphabet",
-     "why": "The alphabet may not matter at all for work in pairs."
+     "why": "The alphabet may not matter at all when pupils work in pairs."
     },
     {
      "t": "Nobody has asked what the method needs to work",
      "ok": true,
-     "why": "It’s the second of the four questions, and often the forgotten one."
+     "why": "What a method needs is the second of the four questions, and people often forget to ask it."
     },
     {
      "t": "Some parents went to schools where nobody talked in pairs",
-     "why": "They may need an explanation, but it isn’t a reason against it."
+     "why": "These parents may need an explanation, but that isn’t a reason against the method."
     },
     {
      "t": "The method is thirty years old",
-     "why": "Age doesn’t tell you whether it works."
+     "why": "The age of a method doesn’t tell you if it works."
     }
    ]
   }
@@ -1867,15 +1867,15 @@ ICA.addUnit({
       {
        "t": "A learner’s result can change while the teaching stays the same",
        "ok": true,
-       "why": "The lessons weren’t touched. Only some children’s sight was."
+       "why": "The lessons stayed the same. Some children could just see better."
       },
       {
        "t": "Teachers in western China were explaining math badly before the study",
-       "why": "Nothing in the study says so. It didn’t judge the teachers."
+       "why": "The study doesn’t say this. It didn’t judge the teachers."
       },
       {
        "t": "Every child who struggles with math should see an eye doctor first",
-       "why": "Poor sight is one possible reason. There are many others."
+       "why": "Poor sight is one possible reason, but there are many others."
       }
      ]
     },
@@ -1887,20 +1887,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Children fell behind by a third of a year, only because they had no teacher",
-       "why": "Illness, money worries and loneliness came at the same time."
+       "why": "Children also had to deal with illness, money worries and loneliness, so there wasn’t only one cause."
       },
       {
        "t": "The review shows that children learn nothing at all at home",
-       "why": "They fell behind on average. That isn’t the same as learning nothing."
+       "why": "Children fell behind on average, but that doesn’t mean they learned nothing."
       },
       {
        "t": "The result is the same for each child in all countries of the world",
-       "why": "It’s an average, mostly from richer countries, and poorer children tended to lose more."
+       "why": "The result is an average, mostly from richer countries, and poorer children tended to lose more."
       },
       {
        "t": "Children fell behind, and lost lessons were probably part of the reason",
        "ok": true,
-       "why": "It keeps the finding, and leaves room for the other causes."
+       "why": "The sentence says what the review found, and it leaves room for other causes."
       }
      ]
     },
@@ -1912,22 +1912,22 @@ ICA.addUnit({
      "answer": 21,
      "tol": 0,
      "unit": "people",
-     "why": "7 in every 100, and there are three hundreds: 7 × 3 = **21 people**. Whether that’s a lot depends on the routine. If it prevents infections, 21 more careful people can matter very much.",
+     "why": "7 more people in every 100 use the routine, and 300 is three hundreds: 7 × 3 = **21 people**. Whether that’s a lot depends on the routine. If it prevents infections, 21 more careful people can matter very much.",
      "wrongs": [
       {
        "v": 7,
        "tol": 0,
-       "why": "That’s the number for 100 people. The hospital has 300."
+       "why": "There are 7 more in a group of 100, but the hospital group has 300 new staff."
       },
       {
        "v": 171,
        "tol": 0,
-       "why": "That’s everyone who uses the routine after the course: 150 + 21. The question asks only for the extra people."
+       "why": "171 is everyone who uses the routine after the course: 150 + 21. The question asks only for the extra people."
       },
       {
        "v": 150,
        "tol": 0,
-       "why": "That’s the half who’d use it without any course."
+       "why": "150 is the half who’d use the routine without any course."
       }
      ],
      "hint2": "How many hundreds are there in 300?"
@@ -1941,27 +1941,27 @@ ICA.addUnit({
       [
        "“Today we’ll leave out the history of the machine.”",
        "Choose",
-       "Leaving out is part of choosing."
+       "When you decide what to leave out, you’re choosing."
       ],
       [
        "“Watch my left hand while I turn the page of the chart.”",
        "Show",
-       "It points to something that a beginner would miss."
+       "The teacher points to something that a beginner would miss."
       ],
       [
        "“Now you do one. If it goes wrong, we’ll take another sheet.”",
        "Give tries",
-       "It’s a real try, and a mistake costs only paper."
+       "The learner really tries it, and a mistake only costs a sheet of paper."
       ],
       [
        "“Your first two lines are right. Look again at the third.”",
        "Notice",
-       "It says where the problem is, and what to do next."
+       "The teacher says where the problem is and what to do next."
       ],
       [
        "“I got lost here too, the first time.”",
        "Keep people going",
-       "It makes not knowing yet feel normal."
+       "The learner hears that it’s normal not to know something yet."
       ]
      ]
     },
@@ -1978,32 +1978,32 @@ ICA.addUnit({
       {
        "t": "The last bus now leaves before the class ends",
        "b": 1,
-       "why": "The bus company decides. The volunteer can ask to start earlier, but can’t change the bus."
+       "why": "The bus company decides this. The volunteer can ask to start the class earlier, but can’t change the bus."
       },
       {
        "t": "Only the three loudest people ever get to speak",
        "b": 0,
-       "why": "How turns are shared is a choice of the person who runs the class."
+       "why": "The volunteer runs the class, so the volunteer can decide how people take turns."
       },
       {
        "t": "The factory has put half the group on night shifts",
        "b": 1,
-       "why": "The employer decides this."
+       "why": "The factory decides who works at night."
       },
       {
        "t": "Each class begins with ten minutes of papers and stamps",
        "b": 0,
-       "why": "The start of the class can be planned differently."
+       "why": "The volunteer can plan a different start for the class."
       },
       {
        "t": "All the texts are about banking, and nobody needs banking",
        "b": 0,
-       "why": "The volunteer chooses the texts."
+       "why": "The volunteer chooses the texts, so it’s possible to bring other ones."
       },
       {
        "t": "Two people have found a job in another city",
        "b": 1,
-       "why": "That may even be good news."
+       "why": "The volunteer can’t change this, and it may even be good news."
       }
      ]
     },
@@ -2017,31 +2017,31 @@ ICA.addUnit({
       {
        "t": "You’ll sew one simple bag, from cutting to the last seam.",
        "flag": false,
-       "why": "That’s what people do in the course. A teacher can plan for it."
+       "why": "People do this in the course itself, so the teacher can plan for it."
       },
       " ",
       {
        "t": "After two days, you’ll never make a mistake again.",
        "flag": true,
-       "why": "Nobody can promise that. People forget, and mistakes are part of learning."
+       "why": "Nobody can promise this. People forget things, and they make mistakes while they learn."
       },
       " ",
       {
        "t": "There are six people in a group, so everybody gets help.",
        "flag": false,
-       "why": "The size of the group is in the teacher’s hands."
+       "why": "The teacher decides how many people are in a group."
       },
       " ",
       {
        "t": "Every participant will earn money with sewing within a month.",
        "flag": true,
-       "why": "It depends on time, customers, prices and much more."
+       "why": "To earn money, people need time, customers, the right prices and much more. The teacher can’t control that."
       },
       " ",
       {
        "t": "Bring cloth from home, or use ours.",
        "flag": false,
-       "why": "That’s a practical offer, and it’s easy to keep."
+       "why": "The teacher can easily keep this promise, because it’s only about the cloth."
       }
      ]
     },
@@ -2313,32 +2313,32 @@ ICA.addUnit({
       {
        "t": "Forty people hear how the fire alarm works",
        "b": 0,
-       "why": "One clear explanation goes to many people."
+       "why": "All forty people can hear one clear explanation at the same time."
       },
       {
        "t": "Pairs take a bicycle chain apart at three tables",
        "b": 1,
-       "why": "Tools are within reach, and people try things."
+       "why": "The tools are close, so people can try things out themselves."
       },
       {
        "t": "Parents share what helped their children sleep",
        "b": 2,
-       "why": "The knowledge is in the group, so everyone needs to see everyone."
+       "why": "The parents learn from each other, so everyone needs to see everyone."
       },
       {
        "t": "Each person shapes two rolls while the baker walks around",
        "b": 1,
-       "why": "The hands are busy, and help comes when it’s needed."
+       "why": "Everybody is busy with the rolls, and the baker helps when somebody needs it."
       },
       {
        "t": "A guest tells the story of how the clinic began",
        "b": 0,
-       "why": "One person knows it, and the others don’t."
+       "why": "Only the guest knows the story, so the others listen."
       },
       {
        "t": "Newcomers compare how people greet neighbors in their countries",
        "b": 2,
-       "why": "Each person has something that the others can’t know."
+       "why": "Everyone can say something that the others don’t know."
       }
      ]
     },
@@ -2350,20 +2350,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The baker isn’t sure, and hides it behind two different answers",
-       "why": "Nothing suggests that. The baker looked at two different doughs."
+       "why": "The scene doesn’t suggest that. The baker looked at two different doughs."
       },
       {
        "t": "Good teachers avoid clear answers",
-       "why": "Both answers were clear. They were just different."
+       "why": "Both answers were clear, even though they were different."
       },
       {
        "t": "The answer depends on the person who asks",
        "ok": true,
-       "why": "One dough is too wet, and the other baker always adds too much."
+       "why": "One person’s dough is too wet, and the other person always adds too much flour. They need different answers."
       },
       {
        "t": "The second person must be the better student of the two",
-       "why": "It’s about what each one needs now, not about who’s better."
+       "why": "The baker looks at what each person needs now, not at who’s better."
       }
      ]
     },
@@ -2376,27 +2376,27 @@ ICA.addUnit({
       [
        "A shape puzzle where the last piece won’t fit if you’ve made a mistake",
        "Montessori",
-       "The material shows the mistake, so nobody has to say it."
+       "The last piece won’t fit, so the child sees the mistake and nobody has to say it."
       ],
       [
        "A reading class that begins with the word *rent*, because everyone talks about rent",
        "Freire",
-       "The first words come from people’s lives."
+       "The first words in this class come from people’s own lives."
       ],
       [
        "A drum teacher who writes down who taught her, and who taught him",
        "The ijaza",
-       "The permission to teach names a chain of teachers."
+       "A permission to teach, the ijaza, also names the teachers who came before."
       ],
       [
        "A school garden, with a talk each Friday about what grew and why",
        "Dewey",
-       "People do something with a purpose, and then think about it."
+       "The children do something useful in the garden, and then they think about it."
       ],
       [
        "An app that asks one tiny question and answers at once",
        "Skinner",
-       "Small steps and quick answers."
+       "Skinner’s idea was to take small steps and give quick answers."
       ]
      ]
     },
@@ -2408,19 +2408,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Listen to people, and collect words that matter to them",
-       "why": "The team began by listening, before any lesson."
+       "why": "The team listened to people first, before there was any lesson."
       },
       {
        "t": "Show a picture of a scene from daily life",
-       "why": "It gives everyone something to talk about."
+       "why": "With a picture, everyone has something to talk about."
       },
       {
        "t": "Talk together about what’s happening in it",
-       "why": "The conversation comes before the letters."
+       "why": "People talk about the scene before they look at any letters."
       },
       {
        "t": "Look at the written word, and cut it into syllables",
-       "why": "Now the word already has a meaning."
+       "why": "People have already talked about the word, so they know what it means."
       },
       {
        "t": "Build new words from the syllables",
@@ -2436,20 +2436,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It agrees: discovery alone worked best",
-       "why": "It found the opposite for discovery without help."
+       "why": "For discovery without help, the review found the opposite."
       },
       {
        "t": "Alone, people learned less than with a clear explanation",
        "ok": true,
-       "why": "Discovery did well when it came with help."
+       "why": "Discovery did well only when people got help with it."
       },
       {
        "t": "It says that discovery is always a waste of time, with or without help",
-       "why": "With feedback, examples or questions, discovery did better than other teaching."
+       "why": "When people got feedback, examples or questions, discovery did better than other teaching."
       },
       {
        "t": "It couldn’t say anything, because nobody has compared the two",
-       "why": "It combined 164 studies that did."
+       "why": "Many researchers have compared the two. The review put together 164 of these studies."
       }
      ]
     },
@@ -2463,19 +2463,19 @@ ICA.addUnit({
       {
        "t": "The cups are on a shelf that a four-year-old can reach.",
        "flag": true,
-       "why": "The room fits the child, so the child can act alone."
+       "why": "The child can reach the cups without help, so the room fits the child."
       },
       " ",
       {
        "t": "Every child must finish the same page by ten o’clock.",
        "flag": false,
-       "why": "One speed for all is a different idea."
+       "why": "Montessori didn’t want all children to work at the same speed."
       },
       " ",
       {
        "t": "One puzzle has a single place for each piece.",
        "flag": true,
-       "why": "The material shows the mistake by itself."
+       "why": "If a piece is in the wrong place, the child can see it without an adult."
       },
       " ",
       {
@@ -2487,7 +2487,7 @@ ICA.addUnit({
       {
        "t": "An adult sits at the side and writes down what the children choose.",
        "flag": true,
-       "why": "Watching first is a large part of the adult’s work."
+       "why": "The adult watches the children first, and that’s a large part of their work."
       }
      ]
     },
@@ -2768,20 +2768,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The baker asks, “Who here is good at baking bread?”, and counts the hands",
-       "why": "Some modest experts will keep their hands down, and some beginners won’t."
+       "why": "Some modest experts will keep their hands down, and some beginners will raise theirs."
       },
       {
        "t": "The baker explains yeast first, and asks if that was clear to everybody",
-       "why": "People will nod. The baker still knows nothing."
+       "why": "People will nod, and the baker still won’t know who has worked with yeast."
       },
       {
        "t": "Each person gives themselves a score from 1 to 10 on a list",
-       "why": "Self-ratings match real skill only loosely."
+       "why": "The scores that people give themselves match their real skill only loosely."
       },
       {
        "t": "Everyone mixes a cup of flour, water and yeast, and the baker watches",
        "ok": true,
-       "why": "Hands and questions show what people can do."
+       "why": "The baker can watch their hands and hear their questions, and see what each person can do."
       }
      ]
     },
@@ -2799,32 +2799,32 @@ ICA.addUnit({
       {
        "t": "“I’d love to read to my little daughter.”",
        "b": 2,
-       "why": "It’s the person’s own reason, in their own words."
+       "why": "The person says in their own words why they want to learn."
       },
       {
        "t": "She filled in her name and street without a mistake.",
        "b": 0,
-       "why": "The volunteer has seen her do it."
+       "why": "The volunteer has seen that she can do it."
       },
       {
        "t": "The clinic only makes appointments by phone, and he has never phoned there.",
        "b": 1,
-       "why": "Something is missing between now and what he has to do."
+       "why": "He has to phone the clinic, and he can’t do that yet."
       },
       {
        "t": "He can order food, but he stops when the waiter asks something back.",
        "b": 0,
-       "why": "It describes exactly what he can do, and where it ends."
+       "why": "The note says what he can do already, and where he gets stuck."
       },
       {
        "t": "“Please, no more grammar tables!”",
        "b": 2,
-       "why": "It’s a wish. It’s useful to hear, even if some grammar has to come."
+       "why": "It’s useful to hear a wish like this, even if some grammar has to come."
       },
       {
        "t": "The new job starts in May, and the safety signs are in a language she can’t read yet.",
        "b": 1,
-       "why": "The job asks for something that she can’t do yet."
+       "why": "In May, she’ll have to read these signs, and she can’t do it yet."
       }
      ]
     },
@@ -2836,20 +2836,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Study the physics of rubber for another month before recording",
-       "why": "Knowing the subject matters, but the engineer already does."
+       "why": "It’s important to know the subject, but the engineer already does."
       },
       {
        "t": "Find out what beginners usually get wrong about tire pressure",
        "ok": true,
-       "why": "That was the difference: knowing the popular wrong idea, too."
+       "why": "The study found that it also helped when teachers knew the popular wrong idea."
       },
       {
        "t": "Leave out wrong ideas, so that nobody hears about them",
-       "why": "People bring them along anyway. It’s better to meet them."
+       "why": "People already have these wrong ideas when they come, so it’s better to talk about them."
       },
       {
        "t": "Ask viewers how confident they feel, and speak more slowly",
-       "why": "Confidence doesn’t show which idea is behind a mistake."
+       "why": "If you know how confident people feel, you still don’t know which idea causes a mistake."
       }
      ]
     },
@@ -2869,37 +2869,37 @@ ICA.addUnit({
       {
        "t": "What’s your residence status?",
        "flag": true,
-       "why": "Sewing doesn’t need it, and the question can scare people away."
+       "why": "The teacher doesn’t need this for a sewing evening, and the question can scare people away."
       },
       " ",
       {
        "t": "Have you used a sewing machine before? What did you make?",
        "flag": false,
-       "why": "It’s useful, and it asks what the person has done."
+       "why": "The answer is useful, because it says what the person has already done."
       },
       " ",
       {
        "t": "Do you have an illness or a disability? Which one?",
        "flag": true,
-       "why": "The teacher needs to know what helps, not a diagnosis."
+       "why": "The teacher needs to know what would help, not which illness someone has."
       },
       " ",
       {
        "t": "Is there anything that would help you take part?",
        "flag": false,
-       "why": "This is the better question for the same purpose."
+       "why": "People can say what would help them, and they don’t have to give a reason."
       },
       " ",
       {
        "t": "What’s your religion?",
        "flag": true,
-       "why": "It’s private. If food or prayer times matter, people can say so under “anything that would help”."
+       "why": "A person’s religion is private. If food or prayer times matter, people can say so under “anything that would help”."
       },
       " ",
       {
        "t": "How can we reach you if the class is canceled?",
        "flag": false,
-       "why": "It will be used, and people see why it’s asked."
+       "why": "The teacher will really use this, and people can see why it’s on the form."
       }
      ]
     },
@@ -2915,16 +2915,16 @@ ICA.addUnit({
       },
       {
        "t": "B won’t reach the goal",
-       "why": "A low start isn’t a low ceiling."
+       "why": "A low start doesn’t mean that B can’t get far."
       },
       {
        "t": "They should start with different tasks",
        "ok": true,
-       "why": "That’s what a starting check is for."
+       "why": "A starting check shows you where each person should begin."
       },
       {
        "t": "The check was useless, since the results are so different from each other",
-       "why": "Different results are just what makes it useful."
+       "why": "The check is useful because the results are so different."
       }
      ]
     },
@@ -2936,23 +2936,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Decide what you need to find out",
-       "why": "Without this, you’ll collect things that you never use."
+       "why": "If you don’t decide this first, you’ll collect things that you never use."
       },
       {
        "t": "Choose one small thing that people can do to show it",
-       "why": "The try has to fit the question."
+       "why": "The small task has to answer the question that you’ve chosen."
       },
       {
        "t": "Say why you’re asking, and that it isn’t a test",
-       "why": "People should know this before they begin."
+       "why": "People should know this before they begin, so that they don’t worry."
       },
       {
        "t": "Watch everyone try, without correcting yet",
-       "why": "You want to see what they do alone."
+       "why": "You want to see what people can do without help."
       },
       {
        "t": "Change the first part of the plan",
-       "why": "If nothing can change, the check was only for show."
+       "why": "If you don’t change anything afterward, there was no reason to check."
       }
      ]
     },
@@ -3204,20 +3204,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The children weren’t interested in reading books at school",
-       "why": "The study points to the level and the language of the books, not to interest."
+       "why": "The study points to the level and the language of the books. It doesn’t say that children weren’t interested."
       },
       {
        "t": "Books don’t help children learn",
-       "why": "They helped the strongest pupils. Books that fit might help more."
+       "why": "The books did help the strongest pupils. Books that fit the others might help more."
       },
       {
        "t": "The teachers kept the books in a locked cupboard all year",
-       "why": "That isn’t what the study found."
+       "why": "The study didn’t find that the books were locked away."
       },
       {
        "t": "Many children couldn’t read them",
        "ok": true,
-       "why": "They were in English, a third language for most. Only pupils who’d already done well gained."
+       "why": "The books were in English, a third language for most of the children. Only pupils who’d already done well gained."
       }
      ]
     },
@@ -3235,32 +3235,32 @@ ICA.addUnit({
       {
        "t": "Here are the first words of each sentence. Finish them.",
        "b": 0,
-       "why": "The goal is the same, with more help."
+       "why": "People still write the complaint. They just get more help with it."
       },
       {
        "t": "The landlord answers, “It’s your fault.” Write back.",
        "b": 1,
-       "why": "It goes deeper into the same situation."
+       "why": "It’s the same situation, but now the person has to deal with a harder answer."
       },
       {
        "t": "Copy the word *heater* ten times.",
        "b": 2,
-       "why": "Nobody complains about anything here. It’s a different, smaller goal."
+       "why": "Nobody writes a complaint here. Copying a word is a different, smaller goal."
       },
       {
        "t": "Use the word list on the wall: *broken, since, repair, please*.",
        "b": 0,
-       "why": "The words are there, and the person still writes the complaint."
+       "why": "The words are on the wall, but the person still writes the complaint."
       },
       {
        "t": "Write it once for a friendly landlord, and once for one who never answers.",
        "b": 1,
-       "why": "The same task now needs more judgment."
+       "why": "The task is the same, but now you have to think about who will read it."
       },
       {
        "t": "Draw your apartment.",
        "b": 2,
-       "why": "It may be pleasant, but there’s no complaint in it."
+       "why": "People may enjoy drawing, but they don’t write a complaint."
       }
      ]
     },
@@ -3273,15 +3273,15 @@ ICA.addUnit({
       {
        "t": "It depends on what each group does afterward",
        "ok": true,
-       "why": "Groups with the same page change little. Groups with fitting work can help."
+       "why": "If all groups get the same page, little changes. If the work fits each group, it can help."
       },
       {
        "t": "The teacher is right, because the 2018 review has settled the question",
-       "why": "That review found no gain from grouping by itself. The Kenyan trial found one."
+       "why": "The 2018 review found no gain from grouping by itself, but the Kenyan trial did find one."
       },
       {
        "t": "Grouping always works if the groups stay together for years",
-       "why": "Long, fixed groups carry a risk of labels."
+       "why": "If groups stay the same for years, there’s a risk that people get a label."
       },
       {
        "t": "Only children can be grouped",
@@ -3297,23 +3297,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask each child to read a few letters, words or a short story",
-       "why": "The quick check comes first."
+       "why": "Start with a quick check, so you know what each child can read."
       },
       {
        "t": "Form groups by what each child can read now",
-       "why": "The result of the check decides, not the age."
+       "why": "The check decides which group a child joins. The child’s age doesn’t matter here."
       },
       {
        "t": "Give each group work that fits it",
-       "why": "Without this step, the grouping does nothing."
+       "why": "If the work doesn’t fit the group, the grouping doesn’t help."
       },
       {
        "t": "Check again after some days or weeks",
-       "why": "People move at different speeds."
+       "why": "Some children learn faster than others, so check again."
       },
       {
        "t": "Move children to the next group when they’re ready",
-       "why": "The groups are doors, not boxes."
+       "why": "The groups aren’t fixed. Children can move on as soon as they’re ready."
       }
      ]
     },
@@ -3327,37 +3327,37 @@ ICA.addUnit({
       {
        "t": "Everybody will make an invitation to a party.",
        "flag": false,
-       "why": "One goal for all is a good base."
+       "why": "It’s good to start with one goal for everybody."
       },
       " ",
       {
        "t": "The quick ones get ten more invitations to type.",
        "flag": true,
-       "why": "More of the same teaches them to be slow next time."
+       "why": "If quick people only get more of the same work, they learn to be slow next time."
       },
       " ",
       {
        "t": "For those who want it, there’s a page with pictures of each step.",
        "flag": false,
-       "why": "That’s support, and people choose it themselves."
+       "why": "The pictures are support, and people can choose them if they want."
       },
       " ",
       {
        "t": "The group called “Weak” sits by the door for the whole course.",
        "flag": true,
-       "why": "It’s a label that lasts, and it doesn’t depend on the task."
+       "why": "“Weak” is a label that lasts for the whole course, whatever the task is."
       },
       " ",
       {
        "t": "At the end, we’ll hang up all the invitations.",
        "flag": false,
-       "why": "Everyone comes back together."
+       "why": "At the end, everyone comes back together."
       },
       " ",
       {
        "t": "Whoever has finished can surprise us with a version for a phone screen.",
        "flag": false,
-       "why": "That’s extension: a deeper task, not a longer one."
+       "why": "A version for a phone screen is an extension. The task gets deeper, not just longer."
       }
      ]
     },
@@ -3370,22 +3370,22 @@ ICA.addUnit({
       [
        "You’re needed in three places at the same time",
        "Written steps, so that some can work without you",
-       "It gives you ten free minutes for the others."
+       "Some people can work alone for ten minutes, so you’re free to help the others."
       ],
       [
        "One person finishes long before the rest",
        "A deeper question under a line",
-       "They go further, and nobody has to wait."
+       "The quick person goes deeper into the task and doesn’t have to wait."
       ],
       [
        "Someone can’t begin at all",
        "The first step already done",
-       "Help with the start keeps the goal the same."
+       "The person gets help with the start, but the goal stays the same."
       ],
       [
        "The same people are always together",
        "New groups for the next task",
-       "The groups should belong to the task."
+       "If you make new groups for each task, people don’t get stuck in one group."
       ]
      ]
     },
@@ -3657,20 +3657,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Teaching has no effect, since all methods led to the same results",
-       "why": "The study didn’t show that. It showed that there’s no one shared method."
+       "why": "The study didn’t show that teaching has no effect. It showed that these countries don’t all use one method."
       },
       {
        "t": "Countries with strong results taught in different ways",
        "ok": true,
-       "why": "No single method belonged to all of them."
+       "why": "The countries had strong results, but no single method was used in all of them."
       },
       {
        "t": "The Netherlands had the best method, because pupils worked alone more",
-       "why": "Hong Kong did well too, with more work as a whole class."
+       "why": "Hong Kong did well too, and pupils there worked more as a whole class."
       },
       {
        "t": "Films of lessons are useless",
-       "why": "They’re old, and they still show that success has many forms."
+       "why": "The films are old, but they still show that good teaching can look very different."
       }
      ]
     },
@@ -3684,37 +3684,37 @@ ICA.addUnit({
       {
        "t": "The pupils stood up when the teacher came in.",
        "flag": false,
-       "why": "Anyone in the room could have seen this."
+       "why": "Anyone in the room could have seen the pupils stand up."
       },
       " ",
       {
        "t": "They’re clearly afraid of her.",
        "flag": true,
-       "why": "It’s a guess about feelings. Standing up may be a greeting."
+       "why": "The visitor is guessing how the pupils feel. Maybe they stand up to greet her."
       },
       " ",
       {
        "t": "For ten minutes, the class repeated new words together.",
        "flag": false,
-       "why": "It says what happened, and for how long."
+       "why": "The sentence says what the class did, and for how long."
       },
       " ",
       {
        "t": "This is an old-fashioned way to learn.",
        "flag": true,
-       "why": "It’s a label. It doesn’t say what the pupils learned."
+       "why": "“Old-fashioned” is a label. It doesn’t say what the pupils learned."
       },
       " ",
       {
        "t": "Two girls in the last row didn’t open their books.",
        "flag": false,
-       "why": "It’s something that the visitor saw."
+       "why": "The visitor saw that the books stayed closed."
       },
       " ",
       {
        "t": "The girls were lazy.",
        "flag": true,
-       "why": "Perhaps they had no glasses, or had finished. The visitor doesn’t know."
+       "why": "Maybe the girls had no glasses, or had already finished. The visitor doesn’t know."
       }
      ]
     },
@@ -3727,22 +3727,22 @@ ICA.addUnit({
       [
        "A new student never says that something is too hard",
        "At their old school, complaining was rude",
-       "The silence may be politeness, so a private question helps."
+       "The student may be silent to be polite, so it helps to ask in private."
       ],
       [
        "A student writes down every word from the board",
        "Notes used to be the only book",
-       "Where books are few, copying is how you get one."
+       "In places with few books, people copy the board to have something to learn from."
       ],
       [
        "A student waits until the teacher says, “You may start”",
        "Beginning early used to be a mistake",
-       "The person knows a rule that isn’t used here."
+       "The student is following a rule from another school, and you don’t use it here."
       ],
       [
        "A student argues with the textbook",
        "Doubting a text was praised",
-       "In some schools, arguing shows that you’ve read carefully."
+       "In some schools, you argue with a text to show that you’ve read it carefully."
       ]
      ]
     },
@@ -3754,23 +3754,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Teachers choose something that pupils find hard",
-       "why": "It begins with a question about learning."
+       "why": "The teachers start with a question about how pupils learn."
       },
       {
        "t": "They plan one lesson together",
-       "why": "Everyone’s ideas go into one plan."
+       "why": "Everyone brings ideas, and they become one plan."
       },
       {
        "t": "One of them teaches it, and the others watch the pupils",
-       "why": "They look at the learners, not at the colleague’s style."
+       "why": "The others watch the learners, not their colleague’s style."
       },
       {
        "t": "They talk about what the pupils did and said",
-       "why": "Now they have things that they’ve really seen."
+       "why": "Now the teachers can talk about things that they’ve really seen."
       },
       {
        "t": "They improve the lesson, and share what they’ve learned",
-       "why": "The next teacher can start from there."
+       "why": "The next teacher can start with the better lesson."
       }
      ]
     },
@@ -3783,19 +3783,19 @@ ICA.addUnit({
       {
        "t": "A method depends on who runs it and how",
        "ok": true,
-       "why": "The same plan can have different support, pay and trust around it."
+       "why": "The plan was the same, but the support, the pay and the trust around it can be different."
       },
       {
        "t": "Contract teachers don’t help",
-       "why": "In one half of the trial, they did."
+       "why": "In one half of the trial, contract teachers did help."
       },
       {
        "t": "Governments can’t run schools, and should leave them to others",
-       "why": "One program in one country can’t show that."
+       "why": "One program in one country can’t show this about all governments."
       },
       {
        "t": "The first result was a mistake, because the second one was different",
-       "why": "Both can be right, under different conditions."
+       "why": "Both results can be right, because the conditions were different."
       }
      ]
     },
@@ -3807,20 +3807,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Forbid it, because only the new language helps them learn",
-       "why": "Understanding the task comes first, and their own language can help."
+       "why": "People have to understand the task first, and their own language can help with that."
       },
       {
        "t": "Move them apart, so that they’re forced to listen to you",
-       "why": "They may be listening, and helping each other to follow."
+       "why": "They may be listening to you, and helping each other to follow."
       },
       {
        "t": "Give them an easier course, since they don’t understand anything",
-       "why": "They may understand very well, in two languages."
+       "why": "They may understand very well and just use two languages."
       },
       {
        "t": "Let them, and check that both can do the task",
        "ok": true,
-       "why": "They may be explaining the task. The check shows whether it helps."
+       "why": "They may be explaining the task to each other. When you check, you’ll see if it helps."
       }
      ]
     },

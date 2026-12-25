@@ -87,55 +87,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u12-l1-x1", type:"sort", q:"Would a **traditional** security scholar such as Walt accept each topic as security studies? Or is it a **widened** agenda?", buckets:["Traditional security studies","Widened agenda"], items:[
-      {t:"How missile defenses affect a rival’s willingness to attack first", b:0, why:"The threat and use of military force between states: Walt’s core."},
-      {t:"Whether alliances deter invasion", b:0, why:"Alliances and deterrence are classic strategic studies."},
-      {t:"How drought threatens farmers’ livelihoods in a river basin", b:1, why:"A non-military threat to people: human security, a widening Walt warned against."},
-      {t:"How a government framed migration as an existential threat to national identity", b:1, why:"Societal security and securitization: the Copenhagen School’s widened agenda."},
-      {t:"How arms control agreements reduce the risk of accidental war", b:0, why:"The control of military force is part of Walt’s definition."},
-      {t:"How women experience insecurity in refugee camps", b:1, why:"A deepened referent (people, gender), central to feminist security studies."}
+      {t:"How missile defenses affect a rival’s willingness to attack first", b:0, why:"Missile defenses are about the threat and use of military force between states, which is the core of Walt’s field."},
+      {t:"Whether alliances deter invasion", b:0, why:"Alliances and deterrence are classic topics in strategic studies."},
+      {t:"How drought threatens farmers’ livelihoods in a river basin", b:1, why:"Drought threatens people, but not by military means. Human security includes such threats, and Walt warned against widening the field this way."},
+      {t:"How a government framed migration as an existential threat to national identity", b:1, why:"The question is about societal security and securitization, which belong to the Copenhagen School’s widened agenda."},
+      {t:"How arms control agreements reduce the risk of accidental war", b:0, why:"Walt’s definition includes the control of military force, and arms control is part of that."},
+      {t:"How women experience insecurity in refugee camps", b:1, why:"The question asks about the security of people, and of women in particular, rather than of the state. That focus is central to feminist security studies."}
     ]},
     {id:"e4u12-l1-x2", type:"match", q:"Match each approach to its core claim.", pairs:[
-      ["Copenhagen School","Security is a speech act: issues are securitized when an audience accepts a claim of existential threat","Buzan, Wæver and de Wilde (1998)."],
-      ["Welsh (Aberystwyth) School","Security means emancipation: freeing people from war, poverty and oppression","Booth (1991), drawing on Critical Theory."],
-      ["Paris School","Security is produced by the routine practices of police, border and intelligence agencies","Bigo and others: practices, not only speeches."],
-      ["Postcolonial approaches","Many states’ main threats are internal, from incomplete state-building","Ayoob (1995), the Third World security predicament."],
-      ["Traditional security studies","The field studies the threat, use and control of military force","Walt (1991)."]
+      ["Copenhagen School","Security is a speech act: issues are securitized when an audience accepts a claim of existential threat","Buzan, Wæver and de Wilde set out this approach in 1998."],
+      ["Welsh (Aberystwyth) School","Security means emancipation: freeing people from war, poverty and oppression","Booth made this argument in 1991, drawing on Critical Theory."],
+      ["Paris School","Security is produced by the routine practices of police, border and intelligence agencies","Bigo and others look at what security professionals do every day, and not only at speeches."],
+      ["Postcolonial approaches","Many states’ main threats are internal, from incomplete state-building","Ayoob called this the Third World security predicament (1995)."],
+      ["Traditional security studies","The field studies the threat, use and control of military force","Walt defined the field this way in 1991."]
     ]},
     {id:"e4u12-l1-x3", type:"mcq", q:"A minister says: “Food is now a national security priority.” Which of Baldwin’s questions would best expose what the minister means?", options:[
-      {t:"Security for whom, and for which values?", ok:true, why:"Right. Baldwin’s first two questions identify the referent and the values (the state’s stability, farmers’ incomes or poor households’ access to food), which decide what policy follows."},
-      {t:"Whether food is more important than military power", why:"That is a ranking, not a clarification. Baldwin’s point is that the claim is empty until its terms are specified."},
-      {t:"Whether the minister belongs to a realist party", why:"Labels say little; the questions are about the content of the claim."},
-      {t:"How much the defense budget is", why:"The means and cost questions matter later, but first you need to know whose security, from what."}
+      {t:"Security for whom, and for which values?", ok:true, why:"Baldwin’s first two questions ask who is to be secure and which values are protected. It could be the state’s stability, farmers’ incomes or poor households’ access to food, and each would lead to a different policy."},
+      {t:"Whether food is more important than military power", why:"This question ranks two goals, but it doesn’t show what the minister means. Baldwin’s point is that the claim is empty until its terms are specified."},
+      {t:"Whether the minister belongs to a realist party", why:"A party label tells you little. Baldwin’s questions are about what the claim itself says."},
+      {t:"How much the defense budget is", why:"It matters later what means are used and what they cost. First, you need to know whose security it is, and from what."}
     ]},
     {id:"e4u12-l1-x4", type:"sort", q:"Which version of human security does each initiative fit best?", buckets:["Freedom from fear (narrow)","Freedom from want (broad)"], items:[
-      {t:"A treaty banning anti-personnel landmines", b:0, why:"Protection from violence: the Canadian-led agenda that produced the 1997 Mine Ban Convention."},
-      {t:"A fund for community health and livelihoods after a disaster", b:1, why:"Livelihoods and health: the broad, Japanese-backed approach of the Trust Fund for Human Security."},
-      {t:"A campaign to end the recruitment of child soldiers", b:0, why:"Protection of civilians from violence."},
-      {t:"A report linking human security to poverty, education and migration", b:1, why:"*Human Security Now* (2003) took this broad view."},
+      {t:"A treaty banning anti-personnel landmines", b:0, why:"The ban protects people from violence. It was part of the Canadian-led agenda that produced the 1997 Mine Ban Convention."},
+      {t:"A fund for community health and livelihoods after a disaster", b:1, why:"Livelihoods and health belong to the broad approach that Japan backed through the Trust Fund for Human Security."},
+      {t:"A campaign to end the recruitment of child soldiers", b:0, why:"Such a campaign protects civilians from violence, so it fits the narrow version."},
+      {t:"A report linking human security to poverty, education and migration", b:1, why:"*Human Security Now* (2003) is a report that took this broad view."},
       {t:"A principle that states and the world have a responsibility to protect people from mass atrocities", b:0, why:"The ICISS report (2001) grew from the freedom-from-fear agenda."}
     ]},
     {id:"e4u12-l1-x5", type:"mcq", q:"What was Roland Paris’s main criticism of human security in 2001?", options:[
-      {t:"It is too broad to guide priorities or research", ok:true, why:"Yes. It gives no guide to priorities or to testable research. “Paradigm shift or hot air?” argued that its expansiveness was both its political strength and its analytical weakness."},
-      {t:"It is a Japanese idea that does not travel", why:"Paris did not argue this; and the idea had several champions, including Canada and the UNDP."},
-      {t:"It ignores violence against civilians", why:"The narrow version focuses on exactly that; Paris’s complaint was breadth, not omission."},
-      {t:"It requires military intervention", why:"The UN’s 2012 understanding says human security does not entail the threat or use of force; Paris’s point was conceptual."}
+      {t:"It is too broad to guide priorities or research", ok:true, why:"In “Paradigm shift or hot air?”, Paris argued that the idea is so broad that it gives no guide to priorities or testable research. This breadth made it politically strong, but analytically weak."},
+      {t:"It is a Japanese idea that does not travel", why:"Paris didn’t argue this, and the idea had several champions, including Canada and the UNDP."},
+      {t:"It ignores violence against civilians", why:"The narrow version is all about violence against civilians. Paris complained that the idea covers too much, not that it leaves this out."},
+      {t:"It requires military intervention", why:"Paris’s criticism was about the concept. The UN’s 2012 understanding also says that human security doesn’t entail the threat or use of force."}
     ]},
     {id:"e4u12-l1-x6", type:"spot", q:"A student essay summarizes the debate. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"The 1994 Human Development Report popularized human security as freedom from fear and freedom from want.", flag:false, why:"Correct: that is the report’s framing."},
+      {t:"The 1994 Human Development Report popularized human security as freedom from fear and freedom from want.", flag:false, why:"The report did frame human security in these two ways."},
       " ",
-      {t:"Critical security studies is a single theory founded by Barry Buzan.", flag:true, why:"Wrong. It is a family of approaches (Copenhagen, Welsh, Paris, feminist, postcolonial). Buzan is linked to the Copenhagen School, and Booth to the Welsh School."},
+      {t:"Critical security studies is a single theory founded by Barry Buzan.", flag:true, why:"Critical security studies is a family of approaches (Copenhagen, Welsh, Paris, feminist, postcolonial). Buzan is linked to the Copenhagen School, and Booth to the Welsh School."},
       " ",
-      {t:"Walt argued that widening security to every harm would cost the field its coherence.", flag:false, why:"Correct summary of “The Renaissance of Security Studies” (1991)."},
+      {t:"Walt argued that widening security to every harm would cost the field its coherence.", flag:false, why:"The sentence sums up “The Renaissance of Security Studies” (1991) well."},
       " ",
-      {t:"The UN General Assembly agreed in 2012 that human security justifies the use of force to protect people.", flag:true, why:"Wrong. Resolution 66/290 says human security does not entail the threat or use of force."},
+      {t:"The UN General Assembly agreed in 2012 that human security justifies the use of force to protect people.", flag:true, why:"Resolution 66/290 says the opposite: human security doesn’t entail the threat or use of force."},
       " ",
-      {t:"Ayoob argued that for many postcolonial states the main threats are internal.", flag:false, why:"Correct: the Third World security predicament."}
+      {t:"Ayoob argued that for many postcolonial states the main threats are internal.", flag:false, why:"Ayoob did argue this, and he called it the Third World security predicament."}
     ]},
     {id:"e4u12-l1-x7", type:"mcq", q:"Hana is writing about India–Pakistan rivalry and asks why China and Afghanistan keep appearing in her sources. Which idea from regional security complex theory helps most?", options:[
-      {t:"Outside powers penetrate complexes, and insulators lie at their edges", ok:true, why:"Right: so neighbors matter without being core members. Buzan and Wæver treat South Asia as a complex centered on India and Pakistan, with outside penetration and Afghanistan as an insulator in their account."},
-      {t:"Regions don’t matter much; only global polarity and the great powers do", why:"That is the error the theory was built to correct."},
-      {t:"All security is a speech act", why:"That is securitization theory, a related but separate idea."},
-      {t:"Every state in Asia belongs to one complex", why:"Buzan and Wæver distinguish South Asia from East Asia."}
+      {t:"Outside powers penetrate complexes, and insulators lie at their edges", ok:true, why:"With this idea, Hana can explain why neighbors matter without being core members. Buzan and Wæver treat South Asia as a complex centered on India and Pakistan. In their account, outside powers penetrate it, and Afghanistan is an insulator."},
+      {t:"Regions don’t matter much; only global polarity and the great powers do", why:"Buzan and Wæver built their theory to correct this very mistake."},
+      {t:"All security is a speech act", why:"You’re thinking of securitization theory, which is a related but separate idea."},
+      {t:"Every state in Asia belongs to one complex", why:"Buzan and Wæver treat South Asia and East Asia as different complexes."}
     ]},
     {id:"e4u12-l1-x8", type:"explain", q:"A government says a long drought is now a “national security issue”. Explain how a traditionalist such as Walt and a supporter of human security would each react, and use one of Baldwin’s questions to show where they differ.", size:"3–4 sentences", hint:"Start with Baldwin’s first question: security for whom?", model:"Walt, a traditionalist, would worry that calling drought a security issue blurs the field, which he defines as the study of military force, and could invite military solutions to a non-military problem. A supporter of human security would welcome the claim, because drought threatens people’s livelihoods, their “freedom from want”. Baldwin’s question “security for whom?” shows the gap: the traditionalist puts the state first, while human security puts people first. Neither answer is settled in advance, which is why scholars call security an essentially contested concept.", points:["Gives Walt’s worry: it blurs the field or invites military solutions", "Gives the human security view: people and their livelihoods are the referent", "Uses a Baldwin question, such as “security for whom?”, to locate the difference", "Explains why security is called an essentially contested concept"]}
    ],
@@ -244,54 +244,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u12-l2-x1", type:"sort", q:"Which stage of the civil war cycle does each research question address?", buckets:["Onset","Duration","Termination","Recurrence"], items:[
-      {t:"Do countries that depend on oil exports see more rebellions break out?", b:0, why:"Whether a war starts: onset."},
-      {t:"Do rebels who control gemstone mines keep fighting longer?", b:1, why:"How long a war lasts; Ross (2004) linked lootable resources to duration."},
-      {t:"Are settlements guaranteed by an outside power more likely to be implemented?", b:2, why:"How wars end: Walter’s question."},
-      {t:"Why did fighting restart five years after a peace agreement?", b:3, why:"A war returning after it ended: recurrence."},
-      {t:"Which kinds of mediation help the parties reach a signed agreement?", b:2, why:"Getting from fighting to a settlement is termination research."}
+      {t:"Do countries that depend on oil exports see more rebellions break out?", b:0, why:"The question asks whether a war starts, and scholars call that onset."},
+      {t:"Do rebels who control gemstone mines keep fighting longer?", b:1, why:"The question asks how long a war lasts. Ross (2004) linked lootable resources to duration."},
+      {t:"Are settlements guaranteed by an outside power more likely to be implemented?", b:2, why:"The question asks how wars end, and Walter asked this too."},
+      {t:"Why did fighting restart five years after a peace agreement?", b:3, why:"Here, a war comes back after it had ended, and scholars call that recurrence."},
+      {t:"Which kinds of mediation help the parties reach a signed agreement?", b:2, why:"Mediation helps the parties to move from fighting to a settlement, so this is research on termination."}
     ]},
     {id:"e4u12-l2-x2", type:"mcq", q:"Collier and Hoeffler read high primary commodity exports as a sign of rebels’ opportunity to loot. What was Fearon’s alternative reading?", options:[
-      {t:"Commodity dependence signals a weak, rent-based state", ok:true, why:"Right: a state that depends on resource rents rather than governing and taxing its people. The same number can stand for rebel opportunity or for state weakness, which is the core of the measurement debate."},
-      {t:"Commodity exports have nothing to do with civil war", why:"Fearon found that oil in particular mattered; he disputed the mechanism, not every link."},
-      {t:"Commodity exports measure ethnic grievance", why:"Neither side read them that way; grievance was measured with other indicators."},
-      {t:"Commodity exports mean rebels are motivated by ideology", why:"The debate was between greed and state weakness, not ideology."}
+      {t:"Commodity dependence signals a weak, rent-based state", ok:true, why:"Fearon meant a state that lives on resource rents rather than governing and taxing its people. The same number can show rebel opportunity or state weakness, and the measurement debate is about this problem."},
+      {t:"Commodity exports have nothing to do with civil war", why:"Fearon found that oil in particular mattered. He disagreed about how the link works, not that there is one."},
+      {t:"Commodity exports measure ethnic grievance", why:"Neither side read the exports this way. Grievance was measured with other indicators."},
+      {t:"Commodity exports mean rebels are motivated by ideology", why:"The debate was about greed and state weakness. Ideology wasn’t part of it."}
     ]},
     {id:"e4u12-l2-x3", type:"match", q:"Match each work to its main argument.", pairs:[
-      ["Kaldor, *New and Old Wars* (1999)","Post-Cold War wars are fought over identity and against civilians. They are financed by a globalized war economy","The “new wars” argument."],
-      ["Kalyvas, “‘New’ and ‘Old’ Civil Wars” (2001)","Most supposedly new features existed in older civil wars too","The main critique of the argument."],
-      ["Kalyvas, *The Logic of Violence in Civil War* (2006)","Armed groups use selective violence to control territory and deter defection","His theory of violence against civilians."],
-      ["Stedman, “Spoiler Problems” (1997)","Peace processes are threatened by limited, greedy and total spoilers","His typology of spoilers."],
-      ["Toft, *Securing the Peace* (2010)","Wars ended by victory, especially rebel victory, recur less often than wars ended by negotiation","A challenge to the preference for settlements."]
+      ["Kaldor, *New and Old Wars* (1999)","Post-Cold War wars are fought over identity and against civilians. They are financed by a globalized war economy","This is Kaldor’s well-known “new wars” argument."],
+      ["Kalyvas, “‘New’ and ‘Old’ Civil Wars” (2001)","Most supposedly new features existed in older civil wars too","Kalyvas wrote the main critique of the “new wars” argument."],
+      ["Kalyvas, *The Logic of Violence in Civil War* (2006)","Armed groups use selective violence to control territory and deter defection","In this book, Kalyvas presents his theory of violence against civilians."],
+      ["Stedman, “Spoiler Problems” (1997)","Peace processes are threatened by limited, greedy and total spoilers","In this article, Stedman sorted spoilers into these three types."],
+      ["Toft, *Securing the Peace* (2010)","Wars ended by victory, especially rebel victory, recur less often than wars ended by negotiation","Toft challenged the common view that a negotiated settlement is the best way to end a war."]
     ]},
     {id:"e4u12-l2-x4", type:"order", q:"Put the steps of the rebels’ commitment problem in order.", items:[
-      {t:"A peace deal asks the rebels to disarm.", why:"The starting point: disarmament is usually part of a civil war settlement."},
-      {t:"Once disarmed, the rebels could not punish the government for breaking the deal.", why:"Disarming removes their only guarantee."},
-      {t:"So the rebels doubt the government’s promises today.", why:"They foresee the future weakness and discount promises now."},
-      {t:"They refuse to sign, or sign and hide weapons.", why:"The rational response to an unsolved commitment problem."},
-      {t:"A third-party guarantee and power-sharing can break the deadlock.", why:"Walter’s and Hartzell and Hoddie’s remedies."}
+      {t:"A peace deal asks the rebels to disarm.", why:"The problem starts here, because civil war settlements usually ask the rebels to disarm."},
+      {t:"Once disarmed, the rebels could not punish the government for breaking the deal.", why:"Weapons are the only guarantee that the rebels have, and they lose it when they disarm."},
+      {t:"So the rebels doubt the government’s promises today.", why:"The rebels can see that they’ll be weak later, so they don’t trust promises made now."},
+      {t:"They refuse to sign, or sign and hide weapons.", why:"As long as nobody solves the commitment problem, it’s rational for them to act this way."},
+      {t:"A third-party guarantee and power-sharing can break the deadlock.", why:"Walter suggested third-party guarantees, and Hartzell and Hoddie suggested power-sharing."}
     ]},
     {id:"e4u12-l2-x5", type:"mcq", q:"After a peace agreement, an armed faction that profits from smuggling sets off bombs to derail elections. Its demands rise when the peace looks weak and shrink when fighting becomes costly. In Stedman’s terms it is closest to:", options:[
-      {t:"A greedy spoiler, whose demands grow or shrink with costs and opportunities", ok:true, why:"Yes. Greedy spoilers can be managed with a mix of inducements and costs, unlike total spoilers."},
-      {t:"A total spoiler, who rejects any deal and seeks total power", why:"This faction’s demands shrink when costs rise, so it would accept some deal; it is not total."},
-      {t:"A limited spoiler, with narrow demands such as recognition", why:"Its demands are not fixed and narrow; they expand and contract with costs and opportunities, which is Stedman’s greedy spoiler."},
-      {t:"Not a spoiler, because it signed nothing", why:"Spoilers can be inside or outside a process; using violence to undermine peace is the defining feature."}
+      {t:"A greedy spoiler, whose demands grow or shrink with costs and opportunities", ok:true, why:"You can manage greedy spoilers with a mix of inducements and costs. With total spoilers, this doesn’t work."},
+      {t:"A total spoiler, who rejects any deal and seeks total power", why:"This faction asks for less when costs rise, so it would accept some deal. A total spoiler wouldn’t."},
+      {t:"A limited spoiler, with narrow demands such as recognition", why:"A limited spoiler has fixed, narrow demands. This faction’s demands grow and shrink with costs and opportunities, which makes it Stedman’s greedy spoiler."},
+      {t:"Not a spoiler, because it signed nothing", why:"Spoilers can be inside or outside a peace process. What makes them spoilers is that they use violence to undermine peace."}
     ]},
     {id:"e4u12-l2-x6", type:"mcq", q:"Tomás wants to study whether violence clustered near mines in one province over five years. Which dataset fits best?", options:[
-      {t:"An event dataset such as UCDP GED or ACLED", ok:true, why:"Right. GED is the UCDP Georeferenced Event Dataset. He needs individual events with places and dates, not country-year totals."},
-      {t:"The UCDP/PRIO Armed Conflict Dataset, from 1946", why:"It records conflict-years for whole countries, too coarse to show clustering within a province."},
-      {t:"Ethnic Power Relations", why:"EPR records groups’ access to power, not where violence happened."},
-      {t:"The UCDP Peace Agreement Dataset", why:"That records agreements, not violent events."}
+      {t:"An event dataset such as UCDP GED or ACLED", ok:true, why:"Tomás needs single events with places and dates, not totals for a country and year. GED stands for the UCDP’s Georeferenced Event Dataset."},
+      {t:"The UCDP/PRIO Armed Conflict Dataset, from 1946", why:"This dataset counts conflict-years for whole countries, so it can’t show clusters within one province."},
+      {t:"Ethnic Power Relations", why:"EPR records which groups have access to power. It doesn’t show where violence happened."},
+      {t:"The UCDP Peace Agreement Dataset", why:"This dataset records agreements, but Tomás needs violent events."}
     ]},
     {id:"e4u12-l2-x7", type:"spot", q:"A policy note on Nepal’s peace process. Tap each claim that **is not supported** by the lesson’s account.", ask:"is not supported", parts:[
-      {t:"The war ended with the Comprehensive Peace Agreement of November 2006.", flag:false, why:"Correct date and agreement."},
+      {t:"The war ended with the Comprehensive Peace Agreement of November 2006.", flag:false, why:"The lesson gives the same date and the same agreement."},
       " ",
-      {t:"UN monitoring of weapons and armies helped both sides trust that the other would not rearm.", flag:false, why:"A fair reading of the commitment problem and UNMIN’s role."},
+      {t:"UN monitoring of weapons and armies helped both sides trust that the other would not rearm.", flag:false, why:"This is a fair way to describe the commitment problem and what UNMIN did about it."},
       " ",
-      {t:"The Maoists won the war militarily, which is why the peace held.", flag:true, why:"Not supported. The war ended in a negotiated agreement after a mass movement, not a military victory."},
+      {t:"The Maoists won the war militarily, which is why the peace held.", flag:true, why:"The war ended with a negotiated agreement after a mass movement. The Maoists didn’t win a military victory."},
       " ",
-      {t:"Every scholar agrees that Nepal’s transitional justice was a complete success.", flag:true, why:"Not supported. Analysts debate the lessons; slow transitional justice is one of the criticisms."},
+      {t:"Every scholar agrees that Nepal’s transitional justice was a complete success.", flag:true, why:"Analysts still debate the lessons from Nepal, and one of the criticisms is that transitional justice was slow."},
       " ",
-      {t:"The Maoists entered politics through elections to a Constituent Assembly.", flag:false, why:"Correct: they became the largest party in 2008."}
+      {t:"The Maoists entered politics through elections to a Constituent Assembly.", flag:false, why:"The Maoists did this, and they became the largest party in 2008."}
     ]},
     {id:"e4u12-l2-x8", type:"explain", q:"Explain why a civil war is usually harder to end with a deal than a war between states, using Walter’s idea of the commitment problem. Then say how a peace process can try to solve it, with Nepal as your example.", size:"3–5 sentences", prompt:"In a war between states each army can go home, but in a civil war…", hint:"Think about what happens to the rebels’ power once they hand in their weapons.", model:"In a war between states each army can go home, but in a civil war both sides must live in one country afterwards, and the rebels usually have to disarm. Once disarmed, they cannot punish a government that breaks the deal, so they doubt its promises today and refuse to sign, or keep weapons hidden. Walter found that deals were far more likely to be carried out when an outside power guaranteed them, and power-sharing gives rebels a stake. In Nepal, Maoist fighters went into cantonments with their weapons stored under UN monitoring, and the Maoists entered an elected Constituent Assembly.", points:["Says both sides must live together and the rebels must usually disarm", "Explains why disarmed rebels cannot trust the government’s promise", "Names an outside guarantee as one fix", "Names power-sharing or a political stake as another fix", "Uses Nepal’s cantonments, UN monitoring or the Constituent Assembly as the example"]}
    ],
@@ -389,52 +389,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u12-l3-x1", type:"sort", q:"Which generation of peace operation does each mission description fit best?", buckets:["Traditional","Multidimensional","Robust and protection","Transitional administration"], items:[
-      {t:"Unarmed observers report violations along a ceasefire line agreed by two states.", b:0, why:"Observing a ceasefire with the parties’ consent is traditional peacekeeping."},
-      {t:"A mission helps run elections, train police and resettle refugees after a peace deal.", b:1, why:"Civilian tasks added to the military ones: multidimensional."},
-      {t:"A mission is authorized to use force to stop armed groups attacking camps for displaced people.", b:2, why:"Force to protect civilians and the mandate: robust peacekeeping."},
-      {t:"The UN holds executive and legislative authority over a territory until the territory can govern itself.", b:3, why:"The UN itself governs: transitional administration, as in Kosovo and East Timor."},
-      {t:"A brigade inside a mission is mandated to carry out offensive operations against named armed groups.", b:2, why:"MONUSCO’s Force Intervention Brigade (2013) is the robust end of the spectrum."}
+      {t:"Unarmed observers report violations along a ceasefire line agreed by two states.", b:0, why:"In traditional peacekeeping, observers watch a ceasefire, and the parties have agreed to it."},
+      {t:"A mission helps run elections, train police and resettle refugees after a peace deal.", b:1, why:"The mission adds civilian tasks to the military ones, so it’s multidimensional."},
+      {t:"A mission is authorized to use force to stop armed groups attacking camps for displaced people.", b:2, why:"The mission may use force to protect civilians and its mandate, so this is robust peacekeeping."},
+      {t:"The UN holds executive and legislative authority over a territory until the territory can govern itself.", b:3, why:"The UN itself governs the territory, as it did in Kosovo and East Timor."},
+      {t:"A brigade inside a mission is mandated to carry out offensive operations against named armed groups.", b:2, why:"MONUSCO’s Force Intervention Brigade (2013) had a mandate like this, and it’s at the robust end of the spectrum."}
     ]},
     {id:"e4u12-l3-x2", type:"mcq", q:"A student compares places with and without peacekeepers and finds that war resumed **more** often where peacekeepers were present. Why might that **not** show that peacekeeping fails?", options:[
-      {t:"Peacekeepers tend to be sent to harder cases", ok:true, why:"Right: so the comparison mixes the effect of peacekeeping with the difficulty of the case. This is Fortna’s selection problem; once she accounted for it, peacekeeping was associated with longer-lasting peace."},
-      {t:"Peacekeepers always arrive after the war has already ended", why:"Timing varies; the problem is non-random selection, not timing."},
-      {t:"Data on war recurrence don’t exist", why:"They do (for example from UCDP). The issue is how to compare fairly."},
-      {t:"Peacekeeping can only be studied qualitatively", why:"Statistical studies of many cases exist; they just have to deal with selection."}
+      {t:"Peacekeepers tend to be sent to harder cases", ok:true, why:"If so, the comparison mixes two things: what peacekeepers achieve and how hard the case is. Fortna called attention to this selection problem. Once she accounted for it, peacekeeping was associated with longer-lasting peace."},
+      {t:"Peacekeepers always arrive after the war has already ended", why:"Peacekeepers arrive at different times. The problem is that the cases aren’t chosen at random."},
+      {t:"Data on war recurrence don’t exist", why:"Such data do exist, for example from the UCDP. The difficulty is to compare the cases fairly."},
+      {t:"Peacekeeping can only be studied qualitatively", why:"There are statistical studies of many cases. They just have to deal with selection."}
     ]},
-    {id:"e4u12-l3-x3", type:"number", q:"In a **practice** dataset of 40 ceasefires, 24 had peacekeepers and 16 did not. Peace lasted five years in 15 of the cases with peacekeepers and 6 of the cases without. By how many **percentage points** was the five-year survival rate higher with peacekeepers?", answer:25, tol:0.5, unit:"percentage points", why:"With peacekeepers: 15 ÷ 24 = 62.5%. Without: 6 ÷ 16 = 37.5%. Difference: 62.5 − 37.5 = 25 percentage points. (Before reading this as an effect, ask how the cases were selected.)", wrongs:[
-      {v:9, tol:0, why:"That subtracts the raw counts (15 − 6). Different group sizes mean you must compare rates."},
-      {v:52.5, tol:0.5, why:"That is the share of all 40 cases that survived (21 ÷ 40), not the difference between the groups."},
-      {v:66.7, tol:0.5, why:"That is the relative difference ((62.5 − 37.5) ÷ 37.5), a percentage increase, not percentage points."}
+    {id:"e4u12-l3-x3", type:"number", q:"In a **practice** dataset of 40 ceasefires, 24 had peacekeepers and 16 did not. Peace lasted five years in 15 of the cases with peacekeepers and 6 of the cases without. By how many **percentage points** was the five-year survival rate higher with peacekeepers?", answer:25, tol:0.5, unit:"percentage points", why:"With peacekeepers, peace lasted in 15 ÷ 24 = 62.5% of cases, and without them in 6 ÷ 16 = 37.5%. The difference is 62.5 − 37.5 = 25 percentage points. (Before you read this as an effect, ask how the cases were selected.)", wrongs:[
+      {v:9, tol:0, why:"You subtracted the raw counts (15 − 6). The two groups have different sizes, so you need to compare rates."},
+      {v:52.5, tol:0.5, why:"You calculated the share of all 40 cases in which peace lasted (21 ÷ 40). The question asks for the difference between the groups."},
+      {v:66.7, tol:0.5, why:"You calculated the relative difference: (62.5 − 37.5) ÷ 37.5. That gives you a percentage increase, not percentage points."}
     ], hint2:"Work out each group’s survival rate first, then subtract."},
     {id:"e4u12-l3-x4", type:"match", q:"Match each scholar to the argument.", pairs:[
-      ["Roland Paris","Build institutions before rushing elections and markets","*At War’s End* (2004): Institutionalization Before Liberalization."],
-      ["Roger Mac Ginty","What emerges after intervention is a mix of international and local practices","Hybrid peace (2010) and *Everyday Peace* (2021)."],
-      ["Séverine Autesserre","Interveners’ everyday habits and neglect of local conflicts undermine peace","*The Trouble with the Congo* (2010) and *Peaceland* (2014)."],
-      ["Lise Morjé Howard","Missions influence parties through persuasion, inducement and limited coercion","*Power in Peacekeeping* (2019)."],
-      ["Virginia Page Fortna","Peace lasts longer with peacekeepers, once selection into harder cases is accounted for","*Does Peacekeeping Work?* (2008)."]
+      ["Roland Paris","Build institutions before rushing elections and markets","Paris called this Institutionalization Before Liberalization in *At War’s End* (2004)."],
+      ["Roger Mac Ginty","What emerges after intervention is a mix of international and local practices","Mac Ginty wrote about hybrid peace in 2010, and later published *Everyday Peace* (2021)."],
+      ["Séverine Autesserre","Interveners’ everyday habits and neglect of local conflicts undermine peace","Autesserre makes this argument in *The Trouble with the Congo* (2010) and *Peaceland* (2014)."],
+      ["Lise Morjé Howard","Missions influence parties through persuasion, inducement and limited coercion","Howard describes these three kinds of influence in *Power in Peacekeeping* (2019)."],
+      ["Virginia Page Fortna","Peace lasts longer with peacekeepers, once selection into harder cases is accounted for","Fortna reports this finding in *Does Peacekeeping Work?* (2008)."]
     ]},
     {id:"e4u12-l3-x5", type:"mcq", q:"Which statement best represents Paris’s reply to critics of the liberal peace (2010)?", options:[
-      {t:"Critics attack a caricature; liberal peacebuilding should be done better", ok:true, why:"Yes. He argued that critics often attack a caricature and offer no clear alternative. “Saving Liberal Peacebuilding” defended reform, not abandonment."},
-      {t:"The liberal peace has failed and should be replaced by local customary rule", why:"That is closer to some critics’ position, which Paris rejected."},
-      {t:"Elections should always be held as soon as the fighting stops", why:"His 2004 book argued the opposite: institutions before rapid liberalization."},
-      {t:"Peacebuilding should be left to the great powers acting alone", why:"Nothing in his argument says this."}
+      {t:"Critics attack a caricature; liberal peacebuilding should be done better", ok:true, why:"Paris argued that critics often attack a caricature and offer no clear alternative. In “Saving Liberal Peacebuilding”, he wanted to reform it, not to give it up."},
+      {t:"The liberal peace has failed and should be replaced by local customary rule", why:"Some critics come close to this view, but Paris rejected it."},
+      {t:"Elections should always be held as soon as the fighting stops", why:"In his 2004 book, Paris argued the opposite: build institutions before you liberalize quickly."},
+      {t:"Peacebuilding should be left to the great powers acting alone", why:"Paris’s argument doesn’t say anything like this."}
     ]},
     {id:"e4u12-l3-x6", type:"spot", q:"A briefing on Women, Peace and Security. Tap each claim that **is inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"Resolution 1325 was adopted in October 2000.", flag:false, why:"Correct: October 31, 2000."},
+      {t:"Resolution 1325 was adopted in October 2000.", flag:false, why:"The resolution was adopted on October 31, 2000."},
       " ",
-      {t:"The agenda rests on a single resolution that has never been updated.", flag:true, why:"Inaccurate. There are ten WPS resolutions, from 1325 (2000) to 2493 (2019)."},
+      {t:"The agenda rests on a single resolution that has never been updated.", flag:true, why:"There are ten WPS resolutions, from 1325 (2000) to 2493 (2019)."},
       " ",
-      {t:"Its four pillars are participation, protection, prevention, and relief and recovery.", flag:false, why:"Correct."},
+      {t:"Its four pillars are participation, protection, prevention, and relief and recovery.", flag:false, why:"These are the four pillars of the agenda."},
       " ",
-      {t:"Research proves that women are naturally more peaceful than men.", flag:true, why:"Inaccurate, and a view feminist critics reject as essentialist. Research links women’s **participation**, especially with ties to civil society, to more durable agreements; it does not make claims about nature."},
+      {t:"Research proves that women are naturally more peaceful than men.", flag:true, why:"Research links women’s **participation**, especially with ties to civil society, to more durable agreements. It doesn’t say anything about women’s nature, and feminist critics reject this view as essentialist."},
       " ",
-      {t:"More than 100 countries have adopted national action plans.", flag:false, why:"Correct as of 2025."}
+      {t:"More than 100 countries have adopted national action plans.", flag:false, why:"This was correct as of 2025."}
     ]},
     {id:"e4u12-l3-x7", type:"mcq", q:"A seminar paper praises “local ownership” of a peace process. Which point would a critic of the local turn most likely raise?", options:[
-      {t:"“The local” also has its own elites and exclusions", ok:true, why:"Right. Local ownership can also let outsiders shed responsibility and cost. These are the two main warnings against romanticizing the local."},
-      {t:"Local actors never matter to peace", why:"No one in this debate argues that; the dispute is about how they matter."},
-      {t:"Only quantitative studies can show whether local peace works", why:"The local turn relies heavily on ethnography and fieldwork."},
-      {t:"Local peace makes international law and outside donors irrelevant", why:"That is not part of the critique."}
+      {t:"“The local” also has its own elites and exclusions", ok:true, why:"Outsiders can also use local ownership to give up responsibility and save costs. These are the two main warnings against romanticizing the local."},
+      {t:"Local actors never matter to peace", why:"Everyone in this debate agrees that local actors matter. They disagree about how."},
+      {t:"Only quantitative studies can show whether local peace works", why:"The local turn relies heavily on ethnography and fieldwork, so quantitative studies aren’t the only way to learn about local peace."},
+      {t:"Local peace makes international law and outside donors irrelevant", why:"The critics of the local turn don’t make this claim."}
     ]},
     {id:"e4u12-l3-x8", type:"explain", q:"A friend says: “War came back just as often where the UN sent peacekeepers as where it didn’t, so peacekeeping is useless.” Explain what is wrong with this reasoning, and what careful studies have found.", size:"3–5 sentences", hint:"Ask how the UN chooses where to send missions.", model:"The comparison ignores selection: peacekeepers are not sent at random. Fortna showed that the UN tends to go to harder cases, such as long, deadly wars with no clear winner, which relapse more often anyway. So equal relapse rates can hide a real effect. When you compare like with like, for example hard cases with hard cases, peace lasts longer where peacekeepers are present. A 2021 review by Walter, Howard and Fortna found that, on average, peacekeeping reduces violence. But averages hide failures, and the evidence is stronger for keeping a peace than for building a state.", points:["Names the selection problem: missions are not sent at random", "Says the UN tends to go to harder cases", "Explains comparing like with like, for example grouping wars by difficulty", "States that careful studies find peacekeeping, on average, reduces violence", "Adds a limit, such as failures hidden by averages or weaker evidence on state-building"]}
    ],
@@ -552,55 +552,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u12-l4-x1", type:"sort", q:"Which NPT pillar does each issue mainly concern?", buckets:["Non-proliferation","Disarmament","Peaceful uses"], items:[
-      {t:"IAEA inspectors verify that a reactor’s fuel is not diverted to weapons.", b:0, why:"Safeguards serve non-proliferation (Article III)."},
-      {t:"Non-nuclear states complain that the five nuclear-weapon states are not reducing their arsenals.", b:1, why:"Article VI: the disarmament side of the bargain."},
-      {t:"A developing country seeks help to build its first nuclear power plant.", b:2, why:"Article IV: the right to peaceful nuclear energy."},
-      {t:"States debate how to respond to a party that announces its withdrawal.", b:0, why:"Withdrawal to build weapons is the central non-proliferation fear (Article X sets the rules)."},
-      {t:"A conference calls for a test ban and cuts in deployed warheads.", b:1, why:"Steps toward disarmament."}
+      {t:"IAEA inspectors verify that a reactor’s fuel is not diverted to weapons.", b:0, why:"IAEA safeguards are there to stop the spread of nuclear weapons (Article III)."},
+      {t:"Non-nuclear states complain that the five nuclear-weapon states are not reducing their arsenals.", b:1, why:"In Article VI, the nuclear-weapon states promised to work toward disarmament in return."},
+      {t:"A developing country seeks help to build its first nuclear power plant.", b:2, why:"Article IV gives states the right to peaceful nuclear energy."},
+      {t:"States debate how to respond to a party that announces its withdrawal.", b:0, why:"The great fear about non-proliferation is that a state leaves the treaty to build weapons. Article X sets the rules for withdrawal."},
+      {t:"A conference calls for a test ban and cuts in deployed warheads.", b:1, why:"A test ban and fewer warheads would both be steps toward disarmament."}
     ]},
     {id:"e4u12-l4-x2", type:"order", q:"Put these NPT milestones in chronological order.", items:[
-      {t:"The treaty opens for signature.", why:"1968."},
-      {t:"The treaty enters into force.", why:"1970."},
-      {t:"The parties extend the treaty indefinitely.", why:"1995."},
-      {t:"A review conference agrees an action plan of 64 actions.", why:"2010."},
-      {t:"A review conference fails over language on the Zaporizhzhia plant.", why:"2022."},
-      {t:"A review conference presided over by Vietnam ends without a final document.", why:"May 2026."}
+      {t:"The treaty opens for signature.", why:"States could sign the treaty from 1968."},
+      {t:"The treaty enters into force.", why:"The treaty has been in force since 1970."},
+      {t:"The parties extend the treaty indefinitely.", why:"The parties decided this in 1995."},
+      {t:"A review conference agrees an action plan of 64 actions.", why:"This conference took place in 2010."},
+      {t:"A review conference fails over language on the Zaporizhzhia plant.", why:"This conference took place in 2022."},
+      {t:"A review conference presided over by Vietnam ends without a final document.", why:"This conference ended in May 2026."}
     ]},
     {id:"e4u12-l4-x3", type:"match", q:"Match each deterrence concept to its meaning.", pairs:[
-      ["Extended deterrence","A nuclear power threatens retaliation on behalf of its allies","The “nuclear umbrella”."],
-      ["Stability–instability paradox","Nuclear stability can make lower-level conflict more likely","Snyder (1965); often applied to South Asia."],
-      ["Nuclear taboo","A norm against use helps explain non-use since 1945","Tannenwald (1999, 2007)."],
-      ["Nuclear revolution","Mutual vulnerability makes great-power victory meaningless","Jervis (1989)."],
-      ["Assurance","Convincing allies that a protector’s promise is credible","The other half of extended deterrence."]
+      ["Extended deterrence","A nuclear power threatens retaliation on behalf of its allies","People often call this the “nuclear umbrella”."],
+      ["Stability–instability paradox","Nuclear stability can make lower-level conflict more likely","Snyder described the paradox in 1965, and scholars often apply it to South Asia."],
+      ["Nuclear taboo","A norm against use helps explain non-use since 1945","Tannenwald developed this idea in works from 1999 and 2007."],
+      ["Nuclear revolution","Mutual vulnerability makes great-power victory meaningless","Jervis made this argument in 1989."],
+      ["Assurance","Convincing allies that a protector’s promise is credible","Extended deterrence needs this, too: the enemy has to believe the threat, and the allies have to believe the promise."]
     ]},
     {id:"e4u12-l4-x4", type:"mcq", q:"Which statement about the TPNW is accurate as of December 2026?", options:[
-      {t:"It has been in force since 2021, but no nuclear-armed state has joined it", ok:true, why:"Right. It entered into force on January 22, 2021; all nine nuclear-armed states and most of their allies remain outside."},
-      {t:"It replaced the NPT in 2021", why:"The NPT remains in force; TPNW supporters say the two are complementary, opponents say the ban may weaken the NPT."},
-      {t:"Japan joined it in 2024 after Nihon Hidankyo won the Nobel Prize", why:"Japan has not joined; its government cites reliance on US extended deterrence."},
-      {t:"It was adopted unanimously by the UN General Assembly", why:"It was adopted at a UN negotiating conference by 122 votes in 2017; many states did not take part."}
+      {t:"It has been in force since 2021, but no nuclear-armed state has joined it", ok:true, why:"The treaty entered into force on January 22, 2021. All nine nuclear-armed states and most of their allies remain outside."},
+      {t:"It replaced the NPT in 2021", why:"The NPT is still in force. Supporters of the TPNW say that the two treaties are complementary, and opponents say that the ban may weaken the NPT."},
+      {t:"Japan joined it in 2024 after Nihon Hidankyo won the Nobel Prize", why:"Japan hasn’t joined the treaty. Its government says that it relies on US extended deterrence."},
+      {t:"It was adopted unanimously by the UN General Assembly", why:"A UN negotiating conference adopted the treaty in 2017 by 122 votes, and many states didn’t take part."}
     ]},
     {id:"e4u12-l4-x5", type:"spot", q:"A practice news summary of the autonomous weapons talks. Tap each claim that **is inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"In September 2026 the CCW’s expert group adopted a report by consensus.", flag:false, why:"Correct: on September 5, 2026."},
+      {t:"In September 2026 the CCW’s expert group adopted a report by consensus.", flag:false, why:"The group did this on September 5, 2026."},
       " ",
-      {t:"The report is a binding treaty that bans all autonomous weapons.", flag:true, why:"Inaccurate. It sets out elements of a possible instrument “without prejudging its nature”, with a two-tier approach of prohibitions and regulations."},
+      {t:"The report is a binding treaty that bans all autonomous weapons.", flag:true, why:"The report sets out elements of a possible instrument “without prejudging its nature”. It has a two-tier approach of prohibitions and regulations."},
       " ",
-      {t:"It went to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"Correct: November 16–20, 2026."},
+      {t:"It went to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"The Review Conference met on November 16–20, 2026."},
       " ",
-      {t:"The report adopts the phrase “meaningful human control”.", flag:true, why:"Inaccurate. It uses “context-appropriate human judgment and control” instead."},
+      {t:"The report adopts the phrase “meaningful human control”.", flag:true, why:"The report speaks of “context-appropriate human judgment and control” instead."},
       " ",
-      {t:"States differ on whether a binding instrument is needed.", flag:false, why:"Correct, and a fair neutral summary."}
+      {t:"States differ on whether a binding instrument is needed.", flag:false, why:"The sentence is accurate, and it sums up the disagreement in a neutral way."}
     ]},
     {id:"e4u12-l4-x6", type:"mcq", q:"Several states left the Mine Ban Convention in 2025–26. Which description is the most accurate and neutral?", options:[
-      {t:"Five states withdrew, citing a threat from Russia; ban supporters objected", ok:true, why:"Right: Estonia, Latvia, Lithuania, Finland and Poland cited the threat from Russia. It names who acted, attributes their reasons and notes the criticism, without taking a side."},
-      {t:"The treaty collapsed and no longer exists", why:"Inaccurate. About 160 states remain parties."},
-      {t:"These states were forced out by the other parties after breaking the treaty", why:"Inaccurate. Withdrawal was their own decision, under the treaty’s six-month rule."},
-      {t:"The withdrawals prove that humanitarian disarmament has failed", why:"An opinion presented as fact. A neutral summary attributes views instead."}
+      {t:"Five states withdrew, citing a threat from Russia; ban supporters objected", ok:true, why:"Estonia, Latvia, Lithuania, Finland and Poland withdrew. The description says who acted, attributes their reasons to them and mentions the criticism, without taking a side."},
+      {t:"The treaty collapsed and no longer exists", why:"About 160 states are still parties to the treaty."},
+      {t:"These states were forced out by the other parties after breaking the treaty", why:"The states decided to withdraw themselves, under the treaty’s six-month rule."},
+      {t:"The withdrawals prove that humanitarian disarmament has failed", why:"This sentence presents an opinion as fact. In a neutral summary, you’d say whose view it is."}
     ]},
     {id:"e4u12-l4-x7", type:"mcq", q:"According to the RAND study *How Terrorist Groups End* (2008), how did most of the groups it studied end?", options:[
-      {t:"Mostly through politics or policing", ok:true, why:"Right: by joining the political process, or through policing and intelligence. Military force ended relatively few, a finding that challenged the “war on terror” framing."},
-      {t:"Mostly by military defeat by armed forces", why:"That was the least common path among the main ones identified."},
-      {t:"Mostly by winning their goals", why:"Few groups achieved victory."},
-      {t:"They never end", why:"The study shows that groups end in several ways."}
+      {t:"Mostly through politics or policing", ok:true, why:"Most groups ended because they joined the political process, or because of policing and intelligence. Military force ended relatively few, and this finding challenged the “war on terror” framing."},
+      {t:"Mostly by military defeat by armed forces", why:"Of the main ways that the study identified, military defeat was the least common."},
+      {t:"Mostly by winning their goals", why:"The study found that few groups achieved victory."},
+      {t:"They never end", why:"The study shows that groups do end, in several ways."}
     ]},
     {id:"e4u12-l4-x8", type:"explain", q:"Explain the bargain behind the NPT, and how the TPNW differs from it. Then explain why Japan’s government, which says it shares the goal of a world without nuclear weapons, has not joined the TPNW.", size:"3–5 sentences", hint:"The NPT has three pillars. Which one did the ban treaty’s supporters feel was moving too slowly?", model:"The NPT is a bargain: non-nuclear-weapon states promise not to acquire nuclear weapons and accept IAEA inspections; in return, the parties, above all the five nuclear-weapon states, commit to negotiate in good faith on disarmament (Article VI), and all parties keep the right to peaceful nuclear energy. So it limits the spread of the weapons but does not ban them. The TPNW, in force since 2021, bans developing, possessing, using or threatening to use them, for its parties. Japan’s government says that joining is not realistic while it relies on US extended deterrence, the “nuclear umbrella”.", points:["Explains the NPT bargain: no new weapons and inspections, in return for disarmament talks and peaceful uses", "Says the NPT limits spread but does not ban nuclear weapons", "Says the TPNW bans them outright for its parties", "Attributes Japan’s reason to its government: reliance on US extended deterrence"]}
    ],
@@ -712,56 +712,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u12-l5-x1", type:"sort", q:"Which layer of the architecture does each arrangement belong to?", buckets:["Bilateral alliance","Minilateral","ASEAN-centered forum"], items:[
-      {t:"The US–Philippines Mutual Defense Treaty (1951)", b:0, why:"A treaty between two states: a spoke of the hub-and-spoke system."},
-      {t:"AUKUS", b:1, why:"Three states cooperating on submarines and technology: a minilateral."},
-      {t:"The ASEAN Regional Forum", b:2, why:"An inclusive forum of 27 participants convened by ASEAN."},
-      {t:"The Quad", b:1, why:"Four states, no treaty commitment: a minilateral grouping."},
-      {t:"ADMM-Plus", b:2, why:"ASEAN defense ministers with eight partners."},
-      {t:"The 1961 treaty of friendship between China and North Korea", b:0, why:"A bilateral treaty outside the US system."}
+      {t:"The US–Philippines Mutual Defense Treaty (1951)", b:0, why:"Two states signed this treaty, and it’s one of the spokes in the hub-and-spoke system."},
+      {t:"AUKUS", b:1, why:"In AUKUS, three states cooperate on submarines and technology, so it’s a minilateral."},
+      {t:"The ASEAN Regional Forum", b:2, why:"ASEAN convenes this inclusive forum, which has 27 participants."},
+      {t:"The Quad", b:1, why:"The Quad has four members and no treaty commitment, so it’s a minilateral."},
+      {t:"ADMM-Plus", b:2, why:"In this forum, the defense ministers of ASEAN meet with those of eight partners."},
+      {t:"The 1961 treaty of friendship between China and North Korea", b:0, why:"The treaty is between two states, although it’s outside the US system."}
     ]},
     {id:"e4u12-l5-x2", type:"match", q:"Match each explanation of the hub-and-spoke system to its author.", pairs:[
-      ["US policymakers saw Asian partners as outside their own community, so no NATO-style alliance formed","Hemmer & Katzenstein (2002)","An identity explanation."],
-      ["Separate treaties let Washington restrain allies from dragging it into wars","Victor Cha","The “powerplay” argument."],
-      ["ASEAN-led forums produce process rather than progress","Jones & Smith (2007)","A skeptical view of ASEAN forums."],
-      ["Participation in multilateral forums socialized Chinese officials","Alastair Iain Johnston (2008)","*Social States*."]
+      ["US policymakers saw Asian partners as outside their own community, so no NATO-style alliance formed","Hemmer & Katzenstein (2002)","This explanation is about identity, or who US policymakers saw as part of their own group."],
+      ["Separate treaties let Washington restrain allies from dragging it into wars","Victor Cha","Cha calls this the “powerplay” argument."],
+      ["ASEAN-led forums produce process rather than progress","Jones & Smith (2007)","Jones and Smith are skeptical of what ASEAN forums achieve."],
+      ["Participation in multilateral forums socialized Chinese officials","Alastair Iain Johnston (2008)","Johnston makes this argument in his book *Social States*."]
     ]},
     {id:"e4u12-l5-x3", type:"mcq", q:"Which sentence describes AUKUS most accurately and neutrally?", options:[
-      {t:"AUKUS aims to give Australia nuclear-powered submarines. Its members praise it and China’s government criticizes it", ok:true, why:"Right. It is accurate (nuclear-powered, not nuclear-armed), and both positions are attributed. Members say AUKUS supports regional stability. China’s government calls it a proliferation risk."},
-      {t:"AUKUS gives Australia nuclear weapons", why:"Inaccurate. The submarines are to be nuclear-powered, not nuclear-armed."},
-      {t:"AUKUS is a dangerous alliance that threatens Asia", why:"An opinion stated as fact, not attributed to anyone."},
-      {t:"AUKUS is a formal military alliance whose three members are bound by treaty to defend each other if any one is attacked", why:"It is a technology and capability partnership, not a mutual defense treaty."}
+      {t:"AUKUS aims to give Australia nuclear-powered submarines. Its members praise it and China’s government criticizes it", ok:true, why:"The sentence is accurate, because the submarines are nuclear-powered, not nuclear-armed. It also says whose view is whose: members say that AUKUS supports regional stability, and China’s government calls it a proliferation risk."},
+      {t:"AUKUS gives Australia nuclear weapons", why:"The submarines are to be nuclear-powered, not nuclear-armed."},
+      {t:"AUKUS is a dangerous alliance that threatens Asia", why:"This sentence states an opinion as fact and doesn’t say whose view it is."},
+      {t:"AUKUS is a formal military alliance whose three members are bound by treaty to defend each other if any one is attacked", why:"AUKUS is a partnership for technology and capabilities. It isn’t a mutual defense treaty."}
     ]},
     {id:"e4u12-l5-x4", type:"spot", q:"A draft paragraph on the Korean Peninsula. Tap each sentence that **breaks the neutrality rules** or **is inaccurate**.", ask:"breaks neutrality or is inaccurate", parts:[
-      {t:"The Korean War ended in an armistice in July 1953, and no peace treaty has been signed.", flag:false, why:"Accurate and neutral."},
+      {t:"The Korean War ended in an armistice in July 1953, and no peace treaty has been signed.", flag:false, why:"The sentence is accurate, and it doesn’t take a side."},
       " ",
-      {t:"South Korea signed the armistice along with the UN Command.", flag:true, why:"Inaccurate. South Korea did not sign; the signatories were the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers."},
+      {t:"South Korea signed the armistice along with the UN Command.", flag:true, why:"South Korea didn’t sign the armistice. The commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers did."},
       " ",
-      {t:"North Korea’s government says its nuclear weapons deter US hostility.", flag:false, why:"An attributed position: fine."},
+      {t:"North Korea’s government says its nuclear weapons deter US hostility.", flag:false, why:"The sentence says whose position this is, so it follows the rules."},
       " ",
-      {t:"Talks are obviously pointless, so sanctions are the only answer.", flag:true, why:"Opinion presented as fact. A neutral writer attributes positions, for example “some governments argue…, while China has argued that sanctions alone cannot solve the issue”."},
+      {t:"Talks are obviously pointless, so sanctions are the only answer.", flag:true, why:"This sentence presents an opinion as fact. A neutral writer says who holds which position, for example “some governments argue…, while China has argued that sanctions alone cannot solve the issue”."},
       " ",
-      {t:"North Korea conducted six nuclear tests between 2006 and 2017.", flag:false, why:"Accurate."}
+      {t:"North Korea conducted six nuclear tests between 2006 and 2017.", flag:false, why:"The number of tests and the years are both correct."}
     ]},
     {id:"e4u12-l5-x5", type:"mcq", q:"Ana writes: “The UN decided in 1971 that Taiwan is part of the People’s Republic of China.” How should she revise it?", options:[
-      {t:"Report what resolution 2758 says about UN seating, and give each side’s view of what it means for Taiwan", ok:true, why:"Right. Resolution 2758 recognized the PRC’s representatives as China’s only legitimate representatives at the UN. Its meaning for Taiwan’s status is disputed, so each reading is attributed."},
-      {t:"Say that the UN decided in 1971 that Taiwan is independent", why:"Equally one-sided, and not what the resolution says."},
-      {t:"Leave it as it is, since it states the official UN position and so is neutral by definition", why:"The interpretation is contested; stating one reading as fact breaks neutrality."},
-      {t:"Delete all mention of the resolution, because any sentence about Taiwan’s status will end up taking one side", why:"It is central to the history; the fix is accuracy and attribution, not omission."}
+      {t:"Report what resolution 2758 says about UN seating, and give each side’s view of what it means for Taiwan", ok:true, why:"Resolution 2758 recognized the PRC’s representatives as China’s only legitimate representatives at the UN. What it means for Taiwan’s status is disputed, so Ana should say who holds which view."},
+      {t:"Say that the UN decided in 1971 that Taiwan is independent", why:"This is just as one-sided, and the resolution doesn’t say it."},
+      {t:"Leave it as it is, since it states the official UN position and so is neutral by definition", why:"People disagree about what the resolution means. If Ana states one reading as fact, she isn’t neutral."},
+      {t:"Delete all mention of the resolution, because any sentence about Taiwan’s status will end up taking one side", why:"The resolution is central to the history. Ana should describe it accurately and attribute the views, not leave it out."}
     ]},
     {id:"e4u12-l5-x6", type:"order", q:"Put these events in chronological order.", items:[
-      {t:"The Korean War armistice is signed.", why:"July 27, 1953."},
-      {t:"SEATO is dissolved.", why:"1977."},
-      {t:"The ASEAN Regional Forum is founded.", why:"1994."},
-      {t:"ASEAN and China sign the Declaration on the Conduct of Parties in the South China Sea.", why:"2002."},
-      {t:"An arbitral tribunal rules in the Philippines’ case on the South China Sea.", why:"July 2016."},
-      {t:"AUKUS is announced.", why:"September 2021."}
+      {t:"The Korean War armistice is signed.", why:"The armistice was signed on July 27, 1953."},
+      {t:"SEATO is dissolved.", why:"SEATO came to an end in 1977."},
+      {t:"The ASEAN Regional Forum is founded.", why:"The forum was founded in 1994."},
+      {t:"ASEAN and China sign the Declaration on the Conduct of Parties in the South China Sea.", why:"The two sides signed it in 2002."},
+      {t:"An arbitral tribunal rules in the Philippines’ case on the South China Sea.", why:"The tribunal gave its ruling in July 2016."},
+      {t:"AUKUS is announced.", why:"The three governments announced it in September 2021."}
     ]},
     {id:"e4u12-l5-x7", type:"sort", q:"Which theoretical lens is each reading of the region’s security using?", buckets:["Realist","Liberal","Constructivist"], items:[
-      {t:"US allies are linking up with each other to balance a rising power.", b:0, why:"Balancing against power: realism."},
-      {t:"ASEAN forums reduce uncertainty. They share information and build habits of cooperation.", b:1, why:"Institutions lowering transaction costs and uncertainty: liberal institutionalism."},
-      {t:"Norms of consultation and consensus have shaped how ASEAN members see each other.", b:2, why:"Norms and identity: constructivism and the ASEAN way."},
-      {t:"Separate alliances gave the stronger power control over weaker partners.", b:0, why:"Cha’s powerplay is about power and control, a realist-leaning account."},
-      {t:"No “Asian NATO” formed because US leaders did not see Asian partners as part of their community.", b:2, why:"Hemmer and Katzenstein’s explanation rests on identity."}
+      {t:"US allies are linking up with each other to balance a rising power.", b:0, why:"Realists expect states to balance against a rising power."},
+      {t:"ASEAN forums reduce uncertainty. They share information and build habits of cooperation.", b:1, why:"Liberal institutionalists argue that institutions lower transaction costs and uncertainty."},
+      {t:"Norms of consultation and consensus have shaped how ASEAN members see each other.", b:2, why:"This reading is about norms and identity, as in constructivist work on the ASEAN way."},
+      {t:"Separate alliances gave the stronger power control over weaker partners.", b:0, why:"Cha’s powerplay argument is about power and control, so it’s close to realism."},
+      {t:"No “Asian NATO” formed because US leaders did not see Asian partners as part of their community.", b:2, why:"Hemmer and Katzenstein explain this by identity, which is a constructivist idea."}
     ]},
     {id:"e4u12-l5-x8", type:"explain", q:"Apply two IR lenses to the Quad (Australia, India, Japan and the United States). How would a realist and a liberal each explain it, and what evidence would help you decide between them?", size:"3–5 sentences", hint:"The lesson did this for the Japan–Philippines agreement. Use the same steps, and attribute contested claims.", model:"A realist would read the Quad as balancing: four states drawing closer as China’s power grows. China’s government gives a similar reading when it calls such groups exclusive blocs with a “Cold War mentality”, while members say the Quad supports a stable, rules-based region. A liberal would point to its broad agenda (health, technology, infrastructure and maritime awareness) and see a forum that makes cooperation routine and reduces uncertainty. To decide, I would ask whether cooperation grows only when tensions with China rise, which favors realism, or keeps widening whatever the tension, which favors the liberal reading.", points:["Gives a realist reading: balancing against China’s growing power", "Gives a liberal reading: a forum that makes cooperation routine and reduces uncertainty", "Uses facts from the lesson, such as the Quad’s agenda or that it is not an alliance", "Attributes contested views (“China’s government says…”, “members say…”)", "Says what evidence would separate the two readings"]}
    ],
@@ -797,65 +797,65 @@ ICA.addUnit({
   checkpoint:["e4u12-q02","e4u12-q06","e4u12-q09","e4u12-q12","e4u12-q16","e4u12-q20","e4u12-q24","e4u12-q28","e4u12-q31","e4u12-q36","e4u12-q40","e4u12-q44"],
   cpBank:[
    {id:"e4u12-cp01", lesson:"e4u12-l1", level:1, q:"Two ministers both say they “support border security”. Both name drug smuggling as the threat and citizens as the people to protect. One wants more patrol boats; the other wants scanners and customs officers at ports. Which of Baldwin’s questions shows where they disagree?", options:[
-     {t:"Security for whom?", why:"Both ministers name the same referent, citizens, so this question does not separate them here."},
-     {t:"From what threats?", why:"Both name drug smuggling as the threat. Their disagreement starts after the threat is agreed."},
-     {t:"By what means?", ok:true, why:"Yes. They agree on whom to protect and from what, but choose different tools: boats at sea or checks at ports."},
-     {t:"In what time period?", why:"Nothing in the scenario says they disagree about short-term or long-term security."}]},
+     {t:"Security for whom?", why:"Both ministers want to protect citizens, so they don’t disagree on this question."},
+     {t:"From what threats?", why:"Both ministers name drug smuggling as the threat. They start to disagree only after that."},
+     {t:"By what means?", ok:true, why:"The ministers agree on whom to protect and from what. But one wants to use boats at sea, and the other wants checks at ports."},
+     {t:"In what time period?", why:"The scenario doesn’t say that they disagree about short-term or long-term security."}]},
    {id:"e4u12-cp02", lesson:"e4u12-l1", level:2, q:"Chidi interviews airport screening staff and database managers to learn how they decide, day to day, which travelers count as “risky”. Which school of critical security studies is his project closest to?", options:[
-     {t:"The Copenhagen School, because it studies speeches that declare an existential threat to an audience", why:"Copenhagen focuses on securitizing moves made to an audience. Chidi studies routine professional practice, not public speech acts."},
-     {t:"The Welsh School, because it defines security as emancipation", why:"The Welsh School is openly normative and asks how to free people from constraints. Chidi is describing everyday practice, not arguing for emancipation."},
-     {t:"Traditional security studies, because airports are part of national defense", why:"Traditional security studies focuses on the threat, use and control of military force, not on screening routines."},
-     {t:"The Paris School, because it studies the everyday practices of security professionals", ok:true, why:"Right. Bigo and others argue that security is made by the routine work of police, border and intelligence professionals."}]},
+     {t:"The Copenhagen School, because it studies speeches that declare an existential threat to an audience", why:"The Copenhagen School looks at securitizing moves, which speakers make to an audience. Chidi studies routine professional work, not public speeches."},
+     {t:"The Welsh School, because it defines security as emancipation", why:"The Welsh School openly takes a moral position and asks how people can be freed from constraints. Chidi describes everyday practice and doesn’t argue for emancipation."},
+     {t:"Traditional security studies, because airports are part of national defense", why:"Traditional security studies is about the threat, use and control of military force. Screening routines aren’t part of that."},
+     {t:"The Paris School, because it studies the everyday practices of security professionals", ok:true, why:"Bigo and others argue that police, border and intelligence professionals produce security through their routine work."}]},
    {id:"e4u12-cp03", lesson:"e4u12-l1", level:2, q:"In a seminar, a classmate says human security is “just hot air”. Which reply uses the defenders’ strongest point, drawing on both Lesson 1 and Lesson 3?", options:[
-     {t:"Quantitative studies have tested human security many times and confirmed it as a scientific hypothesis", why:"Defenders do not claim this. They reply that it is a political agenda, not a hypothesis; Paris’s point was that it is hard to test."},
-     {t:"It is a political agenda, not a hypothesis, and it changed practice, such as protection of civilians", ok:true, why:"Yes. Defenders point to real changes: the landmine ban, child-soldier protocols and protection of civilians, which Lesson 3 shows became a core mission task."},
-     {t:"UN resolution 66/290 made human security a legal basis for using force to protect people", why:"The reverse: the 2012 common understanding says human security does not entail the threat or use of force."},
-     {t:"Walt agreed that poverty and disease belong at the center of security studies", why:"Walt argued the opposite: widening the field would destroy its intellectual coherence."}]},
+     {t:"Quantitative studies have tested human security many times and confirmed it as a scientific hypothesis", why:"Defenders don’t claim this. They say that human security is a political agenda, not a hypothesis. Paris’s point was that it’s hard to test."},
+     {t:"It is a political agenda, not a hypothesis, and it changed practice, such as protection of civilians", ok:true, why:"Defenders can point to real changes: the landmine ban, child-soldier protocols and the protection of civilians, which became a core task of missions, as Lesson 3 shows."},
+     {t:"UN resolution 66/290 made human security a legal basis for using force to protect people", why:"The 2012 common understanding says the reverse: human security doesn’t entail the threat or use of force."},
+     {t:"Walt agreed that poverty and disease belong at the center of security studies", why:"Walt argued the opposite. He thought that widening the field would destroy its intellectual coherence."}]},
    {id:"e4u12-cp04", lesson:"e4u12-l2", level:1, q:"A policy brief uses research on why civil wars **start** to recommend how to **end** a war that has lasted ten years. What is the main problem?", options:[
-     {t:"It mixes up research questions: a finding about onset is not a finding about termination", ok:true, why:"Right. The lesson splits civil war into onset, duration, termination and recurrence, each with its own literature and data."},
-     {t:"Research on civil wars only studies onset, so nothing is known about endings", why:"Not so. There is a large literature on termination, from Walter’s commitment problem to Toft’s work on victories and settlements."},
-     {t:"Nothing: the causes of a war’s start are always the same as what keeps it going", why:"The lesson warns that what starts a war may not be what keeps it going, so stages must be kept apart."},
-     {t:"The brief should use recurrence research instead, because every long war is really a recurrence", why:"A war that has lasted ten years raises questions of duration and termination; recurrence is about a war returning after it ended."}]},
+     {t:"It mixes up research questions: a finding about onset is not a finding about termination", ok:true, why:"The lesson divides research on civil war into onset, duration, termination and recurrence. Each has its own literature and data."},
+     {t:"Research on civil wars only studies onset, so nothing is known about endings", why:"There’s a large literature on termination, from Walter’s commitment problem to Toft’s work on victories and settlements."},
+     {t:"Nothing: the causes of a war’s start are always the same as what keeps it going", why:"The lesson warns that a war may start for one reason and continue for another, so you need to keep the stages apart."},
+     {t:"The brief should use recurrence research instead, because every long war is really a recurrence", why:"Recurrence is about a war that returns after it ended. This one has lasted ten years, so it raises questions of duration and termination."}]},
    {id:"e4u12-cp05", lesson:"e4u12-l2", level:2, q:"Two draft peace deals for an imaginary country. **Draft A** gives rebels cabinet seats only. **Draft B** gives cabinet seats, army posts for some fighters, regional autonomy and a share of mining revenue. What does Hartzell and Hoddie’s research suggest?", options:[
-     {t:"Draft A should last longer, because simple deals are easier to implement", why:"Hartzell and Hoddie found the opposite pattern. Sharing power along more dimensions was linked to longer-lasting settlements."},
-     {t:"Neither will last, because research shows only clear military victories ever end civil wars for good", why:"That overstates Toft’s argument, which is itself debated. Hartzell and Hoddie studied which settlements last, and found some do."},
-     {t:"Draft B should last longer, because it shares political, military, territorial and economic power", ok:true, why:"Yes. Settlements that share power along several dimensions gave each side more of a stake and lasted longer in their study."},
-     {t:"The drafts are equal, because power-sharing only matters in wars between states", why:"Power-sharing is a tool for civil wars, where both sides must live in one country afterwards."}]},
+     {t:"Draft A should last longer, because simple deals are easier to implement", why:"Hartzell and Hoddie found the opposite pattern: settlements lasted longer when they shared power along more dimensions."},
+     {t:"Neither will last, because research shows only clear military victories ever end civil wars for good", why:"This overstates Toft’s argument, and even that is debated. Hartzell and Hoddie studied which settlements last, and they found that some do."},
+     {t:"Draft B should last longer, because it shares political, military, territorial and economic power", ok:true, why:"In Hartzell and Hoddie’s study, settlements that shared power along several dimensions lasted longer, because each side had more of a stake in them."},
+     {t:"The drafts are equal, because power-sharing only matters in wars between states", why:"Power-sharing is a tool for civil wars, because both sides have to live in one country afterwards."}]},
    {id:"e4u12-cp06", lesson:"e4u12-l2", level:3, q:"Kofi writes: “Toft shows that military victories last longer, so the UN should stop deploying peacekeepers to support negotiated settlements.” Which critique is best?", options:[
-     {t:"His conclusion is right, because Fortna found that peace ends sooner wherever UN peacekeepers are present", why:"Fortna found the reverse once selection was taken into account: peace lasted substantially longer where peacekeepers were present."},
-     {t:"Toft actually found that negotiated settlements recur less often than victories", why:"This reverses Toft. She argued that victories, especially rebel victories, recurred less often, while settlements last best with security sector reform."},
-     {t:"Toft studied only wars between states, so her work says nothing about civil wars", why:"Toft’s *Securing the Peace* is about how civil wars end, so this objection is wrong."},
-     {t:"He overreaches: Toft’s comparisons are disputed, and careful studies find peacekeeping helps peace last", ok:true, why:"Right. Victories can mean repression and the cases are hard to compare; the peacekeeping evidence (Fortna; Walter, Howard and Fortna) points the other way."}]},
+     {t:"His conclusion is right, because Fortna found that peace ends sooner wherever UN peacekeepers are present", why:"Fortna found the reverse once she took selection into account: peace lasted substantially longer where peacekeepers were present."},
+     {t:"Toft actually found that negotiated settlements recur less often than victories", why:"You have Toft’s argument the wrong way round. She argued that victories, especially rebel victories, recurred less often, and that settlements last best with security sector reform."},
+     {t:"Toft studied only wars between states, so her work says nothing about civil wars", why:"Toft’s *Securing the Peace* is about how civil wars end, so this critique is wrong."},
+     {t:"He overreaches: Toft’s comparisons are disputed, and careful studies find peacekeeping helps peace last", ok:true, why:"A victory can lead to repression, and the cases are hard to compare. Research on peacekeeping (Fortna; Walter, Howard and Fortna) also points the other way."}]},
    {id:"e4u12-cp07", lesson:"e4u12-l3", level:2, q:"A lightly armed mission mediates between leaders, pays for training for any group that disarms, and once arrests a commander who attacks a village. In Howard’s terms, which of these is **inducement**?", options:[
-     {t:"Mediating between leaders", why:"Mediation works by changing minds through argument and information: Howard calls that persuasion."},
-     {t:"Paying for training for groups that disarm", ok:true, why:"Yes. Inducement offers material rewards for the behavior the mission wants, such as disarming."},
-     {t:"Arresting the commander", why:"That is limited coercion, the third kind of power in *Power in Peacekeeping*."},
-     {t:"None of them, because peacekeepers have no power without large armies", why:"Howard’s point is that lightly armed missions do have power, mainly through persuasion and inducement."}]},
+     {t:"Mediating between leaders", why:"A mediator changes minds through argument and information, and Howard calls that persuasion."},
+     {t:"Paying for training for groups that disarm", ok:true, why:"With inducement, the mission offers a material reward for something that it wants, such as disarming."},
+     {t:"Arresting the commander", why:"The arrest is limited coercion, the third kind of power in *Power in Peacekeeping*."},
+     {t:"None of them, because peacekeepers have no power without large armies", why:"Howard argues that lightly armed missions do have power, mainly through persuasion and inducement."}]},
    {id:"e4u12-cp08", lesson:"e4u12-l3", level:2, q:"Years after a peace deal, a district has an elected council on paper. Land disputes are settled by elders’ councils, and a former commander controls the market. Which concept best describes this?", options:[
-     {t:"A transitional administration", why:"In a transitional administration the UN itself governs the territory. Nothing here says the UN is in charge."},
-     {t:"A successful liberal peace", why:"The liberal peace model would expect elected institutions and the rule of law to work as designed, not to exist alongside other powers."},
-     {t:"Everyday peace", why:"Mac Ginty’s *Everyday Peace* studies small personal acts of avoiding violence, not the mix of institutions in a district."},
-     {t:"Hybrid peace", ok:true, why:"Right. Mac Ginty’s hybrid peace is the mix of international models with local practices, institutions and power that actually emerges."}]},
+     {t:"A transitional administration", why:"In a transitional administration, the UN itself governs the territory. The question doesn’t say that the UN is in charge here."},
+     {t:"A successful liberal peace", why:"In the liberal peace model, elected institutions and the rule of law should work as designed. Here, they exist alongside other powers."},
+     {t:"Everyday peace", why:"In *Everyday Peace*, Mac Ginty studies how people avoid violence in small personal acts. The question describes a mix of institutions in a district."},
+     {t:"Hybrid peace", ok:true, why:"Mac Ginty calls it hybrid peace when international models mix with local practices, institutions and power, and something new comes out of it."}]},
    {id:"e4u12-cp09", lesson:"e4u12-l4", level:1, q:"Two rival states agree to cap their missile numbers and allow each other’s inspectors in. Both keep their weapons. How should this agreement be described?", options:[
-     {t:"Disarmament, because the two states signed a treaty about their weapons", why:"Disarmament seeks to reduce or eliminate weapons. Here both sides keep their arsenals under agreed limits."},
-     {t:"Arms control, because it limits and verifies weapons between rivals", ok:true, why:"Yes. Arms control limits, verifies or stabilizes weapons between rivals; it is not the same as disarmament."},
-     {t:"A ban treaty, like the TPNW", why:"A ban prohibits possession outright for its parties. A cap with inspections does not."},
-     {t:"Extended deterrence, because each side can still retaliate", why:"Extended deterrence is a threat made on behalf of allies, not an agreement between rivals."}]},
+     {t:"Disarmament, because the two states signed a treaty about their weapons", why:"With disarmament, states reduce or eliminate weapons. Here, both sides keep their arsenals under agreed limits."},
+     {t:"Arms control, because it limits and verifies weapons between rivals", ok:true, why:"Arms control limits, verifies or stabilizes weapons between rivals. The two states still keep them, so it isn’t the same as disarmament."},
+     {t:"A ban treaty, like the TPNW", why:"In a ban treaty, the parties may not have the weapons at all. These two states agree only to a cap and inspections."},
+     {t:"Extended deterrence, because each side can still retaliate", why:"With extended deterrence, a state makes a threat on behalf of its allies. This is an agreement between rivals."}]},
    {id:"e4u12-cp10", lesson:"e4u12-l4", level:3, q:"A government calls a small, peaceful protest movement “terrorists” and passes a broad law allowing detention without trial. Which pair of ideas from the unit fits best?", options:[
-     {t:"Securitization, and UN experts’ warnings about broad counter-terrorism laws", ok:true, why:"Right. Labeling the group an existential threat justifies extraordinary measures (Lesson 1), and Lesson 4 records exactly this human rights concern."},
-     {t:"The nuclear taboo, and the stability–instability paradox that Snyder described", why:"Both are about nuclear weapons and escalation, not about how a government labels domestic opponents."},
-     {t:"The commitment problem, and power-sharing guaranteed by a third party", why:"These explain how civil wars end through settlements; the scenario is about labeling and emergency law."},
-     {t:"Freedom from want, and the UN Trust Fund for Human Security", why:"Those concern the broad, development-centered version of human security. They do not concern counter-terrorism law."}]},
+     {t:"Securitization, and UN experts’ warnings about broad counter-terrorism laws", ok:true, why:"The government presents the movement as an existential threat to justify extraordinary measures (Lesson 1). In Lesson 4, you read that UN experts are worried about the human rights effects of such broad laws."},
+     {t:"The nuclear taboo, and the stability–instability paradox that Snyder described", why:"Both ideas are about nuclear weapons and escalation. They don’t explain how a government labels opponents at home."},
+     {t:"The commitment problem, and power-sharing guaranteed by a third party", why:"These ideas explain how settlements end civil wars, but the question is about labels and emergency law."},
+     {t:"Freedom from want, and the UN Trust Fund for Human Security", why:"These two belong to the broad version of human security, which is about development. They don’t deal with counter-terrorism law."}]},
    {id:"e4u12-cp11", lesson:"e4u12-l5", level:3, q:"Ravi wants to test the claim that ASEAN-led forums work by **socializing** officials, not by enforcing rules. Which evidence would test that claim most directly?", options:[
-     {t:"A count of binding rules the forums have enforced against members that broke them", why:"Defenders say enforcement is not the forums’ aim, so a low count would not test the socialization claim."},
-     {t:"Changes in how officials think about multilateral security after years of taking part", ok:true, why:"Yes. This is the kind of evidence Johnston used in *Social States* to show that ARF participation changed Chinese officials’ thinking."},
-     {t:"The number of joint exercises among US allies", why:"That measures alliance cooperation, which a realist reads as balancing. It says nothing about socialization inside ASEAN forums."},
-     {t:"Whether any two ASEAN members have gone to war with each other since 1994", why:"Peace could have many causes, so this alone cannot show that socialization in the forums produced it."}]},
+     {t:"A count of binding rules the forums have enforced against members that broke them", why:"Defenders say that the forums don’t aim to enforce rules. So even a low count wouldn’t test whether they socialize officials."},
+     {t:"Changes in how officials think about multilateral security after years of taking part", ok:true, why:"Johnston used this kind of evidence in *Social States* to show that taking part in the ARF changed how Chinese officials thought."},
+     {t:"The number of joint exercises among US allies", why:"This number tells you about cooperation between allies, which a realist reads as balancing. It doesn’t show whether officials are socialized in ASEAN forums."},
+     {t:"Whether any two ASEAN members have gone to war with each other since 1994", why:"Peace could have many causes, so this alone can’t show that the forums socialized anyone."}]},
    {id:"e4u12-cp12", lesson:"e4u12-l5", level:3, q:"A student writes: “US alliances show that Asia has no security dynamics of its own.” Which reply uses regional security complex theory correctly?", options:[
-     {t:"The student is right: the theory says outside great powers define every regional complex", why:"The theory warns against exactly this error. The error is to treat every regional crisis as a sideshow of great-power rivalry."},
-     {t:"The theory ignores outside powers, so the US alliances should simply be left out of the analysis", why:"Not so. The theory says great powers can penetrate a complex from outside; it also warns against ignoring them."},
-     {t:"Outside powers can penetrate a complex, but its own amity and enmity still need analyzing", ok:true, why:"Right. Buzan and Wæver balance both: the US penetrates the East Asian complex, but regional relationships have their own logic."},
-     {t:"East Asia is an insulator, so it has no regional dynamics to study", why:"Insulators are states between complexes, such as Afghanistan in their account. Buzan and Wæver treated East Asia as a complex in its own right."}]}
+     {t:"The student is right: the theory says outside great powers define every regional complex", why:"The theory warns against this mistake. You shouldn’t treat every regional crisis as a sideshow of great-power rivalry."},
+     {t:"The theory ignores outside powers, so the US alliances should simply be left out of the analysis", why:"The theory doesn’t ignore them. It says that great powers can penetrate a complex from outside, so you need to include them."},
+     {t:"Outside powers can penetrate a complex, but its own amity and enmity still need analyzing", ok:true, why:"Buzan and Wæver keep both in view. The US penetrates the East Asian complex, but the relationships within the region have their own logic."},
+     {t:"East Asia is an insulator, so it has no regional dynamics to study", why:"An insulator is a state between complexes, such as Afghanistan in their account. Buzan and Wæver treated East Asia as a complex in its own right."}]}
   ],
   codex:[
    {id:"critical-security-studies", title:"Critical security studies", aka:["CSS","critical approaches to security","widening and deepening"], tags:["security","theory"],
@@ -1467,233 +1467,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u12-q01", lesson:"e4u12-l1", level:1, q:"Who defined security studies as “the study of the threat, use, and control of military force”?", options:[
-     {t:"Stephen Walt (1991)", ok:true, why:"Right: in “The Renaissance of Security Studies”, defending a narrow field."},
-     {t:"Ken Booth (1991)", why:"Booth argued the opposite, for security as emancipation."},
-     {t:"Barry Buzan (1983)", why:"Buzan’s *People, States and Fear* widened security into several sectors."},
-     {t:"Ole Wæver (1995)", why:"Wæver developed securitization theory, a widening approach."}]},
+     {t:"Stephen Walt (1991)", ok:true, why:"Walt wrote this in “The Renaissance of Security Studies”, where he defended a narrow field."},
+     {t:"Ken Booth (1991)", why:"Booth argued for the opposite, a wider view of security as emancipation."},
+     {t:"Barry Buzan (1983)", why:"In *People, States and Fear*, Buzan widened security to several sectors."},
+     {t:"Ole Wæver (1995)", why:"Wæver developed securitization theory, which widens the field."}]},
    {id:"e4u12-q02", lesson:"e4u12-l1", level:2, q:"A government calls water scarcity “an existential threat to the nation” and suspends environmental review of a dam. Which approach is best suited to analyzing this move?", options:[
-     {t:"Securitization theory", ok:true, why:"Yes. In the Copenhagen School’s securitization theory, an actor presents an issue as an existential threat. This justifies extraordinary measures. It is called a securitizing move."},
-     {t:"Traditional security studies", why:"It would mainly ask about military threats, not how a non-military issue is framed as security."},
-     {t:"The democratic peace", why:"That theory is about wars between democracies, not framing."},
-     {t:"Regime theory", why:"It studies cooperation through institutions, not how threats are constructed."}]},
+     {t:"Securitization theory", ok:true, why:"The Copenhagen School calls this a securitizing move. An actor presents an issue as an existential threat, and this justifies extraordinary measures."},
+     {t:"Traditional security studies", why:"A traditional scholar would mainly ask about military threats. They wouldn’t ask how a non-military issue is framed as security."},
+     {t:"The democratic peace", why:"The democratic peace is about wars between democracies, and it doesn’t deal with framing."},
+     {t:"Regime theory", why:"Regime theory studies how states cooperate through institutions. It doesn’t ask how threats are constructed."}]},
    {id:"e4u12-q03", lesson:"e4u12-l1", level:1, q:"Which school defines security as emancipation?", options:[
-     {t:"The Welsh School", ok:true, why:"Right: the Welsh (Aberystwyth) School of Booth (1991) and Wyn Jones (1999), drawing on Critical Theory."},
-     {t:"The Paris School", why:"It studies security practices of professionals."},
-     {t:"The Copenhagen School", why:"It studies securitization, often preferring desecuritization."},
-     {t:"Structural realism", why:"Realists focus on state survival in anarchy."}]},
+     {t:"The Welsh School", ok:true, why:"Booth (1991) and Wyn Jones (1999) belong to the Welsh (Aberystwyth) School, and they drew on Critical Theory."},
+     {t:"The Paris School", why:"The Paris School studies what security professionals do in practice."},
+     {t:"The Copenhagen School", why:"The Copenhagen School studies securitization, and it often prefers desecuritization."},
+     {t:"Structural realism", why:"Structural realists look at how states survive in anarchy."}]},
    {id:"e4u12-q04", lesson:"e4u12-l1", level:2, q:"Priya argues that in her case study the main threats to the state come from insurgencies and contested borders inside the country, not from foreign armies. Whose work supports this framing?", options:[
-     {t:"Mohammed Ayoob’s security predicament", ok:true, why:"Yes. In *The Third World Security Predicament* (1995), Ayoob argued that many postcolonial states face mainly internal threats rooted in incomplete state-building."},
-     {t:"Stephen Walt’s balance of threat", why:"Walt’s theory concerns alliances against external threats."},
-     {t:"Mahbub ul Haq’s Human Development Index", why:"A development measure, not a theory of state insecurity."},
-     {t:"Nina Tannenwald’s nuclear taboo", why:"That concerns the non-use of nuclear weapons."}]},
+     {t:"Mohammed Ayoob’s security predicament", ok:true, why:"In *The Third World Security Predicament* (1995), Ayoob argued that many postcolonial states face mainly internal threats, because their state-building is incomplete."},
+     {t:"Stephen Walt’s balance of threat", why:"Walt’s theory is about alliances against external threats."},
+     {t:"Mahbub ul Haq’s Human Development Index", why:"The index measures development. It doesn’t explain why a state is insecure."},
+     {t:"Nina Tannenwald’s nuclear taboo", why:"Tannenwald’s work is about why nuclear weapons haven’t been used."}]},
    {id:"e4u12-q05", lesson:"e4u12-l1", level:1, q:"Which country championed the “freedom from want” version of human security, including a UN trust fund set up in 1999?", options:[
-     {t:"Japan", ok:true, why:"Right. Prime Minister Obuchi announced the contribution in December 1998; the trust fund was set up in March 1999."},
-     {t:"Canada", why:"Canada championed the narrower freedom-from-fear version."},
-     {t:"Norway", why:"Norway partnered Canada on the narrower agenda."},
-     {t:"The United States", why:"The US was not a leading champion of human security."}]},
+     {t:"Japan", ok:true, why:"Prime Minister Obuchi announced the contribution in December 1998, and the trust fund was set up in March 1999."},
+     {t:"Canada", why:"Canada championed the narrower version, freedom from fear."},
+     {t:"Norway", why:"Norway worked with Canada on the narrower agenda."},
+     {t:"The United States", why:"The US wasn’t one of the leading champions of human security."}]},
    {id:"e4u12-q06", lesson:"e4u12-l1", level:3, q:"A report argues that “everything from unemployment to obesity is a human security threat requiring urgent action.” Which critique would Roland Paris most likely make?", options:[
-     {t:"The concept is too broad to set priorities or test claims", ok:true, why:"Yes. Paris (2001) argued that human security was too broad to be useful for analysis, though it was politically attractive."},
-     {t:"Human security is just a cover for keeping nuclear deterrence", why:"Not his argument."},
-     {t:"Only states can be referent objects", why:"Paris did not defend a strictly state-centric view; his critique was about breadth and usefulness."},
-     {t:"Human security has never influenced any policy", why:"He acknowledged its political appeal; his concern was analytical."}]},
+     {t:"The concept is too broad to set priorities or test claims", ok:true, why:"Paris (2001) argued that human security was politically attractive but too broad to be useful for analysis."},
+     {t:"Human security is just a cover for keeping nuclear deterrence", why:"Paris didn’t make this argument."},
+     {t:"Only states can be referent objects", why:"Paris didn’t defend a strictly state-centric view. He criticized how broad the idea was, and how useful."},
+     {t:"Human security has never influenced any policy", why:"Paris acknowledged that the idea had political appeal. He was worried about its use in analysis."}]},
    {id:"e4u12-q07", lesson:"e4u12-l1", level:1, q:"What did UN General Assembly resolution 66/290 (2012) say about human security and force?", options:[
-     {t:"Human security does not entail the threat or use of force", ok:true, why:"Right. The common understanding separated it from coercive intervention."},
+     {t:"Human security does not entail the threat or use of force", ok:true, why:"The common understanding keeps human security separate from coercive intervention."},
      {t:"Human security requires military intervention where necessary", why:"The resolution says the opposite."},
-     {t:"Human security replaces state security", why:"It says human security does not replace state security."},
-     {t:"Human security applies only in wartime", why:"Not stated; it covers widespread challenges to survival, livelihood and dignity."}]},
+     {t:"Human security replaces state security", why:"The resolution says that human security doesn’t replace state security."},
+     {t:"Human security applies only in wartime", why:"The resolution doesn’t say this. It covers widespread challenges to survival, livelihood and dignity."}]},
    {id:"e4u12-q08", lesson:"e4u12-l1", level:2, q:"In regional security complex theory, what is an “insulator”?", options:[
-     {t:"A state between complexes that separates or absorbs their dynamics", ok:true, why:"Right, such as Afghanistan at the edge of South Asia in Buzan and Wæver’s account."},
-     {t:"A great power that suppresses a region’s dynamics", why:"That is overlay."},
-     {t:"An international organization that mediates disputes", why:"Not the theory’s use of the term."},
-     {t:"A neutral state with no armed forces", why:"Insulators are defined by location between complexes, not by neutrality."}]},
+     {t:"A state between complexes that separates or absorbs their dynamics", ok:true, why:"In Buzan and Wæver’s account, Afghanistan is an insulator at the edge of South Asia."},
+     {t:"A great power that suppresses a region’s dynamics", why:"When a great power does this, the theory calls it overlay."},
+     {t:"An international organization that mediates disputes", why:"The theory doesn’t use the word in this way."},
+     {t:"A neutral state with no armed forces", why:"A state is an insulator because of where it is, between complexes. It doesn’t have to be neutral."}]},
    {id:"e4u12-q09", lesson:"e4u12-l1", level:3, q:"Mei is writing about the Mekong. She wants to show both upstream and downstream views without taking sides. Which sentence best does this?", options:[
-     {t:"“China’s government says its dams bring clean power and dry-season water; some downstream researchers and communities say they alter flows and fisheries.”", ok:true, why:"Each position is attributed to who holds it, with no verdict."},
-     {t:"“China’s dams are destroying the Mekong’s fisheries, and downstream communities are paying the price.”", why:"A contested claim stated as fact, attributed to no one."},
-     {t:"“Both sides make claims, but the evidence clearly shows that the dams bring clean power and that downstream complaints about flows and fisheries are exaggerated.”", why:"It mentions both sides but then gives a verdict, without evidence or attribution."},
-     {t:"“The Mekong has no security dimension.”", why:"Ignores livelihoods and regional diplomacy, and is itself a judgment."}]},
+     {t:"“China’s government says its dams bring clean power and dry-season water; some downstream researchers and communities say they alter flows and fisheries.”", ok:true, why:"The sentence says who holds each position, and it doesn’t judge which one is right."},
+     {t:"“China’s dams are destroying the Mekong’s fisheries, and downstream communities are paying the price.”", why:"This sentence states a contested claim as fact and doesn’t say who makes it."},
+     {t:"“Both sides make claims, but the evidence clearly shows that the dams bring clean power and that downstream complaints about flows and fisheries are exaggerated.”", why:"The sentence mentions both sides, but then it decides for one of them, without evidence or attribution."},
+     {t:"“The Mekong has no security dimension.”", why:"This leaves out livelihoods and regional diplomacy, and it’s a judgment, too."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u12-q10", lesson:"e4u12-l2", level:1, q:"Which variable was central to Collier and Hoeffler’s “greed” argument?", options:[
-     {t:"Primary commodity exports", ok:true, why:"Right: dependence on them, which they read as a source of lootable finance for rebels."},
-     {t:"Ethnic and religious diversity", why:"They and Fearon and Laitin found diversity a weak predictor."},
-     {t:"Democracy scores", why:"Not central to the greed argument."},
-     {t:"Number of international borders", why:"Not a key variable in their model."}]},
+     {t:"Primary commodity exports", ok:true, why:"They argued that rebels could loot these goods to pay for a war, so countries that depend on them are more at risk."},
+     {t:"Ethnic and religious diversity", why:"Collier and Hoeffler found that diversity was a weak predictor, and so did Fearon and Laitin."},
+     {t:"Democracy scores", why:"Democracy scores weren’t central to the greed argument."},
+     {t:"Number of international borders", why:"The number of borders wasn’t a key variable in their model."}]},
    {id:"e4u12-q11", lesson:"e4u12-l2", level:2, q:"Suppose a study finds that oil-rich countries have more civil wars. Which interpretation would Fearon stress?", options:[
-     {t:"Oil rents leave states weak and low in capacity", ok:true, why:"Yes. Fearon (2005) argued that commodity dependence signals state weakness, not only rebel opportunity: such states depend on rents rather than building capacity."},
-     {t:"Oil makes people greedier and so more willing to rebel", why:"A psychological claim neither side made."},
-     {t:"Oil proves grievances don’t matter", why:"The finding itself doesn’t settle the mechanism."},
-     {t:"Oil causes ethnic hatred", why:"No such mechanism is proposed."}]},
+     {t:"Oil rents leave states weak and low in capacity", ok:true, why:"Fearon (2005) argued that commodity dependence shows more than rebel opportunity. States that live on rents don’t build capacity, so they stay weak."},
+     {t:"Oil makes people greedier and so more willing to rebel", why:"Neither side in the debate made such a psychological claim."},
+     {t:"Oil proves grievances don’t matter", why:"The finding alone doesn’t tell us why oil and war are linked, so it can’t rule out grievances."},
+     {t:"Oil causes ethnic hatred", why:"Nobody in this debate suggests that oil works in this way."}]},
    {id:"e4u12-q12", lesson:"e4u12-l2", level:3, q:"Fatima finds that grievance measures predicted civil war poorly in an old study that used inequality between individuals across whole countries. What does later research suggest?", options:[
-     {t:"Inequality between groups, not individuals, does predict conflict", ok:true, why:"Right. Grievance may have been measured badly. Ethnic Power Relations data and research on horizontal inequality showed that exclusion and inequality between groups predict conflict."},
-     {t:"Grievance never matters", why:"Later research contradicts this."},
-     {t:"Inequality between individuals is still the best measure, so the old result stands", why:"The point is that group-level measures capture the mechanism better."},
-     {t:"Only greed explains war", why:"Most scholars now combine explanations."}]},
+     {t:"Inequality between groups, not individuals, does predict conflict", ok:true, why:"Grievance may have been measured badly. Ethnic Power Relations data and research on horizontal inequality showed that exclusion and inequality between groups predict conflict."},
+     {t:"Grievance never matters", why:"Later research found that some kinds of grievance do matter."},
+     {t:"Inequality between individuals is still the best measure, so the old result stands", why:"Later research measured inequality in another way, and this explained conflict better."},
+     {t:"Only greed explains war", why:"Most scholars now combine several explanations."}]},
    {id:"e4u12-q13", lesson:"e4u12-l2", level:1, q:"Who wrote “‘New’ and ‘Old’ Civil Wars: A Valid Distinction?” (2001)?", options:[
-     {t:"Stathis Kalyvas", ok:true, why:"Right: the main critique of Kaldor’s argument."},
-     {t:"Mary Kaldor", why:"She proposed the new wars argument."},
+     {t:"Stathis Kalyvas", ok:true, why:"His article is the main critique of Kaldor’s argument."},
+     {t:"Mary Kaldor", why:"Kaldor proposed the “new wars” argument, and this article questions it."},
      {t:"Paul Collier", why:"Collier worked on the economics of civil war."},
-     {t:"Barbara Walter", why:"Walter works on commitment problems and settlement."}]},
+     {t:"Barbara Walter", why:"Walter works on commitment problems and settlements."}]},
    {id:"e4u12-q14", lesson:"e4u12-l2", level:2, q:"In Kalyvas’s *The Logic of Violence in Civil War*, why do armed groups often use violence against civilians?", options:[
-     {t:"Selectively, to control territory and deter defection", ok:true, why:"Yes. He argued violence is strategic, not mindless, and often relies on local denunciations."},
-     {t:"Randomly, because civil wars are irrational and chaotic", why:"He argued against this view."},
-     {t:"Only because of ancient ethnic hatreds", why:"His theory is about control and information, not hatreds."},
-     {t:"To win international recognition", why:"Not his argument."}]},
+     {t:"Selectively, to control territory and deter defection", ok:true, why:"Kalyvas argued that such violence is strategic, not mindless, and that it often relies on local people who denounce others."},
+     {t:"Randomly, because civil wars are irrational and chaotic", why:"Kalyvas argued against this view."},
+     {t:"Only because of ancient ethnic hatreds", why:"Kalyvas’s theory is about control and information, not hatreds."},
+     {t:"To win international recognition", why:"Kalyvas didn’t make this argument."}]},
    {id:"e4u12-q15", lesson:"e4u12-l2", level:1, q:"According to Barbara Walter, what most helps civil war settlements get implemented?", options:[
-     {t:"Third-party security guarantees", ok:true, why:"Right. They address the rebels’ fear of disarming."},
-     {t:"Holding elections immediately", why:"Walter’s focus was guarantees; Paris warned about rushed elections."},
-     {t:"Excluding rebels from government", why:"Exclusion worsens the commitment problem."},
-     {t:"Cutting all foreign aid", why:"Not part of her argument."}]},
+     {t:"Third-party security guarantees", ok:true, why:"Rebels are afraid to disarm, and a guarantee from outside makes this less risky for them."},
+     {t:"Holding elections immediately", why:"Walter wrote mainly about guarantees, and Paris warned about rushed elections."},
+     {t:"Excluding rebels from government", why:"If rebels are excluded, the commitment problem gets worse."},
+     {t:"Cutting all foreign aid", why:"Walter’s argument isn’t about foreign aid."}]},
    {id:"e4u12-q16", lesson:"e4u12-l2", level:3, q:"A rebel commander says: “If we hand in our guns, who will stop them arresting us next year?” Which concept and remedy fit best?", options:[
-     {t:"A commitment problem; remedies include outside guarantees and power-sharing", ok:true, why:"Exactly Walter’s mechanism and Hartzell and Hoddie’s remedy."},
-     {t:"A spoiler problem; the remedy is to defeat the commander", why:"He isn’t sabotaging a deal; he fears it will be broken."},
-     {t:"The resource curse; the remedy is to nationalize the mines", why:"Unrelated to his stated fear."},
-     {t:"The stability–instability paradox; the remedy is nuclear deterrence", why:"A nuclear concept, irrelevant here."}]},
+     {t:"A commitment problem; remedies include outside guarantees and power-sharing", ok:true, why:"The commander is afraid that the government will break its promise later. Walter explained this problem, and Hartzell and Hoddie suggested power-sharing as a remedy."},
+     {t:"A spoiler problem; the remedy is to defeat the commander", why:"The commander isn’t trying to sabotage a deal. They’re afraid that the other side will break it."},
+     {t:"The resource curse; the remedy is to nationalize the mines", why:"The commander is afraid of being arrested, and this has nothing to do with mines."},
+     {t:"The stability–instability paradox; the remedy is nuclear deterrence", why:"This idea is about nuclear weapons, so it doesn’t fit here."}]},
    {id:"e4u12-q17", lesson:"e4u12-l2", level:2, q:"What did Monica Duffy Toft argue in *Securing the Peace* (2010)?", options:[
-     {t:"Wars ended by victory recur less often than negotiated ones", ok:true, why:"Right, especially rebel victory: a challenge to the preference for settlements. She also stressed security sector reform."},
-     {t:"Negotiated settlements always last longer than military victories", why:"That is the view she challenged."},
-     {t:"Peacekeeping never matters", why:"Not her argument."},
-     {t:"Civil wars cannot end", why:"She studied how they end."}]},
+     {t:"Wars ended by victory recur less often than negotiated ones", ok:true, why:"Toft found this especially for rebel victories, which challenged the usual preference for settlements. She also stressed security sector reform."},
+     {t:"Negotiated settlements always last longer than military victories", why:"Toft challenged this view."},
+     {t:"Peacekeeping never matters", why:"Toft didn’t make this argument."},
+     {t:"Civil wars cannot end", why:"Toft’s book is about how civil wars end."}]},
    {id:"e4u12-q18", lesson:"e4u12-l2", level:3, q:"Kenji wants to know whether violence rose near new mining sites in one district month by month. Which choice and reason are best?", options:[
-     {t:"An event dataset such as UCDP GED or ACLED, because it records places and dates", ok:true, why:"Right. It records individual events; country-year data are too coarse for sub-national, monthly patterns."},
-     {t:"The UCDP/PRIO Armed Conflict Dataset, because it covers every conflict since 1946", why:"Its unit is the conflict-year for a country, not events in a district."},
-     {t:"Ethnic Power Relations, because mines create ethnic groups", why:"EPR records group access to power, not violent events."},
-     {t:"No data exist for this question", why:"Event datasets are built for it."}]},
+     {t:"An event dataset such as UCDP GED or ACLED, because it records places and dates", ok:true, why:"These datasets record single events. Data by country and year are too coarse for monthly patterns within one district."},
+     {t:"The UCDP/PRIO Armed Conflict Dataset, because it covers every conflict since 1946", why:"This dataset counts conflict-years for a whole country, not events in a district."},
+     {t:"Ethnic Power Relations, because mines create ethnic groups", why:"EPR records which groups have access to power, not violent events."},
+     {t:"No data exist for this question", why:"There are event datasets for questions like this."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u12-q19", lesson:"e4u12-l3", level:1, q:"Which is an example of a transitional administration?", options:[
-     {t:"UNTAET in East Timor, 1999–2002", ok:true, why:"Right: the UN exercised governmental authority."},
-     {t:"UNTSO in the Middle East, 1948", why:"A traditional observer mission."},
-     {t:"UNFICYP in Cyprus", why:"A traditional buffer-zone mission."},
-     {t:"The Quad", why:"Not a peace operation."}]},
+     {t:"UNTAET in East Timor, 1999–2002", ok:true, why:"In East Timor, the UN itself governed the territory."},
+     {t:"UNTSO in the Middle East, 1948", why:"UNTSO is a traditional observer mission."},
+     {t:"UNFICYP in Cyprus", why:"UNFICYP is a traditional mission that watches a buffer zone."},
+     {t:"The Quad", why:"The Quad isn’t a peace operation."}]},
    {id:"e4u12-q20", lesson:"e4u12-l3", level:3, q:"A critic writes: “Peacekeeping fails: wars restart more often where the UN deploys.” What is the strongest methodological reply?", options:[
-     {t:"The UN deploys to harder cases, so raw comparisons are biased", ok:true, why:"Yes. This is Fortna’s selection argument; studies that account for it find that peacekeeping helps."},
-     {t:"Wars never restart where the UN deploys, so the claim is false", why:"False; some do."},
-     {t:"Peacekeeping cannot be studied", why:"It is studied extensively."},
-     {t:"The critic must be biased", why:"An ad hominem reply, not a methodological one."}]},
+     {t:"The UN deploys to harder cases, so raw comparisons are biased", ok:true, why:"Fortna made this argument about selection. Studies that account for it find that peacekeeping helps."},
+     {t:"Wars never restart where the UN deploys, so the claim is false", why:"Some wars do restart where the UN deploys, so this reply is false."},
+     {t:"Peacekeeping cannot be studied", why:"Researchers have studied peacekeeping extensively."},
+     {t:"The critic must be biased", why:"This reply attacks the person and doesn’t deal with the method."}]},
    {id:"e4u12-q21", lesson:"e4u12-l3", level:1, q:"What did Hultman, Kathman and Shannon (2013) find?", options:[
-     {t:"More UN troops are associated with fewer civilian deaths", ok:true, why:"Right: their 2013 study in the *American Journal of Political Science* found this for troops, and for UN police too."},
-     {t:"Peacekeepers increase civilian deaths", why:"The opposite of their finding."},
-     {t:"Only police matter, not troops", why:"They found that both troops and police were associated with fewer civilian deaths (observers were not)."},
+     {t:"More UN troops are associated with fewer civilian deaths", ok:true, why:"They reported this for troops, and for UN police too, in the *American Journal of Political Science* in 2013."},
+     {t:"Peacekeepers increase civilian deaths", why:"They found the opposite."},
+     {t:"Only police matter, not troops", why:"They found that both troops and police were associated with fewer civilian deaths. Observers weren’t."},
      {t:"Peacekeeping has no measurable effect", why:"They found clear associations."}]},
    {id:"e4u12-q22", lesson:"e4u12-l3", level:2, q:"Paris recommended “Institutionalization Before Liberalization.” What policy follows?", options:[
-     {t:"Build institutions first, and liberalize later", ok:true, why:"Right: build effective institutions before rapid elections and market reforms. Rushed liberalization could start conflict again in fragile states."},
-     {t:"Never hold elections after war", why:"He favored delaying and preparing, not abolishing, elections."},
-     {t:"Hold elections and open markets as soon as fighting stops", why:"The opposite of his advice."},
-     {t:"Let markets replace institutions", why:"Not his argument."}]},
+     {t:"Build institutions first, and liberalize later", ok:true, why:"Paris wanted effective institutions before rapid elections and market reforms. In a fragile state, rushed liberalization could start the conflict again."},
+     {t:"Never hold elections after war", why:"Paris wanted to delay and prepare elections, not to give them up."},
+     {t:"Hold elections and open markets as soon as fighting stops", why:"Paris advised the opposite."},
+     {t:"Let markets replace institutions", why:"Paris didn’t argue for this."}]},
    {id:"e4u12-q23", lesson:"e4u12-l3", level:1, q:"What is hybrid peace, in Mac Ginty’s sense?", options:[
-     {t:"A mix of international and local practices after intervention", ok:true, why:"Right: the mix of international and local practices, institutions and power that emerges after intervention (Mac Ginty, *Security Dialogue*, 2010)."},
-     {t:"A peace imposed by two great powers", why:"Not the concept."},
-     {t:"A peacekeeping mission run jointly by the UN and a regional body", why:"Joint missions are sometimes called “hybrid”, but Mac Ginty’s concept is the mix of practices that emerges after intervention."},
-     {t:"Peace between two hybrid regimes", why:"Not the concept."}]},
+     {t:"A mix of international and local practices after intervention", ok:true, why:"After an intervention, international and local practices, institutions and power mix, and a new kind of peace emerges (Mac Ginty, *Security Dialogue*, 2010)."},
+     {t:"A peace imposed by two great powers", why:"Mac Ginty’s concept isn’t about great powers."},
+     {t:"A peacekeeping mission run jointly by the UN and a regional body", why:"People sometimes call such joint missions “hybrid”. Mac Ginty means the mix of practices that emerges after an intervention."},
+     {t:"Peace between two hybrid regimes", why:"Mac Ginty’s concept isn’t about types of regimes."}]},
    {id:"e4u12-q24", lesson:"e4u12-l3", level:3, q:"Lucía’s report praises a donor for handing a peace project to “local partners” and then cutting its funding. A critic of the local turn would most likely say:", options:[
-     {t:"“Local ownership” can let outsiders shed cost and blame, and “the local” has its own elites", ok:true, why:"Yes. Local ownership can shift responsibility and cost away from outsiders, and local partners have their own elites and exclusions: the main warnings against romanticizing the local."},
-     {t:"Local partners should never be involved, because only outside experts can build lasting peace", why:"No critic in this debate argues that."},
-     {t:"Funding is irrelevant to peace", why:"Funding is part of the critique."},
-     {t:"The local turn requires military force", why:"Not part of the argument."}]},
+     {t:"“Local ownership” can let outsiders shed cost and blame, and “the local” has its own elites", ok:true, why:"The donor hands over the project and also the cost and the responsibility. The local partners have their own elites and exclusions, too. These are the main warnings against romanticizing the local."},
+     {t:"Local partners should never be involved, because only outside experts can build lasting peace", why:"No critic in this debate argues this."},
+     {t:"Funding is irrelevant to peace", why:"The critique is partly about funding, so critics don’t think that it’s irrelevant."},
+     {t:"The local turn requires military force", why:"The local turn doesn’t argue for military force."}]},
    {id:"e4u12-q25", lesson:"e4u12-l3", level:1, q:"How many Security Council resolutions make up the Women, Peace and Security agenda?", options:[
-     {t:"Ten", ok:true, why:"Right: ten resolutions, from 1325 (2000) to 2493 (2019)."},
-     {t:"One, resolution 1325", why:"Nine more followed."},
-     {t:"Three", why:"There are ten."},
-     {t:"Twenty-five", why:"There are ten."}]},
+     {t:"Ten", ok:true, why:"The first of the ten was 1325 (2000), and the last was 2493 (2019)."},
+     {t:"One, resolution 1325", why:"Resolution 1325 was the first, and more followed."},
+     {t:"Three", why:"There are more than three."},
+     {t:"Twenty-five", why:"There aren’t that many."}]},
    {id:"e4u12-q26", lesson:"e4u12-l3", level:2, q:"Which finding did Krause, Krause and Bränfors (2018) report?", options:[
-     {t:"Women signatories were linked to more durable peace", ok:true, why:"Right. Agreements signed by women delegates were linked to more durable peace, especially where the delegates had ties to women’s civil society (*International Interactions*, 2018)."},
-     {t:"Women are naturally more peaceful than men", why:"They made no such claim about nature; that view is criticized as essentialist."},
-     {t:"Women’s participation had no link to how long peace lasted", why:"The opposite of their finding."},
-     {t:"Only women mediators matter", why:"Their study focused on signatories and civil society links."}]},
+     {t:"Women signatories were linked to more durable peace", ok:true, why:"They reported this in *International Interactions* in 2018. The link was especially strong where the women who signed had ties to women’s civil society."},
+     {t:"Women are naturally more peaceful than men", why:"The authors didn’t say anything about women’s nature. Critics call that view essentialist."},
+     {t:"Women’s participation had no link to how long peace lasted", why:"They found the opposite."},
+     {t:"Only women mediators matter", why:"The study looked mainly at women who signed agreements, and at their links to civil society."}]},
    {id:"e4u12-q27", lesson:"e4u12-l3", level:2, q:"As of 2026, which statement about UNIFIL in Lebanon is accurate?", options:[
-     {t:"Its mandate was extended a final time, to December 31, 2026", ok:true, why:"Right: resolution 2790 (August 2025) extended it for a final time, with withdrawal within a year."},
-     {t:"It was expanded in 2025 into a transitional administration for the south", why:"No such decision was taken; it is winding down."},
-     {t:"It closed in 2023 at Lebanon’s request", why:"That describes MINUSMA in Mali."},
-     {t:"It has no end date", why:"Resolution 2790 set one."}]},
+     {t:"Its mandate was extended a final time, to December 31, 2026", ok:true, why:"Resolution 2790 (August 2025) extended the mandate for the last time, and the mission has to withdraw within a year after that."},
+     {t:"It was expanded in 2025 into a transitional administration for the south", why:"The Security Council didn’t decide this. The mission is winding down."},
+     {t:"It closed in 2023 at Lebanon’s request", why:"You’re thinking of MINUSMA in Mali."},
+     {t:"It has no end date", why:"Resolution 2790 set an end date."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u12-q28", lesson:"e4u12-l4", level:2, q:"A non-nuclear state complains that the nuclear-weapon states have not done enough to reduce their arsenals. Which NPT article is it invoking?", options:[
-     {t:"Article VI", ok:true, why:"Right: the commitment to negotiate in good faith on disarmament."},
-     {t:"Article IV", why:"That is the right to peaceful uses."},
-     {t:"Article X", why:"That is withdrawal."},
-     {t:"Article III", why:"That concerns safeguards."}]},
+     {t:"Article VI", ok:true, why:"In Article VI, the parties promise to negotiate in good faith on disarmament."},
+     {t:"Article IV", why:"Article IV is about the right to peaceful uses."},
+     {t:"Article X", why:"Article X is about withdrawal from the treaty."},
+     {t:"Article III", why:"Article III is about safeguards."}]},
    {id:"e4u12-q29", lesson:"e4u12-l4", level:1, q:"Which states with nuclear weapons have never joined the NPT?", options:[
-     {t:"India, Israel and Pakistan", ok:true, why:"Right. North Korea joined and announced its withdrawal in 2003."},
-     {t:"China, France and the United Kingdom", why:"All three are recognized nuclear-weapon states inside the NPT."},
-     {t:"Russia and the United States", why:"Both are parties."},
-     {t:"Japan and South Korea", why:"Both are non-nuclear-weapon states party to the NPT."}]},
+     {t:"India, Israel and Pakistan", ok:true, why:"North Korea also has nuclear weapons, but it did join. It announced its withdrawal in 2003."},
+     {t:"China, France and the United Kingdom", why:"All three are in the NPT as recognized nuclear-weapon states."},
+     {t:"Russia and the United States", why:"Both states are parties to the NPT."},
+     {t:"Japan and South Korea", why:"Both states are parties to the NPT, and neither has nuclear weapons."}]},
    {id:"e4u12-q30", lesson:"e4u12-l4", level:1, q:"When did the TPNW enter into force?", options:[
-     {t:"January 22, 2021", ok:true, why:"Right, 90 days after the 50th ratification."},
-     {t:"July 7, 2017", why:"That is when it was adopted."},
-     {t:"1970", why:"That is the NPT."},
-     {t:"It has not entered into force", why:"It has, since 2021."}]},
+     {t:"January 22, 2021", ok:true, why:"The treaty entered into force 90 days after the 50th ratification."},
+     {t:"July 7, 2017", why:"On this day, the treaty was adopted."},
+     {t:"1970", why:"The NPT entered into force in 1970."},
+     {t:"It has not entered into force", why:"The treaty is already in force."}]},
    {id:"e4u12-q31", lesson:"e4u12-l4", level:3, q:"Dmitri writes: “The TPNW proves that nuclear deterrence is immoral.” How should he revise it for a neutral seminar paper?", options:[
-     {t:"Attribute the views: supporters call the weapons inhumane; nuclear-armed states say deterrence keeps them safe", ok:true, why:"Yes. Supporters argue the weapons are unacceptable on humanitarian grounds; nuclear-armed states and allies argue deterrence keeps them secure. A treaty is evidence of states’ positions, not proof of a moral claim."},
-     {t:"Keep it, since the treaty is now international law and so settles the moral question for every state", why:"It binds only its parties and cannot settle a moral debate."},
-     {t:"Replace it with “the TPNW is meaningless”", why:"Equally one-sided."},
-     {t:"Delete all mention of the TPNW and of the moral debate, since a neutral paper should avoid all contested topics", why:"Omission is not neutrality."}]},
+     {t:"Attribute the views: supporters call the weapons inhumane; nuclear-armed states say deterrence keeps them safe", ok:true, why:"Supporters argue that the weapons are unacceptable on humanitarian grounds, and nuclear-armed states and their allies argue that deterrence keeps them secure. A treaty shows what states think, but it can’t prove a moral claim."},
+     {t:"Keep it, since the treaty is now international law and so settles the moral question for every state", why:"The treaty binds only its parties, and it can’t settle a moral debate."},
+     {t:"Replace it with “the TPNW is meaningless”", why:"This sentence is just as one-sided."},
+     {t:"Delete all mention of the TPNW and of the moral debate, since a neutral paper should avoid all contested topics", why:"If you leave out a contested topic, your paper doesn’t become neutral."}]},
    {id:"e4u12-q32", lesson:"e4u12-l4", level:2, q:"India and Pakistan, both nuclear-armed, fought a limited conflict at Kargil in 1999. Which concept do scholars often use to discuss this?", options:[
-     {t:"The stability–instability paradox", ok:true, why:"Right: nuclear stability may make limited conflict more thinkable."},
-     {t:"The nuclear taboo", why:"Relevant to non-use, but not the usual explanation for limited conventional conflict."},
-     {t:"Hub and spoke", why:"An alliance structure."},
-     {t:"The resource curse", why:"A civil war concept about natural resources, unrelated to nuclear dyads."}]},
+     {t:"The stability–instability paradox", ok:true, why:"Because nuclear weapons make a big war unlikely, a limited conflict may seem more thinkable."},
+     {t:"The nuclear taboo", why:"The taboo helps to explain why nuclear weapons aren’t used. It isn’t the usual explanation for a limited conventional conflict."},
+     {t:"Hub and spoke", why:"Hub and spoke describes a system of alliances."},
+     {t:"The resource curse", why:"The resource curse is about natural resources and civil war. It has nothing to do with two nuclear-armed rivals."}]},
    {id:"e4u12-q33", lesson:"e4u12-l4", level:1, q:"Which states withdrew from the Mine Ban Convention with effect in December 2025?", options:[
-     {t:"Estonia, Latvia and Lithuania", ok:true, why:"Right; Finland and Poland followed in early 2026."},
-     {t:"Canada and Norway", why:"Both were champions of the ban."},
-     {t:"Japan and South Korea", why:"Japan is a party and did not withdraw; South Korea has not joined."},
-     {t:"Brazil and Mexico", why:"Not among the withdrawing states."}]},
+     {t:"Estonia, Latvia and Lithuania", ok:true, why:"Finland and Poland followed in early 2026."},
+     {t:"Canada and Norway", why:"Canada and Norway both championed the ban."},
+     {t:"Japan and South Korea", why:"Japan is a party and didn’t withdraw. South Korea hasn’t joined."},
+     {t:"Brazil and Mexico", why:"Neither of these states withdrew."}]},
    {id:"e4u12-q34", lesson:"e4u12-l4", level:2, q:"What does the Arms Trade Treaty require of exporting states?", options:[
-     {t:"Not to authorize transfers for genocide or certain war crimes", ok:true, why:"Right (Articles 6 and 7). Exporting states must also assess the risks of each export."},
-     {t:"To stop all arms exports", why:"It regulates, not bans, the trade."},
-     {t:"To export arms only to democracies with good human rights records", why:"No such rule."},
-     {t:"To register all civilian firearms", why:"Domestic ownership is outside its scope."}]},
+     {t:"Not to authorize transfers for genocide or certain war crimes", ok:true, why:"You can find this in Articles 6 and 7. Exporting states also have to assess the risks of each export."},
+     {t:"To stop all arms exports", why:"The treaty regulates the arms trade, but it doesn’t ban it."},
+     {t:"To export arms only to democracies with good human rights records", why:"The treaty has no such rule."},
+     {t:"To register all civilian firearms", why:"The treaty doesn’t cover who owns weapons within a country."}]},
    {id:"e4u12-q35", lesson:"e4u12-l4", level:3, q:"Suppose a blogger in November 2026 writes: “The UN has banned killer robots.” What is accurate?", options:[
-     {t:"No ban treaty exists; a CCW expert group adopted a report on a possible instrument in 2026", ok:true, why:"Yes. The report (September 2026) sets out a two-tier approach without prejudging its legal nature. In November 2026 the CCW Review Conference did not agree to negotiate a binding treaty; it gave the experts two more years to develop an instrument."},
-     {t:"The General Assembly adopted a binding ban treaty in 2023, and it entered into force in 2026", why:"Assembly resolutions on LAWS are not binding bans."},
-     {t:"The ICRC banned them", why:"The ICRC is not a law-making body; it called for a treaty."},
-     {t:"Autonomous weapons have never been discussed internationally", why:"Talks under the CCW date from 2014."}]},
+     {t:"No ban treaty exists; a CCW expert group adopted a report on a possible instrument in 2026", ok:true, why:"The report (September 2026) sets out a two-tier approach without prejudging its legal nature. In November 2026, the CCW Review Conference didn’t agree to negotiate a binding treaty. It gave the experts two more years to develop an instrument."},
+     {t:"The General Assembly adopted a binding ban treaty in 2023, and it entered into force in 2026", why:"The General Assembly has passed resolutions on LAWS, but they aren’t binding bans."},
+     {t:"The ICRC banned them", why:"The ICRC can’t make laws. It called for a treaty."},
+     {t:"Autonomous weapons have never been discussed internationally", why:"States have held talks on this under the CCW since 2014."}]},
    {id:"e4u12-q36", lesson:"e4u12-l4", level:2, q:"According to Jones and Libicki’s RAND study (2008), what ended relatively few terrorist groups?", options:[
-     {t:"Military force", ok:true, why:"Right. Most groups ended by entering politics or through policing and intelligence."},
-     {t:"Policing and intelligence", why:"This was one of the most common endings."},
-     {t:"Joining the political process", why:"This was among the most common endings."},
-     {t:"The study found no patterns", why:"It found clear patterns."}]},
+     {t:"Military force", ok:true, why:"Most groups ended because they entered politics, or because of policing and intelligence."},
+     {t:"Policing and intelligence", why:"Policing and intelligence were behind many of the endings in the study."},
+     {t:"Joining the political process", why:"Many groups in the study ended by joining the political process."},
+     {t:"The study found no patterns", why:"The study found clear patterns."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u12-q37", lesson:"e4u12-l5", level:1, q:"Which arrangement is a “spoke” of the US hub-and-spoke system?", options:[
-     {t:"The US–Philippines Mutual Defense Treaty (1951)", ok:true, why:"Right: a bilateral treaty with Washington."},
-     {t:"The ASEAN Regional Forum", why:"An inclusive multilateral forum."},
-     {t:"The East Asia Summit", why:"A leaders’ forum."},
-     {t:"The China–North Korea treaty of 1961", why:"A bilateral treaty outside the US system."}]},
+     {t:"The US–Philippines Mutual Defense Treaty (1951)", ok:true, why:"A spoke is a bilateral treaty with Washington, and this is one of them."},
+     {t:"The ASEAN Regional Forum", why:"The ASEAN Regional Forum is an inclusive multilateral forum."},
+     {t:"The East Asia Summit", why:"The East Asia Summit is a forum for leaders."},
+     {t:"The China–North Korea treaty of 1961", why:"The US isn’t part of this treaty, so it’s outside the US system."}]},
    {id:"e4u12-q38", lesson:"e4u12-l5", level:2, q:"Cha’s “powerplay” explains bilateral US alliances in Asia mainly as:", options:[
-     {t:"A way for Washington to control and restrain its allies", ok:true, why:"Right: control of allies, restraining them from dragging the US into wars, is the core of his argument."},
-     {t:"A result of Asian states refusing all alliances", why:"Not his argument."},
-     {t:"A product of shared identity between the US and its Asian allies", why:"Hemmer and Katzenstein argued the reverse: a lack of shared identity."},
-     {t:"An accident of geography only", why:"Cha stressed deliberate strategy."}]},
+     {t:"A way for Washington to control and restrain its allies", ok:true, why:"Cha argues that Washington wanted control over its allies, so that they couldn’t drag the US into wars."},
+     {t:"A result of Asian states refusing all alliances", why:"Cha didn’t argue this."},
+     {t:"A product of shared identity between the US and its Asian allies", why:"Hemmer and Katzenstein argued the reverse: there was no shared identity."},
+     {t:"An accident of geography only", why:"Cha stressed that this was a deliberate strategy."}]},
    {id:"e4u12-q39", lesson:"e4u12-l5", level:1, q:"How many participants does the ASEAN Regional Forum have?", options:[
-     {t:"27", ok:true, why:"Right: ASEAN members plus its dialogue partners and others."},
-     {t:"10", why:"That was ASEAN’s membership before Timor-Leste joined in 2025."},
-     {t:"18", why:"That is the size of the East Asia Summit before Timor-Leste’s admission to ASEAN."},
-     {t:"193", why:"That is UN membership."}]},
+     {t:"27", ok:true, why:"The forum includes ASEAN’s members, its dialogue partners and others."},
+     {t:"10", why:"ASEAN itself had 10 members before Timor-Leste joined in 2025."},
+     {t:"18", why:"The East Asia Summit had 18 members before Timor-Leste joined ASEAN."},
+     {t:"193", why:"The UN has 193 members."}]},
    {id:"e4u12-q40", lesson:"e4u12-l5", level:3, q:"Oluwaseun argues that ASEAN forums are “just talk”. Which response draws on research rather than opinion?", options:[
-     {t:"Johnston (2008) found the ARF changed Chinese officials’ thinking; Jones and Smith (2007) disagreed", ok:true, why:"Yes: evidence on both sides, attributed. Johnston found that taking part in the ARF and similar bodies changed Chinese officials’ thinking about multilateral security; Jones and Smith argued such forums make process, not progress."},
-     {t:"ASEAN forums are obviously successful, since they meet every year and bring all the major powers together", why:"An assertion: meeting often is not evidence of effect."},
-     {t:"ASEAN forums are obviously useless, since anyone can see that the region’s disputes have not been solved", why:"Also an assertion, not research."},
-     {t:"No one has studied ASEAN forums", why:"False: a large literature exists on both sides."}]},
+     {t:"Johnston (2008) found the ARF changed Chinese officials’ thinking; Jones and Smith (2007) disagreed", ok:true, why:"This reply gives evidence for both sides and names the authors. Johnston found that taking part in the ARF and similar bodies changed how Chinese officials thought about multilateral security. Jones and Smith argued that such forums make process, not progress."},
+     {t:"ASEAN forums are obviously successful, since they meet every year and bring all the major powers together", why:"This is only an assertion. The forums meet often, but that doesn’t show that they have an effect."},
+     {t:"ASEAN forums are obviously useless, since anyone can see that the region’s disputes have not been solved", why:"This is only an assertion, too, and it doesn’t use any research."},
+     {t:"No one has studied ASEAN forums", why:"There’s a large literature on ASEAN forums, with arguments on both sides."}]},
    {id:"e4u12-q41", lesson:"e4u12-l5", level:1, q:"What does AUKUS aim to give Australia under its first pillar?", options:[
-     {t:"Nuclear-powered, conventionally armed submarines", ok:true, why:"Right: nuclear-powered, not nuclear-armed."},
-     {t:"Nuclear weapons", why:"AUKUS does not provide nuclear weapons."},
-     {t:"Aircraft carriers", why:"Not part of AUKUS."},
-     {t:"A seat on the Security Council", why:"Unrelated: AUKUS is about capabilities."}]},
+     {t:"Nuclear-powered, conventionally armed submarines", ok:true, why:"The submarines will run on nuclear power, but they won’t carry nuclear weapons."},
+     {t:"Nuclear weapons", why:"AUKUS doesn’t provide any nuclear weapons."},
+     {t:"Aircraft carriers", why:"Aircraft carriers aren’t part of AUKUS."},
+     {t:"A seat on the Security Council", why:"AUKUS is about military capabilities and has nothing to do with the Security Council."}]},
    {id:"e4u12-q42", lesson:"e4u12-l5", level:2, q:"Which statement about the Korean Armistice Agreement is accurate?", options:[
-     {t:"It was signed in July 1953; South Korea did not sign it", ok:true, why:"Right: signed on July 27, 1953, by the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. It is an armistice, with no peace treaty since."},
-     {t:"It was a full peace treaty", why:"It is an armistice; no peace treaty has followed."},
-     {t:"South Korea and North Korea signed it alone, without outside powers", why:"South Korea did not sign."},
-     {t:"It was signed in 1950", why:"The war began in 1950; the armistice came in 1953."}]},
+     {t:"It was signed in July 1953; South Korea did not sign it", ok:true, why:"The UN Command, the Korean People’s Army and the Chinese People’s Volunteers signed it on July 27, 1953. It’s only an armistice, and there’s been no peace treaty since."},
+     {t:"It was a full peace treaty", why:"The agreement is an armistice, and no peace treaty has followed."},
+     {t:"South Korea and North Korea signed it alone, without outside powers", why:"South Korea didn’t sign the armistice."},
+     {t:"It was signed in 1950", why:"The war began in 1950, and the armistice came in 1953."}]},
    {id:"e4u12-q43", lesson:"e4u12-l5", level:3, q:"Which sentence on cross-Strait relations is accurate and neutral?", options:[
-     {t:"“The PRC says Taiwan is part of China; Taiwan’s government says the ROC is sovereign and not subordinate to the PRC.”", ok:true, why:"Each position is attributed. The PRC also says it seeks reunification."},
-     {t:"“Taiwan is a province of China.”", why:"One side’s position stated as fact."},
-     {t:"“Taiwan is an independent country recognized by most states.”", why:"Inaccurate: 12 states recognized the ROC as of mid-2026, and the status claim is one side’s."},
-     {t:"“The United States formally recognizes Taiwan as a sovereign state and keeps official diplomatic relations with Taipei.”", why:"Inaccurate: the US recognizes the PRC and keeps unofficial ties with Taiwan."}]},
+     {t:"“The PRC says Taiwan is part of China; Taiwan’s government says the ROC is sovereign and not subordinate to the PRC.”", ok:true, why:"The sentence says who holds each position. The PRC also says that it seeks reunification."},
+     {t:"“Taiwan is a province of China.”", why:"This sentence states one side’s position as fact."},
+     {t:"“Taiwan is an independent country recognized by most states.”", why:"As of mid-2026, 12 states recognized the ROC, so “most states” is wrong. The claim about Taiwan’s status is also one side’s position."},
+     {t:"“The United States formally recognizes Taiwan as a sovereign state and keeps official diplomatic relations with Taipei.”", why:"The US recognizes the PRC and keeps unofficial ties with Taiwan."}]},
    {id:"e4u12-q44", lesson:"e4u12-l5", level:2, q:"A coast guard vessel blocks a supply mission to a disputed reef using water cannon, without firing weapons. Analysts would most likely call this:", options:[
-     {t:"Gray-zone activity", ok:true, why:"Right: coercion below the threshold of armed conflict."},
-     {t:"An interstate war", why:"No armed conflict at that level is involved."},
-     {t:"Peacekeeping", why:"Not a peace operation."},
-     {t:"A securitizing move", why:"That is a speech act; this is a physical action at sea."}]},
+     {t:"Gray-zone activity", ok:true, why:"The coast guard uses coercion, but stays below the threshold of armed conflict."},
+     {t:"An interstate war", why:"The two sides aren’t in an armed conflict at that level."},
+     {t:"Peacekeeping", why:"The coast guard isn’t part of a peace operation."},
+     {t:"A securitizing move", why:"A securitizing move is a speech act, but this is a physical action at sea."}]},
    {id:"e4u12-q45", lesson:"e4u12-l5", level:2, q:"As of mid-2026, what was the status of the ASEAN–China code of conduct for the South China Sea?", options:[
-     {t:"Still under negotiation", ok:true, why:"Right. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship, as reported around the May 2026 summit. It was still not concluded after the ASEAN meetings in Manila in mid-November 2026."},
-     {t:"Signed and in force since 2002", why:"2002 was the non-binding Declaration on the Conduct of Parties."},
-     {t:"Abandoned in 2016", why:"Talks continued after 2016."},
-     {t:"Replaced by the Quad", why:"The Quad is unrelated to the code."}]}
+     {t:"Still under negotiation", ok:true, why:"The Philippines aimed to conclude it while it chaired ASEAN in 2026, as reported around the May 2026 summit. After the ASEAN meetings in Manila in mid-November 2026, it still wasn’t concluded."},
+     {t:"Signed and in force since 2002", why:"In 2002, the two sides signed the Declaration on the Conduct of Parties, which isn’t binding."},
+     {t:"Abandoned in 2016", why:"The talks went on after 2016."},
+     {t:"Replaced by the Quad", why:"The Quad has nothing to do with the code."}]}
   ]
 });

@@ -49,20 +49,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5 units",
-     "why": "5 is the rate, not the amount."
+     "why": "5 is the rate in percent. The question asks how many units you get."
     },
     {
      "t": "1.50 units",
-     "why": "That’s 0.5%. Check the zeros."
+     "why": "1.50 is 0.5% of 300. Check the zeros."
     },
     {
      "t": "15 units",
      "ok": true,
-     "why": "300 × 0.05 = 15."
+     "why": "5% of 300 is 300 × 0.05 = 15."
     },
     {
      "t": "315 units",
-     "why": "That’s the balance after one year."
+     "why": "315 is your balance after one year. The question asks only for the interest."
     }
    ]
   },
@@ -75,19 +75,19 @@ ICA.addUnit({
     {
      "t": "The deductible",
      "ok": true,
-     "why": "It’s also called the excess."
+     "why": "You pay the deductible yourself before the insurer pays. It’s also called the excess."
     },
     {
      "t": "The premium",
-     "why": "That’s the price of the insurance."
+     "why": "The premium is the price that you pay for the insurance."
     },
     {
      "t": "The limit",
-     "why": "That’s the most the insurer pays."
+     "why": "The limit is the most that the insurer pays."
     },
     {
      "t": "The policy",
-     "why": "That’s the contract."
+     "why": "The policy is the whole contract with the insurer."
     }
    ]
   },
@@ -99,20 +99,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The money that arrives in your account",
-     "why": "That’s net pay."
+     "why": "The money that arrives in your account is your net pay."
     },
     {
      "t": "The pay after tax, but before rent and other bills",
-     "why": "Tax isn’t taken off yet."
+     "why": "With gross pay, tax hasn’t been taken off yet."
     },
     {
      "t": "The pay with a yearly bonus",
-     "why": "A bonus would be named separately."
+     "why": "The ad would mention a bonus separately."
     },
     {
      "t": "The pay before tax and other deductions",
      "ok": true,
-     "why": "You’ll receive less than this."
+     "why": "Tax and other deductions still come off, so you’ll receive less than 1,800."
     }
    ]
   },
@@ -124,20 +124,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“I’ll send half now and half later.”",
-     "why": "Half is also gone."
+     "why": "The half that you send now would be gone too."
     },
     {
      "t": "“I never send money to people I haven’t met.”",
      "ok": true,
-     "why": "A rule needs no discussion."
+     "why": "If you have a firm rule, you don’t have to discuss each case."
     },
     {
      "t": "“Please send me a photo of the ticket and the receipt first.”",
-     "why": "A photo is easy to fake."
+     "why": "It’s easy to fake a photo of a ticket or a receipt."
     },
     {
      "t": "“Is a gift card okay for you?”",
-     "why": "It’s one of the hardest payments to get back."
+     "why": "A gift card is one of the hardest payments to get back."
     }
    ]
   },
@@ -149,20 +149,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "560 units",
-     "why": "You left out the interest of 12."
+     "why": "You left out this month’s interest, which is 12."
     },
     {
      "t": "548 units",
-     "why": "The interest is added, not subtracted."
+     "why": "You subtracted the interest, but it’s added to the debt."
     },
     {
      "t": "652 units",
-     "why": "The payment makes the debt smaller."
+     "why": "You added the payment, but it makes the debt smaller."
     },
     {
      "t": "572 units",
      "ok": true,
-     "why": "600 + 12 − 40 = 572."
+     "why": "The interest is 600 × 0.02 = 12, so you still owe 600 + 12 − 40 = 572."
     }
    ]
   },
@@ -175,19 +175,19 @@ ICA.addUnit({
     {
      "t": "4.4%",
      "ok": true,
-     "why": "The tax is 400, and 400 ÷ 9,000 is about 0.044."
+     "why": "The tax is 10% of 4,000, so 400. And 400 ÷ 9,000 is about 0.044, or 4.4%."
     },
     {
      "t": "10.0%",
-     "why": "That’s the rate for the upper part only."
+     "why": "10% is only the rate for the part above 5,000."
     },
     {
      "t": "5.0%",
-     "why": "The tax is 400, and you need its share of 9,000."
+     "why": "The tax is 400. Work out what share of 9,000 that is."
     },
     {
      "t": "44.4%",
-     "why": "4,000 ÷ 9,000 is the part that’s taxed, not the tax."
+     "why": "You divided 4,000 by 9,000. But 4,000 is the part that’s taxed, not the tax itself."
     }
    ]
   },
@@ -199,20 +199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "June 30",
-     "why": "That’s the last day of the contract."
+     "why": "June 30 is the last day of the contract, so it’s too late to cancel."
     },
     {
      "t": "June 15",
-     "why": "That’s only half a month before."
+     "why": "June 15 is only half a month before the end."
     },
     {
      "t": "May 20",
      "ok": true,
-     "why": "It’s early enough, with a few days extra."
+     "why": "May 20 is more than a month before the end, with a few days to spare."
     },
     {
      "t": "July 1",
-     "why": "It has already renewed."
+     "why": "By July 1, the contract has already renewed."
     }
    ]
   },
@@ -224,20 +224,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Y, because its payment is lower",
-     "why": "It also gives you less at the start."
+     "why": "The payment for Y is lower, but you also receive less at the start."
     },
     {
      "t": "X, by 10 units",
      "ok": true,
-     "why": "X costs 40, and Y costs 50."
+     "why": "X costs 540 − 500 = 40, and Y costs 530 − 480 = 50."
     },
     {
      "t": "Y, by 10 units",
-     "why": "530 − 480 = 50, and 540 − 500 = 40."
+     "why": "You mixed them up. Y costs 530 − 480 = 50, and X costs 540 − 500 = 40."
     },
     {
      "t": "They cost the same",
-     "why": "Compare 40 with 50."
+     "why": "Work out both costs. X costs 40, and Y costs 50."
     }
    ]
   },
@@ -250,19 +250,19 @@ ICA.addUnit({
     {
      "t": "“I can pay 70 now and 50 on May 10. Please confirm.”",
      "ok": true,
-     "why": "It has sums, a date and a request for an answer."
+     "why": "The lender sees two sums and a date, and is asked to confirm the plan."
     },
     {
      "t": "“I’m sorry, life is very hard at the moment, please understand.”",
-     "why": "It’s honest, but the lender doesn’t know what comes next."
+     "why": "The message is honest, but the lender doesn’t learn what will happen next."
     },
     {
      "t": "“I’ll pay everything as soon as I possibly can.”",
-     "why": "There’s no sum and no date."
+     "why": "The lender doesn’t get a sum or a date."
     },
     {
      "t": "No message, and 70 units without a word",
-     "why": "They may add a late fee, because they don’t know the plan."
+     "why": "The lender doesn’t know about your plan and may add a late fee."
     }
    ]
   },
@@ -274,20 +274,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which policy has the nicest brochure?",
-     "why": "It says nothing about the cover."
+     "why": "A nice brochure doesn’t tell you what the policy covers."
     },
     {
      "t": "Which policy pays for the smallest losses?",
-     "why": "Those fit the emergency fund."
+     "why": "The family can pay for small losses from the emergency fund."
     },
     {
      "t": "Which policy did the neighbors choose?",
-     "why": "The neighbors may have other risks."
+     "why": "The neighbors may have different risks."
     },
     {
      "t": "Which loss could we never pay for ourselves?",
      "ok": true,
-     "why": "That’s where insurance does the most."
+     "why": "Insurance helps most with a loss that the family could never pay for alone."
     }
    ]
   },
@@ -299,20 +299,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because 20 is more than 14",
-     "why": "That’s only the limit for changing your mind."
+     "why": "The 14 days are only the limit for changing your mind."
     },
     {
      "t": "Changing your mind and a faulty product",
      "ok": true,
-     "why": "A faulty product is a different right, and it usually lasts longer."
+     "why": "When a product is faulty, you have a different right, and it usually lasts longer than 14 days."
     },
     {
      "t": "Business days and calendar days",
-     "why": "That wouldn’t matter for a broken product."
+     "why": "The way you count the days doesn’t matter if the product is broken."
     },
     {
      "t": "The rules for shops and for museums",
-     "why": "Both sell under the same kind of rules."
+     "why": "Shops and museums both sell under the same kind of rules."
     }
    ]
   },
@@ -324,20 +324,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Looking at the chart for another week",
-     "why": "Whoever owns the app also draws the chart."
+     "why": "The people who own the app also draw the chart, so it can show anything."
     },
     {
      "t": "Asking the helpful person in the chat how the profit was made",
-     "why": "That person may be part of the scam."
+     "why": "The person in the chat may be part of the scam."
     },
     {
      "t": "Withdrawing all of it, and paying no fee for that",
      "ok": true,
-     "why": "If money is real, it can leave without a new payment."
+     "why": "If the money is real, you can take it out without paying something first."
     },
     {
      "t": "Putting in a little more to see it grow",
-     "why": "That’s just what a scam wants."
+     "why": "A scam wants you to put in more and more money."
     }
    ]
   }
@@ -637,23 +637,23 @@ ICA.addUnit({
      "answer": 80,
      "tol": 0,
      "unit": "units",
-     "why": "800 × 0.05 = 40 a year, and 40 × 2 = 80.",
+     "why": "You get 800 × 0.05 = 40 a year, and 40 × 2 = 80 in two years.",
      "wrongs": [
       {
        "v": 40,
-       "why": "That’s one year. The loan runs for two."
+       "why": "40 is the interest for one year, but the loan runs for two."
       },
       {
        "v": 82,
-       "why": "That’s compound interest. With simple interest, only the 800 counts."
+       "why": "You worked out compound interest. With simple interest, you only count interest on the 800."
       },
       {
        "v": 880,
-       "why": "That’s the loan and the interest together. The question asks for the interest."
+       "why": "880 is the loan and the interest together. The question asks only for the interest."
       },
       {
        "v": 800,
-       "why": "Check the zeros: 5% is 0.05, not 0.5."
+       "why": "Check the zeros. 5% is 0.05, not 0.5."
       }
      ],
      "hint2": "First find the interest for one year."
@@ -666,19 +666,19 @@ ICA.addUnit({
      "answer": 242,
      "tol": 0,
      "unit": "units",
-     "why": "200 × 1.10 = 220, and 220 × 1.10 = 242.",
+     "why": "After one year you have 200 × 1.10 = 220. After two years it’s 220 × 1.10 = 242.",
      "wrongs": [
       {
        "v": 240,
-       "why": "That’s simple interest. In year 2, the first 20 units earn interest too."
+       "why": "You worked out simple interest. With compound interest, the first 20 units earn interest too in year 2."
       },
       {
        "v": 220,
-       "why": "That’s after one year."
+       "why": "220 is the balance after one year. The question asks about two."
       },
       {
        "v": 42,
-       "why": "That’s only the interest. The question asks for the whole balance."
+       "why": "42 is only the interest. The question asks for the whole balance."
       }
      ],
      "hint2": "Multiply by 1.10, twice."
@@ -696,27 +696,27 @@ ICA.addUnit({
       {
        "t": "I put money into a savings account that pays 2%",
        "b": 0,
-       "why": "The bank uses your money for a time."
+       "why": "The bank uses your money for a time, so it pays you interest."
       },
       {
        "t": "I pay for a phone in 12 parts, at 15% a year",
        "b": 1,
-       "why": "The seller or a lender waits for the money."
+       "why": "The seller or a lender has to wait for the money, so you pay them interest."
       },
       {
        "t": "I leave a part of my card bill unpaid",
        "b": 1,
-       "why": "The unpaid part is a loan."
+       "why": "The unpaid part of your card bill is a loan to you."
       },
       {
        "t": "I buy a government bond",
        "b": 0,
-       "why": "You lend to the government, so it pays you."
+       "why": "When you buy a bond, you lend money to the government, so it pays you."
       },
       {
        "t": "I take a student loan with interest",
        "b": 1,
-       "why": "You use the lender’s money for a time."
+       "why": "You use the lender’s money for a time, so you pay for it."
       }
      ]
     },
@@ -728,20 +728,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A, because 2% is a much smaller number than 22%",
-       "why": "The two rates have different periods."
+       "why": "One rate is for a month and the other is for a year, so you can’t compare the numbers directly."
       },
       {
        "t": "B, because 2% a month is more than 24% a year",
        "ok": true,
-       "why": "2 × 12 is 24 already, and interest on interest adds a little."
+       "why": "2% × 12 is already 24% a year, and interest on interest adds a little more."
       },
       {
        "t": "They cost the same",
-       "why": "22% and 24% or more aren’t the same."
+       "why": "Lender A costs 24% a year or a little more, and lender B costs 22%."
       },
       {
        "t": "Nobody can compare a month with a year",
-       "why": "You can: turn the monthly rate into a yearly one."
+       "why": "You can compare them if you turn the monthly rate into a yearly one."
       }
      ]
     },
@@ -754,22 +754,22 @@ ICA.addUnit({
       [
        "*Murabaha*",
        "The bank buys the thing and sells it to you at a known, higher price",
-       "The extra is agreed at the start."
+       "You and the bank agree on the extra amount at the start."
       ],
       [
        "*Ijara*",
        "The bank buys the thing and rents it to you",
-       "You pay for using it."
+       "The thing belongs to the bank, and you pay for using it."
       ],
       [
        "*Musharaka*",
        "Both sides put in money and share profit or loss",
-       "It’s a partnership."
+       "You and the bank are partners, so you share what happens."
       ],
       [
        "An ordinary loan with interest",
        "You pay a percentage for the time you use the money",
-       "The price follows the amount and the time."
+       "The price depends on how much you borrow and for how long."
       ]
      ]
     },
@@ -783,31 +783,31 @@ ICA.addUnit({
       {
        "t": "Borrow 500 units.",
        "flag": false,
-       "why": "The amount is clear."
+       "why": "You know how much you can borrow."
       },
       " ",
       {
        "t": "Interest: only 2.9%.",
        "flag": true,
-       "why": "Per month or per year?"
+       "why": "The ad doesn’t say whether it’s 2.9% per month or per year."
       },
       " ",
       {
        "t": "You pay it back in 10 monthly parts.",
        "flag": false,
-       "why": "The time is clear."
+       "why": "You know how many months you’ll be paying."
       },
       " ",
       {
        "t": "A small service fee is added.",
        "flag": true,
-       "why": "How small? The fee is part of the price."
+       "why": "The ad doesn’t say how high the fee is, and it’s part of the price."
       },
       " ",
       {
        "t": "The first part is due on March 1, 2027.",
        "flag": false,
-       "why": "A clear date."
+       "why": "You know the day, the month and the year of the first payment."
       }
      ]
     },
@@ -1227,19 +1227,19 @@ ICA.addUnit({
      "answer": 75,
      "tol": 0,
      "unit": "units",
-     "why": "10 × 56 = 560, and 560 + 15 = 575. Then 575 − 500 = 75.",
+     "why": "You pay 10 × 56 = 560 plus the fee of 15, so 575. You received 500, so the loan costs 75.",
      "wrongs": [
       {
        "v": 575,
-       "why": "That’s the total you pay. Subtract the 500 that you received."
+       "why": "575 is the total that you pay. Subtract the 500 that you received."
       },
       {
        "v": 60,
-       "why": "You left out the fee."
+       "why": "You left out the fee of 15."
       },
       {
        "v": 15,
-       "why": "That’s only the fee. The payments are more than 500 too."
+       "why": "15 is only the fee. Your payments also add up to more than 500."
       }
      ],
      "hint2": "Add everything you pay. Then subtract what you received."
@@ -1253,19 +1253,19 @@ ICA.addUnit({
       {
        "t": "16 units",
        "ok": true,
-       "why": "The interest is 16, so 16 of the 32 are left for the debt."
+       "why": "The interest is 800 × 0.02 = 16, so only 16 of the 32 units make the debt smaller."
       },
       {
        "t": "32 units",
-       "why": "The interest of 16 is added too."
+       "why": "This month’s interest of 16 is added to the debt too."
       },
       {
        "t": "48 units",
-       "why": "The interest makes the debt bigger, so you can’t add it to the payment."
+       "why": "You added the interest to the payment, but interest makes the debt bigger."
       },
       {
        "t": "It isn’t smaller at all",
-       "why": "32 is more than the interest of 16, so a part does help."
+       "why": "The payment of 32 is more than the interest of 16, so a part of it does help."
       }
      ]
     },
@@ -1282,32 +1282,32 @@ ICA.addUnit({
       {
        "t": "Writing all debts on one page",
        "b": 0,
-       "why": "Now you know the size and the dates."
+       "why": "When everything is on one page, you know how much you owe and when."
       },
       {
        "t": "Taking a two-week loan to pay another two-week loan",
        "b": 1,
-       "why": "The old cost stays, and a new one begins."
+       "why": "You still have the cost of the old loan, and now you pay for a new one too."
       },
       {
        "t": "Writing to the lender before the due date",
        "b": 0,
-       "why": "Early contact leaves more choices."
+       "why": "If you contact the lender early, you usually have more choices."
       },
       {
        "t": "Paying a stranger who promises to erase the debt",
        "b": 1,
-       "why": "Real advice services don’t need a payment first."
+       "why": "Real advice services don’t ask you to pay first."
       },
       {
        "t": "Asking for the new plan in writing",
        "b": 0,
-       "why": "Both sides can check it later."
+       "why": "With a written plan, both sides can check it later."
       },
       {
        "t": "Signing a new loan because the monthly payment looks low",
        "b": 1,
-       "why": "The total may be much higher."
+       "why": "The monthly payment is low, but the total may be much higher."
       }
      ]
     },
@@ -1319,23 +1319,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "List every debt with its rate and date",
-       "why": "You can’t plan what you can’t see."
+       "why": "You can’t make a plan until you know all your debts."
       },
       {
        "t": "Set aside money for food, home and energy",
-       "why": "The basics come first."
+       "why": "You need food, a home and energy first, so keep that money separate."
       },
       {
        "t": "Work out what is left for the lenders",
-       "why": "Now you know what you can really offer."
+       "why": "Now you know how much you can really offer."
       },
       {
        "t": "Write to the lenders with that offer",
-       "why": "The offer fits your numbers."
+       "why": "Your offer fits your numbers, so you can keep to it."
       },
       {
        "t": "Save their written answers",
-       "why": "They show what was agreed."
+       "why": "If there’s a question later, the answers show what you agreed on."
       }
      ]
     },
@@ -1348,22 +1348,22 @@ ICA.addUnit({
       [
        "Collateral",
        "A thing the lender can take if you don’t pay",
-       "For example, a car."
+       "For example, the lender may be able to take your car."
       ],
       [
        "Guarantor",
        "A person who promises to pay if you can’t",
-       "The promise can become real."
+       "Guarantors sometimes really do have to pay."
       ],
       [
        "Minimum payment",
        "The smallest sum that keeps the account in order",
-       "It isn’t a fast way out."
+       "If you only pay the minimum, it takes a long time to get out of debt."
       ],
       [
        "Yearly rate including fees",
        "One number for comparing two offers",
-       "It works when both use the same method."
+       "You can compare two offers this way if both use the same method."
       ]
      ]
     },
@@ -1377,31 +1377,31 @@ ICA.addUnit({
       {
        "t": "We help people with loans and cards.",
        "flag": false,
-       "why": "That alone says nothing good or bad."
+       "why": "This sentence alone doesn’t tell you anything good or bad."
       },
       " ",
       {
        "t": "Pay 200 units today, and we start tomorrow.",
        "flag": true,
-       "why": "Money before help is a warning sign."
+       "why": "Be careful when someone wants money before they help you."
       },
       " ",
       {
        "t": "We guarantee that your debts will disappear.",
        "flag": true,
-       "why": "Nobody can promise that."
+       "why": "Nobody can promise that your debts will disappear."
       },
       " ",
       {
        "t": "Our office is open from Monday to Friday.",
        "flag": false,
-       "why": "This is ordinary information."
+       "why": "Opening hours are ordinary information."
       },
       " ",
       {
        "t": "Don’t speak to your lenders or to anyone else.",
        "flag": true,
-       "why": "It cuts you off from people who could help."
+       "why": "They want to keep you away from people who could help."
       }
      ]
     },
@@ -1796,19 +1796,19 @@ ICA.addUnit({
      "answer": 1300,
      "tol": 0,
      "unit": "units",
-     "why": "1,500 − 200 = 1,300. That’s below the limit.",
+     "why": "You pay the first 200 yourself, so the insurer pays 1,500 − 200 = 1,300. That’s below the limit.",
      "wrongs": [
       {
        "v": 1500,
-       "why": "You pay the first 200 yourself."
+       "why": "The insurer doesn’t pay all of it. You pay the first 200 yourself."
       },
       {
        "v": 1700,
-       "why": "Subtract the deductible. Don’t add it."
+       "why": "You added the deductible. Subtract it instead."
       },
       {
        "v": 4800,
-       "why": "The payout starts from the loss, not from the limit."
+       "why": "You started from the limit of 5,000. Start from the loss."
       }
      ],
      "hint2": "Loss minus deductible. Then check the limit."
@@ -1821,19 +1821,19 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "units",
-     "why": "10 × 200 = 2,000, and 2,000 ÷ 500 = 4.",
+     "why": "The losses are 10 × 200 = 2,000 a year. Shared by 500 people, that’s 2,000 ÷ 500 = 4.",
      "wrongs": [
       {
        "v": 2000,
-       "why": "That’s what all of them pay together. Divide by 500 people."
+       "why": "2,000 is what all of them pay together. Divide it by 500 people."
       },
       {
        "v": 20,
-       "why": "You divided by 100. There are 500 people."
+       "why": "You divided 2,000 by 100, but there are 500 people."
       },
       {
        "v": 0.4,
-       "why": "Check the zeros: 2,000 ÷ 500."
+       "why": "Check the zeros in 2,000 ÷ 500."
       }
      ]
     },
@@ -1850,32 +1850,32 @@ ICA.addUnit({
       {
        "t": "A lost umbrella",
        "b": 0,
-       "why": "Small and rare."
+       "why": "A lost umbrella is a small loss, and it doesn’t happen often."
       },
       {
        "t": "A fire that destroys the home",
        "b": 1,
-       "why": "Rare, and far too big to carry."
+       "why": "A fire is rare, but the loss is far too big for a household to pay."
       },
       {
        "t": "A bicycle tire that goes flat twice a year",
        "b": 0,
-       "why": "Small and often: a repair fund fits."
+       "why": "A flat tire is a small cost that comes often, so a repair fund fits."
       },
       {
        "t": "A serious accident that you cause to someone else",
        "b": 1,
-       "why": "The cost can last for years."
+       "why": "You may have to pay for an accident like this for years."
       },
       {
        "t": "A cup that breaks",
        "b": 0,
-       "why": "The next one costs very little."
+       "why": "A new cup costs very little."
       },
       {
        "t": "A long illness without income",
        "b": 1,
-       "why": "Months without pay can take everything."
+       "why": "After months without pay, a household can lose everything it has."
       }
      ]
     },
@@ -1887,20 +1887,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The photos on the first page",
-       "why": "They show a beach, and no rules."
+       "why": "The photos may show a beach, but they don’t show any rules."
       },
       {
        "t": "The number of customers it has",
-       "why": "Many customers don’t tell you what’s covered."
+       "why": "A policy can have many customers and still not cover what you need."
       },
       {
        "t": "The list of things it doesn’t pay for",
        "ok": true,
-       "why": "That’s where the surprises are."
+       "why": "The list shows what you’d have to pay yourself, so read it before something goes wrong."
       },
       {
        "t": "The history of the company",
-       "why": "It may be interesting, but it won’t pay your hospital bill."
+       "why": "The company’s history may be interesting, but it won’t pay your hospital bill."
       }
      ]
     },
@@ -1912,23 +1912,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Check that nobody is in danger",
-       "why": "People come first. Water near electricity is dangerous."
+       "why": "People come first, and water near electricity is dangerous."
       },
       {
        "t": "Close the water",
-       "why": "It stops the damage from growing."
+       "why": "If you close the water, the damage can’t get any bigger."
       },
       {
        "t": "Take photos of the damage",
-       "why": "Do it before you clean."
+       "why": "Take the photos before you clean, so that they show the damage."
       },
       {
        "t": "Tell the insurer",
-       "why": "Many policies have a time limit."
+       "why": "Many policies have a time limit for telling the insurer."
       },
       {
        "t": "Repair, after the insurer has answered",
-       "why": "They may want to see the damage first."
+       "why": "The insurer may want to see the damage before you repair it."
       }
      ]
     },
@@ -1941,22 +1941,22 @@ ICA.addUnit({
       [
        "Premium",
        "“That’s 7 units a month, please.”",
-       "It’s the price of the insurance."
+       "You pay the premium regularly to have the insurance."
       ],
       [
        "Deductible",
        "“You pay the first 50 yourself.”",
-       "Your part of each loss."
+       "The deductible is the part of each loss that you pay yourself."
       ],
       [
        "Limit",
        "“We pay 3,000 at most.”",
-       "The top of the payout."
+       "The limit is the most that the insurer will pay."
       ],
       [
        "Exclusion",
        "“Damage by war isn’t covered.”",
-       "A case with no payout."
+       "When something is excluded, the insurer doesn’t pay for it."
       ]
      ]
     },
@@ -2323,23 +2323,23 @@ ICA.addUnit({
      "answer": 1700,
      "tol": 0,
      "unit": "units",
-     "why": "0 + 1,200 + 500 = 1,700. Only 2,000 are above the last line.",
+     "why": "The first part is free, the middle part costs 1,200, and 25% of the last 2,000 is 500. Together, that’s 1,700.",
      "wrongs": [
       {
        "v": 5000,
-       "why": "You used 25% for the whole income. It’s only for the part above 18,000."
+       "why": "You used 25% for the whole income, but it’s only for the part above 18,000."
       },
       {
        "v": 1200,
-       "why": "That’s the tax up to 18,000. Add 25% of the last 2,000."
+       "why": "1,200 is the tax up to 18,000. Add 25% of the last 2,000."
       },
       {
        "v": 2000,
-       "why": "You used 10% for the whole income."
+       "why": "You used 10% for the whole income. Work out the tax for each part."
       },
       {
        "v": 2300,
-       "why": "The first 6,000 are free."
+       "why": "You also taxed the first 6,000, but they’re free."
       }
      ],
      "hint2": "Fill the boxes: 6,000, then 12,000, then the rest."
@@ -2352,7 +2352,7 @@ ICA.addUnit({
      "answer": 1560,
      "tol": 0,
      "unit": "units",
-     "why": "5% of 1,800 is 90. Then 1,800 − 150 − 90 = 1,560.",
+     "why": "5% of 1,800 is 90, so the net pay is 1,800 − 150 − 90 = 1,560.",
      "wrongs": [
       {
        "v": 1650,
@@ -2360,15 +2360,15 @@ ICA.addUnit({
       },
       {
        "v": 1710,
-       "why": "You left out the tax."
+       "why": "You left out the income tax of 150."
       },
       {
        "v": 1645,
-       "why": "5% is a share of 1,800, so it’s 90 and not 5."
+       "why": "You subtracted 5 units, but 5% of 1,800 is 90."
       },
       {
        "v": 2040,
-       "why": "Deductions make the pay smaller."
+       "why": "You added the deductions, but they make the pay smaller."
       }
      ]
     },
@@ -2380,20 +2380,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It’s taxed at the new, higher rate",
-       "why": "Then a small raise could cost a lot. Brackets avoid exactly that."
+       "why": "If that were true, a small raise could cost you a lot. Brackets are there to avoid this."
       },
       {
        "t": "It becomes free of tax",
-       "why": "Moving up doesn’t change the lower parts."
+       "why": "The lower parts keep their rates when your income moves up."
       },
       {
        "t": "It’s counted twice",
-       "why": "Each part is counted once."
+       "why": "Each part of the income is counted only once."
       },
       {
        "t": "Its tax stays the same",
        "ok": true,
-       "why": "Each part keeps its own rate."
+       "why": "Each part keeps its own rate, so nothing changes below the line."
       }
      ]
     },
@@ -2411,27 +2411,27 @@ ICA.addUnit({
       {
        "t": "Basic pay",
        "b": 0,
-       "why": "It’s the start of the gross pay."
+       "why": "Gross pay starts with the basic pay, and other pay is added to it."
       },
       {
        "t": "Income tax",
        "b": 1,
-       "why": "It’s taken off and sent to the tax office."
+       "why": "The employer takes the income tax off your pay and sends it to the tax office."
       },
       {
        "t": "Extra pay for night work",
        "b": 0,
-       "why": "You earned it, so it counts as gross."
+       "why": "You earned the extra pay for your night work, so it’s part of your gross pay."
       },
       {
        "t": "The worker’s share of social insurance",
        "b": 1,
-       "why": "It comes out of your gross pay."
+       "why": "The worker’s share comes out of your gross pay."
       },
       {
        "t": "The employer’s share of social insurance",
        "b": 2,
-       "why": "It never reaches your account."
+       "why": "The employer pays this share on top of your gross pay, so you never see it in your account."
       }
      ]
     },
@@ -2444,22 +2444,22 @@ ICA.addUnit({
       [
        "Philippines",
        "The first 250,000 a year are free, then steps",
-       "The steps begin at 15%."
+       "Above 250,000, the steps begin at 15%."
       ],
       [
        "New Zealand",
        "Steps that begin with the first dollar",
-       "They go from 10.5% to 39%."
+       "In New Zealand, the steps go from 10.5% to 39%."
       ],
       [
        "Bulgaria",
        "One rate for all",
-       "It’s 10%."
+       "Everyone in Bulgaria pays the same rate, 10%."
       ],
       [
        "United Arab Emirates",
        "No tax on wages",
-       "The state collects money in other ways."
+       "The United Arab Emirates collects money for the state in other ways."
       ]
      ]
     },
@@ -2473,31 +2473,31 @@ ICA.addUnit({
       {
        "t": "My net pay is lower than my gross pay.",
        "flag": false,
-       "why": "That’s normal."
+       "why": "It’s normal for net pay to be lower, because deductions come off."
       },
       " ",
       {
        "t": "I worked 12 evenings, and the payslip shows 8.",
        "flag": true,
-       "why": "Compare it with your notes, and ask."
+       "why": "Four evenings are missing. Compare the payslip with your notes, and ask."
       },
       " ",
       {
        "t": "There’s a line for social insurance.",
        "flag": false,
-       "why": "Many countries have one."
+       "why": "Many countries have social insurance, so this line is normal."
       },
       " ",
       {
        "t": "One deduction only says “various”.",
        "flag": true,
-       "why": "You may ask what it’s for."
+       "why": "“Various” doesn’t tell you what the money is for, so you may ask."
       },
       " ",
       {
        "t": "The payslip says 1,675, but 1,500 arrived.",
        "flag": true,
-       "why": "The net pay should arrive in full."
+       "why": "The net pay on the payslip should arrive in full, but 175 units are missing."
       }
      ]
     },
@@ -2876,19 +2876,19 @@ ICA.addUnit({
      "answer": 288,
      "tol": 0,
      "unit": "units",
-     "why": "8 + 5 + 11 = 24, and 24 × 12 = 288.",
+     "why": "The three cost 8 + 5 + 11 = 24 a month, and 24 × 12 = 288 a year.",
      "wrongs": [
       {
        "v": 24,
-       "why": "That’s one month."
+       "why": "24 is the cost for one month."
       },
       {
        "v": 240,
-       "why": "You multiplied by 10. A year has 12 months."
+       "why": "You multiplied by 10, but a year has 12 months."
       },
       {
        "v": 132,
-       "why": "That’s only the third one. Add all three first."
+       "why": "You only counted the third subscription. Add all three first."
       }
      ]
     },
@@ -2905,27 +2905,27 @@ ICA.addUnit({
       {
        "t": "The shoes from an online shop are fine, but you prefer another color",
        "b": 0,
-       "why": "Nothing is wrong with them."
+       "why": "The shoes are fine. You’d just like a different color."
       },
       {
        "t": "The new kettle stops working after a week",
        "b": 1,
-       "why": "A kettle should do more than a week of tea."
+       "why": "You can expect a new kettle to work for much longer than a week."
       },
       {
        "t": "The jacket was sold as waterproof, and the rain comes in",
        "b": 1,
-       "why": "It lacks what the seller promised."
+       "why": "The seller promised a waterproof jacket, and this one isn’t."
       },
       {
        "t": "You signed for a magazine at your door, and you regret it",
        "b": 0,
-       "why": "You don’t need a reason if your country gives you this right."
+       "why": "If your country gives you this right, you don’t need a reason."
       },
       {
        "t": "The box says six glasses, and five are inside",
        "b": 1,
-       "why": "You didn’t get what you paid for."
+       "why": "You paid for six glasses and only got five."
       }
      ]
     },
@@ -2938,19 +2938,19 @@ ICA.addUnit({
       {
        "t": "Send the cancellation this week, and ask for an answer in writing",
        "ok": true,
-       "why": "You’re early, and you’ll have proof."
+       "why": "October is early enough, and with a written answer you’ll have proof."
       },
       {
        "t": "Send it on December 31, the last day of the contract",
-       "why": "That’s 30 days too late."
+       "why": "You must cancel at least 30 days before December 31, so this is 30 days too late."
       },
       {
        "t": "Stop the payment in January, and send no message",
-       "why": "The contract may go on, and so may the bills."
+       "why": "If you don’t cancel, the contract may go on, and you may still get bills."
       },
       {
        "t": "Wait for the company to ask you in December whether you want to continue",
-       "why": "Often they don’t have to ask."
+       "why": "The company often doesn’t have to ask you."
       }
      ]
     },
@@ -2962,23 +2962,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read what it costs after the trial",
-       "why": "You decide with the full price in mind."
+       "why": "You should know the full price before you decide to try the app."
       },
       {
        "t": "Start the trial",
-       "why": "The clock runs now."
+       "why": "The 14 days begin when you start the trial."
       },
       {
        "t": "Put the decision date into your calendar",
-       "why": "Do it on the first day, while you remember."
+       "why": "Do this on the first day, while you still remember it."
       },
       {
        "t": "Try the app, and decide",
-       "why": "A few days before the end is best."
+       "why": "It’s best to decide a few days before the trial ends."
       },
       {
        "t": "If you don’t want it, cancel, and save the confirmation",
-       "why": "The confirmation is your proof."
+       "why": "If the company still takes money, the confirmation proves that you canceled."
       }
      ]
     },
@@ -2991,22 +2991,22 @@ ICA.addUnit({
       [
        "How long does it run?",
        "“The first term is 12 months.”",
-       "It names a time."
+       "The sentence says how many months the contract lasts at first."
       ],
       [
        "How do I leave?",
        "“You can cancel with one month’s notice.”",
-       "It tells you the way out."
+       "The sentence tells you how you can end the contract."
       ],
       [
        "What can they change?",
        "“We may raise the price once a year, by 3% at most.”",
-       "It names the change and its limit."
+       "You learn what they can change, how often and by how much."
       ],
       [
        "How much in total?",
        "“20 units a month, and 15 once at the start.”",
-       "You can add it up for a year."
+       "With these two numbers, you can work out the cost for a whole year."
       ]
      ]
     },
@@ -3020,31 +3020,31 @@ ICA.addUnit({
       {
        "t": "The account page showed the price and the next payment date.",
        "flag": false,
-       "why": "That’s clear information."
+       "why": "The person could see the price and the next date clearly."
       },
       " ",
       {
        "t": "The cancel link was in tiny gray letters under a big “Keep my plan” button.",
        "flag": true,
-       "why": "One choice is loud, and the other one is hidden."
+       "why": "It was easy to find the button for staying, but the link for leaving was almost hidden."
       },
       " ",
       {
        "t": "A page said: “Your friends will be sad.”",
        "flag": true,
-       "why": "It plays with feelings. It tells you nothing useful."
+       "why": "The page tried to make the person feel bad, and it didn’t give any useful information."
       },
       " ",
       {
        "t": "To finish, the person had to call between 9 and 10 in the morning.",
        "flag": true,
-       "why": "Signing up didn’t need a call."
+       "why": "The person didn’t have to call to sign up, so it isn’t fair to ask for a call to cancel."
       },
       " ",
       {
        "t": "An email confirmed the last day.",
        "flag": false,
-       "why": "That’s good practice."
+       "why": "It’s good practice to confirm the last day in writing."
       }
      ]
     },
@@ -3415,22 +3415,22 @@ ICA.addUnit({
       [
        "“Pay 80 first, then we release your prize.”",
        "Advance fee",
-       "The fee comes before a thing that never arrives."
+       "You pay a fee first, but the prize never arrives."
       ],
       [
        "“Deposit 50 to unlock the next set of tasks.”",
        "Fake job",
-       "A real job doesn’t cost you money."
+       "You don’t have to pay money to do a real job."
       ],
       [
        "“My darling, the hospital wants the money tonight.”",
        "Romance",
-       "Love and an emergency, from someone you’ve never met."
+       "Someone you’ve never met talks about love and then about an emergency that costs money."
       ],
       [
        "“We’ll win back what you lost, for a small fee.”",
        "Recovery",
-       "It aims at people who have already lost money."
+       "Scammers like this look for people who have already lost money."
       ]
      ]
     },
@@ -3442,23 +3442,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "A friendly message from a stranger",
-       "why": "It looks like chance."
+       "why": "The message seems to reach you by chance."
       },
       {
        "t": "Weeks of nice conversation",
-       "why": "Trust grows before money appears."
+       "why": "The scammer wants you to trust them before they talk about money."
       },
       {
        "t": "A small profit that you can really withdraw",
-       "why": "It’s proof, and it’s planned."
+       "why": "The profit makes you believe in the investment, but the scammer planned it."
       },
       {
        "t": "Advice to put in much more",
-       "why": "Now the large sums move."
+       "why": "Now that you trust them, they ask you for much larger sums."
       },
       {
        "t": "A “tax” before you can withdraw",
-       "why": "The last trick takes even more."
+       "why": "At the end, the scammer invents a “tax” to take even more from you."
       }
      ]
     },
@@ -3470,15 +3470,15 @@ ICA.addUnit({
      "options": [
       {
        "t": "“My cousin doubled his money. Trust me.”",
-       "why": "You can’t check the cousin."
+       "why": "You can’t check what really happened to the cousin’s money."
       },
       {
        "t": "“We’re the number one platform. Look at our own reviews.”",
-       "why": "Those reviews come from the seller."
+       "why": "The reviews come from the seller, so they aren’t an outside source."
       },
       {
        "t": "“The method is secret, but it works.”",
-       "why": "A secret can’t be checked."
+       "why": "You can’t check a method if they keep it secret."
       },
       {
        "t": "“We have a license from the financial authority. Our number is 5521.”",
@@ -3500,32 +3500,32 @@ ICA.addUnit({
       {
        "t": "Calling the bank with the number on the card",
        "b": 0,
-       "why": "Speed matters most with a payment."
+       "why": "If you call quickly, the bank has a better chance to stop the payment."
       },
       {
        "t": "Sending one more fee to close the case",
        "b": 1,
-       "why": "It starts the next round."
+       "why": "After one more fee, the scammer will ask for the next one."
       },
       {
        "t": "Saving the chat and the account numbers",
        "b": 0,
-       "why": "The bank and the police can use them."
+       "why": "The bank and the police can use the chat and the numbers."
       },
       {
        "t": "Hiring a “hacker” who promises to get the money back",
        "b": 1,
-       "why": "That’s a recovery scam."
+       "why": "A “hacker” like this usually runs a recovery scam."
       },
       {
        "t": "Telling a trusted friend",
        "b": 0,
-       "why": "Two heads are calmer than one."
+       "why": "It’s easier to stay calm when a friend helps you think."
       },
       {
        "t": "Deleting everything out of anger",
        "b": 1,
-       "why": "The proof would be gone."
+       "why": "You’d lose the proof that the bank and the police need."
       }
      ]
     },
@@ -3537,19 +3537,19 @@ ICA.addUnit({
      "answer": 172.8,
      "tol": 0.05,
      "unit": "units",
-     "why": "100 × 1.2 = 120, × 1.2 = 144, × 1.2 = 172.8. A promise like this is a reason to stop.",
+     "why": "100 × 1.2 = 120, × 1.2 = 144, × 1.2 = 172.8. If somebody promises you this, stop.",
      "wrongs": [
       {
        "v": 160,
-       "why": "That’s simple growth. The promise would grow on itself: 120, 144, …"
+       "why": "You added 20 each month. With this promise, the profit would earn profit too: 120, 144, …"
       },
       {
        "v": 120,
-       "why": "That’s after one month."
+       "why": "120 is the amount after one month. The question asks about three."
       },
       {
        "v": 60,
-       "why": "That would be the simple profit alone."
+       "why": "60 is only the simple profit, without the 100 units and without profit on the profit."
       }
      ],
      "hint2": "Multiply by 1.2, three times."
@@ -3564,31 +3564,31 @@ ICA.addUnit({
       {
        "t": "We both love old films.",
        "flag": false,
-       "why": "That’s nice, and it proves nothing."
+       "why": "It’s nice to share a hobby, but it doesn’t prove who the person is."
       },
       " ",
       {
        "t": "I need 250 units for a new passport, only until Friday.",
        "flag": true,
-       "why": "Money for someone you haven’t met."
+       "why": "The person is asking for money, and you’ve never met them."
       },
       " ",
       {
        "t": "Please don’t tell your brother. He wouldn’t understand us.",
        "flag": true,
-       "why": "Secrecy keeps helpers away."
+       "why": "If you keep it secret, your brother can’t help you."
       },
       " ",
       {
        "t": "How was your day?",
        "flag": false,
-       "why": "It’s an ordinary question."
+       "why": "“How was your day?” is an ordinary question."
       },
       " ",
       {
        "t": "You can pay with gift cards. It’s faster.",
        "flag": true,
-       "why": "Gift cards are very hard to get back."
+       "why": "It’s very hard to get money back from a gift card."
       }
      ]
     },
@@ -3983,19 +3983,19 @@ ICA.addUnit({
      "answer": 100,
      "tol": 0,
      "unit": "units",
-     "why": "10 × 88 = 880, and 880 − 780 = 100.",
+     "why": "You pay 10 × 88 = 880 and received 780, so the loan costs 100.",
      "wrongs": [
       {
        "v": 880,
-       "why": "That’s the total you pay. Subtract what you received."
+       "why": "880 is the total that you pay. Subtract what you received."
       },
       {
        "v": 80,
-       "why": "You may have used 800 as the money received. It’s 780."
+       "why": "You may have subtracted 800, but you received 780."
       },
       {
        "v": 692,
-       "why": "You subtracted only one payment."
+       "why": "You subtracted only one payment of 88. Work out all 10 first."
       }
      ],
      "hint2": "Total paid minus money received."
@@ -4008,20 +4008,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The flat one, because the rate never changes",
-       "why": "The rate stays the same in both. The amount behind it is different."
+       "why": "The rate stays the same in both loans, but it’s 1% of different amounts."
       },
       {
        "t": "Neither: 1% is always 1%",
-       "why": "1% of 1,000 and 1% of 500 aren’t the same."
+       "why": "It depends on what you take 1% of. 1% of 1,000 is more than 1% of 500."
       },
       {
        "t": "The one on the remaining debt",
        "ok": true,
-       "why": "You pay for less and less money each month."
+       "why": "The remaining debt gets smaller each month, so you pay less and less interest."
       },
       {
        "t": "It depends on the name of the bank",
-       "why": "The calculation decides, not the name."
+       "why": "The bank’s name doesn’t matter. Look at how the interest is worked out."
       }
      ]
     },
@@ -4038,32 +4038,32 @@ ICA.addUnit({
       {
        "t": "“Please bring an ID to the first visit.”",
        "b": 0,
-       "why": "It costs you nothing."
+       "why": "It doesn’t cost you anything to bring an ID."
       },
       {
        "t": "“The provider may change all prices without notice.”",
        "b": 1,
-       "why": "You can’t plan, and there’s no limit."
+       "why": "The provider can raise prices as much as it likes, so you can’t plan."
       },
       {
        "t": "“The office is closed on Sundays.”",
        "b": 0,
-       "why": "It’s useful information."
+       "why": "It’s useful to know when the office is closed."
       },
       {
        "t": "“The contract renews for 24 months.”",
        "b": 1,
-       "why": "One missed date costs two years."
+       "why": "If you miss the date once, you have to pay for two more years."
       },
       {
        "t": "“Cancellation is possible only by letter to an address abroad.”",
        "b": 1,
-       "why": "The way out is made difficult."
+       "why": "The provider makes it difficult for you to leave."
       },
       {
        "t": "“You’ll receive a receipt for each payment.”",
        "b": 0,
-       "why": "That helps you."
+       "why": "A receipt for each payment helps you."
       }
      ]
     },
@@ -4075,19 +4075,19 @@ ICA.addUnit({
      "answer": 145,
      "tol": 0,
      "unit": "units",
-     "why": "4 months are left: 4 × 30 = 120, and 120 + 25 = 145.",
+     "why": "There are 4 months left, so you pay 4 × 30 = 120 plus the fee of 25. That’s 145.",
      "wrongs": [
       {
        "v": 120,
-       "why": "You left out the fee."
+       "why": "You left out the fee of 25."
       },
       {
        "v": 205,
-       "why": "You counted the 6 months that are already paid."
+       "why": "You counted the 6 months that you’ve already paid. Count only the months that are left."
       },
       {
        "v": 325,
-       "why": "That’s all 10 months and the fee."
+       "why": "You counted all 10 months, but 6 of them are already paid."
       }
      ]
     },
@@ -4099,23 +4099,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write down what you really receive",
-       "why": "A fee may already be gone."
+       "why": "The lender may take a fee before the money reaches you."
       },
       {
        "t": "Multiply the payment by the number of payments",
-       "why": "That’s the total you pay."
+       "why": "The result is the total that you pay back."
       },
       {
        "t": "Subtract what you received",
-       "why": "Now you have the cost."
+       "why": "The difference is the cost of the loan."
       },
       {
        "t": "Compare the costs of both offers",
-       "why": "The slogans no longer matter."
+       "why": "Now you can compare two numbers, whatever the ads say."
       },
       {
        "t": "Ask about late and early payments",
-       "why": "They matter when life changes."
+       "why": "You need to know this in case you can’t pay on time, or want to pay earlier."
       }
      ]
     },
@@ -4129,31 +4129,31 @@ ICA.addUnit({
       {
        "t": "Good morning, please sit down!",
        "flag": false,
-       "why": "That one can stay a spoken sentence."
+       "why": "The seller is only being polite, so you don’t need this in writing."
       },
       " ",
       {
        "t": "You can leave at any time, no problem.",
        "flag": true,
-       "why": "This is your way out, so it must be in the contract."
+       "why": "You need this if you want to leave, so it must be in the contract."
       },
       " ",
       {
        "t": "The price will never go up.",
        "flag": true,
-       "why": "A strong promise about money."
+       "why": "The seller is making a strong promise about money, so ask for it in writing."
       },
       " ",
       {
        "t": "We’ll give you 50 units back after a year.",
        "flag": true,
-       "why": "You’ll need proof in a year."
+       "why": "In a year, you’ll need proof that the seller promised this."
       },
       " ",
       {
        "t": "It’s a beautiful color.",
        "flag": false,
-       "why": "It’s an opinion."
+       "why": "The seller is only giving an opinion about the color."
       }
      ]
     },
@@ -4228,12 +4228,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "A gift from the bank to new customers",
-     "why": "A gift has no fixed rule. Interest has one."
+     "why": "A gift doesn’t follow a fixed rule, but interest does."
     },
     {
      "t": "The price of using money for a time",
      "ok": true,
-     "why": "Its size depends on the amount, the rate and the time."
+     "why": "How much interest there is depends on the amount, the rate and the time."
     },
     {
      "t": "A tax on savings accounts",
@@ -4241,7 +4241,7 @@ ICA.addUnit({
     },
     {
      "t": "The fee for opening an account",
-     "why": "That’s a one-time fee."
+     "why": "You’d pay a fee like that only once, when you open the account."
     }
    ]
   },
@@ -4253,20 +4253,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "4.0",
-     "why": "That would be 400%."
+     "why": "4.0 would be 400%."
     },
     {
      "t": "0.4",
-     "why": "That’s 40%, ten times too much."
+     "why": "0.4 is 40%, ten times too much."
     },
     {
      "t": "0.04",
      "ok": true,
-     "why": "4 ÷ 100 = 0.04."
+     "why": "Percent means “out of 100,” so 4% is 4 ÷ 100 = 0.04."
     },
     {
      "t": "0.004",
-     "why": "That’s 0.4%."
+     "why": "0.004 is only 0.4%."
     }
    ]
   },
@@ -4279,15 +4279,15 @@ ICA.addUnit({
     {
      "t": "540.80 units",
      "ok": true,
-     "why": "500 × 1.04 = 520, and 520 × 1.04 = 540.80."
+     "why": "After one year it’s 500 × 1.04 = 520, and after two years it’s 520 × 1.04 = 540.80."
     },
     {
      "t": "540.00 units",
-     "why": "That’s simple interest. The first 20 units earn interest too."
+     "why": "You worked out simple interest. With compound interest, the first 20 units earn interest too."
     },
     {
      "t": "520.00 units",
-     "why": "That’s after one year."
+     "why": "520 is the balance after one year. The question asks about two."
     },
     {
      "t": "700.00 units",
@@ -4303,20 +4303,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1%",
-     "why": "That’s only one month."
+     "why": "1% is the rate for one month only."
     },
     {
      "t": "About 6%",
-     "why": "That’s half a year."
+     "why": "6% would be about right for half a year."
     },
     {
      "t": "About 10%",
-     "why": "A year has 12 months."
+     "why": "10% is too little, because a year has 12 months."
     },
     {
      "t": "A little more than 12%",
      "ok": true,
-     "why": "1 × 12 = 12, and interest on interest adds a bit."
+     "why": "12 months at 1% make 12%, and interest on interest adds a little more."
     }
    ]
   },
@@ -4328,12 +4328,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "4 units",
-     "why": "That’s the savings interest that they would lose."
+     "why": "4 units is the interest on the savings, and they would lose it."
     },
     {
      "t": "36 units",
      "ok": true,
-     "why": "They save 40 units of debt interest and lose 4 of savings interest."
+     "why": "They save 40 units of interest on the debt and lose 4 units of interest on the savings."
     },
     {
      "t": "40 units",
@@ -4341,7 +4341,7 @@ ICA.addUnit({
     },
     {
      "t": "44 units",
-     "why": "Subtract the lost 4 units. Don’t add them."
+     "why": "You added the 4 units, but they lose them. Subtract them instead."
     }
    ]
   },
@@ -4353,20 +4353,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It costs nothing extra, because there’s no interest",
-     "why": "You pay 90 more than the bank did."
+     "why": "You pay 90 more than the bank did, so it does cost something extra."
     },
     {
      "t": "It’s the same as a loan with a changing rate",
-     "why": "The price is agreed at the start and doesn’t change."
+     "why": "You agree on the price at the start, and it doesn’t change."
     },
     {
      "t": "The extra 90 is a known part of the sale price",
      "ok": true,
-     "why": "You can compare it with the cost of other offers."
+     "why": "You know the extra from the start, so you can compare it with the cost of other offers."
     },
     {
      "t": "Only Muslims may use such a contract",
-     "why": "People of any faith can usually use it."
+     "why": "People of any faith can usually use a contract like this."
     }
    ]
   },
@@ -4379,19 +4379,19 @@ ICA.addUnit({
     {
      "t": "60 units",
      "ok": true,
-     "why": "460 − 400 = 60."
+     "why": "You pay back 460 and received 400, so the loan costs 460 − 400 = 60."
     },
     {
      "t": "460 units",
-     "why": "That’s everything you pay, with the loan inside."
+     "why": "460 is everything that you pay back, including the loan itself."
     },
     {
      "t": "860 units",
-     "why": "Subtract the two numbers. Don’t add them."
+     "why": "You added the two numbers. Subtract them instead."
     },
     {
      "t": "400 units",
-     "why": "That’s what you received."
+     "why": "400 is what you received, not what the loan costs."
     }
    ]
   },
@@ -4403,20 +4403,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To find a cheaper loan for the borrower",
-     "why": "That’s advice, not a guarantee."
+     "why": "Someone who finds you a cheaper loan is giving advice, not a guarantee."
     },
     {
      "t": "To check the lender’s papers",
-     "why": "A lawyer or an adviser can do that."
+     "why": "A lawyer or an adviser can check papers."
     },
     {
      "t": "To receive the money for the borrower",
-     "why": "The borrower receives it."
+     "why": "The borrower receives the money, not the guarantor."
     },
     {
      "t": "To pay if the borrower can’t",
      "ok": true,
-     "why": "And that can really happen."
+     "why": "Guarantors sometimes really do have to pay, so think carefully before you sign."
     }
    ]
   },
@@ -4428,20 +4428,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Higher payment, lower total",
-     "why": "It’s the other way around."
+     "why": "The payment for 24 months is usually lower, not higher."
     },
     {
      "t": "Lower payment, higher total",
      "ok": true,
-     "why": "You use the money longer, so you pay more interest."
+     "why": "Each payment is smaller, but you use the money longer and so you pay more interest."
     },
     {
      "t": "Lower payment, lower total",
-     "why": "The extra year of interest isn’t free."
+     "why": "You pay interest in the second year too, so the total isn’t lower."
     },
     {
      "t": "The same payment and the same total",
-     "why": "The time changes both."
+     "why": "If the time changes, so do the payment and the total."
     }
    ]
   },
@@ -4453,20 +4453,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "10 units extra on each",
-     "why": "It feels fair, but the expensive debt stays longer."
+     "why": "It feels fair to share the money, but you’d keep the expensive debt for longer."
     },
     {
      "t": "All 30 on the 8% debt",
-     "why": "That’s the cheapest one to keep."
+     "why": "The 8% debt costs you the least interest, so it can wait."
     },
     {
      "t": "All 30 on the 24% debt",
      "ok": true,
-     "why": "It stops the most expensive interest first."
+     "why": "The debt at 24% costs the most interest, so it’s good to get rid of it first."
     },
     {
      "t": "All 30 into a jar",
-     "why": "The jar earns nothing while 24% goes on."
+     "why": "Money in a jar doesn’t earn anything, and you’d still pay 24% on one debt."
     }
    ]
   },
@@ -4479,19 +4479,19 @@ ICA.addUnit({
     {
      "t": "It stays at 1,000 forever",
      "ok": true,
-     "why": "The interest is 20, so the whole payment covers only the interest."
+     "why": "The interest is 1,000 × 0.02 = 20, so the whole payment goes to interest."
     },
     {
      "t": "It’s gone after 50 months",
-     "why": "1,000 ÷ 20 = 50, but that leaves out the interest."
+     "why": "1,000 ÷ 20 is 50, but you left out the interest."
     },
     {
      "t": "It gets a little smaller each month",
-     "why": "Nothing is left for the debt after the interest."
+     "why": "After the interest, nothing is left of the payment to make the debt smaller."
     },
     {
      "t": "It doubles in a year",
-     "why": "The payment covers the interest, so it doesn’t grow."
+     "why": "The payment covers the interest, so the debt doesn’t grow."
     }
    ]
   },
@@ -4503,20 +4503,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“We’ve helped thousands of happy clients.”",
-     "why": "You can’t check it."
+     "why": "You can’t check whether these clients exist or were happy."
     },
     {
      "t": "“Pay today, and the price is half.”",
-     "why": "It rushes you, and it wants money first."
+     "why": "The service is rushing you, and it wants money before it helps."
     },
     {
      "t": "“We guarantee that your debts will be gone.”",
-     "why": "Nobody can guarantee that."
+     "why": "Nobody can guarantee that your debts will be gone."
     },
     {
      "t": "“We’re paid by the state, and the advice is free.”",
      "ok": true,
-     "why": "You can check this on an official website."
+     "why": "You can check on an official website whether the state really pays them."
     }
    ]
   },
@@ -4528,20 +4528,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The most an insurer pays",
-     "why": "That’s the limit."
+     "why": "The most that an insurer pays is called the limit."
     },
     {
      "t": "A better version of the insurance",
-     "why": "In shops, maybe. In insurance, the word means something else."
+     "why": "In a shop, “premium” may mean something better. In insurance, the word means something else."
     },
     {
      "t": "The price you pay for the insurance",
      "ok": true,
-     "why": "For example, 8 units a month."
+     "why": "For example, you may pay a premium of 8 units a month."
     },
     {
      "t": "The part of a loss that you pay",
-     "why": "That’s the deductible."
+     "why": "The part that you pay yourself is called the deductible."
     }
    ]
   },
@@ -4553,20 +4553,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A pen that you lose somewhere on a train",
-     "why": "You can carry that yourself."
+     "why": "You can easily pay for a new pen yourself."
     },
     {
      "t": "A fire that destroys your home",
      "ok": true,
-     "why": "It’s rare, and far too big for most people."
+     "why": "A fire is rare, but most people could never pay for a new home."
     },
     {
      "t": "A yearly haircut",
-     "why": "It’s planned, so it belongs in the budget."
+     "why": "You know that you’ll need a haircut, so put it in your budget."
     },
     {
      "t": "A flat bicycle tire",
-     "why": "It’s small. A repair fund fits better."
+     "why": "A flat tire is a small cost, so a repair fund fits better."
     }
    ]
   },
@@ -4578,20 +4578,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "400 units",
-     "why": "You pay the first 150."
+     "why": "The insurer doesn’t pay all of it. You pay the first 150."
     },
     {
      "t": "550 units",
-     "why": "The deductible makes the payout smaller."
+     "why": "You added the deductible, but it makes the payout smaller."
     },
     {
      "t": "850 units",
-     "why": "Start from the loss, not from the limit."
+     "why": "You started from the limit of 1,000. Start from the loss."
     },
     {
      "t": "250 units",
      "ok": true,
-     "why": "400 − 150 = 250, and that’s below the limit."
+     "why": "You pay the first 150, so the insurer pays 400 − 150 = 250. That’s below the limit."
     }
    ]
   },
@@ -4604,19 +4604,19 @@ ICA.addUnit({
     {
      "t": "Running the pool also costs money",
      "ok": true,
-     "why": "Staff, checks, offices and sometimes profit."
+     "why": "The insurer has to pay for staff, checks and offices, and sometimes it makes a profit too."
     },
     {
      "t": "The losses are always counted twice",
-     "why": "They’re counted once."
+     "why": "Each loss is counted only once."
     },
     {
      "t": "Everyone must have a loss each year",
-     "why": "Most people have none."
+     "why": "Most people don’t have a loss in a given year."
     },
     {
      "t": "The money is a loan to the insurer",
-     "why": "It’s a payment for cover."
+     "why": "The people aren’t lending money. They’re paying to be covered."
     }
    ]
   },
@@ -4628,20 +4628,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "B pays more, because it has no deductible",
-     "why": "Its limit stops it at 800."
+     "why": "B doesn’t have a deductible, but it never pays more than its limit of 800."
     },
     {
      "t": "Both pay 3,000",
-     "why": "A subtracts 200, and B stops at 800."
+     "why": "A subtracts the deductible of 200, and B stops at its limit of 800."
     },
     {
      "t": "A pays 2,000 more than B",
      "ok": true,
-     "why": "2,800 against 800."
+     "why": "A pays 3,000 − 200 = 2,800, and B pays only 800."
     },
     {
      "t": "A pays nothing for such a big loss",
-     "why": "It pays up to 5,000."
+     "why": "A pays up to 5,000, so a loss of 3,000 isn’t too big."
     }
    ]
   },
@@ -4653,20 +4653,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It pays, because the goats died",
-     "why": "It doesn’t look at single animals."
+     "why": "This insurance looks at pictures of the land, not at single animals."
     },
     {
      "t": "It pays nothing, because the pictures decide",
      "ok": true,
-     "why": "That’s the weak point of index insurance."
+     "why": "The land didn’t look dry in the pictures, so he gets nothing. This is the weak point of index insurance."
     },
     {
      "t": "It pays half",
-     "why": "The contract follows the measured value."
+     "why": "The contract follows only what the pictures show, so the loss of the goats doesn’t bring him half the money."
     },
     {
      "t": "It buys him the same number of new goats",
-     "why": "It pays money when the pictures show a drought."
+     "why": "The insurance pays money, not goats, and only when the pictures show a drought."
     }
    ]
   },
@@ -4678,20 +4678,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The pay in the job ad",
-     "why": "That’s often gross. Ask."
+     "why": "The pay in a job ad is often gross, so ask."
     },
     {
      "t": "The pay before deductions",
-     "why": "That’s gross pay."
+     "why": "Pay before deductions is called gross pay."
     },
     {
      "t": "What the employer pays to the state",
-     "why": "That’s a deduction or an extra cost."
+     "why": "Money that goes to the state is a deduction or an extra cost for the employer."
     },
     {
      "t": "What arrives after the deductions",
      "ok": true,
-     "why": "Use this number for your budget."
+     "why": "Net pay is the money that you really get, so use this number for your budget."
     }
    ]
   },
@@ -4703,20 +4703,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only people who are ill",
-     "why": "People pay while they work, and use it when they need it."
+     "why": "People pay while they work, and they use it when they need it."
     },
     {
      "t": "Workers and employers",
      "ok": true,
-     "why": "In many countries, both pay a part."
+     "why": "In many countries, the worker and the employer each pay a part."
     },
     {
      "t": "Only tourists",
-     "why": "They usually aren’t part of the system."
+     "why": "Tourists usually aren’t part of the system."
     },
     {
      "t": "Only people over 65",
-     "why": "They often receive a pension from it."
+     "why": "People over 65 often receive a pension from social insurance."
     }
    ]
   },
@@ -4729,19 +4729,19 @@ ICA.addUnit({
     {
      "t": "600 units",
      "ok": true,
-     "why": "Only 3,000 are taxed: 3,000 × 0.20."
+     "why": "The first 10,000 are free, so only 3,000 are taxed: 3,000 × 0.20 = 600."
     },
     {
      "t": "2,600 units",
-     "why": "That’s 20% of everything. The first part is free."
+     "why": "You took 20% of all 13,000, but the first part is free."
     },
     {
      "t": "2,000 units",
-     "why": "That’s 20% of the free part."
+     "why": "You took 20% of the 10,000 that are free."
     },
     {
      "t": "3,000 units",
-     "why": "That’s the part that’s taxed, not the tax."
+     "why": "3,000 is the part that’s taxed, not the tax itself."
     }
    ]
   },
@@ -4753,20 +4753,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "860 units",
-     "why": "The meal plan is a deduction too."
+     "why": "You left out the meal plan. It’s a deduction too."
     },
     {
      "t": "930 units",
-     "why": "You left out the 80 or another line."
+     "why": "You left out the 80 for tax. Subtract all three deductions."
     },
     {
      "t": "850 units",
      "ok": true,
-     "why": "1,000 − 80 − 60 − 10 = 850."
+     "why": "Take off all three deductions: 1,000 − 80 − 60 − 10 = 850."
     },
     {
      "t": "1,150 units",
-     "why": "Deductions make the pay smaller."
+     "why": "You added the deductions, but they make the pay smaller."
     }
    ]
   },
@@ -4778,20 +4778,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They pay 20% of their income",
-     "why": "20% of 20,000 would be 4,000."
+     "why": "20% of 20,000 would be 4,000, and they pay only 1,800."
     },
     {
      "t": "The tax office made a mistake",
-     "why": "Lower parts have lower rates, so this can be right."
+     "why": "The lower parts of the income have lower rates, so this can be right."
     },
     {
      "t": "Their next raise is taxed at 9%",
-     "why": "The next part is taxed at the top rate."
+     "why": "The next part of their income is taxed at the top rate, 20%."
     },
     {
      "t": "Their tax is 9% of their income",
      "ok": true,
-     "why": "1,800 ÷ 20,000 = 0.09."
+     "why": "1,800 ÷ 20,000 = 0.09, so they pay 9% of their whole income."
     }
    ]
   },
@@ -4803,20 +4803,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ask only the country where they retire",
-     "why": "The other two may also owe something."
+     "why": "The other two countries may also owe this person a part of the pension."
     },
     {
      "t": "Keep the papers from all three, and ask each pension office",
      "ok": true,
-     "why": "Years in each country may count."
+     "why": "The years in each country may count, so it’s worth asking all three."
     },
     {
      "t": "Throw away papers older than five years",
-     "why": "Old papers may be the only proof."
+     "why": "The old papers may be the only proof of those years."
     },
     {
      "t": "Wait until the first pension payment arrives, and then ask everyone",
-     "why": "Missing years are easier to find early."
+     "why": "It’s easier to find missing years early than after the pension has started."
     }
    ]
   },
@@ -4829,19 +4829,19 @@ ICA.addUnit({
     {
      "t": "It continues a contract unless you stop it",
      "ok": true,
-     "why": "Silence counts as yes."
+     "why": "If you don’t say anything, the contract goes on."
     },
     {
      "t": "It repairs a broken product",
-     "why": "That’s about your rights with a faulty thing."
+     "why": "If a product is broken, you need your rights as a buyer, not a renewal."
     },
     {
      "t": "It gives you a new password",
-     "why": "It has to do with a contract, not a login."
+     "why": "A renewal is about a contract, not about a login."
     },
     {
      "t": "It lowers the price a little at the start of each year",
-     "why": "It says nothing about a lower price."
+     "why": "The contract goes on, but that doesn’t mean the price goes down."
     }
    ]
   },
@@ -4853,20 +4853,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "60 units",
-     "why": "A year has 12 months, not 10."
+     "why": "You multiplied by 10, but a year has 12 months."
     },
     {
      "t": "36 units",
-     "why": "That’s 6 months."
+     "why": "36 units would pay for only 6 months."
     },
     {
      "t": "72 units",
      "ok": true,
-     "why": "6 × 12 = 72."
+     "why": "A year has 12 months, so it’s 6 × 12 = 72."
     },
     {
      "t": "120 units",
-     "why": "That would be 10 a month."
+     "why": "120 units a year would be 10 a month, but this subscription costs 6."
     }
    ]
   },
@@ -4878,20 +4878,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The shop must give your money back in any country",
-     "why": "That right mostly covers special purchases, such as online ones."
+     "why": "In many places, you only have this right for special purchases, such as online ones."
     },
     {
      "t": "You have 14 days in every EU shop by law",
-     "why": "The EU rule is for purchases online, by phone or at your door."
+     "why": "The EU rule is for things that you buy online, by phone or at your door."
     },
     {
      "t": "You may only return it if you never tried it on",
-     "why": "It depends on the rules of the shop."
+     "why": "The shop’s own rules decide this, and they’re not the same everywhere."
     },
     {
      "t": "The shop decides whether you may exchange it",
      "ok": true,
-     "why": "So ask before you pay."
+     "why": "An ordinary shop can often decide this for itself, so ask before you pay."
     }
    ]
   },
@@ -4903,20 +4903,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“I’m thinking about leaving soon.”",
-     "why": "That’s a thought, not a cancellation."
+     "why": "You only say that you’re thinking about it, so the contract goes on."
     },
     {
      "t": "“I’m canceling my contract at the next possible date.”",
      "ok": true,
-     "why": "It’s clear, and it needs no reason."
+     "why": "The company knows that you’re leaving and when. You don’t have to give a reason."
     },
     {
      "t": "“Your service was better last year.”",
-     "why": "That’s a complaint."
+     "why": "You’re complaining about the service, but you don’t say that you want to leave."
     },
     {
      "t": "“Could you please send me some information about cheaper plans?”",
-     "why": "That may even start a new contract."
+     "why": "If you ask about cheaper plans, you may even end up with a new contract."
     }
    ]
   },
@@ -4928,20 +4928,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The phone sold your data to a bank",
-     "why": "That isn’t how such payments work."
+     "why": "Payments for a subscription don’t come from your phone selling data."
     },
     {
      "t": "The app store charges for deleting apps",
-     "why": "App stores don’t charge for that."
+     "why": "App stores don’t charge you for deleting an app."
     },
     {
      "t": "Deleting the app didn’t end the subscription",
      "ok": true,
-     "why": "They’re two separate steps."
+     "why": "You have to do two things: delete the app and cancel the subscription."
     },
     {
      "t": "The trial was longer than you thought",
-     "why": "Then the payment would come even later."
+     "why": "With a longer trial, the payment would come even later."
     }
    ]
   },
@@ -4954,19 +4954,19 @@ ICA.addUnit({
     {
      "t": "Ask a consumer office if such a line is valid",
      "ok": true,
-     "why": "In many countries, it isn’t."
+     "why": "In many countries, a line like this isn’t valid."
     },
     {
      "t": "Give up, because you signed it",
-     "why": "A signature doesn’t make every line valid."
+     "why": "Even if you signed the contract, some of its lines may not be valid."
     },
     {
      "t": "Repair it yourself, and send no message",
-     "why": "You may lose your proof."
+     "why": "If you repair it yourself, you may lose your proof that it was broken."
     },
     {
      "t": "Buy the same product again, from the same shop",
-     "why": "First find out what the seller owes you."
+     "why": "Find out first what the seller owes you."
     }
    ]
   },
@@ -4978,20 +4978,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A bank fee that’s paid each year",
-     "why": "That’s an ordinary cost."
+     "why": "A yearly bank fee is an ordinary cost."
     },
     {
      "t": "A discount for early payment",
-     "why": "That can be a normal offer."
+     "why": "A discount for paying early can be a normal offer."
     },
     {
      "t": "A tax that you pay before the end of the year",
-     "why": "Many tax offices really do this."
+     "why": "Many tax offices really do collect tax during the year."
     },
     {
      "t": "A payment for something that never arrives",
      "ok": true,
-     "why": "For example, a “fee” before a prize."
+     "why": "For example, you pay a “fee” for a prize, but there’s no prize."
     }
    ]
   },
@@ -5003,20 +5003,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A card payment in a known shop",
-     "why": "The card company may be able to help."
+     "why": "If something goes wrong, the card company may be able to help you."
     },
     {
      "t": "Gift card codes sent by message",
      "ok": true,
-     "why": "Once the code is used, the money is gone."
+     "why": "Once someone has used the code, the money is gone."
     },
     {
      "t": "A bill that you haven’t paid yet",
-     "why": "You still have the money."
+     "why": "You haven’t paid the bill, so you still have the money."
     },
     {
      "t": "Cash that’s still in your wallet",
-     "why": "It hasn’t left you."
+     "why": "The cash is still in your wallet, so you don’t need to get it back."
     }
    ]
   },
@@ -5029,19 +5029,19 @@ ICA.addUnit({
     {
      "t": "It builds trust before larger payments",
      "ok": true,
-     "why": "The small win is part of the plan."
+     "why": "The scammer lets you win a little so that you’ll put in much more."
     },
     {
      "t": "The law requires it",
-     "why": "Scammers don’t follow such rules."
+     "why": "Scammers don’t follow rules like that."
     },
     {
      "t": "The scammer made a mistake with the numbers",
-     "why": "It’s planned, and it’s in the script."
+     "why": "The scammer planned the small payment from the start."
     },
     {
      "t": "The profit is real at first",
-     "why": "The money came from the scammer or from other victims."
+     "why": "There was no profit. The money came from the scammer or from other victims."
     }
    ]
   },
@@ -5053,20 +5053,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A normal cost of training",
-     "why": "A real employer pays you."
+     "why": "A real employer pays you, also while you’re learning."
     },
     {
      "t": "A tax on the first payment",
-     "why": "Taxes don’t go to a task app."
+     "why": "You don’t pay taxes to a task app."
     },
     {
      "t": "A fake job",
      "ok": true,
-     "why": "You’re asked to pay in order to work."
+     "why": "You have to pay before you can work, and a real job doesn’t ask for that."
     },
     {
      "t": "A bank fee",
-     "why": "No bank is involved here."
+     "why": "The app wants the deposit, not a bank."
     }
    ]
   },
@@ -5078,20 +5078,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Lucky timing, so pay quickly",
-     "why": "The timing is the warning sign."
+     "why": "The timing isn’t lucky. When an offer like this comes right after a scam, it’s a warning sign."
     },
     {
      "t": "A normal service, because lawyers always cost money, also before they start",
-     "why": "A real lawyer wouldn’t appear out of nowhere with a fee."
+     "why": "A real lawyer wouldn’t write to you out of nowhere and ask for a fee."
     },
     {
      "t": "A bank’s new help program",
-     "why": "A bank doesn’t ask for a fee by message."
+     "why": "A bank doesn’t ask for a fee in a message."
     },
     {
      "t": "Probably a second scam by people who know about the first",
      "ok": true,
-     "why": "Lists of victims are shared and sold."
+     "why": "Scammers share and sell lists of their victims."
     }
    ]
   },
@@ -5103,20 +5103,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You always believe everything.”",
-     "why": "It’s about him, and it closes the door."
+     "why": "The sentence attacks your brother, so he won’t want to talk about it anymore."
     },
     {
      "t": "“Show me how you get money out of it.”",
      "ok": true,
-     "why": "It’s friendly, and it tests the weak point."
+     "why": "The question is friendly, and he may notice that it’s hard to get the money out."
     },
     {
      "t": "“I’ll tell the whole family tonight.”",
-     "why": "He may stop telling you things."
+     "why": "If you do this, he may stop telling you things."
     },
     {
      "t": "“Do what you like. It’s your money.”",
-     "why": "It leaves him alone with the scammer."
+     "why": "Your brother would be alone with the scammer."
     }
    ]
   },
@@ -5128,20 +5128,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "2,000",
-     "why": "That’s the name of the loan, not what reaches you."
+     "why": "The loan is called 2,000, but you don’t get that much."
     },
     {
      "t": "2,080",
-     "why": "The fee makes the payout smaller."
+     "why": "You added the fee, but it makes the payout smaller."
     },
     {
      "t": "1,920",
      "ok": true,
-     "why": "2,000 − 80 = 1,920."
+     "why": "The fee comes off before you get the money, so you receive 2,000 − 80 = 1,920."
     },
     {
      "t": "80",
-     "why": "That’s the fee."
+     "why": "80 is only the fee."
     }
    ]
   },
@@ -5154,19 +5154,19 @@ ICA.addUnit({
     {
      "t": "“Please bring your own towel.”",
      "ok": true,
-     "why": "It costs you almost nothing."
+     "why": "The rule costs you almost nothing."
     },
     {
      "t": "“We may change the price at any time.”",
-     "why": "You can’t plan, and there’s no limit."
+     "why": "The price can go up as much as they like, so you can’t plan."
     },
     {
      "t": "“Leaving early costs all remaining months.”",
-     "why": "That can be a large sum."
+     "why": "All the remaining months together can be a large sum."
     },
     {
      "t": "“Cancel 90 days before the end.”",
-     "why": "That deadline is easy to miss."
+     "why": "90 days is a long time, so it’s easy to miss that date."
     }
    ]
   },
@@ -5178,20 +5178,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "55 units",
-     "why": "That’s one payment."
+     "why": "55 is only one payment. You pay 12 of them."
     },
     {
      "t": "660 units",
-     "why": "That’s the total. Subtract what you received."
+     "why": "660 is the total that you pay. Subtract what you received."
     },
     {
      "t": "545 units",
-     "why": "You subtracted only one payment."
+     "why": "You subtracted only one payment. Work out all 12 first."
     },
     {
      "t": "60 units",
      "ok": true,
-     "why": "12 × 55 = 660, and 660 − 600 = 60."
+     "why": "You pay 12 × 55 = 660 and received 600, so the loan costs 60."
     }
    ]
   },
@@ -5203,20 +5203,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s always written in small letters",
-     "why": "Often it’s the biggest thing on the poster."
+     "why": "On many posters, the flat rate is written bigger than anything else."
     },
     {
      "t": "You pay interest on the full amount until the end",
      "ok": true,
-     "why": "Even when you owe only a small part."
+     "why": "Even near the end, when you owe only a small part, you pay interest on the full amount."
     },
     {
      "t": "The rate goes up every month",
-     "why": "The rate and the interest stay the same each month."
+     "why": "With a flat rate, the rate and the interest stay the same each month."
     },
     {
      "t": "The bank often forgets to mention the date of the first payment",
-     "why": "That has nothing to do with the rate."
+     "why": "The date of the first payment has nothing to do with the rate."
     }
    ]
   },
@@ -5229,19 +5229,19 @@ ICA.addUnit({
     {
      "t": "Loan A, because you’d stop its interest early",
      "ok": true,
-     "why": "After two months, only a part of the 90 is due."
+     "why": "If you pay Loan A back after two months, only a part of the 90 is due."
     },
     {
      "t": "Loan B, because 80 is less than 90",
-     "why": "That’s true only if you keep both to the end."
+     "why": "Loan B is cheaper only if you keep both loans to the end."
     },
     {
      "t": "Neither, because early payment never helps",
-     "why": "It helps when interest depends on what you owe."
+     "why": "Early payment helps when the interest depends on how much you still owe."
     },
     {
      "t": "Both, because they end at the same time",
-     "why": "You could end Loan A earlier."
+     "why": "You could pay back Loan A earlier."
     }
    ]
   },
@@ -5253,20 +5253,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leaving costs nothing, staying costs 180",
-     "why": "The contract asks for the remaining months."
+     "why": "The contract says that you have to pay for the remaining months."
     },
     {
      "t": "Leaving costs 60, staying costs 180",
-     "why": "60 is what you’ve already paid."
+     "why": "60 is what you’ve already paid. You’d still have to pay for the other months."
     },
     {
      "t": "Both cost 180, so ask for a fair way out",
      "ok": true,
-     "why": "9 × 20 = 180. A message costs nothing."
+     "why": "9 months are left, and 9 × 20 = 180 either way. It costs nothing to write and ask."
     },
     {
      "t": "Leaving costs 240, staying costs 180",
-     "why": "240 is the whole year."
+     "why": "240 is the price for the whole year, but you’ve already paid for 3 months."
     }
    ]
   }

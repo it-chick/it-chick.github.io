@@ -141,10 +141,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l1-x3", after:2, type:"mcq", q:"Priya needs her landlord to fix a leaking faucet. Which subject line is most likely to get a quick, useful reply?", options:[
-      {t:"Leaking kitchen faucet at Apt 4: can someone visit this week?", ok:true, why:"It names the problem, the place and the action needed, so the landlord knows what it is before opening it."},
-      {t:"Problem", why:"Too vague. The landlord can’t tell what or how serious it is, so it’s easy to put off."},
-      {t:"URGENT!!! PLEASE READ!!!", why:"Capitals and exclamation marks read as shouting and still don’t say what the problem is."},
-      {t:"Hello from Priya", why:"Friendly, but it hides the reason for writing. The subject should carry the topic and the ask."}
+      {t:"Leaking kitchen faucet at Apt 4: can someone visit this week?", ok:true, why:"This subject names the problem, the place and what Priya needs, so the landlord understands the email before opening it."},
+      {t:"Problem", why:"“Problem” is too vague. The landlord can’t tell what’s wrong or how serious it is, so it’s easy to put off."},
+      {t:"URGENT!!! PLEASE READ!!!", why:"Capitals and exclamation marks feel like shouting, and the landlord still doesn’t know what the problem is."},
+      {t:"Hello from Priya", why:"“Hello from Priya” is friendly, but it hides why she’s writing. The subject should say what the email is about and what she needs."}
     ]},
     {id:"t1u11-l1-x4", after:4, type:"order", q:"Put the parts of Kenji’s email to a new client in the order that works best.", items:[
       {t:"Subject: Quote for your café website: please choose an option by Nov 20", why:"The client sees the subject first. It already says what the email is about, what Kenji needs and by when."},
@@ -155,22 +155,22 @@ ICA.addUnit({
       {t:"Kind regards,\nKenji Watanabe · Web designer · kenji@example.com", why:"At the end, there’s a polite closing with his full name and a short signature."}
     ]},
     {id:"t1u11-l1-x7", after:5, type:"mcq", q:"Oluwaseun is writing to a supplier contact in another country for the first time. He doesn’t know their workplace’s habits. What’s the best approach to tone?", options:[
-      {t:"Start a little formally, then mirror their style once they reply", ok:true, why:"Be polite, use the name as they write it and keep sentences plain. Then follow the reader’s lead. This works across cultures without guessing."},
+      {t:"Start a little formally, then mirror their style once they reply", ok:true, why:"If he’s polite, uses the contact’s name as they write it and keeps his sentences plain, he’s off to a good start. After that he can follow their style. This works across cultures without any guessing."},
       {t:"Look up what people from that country are “like” and write in that style", why:"Ideas about what a whole country is “like” are often wrong, and people and workplaces differ a lot. Following the real person’s style is safer and more respectful."},
-      {t:"Be very casual, with jokes and emoji, to seem friendly", why:"Jokes and emoji often don’t survive translation or a first contact, and can look unprofessional."},
-      {t:"Write “Dear Sir” because most suppliers are men", why:"Guessing is risky and can offend. Use their full name or role instead."}
+      {t:"Be very casual, with jokes and emoji, to seem friendly", why:"Jokes and emoji are easy to misunderstand in translation or in a first email, and they can look unprofessional."},
+      {t:"Write “Dear Sir” because most suppliers are men", why:"He’d be guessing that the reader is a man, and a wrong guess can offend. It’s safer to use the person’s full name or role."}
     ]},
     {id:"t1u11-l1-x9", after:7, type:"mcq", q:"Hana emailed a school office on Monday asking for a form by Thursday. It is now Friday and nobody has replied. What should she do first?", options:[
-      {t:"Reply to her own email with a short, polite reminder and a new deadline", ok:true, why:"The reminder stays in the same thread, so the office sees her first message underneath. Short and kind works best."},
-      {t:"Send a new email with the subject “SECOND REQUEST!!!” in capital letters", why:"Capitals and exclamation marks read as angry. A new email also separates the reminder from the original request."},
-      {t:"Wait another month in case they are busy", why:"Her deadline has already passed. A polite reminder now is normal and helpful."},
-      {t:"Email the head of the school to complain", why:"Going over someone’s head after one missed reply feels like an attack. Try one polite reminder first, then phone."}
+      {t:"Reply to her own email with a short, polite reminder and a new deadline", ok:true, why:"Her reminder stays in the same thread, so the office can see her first message underneath. A short, kind note works best."},
+      {t:"Send a new email with the subject “SECOND REQUEST!!!” in capital letters", why:"Capitals and exclamation marks come across as angry. A new email also separates the reminder from her original request."},
+      {t:"Wait another month in case they are busy", why:"Hana’s deadline has already passed. A polite reminder now is normal, and it helps the office too."},
+      {t:"Email the head of the school to complain", why:"Going over someone’s head after one missed reply can feel like an attack. Hana should try one polite reminder first, and then phone."}
     ]},
     {id:"t1u11-l1-x10", after:8, type:"mcq", q:"Dmitri clicked Send, then saw the wrong attachment. Undo Send is set to 10 seconds, and 3 seconds have passed. What happens if he clicks Undo now?", options:[
-      {t:"The email never leaves, and he can fix it and send it again", ok:true, why:"Undo Send holds the email for a short time. Within that time, Undo cancels the sending and opens the draft again."},
+      {t:"The email never leaves, and he can fix it and send it again", ok:true, why:"Undo Send holds the email back for a short time. If Dmitri clicks Undo within that time, the sending is canceled and the draft opens again."},
       {t:"The email is removed from the reader’s inbox after it arrives", why:"Undo Send can’t reach into someone else’s inbox. It works only because the email hasn’t left yet."},
-      {t:"Nothing: Undo works only on work accounts", why:"Undo Send works on personal accounts in Gmail, Outlook.com and Apple Mail. Recall is the Outlook feature limited to work accounts."},
-      {t:"The reader gets the email with a note saying it was canceled", why:"No note is sent. Within the delay, the email simply hasn’t been sent yet."}
+      {t:"Nothing: Undo works only on work accounts", why:"Undo Send works on personal accounts in Gmail, Outlook.com and Apple Mail. You may be thinking of Recall, an Outlook feature that’s limited to work accounts."},
+      {t:"The reader gets the email with a note saying it was canceled", why:"The reader doesn’t get a note. During the delay the email hasn’t been sent yet, so there’s nothing for them to see."}
     ]},
       {id:"t1u11-l1-x8", after:8, type:"explain", q:"Kofi sends an email with the subject “Hi” that ends “Any thoughts?” after mentioning three unrelated topics. Nobody replies. Explain why, and how he could rewrite it so it gets answered.", hint:"What does a busy reader see first? How many asks should one email carry?", model:"Busy readers skim. They see the sender, the subject and the first line or two. If those don’t say what is needed, they move on. “Hi” and “Any thoughts?” give them nothing to act on. With three topics, people tend to answer the easiest one or none. Kofi should send one email per topic, with a subject that names the topic and what he needs. He should put a specific ask near the top: what, from whom and by when. An example is “Could you confirm the hall booking by Wednesday?”", points:["Says readers skim the subject and first lines", "Says one ask per email (separate topics get separate emails)", "Says the subject should name the topic and what is needed", "Says the ask should be specific, with a deadline"]}
    ],
@@ -281,25 +281,25 @@ ICA.addUnit({
       {t:"Parents of a school class receiving a trip reminder", b:2, why:"Some families may not want others to see their address. Use Bcc or, even better, the school’s messaging system."}
     ]},
     {id:"t1u11-l1-x5", after:3, type:"mcq", q:"Amara emails the 12 other members of the event team: “Can everyone make Saturday 9:00? I’ll send the result to everyone.” Hana can make it. What should she do?", options:[
-      {t:"Tap Reply and tell Amara she can make it", ok:true, why:"Amara is collecting answers and will share the result. The other 11 recipients don’t need Hana’s yes, so Reply keeps their inboxes clear."},
+      {t:"Tap Reply and tell Amara she can make it", ok:true, why:"Amara is collecting the answers and will share the result. The other 11 recipients don’t need Hana’s yes, so a plain Reply keeps their inboxes clear."},
       {t:"Tap Reply All so everyone knows", why:"Eleven people would each get an email they don’t need. If all twelve recipients did this, that’s 12 × 11 = 132 unneeded messages."},
-      {t:"Forward the email to Amara with “yes”", why:"Forwarding sends a new copy of the whole message. Reply is simpler and keeps the thread together."},
-      {t:"Don’t reply: Amara will assume yes", why:"Amara asked a question, and silence leaves her guessing. A one-line reply is helpful."}
+      {t:"Forward the email to Amara with “yes”", why:"Forwarding sends Amara a new copy of the whole message. Reply is easier and keeps the thread together."},
+      {t:"Don’t reply: Amara will assume yes", why:"Amara asked a question, and if Hana says nothing, Amara has to guess. A one-line reply is a real help."}
     ]},
     {id:"t1u11-l1-x1", after:3, type:"spot", q:"Tomás is about to send this email to the 42 members of a hiking club. Tap the parts that need fixing before it goes.", ask:"needs fixing", parts:[
-      "To: ",{t:"all 42 members’ addresses", flag:true, why:"Everyone would see everyone else’s address, and anyone could Reply All to 42 people. Put the members in Bcc (with his own address in To) or use a mailing tool."},
-      "\nSubject: ",{t:"Hi", flag:true, why:"“Hi” says nothing about the topic or the action. Something like “Saturday hike moved to 10:00, reply if you need a ride” works far better."},
-      "\n\n",{t:"Hello everyone,", flag:false, why:"A friendly greeting for a club is fine."},
-      "\n\n",{t:"Saturday’s hike now starts at 10:00, not 9:00, because the parking lot opens later.", flag:false, why:"Clear and specific: the change, the new time and the reason, in one sentence."},
-      " ",{t:"Also, can someone bring a first-aid kit, who wants to organize December, and has anyone seen my blue water bottle?", flag:true, why:"Three unrelated asks in one sentence. People will answer the easiest one. The December question deserves its own email."},
-      "\n\nPlease reply ",{t:"by 11/12", flag:true, why:"11/12 means 11 December in many countries and November 12 in others. “by Thursday, November 12” can’t be misread."},
-      " if you need a ride.\n\n",{t:"See you there,\nTomás", flag:false, why:"A normal, friendly close with his name."}
+      "To: ",{t:"all 42 members’ addresses", flag:true, why:"All 42 people would see each other’s addresses, and anyone could Reply All to the whole group. Tomás should put the members in Bcc (with his own address in To) or use a mailing tool."},
+      "\nSubject: ",{t:"Hi", flag:true, why:"“Hi” doesn’t tell the members what the email is about or what to do. Something like “Saturday hike moved to 10:00, reply if you need a ride” works far better."},
+      "\n\n",{t:"Hello everyone,", flag:false, why:"This is a friendly greeting, and it suits a club."},
+      "\n\n",{t:"Saturday’s hike now starts at 10:00, not 9:00, because the parking lot opens later.", flag:false, why:"Tomás gives the change, the new time and the reason in one clear sentence."},
+      " ",{t:"Also, can someone bring a first-aid kit, who wants to organize December, and has anyone seen my blue water bottle?", flag:true, why:"Tomás asks three unrelated things in one sentence, so people will answer the easiest one. The December question deserves its own email."},
+      "\n\nPlease reply ",{t:"by 11/12", flag:true, why:"Many countries read 11/12 as 11 December, and others read it as November 12. Nobody can misread “by Thursday, November 12”."},
+      " if you need a ride.\n\n",{t:"See you there,\nTomás", flag:false, why:"Tomás ends in a normal, friendly way and signs with his name."}
     ]},
     {id:"t1u11-l6-x1", after:3, type:"mcq", q:"Sione was in Bcc on an email from the club secretary to the whole committee. He wants to say “Thanks, noted” to the secretary. What should he do?", options:[
-      {t:"Tap Reply, so only the secretary gets it", ok:true, why:"Reply goes to the sender only. His Bcc stays private, and the committee isn’t sent a message they don’t need."},
-      {t:"Tap Reply All, because Bcc recipients are hidden anyway", why:"Reply All goes to everyone in To and Cc. The committee would see his reply and learn he had a hidden copy."},
-      {t:"Forward the email back to the secretary", why:"Forwarding sends the whole message again. A short Reply is simpler."},
-      {t:"He can’t reply, because Bcc recipients can only read", why:"Bcc recipients can reply like anyone else. The question is who the reply goes to."}
+      {t:"Tap Reply, so only the secretary gets it", ok:true, why:"Reply goes only to the sender. The others don’t find out that Sione was in Bcc, and the committee doesn’t get a message it doesn’t need."},
+      {t:"Tap Reply All, because Bcc recipients are hidden anyway", why:"Reply All goes to everyone in To and Cc. The committee would see his reply and learn that he’d had a hidden copy."},
+      {t:"Forward the email back to the secretary", why:"If he forwards it, he sends the whole message again. A short Reply is easier."},
+      {t:"He can’t reply, because Bcc recipients can only read", why:"People in Bcc can reply like anyone else. Sione only has to think about who his reply will go to."}
     ]},
     {id:"t1u11-l1-x6", after:5, type:"match", q:"Match each situation with the best way to send the file.", pairs:[
       ["A signed rental agreement the landlord must keep","Attach a PDF","The agreement is finished, and the landlord needs a copy to keep. Almost everybody can open a PDF."],
@@ -415,29 +415,29 @@ ICA.addUnit({
    try:[
       {id:"t1u11-l2-x8", after:2, type:"explain", q:"Explain the difference between archiving and deleting an email. Say why archiving is the safe choice for messages you’ve finished with.", size:"2–3 sentences", hint:"Where does each one put the email, and can you find it again later?", model:"Deleting moves an email to the Trash. The Trash is emptied after a while, or when you empty it. Then the email is gone for good. Archiving takes the email out of the inbox but keeps it. It stays searchable until you choose to delete it. So for receipts, confirmations and finished conversations, archiving clears the inbox for things that still need you. It also keeps everything you might need to find again later with search.", points:["Says deleted email goes to the Trash and is eventually gone", "Says archived email leaves the inbox but is kept", "Says archived email can still be found by search", "Says this keeps the inbox for things that still need you"]},
     {id:"t1u11-l2-x3", after:4, type:"mcq", q:"Hana gets an email about the school concert that is also a receipt for tickets. In Gmail, how can she find it under both “School” and “Receipts”?", options:[
-      {t:"Apply both labels to the same email", ok:true, why:"Gmail labels work like sticky notes: one email can carry several and appears under each."},
-      {t:"Forward it to herself so there are two copies", why:"That creates clutter and two copies to keep track of. Labels do this without copying anything."},
-      {t:"It’s impossible: an email can only be in one place", why:"That’s how folders work in many apps, but Gmail labels can be combined."},
-      {t:"Archive it, because archived mail appears under every label", why:"Archiving removes it from the inbox; it doesn’t add labels. She still needs to apply both."}
+      {t:"Apply both labels to the same email", ok:true, why:"Gmail labels work like sticky notes. One email can carry several labels, and it appears under each of them."},
+      {t:"Forward it to herself so there are two copies", why:"Then she’d have clutter and two copies to keep track of. With labels she doesn’t need to copy anything."},
+      {t:"It’s impossible: an email can only be in one place", why:"Folders work that way in many apps, but in Gmail you can put more than one label on the same email."},
+      {t:"Archive it, because archived mail appears under every label", why:"Archiving takes the email out of the inbox, but it doesn’t add any labels. Hana still needs to apply both."}
     ]},
     {id:"t1u11-l2-x2", after:6, type:"match", q:"Match each Gmail search with what it finds.", pairs:[
-      ["`from:school has:attachment`","Emails from the school that have attachments","`from:` matches the sender and `has:attachment` keeps only messages with files."],
+      ["`from:school has:attachment`","Emails from the school that have attachments","`from:` looks at the sender, and `has:attachment` keeps only the messages that have files."],
       ["`larger:10M`","Emails bigger than 10 MB","You can find the big emails and free up storage. They’re big because they usually have old attachments."],
       ["`older_than:2y`","Emails more than two years old","`older_than:` counts back from today in days (d), months (m) or years (y)."],
-      ["`\"choir rehearsal\" -canceled`","Emails with that exact phrase but without “canceled”","Quotation marks match an exact phrase; a minus sign leaves out a word."],
-      ["`in:anywhere invoice`","“Invoice” emails anywhere, including Spam and Trash","Normal searches skip Spam and Trash; `in:anywhere` includes them."]
+      ["`\"choir rehearsal\" -canceled`","Emails with that exact phrase but without “canceled”","Quotation marks search for an exact phrase, and a minus sign leaves out a word."],
+      ["`in:anywhere invoice`","“Invoice” emails anywhere, including Spam and Trash","Normal searches skip Spam and Trash, but `in:anywhere` looks there too."]
     ]},
     {id:"t1u11-l2-x6", after:7, type:"mcq", q:"Lucía has 9,000 emails in her inbox and feels overwhelmed. What’s the most realistic first step?", options:[
-      {t:"Archive everything older than a month", ok:true, why:"Then she can deal with new mail as it arrives. Archiving keeps every email searchable, so nothing is lost, and she gets a manageable inbox today instead of spending days sorting."},
-      {t:"Delete all 9,000 so she can start fresh", why:"Deleting is permanent once the Trash empties; receipts and important emails could be lost. Archiving gives the same fresh start safely."},
-      {t:"Read every email from oldest to newest this weekend", why:"That could take days, and most of the mail no longer needs anything. A fresh start plus search is far more realistic."},
-      {t:"Create 30 folders and sort every email into one", why:"Sorting 9,000 emails by hand is slow, and most will never be opened again. Search can find them if needed."}
+      {t:"Archive everything older than a month", ok:true, why:"Lucía gets a manageable inbox today instead of spending days sorting, and she can deal with new mail as it arrives. Nothing is lost, because she can still search for every archived email."},
+      {t:"Delete all 9,000 so she can start fresh", why:"Once the Trash empties, deleted emails are gone for good, and she could lose receipts or other important mail. Archiving gives her the same fresh start safely."},
+      {t:"Read every email from oldest to newest this weekend", why:"Reading them all could take days, and most of those emails don’t need anything from her anymore. A fresh start plus search is far more realistic."},
+      {t:"Create 30 folders and sort every email into one", why:"Sorting 9,000 emails by hand is slow, and she’ll never open most of them again. If she needs one, search can find it."}
     ]},
     {id:"t1u11-l2-x9", after:7, type:"mcq", q:"Kemal searched Gmail for `in:inbox older_than:30d`, checked the select box and chose Archive. Only 50 emails left his inbox, out of 3,000. What did he miss?", options:[
-      {t:"The link “Select all conversations that match this search”", ok:true, why:"The select box picks only the emails on the first page. The link above the list then selects every match, and Archive moves them all."},
-      {t:"He should have used `older_than:30` without the d", why:"`30d` is correct: d means days. The search found the right emails; only the selection was too small."},
-      {t:"Gmail can archive only 50 emails a day", why:"There is no such limit. Selecting all matching conversations archives thousands at once."},
-      {t:"He needed to delete them instead", why:"Deleting is permanent once the Trash empties. Archiving was the right choice; he only needed to select them all."}
+      {t:"The link “Select all conversations that match this search”", ok:true, why:"The select box picks only the emails on the first page. When Kemal clicks the link above the list, Gmail selects every match, and Archive then moves them all."},
+      {t:"He should have used `older_than:30` without the d", why:"`30d` is correct, because d means days. His search found the right emails, but he had selected only some of them."},
+      {t:"Gmail can archive only 50 emails a day", why:"Gmail has no such limit. If he selects all the matching conversations, he can archive thousands at once."},
+      {t:"He needed to delete them instead", why:"Deleting is permanent once the Trash empties. Kemal was right to archive the emails, but he needed to select them all."}
     ]}
    ],
    apply:{intro:"Choose your email app with the buttons below. Nothing here deletes mail.", tasks:[
@@ -552,10 +552,10 @@ ICA.addUnit({
       {t:"Select Create filter to save it", why:"From now on, the filter sorts new emails. If you also want to sort the old ones, check that option."}
     ]},
     {id:"t1u11-l2-x7", after:1, type:"mcq", q:"Sione finds a rule in his email settings, created last week, that forwards every message to an address he doesn’t recognize. He didn’t make it. What should he do?", options:[
-      {t:"Delete the rule and secure his account", ok:true, why:"He should delete it, change his email password, turn on two-step verification and check other settings such as forwarding and recovery details. An unknown forwarding rule is a common sign someone else got into the account."},
-      {t:"Leave it: email apps sometimes create rules automatically", why:"Apps don’t create forwarding rules to unknown addresses by themselves. This is a warning sign that someone has taken over the account."},
-      {t:"Just delete the rule", why:"If someone made it, they may still have his password and can add it back. He needs to change the password and secure the account too."},
-      {t:"Email the unknown address and ask who they are", why:"That alerts a likely attacker and doesn’t secure anything. Secure the account first."}
+      {t:"Delete the rule and secure his account", ok:true, why:"An unknown forwarding rule is a common sign that someone else got into the account. After deleting it, Sione should change his email password, turn on two-step verification and check other settings, such as forwarding and recovery details."},
+      {t:"Leave it: email apps sometimes create rules automatically", why:"Apps don’t create rules by themselves that forward mail to unknown addresses. This rule is a warning sign that someone has taken over the account."},
+      {t:"Just delete the rule", why:"Whoever made the rule may still have his password and could add it again. Sione needs to change the password and secure the account too."},
+      {t:"Email the unknown address and ask who they are", why:"His email would alert a likely attacker, and his account would still be unsafe. He should secure the account first."}
     ]},
     {id:"t1u11-l2-x1", after:3, type:"sort", q:"What’s the best thing to do with each email?", buckets:["Archive","Unsubscribe","Report spam","Report phishing"], items:[
       {t:"A delivery confirmation for a package that has already arrived", b:0, why:"You don’t need it now, but maybe later if something is wrong with the package. In the archive, you can still find it."},
@@ -566,18 +566,18 @@ ICA.addUnit({
       {t:"A charity mailing list you joined at an event but don’t want any more", b:1, why:"You joined this list yourself, so it isn’t spam. Unsubscribe with the button in the app or the link at the end of the email."}
     ]},
     {id:"t1u11-l2-x5", after:5, type:"spot", q:"Kenji is setting up an out-of-office reply that goes to anyone who emails him. Tap the parts he should change.", ask:"should change", parts:[
-      {t:"Thanks for your email.", flag:false, why:"A polite, neutral opening."},
-      " ",{t:"I’m back on Monday, November 30", flag:false, why:"The return date is the most useful information in an out-of-office reply."},
-      " ",{t:"after three weeks backpacking in Peru, so the apartment is empty until then.", flag:true, why:"This tells strangers, including scammers, that his home is empty and for how long. Leave out where and why."},
-      "\n",{t:"For urgent invoices, contact Lucía at accounts@example.com.", flag:false, why:"A named contact for urgent matters (with her agreement) helps people and protects his work."},
-      "\n",{t:"My personal cell is 555-0146, call any time.", flag:true, why:"An automatic reply goes to everyone, including spammers. Don’t publish a personal number, and “any time” defeats the point of a break."},
-      "\n",{t:"Kenji", flag:false, why:"Signing off with his name is fine."}
+      {t:"Thanks for your email.", flag:false, why:"Kenji opens politely, and this sentence suits anyone who might write to him."},
+      " ",{t:"I’m back on Monday, November 30", flag:false, why:"People who get an out-of-office reply mostly want to know when he’ll be back, so the date is the most useful part."},
+      " ",{t:"after three weeks backpacking in Peru, so the apartment is empty until then.", flag:true, why:"Strangers, including scammers, learn from this that his home is empty and for how long. Kenji should leave out where he’s going and why."},
+      "\n",{t:"For urgent invoices, contact Lucía at accounts@example.com.", flag:false, why:"People with something urgent know who to write to, and Kenji’s work is covered. He should ask Lucía first, of course."},
+      "\n",{t:"My personal cell is 555-0146, call any time.", flag:true, why:"An automatic reply goes to everyone, even spammers, so a personal number doesn’t belong in it. And if people can call “any time”, Kenji won’t get much of a break."},
+      "\n",{t:"Kenji", flag:false, why:"It’s fine to sign off with his name."}
     ]},
     {id:"t1u11-l7-x1", after:6, type:"mcq", q:"Ana opens an email asking her to check a 30-page report by next Friday. She can’t do it now. Using the routine from the lesson, what should she do?", options:[
-      {t:"Defer it: snooze or star it, and put time for the report in her calendar", ok:true, why:"It needs real time, so she defers it. Snoozing or starring keeps it visible, and a calendar slot makes sure the time exists."},
-      {t:"Do it now, because every email should be answered at once, whatever it is", why:"The two-minute idea is for small tasks. A 30-page report needs planned time."},
-      {t:"Mark it as unread so she remembers", why:"Unread emails get lost among other unread emails. She would read it again and still not plan the time."},
-      {t:"Drop it: archive it and hope she remembers", why:"Archiving is for emails that need nothing more. This one still needs her."}
+      {t:"Defer it: snooze or star it, and put time for the report in her calendar", ok:true, why:"Ana needs real time for this report, so she defers it. Snoozing or starring keeps the email visible, and the calendar slot makes sure she has time to read the report."},
+      {t:"Do it now, because every email should be answered at once, whatever it is", why:"Doing things at once is for small tasks of about two minutes. Ana needs to plan time for a 30-page report."},
+      {t:"Mark it as unread so she remembers", why:"One unread email easily gets lost among all the others. Ana would open it again later and still have no time planned for it."},
+      {t:"Drop it: archive it and hope she remembers", why:"Archiving is for emails that need nothing more from you. Ana still has to check this report."}
     ]}
    ],
    apply:{intro:"Pick the tasks that would help you most. Nothing here deletes mail. Outlook computer steps are for Outlook on the web and the new Outlook for Windows 11.", tasks:[
@@ -679,28 +679,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l3-x9", after:1, type:"mcq", q:"Fatima has a dentist visit across town at 10:00. Which reminders would help her most?", options:[
-      {t:"One the day before and one about an hour before", ok:true, why:"The first lets her plan the day; the second leaves time to travel."},
-      {t:"One 5 minutes before", why:"Five minutes is too late to travel across town."},
-      {t:"No reminder: she will remember", why:"A calendar’s job is to remember for you. Without a reminder it only helps if she looks at it."},
-      {t:"A reminder every hour all week", why:"Too many alerts teach you to ignore them, and then the important one gets missed."}
+      {t:"One the day before and one about an hour before", ok:true, why:"The first reminder lets Fatima plan her day, and the second leaves her time to travel."},
+      {t:"One 5 minutes before", why:"Fatima has to travel across town, so five minutes before is too late."},
+      {t:"No reminder: she will remember", why:"The calendar can remember the visit for her. Without a reminder, it helps only if she happens to look at it."},
+      {t:"A reminder every hour all week", why:"When you get too many alerts, you learn to ignore them, and then you miss the important one."}
     ]},
     {id:"t1u11-l3-x10", after:3, type:"mcq", q:"Kenji has a weekly class on Tuesdays. Next Tuesday only, it moves to Wednesday. He drags next week’s event to Wednesday, and the app asks what to change. What should he choose?", options:[
-      {t:"This event", ok:true, why:"Only next week’s class moves. All the other weeks stay on Tuesday."},
-      {t:"All events", why:"That would move every week, including past and future ones, to Wednesday."},
-      {t:"This and following events", why:"That would move every class from next week onward. Only one week changes."},
-      {t:"Delete the series and make a new one", why:"Too much work, and it loses the past events. “This event” moves one copy."}
+      {t:"This event", ok:true, why:"Only next week’s class moves to Wednesday. All the other weeks stay on Tuesday."},
+      {t:"All events", why:"Every week would then move to Wednesday, including past and future ones."},
+      {t:"This and following events", why:"Every class from next week on would move, but Kenji wants to change only one week."},
+      {t:"Delete the series and make a new one", why:"Making a new series is a lot of work, and Kenji would lose the past events. With “This event” he can move just the one class."}
     ]},
     {id:"t1u11-l3-x11", after:4, type:"mcq", q:"Amara sent a calendar invitation to six people. Lucía taps **No** in the invitation email. Where does Amara see that?", options:[
-      {t:"In her own calendar event, next to Lucía’s name in the guest list", ok:true, why:"Each answer goes back to the organizer’s calendar, which keeps count of yes, no and maybe for every guest."},
-      {t:"Nowhere: answers only stay in Lucía’s calendar", why:"The answer is sent back to the organizer. That is why answering every invitation helps."},
-      {t:"Only if Lucía also writes a separate email", why:"Tapping No already sends the answer. A short note can be kind, but it isn’t needed for the count."},
-      {t:"In every other guest’s inbox", why:"The answer goes to the organizer. Other guests may see the guest list, but nobody gets an email about it."}
+      {t:"In her own calendar event, next to Lucía’s name in the guest list", ok:true, why:"Every answer goes back to the organizer’s calendar. There Amara can see who said yes, no or maybe."},
+      {t:"Nowhere: answers only stay in Lucía’s calendar", why:"Lucía’s answer is sent back to Amara, the organizer. This is why it helps to answer every invitation."},
+      {t:"Only if Lucía also writes a separate email", why:"When Lucía taps No, her answer is already sent. A short note is kind, but Amara’s calendar counts the answer without it."},
+      {t:"In every other guest’s inbox", why:"The answer goes to Amara, the organizer. Other guests may see the guest list, but they don’t get an email about it."}
     ]},
     {id:"t1u11-l3-x12", after:4, type:"mcq", q:"An event called “Payment overdue: click here” appears in Mei’s calendar, from a sender she doesn’t know. What should she do?", options:[
-      {t:"Not tap the link; delete the event and report it if the app offers that", ok:true, why:"Calendar spam uses invitations to deliver dangerous links. Deleting it without tapping is safe."},
-      {t:"Tap the link to see what payment it means", why:"That is exactly what the scammer wants. Links in unexpected invitations can lead to fake sign-in pages."},
-      {t:"Answer Yes so it goes away", why:"Answering tells the sender her address is real, and keeps the event in her calendar."},
-      {t:"Forward it to friends to ask if it’s real", why:"Forwarding spreads the link. Delete and report it instead."}
+      {t:"Not tap the link; delete the event and report it if the app offers that", ok:true, why:"Calendar spam uses invitations to bring you dangerous links. Mei is safe if she deletes the event without tapping the link."},
+      {t:"Tap the link to see what payment it means", why:"The scammer is hoping that she’ll tap it. Links in unexpected invitations can lead to fake sign-in pages."},
+      {t:"Answer Yes so it goes away", why:"If Mei answers, the sender learns that her address is real, and the event stays in her calendar."},
+      {t:"Forward it to friends to ask if it’s real", why:"Forwarding spreads the dangerous link to her friends. Mei should delete the event and report it."}
     ]},
     {id:"t1u11-l3-x13", after:6, type:"sort", q:"Sort these invitation titles.", buckets:["Clear","Unclear"], items:[
       {t:"Garden committee: December budget", b:0, why:"The title says who’s meeting, what it’s about and which month it is."},
@@ -831,7 +831,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u11-l3-x1", after:2, type:"number", q:"Tomás is in Mexico City (UTC−6). He has a call at 08:00 his time. What time is it in UTC? (Give the hour on the 24-hour clock.)", answer:14, tol:0, unit:"(hour, UTC)", why:"Mexico City is 6 hours behind UTC, so add 6 hours to get UTC: 08:00 + 6 hours = 14:00 UTC.", wrongs:[
+    {id:"t1u11-l3-x1", after:2, type:"number", q:"Tomás is in Mexico City (UTC−6). He has a call at 08:00 his time. What time is it in UTC? (Give the hour on the 24-hour clock.)", answer:14, tol:0, unit:"(hour, UTC)", why:"Mexico City is 6 hours behind UTC, so add 6 hours: 08:00 + 6 hours = 14:00 UTC.", wrongs:[
       {v:2, tol:0, why:"You subtracted 6 hours. Mexico City is 6 hours behind UTC, so it’s later in UTC. Add the 6 hours."},
       {v:8, tol:0, why:"08:00 is the time in Mexico City. Add 6 hours to get the time in UTC."}
     ]},
@@ -841,25 +841,25 @@ ICA.addUnit({
       {v:22, tol:0, why:"You went in the wrong direction. São Paulo is behind Nairobi, so it must be earlier there."}
     ]},
     {id:"t1u11-l8-x2", after:2, type:"number", q:"Priya in Mumbai (UTC+5:30) starts a class at 18:00. What time is it in Berlin (UTC+1 in winter)? Type the time as four digits with no colon (for 09:45, type 0945).", answer:1330, tol:0, unit:"(time in Berlin)", why:"Step 1: Mumbai is 5 hours 30 minutes ahead, so take that away: 18:00 − 5:30 = 12:30 UTC. Step 2: Berlin is 1 hour ahead, so add 1: 12:30 + 1:00 = 13:30. Type 1330.", wrongs:[
-      {v:1300, tol:0, why:"Close, but India’s offset has 30 extra minutes: 18:00 − 5:30 = 12:30 UTC, then + 1 hour = 13:30."},
-      {v:1230, tol:0, why:"That is UTC (step 1). Berlin is 1 hour ahead of UTC, so add 1 hour."},
-      {v:13, tol:0, why:"If you typed 13:30, your time is right. The box only reads digits, so leave out the colon and type 1330."},
-      {v:2230, tol:0, why:"You added Mumbai’s offset instead of taking it away. Mumbai is ahead of UTC, so step 1 takes the hours away."}
+      {v:1300, tol:0, why:"You’re close, but India’s offset has 30 extra minutes. 18:00 − 5:30 = 12:30 UTC, and 1 hour more makes 13:30."},
+      {v:1230, tol:0, why:"You found the time in UTC, which is step 1. Berlin is 1 hour ahead of UTC, so add 1 hour."},
+      {v:13, tol:0, why:"If you typed 13:30, you have the right time. The box only reads digits, so leave out the colon and type 1330."},
+      {v:2230, tol:0, why:"You added Mumbai’s offset instead of taking it away. Mumbai is ahead of UTC, so subtract the hours in step 1."}
     ]},
-    {id:"t1u11-l8-x3", after:4, type:"number", q:"Kenji is in New York (UTC−5). He sends a message at 21:00 on Friday. What time is it in Singapore (UTC+8)? Give the hour on the 24-hour clock. (Think about the day too.)", answer:10, tol:0, unit:"(hour, Singapore)", why:"Step 1: New York is 5 hours behind, so add 5: 21:00 + 5 = 26:00. That is 24 or more, so take away 24: 02:00 UTC on Saturday. Step 2: Singapore is 8 hours ahead, so add 8: 02:00 + 8 = 10:00. It is 10:00 on Saturday morning in Singapore.", wrongs:[
-      {v:34, tol:0, why:"21 + 5 + 8 = 34 is past 24. Take away 24: 34 − 24 = 10, on the next day."},
+    {id:"t1u11-l8-x3", after:4, type:"number", q:"Kenji is in New York (UTC−5). He sends a message at 21:00 on Friday. What time is it in Singapore (UTC+8)? Give the hour on the 24-hour clock. (Think about the day too.)", answer:10, tol:0, unit:"(hour, Singapore)", why:"Step 1: New York is 5 hours behind, so add 5: 21:00 + 5 = 26:00. A day has only 24 hours, so take away 24, and you get 02:00 UTC on Saturday. Step 2: Singapore is 8 hours ahead, so add 8: 02:00 + 8 = 10:00. In Singapore it’s 10:00 on Saturday morning.", wrongs:[
+      {v:34, tol:0, why:"You added 21 + 5 + 8 = 34, but a day has only 24 hours. Take away 24: 34 − 24 = 10, on the next day."},
       {v:26, tol:0, why:"26:00 isn’t a time on the clock. Take away 24 to get 02:00 UTC on the next day, then add Singapore’s 8 hours."},
       {v:8, tol:0, why:"You subtracted in both steps (21 − 5 − 8 = 8). New York is behind UTC, so add 5. Singapore is ahead of UTC, so add 8."}
     ]},
-    {id:"t1u11-l3-x2", after:6, type:"number", q:"On Wednesday, October 28, 2026, how many hours ahead of New York is London? (UK clocks went back on Sunday, October 25; US clocks go back on Sunday, November 1.)", answer:4, tol:0, unit:"hours", why:"After October 25, London is back on winter time, UTC+0. New York is still on summer time until November 1, UTC−4. So the gap is 4 hours, not the usual 5.", wrongs:[
-      {v:5, tol:0, why:"5 hours is the usual gap, but this week the UK has changed its clocks and the US hasn’t yet, so the gap is 4."},
-      {v:6, tol:0, why:"The gap never reaches 6 hours. In this week London is UTC+0 and New York UTC−4: a difference of 4."}
+    {id:"t1u11-l3-x2", after:6, type:"number", q:"On Wednesday, October 28, 2026, how many hours ahead of New York is London? (UK clocks went back on Sunday, October 25; US clocks go back on Sunday, November 1.)", answer:4, tol:0, unit:"hours", why:"After October 25, London is back on winter time, UTC+0. New York stays on summer time, UTC−4, until November 1. So the gap this week is 4 hours, not the usual 5.", wrongs:[
+      {v:5, tol:0, why:"The gap is usually 5 hours. But this week the UK has already changed its clocks and the US hasn’t, so it’s 4."},
+      {v:6, tol:0, why:"The gap never reaches 6 hours. In this week London is at UTC+0 and New York at UTC−4, so the difference is 4."}
     ]},
     {id:"t1u11-l3-x3", after:7, type:"mcq", q:"Lucía receives: “Call at 3 pm CST on Thursday.” What’s the problem?", options:[
-      {t:"“CST” can mean more than one time zone", ok:true, why:"It can mean US Central Standard Time or China Standard Time, among others. Abbreviations aren’t unique. A city name, a UTC time (“21:00 UTC”), or a calendar invitation avoids the confusion."},
-      {t:"Nothing: everyone knows CST", why:"CST means different zones in different places, and US Central and China Standard Time are 14 hours apart."},
-      {t:"Times should never include a time zone at all", why:"The opposite: when people are in different places, a time without a clear zone is the problem."},
-      {t:"“3 pm” should be written “15:00”", why:"Either form is fine. The real issue is which time zone CST refers to."}
+      {t:"“CST” can mean more than one time zone", ok:true, why:"CST can mean US Central Standard Time or China Standard Time, among others. Lucía can’t be sure which one is meant. A city name, a UTC time (“21:00 UTC”) or a calendar invitation avoids the confusion."},
+      {t:"Nothing: everyone knows CST", why:"CST means different zones in different places. US Central Standard Time and China Standard Time, for example, are 14 hours apart."},
+      {t:"Times should never include a time zone at all", why:"When people are in different places, they need the time zone. Without a clear one, nobody knows which 3 pm is meant."},
+      {t:"“3 pm” should be written “15:00”", why:"You can write it either way. Lucía’s problem is that she doesn’t know which time zone CST refers to."}
     ]},
       {id:"t1u11-l3-x8", after:7, type:"explain", q:"A weekly call is fixed at 10:00 New York time. Colleagues in London usually join at 15:00, but for a few weeks each year it is at 14:00. Explain why, and how to avoid confusion.", hint:"Do the US and the UK change their clocks on the same day?", model:"Each place’s clock is an offset from UTC, and daylight saving moves that offset by an hour twice a year. New York is UTC−5 in winter and UTC−4 in summer. London is UTC+0 and UTC+1. Most of the year the gap is five hours, so 10:00 in New York is 15:00 in London. But the US and the UK change their clocks on different Sundays. So for about four weeks a year, in March and at the end of October, the gap is only four hours and the call is at 14:00. A proper calendar invitation lets the calendar convert the time for everyone.", points:["Explains times as offsets from UTC", "Says daylight saving changes the offset", "Says the US and UK change on different dates, so the gap is briefly four hours", "Suggests letting the calendar invitation do the conversion"]}
    ],
@@ -992,16 +992,16 @@ ICA.addUnit({
       {t:"Share short notes with decisions and actions afterward", why:"The notes help people who couldn’t come, and everybody can look things up later."}
     ]},
     {id:"t1u11-l3-x6", after:6, type:"mcq", q:"Kenji is about to share his screen in a call with a client, from his laptop. Which is the best preparation?", options:[
-      {t:"Share only the window he needs, close private tabs and use Do Not Disturb", ok:true, why:"Sharing one window limits what’s visible, and Do Not Disturb stops private notifications appearing in front of the client."},
-      {t:"Share his whole screen, so that he can switch between all his apps quickly", why:"Possible, but everything on screen, including notifications and other windows, becomes visible. Share a window when you can."},
-      {t:"Turn his camera off so the client can’t see his screen", why:"The camera and screen sharing are separate; turning the camera off doesn’t hide the shared screen."},
-      {t:"Mute himself while presenting", why:"He needs to speak while presenting. Muting is for when you’re not talking."}
+      {t:"Share only the window he needs, close private tabs and use Do Not Disturb", ok:true, why:"The client sees only the one window that Kenji shares, and Do Not Disturb keeps his private notifications from popping up in front of them."},
+      {t:"Share his whole screen, so that he can switch between all his apps quickly", why:"He could do this, but the client would then see everything on his screen, including notifications and other windows. It’s better to share one window when you can."},
+      {t:"Turn his camera off so the client can’t see his screen", why:"The camera and screen sharing are separate. If Kenji turns his camera off, the client can still see the shared screen."},
+      {t:"Mute himself while presenting", why:"Kenji needs to speak while he’s presenting. Muting is for when you’re not talking."}
     ]},
     {id:"t1u11-l3-x7", after:7, type:"mcq", q:"Megumi is on a school parents’ committee. She wants to record a committee call for members who can’t attend. What should she do?", options:[
-      {t:"Ask everyone first, and offer an alternative if anyone objects", ok:true, why:"She should ask before the call and explain where the recording will be kept and for how long. Consent comes before recording, and people need a real choice. This also respects laws and policies that differ between places."},
-      {t:"Just start recording; the app shows a notice", why:"The notice tells people after the recording has started. Asking first is what makes it consent."},
-      {t:"Record secretly so people behave naturally", why:"Secret recording breaks trust and can be illegal in many places."},
-      {t:"Record it, then delete the parts where people object afterward", why:"People should be able to say no before they are recorded, not after."}
+      {t:"Ask everyone first, and offer an alternative if anyone objects", ok:true, why:"Megumi should ask before the call and explain where she’ll keep the recording and for how long. People need a real chance to say no. Asking first also respects laws and policies, which differ between places."},
+      {t:"Just start recording; the app shows a notice", why:"The notice appears when the recording has already started. People can only really agree if Megumi asks them before that."},
+      {t:"Record secretly so people behave naturally", why:"Recording people in secret breaks their trust, and in many places it can be illegal."},
+      {t:"Record it, then delete the parts where people object afterward", why:"People should be able to say no before they’re recorded, not afterward."}
     ]}
    ],
    apply:{intro:"Practice with your real tools before your next real meeting.", tasks:[
@@ -1113,10 +1113,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l4-x2", after:0, type:"mcq", q:"Kenji’s team emailed a report back and forth and now has `report_v4_Ana.docx`, `report_v4_Tomas.docx` and `report_v5.docx`, all different. What would have prevented this?", options:[
-      {t:"One shared cloud copy, with suggestions or comments", ok:true, why:"With one copy in the cloud, shared with the team, there is nothing to combine: everyone edits the same file and the history records who changed what."},
-      {t:"Stricter file names, such as adding the date to each attachment", why:"Better names help people tell copies apart, but there would still be several copies to combine. The cause is the separate copies."},
-      {t:"Sending the attachment as a PDF", why:"A PDF stops people editing easily; it doesn’t give them one place to edit together."},
-      {t:"Asking only one person to reply", why:"That avoids the problem by leaving people out, not by giving them a better way to work together."}
+      {t:"One shared cloud copy, with suggestions or comments", ok:true, why:"When the team shares one copy in the cloud, they have nothing to combine. Everyone edits the same file, and the history records who changed what."},
+      {t:"Stricter file names, such as adding the date to each attachment", why:"Better names help people tell the copies apart, but Kenji would still have several copies to combine. The trouble comes from having separate copies at all."},
+      {t:"Sending the attachment as a PDF", why:"A PDF is harder to edit, but the team still wouldn’t have one place to edit together."},
+      {t:"Asking only one person to reply", why:"This avoids the problem by leaving people out. The team needs a better way to work together."}
     ]},
     {id:"t1u11-l4-x1", after:2, type:"match", q:"Match each person with the role they should get on a Google Doc of a grant application.", pairs:[
       ["Fatima, who is co-writing the application with you","Editor","Fatima has to change the text herself, and only an Editor can do that."],
@@ -1125,11 +1125,11 @@ ICA.addUnit({
       ["Someone from another charity who asked “can I see an example?”","No access: send a PDF of the final version","This person doesn’t work on your document. With a PDF, you share only what you want to share."]
     ]},
     {id:"t1u11-l4-x6", after:4, type:"spot", q:"Amara is sharing a spreadsheet of volunteers’ names, phone numbers and addresses with two coordinators who update the list. Tap the settings that are wrong for this file.", ask:"wrong for this file", parts:[
-      "Share with: ",{t:"Kenji (Editor), Lucía (Editor)", flag:false, why:"Both coordinators keep the list up to date, so Editor fits, and they’re named people."},
-      "\nGeneral access: ",{t:"Anyone with the link", flag:true, why:"Personal phone numbers and addresses should never be open to anyone the link reaches. Use Restricted, so only named people can open it."},
-      "\nRole for link: ",{t:"Editor", flag:true, why:"Anyone with the link could also change or delete the data. With Restricted access this setting disappears."},
-      "\nNotify people: ",{t:"On, with a message explaining what the file is", flag:false, why:"A short message tells Kenji and Lucía what they’ve been given and why."},
-      "\nFile name: ",{t:"2026-11_volunteer-contacts.xlsx", flag:false, why:"A clear, dated name."}
+      "Share with: ",{t:"Kenji (Editor), Lucía (Editor)", flag:false, why:"Kenji and Lucía both keep the list up to date, so Editor is the right role. They’re also named people, so Amara knows who has access."},
+      "\nGeneral access: ",{t:"Anyone with the link", flag:true, why:"Anyone who gets the link could see personal phone numbers and addresses. Amara should use Restricted, so only the people she names can open the file."},
+      "\nRole for link: ",{t:"Editor", flag:true, why:"Anyone with the link could also change or delete the data. Once access is set to Restricted, this setting disappears."},
+      "\nNotify people: ",{t:"On, with a message explaining what the file is", flag:false, why:"A short message tells Kenji and Lucía what the file is and why they’re getting it."},
+      "\nFile name: ",{t:"2026-11_volunteer-contacts.xlsx", flag:false, why:"The file has a clear name with a date in it."}
     ]},
     {id:"t1u11-l4-x3", after:6, type:"sort", q:"Sort these names for files in a shared folder.", buckets:["Clear to everyone","Causes confusion"], items:[
       {t:"`2026-11-04_committee-minutes.docx`", b:0, why:"The name starts with the date and says what the file is. The files also sort by date, because the year comes first."},
@@ -1240,16 +1240,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l10-x1", after:0, type:"mcq", q:"Ana and Kenji agreed in a comment thread to change a date in a shared plan. Ana has made the change. What should she do with the comment?", options:[
-      {t:"Resolve it, so it leaves the page but stays in the comment history", ok:true, why:"Resolving tidies the page and keeps a record of what was decided."},
-      {t:"Delete it, so nobody sees it again", why:"Deleting removes the record of the discussion. Resolve it instead."},
-      {t:"Leave it open so everyone remembers", why:"Open comments that are already dealt with make it hard to see what still needs attention."},
-      {t:"Copy it into an email to Kenji", why:"Kenji already saw the thread. The comment history is the record."}
+      {t:"Resolve it, so it leaves the page but stays in the comment history", ok:true, why:"Resolving the comment tidies the page, and Ana and Kenji can still look up what they decided."},
+      {t:"Delete it, so nobody sees it again", why:"If Ana deletes the comment, the record of the discussion is gone too. She should resolve it instead."},
+      {t:"Leave it open so everyone remembers", why:"When finished comments stay open, it’s hard to see which ones still need attention."},
+      {t:"Copy it into an email to Kenji", why:"Kenji has already seen the thread, and the comment history keeps a record of it."}
     ]},
     {id:"t1u11-l4-x7", after:2, type:"mcq", q:"Lucía wants a colleague to propose wording changes to her Google Doc without being able to change the text directly. What should she do?", options:[
       {t:"Share it with the colleague as Commenter", ok:true, why:"In Google Docs, people with comment access can suggest edits. The suggestions stay proposals until someone with edit access, such as Lucía, accepts them."},
-      {t:"Share it as Viewer", why:"Viewers can read but can’t comment or suggest, so the colleague couldn’t propose anything."},
-      {t:"Share it as Editor and ask them to be careful", why:"Editors can change text directly (and reshare the file by default). Commenter gives exactly the access needed."},
-      {t:"Email a copy and ask for a marked-up version back", why:"That works, but brings back the separate-copies problem. Commenter access keeps everything in one place."}
+      {t:"Share it as Viewer", why:"Viewers can read the document, but they can’t comment or suggest, so the colleague couldn’t propose anything."},
+      {t:"Share it as Editor and ask them to be careful", why:"Editors can change the text directly (and reshare the file by default). As a Commenter, the colleague can suggest changes and nothing more."},
+      {t:"Email a copy and ask for a marked-up version back", why:"This would work, but then Lucía has separate copies to combine again. With Commenter access, everything stays in one place."}
     ]},
     {id:"t1u11-l4-x5", after:4, type:"order", q:"Someone accidentally deleted half of a shared schedule. Put the safe recovery steps in order.", items:[
       {t:"Tell collaborators to pause editing for a moment", why:"If nobody edits, no new changes are added while you fix the schedule."},
@@ -1259,10 +1259,10 @@ ICA.addUnit({
       {t:"Check the schedule and let everyone know it’s fixed", why:"Check if everything is back. Then tell the others that they can continue."}
     ]},
     {id:"t1u11-l4-x4", after:6, type:"mcq", q:"Sione is leaving the choir committee. The choir’s music list and accounts spreadsheets are owned by his personal Google account. What should happen before he goes?", options:[
-      {t:"He transfers ownership to a member who is staying", ok:true, why:"The next committee member accepts the request, so the files and their links survive if Sione later deletes his account. For personal accounts the new owner must accept and must already have the file shared with them."},
-      {t:"Nothing: anyone with edit access already owns the files", why:"Editors can change the files but don’t own them. If the owner’s account is deleted, the files go with it."},
-      {t:"Sione emails everyone copies as attachments", why:"That creates separate copies with no single, up-to-date version, and the live files still depend on his account."},
-      {t:"Sione changes the link to “anyone with the link can edit”", why:"That widens access to anyone the link reaches, and he is still the owner, so it doesn’t solve the handover."}
+      {t:"He transfers ownership to a member who is staying", ok:true, why:"The member who is staying accepts the request, and then the files and their links survive even if Sione later deletes his account. With personal accounts, the new owner must accept, and the file must already be shared with them."},
+      {t:"Nothing: anyone with edit access already owns the files", why:"Editors can change the files, but they don’t own them. If the owner’s account is deleted, the files are deleted with it."},
+      {t:"Sione emails everyone copies as attachments", why:"Then the choir has separate copies and nobody knows which one is up to date. The live files also still depend on Sione’s account."},
+      {t:"Sione changes the link to “anyone with the link can edit”", why:"Then anyone who gets the link can edit the files. Sione is also still the owner, so the choir’s problem isn’t solved."}
     ]}
    ],
    apply:{intro:"Use your test document from Lesson 8. Choose your app with the buttons below.", tasks:[
@@ -1375,17 +1375,17 @@ ICA.addUnit({
       {t:"The running list of decisions the team must be able to find next year", b:3, why:"Many people need this list for a long time. In a chat or in emails, it would be hard to find again."}
     ]},
     {id:"t1u11-l5-x9", after:4, type:"mcq", q:"In a 40-person Slack channel, Kenji needs only Mei to send him a file today. Which message is best?", options:[
-      {t:"“@Mei could you send me the van insurance file today?”", ok:true, why:"It notifies only Mei, and says what and by when."},
-      {t:"“@channel does anyone have the van insurance file?”", why:"@channel notifies all 40 people for a question only Mei needs to answer."},
-      {t:"“@here van insurance file???”", why:"@here still notifies everyone who is active now, and it doesn’t say what he needs or by when."},
-      {t:"“Hi Mei” and wait for her to answer", why:"Mei has to reply before she knows what he wants. Put the ask in the first message."}
+      {t:"“@Mei could you send me the van insurance file today?”", ok:true, why:"Only Mei gets a notification, and she can see what Kenji needs and by when."},
+      {t:"“@channel does anyone have the van insurance file?”", why:"@channel notifies all 40 people, but only Mei needs to answer."},
+      {t:"“@here van insurance file???”", why:"@here still notifies everyone who’s active now, and the message doesn’t say what he needs or by when."},
+      {t:"“Hi Mei” and wait for her to answer", why:"Mei has to reply before she even knows what he wants. Kenji should put his request in the first message."}
     ]},
     {id:"t1u11-l5-x4", after:6, type:"spot", q:"Tomás posts this in the 60-person #volunteers channel. Tap the parts that are a problem.", ask:"a problem", parts:[
-      {t:"@channel", flag:true, why:"Notifying 60 people, many on their phones, for something only one person (Ana) can do. Mention Ana instead."},
-      " ",{t:"Ana, the van booking site wants a login:", flag:false, why:"Saying who and what the message is about is good."},
-      " ",{t:"username foodbank-van, password Tulip-2026!", flag:true, why:"A password posted in a 60-person channel is visible to everyone and stays in the history. Share it through a password manager or another private, secure route, and change it afterward ({{password-manager}})."},
-      " ",{t:"Can you book the van for Saturday 10:00–14:00?", flag:false, why:"A clear ask with the date and times."},
-      " ",{t:"Also, Kenji still owes money for the raffle tickets and hasn’t paid.", flag:true, why:"Discussing one person’s money problem in front of 60 people is unkind and unprofessional. Raise it with Kenji privately."}
+      {t:"@channel", flag:true, why:"Tomás notifies 60 people, many of them on their phones, about something that only Ana can do. He should mention Ana instead."},
+      " ",{t:"Ana, the van booking site wants a login:", flag:false, why:"It’s good that he says who the message is for and what it’s about."},
+      " ",{t:"username foodbank-van, password Tulip-2026!", flag:true, why:"Everyone in the 60-person channel can see this password, and it stays in the history. Tomás should share it through a password manager or another private, secure route, and change it afterward ({{password-manager}})."},
+      " ",{t:"Can you book the van for Saturday 10:00–14:00?", flag:false, why:"Tomás asks clearly for what he needs and gives the day and times."},
+      " ",{t:"Also, Kenji still owes money for the raffle tickets and hasn’t paid.", flag:true, why:"It’s unkind and unprofessional to discuss one person’s money problem in front of 60 people. Tomás should talk to Kenji privately."}
     ]},
       {id:"t1u11-l5-x8", after:6, type:"explain", q:"A volunteer team agrees on a new Saturday schedule in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried under newer ones, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared schedule document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost under newer messages (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it is"]}
    ],
@@ -1482,16 +1482,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l5-x2", after:1, type:"mcq", q:"Priya needs a file location from Dmitri, who works in another time zone. Which message is best?", options:[
-      {t:"“Hi Dmitri, where’s the final grant budget saved? I need to attach it to the application by 17:00 UTC Friday. A link is perfect.”", ok:true, why:"Greeting, question, reason, deadline with time zone and what a good answer looks like, all in one message. Dmitri can answer whenever he reads it."},
-      {t:"“Hi Dmitri!”", why:"Dmitri has to reply and wait to find out what Priya wants, which can cost a day across time zones."},
-      {t:"“Got a minute?”", why:"It interrupts without saying what it’s about, so Dmitri can’t judge how urgent it is or answer directly."},
-      {t:"“@channel does anyone know where the budget is???”", why:"It notifies everyone in the channel for a question Dmitri can answer, and doesn’t say which budget or by when."}
+      {t:"“Hi Dmitri, where’s the final grant budget saved? I need to attach it to the application by 17:00 UTC Friday. A link is perfect.”", ok:true, why:"Priya puts everything in one message: a greeting, her question, the reason, a deadline with the time zone and the kind of answer she’d like. Dmitri can answer whenever he reads it."},
+      {t:"“Hi Dmitri!”", why:"Dmitri has to reply and then wait to find out what Priya wants. Across time zones, that can cost a whole day."},
+      {t:"“Got a minute?”", why:"Priya interrupts Dmitri without saying what it’s about, so he can’t tell how urgent it is or answer right away."},
+      {t:"“@channel does anyone know where the budget is???”", why:"Everyone in the channel gets a notification, but only Dmitri needs to answer. The message also doesn’t say which budget she means or by when she needs it."}
     ]},
     {id:"t1u11-l5-x5", after:3, type:"mcq", q:"Mei works in Singapore (UTC+8). At the end of her day she needs an answer from Tomás in Mexico City (UTC−6), where it’s 4:00. What should she do?", options:[
-      {t:"Send a complete question with context and a deadline", ok:true, why:"She can schedule it (or just send it) so he can answer when his day starts. A complete message he can act on in his morning works without waking him."},
-      {t:"Call him now, because chat is too slow", why:"It’s 4:00 for Tomás. Unless it’s a real emergency, a complete written message is kinder and works just as well."},
-      {t:"Send “ping” and wait for him to reply", why:"He’ll see “ping” hours later and still have to ask what she wants, costing another day."},
-      {t:"Post it with @everyone so that someone answers faster", why:"It interrupts the whole team for a question meant for Tomás."}
+      {t:"Send a complete question with context and a deadline", ok:true, why:"Mei can schedule the message or just send it, and Tomás can answer when his day starts. It tells him everything he needs, and she doesn’t have to wake him."},
+      {t:"Call him now, because chat is too slow", why:"It’s 4:00 in the morning for Tomás. Unless there’s a real emergency, a complete written message is kinder and works just as well."},
+      {t:"Send “ping” and wait for him to reply", why:"Tomás will see “ping” hours later and still have to ask what she wants. That costs another day."},
+      {t:"Post it with @everyone so that someone answers faster", why:"Mei would interrupt the whole team with a question that’s meant for Tomás."}
     ]},
     {id:"t1u11-l5-x3", after:5, type:"match", q:"Match each chat feature with what it’s for.", pairs:[
       ["Thread","Keeping all replies to one message together","If everybody answers in the thread, different conversations in the channel don’t get mixed up."],
@@ -1501,10 +1501,10 @@ ICA.addUnit({
       ["Channel","A shared room for one topic or group, with a readable history","People who join later can read what was written before."]
     ]},
     {id:"t1u11-l5-x7", after:5, type:"mcq", q:"Hana’s team chat sends notifications to her phone late in the evening with questions that aren’t urgent. What is the most effective change?", options:[
-      {t:"Set a notification schedule and agree on an emergency route", ok:true, why:"A notification schedule or Do not disturb outside her working hours stops the alerts. Agreeing how the team can reach her in a real emergency means nobody worries that urgent things will be missed."},
-      {t:"Reply to everything immediately so the questions stop sooner", why:"Instant replies teach people to expect them and make the evenings worse."},
-      {t:"Leave the team channel", why:"She would miss important information. Notification settings solve the problem without cutting her off."},
-      {t:"Ask everyone to stop using chat", why:"Chat is useful for quick questions; the issue is notifications and expectations, not the tool."}
+      {t:"Set a notification schedule and agree on an emergency route", ok:true, why:"A notification schedule or Do not disturb stops the alerts outside Hana’s working hours. If the team also agrees how to reach her in a real emergency, nobody has to worry that something urgent will be missed."},
+      {t:"Reply to everything immediately so the questions stop sooner", why:"If Hana always replies at once, people learn to expect it, and her evenings get worse."},
+      {t:"Leave the team channel", why:"Hana would miss important information. She can change her notification settings and still stay in the channel."},
+      {t:"Ask everyone to stop using chat", why:"Chat is useful for quick questions. The trouble comes from the notifications and from what people expect of her in the evening."}
     ]},
     {id:"t1u11-l5-x6", after:6, type:"order", q:"Put the steps for agreeing team communication norms in a sensible order.", items:[
       {t:"Notice the problems: missed messages, late replies, too many notifications", why:"If you start with a real problem, the agreement will really help."},
@@ -1528,82 +1528,82 @@ ICA.addUnit({
   checkpoint:["t1u11-q02","t1u11-q05","t1u11-q08","t1u11-q12","t1u11-q15","t1u11-q20","t1u11-q22","t1u11-q25","t1u11-q30","t1u11-q33","t1u11-q39","t1u11-q43"],
   cpBank:[
     {id:"t1u11-cp01", lesson:"t1u11-l6", level:1, q:"Gaby emails her landlord to ask for a broken heater to be fixed. She wants her roommate to see the email, but the roommate doesn’t need to do anything. Where should the roommate go?", options:[
-      {t:"Cc", ok:true, why:"Cc is for people who should be kept informed but don’t need to act. Everyone can see who was copied."},
-      {t:"To", why:"To is for the people who must read and act, here the landlord."},
-      {t:"Bcc", why:"Bcc hides the address from others. There’s no reason to hide the roommate from the landlord."},
-      {t:"In a separate forwarded email later", why:"Forwarding later adds work and can split the conversation. Cc keeps her informed from the start."}
+      {t:"Cc", ok:true, why:"Cc is for people who should know about an email but don’t need to act. Everyone can see who was copied."},
+      {t:"To", why:"To is for the people who must read the email and act on it. Here that’s the landlord."},
+      {t:"Bcc", why:"Bcc hides the roommate’s address from the landlord, and Gaby has no reason to do that."},
+      {t:"In a separate forwarded email later", why:"Forwarding it later is extra work, and it can split the conversation. With Cc, the roommate is informed from the start."}
     ]},
     {id:"t1u11-cp02", lesson:"t1u11-l2", level:1, q:"Kemal gets an email confirming that his rent deposit was paid. Nothing more needs doing, but he may need it next year. What should he do with it?", options:[
-      {t:"Delete it, so his inbox stays tidy", why:"Deleted mail is gone once the Trash is emptied. He may need this one later."},
-      {t:"Mark it as spam", why:"It isn’t spam. Marking it trains the filter wrongly and hides real mail."},
-      {t:"Forward it to a friend to keep", why:"That spreads private details and doesn’t help him find it later."},
-      {t:"Archive it", ok:true, why:"Archiving takes it out of the inbox but keeps it, and search finds it again whenever he needs it."}
+      {t:"Delete it, so his inbox stays tidy", why:"Deleted mail is gone once the Trash is emptied, and Kemal may need this email next year."},
+      {t:"Mark it as spam", why:"The email isn’t spam. If Kemal marks it as spam, the filter learns the wrong thing and may hide real mail."},
+      {t:"Forward it to a friend to keep", why:"Kemal would be sharing private details, and he still couldn’t find the email easily later."},
+      {t:"Archive it", ok:true, why:"Archiving takes the email out of the inbox but keeps it. Kemal can search for it whenever he needs it."}
     ]},
     {id:"t1u11-cp03", lesson:"t1u11-l5", level:1, q:"In a busy #events channel, Ravi wants to answer a question that someone posted yesterday. How should he reply to keep the channel easy to follow?", options:[
-      {t:"Post a new message at the bottom of the channel", why:"A loose reply gets tangled with other conversations, and people can’t tell what it answers."},
-      {t:"Reply in the thread under the original question", ok:true, why:"Threads keep a question and its answers together, so the channel stays a list of topics."},
-      {t:"Use @channel so everyone sees his answer", why:"@channel interrupts every member. Save it for things everyone needs to know soon."},
-      {t:"Send his answer by email instead", why:"Moving to email splits the conversation. A thread keeps the answer next to the question."}
+      {t:"Post a new message at the bottom of the channel", why:"A new message at the bottom gets mixed up with other conversations, and people can’t tell which question Ravi is answering."},
+      {t:"Reply in the thread under the original question", ok:true, why:"A thread keeps the question and its answers together, so the main channel stays easy to read."},
+      {t:"Use @channel so everyone sees his answer", why:"@channel interrupts every member. Ravi should save it for things that everyone needs to know soon."},
+      {t:"Send his answer by email instead", why:"If Ravi answers by email, the conversation is split between two places. In a thread, his answer stays next to the question."}
     ]},
     {id:"t1u11-cp04", lesson:"t1u11-l8", level:2, q:"Wairimu is in Nairobi (UTC+3). She sets a call for 10:00 her time. Her colleague is in Tokyo (UTC+9). Neither place uses daylight saving. What time is the call in Tokyo?", options:[
-      {t:"13:00", why:"This adds Nairobi’s offset instead of going through UTC. Convert to UTC first."},
-      {t:"04:00", why:"This goes the wrong way. Tokyo is ahead of Nairobi, so the time is later, not earlier."},
-      {t:"16:00", ok:true, why:"10:00 − 3 h = 07:00 UTC. Then 07:00 + 9 h = 16:00 in Tokyo."},
-      {t:"19:00", why:"This adds Tokyo’s offset to Nairobi time without first converting to UTC."}
+      {t:"13:00", why:"You added Nairobi’s offset to her local time. Convert 10:00 to UTC first."},
+      {t:"04:00", why:"You went the wrong way. Tokyo is ahead of Nairobi, so the time there is later, not earlier."},
+      {t:"16:00", ok:true, why:"First go to UTC: 10:00 − 3 h = 07:00 UTC. Then go to Tokyo: 07:00 + 9 h = 16:00."},
+      {t:"19:00", why:"You added Tokyo’s offset to the time in Nairobi. Convert Nairobi’s time to UTC first."}
     ]},
     {id:"t1u11-cp05", lesson:"t1u11-l2", level:2, q:"Wanjiru’s Gmail storage is nearly full, mostly because colleagues email her large videos. Which pair of steps helps most?", options:[
-      {t:"Archive all the video emails, and create a new folder for future ones", why:"Archived mail is kept, so it still uses storage. A folder doesn’t free space either."},
-      {t:"Mark the videos as spam so they stop arriving", why:"They aren’t spam, and this trains the filter wrongly. Colleagues still need a better way to share big files."},
-      {t:"Delete big emails found with `larger:10M`, and ask for share links", ok:true, why:"The search finds the biggest messages fast, so she can delete the ones she no longer needs. A share link points to one copy in cloud storage instead of filling her mailbox."},
-      {t:"Turn off new-mail notifications", why:"Notifications affect interruptions, not storage. The large emails are still there."}
+      {t:"Archive all the video emails, and create a new folder for future ones", why:"Gmail keeps archived mail, so it still uses storage. A new folder doesn’t free any space either."},
+      {t:"Mark the videos as spam so they stop arriving", why:"The videos aren’t spam, and if Wanjiru marks them that way, the filter learns the wrong thing. Her colleagues would still need a better way to share big files."},
+      {t:"Delete big emails found with `larger:10M`, and ask for share links", ok:true, why:"The search finds the biggest messages fast, so Wanjiru can delete the ones she no longer needs. When colleagues send a share link, it points to one copy in cloud storage and doesn’t fill her mailbox."},
+      {t:"Turn off new-mail notifications", why:"Without notifications she’d be interrupted less, but the large emails would still take up space."}
     ]},
     {id:"t1u11-cp06", lesson:"t1u11-l10", level:2, q:"Juma wants to share last year’s grant spreadsheet with an outside partner as an editor, so they can reuse the layout. What should he check first?", options:[
-      {t:"Nothing, because editors can only ever see the latest version of the file", why:"Editors can often open version history. Earlier figures or deleted text may still be visible there."},
-      {t:"Whether its version history still shows old figures; if so, share a fresh copy", ok:true, why:"Deleted text, earlier numbers and comments may be visible to editors through the history. A fresh copy (or a PDF) avoids exposing them."},
-      {t:"That the link is set to “anyone with the link”", why:"That would let anyone the link is forwarded to open it. Share with the specific partner instead."},
-      {t:"That the file name includes the word “final”", why:"The file name doesn’t affect what is visible in the history."}
+      {t:"Nothing, because editors can only ever see the latest version of the file", why:"Editors can often open the version history. They may still see earlier figures or deleted text there."},
+      {t:"Whether its version history still shows old figures; if so, share a fresh copy", ok:true, why:"Through the history, editors may be able to see deleted text, earlier numbers and comments. If Juma shares a fresh copy (or a PDF), the partner can’t see them."},
+      {t:"That the link is set to “anyone with the link”", why:"Then anyone who gets the link could open the file, even if it was only forwarded to them. Juma should share it with this one partner."},
+      {t:"That the file name includes the word “final”", why:"Whatever the file is called, the history shows the same things."}
     ]},
     {id:"t1u11-cp07", lesson:"t1u11-l1", level:2, q:"Ayumi’s email asks her manager to approve her leave, review a budget and recommend a printer. The manager replies only about the printer. What should Ayumi do differently next time?", options:[
-      {t:"Mark the email URGENT in capital letters", why:"Capitals read as shouting and don’t make three asks easier to answer."},
-      {t:"Write a longer email that explains each request in more detail", why:"Longer emails are harder to act on. The problem is mixing three asks."},
-      {t:"Cc the manager’s manager to add pressure", why:"Copying someone’s manager into a small issue can feel like a threat, and it doesn’t fix the mixed asks."},
-      {t:"Send separate emails, each with one clear ask and a deadline", ok:true, why:"With several unrelated asks, people often answer the easiest one. One ask per email is easier to answer and file."}
+      {t:"Mark the email URGENT in capital letters", why:"Capitals feel like shouting, and they don’t make three requests any easier to answer."},
+      {t:"Write a longer email that explains each request in more detail", why:"Longer emails are harder to act on. Ayumi’s trouble came from putting three requests into one email."},
+      {t:"Cc the manager’s manager to add pressure", why:"Copying in someone’s boss over a small issue can feel like a threat. The three requests would also still be mixed together."},
+      {t:"Send separate emails, each with one clear ask and a deadline", ok:true, why:"When an email has several unrelated requests, people often answer only the easiest one. An email with one request is easier to answer and to file."}
     ]},
     {id:"t1u11-cp08", lesson:"t1u11-l5", level:2, q:"Volunteers keep sending the coordinator direct messages asking the same question: can they swap shifts themselves? What is the best way to answer?", options:[
-      {t:"Answer once in the channel and add the rule to the shared schedule", ok:true, why:"Channels make answers findable for everyone, and the shared document is where rules that people need to keep belong."},
-      {t:"Keep answering each direct message privately", why:"Private answers can’t be found by others, so the same question keeps coming."},
-      {t:"Post the answer with @everyone every morning so nobody misses it", why:"Repeated @everyone pings make people mute the channel and miss important messages."},
-      {t:"Ask volunteers to email instead of using chat", why:"Changing tools doesn’t make the answer findable. Put it where everyone can see it."}
+      {t:"Answer once in the channel and add the rule to the shared schedule", ok:true, why:"In the channel, everyone can find the answer. The shared schedule is a good place for a rule that people need to look up again."},
+      {t:"Keep answering each direct message privately", why:"Other volunteers can’t find a private answer, so they’ll keep asking the same question."},
+      {t:"Post the answer with @everyone every morning so nobody misses it", why:"When @everyone goes off again and again, people mute the channel and then miss important messages."},
+      {t:"Ask volunteers to email instead of using chat", why:"The answer is just as hard to find in email. The coordinator should put it where everyone can see it."}
     ]},
     {id:"t1u11-cp09", lesson:"t1u11-l8", level:3, q:"A weekly call is fixed at 10:00 New York time. New York is UTC−5 in winter and UTC−4 in summer. What time is the call in Nairobi (UTC+3, no daylight saving)?", options:[
-      {t:"18:00 all year", why:"This ignores daylight saving. When New York’s offset changes, the call moves for Nairobi."},
-      {t:"18:00 in winter and 17:00 in summer", ok:true, why:"Winter: 10:00 + 5 h = 15:00 UTC, + 3 h = 18:00. Summer: 10:00 + 4 h = 14:00 UTC, + 3 h = 17:00."},
-      {t:"17:00 in winter and 18:00 in summer", why:"This is the wrong way round. In summer New York is closer to UTC, so the call is earlier in Nairobi."},
-      {t:"13:00 in winter and 14:00 in summer", why:"This adds only Nairobi’s +3 to New York time and skips New York’s own offset. Go through UTC: in winter 10:00 + 5 h = 15:00 UTC, which is 18:00 in Nairobi."}
+      {t:"18:00 all year", why:"You left out daylight saving. When New York’s offset changes, the call moves to a different time in Nairobi."},
+      {t:"18:00 in winter and 17:00 in summer", ok:true, why:"In winter, 10:00 + 5 h = 15:00 UTC, and + 3 h makes 18:00. In summer, 10:00 + 4 h = 14:00 UTC, and + 3 h makes 17:00."},
+      {t:"17:00 in winter and 18:00 in summer", why:"You have the two seasons the wrong way round. In summer New York is closer to UTC, so the call is earlier in Nairobi."},
+      {t:"13:00 in winter and 14:00 in summer", why:"You added only Nairobi’s +3 and skipped New York’s own offset. Go through UTC first: in winter 10:00 + 5 h = 15:00 UTC, which is 18:00 in Nairobi."}
     ]},
     {id:"t1u11-cp10", lesson:"t1u11-l3", level:3, q:"Lerato in Johannesburg emails a partner in another country: “Let’s meet Thursday 4/5 at 3 pm.” What is the best way to avoid confusion?", options:[
-      {t:"Add “sharp” after the time so the partner arrives promptly", why:"Punctuality isn’t the problem. The date and the time zone can both be misread."},
-      {t:"Write the date in words and send an invite set in her time zone", ok:true, why:"“4/5” can mean 4 May or April 5. An invite created in the right zone shows the partner the time in their own zone."},
-      {t:"Write “3 pm my time” and let the partner work out what that means", why:"“My time” leaves the partner to guess her zone and do the sums. Name the zone with a city or UTC (“15:00 Johannesburg time”), or send an invite that converts for them."},
-      {t:"Add an exclamation mark so it stands out", why:"Exclamation marks don’t fix an unclear date or a missing time zone."}
+      {t:"Add “sharp” after the time so the partner arrives promptly", why:"Nobody is worried about the partner being late. The date and the time zone are what they could misread."},
+      {t:"Write the date in words and send an invite set in her time zone", ok:true, why:"“4/5” can mean 4 May or April 5, so it’s safer to write the month as a word. If Lerato creates the invite in the right zone, the partner sees the time in their own zone."},
+      {t:"Write “3 pm my time” and let the partner work out what that means", why:"With “my time”, the partner has to guess Lerato’s zone and do the math. She can name a city or UTC (“15:00 Johannesburg time”), or send an invite that converts the time for them."},
+      {t:"Add an exclamation mark so it stands out", why:"The date would still be unclear and the time zone would still be missing, even with an exclamation mark."}
     ]},
     {id:"t1u11-cp11", lesson:"t1u11-l5", level:3, q:"Three weeks ago, Ines’s team agreed in chat to change the store’s opening hours. Now nobody can find the decision, and the free chat plan may hide old messages. What should they do from now on?", options:[
-      {t:"Repeat important decisions every week with @channel so nobody forgets", why:"Frequent @channel pings make people mute the channel, and the decision is still lost in the scroll."},
-      {t:"Screenshot the chat and email it to everyone", why:"Screenshots scatter across inboxes and go out of date. One shared place is easier to find."},
-      {t:"Record decisions in the shared plan document, and link it from the channel", ok:true, why:"Chat is good for quick discussion but weak as a record. A shared document keeps decisions findable."},
-      {t:"Make all decisions in direct messages instead", why:"Direct messages are even harder for the team to find. Decisions belong in a shared record."}
+      {t:"Repeat important decisions every week with @channel so nobody forgets", why:"If @channel goes off that often, people mute the channel. The decision also still gets lost among all the other messages."},
+      {t:"Screenshot the chat and email it to everyone", why:"Screenshots end up in lots of different inboxes and go out of date. One shared place is easier to find."},
+      {t:"Record decisions in the shared plan document, and link it from the channel", ok:true, why:"Chat is good for a quick discussion, but old messages are hard to find again. In a shared document, the team can look up its decisions."},
+      {t:"Make all decisions in direct messages instead", why:"Direct messages are even harder for the team to find. The decisions should go in a record that everyone can open."}
     ]},
     {id:"t1u11-cp12", lesson:"t1u11-l7", level:3, q:"Bilal misses emails from his daughter’s school among about 50 store newsletters each day. Some he wants to keep reading; most he doesn’t. Which plan works best?", options:[
-      {t:"Mark all the newsletters as spam", why:"He signed up for them, so this hides real mail and trains the filter wrongly. Unsubscribing asks the sender to stop."},
-      {t:"Create a rule that deletes every email with “offer” in its subject line", why:"Delete rules can hide something important. Start with label or move actions."},
-      {t:"Unsubscribe from most, filter the rest, and star the school’s emails", ok:true, why:"Unsubscribing from the ones he doesn’t read cuts the volume. A filter moves the rest out of the inbox. A star or label makes the important sender stand out."},
-      {t:"Make 30 folders and sort every email by hand", why:"Lots of folders take time to maintain. Filters and unsubscribing do the sorting automatically."}
+      {t:"Mark all the newsletters as spam", why:"Bilal signed up for these newsletters. If he marks them as spam, the filter learns the wrong thing and may hide real mail. When he unsubscribes, the sender is asked to stop."},
+      {t:"Create a rule that deletes every email with “offer” in its subject line", why:"A rule that deletes emails can throw away something important. It’s safer to start with rules that label or move emails."},
+      {t:"Unsubscribe from most, filter the rest, and star the school’s emails", ok:true, why:"If Bilal unsubscribes from the ones he doesn’t read, he gets much less mail. A filter moves the rest out of the inbox, and a star or label makes the school’s emails stand out."},
+      {t:"Make 30 folders and sort every email by hand", why:"Bilal would have to keep sorting new emails into 30 folders by hand. Filters and unsubscribing do the sorting automatically."}
     ]},
     {id:"t1u11-cp13", lesson:"t1u11-l4", level:2, q:"Rosa wants five club members to read the new rules document in Google Docs and leave comments, without changing the wording. Nobody else should open it. Which setup fits?", options:[
-      {t:"Share with each member as Commenter, with General access set to Restricted", ok:true, why:"Commenter is the lowest role that lets them comment, and Restricted means only the five named people can open it."},
-      {t:"Share with each member as Editor, and ask them not to change anything", why:"Editors can change the text and reshare the file. A request isn’t a setting."},
-      {t:"Set General access to “Anyone with the link” as Commenter, and post the link in the club chat", why:"Anyone the link is forwarded to could open it, and Rosa wanted only the five members."},
-      {t:"Share with each member as Viewer", why:"Viewers can read but can’t comment, so the members couldn’t give feedback."}
+      {t:"Share with each member as Commenter, with General access set to Restricted", ok:true, why:"Commenter is the lowest role that lets members comment. With Restricted, only the five people Rosa names can open the document."},
+      {t:"Share with each member as Editor, and ask them not to change anything", why:"Editors can change the text and reshare the file. Asking them not to doesn’t stop it from happening."},
+      {t:"Set General access to “Anyone with the link” as Commenter, and post the link in the club chat", why:"The link could be forwarded, and then anyone could open the document. Rosa wanted only the five members to see it."},
+      {t:"Share with each member as Viewer", why:"Viewers can read the document but can’t comment, so the members couldn’t give Rosa any feedback."}
     ]},
   ],
   codex:[
@@ -1988,401 +1988,401 @@ ICA.addUnit({
   ],
   bank:[
    {id:"t1u11-q01", lesson:"t1u11-l1", level:1, q:"What is the main job of an email’s subject line?", options:[
-     {t:"To tell the reader the topic and what you need", ok:true, why:"It tells them this before they open the email. The subject is what people see in a crowded inbox; it decides whether the email is opened and helps both of you find it later."},
-     {t:"To greet the reader politely", why:"The greeting belongs in the body. A subject like “Hello” hides what the email is about."},
-     {t:"To show how urgent you feel, with capitals and exclamation marks", why:"Capitals read as shouting and still don’t say what the email is about."},
-     {t:"Nothing important, because most people ignore it", why:"Most people decide what to open from the sender and subject, so it matters a lot."}
+     {t:"To tell the reader the topic and what you need", ok:true, why:"The subject is what people see in a crowded inbox, before they open the email. It helps them decide whether to open it, and it helps both of you find the email later."},
+     {t:"To greet the reader politely", why:"A greeting belongs in the body of the email. A subject like “Hello” hides what the email is about."},
+     {t:"To show how urgent you feel, with capitals and exclamation marks", why:"Capitals feel like shouting, and the reader still doesn’t know what the email is about."},
+     {t:"Nothing important, because most people ignore it", why:"Most people look at the sender and the subject to decide what to open, so the subject matters a lot."}
    ]},
    {id:"t1u11-q02", lesson:"t1u11-l6", level:1, q:"Who can see the addresses in the Bcc line?", options:[
-     {t:"Nobody except the sender", ok:true, why:"Bcc addresses are hidden from all other recipients, including other Bcc recipients. Each Bcc recipient sees only that they got a copy."},
-     {t:"Everyone who receives the email", why:"That describes To and Cc. Bcc exists precisely to hide addresses."},
-     {t:"Only the people in the To line", why:"To recipients can’t see Bcc addresses either."},
-     {t:"Only people who click Reply All", why:"Reply All never goes to Bcc recipients, and doesn’t reveal their addresses to anyone."}
+     {t:"Nobody except the sender", ok:true, why:"Bcc addresses are hidden from everyone who gets the email, including other people in Bcc. Each person in Bcc sees only that they got a copy."},
+     {t:"Everyone who receives the email", why:"Everyone can see the addresses in To and Cc. Bcc was made for hiding addresses."},
+     {t:"Only the people in the To line", why:"The people in the To line can’t see Bcc addresses either."},
+     {t:"Only people who click Reply All", why:"Reply All never goes to people in Bcc, and it doesn’t show their addresses to anyone."}
    ]},
    {id:"t1u11-q03", lesson:"t1u11-l1", level:1, q:"What does Undo Send actually do?", options:[
-     {t:"Holds the email for a few seconds so you can cancel it", ok:true, why:"It’s a short delay after you press Send. Once the time is up, the email has gone and can’t be called back."},
-     {t:"Deletes an email from the recipient’s inbox at any time", why:"No standard email feature can remove a delivered email from someone else’s inbox."},
-     {t:"Recalls an email that has been opened", why:"Even Outlook’s recall (work accounts in one organization only) fails once the email has been opened."},
-     {t:"Saves the email as a draft automatically", why:"Drafts are saved separately; Undo Send is about the moments after pressing Send."}
+     {t:"Holds the email for a few seconds so you can cancel it", ok:true, why:"Undo Send gives you a short delay after you press Send. When that time is up, the email has gone and you can’t call it back."},
+     {t:"Deletes an email from the recipient’s inbox at any time", why:"Once an email has arrived in someone else’s inbox, no standard email feature can remove it."},
+     {t:"Recalls an email that has been opened", why:"Undo Send can’t bring back an opened email. Even Outlook’s recall (only for work accounts in one organization) fails once the email has been opened."},
+     {t:"Saves the email as a draft automatically", why:"Email apps save drafts separately. Undo Send is only about the moments after you press Send."}
    ]},
    {id:"t1u11-q04", lesson:"t1u11-l1", level:2, q:"Which date is clearest in an email to people in several countries?", options:[
-     {t:"Thursday, November 12, 2026", ok:true, why:"The weekday and month name can’t be misread, whatever date format the reader is used to."},
-     {t:"11/12/26", why:"Many countries read this as 11 December; others as November 12."},
-     {t:"12/11", why:"Also ambiguous: 12 November or December 11, and no year."},
-     {t:"Next Thursday", why:"“Next” is ambiguous (this week or the following?), and the email may be read days later."}
+     {t:"Thursday, November 12, 2026", ok:true, why:"With the weekday and the month written as words, nobody can misread the date, whatever format they’re used to."},
+     {t:"11/12/26", why:"Many countries read this as 11 December, and others read it as November 12."},
+     {t:"12/11", why:"Some people read this as 12 November and others as December 11. The year is missing too."},
+     {t:"Next Thursday", why:"“Next Thursday” could mean this week or the week after. People may also read the email days later."}
    ]},
    {id:"t1u11-q05", lesson:"t1u11-l6", level:3, q:"Fatima emails 35 parents about a school trip and puts every address in the To line. What is the main risk?", options:[
-     {t:"Every parent can see every other parent’s address", ok:true, why:"Families’ addresses have been shared without consent, and replies can go to all 35 in Reply All chains. Bcc, or the school’s messaging system, avoids both."},
-     {t:"The email will be too large to send", why:"35 addresses don’t make an email meaningfully bigger. The problem is privacy."},
-     {t:"Parents won’t be able to reply to Fatima", why:"They can reply; the problem is that they can also reply to everyone and see everyone."},
-     {t:"There is no risk, as long as the parents are friendly", why:"Sharing personal email addresses without consent is a privacy problem, however friendly people are."}
+     {t:"Every parent can see every other parent’s address", ok:true, why:"Fatima has shared the families’ addresses without asking them, and a Reply All goes to all 35 parents. Bcc or the school’s messaging system avoids both problems."},
+     {t:"The email will be too large to send", why:"35 addresses make an email hardly any bigger. The parents’ privacy is the bigger worry."},
+     {t:"Parents won’t be able to reply to Fatima", why:"The parents can reply to Fatima. The trouble is that they can also see everyone and reply to everyone."},
+     {t:"There is no risk, as long as the parents are friendly", why:"However friendly the parents are, sharing personal email addresses without consent is a privacy problem."}
    ]},
    {id:"t1u11-q06", lesson:"t1u11-l6", level:3, q:"Kenji was in Bcc on an email from his manager to a client. He clicks Reply All to say “Noted”. What happens?", options:[
-     {t:"His reply goes to the manager and the client, revealing that he was copied", ok:true, why:"Reply All sends to the visible To and Cc recipients. The client now learns Kenji had a hidden copy. Reply (to the manager only) would have kept it private."},
-     {t:"Only his manager gets it, because he was in Bcc", why:"Being in Bcc doesn’t limit Reply All. It goes to everyone visible on the email."},
-     {t:"The reply is blocked automatically", why:"Email apps don’t block this; some warn, many don’t."},
-     {t:"The client sees his reply but not his name", why:"His reply is sent from his address, so his name shows."}
+     {t:"His reply goes to the manager and the client, revealing that he was copied", ok:true, why:"Reply All goes to everyone in To and Cc, so the client learns that Kenji had a hidden copy. If he had used Reply, only his manager would have seen his answer."},
+     {t:"Only his manager gets it, because he was in Bcc", why:"Reply All works the same way for someone in Bcc. It goes to everyone who’s visible on the email."},
+     {t:"The reply is blocked automatically", why:"Email apps don’t block this reply. Some give a warning, but many don’t."},
+     {t:"The client sees his reply but not his name", why:"Kenji’s reply comes from his own address, so the client sees his name."}
    ]},
    {id:"t1u11-q07", lesson:"t1u11-l6", level:2, q:"Lucía needs her team to review a draft that will change several times this week. How should she send it?", options:[
-     {t:"Share a link to one copy in cloud storage", ok:true, why:"Give the team comment or edit access. Everyone works on the same up-to-date copy, so there are no conflicting versions to merge."},
-     {t:"Attach it to an email and ask everyone to reply with their edited copy", why:"That creates several copies that drift apart and must be merged by hand."},
-     {t:"Attach a PDF", why:"A PDF is good for final versions but awkward to edit and comment on together."},
-     {t:"Paste the whole draft into the email body", why:"Each reply becomes another separate version, with the same merging problem."}
+     {t:"Share a link to one copy in cloud storage", ok:true, why:"If Lucía gives the team comment or edit access, everyone works on the same up-to-date copy. She won’t have to merge different versions."},
+     {t:"Attach it to an email and ask everyone to reply with their edited copy", why:"Lucía would get several different copies back and have to merge them by hand."},
+     {t:"Attach a PDF", why:"A PDF is good for a final version, but it’s awkward for a team to edit and comment on together."},
+     {t:"Paste the whole draft into the email body", why:"Every reply becomes another separate version, so Lucía would have to merge them all."}
    ]},
    {id:"t1u11-q08", lesson:"t1u11-l1", level:3, q:"Ana’s first email to a new contact abroad began “Dear Mr. Patel”. He replied with “Hi Ana” and signed “Raj”. How should Ana write her next email?", options:[
-     {t:"Start with “Hi Raj” and match his friendly, plain style", ok:true, why:"She started a little formally, and he has shown the style he prefers. Following the real reader’s lead is the safest way to get tone right."},
-     {t:"Keep writing “Dear Mr. Patel”, because formal is always safer", why:"Staying very formal after he chose first names can feel cold. Mirroring him is more respectful."},
-     {t:"Switch to slang, jokes and emoji now that he is friendly", why:"Friendly isn’t the same as very casual. Jokes and slang may not survive a second language or a translation tool."},
+     {t:"Start with “Hi Raj” and match his friendly, plain style", ok:true, why:"Ana started a little formally, and now Raj has shown her the style he prefers. If she follows his lead, she’s most likely to get the tone right."},
+     {t:"Keep writing “Dear Mr. Patel”, because formal is always safer", why:"He signed with his first name, so staying very formal can feel cold. It’s more respectful to write the way he does."},
+     {t:"Switch to slang, jokes and emoji now that he is friendly", why:"He’s friendly, but that doesn’t mean he wants a very casual email. Jokes and slang can get lost in a second language or a translation tool."},
      {t:"Write in the style she has read is typical for his country", why:"Ideas about what a whole country is “like” are often wrong. His own reply is the best guide."}
    ]},
    {id:"t1u11-q09", lesson:"t1u11-l6", level:2, q:"Before forwarding a long email thread to a new volunteer, what should Ana do first?", options:[
-     {t:"Read the whole thread and remove anything private", ok:true, why:"Forwarding sends everything below; earlier messages may contain details the volunteer shouldn’t see. She should also add a one-line note at the top saying why she is forwarding it and what she needs."},
-     {t:"Nothing, because forwarding only sends the latest message", why:"Forwarding includes the thread below the latest message, often many earlier emails."},
-     {t:"Change the subject to “FW”", why:"Apps add “Fw:” automatically; it doesn’t make the content safe or clear."},
-     {t:"Reply All and add the volunteer", why:"That sends her reply to everyone and still includes the whole thread, without checking it."}
+     {t:"Read the whole thread and remove anything private", ok:true, why:"A forwarded email includes everything below it, and earlier messages may have details that the volunteer shouldn’t see. Ana should also add a line at the top to say why she’s forwarding it and what she needs."},
+     {t:"Nothing, because forwarding only sends the latest message", why:"A forwarded email also includes the thread below the latest message, and that’s often many earlier emails."},
+     {t:"Change the subject to “FW”", why:"Apps add “Fw:” automatically. It doesn’t tell the volunteer much, and any private details would still be in the thread."},
+     {t:"Reply All and add the volunteer", why:"Everyone in the conversation would get her reply, and the volunteer would still get the whole thread without anyone checking it."}
    ]},
    {id:"t1u11-q10", lesson:"t1u11-l2", level:1, q:"What happens to an email when you archive it?", options:[
-     {t:"It leaves the inbox but is kept, and stays searchable", ok:true, why:"Archiving is the safe way to clear the inbox without losing anything: you can still find the email by searching."},
-     {t:"It is permanently deleted", why:"That’s deleting (and emptying the Trash), not archiving."},
-     {t:"It is marked as read but stays in the inbox", why:"Marking as read doesn’t move anything. Archiving takes the email out of the inbox."},
-     {t:"It moves to the Spam folder, where it is deleted later", why:"That’s reporting spam, which is for unwanted bulk mail."}
+     {t:"It leaves the inbox but is kept, and stays searchable", ok:true, why:"Archiving is a safe way to clear your inbox, because you don’t lose anything. You can still find the email by searching."},
+     {t:"It is permanently deleted", why:"An email is permanently deleted when you delete it and the Trash is emptied. Archiving keeps it."},
+     {t:"It is marked as read but stays in the inbox", why:"Marking an email as read doesn’t move it. Archiving takes it out of the inbox."},
+     {t:"It moves to the Spam folder, where it is deleted later", why:"Emails go to Spam when you report them as spam, which is meant for unwanted bulk mail."}
    ]},
    {id:"t1u11-q11", lesson:"t1u11-l2", level:1, q:"What is the main difference between a Gmail label and a folder?", options:[
-     {t:"One email can have several labels, but only one folder", ok:true, why:"Labels work like tags, so an email can appear under “School” and “Receipts” at once."},
-     {t:"Labels delete emails after 30 days", why:"Labels don’t delete anything; they’re just tags."},
-     {t:"Folders are private but labels are visible to the sender", why:"Gmail labels are private: the people you email don’t see them."},
-     {t:"There is no difference", why:"The key difference is that labels can be combined; folders can’t."}
+     {t:"One email can have several labels, but only one folder", ok:true, why:"Labels work like tags, so one email can appear under “School” and “Receipts” at the same time."},
+     {t:"Labels delete emails after 30 days", why:"Labels are only tags, so they don’t delete anything."},
+     {t:"Folders are private but labels are visible to the sender", why:"Gmail labels are private. The people you email don’t see them."},
+     {t:"There is no difference", why:"There is a difference: you can put several labels on one email, but you can’t put it in several folders."}
    ]},
    {id:"t1u11-q12", lesson:"t1u11-l2", level:2, q:"Which Gmail search finds emails from a landlord that have attachments?", options:[
-     {t:"`from:landlord has:attachment`", ok:true, why:"`from:` matches the sender and `has:attachment` keeps only messages with files."},
-     {t:"`to:landlord attachment`", why:"`to:` finds emails you sent to the landlord, and “attachment” just searches for the word."},
-     {t:"`landlord -attachment`", why:"The minus sign excludes emails containing the word “attachment”."},
-     {t:"`subject:landlord larger:10M`", why:"This finds emails with “landlord” in the subject that are over 10 MB, which isn’t the same thing."}
+     {t:"`from:landlord has:attachment`", ok:true, why:"`from:` looks at the sender, and `has:attachment` keeps only the messages that have files."},
+     {t:"`to:landlord attachment`", why:"`to:` finds emails that you sent to the landlord, and “attachment” on its own only searches for that word."},
+     {t:"`landlord -attachment`", why:"The minus sign leaves out emails that contain the word “attachment”."},
+     {t:"`subject:landlord larger:10M`", why:"This search finds emails over 10 MB with “landlord” in the subject. The landlord may not have sent them, and smaller attachments would be missing."}
    ]},
    {id:"t1u11-q13", lesson:"t1u11-l7", level:2, q:"A clothing store you bought from once keeps emailing offers. You did check a box to receive them. What’s the best action?", options:[
-     {t:"Unsubscribe, using the app’s button or the store’s link", ok:true, why:"You signed up, so unsubscribing (with the app’s Unsubscribe button or the store’s link) is the honest fix, and reputable senders stop."},
-     {t:"Report every email as phishing", why:"It isn’t a scam, just marketing you agreed to. Phishing reports are for fraud."},
-     {t:"Reply to each email asking them to stop sending offers", why:"Replies often go to an unmonitored address. Unsubscribing is the mechanism built for this."},
-     {t:"Delete them one by one forever", why:"That works but costs time every week. Unsubscribing removes the cause."}
+     {t:"Unsubscribe, using the app’s button or the store’s link", ok:true, why:"You signed up for these emails, so the fair thing is to unsubscribe with the app’s button or the store’s link. Reputable senders then stop."},
+     {t:"Report every email as phishing", why:"The store isn’t trying to trick you. It’s sending marketing that you agreed to, and phishing reports are for fraud."},
+     {t:"Reply to each email asking them to stop sending offers", why:"Often nobody reads the replies to these emails. The store gives you an unsubscribe link for this."},
+     {t:"Delete them one by one forever", why:"You could do this, but it takes time every week. When you unsubscribe, the emails stop coming."}
    ]},
    {id:"t1u11-q14", lesson:"t1u11-l7", level:1, q:"What is an email filter (or rule)?", options:[
-     {t:"An automatic action for new emails that match a condition", ok:true, why:"It’s an instruction the app follows by itself. For example: if it’s from a newsletter, label it and skip the inbox."},
-     {t:"A spam blocker you must buy separately", why:"Filters are built into Gmail, Outlook, Thunderbird and Apple Mail, and do much more than block spam."},
-     {t:"A way to make emails smaller", why:"Filters sort and act on mail; they don’t compress it."},
-     {t:"A list of the only people who are allowed to send you email", why:"That’s closer to an allow list. A filter is an if-then action on incoming mail."}
+     {t:"An automatic action for new emails that match a condition", ok:true, why:"You tell the app once what to do, and it follows your instruction by itself. For example: if an email is from a newsletter, label it and skip the inbox."},
+     {t:"A spam blocker you must buy separately", why:"Filters are already built into Gmail, Outlook, Thunderbird and Apple Mail, and they do much more than block spam."},
+     {t:"A way to make emails smaller", why:"Filters sort your mail and act on it, but they don’t compress it."},
+     {t:"A list of the only people who are allowed to send you email", why:"A list like this would be closer to an allow list. A filter checks each new email and does something if it matches."}
    ]},
    {id:"t1u11-q15", lesson:"t1u11-l7", level:3, q:"Mei’s out-of-office reply goes to everyone who emails her. Which line should she take out?", options:[
-     {t:"“Our whole family is abroad until January 4.”", ok:true, why:"It tells strangers, including scammers, that her home is empty and for how long. Leave out where you are and why."},
-     {t:"“I’m back on Monday, January 4.”", why:"The return date is the most useful line in an out-of-office reply. Keep it."},
-     {t:"“For urgent orders, please contact orders@example.com.”", why:"A contact for urgent matters helps people while she is away. Keep it."},
-     {t:"“Thanks for your email.”", why:"A short, polite opening does no harm."}
+     {t:"“Our whole family is abroad until January 4.”", ok:true, why:"Strangers, including scammers, learn from this line that her home is empty and for how long. Mei should leave out where she is and why."},
+     {t:"“I’m back on Monday, January 4.”", why:"Mei should keep this line. The return date is the most useful part of an out-of-office reply."},
+     {t:"“For urgent orders, please contact orders@example.com.”", why:"Mei should keep this line, because it helps people with urgent orders while she’s away."},
+     {t:"“Thanks for your email.”", why:"This is a short, polite opening, and it doesn’t give anything private away."}
    ]},
    {id:"t1u11-q16", lesson:"t1u11-l7", level:3, q:"Dmitri uses Thunderbird and wants an automatic reply while he’s away for two weeks with his laptop switched off. What should he do?", options:[
-     {t:"Set the automatic reply on his email provider’s website", ok:true, why:"The provider’s server sends it even when his laptop is off. Mozilla’s own help recommends this."},
-     {t:"Create a Thunderbird filter that replies with a template", why:"That only works while Thunderbird is running, and Mozilla advises against it."},
-     {t:"Set Thunderbird to check for new mail less often while he’s away", why:"Thunderbird can’t check or reply at all while the laptop is off. The reply has to come from the provider."},
-     {t:"Forward all his email to a friend", why:"That shares his private mail with someone else and doesn’t send replies."}
+     {t:"Set the automatic reply on his email provider’s website", ok:true, why:"The provider’s server can send the reply even when Dmitri’s laptop is off. Mozilla’s own help recommends doing it this way."},
+     {t:"Create a Thunderbird filter that replies with a template", why:"A Thunderbird filter works only while Thunderbird is running, and Dmitri’s laptop will be off. Mozilla also advises against it."},
+     {t:"Set Thunderbird to check for new mail less often while he’s away", why:"While the laptop is off, Thunderbird can’t check for mail or reply at all. The reply has to come from the provider."},
+     {t:"Forward all his email to a friend", why:"He’d be sharing his private mail with someone else, and people who write to him still wouldn’t get an automatic reply."}
    ]},
    {id:"t1u11-q17", lesson:"t1u11-l7", level:3, q:"Hana finds a filter she didn’t create that moves every email from her bank to a folder called “zz”. What does it most likely mean?", options:[
-     {t:"Someone else has got into her account", ok:true, why:"Hidden rules that divert bank emails are a known sign of account takeover, often to hide fraud. She should remove it, change her password and turn on two-step verification."},
-     {t:"The bank set it up to help her", why:"Banks can’t create rules inside your email account."},
-     {t:"It’s a normal Gmail or Outlook default", why:"No standard default hides bank emails in an oddly named folder."},
-     {t:"It doesn’t matter as long as she can find the folder", why:"The rule may be hiding fraud alerts, and whoever made it may still have access."}
+     {t:"Someone else has got into her account", ok:true, why:"Hidden rules that move bank emails away are a known sign that someone has taken over an account, often to hide fraud. Hana should remove the rule, change her password and turn on two-step verification."},
+     {t:"The bank set it up to help her", why:"A bank can’t create rules inside your email account."},
+     {t:"It’s a normal Gmail or Outlook default", why:"Gmail and Outlook have no standard setting that hides bank emails in a folder with an odd name."},
+     {t:"It doesn’t matter as long as she can find the folder", why:"The rule may be hiding fraud alerts from her, and whoever made it may still be able to get into her account."}
    ]},
    {id:"t1u11-q18", lesson:"t1u11-l2", level:2, q:"Oluwaseun archived every inbox email older than 30 days. A week later he needs a receipt from last year. Where is it?", options:[
-     {t:"In All Mail (or the Archive folder), and search finds it", ok:true, why:"Archiving only took it out of the inbox. It is kept and searchable."},
-     {t:"Gone: archived mail is deleted for good after 30 days in the archive", why:"That describes the Trash. Archived mail stays until you delete it."},
-     {t:"In the Spam folder", why:"Archiving doesn’t move mail to Spam. That only happens when mail is reported as spam or caught by the filter."},
-     {t:"Only on the computer where he archived it", why:"Archiving is saved in the account, so the email is archived on every device he uses."}
+     {t:"In All Mail (or the Archive folder), and search finds it", ok:true, why:"Archiving only took the receipt out of the inbox. The app still has it, and he can search for it."},
+     {t:"Gone: archived mail is deleted for good after 30 days in the archive", why:"Mail in the Trash can disappear for good like this, but archived mail stays until you delete it."},
+     {t:"In the Spam folder", why:"Archiving doesn’t move mail to Spam. Mail goes there only when someone reports it as spam or the filter catches it."},
+     {t:"Only on the computer where he archived it", why:"The change is saved in his account, so the email is archived on every device he uses."}
    ]},
    {id:"t1u11-q19", lesson:"t1u11-l8", level:1, q:"What is UTC?", options:[
-     {t:"The world’s reference time, which never changes for summer", ok:true, why:"Local times are described as offsets from UTC, which makes it a safe way to state a time across zones."},
-     {t:"The UK’s local time all year round", why:"The UK uses UTC+0 in winter and UTC+1 in summer; UTC itself never changes."},
-     {t:"The time zone of the United States", why:"The US has several time zones, all defined as offsets from UTC."},
-     {t:"A setting that converts calendar invitations", why:"Calendars use UTC internally, but UTC is the time standard, not a setting."}
+     {t:"The world’s reference time, which never changes for summer", ok:true, why:"We describe local times by how far they are from UTC. This makes UTC a safe way to give a time to people in different zones."},
+     {t:"The UK’s local time all year round", why:"The UK uses UTC+0 in winter and UTC+1 in summer, but UTC itself never changes."},
+     {t:"The time zone of the United States", why:"The US has several time zones, and each one is described by its offset from UTC."},
+     {t:"A setting that converts calendar invitations", why:"Calendars use UTC in the background, but you can’t switch it on or off like a setting. It’s a time standard."}
    ]},
    {id:"t1u11-q20", lesson:"t1u11-l8", level:2, q:"A webinar starts at 14:00 UTC. Priya is in Mumbai (UTC+5:30). What time is it for her?", options:[
-     {t:"19:30", ok:true, why:"UTC + offset = local time: 14:00 + 5:30 = 19:30."},
-     {t:"08:30", why:"That subtracts the offset. Mumbai is ahead of UTC, so you add."},
-     {t:"19:00", why:"India’s offset is five and a half hours, not five."},
-     {t:"14:00", why:"That’s UTC, not Mumbai time."}
+     {t:"19:30", ok:true, why:"To get from UTC to local time, you add the offset: 14:00 + 5:30 = 19:30."},
+     {t:"08:30", why:"You subtracted the offset. Mumbai is ahead of UTC, so you need to add it."},
+     {t:"19:00", why:"You added 5 hours, but India’s offset is five and a half hours."},
+     {t:"14:00", why:"14:00 is the time in UTC. You still need to change it to Mumbai time."}
    ]},
    {id:"t1u11-q21", lesson:"t1u11-l8", level:1, q:"Which statement about daylight saving time is correct?", options:[
-     {t:"Many places don’t use it, and others change on different dates", ok:true, why:"For example, India and Japan don’t change; the US and EU both do, but on different Sundays."},
-     {t:"Every country moves its clocks on the same day", why:"Dates differ (US: second Sunday in March; EU: last Sunday in March), and many places never change."},
-     {t:"It changes UTC by one hour", why:"UTC never changes; local offsets do."},
-     {t:"Southern places that use it move their clocks forward in March, like the north", why:"Where they use it, they move clocks forward around September or October, the start of their summer, and back around April."}
+     {t:"Many places don’t use it, and others change on different dates", ok:true, why:"India and Japan, for example, don’t change their clocks. The US and the EU both do, but on different Sundays."},
+     {t:"Every country moves its clocks on the same day", why:"The dates are different (the US changes on the second Sunday in March, the EU on the last Sunday in March), and many places never change."},
+     {t:"It changes UTC by one hour", why:"UTC never changes. With daylight saving, it’s the local offset that changes."},
+     {t:"Southern places that use it move their clocks forward in March, like the north", why:"Southern places that use it move their clocks forward around September or October, when their summer is coming, and back around April."}
    ]},
    {id:"t1u11-q22", lesson:"t1u11-l8", level:3, q:"A weekly call is set for 10:00 New York time. Normally that’s 15:00 for Ana in London. On Wednesday, March 11, 2026, what time is it for her, and why?", options:[
-     {t:"14:00, because US and UK clocks change on different dates", ok:true, why:"US clocks went forward on March 8 but UK clocks don’t change until March 29. For those weeks New York is UTC−4 and London still UTC+0, so the gap is 4 hours."},
-     {t:"15:00, because the time difference never changes", why:"The two countries change clocks on different Sundays, so the gap changes for a few weeks."},
-     {t:"16:00, because daylight saving adds an extra hour for everyone", why:"Only places that observe it change, and here the US change narrows the gap."},
-     {t:"10:00, because calendars show the organizer’s time", why:"Calendars show each person’s local time, so Ana sees London time."}
+     {t:"14:00, because US and UK clocks change on different dates", ok:true, why:"US clocks went forward on March 8, but UK clocks don’t change until March 29. For those weeks New York is at UTC−4 and London is still at UTC+0, so the gap is 4 hours."},
+     {t:"15:00, because the time difference never changes", why:"The two countries change their clocks on different Sundays, so the gap is different for a few weeks."},
+     {t:"16:00, because daylight saving adds an extra hour for everyone", why:"Clocks change only in places that use daylight saving. Here the US change makes the gap smaller."},
+     {t:"10:00, because calendars show the organizer’s time", why:"Calendars show each person their own local time, so Ana sees London time."}
    ]},
    {id:"t1u11-q23", lesson:"t1u11-l8", level:2, q:"An email says “Call at 9:00 IST on Friday.” IST is used for India Standard Time, Irish Standard Time and Israel Standard Time. What should you do?", options:[
-     {t:"Ask which place is meant, or ask for a calendar invitation", ok:true, why:"Abbreviations aren’t unique. A city name, a UTC time or an invitation that converts the time for you removes the doubt."},
-     {t:"Assume India, because IST is India Standard Time", why:"It may be, but Ireland and Israel use the same letters. A wrong guess means missing the call by hours."},
-     {t:"Treat it as UTC, because that is the world’s reference time for calls", why:"IST is not UTC. India and Israel are always ahead of UTC, and Ireland is 1 hour ahead in summer."},
-     {t:"Join at 9:00 your own time", why:"That is only right if you happen to be in the same zone as the sender."}
+     {t:"Ask which place is meant, or ask for a calendar invitation", ok:true, why:"Several places use the same letters. You can be sure if you have a city name, a UTC time or an invitation that converts the time for you."},
+     {t:"Assume India, because IST is India Standard Time", why:"It may be India, but Ireland and Israel use the same letters. If you guess wrong, you’ll miss the call by hours."},
+     {t:"Treat it as UTC, because that is the world’s reference time for calls", why:"IST isn’t the same as UTC. India and Israel are always ahead of UTC, and Ireland is 1 hour ahead in summer."},
+     {t:"Join at 9:00 your own time", why:"This works only if you happen to be in the same time zone as the sender."}
    ]},
    {id:"t1u11-q24", lesson:"t1u11-l9", level:1, q:"What should a meeting agenda include?", options:[
-     {t:"The purpose, topics with rough times and decisions needed", ok:true, why:"It should also list anything to read first. That lets people decide whether to come, prepare, and keep the meeting on track."},
-     {t:"Only the start time", why:"The invitation already has the time; the agenda says what the meeting is for."},
-     {t:"A full written script of what each person is going to say", why:"An agenda is a short plan, not a script."},
-     {t:"A list of everyone who declined the invitation", why:"The calendar already shows who answered. The agenda is about what the meeting will cover."}
+     {t:"The purpose, topics with rough times and decisions needed", ok:true, why:"With an agenda, people can decide whether to come and get ready, and the meeting stays on track. It should also list anything to read first."},
+     {t:"Only the start time", why:"People can already see the time in the invitation. The agenda tells them what the meeting is for."},
+     {t:"A full written script of what each person is going to say", why:"An agenda is a short plan. Nobody needs to write down what each person will say."},
+     {t:"A list of everyone who declined the invitation", why:"The calendar already shows who said no. The agenda tells people what the meeting will cover."}
    ]},
    {id:"t1u11-q25", lesson:"t1u11-l9", level:3, q:"Hana needs comments from four colleagues on a two-page draft by Friday. Nothing needs to be decided together. What’s the best approach?", options:[
-     {t:"Share the draft and ask for comments in the document by Friday", ok:true, why:"Each person can comment when they have time, and the comments stay next to the text. No meeting time is needed."},
-     {t:"Book a one-hour meeting to read the draft together", why:"Four hours of combined time for comments people can add on their own."},
-     {t:"Email the draft as an attachment and combine the four replies herself", why:"Four separate copies must then be combined by hand."},
-     {t:"Ask each colleague to phone her with their comments", why:"Four calls take longer, and the comments aren’t written next to the text."}
+     {t:"Share the draft and ask for comments in the document by Friday", ok:true, why:"Everyone can comment when they have time, and the comments stay next to the text. Nobody has to find a time to meet."},
+     {t:"Book a one-hour meeting to read the draft together", why:"The four colleagues would spend four hours in total on comments that each of them can add on their own."},
+     {t:"Email the draft as an attachment and combine the four replies herself", why:"Hana would get four separate copies and have to combine them by hand."},
+     {t:"Ask each colleague to phone her with their comments", why:"Four calls take longer, and Hana wouldn’t have the comments written next to the text."}
    ]},
    {id:"t1u11-q26", lesson:"t1u11-l9", level:2, q:"Ana will share her phone’s screen in a video call. What should she do first?", options:[
-     {t:"Turn on Do Not Disturb, so notifications don’t show while she shares", ok:true, why:"On a phone, sharing often shows the whole screen. Silencing notifications keeps private messages from appearing in front of everyone."},
-     {t:"Turn off her camera, so the screen stays private", why:"The camera and screen sharing are separate. Turning the camera off hides nothing on the screen."},
-     {t:"Mute her microphone, so that nobody can see or hear her notifications", why:"Muting stops sound from the microphone. It doesn’t stop notifications appearing on screen."},
-     {t:"Nothing: notifications never appear while sharing", why:"They can. That is why the lesson says to silence them before you start."}
+     {t:"Turn on Do Not Disturb, so notifications don’t show while she shares", ok:true, why:"When you share from a phone, people often see the whole screen. Do Not Disturb keeps Ana’s private messages from popping up in front of everyone."},
+     {t:"Turn off her camera, so the screen stays private", why:"The camera and screen sharing are separate. If Ana turns off her camera, people can still see everything on her screen."},
+     {t:"Mute her microphone, so that nobody can see or hear her notifications", why:"Muting only stops the sound from her microphone. Notifications can still pop up on the screen."},
+     {t:"Nothing: notifications never appear while sharing", why:"Notifications can appear while you’re sharing, so silence them before you start."}
    ]},
    {id:"t1u11-q27", lesson:"t1u11-l9", level:3, q:"Kenji’s team uses an AI note-taker that records and transcribes calls. A new client joins today’s call. What should Kenji do?", options:[
-     {t:"Ask the client before it starts, and keep it off if they object", ok:true, why:"He should explain what is recorded and where it goes. A transcript is a recording, so consent comes before it starts, and the client needs a real choice."},
-     {t:"Nothing: the tool shows a small icon", why:"A notice isn’t the same as asking. Many people don’t notice icons."},
-     {t:"Leave it on but delete the transcript later if the client complains", why:"Consent comes before recording, not after."},
-     {t:"Turn it on and mention it at the end of the call", why:"By then the client has been recorded without agreeing. Ask first."}
+     {t:"Ask the client before it starts, and keep it off if they object", ok:true, why:"A transcript is a recording too, so Kenji needs the client’s consent before it starts. He should explain what is recorded and where it goes, and the client should be free to say no."},
+     {t:"Nothing: the tool shows a small icon", why:"Showing an icon isn’t the same as asking. Many people don’t even notice it."},
+     {t:"Leave it on but delete the transcript later if the client complains", why:"Kenji needs the client’s consent before the recording starts, not afterward."},
+     {t:"Turn it on and mention it at the end of the call", why:"By the end of the call, the client has already been recorded without agreeing to it. Kenji should ask first."}
    ]},
    {id:"t1u11-q28", lesson:"t1u11-l4", level:1, q:"What is the main advantage of sharing one cloud copy instead of emailing attachments?", options:[
-     {t:"Everyone works on the same up-to-date file", ok:true, why:"There are no separate versions to merge. One copy plus version history replaces several drifting copies."},
-     {t:"Cloud files can never be deleted", why:"Cloud files can be deleted, especially if the owner’s account is deleted."},
-     {t:"Attachments can’t be opened on phones", why:"They can; the issue is multiple copies, not devices."},
-     {t:"It stops anyone else from reading or copying the file", why:"Sharing gives others access; privacy depends on the settings you choose."}
+     {t:"Everyone works on the same up-to-date file", ok:true, why:"Everyone opens the same file, so nobody has to merge separate versions. The version history keeps the older versions too."},
+     {t:"Cloud files can never be deleted", why:"Cloud files can be deleted, for example when the owner’s account is deleted."},
+     {t:"Attachments can’t be opened on phones", why:"You can open attachments on a phone. The trouble with them is that everyone ends up with their own copy."},
+     {t:"It stops anyone else from reading or copying the file", why:"When you share a file, you give other people access to it. How private it stays depends on the settings you choose."}
    ]},
    {id:"t1u11-q29", lesson:"t1u11-l4", level:2, q:"Tomás wants his manager to read a finished report in Google Docs, without changing it or adding comments. Which role fits?", options:[
-     {t:"Viewer", ok:true, why:"Viewers can read but not comment or change anything. It is the lowest role that does the job."},
-     {t:"Commenter", why:"Commenters can add comments and suggestions, which is more than the manager needs here."},
-     {t:"Editor", why:"Editors can change the text directly and usually reshare the file. Far more than needed."},
-     {t:"Owner", why:"Ownership gives full control, including deleting the file."}
+     {t:"Viewer", ok:true, why:"Viewers can read, but they can’t comment or change anything. Tomás’s manager only needs to read the report, so this lowest role is enough."},
+     {t:"Commenter", why:"Commenters can add comments and suggestions, and the manager doesn’t need that here."},
+     {t:"Editor", why:"Editors can change the text directly and can usually reshare the file. The manager needs far less than that."},
+     {t:"Owner", why:"An owner has full control of the file and can even delete it."}
    ]},
    {id:"t1u11-q30", lesson:"t1u11-l10", level:3, q:"Priya owns her club’s Google Sheet in her personal account. She starts transferring ownership to Ana, who already has Editor access. A day later, Priya is still the owner. What is the most likely reason?", options:[
-     {t:"Ana hasn’t accepted the ownership request yet", ok:true, why:"With personal Google accounts, the new owner must accept. Until Ana does, Priya stays the owner."},
-     {t:"Only paid accounts can transfer ownership", why:"Personal, free accounts can transfer ownership to someone the file is shared with."},
-     {t:"Ana must first be changed to Viewer", why:"Ana already has access, which is what the transfer needs. Her role doesn’t have to be lowered."},
-     {t:"Ownership moves only when Priya deletes her account", why:"Deleting the owner’s account can delete the file. Ownership moves only when Ana accepts the request."}
+     {t:"Ana hasn’t accepted the ownership request yet", ok:true, why:"With personal Google accounts, the new owner has to accept. Priya stays the owner until Ana does."},
+     {t:"Only paid accounts can transfer ownership", why:"With a free personal account, you can also transfer ownership to someone who already has access to the file."},
+     {t:"Ana must first be changed to Viewer", why:"Ana already has access, and the transfer needs nothing more than that. Her role doesn’t have to be lowered."},
+     {t:"Ownership moves only when Priya deletes her account", why:"If Priya deletes her account, the file can be deleted too. Ownership moves only when Ana accepts the request."}
    ]},
    {id:"t1u11-q31", lesson:"t1u11-l10", level:1, q:"In Google Docs, what is Suggesting mode for?", options:[
-     {t:"Proposing edits that someone with edit access accepts or rejects", ok:true, why:"Suggested edits show in color until someone with edit access (often the author) accepts or rejects them. So the author sees exactly what changed and decides."},
-     {t:"Letting Google suggest words as you type", why:"That’s a different feature; Suggesting mode is about showing your proposed edits."},
-     {t:"Suggesting new people that you could share the file with", why:"Sharing is managed on the Share screen, not in Suggesting mode."},
-     {t:"Locking the document so nobody else can edit", why:"Suggesting mode doesn’t lock anything; others can keep working."}
+     {t:"Proposing edits that someone with edit access accepts or rejects", ok:true, why:"Suggested edits show in color until someone with edit access (often the author) accepts or rejects them. The author can see what was changed and decide."},
+     {t:"Letting Google suggest words as you type", why:"Google has a different feature for that. In Suggesting mode, people can see the edits that you propose."},
+     {t:"Suggesting new people that you could share the file with", why:"You choose who to share with on the Share screen, not in Suggesting mode."},
+     {t:"Locking the document so nobody else can edit", why:"Suggesting mode doesn’t lock the document, so other people can keep working on it."}
    ]},
    {id:"t1u11-q32", lesson:"t1u11-l4", level:2, q:"Which is the clearest name for the photos from a club’s summer picnic on July 18, 2026, in a shared folder?", options:[
-     {t:"`2026-07-18_summer-picnic-photos`", ok:true, why:"Year-first date, then what it is. It sorts by date and needs no explanation."},
-     {t:"`IMG_4471 to 4530`", why:"Camera numbers say nothing about the content."},
-     {t:"`picnic pics FINAL`", why:"“FINAL” is a status that soon becomes untrue, and there’s no date."},
-     {t:"`Ana’s picnic photos copy`", why:"A personal copy makes the version mess that one shared folder avoids."}
+     {t:"`2026-07-18_summer-picnic-photos`", ok:true, why:"The name starts with the date, year first, and then says what the photos show. The files sort by date, and everyone understands the name."},
+     {t:"`IMG_4471 to 4530`", why:"Nobody can tell from the camera’s numbers what the photos show."},
+     {t:"`picnic pics FINAL`", why:"“FINAL” often stops being true soon, and the name doesn’t have a date."},
+     {t:"`Ana’s picnic photos copy`", why:"The club has a shared folder so that people don’t end up with lots of personal copies like this one."}
    ]},
    {id:"t1u11-q33", lesson:"t1u11-l10", level:3, q:"Someone accidentally overwrote a shared schedule an hour ago, and others have added good changes since. What should Mei do?", options:[
-     {t:"Use version history to copy back only the lost part", ok:true, why:"Find the version from before the mistake and copy back only the lost part. That keeps the good changes made since; restoring the whole old version would undo them."},
-     {t:"Restore the version from yesterday without telling anyone", why:"That throws away everyone’s good changes since then, and surprises collaborators."},
-     {t:"Retype the schedule from memory", why:"Slow and error-prone when the old version is still in the history."},
-     {t:"Delete the file and start again", why:"That loses everything, including the history that could fix it."}
+     {t:"Use version history to copy back only the lost part", ok:true, why:"Mei can open the version from before the mistake and copy only the lost part. The good changes that others made since then stay in the schedule. Restoring the whole old version would undo them."},
+     {t:"Restore the version from yesterday without telling anyone", why:"Mei would throw away all the good changes that people have made since then, and nobody would know why."},
+     {t:"Retype the schedule from memory", why:"Typing it again is slow, and it’s easy to make mistakes. The old version is still in the history."},
+     {t:"Delete the file and start again", why:"Everything would be lost, even the history that could help Mei fix the schedule."}
    ]},
    {id:"t1u11-q34", lesson:"t1u11-l10", level:1, q:"Why isn’t version history a backup?", options:[
-     {t:"It is kept with the file, in the same account", ok:true, why:"It’s in the same account and service as the file, and only for a limited time. If the file or account is deleted, its history usually goes too. Backups are separate copies."},
-     {t:"It only keeps the first version", why:"It keeps many versions, but they’re still tied to the same file and account."},
-     {t:"It is stored on your own computer, not with the file", why:"In cloud editors it’s stored with the file in the cloud."},
-     {t:"Nobody can open it", why:"You can open and restore versions; the issue is where they are kept and for how long."}
+     {t:"It is kept with the file, in the same account", ok:true, why:"The history is in the same account and service as the file, and only for a limited time. If the file or the account is deleted, the history usually goes too. A backup is a separate copy."},
+     {t:"It only keeps the first version", why:"Version history keeps many versions, but they all depend on the same file and account."},
+     {t:"It is stored on your own computer, not with the file", why:"In cloud editors, the history is stored in the cloud together with the file."},
+     {t:"Nobody can open it", why:"You can open old versions and restore them. What matters here is where they’re kept and for how long."}
    ]},
    {id:"t1u11-q35", lesson:"t1u11-l4", level:2, q:"Amara wants classmates to review her Pages document on iCloud. What does Pages offer?", options:[
-     {t:"View only or Can make changes, for invited people or a link", ok:true, why:"Pages shares with only invited people or anyone with the link, with View only or Can make changes permission. There isn’t a separate comment-only role."},
-     {t:"Viewer, Commenter and Editor roles, exactly the same as Google Docs", why:"Those are Google’s role names. Pages has View only and Can make changes."},
-     {t:"No way to collaborate at all", why:"Pages can share a link to collaborate through iCloud."},
-     {t:"Collaboration only by emailing attachments", why:"Pages can share one copy through iCloud with a link."}
+     {t:"View only or Can make changes, for invited people or a link", ok:true, why:"In Pages, Amara can share with invited people only or with anyone who has the link. She can let them view only or make changes, but Pages has no separate role just for comments."},
+     {t:"Viewer, Commenter and Editor roles, exactly the same as Google Docs", why:"Google uses these role names. In Pages you choose between View only and Can make changes."},
+     {t:"No way to collaborate at all", why:"With Pages, you can share a link and work together through iCloud."},
+     {t:"Collaboration only by emailing attachments", why:"Nobody needs attachments here. Pages can share one copy through iCloud with a link."}
    ]},
    {id:"t1u11-q36", lesson:"t1u11-l4", level:3, q:"Tomás’s team edits a LibreOffice file stored in a shared cloud folder. Two people opened it at the same time and saved. What has likely happened, and what should they do?", options:[
-     {t:"There may be a conflict; they should take turns editing", ok:true, why:"There may be a conflict copy or lost changes. LibreOffice doesn’t co-edit cloud files in real time, so simultaneous saves can clash. They should agree that one person edits at a time, or move to an editor that supports co-editing."},
-     {t:"Both sets of changes were merged automatically", why:"That happens in cloud editors such as Google Docs; desktop LibreOffice doesn’t merge simultaneous edits this way."},
-     {t:"The file is now corrupted and must be deleted", why:"Corruption is unlikely. Depending on the sync service, one person’s save replaced the other’s or was kept as a separate conflict copy. Deleting the file would lose both."},
-     {t:"Nothing could go wrong, because the whole folder is shared", why:"Sharing a folder doesn’t make desktop apps co-edit safely."}
+     {t:"There may be a conflict; they should take turns editing", ok:true, why:"There may be a conflict copy, or some changes may be lost. LibreOffice doesn’t let people edit a cloud file together in real time, so two saves at once can clash. The team should let one person edit at a time, or move to an editor that supports co-editing."},
+     {t:"Both sets of changes were merged automatically", why:"Cloud editors such as Google Docs can do this. LibreOffice on a computer doesn’t merge changes this way when two people edit at once."},
+     {t:"The file is now corrupted and must be deleted", why:"The file is probably not corrupted. Depending on the sync service, one person’s save replaced the other’s or was kept as a separate conflict copy. If they delete the file, they lose both."},
+     {t:"Nothing could go wrong, because the whole folder is shared", why:"Sharing a folder gives everyone the file, but it doesn’t make it safe to edit at the same time in desktop apps."}
    ]},
    {id:"t1u11-q37", lesson:"t1u11-l5", level:1, q:"What is a thread in a chat tool?", options:[
-     {t:"A set of replies kept together under one message", ok:true, why:"Threads stop separate conversations in a channel from tangling."},
-     {t:"A private chat with one person", why:"That’s a direct message."},
-     {t:"A list of everyone who is a member of the workspace", why:"That’s the member list, not a thread."},
-     {t:"An alert that notifies everyone", why:"That’s a broadcast mention such as @channel."}
+     {t:"A set of replies kept together under one message", ok:true, why:"With threads, separate conversations in a channel don’t get mixed up."},
+     {t:"A private chat with one person", why:"A private chat with one person is called a direct message."},
+     {t:"A list of everyone who is a member of the workspace", why:"A list like this is called the member list."},
+     {t:"An alert that notifies everyone", why:"You’re thinking of a broadcast mention, such as @channel."}
    ]},
    {id:"t1u11-q38", lesson:"t1u11-l5", level:1, q:"When should you use @channel or @everyone?", options:[
-     {t:"Rarely, for urgent news every member needs", ok:true, why:"Use it only for time-sensitive information that every member needs. It interrupts everyone, often on their phones. Overuse teaches people to mute the channel."},
-     {t:"Whenever you want a quick answer", why:"Mention the person who can answer instead."},
-     {t:"For every message, so nobody misses anything", why:"People will mute the channel and miss the important ones."},
-     {t:"Never: it doesn’t do anything", why:"It notifies every member, which is why it should be used sparingly."}
+     {t:"Rarely, for urgent news every member needs", ok:true, why:"@channel interrupts everyone, often on their phones, so save it for urgent information that every member needs. If you use it too often, people learn to mute the channel."},
+     {t:"Whenever you want a quick answer", why:"It’s better to mention the person who can answer you."},
+     {t:"For every message, so nobody misses anything", why:"People would soon mute the channel, and then they’d miss the important messages too."},
+     {t:"Never: it doesn’t do anything", why:"@channel and @everyone notify every member, so it’s best to use them only now and then."}
    ]},
    {id:"t1u11-q39", lesson:"t1u11-l11", level:3, q:"It is 18:00 in Tokyo (UTC+9), where Kenji works. He needs Lucía in London (UTC+0) to confirm a delivery address before 09:00 Tokyo time tomorrow. Which message works best?", options:[
-     {t:"“Hi Lucía, could you confirm the address in row 3 (link)? I need it by 09:00 Tokyo time tomorrow, which is midnight tonight in London. A 👍 is enough if it’s right.”", ok:true, why:"The ask, a link, and the deadline in both places’ times. Lucía can act on it the moment she reads it."},
-     {t:"“Hi Lucía, are you there?”", why:"She has to reply before she knows what he needs. Across time zones that can cost the deadline."},
-     {t:"“@channel urgent!!”", why:"It alarms everyone and doesn’t say what is needed or from whom."},
-     {t:"“Please confirm the address by 9:00.”", why:"9:00 where? Without a time zone, Lucía may think 9:00 London time, which is too late."}
+     {t:"“Hi Lucía, could you confirm the address in row 3 (link)? I need it by 09:00 Tokyo time tomorrow, which is midnight tonight in London. A 👍 is enough if it’s right.”", ok:true, why:"Lucía sees what Kenji needs, gets a link and knows the deadline in both cities’ times. She can answer the moment she reads it."},
+     {t:"“Hi Lucía, are you there?”", why:"Lucía has to reply before she knows what Kenji needs. Across time zones, he could miss his deadline that way."},
+     {t:"“@channel urgent!!”", why:"It alarms everyone and doesn’t say what Kenji needs or who should answer."},
+     {t:"“Please confirm the address by 9:00.”", why:"Kenji doesn’t say which time zone he means. Lucía may think of 9:00 in London, and that’s too late for him."}
    ]},
    {id:"t1u11-q40", lesson:"t1u11-l5", level:2, q:"Which belongs in a shared document rather than in chat?", options:[
-     {t:"The decisions from this month’s planning meeting", ok:true, why:"Decisions need to be found later; chat scrolls away and free plans may hide old messages."},
-     {t:"“Running 5 minutes late”", why:"A quick update like this suits chat."},
-     {t:"“Is the hall open yet?”", why:"A quick question for someone on site suits chat."},
-     {t:"A 👍 reaction to say you’ve seen a message", why:"Reactions are a chat feature, perfect for acknowledgment."}
+     {t:"The decisions from this month’s planning meeting", ok:true, why:"People will need to find these decisions later. In chat, old messages scroll away, and free plans may hide them."},
+     {t:"“Running 5 minutes late”", why:"A quick update like this one is fine in chat."},
+     {t:"“Is the hall open yet?”", why:"This is a quick question for someone who’s already there, so chat suits it well."},
+     {t:"A 👍 reaction to say you’ve seen a message", why:"Reactions are part of chat, and they’re great for showing that you’ve seen a message."}
    ]},
    {id:"t1u11-q41", lesson:"t1u11-l11", level:2, q:"What does setting your status to Do not disturb do?", options:[
-     {t:"Silences notifications; messages still arrive", ok:true, why:"You see the messages later. It protects focus or rest without blocking people from writing."},
-     {t:"Deletes any messages that are sent while it’s on", why:"Nothing is deleted; you just aren’t alerted."},
-     {t:"Blocks everyone from messaging you", why:"People can still send messages."},
-     {t:"Logs you out of the app", why:"You stay signed in; only notifications change."}
+     {t:"Silences notifications; messages still arrive", ok:true, why:"You’ll see the messages later. Do not disturb lets you focus or rest, and people can still write to you."},
+     {t:"Deletes any messages that are sent while it’s on", why:"The app doesn’t delete any messages. You just don’t get an alert for them."},
+     {t:"Blocks everyone from messaging you", why:"People can still send you messages while it’s on."},
+     {t:"Logs you out of the app", why:"You stay signed in. Only your notifications change."}
    ]},
    {id:"t1u11-q42", lesson:"t1u11-l5", level:3, q:"Hana wants the five volunteers running Saturday’s event to have the hall’s Wi-Fi password. The #volunteers channel has 80 members. What should she do?", options:[
-     {t:"Send it privately to the five, or share it through a password manager", ok:true, why:"Only the people who need it get it, and it doesn’t stay in a channel history that 80 people can search."},
-     {t:"Post it in the channel, since it’s only the guest Wi-Fi password anyway", why:"Anyone of the 80, now or later, can find it in the history. Passwords stay out of channels."},
-     {t:"Post it with @channel so the five see it quickly", why:"That spreads it to all 80, with a notification."},
-     {t:"Post it, then delete the message after an hour", why:"People may already have seen or copied it, and notifications may show it. Deleting isn’t reliable."}
+     {t:"Send it privately to the five, or share it through a password manager", ok:true, why:"Only the five people who need the password get it. It also doesn’t stay in a channel history that 80 people can search."},
+     {t:"Post it in the channel, since it’s only the guest Wi-Fi password anyway", why:"Any of the 80 members could find the password in the history, now or later. Passwords don’t belong in channels."},
+     {t:"Post it with @channel so the five see it quickly", why:"All 80 members would get the password, and a notification about it too."},
+     {t:"Post it, then delete the message after an hour", why:"By then, people may have seen or copied the password, and it may still show in their notifications. You can’t rely on deleting it."}
    ]},
    {id:"t1u11-q43", lesson:"t1u11-l11", level:3, q:"Lucía’s team members keep getting non-urgent chat pings late at night and feel they must reply. What’s the best fix?", options:[
-     {t:"Agree on quiet hours, an urgent route and notification schedules", ok:true, why:"Agree on team quiet hours and an urgent route (such as a phone call), and have people set notification schedules. Settings stop the pings; the shared agreement removes the pressure to reply and keeps emergencies covered."},
-     {t:"Tell everyone to reply faster so conversations finish sooner", why:"That increases pressure and late-night work."},
-     {t:"Ban chat and use only email", why:"Chat is useful; the problem is expectations and notifications, not the tool."},
-     {t:"Ask members to leave the channel at night and rejoin each morning", why:"This is clumsy and easy to forget. Notification schedules do the same job automatically."}
+     {t:"Agree on quiet hours, an urgent route and notification schedules", ok:true, why:"Notification schedules stop the pings at night. When the whole team agrees on quiet hours, nobody feels they must reply, and an urgent route (such as a phone call) covers real emergencies."},
+     {t:"Tell everyone to reply faster so conversations finish sooner", why:"People would feel even more pressure and work even later at night."},
+     {t:"Ban chat and use only email", why:"Chat is useful for the team. The trouble comes from the late notifications and from feeling that you must reply."},
+     {t:"Ask members to leave the channel at night and rejoin each morning", why:"Leaving and rejoining every day is awkward and easy to forget. A notification schedule can silence the channel automatically."}
    ]},
    {id:"t1u11-q44", lesson:"t1u11-l5", level:2, q:"Why should work chat be written as if others might read it later?", options:[
-     {t:"Work messages are records that can be searched or exported", ok:true, why:"In work and school accounts, organizations can usually access and export messages. Anyone in a channel can also take a screenshot."},
-     {t:"Chat messages are copied to everyone’s email inbox", why:"They aren’t. The point is that they are stored and can be searched, exported or shared."},
-     {t:"Chat messages disappear after a minute", why:"Most work chat is stored, often for a long time."},
-     {t:"Only managers can read chat", why:"Everyone in a channel can read it, and administrators may have access to more."}
+     {t:"Work messages are records that can be searched or exported", ok:true, why:"With work and school accounts, organizations can usually access and export messages. Anyone in a channel can also take a screenshot."},
+     {t:"Chat messages are copied to everyone’s email inbox", why:"Chat messages aren’t copied to everyone’s email. But they are stored, and people can search, export or share them."},
+     {t:"Chat messages disappear after a minute", why:"Most work chat is stored, and often for a long time."},
+     {t:"Only managers can read chat", why:"Everyone in a channel can read what’s posted there, and administrators may be able to see more."}
    ]},
    {id:"t1u11-q45", lesson:"t1u11-l5", level:1, q:"Which tool is usually best for a formal message to someone outside your organization?", options:[
-     {t:"Email", ok:true, why:"Email suits formal and external communication and leaves a clear record."},
-     {t:"Your team’s internal chat channel", why:"Outsiders usually aren’t in your chat workspace, and chat is informal."},
-     {t:"A comment in a private document", why:"They may not have access, and a comment isn’t a message."},
-     {t:"Your availability status", why:"Status signals availability; it doesn’t carry a message."}
+     {t:"Email", ok:true, why:"Email suits formal messages and people outside your organization, and both sides have a clear record."},
+     {t:"Your team’s internal chat channel", why:"People outside your organization usually aren’t in your chat workspace, and chat is informal."},
+     {t:"A comment in a private document", why:"They may not have access to the document, and a comment isn’t really a message to them."},
+     {t:"Your availability status", why:"Your status tells people whether you’re available. You can’t send anyone a message with it."}
    ]},
    /* ---- New questions for the split lessons (Dec 2026) ---- */
    {id:"t1u11-q46", lesson:"t1u11-l1", level:2, q:"Kenji needs his landlord to say whether he can keep a cat. Which subject line works best?", options:[
-     {t:"Can I keep a cat in Apartment 7?", ok:true, why:"It names the topic and the question, so the landlord knows what is needed before opening it."},
-     {t:"Hello", why:"A greeting hides the reason for writing."},
-     {t:"Question about something", why:"Too vague: the landlord can’t tell what it is about."},
-     {t:"PLEASE ANSWER", why:"Capitals read as shouting, and the topic is still missing."}
+     {t:"Can I keep a cat in Apartment 7?", ok:true, why:"The landlord sees the topic and the question right away, before opening the email."},
+     {t:"Hello", why:"“Hello” is only a greeting, so the landlord can’t see why Kenji is writing."},
+     {t:"Question about something", why:"“Something” is too vague. The landlord can’t tell what the question is about."},
+     {t:"PLEASE ANSWER", why:"Capitals feel like shouting, and the landlord still doesn’t know the topic."}
    ]},
    {id:"t1u11-q47", lesson:"t1u11-l1", level:3, q:"Lucía asked a supplier for a price by Wednesday. It is Friday, with no reply. Which follow-up is best?", options:[
-     {t:"A short reply to her own email: “Just checking. Could you send it by Tuesday?”", ok:true, why:"It stays in the same thread, so the first email is underneath. It is kind, short and gives a new deadline."},
-     {t:"A new email: “Why haven’t you answered me?”", why:"It sounds like blame, and a new email separates the reminder from the request."},
-     {t:"The same email again, sent ten times in a row, so that it can’t possibly be missed", why:"Many copies annoy the reader and may be caught as spam."},
-     {t:"Nothing: if they wanted to answer, they would have", why:"People miss emails for many reasons. One polite reminder is normal and usually welcome."}
+     {t:"A short reply to her own email: “Just checking. Could you send it by Tuesday?”", ok:true, why:"This reply stays in the same thread, so the supplier can see her first email underneath. It’s short and kind, and it gives a new deadline."},
+     {t:"A new email: “Why haven’t you answered me?”", why:"This sounds as if she’s blaming the supplier. A new email also separates the reminder from her first request."},
+     {t:"The same email again, sent ten times in a row, so that it can’t possibly be missed", why:"Ten copies annoy the reader, and a spam filter may catch them."},
+     {t:"Nothing: if they wanted to answer, they would have", why:"People miss emails for many reasons. One polite reminder is normal, and most people are glad to get it."}
    ]},
    {id:"t1u11-q48", lesson:"t1u11-l6", level:2, q:"Ana wants to send 300 photos from a family wedding to 20 relatives, who only need to look at them and save a few. What’s the best way?", options:[
-     {t:"Share a view-only link to one folder in cloud storage", ok:true, why:"The photos are far too large to attach, and relatives only need to view and download. One link reaches everyone."},
-     {t:"Attach all 300 photos to one email", why:"Email attachments are usually limited to about 20–25 MB in total. The email would fail, or fill everyone’s inbox."},
-     {t:"Share an edit link so anyone can add or delete photos", why:"Relatives only need to look. Edit access lets someone delete photos by mistake."},
-     {t:"Send 300 emails with one photo each", why:"That floods 20 inboxes with 6,000 emails."}
+     {t:"Share a view-only link to one folder in cloud storage", ok:true, why:"The photos are far too large to attach, and the relatives only need to look at them and download a few. Ana can send everyone the same link."},
+     {t:"Attach all 300 photos to one email", why:"Most email services limit attachments to about 20–25 MB in total. Ana’s email would fail, or it would fill everyone’s inbox."},
+     {t:"Share an edit link so anyone can add or delete photos", why:"The relatives only need to look at the photos. With edit access, someone could delete some by mistake."},
+     {t:"Send 300 emails with one photo each", why:"Her 20 relatives would get 6,000 emails altogether."}
    ]},
    {id:"t1u11-q49", lesson:"t1u11-l2", level:1, q:"In Gmail, what does starring an email do?", options:[
-     {t:"Marks it so it shows in the Starred list, as a reminder", ok:true, why:"A star is a quick “come back to this”. Remove it when you are done."},
-     {t:"Sends it to the top of the sender’s inbox as an urgent message", why:"A star only changes your own mailbox. The sender sees nothing."},
-     {t:"Moves it out of the inbox, like archiving", why:"A starred email stays where it is. Archiving is a separate action."},
-     {t:"Protects it from ever being deleted", why:"A starred email can still be deleted."}
+     {t:"Marks it so it shows in the Starred list, as a reminder", ok:true, why:"A star reminds you to come back to an email. Take it off when you’re done."},
+     {t:"Sends it to the top of the sender’s inbox as an urgent message", why:"A star changes only your own mailbox. The sender doesn’t see it."},
+     {t:"Moves it out of the inbox, like archiving", why:"An email stays where it is when you star it. Archiving is a separate action."},
+     {t:"Protects it from ever being deleted", why:"You can still delete an email that has a star."}
    ]},
    {id:"t1u11-q50", lesson:"t1u11-l2", level:2, q:"Fatima needs a PDF her bank sent her this year. Which Gmail search finds it fastest?", options:[
-     {t:"`from:bank filename:pdf after:2026/01/01`", ok:true, why:"Three conditions: the sender, PDF attachments only, and only this year."},
-     {t:"`bank pdf`", why:"This finds every email that mentions those words, including adverts and old emails. It may work, but it is slower to scan."},
-     {t:"`to:bank has:attachment`", why:"`to:` finds emails Fatima sent to the bank, not emails from the bank."},
-     {t:"`-bank filename:pdf`", why:"The minus sign leaves out every email containing “bank”, so this hides exactly what she wants."}
+     {t:"`from:bank filename:pdf after:2026/01/01`", ok:true, why:"Fatima searches with three conditions here: the email is from the bank, it has a PDF attached, and it arrived this year."},
+     {t:"`bank pdf`", why:"This finds every email that mentions those words, even ads and old emails. It may work, but Fatima has more results to look through."},
+     {t:"`to:bank has:attachment`", why:"`to:` finds emails that Fatima sent to the bank. She’s looking for one that the bank sent her."},
+     {t:"`-bank filename:pdf`", why:"The minus sign leaves out every email that contains “bank”, so the one she needs would be hidden."}
    ]},
    {id:"t1u11-q51", lesson:"t1u11-l7", level:2, q:"Kenji is waiting for a password-reset email that never arrives in his inbox. What should he check first?", options:[
-     {t:"His Spam (or Junk) folder, and mark the email Not spam if it’s there", ok:true, why:"Spam filters sometimes catch real mail. Marking it Not spam brings it back and teaches the filter."},
-     {t:"Create a new email account", why:"Too drastic. The email has probably arrived, just in the wrong folder."},
-     {t:"Block the sender so the next email arrives faster", why:"Blocking sends future emails from that sender to Spam or Trash, the opposite of what he wants."},
-     {t:"Unsubscribe from the website", why:"Unsubscribing stops newsletters; it doesn’t help a reset email arrive."}
+     {t:"His Spam (or Junk) folder, and mark the email Not spam if it’s there", ok:true, why:"Spam filters sometimes catch real mail. If Kenji marks the email Not spam, it goes back to his inbox and the filter learns from it."},
+     {t:"Create a new email account", why:"Kenji doesn’t need to go that far. The email has probably arrived, but in the wrong folder."},
+     {t:"Block the sender so the next email arrives faster", why:"If he blocks the sender, their future emails go to Spam or Trash, and he wants the opposite."},
+     {t:"Unsubscribe from the website", why:"Unsubscribing stops newsletters, but it doesn’t help a password-reset email arrive."}
    ]},
    {id:"t1u11-q52", lesson:"t1u11-l8", level:3, q:"Mele is in Honolulu (UTC−10, no daylight saving). She calls her brother in London (UTC+0 in December) at 18:00 on Monday, her time. What time and day is it in London?", options:[
-     {t:"04:00 on Tuesday", ok:true, why:"Honolulu is 10 hours behind UTC, so add 10: 18:00 + 10 = 28:00. That is past 24, so take away 24: 04:00 on the next day, Tuesday. London is UTC+0, so it is 04:00 Tuesday there."},
-     {t:"08:00 on Monday", why:"This takes 10 hours away. Honolulu is behind UTC, so step 1 adds the hours."},
-     {t:"28:00 on Monday", why:"There is no 28:00. Take away 24 and move to the next day."},
-     {t:"04:00 on Monday", why:"The time is right, but the date changed: 28:00 is past midnight, so it is Tuesday."}
+     {t:"04:00 on Tuesday", ok:true, why:"Honolulu is 10 hours behind UTC, so add 10: 18:00 + 10 = 28:00. A day has only 24 hours, so take away 24, and you get 04:00 on the next day, Tuesday. London is at UTC+0, so it’s 04:00 on Tuesday there."},
+     {t:"08:00 on Monday", why:"You took 10 hours away. Honolulu is behind UTC, so you need to add the hours in step 1."},
+     {t:"28:00 on Monday", why:"No clock shows 28:00. Take away 24 and move to the next day."},
+     {t:"04:00 on Monday", why:"You have the right time, but the date changes. 28:00 is past midnight, so it’s already Tuesday in London."}
    ]},
    {id:"t1u11-q53", lesson:"t1u11-l9", level:2, q:"Which of these is a complete action item from a meeting?", options:[
-     {t:"“Ana books the hall for January 16 by Friday, January 8.”", ok:true, why:"It has a person, a task and a date."},
-     {t:"“Someone should book the hall.”", why:"No person and no date, so nobody is sure it is their job."},
-     {t:"“Hall booking: important!”", why:"A topic, not an action. Who does what, by when?"},
-     {t:"“Ana will look into the hall soon.”", why:"“Look into” and “soon” are too vague to check later."}
+     {t:"“Ana books the hall for January 16 by Friday, January 8.”", ok:true, why:"This action item says who does it, what they do and by when."},
+     {t:"“Someone should book the hall.”", why:"It doesn’t name a person or a date, so nobody can be sure whether they should do it."},
+     {t:"“Hall booking: important!”", why:"“Hall booking” is only a topic. It doesn’t say who does what, or by when."},
+     {t:"“Ana will look into the hall soon.”", why:"“Look into” and “soon” are too vague. Later, nobody can check whether it’s done."}
    ]},
    {id:"t1u11-q54", lesson:"t1u11-l9", level:1, q:"Who do live captions in a video call help?", options:[
-     {t:"People who are Deaf or hard of hearing, people using a second language, and anyone in a noisy place or on a bad connection", ok:true, why:"Captions help many more people than you might expect, so turning them on is a kind default."},
-     {t:"Only people who are Deaf", why:"They help Deaf people, and also many others: second-language listeners, noisy rooms, weak connections."},
-     {t:"Only the person who is speaking", why:"Captions are for the people listening."},
-     {t:"Nobody, because captions are always wrong", why:"Automatic captions make mistakes, especially with names, but they are usually helpful."}
+     {t:"People who are Deaf or hard of hearing, people using a second language, and anyone in a noisy place or on a bad connection", ok:true, why:"Captions help many more people than you might expect, so it’s kind to turn them on as a habit."},
+     {t:"Only people who are Deaf", why:"Captions help Deaf people, and many others too, such as people listening in a second language, in a noisy room or on a weak connection."},
+     {t:"Only the person who is speaking", why:"Captions are for the people who are listening."},
+     {t:"Nobody, because captions are always wrong", why:"Automatic captions do make mistakes, especially with names, but they usually help."}
    ]},
    {id:"t1u11-q55", lesson:"t1u11-l3", level:1, q:"What is a recurring event in a calendar?", options:[
-     {t:"An event that repeats on a pattern, such as every Tuesday", ok:true, why:"You make it once with a repeat setting, and the calendar shows every copy."},
-     {t:"An event that someone else invited you to", why:"That is an invitation. It may or may not repeat."},
-     {t:"An event with more than one reminder", why:"Reminders are alerts before an event. They don’t make it repeat."},
-     {t:"An event that was moved to a new time", why:"Moving an event changes its time; it doesn’t make it repeat."}
+     {t:"An event that repeats on a pattern, such as every Tuesday", ok:true, why:"You create the event once and set it to repeat. The calendar then shows every copy."},
+     {t:"An event that someone else invited you to", why:"When someone invites you to an event, you get an invitation. It may repeat or happen only once."},
+     {t:"An event with more than one reminder", why:"Reminders are alerts before an event. They don’t make the event repeat."},
+     {t:"An event that was moved to a new time", why:"When you move an event, you change its time, but it doesn’t start to repeat."}
    ]},
    {id:"t1u11-q56", lesson:"t1u11-l3", level:1, q:"Why should you answer a calendar invitation even when the answer is No?", options:[
-     {t:"The organizer plans rooms, food and the agenda around the answers", ok:true, why:"Each answer goes back to the organizer’s calendar, which keeps count. A No is as useful as a Yes."},
-     {t:"Unanswered invitations are deleted from your calendar after a day", why:"They aren’t deleted. The problem is that the organizer can’t plan."},
-     {t:"The organizer can’t send the invitation to anyone else until you answer", why:"Each guest answers separately. Your answer helps the organizer plan."},
-     {t:"Answering No blocks the organizer from inviting you again", why:"Declining one event doesn’t block anyone."}
+     {t:"The organizer plans rooms, food and the agenda around the answers", ok:true, why:"Every answer goes back to the organizer’s calendar, which counts them. A No helps the organizer as much as a Yes."},
+     {t:"Unanswered invitations are deleted from your calendar after a day", why:"Unanswered invitations aren’t deleted. But without your answer, the organizer can’t plan."},
+     {t:"The organizer can’t send the invitation to anyone else until you answer", why:"Each guest answers separately, so the organizer doesn’t have to wait for you. Your answer still helps them plan."},
+     {t:"Answering No blocks the organizer from inviting you again", why:"If you say no to one event, the organizer can still invite you to others."}
    ]},
    {id:"t1u11-q57", lesson:"t1u11-l3", level:2, q:"After a trip abroad, every event in Dmitri’s phone calendar shows an hour too early. What should he check first?", options:[
-     {t:"His phone’s time zone setting, and that automatic time zone is on", ok:true, why:"Calendars show events in the device’s time zone. If the phone is still set to the other place, every event looks shifted."},
-     {t:"Delete and recreate every event", why:"The events are fine. Only the zone they are shown in is wrong."},
-     {t:"Ask every organizer to send their invitations again with the right time", why:"The invitations are stored correctly; his phone is showing them in the wrong zone."},
-     {t:"Turn off all reminders", why:"Reminders don’t change event times."}
+     {t:"His phone’s time zone setting, and that automatic time zone is on", ok:true, why:"A calendar shows events in the time zone of the device. If Dmitri’s phone is still set to the other place, every event looks shifted."},
+     {t:"Delete and recreate every event", why:"The events themselves are fine. The phone is only showing them in the wrong time zone."},
+     {t:"Ask every organizer to send their invitations again with the right time", why:"The invitations are stored with the right time, but Dmitri’s phone is showing them in the wrong zone."},
+     {t:"Turn off all reminders", why:"Reminders don’t change the times of his events."}
    ]},
    {id:"t1u11-q58", lesson:"t1u11-l3", level:2, q:"Ana’s weekly yoga class ends after this month. She wants to delete the future classes but keep the past ones in her calendar. In Google Calendar, which option should she choose when deleting next week’s class?", options:[
-     {t:"This and following events", ok:true, why:"It removes next week’s class and every one after it, and leaves the past ones untouched."},
-     {t:"All events", why:"That deletes the whole series, including the classes she already went to."},
-     {t:"This event", why:"That deletes only next week. The classes after it would stay."},
-     {t:"She has to delete each class one by one", why:"The repeat options do it in one step."}
+     {t:"This and following events", ok:true, why:"With this option, Ana removes next week’s class and every one after it. The past classes stay in her calendar."},
+     {t:"All events", why:"This deletes the whole series, even the classes that Ana already went to."},
+     {t:"This event", why:"This deletes only next week’s class. The classes after it would stay in her calendar."},
+     {t:"She has to delete each class one by one", why:"With the options for repeating events, Ana can delete them all in one step."}
    ]},
    {id:"t1u11-q59", lesson:"t1u11-l3", level:1, q:"What does free/busy information in a shared calendar show?", options:[
-     {t:"When someone is busy, without showing what they are doing", ok:true, why:"It helps find a meeting time while keeping the details private."},
-     {t:"Every event’s title and description", why:"That would be full calendar access. Free/busy shows only the times."},
-     {t:"Whether someone is online in chat right now", why:"That is an availability status in a chat tool."},
-     {t:"How much free storage someone has", why:"Free/busy is about time, not storage."}
+     {t:"When someone is busy, without showing what they are doing", ok:true, why:"Free/busy helps people find a time to meet, and the details of each event stay private."},
+     {t:"Every event’s title and description", why:"You’d need full access to the calendar to see that. Free/busy shows only the times."},
+     {t:"Whether someone is online in chat right now", why:"You’re thinking of the availability status in a chat tool."},
+     {t:"How much free storage someone has", why:"Free/busy is about a person’s time. It doesn’t tell you about their storage."}
    ]},
    {id:"t1u11-q60", lesson:"t1u11-l3", level:3, q:"Fatima needs a meeting time for eight people from four different organizations. They can’t see each other’s calendars. What’s the best first step?", options:[
-     {t:"Send a short poll with three or four possible times", ok:true, why:"Everyone marks the times that work, and she invites people for the best one. Free/busy tools need a shared organization."},
-     {t:"Choose a time that suits her and send the invitation", why:"Several people may not be able to come, and the meeting may need to move."},
-     {t:"Ask everyone for access to their full calendars", why:"That is far more access than needed, and most people won’t share it."},
-     {t:"Email each person separately and compare eight answers by hand", why:"It works, but slowly. A poll collects the same information in one place."}
+     {t:"Send a short poll with three or four possible times", ok:true, why:"Everyone marks the times that work for them, and Fatima sends an invitation for the best one. Free/busy tools work only when people share an organization."},
+     {t:"Choose a time that suits her and send the invitation", why:"Several people may not be able to come, and then Fatima may have to move the meeting."},
+     {t:"Ask everyone for access to their full calendars", why:"Fatima needs far less than that, and most people won’t want to share their full calendar."},
+     {t:"Email each person separately and compare eight answers by hand", why:"This works, but it’s slow. With a poll, Fatima gets all the answers in one place."}
    ]},
    {id:"t1u11-q61", lesson:"t1u11-l4", level:2, q:"Which file is it fine to share with “Anyone with the link”?", options:[
-     {t:"A public flyer for a street festival", ok:true, why:"It is meant for anyone, so it doesn’t matter if the link is forwarded."},
-     {t:"A list of club members’ phone numbers", why:"Personal data. Use Restricted, so only named people can open it."},
-     {t:"A draft budget with salaries", why:"Private information. Share it only with named people."},
-     {t:"Scans of passports for a group trip", why:"Very sensitive. Never “anyone with the link”."}
+     {t:"A public flyer for a street festival", ok:true, why:"A public flyer is meant for everyone, so it doesn’t matter if someone forwards the link."},
+     {t:"A list of club members’ phone numbers", why:"Phone numbers are personal data. Use Restricted, so only the people you name can open the list."},
+     {t:"A draft budget with salaries", why:"Salaries are private information. Share the budget only with people you name."},
+     {t:"Scans of passports for a group trip", why:"Passport scans are very sensitive. Never share them with “Anyone with the link”."}
    ]},
    {id:"t1u11-q62", lesson:"t1u11-l10", level:2, q:"Kenji wants to restore yesterday’s version of a shared plan that five people are editing. What should he do first?", options:[
-     {t:"Tell the others, or copy only the text he needs instead", ok:true, why:"Restoring replaces the current version for everyone, which can undo their good changes. Copying just the lost part keeps them."},
-     {t:"Restore it quickly before anyone notices", why:"Everyone’s changes since yesterday would disappear from the current version without warning."},
-     {t:"Make a copy of the file for himself and edit that", why:"That creates a second copy, the problem shared editing avoids."},
-     {t:"Delete the file and start again from the old version", why:"Deleting loses the history and breaks everyone’s link."}
+     {t:"Tell the others, or copy only the text he needs instead", ok:true, why:"When Kenji restores an old version, it replaces the current one for everyone, and their good changes can be undone. If he copies only the part he needs, those changes stay."},
+     {t:"Restore it quickly before anyone notices", why:"Everything that people changed since yesterday would disappear from the current version without warning."},
+     {t:"Make a copy of the file for himself and edit that", why:"Then there would be a second copy, and the team shares one file so that this doesn’t happen."},
+     {t:"Delete the file and start again from the old version", why:"If Kenji deletes the file, its history is lost, and the link stops working for everyone."}
    ]},
    {id:"t1u11-q63", lesson:"t1u11-l10", level:1, q:"Why are shared drives (or team sites) a safe home for a group’s files?", options:[
-     {t:"The files belong to the team, so they stay when one person leaves", ok:true, why:"No single person’s account holds them, so closing an account doesn’t delete them."},
-     {t:"Files in shared drives can never be deleted", why:"They can be deleted by people with enough access. The point is who owns them."},
-     {t:"Shared drives make every file public", why:"Access is still controlled by the team’s settings."},
-     {t:"Shared drives are faster than personal storage, so files open sooner", why:"Speed isn’t the reason. Ownership is."}
+     {t:"The files belong to the team, so they stay when one person leaves", ok:true, why:"The files aren’t in one person’s account, so they aren’t deleted when somebody’s account is closed."},
+     {t:"Files in shared drives can never be deleted", why:"People with enough access can delete them. The files are safer because the team owns them, not one person."},
+     {t:"Shared drives make every file public", why:"The team’s settings still control who can open the files."},
+     {t:"Shared drives are faster than personal storage, so files open sooner", why:"Speed isn’t the reason. The files are safer there because the team owns them."}
    ]},
    {id:"t1u11-q64", lesson:"t1u11-l11", level:1, q:"What is asynchronous communication?", options:[
-     {t:"People read and reply when they can, not at the same moment", ok:true, why:"Email, chat threads and document comments all work this way. It is normal across time zones and working hours."},
-     {t:"Everyone talks at the same time, as in a call", why:"That is synchronous communication."},
-     {t:"Messages that are deleted after they are read", why:"That describes disappearing messages, which is a different thing."},
-     {t:"Messages that are sent only at night", why:"The time doesn’t matter. What matters is that replies don’t have to be immediate."}
+     {t:"People read and reply when they can, not at the same moment", ok:true, why:"Email, chat threads and document comments all work this way. It’s normal when people have different time zones or working hours."},
+     {t:"Everyone talks at the same time, as in a call", why:"When everyone talks at the same time, it’s called synchronous communication."},
+     {t:"Messages that are deleted after they are read", why:"Those are called disappearing messages, and they’re something different."},
+     {t:"Messages that are sent only at night", why:"The time of day doesn’t matter. With asynchronous communication, people don’t have to reply right away."}
    ]},
    {id:"t1u11-q65", lesson:"t1u11-l11", level:2, q:"Priya finishes an email to a colleague at 23:30. The colleague reads email on their phone and lives in the same time zone. What is the kind choice?", options:[
-     {t:"Schedule it to send at 08:00 tomorrow", ok:true, why:"It arrives in their morning instead of notifying them near midnight, and Priya doesn’t have to remember to send it."},
-     {t:"Send it now with “No need to reply tonight!”", why:"Kinder than nothing, but the notification still arrives near midnight."},
-     {t:"Send it now and mark it urgent", why:"Marking something urgent that isn’t makes the late notification worse."},
-     {t:"Delete it and rewrite it tomorrow", why:"Unnecessary work. Scheduling keeps the email and fixes the timing."}
+     {t:"Schedule it to send at 08:00 tomorrow", ok:true, why:"The email arrives in the morning, so the colleague’s phone doesn’t buzz near midnight. Priya also doesn’t have to remember to send it."},
+     {t:"Send it now with “No need to reply tonight!”", why:"It’s kind to add this, but the notification still arrives near midnight."},
+     {t:"Send it now and mark it urgent", why:"The email isn’t urgent, and marking it that way makes a late notification even worse."},
+     {t:"Delete it and rewrite it tomorrow", why:"Priya would have to write the whole email again. If she schedules it, she keeps her text and it arrives at a better time."}
    ]},
    {id:"t1u11-q66", lesson:"t1u11-l11", level:3, q:"A team agrees “no replies expected after 20:00”. What else should their agreement include so real emergencies still reach people?", options:[
-     {t:"An urgent route, such as phoning the coordinator", ok:true, why:"Then everyone can silence chat at night without worrying, and real emergencies still get through."},
-     {t:"A rule that everyone keeps chat notifications on all night", why:"That cancels the quiet hours they just agreed."},
-     {t:"Using @channel for anything after 20:00", why:"That wakes everyone for every late message, urgent or not."},
-     {t:"Nothing: emergencies never happen at night", why:"They can. A clear urgent route is what makes quiet hours safe."}
+     {t:"An urgent route, such as phoning the coordinator", ok:true, why:"Everyone can silence chat at night without worrying, because real emergencies still get through."},
+     {t:"A rule that everyone keeps chat notifications on all night", why:"Then the team wouldn’t have the quiet hours they just agreed on."},
+     {t:"Using @channel for anything after 20:00", why:"Every late message would then disturb everyone, whether it’s urgent or not."},
+     {t:"Nothing: emergencies never happen at night", why:"Emergencies can happen at night too. Quiet hours are safe only if everyone knows how to reach someone in an emergency."}
    ]}
   ]
 });

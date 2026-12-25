@@ -146,32 +146,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l1-x1", type:"sort", after:0, q:"Which are reasons people use a shell, and which are myths?", buckets:["A real reason","A myth"], items:[
-      {t:"Running the same exact steps again next month", b:0, why:"Commands are text, so they can be saved, repeated and shared. That’s one of the main strengths."},
-      {t:"Controlling a web server that has no screen", b:0, why:"Servers are usually managed over the network by typing commands; there may be no desktop to click at all."},
-      {t:"Joining small tools, such as “find these lines, then count them”", b:0, why:"Pipes let one program’s output feed the next (Lesson 9)."},
-      {t:"It’s mainly used for breaking into computers", b:1, why:"Films show it that way, but shells are ordinary work tools for researchers, analysts and administrators."},
-      {t:"You must be a programmer to use one", b:1, why:"You need a handful of commands and some care, not programming knowledge."},
-      {t:"Renaming hundreds of files in one go", b:0, why:"Repetitive file jobs are where a shell saves hours."}
+      {t:"Running the same exact steps again next month", b:0, why:"Commands are text, so you can save them, repeat them and share them. This is one of the main strengths of a shell."},
+      {t:"Controlling a web server that has no screen", b:0, why:"People usually manage servers by typing commands over the network. A server may not have a desktop to click on at all."},
+      {t:"Joining small tools, such as “find these lines, then count them”", b:0, why:"With a pipe, one program’s output goes straight into the next program (Lesson 9)."},
+      {t:"It’s mainly used for breaking into computers", b:1, why:"In films it often looks that way, but shells are ordinary work tools for researchers, analysts and administrators."},
+      {t:"You must be a programmer to use one", b:1, why:"You need a handful of commands and some care. You don’t need to know how to program."},
+      {t:"Renaming hundreds of files in one go", b:0, why:"When you have to do the same thing to many files, a shell can save you hours."}
     ]},
     {id:"t2u6-l1-x2", type:"match", after:3, q:"Match each word with what it means.", pairs:[
-      ["Terminal","The window app that shows text and passes your typing on","The terminal is the window; it doesn’t understand commands itself."],
-      ["Shell","The program that reads each line you type and runs it","bash, zsh and PowerShell are shells."],
-      ["Prompt","The text the shell shows when it’s ready for a command","It often ends in `$`, `%` or `>`."],
+      ["Terminal","The window app that shows text and passes your typing on","The terminal is only the window. It doesn’t understand the commands itself."],
+      ["Shell","The program that reads each line you type and runs it","bash, zsh and PowerShell are all shells."],
+      ["Prompt","The text the shell shows when it’s ready for a command","The prompt often ends in `$`, `%` or `>`."],
       ["zsh","The default shell on current Macs","Apple made zsh the default in macOS 10.15 Catalina."],
-      ["PowerShell","Microsoft’s shell, built into Windows","It has its own command names, and also understands short names such as `ls` and `cd`."]
+      ["PowerShell","Microsoft’s shell, built into Windows","PowerShell has its own command names, but it also understands short names such as `ls` and `cd`."]
     ]},
     {id:"t2u6-l1-x3", type:"spot", after:3, q:"Mei is copying lines from a tutorial. Which parts should she **not** type?", ask:"not typed", mono:true, parts:[
-      {t:"$", flag:true, why:"That’s the prompt, shown to mark a line you type. Typing it would make `$` part of the command."}, " ", {t:"echo \"Good morning\"", flag:false, why:"This is the command itself; type it exactly, quotes included."}, "\n", {t:"Good morning", flag:true, why:"This is the computer’s reply (output), not something to type."}, "\n", {t:"$", flag:true, why:"Another prompt marking the next typed line."}, " ", {t:"whoami", flag:false, why:"A command to type."}, "\n", {t:"mei", flag:true, why:"The output of `whoami`: the shell prints the user name."}
+      {t:"$", flag:true, why:"The `$` is the prompt, and it’s only there to mark a line that you type. If you typed it, `$` would become part of the command."}, " ", {t:"echo \"Good morning\"", flag:false, why:"This is the command itself. Type all of it, including the quotes."}, "\n", {t:"Good morning", flag:true, why:"The computer prints this line as its reply (output), so you don’t type it."}, "\n", {t:"$", flag:true, why:"This is the prompt again. It marks the next line that you type."}, " ", {t:"whoami", flag:false, why:"`whoami` is a command, so Mei should type it."}, "\n", {t:"mei", flag:true, why:"This is the output of `whoami`. The shell prints the user name."}
     ]},
-    {id:"t2u6-l1-x8", type:"number", after:4, q:"On her Windows 10 laptop, Ana types `echo Good morning everyone` in PowerShell, without quote marks. How many lines of output does she get?", answer:3, tol:0, unit:"lines", why:"In PowerShell, `echo` prints **each word on its own line**: `Good`, `morning`, `everyone`. That’s **3** lines. With quote marks, `echo \"Good morning everyone\"` prints one line, as bash does without quotes.", wrongs:[
-      {v:1, tol:0, why:"That’s what bash prints. PowerShell’s `echo` puts each word on its own line unless the words are inside quote marks."},
-      {v:4, tol:0, why:"Count the words after `echo`: Good, morning, everyone. The command name itself isn’t printed."}
+    {id:"t2u6-l1-x8", type:"number", after:4, q:"On her Windows 10 laptop, Ana types `echo Good morning everyone` in PowerShell, without quote marks. How many lines of output does she get?", answer:3, tol:0, unit:"lines", why:"In PowerShell, `echo` prints **each word on its own line**: `Good`, `morning`, `everyone`. So Ana gets **3** lines. With quote marks, `echo \"Good morning everyone\"` prints one line, as bash does without quotes.", wrongs:[
+      {v:1, tol:0, why:"You’d get one line in bash. PowerShell’s `echo` puts each word on its own line unless the words are inside quote marks."},
+      {v:4, tol:0, why:"Count only the words after `echo`: Good, morning, everyone. The name of the command isn’t printed."}
     ]},
     {id:"t2u6-l1-x6", type:"mcq", after:6, q:"Sione types `cat` and presses Enter. No prompt comes back and the cursor just waits. What’s the best thing to do?", options:[
-      {t:"Press Ctrl + C to stop the command, then check what it needs", ok:true, why:"Right. With no file name, `cat` waits for you to type text. Ctrl + C interrupts it and gives you the prompt back. Nothing is harmed."},
-      {t:"Restart the computer or phone", why:"Far more than needed. Ctrl + C stops the waiting command in a second."},
-      {t:"Type `$` to get the prompt back", why:"The `$` is something the shell shows, not something you type. Typing it just sends more text to `cat`."},
-      {t:"Wait: it’s downloading something", why:"`cat` doesn’t download anything. It’s waiting for input from the keyboard because no file was named."}
+      {t:"Press Ctrl + C to stop the command, then check what it needs", ok:true, why:"`cat` has no file name, so it waits for Sione to type some text. Ctrl + C interrupts it and brings the prompt back, and it doesn’t harm anything."},
+      {t:"Restart the computer or phone", why:"Sione doesn’t need to restart anything. Ctrl + C stops the waiting command in a second."},
+      {t:"Type `$` to get the prompt back", why:"The shell shows the `$`, and you don’t type it. If Sione types it now, it’s just more text for `cat`."},
+      {t:"Wait: it’s downloading something", why:"`cat` doesn’t download anything. No file was named, so it’s waiting for input from the keyboard."}
     ]}
    ],
    apply:{intro:"Open a real shell on your own device, run the first commands, and write down what you saw.", tasks:[
@@ -276,29 +276,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l1-x5", type:"mcq", after:0, q:"Hana types `echo \"Nice    to meet you\"` (four spaces after Nice, inside the quotes). What does she see in bash?", options:[
-      {t:"Nice    to meet you, with the four spaces kept", ok:true, why:"Right. Quotes make everything inside them one word, so the shell doesn’t split it and the spaces stay."},
-      {t:"Nice to meet you, with single spaces", why:"That happens without quotes, when the shell splits the line into separate words. Quotes stop the splitting."},
-      {t:"The quotes as well: \"Nice    to meet you\"", why:"The shell removes the quotes after using them to group the words; `echo` never sees them."},
-      {t:"An error, because echo takes only one word", why:"`echo` takes any number of words. Here it gets exactly one."}
+      {t:"Nice    to meet you, with the four spaces kept", ok:true, why:"Quotes turn everything inside them into one word. The shell doesn’t split it, so the spaces stay."},
+      {t:"Nice to meet you, with single spaces", why:"You’d see single spaces without the quotes, because the shell would split the line into separate words. Quotes stop it from splitting."},
+      {t:"The quotes as well: \"Nice    to meet you\"", why:"The shell uses the quotes to group the words and then removes them, so `echo` never sees them."},
+      {t:"An error, because echo takes only one word", why:"`echo` takes any number of words. Because of the quotes, it gets only one here."}
     ]},
     {id:"t2u6-l1-x4", type:"match", after:1, q:"In `ls -l Documents`, match each part with its role.", pairs:[
-      ["`ls`","The command: which program runs","The first word is always the program’s name."],
-      ["`-l`","A flag: changes how the program behaves","A dash and a letter; here it asks for the long, detailed format."],
-      ["`Documents`","An argument: what to work on","The folder whose contents will be listed."]
+      ["`ls`","The command: which program runs","The first word is always the name of the program."],
+      ["`-l`","A flag: changes how the program behaves","A flag like this one is a dash and a letter. `-l` asks for the long, detailed format."],
+      ["`Documents`","An argument: what to work on","`Documents` is the folder whose contents will be listed."]
     ]},
     {id:"t2u6-l6-x1", type:"sort", after:1, q:"Sort these words from real commands: flag, or argument that says what to work on?", buckets:["Flag","Argument (what to work on)"], items:[
-      {t:"`-l` in `ls -l Pictures`", b:0, why:"A dash and a letter: it changes how `ls` lists things."},
-      {t:"`Pictures` in `ls -l Pictures`", b:1, why:"No dash: it names the folder to list."},
-      {t:"`--all` in `ls --all`", b:0, why:"Two dashes and a word: a long flag."},
-      {t:"`-la` in `ls -la`", b:0, why:"Two short flags joined: `-l` and `-a`."},
-      {t:"`\"Garden club\"` in `ls \"Garden club\"`", b:1, why:"A folder name in quotes: one argument, because the quotes keep the two words together."},
-      {t:"`notes.txt` in `ls -l notes.txt`", b:1, why:"A file name: `ls -l` shows the details of that one file."}
+      {t:"`-l` in `ls -l Pictures`", b:0, why:"`-l` is a dash and a letter, so it’s a flag. It changes how `ls` lists things."},
+      {t:"`Pictures` in `ls -l Pictures`", b:1, why:"`Pictures` has no dash. It’s the name of the folder to list."},
+      {t:"`--all` in `ls --all`", b:0, why:"`--all` has two dashes and a word, so it’s a long flag."},
+      {t:"`-la` in `ls -la`", b:0, why:"`-la` is two short flags joined together, `-l` and `-a`."},
+      {t:"`\"Garden club\"` in `ls \"Garden club\"`", b:1, why:"This is the name of a folder. It’s only one argument, because the quotes keep the two words together."},
+      {t:"`notes.txt` in `ls -l notes.txt`", b:1, why:"`notes.txt` is the name of a file. `ls -l` shows the details of that one file."}
     ]},
     {id:"t2u6-l2-x5", type:"mcq", after:2, q:"Lucía runs `ls` in her home folder and sees `Documents  Music  notes.txt`. Her friend says there’s also a settings file called `.zshrc` there. Why didn’t `ls` show it?", options:[
-      {t:"Dot-files are hidden from normal listings", ok:true, why:"Right. Names starting with a dot are usually settings, left out to keep lists short. `ls -a` lists everything."},
-      {t:"It’s been deleted", why:"Hidden isn’t deleted. The file is there; `ls` skips names starting with a dot unless you ask with `-a`."},
-      {t:"`ls` only shows folders", why:"`ls` shows files too: `notes.txt` is a file."},
-      {t:"She needs administrator power to see that file", why:"It’s her own file in her own home folder. She only needs the `-a` flag."}
+      {t:"Dot-files are hidden from normal listings", ok:true, why:"Files whose names start with a dot are usually settings, and `ls` leaves them out to keep the list short. `ls -a` lists everything."},
+      {t:"It’s been deleted", why:"The file is still there. `ls` skips names that start with a dot unless you ask for them with `-a`."},
+      {t:"`ls` only shows folders", why:"`ls` shows files too. In Lucía’s list, `notes.txt` is a file."},
+      {t:"She needs administrator power to see that file", why:"The file is her own, and it’s in her own home folder. She only needs the `-a` flag to see it."}
     ]},
     {id:"t2u6-l1-x7", type:"explain", after:4, q:"Explain how the shell reads `ls -l Documents`, naming each part, and why typing `ls-l Documents` fails.", size:"2–3 sentences", hint:"Where does the shell split a line? What does the first word name?", model:"The shell splits the line at spaces into words. The first word, `ls`, names the program to run (it lists a folder’s contents). `-l` is a flag that changes how it behaves (a long, detailed list). `Documents` is the argument that says what to work on. In `ls-l Documents` there is no space after `ls`, so the first word is `ls-l`. There is no program with that name, so the shell reports that the command isn’t found.", points:["Says the shell splits the line at spaces", "Says the first word is the program (command)", "Identifies `-l` as a flag and `Documents` as the argument", "Explains that `ls-l` is one word with no matching program"]}
    ],
@@ -399,19 +399,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l2-x8", type:"mcq", after:1, q:"Kenji opens a terminal on his Mac and types `pwd`. It prints `/Users/kenji`. What does that tell him?", options:[
-      {t:"The shell is in his home folder", ok:true, why:"Right. `pwd` shows the working directory. On a Mac, home folders are inside `/Users`, and a new terminal usually starts in the home folder."},
+      {t:"The shell is in his home folder", ok:true, why:"`pwd` shows the working directory. On a Mac, home folders are inside `/Users`, and a new terminal usually starts in your home folder."},
       {t:"His password is kenji", why:"`pwd` means “print working directory”. It has nothing to do with passwords."},
-      {t:"He is at the root of the system", why:"The root is just `/`. `/Users/kenji` is two levels below it."},
-      {t:"The folder is empty", why:"`pwd` says where you are, not what’s there. `ls` shows what’s there."}
+      {t:"He is at the root of the system", why:"The root is just `/`, and `/Users/kenji` is two levels below it."},
+      {t:"The folder is empty", why:"`pwd` tells you which folder you’re in, but not what’s in it. To see that, use `ls`."}
     ]},
     {id:"t2u6-l2-x9", type:"match", after:2, q:"Match each home folder with the device it belongs to.", pairs:[
       ["`/home/mei`","Linux or a Chromebook","Linux puts home folders inside `/home`."],
       ["`/Users/mei`","A Mac","macOS uses `/Users` instead of `/home`."],
       ["`C:\\Users\\mei`","Windows","Windows starts with a drive letter and uses backslashes."],
-      ["`/data/data/com.termux/files/home`","Termux on an Android phone","Termux keeps its home folder inside the app’s own private storage."]
+      ["`/data/data/com.termux/files/home`","Termux on an Android phone","Termux keeps its home folder inside the private storage of the app."]
     ]},
-    {id:"t2u6-l2-x10", type:"number", after:4, q:"How many folders do you pass through to reach `/home/amara/Documents/recipes`? Start counting after the root, and don’t count the root itself.", answer:4, tol:0, unit:"folders", why:"After the root `/`, the path names four folders: `home`, `amara`, `Documents`, `recipes`. So **4**.", wrongs:[
-      {v:5, tol:0, why:"That counts the root as well. The question counts only the named folders after it."},
+    {id:"t2u6-l2-x10", type:"number", after:4, q:"How many folders do you pass through to reach `/home/amara/Documents/recipes`? Start counting after the root, and don’t count the root itself.", answer:4, tol:0, unit:"folders", why:"After the root `/`, the path names four folders: `home`, `amara`, `Documents` and `recipes`. So the answer is **4**.", wrongs:[
+      {v:5, tol:0, why:"You counted the root as well. The question asks only for the named folders after it."},
       {v:3, tol:0, why:"Count every name between the slashes: home, amara, Documents and recipes."}
     ]}
    ],
@@ -519,36 +519,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l2-x4", type:"match", after:1, q:"Match each symbol in a path with its meaning.", pairs:[
-      ["`~`","Your home folder","`cd ~` takes you home from anywhere."],
-      ["`..`","The folder one level up (the parent)","`cd ..` climbs one level."],
-      ["`.`","The folder you’re in now","Used in commands like `./script.sh`."],
-      ["`/` at the start","The root, the top of the tree","Paths starting with `/` are absolute."]
+      ["`~`","Your home folder","`cd ~` takes you home from any folder."],
+      ["`..`","The folder one level up (the parent)","`cd ..` takes you up one level."],
+      ["`.`","The folder you’re in now","You’ll see the single dot in commands like `./script.sh`."],
+      ["`/` at the start","The root, the top of the tree","A path that starts with `/` is absolute."]
     ]},
-    {id:"t2u6-l2-x2", type:"number", after:1, q:"Tomás is in `/home/tomas/Documents/recipes`. How many times must he type `cd ..` to reach `/home`?", answer:3, tol:0, unit:"times", why:"Each `cd ..` climbs one level: recipes → Documents (1), Documents → tomas (2), tomas → home (3). So **3**. (He could also type `cd ../../..` once, or `cd /home`.)", wrongs:[
-      {v:2, tol:0, why:"Two steps reach `/home/tomas`, his home folder, which is one level below `/home`."},
-      {v:4, tol:0, why:"Four steps would go past `/home` up to the root `/`."},
-      {v:1, tol:0, why:"`cd ..` goes up only one level each time, not straight to the top."}
+    {id:"t2u6-l2-x2", type:"number", after:1, q:"Tomás is in `/home/tomas/Documents/recipes`. How many times must he type `cd ..` to reach `/home`?", answer:3, tol:0, unit:"times", why:"Each `cd ..` goes up one level: recipes → Documents (1), Documents → tomas (2), tomas → home (3). So he types it **3** times. (He could also type `cd ../../..` once, or `cd /home`.)", wrongs:[
+      {v:2, tol:0, why:"After two steps, he’s in `/home/tomas`. This is his home folder, one level below `/home`."},
+      {v:4, tol:0, why:"With four steps, he’d go past `/home` and end up at the root `/`."},
+      {v:1, tol:0, why:"`cd ..` goes up only one level each time. It doesn’t jump straight to the top."}
     ]},
     {id:"t2u6-l2-x1", type:"sort", after:2, q:"Which of these are absolute paths, and which are relative?", buckets:["Absolute","Relative"], items:[
-      {t:"`/home/amara/Pictures`", b:0, why:"It starts with `/`, the root, so it means the same place from anywhere."},
-      {t:"`Pictures`", b:1, why:"No leading `/`: it means “Pictures inside the folder I’m in now”."},
-      {t:"`../Downloads`", b:1, why:"It starts from where you are, goes up one level, then into Downloads."},
-      {t:"`/Users/kenji/Desktop`", b:0, why:"A Mac path starting at the root."},
-      {t:"`C:\\Users\\priya\\Music`", b:0, why:"On Windows, a path starting with a drive letter like `C:\\` begins at that drive’s root."},
-      {t:"`recipes/soup.txt`", b:1, why:"It starts with a folder name, so it’s relative to the current folder."}
+      {t:"`/home/amara/Pictures`", b:0, why:"This path starts with `/`, the root, so it means the same place wherever you are."},
+      {t:"`Pictures`", b:1, why:"There’s no `/` at the start, so this means “Pictures inside the folder I’m in now”."},
+      {t:"`../Downloads`", b:1, why:"This path starts from the folder you’re in, goes up one level and then into Downloads."},
+      {t:"`/Users/kenji/Desktop`", b:0, why:"This is a Mac path, and it starts at the root."},
+      {t:"`C:\\Users\\priya\\Music`", b:0, why:"On Windows, a path that starts with a drive letter like `C:\\` begins at the root of that drive."},
+      {t:"`recipes/soup.txt`", b:1, why:"This path starts with the name of a folder, so it’s relative to the folder you’re in."}
     ]},
     {id:"t2u6-l2-x3", type:"mcq", after:2, q:"Priya is in `/home/priya/Documents`. She wants to go to `/home/priya/Pictures`. Which command does **not** get her there?", options:[
-      {t:"`cd Pictures`", ok:true, why:"Right, this one fails. A relative path starts where she is, and there’s no Pictures inside Documents. She gets `No such file or directory`."},
-      {t:"`cd ../Pictures`", why:"This works: up one to `/home/priya`, then into Pictures."},
-      {t:"`cd ~/Pictures`", why:"This works from anywhere: `~` is her home folder, `/home/priya`."},
-      {t:"`cd /home/priya/Pictures`", why:"This works: an absolute path means the same place from anywhere."}
+      {t:"`cd Pictures`", ok:true, why:"A relative path starts where Priya is, and there’s no Pictures folder inside Documents. This command fails with `No such file or directory`."},
+      {t:"`cd ../Pictures`", why:"This command works. It goes up one level to `/home/priya` and then into Pictures."},
+      {t:"`cd ~/Pictures`", why:"This command works from anywhere, because `~` is her home folder, `/home/priya`."},
+      {t:"`cd /home/priya/Pictures`", why:"This command works, because an absolute path means the same place from anywhere."}
     ]},
     {id:"t2u6-l2-x7", type:"explain", after:2, q:"`cd Documents/garden` works in one terminal window, but in another it says “No such file or directory”. Explain why, and how to check and fix it.", size:"2–3 sentences", hint:"Where does a relative path start from? Is that the same in both windows?", model:"`Documents/garden` is a relative path: it starts from the shell’s current working directory, and each window can be in a different folder. In the first window the shell was in the home folder, where `Documents` exists; in the second it was somewhere else. Typing `pwd` shows where you are. To make it work from anywhere, use an absolute path, or start from home with `~/Documents/garden`, or `cd ~` first.", points:["Says it is a relative path that starts from the working directory", "Says the two windows were in different folders", "Suggests checking with `pwd`", "Suggests an absolute path or `~/…` that works from anywhere"]},
     {id:"t2u6-l2-x6", type:"mcq", after:4, q:"Oluwaseun types `cd Family photos` and gets `bash: cd: too many arguments`. What’s the fix?", options:[
-      {t:"`cd \"Family photos\"`", ok:true, why:"Right. Quotes keep the two words together as one argument, so `cd` receives one folder name. `cd Family\\ photos` or Tab completion also work."},
-      {t:"`cd Family-photos`", why:"That names a different folder (with a hyphen), which doesn’t exist. Renaming the folder would work, but this command alone won’t."},
-      {t:"`cd -a Family photos`", why:"A flag doesn’t fix the problem: the shell still splits the name into two words."},
-      {t:"`cd Family` then `cd photos`", why:"There’s no folder called just `Family`. The space is part of a single name."}
+      {t:"`cd \"Family photos\"`", ok:true, why:"Quotes keep the two words together as one argument, so `cd` gets one folder name. `cd Family\\ photos` or Tab completion also work."},
+      {t:"`cd Family-photos`", why:"This is the name of a different folder, with a hyphen, and it doesn’t exist. He could rename the folder, but this command alone won’t work."},
+      {t:"`cd -a Family photos`", why:"A flag doesn’t help, because the shell still splits the name into two words."},
+      {t:"`cd Family` then `cd photos`", why:"There’s no folder called just `Family`. The space is part of one single name."}
     ]}
    ],
    apply:{intro:"Walk around your own folders from the shell, using each shortcut at least once. Nothing here changes any files.", tasks:[
@@ -644,25 +644,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l3-x8", type:"mcq", after:1, q:"In an empty folder, Kenji types `mkdir projects/2026/photos` in bash and gets `No such file or directory`. What should he type instead?", options:[
-      {t:"`mkdir -p projects/2026/photos`", ok:true, why:"Right. `-p` makes every missing folder in the chain: projects, then 2026, then photos."},
-      {t:"`mkdir projects 2026 photos`", why:"That makes three separate folders side by side, not one inside another."},
-      {t:"`touch projects/2026/photos`", why:"`touch` makes files, not folders, and it also fails when the folders above don’t exist."},
-      {t:"`cd projects/2026/photos`", why:"`cd` moves into folders that already exist. It never creates them."}
+      {t:"`mkdir -p projects/2026/photos`", ok:true, why:"`-p` makes every folder that’s missing from the path: first projects, then 2026, then photos."},
+      {t:"`mkdir projects 2026 photos`", why:"This makes three separate folders next to each other, but Kenji wants one inside the other."},
+      {t:"`touch projects/2026/photos`", why:"`touch` makes files, and Kenji needs folders. It also fails when the folders above don’t exist."},
+      {t:"`cd projects/2026/photos`", why:"`cd` only moves into folders that already exist. It never creates them."}
     ]},
     {id:"t2u6-l3-x10", type:"match", after:3, q:"Match each job with the command that does it (bash).", pairs:[
       ["Make a folder called `invoices`","`mkdir invoices`","`mkdir` makes directories."],
-      ["Make an empty file called `ideas.txt`","`touch ideas.txt`","`touch` creates an empty file if none exists."],
-      ["Put the line `Hello` into `ideas.txt`, replacing what was there","`echo \"Hello\" > ideas.txt`","One arrow writes into the file, replacing its old contents."],
-      ["Add the line `Bye` to the end of `ideas.txt`","`echo \"Bye\" >> ideas.txt`","Two arrows add to the end."],
+      ["Make an empty file called `ideas.txt`","`touch ideas.txt`","`touch` creates an empty file if there isn’t one with that name yet."],
+      ["Put the line `Hello` into `ideas.txt`, replacing what was there","`echo \"Hello\" > ideas.txt`","One arrow writes the text into the file and replaces what was there before."],
+      ["Add the line `Bye` to the end of `ideas.txt`","`echo \"Bye\" >> ideas.txt`","Two arrows add the text to the end of the file."],
       ["Show what `ideas.txt` holds","`cat ideas.txt`","`cat` prints the whole file."]
     ]},
-    {id:"t2u6-l4-x4", type:"number", after:3, q:"`notes.txt` has 5 lines. Kenji runs:\n\n`echo \"call Mei\" >> notes.txt`\n`echo \"buy seeds\" >> notes.txt`\n`echo \"water beans\" > notes.txt`\n\nHow many lines does `notes.txt` have now?", answer:1, tol:0, unit:"lines", why:"The two `>>` lines append: 5 → 6 → 7. Then the single `>` empties the file and writes one line. Result: **1 line**, “water beans”. The other seven are gone.", wrongs:[
-      {v:8, tol:0, why:"That treats all three as appends. The last one uses a single `>`, which overwrites."},
-      {v:7, tol:0, why:"That’s the count after the two appends, before the last line. `>` then replaces everything."},
-      {v:6, tol:0, why:"Check each arrow: two `>>` appends make 7, and the final `>` leaves only 1."}
+    {id:"t2u6-l4-x4", type:"number", after:3, q:"`notes.txt` has 5 lines. Kenji runs:\n\n`echo \"call Mei\" >> notes.txt`\n`echo \"buy seeds\" >> notes.txt`\n`echo \"water beans\" > notes.txt`\n\nHow many lines does `notes.txt` have now?", answer:1, tol:0, unit:"lines", why:"The two `>>` lines each add a line, so the file goes from 5 to 6 to 7. Then the single `>` empties the file and writes one line. That leaves **1 line**, “water beans”, and the other seven are gone.", wrongs:[
+      {v:8, tol:0, why:"You added a line for all three commands. The last one has a single `>`, which overwrites the file."},
+      {v:7, tol:0, why:"There are 7 lines after the two `>>` commands. Then the last line, with `>`, replaces everything."},
+      {v:6, tol:0, why:"Check each arrow. The two `>>` commands bring the file to 7 lines, and the final `>` leaves only 1."}
     ]},
     {id:"t2u6-l3-x9", type:"spot", after:3, q:"Tap each command that **changes** something in the folder (creates a file or folder, or changes a file’s contents).", ask:"changes something", mono:true, parts:[
-      {t:"pwd", flag:false, why:"`pwd` only shows where you are."}, "\n", {t:"mkdir music", flag:true, why:"Creates a new folder."}, "\n", {t:"ls -a", flag:false, why:"Only lists names. Nothing changes."}, "\n", {t:"echo \"Hi\" > hello.txt", flag:true, why:"Creates `hello.txt`, or replaces what it held."}, "\n", {t:"cat hello.txt", flag:false, why:"Only shows the file."}, "\n", {t:"echo \"Bye\" >> hello.txt", flag:true, why:"Adds a line to the file."}, "\n", {t:"echo \"Hi\"", flag:false, why:"Without `>`, the text only appears on the screen."}
+      {t:"pwd", flag:false, why:"`pwd` only shows which folder you’re in."}, "\n", {t:"mkdir music", flag:true, why:"`mkdir` creates a new folder."}, "\n", {t:"ls -a", flag:false, why:"`ls -a` only lists names, so nothing changes."}, "\n", {t:"echo \"Hi\" > hello.txt", flag:true, why:"This command creates `hello.txt`. If the file already exists, its contents are replaced."}, "\n", {t:"cat hello.txt", flag:false, why:"`cat` only shows what’s in the file."}, "\n", {t:"echo \"Bye\" >> hello.txt", flag:true, why:"This command adds a line to the file."}, "\n", {t:"echo \"Hi\"", flag:false, why:"Without `>`, the text only appears on the screen."}
     ]}
    ],
    apply:{intro:"Build your practice folder: you’ll use it in the next three lessons.", tasks:[
@@ -753,27 +753,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l8-x1", type:"match", after:1, q:"Match each command with what it does.", pairs:[
-      ["`cp plan.txt plan-copy.txt`","Makes a second file with the same contents","`cp` keeps the original."],
-      ["`mv plan.txt drafts/`","Puts the file into the drafts folder","With an existing folder as the destination, `mv` moves the file into it."],
-      ["`mv plan.txt final.txt`","Gives the file a new name","Moving to a new name in the same folder is renaming."],
-      ["`cp -r photos photos-backup`","Copies a folder and everything inside it","Folders need `-r`."]
+      ["`cp plan.txt plan-copy.txt`","Makes a second file with the same contents","`cp` makes a copy and keeps the original."],
+      ["`mv plan.txt drafts/`","Puts the file into the drafts folder","When the destination is a folder that exists, `mv` moves the file into it."],
+      ["`mv plan.txt final.txt`","Gives the file a new name","If you move a file to a new name in the same folder, you rename it."],
+      ["`cp -r photos photos-backup`","Copies a folder and everything inside it","To copy a folder, you need `-r`."]
     ]},
-    {id:"t2u6-l8-x2", type:"number", after:3, q:"In an empty folder, Mei runs these lines in bash, in order. How many files are in the folder at the end?\n\n`touch a.txt b.txt`\n`cp a.txt c.txt`\n`cp b.txt d.txt`\n`mv c.txt e.txt`", answer:4, tol:0, unit:"files", why:"Start: a, b (2). Two copies add c and d (4). `mv c.txt e.txt` renames c to e, so the count stays 4: a, b, d, e. So **4 files**.", wrongs:[
-      {v:5, tol:0, why:"That counts `mv` as if it made a new file. Renaming keeps the number of files the same."},
-      {v:3, tol:0, why:"`mv` doesn’t delete anything; it gives c.txt a new name."},
-      {v:2, tol:0, why:"Each `cp` adds a file; the originals stay."}
+    {id:"t2u6-l8-x2", type:"number", after:3, q:"In an empty folder, Mei runs these lines in bash, in order. How many files are in the folder at the end?\n\n`touch a.txt b.txt`\n`cp a.txt c.txt`\n`cp b.txt d.txt`\n`mv c.txt e.txt`", answer:4, tol:0, unit:"files", why:"Mei starts with a and b (2). The two copies add c and d (4). `mv c.txt e.txt` only renames c to e, so there are still 4 files: a, b, d and e. The answer is **4 files**.", wrongs:[
+      {v:5, tol:0, why:"You counted `mv` as if it made a new file. Renaming doesn’t change the number of files."},
+      {v:3, tol:0, why:"`mv` doesn’t delete anything. It only gives c.txt a new name."},
+      {v:2, tol:0, why:"Each `cp` adds a file, and the originals stay."}
     ]},
     {id:"t2u6-l3-x3", type:"mcq", after:3, q:"Hana wants to move `notes.txt` into her `drafts` folder but types `mv notes.txt drfats`. There’s no folder called `drfats`. What happens?", options:[
-      {t:"The file is renamed to `drfats`, with no error", ok:true, why:"Right. When the destination isn’t an existing folder, `mv` treats it as a new name. Writing `drfats/` with a slash would make it fail safely instead, and Tab completion avoids the typo."},
-      {t:"An error: no such folder", why:"That only happens with a slash at the end (`drfats/`). Without it, `mv` renames."},
-      {t:"A new folder `drfats` is created and the file moved into it", why:"`mv` never creates folders. That would need `mkdir` first."},
-      {t:"The file is deleted", why:"Nothing is deleted; the file now has the name `drfats`. `ls` will show it."}
+      {t:"The file is renamed to `drfats`, with no error", ok:true, why:"When the destination isn’t an existing folder, `mv` uses it as a new name. If Hana wrote `drfats/` with a slash, the command would safely fail instead. With Tab completion, she wouldn’t make the typo at all."},
+      {t:"An error: no such folder", why:"You only get that error with a slash at the end (`drfats/`). Without it, `mv` renames the file."},
+      {t:"A new folder `drfats` is created and the file moved into it", why:"`mv` never creates folders. Hana would need to run `mkdir` first."},
+      {t:"The file is deleted", why:"Nothing is deleted. The file is now called `drfats`, and you can see it with `ls`."}
     ]},
     {id:"t2u6-l8-x3", type:"mcq", after:3, q:"On Windows, Amara runs `mv a.txt b.txt` in PowerShell. A file `b.txt` already exists. What happens?", options:[
-      {t:"PowerShell refuses with an error, and both files stay as they were", ok:true, why:"Right. PowerShell’s `mv` (Move-Item) won’t replace an existing file unless you add `-Force`. bash’s `mv` would replace it."},
-      {t:"`b.txt` is replaced by `a.txt`, as in bash", why:"That’s bash’s behavior. PowerShell’s `mv` refuses when the destination file exists."},
-      {t:"PowerShell asks `overwrite?` and waits for y or n", why:"That’s bash with `-i`. PowerShell’s `mv` gives an error instead."},
-      {t:"The two files are joined into one", why:"Neither shell joins files with `mv`."}
+      {t:"PowerShell refuses with an error, and both files stay as they were", ok:true, why:"PowerShell’s `mv` (Move-Item) doesn’t replace an existing file unless you add `-Force`. In bash, `mv` would replace it."},
+      {t:"`b.txt` is replaced by `a.txt`, as in bash", why:"In bash, `b.txt` would be replaced. PowerShell’s `mv` refuses when the destination file already exists."},
+      {t:"PowerShell asks `overwrite?` and waits for y or n", why:"bash asks this when you add `-i`. PowerShell’s `mv` gives an error instead."},
+      {t:"The two files are joined into one", why:"`mv` doesn’t join files in either shell."}
     ]}
    ],
    apply:{intro:"Reorganize your practice folder with copies, moves and a rename, then check the result.", tasks:[
@@ -871,35 +871,35 @@ ICA.addUnit({
    try:[
     {id:"t2u6-l3-x1", type:"match", after:1, q:"Match each job with the command that does it.", pairs:[
       ["Make a new folder called `invoices`","`mkdir invoices`","`mkdir` makes directories."],
-      ["Create an empty file `todo.txt`","`touch todo.txt`","`touch` creates an empty file if none exists (in PowerShell, `New-Item todo.txt -ItemType File`)."],
-      ["Rename `draft.txt` to `final.txt`","`mv draft.txt final.txt`","Renaming is moving to a new name."],
-      ["Copy a whole folder `photos` to `photos-backup`","`cp -r photos photos-backup`","Folders need `-r` to copy everything inside."],
-      ["Remove an empty folder `old`","`rmdir old`","`rmdir` only removes empty folders, which makes it a safe choice."]
+      ["Create an empty file `todo.txt`","`touch todo.txt`","`touch` creates an empty file if there isn’t one with that name yet. In PowerShell, use `New-Item todo.txt -ItemType File`."],
+      ["Rename `draft.txt` to `final.txt`","`mv draft.txt final.txt`","To rename a file, you move it to a new name."],
+      ["Copy a whole folder `photos` to `photos-backup`","`cp -r photos photos-backup`","For a folder, you need `-r` to copy everything inside it."],
+      ["Remove an empty folder `old`","`rmdir old`","`rmdir` is a safe choice, because it only removes folders that are empty."]
     ]},
-    {id:"t2u6-l3-x2", type:"number", after:1, q:"In an empty practice folder, Fatima runs these lines in order. How many files are left?\n\n`touch a.txt b.txt c.txt`\n`cp a.txt d.txt`\n`mv b.txt c.txt`\n`rm a.txt`", answer:2, tol:0, unit:"files", why:"Start: a, b, c (3). `cp` adds d (4). `mv b.txt c.txt` renames b onto c, replacing the old c, so b is gone (3: a, c, d). `rm a.txt` removes a. Left: **c.txt and d.txt, 2 files**.", wrongs:[
-      {v:3, tol:0, why:"That counts `mv` as if it kept both files. Moving b onto c replaces c, so one name disappears."},
-      {v:4, tol:0, why:"That treats `mv` like `cp`. `mv` moves; it doesn’t leave the original behind."},
-      {v:1, tol:0, why:"`cp a.txt d.txt` made d, and `rm` only removed a, so both c and d remain."}
+    {id:"t2u6-l3-x2", type:"number", after:1, q:"In an empty practice folder, Fatima runs these lines in order. How many files are left?\n\n`touch a.txt b.txt c.txt`\n`cp a.txt d.txt`\n`mv b.txt c.txt`\n`rm a.txt`", answer:2, tol:0, unit:"files", why:"She starts with a, b and c (3). `cp` adds d (4). `mv b.txt c.txt` gives b the name c and replaces the old c, so a, c and d are left (3). `rm a.txt` removes a. That leaves **c.txt and d.txt, 2 files**.", wrongs:[
+      {v:3, tol:0, why:"You counted `mv` as if it kept both files. When b is moved onto c, it replaces c, so there’s one file fewer."},
+      {v:4, tol:0, why:"You treated `mv` like `cp`. `mv` moves the file, so the original doesn’t stay behind."},
+      {v:1, tol:0, why:"`cp a.txt d.txt` made d, and `rm` only removed a. Both c and d are still there."}
     ]},
     {id:"t2u6-l3-x6", type:"sort", after:1, q:"Sort these by whether you can get the deleted item back without a backup.", buckets:["Usually recoverable","Treat as gone"], items:[
-      {t:"A file deleted in File Explorer, Finder or the Files app", b:0, why:"It goes to the Recycle Bin or Trash, where you can restore it until the bin is emptied."},
-      {t:"A file removed with `rm` in bash or zsh", b:1, why:"No bin and no undo. Only a backup is a reliable way back."},
-      {t:"A file removed with `Remove-Item` in PowerShell", b:1, why:"PowerShell’s delete also skips the Recycle Bin."},
-      {t:"A folder removed with `rm -r`", b:1, why:"The folder and everything inside it is removed at once."},
-      {t:"A file you overwrote with `cp` or `mv`", b:1, why:"The old contents were replaced. There’s no copy of them unless you had a backup."},
-      {t:"A file moved into a folder with `mv`", b:0, why:"Moving isn’t deleting: it’s in the new folder, and `mv` can move it back."}
+      {t:"A file deleted in File Explorer, Finder or the Files app", b:0, why:"The file goes to the Recycle Bin or Trash. You can restore it from there until the bin is emptied."},
+      {t:"A file removed with `rm` in bash or zsh", b:1, why:"`rm` doesn’t use a bin and has no undo. You can only be sure to get the file back if you have a backup."},
+      {t:"A file removed with `Remove-Item` in PowerShell", b:1, why:"`Remove-Item` skips the Recycle Bin too."},
+      {t:"A folder removed with `rm -r`", b:1, why:"`rm -r` removes the folder and everything inside it at once."},
+      {t:"A file you overwrote with `cp` or `mv`", b:1, why:"The old contents were replaced. If you had no backup, there’s no copy of them."},
+      {t:"A file moved into a folder with `mv`", b:0, why:"The file is still there, just in the new folder. You can move it back with `mv`."}
     ]},
     {id:"t2u6-l3-x5", type:"mcq", after:3, q:"Ana runs `echo rm * .txt` in a folder containing `budget.xlsx`, `notes.txt` and `photo.jpg`. What does it print, and what does that tell her?", options:[
-      {t:"`rm budget.xlsx notes.txt photo.jpg .txt`: every file would go", ok:true, why:"Right. The space makes `*` a separate word, which matches every name in the folder. The dry run caught a disaster before it happened."},
-      {t:"`rm notes.txt`: only the text file would be deleted, as she wanted", why:"That’s what `rm *.txt` (no space) would do. With the space, `*` stands alone and matches everything."},
-      {t:"An error, because echo can’t take wildcards", why:"In bash, the shell expands wildcards before any command runs, `echo` included. That’s exactly why `echo` makes a good preview."},
-      {t:"It deletes the files, then prints their names", why:"`echo` only prints. The `rm` here is just a word being printed, not a command being run."}
+      {t:"`rm budget.xlsx notes.txt photo.jpg .txt`: every file would go", ok:true, why:"The space makes `*` a separate word, and it matches every name in the folder. Because Ana did a dry run, she noticed before any files were deleted."},
+      {t:"`rm notes.txt`: only the text file would be deleted, as she wanted", why:"You’d see this with `rm *.txt`, without the space. With the space, `*` stands alone and matches everything."},
+      {t:"An error, because echo can’t take wildcards", why:"In bash, the shell expands wildcards before it runs any command, and that includes `echo`. So `echo` is a good way to preview a command."},
+      {t:"It deletes the files, then prints their names", why:"`echo` only prints. Here `rm` is just a word that gets printed, so it doesn’t run as a command."}
     ]},
     {id:"t2u6-l3-x4", type:"order", after:3, q:"Yến wants to delete every `.log` file in her practice folder, safely. Put the steps in order.", items:[
-      {t:"`pwd`, to confirm she’s in the practice folder", why:"First make sure of the place: the same command in the wrong folder deletes the wrong files."},
-      {t:"`ls *.log`, to see exactly which files match", why:"The shell expands the pattern the same way for `ls` as for `rm`, so this is a preview."},
-      {t:"`rm -i *.log`, answering `y` for each file", why:"`-i` asks about each file, a last chance to keep one."},
-      {t:"`ls`, to check what’s left", why:"Confirm the result: the .log files are gone and nothing else is."}
+      {t:"`pwd`, to confirm she’s in the practice folder", why:"First, Yến checks that she’s in the right folder. The same command in the wrong folder would delete the wrong files."},
+      {t:"`ls *.log`, to see exactly which files match", why:"The shell expands the pattern in the same way for `ls` and `rm`, so `ls` works as a preview."},
+      {t:"`rm -i *.log`, answering `y` for each file", why:"`-i` asks about each file, so she has one last chance to keep it."},
+      {t:"`ls`, to check what’s left", why:"At the end, she checks that the .log files are gone and that everything else is still there."}
     ]},
     {id:"t2u6-l3-x7", type:"explain", after:3, q:"Explain why it’s wise to run `ls *.txt` before `rm *.txt`, and why deleting in the shell needs more care than deleting in a file manager.", hint:"When does the shell turn `*.txt` into a list of names? Where do files deleted with `rm` go?", model:"`rm` deletes at once: there is no bin, no undo, and by default it doesn’t ask “are you sure?”. With a wildcard, the shell expands the pattern into a list of names before the command runs, so `rm` just receives those names. Running `ls` with the same pattern first shows exactly which files `rm` will get. That catches mistakes such as being in the wrong folder, or an extra space in `rm * .txt`, where `*` matches every file. A safe routine is `pwd`, `ls` with the pattern, `rm -i` with the pattern, then `ls` again.", points:["Says `rm` has no bin or undo and doesn’t ask by default", "Says the shell expands the wildcard before the command runs", "Says `ls` with the same pattern previews what will be deleted", "Mentions checking the folder with `pwd` or using `rm -i`"]}
    ],
@@ -1004,27 +1004,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l4-x9", type:"mcq", after:1, q:"Kenji’s log file has 500 lines, and the newest entries are at the bottom. He wants to see the 20 newest. Which command does it?", options:[
-      {t:"`tail -n 20 log.txt`", ok:true, why:"Right. `tail` shows the end of a file, and `-n 20` asks for 20 lines."},
-      {t:"`head -n 20 log.txt`", why:"`head` shows the start of the file: the 20 oldest entries here."},
-      {t:"`cat -n 20 log.txt`", why:"`cat` prints the whole file. (Its `-n` numbers the lines; it doesn’t limit them.)"},
-      {t:"`wc -l log.txt`", why:"`wc -l` counts the lines. It doesn’t show any of them."}
+      {t:"`tail -n 20 log.txt`", ok:true, why:"`tail` shows the end of a file, and `-n 20` asks for 20 lines."},
+      {t:"`head -n 20 log.txt`", why:"`head` shows the start of the file, so Kenji would get the 20 oldest entries."},
+      {t:"`cat -n 20 log.txt`", why:"`cat` prints the whole file. (Its `-n` adds line numbers, but it doesn’t limit how many lines you see.)"},
+      {t:"`wc -l log.txt`", why:"`wc -l` only counts the lines. It doesn’t show them."}
     ]},
     {id:"t2u6-l4-x1", type:"match", after:4, q:"Match each goal with the command for `harvest.txt`.", pairs:[
-      ["See the last 5 lines","`tail -n 5 harvest.txt`","`tail` shows the end of a file; `-n` says how many lines."],
+      ["See the last 5 lines","`tail -n 5 harvest.txt`","`tail` shows the end of a file, and `-n` says how many lines you want."],
       ["Count how many lines it has","`wc -l harvest.txt`","`wc -l` counts lines."],
-      ["Read it page by page","`less harvest.txt`","Space for the next page, Q to quit."],
-      ["See every line mentioning beans","`grep beans harvest.txt`","grep prints the matching lines."],
+      ["Read it page by page","`less harvest.txt`","Press Space for the next page and Q to quit."],
+      ["See every line mentioning beans","`grep beans harvest.txt`","`grep` prints every line that matches."],
       ["See the first 3 lines","`head -n 3 harvest.txt`","`head` shows the start of a file."]
     ]},
     {id:"t2u6-l4-x2", type:"mcq", after:4, q:"Amara runs `grep tomatoes harvest.txt` and gets 2 lines, but she knows 3 people picked tomatoes. What’s the most likely reason?", options:[
-      {t:"One line has “Tomatoes”, with a capital T", ok:true, why:"Right. Hana wrote “Tomatoes”, and grep is case-sensitive. `grep -i` ignores case and finds all 3."},
-      {t:"grep only shows the first two matches it finds", why:"grep shows every matching line, however many."},
-      {t:"The file is too big for grep", why:"grep handles files of millions of lines. Seven lines are nothing."},
-      {t:"She needs `-n` to see all the lines", why:"`-n` adds line numbers; it doesn’t find more lines."}
+      {t:"One line has “Tomatoes”, with a capital T", ok:true, why:"Hana wrote “Tomatoes”, and grep is case-sensitive. With `grep -i`, capitals don’t matter, and Amara gets all 3 lines."},
+      {t:"grep only shows the first two matches it finds", why:"grep shows every line that matches, however many there are."},
+      {t:"The file is too big for grep", why:"grep can handle files with millions of lines, and this one has only seven."},
+      {t:"She needs `-n` to see all the lines", why:"`-n` adds line numbers. It doesn’t find any more lines."}
     ]},
-    {id:"t2u6-l4-x8", type:"number", after:4, q:"A file `visits.txt` has these four lines:\n\n`Mon Ana library`\n`Tue Ben park`\n`Wed ana pool`\n`Thu Cai library`\n\nWhat number does `grep -ic ana visits.txt` print?", answer:2, tol:0, unit:"", why:"`-i` ignores case and `-c` counts matching lines. “Ana” (Mon) and “ana” (Wed) match. So the answer is **2**.", wrongs:[
-      {v:1, tol:0, why:"That’s the count without `-i`. With `-i`, the small-letter “ana” on Wednesday matches too."},
-      {v:4, tol:0, why:"`-c` counts only the lines that match, not every line in the file."}
+    {id:"t2u6-l4-x8", type:"number", after:4, q:"A file `visits.txt` has these four lines:\n\n`Mon Ana library`\n`Tue Ben park`\n`Wed ana pool`\n`Thu Cai library`\n\nWhat number does `grep -ic ana visits.txt` print?", answer:2, tol:0, unit:"", why:"`-i` ignores case and `-c` counts the lines that match. “Ana” (Mon) and “ana” (Wed) both match, so the answer is **2**.", wrongs:[
+      {v:1, tol:0, why:"You’d get 1 without `-i`. With `-i`, the “ana” in small letters on Wednesday matches too."},
+      {v:4, tol:0, why:"`-c` only counts the lines that match. It doesn’t count every line in the file."}
     ]}
    ],
    apply:{intro:"Ask real questions about the harvest log, and answer them with the shell.", tasks:[
@@ -1112,24 +1112,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l4-x3", type:"order", after:0, q:"Put the steps of `grep -i beans harvest.txt | wc -l` in the order they happen.", items:[
-      {t:"The shell reads the line and sets up a pipe between `grep` and `wc`", why:"The shell organizes everything before the programs do their work."},
-      {t:"grep reads `harvest.txt`", why:"The file is grep’s argument, so grep opens it."},
-      {t:"grep sends each matching line into the pipe instead of to the screen", why:"Its output goes to `wc`, not to you."},
-      {t:"wc counts the lines arriving through the pipe", why:"wc reads its input from the pipe because no file was named."},
-      {t:"The count appears on the screen", why:"wc is the last command, so its output comes to the terminal."}
+      {t:"The shell reads the line and sets up a pipe between `grep` and `wc`", why:"The shell gets everything ready before the programs start."},
+      {t:"grep reads `harvest.txt`", why:"The file is grep’s argument, so grep opens and reads it."},
+      {t:"grep sends each matching line into the pipe instead of to the screen", why:"grep’s output goes to `wc`, so you don’t see it on the screen."},
+      {t:"wc counts the lines arriving through the pipe", why:"No file was named for wc, so it reads its input from the pipe."},
+      {t:"The count appears on the screen", why:"wc is the last command, so its output appears in the terminal."}
     ]},
     {id:"t2u6-l4-x6", type:"mcq", after:0, q:"Tomás wants to know how many lines of `orders.txt` mention “refund”, in any capitalization. Which command answers it in one go?", options:[
-      {t:"`grep -i refund orders.txt | wc -l`", ok:true, why:"Right. grep finds the lines, ignoring case, and the pipe hands them to `wc -l` to count. (`grep -ic refund orders.txt` gives the same number.)"},
-      {t:"`grep refund orders.txt > wc -l`", why:"`>` sends output to a **file**: this creates a file named `wc` and passes `-l` to grep. Use `|` to feed another command."},
-      {t:"`wc -l orders.txt | grep -i refund`", why:"The order is backwards: this counts all lines first, then searches the count (just a number and a file name) for “refund”."},
-      {t:"`grep refund orders.txt | wc -l`", why:"Close, but without `-i` it misses “Refund” and “REFUND”."}
+      {t:"`grep -i refund orders.txt | wc -l`", ok:true, why:"grep finds the lines and ignores case, and the pipe passes them to `wc -l`, which counts them. (`grep -ic refund orders.txt` gives the same number.)"},
+      {t:"`grep refund orders.txt > wc -l`", why:"`>` sends output to a **file**, so this creates a file named `wc` and passes `-l` to grep. To send output to another command, use `|`."},
+      {t:"`wc -l orders.txt | grep -i refund`", why:"The order is backwards. This counts all the lines first and then searches the count (just a number and a file name) for “refund”."},
+      {t:"`grep refund orders.txt | wc -l`", why:"This is close, but without `-i` it misses “Refund” and “REFUND”."}
     ]},
     {id:"t2u6-l10-x1", type:"number", after:1, q:"`scores.txt` holds four lines: `12`, `9`, `100` and `30`. What is the first line printed by `sort scores.txt` (with **no** `-n`)?", answer:100, tol:0, unit:"", why:"Without `-n`, `sort` compares text character by character. `1` comes before `3` and `9`, and `100` comes before `12` because `0` comes before `2`. So the first line is **100**. With `-n`, it would be 9.", wrongs:[
-      {v:9, tol:0, why:"That’s the answer with `-n`, which sorts by size. Without it, sort compares the characters, and `9` comes last."},
-      {v:12, tol:0, why:"Both 12 and 100 start with 1, so look at the second character: `0` comes before `2`, so 100 is first."}
+      {v:9, tol:0, why:"You’d get 9 with `-n`, which sorts by size. Without it, sort compares the characters, and `9` comes last."},
+      {v:12, tol:0, why:"Both 12 and 100 start with 1, so look at the second character. `0` comes before `2`, so 100 is first."}
     ]},
     {id:"t2u6-l4-x5", type:"spot", after:3, q:"Tap each command that will leave a file **empty or with its old contents lost**.", ask:"loses data", mono:true, parts:[
-      {t:"sort names.txt > names.txt", flag:true, why:"The shell empties `names.txt` before `sort` reads it. The result is an empty file."}, "\n", {t:"sort names.txt > sorted.txt", flag:false, why:"Safe: the output goes to a new file, and the original is untouched."}, "\n", {t:"echo \"Mei\" >> names.txt", flag:false, why:"Two arrows append: the old contents stay."}, "\n", {t:"echo \"Mei\" > names.txt", flag:true, why:"One arrow replaces the whole file with one line."}, "\n", {t:"grep -i mei names.txt | wc -l", flag:false, why:"This only reads and counts. Nothing is written."}, "\n", {t:"head -n 3 names.txt > top3.txt", flag:false, why:"Safe: it reads `names.txt` and writes a different file."}
+      {t:"sort names.txt > names.txt", flag:true, why:"The shell empties `names.txt` before `sort` can read it, so you end up with an empty file."}, "\n", {t:"sort names.txt > sorted.txt", flag:false, why:"This is safe, because the output goes to a new file. The original doesn’t change."}, "\n", {t:"echo \"Mei\" >> names.txt", flag:false, why:"Two arrows add the text to the end, so the old contents stay."}, "\n", {t:"echo \"Mei\" > names.txt", flag:true, why:"One arrow replaces the whole file with this one line."}, "\n", {t:"grep -i mei names.txt | wc -l", flag:false, why:"This command only reads the file and counts lines. It doesn’t write anything."}, "\n", {t:"head -n 3 names.txt > top3.txt", flag:false, why:"This is safe, because it reads `names.txt` and writes to a different file."}
     ]},
     {id:"t2u6-l4-x7", type:"explain", after:3, q:"Explain, step by step, what `grep -i tomatoes harvest.txt | wc -l` does, and why pipes like this are useful.", hint:"Read it left to right like a sentence. Where does grep’s output go?", model:"`grep` prints every line of `harvest.txt` that contains “tomatoes”. `-i` makes it ignore case, so a line with “Tomatoes” matches too. The pipe `|` sends grep’s output straight into the next command as its input, instead of to the screen. `wc -l` then counts those lines. So the answer is how many harvest lines mention tomatoes. Pipes let small single-purpose programs (filters such as grep, sort and wc) be combined into new tools. You can build a pipeline one step at a time, checking each part.", points:["Says grep finds lines containing the pattern", "Says `-i` ignores case", "Says the pipe passes one command’s output to the next as input", "Says `wc -l` counts the lines, giving the answer", "Says pipes let small single-purpose tools be combined"]}
    ],
@@ -1233,26 +1233,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l5-x1", type:"mcq", after:0, q:"A simplified usage line for `cp` reads `cp [OPTION]... SOURCE DEST`. What does it tell you?", options:[
-      {t:"Options are optional, but SOURCE and DEST aren’t", ok:true, why:"Right. Square brackets mean optional, three dots mean “more than one allowed”, and capitalized words without brackets are things you must fill in, in that order."},
-      {t:"You must give exactly one option", why:"The square brackets mean options are optional, and the dots allow several."},
-      {t:"The destination comes first, then the source", why:"The usage line shows the order: SOURCE, then DEST. From, then to."},
-      {t:"Words in capitals must be typed in capitals", why:"Capitals mark placeholders: replace SOURCE with your file’s name."}
+      {t:"Options are optional, but SOURCE and DEST aren’t", ok:true, why:"Square brackets mean optional, and three dots mean “more than one allowed”. Words in capitals without brackets are things you must fill in, in that order."},
+      {t:"You must give exactly one option", why:"The square brackets mean that options are optional, and the dots mean that you can use several."},
+      {t:"The destination comes first, then the source", why:"The usage line shows the order. SOURCE comes first and DEST comes second, so you write where the file is and then where it goes."},
+      {t:"Words in capitals must be typed in capitals", why:"Capitals mark placeholders. You replace SOURCE with the name of your file."}
     ]},
     {id:"t2u6-l5-x9", type:"mcq", after:1, q:"On her Mac, Hana types `ls --help` and gets an error instead of a list of flags. What’s the best next step?", options:[
-      {t:"Type `man ls`", ok:true, why:"Right. Many Mac commands come from the BSD family and don’t understand `--help`. The manual page describes the Mac’s own version."},
-      {t:"Reinstall macOS", why:"Nothing is broken. The Mac’s `ls` simply doesn’t use `--help`."},
-      {t:"Type `sudo ls --help`", why:"`sudo` gives a command more power; it doesn’t make it understand a flag it doesn’t know."},
+      {t:"Type `man ls`", ok:true, why:"Many Mac commands come from the BSD family and don’t understand `--help`. The manual page describes the Mac’s own version."},
+      {t:"Reinstall macOS", why:"Hana’s Mac isn’t broken. Its `ls` just doesn’t have a `--help` flag."},
+      {t:"Type `sudo ls --help`", why:"`sudo` gives a command more power. It doesn’t teach the command a flag that it doesn’t know."},
       {t:"Give up: Macs have no help for commands", why:"`man` works on every Mac."}
     ]},
     {id:"t2u6-l5-x8", type:"spot", after:3, q:"In this error message, tap the part that says **what went wrong**.", ask:"what went wrong", mono:true, parts:[
-      {t:"touch:", flag:false, why:"That’s the program speaking: `touch`."}, " ", {t:"cannot touch", flag:false, why:"This says what `touch` failed to do, not why it failed."}, " ", {t:"'report/notes.txt':", flag:false, why:"That’s the item it was working on."}, " ", {t:"No such file or directory", flag:true, why:"Right: this is the reason. There is no folder called `report` here, so `touch` can’t make a file inside it. Check with `ls`, or make the folder first with `mkdir report`."}
+      {t:"touch:", flag:false, why:"`touch` is the name of the program that’s giving you the message."}, " ", {t:"cannot touch", flag:false, why:"This part says what `touch` couldn’t do. It doesn’t say why."}, " ", {t:"'report/notes.txt':", flag:false, why:"This is the file that `touch` was working on."}, " ", {t:"No such file or directory", flag:true, why:"This part gives the reason. There’s no folder called `report` here, so `touch` can’t make a file inside it. Check with `ls`, or make the folder first with `mkdir report`."}
     ]},
     {id:"t2u6-l5-x2", type:"match", after:3, q:"Match each error message with the most likely cause.", pairs:[
-      ["`bash: gerp: command not found`","A typo in the program’s name","There’s no program called gerp; the user meant grep."],
-      ["`cat: Notes.txt: No such file or directory`","The file is really called `notes.txt`, with a small n","Names are case-sensitive on Linux; check with `ls` or Tab."],
-      ["`touch: cannot touch '/etc/test': Permission denied`","Trying to create a file in a system folder as an ordinary user","`/etc` belongs to the system; the protection is working."],
-      ["`rmdir: failed to remove 'photos': Directory not empty`","The folder still has files in it","`rmdir` only removes empty folders: a safety refusal."],
-      ["`cd: notes.txt: Not a directory`","Trying to `cd` into a file","You can only change into folders."]
+      ["`bash: gerp: command not found`","A typo in the program’s name","There’s no program called gerp. The person meant to type grep."],
+      ["`cat: Notes.txt: No such file or directory`","The file is really called `notes.txt`, with a small n","Capital letters matter in file names on Linux. Check the name with `ls` or use Tab."],
+      ["`touch: cannot touch '/etc/test': Permission denied`","Trying to create a file in a system folder as an ordinary user","`/etc` belongs to the system, and ordinary users aren’t allowed to change it."],
+      ["`rmdir: failed to remove 'photos': Directory not empty`","The folder still has files in it","`rmdir` only removes empty folders. It refuses here so that you don’t lose the files inside."],
+      ["`cd: notes.txt: Not a directory`","Trying to `cd` into a file","You can only use `cd` to go into folders."]
     ]}
    ],
    apply:{intro:"Practice finding help and reading errors on your own device.", tasks:[
@@ -1383,32 +1383,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u6-l5-x3", type:"mcq", after:0, q:"Sione runs `mkdir /opt/garden` and gets `Permission denied`. A friend says “just use `sudo mkdir /opt/garden`”. What’s the best response?", options:[
-      {t:"First ask whether it really needs a system folder", ok:true, why:"Right. `/opt` is a system folder, and the error is a protection. If the folder doesn’t need to be there, `mkdir ~/garden` in the home folder needs no special power. Use `sudo` only when you know the system location is really needed."},
-      {t:"Always add sudo when you see Permission denied", why:"That turns off a protection without knowing why it was there, and files made with `sudo` then belong to root."},
-      {t:"Run the same command again and again until it works", why:"The answer won’t change: the account still lacks permission."},
-      {t:"Restart the computer to reset permissions", why:"Permissions are settings on files and folders, not a temporary glitch."}
+      {t:"First ask whether it really needs a system folder", ok:true, why:"`/opt` is a system folder, and the error is there to protect it. If the folder can be somewhere else, `mkdir ~/garden` in Sione’s home folder needs no special power. Use `sudo` only when you know you really need the system location."},
+      {t:"Always add sudo when you see Permission denied", why:"With `sudo`, you’d turn off a protection without knowing why it was there. The files you make with it also belong to root."},
+      {t:"Run the same command again and again until it works", why:"However often Sione runs it, the account still doesn’t have permission."},
+      {t:"Restart the computer to reset permissions", why:"Permissions are settings on files and folders. They stay the same after a restart."}
     ]},
     {id:"t2u6-l5-x7", type:"explain", after:0, q:"A command fails with “Permission denied”, and a forum reply says “just put sudo in front”. Explain why you should stop and think first.", hint:"What is “Permission denied” protecting? What power does sudo give a command?", model:"“Permission denied” appears when you try to change something that belongs to the system or another account. It is the safety net working, so it is information, not an obstacle. First ask why you were stopped. `sudo` runs the command as root, which can change anything. A typo could damage the system as well as your own files. Anything harmful in the command, or in a script it downloads, runs with full power. Files created with sudo also belong to root and cause problems later. Use it only when you know exactly what the command does and why it needs that power.", points:["Says “Permission denied” protects system or other users’ files", "Says sudo runs the command with full (root) power", "Gives a risk: typos, harmful code, or root-owned files", "Says to use it only when you understand the command and why it needs it"]},
     {id:"t2u6-l5-x4", type:"sort", after:1, q:"Sort these copied commands: fine to run in a practice folder after reading, or stop and investigate first?", buckets:["Fine after reading","Stop and investigate"], items:[
-      {t:"`ls -la`", b:0, why:"Only lists files. It changes nothing."},
-      {t:"`curl -fsSL https://example.com/setup.sh | sudo bash`", b:1, why:"Downloads a script and runs it at once as root, unseen. Download it, read it, and check it’s from the official source first."},
-      {t:"`grep -in error log.txt | wc -l`", b:0, why:"Reads and counts. Nothing is written."},
-      {t:"`sudo rm -rf /var/lib/something`", b:1, why:"Deletes a system folder with full power and no questions."},
-      {t:"`mkdir -p notes/2026`", b:0, why:"Creates folders, and refuses to replace anything."},
-      {t:"`powershell -enc SQBFAFgA…`", b:1, why:"`-enc` runs an encoded command, so you can’t see what it does. A common way to hide harmful code."}
+      {t:"`ls -la`", b:0, why:"`ls -la` only lists files. It doesn’t change anything."},
+      {t:"`curl -fsSL https://example.com/setup.sh | sudo bash`", b:1, why:"This downloads a script and runs it right away as root, before you’ve seen it. First download it, read it, and check that it’s from the official source."},
+      {t:"`grep -in error log.txt | wc -l`", b:0, why:"This command reads the file and counts lines. It doesn’t write anything."},
+      {t:"`sudo rm -rf /var/lib/something`", b:1, why:"This deletes a system folder with full power and without asking any questions."},
+      {t:"`mkdir -p notes/2026`", b:0, why:"This creates folders, and it won’t replace anything that’s already there."},
+      {t:"`powershell -enc SQBFAFgA…`", b:1, why:"`-enc` runs an encoded command, so you can’t see what it does. This is a common way to hide harmful code."}
     ]},
     {id:"t2u6-l5-x5", type:"mcq", after:3, q:"An AI assistant gives Lucía this for her Windows laptop: `ls -la ~/Documents | grep -i invoice`. She’s using PowerShell. What should she expect?", options:[
-      {t:"It probably won’t work as written: PowerShell’s `ls` uses different flags and Windows has no `grep`. She should ask for a PowerShell version and check it", ok:true, why:"Right. AI tools sometimes mix up shells. In PowerShell this would be something like `Get-ChildItem ~/Documents -Force | Where-Object Name -like \"*invoice*\"`. Checking which shell a command is written for is part of reading before running."},
-      {t:"It will work, because PowerShell understands all bash commands", why:"Only some names are shared, and the flags behind them differ. `grep` isn’t built into Windows."},
-      {t:"It will delete her invoices", why:"Nothing here deletes anything; it lists and filters. The problem is that it’s for a different shell."},
-      {t:"AI suggestions are always correct, so the laptop must be faulty", why:"AI tools can be confidently wrong, especially about which system a command is for. Always check."}
+      {t:"It probably won’t work as written: PowerShell’s `ls` uses different flags and Windows has no `grep`. She should ask for a PowerShell version and check it", ok:true, why:"AI tools sometimes mix up shells. In PowerShell this would be something like `Get-ChildItem ~/Documents -Force | Where-Object Name -like \"*invoice*\"`. Before you run a command, check which shell it was written for."},
+      {t:"It will work, because PowerShell understands all bash commands", why:"PowerShell shares only some names with bash, and the flags are different. `grep` isn’t built into Windows either."},
+      {t:"It will delete her invoices", why:"This command only lists and filters, so it can’t delete anything. The problem is that it was written for a different shell."},
+      {t:"AI suggestions are always correct, so the laptop must be faulty", why:"AI tools can sound sure and still be wrong, especially about which system a command is for. Always check."}
     ]},
     {id:"t2u6-l5-x6", type:"match", after:3, q:"Match each bash command with its PowerShell equivalent.", pairs:[
-      ["`touch notes.txt`","`New-Item notes.txt -ItemType File`","PowerShell has no `touch`; `New-Item` creates the file."],
-      ["`grep -i seeds list.txt`","`Select-String seeds list.txt`","Select-String ignores case by default, so it matches `grep -i`."],
-      ["`head -n 5 list.txt`","`Get-Content list.txt -Head 5`","`-Head` (also called `-TotalCount`) limits the lines."],
-      ["`rm -i old.txt`","`Remove-Item old.txt -Confirm`","Both ask before deleting."],
-      ["`man ls`","`Get-Help Get-ChildItem`","PowerShell’s help is per command; `ls` is a short name for Get-ChildItem."]
+      ["`touch notes.txt`","`New-Item notes.txt -ItemType File`","PowerShell has no `touch`, so you use `New-Item` to create the file."],
+      ["`grep -i seeds list.txt`","`Select-String seeds list.txt`","Select-String ignores case by default, so it finds the same lines as `grep -i`."],
+      ["`head -n 5 list.txt`","`Get-Content list.txt -Head 5`","`-Head` (also called `-TotalCount`) sets how many lines you see."],
+      ["`rm -i old.txt`","`Remove-Item old.txt -Confirm`","Both commands ask you before they delete the file."],
+      ["`man ls`","`Get-Help Get-ChildItem`","In PowerShell, you ask for help on one command at a time. `ls` is a short name for Get-ChildItem."]
     ]}
    ],
    apply:{intro:"Judge some commands you might meet online, and check one AI explanation against the real help.", tasks:[
@@ -1427,18 +1427,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u6-q02","t2u6-q06","t2u6-q13","t2u6-q12","t2u6-q31","t2u6-q26","t2u6-q24","t2u6-q32","t2u6-q30","t2u6-q39","t2u6-q42","t2u6-q44"],
   cpBank:[
-    {id:"t2u6-cp01", lesson:"t2u6-l1", level:1, q:"On Windows 11, Ana opens the Terminal app, and a PowerShell prompt appears inside it. Which of the two is the shell?", options:[{t:"Windows Terminal, because it’s the app she opened", why:"The terminal is the window. Different shells, such as PowerShell or bash, can run inside it."}, {t:"PowerShell, the program that reads and runs each line", ok:true, why:"The shell interprets what you type. The terminal is the window app that shows the text and passes your typing on."}, {t:"Both, because the two words mean the same thing", why:"People use the words loosely, but they’re different: the terminal is the window, the shell is the program inside it."}, {t:"Neither: the shell is the line where she types", why:"That line is the command line. The shell is the program that reads it and runs commands."}]},
-    {id:"t2u6-cp02", lesson:"t2u6-l6", level:2, q:"Kemi types `ls-l` and sees `command not found`. What’s wrong?", options:[{t:"The shell looks for a program named `ls-l`", ok:true, why:"Spaces separate a command from its flags. `command not found` means there is no program with that exact name."}, {t:"`ls` isn’t installed on her computer", why:"`ls` is a basic command that’s always there. The missing space created a different name."}, {t:"She needs `sudo` before she can list files", why:"Listing her own files needs no extra power. The message is about the name, not permission."}, {t:"`-l` isn’t a real flag for the `ls` command", why:"`-l` is a real flag. Without the space, the shell never even reaches `ls`."}]},
-    {id:"t2u6-cp03", lesson:"t2u6-l7", level:1, q:"Juma has wandered deep into his folders. Which command takes him straight back to his home folder?", options:[{t:"`cd /`", why:"`/` is the top of the whole file system, not your home folder."}, {t:"`cd ..`", why:"`..` goes up only one folder. From deep inside, that isn’t home yet."}, {t:"`pwd`", why:"`pwd` tells you where you are. It doesn’t move you anywhere."}, {t:"`cd ~`", ok:true, why:"`~` means your home folder, so `cd ~` takes you home from anywhere. In bash and zsh, `cd` on its own does too."}]},
-    {id:"t2u6-cp04", lesson:"t2u6-l7", level:2, q:"Sam is in `/home/sam/Documents/cv`. He runs `cd ../../Pictures`, then `cd ../Music`. What does `pwd` print now?", options:[{t:"`/home/sam/Pictures/Music`", why:"The second `..` first climbs out of `Pictures`, so `Music` is looked for beside it, not inside it."}, {t:"`/home/Music`", why:"That climbs one level too many. From `/home/sam/Pictures`, one `..` reaches `/home/sam`."}, {t:"`/home/sam/Music`", ok:true, why:"`../..` from `cv` reaches `/home/sam`, then he goes into `Pictures`. From there, `..` goes back to `/home/sam` and then into `Music`."}, {t:"`/home/sam/Documents/Music`", why:"The first command already left `Documents`: two `..` from `cv` reach `/home/sam`."}]},
-    {id:"t2u6-cp05", lesson:"t2u6-l9", level:3, q:"A folder contains `notes.txt`, `plan.txt` and a hidden file called `.settings`. In bash, what does `echo rm *` print?", options:[{t:"`rm notes.txt plan.txt .settings`", why:"Hidden names are skipped by `*` unless the pattern itself starts with a dot."}, {t:"`rm notes.txt plan.txt`", ok:true, why:"The shell expands `*` into names before the command runs, and in bash and zsh wildcards skip names that start with a dot."}, {t:"`rm *`", why:"The shell replaces the pattern with the matching names before `echo` runs, so you see the list."}, {t:"Nothing, and the three files are deleted", why:"`echo` only prints the line it receives. Nothing is deleted, which is why this is a safe dry run."}]},
-    {id:"t2u6-cp06", lesson:"t2u6-l9", level:2, q:"A folder holds `1.csv`, `2.csv`, `10.csv` and `notes.csv`. Which files does `ls ?.csv` list?", options:[{t:"All four files", why:"That would be `*.csv`. `?` matches exactly one character."}, {t:"`1.csv`, `2.csv` and `10.csv`", why:"`10` is two characters, so a single `?` can’t match it."}, {t:"Only a file literally named `?.csv`", why:"In the shell, `?` is a wildcard. It is expanded into matching names before `ls` runs."}, {t:"`1.csv` and `2.csv`", ok:true, why:"`?` matches exactly one character, so only names with a single character before `.csv` match."}]},
-    {id:"t2u6-cp07", lesson:"t2u6-l8", level:2, q:"Lior runs `mv budget.csv receipts` to put the file in a folder. No error appears. Now `ls -l` shows `receipts` as a file, with no `d`, and no `budget.csv`. What happened?", options:[{t:"There was no `receipts` folder here, so `mv` renamed the file", ok:true, why:"If the destination isn’t an existing folder, `mv` treats it as a new name. His data is safe in `receipts`; `mv receipts budget.csv` puts the name back."}, {t:"`mv` deleted his file and made an empty file called `receipts`", why:"`mv` never empties a file. The same contents are still there, now under the name `receipts`."}, {t:"The file moved into the folder, and `ls -l` hides what’s inside", why:"A folder would show a `d` at the start of its `ls -l` line. Here `receipts` is a plain file: his renamed CSV."}, {t:"`mv` copied the file, and the original is now a hidden file", why:"Hidden names start with a dot, and `mv` never hides files. `mv` moves or renames; it doesn’t copy."}]},
-    {id:"t2u6-cp08", lesson:"t2u6-l9", level:3, q:"Rosa runs `rmdir old-photos` and gets `rmdir: failed to remove 'old-photos': Directory not empty`. What’s the best next step?", options:[{t:"Run `sudo rmdir old-photos` so it has the power to remove it", why:"This isn’t a permission problem. `rmdir` removes only empty folders, with or without `sudo`."}, {t:"Run `rm -rf old-photos` straight away to finish the job", why:"That deletes everything inside with no questions and no bin. Look first."}, {t:"Nothing was deleted; she should look inside with `ls` first", ok:true, why:"`Directory not empty` is a safety refusal. Check what’s there before using `rm -r`, which deletes everything inside with no bin."}, {t:"Restore the photos from the Trash", why:"Nothing was deleted, so there is nothing to restore. And `rm` doesn’t use a Trash anyway."}]},
-    {id:"t2u6-cp09", lesson:"t2u6-l4", level:1, q:"`tasks.txt` has one task per line, and finished tasks contain the word `done`. Which command shows only the unfinished tasks?", options:[{t:"`grep done tasks.txt`", why:"That prints the finished tasks: the opposite of what’s wanted."}, {t:"`grep -v done tasks.txt`", ok:true, why:"`-v` inverts the search: it prints the lines that don’t match."}, {t:"`grep -c done tasks.txt`", why:"`-c` counts the matching lines. It doesn’t show any tasks."}, {t:"`grep -i done tasks.txt`", why:"`-i` ignores capitals, but it still shows lines that contain `done`."}]},
-    {id:"t2u6-cp10", lesson:"t2u6-l10", level:3, q:"`scores.txt` has four lines: `Ana 12`, `Ben 9`, `Cai 30` and `Dev 100`. What does `sort -k2 -n scores.txt | head -n 1` print?", options:[{t:"`Dev 100`", why:"That would come first if the numbers were sorted as text (“100” before “12”) or largest first with `-r`. `-n` sorts numbers, smallest first."}, {t:"`Ana 12`", why:"That’s the file’s first line before sorting. The pipe passes the sorted lines to `head`."}, {t:"All four lines, sorted", why:"`head -n 1` keeps only the first line of what it receives."}, {t:"`Ben 9`", ok:true, why:"`-k2 -n` sorts by the second word, as numbers, smallest first. `head -n 1` keeps the first line of that sorted output."}]},
-    {id:"t2u6-cp11", lesson:"t2u6-l5", level:2, q:"On Linux, Lee types `cp notes.txt` and sees `cp: missing destination file operand after 'notes.txt'`. What does it mean?", options:[{t:"`notes.txt` doesn’t exist", why:"That would say `No such file or directory`. Here an argument is missing."}, {t:"He isn’t allowed to copy that file", why:"That would say `Permission denied`. The message is about a missing operand."}, {t:"He gave a source but no destination", ok:true, why:"`missing operand` means an argument is missing. `cp` needs a source and a destination, as in `cp notes.txt notes-copy.txt`."}, {t:"He used a flag that `cp` doesn’t know", why:"An unknown flag gives `invalid option`. He didn’t use any flag."}]},
-    {id:"t2u6-cp12", lesson:"t2u6-l11", level:3, q:"A forum answer says: “Fix your Wi-Fi by running `echo` followed by a long scrambled string, then `| base64 -d | bash`.” What should Ines notice first?", options:[{t:"The scrambled text hides what `| bash` will run at once", ok:true, why:"Scrambled text and `base64 -d` are red flags: she can’t read the command before it runs. Stop and investigate first."}, {t:"Nothing: answers on big forums are checked by experts first", why:"Forum answers can be old, wrong or even harmful. Read every command before you run it."}, {t:"It’s safe, because `echo` only prints text and runs nothing", why:"`echo` prints, but the pipes pass that text on to be decoded and then run by `bash`."}, {t:"It will only work in PowerShell", why:"These are bash commands. The real issue is that she can’t see what will run."}]}
+    {id:"t2u6-cp01", lesson:"t2u6-l1", level:1, q:"On Windows 11, Ana opens the Terminal app, and a PowerShell prompt appears inside it. Which of the two is the shell?", options:[{t:"Windows Terminal, because it’s the app she opened", why:"The terminal is only the window. Different shells, such as PowerShell or bash, can run inside it."}, {t:"PowerShell, the program that reads and runs each line", ok:true, why:"The shell reads what you type and runs it. The terminal is the window app that shows the text and passes your typing on."}, {t:"Both, because the two words mean the same thing", why:"People often mix up the two words, but they mean different things. The terminal is the window, and the shell is the program that runs inside it."}, {t:"Neither: the shell is the line where she types", why:"The line where she types is the command line. The shell is the program that reads it and runs the commands."}]},
+    {id:"t2u6-cp02", lesson:"t2u6-l6", level:2, q:"Kemi types `ls-l` and sees `command not found`. What’s wrong?", options:[{t:"The shell looks for a program named `ls-l`", ok:true, why:"You need a space between a command and its flags. `command not found` means that there’s no program with that name."}, {t:"`ls` isn’t installed on her computer", why:"`ls` is a basic command that’s always there. Without the space, Kemi typed a different name."}, {t:"She needs `sudo` before she can list files", why:"Kemi doesn’t need extra power to list her own files. The message is about the name of the command, not about permission."}, {t:"`-l` isn’t a real flag for the `ls` command", why:"`-l` is a real flag. But without the space, the shell never even gets to `ls`."}]},
+    {id:"t2u6-cp03", lesson:"t2u6-l7", level:1, q:"Juma has wandered deep into his folders. Which command takes him straight back to his home folder?", options:[{t:"`cd /`", why:"`/` is the top of the whole file system. Your home folder is somewhere below it."}, {t:"`cd ..`", why:"`..` goes up only one folder. Juma is deep inside his folders, so he wouldn’t be home yet."}, {t:"`pwd`", why:"`pwd` only tells you which folder you’re in. It doesn’t move you."}, {t:"`cd ~`", ok:true, why:"`~` means your home folder, so `cd ~` takes you home from anywhere. In bash and zsh, `cd` on its own does too."}]},
+    {id:"t2u6-cp04", lesson:"t2u6-l7", level:2, q:"Sam is in `/home/sam/Documents/cv`. He runs `cd ../../Pictures`, then `cd ../Music`. What does `pwd` print now?", options:[{t:"`/home/sam/Pictures/Music`", why:"The `..` in the second command first goes up out of `Pictures`. So the shell looks for `Music` next to `Pictures`, not inside it."}, {t:"`/home/Music`", why:"You went up one level too many. From `/home/sam/Pictures`, one `..` takes you to `/home/sam`."}, {t:"`/home/sam/Music`", ok:true, why:"From `cv`, `../..` goes up to `/home/sam`, and then Sam goes into `Pictures`. In the second command, `..` goes back up to `/home/sam`, and then he goes into `Music`."}, {t:"`/home/sam/Documents/Music`", why:"Sam already left `Documents` with the first command. Two `..` from `cv` take him up to `/home/sam`."}]},
+    {id:"t2u6-cp05", lesson:"t2u6-l9", level:3, q:"A folder contains `notes.txt`, `plan.txt` and a hidden file called `.settings`. In bash, what does `echo rm *` print?", options:[{t:"`rm notes.txt plan.txt .settings`", why:"`*` skips hidden names, unless the pattern itself starts with a dot."}, {t:"`rm notes.txt plan.txt`", ok:true, why:"The shell turns `*` into file names before the command runs. In bash and zsh, wildcards skip names that start with a dot."}, {t:"`rm *`", why:"The shell replaces the pattern with the matching names before `echo` runs, so you see the list of names."}, {t:"Nothing, and the three files are deleted", why:"`echo` only prints the line it gets, so it doesn’t delete anything. You can use it as a safe dry run."}]},
+    {id:"t2u6-cp06", lesson:"t2u6-l9", level:2, q:"A folder holds `1.csv`, `2.csv`, `10.csv` and `notes.csv`. Which files does `ls ?.csv` list?", options:[{t:"All four files", why:"You’d get all four with `*.csv`. A `?` matches only one character."}, {t:"`1.csv`, `2.csv` and `10.csv`", why:"`10` is two characters long, so a single `?` can’t match it."}, {t:"Only a file literally named `?.csv`", why:"In the shell, `?` is a wildcard. The shell replaces it with matching names before `ls` runs."}, {t:"`1.csv` and `2.csv`", ok:true, why:"`?` matches one character, no more and no less. So only names with a single character before `.csv` match."}]},
+    {id:"t2u6-cp07", lesson:"t2u6-l8", level:2, q:"Lior runs `mv budget.csv receipts` to put the file in a folder. No error appears. Now `ls -l` shows `receipts` as a file, with no `d`, and no `budget.csv`. What happened?", options:[{t:"There was no `receipts` folder here, so `mv` renamed the file", ok:true, why:"If the destination isn’t an existing folder, `mv` uses it as a new name. Lior’s data is safe in `receipts`, and `mv receipts budget.csv` puts the old name back."}, {t:"`mv` deleted his file and made an empty file called `receipts`", why:"`mv` never empties a file. The contents are still there, but the file is now called `receipts`."}, {t:"The file moved into the folder, and `ls -l` hides what’s inside", why:"In `ls -l`, the line for a folder starts with a `d`. Here `receipts` is a plain file, and it’s the CSV that he renamed."}, {t:"`mv` copied the file, and the original is now a hidden file", why:"Hidden names start with a dot, and `mv` never hides files. It moves or renames them, but it doesn’t copy them."}]},
+    {id:"t2u6-cp08", lesson:"t2u6-l9", level:3, q:"Rosa runs `rmdir old-photos` and gets `rmdir: failed to remove 'old-photos': Directory not empty`. What’s the best next step?", options:[{t:"Run `sudo rmdir old-photos` so it has the power to remove it", why:"Permission isn’t the problem here. `rmdir` only removes empty folders, with or without `sudo`."}, {t:"Run `rm -rf old-photos` straight away to finish the job", why:"This would delete everything inside without asking, and there’s no bin to get it back from. Look inside first."}, {t:"Nothing was deleted; she should look inside with `ls` first", ok:true, why:"`Directory not empty` means that `rmdir` refused, to be safe. Rosa should check what’s in the folder before she uses `rm -r`, which deletes everything inside and doesn’t use a bin."}, {t:"Restore the photos from the Trash", why:"Nothing was deleted, so there’s nothing to restore. `rm` doesn’t use a Trash anyway."}]},
+    {id:"t2u6-cp09", lesson:"t2u6-l4", level:1, q:"`tasks.txt` has one task per line, and finished tasks contain the word `done`. Which command shows only the unfinished tasks?", options:[{t:"`grep done tasks.txt`", why:"This prints the finished tasks, and you want the unfinished ones."}, {t:"`grep -v done tasks.txt`", ok:true, why:"`-v` turns the search around, so grep prints the lines that don’t match."}, {t:"`grep -c done tasks.txt`", why:"`-c` only counts the matching lines. It doesn’t show you any tasks."}, {t:"`grep -i done tasks.txt`", why:"`-i` ignores capitals, but grep still shows the lines that contain `done`."}]},
+    {id:"t2u6-cp10", lesson:"t2u6-l10", level:3, q:"`scores.txt` has four lines: `Ana 12`, `Ben 9`, `Cai 30` and `Dev 100`. What does `sort -k2 -n scores.txt | head -n 1` print?", options:[{t:"`Dev 100`", why:"`Dev 100` would come first if the numbers were sorted as text (“100” before “12”) or largest first with `-r`. `-n` sorts them as numbers, smallest first."}, {t:"`Ana 12`", why:"`Ana 12` is the first line before sorting. The pipe passes the sorted lines to `head`."}, {t:"All four lines, sorted", why:"`head -n 1` only keeps the first of the lines it gets."}, {t:"`Ben 9`", ok:true, why:"`-k2 -n` sorts by the second word, as numbers, smallest first. Then `head -n 1` keeps the first of the sorted lines."}]},
+    {id:"t2u6-cp11", lesson:"t2u6-l5", level:2, q:"On Linux, Lee types `cp notes.txt` and sees `cp: missing destination file operand after 'notes.txt'`. What does it mean?", options:[{t:"`notes.txt` doesn’t exist", why:"If the file didn’t exist, the message would be `No such file or directory`. This one says that an argument is missing."}, {t:"He isn’t allowed to copy that file", why:"If Lee weren’t allowed to copy it, the message would be `Permission denied`. This one is about a missing operand."}, {t:"He gave a source but no destination", ok:true, why:"In this message, an operand is an argument, and one of them is missing. `cp` needs a source and a destination, as in `cp notes.txt notes-copy.txt`."}, {t:"He used a flag that `cp` doesn’t know", why:"For a flag that it doesn’t know, `cp` says `invalid option`. Lee didn’t use any flag."}]},
+    {id:"t2u6-cp12", lesson:"t2u6-l11", level:3, q:"A forum answer says: “Fix your Wi-Fi by running `echo` followed by a long scrambled string, then `| base64 -d | bash`.” What should Ines notice first?", options:[{t:"The scrambled text hides what `| bash` will run at once", ok:true, why:"Scrambled text and `base64 -d` are red flags, because Ines can’t read the command before it runs. She should stop and investigate first."}, {t:"Nothing: answers on big forums are checked by experts first", why:"Answers on a forum can be old, wrong or even harmful. Read every command before you run it."}, {t:"It’s safe, because `echo` only prints text and runs nothing", why:"`echo` only prints, but the pipes pass that text on. It gets decoded, and then `bash` runs it."}, {t:"It will only work in PowerShell", why:"These are bash commands. The bigger problem is that Ines can’t see what will run."}]}
   ],
   codex:[
    {id:"what-a-shell-is", title:"What a shell is", aka:["shell","terminal","command line","CLI","bash","zsh","PowerShell","prompt"], tags:["command line","basics"],
@@ -1719,172 +1719,172 @@ ICA.addUnit({
   ],
   bank:[
    {id:"t2u6-q01", lesson:"t2u6-l1", level:1, q:"What is a shell?", options:[
-     {t:"The program that runs the commands you type", ok:true, why:"It reads each line you type and runs it. bash, zsh and PowerShell are shells: they interpret each line and run programs."},
-     {t:"The window that shows the text", why:"That’s the terminal. The shell runs inside it."},
-     {t:"The text the shell shows when it’s ready for a command", why:"That’s the prompt. The shell is the program that shows it and then runs what you type."},
-     {t:"A program that only programmers are able to install", why:"Every common system already includes a shell."}
+     {t:"The program that runs the commands you type", ok:true, why:"A shell reads each line you type and runs it. bash, zsh and PowerShell are all shells."},
+     {t:"The window that shows the text", why:"The window is called the terminal. The shell runs inside it."},
+     {t:"The text the shell shows when it’s ready for a command", why:"This text is called the prompt. The shell is the program that shows it and then runs what you type."},
+     {t:"A program that only programmers are able to install", why:"Every common system already comes with a shell."}
    ]},
    {id:"t2u6-q02", lesson:"t2u6-l1", level:1, q:"Which shell does a current Mac use by default?", options:[
      {t:"zsh", ok:true, why:"Apple made zsh the default in macOS 10.15 Catalina."},
-     {t:"PowerShell", why:"PowerShell is Windows’ shell (it can be installed on a Mac, but it isn’t the default)."},
+     {t:"PowerShell", why:"PowerShell comes from Windows. You can install it on a Mac, but it isn’t the default there."},
      {t:"Command Prompt", why:"Command Prompt (cmd) is an older Windows shell."},
-     {t:"bash", why:"bash was the Mac default up to macOS 10.14; it’s still available, but zsh is now the default."}
+     {t:"bash", why:"bash was the default on Macs up to macOS 10.14. It’s still available, but zsh is the default now."}
    ]},
    {id:"t2u6-q03", lesson:"t2u6-l1", level:2, q:"A guide shows `$ whoami`. What should you type?", options:[
-     {t:"`whoami`", ok:true, why:"The `$` is the prompt, shown to mark a typed line. Type what follows it."},
-     {t:"`$ whoami`", why:"Typing the `$` makes it part of the command, which then fails."},
-     {t:"`$`", why:"The `$` is printed by the shell, not typed."},
-     {t:"Nothing: lines with `$` are output", why:"It’s the other way round: lines with `$` are typed; lines without it are output."}
+     {t:"`whoami`", ok:true, why:"The `$` is the prompt, and it marks a line that you type. Type only what comes after it."},
+     {t:"`$ whoami`", why:"If you type the `$`, it becomes part of the command, and the command fails."},
+     {t:"`$`", why:"The shell prints the `$` itself, so you don’t type it."},
+     {t:"Nothing: lines with `$` are output", why:"It’s the other way round. You type the lines with `$`, and the lines without it are output."}
    ]},
    {id:"t2u6-q04", lesson:"t2u6-l6", level:2, q:"In `grep -n beans harvest.txt`, what is `-n`?", options:[
-     {t:"A flag (an option)", ok:true, why:"Words starting with `-` are flags (options). They change how the program behaves; here, `-n` shows line numbers."},
-     {t:"The program being run", why:"The first word, `grep`, is the program."},
-     {t:"The file to search", why:"The file is `harvest.txt`."},
-     {t:"The text being searched for", why:"The pattern is `beans`."}
+     {t:"A flag (an option)", ok:true, why:"Words that start with `-` are flags (options), and they change how the program behaves. Here, `-n` shows line numbers."},
+     {t:"The program being run", why:"The program is the first word, `grep`."},
+     {t:"The file to search", why:"The file to search is `harvest.txt`."},
+     {t:"The text being searched for", why:"grep searches for the pattern `beans`."}
    ]},
    {id:"t2u6-q05", lesson:"t2u6-l6", level:2, q:"What does `echo one     two` print in bash?", options:[
-     {t:"one two (with a single space)", ok:true, why:"The shell splits the line at spaces into words, and echo prints its words separated by single spaces."},
-     {t:"one     two (all the spaces kept)", why:"Spaces are kept only inside quotes."},
-     {t:"An error", why:"echo accepts any number of words."},
-     {t:"onetwo", why:"echo puts one space between its words."}
+     {t:"one two (with a single space)", ok:true, why:"The shell splits the line into words at the spaces, and echo prints the words with single spaces between them."},
+     {t:"one     two (all the spaces kept)", why:"The shell only keeps extra spaces when they’re inside quotes."},
+     {t:"An error", why:"You can give echo any number of words, so there’s no error."},
+     {t:"onetwo", why:"echo puts one space between the words."}
    ]},
    {id:"t2u6-q06", lesson:"t2u6-l6", level:3, q:"Mei types `echo \"Good morning` and presses Enter. Instead of her usual prompt, she sees `>`. What happened?", options:[
-     {t:"She left a quote open", ok:true, why:"The shell is waiting for the rest of the line. The `>` is a continuation prompt. Ctrl + C cancels; then retype with both quotes."},
-     {t:"She switched to PowerShell by accident", why:"The shell didn’t change; it’s waiting for the closing quote."},
-     {t:"She deleted a file", why:"echo only prints; nothing was changed."},
-     {t:"She now has administrator power", why:"An administrator prompt ends in `#`, and nothing here grants power."}
+     {t:"She left a quote open", ok:true, why:"The shell is waiting for the rest of the line, and the `>` is a continuation prompt. Mei can cancel with Ctrl + C and type the command again with both quotes."},
+     {t:"She switched to PowerShell by accident", why:"Mei is still in the same shell. It’s waiting for the closing quote."},
+     {t:"She deleted a file", why:"echo only prints text, so it hasn’t changed or deleted anything."},
+     {t:"She now has administrator power", why:"An administrator prompt ends in `#`, and this command doesn’t give her any power."}
    ]},
    {id:"t2u6-q07", lesson:"t2u6-l1", level:1, q:"What does Ctrl + C do in a terminal while a command is running?", options:[
-     {t:"Stops (interrupts) the running command", ok:true, why:"It’s the shell’s “stop” key. Copying uses another shortcut in most terminals."},
-     {t:"Copies the selected text, always", why:"In most terminals Ctrl + C interrupts; Windows Terminal copies only when text is selected."},
-     {t:"Closes the computer", why:"It only stops the current command."},
-     {t:"Clears the screen", why:"That’s `clear` or Ctrl + L."}
+     {t:"Stops (interrupts) the running command", ok:true, why:"Ctrl + C is the shell’s “stop” key. To copy text, most terminals use another shortcut."},
+     {t:"Copies the selected text, always", why:"In most terminals, Ctrl + C interrupts the command. Windows Terminal copies only when some text is selected."},
+     {t:"Closes the computer", why:"Ctrl + C only stops the command that’s running."},
+     {t:"Clears the screen", why:"To clear the screen, use `clear` or Ctrl + L."}
    ]},
    {id:"t2u6-q08", lesson:"t2u6-l1", level:3, q:"Kenji runs a command that copies a file. It prints nothing and the prompt returns. What does that most likely mean?", options:[
-     {t:"It worked: many commands are silent on success", ok:true, why:"Shell tools usually report only problems. Check with `ls` if you want to see the result."},
-     {t:"It failed silently", why:"Failures print an error message."},
-     {t:"It’s still running in secret", why:"The prompt returned, so the command finished."},
-     {t:"It is waiting for him to press Enter again", why:"The prompt came back, so the command has finished. Silence is normal for commands that succeed."}
+     {t:"It worked: many commands are silent on success", ok:true, why:"Shell tools usually only tell you about problems. To see the result, Kenji can check with `ls`."},
+     {t:"It failed silently", why:"If the command had failed, Kenji would see an error message."},
+     {t:"It’s still running in secret", why:"The prompt is back, so the command has finished."},
+     {t:"It is waiting for him to press Enter again", why:"The prompt came back, so the command has finished. It’s normal for a command to print nothing when it works."}
    ]},
    {id:"t2u6-q09", lesson:"t2u6-l1", level:3, q:"Fatima uses a Chromebook from her school. She can’t find the Linux development environment in Settings. What’s the most likely reason?", options:[
-     {t:"Her school has turned Linux off", ok:true, why:"A school’s administrator can turn Linux off for managed Chromebooks; Google’s help notes that work and school Chromebooks may not allow it. She can still learn from the lessons and exercises."},
-     {t:"Chromebooks can’t run a shell at all", why:"Most personal Chromebooks can turn on Linux and get a bash terminal."},
-     {t:"She must install Windows first", why:"Linux runs inside ChromeOS; no other system is needed."},
-     {t:"Linux is in the Chrome Web Store", why:"It’s turned on in Settings → About ChromeOS → Developers, not installed from the store."}
+     {t:"Her school has turned Linux off", ok:true, why:"A school’s administrator can turn Linux off on the Chromebooks it manages. Google’s help notes that work and school Chromebooks may not allow it. Fatima can still learn from the lessons and exercises."},
+     {t:"Chromebooks can’t run a shell at all", why:"You can turn on Linux on most personal Chromebooks and use a bash terminal."},
+     {t:"She must install Windows first", why:"Linux runs inside ChromeOS, so Fatima doesn’t need another system."},
+     {t:"Linux is in the Chrome Web Store", why:"You don’t install Linux from the store. You turn it on in Settings → About ChromeOS → Developers."}
    ]},
    {id:"t2u6-q10", lesson:"t2u6-l2", level:1, q:"What does `pwd` do?", options:[
-     {t:"Shows the folder you’re in", ok:true, why:"Print working directory: it shows the folder the shell is currently in. It changes nothing."},
-     {t:"Changes your password", why:"That’s `passwd` on Linux, a different command."},
-     {t:"Lists the files in the folder", why:"That’s `ls`."},
-     {t:"Moves to your home folder", why:"That’s `cd ~`."}
+     {t:"Shows the folder you’re in", ok:true, why:"`pwd` stands for “print working directory”. It shows the folder the shell is in now, and it doesn’t change anything."},
+     {t:"Changes your password", why:"On Linux, you change your password with `passwd`, which is a different command."},
+     {t:"Lists the files in the folder", why:"To list the files in a folder, use `ls`."},
+     {t:"Moves to your home folder", why:"To go to your home folder, use `cd ~`."}
    ]},
    {id:"t2u6-q11", lesson:"t2u6-l7", level:1, q:"In a path, what does `..` mean?", options:[
-     {t:"The parent folder", ok:true, why:"The folder one level up. `cd ..` climbs one level."},
-     {t:"The current folder", why:"That’s a single dot, `.`."},
+     {t:"The parent folder", ok:true, why:"`..` means the folder one level up, so `cd ..` takes you up one level."},
+     {t:"The current folder", why:"The current folder is a single dot, `.`."},
      {t:"Your home folder", why:"Your home folder is written `~`."},
-     {t:"The root of the drive", why:"The root is `/` (or `C:\\`)."}
+     {t:"The root of the drive", why:"The root is written `/` (or `C:\\` on Windows)."}
    ]},
    {id:"t2u6-q12", lesson:"t2u6-l7", level:2, q:"Ana is in `/home/ana/Music`. Which command takes her to `/home/ana/Documents`?", options:[
-     {t:"`cd ../Documents`", ok:true, why:"Up one to `/home/ana`, then into Documents."},
-     {t:"`cd Documents`", why:"That looks for Documents inside Music, which doesn’t exist."},
-     {t:"`cd /Documents`", why:"That’s an absolute path to a Documents folder at the root, not in her home."},
-     {t:"`cd ..Documents`", why:"Without the slash, `..Documents` is one name, which doesn’t exist."}
+     {t:"`cd ../Documents`", ok:true, why:"This path goes up one level to `/home/ana` and then into Documents."},
+     {t:"`cd Documents`", why:"With this command, the shell looks for Documents inside Music, and it isn’t there."},
+     {t:"`cd /Documents`", why:"This is an absolute path to a Documents folder at the root. Ana’s Documents folder is in her home folder."},
+     {t:"`cd ..Documents`", why:"Without the slash, the shell reads `..Documents` as one name, and there’s no folder called that."}
    ]},
    {id:"t2u6-q13", lesson:"t2u6-l2", level:2, q:"Which is an absolute path?", options:[
-     {t:"`/Users/hana/Desktop`", ok:true, why:"It starts at the root `/`, so it works from anywhere."},
-     {t:"`Desktop`", why:"Relative: it depends on the current folder."},
-     {t:"`hana/Desktop`", why:"Relative: with no `/` at the start, it starts from the current folder."},
-     {t:"`Desktop/notes`", why:"Relative: it starts with a folder name, so it depends on where you are."}
+     {t:"`/Users/hana/Desktop`", ok:true, why:"This path starts at the root `/`, so it works from anywhere."},
+     {t:"`Desktop`", why:"`Desktop` is a relative path, because it depends on the folder you’re in."},
+     {t:"`hana/Desktop`", why:"There’s no `/` at the start, so this is a relative path. It starts from the folder you’re in."},
+     {t:"`Desktop/notes`", why:"This path starts with the name of a folder, so it’s relative and depends on which folder you’re in."}
    ]},
    {id:"t2u6-q14", lesson:"t2u6-l6", level:1, q:"Which `ls` flag also shows hidden files, whose names start with a dot?", options:[
-     {t:"`-a`", ok:true, why:"`-a` means all, including dot-files and the `.` and `..` entries."},
-     {t:"`-l`", why:"`-l` gives the long format but still skips hidden names."},
-     {t:"`-h`", why:"With `-l`, `-h` shows sizes in human-readable units; it doesn’t reveal hidden files."},
+     {t:"`-a`", ok:true, why:"`-a` means all. It includes files whose names start with a dot, and the `.` and `..` entries."},
+     {t:"`-l`", why:"`-l` gives you the long format, but it still skips hidden names."},
+     {t:"`-h`", why:"Together with `-l`, `-h` shows file sizes in units that are easy to read. It doesn’t show hidden files."},
      {t:"`-r`", why:"For ls, `-r` reverses the sort order."}
    ]},
    {id:"t2u6-q15", lesson:"t2u6-l7", level:3, q:"Dmitri types `cd My Projects` and gets `bash: cd: too many arguments`. Why?", options:[
-     {t:"The space splits the name into two words", ok:true, why:"`cd \"My Projects\"` or `cd My\\ Projects` passes one name. Tab completion adds the backslash."},
-     {t:"The folder doesn’t exist", why:"That would say `No such file or directory`. This error is about the number of words."},
-     {t:"cd can’t enter folders whose names have capitals", why:"Capitals are fine if they match the real name."},
-     {t:"He needs administrator rights", why:"Permissions aren’t involved; it’s how the shell split the line."}
+     {t:"The space splits the name into two words", ok:true, why:"With `cd \"My Projects\"` or `cd My\\ Projects`, `cd` gets one name. Tab completion adds the backslash for you."},
+     {t:"The folder doesn’t exist", why:"If the folder didn’t exist, Dmitri would see `No such file or directory`. This error is about the number of words."},
+     {t:"cd can’t enter folders whose names have capitals", why:"You can use capitals, as long as they match the real name."},
+     {t:"He needs administrator rights", why:"Permissions don’t matter here. The problem is how the shell split the line."}
    ]},
    {id:"t2u6-q16", lesson:"t2u6-l6", level:2, q:"In `ls -l` output, a line begins with `d`. What is that item?", options:[
-     {t:"A directory (folder)", ok:true, why:"The first character is the type: `d` for directory, `-` for a regular file."},
+     {t:"A directory (folder)", ok:true, why:"The first character tells you the type: `d` for a directory, `-` for a regular file."},
      {t:"A deleted file", why:"Deleted files don’t appear in listings."},
-     {t:"A document", why:"The letter shows type, not content; documents are regular files (`-`)."},
-     {t:"A file you’re not allowed to read", why:"Permissions are the next nine characters, not the first."}
+     {t:"A document", why:"The letter shows the type of item, not what’s in it. Documents are regular files (`-`)."},
+     {t:"A file you’re not allowed to read", why:"The next nine characters show the permissions. The first one doesn’t."}
    ]},
    {id:"t2u6-q17", lesson:"t2u6-l7", level:3, q:"Sione presses Tab after typing `cd Proj` and nothing happens. What does that suggest?", options:[
-     {t:"No single name starting with Proj fits here", ok:true, why:"Either no name starting with Proj exists in the current folder, or several do. Tab completes when exactly one name fits. Check `ls` and `pwd`, or press Tab twice to see choices."},
-     {t:"Tab completion is broken", why:"Silence is Tab’s way of saying no single match."},
-     {t:"He must type the whole path, starting from the root", why:"Tab works with relative names too, if they exist where he is."},
-     {t:"The folder is hidden", why:"Hidden names start with a dot, so a name starting with Proj can’t be hidden. Check spelling, case and the current folder instead."}
+     {t:"No single name starting with Proj fits here", ok:true, why:"Either there’s no name starting with Proj in this folder, or there are several. Tab only completes when one name fits. Check `ls` and `pwd`, or press Tab twice to see the choices."},
+     {t:"Tab completion is broken", why:"Tab completion still works. When nothing happens, there’s no single name that matches."},
+     {t:"He must type the whole path, starting from the root", why:"Tab works with relative names too, as long as they exist in the folder he’s in."},
+     {t:"The folder is hidden", why:"Hidden names start with a dot, so a name that starts with Proj can’t be hidden. Check the spelling, the capitals and the current folder instead."}
    ]},
    {id:"t2u6-q18", lesson:"t2u6-l7", level:2, q:"Which key brings back the command you typed last?", options:[
-     {t:"The Up arrow", ok:true, why:"↑ steps back through the history; you can edit before pressing Enter."},
-     {t:"The Tab key", why:"Tab completes names."},
-     {t:"The Escape key", why:"Esc doesn’t recall history in a standard shell."},
-     {t:"Ctrl + C", why:"That stops a running command."}
+     {t:"The Up arrow", ok:true, why:"The ↑ key goes back through your earlier commands. You can change a command before you press Enter."},
+     {t:"The Tab key", why:"Tab completes names for you."},
+     {t:"The Escape key", why:"In a standard shell, Esc doesn’t bring back earlier commands."},
+     {t:"Ctrl + C", why:"Ctrl + C stops a command that’s running."}
    ]},
    {id:"t2u6-q19", lesson:"t2u6-l8", level:1, q:"Which command renames `draft.txt` to `final.txt` in bash?", options:[
-     {t:"`mv draft.txt final.txt`", ok:true, why:"Renaming is moving to a new name."},
-     {t:"`cp draft.txt final.txt`", why:"That makes a copy and keeps the original."},
-     {t:"`rename draft.txt`", why:"That isn’t the standard way; `mv` is."},
-     {t:"`rm draft.txt final.txt`", why:"That would delete both files."}
+     {t:"`mv draft.txt final.txt`", ok:true, why:"To rename a file, you move it to a new name."},
+     {t:"`cp draft.txt final.txt`", why:"`cp` makes a copy, and the original `draft.txt` stays."},
+     {t:"`rename draft.txt`", why:"The standard command for renaming is `mv`."},
+     {t:"`rm draft.txt final.txt`", why:"`rm` would delete both files."}
    ]},
    {id:"t2u6-q20", lesson:"t2u6-l9", level:1, q:"Where does a file go after `rm notes.txt`?", options:[
-     {t:"It’s removed at once, with no bin or undo", ok:true, why:"Only a backup is a reliable way back."},
-     {t:"The Recycle Bin or Trash", why:"File managers use the bin; `rm` doesn’t."},
-     {t:"A hidden folder called .trash in your home", why:"rm keeps no copy anywhere."},
-     {t:"A backup folder that the shell keeps for a week", why:"The shell keeps no backups. Only a copy you made yourself can bring it back."}
+     {t:"It’s removed at once, with no bin or undo", ok:true, why:"You can only be sure to get the file back if you have a backup."},
+     {t:"The Recycle Bin or Trash", why:"File managers use the bin, but `rm` doesn’t."},
+     {t:"A hidden folder called .trash in your home", why:"`rm` doesn’t keep a copy anywhere."},
+     {t:"A backup folder that the shell keeps for a week", why:"The shell doesn’t keep backups. You can only get the file back from a copy that you made yourself."}
    ]},
    {id:"t2u6-q21", lesson:"t2u6-l8", level:2, q:"Hana runs `cp photos photos-backup` and gets `cp: -r not specified; omitting directory 'photos'`. What should she run?", options:[
-     {t:"`cp -r photos photos-backup`", ok:true, why:"Folders need `-r` (recursive) to copy everything inside them."},
-     {t:"`mv photos photos-backup`", why:"That renames the folder; she’d have no original left."},
-     {t:"`sudo cp photos photos-backup`", why:"The problem isn’t permission; it’s the missing `-r`."},
-     {t:"`touch photos-backup`", why:"That makes an empty file, not a copy of the folder."}
+     {t:"`cp -r photos photos-backup`", ok:true, why:"To copy a folder and everything inside it, you need `-r` (recursive)."},
+     {t:"`mv photos photos-backup`", why:"`mv` renames the folder, so Hana wouldn’t have the original anymore."},
+     {t:"`sudo cp photos photos-backup`", why:"Permission isn’t the problem here. The message says that `-r` is missing."},
+     {t:"`touch photos-backup`", why:"`touch` makes an empty file. It doesn’t copy the folder."}
    ]},
    {id:"t2u6-q22", lesson:"t2u6-l8", level:2, q:"`plan.txt` holds a week of notes. Priya runs `cp empty.txt plan.txt`. What happens?", options:[
-     {t:"`plan.txt` is silently replaced by the empty file", ok:true, why:"cp overwrites an existing destination without asking. `cp -i` would have asked first."},
-     {t:"cp refuses because plan.txt exists", why:"Only with `-i` (or `-n` on some systems) does it check."},
-     {t:"The two files are merged", why:"cp replaces; it never merges."},
-     {t:"A file plan(1).txt is created", why:"That’s a file-manager habit, not cp’s."}
+     {t:"`plan.txt` is silently replaced by the empty file", ok:true, why:"If the destination already exists, cp overwrites it without asking. `cp -i` would have asked first."},
+     {t:"cp refuses because plan.txt exists", why:"cp only checks this if you add `-i` (or `-n` on some systems)."},
+     {t:"The two files are merged", why:"cp replaces the old file. It never merges two files."},
+     {t:"A file plan(1).txt is created", why:"A file manager might do that, but cp doesn’t."}
    ]},
    {id:"t2u6-q23", lesson:"t2u6-l9", level:1, q:"What does the `-i` flag add to `rm`, `cp` and `mv`?", options:[
-     {t:"It asks for confirmation before deleting or overwriting", ok:true, why:"Interactive mode: answer y or n each time."},
-     {t:"It ignores errors", why:"That’s closer to `-f` (force)."},
-     {t:"It includes hidden files", why:"For ls, hidden files need `-a`; `-i` here means interactive."},
-     {t:"It makes the command faster", why:"It adds questions; it doesn’t change speed."}
+     {t:"It asks for confirmation before deleting or overwriting", ok:true, why:"The `-i` stands for interactive. You answer y or n each time."},
+     {t:"It ignores errors", why:"Ignoring errors is closer to what `-f` (force) does."},
+     {t:"It includes hidden files", why:"`-i` stands for interactive. To see hidden files, you use `-a` with ls."},
+     {t:"It makes the command faster", why:"`-i` adds questions. It doesn’t make the command any faster."}
    ]},
    {id:"t2u6-q24", lesson:"t2u6-l9", level:3, q:"Oluwaseun wants to delete only the `.tmp` files in a folder. What should he do before running `rm *.tmp`?", options:[
-     {t:"Check with `pwd`, then preview with `ls *.tmp`", ok:true, why:"The shell expands the pattern the same way for ls as for rm, so ls shows exactly what rm would receive."},
-     {t:"Add `-f` so that it doesn’t stop to ask questions", why:"That removes a safety check rather than adding one."},
-     {t:"Run it with sudo to be sure", why:"sudo removes protections; it never makes a deletion safer."},
-     {t:"Nothing: wildcards only match what you meant", why:"A wrong folder or a stray space can match far more than intended."}
+     {t:"Check with `pwd`, then preview with `ls *.tmp`", ok:true, why:"The shell expands the pattern in the same way for ls and rm. So ls shows Oluwaseun the same files that rm would get."},
+     {t:"Add `-f` so that it doesn’t stop to ask questions", why:"`-f` takes away a safety check, and Oluwaseun wants to add one."},
+     {t:"Run it with sudo to be sure", why:"sudo takes away protections. It never makes it safer to delete something."},
+     {t:"Nothing: wildcards only match what you meant", why:"If you’re in the wrong folder or type one space too many, a wildcard can match far more than you meant."}
    ]},
    {id:"t2u6-q25", lesson:"t2u6-l9", level:2, q:"Why is `rm * .txt` (with a space) dangerous?", options:[
-     {t:"The lone `*` matches every file in the folder", ok:true, why:"The space makes two words: `*` (everything) and `.txt`."},
-     {t:"It deletes only hidden .txt files", why:"The lone `*` matches all non-hidden names."},
-     {t:"It deletes files in every folder on the computer", why:"`*` only matches names in the current folder. (Without `-r`, `rm` also skips any folders it matches.)"},
-     {t:"It isn’t: the shell ignores the space", why:"Spaces separate words, which is the whole problem."}
+     {t:"The lone `*` matches every file in the folder", ok:true, why:"Because of the space, the shell sees two words: `*`, which matches everything, and `.txt`."},
+     {t:"It deletes only hidden .txt files", why:"The `*` on its own matches all the names that aren’t hidden."},
+     {t:"It deletes files in every folder on the computer", why:"`*` only matches names in the folder you’re in. (Without `-r`, `rm` also skips any folders it matches.)"},
+     {t:"It isn’t: the shell ignores the space", why:"The shell uses spaces to separate words, so this one space changes what gets deleted."}
    ]},
    {id:"t2u6-q26", lesson:"t2u6-l8", level:3, q:"Tomás meant to move `report.txt` into his `Archive` folder, but typed `mv report.txt Archvie`. There was no error, and his file is now called `Archvie`. Which version of the command would have **failed safely** instead?", options:[
-     {t:"`mv report.txt Archvie/`", ok:true, why:"With a slash at the end, `mv` expects an existing folder. There is no folder called `Archvie`, so it stops with `Not a directory` and renames nothing."},
-     {t:"`sudo mv report.txt Archvie`", why:"`sudo` only adds power. The file would still be renamed to `Archvie`."},
-     {t:"`cp report.txt Archvie`", why:"That makes a copy called `Archvie`. Nothing fails, so the typo still goes unnoticed."},
-     {t:"`mv -i report.txt Archvie`", why:"`-i` asks only before replacing an existing file. No file called `Archvie` exists, so it renames without asking."}
+     {t:"`mv report.txt Archvie/`", ok:true, why:"With a slash at the end, `mv` expects a folder that exists. There’s no folder called `Archvie`, so it stops with `Not a directory` and doesn’t rename anything."},
+     {t:"`sudo mv report.txt Archvie`", why:"`sudo` only adds power, so the file would still be renamed to `Archvie`."},
+     {t:"`cp report.txt Archvie`", why:"This makes a copy called `Archvie`. There’s no error, so Tomás still wouldn’t notice the typo."},
+     {t:"`mv -i report.txt Archvie`", why:"`-i` only asks before it replaces an existing file. There’s no file called `Archvie`, so `mv` renames without asking."}
    ]},
    {id:"t2u6-q27", lesson:"t2u6-l9", level:2, q:"In PowerShell, which option makes `Remove-Item` show what it would delete without deleting anything?", options:[
-     {t:"`-WhatIf`", ok:true, why:"It describes the action and stops. Many PowerShell commands support it."},
-     {t:"`-Force`", why:"`-Force` removes more (hidden and read-only items), the opposite of a preview."},
-     {t:"`-Recurse`", why:"That includes everything inside folders."},
-     {t:"`-Quiet`", why:"Remove-Item has no preview option by that name."}
+     {t:"`-WhatIf`", ok:true, why:"With `-WhatIf`, the command describes what it would do and then stops. Many PowerShell commands support it."},
+     {t:"`-Force`", why:"`-Force` removes even more, such as hidden and read-only items. It doesn’t show a preview."},
+     {t:"`-Recurse`", why:"`-Recurse` includes everything inside the folders."},
+     {t:"`-Quiet`", why:"Remove-Item has no preview option with this name."}
    ]},
    {id:"t2u6-q28", lesson:"t2u6-l4", level:1, q:"Which command shows the last 10 lines of `log.txt`?", options:[
-     {t:"`tail log.txt`", ok:true, why:"tail shows the end of a file, 10 lines by default."},
-     {t:"`head log.txt`", why:"head shows the start."},
-     {t:"`wc log.txt`", why:"wc counts lines, words and bytes."},
-     {t:"`less -10 log.txt`", why:"less pages through the whole file from the top."}
+     {t:"`tail log.txt`", ok:true, why:"tail shows the end of a file, and it shows 10 lines unless you ask for another number."},
+     {t:"`head log.txt`", why:"head shows the start of the file."},
+     {t:"`wc log.txt`", why:"wc counts the lines, words and bytes in a file."},
+     {t:"`less -10 log.txt`", why:"less shows the whole file page by page, starting from the top."}
    ]},
    {id:"t2u6-q29", lesson:"t2u6-l4", level:1, q:"Which grep flag ignores the difference between capital and small letters?", options:[
      {t:"`-i`", ok:true, why:"`-i` means ignore case."},
@@ -1893,226 +1893,226 @@ ICA.addUnit({
      {t:"`-v`", why:"`-v` shows lines that don’t match."}
    ]},
    {id:"t2u6-q30", lesson:"t2u6-l10", level:2, q:"What does `grep -i error app.log | wc -l` print?", options:[
-     {t:"The number of matching lines", ok:true, why:"That’s the lines in app.log that contain “error” in any case. grep keeps the matching lines; the pipe hands them to `wc -l`, which counts them."},
-     {t:"Every line containing “error”", why:"The lines go into wc, which prints only a count."},
-     {t:"The number of lines in the whole file", why:"wc only sees the lines grep passed on."},
-     {t:"A new file called wc", why:"A pipe sends output to a command, not a file."}
+     {t:"The number of matching lines", ok:true, why:"grep keeps the lines in app.log that contain “error”, with or without capitals. The pipe passes them to `wc -l`, which counts them."},
+     {t:"Every line containing “error”", why:"grep sends those lines to wc, and wc only prints how many there are."},
+     {t:"The number of lines in the whole file", why:"wc only sees the lines that grep passed on."},
+     {t:"A new file called wc", why:"A pipe sends output to a command. It doesn’t create a file."}
    ]},
    {id:"t2u6-q31", lesson:"t2u6-l3", level:1, q:"What’s the difference between `>` and `>>`?", options:[
-     {t:"`>` overwrites; `>>` appends", ok:true, why:"`>` replaces the file’s contents; `>>` adds to the end. One arrow overwrites, two arrows append."},
+     {t:"`>` overwrites; `>>` appends", ok:true, why:"`>` replaces what’s in the file, and `>>` adds to the end of it."},
      {t:"`>>` replaces; `>` adds", why:"It’s the other way round."},
-     {t:"They are the same", why:"The difference is exactly overwrite versus append."},
-     {t:"`>>` sends output to two files", why:"It appends to one file."}
+     {t:"They are the same", why:"They look alike, but one of them overwrites the file and the other one appends to it."},
+     {t:"`>>` sends output to two files", why:"`>>` adds the output to the end of one file."}
    ]},
    {id:"t2u6-q32", lesson:"t2u6-l4", level:2, q:"Kenji runs `grep potatoes harvest.txt` and the prompt returns with no output. What does that mean?", options:[
-     {t:"No line contains “potatoes” exactly as typed", ok:true, why:"grep prints nothing when nothing matches. Try `-i` in case of capitals, and check spelling."},
-     {t:"grep crashed", why:"A crash would print an error message."},
-     {t:"The file is empty", why:"Possibly, but the general meaning is simply “no matches”."},
-     {t:"grep needs sudo", why:"Reading your own file needs no special power."}
+     {t:"No line contains “potatoes” exactly as typed", ok:true, why:"grep prints nothing when no line matches. Kenji can try `-i` in case there are capitals, and check the spelling."},
+     {t:"grep crashed", why:"If grep had crashed, Kenji would see an error message."},
+     {t:"The file is empty", why:"The file could be empty, but no output only tells you that nothing matched."},
+     {t:"grep needs sudo", why:"You don’t need special power to read your own file."}
    ]},
    {id:"t2u6-q33", lesson:"t2u6-l10", level:3, q:"Lucía wants a sorted version of `members.txt`. Which is safest?", options:[
-     {t:"`sort members.txt > members-sorted.txt`", ok:true, why:"Writing to a new name leaves the original untouched. Check it, then rename if you like."},
-     {t:"`sort members.txt > members.txt`", why:"The shell empties members.txt before sort reads it, so it ends up empty."},
-     {t:"`sort members.txt >> members.txt`", why:"That appends a sorted copy under the original, doubling the list."},
-     {t:"`sort > members.txt`", why:"sort would wait for keyboard input, and members.txt would already be emptied."}
+     {t:"`sort members.txt > members-sorted.txt`", ok:true, why:"The output goes to a file with a new name, so the original doesn’t change. Lucía can check the new file and rename it if she likes."},
+     {t:"`sort members.txt > members.txt`", why:"The shell empties members.txt before sort can read it, so the file ends up empty."},
+     {t:"`sort members.txt >> members.txt`", why:"This adds a sorted copy below the original list, so every name is there twice."},
+     {t:"`sort > members.txt`", why:"sort would wait for her to type something, and members.txt would already be empty."}
    ]},
    {id:"t2u6-q34", lesson:"t2u6-l10", level:2, q:"What does `wc -l *.csv` do in a folder with three CSV files?", options:[
-     {t:"Shows each CSV file’s line count, plus a total", ok:true, why:"The shell expands `*.csv` into the three names; wc reports each and adds a total."},
-     {t:"Counts the number of CSV files", why:"It counts lines inside them. `ls *.csv | wc -l` would count the files."},
-     {t:"Merges the files", why:"wc only counts."},
-     {t:"Fails, because wc can only take one file at a time", why:"wc accepts many files."}
+     {t:"Shows each CSV file’s line count, plus a total", ok:true, why:"The shell turns `*.csv` into the three names. wc shows a line count for each file and adds a total."},
+     {t:"Counts the number of CSV files", why:"wc counts the lines inside the files. To count the files, you could use `ls *.csv | wc -l`."},
+     {t:"Merges the files", why:"wc only counts. It doesn’t change or join any files."},
+     {t:"Fails, because wc can only take one file at a time", why:"You can give wc as many files as you like."}
    ]},
    {id:"t2u6-q35", lesson:"t2u6-l4", level:3, q:"Amara runs `Select-String tomatoes harvest.txt` in PowerShell and gets one more line than `grep tomatoes harvest.txt` gave on her Mac. Why?", options:[
-     {t:"Select-String ignores case by default", ok:true, why:"That’s why it also matched “Tomatoes”. grep is case-sensitive unless you add `-i`; Select-String is the opposite and needs `-CaseSensitive`."},
-     {t:"PowerShell reads each file twice and repeats a line", why:"It reads once; the difference is case handling."},
-     {t:"The Mac’s grep is broken", why:"grep did exactly what it should: case-sensitive matching."},
-     {t:"Select-String counts blank lines", why:"Blank lines don’t contain “tomatoes”."}
+     {t:"Select-String ignores case by default", ok:true, why:"Select-String also matched “Tomatoes”, with a capital T. grep is case-sensitive unless you add `-i`. Select-String is the opposite, and it needs `-CaseSensitive`."},
+     {t:"PowerShell reads each file twice and repeats a line", why:"PowerShell reads the file once. The two commands treat capital letters differently."},
+     {t:"The Mac’s grep is broken", why:"The Mac’s grep worked as it should. It’s case-sensitive, so capital letters matter."},
+     {t:"Select-String counts blank lines", why:"A blank line doesn’t contain “tomatoes”, so it can’t match."}
    ]},
    {id:"t2u6-q36", lesson:"t2u6-l4", level:1, q:"Which key quits `less`?", options:[
-     {t:"Q", ok:true, why:"Q returns you to the prompt."},
-     {t:"Space", why:"Space shows the next page."},
-     {t:"Enter", why:"Enter moves down a line."},
-     {t:"/", why:"/ starts a search."}
+     {t:"Q", ok:true, why:"Press Q, and you’re back at the prompt."},
+     {t:"Space", why:"Space takes you to the next page."},
+     {t:"Enter", why:"Enter moves you down one line."},
+     {t:"/", why:"With /, you start a search."}
    ]},
    {id:"t2u6-q37", lesson:"t2u6-l5", level:1, q:"Which is the quickest way to see a summary of a Linux command’s flags?", options:[
-     {t:"`command --help`", ok:true, why:"Most GNU tools print their options with --help. `man` gives the full manual."},
-     {t:"`help --command`", why:"That isn’t the convention."},
-     {t:"`sudo command`", why:"sudo runs the command with full power; it doesn’t explain it."},
-     {t:"`command > help.txt`", why:"That runs the command and saves its output."}
+     {t:"`command --help`", ok:true, why:"Most GNU tools print their options when you add --help. `man` gives you the full manual."},
+     {t:"`help --command`", why:"Commands don’t normally work this way."},
+     {t:"`sudo command`", why:"sudo runs the command with full power. It doesn’t explain it."},
+     {t:"`command > help.txt`", why:"This runs the command and saves its output in a file."}
    ]},
    {id:"t2u6-q38", lesson:"t2u6-l5", level:1, q:"In a usage line such as `ls [OPTION]... [FILE]...`, what do square brackets mean?", options:[
-     {t:"That part is optional", ok:true, why:"Brackets mark optional parts; the dots mean you can give several."},
-     {t:"Type the brackets as shown", why:"They’re notation, not something to type."},
-     {t:"That part is required", why:"Required parts appear without brackets."},
-     {t:"That part needs administrator rights", why:"Brackets say nothing about permissions."}
+     {t:"That part is optional", ok:true, why:"Brackets mark the parts that are optional, and the dots mean that you can give several."},
+     {t:"Type the brackets as shown", why:"The brackets are only there to explain the command. You don’t type them."},
+     {t:"That part is required", why:"The parts that you need are written without brackets."},
+     {t:"That part needs administrator rights", why:"Brackets don’t tell you anything about permissions."}
    ]},
    {id:"t2u6-q39", lesson:"t2u6-l5", level:2, q:"Read this message: `mv: cannot stat 'budget.xlsx': No such file or directory`. What should you check first?", options:[
-     {t:"That budget.xlsx is really in this folder", ok:true, why:"mv is speaking, budget.xlsx is what it worked on, and it couldn’t find it. Check the folder and the exact spelling with `pwd` and `ls`, or use Tab."},
-     {t:"Whether you need sudo", why:"The problem is a missing name, not permission."},
-     {t:"Whether mv is installed", why:"mv ran: it printed the error."},
-     {t:"Whether the destination folder is already full", why:"The message is about the source file."}
+     {t:"That budget.xlsx is really in this folder", ok:true, why:"The message comes from mv, which was working on budget.xlsx and couldn’t find it. Check the folder and the spelling with `pwd` and `ls`, or use Tab."},
+     {t:"Whether you need sudo", why:"mv couldn’t find the name. The message doesn’t say anything about permission."},
+     {t:"Whether mv is installed", why:"The error comes from mv itself, so it’s installed and it ran."},
+     {t:"Whether the destination folder is already full", why:"The message is about the source file, not the destination."}
    ]},
    {id:"t2u6-q40", lesson:"t2u6-l11", level:1, q:"What does `sudo` do?", options:[
-     {t:"Runs one command as the administrator (root) account", ok:true, why:"“Superuser do”. Use it only when you understand the command."},
-     {t:"Undoes the last command", why:"There’s no undo in the shell."},
-     {t:"Shows help for a command", why:"That’s `--help` or `man`."},
-     {t:"Makes a command run slower but more safely", why:"It makes a command more powerful, not safer."}
+     {t:"Runs one command as the administrator (root) account", ok:true, why:"`sudo` stands for “superuser do”. Use it only when you understand the command."},
+     {t:"Undoes the last command", why:"The shell has no undo."},
+     {t:"Shows help for a command", why:"For help, use `--help` or `man`."},
+     {t:"Makes a command run slower but more safely", why:"`sudo` makes a command more powerful. It doesn’t make it safer."}
    ]},
    {id:"t2u6-q41", lesson:"t2u6-l11", level:2, q:"Hana types her password after `sudo` and nothing appears on screen. What’s going on?", options:[
-     {t:"That’s normal for passwords", ok:true, why:"Most systems show nothing at all while you type a password in the terminal (a few newer ones show a `*` per key). Type it and press Enter."},
-     {t:"The keyboard has stopped working", why:"The keys are being read; they just aren’t shown."},
-     {t:"She must click the window first", why:"The window already has the input."},
-     {t:"Her account has no password", why:"Hidden typing is a deliberate privacy feature."}
+     {t:"That’s normal for passwords", ok:true, why:"On most systems, you see nothing at all while you type a password in the terminal (a few newer ones show a `*` per key). Hana can just type it and press Enter."},
+     {t:"The keyboard has stopped working", why:"The computer reads every key she presses. It just doesn’t show them."},
+     {t:"She must click the window first", why:"Hana doesn’t need to click, because the window is already getting what she types."},
+     {t:"Her account has no password", why:"The password is hidden on purpose, to keep it private."}
    ]},
    {id:"t2u6-q42", lesson:"t2u6-l11", level:3, q:"A pop-up on a website says: “To verify you’re human, press Windows + R, paste this and press Enter.” What should Kenji do?", options:[
-     {t:"Close the page without pasting anything", ok:true, why:"It’s a scam to run a command on his computer. Legitimate sites never ask this. The pasted text would run with his permissions."},
-     {t:"Paste it, since CAPTCHAs are normal", why:"Real human checks happen in the browser, never in the Run box or a terminal."},
-     {t:"Paste it into PowerShell instead of the Run box", why:"Same danger, different window."},
-     {t:"Run it as administrator to make sure it works", why:"That would give the attacker full control."}
+     {t:"Close the page without pasting anything", ok:true, why:"This is a scam to make Kenji run a command on his own computer, with his permissions. Real sites never ask for this."},
+     {t:"Paste it, since CAPTCHAs are normal", why:"A real check happens in the browser. It never uses the Run box or a terminal."},
+     {t:"Paste it into PowerShell instead of the Run box", why:"The command is just as dangerous in PowerShell."},
+     {t:"Run it as administrator to make sure it works", why:"As administrator, the command would give the attacker full control."}
    ]},
    {id:"t2u6-q43", lesson:"t2u6-l11", level:2, q:"Why is `curl -fsSL https://example.com/install.sh | bash` worth pausing over?", options:[
-     {t:"It runs a script you haven’t read", ok:true, why:"It downloads a script and runs it immediately, without you seeing what it does. Safer: download it, read it, check it’s from the official source, then run it."},
-     {t:"curl can’t download scripts", why:"It can download any file."},
-     {t:"The pipe saves the script to your desktop", why:"The pipe passes it straight to bash; nothing is saved."},
-     {t:"It only works on Windows", why:"It’s a bash pipeline, typical on Mac and Linux."}
+     {t:"It runs a script you haven’t read", ok:true, why:"This downloads a script and runs it immediately, so you don’t see what it does. It’s safer to download it, read it, check that it’s from the official source, and then run it."},
+     {t:"curl can’t download scripts", why:"curl can download any file, and that includes scripts."},
+     {t:"The pipe saves the script to your desktop", why:"The pipe passes the script straight to bash. It isn’t saved anywhere."},
+     {t:"It only works on Windows", why:"This is a bash command, and you’ll mostly see it on Mac and Linux."}
    ]},
    {id:"t2u6-q44", lesson:"t2u6-l11", level:3, q:"An AI assistant suggests `rm -rf build/ *` to “clean the build folder”. What should Amara notice?", options:[
-     {t:"The space before `*` makes it delete everything here too", ok:true, why:"`build/` and `*` are separate arguments: the `*` matches every name here. Ask for an explanation and preview with `echo` first."},
-     {t:"Nothing: AI suggestions are always tested before they’re shown", why:"AI tools can produce plausible but harmful commands. Read before running."},
-     {t:"`-rf` makes it ask before each file", why:"`-f` means force: no questions."},
-     {t:"It only deletes empty folders", why:"`rm -r` deletes folders with all their contents."}
+     {t:"The space before `*` makes it delete everything here too", ok:true, why:"`build/` and `*` are two separate arguments, and the `*` matches every name in this folder. Amara should ask for an explanation and preview the command with `echo` first."},
+     {t:"Nothing: AI suggestions are always tested before they’re shown", why:"AI tools can suggest commands that look fine but do harm. Read a command before you run it."},
+     {t:"`-rf` makes it ask before each file", why:"`-f` means force, so `rm` doesn’t ask any questions."},
+     {t:"It only deletes empty folders", why:"`rm -r` deletes folders with everything inside them."}
    ]},
    {id:"t2u6-q45", lesson:"t2u6-l11", level:2, q:"In PowerShell, which command does the same job as `grep -v done tasks.txt` (show the lines that **don’t** contain “done”)?", options:[
-     {t:"`Select-String done tasks.txt -NotMatch`", ok:true, why:"`-NotMatch` is PowerShell’s version of grep’s `-v`: it keeps the lines that don’t match. (Unlike grep, it also ignores capitals.)"},
+     {t:"`Select-String done tasks.txt -NotMatch`", ok:true, why:"`-NotMatch` works like grep’s `-v` and keeps the lines that don’t match. (Unlike grep, it also ignores capitals.)"},
      {t:"`grep -v done tasks.txt`", why:"Windows has no `grep` command, so PowerShell can’t find it."},
-     {t:"`Select-String done tasks.txt`", why:"That shows the lines that **do** contain “done”: the opposite."},
-     {t:"`Get-Content tasks.txt -Tail done`", why:"`-Tail` takes a number of lines from the end. It doesn’t search."}
+     {t:"`Select-String done tasks.txt`", why:"This shows the lines that **do** contain “done”, and you want the others."},
+     {t:"`Get-Content tasks.txt -Tail done`", why:"`-Tail` needs a number, and it shows that many lines from the end. It doesn’t search for anything."}
    ]},
    {id:"t2u6-q46", lesson:"t2u6-l6", level:1, q:"Which command means the same as `ls -l -a`?", options:[
-     {t:"`ls -la`", ok:true, why:"Short flags can be joined behind one dash: `-la` is `-l` plus `-a`."},
-     {t:"`ls -l-a`", why:"With no space, `-l-a` is one strange word, not two flags. `ls` rejects it."},
-     {t:"`ls --la`", why:"Two dashes start a long flag, and there is no long flag called `la`."},
-     {t:"`ls la`", why:"Without a dash, `la` is an argument: `ls` looks for a file or folder called `la`."}
+     {t:"`ls -la`", ok:true, why:"You can join short flags behind one dash, so `-la` means `-l` and `-a`."},
+     {t:"`ls -l-a`", why:"Without a space, `-l-a` is one strange word instead of two flags, and `ls` rejects it."},
+     {t:"`ls --la`", why:"Two dashes start a long flag, and `ls` has no long flag called `la`."},
+     {t:"`ls la`", why:"Without a dash, `la` is an argument, so `ls` looks for a file or folder called `la`."}
    ]},
    {id:"t2u6-q47", lesson:"t2u6-l2", level:1, q:"What does `~` stand for in a path such as `~/Documents`?", options:[
      {t:"Your home folder", ok:true, why:"The shell replaces `~` with your home folder, such as `/home/amara` or `/Users/amara`."},
-     {t:"The root of the whole system", why:"The root is `/`. Your home folder is a few levels below it."},
-     {t:"Any folder, like a wildcard", why:"`~` always means one folder: your own home folder."},
-     {t:"The Documents folder", why:"`Documents` is the part after the slash. `~` is the folder it is inside."}
+     {t:"The root of the whole system", why:"The root is written `/`. Your home folder is a few levels below it."},
+     {t:"Any folder, like a wildcard", why:"`~` always means the same folder, and that’s your own home folder."},
+     {t:"The Documents folder", why:"`Documents` comes after the slash. `~` is the folder that it’s in."}
    ]},
    {id:"t2u6-q48", lesson:"t2u6-l2", level:1, q:"On Windows, which character separates the folders in `C:\\Users\\amara\\Downloads`?", options:[
      {t:"The backslash `\\`", ok:true, why:"Windows uses backslashes between folders. (PowerShell also accepts forward slashes.)"},
-     {t:"The colon `:`", why:"The colon comes once, after the drive letter: `C:`."},
-     {t:"The space", why:"There are no spaces in this path. Spaces would split it into several words."},
-     {t:"The dot `.`", why:"Dots usually come before a file extension, such as `.txt`."}
+     {t:"The colon `:`", why:"The colon only comes once, after the drive letter `C:`."},
+     {t:"The space", why:"This path has no spaces. If it did, the shell would split it into several words."},
+     {t:"The dot `.`", why:"You’ll usually see a dot before a file extension, such as `.txt`."}
    ]},
    {id:"t2u6-q49", lesson:"t2u6-l2", level:2, q:"Hana is in `/home/hana`. She types `ls Pictures`, then `pwd`. What does `pwd` print?", options:[
-     {t:"`/home/hana`", ok:true, why:"`ls Pictures` only looks inside Pictures. The shell stays where it was."},
-     {t:"`/home/hana/Pictures`", why:"That would be true after `cd Pictures`. `ls` doesn’t move you."},
+     {t:"`/home/hana`", ok:true, why:"`ls Pictures` only shows what’s inside Pictures. The shell stays in the same folder as before."},
+     {t:"`/home/hana/Pictures`", why:"You’d get this path after `cd Pictures`. `ls` doesn’t move you to another folder."},
      {t:"`Pictures`", why:"`pwd` always prints the full path from the root."},
-     {t:"Nothing, because `ls` changed the folder", why:"`ls` changes nothing, and `pwd` always prints something."}
+     {t:"Nothing, because `ls` changed the folder", why:"`ls` doesn’t change the folder, and `pwd` always prints something."}
    ]},
    {id:"t2u6-q50", lesson:"t2u6-l2", level:2, q:"Ana opens Termux on her Android phone and types `pwd`. It prints `/data/data/com.termux/files/home`. What is this folder?", options:[
-     {t:"Termux’s own home folder, private to the app", ok:true, why:"Termux keeps its files in its own storage. The phone’s Files app doesn’t show this folder, and Termux can’t see her photos."},
-     {t:"The root of her whole phone", why:"The root is just `/`. This path is several levels below it."},
-     {t:"The folder with her photos", why:"Termux’s home folder starts empty and is separate from her photos."},
-     {t:"An error message", why:"`pwd` printed a path, which is its normal answer."}
+     {t:"Termux’s own home folder, private to the app", ok:true, why:"Termux keeps its files in its own storage. The phone’s Files app doesn’t show this folder, and Termux can’t see Ana’s photos."},
+     {t:"The root of her whole phone", why:"The root is just `/`, and this path is several levels below it."},
+     {t:"The folder with her photos", why:"Termux’s home folder is empty at first, and it’s separate from her photos."},
+     {t:"An error message", why:"`pwd` is supposed to print a path, so this is its normal answer."}
    ]},
    {id:"t2u6-q51", lesson:"t2u6-l7", level:2, q:"Juma types `cd Documents`. The prompt comes back with no message. What happened?", options:[
-     {t:"The shell moved into Documents", ok:true, why:"`cd` prints nothing when it works. `pwd` will confirm the new place."},
-     {t:"It failed, because there was no message", why:"Failures print an error, such as `No such file or directory`."},
-     {t:"It listed the files, but they were hidden", why:"`cd` never lists files. Use `ls` for that."},
+     {t:"The shell moved into Documents", ok:true, why:"`cd` prints nothing when it works. Juma can check with `pwd` that he’s in the new folder."},
+     {t:"It failed, because there was no message", why:"If `cd` had failed, Juma would see an error, such as `No such file or directory`."},
+     {t:"It listed the files, but they were hidden", why:"`cd` never lists files. To see them, use `ls`."},
      {t:"It is still running", why:"The prompt came back, so the command has finished."}
    ]},
    {id:"t2u6-q52", lesson:"t2u6-l3", level:2, q:"In an empty folder, what does `mkdir -p a/b/c` do in bash?", options:[
-     {t:"Makes `a`, then `b` inside it, then `c` inside that", ok:true, why:"`-p` (parents) makes every missing folder in the path."},
-     {t:"Makes three separate folders side by side, called a, b and c", why:"That would be `mkdir a b c`. The slashes put each folder inside the one before."},
-     {t:"Fails, because `a` doesn’t exist", why:"Without `-p` it would fail. `-p` is there to make the missing folders."},
-     {t:"Makes an empty file called `c`", why:"`mkdir` makes folders, never files."}
+     {t:"Makes `a`, then `b` inside it, then `c` inside that", ok:true, why:"With `-p` (parents), `mkdir` makes every folder that’s missing from the path."},
+     {t:"Makes three separate folders side by side, called a, b and c", why:"To get three folders side by side, you’d type `mkdir a b c`. The slashes put each folder inside the one before."},
+     {t:"Fails, because `a` doesn’t exist", why:"It would fail without `-p`. With `-p`, `mkdir` makes the missing folders too."},
+     {t:"Makes an empty file called `c`", why:"`mkdir` only makes folders. It never makes files."}
    ]},
    {id:"t2u6-q53", lesson:"t2u6-l3", level:2, q:"`notes.txt` holds three lines. Mei runs `touch notes.txt`. What happens to the three lines?", options:[
-     {t:"They stay as they were; only the file’s time changes", ok:true, why:"For a file that exists, `touch` only updates its “last changed” time."},
-     {t:"They are deleted, and the file is empty", why:"That’s what `echo … > notes.txt` can do. `touch` never removes contents."},
-     {t:"A blank line is added at the end", why:"`touch` doesn’t write anything into the file."},
-     {t:"`touch` refuses, because a file with that name already exists", why:"`touch` works on existing files; that was its first job."}
+     {t:"They stay as they were; only the file’s time changes", ok:true, why:"When the file already exists, `touch` only updates its “last changed” time."},
+     {t:"They are deleted, and the file is empty", why:"You could lose the lines with `echo … > notes.txt`, but `touch` never removes what’s in a file."},
+     {t:"A blank line is added at the end", why:"`touch` doesn’t write anything into the file, not even a blank line."},
+     {t:"`touch` refuses, because a file with that name already exists", why:"`touch` works on files that already exist. It was first made for that."}
    ]},
    {id:"t2u6-q54", lesson:"t2u6-l3", level:1, q:"In PowerShell, which command makes an empty file called `todo.txt`?", options:[
-     {t:"`New-Item todo.txt -ItemType File`", ok:true, why:"PowerShell has no `touch`; `New-Item` with `-ItemType File` makes the file."},
+     {t:"`New-Item todo.txt -ItemType File`", ok:true, why:"PowerShell has no `touch`, so you use `New-Item` with `-ItemType File` to make the file."},
      {t:"`touch todo.txt`", why:"PowerShell has no command called `touch`, so it reports an error."},
-     {t:"`mkdir todo.txt`", why:"That makes a folder called `todo.txt`, not a file."},
+     {t:"`mkdir todo.txt`", why:"`mkdir` makes a folder, so you’d get a folder called `todo.txt`."},
      {t:"`cat todo.txt`", why:"`cat` shows a file that already exists. It doesn’t create one."}
    ]},
    {id:"t2u6-q55", lesson:"t2u6-l3", level:2, q:"Tomás has a shopping list in `list.txt`, 10 lines long. Which command adds `milk` without losing the 10 lines?", options:[
-     {t:"`echo \"milk\" >> list.txt`", ok:true, why:"Two arrows add the line to the end and keep what’s there."},
-     {t:"`echo \"milk\" > list.txt`", why:"One arrow empties the file first. Only `milk` would be left."},
-     {t:"`touch milk list.txt`", why:"That makes an empty file called `milk`, and updates the time on `list.txt`. Nothing is added to the list."},
-     {t:"`cat milk >> list.txt`", why:"`cat milk` looks for a file called `milk`, which doesn’t exist, so it only prints an error."}
+     {t:"`echo \"milk\" >> list.txt`", ok:true, why:"Two arrows add the line to the end and keep everything that’s already there."},
+     {t:"`echo \"milk\" > list.txt`", why:"One arrow empties the file first, so only `milk` would be left."},
+     {t:"`touch milk list.txt`", why:"This makes an empty file called `milk` and updates the time on `list.txt`. It doesn’t add anything to the list."},
+     {t:"`cat milk >> list.txt`", why:"`cat milk` looks for a file called `milk`. There isn’t one, so you only get an error."}
    ]},
    {id:"t2u6-q56", lesson:"t2u6-l3", level:1, q:"What does `cat notes.txt todo.txt` do?", options:[
-     {t:"Prints notes.txt, then todo.txt, one after the other", ok:true, why:"`cat` prints each file it is given, in order. That’s where its name, from “concatenate”, comes from."},
-     {t:"Copies notes.txt into todo.txt", why:"That would be `cp notes.txt todo.txt`. `cat` only prints."},
-     {t:"Joins the two files into a new file", why:"Nothing is saved unless you add `>` and a new file name."},
-     {t:"Gives an error, because `cat` can take only one file at a time", why:"`cat` takes any number of files."}
+     {t:"Prints notes.txt, then todo.txt, one after the other", ok:true, why:"`cat` prints each file you give it, in order. Its name comes from “concatenate”."},
+     {t:"Copies notes.txt into todo.txt", why:"To copy the file, you’d type `cp notes.txt todo.txt`. `cat` only prints."},
+     {t:"Joins the two files into a new file", why:"`cat` doesn’t save anything unless you add `>` and the name of a new file."},
+     {t:"Gives an error, because `cat` can take only one file at a time", why:"You can give `cat` any number of files."}
    ]},
    {id:"t2u6-q57", lesson:"t2u6-l8", level:2, q:"In bash, there is a folder `drafts` but no `old-drafts`. What does `mv drafts old-drafts` do?", options:[
-     {t:"Renames the folder to `old-drafts`, with everything inside it", ok:true, why:"`mv` works on folders without any flag. A new name means a rename."},
-     {t:"Fails, because folders need `-r`", why:"`cp` needs `-r` for folders; `mv` doesn’t."},
-     {t:"Makes a copy called `old-drafts`", why:"`mv` never copies. Afterwards there is no folder called `drafts`."},
-     {t:"Moves `drafts` inside a new folder called `old-drafts`", why:"`mv` doesn’t create folders. That would happen only if `old-drafts` already existed."}
+     {t:"Renames the folder to `old-drafts`, with everything inside it", ok:true, why:"`mv` works on folders without a flag. There’s no `old-drafts` yet, so the folder just gets this new name."},
+     {t:"Fails, because folders need `-r`", why:"`cp` needs `-r` for folders, but `mv` doesn’t."},
+     {t:"Makes a copy called `old-drafts`", why:"`mv` never makes a copy. After this command, there’s no folder called `drafts` anymore."},
+     {t:"Moves `drafts` inside a new folder called `old-drafts`", why:"`mv` doesn’t create folders. It would only move `drafts` inside `old-drafts` if that folder already existed."}
    ]},
    {id:"t2u6-q58", lesson:"t2u6-l8", level:2, q:"Priya wants a copy of `notes.txt` inside her `backup` folder, with the same name, and the original kept where it is. Which command does it?", options:[
-     {t:"`cp notes.txt backup/`", ok:true, why:"Source first, then the destination folder. The copy keeps its name, and the original stays."},
-     {t:"`cp backup/ notes.txt`", why:"The order is backwards: from comes first, then to."},
-     {t:"`mv notes.txt backup/`", why:"That moves the file. The original would no longer be where it was."},
-     {t:"`cp -r backup notes.txt`", why:"That tries to copy the whole backup folder to a new name: the wrong way round."}
+     {t:"`cp notes.txt backup/`", ok:true, why:"The source comes first, then the destination folder. The copy keeps its name, and the original stays where it is."},
+     {t:"`cp backup/ notes.txt`", why:"The order is backwards. First you write what you want to copy, and then where it should go."},
+     {t:"`mv notes.txt backup/`", why:"`mv` moves the file, so the original wouldn’t be in its old place anymore."},
+     {t:"`cp -r backup notes.txt`", why:"This is the wrong way round. It tries to copy the whole backup folder to a new name."}
    ]},
    {id:"t2u6-q59", lesson:"t2u6-l9", level:2, q:"In PowerShell, Yuki types `echo rm *.txt` to preview which files `rm *.txt` would delete. What does she see?", options:[
-     {t:"`rm` and `*.txt`, each on its own line: no preview", ok:true, why:"In PowerShell, each command handles wildcards itself, and `echo` doesn’t. To preview, use `ls *.txt` or `Remove-Item *.txt -WhatIf`."},
-     {t:"A list of the .txt files, as in bash", why:"That’s bash, where the shell expands `*.txt` before `echo` runs. PowerShell doesn’t."},
-     {t:"The .txt files are deleted", why:"`echo` only prints; it never deletes."},
-     {t:"An error, because `*` isn’t allowed in PowerShell", why:"PowerShell commands such as `ls` and `Remove-Item` accept `*`; `echo` just prints it as it is."}
+     {t:"`rm` and `*.txt`, each on its own line: no preview", ok:true, why:"In PowerShell, each command handles wildcards itself, and `echo` doesn’t do that. For a preview, use `ls *.txt` or `Remove-Item *.txt -WhatIf`."},
+     {t:"A list of the .txt files, as in bash", why:"You’d see that in bash, where the shell expands `*.txt` before `echo` runs. PowerShell doesn’t do this."},
+     {t:"The .txt files are deleted", why:"`echo` only prints. It never deletes anything."},
+     {t:"An error, because `*` isn’t allowed in PowerShell", why:"PowerShell commands such as `ls` and `Remove-Item` accept `*`, and `echo` just prints it as it is."}
    ]},
    {id:"t2u6-q60", lesson:"t2u6-l4", level:1, q:"`guests.txt` has 40 names, one per line. What does `wc -l guests.txt` print?", options:[
-     {t:"`40 guests.txt`", ok:true, why:"`-l` counts lines, and `wc` adds the file name after the number."},
-     {t:"The first 40 lines of the file", why:"That would be `head -n 40`. `wc` only counts."},
-     {t:"The number of words in the file", why:"That’s `wc -w`. `-l` counts lines."},
-     {t:"The size of the file in bytes", why:"That’s `wc -c`. `-l` counts lines."}
+     {t:"`40 guests.txt`", ok:true, why:"`-l` counts lines, and `wc` writes the file name after the number."},
+     {t:"The first 40 lines of the file", why:"To see the first 40 lines, you’d use `head -n 40`. `wc` only counts."},
+     {t:"The number of words in the file", why:"To count words, you’d use `wc -w`. `-l` counts lines."},
+     {t:"The size of the file in bytes", why:"To get the size in bytes, you’d use `wc -c`. `-l` counts lines."}
    ]},
    {id:"t2u6-q61", lesson:"t2u6-l10", level:1, q:"`nums.txt` holds one number per line. Which command shows them from smallest to largest, by size?", options:[
-     {t:"`sort -n nums.txt`", ok:true, why:"`-n` makes sort compare numbers by size, smallest first."},
+     {t:"`sort -n nums.txt`", ok:true, why:"With `-n`, sort compares the numbers by size and puts the smallest first."},
      {t:"`sort nums.txt`", why:"Without `-n`, sort compares characters, so `100` comes before `9`."},
-     {t:"`sort -r nums.txt`", why:"`-r` reverses the order, and without `-n` it still compares characters."},
-     {t:"`head -n nums.txt`", why:"`head -n` needs a number of lines; it doesn’t sort anything."}
+     {t:"`sort -r nums.txt`", why:"`-r` reverses the order. Without `-n`, sort still compares characters."},
+     {t:"`head -n nums.txt`", why:"`head -n` needs a number of lines, and it doesn’t sort anything."}
    ]},
    {id:"t2u6-q62", lesson:"t2u6-l10", level:2, q:"Each line of `harvest.txt` is day, crop, kilograms, name. What does `sort -k3 -n -r harvest.txt | head -n 1` show?", options:[
-     {t:"The line with the largest number of kilograms", ok:true, why:"`-k3 -n -r` sorts by the 3rd word as a number, largest first, and `head -n 1` keeps the top line."},
-     {t:"The line with the smallest number of kilograms", why:"That would be without `-r`."},
-     {t:"The first line of the file, unsorted", why:"The pipe passes the sorted lines to `head`, not the file as it is."},
-     {t:"The third line of the file", why:"`-k3` means the 3rd word of each line, not the 3rd line."}
+     {t:"The line with the largest number of kilograms", ok:true, why:"`-k3 -n -r` sorts by the 3rd word as a number, with the largest first. Then `head -n 1` keeps the top line."},
+     {t:"The line with the smallest number of kilograms", why:"You’d get the smallest number without `-r`."},
+     {t:"The first line of the file, unsorted", why:"The pipe passes the sorted lines to `head`, so `head` never sees the original order."},
+     {t:"The third line of the file", why:"`-k3` means the 3rd word of each line. It doesn’t choose the 3rd line."}
    ]},
    {id:"t2u6-q63", lesson:"t2u6-l10", level:3, q:"Kenji wants the bean lines of `harvest.txt` saved in a new file, `beans.txt`. Which command does it safely?", options:[
-     {t:"`grep beans harvest.txt > beans.txt`", ok:true, why:"`>` sends grep’s output into the new file. `harvest.txt` is only read."},
-     {t:"`grep beans harvest.txt | beans.txt`", why:"A pipe needs a command on its right. The shell would look for a program called `beans.txt`."},
-     {t:"`grep beans beans.txt > harvest.txt`", why:"The names are swapped: this empties `harvest.txt` and searches a file that doesn’t exist."},
-     {t:"`grep beans harvest.txt >> harvest.txt`", why:"That adds the bean lines to the end of the log itself, so they appear twice there."}
+     {t:"`grep beans harvest.txt > beans.txt`", ok:true, why:"`>` sends grep’s output into the new file. The command only reads `harvest.txt`, so that file doesn’t change."},
+     {t:"`grep beans harvest.txt | beans.txt`", why:"There must be a command after a pipe. The shell would look for a program called `beans.txt`."},
+     {t:"`grep beans beans.txt > harvest.txt`", why:"The two names are swapped. This empties `harvest.txt` and searches a file that doesn’t exist."},
+     {t:"`grep beans harvest.txt >> harvest.txt`", why:"This adds the bean lines to the end of the log itself, so they’d be in there twice."}
    ]},
    {id:"t2u6-q64", lesson:"t2u6-l5", level:1, q:"You opened a manual page with `man grep`. How do you search it for `-v`?", options:[
-     {t:"Type `/-v` and press Enter", ok:true, why:"In `man` and `less`, `/` starts a search. Q quits."},
-     {t:"Press Ctrl + F", why:"That’s the search key in many apps, but not in `man`."},
-     {t:"Type `grep -v`", why:"Inside the manual viewer, typed words are keys for the viewer, not commands."},
-     {t:"Press Q, then type `-v`", why:"Q quits the manual. Then `-v` alone is not a command."}
+     {t:"Type `/-v` and press Enter", ok:true, why:"In `man` and `less`, you start a search with `/`. Press Q to quit."},
+     {t:"Press Ctrl + F", why:"Many apps use Ctrl + F for searching, but `man` doesn’t."},
+     {t:"Type `grep -v`", why:"While the manual is open, the viewer reads what you type as its own keys, so you can’t run commands there."},
+     {t:"Press Q, then type `-v`", why:"Q closes the manual, and `-v` on its own isn’t a command."}
    ]},
    {id:"t2u6-q65", lesson:"t2u6-l5", level:2, q:"Amara has just installed a new tool. Typing its name gives `command not found`, and the spelling is right. What should she try first?", options:[
-     {t:"Close the terminal, open a new one, and try again", ok:true, why:"A terminal that was open before the install may not know where to find the new tool yet. If that doesn’t help, check the tool’s install guide."},
-     {t:"Put `sudo` in front of the name", why:"`sudo` adds power; it doesn’t help the shell find a program."},
-     {t:"Delete the tool’s folder with `rm -rf`", why:"That destroys the install without solving anything."},
-     {t:"Reinstall the whole operating system", why:"Far more than needed. A new terminal window usually fixes it."}
+     {t:"Close the terminal, open a new one, and try again", ok:true, why:"A terminal that was open before the install may not know yet where to find the new tool. If it still doesn’t work in a new terminal, check the tool’s install guide."},
+     {t:"Put `sudo` in front of the name", why:"`sudo` adds power, but it doesn’t help the shell find a program."},
+     {t:"Delete the tool’s folder with `rm -rf`", why:"This would delete the tool she just installed, and it wouldn’t solve the problem."},
+     {t:"Reinstall the whole operating system", why:"Amara doesn’t need to go that far. A new terminal window usually fixes the problem."}
    ]},
    {id:"t2u6-q66", lesson:"t2u6-l5", level:2, q:"Ben sees `ls: invalid option -- 'z'`. What does it mean?", options:[
-     {t:"`ls` doesn’t know a flag called `-z`", ok:true, why:"“invalid option” means a flag the command doesn’t understand. `ls --help` or `man ls` lists the real ones."},
-     {t:"There is no file called z", why:"That would say `No such file or directory`."},
-     {t:"He isn’t allowed to list this folder", why:"That would say `Permission denied`."},
-     {t:"The folder is empty", why:"An empty folder gives no message at all; `ls` just prints nothing."}
+     {t:"`ls` doesn’t know a flag called `-z`", ok:true, why:"“invalid option” means that the command doesn’t understand a flag. You can see the real ones with `ls --help` or `man ls`."},
+     {t:"There is no file called z", why:"If there were no file called z, the message would be `No such file or directory`."},
+     {t:"He isn’t allowed to list this folder", why:"If Ben weren’t allowed to list the folder, he’d see `Permission denied`."},
+     {t:"The folder is empty", why:"For an empty folder, `ls` prints nothing at all, so there’s no message."}
    ]}
   ]
 });

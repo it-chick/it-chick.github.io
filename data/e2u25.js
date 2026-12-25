@@ -224,32 +224,32 @@ ICA.addUnit({
       {
        "t": "Amara checks the door lock three times.",
        "b": 0,
-       "why": "You could stand there and count. Why she does it is another question."
+       "why": "You could stand there and count how often she checks. Why she does it is another question."
       },
       {
        "t": "Amara remembers a burglary next door.",
        "b": 1,
-       "why": "A memory can’t be seen. She could tell you about it, and the telling would be behavior."
+       "why": "Nobody else can see her memory. She could tell you about it, and then the telling would be behavior."
       },
       {
        "t": "Tomás answers after six seconds.",
        "b": 0,
-       "why": "A clock can measure it. The time is a trace of something inside."
+       "why": "You can measure six seconds with a clock. The pause is only a trace of something that happens inside him."
       },
       {
        "t": "Tomás doubts his answer.",
        "b": 1,
-       "why": "Doubt is inside. A long pause can be a sign of it, but it could also mean something else."
+       "why": "His doubt is inside him. A long pause can be a sign of doubt, but it could also mean something else."
       },
       {
        "t": "A child hides behind her father.",
        "b": 0,
-       "why": "Hiding is something she does. “She’s shy” would be an explanation."
+       "why": "Anybody in the room can see her hide. “She’s shy” would be an explanation."
       },
       {
        "t": "A child expects a loud noise.",
        "b": 1,
-       "why": "To expect something is a mental process. Covering her ears would be the behavior that suggests it."
+       "why": "Expecting something happens in the child’s mind. If she covered her ears, that would be behavior that suggests it."
       }
      ]
     },
@@ -262,7 +262,7 @@ ICA.addUnit({
       {
        "t": "Their language has no usual name for the feeling, so the feeling can’t come from the name.",
        "ok": true,
-       "why": "Right. If people without the expression have the same state, the words didn’t create it."
+       "why": "If people have the same state without having an expression for it, then the words can’t have created it."
       },
       {
        "t": "Their language uses the tongue for this feeling more often than any other language does.",
@@ -274,7 +274,7 @@ ICA.addUnit({
       },
       {
        "t": "It showed that sign languages have the same feeling.",
-       "why": "That came from a different study, with deaf signers in the United States."
+       "why": "That result came from a different study, with deaf signers in the United States."
       }
      ]
     },
@@ -287,22 +287,22 @@ ICA.addUnit({
       [
        "Do lonely people notice unfriendly faces faster?",
        "Psychology",
-       "It’s about what goes on when a person perceives, here attention."
+       "This question asks what goes on inside a person who perceives something. Here it’s about attention."
       ],
       [
        "Are people lonelier in countries where more people live alone?",
        "Sociology",
-       "It compares whole societies and how they’re organized."
+       "This question compares whole societies and how they’re organized."
       ],
       [
        "Which brain networks are active when someone feels left out?",
        "Neuroscience",
-       "It looks at the nervous system itself."
+       "This question looks at the nervous system itself."
       ],
       [
        "Does this patient, who has slept badly for months, need medical treatment?",
        "Psychiatry",
-       "It’s a doctor’s question about one person’s health."
+       "A doctor would ask this about one person’s health."
       ]
      ]
     },
@@ -317,25 +317,25 @@ ICA.addUnit({
       {
        "t": "The workers were simply careless.",
        "flag": true,
-       "why": "This is a judgment about people. Five people making the same error should make us look at the button too."
+       "why": "This sentence judges the people. When five people make the same error, we should look at the button too."
       },
       " ",
       {
        "t": "The two buttons are the same size and color.",
        "flag": false,
-       "why": "This describes the situation. It’s just what Fitts and Jones would have wanted to know."
+       "why": "This sentence describes the situation. Fitts and Jones would have wanted to know about buttons that look the same."
       },
       " ",
       {
        "t": "All five errors happened on the night shift, under weak light.",
        "flag": false,
-       "why": "This is an observation about the conditions, and it could be a cause."
+       "why": "This sentence reports the conditions during the errors, and they could be a cause."
       },
       " ",
       {
        "t": "Lazy people will always find a way to press the wrong thing.",
        "flag": true,
-       "why": "This blames a type of person. It also can’t be tested, because it fits every possible result."
+       "why": "This sentence blames a type of person. You also can’t test it, because it fits every possible result."
       }
      ]
     },
@@ -348,7 +348,7 @@ ICA.addUnit({
       {
        "t": "Ask whether the opposite result would also have sounded obvious.",
        "ok": true,
-       "why": "Right. If both results feel like common sense, the feeling tells us little. The study tells us more."
+       "why": "If both results feel like common sense, then that feeling tells us little, and the study tells us more."
       },
       {
        "t": "Decide that the study was a waste of time, because its result was expected.",
@@ -356,11 +356,11 @@ ICA.addUnit({
       },
       {
        "t": "Look for a study with a result that surprises her more.",
-       "why": "Being surprising doesn’t make a result true."
+       "why": "A result isn’t more likely to be true because it surprises people."
       },
       {
        "t": "Ask a friend who also believes it.",
-       "why": "Two people can share the same feeling of “I knew it”."
+       "why": "Her friend may have the same feeling of “I knew it”, so asking wouldn’t test anything."
       }
      ]
     },
@@ -625,23 +625,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ibn al-Haytham writes that seeing needs comparison and judgment",
-       "why": "Early 1000s, in Cairo."
+       "why": "Ibn al-Haytham wrote this in Cairo in the early 1000s."
       },
       {
        "t": "Fechner publishes measurements of sensation",
-       "why": "1860. It gave Wundt something to build on."
+       "why": "Fechner’s book came out in 1860. It gave Wundt something to build on."
       },
       {
        "t": "Wundt’s laboratory begins its research",
-       "why": "Around 1879, in Leipzig."
+       "why": "Wundt’s laboratory in Leipzig began its research around 1879."
       },
       {
        "t": "Watson says that psychology should study only behavior",
-       "why": "1913, partly as an answer to introspection."
+       "why": "Watson wrote this in 1913, partly as an answer to introspection."
       },
       {
        "t": "Cognitive psychology brings mental processes back",
-       "why": "From the 1950s, with new ways to test ideas about the mind."
+       "why": "This began in the 1950s, when there were new ways to test ideas about the mind."
       }
      ]
     },
@@ -654,22 +654,22 @@ ICA.addUnit({
       [
        "“Count how often the rat presses the bar. Leave its feelings out of the report.”",
        "Behaviorism",
-       "Only what can be observed goes into the report."
+       "Behaviorists report only what can be observed, so the rat’s feelings stay out."
       ],
       [
        "“Tell me your dream. What might it be hiding?”",
        "Psychoanalysis",
-       "It looks for a hidden meaning."
+       "Psychoanalysts look for a hidden meaning in a dream."
       ],
       [
        "“People forget the list when we interrupt them. So where was it stored?”",
        "Cognitive psychology",
-       "Behavior is used to test an idea about memory."
+       "Here, behavior (forgetting the list) is used to test an idea about memory."
       ],
       [
        "“Describe the taste, part by part, exactly as you notice it.”",
        "Introspection",
-       "A trained person reports their own experience."
+       "In introspection, a trained person reports their own experience."
       ]
      ]
     },
@@ -682,7 +682,7 @@ ICA.addUnit({
       {
        "t": "It’s a useful sign for the start of research in Wundt’s laboratory.",
        "ok": true,
-       "why": "Right. It marks a place where students did research. It doesn’t mark the first question about the mind."
+       "why": "The date marks a place where students did research. People had asked questions about the mind long before that."
       },
       {
        "t": "It’s the year in which people first asked how the mind works.",
@@ -694,7 +694,7 @@ ICA.addUnit({
       },
       {
        "t": "It’s a mistake, because Wundt had no laboratory.",
-       "why": "He had one. The debate is about how much one date can stand for."
+       "why": "Wundt did have a laboratory. The debate is about how much one date can stand for."
       }
      ]
     },
@@ -711,17 +711,17 @@ ICA.addUnit({
       {
        "t": "A lot in the mind happens without our noticing.",
        "b": 0,
-       "why": "Later research agrees, though its picture of the unnoticed mind is different from his."
+       "why": "Later research agrees with this, though its picture of the unnoticed mind is different from Freud’s."
       },
       {
        "t": "An umbrella in a dream has one fixed hidden meaning.",
        "b": 1,
-       "why": "There’s no good evidence for a dictionary of dream symbols."
+       "why": "There’s no good evidence that dream symbols have fixed meanings you could look up in a dictionary."
       },
       {
        "t": "Talking with a trained person can help.",
        "b": 0,
-       "why": "Studies support several kinds of talking treatment."
+       "why": "Studies support several kinds of treatment in which people talk with a trained person."
       },
       {
        "t": "All children pass through his fixed stages of desire.",
@@ -731,7 +731,7 @@ ICA.addUnit({
       {
        "t": "Experiences in childhood can matter later.",
        "b": 0,
-       "why": "They can. They don’t decide everything, though."
+       "why": "Childhood experiences can matter later, but they don’t decide everything."
       }
      ]
     },
@@ -744,19 +744,19 @@ ICA.addUnit({
       {
        "t": "He wanted Filipino psychology to begin with Filipino ideas and words.",
        "ok": true,
-       "why": "Right. *Kapwa* is one of the ideas that he and his colleagues worked with."
+       "why": "*Kapwa* is one of the Filipino ideas that he and his colleagues worked with."
       },
       {
        "t": "He wanted psychologists in Manila to translate Wundt’s ten volumes as carefully as possible.",
-       "why": "His point was the opposite: not to begin with imported ideas."
+       "why": "Enriquez wanted the opposite. He didn’t want to begin with imported ideas."
       },
       {
        "t": "He wanted to show that culture makes no difference to the mind.",
-       "why": "He argued that culture and language matter from the first question on."
+       "why": "Enriquez argued that culture and language matter from the first question on."
       },
       {
        "t": "He wanted to end all research with experiments.",
-       "why": "He criticized methods that didn’t fit people’s lives. He didn’t ask for an end to research."
+       "why": "Enriquez criticized methods that didn’t fit people’s lives. He didn’t ask for an end to research."
       }
      ]
     },
@@ -1032,22 +1032,22 @@ ICA.addUnit({
      "answer": 145,
      "tol": 1,
      "unit": "milliseconds",
-     "why": "Take the simple time away from the longer one: 410 − 265 = **145 milliseconds**. That’s about a seventh of a second for telling the lights apart and choosing a key.",
+     "why": "Subtract the simple time from the longer one: 410 − 265 = **145 milliseconds**. She needed about a seventh of a second to tell the lights apart and choose a key.",
      "wrongs": [
       {
        "v": 675,
        "tol": 1,
-       "why": "You added the two times. The longer task already contains the simple one, so subtract."
+       "why": "You added the two times. The longer task already includes the simple one, so subtract."
       },
       {
        "v": 410,
        "tol": 1,
-       "why": "That’s the time for all of the second task. It includes noticing the light and moving the finger."
+       "why": "410 milliseconds is the time for the whole second task, so it includes noticing the light and moving the finger."
       },
       {
        "v": 265,
        "tol": 1,
-       "why": "That’s the simple task. The question asks how much time was added."
+       "why": "265 milliseconds is the time for the simple task. The question asks how much time was added."
       }
      ]
     },
@@ -1060,19 +1060,19 @@ ICA.addUnit({
       {
        "t": "For a practiced reader, reading starts without being asked.",
        "ok": true,
-       "why": "Right. The word’s meaning arrives by itself, and has to be pushed aside."
+       "why": "The meaning of the word comes to him by itself, and he has to push it aside before he can name the color."
       },
       {
        "t": "He has trouble telling red from green, so he needs an eye test.",
-       "why": "He would then be slow with plain color squares too. The effect appears in people who see colors well."
+       "why": "If he couldn’t tell red from green, he’d be slow with plain color squares too. This effect appears in people who see colors well."
       },
       {
        "t": "He can’t read English quickly.",
-       "why": "It’s the other way around. A person who can’t read the word isn’t disturbed by it."
+       "why": "If he couldn’t read the word, it wouldn’t disturb him. He’s slow because he reads it so easily."
       },
       {
        "t": "Naming colors is impossible under pressure.",
-       "why": "With plain squares, people do it quickly. The wrong word makes the difference."
+       "why": "People name the colors of plain squares quickly. It’s the wrong word that slows them down."
       }
      ]
     },
@@ -1089,17 +1089,17 @@ ICA.addUnit({
       {
        "t": "How many milliseconds after a wrong note does the brain react?",
        "b": 0,
-       "why": "This is about exact time, and EEG is fast."
+       "why": "You need exact timing for this question, and EEG is fast enough."
       },
       {
        "t": "Which small region changes its activity more for faces than for houses?",
        "b": 1,
-       "why": "This is about place, to a few millimeters."
+       "why": "This question asks about a place in the brain, and fMRI can show places to within a few millimeters."
       },
       {
        "t": "Does a baby on a parent’s lap react to a new sound right away?",
        "b": 0,
-       "why": "EEG sensors are light, and the baby can stay on the lap. A scanner is loud, and you have to lie still."
+       "why": "EEG sensors are light, so the baby can stay on the lap. A scanner is loud, and you have to lie still in it."
       },
       {
        "t": "Which deep areas take part when people find their way through a town?",
@@ -1109,7 +1109,7 @@ ICA.addUnit({
       {
        "t": "In what order do two reactions follow, 50 milliseconds apart?",
        "b": 0,
-       "why": "Blood is far too slow for this. EEG can show it."
+       "why": "The two reactions are only 50 milliseconds apart. Changes in the blood are far too slow to show that, but EEG can."
       }
      ]
     },
@@ -1123,31 +1123,31 @@ ICA.addUnit({
       {
        "t": "Researchers scanned 20 volunteers while they looked at photos of food.",
        "flag": false,
-       "why": "This only says what was done. You may note that 20 people is a small group."
+       "why": "This sentence only says what the researchers did. You may note that 20 people is a small group."
       },
       " ",
       {
        "t": "One area showed a stronger signal for cake than for bread.",
        "flag": false,
-       "why": "This is a careful description of a difference between two conditions."
+       "why": "This sentence carefully describes a difference between two conditions."
       },
       " ",
       {
        "t": "This proves that the volunteers felt guilty about cake.",
        "flag": true,
-       "why": "It goes backward from an area to a feeling. Nobody asked the volunteers."
+       "why": "The writer sees an active area and concludes that there was a feeling. Nobody asked the volunteers."
       },
       " ",
       {
        "t": "Scientists have now found the brain’s cake center.",
        "flag": true,
-       "why": "One stronger spot isn’t a “center” for one thing. Areas take part in many tasks."
+       "why": "One stronger spot isn’t a “center” for one thing. Brain areas take part in many tasks."
       },
       " ",
       {
        "t": "The team plans to repeat the study with a larger group.",
        "flag": false,
-       "why": "That’s good practice."
+       "why": "It’s good practice to repeat a study with a larger group."
       }
      ]
     },
@@ -1160,22 +1160,22 @@ ICA.addUnit({
       [
        "Half of the people read “often” as “daily”, the others as “monthly”.",
        "Words move",
-       "The same word means different amounts to different people."
+       "The word “often” means different amounts to different people."
       ],
       [
        "Nearly everybody says that they always wash their hands. Observers in the restroom see less.",
        "We like to look good",
-       "People tend to give the answer that sounds better."
+       "People tend to give the answer that makes them sound better."
       ],
       [
        "Shoppers explain why they chose a jar, but the reason they give can’t be the right one.",
        "We don’t always know",
-       "People can feel sure about a reason and still be mistaken."
+       "The shoppers can feel sure about their reason and still be mistaken."
       ],
       [
        "In one town, almost nobody marks 1 or 10, however strong the feeling is.",
        "Scales are used in different ways",
-       "It may be a habit or good manners, not a weaker feeling."
+       "People there may avoid 1 and 10 out of habit or good manners. It doesn’t have to mean that their feelings are weaker."
       ]
      ]
     },
@@ -1446,27 +1446,27 @@ ICA.addUnit({
       [
        "Dendrites",
        "Receive messages from other cells",
-       "They’re the branches at the receiving side."
+       "Dendrites are the branches on the receiving side of the cell."
       ],
       [
        "Cell body",
        "Adds up the messages and keeps the cell alive",
-       "The sum decides whether the cell fires."
+       "The cell body adds everything up, and the sum decides whether the cell fires."
       ],
       [
        "Axon",
        "Carries the cell’s own signal away",
-       "It’s the one long cable."
+       "The axon is the one long cable that leads away from the cell body."
       ],
       [
        "Myelin",
        "Makes the signal travel faster",
-       "It’s a fatty cover with small gaps."
+       "Myelin is a fatty cover with small gaps, and it speeds the signal up."
       ],
       [
        "Endings",
        "Pass the message on to the next cell",
-       "Here the packets of messenger are waiting."
+       "Packets of messenger are waiting in the endings, ready for the next cell."
       ]
      ]
     },
@@ -1479,19 +1479,19 @@ ICA.addUnit({
       {
        "t": "They fire more often, and more of them take part.",
        "ok": true,
-       "why": "Right. The single signal stays the same. The number of signals changes."
+       "why": "Each single signal stays the same when you press harder. What changes is the number of signals."
       },
       {
        "t": "Each signal gets taller and stronger, like a louder voice.",
-       "why": "A signal is all or nothing. It doesn’t come in sizes."
+       "why": "A signal is all or nothing, so it can’t get taller or stronger."
       },
       {
        "t": "They send a different neurotransmitter for firm and for soft.",
-       "why": "The cell doesn’t change its messenger for that. It changes how often it fires."
+       "why": "The cell doesn’t change its messenger when you press harder."
       },
       {
        "t": "They send the signal through the axon at a higher speed.",
-       "why": "The speed depends mostly on the axon and its myelin, not on the pressure."
+       "why": "The speed depends mostly on the axon and its myelin. Pressing harder doesn’t change it much."
       }
      ]
     },
@@ -1503,12 +1503,12 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0.01,
      "unit": "seconds",
-     "why": "Time is distance divided by speed: 1.6 ÷ 0.8 = **2 seconds**. The signal for the bump uses faster fibers and arrives in a few hundredths of a second. (These are example numbers. Real speeds vary.)",
+     "why": "Divide the distance by the speed: 1.6 ÷ 0.8 = **2 seconds**. The signal for the bump uses faster fibers and arrives in a few hundredths of a second. (These are example numbers. Real speeds vary.)",
      "wrongs": [
       {
        "v": 1.28,
        "tol": 0.01,
-       "why": "You multiplied. For time, divide the distance by the speed."
+       "why": "You multiplied the two numbers. To get the time, divide the distance by the speed."
       },
       {
        "v": 0.5,
@@ -1525,23 +1525,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "The electrical signal reaches the ending of the axon",
-       "why": "Everything starts with the arriving signal."
+       "why": "Nothing happens at the synapse until the signal arrives there."
       },
       {
        "t": "Packets open and release the neurotransmitter",
-       "why": "The electrical signal makes the packets open."
+       "why": "The electrical signal makes the packets open and let the neurotransmitter out."
       },
       {
        "t": "The neurotransmitter crosses the gap",
-       "why": "It’s now in the space between the two cells."
+       "why": "The neurotransmitter is now in the space between the two cells."
       },
       {
        "t": "It fits into receptors on the next cell",
-       "why": "Only now does the next cell “hear” the message."
+       "why": "The next cell “hears” the message only when the neurotransmitter fits into its receptors."
       },
       {
        "t": "The gap is cleared",
-       "why": "The messenger is taken back or broken down, and the next message can come."
+       "why": "The messenger is taken back or broken down, so the next message can come."
       }
      ]
     },
@@ -1555,19 +1555,19 @@ ICA.addUnit({
       {
        "t": "Your brain has billions of nerve cells.",
        "flag": false,
-       "why": "True: about 86 billion in the brains that were counted."
+       "why": "This is supported: there were about 86 billion in the brains that were counted."
       },
       " ",
       {
        "t": "They talk to each other with chemicals such as serotonin.",
        "flag": false,
-       "why": "True for most synapses."
+       "why": "Most synapses work with chemical messengers, so this part is fine."
       },
       " ",
       {
        "t": "Serotonin has one job: to make you happy.",
        "flag": true,
-       "why": "It takes part in sleep, digestion, body temperature and more."
+       "why": "Serotonin doesn’t have only one job. It takes part in sleep, digestion, body temperature and more."
       },
       " ",
       {
@@ -1579,7 +1579,7 @@ ICA.addUnit({
       {
        "t": "Talk to a doctor before you change any medicine.",
        "flag": false,
-       "why": "That’s sensible, in this ad or anywhere else."
+       "why": "It’s sensible to talk to a doctor first, whether an ad says so or not."
       }
      ]
     },
@@ -1842,27 +1842,27 @@ ICA.addUnit({
       [
        "Frontal lobe",
        "Waiting before you answer an angry message",
-       "Planning and holding back need the front of the brain."
+       "You need the front of the brain to plan and to hold yourself back."
       ],
       [
        "Parietal lobe",
        "Finding your nose with your eyes closed",
-       "It keeps track of where your body parts are."
+       "The parietal lobe keeps track of where your body parts are, so you can find your nose without looking."
       ],
       [
        "Occipital lobe",
        "Noticing that a banana is yellow",
-       "It handles what comes from the eyes."
+       "The occipital lobe handles what comes from the eyes, and that includes color."
       ],
       [
        "Cerebellum",
        "Pouring tea in one smooth movement",
-       "It helps with timing and smoothness."
+       "The cerebellum helps you move smoothly and with good timing."
       ],
       [
        "Brainstem",
        "Breathing while you sleep",
-       "It keeps going without any help from you."
+       "The brainstem keeps you breathing without any help from you."
       ]
      ]
     },
@@ -1874,22 +1874,22 @@ ICA.addUnit({
      "answer": 80,
      "tol": 1,
      "unit": "%",
-     "why": "69 ÷ 86 = 0.802…, which is about **80 percent**. So the number of neurons doesn’t tell you how “important” a part is. The cortex has far fewer.",
+     "why": "69 ÷ 86 = 0.802…, which is about **80 percent**. The cortex has far fewer neurons, so their number doesn’t tell you how “important” a part is.",
      "wrongs": [
       {
        "v": 20,
        "tol": 1,
-       "why": "That’s the share outside the cerebellum: 17 of 86 billion."
+       "why": "20 percent is the share outside the cerebellum: 17 of 86 billion."
       },
       {
        "v": 125,
        "tol": 2,
-       "why": "You divided 86 by 69. A part can’t be more than 100 percent of the whole."
+       "why": "You divided 86 by 69. The cerebellum is a part of the brain, so its share can’t be more than 100 percent."
       },
       {
        "v": 69,
        "tol": 0.5,
-       "why": "That’s the number in billions, not a percentage. Divide it by 86."
+       "why": "69 is the number of neurons in billions. To get a percentage, divide it by 86."
       }
      ]
     },
@@ -1902,19 +1902,19 @@ ICA.addUnit({
       {
        "t": "Skills and memories of events depend on different parts of the brain.",
        "ok": true,
-       "why": "Right. The operation harmed one kind of memory and left the other working."
+       "why": "The operation harmed his memory for events but left his memory for skills working."
       },
       {
        "t": "His hippocampus had grown back after the operation, and memory returned.",
-       "why": "It didn’t grow back, and his memory for events stayed impaired for the rest of his life."
+       "why": "His hippocampus didn’t grow back, and his memory for events stayed impaired for the rest of his life."
       },
       {
        "t": "He was only pretending to forget his practice.",
-       "why": "He was studied by many researchers for decades. The pattern was the same again and again."
+       "why": "Many researchers studied him for decades, and they found the same pattern again and again."
       },
       {
        "t": "Tracing a star needs no brain at all.",
-       "why": "Of course it does. It needs other parts than remembering the day."
+       "why": "You do need your brain to trace a star. But this skill uses other parts of the brain than remembering the day does."
       }
      ]
     },
@@ -1931,32 +1931,32 @@ ICA.addUnit({
       {
        "t": "Language needs a network of areas.",
        "b": 0,
-       "why": "That’s the view today. Broca’s area is one member of the team."
+       "why": "Researchers see it this way today. Broca’s area is one member of a team."
       },
       {
        "t": "Fear is made in the amygdala and nowhere else.",
        "b": 1,
-       "why": "Three people without a working amygdala still panicked in one study."
+       "why": "In one study, three people without a working amygdala still panicked."
       },
       {
        "t": "After a stroke, other areas can sometimes take over part of a job.",
        "b": 0,
-       "why": "This is plasticity. It takes practice and has limits."
+       "why": "This ability is called plasticity. It takes practice, and it has limits."
       },
       {
        "t": "The visual area is useless in a person who was born blind.",
        "b": 1,
-       "why": "It can take on other work, such as reading braille."
+       "why": "In a person who was born blind, this area can take on other work, such as reading braille."
       },
       {
        "t": "The right half of the brain moves the left hand.",
        "b": 0,
-       "why": "The wiring to the body crosses over."
+       "why": "The wiring between brain and body crosses over, so each half moves the opposite side."
       },
       {
        "t": "Each skill is stored in one small spot.",
        "b": 1,
-       "why": "Areas specialize, but skills are the work of several areas together."
+       "why": "Areas do specialize, but several of them work together for each skill."
       }
      ]
     },
@@ -1970,7 +1970,7 @@ ICA.addUnit({
       {
        "t": "When we feel strong emotion, it can be hard to think calmly.",
        "flag": false,
-       "why": "Many people know this, and it doesn’t need a lizard."
+       "why": "Many people know this feeling, and you don’t need a lizard to explain it."
       },
       " ",
       {
@@ -1982,13 +1982,13 @@ ICA.addUnit({
       {
        "t": "Lizards have only this oldest part, and mammals later put a new brain on top.",
        "flag": true,
-       "why": "Reptiles have versions of the same main parts. Parts changed; they weren’t stacked."
+       "why": "Reptiles have versions of the same main parts. During evolution these parts changed, but no new brain was stacked on top."
       },
       " ",
       {
        "t": "A short pause before you answer can help.",
        "flag": false,
-       "why": "Fair advice. It’s only the explanation that needs repair."
+       "why": "This is fair advice. Only the coach’s explanation for it is wrong."
       }
      ]
     },
@@ -2291,23 +2291,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Nerve cells in the skin of the foot fire",
-       "why": "They notice the pressure first."
+       "why": "The nerve cells in your skin are the first to notice the pressure."
       },
       {
        "t": "The signal reaches the spinal cord",
-       "why": "The first synapses are here."
+       "why": "The signal crosses its first synapses in the spinal cord."
       },
       {
        "t": "Muscles pull the foot up",
-       "why": "The order comes from the spinal cord, so it’s quick."
+       "why": "The spinal cord gives this order itself, so your foot moves quickly."
       },
       {
        "t": "You feel pain and see the toy",
-       "why": "The brain needs a longer road and more steps."
+       "why": "The way to the brain is longer and has more steps, so you feel the pain a little later."
       },
       {
        "t": "Ten minutes later, your heart has calmed down again",
-       "why": "Adrenaline in the blood takes longer to fade than a nerve signal."
+       "why": "Adrenaline stays in the blood for a while, so it takes longer to fade than a nerve signal."
       }
      ]
     },
@@ -2324,32 +2324,32 @@ ICA.addUnit({
       {
        "t": "Travels in the blood",
        "b": 1,
-       "why": "That’s how one message can reach the whole body."
+       "why": "Blood goes everywhere, so one message can reach the whole body."
       },
       {
        "t": "Reaches a finger muscle in a few hundredths of a second",
        "b": 0,
-       "why": "Nerves are made for speed."
+       "why": "A message this fast has to travel along nerves."
       },
       {
        "t": "Tells many organs over years that it’s time for puberty",
        "b": 1,
-       "why": "It’s slow, long and wide."
+       "why": "This message is slow, lasts for years and reaches many parts of the body."
       },
       {
        "t": "Crosses one tiny gap to the next cell",
        "b": 0,
-       "why": "This is a synapse."
+       "why": "The tiny gap between two nerve cells is a synapse."
       },
       {
        "t": "Insulin after a meal",
        "b": 1,
-       "why": "The pancreas releases it into the blood."
+       "why": "The pancreas releases insulin into the blood."
       },
       {
        "t": "The order to wink",
        "b": 0,
-       "why": "It goes to one small muscle, and is over at once."
+       "why": "The order goes to one small muscle and is over at once."
       }
      ]
     },
@@ -2362,27 +2362,27 @@ ICA.addUnit({
       [
        "Thyroid",
        "How fast the body uses energy",
-       "It’s in the neck."
+       "The thyroid is in the neck, and its hormone affects how fast the body uses energy."
       ],
       [
        "Pancreas",
        "Moving sugar from the blood into cells",
-       "It does this with insulin."
+       "The pancreas releases insulin, which helps sugar move into the cells."
       ],
       [
        "Pineal gland",
        "Telling the body that it’s night",
-       "It gives out melatonin in the dark."
+       "The pineal gland gives out melatonin when it’s dark."
       ],
       [
        "Adrenal glands",
        "Getting ready for sudden effort",
-       "They give out adrenaline."
+       "The adrenal glands give out adrenaline, which gets the body ready for effort."
       ],
       [
        "Pituitary",
        "Directing other glands",
-       "It works closely with the hypothalamus."
+       "The pituitary works closely with the hypothalamus and sends messages to other glands."
       ]
      ]
     },
@@ -2395,15 +2395,15 @@ ICA.addUnit({
       {
        "t": "The pituitary asks the thyroid for less.",
        "ok": true,
-       "why": "Right. This is negative feedback, like a thermostat in a warm room."
+       "why": "This is negative feedback. A thermostat does the same when a room is warm enough and it turns the heat down."
       },
       {
        "t": "The pituitary asks the thyroid for more, to keep up the good work.",
-       "why": "Then the level would climb higher and higher. Feedback prevents that."
+       "why": "If the pituitary did that, the level would climb higher and higher. Feedback prevents that."
       },
       {
        "t": "The thyroid begins to make insulin instead.",
-       "why": "Insulin is made in the pancreas."
+       "why": "The thyroid doesn’t make insulin. The pancreas does."
       },
       {
        "t": "Nothing, because glands can’t be influenced.",
@@ -2421,25 +2421,25 @@ ICA.addUnit({
       {
        "t": "Oxytocin is released during birth and when a baby drinks milk.",
        "flag": false,
-       "why": "That’s well established."
+       "why": "Research has established this well."
       },
       " ",
       {
        "t": "One puff of our spray, and strangers will trust you.",
        "flag": true,
-       "why": "The large repeat in 2020 found no general effect on trust. And here it would even have to work on someone who didn’t use the spray."
+       "why": "A large repeat of the study in 2020 found no general effect on trust. Here, the spray would even have to work on people who didn’t use it."
       },
       " ",
       {
        "t": "Scientists call it the love hormone because it does only one thing.",
        "flag": true,
-       "why": "Hormones have several jobs. Researchers criticize this nickname."
+       "why": "Oxytocin has several jobs, like other hormones, and researchers criticize this nickname."
       },
       " ",
       {
        "t": "What a hormone does can depend on the situation.",
        "flag": false,
-       "why": "True. It doesn’t help to sell a spray, though."
+       "why": "The evidence supports this sentence, though it doesn’t help to sell a spray."
       }
      ]
     },
@@ -2741,16 +2741,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "A condition that comes from one gene can’t be changed by anything in the surroundings.",
-       "why": "The opposite happened. Special food from the first weeks, with medical care, lets most children with PKU develop well."
+       "why": "With special food from the first weeks and medical care, most children with PKU develop well. So the surroundings can change something here."
       },
       {
        "t": "Surroundings can change the result, even when the cause is a single gene.",
        "ok": true,
-       "why": "Right. The gene stays the same, but food and medical care change what happens to the child."
+       "why": "The gene stays the same, but food and medical care change what happens to the child."
       },
       {
        "t": "PKU is caused by food, and not by genes.",
-       "why": "The cause is a change in one gene. Food matters because the body can’t break down one part of it."
+       "why": "PKU is caused by a change in one gene. Food matters because the body can’t break down one part of it."
       },
       {
        "t": "Most human traits come from one gene, like PKU does.",
@@ -2766,7 +2766,7 @@ ICA.addUnit({
      "answer": 40,
      "tol": 0.5,
      "unit": "%",
-     "why": "Difference: 0.45 − 0.25 = 0.20. Doubled: 0.20 × 2 = 0.40, which is **40%**. It describes the differences in this group, not one person.",
+     "why": "First find the difference: 0.45 − 0.25 = 0.20. Then double it: 0.20 × 2 = 0.40, which is **40%**. The number describes the differences in this group, not one person.",
      "wrongs": [
       {
        "v": 20,
@@ -2776,7 +2776,7 @@ ICA.addUnit({
       {
        "v": 45,
        "tol": 0.5,
-       "why": "That’s the likeness of identical twins. They also share a home, so their likeness alone can’t show the part of genes. You need the comparison."
+       "why": "45% is the likeness of identical twins. They also share a home, so their likeness alone can’t show the part of genes. You need to compare them with fraternal twins."
       },
       {
        "v": 90,
@@ -2798,27 +2798,27 @@ ICA.addUnit({
       {
        "t": "In this group, a bit more than half of the differences go along with genetic differences.",
        "b": 0,
-       "why": "That’s the meaning of the number: differences, in one group, at one time."
+       "why": "Heritability is about the differences in one group at one time, and this sentence says that."
       },
       {
        "t": "60% of Amara’s shyness comes from her genes.",
        "b": 1,
-       "why": "The number describes a group. One person’s trait can’t be divided in this way."
+       "why": "The number describes a group. You can’t divide one person’s trait in this way."
       },
       {
        "t": "The number could be different in another country or another century.",
        "b": 0,
-       "why": "Yes. When surroundings change, the share of differences that comes from them changes too."
+       "why": "When surroundings change, the share of the differences that comes from them changes too."
       },
       {
        "t": "A program that helps shy people can’t work.",
        "b": 1,
-       "why": "Heritability isn’t a limit. A new program is a new surrounding, and the number says nothing about it."
+       "why": "Heritability doesn’t set a limit. A new program changes people’s surroundings, and the number says nothing about how well that works."
       },
       {
        "t": "Two countries differ in this trait because of their genes.",
        "b": 1,
-       "why": "Think of the two pots. High heritability inside groups says nothing about the reason for a difference between groups."
+       "why": "Think of the two pots. Even if heritability is high inside each group, it says nothing about why the groups differ."
       }
      ]
     },
@@ -2831,7 +2831,7 @@ ICA.addUnit({
       [
        "Identical pairs are much more alike than fraternal pairs",
        "Genes have a part in the differences",
-       "This gap is what a twin study looks for. Both kinds of twins share a home, but identical twins share more DNA."
+       "A twin study looks for this gap. Both kinds of twins share a home, but identical twins share more DNA."
       ],
       [
        "Identical and fraternal pairs are equally alike, and very alike",
@@ -2841,7 +2841,7 @@ ICA.addUnit({
       [
        "Even identical pairs differ a lot",
        "Things that twins don’t share matter",
-       "Their DNA is almost the same and so is their home. What’s left is separate experiences, luck and measurement errors."
+       "Their DNA is almost the same, and so is their home. That leaves separate experiences, luck and measurement errors."
       ]
      ]
     },
@@ -2862,11 +2862,11 @@ ICA.addUnit({
       {
        "t": "The genes did no better than genes picked by chance.",
        "ok": true,
-       "why": "Right. The earlier results came mostly from small studies, and they didn’t hold up in large ones."
+       "why": "The earlier results came mostly from small studies, and they didn’t hold up in large ones."
       },
       {
        "t": "The genes worked for men, but they didn’t work for women in any of the samples.",
-       "why": "The study found no clear support for these genes in general. It didn’t report such a split."
+       "why": "The study found no clear support for these genes in general. It didn’t report a difference between men and women."
       }
      ]
     },
@@ -2881,27 +2881,27 @@ ICA.addUnit({
       {
        "t": "Identical twins were more alike in curiosity than fraternal twins. ",
        "flag": false,
-       "why": "This is exactly what a twin study can report."
+       "why": "A twin study can report this, because it compares the two kinds of twins."
       },
       {
        "t": "About 45% of the differences in the group went along with genetic differences. ",
        "flag": false,
-       "why": "Correct wording: differences, in a group."
+       "why": "The wording is correct, because it speaks of differences in a group."
       },
       {
        "t": "So 45% of your own curiosity was decided before you were born. ",
        "flag": true,
-       "why": "This jumps from a group to one person. The number can’t do that."
+       "why": "This sentence jumps from a group to one person, and the number can’t tell us about one person."
       },
       {
        "t": "The twins all came from one country, so other places may give other numbers. ",
        "flag": false,
-       "why": "A fair limit. Heritability can differ between places and times."
+       "why": "The writer names a fair limit. Heritability can differ between places and times."
       },
       {
        "t": "Schools can stop trying to make children curious.",
        "flag": true,
-       "why": "Heritability isn’t a limit. A good school is part of the surroundings, and it may change a lot."
+       "why": "Heritability doesn’t set a limit. A good school is part of a child’s surroundings, and it may change a lot."
       }
      ]
     },
@@ -3199,22 +3199,22 @@ ICA.addUnit({
       [
        "N1",
        "Drifting off: a small sound is enough to wake you",
-       "It’s the step between waking and sleeping. Many people don’t notice that they were asleep."
+       "N1 is the step between waking and sleeping. Many people don’t notice that they were asleep."
       ],
       [
        "N3",
        "Slow, large brain waves: it’s hard to wake you",
-       "This is deep sleep, most common in the first half of the night."
+       "N3 is deep sleep. It’s most common in the first half of the night."
       ],
       [
        "REM",
        "Quick eye movements, an active brain and loose muscles",
-       "Its name comes from the eye movements, and its periods grow toward morning."
+       "REM is named after the eye movements, and REM periods get longer toward morning."
       ],
       [
        "N2",
        "Light sleep with short bursts of fast waves: about half of an adult’s night",
-       "It’s between drifting off and deep sleep, and adults spend more time in it than in any other kind."
+       "N2 comes between drifting off and deep sleep, and adults spend more time in it than in any other kind of sleep."
       ]
      ]
     },
@@ -3231,7 +3231,7 @@ ICA.addUnit({
       {
        "t": "In the last hours before waking up",
        "ok": true,
-       "why": "Right. REM periods get longer toward morning. That’s why many people remember a dream when the alarm rings."
+       "why": "REM periods get longer toward morning. That’s why many people remember a dream when the alarm rings."
       },
       {
        "t": "In the middle of the first round, together with the deepest part of deep sleep",
@@ -3239,7 +3239,7 @@ ICA.addUnit({
       },
       {
        "t": "At any time, because the rounds are all the same",
-       "why": "The rounds change. Early ones have more deep sleep, late ones have more REM."
+       "why": "The rounds change during the night. Early ones have more deep sleep, and late ones have more REM."
       }
      ]
     },
@@ -3256,17 +3256,17 @@ ICA.addUnit({
       {
        "t": "After a long nap, Priya isn’t tired at bedtime.",
        "b": 0,
-       "why": "The nap used up part of the pressure that had built up."
+       "why": "Her nap used up part of the sleep pressure that had built up."
       },
       {
        "t": "After a night without sleep, Kenji feels a bit better at ten in the morning.",
        "b": 1,
-       "why": "He’s been awake even longer, so the pressure is higher. The clock is helping him up."
+       "why": "He’s been awake even longer, so his sleep pressure is higher. He feels better because his body clock is helping him up."
       },
       {
        "t": "The longer Sione stays awake, the faster he falls asleep in the end.",
        "b": 0,
-       "why": "The hourglass keeps filling while he’s awake."
+       "why": "Sleep pressure is like an hourglass that keeps filling while he’s awake."
       },
       {
        "t": "A week after flying home, Lucía is sleepy at the right time again.",
@@ -3276,7 +3276,7 @@ ICA.addUnit({
       {
        "t": "Even with a free week, a night nurse finds it hard to sleep at noon.",
        "b": 1,
-       "why": "The clock says “day” at noon, whatever the person has planned."
+       "why": "At noon, a nurse’s body clock says “day”, whatever the plan is."
       }
      ]
     },
@@ -3296,12 +3296,12 @@ ICA.addUnit({
       },
       {
        "t": "Electric light has no influence on sleep.",
-       "why": "The study can’t say that. Light in the evening does move the body clock."
+       "why": "The study can’t show that. Light in the evening does move the body clock."
       },
       {
        "t": "People without electric light don’t always sleep eight or nine hours.",
        "ok": true,
-       "why": "Right. Averages in the three groups were between about 5.7 and 7.1 hours."
+       "why": "In the three groups, people slept between about 5.7 and 7.1 hours on average."
       }
      ]
     },
@@ -3318,22 +3318,22 @@ ICA.addUnit({
       {
        "t": "People who are kept awake make more mistakes.",
        "b": 0,
-       "why": "Many experiments show it, with simple reaction tests and with real tasks."
+       "why": "Many experiments show this, both with simple reaction tests and with real tasks."
       },
       {
        "t": "Sleep washes waste out of the human brain.",
        "b": 1,
-       "why": "Studies of mice disagree with each other, so this is an open question."
+       "why": "Studies of mice disagree with each other about this, so the question is still open."
       },
       {
        "t": "Sleep helps to keep new memories.",
        "b": 0,
-       "why": "The main finding is solid, although researchers still work on the details."
+       "why": "The main finding is solid, although researchers are still working on the details."
       },
       {
        "t": "Dreams have one main purpose.",
        "b": 1,
-       "why": "There are several ideas, for example that dreams help with feelings. None of them is settled."
+       "why": "There are several ideas about this, for example that dreams help us with feelings. None of them is settled."
       }
      ]
     },
@@ -3348,27 +3348,27 @@ ICA.addUnit({
       {
        "t": "We have them in REM sleep and in other parts of the night, too. ",
        "flag": false,
-       "why": "Correct. Dreams are reported from non-REM sleep as well."
+       "why": "People report dreams from non-REM sleep as well as from REM sleep."
       },
       {
        "t": "A dream about water always means that you’re hiding a wish. ",
        "flag": true,
-       "why": "There’s no evidence for a fixed code of symbols."
+       "why": "There’s no evidence for a fixed code of dream symbols."
       },
       {
        "t": "Dreams often use people and worries from our daily life. ",
        "flag": false,
-       "why": "Studies in different societies find links with waking life."
+       "why": "Studies in different societies have found links between dreams and waking life."
       },
       {
        "t": "Some people know that they’re dreaming while they dream. ",
        "flag": false,
-       "why": "That’s a lucid dream, and laboratories have confirmed it with eye signals."
+       "why": "This is called a lucid dream, and laboratories have confirmed it with eye signals."
       },
       {
        "t": "And if you dream of an exam, you’ll soon have bad luck.",
        "flag": true,
-       "why": "Dreams don’t tell the future. An exam dream may simply show that something is on your mind."
+       "why": "Dreams don’t tell the future. If you dream of an exam, it may only show that something is on your mind."
       }
      ]
     },
@@ -3660,20 +3660,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sending light through the optic nerve to the brain",
-       "why": "No light goes through the nerve. It carries signals."
+       "why": "No light goes through the optic nerve. The nerve carries signals."
       },
       {
        "t": "Turning light, sound or pressure into nerve signals",
        "ok": true,
-       "why": "Right. Every sense has cells that do this translation."
+       "why": "Every sense has cells that turn what arrives from outside into nerve signals."
       },
       {
        "t": "Recognizing a face or a melody that you’ve met before",
-       "why": "That’s perception, the last part of the road."
+       "why": "Recognizing a face or a melody is perception, which is the last part of the road."
       },
       {
        "t": "Turning up a weak sound with a hearing aid",
-       "why": "A hearing aid makes the sound stronger. The hair cells still do the translation."
+       "why": "A hearing aid only makes the sound stronger. The hair cells still have to turn it into nerve signals."
       }
      ]
     },
@@ -3690,22 +3690,22 @@ ICA.addUnit({
       {
        "t": "You read small print at a sunny window.",
        "b": 1,
-       "why": "Fine detail in good light is work for the cones in the fovea."
+       "why": "You use the cones in your fovea to see fine detail in good light."
       },
       {
        "t": "You find your way to the bathroom at night without a lamp.",
        "b": 0,
-       "why": "Rods work in dim light. You see shapes, but hardly any color."
+       "why": "Rods work in dim light. They show you shapes, but hardly any color."
       },
       {
        "t": "You choose the ripest tomato in the store.",
        "b": 1,
-       "why": "Color needs cones."
+       "why": "You judge the tomatoes by their color, and you need cones to see color."
       },
       {
        "t": "You notice a faint star a little to the side of where you’re looking.",
        "b": 0,
-       "why": "Rods are around the fovea, and they can catch very weak light."
+       "why": "There are rods all around the fovea, and they can catch very weak light."
       }
      ]
     },
@@ -3718,7 +3718,7 @@ ICA.addUnit({
       {
        "t": "To the right side of the brain, from both eyes",
        "ok": true,
-       "why": "Right. After the crossing, each side of the brain gets the opposite half of the view."
+       "why": "After the crossing, each side of the brain gets the opposite half of the view."
       },
       {
        "t": "To the left side of the brain, from the left eye only",
@@ -3726,11 +3726,11 @@ ICA.addUnit({
       },
       {
        "t": "To the right side of the brain, but only from the left eye",
-       "why": "The right eye sees the bird as well. The crossing sorts halves of the view, not eyes."
+       "why": "The right eye sees the bird as well. The crossing sorts the signals by the half of the view they come from, not by eye."
       },
       {
        "t": "To both sides of the brain in equal parts, straight from the retina",
-       "why": "Each side gets one half of the view first. They exchange information later."
+       "why": "Each side of the brain gets one half of the view first. The two sides exchange information later."
       }
      ]
     },
@@ -3742,23 +3742,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "The air in the ear canal trembles",
-       "why": "The outer ear catches the sound, and the canal leads it in."
+       "why": "The outer ear catches the sound, and the ear canal leads it in."
       },
       {
        "t": "The eardrum moves",
-       "why": "The trembling air pushes a thin skin at the end of the canal."
+       "why": "The eardrum is a thin skin at the end of the canal, and the trembling air pushes it."
       },
       {
        "t": "Three tiny bones pass the movement on",
-       "why": "They connect the eardrum with the inner ear and make the push stronger."
+       "why": "These bones connect the eardrum with the inner ear and make the push stronger."
       },
       {
        "t": "Fluid and a soft strip move in the cochlea",
-       "why": "The last bone pushes on the snail shell, and a wave runs through it."
+       "why": "The last bone pushes on the cochlea, which is shaped like a snail shell, and a wave runs through it."
       },
       {
        "t": "Hair cells bend and start a nerve signal",
-       "why": "This is the translation. Only now is there something that the brain can use."
+       "why": "The hair cells turn movement into nerve signals. Until this step, there was nothing that the brain could use."
       }
      ]
     },
@@ -3770,20 +3770,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Low sounds, such as a distant truck",
-       "why": "Low sounds move the strip most near the far end."
+       "why": "Low sounds move the strip most near the far end of the cochlea, not near the entrance."
       },
       {
        "t": "All sounds equally, because every hair cell answers to every sound",
-       "why": "Different places on the strip answer best to different pitches."
+       "why": "Different places on the strip respond best to different pitches."
       },
       {
        "t": "High sounds, such as birdsong",
        "ok": true,
-       "why": "Right. The entrance is the place for high sounds. Many people lose these first as they get older."
+       "why": "The cells near the entrance respond to high sounds. Many people lose these first as they get older."
       },
       {
        "t": "Only very loud sounds, because they need the most cells to be noticed",
-       "why": "The place on the strip sorts high and low, not loud and soft."
+       "why": "The place on the strip has to do with how high or low a sound is, not with how loud it is."
       }
      ]
     },
@@ -3796,17 +3796,17 @@ ICA.addUnit({
       [
        "A sound reaches the left ear a tiny moment earlier",
        "The sound comes from the left",
-       "The brain compares the time of arrival at the two ears."
+       "The brain compares when the sound arrives at each ear."
       ],
       [
        "The two eyes have slightly different views of a cup",
        "The cup is close by",
-       "The nearer a thing is, the more the two views differ."
+       "The nearer a thing is, the more the views of your two eyes differ."
       ],
       [
        "A tree covers part of a house",
        "The house is behind the tree",
-       "This clue works with one eye as well, and in pictures."
+       "Whatever covers something else must be in front of it. You can use this clue with one eye as well, and in pictures."
       ]
      ]
     },
@@ -4065,20 +4065,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The skin of the forearm is always colder than the fingers.",
-       "why": "Temperature isn’t the reason. It’s about how many sensors there are."
+       "why": "Temperature isn’t the reason. What matters is how many sensors there are."
       },
       {
        "t": "The fingertip has more sensors close together, and more space in the brain.",
        "ok": true,
-       "why": "Right. Both make it possible to tell two near points apart."
+       "why": "With more sensors and more space in the brain, you can tell two near points apart."
       },
       {
        "t": "The forearm has no sensors for touch, so the brain has to guess everything.",
-       "why": "It has sensors, but fewer in the same area."
+       "why": "The forearm does have touch sensors, but fewer of them in the same area."
       },
       {
        "t": "The fingertip is nearer to the brain than the forearm is.",
-       "why": "It’s farther away, and the distance doesn’t decide this."
+       "why": "The fingertip is farther from the brain than the forearm is, and the distance doesn’t decide this."
       }
      ]
     },
@@ -4091,22 +4091,22 @@ ICA.addUnit({
       [
        "You put a cup on a shelf behind you without looking",
        "Proprioception: sensors in muscles and joints",
-       "They tell you where your hand is, even when you can’t see it."
+       "Sensors in your muscles and joints tell you where your hand is, even when you can’t see it."
       ],
       [
        "You notice that the elevator has started to move, with your eyes closed",
        "Balance: canals and sensors in the inner ear",
-       "They answer to movement and to the direction of the ground."
+       "The canals and sensors in your inner ear respond to movement and to the direction of the ground."
       ],
       [
        "Mint tea feels cool in your mouth, although it’s hot",
        "Cold sensors: a substance opens them",
-       "Mint presses the same button as cold does."
+       "Mint opens the same sensors that cold does, so your brain gets a message of “cold”."
       ],
       [
        "You feel the letters of a braille sign",
        "Touch: many sensors close together",
-       "Fingertips can feel dots that are very near to each other."
+       "With so many sensors, your fingertips can feel dots that are very near to each other."
       ]
      ]
     },
@@ -4123,22 +4123,22 @@ ICA.addUnit({
       {
        "t": "Nerve endings in the skin answer to heat that could burn.",
        "b": 0,
-       "why": "That’s the first message, before anybody feels anything."
+       "why": "This is the first message from the nerves, before anybody feels anything."
       },
       {
        "t": "“It feels like needles, and it scares me.”",
        "b": 1,
-       "why": "An experience with a feeling in it. Only the person can report it."
+       "why": "The person describes an experience with a feeling in it, and nobody else can report that."
       },
       {
        "t": "During a general anesthetic, nerves in the body still answer to the cut.",
        "b": 0,
-       "why": "The message starts, but the person feels nothing."
+       "why": "The nerves send their message, but the person feels nothing."
       },
       {
        "t": "A missing foot hurts.",
        "b": 1,
-       "why": "There are no nerve endings in the foot any more. The experience is real all the same."
+       "why": "The foot is gone, so it has no nerve endings that could send a message. The experience is still real."
       }
      ]
     },
@@ -4150,20 +4150,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "These people had only imagined their pain.",
-       "why": "Relief by expectation doesn’t make the pain unreal. The nervous system can turn real pain down."
+       "why": "Pain is still real when expectation relieves it. The nervous system can turn real pain down."
       },
       {
        "t": "Pills without a drug can replace all other treatment.",
-       "why": "The effect is often small, and it doesn’t heal an illness."
+       "why": "The effect of such pills is often small, and it doesn’t heal an illness."
       },
       {
        "t": "The people weren’t telling the truth, because they wanted to please the researchers.",
-       "why": "Some may be polite. But studies also find changes in the body, for example in its own painkillers."
+       "why": "Some of them may have been polite. But studies also find changes in the body, for example in its own painkillers."
       },
       {
        "t": "Expectation is one of the things that can turn pain down.",
        "ok": true,
-       "why": "Right. Attention, fear, sleep and touch can change it as well."
+       "why": "The people expected relief, and many felt it. Attention, fear, sleep and touch can change pain as well."
       }
      ]
     },
@@ -4178,27 +4178,27 @@ ICA.addUnit({
       {
        "t": "Bitter can be tasted only at the back of the tongue. ",
        "flag": true,
-       "why": "That’s the tongue map. All areas with taste buds can taste all the basic tastes."
+       "why": "The blogger is repeating the old tongue map. All areas with taste buds can taste all the basic tastes."
       },
       {
        "t": "Smell has a large part in what we call taste. ",
        "flag": false,
-       "why": "Correct. Smells reach the nose from the back of the mouth."
+       "why": "The blogger is right about this. Smells reach the nose from the back of the mouth while you eat."
       },
       {
        "t": "Umami is one of the basic tastes. ",
        "flag": false,
-       "why": "Correct. It’s the savory one."
+       "why": "Umami is the savory basic taste."
       },
       {
        "t": "Scientists have shown that humans have the weakest nose of all animals. ",
        "flag": true,
-       "why": "This is an old belief without good tests. For some substances, people do very well."
+       "why": "People have believed this for a long time, but without good tests. For some substances, the human nose does very well."
       },
       {
        "t": "Taste cells are replaced again and again. ",
        "flag": false,
-       "why": "Correct, every week or two."
+       "why": "Your body replaces its taste cells every week or two."
       }
      ]
     },
@@ -4211,19 +4211,19 @@ ICA.addUnit({
       {
        "t": "Language and habit shape how well people can name smells.",
        "ok": true,
-       "why": "Right. Jahai has real words for smells, and its speakers used them easily."
+       "why": "Jahai has real words for smells, and its speakers used them easily in the study."
       },
       {
        "t": "The Jahai have a different nose, with thousands of extra kinds of receptors in it.",
-       "why": "The study was about naming. It didn’t find a different nose."
+       "why": "The study looked at how people name smells. It didn’t find that anyone has a different nose."
       },
       {
        "t": "English speakers can’t smell the difference between lemon and smoke.",
-       "why": "They can smell it. They find it hard to put smells into words."
+       "why": "English speakers can smell the difference. They just find it hard to put smells into words."
       },
       {
        "t": "No language in the world has its own words for smells.",
-       "why": "Jahai has them, and that’s the interesting point."
+       "why": "Jahai does have its own words for smells, and that’s why the study is so interesting."
       }
      ]
     },
@@ -4512,20 +4512,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The blind spot is only there in the dark, when the pupil is large.",
-       "why": "It’s always there. It’s the place where the optic nerve leaves the eye."
+       "why": "The blind spot is there all the time. It’s the place where the optic nerve leaves the eye."
       },
       {
        "t": "The brain continues what’s around the gap, and the other eye helps.",
        "ok": true,
-       "why": "Right. With both eyes open, each eye covers the gap of the other one. With one eye, the brain fills it in."
+       "why": "With both eyes open, each eye covers the gap of the other one. With one eye, the brain fills in the gap."
       },
       {
        "t": "The lens bends the light around the hole, so no light is ever lost.",
-       "why": "Light does fall there. There are just no cells to catch it."
+       "why": "Light does fall on the blind spot. There are just no cells there to catch it."
       },
       {
        "t": "Only people with an eye illness have a blind spot.",
-       "why": "Every healthy eye has one."
+       "why": "Every healthy eye has a blind spot."
       }
      ]
     },
@@ -4542,22 +4542,22 @@ ICA.addUnit({
       {
        "t": "You read a big, clear stop sign in sunlight.",
        "b": 0,
-       "why": "The signal is strong. Expectation has little to add."
+       "why": "The signal is strong and clear, so your expectation has little to add."
       },
       {
        "t": "You understand your brother on a line full of noise.",
        "b": 1,
-       "why": "Much is missing. You fill it in from what you know about him and the topic."
+       "why": "Much of what he says is missing. You fill it in from what you know about him and the topic."
       },
       {
        "t": "You see a face in two windows and a door.",
        "b": 1,
-       "why": "There’s no face in the signal. The brain is used to looking for faces."
+       "why": "There’s no face in the signal. You see one because the brain is used to looking for faces."
       },
       {
        "t": "A loud bang makes you jump while you’re reading.",
        "b": 0,
-       "why": "You expected nothing. A strong signal came through anyway."
+       "why": "You weren’t expecting anything, but the signal was so strong that it came through anyway."
       }
      ]
     },
@@ -4569,16 +4569,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "People with good ears never need to look at a face.",
-       "why": "The film works for people with good hearing, too. Faces help everyone in noise."
+       "why": "The film works for people with good hearing, too. Seeing a face helps everyone when there’s noise."
       },
       {
        "t": "The recording was bad, so the sound was unclear for everyone.",
-       "why": "With closed eyes, people hear a clear “ba”."
+       "why": "When people close their eyes, they hear a clear “ba”, so the recording isn’t the problem."
       },
       {
        "t": "The brain joins what it sees and what it hears into one result.",
        "ok": true,
-       "why": "Right. You don’t hear two reports. You get one estimate that fits both as well as possible."
+       "why": "You don’t hear two separate reports. Your brain makes one estimate that fits both the voice and the lips as well as possible."
       },
       {
        "t": "Everybody hears “da”, in every country and on every single try.",
@@ -4595,7 +4595,7 @@ ICA.addUnit({
       [
        "Half of the viewers miss a gorilla while counting passes",
        "Attention decides what we notice",
-       "The gorilla was in plain view, but attention was with the ball."
+       "The gorilla was in plain view, but the viewers’ attention was on the ball."
       ],
       [
        "A cough hides a sound, and listeners hear the word complete",
@@ -4605,12 +4605,12 @@ ICA.addUnit({
       [
        "You can’t see your own eyes move in a mirror",
        "The brain turns the picture down during eye jumps",
-       "So the world looks steady although your eyes jump several times a second."
+       "This is why the world looks steady although your eyes jump several times a second."
       ],
       [
        "People disagree about the color of a dress in a photo",
        "The brain corrects for the light that it assumes",
-       "Different assumptions about the light lead to different colors."
+       "People assume different kinds of light in the photo, so they see different colors."
       ]
      ]
     },
@@ -4622,20 +4622,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It’s certain that people in round houses can’t see the illusion.",
-       "why": "The studies can’t show this, and the explanation by straight walls is itself in doubt."
+       "why": "The studies can’t show this. Even the explanation that blames straight walls is in doubt."
       },
       {
        "t": "It’s certain that culture has no influence on anything that people see.",
-       "why": "The 2025 paper is about this illusion and one explanation. It can’t settle everything."
+       "why": "The 2025 paper is about this one illusion and one explanation for it. It can’t settle everything."
       },
       {
        "t": "The groups were never tested, so nothing can be said about them at all.",
-       "why": "They were tested in the 1960s. The question is what the results mean."
+       "why": "The groups were tested in the 1960s. The question is what the results mean."
       },
       {
        "t": "Groups differed in the 1960s, but the “corners” explanation is now in doubt.",
        "ok": true,
-       "why": "Right. Animals and people who were born blind also show the illusion, so corners in daily life probably aren’t the cause."
+       "why": "Animals and people who were born blind also show the illusion, so corners in daily life probably aren’t the cause."
       }
      ]
     },
@@ -4649,27 +4649,27 @@ ICA.addUnit({
       {
        "t": "Perception is the brain’s best estimate. ",
        "flag": false,
-       "why": "That’s the main idea of the lesson."
+       "why": "Your neighbor has understood the main idea of the lesson."
       },
       {
        "t": "So we can never know anything about the world. ",
        "flag": true,
-       "why": "Most estimates are good, and we can check them by moving, touching or asking."
+       "why": "Most of the brain’s estimates are good, and we can check them by moving, touching or asking."
       },
       {
        "t": "When signals are weak, we depend more on what we expect. ",
        "flag": false,
-       "why": "Correct. Think of dusk or a bad phone line."
+       "why": "This happens at dusk, for example, or on a bad phone line."
       },
       {
        "t": "People who lose sight may see pictures that aren’t there. ",
        "flag": false,
-       "why": "Correct. It’s known as Charles Bonnet syndrome."
+       "why": "This is known as Charles Bonnet syndrome."
       },
       {
        "t": "And that always means that they have a mental illness.",
        "flag": true,
-       "why": "It doesn’t. The visual part of the brain gets less from the eyes and makes its own pictures."
+       "why": "It doesn’t mean that. The visual part of the brain gets less from the eyes and makes its own pictures."
       }
      ]
     },
@@ -4985,20 +4985,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It gets smaller, because caffeine uses up adenosine.",
-       "why": "Caffeine doesn’t remove adenosine. It only takes its place at the receptors."
+       "why": "Caffeine doesn’t remove adenosine. It only takes adenosine’s place at the receptors."
       },
       {
        "t": "It stops growing until the next morning.",
-       "why": "The need grows as long as she’s awake, with or without coffee."
+       "why": "Her need for sleep grows as long as she’s awake, with or without coffee."
       },
       {
        "t": "It goes on growing, and she feels less of it for some hours.",
        "ok": true,
-       "why": "Right. When the caffeine is gone, the tiredness arrives."
+       "why": "The coffee only hides her tiredness for a while. When the caffeine is gone, she’ll feel it."
       },
       {
        "t": "It changes into real energy that her muscles can use the next day.",
-       "why": "Caffeine isn’t food. It blocks a signal."
+       "why": "Caffeine isn’t food, so it can’t give her muscles energy. It blocks a signal."
       }
      ]
     },
@@ -5011,22 +5011,22 @@ ICA.addUnit({
       [
        "Caffeine",
        "Blocks the receptors for adenosine",
-       "So the “you’re tired” signal doesn’t get through."
+       "Adenosine tells the brain that you’re tired. Caffeine keeps that signal from getting through."
       ],
       [
        "Alcohol",
        "Strengthens a calming signal and weakens an exciting one",
-       "That’s why it slows thinking and movement."
+       "Because alcohol does both of these things, it slows thinking and movement."
       ],
       [
        "Morphine",
        "Acts like the body’s own painkillers",
-       "It’s an important medicine, and it also slows breathing."
+       "Morphine is an important medicine, but it also slows breathing."
       ],
       [
        "Nicotine",
        "Acts like acetylcholine at some receptors",
-       "It gives a short lift, and the wish for more comes soon."
+       "Nicotine gives a short lift, and the wish for more comes soon."
       ]
      ]
     },
@@ -5043,22 +5043,22 @@ ICA.addUnit({
       {
        "t": "The same cup of coffee wakes someone up less than it did a year ago.",
        "b": 0,
-       "why": "The nervous system has adapted, so the same amount does less."
+       "why": "The nervous system has adapted to the coffee, so the same amount does less."
       },
       {
        "t": "A headache comes on the first day without coffee.",
        "b": 1,
-       "why": "The substance is missing, and the body’s counter-push is still there."
+       "why": "The caffeine is missing, but the body is still pushing back against it as before."
       },
       {
        "t": "A medicine helps less after some months, and the doctor checks the plan.",
        "b": 0,
-       "why": "Less effect from the same amount. It’s a question for the doctor, and never one to solve alone."
+       "why": "The same amount has less effect now. The person should ask the doctor about it and never try to solve it alone."
       },
       {
        "t": "After a sudden stop, a person who drank heavily every day begins to shake.",
        "b": 1,
-       "why": "This can become dangerous. The person needs medical help at once."
+       "why": "The body reacts because the alcohol is suddenly missing. This can become dangerous, and the person needs medical help at once."
       }
      ]
     },
@@ -5070,20 +5070,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Tomás has shown that he can’t control himself.",
-       "why": "Nothing says so. A body can adapt when a medicine is taken correctly."
+       "why": "We don’t know anything like that about Tomás. A body can adapt even when a medicine is taken correctly."
       },
       {
        "t": "His body has adapted, and small steps make withdrawal milder.",
        "ok": true,
-       "why": "Right. Adaptation of the body isn’t the same as addiction."
+       "why": "His body has gotten used to the medicine. That isn’t the same as addiction."
       },
       {
        "t": "The accident will hurt again if he stops, so he has to take it forever.",
-       "why": "The aim is to stop safely. Small steps help the body to adjust."
+       "why": "The doctor wants Tomás to be able to stop safely. Small steps help his body to adjust."
       },
       {
        "t": "Lower amounts of a painkiller always work better than higher ones.",
-       "why": "That isn’t the reason. The steps give the nervous system time."
+       "why": "Lower amounts don’t work better. The doctor goes step by step to give the nervous system time."
       }
      ]
     },
@@ -5096,19 +5096,19 @@ ICA.addUnit({
       {
        "t": "The brain can want something strongly that the person no longer enjoys.",
        "ok": true,
-       "why": "Right. That’s one reason why stopping is hard, even when there’s no pleasure left."
+       "why": "This is one reason why stopping is hard, even when a person gets no pleasure from the substance anymore."
       },
       {
        "t": "People always want the things that they like most, and nothing else.",
-       "why": "Their finding is that the two can come apart."
+       "why": "Berridge and Robinson found that wanting and liking can come apart."
       },
       {
        "t": "Dopamine is the chemical for pleasure, and it makes people like a substance.",
-       "why": "This is the older, popular idea. Their work connects dopamine more with wanting."
+       "why": "This is an older idea that’s still popular. Berridge and Robinson connect dopamine more with wanting."
       },
       {
        "t": "Wanting is a decision, so people could switch it off if they tried.",
-       "why": "A strong pull can start by itself, for example from a smell or a place."
+       "why": "A strong pull can start by itself, for example when a person notices a smell or comes to a certain place."
       }
      ]
     },
@@ -5123,27 +5123,27 @@ ICA.addUnit({
       {
        "t": "It offers talks, medicines and a support group. ",
        "flag": false,
-       "why": "Clear and correct. These are common parts of treatment."
+       "why": "The newspaper says this clearly and correctly. These are common parts of treatment."
       },
       {
        "t": "Drug abusers from the whole region will come. ",
        "flag": true,
-       "why": "Better: “people with a substance use disorder”. In a study, the word *abuser* made even professionals more ready to punish."
+       "why": "“People with a substance use disorder” would be better. In a study, the word *abuser* made even professionals more ready to punish."
       },
       {
        "t": "Family members can get advice, too. ",
        "flag": false,
-       "why": "Useful information. Families often need support as well."
+       "why": "This is useful for readers, because families often need support as well."
       },
       {
        "t": "With a bit of willpower, nobody would need the place. ",
        "flag": true,
-       "why": "Willpower works in a brain that has adapted. Treatment raises the chances."
+       "why": "Willpower has to work in a brain that has adapted to the substance. Treatment raises a person’s chances."
       },
       {
        "t": "Many people need more than one attempt.",
        "flag": false,
-       "why": "True, and it can take away shame."
+       "why": "The evidence supports this, and reading it can take away some of the shame."
       }
      ]
     },
@@ -5247,16 +5247,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "That the man is worried about being late for work",
-     "why": "This is a possible explanation. He may also like his new watch."
+     "why": "Worry is only one possible explanation. He may also like his new watch."
     },
     {
      "t": "A behavior",
      "ok": true,
-     "why": "Right. The looks can be seen and counted. The reason for them has to be inferred."
+     "why": "Oluwaseun can see the looks and count them. The reason for them has to be inferred."
     },
     {
      "t": "A mental process",
-     "why": "Mental processes, such as worrying or expecting, can’t be seen directly."
+     "why": "Oluwaseun can’t see a mental process, such as worrying or expecting, directly."
     },
     {
      "t": "A reflex",
@@ -5272,20 +5272,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "More details about the furniture in Wundt’s laboratory",
-     "why": "This adds more about a place that’s already in the story."
+     "why": "The course already covers Wundt’s laboratory, so this only adds more about the same place."
     },
     {
      "t": "A longer part about Freud’s childhood in Vienna",
-     "why": "Vienna is already there."
+     "why": "The course already has people from Austria, so more about Vienna wouldn’t make the picture wider."
     },
     {
      "t": "The early laboratories in Buenos Aires, Tokyo and Kolkata, and Enriquez’s work in Manila",
      "ok": true,
-     "why": "Right. Psychology grew in many places, and some people built it on their own ideas and words."
+     "why": "Psychology grew in many places, and some people built it on their own ideas and words."
     },
     {
      "t": "The claim that nobody outside Europe asked about the mind before 1879",
-     "why": "This is false. Ibn al-Haytham and Buddhist teachers are two examples."
+     "why": "This claim is false. Ibn al-Haytham and Buddhist teachers asked about the mind long before 1879."
     }
    ]
   },
@@ -5298,19 +5298,19 @@ ICA.addUnit({
     {
      "t": "The time to tell the tones apart and decide",
      "ok": true,
-     "why": "Right. This is Donders’ idea: subtract the simple task from the longer one."
+     "why": "Donders had this idea: if you subtract the time of the simple task from the longer one, you get the time of the extra step."
     },
     {
      "t": "The time that a tone needs to reach the ear",
-     "why": "This is the same in both tasks, so it doesn’t explain the difference."
+     "why": "The tone needs the same time to reach the ear in both tasks, so this doesn’t explain the difference."
     },
     {
      "t": "The time that the blood in the brain needs to react",
-     "why": "This would take seconds, and nobody used a scanner here."
+     "why": "The blood would take seconds to react, and nobody used a scanner here."
     },
     {
      "t": "The time that the finger needs to press the key",
-     "why": "The finger moves in both tasks."
+     "why": "The finger presses the key in both tasks, so this can’t explain the extra time."
     }
    ]
   },
@@ -5322,12 +5322,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "The axon loses its myelin.",
-     "why": "Myelin is around the axon. This substance works at the synapse."
+     "why": "Myelin is around the axon, but this substance works at the synapse."
     },
     {
      "t": "The messenger stays in the gap longer and can act longer on the next cell.",
      "ok": true,
-     "why": "Right. Clearing the gap ends the message. If that’s slowed down, the message goes on."
+     "why": "A message ends when the gap is cleared. If clearing the gap is slowed down, the message goes on."
     },
     {
      "t": "Each signal in the axon gets twice as tall as before.",
@@ -5335,7 +5335,7 @@ ICA.addUnit({
     },
     {
      "t": "The next cell gets no message at all, because the gap is now empty.",
-     "why": "It’s the other way around. More messenger stays in the gap."
+     "why": "The opposite happens. If the messenger isn’t taken back, more of it stays in the gap."
     }
    ]
   },
@@ -5347,7 +5347,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The result must be right, because a scan is a direct photo of a feeling.",
-     "why": "A scan shows changes in blood oxygen, not feelings."
+     "why": "A scan shows changes in blood oxygen. It isn’t a photo of a feeling."
     },
     {
      "t": "The scan is wrong, because paintings are handled by the occipital lobe and by nothing else.",
@@ -5360,7 +5360,7 @@ ICA.addUnit({
     {
      "t": "One area takes part in many things, so it can’t tell us that they were hungry. Ask them.",
      "ok": true,
-     "why": "Right. The museum went backward from an area to a feeling. And 18 visitors are few."
+     "why": "The museum saw an active area and concluded that there was a feeling. It also scanned only 18 visitors, which is a small group."
     }
    ]
   },
@@ -5381,11 +5381,11 @@ ICA.addUnit({
     {
      "t": "The jump is a fast nerve signal, and the shaking is partly adrenaline.",
      "ok": true,
-     "why": "Right. Nerve signals are quick and short. Hormones in the blood last longer."
+     "why": "Nerve signals are quick and short, so she jumps at once. Hormones in the blood last longer, so her hands still shake."
     },
     {
      "t": "The jump comes from the pancreas, and the shaking comes from the spinal cord.",
-     "why": "The pancreas helps with blood sugar. The jump is the work of nerves."
+     "why": "The pancreas helps with blood sugar. Nerves make Priya jump."
     }
    ]
   },
@@ -5410,7 +5410,7 @@ ICA.addUnit({
     },
     {
      "t": "Fraternal twins share all of their DNA when they grow up in one home.",
-     "why": "A shared home doesn’t change DNA. They share about half of what varies."
+     "why": "A shared home doesn’t change anybody’s DNA. Fraternal twins share about half of the DNA that varies."
     }
    ]
   },
@@ -5422,20 +5422,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "N3, because deep sleep is saved for the end of the night",
-     "why": "Deep sleep comes mostly in the first hours. She has had most of it."
+     "why": "Deep sleep comes mostly in the first hours of the night, so she has already had most of it."
     },
     {
      "t": "Nothing important, because sleep after four o’clock has no function",
-     "why": "The late hours have the longest REM periods."
+     "why": "The hours after four do matter, because they have the longest REM periods."
     },
     {
      "t": "N1, because it’s the longest part of a healthy adult’s night",
-     "why": "N1 is short. Adults spend the most time in N2."
+     "why": "N1 is only a short part of the night. Adults spend the most time in N2."
     },
     {
      "t": "REM sleep, because its periods are longest toward morning",
      "ok": true,
-     "why": "The last rounds have long REM periods and little deep sleep."
+     "why": "The last rounds of the night have long REM periods and little deep sleep, and she missed those rounds."
     }
    ]
   },
@@ -5448,19 +5448,19 @@ ICA.addUnit({
     {
      "t": "In the cochlea, when the hair cells bend",
      "ok": true,
-     "why": "Everything before that is movement. The hair cells do the translation."
+     "why": "Everything before this step is movement. The hair cells turn it into nerve signals."
     },
     {
      "t": "In the ear canal, when the air trembles",
-     "why": "There, the sound is still a movement of air."
+     "why": "In the ear canal, the sound is still a movement of air."
     },
     {
      "t": "In the eardrum, which sends a signal straight to the brain",
-     "why": "The eardrum passes movement on to three tiny bones."
+     "why": "The eardrum doesn’t send a signal to the brain. It passes the movement on to three tiny bones."
     },
     {
      "t": "In the visual area at the back of the brain",
-     "why": "That area works with signals from the eyes."
+     "why": "The visual area works with signals from the eyes."
     }
    ]
   },
@@ -5472,20 +5472,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The skin has fewer sensors on the second day, and children forget pain.",
-     "why": "Sensors don’t disappear overnight, and forgetting doesn’t explain what happens in the moment."
+     "why": "Sensors don’t disappear overnight. And even if children forget pain later, that doesn’t explain what the child feels in the moment."
     },
     {
      "t": "The first pain was false, and the second report was true.",
-     "why": "Both experiences were real. Pain can differ while the message is the same."
+     "why": "Both experiences were real. Pain can differ even when the message from the nerves is the same."
     },
     {
      "t": "The message can be the same, and attention changes the experience.",
      "ok": true,
-     "why": "Nociception and pain aren’t the same. The talk took the child’s attention."
+     "why": "Nociception and pain aren’t the same. The child was busy talking about the film, so less attention was left for the bandage."
     },
     {
      "t": "Films close the nerves in the skin, and silence opens them.",
-     "why": "Nothing happens to the skin. The change is in how the message is handled on its way and in the brain."
+     "why": "A film doesn’t change anything in the skin. The change is in how the message is handled on its way and in the brain."
     }
    ]
   },
@@ -5497,12 +5497,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Believe the birdwatcher, because experts always see what’s really there.",
-     "why": "Experts also miss things and fill things in, as the radiologists did."
+     "why": "Experts also miss things and fill things in. The radiologists in the lesson did."
     },
     {
      "t": "The light was weak, so go closer or look again in good light.",
      "ok": true,
-     "why": "With a weak signal, expectation counts for more. A stronger signal settles it."
+     "why": "When the signal is weak, expectation counts for more. If they get a stronger signal, they can settle the question."
     },
     {
      "t": "Believe the second person, because hopes make people blind to everything.",
@@ -5510,7 +5510,7 @@ ICA.addUnit({
     },
     {
      "t": "Neither of them can be right, because perception is only a guess.",
-     "why": "One of them probably is right. Estimates can be checked."
+     "why": "One of them probably is right. Perception is an estimate, and estimates can be checked."
     }
    ]
   },
@@ -5522,20 +5522,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "His adenosine is finally gone, so nothing keeps him awake.",
-     "why": "Adenosine makes us sleepy. Without the caffeine, it can act again."
+     "why": "Adenosine makes people sleepy, so he wouldn’t be tired if it were gone. Without the caffeine, it can act again."
     },
     {
      "t": "He has a substance use disorder, because he has a headache.",
-     "why": "A headache alone says nothing of the kind, and only trained people can judge it."
+     "why": "A headache alone doesn’t show that he has a disorder, and only trained people can judge it."
     },
     {
      "t": "Fresh air is hard for the brain after a year of cola.",
-     "why": "The missing caffeine explains it. The air doesn’t."
+     "why": "He’s tired because the caffeine is missing. The fresh air doesn’t cause this."
     },
     {
      "t": "His body had adapted to caffeine, and this is mild withdrawal.",
      "ok": true,
-     "why": "It’s common, and it goes away in some days."
+     "why": "Mild caffeine withdrawal is common, and it goes away after some days."
     }
    ]
   }
@@ -6932,20 +6932,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Mental illness and its treatment only",
-     "why": "That’s one part. Psychology also studies seeing, learning, deciding, friendship and more."
+     "why": "Mental illness is one part of psychology. It also studies seeing, learning, deciding, friendship and more."
     },
     {
      "t": "The mind and behavior",
      "ok": true,
-     "why": "Correct. Behavior can be observed. The mind is studied through the traces that it leaves."
+     "why": "Behavior can be observed. Psychologists study the mind through the traces that it leaves in behavior."
     },
     {
      "t": "How whole societies are organized",
-     "why": "That’s closer to sociology."
+     "why": "A question about whole societies is closer to sociology."
     },
     {
      "t": "The cells and chemicals of the brain",
-     "why": "That’s mostly neuroscience, a close neighbor."
+     "why": "Cells and chemicals are mostly a topic for neuroscience, which is a close neighbor of psychology."
     }
    ]
   },
@@ -6957,20 +6957,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Writing a shopping list",
-     "why": "Others can see you do it, so it’s behavior."
+     "why": "Other people can see you write the list, so it’s behavior."
     },
     {
      "t": "Laughing at a joke",
-     "why": "Laughing can be seen and heard. Finding it funny is the mental part."
+     "why": "Other people can see and hear you laugh. Only finding the joke funny is a mental process."
     },
     {
      "t": "Expecting bad news",
      "ok": true,
-     "why": "Correct. To expect something happens inside. Others can only infer it."
+     "why": "A person expects something inside their own mind. Others can only infer it."
     },
     {
      "t": "Answering after two seconds",
-     "why": "The time can be measured by anyone with a clock."
+     "why": "Anyone with a clock can measure the two seconds, so this is behavior."
     }
    ]
   },
@@ -6983,19 +6983,19 @@ ICA.addUnit({
     {
      "t": "Memory for a word can be there in part.",
      "ok": true,
-     "why": "Correct. They had some of its sound without the whole word."
+     "why": "The students had some of the word’s sound without having the whole word."
     },
     {
      "t": "The students were hiding the answer from the researchers.",
-     "why": "Nothing in the study points to that. They were asked to guess, and did."
+     "why": "The study gives no sign of that. The students were asked to guess, and they did."
     },
     {
      "t": "First letters can be guessed by luck most of the time.",
-     "why": "With so many letters, luck alone would rarely be right. They did better than luck."
+     "why": "There are so many letters that luck alone would rarely be right. The students did better than that."
     },
     {
      "t": "The feeling exists only in English.",
-     "why": "Studies found it with speakers of other languages, and with deaf signers."
+     "why": "Studies have also found the feeling in speakers of other languages and in deaf signers."
     }
    ]
   },
@@ -7007,20 +7007,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Do people remember prices that end in 9 less well?",
-     "why": "This is about one person’s memory, so it’s psychology."
+     "why": "This question is about how a person remembers prices, so it’s psychology."
     },
     {
      "t": "What happens in the brain when a shopper sees a favorite snack?",
-     "why": "This looks at the brain, so it’s neuroscience."
+     "why": "This question looks at the brain, so it’s neuroscience."
     },
     {
      "t": "Does a hungry shopper decide faster?",
-     "why": "This is about how a person decides, so it’s psychology."
+     "why": "This question is about how a person decides, so it’s psychology."
     },
     {
      "t": "Why do small shops close in some neighborhoods and not in others?",
      "ok": true,
-     "why": "Correct. It compares neighborhoods and the conditions there."
+     "why": "This question compares neighborhoods and the conditions there, not single people."
     }
    ]
   },
@@ -7032,16 +7032,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Give a talk about how important it is to be careful with medicine",
-     "why": "This treats the patients as the problem. The bottles would still look alike."
+     "why": "A talk treats the patients as the problem. The bottles would still look alike afterward."
     },
     {
      "t": "Test which patients have a poor memory, and watch them more closely",
-     "why": "Many different people make this error, so look at what they share: the bottles."
+     "why": "Many different people make this error, so look at what they share. They all have the same two bottles."
     },
     {
      "t": "Make the bottles easy to tell apart, and count the mistakes again",
      "ok": true,
-     "why": "Correct. Many people make the same mistake, so change the situation, and check if it helps."
+     "why": "When many people make the same mistake, change the situation and check if it helps."
     },
     {
      "t": "Accept the mistakes, because people are different",
@@ -7057,20 +7057,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "He’s lying to look clever.",
-     "why": "That’s possible, but hindsight bias also happens to people who are completely sincere."
+     "why": "He could be lying, but hindsight bias also happens to people who are completely sincere."
     },
     {
      "t": "The result changed how he remembers his own guess.",
      "ok": true,
-     "why": "Correct. This is hindsight bias. In a 1970s study, people also remembered giving higher chances to what later happened."
+     "why": "This is hindsight bias. In a 1970s study, people also remembered giving higher chances to what later happened."
     },
     {
      "t": "He has a word on the tip of his tongue.",
-     "why": "That’s about a word that won’t come, not about remembering a prediction."
+     "why": "That feeling is about a word that won’t come to you. Dmitri is remembering a prediction."
     },
     {
      "t": "His first answer was wrong, and so memory corrected it.",
-     "why": "“It could go either way” may have been the right answer. Winning doesn’t make it wrong."
+     "why": "“It could go either way” may have been the right answer at the time. It isn’t wrong just because she won."
     }
    ]
   },
@@ -7083,19 +7083,19 @@ ICA.addUnit({
     {
      "t": "Observing and describing your own experience",
      "ok": true,
-     "why": "Correct. Wundt’s trained observers did this in short, controlled experiments."
+     "why": "Wundt’s trained observers described their own experience like this in short, controlled experiments."
     },
     {
      "t": "Looking into the brain with a scanner",
-     "why": "Brain scans came about a century later."
+     "why": "Introspection doesn’t need a machine. Brain scans came about a century later."
     },
     {
      "t": "Studying only the behavior that other people can observe",
-     "why": "That’s behaviorism, which was partly a reaction against introspection."
+     "why": "This describes behaviorism, which was partly a reaction against introspection."
     },
     {
      "t": "Finding the hidden meaning of a dream",
-     "why": "That belongs to Freud’s psychoanalysis."
+     "why": "Looking for the hidden meaning of a dream belongs to Freud’s psychoanalysis."
     }
    ]
   },
@@ -7107,12 +7107,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "That dreams show the hidden wishes that nobody wants to admit",
-     "why": "That was Freud’s view."
+     "why": "It was Freud who saw hidden wishes in dreams."
     },
     {
      "t": "That psychology should study behavior that can be observed",
      "ok": true,
-     "why": "Correct. This became known as behaviorism."
+     "why": "Watson’s approach became known as behaviorism."
     },
     {
      "t": "That the mind works by handling information",
@@ -7120,7 +7120,7 @@ ICA.addUnit({
     },
     {
      "t": "That psychology should begin with Filipino ideas",
-     "why": "That was Virgilio Enriquez’s project in the 1970s."
+     "why": "Virgilio Enriquez worked on this in the 1970s."
     }
    ]
   },
@@ -7136,12 +7136,12 @@ ICA.addUnit({
     },
     {
      "t": "“Psychology was invented by the ancient Greeks, and Germany only copied it much later.”",
-     "why": "This replaces one single birthplace with another. Several traditions asked about the mind."
+     "why": "This sign would only replace one birthplace with another. People in several traditions asked about the mind."
     },
     {
      "t": "“Around 1879, a university laboratory for psychology began its research in Leipzig.”",
      "ok": true,
-     "why": "Correct. It says what began there, and leaves room for older work elsewhere."
+     "why": "This sign says what began in Leipzig and leaves room for older work in other places."
     },
     {
      "t": "“Nobody knows when or where any psychology laboratory was opened.”",
@@ -7161,16 +7161,16 @@ ICA.addUnit({
     },
     {
      "t": "Psychoanalysis",
-     "why": "There’s no hidden wish here, and the idea can be tested."
+     "why": "The researcher doesn’t speak of a hidden wish, and the idea can be tested."
     },
     {
      "t": "Introspection in the style of Wundt",
-     "why": "Nobody described their own experience. The researcher measured time."
+     "why": "The people in the study didn’t describe their own experience. The researcher measured time."
     },
     {
      "t": "Cognitive psychology",
      "ok": true,
-     "why": "Correct. It uses behavior to test an idea about a mental process."
+     "why": "The researcher uses behavior (the slower time) to test an idea about a mental process."
     }
    ]
   },
@@ -7182,20 +7182,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It was first published a long time ago.",
-     "why": "Age alone doesn’t make a theory wrong."
+     "why": "A theory isn’t wrong just because it’s old."
     },
     {
      "t": "It fits every possible result, so nothing could show that it’s wrong.",
      "ok": true,
-     "why": "Correct. This was a common criticism of some of Freud’s claims."
+     "why": "If every result fits, no result can count against the theory. People often criticized some of Freud’s claims for this."
     },
     {
      "t": "It speaks about wishes, and wishes don’t exist.",
-     "why": "Wishes exist. The problem is how this theory uses them."
+     "why": "People do have wishes. The problem is how this theory uses them."
     },
     {
      "t": "It was tested with too many people.",
-     "why": "It can’t be tested at all in this form."
+     "why": "In this form, the theory can’t be tested at all."
     }
    ]
   },
@@ -7208,19 +7208,19 @@ ICA.addUnit({
     {
      "t": "Start by asking how people there speak about a person, and build the questions from that.",
      "ok": true,
-     "why": "Correct. Indigenous psychology begins with people’s own ideas and language."
+     "why": "Indigenous psychology begins with people’s own ideas and language."
     },
     {
      "t": "The questionnaire will work, because the self is described in the same way everywhere.",
-     "why": "That’s the assumption that he questioned."
+     "why": "Enriquez questioned this very assumption."
     },
     {
      "t": "Don’t do any research in villages.",
-     "why": "He wanted research that fits people’s lives, not less of it."
+     "why": "Enriquez didn’t want less research. He wanted research that fits people’s lives."
     },
     {
      "t": "Use a brain scanner instead, because scans don’t need any words at all.",
-     "why": "Somebody would still have to decide what to ask and what the scan means."
+     "why": "Even with a scanner, somebody would have to decide what to ask and what the scan means."
     }
    ]
   },
@@ -7237,7 +7237,7 @@ ICA.addUnit({
     {
      "t": "Changes in blood oxygen in the brain",
      "ok": true,
-     "why": "Correct. Active areas get more fresh blood, and the scanner picks up the change."
+     "why": "Active areas of the brain get more fresh blood, and the scanner picks up the change."
     },
     {
      "t": "The electrical signals of single nerve cells",
@@ -7245,7 +7245,7 @@ ICA.addUnit({
     },
     {
      "t": "The time between a signal and an answer",
-     "why": "That’s a reaction time. It only needs a clock."
+     "why": "The time between a signal and an answer is a reaction time. You only need a clock to measure it."
     }
    ]
   },
@@ -7258,19 +7258,19 @@ ICA.addUnit({
     {
      "t": "Naming an ink color takes longer when the word names a different color.",
      "ok": true,
-     "why": "Correct. Reading starts by itself and gets in the way."
+     "why": "Reading starts by itself and gets in the way of naming the color."
     },
     {
      "t": "People remember colored words much better than words in black ink.",
-     "why": "The effect is about speed and interference, not about memory for color."
+     "why": "The Stroop effect is about speed and interference. It isn’t about memory for color."
     },
     {
      "t": "People react faster to a sound than to a light.",
-     "why": "That’s a different question about reaction times."
+     "why": "The Stroop effect doesn’t compare sounds and lights. That’s a different question about reaction times."
     },
     {
      "t": "People say that they’re faster than they are.",
-     "why": "The effect was measured with a clock, not with a questionnaire."
+     "why": "The Stroop effect was measured with a clock. Nobody had to say in a questionnaire how fast they were."
     }
    ]
   },
@@ -7282,20 +7282,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "fMRI",
-     "why": "The blood change is strongest only about five seconds later."
+     "why": "The change in the blood is strongest only about five seconds later, so fMRI is too slow for this."
     },
     {
      "t": "EEG",
      "ok": true,
-     "why": "Correct. EEG shows when something happens, to a few thousandths of a second."
+     "why": "EEG shows when something happens, to a few thousandths of a second."
     },
     {
      "t": "A questionnaire about rude words",
-     "why": "People can’t report what happened in a fifth of a second."
+     "why": "People can’t report what happened inside them in a fifth of a second."
     },
     {
      "t": "An interview a week later",
-     "why": "This would show opinions and memories, not a fast reaction."
+     "why": "An interview would show opinions and memories, not a fast reaction."
     }
    ]
   },
@@ -7307,20 +7307,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The scanner was probably broken.",
-     "why": "The signal can be correct. The step that follows is the weak part."
+     "why": "The scanner may have worked well. The weak part is the conclusion that somebody drew from the signal."
     },
     {
      "t": "Anger never changes anything in the brain.",
-     "why": "It does. But other things change the same areas."
+     "why": "Anger does change things in the brain, but other things change the same areas."
     },
     {
      "t": "Brain areas can only be studied in fish.",
-     "why": "The salmon study was a warning about statistics. People are scanned all the time."
+     "why": "The salmon study was a warning about statistics. Researchers scan people all the time."
     },
     {
      "t": "The same area takes part in other things too.",
      "ok": true,
-     "why": "Correct. This is reverse inference: going back from an area to one feeling."
+     "why": "This mistake is called reverse inference. Somebody sees an active area and concludes that the person had one certain feeling."
     }
    ]
   },
@@ -7332,20 +7332,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A prettier picture with stronger colors",
-     "why": "Colors are chosen by the researchers. They add no evidence."
+     "why": "The researchers choose the colors, so a prettier picture adds no evidence."
     },
     {
      "t": "A famous university in the list of authors",
-     "why": "A name doesn’t replace a test with more people."
+     "why": "A famous name can’t replace a test with more people."
     },
     {
      "t": "The same result in a new and much larger group",
      "ok": true,
-     "why": "Correct. Links between brain differences and traits are small, and need thousands of people to be found reliably."
+     "why": "Links between brain differences and traits are small, so you need thousands of people to find them reliably."
     },
     {
      "t": "A second report about the same 22 people, written by the same team",
-     "why": "The same data can’t show whether the pattern holds for others."
+     "why": "The same 22 people can’t show whether the pattern holds for others."
     }
    ]
   },
@@ -7358,19 +7358,19 @@ ICA.addUnit({
     {
      "t": "Check whether the questions and the scale mean the same thing to people there.",
      "ok": true,
-     "why": "Correct. A lower number may come from words or answering habits, not from less worry."
+     "why": "The lower scores may come from the words or from answering habits. They don’t have to mean that people worry less."
     },
     {
      "t": "Conclude that people in the new country worry less than people anywhere else.",
-     "why": "That may be true, but the measure has to be checked first."
+     "why": "This may be true, but first you have to check whether the questionnaire works there."
     },
     {
      "t": "Add 10 points to every score so that the countries look equal.",
-     "why": "This would invent a result."
+     "why": "If you added points, you’d be inventing a result."
     },
     {
      "t": "Stop asking people, because their answers are never useful, and use only scanners from now on.",
-     "why": "Answers are useful when the questions have been tested. A scanner can’t report worry."
+     "why": "People’s answers are useful when the questions have been tested. A scanner can’t report worry."
     }
    ]
   },
@@ -7391,7 +7391,7 @@ ICA.addUnit({
     {
      "t": "The axon",
      "ok": true,
-     "why": "Correct. Some axons reach from the lower back to the toes."
+     "why": "Some axons reach all the way from the lower back to the toes."
     },
     {
      "t": "The synapse",
@@ -7408,19 +7408,19 @@ ICA.addUnit({
     {
      "t": "A chemical that carries a message from one cell to the next",
      "ok": true,
-     "why": "Correct. It’s released into the gap and fits into receptors."
+     "why": "A neurotransmitter is released into the gap and fits into receptors on the next cell."
     },
     {
      "t": "A fatty cover that makes signals in the axon travel much faster",
-     "why": "That’s myelin."
+     "why": "The fatty cover around the axon is called myelin."
     },
     {
      "t": "A machine that records signals at the head",
-     "why": "That’s an EEG device."
+     "why": "An EEG device records signals at the head."
     },
     {
      "t": "A cell that feeds and protects neurons",
-     "why": "Those are glia."
+     "why": "The cells that feed and protect neurons are called glia."
     }
    ]
   },
@@ -7437,7 +7437,7 @@ ICA.addUnit({
     {
      "t": "The muscle doesn’t get the message.",
      "ok": true,
-     "why": "Correct. The messenger is released but finds no free receptor. The lock is blocked."
+     "why": "The nerve releases its messenger, but the messenger finds no free receptor. It’s like a key when the lock is blocked."
     },
     {
      "t": "The nerve signal turns around in the axon and runs back to the brain.",
@@ -7465,12 +7465,12 @@ ICA.addUnit({
     },
     {
      "t": "The brain runs out of serotonin.",
-     "why": "This mixes up the cover of the axon with a messenger."
+     "why": "Serotonin is a messenger. Myelin is the cover of the axon, so damage to it doesn’t use up serotonin."
     },
     {
      "t": "Signals slow down or get lost on the way.",
      "ok": true,
-     "why": "Correct. Myelin is what makes fast, dependable signals possible."
+     "why": "Signals can travel fast and dependably only when the myelin is healthy."
     }
    ]
   },
@@ -7482,20 +7482,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Dopamine has nothing at all to do with rewards.",
-     "why": "It does take part in wanting and in learning from results."
+     "why": "Dopamine does take part in wanting and in learning from results."
     },
     {
      "t": "Dopamine takes part in movement, wanting and learning, so “pleasure” is far too narrow.",
      "ok": true,
-     "why": "Correct. One messenger has many jobs, depending on the place and the receptor."
+     "why": "One messenger has many jobs, depending on the place and the receptor."
     },
     {
      "t": "That’s right, and people who move slowly simply haven’t had enough pleasure in their lives.",
-     "why": "Dopamine matters for movement, but not because movement is a kind of pleasure."
+     "why": "Dopamine does matter for movement, but that doesn’t mean that movement is a kind of pleasure."
     },
     {
      "t": "It should say serotonin instead, because serotonin is the real pleasure chemical.",
-     "why": "This repeats the same mistake with another chemical."
+     "why": "This reply only repeats the same mistake with another chemical."
     }
    ]
   },
@@ -7511,16 +7511,16 @@ ICA.addUnit({
     },
     {
      "t": "Her depression wasn’t real.",
-     "why": "The debate is about causes. Nobody in it says that depression isn’t real."
+     "why": "The debate is about the causes of depression. Nobody in it says that depression isn’t real."
     },
     {
      "t": "How it works and whether it helps are separate questions, and her doctor can discuss both.",
      "ok": true,
-     "why": "Correct. She shouldn’t change a medicine because of a headline."
+     "why": "The theory can be too simple while the medicine still helps. She shouldn’t change a medicine because of a headline."
     },
     {
      "t": "The review proved that serotonin has no role in the body, so she can safely ignore everything about it.",
-     "why": "Serotonin has many jobs. The review was about one explanation of depression."
+     "why": "Serotonin has many jobs in the body. The review was only about one explanation of depression."
     }
    ]
   },
@@ -7532,20 +7532,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The frontal lobe",
-     "why": "It’s behind the forehead and helps with planning, speaking and starting movements."
+     "why": "The frontal lobe is behind the forehead. It helps with planning, speaking and starting movements."
     },
     {
      "t": "The temporal lobe",
-     "why": "It’s at the side, near the ears."
+     "why": "The temporal lobe is at the side of the brain, near the ears."
     },
     {
      "t": "The occipital lobe",
      "ok": true,
-     "why": "Correct. The eyes are at the front, but this work is done at the back."
+     "why": "Your eyes are at the front, but the back of the brain handles most of what they see."
     },
     {
      "t": "The parietal lobe",
-     "why": "It’s near the top and helps with touch and the position of your body."
+     "why": "The parietal lobe is near the top. It helps with touch and with the position of your body."
     }
    ]
   },
@@ -7557,16 +7557,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Moving smoothly and keeping your balance",
-     "why": "That’s mostly work for the cerebellum."
+     "why": "Smooth movement and balance are mostly work for the cerebellum."
     },
     {
      "t": "Forming new lasting memories of facts and events",
      "ok": true,
-     "why": "Correct. Henry Molaison’s case showed this clearly."
+     "why": "Henry Molaison’s case showed this clearly. After his operation, he couldn’t form new lasting memories of events."
     },
     {
      "t": "Breathing and keeping the heart beating",
-     "why": "The brainstem does that."
+     "why": "The brainstem keeps you breathing and your heart beating."
     },
     {
      "t": "Moving the left hand",
@@ -7583,7 +7583,7 @@ ICA.addUnit({
     {
      "t": "In the left half of the brain",
      "ok": true,
-     "why": "Correct. The wiring crosses over, so the left half moves the right side."
+     "why": "The wiring crosses over, so the left half of the brain moves the right side of the body."
     },
     {
      "t": "In the right half of the brain, on the same side as the arm",
@@ -7591,11 +7591,11 @@ ICA.addUnit({
     },
     {
      "t": "In the occipital lobe",
-     "why": "Damage there would affect seeing, not the arm."
+     "why": "Damage in the occipital lobe would affect his sight, not his arm."
     },
     {
      "t": "In the amygdala",
-     "why": "It helps to notice what matters. It doesn’t move arms."
+     "why": "The amygdala helps us notice what matters. It doesn’t move arms."
     }
    ]
   },
@@ -7607,20 +7607,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Phineas Gage",
-     "why": "His story is about changes in behavior after damage at the front."
+     "why": "Phineas Gage is known for changes in his behavior after damage at the front of the brain."
     },
     {
      "t": "Louis Leborgne",
-     "why": "He could hardly speak. His case is about language."
+     "why": "Louis Leborgne could hardly speak, so his case is about language."
     },
     {
      "t": "The people who read braille",
-     "why": "They showed that the visual area can take on new work."
+     "why": "The people who read braille showed that the visual area can take on new work."
     },
     {
      "t": "Henry Molaison",
      "ok": true,
-     "why": "Correct. He learned a skill in the mirror task without remembering the practice."
+     "why": "Henry Molaison got better at the mirror task, although he didn’t remember practicing it."
     }
    ]
   },
@@ -7632,20 +7632,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true, since every skill has exactly one center.",
-     "why": "Areas specialize, but skills need several areas."
+     "why": "Brain areas do specialize, but each skill needs several of them."
     },
     {
      "t": "The area may be important for music, but it’s probably part of a network.",
      "ok": true,
-     "why": "Correct. One comparison shows a difference, not a single home for music."
+     "why": "The study made one comparison and found a difference. It didn’t show that music has a single home in the brain."
     },
     {
      "t": "It must be false, because brain areas don’t differ in what they do at all.",
-     "why": "They do differ. The lobes help with different things."
+     "why": "Brain areas do differ in what they do. The lobes, for example, help with different things."
     },
     {
      "t": "The study is useless, because music can’t be studied with a scanner.",
-     "why": "It can. The headline is the problem, not the topic."
+     "why": "You can study music with a scanner. The problem is the headline, not the topic."
     }
    ]
   },
@@ -7657,20 +7657,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That the accident never happened",
-     "why": "It did, in 1848, and doctors wrote about it at the time."
+     "why": "The accident did happen, in 1848, and doctors wrote about it at the time."
     },
     {
      "t": "That damage to the frontal lobe has no effect on how people behave",
-     "why": "His behavior did change, at least for some time."
+     "why": "Gage’s behavior did change, at least for some time."
     },
     {
      "t": "That people with brain injuries can recover more than a short version tells",
      "ok": true,
-     "why": "Correct. Years as a coach driver don’t fit the picture of a man who could never work again."
+     "why": "Gage worked as a coach driver for years. That doesn’t fit the picture of a man who could never work again."
     },
     {
      "t": "That a person’s character is kept in one small spot of the brain",
-     "why": "His case is often used for this claim, but it can’t show it."
+     "why": "People often use Gage’s case for this claim, but his case can’t show it."
     }
    ]
   },
@@ -7682,12 +7682,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Along the axon of one single neuron",
-     "why": "That’s how a nerve signal travels."
+     "why": "A nerve signal travels along an axon. Hormones take a different way."
     },
     {
      "t": "Through the blood",
      "ok": true,
-     "why": "Correct. It passes almost all cells, and those with the right receptor react."
+     "why": "The blood carries a hormone past almost all cells, and the ones with the right receptor react."
     },
     {
      "t": "Through the air in the lungs",
@@ -7711,16 +7711,16 @@ ICA.addUnit({
     },
     {
      "t": "A movement that you plan carefully",
-     "why": "A planned movement starts in the brain and isn’t automatic."
+     "why": "A movement that you plan starts in the brain, and it isn’t automatic."
     },
     {
      "t": "A feeling that comes back each day at the same hour",
-     "why": "That sounds more like a daily rhythm."
+     "why": "Something that comes back at the same hour each day sounds more like a daily rhythm."
     },
     {
      "t": "A fast, automatic response",
      "ok": true,
-     "why": "Correct. The spinal cord can start it before you feel anything."
+     "why": "The spinal cord can start a reflex before you feel anything."
     }
    ]
   },
@@ -7733,11 +7733,11 @@ ICA.addUnit({
     {
      "t": "Adrenaline is still in the blood.",
      "ok": true,
-     "why": "Correct. A hormone fades more slowly than a nerve signal."
+     "why": "Adrenaline is a hormone, and hormones fade more slowly than nerve signals."
     },
     {
      "t": "The reflex in the spinal cord goes on for several minutes.",
-     "why": "A reflex is over in a moment."
+     "why": "A reflex is over in a moment, so it can’t explain several minutes."
     },
     {
      "t": "The pancreas needs time to calm down.",
@@ -7745,7 +7745,7 @@ ICA.addUnit({
     },
     {
      "t": "The heart has no nerves, so it can’t get the news.",
-     "why": "The heart gets signals from both sides of the automatic branch."
+     "why": "The heart does have nerves. It gets signals from both sides of the automatic branch."
     }
    ]
   },
@@ -7757,20 +7757,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A person gets bad news and feels sad.",
-     "why": "“Negative” here doesn’t mean unpleasant. There’s no loop that keeps a level steady."
+     "why": "“Negative” doesn’t mean unpleasant here. In this example, there’s no loop that keeps a level steady."
     },
     {
      "t": "A signal crosses a synapse and makes the next neuron fire.",
-     "why": "This is a one-way message. Nothing is turned down."
+     "why": "The signal goes only one way, and nothing turns it down."
     },
     {
      "t": "Enough hormone is in the blood, so the brain asks for less.",
      "ok": true,
-     "why": "Correct. The result of the process turns the process down, as in a thermostat."
+     "why": "The result of the process turns the process down. A thermostat works in the same way."
     },
     {
      "t": "More hormone leads to more and more hormone, without any end.",
-     "why": "This is the opposite: the process would push itself up."
+     "why": "This process would push itself up more and more. In negative feedback, the opposite happens."
     }
    ]
   },
@@ -7782,20 +7782,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To find out who had told a lie about the dose",
-     "why": "The question wasn’t a test of honesty."
+     "why": "The researchers didn’t want to test anybody’s honesty."
     },
     {
      "t": "To see if the belief alone changes behavior",
      "ok": true,
-     "why": "Correct. It did: people who believed in the hormone made less fair offers, whatever they had received."
+     "why": "The belief did change behavior. People who believed that they’d gotten the hormone made less fair offers, whatever they had received."
     },
     {
      "t": "Because a belief can change the amount of testosterone in the dose",
-     "why": "The dose stays the same. The belief can change how a person acts."
+     "why": "A belief can’t change what’s in the dose. It can change how a person acts."
     },
     {
      "t": "Because the researchers had forgotten who received which dose",
-     "why": "Such studies keep an exact list. The belief was measured on purpose."
+     "why": "Researchers keep an exact list in such studies. They asked about the belief on purpose."
     }
    ]
   },
@@ -7807,20 +7807,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The website is right, because feelings have nothing to do with the body.",
-     "why": "Hormones and nerves can affect mood and energy."
+     "why": "Feelings do have to do with the body. Hormones and nerves can affect mood and energy."
     },
     {
      "t": "She certainly has a thyroid problem and should treat it herself.",
-     "why": "Nobody can know that from two feelings. This needs a doctor."
+     "why": "Nobody can know that from two feelings. A doctor has to check it, and she shouldn’t treat herself."
     },
     {
      "t": "She only needs more oxytocin, which any good friend can give her.",
-     "why": "No single hormone explains a feeling, and this isn’t a treatment."
+     "why": "No single hormone explains a feeling, and time with a friend isn’t a treatment."
     },
     {
      "t": "There can be several causes, some in the body, and a doctor can check.",
      "ok": true,
-     "why": "Correct. Months are a long time. It’s a good reason to ask for help."
+     "why": "Ana has felt like this for months, which is a long time. She has a good reason to ask for help."
     }
    ]
   },
@@ -7837,7 +7837,7 @@ ICA.addUnit({
     {
      "t": "They share almost all of their DNA, and fraternal twins share less.",
      "ok": true,
-     "why": "The comparison between the two kinds of twins is what makes the method work."
+     "why": "Researchers compare the two kinds of twins, and the method works because of this difference in shared DNA."
     },
     {
      "t": "They have exactly the same experiences all through life.",
@@ -7845,7 +7845,7 @@ ICA.addUnit({
     },
     {
      "t": "They’re more intelligent than other people, so they follow instructions better.",
-     "why": "There’s no such difference, and it wouldn’t help. The useful thing is their shared DNA."
+     "why": "Identical twins aren’t more intelligent than other people, and it wouldn’t help if they were. What helps researchers is their DNA."
     }
    ]
   },
@@ -7857,20 +7857,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The share of one person’s character that comes from the parents",
-     "why": "Heritability describes a group. One person can’t be divided in this way."
+     "why": "Heritability describes a group. You can’t divide one person’s character in this way."
     },
     {
      "t": "The chance that a child will get the same illness as a parent",
-     "why": "That’s a question about risk in families. Heritability is about differences within a group."
+     "why": "The chance of getting a parent’s illness is a question about risk in families. Heritability is about differences within a group."
     },
     {
      "t": "The number of genes that people in one family have in common",
-     "why": "That describes how closely people are related. Heritability is about a trait in a group."
+     "why": "The number of shared genes tells you how closely people are related. Heritability is about a trait in a group."
     },
     {
      "t": "The share of the differences in a group that goes with genetic differences",
      "ok": true,
-     "why": "Yes: differences, in one group, at one time."
+     "why": "Heritability is always about the differences in one group at one time."
     }
    ]
   },
@@ -7882,20 +7882,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "30%",
-     "why": "That’s the difference, 0.30. It still has to be doubled."
+     "why": "30% is the difference between the two numbers. You still have to double it."
     },
     {
      "t": "60%",
      "ok": true,
-     "why": "0.70 − 0.40 = 0.30, and doubled this is 0.60."
+     "why": "Find the difference first: 0.70 − 0.40 = 0.30. Doubled, this is 0.60, or 60%."
     },
     {
      "t": "70%",
-     "why": "That’s the likeness of identical twins. It includes the shared home, so it needs the comparison."
+     "why": "70% is the likeness of identical twins. It includes the effect of their shared home, so you have to compare it with fraternal twins."
     },
     {
      "t": "110%",
-     "why": "That’s the two numbers added. The method takes the difference, and then doubles it."
+     "why": "You added the two numbers. The method takes the difference and then doubles it."
     }
    ]
   },
@@ -7912,7 +7912,7 @@ ICA.addUnit({
     },
     {
      "t": "It goes down to zero, because genes stop working when lessons are good.",
-     "why": "Genes still matter. With equal lessons, they explain more of the differences that remain."
+     "why": "Genes don’t stop working. When everyone gets equal lessons, genes explain more of the differences that remain."
     },
     {
      "t": "It can’t change, because heritability is a fixed fact about a trait.",
@@ -7920,7 +7920,7 @@ ICA.addUnit({
     },
     {
      "t": "It becomes 100% for each child, because all of the children get the same lessons.",
-     "why": "The number is about a group, and differences in practice, health and luck remain."
+     "why": "The number describes a group, not each child. Differences in practice, health and luck also remain."
     }
    ]
   },
@@ -7941,11 +7941,11 @@ ICA.addUnit({
     {
      "t": "Heritability within a group says nothing about why two groups differ.",
      "ok": true,
-     "why": "It’s the two pots again. The schools may have different “soil”: teachers, books, time and support."
+     "why": "Think of the two pots again. The schools may have different “soil”, such as teachers, books, time and support."
     },
     {
      "t": "The number should be doubled before two schools are compared.",
-     "why": "Doubling belongs to the comparison of two kinds of twins. It doesn’t help here."
+     "why": "You double the difference when you compare two kinds of twins. Doubling doesn’t help with two schools."
     }
    ]
   },
@@ -7961,16 +7961,16 @@ ICA.addUnit({
     },
     {
      "t": "It’s useless, because worry comes from upbringing and from nothing else.",
-     "why": "Twin studies find a genetic part. It’s spread over a very large number of variants."
+     "why": "Twin studies do find a genetic part. It’s spread over a very large number of variants."
     },
     {
      "t": "It’s useful for twins, because they share the gene, and useless for other people.",
-     "why": "The problem isn’t who takes the test. No single gene has a strong effect."
+     "why": "It doesn’t matter who takes the test. No single gene has a strong effect."
     },
     {
      "t": "Thousands of variants have tiny effects, so one gene tells you almost nothing.",
      "ok": true,
-     "why": "Right. Famous “candidate genes” did no better than chance in very large samples."
+     "why": "In very large samples, the famous “candidate genes” did no better than chance."
     }
    ]
   },
@@ -7983,11 +7983,11 @@ ICA.addUnit({
     {
      "t": "Rapid eye movement: the eyes move quickly under the closed eyelids",
      "ok": true,
-     "why": "Aserinsky saw these movements in recordings of his sleeping son."
+     "why": "Aserinsky saw these quick eye movements in recordings of his sleeping son."
     },
     {
      "t": "Regular energy mode: the body saves energy and the brain switches off",
-     "why": "The brain is very active in REM sleep, and the name is about the eyes."
+     "why": "The brain doesn’t switch off in REM sleep. It’s very active, and the name is about the eyes."
     },
     {
      "t": "Rest and early morning: it happens only in the last hour before waking up",
@@ -8007,20 +8007,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In the last two hours before getting up",
-     "why": "The end of the night has more REM and light sleep."
+     "why": "The last hours of the night have more REM and light sleep."
     },
     {
      "t": "In equal amounts in every round of the night, from evening until morning",
-     "why": "The rounds change. Later ones have little deep sleep or none."
+     "why": "The rounds change during the night. Later ones have little deep sleep or none."
     },
     {
      "t": "In the first half of the night",
      "ok": true,
-     "why": "The early rounds have the longest deep sleep."
+     "why": "The early rounds of the night have the longest deep sleep."
     },
     {
      "t": "Only during dreams, whenever they happen",
-     "why": "Most vivid dreams come from REM sleep, a different state."
+     "why": "Most vivid dreams come from REM sleep, which is a different state from deep sleep."
     }
    ]
   },
@@ -8032,20 +8032,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Her sleep pressure went back to zero at sunrise.",
-     "why": "Only sleep brings the pressure down. It’s higher at ten than at five."
+     "why": "Only sleep brings the pressure down. Hana hasn’t slept, so it’s higher at ten than at five."
     },
     {
      "t": "Her body no longer needs the sleep that it missed.",
-     "why": "The need is still there. It’s partly hidden by the clock."
+     "why": "Hana still needs the sleep. Her body clock is partly hiding that need."
     },
     {
      "t": "She had REM sleep with her eyes open, so she is rested.",
-     "why": "Nothing here shows sleep. Her body clock explains the change."
+     "why": "We aren’t told of any sleep. Her body clock explains the change."
     },
     {
      "t": "Her body clock now signals day, although the pressure is still high.",
      "ok": true,
-     "why": "The two processes work together. The clock lifts her for some hours."
+     "why": "Sleep pressure and the body clock work together. The clock lifts her for some hours."
     }
    ]
   },
@@ -8058,19 +8058,19 @@ ICA.addUnit({
     {
      "t": "In REM sleep, most muscles are held still, but the eyes can move.",
      "ok": true,
-     "why": "That’s why agreed eye signals can come out of a dream."
+     "why": "The dreamers could answer with agreed eye signals because their eyes could still move."
     },
     {
      "t": "Dreamers can hear only when their eyes are moving quickly from side to side.",
-     "why": "The eyes were the way out for an answer. They aren’t needed for hearing."
+     "why": "The dreamers used their eyes to send answers. They didn’t need them for hearing."
     },
     {
      "t": "Eye movements show the hidden meaning of a dream.",
-     "why": "They were an agreed signal, such as left-right for a number. They don’t show a meaning."
+     "why": "The eye movements were an agreed signal, such as left-right for a number. They don’t show what a dream means."
     },
     {
      "t": "The people were awake and kept their eyes open.",
-     "why": "Brain waves and muscle signals showed that they were in REM sleep."
+     "why": "The dreamers’ brain waves and muscle signals showed that they were in REM sleep."
     }
    ]
   },
@@ -8082,20 +8082,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s correct, because a study of mice in 2013 found it, and one study is enough for a fact.",
-     "why": "A later study of mice found the opposite. One study doesn’t settle a question."
+     "why": "A later study of mice found the opposite. One study can’t settle a question like this."
     },
     {
      "t": "The idea is nonsense, because sleep has no use for the brain at all.",
-     "why": "Sleep clearly matters for thinking, mood and memory. Only this one idea is open."
+     "why": "Sleep clearly matters for thinking, mood and memory. Only the idea about cleaning is still open."
     },
     {
      "t": "The cleaning idea is still debated, and nothing here is about the pillow.",
      "ok": true,
-     "why": "Studies of mice disagree, and the ad gives no test of its product."
+     "why": "Studies of mice disagree with each other, and the ad doesn’t mention any test of its pillow."
     },
     {
      "t": "It’s correct for people but not for mice, because people sleep longer at night.",
-     "why": "It’s the other way around: the studies so far were mostly with mice."
+     "why": "The studies so far were mostly with mice, so we know even less about people."
     }
    ]
   },
@@ -8107,12 +8107,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Her body clock stopped during the nap, and it needs a week to start again.",
-     "why": "The clock keeps running during sleep. A nap doesn’t stop it."
+     "why": "The body clock keeps running during sleep, so a nap doesn’t stop it."
     },
     {
      "t": "The nap lowered her sleep pressure.",
      "ok": true,
-     "why": "Sleep turns the hourglass over. Four hours later, the pressure is still low."
+     "why": "Sleep turns the hourglass over. Four hours after her nap, the pressure is still low."
     },
     {
      "t": "The nap was REM sleep only, and REM sleep makes people more awake afterward.",
@@ -8120,7 +8120,7 @@ ICA.addUnit({
     },
     {
      "t": "She slept enough, so she’ll need no sleep until the next evening.",
-     "why": "The pressure goes on building. She’ll be sleepy, only later than usual."
+     "why": "The sleep pressure goes on building, so she’ll get sleepy. It will only happen later than usual."
     }
    ]
   },
@@ -8132,20 +8132,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The lens, right behind the pupil",
-     "why": "The lens focuses the light. It doesn’t make signals."
+     "why": "The lens focuses the light, but it doesn’t make nerve signals."
     },
     {
      "t": "The cornea at the front of the eye",
-     "why": "The cornea is a clear window that bends the light."
+     "why": "The cornea is a clear window that bends the light. It doesn’t make nerve signals."
     },
     {
      "t": "The iris, which gives the eye its color",
-     "why": "The iris changes the size of the pupil."
+     "why": "The iris changes the size of the pupil. It doesn’t make nerve signals."
     },
     {
      "t": "The retina at the back",
      "ok": true,
-     "why": "Its rods and cones do the translation."
+     "why": "The rods and cones in the retina turn light into nerve signals."
     }
    ]
   },
@@ -8158,19 +8158,19 @@ ICA.addUnit({
     {
      "t": "Different places on its strip answer best to different pitches.",
      "ok": true,
-     "why": "High sounds act near the entrance, low ones near the far end."
+     "why": "High sounds move the strip near the entrance, and low sounds move it near the far end."
     },
     {
      "t": "High sounds enter the left ear and low sounds enter the right ear.",
-     "why": "Both ears take in all pitches."
+     "why": "Both ears take in high and low sounds."
     },
     {
      "t": "The three tiny bones let only one pitch through at a time.",
-     "why": "The bones pass on the whole mixture. The sorting happens in the cochlea."
+     "why": "The bones pass on the whole mixture of sounds. The sorting happens later, in the cochlea."
     },
     {
      "t": "It doesn’t. The brain guesses the pitch from how loud the sound is.",
-     "why": "Pitch and loudness are different things, and the cochlea does sort pitch."
+     "why": "How high a sound is and how loud it is are different things, and the cochlea does sort sounds by pitch."
     }
    ]
   },
@@ -8182,16 +8182,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The lamps were turned up slowly, and that’s the only thing that can explain it.",
-     "why": "It happens with the same light. Her eyes adjusted."
+     "why": "You’d notice the same change if the lamps stayed as they are. Her eyes adjusted."
     },
     {
      "t": "Her cones learned to see color in the dark.",
-     "why": "Cones need good light. The seats look gray because rods do the work."
+     "why": "Cones need good light. The seats look gray to her because she’s seeing them with her rods."
     },
     {
      "t": "Her rods needed time to become sensitive after the bright light.",
      "ok": true,
-     "why": "Bright light sets them back. In the dark, they recover over many minutes."
+     "why": "Bright light makes the rods less sensitive. In the dark, they recover over many minutes."
     },
     {
      "t": "Her brain got the picture from memory, because she knew the theater.",
@@ -8207,20 +8207,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "She hears the horn only when the car is on the side of her hearing ear.",
-     "why": "One ear can pick up sounds from all sides, although some are softer."
+     "why": "One ear can pick up sounds from all sides, although some of them are softer."
     },
     {
      "t": "She hears the horn, but it’s hard to tell where it comes from.",
      "ok": true,
-     "why": "The brain can’t compare two ears. Turning the head can help."
+     "why": "Her brain can’t compare what arrives at two ears. It can help if she turns her head."
     },
     {
      "t": "She hears it as a lower tone, because half of the sound is missing.",
-     "why": "Pitch comes from the place in one cochlea. It doesn’t need two ears."
+     "why": "The pitch depends on the place in the cochlea, and one cochlea is enough for that."
     },
     {
      "t": "She locates it faster than others, because one ear has fewer signals to compare.",
-     "why": "The comparison is what gives the direction. Without it, the task is harder."
+     "why": "People find the direction by comparing the two ears. Without this comparison, the task is harder."
     }
    ]
   },
@@ -8232,11 +8232,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "He’s right, because hair cells are replaced every night during sleep.",
-     "why": "In people, lost hair cells aren’t replaced."
+     "why": "In people, lost hair cells aren’t replaced, not even during sleep."
     },
     {
      "t": "He’s right, but it works only for people under the age of thirty.",
-     "why": "There’s no such age. Young people can lose hair cells for good, too."
+     "why": "There’s no such age limit. Young people can lose hair cells for good, too."
     },
     {
      "t": "The ringing came from his eardrum, so the hair cells can’t have been affected.",
@@ -8245,7 +8245,7 @@ ICA.addUnit({
     {
      "t": "Lost hair cells don’t come back, so the ringing was a warning.",
      "ok": true,
-     "why": "Tired cells can recover, but lost ones can’t. Breaks, distance and ear protection help."
+     "why": "Tired hair cells can recover, but lost ones can’t. Breaks, distance and ear protection help to keep them safe."
     }
    ]
   },
@@ -8258,19 +8258,19 @@ ICA.addUnit({
     {
      "t": "The visual area on the right side of the brain",
      "ok": true,
-     "why": "It gets the left half of the view from both eyes."
+     "why": "This area gets the left half of the view from both eyes."
     },
     {
      "t": "The retina of the left eye",
-     "why": "Then the right eye would still see the left half of the view."
+     "why": "If only the left eye were damaged, the right eye would still see the left half of the view."
     },
     {
      "t": "The visual area on the left side of the brain",
-     "why": "That side gets the right half of the view."
+     "why": "The left side of the brain gets the right half of the view."
     },
     {
      "t": "The lens of both eyes, because both of them are affected",
-     "why": "A cloudy lens blurs everything. It doesn’t take away one exact half."
+     "why": "A cloudy lens blurs everything. It doesn’t take away half of the view."
     }
    ]
   },
@@ -8282,20 +8282,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The feeling that a wound is getting better",
-     "why": "It has nothing to do with healing. It’s about the position of the body."
+     "why": "Proprioception has nothing to do with healing. It’s about the position of the body."
     },
     {
      "t": "The ability to feel very light touch on the skin of the hand and the face",
-     "why": "That’s touch. Proprioception comes from muscles, tendons and joints."
+     "why": "Feeling something on your skin is touch. Proprioception comes from muscles, tendons and joints."
     },
     {
      "t": "The sense of where your body parts are",
      "ok": true,
-     "why": "It lets you touch your nose with your eyes closed."
+     "why": "Thanks to proprioception, you can touch your nose with your eyes closed."
     },
     {
      "t": "The sense of danger before something happens",
-     "why": "No such sense has been found. This one is about your own body."
+     "why": "Nobody has found a sense like that. Proprioception is about your own body."
     }
    ]
   },
@@ -8308,11 +8308,11 @@ ICA.addUnit({
     {
      "t": "Every area with taste buds can taste all the basic tastes.",
      "ok": true,
-     "why": "The famous map made borders out of tiny differences."
+     "why": "The differences between the areas are tiny, but the famous tongue map turned them into borders."
     },
     {
      "t": "The tip tastes sweet, and the back tastes bitter.",
-     "why": "That’s the old tongue map, and it’s wrong."
+     "why": "This comes from the old tongue map, which is wrong."
     },
     {
      "t": "There are exactly four tastes, and umami is only a word for a pleasant meal.",
@@ -8320,7 +8320,7 @@ ICA.addUnit({
     },
     {
      "t": "Taste buds that are damaged by hot soup never grow back.",
-     "why": "Taste cells are replaced every week or two."
+     "why": "Taste cells do grow back. They’re replaced every week or two."
     }
    ]
   },
@@ -8332,20 +8332,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Rubbing repairs the damaged skin within seconds.",
-     "why": "Nothing heals so fast. The message is changed, not the skin."
+     "why": "Skin can’t heal within seconds. Rubbing changes the message, not the skin."
     },
     {
      "t": "Rubbing sends all of the pain back from the brain to the elbow.",
-     "why": "Pain doesn’t travel back. Signals meet on their way to the brain."
+     "why": "Pain doesn’t travel back to the elbow. The signals meet on their way to the brain."
     },
     {
      "t": "The pain wasn’t real, because a real pain can’t be changed by touch.",
-     "why": "Real pain can be turned up or down. That’s what the lesson shows."
+     "why": "His pain was real. The lesson shows that real pain can be turned up or down."
     },
     {
      "t": "Touch signals can weaken the pain message in the spinal cord.",
      "ok": true,
-     "why": "This is the idea of the gate, suggested in 1965."
+     "why": "This idea is called the gate, and it was suggested in 1965."
     }
    ]
   },
@@ -8357,16 +8357,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sweet taste, because a cold damages the tip of the tongue",
-     "why": "She can still taste sweet. The tip has no special job here."
+     "why": "She can still taste that the mango is sweet, and the tip of the tongue has no special job here."
     },
     {
      "t": "The smells that go from the mouth up to the nose",
      "ok": true,
-     "why": "They make a mango different from any other sweet, sour fruit."
+     "why": "Without these smells, a mango tastes like any other sweet, sour fruit."
     },
     {
      "t": "Umami, because it’s the only taste that needs a free nose",
-     "why": "All basic tastes work on the tongue, without the nose."
+     "why": "The tongue can taste all the basic tastes, umami included, without the nose."
     },
     {
      "t": "The signals of balance in her inner ear, which a cold always blocks first",
@@ -8382,20 +8382,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Amara is probably looking for attention.",
-     "why": "This is unkind, and nothing supports it. Pain can last for reasons in the nervous system."
+     "why": "It’s unkind to say this, and there’s no support for it. Pain can last for reasons in the nervous system."
     },
     {
      "t": "The knee can’t have healed, because there’s never pain without damage.",
-     "why": "Pain and damage can come apart, as phantom pain shows."
+     "why": "A person can have pain without damage. Phantom pain is an example."
     },
     {
      "t": "Her nervous system has become more sensitive.",
      "ok": true,
-     "why": "When pain lasts for a long time, the system itself can change. The pain is real, and it can be treated."
+     "why": "When pain lasts for a long time, the nervous system itself can change. Her pain is real, and it can be treated."
     },
     {
      "t": "Her brain has forgotten how to feel the knee, so she only remembers the old pain.",
-     "why": "She feels it now. It’s an experience of today, not a memory."
+     "why": "Amara feels the pain now. She isn’t remembering an old one."
     }
    ]
   },
@@ -8407,20 +8407,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true, because all animals work in the same way, and people are animals.",
-     "why": "Some animals use such substances. That doesn’t show it for people."
+     "why": "Some animals do use such substances, but that doesn’t show that people do."
     },
     {
      "t": "It’s true, but only for people with more than 400 kinds of smell receptors.",
-     "why": "People have about 400 kinds, and the number has nothing to do with the claim."
+     "why": "People have about 400 kinds of smell receptors, and this number has nothing to do with the claim."
     },
     {
      "t": "It’s wrong, because smells have no influence at all on how we feel.",
-     "why": "Smells can bring up feelings and memories. The claim about pheromones is the problem."
+     "why": "Smells can bring up feelings and memories. The problem is the claim about pheromones."
     },
     {
      "t": "Human pheromones haven’t been shown convincingly.",
      "ok": true,
-     "why": "And “nobody can resist” would be a bold claim for any smell."
+     "why": "Studies haven’t shown convincingly that people have pheromones. And “nobody can resist” would be a bold claim for any smell."
     }
    ]
   },
@@ -8432,7 +8432,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The pupil closes for a moment when we look at something dark.",
-     "why": "The pupil gets larger in the dark. The blind spot has another cause."
+     "why": "The pupil gets larger in the dark, and it isn’t the cause of the blind spot."
     },
     {
      "t": "The lens isn’t clear in one small place near its edge.",
@@ -8445,7 +8445,7 @@ ICA.addUnit({
     {
      "t": "There are no light-sensitive cells where the optic nerve leaves the eye.",
      "ok": true,
-     "why": "Light that falls there isn’t reported to the brain."
+     "why": "When light falls on this place, no cell reports it to the brain."
     }
    ]
   },
@@ -8458,19 +8458,19 @@ ICA.addUnit({
     {
      "t": "The brain combines signals and expectations into a best estimate.",
      "ok": true,
-     "why": "What we see and hear is the result, and we don’t notice the work."
+     "why": "We see and hear the finished result, and we don’t notice how the brain got there."
     },
     {
      "t": "The eyes send finished pictures, and the brain stores them one by one.",
-     "why": "The eyes send signals. The picture is made on the way."
+     "why": "The eyes send signals, not finished pictures. The picture is made on the way."
     },
     {
      "t": "People think carefully before they decide what they see.",
-     "why": "It happens fast and without our noticing."
+     "why": "Perceptual inference happens fast, and we don’t notice it."
     },
     {
      "t": "Some people can see what will happen in the future.",
-     "why": "Expectation comes from past experience. It isn’t a look into the future."
+     "why": "Our expectations come from past experience. Nobody is looking into the future."
     }
    ]
   },
@@ -8486,12 +8486,12 @@ ICA.addUnit({
     },
     {
      "t": "The McGurk effect",
-     "why": "That’s about a voice and lips that don’t fit together."
+     "why": "The McGurk effect is about a voice and lips that don’t fit together."
     },
     {
      "t": "Inattentional blindness",
      "ok": true,
-     "why": "Her attention was with the children, and the chair wasn’t noticed."
+     "why": "The lifeguard’s attention was on the children, so she didn’t notice the chair."
     },
     {
      "t": "Color constancy, because the chair is red and the pool is blue",
@@ -8512,15 +8512,15 @@ ICA.addUnit({
     {
      "t": "A call full of noise, in which every third word is lost",
      "ok": true,
-     "why": "The weaker the signal, the more depends on expectation."
+     "why": "The weaker the signal is, the more your brain depends on what it expects."
     },
     {
      "t": "A video call with good sound, in which you can see the other person’s lips",
-     "why": "Two strong signals help each other. Less has to be guessed."
+     "why": "You get two strong signals, the voice and the lips, and they help each other. Your brain has to guess less."
     },
     {
      "t": "A recorded message that you play three times",
-     "why": "Hearing it again gives you more signal, not less."
+     "why": "When you hear the message again, you get more signal, so there’s less to fill in."
     }
    ]
   },
@@ -8532,20 +8532,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You’re imagining it. Let’s not talk about it, or people will think something bad.”",
-     "why": "This makes the shame bigger. Many people with sight loss have such pictures and are afraid to say so."
+     "why": "This answer makes her more ashamed. Many people with sight loss have such pictures and are afraid to say so."
     },
     {
      "t": "“That’s a sure sign of a mental illness.”",
-     "why": "It’s wrong, and it’s frightening. With sight loss, there’s a common other explanation."
+     "why": "This answer is wrong, and it would frighten her. For people with sight loss, there’s another common explanation."
     },
     {
      "t": "“I’ve read that this can come with sight loss. Shall we ask your doctor?”",
      "ok": true,
-     "why": "Kind and correct. A doctor can explain it and check for other reasons."
+     "why": "This answer is kind and correct. A doctor can explain the pictures and check for other reasons."
     },
     {
      "t": "“If you look at them long enough, your eyes will learn to see well again.”",
-     "why": "The pictures come from the brain. Looking at them doesn’t heal the eyes."
+     "why": "The pictures come from her brain. Her eyes won’t heal if she looks at them."
     }
    ]
   },
@@ -8557,20 +8557,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Right. Everything that we see is made up, so evidence has no value.”",
-     "why": "Most estimates are good, and they can be checked."
+     "why": "Most of the brain’s estimates are good, and we can check them. So evidence does have value."
     },
     {
      "t": "“Wrong. The senses copy the world exactly, and illusions are only tricks on paper.”",
-     "why": "Filling in happens all day long, for example at the blind spot."
+     "why": "The senses don’t copy the world exactly. The brain fills things in all day long, for example at the blind spot."
     },
     {
      "t": "“Illusions happen only to people who aren’t paying attention.”",
-     "why": "Most illusions work even if you know them and look carefully."
+     "why": "Most illusions work even when you know them and look carefully."
     },
     {
      "t": "“They show the brain’s rules, which work well most of the time.”",
      "ok": true,
-     "why": "The same rules let us read, catch a ball and understand a noisy call."
+     "why": "With the same rules, we can read, catch a ball and understand a noisy call."
     }
    ]
   },
@@ -8582,20 +8582,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A substance that’s against the law in most countries",
-     "why": "Laws differ. Caffeine is psychoactive and legal nearly everywhere."
+     "why": "Laws differ from country to country. Caffeine is psychoactive, and it’s legal nearly everywhere."
     },
     {
      "t": "A substance that changes how the brain works",
      "ok": true,
-     "why": "Caffeine, nicotine, alcohol and many medicines belong here."
+     "why": "Caffeine, nicotine, alcohol and many medicines are psychoactive."
     },
     {
      "t": "A medicine that only a psychiatrist may prescribe",
-     "why": "Some are medicines, but others are in a cup of tea."
+     "why": "Some psychoactive substances are medicines, but you can find others in a cup of tea."
     },
     {
      "t": "A substance that makes everyone who tries it dependent",
-     "why": "Many people drink tea, coffee or alcohol and don’t become dependent. The word is about the effect on the brain."
+     "why": "Many people drink tea, coffee or alcohol and don’t become dependent. The word “psychoactive” is about the effect on the brain."
     }
    ]
   },
@@ -8607,20 +8607,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Less and less effect from the same amount of a substance",
-     "why": "That’s tolerance."
+     "why": "When the same amount has less and less effect, we call it tolerance."
     },
     {
      "t": "The decision never to use a substance again",
-     "why": "That’s a decision to stop. Withdrawal is what the body goes through."
+     "why": "Deciding to stop isn’t withdrawal. Withdrawal is what the body goes through."
     },
     {
      "t": "The first effect that a person feels after taking a substance",
-     "why": "Withdrawal comes when the substance is missing."
+     "why": "A person feels withdrawal when the substance is missing, not when they’ve just taken it."
     },
     {
      "t": "The body’s reaction when a substance that it’s used to is missing",
      "ok": true,
-     "why": "It’s often the opposite of the substance’s effect."
+     "why": "What people feel in withdrawal is often the opposite of the substance’s effect."
     }
    ]
   },
@@ -8633,19 +8633,19 @@ ICA.addUnit({
     {
      "t": "Alcohol can bring sleep faster and make the second half of the night worse.",
      "ok": true,
-     "why": "That’s a common pattern. If poor sleep goes on, a doctor can help."
+     "why": "Many people sleep like this after drinking alcohol. If Kenji’s poor sleep goes on, a doctor can help."
     },
     {
      "t": "Wine contains caffeine, which starts to work after some hours.",
-     "why": "Wine isn’t a source of caffeine. Alcohol itself disturbs the later night."
+     "why": "Wine isn’t a source of caffeine. The alcohol itself disturbs the later part of the night."
     },
     {
      "t": "Everyone wakes up at three, so the wine has nothing to do with it.",
-     "why": "Short waking is common, but alcohol does make the later night more restless."
+     "why": "Many people wake up for a short time, but alcohol does make the later night more restless."
     },
     {
      "t": "Alcohol gives the brain so much deep sleep that it’s rested by three.",
-     "why": "He isn’t rested. The later part of the night is disturbed."
+     "why": "Kenji isn’t rested at three. The later part of his night is disturbed."
     }
    ]
   },
@@ -8657,20 +8657,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Let the person sleep, and look again in the morning.",
-     "why": "Slow breathing can stop. Waiting is dangerous."
+     "why": "Very slow breathing can stop completely, so it’s dangerous to wait."
     },
     {
      "t": "Make strong coffee, because caffeine blocks the effect of opioids.",
-     "why": "Caffeine blocks adenosine. It doesn’t reverse an opioid, and the person can’t drink safely."
+     "why": "Caffeine blocks adenosine. It doesn’t reverse an opioid, and this person can’t drink safely."
     },
     {
      "t": "Call the local emergency number at once.",
      "ok": true,
-     "why": "It’s an emergency. The helpers on the telephone tell you what to do, and naloxone may be used."
+     "why": "This is an emergency. The helpers on the telephone tell you what to do, and naloxone may be used."
     },
     {
      "t": "Search the internet for the name of the substance before you call anyone.",
-     "why": "This loses time. The emergency service can help without the name."
+     "why": "You’d lose time with a search. The emergency service can help without the name."
     }
    ]
   },
@@ -8682,20 +8682,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "She has nicotine withdrawal, which usually starts after two years.",
-     "why": "Withdrawal comes soon after stopping, not years later."
+     "why": "Withdrawal comes soon after a person stops, not years later."
     },
     {
      "t": "She has secretly always liked smoking, and she isn’t honest with herself.",
-     "why": "Wanting can return without liking. There’s no reason to doubt her."
+     "why": "We have no reason to doubt what she says. Wanting can return without liking."
     },
     {
      "t": "Her two years without smoking were for nothing.",
-     "why": "A pull isn’t a failure. She has two years of practice."
+     "why": "Feeling a pull doesn’t mean that she has failed. She has two years of practice."
     },
     {
      "t": "A familiar place can start the wanting without any liking.",
      "ok": true,
-     "why": "The wanting system can stay sensitive to such signs for a long time. The pull passes."
+     "why": "The wanting system can stay sensitive to places like her old office for a long time. The pull will pass."
     }
    ]
   },
@@ -8707,20 +8707,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Genes have no part in addiction, which is only a question of bad company.",
-     "why": "Twin studies do find a genetic part. The conclusion about treatment is what’s wrong."
+     "why": "Twin studies do find a genetic part. The politician’s mistake is the conclusion about treatment."
     },
     {
      "t": "Heritability isn’t a fate, and several treatments have good evidence.",
      "ok": true,
-     "why": "Genes are one part of the risk. Treatment and surroundings can change what happens."
+     "why": "Genes are only one part of the risk. Treatment and surroundings can change what happens to a person."
     },
     {
      "t": "Nothing. If heritability is about half, treatment can help only half of the people.",
-     "why": "The number describes differences in a group. It doesn’t say who can be helped."
+     "why": "The number describes the differences in a group. It doesn’t say who can be helped."
     },
     {
      "t": "Treatment should be offered only to people who have no relatives with a problem.",
-     "why": "Family history can raise the risk. It’s no reason to refuse help."
+     "why": "Relatives with a problem can mean a higher risk, but that’s no reason to refuse help."
     }
    ]
   }

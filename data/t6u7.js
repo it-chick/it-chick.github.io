@@ -44,17 +44,17 @@ ICA.addUnit({
       options:[
         {
           t:"Two incidents, because both guests are unhappy and waiting",
-          why:"The pillow guest needs something normal. Nothing has stopped working."
+          why:"The guest who wants a pillow has a normal request. Nothing in that room has stopped working."
         },
-        {t:"Two service requests, because hotels offer both things", why:"The hot water worked before, and it has stopped."},
+        {t:"Two service requests, because hotels offer both things", why:"A hotel offers hot water, but this guest’s water worked before and has stopped."},
         {
           t:"The water is a workaround, and the pillow is a fix",
-          why:"A workaround is a temporary way to continue. These are two reports."
+          why:"A workaround is a temporary way to carry on. Here, two guests are only reporting what they need."
         },
         {
           t:"The water is an incident, and the pillow is a service request",
           ok:true,
-          why:"One service has failed. The other guest asks for something normal."
+          why:"The hot water should work, and it has failed. The other guest is asking for something normal."
         }
       ]
     },
@@ -64,10 +64,10 @@ ICA.addUnit({
       level:1,
       q:"Which sentence in a report gives the reader the most to work with?",
       options:[
-        {t:"“The ticket machine has been acting strangely for a while”", why:"“Strangely” and “a while” could mean anything."},
-        {t:"“The ticket machine shows ‘Card not read’ since 8:15”", ok:true, why:"It has a place, an exact message and a start time."},
-        {t:"“I think that somebody has damaged the ticket machine again”", why:"This is a guess about the cause."},
-        {t:"“Everyone is angry about the ticket machine this morning”", why:"It shows a feeling, and it leaves out what happens."}
+        {t:"“The ticket machine has been acting strangely for a while”", why:"“Strangely” and “a while” could mean anything, so the reader doesn’t know where to start."},
+        {t:"“The ticket machine shows ‘Card not read’ since 8:15”", ok:true, why:"The reader learns which machine it is, what the message says and when it started."},
+        {t:"“I think that somebody has damaged the ticket machine again”", why:"The writer is guessing about the cause and doesn’t say what the machine does."},
+        {t:"“Everyone is angry about the ticket machine this morning”", why:"The reader learns how people feel, but not what the machine does."}
       ]
     },
     {
@@ -76,10 +76,10 @@ ICA.addUnit({
       level:1,
       q:"A library worker’s account can open every reader’s loan history. When may the worker open one?",
       options:[
-        {t:"Whenever the library is quiet, for practice", why:"Practice is possible with test records."},
-        {t:"When a friend asks what a neighbor is reading", why:"This is exactly what readers trust the library not to do."},
-        {t:"At any time, since the account was given these rights", why:"The rights show what’s possible. They aren’t a reason."},
-        {t:"When a task needs it, such as a reader’s own question", ok:true, why:"There’s a reason that the worker could explain later."}
+        {t:"Whenever the library is quiet, for practice", why:"If the worker wants to practice, the library can use test records."},
+        {t:"When a friend asks what a neighbor is reading", why:"Readers trust the library not to tell others what they borrow."},
+        {t:"At any time, since the account was given these rights", why:"The rights only show what the worker is able to open. They don’t give the worker a reason to do it."},
+        {t:"When a task needs it, such as a reader’s own question", ok:true, why:"The worker has a reason and could explain it later if somebody asked."}
       ]
     },
     {
@@ -88,14 +88,14 @@ ICA.addUnit({
       level:2,
       q:"A night-shift worker writes, “Alarm in the cold room stopped after I unplugged the old fridge. It’s fine now.” What is missing if this should become a fix note?",
       options:[
-        {t:"The name of the person who bought the old fridge", why:"It wouldn’t help anyone to stop the alarm."},
-        {t:"An apology to the people who heard the alarm", why:"It may be polite, but it isn’t part of a fix note."},
+        {t:"The name of the person who bought the old fridge", why:"Nobody needs to know who bought the fridge to understand why the alarm stopped."},
+        {t:"An apology to the people who heard the alarm", why:"An apology may be polite, but it doesn’t belong in a fix note."},
         {
           t:"The cause, and a test of the alarm",
           ok:true,
-          why:"Did the fridge cause a false alarm, or is the alarm now off? The next person must know."
+          why:"Maybe the fridge caused a false alarm, or maybe the alarm is now off. The next person needs to know which."
         },
-        {t:"A longer story about the whole night shift", why:"More words don’t replace the missing facts."}
+        {t:"A longer story about the whole night shift", why:"A longer story won’t help if the important facts are still missing."}
       ]
     },
     {
@@ -104,12 +104,12 @@ ICA.addUnit({
       level:2,
       q:"In a school, video doesn’t play in rooms 11, 12 and 13. It plays in every other room, and the same laptops play it there. Where is the best place to look first?",
       options:[
-        {t:"At something that the three rooms share", ok:true, why:"The problem stays with the place, and not with the laptops."},
-        {t:"At the laptops, which may need an update", why:"The same laptops work in other rooms."},
-        {t:"At the video website, which may be down", why:"The site works in the other rooms."},
+        {t:"At something that the three rooms share", ok:true, why:"The same laptops work in other rooms, so the problem must have something to do with these three rooms."},
+        {t:"At the laptops, which may need an update", why:"The same laptops play video in other rooms, so they’re probably fine."},
+        {t:"At the video website, which may be down", why:"Video plays in the other rooms, so the website must be working."},
         {
           t:"At the teachers’ accounts, which may have the wrong permissions",
-          why:"An account problem would follow the teacher to another room."
+          why:"If an account were the problem, the teacher would have it in other rooms too."
         }
       ]
     },
@@ -121,20 +121,20 @@ ICA.addUnit({
       options:[
         {
           t:"“Transaction declined. Error 51. See the terms of use for a list of codes.”",
-          why:"A code sends a worried person to a long document."
+          why:"The customer is already worried, and now they have to look up a code in a long document."
         },
         {
           t:"“Payment not completed. Your money hasn’t moved. Try another card.”",
           ok:true,
-          why:"It says what it means for the customer and what to do next."
+          why:"The customer learns that their money is safe and what they can do next."
         },
         {
           t:"“Payment declined. You should have checked your balance first.”",
-          why:"It blames the customer, and it may be wrong about the cause."
+          why:"The message blames the customer, and it may be wrong about the cause."
         },
         {
           t:"“Oops! Something funny happened to your payment!”",
-          why:"It sounds friendly, but the customer still doesn’t know where the money is."
+          why:"The message sounds friendly, but the customer still doesn’t know where the money is."
         }
       ]
     },
@@ -146,18 +146,18 @@ ICA.addUnit({
       options:[
         {
           t:"Keep the photo as it is, because only IT staff will read the ticket",
-          why:"Tickets are kept for a long time, and several people can open them."
+          why:"Tickets are kept for a long time, and several people can open them. The private details would stay there."
         },
         {
           t:"Reject the ticket and ask the worker to follow the rules in the future",
-          why:"The problem is real, and rejecting it would teach the worker not to report."
+          why:"The time clock really does have a problem. If you reject the ticket, the worker may not report the next one."
         },
         {
           t:"Replace it with a cropped photo, and tell the worker why, kindly",
           ok:true,
-          why:"The problem stays visible, the private details go, and the worker knows for next time."
+          why:"The photo still shows the problem, but the private details are gone. The worker also knows what to do next time."
         },
-        {t:"Forward it to the 15 coworkers, so they know what was shared", why:"This would spread the details further."}
+        {t:"Forward it to the 15 coworkers, so they know what was shared", why:"If you forward the photo, even more people see the private details."}
       ]
     },
     {
@@ -169,16 +169,16 @@ ICA.addUnit({
         {
           t:"“I’ll call the number in our staff list now, and we’ll do it together.”",
           ok:true,
-          why:"It’s quick, and it uses a number that the caller didn’t give."
+          why:"This is quick, and it’s safe because the caller didn’t give you that number himself."
         },
         {
           t:"“I’ll read you a new password now, but please change it when you land.”",
-          why:"If he isn’t the professor, the account is already lost."
+          why:"If the caller isn’t the professor, he now has the professor’s account."
         },
-        {t:"“Tell me your old password first, so that I know it’s you.”", why:"Help desks should never ask for a password."},
+        {t:"“Tell me your old password first, so that I know it’s you.”", why:"A help desk should never ask anyone for a password."},
         {
           t:"“Professors must wait until they are back at the university.”",
-          why:"If he is the professor, there are safe ways to help him today."
+          why:"If he really is the professor, there are safe ways to help him today."
         }
       ]
     },
@@ -190,17 +190,17 @@ ICA.addUnit({
       options:[
         {
           t:"“The article is wrong, because openings prove that the job is growing.”",
-          why:"Openings can come from people who leave, while the total falls."
+          why:"There can be openings because people leave, even while the total number of jobs falls."
         },
-        {t:"“The article is right, because a falling total means no new workers.”", why:"People who retire or move are still replaced."},
+        {t:"“The article is right, because a falling total means no new workers.”", why:"When workers retire or move to another job, many of them still have to be replaced."},
         {
           t:"“Forecasts are only guesses, so they should be ignored completely.”",
-          why:"They are uncertain, and still more useful than a feeling."
+          why:"Forecasts are uncertain, but they’re still more useful than a feeling."
         },
         {
           t:"“Both facts matter. Look at local ads, and at how many people apply.”",
           ok:true,
-          why:"It uses the forecast and admits what it can’t show."
+          why:"This reply uses the forecast and also looks at things the forecast can’t show."
         }
       ]
     },
@@ -210,16 +210,16 @@ ICA.addUnit({
       level:3,
       q:"A heating system fails on Mondays. The caretaker says that the new cleaner, who works on Sundays, must have broken it. What should you do first?",
       options:[
-        {t:"Ask the cleaner why they break the heating every week", why:"It’s an accusation, and nothing has been shown yet."},
+        {t:"Ask the cleaner why they break the heating every week", why:"You’d be accusing the cleaner, and nobody has shown that they did anything."},
         {
           t:"Ask what else happens on weekends, and look at the system on a Sunday",
           ok:true,
-          why:"It tests the idea and leaves room for other causes, such as a weekend timer."
+          why:"You test the caretaker’s idea, but you may also find another cause, such as a weekend timer."
         },
-        {t:"Replace the heating system before the next Monday arrives", why:"It’s expensive, and the cause may be a setting."},
+        {t:"Replace the heating system before the next Monday arrives", why:"A new system is expensive, and the cause may only be a setting."},
         {
           t:"Give the cleaner a different day, and close the ticket if Monday is fine",
-          why:"One good Monday isn’t proof, and the cleaner would carry the blame."
+          why:"The heating could be fine on one Monday by chance, and the cleaner would get the blame."
         }
       ]
     },
@@ -229,13 +229,13 @@ ICA.addUnit({
       level:3,
       q:"A handover says: “Phones at reception are dead since 7:30. Restarted, tried another cable. Please help.” What would improve it most?",
       options:[
-        {t:"More polite words at the beginning and at the end", why:"It’s already polite. The next person needs facts."},
-        {t:"A guess about which company made the faulty phones", why:"A guess about the maker doesn’t help to find the fault."},
-        {t:"The word “URGENT” in the subject line", why:"Dead reception phones are clearly urgent. The word adds no information."},
+        {t:"More polite words at the beginning and at the end", why:"The message is already polite. The next person needs more facts."},
+        {t:"A guess about which company made the faulty phones", why:"Guessing who made the phones doesn’t help anyone find the fault."},
+        {t:"The word “URGENT” in the subject line", why:"Everyone can see that dead phones at reception are urgent. The word doesn’t tell the reader anything new."},
         {
           t:"The test results, and whether other phones work",
           ok:true,
-          why:"Then the next person needn’t repeat the tests, and can see the scope."
+          why:"With the results, the next person doesn’t have to repeat the tests. They can also see how many phones are affected."
         }
       ]
     },
@@ -247,16 +247,16 @@ ICA.addUnit({
       options:[
         {
           t:"“I’m sorry. I’ll do yours now, and the others can wait a little longer.”",
-          why:"It puts a title before the people who can’t work."
+          why:"The director would go first because of a title, while other people can’t work at all."
         },
         {
           t:"“Everyone waits here, and I don’t have to explain my decisions.”",
-          why:"The order may be right, but people accept it better when they know why."
+          why:"The order may be right, but people accept it more easily when they know the reason."
         },
-        {t:"“Two people can’t work at all. I’ll call you at 2:00.”", ok:true, why:"It gives the reason, which is impact, and a time."},
+        {t:"“Two people can’t work at all. I’ll call you at 2:00.”", ok:true, why:"The director hears why others go first and when to expect a call."},
         {
           t:"“The system chose this order, so there’s nothing that I can do.”",
-          why:"The worker made the choice, and it can be explained."
+          why:"The worker chose the order, so the worker can also explain it."
         }
       ]
     }
@@ -475,16 +475,16 @@ ICA.addUnit({
           q:"Incident or service request?",
           buckets:["Incident", "Service request"],
           items:[
-            {t:"“The door doesn’t open with my card. It worked yesterday.”", b:0, why:"It worked and it stopped. That is an incident."},
-            {t:"“A new teacher starts on Monday and needs an account.”", b:1, why:"This is a normal, planned need. Nothing is broken."},
+            {t:"“The door doesn’t open with my card. It worked yesterday.”", b:0, why:"The card opened the door yesterday and doesn’t today. Something has stopped working, so this is an incident."},
+            {t:"“A new teacher starts on Monday and needs an account.”", b:1, why:"A new teacher needs an account, and that’s normal and planned. Nothing is broken."},
             {
               t:"“Shared files have been opening very slowly since this morning.”",
               b:0,
-              why:"The service still works, but it has got worse. That counts as an incident."
+              why:"The files still open, but much more slowly than before. When a service gets worse, that also counts as an incident."
             },
-            {t:"“Could I have a headset for online meetings?”", b:1, why:"Someone needs equipment. That is a standard request."},
-            {t:"“The booking page shows an error to every visitor.”", b:0, why:"A service has failed for many people."},
-            {t:"“How do I turn off notifications during class?”", b:1, why:"A how-to question asks for information. Nothing has failed."}
+            {t:"“Could I have a headset for online meetings?”", b:1, why:"Someone needs equipment, and nothing has failed. That’s a standard request."},
+            {t:"“The booking page shows an error to every visitor.”", b:0, why:"The booking page has stopped working for many people, so this is an incident."},
+            {t:"“How do I turn off notifications during class?”", b:1, why:"The person wants to know how to do something. Nothing has failed."}
           ]
         },
         {
@@ -493,14 +493,14 @@ ICA.addUnit({
           type:"order",
           q:"Put the path of a ticket in order.",
           items:[
-            {t:"Record who called, when, and their exact words", why:"Without a record, the problem depends on one person’s memory."},
+            {t:"Record who called, when, and their exact words", why:"Write everything down first. Without a record, you’d have to rely on one person’s memory."},
             {
               t:"Decide how many people are affected and how soon it matters",
-              why:"Sorting comes before fixing, so the worst problem isn’t left waiting."
+              why:"Sort the tickets before you start fixing, so the worst problem isn’t left waiting."
             },
-            {t:"Ask questions, test an idea and make the change", why:"This is the work itself."},
-            {t:"Ask the person to try it again", why:"Only they can say that their work is possible again."},
-            {t:"Close the ticket with a short note about the cause", why:"The note helps the next person with the same problem."}
+            {t:"Ask questions, test an idea and make the change", why:"Now that you know how urgent the problem is, you can look for the cause and fix it."},
+            {t:"Ask the person to try it again", why:"Only the person who reported the problem can tell you that they can work again."},
+            {t:"Close the ticket with a short note about the cause", why:"Your note will help the next person who has the same problem."}
           ]
         },
         {
@@ -511,20 +511,20 @@ ICA.addUnit({
           options:[
             {
               t:"The director writes “URGENT!!!” about the color of a slide for next month",
-              why:"Capital letters don’t change the deadline, which is weeks away."
+              why:"The slide is for next month, and capital letters don’t make it more urgent."
             },
             {
               t:"A volunteer has waited two days for a new mouse and has a spare one",
-              why:"Two days is a long wait, and she deserves an update. But she can work."
+              why:"Two days is a long wait, so the volunteer deserves an update. But she has a spare mouse and can work."
             },
             {
               t:"The front desk can’t open the booking system, and parents are arriving",
               ok:true,
-              why:"This affects a service that many people need at this moment."
+              why:"Parents are arriving, and the front desk needs the booking system right now."
             },
             {
               t:"Finance would like a new program for a project that starts next quarter",
-              why:"This is a planned request. It needs a conversation, not a race."
+              why:"The project starts next quarter, so there’s time to talk about what finance needs."
             }
           ]
         },
@@ -534,10 +534,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each ticket status with the most useful thing the person can do.",
           pairs:[
-            ["Waiting for you", "Answer the question in the ticket", "The work can’t continue without your reply."],
-            ["Resolved", "Try the task again and say if it still fails", "They believe it is fixed. You can confirm it."],
-            ["On hold", "Ask for the next date", "The team is waiting for someone else, so a date helps you plan."],
-            ["In progress", "Stay easy to reach", "Someone is working on it and may have a question."]
+            ["Waiting for you", "Answer the question in the ticket", "The support team can’t continue until you reply."],
+            ["Resolved", "Try the task again and say if it still fails", "The support team thinks it’s fixed, but you’re the one who can confirm it."],
+            ["On hold", "Ask for the next date", "The support team is waiting for someone else. If you know the next date, you can plan."],
+            ["In progress", "Stay easy to reach", "Someone is working on your ticket and may have a question for you."]
           ]
         },
         {
@@ -549,19 +549,19 @@ ICA.addUnit({
             {
               t:"One shared cause, so you should look for what the five have in common",
               ok:true,
-              why:"Same building and same morning: something shared is a good first suspect."
+              why:"All five people are in the same building and had trouble on the same morning. They probably share the cause."
             },
             {
               t:"Five people need training in how to use video calls",
-              why:"It’s possible, but unlikely that all five forgot on the same morning."
+              why:"It’s possible, but five people probably didn’t all forget how to use video calls on the same morning."
             },
             {
               t:"Five different faults, which you should take one at a time in the order they arrived",
-              why:"That could mean finding the same cause five times."
+              why:"If you take them one at a time, you may find the same cause five times."
             },
             {
               t:"Nothing, because slow calls are a normal part of working online",
-              why:"Slow calls happen, but five reports at once are a clue."
+              why:"Calls are sometimes slow, but five reports on one morning are a clue."
             }
           ]
         },
@@ -573,17 +573,17 @@ ICA.addUnit({
           options:[
             {
               t:"You, by restarting every computer in the building",
-              why:"Restarting local computers can’t change a program that runs on the supplier’s side."
+              why:"The program runs on the supplier’s side, so restarting your own computers can’t repair it."
             },
             {
               t:"Your manager, by replacing the network cables in the basement",
-              why:"The network carries the page. The fault is in the page’s own system."
+              why:"The page still reaches you, so the network is fine. The fault is in the booking system itself."
             },
-            {t:"The staff, by using a different browser until it goes away", why:"A different browser would show them the same error."},
+            {t:"The staff, by using a different browser until it goes away", why:"The fault is in the booking system, so a different browser would show the same error."},
             {
               t:"The supplier, with a clear report from you",
               ok:true,
-              why:"The product is theirs. A good report helps them find the fault faster."
+              why:"The booking system belongs to the supplier. With a good report from you, they can find the fault faster."
             }
           ]
         },
@@ -858,21 +858,21 @@ ICA.addUnit({
           q:"Tap the parts of this ticket that give you a **fact you can use**.",
           ask:"is a useful fact",
           parts:[
-            {t:"Everything is a mess today.", flag:false, why:"It shows how the person feels, but you can’t test it."},
+            {t:"Everything is a mess today.", flag:false, why:"You learn how the person feels, but there’s no fact that you could test."},
             " ",
             {
               t:"When I open the April budget, I see “File is locked for editing.”",
               flag:true,
-              why:"An action and an exact message. This is the best part of the ticket."
+              why:"The person tells you what they did and which message they saw. No other part of the ticket helps you as much."
             },
             " ",
-            {t:"It started at about 10:00 this morning.", flag:true, why:"A start time lets you ask what changed around 10:00."},
+            {t:"It started at about 10:00 this morning.", flag:true, why:"When you know the start time, you can ask what changed around 10:00."},
             " ",
-            {t:"I bet it’s that new update.", flag:false, why:"This is a guess. It may be right, and it needs a test."},
+            {t:"I bet it’s that new update.", flag:false, why:"The person is guessing. The guess may be right, but it needs a test."},
             " ",
-            {t:"The March budget opens normally.", flag:true, why:"One file works and one doesn’t. That makes the search much smaller."},
+            {t:"The March budget opens normally.", flag:true, why:"One file opens and the other doesn’t, so you have much less to search."},
             " ",
-            {t:"This is so typical.", flag:false, why:"This is a feeling, and there is nothing in it to check."}
+            {t:"This is so typical.", flag:false, why:"The person is annoyed, but there’s nothing in this sentence that you can check."}
           ]
         },
         {
@@ -881,12 +881,12 @@ ICA.addUnit({
           type:"mcq",
           q:"Which subject line helps the help desk most?",
           options:[
-            {t:"No sound in video calls, room 3 laptop, since Monday", ok:true, why:"The problem, the place and the start are all there."},
-            {t:"URGENT!!! Please read this first!!!", why:"It says how the writer feels. It doesn’t name a problem."},
-            {t:"A question about the computer in our room", why:"Which question, which computer and which room?"},
+            {t:"No sound in video calls, room 3 laptop, since Monday", ok:true, why:"The help desk can see what the problem is, where it is and when it started."},
+            {t:"URGENT!!! Please read this first!!!", why:"The writer sounds upset, but the help desk still doesn’t know what the problem is."},
+            {t:"A question about the computer in our room", why:"The help desk can’t tell which question, which computer or which room you mean."},
             {
               t:"Something strange that I noticed the other day and wanted to mention to you",
-              why:"It is polite, but the reader still knows nothing."
+              why:"The subject line is polite, but the reader still doesn’t know what happened."
             }
           ]
         },
@@ -896,10 +896,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each weak sentence with a better one.",
           pairs:[
-            ["“It gave me some error.”", "“It says ‘Connection timed out.’”", "Exact words can be searched for and compared."],
-            ["“It never works.”", "“It failed on Monday and today. Tuesday was fine.”", "Dates show a pattern, and “never” hides it."],
-            ["“Nobody can use it.”", "“Three of us in the office see the same page.”", "A number is something the reader can trust."],
-            ["“I need it soon.”", "“I need it by 4:00 today.”", "A real deadline helps with the order of work."]
+            ["“It gave me some error.”", "“It says ‘Connection timed out.’”", "The help desk can search for the exact words and compare them with other cases."],
+            ["“It never works.”", "“It failed on Monday and today. Tuesday was fine.”", "The dates may show a pattern. If you write “never,” nobody can see it."],
+            ["“Nobody can use it.”", "“Three of us in the office see the same page.”", "“Three of us” is a number that the reader can trust."],
+            ["“I need it soon.”", "“I need it by 4:00 today.”", "If the help desk knows the real deadline, it can plan the order of work."]
           ]
         },
         {
@@ -909,12 +909,12 @@ ICA.addUnit({
           q:"Fact, feeling or guess?",
           buckets:["Fact", "Feeling", "Guess"],
           items:[
-            {t:"“The light on the printer is orange.”", b:0, why:"Anyone in the room could see it."},
-            {t:"“I think the cleaners unplugged something.”", b:2, why:"It’s a possible cause that nobody has checked."},
-            {t:"“I’m embarrassed to ask this again.”", b:1, why:"It’s worth one kind sentence in the reply."},
-            {t:"“My phone gets the page, and my laptop doesn’t.”", b:0, why:"Two tests with two results. Very useful."},
-            {t:"“It must be a virus.”", b:2, why:"Many things look like a virus and aren’t. Keep it as a clue."},
-            {t:"“This is ruining my week.”", b:1, why:"It’s real, and it isn’t something that you can test."}
+            {t:"“The light on the printer is orange.”", b:0, why:"Anyone in the room could look at the printer and see the orange light."},
+            {t:"“I think the cleaners unplugged something.”", b:2, why:"The cleaners may have caused the problem, but nobody has checked yet."},
+            {t:"“I’m embarrassed to ask this again.”", b:1, why:"The person feels embarrassed, so put one kind sentence in your reply."},
+            {t:"“My phone gets the page, and my laptop doesn’t.”", b:0, why:"The person tried two devices and got two different results, and that’s very useful."},
+            {t:"“It must be a virus.”", b:2, why:"Many problems look like a virus and turn out to be something else. Keep the idea as a clue."},
+            {t:"“This is ruining my week.”", b:1, why:"The person really feels that way, but you can’t test it."}
           ]
         },
         {
@@ -923,11 +923,11 @@ ICA.addUnit({
           type:"order",
           q:"A teacher writes the steps that lead to a printing problem. Put them in order.",
           items:[
-            {t:"I sign in to laptop 4", why:"The starting point tells the reader which computer to use."},
-            {t:"I open tonight’s class list", why:"This is the file that the teacher wants to print."},
-            {t:"I choose File, then Print", why:"This is the action before the fault."},
-            {t:"I choose the printer called Room-2", why:"The choice of printer may be important."},
-            {t:"The message “Printer not found” appears", why:"The result comes last, in its exact words."}
+            {t:"I sign in to laptop 4", why:"The reader first needs to know which computer to use."},
+            {t:"I open tonight’s class list", why:"The teacher has to open the class list before printing it."},
+            {t:"I choose File, then Print", why:"The teacher gives the print command once the list is open."},
+            {t:"I choose the printer called Room-2", why:"The computer asks which printer to use, and the choice may be important."},
+            {t:"The message “Printer not found” appears", why:"End with what happened, and copy the message word for word."}
           ]
         },
         {
@@ -938,14 +938,14 @@ ICA.addUnit({
           options:[
             {
               t:"Attach it, because the help desk works for the same organization",
-              why:"Tickets are read by many people and kept for a long time. The names aren’t needed."
+              why:"Many people read tickets, and tickets are kept for a long time. The help desk doesn’t need the children’s names."
             },
-            {t:"Describe the screen in general words and leave out the message", why:"The exact message is the part that the help desk needs."},
+            {t:"Describe the screen in general words and leave out the message", why:"The help desk needs the exact message to find the problem."},
             {
               t:"Send it to a support worker’s private phone, so it stays out of the system",
-              why:"That moves the children’s details to a place that nobody controls."
+              why:"The children’s details would then be on a private phone, where nobody controls them."
             },
-            {t:"Crop it so that only the message shows", ok:true, why:"The help desk gets what it needs, and the children’s details stay private."}
+            {t:"Crop it so that only the message shows", ok:true, why:"The help desk sees the message it needs, and the children’s details stay private."}
           ]
         },
         {
@@ -1219,10 +1219,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Why did Trey Harris send his own test messages?",
           options:[
-            {t:"A repeated test gave him facts that he could compare", ok:true, why:"He found where it worked and where it failed."},
-            {t:"He wanted to prove to the department that it was wrong", why:"The tests showed that the department was right."},
-            {t:"The department had refused to show him its own results", why:"The department had brought a map and clear results."},
-            {t:"He needed to fill the time until the consultant came back", why:"The tests were the first real step toward the cause."}
+            {t:"A repeated test gave him facts that he could compare", ok:true, why:"He repeated the same test and could compare where it worked and where it failed."},
+            {t:"He wanted to prove to the department that it was wrong", why:"His tests showed that the department was right."},
+            {t:"The department had refused to show him its own results", why:"The department had already brought him a map and clear results."},
+            {t:"He needed to fill the time until the consultant came back", why:"He wasn’t passing the time. His tests were the first real step toward the cause."}
           ]
         },
         {
@@ -1231,13 +1231,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each report with the best place to look first.",
           pairs:[
-            ["Only one coworker, and only on a work laptop", "Settings or programs on that laptop", "One person, one device."],
-            ["Only one coworker, on a laptop, a phone and a tablet", "The coworker’s account", "The trouble follows the person, so it isn’t the device."],
-            ["Everyone on the second floor", "The network equipment on that floor", "They share something that other floors don’t."],
+            ["Only one coworker, and only on a work laptop", "Settings or programs on that laptop", "Nobody else has the problem, and it only happens on one device."],
+            ["Only one coworker, on a laptop, a phone and a tablet", "The coworker’s account", "The coworker has the problem on every device, so the devices aren’t the cause."],
+            ["Everyone on the second floor", "The network equipment on that floor", "The people on the second floor share equipment that the other floors don’t use."],
             [
               "Every customer of a booking system, in many towns",
               "The company that runs the system",
-              "Nothing in one customer’s building could cause that."
+              "The customers are in many towns, so nothing in one customer’s building could cause this."
             ]
           ]
         },
@@ -1248,12 +1248,12 @@ ICA.addUnit({
           q:"Open question or closed question?",
           buckets:["Open", "Closed"],
           items:[
-            {t:"“Tell me what happened after you signed in.”", b:0, why:"The person can say anything, including things you didn’t expect."},
-            {t:"“Is the light on the front green?”", b:1, why:"The answer is yes or no, and it removes a suspect."},
-            {t:"“What were you working on when it started?”", b:0, why:"It invites a short story, and the story may have clues."},
-            {t:"“Did it work on Friday?”", b:1, why:"One word is enough, and it gives you a date."},
-            {t:"“How does your usual Monday report get made?”", b:0, why:"You learn the whole path, which may have five steps."},
-            {t:"“Are you on Wi-Fi or on a cable?”", b:1, why:"There are two possible answers."}
+            {t:"“Tell me what happened after you signed in.”", b:0, why:"The person can say anything, even something you didn’t expect."},
+            {t:"“Is the light on the front green?”", b:1, why:"The person can only say yes or no. Either way, you can cross off one possible cause."},
+            {t:"“What were you working on when it started?”", b:0, why:"The person will probably tell you a short story, and it may have clues in it."},
+            {t:"“Did it work on Friday?”", b:1, why:"One word is enough for an answer, and you learn something about the date."},
+            {t:"“How does your usual Monday report get made?”", b:0, why:"The person describes the whole process. It may have five steps, and you hear about all of them."},
+            {t:"“Are you on Wi-Fi or on a cable?”", b:1, why:"The person can only choose between two answers."}
           ]
         },
         {
@@ -1262,10 +1262,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A folder of photos is missing. Which question is most likely to get a useful, honest answer?",
           options:[
-            {t:"“You didn’t delete it by accident, did you?”", why:"It pushes the person to say no, even if they aren’t sure."},
-            {t:"“Who was careless with the shared folder?”", why:"It looks for a guilty person, so people will protect themselves."},
-            {t:"“Why do these things always happen in your department?”", why:"It is an insult, and it can’t be answered with a fact."},
-            {t:"“When did you last open it, and from which computer?”", ok:true, why:"It asks for two facts and accuses nobody."}
+            {t:"“You didn’t delete it by accident, did you?”", why:"The question pushes the person to say no, even if they aren’t sure."},
+            {t:"“Who was careless with the shared folder?”", why:"The question looks for a guilty person, so people will try to protect themselves."},
+            {t:"“Why do these things always happen in your department?”", why:"This question is an insult, and nobody can answer it with a fact."},
+            {t:"“When did you last open it, and from which computer?”", ok:true, why:"You ask for two facts, and you don’t accuse anybody."}
           ]
         },
         {
@@ -1274,11 +1274,11 @@ ICA.addUnit({
           type:"order",
           q:"A coworker sees a strange message. The program still responds. Put the careful steps in order.",
           items:[
-            {t:"Copy or photograph the exact message", why:"The message may disappear after a restart."},
-            {t:"Save any open work", why:"A restart can lose unsaved changes."},
-            {t:"Restart the computer", why:"This clears the memory and starts from a known point."},
-            {t:"Do the same task again", why:"Only this shows whether the restart helped."},
-            {t:"Write down the message, and whether it came back", why:"If it returns next week, the note is already there."}
+            {t:"Copy or photograph the exact message", why:"Do this first, because the message may disappear after a restart."},
+            {t:"Save any open work", why:"Your coworker could lose unsaved changes in the restart."},
+            {t:"Restart the computer", why:"A restart clears the memory, so the program begins again from a known point."},
+            {t:"Do the same task again", why:"You only know whether the restart helped when you repeat the task."},
+            {t:"Write down the message, and whether it came back", why:"If the problem comes back next week, you already have a note about it."}
           ]
         },
         {
@@ -1287,12 +1287,12 @@ ICA.addUnit({
           type:"mcq",
           q:"Three printers stopped on Tuesday, the morning after an update. You think the update is the cause. Which test could prove you wrong?",
           options:[
-            {t:"Read the update’s web page to see how large it was", why:"The size tells you nothing about these printers."},
-            {t:"Print from a computer that didn’t get the update", ok:true, why:"If that fails too, the update can’t be the whole cause."},
-            {t:"Ask the three people if they also blame the update", why:"Three opinions aren’t a test."},
+            {t:"Read the update’s web page to see how large it was", why:"The size of the update tells you nothing about these printers."},
+            {t:"Print from a computer that didn’t get the update", ok:true, why:"If printing fails there too, the update can’t be the whole cause."},
+            {t:"Ask the three people if they also blame the update", why:"You’d get three more opinions, but you wouldn’t have tested anything."},
             {
               t:"Install the update again on the same three computers",
-              why:"If it still fails, you can’t tell whether the update was ever the cause."
+              why:"If the printers still fail, you won’t know whether the update was ever the cause."
             }
           ]
         },
@@ -1586,19 +1586,19 @@ ICA.addUnit({
           type:"mcq",
           q:"Why did so few people understand “Your chest X-ray was impressive”?",
           options:[
-            {t:"The word is long and rare, so most people had never seen it", why:"“Impressive” is a common word, and that is the problem."},
+            {t:"The word is long and rare, so most people had never seen it", why:"“Impressive” is a common word that most people know, and that caused the trouble."},
             {
               t:"The researchers explained the phrase badly before the test",
-              why:"The test was about the phrase itself, with no lesson before it."
+              why:"The researchers only tested whether people understood the phrase. They didn’t teach anything before it."
             },
             {
               t:"Most of the visitors had never had an X-ray",
-              why:"The study didn’t report that. The word has two meanings, and that is enough."
+              why:"The study didn’t report that. The word has two meanings, and this alone can explain the confusion."
             },
             {
               t:"They knew the word, and it means something different to doctors",
               ok:true,
-              why:"People didn’t ask, because they thought they understood."
+              why:"People thought they understood the word, so they didn’t ask."
             }
           ]
         },
@@ -1608,10 +1608,10 @@ ICA.addUnit({
           type:"match",
           q:"Match what IT says with a clearer sentence.",
           pairs:[
-            ["“The file is corrupt.”", "“Part of the file is damaged.”", "“Corrupt” also describes dishonest people."],
-            ["“You’re locked out.”", "“Sign-in is paused to protect your account.”", "It says what happened and that it isn’t a punishment."],
-            ["“It’s a known issue.”", "“Others have this too, and it’s being repaired.”", "“Known issue” can sound like “we don’t care.”"],
-            ["“You have no permissions.”", "“This folder isn’t open to your account yet.”", "“No permission” can sound like blame."]
+            ["“The file is corrupt.”", "“Part of the file is damaged.”", "“Corrupt” is also a word for dishonest people, so it can be confusing."],
+            ["“You’re locked out.”", "“Sign-in is paused to protect your account.”", "The person learns what happened and can see that it isn’t a punishment."],
+            ["“It’s a known issue.”", "“Others have this too, and it’s being repaired.”", "“Known issue” can sound as if you don’t care."],
+            ["“You have no permissions.”", "“This folder isn’t open to your account yet.”", "“No permissions” can sound as if the person did something wrong."]
           ]
         },
         {
@@ -1620,11 +1620,11 @@ ICA.addUnit({
           type:"order",
           q:"Put this help desk message in the best order for a worried coworker.",
           items:[
-            {t:"Your photos are safe.", why:"The biggest fear gets the first answer."},
-            {t:"You can’t add new ones this morning.", why:"Then you say what it means for today."},
-            {t:"The shared space is full, like a cupboard with no free shelf.", why:"A picture explains the cause in one line."},
-            {t:"I’m making more room now.", why:"Next comes the action."},
-            {t:"Please try again at 11:00.", why:"A time tells the person when to come back."}
+            {t:"Your photos are safe.", why:"Your coworker is most afraid of losing the photos, so talk about that first."},
+            {t:"You can’t add new ones this morning.", why:"Once they know the photos are safe, tell them what the problem means for today."},
+            {t:"The shared space is full, like a cupboard with no free shelf.", why:"The cupboard is something everyone can picture, so one line is enough to explain the cause."},
+            {t:"I’m making more room now.", why:"After the cause, say what you’re doing about it."},
+            {t:"Please try again at 11:00.", why:"Give a time at the end, so your coworker knows when to come back."}
           ]
         },
         {
@@ -1634,12 +1634,12 @@ ICA.addUnit({
           q:"Respectful, or does it talk down?",
           buckets:["Respectful", "Talks down"],
           items:[
-            {t:"“I’ll send you the three steps, so you have them for next time.”", b:0, why:"It gives the person something useful to keep."},
-            {t:"“Even my grandmother can do this.”", b:1, why:"It insults the listener, and grandmothers too."},
-            {t:"“This menu is hard to find. It’s under the three dots.”", b:0, why:"It’s honest about the design and gives the place."},
-            {t:"“Good girl! You clicked the right button!”", b:1, why:"The listener is an adult at work."},
-            {t:"“It’s very technical, so don’t worry about it.”", b:1, why:"It closes the door on a person who asked."},
-            {t:"“Would you like the short version or the details?”", b:0, why:"The listener decides how much they want."}
+            {t:"“I’ll send you the three steps, so you have them for next time.”", b:0, why:"The person gets something useful to keep."},
+            {t:"“Even my grandmother can do this.”", b:1, why:"The sentence insults the listener, and grandmothers too."},
+            {t:"“This menu is hard to find. It’s under the three dots.”", b:0, why:"You admit that the menu is hard to find, and you say where it is."},
+            {t:"“Good girl! You clicked the right button!”", b:1, why:"The listener is an adult at work, and this is how people talk to a small child."},
+            {t:"“It’s very technical, so don’t worry about it.”", b:1, why:"The person asked a question, and this answer shuts them out."},
+            {t:"“Would you like the short version or the details?”", b:0, why:"The listener can decide how much they want to know."}
           ]
         },
         {
@@ -1649,25 +1649,25 @@ ICA.addUnit({
           q:"You drafted this message to a teacher. Tap the parts that could make the teacher feel stupid.",
           ask:"talks down",
           parts:[
-            {t:"Hi, your class files are all safe.", flag:false, why:"This is a good start. It answers the first worry."},
+            {t:"Hi, your class files are all safe.", flag:false, why:"This is a good start, because the teacher is probably most worried about the files."},
             " ",
-            {t:"As I already explained,", flag:true, why:"It says “you didn’t listen.” You can leave it out."},
+            {t:"As I already explained,", flag:true, why:"The teacher will hear “you didn’t listen.” You can leave this part out."},
             " ",
-            {t:"the projector and the laptop have to use the same screen setting.", flag:false, why:"This is a clear cause in plain words."},
+            {t:"the projector and the laptop have to use the same screen setting.", flag:false, why:"You explain the cause clearly and in plain words."},
             " ",
             {
               t:"You simply press two keys, which is really easy.",
               flag:true,
-              why:"If it were easy for the teacher, there would be no ticket. Name the two keys."
+              why:"If this were easy for the teacher, there would be no ticket. Just say which two keys to press."
             },
             " ",
             {
               t:"I’ve put a card with the keys next to the projector.",
               flag:false,
-              why:"This is useful help, and it will be there next time."
+              why:"The card is useful, and it will still be there next time."
             },
             " ",
-            {t:"Try to remember it this time!", flag:true, why:"It sounds like a teacher with a tired pupil. The card does the remembering."}
+            {t:"Try to remember it this time!", flag:true, why:"You sound like a teacher who is tired of a pupil. With the card, nobody has to remember the keys."}
           ]
         },
         {
@@ -1678,18 +1678,18 @@ ICA.addUnit({
           options:[
             {
               t:"“Please calm down, because I can’t help you when you’re like this.”",
-              why:"“Calm down” rarely calms anyone. There’s no insult here, only fear."
+              why:"“Calm down” rarely calms anyone. Your coworker hasn’t insulted you and is only afraid."
             },
             {
               t:"“Twenty minutes is enough to look. What was the file called?”",
               ok:true,
-              why:"It gives hope without a promise, and starts the search."
+              why:"You give your coworker hope without promising anything, and you start searching right away."
             },
             {
               t:"“I’m so sorry. I know how awful this is. The same thing happened to me once, and…”",
-              why:"It’s kind, but it uses up the 20 minutes."
+              why:"The story is kind, but it uses up part of the 20 minutes."
             },
-            {t:"“Did you save it? You should always save to the shared folder.”", why:"The advice may be right. It’s for tomorrow."}
+            {t:"“Did you save it? You should always save to the shared folder.”", why:"The advice may be right, but it can wait until tomorrow."}
           ]
         },
         {
@@ -1977,14 +1977,14 @@ ICA.addUnit({
           options:[
             {
               t:"The problem had been there for a year and a half",
-              why:"It shows that the problem was serious. It doesn’t say where to look."
+              why:"A year and a half shows how serious the problem was. It doesn’t tell anyone where to look."
             },
             {
               t:"The cables in the village had been replaced",
-              why:"Useful, because it removed one suspect. It didn’t lead them to the house."
+              why:"This was useful, because the cables were no longer a suspect. But it didn’t lead the specialists to the house."
             },
-            {t:"The village is far from the nearest large town", why:"That made the trip longer. It wasn’t a clue."},
-            {t:"The trouble came each morning at the same time", ok:true, why:"It told them when to be there with their equipment."}
+            {t:"The village is far from the nearest large town", why:"The specialists had a longer trip because of this, but it didn’t give them a clue."},
+            {t:"The trouble came each morning at the same time", ok:true, why:"The specialists knew when to be in the village with their equipment."}
           ]
         },
         {
@@ -1994,12 +1994,12 @@ ICA.addUnit({
           q:"Should this be in a fix note?",
           buckets:["Put it in", "Leave it out"],
           items:[
-            {t:"The exact message on the screen", b:0, why:"The next person will search for these words."},
-            {t:"The administrator’s password", b:1, why:"Notes are read by many people. Write who to ask."},
-            {t:"The date", b:0, why:"It tells the reader how much to trust the steps."},
-            {t:"The name of the person who spilled the coffee", b:1, why:"“Liquid in the keyboard” gives the cause without the shame."},
-            {t:"How to check that it worked", b:0, why:"Without this, the reader can’t know when to stop."},
-            {t:"“Cause not known”", b:0, why:"It’s honest, and it stops the reader from trusting a guess."}
+            {t:"The exact message on the screen", b:0, why:"The next person with this problem will search for these words."},
+            {t:"The administrator’s password", b:1, why:"Many people read these notes. Write down who to ask for the password."},
+            {t:"The date", b:0, why:"The date helps the reader decide how much to trust the steps."},
+            {t:"The name of the person who spilled the coffee", b:1, why:"You can write “Liquid in the keyboard.” That explains the cause without shaming anyone."},
+            {t:"How to check that it worked", b:0, why:"Without a check, the reader can’t know whether the problem is solved."},
+            {t:"“Cause not known”", b:0, why:"It’s fine to admit this. Otherwise the reader might trust a guess."}
           ]
         },
         {
@@ -2011,18 +2011,18 @@ ICA.addUnit({
             [
               "Print the class list at the front desk today",
               "A workaround: the classroom printer is still broken",
-              "The teacher can work, and the fault stays."
+              "The teacher can work today, but the classroom printer is still broken."
             ],
-            ["Replace the printer’s damaged cable", "A fix: the cause is removed", "The printer works again, and will keep working."],
+            ["Replace the printer’s damaged cable", "A fix: the cause is removed", "The damaged cable was the cause. With a new one, the printer works and will keep working."],
             [
               "Restart the program each morning before it freezes",
               "A workaround that has become a habit",
-              "It hides a fault that nobody is looking for."
+              "The restart hides the fault, so nobody looks for it anymore."
             ],
             [
               "Move the cable, so chairs can’t pull it out",
               "A fix that also prevents a repeat",
-              "It removes the reason why the cable kept failing."
+              "The chairs were the reason why the cable kept failing, and now they can’t reach it."
             ]
           ]
         },
@@ -2032,12 +2032,12 @@ ICA.addUnit({
           type:"mcq",
           q:"You have worked on a normal problem for 35 minutes. Your limit was 30, and you have no new ideas. What should you do?",
           options:[
-            {t:"Try the same steps again, more slowly", why:"Repeating a test that failed rarely gives new information."},
-            {t:"Pass it to your manager with your notes and results", ok:true, why:"The limit exists for this moment, and your notes save the next person time."},
-            {t:"Close the ticket and ask the person to write again next week", why:"The fault remains, and the person loses a week."},
+            {t:"Try the same steps again, more slowly", why:"If a test has failed, you’ll rarely learn anything new when you repeat it."},
+            {t:"Pass it to your manager with your notes and results", ok:true, why:"You set a limit for times like this. Your notes will save the next person time."},
+            {t:"Close the ticket and ask the person to write again next week", why:"The fault would still be there, and the person would lose a week."},
             {
               t:"Change several settings on the server, in case one of them helps",
-              why:"A change on a server can affect many people, and nobody would know which one helped."
+              why:"A change on a server can affect many people. If one setting did help, nobody would know which one it was."
             }
           ]
         },
@@ -2047,11 +2047,11 @@ ICA.addUnit({
           type:"order",
           q:"Put this handover in a clear order.",
           items:[
-            {t:"The front desk can’t print visitor badges.", why:"It begins with what is wrong and who is affected."},
-            {t:"It started at 9:20, on both front desk computers.", why:"Then the scope and the start time."},
-            {t:"I restarted the printer, and it still shows “Offline.”", why:"A test, with its result."},
-            {t:"I haven’t changed the network settings, because I don’t have the rights.", why:"What wasn’t tried, and why."},
-            {t:"A school group arrives at 11:00, and I promised them news by 10:15.", why:"It ends with the deadline and the promise."}
+            {t:"The front desk can’t print visitor badges.", why:"Start with what is wrong and who is affected."},
+            {t:"It started at 9:20, on both front desk computers.", why:"Once the problem is clear, say how many computers have it and when it started."},
+            {t:"I restarted the printer, and it still shows “Offline.”", why:"Now the reader wants to know what you’ve tested and what happened."},
+            {t:"I haven’t changed the network settings, because I don’t have the rights.", why:"After your tests, say what you haven’t tried and why."},
+            {t:"A school group arrives at 11:00, and I promised them news by 10:15.", why:"Finish with the deadline and what you promised."}
           ]
         },
         {
@@ -2061,17 +2061,17 @@ ICA.addUnit({
           q:"This handover is missing results. Tap the parts that the next person **can’t use** as they are.",
           ask:"is too vague to use",
           parts:[
-            {t:"The shared calendar is empty for all six youth club workers.", flag:false, why:"It has a system, a symptom and a scope."},
+            {t:"The shared calendar is empty for all six youth club workers.", flag:false, why:"The next person learns which system it is, what is wrong and how many people have the problem."},
             " ",
-            {t:"I checked some settings.", flag:true, why:"Which settings, and what did they show?"},
+            {t:"I checked some settings.", flag:true, why:"The next person can’t tell which settings you checked or what they showed."},
             " ",
-            {t:"It began after 4:00 p.m. yesterday.", flag:false, why:"A start time is useful."},
+            {t:"It began after 4:00 p.m. yesterday.", flag:false, why:"The next person can ask what changed at about that time."},
             " ",
-            {t:"I tried the usual things.", flag:true, why:"“Usual” is different for each person. The next worker will do them all again."},
+            {t:"I tried the usual things.", flag:true, why:"“Usual” means something different to everyone, so the next worker will have to do it all again."},
             " ",
-            {t:"Staff in the other buildings can see their calendars.", flag:false, why:"It shows where the problem ends."},
+            {t:"Staff in the other buildings can see their calendars.", flag:false, why:"The next person can see that the problem is only in one place."},
             " ",
-            {t:"They need it soon.", flag:true, why:"Soon could be an hour or a week. Give a time."}
+            {t:"They need it soon.", flag:true, why:"“Soon” could mean an hour or a week, so give a time."}
           ]
         },
         {
@@ -2363,20 +2363,20 @@ ICA.addUnit({
           options:[
             {
               t:"Attackers from outside had copied the hospital’s records",
-              why:"The people were staff members, and they used their own logins."
+              why:"The people who opened the records worked at the hospital, and they used their own logins."
             },
             {
               t:"Doctors had shared their passwords with the security guards",
-              why:"The office reported that the guards used their own logins."
+              why:"According to the office, the guards used their own logins."
             },
             {
               t:"The hospital had kept its medical records for too many years",
-              why:"The case was about who looked, and not about how long records were kept."
+              why:"The case was about who had looked at the records. How long they were kept didn’t matter."
             },
             {
               t:"Staff had opened records without a reason connected with their work",
               ok:true,
-              why:"The login was real. The reason was missing."
+              why:"The staff used real logins, but they had no work reason to look."
             }
           ]
         },
@@ -2390,20 +2390,20 @@ ICA.addUnit({
             {
               t:"A ticket says that a file won’t open, and the owner asks you to try it",
               b:0,
-              why:"The owner asked, and the task is to open the file."
+              why:"The owner asked you to open the file, and you need to do that for the ticket."
             },
-            {t:"You wonder what your new manager earned before", b:1, why:"Curiosity isn’t a task, even if the file is easy to find."},
-            {t:"You check the size of a mailbox that is full", b:0, why:"The size is what you need. You don’t read the messages."},
+            {t:"You wonder what your new manager earned before", b:1, why:"You’re only curious, and nobody gave you a task. It doesn’t matter how easy the file is to find."},
+            {t:"You check the size of a mailbox that is full", b:0, why:"You need the size of the mailbox, and you can check it without reading the messages."},
             {
               t:"A friend asks if her ex-husband has booked a class",
               b:1,
-              why:"This could put someone in danger. Don’t look, and don’t say that he’s in the system."
+              why:"Your answer could put someone in danger. Don’t look, and don’t say that he’s in the system."
             },
-            {t:"You read a coworker’s chat to see if they like you", b:1, why:"It’s private, and it has nothing to do with support."},
+            {t:"You read a coworker’s chat to see if they like you", b:1, why:"The chat is private, and reading it has nothing to do with support."},
             {
               t:"You look at the access log because a manager asked about one unusual entry",
               b:0,
-              why:"It is a real task with a clear question."
+              why:"Your manager gave you a real task with a clear question."
             }
           ]
         },
@@ -2413,15 +2413,15 @@ ICA.addUnit({
           type:"mcq",
           q:"Why could nobody tell the nurse in Finland who had read her record?",
           options:[
-            {t:"The hospital knew the names and refused to tell the court", why:"The authorities found that the names hadn’t been recorded."},
-            {t:"The system hadn’t kept the names of the people who opened it", ok:true, why:"Without a log, there was nothing to check."},
+            {t:"The hospital knew the names and refused to tell the court", why:"The authorities found that nobody had recorded the names."},
+            {t:"The system hadn’t kept the names of the people who opened it", ok:true, why:"The hospital had no log, so there was nothing to check."},
             {
               t:"She had waited until all of her records were destroyed",
-              why:"The problem was a missing list of names, not a missing record."
+              why:"Her record still existed. What was missing was a list of the people who had opened it."
             },
             {
               t:"The law said that patients may never ask this question",
-              why:"Finnish law did promise privacy. The system didn’t support it."
+              why:"Finnish law did promise patients privacy, but the system didn’t support that promise."
             }
           ]
         },
@@ -2431,11 +2431,11 @@ ICA.addUnit({
           type:"order",
           q:"Put a respectful screen-sharing session in order.",
           items:[
-            {t:"Ask if now is a good time to look at the screen", why:"It starts with the person’s permission."},
-            {t:"Give them a moment to close private things", why:"This comes before you can see the screen."},
-            {t:"Connect, and say what you are opening", why:"They can follow what happens on their own computer."},
-            {t:"Ask them to type their password themselves", why:"You never need to know it."},
-            {t:"Disconnect, and tell them that you have", why:"They know that nobody is watching any longer."}
+            {t:"Ask if now is a good time to look at the screen", why:"Always ask for permission before you do anything else."},
+            {t:"Give them a moment to close private things", why:"The person needs a chance to do this before you can see the screen."},
+            {t:"Connect, and say what you are opening", why:"If you say what you’re opening, the person can follow what happens on their own computer."},
+            {t:"Ask them to type their password themselves", why:"The person types the password, so you never need to know it."},
+            {t:"Disconnect, and tell them that you have", why:"At the end, the person should know that nobody is watching any longer."}
           ]
         },
         {
@@ -2448,22 +2448,22 @@ ICA.addUnit({
             {
               t:"Good morning, I’m one of the workers at the youth club.",
               flag:false,
-              why:"Every caller says who they are. It’s normal, and it doesn’t prove anything."
+              why:"Every caller says who they are. That’s normal, but it doesn’t prove anything."
             },
             " ",
             {
               t:"I’m calling from a new number.",
               flag:true,
-              why:"It means that the number in the list won’t match. Call the listed one anyway."
+              why:"The new number won’t match the one in your list. Call the listed number anyway."
             },
             " ",
-            {t:"I can’t sign in to my email.", flag:false, why:"This is a very common problem."},
+            {t:"I can’t sign in to my email.", flag:false, why:"Many people have trouble signing in, so this isn’t suspicious."},
             " ",
-            {t:"Please don’t call me back, just reset it.", flag:true, why:"It asks you to skip the check itself."},
+            {t:"Please don’t call me back, just reset it.", flag:true, why:"The caller wants you to skip the check, and that should make you careful."},
             " ",
-            {t:"You can read me the new password on my voicemail.", flag:true, why:"Anyone with that phone could hear it."},
+            {t:"You can read me the new password on my voicemail.", flag:true, why:"Anyone who has that phone could listen to the password."},
             " ",
-            {t:"I need to send the trip list today.", flag:false, why:"This is a normal work reason with a normal deadline."}
+            {t:"I need to send the trip list today.", flag:false, why:"The caller has a normal reason for work and a normal deadline."}
           ]
         },
         {
@@ -2475,18 +2475,18 @@ ICA.addUnit({
             [
               "You open the wrong person’s record by mistake",
               "Close it, and tell your manager today",
-              "The log will show it, and your report explains it."
+              "The log will show that you opened it. If you report it today, your manager will know why."
             ],
             [
               "The director asks for a coworker’s emails",
               "Look for a smaller solution, and ask for written approval",
-              "The rule protects the coworker, the director and you."
+              "Written approval protects the coworker, the director and you."
             ],
-            ["A known voice asks for a quick password reset", "Call back on the number in your list", "A voice isn’t proof."],
+            ["A known voice asks for a quick password reset", "Call back on the number in your list", "A voice can sound familiar and still not prove who is calling."],
             [
               "You see a photo of a family party while you repair a laptop",
               "Close it, and say nothing about it",
-              "It wasn’t part of the task."
+              "You don’t need the photo for the repair, and it’s private."
             ]
           ]
         },
@@ -2822,12 +2822,12 @@ ICA.addUnit({
               t:"The forecast must contain a mistake in one of the two numbers",
               why:"Both numbers can be true, because they measure different things."
             },
-            {t:"New offices open each year, and each needs a large team", why:"Growth would raise the total. This total falls."},
-            {t:"Openings are counted in all countries, and jobs in only one", why:"Both US numbers are about the United States."},
+            {t:"New offices open each year, and each needs a large team", why:"If offices kept growing, the total number of jobs would rise. In this forecast, it falls."},
+            {t:"Openings are counted in all countries, and jobs in only one", why:"Both numbers come from the US forecast, and both are about the United States."},
             {
               t:"People leave, and some of the places are filled again",
               ok:true,
-              why:"The total falls while people who retire or move are replaced."
+              why:"The total falls, but many people who retire or move are still replaced."
             }
           ]
         },
@@ -2839,12 +2839,12 @@ ICA.addUnit({
           answer:2.7,
           tol:0.05,
           unit:"%",
-          why:"24,300 ÷ 903,100 = 0.0269, or about **2.7%**. The bureau rounds it to 3%.",
+          why:"Divide the change by the starting number: 24,300 ÷ 903,100 = 0.0269, or about **2.7%**. The bureau rounds it to 3%.",
           wrongs:[
-            {v:3, tol:0.05, why:"That is the bureau’s rounded figure. The question asks for one decimal place."},
-            {v:27, tol:0.6, why:"The decimal point moved. 0.027 is 2.7%, not 27%."},
-            {v:37.2, tol:0.3, why:"That is 903,100 ÷ 24,300. Divide the smaller number, the change, by the starting number."},
-            {v:0.027, tol:0.001, why:"This is the decimal form. Multiply by 100 to get a percentage."}
+            {v:3, tol:0.05, why:"The bureau rounds the figure to 3%, but the question asks for one decimal place."},
+            {v:27, tol:0.6, why:"Your decimal point is in the wrong place. 0.027 is 2.7%, not 27%."},
+            {v:37.2, tol:0.3, why:"You divided 903,100 by 24,300. Turn it around: divide the change, which is the smaller number, by the starting number."},
+            {v:0.027, tol:0.001, why:"You have the right number as a decimal. Multiply it by 100 to get a percentage."}
           ],
           hint2:"Divide the change by the number of jobs in 2025. Then multiply by 100."
         },
@@ -2854,13 +2854,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each person with work that may suit them.",
           pairs:[
-            ["Enjoys calming worried people and has a new problem every hour", "Support", "The day is full of people and variety."],
-            ["Wants to know how every cable and server connects", "Networks and servers", "This work is about how the parts fit together."],
-            ["Notices a strange sign-in that others missed", "Security", "Small signs matter there."],
+            ["Enjoys calming worried people and has a new problem every hour", "Support", "A support worker talks to people all day and sees many different problems."],
+            ["Wants to know how every cable and server connects", "Networks and servers", "People who work with networks and servers need to know how all the parts fit together."],
+            ["Notices a strange sign-in that others missed", "Security", "In security, a small sign like this can be important."],
             [
               "Loves turning a confusing process into a clear guide",
               "Training and technical writing",
-              "IT teams need people who can explain."
+              "IT teams need people who can explain things well."
             ]
           ]
         },
@@ -2874,16 +2874,16 @@ ICA.addUnit({
             {
               t:"“Of 80 students who started last year, 61 finished, and 34 now work in IT.”",
               b:0,
-              why:"It gives numbers for each step, and you can ask about them."
+              why:"The school gives a number for each step, and you can ask about them."
             },
-            {t:"“Job guaranteed! Only today: 70% off!”", b:1, why:"A guarantee without terms, and pressure to decide now."},
-            {t:"“You can talk to three former students.”", b:0, why:"You can check the claims with people who were there."},
-            {t:"“AI makes degrees worthless.”", b:1, why:"It’s a huge claim with no source, from someone who sells another path."},
-            {t:"“This exam costs extra. The fee is on this page.”", b:0, why:"It tells you about a cost before you pay."},
+            {t:"“Job guaranteed! Only today: 70% off!”", b:1, why:"The ad promises a job without giving any terms, and it pushes you to decide now."},
+            {t:"“You can talk to three former students.”", b:0, why:"Former students were there, so you can ask them whether the claims are true."},
+            {t:"“AI makes degrees worthless.”", b:1, why:"The claim is huge and has no source. It also comes from someone who sells another path."},
+            {t:"“This exam costs extra. The fee is on this page.”", b:0, why:"The school tells you about the extra cost before you pay."},
             {
               t:"“We’ll find you a job abroad if you pay the visa fee first.”",
               b:1,
-              why:"Paying first for a promised job is a common sign of a scam."
+              why:"When you have to pay first for a promised job, it’s often a scam."
             }
           ]
         },
@@ -2893,10 +2893,10 @@ ICA.addUnit({
           type:"mcq",
           q:"An ad says “You must be able to explain problems clearly. A certificate is nice to have.” You explain well and have no certificate. What should you do?",
           options:[
-            {t:"Get the certificate first, and look for this job next year", why:"It isn’t required, and the job may be gone."},
-            {t:"Apply, and give a true example of explaining something", ok:true, why:"You meet the essential point and can prove it."},
-            {t:"Apply, and say that the certificate is almost finished", why:"It’s false, and one question would show it."},
-            {t:"Wait until you find an ad with no mention of certificates", why:"Many ads list extra wishes. You would wait a long time."}
+            {t:"Get the certificate first, and look for this job next year", why:"The ad doesn’t require a certificate, and the job may be gone next year."},
+            {t:"Apply, and give a true example of explaining something", ok:true, why:"The ad says that you must be able to explain problems, and your example proves that you can."},
+            {t:"Apply, and say that the certificate is almost finished", why:"You’d be lying, and one question in the interview would show it."},
+            {t:"Wait until you find an ad with no mention of certificates", why:"Many ads list extra wishes like this, so you’d wait a long time."}
           ]
         },
         {
@@ -2907,13 +2907,13 @@ ICA.addUnit({
           items:[
             {
               t:"“I gave my sign-in code to someone on the phone.”",
-              why:"A stranger may be in the account now, and it gets worse each minute."
+              why:"A stranger may be in the account now, and the danger grows every minute."
             },
             {
               t:"“The sound in the hall doesn’t work. Our concert starts at 3:00.”",
-              why:"Many people are affected, and the deadline is in two hours."
+              why:"Many people will be at the concert, and it starts in two hours."
             },
-            {t:"“Could I get a mouse for left-handed people sometime?”", why:"It’s a good request, and it can wait for a calm moment."}
+            {t:"“Could I get a mouse for left-handed people sometime?”", why:"The person has a good reason to ask, but the mouse can wait for a calm moment."}
           ]
         },
         {
@@ -2991,10 +2991,10 @@ ICA.addUnit({
       level:1,
       q:"What is an incident, in help desk language?",
       options:[
-        {t:"Any message that contains an angry or worried word", why:"Feelings matter, but they don’t define an incident."},
-        {t:"A service that worked has stopped or got worse", ok:true, why:"The goal is then to get people working again quickly."},
-        {t:"A planned change to a system that the team announces a week before", why:"That is a change. An incident is unplanned."},
-        {t:"A request for new equipment, such as a chair or a screen", why:"That is a service request, because nothing is broken."}
+        {t:"Any message that contains an angry or worried word", why:"Feelings matter, but an angry message isn’t always about an incident."},
+        {t:"A service that worked has stopped or got worse", ok:true, why:"When this happens, the help desk tries to get people working again quickly."},
+        {t:"A planned change to a system that the team announces a week before", why:"The team planned this and calls it a change. Nobody plans an incident."},
+        {t:"A request for new equipment, such as a chair or a screen", why:"Nothing is broken when someone wants new equipment, so it’s a service request."}
       ]
     },
     {
@@ -3003,13 +3003,13 @@ ICA.addUnit({
       level:1,
       q:"Which two questions set the priority of a ticket?",
       options:[
-        {t:"Who sent it, and how senior are they?", why:"A job title doesn’t show how much harm waiting will cause."},
+        {t:"Who sent it, and how senior are they?", why:"A job title doesn’t tell you how much harm it will cause to wait."},
         {
           t:"How long will the fix take, and which tool does it need?",
-          why:"Useful for planning, but a slow fix can still be the most important one."
+          why:"These questions help you plan, but a slow fix can still be the most important one."
         },
-        {t:"When did it arrive, and how long is the message?", why:"Arrival time can separate equal tickets. It isn’t the main rule."},
-        {t:"How many people are affected, and how soon does it matter?", ok:true, why:"These are impact and urgency."}
+        {t:"When did it arrive, and how long is the message?", why:"If two tickets are equally important, you can take the earlier one first. But arrival time isn’t the main rule."},
+        {t:"How many people are affected, and how soon does it matter?", ok:true, why:"The number of people affected is called impact, and how soon it matters is called urgency."}
       ]
     },
     {
@@ -3020,13 +3020,13 @@ ICA.addUnit({
       options:[
         {
           t:"Close it now, because an open ticket makes the numbers look bad",
-          why:"Good numbers with an unhappy coworker aren’t good support."
+          why:"The numbers may look good, but your coworker won’t be happy if the printer still doesn’t work."
         },
-        {t:"Leave it open for a month, in case something else goes wrong", why:"Old open tickets hide the ones that need work."},
-        {t:"Ask the person to print something", ok:true, why:"The person can confirm that their own task works again."},
+        {t:"Leave it open for a month, in case something else goes wrong", why:"If you keep old tickets open, it’s harder to see the ones that need work."},
+        {t:"Ask the person to print something", ok:true, why:"Only the person can confirm that their own task works again."},
         {
           t:"Write to the whole building that printing is fixed for everybody",
-          why:"You tested one setting for one person, so you can’t promise that."
+          why:"You only tested one setting for one person, so you can’t promise this to everybody."
         }
       ]
     },
@@ -3036,12 +3036,12 @@ ICA.addUnit({
       level:2,
       q:"Your own ticket has said “Waiting for you” for four days. What has probably happened?",
       options:[
-        {t:"Someone asked you a question, and the work stopped", ok:true, why:"Look for the question and answer it."},
-        {t:"The team has decided that your problem isn’t important", why:"A low priority would usually show as “new” or “on hold.”"},
-        {t:"The system has lost your ticket, so you should send three more", why:"Copies split the information and slow everyone down."},
+        {t:"Someone asked you a question, and the work stopped", ok:true, why:"Look for the question in your ticket and answer it, so the work can continue."},
+        {t:"The team has decided that your problem isn’t important", why:"If your problem had a low priority, the ticket would usually say “new” or “on hold.”"},
+        {t:"The system has lost your ticket, so you should send three more", why:"If you send copies, the information ends up in different places and everyone gets slower."},
         {
           t:"The part you need is still being delivered by the supplier",
-          why:"That is normally “on hold,” because the team is waiting for someone else."
+          why:"The team would then be waiting for someone else, and the ticket would normally say “on hold.”"
         }
       ]
     },
@@ -3053,20 +3053,20 @@ ICA.addUnit({
       options:[
         {
           t:"Fix the calendar first, since it’s quick and the director will be pleased",
-          why:"It’s quick, but two serious problems get worse during that time."
+          why:"The calendar is quick to fix, but two serious problems would get worse in the meantime."
         },
         {
           t:"Share the ticket desk and the phone call between them, and do the calendar later",
           ok:true,
-          why:"Both can cause real harm soon. The calendar can wait."
+          why:"The ticket desk and the phone call can both cause real harm soon. The calendar can wait."
         },
         {
           t:"Do all three in the order they arrived, to be fair to everyone",
-          why:"Treating people equally isn’t the same as treating every problem equally."
+          why:"You can treat people fairly and still start with the most serious problems."
         },
         {
           t:"Repair the ticket desk, and ignore the call because no password was given",
-          why:"The stranger may try someone else. A quick warning to staff is needed."
+          why:"The stranger may try someone else next, so the staff need a quick warning."
         }
       ]
     },
@@ -3076,16 +3076,16 @@ ICA.addUnit({
       level:3,
       q:"A help desk closes 95% of its tickets on the same day, but staff say the same faults return every week. What is the most likely explanation?",
       options:[
-        {t:"The staff are describing the faults badly in their messages", why:"Even perfect messages don’t stop a fault from returning."},
-        {t:"The team should work faster and close the other 5% too", why:"More speed would repeat the same problem."},
+        {t:"The staff are describing the faults badly in their messages", why:"The faults would come back even if the staff described them perfectly."},
+        {t:"The team should work faster and close the other 5% too", why:"If the team only worked faster, the same faults would still return."},
         {
           t:"The team removes symptoms and doesn’t look for causes",
           ok:true,
-          why:"Quick repairs count as closed tickets, and the cause remains."
+          why:"The team closes a ticket after each quick repair, but the cause is still there."
         },
         {
           t:"Faults that return weekly are requests, so they shouldn’t be counted",
-          why:"A returning fault is still something that stops working."
+          why:"Something stops working each time the fault returns, so it isn’t a request."
         }
       ]
     },
@@ -3095,10 +3095,10 @@ ICA.addUnit({
       level:1,
       q:"What does “steps to reproduce” mean in a ticket?",
       options:[
-        {t:"The actions that will repair the problem for good", why:"Those are the fix. The steps show how to cause the fault."},
-        {t:"The actions that make the problem happen again", ok:true, why:"With them, the reader can see the fault without being there."},
-        {t:"The list of people who have worked on the ticket so far", why:"That is the ticket’s history."},
-        {t:"The way to print a second copy of the ticket", why:"“Reproduce” here means “make it happen again.”"}
+        {t:"The actions that will repair the problem for good", why:"Those actions are the fix. Steps to reproduce show how to cause the fault."},
+        {t:"The actions that make the problem happen again", ok:true, why:"With these steps, the reader can see the fault without being there."},
+        {t:"The list of people who have worked on the ticket so far", why:"You’d find those names in the ticket’s history."},
+        {t:"The way to print a second copy of the ticket", why:"In a ticket, “reproduce” means “make it happen again.”"}
       ]
     },
     {
@@ -3107,10 +3107,10 @@ ICA.addUnit({
       level:1,
       q:"Which of these should never be in a ticket?",
       options:[
-        {t:"The time when the problem started", why:"The start time is one of the most useful facts."},
-        {t:"The exact words of the error message on your screen", why:"Exact words help the reader search for the problem."},
-        {t:"The name of the room where the computer is", why:"Without a place, the reader has to ask."},
-        {t:"Your password", ok:true, why:"Nobody needs it to help you, and many people can read tickets."}
+        {t:"The time when the problem started", why:"The start time is one of the most useful facts in a ticket."},
+        {t:"The exact words of the error message on your screen", why:"The reader can use the exact words to search for the problem."},
+        {t:"The name of the room where the computer is", why:"If you don’t name the place, the reader has to ask you."},
+        {t:"Your password", ok:true, why:"Nobody needs your password to help you, and many people can read tickets."}
       ]
     },
     {
@@ -3119,16 +3119,16 @@ ICA.addUnit({
       level:2,
       q:"“The internet is broken in the library,” writes a librarian. Which question will narrow the problem most?",
       options:[
-        {t:"“How long have you worked at the library?”", why:"It’s friendly, but it tells you nothing about the fault."},
-        {t:"“Can you please describe the problem in more detail?”", why:"It’s too open. The librarian doesn’t know which details matter."},
+        {t:"“How long have you worked at the library?”", why:"The question is friendly, but the answer won’t tell you anything about the fault."},
+        {t:"“Can you please describe the problem in more detail?”", why:"This question is too open, because the librarian doesn’t know which details matter."},
         {
           t:"“Does it happen on every computer there, or on one?”",
           ok:true,
-          why:"The answer separates a problem with one computer from a shared one."
+          why:"You’ll find out whether only one computer has the problem or whether they all share it."
         },
         {
           t:"“Have you thought about using your phone’s connection instead?”",
-          why:"That may help for an hour. It doesn’t narrow the problem."
+          why:"A phone connection may help the librarian for an hour, but you still don’t know where the problem is."
         }
       ]
     },
@@ -3141,14 +3141,14 @@ ICA.addUnit({
         {
           t:"“What happens when you try to use it now?”",
           ok:true,
-          why:"The request is a solution. The problem behind it may have an easier one."
+          why:"The person is asking for a solution. If you know the problem behind it, you may find an easier one."
         },
         {
           t:"“Which version would you like, the old one or the new one?”",
-          why:"This accepts the solution before anyone knows the problem."
+          why:"You’d accept the person’s solution before you know what the problem is."
         },
-        {t:"“Can you be without your computer for a whole day this week?”", why:"It’s too early. Reinstalling may not be needed."},
-        {t:"“Who told you that you could ask for that?”", why:"It sounds like an accusation and gives no useful facts."}
+        {t:"“Can you be without your computer for a whole day this week?”", why:"You can’t ask this yet, because you may not need to reinstall anything."},
+        {t:"“Who told you that you could ask for that?”", why:"The question sounds like an accusation, and the answer wouldn’t give you any useful facts."}
       ]
     },
     {
@@ -3159,20 +3159,20 @@ ICA.addUnit({
       options:[
         {
           t:"Work only with ticket 1, and delete ticket 2 because it’s emotional",
-          why:"The person in ticket 2 also needs an answer, and may have seen something."
+          why:"The person who wrote ticket 2 also needs an answer, and they may have seen something important."
         },
         {
           t:"Join them, start from the facts in ticket 1, and ask why ticket 2 says “hacked”",
           ok:true,
-          why:"The facts give a starting point, and one question checks the worry."
+          why:"You can start with the facts from ticket 1, and one question is enough to check the worry about hacking."
         },
         {
           t:"Start with ticket 2, because hacking is the most serious word",
-          why:"The word is a guess. No fact in the ticket supports it yet."
+          why:"The writer is only guessing that it was hacking. So far, no fact in the ticket supports it."
         },
         {
           t:"Send both to the supplier now, so nobody in the building loses time",
-          why:"The supplier would have to ask the questions that you can ask now."
+          why:"The supplier would have to ask questions that you can ask right now."
         }
       ]
     },
@@ -3182,14 +3182,14 @@ ICA.addUnit({
       level:3,
       q:"In the 2008 study, developers valued steps to reproduce most, and about half of the people who write reports said steps are hard to give. Which change to a report form fits these results best?",
       options:[
-        {t:"Remove the box for steps, since people find it difficult", why:"That removes the most useful information."},
-        {t:"Reject every report that has no complete list of steps", why:"Many true problems would never be reported."},
+        {t:"Remove the box for steps, since people find it difficult", why:"The form would lose the information that developers find most useful."},
+        {t:"Reject every report that has no complete list of steps", why:"Many people find steps hard to give, so many real problems would never be reported."},
         {
           t:"Add short prompts: “I opened… I clicked… Then I saw…”",
           ok:true,
-          why:"The form asks for the useful thing and makes it easier to give."
+          why:"The form still asks for the steps, and the prompts make them easier to write."
         },
-        {t:"Ask for three screenshots in place of the steps", why:"Far fewer developers put screenshots in their top three."}
+        {t:"Ask for three screenshots in place of the steps", why:"Far fewer developers put screenshots in their top three, so you’d lose something more useful."}
       ]
     },
     {
@@ -3198,10 +3198,10 @@ ICA.addUnit({
       level:1,
       q:"What does “scope” mean when someone reports a problem?",
       options:[
-        {t:"How long the repair will probably take to finish", why:"That is an estimate of time."},
-        {t:"How angry the person sounds in the message", why:"Mood is worth a kind sentence, but it isn’t scope."},
-        {t:"How much a new device would cost", why:"That is a question for the budget."},
-        {t:"How many people, devices or places have it", ok:true, why:"It tells you where to look first."}
+        {t:"How long the repair will probably take to finish", why:"The time a repair will take is an estimate, not the scope."},
+        {t:"How angry the person sounds in the message", why:"If someone sounds angry, answer with a kind sentence. But their mood isn’t the scope."},
+        {t:"How much a new device would cost", why:"The price of a new device is a question for the budget."},
+        {t:"How many people, devices or places have it", ok:true, why:"When you know the scope, you know where to look first."}
       ]
     },
     {
@@ -3210,13 +3210,13 @@ ICA.addUnit({
       level:1,
       q:"Why is it useful to copy an error message before a restart?",
       options:[
-        {t:"The message will slow down the computer after the restart", why:"A message doesn’t affect speed."},
+        {t:"The message will slow down the computer after the restart", why:"A message on the screen doesn’t make the computer slower."},
         {
           t:"The computer won’t restart until the message has been saved somewhere",
-          why:"A computer can restart with a message on the screen."
+          why:"A computer can restart even if there’s a message on the screen."
         },
-        {t:"The restart may remove the message, and with it the clue", ok:true, why:"The exact words may be the best evidence you have."},
-        {t:"Copying the message usually repairs the problem", why:"Copying keeps the evidence. It repairs nothing."}
+        {t:"The restart may remove the message, and with it the clue", ok:true, why:"The exact words may be the best evidence you have, and a restart can delete them."},
+        {t:"Copying the message usually repairs the problem", why:"You keep the evidence when you copy the message, but you don’t repair anything."}
       ]
     },
     {
@@ -3225,10 +3225,10 @@ ICA.addUnit({
       level:2,
       q:"You work at a help desk. A teacher can’t open her email on her laptop. It works on her phone and on a coworker’s computer. Where should you look first?",
       options:[
-        {t:"At the email program or settings on her laptop", ok:true, why:"The problem stays with one device."},
-        {t:"At her email account", why:"The account works on two other devices."},
-        {t:"At the company that provides the email", why:"If the service had failed, no device would work."},
-        {t:"At the building’s internet line, which may be too slow", why:"A coworker’s computer in the building opens her mail."}
+        {t:"At the email program or settings on her laptop", ok:true, why:"The teacher only has this problem on one device, her laptop."},
+        {t:"At her email account", why:"Her account works on her phone and on a coworker’s computer."},
+        {t:"At the company that provides the email", why:"If the email service had failed, she couldn’t open her email on any device."},
+        {t:"At the building’s internet line, which may be too slow", why:"The email opens on a coworker’s computer in the same building, so the line works."}
       ]
     },
     {
@@ -3237,10 +3237,10 @@ ICA.addUnit({
       level:2,
       q:"Which question asks “Did you forget to charge it?” in a kinder way?",
       options:[
-        {t:"“Are you sure you know how to charge this model?”", why:"It doubts the person’s ability."},
-        {t:"“Could you leave it on the charger for ten minutes?”", ok:true, why:"It tests the idea, and nobody has to admit anything."},
-        {t:"“Did somebody else forget to charge it again?”", why:"It moves the blame to another person."},
-        {t:"“Why was it not charged before the class?”", why:"“Why was it not” still asks for an excuse."}
+        {t:"“Are you sure you know how to charge this model?”", why:"You’d sound as if you doubt that the person can do it."},
+        {t:"“Could you leave it on the charger for ten minutes?”", ok:true, why:"You find out whether the battery was empty, and nobody has to admit anything."},
+        {t:"“Did somebody else forget to charge it again?”", why:"This question only blames somebody else."},
+        {t:"“Why was it not charged before the class?”", why:"The person still has to give you an excuse."}
       ]
     },
     {
@@ -3249,17 +3249,17 @@ ICA.addUnit({
       level:3,
       q:"After a storm, the card machine in a shop fails. The owner says that the storm broke it. The machine in the bakery next door, on the same power line, works. What is the best next step?",
       options:[
-        {t:"Buy a new machine, because storms often damage electronics", why:"Maybe the machine is fine. Nobody has tested it yet."},
+        {t:"Buy a new machine, because storms often damage electronics", why:"Nobody has tested the machine yet, and maybe it’s fine."},
         {
           t:"Tell the owner that the storm can’t be the cause",
-          why:"It still could be. The bakery’s machine shows only that the line works there."
+          why:"The storm could still be the cause. The bakery’s machine only shows that the power line works there."
         },
         {
           t:"Test the shop’s machine in the bakery",
           ok:true,
-          why:"If it works there, the machine is fine and the shop’s own connection is the suspect."
+          why:"If the machine works in the bakery, it’s fine, and you should check the shop’s own connection."
         },
-        {t:"Wait for the next storm, to see if the same thing happens", why:"The shop can’t take cards while you wait."}
+        {t:"Wait for the next storm, to see if the same thing happens", why:"The shop can’t take cards while you wait for another storm."}
       ]
     },
     {
@@ -3271,14 +3271,14 @@ ICA.addUnit({
         {
           t:"Making the three changes one at a time, and testing after each",
           ok:true,
-          why:"Then the worker would know what to do on the other 20."
+          why:"The worker would know which change helped and could use it on the other 20 computers."
         },
-        {t:"Doing the three changes faster on the first computer", why:"Speed isn’t the difficulty. Nobody knows which change worked."},
+        {t:"Doing the three changes faster on the first computer", why:"Working faster wouldn’t help, because nobody would know which of the three changes worked."},
         {
           t:"Asking the first person to describe their feelings in more detail",
-          why:"Kindness matters, but it wouldn’t show which change worked."
+          why:"It’s good to be kind, but you still wouldn’t know which change worked."
         },
-        {t:"Making more changes on the first day, to be completely safe", why:"More changes at once would hide the cause even better."}
+        {t:"Making more changes on the first day, to be completely safe", why:"With even more changes, it would be harder to find out what the cause was."}
       ]
     },
     {
@@ -3289,11 +3289,11 @@ ICA.addUnit({
       options:[
         {
           t:"The words are too technical for anyone outside IT to know",
-          why:"Everyone knows “locked.” They may take it in the wrong way."
+          why:"Everyone knows the word “locked,” but they may take it in the wrong way."
         },
-        {t:"It’s false, because an account can’t be locked", why:"Many systems do lock accounts after wrong tries."},
-        {t:"It gives away a secret about how the system is protected", why:"It’s a normal message, and it isn’t a secret."},
-        {t:"People may think that they’re in trouble", ok:true, why:"They know the word, so they don’t ask what it means here."}
+        {t:"It’s false, because an account can’t be locked", why:"Many systems really do lock an account after wrong tries."},
+        {t:"It gives away a secret about how the system is protected", why:"Many people see this message, and it doesn’t give away any secrets."},
+        {t:"People may think that they’re in trouble", ok:true, why:"Everyone knows the word “locked,” so people don’t ask what it means here."}
       ]
     },
     {
@@ -3302,10 +3302,10 @@ ICA.addUnit({
       level:1,
       q:"A coworker is worried about a problem. What should an explanation begin with?",
       options:[
-        {t:"The technical name of the fault", why:"The name can come later, if it’s needed at all."},
-        {t:"A list of the causes that you have already ruled out", why:"It may interest another support worker."},
-        {t:"What the problem means for that person", ok:true, why:"A worried person listens better after this."},
-        {t:"The rule that should have prevented the problem", why:"It sounds like blame, and it doesn’t help now."}
+        {t:"The technical name of the fault", why:"You can mention the name later, if your coworker needs it at all."},
+        {t:"A list of the causes that you have already ruled out", why:"Another support worker might want to hear this, but your coworker is worried about something else."},
+        {t:"What the problem means for that person", ok:true, why:"When people know what a problem means for them, they can listen better to the rest."},
+        {t:"The rule that should have prevented the problem", why:"Your coworker may feel blamed, and the rule doesn’t help them now."}
       ]
     },
     {
@@ -3317,11 +3317,11 @@ ICA.addUnit({
         {
           t:"“So, what will you do first when you open it tomorrow?”",
           ok:true,
-          why:"The answer shows what the person has really understood."
+          why:"The person has to explain it in their own words, so you hear what they’ve really understood."
         },
-        {t:"“Is that clear?”", why:"Almost everyone says yes."},
-        {t:"“You’ve got all of that now, haven’t you?”", why:"It asks the person to agree with you."},
-        {t:"“Shall I explain it for a third time?”", why:"It counts the explanations, and that can feel like blame."}
+        {t:"“Is that clear?”", why:"Almost everyone says yes to this question, even if they haven’t understood."},
+        {t:"“You’ve got all of that now, haven’t you?”", why:"The question pushes the person to agree with you."},
+        {t:"“Shall I explain it for a third time?”", why:"You’re counting your explanations, and the person may feel blamed for that."}
       ]
     },
     {
@@ -3330,13 +3330,13 @@ ICA.addUnit({
       level:2,
       q:"The network has failed, and you can’t say when it will be back. What is the best message to staff?",
       options:[
-        {t:"“It will be back in a few minutes” (to keep people calm)", why:"If it isn’t back, nobody will believe the next message."},
-        {t:"“We don’t know yet. The next update is at 11:00”", ok:true, why:"It’s honest, and people know when to look again."},
+        {t:"“It will be back in a few minutes” (to keep people calm)", why:"If the network isn’t back in a few minutes, nobody will believe your next message."},
+        {t:"“We don’t know yet. The next update is at 11:00”", ok:true, why:"You admit what you don’t know, and people know when to look again."},
         {
           t:"“Please don’t ask, because the whole team is very busy with it at the moment”",
-          why:"It’s true, but it gives people nothing to plan with."
+          why:"The team may really be busy, but people can’t plan anything with this message."
         },
-        {t:"No message until the network works again", why:"People will fill the silence with guesses and calls."}
+        {t:"No message until the network works again", why:"If people hear nothing, they’ll start to guess and call you."}
       ]
     },
     {
@@ -3347,15 +3347,15 @@ ICA.addUnit({
       options:[
         {
           t:"The listener hasn’t understood the picture and needs an easier one",
-          why:"The question uses the picture correctly and goes further."
+          why:"The listener understands the picture so well that they can ask about the next detail."
         },
-        {t:"The picture is wrong and should never be used", why:"The picture is true for the main point: the content is protected."},
+        {t:"The picture is wrong and should never be used", why:"The picture is right about the main point, because the content is protected."},
         {
           t:"The picture works, and it has led to a useful new detail",
           ok:true,
-          why:"Often the address stays visible. A good picture invites questions like this."
+          why:"The address often stays visible. A good picture leads to questions like this."
         },
-        {t:"The listener is testing the speaker and doesn’t want an answer", why:"It’s a good question about a real limit."}
+        {t:"The listener is testing the speaker and doesn’t want an answer", why:"The listener has asked a good question about a real limit of encryption."}
       ]
     },
     {
@@ -3367,14 +3367,14 @@ ICA.addUnit({
         {
           t:"Answer the volunteer, and ask for the form to be moved or renamed",
           ok:true,
-          why:"Four people can’t find it, so the form’s place is the problem."
+          why:"If four people can’t find the form, it’s in the wrong place or has the wrong name."
         },
-        {t:"Tell the volunteer to read the last three answers first", why:"The volunteer can’t see other people’s tickets."},
+        {t:"Tell the volunteer to read the last three answers first", why:"The volunteer can’t see other people’s tickets, so they can’t read those answers."},
         {
           t:"Send everyone a message asking them to look more carefully",
-          why:"It blames the people. The place of the form stays the same."
+          why:"You’d blame the people, and the form would still be hard to find."
         },
-        {t:"Answer kindly, and wait to see if a fifth person writes", why:"Kind, but the pattern is already clear."}
+        {t:"Answer kindly, and wait to see if a fifth person writes", why:"It’s good to be kind, but after four messages you don’t need a fifth to see the pattern."}
       ]
     },
     {
@@ -3383,10 +3383,10 @@ ICA.addUnit({
       level:1,
       q:"What are the four parts of a fix note?",
       options:[
-        {t:"Name, department, phone number, signature", why:"These identify a person. They don’t explain a solution."},
-        {t:"Price, supplier, model, guarantee", why:"This is a purchase record."},
-        {t:"Problem, blame, apology, promise", why:"A note looks for a cause, and not for a guilty person."},
-        {t:"Symptom, cause, fix, check", ok:true, why:"Someone else can recognize the problem, repeat the steps and test the result."}
+        {t:"Name, department, phone number, signature", why:"These details tell you who someone is, but they don’t explain a solution."},
+        {t:"Price, supplier, model, guarantee", why:"You’d write these details down when you buy something."},
+        {t:"Problem, blame, apology, promise", why:"A fix note explains what caused the problem. It doesn’t look for a guilty person."},
+        {t:"Symptom, cause, fix, check", ok:true, why:"With these four parts, someone else can recognize the problem, repeat the steps and test the result."}
       ]
     },
     {
@@ -3395,10 +3395,10 @@ ICA.addUnit({
       level:1,
       q:"What is a workaround?",
       options:[
-        {t:"A repair that removes the cause for good", why:"That is a fix."},
-        {t:"A walk around the building to look for damaged equipment", why:"It may find a cause. It isn’t what the word means."},
-        {t:"A way to keep working while the fault is still there", ok:true, why:"It’s useful, and the fault still needs a fix."},
-        {t:"A document that lists every step of a repair", why:"That is part of a fix note."}
+        {t:"A repair that removes the cause for good", why:"When you remove the cause for good, it’s called a fix."},
+        {t:"A walk around the building to look for damaged equipment", why:"You might find a cause on a walk like this, but the word means something else."},
+        {t:"A way to keep working while the fault is still there", ok:true, why:"A workaround helps people for now, but the fault still needs a fix."},
+        {t:"A document that lists every step of a repair", why:"The steps of a repair are part of a fix note."}
       ]
     },
     {
@@ -3410,13 +3410,13 @@ ICA.addUnit({
         {
           t:"“Printer prints blank pages after changing the ink”",
           ok:true,
-          why:"It has the words that a person with this problem would type."
+          why:"A coworker with this problem would type these words into the search."
         },
-        {t:"“Fix for Tuesday’s problem in the office”", why:"Nobody will remember which Tuesday."},
-        {t:"“Error message, solved (finally!)”", why:"There are thousands of error messages."},
+        {t:"“Fix for Tuesday’s problem in the office”", why:"Next year, nobody will remember which Tuesday it was."},
+        {t:"“Error message, solved (finally!)”", why:"There are thousands of error messages, and the title doesn’t say which one it was."},
         {
           t:"“Nozzle initialization failure on inkjet output device”",
-          why:"It may be correct, but most people would never search for it."
+          why:"The title may be correct, but most people would never search for these words."
         }
       ]
     },
@@ -3428,20 +3428,20 @@ ICA.addUnit({
       options:[
         {
           t:"Try to solve it alone for 30 minutes, which is your usual limit",
-          why:"The limit is for normal problems. This one gets worse with time."
+          why:"Your limit is for normal problems. This one gets worse the longer you wait."
         },
         {
           t:"Call your manager at once, even though you aren’t sure",
           ok:true,
-          why:"A possible theft of access is a reason to pass it on immediately."
+          why:"Someone may be stealing her access, so your manager needs to know immediately."
         },
         {
           t:"Ask the volunteer to write a full ticket and wait for an answer",
-          why:"A record is useful, but the first step is to stop the harm."
+          why:"You’ll need a record, but first you have to stop the harm."
         },
         {
           t:"Look for proof that the caller was a criminal before telling anyone",
-          why:"Proof can come later. Early action protects people."
+          why:"You can look for proof later. If you act early, you protect people."
         }
       ]
     },
@@ -3451,14 +3451,14 @@ ICA.addUnit({
       level:3,
       q:"A team has a rule: after three uses, a fix note is discussed at the weekly meeting. What is the most likely reason?",
       options:[
-        {t:"Notes wear out, and must be written again after three uses", why:"Notes can become out of date, but not by being used."},
-        {t:"Staff should learn all the notes by heart", why:"That is what notes make unnecessary."},
+        {t:"Notes wear out, and must be written again after three uses", why:"A note can get out of date, but it doesn’t wear out because people use it."},
+        {t:"Staff should learn all the notes by heart", why:"Staff can look things up in the notes, so they don’t have to learn them by heart."},
         {
           t:"A problem that returns may need a permanent repair",
           ok:true,
-          why:"Repeated use shows that only the symptom is being treated."
+          why:"If a note is used again and again, the team may only be treating the symptom."
         },
-        {t:"The team wants to count who solved the most problems", why:"The rule counts problems, and not people."}
+        {t:"The team wants to count who solved the most problems", why:"The rule counts how often a problem returns. It doesn’t count what people do."}
       ]
     },
     {
@@ -3467,10 +3467,10 @@ ICA.addUnit({
       level:3,
       q:"You pass on a problem to your manager at 3:00. Then you realize that you changed a setting at 2:15 and didn’t write it down. What should you do?",
       options:[
-        {t:"Tell your manager now what you changed, and when", ok:true, why:"It’s a fact that your manager needs, and saying it early saves time."},
-        {t:"Wait, and mention it if your manager asks", why:"Nobody knows that there is something to ask. The search may take hours."},
-        {t:"Change the setting back without a word", why:"Now there are two changes that nobody knows about."},
-        {t:"Write in the ticket that the setting was already like that", why:"That is false, and it sends your manager in the wrong direction."}
+        {t:"Tell your manager now what you changed, and when", ok:true, why:"Your manager needs this fact, and you save time if you say it early."},
+        {t:"Wait, and mention it if your manager asks", why:"Your manager doesn’t know that there’s something to ask. The search may take hours."},
+        {t:"Change the setting back without a word", why:"Now you’ve made two changes, and nobody else knows about either of them."},
+        {t:"Write in the ticket that the setting was already like that", why:"You’d be lying, and your manager would search in the wrong direction."}
       ]
     },
     {
@@ -3479,13 +3479,13 @@ ICA.addUnit({
       level:1,
       q:"What does “need to know” mean?",
       options:[
-        {t:"You learn as much as possible about your coworkers", why:"It limits what you look at. It doesn’t ask you to collect more."},
+        {t:"You learn as much as possible about your coworkers", why:"“Need to know” limits what you look at. You shouldn’t collect more than that."},
         {
           t:"You may open anything that your account can reach",
-          why:"The account shows what you can do. It doesn’t show what you may do."
+          why:"Your account shows what you’re able to open. It doesn’t tell you what you’re allowed to open."
         },
-        {t:"You must know the password of every person you help", why:"Support workers shouldn’t know other people’s passwords at all."},
-        {t:"You open only the information that your task needs", ok:true, why:"The reason comes first, and then the access."}
+        {t:"You must know the password of every person you help", why:"Support workers shouldn’t know anyone else’s password at all."},
+        {t:"You open only the information that your task needs", ok:true, why:"You need a reason first. Only then do you open the information."}
       ]
     },
     {
@@ -3494,10 +3494,10 @@ ICA.addUnit({
       level:1,
       q:"What does an access log show?",
       options:[
-        {t:"Which files are too large for the system", why:"That is a report on storage."},
+        {t:"Which files are too large for the system", why:"You’d find file sizes in a report on storage."},
         {t:"The passwords that people have used since the system was installed", why:"A log should never contain passwords."},
-        {t:"Who opened something, and when", ok:true, why:"It lets people check later whether there was a reason."},
-        {t:"How fast each person works during the day", why:"It records access. It isn’t meant to measure people’s speed."}
+        {t:"Who opened something, and when", ok:true, why:"With the log, someone can check later whether there was a reason."},
+        {t:"How fast each person works during the day", why:"The log records who opened what. It isn’t meant to measure how fast people work."}
       ]
     },
     {
@@ -3509,13 +3509,13 @@ ICA.addUnit({
         {
           t:"Look away, close it if you can, and never mention it to others",
           ok:true,
-          why:"You saw it by accident. What you do next is your choice."
+          why:"You saw the message by accident, but you can choose what you do next."
         },
-        {t:"Tell the coworker’s manager, who may want to help", why:"It’s private, and it isn’t your news to share."},
-        {t:"Read the rest, to be sure that it isn’t about work", why:"There’s no task that needs it."},
+        {t:"Tell the coworker’s manager, who may want to help", why:"The divorce is private, and it’s not for you to tell anyone."},
+        {t:"Read the rest, to be sure that it isn’t about work", why:"You don’t need to read the chat to repair the laptop."},
         {
           t:"Tell the owner everything that you read and give some advice",
-          why:"The owner didn’t ask, and it makes a small accident bigger."
+          why:"The owner didn’t ask for advice, and you’d make a small accident bigger."
         }
       ]
     },
@@ -3525,16 +3525,16 @@ ICA.addUnit({
       level:2,
       q:"A caller gives the correct name, birthday and job title of a staff member and asks for a password reset. What should happen next?",
       options:[
-        {t:"Reset it, because three correct answers are enough", why:"Many people can find out all three."},
+        {t:"Reset it, because three correct answers are enough", why:"Many people can find out a name, a birthday and a job title."},
         {
           t:"Call the number in the staff list, and continue there",
           ok:true,
-          why:"The check uses something that the caller didn’t provide."
+          why:"The caller didn’t give you the number in the staff list, so you can use it to check."
         },
-        {t:"Ask for the old password, to be certain", why:"You should never ask for a password."},
+        {t:"Ask for the old password, to be certain", why:"You should never ask anyone for a password, not even an old one."},
         {
           t:"Refuse, and block the staff member’s account for a week",
-          why:"If the caller is honest, this stops a person’s work for no reason."
+          why:"If the caller really is the staff member, they can’t work for a week, and there’s no reason for that."
         }
       ]
     },
@@ -3546,15 +3546,15 @@ ICA.addUnit({
       options:[
         {
           t:"“You shouldn’t trust them, because most people look at private data.”",
-          why:"There’s no evidence for “most,” and it insults the team."
+          why:"Nobody has shown that “most people” do this, and you’d insult the team."
         },
-        {t:"“With a log, you can give everyone access to every system.”", why:"A log shows what happened. It doesn’t replace limits."},
+        {t:"“With a log, you can give everyone access to every system.”", why:"A log shows who opened something. You still need limits on what each person can open."},
         {
           t:"“A log would also show that your team is honest, if a customer ever asks.”",
           ok:true,
-          why:"A log protects honest people. Without one, nobody can prove anything."
+          why:"A log protects honest people too. Without one, the team can’t prove that they did nothing wrong."
         },
-        {t:"“Logs stop all wrong access, so you’ll never have a problem.”", why:"A log records access. It doesn’t block it."}
+        {t:"“Logs stop all wrong access, so you’ll never have a problem.”", why:"A log records who opened something, but it doesn’t stop them."}
       ]
     },
     {
@@ -3566,16 +3566,16 @@ ICA.addUnit({
         {
           t:"Ask the supplier for a copy first, and use an approved, limited way if that fails",
           ok:true,
-          why:"The smallest solution comes first, and the next step has a record."
+          why:"You try the smallest solution first. If you need the next step, it’s approved and on record."
         },
         {
           t:"Give full access now, because the director is responsible for the organization",
-          why:"It opens hundreds of private messages for one invoice."
+          why:"The director could then read hundreds of private messages, all because of one invoice."
         },
-        {t:"Refuse, and don’t offer any other way to get the invoice", why:"The need is real, so look for a smaller way."},
+        {t:"Refuse, and don’t offer any other way to get the invoice", why:"The director really does need the invoice, so help to find a smaller way."},
         {
           t:"Search the mailbox yourself and send only the invoice, without telling anyone",
-          why:"The secret search is the problem. The worker and the records should show it."
+          why:"The problem here is that you’d search in secret. The worker should know about it, and there should be a record."
         }
       ]
     },
@@ -3585,13 +3585,13 @@ ICA.addUnit({
       level:1,
       q:"In a job forecast, what are “openings”?",
       options:[
-        {t:"Jobs that didn’t exist before", why:"These are only a part. Many openings come from people who leave."},
-        {t:"The hours when an office is open to visitors", why:"Here, an opening is a job that needs a person."},
-        {t:"Jobs that anyone can get without an interview", why:"An opening says nothing about how people are chosen."},
+        {t:"Jobs that didn’t exist before", why:"New jobs are only some of the openings. Many others come from people who leave."},
+        {t:"The hours when an office is open to visitors", why:"The word can mean this elsewhere, but in a job forecast an opening is a job that needs a person."},
+        {t:"Jobs that anyone can get without an interview", why:"The word “opening” doesn’t tell you how people are chosen for the job."},
         {
           t:"Places to be filled, including those of people who leave",
           ok:true,
-          why:"That is why a shrinking job can still have many openings."
+          why:"People who leave have to be replaced, so there can be many openings even when the number of jobs falls."
         }
       ]
     },
@@ -3601,17 +3601,17 @@ ICA.addUnit({
       level:1,
       q:"What did the US forecast of August 2026 say about computer support jobs until 2035?",
       options:[
-        {t:"The total will double, because every company needs more support", why:"The forecast was a small fall."},
+        {t:"The total will double, because every company needs more support", why:"The forecast didn’t show any growth. It showed a small fall."},
         {
           t:"All of them will be replaced by chatbots",
-          why:"Chatbots are one reason for the fall, and most of the jobs remain in the forecast."
+          why:"Chatbots are one reason why the number falls, but most of the jobs are still there in the forecast."
         },
         {
           t:"The total will fall by about 3%, with openings every year",
           ok:true,
-          why:"The openings come from people who retire or change jobs."
+          why:"There are still openings because people retire or change jobs."
         },
-        {t:"Nothing, because the bureau doesn’t publish figures on this work", why:"It publishes detailed figures on it."}
+        {t:"Nothing, because the bureau doesn’t publish figures on this work", why:"The bureau does publish detailed figures on this work."}
       ]
     },
     {
@@ -3620,10 +3620,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine a news story that says, “Europe has 10 million IT workers, so there are 10 million help desk jobs.” What is wrong?",
       options:[
-        {t:"The figure counts all kinds of ICT specialists", ok:true, why:"Support is only one of the groups in the figure."},
-        {t:"The figure is too small, because Europe has more IT workers", why:"The size isn’t the mistake. The group is."},
-        {t:"The figure is from the wrong office, since only the US counts IT jobs", why:"Many countries publish such figures."},
-        {t:"The story should have used the number of openings in the US", why:"US openings say nothing about jobs in Europe."}
+        {t:"The figure counts all kinds of ICT specialists", ok:true, why:"Help desk workers are only one of the groups in this figure."},
+        {t:"The figure is too small, because Europe has more IT workers", why:"The number itself isn’t the problem. The story is wrong about who is counted in it."},
+        {t:"The figure is from the wrong office, since only the US counts IT jobs", why:"Many countries publish figures about IT jobs, not only the US."},
+        {t:"The story should have used the number of openings in the US", why:"The number of openings in the US tells you nothing about jobs in Europe."}
       ]
     },
     {
@@ -3632,15 +3632,15 @@ ICA.addUnit({
       level:2,
       q:"You want to know if a certificate is useful in your city. What is the best evidence?",
       options:[
-        {t:"The website of the company that sells the exam", why:"The company earns money when people take it."},
-        {t:"How many of 20 local job ads ask for it", ok:true, why:"This shows what employers near you want now."},
+        {t:"The website of the company that sells the exam", why:"The company earns money when people take the exam, so it isn’t neutral."},
+        {t:"How many of 20 local job ads ask for it", ok:true, why:"The ads show you what employers near you want now."},
         {
           t:"A video by someone in another country who loved the course",
-          why:"The person may be honest, but the job market is different."
+          why:"The person may be honest, but the job market in another country is different."
         },
         {
           t:"The number of people in the world who hold it",
-          why:"It shows that the certificate is popular, and not that local employers want it."
+          why:"You’d learn that the certificate is popular, but not whether local employers want it."
         }
       ]
     },
@@ -3650,13 +3650,13 @@ ICA.addUnit({
       level:3,
       q:"A school says, “90% of our graduates work in IT.” It had 100 students, and 20 graduated. What should you conclude?",
       options:[
-        {t:"About 90 of the 100 students found work in IT", why:"The 90% is about the graduates only."},
+        {t:"About 90 of the 100 students found work in IT", why:"The 90% is only about the students who graduated."},
         {
           t:"The school is lying, because the two numbers can’t both be true",
-          why:"Both can be true. The sentence leaves out the students who didn’t finish."
+          why:"Both numbers can be true. The school just doesn’t mention the students who didn’t finish."
         },
-        {t:"About 18 of the 100 students who started work in IT", ok:true, why:"90% of 20 is 18. The other 80 aren’t in the sentence."},
-        {t:"Nine in ten people who join next year will find work in IT", why:"Most people who joined didn’t even finish."}
+        {t:"About 18 of the 100 students who started work in IT", ok:true, why:"90% of the 20 graduates is 18 people. The school’s sentence leaves out the other 80 students."},
+        {t:"Nine in ten people who join next year will find work in IT", why:"The 90% is only about graduates, and most people who joined didn’t even finish."}
       ]
     },
     {
@@ -3668,16 +3668,16 @@ ICA.addUnit({
         {
           t:"B first, because it may be a safety problem, whatever the tone",
           ok:true,
-          why:"A calm voice can bring the most serious ticket of the day."
+          why:"The writer sounds calm, but this could be the most serious ticket of the day."
         },
-        {t:"A first, because the writer is upset and has asked for urgent help", why:"The feeling is real, but nobody is in danger."},
+        {t:"A first, because the writer is upset and has asked for urgent help", why:"The writer really is upset, but a squeaking chair doesn’t put anyone in danger."},
         {
           t:"A first, because a chair is quick to repair and B may take all day",
-          why:"A quick job can still wait when safety is involved."
+          why:"The chair may be quick to repair, but it can still wait when people’s safety is involved."
         },
         {
           t:"Either order is fine, because both tickets arrived at the same time",
-          why:"The same arrival time doesn’t mean the same importance."
+          why:"The tickets arrived at the same time, but they aren’t equally important."
         }
       ]
     }

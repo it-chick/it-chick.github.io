@@ -73,39 +73,39 @@ ICA.addUnit({
       {t:"they", b:1, why:"The *th-* pronouns *they, them, their* came into English from Norse."},
       {t:"water", b:0, why:"*Wæter* was Old English. Basic words such as *water* kept their Old English form."},
       {t:"school", b:3, why:"*Scol* came into Old English from Latin *schola*, with the church and learning."},
-      {t:"army", b:2, why:"French, like many words about war and government."},
+      {t:"army", b:2, why:"*Army* came from French, like many words about war and government."},
       {t:"candle", b:3, why:"Old English *candel* was borrowed from Latin *candela*."}
     ]},
     M("e6u2-l1-x2","Which statement about the Norman Conquest of 1066 is the most accurate?",2,[
-      ["English stopped being spoken, and French replaced it in every part of England.","Most people kept speaking English. French was the language of the new ruling group, not of the whole population."],
-      ["English changed only in spelling, because French and English were similar.","French and English are different languages. English took thousands of French words and also changed its grammar over the following centuries."],
-      ["French became the language of power, while most people kept speaking English.","Right. For about two hundred years French was the language of the court and law. Most people kept speaking English, which then borrowed thousands of French words. Both parts matter: the status of English fell for a time, and its vocabulary grew."],
-      ["The conquerors made it illegal to write English.","There was no such ban. English was written less often, but writing in English continued."]
+      ["English stopped being spoken, and French replaced it in every part of England.","Most people in England kept speaking English. Only the new ruling group used French as its language."],
+      ["English changed only in spelling, because French and English were similar.","French and English are different languages. English took in thousands of French words, and its grammar also changed over the following centuries."],
+      ["French became the language of power, while most people kept speaking English.","For about two hundred years, French was the language of the court and the law. Most people kept speaking English, which then borrowed thousands of French words. So English lost status for a time, but its vocabulary grew."],
+      ["The conquerors made it illegal to write English.","The conquerors never banned written English. People wrote it less often, but they didn’t stop."]
     ]),
     {id:"e6u2-l1-x3", type:"order", q:"Put these events in the correct order, from earliest to latest.", items:[
-      {t:"Angles, Saxons and Jutes settle in Britain (from the 5th century)", why:"This is the start of Old English."},
+      {t:"Angles, Saxons and Jutes settle in Britain (from the 5th century)", why:"Old English began with these settlers."},
       {t:"Norse-speaking settlers establish the Danelaw (800s)", why:"Norse contact comes before the Norman Conquest."},
-      {t:"Battle of Hastings (1066)", why:"The start of the French layer in English."},
-      {t:"Chaucer writes The Canterbury Tales (late 1300s)", why:"English is used for major literature again."},
-      {t:"Caxton sets up a printing press at Westminster (1476)", why:"Printing helps to spread a London-based written standard."},
-      {t:"Jamestown is founded (1607)", why:"The first lasting English settlement in North America, and the start of Lesson 2."}
+      {t:"Battle of Hastings (1066)", why:"After this battle, French words began to form a new layer in English."},
+      {t:"Chaucer writes The Canterbury Tales (late 1300s)", why:"By this time, English was being used for major literature again."},
+      {t:"Caxton sets up a printing press at Westminster (1476)", why:"Printing helped to spread a written standard based in London."},
+      {t:"Jamestown is founded (1607)", why:"Jamestown was the first lasting English settlement in North America. Lesson 2 starts here."}
     ]},
     {id:"e6u2-l1-x4", type:"match", q:"Match each period or contact with its main effect on English.", pairs:[
-      ["Old English","Case endings on nouns and freer word order","The grammar looked more like modern German than modern English."],
-      ["Norse contact","Pronouns such as *they, them, their*","A rare case of a basic grammar word being borrowed."],
-      ["French after 1066","Law and government words such as *court* and *jury*","French was the language of the new ruling group."],
-      ["Middle English","Endings fade and word order becomes fixed","Subject, verb, object became the normal order."],
+      ["Old English","Case endings on nouns and freer word order","The grammar of Old English looked more like modern German than modern English."],
+      ["Norse contact","Pronouns such as *they, them, their*","Languages rarely borrow basic grammar words, but English borrowed these."],
+      ["French after 1066","Law and government words such as *court* and *jury*","French was the language of the new ruling group, so it gave English many words about law and government."],
+      ["Middle English","Endings fade and word order becomes fixed","The normal order became subject, verb, object."],
       ["Early Modern English","Thousands of Latin and Greek borrowings","Writers needed words for science, law and learning."]
     ]},
     {id:"e6u2-l1-x5", type:"spot", q:"A student wrote these notes for a class on the history of English. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Old English was the same as modern English with older spelling.", flag:true, why:"Old English had different grammar and many words that modern readers cannot recognize. It needs to be learned like a foreign language."}, " ", {t:"Norse settlers gave English words such as *sky* and *egg*.", flag:false, why:"Correct. These are Norse loanwords."}, " ", {t:"After 1066 everyone in England began speaking French.", flag:true, why:"French was the language of a small ruling group. Most people kept speaking English."}, " ", {t:"English borrowed many French words about law and government.", flag:false, why:"Correct. *Court, judge* and *jury* are examples."}, " ", {t:"Printing began after the Great Vowel Shift had finished, so spelling matched the sounds.", flag:true, why:"The shift ran from about 1400 to 1700, and printing began in 1476. Spelling was fixed while sounds were still moving, so the two do not match."}, "”"
+      "“", {t:"Old English was the same as modern English with older spelling.", flag:true, why:"Old English had different grammar and many words that modern readers cannot recognize. It needs to be learned like a foreign language."}, " ", {t:"Norse settlers gave English words such as *sky* and *egg*.", flag:false, why:"This statement is fine. *Sky* and *egg* are Norse loanwords."}, " ", {t:"After 1066 everyone in England began speaking French.", flag:true, why:"French was the language of a small ruling group. Most people kept speaking English."}, " ", {t:"English borrowed many French words about law and government.", flag:false, why:"The note is right about this. *Court, judge* and *jury* are examples."}, " ", {t:"Printing began after the Great Vowel Shift had finished, so spelling matched the sounds.", flag:true, why:"The shift ran from about 1400 to 1700, and printing began in 1476. Spelling was fixed while sounds were still moving, so the two do not match."}, "”"
     ]},
-    {id:"e6u2-l1-x6", type:"number", q:"How many years passed between the Battle of Hastings (1066) and Caxton’s printing press at Westminster (1476)?", answer:410, tol:0, unit:"years", why:"1476 − 1066 = 410 years.", wrongs:[{v:310, tol:0, why:"This subtracts 1066 from 1376, not 1476. Check the hundreds digit."},{v:510, tol:0, why:"This adds an extra hundred. Work it out as 1476 − 1000 = 476, then 476 − 66 = 410."}], hint2:"Subtract the earlier year from the later one."},
+    {id:"e6u2-l1-x6", type:"number", q:"How many years passed between the Battle of Hastings (1066) and Caxton’s printing press at Westminster (1476)?", answer:410, tol:0, unit:"years", why:"1476 − 1066 = 410 years.", wrongs:[{v:310, tol:0, why:"You subtracted 1066 from 1376, not 1476. Check the hundreds digit."},{v:510, tol:0, why:"You added an extra hundred. Work it out as 1476 − 1000 = 476, then 476 − 66 = 410."}], hint2:"Subtract the earlier year from the later one."},
     M("e6u2-l1-x7","A friend says: “The English in the Appalachian Mountains is really Shakespeare’s English, because the settlers left in the 1600s and the language never changed.” What is the best reply?",1,[
-      ["“You are right. Isolated groups keep an old language unchanged.”","No language stays unchanged, even in an isolated community. Speakers always change pronunciation, words and grammar."],
-      ["“Some features are old, but both varieties kept changing after 1607.”","Right. English in Britain and in the colonies both kept changing. For example, the early settlers mostly pronounced the *r* in *car*, as many American speakers still do, while many British accents later stopped. But no variety is frozen."],
-      ["“The settlers changed their English completely in a single generation.”","This is also too strong. The change was gradual, and many features continued."],
-      ["“Shakespeare’s English was the same as today’s English.”","Shakespeare used *thou* and verb endings such as *-eth*, and had a different system of vowels."]
+      ["“You are right. Isolated groups keep an old language unchanged.”","Every language changes, even in an isolated community. Speakers always change their pronunciation, words and grammar."],
+      ["“Some features are old, but both varieties kept changing after 1607.”","English kept changing in Britain and in the colonies. For example, the early settlers mostly pronounced the *r* in *car*, and many American speakers still do, while many British accents later stopped. So some features are old, but no variety is frozen."],
+      ["“The settlers changed their English completely in a single generation.”","This reply is too strong as well. The change was gradual, and many features continued."],
+      ["“Shakespeare’s English was the same as today’s English.”","Shakespeare’s English was different from today’s. He used *thou* and verb endings such as *-eth*, and he had a different system of vowels."]
     ]),
     {id:"e6u2-l1-x8", type:"explain", q:"English has many everyday words from Old English (*house, water, eat*) and many formal or legal words from French (*court, judge, residence*). Explain why, in your own words.", size:"3–4 sentences", prompt:"After 1066, …", hint:"Think about who spoke which language, and what each group talked about.", model:"After 1066 a small group of French-speaking rulers controlled the court, the law and government for about two hundred years. Most people kept speaking English at home, in the fields and in the market, so everyday words stayed English. English speakers then borrowed French words for law, government and war, because those were the areas where French was used. Over time the two vocabularies mixed, and English kept both layers.", points:["Says French was the language of the ruling group, court and law","Says most people kept speaking English for everyday life","Links the kind of word to the area where each language was used","Mentions that English borrowed and kept both layers"]}
    ],
@@ -178,45 +178,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e6u2-l2-x1", type:"match", q:"Match each event to its date.", pairs:[
-      ["Jamestown, Virginia, is founded","1607","The first lasting English settlement in North America."],
+      ["Jamestown, Virginia, is founded","1607","Jamestown was the first lasting English settlement in North America."],
       ["The Dutch East India Company sets up a station at the Cape","1652","The settlers’ Dutch later became Afrikaans."],
       ["The First Fleet founds a colony at Sydney Cove","1788","About 1,400 people arrived, more than half of them convicts."],
       ["The Treaty of Waitangi is signed","1840","It was signed by the British Crown and many Māori chiefs, and the two texts differ."],
-      ["The Union of South Africa is formed","1910","A self-governing dominion of the British Empire."]
+      ["The Union of South Africa is formed","1910","The Union was a self-governing dominion of the British Empire."]
     ]},
     {id:"e6u2-l2-x2", type:"sort", q:"Each word came into English from a language of the place named. Sort the words by the region where English first took them.", buckets:["North America","Australia","New Zealand","South Africa"], items:[
-      {t:"raccoon", b:0, why:"From an Algonquian language."},
-      {t:"kangaroo", b:1, why:"From an Aboriginal language; Cook’s party recorded it in 1770."},
-      {t:"kiwi", b:2, why:"From Māori."},
-      {t:"veld", b:3, why:"From Afrikaans and Dutch, for open country."},
-      {t:"moose", b:0, why:"From an Algonquian language."},
-      {t:"boomerang", b:1, why:"From an Aboriginal language of the Sydney area."},
-      {t:"haka", b:2, why:"A Māori word for a traditional dance."},
-      {t:"trek", b:3, why:"From Afrikaans, meaning a long journey."}
+      {t:"raccoon", b:0, why:"English took *raccoon* from an Algonquian language."},
+      {t:"kangaroo", b:1, why:"*Kangaroo* comes from an Aboriginal language. Cook’s party recorded it in 1770."},
+      {t:"kiwi", b:2, why:"*Kiwi* comes from Māori."},
+      {t:"veld", b:3, why:"*Veld* comes from Afrikaans and Dutch, and it means open country."},
+      {t:"moose", b:0, why:"English took *moose* from an Algonquian language."},
+      {t:"boomerang", b:1, why:"*Boomerang* comes from an Aboriginal language of the Sydney area."},
+      {t:"haka", b:2, why:"*Haka* is a Māori word for a traditional dance."},
+      {t:"trek", b:3, why:"*Trek* comes from Afrikaans, where it means a long journey."}
     ]},
     M("e6u2-l2-x3","Which sentence best describes what the **first diaspora** means?",2,[
-      ["English spreading through trade in Asia, with most people keeping their own languages","This is the second diaspora, covered in Lesson 3."],
-      ["Indigenous people leaving their homelands","Many Indigenous peoples were forced from their lands, but the term first diaspora is about the movement of English speakers."],
-      ["English speakers from Britain and Ireland moving to new lands to stay","Right. They moved to places such as North America and Australia, and many stayed for good. These are the settler colonies."],
-      ["The spread of English by the internet","The internet is much later. See Lesson 5."]
+      ["English spreading through trade in Asia, with most people keeping their own languages","This sentence describes the second diaspora, which you learned about in Lesson 3."],
+      ["Indigenous people leaving their homelands","Many Indigenous peoples were forced from their lands, but the term *first diaspora* is about the movement of English speakers."],
+      ["English speakers from Britain and Ireland moving to new lands to stay","These speakers moved to places such as North America and Australia, and many stayed for good. The places where they settled are called settler colonies."],
+      ["The spread of English by the internet","The internet came much later. You can read about it in Lesson 5."]
     ]),
     {id:"e6u2-l2-x4", type:"order", q:"Put these events in order, from earliest to latest.", items:[
-      {t:"Jamestown is founded (1607)", why:"The earliest of the six."},
-      {t:"The thirteen colonies declare independence (1776)", why:"4 July 1776."},
-      {t:"The First Fleet reaches Sydney Cove (1788)", why:"The start of British settlement in Australia."},
-      {t:"The Treaty of Waitangi is signed (1840)", why:"6 February 1840."},
+      {t:"Jamestown is founded (1607)", why:"Jamestown is the earliest of the six events."},
+      {t:"The thirteen colonies declare independence (1776)", why:"The colonies declared independence on 4 July 1776."},
+      {t:"The First Fleet reaches Sydney Cove (1788)", why:"British settlement in Australia began when the First Fleet arrived."},
+      {t:"The Treaty of Waitangi is signed (1840)", why:"The treaty was signed on 6 February 1840."},
       {t:"Canada becomes a Dominion (1867)", why:"The Dominion of Canada was formed in 1867."},
-      {t:"The Commonwealth of Australia is formed (1901)", why:"The six colonies joined together."}
+      {t:"The Commonwealth of Australia is formed (1901)", why:"Six colonies joined together to form the Commonwealth of Australia."}
     ]},
     {id:"e6u2-l2-x5", type:"spot", q:"Toby Whitlock, from Australia, found this short summary of how English reached his country on a study website. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"English arrived with the First Fleet in 1788.", flag:false, why:"Correct. The First Fleet founded the colony at Sydney Cove in January 1788."}, " ", {t:"Australia was an empty land before the British came.", flag:true, why:"Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years, with about 250 languages. The idea of an empty land is false."}, " ", {t:"The settlers and convicts all came from one English town, so Australian English copied its accent.", flag:true, why:"They came from many regions of Britain and Ireland. The mixing of their dialects helped to form a new variety."}, " ", {t:"Words such as *kangaroo* and *boomerang* came from Aboriginal languages.", flag:false, why:"Correct. English took them from Aboriginal languages."}, " ", {t:"Australian English is a full variety with its own norms.", flag:false, why:"Correct. It follows its own rules, like every variety."}, "”"
+      "“", {t:"English arrived with the First Fleet in 1788.", flag:false, why:"This statement is fine. The First Fleet founded the colony at Sydney Cove in January 1788."}, " ", {t:"Australia was an empty land before the British came.", flag:true, why:"Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years, with about 250 languages. The idea of an empty land is false."}, " ", {t:"The settlers and convicts all came from one English town, so Australian English copied its accent.", flag:true, why:"They came from many regions of Britain and Ireland. The mixing of their dialects helped to form a new variety."}, " ", {t:"Words such as *kangaroo* and *boomerang* came from Aboriginal languages.", flag:false, why:"The summary is right here, because English took both words from Aboriginal languages."}, " ", {t:"Australian English is a full variety with its own norms.", flag:false, why:"Australian English follows its own rules, like every variety, so there’s nothing to correct."}, "”"
     ]},
-    {id:"e6u2-l2-x6", type:"number", q:"How many years are there between the founding of Jamestown (1607) and the declaration of independence in 1776?", answer:169, tol:0, unit:"years", why:"1776 − 1607 = 169 years. That is about six generations of settlers.", wrongs:[{v:159, tol:0, why:"This is a borrowing slip. 1776 − 1600 = 176, and 176 − 7 = 169."},{v:179, tol:0, why:"This adds 10 by mistake. Check: 1607 + 169 = 1776."}], hint2:"Subtract the earlier year from the later one."},
+    {id:"e6u2-l2-x6", type:"number", q:"How many years are there between the founding of Jamestown (1607) and the declaration of independence in 1776?", answer:169, tol:0, unit:"years", why:"1776 − 1607 = 169 years. That is about six generations of settlers.", wrongs:[{v:159, tol:0, why:"You made a small mistake with the borrowing. 1776 − 1600 = 176, and 176 − 7 = 169."},{v:179, tol:0, why:"Your answer is 10 too high. Check it by adding: 1607 + 169 = 1776."}], hint2:"Subtract the earlier year from the later one."},
     M("e6u2-l2-x7","Linguists say that Australian English is fairly uniform across a very large country, compared with the many accents of Britain. Which explanation fits Trudgill’s account of new-dialect formation?",1,[
-      ["Everyone in Australia learned English at school from the same teachers, who all came from London.","There was no single group of teachers. The explanation is about mixing of dialects."],
-      ["Settlers’ children mixed many British and Irish dialects, and rare features dropped out.","Right. Mixing and leveling, over two or three generations, tend to produce a more uniform variety."],
-      ["Aboriginal languages replaced the grammar of English.","Aboriginal languages gave words, but the grammar of Australian English is the grammar of English."],
-      ["English was fixed by law in 1901.","No law fixes pronunciation. Language norms form through use."]
+      ["Everyone in Australia learned English at school from the same teachers, who all came from London.","Australia never had a single group of teachers like this. Trudgill’s explanation is about dialects that mixed."],
+      ["Settlers’ children mixed many British and Irish dialects, and rare features dropped out.","When dialects mix and level out over two or three generations, the result tends to be a more uniform variety."],
+      ["Aboriginal languages replaced the grammar of English.","Australian English took words from Aboriginal languages, but its grammar is the grammar of English."],
+      ["English was fixed by law in 1901.","No law can fix how people pronounce a language. Norms form when people use it."]
     ]),
     {id:"e6u2-l2-x8", type:"explain", q:"The settlers in New Zealand all spoke English. Explain why their English became different from the English they left behind.", size:"3–5 sentences", prompt:"Settlers came from many places, so…", hint:"Think about mixing, the new environment, and distance.", model:"Settlers came from many regions of Britain and Ireland, so children heard a mixture of dialects. Over two or three generations, rare features dropped out and shared ones stayed, and this made a new, fairly uniform variety. The settlers also needed words for new plants, animals and places, so they borrowed from Māori. Distance from Britain meant they did not follow every British change, and over time the local way of speaking became a sign of local identity.", points:["Says settlers spoke many dialects, which mixed in the children","Mentions leveling or loss of rare features over generations","Mentions new words from Indigenous languages for the new environment","Mentions distance or growing local identity"]}
    ],
@@ -293,43 +293,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e6u2-l3-x1", type:"match", q:"Match each country to the date of its independence.", pairs:[
-      ["The Philippines","4 July 1946","Independence from the United States."],
-      ["India","15 August 1947","Pakistan became independent on 14 August 1947."],
-      ["Ghana","6 March 1957","Often described as the first colony in sub-Saharan Africa to gain independence from European colonial rule."],
-      ["Nigeria","1 October 1960","A civil war followed from 1967 to 1970."],
-      ["Singapore","9 August 1965","The date it left the federation of Malaysia."]
+      ["The Philippines","4 July 1946","The Philippines became independent from the United States on this date."],
+      ["India","15 August 1947","India became independent one day after Pakistan (14 August 1947)."],
+      ["Ghana","6 March 1957","Ghana is often described as the first colony in sub-Saharan Africa to gain independence from European colonial rule."],
+      ["Nigeria","1 October 1960","After independence, Nigeria had a civil war from 1967 to 1970."],
+      ["Singapore","9 August 1965","On this date Singapore left the federation of Malaysia."]
     ]},
     {id:"e6u2-l3-x2", type:"sort", q:"Which country does each fact belong to?", buckets:["India","Ghana","Nigeria","Singapore","Philippines"], items:[
-      {t:"Raffles set up a trading post in 1819", b:3, why:"This is the founding of British Singapore."},
+      {t:"Raffles set up a trading post in 1819", b:3, why:"British Singapore began with this trading post."},
       {t:"American teachers called Thomasites arrived in 1901", b:4, why:"They came to the Philippines to set up English-language schools."},
-      {t:"Macaulay wrote a minute on English education in 1835", b:0, why:"The Minute on Indian Education."},
+      {t:"Macaulay wrote a minute on English education in 1835", b:0, why:"This text is known as the Minute on Indian Education."},
       {t:"Kwame Nkrumah led the independence movement", b:1, why:"He became Ghana’s first prime minister."},
-      {t:"Two protectorates were joined into one colony in 1914", b:2, why:"Northern and Southern Nigeria."},
-      {t:"A law of 1963 allowed English to continue as an additional official language", b:0, why:"The Official Languages Act of 1963."},
-      {t:"A bilingual education policy began in 1966", b:3, why:"English plus a mother tongue."}
+      {t:"Two protectorates were joined into one colony in 1914", b:2, why:"The two protectorates were Northern and Southern Nigeria."},
+      {t:"A law of 1963 allowed English to continue as an additional official language", b:0, why:"This law was India’s Official Languages Act of 1963."},
+      {t:"A bilingual education policy began in 1966", b:3, why:"Under this policy, students in Singapore learn English plus a mother tongue."}
     ]},
     M("e6u2-l3-x3","Which sentence best explains why many countries in Asia and Africa kept English after independence?",1,[
-      ["Because English was the first language of most people.","In most of these countries, English was the first language of a small minority."],
-      ["Because there were many local languages, and English was already used in law, schools and trade and did not favor one local group.","Right. These are the usual reasons, though people debate whether English is neutral."],
-      ["Because the former colonial government forced the new governments to keep English as it was.","New governments made their own decisions, and some chose other languages."],
-      ["Because English is easier to learn than local languages.","No language is easier in itself, and the reasons were political and practical."]
+      ["Because English was the first language of most people.","In most of these countries, English was the first language of only a small minority."],
+      ["Because there were many local languages, and English was already used in law, schools and trade and did not favor one local group.","These are the reasons that people usually give. There’s still a debate about whether English is neutral."],
+      ["Because the former colonial government forced the new governments to keep English as it was.","The new governments made their own decisions, and some of them chose other languages."],
+      ["Because English is easier to learn than local languages.","No language is easier in itself. The countries had political and practical reasons."]
     ]),
     {id:"e6u2-l3-x4", type:"order", q:"Put these independence dates in order, from earliest to latest.", items:[
-      {t:"The Philippines (1946)", why:"4 July 1946."},
-      {t:"India (1947)", why:"15 August 1947."},
-      {t:"Ghana (1957)", why:"6 March 1957."},
-      {t:"Nigeria (1960)", why:"1 October 1960."},
-      {t:"Singapore (1965)", why:"9 August 1965."}
+      {t:"The Philippines (1946)", why:"The Philippines became independent on 4 July 1946."},
+      {t:"India (1947)", why:"India became independent on 15 August 1947."},
+      {t:"Ghana (1957)", why:"Ghana became independent on 6 March 1957."},
+      {t:"Nigeria (1960)", why:"Nigeria became independent on 1 October 1960."},
+      {t:"Singapore (1965)", why:"Singapore became independent on 9 August 1965."}
     ]},
     {id:"e6u2-l3-x5", type:"spot", q:"Cheska Ibabao, from the Philippines, found this short note about English in her country on a travel website. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Spain ruled the Philippines before 1898.", flag:false, why:"Correct. Spanish rule began in the 1500s."}, " ", {t:"The United States set up an English-language school system in 1901.", flag:false, why:"Correct. About 500 American teachers arrived in August 1901."}, " ", {t:"The country became independent on 4 July 1946.", flag:false, why:"Correct. Since 1962 the country celebrates on 12 June, the date of the 1898 declaration."}, " ", {t:"English replaced every other language in the country.", flag:true, why:"The Philippines has many languages, and Filipino and English are both official. English did not replace the others."}, " ", {t:"Nobody resisted American rule.", flag:true, why:"Filipino forces fought the Philippine–American War from 1899. Fighting continued in some areas for years after 1902."}, "”"
+      "“", {t:"Spain ruled the Philippines before 1898.", flag:false, why:"This statement is fine. Spanish rule began in the 1500s."}, " ", {t:"The United States set up an English-language school system in 1901.", flag:false, why:"The note is right about this. About 500 American teachers arrived in August 1901."}, " ", {t:"The country became independent on 4 July 1946.", flag:false, why:"The date is right. Since 1962 the country has celebrated on 12 June, the date of the 1898 declaration."}, " ", {t:"English replaced every other language in the country.", flag:true, why:"The Philippines has many languages, and Filipino and English are both official. English did not replace the others."}, " ", {t:"Nobody resisted American rule.", flag:true, why:"Filipino forces fought the Philippine–American War from 1899. Fighting continued in some areas for years after 1902."}, "”"
     ]},
-    {id:"e6u2-l3-x6", type:"number", q:"Raffles set up a trading post at Singapore in 1819. Singapore became independent in 1965. How many years is that?", answer:146, tol:0, unit:"years", why:"1965 − 1819 = 146 years. This includes the period of Japanese occupation, from 1942 to 1945.", wrongs:[{v:136, tol:0, why:"This is a subtraction slip of 10. Check: 1819 + 146 = 1965."},{v:156, tol:0, why:"This adds 10 by mistake. Work it out as 1965 − 1800 = 165, then 165 − 19 = 146."}], hint2:"Subtract the earlier year from the later one."},
+    {id:"e6u2-l3-x6", type:"number", q:"Raffles set up a trading post at Singapore in 1819. Singapore became independent in 1965. How many years is that?", answer:146, tol:0, unit:"years", why:"1965 − 1819 = 146 years. This includes the period of Japanese occupation, from 1942 to 1945.", wrongs:[{v:136, tol:0, why:"Your answer is 10 too low. Check it by adding: 1819 + 146 = 1965."},{v:156, tol:0, why:"Your answer is 10 too high. Work it out as 1965 − 1800 = 165, then 165 − 19 = 146."}], hint2:"Subtract the earlier year from the later one."},
     M("e6u2-l3-x7","A learner says, “Indian English words like *prepone* are mistakes.” What is the best reply?",2,[
-      ["“You are right, because *prepone* is not in any dictionary.”","Large dictionaries do list *prepone* and label it Indian English."],
-      ["“It is a mistake, because only British English words are correct.”","No variety is the standard for all the others. Each variety has its own rules."],
-      ["“It is a regular word of Indian English, formed on the pattern of *postpone*. It is a feature of that variety, not an error.”","Right. Speakers formed *prepone* by analogy with *postpone*, and many Indian English speakers use it."],
-      ["“It only appears in very old texts.”","*Prepone* is in current use."]
+      ["“You are right, because *prepone* is not in any dictionary.”","You can find *prepone* in large dictionaries, with the label “Indian English.”"],
+      ["“It is a mistake, because only British English words are correct.”","British English isn’t the standard for all the other varieties. Each variety has its own rules."],
+      ["“It is a regular word of Indian English, formed on the pattern of *postpone*. It is a feature of that variety, not an error.”","Speakers formed *prepone* by analogy with *postpone*, and many people who speak Indian English use it."],
+      ["“It only appears in very old texts.”","People still use *prepone* today."]
     ]),
     {id:"e6u2-l3-x8", type:"explain", q:"A friend says: “If India was ruled by Britain, then English must be the first language of most Indians.” Explain what is wrong with this idea, and how English spread in India.", size:"3–5 sentences", prompt:"English did not spread like that, because…", hint:"Think about who came, who learned English, and where.", model:"Britain ruled India with a small number of officials and soldiers, not with a large group of settlers who stayed. English spread through government, law, universities and schools, such as the policy that Macaulay supported in 1835. Only a minority of Indians learned it, and most people kept their own languages, so English became an additional language. After independence in 1947, English stayed as an official language alongside Hindi, but it is the first language of very few people.", points:["Says Britain ruled with a small number of officials, not a mass of settlers","Says English spread through schools, law and government","Says most people kept their own languages and English was an additional language","Mentions that English stayed after 1947 as an official language"]}
    ],
@@ -399,41 +399,41 @@ ICA.addUnit({
    try:[
     {id:"e6u2-l4-x1", type:"order", q:"Put Schneider’s five phases in order.", items:[
       {t:"Foundation", why:"English first arrives in a new territory."},
-      {t:"Exonormative stabilization", why:"The colony is stable, and the norm comes from outside."},
+      {t:"Exonormative stabilization", why:"The colony is stable now, but people still follow a norm from outside."},
       {t:"Nativization", why:"Local identity grows and local features appear. This is the central phase."},
-      {t:"Endonormative stabilization", why:"A local norm is accepted."},
+      {t:"Endonormative stabilization", why:"By this phase, people accept a local norm."},
       {t:"Differentiation", why:"Regional and social varieties appear inside the new nation."}
     ]},
     {id:"e6u2-l4-x2", type:"match", q:"Match each phase to its description.", pairs:[
-      ["Foundation","English arrives; first loanwords for places and plants","The first contact between the two groups."],
-      ["Exonormative stabilization","British English is the model, and local forms are marked as wrong","The norm is outside the community."],
-      ["Nativization","Settlers and locals share a new identity, and local features spread","Often accompanied by the complaint tradition."],
-      ["Endonormative stabilization","A local dictionary and local writers accept local English","The norm is inside the community."],
-      ["Differentiation","Regional and ethnic varieties appear inside the country","The nation’s identity is secure."]
+      ["Foundation","English arrives; first loanwords for places and plants","The two groups meet for the first time in this phase."],
+      ["Exonormative stabilization","British English is the model, and local forms are marked as wrong","The norm is still outside the community, in Britain."],
+      ["Nativization","Settlers and locals share a new identity, and local features spread","In this phase, people often complain that local English is bad. This is known as the complaint tradition."],
+      ["Endonormative stabilization","A local dictionary and local writers accept local English","The norm is now inside the community."],
+      ["Differentiation","Regional and ethnic varieties appear inside the country","The nation’s identity is secure by now, so differences inside the country can show."]
     ]},
     {id:"e6u2-l4-x3", type:"sort", q:"Is each clue typical of an **exonormative** or an **endonormative** setting?", buckets:["Exonormative","Endonormative"], items:[
-      {t:"Teachers use textbooks from Britain as the model", b:0, why:"The norm comes from outside the community."},
+      {t:"Teachers use textbooks from Britain as the model", b:0, why:"The textbooks bring in a norm from outside the community."},
       {t:"The country publishes its own dictionary of local English", b:1, why:"The local community decides what is good English."},
-      {t:"Local forms are corrected as mistakes in school", b:0, why:"The outside norm is the measure."},
-      {t:"Writers use local words and grammar with pride", b:1, why:"Local English is accepted as a norm."},
-      {t:"Newsreaders are expected to sound like speakers in the old home country", b:0, why:"The outside accent is the model."},
-      {t:"Educated local speakers decide what counts as good usage", b:1, why:"The norm is inside the community."}
+      {t:"Local forms are corrected as mistakes in school", b:0, why:"The school measures local forms against a norm from outside."},
+      {t:"Writers use local words and grammar with pride", b:1, why:"These writers treat local English as a norm of its own."},
+      {t:"Newsreaders are expected to sound like speakers in the old home country", b:0, why:"The model here is an accent from outside."},
+      {t:"Educated local speakers decide what counts as good usage", b:1, why:"The norm comes from people inside the community."}
     ]},
     M("e6u2-l4-x4","In which phase do settlers and local people start to share one new identity, and many local features appear?",2,[
-      ["Foundation","In foundation the groups are still separate, and English has just arrived."],
-      ["Exonormative stabilization","Here the model is still the outside norm, and local forms are seen as wrong."],
-      ["Nativization","Right. This is the central phase of the model."],
-      ["Differentiation","This is the last phase, when smaller groups within the nation mark their own identity."]
+      ["Foundation","In the foundation phase, English has just arrived, and the groups are still separate."],
+      ["Exonormative stabilization","In this phase, people still follow the norm from outside and see local forms as wrong."],
+      ["Nativization","The groups start to share an identity in this phase, and their English gets many local features. Schneider sees it as the central phase of the model."],
+      ["Differentiation","Differentiation is the last phase. By then, smaller groups within the nation mark their own identity."]
     ]),
     {id:"e6u2-l4-x5", type:"spot", q:"A student wrote about Schneider’s model. Tap each statement that **misuses the model**.", ask:"misuses the model", parts:[
-      "“", {t:"The model has five phases, and they can overlap.", flag:false, why:"Correct. Schneider calls the model dynamic, and the phases overlap."}, " ", {t:"Phase 5 means that a variety has become worse than the variety of Phase 4.", flag:true, why:"The model describes change, not quality. No phase ranks above another."}, " ", {t:"Every country spends the same number of years in each phase.", flag:true, why:"Countries move at different speeds. Some move slowly or in different ways for different groups."}, " ", {t:"Identity construction is central in the model.", flag:false, why:"Correct. Schneider argues that how groups see themselves drives the change."}, " ", {t:"The model fully describes English in Japan.", flag:true, why:"The model is built for postcolonial settings. English in Japan has a different history."}, "”"
+      "“", {t:"The model has five phases, and they can overlap.", flag:false, why:"This statement is fine. Schneider calls the model dynamic, and the phases overlap."}, " ", {t:"Phase 5 means that a variety has become worse than the variety of Phase 4.", flag:true, why:"The model describes change, not quality. No phase is better than another."}, " ", {t:"Every country spends the same number of years in each phase.", flag:true, why:"Countries move at different speeds. Some move slowly or in different ways for different groups."}, " ", {t:"Identity construction is central in the model.", flag:false, why:"The student is right here. Schneider argues that how groups see themselves drives the change."}, " ", {t:"The model fully describes English in Japan.", flag:true, why:"The model is built for postcolonial settings. English in Japan has a different history."}, "”"
     ]},
-    {id:"e6u2-l4-x6", type:"number", q:"Singapore became independent in 1965. The Speak Good English Movement began in 2000. How many years later was that?", answer:35, tol:0, unit:"years", why:"2000 − 1965 = 35 years.", wrongs:[{v:25, tol:0, why:"This is a subtraction slip of 10. Check: 1965 + 35 = 2000."},{v:45, tol:0, why:"This adds 10 by mistake. Work it out as 2000 − 1965: 2000 − 1900 = 100, then 100 − 65 = 35."}], hint2:"Subtract the earlier year from the later one."},
+    {id:"e6u2-l4-x6", type:"number", q:"Singapore became independent in 1965. The Speak Good English Movement began in 2000. How many years later was that?", answer:35, tol:0, unit:"years", why:"2000 − 1965 = 35 years.", wrongs:[{v:25, tol:0, why:"Your answer is 10 too low. Check it by adding: 1965 + 35 = 2000."},{v:45, tol:0, why:"Your answer is 10 too high. Work it out as 2000 − 1900 = 100, then 100 − 65 = 35."}], hint2:"Subtract the earlier year from the later one."},
     M("e6u2-l4-x7","Which clue best shows a country has moved from Phase 2 to Phase 3?",1,[
-      ["Teachers still say that local forms are mistakes, and British English is the only model.","This describes Phase 2, exonormative stabilization."],
-      ["Local forms spread among educated speakers, and some people complain that standards are falling.","Right. These are signs of nativization and the complaint tradition."],
-      ["English has just arrived with the first traders.","This is Phase 1, foundation."],
-      ["Several regional dialects of the local English have their own names.","This suggests Phase 5, differentiation."]
+      ["Teachers still say that local forms are mistakes, and British English is the only model.","If British English is the only model, the country is still in Phase 2, exonormative stabilization."],
+      ["Local forms spread among educated speakers, and some people complain that standards are falling.","The spread of local forms is a sign of nativization. The complaints belong to it too, and they’re known as the complaint tradition."],
+      ["English has just arrived with the first traders.","When English has just arrived, a country is in Phase 1, foundation."],
+      ["Several regional dialects of the local English have their own names.","Named regional dialects suggest that the country is already in Phase 5, differentiation."]
     ]),
     {id:"e6u2-l4-x8", type:"explain", q:"In your own words, explain what exonormative and endonormative mean. Then say why identity matters for the shift between them.", size:"3–5 sentences", prompt:"Exonormative means…", hint:"Say whose norm is used, and what changes when people see themselves as a new community.", model:"An exonormative standard comes from outside the community. In a colony it is usually British English, and local speech is treated as wrong. An endonormative standard comes from inside. Educated local speakers decide what is good English, and the country’s own dictionaries and writers support it. The shift happens when people stop seeing themselves as outsiders from another country. They begin to see themselves as members of a new community. Schneider argues that language follows this change in identity.", points:["Defines exonormative as a norm from outside the community","Defines endonormative as a norm from inside the community","Says the shift follows a change in how people see themselves","Mentions an example of what changes, such as dictionaries, writers or teaching"]}
    ],
@@ -502,41 +502,41 @@ ICA.addUnit({
    ],
    try:[
     M("e6u2-l5-x1","Which statement best describes **language shift**?",1,[
-      ["A language changes its grammar slowly over a few hundred years.","This is language change. Shift is about speakers moving to another language."],
-      ["A community slowly moves from its own language to another one.","Right. It often takes several generations, and the heritage language is used less and less."],
-      ["A speaker changes accent for a job interview.","This is style or accommodation. Shift is a long-term change for a community."],
-      ["A language is borrowed into another language as a loanword.","Borrowing adds words. Shift changes which language people use."]
+      ["A language changes its grammar slowly over a few hundred years.","A slow change in grammar is called language change. In language shift, the speakers move to another language."],
+      ["A community slowly moves from its own language to another one.","Language shift often takes several generations. The community uses its heritage language less and less."],
+      ["A speaker changes accent for a job interview.","A new accent for an interview is a matter of style or accommodation. Language shift is a long-term change in a whole community."],
+      ["A language is borrowed into another language as a loanword.","Borrowing only adds words to a language. In a language shift, people change which language they use."]
     ]),
     {id:"e6u2-l5-x2", type:"sort", q:"Which period of the spread of English does each fact belong to?", buckets:["Colonial period","US-centered period (after 1945)","Internet period"], items:[
-      {t:"Macaulay’s Minute on Indian Education, 1835", b:0, why:"A colonial education policy."},
-      {t:"Thomasite teachers arrive in the Philippines, 1901", b:0, why:"They arrived under US colonial rule."},
+      {t:"Macaulay’s Minute on Indian Education, 1835", b:0, why:"The minute set out an education policy for India under British colonial rule."},
+      {t:"Thomasite teachers arrive in the Philippines, 1901", b:0, why:"The teachers arrived when the United States ruled the Philippines as a colony."},
       {t:"The United Nations is founded in 1945", b:1, why:"English became one of its working languages."},
       {t:"Hollywood films and pop songs reach audiences in many countries", b:1, why:"US media were widely distributed after 1945."},
-      {t:"Memes in English spread across countries in a few days", b:2, why:"Social media makes this possible."},
+      {t:"Memes in English spread across countries in a few days", b:2, why:"Memes can travel this fast because of social media."},
       {t:"Early web pages and programming languages use English words and letters", b:2, why:"The early internet was built mostly in the United States."}
     ]},
     {id:"e6u2-l5-x3", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Language shift","A community moves from its heritage language to another language","It happens over generations."],
-      ["Heritage language","The language of a family or community, often learned at home","For example, Māori or Welsh."],
+      ["Language shift","A community moves from its heritage language to another language","Language shift happens over generations."],
+      ["Heritage language","The language of a family or community, often learned at home","Māori and Welsh are examples of heritage languages."],
       ["Domain","An area of life where a language is used, such as home or school","A person may use different languages in different domains."],
-      ["Gairaigo","A word in Japanese that comes from another language, often English","For example, マンション."],
-      ["Endangered language","A language that few children are learning","It may stop being spoken without support."]
+      ["Gairaigo","A word in Japanese that comes from another language, often English","One example is マンション."],
+      ["Endangered language","A language that few children are learning","Without support, people may stop speaking a language like this."]
     ]},
     {id:"e6u2-l5-x4", type:"order", q:"Put these steps of a common three-generation language shift in order.", items:[
-      {t:"The first generation speaks the heritage language at home and learns some English.", why:"They grew up with the heritage language."},
-      {t:"The second generation speaks the heritage language at home and English at school.", why:"They are bilingual."},
-      {t:"The third generation speaks mostly English and understands some heritage language.", why:"English becomes the main language."},
-      {t:"The next generation speaks little or none of it, unless the community acts to keep it.", why:"Revival programs try to prevent or reverse this."}
+      {t:"The first generation speaks the heritage language at home and learns some English.", why:"This generation grew up with the heritage language."},
+      {t:"The second generation speaks the heritage language at home and English at school.", why:"The second generation is bilingual."},
+      {t:"The third generation speaks mostly English and understands some heritage language.", why:"By now, English is the family’s main language."},
+      {t:"The next generation speaks little or none of it, unless the community acts to keep it.", why:"Revival programs try to prevent or reverse this last step."}
     ]},
     {id:"e6u2-l5-x5", type:"spot", q:"Mariya Seto, who studies English interpreting at a university in Japan, is checking some notes on English in Japan that she found online. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"English reached Japan through colonial rule.", flag:true, why:"Japan was not a colony of Britain or the United States. English spread there through trade, education and contact, not colonial rule."}, " ", {t:"Since 2020, English has been a formal subject in grades 5 and 6 of elementary school.", flag:false, why:"Correct. Foreign language activities start in grade 3."}, " ", {t:"Japanese has many words from English, such as スマホ (*sumaho*).", flag:false, why:"Correct. These are *gairaigo*."}, " ", {t:"English has taken nothing from Japanese.", flag:true, why:"English took *tsunami, karaoke* and *emoji*, among other words."}, " ", {t:"Everybody in Japan speaks fluent English.", flag:true, why:"This is a stereotype. Levels vary, as they do in any country, and English is a foreign language there."}, "”"
+      "“", {t:"English reached Japan through colonial rule.", flag:true, why:"Japan was not a colony of Britain or the United States. English spread there through trade, education and contact, not colonial rule."}, " ", {t:"Since 2020, English has been a formal subject in grades 5 and 6 of elementary school.", flag:false, why:"This statement is fine. Foreign language activities start in grade 3."}, " ", {t:"Japanese has many words from English, such as スマホ (*sumaho*).", flag:false, why:"The notes are right about this. Words like *sumaho* are called *gairaigo*."}, " ", {t:"English has taken nothing from Japanese.", flag:true, why:"English took *tsunami, karaoke* and *emoji*, among other words."}, " ", {t:"Everybody in Japan speaks fluent English.", flag:true, why:"This is a stereotype. Levels vary, as they do in any country, and English is a foreign language there."}, "”"
     ]},
-    {id:"e6u2-l5-x6", type:"number", q:"Suppose a survey of 50 languages in one region finds that 40 percent are endangered. How many languages is that?", answer:20, tol:0, unit:"languages", why:"40 percent of 50 is 0.40 × 50 = 20 languages.", wrongs:[{v:40, tol:0, why:"This uses the percentage as if it were a count. Forty percent is a share of 50, not 40 languages."},{v:10, tol:0, why:"This is 20 percent of 50. Check: 10 ÷ 50 = 0.20, not 0.40."}], hint2:"Multiply 50 by 0.40."},
+    {id:"e6u2-l5-x6", type:"number", q:"Suppose a survey of 50 languages in one region finds that 40 percent are endangered. How many languages is that?", answer:20, tol:0, unit:"languages", why:"40 percent of 50 is 0.40 × 50 = 20 languages.", wrongs:[{v:40, tol:0, why:"You used the percentage as if it were a count. Forty percent is a share of the 50 languages, not 40 languages."},{v:10, tol:0, why:"You found 20 percent of 50. Check: 10 ÷ 50 = 0.20, not 0.40."}], hint2:"Multiply 50 by 0.40."},
     M("e6u2-l5-x7","Which statement presents the debate about the global spread of English **fairly**?",2,[
-      ["Everyone agrees that English spreads only because it is the best language.","No such agreement exists, and no language is better in itself."],
-      ["Everyone agrees that English spreads only because of power, and that nobody chooses to learn it.","This ignores the many people who choose to learn English for study, work and travel."],
-      ["Phillipson (1992) sees the spread as serving power, and Crystal (2003) sees practical choices.","Right. Phillipson argues that the spread helps English-speaking countries and threatens other languages. Crystal stresses practical choices and the survival of local languages. The answer names the sources and gives each side."],
-      ["Researchers have shown that English will replace all other languages.","No research shows this. Multilingualism is the norm in most of the world."]
+      ["Everyone agrees that English spreads only because it is the best language.","People don’t agree on this, and no language is better in itself."],
+      ["Everyone agrees that English spreads only because of power, and that nobody chooses to learn it.","Many people choose to learn English for study, work and travel, and this statement ignores them."],
+      ["Phillipson (1992) sees the spread as serving power, and Crystal (2003) sees practical choices.","The statement names its sources and gives each side. Phillipson argues that the spread helps English-speaking countries and threatens other languages. Crystal stresses practical choices and says that local languages can survive."],
+      ["Researchers have shown that English will replace all other languages.","No research shows this. In most of the world, it’s normal to use more than one language."]
     ]),
     {id:"e6u2-l5-x8", type:"explain", q:"Explain why a community’s heritage language may be used less over three generations. Why is English not the only cause?", size:"3–5 sentences", prompt:"A heritage language can become less used because…", hint:"Think about schools, jobs, prestige and family choices. Say what else also causes shift.", model:"When children go to school in another language and need that language for jobs, they use the heritage language less each generation. Low status given to a minority language, migration and moves to cities add to this. Parents may also choose the school language for their children’s future. English is one cause among many, because languages such as Mandarin, Spanish or Swahili have also taken over from smaller ones. Communities can slow shift by teaching the language at home and in schools.", points:["Mentions schools or jobs in another language","Mentions status, migration or family choices","Says English is one cause among several, with another example","Mentions that communities can slow or reverse shift"]}
    ],
@@ -564,65 +564,65 @@ ICA.addUnit({
   checkpoint:["e6u2-q03","e6u2-q08","e6u2-q12","e6u2-q15","e6u2-q18","e6u2-q21","e6u2-q26","e6u2-q30","e6u2-q34","e6u2-q36","e6u2-q39","e6u2-q44"],
   cpBank:[
    Q("e6u2-cp01","e6u2-l1",1,"Which language gave English words such as *court, judge* and *jury*?",2,[
-     ["Old Norse","Norse gave words such as *egg* and *sky*, and the pronoun *they*."],
-     ["Celtic","Celtic left few everyday words, mostly place and river names."],
-     ["French","Right. French was the language of the court and the law after 1066."],
-     ["Old English","These words were borrowed after Old English, from French."]]),
+     ["Old Norse","Old Norse gave English words such as *egg* and *sky*, and the pronoun *they*."],
+     ["Celtic","The Celtic languages left few everyday words in English. Most of them are names of places and rivers."],
+     ["French","After 1066, French was the language of the court and the law, so English took many legal words from it."],
+     ["Old English","These words aren’t from Old English. English borrowed them later, from another language."]]),
    Q("e6u2-cp02","e6u2-l1",2,"What is the best reason that English spelling and pronunciation do not match well?",0,[
-     ["Printing fixed spelling while the vowels were still changing.","Right. Printing began in 1476, and the Great Vowel Shift ran from about 1400 to 1700."],
-     ["English speakers never agreed on a spelling.","Printing led to a fairly stable spelling. The problem is that sounds kept moving."],
-     ["French rulers forbade English spelling after 1066.","No such ban existed."],
-     ["Old English spelling was already perfect, and later writers made mistakes.","There is no “perfect” spelling, and the sounds changed after the spelling was fixed."]]),
+     ["Printing fixed spelling while the vowels were still changing.","Printing began in 1476, and the Great Vowel Shift ran from about 1400 to 1700. The spelling stayed the same while the sounds kept changing."],
+     ["English speakers never agreed on a spelling.","Printing did lead to a fairly stable spelling. The problem is that the sounds kept changing."],
+     ["French rulers forbade English spelling after 1066.","The French rulers never banned English spelling."],
+     ["Old English spelling was already perfect, and later writers made mistakes.","No spelling is “perfect.” The sounds of English changed after the spelling was fixed."]]),
    Q("e6u2-cp03","e6u2-l2",1,"Which of these words came into English from an Algonquian language?",1,[
-     ["kangaroo","This is from an Aboriginal language of Australia."],
-     ["moose","Right. *Moose* and *raccoon* come from Algonquian languages."],
-     ["kiwi","This is a Māori word."],
-     ["veld","This is from Afrikaans and Dutch."]]),
+     ["kangaroo","*Kangaroo* comes from an Aboriginal language of Australia."],
+     ["moose","*Moose* and *raccoon* both come from Algonquian languages."],
+     ["kiwi","*Kiwi* is a Māori word."],
+     ["veld","*Veld* comes from Afrikaans and Dutch."]]),
    Q("e6u2-cp04","e6u2-l2",2,"Which statement about the Treaty of Waitangi is accurate?",3,[
-     ["It was signed in 1788 by convicts and sailors.","1788 is the year of the First Fleet in Australia."],
-     ["It was signed in 1907, when New Zealand became a dominion of the Empire.","1907 is when New Zealand became a dominion."],
-     ["It has one text, which everyone reads in the same way.","The English and Māori texts differ, and the meaning is still debated."],
-     ["It was signed in 1840, and the meaning of its two texts is debated.","Right. The British Crown and many Māori chiefs signed it on 6 February 1840. The English and Māori texts do not say exactly the same thing, so their meaning is still argued about."]]),
+     ["It was signed in 1788 by convicts and sailors.","In 1788, the First Fleet arrived in Australia. The treaty was signed in New Zealand, in another year."],
+     ["It was signed in 1907, when New Zealand became a dominion of the Empire.","New Zealand became a dominion in 1907, but the treaty is older than that."],
+     ["It has one text, which everyone reads in the same way.","The treaty has an English text and a Māori text. They differ, and people still debate the meaning."],
+     ["It was signed in 1840, and the meaning of its two texts is debated.","The British Crown and many Māori chiefs signed it on 6 February 1840. The English and Māori texts don’t say quite the same thing, so people still argue about their meaning."]]),
    Q("e6u2-cp05","e6u2-l2",3,"Lena says: “Australian English is just a corrupted form of London English.” What is the best reply?",1,[
-     ["“Yes, because all colonial varieties are worse than the original.”","No variety is worse. Varieties differ, and none is a corrupted form."],
-     ["“It formed in Australia from a mix of British and Irish dialects, and it is a rule-governed variety with its own norms.”","Right. The mix of dialects and the new setting made a new variety."],
-     ["“It is really a form of Aboriginal English.”","Aboriginal English is another variety. Australian English is not a form of it."],
-     ["“It is identical to London English, with different spelling.”","It differs in accent, words and some grammar."]]),
+     ["“Yes, because all colonial varieties are worse than the original.”","Varieties of English differ, but none of them is worse than the others or a corrupted form."],
+     ["“It formed in Australia from a mix of British and Irish dialects, and it is a rule-governed variety with its own norms.”","Many dialects mixed in a new place, and a new variety grew out of them. It follows its own rules."],
+     ["“It is really a form of Aboriginal English.”","Aboriginal English is a separate variety, and Australian English isn’t a form of it."],
+     ["“It is identical to London English, with different spelling.”","The two differ in accent, in words and in some of their grammar."]]),
    Q("e6u2-cp06","e6u2-l3",1,"Which country became independent on 1 October 1960?",2,[
-     ["Ghana","Ghana’s date is 6 March 1957."],
-     ["India","India’s date is 15 August 1947."],
-     ["Nigeria","Right. Nigeria became independent on 1 October 1960."],
-     ["Singapore","Singapore’s date is 9 August 1965."]]),
+     ["Ghana","Ghana became independent on 6 March 1957."],
+     ["India","India became independent on 15 August 1947."],
+     ["Nigeria","Nigeria became independent on 1 October 1960, a few years after Ghana."],
+     ["Singapore","Singapore became independent on 9 August 1965."]]),
    Q("e6u2-cp07","e6u2-l3",2,"After independence, why did many countries in Africa and Asia keep English?",0,[
-     ["There were many local languages, English was already used in law and education, and it did not favor one local group.","Right. People also debate whether English is neutral."],
+     ["There were many local languages, English was already used in law and education, and it did not favor one local group.","These are the usual reasons. People also debate whether English is neutral."],
      ["Because every citizen already spoke English as a first language.","Most citizens spoke other languages at home."],
-     ["Because international law required them to do so.","No such law exists. Governments made their own decisions."],
-     ["Because English has the simplest grammar.","No language is simpler overall, and this was not the reason."]]),
+     ["Because international law required them to do so.","International law has no such rule. The governments made their own decisions."],
+     ["Because English has the simplest grammar.","No language is simpler overall, and grammar wasn’t the reason for the choice."]]),
    Q("e6u2-cp08","e6u2-l3",3,"A reader says that the British ruled India for 190 years in the same way throughout. Which description is most accurate?",1,[
-     ["The East India Company ruled from 1600 until the Crown ended it in 1858, with no changes.","The Company began as a trading firm in 1600. Its political control grew after 1757."],
-     ["Rule changed in phases, with Company rule after 1757 and Crown rule from 1858.","Right. Independence came in 1947, and the period had many different phases and policies."],
-     ["Britain took full control in 1600 and did not change policy.","Britain did not have political control in 1600."],
-     ["The British left India in 1857.","1857 was a rebellion. Independence came in 1947."]]),
+     ["The East India Company ruled from 1600 until the Crown ended it in 1858, with no changes.","The Company was only a trading firm when it began in 1600. Its political control grew after 1757, so there were big changes."],
+     ["Rule changed in phases, with Company rule after 1757 and Crown rule from 1858.","British rule in India had many different phases and policies, so it wasn’t the same throughout. Independence came in 1947."],
+     ["Britain took full control in 1600 and did not change policy.","In 1600, Britain didn’t have any political control of India yet."],
+     ["The British left India in 1857.","A rebellion took place in 1857, but the British stayed. India became independent in 1947."]]),
    Q("e6u2-cp09","e6u2-l4",1,"What does *endonormative* mean?",3,[
-     ["Based on the norms of the old colonial country","This is exonormative."],
-     ["Not following any norms","Endonormative means following local norms."],
-     ["Based on the norms of the largest country in the world","Size does not decide it."],
-     ["Based on norms that come from inside the community","Right. *Endo-* means “inside”: local educated speakers decide what is good usage."]]),
+     ["Based on the norms of the old colonial country","When a country follows the norms of the old colonial country, it’s called exonormative."],
+     ["Not following any norms","An endonormative community does follow norms, and they are local ones."],
+     ["Based on the norms of the largest country in the world","The size of a country doesn’t matter for this term."],
+     ["Based on norms that come from inside the community","*Endo-* means “inside.” Educated local speakers decide what good usage is."]]),
    Q("e6u2-cp10","e6u2-l4",2,"Which sequence is correct?",0,[
-     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","Right. The norm moves from outside to inside, and then varieties appear within the country."],
-     ["Foundation, nativization, exonormative stabilization, endonormative stabilization, differentiation","Nativization comes after exonormative stabilization."],
-     ["Exonormative stabilization, foundation, nativization, differentiation, endonormative stabilization","Foundation is first, and differentiation is last."],
-     ["Foundation, differentiation, nativization, exonormative stabilization, endonormative stabilization","Differentiation is the last phase."]]),
+     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","The norm moves from outside the country to inside it. After that, new varieties appear within the country."],
+     ["Foundation, nativization, exonormative stabilization, endonormative stabilization, differentiation","Nativization is too early in this list. It comes after exonormative stabilization."],
+     ["Exonormative stabilization, foundation, nativization, differentiation, endonormative stabilization","Foundation should be first in the list, and differentiation should be last."],
+     ["Foundation, differentiation, nativization, exonormative stabilization, endonormative stabilization","Differentiation is too early in this list. It’s the last phase."]]),
    Q("e6u2-cp11","e6u2-l5",2,"Which statement about language shift is accurate?",2,[
-     ["It happens only because of English.","Many majority languages cause shift, such as Mandarin, Spanish and Swahili."],
-     ["It cannot be slowed or reversed.","Communities have revived languages, such as Māori and Hawaiian, with schools and programs."],
-     ["It often takes several generations. Schools, jobs, migration and status all play a part.","Right. Shift is a slow social process with several causes, not only English."],
-     ["It happens in one generation, in every case.","The usual pattern takes several generations, but it varies."]]),
+     ["It happens only because of English.","Other majority languages, such as Mandarin, Spanish and Swahili, cause language shift too."],
+     ["It cannot be slowed or reversed.","Some communities have revived their languages with schools and programs. Māori and Hawaiian are two examples."],
+     ["It often takes several generations. Schools, jobs, migration and status all play a part.","Language shift is a slow social process with several causes, and English is only one of them."],
+     ["It happens in one generation, in every case.","“In every case” is too strong. Language shift varies, and it usually takes several generations."]]),
    Q("e6u2-cp12","e6u2-l5",3,"A news article says that English is spreading because it is “naturally the best language for the world”. What is the best response?",1,[
-     ["“Correct. Its grammar is simpler than other languages.”","No language has simpler grammar overall."],
-     ["“Scholars point to history, power, media and practical choices instead.”","Right. Scholars point to history, economic and political power, media, and the practical reasons people choose to learn English. No language is naturally the best."],
-     ["“It is correct because most people in the world speak English as a first language.”","Most people do not speak English as a first language."],
-     ["“It is correct, because nobody speaks another language online.”","Many languages are used online."]])
+     ["“Correct. Its grammar is simpler than other languages.”","No language has a simpler grammar overall, and English is no exception."],
+     ["“Scholars point to history, power, media and practical choices instead.”","Scholars explain the spread with history, economic and political power, media, and the practical reasons people have for learning English. No language is naturally the best."],
+     ["“It is correct because most people in the world speak English as a first language.”","English isn’t the first language of most people in the world."],
+     ["“It is correct, because nobody speaks another language online.”","People use many languages online."]])
   ],
   codex:[
    {id:"we-english-to-1700", title:"From Old English to Early Modern English", aka:["history of English","Old English","Middle English"], tags:["history","world englishes"],
@@ -759,234 +759,234 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u2-q01","e6u2-l1",1,"Which period of English is usually dated from about 1100 to 1500?",1,[
-     ["Old English","Old English is dated from about 450 to 1100."],
-     ["Middle English","Right. It includes Chaucer."],
-     ["Early Modern English","Early Modern English is dated from about 1500 to 1700."],
+     ["Old English","Old English is earlier. It’s dated from about 450 to 1100."],
+     ["Middle English","Chaucer wrote in this period."],
+     ["Early Modern English","Early Modern English is later. It’s dated from about 1500 to 1700."],
      ["Modern English","Modern English is dated from about 1700 to now."]]),
    Q("e6u2-q02","e6u2-l1",1,"Which group of speakers gave English the pronouns *they, them* and *their*?",2,[
-     ["Celtic speakers of Roman Britain","Celtic left few everyday words."],
-     ["Latin-speaking missionaries","Latin gave church and school words."],
-     ["Norse-speaking settlers","Right. The Danelaw settlers spoke Old Norse."],
-     ["Norman French rulers","French gave law and government words."]]),
+     ["Celtic speakers of Roman Britain","Celtic speakers left few everyday words in English."],
+     ["Latin-speaking missionaries","Latin gave English words for the church and for school."],
+     ["Norse-speaking settlers","These settlers lived in the Danelaw and spoke Old Norse."],
+     ["Norman French rulers","French gave English words for law and government."]]),
    Q("e6u2-q03","e6u2-l1",2,"Which statement about the Norman Conquest of 1066 is the most accurate?",3,[
-     ["Everyone in England switched to French, and English was not spoken again for centuries.","Most people kept speaking English."],
-     ["English stopped being a written language.","English was written less often, but it was still written."],
-     ["French and English grammar became the same.","The two languages remained different."],
-     ["French became the language of power, and English borrowed many French words.","Right. French was the language of the court and law, while most people kept speaking English and borrowed thousands of French words."]]),
+     ["Everyone in England switched to French, and English was not spoken again for centuries.","Most people in England kept speaking English after 1066."],
+     ["English stopped being a written language.","People wrote English less often, but they didn’t stop writing it."],
+     ["French and English grammar became the same.","French and English stayed two different languages."],
+     ["French became the language of power, and English borrowed many French words.","French was the language of the court and the law. Most people kept speaking English and borrowed thousands of French words."]]),
    Q("e6u2-q04","e6u2-l1",1,"What did the Great Vowel Shift change?",0,[
-     ["The pronunciation of long vowels, over about 1400 to 1700","Right. The spelling did not change with it."],
-     ["The spelling of every word in the 1800s","The shift changed sounds, not spelling."],
-     ["The grammar of verbs in the 1100s","It was a change in vowels."],
-     ["The alphabet","The alphabet did not change."]]),
+     ["The pronunciation of long vowels, over about 1400 to 1700","Only the sounds changed. The spelling stayed the same, so the two often don’t match today."],
+     ["The spelling of every word in the 1800s","The shift changed how people said words, not how they spelled them."],
+     ["The grammar of verbs in the 1100s","The Great Vowel Shift was a change in vowels, not in grammar."],
+     ["The alphabet","The alphabet stayed the same during the Great Vowel Shift."]]),
    Q("e6u2-q05","e6u2-l1",1,"Who set up a printing press at Westminster in 1476?",1,[
-     ["Geoffrey Chaucer","Chaucer wrote in the late 1300s."],
-     ["William Caxton","Right. Caxton’s press helped to spread a London-based spelling."],
-     ["Robert Cawdrey","Cawdrey published a word list in 1604."],
-     ["William Shakespeare","Shakespeare lived from 1564 to 1616."]]),
+     ["Geoffrey Chaucer","Geoffrey Chaucer wrote in the late 1300s, so he lived too early."],
+     ["William Caxton","Caxton’s press helped to spread a spelling that was based on London English."],
+     ["Robert Cawdrey","Robert Cawdrey published a word list in 1604, so he came later."],
+     ["William Shakespeare","William Shakespeare lived from 1564 to 1616, so he came later."]]),
    Q("e6u2-q06","e6u2-l1",2,"Sara says: “English is a Germanic language, so almost all its words come from Germanic sources.” What is the best reply?",2,[
-     ["“Yes. Borrowed words are rare in English, and most of them are names of foods.”","English borrowed thousands of words."],
-     ["“No. English has no Germanic words.”","The oldest and most common words are Germanic."],
-     ["“Its grammar and common words are Germanic, but it has borrowed widely.”","Right. English is Germanic in its basic grammar and most common words, and it has also borrowed thousands of words from Latin, Norse, French and other languages."],
-     ["“It depends on the speaker.”","This is a fact about the language’s history, not about one speaker."]]),
+     ["“Yes. Borrowed words are rare in English, and most of them are names of foods.”","Borrowed words aren’t rare. English has taken in thousands of them."],
+     ["“No. English has no Germanic words.”","English has many Germanic words, and they include its oldest and most common ones."],
+     ["“Its grammar and common words are Germanic, but it has borrowed widely.”","Sara is right about the basic grammar and the most common words. But English has also borrowed thousands of words from Latin, Norse, French and other languages."],
+     ["“It depends on the speaker.”","The question is about the history of English, so the answer doesn’t depend on one speaker."]]),
    Q("e6u2-q07","e6u2-l1",2,"What did the Statute of Pleading (1362) say?",0,[
-     ["Court cases should be argued in English, although records were still kept in Latin.","Right. The law wanted people to understand their own court cases."],
-     ["English was banned in court.","The law did the opposite."],
-     ["All books must be printed in English.","Printing did not reach England until 1476."],
-     ["The king must speak French.","The law is about the language of court proceedings."]]),
+     ["Court cases should be argued in English, although records were still kept in Latin.","The law wanted people to understand their own court cases, and most of them spoke English."],
+     ["English was banned in court.","The Statute did the opposite and supported English in court."],
+     ["All books must be printed in English.","The law can’t be about printed books, because printing didn’t reach England until 1476."],
+     ["The king must speak French.","The Statute is about the language of court cases, not about the king."]]),
    Q("e6u2-q08","e6u2-l1",3,"A tour guide says: “Americans say *r* after a vowel, as in *car*, because their English is frozen in the 1600s.” Which reply is the most accurate?",1,[
-     ["“Yes. Nothing has changed in American English since the settlers arrived in 1607.”","American English has kept changing."],
-     ["“That *r* is an older feature that many accents in England later lost.”","Right. Around 1600 most English speakers pronounced that *r*, and many accents in England later lost it. American English also kept changing in other ways, so it is not frozen."],
-     ["“No one pronounced that *r* in England in 1600.”","Most speakers did."],
-     ["“American English borrowed the *r* from French.”","This is not the explanation."]]),
+     ["“Yes. Nothing has changed in American English since the settlers arrived in 1607.”","American English has kept changing since 1607."],
+     ["“That *r* is an older feature that many accents in England later lost.”","Around 1600, most English speakers pronounced that *r*, and many accents in England later lost it. American English has kept changing in other ways, so it isn’t frozen."],
+     ["“No one pronounced that *r* in England in 1600.”","In 1600, most speakers in England did pronounce that *r*."],
+     ["“American English borrowed the *r* from French.”","American English didn’t get this *r* from French."]]),
    Q("e6u2-q09","e6u2-l1",3,"A learner asks which words in a text are the “real English”. The text has *house, water* (Old English), *egg, sky* (Norse) and *court, jury* (French). What is the best reply?",3,[
-     ["Only the Old English words are real English.","Words that English borrowed are now part of English."],
-     ["Only the French words, because they are more formal and educated.","Formality does not decide it."],
-     ["Only the Norse words, because they are old.","Age does not decide it."],
-     ["All of them. Borrowed words become part of English.","Right. English is a mixed language, and borrowing is how it has grown."]]),
+     ["Only the Old English words are real English.","When English borrows a word, the word becomes part of English."],
+     ["Only the French words, because they are more formal and educated.","A word doesn’t have to be formal to be real English."],
+     ["Only the Norse words, because they are old.","The age of a word doesn’t decide whether it’s real English."],
+     ["All of them. Borrowed words become part of English.","English is a mixed language, and it has grown by borrowing words."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u2-q10","e6u2-l2",1,"Which place was the first lasting English settlement in North America (1607)?",2,[
-     ["Plymouth","Plymouth was founded in 1620."],
-     ["Roanoke","Roanoke failed in the 1580s."],
-     ["Jamestown","Right. Jamestown, Virginia, was founded in 1607, after the failed attempt at Roanoke."],
-     ["Sydney Cove","Sydney Cove is in Australia."]]),
+     ["Plymouth","Plymouth came later. It was founded in 1620."],
+     ["Roanoke","The settlement at Roanoke failed in the 1580s, so it didn’t last."],
+     ["Jamestown","Jamestown, Virginia, was founded in 1607, after the failed attempt at Roanoke."],
+     ["Sydney Cove","Sydney Cove isn’t in North America. It’s in Australia."]]),
    Q("e6u2-q11","e6u2-l2",1,"The Treaty of Waitangi was signed in…",1,[
-     ["1788","1788 is the year of the First Fleet in Australia."],
-     ["1840","Right. 6 February 1840."],
-     ["1907","1907 is when New Zealand became a dominion."],
-     ["1947","1947 is when New Zealand adopted the Statute of Westminster."]]),
+     ["1788","In 1788, the First Fleet arrived in Australia."],
+     ["1840","The Treaty of Waitangi was signed on 6 February 1840."],
+     ["1907","In 1907, New Zealand became a dominion."],
+     ["1947","In 1947, New Zealand adopted the Statute of Westminster."]]),
    Q("e6u2-q12","e6u2-l2",2,"Which statement about Australia before British settlement is accurate?",2,[
-     ["It was uninhabited.","Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years."],
-     ["Its people all spoke a single language across the whole continent.","About 250 languages were spoken, and estimates vary."],
-     ["Many peoples lived there and spoke about 250 languages.","Right. Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years. Estimates of the number of languages vary."],
-     ["Its people spoke only English.","English arrived in 1788."]]),
+     ["It was uninhabited.","Australia wasn’t empty. Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years."],
+     ["Its people all spoke a single language across the whole continent.","People in Australia spoke about 250 languages, and estimates vary."],
+     ["Many peoples lived there and spoke about 250 languages.","Aboriginal and Torres Strait Islander peoples had lived there for more than 60,000 years. Estimates of the number of languages vary."],
+     ["Its people spoke only English.","English didn’t arrive in Australia until 1788."]]),
    Q("e6u2-q13","e6u2-l2",1,"What is a *settler colony*?",0,[
-     ["A colony where many people from the ruling country came to stay","Right. The settlers came to make a new home. The land already had Indigenous peoples."],
-     ["A colony ruled only by soldiers","A settler colony has many settlers, not only soldiers."],
-     ["A colony without Indigenous people","The lands already had Indigenous peoples."],
-     ["A trade port with no local population, used only by ships and merchants","This describes a trade colony."]]),
+     ["A colony where many people from the ruling country came to stay","The settlers came to make a new home, but Indigenous peoples already lived on the land."],
+     ["A colony ruled only by soldiers","Many of the people who came to a settler colony weren’t soldiers. They were settlers."],
+     ["A colony without Indigenous people","Indigenous peoples already lived on these lands."],
+     ["A trade port with no local population, used only by ships and merchants","A port like this belongs to a trade colony."]]),
    Q("e6u2-q14","e6u2-l2",1,"Who wrote about *new-dialect formation* in settler Englishes (2004)?",3,[
-     ["Braj Kachru","Kachru is known for the circles and the diaspora terms."],
-     ["Edgar Schneider","Schneider wrote the Dynamic Model."],
-     ["Jennifer Jenkins","Jenkins wrote about the Lingua Franca Core."],
-     ["Peter Trudgill","Right. Trudgill described how mixed dialects become a new variety over two or three generations."]]),
+     ["Braj Kachru","Braj Kachru is known for the circles of English and for the diaspora terms."],
+     ["Edgar Schneider","Edgar Schneider wrote the Dynamic Model."],
+     ["Jennifer Jenkins","Jennifer Jenkins wrote about the Lingua Franca Core."],
+     ["Peter Trudgill","Trudgill described how mixed dialects become a new variety over two or three generations."]]),
    Q("e6u2-q15","e6u2-l2",3,"Nao says: “The word *kangaroo* proves that Aboriginal languages changed English grammar.” What is the best reply?",1,[
-     ["“Yes. Every loanword changes grammar.”","Loanwords add vocabulary. They do not change grammar by themselves."],
-     ["“A loanword adds vocabulary. Australian English grammar is English grammar, with its own local features.”","Right. Loanwords such as *kangaroo* add vocabulary. They do not replace the grammar."],
-     ["“Kangaroo is not an Aboriginal word.”","It comes from an Aboriginal language."],
-     ["“Australian English has no loanwords.”","It has many."]]),
+     ["“Yes. Every loanword changes grammar.”","A loanword adds to the vocabulary, but it doesn’t change the grammar by itself."],
+     ["“A loanword adds vocabulary. Australian English grammar is English grammar, with its own local features.”","English took the word *kangaroo* into its vocabulary, but the grammar stayed English."],
+     ["“Kangaroo is not an Aboriginal word.”","*Kangaroo* does come from an Aboriginal language."],
+     ["“Australian English has no loanwords.”","Australian English has many loanwords, and *kangaroo* is one of them."]]),
    Q("e6u2-q16","e6u2-l2",2,"Which statement about residential schools for Indigenous children in the US and Canada is accurate?",2,[
-     ["Indigenous families chose the schools, and children could use their own languages freely.","Children were taken from their families, and many were punished for speaking their languages."],
-     ["The schools closed in 1850.","The last federal residential school in Canada closed in 1996."],
-     ["Children were taken from their families, and many were punished for their languages.","Right. Governments and churches ran the schools, and many children were punished for speaking their own languages."],
-     ["The schools only existed in Australia.","Such schools existed in North America. Australia had its own policies."]]),
+     ["Indigenous families chose the schools, and children could use their own languages freely.","Children were taken from their families, and many were punished for speaking their own languages."],
+     ["The schools closed in 1850.","The schools were open much longer than that. The last federal residential school in Canada closed in 1996."],
+     ["Children were taken from their families, and many were punished for their languages.","Governments and churches ran these schools. Many children were punished there for speaking their own languages."],
+     ["The schools only existed in Australia.","Schools like these existed in North America. Australia had its own policies."]]),
    Q("e6u2-q17","e6u2-l2",2,"Which list of events is in the correct order?",3,[
-     ["First Fleet, Jamestown, US independence","Jamestown (1607) is before the First Fleet (1788)."],
-     ["US independence, Jamestown, First Fleet","Jamestown is before US independence (1776)."],
-     ["Treaty of Waitangi, First Fleet, Jamestown","Jamestown is the earliest, and the First Fleet is before the Treaty."],
-     ["Jamestown, US independence, First Fleet, Treaty of Waitangi","Right: 1607, 1776, 1788, 1840."]]),
+     ["First Fleet, Jamestown, US independence","Jamestown (1607) should come before the First Fleet (1788)."],
+     ["US independence, Jamestown, First Fleet","Jamestown (1607) should come before US independence (1776)."],
+     ["Treaty of Waitangi, First Fleet, Jamestown","Jamestown is the earliest of the three, and the First Fleet came before the Treaty."],
+     ["Jamestown, US independence, First Fleet, Treaty of Waitangi","The dates are 1607 for Jamestown, 1776 for US independence, 1788 for the First Fleet and 1840 for the Treaty."]]),
    Q("e6u2-q18","e6u2-l2",3,"Which sentence about English in South Africa is accurate?",1,[
-     ["English is the only official language used in government, schools and courts.","South Africa has twelve official languages: eleven from 1996, and South African Sign Language from 2023."],
-     ["It is one of twelve official languages, and a minority speak it at home.","Right. English is widely used in business, government and the media, but only a minority of South Africans speak it at home."],
-     ["English is not used in government.","English is widely used in government."],
-     ["English arrived with the Dutch in 1652.","The Dutch arrived in 1652. British control came in 1806."]]),
+     ["English is the only official language used in government, schools and courts.","South Africa has twelve official languages. Eleven have been official since 1996, and South African Sign Language joined them in 2023."],
+     ["It is one of twelve official languages, and a minority speak it at home.","People use English widely in business, government and the media, but only a minority of South Africans speak it at home."],
+     ["English is not used in government.","The South African government uses English widely."],
+     ["English arrived with the Dutch in 1652.","The Dutch arrived in 1652, but they didn’t bring English. British control came in 1806."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u2-q19","e6u2-l3",1,"When did Ghana become independent?",1,[
-     ["15 August 1947","This is India’s date."],
-     ["6 March 1957","Right. Ghana became independent on 6 March 1957."],
-     ["1 October 1960","This is Nigeria’s date."],
-     ["9 August 1965","This is Singapore’s date."]]),
+     ["15 August 1947","India became independent on 15 August 1947."],
+     ["6 March 1957","Ghana became independent in 1957, three years before Nigeria."],
+     ["1 October 1960","Nigeria became independent on 1 October 1960."],
+     ["9 August 1965","Singapore became independent on 9 August 1965."]]),
    Q("e6u2-q20","e6u2-l3",1,"When did the Philippines become independent from the United States?",0,[
-     ["4 July 1946","Right. Since 1962 the country celebrates on 12 June."],
-     ["12 June 1898","This is the date of the 1898 declaration, not of independence from the US."],
-     ["10 December 1898","This is the date of the Treaty of Paris."],
-     ["15 August 1947","This is India’s date."]]),
+     ["4 July 1946","The country became independent from the US on this day in 1946. Since 1962, though, people there have celebrated independence on 12 June."],
+     ["12 June 1898","The Philippines declared independence on this day in 1898, but the country didn’t become independent from the US then."],
+     ["10 December 1898","The Treaty of Paris was signed on 10 December 1898."],
+     ["15 August 1947","India became independent on 15 August 1947."]]),
    Q("e6u2-q21","e6u2-l3",2,"What was Macaulay’s *Minute on Indian Education* (1835) about?",2,[
-     ["A plan to ban English in Indian schools","The Minute supported English."],
-     ["A plan to make Persian the main language of schools and courts","The government replaced Persian in the courts in 1837."],
-     ["An argument for spending education money on English","Right. Macaulay argued that the money should go to teaching English, to make a class of Indians who would work for the colonial government."],
-     ["A plan for Indian independence","The Minute was a colonial education policy."]]),
+     ["A plan to ban English in Indian schools","Macaulay didn’t want to ban English. His Minute supported it."],
+     ["A plan to make Persian the main language of schools and courts","The Minute didn’t support Persian, and in 1837 the government replaced Persian in the courts."],
+     ["An argument for spending education money on English","Macaulay argued that the money should go to teaching English. He wanted to make a class of Indians who would work for the colonial government."],
+     ["A plan for Indian independence","The Minute was part of colonial education policy, so it wasn’t a plan for independence."]]),
    Q("e6u2-q22","e6u2-l3",1,"Which country became independent on 9 August 1965?",3,[
-     ["India","India became independent in 1947."],
-     ["Nigeria","Nigeria became independent in 1960."],
-     ["Ghana","Ghana became independent in 1957."],
-     ["Singapore","Right. It left the federation of Malaysia."]]),
+     ["India","India became independent earlier, in 1947."],
+     ["Nigeria","Nigeria became independent earlier, in 1960."],
+     ["Ghana","Ghana became independent earlier, in 1957."],
+     ["Singapore","On that day, Singapore left the federation of Malaysia."]]),
    Q("e6u2-q23","e6u2-l3",2,"Why is it wrong to say that English is the first language of most people in India?",1,[
-     ["Because English is banned in India.","English is an official language."],
-     ["English reached a minority through schools and government.","Right. Most people in India have other first languages, and English is an additional language for those who use it."],
+     ["Because English is banned in India.","English isn’t banned in India. It’s an official language there."],
+     ["English reached a minority through schools and government.","Most people in India have other first languages. For those who use English, it’s an additional language."],
      ["Because Indian people cannot learn English.","Many Indians use English well."],
-     ["Because India was never ruled by Britain or by any British company.","India was ruled by the East India Company and then the Crown."]]),
+     ["Because India was never ruled by Britain or by any British company.","The East India Company ruled India first, and then the British Crown did."]]),
    Q("e6u2-q24","e6u2-l3",2,"Which statement about Amritsar in April 1919 is accurate?",0,[
-     ["British-led troops fired on an unarmed crowd, and the official British figure was 379 killed.","Right. Indian estimates are higher."],
-     ["It was a peaceful meeting that ended without injuries.","Troops fired on the crowd."],
-     ["It happened in 1947.","It happened in 1919."],
-     ["It happened in Nigeria.","It happened in India."]]),
+     ["British-led troops fired on an unarmed crowd, and the official British figure was 379 killed.","The official British figure is 379, but Indian estimates are higher."],
+     ["It was a peaceful meeting that ended without injuries.","The meeting didn’t end peacefully, because troops fired on the crowd."],
+     ["It happened in 1947.","The shooting happened in 1919, not in 1947."],
+     ["It happened in Nigeria.","Amritsar is in India, not in Nigeria."]]),
    Q("e6u2-q25","e6u2-l3",3,"Gabriela asks why many people in the Philippines are comfortable studying in English. Which answer is the most accurate?",2,[
-     ["English was always the main language in all the islands.","Many languages are spoken, and Filipino and English are official."],
-     ["The Japanese government introduced English there during the occupation of 1942.","Japan occupied the country from 1942 to 1945, and English schools began earlier, in 1901."],
-     ["US colonial rule opened English-medium public schools in 1901.","Right. English has been a language of school since 1901, and it stayed official after independence, together with Filipino."],
-     ["English was brought by the Spanish in the 1500s.","Spain brought Spanish."]]),
+     ["English was always the main language in all the islands.","People in the Philippines speak many languages. Today, Filipino and English are both official."],
+     ["The Japanese government introduced English there during the occupation of 1942.","Japan occupied the country from 1942 to 1945, but English schools began much earlier, in 1901."],
+     ["US colonial rule opened English-medium public schools in 1901.","Schools in the Philippines have used English since 1901. It stayed official after independence, together with Filipino."],
+     ["English was brought by the Spanish in the 1500s.","The Spanish brought their own language, not English."]]),
    Q("e6u2-q26","e6u2-l3",2,"Which is a reason many countries kept English after independence?",1,[
-     ["English is the first language of most of their citizens.","It is the first language of a minority."],
-     ["Many local languages were in use, and English favored no single group.","Right. English was also already used in law and education. People still debate whether it is really neutral."],
-     ["No other language can be used in a law court.","Other languages can be used."],
-     ["The old colonial government ordered them to keep it in law and schools.","Governments made their own choices."]]),
+     ["English is the first language of most of their citizens.","In most of these countries, only a minority speak English as their first language."],
+     ["Many local languages were in use, and English favored no single group.","The law and the schools were already using English too. People still debate whether it’s really neutral."],
+     ["No other language can be used in a law court.","A court can use other languages as well."],
+     ["The old colonial government ordered them to keep it in law and schools.","The new governments made their own choices."]]),
    Q("e6u2-q27","e6u2-l3",2,"Which statement about Indonesia is accurate?",3,[
-     ["It was a British colony and chose English as its national language.","It was a Dutch colony, and it chose Indonesian."],
-     ["It has no national language.","It has a national language, Indonesian."],
-     ["It chose Tagalog as its national language.","Tagalog is the basis of Filipino."],
-     ["It was a Dutch colony and chose a Malay-based national language, Indonesian.","Right. Indonesia chose Indonesian, so English did not become its national language."]]),
+     ["It was a British colony and chose English as its national language.","Indonesia was a Dutch colony, and it chose Indonesian."],
+     ["It has no national language.","Indonesia does have a national language, Indonesian."],
+     ["It chose Tagalog as its national language.","Tagalog is the basis of Filipino, so it belongs to a different country."],
+     ["It was a Dutch colony and chose a Malay-based national language, Indonesian.","Because Indonesia chose Indonesian, English didn’t become its national language."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u2-q28","e6u2-l4",1,"What are Schneider’s five phases, in order?",2,[
-     ["Nativization, foundation, differentiation, exonormative stabilization, endonormative stabilization","This order is wrong. Foundation comes first."],
-     ["Foundation, nativization, exonormative stabilization, differentiation, endonormative stabilization","Nativization comes after exonormative stabilization."],
-     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","Right. The norm moves from outside (exonormative) to inside (endonormative), and then varieties appear within the country."],
-     ["Foundation, exonormative stabilization, endonormative stabilization, nativization, differentiation","Nativization comes before endonormative stabilization."]]),
+     ["Nativization, foundation, differentiation, exonormative stabilization, endonormative stabilization","Foundation should be the first phase in the list."],
+     ["Foundation, nativization, exonormative stabilization, differentiation, endonormative stabilization","Nativization is too early in this list. It comes after exonormative stabilization."],
+     ["Foundation, exonormative stabilization, nativization, endonormative stabilization, differentiation","The norm comes from outside at first (exonormative) and later from inside (endonormative). After that, new varieties appear within the country."],
+     ["Foundation, exonormative stabilization, endonormative stabilization, nativization, differentiation","Nativization is too late in this list. It comes before endonormative stabilization."]]),
    Q("e6u2-q29","e6u2-l4",1,"What does *exonormative* mean?",0,[
-     ["Based on norms from outside the community","Right. *Exo-* means “outside”, so the norm comes from outside, usually from the old home country."],
-     ["Based on norms from inside the community","This is endonormative."],
-     ["Without any norms, so that anything is accepted","Exonormative means following outside norms."],
-     ["Based on norms of the largest city","Size does not decide it."]]),
+     ["Based on norms from outside the community","*Exo-* means “outside.” The norm usually comes from the old home country."],
+     ["Based on norms from inside the community","Norms from inside the community are called endonormative."],
+     ["Without any norms, so that anything is accepted","An exonormative community does follow norms, but they come from somewhere else."],
+     ["Based on norms of the largest city","The size of a city doesn’t matter for this term."]]),
    Q("e6u2-q30","e6u2-l4",2,"Which phase does Schneider treat as the central phase of the model?",2,[
-     ["Foundation","Foundation is the first phase."],
-     ["Exonormative stabilization","This phase keeps the outside norm."],
-     ["Nativization","Right. A new shared identity and many local features appear."],
-     ["Differentiation","This is the last phase."]]),
+     ["Foundation","Foundation is the first phase, when English has only just arrived."],
+     ["Exonormative stabilization","In this phase, people still follow the norm from outside."],
+     ["Nativization","In this phase, people start to share a new identity, and many local features appear."],
+     ["Differentiation","Differentiation is the last phase of the model."]]),
    Q("e6u2-q31","e6u2-l4",1,"Which book by Schneider (2007) presents the Dynamic Model in full?",1,[
-     ["*English as a Global Language*","This is by Crystal."],
-     ["*Postcolonial English: Varieties around the World*","Right. The book followed his 2003 article in the journal *Language*."],
-     ["*Linguistic Imperialism*","This is by Phillipson."],
-     ["*New-Dialect Formation*","This is by Trudgill."]]),
+     ["*English as a Global Language*","David Crystal wrote *English as a Global Language*."],
+     ["*Postcolonial English: Varieties around the World*","Schneider first published the model in an article in the journal *Language* in 2003, and this book followed."],
+     ["*Linguistic Imperialism*","Robert Phillipson wrote *Linguistic Imperialism*."],
+     ["*New-Dialect Formation*","Peter Trudgill wrote *New-Dialect Formation*."]]),
    Q("e6u2-q32","e6u2-l4",2,"Which is a sign of endonormative stabilization?",3,[
-     ["Teachers use British textbooks as the only model of good English","This is exonormative."],
-     ["Local forms are corrected as mistakes in school","This is exonormative."],
-     ["English has just arrived with the first traders","This is foundation."],
-     ["The country publishes its own dictionary of local English","Right. A local dictionary shows that the community now sets its own norm."]]),
+     ["Teachers use British textbooks as the only model of good English","If British textbooks are the only model, the country is still exonormative."],
+     ["Local forms are corrected as mistakes in school","If schools treat local forms as mistakes, the country is still exonormative."],
+     ["English has just arrived with the first traders","When English has just arrived, the country is in the foundation phase."],
+     ["The country publishes its own dictionary of local English","A dictionary of local English shows that the community now sets its own norm."]]),
    Q("e6u2-q33","e6u2-l4",2,"According to Schneider, what drives the changes between phases?",1,[
-     ["The number of English teachers who work in the country’s schools","Teachers matter, but they are not the main driver."],
-     ["How the groups see themselves and each other (identity)","Right. Schneider argues that language follows how the groups see themselves."],
-     ["The size of the country","Size does not decide it."],
-     ["The date of independence","Independence matters, but identity is central."]]),
+     ["The number of English teachers who work in the country’s schools","Teachers do matter, but they don’t drive the changes in Schneider’s model."],
+     ["How the groups see themselves and each other (identity)","Schneider argues that when the groups see themselves in a new way, their language follows."],
+     ["The size of the country","In Schneider’s model, the size of the country doesn’t decide this."],
+     ["The date of independence","Independence matters, but Schneider puts something else at the center."]]),
    Q("e6u2-q34","e6u2-l4",3,"Letters in a country’s newspapers complain that young people’s English is getting worse. Local pronunciations and grammar patterns are spreading. Which phase does this suggest?",2,[
-     ["Foundation","English has just arrived in this phase."],
-     ["Exonormative stabilization","Here, local forms are mostly seen as errors, and they are less widespread."],
-     ["Nativization","Right. This is the complaint tradition."],
-     ["Differentiation","Here, subgroups mark identity within a secure national identity."]]),
+     ["Foundation","In the foundation phase, English has only just arrived, so young people wouldn’t have local patterns yet."],
+     ["Exonormative stabilization","In this phase, local forms are less widespread, and most people see them as errors."],
+     ["Nativization","Local forms are spreading, and people complain about them. Letters like these are part of the complaint tradition."],
+     ["Differentiation","In this phase, the national identity is secure, and smaller groups within the country mark their own."]]),
    Q("e6u2-q35","e6u2-l4",3,"A student says: “A variety in Phase 5 is better English than a variety in Phase 2.” What is the best reply?",0,[
-     ["“The model describes change over time. It does not rank varieties.”","Right. A later phase is not a better English. The model describes how norms and identity change."],
-     ["“Yes. Later phases are always better.”","No phase ranks above another."],
-     ["“Phase 2 is better, because it follows British English.”","This also ranks varieties."],
-     ["“Nobody can say, because the model is not about English.”","The model is about English."]]),
+     ["“The model describes change over time. It does not rank varieties.”","The model describes how norms and identity change. A later phase doesn’t mean that the English is better."],
+     ["“Yes. Later phases are always better.”","The model doesn’t put any phase above another."],
+     ["“Phase 2 is better, because it follows British English.”","This reply ranks the varieties too, only the other way around."],
+     ["“Nobody can say, because the model is not about English.”","The model is about varieties of English, so this isn’t true."]]),
    Q("e6u2-q36","e6u2-l4",3,"Which setting does Schneider’s Dynamic Model fit **least** well?",3,[
-     ["Singapore","The model was applied to Singapore."],
-     ["The United States","The model was applied to the United States."],
-     ["Nigeria, a former British colony with many languages","The model fits postcolonial settings."],
-     ["Japan, where English has no colonial history","Right. English is a foreign language in Japan, and the model is built for postcolonial settings."]]),
+     ["Singapore","Schneider’s model has been applied to Singapore."],
+     ["The United States","Schneider’s model has been applied to the United States."],
+     ["Nigeria, a former British colony with many languages","Nigeria is a former colony, and the model fits postcolonial settings."],
+     ["Japan, where English has no colonial history","Schneider built the model for postcolonial settings, and in Japan English is a foreign language."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u2-q37","e6u2-l5",1,"Which of these words did English take from Japanese?",2,[
-     ["mansion","Japanese took *manshon* from English."],
-     ["salary","Japanese took *sarariiman* from English."],
-     ["karaoke","Right. *Karaoke* came into English from Japanese."],
-     ["smartphone","Japanese made *sumaho* from English."]]),
+     ["mansion","The borrowing went the other way. Japanese took *manshon* from English."],
+     ["salary","The borrowing went the other way. Japanese took *sarariiman* from English."],
+     ["karaoke","*Karaoke* was a Japanese word first, and then English borrowed it."],
+     ["smartphone","The borrowing went the other way. Japanese made *sumaho* from the English word."]]),
    Q("e6u2-q38","e6u2-l5",1,"What is *language shift*?",1,[
-     ["A change in a speaker’s accent","This is accent change."],
-     ["A community’s gradual move to another language","Right. The community moves from its heritage language to another language, often over several generations."],
-     ["The borrowing of one word","This is borrowing."],
-     ["The spelling reform of a language by its government","This is spelling reform."]]),
+     ["A change in a speaker’s accent","If only a speaker’s accent changes, it’s called accent change."],
+     ["A community’s gradual move to another language","The community moves from its heritage language to another one, often over several generations."],
+     ["The borrowing of one word","When a language takes a word from another one, it’s called borrowing."],
+     ["The spelling reform of a language by its government","A government’s change to the spelling is called a spelling reform."]]),
    Q("e6u2-q39","e6u2-l5",2,"Which scholar argued in 1992 that the spread of English helps English-speaking countries and harms other languages?",3,[
-     ["David Crystal","Crystal described practical choices and the coexistence of languages."],
-     ["Jennifer Jenkins","Jenkins is known for the Lingua Franca Core."],
-     ["Edgar Schneider","Schneider is known for the Dynamic Model."],
-     ["Robert Phillipson","Right. The book is *Linguistic Imperialism*."]]),
+     ["David Crystal","David Crystal wrote about practical choices and about languages that exist side by side."],
+     ["Jennifer Jenkins","Jennifer Jenkins is known for the Lingua Franca Core."],
+     ["Edgar Schneider","Edgar Schneider is known for the Dynamic Model."],
+     ["Robert Phillipson","Phillipson makes this argument in his book *Linguistic Imperialism*."]]),
    Q("e6u2-q40","e6u2-l5",2,"Since 2020, in which elementary grades is English a formal subject in Japan?",1,[
-     ["Grades 1 and 2","Not in grades 1 and 2."],
-     ["Grades 5 and 6","Right. Foreign language activities start in grade 3."],
-     ["Only in secondary school","English has been a school subject earlier since 2020."],
-     ["Grades 3 and 4 as a formal graded subject","Grades 3 and 4 have foreign language activities."]]),
+     ["Grades 1 and 2","English isn’t a formal subject in grades 1 and 2."],
+     ["Grades 5 and 6","Children start earlier with foreign language activities, in grade 3, but the formal subject begins in grade 5."],
+     ["Only in secondary school","Since 2020, children in Japan have had English as a subject before secondary school."],
+     ["Grades 3 and 4 as a formal graded subject","Children in grades 3 and 4 have foreign language activities, not a formal graded subject."]]),
    Q("e6u2-q41","e6u2-l5",2,"What is *gairaigo*?",0,[
-     ["A Japanese word borrowed from another language, often English","Right. *Gairaigo* means words that came into Japanese from other languages."],
-     ["A Japanese word with no foreign origin","This is the opposite."],
-     ["A Japanese grammar rule","It is vocabulary."],
-     ["An English word that was borrowed from Japanese, such as *tsunami*","This is a loanword in English."]]),
+     ["A Japanese word borrowed from another language, often English","*Gairaigo* are words that came into Japanese from other languages."],
+     ["A Japanese word with no foreign origin","*Gairaigo* means the opposite, because these words do come from other languages."],
+     ["A Japanese grammar rule","*Gairaigo* is about vocabulary, not grammar."],
+     ["An English word that was borrowed from Japanese, such as *tsunami*","*Tsunami* went from Japanese into English, so it’s a loanword in English."]]),
    Q("e6u2-q42","e6u2-l5",3,"In a family, the grandparents speak a heritage language, the parents speak both, and the grandchildren speak mostly English. What is the best description?",2,[
-     ["The grandchildren are not intelligent enough to learn the heritage language.","Intelligence is not the issue. Social conditions are."],
-     ["English alone causes this, in every case.","Other majority languages cause shift too, and schools and jobs also matter."],
-     ["A common pattern of language shift over three generations","Right. Schools, jobs and status push the shift, and families and communities can slow it."],
-     ["This pattern never happens.","It is a common pattern."]]),
+     ["The grandchildren are not intelligent enough to learn the heritage language.","The grandchildren’s intelligence has nothing to do with it. Social conditions cause this change."],
+     ["English alone causes this, in every case.","Other majority languages cause language shift too, and schools and jobs also matter."],
+     ["A common pattern of language shift over three generations","Schools, jobs and status push a family toward the majority language. Families and communities can slow the shift."],
+     ["This pattern never happens.","Many families go through this, so it’s a common pattern."]]),
    Q("e6u2-q43","e6u2-l5",3,"A news article says: “Soon everyone will speak English and all other languages will disappear.” What is the best evaluation?",1,[
      ["It is correct, because English is the best language.","No language is naturally the best."],
-     ["There is no evidence for it, and most people are multilingual.","Right. Many languages are growing, and language shift has many causes besides English."],
+     ["There is no evidence for it, and most people are multilingual.","Many languages are growing, so they aren’t all disappearing. Language shift also has many causes besides English."],
      ["It is correct, because the internet only uses English and nothing else.","The internet has content in very many languages."],
-     ["It is correct, because 100 percent of people already speak it.","Most people do not speak English."]]),
+     ["It is correct, because 100 percent of people already speak it.","Most people in the world don’t speak English."]]),
    Q("e6u2-q44","e6u2-l5",2,"In Kachru’s terms, where does Japan belong?",3,[
-     ["The inner circle","The inner circle includes the UK and the US, where English is a first language."],
-     ["The outer circle","The outer circle has a colonial past, with English used in government and schools."],
-     ["Outside all circles","Kachru places foreign-language countries in the expanding circle."],
-     ["The expanding circle","Right. English is a foreign language, with no official status."]]),
+     ["The inner circle","In the inner circle, English is a first language. The UK and the US are two examples."],
+     ["The outer circle","Countries in the outer circle have a colonial past, and their governments and schools use English."],
+     ["Outside all circles","Kachru doesn’t leave these countries out. He places countries where English is a foreign language in the expanding circle."],
+     ["The expanding circle","English is a foreign language in Japan and has no official status there."]]),
    Q("e6u2-q45","e6u2-l5",2,"Which statement about the early internet is accurate?",0,[
-     ["It was built mostly in the United States, using the English alphabet.","Right. Unicode later made it possible to write most scripts."],
-     ["It was built in Japan and used Japanese characters before any other script.","It was built mostly in the United States."],
-     ["It could never be used for any other language.","Unicode and other systems later made it possible."],
-     ["It had no connection to English.","Early systems used the English alphabet and English words."]])
+     ["It was built mostly in the United States, using the English alphabet.","Unicode came later and made it possible to write most scripts."],
+     ["It was built in Japan and used Japanese characters before any other script.","The early internet was built mostly in the United States, not in Japan."],
+     ["It could never be used for any other language.","Unicode and other systems later made it possible to use other languages."],
+     ["It had no connection to English.","English was there from the start. Early systems used the English alphabet and English words."]])
   ]
 });
 })();

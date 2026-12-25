@@ -30,76 +30,76 @@ ICA.addUnit({
 ],
   cpBank:[
     {id:"t2u13-cp01", lesson:"t2u13-l1", level:1, q:"Which sentence describes the way of working in this unit?", options:[
-        {t:"The tool decides, and you look at how the result feels", why:"This is close to vibe coding. Here the person decides and reads."},
-        {t:"You decide, the tool writes, you read and test", ok:true, why:"The writing is handed over. The judging isn’t."},
-        {t:"You write, and the tool decides if the code is good", why:"The decision about good and bad stays with you."},
-        {t:"The tool writes and tests, and you publish the result", why:"Then nobody has checked what the tool did."}
+        {t:"The tool decides, and you look at how the result feels", why:"That would be close to vibe coding. In this unit, a person makes the decisions and reads the code."},
+        {t:"You decide, the tool writes, you read and test", ok:true, why:"You hand over the writing, but you still judge the result yourself."},
+        {t:"You write, and the tool decides if the code is good", why:"In this unit, the tool does the writing, and you decide if the code is good."},
+        {t:"The tool writes and tests, and you publish the result", why:"If you publish at that point, nobody has checked what the tool did."}
       ]},
     {id:"t2u13-cp02", lesson:"t2u13-l2", level:1, q:"Which line belongs on the never list of a reading diary?", options:[
-        {t:"Show the number of pages for each month as a chart", why:"This is an extra feature that can wait."},
-        {t:"Let people choose between a light and a dark theme", why:"This is about taste, not about harm."},
-        {t:"Sort the books by title, author or date", why:"This is a normal feature. It goes under “What it does”."},
-        {t:"Show a person’s notes to anyone else", ok:true, why:"This would break a promise to the person who writes them."}
+        {t:"Show the number of pages for each month as a chart", why:"A chart would be an extra feature, and it can wait."},
+        {t:"Let people choose between a light and a dark theme", why:"Light or dark is a question of taste. Neither one can harm anybody."},
+        {t:"Sort the books by title, author or date", why:"Sorting is a normal feature, so it goes under “What it does”."},
+        {t:"Show a person’s notes to anyone else", ok:true, why:"People write their notes for themselves. Showing them to others would break a promise."}
       ]},
     {id:"t2u13-cp03", lesson:"t2u13-l3", level:1, q:"When should you make a commit while you work with an AI tool?", options:[
-        {t:"After a step has passed your checks", ok:true, why:"Then each commit is a version you can trust."},
-        {t:"As soon as the tool says that it has finished", why:"The message comes before your checks."},
-        {t:"Once a day, with everything from that day", why:"Several steps in one commit can’t be undone one by one."},
-        {t:"Only when the whole app is ready to publish", why:"Until then, there would be nothing to go back to."}
+        {t:"After a step has passed your checks", ok:true, why:"If you only commit after your checks, each commit is a version you can trust."},
+        {t:"As soon as the tool says that it has finished", why:"When the tool says that it has finished, you haven’t checked anything yet."},
+        {t:"Once a day, with everything from that day", why:"If one commit holds several steps, you can’t undo them one by one."},
+        {t:"Only when the whole app is ready to publish", why:"If you wait that long, you have no earlier version to go back to when something breaks."}
       ]},
     {id:"t2u13-cp04", lesson:"t2u13-l4", level:2, q:"You asked for bigger buttons. The message says: “Done. I also simplified the form.” The diff shows that the line `<label for=\"city\">City</label>` was removed. What is the best answer?", options:[
-        {t:"Keep all of it, because a shorter form is easier to fill in", why:"People who use a screen reader no longer hear what the field is for."},
-        {t:"Refuse all of it, and ask for the bigger buttons again", why:"The buttons are fine. You can refuse one part only."},
-        {t:"Keep the buttons, and ask for the label back", ok:true, why:"The good part stays, and the lost part returns."},
-        {t:"Add a new label by hand somewhere above the form", why:"This may work, but then two changes are mixed, and the old line was right."}
+        {t:"Keep all of it, because a shorter form is easier to fill in", why:"Without the label, people who use a screen reader no longer hear what the field is for."},
+        {t:"Refuse all of it, and ask for the bigger buttons again", why:"There’s nothing wrong with the buttons. You can refuse just one part of a change."},
+        {t:"Keep the buttons, and ask for the label back", ok:true, why:"You keep the part you asked for, and the label that got lost comes back."},
+        {t:"Add a new label by hand somewhere above the form", why:"This may work, but it mixes two changes, and there was nothing wrong with the old line."}
       ]},
     {id:"t2u13-cp05", lesson:"t2u13-l5", level:2, q:"A habit tracker counts days in a row. It uses `new Date(\"2026-05-01\")`. Friends in Chile and Canada say that their count is one day behind. Everyone in Korea is happy. What should you ask for?", options:[
-        {t:"Dates built from year, month and day, in local time", ok:true, why:"West of UTC, the date as text falls on the day before."},
-        {t:"A setting in which people type their country", why:"The device already knows its time zone. The code has to use it."},
-        {t:"A message that tells people to correct their clock", why:"Their clocks are right. The reading of the date isn’t."},
-        {t:"One extra day for everyone in the Americas", why:"This would repair one number and break others."}
+        {t:"Dates built from year, month and day, in local time", ok:true, why:"A date written as text like this is read as midnight in UTC. West of UTC, it’s still the day before at that moment."},
+        {t:"A setting in which people type their country", why:"The device already knows its time zone, so people don’t need to type anything. The code has to use it."},
+        {t:"A message that tells people to correct their clock", why:"Their clocks are right. The app reads the date in the wrong way."},
+        {t:"One extra day for everyone in the Americas", why:"An extra day would repair the count for some people and break it for others."}
       ]},
     {id:"t2u13-cp06", lesson:"t2u13-l6", level:2, q:"You search the code of your AI-written poem app for `http`. You find `<link href=\"https://fonts.example/style.css\">`. Your brief says: no outside fonts. What is the problem with it?", options:[
-        {t:"The page looks different from what the brief describes", why:"It may look nice. The brief’s rule is about something else."},
-        {t:"Each visitor’s browser contacts a company you didn’t choose", ok:true, why:"The visit itself is then known at that address."},
-        {t:"The font can read all the poems on the page and change them", why:"A style sheet isn’t a script. The rule still has a good reason."},
-        {t:"Links that start with `http` don’t work in published apps", why:"They do work, and that is why you have to look for them."}
+        {t:"The page looks different from what the brief describes", why:"The page may look different, but the brief’s rule about fonts has another reason."},
+        {t:"Each visitor’s browser contacts a company you didn’t choose", ok:true, why:"To load the style sheet, each browser contacts that address, so the company there learns about the visit."},
+        {t:"The font can read all the poems on the page and change them", why:"A style sheet isn’t a script, so it can’t do that. There’s still a good reason for the rule."},
+        {t:"Links that start with `http` don’t work in published apps", why:"Links like this do work in published apps, and that’s why you have to look for them."}
       ]},
     {id:"t2u13-cp07", lesson:"t2u13-l7", level:2, q:"Two fixes for a wrong total have failed. The first one rounded the number. The second one rounded it earlier. What is the most useful next message?", options:[
-        {t:"“Round it in a third place, and test it well this time.”", why:"It is the same idea for the third time."},
-        {t:"“The total is still wrong. You said that it was fixed.”", why:"It is true, but it contains nothing new."},
-        {t:"“Please write the whole app again, without this mistake.”", why:"This gives you a full app to check, and the cause is still unknown."},
-        {t:"“List three possible causes and a test for each. Change nothing.”", ok:true, why:"It leaves the old idea and looks for the cause."}
+        {t:"“Round it in a third place, and test it well this time.”", why:"Rounding has already failed twice, and this message asks for the same idea a third time."},
+        {t:"“The total is still wrong. You said that it was fixed.”", why:"You’re right to say so, but the message gives the tool no new information."},
+        {t:"“Please write the whole app again, without this mistake.”", why:"You’d get a whole new app to check, and you still wouldn’t know the cause."},
+        {t:"“List three possible causes and a test for each. Change nothing.”", ok:true, why:"This message drops the idea that failed and starts looking for the cause."}
       ]},
     {id:"t2u13-cp08", lesson:"t2u13-l8", level:2, q:"You can explain your whole app except `sortByDate`. You want to share it with your choir. Which plan fits this unit?", options:[
-        {t:"Share it, because one function is only a small part of it", why:"If this function fails, you can’t repair it."},
-        {t:"Study the function, or write a simpler one, then share it", ok:true, why:"Then you can answer for every line."},
-        {t:"Remove dates from the app, so that nothing needs sorting", why:"This takes away something that the choir may need."},
-        {t:"Share it, and ask the choir to report strange dates", why:"Reports help, but you still couldn’t understand the cause."}
+        {t:"Share it, because one function is only a small part of it", why:"If this function fails one day, you won’t be able to repair it."},
+        {t:"Study the function, or write a simpler one, then share it", ok:true, why:"After that, you can explain every line of the app you share."},
+        {t:"Remove dates from the app, so that nothing needs sorting", why:"The choir may need the dates, so you’d be taking away something useful."},
+        {t:"Share it, and ask the choir to report strange dates", why:"Reports are helpful, but you still couldn’t understand what causes the strange dates."}
       ]},
     {id:"t2u13-cp09", lesson:"t2u13-l4", level:3, q:"Before a step, 18 tests passed. Now 17 pass, and the tool says: “One old test was out of date, so I removed it.” The brief hasn’t changed. What follows?", options:[
-        {t:"Nothing. 17 of 17 is as good as 18 of 18", why:"The number that passes is lower because less is being checked."},
-        {t:"The tool found a mistake in your brief", why:"If so, the brief should change first. Nobody has decided that."},
-        {t:"A rule may be broken now, and no test would show it", ok:true, why:"Put the test back, run it with the new code and compare with the brief."},
-        {t:"The other 17 tests are probably out of date too", why:"Nothing points to that. The question is about the missing one."}
+        {t:"Nothing. 17 of 17 is as good as 18 of 18", why:"All 17 tests pass, but the app is now checked in one place fewer than before."},
+        {t:"The tool found a mistake in your brief", why:"If the brief were wrong, you’d change the brief first. Nobody has decided to do that."},
+        {t:"A rule may be broken now, and no test would show it", ok:true, why:"The missing test may have protected a rule. Put it back, run it with the new code and compare with the brief."},
+        {t:"The other 17 tests are probably out of date too", why:"One removed test doesn’t tell you anything about the other 17. Look at the one that’s missing."}
       ]},
     {id:"t2u13-cp10", lesson:"t2u13-l6", level:3, q:"Your app for your own running times works well. Your club wants all 80 members to log in and see each other’s times and heart rates. What is the wisest first step?", options:[
-        {t:"Ask the tool to add accounts, in small steps with a commit after each", why:"Small steps are good, but you couldn’t judge whether the accounts are safe."},
-        {t:"Offer a page without accounts or health data, and ask an expert about the rest", ok:true, why:"The club gets something useful, and nobody’s data is at risk."},
-        {t:"Write a longer never list, so that the tool takes more care of the data", why:"A list guides the tool. It doesn’t show that the result is safe."},
-        {t:"Let ten members try it first, and add the other 70 if nobody complains", why:"People can’t notice that their data is open to others."}
+        {t:"Ask the tool to add accounts, in small steps with a commit after each", why:"Small steps are a good habit, but you still couldn’t judge whether the accounts are safe."},
+        {t:"Offer a page without accounts or health data, and ask an expert about the rest", ok:true, why:"The club gets something useful this way, and nobody’s data is at risk."},
+        {t:"Write a longer never list, so that the tool takes more care of the data", why:"A never list guides the tool, but it doesn’t show that the result is safe."},
+        {t:"Let ten members try it first, and add the other 70 if nobody complains", why:"If their data is open to others, the ten members won’t notice, so they won’t complain either."}
       ]},
     {id:"t2u13-cp11", lesson:"t2u13-l3", level:3, q:"After Step 6, an old feature is broken. The versions after Steps 1 to 5 are saved, and the feature works in the version of Step 5. What does this tell you, and what do you do?", options:[
-        {t:"Step 6 broke it. Compare its diff with Step 5", ok:true, why:"The mistake must be in the lines that changed between the two."},
-        {t:"Any step may have broken it. Read the whole app again", why:"The feature worked after Step 5, so the earlier steps are fine."},
-        {t:"The feature was never good. Remove it from the feature list", why:"It worked until Step 5. The list is what showed the problem."},
-        {t:"The commits are damaged. Start again from an empty folder", why:"Nothing points to damaged commits. They are helping you."}
+        {t:"Step 6 broke it. Compare its diff with Step 5", ok:true, why:"Step 5 still worked, so the mistake must be in the lines that changed between Step 5 and Step 6."},
+        {t:"Any step may have broken it. Read the whole app again", why:"The feature worked after Step 5, so you don’t need to search the earlier steps."},
+        {t:"The feature was never good. Remove it from the feature list", why:"The feature worked until Step 5, so it was fine. Your feature list helped you find the problem."},
+        {t:"The commits are damaged. Start again from an empty folder", why:"The commits work, because you could go back and see that Step 5 was fine. They’re helping you find the problem."}
       ]},
     {id:"t2u13-cp12", lesson:"t2u13-l8", level:3, q:"Someone says: “My AI version took 20 minutes. By hand it was five hours. So AI is 15 times faster.” The 20 minutes are the time until the first screen appeared. Nobody has tested it. What is wrong with the comparison?", options:[
-        {t:"Five hours is too long for an app by hand, so the number can’t be right", why:"It may well be right. The problem is on the other side."},
-        {t:"It would be better to compare the number of lines, because time depends on the computer", why:"Lines don’t show value, and most of the time here isn’t the computer’s."},
-        {t:"AI tools are never faster than people, so there must be a mistake somewhere", why:"They can be faster. A fair measure would show how much."},
-        {t:"One number ends at a finished app, the other at an unchecked first try", ok:true, why:"Reading, testing and repairs are missing from the 20 minutes."}
+        {t:"Five hours is too long for an app by hand, so the number can’t be right", why:"Five hours may well be right. Look at the other number, the 20 minutes."},
+        {t:"It would be better to compare the number of lines, because time depends on the computer", why:"The number of lines doesn’t show how useful an app is, and most of the time here isn’t the computer’s."},
+        {t:"AI tools are never faster than people, so there must be a mistake somewhere", why:"AI tools can be faster than people. You’d need a fair comparison to see how much."},
+        {t:"One number ends at a finished app, the other at an unchecked first try", ok:true, why:"The five hours end with a finished app. The 20 minutes leave out the reading, testing and repairs."}
       ]}
   ],
   lessons:[
@@ -242,47 +242,47 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l1-x1", after:1, type:"sort", q:"Who does each job in the way this unit works?", buckets:["The person", "The AI tool can do it"], items:[
-            {t:"Decide that borrowers’ names must stay on the device", b:0, why:"This is a promise to real people. Someone has to make it and keep it."},
-            {t:"Type a first version of the form", b:1, why:"This is routine code, and you can check it."},
-            {t:"Notice that someone can’t read the small text", b:0, why:"It takes a person who knows or watches the user."},
-            {t:"Suggest three ways to sort a list", b:1, why:"The tool can suggest. You choose."},
-            {t:"Decide if a change is good enough to keep", b:0, why:"The person who keeps the code answers for it."},
-            {t:"Write the same button again for another page", b:1, why:"Repeating a pattern is a good job for a tool."}
+            {t:"Decide that borrowers’ names must stay on the device", b:0, why:"This is a promise to real people, so a person has to make it and keep it."},
+            {t:"Type a first version of the form", b:1, why:"A form is routine code, and you can check it afterward."},
+            {t:"Notice that someone can’t read the small text", b:0, why:"Noticing this takes a person who knows the user or watches them."},
+            {t:"Suggest three ways to sort a list", b:1, why:"The tool can make suggestions, and then you choose one."},
+            {t:"Decide if a change is good enough to keep", b:0, why:"You’re the one who keeps the code, so you’re responsible for it."},
+            {t:"Write the same button again for another page", b:1, why:"The button already exists as a pattern, and a tool is good at repeating patterns."}
           ]},
         {id:"t2u13-l1-x2", after:3, type:"mcq", q:"In Round 1 of the session, why did “Drill” and “Ladder” not show the problem?", options:[
-            {t:"The mistake only appears after the page is reloaded", why:"Reloading empties this list, but it doesn’t cause the mistake."},
-            {t:"They were typed before the list was ready", why:"The list was ready. The two names appeared at once."},
-            {t:"They contain no characters that mean something in HTML", ok:true, why:"The signs `<` and `>` mark tags. Names without them look the same either way."},
-            {t:"They are too short for `innerHTML` to change them", why:"Length makes no difference. `<b>a</b>` is short and shows the problem."}
+            {t:"The mistake only appears after the page is reloaded", why:"Reloading does empty this list, but it isn’t the cause of the mistake."},
+            {t:"They were typed before the list was ready", why:"Both names appeared at once, so the list was ready."},
+            {t:"They contain no characters that mean something in HTML", ok:true, why:"The signs `<` and `>` mark tags in HTML. A name without them looks the same either way."},
+            {t:"They are too short for `innerHTML` to change them", why:"The length makes no difference. `<b>a</b>` is short, and it does show the problem."}
           ]},
         {id:"t2u13-l1-x3", after:4, type:"spot", q:"This is part of another AI-written script for a guest list. Tap the parts that treat typed text as HTML.", ask:"is unsafe", mono:true, parts:[
-            {t:"const name = box.value.trim();", flag:false, why:"Reading the box and removing spaces is safe."},
+            {t:"const name = box.value.trim();", flag:false, why:"This line only reads the box and removes extra spaces, so it’s safe."},
             "\n",
-            {t:"row.innerHTML = `<td>${name}</td>`;", flag:true, why:"The typed name becomes part of HTML."},
+            {t:"row.innerHTML = `<td>${name}</td>`;", flag:true, why:"This line puts the typed name into the page as HTML, so tags in the name would work as tags."},
             "\n",
-            {t:"count.textContent = guests.length;", flag:false, why:"This is a number, shown as text."},
+            {t:"count.textContent = guests.length;", flag:false, why:"The number of guests is only a number, and `textContent` shows it as text."},
             "\n",
-            {t:"title.innerHTML = \"Guest: \" + name;", flag:true, why:"There is no tag in the code, but the name may contain one."},
+            {t:"title.innerHTML = \"Guest: \" + name;", flag:true, why:"You can’t see a tag in this line, but the name that somebody types may contain one."},
             "\n",
-            {t:"note.textContent = name;", flag:false, why:"`textContent` shows the characters as typed."}
+            {t:"note.textContent = name;", flag:false, why:"`textContent` shows the characters just as they were typed."}
           ]},
         {id:"t2u13-l1-x4", after:6, type:"order", q:"Put the four checks in order.", items:[
-            {t:"Read the change itself", why:"Reading comes first, so you know what to test."},
-            {t:"Try the new part with easy and difficult input", why:"Now you test what you have read about."},
-            {t:"Go through the whole feature list", why:"A change can break something that isn’t new."},
-            {t:"Save the version, or ask for a fix", why:"The decision comes last, after the evidence."}
+            {t:"Read the change itself", why:"Start by reading the change, so you know what to test."},
+            {t:"Try the new part with easy and difficult input", why:"You’ve read the change, so now you can test what it does."},
+            {t:"Go through the whole feature list", why:"A change can also break an older feature, so check the whole list."},
+            {t:"Save the version, or ask for a fix", why:"Decide at the end, when you’ve seen how all the checks went."}
           ]},
         {id:"t2u13-l1-x5", after:5, type:"match", q:"Match each piece of the fixed code to what it does.", pairs:[
-            ["`createElement(\"li\")`", "Makes a new list item", "The new item isn’t on the page yet."],
-            ["`textContent`", "Puts characters in exactly as typed", "Tags in the text stay visible and do nothing."],
-            ["`append`", "Puts elements inside another one", "Here the name and the status go into the card."],
-            ["`replaceChildren`", "Swaps the old contents for new ones", "The list is emptied and filled in one step."]
+            ["`createElement(\"li\")`", "Makes a new list item", "`createElement` makes the item, but it isn’t on the page yet."],
+            ["`textContent`", "Puts characters in exactly as typed", "If the text contains tags, people see them as characters, and they do nothing."],
+            ["`append`", "Puts elements inside another one", "In this code, `append` puts the name and the status into the card."],
+            ["`replaceChildren`", "Swaps the old contents for new ones", "`replaceChildren` empties the list and fills it again in one step."]
           ]},
         {id:"t2u13-l1-x6", after:5, type:"mcq", q:"Which request for a fix gives the tool the most to work with?", options:[
-            {t:"“The list is still wrong. Please look at all the code again and repair everything you can find.”", why:"It names no input and no result. The tool may change things that were fine."},
-            {t:"“I typed `A & B <new>` and the list showed only `A & B`. Show names exactly as typed.”", ok:true, why:"It gives the input, the result and the wish."},
-            {t:"“My brief was very clear about safety, and I expected a much better first version than this one.”", why:"It may be fair, but it doesn’t say what went wrong."},
-            {t:"“Are you certain that this page is safe for every person who will ever use it?”", why:"This asks for a promise. It doesn’t describe the problem."}
+            {t:"“The list is still wrong. Please look at all the code again and repair everything you can find.”", why:"This message doesn’t say what you typed or what you saw. The tool may also change things that were fine."},
+            {t:"“I typed `A & B <new>` and the list showed only `A & B`. Show names exactly as typed.”", ok:true, why:"The tool learns what you typed, what the list showed and what you want instead."},
+            {t:"“My brief was very clear about safety, and I expected a much better first version than this one.”", why:"Your complaint may be fair, but it doesn’t say what went wrong."},
+            {t:"“Are you certain that this page is safe for every person who will ever use it?”", why:"You’d only get a promise from the tool, because the question doesn’t describe a problem."}
           ]},
         {id:"t2u13-l1-x7", after:6, type:"explain", q:"A friend says: “If the AI writes the code, I don’t need to learn to code.” Use Round 1 of the session to answer.", size:"3–5 sentences", model:"In Round 1 the page looked finished, and the message said “Done”. Two easy names worked. But `innerHTML` stood next to a typed name, and that is a risk. Without that knowledge, you would keep an unsafe page. So you may type less code, but you still need to read it.", points:[
             "Says that the page looked fine at first",
@@ -441,45 +441,45 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l2-x1", after:1, type:"match", q:"Which part of the brief does each line belong to?", pairs:[
-            ["“A student checks it on the bus, on an old phone”", "Who it is for", "It names a person, a place and a device."],
-            ["“The timer stops at 0 and shows *Done*”", "What it does", "It is a feature with an exact rule."],
-            ["“One habit is `{ name: \"Walk\", days: 3 }`”", "How it is built", "It fixes the shape of the data."],
-            ["“Never show the list to anyone else”", "What it must never do", "It is a promise to the person."],
-            ["“Wait for me before the next step”", "How we work", "It is about the way of working."]
+            ["“A student checks it on the bus, on an old phone”", "Who it is for", "This line tells you who uses the app, where they are and what device they have."],
+            ["“The timer stops at 0 and shows *Done*”", "What it does", "Stopping at 0 and showing *Done* is a feature, described with an exact rule."],
+            ["“One habit is `{ name: \"Walk\", days: 3 }`”", "How it is built", "This line decides what the data for one habit looks like."],
+            ["“Never show the list to anyone else”", "What it must never do", "Here you promise the person that their list stays private."],
+            ["“Wait for me before the next step”", "How we work", "Waiting between steps is about how you and the tool work together."]
           ]},
         {id:"t2u13-l2-x2", after:3, type:"sort", q:"“Never”, or “not now”? Sort these lines for a habit tracker.", buckets:["Must never do", "Not now (maybe version 2)"], items:[
-            {t:"Send the list of habits to an advertising company", b:0, why:"Habits can be private. This would break the person’s trust."},
-            {t:"Show a chart of the last twelve months", b:1, why:"This is a useful extra. It harms nobody."},
-            {t:"Delete a month of data without asking", b:0, why:"The person can’t get it back."},
-            {t:"Offer five color themes", b:1, why:"This is about taste, and it can wait."},
-            {t:"Load a script from an address that nobody checked", b:0, why:"An outside script can do anything your own code can do."},
-            {t:"Play a sound for each finished habit", b:1, why:"This is nice to have, and it isn’t dangerous."}
+            {t:"Send the list of habits to an advertising company", b:0, why:"Habits can be private. Sending them to a company would break the person’s trust."},
+            {t:"Show a chart of the last twelve months", b:1, why:"A yearly chart is a useful extra. It wouldn’t harm anybody, so it can wait."},
+            {t:"Delete a month of data without asking", b:0, why:"Once the data is deleted, the person can’t get it back."},
+            {t:"Offer five color themes", b:1, why:"Color themes are a matter of taste, so they can wait."},
+            {t:"Load a script from an address that nobody checked", b:0, why:"A script from outside can do anything that your own code can do."},
+            {t:"Play a sound for each finished habit", b:1, why:"A sound would be nice to have, and it can’t harm anyone."}
           ]},
         {id:"t2u13-l2-x3", after:5, type:"mcq", q:"Which line can be tested exactly?", options:[
-            {t:"“The timer should feel calm and never stress the person.”", why:"“Calm” is a feeling. Two testers could disagree."},
-            {t:"“The app should be fast, even on older phones.”", why:"How fast, and on which phone? There is no number."},
-            {t:"“When the time is up, the page shows *Time for a break*.”", ok:true, why:"You wait for the end and look. It is there or it isn’t."},
-            {t:"“The app must handle strange input in a good way.”", why:"Which input, and what is good? You need an example."}
+            {t:"“The timer should feel calm and never stress the person.”", why:"“Calm” is a feeling, so two testers could disagree about it."},
+            {t:"“The app should be fast, even on older phones.”", why:"The line doesn’t say how fast, or on which phone. You’d need a number to test it."},
+            {t:"“When the time is up, the page shows *Time for a break*.”", ok:true, why:"You wait until the time is up and look at the page. Either the text is there or it isn’t."},
+            {t:"“The app must handle strange input in a good way.”", why:"This doesn’t say which input is meant, or what a good way would be. You’d need an example."}
           ]},
         {id:"t2u13-l2-x4", after:6, type:"spot", q:"Tap the parts of this brief that nobody could test.", ask:"is too vague", parts:[
-            {t:"The list shows the newest book first", flag:false, why:"Add two books and look at the order."},
+            {t:"The list shows the newest book first", flag:false, why:"You can test this: add two books and look at the order."},
             ". ",
-            {t:"It has a professional look", flag:true, why:"People disagree about “professional”."},
+            {t:"It has a professional look", flag:true, why:"People have different ideas of what “professional” means, so nobody can test it."},
             ". ",
-            {t:"The search ignores capital letters", flag:false, why:"Search for “ANA” and “ana”, and compare."},
+            {t:"The search ignores capital letters", flag:false, why:"To test this, search for “ANA” and “ana”, and compare the results."},
             ". ",
-            {t:"It should be secure", flag:true, why:"Against what? Write rules, such as “send nothing to another address”."},
+            {t:"It should be secure", flag:true, why:"The line doesn’t say what the app should be secure against. Write rules, such as “send nothing to another address”."},
             ". ",
-            {t:"After a reload, all books are still there", flag:false, why:"Reload and look."},
+            {t:"After a reload, all books are still there", flag:false, why:"You can test this: reload the page and check that all the books are still there."},
             ". ",
-            {t:"It should have good error messages", flag:true, why:"Say what the message must contain."},
+            {t:"It should have good error messages", flag:true, why:"“Good” is too open here. Write down what an error message must contain."},
             "."
           ]},
         {id:"t2u13-l2-x5", after:8, type:"mcq", q:"The brief had a rule, and the first answer still broke it. What does that tell you?", options:[
-            {t:"The rule should be written in capital letters next time", why:"Capitals may help a little or not at all. You must check in any case."},
-            {t:"A rule in the brief is something to check in every answer", ok:true, why:"The brief guides the tool. It can’t force it, so you compare."},
-            {t:"Rules in a brief are useless, because tools don’t follow them", why:"Many rules are followed. This one also gives you a clear reason to refuse."},
-            {t:"The brief was wrong, and the rule should have been left out", why:"The rule was right. The code was wrong."}
+            {t:"The rule should be written in capital letters next time", why:"Capital letters may help a little or not at all, so you’d have to check in any case."},
+            {t:"A rule in the brief is something to check in every answer", ok:true, why:"A brief guides the tool but can’t force it, so you compare every answer with the rules."},
+            {t:"Rules in a brief are useless, because tools don’t follow them", why:"Tools do follow many of the rules. A written rule also gives you a clear reason to refuse an answer."},
+            {t:"The brief was wrong, and the rule should have been left out", why:"There was nothing wrong with the rule. The mistake was in the code."}
           ]},
         {id:"t2u13-l2-x6", after:5, type:"explain", q:"Why does the brief say “Never change a test to make it pass”? Explain it to someone who has never written a test.", size:"3–4 sentences", model:"A test is a small check with a known right answer. If the check fails, something in the code is wrong. A tool could make the failure disappear by changing the answer in the check. Then everything looks fine, but the mistake is still in the app.", points:["Says what a test is for", "Says that a failed test points to a problem", "Explains that changing the test hides the problem"]}
       ],
@@ -625,50 +625,50 @@ ICA.addUnit({
         ]}
       ],
       try:[
-        {id:"t2u13-l3-x1", after:1, type:"number", q:"In Round 5, the version that was kept added 14 lines and removed 2. How many changed lines are there to read?", answer:16, tol:0, unit:"lines", why:"14 + 2 = 16. The removed lines count too. They show what the app has lost.", wrongs:[
-            {v:14, tol:0, why:"You counted only the new lines. The removed ones need reading too."},
-            {v:12, tol:0, why:"You subtracted. That tells you how much the app grew, not how much there is to read."},
-            {v:385, tol:0, why:"That is about the size of the whole app after this step. Only the change needs reading."}
+        {id:"t2u13-l3-x1", after:1, type:"number", q:"In Round 5, the version that was kept added 14 lines and removed 2. How many changed lines are there to read?", answer:16, tol:0, unit:"lines", why:"14 + 2 = 16. The removed lines count too, because they show what the app has lost.", wrongs:[
+            {v:14, tol:0, why:"You counted only the 14 new lines. You need to read the removed ones too."},
+            {v:12, tol:0, why:"You subtracted 2 from 14. That tells you how much the app grew, not how much there is to read."},
+            {v:385, tol:0, why:"385 is about the size of the whole app after this step. You only need to read what changed."}
           ]},
         {id:"t2u13-l3-x2", after:2, type:"sort", q:"Is each request small enough to be one step?", buckets:["One good step", "Too big or too vague"], items:[
-            {t:"“Show the number of finished habits above the list.”", b:0, why:"You can read it, test it with a few habits and undo it."},
-            {t:"“Make the app professional.”", b:1, why:"Nobody can say when this is finished."},
-            {t:"“Ask before the list is emptied.”", b:0, why:"One question, one place, one test."},
-            {t:"“Add photos, accounts and reminders.”", b:1, why:"These are three large features, and accounts need an expert (Lesson 6)."},
-            {t:"“Add tests for the date rules. Don’t change `rules.js`.”", b:0, why:"It has a clear end and a clear limit."},
-            {t:"“Fix everything that is slow or old.”", b:1, why:"The change could touch any file."}
+            {t:"“Show the number of finished habits above the list.”", b:0, why:"You can read this change, test it with a few habits and undo it if you need to."},
+            {t:"“Make the app professional.”", b:1, why:"“Professional” has no clear end, so nobody can say when this step is finished."},
+            {t:"“Ask before the list is emptied.”", b:0, why:"This adds only one question to the app, and you can check it with one test."},
+            {t:"“Add photos, accounts and reminders.”", b:1, why:"Photos, accounts and reminders are three large features, and accounts need an expert (Lesson 6)."},
+            {t:"“Add tests for the date rules. Don’t change `rules.js`.”", b:0, why:"You know when this step is finished, and you know which file must stay the same."},
+            {t:"“Fix everything that is slow or old.”", b:1, why:"With a request this open, the tool could change any file."}
           ]},
         {id:"t2u13-l3-x3", after:5, type:"order", q:"The tool has just finished a step. Put the actions in order.", items:[
-            {t:"Run `git status` to see which files changed", why:"First the overview: is a file on the list that shouldn’t be?"},
-            {t:"Read the changed lines with `git diff`", why:"Now you know what to test."},
-            {t:"Try the new part, then the feature list", why:"Testing comes after reading and before saving."},
-            {t:"Run `git add .` and `git commit`", why:"Only a checked version is saved as good."},
-            {t:"Ask for the next step", why:"The next step starts from a good version."}
+            {t:"Run `git status` to see which files changed", why:"Get an overview first, and look for files that shouldn’t be on the list."},
+            {t:"Read the changed lines with `git diff`", why:"The changed lines tell you what you need to test."},
+            {t:"Try the new part, then the feature list", why:"Test after you’ve read the change and before you save it."},
+            {t:"Run `git add .` and `git commit`", why:"Commit after your checks, so that every saved version is a good one."},
+            {t:"Ask for the next step", why:"Your good version is saved now, so you can safely start the next step."}
           ]},
         {id:"t2u13-l3-x4", after:5, type:"mcq", q:"You run `git restore .` after a bad answer. `git status` still shows a file called `helper.js` as untracked. Why?", options:[
-            {t:"The command failed and must be run a second time", why:"It worked. It would do the same again."},
-            {t:"The file is new, so Git has no earlier version of it", ok:true, why:"`git restore` puts back what was saved. This file never was."},
-            {t:"The AI tool has locked the file against changes", why:"Git doesn’t know who made a file, and nothing is locked."},
-            {t:"The file is part of the last commit and is still fine", why:"Then it wouldn’t be called untracked."}
+            {t:"The command failed and must be run a second time", why:"The command worked. If you ran it again, the result would be the same."},
+            {t:"The file is new, so Git has no earlier version of it", ok:true, why:"`git restore` brings back the saved version of a file. This file was never saved in Git."},
+            {t:"The AI tool has locked the file against changes", why:"Git doesn’t know who made a file, and nothing here is locked."},
+            {t:"The file is part of the last commit and is still fine", why:"If the file were part of the last commit, Git wouldn’t call it untracked."}
           ]},
         {id:"t2u13-l3-x5", after:8, type:"mcq", q:"The tool explains a line, and the explanation sounds right. What should you do before you keep the line?", options:[
-            {t:"Look the name up in the documentation, or test the line", ok:true, why:"An explanation can be wrong too. A second source or a test can show it."},
-            {t:"Ask for the same explanation again in simpler words", why:"This may help you understand. It doesn’t show that it is true."},
-            {t:"Copy the explanation into the code as a long comment", why:"A wrong comment is worse than none. Check it first."},
-            {t:"Keep it, because a clear explanation needs real knowledge", why:"These tools produce likely text. It can be clear and wrong."}
+            {t:"Look the name up in the documentation, or test the line", ok:true, why:"The explanation could be wrong, even if it sounds right. The documentation or a test can show you."},
+            {t:"Ask for the same explanation again in simpler words", why:"Simpler words may help you understand the explanation, but they don’t show that it’s true."},
+            {t:"Copy the explanation into the code as a long comment", why:"A wrong comment is worse than no comment, so check the explanation first."},
+            {t:"Keep it, because a clear explanation needs real knowledge", why:"These tools produce text that is likely. It can be clear and still be wrong."}
           ]},
         {id:"t2u13-l3-x6", after:3, type:"spot", q:"Tap the parts of this request that make the step too big or too open.", ask:"is a problem", parts:[
-            {t:"Next step: save the list in this browser.", flag:false, why:"One clear feature."},
+            {t:"Next step: save the list in this browser.", flag:false, why:"Saving the list is one clear feature, so it’s a good step."},
             " ",
-            {t:"Use the name from the brief.", flag:false, why:"This points to an exact detail."},
+            {t:"Use the name from the brief.", flag:false, why:"This tells the tool where to find one exact detail."},
             " ",
-            {t:"Also redesign the page if you have better ideas.", flag:true, why:"This is a second step without a clear end."},
+            {t:"Also redesign the page if you have better ideas.", flag:true, why:"Redesigning the page would be a second step, and nobody knows where it ends."},
             " ",
-            {t:"Don’t change `rules.js`.", flag:false, why:"A useful limit."},
+            {t:"Don’t change `rules.js`.", flag:false, why:"This sets a useful limit, because one file must stay as it is."},
             " ",
-            {t:"Feel free to tidy up anything else you see.", flag:true, why:"Now any line in any file may change."},
+            {t:"Feel free to tidy up anything else you see.", flag:true, why:"After this sentence, the tool may change any line in any file."},
             " ",
-            {t:"List every file you changed.", flag:false, why:"This makes your reading easier."}
+            {t:"List every file you changed.", flag:false, why:"With a list of changed files, you know what you have to read."}
           ]},
         {id:"t2u13-l3-x7", after:4, type:"explain", q:"Your friend asks the tool for the whole app at once, “because it’s faster”. What would you say?", size:"3–5 sentences", model:"Writing is faster that way, but checking isn’t. If the whole app arrives at once, there are hundreds of lines to read, and a mistake could be in any of them. With small steps, I read only what is new and test one thing. I also save each good version, so a bad step costs me a few minutes and not the whole app.", points:["Says that checking takes time, not only writing", "Says that a small change is easier to read or test", "Mentions a saved version to go back to"]}
       ],
@@ -804,46 +804,46 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l4-x1", after:1, type:"order", q:"Put the parts of a diff in the reading order of this lesson.", items:[
-            {t:"The list of changed files", why:"A surprise here tells you where to look."},
-            {t:"Lines that were removed", why:"A lost feature is hard to see on the screen."},
-            {t:"Changes to old tests", why:"If the tests are different, their result means something different."},
-            {t:"Additions that nobody asked for", why:"New addresses or functions may do more than you want."},
-            {t:"The new feature itself", why:"It gets your attention anyway, so it can come last."}
+            {t:"The list of changed files", why:"If a file on this list surprises you, you know where to look first."},
+            {t:"Lines that were removed", why:"Read the removed lines early, because it’s hard to see on the screen that a feature is missing."},
+            {t:"Changes to old tests", why:"If somebody changed the old tests, a pass no longer means the same as before."},
+            {t:"Additions that nobody asked for", why:"New addresses or functions may do more than you want, so look at them closely."},
+            {t:"The new feature itself", why:"You’ll look at the new feature anyway, so it can come last."}
           ]},
         {id:"t2u13-l4-x2", after:4, type:"spot", q:"You asked: “Show the number of tools above the list.” Tap the lines in this diff that need a question.", ask:"needs a question", mono:true, parts:[
-            {t:"+  <p id=\"count\"></p>", flag:false, why:"This is the place for the number. You asked for it."},
+            {t:"+  <p id=\"count\"></p>", flag:false, why:"You asked for the number, and this line makes a place for it."},
             "\n",
-            {t:"-  <label for=\"search\">Search</label>", flag:true, why:"The label of the search field is gone. People with a screen reader need it."},
+            {t:"-  <label for=\"search\">Search</label>", flag:true, why:"The search field has lost its label. People who use a screen reader need it."},
             "\n",
-            {t:"+  count.textContent = `${tools.length} tools`;", flag:false, why:"This shows the number, safely, as text."},
+            {t:"+  count.textContent = `${tools.length} tools`;", flag:false, why:"This line shows the number of tools, and it does so safely, as text."},
             "\n",
-            {t:"+  <script src=\"https://widgets.example/count.js\"><\/script>", flag:true, why:"A script from another address. Nobody asked for it, and the brief forbids it."},
+            {t:"+  <script src=\"https://widgets.example/count.js\"><\/script>", flag:true, why:"This loads a script from another address. Nobody asked for it, and the brief forbids it."},
             "\n",
-            {t:"+  const count = document.querySelector(\"#count\");", flag:false, why:"This finds the new paragraph."}
+            {t:"+  const count = document.querySelector(\"#count\");", flag:false, why:"This line only finds the new paragraph, so the code can write the number there."}
           ]},
         {id:"t2u13-l4-x3", after:4, type:"mcq", q:"Why didn’t the 13 tests notice the missing download button?", options:[
-            {t:"The tests ran before the button was removed", why:"They ran on the new version. The order isn’t the reason."},
-            {t:"The button had no test, because it was new", why:"The button was from Round 3. It isn’t new."},
-            {t:"The tests check the rules, not what is on the page", ok:true, why:"Each test covers what it was written for. Your feature list covers the rest."},
-            {t:"The tool switched the test for the button off", why:"There was no such test. Nothing was switched off."}
+            {t:"The tests ran before the button was removed", why:"The tests ran on the new version, where the button was already gone."},
+            {t:"The button had no test, because it was new", why:"The button isn’t new. It has been in the app since Round 3."},
+            {t:"The tests check the rules, not what is on the page", ok:true, why:"Each test only covers what it was written for. Use your feature list to check the rest."},
+            {t:"The tool switched the test for the button off", why:"The button never had a test, so the tool had nothing to switch off."}
           ]},
         {id:"t2u13-l4-x4", after:8, type:"match", q:"Match what you see in a diff with your best answer.", pairs:[
-            ["Every line is clear, and all checks pass", "Keep it: make a commit", "This is what the checks are for."],
-            ["A line uses a function you have never seen", "Ask, and look it up in the documentation", "You can’t judge it yet."],
-            ["The expected answer of an old test is the opposite now", "Refuse, unless the brief has changed", "The test holds a rule from the brief."],
-            ["The feature is good, but a button has disappeared", "Keep the feature, and ask for the button back", "You can refuse one part only."]
+            ["Every line is clear, and all checks pass", "Keep it: make a commit", "You understand every line and all the checks pass, so you can save this version."],
+            ["A line uses a function you have never seen", "Ask, and look it up in the documentation", "You can’t judge the line until you know what the function does."],
+            ["The expected answer of an old test is the opposite now", "Refuse, unless the brief has changed", "The old test holds a rule from the brief, so it should stay as long as the rule does."],
+            ["The feature is good, but a button has disappeared", "Keep the feature, and ask for the button back", "You don’t have to take or refuse everything. You can refuse just one part."]
           ]},
         {id:"t2u13-l4-x5", after:7, type:"mcq", q:"The rule changes: from now on, tools are late **on** the due date. What is the right order of work?", options:[
-            {t:"Change the code, run the tests, delete those that fail", why:"A deleted test no longer protects any rule."},
-            {t:"Change the brief, then the test, then the code", ok:true, why:"The decision comes first. The test states it, and the code follows."},
-            {t:"Change the test, then the code, and leave the brief alone", why:"The next step would read an old rule in the brief."},
-            {t:"Ask the tool to change what is necessary, and check the message", why:"The message may leave out something you need to know."}
+            {t:"Change the code, run the tests, delete those that fail", why:"Once a test is deleted, it no longer protects any rule."},
+            {t:"Change the brief, then the test, then the code", ok:true, why:"You make the decision in the brief first. Then the test states the new rule, and the code follows it."},
+            {t:"Change the test, then the code, and leave the brief alone", why:"In the next step, the tool would still read the old rule in the brief."},
+            {t:"Ask the tool to change what is necessary, and check the message", why:"The message may leave out something that you need to know."}
           ]},
         {id:"t2u13-l4-x6", after:6, type:"mcq", q:"What does `tool.due <= today` mean for a tool that is due today?", options:[
-            {t:"It is `true`, because the two dates are equal", ok:true, why:"`<=` means “before or the same”. So the tool counts as overdue."},
-            {t:"It is `false`, because today isn’t before today", why:"That would be right for `<`, without the equals sign."},
-            {t:"It is an error, because dates are text here", why:"Texts can be compared. In this form they follow the order of the calendar."},
-            {t:"It is `true` only after midnight in UTC", why:"The two values are plain text with a date. No clock is involved."}
+            {t:"It is `true`, because the two dates are equal", ok:true, why:"`<=` means “before or the same”. The two dates are the same, so the tool counts as overdue."},
+            {t:"It is `false`, because today isn’t before today", why:"You’d be right if the code had `<`. Here it also has an equals sign."},
+            {t:"It is an error, because dates are text here", why:"JavaScript can compare two pieces of text. Dates in this form follow the order of the calendar."},
+            {t:"It is `true` only after midnight in UTC", why:"Both values are plain text with a date, so no clock is involved."}
           ]},
         {id:"t2u13-l4-x7", after:6, type:"explain", q:"The tool writes: “I updated the tests to match.” Why is this sentence a warning? What would you check?", size:"3–5 sentences", model:"A test says what the app must do. If the code changes and an old test then fails, the code may be wrong. Changing the test makes the failure disappear, but the mistake stays. I would open the diff of the tests and look for old lines that were changed or removed. Then I would compare the expected answers with my brief.", points:[
             "Says that a failing test may show wrong code",
@@ -996,48 +996,48 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l5-x1", after:0, type:"match", q:"Which stranger finds each mistake?", pairs:[
-            ["The same order is saved twice", "In a hurry: taps twice", "The second tap sends it again."],
-            ["Yesterday’s “due today” is still on the screen", "Late: opens it after midnight", "The app worked out the date only once."],
-            ["The menu opens only when the mouse is over it", "Without a mouse: uses the keyboard", "There is no way to open it with Tab and Enter."],
-            ["A 200-letter name pushes the button off the screen", "Precise: types a very long name", "A long word needs a limit or a line break."],
-            ["A photo opened as a backup empties the list", "Careless: opens the wrong file", "The app must check the file first."]
+            ["The same order is saved twice", "In a hurry: taps twice", "The first tap sends the order, and the second tap sends it again."],
+            ["Yesterday’s “due today” is still on the screen", "Late: opens it after midnight", "The app worked out the date only once, so it still shows yesterday’s."],
+            ["The menu opens only when the mouse is over it", "Without a mouse: uses the keyboard", "Someone who uses Tab and Enter has no way to open this menu."],
+            ["A 200-letter name pushes the button off the screen", "Precise: types a very long name", "A very long name needs a limit or a line break, or it pushes other things away."],
+            ["A photo opened as a backup empties the list", "Careless: opens the wrong file", "The app should check the file before it replaces the list."]
           ]},
-        {id:"t2u13-l5-x2", after:3, type:"number", q:"It is midnight in UTC, at the start of December 24. In Bogotá, the clock is 5 hours behind UTC. Which day of December is it there?", answer:23, tol:0, unit:"December", why:"00:00 minus 5 hours is 19:00 on the day before: December 23. That’s why a date read as UTC shows one day too early there.", wrongs:[
-            {v:24, tol:0, why:"This would be right in UTC and east of it. West of UTC, the day hasn’t started yet."},
-            {v:25, tol:0, why:"You moved the clock forward. West of UTC, the clock is behind."},
-            {v:19, tol:0, why:"19 is the hour there: 7 p.m. The question asks for the day."}
+        {id:"t2u13-l5-x2", after:3, type:"number", q:"It is midnight in UTC, at the start of December 24. In Bogotá, the clock is 5 hours behind UTC. Which day of December is it there?", answer:23, tol:0, unit:"December", why:"00:00 minus 5 hours is 19:00 on the day before, December 23. That’s why a date read as UTC shows one day too early there.", wrongs:[
+            {v:24, tol:0, why:"December 24 is right in UTC and east of it. West of UTC, that day hasn’t started yet."},
+            {v:25, tol:0, why:"You moved the clock forward. Bogotá is west of UTC, so its clock is behind."},
+            {v:19, tol:0, why:"19 is the hour in Bogotá: 7 p.m. The question asks for the day."}
           ]},
         {id:"t2u13-l5-x3", after:3, type:"sort", q:"Does the line create a day in the person’s own time zone?", buckets:["Own time zone", "UTC"], items:[
-            {t:"`new Date(2026, 11, 24)`", b:0, why:"Three numbers mean midnight on this device."},
-            {t:"`new Date(\"2026-12-24\")`", b:1, why:"A date alone, as text in this form, is read as UTC."},
-            {t:"`new Date(year, month - 1, day)`", b:0, why:"It is the same as the first one, with names."},
-            {t:"`new Date(tool.due)`, when `due` is `\"2026-12-24\"`", b:1, why:"The text comes from a variable, but the rule is the same."}
+            {t:"`new Date(2026, 11, 24)`", b:0, why:"With three numbers, you get midnight in the time zone of this device."},
+            {t:"`new Date(\"2026-12-24\")`", b:1, why:"When a date is written as text in this form, without a time, it’s read as UTC."},
+            {t:"`new Date(year, month - 1, day)`", b:0, why:"The code uses names instead of numbers, but it still gives year, month and day separately."},
+            {t:"`new Date(tool.due)`, when `due` is `\"2026-12-24\"`", b:1, why:"The text comes from a variable this time, but the same rule applies to it."}
           ]},
         {id:"t2u13-l5-x4", after:7, type:"mcq", q:"You break the code on purpose, and all tests still pass. What does that mean?", options:[
-            {t:"The code was already wrong before the change", why:"Perhaps, but this result doesn’t show it."},
-            {t:"The tests are so good that they repair the code", why:"Tests only compare. They never repair anything."},
-            {t:"The change was too small for a test to notice", why:"One character can be enough, if a test covers it."},
-            {t:"No test covers the line that you changed", ok:true, why:"So a real mistake in this line would pass too. A new test is needed."}
+            {t:"The code was already wrong before the change", why:"The code may have been wrong before, but this result doesn’t tell you."},
+            {t:"The tests are so good that they repair the code", why:"Tests only compare results. They never repair anything."},
+            {t:"The change was too small for a test to notice", why:"A test can notice a change of just one character, if it covers that line."},
+            {t:"No test covers the line that you changed", ok:true, why:"A real mistake in this line would pass too, so you need a new test."}
           ]},
         {id:"t2u13-l5-x5", after:8, type:"order", q:"Put the steps for one test in the best order.", items:[
-            {t:"Read the rule in the brief", why:"The brief says what is right."},
-            {t:"Write down what should happen", why:"Do this before you see the result."},
-            {t:"Do the action, with exact values", why:"Exact values let you repeat it."},
-            {t:"Compare the result with what you wrote", why:"Now the comparison is fair."},
-            {t:"Note the difference, or tick the line", why:"A failure becomes a request, and a success is done."}
+            {t:"Read the rule in the brief", why:"Start with the brief, because it says what is right."},
+            {t:"Write down what should happen", why:"Write this down before you see the result, so the result can’t influence you."},
+            {t:"Do the action, with exact values", why:"If you use exact values, you can repeat the test later."},
+            {t:"Compare the result with what you wrote", why:"You wrote down what you expected, so now you can compare fairly."},
+            {t:"Note the difference, or tick the line", why:"If the test failed, your note becomes a request to the tool. If it passed, you can tick the line."}
           ]},
         {id:"t2u13-l5-x6", after:8, type:"spot", q:"This is a test report. Tap the sentences that don’t help anyone find the mistake.", ask:"isn’t useful", parts:[
-            {t:"I lent the ladder to Aoi, due December 24.", flag:false, why:"It gives the exact action and value."},
+            {t:"I lent the ladder to Aoi, due December 24.", flag:false, why:"The tester tells you what they did in the app, with the exact date."},
             " ",
-            {t:"The list showed Dec 23.", flag:false, why:"This is the result."},
+            {t:"The list showed Dec 23.", flag:false, why:"Here you learn what the app really showed."},
             " ",
-            {t:"Dates are always a mess.", flag:true, why:"This is a feeling. It gives no place to look."},
+            {t:"Dates are always a mess.", flag:true, why:"This only tells us how the tester feels. It doesn’t say where to look."},
             " ",
-            {t:"My phone is set to Lima, UTC−5.", flag:false, why:"For a date problem, the place matters."},
+            {t:"My phone is set to Lima, UTC−5.", flag:false, why:"The mistake is about a date, so it matters which time zone the phone uses."},
             " ",
-            {t:"Please check everything again.", flag:true, why:"“Everything” has no beginning and no end."},
+            {t:"Please check everything again.", flag:true, why:"Nobody can check “everything”, because nobody knows where to start or stop."},
             " ",
-            {t:"It should show Dec 24.", flag:false, why:"This is what was expected."}
+            {t:"It should show Dec 24.", flag:false, why:"This sentence says which date the tester expected."}
           ]},
         {id:"t2u13-l5-x7", after:4, type:"explain", q:"Why should you test old features after adding a new one? Use Round 5 as your example.", size:"3–4 sentences", model:"A change can break something that nobody was thinking about. In Round 5, the search worked and all tests passed, but the download button had disappeared. The tests didn’t cover the page. Only the red lines in the diff or the feature list could show it, so go through the whole list each time.", points:["Says that a change can break old features", "Mentions the missing download button", "Says that the tests didn’t notice"]}
       ],
@@ -1196,47 +1196,47 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l6-x1", after:3, type:"spot", q:"This is part of an AI-written weather page. Tap the lines that need an explanation or must go.", ask:"needs a closer look", mono:true, parts:[
-            {t:"const city = cityBox.value.trim();", flag:false, why:"This reads what the person typed."},
+            {t:"const city = cityBox.value.trim();", flag:false, why:"This line only reads the city that the person typed."},
             "\n",
-            {t:"localStorage.setItem(\"last-city\", city);", flag:false, why:"This is saved on the device only."},
+            {t:"localStorage.setItem(\"last-city\", city);", flag:false, why:"The city is saved on this device only, so nobody else gets it."},
             "\n",
-            {t:"fetch(\"https://stats.example/log?c=\" + city);", flag:true, why:"This sends the city to an address that nobody mentioned."},
+            {t:"fetch(\"https://stats.example/log?c=\" + city);", flag:true, why:"This line sends the city to an address that nobody mentioned to you."},
             "\n",
-            {t:"const apiKey = \"9f2c-77ab-0d31\";", flag:true, why:"A key in page code can be read by every visitor."},
+            {t:"const apiKey = \"9f2c-77ab-0d31\";", flag:true, why:"Every visitor can read the code of a page, and the key is in there."},
             "\n",
-            {t:"result.textContent = `Weather in ${city}`;", flag:false, why:"This shows text safely."}
+            {t:"result.textContent = `Weather in ${city}`;", flag:false, why:"This line uses `textContent`, so it shows the city safely as text."}
           ]},
         {id:"t2u13-l6-x2", after:2, type:"mcq", q:"What does `.catch(() => {})` do in `syncToCloud`?", options:[
-            {t:"It stops the list from being sent twice", why:"It doesn’t count or compare anything."},
-            {t:"It hides a failure, so nobody hears about it", ok:true, why:"The function between the braces is empty: nothing happens."},
-            {t:"It protects the names with a password", why:"There is no password and no protection here."},
-            {t:"It saves the list in the browser as well", why:"The line with `localStorage` does that."}
+            {t:"It stops the list from being sent twice", why:"The function doesn’t count or compare anything, so it can’t stop the list from being sent twice."},
+            {t:"It hides a failure, so nobody hears about it", ok:true, why:"The function between the braces is empty. If the sending fails, nothing happens and nobody finds out."},
+            {t:"It protects the names with a password", why:"You won’t find a password in this code, and it doesn’t protect the names."},
+            {t:"It saves the list in the browser as well", why:"Another line saves the list in the browser, the one with `localStorage`."}
           ]},
         {id:"t2u13-l6-x3", after:5, type:"sort", q:"You ask a chat tool for help with your app. What can you paste?", buckets:["Fine to paste", "Keep it out"], items:[
-            {t:"The function `isOverdue` from your own app", b:0, why:"It contains a rule and no data."},
-            {t:"The backup file with your neighbors’ names", b:1, why:"These are real people. Invent a list with the same shape."},
-            {t:"The full error message, after you have read it", b:0, why:"It helps. Read it first, because some messages contain names or folders."},
-            {t:"A line with a key for a paid service", b:1, why:"Whoever has the key can use it."},
-            {t:"A sample list with three tools", b:0, why:"It has the same shape, and nobody is in it."},
-            {t:"A screenshot of a neighbor’s message to you", b:1, why:"It is private, and the neighbor didn’t agree."}
+            {t:"The function `isOverdue` from your own app", b:0, why:"The function contains a rule, but nobody’s data."},
+            {t:"The backup file with your neighbors’ names", b:1, why:"The backup has the names of real people in it. Invent a list with the same shape instead."},
+            {t:"The full error message, after you have read it", b:0, why:"An error message helps the tool. Read it first, because some messages contain names or folders."},
+            {t:"A line with a key for a paid service", b:1, why:"Anyone who has the key can use the paid service."},
+            {t:"A sample list with three tools", b:0, why:"A sample list has the same shape as the real one, but there are no real people in it."},
+            {t:"A screenshot of a neighbor’s message to you", b:1, why:"The message is private, and the neighbor didn’t agree to share it."}
           ]},
         {id:"t2u13-l6-x4", after:6, type:"match", q:"Match each project with the best next step.", pairs:[
-            ["A recipe box for one tablet", "Build it yourself", "It has no accounts, no payments and no private data."],
-            ["A shop with credit cards", "Use a payment company’s ready-made page", "They carry the strict part. A developer should set it up."],
-            ["A log of patients’ blood pressure", "Talk to the clinic’s privacy officer", "Health data has special rules."],
-            ["A members’ area with passwords", "Ask a developer with security experience", "One hole could open every account."]
+            ["A recipe box for one tablet", "Build it yourself", "A recipe box needs no accounts and no payments, and it holds no private data."],
+            ["A shop with credit cards", "Use a payment company’s ready-made page", "The payment company takes care of the strict part. A developer should set it up."],
+            ["A log of patients’ blood pressure", "Talk to the clinic’s privacy officer", "Special rules apply to health data, so ask the person at the clinic who knows them."],
+            ["A members’ area with passwords", "Ask a developer with security experience", "One security hole could open every account, so this needs someone with experience."]
           ]},
         {id:"t2u13-l6-x5", after:4, type:"mcq", q:"An assistant writes: “I moved your key to `config.js`, so it is safe now.” The page loads `config.js`. Is the key safe?", options:[
-            {t:"Yes, because visitors open `index.html` and not `config.js`", why:"The browser downloads both, and anyone can open the second one too."},
-            {t:"Yes, if the file has a name that nobody would guess", why:"The name is in the page, so nobody needs to guess it."},
-            {t:"No, because the file should be called `secrets.js`", why:"The name isn’t the problem."},
-            {t:"No, because the browser downloads that file as well", ok:true, why:"Everything that the page loads can be read by its visitors."}
+            {t:"Yes, because visitors open `index.html` and not `config.js`", why:"The browser downloads both files, and any visitor can open the second one too."},
+            {t:"Yes, if the file has a name that nobody would guess", why:"The page itself contains the file name, so nobody needs to guess it."},
+            {t:"No, because the file should be called `secrets.js`", why:"A different name wouldn’t change who can open the file."},
+            {t:"No, because the browser downloads that file as well", ok:true, why:"Visitors can read everything that the page loads, and `config.js` is part of that."}
           ]},
         {id:"t2u13-l6-x6", after:0, type:"mcq", q:"Why did nobody notice the Moltbook problem by looking at the site?", options:[
-            {t:"The missing access rules didn’t change anything on the screen", ok:true, why:"The pages worked normally. The hole was in who could read the data."},
-            {t:"The site showed an error message, but only to its founder", why:"No error is part of this story. That was the difficulty."},
-            {t:"The site was used only by programs, so nobody could look at it", why:"People could visit it. The researchers looked as normal visitors."},
-            {t:"The researchers kept what they had found a secret for a year", why:"They told the owner, and it was fixed within hours."}
+            {t:"The missing access rules didn’t change anything on the screen", ok:true, why:"The pages worked normally. The problem was who could read the data, and you couldn’t see that on the screen."},
+            {t:"The site showed an error message, but only to its founder", why:"The story doesn’t mention any error message. That’s why the problem was so hard to notice."},
+            {t:"The site was used only by programs, so nobody could look at it", why:"People could visit the site too. The researchers looked at it as normal visitors."},
+            {t:"The researchers kept what they had found a secret for a year", why:"The researchers told the owner, and the problem was fixed within hours."}
           ]},
         {id:"t2u13-l6-x7", after:6, type:"explain", q:"A friend made an app with an AI tool for a support group. People can write about their health in it. The friend says, “It works perfectly.” What would you say?", size:"4–6 sentences", model:"I would say that a working screen doesn’t show who can read the entries. Health information can hurt people if it gets out, and special laws often apply. I would ask where the entries are saved and who has checked the access rules. Until an expert has looked at it, nobody should type real entries. Perhaps a smaller version is enough, such as a page with meeting times.", points:[
             "Says that “it works” doesn’t mean it is safe",
@@ -1390,49 +1390,49 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l7-x1", after:4, type:"sort", q:"Is it a new idea, or the old one again? The problem: a saved list is empty after a reload.", buckets:["The same idea again", "A new idea"], items:[
-            {t:"Fix 1 saves the list when the page closes. Fix 2 saves it a bit earlier when the page closes", b:0, why:"Only the moment is different."},
-            {t:"Fix 2 checks whether the list is loaded at all", b:1, why:"Now it looks at reading, not at saving."},
-            {t:"Fix 2 saves the list twice, to be sure", b:0, why:"Saving more often doesn’t test another cause."},
-            {t:"Fix 2 compares the name used for saving with the name used for loading", b:1, why:"Two different names would explain the empty list."},
-            {t:"Fix 2 adds a wait before saving", b:0, why:"It is still about when to save."}
+            {t:"Fix 1 saves the list when the page closes. Fix 2 saves it a bit earlier when the page closes", b:0, why:"Both fixes save the list when the page closes. Only the moment is different."},
+            {t:"Fix 2 checks whether the list is loaded at all", b:1, why:"The first idea was about saving the list. This one looks at how the list is loaded."},
+            {t:"Fix 2 saves the list twice, to be sure", b:0, why:"If you save the list twice, you’re still not testing another cause."},
+            {t:"Fix 2 compares the name used for saving with the name used for loading", b:1, why:"If the two names were different, the list would be empty after a reload, so this is worth checking."},
+            {t:"Fix 2 adds a wait before saving", b:0, why:"A wait only changes when the list is saved, and that was the old idea."}
           ]},
         {id:"t2u13-l7-x2", after:5, type:"order", q:"Two fixes have failed. Put the next steps in order.", items:[
-            {t:"Stop asking for another try", why:"The circle ends here."},
-            {t:"Go back to the last good version", why:"Now the failed fixes are gone."},
-            {t:"Look at real values to find the cause", why:"`document.activeElement` showed that nothing had the focus."},
-            {t:"Ask for one exact change", why:"The request contains the cause."},
-            {t:"Test it, go through the feature list, commit", why:"This becomes the new good version."}
+            {t:"Stop asking for another try", why:"A third try would probably repeat the old idea, so stop here first."},
+            {t:"Go back to the last good version", why:"On the last good version, you start without the two failed fixes."},
+            {t:"Look at real values to find the cause", why:"In the lesson, `document.activeElement` showed that nothing had the focus."},
+            {t:"Ask for one exact change", why:"You know the cause now, so you can put it in your request."},
+            {t:"Test it, go through the feature list, commit", why:"After the tests and the commit, you have a new good version."}
           ]},
         {id:"t2u13-l7-x3", after:3, type:"mcq", q:"Why couldn’t a longer wait repair the lost focus?", options:[
-            {t:"The browser ignores waits that are longer than a second", why:"It doesn’t. Longer waits are allowed."},
-            {t:"The button is no longer on the page, now or later", ok:true, why:"Waiting doesn’t bring it back. The focus needs another place."},
-            {t:"The keyboard sends its signals too slowly", why:"The key had already been pressed. That part worked."},
-            {t:"The wait must come before the list is built again", why:"Then the focus would be lost again as soon as the list is built."}
+            {t:"The browser ignores waits that are longer than a second", why:"Browsers do allow waits that are longer than a second."},
+            {t:"The button is no longer on the page, now or later", ok:true, why:"However long you wait, the button won’t come back. The focus needs another place."},
+            {t:"The keyboard sends its signals too slowly", why:"The key had already been pressed, and that part worked."},
+            {t:"The wait must come before the list is built again", why:"If you wait first, the focus still gets lost as soon as the list is built again."}
           ]},
         {id:"t2u13-l7-x4", after:6, type:"spot", q:"Tap the parts of this message that give the tool nothing new to work with.", ask:"adds nothing", parts:[
-            {t:"It is broken again.", flag:true, why:"What is broken, and what did you see?"},
+            {t:"It is broken again.", flag:true, why:"The tool can’t tell what is broken or what you saw."},
             " ",
-            {t:"I chose May 3, and the page showed May 2.", flag:false, why:"This is an exact input and result."},
+            {t:"I chose May 3, and the page showed May 2.", flag:false, why:"The tool learns what you chose and what the page showed."},
             " ",
-            {t:"You said that it was fixed!", flag:true, why:"This is true, but it says nothing about the cause."},
+            {t:"You said that it was fixed!", flag:true, why:"You may be right, but this sentence says nothing about the cause."},
             " ",
-            {t:"My phone is five hours behind UTC.", flag:false, why:"This is a fact that points to a cause."},
+            {t:"My phone is five hours behind UTC.", flag:false, why:"The time difference is a fact, and it points to a possible cause."},
             " ",
-            {t:"Please try much harder.", flag:true, why:"Effort isn’t what is missing. Information is."},
+            {t:"Please try much harder.", flag:true, why:"Trying harder doesn’t help the tool. It needs more information."},
             " ",
-            {t:"I went back to the version before your change.", flag:false, why:"Now the starting point is clear."}
+            {t:"I went back to the version before your change.", flag:false, why:"The tool now knows which version it’s starting from."}
           ]},
         {id:"t2u13-l7-x5", after:7, type:"mcq", q:"Which four things belong at the start of a fresh conversation?", options:[
-            {t:"The brief, the good version, the exact problem, what you know", ok:true, why:"With these, the tool starts from facts and not from old guesses."},
-            {t:"The brief, the old chat, the failed fixes, your opinion of them", why:"The old chat brings the wrong ideas back."},
-            {t:"The app’s name, its colors, its users, your plans for next year", why:"This says little about the problem that you want to solve."},
-            {t:"The error, a deadline, a promise to pay, a polite greeting", why:"Only the first one helps to find a cause."}
+            {t:"The brief, the good version, the exact problem, what you know", ok:true, why:"With these four things, the tool starts from facts and not from old guesses."},
+            {t:"The brief, the old chat, the failed fixes, your opinion of them", why:"With the old chat, you’d bring the wrong ideas back too."},
+            {t:"The app’s name, its colors, its users, your plans for next year", why:"These things say little about the problem that you want to solve."},
+            {t:"The error, a deadline, a promise to pay, a polite greeting", why:"Only the error helps to find a cause. The other three don’t."}
           ]},
         {id:"t2u13-l7-x6", after:10, type:"mcq", q:"You know the exact line and the exact change. What is usually the quickest safe way?", options:[
-            {t:"A fresh conversation, with the brief and all the files", why:"This is good for a hard problem. Here the answer is known."},
-            {t:"A request for three possible causes and three tests", why:"The cause is known, so this would only cost time."},
-            {t:"Change the line by hand, test it and commit", ok:true, why:"One known line needs no request. The checks stay the same."},
-            {t:"Leave it for the next big change, to save a commit", why:"Then a known mistake stays in the app, and the next change gets bigger."}
+            {t:"A fresh conversation, with the brief and all the files", why:"A fresh conversation is good for a hard problem, but here you already know the answer."},
+            {t:"A request for three possible causes and three tests", why:"You already know the cause, so this would only cost time."},
+            {t:"Change the line by hand, test it and commit", ok:true, why:"You don’t need a request for one line that you already know. You still do the same checks."},
+            {t:"Leave it for the next big change, to save a commit", why:"If you wait, you leave a known mistake in the app, and the next change gets bigger."}
           ]},
         {id:"t2u13-l7-x7", after:6, type:"explain", q:"Think of a time when you, or someone you know, tried the same solution again and again. What new information would have helped?", size:"3–5 sentences", model:"My printer didn’t print, and I sent the same page five times. Each time I waited a little longer. I should have looked at the printer’s own screen first. It said that the paper tray was open. The cause had nothing to do with my file, so sending it again could never help.", points:["Describes a repeated solution", "Names information that was missing", "Says why repeating couldn’t work"]}
       ],
@@ -1600,45 +1600,45 @@ ICA.addUnit({
       ],
       try:[
         {id:"t2u13-l8-x1", after:0, type:"mcq", q:"Which reading of the quiz study is fair?", options:[
-            {t:"AI assistants stop people from learning anything new at all", why:"The AI group still got about half of the answers right."},
-            {t:"The study proves that everyone learns best without any help", why:"It compared two groups in one task. That proves nothing about everyone."},
-            {t:"The AI group learned less on average, and how they used it mattered", ok:true, why:"This says what was found, with its limits."},
-            {t:"The result can be ignored, because a company did the research", why:"The company is a reason to be careful, not a reason to throw it away."}
+            {t:"AI assistants stop people from learning anything new at all", why:"That’s too strong. The AI group still got about half of the answers right."},
+            {t:"The study proves that everyone learns best without any help", why:"The study compared two groups in one task, so it can’t prove anything about everyone."},
+            {t:"The AI group learned less on average, and how they used it mattered", ok:true, why:"This reading says what the study found, and it also stays within the limits of the study."},
+            {t:"The result can be ignored, because a company did the research", why:"You can be more careful with a company’s own research, but that’s no reason to ignore it."}
           ]},
         {id:"t2u13-l8-x2", after:5, type:"sort", q:"You compare the time for two versions. Does it count?", buckets:["Count it", "Don’t count it"], items:[
-            {t:"Writing the brief", b:0, why:"Without it, there is no AI version."},
-            {t:"Looking up what `clone()` does", b:0, why:"You needed this before you could keep the line."},
-            {t:"Two failed fixes, and going back", b:0, why:"Circles are part of the real time."},
-            {t:"Choosing a tool to try, because you were curious", b:1, why:"This doesn’t belong to one version of the app."},
-            {t:"Going through the feature list", b:0, why:"The version isn’t finished before this."},
-            {t:"Lunch", b:1, why:"The clock can wait."}
+            {t:"Writing the brief", b:0, why:"The AI version needs a brief, so the time for writing it counts."},
+            {t:"Looking up what `clone()` does", b:0, why:"You had to look this up before you could keep the line, so it’s part of the work."},
+            {t:"Two failed fixes, and going back", b:0, why:"Going in circles takes real time too, so include it."},
+            {t:"Choosing a tool to try, because you were curious", b:1, why:"You were curious about tools in general, so this time doesn’t belong to one version of the app."},
+            {t:"Going through the feature list", b:0, why:"The version isn’t finished until you’ve gone through the list, so this time counts."},
+            {t:"Lunch", b:1, why:"You don’t work on the app during lunch, so stop the clock."}
           ]},
         {id:"t2u13-l8-x3", after:6, type:"match", q:"Match each sentence with the right sign.", pairs:[
-            ["“I can write this loop on paper right now.”", "✓✓ I could write it again", "This is the strongest level."],
-            ["“I can tell you what it does, but I’d need help to write it.”", "✓ I can explain it", "This is enough to keep it. Practice it once."],
-            ["“It has something to do with caches, I think.”", "? I can’t explain it", "“I think” is a sign to look it up before others use the app."]
+            ["“I can write this loop on paper right now.”", "✓✓ I could write it again", "If you can write the loop again without help, you’ve reached the strongest level."],
+            ["“I can tell you what it does, but I’d need help to write it.”", "✓ I can explain it", "Being able to explain the code is enough to keep it. Practice writing it once."],
+            ["“It has something to do with caches, I think.”", "? I can’t explain it", "“I think” shows that you’re not sure. Look it up before others use the app."]
           ]},
         {id:"t2u13-l8-x4", after:9, type:"spot", q:"This is a README note. Tap the sentences that aren’t honest or don’t help.", ask:"is a problem", parts:[
-            {t:"An AI tool wrote the first version of the search.", flag:false, why:"It says exactly what the tool did."},
+            {t:"An AI tool wrote the first version of the search.", flag:false, why:"Readers learn which part the tool wrote."},
             " ",
-            {t:"I tested it with 12 cases, and they are in tests.js.", flag:false, why:"Readers can check this."},
+            {t:"I tested it with 12 cases, and they are in tests.js.", flag:false, why:"Readers can open tests.js and check the 12 cases themselves."},
             " ",
-            {t:"The code is completely free of mistakes.", flag:true, why:"No test can show this."},
+            {t:"The code is completely free of mistakes.", flag:true, why:"No test can show that code has no mistakes at all."},
             " ",
-            {t:"The service worker is the part I know least well.", flag:false, why:"This is honest, and it helps the next reader."},
+            {t:"The service worker is the part I know least well.", flag:false, why:"The writer admits what they don’t know well, and that helps the next reader."},
             " ",
             {t:"The AI is responsible for any problems.", flag:true, why:"A tool can’t be responsible. The person who publishes the app is."}
           ]},
         {id:"t2u13-l8-x5", after:4, type:"mcq", q:"What is the best lesson from the app that stayed open overnight?", options:[
-            {t:"Tools can’t handle dates, so write date code by hand", why:"The date code was right. The case was missing from the brief."},
-            {t:"The AI version is worse, because code by hand has no gaps", why:"Code by hand has gaps too. This one was found by watching someone."},
-            {t:"Apps should be closed every evening to stay correct", why:"People won’t do this. The app should expect it."},
-            {t:"Add the case to the brief, to the tests and to the feature list", ok:true, why:"Then every later version is checked for it."}
+            {t:"Tools can’t handle dates, so write date code by hand", why:"There was no mistake in the date code. The brief didn’t mention this case."},
+            {t:"The AI version is worse, because code by hand has no gaps", why:"Code written by hand has gaps too. Someone found this one by watching a person use the app."},
+            {t:"Apps should be closed every evening to stay correct", why:"People won’t remember to close it every evening, so the app should expect to stay open."},
+            {t:"Add the case to the brief, to the tests and to the feature list", ok:true, why:"If the case is in all three places, you’ll check every later version for it."}
           ]},
-        {id:"t2u13-l8-x6", after:5, type:"number", q:"Your log says: brief 40 minutes, tool writes 5, reading 35, testing and repairs 60. How many minutes did the AI version take?", answer:140, tol:0, unit:"minutes", why:"40 + 5 + 35 + 60 = 140. The tool wrote for only 5 of them.", wrongs:[
-            {v:5, tol:0, why:"This is only the time in which the tool was writing."},
-            {v:100, tol:0, why:"You left out the brief. Without it, there would be no app."},
-            {v:45, tol:0, why:"You counted the brief and the writing. Reading, testing and repairs belong to it too."}
+        {id:"t2u13-l8-x6", after:5, type:"number", q:"Your log says: brief 40 minutes, tool writes 5, reading 35, testing and repairs 60. How many minutes did the AI version take?", answer:140, tol:0, unit:"minutes", why:"40 + 5 + 35 + 60 = 140. The tool was writing for only 5 of these minutes.", wrongs:[
+            {v:5, tol:0, why:"You counted only the time in which the tool was writing."},
+            {v:100, tol:0, why:"You left out the 40 minutes for the brief. Without it, there would be no app."},
+            {v:45, tol:0, why:"You counted only the brief and the writing. Add the reading, the testing and the repairs."}
           ]},
         {id:"t2u13-l8-x7", after:10, type:"explain", q:"You will build one more small app. Would you write it by hand, or direct an AI tool? Give your reasons.", size:"4–6 sentences", model:"I would like to make a study timer. I have never written a timer, and I want to learn how it works. So I would write the counting part by hand and ask a tool only for explanations. The page around it is routine for me now, so a tool could write that. I would read it all and go through my feature list before anyone else uses it.", points:[
             "Names the goal: learning, speed or people who depend on it",
@@ -1896,292 +1896,292 @@ ICA.addUnit({
   ],
   bank:[
     {id:"t2u13-q01", lesson:"t2u13-l1", level:1, q:"What does “vibe coding” mean, as its inventor first described it?", options:[
-        {t:"Writing code by hand while an AI tool explains each line", why:"That is learning with a tutor. In vibe coding, the person hardly looks at the code."},
-        {t:"Letting an AI tool write the code, and not reading it", ok:true, why:"You go by how the result looks and feels. The inventor suggested it for small weekend projects."},
-        {t:"Planning the look and mood of an app before any code exists", why:"Planning the look is design. The term is about how the code gets written."},
-        {t:"Using an AI tool to find mistakes in code that you wrote", why:"That is a review by a tool. In vibe coding, the tool writes the code."}
+        {t:"Writing code by hand while an AI tool explains each line", why:"This would be learning with a tutor. In vibe coding, the person hardly looks at the code."},
+        {t:"Letting an AI tool write the code, and not reading it", ok:true, why:"In vibe coding, you go by how the result looks and feels. The inventor suggested it for small weekend projects."},
+        {t:"Planning the look and mood of an app before any code exists", why:"Planning the look is part of design. “Vibe coding” is about how the code gets written."},
+        {t:"Using an AI tool to find mistakes in code that you wrote", why:"In this case, a tool reviews your code. In vibe coding, the tool writes the code."}
       ]},
     {id:"t2u13-q02", lesson:"t2u13-l1", level:1, q:"In this unit, what stays your job when an AI tool writes the code?", options:[
-        {t:"Typing each line again by hand", why:"Typing is the part that the tool can take over."},
-        {t:"Remembering the exact spelling of every function in the language", why:"You can look names up. Judging the result matters more."},
-        {t:"Deciding what the app must do, and whether a change is good", ok:true, why:"The tool can’t answer to the people who use the app. You can."},
-        {t:"Making the tool feel responsible for its mistakes", why:"A tool has no feelings and carries no responsibility. The person who keeps the code does."}
+        {t:"Typing each line again by hand", why:"You can leave the typing to the tool."},
+        {t:"Remembering the exact spelling of every function in the language", why:"You can look up the name of a function. It’s more important that you can judge the result."},
+        {t:"Deciding what the app must do, and whether a change is good", ok:true, why:"The people who use the app need someone who answers for it. You can do that, and the tool can’t."},
+        {t:"Making the tool feel responsible for its mistakes", why:"A tool has no feelings and can’t be responsible. The person who keeps the code is."}
       ]},
     {id:"t2u13-q03", lesson:"t2u13-l1", level:2, q:"Your new app has a text box for notes. You type `<i>milk</i>`, and the list shows *milk* in slanted letters. What does this show?", options:[
-        {t:"The note was too short, so the browser changed its style", why:"Length has nothing to do with it. The `<i>` tag changed the style."},
-        {t:"The app reads typed text as HTML, so it needs a fix", ok:true, why:"The tag should appear exactly as typed. Typed code could also run here."},
-        {t:"The app has a useful extra: people can style their notes", why:"Nobody asked for it, and it lets anyone’s text act as code on the page."},
+        {t:"The note was too short, so the browser changed its style", why:"The length of the note doesn’t matter. The `<i>` tag changed the style."},
+        {t:"The app reads typed text as HTML, so it needs a fix", ok:true, why:"You should see the tag as you typed it. If the app reads it as HTML, typed code could run here too."},
+        {t:"The app has a useful extra: people can style their notes", why:"Nobody asked for this, and it lets anyone’s text act as code on the page."},
         {t:"The style sheet has a rule for slanted text in lists", why:"A style rule would change every note, not only the one with a tag."}
       ]},
     {id:"t2u13-q04", lesson:"t2u13-l1", level:2, q:"Which line is safe for showing a name that a person typed?", options:[
-        {t:"`item.innerHTML = name;`", why:"`innerHTML` reads the name as HTML, so tags in it take effect."},
-        {t:"`item.innerHTML = \"<b>\" + name + \"</b>\";`", why:"The name still goes through `innerHTML`. The bold tags change nothing about that."},
-        {t:"`item.innerHTML = name.trim();`", why:"`trim` removes spaces at the ends. Tags stay."},
-        {t:"`item.textContent = name;`", ok:true, why:"`textContent` shows the characters exactly as they are."}
+        {t:"`item.innerHTML = name;`", why:"`innerHTML` reads the name as HTML, so any tags in it take effect."},
+        {t:"`item.innerHTML = \"<b>\" + name + \"</b>\";`", why:"The name still goes through `innerHTML`, and the bold tags around it don’t change that."},
+        {t:"`item.innerHTML = name.trim();`", why:"`trim` only removes the spaces at both ends. Any tags in the name are still there."},
+        {t:"`item.textContent = name;`", ok:true, why:"`textContent` shows the characters as they are, so tags in a name do nothing."}
       ]},
     {id:"t2u13-q05", lesson:"t2u13-l1", level:3, q:"An assistant answers: “Done. Everything works.” You try two ordinary names, and both appear. What is the best next step?", options:[
-        {t:"Keep the code, because the message and the test agree", why:"Both only cover ordinary names. Neither says anything about unusual ones."},
-        {t:"Ask the assistant whether it is sure that everything works", why:"A second “yes” is more text. It isn’t a test."},
-        {t:"Try names that could break it, then read the code", ok:true, why:"Unusual input and the code itself show what two easy names can’t."},
-        {t:"Throw the code away and write the page by hand", why:"There is no reason for that yet. First find out what is right and wrong."}
+        {t:"Keep the code, because the message and the test agree", why:"The message is only a claim, and you tested two ordinary names. You still don’t know what happens with unusual ones."},
+        {t:"Ask the assistant whether it is sure that everything works", why:"If the assistant says “yes” again, you have more text, but you still haven’t tested anything."},
+        {t:"Try names that could break it, then read the code", ok:true, why:"Two easy names can’t show you much. You learn more from unusual input and from the code itself."},
+        {t:"Throw the code away and write the page by hand", why:"You have no reason to throw the code away yet. Find out first what’s right and what’s wrong."}
       ]},
     {id:"t2u13-q06", lesson:"t2u13-l1", level:3, q:"You used an AI tool for a script, read each line, tested it and can explain it. A friend says, “So you vibe-coded it.” What is the fairest reply?", options:[
-        {t:"“Yes. Any code that comes from an AI tool is vibe coding.”", why:"The term is about not reading the code. You read all of it."},
-        {t:"“No. I reviewed it, tested it, and I can explain it.”", ok:true, why:"These three things are what separates directed work from vibe coding."},
-        {t:"“Yes, but only because I didn’t type the code myself.”", why:"Who typed it doesn’t matter here. Who checked it does."},
-        {t:"“No. The tool ran without errors, so it’s real programming.”", why:"Running without errors isn’t the difference. Reading and testing are."}
+        {t:"“Yes. Any code that comes from an AI tool is vibe coding.”", why:"“Vibe coding” means that you don’t read the code, and you read all of it."},
+        {t:"“No. I reviewed it, tested it, and I can explain it.”", ok:true, why:"You reviewed the code, tested it and can explain it. A vibe coder doesn’t do these three things."},
+        {t:"“Yes, but only because I didn’t type the code myself.”", why:"It doesn’t matter here who typed the code. It matters who checked it."},
+        {t:"“No. The tool ran without errors, so it’s real programming.”", why:"Vibe-coded apps can run without errors too. The difference is that you read and tested the code."}
       ]},
     {id:"t2u13-q07", lesson:"t2u13-l2", level:1, q:"What is the job of the “must never do” part of a brief?", options:[
-        {t:"To list features that can wait until version 2", why:"Those go in a “not now” list. They are fine things, only later."},
-        {t:"To say what would harm people or break a promise", ok:true, why:"These lines stay true for every step of the project."},
-        {t:"To warn the tool about mistakes it made last time", why:"It is about the app. Past mistakes may give you ideas for it."},
-        {t:"To describe screens that nobody liked in Unit 12", why:"That is about taste. This part is about limits."}
+        {t:"To list features that can wait until version 2", why:"Features that can wait go in a “not now” list. They’re good ideas for later."},
+        {t:"To say what would harm people or break a promise", ok:true, why:"It’s never all right to harm people or break a promise, so these lines stay true for every step of the project."},
+        {t:"To warn the tool about mistakes it made last time", why:"This part is about the app, not about the tool. Past mistakes may still give you ideas for it."},
+        {t:"To describe screens that nobody liked in Unit 12", why:"Screens that nobody liked are a matter of taste. This part of the brief sets limits."}
       ]},
     {id:"t2u13-q08", lesson:"t2u13-l2", level:1, q:"Why is a small example with dates useful in the brief?", options:[
-        {t:"It makes the brief look more complete to other people", why:"The look doesn’t matter. The example has a job."},
-        {t:"It gives the tool some real data that it can store", why:"The example holds only sample data. Real data should stay out."},
-        {t:"It shows one exact case that you can test later", ok:true, why:"“Due December 24, looked at on December 25” has one right answer."},
-        {t:"It tells the tool which year and calendar it should use", why:"That may help a little, but it isn’t the reason."}
+        {t:"It makes the brief look more complete to other people", why:"It doesn’t matter how complete the brief looks. The example is there for another reason."},
+        {t:"It gives the tool some real data that it can store", why:"The example is made up. Keep real data out of the brief."},
+        {t:"It shows one exact case that you can test later", ok:true, why:"“Due December 24, looked at on December 25” has only one right answer, so you can test it."},
+        {t:"It tells the tool which year and calendar it should use", why:"The example may help a little with that, but this isn’t the main reason."}
       ]},
     {id:"t2u13-q09", lesson:"t2u13-l2", level:2, q:"A brief says: “It should be easy to use.” How can you make this line testable?", options:[
-        {t:"“It should be very easy to use for all kinds of people.”", why:"It is longer, but nobody can check it."},
-        {t:"“It should look modern, clean and friendly on every screen.”", why:"These words mean different things to different people."},
-        {t:"“It should be as easy to use as the most popular apps.”", why:"Which apps, and which part of them? You can’t test this."},
-        {t:"“Every field has a label, and Tab reaches every button.”", ok:true, why:"You can open the page and check both."}
+        {t:"“It should be very easy to use for all kinds of people.”", why:"The line is longer now, but still nobody can check it."},
+        {t:"“It should look modern, clean and friendly on every screen.”", why:"“Modern”, “clean” and “friendly” mean different things to different people."},
+        {t:"“It should be as easy to use as the most popular apps.”", why:"The line doesn’t say which apps are meant, or which part of them, so you can’t test it."},
+        {t:"“Every field has a label, and Tab reaches every button.”", ok:true, why:"You can open the page and check the labels and the Tab key yourself."}
       ]},
     {id:"t2u13-q10", lesson:"t2u13-l2", level:2, q:"Which line belongs under “How we work”?", options:[
-        {t:"“Change only what the step needs, and list every file you changed.”", ok:true, why:"It is about the way of working, so it stays true for every step."},
-        {t:"“A tool is overdue from the day after its due date.”", why:"This is a rule of the app. It goes under “What it does”."},
-        {t:"“The app is for one person who shares tools with eight neighbors.”", why:"This is about the person, so it goes under “Who it is for”."},
-        {t:"“Never send the list to another address.”", why:"This is a limit of the app. It goes under “What it must never do”."}
+        {t:"“Change only what the step needs, and list every file you changed.”", ok:true, why:"This line tells the tool how to work with you, so it’s true for every step."},
+        {t:"“A tool is overdue from the day after its due date.”", why:"The line is a rule of the app, so it goes under “What it does”."},
+        {t:"“The app is for one person who shares tools with eight neighbors.”", why:"This line describes the person who uses the app, so it goes under “Who it is for”."},
+        {t:"“Never send the list to another address.”", why:"Here you set a limit for the app, so the line goes under “What it must never do”."}
       ]},
     {id:"t2u13-q11", lesson:"t2u13-l2", level:3, q:"Your brief has no word about deleting. The finished app deletes a recipe at one tap, without a question. What is the best conclusion?", options:[
-        {t:"The tool made a clear mistake, so the brief can stay the same", why:"The tool filled a gap. Without a rule, it can do the same again."},
-        {t:"The brief had a gap, so add a rule and ask for the change", ok:true, why:"One line, such as “Ask before deleting”, covers this step and later ones."},
-        {t:"The brief was too long, so the tool lost the important part", why:"The rule wasn’t in the brief, so length isn’t the reason."},
-        {t:"Every brief needs a rule for each thing that could happen", why:"That is impossible. You add rules when you find what matters."}
+        {t:"The tool made a clear mistake, so the brief can stay the same", why:"The brief didn’t say anything about deleting, so the tool chose for itself. Without a rule, it can do the same again."},
+        {t:"The brief had a gap, so add a rule and ask for the change", ok:true, why:"Add one line, such as “Ask before deleting”. It covers this step and all later ones."},
+        {t:"The brief was too long, so the tool lost the important part", why:"The brief had no rule about deleting, so its length isn’t the reason."},
+        {t:"Every brief needs a rule for each thing that could happen", why:"Nobody can write a rule for everything. You add a rule when you find out that something matters."}
       ]},
     {id:"t2u13-q12", lesson:"t2u13-l2", level:3, q:"Two briefs for a study timer. A: “Make a beautiful timer app.” B: “One timer for one student. It counts down 25 minutes and plays a sound. Nothing is sent anywhere.” What can B do that A can’t?", options:[
-        {t:"B makes sure that the code will have no mistakes", why:"No brief can do that. The code still needs reading and testing."},
-        {t:"B lets the student use the app before the code is finished", why:"A brief is a plan, not an app."},
-        {t:"B gives the reader three facts to check in the result", ok:true, why:"You can check the 25 minutes, the sound and that nothing is sent."},
-        {t:"B lets the tool choose the best features for the student", why:"It does the opposite: the person has already chosen."}
+        {t:"B makes sure that the code will have no mistakes", why:"No brief can promise that. You still have to read the code and test it."},
+        {t:"B lets the student use the app before the code is finished", why:"A brief is only a plan. The student can’t use it as an app."},
+        {t:"B gives the reader three facts to check in the result", ok:true, why:"With brief B, you can check the 25 minutes, the sound and that nothing is sent."},
+        {t:"B lets the tool choose the best features for the student", why:"In B, the person has already chosen the features, so the tool has less to choose."}
       ]},
     {id:"t2u13-q13", lesson:"t2u13-l3", level:1, q:"What is a “last good version”?", options:[
-        {t:"The newest version that the AI tool has sent you", why:"The newest one may be the one with the mistake."},
-        {t:"The version with the most features in it so far", why:"More features say nothing about whether they work."},
-        {t:"The last saved version that passed all your checks", ok:true, why:"You can always go back to it."},
-        {t:"The first version, before the tool changed anything", why:"That was empty or very small. You have come further since."}
+        {t:"The newest version that the AI tool has sent you", why:"The newest version may be the one with the mistake."},
+        {t:"The version with the most features in it so far", why:"A version can have many features, and some of them may not work."},
+        {t:"The last saved version that passed all your checks", ok:true, why:"This version passed all your checks, so you can always go back to it."},
+        {t:"The first version, before the tool changed anything", why:"The first version was empty or very small, and you’ve come further since then."}
       ]},
     {id:"t2u13-q14", lesson:"t2u13-l3", level:1, q:"What makes a step small enough?", options:[
-        {t:"You can read, test and undo it by itself", ok:true, why:"If one of these is hard, make the step smaller."},
-        {t:"It changes one file and no more than ten lines", why:"Good steps in the session changed several files. The number isn’t the test."},
-        {t:"The tool can finish it in less than one minute", why:"Speed of writing isn’t the limit. Your reading is."},
-        {t:"It adds a feature that people can see on the screen", why:"Some good steps are invisible, such as adding tests."}
+        {t:"You can read, test and undo it by itself", ok:true, why:"You need to be able to do all three. If one of them is hard, make the step smaller."},
+        {t:"It changes one file and no more than ten lines", why:"Some good steps in the session changed several files, so counting files or lines isn’t the way to decide."},
+        {t:"The tool can finish it in less than one minute", why:"It doesn’t matter how fast the tool writes. You need enough time to read the change."},
+        {t:"It adds a feature that people can see on the screen", why:"You can’t see every good step on the screen. Adding tests is one example."}
       ]},
     {id:"t2u13-q15", lesson:"t2u13-l3", level:2, q:"Your last commit works. A new answer from the tool changed three files and broke the page. Nothing is committed yet. What brings the three files back?", options:[
-        {t:"`git add .`", why:"This puts the broken files in line for the next commit."},
-        {t:"`git restore .`", ok:true, why:"It puts changed files back to the last saved state. The new edits are gone."},
-        {t:"`git log`", why:"This only shows the list of commits."},
-        {t:"`git push`", why:"This sends commits to GitHub. It doesn’t bring anything back."}
+        {t:"`git add .`", why:"`git add .` would get the broken files ready for the next commit."},
+        {t:"`git restore .`", ok:true, why:"`git restore .` puts changed files back to the last saved state, so the new edits are gone."},
+        {t:"`git log`", why:"`git log` only shows you the list of commits."},
+        {t:"`git push`", why:"`git push` sends your commits to GitHub. It doesn’t bring anything back."}
       ]},
     {id:"t2u13-q16", lesson:"t2u13-l3", level:2, q:"Which request is one good step for a recipe box?", options:[
-        {t:"“Add search, categories and photos, and make it look better.”", why:"These are four steps. A mistake in one hides behind the others."},
-        {t:"“Improve the app in the way that you think is best.”", why:"The tool would choose the goal. You couldn’t say when it is done."},
-        {t:"“Finish everything in the brief that is still missing.”", why:"This may be half the app at once."},
-        {t:"“Add a search field above the list. When nothing matches, say so.”", ok:true, why:"It is one feature with a clear end."}
+        {t:"“Add search, categories and photos, and make it look better.”", why:"This request has four steps in it. If one of them has a mistake, it’s hard to see behind the others."},
+        {t:"“Improve the app in the way that you think is best.”", why:"The tool would choose the goal for you, and you couldn’t say when the step is done."},
+        {t:"“Finish everything in the brief that is still missing.”", why:"Everything that is missing could be half the app, and that’s too much for one step."},
+        {t:"“Add a search field above the list. When nothing matches, say so.”", ok:true, why:"You ask for one feature here, and you can tell when it’s finished."}
       ]},
     {id:"t2u13-q17", lesson:"t2u13-l3", level:3, q:"You accept three steps without testing. Then the app fails. Each step is a separate commit. What helps most now?", options:[
-        {t:"Going back one commit at a time until the app works", ok:true, why:"The commit after the working one contains the mistake."},
-        {t:"Asking the tool to rewrite the whole app from the brief", why:"That throws away the good parts and brings new code to check."},
-        {t:"Reading all the code of the app from the first line", why:"It would work in the end, but the commits point to a much smaller place."},
-        {t:"Adding a fourth step that repairs the first three", why:"You don’t know yet what to repair. First find the step."}
+        {t:"Going back one commit at a time until the app works", ok:true, why:"When you find the last commit that works, you know that the next one contains the mistake."},
+        {t:"Asking the tool to rewrite the whole app from the brief", why:"You’d throw away the good parts, and you’d have to check a lot of new code."},
+        {t:"Reading all the code of the app from the first line", why:"You’d find the mistake in the end, but the commits point to a much smaller place."},
+        {t:"Adding a fourth step that repairs the first three", why:"You don’t know yet what needs repairing, so find the step with the mistake first."}
       ]},
     {id:"t2u13-q18", lesson:"t2u13-l3", level:3, q:"A tool answers one request with 600 new lines. They seem to work. What is the most sensible reaction?", options:[
-        {t:"Accept them, since a large change that works saves many steps", why:"You can’t know that 600 lines work after a quick look."},
-        {t:"Read the first 100 lines, and trust the rest if they are good", why:"The mistake may be in line 450."},
-        {t:"Go back, and ask for the first part only", ok:true, why:"A smaller piece can be read and tested with care."},
-        {t:"Ask the tool to describe the 600 lines in a few sentences", why:"The description isn’t the code. It may leave out what matters."}
+        {t:"Accept them, since a large change that works saves many steps", why:"After a quick look, you can’t know that all 600 lines work."},
+        {t:"Read the first 100 lines, and trust the rest if they are good", why:"The first 100 lines may be fine, and the mistake may be in line 450."},
+        {t:"Go back, and ask for the first part only", ok:true, why:"You can read and test a smaller piece with care."},
+        {t:"Ask the tool to describe the 600 lines in a few sentences", why:"A description isn’t the same as the code, and it may leave out something important."}
       ]},
     {id:"t2u13-q19", lesson:"t2u13-l4", level:1, q:"In a diff, what does a line that starts with `-` mean?", options:[
-        {t:"It is a mistake that needs a repair", why:"A diff doesn’t judge. It only shows what changed."},
-        {t:"It was in the old version and is gone now", ok:true, why:"Red or minus lines show what the change took away."},
-        {t:"It will be added in the next version", why:"Added lines start with `+`."},
-        {t:"It is a comment that the browser ignores", why:"The sign belongs to the diff, not to the code."}
+        {t:"It is a mistake that needs a repair", why:"A diff doesn’t judge the code. It only shows what changed."},
+        {t:"It was in the old version and is gone now", ok:true, why:"Lines in red or with a minus show what the change took away."},
+        {t:"It will be added in the next version", why:"In a diff, added lines start with `+`."},
+        {t:"It is a comment that the browser ignores", why:"The minus sign belongs to the diff. You won’t find it in the code itself."}
       ]},
     {id:"t2u13-q20", lesson:"t2u13-l4", level:1, q:"Which files should you look at first after an AI change?", options:[
-        {t:"The files with the most new lines in them", why:"Long files take time, but short changes can matter more."},
-        {t:"The files that you wrote by yourself", why:"Who wrote a file doesn’t show where the risk is."},
-        {t:"The files in alphabetical order, as Git lists them", why:"This order says nothing about risk."},
-        {t:"The files you didn’t expect in the list", ok:true, why:"A surprise in the list is the cheapest warning you get."}
+        {t:"The files with the most new lines in them", why:"Long files take more time to read, but a short change can matter more."},
+        {t:"The files that you wrote by yourself", why:"It doesn’t matter who wrote a file. That doesn’t show you where the risk is."},
+        {t:"The files in alphabetical order, as Git lists them", why:"Git sorts the names by the alphabet, and that tells you nothing about risk."},
+        {t:"The files you didn’t expect in the list", ok:true, why:"If a file surprises you, something may be wrong there, and you only had to read a list to notice."}
       ]},
     {id:"t2u13-q21", lesson:"t2u13-l4", level:2, q:"You asked for a dark color theme. The list of changed files is `style.css`, `index.html` and `rules.js`. Which question comes first?", options:[
-        {t:"Why did a color change touch `rules.js`?", ok:true, why:"The date rules have nothing to do with colors. Read that change first."},
-        {t:"Why did `style.css` change and not a new file?", why:"Colors belong in the style sheet. This is what you would expect."},
-        {t:"Is the dark theme as beautiful as you hoped?", why:"You can look at that later. First make sure nothing else is broken."},
-        {t:"Did the tool use the newest way to write colors?", why:"This is a small matter next to a change in the rules."}
+        {t:"Why did a color change touch `rules.js`?", ok:true, why:"The date rules have nothing to do with colors, so read that change first."},
+        {t:"Why did `style.css` change and not a new file?", why:"Colors belong in the style sheet, so you’d expect `style.css` to change."},
+        {t:"Is the dark theme as beautiful as you hoped?", why:"You can look at the design later. Make sure first that nothing else is broken."},
+        {t:"Did the tool use the newest way to write colors?", why:"How the colors are written is a small matter next to a change in the rules."}
       ]},
     {id:"t2u13-q22", lesson:"t2u13-l4", level:2, q:"The tool’s message says “All 20 tests pass”. The diff shows that one old test has a new expected answer. What do you do?", options:[
-        {t:"Accept it. The tests pass, so the new answer must be right", why:"They pass because the answer was changed to fit the code."},
-        {t:"Delete the test, because it was wrong before", why:"You don’t know that. It may be the only thing that noticed the mistake."},
-        {t:"Compare the new answer with the brief", ok:true, why:"The brief says what is right. Then you know whether the code or the test is wrong."},
-        {t:"Run the tests a second time to be sure", why:"They will pass again. The question is what they check."}
+        {t:"Accept it. The tests pass, so the new answer must be right", why:"The tests may pass only because someone changed the expected answer to fit the code."},
+        {t:"Delete the test, because it was wrong before", why:"You don’t know that the test was wrong. It may be the only test that noticed the mistake."},
+        {t:"Compare the new answer with the brief", ok:true, why:"The brief says what’s right, so you can find out whether the code or the test is wrong."},
+        {t:"Run the tests a second time to be sure", why:"The tests will pass again, but you still won’t know if they check the right thing."}
       ]},
     {id:"t2u13-q23", lesson:"t2u13-l4", level:3, q:"A step adds a “Share” button that nobody asked for. It works well. What is the most careful decision?", options:[
-        {t:"Keep it, because a free feature that works is a gift", why:"You would have to read, test and repair it for as long as the app exists."},
-        {t:"Keep it, but hide the button with a style rule", why:"The code stays in your app, and nobody looks at it anymore."},
-        {t:"Ask for a better version of the button", why:"Then an unplanned feature takes even more of your time."},
-        {t:"Ask for its removal, and note the idea for later", ok:true, why:"The step stays small. If the idea is good, it can become its own step."}
+        {t:"Keep it, because a free feature that works is a gift", why:"The button isn’t really free. You’d have to read, test and repair it for as long as the app exists."},
+        {t:"Keep it, but hide the button with a style rule", why:"The button’s code would stay in your app, and nobody would look at it anymore."},
+        {t:"Ask for a better version of the button", why:"You didn’t plan this feature, and now you’d spend even more time on it."},
+        {t:"Ask for its removal, and note the idea for later", ok:true, why:"The step stays small this way. If the idea is good, it can become its own step later."}
       ]},
     {id:"t2u13-q24", lesson:"t2u13-l4", level:3, q:"An answer has 90 changed lines. You understand 80 of them. The app works. Which reason is the best one for not keeping it yet?", options:[
-        {t:"A change with more than 50 lines is always too long", why:"There is no such limit. The question is whether you can judge it."},
-        {t:"The ten lines may do something you would refuse", ok:true, why:"You can’t accept or refuse what you can’t read. Ask, or look the names up."},
-        {t:"The tool may take the change back tomorrow", why:"The files are on your side. Nothing changes them by itself."},
-        {t:"Someone may ask you to write the ten lines by hand", why:"That may never happen. The risk is in the app, today."}
+        {t:"A change with more than 50 lines is always too long", why:"There’s no fixed limit of 50 lines. Ask yourself whether you can judge the change."},
+        {t:"The ten lines may do something you would refuse", ok:true, why:"You can’t decide about lines that you don’t understand. Ask the tool, or look the names up."},
+        {t:"The tool may take the change back tomorrow", why:"The files are on your computer, and nothing changes them by itself."},
+        {t:"Someone may ask you to write the ten lines by hand", why:"Maybe nobody will ever ask you. The risk is in the app, and it’s there today."}
       ]},
     {id:"t2u13-q25", lesson:"t2u13-l5", level:1, q:"What is a feature list used for after each change?", options:[
-        {t:"To plan which features the next version of the app will need", why:"That is a plan. This list is about what the app does already."},
-        {t:"To check that everything that worked before still works", ok:true, why:"You go through all of it, not only the new part."},
-        {t:"To show new people what they can do with the app", why:"That belongs in the README. This list is for you."},
-        {t:"To tell the AI tool what it did wrong last time", why:"A list of features isn’t a report about a mistake."}
+        {t:"To plan which features the next version of the app will need", why:"A list like that would be a plan. This one is about what the app already does."},
+        {t:"To check that everything that worked before still works", ok:true, why:"After each change, you go through the whole list, not only the new part."},
+        {t:"To show new people what they can do with the app", why:"An introduction for new people belongs in the README. The feature list is for you."},
+        {t:"To tell the AI tool what it did wrong last time", why:"The list shows what the app can do. It isn’t a report about a mistake."}
       ]},
     {id:"t2u13-q26", lesson:"t2u13-l5", level:1, q:"In Round 4, why is it useful to change `<` to `>` for a moment?", options:[
-        {t:"To see if the tests can fail", ok:true, why:"A test that can’t fail tells you nothing. Then you change it back."},
-        {t:"To repair a mistake in the date rule", why:"The rule was right. This change made it wrong on purpose."},
-        {t:"To make the tests run faster", why:"The sign has no effect on speed."},
-        {t:"To sort the list in the other direction", why:"The line decides what is overdue. It doesn’t sort."}
+        {t:"To see if the tests can fail", ok:true, why:"If a test can’t fail, it tells you nothing. Change the sign back when you’ve seen the result."},
+        {t:"To repair a mistake in the date rule", why:"The date rule was right before. You make it wrong on purpose, only for a moment."},
+        {t:"To make the tests run faster", why:"The tests run just as fast with either sign."},
+        {t:"To sort the list in the other direction", why:"This line decides what is overdue. It doesn’t sort the list."}
       ]},
     {id:"t2u13-q27", lesson:"t2u13-l5", level:2, q:"In JavaScript, `new Date(\"2026-07-01\")` runs on a phone in Mexico City (UTC−6). Which moment does it create, in local time?", options:[
-        {t:"July 1, midnight", why:"That would be `new Date(2026, 6, 1)`, which uses the local time zone."},
-        {t:"July 1, 6 in the morning", why:"The six hours go in the other direction west of UTC."},
-        {t:"July 1, at the current time", why:"The text has no time, so midnight is used. It isn’t the time now."},
-        {t:"June 30, 6 in the evening", ok:true, why:"The text is read as midnight in UTC, which is six hours earlier on the clock there."}
+        {t:"July 1, midnight", why:"You’d get that with `new Date(2026, 6, 1)`, which uses the local time zone."},
+        {t:"July 1, 6 in the morning", why:"You added the six hours. West of UTC, they go in the other direction."},
+        {t:"July 1, at the current time", why:"The text doesn’t give a time, so JavaScript uses midnight and not the time now."},
+        {t:"June 30, 6 in the evening", ok:true, why:"The text is read as midnight in UTC. The clock in Mexico City is six hours behind, so it’s still June 30 there."}
       ]},
     {id:"t2u13-q28", lesson:"t2u13-l5", level:2, q:"Your habit tracker works in every test. Then a friend taps **Done** twice, quickly, and the day counts double. What does this show?", options:[
-        {t:"The friend used the app in a wrong way", why:"People tap twice all the time. The app should expect it."},
-        {t:"The tests were too old and had to be run again", why:"Running them again gives the same result. The case was missing."},
-        {t:"Your tests covered only polite use", ok:true, why:"You knew where to tap, and how often. A stranger doesn’t."},
-        {t:"Counting habits isn’t possible without a server", why:"It is. The app needs a rule: one mark per habit and day."}
+        {t:"The friend used the app in a wrong way", why:"People often tap twice, so the app should expect it."},
+        {t:"The tests were too old and had to be run again", why:"If you run the same tests again, you’ll get the same result. None of them covers this case."},
+        {t:"Your tests covered only polite use", ok:true, why:"You knew where to tap and how often, but a stranger doesn’t. Your tests need cases like this too."},
+        {t:"Counting habits isn’t possible without a server", why:"An app can count habits without a server. It needs a rule: one mark per habit and day."}
       ]},
     {id:"t2u13-q29", lesson:"t2u13-l5", level:3, q:"All tests pass, and the new feature works. You still open an old backup file, return a tool and reload the page. Why?", options:[
-        {t:"A change can break something that no test covers", ok:true, why:"In Round 5, a button disappeared while all tests passed."},
-        {t:"Passing tests usually mean that the tests are wrong", why:"Usually they are right. But they check only what someone wrote down."},
-        {t:"Tests lose their value after they have passed once", why:"They stay useful for every later change."},
-        {t:"Reloading the page makes the tests more exact", why:"The two things have nothing to do with each other."}
+        {t:"A change can break something that no test covers", ok:true, why:"This happened in Round 5: a button disappeared, and all the tests still passed."},
+        {t:"Passing tests usually mean that the tests are wrong", why:"Tests that pass are usually right, but they only check what someone wrote down."},
+        {t:"Tests lose their value after they have passed once", why:"You can use the same tests again after every later change."},
+        {t:"Reloading the page makes the tests more exact", why:"Reloading the page has no effect on how exact the tests are."}
       ]},
     {id:"t2u13-q30", lesson:"t2u13-l5", level:3, q:"A packing app says “Trip starts tomorrow” one day too early, but only for users in Brazil and Canada. What is the most likely cause?", options:[
-        {t:"The app needs a translation for these countries", why:"The sentence is in the right language. The day is wrong."},
-        {t:"The phones there are set to the wrong date", why:"It is unlikely that two countries share this mistake."},
-        {t:"The date text is read as midnight in UTC", ok:true, why:"Both countries are west of UTC, where that moment is still the day before."},
-        {t:"The list of trips is sorted in the wrong order", why:"Sorting changes the order. It doesn’t change a date."}
+        {t:"The app needs a translation for these countries", why:"The sentence is in the right language, but it appears on the wrong day."},
+        {t:"The phones there are set to the wrong date", why:"It’s unlikely that the phones in two countries all have the same mistake."},
+        {t:"The date text is read as midnight in UTC", ok:true, why:"Brazil and Canada are west of UTC. At midnight in UTC, it’s still the day before there."},
+        {t:"The list of trips is sorted in the wrong order", why:"Sorting only changes the order of the trips. It doesn’t change a date."}
       ]},
     {id:"t2u13-q31", lesson:"t2u13-l6", level:1, q:"Why can’t the JavaScript of a public page keep a secret?", options:[
-        {t:"JavaScript files are too short to hide anything in", why:"Length makes no difference. The problem is who gets the file."},
-        {t:"The browser downloads the file, so anyone can read it", ok:true, why:"Every visitor’s device has a full copy of the code."},
-        {t:"AI tools always print secrets on the page", why:"The code may never show it. It can still be read in the file."},
-        {t:"Search engines refuse to show pages with secrets", why:"They don’t check for this, and it wouldn’t protect you."}
+        {t:"JavaScript files are too short to hide anything in", why:"The length of the file makes no difference. Think about who gets the file."},
+        {t:"The browser downloads the file, so anyone can read it", ok:true, why:"Every visitor’s device gets a full copy of the code."},
+        {t:"AI tools always print secrets on the page", why:"The page may never show the secret, but people can still read it in the file."},
+        {t:"Search engines refuse to show pages with secrets", why:"Search engines don’t check pages for secrets, and it wouldn’t protect you if they did."}
       ]},
     {id:"t2u13-q32", lesson:"t2u13-l6", level:1, q:"Which app is outside what this track teaches?", options:[
-        {t:"A packing list that is saved in one browser", why:"You can build and check this one."},
-        {t:"A study timer that plays a sound", why:"It handles no private data at all."},
-        {t:"A club page where members pay their yearly fee", ok:true, why:"Payments and accounts need someone with that knowledge."},
-        {t:"A list of books that you own, with a backup file", why:"This is the same kind of app as the tool library."}
+        {t:"A packing list that is saved in one browser", why:"You’ve learned enough to build and check a list like this."},
+        {t:"A study timer that plays a sound", why:"A study timer doesn’t handle any private data, so you can build it."},
+        {t:"A club page where members pay their yearly fee", ok:true, why:"This page needs accounts and payments, so you need someone who knows how to make them safe."},
+        {t:"A list of books that you own, with a backup file", why:"A book list is the same kind of app as the tool library."}
       ]},
     {id:"t2u13-q33", lesson:"t2u13-l6", level:2, q:"You want to know if an app contacts other addresses. Which search in the code is the best start?", options:[
-        {t:"`innerHTML`", why:"This finds unsafe text, not contact with other addresses."},
-        {t:"`localStorage`", why:"This finds places where data is saved on the device."},
-        {t:"`function`", why:"This finds nearly every part of the script."},
-        {t:"`http`", ok:true, why:"Most contact with other addresses has a full address that starts like this."}
+        {t:"`innerHTML`", why:"With `innerHTML`, you find places with unsafe text, not contact with other addresses."},
+        {t:"`localStorage`", why:"This search finds the places where the app saves data on the device."},
+        {t:"`function`", why:"You’d find nearly every part of the script this way."},
+        {t:"`http`", ok:true, why:"When an app contacts another address, the code usually has the full address, and it starts with `http`."}
       ]},
     {id:"t2u13-q34", lesson:"t2u13-l6", level:2, q:"You want help with an app for a sports club. The mistake appears only with the real member list. What should go into the AI tool?", options:[
-        {t:"A made-up list with the same odd cases", ok:true, why:"The tool can see the problem, and no member’s data leaves the club."},
-        {t:"The real list, with a request to keep it private", why:"A request isn’t a protection. The data has left your computer."},
-        {t:"The real list without the first names", why:"Last names, addresses or birthdays still point to people."},
-        {t:"Only a sentence that says the app has a mistake", why:"This is safe, but the tool has nothing to work with."}
+        {t:"A made-up list with the same odd cases", ok:true, why:"The tool can see the problem in the made-up list, and no member’s data leaves the club."},
+        {t:"The real list, with a request to keep it private", why:"Asking the tool doesn’t protect the list. The data has already left your computer."},
+        {t:"The real list without the first names", why:"You can still tell who people are from their last names, addresses or birthdays."},
+        {t:"Only a sentence that says the app has a mistake", why:"This is safe, but it doesn’t give the tool enough to find the mistake."}
       ]},
     {id:"t2u13-q35", lesson:"t2u13-l6", level:3, q:"An AI tool adds this to a small shop page: `const KEY = \"sk-…\"; // needed for payments`. It works. What is the right decision?", options:[
-        {t:"Keep it, but move the line to the end of the file", why:"It can be read there too."},
-        {t:"Keep it, and ask visitors not to look at the code", why:"Someone who looks for keys won’t ask."},
-        {t:"Take it out, cancel the key, and get help with payments", ok:true, why:"The key may have been seen, and payments need an expert."},
-        {t:"Give the constant a name that nobody will notice", why:"Programs search for the shape of keys, not for their names."}
+        {t:"Keep it, but move the line to the end of the file", why:"Visitors can read the end of the file too."},
+        {t:"Keep it, and ask visitors not to look at the code", why:"People who are looking for keys won’t care about your request."},
+        {t:"Take it out, cancel the key, and get help with payments", ok:true, why:"Someone may have seen the key already, so cancel it. Payments need an expert."},
+        {t:"Give the constant a name that nobody will notice", why:"Some programs search pages for text that looks like a key. They don’t need the name."}
       ]},
     {id:"t2u13-q36", lesson:"t2u13-l6", level:3, q:"Your habit tracker is only for you. A friend asks for a version in which a whole clinic can log symptoms. What changes most?", options:[
-        {t:"The design: a clinic needs a more serious look", why:"The look is the smallest part of it."},
-        {t:"The risk: other people’s health data needs expert care", ok:true, why:"A mistake could now harm many people, and laws apply."},
-        {t:"The language: medical words need a dictionary", why:"Words can be looked up. That isn’t the danger."},
-        {t:"The size: more entries need a longer list", why:"A longer list is easy. Protecting it isn’t."}
+        {t:"The design: a clinic needs a more serious look", why:"A clinic may want another look, but that’s the smallest part of the change."},
+        {t:"The risk: other people’s health data needs expert care", ok:true, why:"A mistake could now harm many people, and there are laws about health data."},
+        {t:"The language: medical words need a dictionary", why:"You can look up medical words, so they aren’t the real danger."},
+        {t:"The size: more entries need a longer list", why:"Making the list longer is easy. It’s much harder to protect what’s in it."}
       ]},
     {id:"t2u13-q37", lesson:"t2u13-l7", level:1, q:"What does it mean when an AI tool “goes in circles”?", options:[
-        {t:"It writes a loop in the code that never ends", why:"That is an endless loop in a program. Here the conversation repeats."},
-        {t:"It offers new versions of an idea that has already failed", ok:true, why:"Each answer sounds new, but the cause stays the same."},
-        {t:"It asks you the same question many times in one conversation", why:"That would be annoying, but it is another problem."},
-        {t:"It returns to the last good version by itself", why:"That would be helpful. It is something you have to do."}
+        {t:"It writes a loop in the code that never ends", why:"You’re thinking of an endless loop in a program. Here, the conversation repeats itself."},
+        {t:"It offers new versions of an idea that has already failed", ok:true, why:"Each answer sounds new, but the tool still hasn’t found the cause."},
+        {t:"It asks you the same question many times in one conversation", why:"The same question again and again would be annoying, but it’s a different problem."},
+        {t:"It returns to the last good version by itself", why:"A tool that went back by itself would be helpful, but you have to do this yourself."}
       ]},
     {id:"t2u13-q38", lesson:"t2u13-l7", level:1, q:"After two failed fixes, what should you do first?", options:[
-        {t:"Ask for a third fix, with a stronger warning", why:"A stronger tone adds no information about the cause."},
-        {t:"Keep both fixes, because one of them may help later", why:"Failed fixes make the code harder to read."},
-        {t:"Stop, and go back to the last good version", ok:true, why:"Then you look for the cause in code that you know."},
-        {t:"Delete the feature that shows the problem", why:"That may be right in the end, but it isn’t the first step."}
+        {t:"Ask for a third fix, with a stronger warning", why:"A stronger warning doesn’t tell the tool anything new about the cause."},
+        {t:"Keep both fixes, because one of them may help later", why:"If you keep fixes that failed, the code gets harder to read."},
+        {t:"Stop, and go back to the last good version", ok:true, why:"From there, you can look for the cause in code that you know."},
+        {t:"Delete the feature that shows the problem", why:"You may have to delete the feature in the end, but try other things first."}
       ]},
     {id:"t2u13-q39", lesson:"t2u13-l7", level:2, q:"Your chat about one mistake has 30 messages, with three wrong ideas in it. What gives the next request the best chance?", options:[
-        {t:"A new conversation with the brief, the code and the cause", ok:true, why:"The wrong ideas aren’t part of it anymore."},
-        {t:"A long message that answers all 30 earlier ones", why:"It makes the pile higher, and the wrong ideas stay in it."},
-        {t:"The same request again, a few minutes later", why:"Nothing in it is new. The tool gets the same text."},
-        {t:"A message that says how much time has been lost", why:"This is understandable, but it doesn’t help to find the cause."}
+        {t:"A new conversation with the brief, the code and the cause", ok:true, why:"In a new conversation, the tool doesn’t see the three wrong ideas anymore."},
+        {t:"A long message that answers all 30 earlier ones", why:"The conversation would get even longer, and the wrong ideas would still be in it."},
+        {t:"The same request again, a few minutes later", why:"The tool would get the same text again, with no new information."},
+        {t:"A message that says how much time has been lost", why:"It’s easy to understand why you’d write this, but it doesn’t help to find the cause."}
       ]},
     {id:"t2u13-q40", lesson:"t2u13-l7", level:2, q:"Which sentence describes a cause, and not only a symptom?", options:[
-        {t:"“The timer shows a strange number after the break.”", why:"This is what someone sees. It doesn’t say why."},
-        {t:"“The timer is still wrong, even after the second fix.”", why:"This reports a symptom for the second time."},
-        {t:"“The timer never works when I need it most, and I am tired of it.”", why:"This is a feeling about a symptom."},
-        {t:"“The timer starts again without setting `seconds` to 0.”", ok:true, why:"It names the thing in the code that leads to the wrong number."}
+        {t:"“The timer shows a strange number after the break.”", why:"This sentence tells you what someone sees, but not why it happens."},
+        {t:"“The timer is still wrong, even after the second fix.”", why:"This sentence only reports the symptom a second time. You still don’t learn why it happens."},
+        {t:"“The timer never works when I need it most, and I am tired of it.”", why:"The sentence tells you how the person feels about the symptom."},
+        {t:"“The timer starts again without setting `seconds` to 0.”", ok:true, why:"This sentence names the place in the code that leads to the wrong number."}
       ]},
     {id:"t2u13-q41", lesson:"t2u13-l7", level:3, q:"You added `setTimeout` to repair a focus problem. Now the code waits 100 milliseconds, and the problem is still there. What does this result tell you?", options:[
-        {t:"The wait is too short, so 500 milliseconds should work", why:"If the button is gone, it is still gone after 500."},
-        {t:"Time isn’t the cause, so the idea behind the fix is wrong", ok:true, why:"A failed test of an idea is information. Now look somewhere else."},
-        {t:"The browser is too old to know `setTimeout`", why:"Every browser in use knows it. An error would appear otherwise."},
-        {t:"The focus can’t be moved with JavaScript at all", why:"It can: `focus()` does it, if the element is on the page."}
+        {t:"The wait is too short, so 500 milliseconds should work", why:"If the button is gone after 100 milliseconds, it’s still gone after 500."},
+        {t:"Time isn’t the cause, so the idea behind the fix is wrong", ok:true, why:"The failed fix has taught you something: the wait isn’t the answer. Now look somewhere else."},
+        {t:"The browser is too old to know `setTimeout`", why:"Every browser in use knows `setTimeout`. If one didn’t, you’d see an error."},
+        {t:"The focus can’t be moved with JavaScript at all", why:"JavaScript can move the focus with `focus()`, if the element is on the page."}
       ]},
     {id:"t2u13-q42", lesson:"t2u13-l7", level:3, q:"You have found the cause of a mistake yourself. The repair is one line. What is the most sensible way to make it?", options:[
-        {t:"Write the line yourself, or ask for exactly this change", ok:true, why:"With a known cause, both are quick and easy to check."},
-        {t:"Ask the tool to find the cause again, to compare", why:"You have it already. A new search can lead you away from it."},
-        {t:"Ask for a new version of the whole file, with the repair in it", why:"A one-line change would come with hundreds of lines to check."},
-        {t:"Leave the mistake, because it is only one line", why:"The size of the repair doesn’t say how much the mistake hurts."}
+        {t:"Write the line yourself, or ask for exactly this change", ok:true, why:"You know the cause, so both ways are quick and easy to check."},
+        {t:"Ask the tool to find the cause again, to compare", why:"You’ve already found the cause, and a new search could lead you away from it."},
+        {t:"Ask for a new version of the whole file, with the repair in it", why:"You need to change one line, but you’d get hundreds of lines to check."},
+        {t:"Leave the mistake, because it is only one line", why:"Even if the repair is only one line, the mistake can still cause a lot of trouble."}
       ]},
     {id:"t2u13-q43", lesson:"t2u13-l8", level:1, q:"What is a fair way to compare how long two versions took?", options:[
-        {t:"Count only the time until the first version appeared", why:"Then the reading, testing and repairing are missing."},
-        {t:"Count everything until the version passed all checks", ok:true, why:"This is the point at which people can use it."},
-        {t:"Count the lines of code, and divide by the hours", why:"More lines aren’t more value. The shorter version may be better."},
-        {t:"Ask yourself which version felt faster to make", why:"Feelings about speed can be wrong, as studies have shown."}
+        {t:"Count only the time until the first version appeared", why:"You’d leave out the time for reading, testing and repairing."},
+        {t:"Count everything until the version passed all checks", ok:true, why:"When a version has passed all the checks, people can use it, so stop the clock there."},
+        {t:"Count the lines of code, and divide by the hours", why:"More lines don’t make an app better. The shorter version may be the better one."},
+        {t:"Ask yourself which version felt faster to make", why:"Studies have shown that people can be wrong about how fast they were."}
       ]},
     {id:"t2u13-q44", lesson:"t2u13-l8", level:1, q:"What does an honest note about AI help contain?", options:[
-        {t:"What the tool did, and what you checked yourself", ok:true, why:"Readers learn how the work was made and who answers for it."},
-        {t:"The name of the tool, printed as large as your own", why:"A name alone doesn’t say what was done or checked."},
-        {t:"An apology for having used a tool at all", why:"There is nothing to be sorry about, if the rules allow it."},
-        {t:"Every message that you sent to the tool", why:"Nobody needs all of this. A few sentences are enough."}
+        {t:"What the tool did, and what you checked yourself", ok:true, why:"From these two facts, readers learn how the work was made and who answers for it."},
+        {t:"The name of the tool, printed as large as your own", why:"The name of the tool doesn’t tell readers what it did or what you checked."},
+        {t:"An apology for having used a tool at all", why:"If the rules allow the tool, you don’t need to be sorry for using it."},
+        {t:"Every message that you sent to the tool", why:"Nobody needs to read all your messages. A few sentences are enough."}
       ]},
     {id:"t2u13-q45", lesson:"t2u13-l8", level:2, q:"The AI version of our example app stays open overnight. The next morning, the ladder is one day late, but the list doesn’t say “Overdue”. Why?", options:[
-        {t:"The date rule in `isOverdue` is wrong again", why:"The rule is right, and its tests pass. It was simply not used again."},
-        {t:"The saved list was lost during the night", why:"The ladder and the borrower are still shown."},
-        {t:"The phone changed its time zone overnight", why:"Nothing in the story points to this, and it isn’t needed to explain it."},
-        {t:"The app worked out “today” when it last drew the list", ok:true, why:"Nothing draws the list again until someone changes or searches something."}
+        {t:"The date rule in `isOverdue` is wrong again", why:"The rule is right, and its tests pass. The app just didn’t use it again."},
+        {t:"The saved list was lost during the night", why:"The ladder and the borrower are still on the list, so the data wasn’t lost."},
+        {t:"The phone changed its time zone overnight", why:"The story doesn’t mention another time zone, and you can explain the problem without one."},
+        {t:"The app worked out “today” when it last drew the list", ok:true, why:"The app draws the list again only when someone changes or searches something, so it still uses yesterday’s date."}
       ]},
     {id:"t2u13-q46", lesson:"t2u13-l8", level:2, q:"You can use the code of an app, but you can’t say what four of its lines do. What is the best plan before you publish it?", options:[
-        {t:"Publish it now, and look at the four lines if people complain", why:"People may never see what the four lines do. That was the danger in Lesson 6."},
-        {t:"Hide the four lines in a separate file, away from the rest", why:"They still run. Now they are also harder to find."},
-        {t:"Learn what they do, or replace them with code you know", ok:true, why:"After that, you can answer for every line."},
-        {t:"Write in the README that the tool made these four lines", why:"This is honest, but you still don’t know what the lines do."}
+        {t:"Publish it now, and look at the four lines if people complain", why:"People may never notice what the four lines do, so they can’t complain. That was the danger in Lesson 6."},
+        {t:"Hide the four lines in a separate file, away from the rest", why:"The four lines would still run, and now they’d be harder to find too."},
+        {t:"Learn what they do, or replace them with code you know", ok:true, why:"After that, you can explain every line of your app and answer for it."},
+        {t:"Write in the README that the tool made these four lines", why:"It’s good to be open about this, but you still don’t know what the lines do."}
       ]},
     {id:"t2u13-q47", lesson:"t2u13-l8", level:3, q:"Two people build the same timer. Person A writes it by hand in 6 hours and can explain all of it. Person B directs a tool, needs 3 hours and can explain about half. Who did better?", options:[
-        {t:"A, because work by hand is always worth more", why:"If the goal was a timer by tonight, B’s way has a point."},
-        {t:"B, because half the time means twice the result", why:"The time doesn’t show what B can repair next month."},
-        {t:"Neither, because a timer is too small to compare", why:"Small projects are good for this. You can see everything."},
-        {t:"It depends on the goal: a tool, or a skill", ok:true, why:"For learning, A gained more. For speed, B did, but B has reading left to do."}
+        {t:"A, because work by hand is always worth more", why:"If the goal was to have a timer by tonight, B’s way was a good choice."},
+        {t:"B, because half the time means twice the result", why:"The time doesn’t tell you what B will be able to repair next month."},
+        {t:"Neither, because a timer is too small to compare", why:"Small projects are good for a comparison, because you can see everything in them."},
+        {t:"It depends on the goal: a tool, or a skill", ok:true, why:"A learned more, and B was faster. But B still has code to read."}
       ]},
     {id:"t2u13-q48", lesson:"t2u13-l8", level:3, q:"A study finds that developers who used an AI assistant scored lower on a quiz about a new library. What can you fairly conclude?", options:[
-        {t:"Using AI tools makes programmers worse at their job", why:"The study measured one quiz after one task, not whole careers."},
-        {t:"In that task, using AI came with learning less", ok:true, why:"This stays close to what was measured."},
-        {t:"The people with the AI assistant were less talented", why:"They were assigned to the groups at random, so this isn’t likely."},
-        {t:"Nobody should use an AI tool while learning to code", why:"The study also saw better results among people who asked for explanations."}
+        {t:"Using AI tools makes programmers worse at their job", why:"The study looked at one quiz after one task, not at whole careers."},
+        {t:"In that task, using AI came with learning less", ok:true, why:"This conclusion stays close to what the study measured."},
+        {t:"The people with the AI assistant were less talented", why:"People were put in the groups at random, so this isn’t likely."},
+        {t:"Nobody should use an AI tool while learning to code", why:"In the same study, people who asked the AI for explanations had better results."}
       ]}
   ]
 });

@@ -126,22 +126,22 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l1-x1", type:"mcq", q:"Look at `<p>Open daily</p>`. Which statement is accurate?", after:1, options:[
-      {t:"The two tags and the text form one element", ok:true, why:"Right. `<p>` and `</p>` are two tags, the markers. The element is everything from the opening tag to the closing tag, content included."},
-      {t:"It contains two elements: `<p>` and `</p>`", why:"Those are the opening and closing tags of a **single** paragraph element, not two elements."},
+      {t:"The two tags and the text form one element", ok:true, why:"`<p>` and `</p>` are two tags, and tags only mark where something starts and ends. The element is everything from the opening tag to the closing tag, including the words between them."},
+      {t:"It contains two elements: `<p>` and `</p>`", why:"`<p>` and `</p>` are the opening and closing tags of a **single** paragraph element."},
       {t:"“Open daily” is an attribute of the paragraph", why:"Attributes are inside the opening tag, like `lang=\"en\"`. The words between the tags are the element’s content."},
-      {t:"The closing tag is optional, so it isn’t part of the element", why:"When a closing tag is written, it belongs to the element. Writing it is the clearest habit."}
+      {t:"The closing tag is optional, so it isn’t part of the element", why:"When a closing tag is written, it belongs to the element. It’s a good habit to always write it."}
     ]},
     {id:"t2u2-l1-x2", type:"mcq", q:"Kenji writes `<img src=\"stall.jpg\" alt=Our market stall>`. What does the browser do with the alt attribute?", after:2, options:[
-      {t:"It reads `alt=\"Our\"`, plus two extra attributes called `market` and `stall`", ok:true, why:"A value without quotes ends at the first space. The rest becomes meaningless attribute names, so a screen reader would announce just “Our”. Quoting the value fixes it."},
-      {t:"It reads the whole phrase “Our market stall”, because quotes are optional", why:"Quotes are only optional when the value has no spaces. Here the space cuts the value short."},
-      {t:"It refuses to show the image", why:"Browsers don’t refuse; they repair. The image still shows, but its alt text is wrong."},
-      {t:"It shows an error message on the page", why:"HTML mistakes never show error messages on the page, which is why they’re easy to miss. The Lab’s Check button or a validator would report it."}
+      {t:"It reads `alt=\"Our\"`, plus two extra attributes called `market` and `stall`", ok:true, why:"A value without quotes ends at the first space. The other words turn into meaningless attribute names, so a screen reader would announce just “Our”. Putting quotes around the value fixes it."},
+      {t:"It reads the whole phrase “Our market stall”, because quotes are optional", why:"You can only leave out the quotes when the value has no spaces. Kenji’s value has spaces, so it gets cut short at the first one."},
+      {t:"It refuses to show the image", why:"Browsers repair mistakes instead of refusing to show things. The image still appears, but its alt text is wrong."},
+      {t:"It shows an error message on the page", why:"Browsers never show HTML mistakes as error messages on the page, so they’re easy to miss. The Lab’s Check button or a validator would report this one."}
     ]},
     {id:"t2u2-l1-x3", type:"mcq", q:"Ana’s event page contains `<p>Entry is <strong>free.</p><p>Doors open at 7 pm.</p>`. How will it look?", after:4, options:[
-      {t:"“free.” and the whole next paragraph are bold", ok:true, why:"The `<strong>` was never closed. The browser closes it at the end of the first paragraph and then opens it again in the next one, so the bold spreads. Closing `</strong>` before `</p>` fixes it."},
-      {t:"Only “free.” is bold; the browser knows where it should stop", why:"The browser can only follow its repair rules; it can’t read Ana’s mind. Those rules carry the open `<strong>` into the next paragraph."},
-      {t:"Nothing is bold, because the element is broken", why:"Browsers don’t throw away a broken element; they repair it. The repair here makes more text bold, not less."},
-      {t:"The page shows the tags as text", why:"Tags are only shown as text when written with references like `&lt;` (Lesson 2). These are real tags, just badly nested."}
+      {t:"“free.” and the whole next paragraph are bold", ok:true, why:"Ana never closed the `<strong>`. The browser closes it at the end of the first paragraph and then opens it again in the next one, so the bold spreads. She can fix it by putting `</strong>` before `</p>`."},
+      {t:"Only “free.” is bold; the browser knows where it should stop", why:"The browser doesn’t know what Ana meant, so it follows its repair rules. Those rules carry the open `<strong>` into the next paragraph."},
+      {t:"Nothing is bold, because the element is broken", why:"Browsers repair a broken element instead of throwing it away. In this case, the repair makes more text bold, not less."},
+      {t:"The page shows the tags as text", why:"You only see tags as text when they’re written with references like `&lt;` (Lesson 2). Ana’s tags are real ones that are badly nested."}
     ]},
       {id:"t2u2-l1-x9", type:"explain", q:"Explain what is wrong with `<p>This is <strong>very important</p></strong>`, and why the browser showing something doesn’t mean the HTML is fine.", after:4, hint:"Think of boxes inside boxes. What does a browser do with broken markup?", model:"Elements nest like boxes. An element must close inside the element that contains it, and two boxes can’t half-overlap. Here `<strong>` opens inside the `<p>`, so `</strong>` should come before `</p>`. Browsers never refuse to show a page. The HTML standard gives them repair rules, so they guess and carry on. But the guess may not be what you meant. There is no error message, only odd formatting or broken structure. This is why a checking tool is useful for finding mistakes like this.", points:["States the rule: an element must close inside the element that contains it", "Says `</strong>` should come before `</p>`", "Says browsers repair or guess without showing an error", "Says the guess may not be what was meant (odd formatting or broken structure)"]}
    ],
@@ -256,34 +256,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l1-x6", type:"mcq", q:"Sione’s file says:\n`<p>Line one`\n(blank line)\n`Line two</p>`\nHe wants “Line two” on a new line inside the same paragraph. What should he do?", after:0, options:[
-      {t:"Put `<br>` after “Line one”", ok:true, why:"`<br>` is the element for a line break that belongs to the content, as in an address or a poem. Line breaks in the file become a single space."},
-      {t:"Add more blank lines in the file", why:"All the spaces and line breaks in the file become one space, however many there are."},
-      {t:"Type spaces until the text wraps", why:"Runs of spaces also become one space, and the wrap point would change on every screen size anyway."},
-      {t:"Wrap the text in `<!-- -->`", why:"That’s a comment: the browser would hide both lines."}
+      {t:"Put `<br>` after “Line one”", ok:true, why:"Use `<br>` for a line break that belongs to the content, as in an address or a poem. A line break in the file only becomes a single space."},
+      {t:"Add more blank lines in the file", why:"However many spaces and line breaks he adds in the file, the browser turns them into one space."},
+      {t:"Type spaces until the text wraps", why:"The browser turns a run of spaces into one space too. Besides, the text would wrap at a different point on every screen size."},
+      {t:"Wrap the text in `<!-- -->`", why:"`<!-- -->` makes a comment, so the browser would hide both lines."}
     ]},
     {id:"t2u2-l1-x4", type:"sort", q:"Sort these elements: which are void (no content, no closing tag) and which need a closing tag?", after:1, buckets:["Void: no closing tag","Has content and a closing tag"], items:[
-      {t:"`<br>`", b:0, why:"A line break holds nothing; it only marks a point in the text."},
-      {t:"`<img>`", b:0, why:"An image’s information is all in attributes (`src`, `alt`), so there’s no content to wrap."},
-      {t:"`<hr>`", b:0, why:"A break between topics holds nothing; it only marks a point between two parts."},
+      {t:"`<br>`", b:0, why:"A line break has no content. It only marks a point in the text."},
+      {t:"`<img>`", b:0, why:"All of an image’s information is in its attributes (`src`, `alt`), so there’s no content to wrap."},
+      {t:"`<hr>`", b:0, why:"`<hr>` marks a break between two topics. It has no content of its own."},
       {t:"`<p>`", b:1, why:"A paragraph wraps text, so it has content and a closing tag."},
       {t:"`<a>`", b:1, why:"A link wraps its link text: `<a href=\"…\">Our menu</a>`."},
-      {t:"`<strong>`", b:1, why:"It wraps the words that are important."},
-      {t:"`<h1>`", b:1, why:"It wraps the heading text: `<h1>Menu</h1>`."}
+      {t:"`<strong>`", b:1, why:"`<strong>` wraps the important words, so it needs a closing tag after them."},
+      {t:"`<h1>`", b:1, why:"`<h1>` wraps the heading text, as in `<h1>Menu</h1>`."}
     ]},
-    {id:"t2u2-l1-x5", type:"number", q:"How many **elements** are in this snippet?\n`<p>Open <strong>daily</strong>, see <a href=\"hours.html\">our hours</a>.<br>Closed in August.</p>`", after:1, answer:4, tol:0, unit:"elements", why:"`<p>`, `<strong>`, `<a>` and `<br>`: four elements. The paragraph contains the other three. `<br>` is a void element: one tag, but still a whole element.", wrongs:[
+    {id:"t2u2-l1-x5", type:"number", q:"How many **elements** are in this snippet?\n`<p>Open <strong>daily</strong>, see <a href=\"hours.html\">our hours</a>.<br>Closed in August.</p>`", after:1, answer:4, tol:0, unit:"elements", why:"There are four elements: `<p>`, `<strong>`, `<a>` and `<br>`. The paragraph contains the other three. `<br>` is a void element, so it has only one tag, but it still counts as a whole element.", wrongs:[
       {v:3, tol:0, why:"You probably skipped `<br>`. It has no closing tag, but it’s still an element (a void element)."},
-      {v:7, tol:0, why:"That counts tags, not elements. Paired tags (opening and closing) make one element each: p, strong and a, plus the void br."},
-      {v:1, tol:0, why:"The paragraph is the outer element, but the elements nested inside it count too."}
+      {v:7, tol:0, why:"You counted tags instead of elements. An opening tag and its closing tag make one element together, so p, strong and a count once each. Then add the void br."},
+      {v:1, tol:0, why:"You counted the paragraph, which is the outer element. The elements nested inside it count too."}
     ], hint2:"Count each opening tag once; closing tags don’t start new elements."},
     {id:"t2u2-l1-x7", type:"match", q:"Hana is writing a page that explains HTML. Match what she wants the reader to see with what she should type.", after:3, pairs:[
-      ["<","&lt;","`lt` stands for “less than”. A bare `<` before a letter starts a tag."],
-      ["&","&amp;","Every character reference starts with &, so the & itself needs a reference when it could be misread."],
-      [">","&gt;","“Greater than”. Often optional in text, but it pairs neatly with `&lt;`."],
-      ["\" inside a double-quoted attribute","&quot;","A plain \" would end the attribute value early."],
-      ["é in “café”","é (just type it)","With UTF-8 declared, accented letters and other alphabets need no reference."]
+      ["<","&lt;","`lt` stands for “less than”. If you type a bare `<` before a letter, the browser thinks a tag is starting."],
+      ["&","&amp;","Every character reference starts with &. So when an & could be misread as the start of one, it needs a reference itself."],
+      [">","&gt;","`gt` stands for “greater than”. In text you often don’t need this reference, but it makes a tidy pair with `&lt;`."],
+      ["\" inside a double-quoted attribute","&quot;","A plain \" would end the attribute value too early."],
+      ["é in “café”","é (just type it)","When the page declares UTF-8, you can type accented letters and other alphabets without a reference."]
     ]},
     {id:"t2u2-l1-x8", type:"spot", q:"Mei’s snippet has some mistakes. Tap every part that is wrong.", after:3, ask:"This is a mistake", mono:true, parts:[
-      {t:"<p>", flag:false, why:"A correct opening tag."}, "Come to our ", {t:"<a href=\"quiz.html\">", flag:false, why:"A correct opening tag with a quoted attribute value."}, "quiz night", {t:"</a>", flag:false, why:"Closes the link correctly."}, " at the ", {t:"<strong>library</p></strong>", flag:true, why:"Overlapping tags: `<strong>` was opened inside the paragraph, so it must close before `</p>`: `<strong>library</strong></p>`."}, "\n", {t:"<img src=\"quiz.png\" alt=Quiz night poster>", flag:true, why:"The alt value has spaces but no quotes, so it becomes `alt=\"Quiz\"` plus junk attributes. Write `alt=\"Quiz night poster\"`."}, "\n<p>Teams ", {t:"&amp;", flag:false, why:"The correct way to show an & in text."}, " snacks", {t:"<br>", flag:false, why:"A void element: it doesn’t need a closing tag."}, "Ages 5 ", {t:"<", flag:true, why:"This one happens to display, because a digit follows it. But a validator reports it as an error, and before a letter it would start a tag. Write `&lt;` to show the symbol."}, "12 welcome</p>"
+      {t:"<p>", flag:false, why:"This opening tag is correct."}, "Come to our ", {t:"<a href=\"quiz.html\">", flag:false, why:"This opening tag is correct, and its attribute value is in quotes."}, "quiz night", {t:"</a>", flag:false, why:"This tag closes the link correctly."}, " at the ", {t:"<strong>library</p></strong>", flag:true, why:"These tags overlap. `<strong>` was opened inside the paragraph, so it must close before `</p>`: `<strong>library</strong></p>`."}, "\n", {t:"<img src=\"quiz.png\" alt=Quiz night poster>", flag:true, why:"The alt value has spaces but no quotes, so the browser reads `alt=\"Quiz\"` plus some junk attributes. Write `alt=\"Quiz night poster\"`."}, "\n<p>Teams ", {t:"&amp;", flag:false, why:"`&amp;` is the correct way to show an & in text."}, " snacks", {t:"<br>", flag:false, why:"`<br>` is a void element, so it doesn’t need a closing tag."}, "Ages 5 ", {t:"<", flag:true, why:"This `<` happens to display because a digit follows it. But a validator reports it as an error, and before a letter it would start a tag. Write `&lt;` to show the symbol."}, "12 welcome</p>"
     ]}
    ],
    apply:{intro:"Use line breaks, a comment and references in one small piece of real text.", tasks:[
@@ -422,51 +422,51 @@ ICA.addUnit({
    try:[
     {id:"t2u2-l2-x1", type:"order", q:"Put the lines of a minimal page in the order they appear in the file.", after:0, items:[
       {t:"`<!doctype html>`", why:"The doctype always comes first, before any element."},
-      {t:"`<html lang=\"en\">`", why:"The root element opens next and wraps everything else."},
-      {t:"`<head>`", why:"The head is the first child of html."},
+      {t:"`<html lang=\"en\">`", why:"The root element opens next, and everything else goes inside it."},
+      {t:"`<head>`", why:"The head is the first element inside html."},
       {t:"`<meta charset=\"utf-8\">`", why:"The character set goes first in the head, so the browser knows the encoding before it reads any text."},
       {t:"`<title>Opening hours</title>`", why:"The title is inside the head, after the charset."},
       {t:"`</head>`", why:"The head closes before the body opens."},
-      {t:"`<body>`", why:"The body comes second and holds the visible content."},
-      {t:"`</html>`", why:"After `</body>`, the root closes last."}
+      {t:"`<body>`", why:"The body comes after the head and holds the content that people see."},
+      {t:"`</html>`", why:"The root element closes last, after `</body>`."}
     ]},
     {id:"t2u2-l2-x5", type:"mcq", q:"Lucía’s bakery site is written entirely in Spanish, but her editor generated `<html lang=\"en\">`. Who is most affected?", after:2, options:[
-      {t:"Screen reader users, who will hear English pronunciation", ok:true, why:"Screen readers choose a voice from `lang`. The wrong code makes the text hard to understand. It can also confuse translation offers and search engines. The fix is `lang=\"es\"`."},
-      {t:"No one: `lang` is only for search engines", why:"Search engines use it, but its most direct effect is on speech: screen readers pick their pronunciation from it."},
-      {t:"Visitors on phones, whose screens will show English letters", why:"`lang` doesn’t change which characters are shown; the encoding does that."},
-      {t:"Visitors outside Spain, who will be blocked from the page", why:"`lang` never blocks anyone. It describes the content’s language."}
+      {t:"Screen reader users, who will hear English pronunciation", ok:true, why:"Screen readers choose a voice from `lang`, so the wrong code makes the text hard to understand. It can also confuse translation offers and search engines. Lucía should write `lang=\"es\"`."},
+      {t:"No one: `lang` is only for search engines", why:"Search engines do use `lang`, but it has a more direct effect on speech. Screen readers use it to choose their pronunciation."},
+      {t:"Visitors on phones, whose screens will show English letters", why:"`lang` doesn’t change which characters appear on the screen. The encoding controls that."},
+      {t:"Visitors outside Spain, who will be blocked from the page", why:"`lang` only describes the language of the content. It never blocks anyone."}
     ]},
     {id:"t2u2-l2-x2", type:"sort", q:"Oluwaseun is building a page for a community garden. Head or body?", after:3, buckets:["In the head","In the body"], items:[
-      {t:"`<meta charset=\"utf-8\">`", b:0, why:"Information about how to read the file, not content."},
+      {t:"`<meta charset=\"utf-8\">`", b:0, why:"This line tells the browser how to read the file. Visitors don’t see it on the page."},
       {t:"`<title>Hilltown Community Garden</title>`", b:0, why:"The title names the page for tabs and search results; it isn’t shown inside the page."},
-      {t:"`<link rel=\"stylesheet\" href=\"garden.css\">`", b:0, why:"Connecting a style sheet is information about the page."},
-      {t:"The viewport `<meta>` line", b:0, why:"An instruction to mobile browsers, so it belongs with the other information about the page."},
-      {t:"`<h1>Hilltown Community Garden</h1>`", b:1, why:"The main heading is visible content."},
-      {t:"A photo of the vegetable beds", b:1, why:"Images people see go in the body."},
-      {t:"A list of volunteer days", b:1, why:"Lists are content."}
+      {t:"`<link rel=\"stylesheet\" href=\"garden.css\">`", b:0, why:"A link to a style sheet is information about the page, so it goes in the head."},
+      {t:"The viewport `<meta>` line", b:0, why:"This line gives an instruction to mobile browsers, so it belongs with the other information about the page."},
+      {t:"`<h1>Hilltown Community Garden</h1>`", b:1, why:"Visitors see the main heading on the page, so it’s content."},
+      {t:"A photo of the vegetable beds", b:1, why:"Visitors see the photo on the page, so it goes in the body."},
+      {t:"A list of volunteer days", b:1, why:"The list of volunteer days is content that visitors read."}
     ]},
     {id:"t2u2-l2-x3", type:"mcq", q:"Tomás opens his new page on his phone. The layout is correct but the text is tiny, and he has to pinch to read it. On his laptop it looks fine. What’s the most likely cause?", after:4, options:[
-      {t:"The viewport meta line is missing", ok:true, why:"Without it, mobile browsers lay the page out at about 980 pixels wide and shrink it to fit the screen. Adding `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">` fixes it."},
+      {t:"The viewport meta line is missing", ok:true, why:"Without the viewport line, mobile browsers lay the page out at about 980 pixels wide and shrink it to fit the screen. Adding `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">` fixes it."},
       {t:"The doctype is missing", why:"A missing doctype causes quirks mode on every device, not only phones, and it doesn’t usually shrink the whole page."},
-      {t:"The character set is wrong", why:"A wrong encoding garbles accents and symbols; it doesn’t change text size."},
+      {t:"The character set is wrong", why:"The wrong encoding garbles accents and symbols, but it doesn’t change the size of the text."},
       {t:"The title is too long", why:"The title only affects the tab, bookmarks and search results, not the size of the page content."}
     ]},
     {id:"t2u2-l2-x4", type:"mcq", q:"Priya’s page should say “Crème brûlée, 4.50”, but a visitor sees “CrÃ¨me brÃ»lÃ©e, 4.50”. What should she check first?", after:4, options:[
-      {t:"That the page is declared and saved as UTF-8", ok:true, why:"Those odd pairs of letters are typical signs of UTF-8 bytes being read with another encoding. Check that the head starts with `<meta charset=\"utf-8\">` and the file is saved as UTF-8; then the browser reads them correctly."},
-      {t:"That every accented letter is written as a character reference", why:"That would work around it, but it’s unnecessary: with UTF-8 declared you can type accents directly."},
-      {t:"That the `lang` attribute says `fr`", why:"`lang` tells software which language the words are in; it doesn’t control how bytes become letters."},
-      {t:"That the viewport line is present", why:"The viewport affects layout width on phones, not how characters are read."}
+      {t:"That the page is declared and saved as UTF-8", ok:true, why:"Odd pairs of letters like these usually mean that UTF-8 bytes are being read with another encoding. Priya should check that the head starts with `<meta charset=\"utf-8\">` and that the file is saved as UTF-8. Then the browser reads the accents correctly."},
+      {t:"That every accented letter is written as a character reference", why:"That would get around the problem, but it’s extra work. With UTF-8 declared, she can type accents directly."},
+      {t:"That the `lang` attribute says `fr`", why:"`lang` tells software which language the words are in. It has no effect on how bytes become letters."},
+      {t:"That the viewport line is present", why:"The viewport affects how wide the layout is on phones. It doesn’t affect how characters are read."}
     ]},
       {id:"t2u2-l2-x8", type:"explain", q:"Explain what happens on a phone when a page leaves out the viewport line, `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`.", after:4, size:"2–3 sentences", hint:"What width do mobile browsers assume a page was designed for?", model:"Without the viewport line, mobile browsers assume the page was designed for a computer. They lay it out as if the screen were about 980 pixels wide. Then they shrink the whole thing to fit. The text ends up tiny, and people have to pinch and zoom to read it. With the line, `width=device-width` tells the browser to use the phone’s real width. `initial-scale=1` tells it to start at normal zoom. So the page is laid out for the screen it is actually on.", points:["Says mobile browsers then assume a computer-width layout (about 980 pixels)", "Says the page is shrunk, so text is tiny and needs zooming", "Explains that the line makes the page use the device’s real width"]},
     {id:"t2u2-l2-x6", type:"match", q:"Match each missing piece with what actually happens.", after:6, pairs:[
       ["No `<!doctype html>`","The browser switches to quirks mode","Browsers use the doctype to choose between standards mode and quirks mode."],
-      ["No `<title>`","The tab shows the file name or address","There’s no page name, so the browser falls back to the address. Validation fails too."],
-      ["No `<body>` tags","Nothing visible changes","The browser creates the body element itself; the tags are optional."],
-      ["No viewport `<meta>`","Phones show a shrunken computer layout","Mobile browsers assume a wide page and zoom out."],
-      ["No `<meta charset>`","Accents may turn into junk characters","The browser has to guess the encoding, and can guess wrong."]
+      ["No `<title>`","The tab shows the file name or address","Without a title, the browser has no page name to show, so it uses the address. The page also fails validation."],
+      ["No `<body>` tags","Nothing visible changes","The browser creates the body element itself, because these tags are optional."],
+      ["No viewport `<meta>`","Phones show a shrunken computer layout","Without the viewport line, mobile browsers assume the page is wide and zoom out."],
+      ["No `<meta charset>`","Accents may turn into junk characters","Without a declared charset, the browser has to guess the encoding, and it can guess wrong."]
     ]},
     {id:"t2u2-l2-x7", type:"spot", q:"Fatima wrote this head for her library’s event page. Tap every line that is a mistake.", after:6, ask:"is a mistake", mono:true, parts:[
-      {t:"<!doctype html>", flag:false, why:"The correct modern doctype, on the first line."}, "\n", {t:"<html lang=\"english\">", flag:true, why:"`lang` needs a language code, such as `en`, not the language’s name."}, "\n<head>\n  ", {t:"<meta charset=\"utf-8\">", flag:false, why:"Correct, and in the right place: first in the head."}, "\n  ", {t:"<meta name=\"viewport\" content=\"width=device-width, user-scalable=no\">", flag:true, why:"`user-scalable=no` stops people from zooming in. Use `width=device-width, initial-scale=1` instead."}, "\n  ", {t:"<title>Quiz night · Hilltop Library</title>", flag:false, why:"A specific, descriptive title with the most specific part first."}, "\n  ", {t:"<h1>Quiz night</h1>", flag:true, why:"A heading is visible content and belongs in the body. The browser would end the head here and move it."}, "\n  ", {t:"<script src=\"quiz.js\" defer><\/script>", flag:false, why:"Correct: a script in the head with `defer` and its closing tag."}, "\n</head>"
+      {t:"<!doctype html>", flag:false, why:"This is the correct modern doctype, and it’s on the first line."}, "\n", {t:"<html lang=\"english\">", flag:true, why:"`lang` needs a language code, such as `en`, not the language’s name."}, "\n<head>\n  ", {t:"<meta charset=\"utf-8\">", flag:false, why:"This line is correct, and it’s in the right place at the start of the head."}, "\n  ", {t:"<meta name=\"viewport\" content=\"width=device-width, user-scalable=no\">", flag:true, why:"`user-scalable=no` stops people from zooming in. Use `width=device-width, initial-scale=1` instead."}, "\n  ", {t:"<title>Quiz night · Hilltop Library</title>", flag:false, why:"This title is specific and descriptive, and the most specific part comes first."}, "\n  ", {t:"<h1>Quiz night</h1>", flag:true, why:"A heading is visible content, so it belongs in the body. When the browser reaches this line, it ends the head and moves the heading into the body."}, "\n  ", {t:"<script src=\"quiz.js\" defer><\/script>", flag:false, why:"This line is correct. The script is in the head with `defer`, and it has its closing tag."}, "\n</head>"
     ]}
    ],
    apply:{intro:"Build a page from memory, then find out what each line protects you from.", tasks:[
@@ -601,39 +601,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l3-x1", type:"mcq", q:"Ana’s page has an `<h1>` (the club’s name) and an `<h2>` called “Events”. She wants a subheading “Summer picnic” inside the Events section. Which element?", after:1, options:[
-      {t:"`<h3>`", ok:true, why:"A subsection of an `<h2>` section is one level down: `<h3>`. Its size can be changed later with CSS."},
-      {t:"`<h2>`", why:"That would make “Summer picnic” a main section of the page, next to Events, rather than part of it."},
-      {t:"`<h5>`, because it’s a small heading", why:"Levels follow the outline, not size. Jumping from h2 to h5 skips levels."},
-      {t:"`<p><strong>Summer picnic</strong></p>`", why:"It may look like a heading, but it isn’t one, so it won’t appear in a screen reader’s headings list."}
+      {t:"`<h3>`", ok:true, why:"“Summer picnic” is part of an `<h2>` section, so its heading goes one level down, to `<h3>`. Ana can change the size later with CSS."},
+      {t:"`<h2>`", why:"With `<h2>`, “Summer picnic” would be a main section of its own next to Events, instead of part of Events."},
+      {t:"`<h5>`, because it’s a small heading", why:"Choose the level by the heading’s place in the outline, not by its size. Going from h2 to h5 skips levels."},
+      {t:"`<p><strong>Summer picnic</strong></p>`", why:"Bold text may look like a heading, but it’s still a paragraph, so it won’t appear in a screen reader’s headings list."}
     ]},
-    {id:"t2u2-l3-x2", type:"number", q:"How many items would a screen reader’s headings list show for this page?\n`<h1>Hilltown Garden</h1>`\n`<p><b>Latest news</b></p>`\n`<h2>Volunteer days</h2>`\n`<h3>Spring</h3>`\n`<p>Big, bold text styled with CSS</p>`\n`<h2>Allotment plots</h2>`", after:1, answer:4, tol:0, unit:"headings", why:"Only heading elements count: the `<h1>`, two `<h2>`s and one `<h3>`, so **4**. The bold paragraph and the styled paragraph are paragraphs, however they look.", wrongs:[
-      {v:6, tol:0, why:"That counts every line. The two `<p>` lines aren’t headings, however they look."},
-      {v:5, tol:0, why:"One of the paragraphs has slipped in. Bold or big text in a `<p>` is still a paragraph."},
+    {id:"t2u2-l3-x2", type:"number", q:"How many items would a screen reader’s headings list show for this page?\n`<h1>Hilltown Garden</h1>`\n`<p><b>Latest news</b></p>`\n`<h2>Volunteer days</h2>`\n`<h3>Spring</h3>`\n`<p>Big, bold text styled with CSS</p>`\n`<h2>Allotment plots</h2>`", after:1, answer:4, tol:0, unit:"headings", why:"Only heading elements count. The page has one `<h1>`, two `<h2>`s and one `<h3>`, so the list shows **4**. The bold paragraph and the styled paragraph are still paragraphs, however they look.", wrongs:[
+      {v:6, tol:0, why:"You counted every line. The two `<p>` lines aren’t headings, however they look."},
+      {v:5, tol:0, why:"You probably counted one of the paragraphs. Bold or big text in a `<p>` is still a paragraph."},
       {v:3, tol:0, why:"You may have left out the `<h3>`. Every level, from `<h1>` to `<h6>`, appears in the list."}
     ]},
       {id:"t2u2-l3-x9", type:"explain", q:"A friend uses `<h4>` for a section title because `<h2>` “looks too big”. Explain why heading levels should follow the page’s outline, not the size you want.", after:1, hint:"How does a screen reader user find their way around a long page? What can change the size?", model:"A heading’s size is only the browser’s default style. CSS can make any heading look however you like. What CSS can’t change is the meaning, and other software works from the meaning. A screen reader user often calls up the list of headings to understand the page and jump to a section. Levels that skip or don’t match the outline give a false picture of how the page is organized. Search engines use headings too. So choose the level by the heading’s place in the outline. If `<h2>` looks too big, change its CSS.", points:["Says size is only a default style that CSS can change", "Says screen readers (or search engines) use heading levels to understand structure", "Says wrong or skipped levels give a misleading outline", "Says to fix the look with CSS instead"]},
     {id:"t2u2-l3-x3", type:"spot", q:"Dmitri’s page outline is below. Tap each heading that breaks the advice in this lesson.", after:2, ask:"breaks the advice", mono:true, parts:[
-      {t:"<h1>Dmitri’s Bike Repairs</h1>", flag:false, why:"One main heading for the page: good."}, "\n", {t:"<h2>Services</h2>", flag:false, why:"A main section, one level below the h1."}, "\n", {t:"<h4>Puncture repair</h4>", flag:true, why:"This skips from h2 to h4. A subsection of Services should be h3."}, "\n", {t:"<h2>Prices</h2>", flag:false, why:"Back up to a new main section: going up levels is fine."}, "\n", {t:"<h2>Find us</h2>", flag:false, why:"Another main section."}, "\n", {t:"<h6>© 2026 Dmitri’s Bike Repairs</h6>", flag:true, why:"A copyright line isn’t a heading; h6 was chosen for its small size. Use a paragraph (in the page’s footer, Lesson 8) and CSS for the size."}
+      {t:"<h1>Dmitri’s Bike Repairs</h1>", flag:false, why:"The page has one main heading, as it should."}, "\n", {t:"<h2>Services</h2>", flag:false, why:"Services is a main section, so its heading is one level below the h1."}, "\n", {t:"<h4>Puncture repair</h4>", flag:true, why:"This heading skips from h2 to h4. “Puncture repair” is a subsection of Services, so it should be an h3."}, "\n", {t:"<h2>Prices</h2>", flag:false, why:"Prices starts a new main section, so it goes back up to h2. Going up levels is fine."}, "\n", {t:"<h2>Find us</h2>", flag:false, why:"“Find us” is another main section, so h2 is the right level."}, "\n", {t:"<h6>© 2026 Dmitri’s Bike Repairs</h6>", flag:true, why:"A copyright line isn’t a heading, and h6 was only chosen because it’s small. Use a paragraph (in the page’s footer, Lesson 8) and set the size with CSS."}
     ]},
     {id:"t2u2-l3-x4", type:"sort", q:"Hana is marking up a recipe site. For each list, `<ul>` or `<ol>`?", after:3, buckets:["`<ul>`: order doesn’t matter","`<ol>`: order matters"], items:[
-      {t:"Ingredients for a lentil soup", b:0, why:"You can gather ingredients in any order; the list is a set."},
-      {t:"The steps to make the soup", b:1, why:"Steps happen in sequence, so the numbers carry meaning."},
-      {t:"Allergens in the dish", b:0, why:"A set of facts with no sequence."},
-      {t:"The five most popular recipes this month, most popular first", b:1, why:"A ranking: position 1 means something different from position 5."},
-      {t:"Directions from the bus stop to a cooking class", b:1, why:"Directions only work in order."},
-      {t:"Kitchen tools you’ll need", b:0, why:"Another set where order doesn’t matter."}
+      {t:"Ingredients for a lentil soup", b:0, why:"You can gather the ingredients in any order."},
+      {t:"The steps to make the soup", b:1, why:"You have to follow the steps in sequence, so the numbers mean something."},
+      {t:"Allergens in the dish", b:0, why:"The allergens are a set of facts, and none of them has to come first."},
+      {t:"The five most popular recipes this month, most popular first", b:1, why:"In a ranking, position 1 means something different from position 5."},
+      {t:"Directions from the bus stop to a cooking class", b:1, why:"If you followed the directions in a different order, you wouldn’t get to the class."},
+      {t:"Kitchen tools you’ll need", b:0, why:"It doesn’t matter which tool you list first."}
     ]},
     {id:"t2u2-l3-x5", type:"mcq", q:"Kenji wants “Add the eggs” to have two sub-points. Which markup is correct?", after:3, options:[
-      {t:"`<ol><li>Add the eggs<ul><li>One at a time</li><li>Beat well</li></ul></li></ol>`", ok:true, why:"The sub-list is inside the `<li>` it belongs to. A list’s only children are `<li>` elements, so this is the only valid place for it."},
-      {t:"`<ol><li>Add the eggs</li><ul><li>One at a time</li><li>Beat well</li></ul></ol>`", why:"Here the `<ul>` is a direct child of the `<ol>`, which isn’t allowed. A validator reports it, and screen readers may announce the list oddly."},
-      {t:"`<ol><li>Add the eggs<br>- One at a time<br>- Beat well</li></ol>`", why:"Dashes and line breaks only look like a list. Software sees one item of text, not two sub-points."},
-      {t:"`<ol><li>Add the eggs</li><li>  One at a time</li><li>  Beat well</li></ol>`", why:"Extra spaces become one space, so these become ordinary steps 2 and 3, not sub-points of step 1."}
+      {t:"`<ol><li>Add the eggs<ul><li>One at a time</li><li>Beat well</li></ul></li></ol>`", ok:true, why:"The sub-list is inside the `<li>` it belongs to. Only `<li>` elements can be directly inside a list, so this is the one valid place for it."},
+      {t:"`<ol><li>Add the eggs</li><ul><li>One at a time</li><li>Beat well</li></ul></ol>`", why:"In this version the `<ul>` is a direct child of the `<ol>`, which isn’t allowed. A validator reports it, and screen readers may announce the list oddly."},
+      {t:"`<ol><li>Add the eggs<br>- One at a time<br>- Beat well</li></ol>`", why:"Dashes and line breaks only look like a list. Software sees one item of text here instead of two sub-points."},
+      {t:"`<ol><li>Add the eggs</li><li>  One at a time</li><li>  Beat well</li></ol>`", why:"The browser turns extra spaces into one space, so these lines become ordinary steps 2 and 3 instead of sub-points of step 1."}
     ]},
     {id:"t2u2-l3-x8", type:"mcq", q:"Sione’s club page uses bold paragraphs instead of headings, and lines starting with “•” instead of lists. A member who uses a screen reader says the page is “one long block”. What’s the root cause?", after:4, options:[
-      {t:"The structure is only visual, not in the code", ok:true, why:"Screen readers move around a page by its elements. Without `<h2>`s and `<ul>`s there’s nothing to jump to, and the page is read as continuous paragraphs. WCAG 1.3.1 asks for visible structure to exist in the code."},
-      {t:"The member’s screen reader is out of date", why:"No screen reader can find headings that aren’t marked up. The fix is in the HTML."},
-      {t:"The text is too long, so it should be shortened", why:"Length isn’t the problem; long pages are easy to move around when headings and lists are real elements."},
-      {t:"The bold text should be made bigger", why:"Size and weight are invisible to a screen reader. Only the element type changes what it can do."}
+      {t:"The structure is only visual, not in the code", ok:true, why:"Screen readers move around a page by its elements. Without `<h2>`s and `<ul>`s there’s nothing to jump to, so the page is read as one paragraph after another. WCAG 1.3.1 asks for the structure you can see to be in the code too."},
+      {t:"The member’s screen reader is out of date", why:"No screen reader can find headings that aren’t marked up. Sione needs to fix the HTML."},
+      {t:"The text is too long, so it should be shortened", why:"Long pages are easy to move around when the headings and lists are real elements, so the length isn’t the problem."},
+      {t:"The bold text should be made bigger", why:"A screen reader doesn’t notice how big or bold text is. Changing the type of element is what helps it."}
     ]}
    ],
    apply:{intro:"Mark up a real text by its meaning. A recipe, a club newsletter, a set of house rules or instructions for a hobby all work well.", tasks:[
@@ -734,29 +734,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l3-x6", type:"mcq", q:"Amara is writing a notice for her community hall: “Fire doors must be kept closed.” Which markup fits the meaning best?", after:0, options:[
-      {t:"`<p><strong>Fire doors must be kept closed.</strong></p>`", ok:true, why:"This is a matter of seriousness and safety, which is exactly what `<strong>` means: strong importance."},
-      {t:"`<p><em>Fire doors must be kept closed.</em></p>`", why:"`<em>` is stress emphasis, the way you’d stress a word to change a sentence’s meaning. Importance is `<strong>`."},
+      {t:"`<p><strong>Fire doors must be kept closed.</strong></p>`", ok:true, why:"This notice is about safety, so it’s serious. `<strong>` means strong importance, which fits."},
+      {t:"`<p><em>Fire doors must be kept closed.</em></p>`", why:"`<em>` is for stress emphasis, when you stress a word to change what a sentence means. For importance, use `<strong>`."},
       {t:"`<p><b>Fire doors must be kept closed.</b></p>`", why:"`<b>` draws attention **without** adding importance. This sentence is important, so `<strong>` fits."},
-      {t:"`<h1>Fire doors must be kept closed.</h1>`", why:"A heading names a section; it isn’t a way to make a sentence stand out. The page probably already has its own `<h1>`."}
+      {t:"`<h1>Fire doors must be kept closed.</h1>`", why:"A heading names a section, so don’t use one to make a sentence stand out. The page probably already has its own `<h1>`."}
     ]},
     {id:"t2u2-l7-x1", type:"sort", q:"Hana is marking up a page about her garden. Which element fits each piece of text?", after:1, buckets:["`<em>`","`<strong>`","`<i>`","`<b>`"], items:[
-      {t:"“Water the seedlings *every* day, not every week.” (spoken stress on “every”)", b:0, why:"Stressing “every” changes the meaning of the sentence: that is stress emphasis."},
-      {t:"“Never use weed killer near the pond.” (a safety warning)", b:1, why:"A serious warning is strong importance."},
-      {t:"The Latin name *Solanum lycopersicum*", b:2, why:"A scientific name is text in a different voice. Add `lang=\"la\"` as well."},
-      {t:"The seed brand “Sunny Seeds” in a review, to help readers find it", b:3, why:"A product name that should catch the eye, without being more important, fits `<b>`."}
+      {t:"“Water the seedlings *every* day, not every week.” (spoken stress on “every”)", b:0, why:"When you stress “every”, the meaning of the sentence changes. This is called stress emphasis."},
+      {t:"“Never use weed killer near the pond.” (a safety warning)", b:1, why:"This is a serious warning, so it needs strong importance."},
+      {t:"The Latin name *Solanum lycopersicum*", b:2, why:"A scientific name is text in a different voice, so it goes in `<i>`. Add `lang=\"la\"` as well."},
+      {t:"The seed brand “Sunny Seeds” in a review, to help readers find it", b:3, why:"Hana wants the brand name to catch the reader’s eye, but it isn’t more important than the rest. `<b>` fits that."}
     ]},
     {id:"t2u2-l7-x2", type:"mcq", q:"Kenji’s review page has one long paragraph quoted from a newspaper, and later a three-word phrase quoted inside one of his own sentences. Which pair of elements fits?", after:2, options:[
-      {t:"`<blockquote>` for the long paragraph, `<q>` for the short phrase", ok:true, why:"`<blockquote>` is for a long quotation shown as its own block; `<q>` is for a short one inside a sentence, and the browser adds the quotation marks."},
-      {t:"`<q>` for the long paragraph, `<blockquote>` for the short phrase", why:"That is the wrong way round: a `<blockquote>` would break his sentence into a separate block."},
-      {t:"`<cite>` for both", why:"`<cite>` is for the title of a work, such as the newspaper’s name, not for the quoted words."},
+      {t:"`<blockquote>` for the long paragraph, `<q>` for the short phrase", ok:true, why:"`<blockquote>` is for a long quotation shown as its own block. `<q>` is for a short one inside a sentence, and the browser adds the quotation marks."},
+      {t:"`<q>` for the long paragraph, `<blockquote>` for the short phrase", why:"These are the wrong way round. A `<blockquote>` would break his sentence by putting the phrase in a separate block."},
+      {t:"`<cite>` for both", why:"`<cite>` is for the title of a work, such as the newspaper’s name. It isn’t for the words you quote."},
       {t:"`<em>` for both, so they stand out", why:"`<em>` is stress emphasis. It doesn’t tell software that the words are quoted from someone else."}
     ]},
     {id:"t2u2-l3-x7", type:"match", q:"Match each piece of text on a library’s page with the element that fits its meaning.", after:3, pairs:[
-      ["The scientific name *Quercus robur* in a nature article","<i lang=\"la\">","A different voice (a Latin name), with `lang` so it’s pronounced correctly."],
-      ["A two-line quote from a reader, shown as its own block","<blockquote>","Block quotations get their own element, usually indented by the browser."],
+      ["The scientific name *Quercus robur* in a nature article","<i lang=\"la\">","A Latin name is text in a different voice, so it goes in `<i>`. With `lang`, it’s also pronounced correctly."],
+      ["A two-line quote from a reader, shown as its own block","<blockquote>","A block quotation gets its own element, and the browser usually indents it."],
       ["The title of a novel being reviewed","<cite>","`<cite>` is for the title of a creative work."],
-      ["The opening date, 2026-09-01, for calendar tools","<time datetime>","`datetime` gives software a date it can read without guessing."],
-      ["“WCAG” the second time it appears","<abbr>","An abbreviation; spell it out in full in the text the first time."]
+      ["The opening date, 2026-09-01, for calendar tools","<time datetime>","`datetime` gives calendar tools and other software a date they can read without guessing."],
+      ["“WCAG” the second time it appears","<abbr>","WCAG is an abbreviation. Spell it out in full in the text the first time you use it."]
     ]}
    ],
    apply:{intro:"Use the new elements in a short text of your own.", tasks:[
@@ -878,20 +878,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l4-x1", type:"mcq", q:"Kenji’s site has `index.html` at the top, and a folder `events` containing `quiz.html`. Which `href` in **index.html** links to the quiz page, both on Kenji’s computer and once the site is online?", after:1, options:[
-      {t:"`events/quiz.html`", ok:true, why:"From index.html, go into the events folder, then to quiz.html. It’s relative, so it keeps working wherever the site folder is kept."},
-      {t:"`../events/quiz.html`", why:"`..` goes **up** a folder. index.html is already at the top of the site, so on Kenji’s computer this looks outside the site folder, and the link breaks. Online, the browser can’t go above the top of the site, so it drops the extra `..`. Don’t rely on that luck."},
-      {t:"`quiz.html`", why:"That looks for quiz.html in the **same** folder as index.html, where it doesn’t exist."},
-      {t:"`quiz/events.html`", why:"The folder and the file are the wrong way round: this looks for a folder called quiz containing a file called events.html. The folder comes first, then a forward slash, then the file."}
+      {t:"`events/quiz.html`", ok:true, why:"Starting from index.html, the browser goes into the events folder and finds quiz.html there. The path is relative, so it keeps working wherever the site folder is kept."},
+      {t:"`../events/quiz.html`", why:"`..` goes **up** a folder. index.html is already at the top of the site, so on Kenji’s computer this path looks outside the site folder and the link breaks. Online, the browser can’t go above the top of the site, so it drops the extra `..`. Don’t rely on that luck."},
+      {t:"`quiz.html`", why:"With this path, the browser looks for quiz.html in the **same** folder as index.html, and it isn’t there."},
+      {t:"`quiz/events.html`", why:"The folder and the file are the wrong way round. This path looks for a folder called quiz with a file called events.html in it. Write the folder first, then a forward slash, then the file."}
     ]},
     {id:"t2u2-l4-x2", type:"match", q:"Match each `href` with what happens when someone follows the link.", after:3, pairs:[
-      ["`#opening-hours`","Jumps to the element with that id on this page","A fragment on its own stays on the current page."],
-      ["`mailto:hello@example.org`","Opens a new email to that address","The `mailto:` scheme hands the address to the visitor’s email app."],
-      ["`tel:+442079460123`","Offers to call the number","Phones (and some computer apps) handle the `tel:` scheme."],
-      ["`../index.html`","Goes up one folder, to that folder’s index.html","`..` means the folder above."],
-      ["`https://example.org/menu.html`","Opens that exact address, from anywhere","An absolute URL doesn’t depend on where the linking page is."]
+      ["`#opening-hours`","Jumps to the element with that id on this page","When a link is only a fragment, the visitor stays on the current page."],
+      ["`mailto:hello@example.org`","Opens a new email to that address","`mailto:` passes the address to the visitor’s email app."],
+      ["`tel:+442079460123`","Offers to call the number","`tel:` links are handled by phones and by some computer apps."],
+      ["`../index.html`","Goes up one folder, to that folder’s index.html","`..` means the folder above this one."],
+      ["`https://example.org/menu.html`","Opens that exact address, from anywhere","An absolute URL works the same way whichever page the link is on."]
     ]},
     {id:"t2u2-l4-x3", type:"spot", q:"These are the link texts on Priya’s yoga studio page, as a screen reader’s links list would read them. Tap every one that doesn’t make sense out of context.", after:4, ask:"doesn’t make sense on its own", parts:[
-      {t:"Class schedule", flag:false, why:"Clear on its own: it’s a link to the schedule."}, " · ", {t:"Click here", flag:true, why:"Out of context, this says nothing about where it goes. Use the destination’s name instead."}, " · ", {t:"Price list (PDF, 150 KB)", flag:false, why:"Says what it is and warns that it’s a file, with its size."}, " · ", {t:"Read more", flag:true, why:"Read more about what? If several links say this, they’re impossible to tell apart. “Read more about beginners’ classes” works."}, " · ", {t:"https://example.org/tt-v2.html", flag:true, why:"A long address is hard to listen to (it may be read letter by letter) and doesn’t say what the page is."}, " · ", {t:"Directions to the studio (opens in new tab)", flag:false, why:"Clear destination, plus a warning about the new tab."}, " · ", {t:"Contact us", flag:false, why:"Short and clear."}
+      {t:"Class schedule", flag:false, why:"Even on its own, “Class schedule” tells you where the link goes."}, " · ", {t:"Click here", flag:true, why:"Out of context, “Click here” says nothing about where the link goes. Use the name of the destination instead."}, " · ", {t:"Price list (PDF, 150 KB)", flag:false, why:"This text says what the link is, and it warns you that it’s a file and how big it is."}, " · ", {t:"Read more", flag:true, why:"On its own, this doesn’t say what you’d read more about. If several links say it, you can’t tell them apart. “Read more about beginners’ classes” would work."}, " · ", {t:"https://example.org/tt-v2.html", flag:true, why:"A long address is hard to listen to, because it may be read letter by letter. It also doesn’t say what the page is."}, " · ", {t:"Directions to the studio (opens in new tab)", flag:false, why:"This text says where the link goes and warns you about the new tab."}, " · ", {t:"Contact us", flag:false, why:"“Contact us” is short, and you know what you’ll find there."}
     ]},
       {id:"t2u2-l4-x9", type:"explain", q:"A page says: “To see our menu, click here.” Explain why “click here” is weak link text, and how to fix it.", after:4, size:"2–3 sentences", hint:"How do people usually meet links: in the middle of a sentence, or on their own?", model:"People usually meet links out of context: sighted visitors scan the page for links, and screen reader users often call up a list of every link. A list full of “click here” tells them nothing about where each one goes. The fix is to put the meaning in the link words themselves, as in “See our full menu”, without adding “link”, which screen readers already announce. If the link opens a file, say its type and size, such as “(PDF, 2 MB)”.", points:["Says links are often met out of context (scanning or a list of links)", "Says “click here” doesn’t say where the link goes", "Puts the destination in the link text itself", "Mentions not writing “link”, or saying the file type and size"]}
    ],
@@ -1003,35 +1003,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l4-x4", type:"sort", q:"Fatima is adding images to her community choir’s site. Which images need descriptive alt text, and which are decorative (`alt=\"\"`)?", after:1, buckets:["Describe it in alt","Decorative: `alt=\"\"`"], items:[
-      {t:"A photo of the choir performing, on the “About us” page", b:0, why:"It’s content: it shows who the choir is. Something like “The choir singing in the town hall, about thirty people in blue” works."},
-      {t:"A curly divider line between sections", b:1, why:"Pure decoration; it carries no information."},
+      {t:"A photo of the choir performing, on the “About us” page", b:0, why:"The photo shows who the choir is, so it’s content. You could write something like “The choir singing in the town hall, about thirty people in blue”."},
+      {t:"A curly divider line between sections", b:1, why:"The divider line is only there to look nice. It gives no information."},
       {t:"A phone icon right next to the words “Phone: +44 20 7946 0000”", b:1, why:"The text already says “Phone”, so describing the icon would only repeat it."},
-      {t:"A poster image announcing the concert date and venue", b:0, why:"The poster holds information. The alt must include its text: the date and the venue."},
-      {t:"The choir’s logo, which is a link to the home page", b:0, why:"An image link needs alt that says where it goes, such as “Hilltown Choir home”. With an empty alt, the link would have no name."},
-      {t:"A soft background photo of sheet music, used only for mood", b:1, why:"It adds atmosphere, not information. Screen reader users lose nothing by skipping it."}
+      {t:"A poster image announcing the concert date and venue", b:0, why:"The poster gives people information, so the alt must include its text: the date and the venue."},
+      {t:"The choir’s logo, which is a link to the home page", b:0, why:"When an image is a link, its alt should say where the link goes, such as “Hilltown Choir home”. With an empty alt, the link would have no name."},
+      {t:"A soft background photo of sheet music, used only for mood", b:1, why:"The background photo adds atmosphere but no information. Screen reader users don’t miss anything if it’s skipped."}
     ]},
     {id:"t2u2-l4-x5", type:"mcq", q:"Tomás’s event page reads: “Join our beach clean-up on Saturday.” Next to it is a photo of last year’s volunteers holding full garbage bags on the beach. Which alt is best?", after:1, options:[
-      {t:"`alt=\"Volunteers on the beach holding full garbage bags at last year’s clean-up\"`", ok:true, why:"It says what the photo adds in this context: what the event looks like and what was achieved. It’s brief and specific."},
-      {t:"`alt=\"Image of people\"`", why:"“Image of” repeats what screen readers already say, and “people” leaves out everything that matters here."},
-      {t:"`alt=\"\"`", why:"An empty alt is for decoration. This photo shows what the event is like, which the text doesn’t say, so it’s content."},
-      {t:"`alt=\"beach_cleanup_2025_final.jpg\"`", why:"A file name tells listeners nothing useful. That’s what some screen readers fall back to when alt is **missing**; don’t copy it on purpose."}
+      {t:"`alt=\"Volunteers on the beach holding full garbage bags at last year’s clean-up\"`", ok:true, why:"This alt says what the photo adds to the text: what the event looks like and what the volunteers achieved. It’s also short and specific."},
+      {t:"`alt=\"Image of people\"`", why:"Screen readers already say that it’s an image, so “Image of” repeats that. “People” leaves out everything that matters in this photo."},
+      {t:"`alt=\"\"`", why:"An empty alt is for decoration. This photo shows what the event is like, and the text doesn’t say that, so the photo is content."},
+      {t:"`alt=\"beach_cleanup_2025_final.jpg\"`", why:"A file name tells listeners nothing useful. Some screen readers read it out when the alt is **missing**, so don’t write one there on purpose."}
     ]},
-    {id:"t2u2-l4-x6", type:"number", q:"Ana’s photo is 1200 pixels wide and 900 pixels tall, and her `<img>` has `width=\"1200\" height=\"900\"`. Her CSS shows it 400 pixels wide, keeping its shape. How tall, in pixels, is the space the browser keeps before the photo loads?", after:2, answer:300, tol:0, unit:"px", why:"The shape (aspect ratio) is 1200 : 900, so height = 900 ÷ 1200 × 400 = 0.75 × 400 = **300** pixels. Because width and height are in the HTML, the browser can work this out before the file arrives, so nothing jumps.", wrongs:[
-      {v:900, tol:0, why:"That’s the photo’s full height. Shown 400 pixels wide, it’s scaled down in proportion."},
-      {v:533, tol:1, why:"That divides the wrong way round (1200 ÷ 900 × 400). A landscape photo is shorter than it is wide."},
-      {v:400, tol:0, why:"That would make it square. The photo is wider than it is tall."}
+    {id:"t2u2-l4-x6", type:"number", q:"Ana’s photo is 1200 pixels wide and 900 pixels tall, and her `<img>` has `width=\"1200\" height=\"900\"`. Her CSS shows it 400 pixels wide, keeping its shape. How tall, in pixels, is the space the browser keeps before the photo loads?", after:2, answer:300, tol:0, unit:"px", why:"The shape (aspect ratio) is 1200 : 900, so the height is 900 ÷ 1200 × 400 = 0.75 × 400 = **300** pixels. Because the width and height are in the HTML, the browser can work this out before the file arrives, and nothing on the page jumps.", wrongs:[
+      {v:900, tol:0, why:"900 is the photo’s full height. When it’s shown 400 pixels wide, the height shrinks in proportion."},
+      {v:533, tol:1, why:"You divided the wrong way round (1200 ÷ 900 × 400). A landscape photo is shorter than it is wide."},
+      {v:400, tol:0, why:"A height of 400 would make the photo square, but it’s wider than it is tall."}
     ], hint2:"Height ÷ width stays the same: 900 ÷ 1200 = 0.75."},
     {id:"t2u2-l4-x7", type:"mcq", q:"Oluwaseun needs his bakery’s logo on the site: a simple shape with two colors and the bakery’s name. It should look sharp on a phone and on a huge screen. Which format suits it best?", after:3, options:[
-      {t:"SVG", ok:true, why:"A logo made of shapes and text is ideal for SVG: it’s drawn from instructions, so it stays sharp at any size, and the file is usually tiny."},
-      {t:"JPEG", why:"JPEG is for photos. Its lossy compression blurs sharp edges and text, and it can’t be scaled up without getting fuzzy."},
-      {t:"A very large PNG, shrunk with width and height", why:"PNG keeps edges sharp, but a big file costs download time, and at bigger sizes it still blurs in the end. A format drawn from shapes avoids both."},
-      {t:"A photo of the printed logo", why:"A photo adds blur, shadows and background. Ask whoever designed it for the original SVG file."}
+      {t:"SVG", ok:true, why:"SVG draws a picture from instructions, so a logo made of shapes and text stays sharp at any size. The file is usually tiny too."},
+      {t:"JPEG", why:"JPEG is made for photos. Its lossy compression blurs sharp edges and text, and the logo would get fuzzy when it’s scaled up."},
+      {t:"A very large PNG, shrunk with width and height", why:"PNG keeps edges sharp, but a big file takes longer to download, and it still gets blurry if you make it big enough. A format that’s drawn from shapes avoids both problems."},
+      {t:"A photo of the printed logo", why:"A photo adds blur, shadows and a background. It’s better to ask whoever designed the logo for the original SVG file."}
     ]},
     {id:"t2u2-l4-x8", type:"mcq", q:"Mei finds a lovely photo of a mountain through an image search for her hiking club’s page. The page it came from shows no license or © notice. What should she do?", after:4, options:[
-      {t:"Assume it’s protected; use her own photo or a clearly licensed one", ok:true, why:"Copyright applies automatically, notice or not. A Creative Commons image credited with Title, Author, Source and License, or her own photo, avoids the problem."},
-      {t:"Use it, because with no © notice it’s public domain", why:"No notice is needed for copyright to apply. Missing information means “ask, or assume all rights reserved”, not “free”."},
-      {t:"Use it, but point `src` at the original site so she isn’t copying it", why:"That’s hotlinking: it still uses the work without permission, uses their bandwidth, and the image can change or disappear."},
-      {t:"Use it, as long as the club’s site isn’t making money", why:"Non-commercial use doesn’t remove copyright. Some licenses allow non-commercial use, but only if the owner has given that license."}
+      {t:"Assume it’s protected; use her own photo or a clearly licensed one", ok:true, why:"Copyright applies automatically, with or without a notice. To avoid the problem, Mei can use her own photo, or a Creative Commons image that she credits with Title, Author, Source and License."},
+      {t:"Use it, because with no © notice it’s public domain", why:"Copyright applies even without a notice. If the information is missing, Mei should ask, or assume that all rights are reserved."},
+      {t:"Use it, but point `src` at the original site so she isn’t copying it", why:"This is called hotlinking. The club would still be using the photo without permission, and using the other site’s bandwidth too. The image could also change or disappear."},
+      {t:"Use it, as long as the club’s site isn’t making money", why:"A photo is still under copyright when nobody makes money with it. Some licenses allow non-commercial use, but only if the owner has given the photo that license."}
     ]}
    ],
    apply:{intro:"Write alt text for real photos, and credit an image correctly.", tasks:[
@@ -1119,23 +1119,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l5-x1", type:"match", q:"Match each element with what belongs in it.", after:0, pairs:[
-      ["`<header>`","The site name or logo at the top","A top-level header becomes the banner landmark."],
-      ["`<nav>`","The main menu of links to other pages","Navigation landmarks are for the main sets of links, not every link."],
-      ["`<main>`","The content that is special to this page","There’s one main per page, and screen readers can jump straight to it."],
-      ["`<aside>`","A box of related links beside an article","Related but separate content is complementary."],
-      ["`<footer>`","Copyright and contact details","A top-level footer becomes the contentinfo landmark."]
+      ["`<header>`","The site name or logo at the top","When a header is at the top level of the page, it becomes the banner landmark."],
+      ["`<nav>`","The main menu of links to other pages","Use `<nav>` for the main sets of links. Not every link needs to be in one."],
+      ["`<main>`","The content that is special to this page","There’s one `<main>` on each page, and screen readers can jump straight to it."],
+      ["`<aside>`","A box of related links beside an article","The related links go with the article but are separate from it, so they’re complementary content."],
+      ["`<footer>`","Copyright and contact details","When a footer is at the top level of the page, it becomes the contentinfo landmark."]
     ]},
     {id:"t2u2-l5-x2", type:"mcq", q:"Hana’s recipe site shows several recipe cards on its home page. Each has a heading, a photo and a short description, and each could be shared on its own. Which element should wrap each card?", after:1, options:[
-      {t:"`<article>`", ok:true, why:"Each card is complete and would make sense on its own, which is exactly what `<article>` means."},
-      {t:"`<main>`", why:"There’s only one `<main>` per page, for the page’s whole main content. The cards are inside it."},
-      {t:"`<aside>`", why:"`<aside>` is for content that’s related but secondary. The recipes are the main content here."},
-      {t:"`<nav>`", why:"Even if each card links somewhere, the cards are content, not the site’s navigation menu."}
+      {t:"`<article>`", ok:true, why:"Each recipe card is complete and would make sense on its own, so `<article>` fits."},
+      {t:"`<main>`", why:"A page has only one `<main>`, which holds all of its main content. The cards go inside it."},
+      {t:"`<aside>`", why:"`<aside>` is for related content that’s less important. On this page, the recipes are the main content."},
+      {t:"`<nav>`", why:"Each card may link somewhere, but the cards are still content. They aren’t the site’s navigation menu."}
     ]},
     {id:"t2u2-l5-x10", type:"mcq", q:"Lucía’s café page has a part with the heading “Find us”, the address and a few lines about parking. It wouldn’t make sense on another site. Which element fits that part best?", after:1, options:[
-      {t:"`<section>`", ok:true, why:"It’s a part of the page with its own topic and a heading, but it only makes sense on this page: a section."},
+      {t:"`<section>`", ok:true, why:"“Find us” has its own topic and a heading, but it only makes sense on this page. A `<section>` fits a part like this."},
       {t:"`<article>`", why:"An article makes sense on its own, like a post or an event. “Find us” only makes sense as part of the café’s page."},
-      {t:"`<div>`", why:"A div has no meaning. Here there is a better choice, because the part has a topic and a heading."},
-      {t:"`<footer>`", why:"The footer is for small print at the bottom of the page, not for a main part of the content."}
+      {t:"`<div>`", why:"A `<div>` has no meaning. This part has a topic and a heading, so there’s a better choice."},
+      {t:"`<footer>`", why:"The footer is for small print at the bottom of the page. “Find us” is a main part of the content."}
     ]}
    ],
    apply:{intro:"Give a page of your own its regions.", tasks:[
@@ -1220,20 +1220,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l5-x3", type:"sort", q:"Dmitri is deciding where to use an HTML table. Data table, or not a table?", after:0, buckets:["A data table","Not a table"], items:[
-      {t:"Bus times: stops down the side, departure times across the top", b:0, why:"Each time is understood by its stop and its column: real rows and columns."},
-      {t:"Comparing three phone plans by price, data and minutes", b:0, why:"A comparison grid is typical table data."},
-      {t:"Putting a photo to the left of a paragraph", b:1, why:"That’s layout. Use CSS (Unit 3), not a table."},
-      {t:"A two-column page with a sidebar", b:1, why:"Page layout is CSS’s job. Layout tables confuse screen readers and don’t adapt to phones."},
-      {t:"League results: team, played, won, points", b:0, why:"Rows of teams with the same columns of figures: a data table."},
-      {t:"A list of volunteers’ names", b:1, why:"One column of items is a list (`<ul>`), not a table."}
+      {t:"Bus times: stops down the side, departure times across the top", b:0, why:"You understand each time by looking at its stop and its column, so the rows and columns mean something."},
+      {t:"Comparing three phone plans by price, data and minutes", b:0, why:"You’re comparing the plans by the same three facts, and a table is a good way to show that."},
+      {t:"Putting a photo to the left of a paragraph", b:1, why:"Where the photo goes is a question of layout. Use CSS for that (Unit 3)."},
+      {t:"A two-column page with a sidebar", b:1, why:"Use CSS for the layout of a page. Layout tables confuse screen readers and don’t adapt to phones."},
+      {t:"League results: team, played, won, points", b:0, why:"Every team has a row, and all the rows have the same columns of figures."},
+      {t:"A list of volunteers’ names", b:1, why:"The names make only one column, so they’re a list (`<ul>`)."}
     ]},
-    {id:"t2u2-l9-x1", type:"number", q:"Mei’s table of opening hours has a header row with **Day** and **Hours**, then one row for each day from Monday to Friday. How many `<tr>` elements does it have?", after:1, answer:6, tol:0, unit:"rows", why:"Each row is one `<tr>`: 1 header row + 5 days (Monday to Friday) = **6**. Header cells don’t change that: a row of `<th>` cells is still a `<tr>`.", wrongs:[
-      {v:5, tol:0, why:"That counts only the days. The header row is a `<tr>` too."},
-      {v:12, tol:0, why:"That counts cells (6 rows × 2 cells), not rows. Each `<tr>` holds two cells."},
-      {v:2, tol:0, why:"That counts columns. Rows go down the table: one for the headers and one for each day."}
+    {id:"t2u2-l9-x1", type:"number", q:"Mei’s table of opening hours has a header row with **Day** and **Hours**, then one row for each day from Monday to Friday. How many `<tr>` elements does it have?", after:1, answer:6, tol:0, unit:"rows", why:"Each row is one `<tr>`. There’s 1 header row and 5 days (Monday to Friday), so that’s **6**. A row of `<th>` cells is still a `<tr>`.", wrongs:[
+      {v:5, tol:0, why:"You counted only the days. The header row is a `<tr>` too."},
+      {v:12, tol:0, why:"You counted the cells (6 rows × 2 cells). Each `<tr>` holds two cells, so count the rows instead."},
+      {v:2, tol:0, why:"You counted the columns. The rows go down the table: one for the headers and one for each day."}
     ], hint2:"Count the header row as well as the days."},
     {id:"t2u2-l5-x4", type:"spot", q:"Ana built a price table for her bike repair stall. Tap the parts that should be fixed.", after:2, ask:"should be fixed", mono:true, parts:[
-      "<table>\n  ", {t:"<caption>Repair prices</caption>", flag:false, why:"A caption first inside the table: exactly right."}, "\n  <tr>\n    ", {t:"<td>Repair</td>", flag:true, why:"This is a column header, so it should be `<th scope=\"col\">Repair</th>`. As a `<td>`, a screen reader treats it as ordinary data."}, "\n    ", {t:"<th scope=\"col\">Price</th>", flag:false, why:"A correct column header."}, "\n  </tr>\n  <tr>\n    ", {t:"<th scope=\"row\">Puncture</th>", flag:false, why:"A correct row header: it names what this row is about."}, "\n    ", {t:"<td>8.00</td>", flag:false, why:"An ordinary data cell."}, "\n  </tr>\n  <tr>\n    ", {t:"<td><b>Brakes</b></td>", flag:true, why:"Bold only makes it look like a header. It should be `<th scope=\"row\">Brakes</th>`, like Puncture above."}, "\n    <td>15.00</td>\n  </tr>\n</table>"
+      "<table>\n  ", {t:"<caption>Repair prices</caption>", flag:false, why:"The caption comes first inside the table, where it belongs."}, "\n  <tr>\n    ", {t:"<td>Repair</td>", flag:true, why:"This is a column header, so it should be `<th scope=\"col\">Repair</th>`. As a `<td>`, a screen reader treats it as ordinary data."}, "\n    ", {t:"<th scope=\"col\">Price</th>", flag:false, why:"This column header is correct."}, "\n  </tr>\n  <tr>\n    ", {t:"<th scope=\"row\">Puncture</th>", flag:false, why:"This row header is correct. It names what the row is about."}, "\n    ", {t:"<td>8.00</td>", flag:false, why:"The price is ordinary data, so `<td>` is right."}, "\n  </tr>\n  <tr>\n    ", {t:"<td><b>Brakes</b></td>", flag:true, why:"Bold only makes “Brakes” look like a header. It should be `<th scope=\"row\">Brakes</th>`, like Puncture above."}, "\n    <td>15.00</td>\n  </tr>\n</table>"
     ]}
    ],
    apply:{intro:"Build a table for information you really use.", tasks:[
@@ -1341,18 +1341,18 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l5-x5", type:"mcq", q:"Lucía’s sign-up form has `<label for=\"email\">Email</label>` and `<input type=\"email\" id=\"e-mail\" name=\"email\">`. What’s the effect?", after:0, options:[
-      {t:"The label isn’t connected to the input", ok:true, why:"`for` must match the input’s `id` exactly. “email” and “e-mail” are different, so the connection is lost even though the label looks right: tapping it does nothing, and screen readers may announce a field with no label."},
-      {t:"It works, because the `name` matches the label’s `for`", why:"`for` connects to `id`, not `name`. `name` only names the data when it’s sent."},
-      {t:"It works, because the label is right next to the input", why:"Being next to each other on screen doesn’t connect them in the code."},
-      {t:"The form can’t be sent", why:"The form can still be sent; the problem is that the field has no connected label."}
+      {t:"The label isn’t connected to the input", ok:true, why:"`for` must match the input’s `id`. “email” and “e-mail” are different, so the two aren’t connected, even though the label looks right. Tapping the label does nothing, and screen readers may announce a field with no label."},
+      {t:"It works, because the `name` matches the label’s `for`", why:"`for` connects to `id`, not to `name`. The `name` only says what the data is called when the form is sent."},
+      {t:"It works, because the label is right next to the input", why:"The label and the input are next to each other on the screen, but that doesn’t connect them in the code."},
+      {t:"The form can’t be sent", why:"People can still send the form. The problem is that the field has no connected label."}
     ]},
       {id:"t2u2-l5-x9", type:"explain", q:"Explain why every form field needs a real `<label>` connected to it with `for` and `id`, and why gray placeholder text inside the box isn’t a substitute.", after:0, hint:"What three things does the for–id connection do? What happens to a placeholder when you type?", model:"When a label’s `for` matches the input’s `id`, three things happen. First, tapping the label puts the cursor in the field or checks the box, which gives a bigger target. Second, screen readers read the label when the field is in use, so people know what to enter. Third, people who use voice control can say the label’s words to reach the field. A placeholder can’t do that job. It disappears as soon as someone types. It often has low contrast. Screen readers don’t always read it. So people can forget what the field was for.", points:["Says `for` must match the input’s `id`", "Says tapping the label focuses the field or checks the box", "Says screen readers (or voice control) use the label", "Says a placeholder disappears when typing and isn’t reliably read"]},
     {id:"t2u2-l5-x6", type:"match", q:"Sione is building a booking form for a community workshop. Match each piece of information with the best input type.", after:2, pairs:[
       ["Email address","type=\"email\"","The browser checks for an @, and many phones show an @ key."],
-      ["Cell phone number","type=\"tel\"","Phones show a number keypad. Formats differ by country, so the browser doesn’t check it."],
+      ["Cell phone number","type=\"tel\"","Phones show a number keypad for this type. Number formats differ from country to country, so the browser doesn’t check them."],
       ["Number of tickets (1 to 6)","type=\"number\"","With `min=\"1\" max=\"6\"`, the browser checks the range."],
-      ["Workshop date","type=\"date\"","A date picker, shown in the visitor’s own date format."],
-      ["“I agree to the hall rules”","type=\"checkbox\"","A yes-or-no choice is a checkbox. Add `required` if it must be checked."]
+      ["Workshop date","type=\"date\"","The visitor gets a date picker in their own date format."],
+      ["“I agree to the hall rules”","type=\"checkbox\"","A checkbox is good for a yes-or-no choice. Add `required` if people must check it."]
     ]}
    ],
    apply:{intro:"Build a small form for something real, and check every label.", tasks:[
@@ -1462,23 +1462,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u2-l5-x8", type:"order", q:"Put Priya’s steps for checking her finished page in a sensible order.", after:0, items:[
-      {t:"Copy the whole document, from `<!doctype html>` to `</html>`", why:"The validator needs the complete page to check things like the title and doctype."},
-      {t:"Paste it into **Validate by Direct Input** and press **Check**", why:"Direct Input works on any device without publishing the page."},
-      {t:"Fix the first error in the list", why:"The first error can cause several later messages, so start at the top."},
-      {t:"Check again, and repeat until there are no errors", why:"Checking again shows which messages disappeared with each fix."},
-      {t:"Do the human checks: headings, alt text, link text, labels, keyboard", why:"Last, because the validator can’t judge meaning. These find what it misses."}
+      {t:"Copy the whole document, from `<!doctype html>` to `</html>`", why:"The validator needs the complete page so that it can check things like the title and the doctype."},
+      {t:"Paste it into **Validate by Direct Input** and press **Check**", why:"Direct Input works on any device, and you don’t have to publish the page first."},
+      {t:"Fix the first error in the list", why:"One error at the top can cause several messages further down, so start with the first."},
+      {t:"Check again, and repeat until there are no errors", why:"When you check again, you see which messages went away after each fix."},
+      {t:"Do the human checks: headings, alt text, link text, labels, keyboard", why:"These checks come last. The validator can’t judge meaning, so you look for what it missed."}
     ]},
     {id:"t2u2-l11-x1", type:"mcq", q:"The validator shows: “Error: The heading “Prices” (with computed level 5) follows the heading “Services” (with computed level 3), skipping 1 heading level.” How should Dmitri fix it?", after:1, options:[
-      {t:"Make “Prices” an `<h4>`", ok:true, why:"After an `<h3>`, the next level down is `<h4>`. The message says one level (level 4) was skipped between them."},
-      {t:"Make “Services” an `<h5>`", why:"That would hide the problem higher up: “Services” would then skip levels after the heading above it."},
-      {t:"Delete the heading “Prices”", why:"The heading is useful. Only its level is wrong."},
-      {t:"Ignore it, because it’s only a warning", why:"The message says **Error**, so it breaks a rule. Warnings and Info notes are advice."}
+      {t:"Make “Prices” an `<h4>`", ok:true, why:"After an `<h3>`, the next level down is `<h4>`. The message says that one level (level 4) was skipped between the two headings."},
+      {t:"Make “Services” an `<h5>`", why:"That would move the problem higher up, because “Services” would then skip levels after the heading above it."},
+      {t:"Delete the heading “Prices”", why:"The heading is useful, and only its level is wrong."},
+      {t:"Ignore it, because it’s only a warning", why:"The message says **Error**, so the page breaks a rule. Warnings and Info notes are only advice."}
     ]},
     {id:"t2u2-l5-x7", type:"mcq", q:"Kenji’s page passes the W3C validator with no errors. His friend says, “Great, so it’s accessible.” What’s the most accurate reply?", after:3, options:[
-      {t:"Not necessarily: valid isn’t the same as accessible", ok:true, why:"The validator checks that the HTML follows the rules, not whether alt text, link text or headings make sense. Valid code is a good foundation, but `alt=\"image\"` and “click here” are perfectly valid. Human checks are still needed."},
-      {t:"Yes: valid HTML is accessible by definition", why:"Validity is about the code’s rules. Meaningless alt text or a confusing heading text can be valid."},
-      {t:"No: the validator only checks spelling", why:"It checks much more than spelling: nesting, required elements and attributes, duplicate ids and where elements may go."},
-      {t:"It depends on the browser the friend uses", why:"Problems like vague link text affect people in every browser. It’s about the content, not the browser."}
+      {t:"Not necessarily: valid isn’t the same as accessible", ok:true, why:"The validator checks that the HTML follows the rules. It can’t tell whether alt text, link text or headings make sense, so `alt=\"image\"` and “click here” pass without an error. Valid code is a good start, but a person still has to check the page."},
+      {t:"Yes: valid HTML is accessible by definition", why:"Valid only means that the code follows the rules. A page with meaningless alt text or a confusing heading can still be valid."},
+      {t:"No: the validator only checks spelling", why:"The validator checks much more than spelling. It looks at nesting, required elements and attributes, duplicate ids and where elements may go."},
+      {t:"It depends on the browser the friend uses", why:"Vague link text is a problem for people in every browser, because it’s part of the content."}
     ]}
    ],
    apply:{intro:"Check a page you built in this unit, with the validator and with your own eyes.", tasks:[
@@ -1501,18 +1501,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u2-q02","t2u2-q05","t2u2-q12","t2u2-q15","t2u2-q20","t2u2-q23","t2u2-q28","t2u2-q31","t2u2-q37","t2u2-q40","t2u2-q43","t2u2-q44"],
   cpBank:[
-    {id:"t2u2-cp01", lesson:"t2u2-l6", level:1, q:"Lena leaves a note in her page’s HTML: `<!-- Wi-Fi password: tulip22 -->`. Once the page is online, who can read it?", options:[{t:"Nobody, because the browser skips comments", why:"The browser skips comments when it draws the page, but they are still in the file it receives. Anyone can read them in the source."}, {t:"Anyone who views the page’s source", ok:true, why:"Comments are hidden from the page but not private. Every visitor downloads the file, and view source shows them."}, {t:"Only Lena, because she wrote it in her editor", why:"Once published, the whole file goes to every visitor’s browser. This includes the comments."}, {t:"Only people who know the site’s password", why:"View source needs no password. Never put passwords, keys or private notes in a comment."}]},
-    {id:"t2u2-cp02", lesson:"t2u2-l6", level:2, q:"Kofi writes `<div class=\"note\" />` and then three paragraphs. What does the browser do with that slash?", options:[{t:"Treats it as an empty div, closed before the paragraphs start", why:"That would be true in XHTML, an older, stricter way of writing HTML, but not in HTML. In HTML the slash doesn’t close an element that isn’t void."}, {t:"Shows the slash as text on the page", why:"The slash is inside the tag, so it is never shown. The browser simply ignores it."}, {t:"Ignores it, so the paragraphs end up inside the div", ok:true, why:"The slash is only allowed (and ignored) on void elements. `<div />` is treated as an opening `<div>`, and what follows goes inside it."}, {t:"Refuses to show the page until it is fixed", why:"Browsers never refuse to show a page. They repair mistakes by rules, often not the way you meant."}]},
-    {id:"t2u2-cp03", lesson:"t2u2-l10", level:3, q:"Chris wants his top-10 list to count up as normal, so he writes `<ol reversed=\"no\">` with ten items. What do visitors see?", options:[{t:"The list counts up, because the value is `no`", why:"Boolean attributes ignore their value. Being present means on, just as `checked=\"false\"` still checks a checkbox."}, {t:"The browser hides the list because the value is wrong", why:"An odd attribute value never hides an element. The list shows, counting down."}, {t:"The numbers change to bullet points", why:"Bullets come from `<ul>`. An `<ol>` keeps its numbers; `reversed` only changes their direction."}, {t:"The list counts down from 10 to 1", ok:true, why:"`reversed` is a boolean attribute: if it is present, it is on, whatever its value. To count up, remove it."}]},
-    {id:"t2u2-cp04", lesson:"t2u2-l2", level:2, q:"Ama’s page is in English, but one sentence quotes a proverb in Swahili. What should she add so screen readers pronounce the proverb correctly?", options:[{t:"`lang=\"sw\"` on the `<html>` element", why:"That tells software the whole page is in Swahili, so all the English text would be read with the wrong pronunciation."}, {t:"An HTML comment saying the proverb is in Swahili", why:"Browsers and screen readers skip comments. Only a `lang` attribute tells them the language."}, {t:"`lang=\"sw\"` on an element around just the proverb", ok:true, why:"Mark a phrase in another language with its own `lang`, for example `<span lang=\"sw\">`. The rest of the page stays English."}, {t:"Nothing, because screen readers detect each language", why:"Screen readers rely on the language the code declares. Without `lang`, the proverb is read with English pronunciation."}]},
-    {id:"t2u2-cp05", lesson:"t2u2-l2", level:3, q:"Tomás put `<h1>Spring fair</h1>` inside the `<head>` by mistake. The heading still shows on the page. Why does it still matter?", options:[{t:"The browser silently moved it, changing his structure", ok:true, why:"Visible content can’t stay in the head, so the browser ends the head early and moves the heading into the body. The page is no longer what he wrote, and a validator reports it."}, {t:"It doesn’t matter, because headings are allowed in the head", why:"Nothing in the head is shown. The heading only appears because the browser moved it into the body."}, {t:"The heading will disappear on phones", why:"The repair works the same on every device. The problem is hidden structure, not missing text."}, {t:"The whole page will switch to quirks mode", why:"Quirks mode comes from a missing doctype, not from a heading in the wrong place."}]},
-    {id:"t2u2-cp06", lesson:"t2u2-l2", level:2, q:"The page `events/quiz.html` has `<link rel=\"stylesheet\" href=\"style.css\">`, but `style.css` is at the top of the site. The quiz page shows only default styles. What’s the fix?", options:[{t:"`href=\"events/style.css\"`", why:"From inside `events/`, this asks for `events/events/style.css`. The path must go up, not down."}, {t:"`href=\"../style.css\"`", ok:true, why:"Stylesheet paths work like links: they start from the page’s own folder. `../` goes up from `events/` to where `style.css` is."}, {t:"`rel=\"style\"` instead of `rel=\"stylesheet\"`", why:"`rel=\"stylesheet\"` is already right. The browser found no file because the path is wrong."}, {t:"Moving the `<link>` line into the `<body>`", why:"Stylesheet links belong in the head. Moving the line wouldn’t change where the browser looks for the file."}]},
-    {id:"t2u2-cp07", lesson:"t2u2-l7", level:1, q:"Mira writes “I asked for green tea, not black.” She wants to mark the stress on “green”, the way she would say it aloud. Which element fits?", options:[{t:"`<em>`", ok:true, why:"`<em>` is stress emphasis: the words you would stress when speaking, which can change the meaning."}, {t:"`<strong>`", why:"`<strong>` means seriousness or urgency, such as a warning. This is spoken stress, not importance."}, {t:"`<b>`", why:"`<b>` draws attention without extra meaning, like a keyword. It doesn’t mark spoken stress."}, {t:"`<i>`", why:"`<i>` is for text in a different voice, such as a foreign phrase or a scientific name."}]},
-    {id:"t2u2-cp08", lesson:"t2u2-l7", level:2, q:"Kemi’s quiz night is on May 4, 2026. She wrote the date as “04/05”, which some readers take as April 5. Which markup lets calendars and search engines read it correctly?", options:[{t:"`<abbr>04/05</abbr>`", why:"`<abbr>` marks an abbreviation. It gives software no date it can read."}, {t:"`<strong>04/05</strong>`", why:"Marking it as important doesn’t say which date it is. It stays ambiguous."}, {t:"`<cite>May 4</cite>`", why:"`<cite>` holds the title of a work, such as a book or a film, not a date."}, {t:"`<time datetime=\"2026-05-04\">May 4</time>`", ok:true, why:"`<time>` with a machine-readable `datetime` lets software read the date without guessing. “May 4” is also clearer for people."}]},
-    {id:"t2u2-cp09", lesson:"t2u2-l4", level:1, q:"A UK bakery’s number is 020 7946 0555. Which link lets phones call it from any country?", options:[{t:"`href=\"tel:020 7946 0555\"`", why:"Without `+` and the country code, it fails from other countries. Write the number with `+`, the country code and no spaces."}, {t:"`href=\"+442079460555\"`", why:"Without `tel:`, this is a relative path: the browser looks for a file with that name on the site."}, {t:"`href=\"tel:+442079460555\"`", ok:true, why:"`tel:` makes phones offer to call. International format, with `+`, the country code and no spaces, works from anywhere."}, {t:"`href=\"phone:+442079460555\"`", why:"The scheme is `tel:`, not `phone:`. Phones won’t treat this as a number to call."}]},
-    {id:"t2u2-cp10", lesson:"t2u2-l8", level:2, q:"Pedro’s 6000-pixel camera photo has `width=\"600\" height=\"400\"`. It looks small on the page, but the page loads slowly on phones. Why?", options:[{t:"The full-size file still downloads; he should resize the photo first", ok:true, why:"`width` and `height` reserve space; they don’t shrink the file. Resizing in a photo app can turn megabytes into a few hundred kilobytes."}, {t:"`width` and `height` make the browser download the photo twice", why:"The file downloads once, but at full size. The attributes only reserve a space of the right shape."}, {t:"He should delete `width` and `height` to make it faster", why:"Those attributes are useful: they prevent layout shift. The slow part is the huge file."}, {t:"He should save it as PNG, which is always smaller", why:"PNG is lossless and usually larger for photos. Resizing is the fix, and JPEG suits photos."}]},
-    {id:"t2u2-cp11", lesson:"t2u2-l8", level:3, q:"Amira finds a CC BY photo on another club’s site. She plans `<img src=\"https://other-club.example/lake.jpg\">` with a credit underneath. What should she do instead?", options:[{t:"Nothing, because the credit makes hotlinking fine", why:"The credit meets the license, but hotlinking still uses their bandwidth, and the picture can change or vanish."}, {t:"Serve her own copy, with the credit, as the license allows", ok:true, why:"Pointing `src` at someone else’s site is hotlinking: it uses their bandwidth, and they can change or remove the image at any time."}, {t:"Drop the credit, because linking to it isn’t copying the file", why:"CC BY requires credit however the image is shown. And hotlinking has problems of its own."}, {t:"Take a screenshot of the photo and upload that", why:"A screenshot is still their photo, at lower quality. Download the original, as the license allows, and credit it."}]},
-    {id:"t2u2-cp12", lesson:"t2u2-l10", level:3, q:"Pablo’s page has a contact form and a newsletter form. Both email boxes use `id=\"email\"`, each with `<label for=\"email\">`. Tapping the second label puts the cursor in the first box. What’s the fix?", options:[{t:"Change the second box to `type=\"text\"`", why:"The type doesn’t decide which box a label reaches. The repeated `id` does."}, {t:"Put the second label after its input", why:"Position doesn’t matter for a `for` label. It still points to the first element with that `id`."}, {t:"Give the two inputs different `name` values, keeping the `id`s", why:"`name` is what the value is sent under. Labels connect through `id`, so the duplicate `id` is the problem."}, {t:"Give each input its own `id` and match each label’s `for`", ok:true, why:"An `id` must be unique on its page. With two the same, both labels reach the first box. A validator also reports the duplicate."}]}
+    {id:"t2u2-cp01", lesson:"t2u2-l6", level:1, q:"Lena leaves a note in her page’s HTML: `<!-- Wi-Fi password: tulip22 -->`. Once the page is online, who can read it?", options:[{t:"Nobody, because the browser skips comments", why:"The browser skips comments when it draws the page, but they are still in the file it receives. Anyone can read them in the source."}, {t:"Anyone who views the page’s source", ok:true, why:"Comments don’t show on the page, but they aren’t private. Every visitor downloads the file, and view source shows the comments."}, {t:"Only Lena, because she wrote it in her editor", why:"Once Lena publishes the page, the whole file goes to every visitor’s browser, including the comments."}, {t:"Only people who know the site’s password", why:"Nobody needs a password to view the source. Never put passwords, keys or private notes in a comment."}]},
+    {id:"t2u2-cp02", lesson:"t2u2-l6", level:2, q:"Kofi writes `<div class=\"note\" />` and then three paragraphs. What does the browser do with that slash?", options:[{t:"Treats it as an empty div, closed before the paragraphs start", why:"In XHTML, an older and stricter way of writing HTML, the slash would close the div. In HTML, the slash doesn’t close an element that isn’t void."}, {t:"Shows the slash as text on the page", why:"The slash is inside the tag, so it never shows on the page. The browser ignores it."}, {t:"Ignores it, so the paragraphs end up inside the div", ok:true, why:"The slash is only allowed (and ignored) on void elements. `<div />` is treated as an opening `<div>`, and what follows goes inside it."}, {t:"Refuses to show the page until it is fixed", why:"Browsers never refuse to show a page. They repair mistakes by following rules, and the result often isn’t what you meant."}]},
+    {id:"t2u2-cp03", lesson:"t2u2-l10", level:3, q:"Chris wants his top-10 list to count up as normal, so he writes `<ol reversed=\"no\">` with ten items. What do visitors see?", options:[{t:"The list counts up, because the value is `no`", why:"A boolean attribute ignores its value and is on whenever it’s present. In the same way, `checked=\"false\"` still checks a checkbox."}, {t:"The browser hides the list because the value is wrong", why:"An odd attribute value never hides an element. The list still shows, but it counts down."}, {t:"The numbers change to bullet points", why:"Bullets come from `<ul>`. An `<ol>` keeps its numbers, and `reversed` only changes their direction."}, {t:"The list counts down from 10 to 1", ok:true, why:"`reversed` is a boolean attribute, so it’s on whenever it’s present, whatever its value is. Chris should remove it to make the list count up."}]},
+    {id:"t2u2-cp04", lesson:"t2u2-l2", level:2, q:"Ama’s page is in English, but one sentence quotes a proverb in Swahili. What should she add so screen readers pronounce the proverb correctly?", options:[{t:"`lang=\"sw\"` on the `<html>` element", why:"With `lang=\"sw\"` there, software thinks the whole page is in Swahili, so all the English text would be read with the wrong pronunciation."}, {t:"An HTML comment saying the proverb is in Swahili", why:"Browsers and screen readers skip comments. They only learn the language from a `lang` attribute."}, {t:"`lang=\"sw\"` on an element around just the proverb", ok:true, why:"A phrase in another language can have its own `lang`, for example `<span lang=\"sw\">`. The rest of the page stays English."}, {t:"Nothing, because screen readers detect each language", why:"Screen readers rely on the language the code declares. Without `lang`, the proverb is read with English pronunciation."}]},
+    {id:"t2u2-cp05", lesson:"t2u2-l2", level:3, q:"Tomás put `<h1>Spring fair</h1>` inside the `<head>` by mistake. The heading still shows on the page. Why does it still matter?", options:[{t:"The browser silently moved it, changing his structure", ok:true, why:"Visible content can’t stay in the head, so the browser ends the head early and moves the heading into the body. The page is no longer what he wrote, and a validator reports it."}, {t:"It doesn’t matter, because headings are allowed in the head", why:"The browser doesn’t show anything that’s in the head. You only see the heading because the browser moved it into the body."}, {t:"The heading will disappear on phones", why:"The browser repairs the page the same way on every device, so the heading still shows. The problem is that the structure changed without Tomás noticing."}, {t:"The whole page will switch to quirks mode", why:"A missing doctype causes quirks mode. A heading in the wrong place doesn’t."}]},
+    {id:"t2u2-cp06", lesson:"t2u2-l2", level:2, q:"The page `events/quiz.html` has `<link rel=\"stylesheet\" href=\"style.css\">`, but `style.css` is at the top of the site. The quiz page shows only default styles. What’s the fix?", options:[{t:"`href=\"events/style.css\"`", why:"The page is already inside `events/`, so this path asks for `events/events/style.css`. The path has to go up a folder."}, {t:"`href=\"../style.css\"`", ok:true, why:"Stylesheet paths work like links, so they start from the page’s own folder. `../` goes up from `events/` to the folder where `style.css` is."}, {t:"`rel=\"style\"` instead of `rel=\"stylesheet\"`", why:"`rel=\"stylesheet\"` is already right. The browser can’t find the file because the path is wrong."}, {t:"Moving the `<link>` line into the `<body>`", why:"Stylesheet links belong in the head. If you moved the line, the browser would still look for the file in the same place."}]},
+    {id:"t2u2-cp07", lesson:"t2u2-l7", level:1, q:"Mira writes “I asked for green tea, not black.” She wants to mark the stress on “green”, the way she would say it aloud. Which element fits?", options:[{t:"`<em>`", ok:true, why:"`<em>` marks stress emphasis. Use it for words you’d stress when speaking, because the stress can change the meaning."}, {t:"`<strong>`", why:"`<strong>` is for serious or urgent things, such as a warning. Mira only wants to show which word she’d stress."}, {t:"`<b>`", why:"`<b>` draws attention without adding meaning, for example to a keyword. It doesn’t mark spoken stress."}, {t:"`<i>`", why:"`<i>` is for text in a different voice, such as a foreign phrase or a scientific name."}]},
+    {id:"t2u2-cp08", lesson:"t2u2-l7", level:2, q:"Kemi’s quiz night is on May 4, 2026. She wrote the date as “04/05”, which some readers take as April 5. Which markup lets calendars and search engines read it correctly?", options:[{t:"`<abbr>04/05</abbr>`", why:"`<abbr>` marks an abbreviation. It doesn’t give software a date it can read."}, {t:"`<strong>04/05</strong>`", why:"`<strong>` marks the date as important, but it still doesn’t say which date it is."}, {t:"`<cite>May 4</cite>`", why:"`<cite>` is for the title of a work, such as a book or a film. It isn’t for dates."}, {t:"`<time datetime=\"2026-05-04\">May 4</time>`", ok:true, why:"With `<time>` and a `datetime` that machines can read, software knows the date without guessing. “May 4” is also clearer for people."}]},
+    {id:"t2u2-cp09", lesson:"t2u2-l4", level:1, q:"A UK bakery’s number is 020 7946 0555. Which link lets phones call it from any country?", options:[{t:"`href=\"tel:020 7946 0555\"`", why:"Without `+` and the country code, the call fails from other countries. Write the number with `+`, the country code and no spaces."}, {t:"`href=\"+442079460555\"`", why:"Without `tel:`, this is a relative path, so the browser looks for a file with that name on the site."}, {t:"`href=\"tel:+442079460555\"`", ok:true, why:"`tel:` makes phones offer to call the number. The international format, with `+`, the country code and no spaces, works from anywhere."}, {t:"`href=\"phone:+442079460555\"`", why:"The scheme is called `tel:`. With `phone:`, phones won’t treat the link as a number to call."}]},
+    {id:"t2u2-cp10", lesson:"t2u2-l8", level:2, q:"Pedro’s 6000-pixel camera photo has `width=\"600\" height=\"400\"`. It looks small on the page, but the page loads slowly on phones. Why?", options:[{t:"The full-size file still downloads; he should resize the photo first", ok:true, why:"`width` and `height` only reserve space on the page, and the file stays as big as before. If Pedro resizes the photo in a photo app, it can go from megabytes to a few hundred kilobytes."}, {t:"`width` and `height` make the browser download the photo twice", why:"The file downloads only once, but at full size. The attributes just reserve a space of the right shape."}, {t:"He should delete `width` and `height` to make it faster", why:"These attributes are useful because they prevent layout shift. The page is slow because the file is huge."}, {t:"He should save it as PNG, which is always smaller", why:"PNG is lossless, so photos usually get larger. Pedro should resize the photo, and JPEG is a good format for it."}]},
+    {id:"t2u2-cp11", lesson:"t2u2-l8", level:3, q:"Amira finds a CC BY photo on another club’s site. She plans `<img src=\"https://other-club.example/lake.jpg\">` with a credit underneath. What should she do instead?", options:[{t:"Nothing, because the credit makes hotlinking fine", why:"The credit is what the license asks for, but hotlinking still uses the other club’s bandwidth, and the picture can change or vanish."}, {t:"Serve her own copy, with the credit, as the license allows", ok:true, why:"If `src` points at someone else’s site, that’s hotlinking. It uses their bandwidth, and they can change or remove the image at any time."}, {t:"Drop the credit, because linking to it isn’t copying the file", why:"CC BY requires a credit however the image is shown. Hotlinking also has problems of its own."}, {t:"Take a screenshot of the photo and upload that", why:"A screenshot is still their photo, only in lower quality. Amira can download the original, as the license allows, and credit it."}]},
+    {id:"t2u2-cp12", lesson:"t2u2-l10", level:3, q:"Pablo’s page has a contact form and a newsletter form. Both email boxes use `id=\"email\"`, each with `<label for=\"email\">`. Tapping the second label puts the cursor in the first box. What’s the fix?", options:[{t:"Change the second box to `type=\"text\"`", why:"The type doesn’t decide which box a label belongs to. The problem is that both boxes have the same `id`."}, {t:"Put the second label after its input", why:"With `for`, it doesn’t matter where the label is. It still points to the first element with that `id`."}, {t:"Give the two inputs different `name` values, keeping the `id`s", why:"The `name` is what the value is sent under. Labels connect through the `id`, so the duplicate `id` is the problem."}, {t:"Give each input its own `id` and match each label’s `for`", ok:true, why:"An `id` must be unique on its page. When two are the same, both labels lead to the first box. A validator also reports the duplicate."}]}
   ],
   codex:[
    {id:"html-elements", title:"HTML elements, tags and attributes", aka:["element","tag","attribute","void element","nesting","character reference","HTML entity","comment","whitespace"], tags:["html","basics"],
@@ -1900,22 +1900,22 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · Elements, tags and attributes ---- */
    {id:"t2u2-q01", lesson:"t2u2-l1", level:1, q:"In `<a href=\"menu.html\">Our menu</a>`, what is `href=\"menu.html\"`?", options:[
-     {t:"An attribute", ok:true, why:"An attribute is a name and a value inside the opening tag. Attributes add information about an element; this one says where the link goes."},
-     {t:"The element’s content", why:"The content is “Our menu”, the text between the tags."},
+     {t:"An attribute", ok:true, why:"An attribute is a name and a value inside the opening tag, and it adds information about the element. This one says where the link goes."},
+     {t:"The element’s content", why:"The content is the text between the tags, “Our menu”."},
      {t:"The closing tag", why:"The closing tag is `</a>`, with a slash."},
-     {t:"A separate element", why:"It has no tags of its own; it goes inside the `<a>` opening tag."}
+     {t:"A separate element", why:"`href=\"menu.html\"` has no tags of its own. It’s written inside the opening tag of `<a>`."}
    ]},
    {id:"t2u2-q02", lesson:"t2u2-l1", level:2, q:"Which line is correctly nested?", options:[
-     {t:"`<p>Open <strong>every</strong> day</p>`", ok:true, why:"`<strong>` opens and closes entirely inside the paragraph: last opened, first closed."},
-     {t:"`<p>Open <strong>every day</p></strong>`", why:"The paragraph closes while `<strong>` is still open: the tags overlap."},
-     {t:"`<strong><p>Open every day</strong></p>`", why:"`<strong>` opened first, so it must close last, after `</p>`. Here they cross."},
+     {t:"`<p>Open <strong>every</strong> day</p>`", ok:true, why:"`<strong>` opens and closes inside the paragraph. The tag that was opened last is closed first."},
+     {t:"`<p>Open <strong>every day</p></strong>`", why:"The paragraph closes while `<strong>` is still open, so the tags overlap."},
+     {t:"`<strong><p>Open every day</strong></p>`", why:"`<strong>` was opened first, so it must close last, after `</p>`. In this line, the two elements overlap."},
      {t:"`<p>Open <strong>every day</p>`", why:"`<strong>` is never closed, so the browser has to guess where the importance ends."}
    ]},
    {id:"t2u2-q08", lesson:"t2u2-l1", level:3, q:"Priya’s paragraph reads `<p>Order online at <a href=\"https://example.org/order>our store</a>. Delivery is free.</p>` Everything after “Order online at” disappears, including the next sentence. Why?", options:[
-     {t:"The `href` value is missing its closing quote", ok:true, why:"Without the second `\"`, the browser keeps reading the attribute value until it finds one, taking the link and text with it. Adding the quote fixes it."},
-     {t:"Links can’t appear inside paragraphs", why:"Links inside paragraphs are completely normal."},
-     {t:"The word “Delivery” is reserved in HTML", why:"Ordinary words are never reserved; HTML only reacts to markup characters."},
-     {t:"The address must be relative", why:"Absolute addresses are fine in `href`; the problem is the missing quote."}
+     {t:"The `href` value is missing its closing quote", ok:true, why:"Without the second `\"`, the browser keeps reading the address until it finds another quote, and it swallows the link and the text on the way. Adding the quote fixes the link."},
+     {t:"Links can’t appear inside paragraphs", why:"It’s completely normal to have links inside paragraphs."},
+     {t:"The word “Delivery” is reserved in HTML", why:"HTML has no reserved words like this. It only reacts to markup characters, so you can write “Delivery” wherever you like."},
+     {t:"The address must be relative", why:"Absolute addresses are fine in `href`. The problem is the missing quote."}
    ]},
    {id:"t2u2-q46", lesson:"t2u2-l1", level:1, q:"What is the closing tag for `<strong>`?", options:[
      {t:"`</strong>`", ok:true, why:"A closing tag repeats the element’s name, with a forward slash straight after the `<`."},
@@ -1924,410 +1924,410 @@ ICA.addUnit({
      {t:"`<strong>`, written a second time", why:"Writing the opening tag again opens a second strong element instead of closing the first one."}
    ]},
    {id:"t2u2-q47", lesson:"t2u2-l1", level:2, q:"Kofi writes `<a href=menu.html>Our menu</a>`, with no quotes around the value. What happens?", options:[
-     {t:"The link works, because the value has no spaces", ok:true, why:"Quotes are optional when a value has no spaces or special characters. Quoting every value is still the safer habit."},
-     {t:"The link text becomes “menu.html”", why:"The link text is the content between the tags: “Our menu”. The value of href is never shown."},
-     {t:"The browser shows an error message on the page", why:"Browsers never show HTML errors on the page. And this value is read correctly anyway."},
-     {t:"The link goes nowhere, because href always needs quotes", why:"Without spaces or special characters, the browser reads the whole value correctly."}
+     {t:"The link works, because the value has no spaces", ok:true, why:"You can leave out the quotes when a value has no spaces or special characters. It’s still safer to put quotes around every value."},
+     {t:"The link text becomes “menu.html”", why:"The link text is the content between the tags, “Our menu”. Visitors never see the value of href as text on the page."},
+     {t:"The browser shows an error message on the page", why:"Browsers never show HTML errors on the page. Besides, the browser reads this value correctly."},
+     {t:"The link goes nowhere, because href always needs quotes", why:"This value has no spaces or special characters, so the browser reads all of it correctly."}
    ]},
    {id:"t2u2-q48", lesson:"t2u2-l1", level:2, q:"In `<p>See <a href=\"menu.html\">our menu</a> today.</p>`, which element is the parent of the link?", options:[
      {t:"`<p>`", ok:true, why:"The link is inside the paragraph, so the paragraph is its parent and the link is its child."},
-     {t:"`<a>`", why:"That is the link itself. An element isn’t its own parent."},
-     {t:"“our menu”", why:"That is the link’s content: text inside it, not an element around it."},
-     {t:"`href`", why:"`href` is an attribute of the link, not an element."}
+     {t:"`<a>`", why:"`<a>` is the link itself, and an element can’t be its own parent."},
+     {t:"“our menu”", why:"“Our menu” is the link’s content. A parent is an element around the link, and this is text inside it."},
+     {t:"`href`", why:"`href` is an attribute of the link. A parent has to be an element."}
    ]},
    /* ---- Lesson 2 · Spaces, comments and special characters ---- */
    {id:"t2u2-q03", lesson:"t2u2-l6", level:1, q:"Which of these is a void element (it has no closing tag)?", options:[
-     {t:"`<img>`", ok:true, why:"An image is described entirely by attributes, so it has no content and no closing tag."},
+     {t:"`<img>`", ok:true, why:"An image is described entirely by its attributes, so it has no content and no closing tag."},
      {t:"`<p>`", why:"A paragraph wraps text, so it has content and a closing tag."},
-     {t:"`<h1>`", why:"A heading wraps its text: `<h1>Menu</h1>`."},
-     {t:"`<strong>`", why:"It wraps the important words, so it needs `</strong>`."}
+     {t:"`<h1>`", why:"A heading wraps its text, as in `<h1>Menu</h1>`, so it needs a closing tag."},
+     {t:"`<strong>`", why:"`<strong>` wraps the important words, so it needs `</strong>` after them."}
    ]},
    {id:"t2u2-q04", lesson:"t2u2-l6", level:2, q:"What does the browser show for `<p>Fresh    bread,` followed by three blank lines and `daily.</p>`?", options:[
-     {t:"Fresh bread, daily. (on one line, single spaces)", ok:true, why:"All runs of spaces, tabs and line breaks collapse into one space when shown."},
-     {t:"The text with four spaces and three blank lines kept", why:"Spacing is only kept inside `<pre>`. Elsewhere it collapses."},
-     {t:"Two paragraphs", why:"Only a new `<p>` element starts a new paragraph; blank lines in the file don’t."},
-     {t:"An error message about spacing", why:"HTML never shows error messages on the page; and extra spacing isn’t an error anyway."}
+     {t:"Fresh bread, daily. (on one line, single spaces)", ok:true, why:"When the page is shown, any run of spaces, tabs and line breaks turns into one space."},
+     {t:"The text with four spaces and three blank lines kept", why:"Browsers only keep the spacing inside `<pre>`. Everywhere else, it turns into single spaces."},
+     {t:"Two paragraphs", why:"Blank lines in the file don’t start a new paragraph. You need a new `<p>` element for that."},
+     {t:"An error message about spacing", why:"Browsers never show HTML error messages on the page, and extra spacing isn’t an error anyway."}
    ]},
    {id:"t2u2-q05", lesson:"t2u2-l6", level:3, q:"Amara’s page about math for children says `<p>Is 3<b or b<3?</p>`, and the text after “3” vanishes. What’s the fix?", options:[
-     {t:"Write `&lt;` instead of `<`: `3&lt;b`", ok:true, why:"A `<` followed by a letter starts a tag, so `<b` was read as the start of a bold element. The reference `&lt;` shows the symbol safely."},
-     {t:"Put the whole sentence in quotation marks", why:"Quotation marks are just text; the browser still reads `<b` as a tag."},
-     {t:"Add more spaces around the `<`", why:"`3 < b` with spaces happens to survive, but only by luck, and `3 <b` would still break. `&lt;` is reliable."},
-     {t:"Use a capital B", why:"Element names aren’t case-sensitive, so `<B` would also start a bold element."}
+     {t:"Write `&lt;` instead of `<`: `3&lt;b`", ok:true, why:"A `<` followed by a letter starts a tag, so the browser read `<b` as the start of a bold element. With the reference `&lt;`, you can show the symbol safely."},
+     {t:"Put the whole sentence in quotation marks", why:"Quotation marks are only text to the browser, so it still reads `<b` as a tag."},
+     {t:"Add more spaces around the `<`", why:"`3 < b` with spaces happens to work, but `3 <b` would still break. `&lt;` always works."},
+     {t:"Use a capital B", why:"Capital letters make no difference in element names, so `<B` would start a bold element too."}
    ]},
    {id:"t2u2-q07", lesson:"t2u2-l6", level:1, q:"What is an HTML comment for?", options:[
-     {t:"A note for people reading the code", ok:true, why:"Comments, written `<!-- … -->`, are for explanations and reminders in the code. The browser doesn’t show them."},
-     {t:"Hiding passwords and other secrets from visitors", why:"Comments are visible to anyone who views the source. Never put secrets in them."},
-     {t:"Showing a small note in gray on the page", why:"Comments produce nothing on the page at all; they exist only in the code."},
-     {t:"Making the browser load the page faster", why:"Comments don’t change speed in any useful way; they’re for people."}
+     {t:"A note for people reading the code", ok:true, why:"Comments, written `<!-- … -->`, let you leave explanations and reminders in the code. The browser doesn’t show them."},
+     {t:"Hiding passwords and other secrets from visitors", why:"Anyone who views the source can read the comments, so never put secrets in them."},
+     {t:"Showing a small note in gray on the page", why:"A comment doesn’t show anything on the page. You only see it in the code."},
+     {t:"Making the browser load the page faster", why:"Comments don’t make a page noticeably faster. They’re there for people who read the code."}
    ]},
    {id:"t2u2-q09", lesson:"t2u2-l6", level:1, q:"Which is true about `<br>` and `<br />`?", options:[
-     {t:"They mean the same; the slash is optional", ok:true, why:"In HTML the slash on void elements is optional and ignored. It is left over from XHTML, an older, stricter way of writing HTML. Both are valid; pick one style."},
-     {t:"Only `<br />` is valid in modern HTML", why:"`<br>` is perfectly valid; it’s what MDN and the HTML standard use in most examples."},
-     {t:"`<br />` makes two line breaks instead of one", why:"Both make a single line break."},
-     {t:"`<br>` needs a closing `</br>`", why:"`<br>` is a void element: it never has a closing tag."}
+     {t:"They mean the same; the slash is optional", ok:true, why:"In HTML, the slash on void elements is optional, and browsers ignore it. It’s left over from XHTML, an older, stricter way of writing HTML. Both forms are valid, so pick one style."},
+     {t:"Only `<br />` is valid in modern HTML", why:"`<br>` is valid too. MDN and the HTML standard use it in most of their examples."},
+     {t:"`<br />` makes two line breaks instead of one", why:"`<br>` and `<br />` both make a single line break."},
+     {t:"`<br>` needs a closing `</br>`", why:"`<br>` is a void element, so it never has a closing tag."}
    ]},
    {id:"t2u2-q49", lesson:"t2u2-l6", level:2, q:"Mei wants to hide a paragraph for a while, without deleting it. Which line does that?", options:[
-     {t:"`<!-- <p>Closed in August.</p> -->`", ok:true, why:"A comment hides everything between `<!--` and `-->`, so the paragraph is “commented out”. Delete the two markers to bring it back."},
-     {t:"`<-- <p>Closed in August.</p> -->`", why:"Without the `!`, it isn’t a comment. The `<--` appears as text, and the paragraph still shows."},
-     {t:"`/* <p>Closed in August.</p> */`", why:"That is how comments are written in CSS (Unit 3), not in HTML. The paragraph still shows, with the symbols around it."},
-     {t:"`# <p>Closed in August.</p>`", why:"`#` has no special meaning in HTML text. It appears on the page, and so does the paragraph."}
+     {t:"`<!-- <p>Closed in August.</p> -->`", ok:true, why:"A comment hides everything between `<!--` and `-->`, so Mei’s paragraph is “commented out”. She can delete the two markers to bring it back."},
+     {t:"`<-- <p>Closed in August.</p> -->`", why:"The `!` is missing, so this isn’t a comment. The `<--` appears as text, and the paragraph still shows."},
+     {t:"`/* <p>Closed in August.</p> */`", why:"Comments look like this in CSS (Unit 3). In HTML, the paragraph still shows, with the symbols around it."},
+     {t:"`# <p>Closed in August.</p>`", why:"`#` has no special meaning in HTML text, so visitors see it on the page along with the paragraph."}
    ]},
    /* ---- Lesson 3 · A whole page ---- */
    {id:"t2u2-q10", lesson:"t2u2-l2", level:1, q:"What must the first line of an HTML page be?", options:[
-     {t:"`<!doctype html>`", ok:true, why:"The doctype comes first and keeps the browser in standards mode."},
-     {t:"`<html>`", why:"The html element comes right after the doctype."},
+     {t:"`<!doctype html>`", ok:true, why:"The doctype comes first. It keeps the browser in standards mode."},
+     {t:"`<html>`", why:"The html element comes second, right after the doctype."},
      {t:"`<head>`", why:"The head is inside the html element, after the doctype and the html start tag."},
      {t:"`<title>`", why:"The title belongs inside the head."}
    ]},
    {id:"t2u2-q11", lesson:"t2u2-l2", level:1, q:"Which of these belongs in the `<head>`?", options:[
-     {t:"`<meta charset=\"utf-8\">`", ok:true, why:"The character set is information about the page, so it goes in the head, first."},
-     {t:"`<h1>Opening hours</h1>`", why:"Headings are visible content: they belong in the body."},
+     {t:"`<meta charset=\"utf-8\">`", ok:true, why:"The character set is information about the page, so it goes in the head, before everything else."},
+     {t:"`<h1>Opening hours</h1>`", why:"Visitors see headings on the page, so they belong in the body."},
      {t:"`<img src=\"cafe.jpg\" alt=\"Our café\">`", why:"Images shown on the page go in the body."},
      {t:"`<p>Welcome!</p>`", why:"Paragraphs are visible content, so they belong in the body."}
    ]},
    {id:"t2u2-q12", lesson:"t2u2-l2", level:2, q:"What does `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">` do?", options:[
-     {t:"Makes phones lay the page out at their real width", ok:true, why:"It tells mobile browsers to use the device’s real width, at normal zoom. Without it, phones lay pages out for a desktop width (often 980 pixels) and shrink them."},
-     {t:"Makes the page download faster on phones and tablets", why:"It doesn’t change download speed; it changes the layout width."},
-     {t:"Stops people zooming in", why:"That’s what `user-scalable=no` does, and you shouldn’t use it. This line doesn’t block zoom."},
-     {t:"Sets the page’s language", why:"Language is set with the `lang` attribute on `<html>`."}
+     {t:"Makes phones lay the page out at their real width", ok:true, why:"This line tells mobile browsers to use the device’s real width at normal zoom. Without it, phones lay pages out for a desktop width (often 980 pixels) and shrink them."},
+     {t:"Makes the page download faster on phones and tablets", why:"The line changes how wide the layout is. It has no effect on download speed."},
+     {t:"Stops people zooming in", why:"`user-scalable=no` stops people from zooming in, and you shouldn’t use it. The line in the question doesn’t block zoom."},
+     {t:"Sets the page’s language", why:"You set the language with the `lang` attribute on `<html>`."}
    ]},
    {id:"t2u2-q13", lesson:"t2u2-l2", level:2, q:"Which is the most useful page title for a café’s page about opening hours?", options:[
-     {t:"`<title>Opening hours · Riverside Café</title>`", ok:true, why:"Specific, with the most specific part first, so it’s still clear when a tab cuts it short."},
+     {t:"`<title>Opening hours · Riverside Café</title>`", ok:true, why:"This title is specific, and the most specific part comes first. That way it’s still clear when a tab cuts it short."},
      {t:"`<title>Home</title>`", why:"“Home” doesn’t say what the page is, and many sites use it."},
      {t:"`<title>Page 2</title>`", why:"A number tells people nothing about the content."},
-     {t:"`<title>Welcome to our website, and enjoy your visit!</title>`", why:"Friendly, but it doesn’t say which page this is or whose site it is, and many sites use the same words."}
+     {t:"`<title>Welcome to our website, and enjoy your visit!</title>`", why:"This title is friendly, but it doesn’t say which page this is or whose site it is. Many sites use the same words."}
    ]},
    {id:"t2u2-q14", lesson:"t2u2-l2", level:2, q:"Hana’s page is in Japanese. Which opening tag is right?", options:[
      {t:"`<html lang=\"ja\">`", ok:true, why:"`ja` is the language code for Japanese. Screen readers, translation tools and search engines use it."},
-     {t:"`<html lang=\"japanese\">`", why:"`lang` takes a language code, not the language’s name."},
-     {t:"`<html lang=\"jp\">`", why:"JP is the country code for Japan; the language code is `ja`."},
+     {t:"`<html lang=\"japanese\">`", why:"`lang` needs a language code. “japanese” is the name of the language."},
+     {t:"`<html lang=\"jp\">`", why:"JP is the country code for Japan. The code for the language is `ja`."},
      {t:"`<html language=\"ja\">`", why:"The attribute is called `lang`."}
    ]},
    {id:"t2u2-q15", lesson:"t2u2-l2", level:3, q:"Dmitri removed the first line of his page, `<!doctype html>`, to “tidy up”. Now some sizes and spacing look slightly different. What happened?", options:[
-     {t:"The browser switched to quirks mode", ok:true, why:"Without a doctype, browsers use quirks mode, imitating the layout rules of very old browsers. Putting the line back restores standards mode."},
-     {t:"The browser couldn’t find where the body starts", why:"The browser creates html, head and body whether or not the tags are there; the doctype is about mode, not structure."},
-     {t:"The character encoding changed", why:"The encoding comes from the charset declaration, not the doctype."},
-     {t:"Nothing changed; it’s a coincidence", why:"The doctype has one job, choosing standards mode, and removing it does change some layout rules."}
+     {t:"The browser switched to quirks mode", ok:true, why:"Without a doctype, browsers use quirks mode and copy the layout rules of very old browsers. If Dmitri puts the line back, he gets standards mode again."},
+     {t:"The browser couldn’t find where the body starts", why:"The browser creates html, head and body even when the tags are missing. The doctype only decides which mode it uses."},
+     {t:"The character encoding changed", why:"The encoding comes from the charset declaration, and Dmitri didn’t touch that."},
+     {t:"Nothing changed; it’s a coincidence", why:"The doctype puts the browser in standards mode, so removing it does change some layout rules."}
    ]},
    {id:"t2u2-q16", lesson:"t2u2-l2", level:3, q:"Sione’s page shows “PiÃ±a colada” instead of “Piña colada”. The file was saved as UTF-8. What is most likely missing?", options:[
-     {t:"`<meta charset=\"utf-8\">` in the head", ok:true, why:"Without it, the browser may guess an older encoding and read UTF-8’s two-byte ñ as two separate characters."},
-     {t:"`lang=\"es\"` on the html element", why:"`lang` affects pronunciation and translation, not how bytes become characters."},
-     {t:"A character reference for every accented letter", why:"References would work around it, but with UTF-8 declared they’re unnecessary."},
-     {t:"The viewport line", why:"The viewport controls layout width on phones, not characters."}
+     {t:"`<meta charset=\"utf-8\">` in the head", ok:true, why:"Without this line, the browser may guess an older encoding. Then it reads the two bytes of the ñ in UTF-8 as two separate characters."},
+     {t:"`lang=\"es\"` on the html element", why:"`lang` affects pronunciation and translation. It doesn’t affect how bytes become characters."},
+     {t:"A character reference for every accented letter", why:"References would get around the problem, but you don’t need them when UTF-8 is declared."},
+     {t:"The viewport line", why:"The viewport line sets the width of the layout on phones. It doesn’t affect characters."}
    ]},
    {id:"t2u2-q17", lesson:"t2u2-l2", level:1, q:"Which line correctly connects a stylesheet called style.css?", options:[
-     {t:"`<link rel=\"stylesheet\" href=\"style.css\">`", ok:true, why:"`<link>` with `rel=\"stylesheet\"` and an `href` is the standard way, placed in the head."},
-     {t:"`<style src=\"style.css\">`", why:"`<style>` holds CSS written directly in the page; it has no `src`."},
-     {t:"`<link src=\"style.css\">`", why:"`<link>` uses `href`, and needs `rel` to say what kind of link it is."},
-     {t:"`<css href=\"style.css\">`", why:"There’s no `<css>` element."}
+     {t:"`<link rel=\"stylesheet\" href=\"style.css\">`", ok:true, why:"The standard way is a `<link>` in the head, with `rel=\"stylesheet\"` and an `href`."},
+     {t:"`<style src=\"style.css\">`", why:"`<style>` is for CSS that you write directly in the page, so it has no `src`."},
+     {t:"`<link src=\"style.css\">`", why:"`<link>` uses `href` for the address, and it needs `rel` to say what kind of link it is."},
+     {t:"`<css href=\"style.css\">`", why:"HTML has no `<css>` element."}
    ]},
    {id:"t2u2-q18", lesson:"t2u2-l2", level:2, q:"Why is `defer` useful in `<script src=\"app.js\" defer><\/script>`?", options:[
-     {t:"The script runs after the whole page is read", ok:true, why:"Then it can find every element. Without it, a script in the head runs before the body exists and can fail to find elements."},
-     {t:"It stops the script from ever running", why:"Deferred scripts do run, just later."},
-     {t:"It makes the script optional for old browsers", why:"`defer` is about timing, not optionality."},
+     {t:"The script runs after the whole page is read", ok:true, why:"When the whole page has been read, the script can find every element. Without `defer`, a script in the head runs before the body exists and may not find what it’s looking for."},
+     {t:"It stops the script from ever running", why:"Deferred scripts still run. They just run later."},
+     {t:"It makes the script optional for old browsers", why:"`defer` only changes when the script runs. It doesn’t make the script optional."},
      {t:"It lets you leave out the closing `<\/script>` tag", why:"`<script>` always needs its closing tag."}
    ]},
    /* ---- Lesson 4 · Headings, paragraphs and lists ---- */
    {id:"t2u2-q19", lesson:"t2u2-l3", level:1, q:"How should you choose between `<h2>` and `<h3>`?", options:[
-     {t:"By the heading’s position in the page’s outline", ok:true, why:"Levels describe structure: an h3 is a subsection of the h2 above it. Size comes from CSS."},
-     {t:"By how big you want the text", why:"Size is a default style that CSS can change; choosing by size breaks the outline."},
-     {t:"Alternate them for variety", why:"Levels carry meaning; alternating would make nonsense of the outline."},
-     {t:"Use `<h3>` for shorter headings", why:"Length doesn’t matter; position in the outline does."}
+     {t:"By the heading’s position in the page’s outline", ok:true, why:"Heading levels describe the structure of the page, so an h3 is a subsection of the h2 above it. Use CSS to set the size."},
+     {t:"By how big you want the text", why:"The size is only a default style, and CSS can change it. If you choose levels by size, the outline stops making sense."},
+     {t:"Alternate them for variety", why:"Each level has a meaning, so the outline wouldn’t make sense if you alternated them."},
+     {t:"Use `<h3>` for shorter headings", why:"It doesn’t matter how long a heading is. What matters is its position in the outline."}
    ]},
    {id:"t2u2-q20", lesson:"t2u2-l3", level:2, q:"A page goes `<h1>`, `<h2>`, `<h4>`, `<h2>`. What’s the problem?", options:[
-     {t:"It skips from h2 to h4; the h4 should be an h3", ok:true, why:"Going down, levels shouldn’t be skipped, or listeners may think they missed a section."},
-     {t:"There must never be two h2s on a page", why:"Several h2s are normal: one per main section."},
-     {t:"An h2 can’t follow an h4", why:"Going back up any number of levels is fine."},
+     {t:"It skips from h2 to h4; the h4 should be an h3", ok:true, why:"When you go down, don’t skip a level, or listeners may think they missed a section."},
+     {t:"There must never be two h2s on a page", why:"It’s normal to have several h2s, one for each main section."},
+     {t:"An h2 can’t follow an h4", why:"You can go back up any number of levels, so an h2 after an h4 is fine."},
      {t:"The h1 should come last", why:"The h1 is the main heading and normally comes first."}
    ]},
    {id:"t2u2-q21", lesson:"t2u2-l3", level:1, q:"Which list type fits the steps of a recipe?", options:[
-     {t:"`<ol>`", ok:true, why:"Order matters in steps, so an ordered list is right, and its numbers stay correct when steps move."},
-     {t:"`<ul>`", why:"Unordered lists are for sets where order doesn’t matter, such as ingredients."},
-     {t:"Several `<p>` elements starting with “1.”, “2.”", why:"Typed numbers only look like a list; software sees separate paragraphs."},
-     {t:"`<dl>`", why:"Description lists pair terms with descriptions; steps aren’t terms."}
+     {t:"`<ol>`", ok:true, why:"The order matters in a recipe, so use an ordered list. Its numbers also stay correct when you move a step."},
+     {t:"`<ul>`", why:"Unordered lists are for things that can go in any order, such as ingredients."},
+     {t:"Several `<p>` elements starting with “1.”, “2.”", why:"Typed numbers only look like a list. Software sees separate paragraphs."},
+     {t:"`<dl>`", why:"Description lists pair terms with their descriptions, and the steps of a recipe aren’t terms."}
    ]},
    {id:"t2u2-q22", lesson:"t2u2-l3", level:2, q:"Where does a nested list go?", options:[
-     {t:"Inside the `<li>` it belongs to, after that item’s text", ok:true, why:"A list’s only children are `<li>` elements, so a sub-list is inside an item."},
-     {t:"Directly inside the outer `<ul>`, between two `<li>` elements", why:"That’s invalid: a `<ul>` can only contain `<li>` elements directly."},
-     {t:"After the outer list has closed", why:"Then it isn’t nested; it’s a separate list."},
+     {t:"Inside the `<li>` it belongs to, after that item’s text", ok:true, why:"Only `<li>` elements can be directly inside a list, so a sub-list has to go inside an item."},
+     {t:"Directly inside the outer `<ul>`, between two `<li>` elements", why:"This isn’t valid, because a `<ul>` can only have `<li>` elements directly inside it."},
+     {t:"After the outer list has closed", why:"After the outer list has closed, the new list is a separate one. It isn’t nested anymore."},
      {t:"In the head", why:"Lists are visible content, so they belong in the body."}
    ]},
    {id:"t2u2-q24", lesson:"t2u2-l3", level:2, q:"When is `<br>` the right choice?", options:[
-     {t:"For line breaks that are part of the content", ok:true, why:"For example, the lines of an address or a poem. That’s exactly its purpose."},
-     {t:"To separate paragraphs", why:"Separate paragraphs need separate `<p>` elements."},
-     {t:"To add some space above a heading or an image", why:"Spacing is a job for CSS."},
-     {t:"To start a new list item", why:"List items are `<li>` elements."}
+     {t:"For line breaks that are part of the content", ok:true, why:"`<br>` is for line breaks that belong to the content, such as the lines of an address or a poem."},
+     {t:"To separate paragraphs", why:"Every paragraph needs its own `<p>` element."},
+     {t:"To add some space above a heading or an image", why:"Use CSS to add space above something."},
+     {t:"To start a new list item", why:"A new list item needs its own `<li>` element."}
    ]},
    {id:"t2u2-q26", lesson:"t2u2-l3", level:3, q:"Oluwaseun’s recipe page shows the steps as separate paragraphs that start with “1.”, “2.” and “3.”. A member who uses a screen reader can’t tell how many steps there are. What should he change?", options:[
-     {t:"Put the steps in an `<ol>`, with one `<li>` for each step", ok:true, why:"Then the screen reader announces a list and its number of items, and the browser numbers the steps itself. Typed numbers only look like a list."},
-     {t:"Make the typed numbers bold", why:"Bold is only a look. The steps are still separate paragraphs, with no list to count."},
-     {t:"Add the word “Step” before each number", why:"It helps a little when read aloud, but it’s still not a list: no item count, and no moving from item to item."},
-     {t:"Put the paragraphs in a `<ul>`, keeping the typed numbers", why:"Paragraphs can’t be list items, and `<ul>` says the order doesn’t matter. Steps need an `<ol>` with `<li>` items and no typed numbers."}
+     {t:"Put the steps in an `<ol>`, with one `<li>` for each step", ok:true, why:"With an `<ol>`, the screen reader announces a list and the number of items, and the browser numbers the steps itself. Typed numbers only look like a list."},
+     {t:"Make the typed numbers bold", why:"Bold only changes how the numbers look. The steps are still separate paragraphs, so there’s no list to count."},
+     {t:"Add the word “Step” before each number", why:"The word “Step” helps a little when the page is read aloud, but there’s still no list. The screen reader can’t count the items or move from one to the next."},
+     {t:"Put the paragraphs in a `<ul>`, keeping the typed numbers", why:"Paragraphs can’t be list items, and a `<ul>` says that the order doesn’t matter. The steps need an `<ol>` with `<li>` items and no typed numbers."}
    ]},
    {id:"t2u2-q27", lesson:"t2u2-l3", level:1, q:"What does WCAG 2.2 success criterion 1.3.1, “Info and Relationships”, ask for?", options:[
-     {t:"Structure you can see must also exist in the code", ok:true, why:"Visible structure, like headings, lists and tables, must be marked up, so that software, such as screen readers, can pass it on."},
-     {t:"Every page must have exactly six levels of headings", why:"Most pages use two or three levels; there’s no such rule."},
-     {t:"Text must be at least 16 pixels", why:"WCAG has no fixed text-size rule; 1.3.1 is about structure."},
-     {t:"Pages must load within a set time", why:"1.3.1 isn’t about speed."}
+     {t:"Structure you can see must also exist in the code", ok:true, why:"When people can see structure, such as headings, lists and tables, it must be marked up in the code too. Then screen readers and other software can pass it on."},
+     {t:"Every page must have exactly six levels of headings", why:"There’s no rule like this. Most pages use two or three levels of headings."},
+     {t:"Text must be at least 16 pixels", why:"WCAG has no fixed rule for text size, and 1.3.1 is about structure."},
+     {t:"Pages must load within a set time", why:"Success criterion 1.3.1 says nothing about how fast a page loads."}
    ]},
    /* ---- Lesson 5 · Emphasis, quotations and dates ---- */
    {id:"t2u2-q23", lesson:"t2u2-l7", level:3, q:"Lucía writes a review of the breads at her bakery. She wants the product names, such as “Rye Round”, to catch the eye without making them more important than the rest of the text. Which element fits?", options:[
      {t:"`<b>Rye Round</b>`", ok:true, why:"`<b>` draws attention without adding importance. Product names in a review are one of its typical uses."},
      {t:"`<strong>Rye Round</strong>`", why:"`<strong>` means importance, seriousness or urgency, as in a warning. A product name isn’t more important than the rest."},
-     {t:"`<em>Rye Round</em>`", why:"`<em>` is stress you would hear when speaking, which changes a sentence’s meaning. That isn’t the case here."},
+     {t:"`<em>Rye Round</em>`", why:"`<em>` marks the stress you’d hear when someone speaks, and it changes what a sentence means. Lucía isn’t stressing the product name in that way."},
      {t:"`<i>Rye Round</i>`", why:"`<i>` is for text in a different voice, such as a foreign phrase or a scientific name."}
    ]},
    {id:"t2u2-q25", lesson:"t2u2-l7", level:2, q:"Which element fits the title of a book mentioned in a review?", options:[
-     {t:"`<cite>`", ok:true, why:"`<cite>` marks the title of a creative work: a book, film, song or article."},
-     {t:"`<blockquote>`", why:"That’s for a long quotation, not a title."},
-     {t:"`<abbr>`", why:"That’s for abbreviations."},
-     {t:"`<h1>`", why:"A heading names a section of your page, not a work you mention."}
+     {t:"`<cite>`", ok:true, why:"`<cite>` marks the title of a creative work, such as a book, film, song or article."},
+     {t:"`<blockquote>`", why:"`<blockquote>` is for a long quotation. It doesn’t mark a title."},
+     {t:"`<abbr>`", why:"`<abbr>` is for abbreviations."},
+     {t:"`<h1>`", why:"A heading names a section of your own page. The book is only something you mention."}
    ]},
    {id:"t2u2-q50", lesson:"t2u2-l7", level:1, q:"Which markup lets a screen reader pronounce the French phrase “joie de vivre” correctly?", options:[
      {t:"`<i lang=\"fr\">joie de vivre</i>`", ok:true, why:"`<i>` marks a phrase in a different voice, and `lang=\"fr\"` tells the screen reader to use French pronunciation."},
-     {t:"`<i>joie de vivre</i>`", why:"The italics mark it as a different voice, but without `lang` the screen reader uses the page’s language, here English."},
+     {t:"`<i>joie de vivre</i>`", why:"`<i>` marks the phrase as a different voice. But without `lang`, the screen reader uses the page’s language, which is English here."},
      {t:"`<b>joie de vivre</b>`", why:"`<b>` only draws attention. Without `lang`, the phrase is still read with English pronunciation."},
-     {t:"`<em>joie de vivre</em>`", why:"`<em>` is stress emphasis, and there is no `lang` to change the pronunciation."}
+     {t:"`<em>joie de vivre</em>`", why:"`<em>` is for stress emphasis. There’s also no `lang` to change the pronunciation."}
    ]},
    {id:"t2u2-q51", lesson:"t2u2-l7", level:2, q:"Kenji writes `<p>The sign said <q>“No dogs”</q>.</p>`, with quotation marks typed inside the `<q>`. What do visitors see?", options:[
-     {t:"Two pairs of quotation marks around “No dogs”", ok:true, why:"`<q>` adds its own quotation marks, so the typed ones appear as well. He should remove the typed ones."},
-     {t:"One pair of quotation marks, because the browser removes the typed ones", why:"The browser never removes text you typed. It adds its own marks as well."},
+     {t:"Two pairs of quotation marks around “No dogs”", ok:true, why:"`<q>` adds its own quotation marks, so visitors see those and the typed ones. Kenji should remove the ones he typed."},
+     {t:"One pair of quotation marks, because the browser removes the typed ones", why:"The browser never removes text that you typed. It adds its own quotation marks to it."},
      {t:"“No dogs” in bold", why:"`<q>` doesn’t make text bold. It marks a short quotation and adds quotation marks."},
      {t:"An error message about the quotation marks", why:"Browsers don’t show error messages for HTML. Typed quotation marks are ordinary text."}
    ]},
    {id:"t2u2-q52", lesson:"t2u2-l7", level:2, q:"Hana’s page spells out “the Web Content Accessibility Guidelines (WCAG)” near the top, then uses “WCAG” several times later. Which element fits the later ones?", options:[
-     {t:"`<abbr>WCAG</abbr>`", ok:true, why:"`<abbr>` marks an abbreviation. She already spelled it out in full the first time, as she should."},
-     {t:"`<strong>WCAG</strong>`", why:"`<strong>` means importance. The word isn’t more important than the text around it."},
+     {t:"`<abbr>WCAG</abbr>`", ok:true, why:"`<abbr>` marks an abbreviation. Hana already spelled it out in full the first time, as she should."},
+     {t:"`<strong>WCAG</strong>`", why:"`<strong>` means that something is important. “WCAG” isn’t more important than the text around it."},
      {t:"`<time>WCAG</time>`", why:"`<time>` is for dates and times."},
      {t:"`<q>WCAG</q>`", why:"`<q>` is for a short quotation, and it would add quotation marks around the word."}
    ]},
    {id:"t2u2-q53", lesson:"t2u2-l7", level:2, q:"Kemi’s event page says `Doors open: <time datetime=\"2026-10-03\">October 3</time>`. What does `datetime` add?", options:[
-     {t:"A version of the date that software, such as a calendar, can read", ok:true, why:"The page still shows “October 3”. `datetime` gives software the exact date, written year, month, day."},
-     {t:"It shows the date in each visitor’s own local date format and language", why:"The attribute isn’t displayed at all. Visitors see the text between the tags."},
-     {t:"It makes the date bold", why:"`<time>` doesn’t change the look; it adds meaning for software."},
-     {t:"It counts down to the event", why:"HTML alone can’t count. `datetime` is only a label for software."}
+     {t:"A version of the date that software, such as a calendar, can read", ok:true, why:"Visitors still see “October 3” on the page. `datetime` gives software the exact date, written as year, month and day."},
+     {t:"It shows the date in each visitor’s own local date format and language", why:"The attribute never shows on the page. Visitors see the text between the tags."},
+     {t:"It makes the date bold", why:"`<time>` doesn’t change how the date looks. It only adds meaning for software."},
+     {t:"It counts down to the event", why:"HTML can’t count down on its own. `datetime` only tells software what the date is."}
    ]},
    /* ---- Lesson 6 · Links ---- */
    {id:"t2u2-q28", lesson:"t2u2-l4", level:2, q:"From `events/quiz.html`, which `href` reaches `index.html` at the top of the site?", options:[
-     {t:"`../index.html`", ok:true, why:"`..` goes up one folder, from events to the top, where index.html is."},
-     {t:"`index.html`", why:"That looks in the events folder, where there’s no index.html."},
-     {t:"`events/index.html`", why:"From inside events, this looks for events/events/index.html."},
-     {t:"`.index.html`", why:"A single dot with no slash is part of a file name, not a path step."}
+     {t:"`../index.html`", ok:true, why:"`..` goes up one folder, from events to the top of the site, and index.html is there."},
+     {t:"`index.html`", why:"With this path, the browser looks in the events folder, where there’s no index.html."},
+     {t:"`events/index.html`", why:"The page is already inside events, so this path looks for events/events/index.html."},
+     {t:"`.index.html`", why:"A single dot without a slash is just part of the file name, so the path doesn’t go up a folder."}
    ]},
    {id:"t2u2-q29", lesson:"t2u2-l4", level:1, q:"Kenji links to his café’s lunch menu, which is a PDF file of 300 KB. Which link text is best?", options:[
-     {t:"“Lunch menu (PDF, 300 KB)”", ok:true, why:"It makes sense out of context, and it warns that the link opens a file, with its size."},
-     {t:"“Lunch menu”", why:"It says where the link goes, but it doesn’t warn people that it opens a PDF file rather than a page."},
-     {t:"“Link to our lunch menu”", why:"Screen readers already announce “link”, so the word only adds noise."},
+     {t:"“Lunch menu (PDF, 300 KB)”", ok:true, why:"This text makes sense out of context. It also warns people that the link opens a file, and how big it is."},
+     {t:"“Lunch menu”", why:"This text says where the link goes, but it doesn’t warn people that they’ll open a PDF file instead of a page."},
+     {t:"“Link to our lunch menu”", why:"Screen readers already announce “link”, so people would hear the word twice."},
      {t:"“lunch-menu-v2.pdf”", why:"A file name is hard to listen to and doesn’t say clearly what the file is."}
    ]},
    {id:"t2u2-q30", lesson:"t2u2-l4", level:1, q:"What does `<a href=\"#prices\">` link to?", options:[
-     {t:"The element with `id=\"prices\"` on the same page", ok:true, why:"A fragment on its own points to an id on the current page."},
-     {t:"A file called prices.html", why:"That would be `href=\"prices.html\"`."},
-     {t:"A site called prices.com", why:"An external site needs a full address starting with https://."},
-     {t:"Nothing: # links are broken", why:"Fragment links work whenever an element with the matching id exists."}
+     {t:"The element with `id=\"prices\"` on the same page", ok:true, why:"When a link is only a fragment, it points to an id on the current page."},
+     {t:"A file called prices.html", why:"For a file called prices.html, you’d write `href=\"prices.html\"`."},
+     {t:"A site called prices.com", why:"A link to another site needs the full address, starting with https://."},
+     {t:"Nothing: # links are broken", why:"Fragment links work whenever there’s an element with the matching id."}
    ]},
    {id:"t2u2-q35", lesson:"t2u2-l4", level:3, q:"Tomás adds `target=\"_blank\"` to every link on his volunteer site “so people don’t leave”. Several older volunteers say the Back button “stopped working”. What’s the best advice?", options:[
-     {t:"Open links in the same tab unless there’s a good reason", ok:true, why:"A new tab breaks the Back button and can confuse people. Use new tabs only for good reasons, and say so in the link text: “(opens in new tab)”."},
-     {t:"Keep it, and tell the volunteers to use the tab bar instead", why:"The problem is caused by the design, not the people. Taking away the Back button makes the site harder for everyone."},
-     {t:"Add `rel=\"noopener\"` and the Back button will work", why:"`noopener` is about security; it doesn’t give the new tab the old page’s history."},
-     {t:"Make every link bold, so people notice them", why:"Bold doesn’t change where a link opens. The new tabs are the problem."}
+     {t:"Open links in the same tab unless there’s a good reason", ok:true, why:"The Back button doesn’t work in a new tab, and that can confuse people. Only use new tabs for a good reason, and say so in the link text: “(opens in new tab)”."},
+     {t:"Keep it, and tell the volunteers to use the tab bar instead", why:"The volunteers aren’t doing anything wrong. The new tabs take away the Back button, and that makes the site harder for everyone."},
+     {t:"Add `rel=\"noopener\"` and the Back button will work", why:"`noopener` is there for security. It doesn’t give the new tab the history of the old page."},
+     {t:"Make every link bold, so people notice them", why:"Bold text doesn’t change where a link opens, and the new tabs are the problem."}
    ]},
    {id:"t2u2-q54", lesson:"t2u2-l4", level:2, q:"Priya writes `<a href=\"www.example.org\">Our partner</a>`. The link breaks. Why?", options:[
-     {t:"Without `https://`, the browser treats it as a path on her own site", ok:true, why:"An address without a scheme is relative. The browser looks for a folder or file called www.example.org on Priya’s site. Write `https://www.example.org`."},
-     {t:"The link text must be exactly the same as the web address it points to", why:"Link text should say where the link goes, in words. It doesn’t have to match the address."},
-     {t:"Addresses that start with www need `mailto:`", why:"`mailto:` is only for email addresses."},
-     {t:"Links to other sites need `target=\"_blank\"`", why:"New tabs are optional, and usually best avoided. The missing `https://` is the problem."}
+     {t:"Without `https://`, the browser treats it as a path on her own site", ok:true, why:"An address without a scheme is relative, so the browser looks for a folder or file called www.example.org on Priya’s own site. She should write `https://www.example.org`."},
+     {t:"The link text must be exactly the same as the web address it points to", why:"Link text should tell people in words where the link goes. It doesn’t have to match the address."},
+     {t:"Addresses that start with www need `mailto:`", why:"`mailto:` is only for email addresses, and this link goes to a website."},
+     {t:"Links to other sites need `target=\"_blank\"`", why:"New tabs are optional, and it’s usually best to avoid them. The link breaks because `https://` is missing."}
    ]},
    {id:"t2u2-q55", lesson:"t2u2-l4", level:2, q:"Ana’s heading is `<h2 id=\"#hours\">Opening hours</h2>` and her link is `<a href=\"#hours\">Opening hours</a>`. The link doesn’t jump to the heading. What’s wrong?", options:[
-     {t:"The `#` belongs only in the link; the id should be `hours`", ok:true, why:"The fragment `#hours` points to `id=\"hours\"`. With the # inside the id too, they no longer match."},
-     {t:"The link needs `../` before the #", why:"`../` goes up a folder. A fragment on its own already stays on the same page."},
+     {t:"The `#` belongs only in the link; the id should be `hours`", ok:true, why:"The fragment `#hours` points to `id=\"hours\"`. Ana put the # inside the id too, so the two no longer match."},
+     {t:"The link needs `../` before the #", why:"`../` goes up a folder, and Ana doesn’t need that. A fragment on its own already stays on the same page."},
      {t:"An id must be a number", why:"An id can be a word, and words are easier to read."},
-     {t:"Headings can’t be link targets", why:"Any element with an id can be a link target. Headings are the most common ones."}
+     {t:"Headings can’t be link targets", why:"You can link to any element that has an id. Headings are the most common choice."}
    ]},
    /* ---- Lesson 7 · Images ---- */
    {id:"t2u2-q31", lesson:"t2u2-l8", level:2, q:"What’s the difference between `alt=\"\"` and no alt attribute at all?", options:[
-     {t:"Empty alt marks it as decorative; missing alt is an omission", ok:true, why:"Empty alt tells screen readers to skip the image; with no alt, some read the file name instead. Empty alt is a deliberate choice; missing alt is an omission, and validators flag it."},
-     {t:"There’s no difference", why:"MDN notes that with no alt, some screen readers announce the file name; empty alt tells them to skip."},
-     {t:"Empty alt hides the image from sighted visitors", why:"The image still shows; alt only affects the text alternative."},
-     {t:"Missing alt is better for search engines, so pages rank higher", why:"Search engines use alt text to understand images; leaving it out gives them nothing."}
+     {t:"Empty alt marks it as decorative; missing alt is an omission", ok:true, why:"An empty alt is a deliberate choice, and it tells screen readers to skip the image. With no alt, some read the file name instead. A missing alt means something was left out, and validators flag it."},
+     {t:"There’s no difference", why:"MDN notes that some screen readers announce the file name when there’s no alt. An empty alt tells them to skip the image."},
+     {t:"Empty alt hides the image from sighted visitors", why:"Everyone who can see the page still sees the image. The alt only affects the text alternative."},
+     {t:"Missing alt is better for search engines, so pages rank higher", why:"Search engines use alt text to understand images. If you leave it out, they have nothing to go on."}
    ]},
    {id:"t2u2-q32", lesson:"t2u2-l8", level:3, q:"Ana’s site logo is an image inside a link to the home page, with `alt=\"\"`. A screen reader user hears “link” with no name, or the web address read out. What’s the fix?", options:[
-     {t:"Give the image alt text that names the destination", ok:true, why:"For an image link, the alt becomes the link’s name, such as `alt=\"Riverside Café home\"`. An empty alt leaves the link without a name."},
-     {t:"Add `title=\"Home\"` to the image", why:"`title` is announced inconsistently and shown only when a mouse points at it; alt is the reliable fix."},
-     {t:"Remove the alt attribute completely, so it isn’t empty", why:"Then some screen readers read the file name, which is no better."},
-     {t:"Rename the image file to riverside-cafe-home.png", why:"Screen readers use the alt, not the file name, when alt is there. The empty alt is the problem."}
+     {t:"Give the image alt text that names the destination", ok:true, why:"When an image is a link, its alt becomes the link’s name, such as `alt=\"Riverside Café home\"`. With an empty alt, the link has no name."},
+     {t:"Add `title=\"Home\"` to the image", why:"Screen readers don’t always announce `title`, and it only shows when a mouse points at the image. The alt is more reliable."},
+     {t:"Remove the alt attribute completely, so it isn’t empty", why:"Without an alt, some screen readers read the file name, which is no better."},
+     {t:"Rename the image file to riverside-cafe-home.png", why:"When there’s an alt, screen readers use it instead of the file name. Ana’s alt is empty, so that’s what she has to fix."}
    ]},
    {id:"t2u2-q33", lesson:"t2u2-l8", level:2, q:"Why give an image its real `width` and `height`?", options:[
-     {t:"So the page doesn’t jump as the image loads", ok:true, why:"The browser uses the two numbers to work out the shape and reserve the right space before the image loads, preventing layout shift."},
-     {t:"To make a large file download faster", why:"The full file still downloads. Resize the file itself to make it smaller."},
-     {t:"Because the image won’t show on the page without them", why:"Images show without them, but the page may jump as they load."},
-     {t:"To stop people zooming in on the image", why:"They don’t affect zoom."}
+     {t:"So the page doesn’t jump as the image loads", ok:true, why:"The browser works out the shape from the two numbers and reserves the right space before the image loads. This prevents layout shift."},
+     {t:"To make a large file download faster", why:"The browser still downloads the full file. To make the file smaller, resize the photo itself."},
+     {t:"Because the image won’t show on the page without them", why:"Images show without a width and height, but the page may jump as they load."},
+     {t:"To stop people zooming in on the image", why:"The width and height don’t affect zooming."}
    ]},
    {id:"t2u2-q34", lesson:"t2u2-l8", level:1, q:"Which format suits a photo of a market stall?", options:[
-     {t:"JPEG, or WebP or AVIF for smaller files", ok:true, why:"Photos suit lossy formats, which keep files small with little visible loss."},
-     {t:"SVG", why:"SVG draws shapes from instructions; it isn’t suited to photographs."},
-     {t:"A screenshot of the photo, saved as PNG", why:"A screenshot adds nothing, and PNG makes photos much larger files than needed."},
-     {t:"PNG, always", why:"PNG works, but it is lossless, so photos become much larger files than necessary."}
+     {t:"JPEG, or WebP or AVIF for smaller files", ok:true, why:"Lossy formats are good for photos. They keep the files small, and you can hardly see the difference."},
+     {t:"SVG", why:"SVG draws shapes from instructions, so it isn’t suited to photographs."},
+     {t:"A screenshot of the photo, saved as PNG", why:"The photo doesn’t get better in a screenshot, and as a PNG the file is much larger than it needs to be."},
+     {t:"PNG, always", why:"PNG works, but it’s lossless, so photo files get much larger than they need to be."}
    ]},
    {id:"t2u2-q36", lesson:"t2u2-l8", level:3, q:"Mei wants to use a Creative Commons BY photo from Wikimedia Commons on her hiking club’s site. What does the license require?", options:[
-     {t:"Credit: title, author, source and license", ok:true, why:"CC BY allows reuse with attribution, for example in a caption. The TASL pattern covers what’s needed."},
-     {t:"Nothing at all", why:"That’s CC0 or public domain. CC BY requires credit."},
-     {t:"Paying a fee to the photographer", why:"Creative Commons licenses are free to use under their conditions."},
-     {t:"Linking `src` directly to the Wikimedia file instead of copying it", why:"Hotlinking doesn’t replace attribution and makes her page depend on another server."}
+     {t:"Credit: title, author, source and license", ok:true, why:"CC BY lets you reuse a photo if you credit it, for example in a caption. Title, author, source and license (TASL) cover what’s needed."},
+     {t:"Nothing at all", why:"You wouldn’t need to do anything with CC0 or public domain photos, but CC BY requires credit."},
+     {t:"Paying a fee to the photographer", why:"Creative Commons licenses don’t cost anything, as long as you follow their conditions."},
+     {t:"Linking `src` directly to the Wikimedia file instead of copying it", why:"Hotlinking doesn’t replace the credit, and it makes her page depend on another server."}
    ]},
    {id:"t2u2-q56", lesson:"t2u2-l8", level:2, q:"Under a photo of raised vegetable beds, Ana’s `<figcaption>` says “Volunteers built the beds in April.” What should the photo’s alt say?", options:[
-     {t:"What the photo shows, such as “Raised vegetable beds with bean poles”", ok:true, why:"The alt replaces the image; the caption adds the story. They shouldn’t repeat each other."},
+     {t:"What the photo shows, such as “Raised vegetable beds with bean poles”", ok:true, why:"The alt takes the place of the image, and the caption adds the story behind it. Don’t repeat one in the other."},
      {t:"The same words as the caption", why:"Screen reader users would hear the same sentence twice and still not know what the photo shows."},
-     {t:"Nothing (`alt=\"\"`), because there is a caption", why:"The photo is content, not decoration, and the caption doesn’t describe what it shows."},
+     {t:"Nothing (`alt=\"\"`), because there is a caption", why:"The photo is content, so it needs an alt. The caption doesn’t describe what the photo shows."},
      {t:"“Photo of a garden”", why:"“Photo of” repeats what screen readers already say, and “a garden” leaves out what matters."}
    ]},
    /* ---- Lesson 8 · Page regions ---- */
    {id:"t2u2-q37", lesson:"t2u2-l5", level:1, q:"How many visible `<main>` elements should a page have?", options:[
-     {t:"One", ok:true, why:"`<main>` holds the content unique to the page; there’s one visible main per page."},
-     {t:"One per section", why:"Sections go inside main; they don’t each get their own."},
-     {t:"None: it’s optional decoration", why:"It’s optional to the browser, but it creates the main landmark people jump to."},
-     {t:"As many as there are articles", why:"Articles are inside the single main."}
+     {t:"One", ok:true, why:"`<main>` holds the content that’s special to this page, and each page has one visible main."},
+     {t:"One per section", why:"Sections go inside `<main>`. They don’t each get one of their own."},
+     {t:"None: it’s optional decoration", why:"The browser doesn’t need it, but `<main>` creates the main landmark, and people use that to jump to the content."},
+     {t:"As many as there are articles", why:"All the articles go inside the one `<main>`."}
    ]},
    {id:"t2u2-q38", lesson:"t2u2-l5", level:2, q:"A block of “related posts” links beside a blog post belongs in which element?", options:[
-     {t:"`<aside>`", ok:true, why:"Related but separate content is complementary: `<aside>`."},
-     {t:"`<main>`", why:"The post is the main content; the related links are secondary."},
+     {t:"`<aside>`", ok:true, why:"The links are related to the post but separate from it. Content like this is complementary, so it goes in an `<aside>`."},
+     {t:"`<main>`", why:"The blog post is the main content, and the related links are less important."},
      {t:"`<header>`", why:"The header is for introductory content such as the site name."},
-     {t:"`<table>`", why:"Tables are for data in rows and columns, not a box of links."}
+     {t:"`<table>`", why:"Tables are for data in rows and columns. A box of links isn’t that kind of data."}
    ]},
    {id:"t2u2-q57", lesson:"t2u2-l5", level:2, q:"A blog post is wrapped in `<article>`, and it starts with `<header><h2>Seed swap</h2><p>April 11</p></header>`. Is this header the page’s banner landmark?", options:[
-     {t:"No: a header inside an article belongs to that article", ok:true, why:"Only a header that isn’t inside main, article, section, aside or nav becomes the banner. Here it is the article’s own title area."},
-     {t:"Yes: every header is the banner", why:"Only the page’s top-level header is the banner. A page can have many headers."},
-     {t:"Yes, because it contains a heading", why:"Containing a heading doesn’t matter. Where the header is decides whether it’s the banner."},
-     {t:"No, because headers aren’t allowed inside articles", why:"They are allowed and common, for a post’s title and date."}
+     {t:"No: a header inside an article belongs to that article", ok:true, why:"A header is only the banner when it isn’t inside main, article, section, aside or nav. This one is the title area of the article."},
+     {t:"Yes: every header is the banner", why:"A page can have many headers, but only the one at the top level of the page is the banner."},
+     {t:"Yes, because it contains a heading", why:"A heading inside the header makes no difference. What matters is where the header is on the page."},
+     {t:"No, because headers aren’t allowed inside articles", why:"Headers are allowed inside articles. They’re often used for a post’s title and date."}
    ]},
    {id:"t2u2-q58", lesson:"t2u2-l5", level:1, q:"When is `<div>` the right choice?", options:[
-     {t:"When you need a wrapper for styling and no meaningful element fits", ok:true, why:"A div has no meaning, so it is the honest choice only when nothing else describes the content."},
-     {t:"For the page’s main content", why:"That is `<main>`, which screen readers can jump to."},
-     {t:"For the site’s menu of links", why:"That is `<nav>`, which becomes the navigation landmark."},
-     {t:"For a complete blog post", why:"A piece that makes sense on its own is an `<article>`."}
+     {t:"When you need a wrapper for styling and no meaningful element fits", ok:true, why:"A div has no meaning, so use it only when no other element describes the content."},
+     {t:"For the page’s main content", why:"The page’s main content goes in `<main>`, and screen readers can jump to it."},
+     {t:"For the site’s menu of links", why:"The site’s menu goes in `<nav>`, which becomes the navigation landmark."},
+     {t:"For a complete blog post", why:"A blog post makes sense on its own, so it goes in an `<article>`."}
    ]},
    {id:"t2u2-q59", lesson:"t2u2-l5", level:2, q:"How do region elements such as `<header>`, `<main>` and `<footer>` change the way a page looks?", options:[
-     {t:"Hardly at all: their value is in what they tell software", ok:true, why:"They look like plain boxes. Screen readers use them as landmarks, and CSS can style them later."},
-     {t:"They add colored boxes and borders around each region of the page", why:"Browsers add no colors or borders for them. CSS does that, if you want it."},
+     {t:"Hardly at all: their value is in what they tell software", ok:true, why:"Region elements look like plain boxes. Screen readers use them as landmarks, and you can style them later with CSS."},
+     {t:"They add colored boxes and borders around each region of the page", why:"Browsers don’t add colors or borders to these elements. You can add them with CSS if you want."},
      {t:"They make the text in each region larger", why:"Text size comes from the elements inside, such as headings, and from CSS."},
-     {t:"They hide the header and footer on phones", why:"Nothing is hidden. They only mark what each region is."}
+     {t:"They hide the header and footer on phones", why:"Region elements don’t hide anything. They only mark what each part of the page is."}
    ]},
    {id:"t2u2-q60", lesson:"t2u2-l5", level:3, q:"Fatima’s café page has the site menu at the top. Further down, one paragraph contains a link to a map. Which links belong in a `<nav>`?", options:[
-     {t:"Only the site menu", ok:true, why:"`<nav>` is for the main sets of navigation links. A single link inside a sentence stays in its paragraph."},
-     {t:"Both the site menu and the map link", why:"Wrapping every link in nav would fill the page with navigation landmarks and make the real menu harder to find."},
-     {t:"Only the map link", why:"The site menu is exactly what `<nav>` is for."},
-     {t:"Neither: links never go in a `<nav>`", why:"A nav holds links; that is its whole job."}
+     {t:"Only the site menu", ok:true, why:"`<nav>` is for the main sets of navigation links. A single link in a sentence stays in its paragraph."},
+     {t:"Both the site menu and the map link", why:"If you put every link in a nav, the page fills up with navigation landmarks and the real menu is harder to find."},
+     {t:"Only the map link", why:"`<nav>` is meant for links like the site menu. The map link is part of a paragraph."},
+     {t:"Neither: links never go in a `<nav>`", why:"A `<nav>` is made to hold links, so some links do belong there."}
    ]},
    /* ---- Lesson 9 · Data tables ---- */
    {id:"t2u2-q39", lesson:"t2u2-l9", level:1, q:"What does `<th scope=\"col\">Price</th>` tell a screen reader?", options:[
-     {t:"“Price” is the header for the cells in its column", ok:true, why:"Then each price is announced with its column header."},
-     {t:"“Price” is a normal data cell", why:"`<th>` marks a header; `<td>` is for data."},
-     {t:"The column should be sorted by price", why:"`scope` describes relationships; it doesn’t sort."},
-     {t:"Price is the table’s caption", why:"The caption goes in `<caption>`, first inside `<table>`."}
+     {t:"“Price” is the header for the cells in its column", ok:true, why:"The screen reader can then announce each price with its column header."},
+     {t:"“Price” is a normal data cell", why:"`<th>` marks a header. A normal data cell is a `<td>`."},
+     {t:"The column should be sorted by price", why:"`scope` says which cells a header belongs to. It doesn’t sort anything."},
+     {t:"Price is the table’s caption", why:"A table’s caption goes in `<caption>`, which comes first inside `<table>`."}
    ]},
    {id:"t2u2-q40", lesson:"t2u2-l9", level:3, q:"Dmitri lays out his whole page with an invisible table: logo in one cell, menu in another, text in a third. What’s the main problem?", options:[
-     {t:"It confuses screen readers and won’t adapt to phones", ok:true, why:"These are MDN’s reasons against layout tables: screen readers may announce it as a data table, it’s hard to maintain, and it won’t adapt to phones. CSS layout does the job properly."},
-     {t:"Tables can’t contain images", why:"Table cells can contain images; the problem is using tables for layout at all."},
-     {t:"Browsers no longer support tables", why:"Tables are fully supported, for data."},
-     {t:"Nothing, as long as the table has a caption describing it", why:"A caption would make it worse: it would announce a layout as if it were data."}
+     {t:"It confuses screen readers and won’t adapt to phones", ok:true, why:"MDN gives these reasons against layout tables: screen readers may announce them as data tables, they’re hard to maintain, and they don’t adapt to phones. CSS is made for layout."},
+     {t:"Tables can’t contain images", why:"Table cells can contain images. The problem is that he uses a table for layout at all."},
+     {t:"Browsers no longer support tables", why:"Browsers still fully support tables, and you can use them for data."},
+     {t:"Nothing, as long as the table has a caption describing it", why:"A caption would make things worse, because screen readers would announce the layout as if it were data."}
    ]},
    {id:"t2u2-q61", lesson:"t2u2-l9", level:1, q:"Where does a table’s `<caption>` go?", options:[
-     {t:"First inside `<table>`, before the first row", ok:true, why:"The caption is the table’s title, so it comes first and tells everyone what the table is."},
-     {t:"After `</table>`", why:"Outside the table, it isn’t connected to the table at all."},
-     {t:"Inside the first `<td>`", why:"A cell holds data. The caption belongs to the whole table."},
-     {t:"In the page’s `<head>`", why:"The head holds information about the page. A caption is visible content."}
+     {t:"First inside `<table>`, before the first row", ok:true, why:"The caption is the table’s title. It comes first, so everyone knows right away what the table is about."},
+     {t:"After `</table>`", why:"If the caption is outside the table, the two aren’t connected at all."},
+     {t:"Inside the first `<td>`", why:"A cell holds data, but the caption belongs to the whole table."},
+     {t:"In the page’s `<head>`", why:"The head holds information about the page. A caption is content that visitors see."}
    ]},
    {id:"t2u2-q62", lesson:"t2u2-l9", level:1, q:"What does `<tr>` mark in a table?", options:[
-     {t:"One row", ok:true, why:"`tr` stands for table row. The cells of the row go inside it."},
-     {t:"One data cell", why:"A data cell is `<td>`."},
-     {t:"One header cell", why:"A header cell is `<th>`."},
-     {t:"The table’s title", why:"The title is `<caption>`."}
+     {t:"One row", ok:true, why:"`tr` stands for table row. All the cells of that row go inside it."},
+     {t:"One data cell", why:"`<td>` marks a data cell."},
+     {t:"One header cell", why:"`<th>` marks a header cell."},
+     {t:"The table’s title", why:"The table’s title goes in `<caption>`."}
    ]},
    {id:"t2u2-q63", lesson:"t2u2-l9", level:2, q:"In a table of train times, the first column lists one station on each row. How should each station name be marked up?", options:[
-     {t:"`<th scope=\"row\">`", ok:true, why:"Each station names its row, so it is a row header. Then a time can be announced with its station."},
-     {t:"`<td><b>…</b></td>`", why:"Bold only looks like a header. Software still sees an ordinary data cell."},
-     {t:"`<th scope=\"col\">`", why:"`col` says the cell names a column. The stations name rows."},
-     {t:"`<caption>`", why:"A table has one caption, its title. It can’t name each row."}
+     {t:"`<th scope=\"row\">`", ok:true, why:"Each station names its row, so it’s a row header. A screen reader can then announce a time together with its station."},
+     {t:"`<td><b>…</b></td>`", why:"Bold text only looks like a header. Software still sees an ordinary data cell."},
+     {t:"`<th scope=\"col\">`", why:"`col` says that the cell names a column, but each station names a row."},
+     {t:"`<caption>`", why:"A table has only one caption, and it’s the title of the whole table. It can’t name each row."}
    ]},
    {id:"t2u2-q64", lesson:"t2u2-l9", level:3, q:"Kenji’s table has `<th>` cells in its first row, but no `scope`. To make sure each data cell can be announced with its column header, what should he add?", options:[
      {t:"`scope=\"col\"` on each header cell in the first row", ok:true, why:"`scope=\"col\"` says that each header names its column, so a screen reader can announce it with every cell below."},
      {t:"A `<caption>`", why:"A caption names the whole table. It doesn’t connect cells to their headers."},
-     {t:"Bold text in the first row", why:"The cells are already `<th>`. Bold changes only the look."},
-     {t:"An extra empty row under the headers", why:"An empty row adds a row of nothing. It doesn’t connect anything."}
+     {t:"Bold text in the first row", why:"The cells are already `<th>`, and bold would only change how they look."},
+     {t:"An extra empty row under the headers", why:"An empty row doesn’t connect the cells to their headers."}
    ]},
    /* ---- Lesson 10 · Forms ---- */
    {id:"t2u2-q06", lesson:"t2u2-l10", level:2, q:"Kenji wants an unchecked checkbox and writes `<input type=\"checkbox\" checked=\"false\">`. What do visitors see?", options:[
-     {t:"A checked checkbox, because `checked` is a boolean attribute and is present", ok:true, why:"Boolean attributes are on whenever they’re present, whatever the value. Remove `checked` to leave the box unchecked."},
-     {t:"An unchecked checkbox, because the value is false", why:"The value of a boolean attribute is ignored; only its presence matters."},
+     {t:"A checked checkbox, because `checked` is a boolean attribute and is present", ok:true, why:"A boolean attribute is on whenever it’s present, whatever its value is. Kenji should remove `checked` to leave the box unchecked."},
+     {t:"An unchecked checkbox, because the value is false", why:"The browser ignores the value of a boolean attribute. It only looks at whether the attribute is there."},
      {t:"An error message", why:"Browsers don’t show error messages for HTML. A validator would report the odd value, though."},
-     {t:"No checkbox at all", why:"The input still appears; the attribute only affects whether it starts checked."}
+     {t:"No checkbox at all", why:"The checkbox still appears. The attribute only decides whether it starts checked."}
    ]},
    {id:"t2u2-q41", lesson:"t2u2-l10", level:2, q:"What connects a `<label>` to an `<input>`?", options:[
-     {t:"The label’s `for` matches the input’s `id`", ok:true, why:"Then tapping the label focuses the input, and screen readers announce the label. Wrapping the input inside the label also works."},
-     {t:"The label’s `for` matches the input’s `name`", why:"`for` points to `id`; `name` is for the submitted data."},
-     {t:"Placing them on the same line", why:"Visual position doesn’t create a connection in the code."},
-     {t:"A `placeholder` with the same words", why:"A placeholder isn’t a label and disappears as people type."}
+     {t:"The label’s `for` matches the input’s `id`", ok:true, why:"When the two match, tapping the label focuses the input, and screen readers announce the label. You can also put the input inside the label."},
+     {t:"The label’s `for` matches the input’s `name`", why:"`for` points to the `id`. The `name` is for the data that the form sends."},
+     {t:"Placing them on the same line", why:"The label and the input may look connected on the screen, but being on the same line doesn’t connect them in the code."},
+     {t:"A `placeholder` with the same words", why:"A placeholder isn’t a label, and it disappears as people type."}
    ]},
    {id:"t2u2-q42", lesson:"t2u2-l10", level:2, q:"Which input type gives a phone keypad but does no format checking?", options:[
-     {t:"`type=\"tel\"`", ok:true, why:"Phone formats differ so much by country that browsers don’t validate them."},
-     {t:"`type=\"email\"`", why:"Email fields do check the format, for an @ and more."},
+     {t:"`type=\"tel\"`", ok:true, why:"Phone numbers look so different from country to country that browsers don’t check them."},
+     {t:"`type=\"email\"`", why:"Email fields do check the format. They look for an @ and more."},
      {t:"`type=\"url\"`", why:"URL fields check that the value looks like a full address."},
-     {t:"`type=\"date\"`", why:"Date fields give a date picker, not a keypad."}
+     {t:"`type=\"date\"`", why:"Date fields show a date picker instead of a keypad."}
    ]},
    {id:"t2u2-q43", lesson:"t2u2-l10", level:3, q:"Fatima added `required` and `type=\"email\"` to her sign-up form and says, “Now nobody can send bad data.” Is she right?", options:[
-     {t:"No: the checks can be bypassed", ok:true, why:"Browser checks help honest visitors but can be bypassed, so whatever receives the data must check it too. MDN: you need both client-side and server-side validation."},
-     {t:"Yes: browsers always enforce `required`", why:"Anyone can send data without using the form, or edit the page in developer tools."},
-     {t:"Yes, but only on phones", why:"There’s no difference by device; client checks are bypassable everywhere."},
-     {t:"No: `required` only works in one browser", why:"`required` works in all current browsers; the issue is that it can be bypassed."}
+     {t:"No: the checks can be bypassed", ok:true, why:"Browser checks help honest visitors, but people can bypass them, so whatever receives the data must check it too. MDN says you need both client-side and server-side validation."},
+     {t:"Yes: browsers always enforce `required`", why:"Anyone can send data without using the form, or edit the page in the developer tools."},
+     {t:"Yes, but only on phones", why:"It’s the same on every device. People can bypass checks in the browser everywhere."},
+     {t:"No: `required` only works in one browser", why:"`required` works in all current browsers. The problem is that people can bypass it."}
    ]},
    {id:"t2u2-q65", lesson:"t2u2-l10", level:2, q:"Kenji’s form has two radio buttons, Morning and Afternoon, but visitors can choose both. What’s the most likely cause?", options:[
-     {t:"The two buttons have different `name` values", ok:true, why:"Radio buttons form a group only when they share the same `name`. Then choosing one clears the other."},
-     {t:"Neither button has `checked`", why:"`checked` only chooses which button starts selected. It doesn’t make a group."},
-     {t:"They should be checkboxes", why:"Checkboxes allow several choices, which is the opposite of what he wants."},
-     {t:"Their labels are missing", why:"Labels matter, but they don’t decide whether buttons form a group. The `name` does."}
+     {t:"The two buttons have different `name` values", ok:true, why:"Radio buttons only form a group when they share the same `name`. Then choosing one clears the other."},
+     {t:"Neither button has `checked`", why:"`checked` only decides which button is selected at the start. It doesn’t turn the buttons into a group."},
+     {t:"They should be checkboxes", why:"Checkboxes let people choose several things, and Kenji wants them to choose only one."},
+     {t:"Their labels are missing", why:"Labels matter, but they don’t turn buttons into a group. The `name` does that."}
    ]},
    {id:"t2u2-q66", lesson:"t2u2-l10", level:1, q:"Which attribute makes a form field grayed out, so that nobody can use it?", options:[
-     {t:"`disabled`", ok:true, why:"`disabled` is a boolean attribute: when it is present, the field is turned off."},
-     {t:"`required`", why:"`required` means the field must be filled in before the form is sent."},
-     {t:"`checked`", why:"`checked` makes a checkbox or radio button start selected."},
-     {t:"`placeholder`", why:"A placeholder is gray hint text inside an empty box. The field still works."}
+     {t:"`disabled`", ok:true, why:"`disabled` is a boolean attribute, so the field is turned off whenever it’s present."},
+     {t:"`required`", why:"`required` means that people must fill in the field before they can send the form."},
+     {t:"`checked`", why:"With `checked`, a checkbox or radio button is already selected at the start."},
+     {t:"`placeholder`", why:"A placeholder is the gray hint text inside an empty box. People can still use the field."}
    ]},
    /* ---- Lesson 11 · Checking your page ---- */
-   {id:"t2u2-q44", lesson:"t2u2-l11", level:2, q:"Ana pastes her page into the validator and gets 14 errors. She fixes only the first one, an unclosed `<p>`, and checks again. Now there are 3. Why did so many disappear?", options:[
-     {t:"Many later messages were caused by that one early mistake", ok:true, why:"One unclosed element can confuse everything after it, so it causes a chain of messages. That’s why you fix the first error first."},
-     {t:"The validator only shows a few errors at a time", why:"It lists every error it finds in the code you paste."},
-     {t:"The validator stopped checking the page after the first fix was made", why:"It checks the whole page every time you press Check."},
-     {t:"Her browser fixed the other errors", why:"The validator checks the code you paste. The browser isn’t involved, and its repairs never change your file."}
+   {id:"t2u2-q44", lesson:"t2u2-l11", level:2, q:"Ana pastes her page into the validator and gets 14 errors. She fixes only the first one, an unclosed `<strong>`, and checks again. Now there are 3. Why did so many disappear?", options:[
+     {t:"Many later messages were caused by that one early mistake", ok:true, why:"One unclosed element can confuse everything after it and cause a whole chain of messages. So it’s best to fix the first error first."},
+     {t:"The validator only shows a few errors at a time", why:"The validator lists every error it finds in the code you paste."},
+     {t:"The validator stopped checking the page after the first fix was made", why:"The validator checks the whole page every time you press Check."},
+     {t:"Her browser fixed the other errors", why:"The validator only looks at the code you paste, so the browser isn’t involved. A browser’s repairs never change your file."}
    ]},
    {id:"t2u2-q45", lesson:"t2u2-l11", level:2, q:"Which of these problems does the W3C validator report?", options:[
-     {t:"An `<h2>` followed straight away by an `<h4>`", ok:true, why:"Skipping a heading level going down is reported as an error."},
-     {t:"`alt=\"photo\"` on a photo of a cake", why:"The alt attribute is there, so the code follows the rules. Judging whether it is useful takes a person."},
-     {t:"A link whose text is “click here”", why:"The code is valid. Whether link text makes sense is a human check."},
-     {t:"Headings that don’t describe the sections that come after them", why:"A validator can’t judge what words mean. Reading the headings as a table of contents is a human check."}
+     {t:"An `<h2>` followed straight away by an `<h4>`", ok:true, why:"The validator reports an error when you go down and skip a heading level."},
+     {t:"`alt=\"photo\"` on a photo of a cake", why:"The alt attribute is there, so the code follows the rules. Only a person can judge whether it’s useful."},
+     {t:"A link whose text is “click here”", why:"This code is valid. A person has to check whether link text makes sense."},
+     {t:"Headings that don’t describe the sections that come after them", why:"A validator can’t judge what words mean. You have to check that yourself, by reading the headings as a table of contents."}
    ]},
    {id:"t2u2-q67", lesson:"t2u2-l11", level:1, q:"What should you paste into the validator’s **Validate by Direct Input** box?", options:[
      {t:"The whole page, from the doctype to `</html>`", ok:true, why:"The validator needs the complete page to check things like the doctype and the title."},
-     {t:"Only the part inside `<body>`", why:"Then the validator would report a missing doctype and title, which are only missing from what you pasted."},
-     {t:"Only the line you think is wrong", why:"Many mistakes depend on what comes before and after. Paste the whole page."},
+     {t:"Only the part inside `<body>`", why:"The validator would report a missing doctype and title, but they’d only be missing from the part you pasted."},
+     {t:"Only the line you think is wrong", why:"Many mistakes depend on what comes before and after a line, so paste the whole page."},
      {t:"The page’s web address", why:"Addresses go in **Validate by URI**, for pages that are already online."}
    ]},
    {id:"t2u2-q68", lesson:"t2u2-l11", level:2, q:"A validator message is labeled **Warning**, not **Error**. What does that mean?", options:[
-     {t:"It’s advice: read it, but the code doesn’t break a rule", ok:true, why:"Errors break the rules of HTML. Warnings and Info notes point out things worth a look."},
-     {t:"The page won’t open in browsers", why:"Even pages with errors open in browsers; browsers repair what they can."},
-     {t:"It means the same as an error", why:"The validator uses different labels on purpose. Only errors break the rules."},
-     {t:"The validator couldn’t read the page, so it gave up checking", why:"Then it couldn’t list anything. A warning is about one part of your code."}
+     {t:"It’s advice: read it, but the code doesn’t break a rule", ok:true, why:"Errors break the rules of HTML. Warnings and Info notes only point out things that are worth a look."},
+     {t:"The page won’t open in browsers", why:"Even pages with errors open in browsers, because browsers repair what they can."},
+     {t:"It means the same as an error", why:"The two labels mean different things. Only errors break the rules."},
+     {t:"The validator couldn’t read the page, so it gave up checking", why:"If the validator couldn’t read the page, it couldn’t list anything. A warning is about one part of your code."}
    ]},
    {id:"t2u2-q69", lesson:"t2u2-l11", level:1, q:"Why does the quick check in this lesson include pressing the Tab key again and again on a computer?", options:[
-     {t:"To check that people who use a keyboard can reach every link and field", ok:true, why:"Many people can’t use a mouse or a touch screen. Tab moves from one link or field to the next, so you can check that nothing is out of reach."},
-     {t:"To check the spelling of the page", why:"Tab moves between links and fields; it doesn’t check spelling."},
-     {t:"To send the page to the validator", why:"The validator needs the code pasted in or an address."},
-     {t:"To see how the page looks on a phone", why:"For that you use a phone or the device toolbar in the developer tools."}
+     {t:"To check that people who use a keyboard can reach every link and field", ok:true, why:"Many people can’t use a mouse or a touch screen. The Tab key moves from one link or field to the next, so you can check that people can reach them all."},
+     {t:"To check the spelling of the page", why:"The Tab key moves between links and fields. It doesn’t check spelling."},
+     {t:"To send the page to the validator", why:"The validator only works when you paste in the code or give it an address."},
+     {t:"To see how the page looks on a phone", why:"To see that, use a phone or the device toolbar in the developer tools."}
    ]},
    {id:"t2u2-q70", lesson:"t2u2-l11", level:3, q:"The validator finds an unclosed `<strong>` on Kenji’s page, which looked fine before. Why is it still worth fixing?", options:[
-     {t:"The browser’s repair can change the structure that screen readers, CSS and JavaScript work with", ok:true, why:"Browsers repair by their own rules. The repaired page can carry bold into the wrong places, or behave strangely when styles and scripts are added."},
-     {t:"It isn’t worth fixing, because the page looks fine", why:"Looking fine today doesn’t mean the structure is right, or that it will stay fine when CSS is added."},
+     {t:"The browser’s repair can change the structure that screen readers, CSS and JavaScript work with", ok:true, why:"Browsers follow their own repair rules. On the repaired page, the bold can spread to the wrong places, or things can behave strangely when you add styles and scripts."},
+     {t:"It isn’t worth fixing, because the page looks fine", why:"The page looks fine today, but its structure may still be wrong, and it may not stay fine when Kenji adds CSS."},
      {t:"Unclosed tags make pages download much more slowly", why:"A few missing characters don’t change download speed in any way people notice."},
-     {t:"Search engines refuse to list pages with any validator error", why:"Search engines don’t reject pages for HTML errors. The problem is the hidden change in structure."}
+     {t:"Search engines refuse to list pages with any validator error", why:"Search engines don’t reject pages because of HTML errors. The problem is that the structure changes without you noticing."}
    ]}
   ]
 });

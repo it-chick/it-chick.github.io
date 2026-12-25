@@ -74,43 +74,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l1-x1","Which statement about General American (GA) is the most accurate?",1,[
-      ["GA is the accent of the people who live in the state of Ohio, in the Midwest.","GA is not tied to one state, and speakers in Ohio have regional features too."],
-      ["GA is a reference label for accents without strong regional features.","Right. Wells (1982) described it mostly by what it lacks."],
+      ["GA is the accent of the people who live in the state of Ohio, in the Midwest.","GA doesn’t belong to one state. Speakers in Ohio have regional features too."],
+      ["GA is a reference label for accents without strong regional features.","Wells (1982) described GA mostly by the features that it lacks."],
       ["GA is the only correct American accent.","No accent is more correct than another."],
-      ["GA is a form of American grammar.","GA is an accent. Grammar is a separate matter."]
+      ["GA is a form of American grammar.","GA is an accent, so it’s about pronunciation. Grammar is a separate matter."]
     ]),
     {id:"e6u4-l1-x2", type:"sort", q:"In GA, is the /t/ or /d/ in each word usually a flap [ɾ]?", buckets:["Usually a flap","Not a flap"], items:[
       {t:"water", b:0, why:"The /t/ is between two vowels, and the second is unstressed."},
       {t:"city", b:0, why:"The /t/ comes between /ɪ/ and an unstressed /i/."},
-      {t:"attack", b:1, why:"The /t/ comes before a stressed vowel, so it is not flapped."},
-      {t:"ladder", b:0, why:"A /d/ between a stressed and an unstressed vowel is also flapped."},
-      {t:"top", b:1, why:"The /t/ is at the start of the word, and it is not between vowels."},
-      {t:"better", b:0, why:"The /t/ is between a stressed and an unstressed vowel."},
-      {t:"hotel", b:1, why:"The /t/ comes before the stressed second syllable, so it is not flapped."},
-      {t:"writer", b:0, why:"The /t/ is between a stressed and an unstressed vowel."}
+      {t:"attack", b:1, why:"The /t/ in *attack* comes before a stressed vowel, so it isn’t flapped."},
+      {t:"ladder", b:0, why:"A /d/ can be flapped too. In *ladder*, it’s between a stressed and an unstressed vowel."},
+      {t:"top", b:1, why:"The /t/ is the first sound of the word, so there’s no vowel before it."},
+      {t:"better", b:0, why:"In *better*, the vowel before the /t/ is stressed and the one after it isn’t."},
+      {t:"hotel", b:1, why:"The second syllable of *hotel* is stressed. A /t/ before a stressed vowel isn’t flapped."},
+      {t:"writer", b:0, why:"The first syllable of *writer* is stressed and the second one isn’t, so the /t/ between them is usually a flap."}
     ]},
     {id:"e6u4-l1-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Webster publishes a spelling book (1783)", why:"This is the earliest date in the lesson."},
+      {t:"Webster publishes a spelling book (1783)", why:"No other date in the lesson is earlier than 1783."},
       {t:"Webster publishes *An American Dictionary of the English Language* (1828)", why:"The dictionary came 45 years after the spelling book."},
-      {t:"Labov publishes his New York department-store study (1966)", why:"The study came in the 1960s."},
-      {t:"Labov, Ash and Boberg publish the *Atlas of North American English* (2006)", why:"The atlas is the latest of the four."}
+      {t:"Labov publishes his New York department-store study (1966)", why:"Labov’s study came in the 1960s, long after Webster’s books."},
+      {t:"Labov, Ash and Boberg publish the *Atlas of North American English* (2006)", why:"The atlas came out in 2006, so it’s the latest of the four."}
     ]},
     {id:"e6u4-l1-x4", type:"match", q:"Match each term to its description.", pairs:[
-      ["Rhotic","The *r* after a vowel is pronounced, as in *car* and *store*","GA is rhotic."],
-      ["Flapping","/t/ or /d/ between vowels becomes a quick tap [ɾ], as in *water*","It follows a rule and depends on stress."],
-      ["Cot–caught merger","*Cot* and *caught* have the same vowel","It is common in the West and in Canada, and it is spreading."],
-      ["Southern /aɪ/ pattern","The vowel in *ride* is a single long vowel [aː]","Often before voiced sounds and at the end of a word."],
-      ["*Y’all*","A pronoun used mainly for more than one person","It is a regular pronoun of Southern grammar."]
+      ["Rhotic","The *r* after a vowel is pronounced, as in *car* and *store*","GA speakers pronounce this *r*, so GA is rhotic."],
+      ["Flapping","/t/ or /d/ between vowels becomes a quick tap [ɾ], as in *water*","Flapping follows a rule, and it depends on stress."],
+      ["Cot–caught merger","*Cot* and *caught* have the same vowel","The merger is common in the West and in Canada, and it’s spreading."],
+      ["Southern /aɪ/ pattern","The vowel in *ride* is a single long vowel [aː]","You often hear this vowel before voiced sounds and at the end of a word."],
+      ["*Y’all*","A pronoun used mainly for more than one person","*Y’all* is a regular pronoun of Southern grammar."]
     ]},
     {id:"e6u4-l1-x5", type:"spot", q:"A student wrote these notes after Lesson 1. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Flapping is a sign of careless speech.", flag:true, why:"Flapping follows a rule, and it appears in many careful speakers. Calling it careless judges people and does not describe the sound."}, " ", {t:"GA is rhotic.", flag:false, why:"Correct. GA pronounces the *r* after a vowel."}, " ", {t:"Every person in New York City drops the *r*.", flag:true, why:"This goes too far. Traditional speech was non-rhotic, but younger speakers are more often rhotic."}, " ", {t:"Webster promoted many American spellings.", flag:false, why:"Correct. Some were not new, but he made them more widely known."}, " ", {t:"The cot–caught merger is found everywhere in the US in the same way.", flag:true, why:"The merger is common in some regions and rare in others, so the word *everywhere* is wrong."}, "”"
+      "“", {t:"Flapping is a sign of careless speech.", flag:true, why:"Flapping follows a rule, and many careful speakers do it too. The word *careless* judges people and doesn’t describe the sound."}, " ", {t:"GA is rhotic.", flag:false, why:"GA speakers pronounce the *r* after a vowel, so the note is right."}, " ", {t:"Every person in New York City drops the *r*.", flag:true, why:"This note goes too far. Traditional New York speech was non-rhotic, but younger speakers are more often rhotic."}, " ", {t:"Webster promoted many American spellings.", flag:false, why:"Webster did promote them. Some of these spellings weren’t new, but he made them more widely known."}, " ", {t:"The cot–caught merger is found everywhere in the US in the same way.", flag:true, why:"The merger is common in some regions and rare in others, so it isn’t found *everywhere*."}, "”"
     ]},
-    {id:"e6u4-l1-x6", type:"number", q:"How many flaps do you expect in GA in this sentence: “A city writer got better water.” Count only a /t/ or /d/ between two vowels, with the second vowel unstressed.", answer:4, tol:0, unit:"flaps", why:"The flaps are in *city*, *writer*, *better* and *water*. The /t/ in *got* is followed by *b*, a consonant, so it is not between vowels.", wrongs:[{v:5, tol:0, why:"You counted *got*. Its /t/ is followed by the consonant /b/, so it is not flapped here."},{v:3, tol:0, why:"You missed one word. Check *writer*: its /t/ is between a stressed and an unstressed vowel."}], hint2:"Check each /t/: is it between two vowels, with the second unstressed?"},
+    {id:"e6u4-l1-x6", type:"number", q:"How many flaps do you expect in GA in this sentence: “A city writer got better water.” Count only a /t/ or /d/ between two vowels, with the second vowel unstressed.", answer:4, tol:0, unit:"flaps", why:"The flaps are in *city*, *writer*, *better* and *water*. The /t/ in *got* comes before *b*, a consonant, so it isn’t between vowels.", wrongs:[{v:5, tol:0, why:"You probably counted *got*. Its /t/ comes before the consonant /b/, so it isn’t flapped here."},{v:3, tol:0, why:"You missed one word. Check *writer*, where the /t/ is between a stressed and an unstressed vowel."}], hint2:"Check each /t/: is it between two vowels, with the second unstressed?"},
     M("e6u4-l1-x7","You will hear a speaker from Columbus, Ohio. As the lesson explains, GA and most accents of the Midwest are rhotic, so listen for the *r* in *store*, *her* and *brother*. Which description is the typical pattern for this region?",1,[
-      ["The *r* after a vowel is usually not pronounced.","That describes non-rhotic accents, such as traditional Boston speech."],
-      ["The *r* after a vowel is usually pronounced.","Right. This is the typical pattern for GA and the Midwest. The answer comes from the typical pattern, not from this one recording. Notice whether this speaker follows it."],
-      ["The *r* is replaced by a glottal stop.","That is a pattern for /t/ in some accents of Britain. It is not a pattern for *r*."],
-      ["The *r* is pronounced only in *brother*.","In a rhotic accent, the *r* after a vowel is pronounced in all of these words."]
+      ["The *r* after a vowel is usually not pronounced.","This is typical of non-rhotic accents, such as traditional Boston speech."],
+      ["The *r* after a vowel is usually pronounced.","GA and the accents of the Midwest typically have this *r*. The answer comes from the typical pattern, not from this one recording, so notice if this speaker follows it."],
+      ["The *r* is replaced by a glottal stop.","Some accents of Britain use a glottal stop for /t/, but they don’t use it for *r*."],
+      ["The *r* is pronounced only in *brother*.","In a rhotic accent, you hear the *r* after a vowel in all three words."]
     ], {listen:"e6u4-l1-a1", hint:"Use what the lesson says about GA. Then listen and compare. One speaker is one person and may not follow every typical pattern."}),
     {id:"e6u4-l1-x8", type:"explain", q:"A classmate says, “Labov’s department-store study was only about who is rich.” Explain in your own words what the study shows about speech.", size:"3–4 sentences", prompt:"The study shows that …", hint:"Think about the three stores and about the careful repeat.", points:["Says the study compared three stores of different status","Says the r after vowels was pronounced more in higher-status stores","Says the careful repeat had more r than the first answer in every store","Concludes that speech varies regularly with social class and with style"], model:"Labov asked salespeople in three department stores of different status, and he counted the r in *fourth floor*. The r was pronounced more often in the higher-status store. In every store, the careful repeat had more r than the first answer. So the study shows that speech varies in regular ways with social class and with style, and that the r was a mark of prestige in New York at that time."}
    ],
@@ -181,42 +181,42 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l2-x1","Which sentence best describes habitual *be* in African American English?",2,[
-      ["It is a mistake for *is*.","It is a regular feature with a meaning of its own."],
-      ["It marks something that happens only once.","It is the opposite: it marks something regular."],
-      ["It marks something that happens regularly, as in *She be working* for “she works regularly”.","Right. *She working* would mean that she is working now."],
-      ["It is the way that all Americans form the past.","It is a feature of AAE, and not of all varieties of American English."]
+      ["It is a mistake for *is*.","Habitual *be* is a regular feature, and it has its own meaning."],
+      ["It marks something that happens only once.","Habitual *be* means the opposite. It marks something that happens regularly."],
+      ["It marks something that happens regularly, as in *She be working* for “she works regularly”.","*She be working* describes a regular action. If she’s working now, a speaker would say *She working*."],
+      ["It is the way that all Americans form the past.","Habitual *be* belongs to AAE. You won’t find it in every variety of American English."]
     ]),
     {id:"e6u4-l2-x2", type:"sort", q:"Look at the standard-English sentence. Can *is* or *are* be contracted here? Labov’s rule says that AAE can leave out the verb only where standard English can contract it.", buckets:["Can contract (so AAE can leave out the verb)","Cannot contract (so AAE cannot leave it out)"], items:[
-      {t:"She is tired.", b:0, why:"*She’s tired* is possible, so *She tired* is possible in AAE."},
-      {t:"Yes, she is.", b:1, why:"*Yes, she’s* is not possible, because the verb is stressed at the end of the sentence."},
-      {t:"They are ready.", b:0, why:"*They’re ready* is possible."},
-      {t:"I wonder where he is.", b:1, why:"*I wonder where he’s* is not possible. The verb is at the end of the clause."},
-      {t:"Who is there?", b:0, why:"*Who’s there?* is possible."},
-      {t:"Here he is!", b:1, why:"*Here he’s!* is not possible."},
-      {t:"He is the one who called.", b:0, why:"*He’s the one who called* is possible."},
-      {t:"That is what it is.", b:1, why:"The final *is* is stressed, and it cannot be contracted. The first *is* can."}
+      {t:"She is tired.", b:0, why:"You can say *She’s tired* in standard English, so *She tired* is possible in AAE."},
+      {t:"Yes, she is.", b:1, why:"You can’t say *Yes, she’s*, because the verb is stressed at the end of the sentence."},
+      {t:"They are ready.", b:0, why:"Standard English allows the short form *They’re ready*."},
+      {t:"I wonder where he is.", b:1, why:"You can’t say *I wonder where he’s*, because the verb is at the end of the clause."},
+      {t:"Who is there?", b:0, why:"Standard English allows the short form *Who’s there?*"},
+      {t:"Here he is!", b:1, why:"*Here he’s!* isn’t possible in standard English."},
+      {t:"He is the one who called.", b:0, why:"Standard English allows the short form *He’s the one who called*."},
+      {t:"That is what it is.", b:1, why:"The final *is* is stressed, so you can’t contract it. You can contract only the first *is*."}
     ]},
     {id:"e6u4-l2-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Labov publishes his study of *r* in New York department stores (1966)", why:"This study was published in the mid-1960s."},
-      {t:"Labov writes about the logic of nonstandard English and the copula (1969)", why:"The two works from 1969 follow the 1966 study."},
-      {t:"The Oakland school board passes its resolution (December 1996)", why:"This is the first of the two events from the 1990s."},
-      {t:"The board revises the resolution, and the LSA issues a statement (January 1997)", why:"These events followed the first resolution."}
+      {t:"Labov publishes his study of *r* in New York department stores (1966)", why:"Labov published this study in the mid-1960s."},
+      {t:"Labov writes about the logic of nonstandard English and the copula (1969)", why:"Labov’s two works from 1969 came three years after the 1966 study."},
+      {t:"The Oakland school board passes its resolution (December 1996)", why:"The 1990s have two events here, and the first resolution came before the revised one."},
+      {t:"The board revises the resolution, and the LSA issues a statement (January 1997)", why:"The board could only revise the resolution after it had passed the first one."}
     ]},
     {id:"e6u4-l2-x4", type:"match", q:"Match each feature or term to its description.", pairs:[
-      ["Habitual *be*","*She be working* means that she works regularly","It marks a habit, and *She working* means that she is working now."],
-      ["Copula absence","*She tired* for *She is tired*","It follows the same positions as contraction in standard English."],
-      ["Negative concord","*I don’t have no pencil*","Two negatives, one negative meaning, as in many varieties."],
-      ["Native variety","A variety that many speakers learned as a first language","Chicano English is described this way."],
-      ["Code-switching","Moving between two languages inside one conversation","Poplack (1980) showed that it follows rules."]
+      ["Habitual *be*","*She be working* means that she works regularly","*She be working* describes a habit. *She working* means that she’s working now."],
+      ["Copula absence","*She tired* for *She is tired*","The verb can be left out in the same positions where standard English can contract it."],
+      ["Negative concord","*I don’t have no pencil*","The two negatives have one negative meaning here. Many varieties of English do this."],
+      ["Native variety","A variety that many speakers learned as a first language","Chicano English is described as a native variety."],
+      ["Code-switching","Moving between two languages inside one conversation","Poplack (1980) showed that code-switching follows rules."]
     ]},
     {id:"e6u4-l2-x5", type:"spot", q:"A student wrote these notes after Lesson 2. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"AAE is lazy English with no rules.", flag:true, why:"AAE has regular rules, such as the link between contraction and deletion."}, " ", {t:"Not every African American uses AAE.", flag:false, why:"Correct. Use varies by speaker and by situation."}, " ", {t:"Chicano English is the English of people who are learning the language.", flag:true, why:"It is a native variety, and many speakers learned English first."}, " ", {t:"Labov’s rule links deletion in AAE to contraction in standard English.", flag:false, why:"Correct. Deletion happens where contraction is possible."}, " ", {t:"Switching between Spanish and English shows that a speaker does not know either language well.", flag:true, why:"Code-switching takes skill in both languages and follows grammatical rules."}, "”"
+      "“", {t:"AAE is lazy English with no rules.", flag:true, why:"AAE has regular rules. One example is the link between contraction and deletion."}, " ", {t:"Not every African American uses AAE.", flag:false, why:"The use of AAE varies by speaker and by situation, so the note is right."}, " ", {t:"Chicano English is the English of people who are learning the language.", flag:true, why:"Chicano English is a native variety, and many of its speakers learned English first."}, " ", {t:"Labov’s rule links deletion in AAE to contraction in standard English.", flag:false, why:"The note gives the rule correctly. AAE can delete the verb where standard English can contract it."}, " ", {t:"Switching between Spanish and English shows that a speaker does not know either language well.", flag:true, why:"Speakers who switch need skill in both languages, and code-switching follows grammatical rules."}, "”"
     ]},
-    {id:"e6u4-l2-x6", type:"number", q:"Read these four standard-English sentences: (1) She is tired. (2) Yes, she is. (3) They are ready. (4) I know where it is. In how many of them can *is* or *are* be contracted, so that Labov’s rule allows deletion in AAE?", answer:2, tol:0, unit:"sentences", why:"Sentences 1 and 3 can be contracted (*She’s tired*, *They’re ready*). In sentences 2 and 4, the verb is stressed at the end, so contraction is not possible. The answer is 2.", wrongs:[{v:4, tol:0, why:"This counts all four. A verb at the end of a sentence or clause cannot be contracted."},{v:1, tol:0, why:"You found one. Check sentence 3: *They’re ready* is possible."}], hint2:"Ask: can the verb be written as ’s or ’re? Which verbs are at the end?"},
+    {id:"e6u4-l2-x6", type:"number", q:"Read these four standard-English sentences: (1) She is tired. (2) Yes, she is. (3) They are ready. (4) I know where it is. In how many of them can *is* or *are* be contracted, so that Labov’s rule allows deletion in AAE?", answer:2, tol:0, unit:"sentences", why:"You can contract the verb in sentences 1 and 3 (*She’s tired*, *They’re ready*). In sentences 2 and 4, the verb is stressed at the end, so you can’t. The answer is 2.", wrongs:[{v:4, tol:0, why:"You counted all four. A verb at the end of a sentence or clause can’t be contracted."},{v:1, tol:0, why:"You found only one. Check sentence 3, because *They’re ready* is possible."}], hint2:"Ask: can the verb be written as ’s or ’re? Which verbs are at the end?"},
     M("e6u4-l2-x7","A classmate reads *He be at the store* and says, “That is wrong, because *be* does not agree with *he*.” Which reply is the best?",1,[
-      ["“You are right. It is a mistake.”","This judges AAE by the rules of another variety."],
-      ["“In AAE, *be* here marks a habit, and it follows its own rule.”","Right. It means something like *He is at the store regularly*. Agreement is a rule of standard English, and not of every variety. The reply describes the feature and names the system that it belongs to."],
-      ["“It means that he will go to the store tomorrow, so it is a future form.”","This is not the meaning. Habitual *be* is about repeated events."],
+      ["“You are right. It is a mistake.”","This reply judges AAE by the rules of another variety."],
+      ["“In AAE, *be* here marks a habit, and it follows its own rule.”","The sentence means something like *He is at the store regularly*. Agreement is a rule of standard English, but not of every variety. The reply describes the feature and names the variety that it belongs to."],
+      ["“It means that he will go to the store tomorrow, so it is a future form.”","Habitual *be* isn’t a future form. It’s about events that happen again and again."],
       ["“Nobody says that.”","Many speakers use habitual *be* in AAE."]
     ]),
     {id:"e6u4-l2-x8", type:"explain", q:"A friend says, “African American English is just slang.” Explain, in your own words, two facts that show it is more than that.", size:"3–5 sentences", prompt:"AAE is more than slang because …", hint:"Think about habitual be and about Labov’s rule for the copula.", points:["Says AAE has regular grammatical features such as habitual be","Explains that habitual be marks a regular action and differs from the plain form","Mentions Labov’s link between contraction and deletion","Says AAE is a variety with its own system and is not slang"], model:"Slang is a set of informal words. AAE also has grammar. For example, habitual *be* marks a regular action, as in *She be working*, and *She working* means that she is working now. Labov showed that AAE leaves out *is* and *are* only where standard English can contract them, so the pattern follows a rule. These facts show a system, which is more than slang."}
@@ -291,43 +291,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l3-x1","Which statement about Canadian raising is the most accurate?",2,[
-      ["It makes *about* sound like *boot*.","The vowel is still a diphthong, and this is a stereotype."],
-      ["It applies to every vowel in the language.","It affects two diphthongs, /aɪ/ and /aʊ/."],
-      ["It raises the start of /aɪ/ and /aʊ/ before voiceless consonants.","Right. Examples are *write* and *house* (the noun). Before voiced consonants, the start is lower."],
-      ["It happens only in Canada, and in no other place where English is spoken.","Raising is also reported in parts of the northern US."]
+      ["It makes *about* sound like *boot*.","The vowel in *about* is still a diphthong. The *boot* pronunciation is a stereotype."],
+      ["It applies to every vowel in the language.","Canadian raising affects only two diphthongs, /aɪ/ and /aʊ/."],
+      ["It raises the start of /aɪ/ and /aʊ/ before voiceless consonants.","You can hear it in *write* and *house* (the noun). Before voiced consonants, the start of the vowel is lower."],
+      ["It happens only in Canada, and in no other place where English is spoken.","Researchers also report raising in parts of the northern US."]
     ]),
     {id:"e6u4-l3-x2", type:"sort", q:"In a typical Canadian accent, does the vowel in each word have a raised start?", buckets:["Raised start (before a voiceless sound)","Lower start (before a voiced sound or at the end)"], items:[
-      {t:"write", b:0, why:"The vowel is before /t/, which is voiceless."},
-      {t:"ride", b:1, why:"The vowel is before /d/, which is voiced."},
-      {t:"life", b:0, why:"The vowel is before /f/, which is voiceless."},
-      {t:"five", b:1, why:"The vowel is before /v/, which is voiced."},
-      {t:"house (the noun)", b:0, why:"The final sound is /s/, which is voiceless."},
-      {t:"house (the verb)", b:1, why:"The final sound is /z/, which is voiced."},
-      {t:"how", b:1, why:"The vowel is at the end of the word."},
-      {t:"mouth", b:0, why:"The vowel is before /θ/, which is voiceless."}
+      {t:"write", b:0, why:"The next sound after the vowel is /t/, and /t/ is voiceless."},
+      {t:"ride", b:1, why:"The next sound after the vowel is /d/, and /d/ is voiced."},
+      {t:"life", b:0, why:"The vowel comes before /f/, which is voiceless."},
+      {t:"five", b:1, why:"The vowel comes before /v/, which is voiced."},
+      {t:"house (the noun)", b:0, why:"The noun *house* ends in /s/, which is voiceless."},
+      {t:"house (the verb)", b:1, why:"The verb *house* ends in /z/, which is voiced."},
+      {t:"how", b:1, why:"No sound follows the vowel in *how*, so its start is lower."},
+      {t:"mouth", b:0, why:"The vowel comes before /θ/, which is voiceless."}
     ]},
     {id:"e6u4-l3-x3", type:"order", q:"Put the steps in the best order for predicting the vowel in a word such as *outside*.", items:[
       {t:"Find the diphthong /aʊ/ or /aɪ/ in the word", why:"The rule applies only to these two vowels."},
       {t:"Look at the sound that comes right after it", why:"The rule depends on the next sound."},
-      {t:"Decide whether that sound is voiceless or voiced", why:"/t/ in *outside* is voiceless."},
-      {t:"Predict a raised start before a voiceless sound, and a lower start otherwise", why:"This is the typical pattern, and speakers vary."}
+      {t:"Decide whether that sound is voiceless or voiced", why:"The sound after the vowel in *outside* is /t/, which is voiceless."},
+      {t:"Predict a raised start before a voiceless sound, and a lower start otherwise", why:"This is the typical pattern, but speakers vary."}
     ]},
     {id:"e6u4-l3-x4", type:"match", q:"Match each term to its description.", pairs:[
-      ["*Zed*","The name of the letter *z* for most Canadians","Like Britain, and unlike the US *zee*."],
-      ["Canadian raising","The start of /aɪ/ and /aʊ/ is higher before voiceless consonants","Chambers (1973) named it."],
-      ["*Eh*","A discourse marker with several uses","It can ask for agreement or mark a point in a story."],
-      ["Canadian Shift","Short front vowels, especially *trap*, move lower and further back","Described by Clarke, Elms and Youssef (1995)."],
-      ["*Dépanneur*","A French word for a corner store, used by many English speakers in Montreal","It shows language contact in Quebec English."]
+      ["*Zed*","The name of the letter *z* for most Canadians","People in Britain say *zed* too, while people in the US say *zee*."],
+      ["Canadian raising","The start of /aɪ/ and /aʊ/ is higher before voiceless consonants","Chambers gave this pattern its name in 1973."],
+      ["*Eh*","A discourse marker with several uses","Speakers can use *eh* to ask for agreement or to mark a point in a story."],
+      ["Canadian Shift","Short front vowels, especially *trap*, move lower and further back","Clarke, Elms and Youssef described this shift in 1995."],
+      ["*Dépanneur*","A French word for a corner store, used by many English speakers in Montreal","This word shows how French and English are in contact in Quebec."]
     ]},
     {id:"e6u4-l3-x5", type:"spot", q:"A student wrote these notes after Lesson 3. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Canadian English is one uniform accent from coast to coast.", flag:true, why:"Newfoundland, Quebec and other regions differ from each other."}, " ", {t:"Many Canadians say *zed* for the letter z.", flag:false, why:"Correct. This is the usual form."}, " ", {t:"Canadians say *about* with the vowel of *boot*.", flag:true, why:"This is a stereotype. The vowel still glides, and it starts in a mid position."}, " ", {t:"The word *eh* is used for several purposes.", flag:false, why:"Correct. It can ask for agreement or mark a point in a story."}, " ", {t:"Canadians use *eh* at the end of every sentence.", flag:true, why:"Use of *eh* depends on the speaker and the situation."}, "”"
+      "“", {t:"Canadian English is one uniform accent from coast to coast.", flag:true, why:"Canada has regional accents. Newfoundland and Quebec, for example, differ from each other and from other regions."}, " ", {t:"Many Canadians say *zed* for the letter z.", flag:false, why:"Most Canadians do use this name for the letter."}, " ", {t:"Canadians say *about* with the vowel of *boot*.", flag:true, why:"This is a stereotype. The Canadian vowel still glides, and it starts in a mid position."}, " ", {t:"The word *eh* is used for several purposes.", flag:false, why:"The note is right. *Eh* can ask for agreement or mark a point in a story, for example."}, " ", {t:"Canadians use *eh* at the end of every sentence.", flag:true, why:"The word *every* goes too far. The use of *eh* depends on the speaker and the situation."}, "”"
     ]},
-    {id:"e6u4-l3-x6", type:"number", q:"Here are six words: *write, ride, life, five, house* (noun), *house* (verb). In a typical Canadian accent, how many of them have a raised start in the vowel?", answer:3, tol:0, unit:"words", why:"*Write*, *life* and the noun *house* have a voiceless sound after the vowel, so the start is raised. *Ride*, *five* and the verb *house* have a voiced sound, so the start is lower. The answer is 3.", wrongs:[{v:6, tol:0, why:"You counted all six. The raised start applies only before voiceless sounds."},{v:2, tol:0, why:"You missed one. Check *life*: the /f/ is voiceless."}], hint2:"Ask for each word: is the sound after the vowel voiceless?"},
+    {id:"e6u4-l3-x6", type:"number", q:"Here are six words: *write, ride, life, five, house* (noun), *house* (verb). In a typical Canadian accent, how many of them have a raised start in the vowel?", answer:3, tol:0, unit:"words", why:"*Write*, *life* and the noun *house* have a voiceless sound after the vowel, so the start is raised. *Ride*, *five* and the verb *house* have a voiced sound there, so the start is lower. The answer is 3.", wrongs:[{v:6, tol:0, why:"You counted all six. The start is raised only before voiceless sounds."},{v:2, tol:0, why:"You missed one. Check *life*, because /f/ is voiceless."}], hint2:"Ask for each word: is the sound after the vowel voiceless?"},
     M("e6u4-l3-x7","You will hear a speaker from Toronto. As the lesson explains, English in Canada is typically rhotic, so listen for the *r* in *store*, *her* and *brother*. Which description is the typical pattern?",1,[
-      ["The *r* after a vowel is usually not pronounced.","That describes non-rhotic accents, such as Australian English."],
-      ["The *r* after a vowel is usually pronounced.","Right. This is the typical pattern for English in Canada. The answer comes from the typical pattern, and not from this one recording. Notice whether this speaker follows it."],
-      ["The *r* is pronounced only before a consonant.","In a rhotic accent, the *r* is pronounced after a vowel, also at the end of a word."],
-      ["The *r* is replaced by a glottal stop.","That is not a pattern for *r* in any of the accents in this unit."]
+      ["The *r* after a vowel is usually not pronounced.","This is typical of non-rhotic accents, such as Australian English."],
+      ["The *r* after a vowel is usually pronounced.","English in Canada typically has this *r*. The answer comes from the typical pattern, and not from this one recording, so notice if this speaker follows it."],
+      ["The *r* is pronounced only before a consonant.","In a rhotic accent, you hear the *r* after a vowel, and also at the end of a word."],
+      ["The *r* is replaced by a glottal stop.","None of the accents in this unit use a glottal stop for *r*."]
     ], {listen:"e6u4-l3-a2", hint:"Use what you know about Canadian and US English. Then listen and compare. One speaker is one person."}),
     {id:"e6u4-l3-x8", type:"explain", q:"A friend says, “Canadians all say *about* with the vowel of *boot*.” Explain what is wrong with this statement, and describe what Canadian raising really is.", size:"3–5 sentences", prompt:"The statement is wrong because …", hint:"Think about the vowel, where it starts, and what comes after it.", points:["Says the vowel in about is still a diphthong","Says the start is raised before voiceless consonants","Gives a pair such as write and ride","Says the stereotype is not what research finds"], model:"The statement is a stereotype. In Canadian raising, the vowels /aɪ/ and /aʊ/ start higher before voiceless consonants, as in *write* and *about*, and they still glide. Before voiced consonants, as in *ride*, the start is lower. So the vowel in *about* is not the vowel in *boot*. It is a regular pattern, and it is a difference in the start of a diphthong."}
    ],
@@ -403,43 +403,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l4-x1","Which statement about the broad–general–cultivated scale is the most accurate?",2,[
-      ["It ranks speakers from the worst to the best.","The labels describe points on a scale, and they do not rank people."],
-      ["It describes three separate languages.","The three are points on one scale, with no sharp lines."],
-      ["It describes three points on one scale, and the general point is the form that most speakers use.","Right. Mitchell and Delbridge (1965) used these labels for a scale."],
-      ["It describes the speech of New Zealand only.","It was developed for Australian English."]
+      ["It ranks speakers from the worst to the best.","The three labels are points on a scale. They don’t rank people."],
+      ["It describes three separate languages.","These are three points on one scale, and there are no sharp lines between them."],
+      ["It describes three points on one scale, and the general point is the form that most speakers use.","Mitchell and Delbridge (1965) used these three labels for the scale."],
+      ["It describes the speech of New Zealand only.","The scale was made for Australian English."]
     ]),
     {id:"e6u4-l4-x2", type:"sort", q:"Sort each feature by where the lesson describes it. Use *both* when the lesson says that it is common in both countries.", buckets:["Mainly Australia","Mainly New Zealand","Both"], items:[
-      {t:"The broad–general–cultivated scale (Mitchell and Delbridge, 1965)", b:0, why:"This study described Australian speech."},
-      {t:"A central vowel in *kit*", b:1, why:"This is part of the short front vowel shift in New Zealand English."},
-      {t:"Non-rhotic speech as the typical pattern", b:2, why:"Both are mainly non-rhotic."},
-      {t:"Official status for te reo Māori since 1987", b:1, why:"This is the status of te reo Māori in New Zealand."},
-      {t:"A high rising terminal in statements", b:2, why:"It is described in both countries, and elsewhere too."},
-      {t:"Merger of *near* and *square* among many younger speakers", b:1, why:"It is reported for New Zealand English."},
-      {t:"Words such as *arvo* and *servo*", b:0, why:"These shortened words are described for Australian English."},
-      {t:"A flap in the middle of *water*", b:2, why:"Flapping is common in both."}
+      {t:"The broad–general–cultivated scale (Mitchell and Delbridge, 1965)", b:0, why:"Mitchell and Delbridge developed this scale to describe Australian speech."},
+      {t:"A central vowel in *kit*", b:1, why:"The central vowel in *kit* is part of the short front vowel shift in New Zealand English."},
+      {t:"Non-rhotic speech as the typical pattern", b:2, why:"Speakers in both countries usually don’t pronounce the *r* after a vowel."},
+      {t:"Official status for te reo Māori since 1987", b:1, why:"Te reo Māori is an official language of New Zealand."},
+      {t:"A high rising terminal in statements", b:2, why:"Researchers have described this rise in both countries, and elsewhere too."},
+      {t:"Merger of *near* and *square* among many younger speakers", b:1, why:"The lesson reports this merger for New Zealand English."},
+      {t:"Words such as *arvo* and *servo*", b:0, why:"Australians often shorten words like this. *Arvo*, for example, is short for *afternoon*."},
+      {t:"A flap in the middle of *water*", b:2, why:"Flapping is common in both countries."}
     ]},
     {id:"e6u4-l4-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"British colonization begins at Sydney (1788)", why:"This is the earliest date in the lesson."},
-      {t:"The Treaty of Waitangi (1840)", why:"This came after the colony at Sydney."},
-      {t:"Mitchell and Delbridge publish their study of Australian speech (1965)", why:"This came in the middle of the 20th century."},
-      {t:"Te reo Māori becomes an official language of New Zealand (1987)", why:"This is the latest of the four."}
+      {t:"British colonization begins at Sydney (1788)", why:"No other date in the lesson is earlier than 1788."},
+      {t:"The Treaty of Waitangi (1840)", why:"The treaty was signed in 1840, when the colony at Sydney already existed."},
+      {t:"Mitchell and Delbridge publish their study of Australian speech (1965)", why:"This study appeared in the middle of the 20th century."},
+      {t:"Te reo Māori becomes an official language of New Zealand (1987)", why:"The law on te reo Māori dates from 1987, so it’s the latest of the four."}
     ]},
     {id:"e6u4-l4-x4", type:"match", q:"Match each term to its description.", pairs:[
-      ["High rising terminal","A rise in pitch at the end of a statement","It has several uses, and it does not usually mean doubt."],
-      ["*Whānau*","A te reo Māori word for extended family, used in New Zealand English","It shows language contact."],
-      ["*Arvo*","An Australian shortened word for *afternoon*","It follows a pattern with *-o* and *-ie* endings."],
-      ["Southland","An area in the far south of New Zealand where some speakers are rhotic","It is an exception to the national pattern."],
-      ["Aboriginal English","A variety spoken by many Aboriginal and Torres Strait Islander people","It has its own features and is not a poor version of other Australian English."]
+      ["High rising terminal","A rise in pitch at the end of a statement","This rise has several uses, and it doesn’t usually mean that the speaker is in doubt."],
+      ["*Whānau*","A te reo Māori word for extended family, used in New Zealand English","This word shows contact between te reo Māori and English."],
+      ["*Arvo*","An Australian shortened word for *afternoon*","Many Australian short forms end in *-o* or *-ie*, and *arvo* is one of them."],
+      ["Southland","An area in the far south of New Zealand where some speakers are rhotic","Most of New Zealand is non-rhotic, so Southland is an exception."],
+      ["Aboriginal English","A variety spoken by many Aboriginal and Torres Strait Islander people","Aboriginal English has its own features. It isn’t a poor version of other Australian English."]
     ]},
     {id:"e6u4-l4-x5", type:"spot", q:"A student wrote these notes after Lesson 4. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"A rising pitch at the end of a statement always means that the speaker is unsure.", flag:true, why:"Studies show several uses, and doubt is not the usual one."}, " ", {t:"Both Australian and New Zealand English are typically non-rhotic.", flag:false, why:"Correct. This is the typical pattern."}, " ", {t:"Broad Australian English is bad English.", flag:true, why:"Broad is a point on a scale. It is not worse than the others."}, " ", {t:"Te reo Māori words are part of everyday New Zealand English.", flag:false, why:"Correct. Words such as *kia ora* and *whānau* are common."}, " ", {t:"Aboriginal English is the same as the speech of all Australians.", flag:true, why:"It is a variety with its own features, and it differs from other Australian English."}, "”"
+      "“", {t:"A rising pitch at the end of a statement always means that the speaker is unsure.", flag:true, why:"Studies show that the rise has several uses, and doubt isn’t the usual one."}, " ", {t:"Both Australian and New Zealand English are typically non-rhotic.", flag:false, why:"This is the typical pattern in both countries."}, " ", {t:"Broad Australian English is bad English.", flag:true, why:"Broad is one point on a scale. It isn’t worse than the other points."}, " ", {t:"Te reo Māori words are part of everyday New Zealand English.", flag:false, why:"The note is right. Words such as *kia ora* and *whānau* are common in New Zealand English."}, " ", {t:"Aboriginal English is the same as the speech of all Australians.", flag:true, why:"Aboriginal English is a variety with its own features, and it differs from other Australian English."}, "”"
     ]},
-    {id:"e6u4-l4-x6", type:"number", q:"Te reo Māori became an official language of New Zealand in 1987, and New Zealand Sign Language in 2006. How many years later did New Zealand Sign Language become official?", answer:19, tol:0, unit:"years", why:"2006 − 1987 = 19 years.", wrongs:[{v:29, tol:0, why:"This subtracts 1977 by mistake. Check the date: 1987."},{v:21, tol:0, why:"This subtracts 1985. Use 1987 as the starting year."}], hint2:"Subtract the earlier year from the later year."},
+    {id:"e6u4-l4-x6", type:"number", q:"Te reo Māori became an official language of New Zealand in 1987, and New Zealand Sign Language in 2006. How many years later did New Zealand Sign Language become official?", answer:19, tol:0, unit:"years", why:"2006 − 1987 = 19 years.", wrongs:[{v:29, tol:0, why:"You subtracted 1977. Check the date, which is 1987."},{v:21, tol:0, why:"You subtracted 1985. The starting year is 1987."}], hint2:"Subtract the earlier year from the later year."},
     M("e6u4-l4-x7","You will hear a speaker from Sydney. As the lesson explains, Australian English is typically non-rhotic, so listen for the *r* in *store* and *her*. Which description is the typical pattern?",1,[
-      ["The *r* after a vowel is usually pronounced, as in Canadian English.","That describes rhotic accents. Australian English is typically non-rhotic."],
-      ["The *r* after a vowel is usually not pronounced, and the vowel carries the difference.","Right. This is the typical pattern for Australian English. The answer comes from the typical pattern, and not from this one recording. Notice whether this speaker follows it."],
-      ["The *r* is pronounced only at the end of a word.","Both the end of a word and the position before a consonant lack an *r* in the typical pattern."],
-      ["The *r* is pronounced as a glottal stop.","That is not a pattern for *r* in Australian English."]
+      ["The *r* after a vowel is usually pronounced, as in Canadian English.","This is typical of rhotic accents, but Australian English is typically non-rhotic."],
+      ["The *r* after a vowel is usually not pronounced, and the vowel carries the difference.","Australian English typically has no *r* here. The answer comes from the typical pattern, and not from this one recording, so notice if this speaker follows it."],
+      ["The *r* is pronounced only at the end of a word.","In the typical pattern, there’s no *r* at the end of a word, and there’s none before a consonant either."],
+      ["The *r* is pronounced as a glottal stop.","Speakers of Australian English don’t use a glottal stop for *r*."]
     ], {listen:"e6u4-l4-a5", hint:"Use what the lesson says about Australian English. Then listen and compare. One speaker is one person."}),
     {id:"e6u4-l4-x8", type:"explain", q:"When Toby taught English in the Japanese countryside, a student told him, “When you end a statement with a rising voice, I think you are not sure.” Give Toby a short, kind answer that uses what you know about the high rising terminal.", size:"3–5 sentences", prompt:"Toby could say that …", hint:"Think about the uses of the rise, other varieties and the words *typical* and *often*.", points:["Says the rise is called the high rising terminal","Says it often checks that the listener is following or keeps the turn","Says it does not usually mean doubt","Says it is found in many varieties of English"], model:"Toby could say that the rise is called the high rising terminal, and that many speakers of English use it, in Australia and in other places. Studies show that it often checks that the listener is following or keeps the turn in a conversation. It does not usually mean that the speaker is unsure. He could add that he is happy to say a sentence with a falling ending too, and that both are regular ways of speaking."}
    ],
@@ -520,43 +520,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l5-x1","Which of these is the most careful claim about a recording?",2,[
-      ["“South Africans have the best accent.”","This ranks accents, and *best* has no meaning for an accent."],
-      ["“Everyone from Cape Town is non-rhotic, because this Cape Town speaker is non-rhotic.”","One speaker cannot show this, and speakers vary."],
-      ["“This Sydney speaker had no *r* in *store*, as is typical. One speaker is one person.”","Right. The listener heard no *r*, which matches the typical pattern in Australia. The claim reports what the listener heard, compares it with the typical pattern and adds a limit."],
-      ["“The Boston speaker has a lazy accent.”","*Lazy* is a judgment. It does not describe a sound."]
+      ["“South Africans have the best accent.”","This claim ranks accents, and no accent can be “the best.”"],
+      ["“Everyone from Cape Town is non-rhotic, because this Cape Town speaker is non-rhotic.”","One speaker can’t show how a whole city speaks, because speakers vary."],
+      ["“This Sydney speaker had no *r* in *store*, as is typical. One speaker is one person.”","The listener says what they heard in *store* and compares it with the typical pattern in Australia. The claim also has a limit, because one speaker is only one person."],
+      ["“The Boston speaker has a lazy accent.”","*Lazy* is a judgment about the speaker. It doesn’t describe any sound."]
     ]),
     {id:"e6u4-l5-x2", type:"sort", q:"Sort each variety or place by the typical pattern for the *r* after a vowel.", buckets:["Usually rhotic","Usually non-rhotic"], items:[
-      {t:"Toronto", b:0, why:"English in Canada is typically rhotic."},
-      {t:"Sydney", b:1, why:"Australian English is typically non-rhotic."},
-      {t:"White South African English", b:1, why:"It is typically non-rhotic in descriptions."},
+      {t:"Toronto", b:0, why:"Toronto is in Canada, and Canadian English is typically rhotic."},
+      {t:"Sydney", b:1, why:"Sydney is in Australia, and Australian English is typically non-rhotic."},
+      {t:"White South African English", b:1, why:"Descriptions of White South African English say that it’s typically non-rhotic."},
       {t:"Dublin (Unit 3)", b:0, why:"Most accents in Ireland are rhotic."},
-      {t:"Auckland", b:1, why:"New Zealand English is typically non-rhotic."},
+      {t:"Auckland", b:1, why:"Auckland is in New Zealand, where English is typically non-rhotic."},
       {t:"London (Unit 3)", b:1, why:"London speech is usually non-rhotic."},
-      {t:"Columbus, Ohio", b:0, why:"The Midwest is typically rhotic."},
-      {t:"Perth", b:1, why:"Australian English is typically non-rhotic."}
+      {t:"Columbus, Ohio", b:0, why:"Columbus is in the Midwest, where English is typically rhotic."},
+      {t:"Perth", b:1, why:"Perth is in Australia too, so its English is typically non-rhotic, as in Sydney."}
     ]},
     {id:"e6u4-l5-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"British settlers arrive at Algoa Bay (1820)", why:"This is the earliest date in the list."},
-      {t:"Indian workers begin to arrive in Natal (1860)", why:"This came 40 years after the settlers of 1820."},
-      {t:"Democratic elections end apartheid (1994)", why:"The 11 official languages date from this period."},
-      {t:"South African Sign Language becomes the 12th official language (2023)", why:"This is the latest change."}
+      {t:"British settlers arrive at Algoa Bay (1820)", why:"No other date in this list is earlier than 1820."},
+      {t:"Indian workers begin to arrive in Natal (1860)", why:"The first Indian workers came in 1860, 40 years after the settlers of 1820."},
+      {t:"Democratic elections end apartheid (1994)", why:"South Africa got its 11 official languages in this period."},
+      {t:"South African Sign Language becomes the 12th official language (2023)", why:"This change in 2023 is the latest one in the list."}
     ]},
     {id:"e6u4-l5-x4", type:"match", q:"Match each South African word to its usual meaning.", pairs:[
-      ["*robot*","A traffic light","It is a local meaning of an English word."],
-      ["*braai*","A barbecue","It comes from Afrikaans."],
-      ["*bakkie*","A pickup truck","It comes from Afrikaans."],
-      ["*just now*","In a little while, not right away","Speakers from other varieties may take it to mean *right now*."],
-      ["*indaba*","A meeting or a discussion","It comes from Zulu and Xhosa."]
+      ["*robot*","A traffic light","*Robot* is an English word, but it has this extra meaning in South Africa."],
+      ["*braai*","A barbecue","*Braai* comes from Afrikaans."],
+      ["*bakkie*","A pickup truck","South Africans took this word from Afrikaans."],
+      ["*just now*","In a little while, not right away","Speakers of other varieties may think that it means *right now*."],
+      ["*indaba*","A meeting or a discussion","*Indaba* comes from Zulu and Xhosa."]
     ]},
     {id:"e6u4-l5-x5", type:"spot", q:"A classmate writes these notes after the listening lab. Tap each note that **ranks, overgeneralizes or judges**.", ask:"ranks or overgeneralizes", parts:[
-      "“", {t:"The Cape Town speaker is a Black South African English speaker.", flag:true, why:"The archive gives no ethnicity or variety, so this is a guess about a real person."}, " ", {t:"I did not hear any difference between the *call* and *Bob* vowels in the Vancouver recording.", flag:false, why:"Fine. This note reports what the classmate heard about one speaker."}, " ", {t:"Australians all drop their *r*.", flag:true, why:"This overgeneralizes. The typical pattern is non-rhotic, and one recording cannot show it for everyone."}, " ", {t:"The Auckland accent is funnier than the Sydney accent.", flag:true, why:"This ranks two accents and it uses a judgment word."}, " ", {t:"I needed two listenings for the Port Elizabeth recording.", flag:false, why:"Fine. This is a fact about the listener’s experience, and not a judgment of the speaker."}, "”"
+      "“", {t:"The Cape Town speaker is a Black South African English speaker.", flag:true, why:"The archive doesn’t give an ethnicity or a variety, so the classmate is guessing about a real person."}, " ", {t:"I did not hear any difference between the *call* and *Bob* vowels in the Vancouver recording.", flag:false, why:"This note is fine. It only reports what the classmate heard from one speaker."}, " ", {t:"Australians all drop their *r*.", flag:true, why:"This note overgeneralizes. The typical pattern is non-rhotic, but one recording can’t show it for everyone."}, " ", {t:"The Auckland accent is funnier than the Sydney accent.", flag:true, why:"This note ranks two accents, and the word *funnier* judges them."}, " ", {t:"I needed two listenings for the Port Elizabeth recording.", flag:false, why:"This note is fine. It gives a fact about the listener’s experience and doesn’t judge the speaker."}, "”"
     ]},
-    {id:"e6u4-l5-x6", type:"number", q:"This unit has 14 speakers. Three are from South Africa, two from Canada, two from Australia and two from New Zealand. The rest are from the United States. How many speakers are from the United States?", answer:5, tol:0, unit:"speakers", why:"3 + 2 + 2 + 2 = 9 speakers are from outside the US. 14 − 9 = 5.", wrongs:[{v:9, tol:0, why:"This is the number of speakers from outside the United States."},{v:4, tol:0, why:"You may have counted one speaker too many outside the US. Add 3 + 2 + 2 + 2 carefully."}], hint2:"Add the four other groups, and subtract from 14."},
+    {id:"e6u4-l5-x6", type:"number", q:"This unit has 14 speakers. Three are from South Africa, two from Canada, two from Australia and two from New Zealand. The rest are from the United States. How many speakers are from the United States?", answer:5, tol:0, unit:"speakers", why:"3 + 2 + 2 + 2 = 9 speakers are from outside the US, so 14 − 9 = 5 are from the United States.", wrongs:[{v:9, tol:0, why:"You found the number of speakers from outside the United States."},{v:4, tol:0, why:"You may have counted one speaker too many outside the US. Add 3 + 2 + 2 + 2 again."}], hint2:"Add the four other groups, and subtract from 14."},
     M("e6u4-l5-x7","Listen to this speaker from Cape Town, and listen for the *r* in *store* and *her*. Whatever you hear, which statement is the most careful way to report it?",1,[
-      ["Cape Town speakers are all non-rhotic.","One speaker cannot show this, and the typical pattern has exceptions."],
-      ["If this speaker has no *r*, that matches a typical South African pattern, for one speaker only.","Right. A missing *r* matches descriptions of White South African English and Cape Flats English. The claim describes one speaker only, and the archive does not say which variety this speaker uses. It compares what is heard with a typical pattern and adds limits."],
-      ["This speaker is hard to understand, so South African English must be hard for everyone to understand.","Difficulty depends on the listener’s experience too. One listener’s difficulty is not a fact about a variety."],
-      ["This speaker is a speaker of Black South African English.","The archive gives no ethnicity or variety, so this is a guess."]
+      ["Cape Town speakers are all non-rhotic.","One speaker can’t show this, and there are exceptions to the typical pattern."],
+      ["If this speaker has no *r*, that matches a typical South African pattern, for one speaker only.","A missing *r* matches descriptions of White South African English and Cape Flats English. The archive doesn’t say which variety this speaker uses, so the claim compares what you hear with a typical pattern and talks about one speaker only."],
+      ["This speaker is hard to understand, so South African English must be hard for everyone to understand.","How hard a speaker is to understand also depends on the listener’s experience. If one listener has trouble, that isn’t a fact about the whole variety."],
+      ["This speaker is a speaker of Black South African English.","The archive doesn’t give the speaker’s ethnicity or variety, so this is only a guess."]
     ], {listen:"e6u4-l5-a11", hint:"Listen more than once. The right answer does not depend on what this speaker does. Choose the claim that stays within the evidence. If you hear a weak *r* or a strong one, that is a good observation too."}),
     {id:"e6u4-l5-x8", type:"explain", q:"Mariya Seto, a student of English interpreting, hears a South African visitor say, “I’ll call you just now, and then we’ll go to the braai.” Describe how she can interpret well and respectfully.", size:"4–6 sentences", prompt:"Mariya could start by …", hint:"Think about *just now*, *braai*, checking with the speaker, and not assuming that a different use is a mistake.", points:["Says she should not assume that just now means right now","Explains that just now usually means in a little while, and braai means a barbecue","Says she can check with the speaker","Treats the usage as a regular feature of South African English"], model:"Mariya could start by remembering that *just now* in South African English usually means “in a little while”, and not “right now”. She can also remember that *braai* is a barbecue, from Afrikaans. If she is not sure, she can check with the speaker, for example by asking, “Do you mean later today?” She should treat these words as regular features of South African English, and not as mistakes. A clear check is more useful than a guess."}
    ],
@@ -584,65 +584,65 @@ ICA.addUnit({
   checkpoint:["e6u4-q03","e6u4-q08","e6u4-q12","e6u4-q16","e6u4-q21","e6u4-q25","e6u4-q30","e6u4-q34","e6u4-q38","e6u4-q41","e6u4-q44","e6u4-q45"],
   cpBank:[
    Q("e6u4-cp01","e6u4-l1",1,"Which statement about rhoticity in the US is the most accurate?",0,[
-     ["Most American accents are rhotic, with a few exceptions.","Right. A few older regional accents are not rhotic. GA is rhotic, and traditional New York and Boston speech was not."],
-     ["All American accents are non-rhotic, as in the south of England.","Most are rhotic."],
-     ["Rhoticity is a feature of grammar.","It is a feature of pronunciation."],
-     ["Only the South is rhotic.","Rhoticity is found across most of the country."]]),
+     ["Most American accents are rhotic, with a few exceptions.","GA is rhotic, and so are most other American accents. A few older regional accents aren’t, and traditional New York and Boston speech wasn’t."],
+     ["All American accents are non-rhotic, as in the south of England.","Most American accents are rhotic."],
+     ["Rhoticity is a feature of grammar.","Rhoticity is about pronunciation, not grammar."],
+     ["Only the South is rhotic.","You can hear rhotic accents in most of the country."]]),
    Q("e6u4-cp02","e6u4-l1",2,"Ana hears a speaker say *writer* and *rider* with the same consonant in the middle. Which feature explains this?",2,[
-     ["T-glottaling","That puts a glottal stop in place of /t/, and it is typical of some accents in Britain."],
-     ["The cot–caught merger","This merger affects vowels, not the middle consonant."],
-     ["Flapping","Right. Both /t/ and /d/ become a flap between vowels, so the vowels may be the only difference."],
-     ["Rhoticity","This is about the *r* after a vowel."]]),
+     ["T-glottaling","T-glottaling puts a glottal stop in place of /t/. It’s typical of some accents in Britain."],
+     ["The cot–caught merger","The cot–caught merger changes vowels, but Ana noticed the consonant in the middle."],
+     ["Flapping","Between vowels, both /t/ and /d/ become a flap, so the vowels may be the only difference between the two words."],
+     ["Rhoticity","Rhoticity is about the *r* after a vowel. Ana noticed the consonant in the middle."]]),
    Q("e6u4-cp03","e6u4-l1",3,"A student listens to one speaker from Brooklyn and writes, “I heard an *r* in *store*, so New Yorkers are rhotic.” What is wrong with the claim?",1,[
-     ["Nothing is wrong.","The claim goes beyond the evidence."],
-     ["One speaker cannot show a pattern for all New Yorkers.","Right. Speech there varies by age, neighborhood and style. Labov (1966) showed that the *r* varies in regular ways."],
-     ["The speaker must be from Boston.","Nothing in the claim suggests this. The problem is the jump from one speaker to a whole city."],
-     ["New York accents have no *r* in any word, so the speaker misheard.","The pattern is variable, not absent."]]),
+     ["Nothing is wrong.","The student heard only one speaker, so the claim goes too far."],
+     ["One speaker cannot show a pattern for all New Yorkers.","Speech in New York varies by age, neighborhood and style. Labov (1966) showed that the *r* varies in regular ways."],
+     ["The speaker must be from Boston.","The student’s notes don’t suggest this. The problem is that they jump from one speaker to a whole city."],
+     ["New York accents have no *r* in any word, so the speaker misheard.","Some New Yorkers do pronounce the *r*, so the student may have heard it correctly."]]),
    Q("e6u4-cp04","e6u4-l2",1,"Which sentence uses copula absence in African American English?",3,[
-     ["She be working every day.","That is habitual *be*, a different feature."],
+     ["She be working every day.","This sentence has habitual *be*, which is a different feature."],
      ["She has been working.","This is an ordinary perfect form."],
-     ["She works.","This has no missing *be*."],
-     ["She working now.","Right. The *is* is left out, as in *She’s working*."]]),
+     ["She works.","*Works* is the main verb here, so no form of *be* is missing."],
+     ["She working now.","The speaker leaves out *is*. In standard English, this would be *She’s working now*."]]),
    Q("e6u4-cp05","e6u4-l2",2,"What do the sentences *She be tired* and *She tired* show about AAE?",1,[
-     ["They mean the same thing.","The first marks a regular state. The second says that she is tired now."],
-     ["One marks a regular state, and one a state now.","Right. Standard English usually needs extra words to show this."],
-     ["Both are mistakes.","Both are regular forms in AAE."],
-     ["Only the second is used in AAE, and the first is a mistake.","Both are used."]]),
+     ["They mean the same thing.","*She be tired* is about a regular state, but *She tired* means that she’s tired now."],
+     ["One marks a regular state, and one a state now.","AAE shows this difference with *be*. Standard English usually needs extra words for it."],
+     ["Both are mistakes.","Both sentences are regular forms in AAE."],
+     ["Only the second is used in AAE, and the first is a mistake.","AAE uses both forms, and each one has its own meaning."]]),
    Q("e6u4-cp06","e6u4-l2",3,"Oluwaseun reads that a school board once proposed to use students’ home speech in teaching Standard English. Which summary is the most neutral and accurate?",2,[
-     ["The board wanted to stop teaching Standard English.","The stated aim was to help students to learn it."],
-     ["Linguists all agreed with every detail of the plan.","The statement from linguists supported the use of home varieties in teaching, and it did not decide every detail."],
-     ["It proposed using home speech to help teach Standard English.","Right. The debate was heated, and the linguists’ society said such varieties are systematic. The summary states what was proposed."],
-     ["The board wanted to replace English in school with another language.","This is not what the resolution proposed."]]),
+     ["The board wanted to stop teaching Standard English.","The board said that it wanted to help students learn Standard English."],
+     ["Linguists all agreed with every detail of the plan.","The linguists’ statement supported using home varieties in teaching, but it didn’t decide every detail of the plan."],
+     ["It proposed using home speech to help teach Standard English.","This summary only says what the board proposed. People argued strongly about the plan, and the linguists’ society said that varieties like this are systematic."],
+     ["The board wanted to replace English in school with another language.","The resolution didn’t propose this."]]),
    Q("e6u4-cp07","e6u4-l3",1,"Which spelling set is typical in Canadian dictionaries?",0,[
-     ["*colour*, *centre* and *realize*","Right. It is a mix of British and US forms."],
-     ["*color*, *center* and *realise*","This mixes the US forms with a British *-ise*."],
-     ["*colour*, *center* and *tyre*","*Tyre* is British, and Canadians use *tire*."],
-     ["*color*, *centre* and *cheque*","This is not a standard set."]]),
+     ["*colour*, *centre* and *realize*","Canadian dictionaries mix British forms (*colour*, *centre*) with US forms (*realize*)."],
+     ["*color*, *center* and *realise*","This set mixes the US forms *color* and *center* with the British ending *-ise*."],
+     ["*colour*, *center* and *tyre*","*Tyre* is the British spelling. Canadians write *tire*."],
+     ["*color*, *centre* and *cheque*","These three spellings don’t form a standard set."]]),
    Q("e6u4-cp08","e6u4-l3",2,"Which word has a raised vowel start in a typical Canadian accent?",3,[
-     ["*ride*","The vowel is before a voiced consonant."],
-     ["*how*","The vowel is at the end of the word."],
-     ["*loud*","The vowel is before /d/, which is voiced."],
-     ["*mouth*","Right. The vowel is before /θ/, which is voiceless."]]),
+     ["*ride*","In *ride*, the vowel comes before a voiced consonant."],
+     ["*how*","In *how*, the vowel is at the end of the word."],
+     ["*loud*","In *loud*, the vowel comes before /d/, which is voiced."],
+     ["*mouth*","In *mouth*, the vowel comes before /θ/, which is voiceless."]]),
    Q("e6u4-cp09","e6u4-l4",1,"What is the name of the three-point scale used for Australian English?",2,[
-     ["Standard, regional, local","These are not the names from the study."],
-     ["Low, middle, high","These are not the names from the study."],
-     ["Broad, general, cultivated","Right. Mitchell and Delbridge (1965) used these labels."],
-     ["Old, middle, new","These are not the names from the study."]]),
+     ["Standard, regional, local","These labels aren’t from the study. The scale isn’t about regions."],
+     ["Low, middle, high","Mitchell and Delbridge didn’t use these names in their study."],
+     ["Broad, general, cultivated","Mitchell and Delbridge (1965) used these three labels."],
+     ["Old, middle, new","The scale describes ways of speaking, not older and newer forms, so the study doesn’t use these names."]]),
    Q("e6u4-cp10","e6u4-l4",2,"Which statement about New Zealand English is the most accurate?",1,[
-     ["The *kit* vowel is the same as in GA.","In New Zealand English it is central."],
-     ["The *kit* vowel is central, and a few southern speakers are rhotic.","Right. Typical New Zealand English is non-rhotic, with exceptions in the south."],
-     ["New Zealand English is rhotic everywhere.","It is typically non-rhotic."],
-     ["New Zealand English has no words at all from te reo Māori in everyday use.","Many are in everyday use."]]),
+     ["The *kit* vowel is the same as in GA.","In New Zealand English, the *kit* vowel is central, so it’s different from the GA vowel."],
+     ["The *kit* vowel is central, and a few southern speakers are rhotic.","New Zealand English is typically non-rhotic, but some speakers in the south are an exception."],
+     ["New Zealand English is rhotic everywhere.","New Zealand English is typically non-rhotic."],
+     ["New Zealand English has no words at all from te reo Māori in everyday use.","New Zealanders use many words from te reo Māori every day."]]),
    Q("e6u4-cp11","e6u4-l5",2,"Which statement about official languages in South Africa is correct?",0,[
-     ["There are 12 since 2023.","Right. South African Sign Language was added in 2023. There were 11 before."],
+     ["There are 12 since 2023.","South Africa had 11 official languages until South African Sign Language was added in 2023."],
      ["There is only one, English.","South Africa has many official languages."],
-     ["There are two, English and Afrikaans.","This was true for most of the 20th century."],
-     ["There are 11, and the number has never changed.","It changed in 2023."]]),
+     ["There are two, English and Afrikaans.","South Africa had these two official languages for most of the 20th century."],
+     ["There are 11, and the number has never changed.","The number changed in 2023."]]),
    Q("e6u4-cp12","e6u4-l5",3,"Kenji hears a recording of a speaker from Cape Town and says, “This is Cape Flats English.” What is the best response?",3,[
-     ["“Yes, all Cape Town speakers use it.”","This overgeneralizes about the city."],
-     ["“No, it must be Black South African English, from the way it sounds.”","This is another guess about a person."],
-     ["“It is not English at all.”","It is English, and all varieties here are full systems."],
-     ["“We cannot name the variety, but we can describe the sounds.”","Right. The archive gives only the place and age. The reply stays within the evidence."]])
+     ["“Yes, all Cape Town speakers use it.”","You can’t say this about everyone in Cape Town."],
+     ["“No, it must be Black South African English, from the way it sounds.”","This reply is just another guess about the speaker."],
+     ["“It is not English at all.”","The speaker is using English, and every variety in this unit is a full system."],
+     ["“We cannot name the variety, but we can describe the sounds.”","The archive gives only the speaker’s place and age, so describing the sounds is as far as the evidence goes."]])
   ],
   codex:[
    {id:"we-american-english", title:"American English: General American and regional accents", aka:["General American","GA","American accents"], tags:["world englishes","north america"],
@@ -811,233 +811,233 @@ ICA.addUnit({
    /* ---- Lesson 1 ---- */
    Q("e6u4-q01","e6u4-l1",1,"What does it mean to say that General American (GA) is a reference accent?",2,[
      ["It is the only correct American accent.","No accent is more correct than another."],
-     ["It is the accent of one American city.","GA is not tied to one city."],
-     ["It is a label that dictionaries use for American English, mostly by what it lacks in regional features.","Right. Wells (1982) described it this way."],
+     ["It is the accent of one American city.","GA doesn’t belong to one city."],
+     ["It is a label that dictionaries use for American English, mostly by what it lacks in regional features.","Wells (1982) described General American this way."],
      ["It is a kind of American grammar.","GA is an accent, and grammar is a separate matter."]]),
    Q("e6u4-q02","e6u4-l1",1,"Which feature does General American have?",0,[
-     ["The *r* after a vowel is pronounced.","Right. GA is rhotic, as in *car* and *store*."],
-     ["The *r* after a vowel is never pronounced.","That describes non-rhotic accents."],
-     ["A glottal stop replaces every /t/.","GA has flapping, and not a glottal stop in every word."],
-     ["Every vowel is long.","Vowel length varies in GA."]]),
+     ["The *r* after a vowel is pronounced.","GA is rhotic, so you hear the *r* in words like *car* and *store*."],
+     ["The *r* after a vowel is never pronounced.","This is typical of non-rhotic accents."],
+     ["A glottal stop replaces every /t/.","GA often has a flap for /t/. It doesn’t have a glottal stop in every word."],
+     ["Every vowel is long.","GA has vowels of different lengths."]]),
    Q("e6u4-q03","e6u4-l1",2,"Amara hears an American speaker say *water* with a very quick tap in the middle. What is the sound called?",1,[
-     ["A glottal stop","A glottal stop closes the vocal folds. The tap here is made with the tongue."],
-     ["A flap","Right. A /t/ or /d/ between vowels, with the second unstressed, is often a flap in GA."],
-     ["A trill","A trill is a long vibration, as in some languages."],
-     ["A lisp","A lisp is a speech difference, and this is a regular feature of the accent."]]),
+     ["A glottal stop","For a glottal stop, you close your vocal folds. Here the speaker taps with the tongue."],
+     ["A flap","When /t/ or /d/ comes between vowels and the second vowel is unstressed, GA speakers often use a flap."],
+     ["A trill","A trill is a longer vibration, and some other languages use it."],
+     ["A lisp","A lisp is a speech difference, but this tap is a regular feature of the accent."]]),
    Q("e6u4-q04","e6u4-l1",1,"For a speaker who has the cot–caught merger, which pair sounds the same?",3,[
-     ["*bath* and *path*","Both are BATH words, so they rhyme in every accent, but they start with different sounds. The merger is about LOT and THOUGHT words."],
-     ["*pen* and *pin*","This is the *pin–pen* merger, a different feature."],
-     ["*put* and *putt*","This is the FOOT–STRUT merger, a different feature."],
-     ["*Don* and *dawn*","Right. Both have the same vowel for a speaker with the merger."]]),
+     ["*bath* and *path*","*Bath* and *path* are both BATH words, so they rhyme in every accent, but their first sounds are different. The merger is about LOT and THOUGHT words."],
+     ["*pen* and *pin*","Some speakers say these two the same way because of the *pin–pen* merger, which is a different feature."],
+     ["*put* and *putt*","These two sound the same with the FOOT–STRUT merger, which is a different feature."],
+     ["*Don* and *dawn*","A speaker with the merger uses the same vowel in *Don* and *dawn*."]]),
    Q("e6u4-q05","e6u4-l1",1,"Who published *An American Dictionary of the English Language* in 1828?",1,[
      ["William Labov","Labov studied speech in the 20th century."],
-     ["Noah Webster","Right. He also promoted spellings such as *color* and *center*."],
+     ["Noah Webster","Webster also promoted spellings such as *color* and *center*."],
      ["John Wells","Wells wrote about accents in 1982."],
      ["Daniel Jones","Jones wrote about British pronunciation."]]),
    Q("e6u4-q06","e6u4-l1",2,"Which pair gives the US spelling first and the British spelling second?",2,[
-     ["*theatre* and *theater*","This gives the British spelling first."],
-     ["*colour* and *color*","This gives the British spelling first."],
-     ["*center* and *centre*","Right. The US spelling is first."],
-     ["*defence* and *defense*","This gives the British spelling first."]]),
+     ["*theatre* and *theater*","*Theatre* is the British spelling, and here it comes first."],
+     ["*colour* and *color*","*Colour* is the British spelling, and here it comes first."],
+     ["*center* and *centre*","*Center* is the US spelling, and *centre* is the British one."],
+     ["*defence* and *defense*","*Defence* is the British spelling, and here it comes first."]]),
    Q("e6u4-q07","e6u4-l1",2,"Which description matches the typical Southern pattern for the vowel in *ride*?",0,[
-     ["A single long vowel [aː], often before voiced sounds","Right. It is found especially before voiced sounds and at the end of a word. Many Southern accents have this, and speakers vary."],
-     ["A vowel that is always shorter than in *rid*","This is not the pattern."],
-     ["A vowel that starts higher before voiceless sounds, as in *write*","That describes Canadian raising."],
-     ["The same vowel as in *boot*","This is not the pattern."]]),
+     ["A single long vowel [aː], often before voiced sounds","Many Southern accents have this long vowel, especially before voiced sounds and at the end of a word. Not every speaker uses it."],
+     ["A vowel that is always shorter than in *rid*","The Southern pattern isn’t about a shorter vowel."],
+     ["A vowel that starts higher before voiceless sounds, as in *write*","A higher start before voiceless sounds is typical of Canadian raising."],
+     ["The same vowel as in *boot*","Southern speakers don’t use the *boot* vowel in *ride*."]]),
    Q("e6u4-q08","e6u4-l1",2,"What did Labov (1966) find in the New York department stores?",1,[
-     ["Salespeople in every store pronounced the *r* in the same way.","The rate differed by store."],
-     ["The *r* was pronounced more in higher-status stores, and more in a careful repeat.","Right. Speech varied in regular ways with class and style."],
-     ["Only young salespeople pronounced the *r*.","The study compared stores and styles."],
-     ["Nobody pronounced the *r*.","Many salespeople did, to different degrees."]]),
+     ["Salespeople in every store pronounced the *r* in the same way.","The salespeople pronounced the *r* more often in some stores than in others."],
+     ["The *r* was pronounced more in higher-status stores, and more in a careful repeat.","Labov showed that speech varies in regular ways with social class and style."],
+     ["Only young salespeople pronounced the *r*.","Labov compared different stores and styles of speech."],
+     ["Nobody pronounced the *r*.","Many salespeople did pronounce the *r*, some more often than others."]]),
    Q("e6u4-q09","e6u4-l1",3,"Priya listens to one older speaker from Boston and says, “I heard an *r* in *store*, so Boston English is rhotic.” What is wrong with this claim?",2,[
-     ["Nothing is wrong.","The claim goes beyond the evidence."],
-     ["The speaker must be from New York.","The place is given in the archive."],
-     ["One speaker cannot show a whole city, and Boston speech varies.","Right. Traditional Boston speech was non-rhotic, and younger speakers are more often rhotic. A careful claim names one speaker, a typical pattern and a limit."],
-     ["Boston speakers never pronounce the *r*, so the speaker cannot be from Boston.","The pattern is more varied."]]),
+     ["Nothing is wrong.","Priya heard only one speaker, so the claim goes too far."],
+     ["The speaker must be from New York.","The archive says where the speaker is from."],
+     ["One speaker cannot show a whole city, and Boston speech varies.","Traditional Boston speech was non-rhotic, but younger speakers are more often rhotic. A careful claim would name one speaker, a typical pattern and a limit."],
+     ["Boston speakers never pronounce the *r*, so the speaker cannot be from Boston.","Boston speech varies more than this."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u4-q10","e6u4-l2",1,"What does habitual *be* mean in *She be working*?",3,[
-     ["She is working right now.","That would be *She working*."],
-     ["She worked yesterday.","The sentence is not about the past."],
-     ["She will work tomorrow.","The sentence is not about the future."],
-     ["She works regularly.","Right. Habitual *be* marks a regular action."]]),
+     ["She is working right now.","For this meaning, a speaker of AAE would say *She working*."],
+     ["She worked yesterday.","The sentence doesn’t talk about the past."],
+     ["She will work tomorrow.","The sentence doesn’t talk about the future."],
+     ["She works regularly.","Habitual *be* marks an action that happens regularly."]]),
    Q("e6u4-q11","e6u4-l2",1,"Who wrote “The Logic of Nonstandard English” in 1969?",0,[
-     ["William Labov","Right. He argued that nonstandard varieties have their own logic."],
-     ["Noah Webster","Webster worked in the early 1800s."],
-     ["Peter Trudgill","Trudgill is a British sociolinguist."],
+     ["William Labov","In this work, Labov argued that nonstandard varieties have their own logic."],
+     ["Noah Webster","Webster worked in the early 1800s, so this is much too late for him."],
+     ["Peter Trudgill","Trudgill is a British sociolinguist, but this work is by somebody else."],
      ["Diana Eades","Eades writes about Aboriginal English."]]),
    Q("e6u4-q12","e6u4-l2",2,"Which standard-English sentence has an *is* that AAE cannot leave out, according to Labov’s rule?",1,[
-     ["She is tired.","*She’s tired* is possible, so deletion is possible."],
-     ["Yes, she is.","Right. *Yes, she’s* is not possible, so deletion is not possible."],
-     ["They are ready.","*They’re ready* is possible."],
-     ["Who is there?","*Who’s there?* is possible."]]),
+     ["She is tired.","Standard English can shorten this to *She’s tired*, so AAE can leave out the *is*."],
+     ["Yes, she is.","You can’t shorten this to *Yes, she’s* in standard English, so AAE can’t leave out the *is* either."],
+     ["They are ready.","Standard English can shorten this to *They’re ready*, so AAE can leave out the verb."],
+     ["Who is there?","Standard English can shorten this to *Who’s there?*, so AAE can leave out the *is*."]]),
    Q("e6u4-q13","e6u4-l2",1,"Why does Lesson 2 have no recordings?",2,[
-     ["The varieties have no rules, so a recording would not help learners at all.","They have rules, as the lesson shows."],
-     ["The recordings were too long.","Length is not the reason."],
-     ["The archive gives no ethnicity, so any label would be a guess.","Right. A clip could not be labeled as one of these varieties without guessing, and a label for a real person should rest on evidence."],
-     ["The varieties are not spoken today.","Many people speak them today."]]),
+     ["The varieties have no rules, so a recording would not help learners at all.","These varieties do have rules, as the lesson shows."],
+     ["The recordings were too long.","The length of the recordings isn’t the reason."],
+     ["The archive gives no ethnicity, so any label would be a guess.","The course would have to guess before it could label a clip as one of these varieties. A label for a real person should be based on evidence."],
+     ["The varieties are not spoken today.","Many people speak these varieties today."]]),
    Q("e6u4-q14","e6u4-l2",2,"Which sentence describes the Oakland resolution (1996) in the most neutral way?",1,[
-     ["It was a plan to stop teaching English.","The stated aim was to help students learn Standard English."],
-     ["It proposed using students’ home speech to help teach Standard English.","Right. It states what was proposed. The resolution then led to a national debate."],
-     ["It was supported by every linguist on every detail, and nobody at all objected.","The linguists’ society supported using home varieties in teaching. It did not endorse every detail."],
-     ["It was only about spelling.","It was about speech and teaching."]]),
+     ["It was a plan to stop teaching English.","The resolution said that it wanted to help students learn Standard English."],
+     ["It proposed using students’ home speech to help teach Standard English.","This sentence only says what was proposed. The resolution then led to a national debate."],
+     ["It was supported by every linguist on every detail, and nobody at all objected.","The linguists’ society supported using home varieties in teaching, but it didn’t agree with every detail."],
+     ["It was only about spelling.","The resolution was about speech and teaching."]]),
    Q("e6u4-q15","e6u4-l2",1,"How do linguists describe Chicano English?",0,[
-     ["A native variety of English, and not learner English","Right. Many speakers learned English as a first language."],
-     ["Spanish with a few English words","It is a variety of English."],
-     ["A mistake that people make when they learn English","It is not a mistake or learner English."],
-     ["The English of one city only","It is found in many places."]]),
+     ["A native variety of English, and not learner English","Many speakers of Chicano English learned English as a first language."],
+     ["Spanish with a few English words","Chicano English is a variety of English, not Spanish."],
+     ["A mistake that people make when they learn English","Chicano English isn’t a mistake, and it isn’t learner English."],
+     ["The English of one city only","People speak Chicano English in many places."]]),
    Q("e6u4-q16","e6u4-l2",2,"Lucía moves from Spanish to English in the middle of a sentence when she talks with her cousin. What does research on code-switching (Poplack, 1980) say?",3,[
-     ["It shows that she does not know either language well.","Research finds the opposite."],
-     ["It happens at random places.","Speakers switch at places that the grammar of both languages allows."],
-     ["It happens only in the US.","It is found among bilingual speakers everywhere."],
-     ["It follows grammatical rules and takes skill in both languages.","Right. It is a regular skill."]]),
+     ["It shows that she does not know either language well.","Research shows the opposite of this."],
+     ["It happens at random places.","Speakers don’t switch just anywhere. They switch where the grammar of both languages allows it."],
+     ["It happens only in the US.","Bilingual speakers everywhere do this."],
+     ["It follows grammatical rules and takes skill in both languages.","Lucía needs to know both languages well to switch like this. Code-switching is a regular skill."]]),
    Q("e6u4-q17","e6u4-l2",3,"A teacher says, “*She be working* is bad grammar.” Which reply is the best?",2,[
-     ["“Yes. It is a mistake for *is*.”","It is not a mistake for *is*. It has its own meaning."],
-     ["“It means that she will work later, so it is a future form.”","It is about regular action."],
-     ["“In AAE, *be* marks a regular action, by its own rule.”","Right. Agreement is a rule of standard English. The reply describes the feature and the system it belongs to."],
-     ["“Nobody says it.”","Many speakers use it."]]),
+     ["“Yes. It is a mistake for *is*.”","*Be* isn’t a mistake for *is* here. It has its own meaning."],
+     ["“It means that she will work later, so it is a future form.”","The sentence is about something that she does regularly."],
+     ["“In AAE, *be* marks a regular action, by its own rule.”","The teacher is using a rule of standard English. This reply describes the feature and names the variety that it belongs to."],
+     ["“Nobody says it.”","Many speakers of AAE use this form."]]),
    Q("e6u4-q18","e6u4-l2",3,"Tomás’s classmate says, “Chicano English is just English that was learned wrongly.” What is the best response?",1,[
-     ["“Yes, and its speakers should learn standard English and stop using it.”","This repeats the judgment."],
-     ["“Researchers describe it as a native variety with its own features.”","Right. Many speakers learned English first. It is a variety, and not a learner mistake."],
-     ["“It is Spanish, not English.”","It is a variety of English."],
-     ["“It has no rules.”","It has patterns, like every variety."]]),
+     ["“Yes, and its speakers should learn standard English and stop using it.”","This reply repeats the classmate’s judgment."],
+     ["“Researchers describe it as a native variety with its own features.”","Many speakers of Chicano English learned English first, so it’s a variety and not a learner’s mistake."],
+     ["“It is Spanish, not English.”","Chicano English is a variety of English."],
+     ["“It has no rules.”","Chicano English has its own patterns, like every variety."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u4-q19","e6u4-l3",1,"Which statement about Canadian spelling is the most accurate?",1,[
-     ["It is the same as US spelling in every word.","Canadian dictionaries use *colour* and *centre*."],
-     ["Canadian dictionaries mix British and US forms.","Right. For example, they use *colour* and *centre* with *-ize* and *tire*. Everyday usage varies."],
-     ["It is the same as British spelling in every word, including *tyre*.","*-ize* and *tire* follow US forms."],
-     ["Canadians have no standard spelling.","Dictionaries and style guides give a standard."]]),
+     ["It is the same as US spelling in every word.","Canadian dictionaries use *colour* and *centre*, and those aren’t US spellings."],
+     ["Canadian dictionaries mix British and US forms.","For example, they use *colour* and *centre*, but also *-ize* and *tire*. In everyday life, people’s spelling varies."],
+     ["It is the same as British spelling in every word, including *tyre*.","Canadian dictionaries use *-ize* and *tire*, and these are US forms."],
+     ["Canadians have no standard spelling.","Canadian dictionaries and style guides give a standard spelling."]]),
    Q("e6u4-q20","e6u4-l3",1,"What do most Canadians call the letter z?",2,[
-     ["*zee*","This is the US form."],
-     ["*zad*","This is not a standard name."],
-     ["*zed*","Right. This is the usual Canadian form, as in Britain."],
-     ["*zet*","This is not a standard name in English."]]),
+     ["*zee*","People in the US say *zee*."],
+     ["*zad*","*Zad* isn’t a standard name for this letter."],
+     ["*zed*","Most Canadians say *zed*, as people do in Britain."],
+     ["*zet*","*Zet* isn’t a standard name for this letter in English."]]),
    Q("e6u4-q21","e6u4-l3",2,"Which pair shows the difference caused by Canadian raising?",0,[
-     ["*write* and *ride*","Right. The vowel starts higher before /t/ than before /d/."],
-     ["*cot* and *caught*","This pair involves the cot–caught merger."],
-     ["*bath* and *path*","Both have the same vowel type."],
-     ["*zed* and *zee*","This is a difference in the name of a letter."]]),
+     ["*write* and *ride*","In *write*, the vowel comes before /t/ and starts higher. In *ride*, it comes before /d/ and starts lower."],
+     ["*cot* and *caught*","The cot–caught merger is about this pair of words."],
+     ["*bath* and *path*","*Bath* and *path* have the same type of vowel, so they can’t show the difference."],
+     ["*zed* and *zee*","These are two names for the same letter."]]),
    Q("e6u4-q22","e6u4-l3",1,"Who named Canadian raising, and when?",3,[
-     ["Labov, 1966","Labov studied New York."],
-     ["Wells, 1982","Wells named the lexical sets."],
+     ["Labov, 1966","Labov studied speech in New York."],
+     ["Wells, 1982","Wells gave the lexical sets their names."],
      ["Webster, 1828","Webster published a dictionary."],
-     ["Chambers, 1973","Right. J. K. Chambers used the name in 1973."]]),
+     ["Chambers, 1973","J. K. Chambers used the name “Canadian raising” in 1973."]]),
    Q("e6u4-q23","e6u4-l3",2,"What does research say about the stereotype that Canadians say *about* with the vowel of *boot*?",1,[
-     ["It is correct.","The vowel still glides."],
-     ["Research does not support it, because the vowel still glides.","Right. The vowel is still a diphthong, and it starts higher than in much of the US. This is Canadian raising."],
-     ["It is correct, but only in Newfoundland and in other parts of the east.","The lesson describes Newfoundland English as different, but not in this way. The stereotype is not what research finds."],
-     ["It is correct for older speakers only.","Research does not report this."]]),
+     ["It is correct.","The vowel in *about* still glides, so it isn’t the vowel of *boot*."],
+     ["Research does not support it, because the vowel still glides.","Because of Canadian raising, the vowel starts higher than in much of the US. It’s still a diphthong, though."],
+     ["It is correct, but only in Newfoundland and in other parts of the east.","The lesson says that Newfoundland English is different, but not in this way. Research doesn’t support the stereotype."],
+     ["It is correct for older speakers only.","Research doesn’t show this for older speakers."]]),
    Q("e6u4-q24","e6u4-l3",2,"What does the Canadian Shift involve?",2,[
-     ["A change in the spelling of Canadian words","It is a change in sounds."],
-     ["The loss of the *r* after vowels","This is a different feature."],
-     ["The short front vowels, especially *trap*, moving lower and further back","Right. It was described by Clarke, Elms and Youssef (1995)."],
-     ["A change of the Canadian flag","It has nothing to do with this subject."]]),
+     ["A change in the spelling of Canadian words","The Canadian Shift is about sounds, not spelling."],
+     ["The loss of the *r* after vowels","Losing the *r* after vowels is a different feature."],
+     ["The short front vowels, especially *trap*, moving lower and further back","Clarke, Elms and Youssef described this shift in 1995."],
+     ["A change of the Canadian flag","The Canadian Shift is about language and has nothing to do with the flag."]]),
    Q("e6u4-q25","e6u4-l3",2,"Which sentence describes *eh* in Canadian English accurately?",0,[
-     ["It is a discourse marker with several uses.","Right. One use is asking for agreement. Its use varies by speaker and situation."],
-     ["It is used at the end of every sentence by every Canadian.","Use varies, and many speakers use it rarely."],
-     ["It is found only in Canada.","Similar words exist in other varieties."],
-     ["It is a sign of poor grammar.","It is a regular feature of speech."]]),
+     ["It is a discourse marker with several uses.","One use of *eh* is to ask the listener to agree. How people use it depends on the speaker and the situation."],
+     ["It is used at the end of every sentence by every Canadian.","Many Canadians hardly ever say *eh*, and its use varies."],
+     ["It is found only in Canada.","Other varieties have similar words."],
+     ["It is a sign of poor grammar.","*Eh* is a regular feature of speech."]]),
    Q("e6u4-q26","e6u4-l3",3,"Mei hears one speaker from Toronto and writes, “This is how all Canadians speak.” What is the best response?",1,[
-     ["“Yes. Canada has one accent, and Toronto is a good example of it.”","Canada has many varieties."],
-     ["“One speaker is one person, and Canada has many varieties.”","Right. Newfoundland, Quebec and other places differ, so say what this speaker does and what is typical. The reply adds a limit."],
+     ["“Yes. Canada has one accent, and Toronto is a good example of it.”","Canada has many varieties, not just one accent."],
+     ["“One speaker is one person, and Canada has many varieties.”","People in Newfoundland, Quebec and other places speak differently. Mei can say what this speaker does and what is typical, and then add a limit."],
      ["“Toronto speakers have no accent.”","Every speaker has an accent."],
-     ["“Only Vancouver speakers count.”","No place stands for the whole country."]]),
+     ["“Only Vancouver speakers count.”","No single city can stand for the whole country."]]),
    Q("e6u4-q27","e6u4-l3",3,"Hana reads a story from Newfoundland in which a character says *I’m after eating*. What does this suggest?",3,[
-     ["The author made a mistake.","It is a regular structure."],
-     ["All Canadians say it.","It is a feature of some regional varieties."],
-     ["The character is learning English and translating from another language.","The structure is a native feature."],
-     ["It shares a feature with Irish English, which fits the history.","Right. Many settlers of Newfoundland came from Ireland, and the *after*-perfect is documented in both varieties."]]),
+     ["The author made a mistake.","*I’m after eating* is a regular structure, so the author didn’t make a mistake."],
+     ["All Canadians say it.","Only some regional varieties have this feature."],
+     ["The character is learning English and translating from another language.","The structure is a native feature, so it doesn’t show that the character is a learner."],
+     ["It shares a feature with Irish English, which fits the history.","Many settlers of Newfoundland came from Ireland. The *after*-perfect is documented in both varieties."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u4-q28","e6u4-l4",1,"When did British colonization begin at Sydney?",1,[
-     ["1688","This is too early."],
-     ["1788","Right. Colonization began at Sydney in 1788."],
-     ["1840","This is the year of the Treaty of Waitangi in New Zealand."],
-     ["1901","This is the year of the Australian federation."]]),
+     ["1688","1688 is too early."],
+     ["1788","The British colony at Sydney was started in 1788."],
+     ["1840","The Treaty of Waitangi in New Zealand was signed in 1840."],
+     ["1901","The Australian federation began in 1901."]]),
    Q("e6u4-q29","e6u4-l4",1,"What are the three points on the scale used for Australian English?",0,[
-     ["Broad, general and cultivated","Right. Mitchell and Delbridge (1965) used these labels."],
-     ["Old, middle and new","These are not the labels."],
-     ["North, central and south","The scale is not about regions."],
-     ["Formal, informal and slang","These are not the labels."]]),
+     ["Broad, general and cultivated","Mitchell and Delbridge (1965) used these three labels."],
+     ["Old, middle and new","Mitchell and Delbridge didn’t use these labels."],
+     ["North, central and south","The scale isn’t about the regions of Australia."],
+     ["Formal, informal and slang","These words describe how formal a situation is. The study used other labels for its scale."]]),
    Q("e6u4-q30","e6u4-l4",2,"Which statement about the high rising terminal is accurate?",2,[
-     ["It is found only in Australia.","It is reported in many varieties."],
-     ["It always means that the speaker is unsure of what he or she says.","Studies show several uses, and doubt is not the usual one."],
-     ["It is a rise that often checks that the listener is following.","Right. Warren (2016) lists several uses."],
-     ["It is a mistake that teachers should correct.","It is a regular feature."]]),
+     ["It is found only in Australia.","Researchers have found this rise in many varieties."],
+     ["It always means that the speaker is unsure of what he or she says.","Studies show several uses, and doubt isn’t the usual one."],
+     ["It is a rise that often checks that the listener is following.","Speakers often use this rise to check that you’re following. Warren (2016) lists several other uses too."],
+     ["It is a mistake that teachers should correct.","The rise is a regular feature of speech, so nobody needs to correct it."]]),
    Q("e6u4-q31","e6u4-l4",1,"Which description of the *kit* vowel is typical for New Zealand English?",3,[
-     ["It is a long back vowel.","This is not the pattern."],
-     ["It is the same as in General American.","It is different in New Zealand English."],
-     ["It is a diphthong.","It is a short vowel."],
-     ["It is a central vowel, closer to schwa.","Right. This is part of the short front vowel shift."]]),
+     ["It is a long back vowel.","The New Zealand *kit* vowel isn’t long, and it isn’t a back vowel."],
+     ["It is the same as in General American.","New Zealand English has a different *kit* vowel from General American."],
+     ["It is a diphthong.","The *kit* vowel is short, and it isn’t a diphthong."],
+     ["It is a central vowel, closer to schwa.","This central vowel is part of the short front vowel shift in New Zealand English."]]),
    Q("e6u4-q32","e6u4-l4",1,"In which year did te reo Māori become an official language of New Zealand?",1,[
-     ["1840","This is the year of the Treaty of Waitangi."],
-     ["1987","Right. This was the year of the Māori Language Act."],
-     ["2006","This was the year that New Zealand Sign Language became official."],
-     ["1965","This was the year of Mitchell and Delbridge’s study in Australia."]]),
+     ["1840","The Treaty of Waitangi was signed in 1840."],
+     ["1987","The Māori Language Act made te reo Māori an official language in 1987."],
+     ["2006","New Zealand Sign Language became official in 2006."],
+     ["1965","Mitchell and Delbridge published their study of Australia in 1965."]]),
    Q("e6u4-q33","e6u4-l4",2,"Which word is a New Zealand word that is not from te reo Māori?",0,[
-     ["*jandals*","Right. It means flip-flops, and it is an English word that is local to New Zealand."],
-     ["*whānau*","This is a te reo Māori word."],
-     ["*kai*","This is a te reo Māori word."],
-     ["*kia ora*","This is a te reo Māori greeting."]]),
+     ["*jandals*","*Jandals* are flip-flops. The word is English, but it’s local to New Zealand."],
+     ["*whānau*","*Whānau* comes from te reo Māori."],
+     ["*kai*","*Kai* comes from te reo Māori."],
+     ["*kia ora*","*Kia ora* is a greeting from te reo Māori."]]),
    Q("e6u4-q34","e6u4-l4",2,"Why is there no clip of Aboriginal English in this unit?",2,[
-     ["Aboriginal English is not a real variety.","It is a real variety with its own features."],
-     ["It is the same as every other variety in Australia, so it needs no clip.","It differs from other Australian English."],
-     ["The archive records no ethnicity, so any label would be a guess.","Right. A clip could not be labeled as this variety without guessing, and a label must rest on evidence."],
-     ["No Aboriginal people speak English.","Many speak English, and some use Aboriginal English."]]),
+     ["Aboriginal English is not a real variety.","Aboriginal English is a real variety with its own features."],
+     ["It is the same as every other variety in Australia, so it needs no clip.","Aboriginal English is different from other kinds of Australian English."],
+     ["The archive records no ethnicity, so any label would be a guess.","The course would have to guess before it could label a clip as Aboriginal English. A label must be based on evidence."],
+     ["No Aboriginal people speak English.","Many Aboriginal people speak English, and some of them use Aboriginal English."]]),
    Q("e6u4-q35","e6u4-l4",3,"Fatima hears a young Australian speaker end each statement with a rise and says, “She is always unsure.” What is the best response?",1,[
-     ["“Yes. A rise always means doubt.”","Studies do not support this as a general rule."],
-     ["“The rise has several uses, and it does not usually mean doubt.”","Right. One use is checking that the listener follows, and the rise is found in many varieties. The reply uses what research says."],
-     ["“Young speakers should stop doing it, because it makes them sound unsure.”","This is a judgment and not a description."],
-     ["“It means that she is lying.”","There is no evidence for this."]]),
+     ["“Yes. A rise always means doubt.”","Studies don’t show that a rise always means doubt."],
+     ["“The rise has several uses, and it does not usually mean doubt.”","Speakers may use the rise to check that the listener is following, for example. This rise is found in many varieties."],
+     ["“Young speakers should stop doing it, because it makes them sound unsure.”","This reply judges young speakers. It doesn’t describe what the rise is for."],
+     ["“It means that she is lying.”","Nothing in the research says this."]]),
    Q("e6u4-q36","e6u4-l4",3,"A student asks Toby, who is from Australia, whether all Australians speak broad Australian English. Which reply is the most accurate?",3,[
-     ["“Yes. Broad is the only kind.”","The scale has three points."],
-     ["“No. Only the cultivated form is real Australian English, and the rest are not.”","No form is more real than another."],
-     ["“Yes, and general speakers are wrong.”","General is not wrong."],
-     ["“No. Most speakers use the general form, and people move along the scale.”","Right. This fits Mitchell and Delbridge (1965)."]]),
+     ["“Yes. Broad is the only kind.”","Broad is only one of the three points on the scale."],
+     ["“No. Only the cultivated form is real Australian English, and the rest are not.”","No form is more real than the others."],
+     ["“Yes, and general speakers are wrong.”","Speakers who use the general form aren’t wrong."],
+     ["“No. Most speakers use the general form, and people move along the scale.”","Mitchell and Delbridge (1965) also described it this way."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u4-q37","e6u4-l5",1,"What does *robot* mean in South African English?",2,[
-     ["A machine in a factory","This is the general meaning, not the South African one."],
-     ["A pickup truck","This is a *bakkie*."],
-     ["A traffic light","Right. It is a local meaning of the word."],
-     ["A taxi","This is not the meaning."]]),
+     ["A machine in a factory","*Robot* has this meaning in general, but South Africans also use the word for something else."],
+     ["A pickup truck","South Africans call a pickup truck a *bakkie*."],
+     ["A traffic light","*Robot* has this local meaning in South Africa."],
+     ["A taxi","South Africans don’t call a taxi a *robot*."]]),
    Q("e6u4-q38","e6u4-l5",1,"How many official languages does South Africa have today?",1,[
-     ["11","This was the number before 2023."],
-     ["12","Right. South African Sign Language became the 12th in 2023."],
+     ["11","South Africa had 11 official languages before 2023."],
+     ["12","South African Sign Language became the 12th official language in 2023."],
      ["2","English and Afrikaans were the two official languages for most of the 20th century."],
-     ["9","This is not the number."]]),
+     ["9","South Africa doesn’t have nine official languages."]]),
    Q("e6u4-q39","e6u4-l5",2,"What does *just now* usually mean in South African English?",3,[
-     ["Immediately","In South African English, *now* is closer to this."],
-     ["Never","This is not the meaning."],
-     ["Yesterday","This is not the meaning."],
-     ["In a little while","Right. Speakers differ on details, so it is safest to check."]]),
+     ["Immediately","In South African English, *now* is closer to this meaning."],
+     ["Never","*Just now* doesn’t mean “never.”"],
+     ["Yesterday","*Just now* isn’t about yesterday."],
+     ["In a little while","South Africans don’t all use *just now* in the same way, so it’s safest to check."]]),
    Q("e6u4-q40","e6u4-l5",1,"Which language does the word *braai* come from?",0,[
-     ["Afrikaans","Right. It means a barbecue."],
-     ["Zulu","*Indaba* is a word from Zulu and Xhosa."],
-     ["Hindi","This is not the source."],
-     ["French","This is not the source."]]),
+     ["Afrikaans","*Braai* is an Afrikaans word for a barbecue."],
+     ["Zulu","The word *indaba* comes from Zulu and Xhosa, but *braai* doesn’t."],
+     ["Hindi","*Braai* doesn’t come from Hindi."],
+     ["French","*Braai* doesn’t come from French."]]),
    Q("e6u4-q41","e6u4-l5",2,"Which of these places is typically non-rhotic?",2,[
-     ["Toronto","English in Canada is typically rhotic."],
-     ["Columbus, Ohio","The Midwest is typically rhotic."],
-     ["Auckland","Right. New Zealand English is typically non-rhotic."],
-     ["Dublin","Most accents in Ireland are rhotic."]]),
+     ["Toronto","Toronto is in Canada, and English there is typically rhotic."],
+     ["Columbus, Ohio","Columbus is in the Midwest, and accents there are typically rhotic."],
+     ["Auckland","Auckland is in New Zealand, and English there is typically non-rhotic."],
+     ["Dublin","Dublin is in Ireland, and most Irish accents are rhotic."]]),
    Q("e6u4-q42","e6u4-l5",2,"Which statement about the BATH vowel is the most accurate?",1,[
-     ["It is long in all of the US.","The US has a short vowel."],
-     ["It is typically short in the US and Canada, and long in southern England.","Right. It is also long in many White South African accents. In Australia, *ask* and *bath* are long, and words such as *dance* vary by region."],
-     ["It is the same in every variety in this unit, because they all come from England.","The varieties differ."],
-     ["It is short in southern England.","Southern England has the long vowel."]]),
+     ["It is long in all of the US.","In the US, the BATH vowel is short."],
+     ["It is typically short in the US and Canada, and long in southern England.","Many White South African accents also have the long vowel. In Australia, *ask* and *bath* are long, but words such as *dance* vary by region."],
+     ["It is the same in every variety in this unit, because they all come from England.","The varieties in this unit don’t all have the same BATH vowel."],
+     ["It is short in southern England.","Southern England has a long vowel in BATH words."]]),
    Q("e6u4-q43","e6u4-l5",2,"Why must the racial labels in research on South African English be used with care?",3,[
-     ["They are new words.","They come from the history of apartheid."],
-     ["They are the names of languages, and every speaker uses only one of them.","They are not language names."],
-     ["They are never used by researchers.","Researchers have used them."],
-     ["They come from apartheid history, and they are not sharp.","Right. A variety is a set of features, and not a type of person. Use the words that a person uses about themselves."]]),
+     ["They are new words.","The labels aren’t new. They come from the history of apartheid."],
+     ["They are the names of languages, and every speaker uses only one of them.","The labels aren’t names of languages."],
+     ["They are never used by researchers.","Researchers have used these labels."],
+     ["They come from apartheid history, and they are not sharp.","A variety is a set of features, and not a type of person. When you talk about people, use the words that they use for themselves."]]),
    Q("e6u4-q44","e6u4-l5",3,"Mariya, a student of English interpreting, hears a classmate say, “South African English is too hard to understand.” What is the best response?",2,[
-     ["“You are right. It is hard for everyone.”","Difficulty depends on the listener’s experience."],
-     ["“Do not listen to it again.”","Repeated listening helps."],
-     ["“It was hard for you this time. Listen again, and check words with the speaker.”","Right. Listen for the message first, then for one feature, and check words such as *robot*. The reply places the difficulty with the listener’s experience and gives a plan."],
-     ["“South Africans should change their English so that visitors can understand them.”","Nobody needs to change an accent so that a listener can follow it."]]),
+     ["“You are right. It is hard for everyone.”","How hard an accent is depends on the listener’s experience, so it isn’t the same for everyone."],
+     ["“Do not listen to it again.”","Listening again helps you understand more."],
+     ["“It was hard for you this time. Listen again, and check words with the speaker.”","The classmate needs more experience with this accent, and the reply gives them a plan. They can listen for the message first and then for one feature, and check words such as *robot*."],
+     ["“South Africans should change their English so that visitors can understand them.”","Nobody has to change their accent so that a listener can follow it."]]),
    Q("e6u4-q45","e6u4-l5",3,"A classmate listens to an Auckland speaker and a Sydney speaker and says, “Both are non-rhotic, so the accents are the same.” What is wrong?",0,[
-     ["One feature never defines an accent, and these two differ in others.","Right. For example, they differ in the *kit* vowel, and one speaker is one person. Two accents can share one feature and differ in others."],
-     ["Nothing is wrong.","The conclusion goes beyond the evidence."],
-     ["Both speakers must be rhotic.","The typical pattern for both is non-rhotic."],
-     ["The two speakers are from the same city, so they cannot be compared at all.","They are from different places."]])
+     ["One feature never defines an accent, and these two differ in others.","For example, their *kit* vowels are different. Also, the classmate heard only one person from each city."],
+     ["Nothing is wrong.","The two accents share one feature, but that isn’t enough to say that they’re the same."],
+     ["Both speakers must be rhotic.","Auckland and Sydney speakers are both typically non-rhotic."],
+     ["The two speakers are from the same city, so they cannot be compared at all.","The speakers are from two different cities."]])
   ]
 });
 })();

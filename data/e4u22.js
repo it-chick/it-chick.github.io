@@ -92,22 +92,22 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l1-x9", after:1, type:"mcq", q:"Joon has held citizenship for ten years, but he says: “I still never feel I belong here.” What does Yuval-Davis’s distinction help explain?", options:[
-      {t:"The feeling of belonging and formal membership can differ.", ok:true, why:"Citizenship is one part of the politics of belonging. The feeling of being at home and accepted is another, and it can be missing even with a passport."},
-      {t:"Joon can’t really be a citizen if he doesn’t feel at home.", why:"His legal status is clear. The point is that legal status alone doesn’t create the feeling of belonging."},
-      {t:"Belonging is only a legal question, so his feelings don’t matter.", why:"Yuval-Davis separated the feeling from the politics. Both matter, and the lesson treats feelings as real evidence."},
-      {t:"Joon must have arrived only recently.", why:"He has been a citizen for ten years. The point is that time and a passport don’t always bring the feeling of belonging."}
+      {t:"The feeling of belonging and formal membership can differ.", ok:true, why:"Citizenship is one part of the politics of belonging. Feeling at home and accepted is something else, and a person can miss that feeling even with a passport."},
+      {t:"Joon can’t really be a citizen if he doesn’t feel at home.", why:"Joon is legally a citizen, whatever he feels. But legal status alone doesn’t create the feeling of belonging."},
+      {t:"Belonging is only a legal question, so his feelings don’t matter.", why:"Yuval-Davis separated the feeling of belonging from the politics of belonging. Both matter, and the lesson treats feelings as real evidence."},
+      {t:"Joon must have arrived only recently.", why:"Joon has been a citizen for ten years. Time and a passport don’t always bring the feeling of belonging."}
     ]},
     {id:"e4u22-l1-x2", after:3, type:"mcq", q:"An official report says: “Integration is a two-way process.” What does “two-way” mean here?", options:[
-      {t:"Both newcomers and the receiving society, including its institutions, are expected to adapt.", ok:true, why:"Long-time residents are part of that society too. The EU’s 2004 Common Basic Principles speak of “mutual accommodation by all immigrants and residents”."},
-      {t:"Migrants integrate first, and then, if that succeeds, they may return to their country of origin.", why:"“Two-way” is about who adapts, not about traveling back and forth."},
+      {t:"Both newcomers and the receiving society, including its institutions, are expected to adapt.", ok:true, why:"Long-time residents are part of the society too, so they’re also expected to adapt. The EU’s 2004 Common Basic Principles speak of “mutual accommodation by all immigrants and residents”."},
+      {t:"Migrants integrate first, and then, if that succeeds, they may return to their country of origin.", why:"“Two-way” tells you who is expected to adapt. It has nothing to do with traveling back and forth."},
       {t:"There are exactly two routes to integration: work or study.", why:"The phrase doesn’t count routes. Integration covers many domains, from jobs and housing to rights and social ties."},
-      {t:"Two governments, the origin and the destination, share responsibility for integration.", why:"Origin countries can matter, but “two-way” refers to the newcomers and the society they join."}
+      {t:"Two governments, the origin and the destination, share responsibility for integration.", why:"Countries of origin can matter, but “two-way” refers to the newcomers and the society they join."}
     ]},
     {id:"e4u22-l1-x3", after:5, type:"match", q:"Match each of Ager and Strang’s integration levels to an example.", pairs:[
-      ["Markers and means","Hana finds a job that uses her nursing qualification","Employment, housing, education and health are both signs of integration and means to it."],
-      ["Social connections","Mateo joins a local football team and makes friends from many backgrounds","Ties with people from other groups are “bridges”, one of the three kinds of social connection."],
-      ["Facilitators","Rodrigo studies at a Japanese language school and learns local customs","Language and cultural knowledge help people integrate in other domains. So do safety and stability."],
-      ["Foundation","Elif gains permanent residence and the right to vote locally","Rights and citizenship are the base that the framework places under everything else."]
+      ["Markers and means","Hana finds a job that uses her nursing qualification","Hana’s job is in the employment domain. Ager and Strang see employment, housing, education and health both as signs of integration and as ways to reach it."],
+      ["Social connections","Mateo joins a local football team and makes friends from many backgrounds","Mateo’s team connects him with people from other groups. These ties are called “bridges”, and they’re one of the three kinds of social connection."],
+      ["Facilitators","Rodrigo studies at a Japanese language school and learns local customs","Rodrigo is gaining language and cultural knowledge, which help people integrate in other domains. Safety and stability are facilitators too."],
+      ["Foundation","Elif gains permanent residence and the right to vote locally","Elif has gained rights. The framework places rights and citizenship at the base, under everything else."]
     ]},
     {id:"e4u22-l1-x8", after:7, type:"explain", q:"A doctor trained abroad moves to a new country. Explain how classic assimilation and integration as a two-way process answer the question ‘who adapts to whom?’ in her case.", size:"3–4 sentences", model:"Classic assimilation expects one-way change. The newcomer learns the language, adopts local customs and blends into the majority, while the society itself stays much the same. Integration as a two-way process, as in the EU’s 2004 Common Basic Principles, expects both sides to change. The doctor might learn the language and local medical rules. Institutions might translate key information and recognize her qualifications, so she can work as a doctor and not in a lower-skilled job. Integration can also be uneven across domains. She might do well at work but be isolated socially.", points:["Describes assimilation as one-way change by the newcomer", "Describes integration as two-way change", "Gives something the doctor does and something institutions do", "Notes that integration can be uneven, or names a critique"]}
    ],
@@ -210,30 +210,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l6-x1", after:1, type:"mcq", q:"After riots in several English towns in 2001, Ted Cantle’s review described communities living “parallel lives”. What did he mean?", options:[
-      {t:"Groups living side by side with little contact between them", ok:true, why:"The phrase described separate communities whose members rarely met. Critics of multiculturalism used it to argue that recognition of groups can encourage separation."},
-      {t:"People living in two countries at the same time", why:"That describes lives that span borders, which a later lesson covers. Cantle was describing separation inside English towns."},
-      {t:"Newcomers copying the majority’s way of life", why:"That is closer to assimilation. “Parallel” lives don’t meet."},
-      {t:"Equal rights for all residents", why:"Equal rights are a goal of several models. The phrase pointed to a problem: little contact between groups."}
+      {t:"Groups living side by side with little contact between them", ok:true, why:"Cantle was describing separate communities whose members rarely met. Critics of multiculturalism used the phrase to argue that recognizing groups can encourage separation."},
+      {t:"People living in two countries at the same time", why:"Living in two countries at once is a different topic, which a later lesson covers. Cantle was describing separation inside English towns."},
+      {t:"Newcomers copying the majority’s way of life", why:"Copying the majority’s way of life is closer to assimilation. Lives that are “parallel” don’t meet."},
+      {t:"Equal rights for all residents", why:"Several models aim for equal rights. Cantle’s phrase described a problem, which was that the groups had little contact with each other."}
     ]},
     {id:"e4u22-l1-x4", after:3, type:"mcq", q:"Leaders in some European countries said multiculturalism had failed. Banting and Kymlicka counted the actual laws and programs. What did they find for 1980 to 2010?", options:[
-      {t:"Policies mostly held steady or grew, with some exceptions.", ok:true, why:"This was true in most Western democracies, with exceptions such as the Netherlands. The index tracked laws and programs and found the “retreat” was clearer in speeches than in policy."},
-      {t:"Every country studied abolished all its multicultural policies.", why:"The index found the opposite in most countries: policies largely stayed or expanded."},
-      {t:"Multicultural policies existed only in Canada.", why:"Canada was first, in 1971. But Australia and many other democracies also adopted such policies."},
-      {t:"It showed that multiculturalism causes higher crime.", why:"The index measures policies, not crime. It can’t show causes of that kind, and the lesson made no such claim."}
+      {t:"Policies mostly held steady or grew, with some exceptions.", ok:true, why:"This was true in most Western democracies, with exceptions such as the Netherlands. The index tracked laws and programs, and it showed that the “retreat” was clearer in speeches than in policy."},
+      {t:"Every country studied abolished all its multicultural policies.", why:"The index found the opposite in most countries, where the policies largely stayed or expanded."},
+      {t:"Multicultural policies existed only in Canada.", why:"Canada was the first, in 1971, but Australia and many other democracies also adopted multicultural policies."},
+      {t:"It showed that multiculturalism causes higher crime.", why:"The index measures policies, so it can’t tell us what causes crime. The lesson didn’t make that claim either."}
     ]},
     {id:"e4u22-l6-x2", after:5, type:"mcq", q:"In France, official data mostly do not record ethnic origin. Why do critics say this makes unfair treatment harder to fight?", options:[
-      {t:"Without data on ethnic origin, unequal treatment of a group is hard to show.", ok:true, why:"To prove unequal treatment, you usually need to compare groups. Supporters reply that not recording ethnicity treats everyone as equal citizens."},
-      {t:"Because the French model bans all anti-discrimination laws and the courts that enforce them", why:"France has laws against discrimination. The critics’ point is about how hard it is to measure it, not about the laws."},
-      {t:"Because the model requires newcomers to pass tests", why:"That is civic integration. The French model is about treating each person as a citizen, without counting ethnic groups."},
-      {t:"Because it funds too many community organizations", why:"Paying for groups’ own clubs is a multicultural step. The French model does not give groups an official place."}
+      {t:"Without data on ethnic origin, unequal treatment of a group is hard to show.", ok:true, why:"To prove unequal treatment, you usually need to compare groups, and that takes data. Supporters reply that not recording ethnicity treats everyone as equal citizens."},
+      {t:"Because the French model bans all anti-discrimination laws and the courts that enforce them", why:"France does have laws against discrimination. The critics say that discrimination is hard to measure there."},
+      {t:"Because the model requires newcomers to pass tests", why:"Tests for newcomers belong to civic integration. The French model is about treating each person as a citizen, without counting ethnic groups."},
+      {t:"Because it funds too many community organizations", why:"Paying for groups’ own clubs is a multicultural policy. The French model doesn’t give groups an official place."}
     ]},
     {id:"e4u22-l1-x1", after:7, type:"sort", q:"Which model does each policy statement fit best?", buckets:["Assimilation","Multiculturalism","Interculturalism"], items:[
-      {t:"“Newcomers should leave their old ways behind and become like everyone else.”", b:0, why:"The expectation is one-way: newcomers change and the society does not. This is the classic assimilation picture."},
-      {t:"“The state pays for each group’s own clubs and language classes.”", b:1, why:"Multicultural policy aims to recognize and support distinct cultures in public."},
-      {t:"“City projects bring residents of all backgrounds together, in one shared language.”", b:2, why:"The stress on contact, mixing and a shared civic core is what defines interculturalism."},
-      {t:"“Only the majority language may be used in schools.”", b:0, why:"The rule pushes everyone into the main language and culture. This is assimilation forced by law."},
-      {t:"“Radio shows in several groups’ languages get public money.”", b:1, why:"Public money for each group’s own language is a typical multicultural step."},
-      {t:"“Public spaces are designed so that different groups meet and talk.”", b:2, why:"This fits the Council of Europe’s Intercultural Cities program. It treats diversity as an advantage and wants groups to meet."}
+      {t:"“Newcomers should leave their old ways behind and become like everyone else.”", b:0, why:"Only the newcomers are expected to change here, while the society stays the same. This is the classic picture of assimilation."},
+      {t:"“The state pays for each group’s own clubs and language classes.”", b:1, why:"The state is supporting each group’s own culture. Multicultural policy aims to recognize and support distinct cultures in public life."},
+      {t:"“City projects bring residents of all backgrounds together, in one shared language.”", b:2, why:"Interculturalism puts the stress on contact, mixing and a shared civic core. This project brings people together in one shared language."},
+      {t:"“Only the majority language may be used in schools.”", b:0, why:"This rule pushes everyone into the majority’s language and culture, so it’s assimilation forced by law."},
+      {t:"“Radio shows in several groups’ languages get public money.”", b:1, why:"Giving public money to media in each group’s own language is a typical multicultural policy."},
+      {t:"“Public spaces are designed so that different groups meet and talk.”", b:2, why:"These spaces fit the Council of Europe’s Intercultural Cities program, which treats diversity as an advantage and wants groups to meet."}
     ]}
    ],
    apply:{
@@ -321,37 +321,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l1-x7", after:0, type:"sort", q:"Is each one a measure of **policies**, of **outcomes**, or of **feelings and relationships**? Sort them.", buckets:["Policies","Outcomes","Feelings and relationships"], items:[
-      {t:"Whether long-term residents may vote in local elections", b:0, why:"A rule set by law: a policy measure, like those MIPEX scores."},
-      {t:"The employment rate of migrants compared with the native-born", b:1, why:"What actually happens in the labor market: an outcome."},
-      {t:"The share of migrants who say they feel at home in their neighborhood", b:2, why:"A survey of how people feel: belonging."},
-      {t:"How long it takes, by law, to become eligible for citizenship", b:0, why:"A legal requirement, so it is a policy measure."},
-      {t:"School results of children of migrants", b:1, why:"An educational outcome."},
-      {t:"How many friends from other backgrounds people report having", b:2, why:"Social connections (Ager and Strang’s “bridges”) reported by people themselves."}
+      {t:"Whether long-term residents may vote in local elections", b:0, why:"Voting rights are set by law, so this measures a policy, as the MIPEX scores do."},
+      {t:"The employment rate of migrants compared with the native-born", b:1, why:"An employment rate shows what actually happens in the labor market, so it measures an outcome."},
+      {t:"The share of migrants who say they feel at home in their neighborhood", b:2, why:"This survey asks people whether they feel at home, so it measures feelings of belonging."},
+      {t:"How long it takes, by law, to become eligible for citizenship", b:0, why:"The waiting time for citizenship is a legal requirement, so this measures a policy."},
+      {t:"School results of children of migrants", b:1, why:"School results show how the children are actually doing in education, so they’re an outcome."},
+      {t:"How many friends from other backgrounds people report having", b:2, why:"People are reporting their own social connections here. Ager and Strang call friendships with people from other groups “bridges”."}
     ]},
-    {id:"e4u22-l7-x1", after:1, type:"number", q:"In an imaginary town, 900 of 1,500 working-age migrants have a job. What is their employment rate, in percent?", answer:60, tol:0, unit:"%", why:"900 ÷ 1,500 × 100 = **60%**.", wrongs:[
-      {v:40, tol:0, why:"40% is the share **without** a job (600 of 1,500). The employment rate counts people with a job."},
-      {v:166.7, tol:0.1, why:"You divided the wrong way: 1,500 ÷ 900. Put the people with a job on top: 900 ÷ 1,500."}
+    {id:"e4u22-l7-x1", after:1, type:"number", q:"In an imaginary town, 900 of 1,500 working-age migrants have a job. What is their employment rate, in percent?", answer:60, tol:0, unit:"%", why:"Divide the people with a job by all working-age migrants: 900 ÷ 1,500 × 100 = **60%**.", wrongs:[
+      {v:40, tol:0, why:"40% is the share of people **without** a job (600 of 1,500). The employment rate counts the people who have one."},
+      {v:166.7, tol:0.1, why:"You divided 1,500 by 900. Put the people with a job on top: 900 ÷ 1,500."}
     ], hint2:"Divide the people with a job by all working-age migrants, then multiply by 100."},
-    {id:"e4u22-l7-x2", after:1, type:"number", q:"In an imaginary country, 62% of working-age migrants and 78% of working-age native-born people have a job. What is the gap, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract the two rates: 78 − 62 = **16 percentage points**.", wrongs:[
-      {v:20.5, tol:0.1, why:"You worked out a relative difference (16 ÷ 78 × 100). The question asks for the gap in percentage points: just subtract."},
-      {v:140, tol:0, why:"You added the two rates. A gap is the difference: 78 − 62."}
+    {id:"e4u22-l7-x2", after:1, type:"number", q:"In an imaginary country, 62% of working-age migrants and 78% of working-age native-born people have a job. What is the gap, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract one rate from the other: 78 − 62 = **16 percentage points**.", wrongs:[
+      {v:20.5, tol:0.1, why:"You worked out a relative difference (16 ÷ 78 × 100). For a gap in percentage points, you only need to subtract."},
+      {v:140, tol:0, why:"You added the two rates. To find the gap, subtract: 78 − 62."}
     ], hint2:"Subtract the smaller rate from the larger one."},
     {id:"e4u22-l1-x6", after:2, type:"mcq", q:"Suppose a study reports that a country has strong anti-discrimination laws but that migrants with foreign degrees earn much less than similar native-born workers. Which conclusion is best supported?", options:[
-      {t:"Policies and outcomes can diverge.", ok:true, why:"Researchers need to look at how laws work in practice, for example how foreign qualifications are recognized. A good policy score doesn’t guarantee good outcomes; the gap points to something worth investigating."},
-      {t:"The anti-discrimination laws must be causing the pay gap.", why:"Nothing in the study links the laws to the gap. Treating a co-occurrence as a cause is the [[correlation]]–[[causation]] mistake."},
-      {t:"The pay gap proves migrants are less skilled.", why:"Similar workers are being compared, and the gap could come from non-recognition of degrees, discrimination or networks. The data alone can’t show lower skill."},
-      {t:"Outcome data are useless; only policy indexes matter.", why:"Both are needed. Outcome data reveal problems that policy scores alone would hide."}
+      {t:"Policies and outcomes can diverge.", ok:true, why:"A good policy score doesn’t guarantee good outcomes. Researchers also need to look at how laws work in practice, for example how foreign qualifications are recognized, and a gap like this one is worth investigating."},
+      {t:"The anti-discrimination laws must be causing the pay gap.", why:"The study doesn’t link the laws to the pay gap. If you assume that one thing causes another because they appear together, you’re confusing [[correlation]] with [[causation]]."},
+      {t:"The pay gap proves migrants are less skilled.", why:"The study compares similar workers. The gap could come from discrimination, from networks or from degrees that aren’t recognized, so these data alone can’t show lower skill."},
+      {t:"Outcome data are useless; only policy indexes matter.", why:"We need both. Outcome data can show problems that you wouldn’t see from policy scores alone."}
     ]},
     {id:"e4u22-l1-x5", after:5, type:"spot", q:"Aiko wrote this paragraph for a class discussion. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Canada adopted multiculturalism as official policy in 1971.", flag:false, why:"Accurate: Canada was the first country to do so."},
+      {t:"Canada adopted multiculturalism as official policy in 1971.", flag:false, why:"This claim is accurate. Canada was the first country to adopt multiculturalism as official policy."},
       " ",
-      {t:"Integration models were developed with every region of the world in mind.", flag:true, why:"Misleading. The classic models were mostly developed in Europe, North America and Australia, in countries expecting settlement. They fit poorly where most migration is temporary, as in several Gulf states."},
+      {t:"Integration models were developed with every region of the world in mind.", flag:true, why:"This is misleading. The classic models were mostly developed in Europe, North America and Australia, where people were expected to settle. They fit poorly where most migration is temporary, as in several Gulf states."},
       " ",
-      {t:"Some countries make newcomers pass a test on the language and the rules of the country before they can stay for good.", flag:false, why:"Accurate. Several European countries, for example Germany and the Netherlands, use courses or tests."},
+      {t:"Some countries make newcomers pass a test on the language and the rules of the country before they can stay for good.", flag:false, why:"This claim is accurate. Several European countries, for example Germany and the Netherlands, use courses or tests."},
       " ",
-      {t:"Integration is purely about whether migrants adopt local culture.", flag:true, why:"Inaccurate. Jobs, housing, health, rights, social ties and discrimination are all part of integration."},
+      {t:"Integration is purely about whether migrants adopt local culture.", flag:true, why:"This is inaccurate. Jobs, housing, health, rights, social ties and discrimination are all part of integration too."},
       " Researchers ",
-      {t:"distinguish integration policies from integration outcomes.", flag:false, why:"Accurate. A policy index such as MIPEX measures laws. Outcome indicators measure jobs, income, education and so on."}
+      {t:"distinguish integration policies from integration outcomes.", flag:false, why:"This claim is accurate. A policy index such as MIPEX measures laws, while outcome indicators measure things like jobs, income and education."}
     ]}
    ],
    apply:{
@@ -461,34 +461,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l2-x8", after:0, type:"mcq", q:"A bakery in a town starts selling the bread of a newcomer family, and many long-time residents now buy it every week. Which part of the 1936 definition of acculturation does this show?", options:[
-      {t:"Contact can change the receiving group as well as the newcomers.", ok:true, why:"The definition speaks of changes in “either or both groups”. Here the long-time residents’ habits change."},
-      {t:"Acculturation only affects people who move.", why:"The 1936 definition says the opposite: either or both groups can change."},
-      {t:"This is culture shock.", why:"Culture shock is the short-term confusion of a new place. Here a lasting habit is changing in the receiving town."},
-      {t:"This shows that only newcomers change.", why:"Here it is the long-time residents whose habits change."}
+      {t:"Contact can change the receiving group as well as the newcomers.", ok:true, why:"The definition speaks of changes in “either or both groups”. In this town, the long-time residents have changed what they buy."},
+      {t:"Acculturation only affects people who move.", why:"The 1936 definition says that either group or both groups can change, so acculturation can also affect people who never moved."},
+      {t:"This is culture shock.", why:"Culture shock is the short-term confusion that people feel in a new place. In this town, the residents have taken on a lasting new habit."},
+      {t:"This shows that only newcomers change.", why:"In this example, the long-time residents are the ones whose habits change."}
     ]},
     {id:"e4u22-l2-x1", after:3, type:"sort", q:"Place each person’s situation in Berry’s grid.", buckets:["Integration","Assimilation","Separation","Marginalization"], items:[
-      {t:"Tomás speaks Portuguese at home, plays in a community band from his parents’ region and also captains his workplace’s mixed football team.", b:0, why:"He keeps his heritage culture and takes an active part in the wider society: both answers are “yes”."},
-      {t:"Mei has stopped speaking her first language, even with her parents, and says she wants to be “just like everyone else here”.", b:1, why:"She gives up the heritage culture and orients fully to the wider society."},
-      {t:"An older woman lives and works only within her own language community. She avoids contact with the wider society.", b:2, why:"This is separation: keeping the heritage culture, with little contact with the wider society."},
-      {t:"A young woman feels rejected by the wider society because of discrimination. She also feels distant from her parents’ culture.", b:3, why:"Little connection to either culture is marginalization. Note it is driven here by rejection, not choice."}
+      {t:"Tomás speaks Portuguese at home, plays in a community band from his parents’ region and also captains his workplace’s mixed football team.", b:0, why:"Tomás keeps his heritage culture and also takes an active part in the wider society, so the answer to both of Berry’s questions is “yes”."},
+      {t:"Mei has stopped speaking her first language, even with her parents, and says she wants to be “just like everyone else here”.", b:1, why:"Mei is giving up her heritage culture and turning fully toward the wider society."},
+      {t:"An older woman lives and works only within her own language community. She avoids contact with the wider society.", b:2, why:"She keeps her heritage culture but has little contact with the wider society. Berry calls this separation."},
+      {t:"A young woman feels rejected by the wider society because of discrimination. She also feels distant from her parents’ culture.", b:3, why:"She has little connection to either culture, which Berry calls marginalization. Notice that she didn’t choose this: she was rejected."}
     ]},
     {id:"e4u22-l2-x2", after:5, type:"mcq", q:"According to Berry, why can’t a newcomer always “choose” integration?", options:[
-      {t:"Because the wider society must also accept it.", ok:true, why:"Integration needs the wider society to accept people who keep their heritage while taking part. If the society demands assimilation or excludes them, the option is not really open."},
-      {t:"Because integration is only possible for people who arrived as children.", why:"Berry’s model applies to people of all ages; age at arrival can matter, but it isn’t the reason given."},
-      {t:"Because integration is a legal status that only governments can grant.", why:"In Berry’s model, integration is a psychological strategy. It is not a legal status like citizenship."},
-      {t:"Because people must first pass through separation and marginalization.", why:"The model doesn’t describe fixed stages; the four strategies are alternatives, not steps."}
+      {t:"Because the wider society must also accept it.", ok:true, why:"For integration, the wider society has to accept people who take part while keeping their heritage. If it demands assimilation or shuts them out, that option isn’t really open."},
+      {t:"Because integration is only possible for people who arrived as children.", why:"Berry’s model applies to people of all ages. Age at arrival can matter, but it isn’t the reason he gives."},
+      {t:"Because integration is a legal status that only governments can grant.", why:"Berry uses “integration” for a psychological strategy. It isn’t a legal status like citizenship."},
+      {t:"Because people must first pass through separation and marginalization.", why:"Berry’s model has no fixed stages. The four strategies are alternatives, so nobody has to pass through one to reach another."}
     ]},
     {id:"e4u22-l2-x9", after:5, type:"match", q:"Match each strategy of the wider society to the individual strategy Berry paired it with.", pairs:[
-      ["Melting pot","Assimilation","When a society wants everyone to blend in, the person’s matching path is to blend in too."],
-      ["Segregation","Separation","When society forces groups apart, the matching individual strategy is separation."],
-      ["Exclusion","Marginalization","When society pushes people to the margins, the result is marginalization."],
-      ["Multiculturalism","Integration","When society supports keeping heritage while taking part, integration becomes possible."]
+      ["Melting pot","Assimilation","A melting pot society wants everyone to blend in, and a person who assimilates does that."],
+      ["Segregation","Separation","Segregation means that society forces groups apart. The matching strategy for the individual is separation."],
+      ["Exclusion","Marginalization","When society pushes people out to its margins, Berry calls the result for the individual marginalization."],
+      ["Multiculturalism","Integration","A multicultural society supports people who keep their heritage while taking part, and that makes integration possible."]
     ]},
     {id:"e4u22-l2-x10", after:9, type:"mcq", q:"A report labels one woman “separated” after asking only about her home life. Which critique of Berry’s model does this ignore?", options:[
-      {t:"Strategies can differ from one area of life to another.", ok:true, why:"She may keep her heritage culture at home but take a full part in the wider society at work. One label from one area can mislead."},
-      {t:"Acculturation only changes the receiving society.", why:"That isn’t a critique of the model; the 1936 definition says either or both groups can change."},
-      {t:"The model has no categories at all.", why:"It has four. The critique is that one category is applied to a whole life."},
-      {t:"Acculturative stress never happens.", why:"Researchers do describe acculturative stress. It isn’t the problem with this report."}
+      {t:"Strategies can differ from one area of life to another.", ok:true, why:"She may keep her heritage culture at home but take a full part in the wider society at work. If you label her after looking at only one area of life, you can get a false picture."},
+      {t:"Acculturation only changes the receiving society.", why:"The 1936 definition says that either or both groups can change, so this claim is wrong, and it isn’t a critique of Berry’s model."},
+      {t:"The model has no categories at all.", why:"Berry’s model has four categories. Critics complain that a single category gets applied to a person’s whole life."},
+      {t:"Acculturative stress never happens.", why:"Researchers do describe acculturative stress, but it has nothing to do with the problem in this report."}
     ]}
    ],
    apply:{
@@ -592,35 +592,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l2-x3", after:0, type:"match", q:"Match each term to the person it describes.", pairs:[
-      ["First generation","Ana, who moved to a new country at 30 for work","People who migrated themselves as adults are the first generation."],
-      ["1.5 generation","Oluwaseun, born abroad, who arrived aged 8 with his parents","Children who were born abroad and arrived young are often called the 1.5 generation."],
-      ["Second generation","Fatima, born in the country her parents moved to","Born in the destination to immigrant parents: the second generation."],
-      ["Third generation","Kenji, whose grandparents migrated and whose parents were born locally","Grandchildren of migrants, whose parents were born locally, are usually called the third generation."]
+      ["First generation","Ana, who moved to a new country at 30 for work","Ana was an adult when she migrated herself, so she belongs to the first generation."],
+      ["1.5 generation","Oluwaseun, born abroad, who arrived aged 8 with his parents","Oluwaseun was born abroad but arrived as a young child. Children like him are often called the 1.5 generation."],
+      ["Second generation","Fatima, born in the country her parents moved to","Fatima was born in the destination country to immigrant parents, so she belongs to the second generation."],
+      ["Third generation","Kenji, whose grandparents migrated and whose parents were born locally","Kenji’s grandparents migrated and his parents were born locally. Grandchildren of migrants like him are usually called the third generation."]
     ]},
     {id:"e4u22-l2-x4", after:4, type:"mcq", q:"In Portes and Zhou’s theory, what mainly decides which of the three paths the children of immigrants take?", options:[
-      {t:"The mode of incorporation and parents’ resources", ok:true, why:"The mode of incorporation means policy, the wider society’s reception and the co-ethnic community; local conditions matter too. The theory explains paths by structural conditions and reception, not by any group’s character."},
-      {t:"How hard each child works, and nothing else", why:"Effort matters to individuals, but the theory’s point is that conditions outside the child shape the paths available."},
-      {t:"The children’s genes", why:"Nothing in the theory is biological; it is about social conditions."},
-      {t:"Whether the parents speak the local language perfectly on arrival", why:"Parents’ resources matter. But the theory stresses reception, policy, discrimination and community. It does not stress one skill."}
+      {t:"The mode of incorporation and parents’ resources", ok:true, why:"The mode of incorporation covers policy, how the wider society receives people, and the co-ethnic community. Local conditions matter too. The theory explains the paths by these conditions, never by a group’s character."},
+      {t:"How hard each child works, and nothing else", why:"Effort matters for each child, but the theory says that conditions outside the child shape which paths are open."},
+      {t:"The children’s genes", why:"The theory is about social conditions. It has no biological part."},
+      {t:"Whether the parents speak the local language perfectly on arrival", why:"Parents’ resources do matter, but the theory stresses reception, policy, discrimination and community. It doesn’t depend on one skill."}
     ]},
     {id:"e4u22-l2-x7", after:6, type:"explain", q:"Two children of immigrants grow up in the same country but follow very different paths. Explain Portes and Zhou’s segmented assimilation theory, and what it says decides the path.", size:"4–5 sentences", model:"Portes and Zhou (1993) argued that the old picture of steady, upward assimilation didn’t fit everyone. They described three paths. The first is upward assimilation into the middle-class mainstream. The second is downward assimilation into persistent poverty, for some young people facing discrimination, poor schools and few good jobs. The third is upward mobility while keeping the parents’ community’s values and support. What decides the path is mainly the mode of incorporation. This means how government policy treats the group, how the wider society receives it (including racism), and how strong the co-ethnic community is. Critics such as Alba and Nee argued that most children of immigrants in the United States were moving up.", points:["Describes the three paths", "Names the mode of incorporation", "Gives factors in it, such as policy, reception and community", "Mentions a critique or that conditions matter more than ‘culture’"]},
     {id:"e4u22-l2-x5", after:7, type:"order", q:"Put these contributions in time order, earliest first.", items:[
-      {t:"Redfield, Linton and Herskovits define acculturation", why:"1936: the classic anthropological definition."},
-      {t:"Portes and Zhou publish “The New Second Generation” on segmented assimilation", why:"1993, in the *Annals of the American Academy of Political and Social Science*."},
-      {t:"Berry publishes “Immigration, Acculturation, and Adaptation”", why:"1997, in *Applied Psychology*."},
-      {t:"Portes and Rumbaut publish *Legacies*, naming selective acculturation", why:"2001, based on their survey of children of immigrants."},
-      {t:"Alba and Nee publish *Remaking the American Mainstream*", why:"2003: their revised view of assimilation, in which the mainstream itself changes."}
+      {t:"Redfield, Linton and Herskovits define acculturation", why:"They published this in 1936. It’s the classic definition from anthropology."},
+      {t:"Portes and Zhou publish “The New Second Generation” on segmented assimilation", why:"This came out in 1993, in the *Annals of the American Academy of Political and Social Science*."},
+      {t:"Berry publishes “Immigration, Acculturation, and Adaptation”", why:"Berry’s article appeared in 1997, in *Applied Psychology*."},
+      {t:"Portes and Rumbaut publish *Legacies*, naming selective acculturation", why:"*Legacies* came out in 2001 and was based on their survey of children of immigrants."},
+      {t:"Alba and Nee publish *Remaking the American Mainstream*", why:"This book is from 2003. In their revised view of assimilation, the mainstream itself changes too."}
     ]},
     {id:"e4u22-l2-x6", after:7, type:"spot", q:"A blog post summarizes research on the second generation. Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Segmented assimilation theory describes several possible paths for children of immigrants.", flag:false, why:"Accurate: Portes and Zhou described three main paths."},
+      {t:"Segmented assimilation theory describes several possible paths for children of immigrants.", flag:false, why:"This claim is accurate. Portes and Zhou described three main paths."},
       " ",
-      {t:"It shows that some immigrant cultures are simply unsuited to success.", flag:true, why:"Misleading. The theory explains outcomes by conditions such as reception, discrimination, policy and resources. It does not say that cultures are unsuited."},
+      {t:"It shows that some immigrant cultures are simply unsuited to success.", flag:true, why:"This is misleading. The theory explains outcomes by conditions such as reception, discrimination, policy and resources. It doesn’t say that any culture is unsuited to success."},
       " ",
-      {t:"European studies found that children of Turkish background did equally well in every country.", flag:true, why:"Inaccurate. The TIES studies found large differences between countries, linked to institutions such as school tracking."},
+      {t:"European studies found that children of Turkish background did equally well in every country.", flag:true, why:"This is inaccurate. The TIES studies found large differences between countries, linked to institutions such as school tracking."},
       " ",
-      {t:"Laws on citizenship at birth affect whether these children are citizens of the country they grow up in.", flag:false, why:"Accurate: under jus soli they are usually citizens at birth; under jus sanguinis they may not be."},
+      {t:"Laws on citizenship at birth affect whether these children are citizens of the country they grow up in.", flag:false, why:"This claim is accurate. Under jus soli, these children are usually citizens at birth, but under jus sanguinis they may not be."},
       " Finally, ",
-      {t:"many second-generation people have never migrated themselves.", flag:false, why:"Accurate: they were born in the country their parents moved to."}
+      {t:"many second-generation people have never migrated themselves.", flag:false, why:"This claim is accurate, because they were born in the country their parents moved to."}
     ]}
    ],
    apply:{
@@ -722,28 +722,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l3-x2", after:1, type:"mcq", q:"Which description fits Glick Schiller, Basch and Szanton Blanc’s idea of transnationalism?", options:[
-      {t:"Migrants build social fields linking their countries of origin and settlement.", ok:true, why:"That is close to their 1992 definition: migrants live in social fields that span the two countries."},
-      {t:"Migrants cut all ties with their country of origin to fit into their new society.", why:"That is the “uprooted” picture that transnationalism challenged."},
-      {t:"Migrants move repeatedly between many countries without settling anywhere.", why:"Some do, but transnationalism is about ties spanning places, which also includes people who settle in one place."},
-      {t:"Governments sign agreements to manage migration between two countries.", why:"Agreements between states are migration governance. Transnationalism looks at the social fields that migrants themselves build."}
+      {t:"Migrants build social fields linking their countries of origin and settlement.", ok:true, why:"Their 1992 definition is close to this. It says that migrants live in social fields that span the two countries."},
+      {t:"Migrants cut all ties with their country of origin to fit into their new society.", why:"In this older view, migrants were “uprooted”. The idea of transnationalism challenged it."},
+      {t:"Migrants move repeatedly between many countries without settling anywhere.", why:"Some migrants do this, but transnationalism is about ties between places. People who settle in one place can have such ties too."},
+      {t:"Governments sign agreements to manage migration between two countries.", why:"Agreements between states are part of migration governance. Transnationalism looks at the social fields that migrants build themselves."}
     ]},
     {id:"e4u22-l3-x1", after:2, type:"sort", q:"What kind of transnational tie does each example show?", buckets:["Economic","Political","Social and cultural"], items:[
-      {t:"Hamid sends part of his wages to pay for his brother’s university fees back home.", b:0, why:"Sending money is an economic tie: a remittance."},
-      {t:"Diego votes at his country’s consulate in a national election.", b:1, why:"Voting from abroad is political participation across borders."},
-      {t:"A family holds a wedding with relatives joining by video from three countries.", b:2, why:"Family rituals and communication across borders are social and cultural ties."},
-      {t:"Migrants from one town lobby the mayor back home to repair the town’s road.", b:1, why:"Pressing officials in the place of origin is a political tie, even when the goal is a local project."},
-      {t:"Noor runs a small business importing tea from her parents’ region.", b:0, why:"Trade linking two countries is an economic tie."},
-      {t:"Members of a religious community in two countries share teachers and online services.", b:2, why:"Religious networks are a social and cultural tie."}
+      {t:"Hamid sends part of his wages to pay for his brother’s university fees back home.", b:0, why:"Hamid is sending a remittance, and sending money is an economic tie."},
+      {t:"Diego votes at his country’s consulate in a national election.", b:1, why:"Diego is taking part in politics across a border by voting from abroad, so this is a political tie."},
+      {t:"A family holds a wedding with relatives joining by video from three countries.", b:2, why:"Family rituals and video calls across borders are social and cultural ties."},
+      {t:"Migrants from one town lobby the mayor back home to repair the town’s road.", b:1, why:"They’re putting pressure on an official in their place of origin. That makes it a political tie, even though the goal is a local road."},
+      {t:"Noor runs a small business importing tea from her parents’ region.", b:0, why:"Noor’s business is trade between two countries, so this is an economic tie."},
+      {t:"Members of a religious community in two countries share teachers and online services.", b:2, why:"A religious network that links people in two countries is a social and cultural tie."}
     ]},
-    {id:"e4u22-l3-x9", after:4, type:"number", q:"Under a 3x1 matching scheme, the federal, state and city governments each add one peso for every peso migrants give. A hometown association raises 30,000 pesos for a clinic. How much money does the project have in total, in pesos?", answer:120000, tol:0, unit:"pesos", why:"The migrants’ 30,000 plus three matches of 30,000: 4 × 30,000 = **120,000 pesos**.", wrongs:[
-      {v:90000, tol:0, why:"90,000 is only the three government matches (3 × 30,000). Add the migrants’ own 30,000."},
-      {v:60000, tol:0, why:"That counts only one match. In a 3x1 scheme, three levels of government each add the same amount."}
+    {id:"e4u22-l3-x9", after:4, type:"number", q:"Under a 3x1 matching scheme, the federal, state and city governments each add one peso for every peso migrants give. A hometown association raises 30,000 pesos for a clinic. How much money does the project have in total, in pesos?", answer:120000, tol:0, unit:"pesos", why:"The migrants give 30,000, and three levels of government each add another 30,000: 4 × 30,000 = **120,000 pesos**.", wrongs:[
+      {v:90000, tol:0, why:"You counted only what the three governments add (3 × 30,000 = 90,000). Now add the migrants’ own 30,000."},
+      {v:60000, tol:0, why:"You counted only one government’s share. In a 3x1 scheme, three levels of government each add the same amount."}
     ], hint2:"Count four equal shares: the migrants plus three governments."},
     {id:"e4u22-l3-x3", after:5, type:"mcq", q:"Which of these is a **social remittance** in Levitt’s sense? Choose all that apply.", options:[
-      {t:"A woman back from abroad gets her village’s women’s group to keep written notes of each meeting and to elect someone to look after its money.", ok:true, why:"A new way of organizing is a “system of practice”, one of Levitt’s types."},
-      {t:"A migrant’s time abroad changes his family’s views on daughters going to college.", ok:true, why:"Changed ideas and values are “normative structures”."},
-      {t:"A migrant sends money every month to pay for his mother’s medicine.", why:"That is money sent home. Social remittances are ideas, ways of doing things, and contacts."},
-      {t:"A returnee uses contacts she made abroad to help her town’s cooperative find buyers.", ok:true, why:"Connections and status gained abroad are social capital, Levitt’s third type."}
+      {t:"A woman back from abroad gets her village’s women’s group to keep written notes of each meeting and to elect someone to look after its money.", ok:true, why:"The women’s group now has a new way of organizing itself. Levitt calls this type of social remittance a “system of practice”."},
+      {t:"A migrant’s time abroad changes his family’s views on daughters going to college.", ok:true, why:"The family’s ideas and values have changed. Levitt calls these “normative structures”."},
+      {t:"A migrant sends money every month to pay for his mother’s medicine.", why:"This migrant is sending money, which is an ordinary remittance. Social remittances are ideas, ways of doing things, and contacts."},
+      {t:"A returnee uses contacts she made abroad to help her town’s cooperative find buyers.", ok:true, why:"Her contacts are social capital, which is Levitt’s third type. It covers connections and status that people gain abroad."}
     ]},
     {id:"e4u22-l3-x8", after:7, type:"explain", q:"Explain what a transnational social field is, and why someone who has never migrated can still be part of one.", size:"3–5 sentences", model:"In 1992 Glick Schiller, Basch and Szanton Blanc argued that many migrants don’t make a clean break. They build lives that span several societies at once. A transnational social field is a web of relationships, money, information, duties and organizations that spans borders. People in the field need not move at all. A teenager is part of the field too if an aunt abroad pays her school fees, talks with her every week and takes part in her family’s decisions. Transnationalism changes the question from whether migrants have left one society and joined another to how people build lives across borders.", points:["Defines a transnational social field", "Contrasts it with migration as a clean break", "Gives an example of a non-migrant inside the field", "Names a kind of tie, such as money, calls or duties"]}
    ],
@@ -845,40 +845,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u22-l9-x1", after:0, type:"number", q:"In an imaginary survey, 36 of 300 migrants voted in an election in their country of origin in the past year. What percentage is that?", answer:12, tol:0, unit:"%", why:"36 ÷ 300 × 100 = **12%**. A minority, as Portes and colleagues expected for regular political activity.", wrongs:[
-      {v:88, tol:0, why:"88% is the share who did **not** vote. The question asks for those who did."},
-      {v:0.12, tol:0, why:"That is the share as a decimal. Multiply by 100 to get a percentage."}
+    {id:"e4u22-l9-x1", after:0, type:"number", q:"In an imaginary survey, 36 of 300 migrants voted in an election in their country of origin in the past year. What percentage is that?", answer:12, tol:0, unit:"%", why:"Divide the voters by everyone in the survey: 36 ÷ 300 × 100 = **12%**. They’re a minority, as Portes and colleagues expected for regular political activity.", wrongs:[
+      {v:88, tol:0, why:"88% is the share of people who did **not** vote. The question asks for the ones who did."},
+      {v:0.12, tol:0, why:"0.12 is the share as a decimal. Multiply it by 100 to get a percentage."}
     ], hint2:"Divide 36 by 300, then multiply by 100."},
     {id:"e4u22-l3-x7", after:5, type:"spot", q:"Tap each claim in this summary that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Transnational social fields can include people who have never migrated.", flag:false, why:"Accurate: relatives at home who exchange money, calls and ideas are part of the field."},
+      {t:"Transnational social fields can include people who have never migrated.", flag:false, why:"This claim is accurate. Relatives at home who exchange money, calls and ideas with migrants are part of the field."},
       " ",
-      {t:"Research shows that almost every migrant takes part regularly in politics back home.", flag:true, why:"Inaccurate. Surveys found that only a small share take a regular part in politics back home. Ties now and then are more common."},
+      {t:"Research shows that almost every migrant takes part regularly in politics back home.", flag:true, why:"This is inaccurate. Surveys found that only a small share of migrants regularly take part in politics back home. Occasional ties are more common."},
       " ",
-      {t:"Cheaper travel and communication made ties easier to keep.", flag:false, why:"Accurate: technology changed speed and cost, though the pattern itself is older."},
+      {t:"Cheaper travel and communication made ties easier to keep.", flag:false, why:"This claim is accurate. Technology made contact faster and cheaper, although people kept such ties long before that."},
       " ",
-      {t:"Strong ties to home always prevent integration.", flag:true, why:"Misleading. Research suggests transnational ties and integration can add up, support each other or sometimes conflict, depending on context."},
+      {t:"Strong ties to home always prevent integration.", flag:true, why:"This is misleading. Research suggests that ties to home and integration can add up, support each other or sometimes conflict, depending on the context."},
       " ",
-      {t:"Social remittances can travel in both directions.", flag:false, why:"Accurate: Levitt and Lamba-Nieves (2011) stressed circulation in both directions."}
+      {t:"Social remittances can travel in both directions.", flag:false, why:"This claim is accurate. Levitt and Lamba-Nieves (2011) stressed that social remittances circulate in both directions."}
     ]},
     {id:"e4u22-l3-x6", after:6, type:"mcq", q:"A city plans a single outreach program for everyone born in one large country, assuming they all share the same needs. What would Vertovec’s superdiversity idea suggest?", options:[
-      {t:"People from one country can differ in many ways.", ok:true, why:"They can differ by language, religion, legal status, skills, age and time since arrival, so one program may miss many of them. Superdiversity stresses differences that cut across country of origin."},
-      {t:"There is no need for any program, because diversity solves itself.", why:"Superdiversity describes complexity. It does not claim that services are unnecessary."},
-      {t:"The city should group everyone by continent instead.", why:"That would hide even more differences. It is the opposite of what superdiversity suggests."},
-      {t:"Only the size of the community matters.", why:"Size matters for planning. But superdiversity is about the many variables within and across groups."}
+      {t:"People from one country can differ in many ways.", ok:true, why:"People from one country can differ by language, religion, legal status, skills, age and time since arrival, so one program may miss many of them. Superdiversity draws attention to these differences."},
+      {t:"There is no need for any program, because diversity solves itself.", why:"Superdiversity describes how complex a population is. It doesn’t claim that people don’t need services."},
+      {t:"The city should group everyone by continent instead.", why:"Grouping people by continent would hide even more differences, and superdiversity asks us to notice them."},
+      {t:"Only the size of the community matters.", why:"The size of a community matters for planning, but superdiversity is about the many ways people differ within and across groups."}
     ]},
     {id:"e4u22-l3-x4", after:7, type:"match", q:"Match each critique to the scholars associated with it.", pairs:[
-      ["Keep “transnational” for regular, sustained cross-border activities","Portes, Guarnizo and Landolt (1999)","They argued the term was being stretched too far and should be defined more strictly."],
-      ["Migrants around 1900 also lived transnational lives","Nancy Foner (1997)","Her comparison of New York immigrants then and now showed the pattern is old."],
-      ["Social science wrongly treats the nation-state as the natural container of society","Wimmer and Glick Schiller (2002)","They named this methodological nationalism."],
-      ["Diversity now involves many cross-cutting variables, not just ethnicity","Steven Vertovec (2007)","His idea of superdiversity."]
+      ["Keep “transnational” for regular, sustained cross-border activities","Portes, Guarnizo and Landolt (1999)","These three authors argued that the term was being stretched too far and needed a stricter definition."],
+      ["Migrants around 1900 also lived transnational lives","Nancy Foner (1997)","Foner compared immigrants in New York then and now, and showed that transnational lives are nothing new."],
+      ["Social science wrongly treats the nation-state as the natural container of society","Wimmer and Glick Schiller (2002)","Wimmer and Glick Schiller gave this mistake the name methodological nationalism."],
+      ["Diversity now involves many cross-cutting variables, not just ethnicity","Steven Vertovec (2007)","Vertovec called this idea superdiversity."]
     ]},
     {id:"e4u22-l3-x5", after:7, type:"order", q:"Put these ideas in time order, from the earliest publication.", items:[
-      {t:"Handlin’s *The Uprooted* pictures migration as a painful break", why:"1951."},
-      {t:"Bodnar’s *The Transplanted* stresses what migrants carried with them", why:"1985."},
-      {t:"Glick Schiller, Basch and Szanton Blanc propose a transnational perspective", why:"1992."},
-      {t:"Levitt introduces social remittances", why:"1998."},
-      {t:"Wimmer and Glick Schiller criticize methodological nationalism", why:"2002."},
-      {t:"Vertovec describes superdiversity", why:"2007."}
+      {t:"Handlin’s *The Uprooted* pictures migration as a painful break", why:"Handlin’s book came out in 1951."},
+      {t:"Bodnar’s *The Transplanted* stresses what migrants carried with them", why:"Bodnar’s book came out in 1985."},
+      {t:"Glick Schiller, Basch and Szanton Blanc propose a transnational perspective", why:"They proposed this perspective in 1992."},
+      {t:"Levitt introduces social remittances", why:"Levitt introduced the idea in 1998."},
+      {t:"Wimmer and Glick Schiller criticize methodological nationalism", why:"Their criticism was published in 2002."},
+      {t:"Vertovec describes superdiversity", why:"Vertovec described it in 2007."}
     ]}
    ],
    apply:{
@@ -975,30 +975,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l4-x1", after:1, type:"mcq", q:"Which of these is **not** one of Safran’s 1991 features of a diaspora?", options:[
-      {t:"Members must hold the citizenship of their ancestral homeland.", ok:true, why:"This isn’t on the list. Safran’s features concern scattering, memory, partial acceptance, the ideal of return, commitment to the homeland and an ongoing relationship with it, not legal status."},
-      {t:"A shared memory or myth about the homeland", why:"This is one of Safran’s features."},
-      {t:"Scattering from an original center to two or more other regions", why:"This is Safran’s first feature."},
-      {t:"A belief that the ancestral homeland is a place of eventual return", why:"This is one of Safran’s features, and one critics say many groups don’t share."}
+      {t:"Members must hold the citizenship of their ancestral homeland.", ok:true, why:"Safran doesn’t mention legal status. His features are scattering, memory, partial acceptance, the ideal of return, commitment to the homeland and an ongoing relationship with it."},
+      {t:"A shared memory or myth about the homeland", why:"A shared memory or myth about the homeland is one of Safran’s features."},
+      {t:"Scattering from an original center to two or more other regions", why:"Scattering to two or more regions is Safran’s first feature."},
+      {t:"A belief that the ancestral homeland is a place of eventual return", why:"The belief in an eventual return is one of Safran’s features, though critics say that many groups don’t share it."}
     ]},
     {id:"e4u22-l4-x2", after:3, type:"match", q:"Match each of Cohen’s diaspora types to an example he used.", pairs:[
-      ["Victim","The Armenian diaspora after the genocide of 1915–1923","Cohen treats scattering through catastrophe as the victim type."],
-      ["Labor","Indian indentured workers taken to plantations abroad","Movement for work, including indenture, is the labor type."],
-      ["Trade","Chinese and Lebanese trading networks","Scattering linked to commerce is the trade type."],
-      ["Imperial","British settlers across the empire","Scattering linked to colonial expansion is the imperial type."]
+      ["Victim","The Armenian diaspora after the genocide of 1915–1923","When a catastrophe scatters people, Cohen calls it a victim diaspora."],
+      ["Labor","Indian indentured workers taken to plantations abroad","These workers were taken abroad to work on plantations. Cohen’s labor type covers movement for work, including indenture."],
+      ["Trade","Chinese and Lebanese trading networks","These networks spread through commerce, so Cohen puts them in the trade type."],
+      ["Imperial","British settlers across the empire","British settlers spread as the empire expanded. Cohen calls this the imperial type."]
     ]},
     {id:"e4u22-l4-x3", after:4, type:"sort", q:"Which of Brubaker’s three core elements does each observation show?", buckets:["Dispersion","Homeland orientation","Boundary maintenance"], items:[
-      {t:"People of the same origin live in many countries.", b:0, why:"Being spread across borders, often to several places, is dispersion."},
-      {t:"Events mark the homeland’s national day and raise money for its hospitals.", b:1, why:"Treating the homeland as a focus of loyalty and action is homeland orientation."},
-      {t:"For generations, families teach the old language and marry within the group.", b:2, why:"Keeping a distinct identity over generations is boundary maintenance."},
-      {t:"Relatives from one region settled in five countries.", b:0, why:"Scattering to several destinations is dispersion."},
-      {t:"A newspaper published abroad reports mainly on politics back home.", b:1, why:"Orientation toward the homeland’s affairs."},
-      {t:"For a hundred years, a group keeps its own festivals and clubs.", b:2, why:"Lasting distinctiveness from the host society is boundary maintenance."}
+      {t:"People of the same origin live in many countries.", b:0, why:"People who are spread across borders, often in several places, show dispersion."},
+      {t:"Events mark the homeland’s national day and raise money for its hospitals.", b:1, why:"The homeland is the focus of people’s loyalty and action at these events, so this is homeland orientation."},
+      {t:"For generations, families teach the old language and marry within the group.", b:2, why:"The families keep a distinct identity from one generation to the next, which is boundary maintenance."},
+      {t:"Relatives from one region settled in five countries.", b:0, why:"One group has scattered to five countries, so this shows dispersion."},
+      {t:"A newspaper published abroad reports mainly on politics back home.", b:1, why:"The newspaper’s attention is on what happens in the homeland, so this is homeland orientation."},
+      {t:"For a hundred years, a group keeps its own festivals and clubs.", b:2, why:"The group has stayed distinct from the society around it for a long time, which is boundary maintenance."}
     ]},
     {id:"e4u22-l4-x9", after:6, type:"mcq", q:"A report says: “The diaspora wants stricter laws at home.” The evidence is one statement by the head of one association. What would Brubaker call the report’s mistake?", options:[
-      {t:"Groupism: treating “the diaspora” as one group with one view", ok:true, why:"One leader’s claim is presented as the view of everyone of that origin. Brubaker urged treating diaspora as a claim and asking who makes it."},
-      {t:"Boundary maintenance", why:"That is one of his three core elements of diaspora, not a mistake in reporting."},
-      {t:"Methodological nationalism", why:"That is the habit of treating each country as a closed container. The problem here is treating many people as one voice."},
-      {t:"Homeland orientation", why:"That is a core element: a focus on the homeland. The mistake is about who speaks for whom."}
+      {t:"Groupism: treating “the diaspora” as one group with one view", ok:true, why:"The report presents one leader’s claim as the view of everyone of that origin. Brubaker urged us to treat “diaspora” as a claim and to ask who is making it."},
+      {t:"Boundary maintenance", why:"Boundary maintenance is one of Brubaker’s three core elements of diaspora. It isn’t a reporting mistake."},
+      {t:"Methodological nationalism", why:"Methodological nationalism is the habit of treating each country as a closed container. This report has another problem: it treats many people as one voice."},
+      {t:"Homeland orientation", why:"Homeland orientation is a core element of diaspora and means a focus on the homeland. The report’s mistake is about who speaks for whom."}
     ]}
    ],
    apply:{
@@ -1097,26 +1097,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l4-x4", after:1, type:"mcq", q:"Which are examples of **diaspora engagement** by an origin state? Choose all that apply.", options:[
-      {t:"Selling bonds to emigrants to raise money for national development", ok:true, why:"Diaspora bonds, as Israel and India have used, are a classic engagement tool."},
-      {t:"Allowing citizens abroad to vote in national elections", ok:true, why:"Voting from abroad extends political rights to the diaspora."},
-      {t:"Setting up a government office for citizens and descendants living abroad", ok:true, why:"Institutions for the diaspora are main examples. One is the Commission on Filipinos Overseas in the Philippines."},
-      {t:"A destination country running language classes for newcomers", why:"That is an integration measure by the destination country. It is not engagement by the origin state."}
+      {t:"Selling bonds to emigrants to raise money for national development", ok:true, why:"Israel and India have both sold diaspora bonds. They’re a classic way for a state to engage its diaspora."},
+      {t:"Allowing citizens abroad to vote in national elections", ok:true, why:"When citizens can vote from abroad, the state is extending political rights to its diaspora."},
+      {t:"Setting up a government office for citizens and descendants living abroad", ok:true, why:"Special institutions are a main example of diaspora engagement. The Philippines has one called the Commission on Filipinos Overseas."},
+      {t:"A destination country running language classes for newcomers", why:"Here, the destination country is helping newcomers to integrate. Diaspora engagement comes from the origin state."}
     ]},
-    {id:"e4u22-l10-x1", after:3, type:"number", q:"Suppose a diaspora bond pays 5% a year on 4,000 dollars for 3 years. How much interest does the buyer receive in total, in dollars?", answer:600, tol:0, unit:"dollars", why:"Each year: 4,000 × 5 ÷ 100 = 200 dollars. Over 3 years: 200 × 3 = **600 dollars**.", wrongs:[
-      {v:200, tol:0, why:"200 dollars is one year’s interest. Multiply by the 3 years."},
-      {v:4600, tol:0, why:"That adds the 4,000 dollars that the buyer gets back. The question asks only for the interest."}
+    {id:"e4u22-l10-x1", after:3, type:"number", q:"Suppose a diaspora bond pays 5% a year on 4,000 dollars for 3 years. How much interest does the buyer receive in total, in dollars?", answer:600, tol:0, unit:"dollars", why:"One year brings 4,000 × 5 ÷ 100 = 200 dollars. Over 3 years, that makes 200 × 3 = **600 dollars**.", wrongs:[
+      {v:200, tol:0, why:"200 dollars is the interest for one year. Multiply it by the 3 years."},
+      {v:4600, tol:0, why:"You included the 4,000 dollars that the buyer gets back. The question asks only for the interest."}
     ], hint2:"Work out one year’s interest first: amount × rate ÷ 100."},
     {id:"e4u22-l10-x2", after:4, type:"sort", q:"Is each action a way of reaching out to people abroad (engagement), or a way of scaring them (repression)? Sort them.", buckets:["Diaspora engagement","Transnational repression"], items:[
-      {t:"An embassy runs free legal advice for its citizens working abroad.", b:0, why:"Offering a service to citizens abroad is engagement."},
-      {t:"Officials call a student’s parents at home and warn them about her protest posts abroad.", b:1, why:"Pressuring relatives to silence a critic abroad is transnational repression."},
-      {t:"A ministry sponsors a heritage-language school abroad.", b:0, why:"Supporting language and culture among descendants is engagement."},
-      {t:"Agents of her home government follow a journalist who fled abroad, and take photos of her.", b:1, why:"Watching and intimidating a critic abroad is transnational repression."}
+      {t:"An embassy runs free legal advice for its citizens working abroad.", b:0, why:"The embassy is offering a service to its citizens abroad, so this is engagement."},
+      {t:"Officials call a student’s parents at home and warn them about her protest posts abroad.", b:1, why:"The officials are putting pressure on her parents to silence her abroad. This is transnational repression."},
+      {t:"A ministry sponsors a heritage-language school abroad.", b:0, why:"The ministry is supporting language and culture among descendants of emigrants, so this is engagement."},
+      {t:"Agents of her home government follow a journalist who fled abroad, and take photos of her.", b:1, why:"The agents are watching and intimidating a critic abroad, which is transnational repression."}
     ]},
     {id:"e4u22-l10-x3", after:5, type:"mcq", q:"What does research suggest about the role of diasporas in conflicts at home?", options:[
       {t:"It varies: some groups have funded fighting, others have supported peace.", ok:true, why:"The UN University book *Diasporas in Conflict: Peace-Makers or Peace-Wreckers?* framed this debate. The answer depends on the group, the conflict and the time."},
-      {t:"Diasporas always make conflicts worse.", why:"Research finds diasporas supporting peace talks and rebuilding too."},
-      {t:"Diasporas never take part in politics at home.", why:"Many back political movements at home, in peace and in war."},
-      {t:"Only states, never diasporas, act in conflicts.", why:"Diasporas also act on their own: funding relief, movements and sometimes armed groups."}
+      {t:"Diasporas always make conflicts worse.", why:"Research has also found diasporas that support peace talks and rebuilding."},
+      {t:"Diasporas never take part in politics at home.", why:"Many diaspora groups back political movements at home, both in peace and in war."},
+      {t:"Only states, never diasporas, act in conflicts.", why:"Diasporas also act on their own. They fund relief, political movements and sometimes armed groups."}
     ]}
    ],
    apply:{
@@ -1212,34 +1212,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l4-x6", after:1, type:"sort", q:"Ivan returns home after three years abroad. Which theory would read his return in each way?", buckets:["Neoclassical economics","New economics of labor migration","Structural approaches","Transnational approaches"], items:[
-      {t:"The move didn’t pay off: he earned less abroad than he expected.", b:0, why:"Neoclassical theory assumes people move to earn more and stay if it pays, so return suggests the move failed."},
-      {t:"The plan worked: he reached his family’s savings target and came home to invest it in the family farm.", b:1, why:"NELM sees migration as a household strategy with a target. Coming home after meeting it is a success."},
-      {t:"What he does next depends on whether banks, employers and officials at home let him use his savings and skills.", b:2, why:"Structural approaches look at conditions at home, which decide whether a returnee can use what he brings."},
-      {t:"His return is one stop: he keeps working with partners abroad and may go back.", b:3, why:"Return is one moment in a continuing transnational life, not an ending."}
+      {t:"The move didn’t pay off: he earned less abroad than he expected.", b:0, why:"Neoclassical theory assumes that people move to earn more and stay if it pays. A return therefore suggests that the move failed."},
+      {t:"The plan worked: he reached his family’s savings target and came home to invest it in the family farm.", b:1, why:"The new economics (NELM) sees migration as a household strategy with a target. Ivan met his target, so coming home is a success."},
+      {t:"What he does next depends on whether banks, employers and officials at home let him use his savings and skills.", b:2, why:"Structural approaches look at conditions at home, because these decide whether a returnee can use what he brings."},
+      {t:"His return is one stop: he keeps working with partners abroad and may go back.", b:3, why:"In transnational approaches, a return is one moment in a life across borders that goes on afterward."}
     ]},
     {id:"e4u22-l4-x8", after:1, type:"explain", q:"A migrant returns home after five years abroad. Explain how neoclassical economics and the new economics of labor migration (NELM) would interpret this return differently. Also explain why conditions at home matter.", size:"3–5 sentences", model:"Neoclassical economics sees migration as a move toward higher expected income, so it tends to read return as a failure: the migrant didn’t earn what they expected abroad. NELM sees migration as a household strategy, so it reads return as a success: the migrant reached a savings or family target and came home as planned. Jean-Pierre Cassarino compared these views. Structural approaches add that what happens next is shaped by conditions at home, such as whether returnees can use the money and skills they bring. So the same return can mean very different things.", points:["Gives the neoclassical reading of return as failure", "Gives the NELM reading of return as success", "Explains that conditions at home shape what returnees can do", "Concludes that one return can have different meanings"]},
     {id:"e4u22-l4-x5", after:3, type:"match", q:"Match each of Cerase’s types of return to the returnee it describes.", pairs:[
-      ["Return of failure","Dmitri never found steady work or settled abroad and came back within a year","Cerase’s return of failure: people who couldn’t settle abroad."],
-      ["Return of conservatism","Rania saved for years to buy land in her home village and returned to farm it","Saving to fit back into the old way of life."],
-      ["Return of innovation","Chidi came back with new skills and tried to start a modern cooperative","Bringing new ideas home, often meeting resistance."],
-      ["Return of retirement","Ana returned to her home town after a long working life abroad","Return at the end of working life."]
+      ["Return of failure","Dmitri never found steady work or settled abroad and came back within a year","Dmitri couldn’t settle abroad. Cerase calls it a return of failure when people come back for this reason."],
+      ["Return of conservatism","Rania saved for years to buy land in her home village and returned to farm it","Rania saved money so that she could fit back into the old way of life at home. Cerase calls this conservatism."],
+      ["Return of innovation","Chidi came back with new skills and tried to start a modern cooperative","Chidi brought new ideas home. Returnees like this often meet resistance."],
+      ["Return of retirement","Ana returned to her home town after a long working life abroad","Ana came home at the end of her working life, so this is a return of retirement."]
     ]},
     {id:"e4u22-l11-x1", after:6, type:"mcq", q:"A government offers a migrant a free flight home and a small grant, and says she will be detained if she stays. Why do critics question calling this “voluntary” return?", options:[
-      {t:"Because the alternative is detention, so the choice is under pressure.", ok:true, why:"Assisted voluntary return programs are not deportation, but critics ask how free a choice is when the other option is detention or removal."},
-      {t:"Because voluntary return always means paying for yourself.", why:"Assisted programs pay for travel. The question is about how free the choice is, not who pays."},
-      {t:"Because she is a refugee, and refugees can’t return.", why:"Refugees can return voluntarily when it is safe; the case doesn’t say she is a refugee."},
+      {t:"Because the alternative is detention, so the choice is under pressure.", ok:true, why:"Assisted voluntary return programs aren’t deportation. But critics ask how free a choice can be when the other option is detention or removal."},
+      {t:"Because voluntary return always means paying for yourself.", why:"Assisted programs pay for travel. The critics are asking how free the choice is, and who pays doesn’t settle that."},
+      {t:"Because she is a refugee, and refugees can’t return.", why:"Refugees can return voluntarily when it’s safe, and the case doesn’t say that she’s a refugee."},
       {t:"Because grants are illegal.", why:"Grants are a normal part of assisted return programs."}
     ]},
     {id:"e4u22-l4-x7", after:7, type:"spot", q:"Tap each claim that is **inaccurate or misleading**.", ask:"inaccurate or misleading", parts:[
-      {t:"Return can be voluntary, assisted or forced.", flag:false, why:"Accurate: return differs in how much choice people have."},
+      {t:"Return can be voluntary, assisted or forced.", flag:false, why:"This claim is accurate. These kinds of return differ in how much choice people have."},
       " ",
-      {t:"Assisted voluntary return is just another name for deportation.", flag:true, why:"Inaccurate. Deportation removes people against their will. Assisted programs pay for travel and support, though critics ask how voluntary the choice is when the alternative is detention."},
+      {t:"Assisted voluntary return is just another name for deportation.", flag:true, why:"This is inaccurate. Deportation removes people against their will, while assisted programs pay for travel and support. Critics do ask how voluntary the choice is when the alternative is detention."},
       " ",
-      {t:"Some descendants “return” to an ancestral homeland they have never lived in.", flag:false, why:"Accurate: researchers call this ancestral return, as under Israel’s Law of Return."},
+      {t:"Some descendants “return” to an ancestral homeland they have never lived in.", flag:false, why:"This claim is accurate. Researchers call it ancestral return, and Israel’s Law of Return is an example."},
       " ",
-      {t:"Every theory of migration sees return as a sign of failure.", flag:true, why:"Inaccurate. Neoclassical theory tends to; the new economics of labor migration sees return as planned success, and transnational approaches as part of ongoing ties."},
+      {t:"Every theory of migration sees return as a sign of failure.", flag:true, why:"This is inaccurate. Neoclassical theory tends to see it that way, but the new economics of labor migration sees return as planned success, and transnational approaches see it as part of ongoing ties."},
       " ",
-      {t:"Reintegration after return can be difficult.", flag:false, why:"Accurate: savings, skills recognition, family changes and stigma can all make it hard."}
+      {t:"Reintegration after return can be difficult.", flag:false, why:"This claim is accurate. Savings, skills recognition, family changes and stigma can all make it hard to settle back in."}
     ]}
    ],
    apply:{
@@ -1333,36 +1333,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l5-x1", after:0, type:"mcq", q:"Hainmueller and Hopkins wrote a review in 2014. According to the review, which factor is most strongly linked to people’s attitudes toward immigration in North America and Western Europe?", options:[
-      {t:"Beliefs about what immigration means for the country as a whole, especially its culture", ok:true, why:"These sociotropic concerns, cultural and to a lesser extent economic, matter more than personal circumstances."},
-      {t:"Whether their own job competes directly with immigrants", why:"The review found personal economic circumstances show little link with attitudes."},
-      {t:"Their exact knowledge of migration statistics", why:"Many people misjudge the statistics, and correcting them shifts views only a little; knowledge isn’t the main driver found."},
-      {t:"How long they have lived in their town", why:"The review’s main finding was about concerns for the country as a whole, not this."}
+      {t:"Beliefs about what immigration means for the country as a whole, especially its culture", ok:true, why:"Researchers call these sociotropic concerns. In the review, they mattered more than personal circumstances, especially the cultural ones and to a lesser extent the economic ones."},
+      {t:"Whether their own job competes directly with immigrants", why:"The review found that people’s own economic circumstances have little link with their attitudes."},
+      {t:"Their exact knowledge of migration statistics", why:"Many people misjudge the statistics, but correcting them shifts their views only a little. The review didn’t find knowledge to be the main driver."},
+      {t:"How long they have lived in their town", why:"The review’s main finding was about concerns for the country as a whole. It wasn’t about how long people have lived in a town."}
     ]},
-    {id:"e4u22-l5-x9", after:1, type:"number", q:"In an imaginary survey, people’s average guess of the immigrant share in their country is 28%. The real share is 12%. How far off is the guess, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract: 28 − 12 = **16 percentage points**.", wrongs:[
-      {v:2.3, tol:0.05, why:"That is how many times larger the guess is (28 ÷ 12). The question asks for the gap in percentage points: subtract."},
-      {v:40, tol:0, why:"You added the two figures. The gap is the difference: 28 − 12."}
+    {id:"e4u22-l5-x9", after:1, type:"number", q:"In an imaginary survey, people’s average guess of the immigrant share in their country is 28%. The real share is 12%. How far off is the guess, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract the real share from the guess: 28 − 12 = **16 percentage points**.", wrongs:[
+      {v:2.3, tol:0.05, why:"The guess is about 2.3 times as large as the real share (28 ÷ 12). For a gap in percentage points, subtract instead."},
+      {v:40, tol:0, why:"You added the two figures. To find the gap, subtract: 28 − 12."}
     ], hint2:"Subtract the real share from the guess."},
     {id:"e4u22-l5-x2", after:5, type:"sort", q:"Which frame does each practice headline mainly use?", buckets:["Threat","Economic","Humanitarian","Human interest"], items:[
-      {t:"“Borders under strain as arrivals rise”", b:0, why:"“Under strain” presents migration as pressure or danger: a threat frame."},
-      {t:"“Farms say harvest depends on seasonal workers”", b:1, why:"The focus is on the economy and labor needs."},
-      {t:"“Families fleeing a hurricane need shelter, aid agencies say”", b:2, why:"The emphasis is on danger and need for help: a humanitarian frame."},
-      {t:"“Meet Sana, who opened the town’s first bakery in decades”", b:3, why:"One person’s story told for its own interest: a human interest frame."},
-      {t:"“Report counts the cost of new arrivals to local budgets”", b:1, why:"Costs and budgets are an economic frame."},
-      {t:"“Calls for tougher controls after border incident”", b:0, why:"An incident linked to calls for control is a threat or security frame."}
+      {t:"“Borders under strain as arrivals rise”", b:0, why:"The words “under strain” present migration as pressure or danger, which is a threat frame."},
+      {t:"“Farms say harvest depends on seasonal workers”", b:1, why:"The headline is about farms and the workers they need, so it uses an economic frame."},
+      {t:"“Families fleeing a hurricane need shelter, aid agencies say”", b:2, why:"These families are in danger and need help, and the headline stresses this. It’s a humanitarian frame."},
+      {t:"“Meet Sana, who opened the town’s first bakery in decades”", b:3, why:"The headline invites you to get to know one person and her story, which is a human interest frame."},
+      {t:"“Report counts the cost of new arrivals to local budgets”", b:1, why:"The headline talks about costs and budgets, so the frame is economic."},
+      {t:"“Calls for tougher controls after border incident”", b:0, why:"The headline links an incident to calls for tougher controls. This is a threat or security frame."}
     ]},
     {id:"e4u22-l5-x8", after:6, type:"explain", q:"Use Entman’s idea of framing to analyze the headline ‘Flood of migrants overwhelms border town’, and rewrite it more neutrally.", size:"3–5 sentences", model:"Entman (1993) wrote that to frame is to select some parts of reality and make them more salient. A frame suggests a problem, a cause, a moral judgment and a remedy. The headline defines the problem as a town being ‘overwhelmed’. The water metaphor ‘flood’ suggests a natural disaster, not individual people, and hints at a remedy: keeping people out. It gives no numbers, no source and no migrants’ voices. A more neutral version: ‘Arrivals in border town rise to 1,200 this month, officials say; shelters report a shortage of beds.’", points:["Explains framing as selecting and making some aspects salient", "Identifies the problem definition or implied remedy in the headline", "Points out the water metaphor and what it suggests", "Gives a rewrite with numbers or a source in place of the metaphor"]},
     {id:"e4u22-l5-x3", after:8, type:"spot", q:"Read this practice news paragraph. Tap each part that is **unsupported, loaded or misleading**.", ask:"unsupported, loaded or misleading", parts:[
-      {t:"A flood of newcomers is swamping the town,", flag:true, why:"Loaded water metaphors (“flood”, “swamping”) frame people as a natural disaster rather than giving facts."},
+      {t:"A flood of newcomers is swamping the town,", flag:true, why:"“Flood” and “swamping” are loaded water metaphors. They make people sound like a natural disaster and give no facts."},
       " according to residents. ",
-      {t:"Council figures show the population grew by 3% between 2020 and 2025 through migration.", flag:false, why:"A specific figure with a source and period: the kind of claim you can check."},
+      {t:"Council figures show the population grew by 3% between 2020 and 2025 through migration.", flag:false, why:"This sentence gives a specific figure with a source and a period, so a reader can check it."},
       " ",
-      {t:"One store owner’s store was broken into, which proves migrants are behind rising crime.", flag:true, why:"One story can’t prove a pattern, and the paragraph doesn’t show who committed the crime or that crime rose."},
+      {t:"One store owner’s store was broken into, which proves migrants are behind rising crime.", flag:true, why:"One break-in can’t prove a pattern. The paragraph also doesn’t show who committed the crime or that crime rose."},
       " ",
-      {t:"The council said it is hiring two more interpreters for the health center.", flag:false, why:"A plain, checkable statement of what an institution is doing."},
+      {t:"The council said it is hiring two more interpreters for the health center.", flag:false, why:"This sentence says plainly what the council is doing, and a reader can check it."},
       " ",
-      {t:"Everyone knows newcomers don’t want to fit in.", flag:true, why:"An unsupported claim about a whole group: othering, with no evidence."},
+      {t:"Everyone knows newcomers don’t want to fit in.", flag:true, why:"This is a claim about a whole group with no evidence behind it. Talking about people in this way is called othering."},
       " ",
-      {t:"Two newcomers said they hope to work in the town’s care homes.", flag:false, why:"Fine: it reports what migrants themselves said, adding their voices to the story."}
+      {t:"Two newcomers said they hope to work in the town’s care homes.", flag:false, why:"This part is fine. It reports what migrants themselves said, so their voices are in the story too."}
     ]}
    ],
    apply:{
@@ -1466,33 +1466,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u22-l12-x1", after:2, type:"number", q:"Suppose that in a hiring experiment, 400 applications with a name common among migrants get 32 callbacks. What is the callback rate, in percent?", answer:8, tol:0, unit:"%", why:"32 ÷ 400 × 100 = **8%**.", wrongs:[
-      {v:0.08, tol:0, why:"That is the rate as a decimal. Multiply by 100 for a percentage."},
+    {id:"e4u22-l12-x1", after:2, type:"number", q:"Suppose that in a hiring experiment, 400 applications with a name common among migrants get 32 callbacks. What is the callback rate, in percent?", answer:8, tol:0, unit:"%", why:"Divide the callbacks by the applications: 32 ÷ 400 × 100 = **8%**.", wrongs:[
+      {v:0.08, tol:0, why:"0.08 is the rate as a decimal. Multiply it by 100 to get a percentage."},
       {v:12.5, tol:0, why:"You divided 400 by 32. Put the callbacks on top: 32 ÷ 400 × 100."}
     ], hint2:"Divide the callbacks by the applications, then multiply by 100."},
     {id:"e4u22-l12-x2", after:4, type:"mcq", q:"Card (1990) and Borjas (2017) studied the same Mariel boatlift but reached very different results. What mainly explains the difference?", options:[
-      {t:"They used different samples and comparison choices.", ok:true, why:"Borjas focused on a narrower group of low-skilled men; critics such as Peri and Yasenov argued his small samples produced the large drop. Method choices drive results."},
-      {t:"One of them studied a different city.", why:"Both studied Miami after 1980."},
-      {t:"One used made-up data.", why:"Both used real survey data. The disagreement is about which workers to compare and how."},
-      {t:"Wages can’t be measured.", why:"Wages can be measured; the debate is about how to isolate the effect of the arrival."}
+      {t:"They used different samples and comparison choices.", ok:true, why:"Borjas focused on a narrower group of low-skilled men. Critics such as Peri and Yasenov argued that his small samples produced the large drop, so the choice of method affected the result."},
+      {t:"One of them studied a different city.", why:"Both of them studied Miami after 1980."},
+      {t:"One used made-up data.", why:"Both used real survey data. They disagree about which workers to compare and how to do it."},
+      {t:"Wages can’t be measured.", why:"Researchers can measure wages. The debate is about how to isolate the effect of the new arrivals."}
     ]},
     {id:"e4u22-l5-x4", after:4, type:"mcq", q:"The US National Academies published a report in 2017. What did it conclude about the long-run effect of immigration on the wages of native-born workers?", options:[
-      {t:"Overall it is very small.", ok:true, why:"Any negative effects are most likely for earlier immigrants and native-born workers without a high-school diploma. That is the report’s finding. It is limited to the United States and to the evidence the report reviewed."},
+      {t:"Overall it is very small.", ok:true, why:"The report says that any negative effects are most likely for earlier immigrants and for native-born workers without a high-school diploma. This applies only to the United States and to the evidence the report reviewed."},
       {t:"It cuts all native-born workers’ wages sharply.", why:"The report found the overall long-run effect to be very small."},
-      {t:"It raises every worker’s wages by the same amount.", why:"The report didn’t find uniform gains; effects vary between groups."},
-      {t:"It can’t be studied at all.", why:"It can be studied, though methods and results are debated, as the Mariel boatlift case shows."}
+      {t:"It raises every worker’s wages by the same amount.", why:"The report didn’t find the same gain for everyone, because effects vary between groups."},
+      {t:"It can’t be studied at all.", why:"Researchers can study it, though they debate methods and results, as the Mariel boatlift case shows."}
     ]},
     {id:"e4u22-l5-x5", after:5, type:"mcq", q:"Ewa reads two articles. One says “immigrants are a huge drain on public finances”; the other says “immigrants are a huge boost”. What does the OECD’s 2014 summary of research suggest?", options:[
-      {t:"Where there is a net impact, it is usually small.", ok:true, why:"It is rarely more than 0.5% of GDP either way in OECD countries, and it depends on factors such as age, employment and accounting choices. Both “huge” claims go beyond what this research found."},
-      {t:"The first article is right everywhere.", why:"The research found impacts are usually small and vary by country and group."},
-      {t:"The second article is right everywhere.", why:"The same applies: the impact is usually small and varies."},
-      {t:"Fiscal impacts are always exactly zero in every country.", why:"They are usually small, but not exactly zero; they can be slightly positive or negative."}
+      {t:"Where there is a net impact, it is usually small.", ok:true, why:"In OECD countries, it’s rarely more than 0.5% of GDP either way, and it depends on factors such as age, employment and accounting choices. Both articles go further than this research does."},
+      {t:"The first article is right everywhere.", why:"The research found that the impact is usually small and varies by country and group, so “a huge drain” goes too far."},
+      {t:"The second article is right everywhere.", why:"The research found that the impact is usually small and varies by country and group, so “a huge boost” goes too far."},
+      {t:"Fiscal impacts are always exactly zero in every country.", why:"The impact is usually small, but it isn’t exactly zero. It can be slightly positive or slightly negative."}
     ]},
     {id:"e4u22-l5-x7", after:6, type:"mcq", q:"A student says: “The 2018 meta-analysis proves immigration reduces crime everywhere.” What is the best correction?", options:[
-      {t:"It found a very weak negative link, mostly in US studies.", ok:true, why:"The link between immigration and crime rates was negative but very weak, and results varied with study design and place. The finding is real but small and limited to the studies reviewed; it doesn’t prove an effect everywhere."},
-      {t:"It found immigration doubles crime.", why:"That is the opposite of what Ousey and Kubrin reported."},
-      {t:"It found no studies on the topic.", why:"It combined many studies published between 1994 and 2014."},
-      {t:"It proves that crime statistics are always fully accurate.", why:"It doesn’t; crime statistics reflect reporting and policing as well as offending."}
+      {t:"It found a very weak negative link, mostly in US studies.", ok:true, why:"The link between immigration and crime rates was negative but very weak, and results varied with study design and place. The finding is real, but it’s small and limited to the studies reviewed, so it doesn’t prove an effect everywhere."},
+      {t:"It found immigration doubles crime.", why:"Ousey and Kubrin reported the opposite of this."},
+      {t:"It found no studies on the topic.", why:"The meta-analysis combined many studies published between 1994 and 2014."},
+      {t:"It proves that crime statistics are always fully accurate.", why:"The meta-analysis doesn’t prove this. Crime statistics depend on reporting and policing as well as on the crimes themselves."}
     ]}
    ],
    apply:{
@@ -1586,35 +1586,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u22-l13-x1", after:2, type:"mcq", q:"Why might an ethics committee approve oral consent instead of a signed form for a study with people who lack secure legal status?", options:[
-      {t:"A signed form would link each name to the study and could put people at risk.", ok:true, why:"The form itself can become a dangerous record. Oral consent, still fully explained and voluntary, avoids creating that list."},
-      {t:"Because people without secure legal status are not able to give consent in law.", why:"They can. Consent must still be informed and voluntary; only the way it is recorded changes."},
-      {t:"Because consent isn’t needed in migration research.", why:"Consent is always needed. The question is how to record it safely."},
-      {t:"Because oral consent can’t be withdrawn later.", why:"Consent is ongoing in either form: people can stop at any time."}
+      {t:"A signed form would link each name to the study and could put people at risk.", ok:true, why:"A signed form can itself become a dangerous record. With oral consent, the study is still fully explained and people still choose freely, but there’s no list of names."},
+      {t:"Because people without secure legal status are not able to give consent in law.", why:"People without secure legal status can give consent, and it must still be informed and voluntary. Only the way of recording it changes."},
+      {t:"Because consent isn’t needed in migration research.", why:"Researchers always need consent. The committee is thinking about how to record it safely."},
+      {t:"Because oral consent can’t be withdrawn later.", why:"People can stop at any time, whether they agreed in writing or out loud."}
     ]},
     {id:"e4u22-l5-x6", after:4, type:"sort", q:"Sort each research practice into good practice or a problem.", buckets:["Good practice","A problem"], items:[
-      {t:"Explaining the study in a language the person understands, and checking they know they can stop at any time", b:0, why:"Consent must be understood and voluntary, and stopping must be a real option."},
-      {t:"Asking an employer to “make sure” all their workers take part", b:1, why:"Pressure from a boss makes it hard to say no. That is worst when the person asking has power over people’s jobs."},
-      {t:"Writing each person’s full name next to their visa status, in a file with no password", b:1, why:"This could expose people to serious harm if leaked; collect only what’s needed, use pseudonyms and store securely."},
-      {t:"Removing small details from quotes that could identify someone in a small community", b:0, why:"Protecting confidentiality includes small identifying details, not just names."},
+      {t:"Explaining the study in a language the person understands, and checking they know they can stop at any time", b:0, why:"People have to understand what they’re agreeing to, and they need to be really free to stop."},
+      {t:"Asking an employer to “make sure” all their workers take part", b:1, why:"It’s hard to say no when your boss is pressing you to take part, because your boss has power over your job."},
+      {t:"Writing each person’s full name next to their visa status, in a file with no password", b:1, why:"If this file leaked, people could be seriously harmed. Collect only what you need, use pseudonyms and store the data securely."},
+      {t:"Removing small details from quotes that could identify someone in a small community", b:0, why:"In a small community, a small detail can be enough to show who somebody is. Protecting confidentiality means more than removing names."},
       {t:"Putting interview recordings into a free online tool to translate them, without checking where the files are kept", b:1, why:"The recordings may end up on someone else’s servers. Check the tool’s terms and your ethics approval first."},
-      {t:"Storing notes under pseudonyms, with the key kept separately", b:0, why:"Pseudonymization lowers the risk if the notes are seen by the wrong person."}
+      {t:"Storing notes under pseudonyms, with the key kept separately", b:0, why:"If the wrong person sees the notes, pseudonyms lower the risk that they’ll know who the notes are about."}
     ]},
     {id:"e4u22-l13-x2", after:5, type:"spot", q:"Tap each part of this practice research plan that raises an ethical concern.", ask:"raises an ethical concern", parts:[
-      {t:"We will study how newcomers find housing,", flag:false, why:"A useful question that could improve services."},
+      {t:"We will study how newcomers find housing,", flag:false, why:"This is a useful question, and the answers could improve services."},
       " ",
-      {t:"recruiting only through the landlords who rent to them,", flag:true, why:"Landlords are gatekeepers with power over tenants, so people may feel unable to refuse or speak freely."},
+      {t:"recruiting only through the landlords who rent to them,", flag:true, why:"Landlords are gatekeepers with power over their tenants, so people may not feel able to refuse or speak freely."},
       " ",
-      {t:"explaining the study in each person’s preferred language,", flag:false, why:"Good practice: consent must be understood."},
+      {t:"explaining the study in each person’s preferred language,", flag:false, why:"This is good practice, because people can only consent to something they understand."},
       " ",
-      {t:"and recording each person’s address and visa type next to their answers.", flag:true, why:"The study does not need addresses or visa types. Put together, they could show who people are and put them in danger."},
+      {t:"and recording each person’s address and visa type next to their answers.", flag:true, why:"The study doesn’t need addresses or visa types. Together, they could show who people are and put them in danger."},
       " ",
-      {t:"We will share a short summary with participants at the end.", flag:false, why:"Good practice: giving findings back is part of going beyond “do no harm”."}
+      {t:"We will share a short summary with participants at the end.", flag:false, why:"This is good practice. Sharing findings with participants is part of going beyond “do no harm”."}
     ]},
     {id:"e4u22-l13-x3", after:5, type:"mcq", q:"A team studies only people that a government has registered as “refugees” in camps. What would Bakewell warn them about?", options:[
-      {t:"They may miss people who move in other ways, outside official categories.", ok:true, why:"Bakewell warned that research built on policy categories can miss people who fall between them, and can repeat the state’s view."},
-      {t:"They should never use official categories at all, in any kind of research.", why:"He asked researchers to question categories, not to throw them away."},
-      {t:"Camps are always safe places for research.", why:"Camps can have powerful gatekeepers. His warning was about whom the categories leave out."},
-      {t:"Refugee research can’t be useful for policy.", why:"That isn’t his point; Jacobsen and Landau argued research should be both sound and useful for policy."}
+      {t:"They may miss people who move in other ways, outside official categories.", ok:true, why:"Bakewell warned that research built on policy categories can miss people who fall between them. It can also repeat the state’s view."},
+      {t:"They should never use official categories at all, in any kind of research.", why:"Bakewell asked researchers to question official categories, but he didn’t tell them to stop using them."},
+      {t:"Camps are always safe places for research.", why:"Camps can have powerful gatekeepers. Bakewell’s warning was about the people that official categories leave out."},
+      {t:"Refugee research can’t be useful for policy.", why:"Bakewell didn’t claim this. Jacobsen and Landau argued that research should be both sound and useful for policy."}
     ]}
    ],
    apply:{
@@ -1641,65 +1641,65 @@ ICA.addUnit({
   checkpoint:["e4u22-q02","e4u22-q05","e4u22-q11","e4u22-q14","e4u22-q20","e4u22-q23","e4u22-q29","e4u22-q32","e4u22-q35","e4u22-q38","e4u22-q41","e4u22-q44"],
   cpBank:[
    {id:"e4u22-cp01", lesson:"e4u22-l1", level:1, q:"Amir, who arrived two years ago, joins a neighborhood gardening club whose members were mostly born locally. In Ager and Strang’s framework, what kind of social connection is this?", options:[
-     {t:"A bond", why:"Bonds are connections within one’s own community. The gardening club connects Amir with people from other groups."},
-     {t:"A bridge", ok:true, why:"Bridges are connections with other groups, such as long-settled local residents."},
-     {t:"A link", why:"Links are connections with institutions, such as local government or services. A gardening club of neighbors is a social group."},
-     {t:"A foundation", why:"In the framework, the foundation level is rights and citizenship. A club membership is a social connection."}]},
+     {t:"A bond", why:"Bonds are connections within a person’s own community. The gardening club connects Amir with people from other groups."},
+     {t:"A bridge", ok:true, why:"Bridges connect people with other groups. Most members of the club are long-settled local residents, so it’s a bridge for Amir."},
+     {t:"A link", why:"Links are connections with institutions, such as local government or services. A gardening club is a social group of neighbors."},
+     {t:"A foundation", why:"In the framework, the foundation is rights and citizenship. Being in a club is a social connection."}]},
    {id:"e4u22-cp02", lesson:"e4u22-l2", level:1, q:"Lan keeps her heritage language, food and friendships, but avoids contact with the wider society where she lives. Which of Berry’s strategies fits best?", options:[
-     {t:"Integration", why:"Integration means keeping heritage culture and also taking part in the wider society. Lan avoids the wider society."},
-     {t:"Assimilation", why:"Assimilation means giving up heritage culture to join the wider society. Lan does the opposite."},
-     {t:"Marginalization", why:"Marginalization means little connection to either culture. Lan keeps her heritage culture strongly."},
-     {t:"Separation", ok:true, why:"Keeping heritage culture while avoiding the wider society is separation. Berry notes that discrimination can push people toward it."}]},
+     {t:"Integration", why:"Integration means keeping your heritage culture and also taking part in the wider society. Lan avoids the wider society."},
+     {t:"Assimilation", why:"Assimilation means giving up your heritage culture to join the wider society. Lan does the opposite."},
+     {t:"Marginalization", why:"Marginalization means having little connection to either culture. Lan has a strong connection to her heritage culture."},
+     {t:"Separation", ok:true, why:"Lan keeps her heritage culture and avoids the wider society, which Berry calls separation. He notes that discrimination can push people toward it."}]},
    {id:"e4u22-cp03", lesson:"e4u22-l11", level:1, q:"After ten years abroad, Kwesi returns to his home village and tries to introduce farming methods he learned there. Many neighbors resist the changes. Which of Cerase’s types of return fits best?", options:[
-     {t:"Return of innovation", ok:true, why:"Cerase described returnees who try to bring new ideas and skills, and often meet resistance, as the return of innovation."},
-     {t:"Return of failure", why:"Return of failure describes people who never settled abroad. Kwesi stayed ten years and came back with new skills."},
-     {t:"Return of conservatism", why:"Returnees of conservatism fit back into old ways, for example buying land and living as before. Kwesi is trying to change things."},
-     {t:"Return of retirement", why:"Return of retirement is going home at the end of a working life. Kwesi is actively trying to change how the village farms."}]},
+     {t:"Return of innovation", ok:true, why:"Cerase used this name for returnees who try to bring new ideas and skills home. They often meet resistance, as Kwesi does."},
+     {t:"Return of failure", why:"Return of failure describes people who never settled abroad. Kwesi stayed for ten years and came back with new skills."},
+     {t:"Return of conservatism", why:"In a return of conservatism, people fit back into the old ways, for example by buying land and living as before. Kwesi is trying to change things."},
+     {t:"Return of retirement", why:"Return of retirement means going home at the end of a working life. Kwesi is still active and wants to change how the village farms."}]},
    {id:"e4u22-cp04", lesson:"e4u22-l6", level:2, q:"A city funds mixed neighborhood projects that bring residents of different backgrounds together around shared civic goals, with equal participation by all. Which model does this fit best?", options:[
      {t:"Assimilation", why:"Assimilation expects newcomers to give up their own ways and become like the majority. This policy builds exchange between groups."},
      {t:"Civic integration", why:"Civic integration requires newcomers to take courses or pass tests. This policy is about interaction among all residents."},
-     {t:"Interculturalism", ok:true, why:"Interculturalism stresses contact and exchange between groups within a shared civic core, with equal rights and a voice for all."},
-     {t:"Multiculturalism", why:"That model gives public support to each group’s own culture, for example by paying for its clubs. This plan is about mixing and shared goals."}]},
+     {t:"Interculturalism", ok:true, why:"Interculturalism stresses contact and exchange between groups. They share a civic core, and everyone has equal rights and a voice."},
+     {t:"Multiculturalism", why:"Multiculturalism gives public support to each group’s own culture, for example by paying for its clubs. This plan is about mixing and shared goals."}]},
    {id:"e4u22-cp05", lesson:"e4u22-l8", level:2, q:"Yuki was born in a country that passes citizenship mainly through parents. Her parents migrated there before she was born, and she has never lived anywhere else. Which statement is accurate?", options:[
-     {t:"She is first generation, because her family migrated", why:"The first generation are the people who migrated themselves, her parents. Yuki was born in the country."},
-     {t:"She is 1.5 generation, because her parents are migrants", why:"The 1.5 generation were born abroad and arrived as children. Yuki was born in the country."},
-     {t:"She is second generation, and may lack citizenship where she was born", ok:true, why:"She was born to migrant parents, so she is second generation. Under a jus sanguinis system, she may not get citizenship by birth there."},
-     {t:"She is a citizen there, because everyone born in a country is its citizen", why:"Only countries with birthright citizenship (jus soli) give citizenship to children born there. This country passes it mainly through parents."}]},
+     {t:"She is first generation, because her family migrated", why:"The first generation are the people who migrated themselves, so that’s her parents. Yuki was born in the country."},
+     {t:"She is 1.5 generation, because her parents are migrants", why:"People in the 1.5 generation were born abroad and arrived as children. Yuki was born in the country."},
+     {t:"She is second generation, and may lack citizenship where she was born", ok:true, why:"Yuki was born in the country to migrant parents, so she’s second generation. Under a jus sanguinis system, she may not get citizenship there by birth."},
+     {t:"She is a citizen there, because everyone born in a country is its citizen", why:"Only countries with birthright citizenship (jus soli) give citizenship to children because they were born there. This country passes it on mainly through parents."}]},
    {id:"e4u22-cp06", lesson:"e4u22-l9", level:2, q:"Suppose a study of a town’s social life counts only activities inside the country. It ignores residents’ daily calls, money transfers and family obligations with relatives abroad. Which problem does this show?", options:[
-     {t:"Methodological nationalism", ok:true, why:"Wimmer and Glick Schiller named the habit of treating the nation-state as the natural container of social life, so research assumes societies stop at borders."},
-     {t:"Superdiversity among residents", why:"That idea is about the many ways residents differ. The problem here is that the study leaves out ties across borders."},
-     {t:"Selective acculturation", why:"Selective acculturation is the second generation learning new ways while keeping key parts of their parents’ culture. It isn’t a research flaw."},
-     {t:"Acculturative stress", why:"Acculturative stress is the strain of adapting to a new culture. It isn’t a flaw in how a study is designed."}]},
+     {t:"Methodological nationalism", ok:true, why:"Wimmer and Glick Schiller gave this name to the habit of treating the nation-state as the natural container of social life. Research with this habit assumes that societies stop at borders."},
+     {t:"Superdiversity among residents", why:"Superdiversity is about the many ways residents differ. The problem with this study is that it leaves out ties across borders."},
+     {t:"Selective acculturation", why:"Selective acculturation means that the second generation learns new ways while keeping key parts of their parents’ culture. It isn’t a mistake in research."},
+     {t:"Acculturative stress", why:"Acculturative stress is the strain of adapting to a new culture. It has nothing to do with how a study is designed."}]},
    {id:"e4u22-cp07", lesson:"e4u22-l10", level:2, q:"Suppose researchers find that a government’s embassy photographs and threatens its critics who live abroad. What do researchers call this?", options:[
-     {t:"Diaspora engagement by the state", why:"Diaspora engagement is states reaching out to emigrants, through ministries, voting from abroad or diaspora bonds. Threatening critics is a different practice."},
-     {t:"A social remittance", why:"Social remittances are ideas, practices and connections that migrants send home. This is pressure from a state on people abroad."},
-     {t:"A diaspora bond", why:"A diaspora bond is a way for states to borrow money from emigrants. It has nothing to do with threatening critics."},
-     {t:"Transnational repression", ok:true, why:"Researchers have documented cases of governments watching or threatening critics who live abroad. They call this transnational repression."}]},
+     {t:"Diaspora engagement by the state", why:"In diaspora engagement, states reach out to emigrants through ministries, voting from abroad or diaspora bonds. Threatening critics is a different practice."},
+     {t:"A social remittance", why:"Social remittances are ideas, practices and connections that migrants send home. In this case, a state is putting pressure on people abroad."},
+     {t:"A diaspora bond", why:"States use diaspora bonds to borrow money from emigrants. The bonds have nothing to do with threatening critics."},
+     {t:"Transnational repression", ok:true, why:"Researchers have documented cases of governments that watch or threaten critics living abroad. They call this transnational repression."}]},
    {id:"e4u22-cp08", lesson:"e4u22-l5", level:2, q:"A town wants to reduce prejudice between long-term residents and newcomers. Which program fits Allport’s contact hypothesis best?", options:[
-     {t:"A public lecture about newcomers’ home countries, with no chance to meet them", why:"Information can help, but the contact hypothesis is about meeting. Here residents and newcomers never interact."},
-     {t:"Mixed teams with equal roles on a shared project, backed by the council", ok:true, why:"Allport proposed that contact reduces prejudice when people meet as equals, with shared goals and support from institutions."},
-     {t:"A contest in which residents’ and newcomers’ teams compete for one prize", why:"Competing for one prize sets the groups against each other. The hypothesis calls for shared goals, not rival ones."},
-     {t:"An event where residents watch newcomers perform, without talking", why:"Watching from a distance isn’t contact as equals, and there is no shared goal."}]},
+     {t:"A public lecture about newcomers’ home countries, with no chance to meet them", why:"Information can help, but the contact hypothesis is about meeting. At this lecture, residents and newcomers never interact."},
+     {t:"Mixed teams with equal roles on a shared project, backed by the council", ok:true, why:"Allport proposed that contact reduces prejudice when people meet as equals, share goals and have the support of institutions. This project offers all of that."},
+     {t:"A contest in which residents’ and newcomers’ teams compete for one prize", why:"Competing for one prize sets the groups against each other. The contact hypothesis says that they need shared goals."},
+     {t:"An event where residents watch newcomers perform, without talking", why:"Residents who only watch from a distance aren’t meeting newcomers as equals, and the two groups have no shared goal."}]},
    {id:"e4u22-cp09", lesson:"e4u22-l2", level:3, q:"A government says integration is “a two-way process”. But its schools punish students for speaking heritage languages, and employers routinely ignore foreign qualifications. What does Berry’s work suggest about this situation?", options:[
-     {t:"Because the policy says “two-way”, all newcomers will integrate", why:"Words in a policy don’t decide outcomes. What institutions actually do shapes which options are open."},
-     {t:"Newcomers who end up marginalized have freely chosen to reject both cultures", why:"People rarely choose to belong nowhere. Often the wider society causes it, by shutting people out and treating them unfairly."},
-     {t:"Berry’s “integration” is the same thing as government policy, so the policy’s wording settles it", why:"Berry’s integration is a psychological strategy of individuals or groups. It is related to, but not the same as, a government’s integration policy."},
-     {t:"In practice the society demands assimilation. Newcomers cannot freely choose integration, and some may be pushed to the margins", ok:true, why:"Berry argued that people can only choose integration if the wider society lets them keep their heritage while taking part. Two-way rhetoric doesn’t help if practice is one-way."}]},
+     {t:"Because the policy says “two-way”, all newcomers will integrate", why:"The words in a policy don’t decide what happens. Newcomers’ options depend on what institutions actually do."},
+     {t:"Newcomers who end up marginalized have freely chosen to reject both cultures", why:"People rarely choose to belong nowhere. Often the wider society causes it by shutting them out and treating them unfairly."},
+     {t:"Berry’s “integration” is the same thing as government policy, so the policy’s wording settles it", why:"Berry’s integration is a psychological strategy of individuals or groups. It’s related to a government’s integration policy, but the two aren’t the same."},
+     {t:"In practice the society demands assimilation. Newcomers cannot freely choose integration, and some may be pushed to the margins", ok:true, why:"Berry argued that people can only choose integration if the wider society lets them keep their heritage while taking part. Calling the process “two-way” doesn’t help if only newcomers are made to change."}]},
    {id:"e4u22-cp10", lesson:"e4u22-l11", level:3, q:"Adaeze works as a surgeon in London for twelve years, then opens a hospital in Lagos. She still teaches in London twice a year and runs projects with colleagues in both cities. Which ideas fit best?", options:[
-     {t:"A return of failure, as neoclassical theory would read it", why:"She succeeded abroad and went home to build a hospital. Neoclassical theory reads return as failure, but this case shows return as part of ongoing ties."},
-     {t:"Cerase’s return of conservatism", why:"Returnees of conservatism fit back into old ways. She brings new skills, contacts and capital."},
-     {t:"Brain circulation within a transnational social field, where return isn’t final", ok:true, why:"Like the engineers Saxenian followed, she carries skills and contacts between places (brain circulation, Unit 20). Transnational approaches see such return as part of ongoing cross-border ties that may not be final."},
-     {t:"Methodological nationalism, because she belongs to one country", why:"Methodological nationalism is a research flaw, not a description of a person. Her life clearly spans two places."}]},
+     {t:"A return of failure, as neoclassical theory would read it", why:"Adaeze succeeded abroad and went home to open a hospital. Neoclassical theory reads return as failure, but hers is part of ongoing ties."},
+     {t:"Cerase’s return of conservatism", why:"In a return of conservatism, people fit back into the old ways. Adaeze brings new skills, contacts and capital."},
+     {t:"Brain circulation within a transnational social field, where return isn’t final", ok:true, why:"Like the engineers Saxenian followed, Adaeze carries skills and contacts between places (brain circulation, Unit 20). Transnational approaches see a return like hers as part of ongoing cross-border ties, and it may not be final."},
+     {t:"Methodological nationalism, because she belongs to one country", why:"Methodological nationalism is a mistake in research, so it can’t describe a person. Adaeze’s life also clearly spans two places."}]},
    {id:"e4u22-cp11", lesson:"e4u22-l5", level:3, q:"A news story describes “the migrants” from one country as a single mass who all think and act alike. Which pair of ideas from this unit best exposes the problem?", options:[
-     {t:"Othering, and superdiversity", ok:true, why:"Othering describes a group as one mass, not individuals. Superdiversity shows that people from one country differ by language, religion, legal status, skills, age and time since arrival."},
-     {t:"Methodological nationalism, and diaspora bonds", why:"Methodological nationalism is about research that assumes societies stop at borders. Diaspora bonds are a funding tool. Neither explains the stereotyping here."},
-     {t:"Selective acculturation, and the contact hypothesis", why:"These describe how the second generation combines cultures and how contact can reduce prejudice. They don’t name the flaw in the story."},
-     {t:"Transnational repression, and resettlement", why:"Neither idea is about how news describes a group of people."}]},
+     {t:"Othering, and superdiversity", ok:true, why:"Othering means describing a group as one mass and forgetting the individuals. Superdiversity shows that people from one country differ by language, religion, legal status, skills, age and time since arrival."},
+     {t:"Methodological nationalism, and diaspora bonds", why:"Methodological nationalism is about research that assumes societies stop at borders, and diaspora bonds are a way to raise money. Neither one explains the stereotyping in this story."},
+     {t:"Selective acculturation, and the contact hypothesis", why:"These ideas describe how the second generation combines cultures and how contact can reduce prejudice. They don’t name what’s wrong with the story."},
+     {t:"Transnational repression, and resettlement", why:"Neither of these ideas is about how the news describes a group of people."}]},
    {id:"e4u22-cp12", lesson:"e4u22-l13", level:3, q:"A student plans to study a diaspora community. She will recruit participants only through the government’s diaspora office and will record each person’s legal status. What are the main concerns?", options:[
-     {t:"There are none, because a government office is a neutral source", why:"A government office is a gatekeeper with its own purposes. Its idea of “the diaspora” is a claim, and it may create pressure to take part."},
-     {t:"The office may define “the diaspora” in its own way and pressure people, and recording legal status could cause harm unless it is essential", ok:true, why:"Brubaker warns that diaspora is often a claim made by states, which may leave people out. Gatekeepers can undermine voluntary consent, and status data should be collected only if essential and protected."},
-     {t:"The only problem is that the sample will be too small", why:"Sample size matters less here than who controls access, who is left out and what harm the data could cause."},
-     {t:"Recording legal status is always required in migration research", why:"Researchers should not ask about legal status unless it is essential to the question and protected. Collect only what you need."}]}
+     {t:"There are none, because a government office is a neutral source", why:"A government office is a gatekeeper with its own purposes. Its idea of “the diaspora” is a claim, and people may feel pressure to take part."},
+     {t:"The office may define “the diaspora” in its own way and pressure people, and recording legal status could cause harm unless it is essential", ok:true, why:"Brubaker warns that “diaspora” is often a claim made by states, and it may leave people out. Gatekeepers can also make consent less voluntary. Data on legal status should be collected only if they’re essential, and they must be protected."},
+     {t:"The only problem is that the sample will be too small", why:"The size of the sample matters less here than who controls access, who gets left out and what harm the data could cause."},
+     {t:"Recording legal status is always required in migration research", why:"Researchers shouldn’t ask about legal status unless the question really needs it and the data are protected. Collect only what you need."}]}
   ],
   codex:[
    {id:"integration-models", title:"Models of integration", aka:["incorporation","assimilation vs integration","multiculturalism","interculturalism","civic integration"], tags:["migration","integration"],
@@ -2030,395 +2030,395 @@ ICA.addUnit({
   ],
   bank:[
    {id:"e4u22-q01", lesson:"e4u22-l1", level:1, q:"What central question do all models of integration answer differently?", options:[
-     {t:"Who is expected to adapt to whom, how much, and in what?", ok:true, why:"Each model gives a different answer to this question. This is true from one-way assimilation to two-way integration."},
-     {t:"How many migrants a country should admit each year", why:"That is an admissions question, not what models of incorporation address."},
-     {t:"Which country migrants come from", why:"Origin matters, but the models are about how newcomers and society adjust."},
-     {t:"Whether migrants should be allowed to travel", why:"Travel rights are a border question, not the core of integration models."}]},
+     {t:"Who is expected to adapt to whom, how much, and in what?", ok:true, why:"Every model gives its own answer to this question, from one-way assimilation to two-way integration."},
+     {t:"How many migrants a country should admit each year", why:"How many migrants to admit is a question for admissions policy. Models of integration deal with what happens after people arrive."},
+     {t:"Which country migrants come from", why:"Origin matters, but the models are about how newcomers and society adjust to each other."},
+     {t:"Whether migrants should be allowed to travel", why:"The right to travel is a question about borders. Integration models are mainly about life inside a society."}]},
    {id:"e4u22-q02", lesson:"e4u22-l1", level:2, q:"A government announces: “Our schools will translate key notices, our employers must recognize foreign qualifications fairly, and newcomers will get free language classes.” Which idea does this fit best?", options:[
-     {t:"Integration as a two-way process", ok:true, why:"Both institutions and newcomers adapt: the mark of two-way integration."},
-     {t:"Assimilation in the classic one-way sense", why:"Classic assimilation expects only newcomers to change; here institutions adapt too."},
-     {t:"A purely cultural policy that leaves jobs and rights aside", why:"Accepting degrees from abroad is about jobs, so the policy is not only about culture."},
-     {t:"A rule about who may enter the country", why:"The measures are about life after arrival, not about entry."}]},
+     {t:"Integration as a two-way process", ok:true, why:"The schools and employers adapt, and the newcomers learn the language. Both sides change, so integration is two-way here."},
+     {t:"Assimilation in the classic one-way sense", why:"Classic assimilation expects only the newcomers to change. In this plan, schools and employers adapt too."},
+     {t:"A purely cultural policy that leaves jobs and rights aside", why:"Recognizing foreign qualifications is about jobs, so this policy covers more than culture."},
+     {t:"A rule about who may enter the country", why:"All of these measures are about life after arrival. They don’t say who may enter the country."}]},
    {id:"e4u22-q03", lesson:"e4u22-l6", level:1, q:"Which country was the first to adopt multiculturalism as official policy, and when?", options:[
-     {t:"Canada, in 1971", ok:true, why:"The Canadian Multiculturalism Act followed in 1988."},
-     {t:"Australia, in 1951", why:"Australia adopted multicultural policies later, from the 1970s."},
+     {t:"Canada, in 1971", ok:true, why:"Canada made multiculturalism its official policy in 1971, and the Canadian Multiculturalism Act followed in 1988."},
+     {t:"Australia, in 1951", why:"Australia did adopt multicultural policies, but later, from the 1970s."},
      {t:"France, in 1905", why:"France is usually said to follow a different model. It treats each person as a citizen and gives groups no official place."},
-     {t:"Germany, in 2005", why:"Germany introduced national integration courses in 2005, a civic integration measure."}]},
+     {t:"Germany, in 2005", why:"Germany introduced national integration courses in 2005. Those are a civic integration measure."}]},
    {id:"e4u22-q04", lesson:"e4u22-l6", level:2, q:"Which is an example of civic integration?", options:[
-     {t:"A newcomer must pass a language and civics test to stay.", ok:true, why:"Here a test is required for permanent residence. Required courses or tests as a condition of residence or citizenship define civic integration."},
+     {t:"A newcomer must pass a language and civics test to stay.", ok:true, why:"The newcomer has to pass this test to get permanent residence. Civic integration means that courses or tests are a condition of residence or citizenship."},
      {t:"A city funds a festival celebrating many different cultures.", why:"Public support for cultural diversity is closer to multiculturalism."},
-     {t:"Neighbors start a shared community garden.", why:"Everyday contact like this fits the model that stresses mixing between groups. It is not a rule set by law."},
-     {t:"A migrant sends money home.", why:"That is a remittance, money sent to family, not an integration policy."}]},
+     {t:"Neighbors start a shared community garden.", why:"A shared garden brings neighbors into everyday contact, which fits the model that stresses mixing between groups. No law requires it."},
+     {t:"A migrant sends money home.", why:"Money sent home to family is a remittance. It isn’t an integration policy."}]},
    {id:"e4u22-q05", lesson:"e4u22-l6", level:3, q:"Daniel reads: “Multiculturalism was abandoned across Europe after 2010.” Which evidence would test this claim best?", options:[
-     {t:"A count of multicultural laws and programs in each country over time", ok:true, why:"That is what the Multiculturalism Policy Index does. It found that policies mostly held steady or grew, even when leaders said multiculturalism had failed."},
-     {t:"Speeches by leaders saying it failed", why:"Speeches show what leaders said, not what laws and programs did. The index found they could differ."},
+     {t:"A count of multicultural laws and programs in each country over time", ok:true, why:"The Multiculturalism Policy Index counts laws and programs in this way. It found that policies mostly held steady or grew, even when leaders said multiculturalism had failed."},
+     {t:"Speeches by leaders saying it failed", why:"Speeches show what leaders said, but laws and programs may have gone another way. The index found that the two could differ."},
      {t:"One city’s festival program for one year", why:"One city in one year can’t show a trend across Europe."},
-     {t:"A poll asking whether people enjoy festivals", why:"That measures opinions about festivals, not whether policies were abandoned."}]},
+     {t:"A poll asking whether people enjoy festivals", why:"This poll would measure opinions about festivals. It wouldn’t show whether governments abandoned their policies."}]},
    {id:"e4u22-q06", lesson:"e4u22-l1", level:1, q:"In Ager and Strang’s framework, which domain belongs to the “foundation” level?", options:[
-     {t:"Rights and citizenship", ok:true, why:"Rights and citizenship form the foundation under the other levels."},
-     {t:"Employment", why:"Employment is a marker and means, with housing, education and health."},
-     {t:"Social bridges", why:"Bridges are social connections, with bonds and links."},
-     {t:"Language and cultural knowledge", why:"These are facilitators, with safety and stability."}]},
+     {t:"Rights and citizenship", ok:true, why:"In the framework, rights and citizenship form the foundation under all the other levels."},
+     {t:"Employment", why:"Employment is one of the “markers and means”, together with housing, education and health."},
+     {t:"Social bridges", why:"Social bridges are one kind of social connection, together with bonds and links."},
+     {t:"Language and cultural knowledge", why:"Language and cultural knowledge are facilitators, together with safety and stability."}]},
    {id:"e4u22-q07", lesson:"e4u22-l7", level:3, q:"A city wants to know whether newcomers feel welcome in their neighborhoods. Which measure fits the question best?", options:[
-     {t:"A well-sampled survey of newcomers about belonging, trust and discrimination", ok:true, why:"Feelings and relationships need a survey of the people themselves, with a sample designed to represent them."},
-     {t:"The country’s MIPEX score", why:"MIPEX scores laws. It can’t tell you how people feel."},
-     {t:"The employment rate of newcomers", why:"That is an outcome. People can have jobs and still not feel welcome."},
-     {t:"The number of newcomers who arrived in each neighborhood last year, from official records", why:"That counts arrivals; it says nothing about how welcome they feel."}]},
+     {t:"A well-sampled survey of newcomers about belonging, trust and discrimination", ok:true, why:"To learn about feelings and relationships, you need to ask the people themselves. The sample should also be designed to represent them."},
+     {t:"The country’s MIPEX score", why:"MIPEX scores laws, so it can’t tell you how people feel."},
+     {t:"The employment rate of newcomers", why:"The employment rate is an outcome. People can have a job and still not feel welcome."},
+     {t:"The number of newcomers who arrived in each neighborhood last year, from official records", why:"These records tell you how many people arrived. They say nothing about how welcome those people feel."}]},
    {id:"e4u22-q08", lesson:"e4u22-l7", level:2, q:"Why do classic integration models fit poorly in several Gulf states?", options:[
-     {t:"Most migrants there are on temporary contracts.", ok:true, why:"Contracts are employer-tied, with very limited routes to citizenship. The models were built for countries expecting migrants to settle and become members."},
-     {t:"There are very few migrants living in Gulf states.", why:"Migrants make up a large share of the population and workforce in several Gulf states."},
-     {t:"Gulf states have no laws about migration.", why:"They have detailed rules, including sponsorship systems."},
-     {t:"Migrants there all become citizens quickly.", why:"Routes to citizenship are very limited, which is the point."}]},
+     {t:"Most migrants there are on temporary contracts.", ok:true, why:"Their contracts tie them to an employer, and there are very few ways to become a citizen. The models were built for countries that expected migrants to settle and become members."},
+     {t:"There are very few migrants living in Gulf states.", why:"In several Gulf states, migrants make up a large share of the population and the workforce."},
+     {t:"Gulf states have no laws about migration.", why:"Gulf states have detailed rules about migration, including sponsorship systems."},
+     {t:"Migrants there all become citizens quickly.", why:"There are very few ways for migrants to become citizens there, so this is the opposite of what happens."}]},
    {id:"e4u22-q09", lesson:"e4u22-l1", level:2, q:"How did Alba and Nee (2003) reinterpret assimilation?", options:[
-     {t:"As ethnic difference fading, with the mainstream changing too", ok:true, why:"They meant the fading over time of an ethnic difference that affects life chances, with the mainstream itself changing as newcomers join it. Their “new assimilation theory” rejects a one-way, forced picture."},
-     {t:"As a policy the state should impose by banning minority languages", why:"They describe a social process, not a policy to impose."},
-     {t:"As something that never happens", why:"They argued it happens for many families over generations."},
-     {t:"As a one-way change in which the mainstream never changes", why:"They argued the opposite: the mainstream itself changes as newcomers join it."}]},
+     {t:"As ethnic difference fading, with the mainstream changing too", ok:true, why:"Alba and Nee meant that an ethnic difference affects people’s life chances less and less over time, while the mainstream itself changes as newcomers join it. Their “new assimilation theory” rejects the picture of a one-way, forced process."},
+     {t:"As a policy the state should impose by banning minority languages", why:"Alba and Nee describe a social process. They don’t ask the state to impose anything."},
+     {t:"As something that never happens", why:"Alba and Nee argued that assimilation does happen for many families, over generations."},
+     {t:"As a one-way change in which the mainstream never changes", why:"Alba and Nee argued the opposite. In their view, the mainstream itself changes as newcomers join it."}]},
    {id:"e4u22-q10", lesson:"e4u22-l2", level:1, q:"The 1936 definition by Redfield, Linton and Herskovits says that acculturation can change…", options:[
-     {t:"either or both of the groups in contact", ok:true, why:"The classic definition explicitly allows change in both groups."},
-     {t:"only the smaller group", why:"The definition says “either or both”."},
-     {t:"only the larger group", why:"Again, the definition says “either or both”."},
-     {t:"neither group, only individuals’ legal status", why:"Acculturation is about cultural change, not legal status."}]},
+     {t:"either or both of the groups in contact", ok:true, why:"This classic definition clearly allows for change in both groups."},
+     {t:"only the smaller group", why:"The definition says “either or both”, so change isn’t limited to the smaller group."},
+     {t:"only the larger group", why:"The definition says “either or both”, so change isn’t limited to the larger group."},
+     {t:"neither group, only individuals’ legal status", why:"Acculturation is about cultural change. Legal status isn’t part of it."}]},
    {id:"e4u22-q11", lesson:"e4u22-l2", level:2, q:"A country expects everyone to give up their heritage languages and customs in order to be accepted. In Berry’s terms, what is the wider society’s strategy?", options:[
-     {t:"The melting pot", ok:true, why:"When the wider society expects everyone to blend in, Berry called it the melting pot; it matches the individual strategy of assimilation."},
-     {t:"Multiculturalism", why:"In that case, the society helps people keep their own culture while they take part. This country asks people to give it up."},
-     {t:"Segregation", why:"Segregation forces groups to live apart. This country pushes people to blend in."},
-     {t:"Exclusion", why:"Exclusion pushes people to the margins. Here acceptance is offered, at the price of giving up heritage."}]},
+     {t:"The melting pot", ok:true, why:"Berry called it the melting pot when the wider society expects everyone to blend in. It matches the individual strategy of assimilation."},
+     {t:"Multiculturalism", why:"A multicultural society helps people keep their own culture while they take part. This country asks people to give it up."},
+     {t:"Segregation", why:"Segregation forces groups to live apart, but this country pushes people to blend in."},
+     {t:"Exclusion", why:"Exclusion pushes people to the margins. This country does offer to accept people, but only if they give up their heritage."}]},
    {id:"e4u22-q12", lesson:"e4u22-l2", level:2, q:"In Berry’s model, what does the wider society’s strategy called “exclusion” match?", options:[
-     {t:"Pushing people to the margins, corresponding to marginalization", ok:true, why:"Berry pairs marginalization for individuals with exclusion for the society."},
-     {t:"Supporting both heritage and participation", why:"That is multiculturalism."},
-     {t:"Expecting everyone to blend in", why:"That is the melting pot."},
-     {t:"Forcing groups to live apart", why:"That is segregation."}]},
+     {t:"Pushing people to the margins, corresponding to marginalization", ok:true, why:"In Berry’s model, the society’s strategy of exclusion goes with marginalization for the individual."},
+     {t:"Supporting both heritage and participation", why:"A society that supports both heritage and participation is following multiculturalism."},
+     {t:"Expecting everyone to blend in", why:"Berry calls it the melting pot when a society expects everyone to blend in."},
+     {t:"Forcing groups to live apart", why:"Berry calls it segregation when a society forces groups to live apart."}]},
    {id:"e4u22-q13", lesson:"e4u22-l8", level:2, q:"Rumbaut separated two groups within the 1.5 generation. Which two?", options:[
-     {t:"Those who arrived as young children, and those who arrived as teenagers", ok:true, why:"Young arrivals grow up much like the second generation; teenagers had more of their schooling abroad."},
-     {t:"Those with one migrant parent, and those with two", why:"Where the parents come from is a different question. Rumbaut split the 1.5 generation by age on arrival."},
-     {t:"Those who stay one year, and those who stay five", why:"The 1.5 generation is defined by age at arrival, not length of stay."},
-     {t:"Grandchildren and great-grandchildren of migrants", why:"Those are the third and later generations."}]},
+     {t:"Those who arrived as young children, and those who arrived as teenagers", ok:true, why:"People who arrive as young children grow up much like the second generation, while those who arrive as teenagers have had more of their schooling abroad."},
+     {t:"Those with one migrant parent, and those with two", why:"The number of migrant parents is a different question. Rumbaut split the 1.5 generation by age on arrival."},
+     {t:"Those who stay one year, and those who stay five", why:"The 1.5 generation is defined by age at arrival. The length of the stay doesn’t matter."},
+     {t:"Grandchildren and great-grandchildren of migrants", why:"Grandchildren and great-grandchildren of migrants are the third and later generations."}]},
    {id:"e4u22-q14", lesson:"e4u22-l8", level:3, q:"A report says children of Turkish-origin parents reach university far more often in one European country than another. Which explanation does TIES research make most plausible?", options:[
-     {t:"Different national institutions, such as schools", ok:true, why:"For example, schools differ in how early they separate children into tracks. TIES linked cross-country differences for the same origin group to institutional context."},
-     {t:"Turkish culture is different in each country.", why:"The origin group is similar; the study points to institutions, not culture."},
-     {t:"The parents in one country care more about education.", why:"Nothing in the findings supports this generalization."},
-     {t:"It must be random chance.", why:"The differences were large and linked to institutional features."}]},
+     {t:"Different national institutions, such as schools", ok:true, why:"For example, some school systems separate children into tracks earlier than others. TIES linked the differences between countries to institutions like these, for children with the same origin."},
+     {t:"Turkish culture is different in each country.", why:"The families have a similar origin in each country, so culture doesn’t explain the difference. The study points to institutions."},
+     {t:"The parents in one country care more about education.", why:"The findings don’t support this generalization about parents."},
+     {t:"It must be random chance.", why:"The differences were large and linked to features of the institutions, so chance isn’t a good explanation."}]},
    {id:"e4u22-q15", lesson:"e4u22-l8", level:2, q:"Which is one of the three paths in Portes and Zhou’s segmented assimilation theory?", options:[
-     {t:"Upward mobility while deliberately keeping the parents’ community ties and values", ok:true, why:"This is the third path, later called selective acculturation."},
-     {t:"Immediate return to the parents’ country", why:"Return is not one of the three paths."},
-     {t:"Automatic citizenship at age 18", why:"The paths concern social and economic outcomes, not legal rules."},
-     {t:"Moving to a third country", why:"Onward migration is not one of the paths."}]},
+     {t:"Upward mobility while deliberately keeping the parents’ community ties and values", ok:true, why:"This is the third path in the theory. It was later called selective acculturation."},
+     {t:"Immediate return to the parents’ country", why:"Going back to the parents’ country isn’t one of the three paths."},
+     {t:"Automatic citizenship at age 18", why:"The three paths are about social and economic outcomes. They don’t cover legal rules."},
+     {t:"Moving to a third country", why:"Moving on to a third country isn’t one of the three paths."}]},
    {id:"e4u22-q16", lesson:"e4u22-l8", level:3, q:"Two groups of families arrive with similar education and savings. One gets secure status, housing help and a strong community from home; the other faces a hostile policy and has few community ties. What does segmented assimilation theory predict?", options:[
-     {t:"The first group’s children are more likely to follow an upward path.", ok:true, why:"Their mode of incorporation (policy, reception and community) is more favorable, while parents’ resources are the same."},
-     {t:"Both groups’ children will follow the same path, because the parents’ education is the same.", why:"What the parents have matters. But the theory says laws, the welcome they get and the community also shape the paths."},
-     {t:"The second group’s children will do better, because hardship builds character.", why:"The theory explains paths by conditions, and here the conditions are worse for the second group."},
-     {t:"The theory can’t say anything without knowing the families’ culture.", why:"The theory explains paths by conditions, not by any group’s culture."}]},
+     {t:"The first group’s children are more likely to follow an upward path.", ok:true, why:"Policy, reception and community (the mode of incorporation) are all better for the first group, while the parents’ resources are the same."},
+     {t:"Both groups’ children will follow the same path, because the parents’ education is the same.", why:"The parents’ resources do matter. But the theory says that laws, the welcome people get and the community also shape the paths."},
+     {t:"The second group’s children will do better, because hardship builds character.", why:"The theory explains paths by conditions, and the second group’s conditions are worse."},
+     {t:"The theory can’t say anything without knowing the families’ culture.", why:"The theory looks at the conditions that families meet. It doesn’t need to know their culture."}]},
    {id:"e4u22-q17", lesson:"e4u22-l8", level:3, q:"Leila, born to immigrant parents, writes: “I hate being called a second-generation migrant.” Which response best reflects the lesson?", options:[
-     {t:"She has a point: she never migrated herself.", ok:true, why:"The label describes her parents’ history, and many people prefer other descriptions. Researchers use the label for analysis, but it can misdescribe people who never moved."},
-     {t:"She is wrong; anyone with migrant parents is a migrant.", why:"A migrant is someone who has moved; she hasn’t."},
-     {t:"The label is a legal status she must accept.", why:"It is a research category, not a legal status."},
-     {t:"Only first-generation people dislike labels.", why:"There is no evidence for this, and it dismisses her view."}]},
+     {t:"She has a point: she never migrated herself.", ok:true, why:"The label describes her parents’ history, and many people prefer other descriptions. Researchers find it useful for analysis, but it can give a wrong idea of people who never moved."},
+     {t:"She is wrong; anyone with migrant parents is a migrant.", why:"A migrant is someone who has moved, and Leila hasn’t."},
+     {t:"The label is a legal status she must accept.", why:"“Second generation” is a category that researchers use. It isn’t a legal status, so she doesn’t have to accept it."},
+     {t:"Only first-generation people dislike labels.", why:"The lesson gives no evidence for this, and the reply dismisses Leila’s view."}]},
    {id:"e4u22-q18", lesson:"e4u22-l2", level:1, q:"Which critique of Berry’s model is accurate?", options:[
-     {t:"People mix cultures differently across areas of life.", ok:true, why:"Discrimination can also limit their choices. Both are standard critiques. Strategies depend on the area of life, and they are not freely chosen."},
-     {t:"The model ignores culture entirely.", why:"Culture is at the heart of the model."},
-     {t:"The model only applies to tourists.", why:"It was developed for people in long-term contact, including immigrants."},
-     {t:"The model says integration is impossible for most people.", why:"It names integration as one of four strategies."}]},
+     {t:"People mix cultures differently across areas of life.", ok:true, why:"Critics say that strategies depend on the area of life and that people can’t always choose them freely, because discrimination limits their options. Both are standard critiques."},
+     {t:"The model ignores culture entirely.", why:"The model is all about culture, so it can’t be said to ignore it."},
+     {t:"The model only applies to tourists.", why:"Berry developed the model for people in long-term contact, including immigrants."},
+     {t:"The model says integration is impossible for most people.", why:"Integration is one of the four strategies in the model."}]},
    {id:"e4u22-q19", lesson:"e4u22-l3", level:1, q:"Why did Glick Schiller, Basch and Szanton Blanc call some migrants “transmigrants”?", options:[
-     {t:"Their daily lives depend on ties that span borders.", ok:true, why:"Transmigrants build and live in transnational social fields linking two or more places."},
-     {t:"They travel through many countries without stopping.", why:"The term is about lasting ties across borders, not travel without stopping."},
-     {t:"They have dual citizenship.", why:"Legal status isn’t part of the definition."},
-     {t:"They have cut all ties with home.", why:"That is the “uprooted” picture the term challenged."}]},
+     {t:"Their daily lives depend on ties that span borders.", ok:true, why:"Transmigrants build their lives in transnational social fields that link two or more places."},
+     {t:"They travel through many countries without stopping.", why:"The word describes lasting ties across borders. It doesn’t mean traveling without a stop."},
+     {t:"They have dual citizenship.", why:"The definition doesn’t mention legal status, so dual citizenship isn’t the reason."},
+     {t:"They have cut all ties with home.", why:"In this older picture, migrants are “uprooted”. The three authors chose their new term to challenge it."}]},
    {id:"e4u22-q20", lesson:"e4u22-l3", level:2, q:"Bao’s mother has never left their village, but she receives weekly video calls and money from Bao abroad, and sends back advice and food. In transnational terms, the mother is…", options:[
-     {t:"part of a transnational social field, even though she has not migrated", ok:true, why:"Social fields include people who don’t move but take part in cross-border ties."},
-     {t:"a transmigrant, because she migrated", why:"She hasn’t migrated."},
-     {t:"outside migration studies entirely", why:"Transnational research explicitly includes such relatives."},
-     {t:"a hometown association, because she lives in the village", why:"A hometown association is an organization of migrants from one town; she is one person at home."}]},
+     {t:"part of a transnational social field, even though she has not migrated", ok:true, why:"A social field also includes people who never move but take part in ties across borders, as Bao’s mother does."},
+     {t:"a transmigrant, because she migrated", why:"Bao’s mother has never left the village, so she hasn’t migrated."},
+     {t:"outside migration studies entirely", why:"Transnational research clearly includes relatives like Bao’s mother."},
+     {t:"a hometown association, because she lives in the village", why:"A hometown association is an organization of migrants from one town. Bao’s mother is one person at home."}]},
    {id:"e4u22-q21", lesson:"e4u22-l3", level:2, q:"A returnee persuades her town’s council to publish its budget online, as her city abroad does. In Levitt’s terms this is mainly…", options:[
-     {t:"a social remittance, of the “systems of practice” type", ok:true, why:"A new way of doing things, carried from abroad, is a system of practice."},
-     {t:"a financial remittance", why:"No money is sent; an idea and practice travel."},
-     {t:"brain drain", why:"Brain drain is the loss of skilled people, not the spread of a practice."},
-     {t:"a hometown association", why:"A hometown association is an organization; this is one person bringing back a practice."}]},
+     {t:"a social remittance, of the “systems of practice” type", ok:true, why:"She brought a new way of doing things home from abroad. Levitt calls this type “systems of practice”."},
+     {t:"a financial remittance", why:"She isn’t sending any money. What she brings home is an idea and a practice."},
+     {t:"brain drain", why:"Brain drain means that a place loses skilled people. In this case, a practice is spreading."},
+     {t:"a hometown association", why:"A hometown association is an organization. In this case, one person is bringing back a practice."}]},
    {id:"e4u22-q22", lesson:"e4u22-l9", level:1, q:"What is methodological nationalism?", options:[
-     {t:"Treating the nation-state as society’s natural unit", ok:true, why:"Researchers treat the nation-state as the natural container of social life. Wimmer and Glick Schiller (2002) named this habit."},
-     {t:"A political movement for national independence", why:"That is nationalism or self-determination, not this research critique."},
-     {t:"Collecting data only through national censuses and registers", why:"Census use may reflect it, but the term names a broader assumption."},
-     {t:"Studying only one’s own country’s history", why:"The critique is about assuming societies stop at borders, wherever you study."}]},
+     {t:"Treating the nation-state as society’s natural unit", ok:true, why:"Researchers with this habit see the nation-state as the natural container of social life. Wimmer and Glick Schiller (2002) gave the habit its name."},
+     {t:"A political movement for national independence", why:"A movement for independence is about nationalism or self-determination. The term in the question is a critique of research."},
+     {t:"Collecting data only through national censuses and registers", why:"Relying on censuses may be a sign of it, but the term names a broader assumption."},
+     {t:"Studying only one’s own country’s history", why:"The critique is about assuming that societies stop at borders, and you can do that in any country you study."}]},
    {id:"e4u22-q23", lesson:"e4u22-l9", level:3, q:"A columnist claims: “Transnational ties are new; before the internet, migrants cut all links with home.” Which evidence best answers this?", options:[
-     {t:"Foner’s study of New York immigrants around 1900", ok:true, why:"Foner showed those immigrants sent money, traveled back and followed homeland politics. The pattern is old; technology changed its speed and cost."},
-     {t:"Vertovec’s work on superdiversity in present-day London", why:"That concerns the complexity of diversity, not whether old migrants kept ties."},
-     {t:"Berry’s acculturation grid", why:"Berry’s model is about combining cultures, not about historical cross-border ties."},
-     {t:"Portes and Zhou on the second generation", why:"Their work concerns children’s paths, not historical ties to home."}]},
+     {t:"Foner’s study of New York immigrants around 1900", ok:true, why:"Foner showed that these immigrants sent money, traveled back and followed politics at home. The ties are old, and technology changed their speed and cost."},
+     {t:"Vertovec’s work on superdiversity in present-day London", why:"Vertovec’s work is about how complex diversity is today. It doesn’t tell us whether earlier migrants kept their ties."},
+     {t:"Berry’s acculturation grid", why:"Berry’s model is about how people combine cultures. It doesn’t look at ties across borders in the past."},
+     {t:"Portes and Zhou on the second generation", why:"Portes and Zhou wrote about the paths that children of immigrants take. They don’t answer a question about earlier ties to home."}]},
    {id:"e4u22-q24", lesson:"e4u22-l9", level:2, q:"Which statement about transnational ties and integration does research support?", options:[
-     {t:"It depends: they can reinforce or pull against each other.", ok:true, why:"They can add up, reinforce each other or sometimes pull against each other, depending on the person and context. Erdal and Oeppen (2013) describe this range of interactions."},
-     {t:"Transnational ties always prevent migrants from integrating.", why:"Research doesn’t find a simple trade-off."},
-     {t:"Integrated migrants never keep ties with home.", why:"Many well-integrated people keep strong ties."},
-     {t:"Only refugees keep transnational ties.", why:"All kinds of migrants can keep them."}]},
+     {t:"It depends: they can reinforce or pull against each other.", ok:true, why:"The two can add up, reinforce each other or sometimes pull against each other, depending on the person and the context. Erdal and Oeppen (2013) describe this range."},
+     {t:"Transnational ties always prevent migrants from integrating.", why:"Research doesn’t find that more of one always means less of the other."},
+     {t:"Integrated migrants never keep ties with home.", why:"Many well-integrated people keep strong ties with home."},
+     {t:"Only refugees keep transnational ties.", why:"All kinds of migrants can keep transnational ties, not only refugees."}]},
    {id:"e4u22-q25", lesson:"e4u22-l9", level:1, q:"Superdiversity, in Vertovec’s sense, refers to…", options:[
-     {t:"diversity shaped by many variables, not just ethnicity", ok:true, why:"Cross-cutting variables include legal status, rights, skills, age and time since arrival. That “diversification of diversity” is his central point."},
-     {t:"a city with more than a million people from many places", why:"Size isn’t the definition."},
-     {t:"diversity in the natural environment", why:"That is biodiversity."},
-     {t:"a single large immigrant community", why:"It stresses complexity within and across groups."}]},
+     {t:"diversity shaped by many variables, not just ethnicity", ok:true, why:"These variables include legal status, rights, skills, age and time since arrival, and they cut across each other. Vertovec’s central point is this “diversification of diversity”."},
+     {t:"a city with more than a million people from many places", why:"The size of a city isn’t part of the definition."},
+     {t:"diversity in the natural environment", why:"Diversity in the natural environment is called biodiversity."},
+     {t:"a single large immigrant community", why:"Superdiversity stresses how much people differ within and across groups, not one community’s size."}]},
    {id:"e4u22-q26", lesson:"e4u22-l9", level:2, q:"Portes, Guarnizo and Landolt (1999) argued that “transnational” should be used for…", options:[
-     {t:"regular, sustained cross-border activities, not every occasional contact", ok:true, why:"They wanted a stricter definition. Later surveys found that a minority took part regularly."},
-     {t:"any migrant at all", why:"They argued against stretching the term this far."},
-     {t:"only multinational companies", why:"Their concern was migrants’ activities."},
-     {t:"only people with dual citizenship", why:"Legal status wasn’t their criterion."}]},
+     {t:"regular, sustained cross-border activities, not every occasional contact", ok:true, why:"The three authors wanted a stricter definition. Later surveys found that only a minority of migrants took part regularly."},
+     {t:"any migrant at all", why:"The three authors thought that using the word for every migrant stretched it too far."},
+     {t:"only multinational companies", why:"The three authors were writing about what migrants do, so companies weren’t their topic."},
+     {t:"only people with dual citizenship", why:"The three authors looked at people’s activities, and legal status wasn’t their criterion."}]},
    {id:"e4u22-q27", lesson:"e4u22-l9", level:3, q:"Kofi, without secure legal status, hasn’t visited his family for eight years, while his cousin with citizenship visits every year. What point does this illustrate?", options:[
-     {t:"Transnational lives depend on resources and rights.", ok:true, why:"So they are unevenly shared: status and money shape who can keep ties in person."},
-     {t:"Kofi doesn’t care about his family.", why:"Nothing suggests this; his situation constrains him."},
-     {t:"Transnationalism only applies to people who are citizens.", why:"Ties exist in many forms, including calls and remittances, whatever one’s status."},
-     {t:"Superdiversity makes travel impossible.", why:"Superdiversity is a description of diversity. It does not cause limits on travel."}]},
+     {t:"Transnational lives depend on resources and rights.", ok:true, why:"Status and money decide who can keep up ties in person, so the chance to live a transnational life isn’t shared equally."},
+     {t:"Kofi doesn’t care about his family.", why:"We can’t conclude this from the case. Kofi’s legal situation limits what he can do."},
+     {t:"Transnationalism only applies to people who are citizens.", why:"People can keep ties whatever their status, for example through calls and remittances."},
+     {t:"Superdiversity makes travel impossible.", why:"Superdiversity describes how diverse a population is. It doesn’t stop anyone from traveling."}]},
    {id:"e4u22-q28", lesson:"e4u22-l4", level:1, q:"The Greek root of “diaspora” refers to…", options:[
-     {t:"scattering, as in sowing seeds", ok:true, why:"From *diaspeirein*, “to scatter across”, from *speirein*, “to sow”."},
-     {t:"a market", why:"The root is about scattering."},
-     {t:"a ship’s voyage", why:"The root is about sowing and scattering."},
-     {t:"a written law", why:"The root is about scattering."}]},
+     {t:"scattering, as in sowing seeds", ok:true, why:"The word comes from *diaspeirein*, “to scatter across”, which contains *speirein*, “to sow”."},
+     {t:"a market", why:"The Greek root is about scattering and has nothing to do with trade."},
+     {t:"a ship’s voyage", why:"The Greek root is about sowing and scattering, so ships don’t come into it."},
+     {t:"a written law", why:"The Greek root is about scattering and has nothing to do with law."}]},
    {id:"e4u22-q29", lesson:"e4u22-l4", level:2, q:"Cohen described some Caribbean peoples, whose ancestral homelands are many and distant, as a particular type of diaspora. Which?", options:[
-     {t:"Deterritorialized", ok:true, why:"Cohen added this type in his second edition (2008) for diasporas without one clear homeland territory."},
-     {t:"Trade", why:"Trade diasporas formed through commerce, such as Chinese and Lebanese trading networks."},
-     {t:"Imperial", why:"Imperial diasporas followed colonial expansion, such as British settlers."},
-     {t:"Labor", why:"Labor diasporas formed through movement for work, such as Indian indentured workers."}]},
+     {t:"Deterritorialized", ok:true, why:"Cohen added this type in his second edition (2008). It’s for diasporas that don’t have one clear homeland territory."},
+     {t:"Trade", why:"Trade diasporas formed through commerce. Cohen’s examples include Chinese and Lebanese trading networks."},
+     {t:"Imperial", why:"Imperial diasporas formed as empires expanded. British settlers are an example."},
+     {t:"Labor", why:"Labor diasporas formed when people moved for work, as Indian indentured workers did."}]},
    {id:"e4u22-q30", lesson:"e4u22-l4", level:1, q:"Which are Brubaker’s three core elements of diaspora?", options:[
-     {t:"Dispersion, homeland orientation and boundary maintenance", ok:true, why:"These are the elements he found in most definitions."},
-     {t:"Citizenship, shared wealth and a common language spoken at home", why:"None of these is among his three elements."},
-     {t:"Trade, empire and labor", why:"These resemble Cohen’s types, not Brubaker’s elements."},
-     {t:"Memory, myth and return", why:"These echo parts of Safran’s checklist, not Brubaker’s three elements."}]},
+     {t:"Dispersion, homeland orientation and boundary maintenance", ok:true, why:"Brubaker found these three elements in most definitions of diaspora."},
+     {t:"Citizenship, shared wealth and a common language spoken at home", why:"Brubaker’s list doesn’t include citizenship, wealth or language."},
+     {t:"Trade, empire and labor", why:"This list looks more like Cohen’s types of diaspora than Brubaker’s elements."},
+     {t:"Memory, myth and return", why:"These ideas come up in Safran’s checklist. They aren’t Brubaker’s three elements."}]},
    {id:"e4u22-q31", lesson:"e4u22-l4", level:3, q:"A government minister says: “Our diaspora of ten million stands united behind our policies.” What would Brubaker advise an analyst to do?", options:[
-     {t:"Treat it as a claim: ask who makes it, why, and who disagrees.", ok:true, why:"Ask too who among people of that origin doesn’t identify with it. Brubaker warned against treating a diaspora as a unified, countable group."},
-     {t:"Accept the number and unity as facts.", why:"That is the “groupism” Brubaker cautioned against."},
-     {t:"Ignore the claim completely because diasporas don’t really exist.", why:"He doesn’t deny diasporas; he asks how the category is used."},
-     {t:"Count only people who plan to return.", why:"Return isn’t one of his core elements."}]},
+     {t:"Treat it as a claim: ask who makes it, why, and who disagrees.", ok:true, why:"You could also ask who among people of that origin doesn’t identify with the diaspora at all. Brubaker warned against treating it as a unified group that you can count."},
+     {t:"Accept the number and unity as facts.", why:"If you accept this, you treat ten million people as one group with one view. Brubaker calls this “groupism” and warns against it."},
+     {t:"Ignore the claim completely because diasporas don’t really exist.", why:"Brubaker doesn’t say that diasporas don’t exist. He asks how people use the category."},
+     {t:"Count only people who plan to return.", why:"A plan to return isn’t one of Brubaker’s core elements."}]},
    {id:"e4u22-q32", lesson:"e4u22-l10", level:2, q:"Mexico set up an office for Mexicans abroad in 2003. The Philippines set up one for Filipinos abroad in 1980. What are these examples of?", options:[
-     {t:"Diaspora institutions created by origin states", ok:true, why:"Gamlen showed that such institutions had become common around the world."},
-     {t:"Integration programs run by destination countries", why:"Both are run by the countries people left, for their emigrants."},
-     {t:"Hometown associations run by migrants", why:"Hometown associations are migrants’ own organizations; these are government bodies."},
-     {t:"Diaspora bonds", why:"Bonds are one engagement tool; these are offices that run many programs."}]},
+     {t:"Diaspora institutions created by origin states", ok:true, why:"Governments set these offices up for their own people abroad. Gamlen showed that such institutions had become common around the world."},
+     {t:"Integration programs run by destination countries", why:"Both offices are run by the countries that people left, and they serve those countries’ emigrants."},
+     {t:"Hometown associations run by migrants", why:"Migrants run hometown associations themselves, while these two offices are government bodies."},
+     {t:"Diaspora bonds", why:"Bonds are one tool of engagement. These are offices, and they run many programs."}]},
    {id:"e4u22-q33", lesson:"e4u22-l11", level:2, q:"How does the new economics of labor migration tend to interpret return?", options:[
-     {t:"As a planned success, once goals are met", ok:true, why:"NELM sees migration as a household strategy with goals, such as a savings or family target."},
-     {t:"As proof that the migration project failed", why:"That is closer to the neoclassical view."},
-     {t:"As impossible", why:"NELM expects many migrants to return."},
-     {t:"As always forced", why:"NELM focuses on planned, voluntary return."}]},
+     {t:"As a planned success, once goals are met", ok:true, why:"The new economics (NELM) sees migration as a household strategy with goals, such as a savings or family target. When the goal is met, going home makes sense."},
+     {t:"As proof that the migration project failed", why:"Seeing return as failure is closer to the neoclassical view."},
+     {t:"As impossible", why:"The new economics expects many migrants to return."},
+     {t:"As always forced", why:"The new economics focuses on returns that people plan and choose."}]},
    {id:"e4u22-q34", lesson:"e4u22-l11", level:1, q:"Francesco Cerase’s four types of return (1974) came from a study of which returnees?", options:[
-     {t:"Italians returning from the United States", ok:true, why:"In that study he found four types: failure, going back to old ways, bringing new ideas, and retiring."},
-     {t:"Engineers moving between Silicon Valley and Taiwan", why:"That is AnnaLee Saxenian’s study, *The New Argonauts* (2006)."},
-     {t:"Chinese students returning from study abroad", why:"They are the *haigui*, but they weren’t Cerase’s subject."},
-     {t:"Refugees returning under voluntary repatriation", why:"Cerase studied labor migrants returning to Italy."}]},
+     {t:"Italians returning from the United States", ok:true, why:"Cerase found four types among them: people who had failed abroad, went back to old ways, brought new ideas, or retired."},
+     {t:"Engineers moving between Silicon Valley and Taiwan", why:"AnnaLee Saxenian studied these engineers in *The New Argonauts* (2006)."},
+     {t:"Chinese students returning from study abroad", why:"These returnees are called *haigui*, but Cerase didn’t study them."},
+     {t:"Refugees returning under voluntary repatriation", why:"Cerase studied labor migrants who returned to Italy, so refugees weren’t his subject."}]},
    {id:"e4u22-q35", lesson:"e4u22-l11", level:3, q:"Ines, raised abroad, moves to her parents’ home country and struggles with the language and with having her degree recognized. What does this show?", options:[
-     {t:"Even descendants can find “return” hard.", ok:true, why:"“Return” can be to a place someone has never lived, and reintegration, or integration, can be hard even for people of that origin. Ancestral return and reintegration difficulties are both covered in the lesson."},
-     {t:"Return migration is always easy for descendants.", why:"Her experience shows the opposite."},
-     {t:"She isn’t a migrant at all.", why:"She has moved countries, so she is migrating."},
-     {t:"Degrees are always recognized in a parent’s country.", why:"Recognition of qualifications is a common problem."}]},
+     {t:"Even descendants can find “return” hard.", ok:true, why:"People sometimes “return” to a place where they’ve never lived. Settling in can be hard even for someone with family roots there, as Ines finds with the language and her degree."},
+     {t:"Return migration is always easy for descendants.", why:"Ines is struggling, so her experience shows the opposite."},
+     {t:"She isn’t a migrant at all.", why:"Ines has moved from one country to another, so she is a migrant."},
+     {t:"Degrees are always recognized in a parent’s country.", why:"Many people have trouble getting their qualifications recognized, and Ines is one of them."}]},
    {id:"e4u22-q36", lesson:"e4u22-l4", level:1, q:"Which criticism was made of Safran’s 1991 checklist?", options:[
-     {t:"It was modeled closely on the Jewish experience.", ok:true, why:"Many groups do not share features such as a wish to return. Critics noted that few groups fit every point, especially the return point."},
-     {t:"It ignored the homeland and its memory completely.", why:"Homeland memory and orientation run through his list."},
-     {t:"It was written in 2015.", why:"It appeared in 1991, in the journal’s first issue."},
-     {t:"It defined diaspora only by wealth.", why:"Wealth isn’t one of his features."}]},
+     {t:"It was modeled closely on the Jewish experience.", ok:true, why:"Critics noted that few groups fit every point on the list. In particular, many don’t share the wish to return."},
+     {t:"It ignored the homeland and its memory completely.", why:"The homeland and its memory come up again and again in Safran’s list."},
+     {t:"It was written in 2015.", why:"Safran’s checklist appeared in 1991, in the journal’s first issue."},
+     {t:"It defined diaspora only by wealth.", why:"Safran’s features don’t include wealth."}]},
    {id:"e4u22-q37", lesson:"e4u22-l5", level:1, q:"The study by Alesina, Miano and Stantcheva covered six countries. How did people’s guesses of the immigrant share compare with the real figure?", options:[
-     {t:"They greatly overestimated it.", ok:true, why:"In all six countries, respondents overestimated the share of immigrants."},
-     {t:"They guessed almost exactly.", why:"Their estimates were far too high."},
-     {t:"They greatly underestimated it.", why:"The error went the other way."},
-     {t:"The study didn’t ask.", why:"This was a central question of the study."}]},
+     {t:"They greatly overestimated it.", ok:true, why:"People in all six countries thought that the share of immigrants was much higher than it really was."},
+     {t:"They guessed almost exactly.", why:"People’s estimates were far too high."},
+     {t:"They greatly underestimated it.", why:"People were wrong in the other direction."},
+     {t:"The study didn’t ask.", why:"This was one of the central questions in the study."}]},
    {id:"e4u22-q38", lesson:"e4u22-l5", level:2, q:"Imagine a headline that reads: “Wave of arrivals swamps local services.” Which framing device is most obvious?", options:[
-     {t:"Water metaphors for people", ok:true, why:"“Wave” and “swamps” present people as a natural disaster and frame migration as an overwhelming force."},
-     {t:"A human interest story about one person", why:"No individual is mentioned."},
-     {t:"A sourced statistic with a year", why:"The headline gives no figures or sources."},
-     {t:"A quotation from a migrant", why:"No one is quoted."}]},
+     {t:"Water metaphors for people", ok:true, why:"“Wave” and “swamps” make people sound like a natural disaster and migration like a force that nobody can stop."},
+     {t:"A human interest story about one person", why:"The headline doesn’t mention any individual person."},
+     {t:"A sourced statistic with a year", why:"The headline doesn’t give any figures or sources."},
+     {t:"A quotation from a migrant", why:"The headline doesn’t quote anybody."}]},
    {id:"e4u22-q39", lesson:"e4u22-l5", level:1, q:"According to Entman (1993), framing works by…", options:[
-     {t:"selecting and emphasizing some aspects of reality", ok:true, why:"Some aspects are made more salient to promote a problem definition, cause, moral judgment and remedy. This is his widely cited definition."},
-     {t:"printing every available fact equally and in full", why:"Framing is about selection and emphasis."},
-     {t:"only using false information", why:"Frames can be built entirely from true details."},
-     {t:"putting pictures in frames", why:"The term is a metaphor for selection and emphasis."}]},
+     {t:"selecting and emphasizing some aspects of reality", ok:true, why:"In Entman’s widely cited definition, some aspects are made more salient. This promotes a certain view of the problem, its cause, a moral judgment and a remedy."},
+     {t:"printing every available fact equally and in full", why:"Framing means choosing and stressing some facts, so it can’t give all of them equally."},
+     {t:"only using false information", why:"A frame can be built entirely from true details."},
+     {t:"putting pictures in frames", why:"“Framing” is a metaphor here. It stands for choosing and stressing some aspects."}]},
    {id:"e4u22-q40", lesson:"e4u22-l5", level:2, q:"What did Pettigrew and Tropp’s 2006 meta-analysis of more than 500 studies find?", options:[
-     {t:"Intergroup contact typically reduces prejudice.", ok:true, why:"This is the main finding, supporting Allport’s contact hypothesis."},
-     {t:"Contact always increases prejudice.", why:"The overall finding was the opposite."},
-     {t:"Contact has no measurable effect.", why:"They found a consistent effect."},
-     {t:"Only online contact matters.", why:"The studies covered many kinds of contact."}]},
+     {t:"Intergroup contact typically reduces prejudice.", ok:true, why:"This was the main finding, and it supports Allport’s contact hypothesis."},
+     {t:"Contact always increases prejudice.", why:"Overall, the studies showed the opposite."},
+     {t:"Contact has no measurable effect.", why:"Pettigrew and Tropp found a consistent effect across the studies."},
+     {t:"Only online contact matters.", why:"The studies covered many kinds of contact, not just online contact."}]},
    {id:"e4u22-q41", lesson:"e4u22-l12", level:3, q:"Marco reads: “Study proves immigration destroys wages.” The article cites a single reanalysis of the 1980 Mariel boatlift. What is the most careful response?", options:[
-     {t:"The Mariel case is contested; reviews find small effects.", ok:true, why:"Different researchers using different samples reached different results. Broad reviews such as the US National Academies’ find very small overall long-run effects. One contested study can’t prove a general claim. Reviews weigh many studies."},
-     {t:"The headline is proven, because the study is about a real event.", why:"A real event can still be analyzed in disputed ways."},
-     {t:"Wages can never be affected by anything.", why:"Wages respond to many things; the question is size and who is affected."},
-     {t:"Any study about Miami is irrelevant.", why:"It is relevant evidence, just not the final word."}]},
+     {t:"The Mariel case is contested; reviews find small effects.", ok:true, why:"Researchers who used different samples got different results for Mariel. Broad reviews, such as the one by the US National Academies, weigh many studies and find very small overall long-run effects. One contested study can’t prove a general claim."},
+     {t:"The headline is proven, because the study is about a real event.", why:"The boatlift really happened, but researchers can still disagree about how to analyze it."},
+     {t:"Wages can never be affected by anything.", why:"Many things affect wages. Researchers want to know how large the effect is and who feels it."},
+     {t:"Any study about Miami is irrelevant.", why:"A study about Miami is relevant evidence, but it doesn’t settle the question alone."}]},
    {id:"e4u22-q42", lesson:"e4u22-l5", level:2, q:"Which statement about xenophobia is accurate?", options:[
-     {t:"It is hostility toward people seen as foreigners.", ok:true, why:"It overlaps with racism but is not identical, and it occurs in every region. The 2001 Durban conference named them together; cases such as South Africa in 2008 show it isn’t limited to one region."},
-     {t:"It exists only in rich countries with many migrants.", why:"Xenophobic violence has occurred in many regions, including South Africa in 2008."},
-     {t:"It is exactly the same as racism.", why:"It targets perceived foreignness, which can cut across racial categories."},
-     {t:"It is a legal status.", why:"It is an attitude and behavior, not a status."}]},
+     {t:"It is hostility toward people seen as foreigners.", ok:true, why:"Xenophobia overlaps with racism, but the two aren’t identical. The 2001 Durban conference named them together. Cases such as South Africa in 2008 show that it isn’t limited to one region."},
+     {t:"It exists only in rich countries with many migrants.", why:"Xenophobic violence has happened in many regions, for example in South Africa in 2008."},
+     {t:"It is exactly the same as racism.", why:"Xenophobia targets people who are seen as foreign, and that can cut across racial categories."},
+     {t:"It is a legal status.", why:"Xenophobia is a matter of attitudes and behavior. It isn’t a legal status."}]},
    {id:"e4u22-q43", lesson:"e4u22-l12", level:2, q:"What is the net fiscal impact of a group of migrants?", options:[
-     {t:"The taxes they pay minus the public spending they receive", ok:true, why:"Reviews such as the OECD’s (2014) found it usually small, rarely beyond 0.5% of GDP either way."},
-     {t:"The total wages they earn", why:"Wages are income, not the balance of taxes and public spending."},
-     {t:"The money they send home", why:"That is remittances."},
-     {t:"The number of migrants divided by GDP", why:"The impact compares taxes paid with spending received."}]},
+     {t:"The taxes they pay minus the public spending they receive", ok:true, why:"Reviews such as the OECD’s (2014) found that this impact is usually small, rarely beyond 0.5% of GDP either way."},
+     {t:"The total wages they earn", why:"Wages are people’s income. The fiscal impact is about public money, so it looks at taxes and spending."},
+     {t:"The money they send home", why:"Money that migrants send home is called remittances."},
+     {t:"The number of migrants divided by GDP", why:"The fiscal impact compares the taxes people pay with the spending they receive. It isn’t a count of people."}]},
    {id:"e4u22-q44", lesson:"e4u22-l13", level:3, q:"A student plans to interview workers at a factory and asks the manager to choose participants and sit in on interviews. What is the main ethical problem?", options:[
-     {t:"The manager’s power undermines consent and confidentiality.", ok:true, why:"Workers may feel unable to refuse or speak freely. Gatekeeper pressure is a key risk in migration research, especially for workers tied to employers."},
-     {t:"There is no problem, because the manager knows the workers best.", why:"Knowing the workers doesn’t remove the pressure created by power over their jobs."},
-     {t:"Interviews should never be used in research.", why:"Interviews are a standard method; the problem is how this one is set up."},
-     {t:"The problem is only that the interviews might be too long.", why:"Length matters less than consent and confidentiality here."}]},
+     {t:"The manager’s power undermines consent and confidentiality.", ok:true, why:"The workers may not feel able to refuse or speak freely. Pressure from gatekeepers is a key risk in migration research, especially when workers are tied to their employer."},
+     {t:"There is no problem, because the manager knows the workers best.", why:"The manager may know the workers well but still has power over their jobs, and that puts pressure on them."},
+     {t:"Interviews should never be used in research.", why:"Interviews are a standard method. The problem is how these ones are set up."},
+     {t:"The problem is only that the interviews might be too long.", why:"The length of the interviews matters less here than consent and confidentiality."}]},
    {id:"e4u22-q45", lesson:"e4u22-l13", level:2, q:"What did Mackenzie, McDowell and Pittaway (2007) argue about refugee research?", options:[
-     {t:"It should go beyond “do no harm”.", ok:true, why:"Research should build respectful, reciprocal relationships and involve refugees as partners. That is the argument of “Beyond ‘Do No Harm’”."},
-     {t:"Refugees should never be researched.", why:"They argued for better research relationships, not for no research."},
-     {t:"Consent isn’t needed in emergencies.", why:"They called for more care, not less."},
-     {t:"Researchers should only use government records.", why:"Their focus was on ethical relationships with participants."}]},
+     {t:"It should go beyond “do no harm”.", ok:true, why:"In “Beyond ‘Do No Harm’”, they argued that researchers should build respectful, reciprocal relationships and involve refugees as partners."},
+     {t:"Refugees should never be researched.", why:"The authors wanted better research relationships. They didn’t want research with refugees to stop."},
+     {t:"Consent isn’t needed in emergencies.", why:"The authors called for more care with refugees, so they wouldn’t drop consent."},
+     {t:"Researchers should only use government records.", why:"The authors were writing about ethical relationships with the people who take part, so records weren’t their focus."}]},
    /* ---- New questions (December 2026 redo) ---- */
    {id:"e4u22-q46", lesson:"e4u22-l1", level:1, q:"What does “incorporation” mean in migration research?", options:[
-     {t:"How newcomers become part of a place’s economy, politics, schools and social life", ok:true, why:"Incorporation is the broad research word; integration is the most common policy word for it."},
-     {t:"Registering a new company", why:"That is the business meaning of the word. In migration research it means becoming part of a society."},
-     {t:"Counting how many migrants arrive each year", why:"That is measuring flows. Incorporation is about what happens after arrival."},
-     {t:"Giving newcomers citizenship on arrival", why:"Citizenship is one part of it at most. Incorporation covers jobs, schools, neighborhoods and social life too."}]},
+     {t:"How newcomers become part of a place’s economy, politics, schools and social life", ok:true, why:"Researchers use “incorporation” as a broad word for this. In policy, the most common word is “integration”."},
+     {t:"Registering a new company", why:"In business, the word can mean this. In migration research, it means becoming part of a society."},
+     {t:"Counting how many migrants arrive each year", why:"Counting arrivals is measuring flows. Incorporation is about what happens after people arrive."},
+     {t:"Giving newcomers citizenship on arrival", why:"Citizenship is one part of incorporation at most. The word also covers jobs, schools, neighborhoods and social life."}]},
    {id:"e4u22-q47", lesson:"e4u22-l1", level:3, q:"Hugo speaks the local language fluently and has many local friends, but his engineering degree isn’t recognized, so he works in a warehouse. What does Ager and Strang’s framework help you say about his case?", options:[
-     {t:"Integration is uneven: strong in some areas, weak in employment.", ok:true, why:"Language (a facilitator) and social connections are strong, while a marker and means, employment, is blocked."},
-     {t:"He is fully integrated, because he speaks the language.", why:"Language is one facilitator. The framework looks at ten domains, and employment is weak here."},
-     {t:"He has not integrated at all.", why:"He is strong in several domains. The framework shows integration area by area."},
+     {t:"Integration is uneven: strong in some areas, weak in employment.", ok:true, why:"Hugo’s language (a facilitator) and his social connections are strong. Employment, one of the markers and means, is blocked because his degree isn’t recognized."},
+     {t:"He is fully integrated, because he speaks the language.", why:"Language is only one facilitator. The framework looks at ten domains, and Hugo’s employment is weak."},
+     {t:"He has not integrated at all.", why:"Hugo is strong in several domains. The framework lets you look at integration area by area."},
      {t:"Only his rights and citizenship matter.", why:"Rights are the foundation, but the framework also looks at jobs, language and social ties."}]},
    {id:"e4u22-q48", lesson:"e4u22-l6", level:1, q:"Which measure is typical of a multicultural policy?", options:[
-     {t:"Public money for heritage-language classes run by community groups", ok:true, why:"Public money for each group’s own culture and language is a typical step of this model."},
-     {t:"A required civic test for permanent residence", why:"That is civic integration."},
-     {t:"A ban on minority languages in schools", why:"That is forced assimilation, the opposite of recognizing groups."},
-     {t:"Official statistics that never record ethnicity", why:"That fits the French republican model, which avoids recognizing groups."}]},
+     {t:"Public money for heritage-language classes run by community groups", ok:true, why:"The money supports each group’s own culture and language, which is typical of a multicultural policy."},
+     {t:"A required civic test for permanent residence", why:"A required civic test is an example of civic integration."},
+     {t:"A ban on minority languages in schools", why:"Banning minority languages is forced assimilation. Multicultural policies recognize the groups and their languages."},
+     {t:"Official statistics that never record ethnicity", why:"These statistics fit the French republican model, which avoids recognizing groups."}]},
    {id:"e4u22-q49", lesson:"e4u22-l6", level:2, q:"Supporters and critics of civic integration tests disagree. Which pair states their views fairly?", options:[
-     {t:"Supporters: tests teach useful skills. Critics: tests filter who may stay and burden migrants.", ok:true, why:"Supporters also say tests give a clear path. Both sides are stated in their own strongest terms, without taking a side."},
-     {t:"Supporters: tests are perfect. Critics: tests are always racist.", why:"Neither side is stated fairly; these are caricatures, not the arguments the lesson describes."},
-     {t:"Supporters: tests recognize and celebrate each group’s culture. Critics: tests cause riots in cities.", why:"Recognizing groups is multiculturalism, and nothing in the lesson links tests to riots."},
-     {t:"Both sides agree that tests have no effect.", why:"They disagree about the effects; that is the debate."}]},
+     {t:"Supporters: tests teach useful skills. Critics: tests filter who may stay and burden migrants.", ok:true, why:"Supporters also say that tests give people a clear path. This pair gives each side its strongest arguments and doesn’t take a side."},
+     {t:"Supporters: tests are perfect. Critics: tests are always racist.", why:"Both views are exaggerated here. The lesson describes real arguments on each side, and these aren’t the ones."},
+     {t:"Supporters: tests recognize and celebrate each group’s culture. Critics: tests cause riots in cities.", why:"Recognizing groups is part of multiculturalism, and the lesson doesn’t link tests to riots."},
+     {t:"Both sides agree that tests have no effect.", why:"The two sides disagree about what effects the tests have, and the debate is about this."}]},
    {id:"e4u22-q50", lesson:"e4u22-l6", level:3, q:"In 2008 a public commission in Quebec, led by Bouchard and Taylor, proposed a model built on contact between groups. It made French the shared public language. What does that choice show?", options:[
-     {t:"A shared civic core around which groups meet and mix", ok:true, why:"Interculturalism stresses contact between groups within a common core, here a common public language."},
-     {t:"Public money for each group’s separate institutions", why:"That is closer to multiculturalism. The shared language is about a common core."},
-     {t:"A test newcomers must pass before arriving", why:"That is civic integration. The commission recommended a model of contact and exchange."},
-     {t:"Treating people only as individual citizens, never as groups", why:"That describes France’s republican model."}]},
+     {t:"A shared civic core around which groups meet and mix", ok:true, why:"Interculturalism stresses contact between groups within a common core. In Quebec, French as the shared public language is part of that core."},
+     {t:"Public money for each group’s separate institutions", why:"Paying for separate institutions is closer to multiculturalism. A shared language gives everyone something in common."},
+     {t:"A test newcomers must pass before arriving", why:"A required test belongs to civic integration. The commission recommended a model of contact and exchange."},
+     {t:"Treating people only as individual citizens, never as groups", why:"Seeing only individual citizens is typical of France’s republican model."}]},
    {id:"e4u22-q51", lesson:"e4u22-l7", level:1, q:"What does MIPEX measure?", options:[
-     {t:"Countries’ integration laws and policies, scored from 0 to 100 in eight areas", ok:true, why:"It is a policy index: it scores rules on paper, such as access to jobs, education and citizenship."},
-     {t:"Migrants’ employment rates", why:"That is an outcome measure, from sources such as OECD and EU indicators."},
-     {t:"How at home migrants feel", why:"That needs a survey of feelings and relationships."},
-     {t:"The number of migrants in each country", why:"MIPEX scores policies, not population numbers."}]},
+     {t:"Countries’ integration laws and policies, scored from 0 to 100 in eight areas", ok:true, why:"MIPEX is a policy index. It scores the rules on paper, for example on access to jobs, education and citizenship."},
+     {t:"Migrants’ employment rates", why:"Employment rates are an outcome. You can find them in sources such as the OECD and EU indicators."},
+     {t:"How at home migrants feel", why:"To find out how people feel, you need a survey of feelings and relationships."},
+     {t:"The number of migrants in each country", why:"MIPEX scores policies. It doesn’t count people."}]},
    {id:"e4u22-q52", lesson:"e4u22-l7", level:2, q:"Suppose migrants’ employment rate is 55% and the native-born rate is 70%. A journalist writes that migrants’ rate is “15% lower”. What is the precise way to say it?", options:[
-     {t:"It is 15 percentage points lower.", ok:true, why:"Subtracting one percentage from another gives percentage points: 70 − 55 = 15. A relative difference would be a different number (15 ÷ 70, about 21%)."},
-     {t:"It is 15 times lower.", why:"55% is not 15 times smaller than 70%. The difference is 15 percentage points."},
-     {t:"It is 125% lower.", why:"That adds the two rates. Subtract them instead."},
-     {t:"The two rates can’t be compared at all.", why:"They can be compared; just say the gap in percentage points."}]},
+     {t:"It is 15 percentage points lower.", ok:true, why:"When you subtract one percentage from another, you get percentage points: 70 − 55 = 15. The relative difference is another number (15 ÷ 70, about 21%)."},
+     {t:"It is 15 times lower.", why:"“15 times lower” would be a huge gap. 70% and 55% are 15 percentage points apart."},
+     {t:"It is 125% lower.", why:"You added the two rates. Subtract one from the other instead."},
+     {t:"The two rates can’t be compared at all.", why:"You can compare the two rates. Give the gap in percentage points."}]},
    {id:"e4u22-q53", lesson:"e4u22-l7", level:2, q:"Under China’s household registration system (hukou), many people who moved from villages to cities lacked full access to city schools and health care. What does this case show about integration?", options:[
-     {t:"Integration questions arise for internal migrants too.", ok:true, why:"People can face barriers to belonging without crossing a border."},
-     {t:"Integration only concerns people who cross borders.", why:"This case shows the opposite."},
-     {t:"Hukou is a model of multiculturalism.", why:"It is a system of records that limits who can use city services. It is not about support for cultures."},
-     {t:"Internal migrants never face any barriers.", why:"The case describes barriers to schools and health care."}]},
+     {t:"Integration questions arise for internal migrants too.", ok:true, why:"These people never crossed a border, but they still faced barriers to belonging in the city."},
+     {t:"Integration only concerns people who cross borders.", why:"The people in this case moved inside China, so it shows the opposite."},
+     {t:"Hukou is a model of multiculturalism.", why:"Hukou is a system of records that limits who can use city services. It isn’t there to support different cultures."},
+     {t:"Internal migrants never face any barriers.", why:"The people in this case did face barriers, because they lacked full access to schools and health care."}]},
    {id:"e4u22-q54", lesson:"e4u22-l7", level:3, q:"Uganda lets refugees work and move around the country, and many in settlements get plots of land. Why is this often cited as an example?", options:[
-     {t:"It is a form of local integration, a durable solution for refugees.", ok:true, why:"Giving refugees the right to work, move and farm helps them build lives where they are."},
-     {t:"It is an example of civic integration tests.", why:"Nothing in the case involves courses or tests."},
-     {t:"It shows that refugees are always returned home once their country is safe.", why:"This approach helps refugees settle where they are, not return."},
-     {t:"It is assimilation forced by law.", why:"Nothing in the case forces refugees to give up their culture. It gives them rights to work and move."}]},
+     {t:"It is a form of local integration, a durable solution for refugees.", ok:true, why:"With the right to work, move and farm, refugees can build a life where they are."},
+     {t:"It is an example of civic integration tests.", why:"The case doesn’t mention any courses or tests."},
+     {t:"It shows that refugees are always returned home once their country is safe.", why:"Uganda’s approach helps refugees settle where they are. It isn’t about sending them home."},
+     {t:"It is assimilation forced by law.", why:"Uganda gives refugees rights to work and move. The case doesn’t say that they’re forced to give up their culture."}]},
    {id:"e4u22-q55", lesson:"e4u22-l2", level:1, q:"What is acculturative stress?", options:[
-     {t:"The strain of learning new rules, losing support and facing prejudice", ok:true, why:"Social support, language learning and a welcoming environment tend to ease it."},
-     {t:"The excitement and joy of discovering a new culture in the first weeks", why:"Acculturation can bring joys too, but the term names the strain."},
-     {t:"A legal status for new arrivals", why:"It is a psychological experience, not a legal status."},
-     {t:"Another name for the melting pot", why:"The melting pot is a wider-society strategy; acculturative stress is a strain people feel."}]},
+     {t:"The strain of learning new rules, losing support and facing prejudice", ok:true, why:"Social support, learning the language and a welcoming environment tend to make this stress easier to bear."},
+     {t:"The excitement and joy of discovering a new culture in the first weeks", why:"Getting to know a new culture can bring joy too, but this term is the name for the strain."},
+     {t:"A legal status for new arrivals", why:"Acculturative stress is something people experience psychologically. It isn’t a legal status."},
+     {t:"Another name for the melting pot", why:"The melting pot is a strategy of the wider society. Acculturative stress is a strain that people feel."}]},
    {id:"e4u22-q56", lesson:"e4u22-l2", level:3, q:"Mina keeps her own culture at home and takes a full part in the wider society at work. A survey asks one question about her whole life and calls her “separated”. Which comment is most accurate?", options:[
-     {t:"The label is misleading, because strategies differ by area of life.", ok:true, why:"At work she is closer to integration or assimilation. One label for a whole life can mislead, which is a standard critique of how the model is used."},
-     {t:"The label is right, because she keeps her heritage culture.", why:"Keeping heritage culture is only one of Berry’s two questions. She also takes part in the wider society."},
-     {t:"She must be marginalized.", why:"Marginalization means little connection to either culture. She is connected to both."},
-     {t:"Berry’s model can’t describe her at all.", why:"It can, if it is applied area by area."}]},
+     {t:"The label is misleading, because strategies differ by area of life.", ok:true, why:"At work, Mina is closer to integration or assimilation. One label for a whole life can mislead, and this is a standard critique of how the model is used."},
+     {t:"The label is right, because she keeps her heritage culture.", why:"Keeping the heritage culture is only one of Berry’s two questions. Mina also takes part in the wider society."},
+     {t:"She must be marginalized.", why:"Marginalization means having little connection to either culture, and Mina is connected to both."},
+     {t:"Berry’s model can’t describe her at all.", why:"The model can describe Mina if you apply it to one area of her life at a time."}]},
    {id:"e4u22-q57", lesson:"e4u22-l8", level:2, q:"Selective acculturation, as Portes and Rumbaut described it, means…", options:[
-     {t:"learning the new language and ways while keeping key parts of the parents’ culture", ok:true, why:"This includes the parents’ language, and it relies on community support. They linked it to better school results and less conflict between parents and children."},
-     {t:"choosing which country to migrate to", why:"The term is about how children combine two cultures, not about destinations."},
-     {t:"dropping the parents’ culture completely", why:"That is closer to assimilation. Selective acculturation keeps key parts of it."},
-     {t:"a government test that children of migrants must take at school to show how well they have adapted", why:"It is a pattern in families’ lives, not a policy or test."}]},
+     {t:"learning the new language and ways while keeping key parts of the parents’ culture", ok:true, why:"The children keep the parents’ language too, and they rely on support from the community. Portes and Rumbaut linked this to better school results and less conflict between parents and children."},
+     {t:"choosing which country to migrate to", why:"The term describes how children combine two cultures. It has nothing to do with choosing a country."},
+     {t:"dropping the parents’ culture completely", why:"Dropping the parents’ culture is closer to assimilation. Selective acculturation keeps key parts of it."},
+     {t:"a government test that children of migrants must take at school to show how well they have adapted", why:"Selective acculturation is a pattern in families’ lives. There’s no test or policy with this name."}]},
    {id:"e4u22-q58", lesson:"e4u22-l3", level:1, q:"Which is a political transnational tie?", options:[
-     {t:"Voting in a national election at a consulate abroad", ok:true, why:"Taking part in politics back home from abroad is a political tie."},
-     {t:"Sending money for a sister’s school fees", why:"That is an economic tie, a remittance."},
-     {t:"Joining a cousin’s wedding by video", why:"That is a social and cultural tie."},
-     {t:"Importing spices from one’s home region", why:"Trade between two countries is an economic tie."}]},
+     {t:"Voting in a national election at a consulate abroad", ok:true, why:"People who vote at a consulate are taking part in politics back home, so this is a political tie."},
+     {t:"Sending money for a sister’s school fees", why:"Sending money for school fees is a remittance, which is an economic tie."},
+     {t:"Joining a cousin’s wedding by video", why:"Joining a family wedding is a social and cultural tie."},
+     {t:"Importing spices from one’s home region", why:"Importing spices is trade between two countries, which is an economic tie."}]},
    {id:"e4u22-q59", lesson:"e4u22-l3", level:2, q:"In a 3x1 matching scheme, three levels of government each add one peso for every peso migrants give. What share of a project’s money comes from the migrants?", options:[
-     {t:"25%", ok:true, why:"There are four equal shares (the migrants plus three governments), so the migrants pay 1 of 4, or 25%."},
-     {t:"33%", why:"That counts three shares. There are four: the migrants and three levels of government."},
-     {t:"75%", why:"That is the governments’ combined share."},
-     {t:"100%", why:"The governments add three matching shares."}]},
+     {t:"25%", ok:true, why:"The money comes in four equal shares, one from the migrants and three from governments. The migrants pay 1 of 4, or 25%."},
+     {t:"33%", why:"You counted three shares. There are four, because the migrants pay one and three levels of government pay one each."},
+     {t:"75%", why:"75% is what the three governments pay together."},
+     {t:"100%", why:"The governments also pay. They add three matching shares."}]},
    {id:"e4u22-q60", lesson:"e4u22-l3", level:3, q:"After years abroad, Femi persuades his home town’s football club to hold open elections for its board, as his club abroad does. Meanwhile, his colleagues abroad start celebrating a festival he introduced. What do these two changes show?", options:[
-     {t:"Social remittances can travel in both directions.", ok:true, why:"A practice traveled home, and a custom traveled to his new community, as Levitt and Lamba-Nieves stressed."},
-     {t:"Social remittances only flow from rich to poor places.", why:"The second change flowed the other way."},
-     {t:"Only money travels across borders.", why:"Both changes are ideas and practices, not money."},
-     {t:"Femi has cut all ties with home.", why:"He is actively changing life at home, so he keeps strong ties."}]},
+     {t:"Social remittances can travel in both directions.", ok:true, why:"One practice traveled to Femi’s home town, and one custom traveled to his new community. Levitt and Lamba-Nieves stressed that this can happen in both directions."},
+     {t:"Social remittances only flow from rich to poor places.", why:"The festival went the other way, from his home to his colleagues abroad."},
+     {t:"Only money travels across borders.", why:"Elections and a festival are practices and ideas, so money isn’t the only thing that travels."},
+     {t:"Femi has cut all ties with home.", why:"Femi is actively changing life in his home town, so he still has strong ties there."}]},
    {id:"e4u22-q61", lesson:"e4u22-l4", level:2, q:"Why did Robin Cohen describe diaspora types such as labor, trade and imperial, as well as victim?", options:[
-     {t:"To show that scattering can come from work, trade or empire, not only disaster", ok:true, why:"He widened Safran’s focus on traumatic scattering."},
-     {t:"To rank all the world’s diasporas by how much each of them has suffered over time", why:"His types are tools for comparison, not rankings of suffering or success."},
-     {t:"To show that only victim diasporas are real", why:"He argued the opposite: diasporas form in several ways."},
-     {t:"To count how many members each diaspora has", why:"The types are about how and why groups scattered, not their size."}]},
+     {t:"To show that scattering can come from work, trade or empire, not only disaster", ok:true, why:"Safran had focused on scattering through trauma, and Cohen widened that view."},
+     {t:"To rank all the world’s diasporas by how much each of them has suffered over time", why:"Cohen’s types are tools for comparing diasporas. They don’t rank anyone’s suffering or success."},
+     {t:"To show that only victim diasporas are real", why:"Cohen argued the opposite. He said that diasporas form in several ways."},
+     {t:"To count how many members each diaspora has", why:"The types tell you how and why groups scattered. They don’t tell you how large the groups are."}]},
    {id:"e4u22-q62", lesson:"e4u22-l10", level:1, q:"What is diaspora engagement?", options:[
-     {t:"Ways origin states reach out to emigrants and their descendants", ok:true, why:"It works through policies and institutions. Examples include diaspora offices, voting from abroad, dual citizenship and diaspora bonds."},
-     {t:"A destination country’s integration courses", why:"Those are run by destination countries for newcomers. Engagement comes from the origin state."},
-     {t:"Emigrants choosing to marry within their own community in the country where they live", why:"That is closer to boundary maintenance, one of Brubaker’s elements."},
-     {t:"A treaty between two destination countries", why:"Engagement is about an origin state’s ties to its own people abroad."}]},
+     {t:"Ways origin states reach out to emigrants and their descendants", ok:true, why:"States do this through policies and institutions. Examples include diaspora offices, voting from abroad, dual citizenship and diaspora bonds."},
+     {t:"A destination country’s integration courses", why:"Destination countries run integration courses for newcomers. Diaspora engagement comes from the origin state."},
+     {t:"Emigrants choosing to marry within their own community in the country where they live", why:"Marrying within the community is closer to boundary maintenance, one of Brubaker’s elements."},
+     {t:"A treaty between two destination countries", why:"Diaspora engagement is about the ties between an origin state and its own people abroad."}]},
    {id:"e4u22-q63", lesson:"e4u22-l10", level:2, q:"What did Alan Gamlen (2014) show about diaspora institutions?", options:[
-     {t:"They had become common around the world.", ok:true, why:"Ministries, offices and councils for diasporas had spread to many countries."},
-     {t:"Only one country has ever created one.", why:"He found them in many countries, from the Philippines to Mexico and India."},
-     {t:"They were all closed after 2000.", why:"Many were created after 2000, such as Mexico’s institute in 2003."},
-     {t:"They exist only in rich countries.", why:"Many origin countries with large emigrant populations have them."}]},
+     {t:"They had become common around the world.", ok:true, why:"Gamlen found that ministries, offices and councils for diasporas had spread to many countries."},
+     {t:"Only one country has ever created one.", why:"Gamlen found them in many countries, from the Philippines to Mexico and India."},
+     {t:"They were all closed after 2000.", why:"Many of these institutions were created after 2000, such as Mexico’s institute in 2003."},
+     {t:"They exist only in rich countries.", why:"Many of the countries that have them are countries of origin with large emigrant populations."}]},
    {id:"e4u22-q64", lesson:"e4u22-l10", level:2, q:"What did economists Ketkar and Ratha mean by a “patriotic discount” on diaspora bonds?", options:[
-     {t:"Emigrants may accept lower interest out of attachment to the homeland.", ok:true, why:"That can make borrowing cheaper for the origin country."},
-     {t:"Emigrants pay less tax at home.", why:"The idea is about the interest rate on bonds, not tax."},
-     {t:"The bonds are free gifts to the homeland.", why:"Bonds are loans: buyers receive interest and their money back."},
-     {t:"Governments sell the bonds at a discount, but only on national holidays.", why:"The “discount” is about a lower interest rate, not timing."}]},
+     {t:"Emigrants may accept lower interest out of attachment to the homeland.", ok:true, why:"If emigrants accept lower interest, the origin country can borrow money more cheaply."},
+     {t:"Emigrants pay less tax at home.", why:"The discount is about the interest rate on bonds. It has nothing to do with tax."},
+     {t:"The bonds are free gifts to the homeland.", why:"Bonds are loans, so the buyers get interest and their money back."},
+     {t:"Governments sell the bonds at a discount, but only on national holidays.", why:"The word “discount” refers to a lower interest rate. The date of the sale doesn’t matter."}]},
    {id:"e4u22-q65", lesson:"e4u22-l10", level:3, q:"Critics of voting from abroad ask a particular question. Which one?", options:[
-     {t:"Should people who don’t live with a law’s effects help choose it?", ok:true, why:"Supporters reply that emigrants are still citizens with ties and stakes at home."},
-     {t:"Can citizens abroad read?", why:"That is not a serious argument in the debate."},
-     {t:"Should destination countries count those votes?", why:"The votes are in the origin country’s elections; the destination doesn’t count them."},
-     {t:"Should only diaspora bonds holders vote?", why:"No such rule is part of the debate."}]},
+     {t:"Should people who don’t live with a law’s effects help choose it?", ok:true, why:"Supporters reply that emigrants are still citizens, with ties at home and an interest in what happens there."},
+     {t:"Can citizens abroad read?", why:"Nobody in the debate seriously argues about this."},
+     {t:"Should destination countries count those votes?", why:"These votes are for elections in the origin country, so the destination country doesn’t count them."},
+     {t:"Should only diaspora bond holders vote?", why:"The debate isn’t about a rule like this."}]},
    {id:"e4u22-q66", lesson:"e4u22-l10", level:3, q:"Which critique of diaspora engagement do critics stress most?", options:[
      {t:"Some governments see diasporas mainly as sources of money and votes.", ok:true, why:"Supporters reply that engagement also protects emigrants’ rights and supports development at home."},
-     {t:"Engagement always involves violence.", why:"Most of it is offices, votes and culture programs. Scaring critics abroad is a separate, darker practice."},
-     {t:"Engagement always prevents emigrants from integrating in the country where they live.", why:"The lesson presents no such general finding."},
+     {t:"Engagement always involves violence.", why:"Most engagement is about offices, votes and culture programs. Scaring critics abroad is a separate and much darker practice."},
+     {t:"Engagement always prevents emigrants from integrating in the country where they live.", why:"The lesson doesn’t report a general finding like this."},
      {t:"Engagement is illegal under international law.", why:"States are free to offer services and rights to their citizens abroad."}]},
    {id:"e4u22-q67", lesson:"e4u22-l11", level:1, q:"What is reintegration?", options:[
-     {t:"The process of settling back in after return: work, housing, social ties", ok:true, why:"It can be hard after many years away or after forced return."},
-     {t:"Moving to a third country", why:"That is onward migration, not reintegration."},
-     {t:"A test returnees must pass", why:"Reintegration is a process people go through, not a test."},
-     {t:"Sending money home while abroad", why:"That is a remittance."}]},
+     {t:"The process of settling back in after return: work, housing, social ties", ok:true, why:"Settling back in can be hard after many years away or after a forced return."},
+     {t:"Moving to a third country", why:"Moving to a third country is called onward migration."},
+     {t:"A test returnees must pass", why:"Reintegration is a process that people go through. Nobody has to pass a test."},
+     {t:"Sending money home while abroad", why:"Money that people send home from abroad is a remittance."}]},
    {id:"e4u22-q68", lesson:"e4u22-l11", level:2, q:"Which describes forced return?", options:[
-     {t:"Deportation: removal against a person’s will", ok:true, why:"Forced return differs from voluntary and assisted voluntary return."},
-     {t:"A retiree choosing to go home", why:"That is voluntary return (Cerase’s return of retirement)."},
-     {t:"A student returning after graduation", why:"That is voluntary return after study."},
-     {t:"Refugees going home by choice when it is safe", why:"That is voluntary repatriation, one of the durable solutions."}]},
+     {t:"Deportation: removal against a person’s will", ok:true, why:"The person has no choice in a deportation. This makes it different from voluntary and assisted voluntary return."},
+     {t:"A retiree choosing to go home", why:"This person chooses to go home, so the return is voluntary. Cerase calls it a return of retirement."},
+     {t:"A student returning after graduation", why:"The student goes home after finishing a degree, so this return is voluntary."},
+     {t:"Refugees going home by choice when it is safe", why:"These refugees choose to go home. This is called voluntary repatriation, and it’s one of the durable solutions."}]},
    {id:"e4u22-q69", lesson:"e4u22-l11", level:2, q:"In China, returnees from study abroad are nicknamed *haigui*, a pun on “sea turtles”. What do skilled returnees like them often bring?", options:[
-     {t:"Skills, contacts and money gained abroad", ok:true, why:"Saxenian traced engineers carrying these between Silicon Valley and places such as Taiwan, China and India."},
-     {t:"Nothing that is useful at home", why:"Studies of skilled return describe new firms, skills and contacts."},
-     {t:"Only debts", why:"Debts can follow forced return; skilled returnees often bring resources."},
-     {t:"A new citizenship for their home country", why:"Return isn’t about changing the home country’s citizenship."}]},
+     {t:"Skills, contacts and money gained abroad", ok:true, why:"Saxenian traced how engineers carried these things between Silicon Valley and places such as Taiwan, China and India."},
+     {t:"Nothing that is useful at home", why:"Studies of skilled return describe the new firms, skills and contacts that people bring back."},
+     {t:"Only debts", why:"People may have debts after a forced return, but skilled returnees often bring resources home."},
+     {t:"A new citizenship for their home country", why:"When people return, their home country’s citizenship doesn’t change."}]},
    {id:"e4u22-q70", lesson:"e4u22-l5", level:2, q:"What does “salience” mean in research on attitudes to migration?", options:[
-     {t:"How important people think the issue is", ok:true, why:"Dennison and others suggest salience can rise and fall quickly, while attitudes change slowly."},
-     {t:"Whether people support or oppose migration", why:"That is the attitude itself. Salience is how important the issue feels."},
-     {t:"The number of migrants in a country", why:"That is a population figure, not salience."},
-     {t:"The share of news stories that mention migration", why:"Coverage can raise salience, but salience itself is how important people think the issue is."}]},
+     {t:"How important people think the issue is", ok:true, why:"Dennison and others suggest that salience can rise and fall quickly, while people’s attitudes change slowly."},
+     {t:"Whether people support or oppose migration", why:"Support or opposition is the attitude itself. Salience is how important the issue feels to people."},
+     {t:"The number of migrants in a country", why:"The number of migrants is a population figure. Salience is about people’s view of the issue."},
+     {t:"The share of news stories that mention migration", why:"News coverage can raise salience, but salience itself is how important people think the issue is."}]},
    {id:"e4u22-q71", lesson:"e4u22-l12", level:1, q:"In a hiring field experiment, what do researchers send to employers?", options:[
-     {t:"Matched applications that differ only in the applicant’s name", ok:true, why:"If callbacks differ, the name is the only explanation left."},
-     {t:"A survey asking employers whether they ever discriminate against applicants", why:"People may not answer honestly; a field experiment measures behavior."},
-     {t:"Real migrants to apply in person", why:"Some studies do that, but the design described uses matched written applications."},
-     {t:"Tax forms", why:"Tax forms are not part of this design."}]},
+     {t:"Matched applications that differ only in the applicant’s name", ok:true, why:"The applications are the same except for the name. If applications with one name get more callbacks, the name is the only explanation left."},
+     {t:"A survey asking employers whether they ever discriminate against applicants", why:"People may not answer such a question honestly. A field experiment measures what employers actually do."},
+     {t:"Real migrants to apply in person", why:"Some studies do send people in person, but the design in the lesson uses matched written applications."},
+     {t:"Tax forms", why:"This design doesn’t use tax forms."}]},
    {id:"e4u22-q72", lesson:"e4u22-l12", level:2, q:"Which design follows the same people over many years?", options:[
-     {t:"A panel study", ok:true, why:"Surveying the same people again and again lets researchers follow changes."},
-     {t:"A natural experiment", why:"That compares places affected and not affected by a sudden event."},
-     {t:"A meta-analysis", why:"That combines the results of many studies."},
-     {t:"A field experiment", why:"That sends matched applications or tests behavior directly."}]},
+     {t:"A panel study", ok:true, why:"Researchers survey the same people again and again, so they can follow how things change for them."},
+     {t:"A natural experiment", why:"A natural experiment compares places that were affected by a sudden event with places that weren’t."},
+     {t:"A meta-analysis", why:"A meta-analysis combines the results of many studies."},
+     {t:"A field experiment", why:"A field experiment tests behavior directly, for example by sending matched applications."}]},
    {id:"e4u22-q73", lesson:"e4u22-l12", level:3, q:"Two studies estimate the fiscal impact of immigrants in the same country and reach different results. Which is the most likely reason?", options:[
-     {t:"They made different accounting choices, such as for children’s schooling", ok:true, why:"The time span is another such choice. Whether children’s costs are assigned to parents, whether shared costs are included, and one year versus a lifetime can all change the result."},
-     {t:"One of them must have invented its numbers, since honest studies always agree.", why:"Two fair sets of choices can give two different results. That does not mean anyone made up data."},
-     {t:"Fiscal impacts can’t be estimated.", why:"They can, though the choices behind them must be stated."},
-     {t:"Taxes are the same for everyone.", why:"Taxes and spending vary with age, work and income, which is why the choices matter."}]},
+     {t:"They made different accounting choices, such as for children’s schooling", ok:true, why:"Researchers have to decide whether children’s costs are assigned to their parents, whether to include shared costs, and whether to look at one year or a lifetime. Each choice can change the result."},
+     {t:"One of them must have invented its numbers, since honest studies always agree.", why:"Two studies can both make fair choices and still get different results, so nobody has to have invented any data."},
+     {t:"Fiscal impacts can’t be estimated.", why:"Researchers can estimate fiscal impacts, but they must say which choices they made."},
+     {t:"Taxes are the same for everyone.", why:"Taxes and spending vary with age, work and income, so the choices researchers make matter."}]},
    {id:"e4u22-q74", lesson:"e4u22-l12", level:3, q:"A Stockholm study (2013) linked half to three-quarters of the gap in registered crime between men with and without immigrant parents to two factors. Which?", options:[
-     {t:"Parents’ resources and neighborhood segregation", ok:true, why:"The study is limited to one city and period, but it shows how much of a gap social conditions can explain."},
-     {t:"Religion and diet", why:"The study pointed to parents’ resources and segregation."},
-     {t:"Weather and sports", why:"These were not the factors the study examined."},
-     {t:"The country’s multicultural policies", why:"The study looked at family resources and where people lived."}]},
+     {t:"Parents’ resources and neighborhood segregation", ok:true, why:"The study covers only one city and one period, but it shows how much of a gap social conditions can explain."},
+     {t:"Religion and diet", why:"The study pointed to parents’ resources and segregation, not to religion or diet."},
+     {t:"Weather and sports", why:"The study didn’t examine weather or sports."},
+     {t:"The country’s multicultural policies", why:"The study looked at the resources that families had and at where people lived."}]},
    {id:"e4u22-q75", lesson:"e4u22-l13", level:1, q:"Who is a gatekeeper in research?", options:[
-     {t:"Someone who controls access to participants, such as an employer", ok:true, why:"A camp authority is another example. Gatekeepers can create pressure to take part, so recruiting through several routes helps."},
-     {t:"The person who stores the data", why:"That is a data manager, not a gatekeeper."},
-     {t:"A participant who refuses to answer questions and stops others from taking part", why:"Refusing is a participant’s right; a gatekeeper controls access to others."},
-     {t:"The ethics committee", why:"An ethics committee reviews plans; gatekeepers control access to people."}]},
+     {t:"Someone who controls access to participants, such as an employer", ok:true, why:"Another example is the authority that runs a camp. People may feel pressure to take part when a gatekeeper asks, so it helps to recruit through several routes."},
+     {t:"The person who stores the data", why:"The person who stores the data is a data manager."},
+     {t:"A participant who refuses to answer questions and stops others from taking part", why:"Every participant has the right to refuse. A gatekeeper controls whether researchers can reach other people."},
+     {t:"The ethics committee", why:"An ethics committee reviews research plans. A gatekeeper controls access to people."}]},
    {id:"e4u22-q76", lesson:"e4u22-l13", level:2, q:"What did Jacobsen and Landau (2003) call the “dual imperative” in refugee research?", options:[
-     {t:"Research should be sound and also useful for policy, without cutting corners", ok:true, why:"They argued that the two goals must not lead researchers to cut ethical or method corners."},
-     {t:"Researchers must interview two people for every question", why:"The term is about two goals of research, not sample size."},
-     {t:"Refugees must give consent twice", why:"Consent is ongoing, but that isn’t what the term means."},
-     {t:"Research must be published in two languages", why:"Sharing findings accessibly is good practice, but the term means sound and useful research."}]},
+     {t:"Research should be sound and also useful for policy, without cutting corners", ok:true, why:"Jacobsen and Landau argued that researchers with these two goals must not cut corners in their ethics or their methods."},
+     {t:"Researchers must interview two people for every question", why:"The word “dual” refers to two goals of research. It has nothing to do with the number of interviews."},
+     {t:"Refugees must give consent twice", why:"Consent does continue through a whole study, but “dual imperative” doesn’t refer to that."},
+     {t:"Research must be published in two languages", why:"It’s good practice to share findings in a way people can understand. But the term refers to research that is both sound and useful."}]},
    {id:"e4u22-q77", lesson:"e4u22-l13", level:2, q:"A researcher wants to upload interview recordings to a free online tool that transcribes them. What should she check first?", options:[
-     {t:"Where the files go, who can see them, and whether her ethics approval allows it", ok:true, why:"Recordings may end up on someone else’s servers, which could put participants at risk."},
-     {t:"Only whether the tool is fast", why:"Speed matters less than the safety of the participants’ data."},
-     {t:"Nothing: online tools are always private", why:"Many tools store or reuse uploaded files; check before uploading."},
-     {t:"Whether the participants have social media accounts that could be linked to them", why:"That is unrelated to the safety of the recordings."}]},
+     {t:"Where the files go, who can see them, and whether her ethics approval allows it", ok:true, why:"The recordings may end up on someone else’s servers, and that could put the participants at risk."},
+     {t:"Only whether the tool is fast", why:"Speed matters less than keeping the participants’ data safe."},
+     {t:"Nothing: online tools are always private", why:"Many online tools store or reuse the files that people upload, so she should check first."},
+     {t:"Whether the participants have social media accounts that could be linked to them", why:"The participants’ social media accounts don’t tell her whether the recordings are safe."}]},
    {id:"e4u22-q78", lesson:"e4u22-l13", level:3, q:"Mohan, who grew up in the same migrant community he is studying, plans interviews there. Which positionality note is the most reflexive?", options:[
-     {t:"“People may trust me more, but some may fear gossip, so I will meet them privately.”", ok:true, why:"He will also explain how he protects what they say. It names an advantage, a risk and a concrete step, which is what reflexivity asks."},
-     {t:"“As an insider who knows everyone, my results will be completely objective and free of bias.”", why:"Being an insider brings its own pressures; no researcher’s position is neutral."},
-     {t:"“My background doesn’t matter, so I won’t mention it.”", why:"Positionality asks researchers to think about how who they are shapes the research."},
-     {t:"“I will tell participants what answers I expect.”", why:"That would push people toward answers, the opposite of careful research."}]}
+     {t:"“People may trust me more, but some may fear gossip, so I will meet them privately.”", ok:true, why:"Mohan names an advantage, a risk and a concrete step, as a reflexive researcher should. He will also explain how he protects what people say."},
+     {t:"“As an insider who knows everyone, my results will be completely objective and free of bias.”", why:"An insider faces pressures too, and no researcher’s position is neutral."},
+     {t:"“My background doesn’t matter, so I won’t mention it.”", why:"Positionality asks researchers to think about how who they are shapes their research, so Mohan’s background does matter."},
+     {t:"“I will tell participants what answers I expect.”", why:"If Mohan tells people what he expects, he pushes them toward those answers. Careful research avoids that."}]}
   ]
 });

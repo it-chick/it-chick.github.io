@@ -420,7 +420,7 @@ ICA.addUnit({
       ],
       "done": "All three."
      },
-     "why": "Every C is just left of two black keys. The part that you can play stops at the last C, but the pattern goes on: look at the little piano at the top."
+     "why": "Every C is just to the left of two black keys. The keys that you can play stop at the last C, but the pattern goes on. You can see it on the little piano at the top."
     },
     {
      "id": "m1u3-l1-x2",
@@ -432,20 +432,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "1",
-       "why": "There are three black keys to its right. That’s F."
+       "why": "Key 1 has three black keys to its right, so it’s F."
       },
       {
        "t": "2",
-       "why": "It’s between two keys of a group of three. That’s A."
+       "why": "Key 2 is between two black keys in a group of three. This one is A."
       },
       {
        "t": "3",
        "ok": true,
-       "why": "There are two black keys to its right. That’s C."
+       "why": "Key 3 has two black keys to its right, so it’s C."
       },
       {
        "t": "4",
-       "why": "It’s between two black keys, one white key too far to the right. That’s D."
+       "why": "Key 4 is between the two black keys, one white key too far to the right. That’s D."
       }
      ]
     },
@@ -458,22 +458,22 @@ ICA.addUnit({
       [
        "Pitch",
        "How high or low a sound is",
-       "It isn’t about how loud the sound is."
+       "A sound’s pitch tells you if it’s high or low, but not how loud it is."
       ],
       [
        "Octave",
        "The distance from one C to the next C",
-       "Notes an octave apart share a letter name."
+       "Two notes that are an octave apart have the same letter name."
       ],
       [
        "Middle C",
        "The C near the center of a piano",
-       "Its number name is C4."
+       "Middle C is also called C4."
       ],
       [
        "Black-key pattern",
        "Groups of two and three",
-       "It repeats along the whole keyboard."
+       "The groups of two and three repeat along the whole keyboard."
       ]
      ]
     },
@@ -485,11 +485,11 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "octaves",
-     "why": "Count the jumps, not the keys: C to C, to C, to C. That’s 3 jumps.",
+     "why": "Count the jumps, not the keys. You go from C to C, to C, to C, and that’s 3 jumps.",
      "wrongs": [
       {
        "v": 4,
-       "why": "That’s the number of Cs. Between four Cs there are only three jumps."
+       "why": "There are four Cs, but there are only three jumps between them."
       },
       {
        "v": 8,
@@ -506,19 +506,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look at the middle of the piano",
-       "why": "It saves you from searching all 88 keys."
+       "why": "If you start in the middle, you don’t have to search all 88 keys."
       },
       {
        "t": "Find the closest group of two black keys",
-       "why": "The black keys are the map."
+       "why": "The black keys show you where you are, like a map."
       },
       {
        "t": "Go to the white key just to their left",
-       "why": "That’s always a C."
+       "why": "The white key just to the left of two black keys is always a C."
       },
       {
        "t": "Play it, and count the Cs from the left end to check",
-       "why": "Middle C is the fourth C from the left."
+       "why": "Middle C is the fourth C from the left, so you can count to check."
       }
      ]
     },
@@ -532,31 +532,31 @@ ICA.addUnit({
       {
        "t": "The sound gets higher when you move to the right.",
        "flag": false,
-       "why": "Right is high, and left is low."
+       "why": "This note is right. High sounds are on the right, and low sounds are on the left."
       },
       " ",
       {
        "t": "C is just left of three black keys.",
        "flag": true,
-       "why": "That’s F. C is just left of two black keys."
+       "why": "The key just left of three black keys is F. C is just left of two black keys."
       },
       " ",
       {
        "t": "Two Cs that are next to each other are an octave apart.",
        "flag": false,
-       "why": "From one C to the next is one octave."
+       "why": "This note is right. From one C to the next is one octave."
       },
       " ",
       {
        "t": "The white keys use all 26 letters.",
        "flag": true,
-       "why": "They use seven, A to G, and then start again."
+       "why": "The white keys use only seven letters, from A to G, and then they start again."
       },
       " ",
       {
        "t": "A high note is always a loud note.",
        "flag": true,
-       "why": "Pitch and loudness are two different things."
+       "why": "Pitch and loudness are two different things. A high note can also be quiet."
       }
      ]
     },
@@ -596,7 +596,7 @@ ICA.addUnit({
       ],
       "done": "That’s the whole first line."
      },
-     "why": "E, D, C goes down three white keys in a row. Two black keys give you all three names."
+     "why": "E, D and C are three white keys in a row, going down. You can find all three with the help of the two black keys."
     }
    ],
    "apply": {
@@ -1085,7 +1085,7 @@ ICA.addUnit({
       ],
       "done": "You didn’t need a single letter on the keys."
      },
-     "why": "C, D and E are around the two black keys. F, G, A and B are around the three black keys. With these two families, you can name any white key."
+     "why": "C, D and E are around the two black keys. F, G, A and B are around the three black keys. If you know these two groups, you can name any white key."
     },
     {
      "id": "m1u3-l2-x2",
@@ -1099,19 +1099,19 @@ ICA.addUnit({
       },
       {
        "t": "C",
-       "why": "After B comes C, and the number changes here: B3, then C4."
+       "why": "After B comes C. The number changes here too: B3 is followed by C4."
       },
       {
        "t": "D",
-       "why": "D is between the two black keys."
+       "why": "D is the white key between the two black keys."
       },
       {
        "t": "E",
-       "why": "E is the last one of the two-black-key family."
+       "why": "E is the last white key in the group around the two black keys."
       },
       {
        "t": "F",
-       "why": "F starts the three-black-key family."
+       "why": "F is the first white key in the group around the three black keys."
       }
      ]
     },
@@ -1124,27 +1124,27 @@ ICA.addUnit({
       [
        "do",
        "C",
-       "Do is the first of the seven, just left of the two black keys."
+       "Do is the first of the seven names, and the key is just left of the two black keys."
       ],
       [
        "mi",
        "E",
-       "Do, re, mi: C, D, E."
+       "Count up from C: do is C, re is D and mi is E."
       ],
       [
        "sol",
        "G",
-       "Do, re, mi, fa, sol: count up to the fifth name."
+       "Count up to the fifth name: do, re, mi, fa, sol. The fifth white key from C is G."
       ],
       [
        "la",
        "A",
-       "La comes right after sol, as A comes right after G."
+       "La comes right after sol, just as A comes right after G."
       ],
       [
        "si",
        "B",
-       "Si is the last one before the next do."
+       "Si is the last name before the next do, and B is the last letter before the next C."
       ]
      ]
     },
@@ -1236,16 +1236,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The second and third notes changed places: C, E, D, F, G. Listen for the little zigzag."
+       "why": "The second and third notes have changed places here: C, E, D, F, G. Listen for the little zigzag."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "It climbs one step at a time, all the way to G."
+       "why": "Sound B climbs one step at a time, all the way to G."
       },
       {
        "t": "Sound C",
-       "why": "It turns around after E and goes home to C."
+       "why": "Sound C turns around after E and goes back to C."
       }
      ]
     },
@@ -1257,19 +1257,19 @@ ICA.addUnit({
      "answer": 6,
      "tol": 0,
      "unit": "keys",
-     "why": "C, D, E, F, G, A: that’s 6.",
+     "why": "You touch C, D, E, F, G and A, so that’s 6 keys.",
      "wrongs": [
       {
        "v": 5,
-       "why": "That’s the number of moves. Count the first key, too."
+       "why": "5 is the number of moves. Count the first key too."
       },
       {
        "v": 7,
-       "why": "That takes you one key too far, to B."
+       "why": "With 7 keys you go one key too far, to B."
       },
       {
        "v": 8,
-       "why": "Eight white keys take you to the next C."
+       "why": "With eight white keys you get to the next C."
       }
      ],
      "hint2": "Say the letters aloud and count them on your fingers."
@@ -1284,20 +1284,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "1",
-       "why": "That’s A. It has the same name in Norwegian."
+       "why": "Key 1 is A, and it has the same name in Norwegian."
       },
       {
        "t": "2",
        "ok": true,
-       "why": "It’s just right of the three black keys. English speakers call it B."
+       "why": "The key just right of the three black keys is called H in Norwegian. English speakers call it B."
       },
       {
        "t": "3",
-       "why": "That’s C, the next key after H."
+       "why": "Key 3 is C, the next key after H."
       },
       {
        "t": "4",
-       "why": "That’s D, between the two black keys."
+       "why": "Key 4 is D, between the two black keys."
       }
      ]
     },
@@ -1311,31 +1311,31 @@ ICA.addUnit({
       {
        "t": "In France, the name of C is “do”.",
        "flag": false,
-       "why": "Do is a fixed name for C there."
+       "why": "The blog is right here. In France, “do” always means C."
       },
       " ",
       {
        "t": "After G, the letters go on to H, I and J.",
        "flag": true,
-       "why": "After G comes A again. H is a German name for B."
+       "why": "After G, the letters start again at A. H is a German name for B."
       },
       " ",
       {
        "t": "In Indian classical music, Sa is always the key C.",
        "flag": true,
-       "why": "The musician chooses the pitch of Sa."
+       "why": "The musician chooses the pitch of Sa, so it isn’t always C."
       },
       " ",
       {
        "t": "In Japan, *ha* is another name for C.",
        "flag": false,
-       "why": "I, ro, ha: A, B, C."
+       "why": "The blog is right here. I, ro, ha are the Japanese names for A, B, C."
       },
       " ",
       {
        "t": "If the names are different, the piano keys are different, too.",
        "flag": true,
-       "why": "Only the names change. The keys stay the same."
+       "why": "Only the names are different. The keys are the same everywhere."
       }
      ]
     }
@@ -1875,7 +1875,7 @@ ICA.addUnit({
       ],
       "done": "Down the stairs, and one big jump back up."
      },
-     "why": "G and middle C are your anchors. The three notes between them are one step apart: F, E, D."
+     "why": "Use G and middle C as your anchors. The three notes between them are one step apart: F, E, D."
     },
     {
      "id": "m1u3-l3-x2",
@@ -1887,16 +1887,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "G",
-       "why": "G is on the second line, in the curl. This note is on the third."
+       "why": "G is on the second line, inside the curl of the clef. This note is on the third line."
       },
       {
        "t": "A",
-       "why": "A is in the space between G’s line and this one."
+       "why": "A is in the space between the G line and this note."
       },
       {
        "t": "B",
        "ok": true,
-       "why": "From the G line, go up a space (A) and then a line (B)."
+       "why": "Start from the G line. One step up is a space (A), and the next step is a line (B)."
       },
       {
        "t": "C",
@@ -1912,23 +1912,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find the curl of the treble clef",
-       "why": "The clef tells you which line is which."
+       "why": "You need the clef first, because it tells you which line is which."
       },
       {
        "t": "Say “G” for the line in the curl",
-       "why": "That’s your anchor."
+       "why": "Now you know one note for sure, and you can count from it."
       },
       {
        "t": "Count lines and spaces from there to the note",
-       "why": "Each line and each space is one step."
+       "why": "Every line and every space counts as one step."
       },
       {
        "t": "Say one letter for each step, forward if you go up and backward if you go down",
-       "why": "Up: G, A, B, C. Down: G, F, E, D."
+       "why": "If you go up, you say G, A, B, C. If you go down, you say G, F, E, D."
       },
       {
        "t": "Press the key",
-       "why": "The letter takes you to a key, with your map of black keys."
+       "why": "Now you know the letter, and the black keys help you find the right key."
       }
      ]
     },
@@ -1941,22 +1941,22 @@ ICA.addUnit({
       [
        "Staff",
        "Five lines that show how high or low notes are",
-       "Lines and spaces both count."
+       "A note can be on a line or in a space, and both count."
       ],
       [
        "Treble clef",
        "Shows which line is G",
-       "Its inner curl goes around the G line."
+       "The inner curl of this clef goes around the G line."
       ],
       [
        "Ledger line",
        "Adds room for a note outside the staff",
-       "Middle C has one."
+       "Middle C is outside the staff, so it has a ledger line."
       ],
       [
        "Stem",
        "Helps to show the length, not the pitch",
-       "It can point up or down for the same note name."
+       "The stem can point up or down, and the note name stays the same."
       ]
      ]
     },
@@ -2038,16 +2038,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "This one goes down. The notes on the page go up."
+       "why": "Sound A goes down, but the notes on the page go up."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Two small steps up, and then a bigger one."
+       "why": "The notes go up two small steps, and then they make a bigger move up."
       },
       {
        "t": "Sound C",
-       "why": "It begins with the same note twice. On the page, the second note is already higher."
+       "why": "Sound C begins with the same note twice. On the page, the second note is already higher."
       }
      ]
     },
@@ -2145,7 +2145,7 @@ ICA.addUnit({
       ],
       "done": "Ten notes, and only three keys."
      },
-     "why": "Notes at the same height are the same key. You can see a repeat before you know its name."
+     "why": "Notes at the same height are on the same key. So you can see that a note repeats even before you know its name."
     },
     {
      "id": "m1u3-l3-x7",
@@ -2157,19 +2157,19 @@ ICA.addUnit({
       {
        "t": "The staff has five lines and four spaces.",
        "flag": false,
-       "why": "And both lines and spaces hold notes."
+       "why": "This note is right, and you can write notes on the lines and in the spaces."
       },
       " ",
       {
        "t": "Line 1 is the top line.",
        "flag": true,
-       "why": "We count from the bottom."
+       "why": "We count the lines from the bottom, so line 1 is the lowest one."
       },
       " ",
       {
        "t": "The treble clef’s curl goes around the G line.",
        "flag": false,
-       "why": "That’s why it’s also called the G clef."
+       "why": "This note is right. Because of the curl, the treble clef is also called the G clef."
       },
       " ",
       {
@@ -2181,7 +2181,7 @@ ICA.addUnit({
       {
        "t": "If a stem points down, the note is lower.",
        "flag": true,
-       "why": "Stem direction is about neatness. Only the round part shows the pitch."
+       "why": "Stems point up or down only to keep the page neat. The round part of the note shows the pitch."
       }
      ]
     }
@@ -2829,32 +2829,32 @@ ICA.addUnit({
       {
        "t": "C up to D",
        "b": 0,
-       "why": "D is the next white key."
+       "why": "D is the very next white key after C."
       },
       {
        "t": "E up to G",
        "b": 1,
-       "why": "F is left out."
+       "why": "You leave out F when you go from E to G."
       },
       {
        "t": "A up to B",
        "b": 0,
-       "why": "They’re neighbors."
+       "why": "A and B are next to each other."
       },
       {
        "t": "F up to A",
        "b": 1,
-       "why": "G is left out."
+       "why": "You leave out G when you go from F to A."
       },
       {
        "t": "G down to F",
        "b": 0,
-       "why": "One white key to the left."
+       "why": "F is just one white key to the left of G."
       },
       {
        "t": "D down to B",
        "b": 1,
-       "why": "C is left out."
+       "why": "You leave out C when you go from D to B."
       }
      ]
     },
@@ -2928,7 +2928,7 @@ ICA.addUnit({
       ],
       "done": "Lines first, and then spaces."
      },
-     "why": "G, B, D are three lines in a row. C, A, F are three spaces in a row. Between B and C there’s the only step."
+     "why": "G, B, D are on three lines in a row, and C, A, F are in three spaces in a row, so these are skips. The only step is between B and C."
     },
     {
      "id": "m1u3-l4-x3",
@@ -2940,19 +2940,19 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "skips",
-     "why": "C to E, G to B, and G to E at the end. The other four moves are steps.",
+     "why": "The skips are C to E, G to B, and G to E at the end. The other four moves are steps.",
      "wrongs": [
       {
        "v": 4,
-       "why": "Four is the number of steps. Look for line to line."
+       "why": "Four is the number of steps. To find the skips, look for moves from line to line."
       },
       {
        "v": 2,
-       "why": "One is hiding. Look at the bar line in the middle, and at the very last move."
+       "why": "You’ve missed one skip. Look at the bar line in the middle, and at the very last move."
       },
       {
        "v": 7,
-       "why": "Seven is the number of all the moves."
+       "why": "Seven is the number of all the moves together."
       }
      ],
      "hint2": "Look at two notes at a time: line to line, or line to space?"
@@ -2968,15 +2968,15 @@ ICA.addUnit({
       {
        "t": "Go up one step from high C: it’s D",
        "ok": true,
-       "why": "High C is in the third space, and this note is on the line just above."
+       "why": "High C is in the third space, and this note is on the line just above it, so it’s D."
       },
       {
        "t": "Go up one step from high C: it’s B",
-       "why": "Up from C is D. B is one step below C."
+       "why": "One step up from C is D. B is one step below C."
       },
       {
        "t": "It’s in the curl of the clef, so it’s G",
-       "why": "The curl goes around the second line. This is the fourth."
+       "why": "The curl goes around the second line, but this note is on the fourth line."
       },
       {
        "t": "Count from middle C: it’s C again",
@@ -3062,16 +3062,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "It walks up first and then hops down. The page shows a hop up first."
+       "why": "Sound A goes up in steps first and then skips down. On the page, the skip up comes first."
       },
       {
        "t": "Sound B",
-       "why": "It’s upside down: a hop down, and then two steps up."
+       "why": "Sound B is upside down. It skips down and then goes up two steps."
       },
       {
        "t": "Sound C",
        "ok": true,
-       "why": "A skip up, and then two steps down."
+       "why": "Sound C skips up and then goes down two steps, just as on the page."
       }
      ]
     },
@@ -3153,7 +3153,7 @@ ICA.addUnit({
       ],
       "done": "All three landmarks in one line."
      },
-     "why": "High C, G and middle C are your towers. Between them, you walked and hopped."
+     "why": "High C, G and middle C are your landmarks. You reached the notes between them by steps and skips."
     },
     {
      "id": "m1u3-l4-x7",
@@ -3165,25 +3165,25 @@ ICA.addUnit({
       {
        "t": "It begins with two skips up.",
        "flag": false,
-       "why": "C to E and E to G."
+       "why": "This part is right. C to E is a skip, and so is E to G."
       },
       " ",
       {
        "t": "Then it skips down from G to F.",
        "flag": true,
-       "why": "G to F is a step. They’re neighbors."
+       "why": "G and F are next to each other, so this move is a step."
       },
       " ",
       {
        "t": "After G, every move is a step down.",
        "flag": false,
-       "why": "F, E, D, C."
+       "why": "This part is right. After G come F, E, D and C, and each one is a step down."
       },
       " ",
       {
        "t": "The first note and the last note are an octave apart.",
        "flag": true,
-       "why": "Both are the same C. The tune comes back home."
+       "why": "The first and the last note are the same C, so the tune ends where it began."
       }
      ]
     }
@@ -3828,20 +3828,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "B",
-       "why": "It would be B in the treble clef. This is a bass clef."
+       "why": "The note on this line would be B in the treble clef, but this is a bass clef."
       },
       {
        "t": "D",
        "ok": true,
-       "why": "The dots show F on the fourth line. One line down is a skip: D."
+       "why": "The dots show that F is on the fourth line. One line down is a skip, so this note is D."
       },
       {
        "t": "E",
-       "why": "E is in the space between this line and F."
+       "why": "E is in the space between this line and the F line."
       },
       {
        "t": "F",
-       "why": "F is on the line between the dots, one line higher."
+       "why": "F is on the line between the dots, one line higher than this note."
       }
      ]
     },
@@ -3908,7 +3908,7 @@ ICA.addUnit({
       ],
       "done": "You crossed the bridge, and came back to it."
      },
-     "why": "Notes 3 and 6 look different on paper, but both are middle C."
+     "why": "Notes 3 and 6 look different on paper, but both of them are middle C."
     },
     {
      "id": "m1u3-l5-x4",
@@ -3919,22 +3919,22 @@ ICA.addUnit({
       [
        "The curl of the treble clef",
        "Shows G4",
-       "It goes around the second line."
+       "The curl goes around the second line, and that line is G4."
       ],
       [
        "The dots of the bass clef",
        "Show F3",
-       "They’re above and below the fourth line."
+       "One dot is above the fourth line and the other is below it, so that line is F3."
       ],
       [
        "The short line between the staffs",
        "Holds middle C",
-       "It can belong to either staff."
+       "Middle C is between the two staffs, so it can belong to either of them."
       ],
       [
        "The curly brace",
        "Joins two staffs into a grand staff",
-       "It’s at the far left of the page."
+       "You see the brace at the far left of the page."
       ]
      ]
     },
@@ -3952,27 +3952,27 @@ ICA.addUnit({
       {
        "t": "On the line between the dots",
        "b": 1,
-       "why": "That’s what the dots are for."
+       "why": "The two dots mark the F line."
       },
       {
        "t": "In the second space",
        "b": 0,
-       "why": "That’s low C."
+       "why": "The note in the second space is low C."
       },
       {
        "t": "On the short line above the staff",
        "b": 0,
-       "why": "That’s middle C."
+       "why": "The note on the short line above the staff is middle C."
       },
       {
        "t": "On the top line",
        "b": 2,
-       "why": "F, G, A: two steps above the dots’ line."
+       "why": "Start at the dots’ line and go up two steps: F, G, A."
       },
       {
        "t": "In the lowest space",
        "b": 2,
-       "why": "It’s a skip below low C: C, B, A."
+       "why": "The lowest space is a skip below low C: C, B, A."
       }
      ]
     },
@@ -4055,15 +4055,15 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "A skip up, a step up, and a skip down."
+       "why": "The notes go up a skip, then up a step, and then down a skip."
       },
       {
        "t": "Sound B",
-       "why": "It begins with a step. On the page, the first move is space to space, a skip."
+       "why": "Sound B begins with a step. On the page, the first move goes from space to space, so it’s a skip."
       },
       {
        "t": "Sound C",
-       "why": "It begins high and goes down. The page begins low and goes up."
+       "why": "Sound C begins high and goes down. The notes on the page begin low and go up."
       }
      ]
     },
@@ -4077,31 +4077,31 @@ ICA.addUnit({
       {
        "t": "The lower staff usually has a bass clef.",
        "flag": false,
-       "why": "It’s for the lower notes."
+       "why": "Your friend is right. The bass clef is for the lower notes."
       },
       " ",
       {
        "t": "The bass clef’s dots show where F is.",
        "flag": false,
-       "why": "F3, on the fourth line."
+       "why": "Your friend is right. The dots show F3, on the fourth line."
       },
       " ",
       {
        "t": "There’s a whole octave missing between the two staffs.",
        "flag": true,
-       "why": "Only B, middle C and D are between them."
+       "why": "Only B, middle C and D are between the two staffs, so there’s no missing octave."
       },
       " ",
       {
        "t": "A note on the second line is always G.",
        "flag": true,
-       "why": "Only in the treble clef. In the bass clef, it’s B."
+       "why": "The second line is G only in the treble clef. In the bass clef, it’s B."
       },
       " ",
       {
        "t": "Middle C can be written near either staff.",
        "flag": false,
-       "why": "It’s the same key both times."
+       "why": "Your friend is right. You press the same key both times."
       }
      ]
     }
@@ -4719,7 +4719,7 @@ ICA.addUnit({
       ],
       "done": "Right for sharp, left for flat."
      },
-     "why": "Start from the letter. ♯ sends you one key to the right, and ♭ sends you one key to the left."
+     "why": "Find the letter first. A ♯ sends you one key to the right, and a ♭ sends you one key to the left."
     },
     {
      "id": "m1u3-l6-x2",
@@ -4730,27 +4730,27 @@ ICA.addUnit({
       [
        "C♯",
        "D♭",
-       "Between C and D."
+       "There’s one black key between C and D, and it has both names."
       ],
       [
        "D♯",
        "E♭",
-       "Between D and E."
+       "There’s one black key between D and E, and you can name it after either of them."
       ],
       [
        "F♯",
        "G♭",
-       "Between F and G."
+       "The black key between F and G is right of F and left of G."
       ],
       [
        "G♯",
        "A♭",
-       "Between G and A."
+       "The black key between G and A is one key above G and one key below A."
       ],
       [
        "A♯",
        "B♭",
-       "Between A and B."
+       "The black key between A and B is right of A and left of B."
       ]
      ]
     },
@@ -4816,7 +4816,7 @@ ICA.addUnit({
       ],
       "done": "Two sharps in bar 1, and none in bar 2."
      },
-     "why": "The sign before note 1 also counts for note 3. The bar line ends it, so note 5 is plain F."
+     "why": "The sign before note 1 also counts for note 3. It ends at the bar line, so note 5 is plain F."
     },
     {
      "id": "m1u3-l6-x4",
@@ -4896,16 +4896,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The second note is plain F here. That’s a bigger dip. With the sharp, it stays closer to G."
+       "why": "In sound A, the second note is plain F, so the dip is bigger. With the sharp, it stays closer to G."
       },
       {
        "t": "Sound B",
-       "why": "It goes up first. On the page, the second note is lower than the first."
+       "why": "Sound B goes up first. On the page, the second note is lower than the first."
       },
       {
        "t": "Sound C",
        "ok": true,
-       "why": "A tiny dip to F♯, back to G, and a step up to A."
+       "why": "Sound C dips a tiny bit to F♯, goes back to G, and then goes up a step to A."
       }
      ]
     },
@@ -4919,15 +4919,15 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0,
      "unit": "notes",
-     "why": "Notes 2 and 3. The sharp comes before note 2 and still works for note 3. The natural cancels it for note 4.",
+     "why": "Notes 2 and 3 are F♯. The sharp comes before note 2 and still counts for note 3. The natural cancels it for note 4.",
      "wrongs": [
       {
        "v": 1,
-       "why": "The sharp doesn’t stop after one note. Look at note 3."
+       "why": "A sharp doesn’t stop after one note. Look at note 3 again."
       },
       {
        "v": 3,
-       "why": "Note 4 has a natural sign. That cancels the sharp."
+       "why": "Note 4 has a natural sign, and that cancels the sharp."
       },
       {
        "v": 4,
@@ -4946,20 +4946,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "1",
-       "why": "That’s D. From E, a sharp goes to the right."
+       "why": "Key 1 is D. From E, a sharp takes you to the right."
       },
       {
        "t": "2",
-       "why": "That’s E itself. The sharp moves it one key to the right."
+       "why": "Key 2 is E itself. The sharp moves it one key to the right."
       },
       {
        "t": "3",
        "ok": true,
-       "why": "There’s no black key between E and F, so the very next key is the white F."
+       "why": "There’s no black key between E and F. So the very next key after E is the white key F."
       },
       {
        "t": "4",
-       "why": "That’s G, too far to the right."
+       "why": "Key 4 is G, so it’s too far to the right."
       }
      ]
     },
@@ -4973,31 +4973,31 @@ ICA.addUnit({
       {
        "t": "A flat takes you one key to the left.",
        "flag": false,
-       "why": "Left is lower."
+       "why": "This rule is right. When you go left, the notes get lower."
       },
       " ",
       {
        "t": "A natural sign cancels a sharp or a flat.",
        "flag": false,
-       "why": "It takes you back to the plain note."
+       "why": "This rule is right. After a natural sign, you play the plain note again."
       },
       " ",
       {
        "t": "A sharp in bar 1 also counts in bar 2.",
        "flag": true,
-       "why": "It ends at the bar line."
+       "why": "The sharp stops at the bar line, so it doesn’t count in bar 2."
       },
       " ",
       {
        "t": "On a piano, F♯ and G♭ are two different keys.",
        "flag": true,
-       "why": "They’re two names for one key."
+       "why": "F♯ and G♭ are two names for the same key."
       },
       " ",
       {
        "t": "The sharp sign is written to the right of the note.",
        "flag": true,
-       "why": "It’s on the left, so that you see it in time."
+       "why": "The sharp sign is on the left of the note, so that you see it in time."
       }
      ]
     }
@@ -5924,7 +5924,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B B | B B B2 | B B B B | B B B2 |]",
      "scoreAlt": "A rhythm of four bars. Bars 1 and 3: four quarter notes. Bars 2 and 4: two quarter notes and a half note.",
      "bpm": 80,
-     "why": "Four quarter notes, and then two quarter notes and a half note. Every phrase of this melody has the same rhythm."
+     "why": "You tap four quarter notes, and then two quarter notes and a half note. Every phrase of this melody has the same rhythm."
     },
     {
      "id": "m1u3-l7-x2",
@@ -5988,7 +5988,7 @@ ICA.addUnit({
       ],
       "done": "No gap between the phrases now."
      },
-     "why": "A, G, F, E: the line goes down one step at a time, right through the bar line. (We’ve made the E one long note here.)"
+     "why": "The line goes down one step at a time, right through the bar line: A, G, F, E. (We’ve made the E one long note here.)"
     },
     {
      "id": "m1u3-l7-x3",
@@ -6104,16 +6104,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The last note goes home to C. On the page, it stops one step earlier, on D."
+       "why": "The last note of sound A goes back to C. On the page, the melody stops one step earlier, on D."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Down one step at a time, and it stops on D."
+       "why": "Sound B goes down one step at a time and stops on D, just as on the page."
       },
       {
        "t": "Sound C",
-       "why": "The third and fourth notes go up to A. On the page, they go down to F."
+       "why": "The third and fourth notes of sound C go up to A. On the page, they go down to F."
       }
      ]
     },
@@ -6131,32 +6131,32 @@ ICA.addUnit({
       {
        "t": "Bar 1: the first C to the second C",
        "b": 0,
-       "why": "Nearly every note comes twice."
+       "why": "It’s the same key twice. In this melody, nearly every note comes twice."
       },
       {
        "t": "Bar 1: C to G",
        "b": 2,
-       "why": "From one landmark to another, four steps up."
+       "why": "You jump from one landmark to another, and G is four steps above C."
       },
       {
        "t": "From bar 1 to bar 2: G to A",
        "b": 1,
-       "why": "From the line to the space just above it."
+       "why": "A is in the space just above the G line, so it’s a step."
       },
       {
        "t": "From bar 2 to bar 3: G to F",
        "b": 1,
-       "why": "From the line to the space just below it."
+       "why": "F is in the space just below the G line, so it’s a step."
       },
       {
        "t": "From bar 4 to bar 5: C to G",
        "b": 2,
-       "why": "The middle part begins with the same big jump."
+       "why": "The middle part begins with the same big jump as the start of the melody."
       },
       {
        "t": "Bar 6: the first E to the second E",
        "b": 0,
-       "why": "The same key again."
+       "why": "You press the same key again."
       }
      ]
     },
@@ -6168,23 +6168,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look over the whole page, and find what repeats",
-       "why": "You see how little is really new."
+       "why": "When you see what repeats, you know how little is really new."
       },
       {
        "t": "Learn the first phrase slowly",
-       "why": "A few notes at a time are enough."
+       "why": "It’s enough to learn a few notes at a time."
       },
       {
        "t": "Learn the other phrases in the same way",
-       "why": "Each one gets its own small practice."
+       "why": "Each phrase needs a little practice of its own."
       },
       {
        "t": "Join the phrases without a stop between them",
-       "why": "The joins need practice, too."
+       "why": "Going from one phrase to the next needs practice too."
       },
       {
        "t": "Play the whole piece with a steady beat",
-       "why": "Now it becomes music."
+       "why": "At the end, you put it all together with a steady beat."
       }
      ]
     },
@@ -6259,7 +6259,7 @@ ICA.addUnit({
       ],
       "done": "You read one phrase in two clefs today."
      },
-     "why": "Low C is in the second space. G is one step above F, the line between the dots."
+     "why": "Low C is in the second space. G is one step above F, and F is on the line between the dots."
     },
     {
      "id": "m1u3-l7-x7",
@@ -6271,7 +6271,7 @@ ICA.addUnit({
       {
        "t": "It begins and ends on C.",
        "flag": false,
-       "why": "It leaves home and comes back."
+       "why": "Your friend is right. The melody starts on C and comes back to it at the end."
       },
       " ",
       {
@@ -6283,19 +6283,19 @@ ICA.addUnit({
       {
        "t": "Bars 7 and 8 are the same as bars 5 and 6.",
        "flag": false,
-       "why": "The middle phrase comes twice."
+       "why": "Your friend is right. The middle phrase comes twice."
       },
       " ",
       {
        "t": "You need one black key.",
        "flag": true,
-       "why": "There are no sharps or flats. All the notes are white keys."
+       "why": "There are no sharps or flats in this melody, so you play only white keys."
       },
       " ",
       {
        "t": "The last four bars are new.",
        "flag": true,
-       "why": "They’re the same as bars 1 to 4."
+       "why": "The last four bars are the same as bars 1 to 4."
       }
      ]
     }
@@ -6369,19 +6369,19 @@ ICA.addUnit({
     {
      "t": "Just left of two black keys",
      "ok": true,
-     "why": "Two black keys to the right means C."
+     "why": "If you see two black keys just to the right of a white key, it’s a C."
     },
     {
      "t": "Just left of three black keys",
-     "why": "That’s where F is."
+     "why": "The key just left of three black keys is F."
     },
     {
      "t": "Just right of two black keys",
-     "why": "That’s where E is."
+     "why": "The key just right of two black keys is E."
     },
     {
      "t": "Between two black keys",
-     "why": "D, G and A are between black keys. C isn’t."
+     "why": "D, G and A are between black keys, but C isn’t."
     }
    ]
   },
@@ -6393,20 +6393,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It gets lower",
-     "why": "That happens when you move to the left."
+     "why": "The sound gets lower when you move to the left."
     },
     {
      "t": "It gets higher",
      "ok": true,
-     "why": "Right is high, and left is low."
+     "why": "High sounds are on the right side of the piano, and low sounds are on the left."
     },
     {
      "t": "It gets louder",
-     "why": "Loudness depends on how you press the key, not on the place."
+     "why": "A key sounds louder when you press it harder. It doesn’t matter where it is."
     },
     {
      "t": "It gets longer",
-     "why": "The place doesn’t decide how long you hold a note."
+     "why": "You decide how long you hold a note. The place of the key doesn’t change that."
     }
    ]
   },
@@ -6418,20 +6418,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C has two black keys to its right."
+     "why": "C has two black keys to its right, not three."
     },
     {
      "t": "E",
-     "why": "E has a white key right next to it, and no black key between them."
+     "why": "There’s no black key just to the right of E. The next key is white."
     },
     {
      "t": "F",
      "ok": true,
-     "why": "F is just left of the group of three."
+     "why": "F is just to the left of the group of three."
     },
     {
      "t": "B",
-     "why": "B is just right of a group of three, not left of it."
+     "why": "B is just to the right of a group of three, not to the left of it."
     }
    ]
   },
@@ -6447,16 +6447,16 @@ ICA.addUnit({
     },
     {
      "t": "Four keys",
-     "why": "The 4 in C4 is only a number for the place on the piano."
+     "why": "The 4 in C4 only tells you which C on the piano it is. It isn’t a distance."
     },
     {
      "t": "Three black keys",
-     "why": "Black keys are the map. They aren’t a unit of distance."
+     "why": "The black keys help you find your way, but we don’t measure distance with them."
     },
     {
      "t": "One octave",
      "ok": true,
-     "why": "From one C to the next C is an octave."
+     "why": "The distance from one C to the next C is an octave."
     }
    ]
   },
@@ -6469,19 +6469,19 @@ ICA.addUnit({
     {
      "t": "3",
      "ok": true,
-     "why": "Keys 1, 8 and 15 are Cs."
+     "why": "Keys 1, 8 and 15 are Cs, so there are three."
     },
     {
      "t": "2",
-     "why": "That’s only one octave: 8 white keys."
+     "why": "A keyboard with two Cs is only one octave long. It needs only 8 white keys."
     },
     {
      "t": "4",
-     "why": "For four Cs you’d need 22 white keys."
+     "why": "For four Cs, you’d need 22 white keys."
     },
     {
      "t": "15",
-     "why": "Only every seventh white key after the first one is a C."
+     "why": "After the first C, only every seventh white key is a C."
     }
    ]
   },
@@ -6493,20 +6493,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "He’s singing louder",
-     "why": "Louder doesn’t mean higher."
+     "why": "A louder sound isn’t a higher sound."
     },
     {
      "t": "They’re singing an octave apart",
      "ok": true,
-     "why": "Notes an octave apart share a name and sound alike."
+     "why": "Notes that are an octave apart have the same name and sound alike."
     },
     {
      "t": "One of them is singing the wrong song",
-     "why": "The note names match, so the song is right."
+     "why": "The names of their notes match, so they’re singing the same song."
     },
     {
      "t": "Their notes only look the same on paper",
-     "why": "They share names because they really are octaves of each other."
+     "why": "Their notes share names because they really are octaves of each other, and you can hear that too."
     }
    ]
   },
@@ -6523,11 +6523,11 @@ ICA.addUnit({
     },
     {
      "t": "H",
-     "why": "English names stop at G. H is a German name for B."
+     "why": "English note names stop at G. H is a German name for B."
     },
     {
      "t": "F",
-     "why": "F is the next white key to the left."
+     "why": "F is the next white key to the left of G."
     },
     {
      "t": "B",
@@ -6543,20 +6543,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C is do, the first of the seven."
+     "why": "C is do, the first of the seven names."
     },
     {
      "t": "G",
      "ok": true,
-     "why": "Do, re, mi, fa, sol: C, D, E, F, G."
+     "why": "Count from do: do, re, mi, fa, sol are C, D, E, F, G."
     },
     {
      "t": "S",
-     "why": "There’s no note S. The letters go from A to G."
+     "why": "There’s no note called S. The letters go only from A to G."
     },
     {
      "t": "A",
-     "why": "A is la, one step above sol."
+     "why": "A is called la, and it’s one step above sol."
     }
    ]
   },
@@ -6568,7 +6568,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "B",
-     "why": "In German, B is the black key just to the left."
+     "why": "In German, B is the black key just to the left of this one."
     },
     {
      "t": "Si",
@@ -6577,11 +6577,11 @@ ICA.addUnit({
     {
      "t": "H",
      "ok": true,
-     "why": "In German, the white key is H, and B is the black key to its left."
+     "why": "In German, this white key is called H. B is the black key to its left."
     },
     {
      "t": "A",
-     "why": "A has the same name in both languages."
+     "why": "The note A has the same name in both languages, and it’s a different key."
     }
    ]
   },
@@ -6597,11 +6597,11 @@ ICA.addUnit({
     },
     {
      "t": "A3",
-     "why": "A3 is one white key lower."
+     "why": "A3 is one white key lower, and you’re going up."
     },
     {
      "t": "B4",
-     "why": "B4 is a whole octave higher."
+     "why": "B4 is a whole octave higher than B3."
     },
     {
      "t": "C4",
@@ -6619,11 +6619,11 @@ ICA.addUnit({
     {
      "t": "They all move down with Sa",
      "ok": true,
-     "why": "Their places depend on Sa, so they move together."
+     "why": "The places of the other notes depend on Sa, so they all move together with it."
     },
     {
      "t": "They stay on the same piano keys",
-     "why": "Sargam names aren’t tied to fixed keys."
+     "why": "Sargam names don’t belong to fixed keys on a piano."
     },
     {
      "t": "They get new names",
@@ -6631,7 +6631,7 @@ ICA.addUnit({
     },
     {
      "t": "Only Re moves, because it’s next to Sa",
-     "why": "All of them take their places from Sa."
+     "why": "Re isn’t the only one. All the notes take their places from Sa."
     }
    ]
   },
@@ -6648,7 +6648,7 @@ ICA.addUnit({
     {
      "t": "G, sol, ト (to)",
      "ok": true,
-     "why": "Ha, ni, ho, he, to: C, D, E, F, G. Sol is G, too."
+     "why": "Ha, ni, ho, he, to are C, D, E, F, G, so *to* is G. Sol is G too."
     },
     {
      "t": "B, si, ニ (ni)",
@@ -6669,15 +6669,15 @@ ICA.addUnit({
     {
      "t": "Where the note G is",
      "ok": true,
-     "why": "It curls around the second line, and that line is G."
+     "why": "The clef curls around the second line, and that line is G."
     },
     {
      "t": "How fast to play",
-     "why": "Speed is shown by words or numbers above the staff."
+     "why": "Words or numbers above the staff tell you how fast to play."
     },
     {
      "t": "Which hand to use",
-     "why": "A clef shows pitch. It doesn’t choose a hand."
+     "why": "A clef shows pitch. It doesn’t tell you which hand to use."
     },
     {
      "t": "Where middle C is",
@@ -6693,20 +6693,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s louder",
-     "why": "Loudness is written with other signs."
+     "why": "There are other signs that tell you how loud a note is."
     },
     {
      "t": "It sounds higher",
      "ok": true,
-     "why": "Higher on the staff means a higher pitch."
+     "why": "A note that’s higher on the staff has a higher pitch."
     },
     {
      "t": "It’s longer",
-     "why": "Length is shown by the shape of the note."
+     "why": "The shape of a note shows how long it is."
     },
     {
      "t": "It’s played earlier",
-     "why": "Time goes from left to right, not from top to bottom."
+     "why": "You read time from left to right, not from top to bottom."
     }
    ]
   },
@@ -6722,7 +6722,7 @@ ICA.addUnit({
     },
     {
      "t": "B",
-     "why": "B is two steps above G, on the next line."
+     "why": "B is on the next line, two steps above G."
     },
     {
      "t": "A",
@@ -6731,7 +6731,7 @@ ICA.addUnit({
     },
     {
      "t": "H",
-     "why": "English note names go back to A after G."
+     "why": "There’s no H in English note names. After G, the letters start again."
     }
    ]
   },
@@ -6758,7 +6758,7 @@ ICA.addUnit({
     {
      "t": "E",
      "ok": true,
-     "why": "It’s on the bottom line: G, then F, then E."
+     "why": "This note is on the bottom line. Count down from the G line: G, F, E."
     }
    ]
   },
@@ -6771,15 +6771,15 @@ ICA.addUnit({
     {
      "t": "It’s lower than the five lines can show",
      "ok": true,
-     "why": "The staff ends at E, with D just under it. C needs one more line."
+     "why": "The staff ends at E, and D is just under it. For C, you need one more line."
     },
     {
      "t": "It’s the most important note, so it’s underlined",
-     "why": "The line isn’t for importance. Other notes outside the staff get one, too."
+     "why": "The line doesn’t make a note more important. Other notes outside the staff get one too."
     },
     {
      "t": "It’s held longer than other notes",
-     "why": "A ledger line says nothing about length."
+     "why": "A ledger line doesn’t tell you anything about length."
     },
     {
      "t": "It’s a black key",
@@ -6795,20 +6795,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "On G, where it began",
-     "why": "Two up and two down would bring you back to G. This goes one further."
+     "why": "If you went up two and down two, you’d be back on G. This tune goes down one more step."
     },
     {
      "t": "On F, in the first space",
      "ok": true,
-     "why": "G up to A and B. Then down to A, G and F."
+     "why": "From G, you go up to A and B. Then you go down to A, G and F."
     },
     {
      "t": "On E, on the bottom line",
-     "why": "That’s four steps down from B."
+     "why": "E is four steps down from B, and the tune goes down only three."
     },
     {
      "t": "On A, in the second space",
-     "why": "That’s only one step down from B."
+     "why": "A is only one step down from B, and the tune goes down three."
     }
    ]
   },
@@ -6821,7 +6821,7 @@ ICA.addUnit({
     {
      "t": "A step",
      "ok": true,
-     "why": "Every line and every space counts as one step."
+     "why": "Every line and every space counts as one step, so this is a step."
     },
     {
      "t": "A skip",
@@ -6829,11 +6829,11 @@ ICA.addUnit({
     },
     {
      "t": "The same note",
-     "why": "The same note stays on the same line."
+     "why": "If it were the same note, it would stay on the same line."
     },
     {
      "t": "An octave",
-     "why": "An octave is seven steps up, much further than this."
+     "why": "An octave is seven steps up, and this move is much smaller."
     }
    ]
   },
@@ -6845,20 +6845,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "CAGE",
-     "why": "C and G aren’t neighbors in the spaces. The lowest space is F."
+     "why": "The lowest space is F. Also, C and G aren’t neighbors in the spaces."
     },
     {
      "t": "FACE",
      "ok": true,
-     "why": "F, A, C, E: a skip each time."
+     "why": "The spaces are F, A, C and E, and each move is a skip."
     },
     {
      "t": "EGBD",
-     "why": "Those are the four lowest lines."
+     "why": "E, G, B and D are the four lowest lines, not the spaces."
     },
     {
      "t": "DEAF",
-     "why": "The spaces skip a letter each time: F, A, C, E."
+     "why": "The letters are right, but not the order. From one space to the next, you skip a letter."
     }
    ]
   },
@@ -6870,20 +6870,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "F4",
-     "why": "F is only a step up."
+     "why": "F4 is only a step up from E4."
     },
     {
      "t": "C4",
-     "why": "C is a skip down."
+     "why": "C4 is a skip down, not up."
     },
     {
      "t": "G4",
      "ok": true,
-     "why": "You leave out F."
+     "why": "You leave out F and land on G."
     },
     {
      "t": "A4",
-     "why": "A is further away. You’d leave out two keys."
+     "why": "A4 is further away. You’d leave out two keys."
     }
    ]
   },
@@ -6897,20 +6897,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Three steps up",
-     "why": "The notes go from line to line, so they skip. And the last one goes down."
+     "why": "The notes go from line to line, so they skip. The last move also goes down, not up."
     },
     {
      "t": "Two steps up, and then a skip down",
-     "why": "It’s the other way around."
+     "why": "It’s the other way around: the notes skip up first, and the step comes at the end."
     },
     {
      "t": "A skip up, a step up and a skip down",
-     "why": "The second move is a skip, too: E to G."
+     "why": "The second move goes from E to G, so it’s a skip too."
     },
     {
      "t": "Two skips up, and then a step down",
      "ok": true,
-     "why": "C to E, E to G, and G to F."
+     "why": "C to E and E to G are skips up, and G to F is a step down."
     }
    ]
   },
@@ -6923,19 +6923,19 @@ ICA.addUnit({
     {
      "t": "On A",
      "ok": true,
-     "why": "C to E, E to F, F to A."
+     "why": "You go from C to E, from E to F, and from F to A."
     },
     {
      "t": "On G",
-     "why": "G would be a skip, a step and a step."
+     "why": "To get to G, you’d go up a skip, a step and a step."
     },
     {
      "t": "On B",
-     "why": "That’s one step too far."
+     "why": "B is one step too far."
     },
     {
      "t": "On high C",
-     "why": "High C is seven steps up. This tune climbed five."
+     "why": "High C is seven steps above middle C, but this tune climbed only five."
     }
    ]
   },
@@ -6947,20 +6947,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Go back to the clef and name every note from there",
-     "why": "That takes long, and the music has moved on."
+     "why": "It takes too long to name every note, and the music has already moved on."
     },
     {
      "t": "Find the next landmark note, and start again there",
      "ok": true,
-     "why": "You need one sure note. After that, you can read the shape."
+     "why": "You only need one note that you’re sure of. From there, you can read the shape again."
     },
     {
      "t": "Guess, and play louder",
-     "why": "Louder doesn’t help you to find the right key."
+     "why": "Playing louder doesn’t help you find the right key."
     },
     {
      "t": "Look at the direction of the stems",
-     "why": "Stems point up or down for neatness. They don’t show the way."
+     "why": "Stems point up or down only to keep the page neat. They don’t show where the tune goes."
     }
    ]
   },
@@ -6973,19 +6973,19 @@ ICA.addUnit({
     {
      "t": "The line of the note F",
      "ok": true,
-     "why": "One dot is above the F line, and one is below it."
+     "why": "One dot is above the F line, and the other is below it."
     },
     {
      "t": "The line of the note G",
-     "why": "G is what the treble clef shows."
+     "why": "The treble clef shows you G, but this is a bass clef."
     },
     {
      "t": "That a part is repeated",
-     "why": "Repeat signs have dots, too, but they’re next to a bar line."
+     "why": "Repeat signs have dots too, but those are next to a bar line."
     },
     {
      "t": "Two notes to play together",
-     "why": "The dots belong to the clef. They aren’t notes."
+     "why": "The dots are part of the clef, so you don’t play them."
     }
    ]
   },
@@ -6997,16 +6997,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because they have other letter names",
-     "why": "Low notes use the same seven letters."
+     "why": "Low notes use the same seven letters as high notes."
     },
     {
      "t": "So that they fit on the staff",
      "ok": true,
-     "why": "Otherwise they’d need many short extra lines."
+     "why": "In the treble clef, low notes would need many short extra lines."
     },
     {
      "t": "Because they’re played more slowly",
-     "why": "A clef says nothing about speed."
+     "why": "A clef doesn’t tell you how fast to play."
     },
     {
      "t": "Because only the left hand may play them",
@@ -7033,11 +7033,11 @@ ICA.addUnit({
     {
      "t": "C",
      "ok": true,
-     "why": "It’s in the second space: low C, three steps below F."
+     "why": "The note is in the second space. This is low C, three steps below F."
     },
     {
      "t": "E",
-     "why": "E is one space higher."
+     "why": "E is one space higher than this note."
     }
    ]
   },
@@ -7049,20 +7049,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "G, in every kind of clef",
-     "why": "Only the treble clef puts G there."
+     "why": "Only the treble clef has G on the second line."
     },
     {
      "t": "B, in every kind of clef",
-     "why": "Only the bass clef puts B there."
+     "why": "Only the bass clef has B on the second line."
     },
     {
      "t": "It has no name, because it’s on a line",
-     "why": "Notes on lines have names, as notes in spaces do."
+     "why": "Every note has a name, whether it’s on a line or in a space."
     },
     {
      "t": "It depends on the clef",
      "ok": true,
-     "why": "G in the treble clef, B in the bass clef."
+     "why": "The second line is G in the treble clef and B in the bass clef."
     }
    ]
   },
@@ -7075,15 +7075,15 @@ ICA.addUnit({
     {
      "t": "None. It’s the same key",
      "ok": true,
-     "why": "Two ways to write C4. Often it tells you which hand plays it."
+     "why": "These are two ways to write C4. Often they tell you which hand should play it."
     },
     {
      "t": "The second one sounds an octave lower",
-     "why": "C3 would be in the second space of the bass clef."
+     "why": "A note an octave lower would be C3, in the second space of the bass clef."
     },
     {
      "t": "The first one sounds an octave higher",
-     "why": "High C is in the third space of the treble clef."
+     "why": "A note an octave higher would be high C, in the third space of the treble clef."
     },
     {
      "t": "The second one is a black key",
@@ -7099,20 +7099,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "On middle C, between the staffs",
-     "why": "That’s only four steps."
+     "why": "Middle C is only four steps above F."
     },
     {
      "t": "On D, just under the treble staff",
      "ok": true,
-     "why": "G, A, B, C, D: five steps, and you’ve crossed middle C."
+     "why": "Your five steps are G, A, B, C and D. On the way, you’ve crossed middle C."
     },
     {
      "t": "On E, on the bottom line of the treble staff",
-     "why": "That’s six steps."
+     "why": "E is six steps above F, so you went one step too far."
     },
     {
      "t": "On A, on the top line of the bass staff",
-     "why": "That’s only two steps."
+     "why": "A is only two steps above F."
     }
    ]
   },
@@ -7125,19 +7125,19 @@ ICA.addUnit({
     {
      "t": "Play the very next key to the left",
      "ok": true,
-     "why": "Left is lower."
+     "why": "A flat takes you to the left, where the notes are lower."
     },
     {
      "t": "Play the very next key to the right",
-     "why": "That’s a sharp."
+     "why": "A sharp takes you to the right."
     },
     {
      "t": "Play the note more softly than the others",
-     "why": "A flat changes the pitch, not the loudness."
+     "why": "A flat changes the pitch, not how loud you play."
     },
     {
      "t": "Go back to the plain note",
-     "why": "That’s what a natural does."
+     "why": "The natural sign takes you back to the plain note."
     }
    ]
   },
@@ -7154,15 +7154,15 @@ ICA.addUnit({
     {
      "t": "G♭",
      "ok": true,
-     "why": "It’s right of F and left of G."
+     "why": "This black key is to the right of F and to the left of G, so it has both names."
     },
     {
      "t": "F♭",
-     "why": "F♭ would be left of F, and that’s the key E."
+     "why": "F♭ would be the next key to the left of F, and that’s the white key E."
     },
     {
      "t": "G♯",
-     "why": "G♯ is between G and A."
+     "why": "G♯ is the black key between G and A."
     }
    ]
   },
@@ -7174,7 +7174,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Plain F",
-     "why": "You’d need a natural sign for that."
+     "why": "You’d play plain F only if there were a natural sign."
     },
     {
      "t": "G",
@@ -7183,11 +7183,11 @@ ICA.addUnit({
     {
      "t": "F♯ again",
      "ok": true,
-     "why": "The sharp lasts until the end of the bar."
+     "why": "The sharp counts until the end of the bar."
     },
     {
      "t": "Nothing, because a sign is missing",
-     "why": "No sign is needed. The first one still works."
+     "why": "The second F doesn’t need its own sign, because the first one still counts."
     }
    ]
   },
@@ -7199,20 +7199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The black key to the left of B",
-     "why": "That’s B♭, on the other side."
+     "why": "The black key to the left of B is B♭."
     },
     {
      "t": "The black key to the right of C",
-     "why": "That’s C♯, one key too far."
+     "why": "The black key to the right of C is C♯, and that’s one key too far."
     },
     {
      "t": "There’s no such note",
-     "why": "It’s rare, but it exists. The rule still works."
+     "why": "B♯ is rare, but it does exist. You find it with the same rule as every other sharp."
     },
     {
      "t": "The white key C",
      "ok": true,
-     "why": "There’s no black key between B and C, so C is the very next key."
+     "why": "There’s no black key between B and C, so the very next key after B is C."
     }
    ]
   },
@@ -7227,7 +7227,7 @@ ICA.addUnit({
     {
      "t": "F♯, G, F♯, G",
      "ok": true,
-     "why": "The sharp in front of the first F works for the whole bar."
+     "why": "The sharp in front of the first F counts for the whole bar."
     },
     {
      "t": "F♯, G, F, G",
@@ -7239,7 +7239,7 @@ ICA.addUnit({
     },
     {
      "t": "G♭, G, F, G",
-     "why": "G♭ would be written on the G line. And the second F is still sharp."
+     "why": "G♭ would be written on the G line. The second F also isn’t plain, because the sharp still counts."
     }
    ]
   },
@@ -7251,20 +7251,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "G♯",
-     "why": "It’s the same key, but a sharp usually shows a line that goes up."
+     "why": "G♯ is the same key, but a sharp usually shows a line that goes up."
     },
     {
      "t": "A♭",
      "ok": true,
-     "why": "The line goes down, so a flat shows the direction. It’s A, lowered."
+     "why": "The line goes down, so a flat fits better. A♭ is a lowered A."
     },
     {
      "t": "B♭",
-     "why": "B♭ is above A."
+     "why": "B♭ is above A, and this tune goes down."
     },
     {
      "t": "G♭",
-     "why": "G♭ is below G. The tune hasn’t got there yet."
+     "why": "G♭ is below G, and the tune hasn’t gone that far down yet."
     }
    ]
   },
@@ -7277,19 +7277,19 @@ ICA.addUnit({
     {
      "t": "Look it over, and find what repeats",
      "ok": true,
-     "why": "You see the plan of the piece before your fingers start."
+     "why": "You see how the piece is built before your fingers start."
     },
     {
      "t": "Play it at full speed, to see what goes wrong",
-     "why": "Slow and right is the better way to begin."
+     "why": "It’s better to begin slowly and play the right notes."
     },
     {
      "t": "Write a letter under every single note",
-     "why": "Then you read the letters, not the music."
+     "why": "You’d read only the letters, and you wouldn’t learn to read the notes."
     },
     {
      "t": "Learn the last bar by heart",
-     "why": "One bar without the rest doesn’t show you the plan."
+     "why": "A single bar doesn’t show you how the whole piece is built."
     }
    ]
   },
@@ -7301,16 +7301,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The words of a song",
-     "why": "A melody without any words has phrases, too."
+     "why": "A melody without words has phrases too."
     },
     {
      "t": "A few notes that belong together",
      "ok": true,
-     "why": "Like a group of words in speech, with a small breath after it."
+     "why": "A phrase is like a group of words in speech, with a small breath after it."
     },
     {
      "t": "A sign at the start of the staff",
-     "why": "That’s a clef."
+     "why": "The sign at the start of the staff is a clef."
     },
     {
      "t": "Any two notes with the same name",
@@ -7328,20 +7328,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Four steps up in a row",
-     "why": "Notes 1 and 2 are at the same height, and so are notes 3 and 4."
+     "why": "Notes 1 and 2 are at the same height, and so are notes 3 and 4. So it doesn’t go up four times."
     },
     {
      "t": "A big jump down, and then the same note twice",
-     "why": "The third note is higher than the second."
+     "why": "The third note is higher than the second, so the jump goes up."
     },
     {
      "t": "The same note twice, and then a big jump up",
      "ok": true,
-     "why": "Middle C twice, and then G twice."
+     "why": "You see middle C twice, and then G twice."
     },
     {
      "t": "Two skips up, and then a step down to the end",
-     "why": "There’s only one move up here, and it’s bigger than a skip."
+     "why": "The phrase moves up only once here, and that move is bigger than a skip."
     }
    ]
   },
@@ -7357,16 +7357,16 @@ ICA.addUnit({
     },
     {
      "t": "The melody goes in the other direction",
-     "why": "Up is still up, and down is still down."
+     "why": "The melody still goes up and down in the same places."
     },
     {
      "t": "It needs black keys now",
-     "why": "From C, the same white-key moves give the same tune."
+     "why": "If you start on any C and make the same moves on the white keys, you get the same tune."
     },
     {
      "t": "It sounds an octave lower",
      "ok": true,
-     "why": "From C4 to C3 is one octave. The shape stays the same."
+     "why": "C3 is one octave below C4. The shape of the melody stays the same."
     }
    ]
   },
@@ -7379,19 +7379,19 @@ ICA.addUnit({
     {
      "t": "Six",
      "ok": true,
-     "why": "Bars 1 to 6. All the others are repeats."
+     "why": "You learn bars 1 to 6, and all the others are repeats."
     },
     {
      "t": "Four",
-     "why": "Bars 5 and 6 are new, too."
+     "why": "Bars 5 and 6 are new too, so four aren’t enough."
     },
     {
      "t": "Eight",
-     "why": "Bars 7 and 8 are repeats of bars 5 and 6."
+     "why": "Bars 7 and 8 are the same as bars 5 and 6, so you don’t have to learn them again."
     },
     {
      "t": "Twelve",
-     "why": "Half of the page is repeated."
+     "why": "Half of the bars in this piece are repeats."
     }
    ]
   },
@@ -7403,12 +7403,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start again from bar 1 each time, and hurry through the hard spot",
-     "why": "You’d practice the beginning, and the mistake too."
+     "why": "You’d practice the beginning again and again, and you’d also practice the mistake."
     },
     {
      "t": "Repeat the two notes around it, and then play the phrase",
      "ok": true,
-     "why": "A small spot gets the practice that it needs."
+     "why": "You practice only the small spot that’s difficult, so it gets the time it needs."
     },
     {
      "t": "Leave the phrase out, and play the rest",
@@ -7416,7 +7416,7 @@ ICA.addUnit({
     },
     {
      "t": "Play the whole piece faster, so that nobody notices it",
-     "why": "Speed makes the spot harder."
+     "why": "The hard spot gets even harder when you play faster."
     }
    ]
   }
@@ -7773,19 +7773,19 @@ ICA.addUnit({
     {
      "t": "It’s just left of three black keys",
      "ok": true,
-     "why": "Three black keys to its right: that’s F."
+     "why": "F has a group of three black keys just to its right."
     },
     {
      "t": "It’s just left of two black keys",
-     "why": "That’s where C is."
+     "why": "The key just left of two black keys is C."
     },
     {
      "t": "It’s just right of three black keys",
-     "why": "That’s where B is."
+     "why": "The key just right of three black keys is B."
     },
     {
      "t": "It’s the middle key of the piano",
-     "why": "The middle of the piano isn’t F, and it’s hard to see."
+     "why": "F isn’t in the middle of the piano, and the exact middle is hard to see."
     }
    ]
   },
@@ -7797,20 +7797,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The same sound twice, because both are G",
-     "why": "The names match, but the pitch is different."
+     "why": "Both notes are called G, but they have a different pitch."
     },
     {
      "t": "Two notes that sound alike, the second one higher",
      "ok": true,
-     "why": "They’re an octave apart, so they share a name."
+     "why": "The two notes are an octave apart, so they share a name and sound alike."
     },
     {
      "t": "The second one louder than the first",
-     "why": "The number is about pitch, not about loudness."
+     "why": "The number tells you about the pitch, not about how loud the note is."
     },
     {
      "t": "Two notes that are neighbors on the keyboard",
-     "why": "There are six white keys between them."
+     "why": "There are six white keys between G3 and G4."
     }
    ]
   },
@@ -7822,20 +7822,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "M",
-     "why": "Note letters go only from A to G."
+     "why": "Note letters go only from A to G, so there’s no M."
     },
     {
      "t": "D",
-     "why": "D is re, one step lower."
+     "why": "D is called re, and it’s one step lower than mi."
     },
     {
      "t": "E",
      "ok": true,
-     "why": "Do, re, mi: C, D, E."
+     "why": "Count from C: do is C, re is D and mi is E."
     },
     {
      "t": "F",
-     "why": "F is fa, one step higher."
+     "why": "F is called fa, and it’s one step higher than mi."
     }
    ]
   },
@@ -7847,20 +7847,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes. Letters mean the same thing all over the world",
-     "why": "B is the famous exception."
+     "why": "Most letters mean the same thing, but B is the famous exception."
     },
     {
      "t": "No. The German B is always one octave higher",
-     "why": "The octave isn’t the difference."
+     "why": "The German B is a different key, but it isn’t an octave higher."
     },
     {
      "t": "No. The German B is C on an English keyboard, one step up",
-     "why": "C is called C in German, too."
+     "why": "C is also called C in German."
     },
     {
      "t": "No. The German B is the black key just left of the English B",
      "ok": true,
-     "why": "German uses H for the white key and B for the black one."
+     "why": "Germans call the white key H, and they use B for the black key to its left."
     }
    ]
   },
@@ -7873,19 +7873,19 @@ ICA.addUnit({
     {
      "t": "From the bottom up",
      "ok": true,
-     "why": "Low sounds are at the bottom, so line 1 is there."
+     "why": "Low sounds are at the bottom of the staff, so line 1 is there too."
     },
     {
      "t": "From the top down",
-     "why": "Line 5 is the top line."
+     "why": "The top line is line 5, not line 1."
     },
     {
      "t": "From the middle outward",
-     "why": "The middle line is line 3."
+     "why": "The middle line is line 3, not line 1."
     },
     {
      "t": "From left to right",
-     "why": "Left to right shows time, not pitch."
+     "why": "From left to right you read time, not pitch."
     }
    ]
   },
@@ -7904,7 +7904,7 @@ ICA.addUnit({
     {
      "t": "F",
      "ok": true,
-     "why": "It’s in the first space, one step below G."
+     "why": "The note is in the first space, one step below G."
     },
     {
      "t": "E",
@@ -7912,7 +7912,7 @@ ICA.addUnit({
     },
     {
      "t": "D",
-     "why": "D hangs just under the bottom line."
+     "why": "D is just under the bottom line."
     }
    ]
   },
@@ -7924,16 +7924,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "A",
-     "why": "You’ve only made the skip. One step is left."
+     "why": "A is where you are after the skip. You still have to go down a step."
     },
     {
      "t": "F",
-     "why": "That would be a skip and another skip."
+     "why": "To get to F, you’d go down two skips."
     },
     {
      "t": "G",
      "ok": true,
-     "why": "C to A is a skip, and A to G is a step."
+     "why": "From C to A is a skip, and from A to G is a step."
     },
     {
      "t": "B",
@@ -7949,11 +7949,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "G, A, B",
-     "why": "These are neighbors: line, space, line."
+     "why": "These notes are neighbors. They go line, space, line."
     },
     {
      "t": "F, G, A",
-     "why": "That’s space, line, space, two steps."
+     "why": "These notes go space, line, space, so you’d move by two steps."
     },
     {
      "t": "C, G, C",
@@ -7962,7 +7962,7 @@ ICA.addUnit({
     {
      "t": "G, B, D",
      "ok": true,
-     "why": "Three lines in a row. A and C are left out."
+     "why": "These notes are on three lines in a row. A and C are left out."
     }
    ]
   },
@@ -7981,7 +7981,7 @@ ICA.addUnit({
     },
     {
      "t": "E",
-     "why": "E would be right in the treble clef."
+     "why": "The bottom line is E in the treble clef, but this is a bass clef."
     },
     {
      "t": "F",
@@ -8001,12 +8001,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "It makes the note a little higher",
-     "why": "That’s a sharp."
+     "why": "A sharp makes a note a little higher."
     },
     {
      "t": "It cancels a sharp or a flat",
      "ok": true,
-     "why": "You’re back on the plain note."
+     "why": "After this sign, you play the plain note again."
     },
     {
      "t": "It repeats the bar",
@@ -8014,7 +8014,7 @@ ICA.addUnit({
     },
     {
      "t": "It makes the note longer",
-     "why": "Length has other signs, such as dots and ties."
+     "why": "Other signs, such as dots and ties, make a note longer."
     }
    ]
   },
@@ -8026,20 +8026,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the first B in bar 1, because it has the sign",
-     "why": "The flat also works for later notes in the bar."
+     "why": "The flat also counts for later notes in the same bar."
     },
     {
      "t": "All three, because the flat was never canceled",
-     "why": "The bar line cancels it."
+     "why": "The bar line cancels the flat, so it doesn’t count in bar 2."
     },
     {
      "t": "Both Bs in bar 1, but not the one in bar 2",
      "ok": true,
-     "why": "The flat lasts to the end of its bar."
+     "why": "The flat lasts until the end of its bar."
     },
     {
      "t": "Only the B in bar 2, after the bar line",
-     "why": "That one is plain B."
+     "why": "The B in bar 2 is a plain B, because the flat ended at the bar line."
     }
    ]
   },
@@ -8051,20 +8051,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "All three from the start, at full speed each time",
-     "why": "Slow and steady works better."
+     "why": "You learn better if you start slowly and keep a steady beat."
     },
     {
      "t": "Only the phrase that already sounds good",
-     "why": "The other two need your time more."
+     "why": "The other two phrases need more of your time."
     },
     {
      "t": "All the first notes of each bar, and nothing else",
-     "why": "You’d miss the shape of every phrase."
+     "why": "You wouldn’t learn the shape of any phrase."
     },
     {
      "t": "One phrase at a time, and then join them",
      "ok": true,
-     "why": "Small parts are easier to hold, and the joins get practice, too."
+     "why": "It’s easier to learn small parts. When you join them, you also practice going from one phrase to the next."
     }
    ]
   }

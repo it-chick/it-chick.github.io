@@ -135,54 +135,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l1-x1", after:2, type:"mcq", q:"In the days of metal type, a printer had 12-point Garamond italic and 14-point Garamond italic. How many **typefaces** and how many **fonts** is that?", options:[
-      {t:"Two typefaces, one font", why:"It is the other way round: the design is shared, and each size was a separate set of metal letters."},
-      {t:"One typeface, two fonts", ok:true, why:"Both use the Garamond design, but each size was a separate set of metal letters, so a separate font."},
+      {t:"Two typefaces, one font", why:"It’s the other way round. Both sets share the same design, but each size was a separate set of metal letters."},
+      {t:"One typeface, two fonts", ok:true, why:"Both sets use the Garamond design, so there’s one typeface. Each size was a separate set of metal letters, so there are two fonts."},
       {t:"One typeface, one font", why:"In metal type, each size was a different font, even with the same design and style."},
-      {t:"Two typefaces, two fonts", why:"The design is the same Garamond, so it is one typeface."}
+      {t:"Two typefaces, two fonts", why:"Both sets have the same Garamond design, so there’s only one typeface."}
     ]},
     {id:"d1u5-l1-x2", after:2, type:"sort", q:"Does each sentence talk about the **typeface** (the design) or a **font** (one file or one set)?", buckets:["Typeface","Font"], items:[
-      {t:"“I love the round, friendly shapes of these letters.”", b:0, why:"The shapes are the design, so this is about the typeface."},
-      {t:"“Please email me the bold file so I can install it.”", b:1, why:"A file you install is a font."},
-      {t:"“This design looks old and bookish.”", b:0, why:"The look of the design belongs to the typeface."},
-      {t:"“My license covers the regular and italic files on two computers.”", b:1, why:"Licenses cover font files."},
-      {t:"“Which design did the museum choose for its signs?”", b:0, why:"Choosing a design is choosing a typeface."}
+      {t:"“I love the round, friendly shapes of these letters.”", b:0, why:"The person loves the shapes of the letters, and the shapes are the design. So the sentence is about the typeface."},
+      {t:"“Please email me the bold file so I can install it.”", b:1, why:"The bold file is something you install, so it’s a font."},
+      {t:"“This design looks old and bookish.”", b:0, why:"“Old and bookish” describes how the design looks, so the sentence is about the typeface."},
+      {t:"“My license covers the regular and italic files on two computers.”", b:1, why:"A license covers font files, here the regular and the italic one."},
+      {t:"“Which design did the museum choose for its signs?”", b:0, why:"The museum chose a design for its signs, and the design is the typeface."}
     ]},
     {id:"d1u5-l1-x3", after:3, type:"order", q:"Put these weights in order, from thinnest to heaviest.", items:[
-      {t:"Thin (100)", why:"100 is the lowest weight number: the thinnest strokes."},
-      {t:"Light (300)", why:"300 is thinner than regular."},
-      {t:"Regular (400)", why:"400 is the normal reading weight."},
-      {t:"Semibold (600)", why:"600 is between regular and bold."},
-      {t:"Black (900)", why:"900 is the heaviest weight number."}
+      {t:"Thin (100)", why:"100 is the lowest weight number, so Thin has the thinnest strokes."},
+      {t:"Light (300)", why:"At 300, the strokes are a little thinner than regular."},
+      {t:"Regular (400)", why:"400 is the normal weight for reading."},
+      {t:"Semibold (600)", why:"600 lies between regular (400) and bold (700)."},
+      {t:"Black (900)", why:"900 is the heaviest weight number here, so Black comes last."}
     ]},
     {id:"d1u5-l1-x4", after:3, type:"mcq", q:"Which statement about a type **family** is true?", options:[
-      {t:"Its members share the same basic letter shapes but differ in weight, slope or width", ok:true, why:"A family is a group of related designs on one skeleton."},
+      {t:"Its members share the same basic letter shapes but differ in weight, slope or width", ok:true, why:"The designs in a family are all built on the same basic skeleton."},
       {t:"Every family has nine weights and a matching italic for each", why:"Many families have only a few weights, and some have just one."},
       {t:"A family is any group of typefaces that look good together when you use them on one page", why:"Typefaces that go well together are a pairing (lesson 6), not a family."},
       {t:"Members of a family must come from different designers", why:"A family is usually designed as one project, often by one designer or team."}
     ]},
     {id:"d1u5-l1-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><path class="d-ink" d="M34 30 C14 30 14 70 34 70 C50 70 52 50 52 44 M52 30 V70 M34 30 C44 30 52 34 52 44" stroke-width="7" stroke-linecap="round" transform="skewX(-12) translate(10 0)"/><path class="d-ink" d="M200 36 C208 28 224 28 226 40 V70 M226 46 C198 44 194 70 210 70 C222 70 226 60 226 56" stroke-width="7" stroke-linecap="round" fill="none" transform="skewX(-12) translate(10 0)"/><text x="50" y="102" text-anchor="middle" font-weight="bold">A</text><text x="214" y="102" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two slanted lowercase a letters. A has one round part and a stem. B has a small bowl at the bottom and a curved top, the same shape as an upright a, only slanted.", cap:"Two slanted letters a.", q:"Both letters are slanted. Which one is more likely a **true italic**, and why?", options:[
       {t:"A, because its shape changed to one round part, as in handwriting", ok:true, why:"A true italic has its own letter shapes, based on handwriting. A slanted copy of the upright letter is an oblique."},
-      {t:"B, because it keeps the upright shape exactly and only slants it to the right", why:"Keeping the upright shape and slanting it is what an oblique does."},
+      {t:"B, because it keeps the upright shape exactly and only slants it to the right", why:"A slanted letter that keeps its upright shape is an oblique."},
       {t:"Both, because any slanted letter is an italic", why:"Designers separate true italics, which change shape, from obliques, which only slant."},
-      {t:"Neither, because italics are never slanted", why:"Most italics are slanted; the change of shape is what makes them true italics."}
+      {t:"Neither, because italics are never slanted", why:"Most italics are slanted. A true italic also changes the shape of its letters."}
     ]},
     {id:"d1u5-l1-x6", after:4, type:"match", q:"Match each job to the style that suits it best.", pairs:[
-      ["A book title inside a sentence","Italic","Italic marks titles of books and films."],
-      ["A warning that must be seen at a glance","Bold","Bold is easy to spot quickly."],
-      ["A long headline in a narrow column on a phone","Condensed","Narrow letters fit long words into narrow spaces."],
+      ["A book title inside a sentence","Italic","We use italic to mark the titles of books and films."],
+      ["A warning that must be seen at a glance","Bold","Bold stands out, so people spot the warning quickly."],
+      ["A long headline in a narrow column on a phone","Condensed","Condensed letters are narrow, so long words fit into the narrow column."],
       ["A long paragraph of body text","Regular","Regular weight is the most comfortable for long reading."]
     ]},
     {id:"d1u5-l1-x7", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="8" y="8" width="150" height="90" rx="4" stroke-width="2"/><text x="18" y="34" font-weight="bold">Lantern Café</text><text x="18" y="54" font-weight="bold">Open 7 a.m.–6 p.m.</text><text x="18" y="74" font-weight="bold">12 River Road</text><text x="18" y="92" font-weight="bold">Order online</text><rect class="d-panel" x="182" y="8" width="150" height="90" rx="4" stroke-width="2"/><text transform="translate(192 36) scale(1.4)" font-weight="bold">Lantern Café</text><text x="192" y="58">Open 7 a.m.–6 p.m.</text><text x="192" y="76">12 River Road</text><text class="s" x="192" y="92" letter-spacing="1.2">ORDER ONLINE</text><text x="83" y="120" text-anchor="middle" font-weight="bold">A</text><text x="257" y="120" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small cards with the same four lines. In A, every line is bold and the same size. In B, the café name is larger and bold, the hours and address are regular, and ORDER ONLINE is small spaced capitals.", cap:"The same text, set twice in one family.", q:"Which card uses its one family better, and why?", options:[
       {t:"A, because bold everywhere makes every single line strong and easy to notice", why:"When every line is bold, nothing stands out, so the reader has no order to follow."},
-      {t:"B, because the weights and sizes show what to read first", ok:true, why:"One large bold line, regular text and small capitals make a clear order."},
-      {t:"A, because using one weight looks more unified", why:"Unity is good, but with no contrast, the card has no hierarchy."},
-      {t:"Neither, because a clear card always needs two typefaces", why:"One family can make a clear hierarchy with weight, size and capitals."}
+      {t:"B, because the weights and sizes show what to read first", ok:true, why:"The large bold line comes first, and the regular text and small capitals follow, so the reader knows the order."},
+      {t:"A, because using one weight looks more unified", why:"The card does look unified, but nothing stands out, so it has no hierarchy."},
+      {t:"Neither, because a clear card always needs two typefaces", why:"One family is enough for a clear hierarchy if you change the weight, size and capitals."}
     ]},
     {id:"d1u5-l1-x8", after:11, type:"mcq", q:"Your document’s family has no bold. You select a word and press the **B** button anyway. What usually happens?", options:[
-      {t:"It draws a fake bold by thickening the letters, which can look smudged", ok:true, why:"Many apps draw a “faux bold” when no real bold exists. It is less clear than a designed bold."},
-      {t:"The app downloads the family’s missing bold file from the internet for you", why:"Apps can’t create a bold that the designer never made."},
-      {t:"Nothing at all changes", why:"Most apps do change something: they draw a fake bold."},
-      {t:"The word switches to italic instead", why:"Bold and italic are different styles; the app doesn’t swap one for the other."}
+      {t:"It draws a fake bold by thickening the letters, which can look smudged", ok:true, why:"Many apps draw a “faux bold” when the family has no real one. It’s less clear than a bold that was designed."},
+      {t:"The app downloads the family’s missing bold file from the internet for you", why:"The app can’t download a bold that the designer never made."},
+      {t:"Nothing at all changes", why:"Most apps do change the word, even without a bold file."},
+      {t:"The word switches to italic instead", why:"Bold and italic are different styles, and the app doesn’t swap one for the other."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -319,9 +319,9 @@ ICA.addUnit({
    try:[
     {id:"d1u5-l2-x1", after:0, type:"match", q:"Match each line to what it measures.", pairs:[
       ["Baseline","The line that letters stand on","Almost every letter stands on it."],
-      ["x-height","The height of small letters like x and o","It is named after the letter x."],
-      ["Cap height","The height of capital letters like H","Cap means capital."],
-      ["Descender line","How far g, p and y drop below","Descenders go down below the baseline."]
+      ["x-height","The height of small letters like x and o","The x-height is named after the letter x."],
+      ["Cap height","The height of capital letters like H","“Cap” is short for “capital”."],
+      ["Descender line","How far g, p and y drop below","Descenders are the parts of letters that go down below the baseline."]
     ]},
     {id:"d1u5-l2-x2", after:0, type:"sort", q:"Does each small letter have an **ascender**, a **descender**, or **neither**?", buckets:["Ascender","Descender","Neither"], items:[
       {t:"d", b:0, why:"The stem of d rises above the x-height."},
@@ -334,44 +334,44 @@ ICA.addUnit({
     {id:"d1u5-l2-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-inkf" x="30" y="26" width="7.8" height="60"/><rect class="d-inkf" x="64.2" y="26" width="7.8" height="60"/><rect class="d-inkf" x="37.8" y="51.5" width="26.4" height="6.6"/><path class="d-inkf" fill-rule="evenodd" d="M101.2 72 A12.6 14.8 0 1 0 76 72 A12.6 14.8 0 1 0 101.2 72 Z M97.6 72 A9 11.6 0 1 0 79.6 72 A9 11.6 0 1 0 97.6 72 Z"/><rect class="d-inkf" x="200" y="26" width="7.8" height="60"/><rect class="d-inkf" x="234.2" y="26" width="7.8" height="60"/><rect class="d-inkf" x="207.8" y="51.5" width="26.4" height="6.6"/><path class="d-inkf" fill-rule="evenodd" d="M283.8 65 A18.9 22.3 0 1 0 246 65 A18.9 22.3 0 1 0 283.8 65 Z M278.3 65 A13.4 17.4 0 1 0 251.5 65 A13.4 17.4 0 1 0 278.3 65 Z"/><text x="78" y="110" text-anchor="middle" font-weight="bold">A</text><text x="248" y="110" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two pairs of letters H and o. The capitals are the same height in both. In A the o is short; in B the o is much taller.", cap:"Two typefaces at the same point size.", q:"Both typefaces are set at the same point size. Which will look bigger in a paragraph, and why?", options:[
       {t:"A, because its capitals are taller", why:"The capitals are the same height in both. The difference is in the small letters."},
       {t:"B, because its x-height is larger, and most text is small letters", ok:true, why:"Most letters in a paragraph are lowercase, so the x-height decides how big text looks."},
-      {t:"They will look the same, because the point size is the same", why:"The point size measures the invisible body, not the letters, so they can look different."},
-      {t:"A, because a small x-height leaves more space between lines", why:"A small x-height makes text look smaller, not bigger."}
+      {t:"They will look the same, because the point size is the same", why:"The point size measures the invisible body around the letters, so two typefaces can look different at the same size."},
+      {t:"A, because a small x-height leaves more space between lines", why:"A small x-height makes the text look smaller."}
     ]},
     {id:"d1u5-l2-x4", after:1, type:"mcq", q:"What does the point size of a font measure?", options:[
       {t:"The height of the capital letters", why:"Capitals are usually shorter than the point size."},
-      {t:"The height of the letter x", why:"That is the x-height, which differs between typefaces at the same size."},
-      {t:"The body: an invisible box around the letters", ok:true, why:"The size measures the body, which the letters don’t fill completely."},
-      {t:"The width of the capital letter M, measured from one side to the other", why:"Widths vary; the point size is a height measure of the body."}
+      {t:"The height of the letter x", why:"That’s the x-height, and it can differ between typefaces at the same point size."},
+      {t:"The body: an invisible box around the letters", ok:true, why:"The point size measures the body, and the letters don’t fill it completely."},
+      {t:"The width of the capital letter M, measured from one side to the other", why:"The point size measures a height, and the width of the letters varies."}
     ]},
     {id:"d1u5-l2-x5", after:2, type:"spot", q:"A student wrote these definitions. Tap the ones that are **wrong**.", ask:"wrong", parts:[
-      {t:"The stem is the main upright stroke.", flag:false, why:"True: a stem is the main vertical stroke, as in H and l."},
+      {t:"The stem is the main upright stroke.", flag:false, why:"The stem is the main vertical stroke, as in H and l, so the student is right."},
       " ",
-      {t:"The counter is the curved stroke around a space.", flag:true, why:"That is the bowl. The counter is the space inside."},
+      {t:"The counter is the curved stroke around a space.", flag:true, why:"The curved stroke is called the bowl. The counter is the space inside it."},
       " ",
-      {t:"The bowl is a curve that goes around a space.", flag:false, why:"True: b, d, o and p have bowls."},
+      {t:"The bowl is a curve that goes around a space.", flag:false, why:"The letters b, d, o and p all have bowls, so the student is right."},
       " ",
-      {t:"The baseline is the top of the small letters.", flag:true, why:"That is the x-height. The baseline is the line letters stand on."},
+      {t:"The baseline is the top of the small letters.", flag:true, why:"The top of the small letters is the x-height. The baseline is the line that letters stand on."},
       " ",
-      {t:"Descenders drop below the baseline.", flag:false, why:"This is true, as in g, p and y."}
+      {t:"Descenders drop below the baseline.", flag:false, why:"You can see descenders in g, p and y, so the student is right."}
     ]},
     {id:"d1u5-l2-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 120"><path class="d-inkf" fill-rule="evenodd" d="M105.8 61 A32.9 37.1 0 1 0 40 61 A32.9 37.1 0 1 0 105.8 61 Z M93.8 51.2 A23.1 30.1 -25 1 0 52 70.8 A23.1 30.1 -25 1 0 93.8 51.2 Z"/><path class="d-inkf" fill-rule="evenodd" d="M274.4 61 A32.2 37.1 0 1 0 210 61 A32.2 37.1 0 1 0 274.4 61 Z M259.7 61 A17.5 33.6 0 1 0 224.7 61 A17.5 33.6 0 1 0 259.7 61 Z"/><text x="76" y="114" text-anchor="middle" font-weight="bold">A</text><text x="244" y="114" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two letters o. In A the thin parts are at the top left and bottom right, so the thickening leans. In B the sides are very thick and the top and bottom hair-thin.", cap:"Two letters o.", q:"Which description fits these two letters o?", options:[
-      {t:"A has angled stress; B has vertical stress and higher contrast", ok:true, why:"A’s thin parts lean; B’s thin parts are straight above and below, with a big thick–thin difference."},
-      {t:"A has vertical stress; B has angled stress", why:"A line through A’s thin parts leans; through B’s it stands straight up."},
-      {t:"Both have no stroke contrast", why:"Both have thick and thin parts, and in B the difference is very strong."},
-      {t:"They differ only in weight: B is simply a heavier, bolder version of A", why:"They differ in the direction of the thick parts and in contrast, not only thickness."}
+      {t:"A has angled stress; B has vertical stress and higher contrast", ok:true, why:"The thin parts of A lean. In B they’re straight above and below, and the difference between thick and thin is big."},
+      {t:"A has vertical stress; B has angled stress", why:"Draw a line through the thin parts: in A the line leans, and in B it stands straight up."},
+      {t:"Both have no stroke contrast", why:"Both letters have thick and thin parts, and in B the difference is very strong."},
+      {t:"They differ only in weight: B is simply a heavier, bolder version of A", why:"The letters differ in more than thickness. The thick parts go in different directions, and the contrast is different."}
     ]},
     {id:"d1u5-l2-x7", after:4, type:"mcq", q:"A pharmacy prints dose labels like “Take 1 tablet” and codes like “IL-10”. Which typeface feature matters most here?", options:[
-      {t:"Clearly different shapes for I, l and 1", ok:true, why:"Confusing these characters could cause a wrong dose or code."},
-      {t:"Very high stroke contrast", why:"Hair-thin strokes can disappear at small label sizes."},
-      {t:"A script style that looks friendly", why:"Script letters are harder to tell apart, especially at small sizes."},
-      {t:"Closed apertures for a neat look", why:"Closed apertures make c, e and a more alike, which hurts clarity."}
+      {t:"Clearly different shapes for I, l and 1", ok:true, why:"If someone confuses these characters, a patient could get the wrong dose, or a code could be wrong."},
+      {t:"Very high stroke contrast", why:"Very thin strokes can disappear on a small label."},
+      {t:"A script style that looks friendly", why:"It’s harder to tell script letters apart, especially at small sizes."},
+      {t:"Closed apertures for a neat look", why:"Closed apertures make c, e and a look more alike, so the label is less clear."}
     ]},
     {id:"d1u5-l2-x8", after:4, type:"sort", q:"Does each feature usually help or hurt clarity at **small sizes**?", buckets:["Usually helps","Usually hurts"], items:[
-      {t:"A large x-height", b:0, why:"Bigger small letters stay clear when the text is small."},
-      {t:"Open apertures", b:0, why:"Wide openings keep c, e and a from looking like o."},
-      {t:"Hair-thin strokes", b:1, why:"Very thin lines can disappear at small sizes or low resolution."},
-      {t:"Very heavy weight", b:1, why:"Heavy strokes fill the counters."},
-      {t:"Different shapes for I, l and 1", b:0, why:"Different shapes make look-alike characters easy to tell apart."}
+      {t:"A large x-height", b:0, why:"With a large x-height, the small letters are bigger, so they stay clear in small text."},
+      {t:"Open apertures", b:0, why:"With wide openings, c, e and a don’t look like o."},
+      {t:"Hair-thin strokes", b:1, why:"Very thin lines can disappear at small sizes or on a screen with low resolution."},
+      {t:"Very heavy weight", b:1, why:"Heavy strokes fill up the counters, so the letters get harder to recognize."},
+      {t:"Different shapes for I, l and 1", b:0, why:"If I, l and 1 have different shapes, readers don’t mix them up."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -515,53 +515,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l3-x1", after:1, type:"match", q:"Match each serif group to its main features.", pairs:[
-      ["Old-style","Angled stress, gentle contrast","It looks like writing with a broad pen held at an angle."],
-      ["Transitional","Stress almost upright, sharper contrast","It comes between old-style and modern."],
-      ["Modern (Didone)","Upright stress, hair-thin lines next to heavy stems","It has the strongest contrast of the three."]
+      ["Old-style","Angled stress, gentle contrast","Old-style letters look like writing with a broad pen held at an angle."],
+      ["Transitional","Stress almost upright, sharper contrast","As the name says, transitional serifs come between old-style and modern."],
+      ["Modern (Didone)","Upright stress, hair-thin lines next to heavy stems","Modern serifs have the strongest contrast of the three groups."]
     ]},
     {id:"d1u5-l3-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-inkf" x="40" y="24" width="7.2" height="60"/><rect class="d-inkf" x="76" y="24" width="7.2" height="60"/><rect class="d-inkf" x="47.2" y="50.8" width="28.8" height="3.9"/><rect class="d-inkf" x="34.6" y="24" width="18" height="2.4"/><rect class="d-inkf" x="34.6" y="81.6" width="18" height="2.4"/><rect class="d-inkf" x="70.6" y="24" width="18" height="2.4"/><rect class="d-inkf" x="70.6" y="81.6" width="18" height="2.4"/><rect class="d-inkf" x="140" y="24" width="7.8" height="60"/><rect class="d-inkf" x="176.6" y="24" width="7.8" height="60"/><rect class="d-inkf" x="147.8" y="49.5" width="28.8" height="6.6"/><rect class="d-inkf" x="134" y="24" width="19.8" height="6"/><rect class="d-inkf" x="134" y="78" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="24" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="78" width="19.8" height="6"/><rect class="d-inkf" x="240" y="24" width="10.2" height="60"/><rect class="d-inkf" x="274.2" y="24" width="10.2" height="60"/><rect class="d-inkf" x="250.2" y="52" width="24" height="1.5"/><rect class="d-inkf" x="233.4" y="24" width="23.4" height="1.3"/><rect class="d-inkf" x="233.4" y="82.7" width="23.4" height="1.3"/><rect class="d-inkf" x="267.6" y="24" width="23.4" height="1.3"/><rect class="d-inkf" x="267.6" y="82.7" width="23.4" height="1.3"/><text x="62" y="108" text-anchor="middle" font-weight="bold">A</text><text x="162" y="108" text-anchor="middle" font-weight="bold">B</text><text x="264" y="108" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three capital H letters. A has thin serifs. B has thick block serifs and an even stroke. C has very thick stems, a hair-thin crossbar and hair-thin serifs.", cap:"Three letters H.", q:"Which letter is a **slab serif**?", options:[
-      {t:"A", why:"A has thin serifs, like an old-style or transitional serif."},
-      {t:"B", ok:true, why:"B’s serifs are heavy blocks, as thick as its strokes."},
-      {t:"C", why:"C has hair-thin serifs and high contrast: a modern serif."},
-      {t:"None of them", why:"B has the block-shaped serifs of a slab."}
+      {t:"A", why:"A has thin serifs, so it looks like an old-style or transitional serif."},
+      {t:"B", ok:true, why:"The serifs of B are heavy blocks, as thick as its strokes."},
+      {t:"C", why:"C has hair-thin serifs and high contrast, so it’s a modern serif."},
+      {t:"None of them", why:"One of the letters does have block-shaped serifs, so look at the ends of the strokes again."}
     ]},
     {id:"d1u5-l3-x3", after:3, type:"sort", q:"Is each sans serif description **grotesque**, **geometric** or **humanist**?", buckets:["Grotesque","Geometric","Humanist"], items:[
-      {t:"The o is a perfect circle and the A is a sharp triangle", b:1, why:"Shapes built from circles and triangles are geometric."},
-      {t:"Open c and e, with a slight thick and thin, like pen writing", b:2, why:"Pen-like shapes and open apertures are humanist."},
-      {t:"Plain, even strokes; the ends of c curl in", b:0, why:"Even strokes and closed apertures are typical of grotesques."},
-      {t:"Futura, from 1927", b:1, why:"Futura is the classic geometric sans."},
-      {t:"Helvetica, from 1957", b:0, why:"Helvetica is a neo-grotesque."},
-      {t:"Johnston’s London Underground lettering, from 1916", b:2, why:"It is an early humanist sans."}
+      {t:"The o is a perfect circle and the A is a sharp triangle", b:1, why:"Geometric sans serifs are built from shapes such as circles and triangles."},
+      {t:"Open c and e, with a slight thick and thin, like pen writing", b:2, why:"Shapes like pen writing and open apertures are typical of humanist sans serifs."},
+      {t:"Plain, even strokes; the ends of c curl in", b:0, why:"Grotesques typically have even strokes and closed apertures."},
+      {t:"Futura, from 1927", b:1, why:"Futura is the classic example of a geometric sans."},
+      {t:"Helvetica, from 1957", b:0, why:"Helvetica is a neo-grotesque, so it belongs with the grotesques."},
+      {t:"Johnston’s London Underground lettering, from 1916", b:2, why:"Johnston’s lettering is an early humanist sans."}
     ]},
     {id:"d1u5-l3-x4", after:4, type:"mcq", q:"A store prints receipts where prices must line up in a column. Which group of typeface was made for this?", options:[
-      {t:"Script", why:"Script letters vary in width and join up, so columns won’t line up."},
-      {t:"Monospace", ok:true, why:"Every character takes the same width, so digits line up."},
-      {t:"Display", why:"Display typefaces are for large headlines."},
-      {t:"Blackletter", why:"Blackletter is dark and angular, not made for even columns."}
+      {t:"Script", why:"Script letters join up and have different widths, so the columns won’t line up."},
+      {t:"Monospace", ok:true, why:"In a monospace typeface, every character takes the same width, so the digits line up."},
+      {t:"Display", why:"Display typefaces are made for large headlines."},
+      {t:"Blackletter", why:"Blackletter is dark and angular, and it wasn’t made for even columns."}
     ]},
     {id:"d1u5-l3-x5", after:4, type:"mcq", q:"Why is a display typeface such as Bebas Neue a poor choice for a long paragraph?", options:[
-      {t:"It is made for large sizes, and long text in it tires the eye", ok:true, why:"Display faces trade comfort in long text for impact at large sizes."},
-      {t:"Display typefaces may not legally be used for paragraphs under most licenses", why:"It is a design problem, not a legal one."},
-      {t:"It has too many weights to choose from", why:"Bebas Neue has a single weight."},
-      {t:"Its x-height is too small to see", why:"Bebas Neue has capitals only; the problem is the long run of tall, narrow capitals."}
+      {t:"It is made for large sizes, and long text in it tires the eye", ok:true, why:"Display typefaces are made to have impact at large sizes, and that makes them less comfortable in long text."},
+      {t:"Display typefaces may not legally be used for paragraphs under most licenses", why:"The law isn’t the reason here. Think about how the design works in a long text."},
+      {t:"It has too many weights to choose from", why:"Bebas Neue has only one weight."},
+      {t:"Its x-height is too small to see", why:"Bebas Neue has only capitals. A long run of tall, narrow capitals is what makes it hard to read."}
     ]},
     {id:"d1u5-l3-x6", after:13, type:"mcq", q:"Why did ATypI withdraw its support for the Vox-ATypI classification in 2021?", options:[
-      {t:"It covers only the Latin alphabet", ok:true, why:"The association said it no longer fit its global work."},
-      {t:"Computers can now classify typefaces automatically", why:"That was not the reason given."},
-      {t:"Serif typefaces are no longer designed", why:"Serif typefaces are still designed and widely used."},
-      {t:"It had too few groups for sans serifs only", why:"The main reason was that it was limited to Latin type."}
+      {t:"It covers only the Latin alphabet", ok:true, why:"ATypI said that the classification no longer fit its global work."},
+      {t:"Computers can now classify typefaces automatically", why:"ATypI didn’t give this as a reason."},
+      {t:"Serif typefaces are no longer designed", why:"Designers still make serif typefaces, and people use them widely."},
+      {t:"It had too few groups for sans serifs only", why:"The main reason wasn’t the number of groups for sans serifs."}
     ]},
     {id:"d1u5-l3-x7", after:8, type:"match", q:"Match each style to its writing system and use.", pairs:[
-      ["Mincho","Japanese, often for book text","It has thin horizontals and thick verticals, which come from the brush."],
-      ["Gothic (Japanese)","Japanese, even strokes for signs and screens","It works like a sans serif."],
-      ["Naskh","Arabic, the usual style for printed text","It is clear and rounded, and most printed books use it."],
-      ["Nastaliq","Persian and Urdu, with sloping lines","Its words slope down toward the baseline."]
+      ["Mincho","Japanese, often for book text","Mincho has thin horizontal and thick vertical strokes, which come from the brush."],
+      ["Gothic (Japanese)","Japanese, even strokes for signs and screens","Japanese Gothic works like a sans serif."],
+      ["Naskh","Arabic, the usual style for printed text","Naskh is clear and rounded, and most printed books in Arabic use it."],
+      ["Nastaliq","Persian and Urdu, with sloping lines","In Nastaliq, the words slope down toward the baseline."]
     ]},
     {id:"d1u5-l3-x8", after:14, type:"mcq", q:"A typeface has no serifs but a slight thick and thin in its strokes, like pen writing. Two designers disagree: one says “humanist sans”, the other “it doesn’t fit any group”. What is the best response?", options:[
-      {t:"Describe what you see, because the label matters less", ok:true, why:"Groups are tools, and many typefaces mix features."},
-      {t:"Look up the one correct group in the official world list", why:"There is no single official system any more."},
-      {t:"It must be a serif, because it has contrast", why:"Contrast doesn’t make serifs; this typeface has none."},
-      {t:"Stop using it, because typefaces outside a group are badly designed", why:"Mixing features is common and often deliberate."}
+      {t:"Describe what you see, because the label matters less", ok:true, why:"The groups are only tools, and many typefaces mix features from several of them."},
+      {t:"Look up the one correct group in the official world list", why:"There isn’t a single official system any more."},
+      {t:"It must be a serif, because it has contrast", why:"Contrast and serifs are two different things, and this typeface has no serifs."},
+      {t:"Stop using it, because typefaces outside a group are badly designed", why:"Many typefaces mix features, and designers often do it on purpose."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -698,53 +698,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l4-x1", after:2, type:"mcq", q:"You write an o with a broad, flat pen held at one fixed angle. What happens?", options:[
-      {t:"The strokes are the same thickness everywhere", why:"A broad pen makes thick and thin strokes depending on direction."},
-      {t:"Thin parts appear where the pen moves along its edge", ok:true, why:"The thin parts fall at the top left and bottom right, so the stress leans."},
-      {t:"The stress becomes perfectly vertical", why:"Vertical stress comes from later tools such as the pointed pen."},
-      {t:"The letter gets small serifs at each end, but no thick and thin contrast", why:"Contrast is the main effect of a broad pen."}
+      {t:"The strokes are the same thickness everywhere", why:"A broad pen makes thick and thin strokes, depending on the direction it moves in."},
+      {t:"Thin parts appear where the pen moves along its edge", ok:true, why:"The thin parts are at the top left and the bottom right, so the stress leans."},
+      {t:"The stress becomes perfectly vertical", why:"Vertical stress came later, with tools such as the pointed pen."},
+      {t:"The letter gets small serifs at each end, but no thick and thin contrast", why:"The main effect of a broad pen is the contrast between thick and thin."}
     ]},
     {id:"d1u5-l4-x2", after:3, type:"order", q:"Put the steps of making metal type in order.", items:[
-      {t:"Carve the letter, backward, on the end of a steel punch", why:"The punch is the first tool, cut by hand."},
-      {t:"Strike the punch into copper to make a matrix", why:"The matrix is the mold for one letter."},
-      {t:"Put the matrix in a hand mold and pour in hot metal", why:"Casting makes the letter."},
-      {t:"Set the cast letters in lines and print", why:"Finished type is arranged and printed."}
+      {t:"Carve the letter, backward, on the end of a steel punch", why:"First you need the punch, which was cut by hand."},
+      {t:"Strike the punch into copper to make a matrix", why:"When the punch hits the copper, it leaves a matrix, the mold for one letter."},
+      {t:"Put the matrix in a hand mold and pour in hot metal", why:"The hot metal cools in the mold and becomes a letter."},
+      {t:"Set the cast letters in lines and print", why:"When the letters are cast, the printer can arrange them and print."}
     ]},
     {id:"d1u5-l4-x3", after:3, type:"mcq", q:"Which statement about printing history is accurate?", options:[
-      {t:"Gutenberg invented the world’s first movable type, in Mainz around 1450", why:"Movable type existed earlier in China (clay, 1040s) and Korea (metal, by 1377)."},
-      {t:"Movable type was used in East Asia before Gutenberg’s system in Europe", ok:true, why:"Bi Sheng’s clay type and Korea’s *Jikji* came first."},
-      {t:"Gutenberg’s Bible used a modern serif", why:"It used blackletter; modern serifs came in the late 1700s."},
-      {t:"Italic type came before roman type", why:"Jenson’s roman (1470) came before Griffo’s italic (1501)."}
+      {t:"Gutenberg invented the world’s first movable type, in Mainz around 1450", why:"Movable type existed earlier in China (clay, 1040s) and in Korea (metal, by 1377)."},
+      {t:"Movable type was used in East Asia before Gutenberg’s system in Europe", ok:true, why:"Bi Sheng’s clay type in China and Korea’s *Jikji* came before Gutenberg."},
+      {t:"Gutenberg’s Bible used a modern serif", why:"Gutenberg’s Bible used blackletter. Modern serifs came in the late 1700s."},
+      {t:"Italic type came before roman type", why:"Roman type came first: Jenson’s roman is from 1470, and Griffo’s italic is from 1501."}
     ]},
     {id:"d1u5-l4-x4", after:11, type:"match", q:"Match each tool to the feature it leaves in letters.", pairs:[
-      ["Broad pen held at an angle","Angled stress","The pen makes thin strokes where it moves along its edge."],
-      ["Pointed pen with pressure","Hairlines next to heavy strokes, upright stress","Pressure spreads the nib for thick strokes."],
-      ["Flat brush on stone, then chisel","Serifs on Roman capitals","One theory says the brush made the serifs."],
-      ["Compass and ruler","Even strokes and circle-shaped letters","Geometric sans serifs were drawn this way."]
+      ["Broad pen held at an angle","Angled stress","A broad pen makes thin strokes where it moves along its edge, and the angle makes the stress lean."],
+      ["Pointed pen with pressure","Hairlines next to heavy strokes, upright stress","When you press harder, the nib spreads and the stroke gets thick."],
+      ["Flat brush on stone, then chisel","Serifs on Roman capitals","According to one theory, the serifs come from the brush."],
+      ["Compass and ruler","Even strokes and circle-shaped letters","Designers drew geometric sans serifs with these tools."]
     ]},
     {id:"d1u5-l4-x5", after:7, type:"order", q:"Put these in order, from earliest to latest.", items:[
-      {t:"Trajan’s Column capitals in Rome", why:"The column was finished in 113 CE."},
-      {t:"Carolingian minuscule", why:"It developed around 800."},
-      {t:"Gutenberg’s Bible", why:"It was printed in the mid-1450s."},
-      {t:"Bodoni’s and Didot’s modern serifs", why:"They appeared in the late 1700s."},
-      {t:"Futura", why:"It was released in 1927."}
+      {t:"Trajan’s Column capitals in Rome", why:"Trajan’s Column was finished in 113 CE."},
+      {t:"Carolingian minuscule", why:"Carolingian minuscule developed around 800."},
+      {t:"Gutenberg’s Bible", why:"Gutenberg printed his Bible in the mid-1450s."},
+      {t:"Bodoni’s and Didot’s modern serifs", why:"Modern serifs appeared in the late 1700s."},
+      {t:"Futura", why:"Futura was released in 1927."}
     ]},
     {id:"d1u5-l4-x6", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g transform="translate(40 14)"><path class="d-inkf" d="M10 0 H40 V10 H10 Z M0 10 H10 V60 H0 Z M10 60 H40 V70 H10 Z M40 50 H50 V60 H40 Z M40 10 H50 V20 H40 Z"/></g><path class="d-ink" d="M286 30 C272 10 222 10 222 50 C222 90 272 90 286 70" stroke-width="12" fill="none"/><text x="65" y="108" text-anchor="middle" font-weight="bold">A</text><text x="254" y="108" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a letter c built from square blocks with stepped corners. B: a smooth letter c drawn as one curve.", cap:"Two versions of the letter c.", q:"Which version could you enlarge to poster size and still get smooth curves?", options:[
-      {t:"A, because squares are simpler for a computer", why:"Squares only get bigger; the steps stay visible."},
-      {t:"B, because an outline describes curves that scale to any size", ok:true, why:"Outline fonts are curves, so they stay smooth at any size."},
-      {t:"Both, because every digital letter is the same inside", why:"Bitmaps and outlines are stored differently."},
-      {t:"Neither, because letters can only be printed at the size they were drawn", why:"Outline fonts scale to any size."}
+      {t:"A, because squares are simpler for a computer", why:"When you enlarge squares, they only get bigger, so you still see the steps."},
+      {t:"B, because an outline describes curves that scale to any size", ok:true, why:"An outline font stores curves, so the letter stays smooth at any size."},
+      {t:"Both, because every digital letter is the same inside", why:"A bitmap and an outline are stored in different ways."},
+      {t:"Neither, because letters can only be printed at the size they were drawn", why:"You can make the letters of an outline font any size you like."}
     ]},
     {id:"d1u5-l4-x7", after:8, type:"mcq", q:"Why did Verdana (1996) have a large x-height, open shapes and wide spacing?", options:[
-      {t:"To stay clear on the coarse screens of the time", ok:true, why:"Matthew Carter designed it for low-resolution screens."},
-      {t:"To copy the look of Roman inscriptions", why:"Those are capitals with serifs; Verdana is a screen sans."},
-      {t:"To save paper in printed books", why:"Wide spacing uses more space, not less."},
-      {t:"Because outline fonts can’t have small x-heights", why:"Outline fonts can have any proportions."}
+      {t:"To stay clear on the coarse screens of the time", ok:true, why:"Matthew Carter designed Verdana for screens with low resolution."},
+      {t:"To copy the look of Roman inscriptions", why:"Roman inscriptions have capitals with serifs, and Verdana is a sans serif for screens."},
+      {t:"To save paper in printed books", why:"Wide spacing takes up more space, so it uses more paper."},
+      {t:"Because outline fonts can’t have small x-heights", why:"An outline font can have any proportions, including a small x-height."}
     ]},
     {id:"d1u5-l4-x8", after:9, type:"mcq", q:"Where do the small triangles at the ends of strokes in Japanese Mincho type come from?", options:[
-      {t:"The brush, as cut by Chinese woodblock printers", ok:true, why:"Mincho (Song) style came from brush writing cut in wood."},
+      {t:"The brush, as cut by Chinese woodblock printers", ok:true, why:"The Mincho (Song) style came from brush writing that was cut in wood."},
       {t:"The broad-nib pen used by European scribes for blackletter", why:"Mincho comes from the East Asian brush tradition."},
-      {t:"Early computer screens", why:"The style is centuries older than screens."},
-      {t:"Roman stone carving", why:"Mincho has its own East Asian history."}
+      {t:"Early computer screens", why:"Mincho is centuries older than computer screens."},
+      {t:"Roman stone carving", why:"Mincho has its own history in East Asia."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -873,53 +873,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l5-x1", after:0, type:"order", q:"Put a sensible typeface-choosing process in order.", items:[
-      {t:"Answer the questions about the job", why:"Start from what people read, where, and who they are."},
-      {t:"Choose a few candidate typefaces", why:"The answers narrow the field."},
-      {t:"Test them with the real text at the real size", why:"Real words reveal problems that sample words hide."},
-      {t:"Check the family, characters and license, then decide", why:"A beautiful typeface still fails if it lacks a style or a permission."}
+      {t:"Answer the questions about the job", why:"First find out what people will read, where they’ll read it, and who they are."},
+      {t:"Choose a few candidate typefaces", why:"Your answers rule out many typefaces, so now you can pick a few."},
+      {t:"Test them with the real text at the real size", why:"The real words show you problems that you don’t notice in sample words."},
+      {t:"Check the family, characters and license, then decide", why:"Even a beautiful typeface is no use if a style or the permission is missing."}
     ]},
     {id:"d1u5-l5-x2", after:1, type:"sort", q:"Is each one a **text** job or a **display** job?", buckets:["Text","Display"], items:[
-      {t:"A three-page instruction booklet", b:0, why:"Long reading needs a text typeface."},
-      {t:"A two-word store sign", b:1, why:"A few large words can use a display typeface."},
-      {t:"A news article on a phone", b:0, why:"Paragraphs need comfortable text type."},
-      {t:"A film poster title", b:1, why:"A title at a large size is a display job."},
-      {t:"The terms and conditions of a ticket", b:0, why:"Small, long text needs a clear text typeface."}
+      {t:"A three-page instruction booklet", b:0, why:"People will read three pages, so the booklet needs a text typeface."},
+      {t:"A two-word store sign", b:1, why:"For a few large words, you can use a display typeface."},
+      {t:"A news article on a phone", b:0, why:"An article has whole paragraphs, so it needs type that’s comfortable to read."},
+      {t:"A film poster title", b:1, why:"The title is only a few words at a large size, so it’s a display job."},
+      {t:"The terms and conditions of a ticket", b:0, why:"The text is long and small, so it needs a clear text typeface."}
     ]},
     {id:"d1u5-l5-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="8" y="8" width="156" height="110" rx="4" stroke-width="2"/><text transform="translate(18 34) scale(1.3)" font-weight="bold">Opening hours</text><text x="18" y="58">Mon–Fri 9–6</text><text x="18" y="76">Saturday 10–4</text><text x="18" y="94">Closed Sunday</text><rect class="d-panel" x="176" y="8" width="156" height="110" rx="4" stroke-width="2"/><text transform="translate(186 34) scale(1.3)" font-weight="bold">Opening hours</text><text transform="translate(186 58) scale(0.62 1.1)" font-weight="bold" letter-spacing="1">MON–FRI 9–6</text><text transform="translate(186 76) scale(0.62 1.1)" font-weight="bold" letter-spacing="1">SATURDAY 10–4</text><text transform="translate(186 94) scale(0.62 1.1)" font-weight="bold" letter-spacing="1">CLOSED SUNDAY</text><text x="86" y="140" text-anchor="middle" font-weight="bold">A</text><text x="254" y="140" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two signs with the same opening hours. In A, the hours are in a normal regular typeface. In B, they are in very narrow bold capitals.", cap:"Two versions of a small sign.", q:"Which sign makes the hours easier to read quickly, and why?", options:[
-      {t:"A, because plain upper and lowercase reads faster", ok:true, why:"Condensed bold capitals are a display style; for the details, normal text type is clearer."},
-      {t:"B, because capitals are always easier to read, especially for opening hours", why:"Long runs of capitals are usually slower to read, and these are also very narrow."},
-      {t:"B, because condensed letters fit more words", why:"Fitting more isn’t the problem here; reading quickly is."},
-      {t:"Both are equally clear", why:"The narrow bold capitals are clearly harder to read."}
+      {t:"A, because plain upper and lowercase reads faster", ok:true, why:"Condensed bold capitals are a display style. For details like opening hours, normal text type is clearer."},
+      {t:"B, because capitals are always easier to read, especially for opening hours", why:"Long runs of capitals are usually slower to read, and the ones on sign B are also very narrow."},
+      {t:"B, because condensed letters fit more words", why:"The sign doesn’t need more words. People need to read the hours quickly."},
+      {t:"Both are equally clear", why:"The narrow bold capitals are clearly harder to read than the other sign."}
     ]},
     {id:"d1u5-l5-x4", after:2, type:"mcq", q:"A park needs trail signs read from 10 meters away while people walk, sometimes at dusk. Which typeface features matter most?", options:[
-      {t:"Sturdy strokes, open shapes and letters that are easy to tell apart", ok:true, why:"Distance, movement and low light all need clear, sturdy letters."},
-      {t:"Hair-thin serifs and high contrast for elegance", why:"Thin lines disappear at a distance and in low light."},
-      {t:"A joined script that feels natural", why:"Scripts are hard to read quickly from far away."},
-      {t:"A very light weight so the sign looks calm", why:"Very light strokes are hard to see at a distance."}
+      {t:"Sturdy strokes, open shapes and letters that are easy to tell apart", ok:true, why:"People read the signs from far away, while walking, and sometimes in low light. Clear, sturdy letters help with all of that."},
+      {t:"Hair-thin serifs and high contrast for elegance", why:"Thin lines disappear when you’re far away or the light is low."},
+      {t:"A joined script that feels natural", why:"It’s hard to read a script quickly from far away."},
+      {t:"A very light weight so the sign looks calm", why:"You can’t see very light strokes well from a distance."}
     ]},
     {id:"d1u5-l5-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="8" y="8" width="324" height="64" rx="4" stroke-width="2"/><text transform="translate(24 48) scale(1.4)">Ph</text><rect class="d-rose" x="58" y="28" width="12" height="20" stroke-width="1.5"/><text transform="translate(82 48) scale(1.4)">b</text><rect class="d-rose" x="99" y="28" width="12" height="20" stroke-width="1.5"/><text transform="translate(140 48) scale(1.4)">B</text><rect class="d-rose" x="156" y="28" width="12" height="20" stroke-width="1.5"/><text transform="translate(171 48) scale(1.4)">nh m</text><rect class="d-rose" x="226" y="28" width="12" height="20" stroke-width="1.5"/><text class="s" x="170" y="96" text-anchor="middle">The menu as it appears in the chosen typeface</text></svg>', alt:"A menu line where several letters are replaced by empty boxes: Ph, box, b, box, then B, box, nh m, box.", cap:"Dish names with empty boxes.", q:"You design a menu for a Vietnamese restaurant with dish names such as “Phở bò” and “Bánh mì”. In your chosen typeface, some letters show as empty boxes. What is wrong?", options:[
-      {t:"The font has no glyphs for those letters; choose one that has them", ok:true, why:"Empty boxes (tofu) mean missing glyphs."},
-      {t:"The printer is out of ink", why:"Boxes on screen come from the font, not the printer."},
-      {t:"You need to make the letters bold, so the missing accents show up clearly", why:"Bold doesn’t add missing characters."},
-      {t:"Vietnamese can’t be set in type", why:"Many typefaces support Vietnamese; this one doesn’t."}
+      {t:"The font has no glyphs for those letters; choose one that has them", ok:true, why:"The empty boxes are called tofu, and they show that glyphs are missing."},
+      {t:"The printer is out of ink", why:"The boxes appear on the screen, so the printer has nothing to do with them."},
+      {t:"You need to make the letters bold, so the missing accents show up clearly", why:"If a character is missing, bold doesn’t add it."},
+      {t:"Vietnamese can’t be set in type", why:"Many typefaces support Vietnamese, but this one doesn’t."}
     ]},
     {id:"d1u5-l5-x6", after:4, type:"mcq", q:"In a price list, the prices are right-aligned, but the decimal points still wander a little from line to line. Which feature should the typeface have?", options:[
-      {t:"Tabular figures, so every digit has the same width", ok:true, why:"Same-width digits keep columns of numbers straight."},
-      {t:"A larger x-height, so the small digits stand out more clearly", why:"x-height affects small letters, not the width of digits."},
-      {t:"A true italic", why:"Italic doesn’t make digits the same width."},
-      {t:"Higher stroke contrast", why:"Contrast doesn’t change digit widths."}
+      {t:"Tabular figures, so every digit has the same width", ok:true, why:"When all digits have the same width, columns of numbers stay straight."},
+      {t:"A larger x-height, so the small digits stand out more clearly", why:"The x-height affects small letters. It doesn’t change the width of digits."},
+      {t:"A true italic", why:"In italic, the digits can still have different widths."},
+      {t:"Higher stroke contrast", why:"Contrast is about thick and thin strokes, and it doesn’t change how wide the digits are."}
     ]},
     {id:"d1u5-l5-x7", after:5, type:"mcq", q:"A report needs book titles in italics. You love a typeface that has no italic. What is the best decision?", options:[
-      {t:"Choose a family that has a real italic", ok:true, why:"The family must have the styles the job needs."},
-      {t:"Use the slant button to fake the italic", why:"A fake slant looks clumsy and isn’t a real italic."},
-      {t:"Put the titles in a second, unrelated script typeface", why:"That adds a clashing typeface and is harder to read."},
-      {t:"Leave the titles without any marking", why:"Readers need to see which words are titles."}
+      {t:"Choose a family that has a real italic", ok:true, why:"The report needs italics, so the family must have them."},
+      {t:"Use the slant button to fake the italic", why:"A fake slant looks clumsy, and it isn’t a real italic."},
+      {t:"Put the titles in a second, unrelated script typeface", why:"A script would clash with your typeface, and it’s harder to read."},
+      {t:"Leave the titles without any marking", why:"Readers need to see which words are the titles."}
     ]},
     {id:"d1u5-l5-x8", after:5, type:"mcq", q:"Which is a fair point about using a **system font** on a website?", options:[
-      {t:"It loads instantly, but it looks different on different devices", ok:true, why:"System fonts need no download, but each system has its own."},
-      {t:"It looks exactly the same on every phone and computer", why:"Different systems come with different fonts."},
-      {t:"It is always illegal to use on websites", why:"Using fonts already on a reader’s device is normal."},
-      {t:"It must be downloaded before the page shows any text", why:"That describes web fonts, not system fonts."}
+      {t:"It loads instantly, but it looks different on different devices", ok:true, why:"A system font doesn’t need a download, but each system has its own fonts."},
+      {t:"It looks exactly the same on every phone and computer", why:"Different systems come with different fonts, so the page won’t look the same everywhere."},
+      {t:"It is always illegal to use on websites", why:"It’s normal for a website to use fonts that are already on the reader’s device."},
+      {t:"It must be downloaded before the page shows any text", why:"Web fonts have to be downloaded. System fonts are already on the device."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1038,58 +1038,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l6-x1", after:0, type:"mcq", q:"When is one family, with no second typeface, a good choice?", options:[
-      {t:"Almost always: weight and size can make a clear hierarchy", ok:true, why:"One family is safe and unified; add a second only for a clear reason."},
-      {t:"Never, because every design needs two typefaces", why:"Many excellent designs use one family."},
-      {t:"Only when the family has at least nine weights, from Thin to Black", why:"Two or three weights are often enough."},
-      {t:"Only for designs with no headings", why:"One family can style headings with weight and size."}
+      {t:"Almost always: weight and size can make a clear hierarchy", ok:true, why:"One family is safe and looks unified. Add a second one only if you have a clear reason."},
+      {t:"Never, because every design needs two typefaces", why:"Many excellent designs use only one family."},
+      {t:"Only when the family has at least nine weights, from Thin to Black", why:"You don’t need nine weights. Two or three are often enough."},
+      {t:"Only for designs with no headings", why:"You can style headings in the same family with weight and size."}
     ]},
     {id:"d1u5-l6-x2", after:1, type:"sort", q:"Is each heading and body pair **concord**, **contrast** or **conflict**?", buckets:["Concord","Contrast","Conflict"], items:[
-      {t:"Open Sans Bold headings, Open Sans Regular body", b:0, why:"It uses one family, so it is concord."},
-      {t:"Bodoni Moda headings, Open Sans body", b:1, why:"A modern serif and a humanist sans are clearly different."},
-      {t:"Inter headings, a slightly rounder plain sans for the body", b:2, why:"Two similar sans serifs create conflict."},
-      {t:"Zilla Slab headings, Inter body", b:1, why:"A slab and a sans are clearly different."},
-      {t:"EB Garamond headings, Baskervville body", b:2, why:"Two similar text serifs look almost, but not quite, the same."}
+      {t:"Open Sans Bold headings, Open Sans Regular body", b:0, why:"Both parts use the same family, so it’s concord."},
+      {t:"Bodoni Moda headings, Open Sans body", b:1, why:"A modern serif and a humanist sans are clearly different, so they contrast."},
+      {t:"Inter headings, a slightly rounder plain sans for the body", b:2, why:"The two sans serifs are similar but not the same, so they conflict."},
+      {t:"Zilla Slab headings, Inter body", b:1, why:"A slab serif and a sans serif are clearly different, so they contrast."},
+      {t:"EB Garamond headings, Baskervville body", b:2, why:"The two serifs look almost the same but not quite, so they conflict."}
     ]},
     {id:"d1u5-l6-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="8" y="8" width="156" height="104" rx="4" stroke-width="2"/><rect class="d-inkf" x="22" y="20" width="5.8" height="34"/><rect class="d-inkf" x="41.4" y="20" width="5.8" height="34"/><rect class="d-inkf" x="27.8" y="35.9" width="13.6" height="0.9"/><rect class="d-inkf" x="18.3" y="20" width="13.3" height="0.7"/><rect class="d-inkf" x="18.3" y="53.3" width="13.3" height="0.7"/><rect class="d-inkf" x="37.6" y="20" width="13.3" height="0.7"/><rect class="d-inkf" x="37.6" y="53.3" width="13.3" height="0.7"/><path class="d-inkf" fill-rule="evenodd" d="M72.1 42 A11 12.7 0 1 0 50 42 A11 12.7 0 1 0 72.1 42 Z M67 42 A6 11.5 0 1 0 55 42 A6 11.5 0 1 0 67 42 Z"/><path class="d-soft" d="M20 70 H150 M20 82 H144 M20 94 H150" stroke-width="5"/><rect class="d-panel" x="176" y="8" width="156" height="104" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="20" width="4.4" height="34"/><rect class="d-inkf" x="209.4" y="20" width="4.4" height="34"/><rect class="d-inkf" x="194.4" y="34.5" width="15" height="3.7"/><path class="d-inkf" fill-rule="evenodd" d="M240 42 A12 12.7 0 1 0 216 42 A12 12.7 0 1 0 240 42 Z M237.1 42 A9.1 9.8 0 1 0 218.9 42 A9.1 9.8 0 1 0 237.1 42 Z"/><path class="d-soft" d="M188 70 H318 M188 82 H312 M188 94 H318" stroke-width="5"/><text x="86" y="136" text-anchor="middle" font-weight="bold">A</text><text x="254" y="136" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small layouts with a heading Ho over gray bars standing for body text in a plain sans. In A, the heading is a high-contrast serif. In B, the heading is a sans serif that is only slightly different from the body.", cap:"Two headings over the same sans body text.", q:"Which pairing is stronger, and why?", options:[
-      {t:"A, because the serif heading clearly differs from the sans body", ok:true, why:"Clear contrast gives each typeface its own job."},
-      {t:"B, because two sans serifs always match", why:"Two similar but different sans serifs make conflict."},
-      {t:"B, because a geometric o is more modern and two sans serifs always match", why:"Being modern doesn’t fix the near-match."},
-      {t:"They are equally strong", why:"A shows clear contrast; B shows conflict."}
+      {t:"A, because the serif heading clearly differs from the sans body", ok:true, why:"The two typefaces clearly differ, so readers can tell what’s a heading and what’s body text."},
+      {t:"B, because two sans serifs always match", why:"Two sans serifs don’t always match. If they’re similar but different, they conflict."},
+      {t:"B, because a geometric o is more modern and two sans serifs always match", why:"The geometric o may look more modern, but the two sans serifs are still too similar."},
+      {t:"They are equally strong", why:"The two typefaces contrast clearly in one pairing, and they conflict in the other."}
     ]},
     {id:"d1u5-l6-x4", after:2, type:"mcq", q:"What does a **superfamily** give a designer?", options:[
-      {t:"A serif and a sans serif drawn to match, so they pair easily", ok:true, why:"They share proportions and details by design."},
-      {t:"Every typeface ever made by one company, sold together as one package", why:"A superfamily is one design project, not a company’s whole library."},
-      {t:"A single weight in many languages only", why:"It is about matching styles, such as serif and sans."},
-      {t:"A license to use any font for free", why:"A superfamily is about design, not licensing."}
+      {t:"A serif and a sans serif drawn to match, so they pair easily", ok:true, why:"The two were designed together, so they share proportions and details."},
+      {t:"Every typeface ever made by one company, sold together as one package", why:"A superfamily is one design project, and a company’s whole library is much more than that."},
+      {t:"A single weight in many languages only", why:"In a superfamily, the point is that different styles match each other, such as a serif and a sans."},
+      {t:"A license to use any font for free", why:"The word “superfamily” describes the design and doesn’t say anything about the license."}
     ]},
     {id:"d1u5-l6-x5", after:2, type:"mcq", q:"You pair a geometric sans heading with a transitional serif body. What makes them likely to work together?", options:[
-      {t:"They clearly differ but share an orderly, crisp mood", ok:true, why:"They come from different groups but share a mood, which makes a strong pair."},
-      {t:"They are from the same group", why:"They are from different groups: sans and serif."},
-      {t:"They both have hair-thin strokes and very strong thick–thin contrast", why:"A geometric sans has even strokes."},
-      {t:"They both come from the 1500s", why:"Neither does: transitional serifs are from the 1700s, and geometric sans serifs from the 1920s."}
+      {t:"They clearly differ but share an orderly, crisp mood", ok:true, why:"The two come from different groups but have a similar mood, and that makes a strong pair."},
+      {t:"They are from the same group", why:"One is a sans and the other is a serif, so they’re from different groups."},
+      {t:"They both have hair-thin strokes and very strong thick–thin contrast", why:"A geometric sans has even strokes, so it doesn’t have strong contrast."},
+      {t:"They both come from the 1500s", why:"Neither comes from the 1500s. Transitional serifs are from the 1700s, and geometric sans serifs are from the 1920s."}
     ]},
     {id:"d1u5-l6-x6", after:3, type:"spot", q:"A school newsletter uses these typefaces. Tap the ones that are **probably one too many**.", ask:"one too many", parts:[
-      {t:"A bold sans serif for headings", flag:false, why:"It has a clear job: headings."},
+      {t:"A bold sans serif for headings", flag:false, why:"The bold sans serif has a clear job, because it’s used for the headings."},
       " · ",
-      {t:"A text serif for articles", flag:false, why:"It has a clear job: body text."},
+      {t:"A text serif for articles", flag:false, why:"The text serif has a clear job, because it’s used for the articles."},
       " · ",
-      {t:"A second, slightly different sans serif for subheadings", flag:true, why:"It conflicts with the heading sans; use the same family in a lighter weight."},
+      {t:"A second, slightly different sans serif for subheadings", flag:true, why:"The second sans serif conflicts with the one in the headings. Use the same family in a lighter weight for subheadings."},
       " · ",
-      {t:"A script for every photo caption", flag:true, why:"Scripts are hard to read in captions; use the body or heading family."},
+      {t:"A script for every photo caption", flag:true, why:"It’s hard to read captions in a script. Use the body or heading family for them."},
       " · ",
-      {t:"A monospace for one page of computer code", flag:false, why:"It has a separate, clear job, so a third typeface can be fine."}
+      {t:"A monospace for one page of computer code", flag:false, why:"Code is a separate job with a clear purpose, so a third typeface can be fine here."}
     ]},
     {id:"d1u5-l6-x8", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="8" y="8" width="156" height="146" rx="4" stroke-width="2"/><text transform="translate(18 40) scale(0.72 1.6)" font-weight="bold">BOOK SWAP</text><text transform="translate(18 64) skewX(-12)">Bring one, take one</text><text x="18" y="86" font-family="monospace">Sat, March 14</text><text class="s" x="18" y="106" font-weight="bold" letter-spacing="1">COMMUNITY HALL</text><text transform="translate(18 128) skewX(-12)" font-weight="bold">All welcome!</text><rect class="d-panel" x="176" y="8" width="156" height="146" rx="4" stroke-width="2"/><text transform="translate(186 40) scale(0.72 1.6)" font-weight="bold">BOOK SWAP</text><text x="186" y="64">Bring one, take one</text><text x="186" y="86" font-weight="bold">Sat, March 14</text><text x="186" y="106" font-weight="bold">Community Hall</text><text x="186" y="128">All welcome!</text><text x="86" y="176" text-anchor="middle" font-weight="bold">A</text><text x="254" y="176" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small posters for a book swap with the same title in tall narrow capitals. In A, each following line uses a different style: italic, typewriter, spaced capitals, bold italic. In B, the following lines all use one plain sans serif, with the date and place in bold.", cap:"Two versions of a small poster.", q:"Which poster uses type more clearly, and why?", options:[
-      {t:"B, because each of its two typefaces has a clear job", ok:true, why:"Two typefaces with clear roles read as one design."},
-      {t:"A, because a different style on every line adds interest", why:"Changing style on every line looks busy and hides what matters."},
-      {t:"A, because the typewriter date stands out from every other line on the poster", why:"The date stands out, but so does everything else, so nothing leads."},
-      {t:"They are equally clear", why:"A uses many styles with no clear jobs; B is calmer and clearer."}
+      {t:"B, because each of its two typefaces has a clear job", ok:true, why:"Each typeface has a clear role, so the poster looks like one design."},
+      {t:"A, because a different style on every line adds interest", why:"A new style on every line looks busy and hides what matters."},
+      {t:"A, because the typewriter date stands out from every other line on the poster", why:"The date does stand out, but so does everything else, so readers don’t know where to look first."},
+      {t:"They are equally clear", why:"Poster A uses many styles, and none of them has a clear job. Poster B is calmer and clearer."}
     ]},
     {id:"d1u5-l6-x7", after:9, type:"mcq", q:"Why does a pair need testing at small heading and caption sizes, not only at headline size?", options:[
-      {t:"Some typefaces, like high-contrast serifs, look weak when small", ok:true, why:"Thin strokes and fine details can fail at small sizes."},
-      {t:"Captions must always be in a third typeface", why:"Captions usually use the body or heading family."},
-      {t:"Small sizes change the typeface’s group", why:"The group stays the same; only the effect changes."},
-      {t:"It doesn’t; if a pair works large, it works everywhere", why:"Many pairs fail at smaller levels."}
+      {t:"Some typefaces, like high-contrast serifs, look weak when small", ok:true, why:"Thin strokes and fine details can get lost at small sizes."},
+      {t:"Captions must always be in a third typeface", why:"For captions, you usually use the body or heading family."},
+      {t:"Small sizes change the typeface’s group", why:"The typeface stays in the same group at every size. Only its effect changes."},
+      {t:"It doesn’t; if a pair works large, it works everywhere", why:"Many pairs look good in a headline but don’t work at smaller sizes."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1251,59 +1251,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l7-x1", after:0, type:"sort", q:"Is each problem mainly about **legibility** (the letters) or **readability** (the text and its setting)?", buckets:["Legibility","Readability"], items:[
-      {t:"The 1 and the l in a code look the same", b:0, why:"Telling characters apart is legibility."},
-      {t:"Lines run across a whole wide screen, so you lose your place", b:1, why:"Line length is part of the setting."},
-      {t:"Light gray text on a white background", b:1, why:"Low contrast makes the whole text hard to read."},
-      {t:"The c and e close up and look like o", b:0, why:"Closed apertures are a letter-shape problem."},
-      {t:"Long sentences full of jargon", b:1, why:"The writing is part of readability."}
+      {t:"The 1 and the l in a code look the same", b:0, why:"The reader can’t tell two characters apart, so this is about legibility."},
+      {t:"Lines run across a whole wide screen, so you lose your place", b:1, why:"The letters may be fine, but the lines are too long. Line length is part of the setting."},
+      {t:"Light gray text on a white background", b:1, why:"The contrast between text and background is low, so the whole text is hard to read."},
+      {t:"The c and e close up and look like o", b:0, why:"Closed apertures are part of the shape of the letters, so this is about legibility."},
+      {t:"Long sentences full of jargon", b:1, why:"The way a text is written is part of its readability."}
     ]},
     {id:"d1u5-l7-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-inkf" x="40" y="20" width="9" height="60"/><rect class="d-inkf" x="62" y="20" width="9" height="60"/><rect class="d-inkf" x="84" y="20" width="9" height="60"/><rect class="d-inkf" x="232" y="20" width="9" height="60"/><rect class="d-inkf" x="226" y="20" width="21" height="7"/><rect class="d-inkf" x="226" y="73" width="21" height="7"/><rect class="d-inkf" x="258" y="20" width="9" height="60"/><rect class="d-inkf" x="267" y="71" width="10" height="9"/><path class="d-inkf" d="M282 20 L291 20 L291 80 L282 80 L282 32 L274 38 L274 30 Z"/><text x="66" y="106" text-anchor="middle" font-weight="bold">A</text><text x="258" y="106" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: three identical vertical bars. B: the same three characters made different: one with bars at top and bottom, one with a tail at the bottom, one with a flag at the top.", cap:"Capital I, small l and the number 1 in two typefaces.", q:"Which typeface is more **legible** for a Wi-Fi password, and why?", options:[
-      {t:"B, because each character has its own shape", ok:true, why:"Distinct shapes stop people confusing I, l and 1."},
-      {t:"A, because simple bars are cleaner and easier to print small", why:"Clean, but identical shapes cause errors."},
-      {t:"A, because it uses less ink", why:"Ink isn’t the issue; telling characters apart is."},
-      {t:"They are equally legible", why:"In A, the three characters can’t be told apart."}
+      {t:"B, because each character has its own shape", ok:true, why:"I, l and 1 look different here, so people don’t confuse them."},
+      {t:"A, because simple bars are cleaner and easier to print small", why:"The bars do look clean, but if characters have the same shape, people make mistakes."},
+      {t:"A, because it uses less ink", why:"Ink doesn’t matter for a password. People need to tell the characters apart."},
+      {t:"They are equally legible", why:"In A, you can’t tell the three characters apart."}
     ]},
     {id:"d1u5-l7-x3", after:3, type:"mcq", q:"What did Arditi and Cho (2005) find when typefaces differed **only** in their serifs?", options:[
-      {t:"Serifs made no measurable difference to reading speed", ok:true, why:"Their effect was at most tiny, at the smallest sizes."},
-      {t:"Serifs made reading about 30% faster", why:"They found no such effect."},
-      {t:"Sans serifs were impossible to read on paper at any normal size", why:"Both versions were read at the same speed."},
-      {t:"Serifs helped only on screens", why:"Their tests were about letter size and reading speed, not screens versus paper."}
+      {t:"Serifs made no measurable difference to reading speed", ok:true, why:"If serifs had any effect, it was tiny, and only at the smallest sizes."},
+      {t:"Serifs made reading about 30% faster", why:"Arditi and Cho didn’t find an effect like this."},
+      {t:"Sans serifs were impossible to read on paper at any normal size", why:"People read both versions at the same speed."},
+      {t:"Serifs helped only on screens", why:"The tests looked at letter size and reading speed. They didn’t compare screens with paper."}
     ]},
     {id:"d1u5-l7-x4", after:4, type:"mcq", q:"According to Larson’s review, why do most people read lowercase text a little faster than all capitals?", options:[
-      {t:"Practice: most of what people read is lowercase", ok:true, why:"With lots of practice, reading speed for capitals improves."},
-      {t:"We recognize whole words by their outline shape, not by their letters", why:"Larson concluded that the word-shape model doesn’t fit the evidence."},
-      {t:"Capital letters have no counters", why:"Many capitals have counters, such as O, A and B."},
+      {t:"Practice: most of what people read is lowercase", ok:true, why:"When people practice a lot with capitals, they read them faster too."},
+      {t:"We recognize whole words by their outline shape, not by their letters", why:"Larson concluded that the evidence doesn’t support this word-shape model."},
+      {t:"Capital letters have no counters", why:"Many capitals do have counters, such as O, A and B."},
       {t:"Capitals are always smaller", why:"At the same point size, capitals are usually taller than lowercase."}
     ]},
     {id:"d1u5-l7-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 160"><rect class="d-sage" x="8" y="20" width="110" height="60" rx="6" stroke-width="2"/><text transform="translate(63 60) scale(1.8)" text-anchor="middle" font-weight="bold">EXIT</text><rect class="d-panel" x="138" y="8" width="194" height="112" rx="4" stroke-width="2"/><text class="s" x="148" y="30">PLEASE READ THESE RULES</text><text class="s" x="148" y="46">CAREFULLY BEFORE YOU USE</text><text class="s" x="148" y="62">THE KITCHEN. CLEAN ALL</text><text class="s" x="148" y="78">DISHES AFTER USE AND PUT</text><text class="s" x="148" y="94">THEM AWAY. LABEL FOOD</text><text class="s" x="148" y="110">WITH NAME AND DATE.</text><text x="63" y="140" text-anchor="middle" font-weight="bold">A</text><text x="235" y="140" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a small green sign with the single word EXIT in capitals. B: a notice of six lines of rules, all in capitals.", cap:"Two uses of capitals.", q:"Which use of all capitals is fine, and why?", options:[
-      {t:"A, because one short word reads fine in capitals", ok:true, why:"Capitals suit short labels; long text in capitals is slower for most readers."},
-      {t:"B, because capitals make every rule feel important", why:"When everything is loud, nothing stands out, and it reads more slowly."},
-      {t:"Both, because readers recognize word shapes in capitals just as well", why:"The word-shape model doesn’t fit the evidence; the slower speed comes from less practice."},
-      {t:"Neither, because capitals are never readable", why:"Short labels and headings in capitals are easy to read."}
+      {t:"A, because one short word reads fine in capitals", ok:true, why:"Capitals are good for short labels. Most readers are slower when a long text is in capitals."},
+      {t:"B, because capitals make every rule feel important", why:"If every rule is in capitals, none of them stands out, and people read more slowly."},
+      {t:"Both, because readers recognize word shapes in capitals just as well", why:"The evidence doesn’t support the word-shape model. People read capitals more slowly because they have less practice with them."},
+      {t:"Neither, because capitals are never readable", why:"Short labels and headings are easy to read in capitals."}
     ]},
     {id:"d1u5-l7-x5", after:5, type:"mcq", q:"A school wants to switch all its handouts to OpenDyslexic to help students with dyslexia. What does the research suggest?", options:[
-      {t:"Studies found no benefit; spacing, clear type and choice help more", ok:true, why:"Wery and Diliberto, Rello and Baeza-Yates, and a 2026 meta-analysis found no meaningful advantage."},
-      {t:"It will roughly double reading speed for most students with dyslexia", why:"No study found such an effect."},
-      {t:"It works for everyone except adults", why:"No study found this pattern. The studies found no benefit for the readers they tested."},
-      {t:"It is harmful and must never be offered", why:"It didn’t help, but a student who prefers it can still choose it."}
+      {t:"Studies found no benefit; spacing, clear type and choice help more", ok:true, why:"Studies by Wery and Diliberto and by Rello and Baeza-Yates, and a 2026 meta-analysis, found no meaningful advantage."},
+      {t:"It will roughly double reading speed for most students with dyslexia", why:"No study found an effect like this."},
+      {t:"It works for everyone except adults", why:"No study found this pattern. The readers who were tested didn’t benefit."},
+      {t:"It is harmful and must never be offered", why:"The typeface didn’t help in the studies, but a student who prefers it can still choose it."}
     ]},
     {id:"d1u5-l7-x6", after:6, type:"mcq", q:"Which statement about Comic Sans and dyslexia is accurate?", options:[
-      {t:"Some readers like it, but no good study shows it specifically helps", ok:true, why:"Preference is real; a proven special benefit is not."},
-      {t:"It was designed in 1994 to treat dyslexia", why:"It was designed for cartoon speech bubbles."},
-      {t:"Research proves it is the best font for dyslexia, which is why guides list it", why:"No good study shows that."},
-      {t:"It is banned in accessibility guidelines", why:"WCAG doesn’t ban typefaces; it sets requirements such as text spacing."}
+      {t:"Some readers like it, but no good study shows it specifically helps", ok:true, why:"Some readers really do prefer it, but nobody has shown that it has a special benefit."},
+      {t:"It was designed in 1994 to treat dyslexia", why:"Comic Sans was designed for the speech bubbles of cartoon characters."},
+      {t:"Research proves it is the best font for dyslexia, which is why guides list it", why:"No good study shows that it’s the best font for dyslexia."},
+      {t:"It is banned in accessibility guidelines", why:"WCAG doesn’t ban any typefaces. It sets requirements for things such as text spacing."}
     ]},
     {id:"d1u5-l7-x7", after:6, type:"match", q:"Match each WCAG 2.2 text-spacing value (1.4.12) to what it controls.", pairs:[
-      ["1.5 times the font size","Line height","It controls the space between lines."],
-      ["0.12 times the font size","Letter spacing","It controls the space between letters."],
-      ["0.16 times the font size","Word spacing","It controls the space between words."],
-      ["2 times the font size","Space after paragraphs","It controls the space after each paragraph."]
+      ["1.5 times the font size","Line height","Line height is the space between lines, and the value is 1.5 times the font size."],
+      ["0.12 times the font size","Letter spacing","Letter spacing needs only a small value, because letters stand close together."],
+      ["0.16 times the font size","Word spacing","Word spacing needs a little more than letter spacing, so that you see where a word ends."],
+      ["2 times the font size","Space after paragraphs","The space after a paragraph has the largest value of the four."]
     ]},
     {id:"d1u5-l7-x8", after:14, type:"order", q:"Put these steps for readable type in a sensible order.", items:[
-      {t:"Choose a legible typeface for the job", why:"Clear letters come first."},
-      {t:"Set it with good size, spacing and line length", why:"The setting makes the text readable."},
-      {t:"Let readers adjust size and spacing", why:"Readers differ; give them control."},
-      {t:"Test with real readers and improve", why:"Testing shows what still doesn’t work."}
+      {t:"Choose a legible typeface for the job", why:"Start with clear letters, because the other steps can’t fix unclear ones."},
+      {t:"Set it with good size, spacing and line length", why:"A good setting makes the whole text easy to read."},
+      {t:"Let readers adjust size and spacing", why:"Readers have different needs, so let them change the size and spacing."},
+      {t:"Test with real readers and improve", why:"When real people read your text, you find out what still doesn’t work."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1440,53 +1440,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l8-x1", after:0, type:"mcq", q:"What did the 2013 study by Hazlett, Larson, Shaikh and Chaparro find about typefaces that fit a word’s meaning?", options:[
-      {t:"People judged the words a little faster; the effect was small", ok:true, why:"Congruent typefaces helped slightly."},
-      {t:"People read whole articles twice as fast", why:"The effect was small, and the main test used single words."},
-      {t:"The typeface made no difference at all", why:"They found a small, real effect."},
-      {t:"Only children noticed the typeface", why:"The study tested adults."}
+      {t:"People judged the words a little faster; the effect was small", ok:true, why:"Typefaces that fit the meaning of a word helped a little."},
+      {t:"People read whole articles twice as fast", why:"The effect was small, and the main test used single words, so nobody read whole articles twice as fast."},
+      {t:"The typeface made no difference at all", why:"The study did find an effect. It was small, but it was real."},
+      {t:"Only children noticed the typeface", why:"The people in the study were adults."}
     ]},
     {id:"d1u5-l8-x2", after:1, type:"match", q:"Match each feature to the voice it most often suggests.", pairs:[
-      ["Very high stroke contrast","Elegant, fashionable","It is common on fashion magazine titles."],
-      ["Heavy, condensed capitals","Loud, urgent","It is common on sale signs and sports headlines."],
-      ["Round, soft shapes","Friendly, gentle","Curves feel softer than corners."],
-      ["Even, typewriter-like letters","Technical, precise","People link it with code and typed documents."]
+      ["Very high stroke contrast","Elegant, fashionable","You often see letters like these in the titles of fashion magazines."],
+      ["Heavy, condensed capitals","Loud, urgent","You often see letters like these on sale signs and in sports headlines."],
+      ["Round, soft shapes","Friendly, gentle","Curves feel softer than corners to most people."],
+      ["Even, typewriter-like letters","Technical, precise","People connect letters like these with code and typed documents."]
     ]},
     {id:"d1u5-l8-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="8" y="8" width="156" height="104" rx="4" stroke-width="2"/><text x="20" y="34" font-weight="bold">City Water Office</text><text transform="translate(20 66) skewX(-12) scale(1.08)">Your bill is overdue!</text><text class="s" x="20" y="96">in bouncy party letters</text><rect class="d-panel" x="176" y="8" width="156" height="104" rx="4" stroke-width="2"/><text x="188" y="34" font-weight="bold">City Water Office</text><text transform="translate(188 66) scale(1.08)">Your bill is overdue</text><text class="s" x="188" y="96">in a plain sans serif</text><text x="86" y="136" text-anchor="middle" font-weight="bold">A</text><text x="254" y="136" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two notices from a city water office. A says Your bill is overdue! in bouncy party letters. B says Your bill is overdue in a plain sans serif.", cap:"Two versions of a payment notice.", q:"Which notice fits its message better, and why?", options:[
-      {t:"B, because a calm, plain voice suits a serious official notice", ok:true, why:"Congruence: the voice matches the message."},
-      {t:"A, because party letters soften bad news and make the office feel friendly", why:"A playful voice on a serious notice looks like a joke or a mistake."},
-      {t:"A, because people notice bouncy letters more", why:"Being noticed isn’t enough if the voice undermines trust."},
-      {t:"They are the same; only the words matter", why:"Readers judge the voice of letters too."}
+      {t:"B, because a calm, plain voice suits a serious official notice", ok:true, why:"The voice of the typeface matches the message, and that’s called congruence."},
+      {t:"A, because party letters soften bad news and make the office feel friendly", why:"Playful letters on a serious notice look like a joke or a mistake."},
+      {t:"A, because people notice bouncy letters more", why:"People may notice the bouncy letters, but they won’t trust the notice as much."},
+      {t:"They are the same; only the words matter", why:"Readers also react to the voice of the letters, so the words aren’t the only thing that matters."}
     ]},
     {id:"d1u5-l8-x4", after:3, type:"mcq", q:"What does the Comic Sans story show about typefaces?", options:[
-      {t:"A typeface can suit some jobs well and clash badly with others", ok:true, why:"It is friendly and informal, which is wrong for some serious messages."},
-      {t:"Comic Sans is a badly drawn typeface that no one should use for anything", why:"It was made carefully for a specific, informal job."},
-      {t:"Scientists must always use serif typefaces", why:"The issue was the casual voice, not serif versus sans."},
-      {t:"Typeface choice never affects how people react", why:"The CERN slides drew wide attention because of the typeface."}
+      {t:"A typeface can suit some jobs well and clash badly with others", ok:true, why:"Comic Sans is friendly and informal, and that’s wrong for some serious messages."},
+      {t:"Comic Sans is a badly drawn typeface that no one should use for anything", why:"Comic Sans was made carefully for one specific, informal job."},
+      {t:"Scientists must always use serif typefaces", why:"The problem was the casual voice of Comic Sans. It had nothing to do with serifs."},
+      {t:"Typeface choice never affects how people react", why:"The CERN slides got a lot of attention because of their typeface, so the choice does affect people."}
     ]},
     {id:"d1u5-l8-x5", after:4, type:"mcq", q:"A study guide is set in Sans Forgetica, a broken, hard-to-read typeface, because “difficulty helps memory”. What does the later research suggest?", options:[
-      {t:"Careful studies found no reliable memory benefit", ok:true, why:"One 2022 paper concluded it is “not an effective tool for promoting retention.”"},
-      {t:"It doubles what students remember", why:"No reliable benefit was found."},
-      {t:"It helps memory only when the whole book, not just one page, uses it", why:"Studies didn’t support a benefit in longer texts either."},
-      {t:"It is the best choice for students with dyslexia", why:"A hard-to-read typeface is the opposite of what those readers need."}
+      {t:"Careful studies found no reliable memory benefit", ok:true, why:"One 2022 paper concluded that Sans Forgetica is “not an effective tool for promoting retention.”"},
+      {t:"It doubles what students remember", why:"The later studies didn’t find a reliable benefit."},
+      {t:"It helps memory only when the whole book, not just one page, uses it", why:"The studies didn’t find a benefit in longer texts either."},
+      {t:"It is the best choice for students with dyslexia", why:"These readers need type that’s easy to read, and Sans Forgetica is made to be hard to read."}
     ]},
     {id:"d1u5-l8-x6", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="8" y="8" width="324" height="70" rx="4" stroke-width="2"/><text transform="translate(170 54) scale(2)" text-anchor="middle" font-weight="bold">ЯUSSIAN TEA</text><text class="s" x="170" y="104" text-anchor="middle">A café sign for a Russian tea room</text></svg>', alt:"A café sign that reads RUSSIAN TEA, with the R replaced by the Cyrillic letter Я.", cap:"A café sign.", q:"What is the problem with this sign?", options:[
-      {t:"Я is a different letter, so Russian readers see nonsense", ok:true, why:"Faux Cyrillic swaps letters that look alike but sound different."},
-      {t:"There is no problem; Я is just a decorative R", why:"Я is a real letter with its own sound (“ya”)."},
-      {t:"Use more Cyrillic letters for a stronger effect", why:"More look-alike swaps would make it harder to read for everyone."},
-      {t:"Cyrillic letters are not allowed on signs", why:"Real Cyrillic is fine; the problem is using it as a fake costume."}
+      {t:"Я is a different letter, so Russian readers see nonsense", ok:true, why:"Faux Cyrillic uses letters that look like Latin ones but have a different sound."},
+      {t:"There is no problem; Я is just a decorative R", why:"Я is a real letter, and it has its own sound (“ya”)."},
+      {t:"Use more Cyrillic letters for a stronger effect", why:"With more swapped letters, the sign would be harder to read for everyone."},
+      {t:"Cyrillic letters are not allowed on signs", why:"You can use real Cyrillic on signs. The problem here is that the letters are only used as a costume."}
     ]},
     {id:"d1u5-l8-x7", after:5, type:"mcq", q:"A client opens a taco restaurant and asks for “a Mexican font”. What is the best first step?", options:[
-      {t:"Ask for three words about how the business should feel", ok:true, why:"Start from the client’s voice, not from a stereotype."},
-      {t:"Download a typeface with cactus-shaped letters and a sombrero on the T", why:"That is a novelty cliché that reduces a culture to a costume."},
-      {t:"Use the same lettering as every other taco restaurant", why:"A cliché makes the design look like many others."},
-      {t:"Refuse to design for restaurants", why:"There is a respectful way to do the job."}
+      {t:"Ask for three words about how the business should feel", ok:true, why:"Start with how the client wants the business to feel, so that you don’t start with a stereotype."},
+      {t:"Download a typeface with cactus-shaped letters and a sombrero on the T", why:"Cactus letters are a cliché, and they turn a whole culture into a costume."},
+      {t:"Use the same lettering as every other taco restaurant", why:"The restaurant would look like many others, so its sign wouldn’t say anything about this one."},
+      {t:"Refuse to design for restaurants", why:"You don’t have to refuse, because you can do the job in a respectful way."}
     ]},
     {id:"d1u5-l8-x8", after:13, type:"sort", q:"Is each choice a **good use** of personality or a **risk**?", buckets:["Good use","Risk"], items:[
-      {t:"A playful script for the title of a child’s party invitation, calm text for the details", b:0, why:"The personality is in one place, and the details stay readable."},
-      {t:"A dripping-paint typeface for a whole page of safety instructions", b:1, why:"Novelty type ruins readability for important text."},
-      {t:"An elegant modern serif for a jewelry store’s name", b:0, why:"The voice fits the business."},
-      {t:"Fake chopstick letters for a family restaurant’s name", b:1, why:"It is a stereotype, and most owners don’t want it."},
-      {t:"A trendy display face for a logo that must last 20 years", b:1, why:"Trendy looks can date quickly."}
+      {t:"A playful script for the title of a child’s party invitation, calm text for the details", b:0, why:"Only the title is playful, so people can still read the details easily."},
+      {t:"A dripping-paint typeface for a whole page of safety instructions", b:1, why:"Safety instructions are important, and nobody can read a whole page of dripping letters well."},
+      {t:"An elegant modern serif for a jewelry store’s name", b:0, why:"An elegant typeface fits what a jewelry store sells."},
+      {t:"Fake chopstick letters for a family restaurant’s name", b:1, why:"These letters are a stereotype, and most owners don’t want them."},
+      {t:"A trendy display face for a logo that must last 20 years", b:1, why:"A trendy typeface can soon look old, and this logo must last 20 years."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1613,47 +1613,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l9-x1", after:0, type:"mcq", q:"Why does a font file come with a license?", options:[
-      {t:"A font is software, and the license sets how you may use it", ok:true, why:"When you get a font, you get permission to use it in certain ways."},
-      {t:"Licenses are only needed for fonts with serifs", why:"Every font file has a license, whatever its group."},
-      {t:"A license makes the letters look sharper", why:"A license is about permission, not appearance."},
-      {t:"Only fonts used in print need licenses; screen fonts are always free to use", why:"Fonts on websites, in apps and in documents are all licensed."}
+      {t:"A font is software, and the license sets how you may use it", ok:true, why:"A font is software. When you get one, you get permission to use it in certain ways."},
+      {t:"Licenses are only needed for fonts with serifs", why:"Every font file has a license, with or without serifs."},
+      {t:"A license makes the letters look sharper", why:"A license gives you permission. It doesn’t change how the letters look."},
+      {t:"Only fonts used in print need licenses; screen fonts are always free to use", why:"Fonts need a license everywhere, also on websites, in apps and in documents."}
     ]},
     {id:"d1u5-l9-x2", after:1, type:"mcq", q:"A designer bought a desktop license for a typeface and used it in a client’s brochure. Now the client wants the same typeface on its website. What is the safest assumption?", options:[
-      {t:"The website probably needs a web license; check the license first", ok:true, why:"Desktop, web and app use are usually licensed separately."},
-      {t:"A desktop license covers all uses forever", why:"Many desktop licenses don’t cover web fonts."},
-      {t:"Websites never need font licenses", why:"Web fonts are licensed like other font uses."},
-      {t:"The client may copy the font files from the designer’s computer", why:"Font files can’t usually be copied to others under a desktop license."}
+      {t:"The website probably needs a web license; check the license first", ok:true, why:"Desktop, web and app use usually have separate licenses."},
+      {t:"A desktop license covers all uses forever", why:"Many desktop licenses don’t cover use on the web."},
+      {t:"Websites never need font licenses", why:"Fonts on websites have licenses too, just like fonts for other uses."},
+      {t:"The client may copy the font files from the designer’s computer", why:"Under a desktop license, you usually can’t give copies of the font files to other people."}
     ]},
     {id:"d1u5-l9-x3", after:2, type:"sort", q:"The font says **“Free for personal use”**. Is each use allowed or not without buying a license?", buckets:["Allowed","Needs a license"], items:[
-      {t:"A birthday card for your own mother", b:0, why:"It is personal, non-commercial use."},
-      {t:"A logo for a client who pays you", b:1, why:"Client work is commercial."},
-      {t:"T-shirts you will sell online", b:1, why:"Products for sale are commercial."},
-      {t:"A practice poster for this course that you keep", b:0, why:"It is personal use, for learning."},
-      {t:"A menu for a café", b:1, why:"A business use is commercial."}
+      {t:"A birthday card for your own mother", b:0, why:"You make the card for your mother and don’t earn money with it, so it’s personal use."},
+      {t:"A logo for a client who pays you", b:1, why:"The client pays you, so this is commercial use."},
+      {t:"T-shirts you will sell online", b:1, why:"You want to sell the T-shirts, so this is commercial use."},
+      {t:"A practice poster for this course that you keep", b:0, why:"You make the poster to learn and keep it, so it’s personal use."},
+      {t:"A menu for a café", b:1, why:"A café is a business, so this is commercial use."}
     ]},
     {id:"d1u5-l9-x9", after:4, type:"mcq", q:"A download page says: “**Free!** Uploaded by a fan.” It names no designer and has no license file. What should you do?", options:[
-      {t:"Avoid it, and look for the font on the designer’s page or choose an open font", ok:true, why:"With no designer and no license, you can’t know that the upload is allowed."},
-      {t:"Use it, because the page says the font is free", why:"“Free” here tells you the price, not your permission."},
-      {t:"Use it only for client work, where nobody will notice", why:"Client work needs a clear license even more."},
-      {t:"Use it, but change its name in your documents", why:"Renaming doesn’t give you a license."}
+      {t:"Avoid it, and look for the font on the designer’s page or choose an open font", ok:true, why:"There’s no designer and no license on the page, so you can’t know whether the upload is allowed."},
+      {t:"Use it, because the page says the font is free", why:"“Free” only tells you the price. It doesn’t tell you what you’re allowed to do."},
+      {t:"Use it only for client work, where nobody will notice", why:"For client work, a clear license is even more important."},
+      {t:"Use it, but change its name in your documents", why:"You don’t get a license by changing the name of a font."}
     ]},
     {id:"d1u5-l9-x4", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="8" y="8" width="324" height="104" rx="6" stroke-width="2"/><text x="20" y="34" font-weight="bold">Open Sans · SIL Open Font License 1.1</text><text x="20" y="60">You want to: print and sell posters</text><text x="20" y="82">set in it, and sell the font file</text><text x="20" y="104">on its own.</text><text class="s" x="170" y="136" text-anchor="middle">Which part does the OFL allow?</text></svg>', alt:"A card: Open Sans, SIL Open Font License 1.1. You want to print and sell posters set in it, and sell the font file on its own.", cap:"Two plans for an OFL font.", q:"Which part of the plan does the OFL allow?", options:[
-      {t:"Selling the posters; not selling the font file on its own", ok:true, why:"Any use of the font is allowed, but the files may not be sold by themselves."},
-      {t:"Selling the font file on its own, but not selling the posters made with it", why:"It is the other way round."},
-      {t:"Both", why:"The OFL forbids selling the font files on their own."},
-      {t:"Neither", why:"Commercial use of the font in your work is allowed."}
+      {t:"Selling the posters; not selling the font file on its own", ok:true, why:"You may use the font for any work, including posters for sale. You may not sell the font files by themselves."},
+      {t:"Selling the font file on its own, but not selling the posters made with it", why:"It’s the other way round: the posters may be sold, but the font file on its own may not."},
+      {t:"Both", why:"The OFL doesn’t let you sell the font files on their own."},
+      {t:"Neither", why:"The OFL does allow you to use the font in work that you sell."}
     ]},
     {id:"d1u5-l9-x5", after:5, type:"mcq", q:"You improve an OFL font whose name, “Harbor”, is a Reserved Font Name, and you want to share it. What must you do?", options:[
-      {t:"Give it a new name and keep it under the OFL", ok:true, why:"Changed versions may not use the reserved name, and they stay under the OFL."},
-      {t:"Call it “Harbor 2” and choose any license", why:"The reserved name can’t be used, and the license must stay the OFL."},
-      {t:"Ask every user to pay you for the changes", why:"You may not sell the font on its own, and it must stay under the OFL."},
-      {t:"Keep the name; reserved names only apply to printing", why:"Reserved names apply to the primary font name of changed versions."}
+      {t:"Give it a new name and keep it under the OFL", ok:true, why:"A changed version can’t use the reserved name, and it has to stay under the OFL."},
+      {t:"Call it “Harbor 2” and choose any license", why:"“Harbor” is reserved, so you can’t use it in the new name. The license also has to stay the OFL."},
+      {t:"Ask every user to pay you for the changes", why:"You may not sell the font on its own, and it has to stay under the OFL."},
+      {t:"Keep the name; reserved names only apply to printing", why:"A changed version can’t have a reserved name as its primary font name, whether people print with it or not."}
     ]},
     {id:"d1u5-l9-x6", after:5, type:"mcq", q:"A bookstore’s website uses an OFL font. Does the OFL make the bookstore’s website content open or free to copy?", options:[
-      {t:"No; the OFL covers only the font files", ok:true, why:"Embedding an OFL font doesn’t change the license of the work."},
-      {t:"Yes; everything that uses an OFL font becomes open", why:"The OFL says documents that use the font are not affected."},
-      {t:"Only the headings become open", why:"No part of the content is affected."},
-      {t:"Only if the site also shows the font’s name", why:"Showing the name doesn’t change anything."}
+      {t:"No; the OFL covers only the font files", ok:true, why:"When you embed an OFL font, the license of your own work doesn’t change."},
+      {t:"Yes; everything that uses an OFL font becomes open", why:"The OFL says that it doesn’t affect documents that use the font."},
+      {t:"Only the headings become open", why:"The OFL doesn’t affect any part of the content, and that includes the headings."},
+      {t:"Only if the site also shows the font’s name", why:"It makes no difference whether the site shows the name of the font."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1776,52 +1776,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l11-x1", after:0, type:"mcq", q:"You need an open font for a client’s poster. Which download is the safest?", options:[
-      {t:"The designer’s page or a library page that shows the license", ok:true, why:"A trusted source gives you the real files and the real license."},
-      {t:"Any site where the download costs nothing", why:"A free download says nothing about your permission."},
-      {t:"A file a friend sent you in a chat, with no license", why:"Without a license, you can’t know what is allowed."},
-      {t:"The site with the most fonts", why:"Size doesn’t make a site trustworthy."}
+      {t:"The designer’s page or a library page that shows the license", ok:true, why:"On a page like this, you get the real files and the real license."},
+      {t:"Any site where the download costs nothing", why:"The price doesn’t tell you what you’re allowed to do with the font."},
+      {t:"A file a friend sent you in a chat, with no license", why:"Without a license, you can’t know what you’re allowed to do."},
+      {t:"The site with the most fonts", why:"A site can have thousands of fonts and still not be trustworthy."}
     ]},
     {id:"d1u5-l11-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="8" y="8" width="324" height="40" rx="4" stroke-width="1.5"/><text x="20" y="34">Café Ñandú · €12</text><text class="s" x="322" y="34" text-anchor="end">font A</text><rect class="d-panel" x="8" y="58" width="324" height="40" rx="4" stroke-width="1.5"/><text x="20" y="84">Caf</text><rect class="d-rose" x="45" y="70" width="9" height="16" fill="none" stroke-width="1.5"/><rect class="d-rose" x="64" y="70" width="9" height="16" fill="none" stroke-width="1.5"/><text x="76" y="84">and</text><rect class="d-rose" x="103" y="70" width="9" height="16" fill="none" stroke-width="1.5"/><text x="118" y="84">·</text><rect class="d-rose" x="128" y="70" width="9" height="16" fill="none" stroke-width="1.5"/><text x="140" y="84">12</text><text class="s" x="322" y="84" text-anchor="end">font B</text><text class="s" x="170" y="120" text-anchor="middle">The same menu line in two free fonts.</text></svg>', alt:"Two rows show the menu line Café Ñandú, 12 euros. In font A every letter appears. In font B, the é, the Ñ, the ú and the euro sign are empty boxes.", cap:"A character test with real text.", q:"What does the test show about **font B**?", options:[
-      {t:"It is missing characters the job needs, so it fails this job", ok:true, why:"Empty boxes mean the font has no letter for that character."},
-      {t:"Its license doesn’t allow Spanish words", why:"Licenses don’t limit languages; the letters simply aren’t in the font."},
-      {t:"It is set too small to show the accents", why:"Size doesn’t remove letters; the boxes mean missing characters."},
-      {t:"It is fine, because the boxes will disappear when you print", why:"Missing letters print as boxes or in another font."}
+      {t:"It is missing characters the job needs, so it fails this job", ok:true, why:"An empty box means that the font has no letter for that character."},
+      {t:"Its license doesn’t allow Spanish words", why:"A license doesn’t limit which languages you write in. The letters aren’t in the font."},
+      {t:"It is set too small to show the accents", why:"Letters don’t disappear when they’re small. The boxes mean that characters are missing."},
+      {t:"It is fine, because the boxes will disappear when you print", why:"If a letter is missing, you’ll also see a box or a different font on paper."}
     ]},
     {id:"d1u5-l11-x3", after:1, type:"sort", q:"You test a free font for a job. Is each one a **good sign** or a **warning sign**?", buckets:["Good sign","Warning sign"], items:[
-      {t:"Accents such as ñ and é match the other letters", b:0, why:"The characters you need are there and fit the design."},
-      {t:"An empty box appears where € should be", b:1, why:"The font is missing that character."},
-      {t:"The family has regular, bold and italic", b:0, why:"You have the styles for a clear hierarchy."},
-      {t:"Some pairs of letters have much bigger gaps than others", b:1, why:"Uneven spacing is a sign of poor quality."},
-      {t:"A few letters look darker than the rest of the line", b:1, why:"Uneven color is another quality warning."}
+      {t:"Accents such as ñ and é match the other letters", b:0, why:"The font has the characters you need, and they fit the design."},
+      {t:"An empty box appears where € should be", b:1, why:"The box shows that the font has no € character."},
+      {t:"The family has regular, bold and italic", b:0, why:"With these three styles, you can make a clear hierarchy."},
+      {t:"Some pairs of letters have much bigger gaps than others", b:1, why:"When the spacing is uneven, the font is often of poor quality."},
+      {t:"A few letters look darker than the rest of the line", b:1, why:"If some letters look darker than others, the font may be of poor quality."}
     ]},
     {id:"d1u5-l9-x7", after:4, type:"order", q:"Put the steps for checking a font in a sensible order.", items:[
-      {t:"Find the license file or license section", why:"You need to read it first."},
-      {t:"Identify your kind of use: personal or commercial, desktop, web or app", why:"The use decides which permissions matter."},
-      {t:"Check that the font came from the designer, foundry or a trusted library", why:"A license from an unofficial re-upload may not be real."},
-      {t:"Save the license with your project files", why:"You can show it later to a client or printer."}
+      {t:"Find the license file or license section", why:"You need to read the license before you can check anything else."},
+      {t:"Identify your kind of use: personal or commercial, desktop, web or app", why:"Your kind of use decides which permissions you need to look for."},
+      {t:"Check that the font came from the designer, foundry or a trusted library", why:"If someone else uploaded the font again, the license there may not be real."},
+      {t:"Save the license with your project files", why:"If a client or printer asks later, you can show them the license."}
     ]},
     {id:"d1u5-l9-x8", after:4, type:"spot", q:"A student wrote these notes about font licenses. Tap the ones that are **wrong**.", ask:"wrong", parts:[
-      {t:"Fonts on Google Fonts mostly use the OFL.", flag:false, why:"This is true: most use the OFL, and some use Apache or the Ubuntu Font License."},
+      {t:"Fonts on Google Fonts mostly use the OFL.", flag:false, why:"Most fonts on Google Fonts do use the OFL, and some use Apache or the Ubuntu Font License."},
       " ",
-      {t:"An OFL font requires a credit line on every poster.", flag:true, why:"The OFL doesn’t require a credit on your work; some people add one as thanks."},
+      {t:"An OFL font requires a credit line on every poster.", flag:true, why:"The OFL doesn’t ask for a credit on your work, but some people add one to say thanks."},
       " ",
-      {t:"Fonts that came with my laptop may be copied to my friends.", flag:true, why:"System fonts are licensed for use on that computer, not for sharing."},
+      {t:"Fonts that came with my laptop may be copied to my friends.", flag:true, why:"The license lets you use these fonts on that computer. It doesn’t let you share them."},
       " ",
-      {t:"A “free fonts” website may host fonts without permission.", flag:false, why:"This is true: some sites re-upload commercial fonts."},
+      {t:"A “free fonts” website may host fonts without permission.", flag:false, why:"Some sites do upload commercial fonts again without permission."},
       " ",
-      {t:"Free for personal use means free for my clients too.", flag:true, why:"Client work is commercial use."}
+      {t:"Free for personal use means free for my clients too.", flag:true, why:"Work for a client is commercial use, so you need a license."}
     ]},
     {id:"d1u5-l11-x4", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="8" y="8" width="156" height="120" rx="6" stroke-width="2"/><text x="20" y="32" font-weight="bold">Project A</text><text class="s" x="20" y="56">Meadow-Regular.ttf</text><text class="s" x="20" y="74">Meadow-Bold.ttf</text><rect class="d-panel" x="176" y="8" width="156" height="120" rx="6" stroke-width="2"/><text x="188" y="32" font-weight="bold">Project B</text><text class="s" x="188" y="56">Meadow-Regular.ttf</text><text class="s" x="188" y="74">Meadow-Bold.ttf</text><text class="s" x="188" y="92">OFL.txt</text><text class="s" x="188" y="110">font-notes.txt</text><text x="86" y="152" text-anchor="middle" font-weight="bold">A</text><text x="254" y="152" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two project folders. Folder A holds two font files. Folder B holds the same two font files, plus OFL.txt and font-notes.txt.", cap:"Two fonts folders for the same project.", q:"Which folder will cause fewer problems later, and why?", options:[
-      {t:"B, because the license and a note travel with the font files", ok:true, why:"Anyone can see later where the font came from and what is allowed."},
-      {t:"A, because fewer files are easier to send", why:"Without the license, nobody can check the permission later."},
+      {t:"B, because the license and a note travel with the font files", ok:true, why:"Later, anyone can see where the font came from and what they’re allowed to do."},
+      {t:"A, because fewer files are easier to send", why:"If the license is missing, nobody can check the permission later."},
       {t:"A, because open fonts never need their license file", why:"The OFL asks you to keep the license with the files when you share them."},
-      {t:"They are equally good, because licenses are online anyway", why:"Pages change and disappear; a saved license stays."}
+      {t:"They are equally good, because licenses are online anyway", why:"A web page can change or disappear, but you’ll still have a license that you saved."}
     ]},
     {id:"d1u5-l11-x5", after:7, type:"match", q:"Match each situation to the best action.", pairs:[
-      ["A client wants the OFL font you used","Send the font files with OFL.txt","The OFL lets you share the files with the license."],
-      ["A client wants the commercial font you bought","The client buys their own license","Commercial licenses usually don’t let you pass files on."],
-      ["You host an open font on your own website","Keep the license file with the web font files","The same habit works on the web."],
-      ["You can’t find any license for a font","Choose a different, open font","No license means no clear permission."]
+      ["A client wants the OFL font you used","Send the font files with OFL.txt","Under the OFL, you can share the files if you include the license."],
+      ["A client wants the commercial font you bought","The client buys their own license","Most commercial licenses don’t let you pass the files on to others."],
+      ["You host an open font on your own website","Keep the license file with the web font files","A website isn’t different: the license file stays with the font files."],
+      ["You can’t find any license for a font","Choose a different, open font","Without a license, you don’t have clear permission to use the font."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1908,40 +1908,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l10-x1", after:0, type:"match", q:"Match each problem to the lesson question that would catch it.", pairs:[
-      ["The 1 and l in a code look the same","Can people tell every letter apart?","It is a legibility question."],
-      ["A sympathy card in party letters","Does the voice fit the brief?","It is a personality question."],
-      ["Three similar sans serifs on one page","One family, or a clear contrast?","It is a pairing question."],
-      ["A logo set in a “personal use only” font","May I use this font for this job?","It is a license question."]
+      ["The 1 and l in a code look the same","Can people tell every letter apart?","This question is about legibility, because people have to tell 1 and l apart."],
+      ["A sympathy card in party letters","Does the voice fit the brief?","This question is about personality, and party letters don’t suit a sympathy card."],
+      ["Three similar sans serifs on one page","One family, or a clear contrast?","This question is about pairing, and similar sans serifs conflict."],
+      ["A logo set in a “personal use only” font","May I use this font for this job?","This question is about the license, and a client’s logo isn’t personal use."]
     ]},
     {id:"d1u5-l10-x2", after:1, type:"mcq", q:"Why do designers audition several typefaces at the same size?", options:[
-      {t:"So they compare only the typefaces, not differences in size", ok:true, why:"Same size, same words: the typeface is the only thing that changes."},
-      {t:"Because all typefaces look identical when they are set at the same size", why:"They look different; that is the point of comparing."},
-      {t:"Because clients only pay for five typefaces", why:"Auditions are about choosing well, not about payment."},
-      {t:"So the page has five headlines", why:"The audition page is a tool for choosing, not the final design."}
+      {t:"So they compare only the typefaces, not differences in size", ok:true, why:"The size and the words stay the same, so the typeface is the only thing that changes."},
+      {t:"Because all typefaces look identical when they are set at the same size", why:"Typefaces do look different at the same size, and that’s why designers compare them."},
+      {t:"Because clients only pay for five typefaces", why:"Designers do this to choose well. It has nothing to do with payment."},
+      {t:"So the page has five headlines", why:"The audition page only helps you choose. It isn’t the final design."}
     ]},
     {id:"d1u5-l10-x3", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="8" y="8" width="156" height="88" rx="4" stroke-width="2"/><text transform="translate(86 50) scale(0.95 2.1)" text-anchor="middle" font-weight="bold">KIDS’ BOOK FAIR</text><rect class="d-panel" x="176" y="8" width="156" height="88" rx="4" stroke-width="2"/><text transform="translate(254 46) scale(1.35)" text-anchor="middle" font-weight="bold">Kids’ Book Fair</text><path class="d-gold" d="M206 64 C218 56 230 72 242 64 C254 56 266 72 278 64 C290 56 300 70 304 66" stroke-width="3" fill="none"/><text x="86" y="120" text-anchor="middle" font-weight="bold">A</text><text x="254" y="120" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two headlines for a children’s book fair. A: tall, narrow, heavy capitals. B: rounded bold upper and lower case with a playful wavy line underneath.", cap:"Two headlines for a children’s book fair.", q:"Which headline fits a children’s book fair better?", options:[
-      {t:"B, because rounded upper and lowercase letters feel friendly", ok:true, why:"Round, friendly letters fit the audience; capitals in narrow display type feel loud and sporty."},
+      {t:"B, because rounded upper and lowercase letters feel friendly", ok:true, why:"Round, friendly letters suit children. The narrow display capitals feel loud and sporty."},
       {t:"A, because capitals are easier for children to read than lowercase letters", why:"Children mostly learn to read in lowercase, and the narrow capitals feel like a sports poster."},
-      {t:"A, because tall letters can be seen from further away", why:"Both are large; the voice of A doesn’t fit children."},
-      {t:"Neither, because children’s events must use script", why:"Scripts are harder for young readers."}
+      {t:"A, because tall letters can be seen from further away", why:"Both headlines are large enough to see, but the voice of A doesn’t suit children."},
+      {t:"Neither, because children’s events must use script", why:"Young readers find scripts harder to read."}
     ]},
     {id:"d1u5-l10-x4", after:5, type:"mcq", q:"In a test, two of your three testers think your chosen headline typeface looks like “a sports match”, but your event is a calm poetry evening. What should you do?", options:[
-      {t:"Take their first impression seriously and audition calmer typefaces", ok:true, why:"The audience’s first impression is what the poster will create."},
-      {t:"Keep it: testers are not designers, so their first impressions don’t count", why:"Their impressions are exactly what you are designing for."},
-      {t:"Add the word “calm” to the headline", why:"Words that fight the type send mixed messages."},
-      {t:"Test with different people until someone agrees", why:"That hides a real problem."}
+      {t:"Take their first impression seriously and audition calmer typefaces", ok:true, why:"Other people who see the poster will probably get the same first impression."},
+      {t:"Keep it: testers are not designers, so their first impressions don’t count", why:"The poster is for people who aren’t designers, so their impressions do count."},
+      {t:"Add the word “calm” to the headline", why:"If the word says “calm” but the letters look loud, people get a mixed message."},
+      {t:"Test with different people until someone agrees", why:"If you only look for someone who agrees, you hide a real problem."}
     ]},
     {id:"d1u5-l10-x8", after:8, type:"match", q:"Match each event to the typeface voice that suits it best.", pairs:[
-      ["A neighborhood picnic","Script: cheerful, handmade","A picnic is a relaxed, friendly event, and a script feels the same."],
-      ["A law office open day","Geometric sans: clean, calm","It feels serious and trustworthy, without being cold."],
-      ["A 10 km night run","Display: loud, energetic","Tall, heavy capitals feel fast and sporty."],
-      ["A fashion show","Modern serif: elegant, formal","Hair-thin lines feel refined."]
+      ["A neighborhood picnic","Script: cheerful, handmade","A picnic is relaxed and friendly, and a script gives the same feeling."],
+      ["A law office open day","Geometric sans: clean, calm","A clean geometric sans feels serious and trustworthy, but it isn’t cold."],
+      ["A 10 km night run","Display: loud, energetic","Tall, heavy capitals feel fast and sporty, like a run."],
+      ["A fashion show","Modern serif: elegant, formal","Hair-thin lines feel refined, so they suit a fashion show."]
     ]},
     {id:"d1u5-l10-x9", after:8, type:"mcq", q:"In an audition, Bebas Neue is clearly wrong for a picnic but just right for a night run. What does this show?", options:[
-      {t:"A typeface isn’t good or bad on its own: it fits a job or it doesn’t", ok:true, why:"Fit depends on the message and the audience."},
-      {t:"Bebas Neue is a badly designed typeface", why:"It works well for the right job."},
-      {t:"The audition was unfair, because the events were different", why:"Comparing jobs is the point of this exercise."},
-      {t:"Every event should use a display typeface", why:"Display faces fit some events, not all."}
+      {t:"A typeface isn’t good or bad on its own: it fits a job or it doesn’t", ok:true, why:"Whether a typeface fits depends on the message and the audience."},
+      {t:"Bebas Neue is a badly designed typeface", why:"Bebas Neue isn’t badly designed, because it works well for the right job."},
+      {t:"The audition was unfair, because the events were different", why:"The events are supposed to be different, because the exercise compares jobs."},
+      {t:"Every event should use a display typeface", why:"Display typefaces fit some events, but they don’t fit all of them."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2029,41 +2029,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l10-x5", after:0, type:"order", q:"Put the steps of a good type choice in order.", items:[
-      {t:"Write three adjectives for the mood", why:"Start with what the type must say."},
-      {t:"Audition several typefaces from different groups", why:"Compare the options at the real size."},
-      {t:"Test with a few real people", why:"Check that others feel the same voice."},
-      {t:"Choose, pair and check legibility and the license", why:"Finish with the practical checks."}
+      {t:"Write three adjectives for the mood", why:"Start with the mood, because it tells you what the typeface has to express."},
+      {t:"Audition several typefaces from different groups", why:"Now you can compare your options at the real size."},
+      {t:"Test with a few real people", why:"Ask a few people whether they get the same feeling from the typeface as you do."},
+      {t:"Choose, pair and check legibility and the license", why:"At the end, do the practical checks."}
     ]},
     {id:"d1u5-l12-x1", after:1, type:"mcq", q:"In the model plan, why does the title use EB Garamond and not Pacifico?", options:[
-      {t:"Its bookish voice fits the three adjectives; Pacifico felt too cheerful", ok:true, why:"The choice comes from the adjectives “mysterious, warm, old”."},
-      {t:"Pacifico isn’t an open font, so it can’t be used on a poster", why:"All the lab’s fonts, Pacifico too, use the OFL."},
-      {t:"Script typefaces may never be used for titles on posters", why:"Scripts often suit titles; this one just didn’t fit the mood."},
-      {t:"EB Garamond is always the best choice for any kind of poster", why:"No typeface is always best; it depends on the job."}
+      {t:"Its bookish voice fits the three adjectives; Pacifico felt too cheerful", ok:true, why:"The title has to match the adjectives “mysterious, warm, old”."},
+      {t:"Pacifico isn’t an open font, so it can’t be used on a poster", why:"All the fonts in the lab use the OFL, and Pacifico does too."},
+      {t:"Script typefaces may never be used for titles on posters", why:"Scripts often suit titles. This one didn’t fit the mood."},
+      {t:"EB Garamond is always the best choice for any kind of poster", why:"No typeface is always the best one, because it depends on the job."}
     ]},
     {id:"d1u5-l12-x2", after:2, type:"mcq", q:"On the Poster Desk, your title at 64 pt wraps onto two lines and now covers line 2. What is a quick fix?", options:[
-      {t:"Keep the title selected and tap ↧ Make room below", ok:true, why:"It moves the blocks under the title down to make space."},
-      {t:"Delete line 2", why:"Every fact from the brief must stay on the poster."},
-      {t:"Make line 2 the same size as the title", why:"That removes the hierarchy and still overlaps."},
-      {t:"Ignore it; overlaps don’t matter on a type-only poster", why:"Overlapping text is hard to read."}
+      {t:"Keep the title selected and tap ↧ Make room below", ok:true, why:"The button moves the blocks under the title down, so there’s enough space again."},
+      {t:"Delete line 2", why:"Every fact from the brief has to stay on the poster."},
+      {t:"Make line 2 the same size as the title", why:"The hierarchy would be gone, and the lines would still overlap."},
+      {t:"Ignore it; overlaps don’t matter on a type-only poster", why:"Overlapping text is hard to read, on any kind of poster."}
     ]},
     {id:"d1u5-l10-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="8" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(18 34) skewX(-12)" font-weight="bold">Stories After Dark</text><text transform="translate(18 56) skewX(-12)">Folk tales, told aloud</text><text transform="translate(18 80) skewX(-12)">Friday, Nov 6 · 7–9 p.m.</text><text transform="translate(18 102) skewX(-12)">Eastside Library</text><text transform="translate(18 124) skewX(-12)" class="s">Ages 10 and up · Free</text><rect class="d-panel" x="176" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(186 34) skewX(-12) scale(1.45)" font-weight="bold">Stories After</text><text transform="translate(186 56) skewX(-12) scale(1.45)" font-weight="bold">Dark</text><text transform="translate(186 76) skewX(-12)">Folk tales, told aloud</text><text x="186" y="96" font-weight="bold">Fri, Nov 6 · 7–9 p.m.</text><text x="186" y="113">Eastside Library</text><text class="s" x="186" y="129">Ages 10 and up · Free</text><text x="86" y="160" text-anchor="middle" font-weight="bold">A</text><text x="254" y="160" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small type-only posters. In A, every line is italic and about the same size. In B, the title is large bold italic on two lines, the tagline italic, and the facts in a plain upright style, with the date in bold.", cap:"Two type-only posters for the storytelling evening.", q:"Which poster follows “personality in one place” better?", options:[
-      {t:"B: personality is in the title, and the facts are plain", ok:true, why:"The personality is in the title, and the facts are in calm text."},
-      {t:"A: using italic everywhere makes the voice consistent from top to bottom", why:"Italic everywhere makes the facts slower to read and nothing stands out."},
-      {t:"A: smaller titles look more modest", why:"The title needs to read first."},
-      {t:"They are equally clear", why:"In A, every line looks the same, so there is no clear order."}
+      {t:"B: personality is in the title, and the facts are plain", ok:true, why:"The title shows the personality, and the facts are in calm text."},
+      {t:"A: using italic everywhere makes the voice consistent from top to bottom", why:"With italic everywhere, people read the facts more slowly, and nothing stands out."},
+      {t:"A: smaller titles look more modest", why:"People need to read the title first, so it shouldn’t be too small."},
+      {t:"They are equally clear", why:"Every line in A looks the same, so readers don’t see a clear order."}
     ]},
     {id:"d1u5-l12-x3", after:5, type:"mcq", q:"Which comparison note shows the most learning?", options:[
-      {t:"“The new one looks much nicer, and I like it better than the first.”", why:"True, perhaps, but it doesn’t say what changed or why."},
-      {t:"“I used one clear pair: a serif for the title, a sans for the facts.”", ok:true, why:"It names the change and the job of each typeface."},
-      {t:"“I spent about twice as long on the second one as on the first.”", why:"Time isn’t the same as a better choice."},
-      {t:"“I changed the background color from white to a very dark blue.”", why:"This unit is about type; the note says nothing about it."}
+      {t:"“The new one looks much nicer, and I like it better than the first.”", why:"That may be true, but the note doesn’t say what changed or why."},
+      {t:"“I used one clear pair: a serif for the title, a sans for the facts.”", ok:true, why:"The note says what changed and what each typeface is for."},
+      {t:"“I spent about twice as long on the second one as on the first.”", why:"More time doesn’t always lead to a better choice."},
+      {t:"“I changed the background color from white to a very dark blue.”", why:"This unit is about type, and the note doesn’t say anything about it."}
     ]},
     {id:"d1u5-l10-x7", after:6, type:"sort", q:"Which unit covers each topic: **this unit** (choosing letters) or **Unit 6** (setting text)?", buckets:["This unit","Unit 6"], items:[
-      {t:"Telling typeface from font", b:0, why:"Lesson 1 of this unit."},
-      {t:"Line spacing and line length", b:1, why:"Setting text is Unit 6."},
-      {t:"Typeface groups and their history", b:0, why:"Lessons 3 and 4 of this unit."},
+      {t:"Telling typeface from font", b:0, why:"You learned the difference in lesson 1 of this unit."},
+      {t:"Line spacing and line length", b:1, why:"Line spacing and line length are part of setting text, so they’re in Unit 6."},
+      {t:"Typeface groups and their history", b:0, why:"Lessons 3 and 4 of this unit covered the groups and their history."},
       {t:"Designing for right-to-left scripts", b:1, why:"Unit 6 covers many writing systems in detail."},
-      {t:"Font licenses", b:0, why:"Lessons 9 and 10 of this unit."}
+      {t:"Font licenses", b:0, why:"Lessons 9 and 10 of this unit covered font licenses."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2080,76 +2080,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u5-cp01", lesson:"d1u5-l1", level:2, q:"Jun installs “Lora-Bold.ttf” and “Lora-Italic.ttf”. Speaking exactly, what are these two files?", options:[
-     {t:"Two fonts of one typeface", ok:true, why:"Each file is a font; Lora is the typeface design they share."},
-     {t:"Two different typefaces", why:"They share one design, Lora."},
-     {t:"Two type families", why:"They are two members of one family."},
-     {t:"Two weights of different typefaces", why:"Bold is a weight, italic a slope, both of the same typeface."}
+     {t:"Two fonts of one typeface", ok:true, why:"Each file is a font, and both files share one typeface design, Lora."},
+     {t:"Two different typefaces", why:"Both files share one design, Lora."},
+     {t:"Two type families", why:"The files are two members of the same family."},
+     {t:"Two weights of different typefaces", why:"Bold is a weight and italic is a slope, and here both belong to the same typeface."}
    ]},
    {id:"d1u5-cp02", lesson:"d1u5-l2", level:2, q:"Two typefaces are both set at 12 points, but one looks much smaller. What is the most likely reason?", options:[
-     {t:"Its capitals are wider", why:"Width doesn’t explain looking smaller in height."},
-     {t:"It has a smaller x-height", ok:true, why:"Most text is small letters, so a small x-height makes text look small."},
-     {t:"It uses more ink", why:"Ink isn’t the reason."},
-     {t:"The point size is measured differently for serifs", why:"Point size works the same way for all typefaces."}
+     {t:"Its capitals are wider", why:"Wider capitals wouldn’t make the text look smaller in height."},
+     {t:"It has a smaller x-height", ok:true, why:"Most of a text is small letters, so it looks small when the x-height is small."},
+     {t:"It uses more ink", why:"The amount of ink doesn’t make letters look smaller."},
+     {t:"The point size is measured differently for serifs", why:"Point size works the same way for all typefaces, with or without serifs."}
    ]},
    {id:"d1u5-cp04", lesson:"d1u5-l4", level:1, q:"Which tool explains the angled stress of old-style typefaces?", options:[
-     {t:"A broad-nib pen held at a fixed angle", ok:true, why:"Its thin strokes fall where it moves along its edge."},
-     {t:"A pointed pen pressed hard on the downstrokes", why:"Pressure gives upright stress and strong contrast."},
-     {t:"A compass", why:"A compass gives even, geometric strokes."},
+     {t:"A broad-nib pen held at a fixed angle", ok:true, why:"A broad pen makes thin strokes where it moves along its edge, and the fixed angle makes the stress lean."},
+     {t:"A pointed pen pressed hard on the downstrokes", why:"A pointed pen gives upright stress and strong contrast."},
+     {t:"A compass", why:"With a compass, you get even, geometric strokes."},
      {t:"A pixel grid", why:"Pixels came centuries later."}
    ]},
    {id:"d1u5-cp05", lesson:"d1u5-l5", level:3, q:"Aroha designs a bilingual English and Māori sign. In her chosen typeface, ā and ū show as empty boxes. What should she do?", options:[
-     {t:"Use the letters without the marks; readers will understand the words anyway", why:"The marks (macrons) change meaning in Māori; leaving them out is wrong."},
-     {t:"Make the letters bigger", why:"Size doesn’t add missing glyphs."},
-     {t:"Switch the sign to all capitals", why:"Capital letters with macrons may be missing too."},
-     {t:"Choose a typeface that has the letters with macrons", ok:true, why:"Missing glyphs mean the font doesn’t support the language."}
+     {t:"Use the letters without the marks; readers will understand the words anyway", why:"In Māori, these marks (macrons) change the meaning, so it’s wrong to leave them out."},
+     {t:"Make the letters bigger", why:"Bigger letters don’t help, because the glyphs still aren’t there."},
+     {t:"Switch the sign to all capitals", why:"The capital letters with macrons may be missing too."},
+     {t:"Choose a typeface that has the letters with macrons", ok:true, why:"The missing glyphs show that this font doesn’t support the language."}
    ]},
    {id:"d1u5-cp06", lesson:"d1u5-l6", level:2, q:"A newsletter uses Inter for headings and a different, very similar plain sans for body text. What is the problem, and the fix?", options:[
-     {t:"Conflict; use one family or choose a clearly different body typeface", ok:true, why:"Near-matches look accidental."},
-     {t:"Concord; add a third typeface to give the page more contrast", why:"Two similar sans serifs are conflict, and a third adds noise."},
-     {t:"Too much contrast; make the two typefaces even more alike", why:"They are already too alike."},
-     {t:"No problem; all sans serifs pair well", why:"Similar but different sans serifs clash."}
+     {t:"Conflict; use one family or choose a clearly different body typeface", ok:true, why:"When two typefaces are almost the same, it looks like an accident."},
+     {t:"Concord; add a third typeface to give the page more contrast", why:"Two similar sans serifs conflict, and a third typeface would only add noise."},
+     {t:"Too much contrast; make the two typefaces even more alike", why:"The two typefaces are already too similar."},
+     {t:"No problem; all sans serifs pair well", why:"Sans serifs clash when they’re similar but not the same."}
    ]},
    {id:"d1u5-cp07", lesson:"d1u5-l7", level:3, q:"A teacher asks whether switching all handouts to OpenDyslexic will help students with dyslexia. What is the best evidence-based answer?", options:[
-     {t:"Yes, studies show it doubles reading speed", why:"No study found that."},
+     {t:"Yes, studies show it doubles reading speed", why:"No study found that the typeface doubles reading speed."},
      {t:"Studies found no benefit; spacing, clear type and choice help more", ok:true, why:"Several studies and a 2026 meta-analysis found no meaningful advantage."},
-     {t:"Only italic fonts help readers with dyslexia", why:"One eye-tracking study found italics did worse."},
-     {t:"Fonts make no difference to anyone, so nothing can help", why:"Spacing, size, clear letters and reader control can help."}
+     {t:"Only italic fonts help readers with dyslexia", why:"In one eye-tracking study, italics did worse."},
+     {t:"Fonts make no difference to anyone, so nothing can help", why:"Spacing, size, clear letters and control for the reader can all help."}
    ]},
    {id:"d1u5-cp08", lesson:"d1u5-l8", level:2, q:"A client wants “a Mexican font” for a new taco truck. What is the best first step?", options:[
-     {t:"Find a typeface with sombrero-shaped letters", why:"That reduces a culture to a costume."},
-     {t:"Use the same lettering as other taco trucks", why:"That is a cliché."},
-     {t:"Ask for three words about how the business should feel", ok:true, why:"Start from the client’s own voice."},
-     {t:"Use any script typeface", why:"A random script isn’t a reasoned choice."}
+     {t:"Find a typeface with sombrero-shaped letters", why:"Sombrero letters turn a whole culture into a costume."},
+     {t:"Use the same lettering as other taco trucks", why:"This lettering is a cliché, and the truck would look like all the others."},
+     {t:"Ask for three words about how the business should feel", ok:true, why:"The answer tells you what voice the client wants, so you can choose type for this business."},
+     {t:"Use any script typeface", why:"If you pick any script, you have no reason for your choice."}
    ]},
    {id:"d1u5-cp09", lesson:"d1u5-l9", level:2, q:"Which use does the SIL Open Font License 1.1 **not** allow?", options:[
-     {t:"Using the font in a client’s logo", why:"Commercial use of the font is allowed."},
-     {t:"Embedding the font in a PDF you sell", why:"Embedding in documents is allowed, and the document stays yours."},
-     {t:"Selling the font file on its own", ok:true, why:"OFL fonts may not be sold by themselves."},
-     {t:"Changing the font and sharing it under a new name", why:"Allowed, if it stays under the OFL and avoids reserved names."}
+     {t:"Using the font in a client’s logo", why:"The OFL allows commercial use of the font, and that includes logos."},
+     {t:"Embedding the font in a PDF you sell", why:"You may embed the font in documents, and the document stays yours."},
+     {t:"Selling the font file on its own", ok:true, why:"The OFL says that fonts may not be sold by themselves."},
+     {t:"Changing the font and sharing it under a new name", why:"The OFL allows this if the font stays under the OFL and you don’t use a reserved name."}
    ]},
    {id:"d1u5-cp10", lesson:"d1u5-l10", level:2, q:"Why do designers audition several typefaces at the same size before choosing a headline typeface?", options:[
-     {t:"So only the typeface changes, and its voice can be compared fairly", ok:true, why:"Same words, same size: the comparison is fair."},
-     {t:"Because clients usually want all five headlines on the final printed poster", why:"The audition is a step, not the final design."},
-     {t:"Because larger sizes are always better", why:"Size is kept the same on purpose."},
-     {t:"To use up the font licenses", why:"Licenses aren’t used up by testing."}
+     {t:"So only the typeface changes, and its voice can be compared fairly", ok:true, why:"The words and the size stay the same, so the comparison is fair."},
+     {t:"Because clients usually want all five headlines on the final printed poster", why:"The audition is only a step on the way to the final design."},
+     {t:"Because larger sizes are always better", why:"A larger size isn’t always better, and here the size stays the same on purpose."},
+     {t:"To use up the font licenses", why:"You don’t use up a license by testing a font."}
    ]},
    {id:"d1u5-cp12", lesson:"d1u5-l3", level:2, q:"A typeface has no serifs, open apertures and a slight thick and thin, like pen writing. Which group fits best?", options:[
-     {t:"Geometric sans serif", why:"Geometric sans serifs have even strokes and circle-based shapes."},
-     {t:"Grotesque sans serif", why:"Grotesques have plain, even strokes and fairly closed apertures."},
-     {t:"Humanist sans serif", ok:true, why:"Pen-like contrast and open apertures are the marks of a humanist sans."},
-     {t:"Slab serif", why:"Slab serifs have heavy block serifs."}
+     {t:"Geometric sans serif", why:"Geometric sans serifs have even strokes and shapes based on circles."},
+     {t:"Grotesque sans serif", why:"Grotesques have plain, even strokes, and their apertures are fairly closed."},
+     {t:"Humanist sans serif", ok:true, why:"Open apertures and a contrast like pen writing are typical of humanist sans serifs."},
+     {t:"Slab serif", why:"Slab serifs have heavy, block-shaped serifs, and this typeface has none."}
    ]},
    {id:"d1u5-cp13", lesson:"d1u5-l11", level:2, q:"A client’s menu needs “Crème brûlée · €7”. You found a free font on a site that names no designer and shows no license. What should you do?", options:[
-     {t:"Pick an open font from a trusted library, and test it with the menu", ok:true, why:"A trusted source gives a real license, and the real text shows any missing characters."},
-     {t:"Use it, because a free download means you have permission to use it", why:"A free download says nothing about your permission."},
-     {t:"Use it, but only after checking that the accents and the € appear", why:"The characters may be fine, but you still have no license for client work."},
-     {t:"Rename the font file so the client can’t tell where it came from", why:"Renaming doesn’t give you a license."}
+     {t:"Pick an open font from a trusted library, and test it with the menu", ok:true, why:"A trusted library shows a real license, and the real menu text shows you whether any characters are missing."},
+     {t:"Use it, because a free download means you have permission to use it", why:"You can download the font for free, but that doesn’t mean you have permission to use it."},
+     {t:"Use it, but only after checking that the accents and the € appear", why:"The characters may be fine, but you still don’t have a license for client work."},
+     {t:"Rename the font file so the client can’t tell where it came from", why:"A new file name doesn’t give you a license."}
    ]},
    {id:"d1u5-cp14", lesson:"d1u5-l12", level:2, q:"You redo a type-only poster for an evening of ghost stories. What should you decide before you audition any typefaces?", options:[
-     {t:"Three adjectives for the mood of the evening", ok:true, why:"The mood tells you which voices to audition."},
-     {t:"The background color of the poster", why:"Color comes after the type’s voice is clear."},
-     {t:"How many typefaces you can fit on one page", why:"More typefaces make a poster less clear."},
-     {t:"Which typeface you used on your first version", why:"Start fresh, then compare at the end."}
+     {t:"Three adjectives for the mood of the evening", ok:true, why:"When you know the mood, you know which voices to audition."},
+     {t:"The background color of the poster", why:"First find the voice of the type. Color comes after that."},
+     {t:"How many typefaces you can fit on one page", why:"A poster gets less clear with every extra typeface."},
+     {t:"Which typeface you used on your first version", why:"Start fresh now, and compare the two versions at the end."}
    ]}
   ],
   codex:[
@@ -2444,16 +2444,16 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u5-q01", lesson:"d1u5-l1", level:1, q:"What is typography?", options:[
-     {t:"The craft of choosing and arranging type so words read well", ok:true, why:"Typography covers both choosing and arranging type."},
-     {t:"The study of maps", why:"That is cartography."},
-     {t:"Typing quickly on a keyboard", why:"Typing speed isn’t typography."},
-     {t:"Drawing pictures using only letters", why:"That can be a kind of lettering art, but typography is wider."}
+     {t:"The craft of choosing and arranging type so words read well", ok:true, why:"Typography is about both choosing type and arranging it."},
+     {t:"The study of maps", why:"The study of maps is called cartography."},
+     {t:"Typing quickly on a keyboard", why:"Typography has nothing to do with how fast you type."},
+     {t:"Drawing pictures using only letters", why:"Pictures made of letters can be a kind of lettering art, but typography covers much more."}
    ]},
    {id:"d1u5-q02", lesson:"d1u5-l1", level:2, q:"A designer emails “Inter-SemiBold.woff2” to a developer. What did she send?", options:[
-     {t:"The whole Inter type family, with all of its weights and styles", why:"She sent one member of the family."},
-     {t:"A font: one file for one style of the Inter typeface", ok:true, why:"A file for one style is a font."},
-     {t:"A license", why:"A font file isn’t the license, though it comes with one."},
-     {t:"A type classification", why:"A classification is a way of grouping typefaces."}
+     {t:"The whole Inter type family, with all of its weights and styles", why:"The designer sent only one member of the family."},
+     {t:"A font: one file for one style of the Inter typeface", ok:true, why:"The file has one style of Inter, SemiBold, so it’s a font."},
+     {t:"A license", why:"A font comes with a license, but the font file itself isn’t the license."},
+     {t:"A type classification", why:"A classification is a way to sort typefaces into groups."}
    ]},
    {id:"d1u5-q03", lesson:"d1u5-l1", level:1, q:"Which weight number is usually called Regular?", options:[
      {t:"100", why:"100 is Thin."},
@@ -2462,477 +2462,477 @@ ICA.addUnit({
      {t:"900", why:"900 is Black or Heavy."}
    ]},
    {id:"d1u5-q04", lesson:"d1u5-l1", level:2, q:"What is the difference between a true italic and an oblique?", options:[
-     {t:"An italic has new, handwriting-based shapes; an oblique is just slanted", ok:true, why:"Shape change is the mark of a true italic."},
-     {t:"An italic is bolder; an oblique is lighter", why:"Both concern slope, not weight."},
-     {t:"An italic is used only for sans serif typefaces, and an oblique only for serifs", why:"It is often the other way round."},
-     {t:"There is no difference", why:"Designers clearly distinguish them."}
+     {t:"An italic has new, handwriting-based shapes; an oblique is just slanted", ok:true, why:"A true italic changes the shapes of the letters, and an oblique keeps them."},
+     {t:"An italic is bolder; an oblique is lighter", why:"Both words describe a slope, and weight is a different thing."},
+     {t:"An italic is used only for sans serif typefaces, and an oblique only for serifs", why:"It’s often the other way round: many sans serifs have obliques, and many serifs have true italics."},
+     {t:"There is no difference", why:"Designers do make a clear difference between the two."}
    ]},
    {id:"d1u5-q05", lesson:"d1u5-l1", level:3, q:"Marta’s club poster uses six typefaces, one per line. She wants it clearer without losing information. What should she try first?", options:[
-     {t:"Add a seventh typeface for the title", why:"More typefaces add noise."},
-     {t:"Make every line bold", why:"If everything is bold, nothing stands out."},
-     {t:"Make every line the same size and weight, so the poster looks calm and even", why:"That removes hierarchy."},
-     {t:"Use one family and show importance with weight, size and capitals", ok:true, why:"One family can make a clear order."}
+     {t:"Add a seventh typeface for the title", why:"One more typeface would add even more noise."},
+     {t:"Make every line bold", why:"If every line is bold, none of them stands out."},
+     {t:"Make every line the same size and weight, so the poster looks calm and even", why:"The poster would lose its hierarchy, so readers wouldn’t know what to read first."},
+     {t:"Use one family and show importance with weight, size and capitals", ok:true, why:"With one family, Marta can still show a clear order."}
    ]},
    {id:"d1u5-q06", lesson:"d1u5-l1", level:2, q:"Why do small capitals in a line like “BICYCLE REPAIR” often get extra tracking?", options:[
-     {t:"Capitals look crowded without extra space between them", ok:true, why:"Spacing helps capitals read clearly."},
-     {t:"Tracking makes capitals bolder", why:"Tracking changes spacing, not weight."},
-     {t:"Lowercase text always needs more tracking than capitals", why:"Lowercase rarely needs extra tracking."},
-     {t:"Tracking is required by law on business cards", why:"It is a design choice."}
+     {t:"Capitals look crowded without extra space between them", ok:true, why:"Extra space helps people read the capitals clearly."},
+     {t:"Tracking makes capitals bolder", why:"Tracking changes the space between letters. It doesn’t change their weight."},
+     {t:"Lowercase text always needs more tracking than capitals", why:"Lowercase text rarely needs extra tracking."},
+     {t:"Tracking is required by law on business cards", why:"No law says this. Designers choose it."}
    ]},
    {id:"d1u5-q07", lesson:"d1u5-l1", level:2, q:"Which job suits a condensed width best?", options:[
-     {t:"A long novel’s body text", why:"Condensed letters are tiring in long text."},
-     {t:"A long headline that must fit a narrow phone screen", ok:true, why:"Narrow letters fit long words into narrow spaces."},
-     {t:"A medicine dose label in small print that older readers must check carefully", why:"Condensed small text is harder to read."},
-     {t:"A child’s first reading book", why:"Young readers need open, normal-width letters."}
+     {t:"A long novel’s body text", why:"Condensed letters make your eyes tired in a long text."},
+     {t:"A long headline that must fit a narrow phone screen", ok:true, why:"Condensed letters are narrow, so long words fit into a narrow space."},
+     {t:"A medicine dose label in small print that older readers must check carefully", why:"Small text is harder to read when the letters are condensed."},
+     {t:"A child’s first reading book", why:"Young readers need open letters with a normal width."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u5-q08", lesson:"d1u5-l2", level:1, q:"Which letter has a descender?", options:[
-     {t:"g", ok:true, why:"Its tail drops below the baseline."},
-     {t:"h", why:"h has an ascender."},
-     {t:"x", why:"x stays between the baseline and the x-height."},
-     {t:"T", why:"Capitals stand on the baseline and reach the cap height."}
+     {t:"g", ok:true, why:"The tail of g goes down below the baseline."},
+     {t:"h", why:"The h has an ascender, which goes up."},
+     {t:"x", why:"The x stays between the baseline and the x-height."},
+     {t:"T", why:"Capitals like T stand on the baseline and go up to the cap height."}
    ]},
    {id:"d1u5-q09", lesson:"d1u5-l2", level:2, q:"Why can a typeface with a large x-height stay clear at small sizes?", options:[
-     {t:"Its capitals are smaller", why:"The capitals aren’t the point; the small letters are."},
-     {t:"Its small letters are bigger at the same point size", ok:true, why:"Most text is lowercase, so bigger small letters read better."},
-     {t:"It always has serifs, which guide the eye along each line of text", why:"x-height and serifs are separate features."},
-     {t:"It uses thinner strokes", why:"Thin strokes usually make small text weaker."}
+     {t:"Its capitals are smaller", why:"The size of the capitals doesn’t matter much here, because most letters in a text aren’t capitals."},
+     {t:"Its small letters are bigger at the same point size", ok:true, why:"Most of a text is lowercase, so it’s easier to read when the small letters are bigger."},
+     {t:"It always has serifs, which guide the eye along each line of text", why:"A typeface can have a large x-height with or without serifs."},
+     {t:"It uses thinner strokes", why:"Thin strokes usually make small text harder to read."}
    ]},
    {id:"d1u5-q10", lesson:"d1u5-l2", level:1, q:"What is the counter of a letter?", options:[
-     {t:"The curved stroke that goes all the way around a space inside a letter", why:"That is the bowl."},
-     {t:"The main upright stroke", why:"That is the stem."},
-     {t:"The space inside a letter, closed or partly open", ok:true, why:"The counter is the space, as in o or c."},
-     {t:"The small stroke at the end of a main stroke", why:"That is a serif."}
+     {t:"The curved stroke that goes all the way around a space inside a letter", why:"This stroke is called the bowl."},
+     {t:"The main upright stroke", why:"This stroke is called the stem."},
+     {t:"The space inside a letter, closed or partly open", ok:true, why:"In o or c, for example, the counter is the space inside the curve."},
+     {t:"The small stroke at the end of a main stroke", why:"This small stroke is called a serif."}
    ]},
    {id:"d1u5-q11", lesson:"d1u5-l2", level:2, fig:'<svg viewBox="0 0 340 120"><path class="d-ink" d="M84 34 C76 18 30 18 28 54 C26 88 72 92 84 74" stroke-width="10" fill="none"/><path class="d-ink" d="M262 42 C254 18 210 18 208 54 C206 88 254 90 262 66" stroke-width="10" fill="none"/><text x="56" y="112" text-anchor="middle" font-weight="bold">A</text><text x="236" y="112" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two letters c. In A the gap between the two ends is wide. In B the ends curl in so the gap is narrow.", cap:"Two letters c.", q:"Which letter c has the more **open aperture**?", options:[
-     {t:"A", ok:true, why:"Its ends leave a wide opening."},
-     {t:"B", why:"B’s ends curl in, closing the aperture."},
-     {t:"They are the same", why:"The openings clearly differ."},
-     {t:"Neither has an aperture", why:"The opening of a c is its aperture."}
+     {t:"A", ok:true, why:"The ends of A leave a wide opening."},
+     {t:"B", why:"The ends of B curl in, so the aperture is more closed."},
+     {t:"They are the same", why:"Compare the openings of the two letters again. They’re clearly different."},
+     {t:"Neither has an aperture", why:"Every c has an opening, and that’s its aperture."}
    ]},
    {id:"d1u5-q12", lesson:"d1u5-l2", level:3, q:"Kofi sets the Wi-Fi password “Il1lO0” on a café sign. Customers keep typing it wrong. What is the best fix?", options:[
-     {t:"Make the letters thinner", why:"Thinner letters don’t solve look-alike shapes."},
-     {t:"Use a script typeface", why:"Script shapes are even harder to tell apart."},
-     {t:"Use a typeface with distinct I, l, 1, O and 0, or change the password", ok:true, why:"Distinct shapes, or fewer look-alikes, prevent errors."},
-     {t:"Put the whole password in capitals, so every character is the same height", why:"Capital I and number 1 can still look alike, and l becomes L, a different character."}
+     {t:"Make the letters thinner", why:"Letters that look alike still look alike when they’re thinner."},
+     {t:"Use a script typeface", why:"In a script, it’s even harder to tell these characters apart."},
+     {t:"Use a typeface with distinct I, l, 1, O and 0, or change the password", ok:true, why:"People make fewer mistakes when each character looks different or when there are no look-alikes."},
+     {t:"Put the whole password in capitals, so every character is the same height", why:"Capital I and the number 1 can still look alike. And the small l would become L, which is a different character."}
    ]},
    {id:"d1u5-q13", lesson:"d1u5-l2", level:1, q:"What is stroke contrast?", options:[
-     {t:"The color difference between the text and the background behind it", why:"That is color contrast."},
-     {t:"The difference between thick and thin parts of strokes", ok:true, why:"High contrast means hairlines next to heavy strokes."},
-     {t:"The difference between capitals and small letters", why:"That is case."},
-     {t:"How far letters are from each other", why:"That is spacing."}
+     {t:"The color difference between the text and the background behind it", why:"The difference between text and background is called color contrast."},
+     {t:"The difference between thick and thin parts of strokes", ok:true, why:"In a typeface with high contrast, you see hairlines next to heavy strokes."},
+     {t:"The difference between capitals and small letters", why:"Capitals and small letters are a question of case."},
+     {t:"How far letters are from each other", why:"The distance between letters is called spacing."}
    ]},
    {id:"d1u5-q14", lesson:"d1u5-l2", level:2, q:"A line through the thinnest parts of an o leans from top left to bottom right. What does that show?", options:[
-     {t:"Vertical stress, the pattern typical of modern serifs like Bodoni", why:"Vertical stress gives a straight up-and-down line."},
-     {t:"Angled stress, typical of old-style typefaces", ok:true, why:"The leaning thin parts come from a broad pen."},
-     {t:"No contrast", why:"There must be thick and thin parts for stress to show."},
-     {t:"A sans serif", why:"Stress can appear in many groups; this pattern is typical of old-style serifs."}
+     {t:"Vertical stress, the pattern typical of modern serifs like Bodoni", why:"With vertical stress, the line would go straight up and down."},
+     {t:"Angled stress, typical of old-style typefaces", ok:true, why:"The thin parts lean because the letter shapes come from a broad pen."},
+     {t:"No contrast", why:"The letter must have thick and thin parts. Without them, you couldn’t see any stress."},
+     {t:"A sans serif", why:"You can find stress in many groups, but this pattern isn’t typical of sans serifs."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u5-q15", lesson:"d1u5-l3", level:1, q:"What makes a typeface monospace?", options:[
-     {t:"Every character has the same width", ok:true, why:"It works like a typewriter."},
-     {t:"It has only one weight, so all its letters look equally dark", why:"Monospace is about width, not weight."},
-     {t:"It has no serifs", why:"Monospace typefaces can have serifs or not."},
-     {t:"It is used only in black", why:"Color has nothing to do with it."}
+     {t:"Every character has the same width", ok:true, why:"On a typewriter, every character also takes the same width."},
+     {t:"It has only one weight, so all its letters look equally dark", why:"“Monospace” describes the width of the characters. It doesn’t describe their weight."},
+     {t:"It has no serifs", why:"A monospace typeface can have serifs or not."},
+     {t:"It is used only in black", why:"“Monospace” has nothing to do with color."}
    ]},
    {id:"d1u5-q16", lesson:"d1u5-l3", level:2, q:"You see a sans serif whose o is a near-perfect circle and whose A is a sharp triangle. Which group is it?", options:[
-     {t:"Grotesque", why:"Grotesques have plainer, less geometric shapes."},
-     {t:"Humanist", why:"Humanist shapes remember the pen."},
-     {t:"Slab serif", why:"It has no serifs."},
-     {t:"Geometric", ok:true, why:"Circles and triangles define geometric sans serifs."}
+     {t:"Grotesque", why:"The shapes of a grotesque are plainer and less geometric."},
+     {t:"Humanist", why:"Humanist letters have shapes that remind you of a pen."},
+     {t:"Slab serif", why:"Slab serifs have serifs, and this typeface doesn’t."},
+     {t:"Geometric", ok:true, why:"Geometric sans serifs are built from circles and triangles."}
    ]},
    {id:"d1u5-q17", lesson:"d1u5-l3", level:1, q:"Where does the name “Didone” come from?", options:[
-     {t:"From two printing families, Didot and Bodoni", ok:true, why:"Vox combined their names."},
-     {t:"From a Greek word for “thin”", why:"It combines two names."},
-     {t:"From the city of Dijon", why:"It isn’t a place name."},
-     {t:"From a computer company that named its first digital typeface Didone", why:"The name is from the 1950s classification, about 1700s printers."}
+     {t:"From two printing families, Didot and Bodoni", ok:true, why:"Vox combined the names of the two families."},
+     {t:"From a Greek word for “thin”", why:"The name doesn’t come from Greek. It combines two names."},
+     {t:"From the city of Dijon", why:"“Didone” isn’t the name of a place."},
+     {t:"From a computer company that named its first digital typeface Didone", why:"The name comes from a classification of the 1950s, and it refers to printers of the 1700s."}
    ]},
    {id:"d1u5-q18", lesson:"d1u5-l3", level:2, q:"Which pair of Japanese type styles works most like serif and sans serif?", options:[
-     {t:"Naskh and Kufic", why:"Those are Arabic styles."},
-     {t:"Mincho and Gothic", ok:true, why:"Mincho has brush-shaped stroke ends like a serif; Gothic has even strokes like a sans."},
-     {t:"Roman and italic", why:"Those are Latin styles."},
-     {t:"Thuluth and Nastaliq", why:"Those are Arabic calligraphic styles."}
+     {t:"Naskh and Kufic", why:"Naskh and Kufic are Arabic styles."},
+     {t:"Mincho and Gothic", ok:true, why:"Mincho has brush-shaped ends on its strokes, a bit like serifs. Gothic has even strokes, like a sans serif."},
+     {t:"Roman and italic", why:"Roman and italic are styles of Latin type."},
+     {t:"Thuluth and Nastaliq", why:"Thuluth and Nastaliq are styles of Arabic calligraphy."}
    ]},
    {id:"d1u5-q19", lesson:"d1u5-l3", level:3, q:"Lena’s manager wants a long annual report in a script typeface “to look friendly”. What is the best advice?", options:[
-     {t:"Agree: scripts read well in long text", why:"Scripts tire the eye in paragraphs."},
-     {t:"Use the script for the body text and a plain sans serif for the title", why:"That puts the hardest type where most reading happens."},
-     {t:"Use a clear text typeface, and the script at most for the title", ok:true, why:"Keep scripts for a few words."},
-     {t:"Use blackletter instead", why:"Blackletter is even harder for long modern text."}
+     {t:"Agree: scripts read well in long text", why:"Whole paragraphs in a script make your eyes tired."},
+     {t:"Use the script for the body text and a plain sans serif for the title", why:"The body text is the longest part, so people would have to read most of the report in the hardest typeface."},
+     {t:"Use a clear text typeface, and the script at most for the title", ok:true, why:"A script works well for a few words, but a long report needs clear type."},
+     {t:"Use blackletter instead", why:"Blackletter is even harder to read in a long modern text."}
    ]},
    {id:"d1u5-q20", lesson:"d1u5-l3", level:2, q:"Why did ATypI withdraw its support for the Vox-ATypI classification in 2021?", options:[
-     {t:"It was too new to trust", why:"It dated from the 1950s and 1960s."},
-     {t:"Typeface groups are illegal in some countries", why:"That isn’t true."},
-     {t:"It had too many sans serif groups", why:"The problem was its narrow scope."},
-     {t:"It covered only Latin type", ok:true, why:"That was the reason the board gave."}
+     {t:"It was too new to trust", why:"The classification wasn’t new. It came from the 1950s and 1960s."},
+     {t:"Typeface groups are illegal in some countries", why:"Typeface groups aren’t illegal anywhere."},
+     {t:"It had too many sans serif groups", why:"The number of sans serif groups wasn’t the problem."},
+     {t:"It covered only Latin type", ok:true, why:"The board of ATypI gave this reason."}
    ]},
    {id:"d1u5-q21", lesson:"d1u5-l3", level:2, fig:'<svg viewBox="0 0 340 110"><rect class="d-inkf" x="140" y="20" width="7.8" height="60"/><rect class="d-inkf" x="176.6" y="20" width="7.8" height="60"/><rect class="d-inkf" x="147.8" y="45.5" width="28.8" height="6.6"/><rect class="d-inkf" x="134" y="20" width="19.8" height="6"/><rect class="d-inkf" x="134" y="74" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="20" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="74" width="19.8" height="6"/><text class="s" x="170" y="104" text-anchor="middle">A capital H from one typeface</text></svg>', alt:"A capital H with thick block-shaped serifs as heavy as its strokes, and even stroke thickness.", cap:"One letter H.", q:"This letter is from a slab serif. Which description fits a slab serif?", options:[
-     {t:"Heavy, block-shaped serifs and little stroke contrast", ok:true, why:"That is the slab look."},
-     {t:"Hair-thin serifs and upright stress", why:"That is a Didone."},
-     {t:"No serifs and open apertures", why:"That is a humanist sans."},
-     {t:"Joined letters that flow like handwriting with a brush or pen", why:"That is a script."}
+     {t:"Heavy, block-shaped serifs and little stroke contrast", ok:true, why:"Heavy blocks at the ends of the strokes are typical of a slab serif."},
+     {t:"Hair-thin serifs and upright stress", why:"This describes a Didone."},
+     {t:"No serifs and open apertures", why:"This describes a humanist sans."},
+     {t:"Joined letters that flow like handwriting with a brush or pen", why:"This describes a script."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u5-q22", lesson:"d1u5-l4", level:1, q:"Most of our lowercase letters follow the shapes of which book hand?", options:[
-     {t:"Blackletter", why:"Blackletter was later and darker; roman lowercase came from the earlier round hand."},
-     {t:"Carolingian minuscule, from around 800", ok:true, why:"Humanists revived it in the 1400s."},
-     {t:"The capital letters carved on Roman stone inscriptions", why:"Those are capitals."},
-     {t:"Typewriter type", why:"Typewriters came much later."}
+     {t:"Blackletter", why:"Blackletter came later and was darker. Our lowercase letters come from an earlier, rounder hand."},
+     {t:"Carolingian minuscule, from around 800", ok:true, why:"The humanists used this hand again in the 1400s."},
+     {t:"The capital letters carved on Roman stone inscriptions", why:"The letters on those stones are capitals, so they can’t be the source of our lowercase."},
+     {t:"Typewriter type", why:"Typewriters came much later than lowercase letters."}
    ]},
    {id:"d1u5-q23", lesson:"d1u5-l4", level:2, q:"What did a punchcutter make?", options:[
-     {t:"The paper for books", why:"Papermakers made paper."},
-     {t:"A steel punch with a letter carved backward on its end", ok:true, why:"Punchcutting was the first step of metal type."},
-     {t:"Large wooden letters for printing posters, cut by machine", why:"That was wood type, cut differently."},
-     {t:"Film negatives of letters", why:"That was phototypesetting."}
+     {t:"The paper for books", why:"Making paper was the job of a papermaker."},
+     {t:"A steel punch with a letter carved backward on its end", ok:true, why:"Making the punch was the first step of metal type."},
+     {t:"Large wooden letters for printing posters, cut by machine", why:"Machines cut the large letters of wood type. That was a different process."},
+     {t:"Film negatives of letters", why:"Film negatives were used in phototypesetting, much later than punches."}
    ]},
    {id:"d1u5-q24", lesson:"d1u5-l4", level:2, q:"How did the pointed pen change letter shapes?", options:[
-     {t:"Pressure spread the nib, giving upright stress and high contrast", ok:true, why:"That shaped modern serifs."},
-     {t:"It made all strokes the same thickness", why:"It made strong thick and thin strokes."},
-     {t:"It added slab serifs", why:"Slabs came from poster printing."},
+     {t:"Pressure spread the nib, giving upright stress and high contrast", ok:true, why:"These strokes shaped the modern serifs."},
+     {t:"It made all strokes the same thickness", why:"The pointed pen made the strokes very different: some thick and some thin."},
+     {t:"It added slab serifs", why:"Slab serifs came from the printing of posters."},
      {t:"It created the first sans serif typeface, later used on English posters", why:"The first sans serif came from a type foundry around 1816."}
    ]},
    {id:"d1u5-q25", lesson:"d1u5-l4", level:1, q:"In which country was *Jikji*, the oldest surviving book printed with metal movable type, made in 1377?", options:[
-     {t:"Germany", why:"Gutenberg’s work came later, around 1450."},
-     {t:"Italy", why:"Italian printing began in the 1460s."},
-     {t:"Korea", ok:true, why:"It was printed at a temple in Cheongju."},
-     {t:"England", why:"English printing began in the 1470s."}
+     {t:"Germany", why:"Gutenberg worked in Germany later, around 1450."},
+     {t:"Italy", why:"In Italy, printing began in the 1460s."},
+     {t:"Korea", ok:true, why:"*Jikji* was printed at a temple in Cheongju."},
+     {t:"England", why:"In England, printing began in the 1470s."}
    ]},
    {id:"d1u5-q26", lesson:"d1u5-l4", level:2, q:"Why were Verdana and Georgia (1996) given large x-heights and open shapes?", options:[
-     {t:"To look like Roman capitals", why:"They are screen typefaces with lowercase."},
-     {t:"To save ink on printers", why:"They were designed for screens."},
-     {t:"To stay clear on coarse screens with few pixels per letter", ok:true, why:"Matthew Carter designed them for screens."},
-     {t:"Because all outline fonts of the 1990s had to be wide and loosely spaced", why:"Outline fonts can have any proportions."}
+     {t:"To look like Roman capitals", why:"Verdana and Georgia are screen typefaces, and they have lowercase letters too."},
+     {t:"To save ink on printers", why:"Verdana and Georgia were designed for screens, so ink wasn’t the reason."},
+     {t:"To stay clear on coarse screens with few pixels per letter", ok:true, why:"Matthew Carter designed both typefaces for the screens of that time."},
+     {t:"Because all outline fonts of the 1990s had to be wide and loosely spaced", why:"Outline fonts can have any proportions, so nobody had to make them wide."}
    ]},
    {id:"d1u5-q27", lesson:"d1u5-l4", level:3, q:"Sami says, “Gutenberg invented printing with movable type.” What is the most accurate correction?", options:[
-     {t:"Gutenberg made a new system; movable type was older in China and Korea", ok:true, why:"Bi Sheng’s clay type and Korean metal type came first."},
-     {t:"Gutenberg only invented paper; printing with type came much later, in the 1600s", why:"Paper came from China much earlier."},
-     {t:"Printing began in the 1800s with posters", why:"Printing is centuries older."},
-     {t:"There is nothing to correct", why:"The claim leaves out East Asian movable type."}
+     {t:"Gutenberg made a new system; movable type was older in China and Korea", ok:true, why:"Bi Sheng’s clay type and Korean metal type came before Gutenberg."},
+     {t:"Gutenberg only invented paper; printing with type came much later, in the 1600s", why:"Paper came from China, much earlier."},
+     {t:"Printing began in the 1800s with posters", why:"Printing is centuries older than that."},
+     {t:"There is nothing to correct", why:"Sami’s sentence leaves out the movable type of East Asia."}
    ]},
    {id:"d1u5-q28", lesson:"d1u5-l4", level:2, fig:'<svg viewBox="0 0 340 120"><g transform="translate(40 14)"><path class="d-inkf" d="M16 0 H48 V8 H16 Z M8 8 H16 V16 H8 Z M0 16 H8 V56 H0 Z M8 56 H16 V64 H8 Z M16 64 H48 V72 H16 Z"/></g><path class="d-ink" d="M300 26 C288 8 236 8 234 50 C232 92 288 94 300 76" stroke-width="10" fill="none"/><text class="s" x="66" y="108" text-anchor="middle">bitmap, enlarged</text><text class="s" x="268" y="108" text-anchor="middle">outline, enlarged</text></svg>', alt:"Left, an enlarged bitmap letter c with visible square steps along its curve. Right, an enlarged outline letter c with a smooth curve.", cap:"The same letter enlarged in two kinds of font.", q:"What is the main advantage of an outline font over a bitmap font?", options:[
-     {t:"It uses no file space", why:"Outline fonts are files too."},
-     {t:"It describes curves, so letters stay smooth at any size", ok:true, why:"Bitmaps show steps when enlarged."},
-     {t:"It can show only one size", why:"That is a limit of bitmap fonts."},
-     {t:"It works only on paper, so it can’t be used on screens at all", why:"Outline fonts work on screens and paper."}
+     {t:"It uses no file space", why:"An outline font is also a file, so it uses space too."},
+     {t:"It describes curves, so letters stay smooth at any size", ok:true, why:"If you enlarge a bitmap, you see steps. An outline stays smooth."},
+     {t:"It can show only one size", why:"Bitmap fonts are the ones that are limited to one size."},
+     {t:"It works only on paper, so it can’t be used on screens at all", why:"Outline fonts work on screens as well as on paper."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u5-q29", lesson:"d1u5-l5", level:1, q:"What is a glyph?", options:[
-     {t:"A type of paper", why:"It is part of a font."},
-     {t:"A font license", why:"It is a shape in a font."},
-     {t:"A group of related typefaces that share one skeleton and one name", why:"That describes a type family, not a glyph."},
-     {t:"One drawn shape in a font, such as a letter, number or symbol", ok:true, why:"Each character a font can draw is a glyph."}
+     {t:"A type of paper", why:"A glyph has nothing to do with paper. It’s part of a font."},
+     {t:"A font license", why:"A license gives you permission to use a font. A glyph is something inside the font."},
+     {t:"A group of related typefaces that share one skeleton and one name", why:"This describes a type family."},
+     {t:"One drawn shape in a font, such as a letter, number or symbol", ok:true, why:"Every character that a font can draw is a glyph."}
    ]},
    {id:"d1u5-q30", lesson:"d1u5-l5", level:2, q:"What should you do before choosing a typeface for a menu in several languages?", options:[
-     {t:"Type the real dish names, with their accents, in each candidate", ok:true, why:"Real text reveals missing glyphs."},
-     {t:"Pick the typeface with the shortest name", why:"Names say nothing about coverage."},
-     {t:"Choose any typeface now and fix any missing letters later in the printing", why:"Missing glyphs can force a late change of typeface."},
-     {t:"Remove all accents to be safe", why:"Accents are part of correct spelling."}
+     {t:"Type the real dish names, with their accents, in each candidate", ok:true, why:"When you type the real names, you see whether any glyphs are missing."},
+     {t:"Pick the typeface with the shortest name", why:"The name of a typeface doesn’t tell you which characters it has."},
+     {t:"Choose any typeface now and fix any missing letters later in the printing", why:"If glyphs are missing, you may have to change the typeface very late."},
+     {t:"Remove all accents to be safe", why:"The accents are part of the correct spelling, so you can’t leave them out."}
    ]},
    {id:"d1u5-q31", lesson:"d1u5-l5", level:2, q:"Which job is a **display** job?", options:[
-     {t:"A 20-page user manual", why:"Long reading needs a text typeface."},
-     {t:"A three-word sign above a store", ok:true, why:"A few large words suit a display typeface."},
-     {t:"An online news article", why:"Paragraphs need text type."},
-     {t:"A list of ingredients on a package", why:"Small text needs a clear text typeface."}
+     {t:"A 20-page user manual", why:"People read many pages in a manual, so it needs a text typeface."},
+     {t:"A three-word sign above a store", ok:true, why:"A store sign has only a few large words, so a display typeface works well."},
+     {t:"An online news article", why:"An article has whole paragraphs, so it needs a text typeface."},
+     {t:"A list of ingredients on a package", why:"The ingredients are in small letters, so they need a clear text typeface."}
    ]},
    {id:"d1u5-q32", lesson:"d1u5-l5", level:3, q:"Priya chooses a beautiful typeface for a long report, then finds it has no italic, and the report needs italics for book titles. What is the best decision?", options:[
-     {t:"Use the app’s slant button", why:"Fake slants look clumsy."},
-     {t:"Underline the titles in red", why:"That is unusual and distracting."},
-     {t:"Choose a family that has a real italic", ok:true, why:"The family must have the styles the job needs."},
-     {t:"Set the titles in a script typeface so that they stand out clearly", why:"A third, clashing typeface hurts readability."}
+     {t:"Use the app’s slant button", why:"A slant from the app is fake, and it looks clumsy."},
+     {t:"Underline the titles in red", why:"Red lines are unusual for titles, and they distract readers."},
+     {t:"Choose a family that has a real italic", ok:true, why:"The report needs italics, so the family must have them."},
+     {t:"Set the titles in a script typeface so that they stand out clearly", why:"A script would clash with the typeface of the report and make it harder to read."}
    ]},
    {id:"d1u5-q33", lesson:"d1u5-l5", level:2, q:"Why are tabular figures useful in a train schedule?", options:[
-     {t:"They are larger than other numbers", why:"Their size is the same; their widths are equal."},
-     {t:"All digits have the same width, so times line up in columns", ok:true, why:"Equal widths keep the columns straight."},
-     {t:"They are always bold", why:"They come in any weight."},
-     {t:"They exist only in monospace typefaces, so the whole schedule must be mono", why:"Many proportional typefaces include tabular figures."}
+     {t:"They are larger than other numbers", why:"Tabular figures aren’t larger than other numbers."},
+     {t:"All digits have the same width, so times line up in columns", ok:true, why:"The equal widths keep the columns straight."},
+     {t:"They are always bold", why:"Tabular figures come in any weight."},
+     {t:"They exist only in monospace typefaces, so the whole schedule must be mono", why:"Many proportional typefaces have tabular figures too."}
    ]},
    {id:"d1u5-q34", lesson:"d1u5-l5", level:2, q:"What is a fair point about system fonts on a website?", options:[
-     {t:"They must be downloaded first", why:"They are already on the device."},
-     {t:"They look exactly the same on every phone, tablet and computer in the world", why:"Each system has its own fonts."},
-     {t:"They load instantly, but different devices show different fonts", ok:true, why:"That is the trade-off."},
-     {t:"They are never allowed on websites", why:"They are commonly used."}
+     {t:"They must be downloaded first", why:"System fonts are already on the device, so nobody has to download them."},
+     {t:"They look exactly the same on every phone, tablet and computer in the world", why:"Each system has its own fonts, so the page looks different."},
+     {t:"They load instantly, but different devices show different fonts", ok:true, why:"You save the download, but you can’t control which font people see."},
+     {t:"They are never allowed on websites", why:"Many websites use system fonts."}
    ]},
    {id:"d1u5-q35", lesson:"d1u5-l5", level:3, q:"A city wants a typeface for bus stop signs read from several meters away, often at night. Which features should Tomás look for?", options:[
-     {t:"Hair-thin lines for elegance", why:"Thin lines vanish at a distance."},
-     {t:"A joined script, which feels warm and welcoming to people waiting at night", why:"Scripts are slow to read at a distance."},
-     {t:"A very light weight", why:"Light strokes are hard to see."},
-     {t:"Sturdy strokes, open shapes and distinct characters", ok:true, why:"Distance and darkness need sturdy, clear letters."}
+     {t:"Hair-thin lines for elegance", why:"Thin lines disappear when you look from a distance."},
+     {t:"A joined script, which feels warm and welcoming to people waiting at night", why:"People need a long time to read a script from a distance."},
+     {t:"A very light weight", why:"Light strokes are hard to see, especially at night."},
+     {t:"Sturdy strokes, open shapes and distinct characters", ok:true, why:"People read the signs from a distance and in the dark, so the letters must be sturdy and clear."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u5-q36", lesson:"d1u5-l6", level:1, q:"In type pairing, what does conflict mean?", options:[
-     {t:"Two typefaces that are similar but not the same", ok:true, why:"Near-matches look like mistakes."},
-     {t:"Two typefaces from very different groups", why:"That is contrast."},
-     {t:"One family used for everything, with headings in a heavier weight", why:"That is concord."},
-     {t:"Two typefaces by the same designer", why:"Those often pair well."}
+     {t:"Two typefaces that are similar but not the same", ok:true, why:"If two typefaces are almost the same, the difference looks like a mistake."},
+     {t:"Two typefaces from very different groups", why:"Two very different typefaces make contrast."},
+     {t:"One family used for everything, with headings in a heavier weight", why:"One family for everything makes concord."},
+     {t:"Two typefaces by the same designer", why:"Two typefaces by the same designer often go well together."}
    ]},
    {id:"d1u5-q37", lesson:"d1u5-l6", level:2, q:"Which pair is most likely to work for a magazine article?", options:[
-     {t:"Two different scripts", why:"Two scripts compete."},
-     {t:"Two plain grotesque sans serifs from different families, for a neutral look", why:"That is conflict."},
-     {t:"Two display typefaces", why:"Two loud faces compete."},
-     {t:"A modern serif for headings and a humanist sans for body text", ok:true, why:"The two typefaces contrast clearly, and each has a clear role."}
+     {t:"Two different scripts", why:"Two scripts compete with each other for attention."},
+     {t:"Two plain grotesque sans serifs from different families, for a neutral look", why:"The two sans serifs are similar but not the same, so they conflict."},
+     {t:"Two display typefaces", why:"Both typefaces are loud, so they compete with each other."},
+     {t:"A modern serif for headings and a humanist sans for body text", ok:true, why:"The two typefaces contrast clearly, and each one has its own role."}
    ]},
    {id:"d1u5-q38", lesson:"d1u5-l6", level:2, q:"What does a superfamily make easier?", options:[
-     {t:"Pairing, because it has a serif and a sans drawn to match", ok:true, why:"Its serif and sans share proportions and details."},
-     {t:"Licensing, because superfamilies are always free for commercial use", why:"Licensing varies."},
-     {t:"Printing, because it uses less ink", why:"Ink use isn’t the point."},
-     {t:"Writing, because it checks spelling", why:"Fonts don’t check spelling."}
+     {t:"Pairing, because it has a serif and a sans drawn to match", ok:true, why:"The serif and the sans in a superfamily share proportions and details."},
+     {t:"Licensing, because superfamilies are always free for commercial use", why:"The license is different from one superfamily to another."},
+     {t:"Printing, because it uses less ink", why:"A superfamily doesn’t save ink."},
+     {t:"Writing, because it checks spelling", why:"A font only draws letters, so it can’t check your spelling."}
    ]},
    {id:"d1u5-q39", lesson:"d1u5-l6", level:3, q:"Hana’s tutorial uses one sans for text, a serif for headings and a monospace for code samples. Is three typefaces too many here?", options:[
-     {t:"Yes, three is always too many", why:"A third can work if its job is separate and clear."},
-     {t:"Yes, code should be in the heading serif", why:"Code needs monospace to align."},
-     {t:"No, because the monospace has a separate, clear job", ok:true, why:"Each typeface has one role."},
-     {t:"No, and she should add a script for captions too", why:"A fourth typeface without a clear job adds noise."}
+     {t:"Yes, three is always too many", why:"A third typeface can work if it has a clear job of its own."},
+     {t:"Yes, code should be in the heading serif", why:"Code needs a monospace typeface, so that the characters line up."},
+     {t:"No, because the monospace has a separate, clear job", ok:true, why:"Each of the three typefaces has one role in the tutorial."},
+     {t:"No, and she should add a script for captions too", why:"A fourth typeface without a clear job would only add noise."}
    ]},
    {id:"d1u5-q40", lesson:"d1u5-l6", level:2, q:"Why check a pair at small heading and caption sizes?", options:[
-     {t:"Small sizes change the group of a typeface", why:"The group stays the same."},
-     {t:"Fine details and thin strokes can fail at small sizes", ok:true, why:"Problems often hide at the smallest levels."},
-     {t:"Captions must always be set in a third typeface, so they need extra testing", why:"Captions usually use an existing family."},
-     {t:"It isn’t necessary", why:"Many pairs fail at small levels."}
+     {t:"Small sizes change the group of a typeface", why:"A typeface stays in the same group at every size."},
+     {t:"Fine details and thin strokes can fail at small sizes", ok:true, why:"You often don’t see a problem until the text is small."},
+     {t:"Captions must always be set in a third typeface, so they need extra testing", why:"For captions, you usually use a family that’s already in the design."},
+     {t:"It isn’t necessary", why:"Many pairs look good large but don’t work at small sizes."}
    ]},
    {id:"d1u5-q41", lesson:"d1u5-l6", level:2, q:"What helps two different typefaces look like they belong on one page?", options:[
-     {t:"Similar x-heights and a shared mood", ok:true, why:"Shared proportions and feeling unite a pair."},
-     {t:"Exactly the same letter shapes", why:"Then they would be one typeface."},
-     {t:"Opposite moods, such as playful and legal", why:"Clashing moods confuse the voice."},
-     {t:"Using both in every sentence", why:"Switching inside sentences looks messy."}
+     {t:"Similar x-heights and a shared mood", ok:true, why:"If two typefaces have similar proportions and a similar feeling, they seem to belong together."},
+     {t:"Exactly the same letter shapes", why:"If all the shapes were the same, you’d have only one typeface."},
+     {t:"Opposite moods, such as playful and legal", why:"When the moods clash, readers don’t know what feeling the page should give."},
+     {t:"Using both in every sentence", why:"A sentence looks messy when it switches between typefaces."}
    ]},
    {id:"d1u5-q42", lesson:"d1u5-l6", level:1, q:"How many typefaces cover almost every design job?", options:[
-     {t:"Five", why:"Five adds noise."},
-     {t:"Four", why:"Four is almost never needed."},
-     {t:"Three: one each for headings, body text and captions", why:"A third needs a separate job."},
-     {t:"One family or two typefaces", ok:true, why:"Most designs need no more."}
+     {t:"Five", why:"Five typefaces make a page look noisy."},
+     {t:"Four", why:"A design almost never needs four typefaces."},
+     {t:"Three: one each for headings, body text and captions", why:"A third typeface only makes sense if it has a separate job, and captions usually don’t need one."},
+     {t:"One family or two typefaces", ok:true, why:"Most designs don’t need more than that."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u5-q43", lesson:"d1u5-l7", level:1, q:"Which question is about **legibility**?", options:[
-     {t:"Can people tell the letters apart quickly and correctly?", ok:true, why:"Legibility is about letter shapes."},
-     {t:"Are the sentences short and plain?", why:"That is about the writing, part of readability."},
-     {t:"Are the lines a comfortable length for following from one to the next?", why:"That is about the setting, part of readability."},
-     {t:"Is the page beautiful?", why:"Beauty is separate from legibility."}
+     {t:"Can people tell the letters apart quickly and correctly?", ok:true, why:"Legibility is about the shapes of the letters."},
+     {t:"Are the sentences short and plain?", why:"This question is about the writing, which is part of readability."},
+     {t:"Are the lines a comfortable length for following from one to the next?", why:"This question is about how the text is set, which is part of readability."},
+     {t:"Is the page beautiful?", why:"A page can be beautiful and still have letters that people mix up."}
    ]},
    {id:"d1u5-q44", lesson:"d1u5-l7", level:2, q:"What did Arditi and Cho (2005) find about serifs?", options:[
-     {t:"Serifs made reading much faster, by about a third, in printed text", why:"They found no speed difference."},
-     {t:"Serifs made no measurable difference to reading speed", ok:true, why:"Effects were tiny at most."},
-     {t:"Sans serifs were impossible to read in print", why:"Both read at the same speed."},
-     {t:"Serifs helped only readers over 80", why:"That wasn’t a finding."}
+     {t:"Serifs made reading much faster, by about a third, in printed text", why:"Arditi and Cho didn’t find a difference in speed."},
+     {t:"Serifs made no measurable difference to reading speed", ok:true, why:"If there was an effect, it was tiny."},
+     {t:"Sans serifs were impossible to read in print", why:"People read both versions at the same speed."},
+     {t:"Serifs helped only readers over 80", why:"The study didn’t find this."}
    ]},
    {id:"d1u5-q45", lesson:"d1u5-l7", level:2, q:"According to Kevin Larson’s review, how do readers recognize words?", options:[
-     {t:"By the outline shape of the whole word", why:"That is the word-shape model, which didn’t fit the evidence."},
-     {t:"By the first letter only", why:"Readers use all the letters."},
+     {t:"By the outline shape of the whole word", why:"This is the word-shape model, and the evidence didn’t support it."},
+     {t:"By the first letter only", why:"Readers use all the letters of a word."},
      {t:"By recognizing the letters, all at once", ok:true, why:"This is called parallel letter recognition."},
-     {t:"By the length of the word only", why:"Length alone can’t tell words apart."}
+     {t:"By the length of the word only", why:"Many words have the same length, so readers need more than that."}
    ]},
    {id:"d1u5-q46", lesson:"d1u5-l7", level:3, q:"A parent asks Fatima, a librarian, for “the font that cures dyslexia”. What is the most accurate answer?", options:[
-     {t:"OpenDyslexic, which research proves works for most children with dyslexia", why:"Studies found no benefit."},
-     {t:"Comic Sans, which research proves works", why:"No good study shows it specifically helps."},
-     {t:"Any italic font", why:"Italics did worse in one eye-tracking study."},
-     {t:"No font helps much; spacing, clear letters and choice help more", ok:true, why:"That matches the research."}
+     {t:"OpenDyslexic, which research proves works for most children with dyslexia", why:"The studies didn’t find a benefit from OpenDyslexic."},
+     {t:"Comic Sans, which research proves works", why:"No good study shows that Comic Sans helps with dyslexia."},
+     {t:"Any italic font", why:"In one eye-tracking study, italics did worse."},
+     {t:"No font helps much; spacing, clear letters and choice help more", ok:true, why:"The research supports this answer."}
    ]},
    {id:"d1u5-q47", lesson:"d1u5-l7", level:2, q:"Why do most people read lowercase a little faster than long passages in capitals?", options:[
-     {t:"They practice lowercase much more", ok:true, why:"Larson explains it as a practice effect."},
-     {t:"Capitals have no counters", why:"Many capitals have counters."},
-     {t:"Lowercase letters are always larger", why:"At the same size they are smaller."},
-     {t:"Capitals are a display style only", why:"Capitals are part of every text typeface."}
+     {t:"They practice lowercase much more", ok:true, why:"Larson explains the difference as an effect of practice."},
+     {t:"Capitals have no counters", why:"Many capitals have counters, for example O and A."},
+     {t:"Lowercase letters are always larger", why:"At the same point size, lowercase letters are smaller than capitals."},
+     {t:"Capitals are a display style only", why:"Every text typeface has capitals, too."}
    ]},
    {id:"d1u5-q48", lesson:"d1u5-l7", level:2, q:"WCAG 2.2 success criterion 1.4.12 requires web pages to keep working when users increase which settings?", options:[
-     {t:"Only the font size, which readers may double without losing content", why:"Text resizing is a different criterion."},
-     {t:"Line height, paragraph spacing, letter spacing and word spacing", ok:true, why:"These are the four spacing values in the rule."},
-     {t:"Only the colors", why:"Colors are covered by other criteria."},
-     {t:"The typeface", why:"1.4.12 is about spacing."}
+     {t:"Only the font size, which readers may double without losing content", why:"Another criterion covers the size of the text."},
+     {t:"Line height, paragraph spacing, letter spacing and word spacing", ok:true, why:"The rule gives a value for each of these four kinds of spacing."},
+     {t:"Only the colors", why:"Other criteria cover colors."},
+     {t:"The typeface", why:"1.4.12 is about spacing, so it doesn’t mention the typeface."}
    ]},
    {id:"d1u5-q49", lesson:"d1u5-l7", level:2, q:"Who was Atkinson Hyperlegible designed for?", options:[
-     {t:"Fashion magazines", why:"It was designed for legibility, not fashion."},
-     {t:"Computer programmers only", why:"It isn’t a monospace."},
-     {t:"Readers with low vision", ok:true, why:"Its look-alike characters are made clearly different."},
-     {t:"Children learning to write", why:"That wasn’t its purpose."}
+     {t:"Fashion magazines", why:"Atkinson Hyperlegible was designed to be easy to read, and fashion had nothing to do with it."},
+     {t:"Computer programmers only", why:"Programmers usually need a monospace typeface, and this isn’t one."},
+     {t:"Readers with low vision", ok:true, why:"Characters that often look alike have clearly different shapes in this typeface."},
+     {t:"Children learning to write", why:"The typeface wasn’t made for learning to write."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u5-q50", lesson:"d1u5-l8", level:1, q:"What does congruence mean in typography?", options:[
-     {t:"The typeface’s personality fits the message", ok:true, why:"Voice and message match."},
-     {t:"All letters are the same width", why:"That is monospace."},
-     {t:"Two typefaces from one family, used for headings and body text", why:"That is concord."},
-     {t:"The text is aligned to a grid", why:"That is layout."}
+     {t:"The typeface’s personality fits the message", ok:true, why:"With congruence, the voice of the typeface matches the message."},
+     {t:"All letters are the same width", why:"A typeface with letters of the same width is called monospace."},
+     {t:"Two typefaces from one family, used for headings and body text", why:"Using one family for everything is called concord."},
+     {t:"The text is aligned to a grid", why:"Placing text on a grid is part of layout."}
    ]},
    {id:"d1u5-q51", lesson:"d1u5-l8", level:2, q:"What did Jordan and colleagues’ 2017 study with Arabic readers show?", options:[
-     {t:"Arabic typefaces have no personalities", why:"Each typeface got its own pattern of ratings."},
-     {t:"Typeface personalities are not limited to the Latin alphabet", ok:true, why:"Readers gave Arabic typefaces distinct profiles."},
+     {t:"Arabic typefaces have no personalities", why:"The readers gave each typeface its own pattern of ratings."},
+     {t:"Typeface personalities are not limited to the Latin alphabet", ok:true, why:"The readers described a different personality for each Arabic typeface."},
      {t:"Only Latin typefaces can be elegant", why:"The study found the opposite."},
-     {t:"Readers could not tell the 11 Arabic typefaces apart in any way", why:"They rated them differently."}
+     {t:"Readers could not tell the 11 Arabic typefaces apart in any way", why:"The readers gave the typefaces different ratings."}
    ]},
    {id:"d1u5-q52", lesson:"d1u5-l8", level:2, q:"Which feature most often makes a typeface feel elegant and fashionable?", options:[
-     {t:"Very heavy, condensed capitals", why:"Those feel loud and urgent."},
-     {t:"Even, typewriter-like strokes", why:"Those feel technical."},
-     {t:"High stroke contrast with hair-thin lines", ok:true, why:"This is the look of many fashion magazine titles."},
-     {t:"Uneven, hand-drawn letters with rough edges, like quick brush strokes", why:"Those feel casual."}
+     {t:"Very heavy, condensed capitals", why:"Heavy, condensed capitals feel loud and urgent."},
+     {t:"Even, typewriter-like strokes", why:"Typewriter-like strokes feel technical."},
+     {t:"High stroke contrast with hair-thin lines", ok:true, why:"You see high contrast like this in the titles of many fashion magazines."},
+     {t:"Uneven, hand-drawn letters with rough edges, like quick brush strokes", why:"Rough, hand-drawn letters feel casual."}
    ]},
    {id:"d1u5-q53", lesson:"d1u5-l8", level:3, q:"Dmitri designs a poster for a Russian film night and wants to write “RUSSIAN CINEMA” as “ЯUSSIAN CINEMA”. What should you tell him?", options:[
-     {t:"Good idea: it adds Russian flavor", why:"To Russian readers it reads as nonsense."},
-     {t:"Use more Cyrillic swaps, such as И for N, for an even stronger Russian look", why:"That makes it harder for everyone to read."},
-     {t:"Я is the letter “ya”; use real Cyrillic for Russian words", ok:true, why:"Faux Cyrillic turns a script into a costume."},
-     {t:"Cyrillic letters may never appear on posters", why:"Real Cyrillic used correctly is fine."}
+     {t:"Good idea: it adds Russian flavor", why:"Russian readers see a different letter there, so the word makes no sense to them."},
+     {t:"Use more Cyrillic swaps, such as И for N, for an even stronger Russian look", why:"With more swapped letters, everyone would find it harder to read."},
+     {t:"Я is the letter “ya”; use real Cyrillic for Russian words", ok:true, why:"Faux Cyrillic uses a real writing system as a costume."},
+     {t:"Cyrillic letters may never appear on posters", why:"Real Cyrillic is fine on a poster if you use it correctly."}
    ]},
    {id:"d1u5-q54", lesson:"d1u5-l8", level:2, q:"What do later studies say about Sans Forgetica, a hard-to-read typeface designed to help memory?", options:[
-     {t:"It reliably improves memory", why:"Careful studies found no reliable benefit."},
-     {t:"Careful studies found no reliable memory benefit", ok:true, why:"One 2022 paper concluded it was not effective."},
-     {t:"It is the best typeface for exams", why:"No study supports that."},
-     {t:"It improves reading speed, because the broken letters keep readers alert", why:"Hard-to-read type slows reading."}
+     {t:"It reliably improves memory", why:"Careful studies didn’t find a reliable benefit."},
+     {t:"Careful studies found no reliable memory benefit", ok:true, why:"One 2022 paper concluded that Sans Forgetica wasn’t effective."},
+     {t:"It is the best typeface for exams", why:"No study shows that it’s good for exams."},
+     {t:"It improves reading speed, because the broken letters keep readers alert", why:"People read more slowly when type is hard to read."}
    ]},
    {id:"d1u5-q55", lesson:"d1u5-l8", level:2, q:"Where should strong typeface personality usually go in a design?", options:[
-     {t:"In one place, usually the title, with calm text for the rest", ok:true, why:"Personality in one place keeps facts readable."},
-     {t:"In every line, so the whole design speaks with one strong voice", why:"Then nothing stands out and reading slows."},
-     {t:"Only in the fine print", why:"Personality in small text hurts reading."},
-     {t:"Nowhere; type should have no voice", why:"Voice is one of type’s strengths."}
+     {t:"In one place, usually the title, with calm text for the rest", ok:true, why:"If only the title has a strong personality, people can still read the facts easily."},
+     {t:"In every line, so the whole design speaks with one strong voice", why:"If every line has a strong voice, nothing stands out, and people read more slowly."},
+     {t:"Only in the fine print", why:"Small text is hard enough to read, and a strong personality makes it harder."},
+     {t:"Nowhere; type should have no voice", why:"It’s useful that type has a voice, so you don’t have to hide it."}
    ]},
    {id:"d1u5-q56", lesson:"d1u5-l8", level:2, q:"What is the main problem with “chop suey” lettering on an Asian restaurant’s sign?", options:[
-     {t:"It is too small to read", why:"Size isn’t the problem."},
-     {t:"It costs too much", why:"Cost isn’t the issue."},
-     {t:"It has too many weights", why:"Weights aren’t the issue."},
-     {t:"Many people see it as a stereotype", ok:true, why:"It turns a culture into a costume."}
+     {t:"It is too small to read", why:"People can read these signs. The problem is something else."},
+     {t:"It costs too much", why:"The price of the lettering isn’t the problem."},
+     {t:"It has too many weights", why:"The number of weights isn’t the problem."},
+     {t:"Many people see it as a stereotype", ok:true, why:"The lettering turns a culture into a costume."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u5-q57", lesson:"d1u5-l9", level:1, q:"What does a font license tell you?", options:[
-     {t:"Who may use the font, on how many devices, and for what", ok:true, why:"Licenses set the permissions."},
-     {t:"How to pronounce the font’s name and who designed each of its letters", why:"That isn’t a license’s job."},
-     {t:"Which group the typeface is in", why:"That is classification."},
-     {t:"The best size for the font", why:"That is a design choice."}
+     {t:"Who may use the font, on how many devices, and for what", ok:true, why:"A license tells you what you’re allowed to do with the font."},
+     {t:"How to pronounce the font’s name and who designed each of its letters", why:"You won’t find this information in a license."},
+     {t:"Which group the typeface is in", why:"The group of a typeface is a question of classification."},
+     {t:"The best size for the font", why:"The best size is a design choice, and a license doesn’t tell you that."}
    ]},
    {id:"d1u5-q58", lesson:"d1u5-l9", level:2, fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="8" y="8" width="324" height="96" rx="6" stroke-width="2"/><text x="22" y="36" font-weight="bold">Sunny Script</text><text x="22" y="60">FREE for personal use</text><text class="s" x="22" y="82">Commercial license: $25</text><rect class="d-sage" x="226" y="44" width="92" height="32" rx="6" stroke-width="2"/><text x="272" y="65" text-anchor="middle" font-weight="bold">Download</text><text class="s" x="170" y="124" text-anchor="middle">A font download page</text></svg>', alt:"A download page for a font called Sunny Script. It says FREE for personal use, and Commercial license: $25, with a Download button.", cap:"A font download page.", q:"A font is labeled “free for personal use”, as on this page. Which use needs a commercial license?", options:[
-     {t:"A birthday card for your friend", why:"That is personal use."},
-     {t:"A practice exercise you keep", why:"That is personal use."},
-     {t:"A logo for a paying client", ok:true, why:"Client work is commercial."},
-     {t:"A note on your own fridge", why:"That is personal use."}
+     {t:"A birthday card for your friend", why:"A card for a friend is personal use."},
+     {t:"A practice exercise you keep", why:"An exercise that you keep is personal use."},
+     {t:"A logo for a paying client", ok:true, why:"The client pays you, so this is commercial use."},
+     {t:"A note on your own fridge", why:"A note at home is personal use."}
    ]},
    {id:"d1u5-q59", lesson:"d1u5-l9", level:2, q:"Which is a rule of the SIL Open Font License 1.1?", options:[
-     {t:"You must credit the font on every poster", why:"No credit line is required."},
-     {t:"You may not sell the font files on their own", ok:true, why:"They may be sold only bundled with other software."},
-     {t:"Documents that use the font become open", why:"Documents are not affected."},
-     {t:"You may use it only for non-commercial work, such as school projects", why:"Commercial use is allowed."}
+     {t:"You must credit the font on every poster", why:"The OFL doesn’t ask for a credit line."},
+     {t:"You may not sell the font files on their own", ok:true, why:"You may only sell the font files if they’re bundled with other software."},
+     {t:"Documents that use the font become open", why:"The OFL doesn’t affect documents that use the font."},
+     {t:"You may use it only for non-commercial work, such as school projects", why:"The OFL allows commercial use."}
    ]},
    {id:"d1u5-q60", lesson:"d1u5-l9", level:2, q:"What is a Reserved Font Name?", options:[
-     {t:"A name that changed versions of the font may not use", ok:true, why:"It prevents confusion with the original."},
-     {t:"The name of the person who bought the font", why:"It is about the font’s own name."},
-     {t:"A secret name that only the designer and the foundry know about", why:"It is listed in the license."},
-     {t:"A name that must appear on every design", why:"No credit is required."}
+     {t:"A name that changed versions of the font may not use", ok:true, why:"If changed versions have another name, people don’t confuse them with the original."},
+     {t:"The name of the person who bought the font", why:"A Reserved Font Name is the name of the font, not of a buyer."},
+     {t:"A secret name that only the designer and the foundry know about", why:"The name isn’t secret, because you can read it in the license."},
+     {t:"A name that must appear on every design", why:"The OFL doesn’t ask for a credit on your designs."}
    ]},
    {id:"d1u5-q61", lesson:"d1u5-l9", level:3, q:"Oluwaseun’s client wants the brochure typeface, bought with a desktop license, on its website too. What should he do?", options:[
-     {t:"Upload the desktop font files to the website, since the client owns them", why:"Desktop licenses often don’t cover web use."},
-     {t:"Check the license; buy a web license or choose an open font", ok:true, why:"Web use is usually licensed separately."},
-     {t:"Send the font files to the client’s whole team", why:"That copies the font beyond the license."},
-     {t:"Nothing: one purchase covers all uses forever", why:"Uses are usually licensed separately."}
+     {t:"Upload the desktop font files to the website, since the client owns them", why:"Many desktop licenses don’t cover use on the web."},
+     {t:"Check the license; buy a web license or choose an open font", ok:true, why:"Use on the web usually needs a separate license."},
+     {t:"Send the font files to the client’s whole team", why:"The license doesn’t allow copies for the whole team."},
+     {t:"Nothing: one purchase covers all uses forever", why:"Each kind of use usually needs its own license."}
    ]},
    {id:"d1u5-q62", lesson:"d1u5-l9", level:2, q:"Which license do most fonts in Google Fonts use?", options:[
-     {t:"Creative Commons BY-NC", why:"Most use the OFL; some use Apache or the Ubuntu Font License."},
-     {t:"Free for personal use only", why:"Google Fonts are open fonts."},
-     {t:"A paid commercial EULA", why:"They are free and open."},
-     {t:"The SIL Open Font License", ok:true, why:"The repository’s README says most use OFL 1.1."}
+     {t:"Creative Commons BY-NC", why:"This isn’t the license that most of the fonts there use. Some have Apache or the Ubuntu Font License."},
+     {t:"Free for personal use only", why:"The fonts in Google Fonts are open fonts, so personal use isn’t the limit."},
+     {t:"A paid commercial EULA", why:"The fonts in Google Fonts are free and open."},
+     {t:"The SIL Open Font License", ok:true, why:"The README of the Google Fonts repository says that most of the fonts use OFL 1.1."}
    ]},
    {id:"d1u5-q63", lesson:"d1u5-l11", level:2, q:"Why is downloading fonts from unknown “free fonts” sites risky?", options:[
-     {t:"Some sites upload commercial fonts without the designer’s permission", ok:true, why:"The “license” may not be real."},
-     {t:"Free fonts always contain viruses that damage the computers they’re installed on", why:"Not always, though files from unknown sites are a risk."},
-     {t:"Free fonts can’t be installed", why:"They can be installed."},
-     {t:"Free fonts have no letters", why:"They have letters."}
+     {t:"Some sites upload commercial fonts without the designer’s permission", ok:true, why:"The “license” on such a site may not be real."},
+     {t:"Free fonts always contain viruses that damage the computers they’re installed on", why:"Free fonts don’t always contain viruses, but files from unknown sites are a risk."},
+     {t:"Free fonts can’t be installed", why:"You can install a free font like any other font."},
+     {t:"Free fonts have no letters", why:"Free fonts have letters like any other font."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u5-q64", lesson:"d1u5-l10", level:1, q:"What is a type audition?", options:[
-     {t:"Reading a poem aloud", why:"It is a visual comparison."},
-     {t:"Setting the real headline in several typefaces to compare them", ok:true, why:"An audition compares voices fairly."},
-     {t:"Testing how loud a printer is", why:"It isn’t about printers."},
-     {t:"Buying five fonts at once, so you have a choice for every future project", why:"It is about comparing, not buying."}
+     {t:"Reading a poem aloud", why:"In a type audition, you compare how letters look."},
+     {t:"Setting the real headline in several typefaces to compare them", ok:true, why:"When every typeface shows the same headline, you can compare their voices fairly."},
+     {t:"Testing how loud a printer is", why:"An audition is about typefaces and has nothing to do with printers."},
+     {t:"Buying five fonts at once, so you have a choice for every future project", why:"You compare typefaces in an audition, and you don’t have to buy any."}
    ]},
    {id:"d1u5-q65", lesson:"d1u5-l10", level:2, q:"In an audition, why keep the size, words and color the same?", options:[
-     {t:"So only the typeface changes, and its voice can be judged fairly", ok:true, why:"This makes the comparison fair."},
-     {t:"Because a typeface looks the same at every size, so size doesn’t matter", why:"They can be any size."},
-     {t:"To save time printing", why:"Fairness is the reason."},
-     {t:"Because clients dislike color", why:"Color isn’t the issue."}
+     {t:"So only the typeface changes, and its voice can be judged fairly", ok:true, why:"If only one thing changes, the comparison is fair."},
+     {t:"Because a typeface looks the same at every size, so size doesn’t matter", why:"The size does make a difference to how a typeface looks."},
+     {t:"To save time printing", why:"It doesn’t save printing time. You do it so that the comparison is fair."},
+     {t:"Because clients dislike color", why:"Clients may like color. That isn’t why you keep it the same."}
    ]},
    {id:"d1u5-q66", lesson:"d1u5-l10", level:3, q:"Ana tests five headline typefaces for a poetry evening. Two of three testers think her favorite looks like a sports event. What should she do?", options:[
-     {t:"Keep it; testers aren’t designers", why:"Their first impression is what the poster creates."},
-     {t:"Add the word “calm” to the headline, so readers know the mood at once", why:"Words fighting the type send mixed messages."},
-     {t:"Look again at the typeface testers chose, and audition calmer ones", ok:true, why:"The audience’s impression counts."},
-     {t:"Find new testers until one agrees", why:"That hides a real problem."}
+     {t:"Keep it; testers aren’t designers", why:"Other people will probably have the same first impression of the poster."},
+     {t:"Add the word “calm” to the headline, so readers know the mood at once", why:"If the word says “calm” but the type looks loud, people get a mixed message."},
+     {t:"Look again at the typeface testers chose, and audition calmer ones", ok:true, why:"The poster is for the audience, so their impression counts."},
+     {t:"Find new testers until one agrees", why:"If Ana only looks for someone who agrees, she hides a real problem."}
    ]},
    {id:"d1u5-q67", lesson:"d1u5-l10", level:2, q:"Which is the best first step when choosing type for a new poster?", options:[
-     {t:"Write three adjectives for how the poster should feel", ok:true, why:"The voice you need guides the audition."},
-     {t:"Pick the newest typeface on your computer", why:"Newness isn’t a reason."},
-     {t:"Choose the colors first and leave the type until everything else is done", why:"Type carries much of the voice."},
-     {t:"Use every typeface once", why:"Too many typefaces add noise."}
+     {t:"Write three adjectives for how the poster should feel", ok:true, why:"When you know the voice you need, you know which typefaces to audition."},
+     {t:"Pick the newest typeface on your computer", why:"A typeface isn’t a good choice just because it’s new."},
+     {t:"Choose the colors first and leave the type until everything else is done", why:"The type gives the poster much of its voice, so don’t leave it until the end."},
+     {t:"Use every typeface once", why:"Too many typefaces make a poster noisy."}
    ]},
    {id:"d1u5-q68", lesson:"d1u5-l12", level:2, q:"A type-only poster uses one typeface in italic for every line, all at a similar size. What is the main problem?", options:[
-     {t:"Italic can’t be printed", why:"It prints fine."},
-     {t:"Nothing stands out, and italic everywhere is slower to read", ok:true, why:"Personality and emphasis need contrast and restraint."},
-     {t:"It uses too many typefaces", why:"It uses only one."},
-     {t:"Posters may not use italic, because it can’t be read from far away", why:"Italic is allowed; overuse is the problem."}
+     {t:"Italic can’t be printed", why:"Italic prints as well as any other style."},
+     {t:"Nothing stands out, and italic everywhere is slower to read", ok:true, why:"Emphasis only works when most of the text is plain."},
+     {t:"It uses too many typefaces", why:"The poster uses only one typeface."},
+     {t:"Posters may not use italic, because it can’t be read from far away", why:"You may use italic on a poster. The problem is using too much of it."}
    ]},
    {id:"d1u5-q69", lesson:"d1u5-l12", level:2, q:"Which topic is covered in Unit 6 rather than in this unit?", options:[
-     {t:"The difference between typeface and font", why:"That is lesson 1 of this unit."},
-     {t:"Line spacing and line length", ok:true, why:"Setting text is Unit 6."},
-     {t:"Font licenses", why:"That is lessons 9 and 10 of this unit."},
-     {t:"Typeface groups", why:"That is lesson 3 of this unit."}
+     {t:"The difference between typeface and font", why:"You learned about typefaces and fonts in lesson 1 of this unit."},
+     {t:"Line spacing and line length", ok:true, why:"Unit 6 is about setting text, and that includes line spacing and line length."},
+     {t:"Font licenses", why:"Lessons 9 and 10 of this unit cover font licenses."},
+     {t:"Typeface groups", why:"Lesson 3 of this unit covers the typeface groups."}
    ]},
    {id:"d1u5-q70", lesson:"d1u5-l12", level:2, q:"Your final poster uses EB Garamond for the title and Open Sans for the facts. Can you hand it to a paying client?", options:[
-     {t:"No, open fonts are for personal use only", why:"Open fonts allow commercial use."},
-     {t:"Only if you credit both fonts and their designers on the poster itself", why:"The OFL doesn’t require a credit."},
-     {t:"Only after buying a commercial license", why:"The OFL already allows it."},
-     {t:"Yes, both use the SIL Open Font License, which allows commercial use", ok:true, why:"All Design Lab fonts are OFL."}
+     {t:"No, open fonts are for personal use only", why:"Open fonts allow commercial use too."},
+     {t:"Only if you credit both fonts and their designers on the poster itself", why:"The OFL doesn’t ask you to credit the fonts."},
+     {t:"Only after buying a commercial license", why:"You don’t need another license, because the OFL already allows it."},
+     {t:"Yes, both use the SIL Open Font License, which allows commercial use", ok:true, why:"All the fonts in the Design Lab have this license."}
    ]},
    /* ---- Lesson 11 (shown as lesson 10) ---- */
    {id:"d1u5-q71", lesson:"d1u5-l11", level:1, q:"Which source is the most trustworthy for an open font?", options:[
-     {t:"A forum post with a download link", why:"You can’t tell where the file came from."},
-     {t:"The designer’s or foundry’s own page", ok:true, why:"The real source gives the real license."},
-     {t:"A file shared in a group chat", why:"It comes with no license and no source."},
-     {t:"A site that names no designer but promises “100% free”", why:"No designer and no license is a warning sign."}
+     {t:"A forum post with a download link", why:"You can’t tell where a file in a forum post came from."},
+     {t:"The designer’s or foundry’s own page", ok:true, why:"The people who made the font can give you the real license."},
+     {t:"A file shared in a group chat", why:"A file from a group chat comes without a license or a source."},
+     {t:"A site that names no designer but promises “100% free”", why:"When a site shows no designer and no license, that’s a warning sign."}
    ]},
    {id:"d1u5-q72", lesson:"d1u5-l11", level:2, q:"You test a free font with a client’s real text, and an empty box appears where “ñ” should be. What does that mean?", options:[
-     {t:"The license forbids Spanish words", why:"Licenses don’t limit languages."},
-     {t:"The text is set too small for that letter to show", why:"Size doesn’t remove letters."},
-     {t:"The font has no ñ, so it fails this job", ok:true, why:"A missing character can’t be fixed by settings."},
-     {t:"The screen needs to be cleaned", why:"The box comes from the font, not the screen."}
+     {t:"The license forbids Spanish words", why:"A license doesn’t limit which languages you can write."},
+     {t:"The text is set too small for that letter to show", why:"Letters don’t disappear when the text is small."},
+     {t:"The font has no ñ, so it fails this job", ok:true, why:"If the character isn’t in the font, you can’t fix that in the settings."},
+     {t:"The screen needs to be cleaned", why:"The box comes from the font, so cleaning the screen won’t help."}
    ]},
    {id:"d1u5-q73", lesson:"d1u5-l11", level:2, q:"Why test a free font with the job’s real text, not only its sample sentence?", options:[
-     {t:"Real names, accents, numbers and symbols can show missing or poor characters", ok:true, why:"Sample sentences often avoid the hard characters."},
-     {t:"Sample sentences are protected by the license", why:"That isn’t the reason."},
-     {t:"Real text makes the font load faster", why:"Speed isn’t the point of the test."},
-     {t:"The sample sentence is always in a different typeface", why:"It is the same typeface; it just hides problems."}
+     {t:"Real names, accents, numbers and symbols can show missing or poor characters", ok:true, why:"A sample sentence often leaves out the difficult characters."},
+     {t:"Sample sentences are protected by the license", why:"The license isn’t the reason for the test."},
+     {t:"Real text makes the font load faster", why:"The font doesn’t load faster, and speed isn’t what you’re testing."},
+     {t:"The sample sentence is always in a different typeface", why:"The sample is in the same typeface, but it may hide problems."}
    ]},
    {id:"d1u5-q74", lesson:"d1u5-l11", level:1, q:"What should a project’s fonts folder contain?", options:[
-     {t:"Only the font files, so the folder stays small", why:"Without the license, nobody can check the permission later."},
-     {t:"Screenshots of the font’s website", why:"Screenshots are not the license."},
-     {t:"The font files, their license file and a short note on where they came from", ok:true, why:"It holds everything needed to use and check the font later."},
-     {t:"Every font on your computer, just in case", why:"Keep only the fonts the project uses."}
+     {t:"Only the font files, so the folder stays small", why:"If the license isn’t there, nobody can check the permission later."},
+     {t:"Screenshots of the font’s website", why:"A screenshot of the website doesn’t replace the license."},
+     {t:"The font files, their license file and a short note on where they came from", ok:true, why:"With these three things, you can use the font later and check what’s allowed."},
+     {t:"Every font on your computer, just in case", why:"Keep only the fonts that the project uses."}
    ]},
    {id:"d1u5-q75", lesson:"d1u5-l11", level:3, q:"A client asks for the commercial font files you bought for their brochure. What should you do?", options:[
-     {t:"Send the files; you paid for them", why:"Most commercial licenses don’t let you pass the files on."},
-     {t:"Rename the files and send them", why:"Renaming doesn’t change the license."},
+     {t:"Send the files; you paid for them", why:"Most commercial licenses don’t let you pass the files on to others."},
+     {t:"Rename the files and send them", why:"The same license still applies when a file has a new name."},
      {t:"Explain that the client usually needs their own license, or suggest an open font", ok:true, why:"Each user of a commercial font usually needs a license."},
-     {t:"Send a screenshot of the letters instead", why:"A picture of letters can’t be used as a font."}
+     {t:"Send a screenshot of the letters instead", why:"The client can’t type with a picture of the letters."}
    ]},
    /* ---- Lesson 10 (shown as lesson 11) ---- */
    {id:"d1u5-q76", lesson:"d1u5-l10", level:2, q:"In an audition, a typeface feels wrong for a picnic but perfect for a fashion show. What does this show?", options:[
-     {t:"The typeface is badly designed", why:"It works well for the right job."},
-     {t:"A typeface fits a job or it doesn’t; it isn’t good or bad on its own", ok:true, why:"Fit depends on the message and the audience."},
-     {t:"Audition results can’t be trusted", why:"The audition did its job: it showed the fit."},
-     {t:"Fashion shows and picnics should use the same typeface", why:"Different events need different voices."}
+     {t:"The typeface is badly designed", why:"The typeface isn’t badly designed, because it works well for the right job."},
+     {t:"A typeface fits a job or it doesn’t; it isn’t good or bad on its own", ok:true, why:"Whether it fits depends on the message and the audience."},
+     {t:"Audition results can’t be trusted", why:"The audition worked: it showed you where the typeface fits."},
+     {t:"Fashion shows and picnics should use the same typeface", why:"A fashion show and a picnic need different voices."}
    ]},
    {id:"d1u5-q77", lesson:"d1u5-l10", level:2, q:"You show your audition page to testers. What should you ask first?", options:[
-     {t:"“Which one do you like best?”", why:"Ask about the event first, before taste."},
-     {t:"“What kind of event do you think each one is?”", ok:true, why:"Ask before you tell them the event, so their first impression is honest."},
-     {t:"“Isn’t the third one perfect for a calm festival?”", why:"That question leads them to your answer."},
-     {t:"“Which typeface groups are these?”", why:"Testers don’t need to know the groups."}
+     {t:"“Which one do you like best?”", why:"Taste can come later. First ask what event the poster makes them think of."},
+     {t:"“What kind of event do you think each one is?”", ok:true, why:"Ask this before you tell them what the event is, so that you get their real first impression."},
+     {t:"“Isn’t the third one perfect for a calm festival?”", why:"The question already tells the testers what you want to hear."},
+     {t:"“Which typeface groups are these?”", why:"Your testers don’t need to know anything about typeface groups."}
    ]},
    /* ---- Lesson 12 ---- */
    {id:"d1u5-q78", lesson:"d1u5-l12", level:1, q:"A plan sets the title at 64 pt, the day, time and place at 16 pt bold, and the extra line at 12 pt. What does this create?", options:[
-     {t:"Three clear levels of hierarchy", ok:true, why:"Big, middle and small sizes give an order of reading."},
-     {t:"A pairing of three typefaces", why:"Sizes are not typefaces."},
+     {t:"Three clear levels of hierarchy", ok:true, why:"The three sizes show readers what to read first, second and third."},
+     {t:"A pairing of three typefaces", why:"The plan has three sizes, and a size isn’t a typeface."},
      {t:"A text that is too small everywhere", why:"Only the extra line is small."},
-     {t:"Concord between the title and the facts", why:"Concord is about typefaces, not sizes."}
+     {t:"Concord between the title and the facts", why:"Concord is about typefaces, so different sizes don’t create it."}
    ]},
    {id:"d1u5-q79", lesson:"d1u5-l12", level:2, q:"Which note about your two posters shows the most learning?", options:[
-     {t:"“The second one is prettier.”", why:"It doesn’t say what changed or why."},
-     {t:"“I used more colors this time.”", why:"It doesn’t talk about the type choices."},
-     {t:"“I spent twice as long on the second one.”", why:"Time isn’t the same as a better choice."},
-     {t:"“I used one family this time, and made the title much heavier so it reads first.”", ok:true, why:"It names the change and the reason for it."}
+     {t:"“The second one is prettier.”", why:"“Prettier” doesn’t say what changed or why."},
+     {t:"“I used more colors this time.”", why:"The note doesn’t say anything about the type."},
+     {t:"“I spent twice as long on the second one.”", why:"More time doesn’t always lead to a better choice."},
+     {t:"“I used one family this time, and made the title much heavier so it reads first.”", ok:true, why:"The note says what changed and why."}
    ]},
    {id:"d1u5-q80", lesson:"d1u5-l12", level:2, q:"Before you finish your final poster, how should you check the extra line “Ages 10 and up · Free entry · Hot chocolate”?", options:[
-     {t:"Read it at its real size: is it still easy to read?", ok:true, why:"Small text is where legibility problems hide."},
-     {t:"Make it as large as the title", why:"Then the hierarchy is lost."},
-     {t:"Remove it, because small lines don’t matter", why:"Every fact from the brief must stay."},
+     {t:"Read it at its real size: is it still easy to read?", ok:true, why:"It’s easy to miss that a small text is hard to read, so check it at its real size."},
+     {t:"Make it as large as the title", why:"If the extra line is as large as the title, the hierarchy is lost."},
+     {t:"Remove it, because small lines don’t matter", why:"Every fact from the brief has to stay on the poster."},
      {t:"Set it in a script to add personality", why:"Scripts are hard to read at small sizes."}
    ]}
   ]

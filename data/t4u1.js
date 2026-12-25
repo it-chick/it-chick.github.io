@@ -111,51 +111,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u1-l1-x1", type:"sort", q:"Is each activity everyday research (finding out what is already known) or systematic research (making new knowledge that others can check)?", buckets:["Everyday research","Systematic research"], items:[
-      {t:"Reading reviews of three laptops before buying one", b:0, why:"Useful, but it gathers what others already know; nothing new is created and shared for checking."},
-      {t:"A health agency surveying 5,000 households about clean water access and publishing its method and results", b:1, why:"It has a stated method, new data and public reporting, so it is systematic research."},
-      {t:"Searching a library catalog to find books about the history of your town", b:0, why:"This is the first step of research (learning what’s known), not yet new knowledge."},
-      {t:"A historian reading unpublished letters in an archive and publishing a new account of a strike, with sources cited", b:1, why:"Archival research is systematic. It finds new evidence, uses a method others can follow, and gives a public account with citations."},
-      {t:"A mathematician publishing a new proof", b:1, why:"This is non-empirical, but it is still research. It creates new knowledge, and other mathematicians can check every step."},
-      {t:"Asking a chatbot to summarize what is known about sleep and memory", b:0, why:"It summarizes existing knowledge, which you must still check. Nothing new is created or tested."}
+      {t:"Reading reviews of three laptops before buying one", b:0, why:"Reading reviews is useful, but you’re gathering what other people already know. You aren’t creating new knowledge or sharing it for others to check."},
+      {t:"A health agency surveying 5,000 households about clean water access and publishing its method and results", b:1, why:"The agency has a stated method, collects new data and reports it publicly, so this is systematic research."},
+      {t:"Searching a library catalog to find books about the history of your town", b:0, why:"Searching the catalog helps you learn what’s already known. This is the first step of research, but it doesn’t create new knowledge yet."},
+      {t:"A historian reading unpublished letters in an archive and publishing a new account of a strike, with sources cited", b:1, why:"Archival research is systematic. The historian finds new evidence, uses a method others can follow, and publishes an account with citations."},
+      {t:"A mathematician publishing a new proof", b:1, why:"A proof is non-empirical, but it’s still research. It creates new knowledge, and other mathematicians can check every step."},
+      {t:"Asking a chatbot to summarize what is known about sleep and memory", b:0, why:"The chatbot summarizes existing knowledge, and you still have to check what it says. Nothing new is created or tested."}
     ]},
     {id:"t4u1-l1-x2", type:"order", q:"Put the steps of a typical research cycle in order.", items:[
-      {t:"Ask a focused question", why:"Everything else depends on the question: it decides what evidence and which method you need."},
-      {t:"Find out what is already known about it", why:"Before collecting anything, researchers check what others have done, so they don’t repeat it and can build on it."},
-      {t:"Choose a method that can answer the question", why:"The method comes after the question and the background reading, because both shape what will work."},
-      {t:"Gather the evidence", why:"Only once the method is planned do you collect data or examine sources."},
-      {t:"Analyze it and state the limits", why:"Analysis turns evidence into findings; honest limits tell readers how far to trust them."},
-      {t:"Share it so others can check and respond", why:"Publishing for scrutiny comes last in one turn of the cycle, and starts the next."}
+      {t:"Ask a focused question", why:"The question comes first because it decides what evidence and which method you need."},
+      {t:"Find out what is already known about it", why:"Before collecting anything, researchers check what others have done, so they can build on it instead of repeating it."},
+      {t:"Choose a method that can answer the question", why:"Researchers choose the method after the question and the background reading, because both help them see what will work."},
+      {t:"Gather the evidence", why:"You need a planned method before you start to collect data or examine sources."},
+      {t:"Analyze it and state the limits", why:"When you analyze the evidence, you turn it into findings. Stating the limits tells readers how far they can trust those findings."},
+      {t:"Share it so others can check and respond", why:"Sharing the work for others to check is the last step of one cycle, and their responses often start the next one."}
     ]},
     {id:"t4u1-l1-x3", type:"match", q:"Match each research question to the method that fits it best.", pairs:[
-      ["How do refugees describe their first year in a new city?","In-depth interviews","Experiences and meanings call for qualitative methods such as interviews."],
-      ["Did school attendance change after free lunches began?","Analysis of attendance records before and after","A change in a measurable quantity over time can be studied with existing records."],
-      ["Is this new mortar stronger than the standard one?","Laboratory tests on samples","Material strength is measured directly under controlled conditions."],
-      ["How did newspapers in 1919 report a pandemic?","Reading archived newspapers","The evidence is historical documents, so archival research fits."],
-      ["Is every even number greater than 2 the sum of two primes?","Mathematical proof","This needs a proof. No number of examples would settle it (and nobody has proved it yet)."]
+      ["How do refugees describe their first year in a new city?","In-depth interviews","The question asks about people’s experiences and what they mean to them. Qualitative methods such as interviews are good for this."],
+      ["Did school attendance change after free lunches began?","Analysis of attendance records before and after","Attendance can be measured, and the school already has records of it. Comparing them before and after the change can answer the question."],
+      ["Is this new mortar stronger than the standard one?","Laboratory tests on samples","You can measure directly how strong a material is by testing samples under controlled conditions."],
+      ["How did newspapers in 1919 report a pandemic?","Reading archived newspapers","The evidence here is newspapers from 1919, so the researcher has to look in archives."],
+      ["Is every even number greater than 2 the sum of two primes?","Mathematical proof","Only a proof can settle this question. However many examples you tried, there would always be more even numbers (and nobody has proved it yet)."]
     ]},
     {id:"t4u1-l1-x4", type:"mcq", q:"Kenji’s company asks him whether a four-day week would reduce staff burnout in their own offices. A university team is studying how workload affects the hormones involved in stress. Which statement is accurate?", options:[
-      {t:"Kenji’s is applied research; the university’s is closer to basic research", ok:true, why:"Kenji wants to solve a specific practical problem. The university team wants to understand a general mechanism, which may only be useful later."},
+      {t:"Kenji’s is applied research; the university’s is closer to basic research", ok:true, why:"Kenji wants to solve a specific practical problem. The university team wants to understand a general mechanism, which may only become useful later."},
       {t:"Only the university’s project counts as research", why:"Applied projects are research too, if they use a systematic method and are shared for checking."},
-      {t:"Both are basic research, because both projects study what causes stress at work", why:"The topic doesn’t decide it; the purpose does. Kenji’s question is about a practical decision."},
-      {t:"Kenji’s is basic research because it is small", why:"Size has nothing to do with it. Basic versus applied is about whether the aim is understanding or solving a practical problem."}
+      {t:"Both are basic research, because both projects study what causes stress at work", why:"Both projects are about stress, but the purpose is what makes research basic or applied. Kenji’s question is about a practical decision."},
+      {t:"Kenji’s is basic research because it is small", why:"The size of a project doesn’t matter here. Ask whether the aim is to understand something or to solve a practical problem."}
     ]},
     {id:"t4u1-l1-x5", type:"spot", q:"Lucía wrote this paragraph in a report. Tap each claim that **misunderstands how research works**.", ask:"misunderstands research", parts:[
       "Our team reviewed the evidence on school gardens. ",
-      {t:"A 2021 study proves that gardens improve children’s diets, so the question is settled.", flag:true, why:"One study can’t settle a question, and research provides evidence rather than proof. Look for other studies and reviews."},
+      {t:"A 2021 study proves that gardens improve children’s diets, so the question is settled.", flag:true, why:"One study can’t settle a question, and research gives us evidence rather than proof. Look for other studies and reviews."},
       " ",
-      {t:"Several later studies in different countries found smaller effects.", flag:false, why:"Fine. Reporting how later work responded is exactly how to read scholarship as a conversation."},
+      {t:"Several later studies in different countries found smaller effects.", flag:false, why:"Lucía is right to report how later studies responded. This is a good way to read scholarship as a conversation."},
       " ",
-      {t:"Because the researchers disagreed, the evidence is worthless.", flag:true, why:"Disagreement is normal. Differences between studies are information: they show where and for whom an effect is stronger."},
+      {t:"Because the researchers disagreed, the evidence is worthless.", flag:true, why:"Researchers often disagree. The differences between their studies can show where and for whom an effect is stronger."},
       " ",
-      {t:"A 2023 review combined 18 studies and found a small average benefit.", flag:false, why:"Fine. A review of many studies is usually a better summary than any single study."},
+      {t:"A 2023 review combined 18 studies and found a small average benefit.", flag:false, why:"This claim is fine. A review of many studies is usually a better summary than any single study."},
       " ",
-      {t:"Interview studies with teachers don’t count, because they aren’t experiments.", flag:true, why:"Qualitative research is research. Interviews answer different questions from experiments (for example, why a garden worked in one school and not another)."}
+      {t:"Interview studies with teachers don’t count, because they aren’t experiments.", flag:true, why:"Qualitative studies are research too. Interviews answer different questions from experiments (for example, why a garden worked in one school and not another)."}
     ]},
     {id:"t4u1-l1-x6", type:"mcq", q:"Which of these is the best reason that sharing work for others to check is part of what makes research “research”?", options:[
-      {t:"Others can find mistakes, repeat the work and build on it", ok:true, why:"This is how claims become reliable. Scrutiny by others is the error-correcting step. Private work, however careful, can’t benefit from it."},
-      {t:"Researchers are required to become famous", why:"Fame isn’t the point; plenty of solid research is read by few people. The point is that it can be checked."},
-      {t:"Once results are published, that makes them true and final", why:"Publishing doesn’t make anything true. It makes the work open to checking, which is different."},
-      {t:"Only published work is protected by copyright", why:"Unpublished work is protected by copyright too in most countries; copyright isn’t the reason research is shared."}
+      {t:"Others can find mistakes, repeat the work and build on it", ok:true, why:"When other people check a claim, they can find its mistakes, and this makes it more reliable. Private work can’t benefit from that, however careful it is."},
+      {t:"Researchers are required to become famous", why:"Researchers don’t need to be famous, and plenty of solid research is read by few people. What matters is that others can check it."},
+      {t:"Once results are published, that makes them true and final", why:"Publishing doesn’t make anything true. It lets other people check the work, and they may still find mistakes."},
+      {t:"Only published work is protected by copyright", why:"In most countries, unpublished work is protected by copyright too. Researchers share their work for a different reason."}
     ]},
     {id:"t4u1-l1-x7", type:"explain", q:"A friend sends you a headline: “New study proves this teaching method works: the debate is over.” Using the idea of scholarship as a conversation, explain what you would tell them.", size:"3–4 sentences", hint:"Think about where one paper fits among others, and what makes a finding reliable.", model:"One study is one turn in a long conversation, not a verdict. Research gives evidence that supports a claim; it doesn’t “prove” it. Findings become reliable when other teams, in other places and with other methods, get similar results, and later studies may find a smaller effect or a different explanation. So I’d look for what other studies say, ideally a review that combines many of them, before treating the question as settled.", points:["Says a single study is one turn in a conversation, not the final word", "Replaces “proves” with “gives evidence for” or similar", "Says findings become reliable when other teams get similar results", "Suggests looking for a review or other studies"]}
    ],
@@ -266,49 +266,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u1-l2-x1", type:"sort", q:"Hana’s question is: **“How did newspapers in her country report the 1990s debate about women’s right to vote in local elections?”** Is each source primary or secondary **for her question**?", buckets:["Primary for Hana’s question","Secondary for Hana’s question"], items:[
-      {t:"A 1994 newspaper editorial opposing the change", b:0, why:"Her question is about how newspapers reported the debate, so newspaper pieces from the time are the evidence itself."},
-      {t:"A 2019 journal article analyzing media coverage of the debate", b:1, why:"It analyzes the primary sources. It’s a valuable secondary source (and may point her to more newspapers)."},
-      {t:"A 1995 newspaper report on a parliamentary vote", b:0, why:"Coverage from the time: exactly what she is studying."},
-      {t:"A history textbook chapter on the period", b:1, why:"It summarizes and interprets events. For her question it’s secondary background (some would call a textbook tertiary)."},
-      {t:"A 1993 letter to the editor from a reader", b:0, why:"Published in a newspaper at the time, it’s part of the coverage she’s studying."}
+      {t:"A 1994 newspaper editorial opposing the change", b:0, why:"Hana’s question is about how newspapers reported the debate, so newspaper pieces from the time are the evidence itself."},
+      {t:"A 2019 journal article analyzing media coverage of the debate", b:1, why:"The 2019 article analyzes the primary sources, so it’s secondary. It’s still valuable, and it may point Hana to more newspapers."},
+      {t:"A 1995 newspaper report on a parliamentary vote", b:0, why:"Hana is studying how newspapers covered the debate, and this report is part of that coverage from the time."},
+      {t:"A history textbook chapter on the period", b:1, why:"A textbook summarizes and interprets events, so for Hana’s question it’s secondary background (some people would call a textbook tertiary)."},
+      {t:"A 1993 letter to the editor from a reader", b:0, why:"The letter was published in a newspaper at the time, so it’s part of the coverage that Hana is studying."}
     ]},
     {id:"t4u1-l2-x2", type:"mcq", q:"A 2020 encyclopedia article on a famous 19th-century novelist would be a primary source for which question?", options:[
-      {t:"“How do current reference works present this novelist?”", ok:true, why:"The question is about how reference works describe someone. So the encyclopedia article itself is the evidence, which makes it primary."},
+      {t:"“How do current reference works present this novelist?”", ok:true, why:"The question is about how reference works describe someone, so the encyclopedia article itself is the evidence. For this question, it’s primary."},
       {t:"“What was the novelist’s childhood like?”", why:"For the novelist’s life, the encyclopedia is a tertiary summary. Primary sources would be letters, diaries and records from the time."},
-      {t:"“What themes appear in the novelist’s books?”", why:"Here the novels themselves are primary. The encyclopedia is a tertiary overview."},
+      {t:"“What themes appear in the novelist’s books?”", why:"For a question about themes, the novels themselves are the primary sources. The encyclopedia only gives a tertiary overview."},
       {t:"“When did the novelist die?”", why:"For this fact the encyclopedia is a tertiary source. A death record or a report from that time would be primary."}
     ]},
     {id:"t4u1-l2-x3", type:"sort", q:"Sort each source into the best category.", buckets:["Scholarly","Popular","Trade","Gray literature"], items:[
-      {t:"A peer-reviewed article in a soil science journal, with 60 references", b:0, why:"Written by researchers for researchers, peer-reviewed and fully referenced."},
-      {t:"A newspaper feature about a family farm’s switch to drip irrigation", b:1, why:"Written by a journalist for the general public."},
-      {t:"A monthly magazine for farm equipment dealers", b:2, why:"Written for people in one industry: a trade publication."},
-      {t:"A ministry of agriculture report on this year’s harvest, published on its website", b:3, why:"A government report outside commercial and academic publishing: gray literature."},
-      {t:"A working paper from a university economics department", b:3, why:"Working papers are shared before formal publication and have no journal peer review. This makes them gray literature."},
-      {t:"A general science magazine’s explainer on soil carbon", b:1, why:"It explains research for a broad audience: popular."}
+      {t:"A peer-reviewed article in a soil science journal, with 60 references", b:0, why:"Researchers wrote this article for other researchers. It’s also peer-reviewed and gives full references, so it’s scholarly."},
+      {t:"A newspaper feature about a family farm’s switch to drip irrigation", b:1, why:"A journalist wrote this feature for the general public, so it’s a popular source."},
+      {t:"A monthly magazine for farm equipment dealers", b:2, why:"This magazine is for people who work in one industry, so it’s a trade publication."},
+      {t:"A ministry of agriculture report on this year’s harvest, published on its website", b:3, why:"A government ministry published this report itself, outside commercial and academic publishing, so it’s gray literature."},
+      {t:"A working paper from a university economics department", b:3, why:"Working papers are shared before formal publication, and no journal has peer-reviewed them. They count as gray literature."},
+      {t:"A general science magazine’s explainer on soil carbon", b:1, why:"The magazine explains research to a broad audience, so it’s a popular source."}
     ]},
     {id:"t4u1-l2-x4", type:"match", q:"Match each scholarly format to its description.", pairs:[
-      ["Review article","Summarizes and assesses many earlier studies on a topic","Reviews synthesize existing work rather than reporting new data."],
-      ["Research article","Reports a new study’s methods and findings","This is the primary report of original work."],
-      ["Monograph","A scholarly book on one subject by one author or a small team","Common in the humanities and many social sciences."],
-      ["Conference paper","Presented at an academic meeting; a main venue in computer science","Peer-reviewed conference papers are central in computing and some engineering fields."],
-      ["Editorial","A journal editor’s short opinion or introduction","Editorials are opinion or commentary, not peer-reviewed research."]
+      ["Review article","Summarizes and assesses many earlier studies on a topic","The authors of a review bring together and assess existing studies. They don’t report new data."],
+      ["Research article","Reports a new study’s methods and findings","In a research article, the researchers themselves report their original work, with their methods and findings."],
+      ["Monograph","A scholarly book on one subject by one author or a small team","Monographs are common in the humanities and many social sciences."],
+      ["Conference paper","Presented at an academic meeting; a main venue in computer science","In computing and some engineering fields, researchers publish much of their most important work as peer-reviewed conference papers."],
+      ["Editorial","A journal editor’s short opinion or introduction","An editorial gives an opinion or a comment. It isn’t peer-reviewed research, even though it appears in a journal."]
     ]},
     {id:"t4u1-l2-x5", type:"mcq", q:"Tomás is writing a report on how well a clean-cooking-stove program worked in his region last year. A database search finds no peer-reviewed articles about it. What should he do next?", options:[
-      {t:"Look for gray literature: the program’s own evaluation, official reports and data", ok:true, why:"Recent, local programs are often only documented in gray literature, which appears much sooner than journal articles. Judge each one carefully."},
-      {t:"Conclude there is no evidence and stop", why:"No journal articles yet doesn’t mean no evidence. The information cycle says reports and data come first."},
-      {t:"Use only news stories, because they’re more recent", why:"News may help, but it usually summarizes reports. Go to the reports and data themselves."},
-      {t:"Cite peer-reviewed articles about stove programs in other countries as if they described his region", why:"They can give context, but presenting them as evidence about his region would be misleading."}
+      {t:"Look for gray literature: the program’s own evaluation, official reports and data", ok:true, why:"Recent local programs are often described only in gray literature, which appears much sooner than journal articles. Tomás should judge each document carefully."},
+      {t:"Conclude there is no evidence and stop", why:"There may be evidence even if there are no journal articles yet. In the information cycle, reports and data come out first."},
+      {t:"Use only news stories, because they’re more recent", why:"News stories may help, but they usually summarize reports. Tomás should go to the reports and data themselves."},
+      {t:"Cite peer-reviewed articles about stove programs in other countries as if they described his region", why:"Articles about other countries can give context, but it would be misleading to present them as evidence about his region."}
     ]},
     {id:"t4u1-l2-x6", type:"spot", q:"Amara listed sources for an essay on air pollution and asthma. Tap each description that is **wrong**.", ask:"wrong", parts:[
-      {t:"A systematic review in a medical journal: a good summary of many studies.", flag:false, why:"Correct. Reviews that combine many studies are an excellent place to start."},
+      {t:"A systematic review in a medical journal: a good summary of many studies.", flag:false, why:"Amara’s description is right. Reviews that combine many studies are an excellent place to start."},
       " ",
-      {t:"A city’s air-quality monitoring report: not usable because it isn’t peer-reviewed.", flag:true, why:"Gray literature is often the best source of local data. Judge its method and producer instead of rejecting it."},
+      {t:"A city’s air-quality monitoring report: not usable because it isn’t peer-reviewed.", flag:true, why:"Gray literature is often the best source of local data. Amara should look at how the report was made and who produced it before she decides."},
       " ",
-      {t:"An editorial in a medical journal: peer-reviewed research evidence.", flag:true, why:"Editorials are opinion pieces. They are usually not peer-reviewed research, even in a scholarly journal. Check the article type."},
+      {t:"An editorial in a medical journal: peer-reviewed research evidence.", flag:true, why:"Editorials are opinion pieces. Even in a scholarly journal, they usually aren’t peer-reviewed research, so check the article type."},
       " ",
-      {t:"A newspaper explainer: helpful background, but I should find the studies it mentions.", flag:false, why:"Correct. Popular sources are useful for understanding; trace key claims to the original research."},
+      {t:"A newspaper explainer: helpful background, but I should find the studies it mentions.", flag:false, why:"Amara’s description is right. Popular sources help you understand a topic, and then you can trace the key claims to the original research."},
       " ",
-      {t:"An encyclopedia entry: a tertiary source for getting my bearings.", flag:false, why:"Correct. Encyclopedias are tertiary and good for orientation."}
+      {t:"An encyclopedia entry: a tertiary source for getting my bearings.", flag:false, why:"Amara’s description is right. Encyclopedias are tertiary sources, and they’re good for getting to know a topic."}
     ]},
     {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television ad for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question, not the source. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the ad is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the ad is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the ad is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
    ],
@@ -406,51 +406,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u1-l3-x1", type:"order", q:"Put the stages of publishing a journal article in order.", items:[
-      {t:"Authors submit the manuscript to one journal", why:"Everything starts with a submission, to one journal at a time."},
-      {t:"An editor screens it for scope and basic quality", why:"Editors check first; many papers are desk-rejected at this stage without review."},
-      {t:"Peer reviewers assess it and write reports", why:"Only papers that pass screening go out to reviewers."},
-      {t:"The editor decides, often asking for revisions", why:"The editor weighs the reviewers’ reports and decides. Revision is the most common result for papers that aren’t rejected."},
-      {t:"Copyediting and proofs", why:"Production happens only after acceptance."},
-      {t:"Publication as the version of record, with a DOI", why:"The final, published version comes last. Corrections or retractions can still follow."}
+      {t:"Authors submit the manuscript to one journal", why:"The process starts when the authors submit their manuscript, and they send it to only one journal at a time."},
+      {t:"An editor screens it for scope and basic quality", why:"The editor looks at the paper before any reviewer does. Many papers are desk-rejected at this stage, without review."},
+      {t:"Peer reviewers assess it and write reports", why:"Reviewers only receive the papers that passed the editor’s screening."},
+      {t:"The editor decides, often asking for revisions", why:"The editor needs the reviewers’ reports to make this decision. If a paper isn’t rejected, the most common result is a request for revisions."},
+      {t:"Copyediting and proofs", why:"The journal only starts copyediting and proofs after it has accepted the paper."},
+      {t:"Publication as the version of record, with a DOI", why:"The final version is published last. Corrections or retractions can still follow later."}
     ]},
     {id:"t4u1-l3-x2", type:"match", q:"Match each peer review model to its description.", pairs:[
-      ["Single-anonymous","Reviewers know who the authors are, but not the other way around","The authors don’t know the reviewers’ identities."],
-      ["Double-anonymous","Authors and reviewers don’t know each other’s identities","Both sides are hidden to reduce bias about who the authors are."],
-      ["Open","Authors and reviewers know each other’s names","Openness aims at accountability."],
-      ["Transparent","The review reports are published alongside the article","Readers can see what reviewers said and how the authors responded."],
-      ["Post-publication","Comments and assessment after the paper is public","Usually in addition to review before publication."]
+      ["Single-anonymous","Reviewers know who the authors are, but not the other way around","The reviewers can see who wrote the paper, but the authors don’t find out who reviewed it."],
+      ["Double-anonymous","Authors and reviewers don’t know each other’s identities","Names are hidden on both sides, so that reviewers aren’t biased by who the authors are."],
+      ["Open","Authors and reviewers know each other’s names","When everyone knows the names, reviewers are more accountable for what they write."],
+      ["Transparent","The review reports are published alongside the article","Readers can see what the reviewers said and how the authors responded."],
+      ["Post-publication","Comments and assessment after the paper is public","People comment on the paper after it’s public, usually in addition to the review before publication."]
     ]},
     {id:"t4u1-l3-x3", type:"sort", q:"Which of these can ordinary peer review usually catch, and which is it poor at catching?", buckets:["Usually catches","Often misses"], items:[
-      {t:"A method that can’t answer the research question", b:0, why:"Judging whether the design fits the question is reviewers’ core job."},
-      {t:"Conclusions that go beyond what the results show", b:0, why:"Reviewers compare the claims with the evidence presented and often ask authors to tone them down."},
-      {t:"Data that was invented but looks plausible", b:1, why:"Reviewers rarely see raw data and aren’t investigators. Skilled fabrication is often missed."},
-      {t:"A coding error inside the analysis software", b:1, why:"Reviewers usually don’t rerun the analysis, so errors hidden in code can pass."},
-      {t:"Ignoring an important earlier study on the same question", b:0, why:"Experts in the field usually know the key literature and point out gaps."},
-      {t:"Whether the result will hold up when another team repeats the study", b:1, why:"Only replication can show that; reviewers can’t know in advance."}
+      {t:"A method that can’t answer the research question", b:0, why:"One of the reviewers’ main tasks is to judge whether the design of a study fits its question."},
+      {t:"Conclusions that go beyond what the results show", b:0, why:"Reviewers compare the claims with the evidence in the paper, and they often ask authors to tone the claims down."},
+      {t:"Data that was invented but looks plausible", b:1, why:"Reviewers rarely see the raw data, and they aren’t investigators. If someone fabricates data skillfully, they often miss it."},
+      {t:"A coding error inside the analysis software", b:1, why:"Reviewers usually don’t run the analysis again, so they may never see an error that’s hidden in the code."},
+      {t:"Ignoring an important earlier study on the same question", b:0, why:"Reviewers are experts in the field, so they usually know the key studies and notice when one is missing."},
+      {t:"Whether the result will hold up when another team repeats the study", b:1, why:"To find this out, another team has to repeat the study. Reviewers can’t know the result in advance."}
     ]},
-    {id:"t4u1-l3-x4", type:"number", q:"In 2025, items that a journal published in 2023 and 2024 were cited 840 times. The journal published 130 citable items in 2023 and 110 in 2024. It also published 100 items in 2025, which were cited 50 times in 2025. What is its 2025 Journal Impact Factor?", answer:3.5, tol:0.05, unit:"", why:"The 2025 JIF uses citations in 2025 to items from the two previous years (2023 and 2024), divided by the citable items from those two years: 840 ÷ (130 + 110) = 840 ÷ 240 = 3.5. The 2025 items and their citations are not part of the 2025 JIF.", wrongs:[
-      {v:6.5, tol:0.1, why:"That’s 840 ÷ 130: you used only the 2023 items. The denominator includes both previous years."},
-      {v:7.6, tol:0.1, why:"That’s 840 ÷ 110: you used only the 2024 items. Add both years’ citable items."},
-      {v:2.6, tol:0.1, why:"That includes the 2025 items and citations: (840 + 50) ÷ (240 + 100). The JIF for a year counts only items from the two previous years."},
-      {v:420, tol:1, why:"That’s 840 ÷ 2: dividing by the number of years. The JIF divides by the number of citable items."}
+    {id:"t4u1-l3-x4", type:"number", q:"In 2025, items that a journal published in 2023 and 2024 were cited 840 times. The journal published 130 citable items in 2023 and 110 in 2024. It also published 100 items in 2025, which were cited 50 times in 2025. What is its 2025 Journal Impact Factor?", answer:3.5, tol:0.05, unit:"", why:"For the 2025 JIF, take the citations in 2025 to items from the two previous years (2023 and 2024). Divide them by the citable items from those two years: 840 ÷ (130 + 110) = 840 ÷ 240 = 3.5. Leave out the 2025 items and their citations.", wrongs:[
+      {v:6.5, tol:0.1, why:"You divided 840 by 130, so you used only the 2023 items. Both previous years belong in the denominator."},
+      {v:7.6, tol:0.1, why:"You divided 840 by 110, so you used only the 2024 items. Add the citable items from both years."},
+      {v:2.6, tol:0.1, why:"You included the 2025 items and citations: (840 + 50) ÷ (240 + 100). The JIF for a year counts only items from the two previous years."},
+      {v:420, tol:1, why:"You divided 840 by 2, the number of years. For the JIF, divide by the number of citable items."}
     ], hint2:"Use only the two years before 2025 for both the citations and the items."},
     {id:"t4u1-l3-x5", type:"mcq", q:"A hiring panel ranks two applicants by the average impact factor of the journals they published in. Which response best reflects the San Francisco Declaration on Research Assessment (DORA)?", options:[
-      {t:"Judge the applicants’ actual work, not the journals it appeared in", ok:true, why:"DORA’s main recommendation: do not use journal-based metrics as a stand-in for the quality of single articles. Do not use them to judge people in hiring, promotion or funding."},
-      {t:"Use the impact factor, because it measures the quality of each article", why:"It’s an average for a journal over two years. Individual articles in the same journal vary enormously."},
-      {t:"Use the impact factor, but only for applicants from different fields", why:"Comparing across fields is the worst use: citation habits differ greatly between fields."},
-      {t:"Count only papers in journals with an impact factor above 10", why:"That rewards where someone published, not what they found, and excludes good journals in fields with low citation rates."}
+      {t:"Judge the applicants’ actual work, not the journals it appeared in", ok:true, why:"DORA’s main recommendation is not to use journal-based metrics as a stand-in for the quality of single articles. They also shouldn’t be used to judge people in hiring, promotion or funding."},
+      {t:"Use the impact factor, because it measures the quality of each article", why:"The impact factor is an average for a whole journal over two years. Individual articles in the same journal can be very different from each other."},
+      {t:"Use the impact factor, but only for applicants from different fields", why:"Impact factors are even less useful when you compare different fields, because citation habits differ greatly between them."},
+      {t:"Count only papers in journals with an impact factor above 10", why:"This rule would reward people for where they published, not for what they found. It would also exclude good journals in fields with low citation rates."}
     ]},
     {id:"t4u1-l3-x6", type:"mcq", q:"Priya reads: “This study was peer-reviewed, so its results are correct.” What’s the most accurate correction?", options:[
-      {t:"Peer review checks the work is sound; later testing shows if the results are correct", ok:true, why:"Peer review is a quality filter. Replication and the wider body of evidence decide whether a finding holds."},
-      {t:"Peer review is meaningless, so the study is probably wrong", why:"That goes too far the other way. Peer review catches many problems and is a real quality signal; it just isn’t proof."},
-      {t:"Peer-reviewed results are always correct, unless the journal later retracts the paper", why:"Many findings turn out to be wrong or overstated without any retraction; retraction is for serious problems."},
-      {t:"Only double-anonymous review makes results correct", why:"No review model guarantees correctness; they differ in how they handle bias, not in producing truth."}
+      {t:"Peer review checks the work is sound; later testing shows if the results are correct", ok:true, why:"Peer review filters out many weak papers. To know whether a finding holds, you need replication and the wider body of evidence."},
+      {t:"Peer review is meaningless, so the study is probably wrong", why:"Peer review isn’t proof, but it isn’t meaningless either. It catches many problems, so it’s a real sign of quality."},
+      {t:"Peer-reviewed results are always correct, unless the journal later retracts the paper", why:"Many findings turn out to be wrong or overstated, and their papers are never retracted. Journals keep retraction for serious problems."},
+      {t:"Only double-anonymous review makes results correct", why:"The review models differ in how they handle bias. None of them can guarantee that the results are correct."}
     ]},
     {id:"t4u1-l3-x7", type:"mcq", q:"A journal’s website says “Indexed in Scopus and Web of Science”. What should you do with that claim?", options:[
-      {t:"Check it by searching for the journal in the index’s own master list or search", ok:true, why:"Claims on a journal’s own site are easy to fake. The index itself is the authority on what it includes."},
-      {t:"Trust it: journals can’t legally say this unless it’s true", why:"Predatory journals do make false indexing claims. Verify with the index."},
-      {t:"Ignore it: indexing tells you nothing", why:"Indexing in a selective database is a useful signal, once it’s confirmed."},
-      {t:"Assume the journal’s articles are all correct", why:"Even a confirmed index listing says the journal met criteria, not that every article is right."}
+      {t:"Check it by searching for the journal in the index’s own master list or search", ok:true, why:"A journal can easily make a false claim on its own website. Only the index itself can tell you which journals it includes."},
+      {t:"Trust it: journals can’t legally say this unless it’s true", why:"Predatory journals do make false indexing claims, so check with the index itself."},
+      {t:"Ignore it: indexing tells you nothing", why:"Being indexed in a selective database is a useful signal, once you’ve confirmed that the claim is true."},
+      {t:"Assume the journal’s articles are all correct", why:"Even if the claim is confirmed, it only means that the journal met the index’s criteria. Single articles can still be wrong."}
     ]},
     {id:"t4u1-l3-x8", type:"explain", q:"How can a paper pass peer review in a good journal and still turn out to be wrong? Explain what peer review checks and what it can’t.", size:"3–4 sentences", hint:"Think about what reviewers actually see, and how long they have.", model:"Peer review checks whether a paper is reasonable and well done: whether the question matters, the method suits it, and the conclusions follow from the results. But reviewers usually see only the manuscript, for a few unpaid hours, so they can miss fabricated data that looks plausible or errors hidden in the analysis or code. Above all, they can’t know whether the result will hold up when someone repeats the study. Only replication and later studies answer “Is it true?”", points:["Says what peer review checks (method, reasoning, conclusions)", "Names a limit, such as rarely seeing raw data or code", "Says it can’t show whether the result will replicate", "Distinguishes “well done” from “true”"]}
    ],
@@ -545,50 +545,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u1-l4-x1", type:"match", q:"Match each open access route to how it works.", pairs:[
-      ["Gold","The publisher makes the article free on publication, often funded by an author fee","Gold OA is free on the publisher’s site immediately, frequently paid for by an APC."],
-      ["Green","The author deposits a version in a repository","Green OA is self-archiving, often the accepted manuscript."],
-      ["Diamond","Free for readers and authors; costs covered by an institution or society","Diamond journals charge no APC and no subscription."],
-      ["Hybrid","A subscription journal makes single articles free for a fee","Hybrid mixes paywalled and paid-OA articles in one journal."],
-      ["Bronze","Free to read on the publisher’s site, with no open license","Bronze articles can be read but not freely reused, and access may be withdrawn."]
+      ["Gold","The publisher makes the article free on publication, often funded by an author fee","A gold OA article is free on the publisher’s site immediately, and an APC often pays for it."],
+      ["Green","The author deposits a version in a repository","With green OA, authors archive their own work, often as the accepted manuscript."],
+      ["Diamond","Free for readers and authors; costs covered by an institution or society","Diamond journals don’t charge authors an APC, and readers don’t need a subscription."],
+      ["Hybrid","A subscription journal makes single articles free for a fee","A hybrid journal has both kinds of articles: some are behind a paywall, and others are open because someone paid a fee."],
+      ["Bronze","Free to read on the publisher’s site, with no open license","You can read bronze articles, but you can’t freely reuse them, and the publisher may withdraw access."]
     ]},
     {id:"t4u1-l4-x2", type:"order", q:"Put these versions of one article in the order they come into existence.", items:[
-      {t:"Preprint posted to a server", why:"The author’s original comes first, before or during peer review."},
-      {t:"Accepted manuscript after peer review", why:"Peer review and revisions produce the accepted text."},
-      {t:"Version of record published with a DOI", why:"The publisher copyedits and typesets the accepted text and publishes it."},
-      {t:"Correction notice linked to the article", why:"Corrections can only follow publication, when readers spot an error."}
+      {t:"Preprint posted to a server", why:"A preprint is the author’s original version. Authors post it before or during peer review, so it comes first."},
+      {t:"Accepted manuscript after peer review", why:"The accepted text exists only after reviewers have commented and the authors have made their revisions."},
+      {t:"Version of record published with a DOI", why:"The publisher takes the accepted text, copyedits and typesets it, and then publishes it."},
+      {t:"Correction notice linked to the article", why:"A correction notice can only come after publication, when somebody has spotted an error in the article."}
     ]},
     {id:"t4u1-l4-x3", type:"mcq", q:"Dmitri finds a diagram in an open access article and wants to reuse it in a training booklet his company will sell. What does he need to check first?", options:[
-      {t:"The article’s license, because it decides whether commercial reuse is allowed", ok:true, why:"Free to read doesn’t automatically mean free to reuse. The license sets the terms. CC BY allows commercial reuse with credit; a license with NC, or no open license, does not."},
-      {t:"Nothing, because open access means anyone can reuse it for any purpose they like", why:"Only some OA licenses (such as CC BY) allow commercial reuse, and bronze OA has no open license at all."},
-      {t:"Whether the article has an impact factor", why:"The impact factor is about citations to the journal; it says nothing about reuse rights."},
-      {t:"Whether the article was peer-reviewed", why:"Peer review affects how much to trust the content, not whether he may reuse it."}
+      {t:"The article’s license, because it decides whether commercial reuse is allowed", ok:true, why:"You may be free to read an article but not to reuse it, because the license sets the terms. CC BY allows commercial reuse with credit. A license with NC, or no open license, does not."},
+      {t:"Nothing, because open access means anyone can reuse it for any purpose they like", why:"Only some OA licenses (such as CC BY) allow commercial reuse. Bronze OA articles have no open license at all."},
+      {t:"Whether the article has an impact factor", why:"The impact factor is about how often a journal is cited. It says nothing about whether Dmitri may reuse a diagram."},
+      {t:"Whether the article was peer-reviewed", why:"Peer review tells Dmitri something about how far to trust the content, but not whether he may reuse it."}
     ]},
     {id:"t4u1-l4-x4", type:"mcq", q:"Mei sees a news story: “Scientists discover that a common spice prevents dementia.” The link goes to a medRxiv paper posted ten days ago. What is the most sensible reading?", options:[
-      {t:"It’s an unreviewed early report, so treat the claim as provisional for now", ok:true, why:"Check for a published version and see what other experts say. medRxiv papers haven’t been peer-reviewed. The server itself warns that they shouldn’t be reported as established information."},
-      {t:"It’s an established finding, because it’s posted on a scientific website", why:"Preprint servers screen submissions but don’t peer-review them."},
-      {t:"It must be false, because preprints are unreliable", why:"Preprints are legitimate research, just not yet checked. Many are later published with few changes."},
-      {t:"It’s reliable, as long as the news story quotes one of the paper’s authors", why:"The author’s confidence doesn’t replace review by independent experts."}
+      {t:"It’s an unreviewed early report, so treat the claim as provisional for now", ok:true, why:"medRxiv papers haven’t been peer-reviewed, and the server itself warns that they shouldn’t be reported as established information. Mei can check for a published version and see what other experts say."},
+      {t:"It’s an established finding, because it’s posted on a scientific website", why:"Being on a scientific website doesn’t make a finding established. Preprint servers screen submissions but don’t peer-review them."},
+      {t:"It must be false, because preprints are unreliable", why:"Preprints are legitimate research that hasn’t been checked yet. Many are later published with few changes."},
+      {t:"It’s reliable, as long as the news story quotes one of the paper’s authors", why:"Authors are often confident about their own work. Independent experts still need to review it."}
     ]},
     {id:"t4u1-l4-x5", type:"spot", q:"Ana asked a group chat how to read a paywalled article. Tap each suggestion that is **illegal or wrong**.", ask:"illegal or wrong", parts:[
-      {t:"“Search the title in Google Scholar and check ‘All versions’.”", flag:false, why:"Legal and often successful: Scholar links to repository and author copies."},
+      {t:"“Search the title in Google Scholar and check ‘All versions’.”", flag:false, why:"This is legal and often works. Google Scholar links to copies in repositories and on authors’ pages."},
       " ",
-      {t:"“Email the author and ask for a copy.”", flag:false, why:"Legal and usually welcome. Authors can generally share for personal research."},
+      {t:"“Email the author and ask for a copy.”", flag:false, why:"Asking the author is legal, and most authors are happy to help. They can generally share a copy for personal research."},
       " ",
-      {t:"“Use one of those sites with millions of free paywalled papers; it’s legal because research is publicly funded.”", flag:true, why:"Public funding doesn’t change copyright. Shadow libraries infringe copyright in most countries."},
+      {t:"“Use one of those sites with millions of free paywalled papers; it’s legal because research is publicly funded.”", flag:true, why:"Research can be publicly funded and still be under copyright. Shadow libraries infringe copyright in most countries."},
       " ",
-      {t:"“Check the university repository of the first author.”", flag:false, why:"Legal: repositories often hold the accepted manuscript."},
+      {t:"“Check the university repository of the first author.”", flag:false, why:"This is legal. University repositories often hold the accepted manuscript."},
       " ",
-      {t:"“A repository copy is useless because it’s not peer-reviewed.”", flag:true, why:"Many repository copies are accepted manuscripts, which have passed peer review and lack only the publisher’s editing and layout. Even a preprint isn’t useless; it just needs more caution. Check which version it is."},
+      {t:"“A repository copy is useless because it’s not peer-reviewed.”", flag:true, why:"Many repository copies are accepted manuscripts. They have passed peer review and lack only the publisher’s editing and layout. A preprint can be useful too, but you need more caution. Check which version it is."},
       " ",
-      {t:"“Ask at a library about interlibrary loan.”", flag:false, why:"Legal: libraries can borrow or buy copies from other libraries."}
+      {t:"“Ask at a library about interlibrary loan.”", flag:false, why:"This is legal. Libraries can borrow or buy copies from other libraries for you."}
     ]},
     {id:"t4u1-l4-x6", type:"sort", q:"Is each statement true or false?", buckets:["True","False"], items:[
-      {t:"Open access articles can be peer-reviewed in the same way as subscription articles", b:0, why:"The access model is separate from the review process; many OA journals have rigorous review."},
-      {t:"If an article is free to read, you may reuse it however you like", b:1, why:"Reuse depends on the license. Bronze OA has no open license; NC and ND licenses restrict reuse."},
+      {t:"Open access articles can be peer-reviewed in the same way as subscription articles", b:0, why:"A journal can be free to read and still review its articles carefully. Many OA journals have rigorous peer review."},
+      {t:"If an article is free to read, you may reuse it however you like", b:1, why:"The license decides how you may reuse an article. Bronze OA has no open license, and NC and ND licenses restrict reuse."},
       {t:"Diamond open access journals charge authors a fee", b:1, why:"Diamond journals charge neither authors nor readers."},
-      {t:"An accepted manuscript has the same content as the peer-reviewed article", b:0, why:"It’s the reviewed text, without the publisher’s copyediting and layout. So small wording differences are possible."},
-      {t:"Preprints have been checked by peer reviewers", b:1, why:"They are posted before or during review; servers only screen them."},
-      {t:"Funder policies on open access differ between countries and funders", b:0, why:"Plan S, US agency policies and others set different rules, and they change over time."}
+      {t:"An accepted manuscript has the same content as the peer-reviewed article", b:0, why:"The accepted manuscript is the text that passed review, but without the publisher’s copyediting and layout. A few words may be different."},
+      {t:"Preprints have been checked by peer reviewers", b:1, why:"Authors post preprints before or during review, and the servers only screen them."},
+      {t:"Funder policies on open access differ between countries and funders", b:0, why:"Plan S, US agency policies and others set different rules, and these rules change over time."}
     ]},
     {id:"t4u1-l4-x7", type:"explain", q:"A classmate says: “This article is open access, so it probably wasn’t checked properly. The paywalled ones are better.” Explain what’s wrong with this reasoning.", size:"2–4 sentences", hint:"What does “open access” describe: who can read it, or how it was checked?", model:"Open access describes how an article can be read, not how well it was checked. Many excellent peer-reviewed journals are fully open access, and many funders now require open access, while poor journals can be open or paywalled. Whether it’s free tells you who can read it; to judge how far to trust it, you look at the journal, its peer review, the method and what other studies say.", points:["Says open access is about access, not quality", "Notes that good journals can be OA and poor ones can be either", "Says what to judge instead (journal, review, method, other studies)"]}
    ],
@@ -690,59 +690,59 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u1-l5-x1", type:"mcq", q:"Sione is researching how a coastal village rebuilt after a cyclone. Whose account has the most authority on **what residents experienced during the rebuilding**?", options:[
-      {t:"Residents who lived through it, gathered and reported carefully", ok:true, why:"For lived experience, the people who lived it have authority. A careful method (such as interviews) makes their accounts usable as evidence."},
-      {t:"A famous engineer who has never visited the village", why:"An engineer has authority on structures, not on residents’ experiences. Authority depends on the question."},
-      {t:"A viral video’s comment section", why:"Anonymous comments give no way to tell who was actually there."},
-      {t:"An encyclopedia article on cyclones in general", why:"A tertiary overview of cyclones can’t tell you about one village’s experience."}
+      {t:"Residents who lived through it, gathered and reported carefully", ok:true, why:"The residents know best what they lived through. If their accounts are gathered with a careful method (such as interviews), they can be used as evidence."},
+      {t:"A famous engineer who has never visited the village", why:"An engineer has authority on structures, but not on what the residents experienced. Who has authority depends on the question."},
+      {t:"A viral video’s comment section", why:"The comments are anonymous, so you can’t tell who was really there."},
+      {t:"An encyclopedia article on cyclones in general", why:"This article gives a tertiary overview of cyclones. It can’t tell you what people in one village experienced."}
     ]},
     {id:"t4u1-l5-x2", type:"spot", q:"Kenji received this email. Tap each part that is a **warning sign of a predatory journal**.", ask:"a warning sign", parts:[
-      {t:"Dear Esteemed Professor, we were very impressed by your outstanding work", flag:true, why:"Generic flattery from strangers, often sent in bulk, is a classic sign of indiscriminate solicitation, which means asking everyone."},
+      {t:"Dear Esteemed Professor, we were very impressed by your outstanding work", flag:true, why:"Predatory journals often send the same flattery to large numbers of strangers. They’ll ask anyone to submit, and that’s a classic warning sign."},
       " ",
-      {t:"and invite you to submit to the Global Journal of Advanced Sciences and Humanities,", flag:true, why:"An extremely broad scope and a generic, grand name are common in predatory journals."},
+      {t:"and invite you to submit to the Global Journal of Advanced Sciences and Humanities,", flag:true, why:"Predatory journals often have a grand, generic name and cover almost every subject."},
       " ",
-      {t:"which uses peer review by experts in your field.", flag:false, why:"Real journals say this too. On its own it isn’t a warning sign; check whether the review process is described in detail."},
+      {t:"which uses peer review by experts in your field.", flag:false, why:"Real journals say this too, so it isn’t a warning sign on its own. Check whether the journal describes its review process in detail."},
       " ",
       {t:"Acceptance is guaranteed within 72 hours.", flag:true, why:"Real peer review takes weeks or months and can’t guarantee acceptance."},
       " ",
-      {t:"Our impact factor is 6.8 (Universal Impact Factor).", flag:true, why:"The Journal Impact Factor comes only from Clarivate. Look-alike “impact factors” from unknown companies are a common trick."},
+      {t:"Our impact factor is 6.8 (Universal Impact Factor).", flag:true, why:"The Journal Impact Factor comes only from Clarivate. Using a look-alike “impact factor” from an unknown company is a common trick."},
       " ",
-      {t:"Articles are published under a CC BY license.", flag:false, why:"Many reputable OA journals use CC BY. It isn’t a warning sign by itself."},
+      {t:"Articles are published under a CC BY license.", flag:false, why:"Many reputable OA journals use CC BY, so the license isn’t a warning sign by itself."},
       " ",
-      {t:"The publication fee will be sent after acceptance.", flag:true, why:"Fees should be stated clearly before you submit. Hidden fees revealed after acceptance are a warning sign."}
+      {t:"The publication fee will be sent after acceptance.", flag:true, why:"A journal should tell you its fees clearly before you submit. If it reveals them only after acceptance, that’s a warning sign."}
     ]},
     {id:"t4u1-l5-x3", type:"sort", q:"Is each feature a warning sign worth investigating, or not a problem in itself?", buckets:["Warning sign","Not a problem in itself"], items:[
-      {t:"The journal is two years old", b:1, why:"Every journal was new once. Judge its practices, not its age."},
-      {t:"The journal charges an article processing charge", b:1, why:"Many reputable OA journals charge APCs. Hidden or unclear fees are the problem, not fees as such."},
-      {t:"The editorial board lists a famous scientist who says she never agreed to it", b:0, why:"Listing people without consent is deception: a strong warning sign."},
-      {t:"The journal publishes mainly in Spanish", b:1, why:"Language says nothing about quality. Many strong journals publish in languages other than English."},
-      {t:"The website gives no physical address or named publisher", b:0, why:"Real publishers are identifiable and contactable; hiding who runs a journal is a warning sign."},
-      {t:"The journal claims to be in Web of Science, but a search there doesn’t find it", b:0, why:"False indexing claims are a common deception. The index itself is the authority."},
-      {t:"The journal is based in a lower-income country", b:1, why:"Location is not evidence of quality either way; judge the practices."}
+      {t:"The journal is two years old", b:1, why:"Every journal was new once, so look at how it works and not at its age."},
+      {t:"The journal charges an article processing charge", b:1, why:"Many reputable OA journals charge APCs. A fee only becomes a problem when it’s hidden or unclear."},
+      {t:"The editorial board lists a famous scientist who says she never agreed to it", b:0, why:"The journal is deceiving people if it lists someone who never agreed. That’s a strong warning sign."},
+      {t:"The journal publishes mainly in Spanish", b:1, why:"A journal’s language says nothing about its quality. Many strong journals publish in languages other than English."},
+      {t:"The website gives no physical address or named publisher", b:0, why:"With a real publisher, you can find out who they are and how to contact them. If a journal hides who runs it, that’s a warning sign."},
+      {t:"The journal claims to be in Web of Science, but a search there doesn’t find it", b:0, why:"Predatory journals often claim to be indexed when they aren’t. If the index doesn’t list the journal, believe the index."},
+      {t:"The journal is based in a lower-income country", b:1, why:"A journal’s location doesn’t show whether it’s good or bad. Look at how it works."}
     ]},
     {id:"t4u1-l5-x4", type:"match", q:"Match each notice to its meaning.", pairs:[
-      ["Correction","An error that doesn’t change the main conclusions has been fixed","The article stands, with the fix linked to it."],
-      ["Expression of concern","Editors have serious doubts and may be investigating","It’s a warning while the outcome is uncertain."],
-      ["Retraction","The findings can’t be relied on, or the work breached ethics","The article stays visible but is marked as retracted."],
-      ["Version of record","The publisher’s final published version","Not a notice at all: this is the formally published article."]
+      ["Correction","An error that doesn’t change the main conclusions has been fixed","The article still stands, and the correction is linked to it."],
+      ["Expression of concern","Editors have serious doubts and may be investigating","The editors don’t know the outcome yet, but they want to warn readers."],
+      ["Retraction","The findings can’t be relied on, or the work breached ethics","A retracted article stays visible, but it’s clearly marked as retracted."],
+      ["Version of record","The publisher’s final published version","The version of record isn’t a notice. It’s the formally published article itself."]
     ]},
     {id:"t4u1-l5-x5", type:"order", q:"Fatima wants to rely on a 2014 paper for a policy brief. Put sensible checks in order, from first to last.", items:[
-      {t:"Find the paper’s DOI (in her notes or by searching the title)", why:"She needs the DOI first, because it leads reliably to the publisher’s current page."},
-      {t:"Follow the DOI to the publisher’s page and look for notices", why:"The publisher’s page is the quickest and most authoritative place to see corrections or retractions."},
-      {t:"If no notice appears there, double-check in the Retraction Watch Database", why:"A second check, done after the first, in case a notice is hard to spot or the page isn’t updated."},
-      {t:"Once she knows the paper still stands, look for newer studies and reviews on the same question", why:"Even a paper that stands may have been overtaken by later evidence."},
-      {t:"Decide how much weight the paper can carry in her brief", why:"Only after checking status and newer evidence can she judge how far to rely on it."}
+      {t:"Find the paper’s DOI (in her notes or by searching the title)", why:"Fatima needs the DOI first, because it leads reliably to the publisher’s current page."},
+      {t:"Follow the DOI to the publisher’s page and look for notices", why:"The publisher’s page is the quickest place to see corrections or retractions, and it’s also the most authoritative."},
+      {t:"If no notice appears there, double-check in the Retraction Watch Database", why:"Fatima does this second check in case the notice is hard to spot or the publisher’s page isn’t up to date."},
+      {t:"Once she knows the paper still stands, look for newer studies and reviews on the same question", why:"A paper may still stand, but later evidence may have changed what we know about the question."},
+      {t:"Decide how much weight the paper can carry in her brief", why:"Fatima can only judge how far to rely on the paper when she has checked its status and the newer evidence."}
     ]},
     {id:"t4u1-l5-x6", type:"mcq", q:"A research team discovers a coding error that reverses the main finding of their own published paper. They ask the journal to retract it. What does this tell you?", options:[
-      {t:"The team is acting with integrity by correcting the record", ok:true, why:"Retraction for honest error is how the record is corrected. COPE’s guidelines include honest error as a reason to retract. Self-correction is good practice."},
-      {t:"The team committed misconduct", why:"An honest error isn’t misconduct. Misconduct means fabrication, falsification or plagiarism."},
-      {t:"All their other papers are unreliable", why:"One error doesn’t make all their work unreliable; their willingness to correct is a good sign."},
-      {t:"The journal should secretly delete the paper so nobody is misled", why:"Retracted papers stay visible and clearly marked, with a notice explaining why, so the record stays complete."}
+      {t:"The team is acting with integrity by correcting the record", ok:true, why:"Researchers who find an error in their own work should say so. COPE’s guidelines include honest error as a reason to retract, because that’s how the published record is corrected."},
+      {t:"The team committed misconduct", why:"The team made an honest error. Misconduct means fabrication, falsification or plagiarism."},
+      {t:"All their other papers are unreliable", why:"One error doesn’t make all their work unreliable. In fact, their willingness to correct it is a good sign."},
+      {t:"The journal should secretly delete the paper so nobody is misled", why:"Retracted papers stay visible and clearly marked, with a notice that explains why. This way, the record stays complete."}
     ]},
     {id:"t4u1-l5-x7", type:"mcq", q:"Lucía cited a paper in her thesis draft. She now learns it was retracted last month because the data couldn’t be verified. What should she do?", options:[
-      {t:"Remove or replace the citation, unless she is discussing the retraction itself", ok:true, why:"Check what she used it for. A retracted finding shouldn’t support an argument. Citing it as retracted is fine when the retraction itself is relevant."},
-      {t:"Keep it: it was valid when she found it", why:"What matters is whether the finding can be relied on now. It can’t."},
-      {t:"Keep it, but quote from the PDF she downloaded before the retraction was announced", why:"The old PDF doesn’t change the paper’s status; it just hides the notice."},
-      {t:"Delete her whole thesis chapter", why:"That is an overreaction. Usually only the claims that depended on that paper need attention."}
+      {t:"Remove or replace the citation, unless she is discussing the retraction itself", ok:true, why:"A retracted finding shouldn’t support an argument, so Lucía should check what she used it for. If the retraction itself is relevant, she can cite the paper as retracted."},
+      {t:"Keep it: it was valid when she found it", why:"The paper may have looked fine when Lucía found it, but nobody can rely on its findings now."},
+      {t:"Keep it, but quote from the PDF she downloaded before the retraction was announced", why:"The paper is retracted, whichever copy Lucía quotes from. The old PDF just doesn’t show the notice."},
+      {t:"Delete her whole thesis chapter", why:"Lucía doesn’t need to go that far. Usually only the claims that depended on that paper need attention."}
     ]},
     {id:"t4u1-l5-x8", type:"explain", q:"What does it mean to say that authority is “contextual”? Give an example of someone who is an authority on one question but not on another.", size:"3–4 sentences", hint:"The question you are asking decides what kind of authority you need.", model:"Authority isn’t a fixed badge a person or source carries everywhere; it depends on the question. For example, a cardiologist is an authority on how a heart drug works, but not on whether a city’s tax plan will raise revenue. Residents of a flooded village have authority on what the flood was like to live through, while a hydrologist’s study is the better source on how often such floods happen. So before trusting a source, ask whether its expertise fits this particular question.", points:["Says authority depends on the question or context", "Gives an example of authority on one question but not another", "Recognizes more than one kind of authority (expertise, position or lived experience)", "Draws the practical lesson: match the source’s expertise to the question"]}
    ],
@@ -760,65 +760,65 @@ ICA.addUnit({
   checkpoint:["t4u1-q02","t4u1-q05","t4u1-q10","t4u1-q13","t4u1-q15","t4u1-q19","t4u1-q22","t4u1-q24","t4u1-q28","t4u1-q31","t4u1-q35","t4u1-q38"],
   cpBank:[
    {id:"t4u1-cp01", lesson:"t4u1-l1", level:1, q:"Wanjiru counts cyclists at five intersections every morning for six months. She writes down exactly how she counted and posts her data and report online. What most clearly makes this research in the academic sense?", options:[
-     {t:"It took six months of careful counting every morning", why:"Time spent isn’t a defining feature. A long project can still be everyday research, and a short one can be systematic."},
-     {t:"It produced numbers and counts rather than interview notes", why:"Qualitative work such as interviews is research too. What matters is a fitting method, honest evidence and sharing for checking."},
-     {t:"Her stated method and shared data let others check it", ok:true, why:"A clear question, a method someone else could follow, and sharing for scrutiny are what turn private looking-up into research."},
-     {t:"It was done by a trained researcher at a university", why:"Research happens in agencies, companies, NGOs and communities too. The setting doesn’t make work research; the way it is done does."}]},
+     {t:"It took six months of careful counting every morning", why:"The amount of time doesn’t decide it. A long project can still be everyday research, and a short one can be systematic."},
+     {t:"It produced numbers and counts rather than interview notes", why:"Qualitative work such as interviews is research too. What matters is a fitting method, honest evidence and sharing the work for checking."},
+     {t:"Her stated method and shared data let others check it", ok:true, why:"Wanjiru has a clear question and a method that someone else could follow, and she shares her work so that others can check it. Private looking-up doesn’t have all of this."},
+     {t:"It was done by a trained researcher at a university", why:"People do research in agencies, companies, NGOs and communities too. What counts is how the work is done, not where."}]},
    {id:"t4u1-cp02", lesson:"t4u1-l2", level:1, q:"Rafael’s question is: **“How did teachers in 1970s Nairobi describe their working conditions?”** Which source is primary for this question?", options:[
-     {t:"A 2015 history book about schools in Kenya", why:"A modern historian’s book about the period is secondary for this question. It interprets the evidence. It is not the evidence itself."},
-     {t:"An encyclopedia entry on education in East Africa", why:"An encyclopedia summarizes other sources, so it’s tertiary. Use it to get your bearings, not as evidence."},
-     {t:"A review article comparing teacher pay across Africa", why:"A review summarizes earlier studies, so it’s secondary. It also answers a different question (pay, not how teachers described their work)."},
-     {t:"Letters that Nairobi teachers wrote to a newspaper in 1974", ok:true, why:"Documents from that time, written by the people the question is about, are primary evidence for a historical question like this."}]},
+     {t:"A 2015 history book about schools in Kenya", why:"The book was written much later by a historian who interprets the evidence, so it’s secondary for this question."},
+     {t:"An encyclopedia entry on education in East Africa", why:"An encyclopedia summarizes other sources, so it’s tertiary. Rafael can use it to get to know the topic, but not as evidence."},
+     {t:"A review article comparing teacher pay across Africa", why:"A review summarizes earlier studies, so it’s secondary. It also answers a different question, because it’s about pay and not about how teachers described their work."},
+     {t:"Letters that Nairobi teachers wrote to a newspaper in 1974", ok:true, why:"The teachers wrote these letters themselves, at the time that Rafael is asking about. For a historical question like this, they’re primary evidence."}]},
    {id:"t4u1-cp03", lesson:"t4u1-l4", level:1, q:"A university repository record for an article says **“Version: accepted manuscript”**. What are you most likely reading?", options:[
-     {t:"The peer-reviewed text without the publisher’s layout", ok:true, why:"An accepted manuscript has the peer-reviewed content. It does not have the publisher’s editing, typesetting or page numbers. Repositories can often legally keep it (green OA)."},
-     {t:"The author’s first draft, before any peer review", why:"That is the author’s original, or preprint. The accepted manuscript comes after review and revision."},
-     {t:"The publisher’s final formatted version with page numbers", why:"That is the version of record. It comes after the accepted manuscript, once copyediting and typesetting are done."},
-     {t:"A summary of the article written by repository staff", why:"Repositories hold the authors’ own versions of the full text, not summaries written by staff."}]},
+     {t:"The peer-reviewed text without the publisher’s layout", ok:true, why:"An accepted manuscript has the peer-reviewed content, but not the publisher’s editing, typesetting or page numbers. Repositories can often legally keep it (green OA)."},
+     {t:"The author’s first draft, before any peer review", why:"The first draft is called the author’s original, or preprint. The accepted manuscript comes after review and revision."},
+     {t:"The publisher’s final formatted version with page numbers", why:"The publisher’s final version is called the version of record. It comes after the accepted manuscript, once copyediting and typesetting are done."},
+     {t:"A summary of the article written by repository staff", why:"Repositories hold the authors’ own versions of the full text. Their staff don’t write summaries to replace them."}]},
    {id:"t4u1-cp04", lesson:"t4u1-l3", level:2, q:"A journal’s 2026 impact factor is **2.5**. It published **90** citable items in 2024 and **110** in 2025. How many 2026 citations did those items receive?", options:[
-     {t:"225", why:"This uses the 2024 items only (90 × 2.5). The impact factor counts citable items from **both** previous years: 90 + 110."},
-     {t:"500", ok:true, why:"Impact factor = citations ÷ citable items, so citations = 2.5 × (90 + 110) = 2.5 × 200 = 500."},
-     {t:"275", why:"This uses the 2025 items only (110 × 2.5). Both previous years go into the count of items."},
-     {t:"80", why:"This divides the items by the impact factor (200 ÷ 2.5). The impact factor is citations ÷ items, so you multiply to get citations."}]},
+     {t:"225", why:"You used only the 2024 items (90 × 2.5). The impact factor counts citable items from **both** previous years: 90 + 110."},
+     {t:"500", ok:true, why:"The impact factor is citations ÷ citable items. To get the citations, multiply: 2.5 × (90 + 110) = 2.5 × 200 = 500."},
+     {t:"275", why:"You used only the 2025 items (110 × 2.5). Both previous years go into the count of items."},
+     {t:"80", why:"You divided the items by the impact factor (200 ÷ 2.5). The impact factor is citations ÷ items, so you multiply to get citations."}]},
    {id:"t4u1-cp05", lesson:"t4u1-l3", level:3, q:"Rahim compares two papers. One is in a cell biology journal with an impact factor of 9.0. The other is in a mathematics journal with an impact factor of 1.2. A colleague says the first paper must be stronger. What is the best reply?", options:[
-     {t:"Agreed: a journal with a higher impact factor checks its papers more strictly", why:"The impact factor counts citations, not how strict review is. It says nothing direct about how one paper was checked."},
-     {t:"The opposite: low-impact journals are more careful because they have less pressure", why:"There is no rule like this either. Neither number tells you how good a particular paper is."},
-     {t:"Citation habits differ by field; judge each paper on its own merits", ok:true, why:"Comparing impact factors across fields is meaningless, and an average hides uneven citations. The questions from Lesson 5 (who, how, others’ responses, still standing?) judge the article itself."},
-     {t:"Only the mathematics paper can be judged, because its field cites less", why:"Both papers can be judged the same way: by who wrote them, how they were done, and how others have responded."}]},
+     {t:"Agreed: a journal with a higher impact factor checks its papers more strictly", why:"The impact factor counts citations. It doesn’t tell you how strict the review is or how carefully one paper was checked."},
+     {t:"The opposite: low-impact journals are more careful because they have less pressure", why:"There’s no rule like this either. Neither number tells you how good a particular paper is."},
+     {t:"Citation habits differ by field; judge each paper on its own merits", ok:true, why:"You can’t compare impact factors across fields, and an average hides how uneven citations are. To judge the article itself, use the questions from Lesson 5 (who, how, others’ responses, still standing?)."},
+     {t:"Only the mathematics paper can be judged, because its field cites less", why:"Rahim can judge both papers in the same way, by asking who wrote them, how the work was done and how others have responded."}]},
    {id:"t4u1-cp06", lesson:"t4u1-l4", level:2, q:"A journal run by a university press is free to read online under CC BY. It charges authors nothing, because a national research council pays its costs. Which open access route is this?", options:[
-     {t:"Green", why:"Green OA is when an author deposits a version in a repository. Here the journal itself publishes the article openly."},
-     {t:"Bronze", why:"Bronze means free to read with no open license, and access can be withdrawn. This journal uses CC BY."},
-     {t:"Hybrid", why:"Hybrid is a subscription journal that opens single articles for a fee. This journal is fully open and charges no fee."},
-     {t:"Diamond", ok:true, why:"Diamond OA charges neither readers nor authors. Universities, societies, governments or foundations pay the costs."}]},
+     {t:"Green", why:"Green OA means that an author deposits a version in a repository. Here the journal itself publishes the article openly."},
+     {t:"Bronze", why:"Bronze articles are free to read but have no open license, and access can be withdrawn. This journal uses CC BY."},
+     {t:"Hybrid", why:"A hybrid journal is a subscription journal that opens single articles for a fee. This journal is fully open and charges no fee."},
+     {t:"Diamond", ok:true, why:"Diamond OA journals charge neither readers nor authors. Universities, societies, governments or foundations pay the costs."}]},
    {id:"t4u1-cp07", lesson:"t4u1-l5", level:2, q:"After a week-long power cut, a town council asks two questions: (a) how many homes lost power, and for how long, and (b) how older residents coped. Which pairing fits best?", options:[
-     {t:"(a) the electricity company’s records, analyzed as numbers; (b) interviews with older residents", ok:true, why:"The method follows the question. Records give quantitative answers on scale; residents have the authority of lived experience on what coping was like."},
-     {t:"(a) interviews with older residents; (b) the electricity company’s records", why:"This swaps the methods. A few interviews can’t count homes, and company records can’t show how people experienced the cut."},
-     {t:"Both from the electricity company, because it is the official source", why:"Authority is contextual. The company has authority on outages, not on what residents lived through."},
-     {t:"Both from a survey of engineers, because they are the experts", why:"Engineers have expertise on the network. But the second question asks about residents’ experience, and on that residents themselves have authority."}]},
+     {t:"(a) the electricity company’s records, analyzed as numbers; (b) interviews with older residents", ok:true, why:"The company’s records give numbers, so they can show how many homes lost power and for how long. The older residents know from experience what coping was like, so interviews fit the second question."},
+     {t:"(a) interviews with older residents; (b) the electricity company’s records", why:"You’ve swapped the methods. A few interviews can’t count homes, and company records can’t show how people experienced the cut."},
+     {t:"Both from the electricity company, because it is the official source", why:"The company has authority on the outages, but not on what residents lived through. Different questions need different sources."},
+     {t:"Both from a survey of engineers, because they are the experts", why:"Engineers know a lot about the network. But the second question asks about residents’ experience, and the residents themselves have authority on that."}]},
    {id:"t4u1-cp08", lesson:"t4u1-l5", level:2, q:"Sung-min checks a long-established subscription journal published by a respected scholarly society. It isn’t listed in the DOAJ. What should he conclude from that alone?", options:[
-     {t:"It is probably predatory, because good journals are in the DOAJ", why:"The DOAJ lists open access journals only. A missing listing is not proof of anything, least of all for a subscription journal."},
-     {t:"Very little, since the DOAJ lists open access journals only", ok:true, why:"Being in the DOAJ is a good sign for an OA journal; not being in it says nothing on its own. He should use other checks, such as the ISSN Portal or indexes."},
-     {t:"It has been removed from the DOAJ for breaking its rules", why:"There’s no evidence of removal. A subscription journal would never be in the DOAJ in the first place."},
-     {t:"It is safe, because society journals can’t be predatory", why:"A society publisher is a good sign, but no single feature proves a journal good. Here, though, the DOAJ result simply tells him nothing."}]},
+     {t:"It is probably predatory, because good journals are in the DOAJ", why:"The DOAJ lists open access journals only. If a journal isn’t there, that doesn’t prove anything, and it matters even less for a subscription journal."},
+     {t:"Very little, since the DOAJ lists open access journals only", ok:true, why:"For an OA journal, being in the DOAJ is a good sign. Not being in it says nothing on its own, so Sung-min should use other checks, such as the ISSN Portal or indexes."},
+     {t:"It has been removed from the DOAJ for breaking its rules", why:"Nothing suggests that the journal was removed. A subscription journal would never be in the DOAJ in the first place."},
+     {t:"It is safe, because society journals can’t be predatory", why:"A society publisher is a good sign, but no single feature proves that a journal is good. The DOAJ result doesn’t tell Sung-min anything here."}]},
    {id:"t4u1-cp09", lesson:"t4u1-l5", level:2, q:"A journal links this notice to a paper: **“The labels on the two lines in Figure 2 were swapped. The results and conclusions are unchanged.”** What kind of notice is this, and what is the paper’s status?", options:[
-     {t:"A retraction; the paper should no longer be relied on", why:"A retraction is for findings that can’t be relied on or for ethics breaches. A swapped label that leaves the conclusions intact doesn’t meet that bar."},
-     {t:"An expression of concern; the editors doubt the findings", why:"An expression of concern signals serious doubts, often during an investigation. This notice says the conclusions are unchanged."},
-     {t:"A correction; the paper still stands, with the fix linked", ok:true, why:"A correction (erratum or corrigendum) fixes an error that doesn’t undermine the main findings. The article stands."},
+     {t:"A retraction; the paper should no longer be relied on", why:"A paper is retracted when its findings can’t be relied on or when it breached ethics. Here only two labels were swapped, and the conclusions are still intact."},
+     {t:"An expression of concern; the editors doubt the findings", why:"Editors publish an expression of concern when they have serious doubts, often during an investigation. This notice says the conclusions are unchanged."},
+     {t:"A correction; the paper still stands, with the fix linked", ok:true, why:"A correction (erratum or corrigendum) fixes an error that doesn’t undermine the main findings, so the article still stands."},
      {t:"No formal notice; the old version has been deleted without notice", why:"Journals fix the record openly with linked notices. They don’t silently delete published articles."}]},
    {id:"t4u1-cp10", lesson:"t4u1-l4", level:3, q:"Nadia posts a preprint on bioRxiv; it appears within two days. Ten months later, the peer-reviewed journal version is published with a larger sample and softer conclusions. Which statement is accurate?", options:[
-     {t:"The preprint is more trustworthy, because it shows the results before editors changed them", why:"Changes after review are usually corrections and improvements, not distortion. The preprint is the less-checked version."},
-     {t:"The two versions are equivalent, because the authors are the same", why:"Same authors don’t mean same content. Peer review and revision can change methods, samples and conclusions, as here."},
-     {t:"Ten months is suspiciously slow, which suggests the journal is not legitimate", why:"Months to a year is normal for peer review and revision. Very **fast** guaranteed review is the warning sign."},
-     {t:"Screening isn’t peer review; cite the journal version and note what changed", ok:true, why:"Preprint servers screen but don’t peer review. The version of record is the one to cite, and differences between versions are worth noticing."}]},
+     {t:"The preprint is more trustworthy, because it shows the results before editors changed them", why:"When a paper changes after review, it has usually been corrected and improved, not distorted. The preprint is the version that was checked less."},
+     {t:"The two versions are equivalent, because the authors are the same", why:"The same authors can still change their paper. Peer review and revision can affect the methods, samples and conclusions, and here the sample and conclusions changed."},
+     {t:"Ten months is suspiciously slow, which suggests the journal is not legitimate", why:"Peer review and revision normally take from a few months to a year. The warning sign is very **fast** guaranteed review."},
+     {t:"Screening isn’t peer review; cite the journal version and note what changed", ok:true, why:"Preprint servers screen papers but don’t peer-review them, so Nadia’s readers should cite the version of record. It’s also useful to notice what changed between the versions."}]},
    {id:"t4u1-cp11", lesson:"t4u1-l1", level:3, q:"Suppose a 2016 study reported a large effect. Three later teams found little or none, and a 2023 review concludes the effect is small. The 2016 paper has 900 citations. A blogger says, “900 citations prove it’s right.” What is the best reply?", options:[
-     {t:"Citations can be critical; the review of all the studies is a better guide", ok:true, why:"A paper is one turn in a conversation. A high citation count can include citations that challenge it, and a review summarizing many studies shows the weight of evidence."},
-     {t:"The blogger is right: so many citations mean experts accept the finding", why:"Being cited means being discussed, not being accepted. Here the later studies and the review point the other way."},
-     {t:"The later studies cancel it out, so nothing at all can be known about the effect", why:"Disagreement is normal. The review gives a reasoned answer (a small effect); uncertainty comes in degrees."},
-     {t:"Only the 2016 paper really counts, because it was the first to report it", why:"Being first doesn’t make a finding correct. Findings become reliable when different teams reach similar results."}]},
+     {t:"Citations can be critical; the review of all the studies is a better guide", ok:true, why:"Some of the 900 citations may come from papers that challenge the study. A review that summarizes many studies shows what the evidence as a whole says."},
+     {t:"The blogger is right: so many citations mean experts accept the finding", why:"A paper that’s cited often is discussed often, but the people who cite it may not agree with it. Here the later studies and the review point the other way."},
+     {t:"The later studies cancel it out, so nothing at all can be known about the effect", why:"Researchers often disagree, and we can still learn something. Here the review gives a reasoned answer (a small effect), even if some uncertainty remains."},
+     {t:"Only the 2016 paper really counts, because it was the first to report it", why:"The first study to report something can still be wrong. Findings become reliable when different teams reach similar results."}]},
    {id:"t4u1-cp12", lesson:"t4u1-l2", level:3, q:"Chen finds a think-tank report on a fuel tax. It was funded by a car industry association and not peer-reviewed, but it describes its method and lets readers download the data. What is the fairest way to use it?", options:[
-     {t:"Ignore it completely, because work that hasn’t been peer-reviewed isn’t real research", why:"Gray literature is often valuable, fast and local. Lack of peer review is a reason for care, not automatic rejection."},
-     {t:"Rely on it fully, because its method and data are open for anyone to check", why:"Open data are a good sign, but the funder has an interest in the result. The method and conclusions still need checking against other sources."},
-     {t:"Use it with care: weigh the funder’s interest, check the data, compare sources", ok:true, why:"Use these questions to judge gray literature. Who produced it, and why? Is the method described? Is the data available? Does it agree with other sources?"},
-     {t:"Use only the parts that support the argument you have already chosen", why:"Choosing evidence to fit a conclusion is the bias careful research avoids. Judge the whole report on its method and evidence."}]},
+     {t:"Ignore it completely, because work that hasn’t been peer-reviewed isn’t real research", why:"Gray literature is often valuable, fast and local. Without peer review, Chen should be careful with the report, but there’s no need to reject it."},
+     {t:"Rely on it fully, because its method and data are open for anyone to check", why:"Open data are a good sign, but the funder has an interest in the result. Chen still needs to check the method and conclusions against other sources."},
+     {t:"Use it with care: weigh the funder’s interest, check the data, compare sources", ok:true, why:"These are good questions for judging gray literature: Who produced it, and why? Is the method described? Is the data available? Does it agree with other sources?"},
+     {t:"Use only the parts that support the argument you have already chosen", why:"If Chen picks only the evidence that fits a conclusion, the work will be biased. Careful researchers judge the whole report on its method and evidence."}]},
   ],
   codex:[
    {id:"what-is-research", title:"What research is", aka:["research","scholarly research","inquiry","basic and applied research","empirical research"], tags:["research"],
@@ -1166,248 +1166,248 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t4u1-q01", lesson:"t4u1-l1", level:1, q:"In the academic sense, what makes something research?", options:[
-     {t:"Systematic inquiry that creates new knowledge and shares it for checking", ok:true, why:"A clear question, a fitting method, honest evidence and sharing the work so others can check it are the defining features."},
-     {t:"Reading many sources on a topic carefully and summarizing what they all say", why:"That’s everyday research: learning what is known, not creating something new."},
-     {t:"Any work done in a laboratory", why:"Labs are one setting. Archives, interviews, proofs and fieldwork are research too, and lab work isn’t research unless it’s systematic and shared."},
-     {t:"Any article with a reference list", why:"References show the writer used sources; they don’t make the work new or systematic."}
+     {t:"Systematic inquiry that creates new knowledge and shares it for checking", ok:true, why:"Research has a clear question, a fitting method and honest evidence, and the work is shared so that others can check it."},
+     {t:"Reading many sources on a topic carefully and summarizing what they all say", why:"When you read and summarize, you learn what’s already known. This is everyday research, because you don’t create anything new."},
+     {t:"Any work done in a laboratory", why:"Research also happens in archives, in interviews, in proofs and in the field. And lab work isn’t research unless it’s systematic and shared."},
+     {t:"Any article with a reference list", why:"A reference list shows that the writer used sources. It doesn’t make the work new or systematic."}
    ]},
    {id:"t4u1-q02", lesson:"t4u1-l1", level:2, q:"Which of these is non-empirical research?", options:[
-     {t:"A philosopher’s published argument about what fairness requires", ok:true, why:"It works with ideas and reasoning rather than observations, and others can check the argument."},
-     {t:"A survey of 2,000 bus passengers", why:"Surveys collect observations, so this is empirical research."},
-     {t:"Measuring river levels for ten years", why:"Measuring the world is empirical research."},
+     {t:"A philosopher’s published argument about what fairness requires", ok:true, why:"The philosopher works with ideas and reasoning rather than observations, and other people can check the argument."},
+     {t:"A survey of 2,000 bus passengers", why:"The survey collects observations from passengers, so it’s empirical research."},
+     {t:"Measuring river levels for ten years", why:"If you measure something in the world, you’re doing empirical research."},
      {t:"Interviews with nurses about night shifts", why:"Interviews collect qualitative observations, so this is empirical research."}
    ]},
    {id:"t4u1-q03", lesson:"t4u1-l1", level:2, q:"A water utility studies which of three pipe coatings lasts longest in its own network. What kind of research is this mainly?", options:[
-     {t:"Applied research", ok:true, why:"It aims to solve a specific practical problem for the utility."},
-     {t:"Basic research", why:"Basic research aims at general understanding without an immediate use; this has a clear practical aim."},
-     {t:"Not research, because a company is doing it", why:"Companies do research too, if it is systematic. Who does it doesn’t decide whether it counts."},
-     {t:"Tertiary research", why:"“Tertiary” describes sources that summarize others, not a kind of study."}
+     {t:"Applied research", ok:true, why:"The utility wants to solve a specific practical problem in its own network."},
+     {t:"Basic research", why:"Basic research aims at general understanding, without an immediate use. The utility has a clear practical aim."},
+     {t:"Not research, because a company is doing it", why:"Companies do research too, if they work systematically. It doesn’t matter who does it."},
+     {t:"Tertiary research", why:"Sources that summarize other sources are called “tertiary”. The word doesn’t describe a kind of study."}
    ]},
    {id:"t4u1-q04", lesson:"t4u1-l1", level:1, q:"What does the ACRL idea of “Scholarship as Conversation” mean for a reader?", options:[
-     {t:"Each paper is one turn in an ongoing discussion, so read it alongside related work", ok:true, why:"Scholars respond to and build on each other’s work over time; a single paper is rarely the last word."},
-     {t:"Researchers should write in a friendly, chatty style so more readers join in", why:"The frame is about how knowledge develops, not about writing style."},
+     {t:"Each paper is one turn in an ongoing discussion, so read it alongside related work", ok:true, why:"Scholars respond to each other’s work and build on it over time. A single paper is rarely the last word."},
+     {t:"Researchers should write in a friendly, chatty style so more readers join in", why:"The ACRL idea is about how knowledge develops, not about writing style."},
      {t:"Only spoken conference talks count as scholarship", why:"Articles, books and reports are all part of the conversation."},
-     {t:"The newest paper in the discussion always overrides and replaces all the older ones", why:"Newer isn’t automatically better. The conversation weighs all the evidence."}
+     {t:"The newest paper in the discussion always overrides and replaces all the older ones", why:"A newer paper isn’t automatically better. Scholars weigh all the evidence, old and new."}
    ]},
    {id:"t4u1-q05", lesson:"t4u1-l1", level:3, q:"Tomás hears: “Scientists keep changing their advice on this, so research can’t be trusted.” What is the best response?", options:[
-     {t:"Changing advice is research correcting itself; ask how strong the current evidence is", ok:true, why:"Change is the system working. Some conclusions are well established, others provisional; the strength of evidence varies."},
-     {t:"He’s right: if the advice keeps changing, none of it can be relied on at all", why:"This ignores that many conclusions rest on consistent evidence from many independent teams."},
-     {t:"Real research never changes its conclusions once it is published, so this isn’t research", why:"It does, and should, when new evidence appears."},
-     {t:"Only trust the very first study on any topic", why:"Early studies are often the least reliable; later work refines or corrects them."}
+     {t:"Changing advice is research correcting itself; ask how strong the current evidence is", ok:true, why:"Advice changes when researchers learn more. Some conclusions are well established and others are provisional, so ask how strong the evidence is."},
+     {t:"He’s right: if the advice keeps changing, none of it can be relied on at all", why:"That goes too far, because many conclusions rest on consistent evidence from many independent teams."},
+     {t:"Real research never changes its conclusions once it is published, so this isn’t research", why:"Real research does change its conclusions when new evidence appears, and it should."},
+     {t:"Only trust the very first study on any topic", why:"Early studies are often the least reliable. Later work refines or corrects them."}
    ]},
    {id:"t4u1-q06", lesson:"t4u1-l1", level:3, q:"Mei wants to know whether a new reading program helps children. She finds one exciting study from a single school. What should she do before recommending it?", options:[
-     {t:"Look for other studies and reviews, and see where this one fits among them", ok:true, why:"One study is one turn in the conversation; reviews of many studies give a better picture."},
-     {t:"Recommend it straight away: one positive study from a real school is proof", why:"Research gives evidence, not proof, and results from one school may not generalize."},
-     {t:"Reject it completely, because a study from only one school can’t tell her anything", why:"One study is weak evidence, not no evidence. Look for more before deciding."},
-     {t:"Ask a chatbot whether the program works and use its answer", why:"A chatbot may summarize or invent; she still needs to check the actual studies."}
+     {t:"Look for other studies and reviews, and see where this one fits among them", ok:true, why:"Mei has found only one study so far, and it may not show the whole picture. Reviews of many studies give a better one."},
+     {t:"Recommend it straight away: one positive study from a real school is proof", why:"Research gives us evidence, not proof. What worked in one school may not work in others."},
+     {t:"Reject it completely, because a study from only one school can’t tell her anything", why:"One study is weak evidence, but it still tells Mei something. She should look for more before she decides."},
+     {t:"Ask a chatbot whether the program works and use its answer", why:"A chatbot may summarize real studies or invent some. Mei still needs to check the studies themselves."}
    ]},
    {id:"t4u1-q07", lesson:"t4u1-l1", level:2, q:"Which question would interviews answer best?", options:[
-     {t:"How do new teachers describe their first month in the classroom?", ok:true, why:"Experiences and meanings are what qualitative interviews are designed to explore."},
-     {t:"What percentage of teachers leave within five years nationally?", why:"A national percentage needs records or a large survey, not in-depth interviews."},
-     {t:"Is a new classroom ventilation system quieter than the old one?", why:"Noise is measured directly with instruments."},
-     {t:"Did exam results change after class sizes fell?", why:"That needs analysis of results data over time."}
+     {t:"How do new teachers describe their first month in the classroom?", ok:true, why:"Researchers use qualitative interviews to explore people’s experiences and what they mean to them."},
+     {t:"What percentage of teachers leave within five years nationally?", why:"To get a national percentage, you need records or a large survey. In-depth interviews reach too few people."},
+     {t:"Is a new classroom ventilation system quieter than the old one?", why:"You’d use instruments to measure the noise directly."},
+     {t:"Did exam results change after class sizes fell?", why:"To answer this, you’d analyze data about exam results over time."}
    ]},
    {id:"t4u1-q08", lesson:"t4u1-l1", level:1, q:"Why is “sharing the work for others to check” part of what makes research reliable?", options:[
-     {t:"Others can find errors, repeat the work and build on it", ok:true, why:"Scrutiny by other people is the error-correcting step in the research cycle."},
-     {t:"Once work is shared publicly, it is automatically correct", why:"Sharing makes checking possible; it doesn’t make anything correct by itself."},
-     {t:"It makes the researcher famous, which proves expertise", why:"Fame isn’t evidence of correctness."},
-     {t:"Keeping research unshared is against the law in most countries", why:"It isn’t illegal; it just can’t benefit from others’ checking."}
+     {t:"Others can find errors, repeat the work and build on it", ok:true, why:"When other people check the work, they can find and correct errors. This is an important step in the research cycle."},
+     {t:"Once work is shared publicly, it is automatically correct", why:"Sharing work lets other people check it, but the work can still be wrong."},
+     {t:"It makes the researcher famous, which proves expertise", why:"Being famous doesn’t show that a researcher’s results are correct."},
+     {t:"Keeping research unshared is against the law in most countries", why:"Keeping research private isn’t illegal. But if nobody else sees it, nobody else can check it."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t4u1-q09", lesson:"t4u1-l2", level:1, q:"Which is a tertiary source?", options:[
      {t:"An encyclopedia entry on volcanoes", ok:true, why:"Encyclopedias summarize many secondary sources, so they are tertiary."},
-     {t:"A geologist’s report of new measurements at a volcano", why:"It reports original data, so it is a primary source."},
-     {t:"A review article comparing 40 volcano studies", why:"It analyzes primary studies, so it is a secondary source."},
-     {t:"Photos taken by a witness of an eruption", why:"They are original evidence from the time, so they are primary."}
+     {t:"A geologist’s report of new measurements at a volcano", why:"The geologist reports original data, so the report is a primary source."},
+     {t:"A review article comparing 40 volcano studies", why:"A review article analyzes primary studies, so it’s a secondary source."},
+     {t:"Photos taken by a witness of an eruption", why:"The photos are original evidence from the time, so they’re primary."}
    ]},
    {id:"t4u1-q10", lesson:"t4u1-l2", level:3, q:"Ana is studying **how television news in the 1980s portrayed farmers**. For her, a 1984 TV news report about a drought is…", options:[
-     {t:"A primary source, because it is the evidence of how TV news portrayed farmers", ok:true, why:"Her question is about the news coverage itself, so the coverage is primary evidence."},
-     {t:"A secondary source, because news reports describe events", why:"For a question about the drought, yes; but her question is about portrayal in the news, so the report is the thing studied."},
-     {t:"A tertiary source, because it is broadcast", why:"Format doesn’t decide the label; the relationship to the question does."},
-     {t:"Not a source, because it isn’t written", why:"Recordings, images and objects are sources too."}
+     {t:"A primary source, because it is the evidence of how TV news portrayed farmers", ok:true, why:"Ana’s question is about the news coverage itself, so the news report is primary evidence for her."},
+     {t:"A secondary source, because news reports describe events", why:"If Ana’s question were about the drought, you’d be right. But she’s studying how the news portrayed farmers, so the report itself is what she examines."},
+     {t:"A tertiary source, because it is broadcast", why:"The format doesn’t decide what kind of source it is. Think about how the report relates to Ana’s question."},
+     {t:"Not a source, because it isn’t written", why:"Sources don’t have to be written. Recordings, images and objects are sources too."}
    ]},
    {id:"t4u1-q11", lesson:"t4u1-l2", level:1, q:"Which feature best identifies a scholarly source?", options:[
-     {t:"Written by experts for experts, with full references", ok:true, why:"Audience and full documentation are the defining features. Most are also peer-reviewed, which means other experts checked them."},
-     {t:"Long, hard to read and full of technical words", why:"Difficulty isn’t a defining feature; some scholarly articles are short and clear."},
-     {t:"Has an impressive title", why:"Titles can imitate scholarly style; look at authors, references and review."},
-     {t:"Appears near the top of search results and has many views", why:"Ranking says nothing about whether a source is scholarly."}
+     {t:"Written by experts for experts, with full references", ok:true, why:"Scholarly sources are written for other experts and give full references. Most are also peer-reviewed, which means other experts checked them."},
+     {t:"Long, hard to read and full of technical words", why:"A text can be difficult without being scholarly, and some scholarly articles are short and clear."},
+     {t:"Has an impressive title", why:"Anyone can write a title that sounds scholarly. Look at the authors, the references and the review process."},
+     {t:"Appears near the top of search results and has many views", why:"A high place in the search results doesn’t tell you whether a source is scholarly."}
    ]},
    {id:"t4u1-q12", lesson:"t4u1-l2", level:2, q:"Which is gray literature?", options:[
-     {t:"A national statistics office’s annual report on household income", ok:true, why:"Produced by a government body whose main job isn’t publishing: gray literature."},
-     {t:"An article in a peer-reviewed economics journal", why:"That’s formal scholarly publishing."},
-     {t:"A book from a commercial publisher", why:"Commercial publishing is the opposite of gray literature."},
-     {t:"A newspaper column", why:"That’s a popular source from a commercial publisher."}
+     {t:"A national statistics office’s annual report on household income", ok:true, why:"A government office produced this report, and publishing isn’t its main job. Reports like this are called gray literature."},
+     {t:"An article in a peer-reviewed economics journal", why:"An article in a peer-reviewed journal is part of formal scholarly publishing."},
+     {t:"A book from a commercial publisher", why:"Gray literature is produced outside commercial publishing, so a commercial publisher’s book doesn’t count."},
+     {t:"A newspaper column", why:"A newspaper column is a popular source from a commercial publisher."}
    ]},
    {id:"t4u1-q13", lesson:"t4u1-l2", level:3, q:"Kenji is writing about a flood that happened three weeks ago. He finds no journal articles about it. Why?", options:[
-     {t:"Journal articles take months or years to appear; use reports, data and news for now", ok:true, why:"The information cycle: scholarly sources come later. Gray literature and news come first."},
-     {t:"The flood wasn’t important enough for research", why:"Timing, not importance, explains the gap."},
-     {t:"Journals don’t publish research about floods or other natural disasters", why:"They do, once research has been done and reviewed."},
-     {t:"He needs a paid database, because free search tools never show any journal articles", why:"Free tools do show journal articles; there just aren’t any yet."}
+     {t:"Journal articles take months or years to appear; use reports, data and news for now", ok:true, why:"In the information cycle, news and gray literature come first. Scholarly sources take longer."},
+     {t:"The flood wasn’t important enough for research", why:"The flood may be very important. Kenji can’t find articles yet because it happened only three weeks ago."},
+     {t:"Journals don’t publish research about floods or other natural disasters", why:"Journals do publish research about floods and other disasters, but only after it has been done and reviewed."},
+     {t:"He needs a paid database, because free search tools never show any journal articles", why:"Free search tools do show journal articles. There just aren’t any about this flood yet."}
    ]},
    {id:"t4u1-q14", lesson:"t4u1-l2", level:2, q:"Why do careful systematic reviews also search gray literature such as reports, theses and trial registries?", options:[
-     {t:"Studies with null results often never reach journals, so leaving them out biases the review", ok:true, why:"This is publication bias; gray literature helps balance the evidence."},
-     {t:"Gray literature is always more reliable than journal articles, so careful reviews should prefer it", why:"It varies in quality; it’s searched for completeness, not because it’s better."},
-     {t:"Journals forbid reviews from citing other journals", why:"They don’t. Reviews cite many journal articles."},
+     {t:"Studies with null results often never reach journals, so leaving them out biases the review", ok:true, why:"This problem is called publication bias. If reviewers search gray literature too, the evidence is more balanced."},
+     {t:"Gray literature is always more reliable than journal articles, so careful reviews should prefer it", why:"The quality of gray literature varies. Reviewers search it to get a complete picture, not because it’s better."},
+     {t:"Journals forbid reviews from citing other journals", why:"Journals don’t forbid this. Reviews cite many journal articles."},
      {t:"Gray literature goes through stricter peer review than most journal articles do", why:"Much gray literature isn’t peer-reviewed at all."}
    ]},
    {id:"t4u1-q15", lesson:"t4u1-l2", level:2, q:"In which field are peer-reviewed conference papers often the main way new results are published?", options:[
-     {t:"Computer science", ok:true, why:"In computing and some engineering fields, major conferences are important, selective, peer-reviewed venues."},
-     {t:"History", why:"History relies mostly on monographs and journal articles."},
-     {t:"Law", why:"Legal scholarship appears mainly in journals and books."},
-     {t:"Literary studies", why:"Monographs and journal articles dominate."}
+     {t:"Computer science", ok:true, why:"In computing and some engineering fields, the major conferences are important and selective, and they peer-review the papers."},
+     {t:"History", why:"Historians publish mostly in monographs and journal articles."},
+     {t:"Law", why:"Legal scholars publish mainly in journals and books."},
+     {t:"Literary studies", why:"Scholars in literary studies publish mostly monographs and journal articles."}
    ]},
    {id:"t4u1-q16", lesson:"t4u1-l2", level:3, q:"Priya finds an editorial in a top medical journal arguing for a new screening test. What should she keep in mind?", options:[
-     {t:"An editorial is opinion; look for the studies it relies on", ok:true, why:"Editorials are usually not peer-reviewed research. Article type matters. Editorials argue a view. Research articles and reviews provide the evidence."},
-     {t:"Everything published in a top journal is peer-reviewed research", why:"Journals publish editorials, letters, news and commentary as well as research."},
-     {t:"Editorials are tertiary sources and can be ignored", why:"They can be useful, as opinions from experts; they just aren’t research evidence."},
-     {t:"It must be wrong because it’s opinion", why:"Opinions can be well informed. She should check the evidence behind it."}
+     {t:"An editorial is opinion; look for the studies it relies on", ok:true, why:"An editorial argues for a view, and it usually isn’t peer-reviewed research. Priya should look at the research articles and reviews for the evidence."},
+     {t:"Everything published in a top journal is peer-reviewed research", why:"Journals publish research, but they also publish editorials, letters, news and commentary."},
+     {t:"Editorials are tertiary sources and can be ignored", why:"Editorials can be useful, because they give the opinions of experts. But they aren’t research evidence."},
+     {t:"It must be wrong because it’s opinion", why:"An opinion can be well informed. Priya should check the evidence behind it."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t4u1-q17", lesson:"t4u1-l3", level:1, q:"What is a desk rejection?", options:[
-     {t:"A journal editor rejects a paper without sending it to peer reviewers", ok:true, why:"Editors screen submissions first; many are rejected at this stage for scope or quality."},
-     {t:"Peer reviewers reject a paper after reading it in full and writing reports", why:"That’s rejection after review, not desk rejection."},
-     {t:"An author withdraws a paper", why:"That’s a withdrawal by the author."},
-     {t:"A paper is retracted after publication", why:"Retraction happens after publication; desk rejection happens at the very start."}
+     {t:"A journal editor rejects a paper without sending it to peer reviewers", ok:true, why:"Editors screen submissions first. They reject many papers at this stage because of their scope or quality."},
+     {t:"Peer reviewers reject a paper after reading it in full and writing reports", why:"If peer reviewers have already read the paper, it’s a rejection after review. A desk rejection happens earlier."},
+     {t:"An author withdraws a paper", why:"When the author takes the paper back, it’s called a withdrawal."},
+     {t:"A paper is retracted after publication", why:"A retraction happens after publication. A desk rejection happens at the very start."}
    ]},
    {id:"t4u1-q18", lesson:"t4u1-l3", level:1, q:"In double-anonymous peer review…", options:[
-     {t:"Neither the authors nor the reviewers know each other’s identities", ok:true, why:"Both sides are hidden, mainly to reduce bias about who the authors are."},
-     {t:"Two reviewers are used", why:"The number of reviewers is a separate matter."},
-     {t:"Everyone’s names are published", why:"That describes open or transparent review."},
-     {t:"Reviewers know the authors, but authors don’t know the reviewers", why:"That’s single-anonymous review."}
+     {t:"Neither the authors nor the reviewers know each other’s identities", ok:true, why:"The names are hidden on both sides, mainly to reduce bias about who the authors are."},
+     {t:"Two reviewers are used", why:"“Double” doesn’t refer to the number of reviewers, which is a separate matter."},
+     {t:"Everyone’s names are published", why:"Names are published in open or transparent review."},
+     {t:"Reviewers know the authors, but authors don’t know the reviewers", why:"If only the reviewers’ names are hidden, it’s called single-anonymous review."}
    ]},
    {id:"t4u1-q19", lesson:"t4u1-l3", level:2, q:"In 2025 a journal’s 2023 and 2024 items received 450 citations. It published 80 citable items in 2023 and 70 in 2024. What is its 2025 impact factor?", options:[
      {t:"3.0", ok:true, why:"450 ÷ (80 + 70) = 450 ÷ 150 = 3.0."},
-     {t:"5.6", why:"That’s 450 ÷ 80, which uses only the 2023 items. Use both years."},
-     {t:"6.4", why:"That’s 450 ÷ 70, which uses only the 2024 items. Use both years."},
-     {t:"225", why:"That’s 450 ÷ 2, which divides by the number of years instead of the number of items."}
+     {t:"5.6", why:"You divided 450 by 80, so you used only the 2023 items. Use the items from both years."},
+     {t:"6.4", why:"You divided 450 by 70, so you used only the 2024 items. Use the items from both years."},
+     {t:"225", why:"You divided 450 by 2, the number of years. Divide by the number of items instead."}
    ]},
    {id:"t4u1-q20", lesson:"t4u1-l3", level:2, q:"Why is a journal’s impact factor a poor guide to the quality of one article in it?", options:[
-     {t:"It’s an average for the whole journal, so it says little about any single paper", ok:true, why:"Citation counts are very uneven. A few highly cited papers can raise the average; most papers in the journal may be cited far less."},
-     {t:"It’s worked out separately by the peer reviewers of each article, so it varies too much", why:"It’s calculated by Clarivate from citation data, not by reviewers."},
-     {t:"It counts only citations from the same journal", why:"It counts citations from across the indexed literature."},
-     {t:"It is a random number the publisher assigns each year", why:"It follows a defined formula; the problem is what it measures, not randomness."}
+     {t:"It’s an average for the whole journal, so it says little about any single paper", ok:true, why:"Citations are spread very unevenly. A few highly cited papers can raise the average, while most papers in the journal may be cited far less."},
+     {t:"It’s worked out separately by the peer reviewers of each article, so it varies too much", why:"Clarivate calculates the impact factor from citation data. The reviewers have nothing to do with it."},
+     {t:"It counts only citations from the same journal", why:"The impact factor counts citations from across the indexed literature, not just from one journal."},
+     {t:"It is a random number the publisher assigns each year", why:"The impact factor isn’t random, because it follows a defined formula. The problem is what it measures."}
    ]},
    {id:"t4u1-q21", lesson:"t4u1-l3", level:2, q:"Which problem is ordinary peer review **least** likely to catch?", options:[
-     {t:"Data that was fabricated but looks plausible", ok:true, why:"Reviewers rarely see raw data and aren’t investigators. Skillful fabrication often gets past them."},
-     {t:"A conclusion that goes far beyond the results", why:"Overclaiming is exactly what reviewers look for."},
-     {t:"A method that can’t answer the question", why:"Judging the design is reviewers’ core job."},
-     {t:"Ignoring the most important earlier study", why:"Experts in the field usually notice missing key literature."}
+     {t:"Data that was fabricated but looks plausible", ok:true, why:"Reviewers rarely see the raw data, and they aren’t investigators. Skillful fabrication often gets past them."},
+     {t:"A conclusion that goes far beyond the results", why:"Reviewers look for this kind of problem. They compare the conclusions with the results."},
+     {t:"A method that can’t answer the question", why:"One of the reviewers’ main tasks is to judge the design of the study."},
+     {t:"Ignoring the most important earlier study", why:"Experts in the field usually notice when an important study is missing."}
    ]},
    {id:"t4u1-q22", lesson:"t4u1-l3", level:3, q:"A university promotion committee plans to score staff by the impact factors of the journals they published in. Which statement reflects DORA?", options:[
-     {t:"Assess the work itself, not the journals it appeared in", ok:true, why:"DORA generally recommends that you not use journal-based metrics, such as impact factors, to judge single articles or researchers."},
-     {t:"Impact factors are fine for individuals if averaged over many papers", why:"Averaging journal averages still measures venues, not the person’s work."},
-     {t:"DORA requires all journals to stop calculating impact factors", why:"DORA is about how metrics are used in assessment, not a ban on calculating them."},
-     {t:"DORA applies only to journals, not universities", why:"Its recommendations are for funders, institutions, publishers, metric providers and researchers."}
+     {t:"Assess the work itself, not the journals it appeared in", ok:true, why:"DORA generally recommends that you don’t use journal-based metrics, such as impact factors, to judge single articles or researchers."},
+     {t:"Impact factors are fine for individuals if averaged over many papers", why:"If you average the impact factors, you’re still measuring the journals and not the person’s work."},
+     {t:"DORA requires all journals to stop calculating impact factors", why:"DORA is about how people use metrics in assessment. It doesn’t ban journals from calculating them."},
+     {t:"DORA applies only to journals, not universities", why:"DORA has recommendations for funders, institutions, publishers, metric providers and researchers."}
    ]},
    {id:"t4u1-q23", lesson:"t4u1-l3", level:1, q:"What does a reviewer typically recommend at the end of a peer review?", options:[
-     {t:"Accept, minor revisions, major revisions or reject", ok:true, why:"These are the usual recommendations; the editor makes the final decision."},
-     {t:"The paper’s impact factor", why:"Impact factors are journal-level metrics calculated by Clarivate."},
-     {t:"How much the authors should pay", why:"Fees aren’t the reviewer’s concern."},
-     {t:"Whether the paper is true", why:"Review judges whether the work is sound; whether findings hold needs replication."}
+     {t:"Accept, minor revisions, major revisions or reject", ok:true, why:"Reviewers usually recommend one of these four, and then the editor makes the final decision."},
+     {t:"The paper’s impact factor", why:"Clarivate calculates impact factors, and it does this for whole journals, not for single papers."},
+     {t:"How much the authors should pay", why:"Reviewers don’t deal with fees."},
+     {t:"Whether the paper is true", why:"Reviewers judge whether the work is sound. To find out whether the findings hold, other teams have to repeat the study."}
    ]},
    {id:"t4u1-q24", lesson:"t4u1-l3", level:3, q:"In a 2015 project, about 100 psychology studies were repeated; 97% of the originals had significant results but only 36% of the repetitions did. What is the most accurate lesson?", options:[
-     {t:"Peer review doesn’t guarantee a result will replicate", ok:true, why:"The project showed that published, reviewed findings often didn’t repeat, which is why replication matters. So look for findings that have been repeated."},
-     {t:"64% of psychology is fraud", why:"A failed replication can have many causes, such as chance, small samples or differences in setting. It isn’t evidence of fraud."},
-     {t:"Peer review is useless and should be abolished in psychology", why:"The project prompted reforms to strengthen research, not to abandon review."},
-     {t:"The repeated studies must have been done badly", why:"The replications were carefully planned; dismissing them misses the point."}
+     {t:"Peer review doesn’t guarantee a result will replicate", ok:true, why:"All of these findings had been reviewed and published, but many of them didn’t repeat. When you read about a result, look for studies that have repeated it."},
+     {t:"64% of psychology is fraud", why:"A replication can fail for many reasons, such as chance, small samples or differences in setting. A failed one isn’t evidence of fraud."},
+     {t:"Peer review is useless and should be abolished in psychology", why:"The project led to reforms that strengthen research. The aim wasn’t to give up peer review."},
+     {t:"The repeated studies must have been done badly", why:"The replications were carefully planned, so you can’t explain the results by saying they were done badly."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t4u1-q25", lesson:"t4u1-l4", level:1, q:"What is green open access?", options:[
-     {t:"The author deposits a version of the article in a repository", ok:true, why:"Green OA is self-archiving, often of the accepted manuscript."},
-     {t:"The publisher makes the article free immediately for a fee", why:"That’s gold OA."},
-     {t:"Research about the environment", why:"The color names describe access routes, not topics."},
-     {t:"A journal that charges neither readers nor authors", why:"That’s diamond OA."}
+     {t:"The author deposits a version of the article in a repository", ok:true, why:"Green OA is also called self-archiving. Authors often deposit the accepted manuscript."},
+     {t:"The publisher makes the article free immediately for a fee", why:"If the publisher makes the article free immediately for a fee, it’s gold OA."},
+     {t:"Research about the environment", why:"The colors are names for different access routes. They have nothing to do with the topic of the research."},
+     {t:"A journal that charges neither readers nor authors", why:"A journal that charges neither readers nor authors is diamond OA."}
    ]},
    {id:"t4u1-q26", lesson:"t4u1-l4", level:1, q:"What is a version of record?", options:[
-     {t:"The publisher’s final, formally published version of an article", ok:true, why:"It’s the copyedited, typeset version, usually with a DOI, that you normally cite."},
-     {t:"The first draft an author posts online", why:"That’s the author’s original or preprint."},
-     {t:"The author’s accepted text after peer review but before copyediting", why:"That’s the accepted manuscript."},
-     {t:"A recording of a conference talk", why:"A talk isn’t a version of a journal article."}
+     {t:"The publisher’s final, formally published version of an article", ok:true, why:"The version of record has been copyedited and typeset, and it usually has a DOI. This is the version you normally cite."},
+     {t:"The first draft an author posts online", why:"The first draft is called the author’s original or preprint."},
+     {t:"The author’s accepted text after peer review but before copyediting", why:"The accepted text before copyediting is called the accepted manuscript."},
+     {t:"A recording of a conference talk", why:"A recording of a talk isn’t a version of a journal article."}
    ]},
    {id:"t4u1-q27", lesson:"t4u1-l4", level:2, q:"An article is free to read on the publisher’s site but has no open license. What kind of access is this?", options:[
-     {t:"Bronze", ok:true, why:"Bronze OA is free to read without an open license; the publisher can withdraw access."},
-     {t:"Diamond", why:"Diamond journals are fully OA, usually with open licenses, and charge no APCs."},
-     {t:"Green", why:"Green OA is in a repository, not on the publisher’s site."},
-     {t:"Hybrid", why:"Hybrid OA articles are paid-for OA in subscription journals, normally with an open license."}
+     {t:"Bronze", ok:true, why:"You can read a bronze OA article for free, but it has no open license, and the publisher can withdraw access."},
+     {t:"Diamond", why:"Diamond journals are fully OA and charge no APCs. They usually have open licenses."},
+     {t:"Green", why:"Green OA articles are in a repository, not on the publisher’s site."},
+     {t:"Hybrid", why:"In hybrid OA, someone pays to open an article in a subscription journal. These articles normally have an open license."}
    ]},
    {id:"t4u1-q28", lesson:"t4u1-l4", level:3, q:"Oluwaseun reads a medRxiv paper claiming a common drug halves hospital stays. A friend says, “It’s on a science website, so it’s been checked.” What’s accurate?", options:[
-     {t:"medRxiv only screens papers; they haven’t been peer-reviewed", ok:true, why:"Preprint servers do basic screening only. Reviewers have not checked the findings. medRxiv also warns that preprints shouldn’t guide clinical practice."},
-     {t:"Everything posted on medRxiv has already passed full peer review", why:"medRxiv is a preprint server: papers are posted before peer review."},
-     {t:"medRxiv papers are fake", why:"They are genuine research reports, just not yet reviewed."},
-     {t:"It’s reliable once it has been shared widely", why:"Popularity isn’t a check on quality."}
+     {t:"medRxiv only screens papers; they haven’t been peer-reviewed", ok:true, why:"Preprint servers do only basic screening, so reviewers haven’t checked these findings. medRxiv also warns that preprints shouldn’t guide clinical practice."},
+     {t:"Everything posted on medRxiv has already passed full peer review", why:"medRxiv is a preprint server, so papers are posted there before peer review."},
+     {t:"medRxiv papers are fake", why:"The papers on medRxiv are genuine research reports. They just haven’t been reviewed yet."},
+     {t:"It’s reliable once it has been shared widely", why:"People also share things that are wrong. A paper’s popularity doesn’t tell you about its quality."}
    ]},
    {id:"t4u1-q29", lesson:"t4u1-l4", level:2, q:"Which is a legal way to read a paywalled article for free?", options:[
-     {t:"Find the accepted manuscript in the author’s university repository", ok:true, why:"Repositories legally hold accepted manuscripts under publisher policies (green OA)."},
-     {t:"Download it from a site offering millions of copied paywalled papers", why:"Shadow libraries infringe copyright in most countries."},
-     {t:"Use a friend’s university password", why:"Sharing your login usually breaks the university’s license terms and rules."},
-     {t:"Screenshot the abstract and assume that’s the paper", why:"The abstract isn’t the paper, and reading only it can mislead."}
+     {t:"Find the accepted manuscript in the author’s university repository", ok:true, why:"Publisher policies allow repositories to hold accepted manuscripts legally (green OA)."},
+     {t:"Download it from a site offering millions of copied paywalled papers", why:"Sites like this are called shadow libraries, and they infringe copyright in most countries."},
+     {t:"Use a friend’s university password", why:"If your friend shares a login, it usually breaks the university’s rules and license terms."},
+     {t:"Screenshot the abstract and assume that’s the paper", why:"The abstract is only a short summary. If you read nothing else, you can get the wrong idea about the paper."}
    ]},
    {id:"t4u1-q30", lesson:"t4u1-l4", level:3, q:"Hana wants to reuse a chart from an open access article in a workshop handout she will sell. The article uses CC BY-NC. What applies?", options:[
-     {t:"Selling isn’t allowed under NC; she needs permission or another source", ok:true, why:"NC means non-commercial. CC BY-NC allows reuse with credit only for non-commercial purposes."},
-     {t:"Open access means any reuse is allowed, including selling it", why:"Reuse depends on the license; NC rules out commercial use."},
-     {t:"She can sell the handout if she removes the authors’ names and credit line", why:"All CC licenses require credit (attribution)."},
-     {t:"Charts are never covered by licenses", why:"Figures in articles are covered by the article’s license and copyright."}
+     {t:"Selling isn’t allowed under NC; she needs permission or another source", ok:true, why:"NC means non-commercial. With CC BY-NC, Hana can reuse the chart with credit, but only for non-commercial purposes."},
+     {t:"Open access means any reuse is allowed, including selling it", why:"The license decides how you can reuse an article, and NC rules out commercial use."},
+     {t:"She can sell the handout if she removes the authors’ names and credit line", why:"All CC licenses require credit (attribution), so Hana can’t remove the authors’ names."},
+     {t:"Charts are never covered by licenses", why:"The article’s license and copyright cover its figures too."}
    ]},
    {id:"t4u1-q31", lesson:"t4u1-l4", level:2, q:"What does Plan S, launched in 2018 by a group of research funders, require?", options:[
-     {t:"Research they fund must be open access immediately, from 2021", ok:true, why:"Plan S requires immediate OA via OA journals, platforms or repositories with no embargo."},
-     {t:"All journals worldwide must stop charging any fees to authors or readers", why:"Plan S applies to research funded by its members, not to all journals."},
-     {t:"Preprints must replace journals", why:"Plan S is about open access, not abolishing journals."},
-     {t:"Researchers must pay to read research", why:"The opposite: it aims to make funded research free to read."}
+     {t:"Research they fund must be open access immediately, from 2021", ok:true, why:"Plan S requires immediate OA with no embargo. Researchers can use OA journals, platforms or repositories."},
+     {t:"All journals worldwide must stop charging any fees to authors or readers", why:"Plan S applies only to research that its members fund, not to all journals."},
+     {t:"Preprints must replace journals", why:"Plan S is about open access. It doesn’t want to abolish journals."},
+     {t:"Researchers must pay to read research", why:"Plan S wants the opposite. Research that its members fund should be free to read."}
    ]},
    {id:"t4u1-q32", lesson:"t4u1-l4", level:1, q:"Who usually pays for subscriptions to academic journals?", options:[
-     {t:"Libraries, mainly at universities and research institutions", ok:true, why:"The subscription model relies on library budgets."},
-     {t:"The authors of the articles", why:"In the subscription model, authors usually pay nothing to publish and aren’t paid."},
-     {t:"Peer reviewers", why:"Reviewers usually work unpaid and don’t fund subscriptions."},
-     {t:"Nobody: subscriptions are free", why:"Subscriptions cost money; that’s what creates paywalls."}
+     {t:"Libraries, mainly at universities and research institutions", ok:true, why:"In the subscription model, the money comes from library budgets."},
+     {t:"The authors of the articles", why:"In the subscription model, authors usually don’t pay to publish, and they aren’t paid either."},
+     {t:"Peer reviewers", why:"Reviewers usually work unpaid, and they don’t pay for the subscriptions either."},
+     {t:"Nobody: subscriptions are free", why:"Journals charge money for subscriptions, and that’s why there are paywalls."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t4u1-q33", lesson:"t4u1-l5", level:1, q:"What does “Authority Is Constructed and Contextual” mean?", options:[
-     {t:"Kinds of authority differ, and the question decides how much you need", ok:true, why:"Communities recognize different kinds of authority. Authority depends on expertise relevant to the question and on the context of use."},
-     {t:"Only people with doctorates in the field have real authority on any question", why:"Lived experience and official position can also carry authority, for the right question."},
-     {t:"An expert’s authority is the same for every question and in every setting", why:"A specialist in one field isn’t an authority in another."},
-     {t:"No one has more authority than anyone else", why:"Authority varies; the frame asks you to judge it in context, not to deny it."}
+     {t:"Kinds of authority differ, and the question decides how much you need", ok:true, why:"Communities recognize different kinds of authority. It depends on who has expertise that’s relevant to the question, and on how you want to use the information."},
+     {t:"Only people with doctorates in the field have real authority on any question", why:"For the right question, people can also have authority through lived experience or an official position."},
+     {t:"An expert’s authority is the same for every question and in every setting", why:"A specialist in one field isn’t an authority in another, so it depends on the question."},
+     {t:"No one has more authority than anyone else", why:"Some people do have more authority than others. The idea is that you judge it in context, not that you deny it."}
    ]},
    {id:"t4u1-q34", lesson:"t4u1-l5", level:2, q:"Which is the strongest warning sign of a predatory journal?", options:[
      {t:"It guarantees acceptance within 72 hours", ok:true, why:"Real peer review takes time and can’t guarantee acceptance."},
-     {t:"It charges an article processing charge", why:"Many reputable OA journals charge APCs; hidden or unclear fees are the warning sign."},
-     {t:"It was founded three years ago", why:"New journals can be excellent."},
-     {t:"It publishes in Portuguese", why:"Language says nothing about quality."}
+     {t:"It charges an article processing charge", why:"Many reputable OA journals charge APCs. A fee is a warning sign only when it’s hidden or unclear."},
+     {t:"It was founded three years ago", why:"A new journal can be excellent, so its age isn’t a strong warning sign."},
+     {t:"It publishes in Portuguese", why:"A journal’s language says nothing about its quality."}
    ]},
    {id:"t4u1-q35", lesson:"t4u1-l5", level:3, q:"Amara gets an email inviting her to submit to a journal. It has the same name as a well-known journal, but its website address is different from the one in Scopus. What is this most likely to be?", options:[
-     {t:"A hijacked journal: a fake site copying a real journal’s identity", ok:true, why:"Matching name, different site: compare the ISSN and URL with the index record and reach the journal from the index or publisher."},
-     {t:"A preprint server", why:"Preprint servers don’t pose as journals or invite submissions this way."},
-     {t:"A normal second website that the journal uses for its submissions", why:"Possible but unlikely; the mismatch with the index record is a classic hijacking sign that needs checking."},
-     {t:"A diamond open access version of the journal", why:"Access models don’t create a separate site with a different address under the same name."}
+     {t:"A hijacked journal: a fake site copying a real journal’s identity", ok:true, why:"The name matches, but the site doesn’t. Amara should compare the ISSN and URL with the index record, and go to the journal through the index or the publisher."},
+     {t:"A preprint server", why:"Preprint servers don’t pretend to be journals, and they don’t send invitations like this."},
+     {t:"A normal second website that the journal uses for its submissions", why:"This is possible but unlikely. When the address doesn’t match the index record, it’s a classic sign of a fake site, so Amara needs to check it."},
+     {t:"A diamond open access version of the journal", why:"A journal doesn’t get a second site with a different address because of its access model."}
    ]},
    {id:"t4u1-q36", lesson:"t4u1-l5", level:1, q:"What usually happens to a retracted article?", options:[
-     {t:"It stays online, clearly marked as retracted, with a notice explaining why", ok:true, why:"Keeping it visible but marked keeps the record complete and warns readers."},
-     {t:"It is deleted without trace", why:"Deleting it would confuse anyone who cited it; journals mark it instead."},
-     {t:"It is removed, and all its authors are automatically banned from publishing again", why:"Retraction isn’t a punishment and can result from honest error."},
+     {t:"It stays online, clearly marked as retracted, with a notice explaining why", ok:true, why:"The article stays visible so that the record is complete, and the notice warns readers."},
+     {t:"It is deleted without trace", why:"If the article disappeared, anyone who had cited it would be confused. Journals mark it instead."},
+     {t:"It is removed, and all its authors are automatically banned from publishing again", why:"A retraction isn’t a punishment, and it can be the result of an honest error."},
      {t:"It is moved to a preprint server", why:"Retracted articles aren’t turned into preprints."}
    ]},
    {id:"t4u1-q37", lesson:"t4u1-l5", level:2, q:"According to COPE’s guidelines, which can be a reason to retract a paper?", options:[
-     {t:"An honest error, such as a miscalculation, that makes the findings unreliable", ok:true, why:"COPE lists honest error as well as misconduct when findings are unreliable."},
-     {t:"The authors changed jobs", why:"Job changes have nothing to do with the reliability of findings."},
-     {t:"A later study found a slightly different result", why:"Different later results are part of normal science, not grounds for retraction."},
-     {t:"The paper has few citations", why:"Citation counts aren’t a reason to retract."}
+     {t:"An honest error, such as a miscalculation, that makes the findings unreliable", ok:true, why:"COPE lists both honest error and misconduct as reasons, when they make the findings unreliable."},
+     {t:"The authors changed jobs", why:"The findings are just as reliable after the authors change jobs."},
+     {t:"A later study found a slightly different result", why:"In normal science, later studies often get different results. This isn’t a reason to retract a paper."},
+     {t:"The paper has few citations", why:"A paper can have few citations and still be reliable, so this isn’t a reason to retract it."}
    ]},
    {id:"t4u1-q38", lesson:"t4u1-l5", level:3, q:"Fatima is citing a 2012 paper in a report. What is the best way to check it hasn’t been retracted?", options:[
-     {t:"Check the publisher’s page via the DOI and the Retraction Watch Database", ok:true, why:"The publisher’s page shows current notices; the database is a second, independent check."},
-     {t:"Check the PDF she downloaded in 2015", why:"Old PDFs don’t update; they won’t show a later retraction."},
-     {t:"Count its citations, because highly cited papers can’t be retracted later on", why:"Highly cited papers can be, and have been, retracted."},
-     {t:"Assume a paper in a good journal is safe", why:"Retractions happen in famous journals too, as the Lancet case shows."}
+     {t:"Check the publisher’s page via the DOI and the Retraction Watch Database", ok:true, why:"The publisher’s page shows current notices. The database gives Fatima a second, independent check."},
+     {t:"Check the PDF she downloaded in 2015", why:"An old PDF doesn’t update, so it won’t show a retraction that came later."},
+     {t:"Count its citations, because highly cited papers can’t be retracted later on", why:"Highly cited papers can be retracted, and some have been."},
+     {t:"Assume a paper in a good journal is safe", why:"Famous journals have retracted papers too, as the Lancet case shows."}
    ]},
    {id:"t4u1-q39", lesson:"t4u1-l5", level:2, q:"What is an expression of concern?", options:[
-     {t:"A notice that editors have serious doubts about a paper", ok:true, why:"It warns readers about a possible problem. This often happens during an investigation, when the outcome is not yet known."},
-     {t:"A reviewer’s comment about weak points, sent before publication", why:"Reviewer comments are part of peer review, not public notices about published papers."},
-     {t:"A correction of a typo", why:"That’s a correction (erratum or corrigendum)."},
-     {t:"The final step of a retraction", why:"An expression of concern may come before a retraction, a correction or no further action."}
+     {t:"A notice that editors have serious doubts about a paper", ok:true, why:"The notice warns readers about a possible problem. Editors often publish it during an investigation, when they don’t know the outcome yet."},
+     {t:"A reviewer’s comment about weak points, sent before publication", why:"Reviewers’ comments are part of peer review. They aren’t public notices about published papers."},
+     {t:"A correction of a typo", why:"A notice that fixes a typo is a correction (erratum or corrigendum)."},
+     {t:"The final step of a retraction", why:"An expression of concern doesn’t always lead to a retraction. A correction may follow, or no further action."}
    ]},
    {id:"t4u1-q40", lesson:"t4u1-l5", level:3, q:"Sione is judging a study that a company funded about its own product. What is the most reasonable approach?", options:[
-     {t:"Read it with extra care: check the design and look for independent studies", ok:true, why:"Funding doesn’t make it wrong. But conflicts of interest are a reason to look more closely. Check the design and the conflict-of-interest statement, and see whether independent studies agree."},
-     {t:"Reject it, because research a company pays for about its own product is always false", why:"Much industry-funded research is sound; judge the evidence."},
-     {t:"Accept it: if a journal published it, the funding doesn’t matter at all", why:"Funding can shape questions, design and reporting; it’s worth checking."},
-     {t:"Ignore the funding statement; it’s just a formality", why:"Funding and conflict-of-interest statements are key information for judging a study."}
+     {t:"Read it with extra care: check the design and look for independent studies", ok:true, why:"The company’s funding doesn’t make the study wrong, but Sione should look more closely when there’s a conflict of interest. Check the design and the conflict-of-interest statement, and see whether independent studies agree."},
+     {t:"Reject it, because research a company pays for about its own product is always false", why:"Much of the research that companies fund is sound, so judge the evidence."},
+     {t:"Accept it: if a journal published it, the funding doesn’t matter at all", why:"Funding can affect the questions, the design and the reporting of a study, so it’s worth checking."},
+     {t:"Ignore the funding statement; it’s just a formality", why:"Statements about funding and conflicts of interest give you key information for judging a study."}
    ]}
   ]
 });

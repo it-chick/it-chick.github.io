@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It decides who gets a visa",
-     "why": "The immigration authority or embassy decides."
+     "why": "The immigration authority or the embassy decides who gets a visa."
     },
     {
      "t": "It collects papers for the authority",
      "ok": true,
-     "why": "It may also take fingerprints and photos."
+     "why": "The visa center passes your papers on to the authority. It may also take your fingerprints and photo."
     },
     {
      "t": "It writes the rules for visitors",
-     "why": "Rules come from the state."
+     "why": "The state makes the rules for visitors."
     },
     {
      "t": "It finds jobs for people abroad",
-     "why": "That’s the work of recruiters and job offices."
+     "why": "Recruiters and job offices help people find work abroad."
     }
    ]
   },
@@ -62,11 +62,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "“I’m quite sure that this was right.”",
-     "why": "A feeling can’t be checked."
+     "why": "Being sure is only a feeling, so there’s nothing you can check next month."
     },
     {
      "t": "“A video explained it very well, with pictures.”",
-     "why": "The video isn’t the rule, and there’s no address."
+     "why": "The video isn’t the rule itself, and the note doesn’t say where to find the official page."
     },
     {
      "t": "“Page ‘Workers’, dated May 4, read May 20.”",
@@ -75,7 +75,7 @@ ICA.addUnit({
     },
     {
      "t": "“Ask the group chat if something changed.”",
-     "why": "A chat can give a hint, not the rule."
+     "why": "A group chat can give you a hint, but it isn’t the rule."
     }
    ]
   },
@@ -88,19 +88,19 @@ ICA.addUnit({
     {
      "t": "The new rule is for later applications",
      "ok": true,
-     "why": "The day of the application counts here, not the day of waiting."
+     "why": "The rule looks at the day when someone applies. This person applied before March 1 and is only waiting now."
     },
     {
      "t": "A health check is needed, because it’s March now",
-     "why": "The sentence is about when people apply."
+     "why": "The sentence is about the day when people apply, not about today’s date."
     },
     {
      "t": "The application must be sent again after March 1",
-     "why": "Nothing in the sentence says so."
+     "why": "The sentence doesn’t say that anyone has to apply again."
     },
     {
      "t": "The rule is only advice, so it can be ignored",
-     "why": "*Is required* isn’t advice."
+     "why": "*Is required* means that you must do it, so it isn’t just advice."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The contract, because it never ends",
-     "why": "A contract without an end needs no renewal."
+     "why": "A contract without an end date doesn’t need to be renewed."
     },
     {
      "t": "The residence card, because it allows the stay",
-     "why": "It’s important, but the renewal may need a valid passport first."
+     "why": "The card is important, but you may need a valid passport before you can renew it."
     },
     {
      "t": "The passport, because it ends first",
      "ok": true,
-     "why": "Start there, and the card can follow."
+     "why": "Renew the passport first. Then you can renew the card with it."
     },
     {
      "t": "Nothing until May, because the dates are far apart",
-     "why": "By then, the passport would be out of date."
+     "why": "By May, the passport would already be out of date."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "The partner’s own",
      "ok": true,
-     "why": "Each family member has a permission with conditions."
+     "why": "Each family member has their own permission, and its conditions say if they may work."
     },
     {
      "t": "The worker’s contract",
-     "why": "It’s about the worker’s job."
+     "why": "The contract is only about the worker’s own job."
     },
     {
      "t": "The employer’s license",
-     "why": "It says nothing about the partner."
+     "why": "The employer’s license doesn’t say anything about the partner."
     },
     {
      "t": "The rental agreement",
-     "why": "That’s about the home."
+     "why": "The rental agreement is only about the home."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "October 10",
-     "why": "That’s 82 days before the end."
+     "why": "October 10 is 82 days before the end date, so it’s inside the window."
     },
     {
      "t": "November 15",
-     "why": "That’s 46 days before the end."
+     "why": "November 15 is 46 days before the end date, so it’s inside the window."
     },
     {
      "t": "November 30",
-     "why": "That’s 31 days before the end, so it’s just in time."
+     "why": "November 30 is 31 days before the end date, so it’s just in time."
     },
     {
      "t": "December 10",
      "ok": true,
-     "why": "That’s 21 days before the end. The window closed on December 1."
+     "why": "December 10 is only 21 days before the end date. The window closed on December 1."
     }
    ]
   },
@@ -187,12 +187,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Country B, where the paper is used",
-     "why": "It can’t confirm another state’s stamps."
+     "why": "Country B can’t confirm the stamps of another state."
     },
     {
      "t": "Country A, where the paper was issued",
      "ok": true,
-     "why": "The office named by that country adds it."
+     "why": "Country A knows its own signatures and stamps, so the office it has named adds the apostille."
     },
     {
      "t": "The Hague, where the treaty was made",
@@ -200,7 +200,7 @@ ICA.addUnit({
     },
     {
      "t": "Any country in the Convention",
-     "why": "Only the country of issue can do it."
+     "why": "Only the country that issued the paper can add the apostille."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Buy the package, because more stamps look better",
-     "why": "Extra stamps don’t add a right."
+     "why": "More stamps don’t give you more rights."
     },
     {
      "t": "Buy only the apostille, because it’s the strongest proof",
-     "why": "The list asks for a translation."
+     "why": "The list asks for a translation, and an apostille isn’t one."
     },
     {
      "t": "Order what the list asks for, and ask the authority if unsure",
      "ok": true,
-     "why": "The receiving office decides what it needs."
+     "why": "The office that receives your papers decides what it needs, so follow its list."
     },
     {
      "t": "Translate it yourself, because you know the diploma better than anyone",
-     "why": "You aren’t independent, and it may not be accepted."
+     "why": "It’s your own diploma, so you aren’t independent. The office may not accept your translation."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Open the link, and look for the name",
-     "why": "A false adviser can send a false register."
+     "why": "A false adviser can also send you a link to a false register."
     },
     {
      "t": "Ask for a photo of the registration card",
-     "why": "Pictures are easy to change."
+     "why": "A picture of a card is easy to change."
     },
     {
      "t": "Read the reviews below the adviser’s posts",
-     "why": "Reviews can be bought."
+     "why": "People can buy good reviews."
     },
     {
      "t": "Reach the register through the authority’s website",
      "ok": true,
-     "why": "Then you know that the list itself is real."
+     "why": "If you start at the authority’s website, you know that the register itself is real."
     }
    ]
   },
@@ -262,7 +262,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Sign it, since the adviser takes the blame",
-     "why": "The answers count as the cook’s."
+     "why": "The cook signs the form, so the answers count as the cook’s."
     },
     {
      "t": "Have it corrected before signing, or leave",
@@ -271,11 +271,11 @@ ICA.addUnit({
     },
     {
      "t": "Sign it, and explain the refusal at the airport",
-     "why": "By then, the false answer has been given."
+     "why": "At the airport it’s too late, because the false answer is already on the form."
     },
     {
      "t": "Leave the answer blank, and send it quickly",
-     "why": "A question they ask needs a true answer."
+     "why": "If the authority asks a question, it needs a true answer."
     }
    ]
   },
@@ -287,11 +287,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "2 weeks",
-     "why": "You subtracted the numbers from each other."
+     "why": "You subtracted the two numbers. Think about how much time you need in all."
     },
     {
      "t": "5 weeks",
-     "why": "That leaves no buffer."
+     "why": "If you apply 5 weeks before, you have no buffer."
     },
     {
      "t": "8 weeks",
@@ -300,7 +300,7 @@ ICA.addUnit({
     },
     {
      "t": "15 weeks",
-     "why": "Add the two times. Don’t multiply them."
+     "why": "You multiplied the two times. Add them."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "scan0047_new_final.pdf",
-     "why": "It doesn’t say what’s inside."
+     "why": "The name doesn’t tell you what’s in the file."
     },
     {
      "t": "IMPORTANT!!.pdf",
-     "why": "In a visa folder, everything is important."
+     "why": "Everything in a visa folder is important, so the name doesn’t help you find this paper."
     },
     {
      "t": "2027-03-02_marriage-certificate_family.pdf",
      "ok": true,
-     "why": "It has a date, the paper and the person."
+     "why": "The name tells you the date, the kind of paper and who it’s for."
     },
     {
      "t": "document for the lady at the office upstairs.pdf",
-     "why": "There will be more than one lady and more than one office."
+     "why": "You’ll deal with more than one lady and more than one office, so you won’t remember which one this was."
     }
    ]
   }
@@ -633,22 +633,22 @@ ICA.addUnit({
       [
        "The immigration authority’s website",
        "The rule itself, and its conditions",
-       "It applies the rule, so its words count."
+       "The authority applies the rule, so you can rely on what it says."
       ],
       [
        "People who moved there last month",
        "How long the line was, and what to bring to eat",
-       "Fresh experience is great for everyday details."
+       "They’ve just been through it, so they know the everyday details."
       ],
       [
        "A visa center",
        "The time and place of your appointment",
-       "It collects papers and doesn’t decide."
+       "The center makes appointments and collects papers, but it doesn’t decide."
       ],
       [
        "Your own government",
        "A new passport, and rules for citizens who leave",
-       "Papers from home come from home."
+       "Only your own country can give you its passport and tell you its rules for citizens."
       ]
      ]
     },
@@ -660,23 +660,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Close the link without typing anything",
-       "why": "Nothing you enter there can be taken back."
+       "why": "Once you’ve typed something into a false website, you can’t take it back."
       },
       {
        "t": "Open the destination government’s main website",
-       "why": "This is your trusted starting point."
+       "why": "The government’s main website is a starting point that you can trust."
       },
       {
        "t": "Follow its links to the immigration pages",
-       "why": "The government itself now leads you."
+       "why": "Now the government’s own links show you the way."
       },
       {
        "t": "Compare that address with the one in your friend’s link",
-       "why": "If they match, the link was fine. If not, you know which one to use."
+       "why": "If the two addresses match, the link was fine. If they don’t, you know which one to use."
       },
       {
        "t": "Bookmark the page you reached by the path",
-       "why": "Next time you start from a place you’ve checked."
+       "why": "With the bookmark, you can start from a page that you’ve already checked."
       }
      ]
     },
@@ -693,15 +693,15 @@ ICA.addUnit({
       {
        "t": "The page hasn’t changed since then, so confirm the line you need",
        "ok": true,
-       "why": "The date is about the page. The rule may or may not have changed since."
+       "why": "The date tells you about the page. The rule may or may not have changed since then."
       },
       {
        "t": "The rule can’t have changed, because official pages are always up to date",
-       "why": "Official pages can be slow to follow a new law."
+       "why": "A law can change before the official page does."
       },
       {
        "t": "The website is a copy made by someone else",
-       "why": "Many real pages have older dates."
+       "why": "Many real official pages have older dates, so the date doesn’t show that it’s a copy."
       }
      ]
     },
@@ -718,27 +718,27 @@ ICA.addUnit({
       {
        "t": "Registering after three weeks breaks the rule.",
        "b": 0,
-       "why": "*Must* and *within 14 days* leave no choice."
+       "why": "*Must* and *within 14 days* mean that students have no choice, and three weeks is too long."
       },
       {
        "t": "A student who doesn’t want a job has to take one.",
        "b": 1,
-       "why": "*May* gives permission. It isn’t a duty."
+       "why": "*May* means that students are allowed to work. They don’t have to."
       },
       {
        "t": "Arriving two days before classes is against the rules.",
        "b": 1,
-       "why": "*Should* is advice here."
+       "why": "*Should* is only advice here, so a later arrival doesn’t break a rule."
       },
       {
        "t": "Working 25 hours in a semester week is too much.",
        "b": 0,
-       "why": "The limit is 20 hours."
+       "why": "The limit is 20 hours a week, so 25 is too much."
       },
       {
        "t": "Students can work as much as they like in the holidays.",
        "b": 1,
-       "why": "The text only talks about the semester. The holidays are an open question."
+       "why": "The text only talks about the semester. It doesn’t say what the rule is for the holidays."
       }
      ]
     },
@@ -752,37 +752,37 @@ ICA.addUnit({
       {
        "t": "COUNTRY B VISA CENTER ONLINE",
        "flag": false,
-       "why": "A name alone proves nothing, good or bad."
+       "why": "Any website can use a name like this, so the name doesn’t tell you if it’s good or bad."
       },
       " ",
       {
        "t": "We are a private service and not connected with any government.",
        "flag": true,
-       "why": "It says so itself. It’s a middleman, not the authority."
+       "why": "The website says itself that it’s private. It’s a middleman, not the authority."
       },
       " ",
       {
        "t": "Nurses need a language certificate.",
        "flag": false,
-       "why": "This may be true. Check it on the official page."
+       "why": "This may be true, but check it on the official page."
       },
       " ",
       {
        "t": "Download the application form for only 49 units.",
        "flag": true,
-       "why": "It’s selling a form. Look at the authority’s page, where forms are often free."
+       "why": "The website is selling a form. Look at the authority’s page, where forms are often free."
       },
       " ",
       {
        "t": "Read our privacy policy.",
        "flag": false,
-       "why": "Ordinary sites have one."
+       "why": "Ordinary websites have a privacy policy too."
       },
       " ",
       {
        "t": "Offer ends in 09:58 minutes.",
        "flag": true,
-       "why": "A rule doesn’t have a countdown."
+       "why": "Visa rules don’t have a countdown. The seller wants you to hurry."
       }
      ]
     },
@@ -794,20 +794,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Partner can work!!! Saw it on the official site.”",
-       "why": "Which page, which date, which condition? The note can’t be checked."
+       "why": "The note doesn’t say which page it was, when the cook read it, or if there’s a condition. Nobody can check it."
       },
       {
        "t": "“Partner may work from the day the card is issued. ‘Family members’ page, dated October 2, read December 24.”",
        "ok": true,
-       "why": "The condition, the page and both dates are there."
+       "why": "The note has the condition, the name of the page and both dates."
       },
       {
        "t": "“Partner: ask the cousin again, because the cousin’s partner found a job after two weeks in the country.”",
-       "why": "That’s a story about another case, without a rule."
+       "why": "The cousin’s story is about another case. It doesn’t tell the cook what the rule is."
       },
       {
        "t": "“Family rules: 14 pages printed, in the blue bag.”",
-       "why": "The paper is there, but the answer isn’t."
+       "why": "The cook would have to read all 14 pages again to find the answer."
       }
      ]
     },
@@ -1140,22 +1140,22 @@ ICA.addUnit({
       [
        "A neighbor offers a free room in exchange for cooking",
        "Does this count as work under my permission?",
-       "Work can include help that is paid with a room or food."
+       "If you get a room or food for your help, it can count as work."
       ],
       [
        "The worker’s partner has a job interview",
        "What does the partner’s own card say about work?",
-       "Each family member has a permission of their own."
+       "Each family member has their own permission, so the partner’s card is the one to read."
       ],
       [
        "A student wants to visit a sick parent for two months",
        "May I leave for that long and come back?",
-       "Some permissions end or change during a long absence."
+       "Some permissions end or change if you’re away for a long time."
       ],
       [
        "The family found a nicer apartment",
        "Within how many days must we report the address?",
-       "A new address often has to be reported."
+       "In many places, you have to report a new address."
       ]
      ]
     },
@@ -1167,20 +1167,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "June 30, 2029, since the hospital decides how long the nurse stays",
-       "why": "The hospital decides about the job. The state decides about the stay."
+       "why": "The hospital decides about the job, but the state decides how long the nurse may stay."
       },
       {
        "t": "January 2031, since a passport takes long to renew",
-       "why": "That’s years away."
+       "why": "The passport is valid until 2031, so there are still years to renew it."
       },
       {
        "t": "March 31, 2028, since the card allows the stay",
        "ok": true,
-       "why": "The card ends first, so its renewal window comes first."
+       "why": "The card ends before the contract and the passport, so the nurse has to renew it first."
       },
       {
        "t": "None of them, because the contract covers the whole period",
-       "why": "A contract doesn’t extend a residence card."
+       "why": "A contract can’t make a residence card valid for longer."
       }
      ]
     },
@@ -1202,12 +1202,12 @@ ICA.addUnit({
       {
        "v": 41,
        "tol": 0,
-       "why": "That’s the number of days already used."
+       "why": "41 is the number of days that the worker has already used. Subtract it from 60."
       },
       {
        "v": 37,
        "tol": 0,
-       "why": "That only takes away the first visit."
+       "why": "You only subtracted the first visit. There was a second one in June."
       }
      ],
      "hint2": "Count both visits with their first and last day, and add them."
@@ -1220,23 +1220,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read the renewal rule and note the first and last day",
-       "why": "Everything else depends on these dates."
+       "why": "All the other steps depend on these two dates."
       },
       {
        "t": "Check that the passport is valid long enough, and renew it if not",
-       "why": "The renewal usually needs a valid passport."
+       "why": "You usually need a valid passport to renew the card."
       },
       {
        "t": "Collect the papers the renewal asks for",
-       "why": "Now you know the list, and the passport is ready."
+       "why": "Now the nurse knows what’s on the list, and the passport is ready."
       },
       {
        "t": "Apply soon after the window opens",
-       "why": "This leaves time to fix a missing page."
+       "why": "If the nurse applies early, there’s still time to send a missing page."
       },
       {
        "t": "Save the receipt, and show the employer the proof if needed",
-       "why": "While you wait, the receipt shows that you applied in time."
+       "why": "During the wait, the receipt shows that the nurse applied in time."
       }
      ]
     },
@@ -1253,27 +1253,27 @@ ICA.addUnit({
       {
        "t": "People who join family in Germany are entitled to work, according to its migration office.",
        "b": 0,
-       "why": "That’s what the office’s page said."
+       "why": "The page of the German migration office says this."
       },
       {
        "t": "A family pass in Singapore is enough to start any job.",
        "b": 1,
-       "why": "The partner can apply for a work pass."
+       "why": "A family pass isn’t enough by itself. The partner can apply for a work pass."
       },
       {
        "t": "What a partner may do depends on the country.",
        "b": 0,
-       "why": "The two examples show exactly this."
+       "why": "Germany and Singapore have different rules, so it depends on the country."
       },
       {
        "t": "Every country in Europe has Germany’s rule.",
        "b": 1,
-       "why": "One country’s rule says nothing about its neighbors."
+       "why": "Germany’s rule doesn’t tell you anything about the rules of its neighbors."
       },
       {
        "t": "A partner should read a card or letter of their own.",
        "b": 0,
-       "why": "Each family member has a separate permission."
+       "why": "Each family member has a separate permission, so partners need to read their own."
       }
      ]
     },
@@ -1285,20 +1285,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Start at another restaurant at once, and explain later",
-       "why": "The permission names one employer. Work elsewhere may break it."
+       "why": "The permission names one employer, so work at another restaurant may break the rule."
       },
       {
        "t": "Say nothing, because the card is still valid for five months",
-       "why": "A tied permission can change when the job ends, and waiting can cost options."
+       "why": "A tied permission can change when the job ends. If the cook waits, there may be fewer options."
       },
       {
        "t": "Leave the country the same day to be safe",
-       "why": "There may be time to look for a new job, or money that is still owed."
+       "why": "The cook may still have time to look for a new job, or may still be owed money."
       },
       {
        "t": "Ask the authority or a free legal service what applies now",
        "ok": true,
-       "why": "Some countries give time to search, and early questions keep more choices open."
+       "why": "Some countries give people time to look for a new job. If the cook asks early, more choices are still open."
       }
      ]
     },
@@ -1643,22 +1643,22 @@ ICA.addUnit({
       [
        "“Is this photocopy the same as the original?”",
        "Certified copy",
-       "Someone compared the two pages and signed."
+       "For a certified copy, someone compares the two pages and signs that they match."
       ],
       [
        "“I can’t read this language.”",
        "Certified translation",
-       "A translator stands behind the words."
+       "In a certified translation, the translator confirms that the words are right."
       ],
       [
        "“Is this foreign stamp genuine?”",
        "Apostille",
-       "It certifies the signature, the signer’s role and the seal."
+       "An apostille certifies the signature, the role of the person who signed, and the seal."
       ],
       [
        "“Is this training enough to work as a nurse here?”",
        "Recognition by the profession’s own body",
-       "No stamp on the diploma can answer this."
+       "A stamp on the diploma can’t answer this. The nurses’ own professional body decides it."
       ]
      ]
     },
@@ -1670,20 +1670,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The office named by country A, because the cook is a citizen there",
-       "why": "Citizenship doesn’t matter here. The place of issue does."
+       "why": "It doesn’t matter where the cook is a citizen. It matters where the certificate was issued."
       },
       {
        "t": "The office named by country B, because the certificate is used there",
-       "why": "The country that receives the paper can’t confirm a foreign stamp."
+       "why": "Country B receives the certificate, and it can’t confirm a stamp from another country."
       },
       {
        "t": "The Hague Conference, because it looks after the treaty",
-       "why": "It neither issues nor checks apostilles."
+       "why": "The Hague Conference doesn’t issue or check apostilles."
       },
       {
        "t": "The office named by country C, where it was issued",
        "ok": true,
-       "why": "Only that country knows its own signatures and seals."
+       "why": "Only country C knows its own signatures and seals."
       }
      ]
     },
@@ -1700,27 +1700,27 @@ ICA.addUnit({
       {
        "t": "Renew the child’s passport, which ends soon",
        "b": 0,
-       "why": "It’s slow, and other papers use its number."
+       "why": "A new passport takes a long time, and other papers need its number."
       },
       {
        "t": "Order two police certificates",
        "b": 1,
-       "why": "Today’s certificates would be too old in eight months."
+       "why": "If they ordered the certificates today, they’d be too old in eight months."
       },
       {
        "t": "Ask for a new copy of the birth certificate",
        "b": 0,
-       "why": "The office at home may be slow, and the list sets no limit for it."
+       "why": "The office at home may be slow, and the list doesn’t say how old the copy may be."
       },
       {
        "t": "Find out who may translate for country B",
        "b": 0,
-       "why": "This costs nothing, and it can change the plan."
+       "why": "It costs nothing to ask, and the answer can change the plan."
       },
       {
        "t": "Ask the bank for a letter with today’s balance",
        "b": 1,
-       "why": "A bank letter describes one day. They’ll need a fresh one."
+       "why": "A bank letter shows the balance on one day only, so they’ll need a new one later."
       }
      ]
     },
@@ -1732,23 +1732,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read the age limit on country B’s list",
-       "why": "The limit decides when to order."
+       "why": "The age limit tells the nurse when to order the certificate."
       },
       {
        "t": "Order the police certificate in country A",
-       "why": "Now it will still be fresh on the day of the application."
+       "why": "If the nurse orders it at the right time, it’s still new enough on the day of the application."
       },
       {
        "t": "Send it to the office in country A that adds apostilles",
-       "why": "The apostille comes from the country of issue."
+       "why": "The certificate was issued in country A, so the apostille has to come from there."
       },
       {
        "t": "Have the certificate and the apostille translated",
-       "why": "In this order, the translator can include both."
+       "why": "The apostille is already there, so the translator can include both pages."
       },
       {
        "t": "Scan everything, and add it to the application",
-       "why": "The scan shows the finished set."
+       "why": "At the end, the scan shows all the pages together."
       }
      ]
     },
@@ -1762,37 +1762,37 @@ ICA.addUnit({
       {
        "t": "Name: Maria Jose Lima",
        "flag": false,
-       "why": "It matches the passport."
+       "why": "The name is the same as in the passport."
       },
       " ",
       {
        "t": "Date of birth: April 3, 1994",
        "flag": true,
-       "why": "04 MAR is March 4. Day and month were mixed up."
+       "why": "04 MAR means March 4. The translator mixed up the day and the month."
       },
       " ",
       {
        "t": "[Round stamp: Civil Registry]",
        "flag": false,
-       "why": "Good. The translator described the stamp."
+       "why": "The translator described the stamp, as they should."
       },
       " ",
       {
        "t": "[Handwritten note on the back: not translated]",
        "flag": true,
-       "why": "Ask for it. The note may be a correction that matters."
+       "why": "Ask for a translation of the note. It may be a correction that matters."
       },
       " ",
       {
        "t": "I confirm that this is a true and complete translation.",
        "flag": true,
-       "why": "The page isn’t complete yet, because the note is missing."
+       "why": "The translation isn’t complete yet, because the note on the back is missing."
       },
       " ",
       {
        "t": "Translator’s name, date and phone number",
        "flag": false,
-       "why": "These belong on a certified translation."
+       "why": "A certified translation should have the translator’s name, the date and a phone number."
       }
      ]
     },
@@ -1804,20 +1804,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Correct it neatly in the same color of ink",
-       "why": "A changed document can be treated as a false one."
+       "why": "If you change a document yourself, the office can treat it as a false one."
       },
       {
        "t": "Ask the school for a corrected certificate",
        "ok": true,
-       "why": "Only the office that issued it can correct it."
+       "why": "The school issued the certificate, so only the school can correct it."
       },
       {
        "t": "Ask the translator to write 2016 in the translation",
-       "why": "Then the translation isn’t true to the original."
+       "why": "A translation has to say what the original says, even if there’s a mistake in it."
       },
       {
        "t": "Send it as it is, and hope that nobody notices the year",
-       "why": "A mismatch can cause questions about the whole application."
+       "why": "If the years don’t match, the office may have questions about the whole application."
       }
      ]
     },
@@ -2174,22 +2174,22 @@ ICA.addUnit({
       [
        "“I can’t find the form for families.”",
        "The authority’s own help line",
-       "It’s free, and it knows its own website."
+       "The help line is free, and the people there know their own website."
       ],
       [
        "“My birth certificate must be in their language.”",
        "A translator the office accepts",
-       "This is one clear job."
+       "A translation is one clear job, and the office has to accept the person who does it."
       ],
       [
        "“I was refused, and there’s a deadline to object.”",
        "A lawyer or a free legal service",
-       "This needs legal advice, and it’s urgent."
+       "You need legal advice for this, and it’s urgent."
       ],
       [
        "“Could you check my spelling?”",
        "A patient friend",
-       "No legal advice is needed for that."
+       "Anyone who spells well can do this. You don’t need legal advice."
       ]
      ]
     },
@@ -2201,23 +2201,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask for the full name and registration number",
-       "why": "You need these two for the search."
+       "why": "You need the name and the number to search the register."
       },
       {
        "t": "Walk to the register from the authority’s website",
-       "why": "Now you know that the register itself is real."
+       "why": "If you start at the authority’s website, you know that the register is real."
       },
       {
        "t": "Check that name and number belong together and are active",
-       "why": "An expired or borrowed number shows up here."
+       "why": "Here you’d notice a number that has expired or belongs to someone else."
       },
       {
        "t": "Contact the adviser through the details in the register",
-       "why": "This shows if you’re talking to the real person."
+       "why": "Now you can find out if the person who wrote to you is the real adviser."
       },
       {
        "t": "Ask for a written contract, and read it before you pay",
-       "why": "Money comes last."
+       "why": "You pay last, after you’ve checked everything and read the contract."
       }
      ]
     },
@@ -2229,20 +2229,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It’s fine, because the name and number are correct",
-       "why": "Anyone can copy a true name and number."
+       "why": "Anyone can copy the name and number of a real adviser."
       },
       {
        "t": "Ask the person who wrote to you to explain the difference",
-       "why": "A false adviser will have a good story ready."
+       "why": "A false adviser will have a good explanation ready."
       },
       {
        "t": "Pay a small part first to see what happens",
-       "why": "A small payment proves nothing, and it’s gone."
+       "why": "A small payment doesn’t tell you who the person is, and you won’t get the money back."
       },
       {
        "t": "Call the number in the register, and ask if it’s them",
        "ok": true,
-       "why": "The real adviser can tell you, and will want to know."
+       "why": "The real adviser can tell you if it was them. If it wasn’t, they’ll want to know."
       }
      ]
     },
@@ -2259,32 +2259,32 @@ ICA.addUnit({
       {
        "t": "“I can’t promise a result. The authority decides.”",
        "b": 0,
-       "why": "That’s honest, and it’s true."
+       "why": "The adviser is telling the truth: only the authority can decide."
       },
       {
        "t": "“Sign the empty page now, to save time.”",
        "b": 1,
-       "why": "You’d be responsible for words you haven’t read."
+       "why": "You’d be responsible for words that you haven’t read."
       },
       {
        "t": "“Here’s the official fee, and here’s mine.”",
        "b": 0,
-       "why": "Two kinds of cost, kept apart."
+       "why": "The adviser shows you both costs separately, so you know who gets what."
       },
       {
        "t": "“Let’s leave out your earlier refusal. They won’t notice.”",
        "b": 1,
-       "why": "Leaving out what they ask for can cost you the visa."
+       "why": "If you leave out something they ask for, you can lose the visa."
       },
       {
        "t": "“Please read this at home, and call me with questions.”",
        "b": 0,
-       "why": "You get time and an open door."
+       "why": "The adviser gives you time to read and is happy to answer questions."
       },
       {
        "t": "“The passport stays here until the last payment.”",
        "b": 1,
-       "why": "A passport isn’t a deposit. Keep it with you."
+       "why": "Nobody should keep your passport until you pay. Keep it with you."
       }
      ]
     },
@@ -2298,7 +2298,7 @@ ICA.addUnit({
       {
        "t": "We prepare applications for remote workers.",
        "flag": false,
-       "why": "This only describes the service."
+       "why": "The sentence only says what the service does."
       },
       " ",
       {
@@ -2310,25 +2310,25 @@ ICA.addUnit({
       {
        "t": "Our registration number is on every page.",
        "flag": false,
-       "why": "That’s useful. Now look it up yourself."
+       "why": "A registration number is useful. Now look it up yourself."
       },
       " ",
       {
        "t": "The state’s fee isn’t included in our price.",
        "flag": false,
-       "why": "Clear and good to know."
+       "why": "The price is clear, and it’s good to know that the state’s fee comes on top."
       },
       " ",
       {
        "t": "We write your job description so that it fits, even if it isn’t exact.",
        "flag": true,
-       "why": "This is a false answer with polite words around it."
+       "why": "They’re offering to write something false. They just say it politely."
       },
       " ",
       {
        "t": "All letters from the authority go to us only.",
        "flag": true,
-       "why": "Ask for a copy of each letter on the same day. Deadlines count for you."
+       "why": "Ask for a copy of each letter on the same day, because you’re the one who has to meet the deadlines."
       }
      ]
     },
@@ -2341,19 +2341,19 @@ ICA.addUnit({
       {
        "t": "Get advice from a lawyer or a free legal service now",
        "ok": true,
-       "why": "They can help to correct it in the right way, before a decision."
+       "why": "A lawyer or a legal service can help to correct the application in the right way, before there’s a decision."
       },
       {
        "t": "Wait, because the adviser made the mistake",
-       "why": "The answers count as your friend’s."
+       "why": "The adviser made it up, but the answers count as your friend’s."
       },
       {
        "t": "Learn the false job by heart for the interview",
-       "why": "This makes a false statement worse."
+       "why": "If your friend repeats the false story in the interview, things get worse."
       },
       {
        "t": "Pay the adviser again to take the application back",
-       "why": "The same person can’t be trusted with the repair."
+       "why": "This person has already lied once, so your friend can’t trust them to fix it."
       }
      ]
     },
@@ -2686,32 +2686,32 @@ ICA.addUnit({
       {
        "t": "Passport",
        "b": 0,
-       "why": "It shows who you are."
+       "why": "A passport shows who you are."
       },
       {
        "t": "Contract with the client",
        "b": 1,
-       "why": "It’s about work."
+       "why": "The contract is about the worker’s job."
       },
       {
        "t": "Receipt for the application fee",
        "b": 2,
-       "why": "It shows what you paid, and when."
+       "why": "The receipt shows what you paid for the application, and when."
       },
       {
        "t": "Birth certificate",
        "b": 0,
-       "why": "It belongs with the papers about the person."
+       "why": "A birth certificate is about the person, like a passport."
       },
       {
        "t": "Email with the authority’s answer to a question",
        "b": 2,
-       "why": "It explains how you read the rule."
+       "why": "The authority’s answer explains how you understood the rule when you applied."
       },
       {
        "t": "University diploma",
        "b": 1,
-       "why": "It belongs with training."
+       "why": "A diploma shows what you studied."
       }
      ]
     },
@@ -2725,37 +2725,37 @@ ICA.addUnit({
       {
        "t": "Mother’s passport: ends March 30, 2028",
        "flag": false,
-       "why": "That’s more than six months after August 25."
+       "why": "March 30, 2028 is more than six months after August 25, so this passport is fine."
       },
       " ",
       {
        "t": "Mother’s police certificate: dated February 10, 2027",
        "flag": true,
-       "why": "On June 2, it would be 112 days old."
+       "why": "On June 2, the certificate would be 112 days old, and the limit is 90."
       },
       " ",
       {
        "t": "Child’s birth certificate: issued 2020, apostille and translation done",
        "flag": false,
-       "why": "The list sets no age limit for it."
+       "why": "The list doesn’t say how old a birth certificate may be, so this one is fine."
       },
       " ",
       {
        "t": "Father’s passport: ends February 1, 2028",
        "flag": true,
-       "why": "Six months after arrival is February 25, 2028."
+       "why": "The passport must be valid until February 25, 2028, six months after arrival. It ends too early."
       },
       " ",
       {
        "t": "Marriage certificate: translation done, no apostille",
        "flag": true,
-       "why": "The list asks for both."
+       "why": "The list asks for a translation and an apostille, and the apostille is missing."
       },
       " ",
       {
        "t": "Contract: signed, scanned",
        "flag": false,
-       "why": "This one is complete."
+       "why": "The contract is signed and scanned, so there’s nothing left to do."
       }
      ]
     },
@@ -2767,22 +2767,22 @@ ICA.addUnit({
      "answer": 65,
      "tol": 0,
      "unit": "days",
-     "why": "30 + 14 + 21 = 65 days before the trip.",
+     "why": "Add the three times: 30 + 14 + 21 = 65 days before the trip.",
      "wrongs": [
       {
        "v": 51,
        "tol": 0,
-       "why": "You left out the buffer."
+       "why": "You left out the buffer of 14 days."
       },
       {
        "v": 44,
        "tol": 0,
-       "why": "That’s the day to apply. The papers must be ready by then."
+       "why": "44 days before the trip is the day to apply. The papers must be ready by then."
       },
       {
        "v": 30,
        "tol": 0,
-       "why": "That’s only the time for the decision."
+       "why": "30 days is only the time for the decision."
       }
      ],
      "hint2": "Go backward through all three blocks: decision, buffer, collecting."
@@ -2795,23 +2795,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write down the day that can’t move",
-       "why": "All the other days hang on this one."
+       "why": "You count back from this day, so all the other days depend on it."
       },
       {
        "t": "Subtract the longest decision time",
-       "why": "This gives the last day that can still work."
+       "why": "Now you know the last day when you could apply and still get an answer in time."
       },
       {
        "t": "Subtract your buffer",
-       "why": "Now you have your own day to apply."
+       "why": "With the buffer, you get the day when you really want to apply."
       },
       {
        "t": "Place the papers that go out of date before that day",
-       "why": "They need to be fresh, but finished."
+       "why": "These papers must still be new enough on the day you apply, but they also have to be ready."
       },
       {
        "t": "Give the slow and lasting papers the earliest start",
-       "why": "They can wait in the folder without harm."
+       "why": "These papers don’t go out of date, so they can wait in the folder."
       }
      ]
     },
@@ -2823,20 +2823,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "3 weeks, because most people have their answer by then",
-       "why": "You can’t know if you’ll be one of them."
+       "why": "Most people get an answer in 3 weeks, but you can’t know if you’ll be one of them."
       },
       {
        "t": "6.5 weeks, because it’s in the middle",
-       "why": "The middle doesn’t protect you from the long case."
+       "why": "If your case takes 10 weeks, a plan with 6.5 weeks won’t work."
       },
       {
        "t": "10 weeks, because the plan must survive the long case",
        "ok": true,
-       "why": "If the answer comes earlier, you have a pleasant month."
+       "why": "Your plan should still work if it takes that long. If the answer comes earlier, you have a pleasant month."
       },
       {
        "t": "None, because waiting times are never right",
-       "why": "They’re estimates, and still the best start for a plan."
+       "why": "Waiting times are only estimates, but they’re still the best start for a plan."
       }
      ]
     },
@@ -2848,20 +2848,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Send a link to the whole folder, so that nothing is missing later on",
-       "why": "It has health papers, bank letters and the child’s documents in it."
+       "why": "The folder also has health papers, bank letters and the child’s documents in it."
       },
       {
        "t": "Ask which document is needed and why, and send only that one",
        "ok": true,
-       "why": "You stay helpful, and the rest stays private."
+       "why": "You’re still helpful, and the landlord doesn’t see your other papers."
       },
       {
        "t": "Send the original passport by mail to show good faith",
-       "why": "The original stays with you."
+       "why": "Never mail the original passport to a landlord. It stays with you."
       },
       {
        "t": "Refuse to send any document to anyone, ever",
-       "why": "Some requests are normal. The question is which paper, and to whom."
+       "why": "Some requests are normal. Ask yourself which paper they need and who is asking."
       }
      ]
     },
@@ -3266,20 +3266,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The visa center that takes your fingerprints",
-     "why": "It collects papers for the authority. It doesn’t make or apply the rule."
+     "why": "The visa center collects papers for the authority. It doesn’t make the rule or apply it."
     },
     {
      "t": "The country’s immigration authority",
      "ok": true,
-     "why": "It applies the rule and decides."
+     "why": "The immigration authority applies the rule and decides."
     },
     {
      "t": "The airline that sells you the ticket",
-     "why": "Airlines check papers before boarding, but the rule isn’t theirs."
+     "why": "Airlines check your papers before you board, but they don’t make the rule."
     },
     {
      "t": "The largest group chat of people who live there",
-     "why": "It’s good for experience, not for the rule."
+     "why": "A group chat is good for people’s experience, but you won’t find the rule itself there."
     }
    ]
   },
@@ -3292,19 +3292,19 @@ ICA.addUnit({
     {
      "t": "The connection is encrypted",
      "ok": true,
-     "why": "It says nothing about who runs the site or if it’s honest."
+     "why": "The padlock doesn’t tell you who runs the website or if they’re honest."
     },
     {
      "t": "The site belongs to a government",
-     "why": "Any site can have a padlock."
+     "why": "Any website can have a padlock, not only a government’s."
     },
     {
      "t": "The information was checked this year",
-     "why": "A padlock isn’t about the content."
+     "why": "The padlock doesn’t tell you anything about the text on the page."
     },
     {
      "t": "The fees on the site are the official ones",
-     "why": "A site that overcharges can have a padlock too."
+     "why": "A website that charges too much can have a padlock too."
     }
    ]
   },
@@ -3316,20 +3316,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Forget about it, since June 20 comes well before the first of July",
-     "why": "Maybe, but “from July 1” could refer to the decision, not the application."
+     "why": "The nurse may be right, but “from July 1” could also mean the day of the decision."
     },
     {
      "t": "Wait until July, so that the new rule is clear",
-     "why": "That could make things harder for no reason."
+     "why": "If the nurse waits, the application could get harder for no reason."
     },
     {
      "t": "Ask if the date means the day of applying or of deciding",
      "ok": true,
-     "why": "The sentence is open, and the answer changes everything."
+     "why": "The sentence doesn’t say which day counts, and for the nurse it makes a big difference."
     },
     {
      "t": "Send a certificate from a friend to be safe",
-     "why": "Using somebody else’s certificate is fraud."
+     "why": "It’s fraud to use somebody else’s certificate."
     }
    ]
   },
@@ -3341,20 +3341,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first result, if the address contains the word “visa”",
-     "why": "Anyone can register a name with “visa” in it."
+     "why": "Anyone can register an address with “visa” in it."
     },
     {
      "t": "The link in an email that says your visa is ready",
-     "why": "Don’t start from an unexpected message."
+     "why": "You didn’t expect this email, so don’t use its link as your starting point."
     },
     {
      "t": "A page that shows the flag and the president’s photo",
-     "why": "Pictures are easy to copy."
+     "why": "It’s easy to copy a flag or a photo."
     },
     {
      "t": "The link on the website of that country’s embassy",
      "ok": true,
-     "why": "The embassy is part of the government, so its link leads to the real page."
+     "why": "The embassy is part of the government, so its link takes you to the real page."
     }
    ]
   },
@@ -3366,20 +3366,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Plan with 60, because that’s the page you can read for yourself",
-     "why": "The translation may simply be older."
+     "why": "The English translation may just be older."
     },
     {
      "t": "Plan with 45 for now, and ask the authority in writing",
      "ok": true,
-     "why": "The newer original is more likely to be right, and the question settles it."
+     "why": "The newer page in the original language is more likely to be right, and the authority’s answer will settle it."
     },
     {
      "t": "Take the middle, about 52 days",
-     "why": "A rule isn’t an average."
+     "why": "You can’t find out a rule by taking the average."
     },
     {
      "t": "Decide that neither page is official",
-     "why": "Both can be official. Translations are often slower."
+     "why": "Both pages can be official. It often takes longer to update a translation."
     }
    ]
   },
@@ -3391,20 +3391,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Family members are usually wrong about visas",
-     "why": "The cousin may have been exactly right in 2022."
+     "why": "The cousin may have been right in 2022."
     },
     {
      "t": "The cousin should have shown a photo of the visa",
-     "why": "A photo shows the cousin’s visa, not today’s rule."
+     "why": "A photo would show the cousin’s visa, but not today’s rule."
     },
     {
      "t": "The year, the passport and the type of permission may all differ",
      "ok": true,
-     "why": "Each of these three can change the rule."
+     "why": "The rule can be different for another year, another passport or another type of permission."
     },
     {
      "t": "Health checks are always needed for people who work with food abroad",
-     "why": "That’s a guess. The rule is on the authority’s page."
+     "why": "The cook can’t know this without checking. The rule is on the authority’s page."
     }
    ]
   },
@@ -3421,15 +3421,15 @@ ICA.addUnit({
     {
      "t": "It’s valid only for the employer or job that is named",
      "ok": true,
-     "why": "Other work needs a new or changed permission."
+     "why": "For other work, you need a new permission or a change to this one."
     },
     {
      "t": "It came in one letter for the whole family",
-     "why": "Families have their own permissions."
+     "why": "Each person in a family has their own permission."
     },
     {
      "t": "It lets the employer keep the worker’s passport until the job ends",
-     "why": "No. A tied permission gives nobody the right to keep a passport."
+     "why": "A tied permission doesn’t give anyone the right to keep a worker’s passport."
     }
    ]
   },
@@ -3442,19 +3442,19 @@ ICA.addUnit({
     {
      "t": "The state, through its authority",
      "ok": true,
-     "why": "An employer or a landlord can only support the application."
+     "why": "The state decides. An employer or a landlord can only support the application."
     },
     {
      "t": "The employer, through the contract",
-     "why": "The contract is about the job."
+     "why": "The contract is only about the job."
     },
     {
      "t": "The airline, through the ticket",
-     "why": "A ticket is only for the trip."
+     "why": "The airline’s ticket is only for the trip."
     },
     {
      "t": "The visa center, through the appointment",
-     "why": "The center collects papers."
+     "why": "The visa center only collects your papers."
     }
    ]
   },
@@ -3466,20 +3466,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "October 1",
-     "why": "That’s 30 days before the end."
+     "why": "October 1 is only 30 days before the end date."
     },
     {
      "t": "August 1",
-     "why": "That’s about 90 days before."
+     "why": "August 1 is about 90 days before the end date."
     },
     {
      "t": "October 31",
-     "why": "That’s the last day of the permission."
+     "why": "October 31 is the last day of the permission."
     },
     {
      "t": "September 1",
      "ok": true,
-     "why": "From September 1 to October 31 is 60 days."
+     "why": "September 1 is 60 days before October 31."
     }
    ]
   },
@@ -3491,20 +3491,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine, since no money is paid and the meals are a gift",
-     "why": "Work paid with food or a room can count as work."
+     "why": "If you get food or a room for your help, it can count as work."
     },
     {
      "t": "It’s fine for less than 20 hours a week",
-     "why": "The permission gives no such number."
+     "why": "The permission doesn’t mention 20 hours or any other number."
     },
     {
      "t": "It may count as work, so ask before saying yes",
      "ok": true,
-     "why": "Payment in meals is still a benefit for work."
+     "why": "The meals are a kind of payment, so the authority may see this as employment."
     },
     {
      "t": "It’s fine if the café signs a contract",
-     "why": "A contract doesn’t change the permission."
+     "why": "A contract with the café doesn’t change what the permission says."
     }
    ]
   },
@@ -3516,20 +3516,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Work in any restaurant until the decision arrives",
-     "why": "*The same conditions* includes the same employer, if one was named."
+     "why": "If the old permit names one employer, *the same conditions* means the same employer."
     },
     {
      "t": "Work under the old conditions, so the new restaurant is a new question",
      "ok": true,
-     "why": "The sentence extends the old permission. It doesn’t widen it."
+     "why": "The cook may go on working as before, but the sentence doesn’t allow anything new."
     },
     {
      "t": "No work at all until the new permit is in the cook’s hands",
-     "why": "The sentence says that work may continue."
+     "why": "The sentence says that the cook may continue to work."
     },
     {
      "t": "Work for both restaurants, if the hours stay the same",
-     "why": "The second restaurant wasn’t part of the old conditions."
+     "why": "The old conditions didn’t include a second restaurant."
     }
    ]
   },
@@ -3541,20 +3541,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both may work, because they’re one household at the same address",
-     "why": "A household doesn’t share one permission."
+     "why": "People who live together don’t share one permission."
     },
     {
      "t": "Only the named partner may ever work there",
-     "why": "The other partner may have, or get, a permission to work."
+     "why": "The other partner may already have a permission to work, or may get one."
     },
     {
      "t": "The other partner may work part time",
-     "why": "Nothing in the letter says so."
+     "why": "The letter doesn’t say anything about part-time work."
     },
     {
      "t": "Nothing yet: the answer is in the other partner’s own papers",
      "ok": true,
-     "why": "The letter speaks about its holder only."
+     "why": "The letter only speaks about its holder, and that’s the partner it names."
     }
    ]
   },
@@ -3566,20 +3566,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That the text of the document is true",
-     "why": "Nobody checks the content."
+     "why": "Nobody checks if the text of the document is true."
     },
     {
      "t": "That the translation has no mistakes",
-     "why": "The translator stands behind the translation."
+     "why": "The translator is responsible for the translation, not the office that adds the apostille."
     },
     {
      "t": "That the signature and seal are genuine",
      "ok": true,
-     "why": "It also covers the role of the person who signed."
+     "why": "An apostille also certifies the role of the person who signed."
     },
     {
      "t": "That the holder may work in the other country",
-     "why": "That’s a question for the authority there."
+     "why": "The authority in the other country decides who may work there."
     }
    ]
   },
@@ -3592,19 +3592,19 @@ ICA.addUnit({
     {
      "t": "Someone allowed to do it confirmed that it matches the original",
      "ok": true,
-     "why": "The person saw both pages, then signed and dated the copy."
+     "why": "This person looked at both pages, and then signed and dated the copy."
     },
     {
      "t": "It’s any copy made on an official machine",
-     "why": "The person matters, not the machine."
+     "why": "The machine doesn’t matter. Someone who’s allowed to do it has to compare the pages."
     },
     {
      "t": "It proves that the original is genuine",
-     "why": "It only compares two pages."
+     "why": "A certified copy only shows that the two pages match. The original could still be false."
     },
     {
      "t": "It replaces a translation for offices abroad",
-     "why": "The language is the same as before."
+     "why": "The copy is still in the same language as before."
     }
    ]
   },
@@ -3616,20 +3616,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "An apostille from country A is enough",
-     "why": "Country B hasn’t promised to accept it."
+     "why": "Country B isn’t in the Convention, so it hasn’t promised to accept apostilles."
     },
     {
      "t": "An apostille from the Hague Conference",
-     "why": "It doesn’t issue apostilles."
+     "why": "The Hague Conference doesn’t issue apostilles."
     },
     {
      "t": "No proof can exist, so the diploma can’t be used in country B",
-     "why": "There’s an older path for this case."
+     "why": "There’s an older way to prove a document in this case."
     },
     {
      "t": "Legalization, as country B’s embassy describes it",
      "ok": true,
-     "why": "Usually a ministry at home confirms first, and then the embassy."
+     "why": "For legalization, a ministry at home usually confirms the paper first, and then the embassy does."
     }
    ]
   },
@@ -3641,20 +3641,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "May 20",
-     "why": "That’s 108 days later."
+     "why": "May 20 is 108 days after February 1, so the certificate is too old."
     },
     {
      "t": "April 25",
      "ok": true,
-     "why": "That’s fewer than 90 days after February 1."
+     "why": "April 25 is fewer than 90 days after February 1."
     },
     {
      "t": "June 1",
-     "why": "That’s about four months later."
+     "why": "June 1 is about four months after February 1, so the certificate is too old."
     },
     {
      "t": "May 10",
-     "why": "That’s 98 days later."
+     "why": "May 10 is 98 days after February 1, so the certificate is too old."
     }
    ]
   },
@@ -3667,19 +3667,19 @@ ICA.addUnit({
     {
      "t": "A partner isn’t independent, and some rules exclude relatives",
      "ok": true,
-     "why": "The UK’s advice, for example, says that the person shouldn’t be related or live with you."
+     "why": "The UK, for example, advises that the person shouldn’t be related to you or live with you."
     },
     {
      "t": "A passport can never be copied by anyone",
-     "why": "Offices ask for passport copies every day."
+     "why": "Offices ask for copies of passports every day."
     },
     {
      "t": "A certified copy needs an apostille in all countries",
-     "why": "Only if the receiving office asks for it."
+     "why": "You only need an apostille if the receiving office asks for one."
     },
     {
      "t": "The partner should have signed the original passport instead of the copy",
-     "why": "Never write in someone’s passport."
+     "why": "Nobody should write in someone’s passport."
     }
    ]
   },
@@ -3691,20 +3691,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Teachers often make mistakes with dates",
-     "why": "The friend’s work may be perfect."
+     "why": "The friend’s translation may be perfect. The office has another reason."
     },
     {
      "t": "The translation must be older than the apostille",
-     "why": "The list says nothing like that."
+     "why": "The list doesn’t say anything like this."
     },
     {
      "t": "The list asks for a certain kind of translator",
      "ok": true,
-     "why": "Quality isn’t the question. The office wants someone it has on its list."
+     "why": "The translation may be good, but the office wants a translator from its own list."
     },
     {
      "t": "Birth certificates don’t need translation if they have a stamp",
-     "why": "The list asks for a translation."
+     "why": "The list does ask for a translation."
     }
    ]
   },
@@ -3716,20 +3716,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A lawyer with many years of experience",
-     "why": "Good lawyers explain chances. They don’t promise."
+     "why": "Good lawyers explain your chances, but they don’t promise a visa."
     },
     {
      "t": "An agency with an office near the embassy",
-     "why": "Being near doesn’t give it a say."
+     "why": "The agency is near the embassy, but it can’t decide anything there."
     },
     {
      "t": "The employer who offers the job",
-     "why": "The employer can support the application, not decide it."
+     "why": "The employer can support the application, but doesn’t decide it."
     },
     {
      "t": "Nobody outside the authority that decides",
      "ok": true,
-     "why": "That’s why a guarantee is a warning sign."
+     "why": "Only the authority decides, so if someone guarantees a visa, be careful."
     }
    ]
   },
@@ -3742,19 +3742,19 @@ ICA.addUnit({
     {
      "t": "Checking that a person is allowed to give paid advice",
      "ok": true,
-     "why": "It shows the name, the number, and often how to complain."
+     "why": "The register shows the name and the number, and often how to complain."
     },
     {
      "t": "Finding the adviser with the lowest price",
-     "why": "A register isn’t a price list."
+     "why": "A register doesn’t show prices."
     },
     {
      "t": "Applying for a visa without any forms",
-     "why": "The application goes to the authority."
+     "why": "You send the application to the authority, not to the register."
     },
     {
      "t": "Seeing how many visas each adviser has won for other people",
-     "why": "A register shows who is allowed to work, not a score."
+     "why": "A register shows who is allowed to give advice. It doesn’t count their successes."
     }
    ]
   },
@@ -3766,16 +3766,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "“I’ll sign, but please send me a photo of it later.”",
-     "why": "After signing, it’s too late to disagree."
+     "why": "If the photo shows a wrong answer, the nurse has already signed it."
     },
     {
      "t": "“I’ll sign once it’s filled in and I’ve read it.”",
      "ok": true,
-     "why": "The answers count as the nurse’s, so the nurse reads them first."
+     "why": "The answers count as the nurse’s, so it’s important to read them first."
     },
     {
      "t": "“I’ll sign if you write down that you’re responsible.”",
-     "why": "In many systems, you stay responsible, whatever the adviser writes."
+     "why": "In many countries, you’re still responsible, whatever the adviser writes."
     },
     {
      "t": "“I’ll sign the first page only.”",
@@ -3791,20 +3791,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The deadline starts when the cook hears about it",
-     "why": "There, the letter counts as received when it reaches the adviser."
+     "why": "In that country, the letter counts as received when it reaches the adviser."
     },
     {
      "t": "The deadline doesn’t apply during holidays",
-     "why": "The rule has no such exception in this lesson."
+     "why": "The lesson doesn’t mention an exception for holidays."
     },
     {
      "t": "The letter counts as received by the cook",
      "ok": true,
-     "why": "So agree that each letter is forwarded on the same day."
+     "why": "The letter counts from the day the adviser gets it, so agree that each one is forwarded on the same day."
     },
     {
      "t": "The adviser gets a new deadline",
-     "why": "The deadline belongs to the application."
+     "why": "The deadline belongs to the application, not to the adviser."
     }
    ]
   },
@@ -3816,20 +3816,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "B is cheaper, and the risks are the same",
-     "why": "B adds a risk: the application may be refused because of the helper."
+     "why": "B adds a new risk: the authority may refuse the application because of the helper."
     },
     {
      "t": "A costs more, so the quality must be higher",
-     "why": "A price proves nothing."
+     "why": "A high price doesn’t show that the work is good."
     },
     {
      "t": "B sounds more confident than A",
-     "why": "Confidence isn’t a permission."
+     "why": "Someone can sound confident and still not be allowed to do the work."
     },
     {
      "t": "A is allowed to do the work, and B isn’t",
      "ok": true,
-     "why": "That comes first. A’s honest words about risks are a good sign, too."
+     "why": "Check first who is allowed to do the work. It’s also a good sign that A talks openly about risks."
     }
    ]
   },
@@ -3841,20 +3841,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A normal loan, since the visa and flight cost money",
-     "why": "A normal loan doesn’t need secrecy or your passport."
+     "why": "For a normal loan, nobody asks for your passport or tells you to keep it secret."
     },
     {
      "t": "A possible sign of trafficking, so talk to a safe service",
      "ok": true,
-     "why": "Debt, a kept passport and secrecy together are a serious warning."
+     "why": "Debt, a passport that someone keeps and secrecy are a serious warning when they come together."
     },
     {
      "t": "A generous employer who wants a surprise for the family",
-     "why": "A real employer has no reason to ask for secrecy."
+     "why": "A real employer has no reason to ask you to keep it secret."
     },
     {
      "t": "A visa center that is short of staff",
-     "why": "A visa center collects papers and gives receipts. It doesn’t lend money for labor."
+     "why": "A visa center collects papers and gives you receipts. It doesn’t lend you money and make you work for it."
     }
    ]
   },
@@ -3866,20 +3866,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The passport numbers of the whole family",
-     "why": "Those don’t belong on the index."
+     "why": "Passport numbers don’t belong on an index."
     },
     {
      "t": "Which papers exist, and what each one still needs",
      "ok": true,
-     "why": "The gaps are easy to see."
+     "why": "You can see quickly which papers are missing or not finished."
     },
     {
      "t": "The rules of the destination country",
-     "why": "Those are in your rule notes."
+     "why": "You write the country’s rules in your rule notes."
     },
     {
      "t": "The names of people who can help",
-     "why": "That’s useful, but it’s another list."
+     "why": "A list of helpers is useful, but it’s a separate list."
     }
    ]
   },
@@ -3891,20 +3891,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The time that the authority needs to decide",
-     "why": "That’s the decision time."
+     "why": "The time that the authority needs is called the decision time."
     },
     {
      "t": "The first day on which you may apply",
-     "why": "That’s the start of the window."
+     "why": "The first day when you may apply is the start of the window."
     },
     {
      "t": "Spare time before a deadline, in case something goes wrong",
      "ok": true,
-     "why": "It should be long enough to redo one paper."
+     "why": "Your buffer should be long enough to redo one paper."
     },
     {
      "t": "The number of days a certificate stays fresh after it’s issued",
-     "why": "That’s its age limit."
+     "why": "The number of days that a certificate can be used is its age limit."
     }
    ]
   },
@@ -3917,19 +3917,19 @@ ICA.addUnit({
     {
      "t": "July 7",
      "ok": true,
-     "why": "8 weeks are 56 days, and 56 days before September 1 is July 7."
+     "why": "6 + 2 = 8 weeks, which is 56 days. 56 days before September 1 is July 7."
     },
     {
      "t": "July 21",
-     "why": "That’s 6 weeks before. The buffer is missing."
+     "why": "July 21 is only 6 weeks before arrival, so the buffer is missing."
     },
     {
      "t": "August 18",
-     "why": "That’s only the buffer."
+     "why": "August 18 is 2 weeks before arrival, so you only counted the buffer."
     },
     {
      "t": "June 9",
-     "why": "That’s 12 weeks before."
+     "why": "June 9 is 12 weeks before arrival, which is more than you need."
     }
    ]
   },
@@ -3941,20 +3941,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The passport that ends next year",
-     "why": "Renew it early. It’s slow, and others depend on it."
+     "why": "Renew the passport early. It takes a long time, and other papers depend on it."
     },
     {
      "t": "The diploma’s apostille",
-     "why": "It can wait in the folder."
+     "why": "The apostille on a diploma doesn’t go out of date, so it can wait in the folder."
     },
     {
      "t": "The child’s birth certificate, which has no limit on the list",
-     "why": "It’s slow and lasting, so it can come early."
+     "why": "A birth certificate takes time and doesn’t go out of date, so you can order it early."
     },
     {
      "t": "The police certificate with a 60-day limit",
      "ok": true,
-     "why": "It must be fresh on the day you apply."
+     "why": "This certificate may be at most 60 days old when you apply, so don’t order it too early."
     }
    ]
   },
@@ -3966,16 +3966,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "60 days",
-     "why": "The clock runs while others work on the paper."
+     "why": "The 60 days start when the certificate is issued, and the apostille and the translation take some of them."
     },
     {
      "t": "25 days",
      "ok": true,
-     "why": "3 + 2 weeks are 35 days, and 60 − 35 = 25."
+     "why": "3 weeks and 2 weeks are 35 days, and 60 − 35 = 25."
     },
     {
      "t": "35 days",
-     "why": "That’s the time already used."
+     "why": "35 days is the time that’s already used. Subtract it from 60."
     },
     {
      "t": "39 days",
@@ -3991,20 +3991,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Apply on April 20, since early is always safer",
-     "why": "The window isn’t open yet. The application may be refused or returned."
+     "why": "The window isn’t open yet on April 20. The authority may refuse the application or send it back."
     },
     {
      "t": "Wait until June 30, since that’s 8 weeks before",
-     "why": "That leaves no buffer at all."
+     "why": "If they wait until June 30, they don’t have any buffer."
     },
     {
      "t": "Look at the list once more, and apply soon after April 27",
      "ok": true,
-     "why": "The window is open, and the buffer gets longer."
+     "why": "The window is open then, and if they apply early, they have a longer buffer."
     },
     {
      "t": "Move the arrival to October to be safe",
-     "why": "There’s no reason for that. The plan works."
+     "why": "They don’t need to move the arrival, because the dates work."
     }
    ]
   }

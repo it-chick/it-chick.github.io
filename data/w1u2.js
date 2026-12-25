@@ -138,48 +138,48 @@ ICA.addUnit({
    try:[
     {id:"w1u2-l1-x1", after:2, type:"mcq", q:"In “The approval of the budget took place on Monday,” what is the main **action**?", options:[
       {t:"Taking place", why:"*Took place* is the grammatical verb, but it tells you almost nothing. The real action is hidden in *approval*."},
-      {t:"Monday", why:"Monday is when it happened, not what happened."},
-      {t:"The budget", why:"The budget is what was approved, not the action."},
-      {t:"Approving", ok:true, why:"The real action is *approve*, hidden in the noun *approval*."}
+      {t:"Monday", why:"Monday tells you when it happened, but not what somebody did."},
+      {t:"The budget", why:"The budget is the thing that somebody approved. It isn’t the action."},
+      {t:"Approving", ok:true, why:"Somebody approved the budget. The action *approve* is hidden in the noun *approval*."}
     ]},
     {id:"w1u2-l1-x2", after:2, type:"sort", q:"Is a **character** (a doer) the subject of each sentence?", buckets:["Yes, a doer is the subject","No, the subject isn’t a doer"], items:[
-      {t:"“Maya fixed the leak in an hour.”", b:0, why:"Maya is the doer and the subject; *fixed* is the action."},
-      {t:"“The fixing of the leak took an hour.”", b:1, why:"The subject is *the fixing*, an action turned into a noun. The doer is missing."},
-      {t:"“The storm closed every school in the valley.”", b:0, why:"A thing can be a character when it acts. The storm did the closing."},
-      {t:"“There was an agreement between the two neighbors.”", b:1, why:"*There was* has no doer. The neighbors agreed, but they are not the subject."},
-      {t:"“Our team answered every call.”", b:0, why:"The team is the doer and the subject."}
+      {t:"“Maya fixed the leak in an hour.”", b:0, why:"Maya does the action and is also the subject. The verb *fixed* says what she did."},
+      {t:"“The fixing of the leak took an hour.”", b:1, why:"The subject is *the fixing*, an action turned into a noun. The sentence doesn’t say who fixed the leak."},
+      {t:"“The storm closed every school in the valley.”", b:0, why:"A thing can be a character when it acts. Here the storm closed the schools."},
+      {t:"“There was an agreement between the two neighbors.”", b:1, why:"*There was* doesn’t name a doer. The neighbors agreed, but they aren’t the subject."},
+      {t:"“Our team answered every call.”", b:0, why:"The team answered the calls, and it’s also the subject of the sentence."}
     ]},
     {id:"w1u2-l1-x3", after:3, type:"order", q:"Put the four steps for revising a heavy sentence in order.", items:[
-      {t:"Find the subject and the verb", why:"First see how the sentence is built now."},
-      {t:"Find the characters, including any that are missing", why:"Next, ask who acts."},
-      {t:"Find the actions, including those hidden in nouns", why:"Then ask what they do."},
-      {t:"Rewrite with characters as subjects and actions as verbs", why:"Finally, rebuild the sentence."}
+      {t:"Find the subject and the verb", why:"Start by looking at how the sentence is built now."},
+      {t:"Find the characters, including any that are missing", why:"Once you know the subject and the verb, ask who acts."},
+      {t:"Find the actions, including those hidden in nouns", why:"When you know who acts, ask what they do."},
+      {t:"Rewrite with characters as subjects and actions as verbs", why:"Now you have the characters and the actions, so you can rebuild the sentence."}
     ]},
     {id:"w1u2-l1-x4", after:3, type:"mcq", q:"Which rewrite of “An investigation into the complaint was carried out by the manager” makes the character the subject **and** the action the verb?", options:[
-      {t:"“The complaint was investigated by the manager.”", why:"The action is now a verb, but the subject is the complaint, not the manager."},
+      {t:"“The complaint was investigated by the manager.”", why:"The action is now a verb, but the subject is still the complaint. The manager only appears at the end."},
       {t:"“The manager carried out an investigation into the complaint.”", why:"The manager is the subject, but the action is still hidden in the noun *investigation*."},
-      {t:"“The manager investigated the complaint.”", ok:true, why:"Character as subject, action as verb, and six words shorter."},
-      {t:"“There was an investigation of the complaint.”", why:"This removes the manager completely."}
+      {t:"“The manager investigated the complaint.”", ok:true, why:"The manager is the subject, and *investigated* is the verb. The sentence is also six words shorter."},
+      {t:"“There was an investigation of the complaint.”", why:"This version doesn’t mention the manager at all."}
     ]},
     {id:"w1u2-l1-x5", after:4, type:"spot", q:"In this sentence, the subject and its verb are far apart. Tap the subject (one word) and its verb (three words).", ask:"subject or verb", parts:[
-      "“The ", {t:"form", flag:true, why:"*Form* is the subject. Its verb comes 22 words later."}, ", which you can find on our ", {t:"website", flag:false, why:"*Website* is part of the long phrase in between, not the subject."}, " or pick up at the ", {t:"front desk", flag:false, why:"This is part of the phrase in between."}, " on ", {t:"weekdays", flag:false, why:"This is part of the phrase in between."}, " between 9 a.m. and 5 p.m., ", {t:"must be signed", flag:true, why:"This is the verb that belongs to *form*."}, " by both tenants.”"
+      "“The ", {t:"form", flag:true, why:"*Form* is the subject. You have to read 22 words before you reach its verb."}, ", which you can find on our ", {t:"website", flag:false, why:"*Website* belongs to the long phrase in the middle of the sentence. It isn’t the subject."}, " or pick up at the ", {t:"front desk", flag:false, why:"*Front desk* belongs to the long phrase between the subject and the verb."}, " on ", {t:"weekdays", flag:false, why:"*Weekdays* is part of the long phrase in the middle. It only says when you can get the form."}, " between 9 a.m. and 5 p.m., ", {t:"must be signed", flag:true, why:"*Must be signed* belongs to *form*, because the form is what people must sign."}, " by both tenants.”"
     ]},
     {id:"w1u2-l1-x6", after:4, type:"mcq", q:"Which is the best revision of the sentence from the last exercise?", options:[
-      {t:"“Both tenants must sign the form. Get it on our website or at the front desk, weekdays 9 to 5.”", ok:true, why:"The characters (the tenants) are the subject, the verb follows at once, and the extra facts get their own sentence."},
-      {t:"“The form, available on our website or at the front desk on weekdays, 9 to 5, must be signed by both tenants.”", why:"It is shorter, but the long phrase still separates *form* from *must be signed*."},
+      {t:"“Both tenants must sign the form. Get it on our website or at the front desk, weekdays 9 to 5.”", ok:true, why:"The tenants are the characters and the subject, and the verb comes right after them. The extra facts get their own sentence."},
+      {t:"“The form, available on our website or at the front desk on weekdays, 9 to 5, must be signed by both tenants.”", why:"This version is shorter, but the long phrase still separates *form* from *must be signed*."},
       {t:"“Signing of the form by both tenants is required. It is on our website and at the front desk.”", why:"The action is hidden in *signing*, and the tenants are no longer the subject."},
-      {t:"“The form must be signed by both tenants, so please get it from us on a weekday.”", why:"The tenants are no longer the subject, and it drops where to get the form."}
+      {t:"“The form must be signed by both tenants, so please get it from us on a weekday.”", why:"The tenants are no longer the subject, and the sentence doesn’t say where to get the form."}
     ]},
     {id:"w1u2-l1-x7", after:7, type:"mcq", q:"Which version keeps **one main character** as the subject?", options:[
-      {t:"“Bring your own cup. Your cup gets a free refill. The café opens at 7. Your order can be collected at the side window.”", why:"The subjects change from *you* to *your cup* to *the café* to *your order*."},
-      {t:"“You can bring your own cup and get a free refill. You can order from 7 a.m. and collect it at the side window.”", ok:true, why:"Every sentence keeps *you*, the reader, as the main character."},
+      {t:"“Bring your own cup. Your cup gets a free refill. The café opens at 7. Your order can be collected at the side window.”", why:"The subject keeps changing, from *you* to *your cup* to *the café* to *your order*."},
+      {t:"“You can bring your own cup and get a free refill. You can order from 7 a.m. and collect it at the side window.”", ok:true, why:"Both sentences have *you* as the subject, so the reader stays the main character."},
       {t:"“Own cups are welcome. Free refills are given. Opening is at 7. Orders are collected at the side window.”", why:"None of these sentences has a person as the subject."}
     ]},
     {id:"w1u2-l1-x8", after:7, type:"match", q:"Match each heavy sentence to its clearer version.", pairs:[
-      ["“A failure of the printer occurred.”","“The printer stopped working.”","The character (the printer) becomes the subject, and *fail* becomes a verb."],
-      ["“There was a request by Joon for a day off.”","“Joon asked for a day off.”","*Request* hides the action *ask*; Joon becomes the subject."],
-      ["“The arrival of the guests is expected at noon.”","“We expect the guests at noon.”","The writer is the hidden character who expects."],
-      ["“An improvement in sales was seen by the store.”","“The store sold more.”","*Improvement in sales* hides the action *sell more*."]
+      ["“A failure of the printer occurred.”","“The printer stopped working.”","The printer is the character, so it becomes the subject. The hidden action *fail* becomes the verb *stopped working*."],
+      ["“There was a request by Joon for a day off.”","“Joon asked for a day off.”","The noun *request* hides the action *ask*. Joon asked, so Joon becomes the subject."],
+      ["“The arrival of the guests is expected at noon.”","“We expect the guests at noon.”","The heavy sentence doesn’t say who expects the guests. It’s the writer, so the clearer version starts with *we*."],
+      ["“An improvement in sales was seen by the store.”","“The store sold more.”","The phrase *improvement in sales* hides the action *sell more*. The store did that, so it becomes the subject."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -300,54 +300,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u2-l2-x1", after:0, type:"mcq", q:"Which sentence is **passive**?", options:[
-      {t:"“The council closed the pool for repairs.”", why:"The doer, *the council*, is the subject, so this is active."},
-      {t:"“The pool was closed for repairs.”", ok:true, why:"The pool receives the action, and the verb is *was* + *closed*. The doer is left out."},
-      {t:"“The pool closes at 9 p.m.”", why:"The pool is the subject of an active verb, *closes*."},
-      {t:"“The council is closing the pool.”", why:"*Is closing* is active and in progress; the council does the closing."}
+      {t:"“The council closed the pool for repairs.”", why:"*The council* closed the pool and is also the subject, so the sentence is active."},
+      {t:"“The pool was closed for repairs.”", ok:true, why:"Somebody closed the pool, but the sentence doesn’t say who. The verb is *was* + *closed*."},
+      {t:"“The pool closes at 9 p.m.”", why:"*Closes* is an active verb, and the pool is its subject."},
+      {t:"“The council is closing the pool.”", why:"*Is closing* is active and in progress. The council is the one that closes the pool."}
     ]},
     {id:"w1u2-l2-x2", after:2, type:"sort", q:"Sort the sentences: passive, or not passive?", buckets:["Passive","Not passive"], items:[
-      {t:"“The bins are emptied every Monday.”", b:0, why:"*Are* + *emptied*: someone empties the bins."},
+      {t:"“The bins are emptied every Monday.”", b:0, why:"The verb is *are* + *emptied*, and somebody else empties the bins."},
       {t:"“The bins were full.”", b:1, why:"*Full* describes the bins. Nobody “fulled” them."},
-      {t:"“Your package has been delivered.”", b:0, why:"*Has been* + *delivered*: a present perfect passive."},
-      {t:"“We delivered your package.”", b:1, why:"Past tense, but active: *we* did it."},
-      {t:"“The road is being repaired.”", b:0, why:"*Is being* + *repaired*: a passive in progress."},
+      {t:"“Your package has been delivered.”", b:0, why:"*Has been* + *delivered* is a present perfect passive."},
+      {t:"“We delivered your package.”", b:1, why:"The sentence is in the past tense, but it’s active, because *we* did it."},
+      {t:"“The road is being repaired.”", b:0, why:"*Is being* + *repaired* is a passive in progress."},
       {t:"“My phone got stolen on the bus.”", b:0, why:"*Got* + *stolen* is the get-passive."},
-      {t:"“Chiara was nervous before the interview.”", b:1, why:"*Nervous* describes Chiara. It fails the “by someone” test."}
+      {t:"“Chiara was nervous before the interview.”", b:1, why:"*Nervous* describes Chiara. You can’t say that she was “nervous by someone.”"}
     ]},
     {id:"w1u2-l2-x3", after:2, type:"mcq", q:"“Applications will be reviewed next month.” Which statement about this sentence is true?", options:[
       {t:"It is a future passive: *will be* + *reviewed*", ok:true, why:"The passive works in every tense, including the future."},
-      {t:"It is active, because it is in the future", why:"Tense and voice are separate. The applications receive the action, so it is passive."},
+      {t:"It is active, because it is in the future", why:"A sentence can be in the future and still be passive. The applications receive the action here."},
       {t:"It can’t be passive, because there is no *by* phrase", why:"Most passives leave out the *by* phrase."},
-      {t:"It is a past tense sentence", why:"*Will* shows the future."}
+      {t:"It is a past tense sentence", why:"The word *will* shows that the sentence is about the future."}
     ]},
     {id:"w1u2-l2-x4", after:3, type:"mcq", q:"A sign for gym members says: “Equipment must be wiped down after use by members.” Which active version is best for the sign?", options:[
-      {t:"“Members are required to perform wiping of equipment after use.”", why:"Now the action is hidden in a noun, *wiping*."},
-      {t:"“Please wipe down the equipment after you use it.”", ok:true, why:"The reader is the member, so the sign speaks to them directly, with an active verb."},
-      {t:"“Equipment wiping after use is a member requirement.”", why:"It has no doer and no verb for the action."},
-      {t:"“The equipment must be wiped down.”", why:"It is shorter, but still passive, and it doesn’t say who must do it."}
+      {t:"“Members are required to perform wiping of equipment after use.”", why:"The action is now hidden in the noun *wiping*."},
+      {t:"“Please wipe down the equipment after you use it.”", ok:true, why:"The person reading the sign is a member, so it speaks to them directly and uses an active verb."},
+      {t:"“Equipment wiping after use is a member requirement.”", why:"This version doesn’t say who should do it, and the action isn’t a verb."},
+      {t:"“The equipment must be wiped down.”", why:"This version is shorter, but it’s still passive, and it doesn’t say who must wipe the equipment."}
     ]},
     {id:"w1u2-l2-x5", after:4, type:"match", q:"Match each passive sentence to the reason it fits.", pairs:[
       ["“My bike was stolen last night.”","The doer is unknown","Nobody knows who took the bike."],
-      ["“The road will be repaved in May.”","The doer is obvious","Readers know the city does road work."],
-      ["“The library opened in 1910. It was designed by a local architect.”","The receiver is the topic","The paragraph is about the library."],
-      ["“The samples were heated to 60 °C.”","A method in a science report","Many reports describe methods this way."]
+      ["“The road will be repaved in May.”","The doer is obvious","Readers know that the city does road work, so you don’t have to say it."],
+      ["“The library opened in 1910. It was designed by a local architect.”","The receiver is the topic","The paragraph is about the library, so the library stays the subject."],
+      ["“The samples were heated to 60 °C.”","A method in a science report","Many science reports describe their methods in the passive like this."]
     ]},
     {id:"w1u2-l2-x6", after:4, type:"mcq", q:"In which sentence is the **passive** the better choice?", options:[
-      {t:"“Your password has been changed. If you didn’t do this, contact us.”", ok:true, why:"The message is about the password, and it can’t say who changed it: that is the point."},
-      {t:"“The meeting was canceled by me because I was sick.”", why:"The writer is the doer and knows it, so “I canceled the meeting” is clearer."},
-      {t:"“Your essay should be sent to me by you before Friday.”", why:"The doer is the reader: “Please send me your essay before Friday.”"},
-      {t:"“A cake was baked by Lina for the party.”", why:"The writer knows the doer, and Lina is the interesting part: “Lina baked a cake.”"}
+      {t:"“Your password has been changed. If you didn’t do this, contact us.”", ok:true, why:"The message is about the password, and the company can’t say who changed it. That’s why it asks you to get in touch."},
+      {t:"“The meeting was canceled by me because I was sick.”", why:"The writer canceled the meeting and knows it, so “I canceled the meeting” is clearer."},
+      {t:"“Your essay should be sent to me by you before Friday.”", why:"The reader has to send the essay, so talk to them: “Please send me your essay before Friday.”"},
+      {t:"“A cake was baked by Lina for the party.”", why:"The writer knows who baked the cake, and Lina is the interesting part: “Lina baked a cake.”"}
     ]},
     {id:"w1u2-l2-x7", after:7, type:"mcq", q:"Which apology from a delivery company takes responsibility most clearly?", options:[
-      {t:"“It is regretted that your package was left in the rain.”", why:"Nobody regrets and nobody left the package: there are no doers."},
-      {t:"“Your package was left outside, and rain damage occurred.”", why:"The passive hides who left the package."},
-      {t:"“Our driver left your package in the rain, and we’re sorry.”", ok:true, why:"It names who did it and who apologizes."},
-      {t:"“Mistakes may have been made with the delivery of your package.”", why:"It is vague and passive: it doesn’t say what happened or who did it."}
+      {t:"“It is regretted that your package was left in the rain.”", why:"The sentence doesn’t say who left the package in the rain or who is sorry about it."},
+      {t:"“Your package was left outside, and rain damage occurred.”", why:"The passive hides who left the package outside."},
+      {t:"“Our driver left your package in the rain, and we’re sorry.”", ok:true, why:"The company says who left the package in the rain, and it says sorry itself."},
+      {t:"“Mistakes may have been made with the delivery of your package.”", why:"The sentence is vague and passive. It doesn’t say what happened or who did it."}
     ]},
     {id:"w1u2-l2-x8", after:7, type:"sort", q:"A café posts an update on its door. For each sentence, would you **keep** the passive or **change** it to active?", buckets:["Keep the passive","Change to active"], items:[
-      {t:"“The café will be closed on Monday for a deep clean.”", b:0, why:"Readers care about the café, not who closes it."},
-      {t:"“Coffee can be ordered by customers at the side window.”", b:1, why:"The doer is the reader: “You can order coffee at the side window.”"},
-      {t:"“Our old espresso machine was built in 1978.”", b:0, why:"The machine is the topic, and the builder doesn’t matter here."},
+      {t:"“The café will be closed on Monday for a deep clean.”", b:0, why:"Customers want to know about the café. They don’t need to know who closes it."},
+      {t:"“Coffee can be ordered by customers at the side window.”", b:1, why:"The reader is the one who orders: “You can order coffee at the side window.”"},
+      {t:"“Our old espresso machine was built in 1978.”", b:0, why:"The sentence is about the machine, and it doesn’t matter here who built it."},
       {t:"“It has been decided by us to stop selling bottled water.”", b:1, why:"“We have decided to stop …” is shorter and shows who decided."}
     ]}
    ],
@@ -466,52 +466,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u2-l3-x1", after:0, type:"match", q:"Match each noun to the verb hidden inside it.", pairs:[
-      ["approval","approve","*-al* turns the verb into a noun."],
-      ["failure","fail","*-ure* turns the verb into a noun."],
-      ["assistance","help (assist)","*Assistance* comes from *assist*; *help* is the everyday word."],
-      ["agreement","agree","*-ment* turns the verb into a noun."],
-      ["availability","be available","It comes from the adjective *available*."]
+      ["approval","approve","The ending *-al* turns the verb *approve* into a noun."],
+      ["failure","fail","The ending *-ure* turns the verb *fail* into a noun."],
+      ["assistance","help (assist)","*Assistance* comes from *assist*, and *help* is the everyday word for that."],
+      ["agreement","agree","The ending *-ment* turns the verb *agree* into a noun."],
+      ["availability","be available","*Availability* comes from the adjective *available*, so you need *be* with it."]
     ]},
     {id:"w1u2-l3-x2", after:0, type:"spot", q:"Tap the three nouns that hide an action.", ask:"hides an action", parts:[
-      "“", {t:"Completion", flag:true, why:"*Completion* hides *complete*."}, " of the ", {t:"survey", flag:false, why:"A survey is a thing here: the form people fill out."}, " and ", {t:"submission", flag:true, why:"*Submission* hides *submit*."}, " of the ", {t:"results", flag:false, why:"The results are a thing."}, " require the ", {t:"approval", flag:true, why:"*Approval* hides *approve*."}, " of the ", {t:"manager", flag:false, why:"The manager is a character, a person."}, ".”"
+      "“", {t:"Completion", flag:true, why:"*Completion* hides the verb *complete*."}, " of the ", {t:"survey", flag:false, why:"The survey is a thing here. It’s the form that people fill out."}, " and ", {t:"submission", flag:true, why:"*Submission* hides the verb *submit*."}, " of the ", {t:"results", flag:false, why:"The results are things that you get from the survey. They don’t hide an action."}, " require the ", {t:"approval", flag:true, why:"*Approval* hides the verb *approve*."}, " of the ", {t:"manager", flag:false, why:"The manager is a person and can be a character in the sentence."}, ".”"
     ]},
     {id:"w1u2-l3-x3", after:1, type:"match", q:"Match each weak phrase to one strong verb.", pairs:[
-      ["give consideration to","consider","The meaning is in *consideration*; *give* adds nothing."],
-      ["carry out an inspection of","inspect","*Carry out* is a weak verb that holds the noun."],
-      ["have a discussion about","discuss","One verb does the job of four words."],
-      ["reach an agreement","agree","*Reach* only holds the noun *agreement*."],
-      ["make a payment","pay","One verb is shorter and clearer."]
+      ["give consideration to","consider","The meaning is all in *consideration*, and *give* adds nothing to it."],
+      ["carry out an inspection of","inspect","*Carry out* is a weak verb. The real action is in the noun *inspection*."],
+      ["have a discussion about","discuss","You can say it with one verb instead of four words."],
+      ["reach an agreement","agree","*Reach* is a weak verb here, and the real action is in the noun *agreement*."],
+      ["make a payment","pay","*Pay* says the same thing in one word, and it’s clearer."]
     ]},
     {id:"w1u2-l3-x4", after:1, type:"mcq", q:"Which rewrite of “There is a requirement for all visitors to sign in at the front desk” is best for a sign at the door?", options:[
-      {t:"“Signing in at the front desk is a requirement for all visitors.”", why:"The action is still a noun, *signing in*, and *requirement* is a second hidden verb."},
-      {t:"“A visitor sign-in requirement exists at the front desk.”", why:"Three nouns in a row and no doer."},
-      {t:"“There is a need for visitors to perform a sign-in.”", why:"Still *there is*, and *perform a sign-in* is a weak verb + noun."},
-      {t:"“Visitors: please sign in at the front desk.”", ok:true, why:"The character (the visitor) is addressed directly, and *sign in* is the verb."}
+      {t:"“Signing in at the front desk is a requirement for all visitors.”", why:"*Signing in* is still used as a noun, and *requirement* hides a second verb."},
+      {t:"“A visitor sign-in requirement exists at the front desk.”", why:"This version has three nouns in a row, and it doesn’t say who must sign in."},
+      {t:"“There is a need for visitors to perform a sign-in.”", why:"The sentence still starts with *there is*, and *perform a sign-in* is a weak verb with a noun."},
+      {t:"“Visitors: please sign in at the front desk.”", ok:true, why:"The sign speaks directly to visitors, who are the characters, and *sign in* is now the verb."}
     ]},
     {id:"w1u2-l3-x5", after:2, type:"mcq", q:"“The delay in delivery was due to a shortage of drivers.” Which rewrite shows the link between the two actions most clearly?", options:[
-      {t:"“Delivery delays were caused by a driver shortage.”", why:"It still joins two nouns with a passive verb, and it has no character."},
-      {t:"“A shortage of drivers resulted in a delay in delivery.”", why:"The same two nouns, joined by *resulted in*."},
-      {t:"“We were late because we didn’t have enough drivers.”", ok:true, why:"Characters (*we*), actions as verbs, and *because* shows the cause."},
-      {t:"“There was a delay due to a shortage.”", why:"It is shorter, but it loses who was short of what."}
+      {t:"“Delivery delays were caused by a driver shortage.”", why:"This version still joins two nouns with a passive verb, and it has no character."},
+      {t:"“A shortage of drivers resulted in a delay in delivery.”", why:"The two nouns are still there. Only the words between them have changed to *resulted in*."},
+      {t:"“We were late because we didn’t have enough drivers.”", ok:true, why:"The sentence has a character (*we*), and its actions are verbs. The word *because* shows the cause."},
+      {t:"“There was a delay due to a shortage.”", why:"This version is shorter, but it doesn’t say who was short of what."}
     ]},
     {id:"w1u2-l3-x6", after:5, type:"mcq", q:"In which sentence is the **noun** the better choice?", options:[
-      {t:"“We will make a decision about the date soon.”", why:"Nothing is gained: “We will decide on the date soon.”"},
-      {t:"“The members voted to sell the old van. This decision was not easy.”", ok:true, why:"*This decision* links back to the vote and makes it the subject of the next sentence."},
-      {t:"“Please provide confirmation of your attendance.”", why:"Two hidden verbs: “Please confirm that you will come.”"},
+      {t:"“We will make a decision about the date soon.”", why:"You don’t need the noun here. “We will decide on the date soon” says the same thing."},
+      {t:"“The members voted to sell the old van. This decision was not easy.”", ok:true, why:"*This decision* refers back to the vote, so the next sentence can start with something the reader already knows."},
+      {t:"“Please provide confirmation of your attendance.”", why:"The sentence hides two verbs. You could write “Please confirm that you will come.”"},
       {t:"“The team carried out an analysis of the data.”", why:"“The team analyzed the data” is shorter and just as clear."}
     ]},
     {id:"w1u2-l3-x7", after:5, type:"sort", q:"Should you keep the noun, or turn it back into a verb?", buckets:["Keep the noun","Turn it into a verb"], items:[
-      {t:"“Your **payment** is due on the 1st of each month.”", b:0, why:"*Payment* names the thing that is due."},
-      {t:"“We would like to make a **request** for more chairs.”", b:1, why:"“We would like to ask for more chairs.”"},
-      {t:"Heading on a web page: “**Opening hours**”", b:0, why:"Short noun headings are easy to scan."},
-      {t:"“The **reduction** of noise is an aim of the new rules.”", b:1, why:"“The new rules aim to reduce noise.”"},
-      {t:"“Send your job **application** by May 3.”", b:0, why:"A job application is the usual name of a document."}
+      {t:"“Your **payment** is due on the 1st of each month.”", b:0, why:"*Payment* is the name of the thing that is due."},
+      {t:"“We would like to make a **request** for more chairs.”", b:1, why:"The verb *ask* is hidden in *make a request*. You can write “We would like to ask for more chairs.”"},
+      {t:"Heading on a web page: “**Opening hours**”", b:0, why:"Readers can scan short headings quickly, and nouns work well for that."},
+      {t:"“The **reduction** of noise is an aim of the new rules.”", b:1, why:"The verb *reduce* is hidden here. You can write “The new rules aim to reduce noise.”"},
+      {t:"“Send your job **application** by May 3.”", b:0, why:"People call this document a job application, so keep the usual name."}
     ]},
     {id:"w1u2-l3-x8", after:5, type:"mcq", q:"The Writing Lab’s Check tool marks *registration* as a heavy noun in “The registration desk is next to the main entrance.” What should you do?", options:[
-      {t:"Change it to a verb, because the tool marked it", why:"The tool only finds possible hidden verbs. You decide."},
-      {t:"Delete the sentence, because it has a heavy noun", why:"The sentence is clear. There is nothing to fix."},
-      {t:"Keep it: *the registration desk* is the name of a place", ok:true, why:"Nobody is registering in this sentence. The noun is the usual name, and the clearest word."},
-      {t:"Replace it with “the desk where people register themselves”", why:"That is longer, and it changes a name that people know."}
+      {t:"Change it to a verb, because the tool marked it", why:"The tool only finds words that may hide a verb. You decide whether to change them."},
+      {t:"Delete the sentence, because it has a heavy noun", why:"The sentence is clear, so you don’t have to fix it."},
+      {t:"Keep it: *the registration desk* is the name of a place", ok:true, why:"Nobody is registering in this sentence. The noun is the desk’s usual name, and no other word would be clearer."},
+      {t:"Replace it with “the desk where people register themselves”", why:"This version is longer, and it changes a name that people know."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -643,54 +643,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u2-l4-x1", after:0, type:"mcq", q:"A sentence in your draft has 38 words and three main ideas. What should you usually do?", options:[
-      {t:"Keep it, but add more commas so readers can pause", why:"Commas don’t reduce what the reader has to hold in mind."},
-      {t:"Cut it down to 25 words, even if you lose one of the ideas", why:"The goal is clarity, not a number. Keep the ideas and split them."},
-      {t:"Use longer words so it has fewer words in total", why:"Longer words make a sentence harder, not easier."},
-      {t:"Split it into sentences with one main idea each", ok:true, why:"One main idea per sentence is easier to follow."}
+      {t:"Keep it, but add more commas so readers can pause", why:"Even with more commas, the reader has to hold just as much in mind."},
+      {t:"Cut it down to 25 words, even if you lose one of the ideas", why:"You want the sentence to be clear, and the number of words is only a guide. Keep all the ideas and split them up."},
+      {t:"Use longer words so it has fewer words in total", why:"Longer words make a sentence harder to read."},
+      {t:"Split it into sentences with one main idea each", ok:true, why:"Readers can follow the text more easily when each sentence has one main idea."}
     ]},
     {id:"w1u2-l4-x2", after:1, type:"mcq", q:"Which version puts the **main idea first**?", options:[
-      {t:"“If it is raining, or if fewer than ten people sign up, the picnic moves to the hall.”", why:"Two conditions come before the main news."},
-      {t:"“The picnic is on Sunday at noon in Elm Park. If it rains, we will meet in the hall.”", ok:true, why:"The main news (when and where) comes first; the exception follows."},
-      {t:"“Unless it rains, which it may, the picnic is in Elm Park on Sunday at noon.”", why:"The exception comes first, with an extra comment."},
-      {t:"“In case of rain, which is possible, the hall will be used for the picnic instead.”", why:"This gives only the exception, and the main news is missing."}
+      {t:"“If it is raining, or if fewer than ten people sign up, the picnic moves to the hall.”", why:"Readers have to get through two conditions before they reach the main news."},
+      {t:"“The picnic is on Sunday at noon in Elm Park. If it rains, we will meet in the hall.”", ok:true, why:"The sentence tells you first when and where the picnic is. The exception comes after that."},
+      {t:"“Unless it rains, which it may, the picnic is in Elm Park on Sunday at noon.”", why:"The exception comes first, and there’s also an extra comment in the way."},
+      {t:"“In case of rain, which is possible, the hall will be used for the picnic instead.”", why:"This version only gives the exception. You don’t learn when or where the picnic is."}
     ]},
     {id:"w1u2-l4-x3", after:2, type:"mcq", q:"What does “It is not unusual for the store to not have bread after 4 p.m.” mean?", options:[
-      {t:"The store often has no bread after 4 p.m.", ok:true, why:"*Not unusual* means *often*, and *not have bread* means it has none. Two negatives make the reader work this out."},
-      {t:"The store always has bread after 4 p.m.", why:"The two negatives don’t cancel out into *always*."},
-      {t:"The store rarely runs out of bread", why:"It says the opposite: running out is common."},
+      {t:"The store often has no bread after 4 p.m.", ok:true, why:"*Not unusual* means *often*, and *not have bread* means that there’s none. The reader has to work this out because of the two negatives."},
+      {t:"The store always has bread after 4 p.m.", why:"Two negatives can cancel each other out, but here they don’t add up to *always*."},
+      {t:"The store rarely runs out of bread", why:"The sentence says the opposite. The store runs out of bread quite often."},
       {t:"The store closes at 4 p.m.", why:"The sentence doesn’t say when the store closes."}
     ]},
     {id:"w1u2-l4-x4", after:3, type:"mcq", q:"Join: “The library is closed on Monday. The book drop is open.” Which link word shows the right connection?", options:[
-      {t:"because", why:"The book drop isn’t open *because* the library is closed."},
-      {t:"so", why:"*So* shows a result, but one fact doesn’t cause the other."},
-      {t:"but", ok:true, why:"The two facts contrast: closed, but you can still return books."},
-      {t:"when", why:"*When* shows time; the contrast is the point here."}
+      {t:"because", why:"The library is closed, but that isn’t the reason why the book drop is open."},
+      {t:"so", why:"*So* shows a result, but the closed library doesn’t cause the book drop to be open."},
+      {t:"but", ok:true, why:"The two facts contrast. The library is closed, but you can still return books."},
+      {t:"when", why:"*When* shows time, but these two facts contrast with each other."}
     ]},
     {id:"w1u2-l4-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="83" y="16" text-anchor="middle" font-weight="bold">C</text><rect class="d-lup" x="8" y="28" width="60" height="14" rx="2" stroke-width="1.5"/><text class="s" x="73" y="39">12</text><rect class="d-lup" x="8" y="48" width="55" height="14" rx="2" stroke-width="1.5"/><text class="s" x="68" y="59">11</text><rect class="d-lup" x="8" y="68" width="60" height="14" rx="2" stroke-width="1.5"/><text class="s" x="73" y="79">12</text><rect class="d-lup" x="8" y="88" width="65" height="14" rx="2" stroke-width="1.5"/><text class="s" x="78" y="99">13</text><rect class="d-lup" x="8" y="108" width="60" height="14" rx="2" stroke-width="1.5"/><text class="s" x="73" y="119">12</text><text x="253" y="16" text-anchor="middle" font-weight="bold">D</text><rect class="d-lup" x="178" y="28" width="100" height="14" rx="2" stroke-width="1.5"/><text class="s" x="283" y="39">20</text><rect class="d-lup" x="178" y="48" width="30" height="14" rx="2" stroke-width="1.5"/><text class="s" x="213" y="59">6</text><rect class="d-lup" x="178" y="68" width="70" height="14" rx="2" stroke-width="1.5"/><text class="s" x="253" y="79">14</text><rect class="d-lup" x="178" y="88" width="45" height="14" rx="2" stroke-width="1.5"/><text class="s" x="228" y="99">9</text><rect class="d-lup" x="178" y="108" width="120" height="14" rx="2" stroke-width="1.5"/><text class="s" x="303" y="119">24</text><text class="s" x="170" y="144" text-anchor="middle">Sentence lengths in words</text></svg>', alt:"Two bar charts of sentence lengths. C: 12, 11, 12, 13 and 12 words. D: 20, 6, 14, 9 and 24 words.", q:"The charts show the sentence lengths of two paragraphs. Which statement is true?", options:[
-      {t:"C has more variety, because its sentences are all short", why:"Short isn’t the same as varied. C’s bars are all about the same."},
-      {t:"D has more variety, and none of its sentences is over 25 words", ok:true, why:"D mixes 6 to 24 words, and its longest sentence is under 25."},
+      {t:"C has more variety, because its sentences are all short", why:"Sentences can all be short and still have no variety. C’s bars are all about the same."},
+      {t:"D has more variety, and none of its sentences is over 25 words", ok:true, why:"D’s sentences have between 6 and 24 words, so even the longest one is under 25."},
       {t:"C is choppy, because it has a sentence over 25 words", why:"C’s longest sentence has 13 words."},
-      {t:"Both have the same variety", why:"C ranges from 11 to 13 words; D from 6 to 24."}
+      {t:"Both have the same variety", why:"C’s sentences have 11 to 13 words, but D’s have 6 to 24."}
     ]},
     {id:"w1u2-l4-x6", after:4, type:"mcq", q:"Daniel’s teacher once told him never to start a sentence with *But*. What does this lesson say?", options:[
-      {t:"The teacher was right: it is always a grammar error", why:"It is not an error. Careful writers have done it for centuries."},
-      {t:"It is only allowed in text messages and chats", why:"It appears in books, news and official writing too."},
-      {t:"You should start most of your sentences with *But*", why:"Variety matters: any opening used too often sounds flat."},
-      {t:"It is fine now and then, to show a contrast clearly", ok:true, why:"The rule is a school myth. Use *But* at the start for a contrast the reader should notice."}
+      {t:"The teacher was right: it is always a grammar error", why:"*But* at the start of a sentence isn’t an error. Careful writers have used it that way for centuries."},
+      {t:"It is only allowed in text messages and chats", why:"You can find *But* at the start of sentences in books, news and official writing too."},
+      {t:"You should start most of your sentences with *But*", why:"Variety matters. If you use the same opening too often, your text sounds flat."},
+      {t:"It is fine now and then, to show a contrast clearly", ok:true, why:"The rule is a school myth. Start with *But* when you want the reader to notice a contrast."}
     ]},
     {id:"w1u2-l4-x7", after:5, type:"sort", q:"Can a readability formula such as Flesch–Kincaid see it?", buckets:["The formula counts it","The formula can’t see it"], items:[
-      {t:"How many words each sentence has", b:0, why:"Words per sentence is one of the two inputs."},
-      {t:"How many syllables the words have", b:0, why:"Syllables per word is the other input."},
+      {t:"How many words each sentence has", b:0, why:"The formula uses two numbers, and one of them is the number of words per sentence."},
+      {t:"How many syllables the words have", b:0, why:"The formula uses two numbers, and one of them is the number of syllables per word."},
       {t:"Whether the main idea comes first", b:1, why:"The formula doesn’t know which idea is the main one."},
-      {t:"Whether a technical term is explained", b:1, why:"A short, unexplained term can score as easy."},
+      {t:"Whether a technical term is explained", b:1, why:"If a technical term is short, the text can score as easy even though nobody has explained the term."},
       {t:"Whether the words are in a sensible order", b:1, why:"“Sun the hot is” scores the same as “The sun is hot.”"},
-      {t:"Whether the text is true", b:1, why:"A formula counts; it can’t check facts."}
+      {t:"Whether the text is true", b:1, why:"The formula only counts words and syllables. It can’t check facts."}
     ]},
     {id:"w1u2-l4-x8", after:5, type:"mcq", q:"Two notices get the same grade level score. Notice X puts the date in the first line. Notice Y hides the date in the last paragraph. What does this show?", options:[
-      {t:"The two notices are equally clear", why:"Readers will find the date much faster in X."},
-      {t:"The formula is broken and gives random numbers for every text", why:"It works as designed; it only measures sentence and word length."},
-      {t:"A readability score can’t see order or what the reader needs", ok:true, why:"The formula counts lengths. It knows nothing about where the date is."},
-      {t:"Notice Y should use shorter words to beat X", why:"Shorter words won’t move the date to where readers look."}
+      {t:"The two notices are equally clear", why:"The scores are equal, but readers will find the date much faster in X."},
+      {t:"The formula is broken and gives random numbers for every text", why:"The formula works as designed, but it only measures the length of sentences and words."},
+      {t:"A readability score can’t see order or what the reader needs", ok:true, why:"The formula counts lengths. It doesn’t know where the date is."},
+      {t:"Notice Y should use shorter words to beat X", why:"With shorter words, the date would still be in the last paragraph."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -842,53 +842,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u2-l5-x1", after:0, type:"mcq", q:"Which sentence ends on the important news?", options:[
-      {t:"“The new opening time is 8 a.m., starting next week, just so you know.”", why:"It ends on *just so you know*, a weak phrase."},
-      {t:"“8 a.m. is when the store will open next week, which is new.”", why:"It ends on *which is new*, and the time comes first with no link."},
-      {t:"“Starting next week, the store will open at 8 a.m.”", ok:true, why:"It ends on the news: the new time."},
+      {t:"“The new opening time is 8 a.m., starting next week, just so you know.”", why:"The sentence ends on *just so you know*, and that’s a weak phrase."},
+      {t:"“8 a.m. is when the store will open next week, which is new.”", why:"The sentence ends on *which is new*. It also starts with the time, so the reader doesn’t know yet what it’s about."},
+      {t:"“Starting next week, the store will open at 8 a.m.”", ok:true, why:"The new time is the news, and the sentence ends on it."},
       {t:"“The store will open at 8 a.m. next week, more or less.”", why:"*More or less* weakens the end and makes the time sound unsure."}
     ]},
     {id:"w1u2-l5-x2", after:0, type:"mcq", q:"Improve the ending of “Please send your forms to Lin by Tuesday, if possible.” What is the best rewrite?", options:[
-      {t:"“If possible, please send your forms to Lin by Tuesday.”", ok:true, why:"The sentence now ends on the deadline."},
-      {t:"“Please send your forms, if possible, to Lin by Tuesday.”", why:"It is better, but *if possible* now separates the verb from its object."},
-      {t:"“Tuesday is the day by which forms should go to Lin, if possible.”", why:"It is longer, passive in feeling, and it still ends weakly."},
-      {t:"“Please send your forms to Lin by Tuesday, if possible, thanks.”", why:"The weak phrase is still at the end, with another one added."}
+      {t:"“If possible, please send your forms to Lin by Tuesday.”", ok:true, why:"The deadline is important, and now the sentence ends on it."},
+      {t:"“Please send your forms, if possible, to Lin by Tuesday.”", why:"This version is better, but *if possible* now interrupts the main part of the sentence."},
+      {t:"“Tuesday is the day by which forms should go to Lin, if possible.”", why:"This version is longer and feels passive, and it still ends weakly."},
+      {t:"“Please send your forms to Lin by Tuesday, if possible, thanks.”", why:"The weak phrase is still near the end, and now there’s another one after it."}
     ]},
     {id:"w1u2-l5-x3", after:1, type:"order", q:"Put the sentences in an order where each one starts with something the reader already knows.", items:[
-      {t:"Our town has a new bike-share program.", why:"It introduces the topic."},
-      {t:"The program has 200 bikes at 20 stations.", why:"It starts with *the program*, from sentence 1."},
-      {t:"Each station is near a bus stop.", why:"It starts with *each station*, from sentence 2."},
-      {t:"The bus stops also have machines that sell day passes for the bikes.", why:"It starts with *the bus stops*, from sentence 3."}
+      {t:"Our town has a new bike-share program.", why:"This sentence introduces the topic, so it has to come first."},
+      {t:"The program has 200 bikes at 20 stations.", why:"This sentence starts with *the program*, which the reader knows from sentence 1."},
+      {t:"Each station is near a bus stop.", why:"*Each station* refers to the stations in sentence 2."},
+      {t:"The bus stops also have machines that sell day passes for the bikes.", why:"The reader already knows about *the bus stops* from sentence 3."}
     ]},
     {id:"w1u2-l5-x4", after:2, type:"mcq", q:"Which sentence uses **parallel structure**?", options:[
-      {t:"“In this course you will learn to plan, drafting and how to revise.”", why:"*To plan*, *drafting* and *how to revise* have three different shapes."},
-      {t:"“In this course you will learn planning, to draft and revision.”", why:"It mixes an *-ing* form, a *to* form and a noun, so it is not parallel."},
-      {t:"“In this course you will learn how to plan, draft and revise.”", ok:true, why:"*Plan*, *draft* and *revise* are all verbs after *how to*."},
-      {t:"“In this course, planning and to draft are learned, and revising.”", why:"Mixed forms, and the sentence ends weakly."}
+      {t:"“In this course you will learn to plan, drafting and how to revise.”", why:"*To plan*, *drafting* and *how to revise* all have different forms."},
+      {t:"“In this course you will learn planning, to draft and revision.”", why:"This list mixes an *-ing* form, a *to* form and a noun, so it isn’t parallel."},
+      {t:"“In this course you will learn how to plan, draft and revise.”", ok:true, why:"*Plan*, *draft* and *revise* are all verbs that follow *how to*."},
+      {t:"“In this course, planning and to draft are learned, and revising.”", why:"The forms are mixed, and *revising* is just added at the end."}
     ]},
     {id:"w1u2-l5-x5", after:2, type:"mcq", q:"Sofia writes, “Which bus should I get on?” Her friend says she must never end a sentence with a preposition. Who is right?", options:[
-      {t:"Her friend: “On which bus should I get?” is correct, and the other is wrong", why:"The rewrite is grammatical but stiff. Ending with a preposition is not an error."},
-      {t:"Sofia: ending with a preposition is natural English", ok:true, why:"The “rule” is a myth. Sofia’s sentence is natural and clear."},
-      {t:"Neither: the sentence needs a different verb", why:"*Get on* is the natural verb for a bus."},
+      {t:"Her friend: “On which bus should I get?” is correct, and the other is wrong", why:"The friend’s version is grammatical but stiff. It isn’t an error to end with a preposition."},
+      {t:"Sofia: ending with a preposition is natural English", ok:true, why:"The “rule” is a myth, and Sofia’s sentence is natural and clear."},
+      {t:"Neither: the sentence needs a different verb", why:"*Get on* is the verb that people naturally use for a bus."},
       {t:"Both: either order is equally natural", why:"Both are grammatical, but the version that ends with *on* is far more natural."}
     ]},
     {id:"w1u2-l5-x6", after:3, type:"sort", q:"For a message that people will **hear**, is each choice helpful or hard for listeners?", buckets:["Helpful for listeners","Hard for listeners"], items:[
-      {t:"“Two changes today.” before the details", b:0, why:"Listeners know what to listen for."},
-      {t:"Repeating the key fact at the end", b:0, why:"A second chance for anyone who missed it."},
-      {t:"A list of seven numbers in one sentence", b:1, why:"Listeners can’t hold seven numbers."},
-      {t:"“Please see the information (in parentheses) below.”", b:1, why:"Parentheses and “below” only work on paper."},
-      {t:"Short sentences with one idea each", b:0, why:"Each idea arrives on its own."},
-      {t:"Abbreviations such as “approx.” and “ASAP”", b:1, why:"They are hard to say and hard to hear."}
+      {t:"“Two changes today.” before the details", b:0, why:"Listeners know right away that they should listen for two things."},
+      {t:"Repeating the key fact at the end", b:0, why:"Someone who missed the key fact can still hear it at the end."},
+      {t:"A list of seven numbers in one sentence", b:1, why:"Listeners can’t remember seven numbers from one sentence."},
+      {t:"“Please see the information (in parentheses) below.”", b:1, why:"Listeners can’t see parentheses, and “below” only makes sense on paper."},
+      {t:"Short sentences with one idea each", b:0, why:"Listeners can take in one idea before the next one comes."},
+      {t:"Abbreviations such as “approx.” and “ASAP”", b:1, why:"Abbreviations like these are hard to say and hard to understand when you hear them."}
     ]},
     {id:"w1u2-l5-x7", after:3, type:"mcq", q:"Which voicemail greeting is best for callers to **hear**?", options:[
-      {t:"“Hi, you’ve reached Marisol’s Bakery. We’re open 7 to 3, Tuesday to Sunday. Please leave your name and number, and we’ll call you back today.”", ok:true, why:"Short sentences, one idea each, and few numbers."},
-      {t:"“Marisol’s Bakery (open Tue–Sun, 7–3, closed Mon) – please leave msg w/ name + no. & we will return your call ASAP.”", why:"Parentheses, dashes and abbreviations don’t work when spoken."},
-      {t:"“Thank you for calling. Due to the high volume of calls, which we receive daily, your call cannot be taken at this time, but a callback may be arranged.”", why:"It is long, passive and vague: callers learn nothing useful."}
+      {t:"“Hi, you’ve reached Marisol’s Bakery. We’re open 7 to 3, Tuesday to Sunday. Please leave your name and number, and we’ll call you back today.”", ok:true, why:"The sentences are short, with one idea each, and there are only a few numbers."},
+      {t:"“Marisol’s Bakery (open Tue–Sun, 7–3, closed Mon) – please leave msg w/ name + no. & we will return your call ASAP.”", why:"Callers can’t hear parentheses and dashes, and the abbreviations don’t work when you say them."},
+      {t:"“Thank you for calling. Due to the high volume of calls, which we receive daily, your call cannot be taken at this time, but a callback may be arranged.”", why:"The greeting is long, passive and vague, so callers don’t learn anything useful."}
     ]},
     {id:"w1u2-l5-x8", after:4, type:"mcq", q:"Why does reading a draft aloud help, even when nobody will hear it?", options:[
-      {t:"Hearing each word aloud checks your spelling for you", why:"Many spelling mistakes sound the same as the right word."},
-      {t:"It cuts the extra words from your text by itself", why:"Reading aloud cuts nothing. You still have to decide what to change."},
-      {t:"It works only for poems, speeches and other texts people hear", why:"It helps emails, reports and notices too."},
-      {t:"You stumble on tangled sentences and long ones", ok:true, why:"Your voice finds problems that your eyes skip."}
+      {t:"Hearing each word aloud checks your spelling for you", why:"Many misspelled words sound the same as the right word, so you won’t hear the mistake."},
+      {t:"It cuts the extra words from your text by itself", why:"You may hear that there are too many words, but you still have to decide what to cut."},
+      {t:"It works only for poems, speeches and other texts people hear", why:"You can also use it for emails, reports and notices."},
+      {t:"You stumble on tangled sentences and long ones", ok:true, why:"When you read aloud, you notice problems that your eyes skip."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -901,76 +901,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"w1u2-cp01", lesson:"w1u2-l1", level:2, q:"“The completion of the project by the design team happened in March.” Who is the character, and what is the action?", options:[
-     {t:"The design team; complete", ok:true, why:"The team did the completing. *Completion* hides the verb."},
-     {t:"The project; happen", why:"The project didn’t act, and *happened* carries no real meaning."},
-     {t:"March; complete", why:"March is a time, not a character."},
-     {t:"The completion; design", why:"*Completion* is the hidden action, and *design* names the team."}
+     {t:"The design team; complete", ok:true, why:"The team completed the project. The noun *completion* hides that verb."},
+     {t:"The project; happen", why:"The project didn’t do anything, and *happened* says very little."},
+     {t:"March; complete", why:"March tells you when it happened. It isn’t a character."},
+     {t:"The completion; design", why:"*Completion* hides the action, so it can’t be the character. *Design* is part of the team’s name."}
    ]},
    {id:"w1u2-cp02", lesson:"w1u2-l1", level:2, q:"Which sentence keeps the subject closest to its verb?", options:[
-     {t:"“The van, which we bought last year from a farmer who was retiring, needs new tires.”", why:"Eleven words separate *van* from *needs*."},
-     {t:"“The van needs new tires. We bought it last year from a farmer who was retiring.”", ok:true, why:"*Van* and *needs* are side by side, and the extra fact has its own sentence."},
-     {t:"“The van, bought last year from a retiring farmer, needs new tires.”", why:"It is shorter, but a phrase still comes between *van* and *needs*."},
-     {t:"“New tires are needed by the van we bought from a farmer.”", why:"Passive, and the van is no longer the subject."}
+     {t:"“The van, which we bought last year from a farmer who was retiring, needs new tires.”", why:"There are eleven words between *van* and *needs*."},
+     {t:"“The van needs new tires. We bought it last year from a farmer who was retiring.”", ok:true, why:"*Van* and *needs* are next to each other, and the extra fact has its own sentence."},
+     {t:"“The van, bought last year from a retiring farmer, needs new tires.”", why:"This version is shorter, but there’s still a phrase between *van* and *needs*."},
+     {t:"“New tires are needed by the van we bought from a farmer.”", why:"This sentence is passive, and the van is no longer the subject."}
    ]},
    {id:"w1u2-cp03", lesson:"w1u2-l1", level:3, q:"A short web page about a gym says: “Classes are booked online. Lockers can be used for free. Towels are provided by staff. Members must bring a padlock.” How can you make it easier to read?", options:[
      {t:"Make every sentence passive, so they all match", why:"They would match, but nobody would act in any of them."},
-     {t:"Add more detail about the gym’s history", why:"That adds length but doesn’t help the reader act."},
-     {t:"Turn the sentences into one long sentence joined by commas and *and*", why:"That makes one long sentence with four ideas."},
-     {t:"Make the reader the main character: “You can book classes online …”", ok:true, why:"One main character, *you*, as the subject of most sentences."}
+     {t:"Add more detail about the gym’s history", why:"The page would get longer, but readers still wouldn’t know more easily what to do."},
+     {t:"Turn the sentences into one long sentence joined by commas and *and*", why:"Readers would get one long sentence with four ideas in it."},
+     {t:"Make the reader the main character: “You can book classes online …”", ok:true, why:"Most sentences now have the same subject, *you*, so readers see at once what they can do."}
    ]},
    {id:"w1u2-cp04", lesson:"w1u2-l2", level:1, q:"Which sentence is **passive**?", options:[
-     {t:"“The volunteers painted the fence.”", why:"Active: the volunteers did it."},
-     {t:"“The fence was painted on Sunday.”", ok:true, why:"*Was* + *painted*, with the fence as the receiver."},
-     {t:"“The fence was white.”", why:"*White* describes the fence; it is not a passive."},
-     {t:"“The volunteers were tired.”", why:"*Tired* describes the volunteers here."}
+     {t:"“The volunteers painted the fence.”", why:"The volunteers painted the fence, and they’re also the subject. The sentence is active."},
+     {t:"“The fence was painted on Sunday.”", ok:true, why:"The verb is *was* + *painted*, and the fence receives the action."},
+     {t:"“The fence was white.”", why:"*White* describes the fence. Nobody does anything to it in this sentence."},
+     {t:"“The volunteers were tired.”", why:"*Tired* only describes how the volunteers felt."}
    ]},
    {id:"w1u2-cp05", lesson:"w1u2-l2", level:2, q:"In which sentence is the passive a good choice?", options:[
-     {t:"“Your order was sent to the wrong address by our team.”", why:"The writer knows the doer and should say “We sent your order to the wrong address.”"},
+     {t:"“Your order was sent to the wrong address by our team.”", why:"The writer knows who did it and should say “We sent your order to the wrong address.”"},
      {t:"“The report was written by me last night.”", why:"“I wrote the report last night” is shorter and clearer."},
-     {t:"“This temple was built in the 12th century.”", ok:true, why:"Who built it is unknown or doesn’t matter here, and the temple is the topic."},
-     {t:"“The tickets should be bought by you before Friday.”", why:"The reader is the doer: “Please buy your tickets before Friday.”"}
+     {t:"“This temple was built in the 12th century.”", ok:true, why:"The sentence is about the temple. Who built it is unknown or doesn’t matter here."},
+     {t:"“The tickets should be bought by you before Friday.”", why:"The reader has to buy the tickets, so talk to them: “Please buy your tickets before Friday.”"}
    ]},
    {id:"w1u2-cp06", lesson:"w1u2-l2", level:3, q:"A manager’s email says: “It has been decided that overtime will no longer be paid.” Why might staff be unhappy with this sentence, apart from the news?", options:[
-     {t:"It is grammatically wrong because it has no real subject", why:"It is correct English."},
-     {t:"It hides who decided, so nobody seems responsible", ok:true, why:"The passive leaves out the doer. Staff can’t tell who to ask."},
-     {t:"It is too short to be polite", why:"Length isn’t the problem; the missing doer is."},
-     {t:"It uses the future tense", why:"The problem is the hidden decision-maker, not the tense."}
+     {t:"It is grammatically wrong because it has no real subject", why:"The sentence is correct English."},
+     {t:"It hides who decided, so nobody seems responsible", ok:true, why:"The passive leaves out who made the decision, so staff don’t know who to ask."},
+     {t:"It is too short to be polite", why:"The length is fine. Staff are missing something else in the sentence."},
+     {t:"It uses the future tense", why:"The tense isn’t the problem. Look at what the sentence leaves out."}
    ]},
    {id:"w1u2-cp07", lesson:"w1u2-l3", level:2, q:"Which is the best plain version of “We will conduct a review of your application”?", options:[
-     {t:"“We will review your application.”", ok:true, why:"*Conduct a review of* becomes one verb, *review*."},
-     {t:"“A review of your application will be conducted.”", why:"The verb is still hidden, and now the sentence is passive."},
-     {t:"“Your application will undergo a review process.”", why:"It is longer, and the doer is gone."},
-     {t:"“We will make a review of your application.”", why:"*Make a review* is still a weak verb + noun."}
+     {t:"“We will review your application.”", ok:true, why:"The one verb *review* replaces *conduct a review of*."},
+     {t:"“A review of your application will be conducted.”", why:"The action is still hidden in the noun *review*, and now the sentence is passive."},
+     {t:"“Your application will undergo a review process.”", why:"This version is longer, and it no longer says who will review the application."},
+     {t:"“We will make a review of your application.”", why:"*Make a review* is still a weak verb with a noun."}
    ]},
    {id:"w1u2-cp08", lesson:"w1u2-l3", level:3, q:"“The council voted to close the pool. This decision upset many families.” Should *decision* become a verb?", options:[
-     {t:"Yes: hidden verbs are always wrong", why:"Not always. Here the noun does a useful job."},
-     {t:"Yes: write “This deciding upset many families”", why:"That is awkward and less clear."},
-     {t:"No: the noun is a heading, so it must stay", why:"It isn’t a heading. It stays for a different reason."},
-     {t:"No: it links back to the vote and acts as a character", ok:true, why:"The noun sums up known information and starts the next sentence."}
+     {t:"Yes: hidden verbs are always wrong", why:"Hidden verbs aren’t always wrong. The noun is useful here."},
+     {t:"Yes: write “This deciding upset many families”", why:"*This deciding* sounds awkward and is less clear."},
+     {t:"No: the noun is a heading, so it must stay", why:"*Decision* isn’t a heading here. There’s a different reason to keep it."},
+     {t:"No: it links back to the vote and acts as a character", ok:true, why:"*This decision* sums up what the reader just learned and starts the next sentence with it."}
    ]},
    {id:"w1u2-cp09", lesson:"w1u2-l4", level:2, q:"Which revision puts the **main idea before the conditions**?", options:[
-     {t:"“If you are over 65 or have a disability, and if you live in the city, you can ride the bus for free.”", why:"Three conditions come before the main idea."},
-     {t:"“Bus rides are free for some people, depending on certain conditions.”", why:"The conditions are now too vague to use."},
-     {t:"“You can ride the bus for free if you live in the city and are over 65 or have a disability.”", ok:true, why:"The main idea, free bus rides, comes first."},
+     {t:"“If you are over 65 or have a disability, and if you live in the city, you can ride the bus for free.”", why:"Readers have to get through three conditions before they reach the main idea."},
+     {t:"“Bus rides are free for some people, depending on certain conditions.”", why:"The conditions are now so vague that nobody knows who rides for free."},
+     {t:"“You can ride the bus for free if you live in the city and are over 65 or have a disability.”", ok:true, why:"Readers learn first that they can ride for free, and the conditions follow."},
      {t:"“Living in the city, being over 65 or having a disability can mean free buses.”", why:"The conditions are still first, and the main idea is unclear."}
    ]},
    {id:"w1u2-cp10", lesson:"w1u2-l4", level:2, q:"A text scores as “very easy” on a readability formula. What do you know for sure?", options:[
-     {t:"Its sentences and words are fairly short", ok:true, why:"That is all the formula measures."},
-     {t:"Every reader will understand it quickly and easily", why:"The formula knows nothing about the readers."},
-     {t:"Its main idea comes first", why:"The formula can’t see order."},
-     {t:"Its facts are correct", why:"A formula can’t check facts."}
+     {t:"Its sentences and words are fairly short", ok:true, why:"The formula only measures how long the sentences and words are."},
+     {t:"Every reader will understand it quickly and easily", why:"The formula knows nothing about the people who will read the text."},
+     {t:"Its main idea comes first", why:"The formula doesn’t notice the order of the ideas."},
+     {t:"Its facts are correct", why:"A formula can’t check whether facts are true."}
    ]},
    {id:"w1u2-cp11", lesson:"w1u2-l5", level:2, q:"Which sentence ends on the important news?", options:[
-     {t:"“The exam room has changed to Room 12, for everyone’s information.”", why:"It ends on a weak phrase."},
-     {t:"“For everyone’s information, the exam is now in Room 12.”", ok:true, why:"It ends on *Room 12*, the news."},
-     {t:"“Room 12 is where the exam will be, which is a change.”", why:"It ends on *which is a change*."},
-     {t:"“The exam is in Room 12 now, I think.”", why:"*I think* weakens the end."}
+     {t:"“The exam room has changed to Room 12, for everyone’s information.”", why:"The sentence ends on *for everyone’s information*, and that’s a weak phrase."},
+     {t:"“For everyone’s information, the exam is now in Room 12.”", ok:true, why:"*Room 12* is the news, and the sentence ends on it."},
+     {t:"“Room 12 is where the exam will be, which is a change.”", why:"The sentence ends on *which is a change*, and that isn’t the news."},
+     {t:"“The exam is in Room 12 now, I think.”", why:"The words *I think* make the end of the sentence weaker."}
    ]},
    {id:"w1u2-cp12", lesson:"w1u2-l5", level:3, q:"You must read a fire-drill notice aloud to a room of 40 people. Which change helps listeners most?", options:[
-     {t:"Add a table of exits and times", why:"Listeners can’t see a table."},
-     {t:"Use the abbreviations from the written notice to save time", why:"Abbreviations are hard to hear."},
-     {t:"Read faster, so people don’t get bored", why:"Speed makes key facts easier to miss."},
-     {t:"Use short sentences and repeat where to meet at the end", ok:true, why:"Short sentences and a repeated key fact give listeners a second chance."}
+     {t:"Add a table of exits and times", why:"People who are listening can’t see a table."},
+     {t:"Use the abbreviations from the written notice to save time", why:"Abbreviations are hard to understand when you only hear them."},
+     {t:"Read faster, so people don’t get bored", why:"If you read faster, people will miss key facts more easily."},
+     {t:"Use short sentences and repeat where to meet at the end", ok:true, why:"Listeners can follow short sentences. If they miss the meeting place, they hear it again at the end."}
    ]}
   ],
   codex:[
@@ -1095,248 +1095,248 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"w1u2-q01", lesson:"w1u2-l1", level:1, q:"In this unit, what is a **character** in a sentence?", options:[
-     {t:"The object that receives the action", why:"A character is a doer. The object is what the action happens to."},
-     {t:"Any noun that comes before the verb", why:"A noun before the verb may not act at all, as in *The approval of the budget took place*."},
-     {t:"Only a person who appears in a story, a novel or a film", why:"Groups, things and ideas can be characters too."},
-     {t:"A person, group, thing or idea that acts", ok:true, why:"Characters are the doers in the sentence’s story."}
+     {t:"The object that receives the action", why:"A character does something. The object is what the action happens to."},
+     {t:"Any noun that comes before the verb", why:"A noun before the verb may not act at all. In *The approval of the budget took place*, *approval* doesn’t do anything."},
+     {t:"Only a person who appears in a story, a novel or a film", why:"Characters aren’t only people in stories. Groups, things and ideas can be characters too."},
+     {t:"A person, group, thing or idea that acts", ok:true, why:"Think of a sentence as a small story. The characters are the ones who do something in it."}
    ]},
    {id:"w1u2-q02", lesson:"w1u2-l1", level:1, q:"According to this lesson, where should the main action of a sentence usually go?", options:[
-     {t:"In the verb", ok:true, why:"Actions read most clearly as verbs."},
-     {t:"In a noun at the start", why:"An action in a noun, such as *approval*, is hidden."},
-     {t:"In a phrase at the end", why:"The end is for news, but the action belongs in the verb."},
-     {t:"In an adjective before the subject", why:"Adjectives describe; they don’t carry the main action."}
+     {t:"In the verb", ok:true, why:"Readers understand an action most easily when it’s a verb."},
+     {t:"In a noun at the start", why:"When an action is in a noun, such as *approval*, readers can’t see it easily."},
+     {t:"In a phrase at the end", why:"The end of the sentence is a good place for news, but the action belongs somewhere else."},
+     {t:"In an adjective before the subject", why:"An adjective describes something. It doesn’t carry the main action."}
    ]},
    {id:"w1u2-q03", lesson:"w1u2-l1", level:2, q:"Which is the clearest version of “The organization of the trip was done by Aiyana”?", options:[
-     {t:"“The trip’s organization was done by Aiyana.”", why:"The action is still a noun, and the sentence is still passive."},
-     {t:"“Organizing the trip was what Aiyana did.”", why:"Roundabout: the subject is an action, not Aiyana."},
-     {t:"“Aiyana organized the trip.”", ok:true, why:"Character as subject, action as verb."},
+     {t:"“The trip’s organization was done by Aiyana.”", why:"*Organization* is still a noun, and the sentence is still passive."},
+     {t:"“Organizing the trip was what Aiyana did.”", why:"This version is roundabout. Its subject is an action, and Aiyana only comes in later."},
+     {t:"“Aiyana organized the trip.”", ok:true, why:"Aiyana is the subject, and *organized* is the verb."},
      {t:"“There was trip organization by Aiyana.”", why:"*There was* hides both the character and the action."}
    ]},
    {id:"w1u2-q04", lesson:"w1u2-l1", level:2, q:"“The tenants, who have lived in the building since it opened in 1998 and know every neighbor, are asking for a meeting.” What is the main problem?", options:[
-     {t:"The subject and verb are far apart", ok:true, why:"Fifteen words separate *tenants* from *are asking*."},
-     {t:"It is passive", why:"It is active: the tenants are asking."},
-     {t:"The action is hidden in a noun", why:"*Are asking* is a real verb."},
-     {t:"It has no character", why:"*The tenants* is a clear character."}
+     {t:"The subject and verb are far apart", ok:true, why:"There are fifteen words between *tenants* and *are asking*."},
+     {t:"It is passive", why:"The tenants are asking for something, so the sentence is active."},
+     {t:"The action is hidden in a noun", why:"The action is in the verb *are asking*, so it isn’t hidden."},
+     {t:"It has no character", why:"*The tenants* are the character, because they’re asking for a meeting."}
    ]},
    {id:"w1u2-q05", lesson:"w1u2-l1", level:2, q:"In the four-step method, what does step 2 often show?", options:[
-     {t:"A spelling mistake", why:"The method looks at characters and actions, not spelling."},
-     {t:"The number of syllables", why:"Syllables are not part of the method."},
-     {t:"That the sentence is too short", why:"The method usually makes sentences shorter."},
-     {t:"A missing character", ok:true, why:"Many heavy sentences leave out who acts."}
+     {t:"A spelling mistake", why:"The method looks at characters and actions. It doesn’t check spelling."},
+     {t:"The number of syllables", why:"You don’t count syllables in this method."},
+     {t:"That the sentence is too short", why:"A heavy sentence is usually too long, and the method makes it shorter."},
+     {t:"A missing character", ok:true, why:"Many heavy sentences don’t say who acts, and you notice that when you look for the characters."}
    ]},
    {id:"w1u2-q06", lesson:"w1u2-l1", level:3, q:"A notice reads: “A reduction in the hours of the swimming pool is necessary because of a shortage of lifeguards.” Who are the likely characters?", options:[
-     {t:"The swimming pool and the hours", why:"These are things in the sentence, but neither acts."},
-     {t:"The reduction and the shortage", why:"These are hidden actions, not characters."},
-     {t:"The readers who swim at the pool, because the notice is written for them and they lose swimming time", why:"The readers are affected, but they don’t cause or decide anything."},
-     {t:"The pool managers, who cut the hours, and the lifeguards they lack", ok:true, why:"“We have to cut the pool’s hours because we don’t have enough lifeguards.”"}
+     {t:"The swimming pool and the hours", why:"The sentence mentions the pool and the hours, but neither of them does anything."},
+     {t:"The reduction and the shortage", why:"*Reduction* and *shortage* hide actions. They aren’t characters."},
+     {t:"The readers who swim at the pool, because the notice is written for them and they lose swimming time", why:"The change affects the readers, but they don’t cause it or decide anything."},
+     {t:"The pool managers, who cut the hours, and the lifeguards they lack", ok:true, why:"With these characters, you can write “We have to cut the pool’s hours because we don’t have enough lifeguards.”"}
    ]},
    {id:"w1u2-q07", lesson:"w1u2-l1", level:3, q:"Which short passage keeps the **same main character** as the subject?", options:[
      {t:"“You can borrow up to ten books. You can keep them for three weeks. You can renew them online.”", ok:true, why:"Every sentence has *you* as the subject."},
-     {t:"“Up to ten books can be borrowed. The loan period is three weeks. Online renewal is possible.”", why:"Three different subjects, and no person acts."},
-     {t:"“Ten books is the limit. You keep them for three weeks. Renewals happen online.”", why:"The subject changes in every sentence."},
-     {t:"“The library lends ten books. Three weeks is the loan time. Your renewal can be online.”", why:"The subjects jump from the library to time to renewal."}
+     {t:"“Up to ten books can be borrowed. The loan period is three weeks. Online renewal is possible.”", why:"The three sentences have three different subjects, and no person does anything."},
+     {t:"“Ten books is the limit. You keep them for three weeks. Renewals happen online.”", why:"Each sentence has a new subject: first the ten books, then *you*, then the renewals."},
+     {t:"“The library lends ten books. Three weeks is the loan time. Your renewal can be online.”", why:"The subject changes from the library to the time and then to the renewal."}
    ]},
    {id:"w1u2-q08", lesson:"w1u2-l1", level:1, q:"Which of these can be a character in a sentence?", options:[
-     {t:"Only people", why:"Groups, things and ideas can act too."},
-     {t:"Only people and animals, because only living beings can really act", why:"“The storm closed the school”: a storm can be a character."},
+     {t:"Only people", why:"Other characters are possible too. Groups, things and ideas can also act."},
+     {t:"Only people and animals, because only living beings can really act", why:"In “The storm closed the school,” the storm is a character, and it isn’t a living being."},
      {t:"People, groups, things and ideas, when they act", ok:true, why:"Anything that does the action can be a character."},
-     {t:"Only the word *you*", why:"*You* is a common character, but not the only one."}
+     {t:"Only the word *you*", why:"*You* is a common character, but there are many others."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"w1u2-q09", lesson:"w1u2-l2", level:1, q:"What are the two parts of a passive verb?", options:[
-     {t:"*have* + an *-ing* form", why:"That is not a passive form."},
-     {t:"*will* + the base form of the verb, as in “will send”", why:"That is the future, which can be active."},
-     {t:"*do* + the base verb", why:"That is a question or emphasis form."},
-     {t:"*be* (or *get*) + a past participle", ok:true, why:"For example, *was built*, *got stolen*."}
+     {t:"*have* + an *-ing* form", why:"*Have* with an *-ing* form doesn’t make a passive."},
+     {t:"*will* + the base form of the verb, as in “will send”", why:"*Will* with the base form makes the future, and that can be active."},
+     {t:"*do* + the base verb", why:"You use *do* with the base verb in questions or for emphasis."},
+     {t:"*be* (or *get*) + a past participle", ok:true, why:"*Was built* and *got stolen* are two examples."}
    ]},
    {id:"w1u2-q10", lesson:"w1u2-l2", level:1, q:"Which statement is true?", options:[
-     {t:"The passive is always in the past tense", why:"The passive works in every tense."},
-     {t:"Careful writers never use the passive", why:"That is a myth."},
-     {t:"Every sentence with *was* is passive", why:"In “She was tired,” *tired* is a description."},
+     {t:"The passive is always in the past tense", why:"You can use the passive in every tense."},
+     {t:"Careful writers never use the passive", why:"Some people say this, but it’s a myth."},
+     {t:"Every sentence with *was* is passive", why:"“She was tired” has *was* in it, but *tired* only describes her."},
      {t:"The passive can leave out the doer", ok:true, why:"“The road will be repaired” doesn’t say who repairs it."}
    ]},
    {id:"w1u2-q11", lesson:"w1u2-l2", level:2, q:"Use the “by someone” test. Which sentence is **not** passive?", options:[
-     {t:"“The windows are cleaned every spring.”", why:"“… cleaned by someone” works: passive."},
-     {t:"“The room was quiet.”", ok:true, why:"“The room was quiet by someone” makes no sense: *quiet* is a description."},
-     {t:"“Your seat has been reserved.”", why:"“… reserved by someone” works: passive."},
-     {t:"“The match was canceled.”", why:"“… canceled by someone” works: passive."}
+     {t:"“The windows are cleaned every spring.”", why:"You can say “cleaned by someone,” so this sentence is passive."},
+     {t:"“The room was quiet.”", ok:true, why:"You can’t say “The room was quiet by someone,” because *quiet* only describes the room."},
+     {t:"“Your seat has been reserved.”", why:"You can say “reserved by someone,” so the sentence is passive."},
+     {t:"“The match was canceled.”", why:"“The match was canceled by someone” makes sense, so this is a passive."}
    ]},
    {id:"w1u2-q12", lesson:"w1u2-l2", level:2, q:"Which reason for preferring the active does this lesson give?", options:[
-     {t:"The active is more formal", why:"The active is often less formal; formality isn’t the reason."},
-     {t:"The active is always more polite", why:"Politeness depends on the words, not the voice."},
+     {t:"The active is more formal", why:"The active is often less formal, and the lesson doesn’t choose it for that reason."},
+     {t:"The active is always more polite", why:"The words you choose make a sentence polite. The active alone doesn’t."},
      {t:"The active shows who does what", ok:true, why:"Readers learn who is responsible or who must act."},
      {t:"The passive is grammatically wrong", why:"The passive is correct English."}
    ]},
    {id:"w1u2-q13", lesson:"w1u2-l2", level:2, q:"A paragraph begins: “The Stone Bridge is the oldest bridge in the valley.” Which next sentence keeps the bridge as the topic?", options:[
-     {t:"“Workers from three towns built it in 1890.”", why:"It is fine, but the paragraph’s topic is the bridge, and the workers are new and unnamed."},
+     {t:"“Workers from three towns built it in 1890.”", why:"This sentence isn’t wrong, but the paragraph is about the bridge. The workers are new, and we don’t know their names."},
      {t:"“It was built in 1890 by workers from three towns.”", ok:true, why:"The passive keeps the bridge (*it*) as the subject, so the topic stays in front."},
-     {t:"“1890 was the year of its building.”", why:"The action is hidden in a noun."},
-     {t:"“There was a building of it in 1890.”", why:"*There was* hides the action and the doer."}
+     {t:"“1890 was the year of its building.”", why:"The action is hidden in the noun *building*."},
+     {t:"“There was a building of it in 1890.”", why:"*There was* hides the action and the people who built the bridge."}
    ]},
    {id:"w1u2-q14", lesson:"w1u2-l2", level:3, q:"A company writes: “Errors were made in your bill.” What would make it more honest?", options:[
-     {t:"“Errors may have occurred in your bill.”", why:"It is even vaguer, and it still has no doer."},
-     {t:"“Your bill contained some errors, which our team has now noticed and is looking into.”", why:"Nobody made the errors in this version; the team only noticed them."},
-     {t:"“It is regretted that your bill had errors.”", why:"*It is regretted* hides who regrets."},
-     {t:"“We made mistakes in your bill, and we have corrected them.”", ok:true, why:"It names the doer and says what they did about it."}
+     {t:"“Errors may have occurred in your bill.”", why:"This version is even vaguer, and it still doesn’t say who made the errors."},
+     {t:"“Your bill contained some errors, which our team has now noticed and is looking into.”", why:"The company says that its team noticed the errors, but not who made them."},
+     {t:"“It is regretted that your bill had errors.”", why:"*It is regretted* doesn’t say who is sorry."},
+     {t:"“We made mistakes in your bill, and we have corrected them.”", ok:true, why:"The company says who made the mistakes and what it did about them."}
    ]},
    {id:"w1u2-q15", lesson:"w1u2-l2", level:2, q:"Which sentence is a **get-passive**?", options:[
-     {t:"“Hamid got the tickets yesterday.”", why:"*Got* means *bought* or *received* here; it is active."},
-     {t:"“Our car got scratched in the parking lot.”", ok:true, why:"*Got* + *scratched*: the car receives the action."},
-     {t:"“Hamid gets up at six.”", why:"*Gets up* is an active phrasal verb."},
-     {t:"“It’s getting late.”", why:"*Getting late* describes a change, with no receiver."}
+     {t:"“Hamid got the tickets yesterday.”", why:"*Got* means *bought* or *received* here, so the sentence is active."},
+     {t:"“Our car got scratched in the parking lot.”", ok:true, why:"The verb is *got* + *scratched*, and the car receives the action."},
+     {t:"“Hamid gets up at six.”", why:"*Gets up* is a phrasal verb, and it’s active."},
+     {t:"“It’s getting late.”", why:"*Getting late* describes a change. Nothing receives an action here."}
    ]},
    {id:"w1u2-q16", lesson:"w1u2-l2", level:3, q:"A sign at a pool says: “Showers must be taken before swimming.” Who is the hidden doer, and what is a better sign?", options:[
-     {t:"The staff; “Staff take showers before swimming.”", why:"The rule is for swimmers, not staff."},
-     {t:"Nobody; the sign is fine as it is", why:"It works, but the reader is the doer, so speak to them."},
-     {t:"The swimmers; “Please shower before you swim.”", ok:true, why:"The reader is the doer, so the active with *you* is clearer."},
-     {t:"The pool; “The pool requires showers.”", why:"The pool doesn’t shower."}
+     {t:"The staff; “Staff take showers before swimming.”", why:"The rule is for people who swim. It isn’t about the staff."},
+     {t:"Nobody; the sign is fine as it is", why:"People will understand the sign, but it could speak directly to the person who has to do it."},
+     {t:"The swimmers; “Please shower before you swim.”", ok:true, why:"The people who read the sign are the swimmers. It’s clearer to talk to them in the active, with *you*."},
+     {t:"The pool; “The pool requires showers.”", why:"A pool can’t take a shower, so it isn’t the hidden doer."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"w1u2-q17", lesson:"w1u2-l3", level:1, q:"Which word is a noun made from a verb?", options:[
-     {t:"kitchen", why:"*Kitchen* is a noun, but it is not made from a verb."},
-     {t:"arrival", ok:true, why:"*Arrival* comes from *arrive*."},
-     {t:"mountain", why:"*Mountain* names a thing; no verb hides inside it."},
-     {t:"library", why:"*Library* names a place, not an action."}
+     {t:"kitchen", why:"*Kitchen* is a noun, but it doesn’t come from a verb."},
+     {t:"arrival", ok:true, why:"*Arrival* comes from the verb *arrive*."},
+     {t:"mountain", why:"*Mountain* is the name of a thing, and no verb is hidden inside it."},
+     {t:"library", why:"*Library* is the name of a place. It doesn’t come from an action."}
    ]},
    {id:"w1u2-q18", lesson:"w1u2-l3", level:1, q:"What is the strong verb in “provide assistance to”?", options:[
-     {t:"provide", why:"*Provide* is the weak verb that holds the noun."},
-     {t:"give", why:"*Give assistance* is still a weak verb + noun."},
-     {t:"assistance", why:"That is the noun."},
+     {t:"provide", why:"*Provide* is the weak verb in this phrase. The real action is in the noun."},
+     {t:"give", why:"*Give assistance* is still a weak verb with a noun."},
+     {t:"assistance", why:"*Assistance* is the noun, and you’re looking for a verb."},
      {t:"help", ok:true, why:"*Provide assistance to* means *help*."}
    ]},
    {id:"w1u2-q19", lesson:"w1u2-l3", level:2, q:"Which is the best rewrite of “There is a need for an update of the website by the team”?", options:[
-     {t:"“An update of the website is needed by the team.”", why:"The verb is still hidden, and now the sentence is passive."},
-     {t:"“The team needs to update the website.”", ok:true, why:"A character (the team) and two real verbs."},
-     {t:"“The team has a need for a website update.”", why:"*Has a need for* and *update* are still nouns."},
-     {t:"“Website update needed.”", why:"It is short, but it drops who must do it."}
+     {t:"“An update of the website is needed by the team.”", why:"The verb *update* is still hidden in a noun, and now the sentence is passive."},
+     {t:"“The team needs to update the website.”", ok:true, why:"The team is the character, and the sentence has two real verbs, *needs* and *update*."},
+     {t:"“The team has a need for a website update.”", why:"*Need* and *update* are still nouns in this version."},
+     {t:"“Website update needed.”", why:"This version is short, but it doesn’t say who must update the website."}
    ]},
    {id:"w1u2-q20", lesson:"w1u2-l3", level:2, q:"“The closure of the bridge resulted in an increase in traffic on Oak Street.” Which rewrite shows the link most clearly?", options:[
-     {t:"“Bridge closure led to increased Oak Street traffic.”", why:"It is shorter, but it still joins nouns with *led to*."},
-     {t:"“An increase in traffic on Oak Street resulted from the closure.”", why:"The same nouns in a different order."},
-     {t:"“Because the city closed the bridge, more cars now use Oak Street.”", ok:true, why:"Characters, verbs, and *because* shows the cause."},
-     {t:"“There is more traffic, due to closure.”", why:"It loses where the traffic is and who closed what."}
+     {t:"“Bridge closure led to increased Oak Street traffic.”", why:"This version is shorter, but it still only joins nouns with *led to*."},
+     {t:"“An increase in traffic on Oak Street resulted from the closure.”", why:"This version has the same nouns in a different order."},
+     {t:"“Because the city closed the bridge, more cars now use Oak Street.”", ok:true, why:"The sentence has characters and real verbs, and *because* shows the cause."},
+     {t:"“There is more traffic, due to closure.”", why:"This version doesn’t say where the traffic is or who closed what."}
    ]},
    {id:"w1u2-q21", lesson:"w1u2-l3", level:2, q:"In which sentence should you **keep** the noun?", options:[
-     {t:"“We made a decision to move.”", why:"“We decided to move.”"},
-     {t:"“Please make a payment by the 5th.”", why:"The verb is clearer: “Please pay by the 5th.”"},
-     {t:"“Your payment is due on the 5th.”", ok:true, why:"*Payment* names the thing that is due."},
-     {t:"“They gave consideration to the offer.”", why:"“They considered the offer.”"}
+     {t:"“We made a decision to move.”", why:"The verb is hidden in *decision*. “We decided to move” is shorter."},
+     {t:"“Please make a payment by the 5th.”", why:"The verb is clearer here: “Please pay by the 5th.”"},
+     {t:"“Your payment is due on the 5th.”", ok:true, why:"*Payment* is the name of the thing that is due."},
+     {t:"“They gave consideration to the offer.”", why:"*Consideration* hides the verb. You can write “They considered the offer.”"}
    ]},
    {id:"w1u2-q22", lesson:"w1u2-l3", level:3, q:"Elif’s report says: “The implementation of the evaluation of the training is the responsibility of the department.” What is the best first step to revise it?", options:[
-     {t:"Replace each long word with a shorter, more common synonym from a thesaurus", why:"Short synonyms won’t fix the missing character and verbs."},
-     {t:"Ask who does what: the department evaluates the training", ok:true, why:"Find the character, then turn the nouns into verbs: “The department will evaluate the training.”"},
-     {t:"Make the sentence passive", why:"It is already heavy with nouns; the passive won’t help."},
-     {t:"Move *of the department* to the start of the sentence", why:"Moving a phrase leaves the hidden verbs hidden. First ask who does what."}
+     {t:"Replace each long word with a shorter, more common synonym from a thesaurus", why:"With shorter words, the sentence would still have no character and no strong verbs."},
+     {t:"Ask who does what: the department evaluates the training", ok:true, why:"First you find the character, and then you turn the nouns into verbs: “The department will evaluate the training.”"},
+     {t:"Make the sentence passive", why:"The sentence is already heavy with nouns, and the passive won’t change that."},
+     {t:"Move *of the department* to the start of the sentence", why:"If you only move a phrase, the verbs are still hidden. You need to know who does what."}
    ]},
    {id:"w1u2-q23", lesson:"w1u2-l3", level:2, q:"Which ending often marks a noun made from a verb?", options:[
-     {t:"-ous", why:"*-ous* usually makes adjectives: *danger → dangerous*."},
-     {t:"-ful", why:"*-ful* usually makes adjectives."},
-     {t:"-ment", ok:true, why:"For example, *agree* becomes *agreement*, and *pay* becomes *payment*."},
-     {t:"-ive", why:"*-ive* usually makes adjectives: *act → active*."}
+     {t:"-ous", why:"The ending *-ous* usually makes adjectives, as in *danger → dangerous*."},
+     {t:"-ful", why:"Words that end in *-ful* are usually adjectives."},
+     {t:"-ment", ok:true, why:"*Agree* becomes *agreement*, for example, and *pay* becomes *payment*."},
+     {t:"-ive", why:"The ending *-ive* usually makes adjectives, as in *act → active*."}
    ]},
    {id:"w1u2-q24", lesson:"w1u2-l3", level:3, q:"A text-check tool marks *station* in “Meet me at the station.” What should you do?", options:[
-     {t:"Change it to “where trains stop,” because the tool marked it", why:"The tool guesses by the ending; *station* names a place here."},
-     {t:"Keep it: it names a place and hides no action", ok:true, why:"Tools find endings, not meaning. You judge each case."},
-     {t:"Turn it into a verb: “Meet me where it stations”", why:"That isn’t natural English."},
-     {t:"Delete the sentence", why:"The sentence is clear."}
+     {t:"Change it to “where trains stop,” because the tool marked it", why:"The tool only looks at the ending and guesses. Here, *station* is the name of a place."},
+     {t:"Keep it: it names a place and hides no action", ok:true, why:"The tool finds endings, but it doesn’t understand the meaning. You have to judge each case."},
+     {t:"Turn it into a verb: “Meet me where it stations”", why:"Nobody would say it like that in English."},
+     {t:"Delete the sentence", why:"The sentence is clear, so there’s no reason to delete it."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"w1u2-q25", lesson:"w1u2-l4", level:1, q:"Which advice comes from the UK government’s guide *Writing to GOV.UK standards*?", options:[
-     {t:"“Use the passive voice when you write to the public.”", why:"The guide doesn’t say that."},
-     {t:"“Try to split up sentences that are over 25 words long.”", ok:true, why:"That is the guide’s wording."},
-     {t:"“Put your most important point at the end of the page.”", why:"The guide says the opposite: put the most important information first."},
-     {t:"“Use as many commas as you need, so that readers can pause in long sentences.”", why:"The guide talks about splitting, not commas."}
+     {t:"“Use the passive voice when you write to the public.”", why:"The guide doesn’t give this advice."},
+     {t:"“Try to split up sentences that are over 25 words long.”", ok:true, why:"This sentence is quoted from the guide."},
+     {t:"“Put your most important point at the end of the page.”", why:"The guide says the opposite. It tells you to put the most important information first."},
+     {t:"“Use as many commas as you need, so that readers can pause in long sentences.”", why:"The guide tells you to split long sentences. It doesn’t tell you to add commas."}
    ]},
    {id:"w1u2-q26", lesson:"w1u2-l4", level:1, q:"What is **choppy** writing?", options:[
-     {t:"Writing with many spelling mistakes", why:"Choppy is about sentence length and links."},
-     {t:"Writing with too many long words", why:"That is a different problem."},
-     {t:"One very long sentence with many commas and several different ideas in it", why:"That is the opposite problem."},
-     {t:"Many very short sentences with no words linking them", ok:true, why:"Each sentence is clear, but the connections are missing."}
+     {t:"Writing with many spelling mistakes", why:"Choppy writing has to do with the length of the sentences and how they’re linked."},
+     {t:"Writing with too many long words", why:"Long words can be a problem too, but writing isn’t called choppy because of them."},
+     {t:"One very long sentence with many commas and several different ideas in it", why:"One very long sentence is the opposite of choppy writing."},
+     {t:"Many very short sentences with no words linking them", ok:true, why:"Each sentence is clear, but the reader doesn’t see how they’re connected."}
    ]},
    {id:"w1u2-q27", lesson:"w1u2-l4", level:2, q:"Join: “The museum is free on Sundays. It is very crowded then.” Which version shows the link best?", options:[
-     {t:"“The museum is free on Sundays, so it is very crowded then.”", ok:true, why:"*So* shows that the crowds are a result of free entry."},
-     {t:"“The museum is free on Sundays, although it is very crowded then.”", why:"*Although* suggests a contrast, but one fact causes the other."},
-     {t:"“The museum is free on Sundays, when it is very crowded then.”", why:"*When* and *then* repeat each other, and the cause is lost."},
-     {t:"“The museum is free on Sundays and is very crowded then.”", why:"*And* joins them but doesn’t show the cause."}
+     {t:"“The museum is free on Sundays, so it is very crowded then.”", ok:true, why:"The word *so* shows that it’s crowded because the museum is free."},
+     {t:"“The museum is free on Sundays, although it is very crowded then.”", why:"*Although* suggests a contrast, but the free entry causes the crowds."},
+     {t:"“The museum is free on Sundays, when it is very crowded then.”", why:"*When* and *then* say the same thing twice, and the sentence no longer shows the cause."},
+     {t:"“The museum is free on Sundays and is very crowded then.”", why:"*And* joins the two facts, but it doesn’t show that one causes the other."}
    ]},
    {id:"w1u2-q28", lesson:"w1u2-l4", level:2, q:"Why does a very short sentence after some longer ones work well?", options:[
-     {t:"It saves space on the page", why:"The point is emphasis, not space."},
-     {t:"It raises the readability score", why:"That isn’t the reason; scores aren’t the goal."},
-     {t:"Readers notice it, so it gives emphasis", ok:true, why:"A short sentence after longer ones stands out."},
-     {t:"It is required by grammar rules", why:"No grammar rule requires it."}
+     {t:"It saves space on the page", why:"You might save a little space, but there’s a better reason to do it."},
+     {t:"It raises the readability score", why:"The score may change, but you don’t write for the score."},
+     {t:"Readers notice it, so it gives emphasis", ok:true, why:"A short sentence stands out after several longer ones."},
+     {t:"It is required by grammar rules", why:"There’s no grammar rule about this. The writer chooses it."}
    ]},
    {id:"w1u2-q29", lesson:"w1u2-l4", level:1, q:"What does the Flesch–Kincaid Grade Level formula use?", options:[
-     {t:"Words per sentence and syllables per word", ok:true, why:"Those are its only two inputs."},
-     {t:"Spelling and grammar errors", why:"The formula doesn’t check errors."},
-     {t:"The age, education and reading level of the people who will read it", why:"It knows nothing about the reader."},
-     {t:"How the text is laid out", why:"It ignores layout."}
+     {t:"Words per sentence and syllables per word", ok:true, why:"The formula uses only these two numbers."},
+     {t:"Spelling and grammar errors", why:"The formula doesn’t look for errors."},
+     {t:"The age, education and reading level of the people who will read it", why:"The formula knows nothing about the people who read the text."},
+     {t:"How the text is laid out", why:"The formula doesn’t look at the layout at all."}
    ]},
    {id:"w1u2-q30", lesson:"w1u2-l4", level:3, q:"Kenji shortens every sentence in his report to raise its readability score. The score improves, but his manager finds it harder to follow. What most likely happened?", options:[
-     {t:"The formula made a mistake in counting", why:"It counted correctly; it just measures length."},
-     {t:"His manager reads too slowly", why:"The change in the text is the likely cause."},
-     {t:"Shorter sentences are always harder to read than long ones", why:"Not always; but cutting links can hurt."},
+     {t:"The formula made a mistake in counting", why:"The formula counted correctly, but it only measures length."},
+     {t:"His manager reads too slowly", why:"The text is what has changed, so it’s a more likely cause than how fast the manager reads."},
+     {t:"Shorter sentences are always harder to read than long ones", why:"Short sentences aren’t always harder to read. But a text can get harder if you cut the links between ideas."},
      {t:"He cut the words that showed how ideas connect", ok:true, why:"Short sentences without *because*, *so* or *but* can become choppy and harder to follow."}
    ]},
    {id:"w1u2-q31", lesson:"w1u2-l4", level:2, q:"“Unless your package is over 5 pounds, or you live outside the city, delivery is free.” How can you put the main idea first?", options:[
-     {t:"“Delivery is free, unless your package is over 5 pounds or you live outside the city.”", ok:true, why:"The main idea comes first; the exceptions follow."},
-     {t:"“Unless 5 pounds, or outside the city, free delivery.”", why:"It is shorter, but it is unclear and still in the wrong order."},
-     {t:"“If your package is not over 5 pounds and you don’t live outside the city, delivery is free.”", why:"Now the conditions are double negatives, and they still come first."},
-     {t:"“Packages over 5 pounds and addresses outside the city have delivery charges, but some are free.”", why:"Vague about which are free."}
+     {t:"“Delivery is free, unless your package is over 5 pounds or you live outside the city.”", ok:true, why:"Readers learn first that delivery is free, and the exceptions follow."},
+     {t:"“Unless 5 pounds, or outside the city, free delivery.”", why:"This version is shorter, but it’s unclear, and the exceptions still come first."},
+     {t:"“If your package is not over 5 pounds and you don’t live outside the city, delivery is free.”", why:"The conditions still come first, and now there are two negatives in them."},
+     {t:"“Packages over 5 pounds and addresses outside the city have delivery charges, but some are free.”", why:"Readers don’t learn which deliveries are free."}
    ]},
    {id:"w1u2-q32", lesson:"w1u2-l4", level:2, q:"Is it wrong to start a sentence with *And* or *But*?", options:[
-     {t:"Yes, in all writing", why:"That is a school myth."},
-     {t:"Only in emails", why:"It is fine in emails and elsewhere."},
+     {t:"Yes, in all writing", why:"Some people learn this at school, but it’s a myth."},
+     {t:"Only in emails", why:"You can do it in emails, but also in other writing."},
      {t:"No: it is accepted, and it can show a link clearly", ok:true, why:"Careful writers have done this for centuries."},
-     {t:"It is acceptable only in fiction, poems and song lyrics, not in other writing", why:"It is used in many kinds of writing."}
+     {t:"It is acceptable only in fiction, poems and song lyrics, not in other writing", why:"You’ll find it in many other kinds of writing too."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"w1u2-q33", lesson:"w1u2-l5", level:1, q:"What is **end focus**?", options:[
-     {t:"Finishing every text with a summary paragraph that repeats the main points for the reader", why:"End focus is about sentences, not whole texts."},
-     {t:"Putting the most important new information near the end of a sentence", ok:true, why:"English tends to stress the end of a sentence."},
-     {t:"Writing the ending of a story first", why:"That is a planning method, not end focus."},
-     {t:"Ending every sentence with a verb", why:"The end should carry the news, whatever word that is."}
+     {t:"Finishing every text with a summary paragraph that repeats the main points for the reader", why:"End focus is about how a single sentence ends. It isn’t about the end of a whole text."},
+     {t:"Putting the most important new information near the end of a sentence", ok:true, why:"English tends to stress the end of a sentence, so readers notice what you put there."},
+     {t:"Writing the ending of a story first", why:"Some writers plan like that, but end focus means something else."},
+     {t:"Ending every sentence with a verb", why:"The last word doesn’t have to be a verb. Any kind of word can go there."}
    ]},
    {id:"w1u2-q34", lesson:"w1u2-l5", level:2, q:"Which sentence starts with something the reader already knows? (The last sentence was: “Our club bought a new boat.”)", options:[
-     {t:"“A local family donated half of the money for it.”", why:"It starts with new information, a local family."},
-     {t:"“A grant from the city paid for half of it.”", why:"It starts with *a grant from the city*, which is new to the reader."},
-     {t:"“Local families are generous.”", why:"It changes the topic."},
-     {t:"“The boat cost $3,000, and a local family paid half.”", ok:true, why:"It starts with *the boat*, which the reader just met."}
+     {t:"“A local family donated half of the money for it.”", why:"The sentence starts with a local family, and the reader hasn’t heard about them yet."},
+     {t:"“A grant from the city paid for half of it.”", why:"The reader hasn’t heard about *a grant from the city* before."},
+     {t:"“Local families are generous.”", why:"This sentence changes the topic from the boat to local families."},
+     {t:"“The boat cost $3,000, and a local family paid half.”", ok:true, why:"The sentence starts with *the boat*, and the reader has just read about it."}
    ]},
    {id:"w1u2-q35", lesson:"w1u2-l5", level:2, q:"Which list is **parallel**?", options:[
-     {t:"“Bring a hat, sunscreen and to drink water.”", why:"*To drink water* has a different shape."},
-     {t:"“Bring a hat, sunscreen and water.”", ok:true, why:"Three nouns."},
-     {t:"“Bring a hat, wearing sunscreen and water.”", why:"*Wearing sunscreen* is an *-ing* form among nouns."},
-     {t:"“A hat, sunscreen should be worn, and water.”", why:"Mixed shapes."}
+     {t:"“Bring a hat, sunscreen and to drink water.”", why:"*To drink water* has a different form from *a hat* and *sunscreen*."},
+     {t:"“Bring a hat, sunscreen and water.”", ok:true, why:"The three items in this list are all nouns."},
+     {t:"“Bring a hat, wearing sunscreen and water.”", why:"*Wearing sunscreen* is an *-ing* form, but the other two items are nouns."},
+     {t:"“A hat, sunscreen should be worn, and water.”", why:"The items have different forms. *A hat* and *water* are nouns, but *sunscreen should be worn* could be a sentence of its own."}
    ]},
    {id:"w1u2-q36", lesson:"w1u2-l5", level:1, q:"Why should a text for listeners repeat its key fact at the end?", options:[
      {t:"Listeners can’t look back, so they get a second chance", ok:true, why:"If they missed it the first time, they hear it again."},
-     {t:"Repetition makes the text more formal", why:"Formality isn’t the reason."},
-     {t:"It makes the readability score better", why:"Scores are not the point for listeners."},
-     {t:"Grammar rules for spoken English require every message to repeat itself", why:"No grammar rule requires it."}
+     {t:"Repetition makes the text more formal", why:"A text doesn’t get more formal when you repeat something."},
+     {t:"It makes the readability score better", why:"Listeners don’t get anything out of a better score."},
+     {t:"Grammar rules for spoken English require every message to repeat itself", why:"No grammar rule says that you have to repeat a message."}
    ]},
    {id:"w1u2-q37", lesson:"w1u2-l5", level:2, q:"Which version of a train announcement is best for listeners?", options:[
-     {t:"“Passengers are advised that, owing to works (see notice), services to Lakeside (approx. 20 min. delay) are affected.”", why:"Parentheses, abbreviations and a passive: hard to hear."},
-     {t:"“The train to Lakeside is about 20 minutes late. Again: the Lakeside train is about 20 minutes late.”", ok:true, why:"Short sentences, the key fact at the end, and repeated."},
-     {t:"“Due to engineering works affecting the line between here and Lakeside, which began today, a delay is expected.”", why:"It is long, the reason comes first, and it never says how long the delay is."},
-     {t:"“Lakeside trains: delays approx. 20 min. Sorry for any inconvenience caused.”", why:"It is fine on a screen, but *approx.* and *min.* are hard to say, and nothing is repeated."}
+     {t:"“Passengers are advised that, owing to works (see notice), services to Lakeside (approx. 20 min. delay) are affected.”", why:"The announcement is passive and has parentheses and abbreviations, so it’s hard to understand by ear."},
+     {t:"“The train to Lakeside is about 20 minutes late. Again: the Lakeside train is about 20 minutes late.”", ok:true, why:"The sentences are short, and listeners hear the key fact twice."},
+     {t:"“Due to engineering works affecting the line between here and Lakeside, which began today, a delay is expected.”", why:"The sentence is long and gives the reason first. It never says how long the delay is."},
+     {t:"“Lakeside trains: delays approx. 20 min. Sorry for any inconvenience caused.”", why:"You could show this on a screen, but *approx.* and *min.* are hard to say, and nothing is repeated."}
    ]},
    {id:"w1u2-q38", lesson:"w1u2-l5", level:2, q:"Is “What are you looking for?” wrong because it ends with a preposition?", options:[
-     {t:"Yes: “For what are you looking?” is the correct form", why:"That version is grammatical but stiff. The other is not an error."},
-     {t:"Yes, but only in formal writing", why:"It is fine in formal writing too."},
-     {t:"No: ending with a preposition is natural English", ok:true, why:"The “rule” is a myth."},
+     {t:"Yes: “For what are you looking?” is the correct form", why:"That version is grammatical but stiff. “What are you looking for?” isn’t an error."},
+     {t:"Yes, but only in formal writing", why:"You can end a sentence with a preposition in formal writing too."},
+     {t:"No: ending with a preposition is natural English", ok:true, why:"The “rule” about prepositions is a myth."},
      {t:"No, but only because it is a question", why:"Statements can end with prepositions too: “That is what I asked about.”"}
    ]},
    {id:"w1u2-q39", lesson:"w1u2-l5", level:3, q:"Ngozi reads her email aloud and stops twice in one long sentence to breathe. What does that suggest?", options:[
-     {t:"She needs to read faster so she doesn’t run out of breath", why:"The sentence is the problem, not her speed."},
-     {t:"Emails are not meant to be read aloud, so it doesn’t matter", why:"Reading aloud is a good check for any text."},
-     {t:"The sentence may be too long; she could split it", ok:true, why:"Running out of breath is a sign of a sentence that does too much."},
-     {t:"She should add more commas", why:"More commas don’t reduce what the reader has to hold in mind."}
+     {t:"She needs to read faster so she doesn’t run out of breath", why:"Ngozi’s speed is fine. She should look at the sentence."},
+     {t:"Emails are not meant to be read aloud, so it doesn’t matter", why:"You can check any text by reading it aloud, even an email."},
+     {t:"The sentence may be too long; she could split it", ok:true, why:"When you run out of breath, the sentence probably has too much in it."},
+     {t:"She should add more commas", why:"Even with more commas, the reader has to hold just as much in mind."}
    ]},
    {id:"w1u2-q40", lesson:"w1u2-l5", level:2, q:"Which sentence ends on a weak phrase?", options:[
      {t:"“The doors open at six, more or less.”", ok:true, why:"*More or less* takes attention away from *six*."},
-     {t:"“From Monday, the doors open at six.”", why:"It ends on *six*, the news."},
-     {t:"“Bring your ticket and a photo ID.”", why:"It ends on what you must bring."},
-     {t:"“After the speech, dinner will be served in the garden.”", why:"It ends on the place, which is the news."}
+     {t:"“From Monday, the doors open at six.”", why:"*Six* is the news, and the sentence ends on it."},
+     {t:"“Bring your ticket and a photo ID.”", why:"The sentence ends on *a photo ID*, one of the things you must bring."},
+     {t:"“After the speech, dinner will be served in the garden.”", why:"The place is the news, and the sentence ends on it."}
    ]}
   ]
 });

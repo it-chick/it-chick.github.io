@@ -273,32 +273,32 @@ ICA.addUnit({
             {
               t: "The average age of all members of a national library",
               b: 0,
-              why: "It describes everyone in the population. It’s a fixed number, usually unknown."
+              why: "This average describes everyone in the population, so it’s a parameter. It’s a fixed number, and usually nobody knows it."
             },
             {
               t: "The average age of 200 members chosen at random",
               b: 1,
-              why: "It’s calculated from a sample and would change with a different sample."
+              why: "This average comes from a sample. With a different sample, you’d get a different number."
             },
             {
               t: "52% of 1,000 people polled said yes",
               b: 1,
-              why: "A sample percentage: an estimate of the population percentage."
+              why: "This percentage comes from a sample of 1,000 people. It’s an estimate of the population percentage."
             },
             {
               t: "The true mean weight of every loaf a bakery made today",
               b: 0,
-              why: "It describes the whole day’s output: a parameter the bakery can only estimate unless it weighs every loaf."
+              why: "The true mean describes the whole day’s loaves, so it’s a parameter. The bakery can only estimate it, unless it weighs every loaf."
             },
             {
               t: "The SD of the 12 loaves Lucía weighed",
               b: 1,
-              why: "Calculated from the 12 loaves she measured, so a statistic."
+              why: "Lucía calculated this SD from the 12 loaves she measured, so it’s a statistic."
             },
             {
               t: "The share of all households in a country that own a car",
               b: 0,
-              why: "A population value. A survey would estimate it."
+              why: "This share describes all the households in the country. A survey would estimate it."
             }
           ],
           after: 0
@@ -311,17 +311,17 @@ ICA.addUnit({
             [
               "A histogram of every worker’s commute in the city",
               "The population distribution",
-              "It shows all individual values in the population, which in real life you almost never see."
+              "This histogram shows every individual value in the population. In real life, you almost never get to see that."
             ],
             [
               "A histogram of Mei’s 400 commute times",
               "The data (one sample’s distribution)",
-              "These are the values she actually measured: one sample."
+              "Mei really measured these 400 values, and together they’re one sample."
             ],
             [
               "A histogram of the 2,000 simulated sample means",
               "A sampling distribution",
-              "Each value is a statistic from one sample; together they show how the mean varies from sample to sample."
+              "Each value here is a statistic from one sample. Together they show how the mean varies from sample to sample."
             ]
           ],
           after: 0
@@ -333,22 +333,22 @@ ICA.addUnit({
           answer: 2,
           tol: 0.01,
           unit: "minutes",
-          why: "SE = σ ÷ √n = 12 ÷ √36 = 12 ÷ 6 = 2 minutes. Sample means of 36 typically land about 2 minutes from the true mean.",
+          why: "SE = σ ÷ √n = 12 ÷ √36 = 12 ÷ 6 = 2 minutes. If you take samples of 36 workers, their means typically land about 2 minutes from the true mean.",
           wrongs: [
             {
               v: 0.333,
               tol: 0.01,
-              why: "That divides by n (12 ÷ 36). The standard error divides by the square root of n: √36 = 6."
+              why: "You divided by n (12 ÷ 36). The standard error divides by the square root of n, and √36 = 6."
             },
             {
               v: 12,
               tol: 0.01,
-              why: "12 minutes is the SD of individual commutes. Means of 36 vary much less: divide by √36."
+              why: "12 minutes is the SD of individual commutes. Means of 36 commutes vary much less, so divide by √36."
             },
             {
               v: 72,
               tol: 0.01,
-              why: "That multiplies by √36 instead of dividing. Bigger samples make the mean *less* variable."
+              why: "You multiplied by √36 instead of dividing. With bigger samples, the mean varies *less*."
             }
           ],
           hint2: "Divide the population SD by the square root of the sample size.",
@@ -361,22 +361,22 @@ ICA.addUnit({
           answer: 0.27,
           tol: 0.006,
           unit: "",
-          why: "40 is four times 10, and the standard error shrinks with the square root of n: √4 = 2. So 0.54 ÷ 2 = 0.27. (Directly: 1.708 ÷ √40 = 0.270.)",
+          why: "40 is four times 10, and the standard error shrinks with the square root of n. Since √4 = 2, you get 0.54 ÷ 2 = 0.27. (You can also calculate it directly: 1.708 ÷ √40 = 0.270.)",
           wrongs: [
             {
               v: 0.135,
               tol: 0.006,
-              why: "That divides by 4, as if the standard error shrank in proportion to n. It shrinks with √n, so four times the rolls halves it."
+              why: "You divided by 4, as if the standard error shrank in proportion to n. It shrinks with √n, so four times the rolls cuts it in half."
             },
             {
               v: 1.08,
               tol: 0.01,
-              why: "More rolls per sample make the average *more* stable, so the standard error goes down, not up."
+              why: "With more rolls per sample, the average is *more* stable, so the standard error goes down, not up."
             },
             {
               v: 0.54,
               tol: 0.005,
-              why: "The standard error does depend on the sample size: bigger samples, smaller SE."
+              why: "The standard error does depend on the sample size. Bigger samples have a smaller SE."
             }
           ],
           after: 2
@@ -388,22 +388,22 @@ ICA.addUnit({
           answer: 4,
           tol: 0.05,
           unit: "points",
-          why: "SE = 10 ÷ √25 = 10 ÷ 5 = 2 points. About 95% of sample means fall within 2 SE: 2 × 2 = 4 points.",
+          why: "First, SE = 10 ÷ √25 = 10 ÷ 5 = 2 points. About 95% of sample means fall within 2 SE, and 2 × 2 = 4 points.",
           wrongs: [
             {
               v: 2,
               tol: 0.01,
-              why: "2 points is one standard error. About 95% of means fall within **2** standard errors: 4 points."
+              why: "2 points is one standard error. About 95% of means fall within **2** standard errors, which is 4 points."
             },
             {
               v: 20,
               tol: 0.05,
-              why: "20 is 2 SDs of individual scores. Means of 25 vary much less: use the SE, 10 ÷ √25 = 2."
+              why: "20 is 2 SDs of individual scores. Means of 25 students vary much less, so use the SE, 10 ÷ √25 = 2."
             },
             {
               v: 0.8,
               tol: 0.01,
-              why: "That divides by n (2 × 10 ÷ 25). The SE divides by √25 = 5."
+              why: "You divided by n (2 × 10 ÷ 25). For the SE, divide by √25 = 5."
             }
           ],
           hint2: "First the standard error (σ ÷ √n), then double it.",
@@ -659,24 +659,24 @@ ICA.addUnit({
             {
               t: "Means of large random samples are approximately normal even when the population is skewed",
               ok: true,
-              why: "That is the heart of the theorem, as the waiting-time simulation showed."
+              why: "This is the main idea of the theorem, and you saw it in the waiting-time simulation."
             },
             {
               t: "The standard error of the sample mean is σ ÷ √n",
               ok: true,
-              why: "The theorem gives both the shape (approximately normal) and the spread (σ ÷ √n) of the sampling distribution."
+              why: "The theorem tells you both the shape (approximately normal) and the spread (σ ÷ √n) of the sampling distribution."
             },
             {
               t: "A large enough sample makes the data themselves normally distributed",
-              why: "The data keep their shape. A thousand waiting times are still skewed; only the means of samples become bell-shaped."
+              why: "The data keep their shape. A thousand waiting times are still skewed, and only the means of samples become bell-shaped."
             },
             {
               t: "Samples of 30 always give a normal sampling distribution",
-              why: "30 is a rule of thumb. For a very skewed population, means of 30 are still noticeably skewed."
+              why: "30 is only a rule of thumb. If the population is very skewed, means of 30 are still noticeably skewed."
             },
             {
               t: "With a big enough sample, it corrects a biased sampling method",
-              why: "Bias moves the center of the sampling distribution. The CLT says nothing about that; more data can’t fix who was left out."
+              why: "Bias moves the center of the sampling distribution, and the CLT doesn’t deal with that. If some people were left out, more data can’t fix it."
             }
           ],
           after: 3
@@ -693,32 +693,32 @@ ICA.addUnit({
             {
               t: "200 households drawn at random from a list of 50,000",
               b: 0,
-              why: "A simple random sample that is well under 10% of the population behaves like independent draws."
+              why: "This is a simple random sample, and it’s well under 10% of the population. It behaves like independent draws."
             },
             {
               t: "Rolling a fair die 30 times",
               b: 0,
-              why: "Each roll is a separate random event: independent by design."
+              why: "Each roll is a separate random event, so one roll doesn’t affect the next."
             },
             {
               t: "Testing all 30 students in one class to estimate a national average",
               b: 1,
-              why: "Students in one class share a teacher and a school, so they are clustered, and they aren’t a random sample of the country either."
+              why: "The students in one class share a teacher and a school, so they’re clustered. They aren’t a random sample of the country either."
             },
             {
               t: "Measuring one person’s blood pressure 30 times to estimate the average for adults",
               b: 1,
-              why: "Repeated measurements of one person are related to each other and only tell you about that person."
+              why: "Repeated measurements of one person are related to each other, and they only tell you about that person."
             },
             {
               t: "A café’s takings on 30 consecutive days to estimate its typical day",
               b: 1,
-              why: "Neighboring days are often alike (weather, events, trends), so the days aren’t independent draws."
+              why: "Days that are close together are often alike because of weather, events and trends. So the 30 days aren’t independent draws."
             },
             {
               t: "Choosing 80 people at random from a national register of 5 million adults",
               b: 0,
-              why: "Random selection from a large population: independence is reasonable."
+              why: "These people are chosen at random from a large population, so it’s reasonable to assume independence."
             }
           ],
           after: 1
@@ -730,22 +730,22 @@ ICA.addUnit({
           answer: 0.016,
           tol: 0.0006,
           unit: "",
-          why: "SE = √(p × (1 − p) ÷ n) = √(0.4 × 0.6 ÷ 900) = √0.000267 = 0.0163, about 0.016 (1.6 percentage points). The condition holds: 900 × 0.4 = 360 and 900 × 0.6 = 540.",
+          why: "SE = √(p × (1 − p) ÷ n) = √(0.4 × 0.6 ÷ 900) = √0.000267 = 0.0163, about 0.016 (1.6 percentage points). The success–failure condition holds, because 900 × 0.4 = 360 and 900 × 0.6 = 540.",
           wrongs: [
             {
               v: 0.00027,
               tol: 0.00003,
-              why: "That is p × (1 − p) ÷ n before the square root. Take the square root: √0.000267 = 0.016."
+              why: "You calculated p × (1 − p) ÷ n but didn’t take the square root yet: √0.000267 = 0.016."
             },
             {
               v: 0.49,
               tol: 0.01,
-              why: "That is √(0.4 × 0.6) = 0.49, the SD of a single yes/no answer. Divide by n before taking the root."
+              why: "You found √(0.4 × 0.6) = 0.49, which is the SD of a single yes/no answer. Divide by n before you take the root."
             },
             {
               v: 0.0005,
               tol: 0.0001,
-              why: "That divides √(0.4 × 0.6) by n (0.49 ÷ 900). Divide p × (1 − p) by n first, then take the square root."
+              why: "You divided √(0.4 × 0.6) by n (0.49 ÷ 900). Divide p × (1 − p) by n first, and then take the square root."
             }
           ],
           hint2: "=SQRT(0.4*0.6/900) in the practice sheet.",
@@ -763,27 +763,27 @@ ICA.addUnit({
             {
               t: "n = 100, expected share 0.5",
               b: 0,
-              why: "100 × 0.5 = 50 “yes” and 50 “no”: both well above 10."
+              why: "You’d expect 100 × 0.5 = 50 “yes” and 50 “no”, and both are well above 10."
             },
             {
               t: "n = 50, expected share 0.1",
               b: 1,
-              why: "50 × 0.1 = 5 expected “yes”: below 10."
+              why: "You’d expect only 50 × 0.1 = 5 “yes” answers, which is below 10."
             },
             {
               t: "n = 1,000, expected share 0.02",
               b: 0,
-              why: "1,000 × 0.02 = 20 “yes” and 980 “no”: both at least 10."
+              why: "You’d expect 1,000 × 0.02 = 20 “yes” and 980 “no”, so both are at least 10."
             },
             {
               t: "n = 200, expected share 0.97",
               b: 1,
-              why: "200 × 0.03 = 6 expected “no”: below 10. The condition needs enough of both answers."
+              why: "You’d expect only 200 × 0.03 = 6 “no” answers, which is below 10. The condition needs enough of both answers."
             },
             {
               t: "n = 40, expected share 0.25",
               b: 0,
-              why: "40 × 0.25 = 10 and 40 × 0.75 = 30: both at least 10, just."
+              why: "You’d expect 40 × 0.25 = 10 “yes” and 40 × 0.75 = 30 “no”. Both are at least 10, but only just."
             }
           ],
           after: 2
@@ -1057,12 +1057,12 @@ ICA.addUnit({
             {
               t: "How much individual loaves differ from each other",
               b: 0,
-              why: "That’s the spread of the data themselves: the SD."
+              why: "The SD tells you how spread out the data themselves are, so it describes how much single loaves differ."
             },
             {
               t: "How much the average weight would change from one sample of 12 to another",
               b: 1,
-              why: "The variability of a statistic across samples is its standard error."
+              why: "The standard error of a statistic tells you how much it varies from sample to sample."
             },
             {
               t: "Gets smaller as she weighs more loaves",
@@ -1072,17 +1072,17 @@ ICA.addUnit({
             {
               t: "Stays about the same however many loaves she weighs",
               b: 0,
-              why: "More loaves give a better estimate of the SD, but the loaves don’t become more alike."
+              why: "If she weighs more loaves, she gets a better estimate of the SD, but the loaves don’t become more alike."
             },
             {
               t: "Is multiplied by t* to make the confidence interval",
               b: 1,
-              why: "Margin = t* × SE."
+              why: "The margin of the interval is t* × SE."
             },
             {
               t: "Describes the spread of incomes in a town",
               b: 0,
-              why: "Describing individuals’ spread is the job of the SD."
+              why: "The SD describes how spread out individual values are, and here each value is one person’s income."
             }
           ],
           after: 3
@@ -1095,19 +1095,19 @@ ICA.addUnit({
             {
               t: "t* for 29 degrees of freedom: 2.045",
               ok: true,
-              why: "df = n − 1 = 29, and `=T.INV.2T(0.05,29)` gives 2.045. With an estimated SD, the t multiplier is the right one."
+              why: "For one mean, df = n − 1 = 29, and `=T.INV.2T(0.05,29)` gives 2.045. Lucía estimates the SD from her sample, so she needs the t multiplier."
             },
             {
               t: "t* for 30 degrees of freedom",
-              why: "For one mean, df = n − 1. One degree of freedom is used up by estimating the mean: 30 − 1 = 29."
+              why: "For one mean, df = n − 1. Estimating the mean uses up one degree of freedom, so 30 − 1 = 29."
             },
             {
               t: "1.96, because 30 counts as a large sample",
-              why: "With 30 loaves t* (2.045) is close to 1.96, but s is still estimated, so t* is the right multiplier. Using 1.96 makes the interval a little too narrow."
+              why: "With 30 loaves, t* (2.045) is close to 1.96. But s is still an estimate, so t* is the right multiplier, and 1.96 makes the interval a little too narrow."
             },
             {
               t: "2.201, the same as for 12 loaves",
-              why: "2.201 is t* for 11 df. With more loaves the multiplier gets smaller, toward 1.96."
+              why: "2.201 is t* for 11 df. When you have more loaves, the multiplier gets smaller, toward 1.96."
             }
           ],
           after: 2
@@ -1119,22 +1119,22 @@ ICA.addUnit({
           answer: 7.61,
           tol: 0.006,
           unit: "hours",
-          why: "SE = 1.0 ÷ √25 = 0.2. Margin = 2.064 × 0.2 = 0.413. Upper end = 7.2 + 0.413 = 7.61 hours (the interval is 6.79 to 7.61).",
+          why: "First, SE = 1.0 ÷ √25 = 0.2. Then the margin is 2.064 × 0.2 = 0.413, so the upper end is 7.2 + 0.413 = 7.61 hours. (The interval is 6.79 to 7.61.)",
           wrongs: [
             {
               v: 7.59,
               tol: 0.004,
-              why: "That uses 1.96 instead of t* (7.2 + 1.96 × 0.2 = 7.592). With an estimated SD and 24 df, the t multiplier 2.064 is the right one."
+              why: "You used 1.96 instead of t* (7.2 + 1.96 × 0.2 = 7.592). The SD is estimated and there are 24 df, so use the t multiplier, 2.064."
             },
             {
               v: 9.26,
               tol: 0.01,
-              why: "That uses the SD instead of the SE (7.2 + 2.064 × 1.0). Divide the SD by √25 first."
+              why: "You used the SD instead of the SE (7.2 + 2.064 × 1.0). Divide the SD by √25 first."
             },
             {
               v: 7.4,
               tol: 0.004,
-              why: "That adds one SE (0.2) and forgets the multiplier. The margin is t* × SE."
+              why: "You added one SE (0.2) and forgot the multiplier. The margin is t* × SE."
             }
           ],
           hint2: "Standard error first (s ÷ √n), then multiply by t*, then add to the mean.",
@@ -1147,22 +1147,22 @@ ICA.addUnit({
           answer: 29.58,
           tol: 0.006,
           unit: "km/h",
-          why: "SE = 4.2 ÷ √36 = 4.2 ÷ 6 = 0.7. Margin = 2.030 × 0.7 = 1.421. Lower end = 31.0 − 1.421 = 29.58 km/h (the interval is 29.58 to 32.42).",
+          why: "First, SE = 4.2 ÷ √36 = 4.2 ÷ 6 = 0.7. Then the margin is 2.030 × 0.7 = 1.421, so the lower end is 31.0 − 1.421 = 29.58 km/h. (The interval is 29.58 to 32.42.)",
           wrongs: [
             {
               v: 32.42,
               tol: 0.006,
-              why: "That is the upper end (31.0 + 1.421). The lower end subtracts the margin."
+              why: "You found the upper end (31.0 + 1.421). For the lower end, subtract the margin."
             },
             {
               v: 22.47,
               tol: 0.01,
-              why: "That uses the SD instead of the SE (31.0 − 2.030 × 4.2). Divide the SD by √36 first."
+              why: "You used the SD instead of the SE (31.0 − 2.030 × 4.2). Divide the SD by √36 first."
             },
             {
               v: 30.3,
               tol: 0.006,
-              why: "That subtracts one SE (0.7) and forgets the multiplier. The margin is t* × SE."
+              why: "You subtracted one SE (0.7) and forgot the multiplier. The margin is t* × SE."
             }
           ],
           hint2: "SE = s ÷ √n, margin = t* × SE, lower end = mean − margin.",
@@ -1412,19 +1412,19 @@ ICA.addUnit({
             {
               t: "About 95% of intervals made this way would contain the true mean",
               ok: true,
-              why: "Imagine repeating the sampling many times. The 95% describes how often the method succeeds over repeated samples."
+              why: "Imagine that you repeat the sampling many times. The 95% tells you how often this method succeeds over all those samples."
             },
             {
               t: "95% of the loaves in the batch weigh between 491.8 g and 499.2 g",
-              why: "The interval is about the mean, not individual loaves. Loaves vary with SD about 6 g, so many lie outside it."
+              why: "The interval is about the mean, not about single loaves. The loaves vary with an SD of about 6 g, so many of them lie outside it."
             },
             {
               t: "There’s a 95% chance that her next sample’s mean will be between 491.8 g and 499.2 g",
-              why: "A CI gives plausible values for the parameter. It is not a prediction for future sample means (a new sample’s mean could easily fall outside)."
+              why: "A CI gives plausible values for the parameter. It doesn’t predict the means of future samples, and a new sample’s mean could easily fall outside it."
             },
             {
               t: "The batch’s true mean is 495.5 g",
-              why: "495.5 g is the estimate from this sample. The interval exists precisely because the true mean is uncertain."
+              why: "495.5 g is the estimate from this sample. We don’t know the true mean for sure, and that’s why we need an interval."
             }
           ],
           after: 0
@@ -1450,25 +1450,25 @@ ICA.addUnit({
             {
               t: "Weighing more loaves",
               ok: true,
-              why: "A bigger n shrinks the standard error s ÷ √n (and slightly reduces t*)."
+              why: "When n is bigger, the standard error s ÷ √n gets smaller. (t* gets slightly smaller too.)"
             },
             {
               t: "Using a 90% confidence level instead of 95%",
               ok: true,
-              why: "A lower confidence level uses a smaller multiplier, so the interval is narrower (and misses more often)."
+              why: "A lower confidence level uses a smaller multiplier, so the interval is narrower. It also misses the true mean more often."
             },
             {
               t: "Using a more precise scale, so measurements vary less",
               ok: true,
-              why: "Less measurement noise lowers s, and the SE with it."
+              why: "With less measurement noise, s is smaller, and so is the SE."
             },
             {
               t: "Using a 99% confidence level",
-              why: "Higher confidence needs a bigger multiplier, so the interval gets wider."
+              why: "For more confidence you need a bigger multiplier, so the interval gets wider."
             },
             {
               t: "Using 1.96 instead of t* to make it look tidier",
-              why: "That would make it narrower, but not legitimately. With an estimated SD and a small sample, it no longer captures the truth 95% of the time."
+              why: "The interval would be narrower, but it wouldn’t be a fair one. With an estimated SD and a small sample, it no longer captures the truth 95% of the time."
             }
           ],
           after: 1
@@ -1480,22 +1480,22 @@ ICA.addUnit({
           answer: 3.5,
           tol: 0.06,
           unit: "percentage points",
-          why: "SE = √(0.25 × 0.75 ÷ 600) = √0.0003125 = 0.0177. Margin = 1.96 × 0.0177 = 0.0346, about 3.5 percentage points. The interval is roughly 21.5% to 28.5%.",
+          why: "First, SE = √(0.25 × 0.75 ÷ 600) = √0.0003125 = 0.0177. The margin is 1.96 × 0.0177 = 0.0346, about 3.5 percentage points. So the interval is roughly 21.5% to 28.5%.",
           wrongs: [
             {
               v: 1.8,
               tol: 0.06,
-              why: "1.8 points is the standard error. Multiply by 1.96 for the 95% margin."
+              why: "1.8 points is the standard error. Multiply it by 1.96 to get the 95% margin."
             },
             {
               v: 6.9,
               tol: 0.1,
-              why: "6.9 points is the full width of the interval (both sides). The margin of error is half of that."
+              why: "6.9 points is the full width of the interval, with both sides. The margin of error is half of that."
             },
             {
               v: 0.035,
               tol: 0.002,
-              why: "That’s the margin as a proportion. In percentage points it is 0.035 × 100 = 3.5."
+              why: "You gave the margin as a proportion. In percentage points, it’s 0.035 × 100 = 3.5."
             }
           ],
           after: 2
@@ -1509,31 +1509,31 @@ ICA.addUnit({
             {
               t: "“A random sample of 1,000 adults found 52% support the plan, with a margin of error of about 3 percentage points.”",
               flag: false,
-              why: "Accurate: √(0.52 × 0.48 ÷ 1,000) × 1.96 ≈ 0.031."
+              why: "This sentence is accurate: 1.96 × √(0.52 × 0.48 ÷ 1,000) ≈ 0.031, about 3 points."
             },
             "\n",
             {
               t: "“So a clear majority of adults support the plan.”",
               flag: true,
-              why: "The interval runs from about 49% to 55%. Values below 50% are still reasonably compatible with the data, so “clear majority” overstates it."
+              why: "The interval runs from about 49% to 55%. Values below 50% still fit the data reasonably well, so “clear majority” says too much."
             },
             "\n",
             {
               t: "“The margin of error covers chance in who was sampled, not problems such as people refusing to take part.”",
               flag: false,
-              why: "Correct: intervals measure sampling error only, not bias."
+              why: "This sentence is correct. An interval measures only sampling error, not bias."
             },
             "\n",
             {
               t: "“With only 1,000 people out of millions, the poll tells us nothing.”",
               flag: true,
-              why: "Precision depends mainly on the sample size, not the share of the population sampled. A random sample of 1,000 gives a margin of about 3 points."
+              why: "How precise a poll is depends mainly on the size of the sample, not on its share of the population. A random sample of 1,000 gives a margin of about 3 points."
             },
             "\n",
             {
               t: "“95% of adults hold views between 49% and 55% support.”",
               flag: true,
-              why: "Meaningless: the interval is about one population percentage, not a range of individual views."
+              why: "This sentence doesn’t make sense. The interval is about one population percentage, not a range of people’s views."
             }
           ],
           after: 3
@@ -1763,19 +1763,19 @@ ICA.addUnit({
             {
               t: "Chance alone would give a gap this big about 2% of the time",
               ok: true,
-              why: "If the guide made no difference, a gap of 3.5 minutes or more (either way) would arise from random splitting about 2% of the time. That is exactly what the shuffles measured: how often chance alone, with no guide effect, produces a gap this large."
+              why: "Suppose the guide made no difference. Then random splitting would still give a gap of 3.5 minutes or more (either way) about 2% of the time. Amara’s shuffles measured how often chance alone does this."
             },
             {
               t: "There is a 2.1% chance that the new guide doesn’t really work at all",
-              why: "The p-value is calculated by assuming the guide doesn’t work; it can’t also be the probability of that assumption."
+              why: "To calculate the p-value, you assume that the guide doesn’t work. So the p-value can’t also be the probability that this is true."
             },
             {
               t: "The new guide saves 2.1% of the time",
-              why: "The p-value says nothing about the size of the effect. The saving is 3.5 minutes (about 17% of 20.7)."
+              why: "The p-value doesn’t tell you how big the effect is. The guide saves 3.5 minutes, which is about 17% of 20.7."
             },
             {
               t: "97.9% of people will be faster with the new guide",
-              why: "p-values aren’t about individuals. Several people using the new guide were slower than some using the old one."
+              why: "A p-value isn’t about individual people. Several people with the new guide were slower than some people with the old one."
             }
           ],
           after: 2
@@ -1787,22 +1787,22 @@ ICA.addUnit({
           answer: 0.065,
           tol: 0.0006,
           unit: "",
-          why: "p = 130 ÷ 2,000 = 0.065. If H₀ were true, a gap this big would appear in about 6.5% of random splits. That is above α = 0.05, so the result isn’t statistically significant at that level.",
+          why: "p = 130 ÷ 2,000 = 0.065. If H₀ were true, a gap this big would appear in about 6.5% of random splits. This is above α = 0.05, so the result isn’t statistically significant at that level.",
           wrongs: [
             {
               v: 0.935,
               tol: 0.001,
-              why: "That is the share of shuffles with a **smaller** difference (1,870 ÷ 2,000). The p-value counts those at least as extreme."
+              why: "You found the share of shuffles with a **smaller** difference (1,870 ÷ 2,000). The p-value counts the ones that are at least as extreme."
             },
             {
               v: 0.13,
               tol: 0.001,
-              why: "That divides 130 by 1,000. There were 2,000 shuffles."
+              why: "You divided 130 by 1,000, but there were 2,000 shuffles."
             },
             {
               v: 6.5,
               tol: 0.01,
-              why: "6.5 is the percentage. As a proportion, the p-value is 0.065."
+              why: "6.5 is the percentage. Written as a proportion, the p-value is 0.065."
             }
           ],
           after: 2
@@ -1827,7 +1827,7 @@ ICA.addUnit({
           items: [
             {
               t: "Write down H₀, H₁ and α before looking at the results",
-              why: "Fixing the question first stops the data from steering the test."
+              why: "If you decide on the question first, the results can’t influence how you test it."
             },
             {
               t: "Choose a test statistic, such as the difference in means",
@@ -1835,15 +1835,15 @@ ICA.addUnit({
             },
             {
               t: "Find how that statistic would vary if H₀ were true (by shuffling or a formula)",
-              why: "That null distribution is the yardstick for “surprising”."
+              why: "This is called the null distribution. It shows you which results would be surprising if H₀ were true."
             },
             {
               t: "Work out the p-value: the share of the null distribution at least as extreme as the data",
-              why: "The p-value compares the observed statistic with the yardstick."
+              why: "Now you can compare your own statistic with the null distribution and see how unusual it is."
             },
             {
               t: "Report the effect size, its confidence interval and the p-value",
-              why: "Finally, tell the reader how much, how sure and how surprising."
+              why: "At the end, tell the reader how big the effect is, how sure you are and how surprising the result would be under H₀."
             }
           ],
           after: 3
@@ -2048,22 +2048,22 @@ ICA.addUnit({
           answer: 2,
           tol: 0.01,
           unit: "",
-          why: "SE = √(8²/16 + 6²/16) = √(4 + 2.25) = √6.25 = 2.5. t = (45 − 40) ÷ 2.5 = 2.0.",
+          why: "First, SE = √(8²/16 + 6²/16) = √(4 + 2.25) = √6.25 = 2.5. Then t = (45 − 40) ÷ 2.5 = 2.0.",
           wrongs: [
             {
               v: 5.35,
               tol: 0.05,
-              why: "That forgets to square the SDs (√(8/16 + 6/16) ≈ 0.935). The formula uses variances: s²/n."
+              why: "You forgot to square the SDs (√(8/16 + 6/16) ≈ 0.935). The formula uses variances, s²/n."
             },
             {
               v: 0.5,
               tol: 0.01,
-              why: "That divides by √(8² + 6²) = 10 and ignores the sample sizes. Each variance must be divided by its n."
+              why: "You divided by √(8² + 6²) = 10, which ignores the sample sizes. Divide each variance by its own n first."
             },
             {
               v: 2.83,
               tol: 0.01,
-              why: "That divides each variance by all 32 people (√(64/32 + 36/32) ≈ 1.77). Each group’s variance is divided by its own size, 16."
+              why: "You divided each variance by all 32 people (√(64/32 + 36/32) ≈ 1.77). Divide each one by the size of its own group, 16."
             }
           ],
           hint2: "Work out the SE of the difference first: √(s₁²/n₁ + s₂²/n₂).",
@@ -2077,19 +2077,19 @@ ICA.addUnit({
             {
               t: "It is well above 0.05, because t is less than 1 standard error from 0",
               ok: true,
-              why: "A t of about 1 leaves roughly a third of the t curve in the two tails, as T.DIST.2T(1, df) showed. A gap this small is ordinary under H₀."
+              why: "When t is about 1, roughly a third of the t curve is in the two tails, as T.DIST.2T(1, df) showed. A gap this small is quite normal under H₀."
             },
             {
               t: "It is below 0.05, because t is positive",
-              why: "The sign only says which group had the bigger mean. What matters is how far t is from 0: about 2 or more for p below 0.05."
+              why: "The sign only tells you which group had the bigger mean. For p, look at how far t is from 0. It has to be about 2 or more for p below 0.05."
             },
             {
               t: "It is exactly 0.9",
-              why: "t and p are different numbers. p is the tail area beyond ±0.9 under the t curve, about 0.37."
+              why: "t and p are different numbers. Here p is the area in the tails of the t curve beyond ±0.9, about 0.37."
             },
             {
               t: "Nothing: you need the raw data",
-              why: "t and df are enough to find p: it is the tail area of the t curve. And the rough rule says t near 1 gives a large p."
+              why: "You can find p from t and df alone, because it’s the area in the tails of the t curve. The rough rule also tells you that p is large when t is near 1."
             }
           ],
           after: 1
@@ -2101,22 +2101,22 @@ ICA.addUnit({
           answer: 10.1,
           tol: 0.06,
           unit: "points",
-          why: "Margin = t* × SE = 2.04 × 2.5 = 5.1. Upper end = 5.0 + 5.1 = 10.1. (The lower end is −0.1, so the interval includes 0, and the two-sided p is a little above 0.05.)",
+          why: "The margin is t* × SE = 2.04 × 2.5 = 5.1, so the upper end is 5.0 + 5.1 = 10.1. (The lower end is −0.1, so the interval includes 0, and the two-sided p is a little above 0.05.)",
           wrongs: [
             {
               v: -0.1,
               tol: 0.06,
-              why: "That is the lower end (5.0 − 5.1). The question asks for the upper end."
+              why: "You found the lower end (5.0 − 5.1). The question asks for the upper end."
             },
             {
               v: 7.5,
               tol: 0.06,
-              why: "That adds one SE (2.5) and forgets t*. The margin is t* × SE."
+              why: "You added one SE (2.5) and forgot t*. The margin is t* × SE."
             },
             {
               v: 7.04,
               tol: 0.06,
-              why: "That adds t* (2.04) without multiplying it by the SE."
+              why: "You added t* (2.04) but didn’t multiply it by the SE."
             }
           ],
           after: 2
@@ -2133,22 +2133,22 @@ ICA.addUnit({
             {
               t: "`t.test(a, b)` in R",
               b: 0,
-              why: "R’s default is Welch."
+              why: "R uses Welch’s test by default."
             },
             {
               t: "`=T.TEST(A1:A12,B1:B12,2,3)`",
               b: 0,
-              why: "Type 3 is Welch’s unequal-variance test."
+              why: "The last number is the type, and type 3 is Welch’s unequal-variance test."
             },
             {
               t: "`=T.TEST(A1:A12,B1:B12,2,2)`",
               b: 1,
-              why: "Type 2 is the pooled, equal-variance test."
+              why: "The last number is the type, and type 2 is the pooled, equal-variance test."
             },
             {
               t: "`scipy.stats.ttest_ind(a, b)` in Python",
               b: 1,
-              why: "SciPy’s default is pooled, unless you add equal_var=False."
+              why: "SciPy runs the pooled test by default, unless you add equal_var=False."
             },
             {
               t: "`t.test(a, b, var.equal = TRUE)` in R",
@@ -2399,19 +2399,19 @@ ICA.addUnit({
             {
               t: "Pairing removes the large differences between people and tests each person’s change, which was consistently positive",
               ok: true,
-              why: "People differ by more than 20 words per minute, but changes were small and mostly in the same direction. The paired test looks only at the changes."
+              why: "People differ from each other by more than 20 words per minute, but the changes were small and mostly in the same direction. The paired test looks only at the changes."
             },
             {
               t: "The independent-groups test is always more accurate, so 0.53 is right",
-              why: "It answers the wrong question for paired data and ignores the fact that the same people were measured twice."
+              why: "The independent-groups test asks the wrong question here. It ignores the fact that the same people were measured twice."
             },
             {
               t: "The paired test uses a bigger sample",
-              why: "Both use the same 8 people. The paired test actually has fewer degrees of freedom (7 instead of about 14)."
+              why: "Both tests use the same 8 people. The paired test even has fewer degrees of freedom (7 instead of about 14)."
             },
             {
               t: "Typing speed isn’t normally distributed",
-              why: "Nothing in the data suggests a problem with shape, and shape couldn’t explain a gap this large. The difference comes from the design: pairs versus independent groups."
+              why: "The data don’t suggest a problem with their shape, and shape couldn’t explain such a large gap. The difference comes from the design: one test uses pairs, and the other uses independent groups."
             }
           ],
           after: 1
@@ -2423,22 +2423,22 @@ ICA.addUnit({
           answer: 4.5,
           tol: 0.01,
           unit: "",
-          why: "SE of the mean change = 1.2 ÷ √9 = 1.2 ÷ 3 = 0.4. t = 1.8 ÷ 0.4 = 4.5, with df = 8. That is far beyond 2, so p is small (about 0.002).",
+          why: "The SE of the mean change is 1.2 ÷ √9 = 1.2 ÷ 3 = 0.4, so t = 1.8 ÷ 0.4 = 4.5, with df = 8. This is far beyond 2, so p is small (about 0.002).",
           wrongs: [
             {
               v: 1.5,
               tol: 0.01,
-              why: "That divides 1.8 by the SD of the changes (1.2). Divide by the standard error, 1.2 ÷ √9 = 0.4."
+              why: "You divided 1.8 by the SD of the changes (1.2). Divide by the standard error, 1.2 ÷ √9 = 0.4."
             },
             {
               v: 13.5,
               tol: 0.01,
-              why: "That multiplies by √9 twice over: 1.8 × 9 ÷ 1.2. The SE is 1.2 ÷ 3 = 0.4, and t = 1.8 ÷ 0.4."
+              why: "You multiplied by √9 twice: 1.8 × 9 ÷ 1.2. The SE is 1.2 ÷ 3 = 0.4, and t = 1.8 ÷ 0.4."
             },
             {
               v: 0.5,
               tol: 0.01,
-              why: "That divides the SE by the change, the wrong way round. t = mean change ÷ SE."
+              why: "You divided the SE by the change, but it has to be the other way around: t = mean change ÷ SE."
             }
           ],
           hint2: "A paired test is a one-sample test on the changes: t = mean change ÷ (SD of changes ÷ √n).",
@@ -2452,17 +2452,17 @@ ICA.addUnit({
             [
               "Each patient’s pain score is recorded before and after a physiotherapy course",
               "Paired t-test",
-              "The same people are measured twice, so analyze their changes."
+              "The same people are measured twice, so you look at how much each person changed."
             ],
             [
               "A sample of 30 phone batteries is compared with the advertised 20-hour life",
               "One-sample t-test",
-              "One mean is compared with a fixed value."
+              "There’s only one mean here, and you compare it with a fixed value."
             ],
             [
               "Students randomly assigned to two different review apps are compared on test scores",
               "Welch two-sample t-test",
-              "Two separate groups; Welch doesn’t need equal SDs."
+              "These are two separate groups, and Welch’s test works even when their SDs aren’t equal."
             ],
             [
               "Whether preferred drink (tea, coffee, neither) differs between two age groups",
@@ -2480,19 +2480,19 @@ ICA.addUnit({
             {
               t: "Choosing the side after seeing the data inflates false alarms",
               ok: true,
-              why: "It doubles the real false-alarm rate, so the p-value no longer means what it says. If you always pick the side the data point to, a “5%” test rejects a true H₀ about 10% of the time."
+              why: "If you always pick the side the data point to, a “5%” test rejects a true H₀ about 10% of the time. The real false-alarm rate doubles, so the p-value no longer means what it says."
             },
             {
               t: "One-sided tests are never allowed in statistics",
-              why: "They are allowed when the direction is stated in advance for a good reason. The problem here is deciding afterwards."
+              why: "You can use a one-sided test if you state the direction in advance and have a good reason. The problem here is that they’d decide afterward."
             },
             {
               t: "Nothing: one-sided tests are more powerful, so they are always better",
-              why: "More power in one direction comes at the price of ignoring the other, and only if chosen beforehand."
+              why: "A one-sided test does have more power in one direction, but it ignores the other one. And you only get that benefit if you choose the direction beforehand."
             },
             {
               t: "A one-sided p-value would be larger, not smaller",
-              why: "When the result goes the predicted way, the one-sided p is half the two-sided p."
+              why: "When the result goes the way you predicted, the one-sided p is half the two-sided p."
             }
           ],
           after: 3
@@ -2762,17 +2762,17 @@ ICA.addUnit({
             {
               v: 46,
               tol: 0.01,
-              why: "46 is the observed count. The expected count is what independence predicts: 140 × 110 ÷ 300."
+              why: "46 is the observed count. For the expected count, work out what independence predicts: 140 × 110 ÷ 300."
             },
             {
               v: 55,
               tol: 0.01,
-              why: "That splits the 110 email fans equally between the two age groups. But the groups differ in size (160 and 140), so use the row total."
+              why: "You split the 110 members who prefer email equally between the two age groups. The groups have different sizes (160 and 140), so use the row total."
             },
             {
               v: 36.67,
               tol: 0.01,
-              why: "That is 110 ÷ 300 as a percentage (36.7%). Multiply that share by the 140 members in the row to get a count."
+              why: "You worked out 110 ÷ 300 as a percentage (36.7%). To get a count, multiply that share by the 140 members in the row."
             }
           ],
           hint2: "Row total times column total, divided by the grand total.",
@@ -2785,7 +2785,7 @@ ICA.addUnit({
           answer: 1.8,
           tol: 0.01,
           unit: "",
-          why: "Expected = 80 × 50 ÷ 200 = 20. Contribution = (14 − 20)² ÷ 20 = 36 ÷ 20 = 1.8.",
+          why: "The expected count is 80 × 50 ÷ 200 = 20. So this cell adds (14 − 20)² ÷ 20 = 36 ÷ 20 = 1.8.",
           wrongs: [
             {
               v: -6,
@@ -2795,12 +2795,12 @@ ICA.addUnit({
             {
               v: 2.57,
               tol: 0.01,
-              why: "That divides by the observed count (36 ÷ 14). Chi-square divides by the expected count, 20."
+              why: "You divided by the observed count (36 ÷ 14). Chi-square divides by the expected count, 20."
             },
             {
               v: 0.3,
               tol: 0.01,
-              why: "That divides the gap by E without squaring it (6 ÷ 20). Square the gap first."
+              why: "You divided the gap by E without squaring it (6 ÷ 20). Square the gap first."
             }
           ],
           hint2: "First the expected count (row total × column total ÷ grand total), then (O − E)² ÷ E.",
@@ -2818,17 +2818,17 @@ ICA.addUnit({
             {
               v: 10,
               tol: 0,
-              why: "10 is the number of cells. The df is (2 − 1) × (5 − 1)."
+              why: "10 is the number of cells. For the df, calculate (2 − 1) × (5 − 1)."
             },
             {
               v: 7,
               tol: 0,
-              why: "That adds rows and columns (2 + 5). The df multiplies (r − 1) and (c − 1)."
+              why: "You added the rows and columns (2 + 5). For the df, multiply (r − 1) and (c − 1)."
             },
             {
               v: 9,
               tol: 0,
-              why: "That is cells minus one. For a two-way table, use (r − 1)(c − 1)."
+              why: "You took the number of cells minus one. For a two-way table, use (r − 1)(c − 1)."
             }
           ],
           after: 3
@@ -2841,19 +2841,19 @@ ICA.addUnit({
             {
               t: "The data suggest preference is associated with age group",
               ok: true,
-              why: "The main difference is in preferring phone. A small p-value suggests the table fits poorly with independence, and the phone cells contribute most to χ²."
+              why: "The small p-value suggests that independence doesn’t fit the table well. The main difference is in who prefers phone, and the phone cells add the most to χ²."
             },
             {
               t: "Being over 40 causes people to prefer phone calls",
-              why: "A chi-square test detects association, not cause. Other factors that differ by age could explain the pattern."
+              why: "A chi-square test can show an association, but not a cause. Something else that differs by age could explain the pattern."
             },
             {
               t: "There is a 1.5% chance that age group and preference are unrelated",
-              why: "The p-value is calculated assuming they are unrelated; it isn’t the probability of that assumption."
+              why: "To calculate the p-value, you assume that they’re unrelated. So it can’t be the probability that they are."
             },
             {
               t: "The association is strong, because p is small",
-              why: "p doesn’t measure strength. The gap in phone preference is 13 percentage points, and Cramér’s V is a modest 0.17."
+              why: "p doesn’t measure strength. The gap in phone preference is 13 percentage points, and Cramér’s V is only 0.17, which is modest."
             }
           ],
           after: 5
@@ -2884,32 +2884,32 @@ ICA.addUnit({
             {
               t: "A random sample of 300 members, each counted once",
               b: 0,
-              why: "Random sampling and one cell per person are the basic conditions."
+              why: "The basic conditions are met: the sample is random, and each person is counted in only one cell."
             },
             {
               t: "The smallest expected count in the table is 28",
               b: 0,
-              why: "Well above the guideline of at least 5 in every cell."
+              why: "The guideline asks for at least 5 in every cell, and 28 is well above that."
             },
             {
               t: "The table contains row percentages instead of counts",
               b: 1,
-              why: "χ² must be calculated from counts. Percentages hide the sample size, and the statistic would be wrong."
+              why: "You have to calculate χ² from counts. Percentages hide the sample size, so the statistic would be wrong."
             },
             {
               t: "One cell has an expected count of 2",
               b: 1,
-              why: "Below the usual minimum of 5: the chi-square approximation may be poor. Combining categories or an exact test can help."
+              why: "The usual minimum is 5, so the chi-square approximation may be poor here. It can help to combine categories or use an exact test."
             },
             {
               t: "People could check several contact methods, and every check was counted",
               b: 1,
-              why: "The same person then appears in several cells, so the counts aren’t independent observations."
+              why: "The same person can appear in several cells here, so the counts aren’t independent observations."
             },
             {
               t: "The table has 3 rows and 4 columns",
               b: 0,
-              why: "Any size works; the degrees of freedom are just (3 − 1)(4 − 1) = 6."
+              why: "A table can have any size. For this one, the degrees of freedom are (3 − 1)(4 − 1) = 6."
             }
           ],
           after: 5
@@ -3139,22 +3139,22 @@ ICA.addUnit({
           answer: -5.07,
           tol: 0.01,
           unit: "points",
-          why: "Predicted: 47.47 + 4.2 × 3 = 60.07. Residual = observed − predicted = 55 − 60.07 = −5.07. The negative sign means the learner scored below the line.",
+          why: "The line predicts 47.47 + 4.2 × 3 = 60.07. The residual is observed − predicted = 55 − 60.07 = −5.07. It’s negative because the learner scored below the line.",
           wrongs: [
             {
               v: 5.07,
               tol: 0.01,
-              why: "That’s predicted minus observed. A residual is observed minus predicted, so it’s negative when the point is below the line."
+              why: "You took predicted minus observed. A residual is observed minus predicted, so it’s negative when the point is below the line."
             },
             {
               v: 60.07,
               tol: 0.01,
-              why: "60.07 is the predicted score. The residual is the gap between that and the actual 55."
+              why: "60.07 is the predicted score. The residual is the gap between this and the actual score, 55."
             },
             {
               v: -7.17,
               tol: 0.01,
-              why: "That compares the score with the mean score (55 − 62.17). A residual compares it with the line’s prediction for 3 hours."
+              why: "You compared the score with the mean score (55 − 62.17). A residual compares it with what the line predicts for 3 hours."
             }
           ],
           after: 1
@@ -3166,22 +3166,22 @@ ICA.addUnit({
           answer: 24,
           tol: 0.01,
           unit: "minutes",
-          why: "ŷ = 12 + 1.5 × 8 = 12 + 12 = 24 minutes. 8 km is inside the range of the data (2 to 15 km), so this is a reasonable prediction.",
+          why: "The line predicts ŷ = 12 + 1.5 × 8 = 12 + 12 = 24 minutes. The prediction is reasonable, because 8 km is inside the range of the data (2 to 15 km).",
           wrongs: [
             {
               v: 13.5,
               tol: 0.01,
-              why: "That is 12 + 1.5: the slope is multiplied by the distance, 1.5 × 8 = 12."
+              why: "You added 12 + 1.5. Multiply the slope by the distance first: 1.5 × 8 = 12."
             },
             {
               v: 108,
               tol: 0.01,
-              why: "That multiplies (12 + 1.5) by 8. Multiply only the slope by x, then add the intercept."
+              why: "You multiplied (12 + 1.5) by 8. Multiply only the slope by x, and then add the intercept."
             },
             {
               v: 12,
               tol: 0.01,
-              why: "12 is the intercept, the prediction at 0 km. Add 1.5 × 8."
+              why: "12 is the intercept, which is the prediction for 0 km. Add 1.5 × 8."
             }
           ],
           after: 1
@@ -3194,22 +3194,22 @@ ICA.addUnit({
             [
               "Slope, 4.2",
               "Average change in predicted score for each extra hour",
-              "The slope is the rise in ŷ per unit of x, in points per hour."
+              "The slope tells you how much ŷ rises for each unit of x. Here it’s in points per hour."
             ],
             [
               "Intercept, 47.47",
               "The line’s predicted score at 0 hours",
-              "The value of ŷ when x = 0, outside the data here."
+              "The intercept is the value of ŷ when x = 0. In these data, 0 hours is outside the range."
             ],
             [
               "Residual, −5.07",
               "How far one learner scored below the line",
-              "Observed minus predicted for the learner at 3 hours."
+              "This is observed minus predicted for the learner who practiced 3 hours."
             ],
             [
               "R², 0.895",
               "Share of the variation in scores the line accounts for",
-              "1 − (sum of squared residuals ÷ total sum of squares)."
+              "R² is calculated as 1 − (sum of squared residuals ÷ total sum of squares)."
             ]
           ],
           after: 2
@@ -3223,37 +3223,37 @@ ICA.addUnit({
             {
               t: "“Each extra hour of weekly practice was associated with about 4.2 more points (95% CI 2.2 to 6.2).”",
               flag: false,
-              why: "A careful reading: association, slope with units, and its interval."
+              why: "This is a careful sentence. It talks about an association, and it gives the slope with its units and its interval."
             },
             "\n",
             {
               t: "“So making a learner practice one more hour will raise their score by 4.2 points.”",
               flag: true,
-              why: "That reads the slope as a cause. Practice hours weren’t assigned, so keener learners may differ in other ways."
+              why: "This sentence reads the slope as a cause. Nobody assigned the practice hours, so keener learners may differ in other ways too."
             },
             "\n",
             {
               t: "“A learner who practices 20 hours a week should score about 131.”",
               flag: true,
-              why: "Extrapolation far outside the data (1 to 6 hours), giving an impossible score on a 100-point test."
+              why: "20 hours is far outside the data (1 to 6 hours), so this is extrapolation. It even gives an impossible score on a 100-point test."
             },
             "\n",
             {
               t: "“The line accounts for about 90% of the variation in these six learners’ scores (R² = 0.895).”",
               flag: false,
-              why: "A correct description of R², limited to these data."
+              why: "This sentence describes R² correctly, and it talks only about these six learners."
             },
             "\n",
             {
               t: "“With R² this high, a straight line must be the right model.”",
               flag: true,
-              why: "A high R² doesn’t rule out a curve or an influential point; Anscombe’s quartet shows why you check a residual plot."
+              why: "Even with a high R², there may be a curve or an influential point. Anscombe’s quartet shows why you should check a residual plot."
             },
             "\n",
             {
               t: "“With only six learners, these figures are imprecise.”",
               flag: false,
-              why: "True and worth saying: the slope’s interval runs from about 2 to 6 points per hour."
+              why: "This is true and worth saying. The slope’s interval runs from about 2 to 6 points per hour."
             }
           ],
           after: 3
@@ -3516,32 +3516,32 @@ ICA.addUnit({
             {
               t: "A trial concludes that a supplement improves memory, but in truth it does nothing",
               b: 0,
-              why: "H₀ (no effect) was true and was rejected: a false alarm."
+              why: "H₀ (no effect) was true, but the trial rejected it. This is a false alarm."
             },
             {
               t: "A small study finds “no significant difference” for a teaching method that really does help",
               b: 1,
-              why: "H₀ was false but wasn’t rejected: a miss, typical of low power."
+              why: "H₀ was false, but the study didn’t reject it. A miss like this is typical when power is low."
             },
             {
               t: "A spam filter (H₀: this message is genuine) moves a friend’s real email to the spam folder",
               b: 0,
-              why: "It rejected a true H₀: a false alarm."
+              why: "The email was genuine, so H₀ was true, but the filter rejected it. This is a false alarm."
             },
             {
               t: "A quality check (H₀: this batch is fine) passes a batch that is actually faulty",
               b: 1,
-              why: "It failed to reject a false H₀: a miss."
+              why: "The batch was faulty, so H₀ was false, but the check didn’t reject it. This is a miss."
             },
             {
               t: "An A/B test declares a new button design better when it isn’t",
               b: 0,
-              why: "A false alarm: no real difference, but significance was declared."
+              why: "The test found a significant difference, but there’s no real one. This is a false alarm."
             },
             {
               t: "A smoke alarm stays silent during a real fire",
               b: 1,
-              why: "H₀ (“no fire”) was false and the alarm didn’t reject it."
+              why: "There was a fire, so H₀ (“no fire”) was false, but the alarm didn’t reject it."
             }
           ],
           after: 0
@@ -3553,22 +3553,22 @@ ICA.addUnit({
           answer: 100,
           tol: 5,
           unit: "studies",
-          why: "When H₀ is true, p-values are spread evenly from 0 to 1. The interval 0.90 to 1.00 is a tenth of that range, so about 1,000 × 0.10 = 100 studies.",
+          why: "When H₀ is true, p-values are spread evenly from 0 to 1. The part from 0.90 to 1.00 is a tenth of that range, so you’d expect about 1,000 × 0.10 = 100 studies.",
           wrongs: [
             {
               v: 0,
               tol: 0,
-              why: "Large p-values aren’t rare when there is no effect. They are exactly as common as small ones."
+              why: "Large p-values aren’t rare when there’s no effect. They’re just as common as small ones."
             },
             {
               v: 50,
               tol: 3,
-              why: "50 is the number expected *below 0.05* (5%). The range 0.90 to 1.00 is 10% wide, so expect about 100."
+              why: "50 is how many you’d expect *below 0.05* (5%). The range from 0.90 to 1.00 is 10% wide, so expect about 100."
             },
             {
               v: 900,
               tol: 10,
-              why: "That would be the number between 0 and 0.90. The question asks about the top tenth of the range."
+              why: "You’d find about 900 between 0 and 0.90. The question asks about the top tenth of the range."
             }
           ],
           after: 1
@@ -3581,25 +3581,25 @@ ICA.addUnit({
             {
               t: "Recruiting more people",
               ok: true,
-              why: "Bigger samples shrink the standard error, so a real difference stands out more."
+              why: "With a bigger sample, the standard error is smaller, so a real difference stands out more."
             },
             {
               t: "Using a more precise measurement, so scores are less noisy",
               ok: true,
-              why: "Less noise means a smaller SD, so the same difference is a bigger standardized effect."
+              why: "Less noise means a smaller SD, so the same difference becomes a bigger standardized effect."
             },
             {
               t: "Using a paired design where it fits, measuring the same people twice",
               ok: true,
-              why: "Pairing removes person-to-person differences, as in Lesson 7."
+              why: "With pairs, the differences between one person and another drop out, as in Lesson 7."
             },
             {
               t: "Using a stricter significance level, α = 0.01 instead of 0.05",
-              why: "A stricter α makes false alarms rarer but misses more common: power goes down."
+              why: "A stricter α makes false alarms rarer, but you also miss more real effects, so power goes down."
             },
             {
               t: "Calculating power after the study from the effect it found",
-              why: "That changes nothing about the study; “observed power” is just the p-value in another form."
+              why: "This doesn’t change anything about the study. “Observed power” is just the p-value in another form."
             }
           ],
           after: 2
@@ -3611,22 +3611,22 @@ ICA.addUnit({
           answer: 33,
           tol: 0.5,
           unit: "studies",
-          why: "The chance of a miss is β = 1 − power = 1 − 0.34 = 0.66. Expect about 0.66 × 50 = 33 misses, and only about 17 significant results.",
+          why: "The chance of a miss is β = 1 − power = 1 − 0.34 = 0.66. So you’d expect about 0.66 × 50 = 33 misses, and only about 17 significant results.",
           wrongs: [
             {
               v: 17,
               tol: 0.5,
-              why: "17 is the number that would **find** the effect (0.34 × 50). A miss happens with probability 1 − 0.34 = 0.66."
+              why: "17 is how many would **find** the effect (0.34 × 50). The probability of a miss is 1 − 0.34 = 0.66."
             },
             {
               v: 2.5,
               tol: 0.1,
-              why: "That uses α (0.05 × 50). α is the false-alarm rate when H₀ is true; here the effect is real, so misses depend on power."
+              why: "You used α (0.05 × 50). α is the false-alarm rate when H₀ is true. Here the effect is real, so the number of misses depends on power."
             },
             {
               v: 66,
               tol: 0.5,
-              why: "66 is the percentage of misses. Of 50 studies, that is 0.66 × 50 = 33."
+              why: "66 is the percentage of misses. Out of 50 studies, that’s 0.66 × 50 = 33."
             }
           ],
           after: 2
@@ -3639,19 +3639,19 @@ ICA.addUnit({
             {
               t: "In small studies, only unusually large estimates reach significance, so significant small-study effects tend to be exaggerated",
               ok: true,
-              why: "This is the winner’s curse shown in the simulation: at 20 per group, significant estimates averaged 66% too big."
+              why: "This is called the winner’s curse, and you saw it in the simulation. With 20 people per group, the significant estimates were 66% too big on average."
             },
             {
               t: "The second study must have been done wrongly",
-              why: "Shrinking effects in larger studies are exactly what statistics predicts after a significance filter. Nothing suggests an error."
+              why: "Statistics predicts this: when only significant results get noticed, effects shrink in larger studies. It doesn’t suggest that anyone made a mistake."
             },
             {
               t: "Larger studies always find smaller effects, whatever the truth",
-              why: "A large study estimates the true effect more precisely; it shrinks only an inflated estimate, not a real one."
+              why: "A large study estimates the true effect more precisely. The estimate only shrinks if the first one was too big, and a real effect doesn’t get smaller."
             },
             {
               t: "The first study had too much power",
-              why: "The opposite: with 15 per group it had low power, which is what causes the exaggeration."
+              why: "The first study had low power, with only 15 people per group. Low power is what causes the exaggeration."
             }
           ],
           after: 4
@@ -3910,12 +3910,12 @@ ICA.addUnit({
           answer: 40.1,
           tol: 0.15,
           unit: "%",
-          why: "The chance that all 10 stay non-significant is 0.95¹⁰ = 0.599. So at least one false alarm: 1 − 0.599 = 0.401, about 40.1%.",
+          why: "The chance that all 10 tests stay non-significant is 0.95¹⁰ = 0.599. So the chance of at least one false alarm is 1 − 0.599 = 0.401, about 40.1%.",
           wrongs: [
             {
               v: 50,
               tol: 0.2,
-              why: "That adds 10 × 5%. Adding overcounts, because some sets have more than one false alarm. Use 1 − 0.95¹⁰."
+              why: "You added 10 × 5%. This counts too much, because sometimes there’s more than one false alarm. Use 1 − 0.95¹⁰."
             },
             {
               v: 59.9,
@@ -3925,7 +3925,7 @@ ICA.addUnit({
             {
               v: 5,
               tol: 0.1,
-              why: "5% is the false-alarm rate for one test. With ten tests the chances accumulate."
+              why: "5% is the false-alarm rate for one test. With ten tests, the chance of at least one false alarm is higher."
             }
           ],
           hint2: "Work out the chance that none of the 10 is significant, then take that away from 1.",
@@ -3951,12 +3951,12 @@ ICA.addUnit({
           answer: 4,
           tol: 0,
           unit: "results",
-          why: "Holm’s limits are 0.05 ÷ 5 = 0.01, 0.05 ÷ 4 = 0.0125, 0.05 ÷ 3 = 0.0167, 0.05 ÷ 2 = 0.025 and 0.05. Then 0.002 < 0.01, 0.009 < 0.0125, 0.011 < 0.0167 and 0.02 < 0.025 all pass, and 0.4 fails: 4 results. (Bonferroni, with 0.01 for every test, would keep only 2.)",
+          why: "Holm’s limits are 0.05 ÷ 5 = 0.01, 0.05 ÷ 4 = 0.0125, 0.05 ÷ 3 = 0.0167, 0.05 ÷ 2 = 0.025 and 0.05. So 0.002 < 0.01, 0.009 < 0.0125, 0.011 < 0.0167 and 0.02 < 0.025 all pass, but 0.4 fails. You keep 4 results. (Bonferroni uses 0.01 for every test, so it would keep only 2.)",
           wrongs: [
             {
               v: 2,
               tol: 0,
-              why: "2 is the Bonferroni count (0.002 and 0.009 are below 0.01). Holm’s limit rises at each step: 0.0125, then 0.0167, then 0.025."
+              why: "2 is the Bonferroni count (0.002 and 0.009 are below 0.01). With Holm, the limit rises at each step: 0.0125, then 0.0167, then 0.025."
             },
             {
               v: 3,
@@ -3966,7 +3966,7 @@ ICA.addUnit({
             {
               v: 5,
               tol: 0,
-              why: "0.4 is compared with 0.05 ÷ 1 = 0.05 and fails."
+              why: "The last p-value, 0.4, is compared with 0.05 ÷ 1 = 0.05, and it fails."
             }
           ],
           hint2: "Compare the sorted p-values with 0.05 ÷ 5, 0.05 ÷ 4, 0.05 ÷ 3, … and stop at the first failure.",
@@ -3979,22 +3979,22 @@ ICA.addUnit({
           answer: 2,
           tol: 0,
           unit: "results",
-          why: "Bonferroni threshold: 0.05 ÷ 5 = 0.01. Only 0.003 and 0.008 are below it, so 2 remain. (Benjamini–Hochberg would keep 4: 0.035 ≤ 4 × 0.01.)",
+          why: "The Bonferroni threshold is 0.05 ÷ 5 = 0.01. Only 0.003 and 0.008 are below it, so 2 results remain. (Benjamini–Hochberg would keep 4, because 0.035 ≤ 4 × 0.01.)",
           wrongs: [
             {
               v: 4,
               tol: 0,
-              why: "4 is the number below 0.05 with no correction (or the Benjamini–Hochberg count). Bonferroni compares each p with 0.05 ÷ 5 = 0.01."
+              why: "4 is the number below 0.05 with no correction (and also the Benjamini–Hochberg count). Bonferroni compares each p with 0.05 ÷ 5 = 0.01."
             },
             {
               v: 0,
               tol: 0,
-              why: "The Bonferroni threshold is 0.01, not 0.0025 or smaller: two p-values are below it."
+              why: "The Bonferroni threshold is 0.01, not 0.0025 or smaller, and two of the p-values are below it."
             },
             {
               v: 1,
               tol: 0,
-              why: "0.008 is also below 0.01, so two results remain, not one."
+              why: "Don’t forget 0.008, which is also below 0.01. So two results remain."
             }
           ],
           after: 3
@@ -4007,19 +4007,19 @@ ICA.addUnit({
             {
               t: "Benjamini–Hochberg, controlling the false discovery rate",
               ok: true,
-              why: "For screening, a few false alarms on the shortlist are acceptable if most of it is real. BH controls that share and keeps far more power than Bonferroni with 5,000 tests."
+              why: "For a shortlist, a few false alarms are acceptable if most of the genes on it are real. BH controls that share, and with 5,000 tests it keeps far more power than Bonferroni."
             },
             {
               t: "No correction, because every gene is a separate question",
-              why: "With 5,000 tests and α = 0.05, about 250 false alarms would be expected even if no gene mattered."
+              why: "With 5,000 tests and α = 0.05, you’d expect about 250 false alarms even if no gene mattered."
             },
             {
               t: "Bonferroni, so that not a single false alarm can happen",
-              why: "Bonferroni would need p < 0.05 ÷ 5,000 = 0.00001, which costs a lot of power. And it limits the chance of any false alarm to 5%; it doesn’t make false alarms impossible."
+              why: "Bonferroni would need p < 0.05 ÷ 5,000 = 0.00001, which costs a lot of power. It also doesn’t make false alarms impossible. It limits the chance of having any to 5%."
             },
             {
               t: "Test only the genes whose p-values look smallest, and correct for those alone",
-              why: "Choosing which tests to correct after seeing the p-values is a form of p-hacking. The correction must cover every test that was run."
+              why: "It’s a form of p-hacking to look at the p-values first and then choose which tests to correct for. The correction must cover every test that was run."
             }
           ],
           after: 4
@@ -4075,20 +4075,20 @@ ICA.addUnit({
       options: [
         {
           t: "He is right: something must be wrong with the data",
-          why: "Nothing is wrong. A large sample shows the population’s shape more clearly; it doesn’t change it."
+          why: "Carla’s data are fine. A large sample shows the population’s shape more clearly, but it doesn’t change that shape."
         },
         {
           t: "He is right only if the fares were rounded",
-          why: "Rounding has nothing to do with it. The theorem is about means of samples, not the data values."
+          why: "Rounding doesn’t matter here. The theorem is about means of samples, not about the data values."
         },
         {
           t: "The theorem needs at least 10,000 values to work",
-          why: "No number of values makes the data themselves normal. It’s the sample mean whose distribution becomes bell-shaped."
+          why: "You can’t make the data themselves normal by collecting more values. It’s the distribution of the sample mean that becomes bell-shaped."
         },
         {
           t: "The theorem is about sample means, not the data; the fares stay skewed",
           ok: true,
-          why: "The data keep their shape however many you collect. The means of many samples are what become roughly normal."
+          why: "The fares keep their skewed shape, however many she collects. If you took many samples, their means would be roughly normal."
         }
       ]
     },
@@ -4101,19 +4101,19 @@ ICA.addUnit({
         {
           t: "About 2 minutes",
           ok: true,
-          why: "SE = 15 ÷ √225 = 15 ÷ 15 = 1 minute. About 95% of sample means lie within 1.96 SE, roughly 2 minutes."
+          why: "SE = 15 ÷ √225 = 15 ÷ 15 = 1 minute. About 95% of sample means lie within 1.96 SE, which is roughly 2 minutes."
         },
         {
           t: "About 30 minutes",
-          why: "That is 2 SDs, which describes individual journeys. Sample means vary far less: by the SE, 15 ÷ √225 = 1."
+          why: "30 minutes is 2 SDs, and that describes individual journeys. Sample means vary far less. Their SE is 15 ÷ √225 = 1."
         },
         {
           t: "About 1 minute",
-          why: "1 minute is one standard error. About 95% of means lie within 1.96 SE, so about 2 minutes."
+          why: "1 minute is one standard error. About 95% of means lie within 1.96 SE, so within about 2 minutes."
         },
         {
           t: "About 0.13 minutes",
-          why: "That divides by n (15 ÷ 225 × 2) instead of √n. The SE uses the square root: 15 ÷ 15 = 1."
+          why: "You divided by n (15 ÷ 225 × 2) instead of √n. The SE uses the square root: 15 ÷ 15 = 1."
         }
       ]
     },
@@ -4125,20 +4125,20 @@ ICA.addUnit({
       options: [
         {
           t: "Nothing: s ÷ √n is exact for any sample without replacement",
-          why: "Sampling without replacement is close to independent only while the sample is a small part of the population."
+          why: "The formula assumes independent draws. Sampling without replacement is only close to that when the sample is a small part of the population."
         },
         {
           t: "Her sample is 30% of the school, so the formula overstates the error",
           ok: true,
-          why: "OpenIntro’s rule of thumb is a sample of no more than 10% of the population. Beyond that, the usual formulas overstate the error."
+          why: "OpenIntro’s rule of thumb is that a sample should be no more than 10% of the population. Beyond that, the usual formulas overstate the error."
         },
         {
           t: "Her standard error is too small, so her interval is too narrow",
-          why: "It’s the other way round. Covering a big share of a finite population leaves less to be uncertain about."
+          why: "It’s the other way around. When you’ve already covered a big share of a small population, there’s less left to be uncertain about."
         },
         {
           t: "She must use n = 400 in the formula, because that is the population",
-          why: "n is always the sample size. The issue is that 120 is a large share of 400."
+          why: "In this formula, n is always the sample size. The problem is that 120 is a large share of 400."
         }
       ]
     },
@@ -4154,16 +4154,16 @@ ICA.addUnit({
         },
         {
           t: "Estimate 45%, margin 8 points",
-          why: "8 points is the full width of the interval. The margin goes each way from the estimate: 8 ÷ 2 = 4."
+          why: "8 points is the full width of the interval. The margin goes each way from the estimate, so it’s 8 ÷ 2 = 4."
         },
         {
           t: "Estimate 45%, margin 4 points",
           ok: true,
-          why: "The interval is estimate ± margin. The middle of 41 and 49 is 45, and each end is 4 points away."
+          why: "The interval is the estimate ± the margin. The middle of 41 and 49 is 45, and each end is 4 points away from it."
         },
         {
           t: "Estimate 41%, margin 4 points",
-          why: "41% is the lower end. The estimate is the center, 45%."
+          why: "41% is the lower end. The estimate is in the center, at 45%."
         }
       ]
     },
@@ -4175,20 +4175,20 @@ ICA.addUnit({
       options: [
         {
           t: "About 2 g",
-          why: "2 g is the standard error: margin 4.6 ÷ 2.306 ≈ 2. The SD is the SE times √n: 2 × 3 = 6 g."
+          why: "2 g is the standard error, because the margin is 4.6 and 4.6 ÷ 2.306 ≈ 2. The SD is the SE times √n, so 2 × 3 = 6 g."
         },
         {
           t: "About 4.6 g",
-          why: "4.6 g is the margin of error, half the interval’s width. Divide by t* for the SE, then multiply by √9 for the SD."
+          why: "4.6 g is the margin of error, which is half the interval’s width. Divide it by t* to get the SE, and then multiply by √9 to get the SD."
         },
         {
           t: "About 6 g",
           ok: true,
-          why: "Margin = (86.6 − 77.4) ÷ 2 = 4.6. SE = 4.6 ÷ 2.306 ≈ 2. SE = s ÷ √n, so s = 2 × √9 = 6 g."
+          why: "The margin is (86.6 − 77.4) ÷ 2 = 4.6, so the SE is 4.6 ÷ 2.306 ≈ 2. And because SE = s ÷ √n, you get s = 2 × √9 = 6 g."
         },
         {
           t: "About 18 g",
-          why: "That multiplies the SE by n (2 × 9). The SE divides the SD by √n, so going back multiplies by √9 = 3."
+          why: "You multiplied the SE by n (2 × 9). The SE is the SD divided by √n, so to go back, multiply by √9 = 3."
         }
       ]
     },
@@ -4200,20 +4200,20 @@ ICA.addUnit({
       options: [
         {
           t: "800",
-          why: "Doubling n divides the margin by √2 ≈ 1.41, not by 2. To halve it, you need four times as many people."
+          why: "If you double n, you divide the margin by √2 ≈ 1.41, not by 2. To halve the margin, you need four times as many people."
         },
         {
           t: "1,600",
           ok: true,
-          why: "The margin shrinks with √n. Halving it needs √n twice as big, so n four times as big: 4 × 400 = 1,600."
+          why: "The margin shrinks with √n. To halve it, √n has to be twice as big, so n has to be four times as big: 4 × 400 = 1,600."
         },
         {
           t: "200",
-          why: "Fewer people make the margin wider, not narrower."
+          why: "With fewer people, the margin gets wider, not narrower."
         },
         {
           t: "4,000",
-          why: "That is ten times as many. Four times as many (1,600) already halves the margin."
+          why: "4,000 is ten times as many people. Four times as many (1,600) is already enough to halve the margin."
         }
       ]
     },
@@ -4225,20 +4225,20 @@ ICA.addUnit({
       options: [
         {
           t: "0.04",
-          why: "That would be 40 out of 1,000. Here it is 40 out of 5,000."
+          why: "You’d get 0.04 for 40 out of 1,000 shuffles. Here it’s 40 out of 5,000."
         },
         {
           t: "0.992",
-          why: "That is the share of shuffles with a smaller difference. The p-value counts those at least as extreme."
+          why: "You found the share of shuffles with a smaller difference. The p-value counts the ones that are at least as extreme."
         },
         {
           t: "0.008",
           ok: true,
-          why: "p ≈ 40 ÷ 5,000 = 0.008: if the labels didn’t matter, a gap this big would appear in under 1% of shuffles."
+          why: "p ≈ 40 ÷ 5,000 = 0.008. If the labels didn’t matter, a gap this big would appear in under 1% of the shuffles."
         },
         {
           t: "40%, the number of extreme shuffles as a percentage",
-          why: "40 is a count, not a percentage. Divide by the 5,000 shuffles."
+          why: "40 is a count, not a percentage. Divide it by the 5,000 shuffles."
         }
       ]
     },
@@ -4250,11 +4250,11 @@ ICA.addUnit({
       options: [
         {
           t: "The app has a large effect, because p is so small",
-          why: "A tiny p shows the data fit poorly with “no difference”, not that the difference is big. The interval shows the size."
+          why: "A tiny p tells you that “no difference” doesn’t fit the data well. It doesn’t tell you that the difference is big. For the size, look at the interval."
         },
         {
           t: "The result is probably a false alarm, because the effect is small",
-          why: "With huge samples, power is high and small effects are detected reliably. Small isn’t the same as false."
+          why: "With huge samples, power is high, so a study can reliably detect small effects. An effect can be small and still be real."
         },
         {
           t: "Nothing can be concluded without a one-sided test",
@@ -4263,7 +4263,7 @@ ICA.addUnit({
         {
           t: "A real effect is likely, but it is tiny: 0.2 to 0.4 points",
           ok: true,
-          why: "Report the size and interval with the p-value. Huge samples give high power, so even very small effects reach significance."
+          why: "When you report a p-value, give the size and the interval too. Huge samples give high power, so even very small effects reach significance."
         }
       ]
     },
@@ -4275,20 +4275,20 @@ ICA.addUnit({
       options: [
         {
           t: "9",
-          why: "9 is the gap O − E (45 − 36). The contribution is (O − E)² ÷ E = 81 ÷ 36."
+          why: "9 is the gap O − E (45 − 36). The cell adds (O − E)² ÷ E = 81 ÷ 36."
         },
         {
           t: "2.25",
           ok: true,
-          why: "Expected = 120 × 90 ÷ 300 = 36. Contribution = (45 − 36)² ÷ 36 = 81 ÷ 36 = 2.25."
+          why: "The expected count is 120 × 90 ÷ 300 = 36. So this cell adds (45 − 36)² ÷ 36 = 81 ÷ 36 = 2.25."
         },
         {
           t: "1.8",
-          why: "That divides by the observed count (81 ÷ 45). Chi-square divides by the expected count, 36."
+          why: "You divided by the observed count (81 ÷ 45). Chi-square divides by the expected count, 36."
         },
         {
           t: "0.25",
-          why: "That divides the gap by E without squaring it (9 ÷ 36). Each gap is squared first."
+          why: "You divided the gap by E without squaring it (9 ÷ 36). Square the gap first."
         }
       ]
     },
@@ -4301,19 +4301,19 @@ ICA.addUnit({
         {
           t: "Predicting about 260 sales on a 20 °C day",
           ok: true,
-          why: "−40 + 15 × 20 = 260, and 20 °C is inside the range of the data, where predictions are most trustworthy."
+          why: "The line predicts −40 + 15 × 20 = 260. And 20 °C is inside the range of the data, where you can trust predictions most."
         },
         {
           t: "Predicting −10 sales on a 2 °C day",
-          why: "2 °C is outside the data (extrapolation), and negative sales are impossible. The line can’t be trusted there."
+          why: "2 °C is outside the data (extrapolation), and you can’t have negative sales. So don’t trust the line there."
         },
         {
           t: "Saying a 1 °C rise causes 15 more sales",
-          why: "The slope describes how sales change with temperature in these data. Cause needs a study design that rules out other factors."
+          why: "The slope describes how sales change with temperature in these data. To show a cause, you’d need a study design that rules out other factors."
         },
         {
           t: "Saying the kiosk sells −40 ice creams at 0 °C",
-          why: "The intercept is an anchor for the line. 0 °C is outside the data, and negative sales can’t happen."
+          why: "The intercept only fixes the position of the line. 0 °C is outside the data, and negative sales can’t happen."
         }
       ]
     },
@@ -4325,20 +4325,20 @@ ICA.addUnit({
       options: [
         {
           t: "A type II error, because something was missed",
-          why: "A type II error fails to reject a false H₀, such as letting real spam through. Here a true H₀ was rejected."
+          why: "In a type II error, a false H₀ isn’t rejected. This would happen if the filter let real spam through. Here a true H₀ was rejected."
         },
         {
           t: "A type I error: a true H₀ was rejected, a false alarm",
           ok: true,
-          why: "The email really was genuine (H₀ true), but the filter rejected that. That is a false alarm."
+          why: "The email really was genuine, so H₀ was true, but the filter rejected it. This is a false alarm."
         },
         {
           t: "No error, because filters are allowed to be cautious",
-          why: "Whatever the reason, rejecting a true H₀ is a type I error."
+          why: "It doesn’t matter why the filter did it. If it rejects a true H₀, it makes a type I error."
         },
         {
           t: "A power failure, because the filter lacked data",
-          why: "Power is about detecting real effects. Flagging a genuine email is a false alarm, a type I error."
+          why: "Power is about detecting real effects. When a genuine email is flagged, it’s a false alarm, a type I error."
         }
       ]
     },
@@ -4350,20 +4350,20 @@ ICA.addUnit({
       options: [
         {
           t: "Holm keeps 1 result; Benjamini–Hochberg keeps 4",
-          why: "1 is plain Bonferroni (only 0.004 < 0.05 ÷ 6 ≈ 0.0083). Holm loosens the threshold at each step: 0.009 < 0.05 ÷ 5 and 0.011 < 0.05 ÷ 4 pass too."
+          why: "Plain Bonferroni keeps 1 (only 0.004 < 0.05 ÷ 6 ≈ 0.0083). With Holm, the threshold gets looser at each step, so 0.009 < 0.05 ÷ 5 and 0.011 < 0.05 ÷ 4 pass too."
         },
         {
           t: "Holm keeps 3 results; Benjamini–Hochberg keeps 4",
           ok: true,
-          why: "Holm: 0.004 < 0.0083, 0.009 < 0.01, 0.011 < 0.0125, then 0.03 > 0.0167, so stop at 3. BH: 0.03 ≤ 4 × 0.05 ÷ 6 ≈ 0.033, so ranks 1 to 4."
+          why: "For Holm, 0.004 < 0.0083, 0.009 < 0.01 and 0.011 < 0.0125 pass, but 0.03 > 0.0167, so it stops at 3. For BH, 0.03 ≤ 4 × 0.05 ÷ 6 ≈ 0.033, so ranks 1 to 4 count."
         },
         {
           t: "Holm keeps 4 results; Benjamini–Hochberg keeps 3",
-          why: "This swaps them. BH controls the false discovery rate, which is less strict than Holm’s family-wise control, so BH never keeps fewer."
+          why: "You have the two methods the wrong way around. BH controls the false discovery rate, which is less strict than Holm’s family-wise control, so BH never keeps fewer results."
         },
         {
           t: "Both keep 3 results, because both control false alarms",
-          why: "They control different things. Holm controls the chance of any false alarm; BH controls the expected share of false discoveries, and keeps 4 here."
+          why: "The two methods control different things. Holm controls the chance of any false alarm. BH controls the expected share of false discoveries, and it keeps 4 here."
         }
       ]
     }
@@ -5301,19 +5301,19 @@ ICA.addUnit({
         {
           t: "How a statistic, such as the mean, varies across samples",
           ok: true,
-          why: "It is the distribution of the statistic across all possible samples of the same size."
+          why: "Imagine taking every possible sample of the same size and calculating the statistic for each one. The sampling distribution shows how those results are spread."
         },
         {
           t: "The distribution of the individual values in your one sample",
-          why: "That’s the data (one sample’s distribution), not the sampling distribution."
+          why: "The values in your sample are the data (one sample’s distribution). A sampling distribution shows how a statistic varies."
         },
         {
           t: "The list of people a sample is drawn from",
-          why: "That’s a [[sampling-frame|sampling frame]], a different idea."
+          why: "The list you draw a sample from is called a [[sampling-frame|sampling frame]]."
         },
         {
           t: "A normal curve fitted to the data",
-          why: "A sampling distribution is about statistics across samples, and it isn’t always normal."
+          why: "A sampling distribution is about statistics from many samples, and it isn’t always normal."
         }
       ]
     },
@@ -5326,19 +5326,19 @@ ICA.addUnit({
         {
           t: "0.025",
           ok: true,
-          why: "√(p × (1 − p) ÷ n) = √(0.5 × 0.5 ÷ 400) = √0.000625 = 0.025, or 2.5 percentage points."
+          why: "The formula is √(p × (1 − p) ÷ n), so you get √(0.5 × 0.5 ÷ 400) = √0.000625 = 0.025, or 2.5 percentage points."
         },
         {
           t: "0.000625",
-          why: "That is p × (1 − p) ÷ n before the square root. Take the square root: 0.025."
+          why: "You calculated p × (1 − p) ÷ n but didn’t take the square root yet. The root is 0.025."
         },
         {
           t: "0.00125",
-          why: "That divides 0.5 by 400. The formula is the square root of p × (1 − p) ÷ n."
+          why: "You divided 0.5 by 400. The formula is the square root of p × (1 − p) ÷ n."
         },
         {
           t: "0.05",
-          why: "0.05 is the SE for n = 100. With four times as many people, the SE halves to 0.025."
+          why: "0.05 is the SE for n = 100. With four times as many people, the SE is half of that, 0.025."
         }
       ]
     },
@@ -5351,19 +5351,19 @@ ICA.addUnit({
         {
           t: "Samples of 5 are too small for the CLT to give a bell shape here",
           ok: true,
-          why: "The CLT is a large-sample result; the more skewed the population, the larger n must be."
+          why: "The CLT is about large samples. The more skewed the population is, the larger n has to be."
         },
         {
           t: "He needs to simulate more than 5,000 averages",
-          why: "More simulated samples make a smoother picture of the same skewed sampling distribution. The fix is a larger sample size per average."
+          why: "If he simulates more averages, he gets a smoother picture of the same skewed distribution. He needs more houses in each average instead."
         },
         {
           t: "The central limit theorem doesn’t apply to prices",
-          why: "It applies to any population with finite spread; it just needs a larger n here."
+          why: "The theorem applies to any population with finite spread, so it applies to prices too. It just needs a larger n here."
         },
         {
           t: "His simulation must have a mistake, because averages are always normal",
-          why: "Averages of small samples from skewed populations are skewed too, as the waiting-time example showed."
+          why: "When the population is skewed, averages of small samples are skewed too. You saw this in the waiting-time example."
         }
       ]
     },
@@ -5376,19 +5376,19 @@ ICA.addUnit({
         {
           t: "100",
           ok: true,
-          why: "The SE shrinks with √n. Halving it needs √n twice as big, so n four times as big: 4 × 25 = 100."
+          why: "The SE shrinks with √n. To halve it, √n has to be twice as big, so n has to be four times as big: 4 × 25 = 100."
         },
         {
           t: "50",
-          why: "Doubling n divides the SE by √2 ≈ 1.41, giving about 2.1. To halve it you need four times as many people."
+          why: "If you double n, you divide the SE by √2 ≈ 1.41, which gives about 2.1. To halve it, you need four times as many people."
         },
         {
           t: "12.5",
-          why: "Fewer people make the SE bigger, not smaller."
+          why: "With fewer people, the SE gets bigger, not smaller."
         },
         {
           t: "625",
-          why: "That is 25 × 25. Halving the SE needs n × 4, not n × 25."
+          why: "You multiplied 25 × 25. To halve the SE, multiply n by 4, not by 25."
         }
       ]
     },
@@ -5401,19 +5401,19 @@ ICA.addUnit({
         {
           t: "The responses are self-selected, and the CLT doesn’t fix bias",
           ok: true,
-          why: "The sampling distribution may be centered on the wrong value. The CLT describes the spread and shape around the center. A biased selection moves the center, and more responses don’t move it back."
+          why: "The CLT describes the spread and shape around the center. If the people who respond are a biased selection, the center itself is in the wrong place, and more responses don’t move it back."
         },
         {
           t: "8,000 is still too small for the central limit theorem to apply",
-          why: "It is plenty for the CLT. The problem is who chose to respond."
+          why: "8,000 is plenty for the CLT. The problem is who chose to respond."
         },
         {
           t: "Ratings can’t be averaged",
-          why: "Averaging ratings is common and can be informative. The flaw is the self-selected sample."
+          why: "It’s common to average ratings, and the result can be useful. The problem is that the visitors selected themselves."
         },
         {
           t: "Nothing: large samples are always representative",
-          why: "Size doesn’t make a sample representative; the selection method does."
+          why: "A large sample isn’t automatically representative. What matters is how the people were selected."
         }
       ]
     },
@@ -5426,19 +5426,19 @@ ICA.addUnit({
         {
           t: "The number of values in each sample",
           ok: true,
-          why: "n is how many values are averaged together."
+          why: "In this formula, n tells you how many values are averaged together."
         },
         {
           t: "The number of samples you simulate",
-          why: "Simulating more samples sharpens the picture but doesn’t change the standard error."
+          why: "If you simulate more samples, you get a clearer picture, but the standard error doesn’t change."
         },
         {
           t: "The size of the population",
-          why: "The population size barely matters while the sample is a small part of it."
+          why: "The population size barely matters as long as the sample is a small part of it."
         },
         {
           t: "The number of groups compared",
-          why: "That is a different quantity; this formula is for one mean."
+          why: "This formula is for one mean, so it doesn’t involve a number of groups."
         }
       ]
     },
@@ -5455,15 +5455,15 @@ ICA.addUnit({
         },
         {
           t: "200 people is always too few for any survey",
-          why: "200 can be fine for proportions nearer 50%. The problem is the very small proportion."
+          why: "A sample of 200 can be fine for proportions nearer 50%. The problem is that this proportion is very small."
         },
         {
           t: "Proportions never follow the central limit theorem",
-          why: "They do, because a proportion is a mean of 0s and 1s, once np and n(1 − p) are at least about 10."
+          why: "A proportion is a mean of 0s and 1s, so it does follow the theorem, once np and n(1 − p) are at least about 10."
         },
         {
           t: "The population is too large",
-          why: "Population size isn’t the issue; the expected number of “yes” answers is."
+          why: "The size of the population isn’t the problem. Look at how many “yes” answers you’d expect."
         }
       ]
     },
@@ -5476,19 +5476,19 @@ ICA.addUnit({
         {
           t: "One class isn’t a set of independent random draws from the region",
           ok: true,
-          why: "So the formula understates the real uncertainty, and the class may not represent the region. Clustered observations share a teacher and school. Independence and representativeness both fail."
+          why: "Students in one class share a teacher and a school, so they’re clustered, and the class may not represent the region. The formula therefore understates the real uncertainty."
         },
         {
           t: "28 is under 30, so no standard error calculation is possible at all",
-          why: "30 is only a rule of thumb, and small samples can be analyzed. The issue is clustering."
+          why: "30 is only a rule of thumb, and you can analyze small samples too. The problem is that these students are clustered."
         },
         {
           t: "She should use the median instead",
-          why: "Changing the summary doesn’t fix a non-random, clustered sample."
+          why: "The median would still come from the same clustered sample, which wasn’t chosen at random."
         },
         {
           t: "Nothing: any 28 students form a random sample",
-          why: "A whole class chosen as a unit isn’t a random sample of students."
+          why: "Priya took a whole class as one unit, so this isn’t a random sample of students."
         }
       ]
     },
@@ -5501,19 +5501,19 @@ ICA.addUnit({
         {
           t: "Roughly normal, centered on 20, with standard error about 1.41 minutes",
           ok: true,
-          why: "By the central limit theorem, means of 50 independent values are roughly normal, centered on μ = 20, with SE = 10 ÷ √50 ≈ 1.41."
+          why: "By the central limit theorem, means of 50 independent values are roughly normal. They’re centered on μ = 20, with SE = 10 ÷ √50 ≈ 1.41."
         },
         {
           t: "Skewed right like the waits, centered on 20, with SD 10",
-          why: "That describes single waits. Means of 50 are much less spread out (SE 1.41) and close to a bell shape."
+          why: "You described single waits. Means of 50 waits are much less spread out (SE 1.41) and close to a bell shape."
         },
         {
           t: "Roughly normal, centered on 20, with standard error 0.2",
-          why: "0.2 is 10 ÷ 50. The SE divides by √50 ≈ 7.07: about 1.41."
+          why: "You divided 10 by 50. The SE divides by √50 ≈ 7.07, which gives about 1.41."
         },
         {
           t: "Exactly normal, because 50 is more than 30",
-          why: "The CLT gives an approximation. With 50 values from a moderately skewed population it is close to normal, not exactly normal."
+          why: "The CLT gives an approximation. With 50 values from a moderately skewed population, the distribution is close to normal, but not exactly normal."
         }
       ]
     },
@@ -5526,19 +5526,19 @@ ICA.addUnit({
         {
           t: "The SD describes individuals; the SE describes the sample mean",
           ok: true,
-          why: "The SE is how much the sample mean would vary between samples. SE = SD ÷ √n: a measure of the estimate’s precision."
+          why: "The SE tells you how much the sample mean would vary between samples. It’s SD ÷ √n, and it measures how precise the estimate is."
         },
         {
           t: "They are two names for the same thing",
-          why: "They measure different things and differ by a factor of √n."
+          why: "The two measure different things, and one is √n times the other."
         },
         {
           t: "The SE is always larger than the SD",
-          why: "For n > 1 the SE is smaller."
+          why: "The SE is the SD divided by √n, so it’s smaller whenever n > 1."
         },
         {
           t: "The SD is used for proportions, while the SE is used only for means",
-          why: "Both ideas apply to means and proportions."
+          why: "You can use both ideas for means and for proportions."
         }
       ]
     },
@@ -5551,19 +5551,19 @@ ICA.addUnit({
         {
           t: "45.7 to 54.3 minutes",
           ok: true,
-          why: "SE = 8 ÷ √16 = 2; margin = 2.131 × 2 = 4.26; 50 ± 4.26."
+          why: "First, SE = 8 ÷ √16 = 2. The margin is 2.131 × 2 = 4.26, so the interval is 50 ± 4.26."
         },
         {
           t: "46.1 to 53.9 minutes",
-          why: "That uses 1.96 instead of t* (50 ± 3.92). With 15 df the multiplier is 2.131."
+          why: "You used 1.96 instead of t* (50 ± 3.92). With 15 df, the multiplier is 2.131."
         },
         {
           t: "33.0 to 67.0 minutes",
-          why: "That uses the SD instead of the SE (50 ± 2.131 × 8)."
+          why: "You used the SD instead of the SE (50 ± 2.131 × 8)."
         },
         {
           t: "48.0 to 52.0 minutes",
-          why: "That is ± one SE only. Multiply the SE by t*."
+          why: "You went only one SE each way. Multiply the SE by t* first."
         }
       ]
     },
@@ -5576,19 +5576,19 @@ ICA.addUnit({
         {
           t: "SE bars show how precise each average is, not spread",
           ok: true,
-          why: "They don’t show the spread of individuals; the SD is about √n times larger. SE bars shrink as n grows, even though individuals vary as much as ever."
+          why: "To see how much individuals vary, look at the SD, which is about √n times larger. SE bars get shorter as n grows, even though the individuals vary as much as ever."
         },
         {
           t: "The reader is right: short bars mean similar individuals",
-          why: "That would be true for SD bars, not SE bars."
+          why: "Short SD bars would mean that the individuals are similar, but these are SE bars."
         },
         {
           t: "SE bars are 95% confidence intervals",
-          why: "± 1 SE gives only about 68% coverage for a normal sampling distribution. A 95% interval is about ± 2 SE."
+          why: "For a normal sampling distribution, ± 1 SE covers only about 68%. A 95% interval is about ± 2 SE."
         },
         {
           t: "Error bars always show the range of the data",
-          why: "Error bars can show the SD, SE or a CI; the caption must say which."
+          why: "Error bars can show the SD, the SE or a CI, so the caption must say which one it is."
         }
       ]
     },
@@ -5601,15 +5601,15 @@ ICA.addUnit({
         {
           t: "Because the SD is estimated from the sample",
           ok: true,
-          why: "This adds uncertainty that the heavier-tailed t distribution allows for. With s in place of σ, a 1.96 interval would capture the truth less than 95% of the time."
+          why: "The estimated SD adds uncertainty, and the t distribution allows for it with its heavier tails. If you used s in place of σ with 1.96, the interval would capture the truth less than 95% of the time."
         },
         {
           t: "Because small samples are always biased",
-          why: "Small samples are imprecise, not necessarily biased. t deals with the estimated SD."
+          why: "Small samples are imprecise, but they aren’t necessarily biased. We use t for a different reason."
         },
         {
           t: "Because the population must be skewed",
-          why: "t is used even for normal populations when σ is unknown."
+          why: "You use t even for normal populations when you don’t know σ."
         },
         {
           t: "Because t makes intervals narrower and so more precise",
@@ -5626,19 +5626,19 @@ ICA.addUnit({
         {
           t: "Both can be right: intervals move from sample to sample, and each comes from a method that catches the true mean about 95% of the time",
           ok: true,
-          why: "Different samples give different centers and widths. The true mean doesn’t move; each interval either contains it or not, and 95% of such intervals do."
+          why: "Different samples give different centers and widths. The true mean doesn’t move. Each interval either contains it or doesn’t, and 95% of such intervals do."
         },
         {
           t: "The councillor is right: two correct 95% intervals must be identical",
-          why: "Each sample gives its own estimate and its own SE, so the intervals differ even when both methods are done correctly."
+          why: "Each sample gives its own estimate and its own SE. So the intervals differ even when both surveys are done correctly."
         },
         {
           t: "The second survey is wrong, because its interval is wider",
-          why: "A wider interval can come from more spread in that sample or fewer people. Width alone doesn’t make it wrong."
+          why: "An interval can be wider because that sample was more spread out or had fewer people. This alone doesn’t make it wrong."
         },
         {
           t: "The true mean must be 30 to 34, where they overlap",
-          why: "The overlap isn’t a 95% interval for anything. Combining two surveys properly needs both samples’ data."
+          why: "The overlap isn’t a 95% interval for anything. To combine two surveys properly, you need the data from both samples."
         }
       ]
     },
@@ -5651,19 +5651,19 @@ ICA.addUnit({
         {
           t: "It gets wider",
           ok: true,
-          why: "A larger multiplier is needed to capture the truth more often."
+          why: "To capture the truth more often, you need a larger multiplier."
         },
         {
           t: "It gets narrower",
-          why: "Narrower intervals capture the truth less often, which would mean lower confidence."
+          why: "A narrower interval captures the truth less often, so it would have a lower confidence level."
         },
         {
           t: "It stays the same",
-          why: "The multiplier changes with the confidence level, so the width does."
+          why: "The multiplier changes with the confidence level, so the width changes too."
         },
         {
           t: "It moves to a different center",
-          why: "The center is still the sample estimate; only the width changes."
+          why: "The center is still the sample estimate. Only the width changes."
         }
       ]
     },
@@ -5676,19 +5676,19 @@ ICA.addUnit({
         {
           t: "19",
           ok: true,
-          why: "df = n − 1 = 19."
+          why: "For one mean, df = n − 1, so 20 − 1 = 19."
         },
         {
           t: "20",
-          why: "One degree of freedom is used up by estimating the mean."
+          why: "Estimating the mean uses up one degree of freedom."
         },
         {
           t: "18",
-          why: "n − 2 is for a regression slope, not one mean."
+          why: "You’d use n − 2 for a regression slope, not for one mean."
         },
         {
           t: "40",
-          why: "That doubles n. For one mean, df = n − 1 = 19."
+          why: "You doubled n. For one mean, df = n − 1 = 19."
         }
       ]
     },
@@ -5701,19 +5701,19 @@ ICA.addUnit({
         {
           t: "Whether the 8% who answered differ from those who didn’t",
           ok: true,
-          why: "The margin covers only sampling error. Nonresponse bias is a separate problem that formulas can’t fix."
+          why: "The margin covers only sampling error. Nonresponse bias is a separate problem, and formulas can’t fix it."
         },
         {
           t: "Chance differences between random samples",
-          why: "That is exactly what the margin of error does account for."
+          why: "The margin of error does account for these chance differences."
         },
         {
           t: "The sample size",
-          why: "The sample size is built into the margin: about 1.96 × √(0.45 × 0.55 ÷ 1,000)."
+          why: "The sample size is already part of the margin, which is about 1.96 × √(0.45 × 0.55 ÷ 1,000)."
         },
         {
           t: "The 95% confidence level",
-          why: "The ± 3 is calculated at that level; it is part of the margin."
+          why: "The ± 3 was calculated for that confidence level, so it’s already included."
         }
       ]
     },
@@ -5726,19 +5726,19 @@ ICA.addUnit({
         {
           t: "CONFIDENCE uses the normal multiplier 1.96, not t*, so the margin is too narrow for a small sample with an estimated SD",
           ok: true,
-          why: "For 11 df the right multiplier is 2.201; TINV(0.05,11) × SE gives 3.75."
+          why: "For 11 df, the right multiplier is 2.201, and TINV(0.05,11) × SE gives 3.75."
         },
         {
           t: "Numbers rounds the weights",
-          why: "Rounding isn’t the cause; the multiplier is."
+          why: "Rounding doesn’t cause this. The two results use different multipliers."
         },
         {
           t: "CONFIDENCE gives a 90% interval",
-          why: "It gives a 95% interval with alpha 0.05, but based on the normal curve."
+          why: "With alpha 0.05, CONFIDENCE gives a 95% interval, but it’s based on the normal curve."
         },
         {
           t: "Numbers divides by n instead of √n",
-          why: "It divides by √n correctly; the difference is 1.96 versus 2.201."
+          why: "Numbers does divide by √n. The difference comes from using 1.96 instead of 2.201."
         }
       ]
     },
@@ -5751,19 +5751,19 @@ ICA.addUnit({
         {
           t: "The mean yield differs with and without the fertilizer",
           ok: true,
-          why: "The alternative is what you conclude if H₀ (no difference) is rejected."
+          why: "The alternative is what you conclude if you reject H₀, which says there’s no difference."
         },
         {
           t: "The fertilizer makes no difference to the mean yield of the crop",
-          why: "That is the null hypothesis."
+          why: "“No difference” is the null hypothesis."
         },
         {
           t: "The p-value is below 0.05",
-          why: "That is a decision rule, not a hypothesis about the population."
+          why: "“p below 0.05” is a rule for making a decision. A hypothesis says something about the population."
         },
         {
           t: "The two sample means in the experiment are different",
-          why: "Sample means almost always differ a little. Hypotheses are about population means."
+          why: "Two sample means almost always differ a little. A hypothesis is about the population means."
         }
       ]
     },
@@ -5776,19 +5776,19 @@ ICA.addUnit({
         {
           t: "To see what differences arise when labels don’t matter",
           ok: true,
-          why: "The null hypothesis claims the labels don’t matter. Shuffling builds the null distribution of the test statistic."
+          why: "The null hypothesis claims that the labels don’t matter. By shuffling them, you build the null distribution of the test statistic."
         },
         {
           t: "To make the groups more equal in size",
-          why: "The group sizes stay the same in each shuffle."
+          why: "The groups keep the same sizes in every shuffle."
         },
         {
           t: "To remove outliers",
-          why: "Shuffling keeps every value; it only reassigns labels."
+          why: "Shuffling keeps every value and only gives out the labels again."
         },
         {
           t: "To estimate the size of the effect more precisely than a t-test",
-          why: "The observed difference is the estimate; shuffling shows what chance alone produces."
+          why: "The estimate of the effect is the difference you observed. Shuffling shows what chance alone can produce."
         }
       ]
     },
@@ -5801,19 +5801,19 @@ ICA.addUnit({
         {
           t: "A paired t-test on each runner’s difference in time",
           ok: true,
-          why: "Each runner is measured twice, so the differences remove runner-to-runner variation."
+          why: "Each runner is measured twice. When you use the differences, it no longer matters that some runners are faster than others."
         },
         {
           t: "A Welch two-sample t-test",
-          why: "That treats the times as two independent groups, ignoring that the same runners appear in both."
+          why: "Welch’s test treats the times as two independent groups. It ignores that the same runners are in both."
         },
         {
           t: "A chi-square test",
-          why: "Times are numbers, not categories in a table of counts."
+          why: "Dmitri’s times are numbers. A chi-square test needs counts of categories in a table."
         },
         {
           t: "A one-sample t-test of all 30 times against 0",
-          why: "That asks whether times differ from zero, which is meaningless here."
+          why: "This test asks whether the times differ from zero, and of course every running time does."
         }
       ]
     },
@@ -5826,19 +5826,19 @@ ICA.addUnit({
         {
           t: "SciPy’s default is the pooled (equal-variance) test; R’s default is Welch’s",
           ok: true,
-          why: "Adding equal_var=False in SciPy (or var.equal = TRUE in R) makes them match."
+          why: "If you add equal_var=False in SciPy (or var.equal = TRUE in R), the results match."
         },
         {
           t: "One of the programs has a bug",
-          why: "Both are correct; they run different versions of the test by default."
+          why: "Both programs are correct. They just run different versions of the test by default."
         },
         {
           t: "R always gives one-sided p-values",
-          why: "R’s default is two-sided, like SciPy’s."
+          why: "R’s default is two-sided, and so is SciPy’s."
         },
         {
           t: "Python rounds the data",
-          why: "Rounding isn’t the cause; the variance assumption is."
+          why: "Rounding doesn’t cause this. The two tests make different assumptions about the variances."
         }
       ]
     },
@@ -5851,19 +5851,19 @@ ICA.addUnit({
         {
           t: "It is above 0.05, because the 95% interval includes 0",
           ok: true,
-          why: "A two-sided test at α = 0.05 rejects exactly when the 95% interval excludes the null value."
+          why: "A two-sided test at α = 0.05 rejects the null value whenever the 95% interval doesn’t include it, and only then."
         },
         {
           t: "It is below 0.05, because the estimate of 1.8 points is positive",
-          why: "A positive estimate isn’t enough; the interval still includes zero."
+          why: "It isn’t enough that the estimate is positive. The interval still includes zero."
         },
         {
           t: "It is exactly 0.05",
-          why: "That would happen only if one end of the interval were exactly 0."
+          why: "You’d get 0.05 only if one end of the interval were exactly 0."
         },
         {
           t: "Nothing: intervals and tests are unrelated",
-          why: "They come from the same calculation and always agree in this way."
+          why: "The interval and the test come from the same calculation, so they always agree in this way."
         }
       ]
     },
@@ -5876,19 +5876,19 @@ ICA.addUnit({
         {
           t: "2.0",
           ok: true,
-          why: "t = difference ÷ SE = 3.0 ÷ 1.5 = 2.0."
+          why: "Divide the difference by the SE: t = 3.0 ÷ 1.5 = 2.0."
         },
         {
           t: "4.5",
-          why: "That multiplies rather than divides."
+          why: "You multiplied, but t is the difference divided by the SE."
         },
         {
           t: "0.5",
-          why: "That divides the SE by the difference, the wrong way round."
+          why: "You divided the SE by the difference, but it has to be the other way around."
         },
         {
           t: "1.5",
-          why: "That subtracts the SE from the difference."
+          why: "You subtracted the SE from the difference. Divide instead."
         }
       ]
     },
@@ -5901,19 +5901,19 @@ ICA.addUnit({
         {
           t: "About 2.11",
           ok: true,
-          why: "SE = 3.0 ÷ √10 = 0.949, and t = 2.0 ÷ 0.949 = 2.11, with df = 9. A paired test is a one-sample test on the changes."
+          why: "A paired test is a one-sample test on the changes. SE = 3.0 ÷ √10 = 0.949, so t = 2.0 ÷ 0.949 = 2.11, with df = 9."
         },
         {
           t: "About 0.67",
-          why: "That divides 2.0 by the SD of the changes (3.0). Divide by the standard error, 3.0 ÷ √10."
+          why: "You divided 2.0 by the SD of the changes (3.0). Divide by the standard error, 3.0 ÷ √10."
         },
         {
           t: "About 6.67",
-          why: "That divides 2.0 by 0.3 (3.0 ÷ 10). The SE divides by √10 ≈ 3.16, not by 10."
+          why: "You divided 2.0 by 0.3 (3.0 ÷ 10). For the SE, divide by √10 ≈ 3.16, not by 10."
         },
         {
           t: "About 0.21",
-          why: "That divides 2.0 by 9.49 (3.0 × √10). The SE divides the SD by √n."
+          why: "You divided 2.0 by 9.49 (3.0 × √10). For the SE, divide the SD by √n."
         }
       ]
     },
@@ -5926,19 +5926,19 @@ ICA.addUnit({
         {
           t: "A number measuring how far the data are from H₀",
           ok: true,
-          why: "It is calculated from the data and compared with what the null hypothesis predicts. Examples: a difference in means, t, or χ²."
+          why: "You calculate it from the data and compare it with what the null hypothesis predicts. A difference in means, t and χ² are all examples."
         },
         {
           t: "The probability that the null hypothesis is true",
-          why: "No test statistic gives that; and the p-value isn’t that either."
+          why: "No test statistic can tell you this, and the p-value can’t either."
         },
         {
           t: "The significance level chosen before the study",
-          why: "That is α, a threshold fixed in advance, not something calculated from the data."
+          why: "The significance level is α. You choose it in advance and don’t calculate it from the data."
         },
         {
           t: "The number of people or observations in the study",
-          why: "Sample size affects the statistic but isn’t the statistic."
+          why: "The sample size affects the test statistic, but it isn’t the statistic itself."
         }
       ]
     },
@@ -5951,19 +5951,19 @@ ICA.addUnit({
         {
           t: "One household can dominate a t-test of means in small samples",
           ok: true,
-          why: "Consider a permutation test, a log scale or comparing medians, and report what you did. t-tests compare means and rely on a roughly normal sampling distribution. One huge value can break this in small samples."
+          why: "A t-test compares means and needs a roughly normal sampling distribution. In a small sample, one huge value can break this. Consider a permutation test, a log scale or comparing medians, and report what you did."
         },
         {
           t: "Delete the extreme household and then run the t-test as planned",
-          why: "Deleting real data to get a cleaner result is not justified without a reason, and should always be reported."
+          why: "You shouldn’t delete real data just to get a cleaner result. You’d need a good reason, and you should always report it."
         },
         {
           t: "Use a paired t-test instead",
-          why: "The households aren’t paired, so a paired test would be wrong."
+          why: "The households don’t come in pairs, so a paired test would be wrong."
         },
         {
           t: "Nothing: t-tests are unaffected by outliers",
-          why: "Means and SDs are strongly affected by extreme values, especially in small samples."
+          why: "Extreme values have a strong effect on means and SDs, especially in small samples."
         }
       ]
     },
@@ -5976,19 +5976,19 @@ ICA.addUnit({
         {
           t: "Row total × column total ÷ grand total",
           ok: true,
-          why: "That gives the count the cell would have if the row and column variables were unrelated."
+          why: "This gives you the count you’d expect in the cell if the row and column variables were unrelated."
         },
         {
           t: "Grand total ÷ number of cells",
-          why: "That assumes all cells are equally likely, which independence doesn’t imply."
+          why: "With this formula, every cell would have the same expected count, and independence doesn’t mean that."
         },
         {
           t: "The observed count minus the row total",
-          why: "That has no meaning in the test."
+          why: "This number doesn’t mean anything in the test."
         },
         {
           t: "Row total ÷ number of columns",
-          why: "That splits each row evenly, ignoring how the column totals differ."
+          why: "You’d be splitting each row evenly, but the column totals can be different."
         }
       ]
     },
@@ -6001,19 +6001,19 @@ ICA.addUnit({
         {
           t: "6",
           ok: true,
-          why: "(3 − 1) × (4 − 1) = 2 × 3 = 6."
+          why: "For a two-way table, multiply (r − 1) by (c − 1): (3 − 1) × (4 − 1) = 2 × 3 = 6."
         },
         {
           t: "12",
-          why: "That is the number of cells, not the degrees of freedom."
+          why: "12 is the number of cells, not the degrees of freedom."
         },
         {
           t: "11",
-          why: "Cells minus one applies to a goodness-of-fit test with 12 categories, not to a two-way table."
+          why: "You took the number of cells minus one. This works for a goodness-of-fit test with 12 categories, but not for a two-way table."
         },
         {
           t: "7",
-          why: "That adds the rows and columns (3 + 4). The df multiply: (r − 1)(c − 1)."
+          why: "You added the rows and columns (3 + 4). For the df, multiply (r − 1)(c − 1)."
         }
       ]
     },
@@ -6026,19 +6026,19 @@ ICA.addUnit({
         {
           t: "χ² must be calculated from counts, not percentages",
           ok: true,
-          why: "Percentages hide the sample size, so the p-value is meaningless. The same percentages from 30 or 3,000 people give very different evidence; only counts carry that."
+          why: "Percentages hide the sample size, so the p-value is meaningless. The same percentages could come from 30 people or 3,000, and that’s very different evidence."
         },
         {
           t: "Nothing: percentages and counts give the same p-value",
-          why: "They don’t: χ² grows with the number of observations, which percentages remove."
+          why: "They give different p-values. χ² grows with the number of observations, and percentages don’t show that number."
         },
         {
           t: "She should use column percentages instead",
-          why: "Any kind of percentage has the same problem."
+          why: "You’d have the same problem with any kind of percentage."
         },
         {
           t: "CHISQ.TEST only works on 2 × 2 tables",
-          why: "It works on tables of any size."
+          why: "CHISQ.TEST works on tables of any size."
         }
       ]
     },
@@ -6051,19 +6051,19 @@ ICA.addUnit({
         {
           t: "30",
           ok: true,
-          why: "120 × 50 ÷ 200 = 30."
+          why: "Multiply the two totals and divide by the number of people: 120 × 50 ÷ 200 = 30."
         },
         {
           t: "25",
-          why: "That splits the 50 evenly between two groups, ignoring that students are 60% of the sample."
+          why: "You split the 50 evenly between two groups, but students are 60% of the sample."
         },
         {
           t: "60",
-          why: "That is 50% of 120; but only 25% of everyone (50 of 200) prefers the evening session."
+          why: "You took 50% of 120. But the 50 is a number of people, and 50 out of 200 is only 25%."
         },
         {
           t: "50",
-          why: "That is everyone who prefers the evening session, students or not."
+          why: "50 is everyone who prefers the evening session, whether they’re students or not."
         }
       ]
     },
@@ -6076,19 +6076,19 @@ ICA.addUnit({
         {
           t: "Each extra square meter goes with about 12 units more rent, on average",
           ok: true,
-          why: "In these data, predicted monthly rent is about 12 units higher per square meter. The slope is the average change in predicted y per unit of x, in context and with units."
+          why: "The slope is the average change in predicted y for each unit of x. In these data, the predicted monthly rent is about 12 units higher per square meter."
         },
         {
           t: "Every apartment’s rent is exactly 12 units higher for each extra square meter",
-          why: "The slope is an average trend; individual apartments scatter around the line."
+          why: "The slope is an average trend, and individual apartments are scattered around the line."
         },
         {
           t: "Adding a square meter to an apartment will raise its rent by 12",
-          why: "That is a causal claim; the data describe apartments as they are, not the effect of extending one."
+          why: "This sentence claims a cause. The data describe apartments as they are, not what happens when you extend one."
         },
         {
           t: "Rent is 12 times the apartment’s size",
-          why: "That ignores the intercept: predicted rent = a + 12 × size."
+          why: "You left out the intercept. The predicted rent is a + 12 × size."
         }
       ]
     },
@@ -6101,19 +6101,19 @@ ICA.addUnit({
         {
           t: "The observed value minus the value predicted by the line",
           ok: true,
-          why: "Positive residuals lie above the line; negative ones below."
+          why: "Residuals are positive for points above the line and negative for points below it."
         },
         {
           t: "The slope of the line",
-          why: "The slope is a single number for the whole line; each point has its own residual."
+          why: "The whole line has only one slope, but each point has its own residual."
         },
         {
           t: "The value of y when x is zero",
-          why: "That is the intercept."
+          why: "The value of y when x is zero is the intercept."
         },
         {
           t: "The part of the data left out of the analysis",
-          why: "Residuals come from every point used to fit the line."
+          why: "Every point used to fit the line has a residual, so no data are left out."
         }
       ]
     },
@@ -6126,19 +6126,19 @@ ICA.addUnit({
         {
           t: "0.49",
           ok: true,
-          why: "For one predictor, R² = r² = (−0.7)² = 0.49."
+          why: "With one predictor, R² = r² = (−0.7)² = 0.49."
         },
         {
           t: "−0.49",
-          why: "A square can’t be negative; R² is between 0 and 1."
+          why: "The square of a number can’t be negative, and R² is always between 0 and 1."
         },
         {
           t: "0.7",
-          why: "That is |r|, not r²."
+          why: "You took away the minus sign, which gives |r|. You still need to square it."
         },
         {
           t: "−0.7",
-          why: "That is r itself."
+          why: "−0.7 is r itself. Square it to get R²."
         }
       ]
     },
@@ -6151,19 +6151,19 @@ ICA.addUnit({
         {
           t: "Extrapolation: the line describes ages 2 to 10 and growth stops in adulthood",
           ok: true,
-          why: "Nothing in the data supports continuing the pattern far beyond the measured range."
+          why: "The data don’t support continuing the pattern far beyond the ages that were measured."
         },
         {
           t: "The slope was calculated wrongly",
-          why: "The slope may be right for ages 2 to 10; the error is using it far outside that range."
+          why: "The slope may be right for ages 2 to 10. The mistake is using it far outside that range."
         },
         {
           t: "R² must have been low",
-          why: "R² could be very high over ages 2 to 10; a good fit inside the range doesn’t justify extrapolation."
+          why: "R² could be very high for ages 2 to 10. Even if the line fits well there, that doesn’t justify using it at age 40."
         },
         {
           t: "She should have used the intercept",
-          why: "The intercept is part of the same line and doesn’t solve the problem."
+          why: "The intercept is part of the same line, so it doesn’t solve the problem."
         }
       ]
     },
@@ -6176,19 +6176,19 @@ ICA.addUnit({
         {
           t: "The slope is clearly not zero, but the design can’t show cause",
           ok: true,
-          why: "Health, stress or work might affect both sleep and wellbeing. A small p-value says an association this strong would be surprising if there were none; it says nothing about which way, or whether a confounder explains it."
+          why: "If there were no association, a result like this would be surprising. But the p-value can’t tell you which way it works, or whether a confounder such as health, stress or work affects both sleep and wellbeing."
         },
         {
           t: "The headline is justified because p is so small",
-          why: "p measures surprise under H₀, not cause."
+          why: "The p-value measures how surprising the data would be under H₀. It doesn’t show what causes what."
         },
         {
           t: "The result is meaningless because R² wasn’t given in the report",
-          why: "R² would help describe the fit, but the main problem is the causal leap."
+          why: "R² would help to describe the fit, but the main problem is that the headline claims a cause."
         },
         {
           t: "The slope must be wrong because 0.4 is small",
-          why: "A small slope can be real; size and cause are separate questions."
+          why: "A small slope can still be real. And the size of an effect doesn’t tell you what caused it."
         }
       ]
     },
@@ -6201,19 +6201,19 @@ ICA.addUnit({
         {
           t: "Rejecting a true null hypothesis",
           ok: true,
-          why: "It is a false alarm. Its probability, when H₀ is true, is α."
+          why: "A type I error is a false alarm. When H₀ is true, its probability is α."
         },
         {
           t: "Failing to reject a false null hypothesis",
-          why: "That is a type II error, a miss."
+          why: "Failing to reject a false null hypothesis is a type II error, or a miss."
         },
         {
           t: "A mistake in typing the data",
-          why: "Data-entry errors are a real problem, but not what the term means."
+          why: "Typing mistakes are a real problem in data, but “type I error” doesn’t mean this."
         },
         {
           t: "Using the wrong test",
-          why: "That is a different kind of mistake."
+          why: "Choosing the wrong test is a different kind of mistake."
         }
       ]
     },
@@ -6226,19 +6226,19 @@ ICA.addUnit({
         {
           t: "The chance of detecting a real effect of a given size",
           ok: true,
-          why: "Power = 1 − β, the chance of avoiding a type II error."
+          why: "Power is 1 − β, the chance of avoiding a type II error."
         },
         {
           t: "The probability that the null hypothesis is true in the study",
-          why: "No test gives that directly."
+          why: "No test can tell you this directly."
         },
         {
           t: "How large the effect is",
-          why: "That is the effect size, which is one input to power."
+          why: "You’re thinking of the effect size. It’s one of the things that power depends on."
         },
         {
           t: "The p-value of a significant result",
-          why: "Power is a property of the study design, not of one result."
+          why: "Power belongs to the design of a study, not to one result."
         }
       ]
     },
@@ -6251,19 +6251,19 @@ ICA.addUnit({
         {
           t: "0.00625",
           ok: true,
-          why: "0.05 ÷ 8 = 0.00625."
+          why: "Divide α by the number of tests: 0.05 ÷ 8 = 0.00625."
         },
         {
           t: "0.4",
-          why: "That multiplies by 8 instead of dividing."
+          why: "You multiplied by 8 instead of dividing."
         },
         {
           t: "0.05",
-          why: "That is the uncorrected threshold."
+          why: "0.05 is the threshold without any correction."
         },
         {
           t: "0.0125",
-          why: "That divides by 4, not by the 8 comparisons."
+          why: "You divided by 4, but there are 8 comparisons."
         }
       ]
     },
@@ -6276,15 +6276,15 @@ ICA.addUnit({
         {
           t: "The result is inconclusive, since power is low",
           ok: true,
-          why: "With so few people, power to detect a moderate effect is low, so look at the confidence interval. Not significant means not shown, not shown false; a small study can easily miss a real effect."
+          why: "With so few people, a study has low power to detect a moderate effect and can easily miss a real one. “Not significant” means the effect wasn’t shown. It doesn’t mean it was shown to be false. Look at the confidence interval too."
         },
         {
           t: "Correct: p > 0.05 shows that there is no effect at all",
-          why: "That confuses absence of evidence with evidence of absence."
+          why: "If a study doesn’t find evidence of an effect, it hasn’t shown that there’s no effect."
         },
         {
           t: "They should switch to a one-sided test to get a smaller p",
-          why: "Switching after seeing the data would be a misuse, and wouldn’t make the study more informative."
+          why: "It would be a misuse of the test to switch after seeing the data, and you wouldn’t learn anything more from the study."
         },
         {
           t: "They made a type I error",
@@ -6301,11 +6301,11 @@ ICA.addUnit({
         {
           t: "3",
           ok: true,
-          why: "Holm’s limits are 0.01, 0.0125, 0.0167, 0.025 and 0.05. 0.004, 0.011 and 0.016 pass; 0.03 > 0.025 fails, so Holm stops at 3."
+          why: "Holm’s limits are 0.01, 0.0125, 0.0167, 0.025 and 0.05. The first three p-values, 0.004, 0.011 and 0.016, pass. But 0.03 > 0.025, so Holm stops at 3."
         },
         {
           t: "1",
-          why: "1 is the Bonferroni count (only 0.004 < 0.01). Holm’s limit rises at each step."
+          why: "1 is the Bonferroni count (only 0.004 < 0.01). With Holm, the limit rises at each step."
         },
         {
           t: "4",
@@ -6313,7 +6313,7 @@ ICA.addUnit({
         },
         {
           t: "5",
-          why: "Holm stops at the first failure, 0.03; and 0.5 is far above every limit."
+          why: "Holm stops at the first p-value that fails, which is 0.03. And 0.5 is far above every limit."
         }
       ]
     },
@@ -6326,19 +6326,19 @@ ICA.addUnit({
         {
           t: "One p near 0.03 is quite likely by chance across 12 tests",
           ok: true,
-          why: "Correct for multiple testing or confirm it in a new test. With 12 true nulls, the chance of at least one p < 0.05 is about 46%. After Bonferroni (0.05 ÷ 12 ≈ 0.004), 0.03 isn’t significant."
+          why: "If none of the 12 groups really responded, the chance of at least one p < 0.05 would still be about 46%. After Bonferroni (0.05 ÷ 12 ≈ 0.004), 0.03 isn’t significant. So correct for multiple testing, or confirm the result in a new test."
         },
         {
           t: "The group with p = 0.03 is proven to respond",
-          why: "One hit among 12 tests is weak evidence on its own."
+          why: "One small p-value among 12 tests is only weak evidence."
         },
         {
           t: "The other 11 groups definitely don’t respond",
-          why: "Non-significant results don’t show absence of an effect, especially in small subgroups."
+          why: "A result that isn’t significant doesn’t show that there’s no effect, especially in small subgroups."
         },
         {
           t: "They should combine the 12 p-values by averaging them together",
-          why: "Averaging p-values isn’t a valid way to combine tests."
+          why: "You can’t combine tests by averaging their p-values."
         }
       ]
     },
@@ -6351,11 +6351,11 @@ ICA.addUnit({
         {
           t: "4",
           ok: true,
-          why: "Limits are k × 0.01: 0.01, 0.02, 0.03, 0.04, 0.05. The largest rank with p ≤ its limit is 4 (0.035 ≤ 0.04), so ranks 1 to 4 count."
+          why: "The limits are k × 0.01, so 0.01, 0.02, 0.03, 0.04 and 0.05. The largest rank with p ≤ its limit is 4 (0.035 ≤ 0.04), so ranks 1 to 4 count."
         },
         {
           t: "2",
-          why: "2 is the Bonferroni (and Holm) count. BH compares each sorted p with a rising limit."
+          why: "2 is the Bonferroni (and Holm) count. BH sorts the p-values and compares each one with a rising limit."
         },
         {
           t: "3",
@@ -6363,7 +6363,7 @@ ICA.addUnit({
         },
         {
           t: "5",
-          why: "0.30 is far above its limit of 0.05."
+          why: "The last p-value, 0.30, is far above its limit of 0.05."
         }
       ]
     },
@@ -6376,19 +6376,19 @@ ICA.addUnit({
         {
           t: "Spread evenly between 0 and 1, with about 5% below 0.05",
           ok: true,
-          why: "Under a true null hypothesis (and a valid continuous test), p-values are uniformly distributed."
+          why: "When the null hypothesis is true (and the test is valid and continuous), p-values are uniformly distributed."
         },
         {
           t: "Mostly close to 1",
-          why: "Large p-values aren’t especially common under H₀. Every range of the same width is equally likely."
+          why: "Under H₀, large p-values aren’t especially common. Every range of the same width is equally likely."
         },
         {
           t: "Mostly close to 0.5",
-          why: "There is no peak at 0.5; the distribution is flat."
+          why: "The distribution is flat, so there’s no peak at 0.5."
         },
         {
           t: "Mostly below 0.05",
-          why: "That pattern suggests a real effect (or p-hacking), not a true null."
+          why: "If most p-values are below 0.05, there’s probably a real effect (or p-hacking)."
         }
       ]
     },
@@ -6401,19 +6401,19 @@ ICA.addUnit({
         {
           t: "False alarms become rarer, but power falls",
           ok: true,
-          why: "Real effects are missed more often. For the same data, a stricter threshold trades type I errors for type II errors."
+          why: "With a stricter threshold, the team also misses real effects more often. For the same data, it gets fewer type I errors but more type II errors."
         },
         {
           t: "Both kinds of error become rarer, because the test is stricter",
-          why: "Only more (or better) data can reduce both at once."
+          why: "To make both kinds of error rarer at once, you need more (or better) data."
         },
         {
           t: "Power goes up",
-          why: "A stricter threshold is harder to cross, so power goes down."
+          why: "It’s harder for a result to get below a stricter threshold, so power goes down."
         },
         {
           t: "Nothing changes except the p-values",
-          why: "The p-values stay the same; the threshold for calling them significant changes."
+          why: "The p-values stay the same. What changes is the threshold for calling them significant."
         }
       ]
     },
@@ -6426,7 +6426,7 @@ ICA.addUnit({
         {
           t: "Different random samples give slightly different statistics, just by chance",
           ok: true,
-          why: "Different people are picked each time, so the sample mean changes a little from sample to sample. It isn’t a mistake."
+          why: "Each sample contains different people, so the sample mean changes a little every time. It isn’t a mistake."
         },
         {
           t: "A mistake made when the data were collected",
@@ -6434,11 +6434,11 @@ ICA.addUnit({
         },
         {
           t: "The spread of the values within one sample",
-          why: "That is the sample’s SD. Sampling variability is about how a statistic changes between samples."
+          why: "The spread within one sample is its SD. Sampling variability is about how a statistic changes between samples."
         },
         {
           t: "The difference between the population and the sampling frame",
-          why: "That is a coverage problem. Sampling variability is the chance wobble between random samples."
+          why: "If the frame doesn’t match the population, you have a coverage problem. Sampling variability is about differences that come from chance."
         }
       ]
     },
@@ -6451,19 +6451,19 @@ ICA.addUnit({
         {
           t: "10",
           ok: true,
-          why: "SE = σ ÷ √n, so σ = SE × √n = 2.5 × √16 = 2.5 × 4 = 10."
+          why: "SE = σ ÷ √n, so you can turn it around: σ = SE × √n = 2.5 × √16 = 2.5 × 4 = 10."
         },
         {
           t: "40",
-          why: "That multiplies by n (2.5 × 16). Going back from the SE multiplies by √n = 4."
+          why: "You multiplied by n (2.5 × 16). To go back from the SE, multiply by √n = 4."
         },
         {
           t: "0.625",
-          why: "That divides by 4. Single values vary **more** than means, so σ is bigger than the SE."
+          why: "You divided by 4. Single values vary **more** than means, so σ is bigger than the SE."
         },
         {
           t: "2.5",
-          why: "2.5 is the SE of the mean. Single values vary more: σ = 2.5 × √16."
+          why: "2.5 is the SE of the mean. Single values vary more, so σ = 2.5 × √16."
         }
       ]
     },
@@ -6476,19 +6476,19 @@ ICA.addUnit({
         {
           t: "Mei’s: her standard error is half of Kenji’s",
           ok: true,
-          why: "SE = σ ÷ √n. √100 = 10 and √25 = 5, so Mei’s SE is half of Kenji’s. Her mean is usually closer, though not always."
+          why: "SE = σ ÷ √n. Since √100 = 10 and √25 = 5, Mei’s SE is half of Kenji’s. Her mean is usually closer, though not always."
         },
         {
           t: "Mei’s: her standard error is a quarter of Kenji’s",
-          why: "Four times the sample size halves the SE (√4 = 2); it doesn’t divide it by 4."
+          why: "Mei’s sample is four times as big. That halves the SE (√4 = 2) and doesn’t divide it by 4."
         },
         {
           t: "Neither: both are random samples, so both are equally close",
-          why: "Both are unbiased, but the bigger sample’s mean varies less from sample to sample."
+          why: "Both samples are unbiased, but the mean of the bigger one varies less from sample to sample."
         },
         {
           t: "Kenji’s: smaller samples are easier to check for mistakes",
-          why: "Checking is a separate issue. Chance variation is smaller in the bigger sample."
+          why: "Finding mistakes is a separate question. In the bigger sample, chance makes less of a difference."
         }
       ]
     },
@@ -6501,19 +6501,19 @@ ICA.addUnit({
         {
           t: "=CONFIDENCE.T(0.05,B2,20)",
           ok: true,
-          why: "CONFIDENCE.T takes alpha (1 − 0.95 = 0.05), the SD and n, and returns t* × s ÷ √n."
+          why: "You give CONFIDENCE.T alpha (1 − 0.95 = 0.05), the SD and n, and it returns t* × s ÷ √n."
         },
         {
           t: "=CONFIDENCE.T(0.95,B2,20)",
-          why: "The first argument is alpha, 1 minus the confidence level. 0.95 would ask for a 5% interval."
+          why: "The first number is alpha, which is 1 minus the confidence level. With 0.95, you’d get a 5% interval."
         },
         {
           t: "=CONFIDENCE(0.05,B2,20)",
-          why: "CONFIDENCE uses the normal multiplier 1.96 instead of t*, so the margin is too narrow when the SD is estimated from 20 values."
+          why: "CONFIDENCE uses the normal multiplier 1.96 instead of t*. The SD is estimated from only 20 values, so the margin would be too narrow."
         },
         {
           t: "=T.INV.2T(0.05,19)",
-          why: "That is only the multiplier t* (2.093). The margin is t* times the SE, B2 ÷ √20."
+          why: "This formula gives you only the multiplier t* (2.093). For the margin, multiply t* by the SE, B2 ÷ √20."
         }
       ]
     },
@@ -6526,19 +6526,19 @@ ICA.addUnit({
         {
           t: "About 40.1% to 49.9%",
           ok: true,
-          why: "p̂ = 180 ÷ 400 = 0.45. SE = √(0.45 × 0.55 ÷ 400) = 0.0249. Margin = 1.96 × 0.0249 = 0.049. So 45% ± 4.9 points."
+          why: "p̂ = 180 ÷ 400 = 0.45, and SE = √(0.45 × 0.55 ÷ 400) = 0.0249. The margin is 1.96 × 0.0249 = 0.049, so the interval is 45% ± 4.9 points."
         },
         {
           t: "About 42.5% to 47.5%",
-          why: "That is 45% ± one SE (2.5 points). The 95% margin is 1.96 × SE."
+          why: "You used 45% ± one SE (2.5 points). The 95% margin is 1.96 × SE."
         },
         {
           t: "About 35.3% to 54.7%",
-          why: "That uses a margin of 9.7 points, twice the right one. The margin is 1.96 × 0.0249 = 0.049."
+          why: "You used a margin of 9.7 points, which is twice as big as it should be. The margin is 1.96 × 0.0249 = 0.049."
         },
         {
           t: "About 175 to 185 people",
-          why: "An interval for a proportion is about the population percentage, not a count in the sample."
+          why: "The interval should describe the population percentage, not how many people in the sample cycle."
         }
       ]
     },
@@ -6555,11 +6555,11 @@ ICA.addUnit({
         },
         {
           t: "18 to 32",
-          why: "That is wider. A wider interval goes with a **higher** confidence level, such as 99%."
+          why: "This interval is wider. A wider interval goes with a **higher** confidence level, such as 99%."
         },
         {
           t: "20 to 30",
-          why: "The width changes with the confidence level, because the multiplier changes."
+          why: "The multiplier changes with the confidence level, so the width can’t stay the same."
         },
         {
           t: "22 to 31",
@@ -6576,19 +6576,19 @@ ICA.addUnit({
         {
           t: "The guide makes no difference to the average task time",
           ok: true,
-          why: "H₀ is the “nothing going on” claim. The test asks how surprising the data would be if it were true."
+          why: "H₀ says that nothing is going on. The test asks how surprising the data would be if this were true."
         },
         {
           t: "The new guide makes the task faster",
-          why: "That is a one-sided alternative hypothesis, not the null."
+          why: "“The new guide is faster” is a one-sided alternative hypothesis, not the null."
         },
         {
           t: "The two sample means are exactly equal",
-          why: "Hypotheses are about the population, not the sample. Sample means almost always differ a little."
+          why: "A hypothesis is about the population, not about the sample. Sample means almost always differ a little."
         },
         {
           t: "The p-value is below 0.05",
-          why: "That is a decision rule, not a hypothesis."
+          why: "“p below 0.05” is a rule for making a decision, not a hypothesis."
         }
       ]
     },
@@ -6601,19 +6601,19 @@ ICA.addUnit({
         {
           t: "A difference this large would be quite common by chance alone, so this test doesn’t show a real difference",
           ok: true,
-          why: "About a quarter of random splits give a gap at least this big, so the data fit well with H₀. That isn’t proof of no difference."
+          why: "About a quarter of random splits give a gap at least this big, so the data fit well with H₀. This doesn’t prove that there’s no difference."
         },
         {
           t: "The methods are proven to be equally good",
-          why: "A large p-value means the data don’t show a difference. It can’t prove there is none; a small study can easily miss one."
+          why: "A large p-value means that the data don’t show a difference. It can’t prove there is none, and a small study can easily miss one."
         },
         {
           t: "There is a 24% chance that the methods differ",
-          why: "A p-value is calculated assuming no difference; it isn’t the probability of a difference."
+          why: "To calculate a p-value, you assume there’s no difference. So it can’t be the probability that there is one."
         },
         {
           t: "The new method is 24% better",
-          why: "A p-value says nothing about the size of the difference."
+          why: "A p-value doesn’t tell you how big the difference is."
         }
       ]
     },
@@ -6626,19 +6626,19 @@ ICA.addUnit({
         {
           t: "A p-value is calculated by assuming the design makes no difference, so it can’t be the chance that it works",
           ok: true,
-          why: "p = 0.03 says that a result this extreme would happen about 3% of the time if the design did nothing. The chance that the design works also depends on things the test doesn’t know."
+          why: "If the design did nothing, a result this extreme would happen about 3% of the time. The chance that the design works also depends on things the test doesn’t know."
         },
         {
           t: "Nothing: 1 − p is the chance the effect is real",
-          why: "That is a common misreading. p is a probability about the data, assuming H₀, not about H₀ itself."
+          why: "Many people misread it this way. p is a probability about the data, assuming H₀ is true, and not about H₀ itself."
         },
         {
           t: "The manager should have said 3% instead of 97%",
-          why: "3% isn’t the chance the design fails either. A p-value isn’t a probability of any hypothesis."
+          why: "3% isn’t the chance that the design fails, either. A p-value isn’t the probability of any hypothesis."
         },
         {
           t: "p-values can only be used with very large samples",
-          why: "Small samples can have valid p-values. The problem is the interpretation."
+          why: "You can get a valid p-value from a small sample. The problem is how the manager reads it."
         }
       ]
     },
@@ -6651,11 +6651,11 @@ ICA.addUnit({
         {
           t: "About 2.83",
           ok: true,
-          why: "√(6²/9 + 8²/16) = √(36/9 + 64/16) = √(4 + 4) = √8 ≈ 2.83."
+          why: "Divide each variance by its group size and add them: √(6²/9 + 8²/16) = √(36/9 + 64/16) = √(4 + 4) = √8 ≈ 2.83."
         },
         {
           t: "4",
-          why: "That adds the two SEs (6 ÷ 3 = 2 and 8 ÷ 4 = 2). Square each SE, add them, then take the square root: √8 ≈ 2.83."
+          why: "You added the two SEs (6 ÷ 3 = 2 and 8 ÷ 4 = 2). Square each SE, add them, and then take the square root: √8 ≈ 2.83."
         },
         {
           t: "8",
@@ -6663,7 +6663,7 @@ ICA.addUnit({
         },
         {
           t: "About 2.0",
-          why: "2 is the SE of one group alone (6 ÷ 3 or 8 ÷ 4). The difference combines both."
+          why: "2 is the SE of one group alone (6 ÷ 3 or 8 ÷ 4). For the difference, you need to combine both groups."
         }
       ]
     },
@@ -6676,19 +6676,19 @@ ICA.addUnit({
         {
           t: "The area in both tails of the t curve beyond ±t: the two-sided p-value",
           ok: true,
-          why: "“2T” means two tails. For a t statistic and its df, this area is the two-sided p-value."
+          why: "“2T” means two tails. You give it a t statistic and its df, and the area it returns is the two-sided p-value."
         },
         {
           t: "The multiplier t* for a 95% confidence interval with df degrees of freedom",
-          why: "That is T.INV.2T(0.05, df). T.DIST.2T goes the other way, from t to an area."
+          why: "You’d get the multiplier from T.INV.2T(0.05, df). T.DIST.2T goes the other way, from t to an area."
         },
         {
           t: "The t statistic itself",
-          why: "You give it t; it returns an area."
+          why: "You put t into this function, and it gives you back an area."
         },
         {
           t: "The probability that H₀ is true",
-          why: "No function gives that. The area is how often a t this extreme would happen if H₀ were true."
+          why: "No function can tell you this. The area is how often a t this extreme would happen if H₀ were true."
         }
       ]
     },
@@ -6701,19 +6701,19 @@ ICA.addUnit({
         {
           t: "“Group B scored 4.1 points higher on average (95% CI 1.1 to 7.1; Welch t = 2.80, df = 37.5, p = 0.008).”",
           ok: true,
-          why: "It gives the size, the interval, the test used and the p-value: how much, how sure and how surprising under H₀."
+          why: "This sentence gives the size of the difference, the interval, the test and the p-value. So the reader knows how much, how sure, and how surprising it would be under H₀."
         },
         {
           t: "“The difference was significant (p < 0.05).”",
-          why: "It hides the size of the difference and the interval, and doesn’t say which test was used."
+          why: "This sentence leaves out the size of the difference and the interval, and it doesn’t say which test was used."
         },
         {
           t: "“Group B was proven better (p = 0.008).”",
-          why: "A test doesn’t prove anything, and a p-value alone says nothing about how big the difference is."
+          why: "A test doesn’t prove anything, and a p-value alone doesn’t tell you how big the difference is."
         },
         {
           t: "“Group B scored higher, and there is a 99.2% chance that this difference is real (Welch t-test, p = 0.008).”",
-          why: "1 − p is not the probability that the effect is real."
+          why: "1 − p isn’t the probability that the effect is real."
         }
       ]
     },
@@ -6726,15 +6726,15 @@ ICA.addUnit({
         {
           t: "=T.DIST.2T(ABS(-3.1),40)",
           ok: true,
-          why: "T.DIST.2T needs a positive t, so ABS drops the minus sign. It returns the area in both tails beyond ±3.1."
+          why: "T.DIST.2T needs a positive t, so ABS takes away the minus sign. The function returns the area in both tails beyond ±3.1."
         },
         {
           t: "=T.DIST.2T(-3.1,40)",
-          why: "T.DIST.2T doesn’t accept a negative t; it shows an error. Use ABS(-3.1) or type 3.1."
+          why: "T.DIST.2T doesn’t accept a negative t and shows an error. Use ABS(-3.1) or type 3.1."
         },
         {
           t: "=1-T.DIST(ABS(-3.1),40,TRUE)",
-          why: "That is the area in one tail only, a one-sided p-value. The two-sided p-value counts both tails, which T.DIST.2T does."
+          why: "You’d get the area in one tail only, which is a one-sided p-value. The two-sided p-value counts both tails, as T.DIST.2T does."
         },
         {
           t: "=T.TEST(-3.1,40,2,3)",
@@ -6751,19 +6751,19 @@ ICA.addUnit({
         {
           t: "2.0",
           ok: true,
-          why: "SE = 4 ÷ √16 = 1. t = (52 − 50) ÷ 1 = 2.0, with df = 15."
+          why: "First, SE = 4 ÷ √16 = 1. Then t = (52 − 50) ÷ 1 = 2.0, with df = 15."
         },
         {
           t: "0.5",
-          why: "That divides by the SD (2 ÷ 4). Divide by the SE, 4 ÷ √16 = 1."
+          why: "You divided by the SD (2 ÷ 4). Divide by the SE, 4 ÷ √16 = 1."
         },
         {
           t: "8.0",
-          why: "That divides by 4 ÷ 16 = 0.25. The SE divides by √16 = 4."
+          why: "You divided by 4 ÷ 16 = 0.25. For the SE, divide by √16 = 4."
         },
         {
           t: "1.0",
-          why: "1.0 is the standard error (4 ÷ √16). t is the difference from 50 divided by the SE: 2 ÷ 1 = 2.0."
+          why: "1.0 is the standard error (4 ÷ √16). To get t, divide the difference from 50 by the SE: 2 ÷ 1 = 2.0."
         }
       ]
     },
@@ -6776,19 +6776,19 @@ ICA.addUnit({
         {
           t: "The differences within each pair, tested against 0",
           ok: true,
-          why: "Each pair gives one change; the test asks whether the mean change differs from 0."
+          why: "Each pair gives you one change, and the test asks whether the mean change differs from 0."
         },
         {
           t: "All the measurements from both times together",
-          why: "Pooling them would mix up people and throw away the pairing."
+          why: "If you put them all together, you mix up the people and lose the pairs."
         },
         {
           t: "The before measurements only",
-          why: "The test is about change, so it needs both measurements of each pair."
+          why: "The test is about change, so it needs both measurements from each pair."
         },
         {
           t: "The two group means, tested against each other as independent groups",
-          why: "That is a two-sample test, which ignores the pairing."
+          why: "Testing two independent groups against each other is a two-sample test, and it ignores the pairs."
         }
       ]
     },
@@ -6801,19 +6801,19 @@ ICA.addUnit({
         {
           t: "A one-sided test (“mean below 500 ml”), chosen in advance for a stated reason",
           ok: true,
-          why: "The direction is fixed before seeing the data, and a result in the other direction would be treated as “no problem”. That is when a one-sided test is fair."
+          why: "The team fixed the direction before seeing any data, and it would treat a result in the other direction as “no problem”. In a case like this, a one-sided test is fair."
         },
         {
           t: "A two-sided test, because one-sided tests are never allowed",
-          why: "One-sided tests are allowed when the direction is chosen in advance for a good reason, as here."
+          why: "You can use a one-sided test when you choose the direction in advance for a good reason, as the team did here."
         },
         {
           t: "Run a two-sided test first, then switch to one-sided if p is close to 0.05",
-          why: "Switching after seeing the data doubles the real false-alarm rate."
+          why: "If you switch after seeing the data, you double the real false-alarm rate."
         },
         {
           t: "A paired t-test",
-          why: "Nothing is measured twice here. One mean is compared with a fixed value."
+          why: "The team doesn’t measure anything twice. It compares one mean with a fixed value."
         }
       ]
     },
@@ -6826,7 +6826,7 @@ ICA.addUnit({
         {
           t: "χ² = 4.5 with 1 df",
           ok: true,
-          why: "χ² adds the contributions: 1.2 + 0.4 + 2.0 + 0.9 = 4.5. df = (2 − 1) × (2 − 1) = 1."
+          why: "Add the contributions to get χ²: 1.2 + 0.4 + 2.0 + 0.9 = 4.5. The df is (2 − 1) × (2 − 1) = 1."
         },
         {
           t: "χ² = 4.5 with 4 df",
@@ -6834,11 +6834,11 @@ ICA.addUnit({
         },
         {
           t: "χ² = 1.125 with 1 df",
-          why: "That is the average contribution. χ² is the sum."
+          why: "You took the average of the contributions. χ² is their sum."
         },
         {
           t: "χ² = 2.0 with 1 df",
-          why: "2.0 is the largest single contribution. χ² adds all four."
+          why: "2.0 is the largest single contribution. For χ², add all four."
         }
       ]
     },
@@ -6851,19 +6851,19 @@ ICA.addUnit({
         {
           t: "The counts fit well with no association; this test gives no evidence of one",
           ok: true,
-          why: "A χ² this small is common when the variables are unrelated. That isn’t proof of independence, especially in a small sample."
+          why: "When two variables are unrelated, a χ² this small is common. But this doesn’t prove that they’re independent, especially in a small sample."
         },
         {
           t: "The two variables are proven to be independent",
-          why: "A large p-value means no evidence of association, not proof that there is none."
+          why: "With a large p-value, the test found no evidence of an association. It didn’t prove that there is none."
         },
         {
           t: "There is a strong association, because p is large",
-          why: "A large p means the table fits independence well. Large χ² and small p would point to an association."
+          why: "A large p means that independence fits the table well. A large χ² and a small p would point to an association."
         },
         {
           t: "The test is invalid, because χ² is small",
-          why: "A small χ² is a valid result: observed counts close to expected counts."
+          why: "A small χ² is a valid result. It means that the observed counts are close to the expected counts."
         }
       ]
     },
@@ -6876,19 +6876,19 @@ ICA.addUnit({
         {
           t: "55",
           ok: true,
-          why: "ŷ = 30 + 2.5 × 10 = 30 + 25 = 55. 10 hours is inside the data (4 to 20 hours), so this is a reasonable prediction."
+          why: "The line predicts ŷ = 30 + 2.5 × 10 = 30 + 25 = 55. The prediction is reasonable, because 10 hours is inside the data (4 to 20 hours)."
         },
         {
           t: "32.5",
-          why: "That adds the slope once (30 + 2.5). Multiply the slope by x first: 2.5 × 10 = 25."
+          why: "You added the slope only once (30 + 2.5). Multiply it by x first: 2.5 × 10 = 25."
         },
         {
           t: "325",
-          why: "That multiplies (30 + 2.5) by 10. Only the slope is multiplied by x."
+          why: "You multiplied (30 + 2.5) by 10. Multiply only the slope by x."
         },
         {
           t: "25",
-          why: "25 is 2.5 × 10. Add the intercept, 30."
+          why: "25 is 2.5 × 10. Now add the intercept, 30."
         }
       ]
     },
@@ -6901,19 +6901,19 @@ ICA.addUnit({
         {
           t: "About 10",
           ok: true,
-          why: "When H₀ is true, each test has a 5% chance of a false alarm: 0.05 × 200 = 10."
+          why: "When H₀ is true, each test has a 5% chance of a false alarm, so you’d expect 0.05 × 200 = 10."
         },
         {
           t: "None",
-          why: "Even when nothing is going on, about 5% of valid tests give p < 0.05. That is what α means."
+          why: "Even when nothing is going on, about 5% of valid tests give p < 0.05. This is what α means."
         },
         {
           t: "About 190",
-          why: "190 is the number expected **not** to be significant (95% of 200)."
+          why: "190 is how many you’d expect **not** to be significant (95% of 200)."
         },
         {
           t: "About 50",
-          why: "That would be a 25% false-alarm rate. With α = 0.05, expect 5% of 200."
+          why: "With 50 out of 200, the false-alarm rate would be 25%. Here α = 0.05, so expect 5% of 200."
         }
       ]
     },
@@ -6926,11 +6926,11 @@ ICA.addUnit({
         {
           t: "3",
           ok: true,
-          why: "The limits are rank × 0.01: 0.01, 0.02, 0.03, 0.04, 0.05. The largest rank that passes is 3 (0.014 ≤ 0.03); 0.045 > 0.04 and 0.2 > 0.05 fail."
+          why: "The limits are rank × 0.01, so 0.01, 0.02, 0.03, 0.04 and 0.05. The largest rank that passes is 3 (0.014 ≤ 0.03). The last two fail, because 0.045 > 0.04 and 0.2 > 0.05."
         },
         {
           t: "1",
-          why: "1 is the Bonferroni count (only 0.001 < 0.01). BH’s limit rises with the rank."
+          why: "1 is the Bonferroni count (only 0.001 < 0.01). With BH, the limit rises with the rank."
         },
         {
           t: "4",
@@ -6938,7 +6938,7 @@ ICA.addUnit({
         },
         {
           t: "5",
-          why: "0.2 is far above its limit of 0.05."
+          why: "The last p-value, 0.2, is far above its limit of 0.05."
         }
       ]
     },
@@ -6951,19 +6951,19 @@ ICA.addUnit({
         {
           t: "The expected share of false alarms among the results called significant",
           ok: true,
-          why: "Benjamini–Hochberg controls this share, which allows a few false alarms in exchange for more power."
+          why: "Benjamini–Hochberg controls this share. It allows a few false alarms, and in exchange you get more power."
         },
         {
           t: "The chance of at least one false alarm in a set of tests",
-          why: "That is the family-wise error rate, which Bonferroni and Holm control."
+          why: "The chance of at least one false alarm is the family-wise error rate, which Bonferroni and Holm control."
         },
         {
           t: "The share of real effects that a study misses",
-          why: "That is about type II errors and power."
+          why: "Missed effects are type II errors, and they have to do with power."
         },
         {
           t: "The significance level of each single test",
-          why: "α is the false-alarm rate of one test when H₀ is true."
+          why: "α is the false-alarm rate of one test when H₀ is true. The false discovery rate is about a set of results."
         }
       ]
     }

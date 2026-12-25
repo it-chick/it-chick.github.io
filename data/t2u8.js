@@ -145,47 +145,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l1-x1", type:"sort", q:"Lucía is deciding whether Python fits each job. Sort them.", buckets:["A good job for Python","Not really Python’s job"], items:[
-      {t:"Rename 300 photos so the date comes first", b:0, why:"Repetitive file chores are a classic first Python project (*Automate the Boring Stuff* has a whole chapter on it)."},
-      {t:"Total the fees across 40 separate spreadsheet files", b:0, why:"Opening 40 files by hand is slow. Python can read every file and add up the fees in one run; Unit 10 shows how."},
-      {t:"Choose the colors and fonts of a web page", b:1, why:"That’s CSS’s job. Python can run a website’s server, but how a page looks in the browser is CSS."},
-      {t:"Analyze survey answers and count the most common words", b:0, why:"Counting and analyzing data is one of Python’s most common uses."},
-      {t:"Show a menu when someone taps a button on a web page", b:1, why:"Behavior inside the browser is JavaScript’s job. Python normally runs on a computer or server, not in the visitor’s browser."}
+      {t:"Rename 300 photos so the date comes first", b:0, why:"Many people start with a small file chore like this one, because Python is good at repeating a task (*Automate the Boring Stuff* has a whole chapter on it)."},
+      {t:"Total the fees across 40 separate spreadsheet files", b:0, why:"Opening 40 files by hand is slow. Python can read them all and add up the fees in one run, and you’ll see how in Unit 10."},
+      {t:"Choose the colors and fonts of a web page", b:1, why:"You choose colors and fonts with CSS. Python can run a website’s server, but it doesn’t decide how the page looks in the browser."},
+      {t:"Analyze survey answers and count the most common words", b:0, why:"People use Python a lot for counting and analyzing data."},
+      {t:"Show a menu when someone taps a button on a web page", b:1, why:"The menu opens in the visitor’s browser, and that’s where JavaScript runs. Python normally runs on a computer or a server."}
     ]},
     {id:"t2u8-l1-x4", type:"mcq", q:"What does this line show?\n\n`print(\"Total:\", 4 * 5)`", options:[
-      {t:"Total: 20", ok:true, why:"Right. The first argument is text and is printed as it is. The second has no quotes, so Python works out 4 × 5 (`*` means multiply). `print()` adds a space between arguments."},
-      {t:"Total: 4 * 5", why:"Only the part inside quotes is printed exactly as written. `4 * 5` is outside the quotes, so it’s calculated."},
-      {t:"\"Total:\" 20", why:"`print()` shows the characters inside the quotes, not the quotes themselves."},
-      {t:"Total:20", why:"Close, but `print()` puts a space between separate arguments."}
+      {t:"Total: 20", ok:true, why:"The first argument is text, so Python prints it as it is. The second has no quotes, so Python works out 4 × 5 (`*` means multiply). `print()` adds a space between the two."},
+      {t:"Total: 4 * 5", why:"Python prints only the part inside the quotes as it’s written. `4 * 5` is outside the quotes, so Python calculates it."},
+      {t:"\"Total:\" 20", why:"The quotes tell Python where the text starts and ends. `print()` doesn’t show them."},
+      {t:"Total:20", why:"You’re close, but `print()` puts a space between separate arguments."}
     ]},
     {id:"t2u8-l1-x2", type:"match", q:"Match each situation with the best way to start Python.", pairs:[
-      ["Using only an Android phone or an iPhone","Open the Python Lab in this app","Phones don’t come with a Python interpreter; the Lab runs one inside the page."],
-      ["A Windows laptop with the Python install manager","Type `py` in a terminal","The install manager provides `py` (and `python`) on Windows."],
-      ["A Mac after running the python.org installer","Type `python3` in Terminal","On macOS the command is `python3`; plain `python` often doesn’t exist."],
-      ["A Chromebook","Turn on Linux, open its Terminal and type `python3`","On a Chromebook, Python runs inside Linux. Python 3 is usually already there."]
+      ["Using only an Android phone or an iPhone","Open the Python Lab in this app","Phones don’t come with a Python interpreter, but the Lab runs one inside the page."],
+      ["A Windows laptop with the Python install manager","Type `py` in a terminal","On Windows, the install manager gives you the command `py` (and `python` too)."],
+      ["A Mac after running the python.org installer","Type `python3` in Terminal","On a Mac you type `python3`. Plain `python` often doesn’t exist there."],
+      ["A Chromebook","Turn on Linux, open its Terminal and type `python3`","Python runs inside Linux on a Chromebook, so you turn on Linux first. Python 3 is usually already there."]
     ]},
     {id:"t2u8-l1-x3", type:"sort", q:"Kenji saves these lines in a **script** and runs it. Which lines put something on the screen?", buckets:["Shows something","Shows nothing"], items:[
-      {t:"`print(2 + 3)`", b:0, why:"`print()` shows its argument: 5."},
-      {t:"`2 + 3`", b:1, why:"In a script, a bare calculation is worked out and thrown away. Only the REPL shows results automatically."},
-      {t:"`\"Good morning\"`", b:1, why:"A string on its own is just a value; nothing asks for it to be shown. In the REPL it would appear."},
+      {t:"`print(2 + 3)`", b:0, why:"`print()` works out 2 + 3 and shows 5."},
+      {t:"`2 + 3`", b:1, why:"In a script, Python works out this calculation and then throws the result away. Only the REPL shows results automatically."},
+      {t:"`\"Good morning\"`", b:1, why:"This is just a piece of text, and the script never asks Python to show it. In the REPL it would appear."},
       {t:"`print(\"Good morning\")`", b:0, why:"`print()` shows the text, without the quotes."},
-      {t:"`# print(\"Hi\")`", b:1, why:"The `#` makes the whole line a comment, so the `print()` never runs."},
-      {t:"`print(\"2 + 3\")`", b:0, why:"`print()` shows the text inside the quotes, `2 + 3`, exactly as written. The quotes stop Python doing the sum."}
+      {t:"`# print(\"Hi\")`", b:1, why:"The `#` turns the whole line into a comment, so Python never runs the `print()`."},
+      {t:"`print(\"2 + 3\")`", b:0, why:"`2 + 3` is inside quotes, so Python treats it as text and doesn’t do the sum. `print()` shows it the way it’s written."}
     ]},
     {id:"t2u8-l1-x5", type:"spot", q:"Tap every part of this script that Python **ignores**.", ask:"Python ignores", mono:true, parts:[
-      {t:"# Club sign-up counter", flag:true, why:"A whole-line comment: everything after `#` is skipped."}, "\n", {t:"print(\"Members:\", 18 + 4)", flag:false, why:"Normal code. It runs and shows `Members: 22`."}, " ", {t:"# 4 joined today", flag:true, why:"A comment after code. The code before the `#` runs; the comment is skipped."}, "\n", {t:"# print(\"Old total:\", 18)", flag:true, why:"This `print` has been commented out, so it never runs."}, "\n", {t:"print(\"Ask for tag #22\")", flag:false, why:"The `#` is inside quotes, so it’s part of the text. The line prints `Ask for tag #22`."}
+      {t:"# Club sign-up counter", flag:true, why:"The whole line is a comment, because Python skips everything after the `#`."}, "\n", {t:"print(\"Members:\", 18 + 4)", flag:false, why:"Python runs this line and shows `Members: 22`."}, " ", {t:"# 4 joined today", flag:true, why:"This comment comes after some code. Python runs the code before the `#` and skips the rest of the line."}, "\n", {t:"# print(\"Old total:\", 18)", flag:true, why:"Somebody put a `#` in front of this `print`, so it’s now a comment and never runs."}, "\n", {t:"print(\"Ask for tag #22\")", flag:false, why:"This `#` is inside quotes, so it’s part of the text. The line prints `Ask for tag #22`."}
     ]},
     {id:"t2u8-l1-x7", type:"mcq", q:"Tomás runs a script whose only line is `Print(\"Hi\")`. Python says `NameError: name 'Print' is not defined. Did you mean: 'print'?` What’s the fix?", options:[
-      {t:"Change `Print` to `print`, because Python is case-sensitive", ok:true, why:"Right. `Print` and `print` are different names, and only the lowercase one exists. The “Did you mean” hint points straight at it."},
-      {t:"Install the `Print` module", why:"There’s no such module. The message says Python doesn’t know the name, which here is a capitalization slip."},
-      {t:"Use single quotes: `Print('Hi')`", why:"Single and double quotes behave the same. The problem is the capital P."},
-      {t:"Run it with `python` instead of `python3`", why:"The command that starts Python doesn’t change how names are spelled. The same error would appear."}
+      {t:"Change `Print` to `print`, because Python is case-sensitive", ok:true, why:"Python sees `Print` and `print` as two different names, and only the lowercase one exists. The “Did you mean” hint shows you the fix."},
+      {t:"Install the `Print` module", why:"Python has no module called `Print`. The message says that Python doesn’t know the name, and here that’s because of the capital letter."},
+      {t:"Use single quotes: `Print('Hi')`", why:"Single and double quotes work the same way. The capital P is causing the error."},
+      {t:"Run it with `python` instead of `python3`", why:"The command that starts Python doesn’t change how names are spelled, so Tomás would get the same error."}
     ]},
     {id:"t2u8-l1-x6", type:"order", q:"Amara wants to write and run her first script on a laptop. Put the steps in order.", items:[
-      {t:"Open a code editor such as IDLE, Thonny or VS Code", why:"First you need somewhere to type the code."},
-      {t:"Type `print(\"Hello from Amara\")`", why:"The program itself: one line that shows a greeting."},
-      {t:"Save the finished file as `hello.py` in a folder you can find", why:"The `.py` ending marks it as Python; you need to know where it is to run it."},
-      {t:"Run it: press Run (IDLE: F5), or type `python3 hello.py` in a terminal in that folder", why:"Running hands the file to the Python interpreter. On Windows the command is `py hello.py`."},
-      {t:"Read the output, `Hello from Amara`", why:"If an error appears instead, read the error type and Python’s message: they say what went wrong and on which line."}
+      {t:"Open a code editor such as IDLE, Thonny or VS Code", why:"Amara first needs somewhere to type her code."},
+      {t:"Type `print(\"Hello from Amara\")`", why:"This one line is her whole program, and it shows a greeting."},
+      {t:"Save the finished file as `hello.py` in a folder you can find", why:"The `.py` ending marks the file as Python. She also needs to know where it is so she can run it."},
+      {t:"Run it: press Run (IDLE: F5), or type `python3 hello.py` in a terminal in that folder", why:"When she runs the file, the Python interpreter reads it and carries out the code. On Windows the command is `py hello.py`."},
+      {t:"Read the output, `Hello from Amara`", why:"If she sees an error instead, she can read the error type and Python’s message. They say what went wrong and on which line."}
     ]},
       {id:"t2u8-l1-x8", type:"explain", q:"At the `>>>` prompt, typing `2 + 3` shows 5. But a script file containing only the line `2 + 3` shows nothing when you run it. Explain why.", size:"2–3 sentences", hint:"Which of the two shows each line’s result automatically?", model:"The REPL (the `>>>` prompt) is for trying one idea at a time, and it shows the result of every line automatically. A script runs the whole file at once and shows nothing unless you ask with `print()`. Python still works out `2 + 3` in the script, but the result is thrown away. Writing `print(2 + 3)` makes the script display 5.", points:["Says the REPL shows each line’s result automatically", "Says a script shows only what you `print()`", "Says the calculation still happens but its result isn’t shown", "Gives the fix: `print(2 + 3)`"]}
    ],
@@ -318,37 +318,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l2-x1", type:"sort", q:"Sort each value by its Python type.", buckets:["int","float","str","bool or None"], items:[
-      {t:"`2026`", b:0, why:"A whole number without quotes is an `int`."},
-      {t:"`\"2026\"`", b:2, why:"Quotes make it text, a `str`, even though it’s all digits."},
-      {t:"`7.0`", b:1, why:"The decimal point makes it a `float`, even though it equals a whole number."},
-      {t:"`True`", b:3, why:"`True` and `False` (capital letter, no quotes) are the two `bool` values."},
-      {t:"`\"False\"`", b:2, why:"In quotes, it’s just a five-letter string, not the boolean."},
-      {t:"`None`", b:3, why:"`None` is Python’s value for “nothing here”; its type is `NoneType`."},
-      {t:"`-3`", b:0, why:"Negative whole numbers are `int` too."},
-      {t:"`0.5`", b:1, why:"A number with a decimal point is a `float`."}
+      {t:"`2026`", b:0, why:"2026 is a whole number without quotes, so it’s an `int`."},
+      {t:"`\"2026\"`", b:2, why:"The quotes make this text, a `str`, even though it’s all digits."},
+      {t:"`7.0`", b:1, why:"7.0 has a decimal point, so it’s a `float`, even though it equals a whole number."},
+      {t:"`True`", b:3, why:"`True` and `False` (with a capital letter and no quotes) are the two `bool` values."},
+      {t:"`\"False\"`", b:2, why:"This is in quotes, so for Python it’s only a string with five letters. The boolean is `False` without quotes."},
+      {t:"`None`", b:3, why:"Python uses `None` to say “nothing here”. Its type is `NoneType`."},
+      {t:"`-3`", b:0, why:"Whole numbers below zero are `int` too."},
+      {t:"`0.5`", b:1, why:"0.5 has a decimal point, so it’s a `float`."}
     ]},
     {id:"t2u8-l2-x3", type:"match", q:"Match each expression with the value Python gives.", pairs:[
       ["`7 / 2`","`3.5`","`/` is ordinary division and always gives a float."],
-      ["`7 // 2`","`3`","`//` counts the whole times 2 fits into 7 (floor division)."],
-      ["`7 % 2`","`1`","`%` gives the remainder: 7 = 3 × 2 + 1."],
+      ["`7 // 2`","`3`","`//` counts how many whole times 2 fits into 7. This is called floor division."],
+      ["`7 % 2`","`1`","`%` gives the remainder. 7 = 3 × 2 + 1, so 1 is left over."],
       ["`10 % 4`","`2`","10 = 2 × 4 + 2, so the remainder is 2."],
-      ["`6 / 2`","`3.0`","Even when it divides evenly, `/` gives a float."]
+      ["`6 / 2`","`3.0`","`/` gives a float even when there’s nothing left over."]
     ]},
-    {id:"t2u8-l2-x4", type:"number", q:"Mei has 50 eggs and packs them in boxes of 6. What does `50 % 6` give: how many eggs are left over? Work it out first, then check by running `print(50 % 6)` in the Scratchpad.", answer:2, tol:0, unit:"eggs", why:"50 // 6 is 8 full boxes, which use 48 eggs. 50 − 48 leaves **2**, and that’s what `50 % 6` gives.", wrongs:[
-      {v:8, tol:0, why:"8 is the number of full boxes: that’s `50 // 6`. `%` gives the remainder instead."},
-      {v:8.33, tol:0.01, why:"That’s `50 / 6`, ordinary division. `%` gives the whole eggs left over."},
-      {v:6, tol:0, why:"6 is the box size. The remainder after filling 8 boxes is 50 − 48."}
+    {id:"t2u8-l2-x4", type:"number", q:"Mei has 50 eggs and packs them in boxes of 6. What does `50 % 6` give: how many eggs are left over? Work it out first, then check by running `print(50 % 6)` in the Scratchpad.", answer:2, tol:0, unit:"eggs", why:"50 // 6 gives 8 full boxes, and they use 48 eggs. 50 − 48 leaves **2**, and `50 % 6` gives you this remainder.", wrongs:[
+      {v:8, tol:0, why:"You found the number of full boxes, `50 // 6`. `%` gives the remainder instead."},
+      {v:8.33, tol:0.01, why:"You did ordinary division, `50 / 6`. `%` tells you how many whole eggs are left over."},
+      {v:6, tol:0, why:"6 is the size of a box. When 8 boxes are full, 50 − 48 eggs remain."}
     ]},
-    {id:"t2u8-l2-x9", type:"number", q:"What does `print(2 + 3 * 4)` show? Work it out first, then check in the Scratchpad.", answer:14, tol:0, unit:"", why:"Multiplication comes before addition: 3 × 4 = 12, then 2 + 12 = **14**.", wrongs:[
-      {v:20, tol:0, why:"That adds first: (2 + 3) × 4. Python multiplies first unless parentheses say otherwise."},
-      {v:24, tol:0, why:"That multiplies all three numbers. The `+` adds 2."},
-      {v:9, tol:0, why:"That adds all three numbers. The `*` multiplies 3 by 4."}
+    {id:"t2u8-l2-x9", type:"number", q:"What does `print(2 + 3 * 4)` show? Work it out first, then check in the Scratchpad.", answer:14, tol:0, unit:"", why:"Python multiplies before it adds: 3 × 4 = 12, and then 2 + 12 = **14**.", wrongs:[
+      {v:20, tol:0, why:"You added first: (2 + 3) × 4. Python multiplies first unless parentheses tell it something else."},
+      {v:24, tol:0, why:"You multiplied all three numbers, but the `+` means that 2 is added."},
+      {v:9, tol:0, why:"You added all three numbers, but the `*` means that 3 is multiplied by 4."}
     ]},
     {id:"t2u8-l2-x5", type:"mcq", q:"Fatima writes `print(round(2.5), round(3.5))`. What does it show?", options:[
-      {t:"2 4", ok:true, why:"Right. Exact halves go to the even neighbor: 2.5 → 2 and 3.5 → 4. This “round half to even” rule keeps totals of many rounded numbers from drifting upward."},
-      {t:"3 4", why:"That’s school rounding, where halves always go up. Python’s `round()` sends exact halves to the even number, so 2.5 becomes 2."},
-      {t:"2 3", why:"That would be dropping the decimals. `round()` sends 3.5 up to 4, because 4 is the even neighbor."},
-      {t:"2.5 3.5", why:"`round()` with one argument always rounds to a whole number."}
+      {t:"2 4", ok:true, why:"When a number is halfway, `round()` goes to the even neighbor, so 2.5 → 2 and 3.5 → 4. This “round half to even” rule keeps totals of many rounded numbers from slowly getting too big."},
+      {t:"3 4", why:"You rounded halves up, as most of us learned at school. Python’s `round()` sends exact halves to the even number, so 2.5 becomes 2."},
+      {t:"2 3", why:"You’d get this if you dropped the decimals. `round()` takes 3.5 up to 4, because 4 is the even neighbor."},
+      {t:"2.5 3.5", why:"If you give `round()` only one argument, it always rounds to a whole number."}
     ]}
    ],
    apply:{intro:"Use the Lab as a calculator.", tasks:[
@@ -474,25 +474,25 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u8-l6-x1", type:"number", q:"What does this program print? Work it out on paper, then check in the Scratchpad.\n\n`price = 3`\n`qty = 4`\n`qty = qty + 1`\n`print(price * qty)`", answer:15, tol:0, unit:"", why:"Line 3 moves `qty` from 4 to 5 (the right side, 4 + 1, is worked out first). Then 3 × 5 = **15**.", wrongs:[
-      {v:12, tol:0, why:"That uses the old `qty`, 4. Line 3 moved the label to 5 before the print."},
-      {v:13, tol:0, why:"That works out 3 × 4 + 1. Line 3 changes `qty` first, and then the print multiplies 3 by 5."},
-      {v:16, tol:0, why:"That adds 1 to `price` instead. Line 3 changes `qty`."}
+    {id:"t2u8-l6-x1", type:"number", q:"What does this program print? Work it out on paper, then check in the Scratchpad.\n\n`price = 3`\n`qty = 4`\n`qty = qty + 1`\n`print(price * qty)`", answer:15, tol:0, unit:"", why:"In line 3, Python works out the right side first (4 + 1), so `qty` goes from 4 to 5. Then 3 × 5 = **15**.", wrongs:[
+      {v:12, tol:0, why:"You used the old `qty`, 4. Line 3 changed it to 5 before the print."},
+      {v:13, tol:0, why:"You worked out 3 × 4 + 1. Line 3 changes `qty` first, and then the print multiplies 3 by 5."},
+      {v:16, tol:0, why:"You added 1 to `price`, but line 3 changes `qty`."}
     ]},
     {id:"t2u8-l2-x2", type:"spot", q:"Tap every variable name that Python **won’t accept**.", ask:"isn’t allowed as a name", mono:true, parts:[
-      {t:"first_name", flag:false, why:"Letters and underscores: valid, and good snake_case."}, "   ", {t:"2nd_place", flag:true, why:"A name can’t start with a digit. `second_place` or `place_2` would work."}, "   ", {t:"total2", flag:false, why:"Digits are fine after the first character."}, "\n", {t:"first-name", flag:true, why:"A hyphen is the minus sign, so Python reads this as `first - name`. Use an underscore."}, "   ", {t:"_count", flag:false, why:"A name may start with an underscore. (By convention it hints “for internal use”.)"}, "   ", {t:"class", flag:true, why:"`class` is a keyword with its own job in Python, so it can’t be a variable name."}, "\n", {t:"Total", flag:false, why:"Valid, though PEP 8 prefers lowercase. Remember `Total` and `total` are different names."}, "   ", {t:"my total", flag:true, why:"Names can’t contain spaces. Write `my_total`."}
+      {t:"first_name", flag:false, why:"This name has only letters and an underscore, so it’s valid. It’s also good snake_case."}, "   ", {t:"2nd_place", flag:true, why:"A name can’t start with a digit. Python would accept `second_place` or `place_2`."}, "   ", {t:"total2", flag:false, why:"You can use digits in a name, as long as the first character isn’t one."}, "\n", {t:"first-name", flag:true, why:"Python reads a hyphen as a minus sign, so it sees `first - name`. Use an underscore."}, "   ", {t:"_count", flag:false, why:"A name may start with an underscore. (Programmers often use it as a hint: “for internal use”.)"}, "   ", {t:"class", flag:true, why:"`class` is a keyword that already means something in Python, so you can’t use it as a variable name."}, "\n", {t:"Total", flag:false, why:"Python accepts this name, though PEP 8 prefers lowercase. Remember that `Total` and `total` are different names."}, "   ", {t:"my total", flag:true, why:"A name can’t have spaces in it. Write `my_total`."}
     ]},
     {id:"t2u8-l2-x7", type:"mcq", q:"Priya’s café sells 3 teas at 2.25 each. Which line prints `Total: 6.75`?", options:[
-      {t:"`print(f\"Total: {3 * 2.25:.2f}\")`", ok:true, why:"Right. The `f` before the quote makes it an f-string; the calculation in braces is worked out, and `:.2f` shows exactly two decimals."},
-      {t:"`print(\"Total: {3 * 2.25:.2f}\")`", why:"Without the `f`, the braces are just characters, so it prints them as they are."},
-      {t:"`print(\"Total: \" + 3 * 2.25)`", why:"`+` can’t join a string and a float: this is a TypeError. An f-string turns the number into text for you."},
-      {t:"`print(f\"Total: (3 * 2.25)\")`", why:"Values go in curly braces `{ }`, not parentheses. This prints the parentheses and the sum as text."}
+      {t:"`print(f\"Total: {3 * 2.25:.2f}\")`", ok:true, why:"The `f` before the quote makes this an f-string. Python works out the calculation in the braces, and `:.2f` shows it with two decimals."},
+      {t:"`print(\"Total: {3 * 2.25:.2f}\")`", why:"The `f` is missing, so Python treats the braces as ordinary text and prints them as they are."},
+      {t:"`print(\"Total: \" + 3 * 2.25)`", why:"`+` can’t join a string and a float, so you get a TypeError. An f-string turns the number into text for you."},
+      {t:"`print(f\"Total: (3 * 2.25)\")`", why:"In an f-string, values go in curly braces `{ }`. With parentheses, Python prints the sum as text, parentheses included."}
     ]},
     {id:"t2u8-l2-x6", type:"mcq", q:"Kaito writes a program that asks for two numbers with `input()` and prints `a + b`. He types 3 and 4 and gets `34`. What’s going on?", options:[
-      {t:"`input()` gave back strings, and `+` joins strings", ok:true, why:"Right. Convert them with `int()` first. `input()` always returns text. `\"3\" + \"4\"` is `\"34\"`. `int(a) + int(b)` gives 7."},
-      {t:"`+` is the wrong operator; addition in Python is `add()`", why:"`+` does add numbers. The problem is that these aren’t numbers yet."},
-      {t:"He needs `float()` instead of `int()`", why:"He hasn’t converted at all yet. Either `int()` or `float()` would fix it; `int()` suits whole numbers."},
-      {t:"The Lab’s input box joins all the answers into one line", why:"Each line of the box is a separate answer. The `34` comes from joining two pieces of text with `+`."}
+      {t:"`input()` gave back strings, and `+` joins strings", ok:true, why:"`input()` always gives back text, and `\"3\" + \"4\"` is `\"34\"`. Kaito should convert both answers with `int()` first: `int(a) + int(b)` gives 7."},
+      {t:"`+` is the wrong operator; addition in Python is `add()`", why:"`+` does add numbers, but Kaito’s two values aren’t numbers yet."},
+      {t:"He needs `float()` instead of `int()`", why:"Kaito hasn’t converted anything yet. Either `int()` or `float()` would fix it, and `int()` suits whole numbers."},
+      {t:"The Lab’s input box joins all the answers into one line", why:"Each line in the box is a separate answer. Kaito gets `34` because `+` joined two pieces of text."}
     ]},
       {id:"t2u8-l2-x8", type:"explain", q:"A program runs `price = 4`, then `old_price = price`, then `price = price + 1`. Explain why `old_price` is still 4, using the idea of a variable as a label.", hint:"Does `=` copy a box, or tie a name to a value? Which side does Python work out first?", model:"A variable is a label tied to a value, not a box that holds it, and `=` means “make this name refer to this value”. `price = 4` ties the label `price` to 4. `old_price = price` ties a second label to that same value, 4. In `price = price + 1`, Python first works out the right-hand side, 4 + 1 = 5, then moves the `price` label to 5. Only that label moves; `old_price` is still tied to 4.", points:["Describes a variable as a name (label) tied to a value", "Says `=` makes the name refer to a value", "Says the right-hand side is worked out first", "Says moving one label doesn’t move the other"]}
    ],
@@ -636,24 +636,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l3-x1", type:"match", q:"Match each comparison with the value Python gives.", pairs:[
-      ["`18 >= 18`","`True` (it’s equal, and `>=` includes equal)","`>=` means greater than **or equal to**, so 18 passes."],
-      ["`\"Yes\" == \"yes\"`","`False` (case differs)","Text comparison is case-sensitive: Y and y are different characters."],
-      ["`\"5\" == 5`","`False` (text is never equal to a number)","Python doesn’t convert types when comparing. Convert with `int()` first."],
-      ["`1 == 1.0`","`True` (same value)","An int and a float with the same value are equal."]
+      ["`18 >= 18`","`True` (it’s equal, and `>=` includes equal)","`>=` means greater than **or equal to**, so 18 counts."],
+      ["`\"Yes\" == \"yes\"`","`False` (case differs)","Python cares about capital letters when it compares text, so Y and y are different characters."],
+      ["`\"5\" == 5`","`False` (text is never equal to a number)","Python doesn’t convert types when it compares two values. If you want them to match, convert the text with `int()` first."],
+      ["`1 == 1.0`","`True` (same value)","An int and a float are equal when they have the same value."]
     ]},
     {id:"t2u8-l3-x3", type:"spot", q:"Ana’s program won’t run. Tap every line with an **indentation or colon** problem.", ask:"breaks the rules", mono:true, parts:[
-      {t:"score = 72", flag:false, why:"A normal line at the left edge. Fine."}, "\n", {t:"if score >= 50", flag:true, why:"The colon is missing. Every `if`, `elif` and `else` line must end with `:` (Python says `SyntaxError: expected ':'`)."}, "\n", {t:"    print(\"Pass\")", flag:false, why:"Indented four spaces under the `if`: correct."}, "\n", {t:"else:", flag:false, why:"At the same level as the `if`, with a colon: correct."}, "\n", {t:"print(\"Try again\")", flag:true, why:"This line belongs to the `else`, so it must be indented. Without indentation Python says `IndentationError: expected an indented block after 'else' statement`."}, "\n", {t:"print(\"Done\")", flag:false, why:"Meant to run every time, so it is correctly at the left edge, outside the `if` and `else` blocks."}
+      {t:"score = 72", flag:false, why:"This is a normal line that starts at the left edge, so it’s fine."}, "\n", {t:"if score >= 50", flag:true, why:"The colon is missing. Every `if`, `elif` and `else` line must end with `:` (Python says `SyntaxError: expected ':'`)."}, "\n", {t:"    print(\"Pass\")", flag:false, why:"This line is indented four spaces under the `if`, as it should be."}, "\n", {t:"else:", flag:false, why:"The `else` is lined up with the `if` and has its colon, so it’s fine."}, "\n", {t:"print(\"Try again\")", flag:true, why:"This line belongs to the `else`, so it must be indented. Without the spaces, Python says `IndentationError: expected an indented block after 'else' statement`."}, "\n", {t:"print(\"Done\")", flag:false, why:"Ana wants this line to run every time, so it’s right that it starts at the left edge, outside the `if` and `else` blocks."}
     ]},
-    {id:"t2u8-l3-x2", type:"number", q:"What does this program print? Work it out first, then check in the Scratchpad.\n\n`age = 70`\n`if age < 12:`\n`    price = 3`\n`elif age < 18:`\n`    price = 5`\n`elif age >= 65:`\n`    price = 4`\n`else:`\n`    price = 8`\n`print(price)`", answer:4, tol:0, unit:"", why:"70 isn’t under 12 or under 18, so the first two tests are False. `70 >= 65` is True, so price is **4**, and the `else` is skipped.", wrongs:[
-      {v:8, tol:0, why:"The `else` only runs when every test is False. `age >= 65` is True for 70, so that branch runs first."},
-      {v:5, tol:0, why:"`70 < 18` is False, so that branch doesn’t run."},
-      {v:3, tol:0, why:"`70 < 12` is False, so the first branch is skipped."}
+    {id:"t2u8-l3-x2", type:"number", q:"What does this program print? Work it out first, then check in the Scratchpad.\n\n`age = 70`\n`if age < 12:`\n`    price = 3`\n`elif age < 18:`\n`    price = 5`\n`elif age >= 65:`\n`    price = 4`\n`else:`\n`    price = 8`\n`print(price)`", answer:4, tol:0, unit:"", why:"70 isn’t under 12 or under 18, so the first two tests are False. `70 >= 65` is True, so the price is **4** and Python skips the `else`.", wrongs:[
+      {v:8, tol:0, why:"The `else` runs only when every test is False. For 70, `age >= 65` is True, so Python uses that branch."},
+      {v:5, tol:0, why:"`70 < 18` is False, so Python doesn’t run that branch."},
+      {v:3, tol:0, why:"`70 < 12` is False, so Python skips the first branch."}
     ]},
     {id:"t2u8-l3-x4", type:"mcq", q:"A store gives free delivery when `total >= 50 or is_member`. Which customer does **not** get it?", options:[
-      {t:"Total 30, not a member", ok:true, why:"Right. `30 >= 50` is False and `is_member` is False. `or` needs at least one True, so the result is False."},
-      {t:"Total 60, not a member", why:"`60 >= 50` is True, and one True side is enough for `or`."},
-      {t:"Total 20, a member", why:"`is_member` is True, which is enough for `or`."},
-      {t:"Total 50, not a member", why:"`50 >= 50` is True, because `>=` includes equal."}
+      {t:"Total 30, not a member", ok:true, why:"`30 >= 50` is False, and `is_member` is False too. `or` needs at least one True, so this customer pays for delivery."},
+      {t:"Total 60, not a member", why:"`60 >= 50` is True, and `or` needs only one True side."},
+      {t:"Total 20, a member", why:"`is_member` is True, and `or` needs only one True side."},
+      {t:"Total 50, not a member", why:"`50 >= 50` is True, because `>=` also accepts an equal number."}
     ]},
       {id:"t2u8-l3-x8", type:"explain", q:"Explain why indentation matters in Python in a way it doesn’t in many other languages. Use an `if` block as your example.", hint:"What marks which lines belong to an `if` in Python?", model:"In many languages, indentation is only tidiness. In Python, the indentation itself is the grammar. The lines indented under a line ending in a colon form a block. The block ends when the indentation goes back. Take `if temp > 30:` followed by two indented `print` lines and one unindented one. The indented lines run only when the test is True. The last line runs every time. Moving a line in or out changes what the program does. Inconsistent indentation causes an IndentationError. The standard is four spaces.", points:["Says that in Python indentation decides which lines belong to a block", "Mentions the colon at the end of the `if` line", "Uses an example to show indented lines run only when the test is True", "Mentions IndentationError or the four-space standard"]}
    ],
@@ -766,28 +766,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l3-x6", type:"mcq", q:"Kenji writes:\n\n`city = \"oslo\"`\n`city.upper()`\n`print(city)`\n\nWhat appears?", options:[
-      {t:"oslo", ok:true, why:"Right. Strings never change. `city.upper()` made a new string `'OSLO'`, but nothing kept it. Write `city = city.upper()`."},
-      {t:"OSLO, in capitals", why:"That would need `city = city.upper()` or `print(city.upper())`. The result of line 2 was thrown away."},
-      {t:"Oslo, with only the O capitalized", why:"That’s what `title()` would make, and the result still wasn’t kept."},
-      {t:"An error: strings can’t be changed", why:"Calling `upper()` is fine; it just gives back a new string rather than changing the old one."}
+      {t:"oslo", ok:true, why:"A string never changes. `city.upper()` made a new string, `'OSLO'`, but the program didn’t keep it. Kenji can write `city = city.upper()`."},
+      {t:"OSLO, in capitals", why:"To get this, Kenji would need `city = city.upper()` or `print(city.upper())`. The program threw away the result of line 2."},
+      {t:"Oslo, with only the O capitalized", why:"`title()` would make this, and Kenji’s program didn’t keep the result anyway."},
+      {t:"An error: strings can’t be changed", why:"`upper()` works fine on a string. It gives back a new string and leaves the old one as it was."}
     ]},
     {id:"t2u8-l3-x5", type:"match", q:"`text = \"  Tea, Cake  \"`. Match each expression with its result.", pairs:[
-      ["`text.strip()`","`'Tea, Cake'`","`strip()` removes the spaces at both ends only."],
-      ["`text.strip().lower()`","`'tea, cake'`","Strip first, then make everything lowercase."],
-      ["`text.strip().split(\", \")`","`['Tea', 'Cake']`","`split(\", \")` cuts at each comma-and-space and gives a list."],
-      ["`text.replace(\"Cake\", \"Scones\")`","`'  Tea, Scones  '`","`replace()` swaps the word but leaves the outer spaces, because there’s no `strip()`."]
+      ["`text.strip()`","`'Tea, Cake'`","`strip()` removes the spaces at both ends and nothing else."],
+      ["`text.strip().lower()`","`'tea, cake'`","`strip()` removes the outer spaces first, and then `lower()` makes everything lowercase."],
+      ["`text.strip().split(\", \")`","`['Tea', 'Cake']`","`split(\", \")` cuts the text wherever it finds a comma and a space, and it gives you a list."],
+      ["`text.replace(\"Cake\", \"Scones\")`","`'  Tea, Scones  '`","`replace()` swaps the word. The outer spaces stay, because the line has no `strip()`."]
     ]},
-    {id:"t2u8-l7-x1", type:"number", q:"What does `print(len(\"Hello, Mei\"))` show? Count on paper first, then check in the Scratchpad.", answer:10, tol:0, unit:"characters", why:"H-e-l-l-o is 5, the comma is 1, the space is 1, and M-e-i is 3: 5 + 1 + 1 + 3 = **10**. `len()` counts every character, including spaces and punctuation.", wrongs:[
-      {v:8, tol:0, why:"That counts only the letters. `len()` also counts the comma and the space."},
-      {v:9, tol:0, why:"One character is missing: did you count both the comma and the space?"},
-      {v:2, tol:0, why:"That counts the words. `len()` on text counts characters."}
+    {id:"t2u8-l7-x1", type:"number", q:"What does `print(len(\"Hello, Mei\"))` show? Count on paper first, then check in the Scratchpad.", answer:10, tol:0, unit:"characters", why:"`len()` counts every character, even spaces and punctuation. H-e-l-l-o is 5, the comma is 1, the space is 1 and M-e-i is 3: 5 + 1 + 1 + 3 = **10**.", wrongs:[
+      {v:8, tol:0, why:"You counted only the letters. `len()` also counts the comma and the space."},
+      {v:9, tol:0, why:"You missed one character. Did you count both the comma and the space?"},
+      {v:2, tol:0, why:"You counted the words, but `len()` counts the characters when you give it text."}
     ]},
     {id:"t2u8-l3-x7", type:"match", q:"`word = \"garden\"`. Match each expression with its result.", pairs:[
-      ["`word[0]`","`'g'`","Indexes start at 0, so index 0 is the first character."],
-      ["`word[-1]`","`'n'`","Negative indexes count from the end; -1 is the last character."],
-      ["`word[0:3]`","`'gar'`","From cut 0 up to (not including) cut 3: three characters."],
-      ["`word[3:]`","`'den'`","From cut 3 to the end."],
-      ["`len(word)`","`6`","Six characters. The last index is 5."]
+      ["`word[0]`","`'g'`","Indexes start at 0, so `word[0]` is the first character."],
+      ["`word[-1]`","`'n'`","Negative indexes count from the end, so -1 is the last character."],
+      ["`word[0:3]`","`'gar'`","The slice starts at cut 0 and stops at cut 3, so you get the first three characters."],
+      ["`word[3:]`","`'den'`","The slice starts at cut 3 and goes on to the end of the word."],
+      ["`len(word)`","`6`","“garden” has six characters. The last index is 5, because counting starts at 0."]
     ]}
    ],
    apply:{intro:"Investigate a piece of text of your choice. You can do both tasks in the Python Lab.", tasks:[
@@ -903,28 +903,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l4-x1", type:"match", q:"`days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\"]`. Match each expression with its result.", pairs:[
-      ["`days[0]`","`'Mon'`","Indexes start at 0."],
-      ["`days[-1]`","`'Thu'`","-1 is the last item."],
-      ["`len(days)`","`4`","Four items, so the last index is 3."],
-      ["`days[4]`","`IndexError`","Index 4 would be a fifth item. There isn’t one."]
+      ["`days[0]`","`'Mon'`","Indexes start at 0, so this is the first item."],
+      ["`days[-1]`","`'Thu'`","Index -1 always means the last item."],
+      ["`len(days)`","`4`","The list has four items. The last index is 3, because counting starts at 0."],
+      ["`days[4]`","`IndexError`","Index 4 would be a fifth item, but the list has only four."]
     ]},
     {id:"t2u8-l4-x2", type:"mcq", q:"Oluwaseun writes `scores = [70, 55, 90]`, then `scores = scores.sort()`, then `print(scores)`. What appears?", options:[
-      {t:"None", ok:true, why:"Right. `.sort()` sorts the list in place and gives back `None`; assigning that to `scores` throws the list away. Use `scores.sort()` on its own line, or `scores = sorted(scores)`."},
-      {t:"[55, 70, 90]", why:"That’s what you’d get with `scores.sort()` alone or `sorted(scores)`. Assigning the result of `.sort()` gives `None`."},
-      {t:"[70, 55, 90]", why:"The original list was sorted, but the name `scores` was then tied to `None`, which is what gets printed."},
-      {t:"An error", why:"No error appears, which is what makes this bug sneaky: `scores` becomes `None`."}
+      {t:"None", ok:true, why:"`.sort()` sorts the list in place and gives back `None`. When Oluwaseun assigns that to `scores`, the list is lost. Use `scores.sort()` on its own line, or `scores = sorted(scores)`."},
+      {t:"[55, 70, 90]", why:"You’d get this with `scores.sort()` alone or with `sorted(scores)`. Here `scores` gets the result of `.sort()`, and that’s `None`."},
+      {t:"[70, 55, 90]", why:"The original list was sorted, but then the name `scores` was tied to `None`, so Python prints `None`."},
+      {t:"An error", why:"Python doesn’t report an error, so this bug is easy to miss: `scores` becomes `None`."}
     ]},
     {id:"t2u8-l4-x4", type:"order", q:"Put the output of this program in order.\n\n`for name in [\"Hana\", \"Sione\"]:`\n`    print(\"Hi\", name)`\n`    print(\"--\")`\n`print(\"Done\")`", items:[
-      {t:"Hi Hana", why:"The first round: `name` is \"Hana\"."},
-      {t:"--", why:"Still inside the first round: both indented lines run for each item."},
-      {t:"Hi Sione", why:"The second round starts with the next item."},
-      {t:"-- (a second time)", why:"The second round finishes."},
-      {t:"Done", why:"Not indented, so it runs once, after the loop."}
+      {t:"Hi Hana", why:"In the first round, `name` is \"Hana\"."},
+      {t:"--", why:"The first round isn’t over yet. Both indented lines run for each name."},
+      {t:"Hi Sione", why:"The second round starts with the next name, “Sione”."},
+      {t:"-- (a second time)", why:"The second indented line runs again, and then the second round is over."},
+      {t:"Done", why:"This line isn’t indented, so it runs only once, after the loop."}
     ]},
     {id:"t2u8-l4-x9", type:"number", q:"What does this print? Work it out round by round, then check in the Scratchpad.\n\n`tickets = 10`\n`for buyer in [\"Ana\", \"Kenji\", \"Mei\"]:`\n`    tickets -= 2`\n`print(tickets)`", answer:4, tol:0, unit:"", why:"The loop runs once for each of the three buyers, and each round takes away 2: 10 → 8 → 6 → **4**. `tickets -= 2` is short for `tickets = tickets - 2`.", wrongs:[
-      {v:8, tol:0, why:"That is after one round. The loop runs once for each of the three names."},
-      {v:6, tol:0, why:"That is after two rounds. There are three names in the list, so there are three rounds."},
-      {v:16, tol:0, why:"`-=` subtracts. `+=` would add."}
+      {v:8, tol:0, why:"You stopped after one round, but the loop runs once for each of the three names."},
+      {v:6, tol:0, why:"You stopped after two rounds. The list has three names, so the loop runs three times."},
+      {v:16, tol:0, why:"You added, but `-=` subtracts. Adding would be `+=`."}
     ]}
    ],
    apply:{intro:"Build two small list programs. You can do both in the Python Lab.", tasks:[
@@ -1031,22 +1031,22 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l4-x5", type:"sort", q:"`phone = {\"Dmitri\": \"555-0101\", \"Ana\": \"555-0144\"}`. Which lines run safely, and which stop with an error?", buckets:["Runs fine","Stops with an error"], items:[
-      {t:"`print(phone[\"Ana\"])`", b:0, why:"\"Ana\" is a key, so this prints her number."},
-      {t:"`print(phone[\"Mei\"])`", b:1, why:"\"Mei\" isn’t a key: `KeyError: 'Mei'`."},
-      {t:"`print(phone.get(\"Mei\", \"unknown\"))`", b:0, why:"`get()` returns the default, \"unknown\", instead of stopping with an error."},
-      {t:"`phone[\"Mei\"] = \"555-0199\"`", b:0, why:"Assigning to a new key adds the pair. Only reading a missing key is an error."},
-      {t:"`print(\"555-0101\" in phone)`", b:0, why:"It runs and prints False: `in` checks keys, and \"555-0101\" is a value."},
-      {t:"`print(phone[0])`", b:1, why:"Dictionaries aren’t looked up by position. 0 isn’t a key, so this is a KeyError."}
+      {t:"`print(phone[\"Ana\"])`", b:0, why:"\"Ana\" is a key in `phone`, so this prints her number."},
+      {t:"`print(phone[\"Mei\"])`", b:1, why:"\"Mei\" isn’t a key in `phone`, so Python stops with `KeyError: 'Mei'`."},
+      {t:"`print(phone.get(\"Mei\", \"unknown\"))`", b:0, why:"\"Mei\" isn’t a key, but `get()` returns the default, \"unknown\", and the program keeps going."},
+      {t:"`phone[\"Mei\"] = \"555-0199\"`", b:0, why:"When you assign to a new key, Python adds the pair. You get an error only when you read a key that’s missing."},
+      {t:"`print(\"555-0101\" in phone)`", b:0, why:"This line runs and prints False. `in` checks the keys, and \"555-0101\" is a value."},
+      {t:"`print(phone[0])`", b:1, why:"You can’t look things up in a dictionary by position. 0 isn’t a key, so Python stops with a KeyError."}
     ]},
     {id:"t2u8-l8-x1", type:"mcq", q:"`ages = {\"Ana\": 30, \"Kenji\": 25}`. What does this loop print?\n\n`for name in ages:`\n`    print(name)`", options:[
-      {t:"`Ana`, then `Kenji`", ok:true, why:"Right. A plain `for` loop over a dictionary gives its keys, in the order they were added."},
-      {t:"`30`, then `25`", why:"Those are the values. A plain loop gives the keys; use `.items()` to get the values too."},
-      {t:"`Ana 30`, then `Kenji 25`", why:"That needs `for name, age in ages.items():` and `print(name, age)`."},
-      {t:"`0`, then `1`", why:"Dictionaries don’t use positions. The loop gives the keys."}
+      {t:"`Ana`, then `Kenji`", ok:true, why:"A plain `for` loop over a dictionary gives you its keys, in the order they were added."},
+      {t:"`30`, then `25`", why:"30 and 25 are the values. A plain loop gives you the keys, and `.items()` gives you the values too."},
+      {t:"`Ana 30`, then `Kenji 25`", why:"For this output you’d need `for name, age in ages.items():` and `print(name, age)`."},
+      {t:"`0`, then `1`", why:"A dictionary doesn’t use positions, so the loop gives you the keys."}
     ]},
-    {id:"t2u8-l8-x2", type:"number", q:"What does this program print? Work it out on paper, then check in the Scratchpad.\n\n`prices = {\"tea\": 3.0, \"jam\": 2.5}`\n`basket = [\"tea\", \"jam\", \"tea\", \"bread\"]`\n`total = 0`\n`for item in basket:`\n`    if item in prices:`\n`        total += prices[item]`\n`print(total)`", answer:8.5, tol:0.001, unit:"", why:"Tea 3.0, jam 2.5, tea 3.0 again: 3.0 + 2.5 + 3.0 = **8.5**. \"bread\" isn’t a key in `prices`, so the `if` skips it.", wrongs:[
-      {v:5.5, tol:0.001, why:"That counts tea only once. The loop runs once for each item in the basket, and tea is in it twice."},
-      {v:11.5, tol:0.001, why:"Bread has no price, so nothing is added for it. Did you add 3.0 for bread?"}
+    {id:"t2u8-l8-x2", type:"number", q:"What does this program print? Work it out on paper, then check in the Scratchpad.\n\n`prices = {\"tea\": 3.0, \"jam\": 2.5}`\n`basket = [\"tea\", \"jam\", \"tea\", \"bread\"]`\n`total = 0`\n`for item in basket:`\n`    if item in prices:`\n`        total += prices[item]`\n`print(total)`", answer:8.5, tol:0.001, unit:"", why:"Tea is 3.0, jam is 2.5 and the second tea is 3.0: 3.0 + 2.5 + 3.0 = **8.5**. \"bread\" isn’t a key in `prices`, so the `if` skips it.", wrongs:[
+      {v:5.5, tol:0.001, why:"You counted tea only once. The loop runs once for each item in the basket, and tea is in it twice."},
+      {v:11.5, tol:0.001, why:"Did you add 3.0 for bread? It has no price in `prices`, so the program adds nothing for it."}
     ]},
       {id:"t2u8-l4-x8", type:"explain", q:"A store keeps its prices in Python. Explain why a dictionary suits looking up “the price of tea” better than a list, and how to avoid a KeyError when an item is missing.", hint:"A list finds things by position. What does a dictionary find things by?", model:"A list finds things by position, counting from 0, so to get the price of tea you would need to know or search for tea’s place in the list. A dictionary stores pairs of keys and values, such as `prices = {\"tea\": 2.5, \"rice\": 3}`, so `prices[\"tea\"]` looks the price up directly by name, and each key appears only once. Asking for a key that isn’t there, such as `prices[\"milk\"]`, stops the program with a KeyError. Check first with `\"milk\" in prices`, which checks the keys, or use `prices.get(\"milk\", 0)`, which gives a default instead of an error.", points:["Says a list finds items by position (index)", "Says a dictionary looks values up by key (name)", "Says a missing key causes a KeyError", "Gives a way to avoid it: `in` or `get()` with a default"]}
    ],
@@ -1150,26 +1150,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l9-x1", type:"match", q:"Match each `range()` with the numbers it produces.", pairs:[
-      ["`range(3)`","0, 1, 2","With one number, it starts at 0 and stops before 3."],
-      ["`range(2, 5)`","2, 3, 4","Start at 2, stop before 5."],
-      ["`range(0, 10, 3)`","0, 3, 6, 9","Step 3: 0, 3, 6, 9. The next, 12, is past the stop."],
-      ["`range(3, 0, -1)`","3, 2, 1","A negative step counts down, stopping before 0."]
+      ["`range(3)`","0, 1, 2","With only one number, `range()` starts at 0 and stops before that number."],
+      ["`range(2, 5)`","2, 3, 4","This range starts at 2 and stops before 5."],
+      ["`range(0, 10, 3)`","0, 3, 6, 9","The third number is the step, so you go up by 3 each time. The next number would be 12, and that’s past the stop."],
+      ["`range(3, 0, -1)`","3, 2, 1","With a negative step, `range()` counts down. It stops before 0."]
     ]},
-    {id:"t2u8-l4-x3", type:"number", q:"What does this print? Work it out first, then run it in the Scratchpad to check.\n\n`total = 0`\n`for n in range(1, 5):`\n`    total += n`\n`print(total)`", answer:10, tol:0, unit:"", why:"`range(1, 5)` gives 1, 2, 3, 4 (stopping before 5). 1 + 2 + 3 + 4 = **10**.", wrongs:[
-      {v:15, tol:0, why:"That includes 5. `range(1, 5)` stops before its end number."},
-      {v:6, tol:0, why:"That’s 1 + 2 + 3, one round too few. The loop also adds 4."},
-      {v:4, tol:0, why:"That’s the number of rounds, not the total. `total += n` adds each number."}
+    {id:"t2u8-l4-x3", type:"number", q:"What does this print? Work it out first, then run it in the Scratchpad to check.\n\n`total = 0`\n`for n in range(1, 5):`\n`    total += n`\n`print(total)`", answer:10, tol:0, unit:"", why:"`range(1, 5)` gives 1, 2, 3, 4, because it stops before 5. 1 + 2 + 3 + 4 = **10**.", wrongs:[
+      {v:15, tol:0, why:"You added 5 too, but `range(1, 5)` stops before its end number."},
+      {v:6, tol:0, why:"You added 1 + 2 + 3 and stopped one round too early. The loop also adds 4."},
+      {v:4, tol:0, why:"You counted the rounds. `total += n` adds each number to the total."}
     ]},
     {id:"t2u8-l4-x6", type:"mcq", q:"Hana’s program freezes:\n\n`count = 0`\n`while count < 5:`\n`    print(count)`\n\nWhat’s wrong?", options:[
-      {t:"Nothing inside the loop changes `count`", ok:true, why:"Right. `count < 5` stays True forever: this is an infinite loop that prints 0 again and again. Add `count += 1` inside the loop to move `count` toward 5."},
-      {t:"`while` should be `for`", why:"A `for` loop would work too (`for count in range(5):`), but the `while` is fine once something updates `count`."},
-      {t:"The `print()` line must come after the loop", why:"`print()` inside a loop is fine. The loop never ends because `count` never changes."},
-      {t:"The condition should be `count > 5`", why:"That would be False straight away, so the loop wouldn’t run at all."}
+      {t:"Nothing inside the loop changes `count`", ok:true, why:"Nothing changes `count`, so `count < 5` stays True and the program prints 0 forever. This is called an infinite loop. Hana can add `count += 1` inside the loop to move `count` toward 5."},
+      {t:"`while` should be `for`", why:"A `for` loop would work too (`for count in range(5):`), but Hana’s `while` is fine once something updates `count`."},
+      {t:"The `print()` line must come after the loop", why:"It’s fine to put `print()` inside a loop. This loop never ends because `count` never changes."},
+      {t:"The condition should be `count > 5`", why:"Then the condition would be False from the start, and the loop wouldn’t run at all."}
     ]},
-    {id:"t2u8-l4-x7", type:"number", q:"How many rounds does this loop run? Work it out first, then add `print(n)` inside the loop and run it to check.\n\n`n = 1`\n`while n < 50:`\n`    n = n * 3`", answer:4, tol:0, unit:"rounds", why:"n goes 1 → 3 → 9 → 27 → 81. After the fourth round n is 81, which isn’t under 50, so the loop stops: **4** rounds.", wrongs:[
-      {v:3, tol:0, why:"After three rounds n is 27, still under 50, so a fourth round runs."},
-      {v:5, tol:0, why:"After the fourth round n is 81; the condition is False, so there’s no fifth round."},
-      {v:50, tol:0, why:"50 is the limit for n, not the number of rounds."}
+    {id:"t2u8-l4-x7", type:"number", q:"How many rounds does this loop run? Work it out first, then add `print(n)` inside the loop and run it to check.\n\n`n = 1`\n`while n < 50:`\n`    n = n * 3`", answer:4, tol:0, unit:"rounds", why:"n goes 1 → 3 → 9 → 27 → 81. After the fourth round n is 81. That isn’t under 50, so the loop stops after **4** rounds.", wrongs:[
+      {v:3, tol:0, why:"After three rounds n is 27. That’s still under 50, so a fourth round runs."},
+      {v:5, tol:0, why:"After the fourth round n is 81. The condition is now False, so there’s no fifth round."},
+      {v:50, tol:0, why:"50 is the limit for n. You need to count how many times the loop runs."}
     ]}
    ],
    apply:{intro:"Two short loop programs. You can do both in the Python Lab.", tasks:[
@@ -1278,33 +1278,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l5-x1", type:"match", q:"`def greet(name, greeting=\"Hello\"):` then the call `greet(\"Ana\")`. Match each part with what it is.", pairs:[
-      ["`def`","The keyword that creates a function","`def` starts every function definition."],
-      ["`name`","A parameter","Parameters are the placeholder names in the definition."],
-      ["`\"Ana\"`","An argument","Arguments are the actual values passed in a call."],
-      ["`greeting=\"Hello\"`","A parameter with a default value","It’s used when the call leaves that argument out, as this one does."]
+      ["`def`","The keyword that creates a function","Every function definition starts with `def`."],
+      ["`name`","A parameter","`name` is a placeholder in the definition, and we call those parameters."],
+      ["`\"Ana\"`","An argument","“Ana” is a real value that you pass in the call, and we call those arguments."],
+      ["`greeting=\"Hello\"`","A parameter with a default value","The function uses “Hello” when a call leaves the greeting out, as this one does."]
     ]},
     {id:"t2u8-l5-x2", type:"mcq", q:"Lucía writes:\n\n`def double(n):`\n`    print(n * 2)`\n\n`result = double(4) + 1`\n\nWhat happens?", options:[
-      {t:"It prints 8, then stops with a TypeError, because `double(4)` gave back `None`", ok:true, why:"Right. The function prints 8 but returns nothing, so the call is `None`, and `None + 1` is `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. Change `print` to `return`."},
-      {t:"`result` becomes 9", why:"That would work only if the function **returned** `n * 2`. Printing shows 8 but doesn’t hand it back."},
-      {t:"It prints 9", why:"Nothing prints 9. The function prints 8; then adding 1 to `None` fails."},
-      {t:"`result` becomes 8", why:"The `+ 1` is attempted on `None`, which is an error, so `result` is never set."}
+      {t:"It prints 8, then stops with a TypeError, because `double(4)` gave back `None`", ok:true, why:"The function prints 8 but returns nothing, so the call gives `None`. Then `None + 1` stops with `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. Lucía should change `print` to `return`."},
+      {t:"`result` becomes 9", why:"You’d get 9 only if the function **returned** `n * 2`. Printing shows 8 on the screen but doesn’t give it back to the program."},
+      {t:"It prints 9", why:"The program never prints 9. The function prints 8, and then you get an error because Python can’t add 1 to `None`."},
+      {t:"`result` becomes 8", why:"Python tries to add 1 to `None`, and that’s an error. So `result` never gets a value."}
     ]},
-    {id:"t2u8-l5-x3", type:"number", q:"What does this print? Work it out first, then check in the Scratchpad.\n\n`def ticket_total(price, people=1):`\n`    return price * people`\n\n`print(ticket_total(6) + ticket_total(6, 3))`", answer:24, tol:0, unit:"", why:"`ticket_total(6)` uses the default `people=1` and returns 6. `ticket_total(6, 3)` returns 18. 6 + 18 = **24**.", wrongs:[
-      {v:18, tol:0, why:"That’s only the second call. The first call returns 6 (with the default of 1 person), and the two are added."},
-      {v:36, tol:0, why:"That treats both calls as 3 people. The first call leaves `people` out, so it uses the default, 1."},
-      {v:12, tol:0, why:"That treats both calls as 1 person. The second call passes 3 for `people`."}
+    {id:"t2u8-l5-x3", type:"number", q:"What does this print? Work it out first, then check in the Scratchpad.\n\n`def ticket_total(price, people=1):`\n`    return price * people`\n\n`print(ticket_total(6) + ticket_total(6, 3))`", answer:24, tol:0, unit:"", why:"`ticket_total(6)` uses the default `people=1` and returns 6. `ticket_total(6, 3)` returns 18. Added together, 6 + 18 = **24**.", wrongs:[
+      {v:18, tol:0, why:"You have only the second call. The first call returns 6 (with the default of 1 person), and the two results are added."},
+      {v:36, tol:0, why:"You used 3 people in both calls. The first call leaves `people` out, so it uses the default, 1."},
+      {v:12, tol:0, why:"You used 1 person in both calls. The second call passes 3 for `people`."}
     ]},
     {id:"t2u8-l5-x6", type:"mcq", q:"Fatima’s script starts with `print(math.sqrt(49))` and stops with `NameError: name 'math' is not defined. Did you forget to import 'math'?` What fixes it?", options:[
-      {t:"Add `import math` at the top of the file", ok:true, why:"Right. Modules from the standard library must be imported before you use them. The hint says exactly that."},
-      {t:"Install `math` from the internet with pip", why:"`math` comes with Python as part of the standard library; it only needs importing."},
-      {t:"Change it to `Math.sqrt(49)`", why:"Names are case-sensitive and the module is `math`, lowercase. The missing piece is the import."},
-      {t:"Rename the file to `math.py`", why:"Naming your file like a module can hide the real module. Keep your own file names different."}
+      {t:"Add `import math` at the top of the file", ok:true, why:"You have to import a module from the standard library before you use it. The hint in the error message tells Fatima the same thing."},
+      {t:"Install `math` from the internet with pip", why:"`math` comes with Python as part of the standard library, so Fatima only needs to import it."},
+      {t:"Change it to `Math.sqrt(49)`", why:"The module is called `math`, in lowercase, and Python cares about capital letters. Fatima’s script is missing the import."},
+      {t:"Rename the file to `math.py`", why:"If your file has the same name as a module, it can hide the real module. Give your own files different names."}
     ]},
     {id:"t2u8-l5-x7", type:"mcq", q:"Sione’s program has `import random` and then `random.randint(1, 6)`, but it fails with `module 'random' has no attribute 'randint'`. His file is called `random.py`. What’s going on?", options:[
-      {t:"Python imported his own `random.py` instead of the real module; renaming his file fixes it", ok:true, why:"Right. Python looks in the script’s own folder first, so a file called `random.py` there hides the standard one. Rename it (for example `dice.py`)."},
-      {t:"`randint` was removed from recent versions of Python", why:"It’s still there. The error comes from importing the wrong file."},
-      {t:"He needs `import randint` as well", why:"`randint` is a tool inside the `random` module, not a module of its own. The real problem is his file name."},
-      {t:"`randint` only works with `range()`", why:"`randint` takes two numbers and needs no `range()`."}
+      {t:"Python imported his own `random.py` instead of the real module; renaming his file fixes it", ok:true, why:"Python looks in the script’s own folder first, so a file called `random.py` there hides the standard one. Sione can rename it (for example `dice.py`)."},
+      {t:"`randint` was removed from recent versions of Python", why:"`randint` is still in Python. Sione gets this error because Python imported the wrong file."},
+      {t:"He needs `import randint` as well", why:"`randint` is a tool inside the `random` module, so you can’t import it like a module. The trouble comes from the name of Sione’s file."},
+      {t:"`randint` only works with `range()`", why:"`randint` takes two numbers and doesn’t need `range()`."}
     ]}
    ],
    apply:{intro:"Write and test your own functions, then borrow from the standard library. You can do both tasks in the Python Lab.", tasks:[
@@ -1417,26 +1417,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u8-l10-x1", type:"sort", q:"Sort each mistake by when Python finds it.", buckets:["While reading: nothing runs","While running: earlier lines run first"], items:[
-      {t:"A missing colon after `if score > 50`", b:0, why:"Broken grammar is a SyntaxError, found before any line runs."},
-      {t:"A misspelled variable name, `totl` instead of `total`", b:1, why:"The grammar is fine. Python finds the unknown name only when it reaches that line: a NameError."},
-      {t:"A missing closing quote", b:0, why:"An unclosed string breaks the grammar: a SyntaxError, found while reading."},
-      {t:"Dividing by `len()` of an empty list", b:1, why:"Python can only know the list is empty when the program runs: a ZeroDivisionError."},
-      {t:"A line after `else:` that isn’t indented", b:0, why:"An IndentationError is a kind of SyntaxError, found while reading."},
-      {t:"`int(\"ten\")`", b:1, why:"The grammar is fine; the value can’t be converted when the line runs: a ValueError."}
+      {t:"A missing colon after `if score > 50`", b:0, why:"A missing colon breaks Python’s grammar. Python finds this SyntaxError before it runs any line."},
+      {t:"A misspelled variable name, `totl` instead of `total`", b:1, why:"The grammar is fine, so the program starts. Python notices the unknown name only when it reaches that line, and then you get a NameError."},
+      {t:"A missing closing quote", b:0, why:"A string without its closing quote breaks Python’s grammar. Python finds this SyntaxError while it’s reading the file."},
+      {t:"Dividing by `len()` of an empty list", b:1, why:"Python can’t know that the list is empty until the program runs. Then it stops with a ZeroDivisionError."},
+      {t:"A line after `else:` that isn’t indented", b:0, why:"An IndentationError is a kind of SyntaxError, so Python finds it while it’s reading the file."},
+      {t:"`int(\"ten\")`", b:1, why:"The grammar is fine, but “ten” can’t be converted when the line runs, so you get a ValueError."}
     ]},
     {id:"t2u8-l5-x4", type:"order", q:"A traceback ends like this:\n\n`File \"shop.py\", line 12, in <module>`\n`File \"shop.py\", line 7, in checkout`\n`File \"shop.py\", line 3, in price_of`\n`KeyError: 'jam'`\n\nPut the parts in the order you should **read** them.", items:[
-      {t:"`KeyError: 'jam'`: what went wrong", why:"Start at the bottom: the error type and message. Someone looked up the key 'jam' and it isn’t there."},
-      {t:"Line 3, in `price_of`: where it failed", why:"The last frame is the deepest call, the exact line where the error happened."},
-      {t:"Line 7, in `checkout`: who called `price_of`", why:"One step up shows the caller, which may be where the bad item came from."},
-      {t:"Line 12, the main program: where it started", why:"The top frame is the beginning of the chain, often useful for seeing which data was used."}
+      {t:"`KeyError: 'jam'`: what went wrong", why:"Start at the bottom with the error type and the message. The program looked up the key 'jam', and it isn’t there."},
+      {t:"Line 3, in `price_of`: where it failed", why:"The last frame shows the deepest call and the line where the error happened."},
+      {t:"Line 7, in `checkout`: who called `price_of`", why:"One step up you can see who called `price_of`. The bad item may have come from there."},
+      {t:"Line 12, the main program: where it started", why:"The top frame shows where the program started. It often helps you see which data was used."}
     ]},
     {id:"t2u8-l5-x5", type:"match", q:"Match each line with the error it causes.", pairs:[
       ["`print(\"Total: \" + 5)`","TypeError","You can’t join text and a number with `+`. Use an f-string or `str(5)`."],
-      ["`int(\"five\")`","ValueError","`int()` accepts strings, but this one isn’t written as a number."],
-      ["`[\"a\", \"b\"][2]`","IndexError","A two-item list has indexes 0 and 1 only."],
-      ["`{\"tea\": 3}[\"Tea\"]`","KeyError","Keys are case-sensitive: \"Tea\" isn’t \"tea\"."],
+      ["`int(\"five\")`","ValueError","`int()` accepts strings, but “five” isn’t written in digits."],
+      ["`[\"a\", \"b\"][2]`","IndexError","A list with two items has only the indexes 0 and 1."],
+      ["`{\"tea\": 3}[\"Tea\"]`","KeyError","Capital letters matter in keys, so \"Tea\" isn’t the same as \"tea\"."],
       ["`prnt(\"hi\")`","NameError","Python doesn’t know the name `prnt` and suggests `print`."],
-      ["`10 / 0`","ZeroDivisionError","Dividing by zero has no answer."]
+      ["`10 / 0`","ZeroDivisionError","You can’t divide a number by zero."]
     ]},
       {id:"t2u8-l5-x8", type:"explain", q:"A program stops with a traceback whose last line is `KeyError: 'milk'`. Explain how to read the traceback to find the problem, and why the cause may not be on the line Python points to.", hint:"“Most recent call last”: which end do you start from?", model:"A traceback lists the steps Python was taking, “most recent call last”, so I read it from the bottom up. The last line names the error and the message. Here, a dictionary was asked for the key `'milk'`, which isn’t there. Just above is the line where it happened. Further up are the lines that called it, back to the main program. The line Python names is only where it noticed the problem. The cause may be in one of those earlier steps. For example, “milk” may arrive in a shopping list passed in from higher up. I fix the first error, then run again.", points:["Says to read the traceback from the bottom up", "Says the last line gives the error type and message", "Says the line above shows where it happened, and the lines higher up show who called it", "Says the cause can be higher up than where Python noticed it"]}
    ],
@@ -1452,18 +1452,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u8-q02","t2u8-q11","t2u8-q14","t2u8-q17","t2u8-q21","t2u8-q25","t2u8-q29","t2u8-q32","t2u8-q37","t2u8-q36","t2u8-q44","t2u8-q40"],
   cpBank:[
-    {id:"t2u8-cp01", lesson:"t2u8-l1", level:1, q:"Ama is at the `>>>` prompt of the Python REPL and has finished experimenting. What should she type to leave it?", options:[{t:"`print(\"bye\")`", why:"That just prints a word. The REPL keeps running and shows `>>>` again."}, {t:"`exit()`", ok:true, why:"`exit()` leaves the REPL and takes her back to the terminal’s normal prompt."}, {t:"`python3`", why:"That’s the terminal command that starts Python. Inside the REPL it isn’t Python code."}, {t:"`# exit`", why:"A line starting with `#` is a comment, so Python ignores it."}]},
-    {id:"t2u8-cp02", lesson:"t2u8-l1", level:2, q:"Someone Bilal doesn’t know shares `speedup.py` in a group chat, saying it makes laptops faster. What’s the sensible choice?", options:[{t:"Don’t run it until he has read and understood it", ok:true, why:"A script can do anything Bilal can do on his computer, including deleting files. Run only code you trust and understand."}, {t:"Run it in the REPL, where code can’t change files", why:"Python code can change files wherever it runs. The REPL is no safety net."}, {t:"Run it, because Python is designed to be safe", why:"Python is designed to be readable, not harmless. A script runs with all of his permissions."}, {t:"Rename it to `.txt` first, then run it", why:"A new name doesn’t change what the code does. Reading it first is what protects him."}]},
-    {id:"t2u8-cp03", lesson:"t2u8-l2", level:2, q:"What does `print(10 - 2 ** 3)` show?", options:[{t:"`512`", why:"That works left to right, as `(10 - 2) ** 3`. But `**` comes before `-`."}, {t:"`4`", why:"That reads `**` as multiplication. `2 ** 3` means 2 × 2 × 2, which is 8."}, {t:"`2.0`", why:"Only `/` turns the answer into a float. Every number here is whole, so the result is an int."}, {t:"`2`", ok:true, why:"`**` is worked out first: `2 ** 3` is 8, and 10 - 8 is 2."}]},
-    {id:"t2u8-cp04", lesson:"t2u8-l6", level:3, q:"Leila’s program does `price = float(input(\"Price? \"))`. She types `2,5`, with a comma, the way prices are written in her country. What happens?", options:[{t:"`price` becomes 2.5", why:"Python always uses a dot for decimals. The comma makes the text unreadable as a number."}, {t:"`price` becomes 25, ignoring the comma", why:"Python doesn’t drop the comma. It refuses the whole text."}, {t:"It stops with a ValueError", ok:true, why:"`float()` only understands a dot as the decimal point. Text it can’t read as a number gives `ValueError: could not convert string to float: '2,5'`."}, {t:"It stops with a TypeError", why:"A TypeError means the wrong type, such as text plus a number. Here a string is fine, but its value can’t be converted: a ValueError."}]},
-    {id:"t2u8-cp05", lesson:"t2u8-l4", level:1, q:"`menu = [\"green tea\", \"cake\"]`. What does `\"tea\" in menu` give?", options:[{t:"`True`", why:"That’s how `in` works on a string, where any piece of the text counts. On a list, it compares whole items."}, {t:"`False`", ok:true, why:"With a list, `in` checks whether any item **equals** `\"tea\"`. `\"green tea\"` contains it, but isn’t equal to it."}, {t:"`0`", why:"`in` answers yes or no, with `True` or `False`. It doesn’t give a position."}, {t:"An error, because `in` only works with strings", why:"`in` works on lists too: it’s True if any item equals the value."}]},
-    {id:"t2u8-cp06", lesson:"t2u8-l7", level:3, q:"`order = \"tea, cake\"`. What does `order.split(\",\")` give?", options:[{t:"`['tea', ' cake']`", ok:true, why:"`split(\",\")` cuts at each comma and keeps everything else, including the space before “cake”. `.strip()` on each piece would remove it."}, {t:"`['tea', 'cake']`", why:"`split(\",\")` cuts only at commas. The space after the comma stays at the start of the second piece."}, {t:"`['tea,', 'cake']`", why:"That’s what `split()` with no argument gives, cutting at spaces. With `\",\"`, the text is cut at the comma, and the comma is removed."}, {t:"`'tea cake'`", why:"`split()` gives back a list of pieces, not one string."}]},
-    {id:"t2u8-cp07", lesson:"t2u8-l3", level:3, q:"A quiz has `answer = input(\"7 + 3 = \")` and then `if answer == 10:`. Ken types `10`. Why is he told he’s wrong?", options:[{t:"`==` should be `=` in an `if`", why:"`=` assigns a value, so `if answer = 10:` is a syntax error. `==` is right; the types are different."}, {t:"Python turns his answer into 10.0 first", why:"Nothing is converted. `input()` returns text, which doesn’t equal the number 10."}, {t:"The `if` line needs a space before its colon to work", why:"No space is needed before the colon. The comparison itself gives `False`."}, {t:"`input()` gives the string `\"10\"`, not the number 10", ok:true, why:"`\"10\" == 10` is `False`, because a string never equals a number. Convert with `int(answer)`, or compare with `\"10\"`."}]},
-    {id:"t2u8-cp08", lesson:"t2u8-l9", level:2, q:"What does `print(list(range(10, 0, -3)))` show?", options:[{t:"`[10, 7, 4, 1, -2]`", why:"`range` stops before it reaches the stop value, so it never goes past 0."}, {t:"`[10, 7, 4]`", why:"1 is still above the stop value, 0, so it’s included."}, {t:"`[10, 7, 4, 1]`", ok:true, why:"Start at 10 and go down by 3 while the numbers stay above 0. The stop value, 0, is never included."}, {t:"`[]`", why:"A negative step counts down, so going from 10 toward 0 works."}]},
-    {id:"t2u8-cp09", lesson:"t2u8-l4", level:2, q:"What does this print?\n\n`count = 0`\n`for ch in \"banana\":`\n`    if ch in \"aeiou\":`\n`        count += 1`\n`print(count)`", options:[{t:"`6`", why:"That counts every letter. The `if` lets only vowels add to `count`."}, {t:"`3`", ok:true, why:"The loop visits each letter in turn. Only the three a’s are in `\"aeiou\"`, so `count` goes up three times."}, {t:"`1`", why:"The loop runs once for each letter, and `count` goes up every time the `if` is true, not once per different vowel."}, {t:"`0`", why:"`in` checks whether each single letter appears in `\"aeiou\"`, and the a’s do."}]},
-    {id:"t2u8-cp10", lesson:"t2u8-l5", level:3, q:"`def first_long(words):`\n`    for w in words:`\n`        if len(w) > 4:`\n`            return w`\n\nWhat does `print(first_long([\"tea\", \"jam\", \"fig\"]))` show?", options:[{t:"`None`", ok:true, why:"No word is longer than 4 letters, so the loop ends without reaching `return`. A function that finishes without returning gives back `None`."}, {t:"`fig`", why:"`return w` runs only for a word longer than 4 letters, and none of these is."}, {t:"Nothing at all", why:"`print` always shows something. The function gives back `None`, so `None` is printed."}, {t:"An error, because the function returned nothing", why:"That’s allowed. Without a `return`, a function gives back `None`."}]},
-    {id:"t2u8-cp11", lesson:"t2u8-l5", level:2, q:"`def box_volume(w, h, d):` returns `w * h * d`. What happens when the program calls `box_volume(2, 3)`?", options:[{t:"It returns 6, using 1 for the missing `d`", why:"Python never guesses a value. Only a default such as `d=1` would fill the gap."}, {t:"It returns `None`, because `d` is missing", why:"The function body never runs: Python stops at the call with a TypeError."}, {t:"A NameError, because `d` is not defined", why:"Python reports the missing argument at the call, as a TypeError, before the body runs."}, {t:"A TypeError about the missing argument", ok:true, why:"All three parameters are required, because none has a default. Python stops with `TypeError: box_volume() missing 1 required positional argument: 'd'`."}]},
-    {id:"t2u8-cp12", lesson:"t2u8-l6", level:1, q:"Lin’s script starts with `DISCOUNT = 0.1`, written in capitals. What does that tell people reading the code?", options:[{t:"Python will refuse any change to it", why:"The capitals are a message to people reading the code, not a rule that Python checks."}, {t:"It’s a special kind of number", why:"`0.1` is an ordinary float. The capitals only say how readers should treat the name."}, {t:"Treat it as a fixed setting; don’t change it", ok:true, why:"All capitals, like `TAX_RATE = 0.2`, is the usual way to say “this is a fixed setting”."}, {t:"It’s a mistake, because every name must be lowercase", why:"Lowercase snake_case is for ordinary variables. All capitals is the usual style for fixed settings."}]}
+    {id:"t2u8-cp01", lesson:"t2u8-l1", level:1, q:"Ama is at the `>>>` prompt of the Python REPL and has finished experimenting. What should she type to leave it?", options:[{t:"`print(\"bye\")`", why:"This only prints a word. The REPL keeps running and shows `>>>` again."}, {t:"`exit()`", ok:true, why:"`exit()` leaves the REPL and takes her back to the terminal’s normal prompt."}, {t:"`python3`", why:"`python3` is a command for the terminal, where it starts Python. Inside the REPL it isn’t Python code."}, {t:"`# exit`", why:"A line starting with `#` is a comment, so Python ignores it."}]},
+    {id:"t2u8-cp02", lesson:"t2u8-l1", level:2, q:"Someone Bilal doesn’t know shares `speedup.py` in a group chat, saying it makes laptops faster. What’s the sensible choice?", options:[{t:"Don’t run it until he has read and understood it", ok:true, why:"A script can do anything on Bilal’s computer that he can do himself, even delete files. He should run only code that he trusts and understands."}, {t:"Run it in the REPL, where code can’t change files", why:"Python code can change files wherever it runs, so the REPL doesn’t protect him."}, {t:"Run it, because Python is designed to be safe", why:"Python is designed to be easy to read, but a script can still do harm. It runs with all of Bilal’s permissions."}, {t:"Rename it to `.txt` first, then run it", why:"The code does the same thing under a new name. Bilal is safer if he reads it first."}]},
+    {id:"t2u8-cp03", lesson:"t2u8-l2", level:2, q:"What does `print(10 - 2 ** 3)` show?", options:[{t:"`512`", why:"You worked from left to right, as in `(10 - 2) ** 3`. But `**` comes before `-`."}, {t:"`4`", why:"You read `**` as multiplication. `2 ** 3` means 2 × 2 × 2, and that’s 8."}, {t:"`2.0`", why:"Every number here is whole, so the result is an int. Only `/` would turn it into a float."}, {t:"`2`", ok:true, why:"Python works out `**` first. `2 ** 3` is 8, and 10 - 8 is 2."}]},
+    {id:"t2u8-cp04", lesson:"t2u8-l6", level:3, q:"Leila’s program does `price = float(input(\"Price? \"))`. She types `2,5`, with a comma, the way prices are written in her country. What happens?", options:[{t:"`price` becomes 2.5", why:"Python always uses a dot for decimals. Because of the comma, it can’t read the text as a number."}, {t:"`price` becomes 25, ignoring the comma", why:"Python doesn’t leave out the comma. It refuses the whole text."}, {t:"It stops with a ValueError", ok:true, why:"`float()` accepts only a dot as the decimal point. When it can’t read the text as a number, you get `ValueError: could not convert string to float: '2,5'`."}, {t:"It stops with a TypeError", why:"You get a TypeError when the type is wrong, such as text plus a number. Here a string is fine, but its value can’t be converted, so it’s a ValueError."}]},
+    {id:"t2u8-cp05", lesson:"t2u8-l4", level:1, q:"`menu = [\"green tea\", \"cake\"]`. What does `\"tea\" in menu` give?", options:[{t:"`True`", why:"`in` works like this on a string, where any piece of the text counts. On a list, it compares whole items."}, {t:"`False`", ok:true, why:"With a list, `in` checks whether any item **equals** `\"tea\"`. `\"green tea\"` contains the word, but it isn’t equal to it."}, {t:"`0`", why:"`in` answers yes or no, with `True` or `False`. It doesn’t tell you the position."}, {t:"An error, because `in` only works with strings", why:"`in` works on lists too. It gives True if any item equals the value."}]},
+    {id:"t2u8-cp06", lesson:"t2u8-l7", level:3, q:"`order = \"tea, cake\"`. What does `order.split(\",\")` give?", options:[{t:"`['tea', ' cake']`", ok:true, why:"`split(\",\")` cuts at each comma and keeps everything else, even the space before “cake”. You could remove the space with `.strip()` on each piece."}, {t:"`['tea', 'cake']`", why:"`split(\",\")` cuts only at commas, so the space after the comma stays at the start of the second piece."}, {t:"`['tea,', 'cake']`", why:"You’d get this from `split()` with no argument, because it cuts at spaces. With `\",\"`, Python cuts at the comma and removes it."}, {t:"`'tea cake'`", why:"`split()` gives you a list of pieces, so you don’t get one string back."}]},
+    {id:"t2u8-cp07", lesson:"t2u8-l3", level:3, q:"A quiz has `answer = input(\"7 + 3 = \")` and then `if answer == 10:`. Ken types `10`. Why is he told he’s wrong?", options:[{t:"`==` should be `=` in an `if`", why:"`=` assigns a value, so `if answer = 10:` is a syntax error. `==` is right here, but the two values have different types."}, {t:"Python turns his answer into 10.0 first", why:"Python doesn’t convert his answer. `input()` returns text, and text doesn’t equal the number 10."}, {t:"The `if` line needs a space before its colon to work", why:"You don’t need a space before the colon. The comparison gives `False`, and that’s why Ken is told he’s wrong."}, {t:"`input()` gives the string `\"10\"`, not the number 10", ok:true, why:"`\"10\" == 10` is `False`, because a string never equals a number. The program should convert with `int(answer)`, or compare with `\"10\"`."}]},
+    {id:"t2u8-cp08", lesson:"t2u8-l9", level:2, q:"What does `print(list(range(10, 0, -3)))` show?", options:[{t:"`[10, 7, 4, 1, -2]`", why:"`range` stops before it reaches the stop value, so it never goes past 0."}, {t:"`[10, 7, 4]`", why:"1 is still above the stop value, 0, so it’s included."}, {t:"`[10, 7, 4, 1]`", ok:true, why:"`range` starts at 10 and goes down by 3 as long as the numbers are above 0. It never includes the stop value, 0."}, {t:"`[]`", why:"A negative step counts down, so `range` can go from 10 toward 0."}]},
+    {id:"t2u8-cp09", lesson:"t2u8-l4", level:2, q:"What does this print?\n\n`count = 0`\n`for ch in \"banana\":`\n`    if ch in \"aeiou\":`\n`        count += 1`\n`print(count)`", options:[{t:"`6`", why:"You counted every letter. The `if` adds to `count` only when the letter is a vowel."}, {t:"`3`", ok:true, why:"The loop looks at one letter after another. Only the three a’s are in `\"aeiou\"`, so `count` goes up three times."}, {t:"`1`", why:"You counted each different vowel once. The loop runs once for each letter, and `count` goes up every time the `if` is true."}, {t:"`0`", why:"`in` checks whether each single letter appears in `\"aeiou\"`, and every a in “banana” does."}]},
+    {id:"t2u8-cp10", lesson:"t2u8-l5", level:3, q:"`def first_long(words):`\n`    for w in words:`\n`        if len(w) > 4:`\n`            return w`\n\nWhat does `print(first_long([\"tea\", \"jam\", \"fig\"]))` show?", options:[{t:"`None`", ok:true, why:"None of the words is longer than 4 letters, so the loop ends and Python never reaches `return`. A function that finishes without returning gives back `None`."}, {t:"`fig`", why:"`return w` runs only when a word is longer than 4 letters, and none of these words is."}, {t:"Nothing at all", why:"`print` always shows something. The function gives back `None`, so `None` is printed."}, {t:"An error, because the function returned nothing", why:"Python allows this. A function that doesn’t reach a `return` gives back `None`."}]},
+    {id:"t2u8-cp11", lesson:"t2u8-l5", level:2, q:"`def box_volume(w, h, d):` returns `w * h * d`. What happens when the program calls `box_volume(2, 3)`?", options:[{t:"It returns 6, using 1 for the missing `d`", why:"Python never guesses a missing value. It would use 1 only if the function had a default such as `d=1`."}, {t:"It returns `None`, because `d` is missing", why:"Python stops at the call with a TypeError, so the code inside the function never runs."}, {t:"A NameError, because `d` is not defined", why:"Python notices the missing argument at the call and reports a TypeError before the function’s code runs."}, {t:"A TypeError about the missing argument", ok:true, why:"None of the three parameters has a default, so the call has to give all three. Python stops with `TypeError: box_volume() missing 1 required positional argument: 'd'`."}]},
+    {id:"t2u8-cp12", lesson:"t2u8-l6", level:1, q:"Lin’s script starts with `DISCOUNT = 0.1`, written in capitals. What does that tell people reading the code?", options:[{t:"Python will refuse any change to it", why:"Lin’s capitals are a message for people who read the code. Python doesn’t check them, so it won’t refuse a change."}, {t:"It’s a special kind of number", why:"`0.1` is an ordinary float. The capitals only tell readers how to treat the name."}, {t:"Treat it as a fixed setting; don’t change it", ok:true, why:"A name in all capitals, like `TAX_RATE = 0.2`, is the usual way to say “this is a fixed setting”."}, {t:"It’s a mistake, because every name must be lowercase", why:"Lowercase snake_case is for ordinary variables. For fixed settings, people usually write all capitals."}]}
   ],
   codex:[
    {id:"running-python", title:"Running Python: installing, the REPL and scripts", aka:["python3","py launcher","Python install manager","REPL","IDLE","Thonny","script"], tags:["python","basics","setup"],
@@ -1864,387 +1864,387 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t2u8-q01", lesson:"t2u8-l1", level:1, q:"What is the Python interpreter?", options:[
-     {t:"The program that runs Python code", ok:true, why:"It reads Python code and carries it out. Installing Python means installing the interpreter (plus its standard library). Editors and the Lab hand your code to it."},
-     {t:"The window where you type commands, such as Terminal", why:"That’s a terminal. The interpreter is the program that starts when you type `python3` (or `py`) there."},
-     {t:"The editor you type code into", why:"Editors such as IDLE or VS Code are where you write code; the interpreter is what runs it."},
+     {t:"The program that runs Python code", ok:true, why:"The interpreter reads Python code and carries it out. When you install Python, you install the interpreter (plus its standard library). Editors and the Lab hand your code to it."},
+     {t:"The window where you type commands, such as Terminal", why:"That window is called a terminal. The interpreter is the program that starts when you type `python3` (or `py`) there."},
+     {t:"The editor you type code into", why:"You write code in an editor such as IDLE or VS Code, and then the interpreter runs it."},
      {t:"A paid add-on needed for scripts", why:"Python and its interpreter are free from python.org."}
    ]},
    {id:"t2u8-q02", lesson:"t2u8-l1", level:2, q:"Kenji’s script `calc.py` has two lines: `10 * 3` and then `print(\"done\")`. He runs it. What appears?", options:[
-     {t:"Only `done`", ok:true, why:"A script shows only what you `print()`. The first line is worked out (30) and thrown away. `print(10 * 3)` would show 30 as well."},
-     {t:"`30`, then `done`", why:"That’s what the REPL would show, line by line. In a script, a bare calculation produces no output."},
-     {t:"`10 * 3`, then `done`", why:"The first line has no quotes and no `print()`, so it is neither shown as text nor as a result."},
-     {t:"A SyntaxError on line 1", why:"`10 * 3` is valid Python; it just produces no output in a script."}
+     {t:"Only `done`", ok:true, why:"A script shows only what you `print()`. Python works out the first line (30) and throws the result away. With `print(10 * 3)`, Kenji would see 30 as well."},
+     {t:"`30`, then `done`", why:"You’d see both in the REPL, line by line. In a script, a calculation without `print()` doesn’t show anything."},
+     {t:"`10 * 3`, then `done`", why:"The first line has no quotes and no `print()`, so Python shows neither the text nor the result."},
+     {t:"A SyntaxError on line 1", why:"`10 * 3` is valid Python, so there’s no error. It just doesn’t show anything in a script."}
    ]},
    {id:"t2u8-q03", lesson:"t2u8-l1", level:1, q:"Which command usually starts Python on a Mac or a Chromebook’s Linux terminal?", options:[
-     {t:"`python3`", ok:true, why:"On macOS and Linux the command is `python3`; plain `python` often doesn’t exist."},
-     {t:"`py`", why:"`py` is the launcher on Windows."},
-     {t:"`run python`", why:"There’s no `run` command; you type the interpreter’s name."},
-     {t:"`start.py`", why:"That would be a file name, not the command that starts the interpreter."}
+     {t:"`python3`", ok:true, why:"On macOS and Linux you type `python3`. Plain `python` often doesn’t exist there."},
+     {t:"`py`", why:"`py` starts Python on Windows."},
+     {t:"`run python`", why:"The terminal has no `run` command. You type the name of the interpreter."},
+     {t:"`start.py`", why:"`start.py` looks like the name of a file. You need the command that starts the interpreter."}
    ]},
    {id:"t2u8-q04", lesson:"t2u8-l1", level:2, q:"Hana runs `print(\"Cups:\", 2 * 4, \"each\")`. What does it show?", options:[
-     {t:"Cups: 8 each", ok:true, why:"Three arguments: text, a calculation (2 × 4 = 8) and more text. `print()` puts a space between each pair."},
+     {t:"Cups: 8 each", ok:true, why:"Hana gives `print()` three arguments: text, a calculation (2 × 4 = 8) and more text. `print()` puts a space between them."},
      {t:"Cups: 2 * 4 each", why:"`2 * 4` is outside the quotes, so Python works it out."},
      {t:"Cups:8each", why:"`print()` puts a space between its arguments."},
-     {t:"Cups: 24 each", why:"`*` means multiply, so 2 * 4 is 8, not the digits 2 and 4 side by side."}
+     {t:"Cups: 24 each", why:"`*` means multiply, so 2 * 4 is 8. Python doesn’t put the digits 2 and 4 side by side."}
    ]},
    {id:"t2u8-q05", lesson:"t2u8-l1", level:1, q:"In Python, what does `#` start (outside quotes)?", options:[
      {t:"A comment that runs to the end of the line", ok:true, why:"Python ignores everything from `#` to the end of the line."},
-     {t:"A number", why:"Numbers are written with digits; `#` marks a comment."},
-     {t:"A heading for the output", why:"Comments never appear in the output."},
-     {t:"A block that must be indented", why:"Blocks start after a colon; `#` starts a comment."}
+     {t:"A number", why:"You write numbers with digits. `#` marks a comment."},
+     {t:"A heading for the output", why:"Comments never appear in the output, so `#` can’t make a heading."},
+     {t:"A block that must be indented", why:"A block starts after a colon. `#` starts a comment."}
    ]},
    {id:"t2u8-q06", lesson:"t2u8-l1", level:3, q:"Mei’s script prints `Tickets: #1 to #40` correctly, although her line contains `#`. Why wasn’t the rest of the line treated as a comment?", options:[
-     {t:"The `#` characters are inside the quotes, so they’re part of the string", ok:true, why:"A `#` only starts a comment outside a string. Inside quotes it’s an ordinary character."},
-     {t:"Comments only work at the start of a line", why:"A comment can follow code on the same line; the rule is about quotes."},
-     {t:"Python ignores `#` when followed by a digit", why:"Digits don’t matter. Being inside the string is what matters."},
-     {t:"Python treats only the first `#` on a line as a comment", why:"If the first `#` started a comment, everything after `Tickets: ` would be skipped, including the closing quote. The rule is about quotes."}
+     {t:"The `#` characters are inside the quotes, so they’re part of the string", ok:true, why:"A `#` starts a comment only when it’s outside a string. Inside quotes it’s an ordinary character."},
+     {t:"Comments only work at the start of a line", why:"A comment can also come after code on the same line. Here it matters that the `#` is inside quotes."},
+     {t:"Python ignores `#` when followed by a digit", why:"The digit makes no difference. Python treats these `#` characters as text because they’re inside the string."},
+     {t:"Python treats only the first `#` on a line as a comment", why:"If the first `#` started a comment, Python would skip everything after `Tickets: `, even the closing quote. It matters whether the `#` is inside quotes."}
    ]},
    {id:"t2u8-q07", lesson:"t2u8-l1", level:3, q:"Tomás, on Windows, types `python3 --version` and the Microsoft Store opens. What’s the most likely situation?", options:[
-     {t:"Python isn’t installed yet", ok:true, why:"Windows has app shortcuts named `python` and `python3` that open the Store when no Python is installed. Install it (for example with the Python install manager), then use `py`."},
-     {t:"His computer has a virus", why:"Opening the Store is a normal Windows shortcut for a missing Python."},
-     {t:"Python only works on Mac and Linux", why:"Python runs on Windows; the command there is usually `py` or `python`."},
-     {t:"`--version` is a typo for `-version`", why:"`--version` is correct. The problem is that no Python is installed."}
+     {t:"Python isn’t installed yet", ok:true, why:"Windows has app shortcuts named `python` and `python3` that open the Store when Python isn’t installed. Tomás can install it (for example with the Python install manager) and then use `py`."},
+     {t:"His computer has a virus", why:"This isn’t a sign of a virus. When Python is missing, a normal Windows shortcut opens the Store."},
+     {t:"Python only works on Mac and Linux", why:"Python runs on Windows too. The command there is usually `py` or `python`."},
+     {t:"`--version` is a typo for `-version`", why:"`--version` is correct. The Store opens because Python isn’t installed."}
    ]},
    {id:"t2u8-q08", lesson:"t2u8-l1", level:3, q:"Priya only has a phone and wants to practice this unit. What’s the best option?", options:[
-     {t:"Use the Python Lab in this app", ok:true, why:"The Lab runs a real Python 3.14 interpreter in the page, so nothing needs installing."},
-     {t:"She can’t learn Python without a computer", why:"Every exercise here works in the Lab, and the lessons can be read anywhere."},
-     {t:"Use the phone’s calculator app, which understands Python", why:"A calculator does arithmetic but can’t read Python code such as `print()`."},
-     {t:"Download a `.py` file and tap it", why:"Phones don’t include a Python interpreter, and running files from unknown sources is risky."}
+     {t:"Use the Python Lab in this app", ok:true, why:"The Lab runs a real Python 3.14 interpreter in the page, so Priya doesn’t need to install anything."},
+     {t:"She can’t learn Python without a computer", why:"Priya can do every exercise in the Lab, and she can read the lessons anywhere."},
+     {t:"Use the phone’s calculator app, which understands Python", why:"A calculator does arithmetic, but it can’t read Python code such as `print()`."},
+     {t:"Download a `.py` file and tap it", why:"Phones don’t have a Python interpreter, and it’s risky to run files from people you don’t know."}
    ]},
    {id:"t2u8-q09", lesson:"t2u8-l1", level:2, q:"Each line below is a whole Python 3 program. Which one runs without an error and shows `Hello`?", options:[
-     {t:"`print(\"Hello\")`", ok:true, why:"`print` is lowercase and needs parentheses, with the text in quotes. It shows `Hello`."},
-     {t:"`print \"Hello\"`", why:"That’s Python 2 style, which ended in 2020. Python 3 needs parentheses, so this is a SyntaxError and nothing runs."},
-     {t:"`Print(\"Hello\")`, with a capital P", why:"Python is case-sensitive. When this line runs, Python stops with a NameError: `name 'Print' is not defined`."},
-     {t:"`print(Hello)`", why:"Without quotes, `Hello` is treated as a variable name. No variable has that name, so when the line runs Python stops with a NameError."}
+     {t:"`print(\"Hello\")`", ok:true, why:"`print` is in lowercase, it has parentheses, and the text is in quotes. So this line runs and shows `Hello`."},
+     {t:"`print \"Hello\"`", why:"This is how people wrote it in Python 2, which ended in 2020. Python 3 needs parentheses, so this is a SyntaxError and nothing runs."},
+     {t:"`Print(\"Hello\")`, with a capital P", why:"Capital letters matter in Python. When this line runs, Python stops with a NameError: `name 'Print' is not defined`."},
+     {t:"`print(Hello)`", why:"Without quotes, Python thinks `Hello` is a variable name. No variable has that name, so Python stops with a NameError when the line runs."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t2u8-q10", lesson:"t2u8-l2", level:1, q:"What type is `\"3.5\"`?", options:[
-     {t:"str", ok:true, why:"The quotes make it text, whatever characters are inside."},
-     {t:"float", why:"`3.5` without quotes would be a float. The quotes make it a string."},
-     {t:"int", why:"It isn’t a whole number, and it’s in quotes anyway."},
+     {t:"str", ok:true, why:"Anything in quotes is text, whatever characters it has."},
+     {t:"float", why:"`3.5` without quotes would be a float. With quotes, it’s a string."},
+     {t:"int", why:"3.5 isn’t a whole number, and it’s in quotes anyway."},
      {t:"bool", why:"Only `True` and `False` are booleans."}
    ]},
    {id:"t2u8-q11", lesson:"t2u8-l2", level:2, q:"What does `print(17 // 5, 17 % 5)` show?", options:[
-     {t:"3 2", ok:true, why:"17 // 5 is 3 (whole fives) and 17 % 5 is 2 (left over): 3 × 5 + 2 = 17."},
-     {t:"3.4 2", why:"3.4 is `17 / 5`. `//` drops the remainder."},
-     {t:"2 3", why:"The order is swapped: `//` gives the 3, `%` gives the 2."},
-     {t:"3 0.4", why:"`%` gives the remainder as a whole amount (2), not a fraction."}
+     {t:"3 2", ok:true, why:"5 fits into 17 three whole times, so 17 // 5 is 3. Then 2 is left over, so 17 % 5 is 2: 3 × 5 + 2 = 17."},
+     {t:"3.4 2", why:"3.4 is the answer to `17 / 5`. `//` drops the remainder."},
+     {t:"2 3", why:"You swapped the two results. `//` gives the 3, and `%` gives the 2."},
+     {t:"3 0.4", why:"`%` gives the remainder as a whole amount, 2. It doesn’t give a fraction."}
    ]},
    {id:"t2u8-q12", lesson:"t2u8-l2", level:1, q:"What does `6 / 2` give in Python 3?", options:[
-     {t:"3.0", ok:true, why:"`/` always gives a float, even when the division is exact."},
-     {t:"3", why:"That’s `6 // 2`. Plain `/` gives a float."},
-     {t:"\"3\"", why:"Arithmetic gives numbers, not strings."},
-     {t:"An error", why:"Dividing 6 by 2 is fine."}
+     {t:"3.0", ok:true, why:"`/` always gives a float, even when there’s nothing left over."},
+     {t:"3", why:"You’d get 3 from `6 // 2`. Plain `/` gives a float."},
+     {t:"\"3\"", why:"When you calculate with numbers, you get a number back, not a string."},
+     {t:"An error", why:"Python can divide 6 by 2 without any trouble."}
    ]},
    {id:"t2u8-q13", lesson:"t2u8-l2", level:2, q:"Three friends share 10.00. What does `print(round(10 / 3, 2))` show?", options:[
      {t:"3.33", ok:true, why:"10 / 3 is 3.3333…, and `round(…, 2)` keeps two decimal places."},
-     {t:"3.3333333333333335", why:"That is `10 / 3` without rounding. The second argument, 2, keeps two decimal places."},
-     {t:"3", why:"That would be `round(10 / 3)` with no second argument, or `10 // 3`."},
-     {t:"3.34", why:"`round()` doesn’t always round up. The third decimal is 3, so it rounds down to 3.33."}
+     {t:"3.3333333333333335", why:"This is `10 / 3` without rounding. The second argument, 2, tells Python to keep two decimal places."},
+     {t:"3", why:"You’d get 3 from `round(10 / 3)` with no second argument, or from `10 // 3`."},
+     {t:"3.34", why:"`round()` doesn’t always round up. The third decimal is 3, so the number is rounded down to 3.33."}
    ]},
    {id:"t2u8-q14", lesson:"t2u8-l6", level:3, q:"Dmitri’s program does `boxes = input(\"Boxes? \")` and then `print(boxes * 2)`. He types 4. What appears?", options:[
-     {t:"`44`, because `boxes` is the text \"4\" and `*` repeats text", ok:true, why:"`input()` always gives back a string. `\"4\" * 2` repeats the text twice. Convert first: `int(boxes) * 2` gives 8."},
-     {t:"`8`", why:"Only after converting with `int()`. As written, `boxes` is text."},
-     {t:"A TypeError, because you can’t use `*` with text", why:"`*` with text and a whole number repeats the text, as in `\"hi\" * 3`. It’s `+` between text and a number that fails."},
-     {t:"`4 4`, with a space", why:"Repeating text adds no spaces: `\"4\" * 2` is `\"44\"`."}
+     {t:"`44`, because `boxes` is the text \"4\" and `*` repeats text", ok:true, why:"`input()` always gives back a string, and `\"4\" * 2` repeats the text twice. Dmitri should convert first: `int(boxes) * 2` gives 8."},
+     {t:"`8`", why:"Dmitri would get 8 only after converting with `int()`. In this program, `boxes` is text."},
+     {t:"A TypeError, because you can’t use `*` with text", why:"You can use `*` with text and a whole number, and it repeats the text, as in `\"hi\" * 3`. You’d get an error with `+` between text and a number."},
+     {t:"`4 4`, with a space", why:"Python doesn’t add spaces when it repeats text, so `\"4\" * 2` is `\"44\"`."}
    ]},
    {id:"t2u8-q15", lesson:"t2u8-l6", level:2, q:"What does `int(9.99)` give?", options:[
-     {t:"9", ok:true, why:"`int()` drops the decimal part without rounding."},
-     {t:"10", why:"That would be `round(9.99)`. `int()` chops off the decimals."},
+     {t:"9", ok:true, why:"`int()` cuts off the decimal part and doesn’t round."},
+     {t:"10", why:"You’d get 10 from `round(9.99)`. `int()` cuts off the decimals."},
      {t:"9.99", why:"`int()` always gives a whole number."},
-     {t:"A ValueError", why:"Converting a float with `int()` is fine; it’s strings like \"9.99\" that cause ValueError."}
+     {t:"A ValueError", why:"You can convert a float with `int()`. A string like \"9.99\" would cause a ValueError."}
    ]},
    {id:"t2u8-q16", lesson:"t2u8-l6", level:1, q:"Which name follows Python’s usual style for a variable?", options:[
-     {t:"`ticket_price`", ok:true, why:"Lowercase words joined by underscores: snake_case, as PEP 8 recommends."},
-     {t:"`TicketPrice`", why:"Valid, but capitalized words are the style for class names, not variables."},
-     {t:"`ticket-price`", why:"Not allowed: the hyphen is read as a minus sign."},
-     {t:"`1ticket`", why:"Not allowed: names can’t start with a digit."}
+     {t:"`ticket_price`", ok:true, why:"In snake_case, you write lowercase words and join them with underscores. PEP 8 recommends this style."},
+     {t:"`TicketPrice`", why:"Python accepts this name, but people write class names this way, not variables."},
+     {t:"`ticket-price`", why:"Python doesn’t allow this name, because it reads the hyphen as a minus sign."},
+     {t:"`1ticket`", why:"Python doesn’t allow this name, because names can’t start with a digit."}
    ]},
    {id:"t2u8-q17", lesson:"t2u8-l6", level:3, q:"Dmitri runs:\n\n`a = \"tea\"`\n`b = a`\n`b = \"coffee\"`\n`print(a)`\n\nWhat appears?", options:[
-     {t:"tea", ok:true, why:"`b = a` ties `b` to the same value as `a`. `b = \"coffee\"` then moves only the label `b`; `a` still refers to \"tea\"."},
-     {t:"coffee", why:"Moving the label `b` doesn’t move `a`. They referred to the same value only until `b` was moved."},
-     {t:"tea coffee", why:"`print(a)` shows only `a`."},
-     {t:"An error, because `a` and `b` are linked", why:"Names aren’t linked to each other. Each one is tied to a value."}
+     {t:"tea", ok:true, why:"`b = a` ties `b` to the same value as `a`. Then `b = \"coffee\"` moves only the label `b`, and `a` still refers to \"tea\"."},
+     {t:"coffee", why:"When the label `b` moves, `a` stays where it is. They had the same value only until `b` was moved."},
+     {t:"tea coffee", why:"`print(a)` shows only `a`, so you won’t see `b`."},
+     {t:"An error, because `a` and `b` are linked", why:"The two names aren’t linked to each other. Each one is tied to a value."}
    ]},
    {id:"t2u8-q18", lesson:"t2u8-l6", level:2, q:"`price = 4.5` and `qty = 3`. Amara wants `Total: 13.50`, but `print(f\"Total: {price * qty:.1f}\")` shows `Total: 13.5`. What should she change?", options:[
-     {t:"`:.1f` to `:.2f`", ok:true, why:"The number after the dot says how many decimal places to show. `:.2f` shows `13.50`."},
-     {t:"Remove the `f` before the quote", why:"Then the braces would be printed as they are: `Total: {price * qty:.1f}`."},
-     {t:"Wrap it in `round(price * qty, 2)`", why:"`round(13.5, 2)` is still 13.5: rounding doesn’t add a trailing zero. The format spec `:.2f` does."},
-     {t:"Use `+` instead: `\"Total: \" + price * qty`", why:"`+` can’t join text and a float: that’s a TypeError."}
+     {t:"`:.1f` to `:.2f`", ok:true, why:"The number after the dot says how many decimal places to show, so `:.2f` shows `13.50`."},
+     {t:"Remove the `f` before the quote", why:"Then Python would print the braces as they are: `Total: {price * qty:.1f}`."},
+     {t:"Wrap it in `round(price * qty, 2)`", why:"`round(13.5, 2)` is still 13.5, because rounding doesn’t add a zero at the end. The format spec `:.2f` does."},
+     {t:"Use `+` instead: `\"Total: \" + price * qty`", why:"`+` can’t join text and a float, so Amara would get a TypeError."}
    ]},
    {id:"t2u8-q19", lesson:"t2u8-l6", level:3, q:"Hana writes `str = \"hello\"` near the top of her program. Later, `label = str(5)` fails with `TypeError: 'str' object is not callable`. Why?", options:[
-     {t:"Her variable hid Python’s built-in `str()` function", ok:true, why:"After `str = \"hello\"`, the name `str` means that text, which can’t be called with parentheses. Choose names like `greeting` instead, then run again."},
-     {t:"`str()` can’t turn a number into text", why:"Normally `str(5)` gives `'5'`. The name was taken over by her variable."},
-     {t:"Text can’t be stored in a variable called `label`", why:"`label` is a fine name. The problem is the earlier `str = …` line."},
-     {t:"She needs `import str`", why:"`str` is built in; nothing needs importing. The variable name is the problem."}
+     {t:"Her variable hid Python’s built-in `str()` function", ok:true, why:"After `str = \"hello\"`, the name `str` means that text, and text can’t be called with parentheses. Hana should choose a name like `greeting` and run the program again."},
+     {t:"`str()` can’t turn a number into text", why:"Normally `str(5)` gives `'5'`. Here Hana’s variable has taken over the name."},
+     {t:"Text can’t be stored in a variable called `label`", why:"`label` is a fine name. The trouble started with the earlier line `str = …`."},
+     {t:"She needs `import str`", why:"`str` is built into Python, so Hana doesn’t need to import it. Her variable name is causing the error."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t2u8-q20", lesson:"t2u8-l3", level:1, q:"Which line **asks whether** `score` equals 10?", options:[
-     {t:"`score == 10`", ok:true, why:"Two equals signs compare and give True or False."},
-     {t:"`score = 10`", why:"One equals sign assigns: it ties `score` to 10."},
-     {t:"`score === 10`", why:"Three equals signs aren’t Python. In Python it’s a SyntaxError."},
-     {t:"`score equals 10`", why:"Python has no `equals` word. Comparisons use symbols such as `==`."}
+     {t:"`score == 10`", ok:true, why:"Two equals signs compare the values and give True or False."},
+     {t:"`score = 10`", why:"One equals sign assigns a value, so this ties `score` to 10."},
+     {t:"`score === 10`", why:"Python doesn’t have three equals signs, so this is a SyntaxError."},
+     {t:"`score equals 10`", why:"Python doesn’t know the word `equals`. You compare values with symbols such as `==`."}
    ]},
    {id:"t2u8-q21", lesson:"t2u8-l3", level:3, q:"A grading program reads:\n\n`if score >= 50:`\n`    grade = \"C\"`\n`elif score >= 65:`\n`    grade = \"B\"`\n`elif score >= 80:`\n`    grade = \"A\"`\n\nWhy does a score of 90 get a C?", options:[
-     {t:"The first test, `90 >= 50`, is True", ok:true, why:"The first True test wins, so the later tests never run. Put the highest band first: `>= 80`, then `>= 65`, then `>= 50`."},
-     {t:"`elif` only works with `==`, not with `>=`", why:"`elif` works with any condition. The order is the problem."},
-     {t:"Python checks the `elif` lines from the bottom up", why:"Python checks from the top down and stops at the first True test."},
-     {t:"There’s no `else`", why:"An `else` would only matter if every test were False."}
+     {t:"The first test, `90 >= 50`, is True", ok:true, why:"Python uses the first test that’s True and skips the later ones. The highest grade should come first: `>= 80`, then `>= 65`, then `>= 50`."},
+     {t:"`elif` only works with `==`, not with `>=`", why:"`elif` works with any condition. In this program, the tests are in the wrong order."},
+     {t:"Python checks the `elif` lines from the bottom up", why:"Python checks from the top down and stops at the first test that’s True."},
+     {t:"There’s no `else`", why:"An `else` would matter only if every test were False."}
    ]},
    {id:"t2u8-q22", lesson:"t2u8-l3", level:2, q:"Which message does Python give when the line after `if x > 3:` isn’t indented?", options:[
-     {t:"`IndentationError: expected an indented block after 'if' statement`", ok:true, why:"After a colon, Python requires an indented block."},
-     {t:"`NameError: name 'if' is not defined`", why:"`if` is a keyword; the problem is the missing indentation."},
-     {t:"`SyntaxError: expected ':'`", why:"That’s the message for a missing colon. Here the colon is there; the next line isn’t indented."},
-     {t:"No error: indentation is optional", why:"In Python, indentation is part of the grammar."}
+     {t:"`IndentationError: expected an indented block after 'if' statement`", ok:true, why:"After the colon, Python expects an indented block, and this message says that it’s missing."},
+     {t:"`NameError: name 'if' is not defined`", why:"`if` is a keyword, so Python knows it. The missing indentation is the problem."},
+     {t:"`SyntaxError: expected ':'`", why:"You get this message when the colon is missing. Here the colon is there, but the next line isn’t indented."},
+     {t:"No error: indentation is optional", why:"In Python, indentation is part of the grammar, so you can’t leave it out."}
    ]},
    {id:"t2u8-q23", lesson:"t2u8-l7", level:2, q:"What does `\"  Hello World \".strip().lower()` give?", options:[
-     {t:"`'hello world'`", ok:true, why:"`strip()` removes the outer spaces, then `lower()` makes it lowercase. The inner space stays."},
-     {t:"`'helloworld'`", why:"`strip()` only removes spaces at the ends."},
-     {t:"`'  hello world '`", why:"`strip()` ran first and removed the outer spaces."},
-     {t:"`'HELLO WORLD'`, all in capitals", why:"That’s `upper()`."}
+     {t:"`'hello world'`", ok:true, why:"`strip()` removes the outer spaces, and then `lower()` makes the text lowercase. The space between the words stays."},
+     {t:"`'helloworld'`", why:"`strip()` removes only the spaces at the ends, so the one between the words stays."},
+     {t:"`'  hello world '`", why:"`strip()` ran first, so the outer spaces are gone."},
+     {t:"`'HELLO WORLD'`, all in capitals", why:"You’d need `upper()` for capitals."}
    ]},
    {id:"t2u8-q24", lesson:"t2u8-l7", level:2, q:"`code = \"AB-2026\"`. What is `code[3:]`?", options:[
-     {t:"`'2026'`", ok:true, why:"Index 3 is the `2` (A=0, B=1, -=2), and leaving out the stop goes to the end."},
-     {t:"`'-2026'`", why:"That’s `code[2:]`. Index 2 is the hyphen."},
-     {t:"`'AB-'`", why:"That’s `code[:3]`, the part before cut 3."},
-     {t:"`'6'`", why:"That’s `code[-1]`, a single character."}
+     {t:"`'2026'`", ok:true, why:"Index 3 is the first `2` (A=0, B=1, -=2). With no stop number, the slice goes to the end."},
+     {t:"`'-2026'`", why:"You’d get this from `code[2:]`, because index 2 is the hyphen."},
+     {t:"`'AB-'`", why:"You’d get this from `code[:3]`, the part before cut 3."},
+     {t:"`'6'`", why:"You’d get this from `code[-1]`, which is only one character."}
    ]},
    {id:"t2u8-q25", lesson:"t2u8-l7", level:3, q:"A quiz accepts the answer with `if answer == \"yes\":`. Users who type `Yes` or `yes ` are told they’re wrong. What’s the best fix?", options:[
-     {t:"Clean it first: `answer = answer.strip().lower()`", ok:true, why:"`==` checks for an exact match, capitals and spaces included. Cleaning the answer first removes extra spaces and capitals."},
-     {t:"Use `=` instead of `==`", why:"`=` assigns; in an `if` it’s a SyntaxError."},
-     {t:"Add `elif answer == \"Yes\":`", why:"That covers one variant but misses `YES`, `yes ` and others. Normalizing handles them all."},
-     {t:"Use `answer.upper()` on its own line before the `if`", why:"Strings don’t change; that line’s result is thrown away. And the comparison is with lowercase \"yes\"."}
+     {t:"Clean it first: `answer = answer.strip().lower()`", ok:true, why:"`==` is True only when both texts are the same, capitals and spaces included. If you clean the answer first, extra spaces and capitals no longer matter."},
+     {t:"Use `=` instead of `==`", why:"`=` assigns a value, so in an `if` it’s a SyntaxError."},
+     {t:"Add `elif answer == \"Yes\":`", why:"This helps with one spelling, but it misses `YES`, `yes ` and others. If you clean the answer first, you catch them all."},
+     {t:"Use `answer.upper()` on its own line before the `if`", why:"Strings don’t change, so the result of that line is thrown away. The program also compares with lowercase \"yes\"."}
    ]},
    {id:"t2u8-q26", lesson:"t2u8-l3", level:1, q:"Which of these counts as **false** in an `if`?", options:[
-     {t:"`\"\"` (an empty string)", ok:true, why:"Empty strings, 0, None and empty collections are falsy."},
-     {t:"`\"False\"`", why:"A non-empty string is truthy, whatever it says."},
-     {t:"`\" \"` (one space)", why:"A space is a character, so the string isn’t empty: truthy."},
-     {t:"`-1`", why:"Only zero is falsy among numbers."}
+     {t:"`\"\"` (an empty string)", ok:true, why:"Empty strings, 0, None and empty collections all count as false. We call them falsy."},
+     {t:"`\"False\"`", why:"Any string that isn’t empty counts as true, whatever it says."},
+     {t:"`\" \"` (one space)", why:"A space is a character, so this string isn’t empty, and it counts as true."},
+     {t:"`-1`", why:"Zero is the only number that counts as false."}
    ]},
    {id:"t2u8-q27", lesson:"t2u8-l7", level:2, q:"What does `\", \".join([\"tea\", \"cake\", \"jam\"])` give?", options:[
-     {t:"`'tea, cake, jam'`", ok:true, why:"`join()` glues the list items together with the string before the dot between them."},
-     {t:"`['tea', 'cake', 'jam']`", why:"That’s the list itself. `join()` gives a single string."},
-     {t:"`'tea, cake, jam, '`", why:"The glue only goes between items, not after the last."},
-     {t:"`'teacakejam'`", why:"That would be `\"\".join(...)`, with empty glue."}
+     {t:"`'tea, cake, jam'`", ok:true, why:"`join()` makes one string from the list items. Between them it puts the string from before the dot, here a comma and a space."},
+     {t:"`['tea', 'cake', 'jam']`", why:"This is the list itself. `join()` gives you one string."},
+     {t:"`'tea, cake, jam, '`", why:"`join()` puts the comma only between the items, so there’s none after the last one."},
+     {t:"`'teacakejam'`", why:"You’d get this from `\"\".join(...)`, because an empty string adds nothing between the items."}
    ]},
    {id:"t2u8-q28", lesson:"t2u8-l3", level:3, q:"Ana’s code is `if is_member and total > 20:`. Which customer gets the discount?", options:[
-     {t:"A member spending 25", ok:true, why:"`and` needs both: member (True) and 25 > 20 (True)."},
-     {t:"A member spending 20", why:"20 > 20 is False, so `and` gives False."},
-     {t:"A non-member spending 50", why:"`is_member` is False, so `and` gives False."},
-     {t:"A non-member spending 10", why:"Both parts are False."}
+     {t:"A member spending 25", ok:true, why:"`and` needs both sides to be True. This customer is a member, and 25 > 20 is True."},
+     {t:"A member spending 20", why:"20 > 20 is False, so the whole `and` condition is False."},
+     {t:"A non-member spending 50", why:"`is_member` is False, so the whole `and` condition is False."},
+     {t:"A non-member spending 10", why:"Both parts are False, so this customer gets no discount."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t2u8-q29", lesson:"t2u8-l4", level:2, q:"`basket = [\"eggs\", \"rice\", \"tea\"]`. After `basket.append(\"milk\")`, what is `basket[3]`?", options:[
-     {t:"`'milk'`", ok:true, why:"`append()` adds to the end. The list now has indexes 0 to 3, and index 3 is the new item."},
+     {t:"`'milk'`", ok:true, why:"`append()` adds the new item at the end. The list now has the indexes 0 to 3, and “milk” is at index 3."},
      {t:"`'tea'`", why:"`'tea'` is at index 2."},
-     {t:"An IndexError", why:"Before the append there was no index 3; after it there is."},
-     {t:"`'eggs'`", why:"`'eggs'` is index 0."}
+     {t:"An IndexError", why:"The list had no index 3 before the append, but now it does."},
+     {t:"`'eggs'`", why:"`'eggs'` is at index 0."}
    ]},
    {id:"t2u8-q30", lesson:"t2u8-l9", level:1, q:"Which numbers does `range(2, 6)` produce?", options:[
-     {t:"2, 3, 4, 5", ok:true, why:"It starts at 2 and stops before 6."},
-     {t:"2, 3, 4, 5, 6", why:"The end number is excluded."},
-     {t:"3, 4, 5, 6", why:"The start number is included."},
-     {t:"0, 1, 2, 3, 4, 5", why:"With two arguments, the first is the start."}
+     {t:"2, 3, 4, 5", ok:true, why:"`range(2, 6)` starts at 2 and stops before 6."},
+     {t:"2, 3, 4, 5, 6", why:"`range()` stops before the end number, so 6 isn’t included."},
+     {t:"3, 4, 5, 6", why:"`range()` includes the start number, so 2 comes first."},
+     {t:"0, 1, 2, 3, 4, 5", why:"When you give two numbers, the first one is the start, so the range begins at 2."}
    ]},
    {id:"t2u8-q31", lesson:"t2u8-l8", level:2, q:"`stock = {\"eggs\": 12}`. What does `stock.get(\"rice\", 0)` give?", options:[
-     {t:"0", ok:true, why:"\"rice\" isn’t a key, so `get()` gives the default, 0."},
-     {t:"A KeyError", why:"`stock[\"rice\"]` would be a KeyError; `get()` returns the default instead."},
-     {t:"None", why:"`get()` gives `None` only when you don’t supply a default. Here it’s 0."},
-     {t:"12", why:"12 belongs to \"eggs\"."}
+     {t:"0", ok:true, why:"\"rice\" isn’t a key, so `get()` gives you the default, 0."},
+     {t:"A KeyError", why:"You’d get a KeyError from `stock[\"rice\"]`. `get()` returns the default instead."},
+     {t:"None", why:"`get()` gives `None` only when you don’t give it a default. Here the default is 0."},
+     {t:"12", why:"12 is the value for \"eggs\", and this line asks for \"rice\"."}
    ]},
    {id:"t2u8-q32", lesson:"t2u8-l4", level:3, q:"Tomás averages scores with `sum(scores) / len(scores)`. It works until a new student with no scores arrives, and the program stops. Which error, and what fix?", options:[
-     {t:"ZeroDivisionError; check `if scores:` before dividing", ok:true, why:"An empty list has length 0. Checking first lets you print “no scores yet” instead."},
-     {t:"IndexError; start counting at 1", why:"No index is used. The division by `len()` of an empty list is the problem."},
-     {t:"KeyError; use `get()`", why:"No dictionary is involved here."},
-     {t:"TypeError; convert with `int()`", why:"The values are already numbers; it’s dividing by zero."}
+     {t:"ZeroDivisionError; check `if scores:` before dividing", ok:true, why:"An empty list has length 0, and you can’t divide by 0. If Tomás checks first, he can print “no scores yet” instead."},
+     {t:"IndexError; start counting at 1", why:"This line doesn’t use an index. It fails because it divides by `len()` of an empty list."},
+     {t:"KeyError; use `get()`", why:"The program doesn’t use a dictionary here, so it can’t be a KeyError."},
+     {t:"TypeError; convert with `int()`", why:"The scores are already numbers. The program stops because it divides by zero."}
    ]},
    {id:"t2u8-q33", lesson:"t2u8-l4", level:2, q:"What does this print?\n\n`count = 0`\n`for word in [\"tea\", \"cake\", \"tart\"]:`\n`    if word[0] == \"t\":`\n`        count += 1`\n`print(count)`", options:[
-     {t:"2", ok:true, why:"`word[0]` is the first letter of each word. \"tea\" and \"tart\" start with t; \"cake\" doesn’t."},
-     {t:"3", why:"\"cake\" starts with c, so it isn’t counted."},
-     {t:"1", why:"Both \"tea\" and \"tart\" match."},
-     {t:"0", why:"`count += 1` runs once for each match."}
+     {t:"2", ok:true, why:"`word[0]` is the first letter of each word. \"tea\" and \"tart\" start with t, but \"cake\" doesn’t."},
+     {t:"3", why:"\"cake\" starts with c, so the program doesn’t count it."},
+     {t:"1", why:"The program counts both \"tea\" and \"tart\", because they both start with t."},
+     {t:"0", why:"`count += 1` runs once for every word that starts with t."}
    ]},
    {id:"t2u8-q34", lesson:"t2u8-l8", level:1, q:"In a dictionary, what does `\"tea\" in prices` check?", options:[
-     {t:"Whether \"tea\" is one of the keys", ok:true, why:"`in` on a dictionary looks at the keys."},
-     {t:"Whether \"tea\" is one of the values", why:"For values, use `\"tea\" in prices.values()`."},
-     {t:"Whether \"tea\" is the first key", why:"`in` looks at every key in the dictionary."},
-     {t:"Whether \"tea\" appears in any key or value as part of a word", why:"It checks for a key that equals \"tea\" exactly."}
+     {t:"Whether \"tea\" is one of the keys", ok:true, why:"When you use `in` with a dictionary, Python looks at the keys."},
+     {t:"Whether \"tea\" is one of the values", why:"To look at the values, you’d write `\"tea\" in prices.values()`."},
+     {t:"Whether \"tea\" is the first key", why:"`in` looks at every key in the dictionary, not only the first one."},
+     {t:"Whether \"tea\" appears in any key or value as part of a word", why:"`in` looks for a key that is the same as \"tea\", so part of a word isn’t enough."}
    ]},
    {id:"t2u8-q35", lesson:"t2u8-l9", level:3, q:"Kenji’s countdown is meant to print 5, 4, 3, 2, 1, but it prints only 5, 4, 3, 2:\n\n`for n in range(5, 1, -1):`\n`    print(n)`\n\nWhat’s the fix?", options:[
-     {t:"`range(5, 0, -1)`, because the stop number is never included", ok:true, why:"An off-by-one error. Counting down, the loop stops before the stop number, so to include 1 it must stop at 0."},
-     {t:"`range(5, 1, 1)`", why:"A step of +1 can’t go from 5 down to 1, so this prints nothing."},
-     {t:"`range(6, 1, -1)`", why:"That prints 6, 5, 4, 3, 2: one extra number at the top, and still no 1."},
-     {t:"`range(1, 5)`", why:"That counts up, 1 to 4: the wrong direction, and still one number short."}
+     {t:"`range(5, 0, -1)`, because the stop number is never included", ok:true, why:"The loop stops before it reaches the stop number, so to include 1 it must stop at 0. Programmers call this an off-by-one error."},
+     {t:"`range(5, 1, 1)`", why:"With a step of +1 you can’t get from 5 down to 1, so this prints nothing."},
+     {t:"`range(6, 1, -1)`", why:"This prints 6, 5, 4, 3, 2. Kenji would get an extra number at the start, and the 1 would still be missing."},
+     {t:"`range(1, 5)`", why:"This counts up from 1 to 4. It goes in the wrong direction, and one number is still missing."}
    ]},
    {id:"t2u8-q36", lesson:"t2u8-l9", level:2, q:"Which loop is guaranteed to stop?", options:[
-     {t:"`n = 10` then `while n > 0:` with `n -= 1` inside", ok:true, why:"n goes down by 1 each round, so `n > 0` becomes False after 10 rounds."},
-     {t:"`n = 10` then `while n > 0:` with `n += 1` inside", why:"n grows forever, so `n > 0` is always True."},
-     {t:"`n = 10` then `while n > 0:` with only `print(n)` inside", why:"Nothing changes n: an infinite loop."},
-     {t:"`while True:` with only `print(\"hi\")` inside", why:"With no `break`, `while True` never ends."}
+     {t:"`n = 10` then `while n > 0:` with `n -= 1` inside", ok:true, why:"n goes down by 1 in each round, so `n > 0` becomes False after 10 rounds."},
+     {t:"`n = 10` then `while n > 0:` with `n += 1` inside", why:"n gets bigger and bigger, so `n > 0` is always True."},
+     {t:"`n = 10` then `while n > 0:` with only `print(n)` inside", why:"The loop never changes n, so it goes on forever."},
+     {t:"`while True:` with only `print(\"hi\")` inside", why:"`while True` never ends unless the loop has a `break`."}
    ]},
    {id:"t2u8-q37", lesson:"t2u8-l8", level:3, q:"A word counter loops `for w in text.split():` and runs `counts[w] += 1`, with `counts = {}` at the start. It stops on the first word with an error. Which one, and why?", options:[
-     {t:"KeyError: the word isn’t a key yet", ok:true, why:"There’s nothing to add 1 to yet: `+= 1` reads the old value first. Check `if w in counts:` (else set it to 1), or write `counts[w] = counts.get(w, 0) + 1`."},
-     {t:"IndexError: dictionaries start at 0", why:"Dictionaries use keys, not positions."},
-     {t:"TypeError: words can’t be keys", why:"Strings make perfect keys."},
-     {t:"NameError: `counts` isn’t defined", why:"It is defined (`counts = {}`); it’s just empty."}
+     {t:"KeyError: the word isn’t a key yet", ok:true, why:"`+= 1` reads the old value first, and a new word doesn’t have one yet. Check `if w in counts:` (else set it to 1), or write `counts[w] = counts.get(w, 0) + 1`."},
+     {t:"IndexError: dictionaries start at 0", why:"Dictionaries use keys, not positions, so you won’t get an IndexError."},
+     {t:"TypeError: words can’t be keys", why:"Words are strings, and strings work very well as keys."},
+     {t:"NameError: `counts` isn’t defined", why:"`counts` is defined in the line `counts = {}`. It’s just empty."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t2u8-q38", lesson:"t2u8-l5", level:1, q:"What does a Python function return if it has no `return` statement?", options:[
-     {t:"`None`", ok:true, why:"Every call gives back a value; without `return`, it’s `None`."},
-     {t:"0", why:"Python doesn’t invent a zero; it uses `None` for “nothing”."},
-     {t:"Whatever it printed last", why:"Printing shows a value but doesn’t return it."},
-     {t:"An error", why:"Functions without `return` are allowed; they simply give `None`."}
+     {t:"`None`", ok:true, why:"Every call gives back a value. If the function has no `return`, that value is `None`."},
+     {t:"0", why:"Python doesn’t make up a zero. It uses `None` for “nothing”."},
+     {t:"Whatever it printed last", why:"`print()` shows a value on the screen, but the function doesn’t return it."},
+     {t:"An error", why:"Python allows functions without `return`, and they give back `None`."}
    ]},
    {id:"t2u8-q39", lesson:"t2u8-l5", level:2, q:"`def greet(name, word=\"Hi\"):` returns `word + \", \" + name`. What does `print(greet(\"Ana\", word=\"Hello\"))` show?", options:[
-     {t:"Hello, Ana", ok:true, why:"The call passes `word` by name, so it replaces the default \"Hi\"."},
-     {t:"Hi, Ana", why:"The default is used only when the call leaves `word` out. This call gives it."},
+     {t:"Hello, Ana", ok:true, why:"The call gives `word` by name, so \"Hello\" replaces the default \"Hi\"."},
+     {t:"Hi, Ana", why:"The function uses “Hi” only when a call leaves `word` out. This call gives it."},
      {t:"Ana, Hello", why:"The function puts `word` first, then a comma and the name."},
-     {t:"An error, because `word` already has a default", why:"A parameter with a default can still be given a value, by position or by name."}
+     {t:"An error, because `word` already has a default", why:"You can still give a value to a parameter that has a default, by position or by name."}
    ]},
    {id:"t2u8-q40", lesson:"t2u8-l10", level:3, q:"A traceback has three “File …” lines and ends with `ValueError: invalid literal for int() with base 10: 'ten'`. Where should Mei look first?", options:[
-     {t:"The last line, then the “File” line just above it", ok:true, why:"That “File” line is where `int()` was given 'ten'. Read from the bottom: the error message, then the deepest frame, then upward to see where 'ten' came from."},
-     {t:"The very first “File” line, because it happened first", why:"The top frame is where the program started. The failure is at the bottom."},
-     {t:"Every line in her program, from the top", why:"The traceback already points to the exact line; start there."},
-     {t:"The `Traceback (most recent call last):` heading", why:"That line only announces the report. The useful information starts at the bottom."}
+     {t:"The last line, then the “File” line just above it", ok:true, why:"In that “File” line, `int()` was given 'ten'. Mei should read from the bottom: the error message first, then the deepest frame, then upward to see where 'ten' came from."},
+     {t:"The very first “File” line, because it happened first", why:"The top “File” line shows where the program started. You can see where it failed at the bottom."},
+     {t:"Every line in her program, from the top", why:"The traceback already shows Mei the line that failed, so she can start there."},
+     {t:"The `Traceback (most recent call last):` heading", why:"This heading only tells Mei that a report follows. The most useful information is at the bottom."}
    ]},
    {id:"t2u8-q41", lesson:"t2u8-l10", level:2, q:"Which error does `print(\"Age: \" + 30)` cause?", options:[
-     {t:"TypeError", ok:true, why:"`+` can’t join a string and an int. Use `f\"Age: {30}\"` or `str(30)`."},
-     {t:"ValueError", why:"ValueError is a right type with a bad value, such as `int(\"ten\")`."},
-     {t:"SyntaxError", why:"The grammar is fine; the problem appears when it runs."},
-     {t:"NameError", why:"No unknown names are used."}
+     {t:"TypeError", ok:true, why:"`+` can’t join a string and an int. You can use `f\"Age: {30}\"` or `str(30)`."},
+     {t:"ValueError", why:"A ValueError means the type is right but the value isn’t, such as `int(\"ten\")`."},
+     {t:"SyntaxError", why:"The grammar is fine, so the program starts. Python finds the problem only when the line runs."},
+     {t:"NameError", why:"Python knows every name in this line, so it isn’t a NameError."}
    ]},
    {id:"t2u8-q42", lesson:"t2u8-l5", level:1, q:"What must come before `random.randint(1, 6)` in a script?", options:[
-     {t:"`import random`", ok:true, why:"Standard-library modules are available but must be imported before use."},
-     {t:"`install random`", why:"There’s no such statement, and `random` comes with Python."},
-     {t:"`def random():`", why:"That would define your own function, hiding the module."},
-     {t:"Nothing: `random` is built in", why:"It’s in the standard library, but it still needs `import`."}
+     {t:"`import random`", ok:true, why:"The standard library comes with Python, but you have to import a module before you use it."},
+     {t:"`install random`", why:"Python has no `install` statement, and `random` already comes with it."},
+     {t:"`def random():`", why:"This would define your own function called `random` and hide the module."},
+     {t:"Nothing: `random` is built in", why:"`random` is in the standard library, but you still need to `import` it."}
    ]},
    {id:"t2u8-q43", lesson:"t2u8-l5", level:2, q:"Which values can `random.randint(1, 6)` return?", options:[
-     {t:"Any whole number from 1 to 6, including both 1 and 6", ok:true, why:"Unlike `range()`, `randint` includes both ends."},
-     {t:"1 to 5 only", why:"That’s the `range()` rule. `randint` includes 6."},
-     {t:"Any number from 1 to 6, including decimals", why:"`randint` gives whole numbers; `random.uniform` gives decimals."},
-     {t:"0 to 6", why:"It starts at the first argument, 1."}
+     {t:"Any whole number from 1 to 6, including both 1 and 6", ok:true, why:"`randint` includes both ends, but `range()` leaves out the last number."},
+     {t:"1 to 5 only", why:"You’re thinking of `range()`, which stops before the end. `randint` includes 6."},
+     {t:"Any number from 1 to 6, including decimals", why:"`randint` gives only whole numbers. For decimals you can use `random.uniform`."},
+     {t:"0 to 6", why:"`randint` starts at the first argument, and here that’s 1."}
    ]},
    {id:"t2u8-q44", lesson:"t2u8-l5", level:3, q:"Fatima writes:\n\n`def total(prices):`\n`    print(\"Adding up\")`\n`    return sum(prices)`\n\n`tax = total([10, 20]) * 0.2`\n`print(tax)`\n\nWhat appears?", options:[
-     {t:"`Adding up`, then `6.0`", ok:true, why:"The `print()` inside shows a message, and `return` still hands back 30. 30 × 0.2 = 6.0."},
-     {t:"Only `6.0`", why:"The function’s `print()` runs during the call, so `Adding up` appears first."},
-     {t:"`Adding up`, then a TypeError", why:"This function does return a value (30), so the multiplication works. It would fail only without the `return`."},
-     {t:"`30`, then `6.0`", why:"`return` hands 30 back to the program; it doesn’t show it. Only `Adding up` and the tax are printed."}
+     {t:"`Adding up`, then `6.0`", ok:true, why:"The `print()` inside the function shows a message, and `return` still gives back 30. 30 × 0.2 = 6.0."},
+     {t:"Only `6.0`", why:"The function’s own `print()` runs during the call, so you see `Adding up` first."},
+     {t:"`Adding up`, then a TypeError", why:"This function does return a value (30), so Python can multiply it. Without the `return`, it would fail."},
+     {t:"`30`, then `6.0`", why:"`return` gives 30 back to the program, but it doesn’t show it. The program prints only `Adding up` and the tax."}
    ]},
    {id:"t2u8-q45", lesson:"t2u8-l10", level:3, q:"Oluwaseun’s program asks “How many guests?” and crashes when someone types `twelve`. What’s a kind way to handle it?", options:[
-     {t:"Catch `ValueError` with `try` and `except`, and explain", ok:true, why:"Put the `int(input(...))` in a `try` block, add `except ValueError:` and print a friendly message. The ValueError is expected when people type words; catching that specific error lets the program explain the format instead of crashing."},
-     {t:"Use `except:` with no error type around the whole program", why:"A bare `except` hides every error, including real bugs. Catch only ValueError."},
-     {t:"Use `float()` instead of `int()`", why:"`float(\"twelve\")` is a ValueError too."},
-     {t:"Delete the `int()` so it never fails", why:"Then the answer stays a string and any arithmetic with it fails later."}
+     {t:"Catch `ValueError` with `try` and `except`, and explain", ok:true, why:"Oluwaseun can put `int(input(...))` in a `try` block and add `except ValueError:` with a friendly message. You can expect a ValueError when people type words. If the program catches it, it can explain the format and doesn’t crash."},
+     {t:"Use `except:` with no error type around the whole program", why:"An `except` without an error type hides every error, even real bugs. Oluwaseun should catch only ValueError."},
+     {t:"Use `float()` instead of `int()`", why:"`float(\"twelve\")` gives a ValueError too."},
+     {t:"Delete the `int()` so it never fails", why:"Then the answer stays a string, and the program will fail later when it does arithmetic with it."}
    ]},
    /* ---- New questions for the split lessons ---- */
    {id:"t2u8-q46", lesson:"t2u8-l2", level:3, q:"Kenji wants 1.5 × 2 and types `print(1,5 * 2)`. What appears?", options:[
-     {t:"`1 10`", ok:true, why:"The comma separates two values: 1, and 5 × 2 = 10. `print()` shows both with a space. Decimals need a dot: `print(1.5 * 2)` shows `3.0`."},
-     {t:"`3.0`", why:"That needs a dot, `1.5`. With a comma, Python sees two separate numbers."},
+     {t:"`1 10`", ok:true, why:"The comma separates two values, 1 and 5 × 2 = 10, and `print()` shows them with a space between. Decimals need a dot: `print(1.5 * 2)` shows `3.0`."},
+     {t:"`3.0`", why:"Kenji would need a dot for this, `1.5`. Because of the comma, Python sees two separate numbers."},
      {t:"`1,10`", why:"`print()` separates its values with a space, not a comma."},
-     {t:"A SyntaxError", why:"No error appears, which is what makes this slip easy to miss. The comma is valid Python: it separates two values."}
+     {t:"A SyntaxError", why:"Python doesn’t report an error, so this slip is easy to miss. The comma is valid Python and separates two values."}
    ]},
    {id:"t2u8-q47", lesson:"t2u8-l2", level:2, q:"What does `print(20 - 4 // 2)` show?", options:[
-     {t:"18", ok:true, why:"`//` comes before `-`: 4 // 2 is 2, then 20 − 2 is 18."},
-     {t:"8", why:"That works left to right, as `(20 - 4) // 2`. Division-type operators come first unless parentheses say otherwise."},
-     {t:"18.0", why:"`//` with two whole numbers gives a whole number, so the answer is an int."},
-     {t:"10", why:"That divides 20 by 2 and ignores the 4. Python works out `4 // 2` first."}
+     {t:"18", ok:true, why:"`//` comes before `-`. 4 // 2 is 2, and then 20 − 2 is 18."},
+     {t:"8", why:"You worked from left to right, as in `(20 - 4) // 2`. Python does `//` before `-` unless parentheses say otherwise."},
+     {t:"18.0", why:"When both numbers are whole, `//` gives a whole number, so the answer is an int."},
+     {t:"10", why:"You divided 20 by 2 and left out the 4. Python works out `4 // 2` first."}
    ]},
    {id:"t2u8-q48", lesson:"t2u8-l3", level:2, q:"`temp = 25`, then:\n\n`if temp > 25:`\n`    print(\"Hot\")`\n`else:`\n`    print(\"Mild\")`\n\nWhat appears?", options:[
-     {t:"Mild", ok:true, why:"`25 > 25` is False: `>` means strictly greater. So the `else` block runs. `temp >= 25` would print Hot."},
-     {t:"Hot", why:"That needs `>=`. 25 isn’t greater than 25."},
-     {t:"Hot, then Mild", why:"Exactly one of the two blocks runs, never both."},
-     {t:"Nothing", why:"With an `else`, one of the blocks always runs."}
+     {t:"Mild", ok:true, why:"`>` means strictly greater, so `25 > 25` is False and the `else` block runs. `temp >= 25` would print Hot."},
+     {t:"Hot", why:"You’d need `>=` for this, because 25 isn’t greater than 25."},
+     {t:"Hot, then Mild", why:"Python runs one of the two blocks, never both."},
+     {t:"Nothing", why:"When there’s an `else`, one of the two blocks always runs."}
    ]},
    {id:"t2u8-q49", lesson:"t2u8-l7", level:2, q:"`name = \"  Lucía  \"` (two spaces on each side). What does `print(len(name.strip()))` show?", options:[
-     {t:"5", ok:true, why:"`strip()` removes the four outer spaces first, leaving \"Lucía\", which has 5 characters."},
-     {t:"9", why:"That’s `len(name)` before stripping: 5 letters and 4 spaces."},
-     {t:"7", why:"`strip()` removes the spaces on both sides, so all four go."},
-     {t:"An error, because you can’t call `len()` on a method", why:"`name.strip()` gives new text, and `len()` counts it. Calls can be put inside each other."}
+     {t:"5", ok:true, why:"`strip()` removes the four outer spaces first. That leaves \"Lucía\", which has 5 characters."},
+     {t:"9", why:"You’d get 9 from `len(name)` before stripping, with 5 letters and 4 spaces."},
+     {t:"7", why:"`strip()` removes the spaces on both sides, so all four are gone."},
+     {t:"An error, because you can’t call `len()` on a method", why:"`name.strip()` gives you new text, and `len()` counts its characters. You can put one call inside another."}
    ]},
    {id:"t2u8-q50", lesson:"t2u8-l7", level:2, q:"`word = \"planet\"`. What is `word[1:4]`?", options:[
-     {t:"`'lan'`", ok:true, why:"From cut 1 (before l) up to cut 4 (before e): l, a, n."},
-     {t:"`'plan'`", why:"That’s `word[0:4]`. Index 1 is the second character, l."},
+     {t:"`'lan'`", ok:true, why:"The slice goes from cut 1 (before l) to cut 4 (before e), so you get l, a and n."},
+     {t:"`'plan'`", why:"You’d get this from `word[0:4]`. Index 1 is the second character, l."},
      {t:"`'lane'`", why:"A slice stops before its second number, so index 4 (e) isn’t included."},
-     {t:"`'l'`", why:"That’s `word[1]`, one character. A slice with a colon gives a range."}
+     {t:"`'l'`", why:"You’d get this from `word[1]`, which is one character. A slice with a colon gives you a range."}
    ]},
    {id:"t2u8-q51", lesson:"t2u8-l4", level:2, q:"`nums = [4, 1, 3]`. What does `print(sorted(nums), nums)` show?", options:[
      {t:"`[1, 3, 4] [4, 1, 3]`", ok:true, why:"`sorted()` gives back a new, sorted list and leaves `nums` as it was."},
-     {t:"`[1, 3, 4] [1, 3, 4]`", why:"That would happen after `nums.sort()`, which sorts the list itself. `sorted()` doesn’t change `nums`."},
-     {t:"`None [4, 1, 3]`", why:"`sorted()` returns the new list. It’s `.sort()` that returns `None`."},
-     {t:"`[4, 3, 1] [4, 1, 3]`", why:"Sorting goes from smallest to largest unless you add `reverse=True`."}
+     {t:"`[1, 3, 4] [1, 3, 4]`", why:"You’d see this after `nums.sort()`, because it sorts the list itself. `sorted()` doesn’t change `nums`."},
+     {t:"`None [4, 1, 3]`", why:"`sorted()` returns the new list. You’re thinking of `.sort()`, which returns `None`."},
+     {t:"`[4, 3, 1] [4, 1, 3]`", why:"Python sorts from smallest to largest unless you add `reverse=True`."}
    ]},
    {id:"t2u8-q52", lesson:"t2u8-l4", level:3, q:"In this program, which line runs only in the rounds where the price is over 2?\n\n`for p in prices:`\n`    if p > 2:`\n`        count += 1`\n`print(count)`", options:[
-     {t:"`count += 1`, indented 8 spaces", ok:true, why:"It is inside the `if`, which is inside the loop: two levels of indentation. It runs only when `p > 2` is True."},
-     {t:"`if p > 2:`, indented 4 spaces", why:"The `if` line is inside the loop, so it runs in every round. Only its block depends on the answer."},
-     {t:"`print(count)`, at the left edge", why:"It is outside the loop, so it runs once, after all the rounds."},
-     {t:"`for p in prices:`", why:"That line starts the loop; it runs before the rounds and doesn’t depend on any price."}
+     {t:"`count += 1`, indented 8 spaces", ok:true, why:"This line is inside the `if`, and the `if` is inside the loop, so it has two levels of indentation. It runs only when `p > 2` is True."},
+     {t:"`if p > 2:`, indented 4 spaces", why:"The `if` line is inside the loop, so it runs in every round. Only the block under it depends on the answer."},
+     {t:"`print(count)`, at the left edge", why:"This line is outside the loop, so it runs once, after all the rounds."},
+     {t:"`for p in prices:`", why:"This line starts the loop, and it doesn’t depend on any price."}
    ]},
    {id:"t2u8-q53", lesson:"t2u8-l4", level:1, q:"`colors = [\"red\"]`, then `colors.append(\"blue\")`, then `colors.append(\"red\")`. What is `len(colors)`?", options:[
-     {t:"3", ok:true, why:"The list grows to `['red', 'blue', 'red']`. A list may hold the same value twice."},
+     {t:"3", ok:true, why:"The list grows to `['red', 'blue', 'red']`. A list can hold the same value twice."},
      {t:"2", why:"A list doesn’t skip repeated values. The second \"red\" is a new item."},
-     {t:"1", why:"`append()` adds to the same list each time, so it grows."},
-     {t:"An error, because \"red\" is already in the list", why:"Lists allow repeated items."}
+     {t:"1", why:"`append()` adds to the same list each time, so the list grows."},
+     {t:"An error, because \"red\" is already in the list", why:"A list can have the same item more than once, so you don’t get an error."}
    ]},
    {id:"t2u8-q54", lesson:"t2u8-l8", level:2, q:"`d = {\"a\": 1}`, then `d[\"a\"] = 5`, then `d[\"b\"] = 2`. What does `print(d)` show?", options:[
-     {t:"`{'a': 5, 'b': 2}`", ok:true, why:"Assigning to an existing key replaces its value; assigning to a new key adds a pair."},
-     {t:"`{'a': 1, 'a': 5, 'b': 2}`", why:"Each key appears only once. The second assignment replaced the 1."},
-     {t:"`{'a': 1, 'b': 2}`", why:"`d[\"a\"] = 5` replaced the value for \"a\"."},
-     {t:"A KeyError, because \"b\" wasn’t there", why:"Only **reading** a missing key is an error. Assigning to one adds it."}
+     {t:"`{'a': 5, 'b': 2}`", ok:true, why:"“a” is already a key, so its value is replaced. “b” is a new key, so Python adds the pair."},
+     {t:"`{'a': 1, 'a': 5, 'b': 2}`", why:"Each key appears only once in a dictionary. The second assignment replaced the 1."},
+     {t:"`{'a': 1, 'b': 2}`", why:"`d[\"a\"] = 5` replaced the old value of \"a\"."},
+     {t:"A KeyError, because \"b\" wasn’t there", why:"You get an error only when you **read** a missing key. If you assign to one, Python adds it."}
    ]},
    {id:"t2u8-q55", lesson:"t2u8-l8", level:2, q:"What does this print?\n\n`for name, score in {\"Ana\": 7, \"Ben\": 9}.items():`\n`    print(score)`", options:[
-     {t:"`7`, then `9`", ok:true, why:"`.items()` hands over each pair. The second loop name, `score`, gets the value."},
-     {t:"`Ana`, then `Ben`", why:"Those are the keys, which go to the first name, `name`. The loop prints `score`."},
-     {t:"`Ana 7`, then `Ben 9`", why:"That needs `print(name, score)`."},
-     {t:"An error, because a loop can have only one name", why:"With `.items()`, two names separated by a comma take the key and the value."}
+     {t:"`7`, then `9`", ok:true, why:"`.items()` gives you each pair, and the second loop name, `score`, gets the value."},
+     {t:"`Ana`, then `Ben`", why:"“Ana” and “Ben” are the keys, and they go to the first name, `name`. The loop prints `score`."},
+     {t:"`Ana 7`, then `Ben 9`", why:"You’d need `print(name, score)` to see both."},
+     {t:"An error, because a loop can have only one name", why:"With `.items()`, you can use two names with a comma between them. They take the key and the value."}
    ]},
    {id:"t2u8-q56", lesson:"t2u8-l8", level:3, q:"Kenji spreads a list over two lines:\n\n`names = [\"Ana\", \"Ben\",`\n`         \"Cy\"]`\n`print(len(names))`\n\nWhat happens?", options:[
-     {t:"It prints 3", ok:true, why:"Inside brackets, a statement may continue on the next line. The spaces at the start of line 2 only line it up."},
-     {t:"`IndentationError: unexpected indent` on line 2", why:"Inside open brackets, continuation lines can be indented freely. They don’t start a block."},
-     {t:"A SyntaxError, because line 1 is unfinished", why:"Python waits for the closing bracket. The statement ends on line 2."},
-     {t:"It prints 2, because only line 1 counts", why:"Both lines are one statement, so the list has three names."}
+     {t:"It prints 3", ok:true, why:"Inside brackets, a statement can continue on the next line. Kenji’s spaces at the start of line 2 only line up the names."},
+     {t:"`IndentationError: unexpected indent` on line 2", why:"As long as a bracket is open, you can indent the next lines however you like. They don’t start a block."},
+     {t:"A SyntaxError, because line 1 is unfinished", why:"Python waits for the closing bracket, so the statement ends on line 2."},
+     {t:"It prints 2, because only line 1 counts", why:"Python reads both lines as one statement, so the list has three names."}
    ]},
    {id:"t2u8-q57", lesson:"t2u8-l9", level:1, q:"What does `for i in range(0, 10, 5): print(i)` print?", options:[
-     {t:"`0` and `5`", ok:true, why:"Start at 0, go up in steps of 5, and stop before 10."},
-     {t:"`0`, `5` and `10`", why:"The stop number, 10, is never included."},
-     {t:"`5` and `10`", why:"The start number, 0, is included."},
-     {t:"The numbers 0 to 9", why:"The third number is the step: 5, not 1."}
+     {t:"`0` and `5`", ok:true, why:"The range starts at 0, goes up in steps of 5 and stops before 10."},
+     {t:"`0`, `5` and `10`", why:"`range()` never includes the stop number, and here that’s 10."},
+     {t:"`5` and `10`", why:"`range()` includes the start number, so 0 is printed first."},
+     {t:"The numbers 0 to 9", why:"The third number is the step, so the range goes up by 5 each time, not by 1."}
    ]},
    {id:"t2u8-q58", lesson:"t2u8-l9", level:2, q:"What does this print?\n\n`n = 0`\n`while True:`\n`    n += 1`\n`    if n == 3:`\n`        break`\n`print(n)`", options:[
-     {t:"3", ok:true, why:"n goes 1, 2, 3. When it is 3, `break` ends the loop, and `print(n)` shows 3."},
-     {t:"It never stops", why:"`while True` alone would never stop, but the `break` ends the loop when n is 3."},
-     {t:"2", why:"`n += 1` runs before the test, so n is 3 when the loop ends."},
+     {t:"3", ok:true, why:"n goes 1, 2, 3. When it’s 3, `break` ends the loop, and `print(n)` shows 3."},
+     {t:"It never stops", why:"`while True` alone would never stop, but `break` ends this loop when n is 3."},
+     {t:"2", why:"`n += 1` runs before the test, so n is already 3 when the loop ends."},
      {t:"Nothing: `break` stops the whole program", why:"`break` ends only the loop. The line after the loop still runs."}
    ]},
    {id:"t2u8-q59", lesson:"t2u8-l9", level:3, q:"`x = 10`, then `while x > 0:` with `x -= 3` inside. What is `x` after the loop?", options:[
-     {t:"-2", ok:true, why:"x goes 10 → 7 → 4 → 1 → -2. When x is 1, `1 > 0` is still True, so it runs once more and becomes -2. Then the test is False."},
+     {t:"-2", ok:true, why:"x goes 10 → 7 → 4 → 1 → -2. When x is 1, `1 > 0` is still True, so the loop runs once more and x becomes -2. Now the test is False."},
      {t:"1", why:"1 is still greater than 0, so the loop runs one more round."},
-     {t:"0", why:"Steps of 3 from 10 never land on 0: 10, 7, 4, 1, -2."},
-     {t:"The loop never ends", why:"`x -= 3` makes x smaller every round, so `x > 0` becomes False."}
+     {t:"0", why:"If you start at 10 and take away 3 each time, you never land on 0: 10, 7, 4, 1, -2."},
+     {t:"The loop never ends", why:"`x -= 3` makes x smaller in every round, so `x > 0` becomes False at some point."}
    ]},
    {id:"t2u8-q60", lesson:"t2u8-l5", level:2, q:"`def square(n):` returns `n * n`. What does `print(square(3) + square(4))` show?", options:[
-     {t:"25", ok:true, why:"`square(3)` returns 9 and `square(4)` returns 16. 9 + 16 = 25."},
-     {t:"49", why:"That squares 3 + 4 = 7. Each call is worked out first, then the two results are added."},
-     {t:"7", why:"That adds 3 and 4 without calling the function."},
-     {t:"None", why:"This function uses `return`, so each call gives back a number."}
+     {t:"25", ok:true, why:"`square(3)` returns 9 and `square(4)` returns 16. Added together, 9 + 16 = 25."},
+     {t:"49", why:"You squared 3 + 4 = 7. Python works out each call first and then adds the two results."},
+     {t:"7", why:"You added 3 and 4 without squaring them first."},
+     {t:"None", why:"This function has a `return`, so each call gives back a number."}
    ]},
    {id:"t2u8-q61", lesson:"t2u8-l10", level:3, q:"Amara’s program prints three lines and then stops with a `NameError` on line 4. What can she tell from this?", options:[
-     {t:"Lines 1 to 3 ran, and Python found the problem only when it reached line 4", ok:true, why:"A NameError is found while running. A grammar mistake (SyntaxError) would have stopped the program before any line printed."},
-     {t:"The grammar of line 4 is broken", why:"Broken grammar is a SyntaxError, which stops everything before any line runs. Here three lines printed first."},
-     {t:"The problem must be on line 1", why:"The lines before it ran without trouble. Start with the line Python names."},
-     {t:"The three lines that printed are probably wrong too", why:"They ran without errors. Fix the first error, then run again."}
+     {t:"Lines 1 to 3 ran, and Python found the problem only when it reached line 4", ok:true, why:"Python finds a NameError while the program is running. With a mistake in the grammar (a SyntaxError), the program would have stopped before it printed anything."},
+     {t:"The grammar of line 4 is broken", why:"Broken grammar gives a SyntaxError, and then no line runs at all. Amara’s program printed three lines first."},
+     {t:"The problem must be on line 1", why:"The lines before line 4 ran without trouble. Amara should start with the line that Python names."},
+     {t:"The three lines that printed are probably wrong too", why:"The first three lines ran without errors. Amara can fix the first error and then run the program again."}
    ]},
    {id:"t2u8-q62", lesson:"t2u8-l10", level:2, q:"With `abc` in the input box, what does this print?\n\n`try:`\n`    n = int(input(\"Number? \"))`\n`    print(\"Got\", n)`\n`except ValueError:`\n`    print(\"Not a number\")`", options:[
-     {t:"`Not a number`", ok:true, why:"`int(\"abc\")` is a ValueError, so Python jumps to the `except` block. The `print(\"Got\", n)` line is skipped."},
-     {t:"`Got abc`", why:"`int()` can’t turn \"abc\" into a number, so this line is never reached."},
-     {t:"A ValueError report", why:"The `except ValueError:` block catches it, so the program doesn’t stop."},
-     {t:"`Got abc`, then `Not a number`", why:"The error happens before the first `print()`, so only the `except` block’s message appears."}
+     {t:"`Not a number`", ok:true, why:"`int(\"abc\")` gives a ValueError, so Python jumps to the `except` block and skips the line `print(\"Got\", n)`."},
+     {t:"`Got abc`", why:"`int()` can’t turn \"abc\" into a number, so Python never reaches this line."},
+     {t:"A ValueError report", why:"The `except ValueError:` block catches the error, so the program doesn’t stop with a report."},
+     {t:"`Got abc`, then `Not a number`", why:"The error happens before the first `print()`, so you see only the message from the `except` block."}
    ]},
    {id:"t2u8-q63", lesson:"t2u8-l10", level:3, q:"The Lab reports `ZeroDivisionError` on line 3, `return total / len(numbers)`, inside a function. Where did the problem most likely come from?", options:[
-     {t:"The code that called the function passed in an empty list", ok:true, why:"`len()` of an empty list is 0. The line that broke is in the function, but the empty list came from the caller, higher up."},
-     {t:"The `/` sign is wrong and should be `//`", why:"`//` by zero is also a ZeroDivisionError. The problem is the zero, not the sign."},
-     {t:"`sum()` doesn’t work inside functions", why:"`sum()` works anywhere. The division by `len()` is what failed."},
-     {t:"The Lab’s 4-second limit", why:"That limit gives a different message, about a program still running. This one is division by zero."}
+     {t:"The code that called the function passed in an empty list", ok:true, why:"`len()` of an empty list is 0. The line that failed is inside the function, but the empty list came from the code that called it, higher up in the report."},
+     {t:"The `/` sign is wrong and should be `//`", why:"`//` by zero gives a ZeroDivisionError too. The zero is the problem here, not the sign."},
+     {t:"`sum()` doesn’t work inside functions", why:"`sum()` works inside functions too. This line failed when it divided by `len()`."},
+     {t:"The Lab’s 4-second limit", why:"You’d see a different message for that limit, about a program that’s still running. This error is about dividing by zero."}
    ]}
   ]
 });

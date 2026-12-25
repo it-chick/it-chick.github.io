@@ -38,20 +38,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A sublet",
-     "why": "That is renting from another tenant."
+     "why": "In a sublet, you rent from another tenant."
     },
     {
      "t": "A cooperative",
      "ok": true,
-     "why": "The members decide together."
+     "why": "In a cooperative, the members decide together about the building."
     },
     {
      "t": "A key-money home",
-     "why": "Key money is a payment to a landlord."
+     "why": "Key money is a payment to a landlord. It has nothing to do with who runs the building."
     },
     {
      "t": "A furnished rental",
-     "why": "That says what is inside the home, not who runs it."
+     "why": "“Furnished” only tells you what is inside the home. It doesn’t tell you who runs it."
     }
    ]
   },
@@ -63,20 +63,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That’s right, because only rich people can own a home",
-     "why": "Homes come to people in many ways, such as from family."
+     "why": "People get their homes in many ways. Some get theirs from family, for example, so owners aren’t always rich."
     },
     {
      "t": "That’s right, if both of the numbers come from the same year",
-     "why": "The same year helps, but the conclusion still doesn’t follow."
+     "why": "It helps if the numbers come from the same year, but the conclusion still doesn’t follow."
     },
     {
      "t": "The share of owners alone doesn’t show how rich people are",
      "ok": true,
-     "why": "Germany and Romania are good examples from the lesson."
+     "why": "Look at the lesson’s examples: in Romania, most people own their home, and in Germany, more than half rent. That doesn’t make Romanians richer."
     },
     {
      "t": "The number must be wrong, because 90% is not possible",
-     "why": "In Romania, the share is even higher than that."
+     "why": "The number is possible. In Romania, the share is even higher than 90%."
     }
    ]
   },
@@ -89,19 +89,19 @@ ICA.addUnit({
     {
      "t": "What the charge covers",
      "ok": true,
-     "why": "It may include heating and cleaning, or very little."
+     "why": "A service charge may include heating and cleaning, or it may cover very little."
     },
     {
      "t": "If you can pay it in another currency",
-     "why": "This is rarely the main question."
+     "why": "The currency is rarely the most important question about a charge."
     },
     {
      "t": "If the charge will be returned at the end",
-     "why": "A service charge pays for services, so it doesn’t come back."
+     "why": "A service charge pays for services, so you don’t get it back."
     },
     {
      "t": "Who had the flat before you did",
-     "why": "It’s interesting, but it doesn’t explain the charge."
+     "why": "The last tenant’s name may be interesting, but it doesn’t explain the charge."
     }
    ]
   },
@@ -113,20 +113,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1,003 units",
-     "why": "That adds 3 units, not 3%."
+     "why": "You added 3 units, but the rent rises by 3%."
     },
     {
      "t": "1,300 units",
-     "why": "That would be a rise of 30%."
+     "why": "You raised the rent by 30%. The inflation rate is only 3%."
     },
     {
      "t": "1,000 units",
-     "why": "The clause says that it rises."
+     "why": "The rent can’t stay the same, because the agreement says that it rises."
     },
     {
      "t": "1,030 units",
      "ok": true,
-     "why": "3% of 1,000 is 30."
+     "why": "3% of 1,000 is 30, so the rent rises to 1,030."
     }
    ]
   },
@@ -138,20 +138,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The deposit",
-     "why": "It can come back at the end."
+     "why": "You can get the deposit back at the end, so it isn’t a gift."
     },
     {
      "t": "The service charge",
-     "why": "It pays for things such as cleaning and heating."
+     "why": "The service charge pays for things such as cleaning and heating."
     },
     {
      "t": "Key money",
      "ok": true,
-     "why": "In Japan, it is called reikin."
+     "why": "Key money is a gift to the landlord. In Japan, it’s called reikin."
     },
     {
      "t": "The first month’s rent",
-     "why": "This pays for a month in the home."
+     "why": "With the first month’s rent, you pay for a month in the home."
     }
    ]
   },
@@ -164,19 +164,19 @@ ICA.addUnit({
     {
      "t": "1,050 units, and 600 can come back",
      "ok": true,
-     "why": "300 + 600 + 150 = 1,050. Only the deposit can come back."
+     "why": "You need 300 + 600 + 150 = 1,050 units. Only the deposit of 600 can come back."
     },
     {
      "t": "1,050 units, and all of it can come back",
-     "why": "Rent and fees are gone."
+     "why": "You don’t get rent and fees back."
     },
     {
      "t": "750 units, and 300 can come back",
-     "why": "The deposit is two months, so it’s 600."
+     "why": "The deposit is two months’ rent, so it’s 600 units."
     },
     {
      "t": "900 units, and 150 can come back",
-     "why": "Add the agency fee. It doesn’t come back."
+     "why": "You left out the agency fee, and you don’t get that back."
     }
    ]
   },
@@ -188,20 +188,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The second person gives the first 48",
-     "why": "That is the difference. Half of it is enough."
+     "why": "You found the difference between 64 and 16. The second person only has to give half of it."
     },
     {
      "t": "The second person gives the first 40",
-     "why": "This is each person’s part, but the second has already paid 16."
+     "why": "Each person’s part is 40, but the second person has already paid 16."
     },
     {
      "t": "The second person gives the first 24",
      "ok": true,
-     "why": "64 + 16 = 80, so each part is 40, and 40 − 16 = 24."
+     "why": "Together they paid 64 + 16 = 80, so each part is 40. The second person still has to give 40 − 16 = 24."
     },
     {
      "t": "The second person gives the first 16",
-     "why": "Then they would have paid 48 and 32."
+     "why": "They would then have paid 48 and 32, so it still wouldn’t be even."
     }
    ]
   },
@@ -213,20 +213,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ask each of them to do a bit more work",
-     "why": "Nobody knows yet what is being done."
+     "why": "The housemates don’t know yet who does what, so more work won’t end the argument."
     },
     {
      "t": "Vote on who is the laziest person",
-     "why": "This makes a winner and a loser, and the sink stays full."
+     "why": "A vote only makes one person feel bad, and the dishes are still in the sink."
     },
     {
      "t": "Agree never to talk about housework",
-     "why": "The work stays invisible."
+     "why": "If nobody talks about housework, the others still won’t see who does what."
     },
     {
      "t": "List all of the jobs together, and then share them out",
      "ok": true,
-     "why": "Now everyone can see the quiet work, too."
+     "why": "With a full list, everyone can also see the work that people easily miss. Then they can share it fairly."
     }
    ]
   },
@@ -243,15 +243,15 @@ ICA.addUnit({
     },
     {
      "t": "Go back for your laptop, because it’s near",
-     "why": "Things can wait. People can’t."
+     "why": "You can replace a laptop, but you may not get out if you go back for it."
     },
     {
      "t": "Take the elevator, because it’s faster",
-     "why": "It can stop, or open onto smoke."
+     "why": "In a fire, an elevator can stop, or its doors can open onto smoke."
     },
     {
      "t": "Open all of the doors, so that the smoke can leave",
-     "why": "That lets smoke and fire spread."
+     "why": "If you open all of the doors, smoke and fire can spread."
     }
    ]
   },
@@ -263,20 +263,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A fridge with a broken light",
-     "why": "Nothing burns in a fridge."
+     "why": "Carbon monoxide comes from burning, and nothing burns in a fridge."
     },
     {
      "t": "A charcoal grill used indoors",
      "ok": true,
-     "why": "Burning charcoal gives off a lot of it."
+     "why": "Burning charcoal gives off a lot of carbon monoxide."
     },
     {
      "t": "A phone that charges overnight",
-     "why": "It has other risks, but it makes no carbon monoxide."
+     "why": "A charging phone has other risks, but it doesn’t make carbon monoxide."
     },
     {
      "t": "An open window in winter",
-     "why": "Fresh air helps."
+     "why": "An open window lets in fresh air, and that helps."
     }
    ]
   },
@@ -288,7 +288,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing more, because she’s playing",
-     "why": "Children can play even with a burn that needs care."
+     "why": "Some children go on playing even with a burn that needs care."
     },
     {
      "t": "Put ice on the arm for another 20 minutes",
@@ -297,11 +297,11 @@ ICA.addUnit({
     {
      "t": "Cover it, and have a health professional look at it",
      "ok": true,
-     "why": "For small children, any burn should be seen."
+     "why": "With small children, a health professional should look at any burn."
     },
     {
      "t": "Rub in some butter to keep the skin soft",
-     "why": "It keeps heat in, and makes the burn hard to clean."
+     "why": "Butter keeps the heat in, and it makes the burn hard to clean."
     }
    ]
   },
@@ -313,20 +313,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Home E, because each month is cheaper",
-     "why": "It saves 720 in a year, but its fees are 900 higher."
+     "why": "Home E saves 720 in rent over the year, but its fees are 900 higher."
     },
     {
      "t": "Home D, by 180 units",
      "ok": true,
-     "why": "D: 12,100. E: 11,280 + 1,000 = 12,280."
+     "why": "Home D costs 12,000 + 100 = 12,100. Home E costs 11,280 + 1,000 = 12,280."
     },
     {
      "t": "Home E, by 720 units",
-     "why": "That leaves out the fees."
+     "why": "You only compared the rents and left out the fees."
     },
     {
      "t": "They cost the same",
-     "why": "D is 12,100, and E is 12,280."
+     "why": "The totals are different: 12,100 for Home D and 12,280 for Home E."
     }
    ]
   }
@@ -565,22 +565,22 @@ ICA.addUnit({
       [
        "Cooperative",
        "Members run the buildings together, and each household uses a home",
-       "Members have a vote, and often some shared work."
+       "In a cooperative, members have a vote, and they often share some of the work."
       ],
       [
        "Renting a room",
        "One private room, with a kitchen used by several people",
-       "The private part is small, and daily life is partly shared."
+       "When you rent a room, your private space is small, and you share part of your daily life."
       ],
       [
        "Social housing",
        "A public body offers homes, with rules about who can apply",
-       "The rules differ a lot from place to place."
+       "The rules for social housing differ a lot from place to place."
       ],
       [
        "Owning with a loan",
        "The home is yours, and you repay a bank over years",
-       "The bank lent money, but you make the decisions about the home."
+       "The bank lent you the money, but you make the decisions about the home."
       ]
      ]
     },
@@ -597,27 +597,27 @@ ICA.addUnit({
       {
        "t": "More than half of the people in Germany rent.",
        "b": 0,
-       "why": "It has the highest share of tenants in the European Union."
+       "why": "Germany has the highest share of tenants in the European Union."
       },
       {
        "t": "A buyer of a public flat in Singapore owns it forever.",
        "b": 1,
-       "why": "The lease is for 99 years."
+       "why": "The buyer gets a lease for 99 years, so it doesn’t last forever."
       },
       {
        "t": "In Uruguay, some families helped to build their own cooperative homes.",
        "b": 0,
-       "why": "In mutual-aid cooperatives, members give hours of work."
+       "why": "In mutual-aid cooperatives, members help to build the homes and give hours of work."
       },
       {
        "t": "In Ghana, a compound house is always one family’s home.",
        "b": 1,
-       "why": "Relatives, tenants or both may live around the yard."
+       "why": "Relatives, tenants or both may live around the yard of a compound house."
       },
       {
        "t": "Countries with many tenants are poorer than countries with many owners.",
        "b": 1,
-       "why": "The figures for Germany and Romania don’t fit that idea."
+       "why": "The figures for Germany and Romania don’t fit this idea."
       }
      ]
     },
@@ -629,12 +629,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Nothing. After the loan, a home is free.",
-       "why": "Repairs, taxes and building fees continue."
+       "why": "After the loan is paid, the owner still has to pay for repairs, taxes and building fees."
       },
       {
        "t": "The cost of repairs, taxes and fees",
        "ok": true,
-       "why": "These stay with the owner after the last loan payment."
+       "why": "Owners still have to pay for these after the last loan payment."
       },
       {
        "t": "The landlord’s permission to buy a home",
@@ -659,27 +659,27 @@ ICA.addUnit({
       {
        "t": "A door wide enough for the wheelchair",
        "b": 0,
-       "why": "Without it, the person can’t use the home."
+       "why": "If the wheelchair doesn’t fit through the door, the person can’t use the home."
       },
       {
        "t": "A step-free way in from the street",
        "b": 0,
-       "why": "One step can close the whole home."
+       "why": "A single step at the entrance can keep a wheelchair user out of the whole home."
       },
       {
        "t": "A bedroom that is quiet in the daytime",
        "b": 0,
-       "why": "Someone who works at night has to sleep then."
+       "why": "Someone who works at night has to sleep during the day."
       },
       {
        "t": "A sunny shelf for herbs",
        "b": 1,
-       "why": "It would be lovely, but the home works without it."
+       "why": "A sunny shelf would be lovely, but the person can live well without it."
       },
       {
        "t": "A view of a park",
        "b": 1,
-       "why": "This is a pleasure. It doesn’t decide if daily life works."
+       "why": "A nice view is a pleasure, but daily life works without it."
       }
      ]
     },
@@ -691,20 +691,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The home is larger and has more light",
-       "why": "Size and light depend on the building."
+       "why": "The size and the light depend on the building. A cooperative flat can be small and dark, too."
       },
       {
        "t": "You no longer share any walls with neighbors",
-       "why": "Cooperative flats usually have neighbors too."
+       "why": "Cooperative flats usually have neighbors too, so you’d still share walls."
       },
       {
        "t": "Members have a say in decisions",
        "ok": true,
-       "why": "That is the idea of a cooperative: members run it together."
+       "why": "In a cooperative, the members run the home together, so everyone has a say."
       },
       {
        "t": "You can sell the building on your own when you leave",
-       "why": "The building belongs to all members, or is run by all."
+       "why": "The building belongs to all the members or is run by all of them, so you can’t sell it on your own."
       }
      ]
     },
@@ -1068,17 +1068,17 @@ ICA.addUnit({
       [
        "“The rent follows the official inflation rate.”",
        "Can the rent rise?",
-       "This is indexation."
+       "The rent goes up with inflation here. This is called indexation."
       ],
       [
        "“The landlord repairs the heating.”",
        "Who repairs what?",
-       "It gives one repair to one side."
+       "The landlord has to repair the heating, so the tenant doesn’t."
       ],
       [
        "“Either side can write one month before.”",
        "How does it end?",
-       "This is the notice period."
+       "The month between the letter and the end is called the notice period."
       ]
      ]
     },
@@ -1092,37 +1092,37 @@ ICA.addUnit({
       {
        "t": "The flat has two rooms and a kitchen.",
        "flag": false,
-       "why": "This is clear, and you can check it at the visit."
+       "why": "The number of rooms is clear, and you can check it at the visit."
       },
       " ",
       {
        "t": "The tenant pays other costs as needed.",
        "flag": true,
-       "why": "Which costs, and how much? “As needed” has no limit."
+       "why": "The text doesn’t say which costs or how much. “As needed” has no limit."
       },
       " ",
       {
        "t": "The rent is due on the 5th of each month.",
        "flag": false,
-       "why": "One clear date is what you want."
+       "why": "The text gives one clear date, so you know when to pay."
       },
       " ",
       {
        "t": "The landlord may change the rent when necessary.",
        "flag": true,
-       "why": "There’s no date, no limit and no rule."
+       "why": "The text gives no date, no limit and no rule for a change."
       },
       " ",
       {
        "t": "The deposit is returned after a check of the home.",
        "flag": true,
-       "why": "By which day? A date protects both sides."
+       "why": "The text doesn’t say by which day you get the money back. A date protects both sides."
       },
       " ",
       {
        "t": "The landlord gives 24 hours’ notice before a visit.",
        "flag": false,
-       "why": "The number is clear, and you can plan for it."
+       "why": "You know that you’ll hear 24 hours before a visit, so you can plan for it."
       }
      ]
     },
@@ -1134,19 +1134,19 @@ ICA.addUnit({
      "answer": 820,
      "tol": 0,
      "unit": "units",
-     "why": "640 + 45 + 70 + 25 + 40 = 820.",
+     "why": "Add all five costs: 640 + 45 + 70 + 25 + 40 = 820.",
      "wrongs": [
       {
        "v": 640,
-       "why": "This is only the rent. Add the other regular costs."
+       "why": "You entered only the rent. Add the other regular costs."
       },
       {
        "v": 780,
-       "why": "You left out the bus pass. It comes with the location of this home."
+       "why": "You left out the bus pass. You need it because of where this home is, so it counts too."
       },
       {
        "v": 685,
-       "why": "This is rent and service charge. Add energy, internet and transport too."
+       "why": "You added the rent and the service charge. Add energy, internet and transport too."
       }
      ],
      "hint2": "There are five numbers to add."
@@ -1159,19 +1159,19 @@ ICA.addUnit({
      "answer": 832,
      "tol": 0,
      "unit": "units",
-     "why": "4% of 800 is 32, and 800 + 32 = 832.",
+     "why": "4% of 800 is 32, so the new rent is 800 + 32 = 832.",
      "wrongs": [
       {
        "v": 32,
-       "why": "That is the rise. Add it to the old rent."
+       "why": "You found the increase. Now add it to the old rent."
       },
       {
        "v": 804,
-       "why": "You added 4 units. It should be 4% of 800."
+       "why": "You added 4 units, but it should be 4% of 800."
       },
       {
        "v": 848,
-       "why": "This is a rise of 6%. Here, nothing is added to inflation."
+       "why": "You raised the rent by 6%. In this agreement, nothing is added to inflation."
       }
      ],
      "hint2": "Find 4% of 800 first."
@@ -1184,23 +1184,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Read the clause about ending the agreement",
-       "why": "It tells you the form and the time you need."
+       "why": "The clause tells you how to give notice and how early."
       },
       {
        "t": "Count backward to find the last day for notice",
-       "why": "Now you know if there’s enough time."
+       "why": "Once you know the last day, you can see if there’s enough time."
       },
       {
        "t": "Send written notice, and keep a copy",
-       "why": "The copy shows what you wrote and when."
+       "why": "Your copy shows what you wrote and when."
       },
       {
        "t": "Ask for an answer that confirms the last day",
-       "why": "Now both sides have the same date."
+       "why": "When the landlord confirms the last day, both sides have the same date."
       },
       {
        "t": "Check the home together, and return the keys",
-       "why": "This comes at the end, when your things are out."
+       "why": "Check the home at the very end, when your things are out."
       }
      ]
     },
@@ -1212,20 +1212,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Paint quickly, because a spoken promise is enough",
-       "why": "It may be hard to prove later."
+       "why": "If there’s a problem later, it may be hard to prove what the landlord said."
       },
       {
        "t": "Ask for one written line that allows the painting",
        "ok": true,
-       "why": "It’s quick and friendly, and it protects both of you."
+       "why": "You can ask in a quick, friendly message, and the written line protects both of you."
       },
       {
        "t": "Refuse the home, because the landlord is lying",
-       "why": "They may simply be using a standard text."
+       "why": "The landlord may not be lying. They may just be using a standard text."
       },
       {
        "t": "Say nothing, and paint the walls back at the end",
-       "why": "You’d be breaking the agreement without asking."
+       "why": "You’d break the agreement if you painted without asking."
       }
      ]
     },
@@ -1565,27 +1565,27 @@ ICA.addUnit({
       {
        "t": "A deposit against damage",
        "b": 0,
-       "why": "It’s your money, held until the end."
+       "why": "A deposit is your own money, and somebody holds it until the end."
       },
       {
        "t": "Key money",
        "b": 1,
-       "why": "It’s a payment to the landlord."
+       "why": "Key money is a payment to the landlord, so they keep it."
       },
       {
        "t": "The agency’s fee",
        "b": 1,
-       "why": "You pay for a service."
+       "why": "You pay the agency for a service, so it keeps the fee."
       },
       {
        "t": "The fee of a guarantor company",
        "b": 1,
-       "why": "The company keeps it for its promise."
+       "why": "The guarantor company keeps the fee, because you pay it for its promise."
       },
       {
        "t": "A deposit for the building’s front-door key",
        "b": 0,
-       "why": "You normally get it back when you return the key."
+       "why": "You normally get this deposit back when you return the key."
       }
      ]
     },
@@ -1597,7 +1597,7 @@ ICA.addUnit({
      "answer": 2500,
      "tol": 0,
      "unit": "units",
-     "why": "700 + 1,400 + 350 + 50 = 2,500.",
+     "why": "Rent, deposit, agency fee and connections add up to 700 + 1,400 + 350 + 50 = 2,500.",
      "wrongs": [
       {
        "v": 1100,
@@ -1605,11 +1605,11 @@ ICA.addUnit({
       },
       {
        "v": 2450,
-       "why": "Add 50 for the connections."
+       "why": "You left out the 50 for the connections."
       },
       {
        "v": 1800,
-       "why": "You counted one month of deposit. It is two."
+       "why": "You counted a deposit of one month, but it’s two."
       }
      ],
      "hint2": "Two months of deposit is 1,400."
@@ -1623,22 +1623,22 @@ ICA.addUnit({
       [
        "Colombia",
        "Landlords may not ask for a cash deposit for a home",
-       "A guarantor or insurance often takes its place."
+       "In Colombia, a guarantor or insurance often takes the place of a deposit."
       ],
       [
        "South Africa",
        "The deposit earns interest for the tenant",
-       "The landlord must keep it in an account with interest."
+       "The landlord must keep the deposit in an account that earns interest."
       ],
       [
        "India",
        "A model law limits the deposit to two months’ rent",
-       "It counts only where a state has adopted it."
+       "The limit only counts in states that have adopted the model law."
       ],
       [
        "Japan",
        "Some landlords ask for “thank-you money”",
-       "It is called reikin, and it isn’t returned."
+       "In Japan, this payment is called reikin, and you don’t get it back."
       ]
      ]
     },
@@ -1650,20 +1650,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Send half today, to show that you are serious",
-       "why": "Half of the money can disappear as easily as all of it."
+       "why": "You can lose half of the money as easily as all of it."
       },
       {
        "t": "Send the deposit, but ask for a photo of the key",
-       "why": "A photo of a key proves nothing."
+       "why": "The owner can send you a photo of any key, so it proves nothing."
       },
       {
        "t": "Send copies of your passport and bank card instead of money",
-       "why": "Those can be misused, too."
+       "why": "A stranger can misuse copies of your passport and bank card, too."
       },
       {
        "t": "Pay nothing until you or a friend has seen the home",
        "ok": true,
-       "why": "These are common signs of a scam. A real home can be visited."
+       "why": "The owner is abroad, is in a hurry and wants money first. These are common signs of a scam. You can visit a real home."
       }
      ]
     },
@@ -1675,23 +1675,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Walk through the empty rooms with the landlord",
-       "why": "You both see the same marks."
+       "why": "If you walk through together, you both see the same marks."
       },
       {
        "t": "Take photos and read the meters",
-       "why": "This records what you saw."
+       "why": "The photos and the meter numbers record what you both saw."
       },
       {
        "t": "Write one page, and both sign and date it",
-       "why": "Now there’s one shared record."
+       "why": "Now you both have the same record, with a date and two signatures."
       },
       {
        "t": "Carry in the first box",
-       "why": "From here on, new marks are yours."
+       "why": "Once you start to move in, any new marks are yours."
       },
       {
        "t": "Compare the home with the page on your last day",
-       "why": "The page from day one shows what has changed."
+       "why": "On your last day, the page from day one shows what has changed."
       }
      ]
     },
@@ -1704,19 +1704,19 @@ ICA.addUnit({
       {
        "t": "If the landlord is able to pay the money back",
        "ok": true,
-       "why": "The whole sum depends on that."
+       "why": "The tenant’s whole deposit depends on whether the landlord can pay it back."
       },
       {
        "t": "If the monthly rent will rise next year",
-       "why": "There is little or no monthly rent here."
+       "why": "In a *jeonse* agreement, there’s little or no monthly rent."
       },
       {
        "t": "If the home has a view of the river",
-       "why": "Lovely, but it doesn’t protect the money."
+       "why": "A river view is lovely, but it doesn’t protect the tenant’s money."
       },
       {
        "t": "If the deposit counts as a gift to the landlord",
-       "why": "It’s meant to come back, so it isn’t a gift."
+       "why": "The tenant is supposed to get the deposit back, so it isn’t a gift."
       }
      ]
     },
@@ -2009,20 +2009,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "One of them is lying about the work",
-       "why": "It’s possible, but there’s a simpler reason."
+       "why": "One of them could be lying, but there’s a simpler reason."
       },
       {
        "t": "Each one remembers their own work best",
        "ok": true,
-       "why": "You see all of your own work, and only a part of the other person’s."
+       "why": "You see all of your own work, but only a part of the other person’s."
       },
       {
        "t": "The home really has 140% of a normal amount of work",
-       "why": "Shares of one whole can’t add up to more than 100%."
+       "why": "The shares of one home’s work can’t add up to more than 100%."
       },
       {
        "t": "They’ve forgotten to count the weekends",
-       "why": "Nothing in the case points to that."
+       "why": "The housemates don’t mention weekends, and there’s a simpler reason."
       }
      ]
     },
@@ -2035,22 +2035,22 @@ ICA.addUnit({
       [
        "Equal parts",
        "We are all equal members of this home",
-       "Everyone pays the same."
+       "With equal parts, everyone pays the same."
       ],
       [
        "By room size",
        "You pay for the space that you use",
-       "A larger room costs more."
+       "If you split by room size, a larger room costs more."
       ],
       [
        "By income",
        "The rent should weigh about the same on each person",
-       "People with a higher income pay more."
+       "If you split by income, people who earn more also pay more."
       ],
       [
        "Adjusting until nobody wants to swap",
        "Your own choice shows what a room is worth to you",
-       "The price follows what people prefer."
+       "The price of each room depends on what the people prefer."
       ]
      ]
     },
@@ -2062,19 +2062,19 @@ ICA.addUnit({
      "answer": 760,
      "tol": 0,
      "unit": "units",
-     "why": "1,400 ÷ 70 = 20 per m². Shared: 40 × 20 = 800, so 400 each. The room: 18 × 20 = 360. Together, 760.",
+     "why": "Each m² costs 1,400 ÷ 70 = 20. The shared space costs 40 × 20 = 800, so 400 each. The room costs 18 × 20 = 360. Together, that’s 760.",
      "wrongs": [
       {
        "v": 360,
-       "why": "This is only the room. Add half of the shared space."
+       "why": "You found the price of the room only. Add half of the shared space."
       },
       {
        "v": 1160,
-       "why": "You added all of the shared space. Two people share it."
+       "why": "You added all of the shared space, but two people share it."
       },
       {
        "v": 700,
-       "why": "This is an equal split. The rooms have different sizes."
+       "why": "You split the rent equally, but the rooms have different sizes."
       }
      ],
      "hint2": "First find the price of one square meter."
@@ -2087,19 +2087,19 @@ ICA.addUnit({
      "answer": 30,
      "tol": 0,
      "unit": "units",
-     "why": "60 + 40 + 20 + 0 = 120, and 120 ÷ 4 = 30.",
+     "why": "Together they paid 60 + 40 + 20 + 0 = 120 units, so each person’s part is 120 ÷ 4 = 30.",
      "wrongs": [
       {
        "v": 40,
-       "why": "You divided by three. The person who paid nothing is a member, too."
+       "why": "You divided by three. The person who paid nothing lives there too, so divide by four."
       },
       {
        "v": 120,
-       "why": "This is the total. Divide it by four."
+       "why": "You found the total. Divide it by four."
       },
       {
        "v": 20,
-       "why": "Compare 0 with one person’s part, which is 30."
+       "why": "Work out one person’s part first. It’s 30, and this person has paid 0."
       }
      ],
      "hint2": "Divide the total by four people."
@@ -2117,32 +2117,32 @@ ICA.addUnit({
       {
        "t": "Trash goes out every Tuesday and Friday; we take turns by week.",
        "b": 0,
-       "why": "It says what, when and who."
+       "why": "The line says what happens, when, and who does it."
       },
       {
        "t": "Everyone should be considerate.",
        "b": 1,
-       "why": "It’s a kind wish, but what should people do?"
+       "why": "The wish is kind, but it doesn’t say what people should do."
       },
       {
        "t": "From 10 p.m. to 7 a.m., we use headphones.",
        "b": 0,
-       "why": "There’s a time and an action."
+       "why": "The line gives a time and says what to do."
       },
       {
        "t": "Guests are OK sometimes.",
        "b": 1,
-       "why": "How often? For how many nights? Do you ask first?"
+       "why": "“Sometimes” doesn’t say how often guests can come, for how many nights, or if you should ask first."
       },
       {
        "t": "We settle shared costs on the first Sunday of the month.",
        "b": 0,
-       "why": "There’s a day, so nobody has to chase anyone."
+       "why": "Everyone knows the day, so nobody has to ask the others for money."
       },
       {
        "t": "Keep the kitchen nice.",
        "b": 1,
-       "why": "Say what “done” looks like."
+       "why": "“Nice” means something different to everyone. Say what a clean kitchen looks like."
       }
      ]
     },
@@ -2154,23 +2154,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Choose a time that works for everyone",
-       "why": "Nobody should come home to a surprise meeting."
+       "why": "If you choose the time together, nobody comes home to a surprise meeting."
       },
       {
        "t": "Write down all of the jobs, including the quiet ones",
-       "why": "First, make the work visible."
+       "why": "Start with a full list, so that everyone can see all of the work."
       },
       {
        "t": "Choose who does which job, and what “done” means",
-       "why": "Now you can share the jobs that you’ve listed."
+       "why": "Now that you have a list, you can share the jobs."
       },
       {
        "t": "Write the agreement on one page",
-       "why": "This saves what you decided."
+       "why": "If you write it down, everyone can look up what you decided."
       },
       {
        "t": "Meet again after a month, and change what didn’t work",
-       "why": "You can only judge it after trying it."
+       "why": "You only know if the agreement works after you’ve tried it."
       }
      ]
     },
@@ -2537,7 +2537,7 @@ ICA.addUnit({
       {
        "t": "A chimney is blocked by a bird’s nest, and the stove is on",
        "b": 1,
-       "why": "The gas can’t get out, and you can’t see it."
+       "why": "The carbon monoxide can’t get out through the chimney, and you can’t see it."
       },
       {
        "t": "A pan of oil was forgotten on the stove",
@@ -2547,7 +2547,7 @@ ICA.addUnit({
       {
        "t": "Someone brings a charcoal grill indoors to keep warm",
        "b": 1,
-       "why": "Glowing charcoal gives off a lot of CO, even with little smoke. It belongs outside."
+       "why": "Glowing charcoal gives off a lot of carbon monoxide (CO), even with little smoke. Keep the grill outside."
       }
      ]
     },
@@ -2559,15 +2559,15 @@ ICA.addUnit({
      "items": [
       {
        "t": "Leave the light switch alone, and use no flame",
-       "why": "One spark could light the gas, so this comes before all else."
+       "why": "One spark could light the gas, so remember this before you do anything else."
       },
       {
        "t": "Walk out with everyone, without stopping for your things",
-       "why": "People come first. Every minute near the leak is a risk."
+       "why": "Get people out first. Every minute near the leak is a risk, so leave your things."
       },
       {
        "t": "Move well away from the building",
-       "why": "Distance protects you, and it makes a call safe."
+       "why": "You’re safer when you’re far away, and then you can make a call safely."
       },
       {
        "t": "Call the gas emergency line or the fire service",
@@ -2575,7 +2575,7 @@ ICA.addUnit({
       },
       {
        "t": "Go back only when the experts say that it’s safe",
-       "why": "Your nose can’t tell you if the leak is gone."
+       "why": "You can’t smell whether the leak is really gone, so let the experts check."
       }
      ]
     },
@@ -2591,16 +2591,16 @@ ICA.addUnit({
       },
       {
        "t": "Carry the pan to the sink or the balcony",
-       "why": "Moving burning oil can spill it on you."
+       "why": "If you move the pan, the burning oil can spill on you."
       },
       {
        "t": "Turn off the heat and slide a lid on, if that’s safe",
        "ok": true,
-       "why": "Without air, the fire goes out. If you’re unsure, leave and call."
+       "why": "The lid keeps out the air, so the fire goes out. If you’re unsure, leave and call for help."
       },
       {
        "t": "Wave a towel to blow out the flame",
-       "why": "The towel can burn, and air feeds the fire."
+       "why": "The towel can catch fire, and the moving air feeds the flames."
       }
      ]
     },
@@ -2613,22 +2613,22 @@ ICA.addUnit({
       [
        "A deaf housemate",
        "A flashing light and a shaking pad",
-       "They don’t need to hear the alarm."
+       "A deaf person can see the light and feel the pad, so they don’t need to hear the alarm."
       ],
       [
        "A grandfather with a cane",
        "A clear, well-lit way with a handrail",
-       "It lowers the risk of a fall on the way out."
+       "With good light and a handrail, he’s less likely to fall on the way out."
       ],
       [
        "A person with a wheelchair",
        "A step-free way out, planned with the fire service",
-       "Elevators aren’t for fires, so this needs a plan."
+       "You can’t use an elevator in a fire, so this person needs a plan."
       ],
       [
        "A baby",
        "One adult who knows that it’s their job to carry the child",
-       "Someone must be named before the night."
+       "A baby can’t get out alone, so decide before the night who carries the child."
       ]
      ]
     },
@@ -2640,19 +2640,19 @@ ICA.addUnit({
      "answer": 27,
      "tol": 0,
      "unit": "liters",
-     "why": "3 people × 3 days × 3 liters = 27 liters.",
+     "why": "Multiply all three numbers: 3 people × 3 days × 3 liters = 27 liters.",
      "wrongs": [
       {
        "v": 9,
-       "why": "This is enough for one day, or for one person. Multiply by all three numbers."
+       "why": "Your answer is enough for one day, or for one person. Multiply all three numbers."
       },
       {
        "v": 18,
-       "why": "This uses 2 liters a day. The plan is 3 liters."
+       "why": "You used 2 liters a day, but the plan is 3 liters."
       },
       {
        "v": 6,
-       "why": "Multiply the numbers. Don’t add them."
+       "why": "You added the numbers, but you need to multiply them."
       }
      ],
      "hint2": "People × days × liters."
@@ -2667,37 +2667,37 @@ ICA.addUnit({
       {
        "t": "The heater is plugged into a power strip with the lamp and the computer.",
        "flag": true,
-       "why": "A heater needs its own wall socket."
+       "why": "A heater uses a lot of power, so it needs its own wall socket."
       },
       " ",
       {
        "t": "The smoke alarm in the hall is four years old and is tested each month.",
        "flag": false,
-       "why": "This is just right."
+       "why": "The alarm isn’t too old, and your friend tests it often enough."
       },
       " ",
       {
        "t": "My e-bike battery charges overnight in front of the only door.",
        "flag": true,
-       "why": "A fire there would block the way out. Charge it elsewhere, while you’re awake."
+       "why": "A fire there would block the way out. Charge the battery somewhere else, while you’re awake."
       },
       " ",
       {
        "t": "The key hangs on a hook that everyone can reach.",
        "flag": false,
-       "why": "Good. Nobody has to search in the dark."
+       "why": "Everyone can find the key quickly, even in the dark."
       },
       " ",
       {
        "t": "One socket feels warm and buzzes a little.",
        "flag": true,
-       "why": "Stop using it, and call an electrician."
+       "why": "A warm, buzzing socket can be dangerous. Stop using it, and call an electrician."
       },
       " ",
       {
        "t": "The heavy bookcase is fixed to the wall.",
        "flag": false,
-       "why": "It can’t tip onto a climbing child."
+       "why": "The bookcase can’t fall on a child who climbs it."
       }
      ]
     },
@@ -3030,23 +3030,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Move away from the hot pot",
-       "why": "First, stop the burning."
+       "why": "Get away from the heat first, so that you don’t burn yourself again."
       },
       {
        "t": "Hold the hand under cool running water",
-       "why": "Start the cooling at once."
+       "why": "Start to cool the burn at once."
       },
       {
        "t": "Slip off your ring while the water runs",
-       "why": "Do it early, before the fingers swell. The water can keep running."
+       "why": "Take the ring off early, before your fingers swell. The water can keep running."
       },
       {
        "t": "Turn off the tap after 20 minutes",
-       "why": "The full time carries more heat away."
+       "why": "The full 20 minutes carry more heat away."
       },
       {
        "t": "Cover it loosely with clean kitchen film",
-       "why": "The cover comes after the cooling."
+       "why": "Cover the burn only after you’ve cooled it."
       }
      ]
     },
@@ -3058,20 +3058,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Lift the cloth every few seconds to check",
-       "why": "This opens the cut again."
+       "why": "If you lift the cloth, you open the cut again."
       },
       {
        "t": "Keep pressing, and look at the clock",
        "ok": true,
-       "why": "Steady pressure gives the blood time to stop."
+       "why": "Steady pressure gives the bleeding time to stop, and one minute is too short. The clock helps you to keep going."
       },
       {
        "t": "Put it under hot water to clean it",
-       "why": "Rinse with cool or lukewarm water after the bleeding stops."
+       "why": "Rinse the cut with cool or lukewarm water, but only after the bleeding stops."
       },
       {
        "t": "Cover it with flour from the kitchen",
-       "why": "That makes the cut dirty."
+       "why": "Flour makes the cut dirty."
       }
      ]
     },
@@ -3093,7 +3093,7 @@ ICA.addUnit({
       {
        "t": "There’s a small bump, and they talk as usual",
        "b": 1,
-       "why": "This is common. Someone should stay with them for a day."
+       "why": "A small bump is common. Someone should stay with them for a day."
       },
       {
        "t": "They can’t remember where they are",
@@ -3103,7 +3103,7 @@ ICA.addUnit({
       {
        "t": "Clear liquid is coming from one ear",
        "b": 0,
-       "why": "This can be a sign of a serious injury."
+       "why": "Clear liquid from an ear can be a sign of a serious injury."
       },
       {
        "t": "They have a mild headache, and it’s getting better",
@@ -3113,7 +3113,7 @@ ICA.addUnit({
       {
        "t": "They’re very hard to wake",
        "b": 0,
-       "why": "Deep sleepiness is a warning sign."
+       "why": "If somebody is very hard to wake after a hit on the head, it’s a warning sign."
       }
      ]
     },
@@ -3125,7 +3125,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "Help him up, and walk him to a chair",
-       "why": "Moving could make an injury of the spine worse."
+       "why": "If his spine is injured, you could make it worse when you move him."
       },
       {
        "t": "Turn his head gently from side to side to test it",
@@ -3133,12 +3133,12 @@ ICA.addUnit({
       },
       {
        "t": "Leave him until he feels able to get up",
-       "why": "These signs need help now, not later."
+       "why": "His neck hurts and his legs are numb, so he needs help now."
       },
       {
        "t": "Call for help, and keep him still and warm",
        "ok": true,
-       "why": "Neck pain and numb legs can mean a spine injury."
+       "why": "Neck pain and numb legs can mean that his spine is injured, so he shouldn’t move."
       }
      ]
     },
@@ -3151,22 +3151,22 @@ ICA.addUnit({
       [
        "A burn from a cleaning chemical",
        "It’s a chemical burn, and these always need advice",
-       "Rinse with lots of water, and follow the label."
+       "Rinse a chemical burn with lots of water, and follow the label. Then get advice."
       ],
       [
        "Hot tea on a baby’s leg",
        "Small children need a doctor’s look at any burn",
-       "Their skin is thin, and they get cold quickly."
+       "Small children have thin skin, and they get cold quickly."
       ],
       [
        "A hot-water burn across the whole back",
        "It is larger than the person’s own hand",
-       "Size decides here."
+       "A burn that’s larger than the person’s own hand needs medical help, and this one covers the whole back."
       ],
       [
        "White, dry skin that doesn’t hurt",
        "A burn without pain can be a deep one",
-       "No pain isn’t a good sign in a burn."
+       "If a burn doesn’t hurt, that isn’t a good sign."
       ]
      ]
     },
@@ -3178,23 +3178,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Rest, and roll onto your side",
-       "why": "Give yourself a moment first."
+       "why": "Give yourself a moment before you try to get up."
       },
       {
        "t": "Push up onto your hands and knees",
-       "why": "From here, you can crawl."
+       "why": "On your hands and knees, you can crawl."
       },
       {
        "t": "Crawl to a heavy chair, and hold the seat",
-       "why": "It has to be steady."
+       "why": "The chair has to be steady, because you’ll lean on it."
       },
       {
        "t": "Put one foot flat on the floor",
-       "why": "The strong leg does the work."
+       "why": "Your strong leg will push you up from here."
       },
       {
        "t": "Push up, turn, and sit down",
-       "why": "Stay seated for some minutes."
+       "why": "Once you’re on the chair, stay seated for some minutes."
       }
      ]
     },
@@ -3555,17 +3555,17 @@ ICA.addUnit({
       [
        "Three floors of stairs, no elevator",
        "The father, who walks with a cane",
-       "He would have to climb them every day."
+       "He would have to climb the stairs every day."
       ],
       [
        "A loud street in the afternoon",
        "The baker, who sleeps after lunch",
-       "Daytime noise is night noise for the baker."
+       "The baker sleeps in the afternoon, so noise at that time is as bad as noise at night."
       ],
       [
        "Thin walls in the evening",
        "The student, who plays the guitar",
-       "Music travels, so this needs an agreement."
+       "The neighbors would hear the guitar through thin walls, so they need an agreement."
       ]
      ]
     },
@@ -3577,7 +3577,7 @@ ICA.addUnit({
      "answer": 13940,
      "tol": 0,
      "unit": "units",
-     "why": "850 + 170 + 100 = 1,120 a month. 1,120 × 12 = 13,440. Then add 500: 13,940.",
+     "why": "A month costs 850 + 170 + 100 = 1,120, and twelve months cost 13,440. Then add the 500 for fees and connections: 13,940.",
      "wrongs": [
       {
        "v": 14790,
@@ -3585,11 +3585,11 @@ ICA.addUnit({
       },
       {
        "v": 13440,
-       "why": "These are the twelve months. Add the fees of 500."
+       "why": "You found the cost of the twelve months. Now add the fees of 500."
       },
       {
        "v": 10700,
-       "why": "You used only the rent. Add bills and transport each month."
+       "why": "You used only the rent for each month. Add bills and transport too."
       }
      ],
      "hint2": "First find the cost of one month."
@@ -3603,19 +3603,19 @@ ICA.addUnit({
       {
        "t": "Its fees, key money and connections are 1,110 units",
        "ok": true,
-       "why": "They cost 1,050 more than B’s. That is more than C saves in a year."
+       "why": "Home C’s one-time costs are 1,050 more than Home B’s, and its lower monthly cost doesn’t save that much in a year."
       },
       {
        "t": "Its deposit is two months’ rent",
-       "why": "The deposit isn’t a part of the yearly cost."
+       "why": "The deposit can come back, so it isn’t part of the yearly cost."
       },
       {
        "t": "Its rent will rise during the first year",
-       "why": "The ad says nothing about this."
+       "why": "The ad doesn’t say that the rent will rise."
       },
       {
        "t": "Its garden has to be paid for separately",
-       "why": "The garden is included in the home."
+       "why": "You don’t pay extra for the garden, because it’s included in the home."
       }
      ]
     },
@@ -3629,37 +3629,37 @@ ICA.addUnit({
       {
        "t": "We settle shared bills on the first Sunday of the month.",
        "flag": false,
-       "why": "There’s a day and an action."
+       "why": "The line says what you do and on which day."
       },
       " ",
       {
        "t": "Everybody helps with the cleaning when they can.",
        "flag": true,
-       "why": "Who does what, and when? “When they can” may mean never."
+       "why": "The line doesn’t say who does what, or when. “When they can” may mean never."
       },
       " ",
       {
        "t": "From 1 p.m. to 6 p.m., we use headphones.",
        "flag": false,
-       "why": "This is easy to understand and to keep."
+       "why": "The line gives the hours and says what to do, so it’s easy to follow."
       },
       " ",
       {
        "t": "Guests shouldn’t stay too long.",
        "flag": true,
-       "why": "How many nights is “too long”?"
+       "why": "Each person has a different idea of “too long.” Write down the number of nights."
       },
       " ",
       {
        "t": "We read this page again on the first of March.",
        "flag": false,
-       "why": "A date makes a change easy to ask for."
+       "why": "Everyone knows when they can ask for a change."
       },
       " ",
       {
        "t": "The rent is shared fairly.",
        "flag": true,
-       "why": "Which kind of fair? Write the three amounts."
+       "why": "“Fairly” can mean several things. Write down the three amounts."
       }
      ]
     },
@@ -3671,19 +3671,19 @@ ICA.addUnit({
      "answer": 340,
      "tol": 0,
      "unit": "units",
-     "why": "950 − 270 = 680, and 680 ÷ 2 = 340.",
+     "why": "Take off the student’s part: 950 − 270 = 680. The other two share it, so each pays 680 ÷ 2 = 340.",
      "wrongs": [
       {
        "v": 680,
-       "why": "This is what the two pay together. Divide it by two."
+       "why": "You found what the two pay together. Divide it by two."
       },
       {
        "v": 317,
-       "why": "This is close to an equal split among three. Take off the student’s part first."
+       "why": "You split the rent almost equally among three. Take off the student’s part first."
       },
       {
        "v": 475,
-       "why": "This divides the whole rent by two. The student pays 270 of it."
+       "why": "You divided the whole rent by two, but the student pays 270 of it."
       }
      ],
      "hint2": "Subtract the student’s part first."
@@ -3701,27 +3701,27 @@ ICA.addUnit({
       {
        "t": "The number of stairs to the front door",
        "b": 0,
-       "why": "He walks with a cane, and he goes out every day."
+       "why": "He walks with a cane and goes out every day, so every step matters."
       },
       {
        "t": "A second way out that he can manage",
        "b": 0,
-       "why": "In a fire, he needs it."
+       "why": "He needs a second way out if there’s a fire."
       },
       {
        "t": "A kitchen with a view of trees",
        "b": 1,
-       "why": "He loves to cook, so it’s a pleasure. He can cook without it."
+       "why": "He loves to cook, so the view would be a pleasure. He can cook without it."
       },
       {
        "t": "A bathroom that he can enter safely",
        "b": 0,
-       "why": "He needs it several times a day."
+       "why": "He needs the bathroom several times a day."
       },
       {
        "t": "A new color on the walls",
        "b": 1,
-       "why": "Paint can change later."
+       "why": "You can paint the walls later."
       }
      ]
     },
@@ -3794,20 +3794,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A person who lends money for a home",
-     "why": "That is a lender, such as a bank."
+     "why": "A person or company that lends money for a home, such as a bank, is called a lender."
     },
     {
      "t": "A person who rents a home from someone",
      "ok": true,
-     "why": "The tenant pays rent for the use of a home."
+     "why": "A tenant pays rent and can live in the home in return."
     },
     {
      "t": "A person who repairs homes for a living",
-     "why": "That is a builder or repair worker."
+     "why": "A builder or a repair worker does this."
     },
     {
      "t": "A person who owns a home and lets others use it",
-     "why": "That is the landlord."
+     "why": "The person who owns the home is the landlord."
     }
    ]
   },
@@ -3824,15 +3824,15 @@ ICA.addUnit({
     },
     {
      "t": "The family that arrived first",
-     "why": "Members vote. The first family has no special power."
+     "why": "The members vote, and the first family has no special power."
     },
     {
      "t": "A private landlord in another city",
-     "why": "A cooperative is run by its members."
+     "why": "A cooperative is run by its members, so there’s no private landlord."
     },
     {
      "t": "The bank that lent the money for it",
-     "why": "A bank may lend money, but members run the homes."
+     "why": "A bank may lend the money, but the members run the homes."
     }
    ]
   },
@@ -3844,20 +3844,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The buyer must pay the same rent for 99 years",
-     "why": "The household buys the lease. This isn’t a rental contract."
+     "why": "The household buys the lease, so it doesn’t pay rent for it."
     },
     {
      "t": "The buyer has to live in the flat for 99 years",
-     "why": "The number sets a limit. It isn’t a duty to stay."
+     "why": "The 99 years are a limit. The buyer can leave earlier."
     },
     {
      "t": "The right to the flat ends after 99 years",
      "ok": true,
-     "why": "The buyer’s right has an end date."
+     "why": "The buyer can use the flat for 99 years, and then the right ends."
     },
     {
      "t": "The building must be 99 years old before it is sold",
-     "why": "The lease is about time to use the flat, not its age."
+     "why": "The lease says how long the buyer can use the flat. It has nothing to do with the building’s age."
     }
    ]
   },
@@ -3869,20 +3869,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because numbers about homes are always secret",
-     "why": "Many statistics offices publish them."
+     "why": "The numbers aren’t secret. Many statistics offices publish them."
     },
     {
      "t": "Because people who own homes never answer surveys",
-     "why": "They do, and the figures exist."
+     "why": "People who own homes do answer surveys, and the figures exist."
     },
     {
      "t": "Because every country uses a different currency",
-     "why": "A share of owners has no currency in it."
+     "why": "The share of owners is a percentage, so the currency doesn’t matter."
     },
     {
      "t": "Because “owning” can bring different rights",
      "ok": true,
-     "why": "The length and the rules differ, so the word hides differences."
+     "why": "In one country, owning may last forever, and in another, it may end after some years. The rules differ too, so one number hides a lot."
     }
    ]
   },
@@ -3895,19 +3895,19 @@ ICA.addUnit({
     {
      "t": "Rent for the year, and learn about the area",
      "ok": true,
-     "why": "It’s easy to undo, and it fits the length of the job."
+     "why": "A rental for one year fits the length of the job, and the cook can easily leave afterward."
     },
     {
      "t": "Buy a flat at once, so that no rent is lost",
-     "why": "Buying and selling within a year is slow and has high costs."
+     "why": "It takes a long time and costs a lot to buy and sell a flat within a year."
     },
     {
      "t": "Join a cooperative with a waiting list of six years",
-     "why": "The job would be over long before."
+     "why": "The cook’s job would be over long before the six years are."
     },
     {
      "t": "Sign a rental agreement for five years to be safe",
-     "why": "Four of the years are after the job."
+     "why": "The job lasts one year, so the cook would be gone for the other four."
     }
    ]
   },
@@ -3919,20 +3919,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Adding a few more musts, to be more exact",
-     "why": "A longer list makes the problem worse."
+     "why": "If the family makes the list even longer, it will be harder to find a home."
     },
     {
      "t": "Waiting for a home that has all of the 23 things",
-     "why": "It may never come."
+     "why": "A home with all 23 things may never come."
     },
     {
      "t": "Taking the next home, without using any list at all",
-     "why": "They would lose the few things that really matter."
+     "why": "Without a list, the family could lose the few things that really matter."
     },
     {
      "t": "Keeping the few things their days need, and calling the rest “nice”",
      "ok": true,
-     "why": "A short must list helps them choose."
+     "why": "With a short must list, more homes fit, and the family can choose."
     }
    ]
   },
@@ -3944,20 +3944,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The time in which a landlord must repair the home",
-     "why": "Repair times are a separate matter."
+     "why": "The notice period has nothing to do with repairs."
     },
     {
      "t": "The hours when tenants should be quiet",
-     "why": "Those are quiet hours."
+     "why": "The hours when tenants should be quiet are called quiet hours."
     },
     {
      "t": "The time between saying you’ll leave and leaving",
      "ok": true,
-     "why": "It gives both sides time to plan."
+     "why": "The notice period gives both sides time to plan."
     },
     {
      "t": "The time you have for reading a new agreement",
-     "why": "That is useful, but it has another name."
+     "why": "It’s useful to have time to read an agreement, but that isn’t called a notice period."
     }
    ]
   },
@@ -3970,19 +3970,19 @@ ICA.addUnit({
     {
      "t": "The rent changes by a rule, often linked to inflation",
      "ok": true,
-     "why": "The rule says when and by how much."
+     "why": "With indexation, the agreement has a rule that says when the rent changes and by how much."
     },
     {
      "t": "The rent is listed in an index at the back of the agreement",
-     "why": "The word is about changes in price, not a list."
+     "why": "Indexation is about changes in price. It has nothing to do with a list in the agreement."
     },
     {
      "t": "The rent stays the same as long as you live there",
-     "why": "Indexation means that it can change."
+     "why": "Indexation means that the rent can change."
     },
     {
      "t": "The rent is shared by all of the people in the home",
-     "why": "That is cost sharing."
+     "why": "When people in a home split the rent, it’s called cost sharing."
     }
    ]
   },
@@ -3994,20 +3994,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "June 20",
-     "why": "Only ten days are left, so it’s too late."
+     "why": "On June 20, only ten days are left, so it’s too late."
     },
     {
      "t": "July 1",
-     "why": "The agreement has already renewed."
+     "why": "By July 1, the agreement has already renewed for a year."
     },
     {
      "t": "June 30",
-     "why": "This is the last day itself."
+     "why": "June 30 is the last day of the agreement, so it’s too late to give 30 days’ notice."
     },
     {
      "t": "May 15",
      "ok": true,
-     "why": "It is well before the 30 days begin."
+     "why": "The letter has to arrive at least 30 days before June 30, and May 15 leaves plenty of time."
     }
    ]
   },
@@ -4019,20 +4019,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "B is cheaper by 80 units a month",
-     "why": "That compares only the first numbers in the ads."
+     "why": "You only compared the first numbers in the ads."
     },
     {
      "t": "A is cheaper by 30 units a month",
      "ok": true,
-     "why": "B costs 620 + 60 + 50 = 730."
+     "why": "Home B costs 620 + 60 + 50 = 730 units a month, and Home A costs 700."
     },
     {
      "t": "Both homes cost exactly the same each month",
-     "why": "B adds up to 730, and A stays at 700."
+     "why": "Home B adds up to 730, and Home A stays at 700."
     },
     {
      "t": "You can’t compare them, because the ads are different",
-     "why": "Add the regular costs, and you can."
+     "why": "You can compare them if you add up the regular costs of each home."
     }
    ]
   },
@@ -4045,19 +4045,19 @@ ICA.addUnit({
     {
      "t": "The rent grows faster than prices in general",
      "ok": true,
-     "why": "The extra 2 points are added every year."
+     "why": "The rent rises with inflation, and the extra 2 points come on top every year."
     },
     {
      "t": "The rent grows at the same speed as prices",
-     "why": "That would be inflation with nothing added."
+     "why": "The rent would only grow at the same speed if nothing were added to inflation."
     },
     {
      "t": "The rent falls when compared with prices",
-     "why": "It rises more than inflation, not less."
+     "why": "The rent rises by more than inflation, so it can’t fall behind prices."
     },
     {
      "t": "The rent rises once, and then it stays the same",
-     "why": "The clause works again each year."
+     "why": "The clause applies again every year, so the rent keeps rising."
     }
    ]
   },
@@ -4069,20 +4069,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Use two months, because rental rules are similar everywhere",
-     "why": "They differ a lot, even inside one country."
+     "why": "Rental rules differ a lot, even inside one country."
     },
     {
      "t": "Ignore all rules, because your landlord is friendly",
-     "why": "A friendly person can still hold you to the agreement."
+     "why": "Your landlord may be friendly and still expect you to follow the agreement."
     },
     {
      "t": "Check your own agreement and your local rules",
      "ok": true,
-     "why": "Those are the ones that count for you."
+     "why": "Only your own agreement and your local rules count for you."
     },
     {
      "t": "Send the article to your landlord as proof of your right",
-     "why": "It describes another country’s law."
+     "why": "The article describes another country’s law, so it doesn’t give you any rights here."
     }
    ]
   },
@@ -4094,16 +4094,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "A payment that thanks the landlord for the home",
-     "why": "That describes key money."
+     "why": "A payment that thanks the landlord is called key money."
     },
     {
      "t": "The fee that an agency takes for finding the home",
-     "why": "An agency fee is a payment for a service."
+     "why": "The agency’s fee pays for a service."
     },
     {
      "t": "Your money, held in case of damage or unpaid rent",
      "ok": true,
-     "why": "If all is in order, it normally comes back."
+     "why": "If the home is in order and all the rent is paid, you normally get the deposit back."
     },
     {
      "t": "The rent for the last month, paid at the end of the year",
@@ -4119,20 +4119,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Repairs the home while you’re away",
-     "why": "That’s a repair service."
+     "why": "A guarantor doesn’t repair anything. A repair service does."
     },
     {
      "t": "Promises to pay if the tenant can’t",
      "ok": true,
-     "why": "It can be a person or a company."
+     "why": "A guarantor can be a person or a company."
     },
     {
      "t": "Guards the building at night",
-     "why": "The words look similar, but this is another job."
+     "why": "“Guarantor” and “guard” look similar, but a guard does another job."
     },
     {
      "t": "Chooses the tenant for the landlord",
-     "why": "The landlord or an agency does this."
+     "why": "The landlord or an agency chooses the tenant."
     }
    ]
   },
@@ -4144,7 +4144,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing",
-     "why": "The deposit can come back."
+     "why": "Some of the money can come back. Look for the deposit."
     },
     {
      "t": "800 units",
@@ -4152,12 +4152,12 @@ ICA.addUnit({
     },
     {
      "t": "1,200 units",
-     "why": "Rent and key money are gone."
+     "why": "You don’t get rent or key money back."
     },
     {
      "t": "400 units",
      "ok": true,
-     "why": "Only the deposit can come back."
+     "why": "Only the deposit can come back, and it’s one month’s rent."
     }
    ]
   },
@@ -4170,7 +4170,7 @@ ICA.addUnit({
     {
      "t": "They show which marks were there before you",
      "ok": true,
-     "why": "This helps both sides on the last day."
+     "why": "The photos help both sides on the last day, because they show what the home looked like at the start."
     },
     {
      "t": "They help you to sell the home for a better price",
@@ -4178,11 +4178,11 @@ ICA.addUnit({
     },
     {
      "t": "They let you skip the walk with the landlord",
-     "why": "A walk together is still the best way."
+     "why": "It’s still best to walk through the home together."
     },
     {
      "t": "They replace the rental agreement if you lose it",
-     "why": "Photos show the rooms, not the promises."
+     "why": "Photos show the rooms, but they don’t show what you and the landlord agreed on."
     }
    ]
   },
@@ -4194,20 +4194,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Home A, because the first day costs less",
-     "why": "The first day is cheaper, but the 600 never returns."
+     "why": "You pay less on the first day, but you never get the 600 back."
     },
     {
      "t": "Home B, because nothing is lost in fees",
      "ok": true,
-     "why": "The 1,000 comes back, and A’s 600 doesn’t."
+     "why": "You get the 1,000 back from Home B, but Home A’s 600 in fees are gone."
     },
     {
      "t": "They cost the same, because the rents are equal",
-     "why": "The fees make the difference."
+     "why": "The rents are equal, but Home A also has 600 in fees."
     },
     {
      "t": "Home A, because a deposit is a kind of fee",
-     "why": "A deposit is your own money, held for a time."
+     "why": "A deposit isn’t a fee. It’s your own money, and somebody holds it for a time."
     }
    ]
   },
@@ -4219,20 +4219,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pay six, because a model law is never used anywhere",
-     "why": "States can adopt it, so this may be wrong."
+     "why": "States can adopt a model law, so it may be used where your friend lives."
     },
     {
      "t": "Refuse to pay a deposit at all, because of the model law",
-     "why": "The law allows a deposit. It limits the size."
+     "why": "The law allows a deposit. It only limits how large it can be."
     },
     {
      "t": "Check if the friend’s state has adopted the rule",
      "ok": true,
-     "why": "A model law counts only where it has been adopted."
+     "why": "The limit only counts in states that have adopted the model law."
     },
     {
      "t": "Pay two months and hide the difference from the landlord",
-     "why": "That would start the agreement with a surprise."
+     "why": "Your friend’s landlord would soon notice, and that’s a bad way to start an agreement."
     }
    ]
   },
@@ -4244,20 +4244,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The paper that sells a house to a new owner",
-     "why": "That is a sales contract."
+     "why": "The paper for the sale of a house is a sales contract."
     },
     {
      "t": "The landlord’s list of rules for all of the buildings in the street",
-     "why": "It’s written by the people who share one home."
+     "why": "A house agreement is written by the people who share one home."
     },
     {
      "t": "A short page of rules that people in a home write together",
      "ok": true,
-     "why": "It covers money, jobs, quiet and guests."
+     "why": "The page covers money, jobs, quiet and guests."
     },
     {
      "t": "The insurance for a shared home",
-     "why": "Insurance is a separate contract."
+     "why": "Insurance is a separate contract with a company."
     }
    ]
   },
@@ -4270,19 +4270,19 @@ ICA.addUnit({
     {
      "t": "Noticing that the soap is nearly finished",
      "ok": true,
-     "why": "Nobody sees you notice it, but it keeps the home running."
+     "why": "Nobody sees that you noticed it, but without this work the home would run out of things."
     },
     {
      "t": "Cooking dinner for all of the people at the table",
-     "why": "Everyone sees and tastes this one."
+     "why": "Everyone sees the cook and tastes the food."
     },
     {
      "t": "Carrying a new sofa up the stairs with friends",
-     "why": "This is hard to miss."
+     "why": "People see you carry a sofa, and your friends even help."
     },
     {
      "t": "Vacuuming while the others watch a film",
-     "why": "They can certainly hear it."
+     "why": "The others can certainly hear the vacuum cleaner."
     }
    ]
   },
@@ -4294,20 +4294,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first person gets 75 back",
-     "why": "They must pay their own part, too."
+     "why": "The first person must pay their own part, too."
     },
     {
      "t": "The first gets 30, and the second gets 10",
-     "why": "Check the part of each person: 120 ÷ 3 = 40."
+     "why": "Work out each person’s part again: 120 ÷ 3 = 40."
     },
     {
      "t": "Nobody, because two people paid",
-     "why": "The parts are not equal yet."
+     "why": "Two people have paid different amounts, and the third has paid nothing. The parts aren’t equal yet."
     },
     {
      "t": "The first gets 35, and the second gets 5",
      "ok": true,
-     "why": "Each part is 40, so they paid 35 and 5 too much."
+     "why": "Each person’s part is 40, so the first paid 35 too much and the second 5."
     }
    ]
   },
@@ -4319,20 +4319,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "400 and 400",
-     "why": "This is an equal split. It weighs more on the lower income."
+     "why": "You split the rent equally, but then it weighs more on the person with the lower income."
     },
     {
      "t": "600 and 200",
      "ok": true,
-     "why": "They earn three quarters and one quarter of the income."
+     "why": "They earn three quarters and one quarter of the income, so they pay three quarters and one quarter of the rent."
     },
     {
      "t": "500 and 300",
-     "why": "For the same weight, use the shares of income: 3 to 1."
+     "why": "If the rent should weigh the same on both, use their shares of the income: 3 to 1."
     },
     {
      "t": "800 and 0",
-     "why": "Then one person carries all of it."
+     "why": "One person would pay all of the rent, so it wouldn’t weigh the same on both."
     }
    ]
   },
@@ -4344,20 +4344,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You always leave your dishes, and it’s so rude.”",
-     "why": "“Always” and “rude” invite a defense."
+     "why": "If you say “always” and “rude,” the other person will want to defend themselves."
     },
     {
      "t": "“Some people here should think about the kitchen.”",
-     "why": "Nobody knows who is meant, or what to do."
+     "why": "Nobody knows who you mean or what they should do."
     },
     {
      "t": "“Dishes have been in the sink since Friday. Can we wash up on the same day?”",
      "ok": true,
-     "why": "It has a fact and a clear request."
+     "why": "The speaker names a fact and makes a clear request."
     },
     {
      "t": "“Fine, I’ll do everything myself, as I do every week.”",
-     "why": "It asks for nothing, so nothing changes."
+     "why": "The speaker doesn’t ask for anything, so nothing will change."
     }
    ]
   },
@@ -4370,19 +4370,19 @@ ICA.addUnit({
     {
      "t": "Raise the price of that room and lower the others, until everyone is happy with one room",
      "ok": true,
-     "why": "The right price depends on what these people prefer."
+     "why": "Each person can say which room they’d take at which price. The right price depends on what these three friends prefer."
     },
     {
      "t": "Give the room to the person who found the flat, for the lowest price",
-     "why": "This ignores what the others would pay for."
+     "why": "The others may be willing to pay more for this room, and nobody asks them."
     },
     {
      "t": "Draw lots, and never talk about the price again",
-     "why": "That chooses a person, but it doesn’t find a price."
+     "why": "If they draw lots, they know who gets the room, but they still don’t have a price."
     },
     {
      "t": "Close the balcony door, so that all of the rooms are the same",
-     "why": "A balcony that nobody uses helps no one."
+     "why": "The balcony would be useless for everyone, and the friends still wouldn’t have a price."
     }
    ]
   },
@@ -4394,20 +4394,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It makes thick smoke that hides the exit",
-     "why": "CO can’t be seen at all."
+     "why": "Carbon monoxide (CO) doesn’t make smoke. You can’t see it at all."
     },
     {
      "t": "You can’t see it, smell it or taste it",
      "ok": true,
-     "why": "So you may feel ill before you suspect it."
+     "why": "Without an alarm, you may feel ill before you suspect carbon monoxide."
     },
     {
      "t": "It’s heavier than furniture and stays on the floor",
-     "why": "This isn’t the reason. It spreads through the air."
+     "why": "Carbon monoxide doesn’t stay on the floor. It spreads through the air."
     },
     {
      "t": "It comes only from broken televisions",
-     "why": "It comes from burning fuel, such as gas, wood or charcoal."
+     "why": "Carbon monoxide comes from burning fuel, such as gas, wood or charcoal."
     }
    ]
   },
@@ -4420,19 +4420,19 @@ ICA.addUnit({
     {
      "t": "Once a month",
      "ok": true,
-     "why": "Press the test button, and listen."
+     "why": "Press the test button once a month, and listen."
     },
     {
      "t": "Once every ten years",
-     "why": "That’s about when to replace the whole alarm."
+     "why": "After about ten years, you should replace the whole alarm. You need to test it much more often."
     },
     {
      "t": "Only after a fire",
-     "why": "Then it’s too late to find out that it doesn’t work."
+     "why": "If you wait for a fire, it’s too late to find out that the alarm doesn’t work."
     },
     {
      "t": "Each time you move to a new home",
-     "why": "That’s a good moment, but it isn’t often enough."
+     "why": "A move is a good moment for a test, but it isn’t often enough."
     }
    ]
   },
@@ -4444,20 +4444,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Knocking on the neighbors’ door on your way out",
-     "why": "A knock makes no spark, and it warns them. Don’t use the bell."
+     "why": "You make no spark when you knock, and you warn the neighbors. Just don’t use the bell."
     },
     {
      "t": "Waking up the others and leaving",
-     "why": "This is right."
+     "why": "Everyone should get out, so this is the right thing to do."
     },
     {
      "t": "Calling for help from the street",
-     "why": "This is right, too."
+     "why": "The street is a safe place to call from, so this is the right thing to do."
     },
     {
      "t": "Switching on the light to look around",
      "ok": true,
-     "why": "A switch can make a spark."
+     "why": "A light switch can make a spark, and a spark can light the gas."
     }
    ]
   },
@@ -4469,20 +4469,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Anywhere, if a towel covers it",
-     "why": "Covering a battery keeps the heat in."
+     "why": "A towel keeps the heat in, so the battery can get too hot."
     },
     {
      "t": "In the hall, because it is empty",
-     "why": "A fire there would block your only way out."
+     "why": "If the battery caught fire in the hall, you couldn’t get to your only door."
     },
     {
      "t": "Away from the way out, while someone is awake",
      "ok": true,
-     "why": "Then a problem is noticed, and the door stays free."
+     "why": "If someone is awake, they’ll notice a problem, and the way to the door stays free."
     },
     {
      "t": "Under the bed, where nobody can trip over it",
-     "why": "That’s close to a sleeping person and to cloth."
+     "why": "The battery would be close to a sleeping person and to cloth that can burn."
     }
    ]
   },
@@ -4494,20 +4494,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Keep the plan, because the elevator is the fastest way",
-     "why": "It can stop, or open onto smoke."
+     "why": "In a fire, the elevator can stop, or its doors can open onto smoke."
     },
     {
      "t": "Make a new plan with her and the fire service",
      "ok": true,
-     "why": "She knows what she can do, and they know the building."
+     "why": "The grandmother knows what she can do, and the fire service knows how to plan a safe way out."
     },
     {
      "t": "Leave her out of the plan, and help her when it happens",
-     "why": "Everyone needs a plan before the night."
+     "why": "In a fire, there’s no time to think of a plan. Everyone needs one before the night."
     },
     {
      "t": "Ask her to practice the stairs until she’s fast enough",
-     "why": "That may not be possible, or safe."
+     "why": "It may not be possible for her to use the stairs, and it may not be safe."
     }
    ]
   },
@@ -4520,19 +4520,19 @@ ICA.addUnit({
     {
      "t": "Leave the home, get fresh air, and call for help",
      "ok": true,
-     "why": "The pattern fits carbon monoxide, so this can’t wait."
+     "why": "They only feel ill at home, and that fits carbon monoxide. They can’t wait with this."
     },
     {
      "t": "Buy an alarm next month, and then watch it",
-     "why": "The danger may be there tonight."
+     "why": "The danger may be there tonight, so an alarm next month is too late."
     },
     {
      "t": "Sleep more, and see if it gets better next week",
-     "why": "The pattern points to the home, not to sleep."
+     "why": "They feel fine at work, so the problem is probably in their home and not in their sleep."
     },
     {
      "t": "Close the windows, so that the room gets warmer",
-     "why": "This would keep the gas inside."
+     "why": "If they close the windows, the gas stays inside."
     }
    ]
   },
@@ -4545,19 +4545,19 @@ ICA.addUnit({
     {
      "t": "Pressing firmly on a bleeding cut with a clean cloth",
      "ok": true,
-     "why": "It helps the bleeding to stop."
+     "why": "Firm pressure on the cut helps the bleeding to stop."
     },
     {
      "t": "Asking someone to decide quickly",
-     "why": "That’s social pressure, and it isn’t first aid."
+     "why": "If you push someone to decide quickly, you put social pressure on them. That isn’t first aid."
     },
     {
      "t": "Holding a burn under a strong jet of water",
-     "why": "Burns need gentle running water."
+     "why": "A burn needs gentle running water, and direct pressure isn’t for burns."
     },
     {
      "t": "Pushing on the chest of a person who isn’t breathing",
-     "why": "Those are chest compressions."
+     "why": "Pushing on the chest is called chest compressions."
     }
    ]
   },
@@ -4569,7 +4569,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Butter or cooking oil",
-     "why": "It keeps the heat in."
+     "why": "Butter and oil keep the heat in."
     },
     {
      "t": "Ice from the freezer",
@@ -4577,12 +4577,12 @@ ICA.addUnit({
     },
     {
      "t": "Toothpaste with mint",
-     "why": "It feels cool, but it doesn’t carry the heat away."
+     "why": "Toothpaste feels cool, but it doesn’t carry the heat away."
     },
     {
      "t": "Cool running water",
      "ok": true,
-     "why": "Keep it going for 20 minutes."
+     "why": "Keep the water running over the burn for 20 minutes."
     }
    ]
   },
@@ -4594,20 +4594,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Metal makes the water warmer",
-     "why": "The water is moving, so this isn’t the reason."
+     "why": "The water keeps moving, so a ring doesn’t make it warmer."
     },
     {
      "t": "The ring could be lost in the sink",
-     "why": "It could, but there’s a medical reason."
+     "why": "The ring could get lost, but there’s also a medical reason."
     },
     {
      "t": "The fingers may swell",
      "ok": true,
-     "why": "Then a ring can get too tight to remove."
+     "why": "If the fingers swell, the ring can get too tight to take off."
     },
     {
      "t": "The burn can’t be photographed with a ring on",
-     "why": "A photo isn’t the point."
+     "why": "You don’t need a photo of the burn. There’s a medical reason."
     }
    ]
   },
@@ -4619,20 +4619,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pull it out quickly, and then rinse the cut",
-     "why": "Pulling it out can make the bleeding worse."
+     "why": "If you pull the glass out, the bleeding can get worse."
     },
     {
      "t": "Leave it in, press beside it, and get help",
      "ok": true,
-     "why": "The glass may be holding back blood."
+     "why": "The glass may be holding back blood, so leave it where it is."
     },
     {
      "t": "Push it in a little, so that it doesn’t move",
-     "why": "This would make the injury deeper."
+     "why": "If you push the glass in, you make the injury deeper."
     },
     {
      "t": "Cover it tightly, and check it again next week",
-     "why": "Something stuck in a cut needs medical help now."
+     "why": "When something is stuck in a cut, you need medical help now."
     }
    ]
   },
@@ -4645,19 +4645,19 @@ ICA.addUnit({
     {
      "t": "Call the emergency number now",
      "ok": true,
-     "why": "Confusion and deep sleepiness are warning signs."
+     "why": "She hit her head, and now she’s confused and very sleepy. Both are warning signs."
     },
     {
      "t": "Let her sleep, and look at her tomorrow",
-     "why": "It may be serious, so tomorrow is too late."
+     "why": "The injury may be serious, so tomorrow is too late."
     },
     {
      "t": "Give her a snack, and see if she wakes up more",
-     "why": "This only loses time."
+     "why": "A snack doesn’t help, and she loses time."
     },
     {
      "t": "Wait until she also vomits, to be sure",
-     "why": "One warning sign is enough."
+     "why": "One warning sign is enough. Don’t wait for another one."
     }
    ]
   },
@@ -4669,20 +4669,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "No, because she cooled it for long enough",
-     "why": "Cooling was right, but the place matters, too."
+     "why": "She cooled the burn long enough, but it also matters where it is."
     },
     {
      "t": "No, because it’s smaller than her hand",
-     "why": "Size is only one of the questions."
+     "why": "The size is only one of the questions to ask about a burn."
     },
     {
      "t": "Only if the pain is still there after a month",
-     "why": "That’s far too long to wait."
+     "why": "A month is far too long to wait."
     },
     {
      "t": "Yes, because burns on the hands should be seen",
      "ok": true,
-     "why": "Hands, feet, face and joints need a professional’s look."
+     "why": "A professional should look at burns on the hands, feet, face and joints."
     }
    ]
   },
@@ -4694,20 +4694,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The transport passes",
-     "why": "They are used up each month."
+     "why": "You use up a transport pass every month, so you don’t get the money back."
     },
     {
      "t": "The agency fee",
-     "why": "It’s gone, so count it."
+     "why": "You don’t get the agency fee back, so count it."
     },
     {
      "t": "The deposit",
      "ok": true,
-     "why": "You need it on the first day, but it isn’t a cost if it returns."
+     "why": "You need the money for the deposit on the first day, but you can get it back. Then it isn’t a cost."
     },
     {
      "t": "The energy bills",
-     "why": "They belong in every month."
+     "why": "You pay for energy every month, so count it."
     }
    ]
   },
@@ -4720,19 +4720,19 @@ ICA.addUnit({
     {
      "t": "The musts of the people who will live there",
      "ok": true,
-     "why": "A home that fails a must isn’t a candidate, at any price."
+     "why": "If a home doesn’t have one of the musts, it won’t work for you, even at a low price."
     },
     {
      "t": "The color of the walls and the curtains",
-     "why": "These are easy to change later."
+     "why": "You can easily change the walls and the curtains later."
     },
     {
      "t": "The rent, from the lowest to the highest",
-     "why": "The rent is only a part of the cost."
+     "why": "The rent is only a part of what a home costs."
     },
     {
      "t": "The number of people who like the ad",
-     "why": "They won’t be living there."
+     "why": "The people who like the ad won’t be living there."
     }
    ]
   },
@@ -4744,20 +4744,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1,600 units",
-     "why": "That’s one month and the fees."
+     "why": "You added the fees to one month only. A year has twelve months."
     },
     {
      "t": "12,000 units",
-     "why": "Add the fees, too."
+     "why": "You left out the fees."
     },
     {
      "t": "19,200 units",
-     "why": "You added the fees every month. They come once."
+     "why": "You added the fees every month, but you only pay them once."
     },
     {
      "t": "12,600 units",
      "ok": true,
-     "why": "12 × 1,000 + 600 = 12,600."
+     "why": "Twelve months cost 12 × 1,000 = 12,000, and the fees are 600. Together, that’s 12,600."
     }
    ]
   },
@@ -4769,20 +4769,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Please respect each other’s sleep.”",
-     "why": "It’s kind, but nobody knows what to do."
+     "why": "The line is kind, but nobody knows what to do."
     },
     {
      "t": "“From 1 p.m. to 6 p.m., headphones and no blender.”",
      "ok": true,
-     "why": "It names the time and the actions."
+     "why": "The line names the hours and says what people shouldn’t use."
     },
     {
      "t": "“Quiet hours are from midnight to 5 a.m.”",
-     "why": "The baker is getting up at that time."
+     "why": "The baker sleeps in the afternoon and gets up at about that time."
     },
     {
      "t": "“The baker should buy better earplugs.”",
-     "why": "That puts the whole job on one person."
+     "why": "Then only the baker has to do something about the noise. An agreement should include everyone."
     }
    ]
   },
@@ -4807,7 +4807,7 @@ ICA.addUnit({
     {
      "t": "After 15 months",
      "ok": true,
-     "why": "15 × 60 = 900. After that, X is the cheaper one."
+     "why": "15 × 60 = 900, so the fees are made up for. After that, Home X is cheaper."
     }
    ]
   },
@@ -4819,20 +4819,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“That works, if she has a window with a nice view.”",
-     "why": "A view doesn’t replace a way out."
+     "why": "A nice view doesn’t help her to leave the home."
     },
     {
      "t": "“Then this home fails a must, for every day and for a fire.”",
      "ok": true,
-     "why": "She needs to go out, and to get out."
+     "why": "She needs to go out every day, and she has to get out if there’s a fire."
     },
     {
      "t": "“Take it, because money decides in the end.”",
-     "why": "The musts come before the price."
+     "why": "A home has to have the musts first. Then you can compare prices."
     },
     {
      "t": "“Ask her to practice until she can climb them.”",
-     "why": "That may be unsafe or impossible."
+     "why": "She may never be able to climb the stairs, and it may not be safe to try."
     }
    ]
   }

@@ -17,94 +17,94 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
  cpBank:[
   {id:"t2u12-cp01", lesson:"t2u12-l1", level:1, q:"Which sentence has a person, a moment and an obstacle?", 
    options:[
-    {t:"The library should have an app for all its readers", why:"This is a solution, and no moment is named."},
-    {t:"When I close the café, I can’t see which milk is old", ok:true, why:"“I” is the person, closing time is the moment, and the milk is the obstacle."},
-    {t:"Many people waste food, and this is bad for the planet", why:"It is true, but there is no single person and no moment."},
-    {t:"A fridge with a screen would be useful in a café", why:"This names a machine, not a problem."}
+    {t:"The library should have an app for all its readers", why:"An app for everyone is already a solution, and the sentence doesn’t name a moment."},
+    {t:"When I close the café, I can’t see which milk is old", ok:true, why:"The person is “I”, the moment is closing time, and the obstacle is that you can’t see which milk is old."},
+    {t:"Many people waste food, and this is bad for the planet", why:"That may be true, but the sentence doesn’t name one person or one moment."},
+    {t:"A fridge with a screen would be useful in a café", why:"A fridge with a screen is a machine. The sentence doesn’t say what goes wrong in the café."}
    ]},
   {id:"t2u12-cp02", lesson:"t2u12-l3", level:1, q:"A new user opens a reading log for the first time. Which text is best on the empty screen?", 
    options:[
-    {t:"No data", why:"It sounds like a mistake, and it doesn’t say what to do."},
-    {t:"Error: the list has 0 items", why:"Nothing went wrong. The list is only new."},
-    {t:"Which book are you reading now? Add it above.", ok:true, why:"It’s friendly, and it shows the first step."},
-    {t:"Welcome to version 1 of this application for the web", why:"It greets the person, but it gives no next step."}
+    {t:"No data", why:"“No data” sounds like a mistake, and it doesn’t tell the new user what to do."},
+    {t:"Error: the list has 0 items", why:"Nothing went wrong here. The list is only empty because it’s new."},
+    {t:"Which book are you reading now? Add it above.", ok:true, why:"This text is friendly, and it shows the new user the first step."},
+    {t:"Welcome to version 1 of this application for the web", why:"The text greets the person, but it doesn’t tell them what to do next."}
    ]},
   {id:"t2u12-cp03", lesson:"t2u12-l6", level:1, q:"Where is the list of the tool library after you close the browser?", 
    options:[
-    {t:"In the browser’s storage on your device", ok:true, why:"`localStorage` keeps it there, for this address only."},
-    {t:"In your GitHub repository, next to the file `app.js`", why:"The repository holds the code. The list never goes there."},
-    {t:"On a computer in a data center that belongs to the browser’s maker", why:"Nothing is sent anywhere."},
-    {t:"Nowhere: it is built again from the page the next day", why:"The page is built from the list, not the other way round."}
+    {t:"In the browser’s storage on your device", ok:true, why:"`localStorage` keeps the list on your device, and only for this address."},
+    {t:"In your GitHub repository, next to the file `app.js`", why:"The repository holds the code of the app. Your list never goes there."},
+    {t:"On a computer in a data center that belongs to the browser’s maker", why:"The app doesn’t send your list to any other computer."},
+    {t:"Nowhere: it is built again from the page the next day", why:"The app builds the page from the list, so the list itself has to be stored somewhere."}
    ]},
   {id:"t2u12-cp04", lesson:"t2u12-l2", level:2, 
    q:"An app answers one question: “Which library books must go back this week?” You have time for three features. Which three?", 
    options:[
-    {t:"Add a book with its date, save, and show the next dates first", ok:true, why:"With these three, the question is answered."},
-    {t:"Add a book, rate it with stars, and share the stars with friends", why:"Stars don’t say when a book must go back."},
-    {t:"Show covers, choose a color, and add a book without a date", why:"Without dates, there is no answer."},
-    {t:"Save, log in, and send an email on the day before", why:"There is no way to add a book, and accounts are too much for a start."}
+    {t:"Add a book with its date, save, and show the next dates first", ok:true, why:"You can add the books, find them again later, and see at once which ones must go back first."},
+    {t:"Add a book, rate it with stars, and share the stars with friends", why:"Stars tell you how good a book was, but not when it must go back."},
+    {t:"Show covers, choose a color, and add a book without a date", why:"If you don’t save the dates, the app can’t say what must go back this week."},
+    {t:"Save, log in, and send an email on the day before", why:"You couldn’t add a book with these three, and accounts are too much for a first version."}
    ]},
   {id:"t2u12-cp05", lesson:"t2u12-l4", level:2, q:"A plant app saves the day of the last watering: `\"2026-12-20\"`. Today is December 23. Where does “3 days ago” come from?", 
    options:[
-    {t:"It is saved with the plant and changed by hand each morning", why:"Nobody would remember to do this."},
-    {t:"The browser adds this text to every date by itself", why:"A browser doesn’t do this."},
-    {t:"A rule compares the saved day with today, each time you look", ok:true, why:"The fact is saved, and the rest is worked out."},
-    {t:"It is saved every day at midnight, when the page loads again by itself", why:"The page doesn’t load by itself, and the text would soon be old."}
+    {t:"It is saved with the plant and changed by hand each morning", why:"You’d have to change the text for every plant each morning, and nobody would remember to do that."},
+    {t:"The browser adds this text to every date by itself", why:"A browser shows the date as it was saved. It doesn’t add any text to it."},
+    {t:"A rule compares the saved day with today, each time you look", ok:true, why:"The app saves only the day of the watering. It works out the number of days again each time you look."},
+    {t:"It is saved every day at midnight, when the page loads again by itself", why:"The page doesn’t load again by itself at midnight, so a saved text would soon be out of date."}
    ]},
   {id:"t2u12-cp06", lesson:"t2u12-l5", level:2, 
    q:"In your app, a new note is written on the page with `textContent`, but not added to `notes`. You add a second note. `update` draws the list from `notes`. What do you see?", 
    options:[
-    {t:"Both notes, because the first one is already on the page", why:"`update` empties the list on the page first."},
-    {t:"No notes at all, because nothing was put into the data", ok:true, why:"The page is built from `notes`, and that list is still empty."},
-    {t:"Only the first note, because the second one replaced nothing", why:"The first one is removed when the list is drawn again."},
-    {t:"An error message in the Console, because the two don’t match", why:"JavaScript doesn’t compare the page and the data."}
+    {t:"Both notes, because the first one is already on the page", why:"Before `update` draws anything, it empties the list on the page."},
+    {t:"No notes at all, because nothing was put into the data", ok:true, why:"`update` builds the page from `notes`. You never added anything to `notes`, so there’s nothing to show."},
+    {t:"Only the first note, because the second one replaced nothing", why:"The first note disappears too, because `update` empties the page before it draws the list again."},
+    {t:"An error message in the Console, because the two don’t match", why:"You won’t get an error, because JavaScript doesn’t compare the page with the data."}
    ]},
   {id:"t2u12-cp07", lesson:"t2u12-l7", level:2, q:"A cinema form says: “Invalid seat!” Which message is better?", 
    options:[
-    {t:"Invalid seat! Try again!", why:"It still doesn’t say what is wrong."},
-    {t:"You made a mistake in field 3", why:"It blames the person, and “field 3” isn’t clear."},
-    {t:"Seat error 22, see our help pages", why:"A number and a search don’t help at this moment."},
-    {t:"Row F ends at seat 18. Please choose 1 to 18.", ok:true, why:"It names the problem and gives the repair."}
+    {t:"Invalid seat! Try again!", why:"The person still doesn’t know what is wrong with the seat."},
+    {t:"You made a mistake in field 3", why:"This message blames the person, and nobody knows which field is “field 3”."},
+    {t:"Seat error 22, see our help pages", why:"Someone who is choosing a seat doesn’t want to look up an error number on another page."},
+    {t:"Row F ends at seat 18. Please choose 1 to 18.", ok:true, why:"The person learns what the problem is and which seats they can choose."}
    ]},
   {id:"t2u12-cp08", lesson:"t2u12-l8", level:2, 
    q:"You open your recipe app in a cabin without a signal. The page appears, but the soup that you added this morning in another browser isn’t there. What explains both facts?", 
    options:[
-    {t:"The files have a copy here, but the soup is in the other browser", ok:true, why:"Each browser has its own copy of the files and its own drawer."},
-    {t:"The service worker deleted the soup, because there was no signal", why:"It handles files. It never touches the drawer."},
-    {t:"Without a signal, an app shows only half of its saved list", why:"Saved data is read completely, with or without a signal."},
-    {t:"The soup was too long to be saved, so only the page was kept", why:"A recipe is a small text."}
+    {t:"The files have a copy here, but the soup is in the other browser", ok:true, why:"Each browser keeps its own copy of the files and its own drawer for data. You saved the soup in the other browser’s drawer."},
+    {t:"The service worker deleted the soup, because there was no signal", why:"The service worker only handles the app’s files. It never touches the drawer with your data."},
+    {t:"Without a signal, an app shows only half of its saved list", why:"The app always reads the whole saved list, with or without a signal."},
+    {t:"The soup was too long to be saved, so only the page was kept", why:"A recipe is only a small text, so there’s plenty of room for it."}
    ]},
   {id:"t2u12-cp09", lesson:"t2u12-l7", level:3, 
    q:"A learner has this rule for a study log: `if (minutes === \"\") { return \"Please type the minutes.\"; }`. Someone types `-20`. What happens, and what is missing?", 
    options:[
-    {t:"The message appears, because -20 can’t be a real number of minutes", why:"The check only looks for empty text, and `-20` isn’t empty."},
-    {t:"The browser changes it to 20, so nothing is missing here", why:"A browser doesn’t change the sign."},
-    {t:"It is accepted, and a check for numbers of 0 or less is missing", ok:true, why:"The total for the week would become too small."},
-    {t:"It is accepted, and that is right, because -20 is a number", why:"It is a number, but nobody studies for minus 20 minutes."}
+    {t:"The message appears, because -20 can’t be a real number of minutes", why:"The rule only looks for an empty field, and `-20` isn’t empty."},
+    {t:"The browser changes it to 20, so nothing is missing here", why:"A browser leaves the minus sign where it is."},
+    {t:"It is accepted, and a check for numbers of 0 or less is missing", ok:true, why:"The rule only stops an empty field, so `-20` gets through and makes the total for the week too small."},
+    {t:"It is accepted, and that is right, because -20 is a number", why:"`-20` is a number, but nobody can study for minus 20 minutes."}
    ]},
   {id:"t2u12-cp10", lesson:"t2u12-l9", level:3, 
    q:"During a test, a tester stops at the word “Archive” and asks, “Is it gone now?” Later, all tests on the tests page pass. What do you do?", 
    options:[
-    {t:"Nothing, because the tests prove that the feature works", why:"Tests check the rules. They can’t say if a word is clear."},
-    {t:"Write a longer README that explains the word “Archive” to all new users", why:"The tester won’t read it at that moment."},
-    {t:"Tell the tester what the word means and test the next feature", why:"Then the next user has the same problem again."},
-    {t:"Change the word or show a clear message, and watch someone new", ok:true, why:"The code is right, but the words aren’t clear."}
+    {t:"Nothing, because the tests prove that the feature works", why:"The tests check the rules in the code. They can’t tell you if people understand a word."},
+    {t:"Write a longer README that explains the word “Archive” to all new users", why:"Someone who is in the middle of using the app won’t stop to read the README."},
+    {t:"Tell the tester what the word means and test the next feature", why:"This helps one tester, but the next user will have the same problem."},
+    {t:"Change the word or show a clear message, and watch someone new", ok:true, why:"The code works, but the word “Archive” isn’t clear. When you watch someone new, you’ll see if your change helped."}
    ]},
   {id:"t2u12-cp11", lesson:"t2u12-l10", level:3, 
    q:"Your water log has three wishes: “Correct a wrong entry” (four people), “Share with my doctor” (one person), “Change the blue” (two people). What becomes version 2?", 
    options:[
-    {t:"Correct a wrong entry", ok:true, why:"It repairs the main job, many people need it, and it’s safe to build."},
-    {t:"Share with my doctor, because health is the most important topic", why:"This is health data on its way to someone else. It needs experts."},
-    {t:"All three, because seven people will be happy at the same time", why:"Three changes take longer, and one of them isn’t safe."},
-    {t:"Change the blue, because it’s the fastest one of the three", why:"Fast isn’t the question. It doesn’t help with the main job."}
+    {t:"Correct a wrong entry", ok:true, why:"Four people need this, it repairs the main job of the app, and it’s safe to build."},
+    {t:"Share with my doctor, because health is the most important topic", why:"The app would send health data to someone else, and you need experts for that."},
+    {t:"All three, because seven people will be happy at the same time", why:"Three changes take longer than one, and one of these three isn’t safe."},
+    {t:"Change the blue, because it’s the fastest one of the three", why:"A new blue is quick to make, but it doesn’t help anyone with the main job of the app."}
    ]},
   {id:"t2u12-cp12", lesson:"t2u12-l6", level:3, 
    q:"Two of your apps are on GitHub Pages under the same username. In both, you wrote `const KEY = \"list\"` and `const CACHE = \"files\"`. What should you change, and why?", 
    options:[
-    {t:"Only `KEY`, because the files of two apps are never mixed up", why:"The box for files also belongs to the shared address."},
-    {t:"Both, because the two apps share one address and one storage", ok:true, why:"So they also share the boxes for files. Each app needs its own names."},
-    {t:"Nothing, because each repository has its own storage on GitHub", why:"The storage is in the visitor’s browser, not on GitHub."},
-    {t:"Only `CACHE`, because `localStorage` belongs to one folder", why:"It belongs to the whole address, with all its folders."}
+    {t:"Only `KEY`, because the files of two apps are never mixed up", why:"The box for files belongs to the shared address too, so the files can also get mixed up."},
+    {t:"Both, because the two apps share one address and one storage", ok:true, why:"Both apps have the same address, so they share `localStorage` and the boxes for files. Each app needs its own names."},
+    {t:"Nothing, because each repository has its own storage on GitHub", why:"Your apps save their data in the visitor’s browser, not on GitHub."},
+    {t:"Only `CACHE`, because `localStorage` belongs to one folder", why:"`localStorage` belongs to the whole address, with all its folders."}
    ]}
  ], 
  lessons:[
@@ -251,45 +251,45 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l1-x1", type:"spot", after:3, q:"Here is a practice sentence about a problem in a school garden. Tap the part that is a solution, not a part of the problem.", ask:"is a solution", 
      parts:[
-      {t:"When the children arrive on Monday,", flag:false, why:"This is the moment."},
+      {t:"When the children arrive on Monday,", flag:false, why:"The children’s arrival on Monday is the moment when the problem happens."},
       " ",
-      {t:"the teacher needs to know which beds are dry,", flag:false, why:"This is the person, and what the person needs to know."},
+      {t:"the teacher needs to know which beds are dry,", flag:false, why:"This part names the person and says what they need to know."},
       " ",
-      {t:"but the watering list is at the other end of the school,", flag:false, why:"This is the obstacle."},
+      {t:"but the watering list is at the other end of the school,", flag:false, why:"The list is far away when the teacher needs it, so this is the obstacle."},
       " ",
-      {t:"so the teacher needs an app with a map and photos.", flag:true, why:"This is already a solution. A note on the garden door might be enough. Leave it out until you understand the problem."}
+      {t:"so the teacher needs an app with a map and photos.", flag:true, why:"An app is already a solution. A note on the garden door might be enough, so leave this part out until you understand the problem."}
      ]},
     {id:"t2u12-l1-x2", type:"sort", after:4, q:"Which jobs are good first apps, and which are better done another way?", 
      buckets:["A good first app", "Better another way"], 
      items:[
-      {t:"A singer marks which songs were practiced each week", b:0, why:"It repeats, one person uses it, and nothing serious happens if the list is lost."},
-      {t:"Counting the votes for one lunch on Friday", b:1, why:"It happens once. Hands in the air are faster than any app."},
-      {t:"A runner writes down each run and wants to see the total for the month", b:0, why:"It repeats, and the app can do the adding."},
-      {t:"A small shop takes card payments", b:1, why:"Payments need a ready-made service from a payment company."},
-      {t:"A beekeeper notes the date of the last check of each hive", b:0, why:"One person, one list, and the dates make it easy to see what is next."},
-      {t:"Forty volunteers change one timetable at the same time", b:1, why:"Many people changing the same data need a server. A shared spreadsheet does this already."}
+      {t:"A singer marks which songs were practiced each week", b:0, why:"The singer does this every week and is the only user. If the list is lost, nothing serious happens."},
+      {t:"Counting the votes for one lunch on Friday", b:1, why:"This vote happens only once, and people can raise their hands faster than they can open an app."},
+      {t:"A runner writes down each run and wants to see the total for the month", b:0, why:"The runner writes something down after each run, and the app can add up the total."},
+      {t:"A small shop takes card payments", b:1, why:"A shop should use a ready-made service from a payment company for this."},
+      {t:"A beekeeper notes the date of the last check of each hive", b:0, why:"There’s only one person and one list, and the dates make it easy to see which hive is next."},
+      {t:"Forty volunteers change one timetable at the same time", b:1, why:"When many people change the same data, you need a server. A shared spreadsheet can already do this."}
      ]},
     {id:"t2u12-l1-x3", type:"mcq", after:5, q:"You want to make an app for a friend who forgets to water plants. Which question will teach you the most?", 
      options:[
-      {t:"Would you open a plant app every day if I made one for you?", why:"This asks for a prediction. A kind friend says yes and then forgets the app too."},
-      {t:"What happened the last time one of your plants died, and why?", ok:true, why:"It asks for a real event. The answer may show the true obstacle, such as a week away from home."},
-      {t:"Do you agree that forgetting plants is a big problem?", why:"The question already contains the answer that you want to hear."},
-      {t:"Which colors and which icons would you like best in the app?", why:"This is about the look of a solution. You don’t know the problem yet."}
+      {t:"Would you open a plant app every day if I made one for you?", why:"You’re asking your friend to predict the future. A kind friend says yes and then forgets the app too."},
+      {t:"What happened the last time one of your plants died, and why?", ok:true, why:"Your friend will tell you about something that really happened. You may find the true obstacle, such as a week away from home."},
+      {t:"Do you agree that forgetting plants is a big problem?", why:"This question already tells your friend which answer you want to hear."},
+      {t:"Which colors and which icons would you like best in the app?", why:"Colors and icons are about the look of a solution, and you don’t know the problem yet."}
      ]},
     {id:"t2u12-l1-x4", type:"match", after:8, q:"Each plan has a problem for a first app. Match the plan with the reason to stop.", 
      pairs:[
-      ["Neighbors log in with a password", "A mistake could show one person’s data to another", "Accounts need security skills that this track doesn’t teach."],
-      ["Parents pay for school trips", "Money brings laws, fraud and refunds", "Use a payment company’s service."],
-      ["A coach stores players’ injuries", "Health data has strict laws in many countries", "Ask an expert before you collect any of it."],
-      ["Ten cooks change one shopping list together", "The same data on many devices needs a server", "A shared document already does this."]
+      ["Neighbors log in with a password", "A mistake could show one person’s data to another", "To build safe accounts, you need security skills that this track doesn’t teach."],
+      ["Parents pay for school trips", "Money brings laws, fraud and refunds", "Leave the payments to a payment company that offers this as a service."],
+      ["A coach stores players’ injuries", "Health data has strict laws in many countries", "Ask an expert before you collect any information about injuries."],
+      ["Ten cooks change one shopping list together", "The same data on many devices needs a server", "The cooks can use a shared document, which already works on many devices."]
      ]},
     {id:"t2u12-l1-x5", type:"mcq", after:5, 
      q:"You ask, “What happened the last time a tool came back late?” Suppose the answer is: “I rang the bell, and I got it back.” What does the app need?", 
      options:[
-      {t:"A message that is sent to the borrower every morning until it’s answered", why:"That part already goes well without an app. Nobody asked for messages."},
-      {t:"A list of rules and a fine for people who are late", why:"Nothing in the answer says that people want fines."},
-      {t:"A way to see at once that a tool is late, and who has it", ok:true, why:"The person who sees it knows what to do. Seeing it is the missing part."},
-      {t:"A map that shows where each of the borrowers lives", why:"The way to the door wasn’t the problem."}
+      {t:"A message that is sent to the borrower every morning until it’s answered", why:"The borrower brought the tool back after one ring at the door. Nobody asked for messages."},
+      {t:"A list of rules and a fine for people who are late", why:"The person didn’t say anything about rules or fines."},
+      {t:"A way to see at once that a tool is late, and who has it", ok:true, why:"This person knew what to do once they knew that the tool was late. The app needs to show them that sooner."},
+      {t:"A map that shows where each of the borrowers lives", why:"This person found the right door without any trouble, so a map wouldn’t help."}
      ]},
     {id:"t2u12-l1-x6", type:"explain", after:3, 
      q:"Suppose a friend says, “I want to make an app for people who like cooking.” Explain in two or three sentences what is missing, and give an example of a better sentence.", size:"2–3 sentences", 
@@ -446,47 +446,47 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l2-x1", type:"mcq", after:1, q:"Which is the best version 1 of a recipe box, if you need to find one recipe quickly?", 
      options:[
-      {t:"Add a recipe, see the titles of all recipes, and open one of them", ok:true, why:"With this you can do the whole job from start to finish, even if it looks simple."},
-      {t:"A beautiful start page with photos, and recipes that come next month", why:"It looks finished, but you can’t find a recipe. This is the bicycle with one wheel."},
-      {t:"Recipes, a shopping list, a meal plan and nutrition facts for the family", why:"This is four apps. You would wait a long time for the first one."},
-      {t:"A survey that asks your friends which recipes they would like to see", why:"A survey may teach you something, but it doesn’t help you to find the soup."}
+      {t:"Add a recipe, see the titles of all recipes, and open one of them", ok:true, why:"This version looks plain, but you can already do the whole job with it from start to finish."},
+      {t:"A beautiful start page with photos, and recipes that come next month", why:"The page looks finished, but you can’t find a recipe with it. It’s like the bicycle with one wheel."},
+      {t:"Recipes, a shopping list, a meal plan and nutrition facts for the family", why:"You’d be building four apps at once, and you’d wait a long time before you could use the first one."},
+      {t:"A survey that asks your friends which recipes they would like to see", why:"You may learn something from a survey, but it doesn’t help you find the soup recipe."}
      ]},
     {id:"t2u12-l2-x2", type:"sort", after:2, q:"A habit tracker has one job: “Did I do my stretches today?” Is each feature version 1, or not?", 
      buckets:["Version 1", "Not now"], 
      items:[
-      {t:"A button that says “Done today”", b:0, why:"Without it, there is nothing to look at."},
-      {t:"A chart of the last twelve months", b:1, why:"It is interesting after a year. Today you can answer the question without it."},
-      {t:"The habit’s name on the screen", b:0, why:"You must know what the button is about."},
-      {t:"Still showing “done” when you open the app again in the evening", b:0, why:"If it isn’t saved, the answer is wrong by bedtime."},
-      {t:"A list of your friends’ habits", b:1, why:"It needs accounts and other people’s data, and it doesn’t answer your question."},
-      {t:"Ten color themes", b:1, why:"One readable design is enough for the job."}
+      {t:"A button that says “Done today”", b:0, why:"You need this button to tell the app that you did your stretches. Without it, there’s nothing to show."},
+      {t:"A chart of the last twelve months", b:1, why:"A chart gets interesting after a year. You can see if you did your stretches today without it."},
+      {t:"The habit’s name on the screen", b:0, why:"You need the name to know what the button is about."},
+      {t:"Still showing “done” when you open the app again in the evening", b:0, why:"If the app forgets what you tapped in the morning, it gives you the wrong answer in the evening."},
+      {t:"A list of your friends’ habits", b:1, why:"You’d need accounts and other people’s data for this, and it doesn’t tell you if you did your stretches."},
+      {t:"Ten color themes", b:1, why:"One design that’s easy to read is enough for this job."}
      ]},
     {id:"t2u12-l2-x3", type:"mcq", after:3, q:"Why does our example app not store phone numbers?", 
      options:[
-      {t:"Text like a phone number can’t be saved by an app in a browser", why:"It can. The reason isn’t technical."},
-      {t:"Phone numbers would make the app too slow on most older phones", why:"A few numbers are tiny. Speed isn’t the reason."},
-      {t:"You don’t need them, and other people could see them", ok:true, why:"The app does its job without them. What you don’t collect can’t get out."},
-      {t:"It is against the law in every country to write down a phone number", why:"It isn’t. But many countries have rules about personal data, so collect only what you need."}
+      {t:"Text like a phone number can’t be saved by an app in a browser", why:"An app can save a phone number like any other text, so there must be another reason."},
+      {t:"Phone numbers would make the app too slow on most older phones", why:"Phone numbers are tiny, so they wouldn’t slow the app down."},
+      {t:"You don’t need them, and other people could see them", ok:true, why:"The app does its job without phone numbers. If you don’t collect them, nobody can steal or see them."},
+      {t:"It is against the law in every country to write down a phone number", why:"You’re allowed to write down a phone number. But many countries have rules about personal data, so collect only what you need."}
      ]},
     {id:"t2u12-l2-x4", type:"match", after:5, q:"Match each weak “done” sentence with a version that someone could check.", 
      pairs:[
-      ["It’s easy to use", "A first-time user adds a run without asking for help", "You can watch this and say yes or no."],
-      ["It’s fast", "The list is on the screen before you can count to two", "This gives a limit that you can test."],
-      ["It saves things", "After the phone restarts, all runs are still there", "A restart is a clear test."],
-      ["It’s for everyone", "It can be used with only a keyboard", "One group of users, one check."]
+      ["It’s easy to use", "A first-time user adds a run without asking for help", "You can watch someone try this and then say yes or no."],
+      ["It’s fast", "The list is on the screen before you can count to two", "Counting to two gives you a clear limit that you can test."],
+      ["It saves things", "After the phone restarts, all runs are still there", "You can restart the phone and check whether the runs are still there."],
+      ["It’s for everyone", "It can be used with only a keyboard", "You can put the mouse away and try this yourself. It checks the app for one group of users."]
      ]},
     {id:"t2u12-l2-x5", type:"spot", after:4, 
      q:"This is a “does” list for version 1 of a study log. Its job: “How many minutes did I study this week?” Tap what should move to the later list.", ask:"should wait", 
      parts:[
-      {t:"Type a subject and the minutes", flag:false, why:"Without this, there is nothing to add up."},
+      {t:"Type a subject and the minutes", flag:false, why:"Without the subjects and minutes, the app has nothing to add up."},
       " · ",
-      {t:"Compare your week with other students", flag:true, why:"This needs a server and other people’s data, and it doesn’t answer your question."},
+      {t:"Compare your week with other students", flag:true, why:"You’d need a server and other people’s data for this, and it doesn’t tell you how many minutes you studied."},
       " · ",
-      {t:"Show this week’s total", flag:false, why:"This is the one job."},
+      {t:"Show this week’s total", flag:false, why:"The total for this week is the one thing that you want to know from the app."},
       " · ",
-      {t:"Play music while you study", flag:true, why:"Nice, but you can start music on your phone already."},
+      {t:"Play music while you study", flag:true, why:"Music is nice, but you can already play it on your phone without this app."},
       " · ",
-      {t:"Save the list on this device", flag:false, why:"A week’s total needs the data from the whole week."}
+      {t:"Save the list on this device", flag:false, why:"The app can only show a total for the week if it still has the data from every day."}
      ]},
     {id:"t2u12-l2-x6", type:"explain", after:8, 
      q:"Suppose a friend likes your packing list and asks, “Can you add a chat, so that we can talk while we pack?” Write a kind answer of two or three sentences.", size:"2–3 sentences", 
@@ -686,48 +686,48 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l3-x1", type:"mcq", after:1, q:"You sketch an app for bird notes. In each field you write “text”. What should you do next?", 
      options:[
-      {t:"Choose the colors, because they show where the fields are", why:"Colors come last. They don’t show if the fields make sense."},
-      {t:"Write the HTML, because the words are easy to change later on", why:"They are, but the sketch is even easier to change. You may find that a field is missing."},
-      {t:"Write the real words in the fields, such as “Bird” and “Place”", ok:true, why:"Real words show at once if something is missing or unclear."},
-      {t:"Draw the whole sketch again on a computer, so that it looks more serious", why:"A more beautiful sketch has the same problem: nobody knows what the fields are for."}
+      {t:"Choose the colors, because they show where the fields are", why:"Colors don’t show if the fields make sense. You can choose them at the end."},
+      {t:"Write the HTML, because the words are easy to change later on", why:"Words in HTML are easy to change, but a sketch is even easier. You may still find that a field is missing."},
+      {t:"Write the real words in the fields, such as “Bird” and “Place”", ok:true, why:"When you write the real words, you see at once if something is missing or unclear."},
+      {t:"Draw the whole sketch again on a computer, so that it looks more serious", why:"A neater sketch has the same problem. Nobody can tell what the fields are for."}
      ]},
     {id:"t2u12-l3-x2", type:"order", after:2, q:"Put the path for returning a tool in order.", 
      items:[
-      {t:"Someone brings the ladder back", why:"The path starts with a reason in real life."},
-      {t:"You open the app", why:"Now the screen comes in."},
-      {t:"You find “Ladder” at the top, because it is overdue", why:"Overdue tools are first, so there is no searching."},
-      {t:"You tap “Return Ladder”", why:"This is the only tap that the job needs."},
-      {t:"You see “On the shelf” next to the ladder", why:"The path ends when you see that it worked."}
+      {t:"Someone brings the ladder back", why:"The path starts with something that happens in real life."},
+      {t:"You open the app", why:"Now that the ladder is back, you need the app to write it down."},
+      {t:"You find “Ladder” at the top, because it is overdue", why:"The app shows overdue tools first, so you don’t have to search."},
+      {t:"You tap “Return Ladder”", why:"You only need this one tap to return the ladder."},
+      {t:"You see “On the shelf” next to the ladder", why:"At the end of the path, you can see that it worked."}
      ]},
     {id:"t2u12-l3-x3", type:"match", after:3, q:"Match the state with the best words on the screen of a study log.", 
      pairs:[
-      ["Empty", "No sessions yet. What did you study today?", "It is friendly, and it says what to do first."],
-      ["Normal", "This week: 95 minutes", "This is the one job of the app."],
-      ["A problem", "Please type the minutes as a number, such as 25", "It says what to do, with an example."],
-      ["Success", "Saved: Spanish, 25 minutes", "It shows that the tap worked, and what was saved."]
+      ["Empty", "No sessions yet. What did you study today?", "These words are friendly, and they tell a new user what to do first."],
+      ["Normal", "This week: 95 minutes", "The total for the week is what people open a study log for."],
+      ["A problem", "Please type the minutes as a number, such as 25", "The message tells the person what to type and gives an example."],
+      ["Success", "Saved: Spanish, 25 minutes", "The person can see that the tap worked and what was saved."]
      ]},
     {id:"t2u12-l3-x4", type:"mcq", after:3, q:"Late tools are red **and** have the word “Overdue”. Why both?", 
      options:[
-      {t:"Some people can’t see the difference between red and green or other colors", ok:true, why:"The word works for everyone, also for people who listen with a screen reader."},
-      {t:"The browser can only show red when a word stands next to it", why:"CSS can color anything. The reason is people, not the browser."},
-      {t:"Two signals are more beautiful than one on a small phone screen", why:"The reason isn’t beauty. It’s that some people miss the first signal."},
-      {t:"The word is only for the sketch, and it is removed in the real app later", why:"It stays. Color alone is never enough for something important."}
+      {t:"Some people can’t see the difference between red and green or other colors", ok:true, why:"Everyone can read the word, and people who use a screen reader can hear it."},
+      {t:"The browser can only show red when a word stands next to it", why:"CSS can color anything, with or without a word next to it. Think about the people who use the app."},
+      {t:"Two signals are more beautiful than one on a small phone screen", why:"Beauty isn’t the reason. Some people would miss the first signal if it were the only one."},
+      {t:"The word is only for the sketch, and it is removed in the real app later", why:"The word stays in the real app. Never use color alone for something important."}
      ]},
     {id:"t2u12-l3-x5", type:"spot", after:8, q:"Someone wrote this field for a packing list. Tap the part that breaks the label.", ask:"is wrong", mono:true, 
      parts:[
-      {t:"<label for=\"thing\">", flag:false, why:"The label points to an element with the id “thing”."},
-      {t:"Thing to pack", flag:false, why:"These are clear words."},
+      {t:"<label for=\"thing\">", flag:false, why:"This label belongs to an element with the id “thing”."},
+      {t:"Thing to pack", flag:false, why:"The words “Thing to pack” are clear, so everyone knows what to type."},
       "</label>\n<input ",
       {t:"id=\"item\"", flag:true, 
-       why:"The label looks for “thing”, but this field is called “item”. Tapping the label does nothing, and a screen reader doesn’t say the name of the field."},
+       why:"The label looks for “thing”, but this field is called “item”. If you tap the label, nothing happens, and a screen reader doesn’t say the name of the field."},
       " ",
-      {t:"type=\"text\"", flag:false, why:"This is right for a name."},
+      {t:"type=\"text\"", flag:false, why:"A text field is the right choice for the name of a thing."},
       " ",
-      {t:"maxlength=\"60\"", flag:false, why:"This limits the length, and it is fine."},
+      {t:"maxlength=\"60\"", flag:false, why:"People can type up to 60 characters here, and that’s fine."},
       ">"
      ]},
     {id:"t2u12-l3-x6", type:"code", after:8, q:"Type the line for a date field with the id `start`. It must not stay empty.", lang:"html", code:"<input id=\"start\" type=\"date\" required>", why:"The browser shows a calendar for `type=\"date\"`, and `required` stops the form while the field is empty.", 
-     wrongs:[{v:"<input id=\"start\" type=\"text\" required>", why:"With `type=\"text\"`, people can type anything, such as “next week”. Use `date`."}]}
+     wrongs:[{v:"<input id=\"start\" type=\"text\" required>", why:"With `type=\"text\"`, people can type anything, such as “next week”. You need the type `date` here."}]}
    ], 
    apply:{intro:"Bring your own app from paper to a page.", 
     tasks:[
@@ -899,39 +899,39 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {id:"t2u12-l4-x1", type:"sort", after:2, q:"An app for a small lending library of books. Which facts should it save, and which should it work out?", 
      buckets:["Save it", "Work it out"], 
      items:[
-      {t:"The title of the book", b:0, why:"The app can’t guess the title."},
-      {t:"How many books are lent today", b:1, why:"Count the books that have a borrower. The number changes every day."},
-      {t:"The day a book is due back", b:0, why:"Someone chose this day. It can’t be worked out."},
-      {t:"“3 days late”", b:1, why:"Compare the due date with today. Tomorrow it would be 4 days."},
-      {t:"The first name of the borrower", b:0, why:"Only a person can tell the app this."},
-      {t:"Whether the book is on the shelf", b:1, why:"If there is no borrower, it is on the shelf. A second fact could disagree."}
+      {t:"The title of the book", b:0, why:"The app can’t guess the title, so somebody has to type it."},
+      {t:"How many books are lent today", b:1, why:"The app can count the books that have a borrower. This number changes from day to day."},
+      {t:"The day a book is due back", b:0, why:"A person chose this day, so the app can’t work it out."},
+      {t:"“3 days late”", b:1, why:"The app can compare the due date with today. If you saved “3 days late”, it would be wrong tomorrow."},
+      {t:"The first name of the borrower", b:0, why:"The app only knows who has the book if a person types the name."},
+      {t:"Whether the book is on the shelf", b:1, why:"A book without a borrower is on the shelf. If you saved this too, the two facts could disagree."}
      ]},
     {id:"t2u12-l4-x2", type:"mcq", after:3, q:"What does `\"2027-01-05\" < \"2026-12-24\"` give, and is that right for the calendar?", 
      options:[
-      {t:"`true`, and it is wrong, because 01 is smaller than 12 in the text", why:"JavaScript compares from the left. It reaches the year first, and 2027 isn’t smaller than 2026."},
-      {t:"`false`, and it is right, because the year comes first in this form", ok:true, why:"January 5, 2027 isn’t before December 24, 2026. The year comes first in the text, so the order is right."},
-      {t:"An error, because two pieces of text can’t be compared with this sign", why:"They can. JavaScript compares them character by character."},
-      {t:"`false`, but only by luck, because dates must always be numbers", why:"It isn’t luck. The form year-month-day always sorts in the order of the calendar."}
+      {t:"`true`, and it is wrong, because 01 is smaller than 12 in the text", why:"JavaScript compares the text from the left, so it reaches the year first. 2027 isn’t smaller than 2026."},
+      {t:"`false`, and it is right, because the year comes first in this form", ok:true, why:"January 5, 2027 comes after December 24, 2026. The year is at the start of the text, so JavaScript gets the order right."},
+      {t:"An error, because two pieces of text can’t be compared with this sign", why:"You can compare two pieces of text with `<`. JavaScript goes through them character by character."},
+      {t:"`false`, but only by luck, because dates must always be numbers", why:"You don’t need luck for this. Dates in the form year-month-day always sort in the order of the calendar."}
      ]},
-    {id:"t2u12-l4-x3", type:"number", after:6, q:"You want the date March 9, 2027 with `new Date(2027, ?, 9)`. Which number goes in place of the question mark?", answer:2, tol:0, unit:"", why:"Months count from 0: January is 0, February is 1, March is 2.", 
-     wrongs:[{v:3, why:"3 is April, because January is 0."}, {v:4, why:"You added 1, but you must take 1 away. March is the third month, so it is 2."}]},
+    {id:"t2u12-l4-x3", type:"number", after:6, q:"You want the date March 9, 2027 with `new Date(2027, ?, 9)`. Which number goes in place of the question mark?", answer:2, tol:0, unit:"", why:"JavaScript counts the months from 0. January is 0, February is 1, and March is 2.", 
+     wrongs:[{v:3, why:"In JavaScript, 3 means April, because January is 0."}, {v:4, why:"You added 1, but you need to take 1 away. March is the third month, so its number is 2."}]},
     {id:"t2u12-l4-x4", type:"match", after:6, q:"Match the code with its result.", 
      pairs:[
-      ["`String(7).padStart(2, \"0\")`", "`\"07\"`", "Zeros are added in front until there are 2 characters."],
-      ["`\"2026-12-24\".split(\"-\")`", "`[\"2026\", \"12\", \"24\"]`", "The text is cut at each hyphen."],
-      ["`[\"a\"].concat([\"b\"])`", "`[\"a\", \"b\"]`", "The second list comes after the first."],
-      ["`Number(\"12\") - 1`", "`11`", "The text becomes a number, and then 1 is taken away."]
+      ["`String(7).padStart(2, \"0\")`", "`\"07\"`", "`padStart` adds zeros in front until the text has 2 characters."],
+      ["`\"2026-12-24\".split(\"-\")`", "`[\"2026\", \"12\", \"24\"]`", "`split` cuts the text at each hyphen, so you get three pieces."],
+      ["`[\"a\"].concat([\"b\"])`", "`[\"a\", \"b\"]`", "`concat` puts the second list after the first one."],
+      ["`Number(\"12\") - 1`", "`11`", "`Number` turns the text into a number, and then you take 1 away."]
      ]},
     {id:"t2u12-l4-x5", type:"mcq", after:8, 
      q:"`tools` has 5 items. After `const late = tools.filter((tool) => isOverdue(tool, today));`, `late` has 2 items. How many items does `tools` have now?", 
      options:[
-      {t:"3, because the two late tools were moved to the new list", why:"Nothing moves. The items are in both lists."},
-      {t:"2, because the list keeps only the items that passed the question", why:"That is true for `late`, not for `tools`."},
-      {t:"5, because `filter` makes a new list and leaves the old one alone", ok:true, why:"`filter` makes a new list and doesn’t change the old one."},
+      {t:"3, because the two late tools were moved to the new list", why:"The late tools don’t move. They’re in both lists now."},
+      {t:"2, because the list keeps only the items that passed the question", why:"The list `late` has only these 2 items, but the question is about `tools`."},
+      {t:"5, because `filter` makes a new list and leaves the old one alone", ok:true, why:"`filter` puts the late tools into a new list. The old list still has all its items."},
       {t:"7, because the two late tools were added again at the end of the list", why:"`filter` never adds anything to the old list."}
      ]},
-    {id:"t2u12-l4-x6", type:"code", after:8, q:"Type the line that makes a new list, `missing`, with all the things that aren’t packed.", lang:"js", code:"const missing = things.filter((thing) => !thing.packed);", why:"The question for each thing is “not packed?”. The things with the answer `true` go into `missing`.", 
-     wrongs:[{v:"const missing = things.filter((thing) => thing.packed);", why:"This gives the things that **are** packed. You need `!`, which means “not”."}]},
+    {id:"t2u12-l4-x6", type:"code", after:8, q:"Type the line that makes a new list, `missing`, with all the things that aren’t packed.", lang:"js", code:"const missing = things.filter((thing) => !thing.packed);", why:"For each thing, the code asks, “Is it not packed?” If the answer is `true`, the thing goes into `missing`.", 
+     wrongs:[{v:"const missing = things.filter((thing) => thing.packed);", why:"This line finds the things that **are** packed. Put `!` in front, which means “not”."}]},
     {id:"t2u12-l4-x7", type:"explain", after:7, q:"Explain to a friend why the app doesn’t save the word “overdue”, and how it knows anyway.", size:"2–3 sentences", 
      model:"“Overdue” changes with time: a tool that is fine today is late tomorrow, although nobody touched the app. So a saved word would soon be wrong. The app saves the due date, compares it with today’s date each time it shows the list, and works out the answer.", 
      points:["Says that the answer changes from day to day", "Says that the due date is saved", "Says that the app compares it with today when it shows the list"]}
@@ -1117,59 +1117,59 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l5-x1", type:"order", after:1, q:"Someone taps “Add tool”. Put the steps in order.", 
      items:[
-      {t:"`addTool` reads the text in the field", why:"First the code needs to know what was typed."},
-      {t:"A new object goes into `tools`", why:"The data changes before the page does."},
-      {t:"`update` is called", why:"This one call draws everything again."},
-      {t:"The old rows are removed from the page", why:"`toolList.textContent = \"\"` makes room."},
-      {t:"New rows are built from `tools`", why:"The page is always built from the data."}
+      {t:"`addTool` reads the text in the field", why:"The code first needs to know what the person typed."},
+      {t:"A new object goes into `tools`", why:"The code changes the data first and the page later."},
+      {t:"`update` is called", why:"With this one call, the app draws the whole list again."},
+      {t:"The old rows are removed from the page", why:"`toolList.textContent = \"\"` empties the list on the page, so there’s room for the new rows."},
+      {t:"New rows are built from `tools`", why:"The app always builds the page from the data, so the new tool appears too."}
      ]},
     {id:"t2u12-l5-x2", type:"mcq", after:3, q:"Why does `makeItem` use `textContent` for the tool’s name?", 
      options:[
-      {t:"It is the only way in JavaScript to write any words on a page", why:"There are others, such as `innerHTML`. That one is risky for typed text."},
-      {t:"It makes the name bold, because the name is inside a heading", why:"The `<h3>` element does that, not `textContent`."},
-      {t:"It checks the spelling of the name before the name is shown to other people", why:"It checks nothing. It shows the characters as they are."},
-      {t:"It shows typed text as text, even if somebody types something like HTML", ok:true, why:"With `<b>Saw</b>` you see the letters. Nothing that people type can become part of the page’s code."}
+      {t:"It is the only way in JavaScript to write any words on a page", why:"There are other ways, such as `innerHTML`. That one is risky for text that people type."},
+      {t:"It makes the name bold, because the name is inside a heading", why:"The name is bold because of the `<h3>` element. `textContent` doesn’t change how the text looks."},
+      {t:"It checks the spelling of the name before the name is shown to other people", why:"`textContent` doesn’t check the spelling. It shows the characters as they are."},
+      {t:"It shows typed text as text, even if somebody types something like HTML", ok:true, why:"If somebody types `<b>Saw</b>`, you see those characters on the page. Text that people type can’t become part of the page’s code."}
      ]},
     {id:"t2u12-l5-x3", type:"spot", after:5, q:"This function should add a book to a list. Tap the line that is wrong.", ask:"is wrong", mono:true, 
      parts:[
       "function addBook(event) {\n  ",
-      {t:"event.preventDefault();", flag:false, why:"This stops the page from loading again."},
+      {t:"event.preventDefault();", flag:false, why:"This line is fine. It stops the page from loading again."},
       "\n  ",
-      {t:"const title = bookTitle.value.trim();", flag:false, why:"It reads the field and removes spaces."},
+      {t:"const title = bookTitle.value.trim();", flag:false, why:"This line reads the field and removes spaces at the start and the end."},
       "\n  ",
       {t:"bookList.textContent = title;", flag:true, 
-       why:"It writes on the page and skips the data. The next `update` would remove it. It should be `books.push({ title: title });`."},
+       why:"This line writes on the page and skips the data, so the next `update` would remove the title. It should be `books.push({ title: title });`."},
       "\n  ",
-      {t:"addForm.reset();", flag:false, why:"It empties the form for the next book."},
+      {t:"addForm.reset();", flag:false, why:"This line empties the form, so you can type the next book."},
       "\n  ",
-      {t:"update();", flag:false, why:"It draws everything again."},
+      {t:"update();", flag:false, why:"This line draws the whole list again."},
       "\n}"
      ]},
     {id:"t2u12-l5-x4", type:"mcq", after:5, q:"You type “Saw” and press Enter. The page blinks, and the list is empty again. What is missing?", 
      options:[
-      {t:"`addForm.reset()`, because the form still has the old text in it", why:"Then “Saw” would stay in the field. The list would be fine."},
-      {t:"`event.preventDefault()`, because the browser has loaded the page again", ok:true, why:"Without it, the browser sends the form and loads the page again. The list starts empty."},
-      {t:"`required`, because the browser needs to know that the field is important", why:"`required` only stops an empty field."},
-      {t:"A second button for people who use the Enter key and not the mouse", why:"Enter already sends the form. That’s why the page blinked."}
+      {t:"`addForm.reset()`, because the form still has the old text in it", why:"If only this line were missing, “Saw” would stay in the field, and the list would be fine."},
+      {t:"`event.preventDefault()`, because the browser has loaded the page again", ok:true, why:"Without this line, the browser sends the form and loads the page again, so the list starts empty."},
+      {t:"`required`, because the browser needs to know that the field is important", why:"`required` only stops people from sending an empty field, and you typed “Saw”."},
+      {t:"A second button for people who use the Enter key and not the mouse", why:"The Enter key already sends the form. You can tell because the page blinked."}
      ]},
     {id:"t2u12-l5-x5", type:"match", after:7, q:"Match the code with what it does.", 
      pairs:[
-      ["`document.createElement(\"p\")`", "Makes a paragraph that isn’t on the page yet", "It appears only after `append`."],
-      ["`item.append(name)`", "Puts one element inside another", "Then both are shown together."],
-      ["`new Option(\"Saw\", 2)`", "Makes one line for a drop-down list", "People see “Saw”, and the code gets `\"2\"`."],
-      ["`addForm.reset()`", "Empties the fields of a form", "It is ready for the next entry."]
+      ["`document.createElement(\"p\")`", "Makes a paragraph that isn’t on the page yet", "You can’t see the new paragraph until you add it to the page with `append`."],
+      ["`item.append(name)`", "Puts one element inside another", "The element `name` is now inside `item`, so the page shows them together."],
+      ["`new Option(\"Saw\", 2)`", "Makes one line for a drop-down list", "People see “Saw” in the list, and the code gets `\"2\"`."],
+      ["`addForm.reset()`", "Empties the fields of a form", "After this, the person can type the next entry."]
      ]},
     {id:"t2u12-l5-x6", type:"mcq", after:7, q:"`toolChoice.value` is `\"0\"`. Which tool does `tools[Number(toolChoice.value)]` give?", 
      options:[
-      {t:"The first tool in the list `tools`, because positions start at 0", ok:true, why:"Positions in an array start at 0."},
-      {t:"No tool at all, because 0 means that nothing was chosen", why:"“Nothing chosen” is empty text here, not 0. Position 0 is a real tool."},
+      {t:"The first tool in the list `tools`, because positions start at 0", ok:true, why:"Positions in an array start at 0, so 0 means the first tool."},
+      {t:"No tool at all, because 0 means that nothing was chosen", why:"When nobody has chosen a tool, the value here is empty text. Position 0 is a real tool."},
       {t:"The last tool in the list, because the list starts again from the end", why:"JavaScript doesn’t count from the end here. The last position is `tools.length - 1`."},
-      {t:"The tool that is at the top of the list on the screen", why:"Be careful: late tools move up on the screen, but not in `tools`."}
+      {t:"The tool that is at the top of the list on the screen", why:"Be careful, because the order can be different. Late tools move up on the screen, but not in `tools`."}
      ]},
-    {id:"t2u12-l5-x7", type:"code", after:7, q:"Type the line that connects the lending form with the function `lendTool`.", lang:"js", code:"lendForm.addEventListener(\"submit\", lendTool);", why:"`\"submit\"` works for the button and for Enter. You give the function’s name, without parentheses.", 
+    {id:"t2u12-l5-x7", type:"code", after:7, q:"Type the line that connects the lending form with the function `lendTool`.", lang:"js", code:"lendForm.addEventListener(\"submit\", lendTool);", why:"`\"submit\"` works for the button and for the Enter key. You write the function’s name without parentheses.", 
      wrongs:[
-      {v:"lendForm.addEventListener(\"submit\", lendTool());", why:"With `()` the function runs at once. Give only its name."},
-      {v:"lendForm.addEventListener(\"click\", lendTool);", why:"`\"click\"` runs at every click inside the form, also when someone only taps a field."}
+      {v:"lendForm.addEventListener(\"submit\", lendTool());", why:"With `()`, the function runs at once. Write only its name."},
+      {v:"lendForm.addEventListener(\"click\", lendTool);", why:"`\"click\"` runs the function at every click inside the form, even when someone only taps a field."}
      ]}
    ], 
    apply:{intro:"Make the first feature of your own app work.", 
@@ -1345,51 +1345,51 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l6-x1", type:"match", after:4, q:"Match the code with the result.", 
      pairs:[
-      ["`JSON.stringify([1, 2])`", "The text `[1,2]`", "A list becomes text."],
-      ["`JSON.parse(\"[1,2]\")`", "A list with two numbers", "Text becomes a list."],
-      ["`localStorage.getItem(\"nothing-here\")`", "`null`", "There is no box with this name."],
-      ["`null || \"[]\"`", "The text `[]`", "`null` counts as false, so you get the part after `||`."]
+      ["`JSON.stringify([1, 2])`", "The text `[1,2]`", "`JSON.stringify` turns the list into text."],
+      ["`JSON.parse(\"[1,2]\")`", "A list with two numbers", "`JSON.parse` turns the text back into a list."],
+      ["`localStorage.getItem(\"nothing-here\")`", "`null`", "There’s no box with this name, so you get `null`."],
+      ["`null || \"[]\"`", "The text `[]`", "`null` counts as false, so JavaScript gives you the part after `||`."]
      ]},
     {id:"t2u12-l6-x2", type:"mcq", after:1, 
      q:"You have two apps at `your-username.github.io/recipes/` and `your-username.github.io/runs/`. Both use the key `\"list\"`. What happens?", 
      options:[
-      {t:"Nothing bad, because the two apps are in two different folders", why:"The drawer belongs to `your-username.github.io`. Folders don’t matter."},
-      {t:"The browser asks which of the two lists should be shown", why:"The browser asks nothing. It writes over the text."},
-      {t:"Each app writes its own list over the list of the other app", ok:true, why:"They share one drawer and one box. The keys should be `\"recipes\"` and `\"runs\"`."},
-      {t:"GitHub refuses to publish the second app with the same key", why:"GitHub doesn’t look at keys. This happens in the visitor’s browser."}
+      {t:"Nothing bad, because the two apps are in two different folders", why:"The drawer belongs to the whole address `your-username.github.io`, so different folders don’t help."},
+      {t:"The browser asks which of the two lists should be shown", why:"The browser doesn’t ask. It writes the new text over the old one."},
+      {t:"Each app writes its own list over the list of the other app", ok:true, why:"The two apps share one drawer, and with the same key they also share one box. Use the keys `\"recipes\"` and `\"runs\"`."},
+      {t:"GitHub refuses to publish the second app with the same key", why:"GitHub doesn’t check your keys. The lists are saved in the visitor’s browser."}
      ]},
     {id:"t2u12-l6-x3", type:"order", after:4, q:"The page of the tool library opens on Tuesday. Put the steps in order.", 
      items:[
-      {t:"`getItem` reads the text in the drawer", why:"First the app needs the saved text."},
-      {t:"`JSON.parse` turns the text into a list", why:"Now it is an array of objects again."},
-      {t:"The list goes into `tools`", why:"`tools = load();`"},
-      {t:"`showList` and `showChoices` draw the page", why:"They draw what is in `tools`, so they come last."}
+      {t:"`getItem` reads the text in the drawer", why:"The app can’t do anything until it has the saved text."},
+      {t:"`JSON.parse` turns the text into a list", why:"After this step, the app has an array of objects again."},
+      {t:"The list goes into `tools`", why:"The line `tools = load();` does this, so the rest of the code can use the list."},
+      {t:"`showList` and `showChoices` draw the page", why:"Both functions draw what is in `tools`, so they have to come last."}
      ]},
     {id:"t2u12-l6-x4", type:"mcq", after:5, q:"The drawer is full. What does the person see after “Add tool”, with our code?", 
      options:[
-      {t:"The tool in the list, and a message that it couldn’t be saved", ok:true, why:"`setItem` stops with an error, `catch` returns `false`, and `update` tells the person and suggests a backup."},
-      {t:"A blank page, because an error always stops the whole app", why:"`catch` handles this error, so the app goes on."},
-      {t:"“Added Saw.” and nothing else, because the error is hidden from everyone", why:"That would be the worst case. Our `update` looks at the answer of `save`."},
-      {t:"The list without the new tool, because adding is undone after an error", why:"The tool is in `tools` already. Only the saving failed."}
+      {t:"The tool in the list, and a message that it couldn’t be saved", ok:true, why:"`setItem` stops with an error, and `catch` returns `false`. Then `update` tells the person and suggests a backup."},
+      {t:"A blank page, because an error always stops the whole app", why:"Our code handles this error with `catch`, so the app goes on."},
+      {t:"“Added Saw.” and nothing else, because the error is hidden from everyone", why:"The person would believe that the tool was saved, and that would be the worst case. Our `update` looks at the answer of `save`."},
+      {t:"The list without the new tool, because adding is undone after an error", why:"The tool is already in `tools`, and it stays there. Only the saving failed."}
      ]},
     {id:"t2u12-l6-x5", type:"sort", after:8, q:"Is the list still there?", 
      buckets:["Still there", "Gone or not there"], 
      items:[
-      {t:"You restart the phone", b:0, why:"The text is stored on the device."},
-      {t:"You open the app in another browser on the same laptop", b:1, why:"Each browser has its own cabinet."},
-      {t:"You publish a new version of `style.css`", b:0, why:"New files don’t touch the drawer."},
-      {t:"You delete all browser data", b:1, why:"This empties the drawers."},
-      {t:"You close the tab and come back in an hour", b:0, why:"Closing a normal tab changes nothing."},
-      {t:"You made the list in a private tab and closed it", b:1, why:"The drawer of a private tab is thrown away."}
+      {t:"You restart the phone", b:0, why:"The phone stores the text on the device, so a restart doesn’t delete it."},
+      {t:"You open the app in another browser on the same laptop", b:1, why:"Each browser has its own cabinet, so the other one doesn’t know your list."},
+      {t:"You publish a new version of `style.css`", b:0, why:"A new version changes the files of the app, but not the data in the drawer."},
+      {t:"You delete all browser data", b:1, why:"When you delete all browser data, you empty the drawers too."},
+      {t:"You close the tab and come back in an hour", b:0, why:"The drawer keeps your list when you close a normal tab."},
+      {t:"You made the list in a private tab and closed it", b:1, why:"The browser throws away the drawer of a private tab when you close it."}
      ]},
     {id:"t2u12-l6-x6", type:"spot", after:4, q:"Someone wrote this function to save a list of runs. Tap the part that is wrong.", ask:"is wrong", mono:true, 
      parts:[
       "function save() {\n  ",
-      {t:"try {", flag:false, why:"Saving can fail, so `try` is right."},
+      {t:"try {", flag:false, why:"Saving can fail, so it’s right to put it in `try`."},
       "\n    ",
-      {t:"localStorage.setItem(\"runs\", runs);", flag:true, why:"The drawer holds only text. It must be `JSON.stringify(runs)`."},
+      {t:"localStorage.setItem(\"runs\", runs);", flag:true, why:"The drawer can only hold text, so the list must be changed to text first with `JSON.stringify(runs)`."},
       "\n    ",
-      {t:"return true;", flag:false, why:"This runs only if saving worked."},
+      {t:"return true;", flag:false, why:"The code only gets to this line if saving worked."},
       "\n  } ",
       {t:"catch (error) {", flag:false, why:"This block runs if something in `try` stopped with an error."},
       "\n    return false;\n  }\n}"
@@ -1576,49 +1576,49 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l7-x1", type:"mcq", after:2, q:"A field has `required`. Someone types two spaces and sends the form. What does the browser do?", 
      options:[
-      {t:"It sends the form, because for the browser the field isn’t empty", ok:true, why:"Two spaces are something. Your own check must use `trim()` first."},
-      {t:"It shows “Please fill out this field” and stops the form", why:"It does that only if the field is completely empty."},
-      {t:"It removes the spaces and then says that the field is empty", why:"The browser doesn’t do this for a text field."},
-      {t:"It sends the form, but it writes a warning in the Console", why:"There is no warning. It looks like a normal entry."}
+      {t:"It sends the form, because for the browser the field isn’t empty", ok:true, why:"For the browser, two spaces are also text. That’s why your own check must use `trim()` first."},
+      {t:"It shows “Please fill out this field” and stops the form", why:"The browser only stops the form if the field is completely empty."},
+      {t:"It removes the spaces and then says that the field is empty", why:"The browser doesn’t remove spaces from a text field."},
+      {t:"It sends the form, but it writes a warning in the Console", why:"The browser doesn’t write a warning, because the two spaces look like a normal entry."}
      ]},
     {id:"t2u12-l7-x2", type:"match", after:4, q:"Match each bad message with a kind one.", 
      pairs:[
-      ["Date invalid", "Please choose the day of your run.", "It says what to do."],
-      ["Error: duplicate", "“Lentil soup” is already here. Give this one another name, such as “Lentil soup 2”.", "It names the problem and suggests a repair."],
-      ["NaN", "Please type the minutes as a number, such as 25.", "An example shows the right form."],
-      ["File error", "This isn’t a recipe backup. Your recipes haven’t changed.", "It also says that nothing was lost."]
+      ["Date invalid", "Please choose the day of your run.", "The new message tells the person what to do."],
+      ["Error: duplicate", "“Lentil soup” is already here. Give this one another name, such as “Lentil soup 2”.", "The new message names the problem and suggests a way to fix it."],
+      ["NaN", "Please type the minutes as a number, such as 25.", "The example shows the person how to type the minutes."],
+      ["File error", "This isn’t a recipe backup. Your recipes haven’t changed.", "The new message also says that no recipes were lost."]
      ]},
     {id:"t2u12-l7-x3", type:"mcq", after:3, q:"What does `checkName(\"SAW\", tools)` return if “Saw” is in the list?", 
      options:[
-      {t:"`true`, because the name was found in the list", why:"The checks don’t give `true` or `false`. They give a message or empty text."},
-      {t:"`\"\"`, because capital letters make it a different name", why:"Both names are changed to small letters first, so they are the same."},
-      {t:"A message which says that “Saw” is already in the list", ok:true, why:"The function compares the names in small letters and returns the message."},
-      {t:"`null`, because there is a problem with this name", why:"`null` is the answer of `readList`, not of `checkName`."}
+      {t:"`true`, because the name was found in the list", why:"`checkName` doesn’t give `true` or `false`. It returns a message or empty text."},
+      {t:"`\"\"`, because capital letters make it a different name", why:"The function changes both names to small letters first, so they’re the same."},
+      {t:"A message which says that “Saw” is already in the list", ok:true, why:"In small letters, both names are “saw”. The function finds the name in the list and returns the message."},
+      {t:"`null`, because there is a problem with this name", why:"`readList` can give `null`, but `checkName` never does."}
      ]},
     {id:"t2u12-l7-x4", type:"sort", after:5, q:"Someone opens these files as a tool library backup. What does `readList` give?", 
      buckets:["A list", "`null`"], 
      items:[
-      {t:"`[]`", b:0, why:"An empty list is a real list."},
-      {t:"`eggs, milk`", b:1, why:"This isn’t JSON. `JSON.parse` stops with an error."},
-      {t:"`[{\"name\":\"Saw\",\"borrower\":\"\",\"due\":\"\"}]`", b:0, why:"One tool on the shelf, with all three parts."},
-      {t:"`[{\"song\":\"Blue\"}]`", b:1, why:"It is a list, but its item isn’t a tool. `every` gives `false`."},
-      {t:"`{\"name\":\"Saw\"}`", b:1, why:"This is one object, not a list."}
+      {t:"`[]`", b:0, why:"An empty list is still a list, so `readList` accepts it."},
+      {t:"`eggs, milk`", b:1, why:"This text isn’t JSON, so `JSON.parse` stops with an error."},
+      {t:"`[{\"name\":\"Saw\",\"borrower\":\"\",\"due\":\"\"}]`", b:0, why:"The list has one tool on the shelf, and the tool has all three parts."},
+      {t:"`[{\"song\":\"Blue\"}]`", b:1, why:"This is a list, but the item in it isn’t a tool, so `every` gives `false`."},
+      {t:"`{\"name\":\"Saw\"}`", b:1, why:"The file has one object in it, but no list around it."}
      ]},
     {id:"t2u12-l7-x5", type:"order", after:6, q:"You open a backup file. Put the steps in order.", 
      items:[
-      {t:"You choose a file", why:"The `change` event of the field starts everything."},
-      {t:"The app reads the text in the file", why:"`await file.text()` waits until this is done."},
-      {t:"`readList` checks every item", why:"Nothing is used before it is checked."},
-      {t:"The app asks if it may replace the list", why:"The old list would be lost, so the person decides."},
-      {t:"The new list is shown and saved", why:"`tools = list`, and then `update`."}
+      {t:"You choose a file", why:"When you choose a file, the `change` event of the field starts the code."},
+      {t:"The app reads the text in the file", why:"The code waits at `await file.text()` until the whole file has been read."},
+      {t:"`readList` checks every item", why:"The app checks the items before it uses any of them."},
+      {t:"The app asks if it may replace the list", why:"The old list would be lost, so the app lets the person decide."},
+      {t:"The new list is shown and saved", why:"The code sets `tools = list` and then calls `update`."}
      ]},
     {id:"t2u12-l7-x6", type:"mcq", after:7, 
      q:"You changed a rule, and one test says: “FAIL: on the day it’s due: not overdue. Expected false, but got true.” What do you do first?", 
      options:[
-      {t:"Change `false` to `true` in the test, so that all the tests pass again", why:"Then the test says that the wrong rule is right. People would see red one day too early."},
-      {t:"Delete this test, because the other tests all pass without a problem", why:"The test has just done its job: it found a mistake."},
-      {t:"Look at the rule in `rules.js`: is it right on the due date itself?", ok:true, why:"The message tells you where to look. Probably `<` became `<=`."},
-      {t:"Reload the page some times, because tests sometimes fail for no reason", why:"These tests always give the same result for the same code."}
+      {t:"Change `false` to `true` in the test, so that all the tests pass again", why:"Then the test would accept a wrong rule, and people would see red one day too early."},
+      {t:"Delete this test, because the other tests all pass without a problem", why:"This test has just found a mistake for you, so keep it."},
+      {t:"Look at the rule in `rules.js`: is it right on the due date itself?", ok:true, why:"The message tells you where to look. Probably `<` became `<=` when you changed the rule."},
+      {t:"Reload the page some times, because tests sometimes fail for no reason", why:"These tests always give the same result for the same code, so reloading won’t help."}
      ]},
     {id:"t2u12-l7-x7", type:"explain", after:4, 
      q:"A form says “Invalid name!” when someone types the name Zoë O’Neil. Explain what is wrong with the check and with the message.", size:"2–4 sentences", 
@@ -1804,49 +1804,49 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l8-x1", type:"mcq", after:0, q:"Your phone has no signal. Before this lesson, why couldn’t you see the list?", 
      options:[
-      {t:"The list was deleted when the connection stopped", why:"The list was safe in the browser’s drawer."},
-      {t:"The list is on a server that the phone couldn’t reach", why:"There is no server with the list. It is on the phone."},
-      {t:"The files of the app couldn’t be loaded without a connection", ok:true, why:"Without `index.html` and `app.js`, nothing can read the drawer and show the list."},
-      {t:"The browser hides all saved data while it is offline", why:"Saved data can be read offline, if the page itself opens."}
+      {t:"The list was deleted when the connection stopped", why:"The list was still safe in the browser’s drawer."},
+      {t:"The list is on a server that the phone couldn’t reach", why:"Our app doesn’t keep the list on a server. The list is on the phone."},
+      {t:"The files of the app couldn’t be loaded without a connection", ok:true, why:"The list was on the phone, but without `index.html` and `app.js`, nothing could read the drawer and show it."},
+      {t:"The browser hides all saved data while it is offline", why:"A browser can read saved data offline, as long as the page itself opens."}
      ]},
     {id:"t2u12-l8-x2", type:"match", after:3, q:"Match the line in the manifest with what a person sees.", 
      pairs:[
-      ["`\"short_name\": \"Tools\"`", "The word under the icon", "It should be short, or the phone cuts it."],
-      ["`\"display\": \"standalone\"`", "No address bar at the top", "The app looks like other apps."],
-      ["`\"purpose\": \"maskable\"`", "An icon that fits in a circle", "The phone may cut the edges."],
-      ["`\"start_url\": \"./\"`", "The tool list, right after the tap", "The app starts in its own folder."]
+      ["`\"short_name\": \"Tools\"`", "The word under the icon", "Choose a short word, or the phone will cut it off."],
+      ["`\"display\": \"standalone\"`", "No address bar at the top", "Without the address bar, the app looks like the other apps on the phone."],
+      ["`\"purpose\": \"maskable\"`", "An icon that fits in a circle", "The phone may cut the edges of this icon to make it round."],
+      ["`\"start_url\": \"./\"`", "The tool list, right after the tap", "The app starts in its own folder, where the page with the list is."]
      ]},
     {id:"t2u12-l8-x3", type:"order", after:5, q:"The app is opened offline, a day after the first visit. Put the steps in order.", 
      items:[
-      {t:"The browser asks for the page of the app", why:"Someone tapped the icon."},
-      {t:"The service worker tries the network", why:"Our helper always tries this first."},
-      {t:"`fetch` stops with an error", why:"There is no connection."},
-      {t:"`catch` takes the copy from the box", why:"The copy was saved at an earlier visit."},
-      {t:"The page opens and reads the list from the drawer", why:"Now `app.js` runs, and `localStorage` works offline."}
+      {t:"The browser asks for the page of the app", why:"Someone tapped the icon, so the browser needs the page."},
+      {t:"The service worker tries the network", why:"Our service worker always tries the network before it looks for a copy."},
+      {t:"`fetch` stops with an error", why:"The phone has no connection, so `fetch` can’t get the page."},
+      {t:"`catch` takes the copy from the box", why:"The copy was saved during an earlier visit."},
+      {t:"The page opens and reads the list from the drawer", why:"Now `app.js` can run, and `localStorage` works offline too."}
      ]},
     {id:"t2u12-l8-x4", type:"mcq", after:4, q:"`FILES` contains `\"styles.css\"`, but the file is called `style.css`. What happens at the first visit?", 
      options:[
-      {t:"All files are saved except the stylesheet, so the app looks plain offline", why:"It would be nice, but `addAll` works only if every file is found."},
-      {t:"The browser notices the small typo and saves `style.css` in its place", why:"Computers don’t guess file names."},
-      {t:"The app stops working, also when there is a connection", why:"Online, the page loads its files as usual. Only the offline part is missing."},
-      {t:"No file at all is saved, and the app doesn’t open without a connection", ok:true, why:"`addAll` is all or nothing. Correct the name, and visit again."}
+      {t:"All files are saved except the stylesheet, so the app looks plain offline", why:"That would be nice, but `addAll` only works if every file is found."},
+      {t:"The browser notices the small typo and saves `style.css` in its place", why:"A browser doesn’t guess file names, so it won’t see what you meant."},
+      {t:"The app stops working, also when there is a connection", why:"With a connection, the page loads its files as usual. Only the offline part is missing."},
+      {t:"No file at all is saved, and the app doesn’t open without a connection", ok:true, why:"If one file is missing, `addAll` doesn’t save any of them. Correct the name and visit the page again."}
      ]},
     {id:"t2u12-l8-x5", type:"sort", after:5, q:"Where is it stored: in the drawer (`localStorage`) or in the box for files (the cache)?", 
      buckets:["The drawer", "The box for files"], 
      items:[
-      {t:"The name of the person who has the ladder", b:0, why:"This is data that somebody typed."},
-      {t:"`rules.js`", b:1, why:"This is a file of the app."},
-      {t:"The picture `icon-192.png`", b:1, why:"It is in the list `FILES`."},
-      {t:"The date when the saw is due back", b:0, why:"This is data that somebody typed."},
-      {t:"`style.css`", b:1, why:"It is a file of the app, the same for everyone."}
+      {t:"The name of the person who has the ladder", b:0, why:"Somebody typed this name into the app, so it’s data."},
+      {t:"`rules.js`", b:1, why:"`rules.js` is one of the files that the app is made of."},
+      {t:"The picture `icon-192.png`", b:1, why:"The app needs this picture, so it’s in the list `FILES`."},
+      {t:"The date when the saw is due back", b:0, why:"Somebody typed this date into the app, so it’s data."},
+      {t:"`style.css`", b:1, why:"This file is a part of the app, and it’s the same for everyone."}
      ]},
     {id:"t2u12-l8-x6", type:"mcq", after:8, 
      q:"You change a color in `style.css` and publish it. Then someone opens the app with a good connection. What does this person see, with our service worker?", 
      options:[
-      {t:"The new color, because the helper always asks the network first", ok:true, why:"The helper asks the network first, and puts the new file into the box too."},
-      {t:"The old color until the app is deleted and installed again", why:"This can happen with “box first”. We ask the network first."},
-      {t:"The old color until you change the name of the box in `sw.js`", why:"Other recipes need this step. Ours doesn’t."},
-      {t:"No colors at all, because the copy doesn’t match the new file", why:"The app never compares them. It uses the new file."}
+      {t:"The new color, because the helper always asks the network first", ok:true, why:"The service worker asks the network first, so this person gets the new file. It also puts the new file into the box."},
+      {t:"The old color until the app is deleted and installed again", why:"This can happen if a service worker looks in the box first. Ours asks the network first."},
+      {t:"The old color until you change the name of the box in `sw.js`", why:"Some other service workers need this step, but ours doesn’t."},
+      {t:"No colors at all, because the copy doesn’t match the new file", why:"The app never compares the two files. It uses the new one."}
      ]},
     {id:"t2u12-l8-x7", type:"explain", after:5, q:"Explain to someone who doesn’t write code how the app can open without a connection.", size:"2–3 sentences", 
      model:"When you open the app for the first time, it puts a copy of its own pages on your phone. The next time, a small helper looks for the newest version on the internet. If there is no connection, it gives you the copy, and your list is on the phone anyway.", 
@@ -2008,56 +2008,56 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    try:[
     {id:"t2u12-l9-x1", type:"mcq", after:1, q:"Your recipe app has a button “New recipe”. Which task is best for a test?", 
      options:[
-      {t:"Please tap the button “New recipe” and fill in the three fields below it", why:"This tells the person exactly what to do. You learn nothing about the button."},
-      {t:"A friend has just told you how to make a good soup. Keep it for later.", ok:true, why:"It is a real situation, and it doesn’t use the words on the screen."},
-      {t:"Please look at the app and tell me honestly if you like how it looks", why:"This asks for an opinion. Friends are polite."},
-      {t:"How would you improve the button at the top of my recipe app?", why:"This asks the person to be a designer. Watch what they do first."}
+      {t:"Please tap the button “New recipe” and fill in the three fields below it", why:"You’re telling the person what to do step by step, so you won’t learn if they would find the button."},
+      {t:"A friend has just told you how to make a good soup. Keep it for later.", ok:true, why:"The person can imagine this situation, and the task doesn’t use the words on the screen."},
+      {t:"Please look at the app and tell me honestly if you like how it looks", why:"You’re asking for an opinion, and friends are often too polite to tell you about problems."},
+      {t:"How would you improve the button at the top of my recipe app?", why:"This question turns the person into a designer. Watch what they do first."}
      ]},
     {id:"t2u12-l9-x2", type:"sort", after:3, q:"Which lines are useful notes, and which are opinions?", 
      buckets:["A note", "An opinion"], 
      items:[
-      {t:"Taps the title three times. Nothing happens.", b:0, why:"You saw this. The title seems to look like a button."},
-      {t:"This tester is not good with phones.", b:1, why:"This judges the person. It also hides the app’s problem."},
-      {t:"“Is it saved now?”", b:0, why:"These are the person’s own words. A message is probably missing."},
-      {t:"The tester loved it!", b:1, why:"What did the tester do or say? “Loved” is your explanation."},
-      {t:"Task 2: finished after 40 seconds, one wrong tap", b:0, why:"You can compare this with the next person."}
+      {t:"Taps the title three times. Nothing happens.", b:0, why:"You saw this happen. The title seems to look like a button."},
+      {t:"This tester is not good with phones.", b:1, why:"This line judges the person, and it hides the problem in the app."},
+      {t:"“Is it saved now?”", b:0, why:"You wrote down the person’s own words. A message is probably missing."},
+      {t:"The tester loved it!", b:1, why:"“Loved” is your explanation. Write down what the tester did or said."},
+      {t:"Task 2: finished after 40 seconds, one wrong tap", b:0, why:"You measured this, so you can compare it with the next person."}
      ]},
     {id:"t2u12-l9-x3", type:"mcq", after:2, q:"During the test, the tester asks, “Should I press Enter now?” What do you say?", 
      options:[
-      {t:"“Yes, exactly, and after that you only need to choose the date.”", why:"Now you are the instructions. You won’t learn if the app is clear without you."},
-      {t:"“No, that’s wrong, please think about it a little more.”", why:"This judges the person, and it still helps. People may feel that they are being tested."},
-      {t:"“Good question. What would you do if I weren’t sitting here?”", ok:true, why:"It is friendly, and the tester decides alone. You see what a user at home would do."},
-      {t:"Nothing at all, and you look out of the window until the test goes on", why:"Being quiet is right while a person works. But a direct question needs a kind answer."}
+      {t:"“Yes, exactly, and after that you only need to choose the date.”", why:"Now you’re giving the instructions, and you won’t learn if the app is clear without you."},
+      {t:"“No, that’s wrong, please think about it a little more.”", why:"You’re judging the person and helping at the same time. People may feel that they are being tested."},
+      {t:"“Good question. What would you do if I weren’t sitting here?”", ok:true, why:"You’re friendly, and the tester still decides alone. So you see what a user at home would do."},
+      {t:"Nothing at all, and you look out of the window until the test goes on", why:"It’s right to be quiet while a person works, but a direct question needs a kind answer."}
      ]},
     {id:"t2u12-l9-x4", type:"sort", after:5, q:"Tests of a study log gave these results. Must fix, or later?", 
      buckets:["Must fix", "Later or never"], 
      items:[
-      {t:"The total for the week counts Sunday twice", b:0, why:"The app gives a wrong answer to its main question."},
-      {t:"One person wants a rounder font", b:1, why:"It is taste. It stopped nobody."},
-      {t:"Two people couldn’t find how to save", b:0, why:"They couldn’t do the job."},
-      {t:"Someone suggests a version for smart watches", b:1, why:"It is a big new idea. Put it on the later list."},
-      {t:"With a screen reader, the date field has no name", b:0, why:"For some people, the app can’t be used at all."}
+      {t:"The total for the week counts Sunday twice", b:0, why:"The total for the week is the main thing people want to know, and the app gets it wrong."},
+      {t:"One person wants a rounder font", b:1, why:"A rounder font is a matter of taste, and the old one didn’t stop anybody."},
+      {t:"Two people couldn’t find how to save", b:0, why:"These two people couldn’t do what the app is made for."},
+      {t:"Someone suggests a version for smart watches", b:1, why:"A version for watches is a big new idea, so put it on the later list."},
+      {t:"With a screen reader, the date field has no name", b:0, why:"Some people can’t use the app at all if they don’t know what this field is for."}
      ]},
     {id:"t2u12-l9-x5", type:"mcq", after:6, q:"What does `matches(tool, \"\")` give, and what does it mean for the list?", 
      options:[
-      {t:"`true`, so all tools are shown when the search field is empty", ok:true, why:"Empty text is inside every text. So nothing is hidden until someone types."},
-      {t:"`false`, so the list is empty until someone types a name", why:"`includes(\"\")` is always `true`."},
-      {t:"An error, because a search needs at least one letter to work", why:"It works with empty text, and the tests check it."},
-      {t:"`null`, so the app shows a message that asks for a word", why:"`matches` only gives `true` or `false`."}
+      {t:"`true`, so all tools are shown when the search field is empty", ok:true, why:"Every text contains the empty text, so the app doesn’t hide any tools until someone types."},
+      {t:"`false`, so the list is empty until someone types a name", why:"`includes(\"\")` is always `true`, so an empty search field doesn’t hide anything."},
+      {t:"An error, because a search needs at least one letter to work", why:"The search also works with empty text, and the tests check this."},
+      {t:"`null`, so the app shows a message that asks for a word", why:"`matches` can only give `true` or `false`."}
      ]},
     {id:"t2u12-l9-x6", type:"spot", after:2, q:"A learner reads this text to a tester. Tap the parts that should be removed.", ask:"should go", 
      parts:[
-      {t:"Thanks for helping me.", flag:false, why:"A kind start."},
+      {t:"Thanks for helping me.", flag:false, why:"It’s kind to start with a thank-you."},
       " ",
-      {t:"It’s really easy, my little brother did it in a minute.", flag:true, why:"If the tester has a problem now, they feel stupid and may hide it."},
+      {t:"It’s really easy, my little brother did it in a minute.", flag:true, why:"If the tester has a problem now, they’ll feel stupid and may hide it."},
       " ",
-      {t:"I’m testing the app, not you.", flag:false, why:"This helps people to relax."},
+      {t:"I’m testing the app, not you.", flag:false, why:"This sentence helps people relax."},
       " ",
-      {t:"The green button at the bottom adds a book.", flag:true, why:"This is a tour. You wanted to see if they find the button."},
+      {t:"The green button at the bottom adds a book.", flag:true, why:"You’re giving a tour here, but you wanted to see if they find the button themselves."},
       " ",
-      {t:"Please say aloud what you’re thinking.", flag:false, why:"This helps you to understand what they do."},
+      {t:"Please say aloud what you’re thinking.", flag:false, why:"When people think aloud, you can understand what they do."},
       " ",
-      {t:"You can stop at any time.", flag:false, why:"This is fair, and it’s true."}
+      {t:"You can stop at any time.", flag:false, why:"It’s fair to tell people this, and it’s true."}
      ]},
     {id:"t2u12-l9-x7", type:"explain", after:0, 
      q:"Suppose a friend says, “I tested my app for two hours, and I didn’t find any problems. I don’t need other people.” What do you answer?", size:"2–4 sentences", 
@@ -2221,53 +2221,53 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {id:"t2u12-l10-x1", type:"sort", after:1, q:"Which of these may be in a public repository?", 
      buckets:["Fine", "Keep it out"], 
      items:[
-      {t:"`tests.html`", b:0, why:"It contains only sample names and does no harm."},
-      {t:"`tool-library-2026-12-22.json` with the names of real people", b:1, why:"This is personal data, and everyone could read it."},
-      {t:"The icons that you made", b:0, why:"The app needs them."},
-      {t:"A screenshot with sample tools and names", b:0, why:"It helps visitors and shows nobody’s data."},
-      {t:"A screenshot of a list with real names", b:1, why:"A picture of personal data is also personal data."},
-      {t:"A text file with your GitHub password", b:1, why:"Never. If it happened, change the password at once."}
+      {t:"`tests.html`", b:0, why:"The file contains only sample names, so it doesn’t harm anyone."},
+      {t:"`tool-library-2026-12-22.json` with the names of real people", b:1, why:"The names are personal data, and everyone could read them in a public repository."},
+      {t:"The icons that you made", b:0, why:"The app needs its icons, and you made them yourself."},
+      {t:"A screenshot with sample tools and names", b:0, why:"The picture helps visitors, and it doesn’t show anybody’s real data."},
+      {t:"A screenshot of a list with real names", b:1, why:"The names are still personal data when they’re in a picture."},
+      {t:"A text file with your GitHub password", b:1, why:"Never put a password in a repository. If it ever happens, change the password at once."}
      ]},
     {id:"t2u12-l10-x2", type:"mcq", after:3, q:"Why does the README have a part “What it doesn’t do”?", 
      options:[
-      {t:"To say sorry to the visitors for a project that isn’t finished yet", why:"The app is finished for its job. The list isn’t an excuse."},
-      {t:"So that visitors know at once if the app fits what they need", ok:true, why:"Someone who needs accounts can look for another app, and nobody is disappointed later."},
-      {t:"GitHub publishes a project only if this part is in the README file", why:"GitHub doesn’t check what a README says."},
-      {t:"To show other developers which work they still have to do for you", why:"Nobody has to. Ideas for later have their own part."}
+      {t:"To say sorry to the visitors for a project that isn’t finished yet", why:"The app already does its one job, so you don’t have to say sorry for anything."},
+      {t:"So that visitors know at once if the app fits what they need", ok:true, why:"Someone who needs accounts can look for another app right away, and nobody is disappointed later."},
+      {t:"GitHub publishes a project only if this part is in the README file", why:"GitHub publishes your project without checking what the README says."},
+      {t:"To show other developers which work they still have to do for you", why:"Other developers don’t have to do anything for you. Your ideas for later have their own part in the README."}
      ]},
     {id:"t2u12-l10-x3", type:"mcq", after:6, q:"Your study log has five wishes for version 2. Its job: “How many minutes did I study this week?” Which wish comes first?", 
      options:[
-      {t:"A dark design, which one friend finds more beautiful", why:"This is taste, and it doesn’t change the answer."},
-      {t:"Correcting a session with a typo, which three people asked for", ok:true, why:"A wrong entry makes the total wrong, and it happens often."},
-      {t:"Accounts, so that people can study together in groups", why:"This needs a server and security skills, and it is another app."},
-      {t:"All five of them, because users don’t like to wait for a long time", why:"Then nothing is finished for a long time. Choose one."}
+      {t:"A dark design, which one friend finds more beautiful", why:"A dark design is a matter of taste, and the number of minutes stays the same."},
+      {t:"Correcting a session with a typo, which three people asked for", ok:true, why:"One wrong entry makes the total for the week wrong, and this happens often."},
+      {t:"Accounts, so that people can study together in groups", why:"Accounts need a server and security skills, and studying in groups would be a different app."},
+      {t:"All five of them, because users don’t like to wait for a long time", why:"If you start all five, nothing will be finished for a long time. Choose one."}
      ]},
     {id:"t2u12-l10-x4", type:"order", after:7, q:"You add a feature to an app that people already use. Put the steps in order.", 
      items:[
-      {t:"Run the tests: everything passes", why:"You need a safe starting point."},
-      {t:"Ask what could go wrong with the feature", why:"This shapes the code, for example a question before deleting."},
-      {t:"Write the code for this one feature", why:"One feature, start to finish."},
-      {t:"Run the tests again, and try the feature by hand", why:"Tests find old things that broke. Your hands find new problems."},
-      {t:"Publish, and tell people what is new", why:"The README and the message come at the end."}
+      {t:"Run the tests: everything passes", why:"If all tests pass now, you know that you’re starting with an app that works."},
+      {t:"Ask what could go wrong with the feature", why:"The answer changes the code that you write. For example, you may add a question before something is deleted."},
+      {t:"Write the code for this one feature", why:"Work on this one feature from start to finish before you begin another."},
+      {t:"Run the tests again, and try the feature by hand", why:"The tests show you if something old broke. When you try the feature by hand, you find new problems."},
+      {t:"Publish, and tell people what is new", why:"You update the README and write the message at the end, when everything works."}
      ]},
     {id:"t2u12-l10-x5", type:"mcq", after:7, q:"Why does a tool that somebody has get no **Remove** button?", 
      options:[
-      {t:"`filter` can only remove objects that have an empty borrower", why:"`filter` could remove any object. The reason isn’t technical."},
-      {t:"The button would be too close to the Return button on a phone", why:"This could be changed with CSS. The real reason is about the data."},
-      {t:"The app would forget the tool, and also the person who has it", ok:true, why:"The name of the borrower would be deleted with the tool. First return it, then remove it."},
-      {t:"Removing it would also delete the name of this person in the phone’s contacts", why:"The app can’t touch the contacts of the phone."}
+      {t:"`filter` can only remove objects that have an empty borrower", why:"`filter` could remove any object, so the code isn’t the reason."},
+      {t:"The button would be too close to the Return button on a phone", why:"You could move the button with CSS. The real reason is about the data."},
+      {t:"The app would forget the tool, and also the person who has it", ok:true, why:"The app would delete the borrower’s name together with the tool. Return the tool first, and then remove it."},
+      {t:"Removing it would also delete the name of this person in the phone’s contacts", why:"The app can’t get to the contacts in the phone, so it can’t delete anything there."}
      ]},
     {id:"t2u12-l10-x6", type:"spot", after:5, q:"This is a message to a first user. Tap the parts that you would take out or change.", ask:"should change", 
      parts:[
-      {t:"Hi, here is the plant log that we talked about.", flag:false, why:"It says what it is."},
+      {t:"Hi, here is the plant log that we talked about.", flag:false, why:"The reader knows at once what you’re sending."},
       " ",
-      {t:"I worked on it for five weeks and slept very little.", flag:true, why:"This is about you. The reader needs to know what the app does."},
+      {t:"I worked on it for five weeks and slept very little.", flag:true, why:"This sentence is about you. The reader needs to know what the app does."},
       " ",
-      {t:"It shows which plants need water today.", flag:false, why:"This is the one job of the app."},
+      {t:"It shows which plants need water today.", flag:false, why:"The reader learns what the app is for."},
       " ",
-      {t:"It never loses anything.", flag:true, why:"You can’t promise this. The list is in one browser. Say that a backup is a good idea."},
+      {t:"It never loses anything.", flag:true, why:"You can’t promise this, because the list is only in one browser. Say that a backup is a good idea."},
       " ",
-      {t:"What was the last plant that you forgot, and would this have helped?", flag:false, why:"This asks for a real story."}
+      {t:"What was the last plant that you forgot, and would this have helped?", flag:false, why:"This question asks the user for a real story."}
      ]},
     {id:"t2u12-l10-x7", type:"explain", after:8, 
      q:"Suppose a friend who runs a small gym has seen your app. “Great! Can you make one where my members log in, pay, and write down their injuries?” What do you answer?", size:"3–4 sentences", 
@@ -2298,435 +2298,435 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
  bank:[
   {id:"t2u12-q01", lesson:"t2u12-l1", level:1, q:"Which sentence describes a problem, and not a solution?", 
    options:[
-    {t:"We need an app with photos for the choir", why:"This names an app and a feature. Nobody knows yet what goes wrong."},
-    {t:"When I leave choir practice, I can’t remember which songs to learn", ok:true, why:"It has a person, a moment and an obstacle."},
-    {t:"The choir should have a website with a calendar and a login", why:"A website is one possible answer. The problem is missing."},
-    {t:"It would be modern to have the songs on a phone", why:"“Modern” is an opinion. It isn’t something that goes wrong."}
+    {t:"We need an app with photos for the choir", why:"This sentence names an app and a feature, but nobody knows yet what goes wrong."},
+    {t:"When I leave choir practice, I can’t remember which songs to learn", ok:true, why:"This sentence names a person, a moment and an obstacle."},
+    {t:"The choir should have a website with a calendar and a login", why:"A website is one possible answer, but the sentence doesn’t say what the problem is."},
+    {t:"It would be modern to have the songs on a phone", why:"“Modern” is only an opinion. The sentence doesn’t say what goes wrong."}
    ]},
   {id:"t2u12-q02", lesson:"t2u12-l1", level:1, q:"What are the three parts of the problem sentence in this lesson?", 
    options:[
-    {t:"A color, a name and an icon", why:"These belong to the look of an app, much later."},
-    {t:"A person, a moment and an obstacle", ok:true, why:"With these three parts, you can decide what helps."},
-    {t:"An idea, a price and a market", why:"These are parts of a business plan."},
-    {t:"A question, an answer and a test", why:"These are useful words, but not the parts of this sentence."}
+    {t:"A color, a name and an icon", why:"Colors, names and icons belong to the look of an app, and that comes much later."},
+    {t:"A person, a moment and an obstacle", ok:true, why:"When you know who has the problem, when it happens and what is in the way, you can decide what helps."},
+    {t:"An idea, a price and a market", why:"You’d find an idea, a price and a market in a business plan."},
+    {t:"A question, an answer and a test", why:"These words are useful in other places, but they aren’t the parts of this sentence."}
    ]},
   {id:"t2u12-q03", lesson:"t2u12-l1", level:2, q:"You want to help a friend who runs a bakery. Which question is best for the start?", 
    options:[
-    {t:"What went wrong the last time you ordered flour?", ok:true, why:"It asks for a real event, and the answer shows where the obstacle is."},
-    {t:"Would you pay for an app?", why:"People guess, and a friend wants to be kind."},
-    {t:"Don’t you think that ordering by phone is old and slow?", why:"This tells your friend what to think. The answer teaches you nothing."},
-    {t:"Which functions should a perfect bakery app have in your opinion?", why:"Your friend bakes bread and doesn’t design apps. Ask about a normal day."}
+    {t:"What went wrong the last time you ordered flour?", ok:true, why:"Your friend will tell you about something that really happened, and you’ll see where the obstacle is."},
+    {t:"Would you pay for an app?", why:"People can only guess the answer, and a friend wants to be kind to you."},
+    {t:"Don’t you think that ordering by phone is old and slow?", why:"You’re telling your friend what to think, so you won’t learn anything from the answer."},
+    {t:"Which functions should a perfect bakery app have in your opinion?", why:"Your friend bakes bread and doesn’t design apps. Ask about a normal day in the bakery."}
    ]},
   {id:"t2u12-q04", lesson:"t2u12-l1", level:2, q:"For which job is paper better than an app?", 
    options:[
-    {t:"A list of plants that need water on different days, all year", why:"It repeats, and the dates change. An app can work that out."},
-    {t:"Lending books to other people every week", why:"It happens again and again, and dates matter."},
-    {t:"One list of who brings which dish to Friday’s dinner", ok:true, why:"It happens once, and everyone can read one sheet."},
-    {t:"The minutes that you practice the guitar every evening", why:"It repeats, and you want to see totals."}
+    {t:"A list of plants that need water on different days, all year", why:"This job repeats all year, and the dates change. An app can work them out for you."},
+    {t:"Lending books to other people every week", why:"You lend books again and again, and you need to know the dates."},
+    {t:"One list of who brings which dish to Friday’s dinner", ok:true, why:"The dinner happens only once, and everyone can read the same sheet of paper."},
+    {t:"The minutes that you practice the guitar every evening", why:"You practice every evening, and you want to see the totals."}
    ]},
   {id:"t2u12-q05", lesson:"t2u12-l1", level:3, 
    q:"Suppose someone asks you for an app where twenty teachers write notes about pupils who are ill. You have finished Units 1 to 11. What do you do?", 
    options:[
-    {t:"Build it, but keep the address secret so that nobody finds it", why:"A secret address isn’t a lock. The data would still be in danger."},
-    {t:"Build it with first names only, because then no rule applies", why:"A first name with an illness can still show who the child is."},
-    {t:"Stop, and ask a data protection office before you write code", ok:true, why:"It has health data, children and many users. Each one needs an expert."},
-    {t:"Start with the login page, because it’s the safest part", why:"The login is the part where mistakes are most dangerous."}
+    {t:"Build it, but keep the address secret so that nobody finds it", why:"A secret address doesn’t lock anything, so the pupils’ data would still be in danger."},
+    {t:"Build it with first names only, because then no rule applies", why:"Even with only a first name, an illness can still show who the child is."},
+    {t:"Stop, and ask a data protection office before you write code", ok:true, why:"This app would have health data, children and many users. You need an expert for each of these."},
+    {t:"Start with the login page, because it’s the safest part", why:"Mistakes in the login are the most dangerous ones of all."}
    ]},
   {id:"t2u12-q06", lesson:"t2u12-l1", level:3, 
    q:"You ask someone about gardening. The first answer is, “I’d love a gardening app!” The second is, “Last spring I planted the beans too early again, because I’d lost my note.” Which answer is more useful?", 
    options:[
-    {t:"The first one, because it shows that this person would use the app", why:"It’s a friendly prediction. It doesn’t say what goes wrong."},
-    {t:"The second one, because it tells about something that really happened", ok:true, why:"It shows the moment (spring) and the obstacle (a lost note)."},
-    {t:"Neither, because one person isn’t enough for a decision", why:"For a first small app, one person with a real problem is a fine start."},
-    {t:"The first one, because it already says that it should be an app", why:"That is a solution. You decide on the solution after you understand the problem."}
+    {t:"The first one, because it shows that this person would use the app", why:"This person is making a friendly prediction, but doesn’t tell you what goes wrong."},
+    {t:"The second one, because it tells about something that really happened", ok:true, why:"You learn when it happened (in spring) and what the obstacle was (a lost note)."},
+    {t:"Neither, because one person isn’t enough for a decision", why:"One person with a real problem is a fine start for a first small app."},
+    {t:"The first one, because it already says that it should be an app", why:"An app is a solution. You decide on that after you understand the problem."}
    ]},
   {id:"t2u12-q07", lesson:"t2u12-l2", level:1, q:"What is version 1 of an app?", 
    options:[
-    {t:"A drawing of the app that is made before anyone writes code", why:"That is a sketch. Version 1 can be used."},
-    {t:"The smallest version that really helps one person do the job", ok:true, why:"It does the one job completely, and nothing more."},
-    {t:"The version with all the features, but with some mistakes left", why:"This would take very long, and the mistakes would hide in it."},
-    {t:"A free version that is replaced by a paid one after a month", why:"Price has nothing to do with it."}
+    {t:"A drawing of the app that is made before anyone writes code", why:"A drawing like this is called a sketch. People can already use version 1."},
+    {t:"The smallest version that really helps one person do the job", ok:true, why:"Version 1 does its one job completely, and it doesn’t do anything else."},
+    {t:"The version with all the features, but with some mistakes left", why:"It would take very long to build all the features, and the mistakes would be hard to find."},
+    {t:"A free version that is replaced by a paid one after a month", why:"Version 1 can be free or cost money. The price doesn’t matter here."}
    ]},
   {id:"t2u12-q08", lesson:"t2u12-l2", level:1, q:"What is a “doesn’t” list for?", 
    options:[
-    {t:"To show the mistakes that the app still has", why:"Mistakes are repaired. This list is about choices."},
-    {t:"To remember what users are not allowed to do", why:"It isn’t a list of rules for users."},
-    {t:"To write down which features you decided to leave out", ok:true, why:"So you don’t have to discuss them again next week."},
-    {t:"To explain to a teacher why the project isn’t finished yet", why:"A small app with this list can be completely finished."}
+    {t:"To show the mistakes that the app still has", why:"You repair mistakes when you find them. This list is about your own choices."},
+    {t:"To remember what users are not allowed to do", why:"The list is for you. It doesn’t give any rules to your users."},
+    {t:"To write down which features you decided to leave out", ok:true, why:"When your decisions are written down, you don’t have to discuss them again next week."},
+    {t:"To explain to a teacher why the project isn’t finished yet", why:"A small app can be completely finished, even if there are many things that it doesn’t do."}
    ]},
   {id:"t2u12-q09", lesson:"t2u12-l2", level:2, q:"An app answers: “When did I last change the water filter?” Which feature belongs in version 1?", 
    options:[
-    {t:"Save the date when you last changed the filter", ok:true, why:"Without this date, there is no answer."},
-    {t:"Compare the prices of new filters in the shops nearby", why:"It is a different job."},
-    {t:"A photo of the filter from three different sides", why:"You can see the filter itself. The photo doesn’t give a date."},
-    {t:"A choice of five languages for the buttons", why:"One person needs one language."}
+    {t:"Save the date when you last changed the filter", ok:true, why:"Without this date, the app can’t answer the question."},
+    {t:"Compare the prices of new filters in the shops nearby", why:"Comparing prices is a different job."},
+    {t:"A photo of the filter from three different sides", why:"You can look at the filter itself, and a photo doesn’t tell you when you changed it."},
+    {t:"A choice of five languages for the buttons", why:"Only one person uses this app, so one language is enough."}
    ]},
   {id:"t2u12-q10", lesson:"t2u12-l2", level:2, q:"Which is the best done sentence?", 
    options:[
-    {t:"The app is modern, fast and easy for everybody to use", why:"You can’t check “modern” or “easy” with yes or no."},
-    {t:"A user can add a book in the shop, and it’s in the list at home", ok:true, why:"You can watch this happen, or not happen."},
-    {t:"All the code is written, and there is no line left to type", why:"Code can be complete and still not help anyone."},
-    {t:"Three of my friends say that they like the new app", why:"People are polite. Watch what they can do."}
+    {t:"The app is modern, fast and easy for everybody to use", why:"Nobody can check “modern” or “easy” with a clear yes or no."},
+    {t:"A user can add a book in the shop, and it’s in the list at home", ok:true, why:"You can try this and see if the book appears in the list at home."},
+    {t:"All the code is written, and there is no line left to type", why:"You can finish all the code and still have an app that doesn’t help anyone."},
+    {t:"Three of my friends say that they like the new app", why:"Friends are polite, so watch what they can do with the app."}
    ]},
   {id:"t2u12-q11", lesson:"t2u12-l2", level:3, 
    q:"Suppose a running club wants an app that shows who runs on Sunday. In version 1, the organizer types the names. Then someone says, “Let people sign up on their own phones!” What is the best answer for now?", 
    options:[
-    {t:"Yes, because an app without sign-up doesn’t help anyone at all", why:"It helps the organizer already. All names are in one place."},
-    {t:"Yes, but only for the runners who promise to be careful with it", why:"Promises don’t replace a server and security."},
-    {t:"No, and we shouldn’t talk about features again until next year", why:"Good ideas are welcome. They just go on a list."},
-    {t:"Later, because it needs a server, accounts and much more work", ok:true, why:"The organizer’s job works without it, and it would be a much bigger project."}
+    {t:"Yes, because an app without sign-up doesn’t help anyone at all", why:"The app already helps the organizer, who can see all the names in one place."},
+    {t:"Yes, but only for the runners who promise to be careful with it", why:"You’d still need a server and security, even if everybody promises to be careful."},
+    {t:"No, and we shouldn’t talk about features again until next year", why:"Good ideas are always welcome. You can write them on a list."},
+    {t:"Later, because it needs a server, accounts and much more work", ok:true, why:"The organizer can already do the job without this feature. With it, the project would be much bigger."}
    ]},
   {id:"t2u12-q12", lesson:"t2u12-l2", level:3, 
    q:"You cut “save the list” from version 1 to finish earlier. The app shows today’s tasks and forgets them at night. Was this a good cut?", 
    options:[
-    {t:"No, because a list that is gone tomorrow helps nobody", ok:true, why:"Saving is part of the one job here, so it belongs in the center."},
-    {t:"Yes, because fewer features are always the better choice for a first version", why:"Small is good only if the job still gets done."},
-    {t:"Yes, because users can take a photo of the screen every evening", why:"If people need a trick each day, the app isn’t doing its job."},
-    {t:"No, because every app must also have accounts before it can save", why:"An app can save on the device without accounts."}
+    {t:"No, because a list that is gone tomorrow helps nobody", ok:true, why:"The app has to remember the tasks to do its one job, so saving belongs in version 1."},
+    {t:"Yes, because fewer features are always the better choice for a first version", why:"A small version is only good if people can still do the job with it."},
+    {t:"Yes, because users can take a photo of the screen every evening", why:"If people need a trick every evening, the app doesn’t help them enough."},
+    {t:"No, because every app must also have accounts before it can save", why:"An app can save data on the device without any accounts."}
    ]},
   {id:"t2u12-q13", lesson:"t2u12-l3", level:1, q:"What should you write in the boxes of a sketch?", 
    options:[
-    {t:"The words “text here”, so that nobody reads too much into them", why:"Then problems with the words stay hidden."},
-    {t:"The names of the colors that you want to use later", why:"Colors come at the end."},
-    {t:"The real words that people will read, such as “Due back”", ok:true, why:"Real words show if something is missing or unclear."},
-    {t:"The HTML code of each element, so you can copy it afterward", why:"A sketch is for people. It should take minutes, not hours."}
+    {t:"The words “text here”, so that nobody reads too much into them", why:"If every box says “text here”, you won’t notice problems with the words."},
+    {t:"The names of the colors that you want to use later", why:"You choose the colors at the end, so they don’t belong in the boxes of a sketch."},
+    {t:"The real words that people will read, such as “Due back”", ok:true, why:"When you read the real words, you see if something is missing or unclear."},
+    {t:"The HTML code of each element, so you can copy it afterward", why:"You draw a sketch for people to look at. It should take minutes, not hours."}
    ]},
   {id:"t2u12-q14", lesson:"t2u12-l3", level:1, q:"What is an empty state?", 
    options:[
-    {t:"What people see on a screen when there is no data yet", ok:true, why:"It is the first screen for every new user, so it should say what to do."},
-    {t:"A page that didn’t load, because the connection was too slow", why:"That is a different problem. An empty state is planned."},
-    {t:"A form in which someone forgot to fill in a field", why:"That needs an error message."},
-    {t:"The white space between two boxes on the screen", why:"That is part of the layout."}
+    {t:"What people see on a screen when there is no data yet", ok:true, why:"Every new user sees this screen first, so it should say what to do."},
+    {t:"A page that didn’t load, because the connection was too slow", why:"A page that doesn’t load is a different problem. You plan an empty state yourself."},
+    {t:"A form in which someone forgot to fill in a field", why:"The person needs an error message in that case."},
+    {t:"The white space between two boxes on the screen", why:"The space between two boxes is part of the layout."}
    ]},
   {id:"t2u12-q15", lesson:"t2u12-l3", level:2, q:"You write this path: open the app, type “Milk”, tap Add. What is missing?", 
    options:[
-    {t:"The color of the button that you tap at the end", why:"The path is about actions, not about looks."},
-    {t:"The name of the shop where you want to buy the milk", why:"It isn’t needed to add something to a list."},
-    {t:"A step where you log in with a user name and a long password", why:"A list on one device needs no login."},
-    {t:"What you see after the tap, so that you know it worked", ok:true, why:"A path ends when the person sees that it worked."}
+    {t:"The color of the button that you tap at the end", why:"A path lists what people do and see. The color of a button doesn’t change that."},
+    {t:"The name of the shop where you want to buy the milk", why:"You can add milk to a list without choosing a shop."},
+    {t:"A step where you log in with a user name and a long password", why:"If a list is only on one device, you don’t need a login."},
+    {t:"What you see after the tap, so that you know it worked", ok:true, why:"A path ends when the person can see that it worked."}
    ]},
   {id:"t2u12-q16", lesson:"t2u12-l3", level:2, q:"In an app, unpaid bills are marked only with red text. What is the best improvement?", 
    options:[
-    {t:"A brighter red, so that everyone notices the bills at once", why:"Someone who can’t see red still can’t see it."},
-    {t:"Add the word “Unpaid” to each bill that is still open", ok:true, why:"The word works without color, also for a screen reader."},
-    {t:"Green for the paid bills, so that there are two clear colors", why:"Red and green are exactly the pair that many people mix up."},
-    {t:"A sentence in the README that explains the red text", why:"Few users read the README. The screen itself should be clear."}
+    {t:"A brighter red, so that everyone notices the bills at once", why:"Someone who can’t see red won’t notice a brighter red either."},
+    {t:"Add the word “Unpaid” to each bill that is still open", ok:true, why:"Everyone can read the word without seeing the color, and a screen reader can say it."},
+    {t:"Green for the paid bills, so that there are two clear colors", why:"Many people mix up red and green, so these two colors don’t help them."},
+    {t:"A sentence in the README that explains the red text", why:"Few users read the README, so the screen itself should be clear."}
    ]},
   {id:"t2u12-q17", lesson:"t2u12-l3", level:3, 
    q:"The label is `<label for=\"minutes\">Minutes</label>`, and the field is `<input id=\"min\" type=\"number\">`. What does a person notice?", 
    options:[
-    {t:"The field accepts letters, because the label and the field don’t match", why:"The type decides that, and it is `number`."},
-    {t:"The page doesn’t open at all, because the id is wrong", why:"HTML doesn’t stop for this. The mistake is easy to miss."},
-    {t:"Tapping the word “Minutes” doesn’t put the cursor in the field", ok:true, why:"`for` must be the same as the `id`. A screen reader also misses the name."},
-    {t:"Nothing at all, because labels are only for decoration on a page", why:"Labels have a job: they name the field and make it easier to tap."}
+    {t:"The field accepts letters, because the label and the field don’t match", why:"The field takes only numbers because its type is `number`. The label doesn’t change that."},
+    {t:"The page doesn’t open at all, because the id is wrong", why:"HTML doesn’t stop for a wrong id, so this mistake is easy to miss."},
+    {t:"Tapping the word “Minutes” doesn’t put the cursor in the field", ok:true, why:"`for` and `id` must be the same, and here they aren’t. A screen reader can’t find the name of the field either."},
+    {t:"Nothing at all, because labels are only for decoration on a page", why:"A label names the field and makes it easier to tap."}
    ]},
   {id:"t2u12-q18", lesson:"t2u12-l3", level:3, 
    q:"A sketch for a running log has a menu page with three buttons: Add, List, Total. Each opens its own page. You add a run every day. What would help you most?", 
    options:[
-    {t:"A fourth page that explains what the three buttons do", why:"If a menu needs an explanation, it should be simpler."},
-    {t:"Bigger pictures on the menu, so that each button looks different", why:"It would look different, but you still need the extra tap each day."},
-    {t:"An animation between the pages, so that waiting feels shorter", why:"It makes the way longer, not shorter."},
-    {t:"One page with the form on top and the list and total below", ok:true, why:"One tap less every day, and you see at once that it worked."}
+    {t:"A fourth page that explains what the three buttons do", why:"If people need an explanation for a menu, make the menu simpler."},
+    {t:"Bigger pictures on the menu, so that each button looks different", why:"The menu would look different, but you’d still need the extra tap each day."},
+    {t:"An animation between the pages, so that waiting feels shorter", why:"An animation takes time too, so you’d wait even longer."},
+    {t:"One page with the form on top and the list and total below", ok:true, why:"You save one tap every day, and you see at once that your run was added."}
    ]},
   {id:"t2u12-q19", lesson:"t2u12-l4", level:1, q:"Which value should the tool library work out, and not save?", 
    options:[
-    {t:"The name of the tool", why:"Nobody could work out a name."},
-    {t:"The day the tool is due back", why:"A person chose this day."},
-    {t:"Whether the tool is overdue", ok:true, why:"It follows from the due date and today’s date, and it changes with time."},
-    {t:"The first name of the borrower", why:"This has to be typed and saved."}
+    {t:"The name of the tool", why:"The app can’t work out a name, so somebody has to type it."},
+    {t:"The day the tool is due back", why:"A person chose this day, so the app can’t work it out."},
+    {t:"Whether the tool is overdue", ok:true, why:"The app can compare the due date with today’s date. The answer changes with time, so don’t save it."},
+    {t:"The first name of the borrower", why:"The app can’t know who has the tool until somebody types the name."}
    ]},
   {id:"t2u12-q20", lesson:"t2u12-l4", level:1, q:"What does `filter` do with a list?", 
    options:[
-    {t:"It makes a new list with the items that pass a test", ok:true, why:"The old list stays as it is."},
-    {t:"It deletes the items that don’t pass a test from the old list", why:"The old list doesn’t change."},
-    {t:"It puts the items of the list in the order of the alphabet", why:"That would be sorting."},
-    {t:"It counts the items and gives you a number", why:"`length` gives you the number."}
+    {t:"It makes a new list with the items that pass a test", ok:true, why:"You get a new list, and the old one stays as it is."},
+    {t:"It deletes the items that don’t pass a test from the old list", why:"`filter` doesn’t change the old list."},
+    {t:"It puts the items of the list in the order of the alphabet", why:"Putting items in the order of the alphabet is called sorting."},
+    {t:"It counts the items and gives you a number", why:"If you want the number of items, use `length`."}
    ]},
   {id:"t2u12-q21", lesson:"t2u12-l4", level:2, q:"Which form of a date sorts correctly as text?", 
    options:[
-    {t:"`05/01/2027`", why:"The day or the month comes first, so the years are mixed up."},
-    {t:"`Jan 5, 2027`", why:"“Apr” would come before “Jan”, because of the alphabet."},
-    {t:"`5.1.2027`", why:"The day comes first, and one-digit numbers cause trouble."},
-    {t:"`2027-01-05`", ok:true, why:"The biggest part comes first, and all parts have a fixed length."}
+    {t:"`05/01/2027`", why:"The day or the month is at the start of this text, so the years would be mixed up."},
+    {t:"`Jan 5, 2027`", why:"The words would be sorted by the alphabet, so “Apr” would come before “Jan”."},
+    {t:"`5.1.2027`", why:"This text starts with the day, and numbers with only one digit cause trouble too."},
+    {t:"`2027-01-05`", ok:true, why:"The year is the biggest part and comes first, and all parts have a fixed length."}
    ]},
   {id:"t2u12-q22", lesson:"t2u12-l4", level:2, q:"What does `new Date(2027, 0, 5)` mean?", 
    options:[
-    {t:"May 1, 2027, because the month comes last in this form", why:"The order is year, month, day."},
-    {t:"January 5, 2027, because JavaScript counts the months from 0", ok:true, why:"So 0 is January, and 11 is December."},
-    {t:"An error, because there is no month with the number 0", why:"For JavaScript, 0 is the first month."},
-    {t:"December 5, 2026, because 0 is the last month before this January", why:"This would be true if January were 1. But January is 0."}
+    {t:"May 1, 2027, because the month comes last in this form", why:"The order is year, month, day, so the month is in the middle."},
+    {t:"January 5, 2027, because JavaScript counts the months from 0", ok:true, why:"The months start at 0, so 0 is January and 11 is December."},
+    {t:"An error, because there is no month with the number 0", why:"JavaScript has a month with the number 0. It’s the first month of the year."},
+    {t:"December 5, 2026, because 0 is the last month before this January", why:"You’d be right if January were 1. But in JavaScript, January is 0."}
    ]},
   {id:"t2u12-q23", lesson:"t2u12-l4", level:3, q:"A recipe app saves `{ title: \"Soup\", ingredients: [\"lentils\", \"salt\"], count: 3 }`. What is the problem?", 
    options:[
-    {t:"`count` and the list disagree, and nobody can say which one of them is right", ok:true, why:"Don’t save it. `ingredients.length` always gives the true number."},
-    {t:"A list can’t be inside an object, so this will stop with an error", why:"An object can hold a list."},
-    {t:"The title should be a number, because numbers are faster to find", why:"A title is text. The speed doesn’t matter here."},
-    {t:"Every ingredient must be a separate object with its own due date", why:"That isn’t needed for this app."}
+    {t:"`count` and the list disagree, and nobody can say which one of them is right", ok:true, why:"The list has two ingredients, but `count` says 3. Don’t save `count`, because `ingredients.length` always gives the true number."},
+    {t:"A list can’t be inside an object, so this will stop with an error", why:"An object can hold a list, so this part is fine."},
+    {t:"The title should be a number, because numbers are faster to find", why:"A title is text, and the speed doesn’t matter in such a small app."},
+    {t:"Every ingredient must be a separate object with its own due date", why:"This app doesn’t need a due date for each ingredient."}
    ]},
   {id:"t2u12-q24", lesson:"t2u12-l4", level:3, q:"`isOverdue(tool, today)` gets `today` from outside and doesn’t ask the device itself. What is the main advantage?", 
    options:[
-    {t:"The rule works faster, because it doesn’t need the clock", why:"The difference is too small to notice."},
-    {t:"You can try the rule with any date, without waiting for that day", ok:true, why:"For example with the day before, the day itself and the day after."},
-    {t:"The device’s clock can’t be read inside a function in JavaScript", why:"It can. `new Date()` works in any function."},
-    {t:"The person who uses the app can choose a different date for every day", why:"The app gives the real date. Nobody has to choose."}
+    {t:"The rule works faster, because it doesn’t need the clock", why:"The rule may be a tiny bit faster, but you’d never notice it."},
+    {t:"You can try the rule with any date, without waiting for that day", ok:true, why:"For example, you can try the day before, the day itself and the day after."},
+    {t:"The device’s clock can’t be read inside a function in JavaScript", why:"You can read the clock inside a function. `new Date()` works in any function."},
+    {t:"The person who uses the app can choose a different date for every day", why:"The app passes in the real date, so the person doesn’t have to choose one."}
    ]},
   {id:"t2u12-q25", lesson:"t2u12-l5", level:1, q:"What does `event.preventDefault()` do in a form’s `submit` listener?", 
    options:[
-    {t:"It checks that all fields are filled in", why:"`required` and your own checks do that."},
-    {t:"It empties the fields after sending", why:"`reset()` does that."},
-    {t:"It stops people from pressing the button twice in a row", why:"A second tap would still run the function again."},
-    {t:"It stops the browser from loading a new page", ok:true, why:"Then your own code can handle the form."}
+    {t:"It checks that all fields are filled in", why:"`required` and your own checks look for empty fields."},
+    {t:"It empties the fields after sending", why:"You empty the fields with `reset()`."},
+    {t:"It stops people from pressing the button twice in a row", why:"If someone taps the button twice, the function still runs twice."},
+    {t:"It stops the browser from loading a new page", ok:true, why:"The page stays open, so your own code can handle the form."}
    ]},
   {id:"t2u12-q26", lesson:"t2u12-l5", level:1, q:"What is the main pattern of the app?", 
    options:[
-    {t:"Change the page first, and then copy the page into the data", why:"The page is only a picture of the data. Reading it back is difficult."},
-    {t:"Change the data first, and then draw everything again from it", ok:true, why:"So the page always shows what is in the data."},
-    {t:"Draw the page once, and never change it again", why:"Then nobody would see a new tool."},
-    {t:"Change the data and the page at two different places in the code", why:"Then they can disagree sooner or later."}
+    {t:"Change the page first, and then copy the page into the data", why:"The page only shows a picture of the data, and it’s difficult to read the data back from it."},
+    {t:"Change the data first, and then draw everything again from it", ok:true, why:"When you draw everything from the data, the page always shows what is in it."},
+    {t:"Draw the page once, and never change it again", why:"If you never changed the page, nobody would see a new tool."},
+    {t:"Change the data and the page at two different places in the code", why:"If you change them in two places, sooner or later they won’t match."}
    ]},
   {id:"t2u12-q27", lesson:"t2u12-l5", level:2, q:"After each new item, the list on the page shows all older items twice. What is missing?", 
    options:[
-    {t:"`list.textContent = \"\"` before the loop, to remove the old rows", ok:true, why:"The old rows stay on the page, and the loop adds all of them again."},
-    {t:"`push`, because the new item isn’t in the data yet", why:"Then the new item would be missing, but nothing would be double."},
-    {t:"`event.preventDefault()` as the first line of the function", why:"Then the page would load again, and the list would be empty."},
-    {t:"`trim()`, because the spaces make every item appear twice", why:"Spaces don’t copy rows."}
+    {t:"`list.textContent = \"\"` before the loop, to remove the old rows", ok:true, why:"The old rows are still on the page, and the loop adds all of them again."},
+    {t:"`push`, because the new item isn’t in the data yet", why:"Without `push`, the new item would be missing, but you wouldn’t see anything twice."},
+    {t:"`event.preventDefault()` as the first line of the function", why:"Without this line, the page would load again, and the list would be empty."},
+    {t:"`trim()`, because the spaces make every item appear twice", why:"Extra spaces can’t make a row appear twice."}
    ]},
   {id:"t2u12-q28", lesson:"t2u12-l5", level:2, q:"Someone types `<i>Rake</i>` as a name, and the app uses `textContent`. What appears in the list?", 
    options:[
-    {t:"*Rake* in slanted letters", why:"That would happen with `innerHTML`."},
-    {t:"An empty row, because the browser hides the unknown text", why:"`textContent` hides nothing."},
-    {t:"`<i>Rake</i>`, exactly as typed", ok:true, why:"The text is shown as text, not read as HTML."},
-    {t:"An error in the Console, and the page stops working", why:"It is normal text for the app."}
+    {t:"*Rake* in slanted letters", why:"You’d see slanted letters if the app used `innerHTML`."},
+    {t:"An empty row, because the browser hides the unknown text", why:"`textContent` shows everything that was typed, so the row isn’t empty."},
+    {t:"`<i>Rake</i>`, exactly as typed", ok:true, why:"`textContent` shows the characters as text, and the browser doesn’t read them as HTML."},
+    {t:"An error in the Console, and the page stops working", why:"For the app, `<i>Rake</i>` is a normal piece of text, so there’s no error."}
    ]},
   {id:"t2u12-q29", lesson:"t2u12-l5", level:3, q:"`button.addEventListener(\"click\", removeRun(run));` All runs disappear when the page opens. Why?", 
    options:[
-    {t:"`removeRun` runs at once for every row, before anyone has clicked", ok:true, why:"The parentheses call the function. Write `() => removeRun(run)`."},
-    {t:"`\"click\"` also happens when a page is opened in a browser", why:"Opening a page is no click."},
-    {t:"The button is created before the list has been emptied", why:"The order isn’t the problem here."},
-    {t:"`run` isn’t known inside the function, so the function takes all of them", why:"The function gets the right run each time, but at the wrong moment."}
+    {t:"`removeRun` runs at once for every row, before anyone has clicked", ok:true, why:"The parentheses call the function right away. Write `() => removeRun(run)` instead."},
+    {t:"`\"click\"` also happens when a page is opened in a browser", why:"Opening a page doesn’t count as a click."},
+    {t:"The button is created before the list has been emptied", why:"The problem has nothing to do with the order of the list and the button."},
+    {t:"`run` isn’t known inside the function, so the function takes all of them", why:"The function gets the right run each time, but it runs at the wrong moment."}
    ]},
   {id:"t2u12-q30", lesson:"t2u12-l5", level:3, q:"You have written the code for five features and tried none of them. Now nothing works. What should you do first?", 
    options:[
-    {t:"Write the sixth feature, because it may solve the problem", why:"More untested code makes the search harder."},
-    {t:"Ask someone to write the app again from the beginning", why:"You have useful code already. You need a way to test it."},
-    {t:"Change several lines at the same time until something works", why:"If it works then, you won’t know why."},
-    {t:"Make one feature work without the others, and only then add the next one", ok:true, why:"With one feature, there are few places where the mistake can be."}
+    {t:"Write the sixth feature, because it may solve the problem", why:"With even more untested code, it gets harder to find the mistake."},
+    {t:"Ask someone to write the app again from the beginning", why:"You already have useful code. What you need is a way to test it."},
+    {t:"Change several lines at the same time until something works", why:"If it works in the end, you won’t know which line helped."},
+    {t:"Make one feature work without the others, and only then add the next one", ok:true, why:"When you test only one feature, there are just a few places where the mistake can be."}
    ]},
   {id:"t2u12-q31", lesson:"t2u12-l6", level:1, q:"What can `localStorage` hold?", 
    options:[
-    {t:"Only text, so a list has to be changed into text first", ok:true, why:"`JSON.stringify` does this."},
-    {t:"Any kind of file, such as your photos and videos in full size", why:"It is made for small amounts of text."},
-    {t:"Lists and objects, exactly as they are in JavaScript", why:"They must be turned into text with `JSON.stringify`."},
-    {t:"The data of all visitors of a website together", why:"Each browser holds only its own visitor’s data."}
+    {t:"Only text, so a list has to be changed into text first", ok:true, why:"You can use `JSON.stringify` to turn the list into text."},
+    {t:"Any kind of file, such as your photos and videos in full size", why:"`localStorage` is made for small amounts of text, so your photos and videos don’t belong there."},
+    {t:"Lists and objects, exactly as they are in JavaScript", why:"You have to turn lists and objects into text first, with `JSON.stringify`."},
+    {t:"The data of all visitors of a website together", why:"Each browser holds only the data of its own visitor."}
    ]},
   {id:"t2u12-q32", lesson:"t2u12-l6", level:1, q:"What does `JSON.parse` do?", 
    options:[
-    {t:"It saves a list in the browser under a key", why:"`setItem` does this."},
-    {t:"It checks if there is a mistake in your JavaScript code", why:"It only reads JSON text."},
-    {t:"It turns JSON text into a value such as a list", ok:true, why:"It is the way back from `JSON.stringify`."},
-    {t:"It sends the list to a server as a piece of text", why:"Nothing is sent."}
+    {t:"It saves a list in the browser under a key", why:"You save something under a key with `setItem`."},
+    {t:"It checks if there is a mistake in your JavaScript code", why:"`JSON.parse` only reads JSON text. It doesn’t check your code."},
+    {t:"It turns JSON text into a value such as a list", ok:true, why:"`JSON.stringify` turns a list into text, and `JSON.parse` turns the text back into a list."},
+    {t:"It sends the list to a server as a piece of text", why:"`JSON.parse` works in the browser and doesn’t send anything."}
    ]},
   {id:"t2u12-q33", lesson:"t2u12-l6", level:2, q:"On the first visit, `localStorage.getItem(\"runs\")` gives `null`. What does `getItem(\"runs\") || \"[]\"` give?", 
    options:[
-    {t:"`null`, because a box with this name doesn’t exist yet", why:"`||` gives the second value if the first counts as false, and `null` does."},
-    {t:"The text `[]`, because the left side counts as false", ok:true, why:"`JSON.parse` can turn this text into an empty list."},
-    {t:"An error that `catch` has to handle", why:"There is no error here. `null` is a normal answer."},
-    {t:"`true`, because one of the two sides isn’t empty", why:"`||` gives one of the values, not `true`."}
+    {t:"`null`, because a box with this name doesn’t exist yet", why:"`null` counts as false. In that case, `||` gives you the second value."},
+    {t:"The text `[]`, because the left side counts as false", ok:true, why:"`null` counts as false, so you get the text `[]`. `JSON.parse` can turn it into an empty list."},
+    {t:"An error that `catch` has to handle", why:"The code runs without an error, because `null` is a normal answer from `getItem`."},
+    {t:"`true`, because one of the two sides isn’t empty", why:"`||` gives you one of the two values here, not `true`."}
    ]},
   {id:"t2u12-q34", lesson:"t2u12-l6", level:2, q:"Your app says “Saved!” even when the browser blocks storage. What should you change?", 
    options:[
-    {t:"Show the message only if `save` returns `true`, and a warning if not", ok:true, why:"`save` can return `true` or `false`, and the message depends on it."},
-    {t:"Remove the message, so that the app doesn’t say anything wrong", why:"Then people don’t know if their data is safe."},
-    {t:"Show the message twice, before and after saving", why:"Two wrong messages aren’t better than one."},
-    {t:"Write “Saved!” in red, so that people read it carefully", why:"The words would still be wrong."}
+    {t:"Show the message only if `save` returns `true`, and a warning if not", ok:true, why:"`save` tells you with `true` or `false` if it worked, so your message can always be right."},
+    {t:"Remove the message, so that the app doesn’t say anything wrong", why:"Without any message, people don’t know if their data is safe."},
+    {t:"Show the message twice, before and after saving", why:"If the browser blocks storage, both messages would be wrong."},
+    {t:"Write “Saved!” in red, so that people read it carefully", why:"The message would still be wrong, even in red."}
    ]},
   {id:"t2u12-q35", lesson:"t2u12-l6", level:3, q:"You use a habit app on your laptop. On your phone, the same address shows an empty list. What is the reason?", 
    options:[
-    {t:"The phone is too old to show a list that is saved as text", why:"An old phone would show an error, not a clean, empty list."},
-    {t:"You must reload the page a few times until the list arrives", why:"It will never arrive. Nothing is sent."},
-    {t:"The list is only in the browser on the laptop, and nothing is sent", ok:true, why:"You can download a backup there and open it on the phone."},
-    {t:"The server sends the list only to the first device that asks", why:"There is no server with your list."}
+    {t:"The phone is too old to show a list that is saved as text", why:"If the phone were too old, you’d see an error and not a clean, empty list."},
+    {t:"You must reload the page a few times until the list arrives", why:"The laptop doesn’t send the list, so it will never arrive on the phone."},
+    {t:"The list is only in the browser on the laptop, and nothing is sent", ok:true, why:"To move the list, you can download a backup on the laptop and open it on the phone."},
+    {t:"The server sends the list only to the first device that asks", why:"Your list isn’t on any server, so no device can get it from there."}
    ]},
   {id:"t2u12-q36", lesson:"t2u12-l6", level:3, 
    q:"`function save() { localStorage.setItem(KEY, JSON.stringify(list)); }` has no `try`. The storage is full. What happens after a tap on “Add”?", 
    options:[
-    {t:"The browser makes more space and then saves the list as usual", why:"It doesn’t. `setItem` stops with an error."},
-    {t:"The function stops with an error, and later lines don’t run", ok:true, why:"So a message after `save()` would never appear."},
-    {t:"The oldest items are deleted, so that the new one fits", why:"Nothing is deleted. The old text stays."},
-    {t:"The app asks the person if it may use more space", why:"The browser doesn’t ask. Your code must handle it."}
+    {t:"The browser makes more space and then saves the list as usual", why:"The browser doesn’t make more space. `setItem` stops with an error."},
+    {t:"The function stops with an error, and later lines don’t run", ok:true, why:"If you had a message after `save()`, it would never appear."},
+    {t:"The oldest items are deleted, so that the new one fits", why:"The browser doesn’t delete anything here. The old text stays in the drawer."},
+    {t:"The app asks the person if it may use more space", why:"The browser doesn’t ask the person. Your code has to handle the problem."}
    ]},
   {id:"t2u12-q37", lesson:"t2u12-l7", level:1, q:"What should an error message do?", 
    options:[
-    {t:"Say what is wrong, and what the person can do now to repair it", ok:true, why:"So nobody has to ask for help."},
-    {t:"Show the number of the error, so that people can look it up", why:"People don’t want to look up numbers. Say it in words."},
-    {t:"Remind people to be more careful the next time they type", why:"It’s not their fault, and it doesn’t help."},
-    {t:"Disappear after one second, so that it doesn’t disturb the person for long", why:"Many people couldn’t read it in time."}
+    {t:"Say what is wrong, and what the person can do now to repair it", ok:true, why:"With a message like this, people can go on without asking for help."},
+    {t:"Show the number of the error, so that people can look it up", why:"People don’t want to look up a number. Tell them the problem in words."},
+    {t:"Remind people to be more careful the next time they type", why:"The problem isn’t their fault, and a reminder doesn’t help them fix it."},
+    {t:"Disappear after one second, so that it doesn’t disturb the person for long", why:"One second is too short. Many people couldn’t read the message in time."}
    ]},
   {id:"t2u12-q38", lesson:"t2u12-l7", level:1, q:"In our code, what does a check function return if everything is fine?", 
    options:[
-    {t:"`true`", why:"That is a common way, but our checks return a message or empty text."},
-    {t:"`null`", why:"`readList` uses `null` for “not a list”."},
-    {t:"The word “OK”", why:"Then the word would be shown as if it were a problem."},
-    {t:"`\"\"`", ok:true, why:"Empty text means: there is nothing to complain about."}
+    {t:"`true`", why:"Many programs do it this way, but our checks return a message or empty text."},
+    {t:"`null`", why:"`readList` uses `null` when something isn’t a list. The check functions don’t."},
+    {t:"The word “OK”", why:"The app shows the text that it gets from a check, so “OK” would look like a problem."},
+    {t:"`\"\"`", ok:true, why:"Empty text means that the check didn’t find a problem."}
    ]},
   {id:"t2u12-q39", lesson:"t2u12-l7", level:2, q:"What does `[\"a\", 5, \"b\"].every((x) => typeof x === \"string\")` give?", 
    options:[
-    {t:"`true`, because most of the items are text", why:"`every` needs all of them."},
-    {t:"`false`, because the 5 isn’t text", ok:true, why:"`every` is `true` only if all items pass."},
-    {t:"`[\"a\", \"b\"]`, the two items that are text", why:"`filter` would give this list."},
-    {t:"`2`, the number of items that are text", why:"`every` gives only `true` or `false`."}
+    {t:"`true`, because most of the items are text", why:"Most of the items aren’t enough, because `every` needs all of them to pass."},
+    {t:"`false`, because the 5 isn’t text", ok:true, why:"The 5 is a number, and `every` only gives `true` if all items pass."},
+    {t:"`[\"a\", \"b\"]`, the two items that are text", why:"You’d get this list from `filter`."},
+    {t:"`2`, the number of items that are text", why:"`every` doesn’t count. It can only give `true` or `false`."}
    ]},
   {id:"t2u12-q40", lesson:"t2u12-l7", level:2, q:"Why does our app keep the text in the field when a check finds a problem?", 
    options:[
-    {t:"The browser doesn’t allow a form to be emptied after an error", why:"It does. `reset()` always works."},
-    {t:"The text is needed later to count how often people make mistakes", why:"The app counts nothing about people."},
-    {t:"So people can repair the one mistake and don’t have to type it all again", ok:true, why:"It is kinder, above all in a long form."},
-    {t:"Because the text has already been saved in the list by then", why:"It hasn’t. The function stops before `push`."}
+    {t:"The browser doesn’t allow a form to be emptied after an error", why:"You can empty a form at any time with `reset()`."},
+    {t:"The text is needed later to count how often people make mistakes", why:"The app doesn’t count what people do wrong."},
+    {t:"So people can repair the one mistake and don’t have to type it all again", ok:true, why:"This is kinder to people, above all in a long form."},
+    {t:"Because the text has already been saved in the list by then", why:"The text hasn’t been saved yet, because the function stops before `push`."}
    ]},
   {id:"t2u12-q41", lesson:"t2u12-l7", level:3, 
    q:"Tests pass at 5 p.m. You change one line in `rules.js`. Now “February 29 is real in a leap year” fails. What do you know?", 
    options:[
-    {t:"The test is old, and its result should now be changed to the new one", why:"The calendar hasn’t changed. The rule has."},
-    {t:"The change in `rules.js` broke the rule that looks for real dates", ok:true, why:"The test points to `isRealDate` or a function that it uses."},
-    {t:"The whole app is broken and must be written again", why:"One rule is wrong. You know which one."},
-    {t:"The test only works in years that have a February 29", why:"It tests the date 2028-02-29, and gives the same result every year."}
+    {t:"The test is old, and its result should now be changed to the new one", why:"The calendar is still the same. Only your rule has changed."},
+    {t:"The change in `rules.js` broke the rule that looks for real dates", ok:true, why:"The test points you to `isRealDate` or to a function that it uses."},
+    {t:"The whole app is broken and must be written again", why:"Only one rule is wrong, and the test tells you which one."},
+    {t:"The test only works in years that have a February 29", why:"The test always uses the date 2028-02-29, so it gives the same result every year."}
    ]},
   {id:"t2u12-q42", lesson:"t2u12-l7", level:3, q:"An app opens a file and uses `JSON.parse` without any other check. A user opens a file with `[1, 2, 3]`. What happens?", 
    options:[
-    {t:"`JSON.parse` stops with an error, because these aren’t tools", why:"`[1, 2, 3]` is correct JSON, so there is no error at this point."},
-    {t:"The browser refuses the file, because its name isn’t right", why:"The browser doesn’t know what your app needs."},
-    {t:"Three rows without names may take the place of the real list of tools", ok:true, why:"The text is a list, but not a list of tools. Check every item first."},
-    {t:"Nothing at all, because the app ignores all the numbers in a list like this", why:"They aren’t ignored. The app would try to use them."}
+    {t:"`JSON.parse` stops with an error, because these aren’t tools", why:"`[1, 2, 3]` is correct JSON, so `JSON.parse` doesn’t stop here."},
+    {t:"The browser refuses the file, because its name isn’t right", why:"The browser doesn’t know what your app needs, so it lets the person open any file."},
+    {t:"Three rows without names may take the place of the real list of tools", ok:true, why:"The file has a list in it, but not a list of tools. That’s why you should check every item first."},
+    {t:"Nothing at all, because the app ignores all the numbers in a list like this", why:"The app doesn’t ignore the numbers. It would try to use them."}
    ]},
   {id:"t2u12-q43", lesson:"t2u12-l8", level:1, q:"What is the job of the manifest?", 
    options:[
-    {t:"It tells the device the app’s name, icons and start page", ok:true, why:"It is the name card of the app."},
-    {t:"It keeps a copy of all files for use without a connection", why:"The service worker does this."},
-    {t:"It saves the list that people have typed into the app", why:"`localStorage` does this."},
-    {t:"It counts how many people have installed the app", why:"It is only a file with information. It counts nothing."}
+    {t:"It tells the device the app’s name, icons and start page", ok:true, why:"You can think of the manifest as the app’s name card."},
+    {t:"It keeps a copy of all files for use without a connection", why:"The service worker keeps the copies of the files."},
+    {t:"It saves the list that people have typed into the app", why:"The app saves this list in `localStorage`."},
+    {t:"It counts how many people have installed the app", why:"The manifest is only a file with information, so it can’t count anything."}
    ]},
   {id:"t2u12-q44", lesson:"t2u12-l8", level:1, q:"Where does a service worker run?", 
    options:[
-    {t:"On GitHub’s server, next to the files of the project", why:"GitHub only sends the file."},
-    {t:"In the visitor’s browser, separate from the page", ok:true, why:"It stands between the page and the network."},
-    {t:"Inside the page, as a part of `app.js`", why:"It is a file of its own, and it can’t touch the page."},
-    {t:"In the Web Lab, as soon as the code is pasted there", why:"The Lab can’t start service workers."}
+    {t:"On GitHub’s server, next to the files of the project", why:"GitHub only sends the file to the visitor."},
+    {t:"In the visitor’s browser, separate from the page", ok:true, why:"The service worker stands between the page and the network."},
+    {t:"Inside the page, as a part of `app.js`", why:"A service worker has a file of its own, and it can’t touch the page."},
+    {t:"In the Web Lab, as soon as the code is pasted there", why:"The Web Lab can’t start service workers."}
    ]},
   {id:"t2u12-q45", lesson:"t2u12-l8", level:2, q:"The app works online, but it doesn’t open in airplane mode. What do you check first?", 
    options:[
-    {t:"Whether the list in the drawer has too many tools in it", why:"The number of tools has nothing to do with the files."},
-    {t:"Whether the phone has the newest version of its browser and its system", why:"That is possible, but a typo is much more likely."},
-    {t:"Whether the colors in the manifest are written correctly", why:"Wrong colors don’t stop the offline copy."},
-    {t:"Whether each name in `FILES` is exactly the name of a real file", ok:true, why:"One missing file is enough, and nothing is saved."}
+    {t:"Whether the list in the drawer has too many tools in it", why:"The app opens with a short list or a long one. The files are the problem here."},
+    {t:"Whether the phone has the newest version of its browser and its system", why:"An old browser could be the reason, but a typo is much more likely."},
+    {t:"Whether the colors in the manifest are written correctly", why:"The offline copy also works if a color is wrong."},
+    {t:"Whether each name in `FILES` is exactly the name of a real file", ok:true, why:"If only one file in the list can’t be found, the browser doesn’t save any of them."}
    ]},
   {id:"t2u12-q46", lesson:"t2u12-l8", level:2, q:"Why does each project of yours need its own name for `CACHE`?", 
    options:[
-    {t:"They share one address, so they would share the box", ok:true, why:"All your project sites are at `your-username.github.io`."},
-    {t:"GitHub deletes a project if the name is used two times", why:"GitHub doesn’t look at this name."},
-    {t:"A box can hold only one file of each kind, such as one script", why:"It can hold many files."},
-    {t:"The name appears under the icon on the home screen", why:"That is `short_name` in the manifest."}
+    {t:"They share one address, so they would share the box", ok:true, why:"All your project sites are at `your-username.github.io`, so with the same name they’d use the same box."},
+    {t:"GitHub deletes a project if the name is used two times", why:"GitHub doesn’t look at this name, so it won’t delete anything."},
+    {t:"A box can hold only one file of each kind, such as one script", why:"One box can hold many files, even several of the same kind."},
+    {t:"The name appears under the icon on the home screen", why:"The name under the icon is `short_name` in the manifest."}
    ]},
   {id:"t2u12-q47", lesson:"t2u12-l8", level:3, 
    q:"You make a list in Safari on an iPhone. Then you add the app to the home screen, and the list is empty there. What helps?", 
    options:[
-    {t:"Delete the app and add it to the home screen a second time", why:"It would be empty again, for the same reason."},
-    {t:"Switch on airplane mode, so that the phone uses its own copy", why:"The copy holds the files, not your list."},
-    {t:"Download a backup in Safari, and open this file in the app on the home screen", ok:true, why:"The home-screen app can have its own drawer. The file is the bridge."},
-    {t:"Wait one day, because the phone copies the list during the night", why:"Nothing copies it by itself."}
+    {t:"Delete the app and add it to the home screen a second time", why:"The list would be empty again, for the same reason as before."},
+    {t:"Switch on airplane mode, so that the phone uses its own copy", why:"The phone’s copy holds the files of the app, but not your list."},
+    {t:"Download a backup in Safari, and open this file in the app on the home screen", ok:true, why:"The app on the home screen can have its own drawer. With the backup file, you can carry the list from one to the other."},
+    {t:"Wait one day, because the phone copies the list during the night", why:"The phone doesn’t copy the list by itself, even if you wait."}
    ]},
   {id:"t2u12-q48", lesson:"t2u12-l8", level:3, 
    q:"Suppose a service worker gives the copy from the box first and doesn’t ask the network. What will the users notice after an update?", 
    options:[
-    {t:"They lose their data, because the box is emptied at each update", why:"The data is in the drawer. The box holds only files."},
-    {t:"The app stops opening until they have a good connection again", why:"The opposite: it opens from the box, also offline."},
+    {t:"They lose their data, because the box is emptied at each update", why:"The box holds only files. The users’ data is in the drawer, so they don’t lose it."},
+    {t:"The app stops opening until they have a good connection again", why:"The app can always open from the box, even without a connection."},
     {t:"Nothing, because all browsers replace all of their files every day by themselves", why:"A browser doesn’t replace the files in this box by itself."},
-    {t:"They may still see the old version of the app, perhaps for several days", ok:true, why:"The old copy is always found first. Ours asks the network first."}
+    {t:"They may still see the old version of the app, perhaps for several days", ok:true, why:"This service worker always finds the old copy first. Ours asks the network first, so it doesn’t have this problem."}
    ]},
   {id:"t2u12-q49", lesson:"t2u12-l9", level:1, q:"What do you do while a tester is working on a task?", 
    options:[
-    {t:"Point at the right button after a few seconds, to save time", why:"Then you don’t learn if they would find it."},
-    {t:"Watch quietly, and write down what they do and what they say aloud", ok:true, why:"What people do shows you where the app is unclear."},
-    {t:"Explain the plan of the app, so that they understand it better", why:"Users at home don’t get this explanation."},
-    {t:"Correct the code on your own laptop as soon as you see that something is wrong", why:"First watch the whole test. Then decide what to change."}
+    {t:"Point at the right button after a few seconds, to save time", why:"If you point at the button, you won’t learn if they would find it themselves."},
+    {t:"Watch quietly, and write down what they do and what they say aloud", ok:true, why:"When you watch what people do, you see where the app is unclear."},
+    {t:"Explain the plan of the app, so that they understand it better", why:"Users at home don’t get this explanation, so the app must be clear without it."},
+    {t:"Correct the code on your own laptop as soon as you see that something is wrong", why:"Watch the whole test first, and decide after that what to change."}
    ]},
   {id:"t2u12-q50", lesson:"t2u12-l9", level:1, q:"Why did Apple’s team change the button “Do It” to “OK”?", 
    options:[
-    {t:"“OK” was shorter, and there was no space left on the screen", why:"The reason came from people, not from the size."},
-    {t:"The code of the button had an error that nobody could repair", why:"The code was fine. The words were the problem."},
-    {t:"Some of the testers read it as “dolt”, a word for a stupid person", ok:true, why:"They saw this only because they watched people use the computer."},
-    {t:"A law said that every button must have an international word", why:"There was no such law in this story."}
+    {t:"“OK” was shorter, and there was no space left on the screen", why:"The size of the button wasn’t the reason. The team changed it because of what people did in the tests."},
+    {t:"The code of the button had an error that nobody could repair", why:"The code was fine, but there was a problem with the words."},
+    {t:"Some of the testers read it as “dolt”, a word for a stupid person", ok:true, why:"The team only found this out because they watched people use the computer."},
+    {t:"A law said that every button must have an international word", why:"The story doesn’t mention any law. The reason was something else."}
    ]},
   {id:"t2u12-q51", lesson:"t2u12-l9", level:2, q:"Which task doesn’t give the answer away for a screen with the button “Mark as packed”?", 
    options:[
-    {t:"Mark the socks as packed", why:"These are the words on the button."},
-    {t:"Find the button for all the things that are packed now", why:"It tells the person that there is a button, and what it’s called."},
-    {t:"Tap the button on the right, next to the socks", why:"It tells the person where to tap."},
-    {t:"You’ve just put your socks in the bag. What now?", ok:true, why:"It is a real moment, and the person must find the way."}
+    {t:"Mark the socks as packed", why:"The task uses the same words as the button, so the person only has to look for them."},
+    {t:"Find the button for all the things that are packed now", why:"You’re telling the person that there’s a button, and also what it’s called."},
+    {t:"Tap the button on the right, next to the socks", why:"You’re telling the person where to tap."},
+    {t:"You’ve just put your socks in the bag. What now?", ok:true, why:"The person can imagine this moment and has to find the way alone."}
    ]},
   {id:"t2u12-q52", lesson:"t2u12-l9", level:2, q:"What is `tabindex=\"-1\"` on the title of the list good for?", 
    options:[
-    {t:"Code can move the focus to the title, but Tab doesn’t stop there", ok:true, why:"After Return, the keyboard has a clear place again."},
-    {t:"The title is removed from the page for people who use a screen reader", why:"It stays, and a screen reader can read it."},
-    {t:"The title becomes the first stop when someone presses the Tab key", why:"A number of -1 means that Tab doesn’t stop there."},
-    {t:"The title gets smaller, so that more tools fit on the screen", why:"It doesn’t change the look."}
+    {t:"Code can move the focus to the title, but Tab doesn’t stop there", ok:true, why:"After someone taps Return, the code can move the focus here, so people who use the keyboard have a clear place again."},
+    {t:"The title is removed from the page for people who use a screen reader", why:"The title stays on the page, and a screen reader can read it."},
+    {t:"The title becomes the first stop when someone presses the Tab key", why:"With the number -1, the Tab key doesn’t stop at the title."},
+    {t:"The title gets smaller, so that more tools fit on the screen", why:"`tabindex` doesn’t change how the title looks."}
    ]},
   {id:"t2u12-q53", lesson:"t2u12-l9", level:3, 
    q:"In a test, two people try to tap a tool’s name. Nothing happens, and they go on without a problem. One person can’t find the search. What do you repair first?", 
    options:[
-    {t:"The names, because more people had this experience", why:"It didn’t stop them. Note it as “could fix”."},
-    {t:"The search, because one person couldn’t do the main job", ok:true, why:"Someone couldn’t do the main job without help."},
-    {t:"Both of them together, and also the colors of the page", why:"Then you don’t know which change helped."},
-    {t:"Nothing yet, because three people aren’t enough for a decision", why:"A person who is stuck is reason enough for a repair."}
+    {t:"The names, because more people had this experience", why:"These two people could go on without a problem. Write it down as “could fix”."},
+    {t:"The search, because one person couldn’t do the main job", ok:true, why:"This person couldn’t do the main job without help, so the search is more urgent."},
+    {t:"Both of them together, and also the colors of the page", why:"If you change everything at once, you don’t know which change helped."},
+    {t:"Nothing yet, because three people aren’t enough for a decision", why:"If even one person is stuck, you have a good reason to repair something."}
    ]},
   {id:"t2u12-q54", lesson:"t2u12-l9", level:3, q:"The app was open all night. In the morning, a tool from yesterday isn’t marked as overdue. Why?", 
    options:[
-    {t:"The due date was saved in the wrong form, so it can’t be compared", why:"Then it would be wrong at other times as well."},
-    {t:"The phone’s clock stops while the screen is off at night", why:"The clock goes on."},
-    {t:"The tests were not opened again after midnight", why:"Tests show problems, but they don’t change the page."},
-    {t:"The page was drawn yesterday and hasn’t been drawn again", ok:true, why:"`visibilitychange` lets the app draw again when someone comes back."}
+    {t:"The due date was saved in the wrong form, so it can’t be compared", why:"If the form were wrong, you’d see mistakes at other times as well."},
+    {t:"The phone’s clock stops while the screen is off at night", why:"The phone’s clock goes on while the screen is off."},
+    {t:"The tests were not opened again after midnight", why:"Tests can show you a problem, but they don’t change the page."},
+    {t:"The page was drawn yesterday and hasn’t been drawn again", ok:true, why:"The page still shows how things were yesterday. With `visibilitychange`, the app can draw it again when someone comes back."}
    ]},
   {id:"t2u12-q55", lesson:"t2u12-l10", level:1, q:"Who is a README for?", 
    options:[
-    {t:"For the browser, which must read this file before it can open the app", why:"The browser doesn’t need it."},
-    {t:"Only for the person who wrote the code", why:"It helps you too, but above all other people."},
-    {t:"For anyone who opens the project and wants to know what it does", ok:true, why:"It says what the project does and how to use it."},
-    {t:"For GitHub, which checks the project with it", why:"GitHub shows it, but doesn’t check it."}
+    {t:"For the browser, which must read this file before it can open the app", why:"The browser can open the app without a README."},
+    {t:"Only for the person who wrote the code", why:"The README helps you too, but above all it’s for other people."},
+    {t:"For anyone who opens the project and wants to know what it does", ok:true, why:"A README tells people what the project does and how to use it."},
+    {t:"For GitHub, which checks the project with it", why:"GitHub shows the README on the project’s page, but doesn’t check it."}
    ]},
   {id:"t2u12-q56", lesson:"t2u12-l10", level:1, q:"What was in Linus Torvalds’s message in 1991?", 
    options:[
-    {t:"That it was a hobby, and a question about people’s wishes", ok:true, why:"It was honest about the limits and asked for ideas."},
-    {t:"A price list for companies that wanted to buy the system", why:"Nothing was for sale. It was free."},
-    {t:"A promise that the system would soon be on every computer", why:"He said the opposite: it wouldn’t be big."},
-    {t:"A request for money, so that the work could go on", why:"He asked for opinions, not for money."}
+    {t:"That it was a hobby, and a question about people’s wishes", ok:true, why:"Torvalds wrote openly about the limits of the system and asked people for ideas."},
+    {t:"A price list for companies that wanted to buy the system", why:"Torvalds didn’t want to sell the system. It was free."},
+    {t:"A promise that the system would soon be on every computer", why:"Torvalds said the opposite: it wouldn’t be big."},
+    {t:"A request for money, so that the work could go on", why:"Torvalds asked for opinions, not for money."}
    ]},
   {id:"t2u12-q57", lesson:"t2u12-l10", level:2, q:"Which file must never go into your public repository?", 
    options:[
-    {t:"`tests.js`", why:"It holds only sample names."},
-    {t:"`sw.js`", why:"The app needs it."},
-    {t:"`manifest.webmanifest`", why:"It holds only the name, colors and icons."},
-    {t:"A backup of your real list", ok:true, why:"It holds the names of real people, and everyone could read it."}
+    {t:"`tests.js`", why:"`tests.js` holds only sample names."},
+    {t:"`sw.js`", why:"The app needs this file, and there’s no personal data in it."},
+    {t:"`manifest.webmanifest`", why:"The manifest holds only the name, colors and icons."},
+    {t:"A backup of your real list", ok:true, why:"Your backup holds the names of real people, and everyone could read them."}
    ]},
   {id:"t2u12-q58", lesson:"t2u12-l10", level:2, q:"Which sentence is the best question for a first user?", 
    options:[
-    {t:"Did you like the app, and would you give it five stars?", why:"The friendly answer is yes, and you learn nothing."},
-    {t:"What were you looking for when you last opened the app?", ok:true, why:"It asks for a real moment and shows what is missing."},
-    {t:"Do you agree that the app is easier than your notebook?", why:"The answer is already in the question."},
-    {t:"Which ten features should I add in the next few weeks?", why:"You get a long list, but you don’t know what goes wrong."}
+    {t:"Did you like the app, and would you give it five stars?", why:"A friendly person says yes, and you don’t learn anything."},
+    {t:"What were you looking for when you last opened the app?", ok:true, why:"The user thinks of a real moment, and you find out what is missing."},
+    {t:"Do you agree that the app is easier than your notebook?", why:"Your question already contains the answer that you want."},
+    {t:"Which ten features should I add in the next few weeks?", why:"You’ll get a long list of features, but you still won’t know what goes wrong."}
    ]},
   {id:"t2u12-q59", lesson:"t2u12-l10", level:3, q:"After version 2, the button **Remove** works. But one test fails now: “overdue tools come first”. What should you do?", 
    options:[
     {t:"Publish it, because the new button is what people asked for", why:"People would lose a feature that they already use."},
-    {t:"Find the change that broke the old rule before you publish", ok:true, why:"A new feature shouldn’t break an old one. The test noticed it."},
-    {t:"Delete the test, because it belongs to version 1", why:"The rule is still important in version 2."},
-    {t:"Rename the test to “overdue tools come last”", why:"Then the test would describe a wrong app."}
+    {t:"Find the change that broke the old rule before you publish", ok:true, why:"A new feature shouldn’t break an old one, and here the test noticed it in time."},
+    {t:"Delete the test, because it belongs to version 1", why:"People still need this rule in version 2, so keep the test."},
+    {t:"Rename the test to “overdue tools come last”", why:"With this name, the test would describe an app that works the wrong way."}
    ]},
   {id:"t2u12-q60", lesson:"t2u12-l10", level:3, 
    q:"Suppose a small hotel asks you for an app: guests log in, see their bill, and pay. You have just finished this unit. What is the best answer?", 
    options:[
-    {t:"Yes, and I’ll save the card numbers in `localStorage`", why:"Never. Anyone who uses that browser could read them."},
-    {t:"Yes, if the guests accept that there may be mistakes", why:"A message doesn’t make a payment safe."},
-    {t:"No, because apps for hotels are never allowed on GitHub", why:"It isn’t about hotels. It is about payments and accounts."},
-    {t:"No, but I can help you to describe what you need for a developer", ok:true, why:"Accounts and payments need an experienced developer. You can bring a clear plan."}
+    {t:"Yes, and I’ll save the card numbers in `localStorage`", why:"Never save card numbers there. Anyone who uses that browser could read them."},
+    {t:"Yes, if the guests accept that there may be mistakes", why:"Payments don’t become safe because you warn people about mistakes."},
+    {t:"No, because apps for hotels are never allowed on GitHub", why:"Hotels aren’t the problem. The guests’ accounts and payments are."},
+    {t:"No, but I can help you to describe what you need for a developer", ok:true, why:"Only an experienced developer should build accounts and payments, but you can help the hotel make a clear plan."}
    ]}
  ], 
  codex:[

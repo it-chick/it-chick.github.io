@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The letter that is printed on it",
-     "why": "The print is only a label."
+     "why": "The printed letter is only a label. The keyboard doesn’t know what’s printed on its keys."
     },
     {
      "t": "Its position on the keyboard",
      "ok": true,
-     "why": "The layout then decides which character belongs to that position."
+     "why": "The keyboard sends the position, and the layout decides which character belongs there."
     },
     {
      "t": "A picture of the letter",
-     "why": "The shape comes later, from a font."
+     "why": "The shape of the letter comes later, from a font."
     },
     {
      "t": "The sound of the letter in the language that you’ve chosen",
-     "why": "Sounds matter for some input methods, but a key doesn’t send them."
+     "why": "Some input methods work with sounds, but the key itself doesn’t send one."
     }
    ]
   },
@@ -62,20 +62,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Choose a word, type the sound, confirm",
-     "why": "There’s nothing to choose before you’ve typed something."
+     "why": "You can’t choose a word before you’ve typed something."
     },
     {
      "t": "Draw each stroke, and then type the word in English",
-     "why": "Drawing is possible, but it isn’t the usual way."
+     "why": "You can draw characters, but most people don’t write Japanese this way."
     },
     {
      "t": "Confirm, type, and then look the word up in a paper dictionary",
-     "why": "The dictionary is inside the software."
+     "why": "You don’t need a paper dictionary, because there’s one inside the software."
     },
     {
      "t": "Type the sound, choose a word, confirm",
      "ok": true,
-     "why": "The list is needed because many words sound the same."
+     "why": "Many Japanese words sound the same, so you have to choose the right one from a list."
     }
    ]
   },
@@ -88,19 +88,19 @@ ICA.addUnit({
     {
      "t": "To the computer, it’s only light and dark dots",
      "ok": true,
-     "why": "Text recognition has to turn the dots into characters first."
+     "why": "Text recognition has to turn the dots into characters before you can search the page."
     },
     {
      "t": "Old newspapers used other alphabets",
-     "why": "Most used the same letters as today."
+     "why": "Most old newspapers used the same letters as today."
     },
     {
      "t": "Photos are always protected by a password",
-     "why": "They usually aren’t."
+     "why": "Photos don’t usually have a password."
     },
     {
      "t": "A page has too many words for a computer to count",
-     "why": "Computers can count far more."
+     "why": "Computers can count far more words than there are on one page."
     }
    ]
   },
@@ -112,7 +112,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Together with O",
-     "why": "That’s how a German dictionary does it."
+     "why": "A German dictionary puts Ö together with O, but a Swedish one doesn’t."
     },
     {
      "t": "Before A",
@@ -121,11 +121,11 @@ ICA.addUnit({
     {
      "t": "At the end, after Z",
      "ok": true,
-     "why": "Å, Ä and Ö are the last three letters of the Swedish alphabet."
+     "why": "The last three letters of the Swedish alphabet are Å, Ä and Ö."
     },
     {
      "t": "In a separate book for words from other languages",
-     "why": "Ö is an ordinary Swedish letter."
+     "why": "Ö is an ordinary Swedish letter, so its words are in the same book."
     }
    ]
   },
@@ -137,20 +137,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Buy three laptops",
-     "why": "That’s expensive, and the hardware isn’t the problem."
+     "why": "Three laptops are expensive, and there’s nothing wrong with the one they have."
     },
     {
      "t": "Add layouts for the languages, and show how to switch",
      "ok": true,
-     "why": "It’s free, and everybody gets their letters."
+     "why": "New layouts are free, and everybody in the family gets the letters they need."
     },
     {
      "t": "Agree to write only in English",
-     "why": "The laptop should serve the family, and not the other way around."
+     "why": "The family shouldn’t have to change their languages to suit the laptop."
     },
     {
      "t": "Print the missing letters on stickers and put them on the keys, without changing a setting",
-     "why": "Stickers change the labels, but the keys still give the old characters."
+     "why": "With stickers, the keys have new labels, but they still type the old characters."
     }
    ]
   },
@@ -162,7 +162,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "idea, morning, night",
-     "why": "That’s alphabetical order, and prediction doesn’t use it."
+     "why": "These words are in alphabetical order, but prediction doesn’t use the alphabet."
     },
     {
      "t": "night, idea, morning",
@@ -170,12 +170,12 @@ ICA.addUnit({
     },
     {
      "t": "It can’t offer anything before you’ve typed the first letter of the next word",
-     "why": "Prediction starts as soon as it knows the word before."
+     "why": "The phone already knows the word *good*, so it can offer the next word right away."
     },
     {
      "t": "morning, night, idea",
      "ok": true,
-     "why": "It follows the counts: 6, 4 and 1."
+     "why": "The phone puts the words in the order of their counts: 6, 4 and 1."
     }
    ]
   },
@@ -188,19 +188,19 @@ ICA.addUnit({
     {
      "t": "10%",
      "ok": true,
-     "why": "2 + 2 + 1 = 5, and 5 ÷ 50 = 0.10."
+     "why": "The machine made 2 + 2 + 1 = 5 mistakes, and 5 ÷ 50 = 0.10. That’s 10%."
     },
     {
      "t": "4%",
-     "why": "You counted only the wrong ones."
+     "why": "You counted only the wrong characters. The missing and extra ones are mistakes too."
     },
     {
      "t": "90%",
-     "why": "That’s the share that came out right, more or less."
+     "why": "90% is more or less the share of characters that the machine got right."
     },
     {
      "t": "5%",
-     "why": "Five is the number of mistakes. Divide it by 50."
+     "why": "The machine made 5 mistakes. Divide that by 50 to get the rate."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“First name (required), last name (required)”",
-     "why": "It shuts out people with one name."
+     "why": "Somebody who has only one name can’t fill in this form."
     },
     {
      "t": "“Name (letters A–Z only, no spaces)”",
-     "why": "It refuses many real names."
+     "why": "Many real names have other letters or spaces, and this field refuses them."
     },
     {
      "t": "“What’s your name, as you’d like to see it on your card?”",
      "ok": true,
-     "why": "It leaves the form of the name to the person."
+     "why": "People can decide for themselves how to write their name."
     },
     {
      "t": "“Full legal name with all titles, as printed in your birth certificate”",
-     "why": "A sports club doesn’t need that."
+     "why": "A sports club doesn’t need all this information."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "When you write to somebody for the second time",
-     "why": "Then its memory often helps."
+     "why": "If you’ve written to somebody before, the software often remembers the name, and that helps."
     },
     {
      "t": "When you mean a rarer word and tap without looking",
      "ok": true,
-     "why": "The usual choice slips in, and it’s spelled correctly, so nobody notices."
+     "why": "You get the usual word instead of the one you mean. It’s spelled correctly, so nobody notices the mistake."
     },
     {
      "t": "Whenever the list has more than one page",
-     "why": "A long list is slower, but the order still helps."
+     "why": "A long list takes more time, but it still helps to see the most frequent choices first."
     },
     {
      "t": "Never, because the first choice is always the one that you mean",
-     "why": "It’s a good guess, and guesses can be wrong."
+     "why": "The first choice is a good guess, but it can be wrong."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of people who like the color of the keyboard",
-     "why": "It doesn’t change the number of taps."
+     "why": "The color of the keyboard doesn’t change how many taps people need."
     },
     {
      "t": "Nothing, since all languages have words",
-     "why": "They have words, but they build them in very different ways."
+     "why": "All languages have words, but they build them in very different ways."
     },
     {
      "t": "A test with people who type without using a phone or a computer at all",
-     "why": "They wouldn’t see any suggestions."
+     "why": "People who don’t use a phone or a computer wouldn’t see any suggestions."
     },
     {
      "t": "Results for other languages, especially those with rich word endings",
      "ok": true,
-     "why": "Such words are harder to predict, so the gain may be smaller."
+     "why": "It’s harder to predict words with many different endings, so people may save fewer taps in those languages."
     }
    ]
   },
@@ -288,19 +288,19 @@ ICA.addUnit({
     {
      "t": "Telling her that she was never a patient",
      "ok": true,
-     "why": "No result only means that this search didn’t match. The ë may be stored in another way."
+     "why": "The program only says that this search didn’t find her. The ë in her name may be stored in another way."
     },
     {
      "t": "Searching again with *Zoe*",
-     "why": "That’s a good idea."
+     "why": "It’s a good idea to search again without the marks."
     },
     {
      "t": "Asking her how the name was written last year",
-     "why": "That’s polite and useful."
+     "why": "This question is polite, and the answer can help you find her."
     },
     {
      "t": "Searching by date of birth as well, and comparing the results",
-     "why": "That’s a sensible second way."
+     "why": "The date of birth gives you a sensible second way to find her."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Deleting double spaces",
-     "why": "Two spaces are almost always a slip."
+     "why": "When there are two spaces, it’s almost always a slip, so nobody loses anything."
     },
     {
      "t": "None of it, because the computer only makes the list look tidy",
-     "why": "For the people in the list, two of these changes damage a name."
+     "why": "The list may look tidier, but two of these changes damage people’s names."
     },
     {
      "t": "Removing the marks",
      "ok": true,
-     "why": "It changes the name, and nobody can bring the marks back later without asking."
+     "why": "Without its marks, it’s a different name. Nobody can bring them back later without asking the person."
     },
     {
      "t": "Storing the names in a database at all, since names should be kept on paper",
-     "why": "Storage isn’t the problem. The change is."
+     "why": "It’s fine to store names in a database. The harm comes from changing them."
     }
    ]
   }
@@ -535,23 +535,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "You press a key",
-       "why": "It starts with a movement."
+       "why": "Everything starts when your finger moves."
       },
       {
        "t": "The keyboard sends the position of the key",
-       "why": "It doesn’t send a letter, only a place."
+       "why": "The keyboard sends only a place, not a letter."
       },
       {
        "t": "The software looks up that position in the current layout",
-       "why": "This is where the language comes in."
+       "why": "The language comes in at this step, because each layout gives the positions their own characters."
       },
       {
        "t": "It finds the character for that place",
-       "why": "For example Q, A or Й."
+       "why": "The character for that place could be Q, A or Й, for example."
       },
       {
        "t": "The character appears on the screen",
-       "why": "A font draws its shape."
+       "why": "A font draws the shape that you see."
       }
      ]
     },
@@ -563,20 +563,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The signals that the hardware sends to the computer for each key",
-       "why": "The keyboard still sends positions. Only their meaning changes."
+       "why": "The keyboard still sends the same positions. The software gives them a new meaning."
       },
       {
        "t": "The characters that the same keys give",
        "ok": true,
-       "why": "The keys send the same positions as before. The layout gives them other characters."
+       "why": "The keys send the same positions as before, but the Greek layout gives them other characters."
       },
       {
        "t": "The letters printed on the keys",
-       "why": "They’re paint or plastic, so they stay."
+       "why": "The letters on the keys are paint or plastic, so they don’t change."
       },
       {
        "t": "The language of all the texts that you’ve saved",
-       "why": "Saved text doesn’t change when you change the layout."
+       "why": "A new layout only changes what you type from now on. Your saved texts stay the same."
       }
      ]
     },
@@ -588,20 +588,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It was designed on purpose to make typists slow",
-       "why": "This is the popular story, and the historians in the lesson reject it."
+       "why": "Many people tell this story, but the historians in the lesson reject it."
       },
       {
        "t": "It was chosen by scientific tests as the fastest order for English",
-       "why": "Nothing in the lesson says so. The order grew out of many changes."
+       "why": "The lesson doesn’t say this. The order of the keys grew out of many changes."
       },
       {
        "t": "It’s the same in each country that uses the Latin alphabet",
-       "why": "France, Germany and Türkiye use other orders."
+       "why": "France, Germany and Türkiye use the Latin alphabet, but their keys are in a different order."
       },
       {
        "t": "Its origin is debated, and it kept changing in its first years",
        "ok": true,
-       "why": "That’s what the 2011 paper describes, and others still discuss parts of the story."
+       "why": "The 2011 paper describes these changes, and other people still discuss parts of the story."
       }
      ]
     },
@@ -614,22 +614,22 @@ ICA.addUnit({
       [
        "Dead key",
        "You press the mark first, and it waits for a letter",
-       "Nothing appears after the first press. That’s why it’s called dead."
+       "It’s called a dead key because nothing appears when you first press it."
       ],
       [
        "Long press",
        "You hold a letter, and related letters appear",
-       "It’s the usual way on phones."
+       "On phones, this is the usual way to get related letters."
       ],
       [
        "Changing key",
        "You type a letter, and the next key turns it into another",
-       "On the Nigerian example, *a* and a semicolon give *ə*."
+       "For example, *a* and then a semicolon give *ə* on the Nigerian layout."
       ],
       [
        "A layout of its own",
        "The letter gets a real key",
-       "It’s the most work to make and the quickest to use."
+       "It takes the most work to make a layout like this, but it’s the quickest one to use."
       ]
      ]
     },
@@ -646,27 +646,27 @@ ICA.addUnit({
       {
        "t": "Add Polish in the settings of the computer",
        "b": 0,
-       "why": "The same keys can now give ł and ż."
+       "why": "With the Polish layout, the same keys can also give ł and ż."
       },
       {
        "t": "Buy a keyboard with larger keys",
        "b": 1,
-       "why": "It may be more comfortable, but it gives the same characters."
+       "why": "Larger keys may be more comfortable, but they give the same characters."
       },
       {
        "t": "Switch from US English to Hausa",
        "b": 0,
-       "why": "The positions stay, and the characters change."
+       "why": "The positions of the keys stay the same, but they give other characters."
       },
       {
        "t": "Clean the keys and replace a broken one",
        "b": 1,
-       "why": "Useful, but no new letters come from it."
+       "why": "It’s useful to clean and repair the keys, but it doesn’t give you any new letters."
       },
       {
        "t": "Install a free layout for several Nigerian languages",
        "b": 0,
-       "why": "It adds new combinations for letters such as ɗ."
+       "why": "The new layout adds key combinations for letters such as ɗ."
       }
      ]
     },
@@ -679,19 +679,19 @@ ICA.addUnit({
       {
        "t": "auiw",
        "ok": true,
-       "why": "Q gives A, and Z gives W. U and I are in the same place in both layouts."
+       "why": "On the French layout, the Q key gives A and the Z key gives W. U and I are in the same place on both."
       },
       {
        "t": "quiz",
-       "why": "That would need the English layout, or a word without Q and Z."
+       "why": "You’d get *quiz* with the English layout, but Q and Z are in other places on the French one."
       },
       {
        "t": "qui, and then nothing, because French has no letter for the last key",
-       "why": "The last key does have a letter in French: W."
+       "why": "The last key does give a letter on the French layout: W."
       },
       {
        "t": "zuiq",
-       "why": "Q and Z don’t change places with each other. Q goes with A, and Z with W."
+       "why": "Q and Z don’t change places with each other. Q changes with A, and Z changes with W."
       }
      ]
     },
@@ -996,23 +996,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "They think of the sound of the word",
-       "why": "The sound comes first, not the shape."
+       "why": "They think of the sound first and not of the shape."
       },
       {
        "t": "They type the letters *kouen*",
-       "why": "Ordinary keys are enough."
+       "why": "They can type the sound with ordinary keys."
       },
       {
        "t": "The software shows the sound signs こうえん",
-       "why": "Letters become Japanese sound signs."
+       "why": "The software turns the letters into Japanese sound signs."
       },
       {
        "t": "The software offers several words with this sound",
-       "why": "The candidate list opens."
+       "why": "The list of candidates opens, because several words sound like this."
       },
       {
        "t": "They tap 公園, and it goes into the message",
-       "why": "A person confirms the choice."
+       "why": "The software only makes suggestions. A person has to confirm the right one."
       }
      ]
     },
@@ -1024,20 +1024,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The software is too old to hold all the characters",
-       "why": "Even modern software needs the list."
+       "why": "Modern software needs the list too, so its age isn’t the reason."
       },
       {
        "t": "People like to see many characters while they type a message",
-       "why": "It isn’t there for fun. It solves a problem."
+       "why": "The list isn’t there for fun. It solves a problem that comes up while you type."
       },
       {
        "t": "Each character has several shapes that mean the same",
-       "why": "The candidates are different words, not different shapes of one."
+       "why": "The candidates in the list are different words, not different shapes of one character."
       },
       {
        "t": "One sound can be written as several words",
        "ok": true,
-       "why": "The software can’t know for sure which one you mean, so it asks."
+       "why": "The software can’t be sure which word you mean, so it asks you."
       }
      ]
     },
@@ -1050,22 +1050,22 @@ ICA.addUnit({
       [
        "Type *shi*, and pick 十 from a row",
        "By sound",
-       "Pinyin gives you all the characters with that sound."
+       "You type the sound in pinyin, and you see all the characters that have it."
       ],
       [
        "Press the keys for the parts of 是",
        "By shape",
-       "The method asks what the character is made of."
+       "With this method, you type the parts that the character is made of."
       ],
       [
        "Type ㅎ, ㅏ, ㄴ and get 한",
        "Building one block from letters",
-       "Korean letters are put together, and there’s nothing to choose."
+       "The software puts the Korean letters together into one block, so you don’t have to choose anything."
       ],
       [
        "Type a consonant and a vowel and get ሉ",
        "One sign for a consonant with its vowel",
-       "That’s how the Amharic keyboard in this lesson works."
+       "On the Amharic keyboard in this lesson, you type a consonant and a vowel and get one sign."
       ]
      ]
     },
@@ -1082,27 +1082,27 @@ ICA.addUnit({
       {
        "t": "You know how the word is spoken",
        "b": 0,
-       "why": "Then you can type its sound."
+       "why": "If you know how the word is spoken, you can type its sound."
       },
       {
        "t": "You see an unknown character on a sign and don’t know how to say it",
        "b": 1,
-       "why": "You can describe its parts."
+       "why": "You don’t know the sound, but you can see the parts of the character and type those."
       },
       {
        "t": "You speak Mandarin at home",
        "b": 0,
-       "why": "Pinyin follows Mandarin sounds."
+       "why": "Pinyin follows the sounds of Mandarin, and you already know them."
       },
       {
        "t": "You know the character well, but not its Mandarin sound",
        "b": 1,
-       "why": "The shape is enough."
+       "why": "You know what the character looks like, and that’s enough for typing by shape."
       },
       {
        "t": "You’re dictating a long message to yourself in your head",
        "b": 0,
-       "why": "The words come to you as sounds."
+       "why": "When you speak the message in your head, the words come to you as sounds."
       }
      ]
     },
@@ -1114,22 +1114,22 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "page",
-     "why": "21 divided by 8 is 2 and a bit. Pages 1 and 2 hold the first 16, so number 21 is on page 3. No wonder people type whole words instead.",
+     "why": "21 divided by 8 is 2 and a bit. Pages 1 and 2 hold the first 16 characters, so number 21 is on page 3. No wonder people type whole words instead.",
      "wrongs": [
       {
        "v": 2,
        "tol": 0,
-       "why": "Two pages hold only 16 characters. You need one more page."
+       "why": "Two pages hold only 16 characters, so you need one more page."
       },
       {
        "v": 21,
        "tol": 0,
-       "why": "That’s the place in the list, not the page."
+       "why": "21 is the character’s place in the list. The question asks for the page."
       },
       {
        "v": 2.625,
        "tol": 0.01,
-       "why": "Good division, but a page is a whole number. Round up."
+       "why": "You divided correctly, but a page is a whole number. Round up."
       }
      ]
     },
@@ -1142,19 +1142,19 @@ ICA.addUnit({
       {
        "t": "The two go together, but the study can’t say which causes which",
        "ok": true,
-       "why": "Weaker readers may choose to type more, or a third thing may explain both."
+       "why": "Maybe weaker readers choose to type more, or maybe a third thing explains both."
       },
       {
        "t": "The study is useless, because it was done in only three cities",
-       "why": "Three cities and thousands of children tell us something. It just isn’t proof of a cause."
+       "why": "You can learn something from thousands of children in three cities. The study just doesn’t prove a cause."
       },
       {
        "t": "So children should stop using phones and computers completely",
-       "why": "That goes far beyond the result."
+       "why": "The study didn’t show anything like this, so the advice goes much too far."
       },
       {
        "t": "It’s true, since thousands of children took part in it",
-       "why": "A large number doesn’t turn a link into a cause."
+       "why": "The study found a link. Even with thousands of children, a link doesn’t prove a cause."
       }
      ]
     },
@@ -1445,27 +1445,27 @@ ICA.addUnit({
       {
        "t": "You type *Good*, and the phone offers *morning*",
        "b": 0,
-       "why": "It looks forward to the next word."
+       "why": "The phone guesses the next word, so this is prediction."
       },
       {
        "t": "You type *teh*, and it becomes *the*",
        "b": 1,
-       "why": "Two letters had changed places."
+       "why": "Two letters had changed places, and the phone corrected them."
       },
       {
        "t": "A search box adds *near me* to your question",
        "b": 0,
-       "why": "Many people have typed it before you."
+       "why": "Many people have typed these words before you, so the search box expects them."
       },
       {
        "t": "Your friend Aoife’s name turns into *Alfie*",
        "b": 1,
-       "why": "The name wasn’t on the list, so it was treated as a slip."
+       "why": "The phone didn’t find *Aoife* in its list, so it treated the name as a slip."
       },
       {
        "t": "After *See you*, the phone shows *tomorrow, soon, later*",
        "b": 0,
-       "why": "These are three likely next words."
+       "why": "The phone offers three words that are likely to come next."
       }
      ]
     },
@@ -1478,22 +1478,22 @@ ICA.addUnit({
       [
        "garfen",
        "One wrong letter",
-       "F is next to D on many keyboards."
+       "F is next to D on many keyboards, so it’s easy to hit the wrong key."
       ],
       [
        "gaden",
        "One letter missing",
-       "The R is gone."
+       "The R in *garden* is missing."
       ],
       [
        "gardeen",
        "One letter too many",
-       "There’s an extra E."
+       "This word has one E too many."
       ],
       [
        "gadren",
        "Two neighbors have changed places",
-       "D and R were typed in the wrong order."
+       "D and R are both there, but in the wrong order."
       ]
      ]
     },
@@ -1505,17 +1505,17 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "words",
-     "why": "*Room*, *book* and *boot* each have one different letter, and *bloom* has one letter more. *Look* and *cook* differ in two letters. And perhaps the person really meant *boom*.",
+     "why": "*Room*, *book* and *boot* each have one different letter, and *bloom* has one letter more. *Look* and *cook* differ in two letters. Of course, the person may really have meant *boom*.",
      "wrongs": [
       {
        "v": 3,
        "tol": 0,
-       "why": "Did you find *bloom*? A missing letter is a slip, too."
+       "why": "Did you find *bloom*? If somebody leaves out a letter, that’s a slip too."
       },
       {
        "v": 6,
        "tol": 0,
-       "why": "Compare letter by letter: *look* and *cook* differ from *boom* in two places."
+       "why": "Compare the words letter by letter. *Look* and *cook* differ from *boom* in two places."
       }
      ]
     },
@@ -1527,20 +1527,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Finnish has no fixed spelling, so any program must fail",
-       "why": "Finnish spelling is very regular. The list is the problem."
+       "why": "Finnish spelling is very regular. The problem is the program’s list."
       },
       {
        "t": "The word is too long for a computer to store",
-       "why": "Computers store much longer words without trouble."
+       "why": "Computers can store much longer words without any trouble."
       },
       {
        "t": "The writer should have used an English word instead",
-       "why": "The word is correct where it stands."
+       "why": "The word is correct Finnish, so the writer doesn’t need another one."
       },
       {
        "t": "This form of the word isn’t in its list",
        "ok": true,
-       "why": "A list of whole words can’t hold all the forms of a language with rich endings."
+       "why": "In a language with rich endings, words have so many forms that a list of whole words can’t hold them all."
       }
      ]
     },
@@ -1553,19 +1553,19 @@ ICA.addUnit({
       {
        "t": "She should keep them, since fewer taps may matter more to her than speed",
        "ok": true,
-       "why": "The study measured speed in a large group. It says nothing against her reason."
+       "why": "The study measured speed in a large group. Your aunt uses suggestions because of her hands, and nothing in the study speaks against that."
       },
       {
        "t": "She should turn them off, because the study shows that they make people slow",
-       "why": "It showed a link in a large group, and speed isn’t her problem."
+       "why": "The study found a link in a large group, but your aunt isn’t worried about speed."
       },
       {
        "t": "She should type faster, so that the suggestions work better",
-       "why": "That would hurt, and it isn’t how they work."
+       "why": "Typing faster would hurt her hands, and it wouldn’t improve the suggestions."
       },
       {
        "t": "The study must be wrong, because she likes them",
-       "why": "Both can be true: slower on average, and useful for her."
+       "why": "The study can be right, and the suggestions can still be useful for her. People were slower on average."
       }
      ]
     },
@@ -1579,31 +1579,31 @@ ICA.addUnit({
       {
        "t": "“Many keyboards learn from what you type.”",
        "flag": false,
-       "why": "That’s right, and it’s easy to check in the settings."
+       "why": "This sentence is fine, and you can easily check it in the settings."
       },
       " ",
       {
        "t": "“They always send all your messages to the company.”",
        "flag": true,
-       "why": "Some do the learning on the phone. *Always* and *all* go too far."
+       "why": "Some keyboards do the learning on the phone, so *always* and *all* go too far."
       },
       " ",
       {
        "t": "“You can usually turn the learning off.”",
        "flag": false,
-       "why": "Many keyboards have such a setting."
+       "why": "This sentence is fine, because many keyboards have such a setting."
       },
       " ",
       {
        "t": "“Suggestions make all people write badly.”",
        "flag": true,
-       "why": "One study found shorter and more predictable captions. That isn’t *badly*, and not *all people*."
+       "why": "One study found that captions were shorter and more predictable. That doesn’t mean *badly*, and it doesn’t mean *all people*."
       },
       " ",
       {
        "t": "“Names that aren’t in the dictionary may be marked as mistakes.”",
        "flag": false,
-       "why": "That’s how a word list works."
+       "why": "This sentence is fine. A program with a word list may mark any word that isn’t on it."
       }
      ]
     },
@@ -1881,23 +1881,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Straighten the picture and make it clearer",
-       "why": "The program needs clean shapes."
+       "why": "The program needs clean shapes before it can read anything."
       },
       {
        "t": "Find the columns and the lines",
-       "why": "Otherwise it reads across two columns."
+       "why": "Without this step, the program might read straight across two columns."
       },
       {
        "t": "Recognize the characters in each line",
-       "why": "Shapes become letters."
+       "why": "In this step, the program turns shapes into letters."
       },
       {
        "t": "Compare with what’s likely in the language",
-       "why": "*Modern* wins over *rnodern*."
+       "why": "The program picks *modern* over *rnodern*, because *modern* is a likely word."
       },
       {
        "t": "Let a person check names and numbers",
-       "why": "The language step can’t repair those."
+       "why": "The language step can’t repair names and numbers, so a person has to look at them."
       }
      ]
     },
@@ -1909,22 +1909,22 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0.01,
      "unit": "%",
-     "why": "60 + 25 + 15 = 100 mistakes. 100 ÷ 5,000 = 0.02, and that’s 2%. It sounds small, but it’s two mistakes in each hundred characters, or about one in each long line.",
+     "why": "60 + 25 + 15 = 100 mistakes. 100 ÷ 5,000 = 0.02, and that’s 2%. It sounds small, but it means two mistakes in every hundred characters, or about one in each long line.",
      "wrongs": [
       {
        "v": 1.2,
        "tol": 0.01,
-       "why": "You counted only the wrong characters. Missing and extra ones count too."
+       "why": "You counted only the wrong characters. The missing and extra ones count too."
       },
       {
        "v": 0.02,
        "tol": 0.001,
-       "why": "That’s the right number before you turn it into percent."
+       "why": "Your division is right. Now turn 0.02 into percent."
       },
       {
        "v": 98,
        "tol": 0.1,
-       "why": "That’s the share of characters that came out right."
+       "why": "98% is the share of characters that came out right."
       }
      ]
     },
@@ -1936,20 +1936,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Can A also reach 0%?",
-       "why": "No system reaches that on old paper, and it’s the wrong first question."
+       "why": "No system reaches 0% on old paper, and you need to know something else first."
       },
       {
        "t": "Why is B so bad?",
-       "why": "We don’t know yet that B is worse."
+       "why": "You don’t know yet whether B is really worse."
       },
       {
        "t": "Which of you has worked with more libraries in more countries?",
-       "why": "Experience is nice, but it doesn’t explain the numbers."
+       "why": "It’s nice if a company has experience, but it doesn’t explain the two numbers."
       },
       {
        "t": "What did each of you count, and on which pages?",
        "ok": true,
-       "why": "A may count characters on clean print, and B words on old paper."
+       "why": "Maybe A counted characters on clean print, and B counted words on old paper. Then you can’t compare the numbers."
       }
      ]
     },
@@ -1962,22 +1962,22 @@ ICA.addUnit({
       [
        "Marks look like dirt",
        "A dot under a letter on old, spotted paper",
-       "The machine may drop it, or see one where there’s none."
+       "The machine may leave out the dot, or see a dot where there’s only dirt."
       ],
       [
        "Letters run together",
        "A quick note written by hand",
-       "It’s hard to say where a letter ends."
+       "In quick handwriting, it’s hard to say where one letter ends and the next begins."
       ],
       [
        "Few examples to learn from",
        "A book in a language with little digital text",
-       "Then even clear print is read badly."
+       "If a machine has seen few examples of a language, it reads even clear print badly."
       ],
       [
        "The language step goes wrong",
        "A rare family name turned into a common word",
-       "It prefers what it already knows."
+       "The language step prefers words that it already knows, so it may change a rare name."
       ]
      ]
     },
@@ -1991,49 +1991,49 @@ ICA.addUnit({
       {
        "t": "Meeting",
        "flag": false,
-       "why": "All the letters are right."
+       "why": "The machine read all the letters of *Meeting* correctly."
       },
       " ",
       {
        "t": "on",
        "flag": false,
-       "why": "This one is fine."
+       "why": "The machine read *on* correctly."
       },
       " ",
       {
        "t": "May",
        "flag": false,
-       "why": "Correct."
+       "why": "The original says *May* too, so the machine got it right."
       },
       " ",
       {
        "t": "18",
        "flag": true,
-       "why": "The original says 10. A zero became an eight, and people would come on the wrong day."
+       "why": "The original says 10. The machine turned the zero into an eight, and people would come on the wrong day."
       },
       " in ",
       {
        "t": "Roorn",
        "flag": true,
-       "why": "The *m* was read as *r* and *n*."
+       "why": "The machine read the *m* as *r* and *n*."
       },
       " ",
       {
        "t": "6.",
        "flag": false,
-       "why": "Correct."
+       "why": "The room number is 6 in the original too."
       },
       " Bring the ",
       {
        "t": "1ist",
        "flag": true,
-       "why": "It begins with the number 1, and not with the letter *l*."
+       "why": "This word begins with the number 1 instead of the letter *l*."
       },
       " of ",
       {
        "t": "names.",
        "flag": false,
-       "why": "Correct."
+       "why": "The machine read all the letters of *names* correctly."
       }
      ]
     },
@@ -2050,27 +2050,27 @@ ICA.addUnit({
       {
        "t": "“I found no article with this spelling.”",
        "b": 0,
-       "why": "It says exactly what you did."
+       "why": "This sentence only says what you searched for and what you found, so it’s careful."
       },
       {
        "t": "“The newspaper never wrote about her.”",
        "b": 1,
-       "why": "Her name may have been read wrongly."
+       "why": "The machine may have read her name wrongly, so you can’t be sure."
       },
       {
        "t": "“The text below was read by a machine. See the picture.”",
        "b": 0,
-       "why": "Readers know what they’re looking at."
+       "why": "This sentence tells readers what they’re looking at, and where they can check it."
       },
       {
        "t": "“The archive is complete, because all pages can be searched.”",
        "b": 1,
-       "why": "A search only finds what was recognized correctly."
+       "why": "A search finds only the words that the machine recognized correctly."
       },
       {
        "t": "“I also tried *Ernma*, because *rn* and *m* look alike.”",
        "b": 0,
-       "why": "Clever, and it often works."
+       "why": "It’s clever to try a likely reading mistake, and it often works."
       }
      ]
     },
@@ -2385,27 +2385,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "dag",
-       "why": "D comes early."
+       "why": "D comes early in the alphabet."
       },
       {
        "t": "ost",
-       "why": "O is before S."
+       "why": "O comes before S."
       },
       {
        "t": "sol",
-       "why": "S comes next here."
+       "why": "S comes after O, but before Æ."
       },
       {
        "t": "æble",
-       "why": "Æ is the first letter after Z."
+       "why": "In Danish, Æ is the first letter after Z."
       },
       {
        "t": "ø",
-       "why": "Ø follows Æ."
+       "why": "Ø comes right after Æ."
       },
       {
        "t": "å",
-       "why": "Å is the very last letter."
+       "why": "Å is the very last letter of the Danish alphabet."
       }
      ]
     },
@@ -2417,20 +2417,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Look under Z, since Ø is close to Z",
-       "why": "The name begins with S. Only its second letter is Ø."
+       "why": "*Søren* begins with S, and only the second letter is Ø."
       },
       {
        "t": "Look after all the names with *Sy*",
        "ok": true,
-       "why": "In Danish, Ø comes after Z, so *Sø* follows *Sy*."
+       "why": "In Danish, Ø comes after Z, so *Sø* comes after *Sy*."
       },
       {
        "t": "Look between *Sorem* and *Soret*",
-       "why": "That works where ø counts as a kind of o, but not in a Danish list."
+       "why": "This works in lists where ø counts as a kind of o, but not in a Danish one."
       },
       {
        "t": "Ask Søren to use another name in the list",
-       "why": "The name is fine. The reader needs the right order."
+       "why": "Søren’s name is fine. Your colleague needs to know the right order."
       }
      ]
     },
@@ -2443,22 +2443,22 @@ ICA.addUnit({
       [
        "By basic letters, then marks",
        "role, rôle, roles",
-       "The mark counts only when the letters are the same."
+       "All three words begin with the same letters. The mark on *rôle* counts only when the letters are the same."
       ],
       [
        "By the number of strokes",
        "王, 刘, 张",
-       "4, 6 and 7 strokes."
+       "These characters have 4, 6 and 7 strokes."
       ],
       [
        "By the character’s number",
        "Zoe, apple",
-       "Capitals come first, so Z is before a."
+       "Capital letters have lower numbers, so Z comes before a."
       ],
       [
        "By a letter made of two signs",
        "hora, chlieb",
-       "In Slovak, *ch* is one letter after *h*."
+       "In Slovak, *ch* is one letter, and it comes after *h*."
       ]
      ]
     },
@@ -2470,20 +2470,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The document has been locked by its author against all searches",
-       "why": "Then you’d usually find nothing at all, for any word."
+       "why": "If the document were locked, you’d usually find nothing for any word."
       },
       {
        "t": "The word is too short to be found",
-       "why": "Searches find short words, too."
+       "why": "A search can find short words too."
       },
       {
        "t": "French words can’t be searched on an English computer",
-       "why": "They can, if the program compares the letters properly."
+       "why": "An English computer can find French words if the program compares the letters properly."
       },
       {
        "t": "The é is stored in two different ways",
        "ok": true,
-       "why": "One is a single character, and the other is *e* plus an accent. They look the same."
+       "why": "One é is a single character, and the other is *e* plus an accent. They look the same to you, but not to the program."
       }
      ]
     },
@@ -2500,27 +2500,27 @@ ICA.addUnit({
       {
        "t": "Thai text without spaces between words",
        "b": 0,
-       "why": "It has to find the borders first."
+       "why": "There are no spaces, so the program first has to find where each word begins and ends."
       },
       {
        "t": "*Talo* and *talostani* in Finnish",
        "b": 1,
-       "why": "Both are forms of the word for house."
+       "why": "Both are forms of the Finnish word for house, so the program has to connect them."
       },
       {
        "t": "Khmer text, where spaces mark phrases",
        "b": 0,
-       "why": "The spaces don’t show the words."
+       "why": "In Khmer, a space shows where a phrase ends, so the program has to find the words itself."
       },
       {
        "t": "*Colleges* and *and-colleges* in Arabic",
        "b": 1,
-       "why": "One form has a small word attached to it."
+       "why": "In the second form, the small word for *and* is attached to *colleges*."
       },
       {
        "t": "*House* and *houses* in English",
        "b": 1,
-       "why": "It’s a small ending, but the same kind of job."
+       "why": "The ending is small, but the program still has to connect the two forms."
       }
      ]
     },
@@ -2532,22 +2532,22 @@ ICA.addUnit({
      "answer": 1070,
      "tol": 0,
      "unit": "cards",
-     "why": "26 × 40 = 1,040, and 3 × 10 = 30. Together that’s 1,070. The 30 extra cards are at the very end, after Z.",
+     "why": "26 × 40 = 1,040, and 3 × 10 = 30. Together, that’s 1,070 cards. The 30 extra cards are at the very end, after Z.",
      "wrongs": [
       {
        "v": 1040,
        "tol": 0,
-       "why": "That’s A to Z only. The three letters after Z are missing."
+       "why": "You counted only A to Z. The cards for the three letters after Z are missing."
       },
       {
        "v": 1160,
        "tol": 0,
-       "why": "You gave Å, Ä and Ö 40 cards each. They have only 10."
+       "why": "You gave Å, Ä and Ö 40 cards each, but they have only 10."
       },
       {
        "v": 1050,
        "tol": 0,
-       "why": "You added 10 cards once. There are three letters with 10 cards each."
+       "why": "You added 10 cards only once, but there are three letters with 10 cards each."
       }
      ]
     },
@@ -2848,22 +2848,22 @@ ICA.addUnit({
       [
        "Nguyễn Tấn Dũng",
        "People say “Mr. Dũng”, and not “Mr. Nguyễn”",
-       "In Vietnam, the given name is used even formally."
+       "In Vietnam, people use the given name even when they’re being formal."
       ],
       [
        "Guðmundur Gunnarsson",
        "The second part says whose son he is",
-       "It’s a patronymic, not a family name."
+       "*Gunnarsson* is a patronymic, not a family name."
       ],
       [
        "José Eduardo Santos Tavares Melo Silva",
        "There can be several family names",
-       "That’s common in Brazil."
+       "In Brazil, it’s common to have several family names."
       ],
       [
        "Isa bin Osman",
        "*Bin* means “son of”",
-       "So “Mr. Osman” would be his father."
+       "Osman is his father’s name, so “Mr. Osman” would be his father."
       ]
      ]
     },
@@ -2880,27 +2880,27 @@ ICA.addUnit({
       {
        "t": "The field isn’t empty",
        "b": 0,
-       "why": "The library needs something to write on the card."
+       "why": "The library needs a name to write on the card."
       },
       {
        "t": "At least two words",
        "b": 1,
-       "why": "People with one name can’t sign up."
+       "why": "People who have only one name couldn’t sign up."
       },
       {
        "t": "Only letters from A to Z",
        "b": 1,
-       "why": "It refuses marks, spaces and apostrophes."
+       "why": "This check refuses marks, spaces and apostrophes, and many names have them."
       },
       {
        "t": "Tell people if the card has room for only 40 characters",
        "b": 0,
-       "why": "It’s an honest limit, and they can choose how to shorten."
+       "why": "The library is open about the limit, and people can choose how to shorten their name."
       },
       {
        "t": "No capital letter in the middle of a word",
        "b": 1,
-       "why": "*McNamara* and *DeShawn* have one."
+       "why": "Names like *McNamara* and *DeShawn* have a capital letter in the middle."
       }
      ]
     },
@@ -2912,20 +2912,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Those 312 people belong to one family",
-       "why": "The period isn’t a name. It’s a way out."
+       "why": "The period isn’t a real name. People typed it to get past the form."
       },
       {
        "t": "The form forced people without a last name to type something",
        "ok": true,
-       "why": "They escaped the red box with the shortest thing that worked."
+       "why": "These people had no last name to type, so they used the shortest thing that the form accepted."
       },
       {
        "t": "Those people didn’t take the form seriously, so their entries should be deleted",
-       "why": "They took it seriously enough to find a way through."
+       "why": "These people did take the form seriously, because they looked for a way to finish it."
       },
       {
        "t": "The keyboard had a problem on that day",
-       "why": "The same “mistake” 312 times points to a rule."
+       "why": "If the same “mistake” happens 312 times, a rule in the form is probably causing it."
       }
      ]
     },
@@ -2937,20 +2937,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Every company has to add all missing marks at once",
-       "why": "The authority said that the right isn’t absolute."
+       "why": "The authority said that people have a right to correction, but that the right isn’t absolute."
       },
       {
        "t": "Marks aren’t part of a name, so nobody can complain",
-       "why": "It took such complaints seriously and examined them."
+       "why": "The authority took such complaints seriously and examined them."
       },
       {
        "t": "Only people with an Irish passport can ask for the mark to be added to their name",
-       "why": "The right belongs to the person’s data, not to one passport."
+       "why": "The right is about a person’s data. It doesn’t depend on having an Irish passport."
       },
       {
        "t": "People have a right to correction, but each case is looked at separately",
        "ok": true,
-       "why": "It depends on what the name is used for, among other things."
+       "why": "The decision depends on what the name is used for, among other things."
       }
      ]
     },
@@ -2967,17 +2967,17 @@ ICA.addUnit({
       {
        "v": 27,
        "tol": 0,
-       "why": "That’s the length of the name. Subtract it from 40."
+       "why": "The name is 27 characters long. Subtract that from 40."
       },
       {
        "v": 16,
        "tol": 0,
-       "why": "You left out the three spaces."
+       "why": "You left out the three spaces, but they count too."
       },
       {
        "v": 24,
        "tol": 0,
-       "why": "That’s the number of letters without the spaces."
+       "why": "24 is the number of letters without the spaces."
       }
      ]
     },
@@ -2991,31 +2991,31 @@ ICA.addUnit({
       {
        "t": "“Write your name the way you’d like to see it.”",
        "flag": false,
-       "why": "It’s clear and open."
+       "why": "This text is clear, and it leaves the choice to the person."
       },
       " ",
       {
        "t": "“Please enter your real name.”",
        "flag": true,
-       "why": "Somebody who has just typed a real name reads an accusation."
+       "why": "Somebody who has just typed their real name would feel accused of lying."
       },
       " ",
       {
        "t": "“Our card has room for 40 characters. How should we shorten your name?”",
        "flag": false,
-       "why": "It names the limit as the card’s limit, and asks."
+       "why": "This text says that the limit comes from the card, and it asks the person what they’d like."
       },
       " ",
       {
        "t": "“Error: names have two parts.”",
        "flag": true,
-       "why": "They don’t always."
+       "why": "Some names don’t have two parts."
       },
       " ",
       {
        "t": "“Please write the name from your passport, because the airline checks it.”",
        "flag": false,
-       "why": "It gives a reason, and here the exact form matters."
+       "why": "This text gives a reason, and an airline does need the exact form of the name."
       },
       " ",
       {
@@ -3099,20 +3099,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of keys on a keyboard, from the smallest to the largest",
-     "why": "That’s the size of the hardware."
+     "why": "The number of keys tells you the size of the keyboard. A layout is something else."
     },
     {
      "t": "The shape and color of the keys",
-     "why": "A layout has nothing to do with looks."
+     "why": "A layout has nothing to do with how the keys look."
     },
     {
      "t": "The list that says which character each key gives",
      "ok": true,
-     "why": "It’s software, so you can change it in the settings."
+     "why": "A layout is software, so you can change it in the settings."
     },
     {
      "t": "A program that corrects your spelling while you type",
-     "why": "That’s autocorrect."
+     "why": "The program that corrects your spelling is called autocorrect."
     }
    ]
   },
@@ -3124,20 +3124,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It deletes the last letter that you typed",
-     "why": "That’s the backspace key."
+     "why": "To delete the last letter, you press the backspace key."
     },
     {
      "t": "It waits, and adds a mark to the next letter",
      "ok": true,
-     "why": "You press the mark, nothing happens, and then the letter appears with it."
+     "why": "When you press the mark, nothing happens at first. Then you type the letter, and it appears with the mark."
     },
     {
      "t": "It’s a key that has stopped working",
-     "why": "It works very well. It’s only silent at first."
+     "why": "A dead key works very well. You just don’t see anything after the first press."
     },
     {
      "t": "It locks the whole keyboard, so that nobody else can type",
-     "why": "That would be a screen lock."
+     "why": "To keep other people from typing, you’d use a screen lock."
     }
    ]
   },
@@ -3149,20 +3149,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Passwords only work in the country where you made them",
-     "why": "Passwords don’t know countries."
+     "why": "A password works the same way in every country."
     },
     {
      "t": "The hotel has changed your password, because you’re a guest",
-     "why": "A hotel can’t do that."
+     "why": "A hotel can’t change your password."
     },
     {
      "t": "Your fingers type more slowly abroad",
-     "why": "Speed doesn’t change the letters."
+     "why": "You get the same letters whether you type fast or slowly."
     },
     {
      "t": "The hotel computer uses another layout",
      "ok": true,
-     "why": "The same keys give other characters there, and you often can’t see them in a password box."
+     "why": "On the hotel computer, the same keys give other characters. You often can’t see them in a password box."
     }
    ]
   },
@@ -3175,19 +3175,19 @@ ICA.addUnit({
     {
      "t": "Hold down the l and look for ł",
      "ok": true,
-     "why": "On most phones, a long press shows related letters."
+     "why": "On most phones, you see related letters when you hold a key down."
     },
     {
      "t": "Write *Malgorzata*, since nobody will notice",
-     "why": "The visitor will notice. It’s their name."
+     "why": "The visitor will notice, because it’s their name."
     },
     {
      "t": "Ask the visitor for an easier name for the list",
-     "why": "The problem is in the typing, not in the name."
+     "why": "The name is fine. The volunteer just needs a way to type it."
     },
     {
      "t": "Copy the name by hand, take a photo, and store the photo instead of the name",
-     "why": "A photo can’t be sorted or searched easily."
+     "why": "You can’t easily sort or search a photo."
     }
    ]
   },
@@ -3199,20 +3199,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The test must have been wrong, because the better layout always wins",
-     "why": "A good result and little use can both be true."
+     "why": "A layout can do well in a test and still not be used much."
     },
     {
      "t": "People in that country don’t like typing",
-     "why": "Nothing points to that."
+     "why": "The question doesn’t say anything like that."
     },
     {
      "t": "Habit and the keyboards on sale can matter more than speed",
      "ok": true,
-     "why": "A layout has to reach people. Winning a test isn’t enough."
+     "why": "It isn’t enough to win a test. People also have to find the layout on the keyboards they buy, and change their habits."
     },
     {
      "t": "Three months were too short, so nobody can say anything about speed",
-     "why": "The test did show a gain. The question is why people didn’t change."
+     "why": "The test did show that people typed faster. The question is why they still didn’t change."
     }
    ]
   },
@@ -3224,20 +3224,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A shared layout has fewer letters, so it’s easier to learn",
-     "why": "It needs more letters, because it serves more languages."
+     "why": "A shared layout serves more languages, so it needs more letters, not fewer."
     },
     {
      "t": "Colleagues with different languages use the same computers",
      "ok": true,
-     "why": "With one layout, nobody has to switch before writing a name or a letter."
+     "why": "If everybody uses one layout, nobody has to switch before they write a name or a letter."
     },
     {
      "t": "Each language has the same letters in any case",
-     "why": "They don’t. Tshivenḓa has letters such as ḓ and ṱ."
+     "why": "The languages don’t all have the same letters. Tshivenḓa has ḓ and ṱ, for example."
     },
     {
      "t": "Software can store only one layout at a time for each country",
-     "why": "Computers can hold many layouts."
+     "why": "A computer can hold many layouts at the same time."
     }
    ]
   },
@@ -3249,20 +3249,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A special keyboard with one key for each character of the language",
-     "why": "No such keyboard is needed, because the work happens in software."
+     "why": "You don’t need a keyboard like that, because software does the work."
     },
     {
      "t": "A way of holding the phone while you type",
-     "why": "It’s about characters, not about hands."
+     "why": "An input method is about typing characters. It doesn’t matter how you hold the phone."
     },
     {
      "t": "Software that turns key presses into the characters of a script",
      "ok": true,
-     "why": "It lets a small keyboard write thousands of characters."
+     "why": "With an input method, you can write thousands of characters on a small keyboard."
     },
     {
      "t": "A dictionary that explains the meaning of words to learners",
-     "why": "It contains a word list, but its job is typing."
+     "why": "An input method does contain a list of words, but it’s there for typing."
     }
    ]
   },
@@ -3274,20 +3274,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Words that look the same in two languages",
-     "why": "That’s about shape, not sound."
+     "why": "Homophones are about how words sound, not how they look."
     },
     {
      "t": "Words that sound the same",
      "ok": true,
-     "why": "For example, 公園 and 講演 in Japanese, or *write* and *right* in English."
+     "why": "For example, 公園 and 講演 sound the same in Japanese, and so do *write* and *right* in English."
     },
     {
      "t": "Keys that give two letters",
-     "why": "That’s a question of the keyboard layout."
+     "why": "The keyboard layout decides what a key gives. Homophones are something else."
     },
     {
      "t": "Characters that have more than twenty strokes and take long to write",
-     "why": "The number of strokes doesn’t matter here."
+     "why": "It doesn’t matter how many strokes a character has."
     }
    ]
   },
@@ -3299,20 +3299,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The writer doesn’t know the word for “park”",
-     "why": "They typed its sound correctly."
+     "why": "The writer typed the sound of the word correctly, so they do know it."
     },
     {
      "t": "The phone translated the message from another language",
-     "why": "Nothing suggests a translation."
+     "why": "The question doesn’t say anything about a translation."
     },
     {
      "t": "The spelling is wrong, so a spell-checker would have marked it",
-     "why": "Both words are spelled correctly. That’s why the mistake slips through."
+     "why": "Both words are spelled correctly, so a spell-checker wouldn’t notice the mistake."
     },
     {
      "t": "The writer picked the wrong word from the list",
      "ok": true,
-     "why": "*Kōen* can mean park or lecture, so a wrong tap is likely."
+     "why": "*Kōen* can mean park or lecture, so it’s easy to tap the wrong one."
     }
    ]
   },
@@ -3325,19 +3325,19 @@ ICA.addUnit({
     {
      "t": "A method by shape",
      "ok": true,
-     "why": "It asks for the parts, and not for the sound."
+     "why": "With this method, you type the parts and don’t need to know the sound."
     },
     {
      "t": "A method by sound, such as pinyin",
-     "why": "You’d need to know the sound first."
+     "why": "To type by sound, you need to know the sound first."
     },
     {
      "t": "None, because unknown characters can’t be typed",
-     "why": "Shape methods and drawing on the screen can both help."
+     "why": "You can type an unknown character with a shape method, or draw it on the screen."
     },
     {
      "t": "The Korean way of building blocks",
-     "why": "Korean blocks are made from Korean letters."
+     "why": "Korean blocks are made from Korean letters, so they can’t give you a Chinese character."
     }
    ]
   },
@@ -3349,20 +3349,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It made characters simpler, with fewer strokes",
-     "why": "The characters stayed the same."
+     "why": "The idea didn’t change the characters themselves."
     },
     {
      "t": "It meant that each house in China got its own character",
-     "why": "The address is a place in the machine’s memory."
+     "why": "The address isn’t a house. It’s a place in the machine’s memory."
     },
     {
      "t": "A few presses can find a complicated shape without drawing it",
      "ok": true,
-     "why": "The machine stores the shape, and the keys only say which one."
+     "why": "The machine stores the shapes, and the keys only tell it which one you want."
     },
     {
      "t": "It allowed people to type without knowing any characters at all, in any language",
-     "why": "You still have to know what you’re looking for."
+     "why": "You still have to know which character you’re looking for."
     }
    ]
   },
@@ -3374,20 +3374,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whether the keyboards were black or white",
-     "why": "Color can’t explain it."
+     "why": "The color of a keyboard can’t explain why people forget characters."
     },
     {
      "t": "Whether these people differ in other ways, such as how much they write by hand",
      "ok": true,
-     "why": "Several things may change together, so the cause isn’t clear."
+     "why": "Several things may be different at the same time, so you can’t be sure which one is the cause."
     },
     {
      "t": "Whether the characters are beautiful",
-     "why": "Beauty isn’t what’s being measured."
+     "why": "The researcher isn’t measuring beauty."
     },
     {
      "t": "Nothing, because a link between two things is enough to name the cause",
-     "why": "A link can have several explanations."
+     "why": "There can be several explanations when two things go together."
     }
    ]
   },
@@ -3399,20 +3399,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It looks up the meaning of your sentence in an encyclopedia",
-     "why": "It doesn’t need the meaning."
+     "why": "Simple prediction doesn’t need to know what your sentence means."
     },
     {
      "t": "It checks whether what you write is true",
-     "why": "Common isn’t the same as true."
+     "why": "Prediction only knows what’s common, and common things aren’t always true."
     },
     {
      "t": "It counts which words usually follow, and offers those",
      "ok": true,
-     "why": "Your pencil can do the same with a short text."
+     "why": "You can do the same with a pencil and a short text."
     },
     {
      "t": "It repairs words that you’ve spelled wrongly",
-     "why": "That’s the job of autocorrect."
+     "why": "Wrong spellings are repaired by autocorrect."
     }
    ]
   },
@@ -3424,20 +3424,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The word is wrong and has to be changed",
-     "why": "The list may simply be incomplete."
+     "why": "The word may be fine, because the program’s list may be incomplete."
     },
     {
      "t": "The word isn’t in the program’s list",
      "ok": true,
-     "why": "It may still be a correct word or a name."
+     "why": "The line only means that the program doesn’t know the word. It may still be correct, or a name."
     },
     {
      "t": "The word is rude",
-     "why": "Spelling tools don’t judge politeness in this way."
+     "why": "Spelling tools don’t usually check whether a word is polite."
     },
     {
      "t": "The word comes from another language, which isn’t allowed in this text",
-     "why": "No program can forbid a word. It only marks what it doesn’t know."
+     "why": "A program can’t forbid a word. It only marks the ones it doesn’t know."
     }
    ]
   },
@@ -3449,20 +3449,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "later",
-     "why": "It appeared once, and *soon* appeared twice."
+     "why": "The phone has read *later* once, but *soon* twice."
     },
     {
      "t": "see",
-     "why": "No message has *see* after *see you*."
+     "why": "In these messages, *see* never comes after *see you*."
     },
     {
      "t": "tomorrow",
-     "why": "It’s a sensible word, but this phone has never read it."
+     "why": "*Tomorrow* would make sense, but this phone has never read it."
     },
     {
      "t": "soon",
      "ok": true,
-     "why": "It followed *see you* twice, and *later* only once."
+     "why": "*Soon* came after *see you* twice, and *later* came only once."
     }
    ]
   },
@@ -3475,19 +3475,19 @@ ICA.addUnit({
     {
      "t": "Two neighbors have changed places",
      "ok": true,
-     "why": "*Ie* was typed for *ei*."
+     "why": "The person typed *ie* instead of *ei*."
     },
     {
      "t": "One letter is missing",
-     "why": "Both words have seven letters."
+     "why": "Both words have seven letters, so nothing is missing."
     },
     {
      "t": "One letter is too many",
-     "why": "Nothing was added."
+     "why": "Both words have seven letters, so nothing was added."
     },
     {
      "t": "A word that isn’t in the dictionary was added to it",
-     "why": "The program found a known word one slip away."
+     "why": "The program didn’t add a word. It found a word it knew that was one slip away."
     }
    ]
   },
@@ -3499,20 +3499,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because the company checks each suggestion by hand every week",
-     "why": "Counts grow by themselves, when people tap."
+     "why": "Nobody has to do this by hand. The counts grow whenever people tap."
     },
     {
      "t": "Because long words are pushed out by short ones",
-     "why": "Length isn’t what’s being counted."
+     "why": "The program counts how often a word is chosen, not how long it is."
     },
     {
      "t": "Each time it’s chosen, its count grows, and it’s offered even more",
      "ok": true,
-     "why": "Counting rewards what’s already common."
+     "why": "The program counts every tap, so words that are already common are offered more and more."
     },
     {
      "t": "Because people forget the other words completely",
-     "why": "They still know them. They just see them less often on the phone."
+     "why": "People still know the other words. They just see them less often on the phone."
     }
    ]
   },
@@ -3524,20 +3524,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wait until a billion words are online, and count whole words then",
-     "why": "That may never happen, and each long form would still be rare."
+     "why": "That may never happen. And even then, each long form would still be rare."
     },
     {
      "t": "Suggest the next part of the word",
      "ok": true,
-     "why": "That’s what the program for Plains Cree does."
+     "why": "The program for Plains Cree works this way."
     },
     {
      "t": "Use the English dictionary, and change the font",
-     "why": "English words don’t help a writer of another language."
+     "why": "English words don’t help somebody who writes in another language."
     },
     {
      "t": "Ask people to write shorter words, so that the phone can count them",
-     "why": "Software should fit the language, and not the other way around."
+     "why": "The software should fit the language. People shouldn’t have to change how they write."
     }
    ]
   },
@@ -3550,19 +3550,19 @@ ICA.addUnit({
     {
      "t": "It turns a picture of text into characters that you can search",
      "ok": true,
-     "why": "Before that, a computer sees only light and dark dots."
+     "why": "Before OCR, the computer sees only light and dark dots."
     },
     {
      "t": "It makes old photos sharper and more colorful",
-     "why": "That’s picture editing."
+     "why": "To make photos sharper or more colorful, you need a picture editor."
     },
     {
      "t": "It translates a text into another language",
-     "why": "Recognition comes first. Translation is another step."
+     "why": "OCR only recognizes the characters. Translation is a separate step after that."
     },
     {
      "t": "It reads a person’s character from their handwriting",
-     "why": "No machine can do that."
+     "why": "No machine can tell what somebody is like from their handwriting."
     }
    ]
   },
@@ -3574,20 +3574,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Correct words divided by all the pages of the book",
-     "why": "Words and pages aren’t what’s being compared."
+     "why": "This rate compares characters, not words and pages."
     },
     {
      "t": "The number of characters that the machine left out, and nothing else",
-     "why": "Wrong and extra characters count as well."
+     "why": "Wrong and extra characters count as well, not only the missing ones."
     },
     {
      "t": "Mistakes divided by the characters in the correct text",
      "ok": true,
-     "why": "Wrong, missing and extra characters all count as mistakes."
+     "why": "The mistakes are all the wrong, missing and extra characters."
     },
     {
      "t": "The time that the machine needs for one character",
-     "why": "That’s speed, not accuracy."
+     "why": "The time tells you how fast the machine is, not how many mistakes it makes."
     }
    ]
   },
@@ -3599,20 +3599,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Family names can’t be read by machines",
-     "why": "They can, but they’re at higher risk."
+     "why": "Machines can read family names, but they get them wrong more often."
     },
     {
      "t": "The letters r and n together look like m",
      "ok": true,
-     "why": "It’s a classic mix-up in print and in handwriting."
+     "why": "People often see this mistake in print and in handwriting."
     },
     {
      "t": "The page was upside down when it was photographed by the library",
-     "why": "Then almost nothing would be right."
+     "why": "If the page were upside down, almost nothing would be right."
     },
     {
      "t": "The name is too long",
-     "why": "Length isn’t the problem here."
+     "why": "*Burnham* isn’t too long for a machine to read."
     }
    ]
   },
@@ -3624,20 +3624,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The long, common words",
-     "why": "Readers can guess those, even with a wrong letter."
+     "why": "Readers can guess long, common words even if one letter is wrong."
     },
     {
      "t": "The spaces after each period",
-     "why": "They matter least."
+     "why": "The spaces matter least, because people can still read the notice."
     },
     {
      "t": "The first sentence only, because the rest will be similar",
-     "why": "Mistakes aren’t spread evenly."
+     "why": "The rest may be different, because mistakes aren’t spread evenly through a text."
     },
     {
      "t": "Times, dates and station names",
      "ok": true,
-     "why": "A wrong number looks as good as a right one, and it does the most harm."
+     "why": "A wrong number looks as good as a right one, so nobody notices it. It also does the most harm."
     }
    ]
   },
@@ -3650,19 +3650,19 @@ ICA.addUnit({
     {
      "t": "Its examples were too different from the new pages",
      "ok": true,
-     "why": "A model does best with what it has seen."
+     "why": "A program reads best when the pages look like the examples it learned from."
     },
     {
      "t": "Letters contain feelings, and machines can’t read feelings",
-     "why": "It only has to read the characters."
+     "why": "The program only has to read the characters, not the feelings."
     },
     {
      "t": "Old paper can’t be photographed",
-     "why": "It can, and libraries do it every day."
+     "why": "Libraries photograph old paper every day."
     },
     {
      "t": "The language must have been a completely different one in 1900",
-     "why": "It has changed a little. The handwriting is the bigger step."
+     "why": "The language has changed a little since 1900, but the step from print to handwriting is much bigger."
     }
    ]
   },
@@ -3674,20 +3674,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The word had disappeared from the language by 1919",
-     "why": "One year is far too short for that."
+     "why": "A common word doesn’t disappear from a language in one year."
     },
     {
      "t": "The archive has shown that illness fell by more than half",
-     "why": "It counts recognized words, not sick people."
+     "why": "The archive counts words that a machine recognized, not sick people."
     },
     {
      "t": "The pages from 1919 may have been read less well",
      "ok": true,
-     "why": "Then part of the difference comes from the machine, and not from history."
+     "why": "If so, part of the difference comes from the machine and not from history."
     },
     {
      "t": "Newspapers weren’t allowed to print the word any longer, because it had become too common",
-     "why": "Nothing suggests this."
+     "why": "The question doesn’t suggest that anybody forbade the word."
     }
    ]
   },
@@ -3700,19 +3700,19 @@ ICA.addUnit({
     {
      "t": "The rules that decide which word comes first in a list",
      "ok": true,
-     "why": "Each language has its own, and sometimes more than one."
+     "why": "Each language has its own rules for this, and sometimes more than one set."
     },
     {
      "t": "The work of collecting old books in a library",
-     "why": "It’s about order, not about collecting."
+     "why": "Collation is about putting things in order, not about collecting them."
     },
     {
      "t": "A program that removes marks from letters",
-     "why": "Some programs do that, but it isn’t the meaning of the word."
+     "why": "Some programs do remove marks, but that isn’t called collation."
     },
     {
      "t": "The number that each character has in Unicode",
-     "why": "Those numbers don’t give a useful order for people."
+     "why": "Characters do have numbers in Unicode, but those don’t give an order that’s useful for people."
     }
    ]
   },
@@ -3724,20 +3724,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It translates both into the same language",
-     "why": "The words stay in their language."
+     "why": "Normalization doesn’t translate anything. The words stay in their own language."
     },
     {
      "t": "It makes both texts equally long",
-     "why": "Length doesn’t matter."
+     "why": "The two texts can have different lengths."
     },
     {
      "t": "It brings both into the same stored form",
      "ok": true,
-     "why": "Then é is equal to é, whichever way it was stored."
+     "why": "After that, é is equal to é, whichever way it was stored."
     },
     {
      "t": "It changes all the letters to capitals and removes the spaces",
-     "why": "That’s another kind of cleaning."
+     "why": "Changing the capitals and removing the spaces is another kind of cleaning."
     }
    ]
   },
@@ -3749,20 +3749,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "By the number of strokes in each letter",
-     "why": "That’s a way to sort Chinese characters."
+     "why": "Chinese characters can be sorted by strokes, but your list isn’t sorted like that."
     },
     {
      "t": "Ö is sorted together with O",
      "ok": true,
-     "why": "German and many other lists do it like this."
+     "why": "German and many other lists put Ö together with O."
     },
     {
      "t": "In no order at all",
-     "why": "It has an order, only not the Swedish one."
+     "why": "Your list does have an order, but it isn’t the Swedish one."
     },
     {
      "t": "The Swedish way, but somebody has removed all the words with this letter",
-     "why": "The simplest reason is another sort order."
+     "why": "It’s much more likely that the list just uses another order."
     }
    ]
   },
@@ -3774,20 +3774,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It sorted by how often you call people",
-     "why": "Then the order would change with your calls."
+     "why": "If the program did that, the order would change with your calls."
     },
     {
      "t": "It used the Danish order",
-     "why": "Danish doesn’t put Z before A."
+     "why": "In Danish, Z doesn’t come before A."
     },
     {
      "t": "It put people before fruit, because names are more important than things",
-     "why": "A simple program knows nothing about names or fruit."
+     "why": "A simple program doesn’t know what a name or a fruit is."
     },
     {
      "t": "It sorted by the numbers of the characters",
      "ok": true,
-     "why": "Capital letters have lower numbers than small ones."
+     "why": "Capital letters have lower numbers than small ones, so Z comes before a."
     }
    ]
   },
@@ -3800,19 +3800,19 @@ ICA.addUnit({
     {
      "t": "Keep one list, and sort it for each reader",
      "ok": true,
-     "why": "The data stays the same. Only the view follows the reader’s language."
+     "why": "The data stays the same, and each office sees it in the order of its own language."
     },
     {
      "t": "Vote for one alphabet, and use it for everybody",
-     "why": "Then one office will always search in the wrong place."
+     "why": "With one alphabet for everybody, one office will always look in the wrong place."
     },
     {
      "t": "Remove all the marks from the names",
-     "why": "That damages the names and doesn’t solve the order."
+     "why": "This damages people’s names, and the two offices still won’t agree on the order."
     },
     {
      "t": "Keep two separate lists of customers",
-     "why": "They’d soon have different contents."
+     "why": "The two lists would soon have different information in them."
     }
    ]
   },
@@ -3824,20 +3824,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Trust the 31, because more results are better",
-     "why": "The four others would be lost."
+     "why": "If you trust only the 31, you lose the 4 other results."
     },
     {
      "t": "Trust the 4, because only correct spelling counts",
-     "why": "Then 31 possible texts would be ignored."
+     "why": "If you trust only the 4, you ignore 31 texts that may be useful."
     },
     {
      "t": "Look at both sets",
      "ok": true,
-     "why": "People typed the name in different ways, so each search finds only a part."
+     "why": "People typed the name in different ways, so each search finds only some of the pages."
     },
     {
      "t": "Report that the archive has 35 different people with this name",
-     "why": "The results are pages, not people, and one person may appear in many."
+     "why": "The search counts pages, not people. One person may appear on many pages."
     }
    ]
   },
@@ -3850,19 +3850,19 @@ ICA.addUnit({
     {
      "t": "A part of a name that is made from a parent’s name",
      "ok": true,
-     "why": "In Iceland, *Gunnarsson* means the son of Gunnar."
+     "why": "In Iceland, for example, *Gunnarsson* means the son of Gunnar."
     },
     {
      "t": "A family name that a whole family has used for centuries",
-     "why": "It changes with each generation."
+     "why": "A patronymic changes with each generation."
     },
     {
      "t": "A name that people use only on the internet",
-     "why": "That’s a user name."
+     "why": "A name that people use only on the internet is called a user name."
     },
     {
      "t": "A second given name that parents choose because they like it",
-     "why": "That’s a middle name in some countries."
+     "why": "In some countries, a second given name is called a middle name."
     }
    ]
   },
@@ -3874,20 +3874,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They haven’t told you their family name yet",
-     "why": "There may be no family name to tell."
+     "why": "They may not have a family name at all."
     },
     {
      "t": "They aren’t married",
-     "why": "The word has nothing to do with marriage here."
+     "why": "*Single* can also mean “not married”, but here it means “only one”."
     },
     {
      "t": "Their full name has one part",
      "ok": true,
-     "why": "Nothing is missing. It’s common in some parts of Asia, for example."
+     "why": "Nothing is missing from this name. Names with one part are common in some parts of Asia, for example."
     },
     {
      "t": "They use a stage name, as many singers and actors do",
-     "why": "Some artists do that, but for most people it’s simply their name."
+     "why": "Some artists do use a stage name, but for most people with one name, it’s just their name."
     }
    ]
   },
@@ -3899,20 +3899,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add more titles to the list, such as Dr., Prof., Rev. and Sir",
-     "why": "The class doesn’t need any title."
+     "why": "A cooking class doesn’t need to know anybody’s title."
     },
     {
      "t": "Ask for one name, and what to call the person",
      "ok": true,
-     "why": "A cooking class needs nothing more."
+     "why": "The class only needs to know who’s coming and what to call them."
     },
     {
      "t": "Make the middle initial required, so that the data is complete",
-     "why": "Many people have none."
+     "why": "Many people don’t have a middle initial."
     },
     {
      "t": "Add a rule that names must have at least three letters",
-     "why": "It would shut out people with short names."
+     "why": "People with short names couldn’t sign up."
     }
    ]
   },
@@ -3924,20 +3924,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The customer typed her name in the wrong order",
-     "why": "She typed it as it is."
+     "why": "She typed her name the way it is, and the order is right."
     },
     {
      "t": "Spanish names can’t be used in emails",
-     "why": "They can. Only the guess was bad."
+     "why": "You can use Spanish names in emails. The shop just greeted her in the wrong way."
     },
     {
      "t": "The email should have used her full name and address in each sentence",
-     "why": "One correct greeting is enough."
+     "why": "One correct greeting is enough for the whole email."
     },
     {
      "t": "The program guessed which part to use",
      "ok": true,
-     "why": "It split the name by itself. Asking “What should we call you?” would have been safer."
+     "why": "The program split her name by itself. It would have been safer to ask her, “What should we call you?”"
     }
    ]
   },
@@ -3950,11 +3950,11 @@ ICA.addUnit({
     {
      "t": "Someone with a false name types an ordinary one, and the rules stop real people",
      "ok": true,
-     "why": "The check hits the wrong group. Fraud needs other checks."
+     "why": "The rules hurt the wrong people. You need other checks to stop fraud."
     },
     {
      "t": "Fraud never happens with online forms",
-     "why": "It does. That’s why the argument needs a better answer."
+     "why": "Fraud does happen with online forms, so the manager needs a better answer than this."
     },
     {
      "t": "Then we should allow only names that are already in our database",
@@ -3962,7 +3962,7 @@ ICA.addUnit({
     },
     {
      "t": "Strict rules are fine as long as the error message is polite",
-     "why": "A polite message still sends the person away."
+     "why": "The message may be polite, but the person still can’t use the form."
     }
    ]
   },
@@ -3974,20 +3974,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Require two words, since the law has decided it",
-     "why": "The rule is about new documents in one country, not about your form."
+     "why": "The rule is only about new documents in one country. It doesn’t say anything about your form."
     },
     {
      "t": "Ask people from that country to change their names first",
-     "why": "A course can’t demand that."
+     "why": "You can’t ask people to change their names for a course."
     },
     {
      "t": "Still accept one name",
      "ok": true,
-     "why": "Older documents and names go on, and other countries have other rules."
+     "why": "People there still have older documents and names with one word, and other countries have other rules."
     },
     {
      "t": "Write the single name twice, so that both boxes are full",
-     "why": "That creates a name which isn’t theirs."
+     "why": "The person would get a name that isn’t theirs."
     }
    ]
   }

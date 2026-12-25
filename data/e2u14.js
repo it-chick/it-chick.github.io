@@ -90,40 +90,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l1-x1", after:1, type:"mcq", q:"Fatima buys four mangoes a week at 10 cedis a kilogram. When the price rises, she buys three and some oranges. Which reason for the law of demand does her choice show most clearly?", options:[
-      {t:"She switches to a substitute", ok:true, why:"Right. Oranges can replace some of the mangoes, so a higher mango price pushes her toward them."},
-      {t:"She expects mango prices to rise again", why:"Expectations would make her buy **more** now, not fewer. Nothing in the story mentions expectations."},
-      {t:"Her income has gone up", why:"Nothing says her income changed. Only the price of mangoes changed."},
-      {t:"Mangoes have become fashionable", why:"Fashion would raise demand at every price. Here she buys fewer because the price rose."}
+      {t:"She switches to a substitute", ok:true, why:"Oranges can replace some of the mangoes, so the higher mango price pushes Fatima toward them."},
+      {t:"She expects mango prices to rise again", why:"If Fatima expected higher prices, she’d buy **more** mangoes now, not fewer. The story also doesn’t mention any expectations."},
+      {t:"Her income has gone up", why:"The story doesn’t say that Fatima’s income changed. Only the price of mangoes changed."},
+      {t:"Mangoes have become fashionable", why:"If mangoes became fashionable, demand would rise at every price. Fatima buys fewer because the price rose."}
     ]},
-    {id:"e2u14-l1-x2", after:2, type:"number", q:"Three cafés in a town buy milk from local farms. At 1.50 euros a liter, Café A wants 40 liters a day, Café B wants 25 and Café C wants 35. What is the **market** quantity demanded at 1.50 euros, in liters a day?", answer:100, tol:0, unit:"liters a day", why:"Market demand adds every buyer’s quantity at the same price: 40 + 25 + 35 = **100 liters a day**.", wrongs:[
-      {v:33.3, tol:0.5, why:"33.3 is the average café’s quantity. Market demand is the **sum** of all buyers, not the average."},
-      {v:150, tol:0, why:"It looks as if you multiplied 100 by 1.50. That is the money spent (150 euros), not the quantity."},
-      {v:40, tol:0, why:"40 is only Café A. Add all three cafés."}
+    {id:"e2u14-l1-x2", after:2, type:"number", q:"Three cafés in a town buy milk from local farms. At 1.50 euros a liter, Café A wants 40 liters a day, Café B wants 25 and Café C wants 35. What is the **market** quantity demanded at 1.50 euros, in liters a day?", answer:100, tol:0, unit:"liters a day", why:"For market demand, add up what every buyer wants at the same price: 40 + 25 + 35 = **100 liters a day**.", wrongs:[
+      {v:33.3, tol:0.5, why:"33.3 is the average for one café. Market demand is the **sum** of all buyers, not the average."},
+      {v:150, tol:0, why:"It looks as if you multiplied 100 by 1.50. That gives the money spent (150 euros), not the quantity."},
+      {v:40, tol:0, why:"You only counted Café A’s 40 liters. Add all three cafés."}
     ], hint2:"Add the three cafés’ quantities at the same price."},
     {id:"e2u14-l1-x3", after:3, type:"sort", q:"Each event is about the market for **bicycles**. Is it a movement along the demand curve, or a shift of the curve?", buckets:["Movement along the curve","Shift of the curve"], items:[
-      {t:"Bicycle shops cut their prices by 10%", b:0, why:"The bicycle’s own price changed, so buyers move along the same curve."},
-      {t:"Bus fares in the city double", b:1, why:"Buses are a substitute. When they get more expensive, people want more bicycles at every price."},
-      {t:"A new law requires a costly helmet for every rider", b:1, why:"Helmets are a complement. A costly extra makes cycling less attractive at every bicycle price."},
-      {t:"A bicycle maker raises its prices after its costs rise", b:0, why:"For buyers, this is a change in the bicycle’s own price: a movement along the demand curve."},
-      {t:"Cycling becomes fashionable after a popular TV series", b:1, why:"A change in tastes shifts demand to the right."},
-      {t:"Many families in the city earn more than last year", b:1, why:"Higher incomes raise demand for normal goods such as bicycles."}
+      {t:"Bicycle shops cut their prices by 10%", b:0, why:"The price of the bicycles themselves changed, so buyers move along the same curve."},
+      {t:"Bus fares in the city double", b:1, why:"Buses are a substitute for bicycles. When bus rides cost more, people want more bicycles at every price."},
+      {t:"A new law requires a costly helmet for every rider", b:1, why:"Helmets are a complement. When riders must buy a costly extra, cycling is less attractive at every bicycle price."},
+      {t:"A bicycle maker raises its prices after its costs rise", b:0, why:"For buyers, only the price of the bicycles has changed, so they move along the demand curve."},
+      {t:"Cycling becomes fashionable after a popular TV series", b:1, why:"People’s tastes have changed, and that shifts demand to the right."},
+      {t:"Many families in the city earn more than last year", b:1, why:"When people earn more, they want more normal goods, such as bicycles, at every price."}
     ]},
     {id:"e2u14-l1-x4", after:3, type:"match", q:"Match each event to what it does to demand for **tea**.", pairs:[
-      ["Coffee becomes much dearer","Demand for tea rises: coffee is a substitute","Some coffee drinkers switch to tea."],
-      ["Sugar becomes much dearer, and many people take sugar in their tea","Demand for tea falls: sugar is a complement","Goods used together move together."],
-      ["Incomes fall in a country where tea is a normal good","Demand for tea falls: less income","Normal goods are bought less when income falls."],
-      ["A study says tea is good for the heart","Demand for tea rises: tastes change","New information changes what people want at every price."]
+      ["Coffee becomes much dearer","Demand for tea rises: coffee is a substitute","When coffee costs more, some coffee drinkers switch to tea."],
+      ["Sugar becomes much dearer, and many people take sugar in their tea","Demand for tea falls: sugar is a complement","People use sugar and tea together. When one gets more expensive, they want less of the other too."],
+      ["Incomes fall in a country where tea is a normal good","Demand for tea falls: less income","When people’s income falls, they buy less of a normal good."],
+      ["A study says tea is good for the heart","Demand for tea rises: tastes change","The study gives people new information, and that changes how much tea they want at every price."]
     ]},
     {id:"e2u14-l1-x5", after:4, type:"spot", q:"A student wrote this summary of the lesson. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
-      {t:"Demand is what buyers are willing and able to buy at each price.", flag:false, why:"Correct: both willing and able."},
+      {t:"Demand is what buyers are willing and able to buy at each price.", flag:false, why:"This sentence is fine. Demand only counts buyers who are both willing and able to buy."},
       " ",
-      {t:"When the price of a good rises, demand for it falls.", flag:true, why:"Wrong: the **quantity demanded** falls. The demand curve itself stays where it is."},
+      {t:"When the price of a good rises, demand for it falls.", flag:true, why:"The **quantity demanded** falls, not demand. The demand curve itself stays where it is."},
       " ",
-      {t:"If people earn more and buy less of a good, it is an inferior good.", flag:false, why:"Correct: that is the technical meaning of an inferior good."},
+      {t:"If people earn more and buy less of a good, it is an inferior good.", flag:false, why:"This sentence is fine, because “inferior good” is a technical term with this meaning."},
       " ",
-      {t:"If printers get cheaper, demand for printer ink falls.", flag:true, why:"Wrong. Printers and ink are complements. Cheaper printers mean more printers in use, so demand for ink **rises**."},
+      {t:"If printers get cheaper, demand for printer ink falls.", flag:true, why:"Printers and ink are complements. When printers get cheaper, more of them are in use, so demand for ink **rises**."},
       " ",
-      {t:"A demand curve shows quantities buyers would want at each possible price.", flag:false, why:"Correct: it is a list of possibilities, not one event."}
+      {t:"A demand curve shows quantities buyers would want at each possible price.", flag:false, why:"This sentence is fine. A demand curve is a list of possibilities, not one event."}
     ]},
     {id:"e2u14-l1-x6", after:5, type:"explain", q:"Imagine a news report says: “Smartphone prices rose last year, yet more smartphones were sold. So the law of demand doesn’t work for phones.” Explain to a friend why this conclusion doesn’t follow.", size:"3–4 sentences", prompt:"The law of demand says…", model:"The law of demand says that a higher price lowers the quantity demanded **if everything else stays the same**. Last year other things probably changed too. Incomes may have risen, phones may have become more useful, or more people may have wanted one. Those changes shift the whole demand curve to the right. So prices and sales can both rise without breaking the law: demand increased while the price rose.", points:["States that the law holds other things equal (ceteris paribus)","Names at least one other factor that could have changed","Explains that this factor shifts the demand curve","Concludes that both rising together doesn’t disprove the law"]}
    ],
@@ -212,35 +212,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l2-x1", after:0, type:"mcq", q:"A bakery can make 300 loaves a day with its normal staff. To make 400, it must pay overtime and run an old, slow oven. Which reason for the law of supply does this show?", options:[
-      {t:"Extra output costs more per unit, so it needs a higher price", ok:true, why:"Right. Overtime and the slow oven raise the cost of each extra loaf. The bakery offers the extra loaves only if the price covers that cost."},
-      {t:"New sellers enter the market", why:"This is one existing bakery deciding how much to make, not a new seller."},
-      {t:"Sellers switch to another product", why:"Nothing in the story mentions another product."},
-      {t:"Buyers want less bread at higher prices, so the bakery must charge more", why:"That is the law of demand, about buyers. This question is about the seller’s costs."}
+      {t:"Extra output costs more per unit, so it needs a higher price", ok:true, why:"Overtime and the slow oven raise the cost of each extra loaf. The bakery only offers the extra loaves if the price covers that cost."},
+      {t:"New sellers enter the market", why:"The story is about one existing bakery that decides how much to make. There’s no new seller."},
+      {t:"Sellers switch to another product", why:"The story doesn’t mention another product."},
+      {t:"Buyers want less bread at higher prices, so the bakery must charge more", why:"Buying less at higher prices is the law of demand, and that’s about buyers. This question is about the seller’s costs."}
     ]},
-    {id:"e2u14-l2-x2", after:1, type:"number", q:"Three workshops make school chairs. At 2,000 naira a chair, they offer 30, 45 and 0 chairs a week. At 2,500 naira, they offer 40, 55 and 20. By how many chairs a week does the **market** quantity supplied rise when the price goes from 2,000 to 2,500 naira?", answer:40, tol:0, unit:"chairs a week", why:"Market supply at 2,000: 30 + 45 + 0 = 75. At 2,500: 40 + 55 + 20 = 115. The rise is 115 − 75 = **40 chairs a week**. Half of it comes from the third workshop, which starts selling only at the higher price.", wrongs:[
-      {v:115, tol:0, why:"115 is the market quantity at 2,500 naira. The question asks for the **rise**: subtract the 75 at 2,000."},
-      {v:20, tol:0, why:"20 is only the third workshop’s change. Add the changes of all three: 10 + 10 + 20."},
+    {id:"e2u14-l2-x2", after:1, type:"number", q:"Three workshops make school chairs. At 2,000 naira a chair, they offer 30, 45 and 0 chairs a week. At 2,500 naira, they offer 40, 55 and 20. By how many chairs a week does the **market** quantity supplied rise when the price goes from 2,000 to 2,500 naira?", answer:40, tol:0, unit:"chairs a week", why:"At 2,000 naira, market supply is 30 + 45 + 0 = 75. At 2,500, it’s 40 + 55 + 20 = 115. So it rises by 115 − 75 = **40 chairs a week**. Half of this comes from the third workshop, which only starts selling at the higher price.", wrongs:[
+      {v:115, tol:0, why:"115 is the market quantity at 2,500 naira. The question asks for the **rise**, so subtract the 75 chairs at 2,000."},
+      {v:20, tol:0, why:"You only counted the third workshop’s 20 chairs. Add the changes of all three: 10 + 10 + 20."},
       {v:75, tol:0, why:"75 is the market quantity at 2,000 naira. Work out the quantity at 2,500 and subtract."}
     ], hint2:"Add the three workshops at each price, then subtract."},
     {id:"e2u14-l2-x3", after:2, type:"sort", q:"Each event is about the market for **rice**. Does supply shift **right**, shift **left**, or is it a movement along the curve?", buckets:["Supply shifts right","Supply shifts left","Movement along the curve"], items:[
-      {t:"A new rice variety gives 20% more grain per hectare", b:0, why:"Better technology: more rice at every price."},
-      {t:"Floods destroy part of the harvest", b:1, why:"Weather cuts the amount sellers can offer at every price."},
-      {t:"The price of fertilizer doubles", b:1, why:"A key input costs more, so sellers offer less at every price."},
-      {t:"The price of rice rises, so farmers sell more from their stores", b:2, why:"Rice’s own price changed: farmers move along the supply curve."},
-      {t:"The government pays rice farmers a subsidy per tonne", b:0, why:"A subsidy lowers sellers’ costs, so they offer more at every price."},
-      {t:"Many rice farmers switch to growing vegetables, which now pay better", b:1, why:"The price of another good they could grow rose, so they offer less rice at every price."}
+      {t:"A new rice variety gives 20% more grain per hectare", b:0, why:"With better technology, farmers can offer more rice at every price."},
+      {t:"Floods destroy part of the harvest", b:1, why:"After the floods, sellers have less rice to offer at every price."},
+      {t:"The price of fertilizer doubles", b:1, why:"Fertilizer is an important input. When it costs more, sellers offer less rice at every price."},
+      {t:"The price of rice rises, so farmers sell more from their stores", b:2, why:"The price of rice itself changed, so farmers move along the supply curve."},
+      {t:"The government pays rice farmers a subsidy per tonne", b:0, why:"A subsidy lowers the sellers’ costs, so they offer more rice at every price."},
+      {t:"Many rice farmers switch to growing vegetables, which now pay better", b:1, why:"The farmers could also grow vegetables, and the price of those rose. So they offer less rice at every price."}
     ]},
     {id:"e2u14-l2-x4", after:2, type:"match", q:"Match each event to the shifter of supply it shows.", pairs:[
-      ["A new machine sews shirts twice as fast","Technology","A better method lowers the cost of each unit."],
-      ["Wages for factory workers rise by law","Cost of inputs","Labor is an input; more expensive labor raises costs."],
-      ["Ten new bakeries open in a town","Number of sellers","More sellers offer more at every price."],
-      ["Shop owners hold back stock because they expect prices to rise","Expectations","Sellers offer less now, hoping to sell later at a better price."]
+      ["A new machine sews shirts twice as fast","Technology","The new machine is a better method, and it lowers the cost of each shirt."],
+      ["Wages for factory workers rise by law","Cost of inputs","Labor is an input. When wages go up, so do the producers’ costs."],
+      ["Ten new bakeries open in a town","Number of sellers","With ten more sellers, the town is offered more bread at every price."],
+      ["Shop owners hold back stock because they expect prices to rise","Expectations","The shop owners offer less now, because they hope to sell later at a better price."]
     ]},
     {id:"e2u14-l2-x5", after:3, type:"order", q:"A city suddenly needs many more nurses. Put these responses in the order they can happen, from fastest to slowest.", items:[
-      {t:"Nurses already working take extra shifts", why:"This can happen within days: the people are already there."},
-      {t:"Hospitals hire trained nurses from other regions", why:"Advertising, hiring and moving takes weeks or months."},
-      {t:"Students already in nursing school finish their degrees", why:"Students who are part-way through still need a year or more to qualify."},
-      {t:"New nursing schools open, and their first students graduate", why:"Building a school and training a whole class from the start takes many years: the slowest response."}
+      {t:"Nurses already working take extra shifts", why:"This can happen within days, because the nurses are already there."},
+      {t:"Hospitals hire trained nurses from other regions", why:"It takes weeks or months to advertise the jobs, hire the nurses and let them move."},
+      {t:"Students already in nursing school finish their degrees", why:"These students are part-way through their degrees, so they still need a year or more to qualify."},
+      {t:"New nursing schools open, and their first students graduate", why:"It takes many years to build a school and train a whole class from the start, so this is the slowest response."}
     ]},
     {id:"e2u14-l2-x6", after:4, type:"explain", q:"Lin says: “When the price of coffee rose, coffee supply rose too. So higher prices cause supply to increase.” Explain the mistake in economists’ words, and say what **would** shift coffee supply.", size:"3–4 sentences", prompt:"When the price of coffee rises…", model:"When the price of coffee rises, farmers offer more because of the law of supply. But that is a movement along the same supply curve: the **quantity supplied** rises. Supply itself doesn’t change. The whole supply curve shifts only when something other than the price changes. Examples are a frost, cheaper fertilizer, a new variety of coffee plant or more farms growing coffee.", points:["Says the price rise causes a movement along the curve","Uses the term quantity supplied","Says supply shifts only when something other than the price changes","Gives at least one correct shifter of coffee supply"]}
    ],
@@ -334,34 +334,34 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u14-l3-x1", after:0, type:"number", q:"Picture a market for bus passes. At 30 dollars, buyers want 500 and sellers offer 300. At 40 dollars, buyers want 450 and sellers offer 450. At 50 dollars, buyers want 400 and sellers offer 600. What is the **equilibrium price**, in dollars?", answer:40, tol:0, unit:"dollars", why:"At 40 dollars, the quantity demanded (450) equals the quantity supplied (450). That is the equilibrium: **40 dollars**.", wrongs:[
+    {id:"e2u14-l3-x1", after:0, type:"number", q:"Picture a market for bus passes. At 30 dollars, buyers want 500 and sellers offer 300. At 40 dollars, buyers want 450 and sellers offer 450. At 50 dollars, buyers want 400 and sellers offer 600. What is the **equilibrium price**, in dollars?", answer:40, tol:0, unit:"dollars", why:"At 40 dollars, buyers want 450 passes and sellers offer 450. The two are equal, so the equilibrium price is **40 dollars**.", wrongs:[
       {v:450, tol:0, why:"450 is the equilibrium **quantity**. The question asks for the price."},
-      {v:30, tol:0, why:"At 30 dollars, buyers want 500 but sellers offer 300: a shortage of 200, not an equilibrium."},
-      {v:50, tol:0, why:"At 50 dollars, sellers offer 600 but buyers want 400: a surplus of 200."}
+      {v:30, tol:0, why:"At 30 dollars, buyers want 500 passes but sellers offer only 300. That’s a shortage of 200, not an equilibrium."},
+      {v:50, tol:0, why:"At 50 dollars, sellers offer 600 passes but buyers want only 400. That’s a surplus of 200."}
     ]},
-    {id:"e2u14-l3-x2", after:1, type:"number", q:"Use the maize flour table in the lesson. A shop that sets its price at **100 shillings** faces what shortage, in packets a week?", answer:400, tol:0, unit:"packets", why:"At 100 shillings, buyers want 900 and sellers offer 500. Shortage = 900 − 500 = **400 packets**.", wrongs:[
-      {v:200, tol:0, why:"200 is the shortage at 120 shillings. At 100 the gap is wider."},
+    {id:"e2u14-l3-x2", after:1, type:"number", q:"Use the maize flour table in the lesson. A shop that sets its price at **100 shillings** faces what shortage, in packets a week?", answer:400, tol:0, unit:"packets", why:"At 100 shillings, buyers want 900 packets and sellers offer 500. The shortage is 900 − 500 = **400 packets**.", wrongs:[
+      {v:200, tol:0, why:"200 is the shortage at 120 shillings. At 100 shillings, the gap is wider."},
       {v:900, tol:0, why:"900 is what buyers want at 100 shillings. Subtract what sellers offer."},
       {v:500, tol:0, why:"500 is what sellers offer. The shortage is the gap between the two amounts."}
     ]},
     {id:"e2u14-l3-x3", after:1, type:"mcq", q:"A market for second-hand textbooks has many unsold books at the end of each term. What does this suggest, and what usually happens next?", options:[
-      {t:"The price is above equilibrium; sellers will lower prices", ok:true, why:"Right. Unsold stock is a surplus: sellers offer more than buyers want at that price. Cutting prices clears it."},
-      {t:"The price is below equilibrium; sellers will raise prices", why:"A price below equilibrium causes a shortage, with buyers unable to get books, not unsold books."},
-      {t:"The market is in equilibrium", why:"At equilibrium, the amount offered equals the amount wanted, so there would be no pile of unsold books."},
+      {t:"The price is above equilibrium; sellers will lower prices", ok:true, why:"Unsold books are a surplus: sellers offer more than buyers want at that price. When they cut prices, the books sell."},
+      {t:"The price is below equilibrium; sellers will raise prices", why:"If the price were below equilibrium, there would be a shortage. Buyers couldn’t get books, and none would be left over."},
+      {t:"The market is in equilibrium", why:"At equilibrium, sellers offer the same amount that buyers want, so there wouldn’t be a pile of unsold books."},
       {t:"Demand will rise to match the surplus", why:"A surplus doesn’t shift demand. The price falls, and buyers move along their curve."}
     ]},
     {id:"e2u14-l3-x4", after:2, type:"match", q:"After a poor olive harvest, olive oil prices rise. Match each response to the job of the price it shows.", pairs:[
-      ["Cooks around the world notice olive oil costs more, without reading about the harvest","Signal","The price carries the news of scarcity to people who never heard the cause."],
-      ["Producers in other regions send more oil to the market","Incentive for sellers","A higher price rewards offering more."],
-      ["Some households switch to sunflower oil","Incentive for buyers","A higher price rewards using less or substituting."],
-      ["The oil that remains goes to buyers willing to pay the higher price","Rationing","The price decides who gets the scarce good."]
+      ["Cooks around the world notice olive oil costs more, without reading about the harvest","Signal","The higher price tells people that olive oil is scarce, even if they never heard the cause."],
+      ["Producers in other regions send more oil to the market","Incentive for sellers","The higher price rewards producers who offer more oil."],
+      ["Some households switch to sunflower oil","Incentive for buyers","The higher price rewards people who use less oil or switch to something else."],
+      ["The oil that remains goes to buyers willing to pay the higher price","Rationing","There isn’t enough oil for everyone, so the price decides who gets it."]
     ]},
     {id:"e2u14-l3-x5", after:3, type:"sort", q:"Which statements are **positive** (about what is or what would happen) and which are **normative** (about what should be)?", buckets:["Positive","Normative"], items:[
-      {t:"If a price is held below equilibrium, a shortage will appear.", b:0, why:"This is a testable prediction about what happens."},
-      {t:"Life-saving medicines should not be rationed by price.", b:1, why:"“Should” signals a judgment about values."},
-      {t:"After the storm, generator prices rose by half.", b:0, why:"This is a factual claim you can check."},
-      {t:"Price gouging laws are unfair to sellers.", b:1, why:"It is a judgment about fairness."},
-      {t:"Lotteries give every applicant the same chance.", b:0, why:"This describes how lotteries work."}
+      {t:"If a price is held below equilibrium, a shortage will appear.", b:0, why:"You could test this prediction, because it says what will happen."},
+      {t:"Life-saving medicines should not be rationed by price.", b:1, why:"The word “should” shows that this is a judgment about values."},
+      {t:"After the storm, generator prices rose by half.", b:0, why:"This is a claim about facts, and you can check it."},
+      {t:"Price gouging laws are unfair to sellers.", b:1, why:"Whether a law is unfair is a judgment, not a fact you can check."},
+      {t:"Lotteries give every applicant the same chance.", b:0, why:"This sentence describes how lotteries work. It doesn’t say whether they’re good."}
     ]},
     {id:"e2u14-l3-x6", after:4, type:"explain", q:"A friend says: “A shortage of apartments just means there aren’t enough apartments. Prices have nothing to do with it.” Using this lesson, explain what economists mean by a shortage and why the price matters.", size:"3–4 sentences", prompt:"To an economist, a shortage means…", model:"To an economist, a shortage means that at the current price, people want more apartments than owners offer. It is a gap between quantity demanded and quantity supplied, not a fixed number of homes. If rents are held below the equilibrium, more people want apartments and fewer are offered, so the gap grows. A higher price would shrink the gap from both sides, although whether that is fair is a separate question.", points:["Defines a shortage as quantity demanded greater than quantity supplied at the current price","Says the size of the gap depends on the price","Explains that a higher price would reduce the quantity demanded and raise the quantity supplied","Separates the economic point from the fairness question"]}
    ],
@@ -466,35 +466,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l4-x1", after:0, type:"order", q:"Put the four steps for analyzing a shock in the right order.", items:[
-      {t:"Draw the market before the event and find the first equilibrium", why:"You need a starting point to compare against."},
-      {t:"Decide whether the event affects demand or supply", why:"Ask who is directly affected: buyers or sellers."},
-      {t:"Decide whether that curve shifts right or left", why:"More at every price is right; less is left."},
-      {t:"Find the new equilibrium and compare price and quantity", why:"The comparison is the prediction."}
+      {t:"Draw the market before the event and find the first equilibrium", why:"You need a starting point first, so that you have something to compare with."},
+      {t:"Decide whether the event affects demand or supply", why:"Once you have a starting point, ask who is directly affected: buyers or sellers."},
+      {t:"Decide whether that curve shifts right or left", why:"When you know which curve it is, decide on the direction. If there’s more at every price, the curve shifts right, and if there’s less, it shifts left."},
+      {t:"Find the new equilibrium and compare price and quantity", why:"Your prediction comes from comparing the new equilibrium with the first one, so this step is last."}
     ]},
     {id:"e2u14-l4-x2", after:1, type:"mcq", q:"A disease kills many pigs in a large pork-producing country. Using the four steps, what happens in that country’s pork market?", options:[
-      {t:"Supply shifts left; the price rises and the quantity falls", ok:true, why:"Right. The disease hits sellers, so supply shifts left. At the old price there is a shortage, so the price rises and less pork is sold."},
-      {t:"Demand shifts left; the price falls and the quantity falls", why:"The disease affects producers, not what buyers want. (If people feared eating pork, demand could fall too, but the direct effect is on supply.)"},
-      {t:"Supply shifts left; the price falls and the quantity rises", why:"A left shift in supply moves price and quantity in opposite directions, but the price goes **up**."},
-      {t:"Supply shifts right; the price falls", why:"Fewer pigs means less is offered at every price: a left shift."}
+      {t:"Supply shifts left; the price rises and the quantity falls", ok:true, why:"The disease hits sellers, so supply shifts left. At the old price there’s now a shortage, so the price rises and less pork is sold."},
+      {t:"Demand shifts left; the price falls and the quantity falls", why:"The disease affects producers, not what buyers want. (If people were afraid to eat pork, demand could fall too, but the direct effect is on supply.)"},
+      {t:"Supply shifts left; the price falls and the quantity rises", why:"When supply shifts left, price and quantity do move in opposite directions, but the price goes **up**."},
+      {t:"Supply shifts right; the price falls", why:"With fewer pigs, sellers offer less pork at every price, so supply shifts left."}
     ]},
-    {id:"e2u14-l4-x3", after:2, type:"number", q:"Suppose a tax of 0.40 euros is added to each liter of fuel, paid by sellers. The price at the pump rises from 1.60 to 1.90 euros. What **percentage** of the tax do buyers pay?", answer:75, tol:0, unit:"%", why:"Buyers pay 1.90 − 1.60 = 0.30 more. Their share is 0.30 ÷ 0.40 × 100 = **75%**. Sellers keep 1.90 − 0.40 = 1.50, which is 0.10 less than before: the other 25%.", wrongs:[
-      {v:25, tol:0, why:"25% is the **sellers’** share. Buyers’ share is the price rise (0.30) divided by the tax (0.40)."},
+    {id:"e2u14-l4-x3", after:2, type:"number", q:"Suppose a tax of 0.40 euros is added to each liter of fuel, paid by sellers. The price at the pump rises from 1.60 to 1.90 euros. What **percentage** of the tax do buyers pay?", answer:75, tol:0, unit:"%", why:"Buyers pay 1.90 − 1.60 = 0.30 more. Their share is 0.30 ÷ 0.40 × 100 = **75%**. Sellers keep 1.90 − 0.40 = 1.50, which is 0.10 less than before. That’s the other 25%.", wrongs:[
+      {v:25, tol:0, why:"25% is the **sellers’** share. To get the buyers’ share, divide the price rise (0.30) by the tax (0.40)."},
       {v:18.75, tol:0.1, why:"18.75% is the price rise as a share of the old price (0.30 ÷ 1.60). The question asks about the share of the tax."},
-      {v:100, tol:0, why:"Buyers would pay 100% only if the price rose by the full 0.40. It rose by 0.30."}
+      {v:100, tol:0, why:"Buyers would only pay 100% if the price rose by the full 0.40. It rose by 0.30."}
     ], hint2:"Price rise ÷ tax × 100."},
     {id:"e2u14-l4-x4", after:3, type:"sort", q:"For each event, what happens to the **equilibrium price** in the named market? (One shock each.)", buckets:["Price rises","Price falls"], items:[
-      {t:"A celebrity makes a brand of sneakers fashionable (sneakers)", b:0, why:"Demand shifts right: price and quantity both rise."},
-      {t:"A new factory doubles the world’s output of solar panels (solar panels)", b:1, why:"Supply shifts right: the price falls and the quantity rises."},
-      {t:"A drought cuts the wheat harvest (wheat)", b:0, why:"Supply shifts left: the price rises and the quantity falls."},
-      {t:"A health warning about sugary snacks spreads (sugary snacks)", b:1, why:"Demand shifts left: price and quantity both fall."},
-      {t:"A new tax per bottle is charged to wine sellers (wine)", b:0, why:"Supply shifts up by the tax: the price buyers pay rises."},
-      {t:"Many new bakeries open in a town (bread in that town)", b:1, why:"More sellers: supply shifts right, so the price falls."}
+      {t:"A celebrity makes a brand of sneakers fashionable (sneakers)", b:0, why:"More people want these sneakers, so demand shifts right. The price and the quantity both rise."},
+      {t:"A new factory doubles the world’s output of solar panels (solar panels)", b:1, why:"There are many more solar panels, so supply shifts right. The price falls and the quantity rises."},
+      {t:"A drought cuts the wheat harvest (wheat)", b:0, why:"There’s less wheat, so supply shifts left. The price rises and the quantity falls."},
+      {t:"A health warning about sugary snacks spreads (sugary snacks)", b:1, why:"Fewer people want sugary snacks, so demand shifts left. The price and the quantity both fall."},
+      {t:"A new tax per bottle is charged to wine sellers (wine)", b:0, why:"The tax shifts supply up by the amount of the tax, so buyers pay a higher price."},
+      {t:"Many new bakeries open in a town (bread in that town)", b:1, why:"With more bakeries, supply shifts right, so the price of bread falls."}
     ]},
     {id:"e2u14-l4-x5", after:4, type:"mcq", q:"In the same year, incomes rise (demand for restaurant meals shifts right) and cooks’ wages rise (supply shifts left). What can we say for certain about restaurant meals?", options:[
-      {t:"The price rises; the quantity is uncertain", ok:true, why:"Right. Both shifts push the price up. The demand shift raises the quantity and the supply shift lowers it, so the quantity depends on which is bigger."},
-      {t:"The quantity rises; the price is uncertain", why:"That pattern comes when both curves shift right. Here supply shifts left."},
-      {t:"Both price and quantity rise", why:"The price rises for certain, but the supply shift pulls the quantity down, so the quantity is uncertain."},
-      {t:"Nothing can be said", why:"One result is certain: both shifts push the price up."}
+      {t:"The price rises; the quantity is uncertain", ok:true, why:"Both shifts push the price up. The demand shift raises the quantity and the supply shift lowers it, so the result depends on which one is bigger."},
+      {t:"The quantity rises; the price is uncertain", why:"This would happen if both curves shifted right. Here supply shifts left."},
+      {t:"Both price and quantity rise", why:"The price certainly rises. But the supply shift pulls the quantity down, so you can’t be sure about the quantity."},
+      {t:"Nothing can be said", why:"You can be certain about one thing: both shifts push the price up."}
     ]},
     {id:"e2u14-l4-x6", after:5, type:"explain", q:"A news report says: “A frost raised coffee prices, so people demanded less coffee, so prices fell again.” Explain the mistake, using the four-step method.", size:"3–4 sentences", prompt:"The frost affects…", model:"The frost affects coffee farms, so it shifts **supply** to the left. At the old price there is a shortage, so the price rises until a new equilibrium is reached. Buyers buy less because of the higher price, but that is a movement along the same demand curve, not a fall in demand. Nothing in the story shifts demand, so there is no reason for the price to fall again: the new equilibrium has a higher price and a lower quantity.", points:["Says the frost shifts supply to the left","Explains the price rises to a new equilibrium","Says buyers move along the demand curve (quantity demanded falls), demand doesn’t shift","Concludes the price doesn’t fall back without another shock"]}
    ],
@@ -592,35 +592,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u14-l5-x1", after:2, type:"number", q:"A bakery raises the price of a cake from 400 to 500 yen. Daily sales fall from 60 cakes to 51. What is the price elasticity of demand? (Drop the minus sign.)", answer:0.6, tol:0.005, unit:"", why:"% change in price: (500 − 400) ÷ 400 × 100 = 25%. % change in quantity: (51 − 60) ÷ 60 × 100 = −15%. Elasticity = 15 ÷ 25 = **0.6**: inelastic.", wrongs:[
-      {v:1.67, tol:0.01, why:"1.67 is 25 ÷ 15: you put the price change on top. Quantity change goes on top."},
-      {v:0.09, tol:0.005, why:"0.09 is 9 ÷ 100: you divided the change in cakes by the change in yen. Use percentages, not amounts."},
-      {v:0.88, tol:0.01, why:"0.88 comes from using the new values as the base (9 ÷ 51 = 17.6% and 100 ÷ 500 = 20%). Divide each change by the **old** value."}
+    {id:"e2u14-l5-x1", after:2, type:"number", q:"A bakery raises the price of a cake from 400 to 500 yen. Daily sales fall from 60 cakes to 51. What is the price elasticity of demand? (Drop the minus sign.)", answer:0.6, tol:0.005, unit:"", why:"The price changes by (500 − 400) ÷ 400 × 100 = 25%. The quantity changes by (51 − 60) ÷ 60 × 100 = −15%. The elasticity is 15 ÷ 25 = **0.6**, so demand is inelastic.", wrongs:[
+      {v:1.67, tol:0.01, why:"You calculated 25 ÷ 15, with the price change on top. The quantity change goes on top."},
+      {v:0.09, tol:0.005, why:"You divided the change in cakes by the change in yen (9 ÷ 100). Use percentages, not amounts."},
+      {v:0.88, tol:0.01, why:"You used the new values as the base (9 ÷ 51 = 17.6% and 100 ÷ 500 = 20%). Divide each change by the **old** value."}
     ], hint2:"Work out each percentage change from the old value, then divide quantity by price."},
     {id:"e2u14-l5-x2", after:2, type:"match", q:"Match each elasticity to its description.", pairs:[
-      ["2.5","Elastic: quantity responds more than the price changes","2.5 is more than 1."],
-      ["1","Unit elastic: quantity changes by the same percentage","Exactly 1 is the dividing line."],
-      ["0.3","Inelastic: quantity responds less than the price changes","0.3 is less than 1."],
-      ["0","Perfectly inelastic: quantity doesn’t change at all","Zero response to any price change."]
+      ["2.5","Elastic: quantity responds more than the price changes","2.5 is more than 1, so the quantity changes by a larger percentage than the price."],
+      ["1","Unit elastic: quantity changes by the same percentage","An elasticity of 1 is the dividing line between elastic and inelastic."],
+      ["0.3","Inelastic: quantity responds less than the price changes","0.3 is less than 1, so the quantity changes by a smaller percentage than the price."],
+      ["0","Perfectly inelastic: quantity doesn’t change at all","An elasticity of 0 means that buyers don’t respond to a price change at all."]
     ]},
     {id:"e2u14-l5-x3", after:3, type:"sort", q:"Would you expect demand for each to be **elastic** or **inelastic**?", buckets:["Probably elastic","Probably inelastic"], items:[
-      {t:"One brand of bottled water in a supermarket", b:0, why:"Many close substitutes on the same shelf."},
-      {t:"Insulin for a person with diabetes", b:1, why:"A medical need with no substitute."},
-      {t:"Vacations abroad", b:0, why:"A luxury with many alternatives, such as vacations at home."},
-      {t:"Salt", b:1, why:"A tiny share of the budget and few substitutes."},
+      {t:"One brand of bottled water in a supermarket", b:0, why:"There are many close substitutes on the same shelf, so buyers can easily switch."},
+      {t:"Insulin for a person with diabetes", b:1, why:"Insulin is a medical need, and it has no substitute."},
+      {t:"Vacations abroad", b:0, why:"A vacation abroad is a luxury, and there are many alternatives, such as a vacation at home."},
+      {t:"Salt", b:1, why:"Salt takes a tiny share of people’s budget, and it has few substitutes."},
       {t:"Gasoline this week", b:1, why:"In the short run, people can’t easily change how they travel."},
-      {t:"Tickets for one airline on a route served by four airlines", b:0, why:"Other airlines are close substitutes."}
+      {t:"Tickets for one airline on a route served by four airlines", b:0, why:"The other three airlines are close substitutes."}
     ]},
-    {id:"e2u14-l5-x4", after:4, type:"number", q:"A city’s bus fare rises from 1.20 to 1.50 (in its currency). Daily trips fall from 100,000 to 90,000. By how much does daily fare revenue **change**?", answer:15000, tol:0, unit:"a day", why:"Before: 1.20 × 100,000 = 120,000. After: 1.50 × 90,000 = 135,000. Change: 135,000 − 120,000 = **+15,000 a day**. Demand is inelastic (10% fewer trips for a 25% fare rise, elasticity 0.4), so revenue rises.", wrongs:[
-      {v:-15000, tol:0, why:"Revenue rises, not falls. Each trip brings in more, and only 10% fewer trips are made."},
-      {v:30000, tol:0, why:"30,000 is the extra 0.30 times 100,000 trips. But trips fell to 90,000, so use 1.50 × 90,000."},
+    {id:"e2u14-l5-x4", after:4, type:"number", q:"A city’s bus fare rises from 1.20 to 1.50 (in its currency). Daily trips fall from 100,000 to 90,000. By how much does daily fare revenue **change**?", answer:15000, tol:0, unit:"a day", why:"Before, revenue was 1.20 × 100,000 = 120,000. After, it’s 1.50 × 90,000 = 135,000. The change is 135,000 − 120,000 = **+15,000 a day**. Demand is inelastic (10% fewer trips for a 25% fare rise, elasticity 0.4), so revenue rises.", wrongs:[
+      {v:-15000, tol:0, why:"Revenue doesn’t fall here, it rises. Each trip brings in more money, and people make only 10% fewer trips."},
+      {v:30000, tol:0, why:"You multiplied the extra 0.30 by 100,000 trips. But trips fell to 90,000, so use 1.50 × 90,000."},
       {v:135000, tol:0, why:"135,000 is the new revenue. The question asks for the **change**."}
     ], hint2:"Revenue = price × quantity. Work it out before and after, then subtract."},
     {id:"e2u14-l5-x5", after:6, type:"mcq", q:"A government puts the same tax per liter on two drinks. Buyers of drink A have many close substitutes. Buyers of drink B have almost none. In both markets supply responds the same way. Who bears most of each tax?", options:[
-      {t:"Sellers bear most of the tax on A; buyers bear most of the tax on B", ok:true, why:"Right. Buyers of A can switch, so sellers can’t pass the tax on. Buyers of B can’t switch, so the price they pay rises by most of the tax."},
-      {t:"Buyers bear most of both taxes, because sellers always pass taxes on", why:"Sellers can pass a tax on only when buyers can’t easily switch."},
-      {t:"Sellers bear all of both taxes, because they pay the government", why:"Who hands the money to the government doesn’t decide who bears the burden."},
-      {t:"Buyers bear most of the tax on A; sellers bear most of the tax on B", why:"This is reversed. The side that can respond less easily pays more."}
+      {t:"Sellers bear most of the tax on A; buyers bear most of the tax on B", ok:true, why:"Buyers of A can switch, so sellers can’t pass the tax on to them. Buyers of B can’t switch, so most of the tax is added to the price they pay."},
+      {t:"Buyers bear most of both taxes, because sellers always pass taxes on", why:"Sellers can only pass a tax on when buyers can’t easily switch."},
+      {t:"Sellers bear all of both taxes, because they pay the government", why:"The sellers hand the money to the government, but that doesn’t decide who bears the burden."},
+      {t:"Buyers bear most of the tax on A; sellers bear most of the tax on B", why:"It’s the other way around. The side that can respond less easily pays more."}
     ]},
     {id:"e2u14-l5-x6", after:7, type:"explain", q:"After an excellent harvest, farmers in a region grow 20% more potatoes than usual, but their total income falls. Explain how that can happen.", size:"3–4 sentences", prompt:"Demand for potatoes is…", model:"Demand for a basic food like potatoes is inelastic: people eat only a little more when the price falls. So to sell 20% more potatoes, the price must fall by much more than 20%. Revenue is price times quantity. When the price falls by a bigger percentage than the quantity rises, total revenue falls, so the farmers earn less even though they grew more.", points:["Says demand for potatoes is inelastic","Explains the price must fall a lot to sell the extra potatoes","Uses revenue = price × quantity","Concludes the price fall outweighs the quantity rise"]}
    ],
@@ -725,44 +725,44 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u14-l6-x1", after:0, type:"number", q:"Use the rental table in the lesson. The city sets a rent ceiling of **800 dollars**. How large is the shortage, in apartments?", answer:5000, tol:0, unit:"apartments", why:"At 800 dollars, 12,000 apartments are wanted and 7,000 are offered. Shortage = 12,000 − 7,000 = **5,000**. A lower ceiling raises the quantity demanded and lowers the quantity supplied, so the gap grows.", wrongs:[
-      {v:2000, tol:0, why:"2,000 is the shortage at a ceiling of 1,000 dollars. At 800 the gap is wider."},
-      {v:3000, tol:0, why:"3,000 is 12,000 − 9,000: you used the equilibrium quantity. Subtract what is **offered at 800**: 7,000."},
-      {v:12000, tol:0, why:"12,000 is the quantity wanted at 800. Subtract the quantity offered."}
+    {id:"e2u14-l6-x1", after:0, type:"number", q:"Use the rental table in the lesson. The city sets a rent ceiling of **800 dollars**. How large is the shortage, in apartments?", answer:5000, tol:0, unit:"apartments", why:"At 800 dollars, people want 12,000 apartments and 7,000 are offered. The shortage is 12,000 − 7,000 = **5,000**. A lower ceiling raises the quantity demanded and lowers the quantity supplied, so the gap grows.", wrongs:[
+      {v:2000, tol:0, why:"2,000 is the shortage at a ceiling of 1,000 dollars. At 800 dollars, the gap is wider."},
+      {v:3000, tol:0, why:"You used the equilibrium quantity (12,000 − 9,000). Subtract what is **offered at 800**, which is 7,000."},
+      {v:12000, tol:0, why:"12,000 is the quantity wanted at 800 dollars. Subtract the quantity offered."}
     ]},
     {id:"e2u14-l6-x2", after:0, type:"mcq", q:"The market rent for a type of apartment is 600 euros a month. The city sets a maximum rent of 750 euros. What happens, according to the simple model?", options:[
-      {t:"Nothing: the ceiling is above the market rent, so it isn’t binding", ok:true, why:"Right. The market rent of 600 is already allowed. A ceiling matters only if it is below the equilibrium."},
-      {t:"A shortage of apartments appears", why:"A shortage needs a ceiling **below** the market rent."},
-      {t:"Rents rise to 750 euros", why:"A ceiling is a maximum, not a target. The market still settles at 600."},
-      {t:"A surplus of apartments appears", why:"A surplus comes from a price floor above the equilibrium, not from a ceiling."}
+      {t:"Nothing: the ceiling is above the market rent, so it isn’t binding", ok:true, why:"The market rent of 600 euros is already allowed. A ceiling only matters if it’s below the equilibrium."},
+      {t:"A shortage of apartments appears", why:"A ceiling only causes a shortage when it’s **below** the market rent."},
+      {t:"Rents rise to 750 euros", why:"A ceiling is a maximum, not a target. The market still settles at 600 euros."},
+      {t:"A surplus of apartments appears", why:"A price floor above the equilibrium causes a surplus. A ceiling doesn’t."}
     ]},
     {id:"e2u14-l6-x3", after:2, type:"match", q:"Match each rent control study to its main finding.", pairs:[
-      ["San Francisco (Diamond, McQuade and Qian, 2019)","Tenants stayed more; landlords cut rental supply by 15%","Both a benefit and a cost in one city."],
-      ["Cambridge, Massachusetts (Autor, Palmer and Pathak, 2014)","Ending control raised values of nearby never-controlled homes too","The spillover effect on neighbors."],
-      ["Berlin (ifo Institute, 2022)","Covered rents grew slowly; advertised apartments fell by up to 60%","A short cap with a large fall in listings."],
-      ["Kholodilin’s review (2024)","Slows rent growth for controlled homes, with many side effects","A summary of a large body of research."]
+      ["San Francisco (Diamond, McQuade and Qian, 2019)","Tenants stayed more; landlords cut rental supply by 15%","This study found both a benefit and a cost of rent control in the same city."],
+      ["Cambridge, Massachusetts (Autor, Palmer and Pathak, 2014)","Ending control raised values of nearby never-controlled homes too","When control ended, it affected neighboring homes too. This is called a spillover effect."],
+      ["Berlin (ifo Institute, 2022)","Covered rents grew slowly; advertised apartments fell by up to 60%","Berlin’s rent cap was short, but far fewer apartments were advertised."],
+      ["Kholodilin’s review (2024)","Slows rent growth for controlled homes, with many side effects","Kholodilin’s review summarizes a large body of research on rent control."]
     ]},
-    {id:"e2u14-l6-x4", after:3, type:"number", q:"Suppose a country’s minimum wage is 540 pesos a day, and the median wage is 900 pesos a day. What is the minimum wage as a percentage of the median?", answer:60, tol:0.05, unit:"%", why:"540 ÷ 900 × 100 = **60%**.", wrongs:[
-      {v:166.7, tol:0.1, why:"166.7% is 900 ÷ 540: you divided the median by the minimum. Put the minimum on top."},
+    {id:"e2u14-l6-x4", after:3, type:"number", q:"Suppose a country’s minimum wage is 540 pesos a day, and the median wage is 900 pesos a day. What is the minimum wage as a percentage of the median?", answer:60, tol:0.05, unit:"%", why:"Divide the minimum wage by the median wage: 540 ÷ 900 × 100 = **60%**.", wrongs:[
+      {v:166.7, tol:0.1, why:"You divided the median by the minimum (900 ÷ 540). Put the minimum wage on top."},
       {v:360, tol:0, why:"360 is the difference in pesos (900 − 540), not a percentage."},
-      {v:40, tol:0, why:"40% is the gap between the two as a share of the median. The question asks for the minimum as a share of the median."}
+      {v:40, tol:0, why:"40% is the gap between the two wages as a share of the median. The question asks for the minimum wage as a share of the median."}
     ], hint2:"Minimum ÷ median × 100."},
     {id:"e2u14-l6-x5", after:4, type:"spot", q:"A blog post summarizes the minimum wage evidence. Tap each sentence that is **inaccurate**.", ask:"inaccurate", parts:[
-      {t:"Card and Krueger (1994) found no fall in fast-food employment after New Jersey’s rise.", flag:false, why:"Accurate: that was their famous finding."},
+      {t:"Card and Krueger (1994) found no fall in fast-food employment after New Jersey’s rise.", flag:false, why:"This sentence is accurate. Card and Krueger became famous for this finding."},
       " ",
-      {t:"Every study since then has agreed with them.", flag:true, why:"Inaccurate. Neumark and Wascher (2000) found job losses in the same case, and Neumark and Shirley’s 2022 review found most US estimates are negative."},
+      {t:"Every study since then has agreed with them.", flag:true, why:"Not every study agrees. Neumark and Wascher (2000) found job losses in the same case, and Neumark and Shirley’s 2022 review found that most US estimates are negative."},
       " ",
-      {t:"Germany’s 2015 minimum wage raised pay, and a major study found no fall in employment.", flag:false, why:"Accurate: Dustmann and others (2022)."},
+      {t:"Germany’s 2015 minimum wage raised pay, and a major study found no fall in employment.", flag:false, why:"This sentence is accurate. The study is by Dustmann and others (2022)."},
       " ",
-      {t:"The Seattle study found that hours in low-wage jobs fell.", flag:false, why:"Accurate: Jardim and others (2022)."},
+      {t:"The Seattle study found that hours in low-wage jobs fell.", flag:false, why:"This sentence is accurate. The study is by Jardim and others (2022)."},
       " ",
-      {t:"So economists agree that any minimum wage, however high, is harmless.", flag:true, why:"Inaccurate. Nearly everyone agrees a very high minimum, compared with local wages, would cost jobs. The debate is about where that line is."}
+      {t:"So economists agree that any minimum wage, however high, is harmless.", flag:true, why:"Nearly everyone agrees that a very high minimum wage, compared with local wages, would cost jobs. The debate is about where that line is."}
     ]},
     {id:"e2u14-l6-x6", after:4, type:"mcq", q:"Why can a minimum wage raise pay without cutting jobs in the monopsony model?", options:[
-      {t:"The employer was paying less than a competitive wage, so a floor can raise pay and still be worth hiring at", ok:true, why:"Right. With wage-setting power, the employer kept pay low and hired fewer people than a competitive market would. A moderate floor removes that gap."},
-      {t:"Employers in monopsony don’t care about costs", why:"They do care. The point is that they had been paying less than workers’ value to the firm."},
+      {t:"The employer was paying less than a competitive wage, so a floor can raise pay and still be worth hiring at", ok:true, why:"Because the employer could set wages, it kept pay low and hired fewer people than a competitive market would. A moderate floor removes that gap."},
+      {t:"Employers in monopsony don’t care about costs", why:"These employers do care about costs. But they had been paying workers less than their value to the firm."},
       {t:"The minimum wage shifts labor demand to the right", why:"A wage floor doesn’t change what each worker is worth to the employer, so it doesn’t shift labor demand."},
-      {t:"In monopsony, there are no limits: any minimum wage raises employment", why:"Above a certain level, job losses return in the monopsony model too."}
+      {t:"In monopsony, there are no limits: any minimum wage raises employment", why:"There’s a limit in the monopsony model too. Above a certain level, a minimum wage costs jobs again."}
     ]},
     {id:"e2u14-l6-x7", after:6, type:"explain", q:"A friend says: “Economists have proved that rent control is a disaster.” Another says: “Rent control is the only way to protect tenants.” Using the evidence in this lesson, write a balanced reply to both.", size:"4–5 sentences", prompt:"The evidence shows…", model:"The evidence shows effects that each friend is pointing to. Studies such as San Francisco’s (2019) find that controlled tenants gain: they were nearly 20% more likely to stay in their homes. The same study, and the Berlin evidence, also found that the supply of rental housing fell, which can hurt newcomers and raise uncontrolled rents. So it isn’t simply a disaster or a cure: the debate is about how to weigh stability for sitting tenants against fewer homes for others. Other tools, such as building more or housing allowances, have their own costs and supporters.", points:["Names a benefit found by research (for example, tenants staying)","Names a cost found by research (for example, less rental supply)","Cites at least one study with a place or date","Says the debate is about weighing benefits and costs","Mentions at least one alternative policy"]}
    ],
@@ -860,33 +860,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l7-x1", after:1, type:"sort", q:"For a small bus company, is each cost **fixed** or **variable** in the short run?", buckets:["Fixed","Variable"], items:[
-      {t:"Monthly payments on the loan for its buses", b:0, why:"The payment is the same however many trips run."},
-      {t:"Diesel", b:1, why:"More trips use more fuel."},
-      {t:"The yearly operating license", b:0, why:"It costs the same whatever the number of trips."},
-      {t:"Drivers paid by the hour", b:1, why:"More trips need more driver hours."},
-      {t:"Tire wear and repairs", b:1, why:"More kilometers mean more wear."},
-      {t:"Rent for the depot where buses are parked", b:0, why:"The rent doesn’t change with the number of trips."}
+      {t:"Monthly payments on the loan for its buses", b:0, why:"The loan payment stays the same, however many trips the buses make."},
+      {t:"Diesel", b:1, why:"When the buses make more trips, they use more fuel."},
+      {t:"The yearly operating license", b:0, why:"The license costs the same, whatever the number of trips."},
+      {t:"Drivers paid by the hour", b:1, why:"When there are more trips, the company needs more driver hours."},
+      {t:"Tire wear and repairs", b:1, why:"The more kilometers the buses drive, the more the tires wear."},
+      {t:"Rent for the depot where buses are parked", b:0, why:"The rent for the depot doesn’t change with the number of trips."}
     ]},
-    {id:"e2u14-l7-x2", after:1, type:"number", q:"A print shop has a fixed cost of 2,000 euros a month. Its variable cost is 1 euro per poster. This month it prints 3,000 posters and sells them at 2 euros each. What is its **profit** for the month, in euros?", answer:1000, tol:0, unit:"euros", why:"Revenue: 2 × 3,000 = 6,000. Total cost: 2,000 + 1 × 3,000 = 5,000. Profit = 6,000 − 5,000 = **1,000 euros**.", wrongs:[
-      {v:3000, tol:0, why:"3,000 is revenue minus variable cost only. Subtract the fixed cost too."},
-      {v:6000, tol:0, why:"6,000 is the revenue. Profit is revenue minus total cost."},
-      {v:4000, tol:0, why:"4,000 is revenue minus fixed cost only. Subtract the variable cost of 3,000 too."}
+    {id:"e2u14-l7-x2", after:1, type:"number", q:"A print shop has a fixed cost of 2,000 euros a month. Its variable cost is 1 euro per poster. This month it prints 3,000 posters and sells them at 2 euros each. What is its **profit** for the month, in euros?", answer:1000, tol:0, unit:"euros", why:"Revenue is 2 × 3,000 = 6,000, and total cost is 2,000 + 1 × 3,000 = 5,000. So profit is 6,000 − 5,000 = **1,000 euros**.", wrongs:[
+      {v:3000, tol:0, why:"You only subtracted the variable cost from the revenue. Subtract the fixed cost too."},
+      {v:6000, tol:0, why:"6,000 is the revenue. For profit, subtract the total cost."},
+      {v:4000, tol:0, why:"You only subtracted the fixed cost from the revenue. Subtract the variable cost of 3,000 too."}
     ], hint2:"Profit = revenue − (fixed cost + variable cost)."},
-    {id:"e2u14-l7-x3", after:2, type:"number", q:"A furniture workshop’s total cost is 52,000 pesos for 10 tables a week and 57,500 pesos for 11 tables. What is the **marginal cost** of the 11th table, in pesos?", answer:5500, tol:0, unit:"pesos", why:"Marginal cost = the change in total cost = 57,500 − 52,000 = **5,500 pesos**.", wrongs:[
-      {v:5227, tol:1, why:"5,227 is the average cost of 11 tables (57,500 ÷ 11). Marginal cost is the **extra** cost of the 11th."},
-      {v:5200, tol:0, why:"5,200 is the average cost of 10 tables (52,000 ÷ 10). Use the change in total cost."},
-      {v:57500, tol:0, why:"57,500 is the total cost of 11 tables. Subtract the cost of 10."}
+    {id:"e2u14-l7-x3", after:2, type:"number", q:"A furniture workshop’s total cost is 52,000 pesos for 10 tables a week and 57,500 pesos for 11 tables. What is the **marginal cost** of the 11th table, in pesos?", answer:5500, tol:0, unit:"pesos", why:"Marginal cost is the change in total cost: 57,500 − 52,000 = **5,500 pesos**.", wrongs:[
+      {v:5227, tol:1, why:"5,227 is the average cost of 11 tables (57,500 ÷ 11). Marginal cost is the **extra** cost of the 11th table."},
+      {v:5200, tol:0, why:"5,200 is the average cost of 10 tables (52,000 ÷ 10). Use the change in total cost instead."},
+      {v:57500, tol:0, why:"57,500 is the total cost of 11 tables. Subtract the cost of 10 tables."}
     ], hint2:"Subtract the total cost of 10 tables from the total cost of 11."},
     {id:"e2u14-l7-x4", after:2, type:"mcq", q:"A firm sells each unit for 20. The marginal cost of its 50th unit is 15, and of its 51st unit is 24. How many units should it produce to make the most profit?", options:[
-      {t:"50", ok:true, why:"Right. The 50th unit adds 20 to revenue and 15 to cost, so it raises profit. The 51st adds 20 but costs 24, so it would lower profit."},
+      {t:"50", ok:true, why:"The 50th unit adds 20 to revenue and 15 to cost, so it raises profit. The 51st unit adds 20 but costs 24, so it would lower profit."},
       {t:"51", why:"The 51st unit costs 24 extra but brings in only 20, so it reduces profit by 4."},
       {t:"As many as possible", why:"Once marginal cost is above the price, each extra unit reduces profit."},
-      {t:"It can’t be decided without the fixed cost", why:"Fixed cost doesn’t change with output, so it doesn’t affect this decision."}
+      {t:"It can’t be decided without the fixed cost", why:"The fixed cost stays the same, however much the firm produces, so it doesn’t affect this decision."}
     ]},
-    {id:"e2u14-l7-x5", after:3, type:"number", q:"Amira runs a café. Revenue: 90,000. Explicit costs: 60,000. She could earn 35,000 working for another café, and her savings in the business could earn 2,000 elsewhere. What is her **economic** profit? (Same currency throughout.)", answer:-7000, tol:0, unit:"", why:"Accounting profit: 90,000 − 60,000 = 30,000. Implicit costs: 35,000 + 2,000 = 37,000. Economic profit = 30,000 − 37,000 = **−7,000**. On paper she makes a profit, but she would be 7,000 better off taking the job.", wrongs:[
-      {v:30000, tol:0, why:"30,000 is the accounting profit. Economic profit also subtracts the 37,000 of implicit costs."},
-      {v:-5000, tol:0, why:"−5,000 leaves out the 2,000 her savings could earn. Include both implicit costs."},
-      {v:7000, tol:0, why:"The sign is wrong: her implicit costs (37,000) are larger than her accounting profit (30,000), so the result is negative."}
+    {id:"e2u14-l7-x5", after:3, type:"number", q:"Amira runs a café. Revenue: 90,000. Explicit costs: 60,000. She could earn 35,000 working for another café, and her savings in the business could earn 2,000 elsewhere. What is her **economic** profit? (Same currency throughout.)", answer:-7000, tol:0, unit:"", why:"The accounting profit is 90,000 − 60,000 = 30,000. The implicit costs are 35,000 + 2,000 = 37,000. So the economic profit is 30,000 − 37,000 = **−7,000**. On paper Amira makes a profit, but she’d be 7,000 better off if she took the job.", wrongs:[
+      {v:30000, tol:0, why:"30,000 is the accounting profit. For economic profit, also subtract the 37,000 of implicit costs."},
+      {v:-5000, tol:0, why:"You left out the 2,000 that Amira’s savings could earn. Include both implicit costs."},
+      {v:7000, tol:0, why:"Check the sign. Amira’s implicit costs (37,000) are larger than her accounting profit (30,000), so the result is negative."}
     ], hint2:"Accounting profit − (forgone salary + forgone return on savings)."},
     {id:"e2u14-l7-x6", after:4, type:"explain", q:"A hotel in a beach town is losing money in the quiet season, yet it stays open. Its owner says it would lose even more if it closed. Explain how that can be true.", size:"3–4 sentences", prompt:"Some of the hotel’s costs are fixed…", model:"Some of the hotel’s costs are fixed: loan payments and insurance must be paid even if it closes. In the short run, the question is whether staying open covers the variable costs, such as cleaning staff, laundry and energy. If guests bring in more than those variable costs, the extra helps pay part of the fixed costs. So the loss from staying open is smaller than the loss from closing, which would be all the fixed costs.", points:["Separates fixed and variable costs","Says staying open makes sense if revenue covers variable costs","Explains that the extra money pays part of the fixed costs","Compares the loss from opening with the loss from closing"]}
    ],
@@ -990,36 +990,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l8-x1", after:0, type:"match", q:"Match each market to the structure it is closest to.", pairs:[
-      ["Hundreds of farmers selling the same grade of wheat at a big exchange","Perfect competition","Many sellers, identical product, no power over price."],
-      ["A city’s many hair salons, each with its own style","Monopolistic competition","Many sellers with products that differ a little."],
-      ["Three airlines that fly most routes in a country","Oligopoly","A few large sellers who watch each other."],
-      ["The only company allowed to supply piped water to a town","Monopoly","One seller, no close substitute, entry blocked."]
+      ["Hundreds of farmers selling the same grade of wheat at a big exchange","Perfect competition","There are many sellers with an identical product, so no single farmer has power over the price."],
+      ["A city’s many hair salons, each with its own style","Monopolistic competition","There are many salons, and their services differ a little from each other."],
+      ["Three airlines that fly most routes in a country","Oligopoly","A few large sellers share the market, and they watch each other."],
+      ["The only company allowed to supply piped water to a town","Monopoly","There’s only one seller, water has no close substitute, and other companies can’t enter the market."]
     ]},
     {id:"e2u14-l8-x2", after:2, type:"sort", q:"Is each one a **barrier to entry** for new firms, or **not a barrier**?", buckets:["Barrier to entry","Not a barrier"], items:[
-      {t:"A 20-year patent on a new battery design", b:0, why:"A legal barrier: others can’t sell the design."},
-      {t:"A power grid that would cost billions to duplicate", b:0, why:"Huge fixed costs create a natural monopoly."},
-      {t:"A messaging app that all your friends already use", b:0, why:"Network effects make it hard for a new app to attract users."},
-      {t:"Many shops selling the same goods on one street", b:1, why:"That shows easy entry, not a barrier."},
-      {t:"A license that only the government can grant, to one firm", b:0, why:"A legal barrier: only one firm may operate."},
-      {t:"Customers who compare prices online easily", b:1, why:"Easy price comparison helps new sellers compete."}
+      {t:"A 20-year patent on a new battery design", b:0, why:"The patent is a legal barrier, because other firms can’t sell the design."},
+      {t:"A power grid that would cost billions to duplicate", b:0, why:"The fixed costs are so huge that this is a natural monopoly."},
+      {t:"A messaging app that all your friends already use", b:0, why:"These are network effects. If all your friends use one app, a new app can hardly attract users."},
+      {t:"Many shops selling the same goods on one street", b:1, why:"If there are many shops on one street, it must be easy to enter this market."},
+      {t:"A license that only the government can grant, to one firm", b:0, why:"The license is a legal barrier, because only one firm may operate."},
+      {t:"Customers who compare prices online easily", b:1, why:"When customers can easily compare prices, it helps new sellers compete."}
     ]},
-    {id:"e2u14-l8-x3", after:2, type:"number", q:"A monopoly makes a product at a cost of 5 per unit. At a price of 9 it sells 50 units; at 11 it sells 40; at 13 it sells 25. Which price gives the most profit?", answer:11, tol:0, unit:"", why:"Profit = (price − 5) × units. At 9: 4 × 50 = 200. At 11: 6 × 40 = 240. At 13: 8 × 25 = 200. The best price is **11**.", wrongs:[
-      {v:13, tol:0, why:"13 gives the highest profit per unit (8), but sales fall to 25: 8 × 25 = 200, less than 240."},
-      {v:9, tol:0, why:"9 sells the most units, but profit is only 4 × 50 = 200."},
+    {id:"e2u14-l8-x3", after:2, type:"number", q:"A monopoly makes a product at a cost of 5 per unit. At a price of 9 it sells 50 units; at 11 it sells 40; at 13 it sells 25. Which price gives the most profit?", answer:11, tol:0, unit:"", why:"Profit is (price − 5) × units. At 9, it’s 4 × 50 = 200. At 11, it’s 6 × 40 = 240. At 13, it’s 8 × 25 = 200. So the best price is **11**.", wrongs:[
+      {v:13, tol:0, why:"A price of 13 gives the highest profit per unit (8), but sales fall to 25. The profit is 8 × 25 = 200, which is less than 240."},
+      {v:9, tol:0, why:"At a price of 9, the firm sells the most units, but its profit is only 4 × 50 = 200."},
       {v:240, tol:0, why:"240 is the highest profit. The question asks for the **price** that gives it."}
     ], hint2:"Work out (price − cost) × units for each price."},
     {id:"e2u14-l8-x4", after:3, type:"mcq", q:"Use the cartel table in the lesson. Why does each firm cut its price, even though both would earn more by keeping prices high?", options:[
-      {t:"Whatever the rival does, cutting earns more for that firm", ok:true, why:"Right. 14 beats 10, and 5 beats 2. Each firm’s own best choice leads both to the worse outcome: the prisoner’s dilemma."},
-      {t:"Firms prefer low prices to help consumers", why:"In this model firms care about profit. They cut prices because it pays for each one."},
-      {t:"The law forces them to cut prices", why:"The law bans agreements to fix prices, but this table shows the pressure to cut even without the law."},
-      {t:"Cutting prices always raises profit for both firms", why:"If both cut, each earns 5, less than the 10 each would earn by both keeping prices high."}
+      {t:"Whatever the rival does, cutting earns more for that firm", ok:true, why:"If the rival keeps its price high, 14 is better than 10. If the rival cuts, 5 is better than 2. Each firm makes its own best choice, and both end up worse off. This is the prisoner’s dilemma."},
+      {t:"Firms prefer low prices to help consumers", why:"In this model, firms care about profit. They cut prices because it pays for each one."},
+      {t:"The law forces them to cut prices", why:"The law bans agreements to fix prices, but in this table, firms feel the pressure to cut prices even without the law."},
+      {t:"Cutting prices always raises profit for both firms", why:"If both firms cut their prices, each earns 5. That’s less than the 10 they’d each earn if both kept prices high."}
     ]},
     {id:"e2u14-l8-x5", after:4, type:"sort", q:"Which job of competition law does each case belong to?", buckets:["Banning cartels","Stopping abuse of dominance","Reviewing mergers"], items:[
-      {t:"Truck makers agree on list prices for 14 years", b:0, why:"An agreement among competitors to coordinate prices."},
-      {t:"A dominant search engine favors its own shopping service over rivals’", b:1, why:"A dominant firm using its power to disadvantage rivals: the Google Shopping case."},
-      {t:"The two largest cement makers in a country want to join together", b:2, why:"Authorities review whether the merger would reduce competition too much."},
-      {t:"Builders secretly agree who will win each public tender", b:0, why:"Bid rigging is a kind of cartel."},
-      {t:"A dominant firm refuses to supply a key input to rivals to push them out", b:1, why:"A possible abuse of a dominant position."}
+      {t:"Truck makers agree on list prices for 14 years", b:0, why:"Competitors agreed to coordinate their prices, so they formed a cartel."},
+      {t:"A dominant search engine favors its own shopping service over rivals’", b:1, why:"In the Google Shopping case, a dominant firm used its power to put rivals at a disadvantage."},
+      {t:"The two largest cement makers in a country want to join together", b:2, why:"The authorities check whether the merger would reduce competition too much."},
+      {t:"Builders secretly agree who will win each public tender", b:0, why:"This is called bid rigging, and it’s a kind of cartel."},
+      {t:"A dominant firm refuses to supply a key input to rivals to push them out", b:1, why:"The firm may be abusing its dominant position to push rivals out."}
     ]},
     {id:"e2u14-l8-x6", after:5, type:"explain", q:"Why does a monopoly usually charge a higher price and sell less than a competitive market would? Use the medicine example or your own.", size:"3–4 sentences", prompt:"A monopoly faces…", model:"A monopoly faces the whole demand curve, so it chooses the price that gives the most profit. Raising the price above cost brings more profit per unit but fewer sales, and the best balance is a price well above cost. In the medicine example, it charges 10 and sells 60 packs, while competition would push the price down toward the cost of 4, with 120 packs sold. Rivals can’t enter to undercut it because of barriers such as a patent.", points:["Says the monopoly chooses its price on the demand curve","Explains the trade-off between price per unit and units sold","Compares with competition pushing price toward cost","Mentions a barrier to entry that stops rivals undercutting"]}
    ],
@@ -1108,37 +1108,37 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u14-l9-x1", after:0, type:"number", q:"A bakery pays an assistant 80 euros a day. Hiring one more assistant would let it sell 30 more loaves a day at 2.50 euros each, using flour and energy that cost 0.50 euros a loaf. What is the extra value (after those costs) that the assistant would add each day, in euros?", answer:60, tol:0, unit:"euros", why:"Each extra loaf adds 2.50 − 0.50 = 2.00 euros. 30 loaves × 2.00 = **60 euros a day**. That is less than the 80-euro wage, so hiring this assistant wouldn’t pay.", wrongs:[
-      {v:75, tol:0, why:"75 is 30 × 2.50, the extra revenue. Subtract the 0.50 a loaf for flour and energy."},
-      {v:-20, tol:0, why:"−20 is the value added minus the wage (60 − 80). The question asks only for the value added."},
-      {v:15, tol:0, why:"15 is 30 × 0.50, the extra ingredient cost. The value added is what remains after it."}
+    {id:"e2u14-l9-x1", after:0, type:"number", q:"A bakery pays an assistant 80 euros a day. Hiring one more assistant would let it sell 30 more loaves a day at 2.50 euros each, using flour and energy that cost 0.50 euros a loaf. What is the extra value (after those costs) that the assistant would add each day, in euros?", answer:60, tol:0, unit:"euros", why:"Each extra loaf adds 2.50 − 0.50 = 2.00 euros, and 30 loaves × 2.00 = **60 euros a day**. That’s less than the 80-euro wage, so it wouldn’t pay to hire this assistant.", wrongs:[
+      {v:75, tol:0, why:"75 is the extra revenue (30 × 2.50). Subtract the 0.50 a loaf for flour and energy."},
+      {v:-20, tol:0, why:"You also subtracted the wage (60 − 80). The question asks only for the value added."},
+      {v:15, tol:0, why:"15 is the extra cost of ingredients (30 × 0.50). The value added is what’s left after you pay for them."}
     ], hint2:"(Price − ingredient cost per loaf) × extra loaves."},
     {id:"e2u14-l9-x2", after:1, type:"sort", q:"Does each event shift the **demand** for nurses or the **supply** of nurses?", buckets:["Shifts demand for nurses","Shifts supply of nurses"], items:[
-      {t:"The population ages and needs more health care", b:0, why:"Derived demand: more demand for care means more demand for nurses."},
-      {t:"Nursing schools double their places", b:1, why:"More trained nurses at every wage."},
-      {t:"Many nurses move abroad for higher pay", b:1, why:"Fewer nurses are available at every local wage."},
-      {t:"Hospitals get new monitors that let each nurse care for more patients safely", b:0, why:"Productivity changes how many nurses hospitals want (it could raise or lower demand)."},
-      {t:"Other jobs for people with nursing degrees start paying much more", b:1, why:"Nurses can choose other work, so fewer offer nursing at each wage."}
+      {t:"The population ages and needs more health care", b:0, why:"This is derived demand: when people need more health care, hospitals need more nurses."},
+      {t:"Nursing schools double their places", b:1, why:"More people finish their training, so there are more nurses at every wage."},
+      {t:"Many nurses move abroad for higher pay", b:1, why:"When nurses move abroad, fewer of them are available at every local wage."},
+      {t:"Hospitals get new monitors that let each nurse care for more patients safely", b:0, why:"Each nurse becomes more productive, and that changes how many nurses hospitals want. (It could raise or lower demand.)"},
+      {t:"Other jobs for people with nursing degrees start paying much more", b:1, why:"Nurses can choose other work that pays more, so fewer of them offer nursing at each wage."}
     ]},
     {id:"e2u14-l9-x3", after:2, type:"match", q:"Match each pay difference to the main reason for it.", pairs:[
-      ["A deep-sea diver earns more than a swimming coach with similar training","Compensating differential","The job is dangerous, so it pays extra."],
-      ["An engineer earns more after a master’s degree","Human capital","More skills make the worker more productive."],
-      ["Workers in a town’s only factory earn less than similar workers in a big city","Employer power (monopsony)","With few other jobs nearby, the employer can pay less."],
-      ["Identical résumés get fewer callbacks when the name suggests a certain group","Discrimination","Treatment differs by group, not by the work."]
+      ["A deep-sea diver earns more than a swimming coach with similar training","Compensating differential","A deep-sea diver’s job is dangerous, so it pays extra."],
+      ["An engineer earns more after a master’s degree","Human capital","With more skills, the engineer is more productive."],
+      ["Workers in a town’s only factory earn less than similar workers in a big city","Employer power (monopsony)","There are few other jobs nearby, so the factory can pay less."],
+      ["Identical résumés get fewer callbacks when the name suggests a certain group","Discrimination","The applicants are treated differently because of the group their name suggests, although their résumés are the same."]
     ]},
-    {id:"e2u14-l9-x4", after:2, type:"number", q:"Suppose a one-year coding course costs 3,000 dollars in fees, and Tomás would give up 12,000 dollars of wages while studying. Afterwards he expects to earn 5,000 dollars more each year. Ignoring discounting, after how many years of work does the extra pay cover the total cost?", answer:3, tol:0, unit:"years", why:"Total cost: 3,000 + 12,000 = 15,000 dollars. Years to cover it: 15,000 ÷ 5,000 = **3 years**.", wrongs:[
-      {v:0.6, tol:0, why:"0.6 is 3,000 ÷ 5,000: you left out the 12,000 of wages given up. That is a real cost of studying."},
-      {v:2.4, tol:0, why:"2.4 is 12,000 ÷ 5,000: you left out the fees. Add both costs."},
+    {id:"e2u14-l9-x4", after:2, type:"number", q:"Suppose a one-year coding course costs 3,000 dollars in fees, and Tomás would give up 12,000 dollars of wages while studying. Afterwards he expects to earn 5,000 dollars more each year. Ignoring discounting, after how many years of work does the extra pay cover the total cost?", answer:3, tol:0, unit:"years", why:"The total cost is 3,000 + 12,000 = 15,000 dollars. To cover it, Tomás needs 15,000 ÷ 5,000 = **3 years**.", wrongs:[
+      {v:0.6, tol:0, why:"You calculated 3,000 ÷ 5,000 and left out the 12,000 in wages that Tomás gives up. That’s a real cost of studying."},
+      {v:2.4, tol:0, why:"You calculated 12,000 ÷ 5,000 and left out the fees. Add both costs."},
       {v:15000, tol:0, why:"15,000 is the total cost. Divide it by the yearly gain."}
     ], hint2:"(Fees + wages given up) ÷ extra pay per year."},
     {id:"e2u14-l9-x5", after:4, type:"spot", q:"A summary of research on pay gaps. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
-      {t:"Field experiments send matching applications that differ only in a name that suggests a group.", flag:false, why:"Correct: that is how such experiments work."},
+      {t:"Field experiments send matching applications that differ only in a name that suggests a group.", flag:false, why:"This sentence is fine. It describes how such experiments work."},
       " ",
-      {t:"Bertrand and Mullainathan (2004) found that the name made no difference to callbacks.", flag:true, why:"Wrong. Résumés with names common among white Americans got about 50% more callbacks."},
+      {t:"Bertrand and Mullainathan (2004) found that the name made no difference to callbacks.", flag:true, why:"The name did make a difference. Résumés with names common among white Americans got about 50% more callbacks."},
       " ",
-      {t:"An unexplained part of a pay gap may include discrimination and things the data miss.", flag:false, why:"Correct: it is not proof on its own."},
+      {t:"An unexplained part of a pay gap may include discrimination and things the data miss.", flag:false, why:"This sentence is fine. An unexplained gap isn’t proof of discrimination on its own."},
       " ",
-      {t:"Because some of a gap is explained by job type, none of it can involve unequal treatment.", flag:true, why:"Wrong. Differences in job type can themselves come from unfair treatment, such as steering women into lower-paid jobs (occupational segregation)."}
+      {t:"Because some of a gap is explained by job type, none of it can involve unequal treatment.", flag:true, why:"Differences in job type can themselves come from unfair treatment, for example when women are steered into lower-paid jobs (occupational segregation)."}
     ]},
     {id:"e2u14-l9-x6", after:5, type:"explain", q:"In many countries, care workers who look after older people are paid less than many office workers, although care work is hard and important. Use at least two ideas from this lesson to explain why.", size:"4–5 sentences", prompt:"One reason is…", model:"One reason is supply and demand for the skill: many people can enter care work with short training, so labor supply is large. Another is bargaining power: care workers are often spread across many small homes or agencies and few belong to unions, while some employers have power to set wages. Discrimination and occupational segregation may also play a part, because care work is mostly done by women and has long been undervalued. Importance to society isn’t the same as market value, which depends on what employers can and will pay.", points:["Uses supply and demand (for example, short training means large supply)","Uses bargaining power, unions or monopsony","Mentions discrimination or occupational segregation","Separates social importance from market wage"]}
    ],
@@ -1239,34 +1239,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l10-x1", after:0, type:"sort", q:"Is each one a **negative** or a **positive** externality?", buckets:["Negative externality","Positive externality"], items:[
-      {t:"A neighbor’s loud music late at night", b:0, why:"A cost to others that the music player doesn’t pay."},
-      {t:"A child’s measles vaccination, which also protects other children", b:1, why:"A benefit to others who weren’t part of the choice."},
-      {t:"Smoke from burning crop waste that reaches a nearby city", b:0, why:"Health harm to people outside the farm."},
-      {t:"A beekeeper’s bees that pollinate a neighbor’s fruit trees", b:1, why:"A benefit to the neighbor, unpaid."},
-      {t:"Each extra car on a crowded road slowing everyone else down", b:0, why:"Congestion is a cost each driver imposes on others."}
+      {t:"A neighbor’s loud music late at night", b:0, why:"The loud music is a cost to others, and the neighbor doesn’t pay for it."},
+      {t:"A child’s measles vaccination, which also protects other children", b:1, why:"Other children benefit from the vaccination, although they weren’t part of the choice."},
+      {t:"Smoke from burning crop waste that reaches a nearby city", b:0, why:"The smoke harms the health of people outside the farm."},
+      {t:"A beekeeper’s bees that pollinate a neighbor’s fruit trees", b:1, why:"The neighbor gets a benefit and doesn’t pay for it."},
+      {t:"Each extra car on a crowded road slowing everyone else down", b:0, why:"On a crowded road, every driver makes the others lose time. This cost is called congestion."}
     ]},
     {id:"e2u14-l10-x2", after:1, type:"mcq", q:"In the lesson’s table, the market produces 4 units but the best amount for society is 3. Why?", options:[
-      {t:"Sellers count only their private cost, not the harm of 10 per unit", ok:true, why:"Right. The 4th unit’s value (45) is above its private cost (40) but below its full cost (50)."},
-      {t:"Buyers value the 4th unit at less than its private cost of production", why:"They value it at 45, more than the private cost of 40. That is why the market makes it."},
-      {t:"The government taxed the product", why:"The example has no tax. The problem is the uncounted harm."},
-      {t:"Demand is too low", why:"The problem isn’t demand. It is a cost left out of the price."}
+      {t:"Sellers count only their private cost, not the harm of 10 per unit", ok:true, why:"Buyers value the 4th unit at 45. That’s above its private cost (40) but below its full cost (50)."},
+      {t:"Buyers value the 4th unit at less than its private cost of production", why:"Buyers value the 4th unit at 45, which is more than its private cost of 40. That’s why the market makes it."},
+      {t:"The government taxed the product", why:"There’s no tax in the example. The problem is the harm that nobody counts."},
+      {t:"Demand is too low", why:"The problem isn’t demand. One of the costs is missing from the price."}
     ]},
-    {id:"e2u14-l10-x3", after:3, type:"number", q:"Two factories must together cut 60 tonnes of pollution. Factory X can cut at 15 a tonne, factory Y at 45 a tonne. Under a rule, each cuts 30 tonnes. With trading, X cuts all 60. How much does trading **save** in total cutting costs?", answer:900, tol:0, unit:"", why:"Rule: 30 × 15 + 30 × 45 = 450 + 1,350 = 1,800. Trading: 60 × 15 = 900. Saving = 1,800 − 900 = **900**.", wrongs:[
+    {id:"e2u14-l10-x3", after:3, type:"number", q:"Two factories must together cut 60 tonnes of pollution. Factory X can cut at 15 a tonne, factory Y at 45 a tonne. Under a rule, each cuts 30 tonnes. With trading, X cuts all 60. How much does trading **save** in total cutting costs?", answer:900, tol:0, unit:"", why:"Under the rule, the cost is 30 × 15 + 30 × 45 = 450 + 1,350 = 1,800. With trading, it’s 60 × 15 = 900. So trading saves 1,800 − 900 = **900**.", wrongs:[
       {v:1800, tol:0, why:"1,800 is the cost under the rule. Subtract the cost with trading."},
-      {v:1350, tol:0, why:"1,350 is only Y’s cost under the rule. Compare the total costs of the two plans."},
-      {v:30, tol:0, why:"30 is the difference in cost per tonne (45 − 15). Work out each plan’s total cost first."}
+      {v:1350, tol:0, why:"1,350 is only factory Y’s cost under the rule. Compare the total costs of the two plans."},
+      {v:30, tol:0, why:"30 is the difference in cost per tonne (45 − 15). Work out the total cost of each plan first."}
     ], hint2:"Total cost of each plan, then subtract."},
     {id:"e2u14-l10-x4", after:4, type:"match", q:"Match each policy to the fix it uses.", pairs:[
-      ["A legal maximum on soot from each chimney","Rules (command and control)","A direct limit, the same for every firm."],
-      ["A charge per tonne of CO₂ emitted","Pigouvian tax","A price on the harm, paid by the polluter."],
-      ["A fixed number of tradable permits for sulfur dioxide","Cap and trade","Fixed total; firms trade the right to emit."],
-      ["A factory pays nearby farmers to accept some smoke, after talks","Bargaining (Coase)","The parties settle it themselves, with clear rights."]
+      ["A legal maximum on soot from each chimney","Rules (command and control)","The law sets a direct limit, and it’s the same for every firm."],
+      ["A charge per tonne of CO₂ emitted","Pigouvian tax","The charge puts a price on the harm, and the polluter pays it."],
+      ["A fixed number of tradable permits for sulfur dioxide","Cap and trade","The total number of permits is fixed, and firms trade the right to emit."],
+      ["A factory pays nearby farmers to accept some smoke, after talks","Bargaining (Coase)","The factory and the farmers settle the problem themselves. This needs clear rights."]
     ]},
     {id:"e2u14-l10-x5", after:5, type:"mcq", q:"A government wants to be sure that total emissions fall to a set level by a set year. Which tool fits that goal best?", options:[
-      {t:"Cap and trade", ok:true, why:"Right. The cap fixes the total amount directly. The permit price can change, but the total can’t go above the cap."},
-      {t:"A carbon tax", why:"A tax fixes the price of emissions, but the amount of cuts depends on how firms respond, so the total is uncertain."},
-      {t:"Bargaining between polluters and those harmed", why:"With millions of people affected, bargaining is impractical and gives no set total."},
-      {t:"A subsidy for polluting firms", why:"Paying polluters per unit would raise emissions."}
+      {t:"Cap and trade", ok:true, why:"The cap fixes the total amount directly. The permit price can change, but the total can’t go above the cap."},
+      {t:"A carbon tax", why:"A tax fixes the price of emissions. How much they fall depends on how firms respond, so the total is uncertain."},
+      {t:"Bargaining between polluters and those harmed", why:"With millions of people affected, bargaining isn’t practical, and it doesn’t set a fixed total."},
+      {t:"A subsidy for polluting firms", why:"If the government paid polluters per unit, emissions would rise."}
     ]},
     {id:"e2u14-l10-x6", after:6, type:"explain", q:"A rule says every factory must cut pollution by the same amount. Many economists prefer a pollution tax or tradable permits. Explain why to a friend.", size:"3–4 sentences", prompt:"Factories differ…", model:"Factories differ in how cheaply they can cut pollution. A rule that makes every factory cut the same amount ignores this, so some cuts are very expensive. With a tax or tradable permits, firms that can cut cheaply cut more, and firms with high costs pay the tax or buy permits instead. The same total cut is reached at a lower total cost, and firms always have a reason to find cheaper ways to cut.", points:["Says firms have different costs of cutting pollution","Explains that a uniform rule ignores those differences","Explains that a tax or permits shift cuts to low-cost firms","Concludes the same cut costs less in total"]}
    ],
@@ -1359,33 +1359,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u14-l11-x1", after:0, type:"sort", q:"Sort each good into its kind.", buckets:["Private good","Club good","Common-pool resource","Public good"], items:[
-      {t:"A sandwich", b:0, why:"Excludable (you pay at the counter) and rival (only one person eats it)."},
-      {t:"A paid video streaming service", b:1, why:"Excludable by subscription, and one person watching doesn’t leave less for others."},
-      {t:"Fish in international waters", b:2, why:"Hard to exclude anyone, but each fish caught is gone for others."},
-      {t:"A tsunami warning system", b:3, why:"Everyone in the area is warned, and one person hearing it doesn’t reduce it for others."},
-      {t:"Groundwater under a farming region", b:2, why:"Many wells can draw on it, and each liter pumped leaves less."},
-      {t:"A lighthouse’s light", b:3, why:"No ship can be stopped from seeing it, and one ship seeing it leaves just as much for others."}
+      {t:"A sandwich", b:0, why:"A sandwich is excludable, because you pay at the counter. It’s also rival, because only one person can eat it."},
+      {t:"A paid video streaming service", b:1, why:"You need a subscription, so the service is excludable. But when one person watches, there isn’t less for others."},
+      {t:"Fish in international waters", b:2, why:"It’s hard to keep anyone from fishing there, but each fish that’s caught is gone for others."},
+      {t:"A tsunami warning system", b:3, why:"Everyone in the area is warned. When one person hears the warning, there’s still just as much of it for others."},
+      {t:"Groundwater under a farming region", b:2, why:"Many wells can draw on the same groundwater, and each liter that’s pumped leaves less for the others."},
+      {t:"A lighthouse’s light", b:3, why:"You can’t stop a ship from seeing the light. And when one ship sees it, there’s just as much left for others."}
     ]},
-    {id:"e2u14-l11-x2", after:1, type:"number", q:"A village of 50 households could build a flood wall costing 30,000. Each household values the wall at 800. What is the **total** value of the wall to the village?", answer:40000, tol:0, unit:"", why:"Total value = 50 × 800 = **40,000**, more than the 30,000 cost. Yet no single household would pay 30,000 for a benefit of 800, which is why such walls are usually paid for by taxes or a shared levy.", wrongs:[
-      {v:800, tol:0, why:"800 is one household’s value. Multiply by 50 households."},
+    {id:"e2u14-l11-x2", after:1, type:"number", q:"A village of 50 households could build a flood wall costing 30,000. Each household values the wall at 800. What is the **total** value of the wall to the village?", answer:40000, tol:0, unit:"", why:"The total value is 50 × 800 = **40,000**, which is more than the cost of 30,000. But no single household would pay 30,000 for a benefit of 800. That’s why such walls are usually paid for with taxes or a shared levy.", wrongs:[
+      {v:800, tol:0, why:"800 is the value for one household. Multiply it by 50 households."},
       {v:10000, tol:0, why:"10,000 is the total value minus the cost (the net gain). The question asks for the total value."},
       {v:600, tol:0, why:"600 is a fair share of the cost (30,000 ÷ 50). The question asks for the total value."}
     ]},
     {id:"e2u14-l11-x3", after:1, type:"mcq", q:"A town radio station that anyone can receive asks listeners for donations. Most listeners give nothing. What explains this?", options:[
-      {t:"The free-rider problem: listeners get the broadcast whether they pay or not", ok:true, why:"Right. The broadcast is non-excludable, so each listener has a reason to let others pay."},
-      {t:"The tragedy of the commons: listeners use up the broadcast", why:"A broadcast is non-rival: one person listening doesn’t use it up."},
-      {t:"The station is a monopoly", why:"Market power isn’t the issue. Not being able to exclude non-payers is."},
-      {t:"Listeners don’t value the station", why:"They may value it a lot, but they can enjoy it without paying."}
+      {t:"The free-rider problem: listeners get the broadcast whether they pay or not", ok:true, why:"The broadcast is non-excludable, so each listener has a reason to let others pay."},
+      {t:"The tragedy of the commons: listeners use up the broadcast", why:"A broadcast is non-rival, so one listener doesn’t use it up."},
+      {t:"The station is a monopoly", why:"The issue isn’t market power. The station can’t exclude listeners who don’t pay."},
+      {t:"Listeners don’t value the station", why:"Listeners may value the station a lot, but they can enjoy it without paying."}
     ]},
-    {id:"e2u14-l11-x4", after:2, type:"number", q:"Use the lake example. With 12 boats, the catch per boat is 80. What is the **total** catch with 12 boats, and how much less is it than with 10 boats? Enter the difference.", answer:40, tol:0, unit:"(hundreds of fish)", why:"Total with 12 boats: 12 × 80 = 960. With 10 boats: 1,000. Difference: 1,000 − 960 = **40**. Two more boats lower the total catch.", wrongs:[
+    {id:"e2u14-l11-x4", after:2, type:"number", q:"Use the lake example. With 12 boats, the catch per boat is 80. What is the **total** catch with 12 boats, and how much less is it than with 10 boats? Enter the difference.", answer:40, tol:0, unit:"(hundreds of fish)", why:"With 12 boats, the total is 12 × 80 = 960. With 10 boats, it’s 1,000. The difference is 1,000 − 960 = **40**, so two more boats lower the total catch.", wrongs:[
       {v:960, tol:0, why:"960 is the total catch with 12 boats. The question asks how much less than 1,000 it is."},
-      {v:20, tol:0, why:"20 is the fall in catch **per boat** (100 − 80). Compare the totals."},
-      {v:160, tol:0, why:"160 is 2 extra boats × 80. Compare the two totals: 1,000 and 960."}
+      {v:20, tol:0, why:"20 is how much the catch **per boat** falls (100 − 80). Compare the totals instead."},
+      {v:160, tol:0, why:"You multiplied the 2 extra boats by 80. Compare the two totals instead, 1,000 and 960."}
     ]},
     {id:"e2u14-l11-x5", after:3, type:"match", q:"Match each way of governing a fishing ground to an example.", pairs:[
-      ["Government control","A national agency sets a yearly catch limit and issues licenses","The state makes and enforces the rules."],
-      ["Private property","Each family is given ownership of one stretch of shore and its shellfish beds","The resource is divided and owned."],
-      ["Community rules","Village fishers agree on closed seasons and take turns watching for rule-breakers","Users make, monitor and enforce their own rules."]
+      ["Government control","A national agency sets a yearly catch limit and issues licenses","A national agency belongs to the state, and here it makes and enforces the rules."],
+      ["Private property","Each family is given ownership of one stretch of shore and its shellfish beds","The shore is divided, and each family owns one part of it."],
+      ["Community rules","Village fishers agree on closed seasons and take turns watching for rule-breakers","The fishers who use the fishing ground make the rules, watch each other and enforce the rules themselves."]
     ]},
     {id:"e2u14-l11-x6", after:4, type:"explain", q:"A forest is shared by several villages, and it is shrinking. Using Ostrom’s design principles, suggest three features of rules that would give a community-based solution a good chance of working.", size:"3–5 sentences", prompt:"First, …", model:"First, the villages should set clear boundaries: who may use the forest and which part it covers. Second, the people who use the forest should take part in making the rules, so the rules fit local conditions and people accept them. Third, there should be monitoring by people who answer to the users, with penalties that start small and grow for repeated breaking of rules. A cheap way to settle disputes, and recognition of the villages’ right to make rules, would also help.", points:["Names clear boundaries or membership","Names users taking part in making rules (or rules fitting local conditions)","Names monitoring and graduated penalties","Mentions conflict resolution or outside recognition"]}
    ],
@@ -1476,40 +1476,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u14-l12-x1", after:0, type:"number", q:"Suppose 60% of used phones on a website are good and 40% are faulty. Buyers would pay 300 for a good phone and 100 for a faulty one, but can’t tell them apart. What is the most a buyer would offer for a phone of unknown quality (the average value)?", answer:220, tol:0, unit:"", why:"Average value = 0.6 × 300 + 0.4 × 100 = 180 + 40 = **220**. Owners of good phones who value them above 220 will keep them, and the share of faulty phones offered will grow.", wrongs:[
-      {v:200, tol:0, why:"200 is the simple average of 300 and 100. Weight each by its share: 60% and 40%."},
-      {v:180, tol:0, why:"180 is only the good phones’ part (0.6 × 300). Add the faulty phones’ part (0.4 × 100)."},
-      {v:300, tol:0, why:"300 is what a buyer would pay if sure the phone was good. Without that knowledge, they pay the average value."}
+    {id:"e2u14-l12-x1", after:0, type:"number", q:"Suppose 60% of used phones on a website are good and 40% are faulty. Buyers would pay 300 for a good phone and 100 for a faulty one, but can’t tell them apart. What is the most a buyer would offer for a phone of unknown quality (the average value)?", answer:220, tol:0, unit:"", why:"The average value is 0.6 × 300 + 0.4 × 100 = 180 + 40 = **220**. Owners who value their good phones above 220 will keep them, so the share of faulty phones on offer will grow.", wrongs:[
+      {v:200, tol:0, why:"200 is the simple average of 300 and 100. Weight each value by its share, 60% and 40%."},
+      {v:180, tol:0, why:"You only counted the good phones (0.6 × 300). Add the part for the faulty phones (0.4 × 100)."},
+      {v:300, tol:0, why:"A buyer would pay 300 if they were sure that the phone was good. When they don’t know, they pay the average value."}
     ], hint2:"Share good × value good + share faulty × value faulty."},
     {id:"e2u14-l12-x2", after:1, type:"sort", q:"Is each one an example of **adverse selection** or **moral hazard**?", buckets:["Adverse selection (before the deal)","Moral hazard (after the deal)"], items:[
-      {t:"People who expect to need dental work are the most eager to buy dental insurance", b:0, why:"Hidden information before the deal changes who signs up."},
-      {t:"A renter with a deposit returned whatever happens takes less care of the apartment", b:1, why:"Behavior changes after the deal, because someone else bears the cost."},
-      {t:"Drivers with the riskiest habits choose the plan with the lowest deductible", b:0, why:"Hidden risk shapes which plan people pick."},
-      {t:"A firm that expects a government rescue takes bigger risks", b:1, why:"Protection changes behavior after the fact."},
-      {t:"Owners of the best used cars refuse to sell at the average price", b:0, why:"Hidden quality changes who trades: the lemons problem."}
+      {t:"People who expect to need dental work are the most eager to buy dental insurance", b:0, why:"These people know something that the insurer doesn’t know before the deal, and this changes who signs up."},
+      {t:"A renter with a deposit returned whatever happens takes less care of the apartment", b:1, why:"The renter’s behavior changes after the deal, because someone else bears the cost."},
+      {t:"Drivers with the riskiest habits choose the plan with the lowest deductible", b:0, why:"The drivers know how risky their habits are, and the insurer doesn’t. That affects which plan they pick."},
+      {t:"A firm that expects a government rescue takes bigger risks", b:1, why:"The firm feels protected by the expected rescue, and this changes how it behaves."},
+      {t:"Owners of the best used cars refuse to sell at the average price", b:0, why:"The buyers can’t see how good a car is, and this changes which owners sell. It’s the lemons problem."}
     ]},
     {id:"e2u14-l12-x3", after:2, type:"match", q:"Match each response to the information problem it uses.", pairs:[
-      ["A seller offers a two-year warranty on a used car","Signaling","A costly promise only a confident seller can afford."],
-      ["An insurer offers a cheap plan with a high deductible and a more expensive plan with a low one","Screening","Choices that make customers reveal their risk."],
-      ["A law requires sellers to disclose known faults","Rules","Government requires information to be shared."],
-      ["Customers read hundreds of ratings before booking a guesthouse","Reputation and reviews","Past buyers’ experience reduces the information gap."]
+      ["A seller offers a two-year warranty on a used car","Signaling","A warranty is a costly promise, and only a seller who is confident about the car can afford it."],
+      ["An insurer offers a cheap plan with a high deductible and a more expensive plan with a low one","Screening","When customers choose between the two plans, they reveal how risky they are."],
+      ["A law requires sellers to disclose known faults","Rules","The government requires sellers to share their information."],
+      ["Customers read hundreds of ratings before booking a guesthouse","Reputation and reviews","Customers learn from the experience of past buyers, so the information gap gets smaller."]
     ]},
     {id:"e2u14-l12-x4", after:3, type:"mcq", q:"Ana says she will start saving next month, every month, but she spends her pay each time. Which pattern from behavioral economics fits best?", options:[
-      {t:"Present bias", ok:true, why:"Right. She gives too much weight to spending now compared with saving later, so her plan keeps slipping."},
-      {t:"Loss aversion", why:"Loss aversion is about losses feeling worse than gains. Her problem is about now versus later."},
-      {t:"Anchoring", why:"Anchoring is about a first number pulling judgments. No number is involved here."},
-      {t:"Adverse selection", why:"That is an information problem between two sides of a deal, not a personal choice over time."}
+      {t:"Present bias", ok:true, why:"Ana gives too much weight to spending now compared with saving later, so she keeps putting off her plan."},
+      {t:"Loss aversion", why:"Loss aversion means that losses feel worse than gains. Ana’s problem is about now and later."},
+      {t:"Anchoring", why:"Anchoring happens when a first number influences your judgment, and there’s no number here."},
+      {t:"Adverse selection", why:"Adverse selection is an information problem between two sides of a deal. Ana is making a personal choice over time."}
     ]},
     {id:"e2u14-l12-x5", after:4, type:"spot", q:"A news article about nudges. Tap each sentence that is **inaccurate or overstated**.", ask:"inaccurate or overstated", parts:[
-      {t:"In Madrian and Shea’s study, the share of new workers in the plan rose from 37% to about 86%.", flag:false, why:"Accurate."},
+      {t:"In Madrian and Shea’s study, the share of new workers in the plan rose from 37% to about 86%.", flag:false, why:"This sentence reports the study’s figures accurately."},
       " ",
-      {t:"This proves that every nudge has large effects.", flag:true, why:"Overstated. DellaVigna and Linos (2022) found an average effect of 1.4 percentage points in nudge unit trials."},
+      {t:"This proves that every nudge has large effects.", flag:true, why:"This is overstated. DellaVigna and Linos (2022) found an average effect of 1.4 percentage points in trials by nudge units."},
       " ",
-      {t:"Thaler and Sunstein described nudges in a 2008 book.", flag:false, why:"Accurate: *Nudge* (2008)."},
+      {t:"Thaler and Sunstein described nudges in a 2008 book.", flag:false, why:"This sentence is accurate. The book is called *Nudge* (2008)."},
       " ",
-      {t:"A nudge removes options people might choose badly.", flag:true, why:"Inaccurate. A nudge keeps all options open; removing options is a rule."},
+      {t:"A nudge removes options people might choose badly.", flag:true, why:"A nudge keeps all options open. If you remove options, you’re making a rule."},
       " ",
-      {t:"Critics worry that nudges can be used to manipulate people.", flag:false, why:"Accurate: this is one of the main criticisms."}
+      {t:"Critics worry that nudges can be used to manipulate people.", flag:false, why:"This sentence is accurate, and it’s one of the main criticisms of nudges."}
     ]},
     {id:"e2u14-l12-x6", after:6, type:"explain", q:"A city wants more people to sign up as organ donors. One adviser suggests changing the form so that people are donors unless they tick a box to opt out. Give one argument for and one argument against, using evidence or ideas from the lesson.", size:"4–5 sentences", prompt:"For: …", model:"For: the default effect is strong. People tend to stay with what happens if they do nothing, as automatic pension enrollment showed (37% to about 86%). So the change could raise sign-ups at little cost, while everyone can still opt out. Against: some people may become donors without having really thought about it, which raises questions about consent and manipulation. Also, large studies suggest many nudges have smaller effects than early studies claimed, so the city should test the change and compare it with other options.", points:["Gives an argument for, using the default effect","Uses evidence such as the pension enrollment study","Gives an argument against, such as consent or manipulation","Mentions evidence that effects vary or should be tested"]}
    ],
@@ -1543,65 +1543,65 @@ ICA.addUnit({
   checkpoint:["e2u14-q03","e2u14-q10","e2u14-q15","e2u14-q22","e2u14-q27","e2u14-q34","e2u14-q39","e2u14-q46","e2u14-q51","e2u14-q57","e2u14-q63","e2u14-q69"],
   cpBank:[
    {id:"e2u14-cp01", lesson:"e2u14-l1", level:1, q:"In a town, the price of bread doubles, and shoppers start buying more rice at the same rice price. For these shoppers, bread and rice are…", options:[
-     {t:"complements", why:"Complements are used together, so a more expensive one lowers demand for the other. Here demand for rice rose."},
-     {t:"substitutes", ok:true, why:"Right. When one gets more expensive, people switch to the other, so demand for rice shifts right."},
-     {t:"inferior goods", why:"Inferior goods are about income, not about the price of another good."},
-     {t:"normal goods", why:"Normal goods are about income too. The link here is between two goods’ prices."}]},
+     {t:"complements", why:"People use complements together, so when one gets more expensive, demand for the other falls. Here demand for rice rose."},
+     {t:"substitutes", ok:true, why:"When bread gets more expensive, people switch to rice, so demand for rice shifts right."},
+     {t:"inferior goods", why:"Whether a good is inferior depends on what people do when their income changes. Here another good’s price changed."},
+     {t:"normal goods", why:"“Normal good” is about income too. Here the link is between the prices of two goods."}]},
    {id:"e2u14-cp02", lesson:"e2u14-l5", level:1, q:"Suppose a study finds that the price elasticity of demand for taxi rides in a city is 2. What does that tell you?", options:[
-     {t:"Demand is inelastic: riders hardly respond", why:"An elasticity above 1 is elastic, not inelastic."},
-     {t:"A 10% fare rise doubles the number of rides", why:"The law of demand says rides fall when fares rise. Elasticity tells you how much they fall."},
-     {t:"A 10% fare rise cuts rides by about 20%", ok:true, why:"Right. Elasticity 2 means the quantity changes by twice the percentage of the price change."},
-     {t:"Fares and rides change by the same percentage", why:"That would be an elasticity of exactly 1."}]},
+     {t:"Demand is inelastic: riders hardly respond", why:"An elasticity above 1 means that demand is elastic, not inelastic."},
+     {t:"A 10% fare rise doubles the number of rides", why:"According to the law of demand, rides fall when fares rise. Elasticity tells you how much they fall."},
+     {t:"A 10% fare rise cuts rides by about 20%", ok:true, why:"With an elasticity of 2, the quantity changes by twice the percentage of the price change."},
+     {t:"Fares and rides change by the same percentage", why:"If both changed by the same percentage, the elasticity would be 1."}]},
    {id:"e2u14-cp03", lesson:"e2u14-l11", level:1, q:"A city holds a free fireworks show that everyone in the city center can see. In economic terms, the show is closest to…", options:[
-     {t:"a private good", why:"Private goods are excludable and rival. Nobody can be stopped from looking at the sky, and one viewer doesn’t use it up."},
-     {t:"a common-pool resource", why:"A common-pool resource is rival. One more person watching doesn’t reduce the show for others."},
-     {t:"a public good", ok:true, why:"Right. It is non-excludable and non-rival, so free riders can’t be stopped. That is why such shows are usually paid for by cities or sponsors."},
-     {t:"a club good", why:"A club good is excludable. Here no one pays and no one is kept out."}]},
+     {t:"a private good", why:"Private goods are excludable and rival. You can’t stop anyone from looking at the sky, and one viewer doesn’t use up the show."},
+     {t:"a common-pool resource", why:"A common-pool resource is rival. When one more person watches the fireworks, there isn’t less for others."},
+     {t:"a public good", ok:true, why:"The show is non-excludable and non-rival, so you can’t stop free riders. That’s why cities or sponsors usually pay for such shows."},
+     {t:"a club good", why:"A club good is excludable. Here nobody pays and nobody is kept out."}]},
    {id:"e2u14-cp04", lesson:"e2u14-l4", level:2, q:"Shrimp farmers adopt a new breed that resists disease and grows faster. In the same year, a popular health report praises eating shrimp. What can you say for certain about the shrimp market?", options:[
-     {t:"The price rises for certain, and the quantity is uncertain", why:"That pattern comes when demand shifts right and supply shifts left. Here both shift right."},
-     {t:"More shrimp is sold; the price could go either way", ok:true, why:"Right. The new breed shifts supply right and the report shifts demand right. Both raise the quantity, but they push the price in opposite directions."},
-     {t:"The price falls, and less shrimp is sold", why:"Both shifts raise the quantity, so less shrimp sold is impossible here."},
-     {t:"Nothing, since two shocks always cancel out", why:"Two shocks don’t cancel when they push the quantity the same way."}]},
+     {t:"The price rises for certain, and the quantity is uncertain", why:"This happens when demand shifts right and supply shifts left. Here both shift right."},
+     {t:"More shrimp is sold; the price could go either way", ok:true, why:"The new breed shifts supply right, and the report shifts demand right. Both raise the quantity, but they push the price in opposite directions."},
+     {t:"The price falls, and less shrimp is sold", why:"Both shifts raise the quantity, so it’s impossible that less shrimp is sold."},
+     {t:"Nothing, since two shocks always cancel out", why:"Two shocks don’t cancel out when they push the quantity the same way."}]},
    {id:"e2u14-cp05", lesson:"e2u14-l3", level:2, q:"A ferry sells tickets at 30. At that price, 900 people want to travel each day, but the ferry has 600 seats. What is happening, and what would you expect if the operator could change the price freely?", options:[
-     {t:"A surplus of 300 seats; the price would fall", why:"A surplus means more seats than travelers want. Here travelers want more than there are seats."},
-     {t:"A shortage of 300 seats; the price would rise", ok:true, why:"Right. 900 − 600 = 300. A price below equilibrium creates a shortage, and a free price would rise."},
-     {t:"Equilibrium, because all 600 seats are filled", why:"Full seats aren’t enough. At equilibrium, the number who want to travel equals the seats offered."},
+     {t:"A surplus of 300 seats; the price would fall", why:"In a surplus, there are more seats than travelers want. Here more people want to travel than there are seats."},
+     {t:"A shortage of 300 seats; the price would rise", ok:true, why:"900 people want to travel and there are 600 seats, so 300 people can’t get one. When the price is below equilibrium, there’s a shortage, and a free price would rise."},
+     {t:"Equilibrium, because all 600 seats are filled", why:"It isn’t enough that all the seats are filled. At equilibrium, the number of people who want to travel equals the number of seats."},
      {t:"A shortage of 300 seats; the price would fall", why:"A shortage pushes the price up, not down."}]},
    {id:"e2u14-cp06", lesson:"e2u14-l7", level:2, q:"A print shop sells posters at 3 each. Its last batch of posters had a marginal cost of 2.50 each; the next batch would cost 3.40 each. Its average cost is 3.10. What should it do?", options:[
-     {t:"Stop printing posters altogether, because the average cost is above the price", why:"For the decision about the next batch, compare its extra cost with the price. Average cost includes costs already paid."},
-     {t:"Print the next batch, because the last one was profitable", why:"The next batch costs 3.40 each, more than the 3 it brings in."},
-     {t:"Raise its price to 3.40", why:"If many shops sell similar posters, raising the price loses customers. The question is how much to print at 3."},
-     {t:"Stop before the next batch, since it costs more than it earns", ok:true, why:"Right. Each poster in the next batch adds 3 to revenue and 3.40 to cost, so it would lower profit."}]},
+     {t:"Stop printing posters altogether, because the average cost is above the price", why:"To decide about the next batch, compare its extra cost with the price. The average cost includes costs that are already paid."},
+     {t:"Print the next batch, because the last one was profitable", why:"The posters in the next batch cost 3.40 each, but they only bring in 3."},
+     {t:"Raise its price to 3.40", why:"If many shops sell similar posters, a higher price loses customers. The question is how much to print at a price of 3."},
+     {t:"Stop before the next batch, since it costs more than it earns", ok:true, why:"Each poster in the next batch adds 3 to revenue and 3.40 to cost, so it would lower profit."}]},
    {id:"e2u14-cp07", lesson:"e2u14-l8", level:2, q:"Phone-repair stalls in a city are close to perfect competition. This year they earn high economic profits. What does the unit predict for the coming years?", options:[
-     {t:"New stalls open, so prices and economic profit fall", ok:true, why:"Right. Easy entry brings new sellers, shifting supply right until economic profit is about zero (Lessons 7 and 8)."},
-     {t:"Stalls form a cartel and keep prices high forever", why:"With many small sellers and easy entry, a cartel would be very hard to keep, and it would usually be illegal."},
-     {t:"Profits stay high, since stalls are price makers", why:"In perfect competition, sellers are price takers, and entry competes profits away."},
-     {t:"Stalls leave the market, because high profits mean stronger rivals", why:"Firms leave when they make losses. High profits attract new firms."}]},
+     {t:"New stalls open, so prices and economic profit fall", ok:true, why:"It’s easy to open a stall, so new sellers come in. Supply shifts right until economic profit is about zero (Lessons 7 and 8)."},
+     {t:"Stalls form a cartel and keep prices high forever", why:"With many small sellers and easy entry, it would be very hard to keep a cartel together. It would usually be illegal too."},
+     {t:"Profits stay high, since stalls are price makers", why:"In perfect competition, sellers are price takers, and profits fall as new sellers enter."},
+     {t:"Stalls leave the market, because high profits mean stronger rivals", why:"Firms leave a market when they make losses. High profits attract new firms."}]},
    {id:"e2u14-cp08", lesson:"e2u14-l10", level:2, q:"A city adds a charge for each car entering its center at rush hour, set to match the delay each car causes others. Drivers have few other ways to get to work. What is most likely in the short run?", options:[
-     {t:"A large fall in traffic and little revenue", why:"With few alternatives, demand is inelastic, so traffic falls only a little and much of the charge is collected."},
-     {t:"A small fall in traffic and a lot of revenue", ok:true, why:"Right. The charge is Pigouvian, but with inelastic demand, most drivers keep driving and pay. Over time, as alternatives grow, traffic may fall more."},
-     {t:"No change at all, since charges never change behavior", why:"Inelastic demand still responds a little, and more in the long run."},
-     {t:"Traffic rises, because roads become less crowded", why:"A charge raises the cost of driving, so the quantity of trips falls, not rises."}]},
+     {t:"A large fall in traffic and little revenue", why:"Drivers have few alternatives, so demand is inelastic. Traffic only falls a little, and the city collects much of the charge."},
+     {t:"A small fall in traffic and a lot of revenue", ok:true, why:"This is a Pigouvian charge. Because demand is inelastic, most drivers keep driving and pay. Traffic may fall more over time, as drivers get more alternatives."},
+     {t:"No change at all, since charges never change behavior", why:"Even inelastic demand responds a little, and it responds more in the long run."},
+     {t:"Traffic rises, because roads become less crowded", why:"The charge makes driving more expensive, so the number of trips falls."}]},
    {id:"e2u14-cp09", lesson:"e2u14-l6", level:3, q:"A remote mining town has one large employer, which pays well below wages for similar work elsewhere. A moderate minimum wage is introduced. Which prediction fits the monopsony model?", options:[
-     {t:"Many jobs will be lost, just as the simple model predicts", why:"The simple model assumes a competitive labor market. With one dominant employer, a moderate floor need not cut jobs."},
-     {t:"Wages rise, and employment may hold steady or even rise", ok:true, why:"Right. The employer was paying less than workers’ value. A moderate floor removes that gap (Lessons 6 and 9)."},
-     {t:"Nothing changes, because the employer sets wages", why:"A legal minimum binds the employer too, so wages below it must rise."},
-     {t:"Workers will leave the town in large numbers", why:"Higher pay makes staying more attractive, not less."}]},
+     {t:"Many jobs will be lost, just as the simple model predicts", why:"The simple model assumes a competitive labor market. When there’s one dominant employer, a moderate floor doesn’t have to cost jobs."},
+     {t:"Wages rise, and employment may hold steady or even rise", ok:true, why:"The employer was paying workers less than their value. A moderate floor removes that gap (Lessons 6 and 9)."},
+     {t:"Nothing changes, because the employer sets wages", why:"The employer has to follow the legal minimum too, so wages below it must rise."},
+     {t:"Workers will leave the town in large numbers", why:"With higher pay, it’s more attractive to stay in the town, not less."}]},
    {id:"e2u14-cp10", lesson:"e2u14-l12", level:3, q:"A car-rental firm finds that customers who buy full damage cover return cars with more scratches than other customers. Which problem is this most likely to be, and which response fits it?", options:[
-     {t:"Adverse selection; refuse to sell cover to anyone who asks for it", why:"Adverse selection is about who signs up. Here the issue is behavior after the deal, and refusing all cover loses sales."},
-     {t:"A cartel; report the firm to the authorities", why:"Nothing here involves firms agreeing on prices."},
-     {t:"Moral hazard; ask customers to pay the first part of any damage", ok:true, why:"Right. Protected customers take less care. A deductible makes them bear some of the cost again."},
-     {t:"Loss aversion; show a reminder at the counter", why:"Loss aversion is about how losses feel. The pattern here comes from protection changing behavior."}]},
+     {t:"Adverse selection; refuse to sell cover to anyone who asks for it", why:"Adverse selection is about who signs up, but here customers behave differently after the deal. And if the firm refuses all cover, it loses sales."},
+     {t:"A cartel; report the firm to the authorities", why:"The story doesn’t say that any firms agreed on prices."},
+     {t:"Moral hazard; ask customers to pay the first part of any damage", ok:true, why:"Customers who are protected take less care. With a deductible, they bear some of the cost again."},
+     {t:"Loss aversion; show a reminder at the counter", why:"Loss aversion is about how losses feel. Here customers behave differently because they’re protected."}]},
    {id:"e2u14-cp11", lesson:"e2u14-l5", level:3, q:"A government taxes a life-saving medicine by 5 per pack, paid by sellers. Patients have no substitute. Sellers could easily sell the medicine elsewhere. Who bears most of the tax?", options:[
-     {t:"Sellers, because they pay the tax to the government", why:"Who pays the government doesn’t decide the burden. Elasticities do."},
-     {t:"Patients, because they can’t switch and sellers can", ok:true, why:"Right. Demand is very inelastic and supply elastic, so the price patients pay rises by most of the 5 (Lessons 4 and 5)."},
-     {t:"It is split equally, 2.50 each", why:"An even split happens only when both sides respond equally."},
-     {t:"Nobody, because the medicine is necessary", why:"Someone always bears a tax. Here it is mostly the side that can’t respond."}]},
+     {t:"Sellers, because they pay the tax to the government", why:"It doesn’t matter who pays the government. The elasticities decide who bears the burden."},
+     {t:"Patients, because they can’t switch and sellers can", ok:true, why:"Demand is very inelastic and supply is elastic, so the price that patients pay rises by most of the 5 (Lessons 4 and 5)."},
+     {t:"It is split equally, 2.50 each", why:"The tax is only split equally when both sides respond equally."},
+     {t:"Nobody, because the medicine is necessary", why:"Someone always bears a tax. Here it’s mostly the side that can’t respond."}]},
    {id:"e2u14-cp12", lesson:"e2u14-l11", level:3, q:"Farmers in a valley share an aquifer. Each pumps as much as they like, and the water table is falling. A neighbor proposes a tax per liter; another proposes that farmers agree on limits and watch each other. What does the unit suggest?", options:[
-     {t:"Only the tax can work, because communities always fail", why:"Ostrom found many communities managing shared resources well. Community rules can work under the right conditions."},
-     {t:"Neither will help, since overuse of a commons can’t be stopped", why:"Both prices and community rules have worked in some places. The commons is not always lost."},
-     {t:"Either could work, if it is well designed", ok:true, why:"Right. A Pigouvian-style charge and Ostrom-style community rules are both real options (Lessons 10 and 11). Community rules do best with clear users, rules made together, and monitoring."},
-     {t:"Privatize the water by giving it all to the largest farm", why:"That ignores the other users and isn’t what either lesson suggests."}]}
+     {t:"Only the tax can work, because communities always fail", why:"Ostrom found many communities that managed shared resources well. Community rules can work under the right conditions."},
+     {t:"Neither will help, since overuse of a commons can’t be stopped", why:"A commons isn’t always lost. Both prices and community rules have worked in some places."},
+     {t:"Either could work, if it is well designed", ok:true, why:"A Pigouvian-style charge and Ostrom-style community rules are both real options (Lessons 10 and 11). Community rules work best when it’s clear who the users are, when they make the rules together and when somebody monitors them."},
+     {t:"Privatize the water by giving it all to the largest farm", why:"This plan ignores the other users, and neither lesson suggests it."}]}
   ],
   codex:[
    {id:"reading-demand-and-supply", title:"Reading demand and supply: shifts, movements and shocks", aka:["demand and supply curves","shift vs movement","four-step method","law of demand","law of supply","price signals"], tags:["economics","markets","foundations"],
@@ -1897,375 +1897,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u14-l1) ---- */
    {id:"e2u14-q01", lesson:"e2u14-l1", level:1, q:"What does the law of demand say?", options:[
-     {t:"Other things equal, a higher price lowers the quantity demanded", ok:true, why:"Correct. Only the price changes; buyers respond by wanting less."},
-     {t:"Higher demand for a good always leads to a higher price for that good", why:"That is about how markets reach a new price (Lesson 4), not the law of demand."},
-     {t:"People always buy more when they earn more", why:"That is true for normal goods only, and it is about income, not price."},
-     {t:"Sellers offer more at higher prices", why:"That is the law of supply, about sellers (Lesson 2)."}]},
+     {t:"Other things equal, a higher price lowers the quantity demanded", ok:true, why:"Only the price changes here, and buyers respond by wanting less."},
+     {t:"Higher demand for a good always leads to a higher price for that good", why:"This describes how markets reach a new price (Lesson 4), which isn’t the law of demand."},
+     {t:"People always buy more when they earn more", why:"This is true only for normal goods, and it’s about income, not price."},
+     {t:"Sellers offer more at higher prices", why:"This is the law of supply, and it’s about sellers (Lesson 2)."}]},
    {id:"e2u14-q02", lesson:"e2u14-l1", level:1, q:"On a standard demand-and-supply graph, what goes on the vertical axis (up)?", options:[
-     {t:"Price", ok:true, why:"Correct. By tradition, price goes up the side and quantity goes across."},
+     {t:"Price", ok:true, why:"By tradition, price goes up the side of the graph and quantity goes across."},
      {t:"Quantity", why:"Quantity goes across the bottom, on the horizontal axis."},
-     {t:"Income", why:"Income is a shifter of demand. It isn’t shown on either axis."},
+     {t:"Income", why:"Income is a shifter of demand, and neither axis shows it."},
      {t:"Time", why:"A demand curve shows one moment, not a change over time."}]},
    {id:"e2u14-q03", lesson:"e2u14-l1", level:2, q:"Printers become much cheaper. What happens in the market for printer **ink**?", options:[
-     {t:"Demand for ink shifts to the right", ok:true, why:"Correct. Ink is a complement of printers. More printers in use means people want more ink at every ink price."},
-     {t:"Demand for ink shifts to the left", why:"That would happen if printers became **more expensive**. Complements move together."},
-     {t:"The quantity of ink demanded falls along the curve", why:"A movement along the ink curve needs a change in the price of ink itself."},
-     {t:"Nothing happens, because ink is a different good", why:"Related goods matter. Goods used together affect each other’s demand."}]},
+     {t:"Demand for ink shifts to the right", ok:true, why:"Ink is a complement of printers. When more printers are in use, people want more ink at every ink price."},
+     {t:"Demand for ink shifts to the left", why:"This would happen if printers became **more expensive**. Demand for complements moves together."},
+     {t:"The quantity of ink demanded falls along the curve", why:"For a movement along the ink curve, the price of ink itself would have to change."},
+     {t:"Nothing happens, because ink is a different good", why:"Ink is a different good, but it’s related. When people use two goods together, a change in one affects demand for the other."}]},
    {id:"e2u14-q04", lesson:"e2u14-l1", level:2, q:"Incomes rise across a country, and people buy **less** of the cheapest kind of flour. For these buyers, that flour is…", options:[
-     {t:"an inferior good", ok:true, why:"Correct. An inferior good is one people buy less of when their income rises. The word is technical, not a comment on quality."},
+     {t:"an inferior good", ok:true, why:"People buy less of an inferior good when their income rises. The word is technical and doesn’t describe the quality."},
      {t:"a normal good", why:"People buy **more** of a normal good when their income rises."},
-     {t:"a complement", why:"A complement is used together with another good. This is about income, not related goods."},
-     {t:"a status good", why:"A status good is wanted partly because it is expensive. Cheap flour doesn’t fit."}]},
+     {t:"a complement", why:"A complement is used together with another good. This question is about income, not about related goods."},
+     {t:"a status good", why:"People want a status good partly because it’s expensive, and cheap flour doesn’t fit that."}]},
    {id:"e2u14-q05", lesson:"e2u14-l1", level:3, q:"Kwame reads: “Train fares rose 20% and train travel fell 5%. At the same time, gasoline prices doubled.” He wants to know how train travelers respond to fares alone. What is the problem?", options:[
-     {t:"More expensive gasoline probably shifted demand for trains to the right, mixing two effects", ok:true, why:"Correct. Driving is a substitute for trains. More expensive gasoline pushes people toward trains at every fare. So the 5% fall understates how much the fare rise alone would have cut travel."},
+     {t:"More expensive gasoline probably shifted demand for trains to the right, mixing two effects", ok:true, why:"Driving is a substitute for trains, so more expensive gasoline pushes people toward trains at every fare. The fare rise alone would have cut travel by more than 5%."},
      {t:"There is no problem: the law of demand explains the 5% fall", why:"The law of demand holds other things equal. Here something else changed at the same time, so the numbers mix two effects."},
-     {t:"Gasoline and trains are complements, so train travel should have risen when gasoline got dearer", why:"Cars (using gasoline) and trains are substitutes for most trips, not complements."},
-     {t:"Fares can’t affect demand, only gasoline prices can", why:"Fares do change the quantity demanded. The issue is separating the two effects."}]},
+     {t:"Gasoline and trains are complements, so train travel should have risen when gasoline got dearer", why:"For most trips, cars (which use gasoline) and trains are substitutes, not complements."},
+     {t:"Fares can’t affect demand, only gasoline prices can", why:"Fares do change the quantity demanded. Kwame’s problem is how to separate the two effects."}]},
    {id:"e2u14-q06", lesson:"e2u14-l1", level:3, q:"Rumors spread that the price of cooking oil will double next month. Shops sell out this week. How would an economist describe this week?", options:[
-     {t:"Expectations shifted demand to the right, so people bought more at today’s price", ok:true, why:"Correct. Expectations of a higher future price raise demand now. The whole curve moved; the price didn’t have to change first."},
-     {t:"The quantity demanded rose because the price fell", why:"Nothing says the price fell. The change came from expectations."},
-     {t:"Supply rose because sellers expected higher prices", why:"The story is about buyers rushing to buy. Sellers’ expectations would affect supply, a different curve."},
+     {t:"Expectations shifted demand to the right, so people bought more at today’s price", ok:true, why:"When people expect a higher price in the future, they want more now. The whole curve moved, and the price didn’t have to change first."},
+     {t:"The quantity demanded rose because the price fell", why:"The story doesn’t say that the price fell. People bought more because of what they expected."},
+     {t:"Supply rose because sellers expected higher prices", why:"The story is about buyers who rush to the shops. If sellers’ expectations changed, that would affect supply, which is a different curve."},
      {t:"The law of demand failed, because people bought more of a good that will cost more", why:"The law of demand is about today’s price, other things equal. A change in expectations is one of the things that shift demand."}]},
    /* ---- Lesson 2 (e2u14-l2) ---- */
    {id:"e2u14-q07", lesson:"e2u14-l2", level:1, q:"Which way does a supply curve usually slope?", options:[
-     {t:"Up to the right: more is offered at higher prices", ok:true, why:"Correct. That is the law of supply drawn as a graph."},
-     {t:"Down to the right: less is offered at higher prices", why:"That is the shape of a demand curve, for buyers."},
-     {t:"Flat: sellers offer the same at any price", why:"A flat line would mean sellers respond without limit at one price. Usually they offer more as the price rises."},
+     {t:"Up to the right: more is offered at higher prices", ok:true, why:"This is the law of supply, drawn as a graph."},
+     {t:"Down to the right: less is offered at higher prices", why:"A demand curve has this shape, and it’s about buyers."},
+     {t:"Flat: sellers offer the same at any price", why:"With a flat line, sellers would respond without limit at one price. Usually they offer more as the price rises."},
      {t:"It has no usual shape", why:"Supply curves usually slope up, because extra output costs more and new sellers join at higher prices."}]},
    {id:"e2u14-q08", lesson:"e2u14-l2", level:1, q:"What is a “shift in supply”?", options:[
-     {t:"A change in how much sellers offer at every price, caused by something other than the good’s own price", ok:true, why:"Correct. Costs, technology, weather, the number of sellers, taxes and expectations shift the whole curve."},
-     {t:"A change in the quantity supplied that is caused only by a change in the good’s own price, with nothing else changing", why:"That is a movement along the supply curve, not a shift."},
-     {t:"A change in what buyers want", why:"That would be a change in demand."},
-     {t:"A move of production from one country to another", why:"In everyday speech “shift” can mean that, but in economics a shift in supply means the whole curve moves."}]},
+     {t:"A change in how much sellers offer at every price, caused by something other than the good’s own price", ok:true, why:"The whole curve can shift because of costs, technology, weather, the number of sellers, taxes or expectations."},
+     {t:"A change in the quantity supplied that is caused only by a change in the good’s own price, with nothing else changing", why:"This is a movement along the supply curve, not a shift."},
+     {t:"A change in what buyers want", why:"If buyers want something different, that’s a change in demand."},
+     {t:"A move of production from one country to another", why:"In everyday speech, “shift” can mean that. In economics, a shift in supply means that the whole curve moves."}]},
    {id:"e2u14-q09", lesson:"e2u14-l2", level:2, q:"A government starts paying furniture makers a subsidy for each chair they make. What happens to the supply of chairs?", options:[
-     {t:"It shifts right: makers offer more chairs at every price", ok:true, why:"Correct. A subsidy per unit works like a fall in costs."},
-     {t:"It shifts left: makers offer fewer chairs at every price", why:"That would happen with a tax per chair, not a subsidy."},
-     {t:"The quantity supplied rises along the same curve", why:"A movement along the curve needs a change in the chair price itself. The subsidy changes sellers’ costs, so the whole curve moves."},
-     {t:"Nothing changes, because subsidies affect buyers", why:"A subsidy paid to sellers changes sellers’ costs, so it affects supply."}]},
+     {t:"It shifts right: makers offer more chairs at every price", ok:true, why:"A subsidy for each chair works like a fall in costs."},
+     {t:"It shifts left: makers offer fewer chairs at every price", why:"This would happen with a tax on each chair, not with a subsidy."},
+     {t:"The quantity supplied rises along the same curve", why:"For a movement along the curve, the price of chairs itself would have to change. The subsidy changes the sellers’ costs, so the whole curve moves."},
+     {t:"Nothing changes, because subsidies affect buyers", why:"The subsidy is paid to sellers and changes their costs, so it affects supply."}]},
    {id:"e2u14-q10", lesson:"e2u14-l2", level:2, q:"Cocoa prices rise sharply this year. Why might the amount of cocoa farmers offer rise only a little this year?", options:[
-     {t:"New cocoa trees need several years before they give a harvest", ok:true, why:"Correct. In the short run farmers can only harvest the trees they already have, so supply responds slowly."},
-     {t:"The law of supply doesn’t apply to farm goods", why:"It does apply. The point is that the response takes time."},
-     {t:"Higher prices shift supply to the left", why:"A higher price causes a movement along the supply curve, toward more, not a shift to the left."},
-     {t:"Buyers want less cocoa at higher prices, so farmers have no reason to grow more", why:"That is true (the law of demand), but the question is about how much sellers can offer."}]},
+     {t:"New cocoa trees need several years before they give a harvest", ok:true, why:"In the short run, farmers can only harvest the trees that they already have, so supply responds slowly."},
+     {t:"The law of supply doesn’t apply to farm goods", why:"The law of supply does apply to farm goods, but the response takes time."},
+     {t:"Higher prices shift supply to the left", why:"A higher price causes a movement along the supply curve, toward more. It doesn’t shift the curve to the left."},
+     {t:"Buyers want less cocoa at higher prices, so farmers have no reason to grow more", why:"Buyers do want less at higher prices (the law of demand), but the question is about how much sellers can offer."}]},
    {id:"e2u14-q11", lesson:"e2u14-l2", level:3, q:"Sione grows both taro and sweet potatoes on the same land. The price of sweet potatoes rises by half; the price of taro doesn’t change. What happens in the **taro** market?", options:[
-     {t:"Taro supply shifts left, as Sione and others plant more sweet potatoes", ok:true, why:"Correct. Taro and sweet potatoes compete for the same land. A better price for one makes farmers offer less of the other at every taro price."},
-     {t:"The quantity of taro supplied rises along the curve", why:"Taro’s own price didn’t change, so there is no movement along the taro curve."},
-     {t:"Taro supply shifts right, because farmers are richer from selling sweet potatoes", why:"Being richer doesn’t make farmers grow more taro. The higher sweet potato price pulls land away from taro."},
-     {t:"Nothing changes in the taro market", why:"Prices of other goods sellers could produce are a shifter of supply."}]},
+     {t:"Taro supply shifts left, as Sione and others plant more sweet potatoes", ok:true, why:"Taro and sweet potatoes compete for the same land. When one of them gets a better price, farmers offer less of the other at every price."},
+     {t:"The quantity of taro supplied rises along the curve", why:"The price of taro itself didn’t change, so there’s no movement along the taro curve."},
+     {t:"Taro supply shifts right, because farmers are richer from selling sweet potatoes", why:"Being richer doesn’t make farmers grow more taro. The higher price of sweet potatoes pulls land away from taro."},
+     {t:"Nothing changes in the taro market", why:"When the price of another good that sellers could produce changes, supply shifts too."}]},
    {id:"e2u14-q12", lesson:"e2u14-l2", level:3, q:"A news report says: “Fuel prices doubled, so fishing fleets cut trips and fish prices rose.” Which reading is correct?", options:[
-     {t:"Higher fuel costs shifted fish supply left, and the fish price rose", ok:true, why:"Correct. Fuel is an input. More expensive fuel means fishers offer less at every fish price, so supply shifts left."},
-     {t:"Higher fish prices caused fleets to cut trips", why:"The order is reversed. The cost rise came first; the price rise followed."},
-     {t:"Demand for fish shifted left because of fuel prices", why:"Fuel is an input for sellers here, so the story is about supply, not buyers."},
+     {t:"Higher fuel costs shifted fish supply left, and the fish price rose", ok:true, why:"Fuel is an input for fishers. When it costs more, they offer less fish at every price, so supply shifts left."},
+     {t:"Higher fish prices caused fleets to cut trips", why:"It happened in the other order. The costs rose first, and then the price of fish rose."},
+     {t:"Demand for fish shifted left because of fuel prices", why:"The fleets are sellers, and fuel is one of their inputs. So the story is about supply, not about buyers."},
      {t:"Fish supply shifted right because each fish is now worth more to fishers", why:"A higher cost shifts supply left, not right."}]},
    /* ---- Lesson 3 (e2u14-l3) ---- */
    {id:"e2u14-q13", lesson:"e2u14-l3", level:1, q:"What is the equilibrium of a market?", options:[
-     {t:"The price and quantity where the quantity demanded equals the quantity supplied", ok:true, why:"Correct. On a graph, it is where the demand and supply curves cross."},
-     {t:"The price the government thinks is fair", why:"Equilibrium comes from buyers and sellers, and says nothing about fairness."},
-     {t:"The highest price any buyer would pay", why:"That is one point on the demand curve, not where demand meets supply."},
-     {t:"The price at which sellers make the most profit from all of the goods that they sell", why:"Equilibrium is about balance between buyers and sellers, not about any one side’s best outcome."}]},
+     {t:"The price and quantity where the quantity demanded equals the quantity supplied", ok:true, why:"On a graph, the equilibrium is the point where the demand and supply curves cross."},
+     {t:"The price the government thinks is fair", why:"The equilibrium comes from buyers and sellers, and it doesn’t tell you what’s fair."},
+     {t:"The highest price any buyer would pay", why:"The highest price a buyer would pay is one point on the demand curve. It isn’t where demand meets supply."},
+     {t:"The price at which sellers make the most profit from all of the goods that they sell", why:"At equilibrium, buyers and sellers are in balance. It isn’t about the best result for one side."}]},
    {id:"e2u14-q14", lesson:"e2u14-l3", level:1, q:"Which is **not** one of the three jobs of a price described in this lesson?", options:[
-     {t:"Guaranteeing that everyone gets what they need", ok:true, why:"Correct. Price rationing gives goods to those willing and able to pay. It doesn’t guarantee that needs are met."},
-     {t:"Signaling that a good has become scarcer or more plentiful", why:"This is one of the three jobs: the signal."},
-     {t:"Giving buyers and sellers an incentive to respond", why:"This is one of the three jobs: the incentive."},
-     {t:"Deciding who gets the good", why:"This is one of the three jobs: rationing."}]},
+     {t:"Guaranteeing that everyone gets what they need", ok:true, why:"When a price rations goods, they go to people who are willing and able to pay. That doesn’t guarantee that everyone’s needs are met."},
+     {t:"Signaling that a good has become scarcer or more plentiful", why:"A price does do this. It’s the job called the signal."},
+     {t:"Giving buyers and sellers an incentive to respond", why:"A price does do this. It’s the job called the incentive."},
+     {t:"Deciding who gets the good", why:"A price does do this. It’s the job called rationing."}]},
    {id:"e2u14-q15", lesson:"e2u14-l3", level:2, q:"At 2 euros a loaf, buyers want 1,200 loaves a day and bakers offer 900. What is happening, and which way will the price move?", options:[
-     {t:"A shortage of 300; the price will tend to rise", ok:true, why:"Correct. Buyers want more than is offered, so loaves sell out and sellers can charge more."},
-     {t:"A surplus of 300; the price will tend to fall", why:"A surplus means sellers offer more than buyers want. Here it is the other way around."},
-     {t:"A shortage of 300; the price will tend to fall", why:"Shortages push prices up, not down."},
-     {t:"Equilibrium; the price will stay the same", why:"At equilibrium the two amounts are equal. Here they differ by 300."}]},
+     {t:"A shortage of 300; the price will tend to rise", ok:true, why:"Buyers want more loaves than bakers offer. The loaves sell out, and sellers can charge more."},
+     {t:"A surplus of 300; the price will tend to fall", why:"In a surplus, sellers offer more than buyers want. Here it’s the other way around."},
+     {t:"A shortage of 300; the price will tend to fall", why:"A shortage pushes the price up, not down."},
+     {t:"Equilibrium; the price will stay the same", why:"At equilibrium, the two amounts are equal. Here they differ by 300 loaves."}]},
    {id:"e2u14-q16", lesson:"e2u14-l3", level:2, q:"What was Hayek’s main point in “The Use of Knowledge in Society” (1945)?", options:[
-     {t:"Prices pass on information spread among many people, which no planner could collect", ok:true, why:"Correct. A price sums up scattered knowledge in one number everyone can see."},
-     {t:"Governments should set all prices, so that they are fair to every buyer and seller", why:"Hayek argued the opposite: central planners lack the knowledge that prices carry."},
-     {t:"Markets always produce fair outcomes", why:"His argument was about information, not fairness."},
+     {t:"Prices pass on information spread among many people, which no planner could collect", ok:true, why:"Knowledge is scattered among many people. A price sums it up in one number that everyone can see."},
+     {t:"Governments should set all prices, so that they are fair to every buyer and seller", why:"Hayek argued the opposite: central planners don’t have the knowledge that prices carry."},
+     {t:"Markets always produce fair outcomes", why:"Hayek’s argument was about information, not about fairness."},
      {t:"Prices never change unless costs change", why:"Prices change with demand as well as with costs."}]},
    {id:"e2u14-q17", lesson:"e2u14-l3", level:3, q:"After an earthquake, a town has too few bottles of water. Option A: let shops charge what they like. Option B: cap the price and hand out water by family size. Which statement fairly describes the trade-off?", options:[
-     {t:"A brings in more supply and rations by willingness to pay; B shares by need but may cause lines and less supply", ok:true, why:"Correct. Each method has a strength and a cost. Which to prefer depends on how people weigh efficiency and fairness."},
-     {t:"A is always better, because economics proves price rationing is fair", why:"Economics can describe the effects of A, but whether it is fair is a normative question."},
-     {t:"B is always better, because a cap creates more water", why:"A price cap doesn’t create water. It may even reduce what sellers bring in."},
-     {t:"There is no trade-off: both give the same result, because the same amount of water is in the town either way", why:"They give water to different people and affect supply differently."}]},
+     {t:"A brings in more supply and rations by willingness to pay; B shares by need but may cause lines and less supply", ok:true, why:"Each method has a strength and a cost. Which one people prefer depends on how they weigh efficiency and fairness."},
+     {t:"A is always better, because economics proves price rationing is fair", why:"Economics can describe the effects of A. Whether A is fair is a normative question."},
+     {t:"B is always better, because a cap creates more water", why:"A price cap doesn’t create water. It may even reduce the amount that sellers bring in."},
+     {t:"There is no trade-off: both give the same result, because the same amount of water is in the town either way", why:"The two options give water to different people, and they affect supply differently."}]},
    {id:"e2u14-q18", lesson:"e2u14-l3", level:3, q:"Concert tickets sell at a fixed price of 50 dollars and sell out in minutes. Many are then resold online for 200 dollars. What does this suggest?", options:[
-     {t:"50 dollars was below the equilibrium price, so there was a shortage", ok:true, why:"Correct. Many more people wanted tickets at 50 than there were seats. Resale prices show what some buyers were willing to pay."},
-     {t:"50 dollars was above the equilibrium price", why:"Above equilibrium, tickets would go unsold, not sell out in minutes."},
-     {t:"The concert was in equilibrium at 50 dollars, since every ticket was sold", why:"At equilibrium, everyone willing to pay the price would get a ticket, with no rush and no resale at four times the price."},
-     {t:"Resellers created the shortage", why:"The shortage came from the low fixed price. Resellers responded to it."}]},
+     {t:"50 dollars was below the equilibrium price, so there was a shortage", ok:true, why:"At 50 dollars, many more people wanted tickets than there were seats. The resale prices show what some buyers were willing to pay."},
+     {t:"50 dollars was above the equilibrium price", why:"If the price had been above equilibrium, some tickets would have stayed unsold. These sold out in minutes."},
+     {t:"The concert was in equilibrium at 50 dollars, since every ticket was sold", why:"At equilibrium, everyone who’s willing to pay the price gets a ticket. There wouldn’t be a rush, or tickets resold at four times the price."},
+     {t:"Resellers created the shortage", why:"The low fixed price caused the shortage, and the resellers responded to it."}]},
    /* ---- Lesson 4 (e2u14-l4) ---- */
    {id:"e2u14-q19", lesson:"e2u14-l4", level:1, q:"In the four-step method, what is step 2?", options:[
-     {t:"Decide whether the event affects demand or supply", ok:true, why:"Correct. Ask who is directly affected: buyers or sellers."},
-     {t:"Find the new equilibrium", why:"That is step 4."},
-     {t:"Draw the market before the event", why:"That is step 1."},
-     {t:"Decide whether the demand or supply curve shifts right or left", why:"That is step 3."}]},
+     {t:"Decide whether the event affects demand or supply", ok:true, why:"In this step, you ask who is directly affected: buyers or sellers."},
+     {t:"Find the new equilibrium", why:"You find the new equilibrium in step 4."},
+     {t:"Draw the market before the event", why:"You draw the market before the event in step 1."},
+     {t:"Decide whether the demand or supply curve shifts right or left", why:"You decide on the direction, right or left, in step 3."}]},
    {id:"e2u14-q20", lesson:"e2u14-l4", level:1, q:"When **demand** shifts and supply doesn’t, how do the equilibrium price and quantity move?", options:[
-     {t:"In the same direction", ok:true, why:"Correct. More demand raises both; less demand lowers both."},
-     {t:"In opposite directions", why:"That is what happens when **supply** shifts."},
+     {t:"In the same direction", ok:true, why:"When demand rises, the price and the quantity both rise. When demand falls, both fall."},
+     {t:"In opposite directions", why:"They move in opposite directions when **supply** shifts."},
      {t:"Only the price changes", why:"Sellers move along their supply curve, so the quantity changes too."},
-     {t:"Only the quantity changes", why:"The shortage or surplus at the old price moves the price as well."}]},
+     {t:"Only the quantity changes", why:"At the old price there’s now a shortage or a surplus, and that moves the price as well."}]},
    {id:"e2u14-q21", lesson:"e2u14-l4", level:2, q:"A tax of 10 rupees per unit is charged to sellers of a snack. Afterwards the price buyers pay rises from 50 to 56 rupees. How much do sellers keep per unit now?", options:[
-     {t:"46 rupees", ok:true, why:"Correct. 56 − 10 = 46. Sellers keep 4 rupees less than before; buyers pay 6 more."},
-     {t:"40 rupees", why:"That would be the old price minus the whole tax, as if buyers paid nothing. The price rose to 56."},
-     {t:"56 rupees", why:"That is what buyers pay. Sellers must hand 10 rupees of it to the government."},
-     {t:"60 rupees", why:"That would be the old price plus the tax. Buyers pay 56, and sellers keep less than that."}]},
+     {t:"46 rupees", ok:true, why:"56 − 10 = 46. Sellers keep 4 rupees less than before, and buyers pay 6 rupees more."},
+     {t:"40 rupees", why:"You subtracted the whole tax from the old price, as if buyers paid none of it. But the price rose to 56 rupees."},
+     {t:"56 rupees", why:"Buyers pay 56 rupees, but sellers must hand 10 of them to the government."},
+     {t:"60 rupees", why:"You added the tax to the old price. Buyers pay 56 rupees, and sellers keep less than that."}]},
    {id:"e2u14-q22", lesson:"e2u14-l4", level:2, q:"Better batteries make electric scooters cheaper to produce. In the same year, scooters become fashionable. What is certain?", options:[
-     {t:"More scooters are sold; the price could rise or fall", ok:true, why:"Correct. Supply and demand both shift right. Both push the quantity up. The supply shift lowers the price and the demand shift raises it."},
-     {t:"The price rises; the quantity sold could rise or fall", why:"That pattern needs demand right and supply left. Here supply shifts right."},
-     {t:"The price falls and fewer scooters are sold", why:"Both shifts raise the quantity, so fewer is impossible here."},
-     {t:"Nothing is certain", why:"The quantity rises for certain."}]},
+     {t:"More scooters are sold; the price could rise or fall", ok:true, why:"Supply and demand both shift right, and both push the quantity up. But the supply shift lowers the price, while the demand shift raises it."},
+     {t:"The price rises; the quantity sold could rise or fall", why:"This would happen if demand shifted right and supply shifted left. Here supply shifts right."},
+     {t:"The price falls and fewer scooters are sold", why:"Both shifts raise the quantity, so it’s impossible that fewer scooters are sold."},
+     {t:"Nothing is certain", why:"You can be sure about one thing: the quantity rises."}]},
    {id:"e2u14-q23", lesson:"e2u14-l4", level:3, q:"Ngozi reads: “Since the new sugar tax, soft drink prices rose and sales fell. Clearly demand for soft drinks fell.” What would you tell her?", options:[
-     {t:"The tax shifted supply; buyers moved along their demand curve", ok:true, why:"Correct. A tax on sellers shifts supply up by the tax. A higher price with lower sales is what a supply shift produces; demand can be unchanged."},
-     {t:"She is right: falling sales always mean demand fell", why:"Lower sales can also come from a higher price along the same demand curve."},
-     {t:"The tax shifted demand to the right", why:"That would raise sales. And the tax hits sellers’ costs."},
-     {t:"Prices can’t rise if demand falls, so the data must be wrong somehow", why:"The data fit a supply shift well."}]},
+     {t:"The tax shifted supply; buyers moved along their demand curve", ok:true, why:"A tax on sellers shifts supply up by the amount of the tax. The price rises and sales fall, even if demand hasn’t changed."},
+     {t:"She is right: falling sales always mean demand fell", why:"Sales can also fall because the price is higher, along the same demand curve."},
+     {t:"The tax shifted demand to the right", why:"If demand shifted to the right, sales would rise. And the tax affects the sellers’ costs."},
+     {t:"Prices can’t rise if demand falls, so the data must be wrong somehow", why:"The data don’t have to be wrong, because they fit a supply shift well."}]},
    {id:"e2u14-q24", lesson:"e2u14-l4", level:3, q:"A grain suddenly becomes fashionable and its price doubles. Two years later the price is only 30% above the old level. Which explanation fits the lesson best?", options:[
-     {t:"New farmers started growing it, shifting supply right", ok:true, why:"Correct. The high price drew in new sellers over time. That second shock to supply pulled the price back part of the way."},
-     {t:"Demand kept rising, which lowered the price", why:"Rising demand pushes the price up, not down."},
-     {t:"The higher price shifted demand left", why:"A price change moves buyers along the curve. It doesn’t shift demand."},
-     {t:"Prices always return to their old level after a year or two", why:"They need not. Here the price is still 30% higher, perhaps because tastes stayed changed."}]},
+     {t:"New farmers started growing it, shifting supply right", ok:true, why:"The high price attracted new sellers over time. This second shock, to supply, pulled the price back part of the way."},
+     {t:"Demand kept rising, which lowered the price", why:"When demand rises, it pushes the price up, not down."},
+     {t:"The higher price shifted demand left", why:"When the price changes, buyers move along the curve. Demand doesn’t shift."},
+     {t:"Prices always return to their old level after a year or two", why:"Prices don’t have to return to their old level. This one is still 30% higher, perhaps because people still like the grain more than before."}]},
    /* ---- Lesson 5 (e2u14-l5) ---- */
    {id:"e2u14-q25", lesson:"e2u14-l5", level:1, q:"How is the price elasticity of demand calculated?", options:[
-     {t:"% change in quantity demanded ÷ % change in price", ok:true, why:"Correct. It compares the size of the two responses in percentages."},
-     {t:"% change in price ÷ % change in quantity demanded", why:"This puts the fraction upside down. Quantity goes on top."},
-     {t:"Change in quantity ÷ change in price, in units", why:"That is closer to the slope. Elasticity uses percentages so goods and currencies can be compared."},
-     {t:"Price × quantity", why:"That is total revenue, not elasticity."}]},
+     {t:"% change in quantity demanded ÷ % change in price", ok:true, why:"The formula compares the size of the two responses in percentages."},
+     {t:"% change in price ÷ % change in quantity demanded", why:"This fraction is upside down. The quantity goes on top."},
+     {t:"Change in quantity ÷ change in price, in units", why:"This is closer to the slope. Elasticity uses percentages, so you can compare different goods and currencies."},
+     {t:"Price × quantity", why:"If you multiply price by quantity, you get total revenue, not elasticity."}]},
    {id:"e2u14-q26", lesson:"e2u14-l5", level:1, q:"Demand for a good has an elasticity of 0.4. What does this mean?", options:[
-     {t:"Demand is inelastic: a 10% price rise cuts the quantity by about 4%", ok:true, why:"Correct. 0.4 is below 1, so the quantity responds less than the price changes."},
-     {t:"Demand is elastic: a 10% price rise cuts the quantity by about 40%", why:"That would be an elasticity of 4. Elastic means more than 1."},
-     {t:"People don’t respond to the price at all, so they buy the same amount", why:"That would be an elasticity of 0. At 0.4, people still buy less."},
-     {t:"A 10% price rise raises the quantity by 4%", why:"The law of demand says quantity falls when price rises. The minus sign is just dropped."}]},
+     {t:"Demand is inelastic: a 10% price rise cuts the quantity by about 4%", ok:true, why:"0.4 is below 1, so the quantity changes by a smaller percentage than the price."},
+     {t:"Demand is elastic: a 10% price rise cuts the quantity by about 40%", why:"If the quantity fell by 40%, the elasticity would be 4. Demand is only elastic when the number is more than 1."},
+     {t:"People don’t respond to the price at all, so they buy the same amount", why:"If people didn’t respond at all, the elasticity would be 0. At 0.4, they still buy a little less."},
+     {t:"A 10% price rise raises the quantity by 4%", why:"The law of demand says that the quantity falls when the price rises. We only leave out the minus sign."}]},
    {id:"e2u14-q27", lesson:"e2u14-l5", level:2, q:"A museum’s ticket demand has an elasticity of 1.5. The museum wants more ticket revenue. What should it do?", options:[
-     {t:"Lower the price a little", ok:true, why:"Correct. Demand is elastic, so a lower price raises the quantity by a bigger percentage, and revenue rises."},
+     {t:"Lower the price a little", ok:true, why:"Demand is elastic, so a lower price raises the number of visitors by a bigger percentage. Revenue rises."},
      {t:"Raise the price", why:"With elastic demand, a higher price loses so many visitors that revenue falls."},
      {t:"Keep the price, because elasticity doesn’t affect revenue", why:"Elasticity decides whether a price change raises or lowers revenue."},
-     {t:"Raise the price, because people always pay for culture", why:"An elasticity of 1.5 shows that these visitors respond strongly to price."}]},
+     {t:"Raise the price, because people always pay for culture", why:"The elasticity of 1.5 shows that these visitors respond strongly to the price."}]},
    {id:"e2u14-q28", lesson:"e2u14-l5", level:2, q:"Why is demand for gasoline more elastic over five years than over one week?", options:[
-     {t:"Over years, people can change cars, homes, jobs and habits", ok:true, why:"Correct. Time lets buyers find substitutes, so they respond more."},
-     {t:"Gasoline becomes a luxury over time", why:"Its nature doesn’t change. What changes is how many ways people have to respond."},
-     {t:"Prices change more slowly over long periods, so people notice them more", why:"Elasticity measures the response to a given price change, whatever its speed."},
-     {t:"Supply is more elastic in the long run", why:"That is true, but the question is about demand."}]},
+     {t:"Over years, people can change cars, homes, jobs and habits", ok:true, why:"When buyers have time, they can find substitutes, so they respond more."},
+     {t:"Gasoline becomes a luxury over time", why:"Gasoline is still the same kind of good after five years. What changes is how many ways people have to respond."},
+     {t:"Prices change more slowly over long periods, so people notice them more", why:"Elasticity measures how people respond to a given price change, whatever its speed."},
+     {t:"Supply is more elastic in the long run", why:"That’s true, but the question is about demand."}]},
    {id:"e2u14-q29", lesson:"e2u14-l5", level:3, q:"Rahul’s farm co-operative is excited: this year’s lentil harvest is 30% larger than usual. Demand for lentils is very inelastic. What should the co-operative expect?", options:[
-     {t:"Prices may fall so much that total income falls", ok:true, why:"Correct. With inelastic demand, selling 30% more needs a price fall of much more than 30%, so revenue can fall."},
-     {t:"Income will rise by about 30%", why:"That would be true only if the price didn’t change. Selling far more pushes the price down."},
-     {t:"Prices will rise, because there is more to sell", why:"More supply lowers the equilibrium price."},
-     {t:"Nothing changes, because demand is inelastic", why:"Inelastic demand means a large price fall is needed to sell the extra crop, a big change."}]},
+     {t:"Prices may fall so much that total income falls", ok:true, why:"Demand is inelastic, so the price must fall by much more than 30% before people buy 30% more. That means revenue can fall."},
+     {t:"Income will rise by about 30%", why:"Income would only rise by 30% if the price didn’t change. But when farmers sell far more, the price goes down."},
+     {t:"Prices will rise, because there is more to sell", why:"When there’s more supply, the equilibrium price falls."},
+     {t:"Nothing changes, because demand is inelastic", why:"Inelastic demand means that the price has to fall a lot before the extra crop is sold. That’s a big change."}]},
    {id:"e2u14-q30", lesson:"e2u14-l5", level:3, q:"A government wants a tax that raises steady revenue **and** a tax that changes behavior strongly. Which pairing fits elasticity best?", options:[
-     {t:"For steady revenue, tax a good with inelastic demand; for behavior change, the response must be large", ok:true, why:"Correct. With inelastic demand people keep buying, so revenue is steady. Changing behavior needs people to respond, which inelastic demand limits."},
-     {t:"Both goals are met best by taxing goods with elastic demand, because people buy those goods often and in large amounts", why:"With elastic demand, people switch away, so the tax base and revenue shrink."},
-     {t:"Elasticity doesn’t affect tax revenue", why:"Revenue depends on how much is still bought after the tax, which elasticity measures."},
+     {t:"For steady revenue, tax a good with inelastic demand; for behavior change, the response must be large", ok:true, why:"With inelastic demand, people keep buying, so revenue is steady. To change behavior, people have to respond, and with inelastic demand they don’t respond much."},
+     {t:"Both goals are met best by taxing goods with elastic demand, because people buy those goods often and in large amounts", why:"With elastic demand, people switch to other goods. Then there’s less to tax, and revenue shrinks."},
+     {t:"Elasticity doesn’t affect tax revenue", why:"Revenue depends on how much people still buy after the tax, and that’s what elasticity measures."},
      {t:"For steady revenue, tax a good with many close substitutes", why:"Close substitutes make demand elastic, so buyers switch and revenue falls."}]},
    /* ---- Lesson 6 (e2u14-l6) ---- */
    {id:"e2u14-q31", lesson:"e2u14-l6", level:1, q:"When does a price ceiling change what happens in a market?", options:[
-     {t:"When it is set below the equilibrium price", ok:true, why:"Correct. Only then is the market price illegal, so the ceiling is binding."},
-     {t:"When it is set above the equilibrium price", why:"Then the market price is already allowed, and nothing changes."},
-     {t:"Always, whatever its level", why:"A ceiling above the market price has no effect."},
+     {t:"When it is set below the equilibrium price", ok:true, why:"Only then is the market price illegal, which means that the ceiling is binding."},
+     {t:"When it is set above the equilibrium price", why:"If the ceiling is above the equilibrium, the market price is already allowed, and nothing changes."},
+     {t:"Always, whatever its level", why:"The level does matter. A ceiling above the market price has no effect."},
      {t:"Only when sellers agree to it", why:"A legal ceiling applies whether sellers agree or not. What matters is its level."}]},
    {id:"e2u14-q32", lesson:"e2u14-l6", level:1, q:"What is a monopsony in a labor market?", options:[
-     {t:"A market where one employer, or a few, have power to set wages", ok:true, why:"Correct. Joan Robinson introduced the term in 1933. Such employers can pay less than a competitive wage."},
-     {t:"A market with one seller of a product", why:"That is a monopoly, on the selling side."},
-     {t:"A market where the government sets all the wages for every kind of job", why:"Monopsony is about employers’ power, not government wage-setting."},
-     {t:"A labor market with a minimum wage", why:"A minimum wage is a rule. Monopsony describes the market’s structure."}]},
+     {t:"A market where one employer, or a few, have power to set wages", ok:true, why:"Joan Robinson introduced this term in 1933. Employers with this power can pay less than a competitive wage."},
+     {t:"A market with one seller of a product", why:"If there’s one seller of a product, the market is a monopoly."},
+     {t:"A market where the government sets all the wages for every kind of job", why:"Monopsony is about the power of employers. It doesn’t mean that the government sets wages."},
+     {t:"A labor market with a minimum wage", why:"A minimum wage is a rule, but monopsony describes the structure of the market."}]},
    {id:"e2u14-q33", lesson:"e2u14-l6", level:2, q:"In the San Francisco study (Diamond, McQuade and Qian, 2019), which pair of findings appeared together?", options:[
-     {t:"Covered tenants were more likely to stay, and landlords cut the supply of rental housing", ok:true, why:"Correct. The study found a benefit for sitting tenants and a fall in rental supply, which raised rents across the city."},
-     {t:"Rents fell everywhere in the city, and builders added many more new apartments for people to rent", why:"City-wide rents rose by 5.1%, and covered landlords cut rental supply."},
-     {t:"Nothing changed for tenants or landlords", why:"Both changed: tenants stayed more, and supply fell."},
-     {t:"Tenants moved more often, and supply rose", why:"This reverses both findings."}]},
+     {t:"Covered tenants were more likely to stay, and landlords cut the supply of rental housing", ok:true, why:"The study found a benefit for tenants who already lived there. It also found a fall in rental supply, which raised rents across the city."},
+     {t:"Rents fell everywhere in the city, and builders added many more new apartments for people to rent", why:"Rents across the city rose by 5.1%, and covered landlords cut rental supply."},
+     {t:"Nothing changed for tenants or landlords", why:"Both groups changed what they did: more tenants stayed, and landlords cut supply."},
+     {t:"Tenants moved more often, and supply rose", why:"The study found the opposite of both of these."}]},
    {id:"e2u14-q34", lesson:"e2u14-l6", level:2, q:"Region X’s minimum wage is 45% of its median wage. Region Y’s is 70%. Other things equal, where is a 10% rise in the minimum more likely to cut jobs?", options:[
-     {t:"Region Y, because its minimum is already close to typical wages", ok:true, why:"Correct. Both models agree that the level compared with local wages matters. Y’s floor affects many more jobs."},
-     {t:"Region X, because its minimum is low", why:"A low minimum compared with the median affects fewer jobs, so job losses are less likely."},
-     {t:"Equally in both, because the rise is 10% in each", why:"The same percentage rise starts from very different levels compared with local wages."},
-     {t:"Neither, because minimum wages never affect jobs", why:"Most economists agree that high enough minimums cost jobs. The debate is about where the line is."}]},
+     {t:"Region Y, because its minimum is already close to typical wages", ok:true, why:"Both models agree that it matters how high the minimum is compared with local wages. Region Y’s minimum affects many more jobs."},
+     {t:"Region X, because its minimum is low", why:"When the minimum is low compared with the median, it affects fewer jobs, so job losses are less likely."},
+     {t:"Equally in both, because the rise is 10% in each", why:"The rise is the same percentage, but the two minimums start at very different levels compared with local wages."},
+     {t:"Neither, because minimum wages never affect jobs", why:"Most economists agree that a minimum wage costs jobs if it’s high enough. The debate is about where that line is."}]},
    {id:"e2u14-q35", lesson:"e2u14-l6", level:3, q:"A campaign group says a new study “proves” a minimum wage rise cut 50,000 jobs. Which question should you ask **first**?", options:[
-     {t:"Compared with what: how did the study estimate what would have happened without the rise?", ok:true, why:"Correct. A job count means little without a fair comparison group. Much of the debate turns on this."},
-     {t:"Is the campaign group popular?", why:"Popularity says nothing about whether the study’s method is sound."},
-     {t:"Did the minimum wage rise?", why:"That is already known. The question is what it caused."},
+     {t:"Compared with what: how did the study estimate what would have happened without the rise?", ok:true, why:"A number of jobs doesn’t mean much without a fair comparison group. Much of the debate is about this question."},
+     {t:"Is the campaign group popular?", why:"The group’s popularity doesn’t show whether the study’s method is sound."},
+     {t:"Did the minimum wage rise?", why:"You already know that the minimum wage rose. The question is what this caused."},
      {t:"Do I agree with the conclusion, and does it fit what I and my friends already believe is true?", why:"Judge the method first, whichever side the result supports."}]},
    {id:"e2u14-q36", lesson:"e2u14-l6", level:3, q:"Which statement best describes the state of the minimum wage debate, based on this lesson?", options:[
-     {t:"Many studies find few or no job losses from moderate rises. Others find losses, mainly for young and less-skilled workers", ok:true, why:"Correct. This fairly sums up the evidence on each side, from Card and Krueger (1994) to Neumark and Shirley (2022)."},
-     {t:"All studies find large job losses", why:"Many well-known studies, such as Cengiz and others (2019) and Dustmann and others (2022), find little or no job loss."},
-     {t:"All studies find no effect on jobs or hours, whatever the size of the rise or the country studied", why:"Many find negative effects, for example the Seattle study on hours."},
-     {t:"The question can’t be studied with data", why:"It has been studied a great deal, with natural experiments and other methods."}]},
+     {t:"Many studies find few or no job losses from moderate rises. Others find losses, mainly for young and less-skilled workers", ok:true, why:"This is a fair summary of the evidence on each side, from Card and Krueger (1994) to Neumark and Shirley (2022)."},
+     {t:"All studies find large job losses", why:"Many well-known studies find little or no job loss, such as Cengiz and others (2019) and Dustmann and others (2022)."},
+     {t:"All studies find no effect on jobs or hours, whatever the size of the rise or the country studied", why:"Many studies find negative effects, for example the Seattle study on hours."},
+     {t:"The question can’t be studied with data", why:"Economists have studied this question a great deal, with natural experiments and other methods."}]},
    /* ---- Lesson 7 (e2u14-l7) ---- */
    {id:"e2u14-q37", lesson:"e2u14-l7", level:1, q:"What is a firm’s marginal cost?", options:[
-     {t:"The extra cost of producing one more unit", ok:true, why:"Correct. It is the change in total cost when output rises by one unit (or one batch)."},
-     {t:"Total cost divided by the number of units", why:"That is average cost."},
-     {t:"Costs that don’t change with output", why:"Those are fixed costs."},
-     {t:"The smallest cost a firm can have", why:"“Marginal” means “at the edge”: the cost of one more, not the smallest."}]},
+     {t:"The extra cost of producing one more unit", ok:true, why:"Marginal cost is how much total cost changes when the firm makes one more unit (or one more batch)."},
+     {t:"Total cost divided by the number of units", why:"If you divide total cost by the number of units, you get average cost."},
+     {t:"Costs that don’t change with output", why:"Costs that don’t change with output are fixed costs."},
+     {t:"The smallest cost a firm can have", why:"“Marginal” means “at the edge”. It’s the cost of one more unit, not the smallest cost."}]},
    {id:"e2u14-q38", lesson:"e2u14-l7", level:1, q:"Which of these is a **fixed** cost for a restaurant in the short run?", options:[
-     {t:"The monthly rent", ok:true, why:"Correct. The rent is the same however many meals are served."},
-     {t:"Food ingredients", why:"More meals need more ingredients: a variable cost."},
-     {t:"Gas for the stove", why:"More cooking uses more gas: a variable cost."},
-     {t:"Wages of extra waiters hired for busy evenings", why:"These rise with the number of customers: a variable cost."}]},
+     {t:"The monthly rent", ok:true, why:"The restaurant pays the same rent, however many meals it serves."},
+     {t:"Food ingredients", why:"When the restaurant serves more meals, it needs more ingredients, so this is a variable cost."},
+     {t:"Gas for the stove", why:"When the cooks make more food, they use more gas, so this is a variable cost."},
+     {t:"Wages of extra waiters hired for busy evenings", why:"When more customers come, the restaurant pays more for extra waiters, so this is a variable cost."}]},
    {id:"e2u14-q39", lesson:"e2u14-l7", level:2, q:"A farm sells eggs at 6 a dozen. The marginal cost of the 1,000th dozen is 5, and of the 1,001st dozen is 7. What should the farm do?", options:[
-     {t:"Produce the 1,000th dozen but not the 1,001st", ok:true, why:"Correct. The 1,000th adds 6 to revenue and 5 to cost. The 1,001st adds 6 but costs 7, so it lowers profit."},
+     {t:"Produce the 1,000th dozen but not the 1,001st", ok:true, why:"The 1,000th dozen adds 6 to revenue and 5 to cost. The 1,001st dozen adds 6 but costs 7, so it lowers profit."},
      {t:"Produce both, because more output is always better", why:"The 1,001st dozen costs more than it brings in."},
-     {t:"Produce neither, because average cost matters more", why:"For the decision about one more dozen, compare price with marginal cost."},
-     {t:"Raise the price to 7 for all eggs", why:"In a market with many egg sellers, one farm can’t simply raise its price without losing buyers (Lesson 8)."}]},
+     {t:"Produce neither, because average cost matters more", why:"To decide about one more dozen, compare the price with the marginal cost."},
+     {t:"Raise the price to 7 for all eggs", why:"There are many egg sellers in the market. If one farm raises its price, it loses buyers (Lesson 8)."}]},
    {id:"e2u14-q40", lesson:"e2u14-l7", level:2, q:"What is the difference between accounting profit and economic profit?", options:[
-     {t:"Economic profit also takes away hidden costs, such as the pay the owner gives up", ok:true, why:"Correct. Implicit costs are opportunity costs: what the owner gives up to run the business."},
-     {t:"Economic profit leaves out taxes", why:"The difference is about implicit costs, not taxes."},
+     {t:"Economic profit also takes away hidden costs, such as the pay the owner gives up", ok:true, why:"These hidden costs are called implicit costs. They’re opportunity costs, because the owner gives something up to run the business."},
+     {t:"Economic profit leaves out taxes", why:"The two differ in how they treat implicit costs, not taxes."},
      {t:"Accounting profit is always smaller, because it also subtracts taxes and interest", why:"Accounting profit is usually larger, because it subtracts fewer costs."},
-     {t:"They are two names for the same number", why:"They differ by the implicit costs."}]},
+     {t:"They are two names for the same number", why:"The two numbers aren’t the same. The implicit costs make the difference."}]},
    {id:"e2u14-q41", lesson:"e2u14-l7", level:3, q:"A small factory’s revenue this month will be 40,000. Its variable costs will be 35,000 and its fixed costs 15,000. It can’t end its lease this month. What should it do in the short run?", options:[
-     {t:"Stay open: it loses 10,000 instead of 15,000", ok:true, why:"Correct. Revenue covers variable costs with 5,000 left over, which pays part of the fixed costs. Closing would lose all 15,000."},
-     {t:"Close: it is making a loss", why:"Closing would lose the full 15,000 of fixed costs, more than the 10,000 loss from staying open."},
-     {t:"Close: revenue doesn’t cover total cost of 50,000", why:"In the short run, compare revenue with **variable** cost, because the fixed cost must be paid anyway."},
-     {t:"It makes no difference", why:"Staying open loses 5,000 less than closing."}]},
+     {t:"Stay open: it loses 10,000 instead of 15,000", ok:true, why:"Revenue covers the variable costs, and the 5,000 left over pays part of the fixed costs. If the factory closed, it would lose all 15,000."},
+     {t:"Close: it is making a loss", why:"If the factory closed, it would lose the full 15,000 of fixed costs. That’s more than the 10,000 it loses if it stays open."},
+     {t:"Close: revenue doesn’t cover total cost of 50,000", why:"In the short run, compare revenue with **variable** cost, because the factory must pay the fixed cost anyway."},
+     {t:"It makes no difference", why:"There’s a difference of 5,000: the factory loses less if it stays open."}]},
    {id:"e2u14-q42", lesson:"e2u14-l7", level:3, q:"Mei paid 3,000 for a training course that turned out to be poor. Halfway through, she could switch to a free course that is better for her career. She says: “I can’t quit; I’ve paid 3,000.” What would an economist point out?", options:[
-     {t:"The 3,000 is a sunk cost: it is gone either way, so only future costs and benefits matter", ok:true, why:"Correct. Good decisions compare what lies ahead. The money already paid can’t be recovered whatever she chooses."},
-     {t:"She should stay to the end, because quitting halfway would waste the 3,000 she has already paid", why:"The 3,000 is spent whether she stays or quits. Staying only adds the cost of time on a poorer course."},
-     {t:"She should ask for a marginal cost refund", why:"Marginal cost is about the next unit of output, not refunds."},
-     {t:"The 3,000 is a variable cost", why:"It was paid in full already. It is a sunk cost."}]},
+     {t:"The 3,000 is a sunk cost: it is gone either way, so only future costs and benefits matter", ok:true, why:"To decide well, Mei should compare what lies ahead. She can’t get the money back, whatever she chooses."},
+     {t:"She should stay to the end, because quitting halfway would waste the 3,000 she has already paid", why:"Mei has spent the 3,000 whether she stays or quits. If she stays, she also loses time on a poorer course."},
+     {t:"She should ask for a marginal cost refund", why:"Marginal cost is about producing one more unit. It has nothing to do with refunds."},
+     {t:"The 3,000 is a variable cost", why:"Mei has already paid the full 3,000 and can’t get it back, so it’s a sunk cost."}]},
    /* ---- Lesson 8 (e2u14-l8) ---- */
    {id:"e2u14-q43", lesson:"e2u14-l8", level:1, q:"In perfect competition, why can’t one seller raise its price above the market price?", options:[
-     {t:"Buyers would switch to the many other sellers of the identical product", ok:true, why:"Correct. With identical products and many sellers, a higher price loses all customers. Sellers are price takers."},
-     {t:"The law forbids it", why:"No law is needed. Competition itself stops it."},
-     {t:"The seller’s costs are fixed", why:"Costs don’t explain it. The reason is that buyers have perfect substitutes."},
-     {t:"Demand for the whole market is perfectly inelastic, so buyers can’t respond", why:"The market’s demand can be inelastic. What matters is that each single seller’s buyers can switch to other sellers."}]},
+     {t:"Buyers would switch to the many other sellers of the identical product", ok:true, why:"There are many sellers with identical products, so a higher price loses all the customers. Sellers like this are price takers."},
+     {t:"The law forbids it", why:"The law doesn’t have to forbid it, because competition already stops the seller."},
+     {t:"The seller’s costs are fixed", why:"The seller’s costs don’t explain it. The reason is that buyers have perfect substitutes."},
+     {t:"Demand for the whole market is perfectly inelastic, so buyers can’t respond", why:"Demand in the whole market can be inelastic. What matters is that the buyers of each single seller can switch to other sellers."}]},
    {id:"e2u14-q44", lesson:"e2u14-l8", level:1, q:"What is a cartel?", options:[
-     {t:"A group of firms that agree to fix prices, share markets or limit output", ok:true, why:"Correct. Most competition laws ban such agreements."},
-     {t:"A single firm with no rivals", why:"That is a monopoly."},
+     {t:"A group of firms that agree to fix prices, share markets or limit output", ok:true, why:"Most competition laws ban such agreements."},
+     {t:"A single firm with no rivals", why:"A single firm with no rivals is a monopoly."},
      {t:"A government agency that sets prices", why:"A cartel is an agreement among firms, not a public agency."},
-     {t:"Many small firms selling identical products at the same market price as each other", why:"That describes perfect competition."}]},
+     {t:"Many small firms selling identical products at the same market price as each other", why:"This describes perfect competition."}]},
    {id:"e2u14-q45", lesson:"e2u14-l8", level:2, q:"Why is a city’s water supply often a natural monopoly?", options:[
-     {t:"The pipe network has huge fixed costs, so one firm can serve everyone more cheaply than two", ok:true, why:"Correct. Building two sets of pipes would double the fixed cost for no gain."},
-     {t:"Water has many close substitutes, so customers can easily switch between water firms in a city", why:"Piped water has few substitutes. And substitutes would weaken a monopoly, not create one."},
-     {t:"A patent protects water", why:"Water can’t be patented. The barrier is the cost of the network."},
-     {t:"People don’t need water", why:"People need water. Demand is very inelastic, which is one reason natural monopolies are regulated."}]},
+     {t:"The pipe network has huge fixed costs, so one firm can serve everyone more cheaply than two", ok:true, why:"If two firms each built a set of pipes, the fixed cost would double for no gain."},
+     {t:"Water has many close substitutes, so customers can easily switch between water firms in a city", why:"Piped water has few substitutes. And if it had many, they’d weaken a monopoly, not create one."},
+     {t:"A patent protects water", why:"You can’t patent water. The barrier is the cost of the network."},
+     {t:"People don’t need water", why:"People do need water. Demand is very inelastic, and that’s one reason why natural monopolies are regulated."}]},
    {id:"e2u14-q46", lesson:"e2u14-l8", level:2, q:"Two cement makers share a country’s market. Each could earn more by secretly cutting prices below the level they agreed. What does this suggest about their cartel?", options:[
-     {t:"It is unstable, because each member gains by cheating", ok:true, why:"Correct. This is the prisoner’s dilemma. Cartels break down often, especially when leniency rewards the first to confess."},
-     {t:"It will last forever, because both firms earn more from it than from competing", why:"Both gain if both keep to it, but each gains more by cheating."},
-     {t:"It is legal, because there are only two firms", why:"Price-fixing agreements are banned whatever the number of firms."},
-     {t:"Prices will rise further", why:"The temptation to cheat pushes prices down, not up."}]},
+     {t:"It is unstable, because each member gains by cheating", ok:true, why:"This is the prisoner’s dilemma. Cartels often break down, especially when a leniency program rewards the first member to confess."},
+     {t:"It will last forever, because both firms earn more from it than from competing", why:"Both firms gain if both keep to the deal, but each one gains more if it cheats."},
+     {t:"It is legal, because there are only two firms", why:"Agreements to fix prices are banned, whatever the number of firms."},
+     {t:"Prices will rise further", why:"Each firm is tempted to cheat, and that pushes prices down, not up."}]},
    {id:"e2u14-q47", lesson:"e2u14-l8", level:3, q:"A competition authority must decide whether to allow a merger of the two largest supermarket chains in a region. Which question matters most for its decision?", options:[
-     {t:"Would the merger reduce competition enough to raise prices or cut choice?", ok:true, why:"Correct. Merger review asks whether competition would be weakened too much."},
-     {t:"Are the two chains profitable now, and would the merged firm earn even more?", why:"Profitability alone doesn’t decide it. The question is the effect on competition."},
-     {t:"Do the chains have a fixed cost?", why:"All firms have fixed costs. This doesn’t answer the competition question."},
-     {t:"Is the merged firm big?", why:"Being big isn’t illegal. The question is whether the merger harms competition."}]},
+     {t:"Would the merger reduce competition enough to raise prices or cut choice?", ok:true, why:"When authorities review a merger, they ask whether it would weaken competition too much."},
+     {t:"Are the two chains profitable now, and would the merged firm earn even more?", why:"Whether the chains are profitable doesn’t decide the case. The question is how the merger affects competition."},
+     {t:"Do the chains have a fixed cost?", why:"All firms have fixed costs, so this doesn’t tell the authority anything about competition."},
+     {t:"Is the merged firm big?", why:"It isn’t illegal to be big. The question is whether the merger harms competition."}]},
    {id:"e2u14-q48", lesson:"e2u14-l8", level:3, q:"A new patented medicine costs a firm 2 per dose to make, but it sells for 40. A friend says, “The government should end the patent now.” What is the main trade-off?", options:[
-     {t:"Cheaper medicine for patients now, but less reward for making new medicines", ok:true, why:"Correct. Patents create temporary monopolies on purpose, to reward costly research. The debate is about how to balance access and invention."},
+     {t:"Cheaper medicine for patients now, but less reward for making new medicines", ok:true, why:"Patents create temporary monopolies on purpose, to reward costly research. The debate is about how to balance access to medicine with new inventions."},
      {t:"There is no trade-off: patents only raise prices", why:"Patents also give firms a reason to invest in research."},
-     {t:"Ending the patent would raise the price", why:"Competition from copies would usually push the price down toward cost."},
-     {t:"The firm is a price taker, so it can’t keep the price high once rivals see its profits", why:"With a patent it is a price maker: no one else can sell the medicine."}]},
+     {t:"Ending the patent would raise the price", why:"Without the patent, other firms could sell copies. This competition would usually push the price down toward the cost."},
+     {t:"The firm is a price taker, so it can’t keep the price high once rivals see its profits", why:"While the firm has a patent, it’s a price maker, because no one else can sell the medicine."}]},
    /* ---- Lesson 9 (e2u14-l9) ---- */
    {id:"e2u14-q49", lesson:"e2u14-l9", level:1, q:"Why is the demand for labor called a “derived demand”?", options:[
-     {t:"Employers want workers because customers want what the workers produce", ok:true, why:"Correct. Demand for workers comes from demand for the product or service."},
-     {t:"Workers decide how many hours to work", why:"That is labor supply."},
-     {t:"Governments decide how many workers firms may hire in each industry each year", why:"Rules can matter, but “derived” refers to coming from product demand."},
-     {t:"Wages are set by unions", why:"Unions affect wages, but that isn’t what derived demand means."}]},
+     {t:"Employers want workers because customers want what the workers produce", ok:true, why:"Employers need more workers when customers want more of the product or service."},
+     {t:"Workers decide how many hours to work", why:"How many hours people want to work is labor supply."},
+     {t:"Governments decide how many workers firms may hire in each industry each year", why:"Government rules can matter, but “derived” means that the demand comes from the demand for a product."},
+     {t:"Wages are set by unions", why:"Unions do affect wages, but derived demand is about something else."}]},
    {id:"e2u14-q50", lesson:"e2u14-l9", level:1, q:"What is a compensating differential?", options:[
-     {t:"Extra pay for a dangerous, unpleasant or inconvenient job", ok:true, why:"Correct. Employers pay more to attract workers to jobs with bad conditions."},
-     {t:"Extra pay for more education", why:"That is the return to human capital."},
-     {t:"Pay that differs because of discrimination", why:"Discrimination is treatment by group, not compensation for job conditions."},
-     {t:"Money paid to workers who lose their jobs when a firm closes", why:"That is compensation for job loss, a different idea."}]},
+     {t:"Extra pay for a dangerous, unpleasant or inconvenient job", ok:true, why:"Some jobs have bad conditions, so employers pay more to attract workers."},
+     {t:"Extra pay for more education", why:"Extra pay for more education is the return to human capital."},
+     {t:"Pay that differs because of discrimination", why:"Discrimination means treating people differently because of their group. It doesn’t make up for bad conditions in a job."},
+     {t:"Money paid to workers who lose their jobs when a firm closes", why:"This money makes up for losing a job, which is a different idea."}]},
    {id:"e2u14-q51", lesson:"e2u14-l9", level:2, q:"Demand for electric cars rises sharply. What happens in the market for battery engineers, other things equal?", options:[
-     {t:"Demand for battery engineers shifts right, so their wages tend to rise", ok:true, why:"Correct. Derived demand: more demand for electric cars means more demand for the people who design batteries."},
-     {t:"Supply of battery engineers shifts right", why:"The number of trained engineers doesn’t change at once. Demand is what shifts."},
+     {t:"Demand for battery engineers shifts right, so their wages tend to rise", ok:true, why:"This is derived demand. When people want more electric cars, firms want more of the people who design the batteries."},
+     {t:"Supply of battery engineers shifts right", why:"The number of trained engineers can’t change at once. Demand is what shifts here."},
      {t:"Nothing changes, because engineers don’t buy electric cars themselves", why:"Labor demand depends on what customers buy, not on what the workers buy."},
-     {t:"Their wages fall", why:"More demand for their skill pushes wages up, not down."}]},
+     {t:"Their wages fall", why:"When more firms want their skill, the engineers’ wages go up, not down."}]},
    {id:"e2u14-q52", lesson:"e2u14-l9", level:2, q:"Suppose a tea estate pays pickers 500 a day. A new picker would add 12 kg a day, and tea sells at 45 a kg. Should the estate hire the picker?", options:[
-     {t:"Yes: the picker adds 540, more than the wage of 500", ok:true, why:"Correct. 12 × 45 = 540, which is more than 500, so hiring adds to profit."},
+     {t:"Yes: the picker adds 540, more than the wage of 500", ok:true, why:"The picker adds 12 × 45 = 540, which is more than the wage of 500, so hiring adds to profit."},
      {t:"No: the picker adds 540, less than the wage", why:"540 is more than 500, not less."},
-     {t:"No: the picker adds only 12", why:"Multiply the kilograms by the price to get the value added."},
-     {t:"It can’t be decided without knowing the estate’s rent for its land", why:"Rent is a fixed cost and doesn’t change with one more picker."}]},
+     {t:"No: the picker adds only 12", why:"12 is only the number of kilograms. Multiply it by the price to get the value the picker adds."},
+     {t:"It can’t be decided without knowing the estate’s rent for its land", why:"The rent is a fixed cost, so it doesn’t change when the estate hires one more picker."}]},
    {id:"e2u14-q53", lesson:"e2u14-l9", level:3, q:"Imagine a study finds that women in a country earn 15% less than men on average, and that differences in hours and job type explain 10 points of the gap. Which conclusion is best?", options:[
-     {t:"5 points are unexplained and may include bias; the rest may also have unfair causes", ok:true, why:"Correct. The unexplained part isn’t proof but may include discrimination. Job type differences can themselves come from occupational segregation."},
-     {t:"There is no discrimination, because most of the gap is explained by hours and job type", why:"An explained part doesn’t rule out unequal treatment, and 5 points remain unexplained."},
-     {t:"All 15 points are proven discrimination", why:"Some of the gap reflects measured differences, though these may have unequal causes."},
-     {t:"The gap must be a statistical error", why:"Nothing suggests an error. The question is how to interpret it."}]},
+     {t:"5 points are unexplained and may include bias; the rest may also have unfair causes", ok:true, why:"The unexplained part isn’t proof, but it may include discrimination. Differences in job type can also come from occupational segregation."},
+     {t:"There is no discrimination, because most of the gap is explained by hours and job type", why:"Even an explained part of the gap can come from unequal treatment. And 5 points are still unexplained."},
+     {t:"All 15 points are proven discrimination", why:"Some of the gap reflects differences that the study measured, though these may have unequal causes too."},
+     {t:"The gap must be a statistical error", why:"The study doesn’t point to an error. The question is how to interpret the gap."}]},
    {id:"e2u14-q54", lesson:"e2u14-l9", level:3, q:"Many more young people in a country train as pharmacists, while demand for pharmacists stays the same. What do you expect?", options:[
-     {t:"Labor supply shifts right, so pharmacists’ wages tend to fall and more are employed", ok:true, why:"Correct. More supply at every wage pushes the wage down along an unchanged demand curve."},
-     {t:"Wages rise, because the pharmacists now have more human capital than other workers", why:"Each pharmacist has the same skills as before. There are just more of them."},
-     {t:"Labor demand shifts right", why:"Nothing changed for employers or customers. The change is on the supply side."},
-     {t:"Nothing changes, because pharmacists are professionals", why:"Professional labor markets respond to supply and demand too."}]},
+     {t:"Labor supply shifts right, so pharmacists’ wages tend to fall and more are employed", ok:true, why:"There are more pharmacists at every wage. The demand curve doesn’t change, so the wage falls along it."},
+     {t:"Wages rise, because the pharmacists now have more human capital than other workers", why:"Each pharmacist has the same skills as before. There are only more of them."},
+     {t:"Labor demand shifts right", why:"Employers and customers want the same as before. The change is on the supply side."},
+     {t:"Nothing changes, because pharmacists are professionals", why:"Supply and demand also affect the wages of professionals."}]},
    /* ---- Lesson 10 (e2u14-l10) ---- */
    {id:"e2u14-q55", lesson:"e2u14-l10", level:1, q:"What is an externality?", options:[
-     {t:"A cost or benefit that falls on people who are not the buyer or seller", ok:true, why:"Correct. The price leaves it out, so the market doesn’t count it."},
-     {t:"A cost that a firm pays to an outside supplier for its parts or services", why:"That is an ordinary input cost, already in the price."},
-     {t:"A tax on imported goods", why:"That is a tariff."},
-     {t:"Any cost that changes with output", why:"That is a variable cost."}]},
+     {t:"A cost or benefit that falls on people who are not the buyer or seller", ok:true, why:"The price leaves out this cost or benefit, so the market doesn’t count it."},
+     {t:"A cost that a firm pays to an outside supplier for its parts or services", why:"This is an ordinary input cost, and the price already includes it."},
+     {t:"A tax on imported goods", why:"A tax on imported goods is a tariff."},
+     {t:"Any cost that changes with output", why:"A cost that changes with output is a variable cost."}]},
    {id:"e2u14-q56", lesson:"e2u14-l10", level:1, q:"In the Coase theorem, what two conditions let people bargain to a good result without a tax or rule?", options:[
-     {t:"Clear property rights and cheap bargaining", ok:true, why:"Correct. Coase (1960) showed that with both, the people affected can reach an efficient deal themselves."},
-     {t:"A high tax and a strict rule", why:"Coase’s point was that, under his conditions, neither is needed."},
-     {t:"Many people affected and no property rights", why:"These are the conditions in which bargaining fails."},
-     {t:"Government ownership of all firms", why:"Coase’s idea is about private bargaining."}]},
+     {t:"Clear property rights and cheap bargaining", ok:true, why:"Coase (1960) showed that under these two conditions, the people affected can reach an efficient deal themselves."},
+     {t:"A high tax and a strict rule", why:"Coase wanted to show that under his conditions, you need neither a tax nor a rule."},
+     {t:"Many people affected and no property rights", why:"Under these conditions, bargaining fails."},
+     {t:"Government ownership of all firms", why:"Coase’s idea is about bargaining between private people and firms."}]},
    {id:"e2u14-q57", lesson:"e2u14-l10", level:2, q:"A product causes harm of 8 per unit to people nearby. What Pigouvian tax would make sellers face the full cost?", options:[
-     {t:"8 per unit", ok:true, why:"Correct. A Pigouvian tax equal to the harm per unit makes private cost plus tax equal the full cost."},
-     {t:"0, because the market already counts the harm", why:"The market leaves the harm out. That is the problem the tax fixes."},
-     {t:"16 per unit, to punish the sellers", why:"The aim is to match the harm, not to punish. A tax above the harm would make too little."},
-     {t:"Whatever raises the most revenue", why:"The Pigouvian idea sets the tax by the size of the harm, not by revenue."}]},
+     {t:"8 per unit", ok:true, why:"When the Pigouvian tax equals the harm per unit, private cost plus tax equals the full cost."},
+     {t:"0, because the market already counts the harm", why:"The market leaves out the harm, and the tax fixes this problem."},
+     {t:"16 per unit, to punish the sellers", why:"The tax should match the harm, not punish the sellers. If it were higher than the harm, sellers would make too little."},
+     {t:"Whatever raises the most revenue", why:"A Pigouvian tax depends on the size of the harm, not on how much revenue it raises."}]},
    {id:"e2u14-q58", lesson:"e2u14-l10", level:2, q:"Why might people get fewer flu vaccinations than is best for society?", options:[
-     {t:"Each person counts their own protection but not the protection given to others", ok:true, why:"Correct. That is a positive externality: buyers ignore benefits to others, so they buy too little."},
-     {t:"Vaccines cause a negative externality", why:"A vaccination helps other people as well as the person who gets it. That is a positive externality."},
-     {t:"Vaccines are a perfectly competitive market", why:"Market structure doesn’t explain it. The uncounted benefit to others does."},
-     {t:"People value vaccines more than they cost, so they already buy more than enough", why:"If so, they would buy them. The issue is the benefit to others they don’t count."}]},
+     {t:"Each person counts their own protection but not the protection given to others", ok:true, why:"A vaccination has a positive externality. Buyers ignore the benefit to others, so they buy too little."},
+     {t:"Vaccines cause a negative externality", why:"A vaccination helps other people as well as the person who gets it, so its externality is positive."},
+     {t:"Vaccines are a perfectly competitive market", why:"The structure of the market doesn’t explain it. People don’t count the benefit to others."},
+     {t:"People value vaccines more than they cost, so they already buy more than enough", why:"If that were true, people would buy enough of them. The issue is the benefit to others that they don’t count."}]},
    {id:"e2u14-q59", lesson:"e2u14-l10", level:3, q:"A city wants to cut air pollution from 200 small workshops. Some can cut cheaply; others only at high cost. Which policy is likely to reach a given cut at the lowest total cost?", options:[
-     {t:"A tax per unit of pollution, so cheap cutters cut more", ok:true, why:"Correct. A price on pollution lets each workshop choose. Those with cheap ways to cut do so, and the rest pay the tax."},
-     {t:"A rule that every workshop cuts by the same percentage", why:"A same-for-all rule forces expensive cuts at high-cost workshops."},
-     {t:"Bargaining between each workshop and every resident", why:"With thousands of residents and 200 workshops, bargaining costs would be enormous."},
-     {t:"A subsidy for every unit the workshops produce", why:"That would raise output and pollution."}]},
+     {t:"A tax per unit of pollution, so cheap cutters cut more", ok:true, why:"With a price on pollution, each workshop can choose. The ones that can cut cheaply do so, and the rest pay the tax."},
+     {t:"A rule that every workshop cuts by the same percentage", why:"If the rule is the same for all, workshops with high costs have to make expensive cuts."},
+     {t:"Bargaining between each workshop and every resident", why:"With thousands of residents and 200 workshops, bargaining would cost an enormous amount."},
+     {t:"A subsidy for every unit the workshops produce", why:"This subsidy would raise output, and pollution with it."}]},
    {id:"e2u14-q60", lesson:"e2u14-l10", level:3, q:"A country adds a high carbon tax, and its neighbors don’t. A steel firm moves production to a neighbor. What is this called, and what does it mean for the tax?", options:[
-     {t:"Carbon leakage: some emissions move abroad instead of falling", ok:true, why:"Correct. Leakage weakens the effect of a carbon price set by one country alone, which is one reason for border measures and international agreements."},
-     {t:"Cap and trade: the firm traded its permits", why:"There is no permit system in the story. The firm moved production."},
-     {t:"The Coase theorem: the firm bargained", why:"Moving production isn’t bargaining with those harmed."},
-     {t:"A positive externality for the first country, which now has cleaner air", why:"The emissions still happen, just elsewhere, and the first country loses jobs."}]},
+     {t:"Carbon leakage: some emissions move abroad instead of falling", ok:true, why:"Leakage makes a carbon price weaker when only one country has it. That’s one reason for border measures and international agreements."},
+     {t:"Cap and trade: the firm traded its permits", why:"The story doesn’t mention any permits. The firm moved its production."},
+     {t:"The Coase theorem: the firm bargained", why:"The firm didn’t bargain with the people who are harmed. It only moved its production."},
+     {t:"A positive externality for the first country, which now has cleaner air", why:"The same emissions happen somewhere else, and the first country loses jobs."}]},
    /* ---- Lesson 11 (e2u14-l11) ---- */
    {id:"e2u14-q61", lesson:"e2u14-l11", level:1, q:"Which two features define a public good?", options:[
-     {t:"Non-excludable and non-rival", ok:true, why:"Correct. Non-payers can’t be stopped from using it, and one person’s use doesn’t reduce it for others."},
+     {t:"Non-excludable and non-rival", ok:true, why:"You can’t stop people who don’t pay from using a public good. And when one person uses it, there’s just as much left for others."},
      {t:"Provided by government and free of charge", why:"Governments provide many private goods too. The definition is about exclusion and rivalry."},
-     {t:"Excludable and rival", why:"That describes a private good."},
-     {t:"Non-excludable and rival", why:"That describes a common-pool resource."}]},
+     {t:"Excludable and rival", why:"A good that’s excludable and rival is a private good."},
+     {t:"Non-excludable and rival", why:"A good that’s non-excludable and rival is a common-pool resource."}]},
    {id:"e2u14-q62", lesson:"e2u14-l11", level:1, q:"What did Elinor Ostrom show in *Governing the Commons* (1990)?", options:[
-     {t:"Many communities have managed shared resources well with their own rules", ok:true, why:"Correct. She studied cases that lasted for centuries, and drew design principles from them."},
-     {t:"Shared resources are always destroyed", why:"She showed that collapse is not inevitable, though it often happens."},
-     {t:"Only government ownership works", why:"She added a third answer, community rules, next to the state and private owners."},
-     {t:"Public goods should never be paid for by taxes, only by the people who use them", why:"Her book is about common-pool resources, not how to pay for public goods."}]},
+     {t:"Many communities have managed shared resources well with their own rules", ok:true, why:"Ostrom studied communities whose rules had lasted for centuries, and she drew design principles from them."},
+     {t:"Shared resources are always destroyed", why:"Shared resources are often destroyed, but Ostrom showed that this isn’t inevitable."},
+     {t:"Only government ownership works", why:"Next to the state and private owners, Ostrom added a third answer: community rules."},
+     {t:"Public goods should never be paid for by taxes, only by the people who use them", why:"Ostrom’s book is about common-pool resources, not about how to pay for public goods."}]},
    {id:"e2u14-q63", lesson:"e2u14-l11", level:2, q:"A city road is free and usually empty at night, but jammed at rush hour. At rush hour, what kind of good is it closest to?", options:[
-     {t:"A common-pool resource: anyone can use it, and each car slows others", ok:true, why:"Correct. Crowding makes it rival, and nobody is excluded, so it behaves like a common-pool resource."},
-     {t:"A public good", why:"An empty road is close to a public good. A jammed road is rival."},
-     {t:"A club good", why:"It would be a club good only if a toll kept non-payers out."},
-     {t:"A private good, because each driver uses the road for their own trip", why:"Nobody is excluded from a free road."}]},
+     {t:"A common-pool resource: anyone can use it, and each car slows others", ok:true, why:"The crowding makes the road rival, and nobody is excluded. So at rush hour it’s like a common-pool resource."},
+     {t:"A public good", why:"An empty road is close to a public good, but a jammed road is rival."},
+     {t:"A club good", why:"The road would only be a club good if a toll kept out drivers who don’t pay."},
+     {t:"A private good, because each driver uses the road for their own trip", why:"The road is free, so nobody is excluded."}]},
    {id:"e2u14-q64", lesson:"e2u14-l11", level:2, q:"Why does each fisher keep fishing a lake even when more boats lower the total catch?", options:[
-     {t:"Each gets the full gain from their own catch but shares the cost of depletion with everyone", ok:true, why:"Correct. This mismatch between private gain and shared cost is the tragedy of the commons."},
-     {t:"Fishers don’t understand that fish can run out if too many of them are caught each year", why:"They may understand very well. The problem is the incentives, not ignorance."},
-     {t:"Fish are a public good", why:"Fish are rival: a fish caught is gone. That makes them a common-pool resource."},
-     {t:"The lake is a monopoly", why:"There is no single seller. The problem is open access."}]},
+     {t:"Each gets the full gain from their own catch but shares the cost of depletion with everyone", ok:true, why:"Each fisher keeps the gain, but everyone shares the cost. This is called the tragedy of the commons."},
+     {t:"Fishers don’t understand that fish can run out if too many of them are caught each year", why:"The fishers may understand this very well. The problem is their incentives, not what they know."},
+     {t:"Fish are a public good", why:"Fish are rival, because a fish that’s caught is gone. That makes them a common-pool resource."},
+     {t:"The lake is a monopoly", why:"There isn’t a single seller here. The problem is that anyone can fish in the lake."}]},
    {id:"e2u14-q65", lesson:"e2u14-l11", level:3, q:"Twenty people share a kitchen in a student house. It is always dirty, because each thinks someone else will clean. Which change follows Ostrom’s design principles most closely?", options:[
-     {t:"The housemates agree on a cleaning schedule together, check it, and set small, growing penalties", ok:true, why:"Correct. Users make the rules, monitor them and use graduated penalties: three of Ostrom’s principles."},
-     {t:"The landlord bans cooking", why:"That removes the resource instead of governing it."},
-     {t:"Each housemate cleans only when they feel like it, and nobody checks or keeps a schedule", why:"That is the current situation, which leads to free riding."},
-     {t:"A strict outsider fines everyone a large amount for any mess, without discussion", why:"Ostrom found that rules made with users and penalties that start small usually work better."}]},
+     {t:"The housemates agree on a cleaning schedule together, check it, and set small, growing penalties", ok:true, why:"The housemates make the rules, monitor them and use graduated penalties. These are three of Ostrom’s principles."},
+     {t:"The landlord bans cooking", why:"A ban on cooking takes the kitchen away from everyone instead of managing it."},
+     {t:"Each housemate cleans only when they feel like it, and nobody checks or keeps a schedule", why:"This is how they do it now, and it leads to free riding."},
+     {t:"A strict outsider fines everyone a large amount for any mess, without discussion", why:"Ostrom found that it usually works better when users help to make the rules and penalties start small."}]},
    {id:"e2u14-q66", lesson:"e2u14-l11", level:3, q:"A free online encyclopedia is written by volunteers. What does this show about the free-rider problem?", options:[
-     {t:"Free riding is real, but many people still contribute when they value a shared project", ok:true, why:"Correct. Most readers never contribute, yet enough do. Free riding limits voluntary provision but doesn’t always stop it."},
-     {t:"Public goods can never be supplied without government, so the encyclopedia must get public money", why:"This example shows voluntary provision can work, at least for some goods."},
-     {t:"The encyclopedia is a private good", why:"Reading it is non-excludable and non-rival, so it is close to a public good."},
-     {t:"There is no free riding, because everyone contributes", why:"Most readers don’t contribute. That is free riding."}]},
+     {t:"Free riding is real, but many people still contribute when they value a shared project", ok:true, why:"Most readers never contribute, but enough people do. Free riding makes it harder to provide things voluntarily, but not always impossible."},
+     {t:"Public goods can never be supplied without government, so the encyclopedia must get public money", why:"The encyclopedia shows that volunteers can provide a public good, at least in some cases."},
+     {t:"The encyclopedia is a private good", why:"The encyclopedia is non-excludable and non-rival, so it’s close to a public good."},
+     {t:"There is no free riding, because everyone contributes", why:"Most readers don’t contribute, and that’s free riding."}]},
    /* ---- Lesson 12 (e2u14-l12) ---- */
    {id:"e2u14-q67", lesson:"e2u14-l12", level:1, q:"What is moral hazard?", options:[
-     {t:"Taking less care after being protected from a risk", ok:true, why:"Correct. It happens after a deal, because someone else bears part of the cost."},
-     {t:"Hidden information before a deal that changes who signs up", why:"That is adverse selection."},
-     {t:"A seller hiding a product’s faults", why:"That is asymmetric information about quality, the lemons problem."},
-     {t:"Breaking the law to make a profit", why:"In economics, moral hazard is about incentives after protection, not law-breaking."}]},
+     {t:"Taking less care after being protected from a risk", ok:true, why:"Moral hazard happens after a deal, because someone else bears part of the cost."},
+     {t:"Hidden information before a deal that changes who signs up", why:"Hidden information before a deal leads to adverse selection."},
+     {t:"A seller hiding a product’s faults", why:"If a seller hides faults, that’s asymmetric information about quality, the lemons problem."},
+     {t:"Breaking the law to make a profit", why:"In economics, moral hazard is about how people’s incentives change when they’re protected. It isn’t about breaking the law."}]},
    {id:"e2u14-q68", lesson:"e2u14-l12", level:1, q:"What is a nudge?", options:[
-     {t:"A change in how choices are presented that steers people without removing options", ok:true, why:"Correct. Defaults, reminders and simpler forms are common examples."},
-     {t:"A ban on harmful products", why:"A ban removes options, so it is a rule, not a nudge."},
-     {t:"A large tax on a harmful product, such as tobacco or sugary drinks", why:"A large tax changes money incentives a lot. Nudges don’t."},
-     {t:"A secret way to sell more", why:"Nudges are usually open, and governments use them for public aims. Critics do worry about manipulation."}]},
+     {t:"A change in how choices are presented that steers people without removing options", ok:true, why:"Common examples of nudges are defaults, reminders and simpler forms."},
+     {t:"A ban on harmful products", why:"A ban removes options, so it’s a rule, not a nudge."},
+     {t:"A large tax on a harmful product, such as tobacco or sugary drinks", why:"A large tax changes money incentives a lot, and a nudge doesn’t."},
+     {t:"A secret way to sell more", why:"Nudges are usually open, and governments use them for public aims. Critics do worry about manipulation, though."}]},
    {id:"e2u14-q69", lesson:"e2u14-l12", level:2, q:"In Akerlof’s lemons model, why do good used cars leave the market?", options:[
-     {t:"Buyers can’t see quality, so they offer an average price that is too low for owners of good cars", ok:true, why:"Correct. Hidden quality pulls the price down, and good cars are withdrawn."},
+     {t:"Buyers can’t see quality, so they offer an average price that is too low for owners of good cars", ok:true, why:"Buyers can’t see the quality, so the price goes down, and the owners of good cars stop selling."},
      {t:"Good cars are too expensive to make, so firms stop producing them and sending them to the used car market", why:"The model is about used cars that already exist. The problem is information."},
-     {t:"Buyers prefer bad cars", why:"Buyers would pay more for good cars, if they could tell which ones they are."},
-     {t:"The government bans good cars", why:"No rule is involved. The market shrinks by itself."}]},
+     {t:"Buyers prefer bad cars", why:"Buyers would pay more for good cars if they could tell which ones they are."},
+     {t:"The government bans good cars", why:"The government doesn’t play a role in this model. The market shrinks by itself."}]},
    {id:"e2u14-q70", lesson:"e2u14-l12", level:2, q:"Why do many insurers offer a cheaper plan with a high deductible next to a more expensive plan with a low one?", options:[
-     {t:"To screen customers: low-risk people tend to pick the high deductible, revealing their risk", ok:true, why:"Correct. This is screening, analyzed by Rothschild and Stiglitz (1976)."},
-     {t:"To signal to customers that the insurer is honest and will pay all their claims quickly", why:"Signaling is done by the side that knows more, here the customer. The insurer is screening."},
+     {t:"To screen customers: low-risk people tend to pick the high deductible, revealing their risk", ok:true, why:"This is called screening, and Rothschild and Stiglitz analyzed it in 1976."},
+     {t:"To signal to customers that the insurer is honest and will pay all their claims quickly", why:"The side that knows more does the signaling, and here that’s the customer. The insurer is screening."},
      {t:"To create moral hazard", why:"Deductibles reduce moral hazard, because customers bear part of each loss."},
-     {t:"Because the law requires two plans", why:"The reason is information, not a legal rule."}]},
+     {t:"Because the law requires two plans", why:"Insurers do this because they lack information, not because of a legal rule."}]},
    {id:"e2u14-q71", lesson:"e2u14-l12", level:3, q:"A health insurer charges everyone the same premium. Each year, its healthiest customers leave and the premium rises. What is happening, and what is one common fix?", options:[
-     {t:"Adverse selection; make everyone join, or insure people in groups", ok:true, why:"Correct. Healthy people leave a pool priced for the average. Mandates and group plans keep low-risk people in."},
-     {t:"Moral hazard; raising the premium further until the insurer’s losses stop", why:"Customers leaving before claims is about who is in the pool, which is adverse selection. Raising the premium speeds the spiral."},
-     {t:"A cartel; competition law", why:"Nothing here involves firms agreeing on prices."},
-     {t:"Loss aversion; a nudge to stay", why:"The cause is hidden risk, and a nudge alone is unlikely to fix the spiral."}]},
+     {t:"Adverse selection; make everyone join, or insure people in groups", ok:true, why:"The premium is based on the average, so it’s too expensive for healthy people, and they leave. Mandates and group plans keep low-risk people in."},
+     {t:"Moral hazard; raising the premium further until the insurer’s losses stop", why:"Customers leave before they make claims, so the problem is who’s in the pool. That’s adverse selection, and a higher premium makes it worse even faster."},
+     {t:"A cartel; competition law", why:"The story doesn’t say that any firms agreed on prices."},
+     {t:"Loss aversion; a nudge to stay", why:"The cause is hidden risk, and a nudge alone probably won’t solve that."}]},
    {id:"e2u14-q72", lesson:"e2u14-l12", level:3, q:"A government plans to rely mainly on nudges to cut energy use by 20%. Based on the evidence in this lesson, what is the fairest advice?", options:[
-     {t:"Test the nudges, because many have small average effects; compare them with prices or rules", ok:true, why:"Correct. DellaVigna and Linos (2022) found an average of 1.4 percentage points in nudge unit trials. A 20% cut may need stronger tools too."},
-     {t:"Go ahead: nudges always change behavior a lot, and they cost much less than new taxes or rules", why:"Some do, but large studies find many have small effects."},
-     {t:"Don’t try nudges: they never work", why:"Some, such as defaults, have large effects. The fair advice is to test them."},
-     {t:"Nudges and taxes are the same thing", why:"A tax changes money incentives; a nudge changes how choices are presented."}]}
+     {t:"Test the nudges, because many have small average effects; compare them with prices or rules", ok:true, why:"DellaVigna and Linos (2022) found an average effect of 1.4 percentage points in trials by nudge units. To cut energy use by 20%, the government may need stronger tools too."},
+     {t:"Go ahead: nudges always change behavior a lot, and they cost much less than new taxes or rules", why:"Some nudges do change behavior a lot, but large studies find that many have small effects."},
+     {t:"Don’t try nudges: they never work", why:"Some nudges, such as defaults, have large effects. The fair advice is to test them."},
+     {t:"Nudges and taxes are the same thing", why:"A tax changes money incentives, but a nudge changes how choices are presented."}]}
   ]
 });

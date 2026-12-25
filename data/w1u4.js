@@ -133,57 +133,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l1-x1", after:2, type:"mcq", q:"An email paragraph says: “The training day is on March 3 in Room 12. Please bring your laptop, your charger and a pen. Lunch is provided. Parking passes for next year are at the front desk. The day ends at 4 p.m.” Which sentence drifts?", options:[
-      {t:"“Please bring your laptop, your charger and a pen.”", why:"This tells people what to bring to the training day, so it belongs."},
-      {t:"“Lunch is provided.”", why:"Lunch on the training day is part of the same job."},
-      {t:"“Parking passes for next year are at the front desk.”", ok:true, why:"Parking passes are a different topic. They need their own paragraph or message."},
-      {t:"“The day ends at 4 p.m.”", why:"The end time is a detail of the training day."}
+      {t:"“Please bring your laptop, your charger and a pen.”", why:"People need to know what to bring to the training day, so this sentence belongs."},
+      {t:"“Lunch is provided.”", why:"Lunch is part of the training day, so this sentence belongs in the same paragraph."},
+      {t:"“Parking passes for next year are at the front desk.”", ok:true, why:"Parking passes for next year have nothing to do with the training day. They need their own paragraph or message."},
+      {t:"“The day ends at 4 p.m.”", why:"The end time is a detail of the training day, so it belongs."}
     ]},
     {id:"w1u4-l1-x2", after:3, type:"mcq", q:"A paragraph goes on to say that the new bus route stops outside the clinic, runs every 15 minutes and costs the same as before. Which topic sentence fits it best?", options:[
-      {t:"“Buses are an important part of life in our town.”", why:"This is too wide. It doesn’t tell the reader what the paragraph will show."},
-      {t:"“This paragraph is about Route 7.”", why:"This announces a subject but makes no point."},
-      {t:"“Route 7 costs the same as before.”", why:"This is one detail. It can’t cover the stop and the schedule."},
-      {t:"“The new Route 7 makes it easier to get to the clinic.”", ok:true, why:"It names the subject and makes a point that the three details support."}
+      {t:"“Buses are an important part of life in our town.”", why:"This sentence is too wide. It doesn’t tell the reader what the paragraph will show."},
+      {t:"“This paragraph is about Route 7.”", why:"This sentence announces a subject, but it doesn’t make a point."},
+      {t:"“Route 7 costs the same as before.”", why:"The cost is only one detail. This sentence can’t cover the stop and the schedule as well."},
+      {t:"“The new Route 7 makes it easier to get to the clinic.”", ok:true, why:"This sentence names the new route and makes a point about it. All three details support that point."}
     ]},
     {id:"w1u4-l1-x3", after:3, type:"sort", q:"These sentences come from one paragraph in a notice. Is each one the **topic sentence** or a **supporting sentence**?", buckets:["Topic sentence","Supporting sentence"], items:[
-      {t:"“From May 1, the library will open at 8 a.m. on weekdays instead of 10.”", b:0, why:"It states the main change that the others explain."},
-      {t:"“The earlier time gives students a quiet place before classes.”", b:1, why:"It gives a reason for the change."},
-      {t:"“The front desk and the study rooms will open at 8 too.”", b:1, why:"It adds a detail about the change."},
-      {t:"“Closing time stays at 7 p.m.”", b:1, why:"It is a detail that tells readers what doesn’t change."}
+      {t:"“From May 1, the library will open at 8 a.m. on weekdays instead of 10.”", b:0, why:"This sentence states the main change, and the other sentences explain it."},
+      {t:"“The earlier time gives students a quiet place before classes.”", b:1, why:"Students get a quiet place before classes, so this sentence gives a reason for the change."},
+      {t:"“The front desk and the study rooms will open at 8 too.”", b:1, why:"This sentence adds a detail: which parts of the library will open at 8."},
+      {t:"“Closing time stays at 7 p.m.”", b:1, why:"This detail tells readers what doesn’t change."}
     ]},
     {id:"w1u4-l1-x4", after:3, type:"match", q:"Match each weak opening to its problem.", pairs:[
-      ["“This report is about staff training.”","An announcement with no point","It only names the subject."],
-      ["“Training is very important for everyone.”","Too wide to be useful","Nobody would disagree, and it doesn’t say what follows."],
-      ["“Twelve people did the course in May.”","Only one detail","It is a fact that could support a point, not the point itself."],
-      ["“Staff who did the course made half as many billing errors.”","A clear point","It says something specific that the paragraph can support."]
+      ["“This report is about staff training.”","An announcement with no point","The sentence names the subject of the report but doesn’t say anything about it."],
+      ["“Training is very important for everyone.”","Too wide to be useful","Nobody would disagree with this sentence, and it doesn’t say what follows."],
+      ["“Twelve people did the course in May.”","Only one detail","This fact could support a point, but it isn’t the point itself."],
+      ["“Staff who did the course made half as many billing errors.”","A clear point","This sentence says something specific, and the rest of the paragraph can support it."]
     ]},
     {id:"w1u4-l1-x5", after:2, type:"spot", q:"This is a message to a choir. Tap the sentences that **drift** away from the paragraph’s job.", ask:"drift", parts:[
-      {t:"The concert on Sunday starts at 4 p.m., so please arrive by 3:15 for a warm-up.", flag:false, why:"This states the main point: the time to arrive."},
+      {t:"The concert on Sunday starts at 4 p.m., so please arrive by 3:15 for a warm-up.", flag:false, why:"This sentence gives the main point, which is when the singers should arrive."},
       " ",
-      {t:"Wear black clothes and bring your folder.", flag:false, why:"This is part of getting ready for the concert."},
+      {t:"Wear black clothes and bring your folder.", flag:false, why:"The singers need to know this to get ready for the concert."},
       " ",
-      {t:"My sister just started a pottery class, which she loves.", flag:true, why:"This is about something else entirely."},
+      {t:"My sister just started a pottery class, which she loves.", flag:true, why:"The pottery class has nothing to do with the concert."},
       " ",
-      {t:"Doors open to the audience at 3:45.", flag:false, why:"It is a detail of the concert day: once the doors open, singers must already be warmed up."},
+      {t:"Doors open to the audience at 3:45.", flag:false, why:"This is a detail of the concert day. Once the doors open, the singers must already be warmed up."},
       " ",
-      {t:"Next season’s dues can be paid online from June.", flag:true, why:"Dues are a separate topic. They need their own paragraph."}
+      {t:"Next season’s dues can be paid online from June.", flag:true, why:"Next season’s dues are a separate topic, so they need their own paragraph."}
     ]},
     {id:"w1u4-l1-x6", after:6, type:"mcq", q:"Ama writes a short personal essay about her grandmother’s kitchen. One paragraph describes the smells and sounds and ends with the feeling she had there. Her friend says, “Every paragraph must start with a topic sentence.” What is the best reply?", options:[
-      {t:"In a personal essay, a paragraph may build toward its point on purpose", ok:true, why:"Stories and essays often let the point arrive late, or leave it unstated."},
-      {t:"Her friend is right, so she must add a topic sentence at the start", why:"That is a rule of thumb for practical writing, not a law for every kind of text."},
-      {t:"Topic sentences belong at the end of a paragraph in every kind of writing", why:"In practical writing, the point usually goes first."},
-      {t:"Personal essays don’t use paragraphs", why:"They do. Paragraphs mark steps in the story or the thinking."}
+      {t:"In a personal essay, a paragraph may build toward its point on purpose", ok:true, why:"In stories and essays, the point often comes late, or the writer never states it."},
+      {t:"Her friend is right, so she must add a topic sentence at the start", why:"Her friend’s rule is a rule of thumb for practical writing. It isn’t a law for every kind of text."},
+      {t:"Topic sentences belong at the end of a paragraph in every kind of writing", why:"This isn’t true for every kind of writing. In practical writing, the point usually goes first."},
+      {t:"Personal essays don’t use paragraphs", why:"Personal essays do use paragraphs. They mark steps in the story or in the writer’s thinking."}
     ]},
     {id:"w1u4-l1-x7", after:6, type:"mcq", q:"You want to check a long email quickly before you send it. Which check comes from this lesson?", options:[
-      {t:"Count the sentences in each paragraph and make every count the same", why:"Equal counts don’t make a text clear. The job decides the length."},
+      {t:"Count the sentences in each paragraph and make every count the same", why:"A text isn’t clearer when all its paragraphs have the same number of sentences. The job of each paragraph decides how long it is."},
       {t:"Read only the first sentence of each paragraph", ok:true, why:"If the first sentences carry the main points, busy readers will get them."},
-      {t:"Read the last sentence of the email only", why:"One sentence can’t show whether every paragraph has a clear point."},
-      {t:"Make sure every paragraph starts with a different word", why:"Varied first words don’t show whether each paragraph has a clear point."}
+      {t:"Read the last sentence of the email only", why:"The last sentence can’t show you whether every paragraph has a clear point."},
+      {t:"Make sure every paragraph starts with a different word", why:"Different first words don’t show you whether each paragraph has a clear point."}
     ]},
     {id:"w1u4-l1-x8", after:6, type:"mcq", q:"Which statement about paragraph rules is accurate?", options:[
-      {t:"A correct English paragraph always has three to five sentences", why:"This is a school rule of thumb. Good paragraphs can be one sentence or eight."},
-      {t:"The topic sentence must be the first sentence in all writing", why:"Stories, essays and linking paragraphs often place the point later."},
-      {t:"In practical writing, putting the point first is usually the best choice", ok:true, why:"Busy readers read first sentences, so a point-first paragraph serves them."},
-      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look thin on the page", why:"One topic per paragraph is the plain language advice (Federal Plain Language Guidelines, Section III.c.4)."}
+      {t:"A correct English paragraph always has three to five sentences", why:"Many people learn this rule of thumb at school, but a good paragraph can have one sentence or eight."},
+      {t:"The topic sentence must be the first sentence in all writing", why:"In stories, essays and linking paragraphs, the point often comes later."},
+      {t:"In practical writing, putting the point first is usually the best choice", ok:true, why:"Busy readers read the first sentences, so it helps them when the point comes first."},
+      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look thin on the page", why:"Plain language advice says that each paragraph should have one topic (Federal Plain Language Guidelines, Section III.c.4)."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools; the Writing Lab keeps your writing on your device.", tasks:[
@@ -293,57 +293,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l2-x1", after:0, type:"mcq", q:"First sentence: “Our café now opens on Sundays.” Which second sentence follows it most smoothly?", options:[
-      {t:"“Ten to four are the hours on Sundays.”", why:"It starts with new numbers, so the link to Sundays comes late."},
-      {t:"“A new Sunday menu with brunch dishes has been planned.”", why:"It starts with a new item, the menu, before the reader knows how it connects."},
-      {t:"“On Sundays, we are open from 10 to 4.”", ok:true, why:"It starts with Sundays, which the reader knows, and ends with the new hours."},
-      {t:"“Customers asked for it for a long time.”", why:"It starts with new people, and “it” is unclear."}
+      {t:"“Ten to four are the hours on Sundays.”", why:"This sentence starts with new numbers, so the link to Sundays comes late."},
+      {t:"“A new Sunday menu with brunch dishes has been planned.”", why:"This sentence starts with a new item, the menu. The reader doesn’t know yet how it connects to Sundays."},
+      {t:"“On Sundays, we are open from 10 to 4.”", ok:true, why:"The reader already knows about Sundays, so it’s a good start. The new hours come at the end."},
+      {t:"“Customers asked for it for a long time.”", why:"This sentence starts with the customers, who are new, and we can’t tell what “it” means."}
     ]},
     {id:"w1u4-l2-x2", after:1, type:"sort", q:"Lena’s email so far says: “We are planning a picnic for our volunteers.” In her **next** sentence, is each item **old** (the reader already has it) or **new**?", buckets:["Old","New"], items:[
-      {t:"the picnic", b:0, why:"It was just mentioned."},
-      {t:"our volunteers", b:0, why:"It was just mentioned."},
-      {t:"a park by the river", b:1, why:"The place hasn’t been mentioned yet."},
-      {t:"Saturday, June 21", b:1, why:"The date is news."},
-      {t:"we", b:0, why:"The writers are clear from the situation."}
+      {t:"the picnic", b:0, why:"Lena has just mentioned the picnic, so the reader already knows about it."},
+      {t:"our volunteers", b:0, why:"Lena has just mentioned the volunteers, so they aren’t new."},
+      {t:"a park by the river", b:1, why:"Lena hasn’t mentioned the place yet."},
+      {t:"Saturday, June 21", b:1, why:"The reader doesn’t know the date yet."},
+      {t:"we", b:0, why:"The reader knows who’s writing, so “we” is clear from the situation."}
     ]},
     {id:"w1u4-l2-x3", after:2, type:"match", q:"Match each short paragraph to its pattern.", pairs:[
-      ["“Heat the oil. When the oil is hot, add the onions. Once the onions are soft, add the rice.”","Chain","Each new item becomes the start of the next sentence."],
-      ["“The tablet is light. It has a long battery life. It also works with a pen.”","Same start","Each sentence starts with the same known thing."],
-      ["“The tablet is light. Pens are sold separately. Ten hours is the battery life.”","Jumping","Each sentence starts with a new, unrelated thing."]
+      ["“Heat the oil. When the oil is hot, add the onions. Once the onions are soft, add the rice.”","Chain","Each sentence ends with something new, and the next sentence starts with it: the hot oil, then the soft onions."],
+      ["“The tablet is light. It has a long battery life. It also works with a pen.”","Same start","Each sentence starts with the tablet (“the tablet” or “it”), which the reader already knows."],
+      ["“The tablet is light. Pens are sold separately. Ten hours is the battery life.”","Jumping","Each sentence starts with something new that isn’t linked to the sentence before."]
     ]},
     {id:"w1u4-l2-x4", after:2, type:"order", q:"Put these sentences in order to make a smooth chain.", items:[
-      {t:"The sun warms the sea.", why:"This starts the chain: the sea is new here."},
-      {t:"The warm sea gives off water vapor.", why:"It starts with the sea and ends with the water vapor."},
-      {t:"The vapor rises and forms clouds.", why:"It starts with the vapor and ends with the clouds."},
-      {t:"From the clouds, rain falls back to the ground.", why:"It starts with the clouds, so it comes last."}
+      {t:"The sun warms the sea.", why:"This sentence starts the chain, and the sea is new here."},
+      {t:"The warm sea gives off water vapor.", why:"This sentence starts with the sea, which we know from the sentence before. It ends with the water vapor."},
+      {t:"The vapor rises and forms clouds.", why:"This sentence starts with the vapor and ends with the clouds."},
+      {t:"From the clouds, rain falls back to the ground.", why:"This sentence starts with the clouds, so it has to come after the one that ends with them."}
     ]},
     {id:"w1u4-l2-x5", after:5, type:"mcq", q:"First sentence: “The museum reopened in May.” Which second sentence keeps the known thing first?", options:[
-      {t:"“It was redesigned by a team of local architects.”", ok:true, why:"The passive lets “it” (the museum) stay first, and the new architects come last."},
-      {t:"“A team of local architects redesigned it.”", why:"It starts with the architects, who are new."},
-      {t:"“Last year, a team of local architects redesigned it.”", why:"The time phrase is fine, but the subject is still the new team."},
-      {t:"“Local architects from a well-known team redesigned it.”", why:"It starts with the new architects."}
+      {t:"“It was redesigned by a team of local architects.”", ok:true, why:"In the passive, “it” (the museum) can stay first, and the new architects come last."},
+      {t:"“A team of local architects redesigned it.”", why:"This sentence starts with the architects, and the reader hasn’t heard of them yet."},
+      {t:"“Last year, a team of local architects redesigned it.”", why:"“Last year” is fine at the start, but the subject is still the new team."},
+      {t:"“Local architects from a well-known team redesigned it.”", why:"The architects are new, and this sentence starts with them."}
     ]},
     {id:"w1u4-l2-x6", after:5, type:"mcq", q:"A coworker says, “Never use the passive voice. It’s always bad writing.” Which reply is most accurate?", options:[
-      {t:"“True. The passive is always a grammar mistake.”", why:"The passive is correct grammar. It is a choice, not a mistake."},
+      {t:"“True. The passive is always a grammar mistake.”", why:"The passive is correct grammar. Writers can choose it, so it isn’t a mistake."},
       {t:"“The passive is always clearer than the active, so use it whenever you can.”", why:"Most sentences are clearer in the active, because it shows who does what."},
-      {t:"“The passive is only allowed in science reports.”", why:"It appears in all kinds of writing, when it fits."},
-      {t:"“Not always. The passive can keep known information first.”", ok:true, why:"Plain language guides prefer the active in most sentences, but the passive has real uses."}
+      {t:"“The passive is only allowed in science reports.”", why:"Writers use the passive in all kinds of texts when it fits."},
+      {t:"“Not always. The passive can keep known information first.”", ok:true, why:"Plain language guides prefer the active for most sentences, but sometimes the passive is the better choice."}
     ]},
     {id:"w1u4-l2-x7", after:5, type:"mcq", q:"Ravi’s main news is the deadline. Which sentence puts it in the strongest place?", options:[
-      {t:"“By Friday, please send me your hours for the month.”", why:"The deadline is at the start, and the sentence ends on a less important detail."},
-      {t:"“Friday is when I need your hours for the month.”", why:"It starts with the new deadline, so the link to the hours comes late."},
-      {t:"“Please send me your hours for the month by Friday.”", ok:true, why:"The news, Friday, is at the end, where readers expect new information."},
-      {t:"“Your hours for the month, please, by Friday if you can.”", why:"The deadline is last, but “if you can” makes it sound optional."}
+      {t:"“By Friday, please send me your hours for the month.”", why:"The deadline comes at the start here, and the sentence ends with a less important detail."},
+      {t:"“Friday is when I need your hours for the month.”", why:"This sentence starts with the new deadline, so the link to the hours comes late."},
+      {t:"“Please send me your hours for the month by Friday.”", ok:true, why:"Readers expect new information at the end, and that’s where Ravi has put Friday."},
+      {t:"“Your hours for the month, please, by Friday if you can.”", why:"The deadline does come late here, but “if you can” makes it sound optional."}
     ]},
     {id:"w1u4-l2-x8", after:2, type:"spot", q:"Tap the sentences that start with **brand-new** information and make the paragraph bumpy.", ask:"start with new information", parts:[
-      {t:"Our school is changing its lunch menu.", flag:false, why:"This first sentence introduces the topic."},
+      {t:"Our school is changing its lunch menu.", flag:false, why:"This is the first sentence, and it introduces the topic."},
       " ",
-      {t:"The new menu starts on April 7.", flag:false, why:"It starts with the menu, which is known."},
+      {t:"The new menu starts on April 7.", flag:false, why:"The reader already knows about the menu, so this sentence starts well."},
       " ",
-      {t:"Vegetarian dishes will be available every day.", flag:true, why:"It starts with a new item. Better: “It includes a vegetarian dish every day.”"},
+      {t:"Vegetarian dishes will be available every day.", flag:true, why:"The vegetarian dishes are new. A better sentence is “It includes a vegetarian dish every day.”"},
       " ",
-      {t:"A survey in January asked parents for ideas.", flag:true, why:"It starts with something new, a survey. Better: “The dishes came from a survey of parents in January.”"},
+      {t:"A survey in January asked parents for ideas.", flag:true, why:"The survey is new. A better sentence is “The dishes came from a survey of parents in January.”"},
       " ",
-      {t:"The survey had more than 200 replies.", flag:false, why:"It starts with the survey, mentioned just before."}
+      {t:"The survey had more than 200 replies.", flag:false, why:"The sentence before mentioned the survey, so the reader already knows about it."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
@@ -458,58 +458,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l3-x1", after:0, type:"mcq", q:"“The train was late. ____ I missed the start of the meeting.” Which transition fits?", options:[
-      {t:"However,", why:"Missing the meeting is not a contrast with the late train. It follows from it."},
-      {t:"For example,", why:"Missing the meeting is not an example of the train being late."},
-      {t:"So", ok:true, why:"Missing the meeting is the result of the late train."},
-      {t:"On the other hand,", why:"This introduces the other side of a question, not a result."}
+      {t:"However,", why:"The late train caused the problem, so there’s no contrast between the two sentences."},
+      {t:"For example,", why:"The first sentence is about a late train. Missing a meeting isn’t an example of that."},
+      {t:"So", ok:true, why:"You missed the start of the meeting as a result of the late train."},
+      {t:"On the other hand,", why:"*On the other hand* introduces the other side of a question, not a result."}
     ]},
     {id:"w1u4-l3-x2", after:1, type:"sort", q:"Which relationship does each transition show?", buckets:["Contrast","Result","Example"], items:[
-      {t:"but", b:0, why:"*But* shows the opposite of what came before."},
-      {t:"however", b:0, why:"*However* is the formal partner of *but*."},
+      {t:"but", b:0, why:"After *but*, the reader expects something that goes against what came before."},
+      {t:"however", b:0, why:"*However* means the same as *but*, but it’s more formal."},
       {t:"so", b:1, why:"*So* shows a result."},
-      {t:"as a result", b:1, why:"It names the relationship directly."},
-      {t:"for instance", b:2, why:"*For instance* gives an example."},
+      {t:"as a result", b:1, why:"The phrase itself contains the word *result*."},
+      {t:"for instance", b:2, why:"After *for instance*, the reader expects an example."},
       {t:"such as", b:2, why:"*Such as* introduces examples inside a sentence."}
     ]},
     {id:"w1u4-l3-x3", after:1, type:"match", q:"Match each relationship to an everyday transition.", pairs:[
       ["Adding one more point of the same kind","also","*Also* adds a point in the same direction."],
       ["Giving the next step in a process","then","*Then* marks the next step in time."],
-      ["Showing a surprise or an opposite","but","*But* marks a contrast."],
-      ["Showing why something happened","because","*Because* gives the cause."]
+      ["Showing a surprise or an opposite","but","*But* shows that the next idea is a surprise or goes the other way."],
+      ["Showing why something happened","because","*Because* introduces the reason why something happened."]
     ]},
     {id:"w1u4-l3-x4", after:2, type:"mcq", q:"Tomás starts a sentence in an email with “But.” His colleague says that is bad English. What is most accurate?", options:[
-      {t:"The colleague is right: a sentence can never start with *but*", why:"This is a school rule, not a rule of English grammar."},
+      {t:"The colleague is right: a sentence can never start with *but*", why:"Many people learn this rule at school, but it isn’t a rule of English grammar."},
       {t:"It is only allowed in speech, never in writing", why:"Writers have started sentences with *but* for centuries."},
-      {t:"It is fine only if a comma follows it, as in “But, it costs more.”", why:"*But* at the start doesn’t need a comma. *However* does."},
-      {t:"It is fine, and it is often clearer than *however* in an everyday email", ok:true, why:"Starting with *but* is accepted by modern usage guides, and it suits everyday writing."}
+      {t:"It is fine only if a comma follows it, as in “But, it costs more.”", why:"You don’t need a comma after *but* at the start of a sentence. You do need one after *however*."},
+      {t:"It is fine, and it is often clearer than *however* in an everyday email", ok:true, why:"Modern usage guides accept *but* at the start of a sentence, and it suits everyday writing."}
     ]},
     {id:"w1u4-l3-x5", after:4, type:"mcq", q:"“The new app is faster. Therefore, many staff still use the old one.” What is wrong?", options:[
-      {t:"*Therefore* claims a result, but this is a surprise", ok:true, why:"The relationship is contrast, so *but* or *however* tells the truth."},
-      {t:"The two sentences are too short and simple to need any transition at all", why:"Short texts need clear links too. The problem is which link."},
-      {t:"*Therefore* can’t start a sentence", why:"It can. Here it simply names the wrong relationship."},
-      {t:"Nothing is wrong", why:"Speed doesn’t cause people to keep the old app, so *therefore* is false."}
+      {t:"*Therefore* claims a result, but this is a surprise", ok:true, why:"You’d expect people to use the faster app, so this is a contrast. *But* or *however* would fit."},
+      {t:"The two sentences are too short and simple to need any transition at all", why:"Short texts need clear links too. Here the writer chose the wrong one."},
+      {t:"*Therefore* can’t start a sentence", why:"*Therefore* can start a sentence. The problem is that it names the wrong relationship here."},
+      {t:"Nothing is wrong", why:"People don’t keep the old app because the new one is faster, so *therefore* is wrong."}
     ]},
     {id:"w1u4-l3-x6", after:4, type:"mcq", q:"You delete “Furthermore” from the start of a sentence, and the link between the two sentences is still clear. What should you do?", options:[
-      {t:"Put it back, because every sentence should have a transition", why:"Transitions on every sentence stop meaning anything."},
-      {t:"Replace it with *moreover* so the text sounds formal", why:"That swaps one unneeded word for another."},
-      {t:"Leave it out", ok:true, why:"That is the delete test: if the link is clear without it, the text is better without it."},
-      {t:"Move it to the end of the sentence", why:"Moving it doesn’t make it needed."}
+      {t:"Put it back, because every sentence should have a transition", why:"If every sentence has a transition, the transitions stop meaning anything."},
+      {t:"Replace it with *moreover* so the text sounds formal", why:"The sentence doesn’t need *furthermore*, so it doesn’t need *moreover* either."},
+      {t:"Leave it out", ok:true, why:"This is the delete test. If the link is clear without the transition, the text is better without it."},
+      {t:"Move it to the end of the sentence", why:"The sentence doesn’t need the word, wherever you put it."}
     ]},
     {id:"w1u4-l3-x7", after:7, type:"mcq", q:"Paragraph 1 of a report describes the benefits of a new booking system. Paragraph 2 describes its two problems. Which first sentence for paragraph 2 links best?", options:[
-      {t:"“Furthermore, the system has some features.”", why:"*Furthermore* signals more of the same, but paragraph 2 turns to problems."},
-      {t:"“But the system has two problems.”", ok:true, why:"It looks back (the system), signals the turn with *but*, and names the new point."},
-      {t:"“Paragraph 2 is about problems.”", why:"This announces the topic but doesn’t link or make a point."},
-      {t:"“For example, there are two problems.”", why:"The problems are not examples of the benefits."}
+      {t:"“Furthermore, the system has some features.”", why:"*Furthermore* tells the reader that more of the same is coming, but paragraph 2 is about problems."},
+      {t:"“But the system has two problems.”", ok:true, why:"“The system” looks back to paragraph 1, *but* shows the turn, and “two problems” names the new point."},
+      {t:"“Paragraph 2 is about problems.”", why:"This sentence announces the topic, but it doesn’t link the paragraphs or make a point."},
+      {t:"“For example, there are two problems.”", why:"Paragraph 1 is about benefits, and the problems aren’t examples of those."}
     ]},
     {id:"w1u4-l3-x8", after:4, type:"spot", q:"Tap the transitions that signal the **wrong** relationship.", ask:"wrong", parts:[
       "The park opens at 7 a.m. ",
-      {t:"Therefore,", flag:true, why:"Closing at dusk is not a result of opening at 7. It is simply the other time. Better: “The park opens at 7 a.m. and closes at dusk.”"},
+      {t:"Therefore,", flag:true, why:"The park doesn’t close at dusk because it opens at 7. The two times just belong together, so this is better: “The park opens at 7 a.m. and closes at dusk.”"},
       " it closes at dusk. Dogs are welcome on a leash. ",
-      {t:"For example,", flag:true, why:"Swimming in the pond is not an example of dogs on a leash."},
+      {t:"For example,", flag:true, why:"The sentence about swimming in the pond isn’t an example of keeping dogs on a leash."},
       " swimming in the pond is not allowed. The pond is deep in places, ",
-      {t:"so", flag:false, why:"The deep water is the reason, so “so” tells the truth."},
+      {t:"so", flag:false, why:"The deep water is the reason for what follows, so “so” is right."},
       " please keep children close. Picnics are welcome, ",
-      {t:"but", flag:false, why:"The ban on barbecues is a limit on picnics, so this is a real contrast."},
+      {t:"but", flag:false, why:"Picnics are fine, but barbecues aren’t. That’s a real contrast."},
       " barbecues are not."
     ]}
    ],
@@ -612,57 +612,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l4-x1", after:0, type:"mcq", q:"Which statement about cohesion and coherence is accurate?", options:[
-      {t:"A text with many links between sentences always makes sense", why:"The bus routes paragraph shows that a perfect chain can still have no point."},
-      {t:"Coherence means using as many transitions as you can in a text", why:"Transitions are one kind of cohesion. Coherence is the sense the reader builds."},
-      {t:"They are two words for the same thing", why:"They are related but different. A text can have one without the other."},
-      {t:"Cohesion is visible links; coherence is overall sense", ok:true, why:"That is the difference: one is in the text, the other in the reader’s head."}
+      {t:"A text with many links between sentences always makes sense", why:"In the paragraph about bus routes, every sentence links to the next, and the text still has no point."},
+      {t:"Coherence means using as many transitions as you can in a text", why:"Transitions are one kind of cohesion. Coherence is the sense that the reader builds."},
+      {t:"They are two words for the same thing", why:"The two are related, but they’re different. A text can have one without the other."},
+      {t:"Cohesion is visible links; coherence is overall sense", ok:true, why:"You can see cohesion in the text. Coherence happens in the reader’s head."}
     ]},
     {id:"w1u4-l4-x2", after:0, type:"sort", q:"Is each one mainly about **cohesion** (links in the words) or **coherence** (sense for the reader)?", buckets:["Cohesion","Coherence"], items:[
-      {t:"Repeating the key term “the form”", b:0, why:"A repeated word is a visible link."},
-      {t:"Using “this change” to point back", b:0, why:"A summary noun is a visible link."},
-      {t:"The text has one clear point", b:1, why:"A point is part of the sense the reader builds."},
-      {t:"No step is missing for a new reader", b:1, why:"Missing steps break the sense, even when the words link."},
-      {t:"A transition such as “but”", b:0, why:"Transitions are visible links."}
+      {t:"Repeating the key term “the form”", b:0, why:"When you repeat a word, readers can see the link."},
+      {t:"Using “this change” to point back", b:0, why:"“This change” is a summary noun, and readers can see that it points back."},
+      {t:"The text has one clear point", b:1, why:"Readers need a clear point to make sense of a text."},
+      {t:"No step is missing for a new reader", b:1, why:"If a step is missing, the text doesn’t make sense to the reader, even when the words link."},
+      {t:"A transition such as “but”", b:0, why:"Readers can see a transition in the text, so it’s a visible link."}
     ]},
     {id:"w1u4-l4-x3", after:1, type:"mcq", q:"A lease says “the tenant” in clause 1, “the renter” in clause 2 and “the occupant” in clause 3. What is the best fix?", options:[
-      {t:"Keep all three, because varied words read better", why:"In a lease, three words can suggest three different people."},
-      {t:"Use “the tenant” every time", ok:true, why:"Use one term for one person. Repeating the key term is a strong link, not a mistake."},
-      {t:"Replace them all with “they”", why:"Pronouns alone can become unclear in a long document."},
-      {t:"Use each word once in every clause", why:"That adds confusion instead of removing it."}
+      {t:"Keep all three, because varied words read better", why:"In a lease, three different words can sound like three different people."},
+      {t:"Use “the tenant” every time", ok:true, why:"Use one term for one person. When you repeat the key term, you make a strong link, so it isn’t a mistake."},
+      {t:"Replace them all with “they”", why:"In a long document, readers may not know who “they” are if there are only pronouns."},
+      {t:"Use each word once in every clause", why:"With all three words in every clause, the lease would be even more confusing."}
     ]},
     {id:"w1u4-l4-x4", after:2, type:"mcq", q:"“Dev asked Omar if his bike was fixed.” Dev means his own bike. Which rewrite removes the doubt?", options:[
-      {t:"“Dev asked Omar, ‘Is my bike fixed?’”", ok:true, why:"Quoting Dev makes it clear the bike is his."},
-      {t:"“Dev asked Omar if his own bike was fixed.”", why:"“His own” can still mean Dev or Omar."},
-      {t:"“Dev asked Omar if the bike was fixed.”", why:"Now we don’t know whose bike it is."},
-      {t:"“He asked him if his bike was fixed.”", why:"More pronouns make it less clear, not more."}
+      {t:"“Dev asked Omar, ‘Is my bike fixed?’”", ok:true, why:"With Dev’s own words in quotation marks, it’s clear that the bike is his."},
+      {t:"“Dev asked Omar if his own bike was fixed.”", why:"“His own” can still mean Dev’s or Omar’s."},
+      {t:"“Dev asked Omar if the bike was fixed.”", why:"Now the sentence doesn’t say whose bike it is."},
+      {t:"“He asked him if his bike was fixed.”", why:"Now there are even more pronouns, so the sentence is less clear."}
     ]},
     {id:"w1u4-l4-x5", after:2, type:"mcq", q:"“The council raised parking fees and shortened library hours. This angered many residents.” What is the best change?", options:[
-      {t:"Replace “This” with “It”", why:"“It” is no clearer than “this.”"},
-      {t:"Delete the second sentence about residents", why:"The reaction is useful information. It needs a clear pointer."},
-      {t:"Write “These two changes”", ok:true, why:"A summary noun says exactly what angered people. If only one change did, name that one instead."},
-      {t:"Add “However,” before “This”", why:"There is no contrast, and the pointer is still unclear."}
+      {t:"Replace “This” with “It”", why:"“It” is just as unclear as “this.”"},
+      {t:"Delete the second sentence about residents", why:"Readers should know how the residents reacted. The sentence only needs a clear pointer."},
+      {t:"Write “These two changes”", ok:true, why:"“These two changes” tells readers what angered people. If it was only one of the changes, name that one."},
+      {t:"Add “However,” before “This”", why:"There’s no contrast here, and “This” would still be unclear."}
     ]},
     {id:"w1u4-l4-x6", after:1, type:"mcq", q:"Ngozi writes instructions for a form. The Writing Lab’s Check marks “form” as repeated five times. What should she do?", options:[
-      {t:"Replace some with “application,” “document” and “paperwork”", why:"That is elegant variation: it can make readers think there are several papers."},
-      {t:"Delete every second sentence that contains it", why:"That removes information, not repetition."},
-      {t:"Replace them all with “it”", why:"Too many pronouns make pointers unclear."},
-      {t:"Keep “form,” because it is the key term", ok:true, why:"The mark is a guess. Repeating a key term keeps one clear thread."}
+      {t:"Replace some with “application,” “document” and “paperwork”", why:"This would be elegant variation. Readers might think there are several different papers."},
+      {t:"Delete every second sentence that contains it", why:"Ngozi would delete information that readers need, not just the repeated word."},
+      {t:"Replace them all with “it”", why:"With too many pronouns, readers don’t know what each “it” points to."},
+      {t:"Keep “form,” because it is the key term", ok:true, why:"The mark is only a guess. When you repeat a key term, readers can follow the text easily."}
     ]},
     {id:"w1u4-l4-x7", after:5, type:"mcq", q:"A new volunteer reads: “Sign in, then start on the usual tasks.” She doesn’t know where to sign in or what the tasks are. What is the problem?", options:[
-      {t:"The writer used too many transitions in one short sentence", why:"There is only one transition, and it is correct."},
-      {t:"Steps are missing for a new reader", ok:true, why:"The text links well, but a new reader can’t follow it. That is a coherence problem."},
-      {t:"The sentence is in the passive", why:"It is in the active. The problem is missing information."},
-      {t:"The pronouns are unclear", why:"There are no unclear pronouns. Two steps are missing."}
+      {t:"The writer used too many transitions in one short sentence", why:"The sentence has only one transition, “then,” and it’s correct."},
+      {t:"Steps are missing for a new reader", ok:true, why:"The words link well, but a new volunteer can’t follow the instructions. This is a problem with coherence."},
+      {t:"The sentence is in the passive", why:"The sentence is in the active. The problem is that information is missing."},
+      {t:"The pronouns are unclear", why:"The sentence has no unclear pronouns. The problem is that two steps are missing."}
     ]},
     {id:"w1u4-l4-x8", after:2, type:"spot", q:"Tap the pointers (*it*, *them*, *this*) that are **unclear**.", ask:"unclear", parts:[
       "Put the battery in the charger and plug ",
-      {t:"it", flag:true, why:"Does *it* mean the battery or the charger? Repeat the noun: “plug the charger in.”"},
+      {t:"it", flag:true, why:"We can’t tell if *it* means the battery or the charger. It’s better to repeat the noun: “plug the charger in.”"},
       " in. Charge the battery overnight before you use ",
-      {t:"it", flag:false, why:"Only the battery is used, and it is the noun just before, so “it” is clear."},
+      {t:"it", flag:false, why:"The noun just before is the battery, and only the battery is used, so “it” is clear."},
       " for the first time. If the new batteries don’t fit your old chargers, take ",
-      {t:"them", flag:true, why:"The batteries or the chargers? Say which."},
+      {t:"them", flag:true, why:"*Them* could mean the batteries or the chargers, so the writer should say which."},
       " back to the store. Batteries last about two years. ",
-      {t:"This", flag:true, why:"This what? Add a noun: “This lifespan” or “This two-year life.”"},
+      {t:"This", flag:true, why:"We can’t tell what *this* points to. Add a noun, such as “This lifespan” or “This two-year life.”"},
       " depends on how often you charge them."
     ]}
    ],
@@ -775,53 +775,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u4-l5-x1", after:0, type:"mcq", q:"Why does a paragraph that looks normal on paper often feel too long on a phone?", options:[
-      {t:"Phones always show letters much larger than printed pages do", why:"Text sizes are similar. The difference is the column width."},
-      {t:"People read more slowly on screens", why:"Reading speed isn’t the main reason. The shape of the block changes."},
-      {t:"Phones remove the paragraph breaks", why:"Breaks stay. The paragraph itself gets taller."},
-      {t:"The narrow column fits fewer words on each line", ok:true, why:"About half as many words per line means about twice as many lines."}
+      {t:"Phones always show letters much larger than printed pages do", why:"The letters are about the same size on both. The difference is the width of the column."},
+      {t:"People read more slowly on screens", why:"Reading speed isn’t the main reason. The paragraph looks longer because its shape changes."},
+      {t:"Phones remove the paragraph breaks", why:"Phones keep the paragraph breaks, but each paragraph gets taller."},
+      {t:"The narrow column fits fewer words on each line", ok:true, why:"If only about half as many words fit on a line, the paragraph has about twice as many lines."}
     ]},
     {id:"w1u4-l5-x2", after:1, type:"mcq", q:"What does the GOV.UK writing guide say about paragraph length?", options:[
-      {t:"Paragraphs should have at least five sentences", why:"Five is the maximum, not the minimum."},
-      {t:"Paragraphs should have no more than five sentences", ok:true, why:"That is the guide’s rule for its web pages."},
+      {t:"Paragraphs should have at least five sentences", why:"In the guide, five sentences are the maximum, not the minimum."},
+      {t:"Paragraphs should have no more than five sentences", ok:true, why:"This is the guide’s rule for its own web pages."},
       {t:"Every paragraph should be exactly one sentence", why:"The guide gives a maximum, not a fixed length."},
-      {t:"Paragraph length doesn’t matter on the web", why:"The guide sets a maximum because length matters."}
+      {t:"Paragraph length doesn’t matter on the web", why:"Length does matter on the web, so the guide sets a maximum."}
     ]},
     {id:"w1u4-l5-x3", after:1, type:"mcq", q:"In Jakob Nielsen’s 1997 study, what did most test users do with a new web page?", options:[
-      {t:"They read it word by word from the top", why:"Only 16% did that."},
-      {t:"They didn’t read it at all", why:"They scanned it, which is a kind of reading."},
-      {t:"They scanned it", ok:true, why:"In the study, 79% always scanned a new page."},
-      {t:"They printed it to read later", why:"The study didn’t report that."}
+      {t:"They read it word by word from the top", why:"Only 16% of the test users read word by word."},
+      {t:"They didn’t read it at all", why:"The test users scanned the page, and that’s a kind of reading."},
+      {t:"They scanned it", ok:true, why:"In the study, 79% of the test users always scanned a new page."},
+      {t:"They printed it to read later", why:"The study didn’t report that people printed pages."}
     ]},
     {id:"w1u4-l5-x4", after:2, type:"sort", q:"In an email, should each sentence **start a new paragraph** or **stay with the one before**?", buckets:["New paragraph","Stay together"], items:[
-      {t:"A move from the problem to your proposed solution", b:0, why:"A new job starts."},
-      {t:"An example of the point you just made", b:1, why:"Examples belong with their point."},
-      {t:"The reason for the request you just made", b:1, why:"Splitting would break the link between request and reason."},
+      {t:"A move from the problem to your proposed solution", b:0, why:"The solution is a new job, so it needs a new paragraph."},
+      {t:"An example of the point you just made", b:1, why:"An example should stay with the point it belongs to."},
+      {t:"The reason for the request you just made", b:1, why:"If you split them, the reader loses the link between the request and the reason."},
       {t:"A separate piece of news on a different topic", b:0, why:"A different topic needs its own paragraph."},
-      {t:"The time of the meeting you just announced", b:1, why:"It is a detail of the same point."}
+      {t:"The time of the meeting you just announced", b:1, why:"The time is a detail of the same point, the meeting."}
     ]},
     {id:"w1u4-l5-x5", after:2, type:"mcq", q:"Ana splits every sentence of a long email into its own paragraph, to make it easy to read on a phone. What is the most likely result?", options:[
-      {t:"The links between ideas get lost", ok:true, why:"Chopped text hides which sentences belong together."},
-      {t:"The email is as clear as it can be", why:"Short paragraphs help only when related sentences stay together."},
-      {t:"The email becomes shorter", why:"The words are the same; only the breaks change."},
-      {t:"Phones will join the short paragraphs back together", why:"Phones keep the breaks the writer chose."}
+      {t:"The links between ideas get lost", ok:true, why:"When every sentence stands alone, readers can’t see which ones belong together."},
+      {t:"The email is as clear as it can be", why:"Short paragraphs only help when related sentences stay together."},
+      {t:"The email becomes shorter", why:"Ana still has the same number of words. She only changed the breaks."},
+      {t:"Phones will join the short paragraphs back together", why:"Phones show the breaks where the writer put them."}
     ]},
     {id:"w1u4-l5-x6", after:5, type:"mcq", q:"In a story, Kofi writes: “Where were you?” asked Dee. “At the station,” her brother said. Both lines are in one paragraph. What is the usual fix?", options:[
-      {t:"Start a new paragraph when the brother speaks", ok:true, why:"In English fiction, each new speaker gets a new paragraph."},
-      {t:"Add a semicolon between the two lines", why:"Punctuation doesn’t replace the paragraph break for a new speaker."},
-      {t:"Leave it, because dialogue never needs breaks", why:"Breaks show the reader who is speaking."},
-      {t:"Put both lines in one sentence", why:"That makes it harder, not easier, to tell the speakers apart."}
+      {t:"Start a new paragraph when the brother speaks", ok:true, why:"In English fiction, you start a new paragraph for each new speaker."},
+      {t:"Add a semicolon between the two lines", why:"A semicolon doesn’t replace the paragraph break for a new speaker."},
+      {t:"Leave it, because dialogue never needs breaks", why:"Dialogue does need breaks, because they show the reader who’s speaking."},
+      {t:"Put both lines in one sentence", why:"In one sentence, it’s even harder to tell the speakers apart."}
     ]},
     {id:"w1u4-l5-x7", after:2, type:"mcq", q:"A paragraph says: “Bring a water bottle, a hat, sunscreen, a snack, and walking shoes.” It will be read on phones. What would help most?", options:[
-      {t:"Split it into five one-sentence paragraphs", why:"That chops the text without making the items easier to check."},
-      {t:"Add “furthermore” before each item", why:"Transitions don’t help a list of things to bring."},
-      {t:"Leave it as it is, because it is one sentence", why:"It works, but a list is easier to scan and check."},
-      {t:"Turn the items into a short list", ok:true, why:"Five items of the same kind read best as a list."}
+      {t:"Split it into five one-sentence paragraphs", why:"Five tiny paragraphs chop up the text, and the items aren’t easier to check."},
+      {t:"Add “furthermore” before each item", why:"Transitions don’t help readers with a list of things to bring."},
+      {t:"Leave it as it is, because it is one sentence", why:"The sentence works, but readers can scan and check a list more easily."},
+      {t:"Turn the items into a short list", ok:true, why:"The five items are of the same kind, so they’re easiest to read as a list."}
     ]},
     {id:"w1u4-l5-x8", after:5, type:"match", q:"Match each kind of writing to its usual paragraph habit.", pairs:[
-      ["A chat message","One message, one point","Chat readers expect very short turns."],
-      ["A work email","One to four sentences, with the request first","Email readers scan on many screen sizes."],
-      ["A printed report","Longer paragraphs, each with one job","Readers of print have a wider column and have chosen to read."],
-      ["A story with dialogue","A new paragraph for each new speaker","This shows who is talking."]
+      ["A chat message","One message, one point","People expect very short turns in a chat."],
+      ["A work email","One to four sentences, with the request first","People scan their email on screens of many sizes, so they need short paragraphs."],
+      ["A printed report","Longer paragraphs, each with one job","On paper, the column is wider, and readers have chosen to read."],
+      ["A story with dialogue","A new paragraph for each new speaker","New paragraphs show the reader who’s talking."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
@@ -842,76 +842,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"w1u4-cp01", lesson:"w1u4-l1", level:2, q:"A paragraph in a club email covers next month’s outing, then adds that the treasurer has a new phone number. What is the best fix?", options:[
-     {t:"Move the phone number to its own short paragraph", ok:true, why:"It is a different job, so it needs its own paragraph."},
-     {t:"Put the phone number first, because it is short", why:"That buries the outing, which is the paragraph’s job."},
-     {t:"Add “Furthermore,” before the phone number", why:"A transition can’t join two unrelated topics."},
-     {t:"Delete the phone number", why:"Members need it. It belongs in another paragraph."}
+     {t:"Move the phone number to its own short paragraph", ok:true, why:"The phone number has nothing to do with the outing, so it needs its own paragraph."},
+     {t:"Put the phone number first, because it is short", why:"The paragraph is about the outing, and now readers would find it only after the phone number."},
+     {t:"Add “Furthermore,” before the phone number", why:"The two topics have nothing to do with each other, and a transition can’t change that."},
+     {t:"Delete the phone number", why:"The members need the phone number, but it belongs in another paragraph."}
    ]},
    {id:"w1u4-cp02", lesson:"w1u4-l1", level:2, q:"Which is the strongest topic sentence for a paragraph asking staff to use the new expense form?", options:[
-     {t:"“This paragraph is about expenses.”", why:"It announces a subject and makes no point."},
-     {t:"“Expenses are an important part of every business.”", why:"It is too wide: it doesn’t say what the reader must do."},
-     {t:"“From July 1, please claim all expenses on the new online form.”", ok:true, why:"It names the subject and gives the point, a request with a date."},
-     {t:"“The old paper form, which many of you used for years, had four pages.”", why:"That is one detail, not the point."}
+     {t:"“This paragraph is about expenses.”", why:"This sentence announces a subject, but it doesn’t make a point."},
+     {t:"“Expenses are an important part of every business.”", why:"This sentence is too wide. It doesn’t say what the reader must do."},
+     {t:"“From July 1, please claim all expenses on the new online form.”", ok:true, why:"This sentence names the subject and makes the point, which is a request with a date."},
+     {t:"“The old paper form, which many of you used for years, had four pages.”", why:"The length of the old form is only one detail. It isn’t the point."}
    ]},
    {id:"w1u4-cp03", lesson:"w1u4-l1", level:1, q:"In practical writing such as emails and notices, where does the main point of a paragraph usually work best?", options:[
-     {t:"In the last sentence, as a conclusion", why:"Busy readers may never reach it."},
-     {t:"In the first sentence", ok:true, why:"Readers who scan read first sentences, so the point should be there."},
-     {t:"In the middle, surrounded by details", why:"It is easy to miss there."},
-     {t:"In a separate paragraph at the end", why:"Each paragraph needs its own point near the start."}
+     {t:"In the last sentence, as a conclusion", why:"Busy readers may never get to the last sentence."},
+     {t:"In the first sentence", ok:true, why:"Readers who scan look at the first sentences, so the point should be there."},
+     {t:"In the middle, surrounded by details", why:"Readers can easily miss a point in the middle."},
+     {t:"In a separate paragraph at the end", why:"Each paragraph needs its own point, near the start."}
    ]},
    {id:"w1u4-cp04", lesson:"w1u4-l2", level:2, q:"First sentence: “The school fair is on Saturday.” Which second sentence follows best?", options:[
-     {t:"“Games, food stalls and a band will be there.”", why:"It starts with new items, so the link comes late."},
-     {t:"“A band was booked by the parents’ group.”", why:"It starts with a new item, the band."},
-     {t:"“Ten in the morning is when the fair opens.”", why:"It starts with a new time."},
-     {t:"“It runs from 10 a.m. to 3 p.m. on the main field.”", ok:true, why:"It starts with “it” (the fair) and ends with the new details."}
+     {t:"“Games, food stalls and a band will be there.”", why:"This sentence starts with new items, so the link to the fair comes late."},
+     {t:"“A band was booked by the parents’ group.”", why:"This sentence starts with the band, which is new."},
+     {t:"“Ten in the morning is when the fair opens.”", why:"This sentence starts with a time that the reader doesn’t know yet."},
+     {t:"“It runs from 10 a.m. to 3 p.m. on the main field.”", ok:true, why:"This sentence starts with “it” (the fair) and ends with the new details."}
    ]},
    {id:"w1u4-cp05", lesson:"w1u4-l2", level:1, q:"What is a paragraph’s topic string?", options:[
-     {t:"The first words of each sentence, read in a list", ok:true, why:"The column shows what each sentence is “about.”"},
-     {t:"The list of transition words used in the paragraph", why:"Transitions are links, not the topic string."},
-     {t:"The last word of each sentence", why:"Endings carry new information. The string is about the starts."},
-     {t:"The paragraph’s title", why:"Paragraphs don’t have titles. The string is made of sentence starts."}
+     {t:"The first words of each sentence, read in a list", ok:true, why:"When you read these first words in a column, you see what each sentence is “about.”"},
+     {t:"The list of transition words used in the paragraph", why:"Transitions are links between sentences. They aren’t the topic string."},
+     {t:"The last word of each sentence", why:"New information goes at the end of a sentence. A topic string shows how the sentences start."},
+     {t:"The paragraph’s title", why:"Paragraphs don’t have titles. A topic string is made from the starts of the sentences."}
    ]},
    {id:"w1u4-cp06", lesson:"w1u4-l2", level:3, q:"A notice says: “The pool was rebuilt last year. A local company designed it.” The writer wants to keep the pool as the topic. Which change helps most?", options:[
-     {t:"“It was designed by a local company.”", ok:true, why:"The passive keeps the known thing (it, the pool) at the front."},
-     {t:"“A company that is local designed it.”", why:"It still starts with the new company."},
-     {t:"“However, a local company designed it.”", why:"There is no contrast, and the new company is still first."},
-     {t:"“Last year, a well-known local company designed it.”", why:"The time phrase is fine, but the new company is still the subject."}
+     {t:"“It was designed by a local company.”", ok:true, why:"In the passive, the sentence can start with “it” (the pool), which the reader already knows."},
+     {t:"“A company that is local designed it.”", why:"This sentence still starts with the company, which is new."},
+     {t:"“However, a local company designed it.”", why:"There’s no contrast here, and the new company still comes first."},
+     {t:"“Last year, a well-known local company designed it.”", why:"“Last year” is fine at the start, but the new company is still the subject."}
    ]},
    {id:"w1u4-cp07", lesson:"w1u4-l3", level:2, q:"“Prices rose this year. ____ sales stayed the same.” Which transition tells the truth?", options:[
-     {t:"Therefore,", why:"Rising prices don’t cause steady sales. This is a surprise."},
-     {t:"For example,", why:"Steady sales are not an example of rising prices."},
-     {t:"But", ok:true, why:"The second idea goes against what you might expect, so it is a contrast."},
-     {t:"Also,", why:"Also adds in the same direction, but this is a turn."}
+     {t:"Therefore,", why:"Sales don’t stay the same because prices rise. It’s a surprise, not a result."},
+     {t:"For example,", why:"Steady sales aren’t an example of rising prices."},
+     {t:"But", ok:true, why:"You might expect sales to fall when prices rise. They didn’t, so this is a contrast."},
+     {t:"Also,", why:"“Also” adds a point in the same direction, but the second sentence goes in a different one."}
    ]},
    {id:"w1u4-cp08", lesson:"w1u4-l3", level:2, q:"In a friendly email to neighbors, which version sounds most natural?", options:[
      {t:"“The hall is available. Nevertheless, it is expensive. Consequently, we propose the park.”", why:"Formal transitions sound stiff in a friendly email."},
-     {t:"“The hall is open that day, but it costs a lot. So we suggest the park.”", ok:true, why:"Everyday transitions suit everyday writing."},
-     {t:"“The hall is open that day. Moreover, it costs a lot. Furthermore, the park.”", why:"Moreover claims an extra point in the same direction, which is false here."},
-     {t:"“The hall is open that day. It costs a lot. The park.”", why:"With no transitions, the reader must guess the links."}
+     {t:"“The hall is open that day, but it costs a lot. So we suggest the park.”", ok:true, why:"In everyday writing, everyday words like “but” and “so” sound natural."},
+     {t:"“The hall is open that day. Moreover, it costs a lot. Furthermore, the park.”", why:"“Moreover” promises another point in the same direction, but the high cost isn’t one."},
+     {t:"“The hall is open that day. It costs a lot. The park.”", why:"Without transitions, the reader has to guess how the sentences are linked."}
    ]},
    {id:"w1u4-cp09", lesson:"w1u4-l4", level:2, q:"Instructions call one part “the filter,” “the cartridge” and “the insert.” What is the best advice?", options:[
-     {t:"Keep all three so the text doesn’t repeat itself", why:"Readers may think there are three parts."},
-     {t:"Use “it” for every mention after the first", why:"Too many pronouns become unclear in instructions."},
-     {t:"Add a picture and keep the three words", why:"A picture helps, but the words should still match."},
-     {t:"Choose one word and use it every time", ok:true, why:"One term for one thing keeps one clear thread."}
+     {t:"Keep all three so the text doesn’t repeat itself", why:"Readers may think the machine has three different parts."},
+     {t:"Use “it” for every mention after the first", why:"In instructions, too many pronouns make it unclear what you mean."},
+     {t:"Add a picture and keep the three words", why:"A picture helps, but readers still see three different words."},
+     {t:"Choose one word and use it every time", ok:true, why:"Readers can follow the text easily when one thing always has the same name."}
    ]},
    {id:"w1u4-cp10", lesson:"w1u4-l4", level:3, q:"Each sentence of a paragraph links to the one before, but readers say they can’t tell what it is for. What is missing?", options:[
-     {t:"More transitions, such as also and in addition", why:"The links are already there. More of them won’t add a point."},
-     {t:"A clear point that the sentences support", ok:true, why:"Cohesion without a point is a chain going nowhere."},
-     {t:"Longer sentences", why:"Length doesn’t give a paragraph a purpose."},
-     {t:"Pronouns instead of repeated nouns", why:"Pronouns are links too. The problem is the missing point."}
+     {t:"More transitions, such as also and in addition", why:"The sentences already have links. More of them won’t give the paragraph a point."},
+     {t:"A clear point that the sentences support", ok:true, why:"The sentences are linked, so there’s cohesion. But without a point, readers can’t see where the paragraph is going."},
+     {t:"Longer sentences", why:"A paragraph doesn’t get a purpose from longer sentences."},
+     {t:"Pronouns instead of repeated nouns", why:"Pronouns are links too, and this paragraph already has links. It doesn’t have a point."}
    ]},
    {id:"w1u4-cp11", lesson:"w1u4-l5", level:2, q:"Hana’s web page has paragraphs of eight to ten sentences. What does the GOV.UK guide suggest?", options:[
-     {t:"Nothing: long paragraphs are better for the web", why:"The guide sets a maximum because shorter is easier on screens."},
-     {t:"No more than five sentences per paragraph", ok:true, why:"That is the guide’s rule for GOV.UK pages."},
+     {t:"Nothing: long paragraphs are better for the web", why:"The guide sets a maximum, because shorter paragraphs are easier to read on screens."},
+     {t:"No more than five sentences per paragraph", ok:true, why:"This is the guide’s rule for pages on GOV.UK."},
      {t:"Exactly three sentences per paragraph", why:"The guide gives a maximum, not a fixed number."},
-     {t:"Turn every sentence into a bullet point", why:"Lists suit items of the same kind, not every sentence."}
+     {t:"Turn every sentence into a bullet point", why:"Lists are good for items of the same kind, not for every sentence."}
    ]},
    {id:"w1u4-cp12", lesson:"w1u4-l5", level:3, q:"A story paragraph has Lin’s question, her friend’s answer, and Lin’s reaction. How many paragraphs should it be, at least?", options:[
-     {t:"One, because it is one short scene", why:"Two speakers in one paragraph make it hard to tell who is talking."},
-     {t:"Two: Lin’s question, then the friend’s answer and Lin’s reaction", why:"Lin’s reaction goes with Lin, not with her friend."},
-     {t:"Three: Lin’s question, the friend’s answer, then Lin’s reaction", ok:true, why:"Each change of speaker starts a new paragraph."},
-     {t:"Six: one for each sentence", why:"A character’s actions and words can share a paragraph."}
+     {t:"One, because it is one short scene", why:"With two speakers in one paragraph, readers can’t easily tell who’s talking."},
+     {t:"Two: Lin’s question, then the friend’s answer and Lin’s reaction", why:"Lin’s reaction belongs to Lin, so it shouldn’t be in her friend’s paragraph."},
+     {t:"Three: Lin’s question, the friend’s answer, then Lin’s reaction", ok:true, why:"You start a new paragraph each time the speaker changes."},
+     {t:"Six: one for each sentence", why:"What a character does and what they say can be in the same paragraph."}
    ]}
   ],
   codex:[
@@ -999,218 +999,218 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"w1u4-q01", lesson:"w1u4-l1", level:1, q:"What does paragraph unity mean?", options:[
-     {t:"Every paragraph in a text is the same length", why:"Unity is about content, not length."},
-     {t:"Every sentence in the paragraph serves its one job", ok:true, why:"Each paragraph does one job."},
-     {t:"The paragraph uses a transition in every sentence", why:"Transitions are links, not unity."},
-     {t:"The paragraph ends with a summary", why:"A summary is optional. Unity is about one job."}
+     {t:"Every paragraph in a text is the same length", why:"Unity is about what the paragraph says, not how long it is."},
+     {t:"Every sentence in the paragraph serves its one job", ok:true, why:"A paragraph has unity when it does one job."},
+     {t:"The paragraph uses a transition in every sentence", why:"Transitions link sentences, but they don’t give a paragraph unity."},
+     {t:"The paragraph ends with a summary", why:"A paragraph doesn’t need a summary. It has unity when it does one job."}
    ]},
    {id:"w1u4-q02", lesson:"w1u4-l1", level:1, q:"Which opening only announces a subject, without making a point?", options:[
-     {t:"“I’m writing about the parking situation.”", ok:true, why:"It names a subject but says nothing about it."},
-     {t:"“Visitors keep parking in residents’ spaces.”", why:"This makes a point about parking."},
-     {t:"“Please park only in the marked visitor bays.”", why:"This is a clear request."},
-     {t:"“The parking lot will be repainted on Monday.”", why:"This gives news about parking."}
+     {t:"“I’m writing about the parking situation.”", ok:true, why:"This opening names the parking situation, but it doesn’t say anything about it."},
+     {t:"“Visitors keep parking in residents’ spaces.”", why:"This opening makes a point about parking: visitors use the wrong spaces."},
+     {t:"“Please park only in the marked visitor bays.”", why:"This opening makes a clear request to visitors."},
+     {t:"“The parking lot will be repainted on Monday.”", why:"This opening gives readers news about the parking lot."}
    ]},
    {id:"w1u4-q03", lesson:"w1u4-l1", level:2, q:"Kenji’s email asks his manager for two days off. The request is in the last sentence of the first paragraph, after four sentences of background. What is the best change?", options:[
-     {t:"Add more background so the request feels fair", why:"More background pushes the request even further down."},
-     {t:"Put the request in a P.S. at the end of the email", why:"A P.S. is easy to miss."},
+     {t:"Add more background so the request feels fair", why:"If Kenji adds more background, his request moves even further down."},
+     {t:"Put the request in a P.S. at the end of the email", why:"Many readers miss a P.S., so it’s a bad place for a request."},
      {t:"Leave it, because a request should come last", why:"In practical writing, the point usually goes first."},
-     {t:"Put the request first, then the reasons", ok:true, why:"Point first: the manager sees the request at once, then the reasons."}
+     {t:"Put the request first, then the reasons", ok:true, why:"The manager sees the request at once and then reads the reasons."}
    ]},
    {id:"w1u4-q04", lesson:"w1u4-l1", level:2, q:"Which job description shows that a paragraph probably needs splitting?", options:[
-     {t:"“The new schedule: who works when”", why:"That is one job."},
-     {t:"“The trip: what to bring and when to arrive”", why:"What to bring and when to arrive are both parts of one job: getting ready for the trip."},
-     {t:"“The repairs, and also the summer party”", ok:true, why:"Two unrelated topics joined by “and also” means two paragraphs."},
-     {t:"“Why the fee is going up”", why:"That is one job."}
+     {t:"“The new schedule: who works when”", why:"A schedule that shows who works when is one job."},
+     {t:"“The trip: what to bring and when to arrive”", why:"What to bring and when to arrive are parts of one job: getting ready for the trip."},
+     {t:"“The repairs, and also the summer party”", ok:true, why:"The repairs and the party have nothing to do with each other. When you need “and also” to join two topics, you need two paragraphs."},
+     {t:"“Why the fee is going up”", why:"Explaining why the fee is going up is one job."}
    ]},
    {id:"w1u4-q05", lesson:"w1u4-l1", level:2, q:"Sofia writes a personal essay. One paragraph describes a market at dawn and lets the reader feel her homesickness without naming it. A classmate says the paragraph is wrong because it has no topic sentence. What is fair to say?", options:[
-     {t:"The classmate is right: every paragraph in every text needs a topic sentence first", why:"That rule of thumb fits practical writing, not every kind of text."},
-     {t:"In a personal essay, a paragraph can show its point without stating it", ok:true, why:"Stories and essays may let the point arrive late, or stay unstated, on purpose."},
-     {t:"Personal essays should not use paragraphs at all", why:"They use paragraphs to mark steps in the story or the thinking."},
-     {t:"She should add “This paragraph is about homesickness.”", why:"That announcement would flatten the scene."}
+     {t:"The classmate is right: every paragraph in every text needs a topic sentence first", why:"The classmate knows a rule of thumb for practical writing. It doesn’t fit every kind of text."},
+     {t:"In a personal essay, a paragraph can show its point without stating it", ok:true, why:"In stories and essays, writers may leave the point until late or never state it, and they do this on purpose."},
+     {t:"Personal essays should not use paragraphs at all", why:"Personal essays do have paragraphs. They mark steps in the story or in the writer’s thinking."},
+     {t:"She should add “This paragraph is about homesickness.”", why:"With this announcement, the scene would lose its feeling."}
    ]},
    {id:"w1u4-q06", lesson:"w1u4-l1", level:1, q:"What do supporting sentences do?", options:[
-     {t:"They back up the topic sentence with details", ok:true, why:"They support the point."},
-     {t:"They introduce a second topic for the reader", why:"A second topic needs a second paragraph."},
-     {t:"They repeat the topic sentence in other words", why:"Repeating adds nothing new."},
-     {t:"They link to the next paragraph only", why:"That is one possible job of a last sentence, not of support."}
+     {t:"They back up the topic sentence with details", ok:true, why:"Supporting sentences give details that back up the main point."},
+     {t:"They introduce a second topic for the reader", why:"If you have a second topic, you need a second paragraph."},
+     {t:"They repeat the topic sentence in other words", why:"If you only repeat the topic sentence, you don’t add anything new."},
+     {t:"They link to the next paragraph only", why:"The last sentence of a paragraph sometimes does this, but it isn’t what supporting sentences are for."}
    ]},
    {id:"w1u4-q07", lesson:"w1u4-l1", level:3, q:"Read only the first sentence of each paragraph of a report: “Our team met in May.” “There were several items.” “Some members spoke.” What does this tell you?", options:[
-     {t:"The report is well organized, because each paragraph starts calmly", why:"Calm openings that carry no point don’t help a busy reader."},
-     {t:"The first sentences make no points", ok:true, why:"The first-sentences test shows the points are hidden later, or missing."},
-     {t:"The paragraphs are too short", why:"The test is about points, not length."},
-     {t:"The report needs more transitions", why:"Transitions won’t fix openings that make no point."}
+     {t:"The report is well organized, because each paragraph starts calmly", why:"These openings may be calm, but they carry no point, so they don’t help a busy reader."},
+     {t:"The first sentences make no points", ok:true, why:"This is the first-sentences test. It shows that the points come later or are missing."},
+     {t:"The paragraphs are too short", why:"The test shows whether the paragraphs have clear points, not how long they are."},
+     {t:"The report needs more transitions", why:"These openings make no point, and transitions won’t change that."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"w1u4-q08", lesson:"w1u4-l2", level:1, q:"In a smooth paragraph, where does new information usually go in a sentence?", options:[
-     {t:"At the start", why:"The start usually links back with known information."},
-     {t:"In the middle, in parentheses", why:"Parentheses hide information rather than stress it."},
-     {t:"Toward the end", ok:true, why:"Put old information first and new information last. Readers expect news at the end."},
-     {t:"It doesn’t matter", why:"The order affects how easily a reader follows."}
+     {t:"At the start", why:"The start of a sentence usually links back to something the reader knows."},
+     {t:"In the middle, in parentheses", why:"Parentheses hide information, so they’re a bad place for news."},
+     {t:"Toward the end", ok:true, why:"Put old information first and new information last, because readers expect news at the end."},
+     {t:"It doesn’t matter", why:"It does matter, because the order can make a text easier or harder to follow."}
    ]},
    {id:"w1u4-q09", lesson:"w1u4-l2", level:1, q:"Which counts as old information for the reader?", options:[
-     {t:"Something you just mentioned in the last sentence", ok:true, why:"The reader already has it in mind."},
-     {t:"A number the reader hasn’t seen yet", why:"That is new."},
-     {t:"A name mentioned for the first time", why:"That is new."},
-     {t:"A detail from a different email last month", why:"The reader may not remember it, so treat it as new."}
+     {t:"Something you just mentioned in the last sentence", ok:true, why:"You’ve just mentioned it, so the reader still has it in mind."},
+     {t:"A number the reader hasn’t seen yet", why:"If the reader hasn’t seen the number yet, it’s new."},
+     {t:"A name mentioned for the first time", why:"The reader has never seen this name in the text before, so it’s new."},
+     {t:"A detail from a different email last month", why:"The reader may not remember it after a month, so treat it as new."}
    ]},
    {id:"w1u4-q10", lesson:"w1u4-l2", level:2, q:"First sentence: “Our office is moving to Hill Street.” Which second sentence follows most smoothly?", options:[
-     {t:"“Twenty minutes from the station is how far it is.”", why:"It starts with a new distance."},
-     {t:"“A bigger kitchen and a quiet room are part of the plan.”", why:"It starts with new rooms, so the link to the office comes late."},
-     {t:"“Two floors and a roof garden are what the building has.”", why:"It starts with new details, so the link to the office comes at the very end."},
-     {t:"“The new office has a bigger kitchen and a quiet room.”", ok:true, why:"It starts with the office (known) and ends with the new details."}
+     {t:"“Twenty minutes from the station is how far it is.”", why:"This sentence starts with a distance that the reader doesn’t know yet."},
+     {t:"“A bigger kitchen and a quiet room are part of the plan.”", why:"This sentence starts with the new rooms, so the link to the office comes late."},
+     {t:"“Two floors and a roof garden are what the building has.”", why:"This sentence starts with new details, and the link to the office comes at the very end."},
+     {t:"“The new office has a bigger kitchen and a quiet room.”", ok:true, why:"The reader already knows about the office. The sentence starts with it and ends with the new details."}
    ]},
    {id:"w1u4-q11", lesson:"w1u4-l2", level:2, q:"Which short paragraph uses the same-start pattern?", options:[
-     {t:"“The scarf is wool. It is hand-knitted. It comes in four colors.”", ok:true, why:"Each sentence starts with the scarf (it)."},
-     {t:"“Mix the flour. When it is mixed, add water. Once the water is in, knead.”", why:"That is a chain: each new thing starts the next sentence."},
-     {t:"“The scarf is wool. Four colors are offered. Hand-knitting takes time.”", why:"That jumps to a new start in each sentence."},
-     {t:"“Wool is warm. Warmth helps in winter. Winter is long here.”", why:"That is a chain, and it drifts."}
+     {t:"“The scarf is wool. It is hand-knitted. It comes in four colors.”", ok:true, why:"Each sentence starts with the scarf (“the scarf” or “it”)."},
+     {t:"“Mix the flour. When it is mixed, add water. Once the water is in, knead.”", why:"This is a chain, because each new thing starts the next sentence."},
+     {t:"“The scarf is wool. Four colors are offered. Hand-knitting takes time.”", why:"Here each sentence jumps to a new start."},
+     {t:"“Wool is warm. Warmth helps in winter. Winter is long here.”", why:"This is a chain, and it drifts away from the wool."}
    ]},
    {id:"w1u4-q12", lesson:"w1u4-l2", level:2, q:"When is the passive a good choice in a paragraph?", options:[
-     {t:"Always, because it sounds more formal and polite", why:"Formal isn’t the goal. Most sentences are clearer in the active."},
+     {t:"Always, because it sounds more formal and polite", why:"You don’t need to sound formal, and most sentences are clearer in the active."},
      {t:"Never, because the passive is a grammar mistake", why:"The passive is correct grammar and has real uses."},
-     {t:"When it keeps the known thing first", ok:true, why:"For example: “The bridge was repaired. It was designed in 1931…”"},
-     {t:"Only in the first sentence of a paragraph", why:"Its position in the paragraph isn’t the point."}
+     {t:"When it keeps the known thing first", ok:true, why:"Here’s an example: “The bridge was repaired. It was designed in 1931…”"},
+     {t:"Only in the first sentence of a paragraph", why:"The passive can be useful anywhere in a paragraph, not only at the start."}
    ]},
    {id:"w1u4-q13", lesson:"w1u4-l2", level:3, q:"A topic string reads: “The workshop · Three experts · Lunch · Certificates · Parking.” What does it suggest?", options:[
-     {t:"Most sentences start with something new", ok:true, why:"A jumping string usually means a bumpy paragraph."},
-     {t:"The paragraph is a smooth chain, one link after another", why:"In a chain, each start repeats something from the sentence before."},
-     {t:"The paragraph uses too many pronouns", why:"There are no pronouns in the string."},
-     {t:"The paragraph is too short", why:"The string shows the starts, not the length."}
+     {t:"Most sentences start with something new", ok:true, why:"When the topic string jumps like this, the paragraph is usually bumpy."},
+     {t:"The paragraph is a smooth chain, one link after another", why:"In a chain, each sentence starts with something from the sentence before."},
+     {t:"The paragraph uses too many pronouns", why:"There isn’t a single pronoun in this string."},
+     {t:"The paragraph is too short", why:"A topic string shows how the sentences start, not how long the paragraph is."}
    ]},
    {id:"w1u4-q14", lesson:"w1u4-l2", level:2, q:"Which sentence uses *this* plus a noun to sum up what came before?", options:[
-     {t:"“This was a surprise to everyone.”", why:"“This” alone doesn’t say what it points to."},
-     {t:"“It was a surprise to everyone.”", why:"“It” is a pronoun with no noun to sum up the idea."},
-     {t:"“Everyone was surprised.”", why:"There is no pointer back."},
-     {t:"“This delay surprised everyone.”", ok:true, why:"“This delay” sums up what came before."}
+     {t:"“This was a surprise to everyone.”", why:"“This” stands alone here, so we don’t know what it points to."},
+     {t:"“It was a surprise to everyone.”", why:"This sentence uses “it,” not *this* plus a noun, so nothing sums up the idea."},
+     {t:"“Everyone was surprised.”", why:"This sentence has no word that points back."},
+     {t:"“This delay surprised everyone.”", ok:true, why:"“This delay” gives a name to what came before."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"w1u4-q15", lesson:"w1u4-l3", level:1, q:"What should you decide before you choose a transition?", options:[
-     {t:"How formal you want to sound", why:"Register matters, but the relationship comes first."},
-     {t:"The relationship between the two ideas", ok:true, why:"Name the relationship, then pick a word from that group."},
-     {t:"Which transition you haven’t used yet", why:"Variety isn’t the goal. Accuracy is."},
-     {t:"How long the next sentence is", why:"Length doesn’t decide the link."}
+     {t:"How formal you want to sound", why:"It matters how formal your text is, but the relationship between the ideas comes first."},
+     {t:"The relationship between the two ideas", ok:true, why:"First name the relationship, and then pick a word from that group."},
+     {t:"Which transition you haven’t used yet", why:"You don’t need variety here. You need a transition that says the right thing."},
+     {t:"How long the next sentence is", why:"The length of a sentence doesn’t tell you which link you need."}
    ]},
    {id:"w1u4-q16", lesson:"w1u4-l3", level:1, q:"Which transition shows a result?", options:[
-     {t:"for example", why:"That introduces an example."},
-     {t:"but", why:"That shows a contrast."},
-     {t:"also", why:"That adds in the same direction."},
+     {t:"for example", why:"“For example” introduces an example."},
+     {t:"but", why:"“But” shows a contrast."},
+     {t:"also", why:"“Also” adds a point in the same direction."},
      {t:"so", ok:true, why:"*So* introduces a result."}
    ]},
    {id:"w1u4-q17", lesson:"w1u4-l3", level:2, q:"“The course is free. Furthermore, places are limited.” What is wrong?", options:[
-     {t:"Furthermore adds a plus, but this is a limit", ok:true, why:"The relationship is contrast, so but or however tells the truth."},
-     {t:"Furthermore is too informal for an announcement", why:"It is formal, and it names the wrong relationship."},
-     {t:"Nothing is wrong", why:"Limited places don’t add to the free course; they limit it."},
-     {t:"The two sentences should be joined into one long sentence with no transition at all", why:"Joining them without a link still hides the contrast."}
+     {t:"Furthermore adds a plus, but this is a limit", ok:true, why:"It’s good that the course is free, but there aren’t many places. That’s a contrast, so “but” or “however” would fit."},
+     {t:"Furthermore is too informal for an announcement", why:"“Furthermore” is a formal word. The problem is that it names the wrong relationship."},
+     {t:"Nothing is wrong", why:"The limited places aren’t one more good thing about the course. They limit it."},
+     {t:"The two sentences should be joined into one long sentence with no transition at all", why:"If you join the sentences without a link, readers still can’t see the contrast."}
    ]},
    {id:"w1u4-q18", lesson:"w1u4-l3", level:2, q:"Which version suits a friendly message to a coworker?", options:[
-     {t:"“The printer is fixed. Consequently, you may print. Nevertheless, it is slow.”", why:"Formal transitions sound stiff here."},
-     {t:"“The printer is fixed, so you can print again. But it’s still slow.”", ok:true, why:"Everyday transitions suit everyday writing."},
-     {t:"“The printer is fixed. Moreover, it is slow.”", why:"Moreover claims more of the same, but slow is a drawback."},
-     {t:"“The printer is fixed. It is slow. You can print.”", why:"With no links, the reader must guess."}
+     {t:"“The printer is fixed. Consequently, you may print. Nevertheless, it is slow.”", why:"These formal transitions sound stiff in a friendly message."},
+     {t:"“The printer is fixed, so you can print again. But it’s still slow.”", ok:true, why:"“So,” “but” and “still” are everyday words, and they fit a message to a coworker."},
+     {t:"“The printer is fixed. Moreover, it is slow.”", why:"“Moreover” promises more of the same, but it’s bad news that the printer is slow."},
+     {t:"“The printer is fixed. It is slow. You can print.”", why:"Without links, the reader has to guess how the sentences belong together."}
    ]},
    {id:"w1u4-q19", lesson:"w1u4-l3", level:1, q:"Which statement about starting a sentence with “But” is accurate?", options:[
-     {t:"It is a grammar error in all writing", why:"It is a school rule, not a grammar rule."},
-     {t:"It must always be followed by a comma, like however", why:"But at the start doesn’t need a comma."},
+     {t:"It is a grammar error in all writing", why:"Many people learn this rule at school, but it isn’t a rule of grammar."},
+     {t:"It must always be followed by a comma, like however", why:"You don’t need a comma after “but” at the start of a sentence."},
      {t:"It is accepted, and it can make a clear turn", ok:true, why:"Writers have done it for centuries."},
-     {t:"It is allowed only in fiction", why:"It works in many kinds of writing."}
+     {t:"It is allowed only in fiction", why:"You can start with “but” in many kinds of writing, not only in fiction."}
    ]},
    {id:"w1u4-q20", lesson:"w1u4-l3", level:2, q:"You remove “In addition” from a sentence, and the link is still clear. What does the delete test say?", options:[
-     {t:"Put it back to be safe", why:"If the link is clear without it, it adds nothing."},
-     {t:"Leave it out", ok:true, why:"A transition that adds nothing is better gone."},
-     {t:"Replace it with “Moreover”", why:"That swaps one unneeded word for another."},
-     {t:"Add it to the next sentence instead", why:"Moving it doesn’t make it needed."}
+     {t:"Put it back to be safe", why:"The link is clear without “In addition,” so the words add nothing."},
+     {t:"Leave it out", ok:true, why:"If a transition adds nothing, the text is better without it."},
+     {t:"Replace it with “Moreover”", why:"The sentence doesn’t need “In addition,” so it doesn’t need “Moreover” either."},
+     {t:"Add it to the next sentence instead", why:"The next sentence doesn’t need it just because you removed it here."}
    ]},
    {id:"w1u4-q21", lesson:"w1u4-l3", level:3, q:"Paragraph 1 of a story ends with Malik leaving work late. Paragraph 2 is about him arriving home to find a party. Which first sentence for paragraph 2 links best?", options:[
-     {t:"“Furthermore, Malik’s friends had planned a big surprise party for him at home.”", why:"Furthermore adds a point; it doesn’t move the story in time."},
-     {t:"“However, there was a party.”", why:"It doesn’t show when or where, and the contrast is unclear."},
-     {t:"“Paragraph 2 is about the party.”", why:"Stories don’t announce paragraphs."},
-     {t:"“When he opened his door, the lights came on.”", ok:true, why:"A time phrase links back to his journey and moves the story forward."}
+     {t:"“Furthermore, Malik’s friends had planned a big surprise party for him at home.”", why:"“Furthermore” adds a point, but it doesn’t move the story forward in time."},
+     {t:"“However, there was a party.”", why:"This sentence doesn’t say when or where, and the contrast is unclear."},
+     {t:"“Paragraph 2 is about the party.”", why:"A story doesn’t announce what its paragraphs are about."},
+     {t:"“When he opened his door, the lights came on.”", ok:true, why:"“When he opened his door” links back to his way home and moves the story forward."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"w1u4-q22", lesson:"w1u4-l4", level:1, q:"What is cohesion?", options:[
-     {t:"The links you can see between sentences", ok:true, why:"Cohesion is in the words on the page."},
-     {t:"The sense the reader makes of the whole text", why:"That is coherence."},
-     {t:"Writing with no repeated words", why:"Repeated key words are a strong kind of cohesion."},
-     {t:"A paragraph with exactly one sentence", why:"That is a one-sentence paragraph."}
+     {t:"The links you can see between sentences", ok:true, why:"Cohesion is in the words on the page, so you can see it."},
+     {t:"The sense the reader makes of the whole text", why:"The sense that the reader makes of the whole text is called coherence."},
+     {t:"Writing with no repeated words", why:"Repeated key words are a strong kind of cohesion, so you don’t have to avoid them."},
+     {t:"A paragraph with exactly one sentence", why:"A paragraph like this is called a one-sentence paragraph."}
    ]},
    {id:"w1u4-q23", lesson:"w1u4-l4", level:1, q:"What is elegant variation?", options:[
-     {t:"Changing sentence length for rhythm", why:"That is sentence variety."},
-     {t:"Using formal transitions such as moreover in a report", why:"That is about register."},
-     {t:"Using new words for one thing, to avoid repeats", ok:true, why:"It can make readers think you mean different things."},
-     {t:"Choosing a stylish typeface", why:"That is design, not wording."}
+     {t:"Changing sentence length for rhythm", why:"Changing the length of your sentences is called sentence variety."},
+     {t:"Using formal transitions such as moreover in a report", why:"Formal words like “moreover” are a question of register."},
+     {t:"Using new words for one thing, to avoid repeats", ok:true, why:"Readers may think you mean different things when you use different words."},
+     {t:"Choosing a stylish typeface", why:"The typeface is part of the design. Elegant variation is about words."}
    ]},
    {id:"w1u4-q24", lesson:"w1u4-l4", level:2, q:"“Put the cup on the tray and carry it to the table.” What is the problem, and the fix?", options:[
-     {t:"No problem: “it” must mean the tray", why:"It could mean the cup or the tray."},
-     {t:"Replace “it” with “them”", why:"That changes the meaning to both."},
-     {t:"Add “then” before “carry”", why:"The pointer is still unclear."},
-     {t:"“It” is unclear, so write “carry the tray”", ok:true, why:"Repeating the noun removes the doubt."}
+     {t:"No problem: “it” must mean the tray", why:"We can’t be sure, because “it” could mean the cup or the tray."},
+     {t:"Replace “it” with “them”", why:"“Them” changes the meaning, because now you carry both things."},
+     {t:"Add “then” before “carry”", why:"Even with “then,” we don’t know what “it” points to."},
+     {t:"“It” is unclear, so write “carry the tray”", ok:true, why:"If you repeat the noun, everybody knows what to carry."}
    ]},
    {id:"w1u4-q25", lesson:"w1u4-l4", level:2, q:"A policy uses “staff,” “employees,” “workers” and “team members” for the same group. What is the best advice?", options:[
-     {t:"Choose one term and use it every time", ok:true, why:"Use one term for one thing. In a policy, a new word can suggest a new group."},
-     {t:"Keep all four so it doesn’t sound repetitive", why:"Readers may think the rules differ for each group."},
+     {t:"Choose one term and use it every time", ok:true, why:"Use one term for one thing. In a policy, a new word can sound like a new group."},
+     {t:"Keep all four so it doesn’t sound repetitive", why:"Readers may think that each group has different rules."},
      {t:"Use “they” after the first mention", why:"In a long policy, “they” can point to the wrong group."},
-     {t:"Use a different term in each section", why:"That makes the problem worse."}
+     {t:"Use a different term in each section", why:"With a different term in each section, readers would be even more confused."}
    ]},
    {id:"w1u4-q26", lesson:"w1u4-l4", level:2, q:"The Writing Lab marks “booking” as repeated four times in your paragraph about how to book a room. What should you do?", options:[
-     {t:"Change three of them to reservation, slot and appointment", why:"That is elegant variation, which can confuse readers."},
-     {t:"Delete the paragraph and start again", why:"The repeats are not a problem if booking is the key term."},
-     {t:"Keep them, because booking is the key term", ok:true, why:"The mark is a guess. Key terms should repeat."},
-     {t:"Turn off the check", why:"The check is useful for accidental repeats. Just judge each mark."}
+     {t:"Change three of them to reservation, slot and appointment", why:"This would be elegant variation, and it can confuse readers."},
+     {t:"Delete the paragraph and start again", why:"The paragraph is fine. “Booking” is its key term, so it may be repeated."},
+     {t:"Keep them, because booking is the key term", ok:true, why:"The mark is only a guess, and it’s good to repeat a key term."},
+     {t:"Turn off the check", why:"The check helps you find words you’ve repeated by accident. You just have to judge each mark."}
    ]},
    {id:"w1u4-q27", lesson:"w1u4-l4", level:3, q:"Instructions say: “Log in, then do the usual setup.” A new user is stuck. Which question about coherence does this fail?", options:[
-     {t:"Does each paragraph have one job?", why:"It has one job. The problem is a gap."},
-     {t:"Are the transitions correct?", why:"“Then” is correct."},
-     {t:"Is a step missing for a new reader?", ok:true, why:"“The usual setup” assumes knowledge the reader doesn’t have."},
-     {t:"Is the paragraph short enough?", why:"It is short. Shortness caused the gap."}
+     {t:"Does each paragraph have one job?", why:"The instructions do have one job. The problem is that something is missing."},
+     {t:"Are the transitions correct?", why:"There’s only one transition, “then,” and it’s correct."},
+     {t:"Is a step missing for a new reader?", ok:true, why:"A new user doesn’t know what “the usual setup” is."},
+     {t:"Is the paragraph short enough?", why:"The text is short enough. In fact, it’s so short that information is missing."}
    ]},
    {id:"w1u4-q28", lesson:"w1u4-l4", level:2, q:"What is a paraphrase test?", options:[
-     {t:"Checking your spelling with a tool", why:"That is proofreading."},
-     {t:"Asking a reader to tell back what it says", ok:true, why:"If their version differs from what you meant, the text needs work."},
-     {t:"Rewriting someone else’s text in your words", why:"That is paraphrasing, not testing your own text."},
-     {t:"Counting the words in each paragraph", why:"Length isn’t meaning."}
+     {t:"Checking your spelling with a tool", why:"Checking your spelling is part of proofreading."},
+     {t:"Asking a reader to tell back what it says", ok:true, why:"If the reader tells you something different from what you meant, the text needs work."},
+     {t:"Rewriting someone else’s text in your words", why:"This is called paraphrasing, and it doesn’t test your own text."},
+     {t:"Counting the words in each paragraph", why:"The number of words doesn’t show whether readers understand your meaning."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"w1u4-q29", lesson:"w1u4-l5", level:1, q:"What is a wall of text?", options:[
-     {t:"A long block of text with no breaks", ok:true, why:"It is hard to scan, especially on a phone."},
-     {t:"A text written in capital letters", why:"That is shouting, not a wall of text."},
-     {t:"A notice on a wall", why:"The phrase is about how text looks, not where it is."},
-     {t:"A list with many items", why:"Lists break text up."}
+     {t:"A long block of text with no breaks", ok:true, why:"A block like this is hard to scan, especially on a phone."},
+     {t:"A text written in capital letters", why:"Many people see capital letters as shouting, but a wall of text is something else."},
+     {t:"A notice on a wall", why:"The phrase describes how a text looks, not where it hangs."},
+     {t:"A list with many items", why:"A list breaks up the text, so it’s the opposite of a wall."}
    ]},
    {id:"w1u4-q30", lesson:"w1u4-l5", level:2, q:"Which statement about reading online is best supported by Nielsen’s 1997 study?", options:[
-     {t:"Most people don’t read web pages at all", why:"They scanned, which is a kind of reading."},
-     {t:"Most people read every word of a new page", why:"Only 16% read word by word."},
-     {t:"Most people scan a new page first", ok:true, why:"In Nielsen’s study, 79% of test users always scanned."},
+     {t:"Most people don’t read web pages at all", why:"Most people scanned the pages, and that’s a kind of reading."},
+     {t:"Most people read every word of a new page", why:"Only 16% of the test users read word by word."},
+     {t:"Most people scan a new page first", ok:true, why:"In Nielsen’s study, 79% of the test users always scanned a new page."},
      {t:"People read faster on paper than on screens", why:"The study didn’t measure that."}
    ]},
    {id:"w1u4-q31", lesson:"w1u4-l5", level:2, q:"Yusuf’s web page has one paragraph of 12 sentences about a festival: dates, tickets, food, transport and rules. What is the best first step?", options:[
-     {t:"Shorten every sentence to five words", why:"Short sentences don’t fix one paragraph doing five jobs."},
-     {t:"Add more transitions", why:"Transitions don’t split jobs."},
+     {t:"Shorten every sentence to five words", why:"The paragraph has five jobs, and short sentences don’t change that."},
+     {t:"Add more transitions", why:"Even with more transitions, the paragraph would still have five jobs."},
      {t:"Make the text smaller so it fits", why:"Smaller text is harder to read."},
-     {t:"Split it into one-job paragraphs", ok:true, why:"Five jobs means five paragraphs, or a few paragraphs and a list."}
+     {t:"Split it into one-job paragraphs", ok:true, why:"The paragraph has five jobs, so Yusuf needs five paragraphs, or a few paragraphs and a list."}
    ]},
    {id:"w1u4-q32", lesson:"w1u4-l5", level:2, q:"When does a one-sentence paragraph work well?", options:[
-     {t:"For every sentence in an email", why:"Then the email reads like a list and loses its links."},
-     {t:"Once or twice, for a key fact or a strong turn", ok:true, why:"Used rarely, a one-sentence paragraph stands out."},
-     {t:"Never: a paragraph needs three sentences", why:"That is a school rule of thumb."},
-     {t:"Only at the start of a story", why:"It can work anywhere, if used on purpose."}
+     {t:"For every sentence in an email", why:"The email would read like a list, and readers wouldn’t see the links between the sentences."},
+     {t:"Once or twice, for a key fact or a strong turn", ok:true, why:"If you don’t use them often, one-sentence paragraphs stand out."},
+     {t:"Never: a paragraph needs three sentences", why:"Many people learn this at school, but it’s only a rule of thumb."},
+     {t:"Only at the start of a story", why:"A one-sentence paragraph can work anywhere if you use it on purpose."}
    ]},
    {id:"w1u4-q33", lesson:"w1u4-l5", level:2, q:"In a story, a character speaks and then picks up her bag. Where does the action go?", options:[
-     {t:"In a new paragraph after her words", why:"A character’s action usually stays with her words."},
-     {t:"In the same paragraph as her words", ok:true, why:"A new paragraph starts when a different character speaks."},
-     {t:"In a footnote", why:"Stories don’t use footnotes for action."},
-     {t:"At the start of the next speaker’s paragraph", why:"That would join two characters in one paragraph."}
+     {t:"In a new paragraph after her words", why:"What a character does usually stays with what she says."},
+     {t:"In the same paragraph as her words", ok:true, why:"It’s still the same character. You start a new paragraph when a different character speaks."},
+     {t:"In a footnote", why:"Stories don’t put a character’s actions in footnotes."},
+     {t:"At the start of the next speaker’s paragraph", why:"Then you’d have two characters in one paragraph."}
    ]},
    {id:"w1u4-q34", lesson:"w1u4-l5", level:1, q:"Why can paragraphs on paper be longer than paragraphs for a phone?", options:[
-     {t:"Paper is more formal, so each paragraph needs more words and more sentences", why:"Formality doesn’t decide paragraph length."},
-     {t:"The column is wider", ok:true, why:"The same words make a shorter block on a wide page."},
-     {t:"Readers of paper always have more time", why:"Not always. The main reason is the width of the column."},
-     {t:"Phones can’t show long paragraphs", why:"They can, but long paragraphs become tall walls of text."}
+     {t:"Paper is more formal, so each paragraph needs more words and more sentences", why:"A paragraph on paper doesn’t have to be longer because paper is more formal."},
+     {t:"The column is wider", ok:true, why:"On a wide page, the same words make a shorter block."},
+     {t:"Readers of paper always have more time", why:"Some readers of paper are in a hurry too. The main reason is the width of the column."},
+     {t:"Phones can’t show long paragraphs", why:"Phones can show long paragraphs, but they turn into tall walls of text."}
    ]},
    {id:"w1u4-q35", lesson:"w1u4-l5", level:3, q:"An email paragraph reads: “Please bring your ID, your parking ticket, a pen, your laptop and your charger.” Most staff read email on phones. What would help most?", options:[
-     {t:"Put each item in its own one-sentence paragraph", why:"That chops the text and makes it longer to scroll."},
-     {t:"Add “also” before each item", why:"It adds words but makes nothing clearer."},
-     {t:"Turn the items into a list", ok:true, why:"Five items of the same kind are easiest to check as a list."},
-     {t:"Move the paragraph to the end of the email", why:"The list is what staff need to act on; moving it hides it."}
+     {t:"Put each item in its own one-sentence paragraph", why:"Five tiny paragraphs chop up the text, and people have to scroll more."},
+     {t:"Add “also” before each item", why:"The paragraph gets longer but not clearer."},
+     {t:"Turn the items into a list", ok:true, why:"The five items are of the same kind, so they’re easiest to check in a list."},
+     {t:"Move the paragraph to the end of the email", why:"The staff need this information to get ready. At the end of the email, it’s harder to find."}
    ]}
   ]
 });

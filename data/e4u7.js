@@ -90,53 +90,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u7-l1-x1", type:"mcq", q:"A scholar says: “*Four Theories of the Press* describes how journalism should work in different ideologies, not how it actually works.” Which criticism is this?", options:[
-      {t:"That it was normative and shaped by the Cold War", ok:true, why:"Right. The 1956 book judged systems against an idealized Western model. This was the central complaint: it described ideals (libertarian, social responsibility) and used them to judge others, which Hallin and Mancini set out to replace with empirical comparison."},
-      {t:"That it only studied 18 Western democracies", why:"That is a limit of Hallin and Mancini (2004), not of *Four Theories*, which claimed to cover the whole world."},
-      {t:"That it relied on expert surveys with too few respondents", why:"That is a critique of press freedom indices. *Four Theories* was an essay in normative theory, not a survey."},
-      {t:"That it ignored social media", why:"True but trivial: it was written in 1956. The criticism quoted is about its normative approach."}
+      {t:"That it was normative and shaped by the Cold War", ok:true, why:"The 1956 book judged every system against an idealized Western model. It described ideals (libertarian, social responsibility) and used them to judge other countries, and critics complained about this most of all. Hallin and Mancini wanted to replace it with empirical comparison."},
+      {t:"That it only studied 18 Western democracies", why:"Hallin and Mancini (2004) studied only 18 Western democracies. *Four Theories* claimed to cover the whole world."},
+      {t:"That it relied on expert surveys with too few respondents", why:"People make this criticism of press freedom indices. *Four Theories* was an essay in normative theory, so it had no survey."},
+      {t:"That it ignored social media", why:"The book did ignore social media, but it was written in 1956. The scholar is criticizing its normative approach."}
     ]},
     {id:"e4u7-l1-x2", type:"sort", q:"Which of Hallin and Mancini’s models does each description fit best?", buckets:["Polarized Pluralist","Democratic Corporatist","Liberal"], items:[
-      {t:"Newspapers read mainly by political and educated elites; close links between outlets and parties", b:0, why:"An elite press and high political parallelism are the core of the Mediterranean model."},
-      {t:"High newspaper readership, strong journalists’ unions and press councils, and generous press subsidies", b:1, why:"Mass press, strong professionalism and an active state that protects press freedom mark the Northern and Central European model."},
-      {t:"Commercial media dominate and the state’s role is limited; “objective” reporting is the professional ideal", b:2, why:"Market dominance and neutral-professional norms define the Liberal model."},
-      {t:"Governments have often used state broadcasters and advertising to reward friendly outlets", b:0, why:"“Instrumentalization” of media by governments and parties is typical of the Polarized Pluralist model."},
-      {t:"A history of party newspapers that slowly gave way to neutral commercial papers, alongside strong public broadcasting", b:1, why:"External pluralism through party papers, then a shift, fits the Democratic Corporatist pattern."},
-      {t:"Journalism developed early as a business, with newspapers funded by advertising and mass sales", b:2, why:"Early commercial development is a defining feature of the Liberal model."}
+      {t:"Newspapers read mainly by political and educated elites; close links between outlets and parties", b:0, why:"The Mediterranean model has an elite press, and its outlets are closely tied to parties (high political parallelism)."},
+      {t:"High newspaper readership, strong journalists’ unions and press councils, and generous press subsidies", b:1, why:"In the Northern and Central European model, many people read newspapers, journalists are highly professional, and an active state protects press freedom."},
+      {t:"Commercial media dominate and the state’s role is limited; “objective” reporting is the professional ideal", b:2, why:"In the Liberal model, the market dominates and journalists see neutral reporting as the professional norm."},
+      {t:"Governments have often used state broadcasters and advertising to reward friendly outlets", b:0, why:"Governments and parties use the media for their own purposes here. This “instrumentalization” is typical of the Polarized Pluralist model."},
+      {t:"A history of party newspapers that slowly gave way to neutral commercial papers, alongside strong public broadcasting", b:1, why:"Party papers first gave readers a range of views (external pluralism), and then neutral papers slowly took over. That fits the Democratic Corporatist pattern."},
+      {t:"Journalism developed early as a business, with newspapers funded by advertising and mass sales", b:2, why:"In the countries of the Liberal model, the press became a commercial business early on."}
     ]},
     {id:"e4u7-l1-x3", type:"mcq", q:"Why did Duncan McCargo describe many Asian media as showing “partisan polyvalence”?", options:[
-      {t:"Because outlets play shifting political roles", ok:true, why:"Right. A single measure of political parallelism misleads. “Polyvalence” means having many valences or roles: the same outlet can be partisan, commercial and a voice of reform at different moments."},
-      {t:"Because Asian media are all controlled by the state", why:"McCargo’s point is the opposite of a single pattern: roles vary and shift, and Asian systems differ enormously."},
-      {t:"Because Asian journalists are unusually professional", why:"His term is about political roles, not a claim about professionalism."},
-      {t:"Because Asian countries fit the Liberal model exactly", why:"The chapter argued that the Western models stretch poorly in Asia."}
+      {t:"Because outlets play shifting political roles", ok:true, why:"“Polyvalence” means having many valences or roles. The same outlet can be partisan, commercial and a voice of reform at different moments, so a single measure of political parallelism is misleading."},
+      {t:"Because Asian media are all controlled by the state", why:"McCargo doesn’t see one single pattern. He says that roles vary and shift, and Asian systems differ enormously from each other."},
+      {t:"Because Asian journalists are unusually professional", why:"McCargo’s term describes the political roles of outlets. It says nothing about how professional the journalists are."},
+      {t:"Because Asian countries fit the Liberal model exactly", why:"McCargo’s chapter argued that the Western models don’t stretch well to Asia."}
     ]},
     {id:"e4u7-l1-x4", type:"number", q:"An RSF-style score has five equally weighted indicators: political 70, legal 66, economic 48, sociocultural 72, safety 59. What is the overall score?", answer:63, tol:0, unit:"", why:"Add the five scores: 70 + 66 + 48 + 72 + 59 = 315. Divide by five: 315 ÷ 5 = 63, which falls in the “problematic” band (55–70).", wrongs:[
-      {v:315, tol:0, why:"That is the sum. The indicators are averaged, so divide by five."},
-      {v:52.5, tol:0.5, why:"That divides by six. There are five indicators."},
-      {v:48, tol:0, why:"That is the lowest single score. The overall score is the average of all five."}
+      {v:315, tol:0, why:"You found the sum. The overall score is the average of the indicators, so divide by five."},
+      {v:52.5, tol:0.5, why:"You divided the sum by six, but there are only five indicators."},
+      {v:48, tol:0, why:"You chose the lowest single score. The overall score is the average of all five."}
     ], hint2:"Average the five scores."},
     {id:"e4u7-l1-x5", type:"match", q:"Match each index to what it is known for.", pairs:[
-      ["RSF World Press Freedom Index","Yearly 0–100 scores for 180 countries and territories, from abuse tallies and specialist questionnaires","RSF combines counts of abuses with qualitative answers from journalists, researchers and others."],
-      ["Freedom House","Media freedom as part of its wider democracy ratings and *Freedom on the Net*","Its stand-alone *Freedom of the Press* report ended after 2017."],
-      ["V-Dem","Expert-coded media indicators with long time series and a published measurement model","Researchers favor it for comparisons over time."],
-      ["Media Ownership Monitor","Maps who owns the main outlets in a country","It measures ownership and concentration, not freedom scores."]
+      ["RSF World Press Freedom Index","Yearly 0–100 scores for 180 countries and territories, from abuse tallies and specialist questionnaires","RSF counts abuses and also uses detailed answers from journalists, researchers and others."],
+      ["Freedom House","Media freedom as part of its wider democracy ratings and *Freedom on the Net*","Freedom House used to publish a separate report called *Freedom of the Press*, but it ended after 2017."],
+      ["V-Dem","Expert-coded media indicators with long time series and a published measurement model","Researchers like to use V-Dem when they want to compare countries over time."],
+      ["Media Ownership Monitor","Maps who owns the main outlets in a country","This project looks at who owns the media and how concentrated the ownership is. It doesn’t give freedom scores."]
     ]},
     {id:"e4u7-l1-x6", type:"mcq", q:"Two countries both fund their main broadcaster from public money. In Country A, an independent board appoints the director and the broadcaster often criticizes the government. In Country B, the ministry appoints editors and the news never questions official policy. Which statement is most accurate?", options:[
-      {t:"A looks like public service media; B like state media", ok:true, why:"Right. Governance and editorial practice, not funding, tell them apart. Both are publicly funded; independence depends on who appoints, who decides content, and the track record."},
-      {t:"Both are state media, because they take public money", why:"Funding alone doesn’t decide it. Many publicly funded broadcasters are editorially independent."},
-      {t:"Both are public service media, because neither is commercial", why:"B’s editors are appointed by a ministry and never question policy: that is direct government control."},
-      {t:"Neither can be classified without knowing their audience share", why:"Audience share says nothing about independence."}
+      {t:"A looks like public service media; B like state media", ok:true, why:"Both broadcasters get public money, so funding can’t tell them apart. Look at who appoints the leaders, who decides on the content, and how the broadcaster has behaved in the past."},
+      {t:"Both are state media, because they take public money", why:"You can’t decide this from the funding alone. Many publicly funded broadcasters are editorially independent."},
+      {t:"Both are public service media, because neither is commercial", why:"In Country B, a ministry appoints the editors and the news never questions policy, so the government controls it directly."},
+      {t:"Neither can be classified without knowing their audience share", why:"Audience share tells you how popular a broadcaster is, but not how independent it is."}
     ]},
     {id:"e4u7-l1-x7", type:"spot", q:"Tap the claims in this practice news paragraph that overreach what a press freedom index can show.", ask:"overreaches", parts:[
       "“The new Index puts our country at 64th, ",
-      {t:"seven places lower than last year", flag:false, why:"It is a factual report of the rank change, which is fine if checked against the index."},
+      {t:"seven places lower than last year", flag:false, why:"This sentence only reports how the rank changed, and that’s fine if the writer checked it against the index."},
       ". ",
-      {t:"This proves that journalists here are less free than in the 63 countries above us.", flag:true, why:"Neighboring ranks can differ by tiny score gaps within the margin of judgment. A rank doesn’t prove a precise ordering."},
+      {t:"This proves that journalists here are less free than in the 63 countries above us.", flag:true, why:"Two countries with neighboring ranks can have almost the same score, and the difference may lie within the margin of judgment. A rank doesn’t prove an exact order."},
       " ",
-      {t:"The index combines a tally of abuses with questionnaires answered by specialists.", flag:false, why:"This is an accurate description of RSF’s method."},
+      {t:"The index combines a tally of abuses with questionnaires answered by specialists.", flag:false, why:"This sentence describes RSF’s method accurately."},
       " ",
-      {t:"Since the economic indicator fell most, the government must have ordered the cuts.", flag:true, why:"The economic indicator covers market pressures, ownership and advertising too. The index can’t show who caused a fall."},
+      {t:"Since the economic indicator fell most, the government must have ordered the cuts.", flag:true, why:"The economic indicator also covers market pressures, ownership and advertising. The index can’t show who caused a fall."},
       " ",
-      {t:"Readers can check each of the five indicator scores on RSF’s site.", flag:false, why:"This is good practice: the indicator scores show what the single number hides."},
+      {t:"Readers can check each of the five indicator scores on RSF’s site.", flag:false, why:"It’s good practice to point readers to the indicator scores, because they show what the single number hides."},
       "”"
     ]},
     {id:"e4u7-l1-x8", type:"explain", q:"Two countries are ranked 31st and 34th in RSF’s World Press Freedom Index. A journalist writes that the first “has much freer media”. Explain why this is a weak reading of the index, and what you would check instead.", size:"3–4 sentences", hint:"Treat the index as a method with choices behind it, not as a fact about a country.", model:"An index turns a complex situation into one number, and that involves choices. RSF averages five equally weighted indicators. So one overall score can hide a weak area, such as a low economic score inside a “satisfactory” total. Rankings also exaggerate tiny score differences between neighboring places. Expert questionnaires depend on who answers them. Some scholars argue that such indices assume a liberal, market-based ideal of independence. So I would compare the two countries’ indicator scores and bands, not their ranks. I would also check another measure, such as V-Dem’s media indicators, which have long time series and published methods.", points:["Explains that an index is built from methodological choices", "Notes that one overall score can hide a weak indicator", "Notes that ranks exaggerate small score differences", "Suggests checking indicator scores or another index such as V-Dem"]}
@@ -219,54 +219,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u7-l2-x1", type:"mcq", q:"Suppose that after weeks of coverage of a maritime dispute, a poll shows that voters now judge the prime minister mainly on how she handles it, though their views on her other policies haven’t changed. Which effect is this?", options:[
-      {t:"Priming", ok:true, why:"Right. The issue the news stressed became the yardstick for judging the leader. Iyengar and Kinder showed that heavily covered issues become the standards people use to evaluate leaders."},
-      {t:"First-level agenda setting only", why:"Agenda setting explains why the dispute seems important. Using it as the yardstick for judging a leader is priming."},
-      {t:"The CNN effect", why:"The CNN effect is about coverage changing government policy, not how voters judge a leader."},
-      {t:"Indexing", why:"Indexing is about news following the range of official debate, not about voters’ standards of judgment."}
+      {t:"Priming", ok:true, why:"Voters now measure the prime minister by the issue that the news stressed. Iyengar and Kinder showed that people judge leaders by the issues that get heavy coverage."},
+      {t:"First-level agenda setting only", why:"Agenda setting explains why the dispute seems important to voters. When they also judge a leader by it, that’s priming."},
+      {t:"The CNN effect", why:"The CNN effect is about coverage that changes government policy, not about how voters judge a leader."},
+      {t:"Indexing", why:"Indexing means that the news follows the range of official debate. It doesn’t explain how voters judge leaders."}
     ]},
     {id:"e4u7-l2-x2", type:"match", q:"Match each sentence from a news story to Entman’s framing function it performs.", pairs:[
-      ["“The capital has suffered its third blackout this month.”","Problem definition","It defines what is happening."],
-      ["“Engineers say years of underinvestment by the state utility are to blame.”","Causal interpretation","It assigns a cause."],
-      ["“Officials have shown contempt for families left in the dark.”","Moral evaluation","It judges who is at fault morally."],
-      ["“An independent regulator should take over the grid.”","Treatment recommendation","It proposes a remedy."]
+      ["“The capital has suffered its third blackout this month.”","Problem definition","This sentence says what the problem is."],
+      ["“Engineers say years of underinvestment by the state utility are to blame.”","Causal interpretation","The engineers say what caused the blackouts, so this sentence names a cause."],
+      ["“Officials have shown contempt for families left in the dark.”","Moral evaluation","This sentence says who has behaved badly, so it makes a moral judgment."],
+      ["“An independent regulator should take over the grid.”","Treatment recommendation","This sentence suggests what should be done to solve the problem."]
     ]},
     {id:"e4u7-l2-x3", type:"sort", q:"Episodic or thematic? Sort each piece of coverage.", buckets:["Episodic","Thematic"], items:[
-      {t:"A profile of one family who lost their home in a flood", b:0, why:"It focuses on one case, which Iyengar found leads viewers to think in individual terms."},
-      {t:"A data story on how flood risk has changed across the region over 30 years", b:1, why:"Trends and context are thematic."},
-      {t:"Live footage of a single protest march", b:0, why:"One event, without wider context, is episodic."},
-      {t:"An explainer on why youth unemployment drives protests across several countries", b:1, why:"It places events in causes and patterns."},
-      {t:"An interview with one migrant worker about her journey", b:0, why:"A single personal story is episodic, however moving."},
-      {t:"A report comparing how three governments’ policies affected migrant deaths at sea", b:1, why:"Policy comparison is thematic."}
+      {t:"A profile of one family who lost their home in a flood", b:0, why:"The story is about one single case. Iyengar found that coverage like this leads viewers to think in individual terms."},
+      {t:"A data story on how flood risk has changed across the region over 30 years", b:1, why:"The story shows trends and context, so the coverage is thematic."},
+      {t:"Live footage of a single protest march", b:0, why:"The footage shows one event without any wider context, so it’s episodic."},
+      {t:"An explainer on why youth unemployment drives protests across several countries", b:1, why:"The explainer looks at causes and patterns behind the protests, so it’s thematic."},
+      {t:"An interview with one migrant worker about her journey", b:0, why:"However moving it is, one person’s story is episodic."},
+      {t:"A report comparing how three governments’ policies affected migrant deaths at sea", b:1, why:"The report compares the policies of three governments, so it gives context and is thematic."}
     ]},
     {id:"e4u7-l2-x4", type:"mcq", q:"A small country is rarely in the foreign news, but appears for a week after an earthquake, then disappears. Which of Galtung and Ruge’s news values best explain the pattern?", options:[
-      {t:"Threshold, unexpectedness and negativity", ok:true, why:"Right. It combines with a lack of reference to elite nations. A large, sudden, negative event passes the threshold. Without elite-nation status, the country drops out again once the event ends."},
-      {t:"Continuity and consonance, and nothing else", why:"Continuity would keep the story running; here it disappears. The deciding factor is a sudden, negative event in a non-elite nation."},
-      {t:"Reference to elite people", why:"No famous person is involved in this description."},
-      {t:"Shareability", why:"Harcup and O’Neill’s later value could play a part, but the pattern Galtung and Ruge described rests on threshold, negativity and elite nations."}
+      {t:"Threshold, unexpectedness and negativity", ok:true, why:"The earthquake is large, sudden and negative, so it passes the threshold. But the country isn’t an elite nation, so it drops out of the news again when the event is over."},
+      {t:"Continuity and consonance, and nothing else", why:"With continuity, the story would keep running, but here it disappears. What counts is that a sudden, negative event happened in a non-elite nation."},
+      {t:"Reference to elite people", why:"The description doesn’t mention any famous people."},
+      {t:"Shareability", why:"Harcup and O’Neill added this value later, and it could play a part. But the pattern that Galtung and Ruge described depends on threshold, negativity and elite nations."}
     ]},
     {id:"e4u7-l2-x5", type:"order", q:"Put Entman’s cascading activation model in order, from where frames usually start.", items:[
-      {t:"The administration (the head of government and senior officials)", why:"In Entman’s model, frames usually start at the top."},
-      {t:"Other elites (legislators, former officials, experts)", why:"They take up, adapt or contest the frame."},
-      {t:"Journalists and news organizations", why:"They select and package frames from elite sources."},
-      {t:"News texts (words and images)", why:"The frame becomes visible in coverage."},
-      {t:"The public", why:"Audiences receive frames, and polls feed back up the cascade."}
+      {t:"The administration (the head of government and senior officials)", why:"In Entman’s model, frames usually start with the people at the top."},
+      {t:"Other elites (legislators, former officials, experts)", why:"Other elites take up the frame from the top, and then they adapt it or contest it."},
+      {t:"Journalists and news organizations", why:"Journalists choose frames from elite sources and package them for the news."},
+      {t:"News texts (words and images)", why:"At this step, you can see the frame in the coverage."},
+      {t:"The public", why:"The public receives the frames last, and polls then send its reactions back up the cascade."}
     ]},
     {id:"e4u7-l2-x6", type:"mcq", q:"According to Robinson’s policy–media interaction model, when is media coverage most likely to change a government’s decision on intervention?", options:[
-      {t:"When policy is uncertain and coverage is critical", ok:true, why:"Right. The critical coverage is framed with empathy for victims. Both conditions are needed: an undecided government and coverage that criticizes inaction."},
-      {t:"Whenever coverage is heavy, whatever the government has decided", why:"The model’s point is that heavy coverage alone isn’t enough; a settled policy usually holds, as in Kosovo in 1999."},
-      {t:"When coverage supports the government", why:"Supportive coverage reinforces policy; it doesn’t push it in a new direction."},
-      {t:"Only when journalists are embedded with troops", why:"Embedding is a different issue. The model is about policy certainty and framing."}
+      {t:"When policy is uncertain and coverage is critical", ok:true, why:"The model needs both conditions. The government hasn’t decided yet, and the coverage criticizes it for doing nothing and shows empathy for the victims."},
+      {t:"Whenever coverage is heavy, whatever the government has decided", why:"Robinson says that heavy coverage alone isn’t enough. A settled policy usually holds, as in Kosovo in 1999."},
+      {t:"When coverage supports the government", why:"When coverage supports the government, it strengthens the policy that’s already there and doesn’t push it in a new direction."},
+      {t:"Only when journalists are embedded with troops", why:"Embedding journalists with troops is a different issue. The model looks at how certain the policy is and how the coverage is framed."}
     ]},
     {id:"e4u7-l2-x7", type:"spot", q:"A student summarizes the propaganda model. Tap the statements that misrepresent it or its critics.", ask:"misrepresents", parts:[
-      {t:"Herman and Chomsky (1988) proposed five filters, including ownership, advertising and sourcing.", flag:false, why:"This is accurate."},
+      {t:"Herman and Chomsky (1988) proposed five filters, including ownership, advertising and sourcing.", flag:false, why:"This statement describes the model accurately."},
       " ",
-      {t:"The model claims that governments directly censor every story.", flag:true, why:"The model explains consensus without direct censorship: filters work through markets and routines."},
+      {t:"The model claims that governments directly censor every story.", flag:true, why:"The model explains why the media agree even without direct censorship. Its filters work through markets and routines."},
       " ",
-      {t:"“Flak” means organized pressure that punishes unwelcome reporting.", flag:false, why:"This is accurate."},
+      {t:"“Flak” means organized pressure that punishes unwelcome reporting.", flag:false, why:"This is what Herman and Chomsky mean by “flak”."},
       " ",
-      {t:"Critics say it is hard to falsify and underplays journalists’ agency.", flag:false, why:"This is accurate: these are two of the main critiques."},
+      {t:"Critics say it is hard to falsify and underplays journalists’ agency.", flag:false, why:"Critics do say this, and these are two of the main critiques."},
       " ",
-      {t:"Hallin’s Vietnam study proved the model correct, because coverage never turned critical.", flag:true, why:"Hallin found that coverage did turn critical when elites split, which fits indexing better than the propaganda model."}
+      {t:"Hallin’s Vietnam study proved the model correct, because coverage never turned critical.", flag:true, why:"Hallin found that coverage did turn critical when elites split. That fits indexing better than the propaganda model."}
     ]},
     {id:"e4u7-l2-x8", type:"explain", q:"Using news coverage of boats of asylum seekers as your example, explain how agenda setting, framing and priming differ.", size:"3–5 sentences", hint:"What we think about, how we think about it, and what we judge leaders by.", model:"Agenda setting is about what people think about. If the news covers the boats night after night, viewers come to see migration as an important issue, especially because few can observe it themselves. Framing is about how they think about it. Using Entman’s four functions, one outlet defines a border crisis caused by smugglers, with people as threats and push-backs as the remedy. Another defines a humanitarian emergency caused by war, with people as survivors and rescue as the remedy. Priming, in Iyengar and Kinder’s account, means the issue the news stresses becomes the yardstick for judging leaders. A government is judged on the boats.", points:["Explains agenda setting as influence on which issues seem important", "Explains framing as shaping how an issue is understood", "Uses at least two of Entman’s functions (problem, cause, moral judgment, remedy)", "Explains priming as the issue becoming a yardstick for judging leaders"]}
    ],
@@ -345,56 +345,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u7-l3-x1", type:"mcq", q:"A seminar paper argues that online forums run by and for a diaspora community let it develop arguments that mainstream media ignored, before pushing them into national debate. Which concept fits best?", options:[
-      {t:"Fraser’s counterpublics", ok:true, why:"Right. Fraser described parallel spaces where excluded groups develop their own interpretations, then contest wider public opinion."},
-      {t:"Habermas’s refeudalization of the public sphere", why:"That describes decline into passive audiences, not excluded groups building their own debate."},
-      {t:"The CNN effect", why:"The CNN effect is about coverage changing government policy."},
-      {t:"Indexing", why:"Indexing describes news following official debate, the opposite of an excluded group setting its own agenda."}
+      {t:"Fraser’s counterpublics", ok:true, why:"Fraser described separate spaces where excluded groups develop their own views and then challenge wider public opinion."},
+      {t:"Habermas’s refeudalization of the public sphere", why:"Refeudalization describes how the public sphere declines and audiences become passive. Here an excluded group builds its own debate."},
+      {t:"The CNN effect", why:"The CNN effect is about coverage that changes government policy."},
+      {t:"Indexing", why:"Indexing means that the news follows official debate. Here an excluded group sets its own agenda, which is the opposite."}
     ]},
     {id:"e4u7-l3-x2", type:"match", q:"Match each scholar to the argument.", pairs:[
-      ["Malcolm Gladwell (2010)","Online ties are weak; high-risk activism needs strong ties","His New Yorker essay “Small Change” made the argument."],
-      ["Evgeny Morozov (2011)","The same tools help governments watch and repress activists","*The Net Delusion* criticized “cyber-utopianism”."],
-      ["Zeynep Tufekci (2017)","Movements can grow fast online but stay fragile without organization","*Twitter and Tear Gas* calls this the power and fragility of networked protest."],
-      ["Bennett and Segerberg","Personalized, networked participation replaces formal membership","They called it the logic of connective action."],
-      ["Yochai Benkler (2006)","The internet creates a many-to-many networked public sphere","*The Wealth of Networks* made the more optimistic case."]
+      ["Malcolm Gladwell (2010)","Online ties are weak; high-risk activism needs strong ties","Gladwell made this argument in “Small Change”, his essay for the New Yorker."],
+      ["Evgeny Morozov (2011)","The same tools help governments watch and repress activists","Morozov criticized “cyber-utopianism” in his book *The Net Delusion*."],
+      ["Zeynep Tufekci (2017)","Movements can grow fast online but stay fragile without organization","In *Twitter and Tear Gas*, Tufekci calls this the power and fragility of networked protest."],
+      ["Bennett and Segerberg","Personalized, networked participation replaces formal membership","Bennett and Segerberg called this the logic of connective action."],
+      ["Yochai Benkler (2006)","The internet creates a many-to-many networked public sphere","Benkler was more optimistic, and he explained why in *The Wealth of Networks*."]
     ]},
     {id:"e4u7-l3-x3", type:"mcq", q:"Which description of the Hong Kong protests of 2019 meets the neutrality standard expected in a seminar paper?", options:[
-      {t:"Extradition-bill protests that each side described in its own terms", ok:true, why:"Right. A full version adds that the protests were coordinated largely through LIHKG and Telegram. It adds that supporters saw a defense of freedoms, while the Hong Kong and central governments described violent unrest encouraged by foreign forces. It states verifiable facts and attributes each interpretation to those who hold it."},
-      {t:"A heroic and peaceful uprising for freedom, brutally crushed by the authorities", why:"This adopts one side’s framing as the author’s own."},
-      {t:"Riots stirred up by foreign agents", why:"This adopts the governments’ framing as fact."},
-      {t:"A Twitter revolution", why:"It is inaccurate (LIHKG and Telegram were central) and repeats the technology-centered claim scholars criticize."}
+      {t:"Extradition-bill protests that each side described in its own terms", ok:true, why:"This version states facts that you can check and says who holds each view. A full version adds that the protests were coordinated largely through LIHKG and Telegram. It also adds that supporters saw a defense of freedoms, while the Hong Kong and central governments described violent unrest encouraged by foreign forces."},
+      {t:"A heroic and peaceful uprising for freedom, brutally crushed by the authorities", why:"Here the author adopts one side’s framing as their own."},
+      {t:"Riots stirred up by foreign agents", why:"Here the author presents the governments’ framing as a fact."},
+      {t:"A Twitter revolution", why:"This name isn’t accurate, because LIHKG and Telegram were central. It also repeats the technology-centered claim that scholars criticize."}
     ]},
     {id:"e4u7-l3-x4", type:"sort", q:"What did the 2023 studies of Facebook and Instagram in the 2020 US election find? Sort each claim.", buckets:["Supported by the studies","Not supported by the studies"], items:[
       {t:"A chronological feed reduced time spent on the platforms", b:0, why:"Guess and colleagues found people spent less time with a chronological feed."},
-      {t:"A chronological feed sharply reduced political polarization", b:1, why:"No significant change in polarization was detected over three months."},
-      {t:"Like-minded sources made up a large share of what users saw", b:0, why:"Nyhan and colleagues found like-minded content was common."},
-      {t:"Cutting like-minded content made users much less polarized", b:1, why:"Reducing it by about a third did not measurably change polarization."},
-      {t:"News exposure was ideologically segregated, and the pattern was asymmetric", b:0, why:"González-Bailón and colleagues found high and asymmetric segregation."},
-      {t:"The results apply to every country and every platform", b:1, why:"They cover one country, one election and Meta’s platforms over a few months."}
+      {t:"A chronological feed sharply reduced political polarization", b:1, why:"The researchers found no significant change in polarization over three months."},
+      {t:"Like-minded sources made up a large share of what users saw", b:0, why:"Nyhan and colleagues found that users often saw content from like-minded sources."},
+      {t:"Cutting like-minded content made users much less polarized", b:1, why:"The researchers cut this content by about a third, and polarization didn’t change measurably."},
+      {t:"News exposure was ideologically segregated, and the pattern was asymmetric", b:0, why:"González-Bailón and colleagues found that segregation was high and that it was asymmetric."},
+      {t:"The results apply to every country and every platform", b:1, why:"The studies cover only one country, one election and Meta’s platforms over a few months."}
     ]},
     {id:"e4u7-l3-x5", type:"mcq", q:"Under the EU’s Digital Services Act, what makes a platform a “very large online platform” with the strictest duties?", options:[
-      {t:"At least 45 million monthly active users in the EU", ok:true, why:"Right. The threshold is about 10% of the EU population; designated platforms must assess and reduce systemic risks."},
-      {t:"Annual revenue above €1 billion", why:"The DSA uses user numbers, not revenue, for designation. Turnover matters only for the size of fines."},
-      {t:"Headquarters inside the EU", why:"The DSA applies to services offered in the EU wherever the company is based."},
-      {t:"Any platform that carries political ads", why:"Political ads have their own rules; designation depends on EU user numbers."}
+      {t:"At least 45 million monthly active users in the EU", ok:true, why:"The threshold is about 10% of the EU population. Platforms that are designated this way must assess and reduce systemic risks."},
+      {t:"Annual revenue above €1 billion", why:"The DSA looks at the number of users, not at revenue, when it designates a platform. Turnover only matters for the size of fines."},
+      {t:"Headquarters inside the EU", why:"The DSA applies to services that are offered in the EU, wherever the company is based."},
+      {t:"Any platform that carries political ads", why:"Political ads have their own rules. A platform is designated because of its number of EU users."}
     ]},
     {id:"e4u7-l3-x6", type:"order", q:"Put these events in date order, earliest first.", items:[
-      {t:"Section 230 becomes US law", why:"It was part of the Communications Decency Act of 1996."},
-      {t:"Protests spread from Tunisia to Egypt", why:"Protests spread from December 2010 to January 2011."},
-      {t:"Germany’s NetzDG law is passed", why:"The law was passed in 2017."},
-      {t:"Protests in Hong Kong against the extradition bill", why:"The protests took place in 2019."},
-      {t:"The Digital Services Act enters into force", why:"It entered into force on November 16, 2022."},
-      {t:"The European Commission fines X €120 million under the DSA", why:"This was the first non-compliance decision, in December 2025."}
+      {t:"Section 230 becomes US law", why:"Section 230 was part of the Communications Decency Act of 1996, so it comes first."},
+      {t:"Protests spread from Tunisia to Egypt", why:"The protests spread between December 2010 and January 2011."},
+      {t:"Germany’s NetzDG law is passed", why:"Germany passed this law in 2017."},
+      {t:"Protests in Hong Kong against the extradition bill", why:"These protests took place in 2019."},
+      {t:"The Digital Services Act enters into force", why:"The Digital Services Act entered into force on November 16, 2022."},
+      {t:"The European Commission fines X €120 million under the DSA", why:"The Commission announced this fine in December 2025. It was the first non-compliance decision."}
     ]},
     {id:"e4u7-l3-x7", type:"spot", q:"Tap the claims in this op-ed paragraph that go beyond the evidence in this lesson.", ask:"goes beyond the evidence", parts:[
-      {t:"Platforms now carry much of the world’s news.", flag:false, why:"This is supported: in 2026 social and video networks led online news access across 48 markets."},
+      {t:"Platforms now carry much of the world’s news.", flag:false, why:"The evidence supports this claim. In 2026, social and video networks led online news access across 48 markets."},
       " ",
-      {t:"Their algorithms have trapped every user in a bubble, which is why our politics is so divided.", flag:true, why:"Reviews and the 2023 experiments found filter bubbles weaker than claimed and no measurable polarization effect from feed changes in one large test."},
+      {t:"Their algorithms have trapped every user in a bubble, which is why our politics is so divided.", flag:true, why:"Reviews and the 2023 experiments found that filter bubbles are weaker than people claim. In one large test, changes to the feed had no measurable effect on polarization."},
       " ",
-      {t:"Governments sometimes respond to protests by shutting down the internet.", flag:false, why:"This is supported by Access Now’s counts."},
+      {t:"Governments sometimes respond to protests by shutting down the internet.", flag:false, why:"The evidence supports this claim, because Access Now counts these shutdowns."},
       " ",
-      {t:"Without Twitter, the protests in Egypt in 2011 would never have happened.", flag:true, why:"This is a counterfactual that the evidence can’t support. Scholars stress political and economic causes and many channels, including television and face-to-face networks."},
+      {t:"Without Twitter, the protests in Egypt in 2011 would never have happened.", flag:true, why:"Nobody can prove what would have happened without Twitter. Scholars stress political and economic causes and many channels, including television and face-to-face networks."},
       " ",
-      {t:"How to regulate platforms is debated, with different models in the EU, US and China.", flag:false, why:"This is an accurate summary of the debate."}
+      {t:"How to regulate platforms is debated, with different models in the EU, US and China.", flag:false, why:"This sentence sums up the debate accurately."}
     ]},
     {id:"e4u7-l3-x8", type:"explain", q:"Do platforms widen the public sphere or break it apart? Explain Habermas’s idea of the public sphere, and how Nancy Fraser, Yochai Benkler and later work on platforms each change the picture.", size:"3–5 sentences", hint:"Who was left out of the coffee house, and who decides what gets seen online?", model:"Habermas described the public sphere as the space between private life and the state, where citizens discuss common affairs and form opinion that governments must answer to. Fraser showed that the ideal excluded women, workers and minorities, who formed their own counterpublics, so there were always many publics. Benkler argued that the internet creates a networked public sphere: many people can publish, link and correct, so gatekeeping moves from a few editors to the network. Later work replied that gatekeeping moved to platforms, through ranking algorithms and content moderation, and Habermas warned in 2022 that platforms fragment the public. So the answer is a question for evidence.", points:["Defines the public sphere as Habermas described it", "Gives Fraser’s point about exclusion and counterpublics", "Explains Benkler’s networked public sphere", "Notes that gatekeeping moved to platforms (algorithms, moderation) or Habermas’s 2022 warning", "Treats the answer as a question for evidence"]}
    ],
@@ -469,53 +469,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u7-l4-x1", type:"order", q:"A false story about a vaccine moves through Wardle and Derakhshan’s three phases. Put the steps in order.", items:[
-      {t:"A strategist decides to spread doubt about a rival country’s vaccine", why:"Creation: the message is conceived."},
-      {t:"A contractor makes memes and short videos with the claim", why:"Production: the message is turned into media."},
-      {t:"Fake accounts post the content in local-language groups", why:"Distribution begins."},
-      {t:"Worried parents share it with their families, believing it", why:"Further distribution by sincere users: now it is misinformation in their hands."}
+      {t:"A strategist decides to spread doubt about a rival country’s vaccine", why:"The strategist comes up with the message, so this is the creation phase."},
+      {t:"A contractor makes memes and short videos with the claim", why:"The contractor turns the message into media, so this is the production phase."},
+      {t:"Fake accounts post the content in local-language groups", why:"The fake accounts put the content in front of people, so the distribution phase begins."},
+      {t:"Worried parents share it with their families, believing it", why:"The parents spread the story further, but they sincerely believe it. In their hands, it’s misinformation."}
     ]},
     {id:"e4u7-l4-x2", type:"sort", q:"Which kind of actor is behind each documented case?", buckets:["State or state-linked","Commercial or domestic political"], items:[
-      {t:"The Internet Research Agency’s fake American personas in 2016", b:0, why:"The US Senate Intelligence Committee described it as a Russian, state-backed operation."},
-      {t:"The Spamouflage network removed by Meta in 2023", b:0, why:"Meta linked it to individuals associated with Chinese law enforcement."},
-      {t:"Fake accounts casting doubt on Sinovac in the Philippines, 2020–21", b:0, why:"Reuters reported it was run by the US military."},
-      {t:"PR and advertising strategists hired for political trolling in the Philippines", b:1, why:"Ong and Cabañes documented commercial “architects of networked disinformation”."},
-      {t:"Firms selling bot and amplification services, found by the Oxford Internet Institute in 48 countries", b:1, why:"These are private companies, though often hired by state actors or parties."}
+      {t:"The Internet Research Agency’s fake American personas in 2016", b:0, why:"The US Senate Intelligence Committee described the agency’s work as a Russian operation backed by the state."},
+      {t:"The Spamouflage network removed by Meta in 2023", b:0, why:"Meta linked this network to individuals associated with Chinese law enforcement."},
+      {t:"Fake accounts casting doubt on Sinovac in the Philippines, 2020–21", b:0, why:"Reuters reported that the US military ran these accounts."},
+      {t:"PR and advertising strategists hired for political trolling in the Philippines", b:1, why:"Ong and Cabañes studied these strategists and called them “architects of networked disinformation”. They work commercially."},
+      {t:"Firms selling bot and amplification services, found by the Oxford Internet Institute in 48 countries", b:1, why:"These firms are private companies, though state actors or parties often hire them."}
     ]},
     {id:"e4u7-l4-x3", type:"mcq", q:"A network posts the same false claim on 30 platforms, but almost all its likes and shares come from its own fake accounts. Where does it fall on the Breakout Scale?", options:[
-      {t:"Category 2: on many platforms, but not breaking out to real communities", ok:true, why:"Right. Presence on many platforms without breakout is category 2; that is roughly where Spamouflage was."},
-      {t:"Category 6, because the network is so large", why:"Category 6 needs a policy response or a call for violence. Size alone doesn’t raise the rating."},
-      {t:"Category 4, because 30 platforms is wider than mainstream media", why:"Category 4 means pick-up by mainstream media, which hasn’t happened."},
-      {t:"It can’t be rated until we know whether it changed votes", why:"The scale deliberately measures observable spread, because changes in votes are very hard to prove."}
+      {t:"Category 2: on many platforms, but not breaking out to real communities", ok:true, why:"The network is on many platforms, but real communities don’t pick up its posts, so it’s category 2. Spamouflage was at about this level."},
+      {t:"Category 6, because the network is so large", why:"A network only reaches category 6 with a policy response or a call for violence. Its size alone doesn’t raise the rating."},
+      {t:"Category 4, because 30 platforms is wider than mainstream media", why:"Category 4 means that mainstream media pick up the story, and that hasn’t happened here."},
+      {t:"It can’t be rated until we know whether it changed votes", why:"The scale deliberately measures the spread that you can observe, because it’s very hard to prove that votes changed."}
     ]},
     {id:"e4u7-l4-x4", type:"mcq", q:"A journalist discovers a tiny fake-account network that nobody has noticed, and plans a front-page story. What does the “strategic silence” idea suggest she weigh?", options:[
-      {t:"Whether coverage would give it the breakout it lacked", ok:true, why:"Right. Coverage can move an operation from category 1 or 2 to category 4. Reporting may still be justified, but the risk should be weighed and the story framed carefully."},
-      {t:"Whether the network broke the platform’s terms of service", why:"This matters to the platform, but strategic silence is about amplification by the media."},
-      {t:"Whether the fake accounts use AI-generated profile photos", why:"This is an interesting detail, but it is not the point of strategic silence."},
-      {t:"Whether her editor agrees politically with the network’s message", why:"Political agreement shouldn’t decide coverage; amplification risk should be weighed."}
+      {t:"Whether coverage would give it the breakout it lacked", ok:true, why:"Coverage can move an operation from category 1 or 2 up to category 4. She may still have good reasons to report it, but she should weigh the risk and frame the story carefully."},
+      {t:"Whether the network broke the platform’s terms of service", why:"The platform cares about its terms of service, but strategic silence is about how the media can amplify an operation."},
+      {t:"Whether the fake accounts use AI-generated profile photos", why:"The profile photos are an interesting detail, but strategic silence is about something else."},
+      {t:"Whether her editor agrees politically with the network’s message", why:"Political agreement shouldn’t decide what gets covered. She should weigh the risk of amplifying the network."}
     ]},
     {id:"e4u7-l4-x5", type:"match", q:"Match each response to what it does.", pairs:[
-      ["Fact-checking","Tests a specific claim after it spreads and publishes a verdict with sources","It works after the fact, with modest effects on belief."],
-      ["Prebunking","Warns people about a manipulation technique before they meet it","Like a vaccine, it builds resistance in advance."],
-      ["Crowdsourced notes","Lets users add context that appears when raters from different viewpoints agree","Meta adopted this model in the US in 2025, following X."],
-      ["Content Credentials","Attaches a signed record of how a file was made and edited","It is a voluntary standard, and missing credentials don’t prove a fake."],
-      ["Strategic silence","Avoids amplifying small operations or hoaxes","It is an editorial choice to deny attention."]
+      ["Fact-checking","Tests a specific claim after it spreads and publishes a verdict with sources","Fact-checkers can only start after a claim has spread, and their verdicts have modest effects on belief."],
+      ["Prebunking","Warns people about a manipulation technique before they meet it","Prebunking builds resistance in advance, a bit like a vaccine."],
+      ["Crowdsourced notes","Lets users add context that appears when raters from different viewpoints agree","X used this model first, and Meta adopted it in the US in 2025."],
+      ["Content Credentials","Attaches a signed record of how a file was made and edited","Nobody has to use this standard, so a file isn’t necessarily fake if its credentials are missing."],
+      ["Strategic silence","Avoids amplifying small operations or hoaxes","Editors who choose strategic silence decide not to give a small operation any attention."]
     ]},
     {id:"e4u7-l4-x6", type:"mcq", q:"A minister caught on a genuine leaked recording says: “It’s obviously an AI fake.” Which concept describes the advantage he is trying to use?", options:[
-      {t:"The liar’s dividend", ok:true, why:"Right. Chesney and Citron argued that widespread fakes let people dismiss genuine evidence as fake."},
-      {t:"The CNN effect", why:"That concerns coverage pushing policy, not denial of real evidence."},
-      {t:"Malinformation", why:"Malinformation is true content used to harm. The minister is denying a true recording, which is the liar’s dividend."},
-      {t:"Prebunking", why:"Prebunking warns people about techniques in advance; it isn’t a denial strategy."}
+      {t:"The liar’s dividend", ok:true, why:"Chesney and Citron argued that when fakes are everywhere, people can dismiss genuine evidence as fake."},
+      {t:"The CNN effect", why:"The CNN effect is about coverage that pushes policy. The minister is denying real evidence."},
+      {t:"Malinformation", why:"Malinformation is true content that someone uses to cause harm. The minister is denying a true recording, and that’s the liar’s dividend."},
+      {t:"Prebunking", why:"Prebunking warns people about techniques in advance. You can’t use it to deny something."}
     ]},
     {id:"e4u7-l4-x7", type:"spot", q:"Tap the claims in this policy memo that the evidence in this lesson doesn’t support.", ask:"unsupported", parts:[
-      {t:"Documented influence operations have involved both democracies and authoritarian states.", flag:false, why:"This is supported: cases include Russia, China-linked networks and the US military in the Philippines."},
+      {t:"Documented influence operations have involved both democracies and authoritarian states.", flag:false, why:"The evidence supports this. The cases include Russia, China-linked networks and the US military in the Philippines."},
       " ",
-      {t:"AI deepfakes swung most of the elections held in 2024.", flag:true, why:"Meta reported AI content was under 1% of fact-checked election misinformation on its apps, and researchers found little evidence of changed results."},
+      {t:"AI deepfakes swung most of the elections held in 2024.", flag:true, why:"Meta reported that AI content was under 1% of the fact-checked election misinformation on its apps. Researchers found little evidence that it changed results."},
       " ",
-      {t:"Corrections usually backfire and strengthen false beliefs.", flag:true, why:"Wood and Porter (2019) and later studies found backfire effects are rare; corrections modestly reduce false beliefs."},
+      {t:"Corrections usually backfire and strengthen false beliefs.", flag:true, why:"Wood and Porter (2019) and later studies found that backfire effects are rare. Corrections modestly reduce false beliefs."},
       " ",
-      {t:"The EU’s AI Act requires deepfakes to be disclosed from August 2, 2026.", flag:false, why:"This is supported: Article 50’s transparency duties applied from that date."},
+      {t:"The EU’s AI Act requires deepfakes to be disclosed from August 2, 2026.", flag:false, why:"The evidence supports this, because the transparency duties in Article 50 applied from that date."},
       " ",
-      {t:"Prebunking videos have been tested in a large field experiment on YouTube.", flag:false, why:"This is supported by Roozenbeek and colleagues, *Science Advances*, 2022."}
+      {t:"Prebunking videos have been tested in a large field experiment on YouTube.", flag:false, why:"The evidence supports this. Roozenbeek and colleagues published the experiment in *Science Advances* in 2022."}
     ]},
     {id:"e4u7-l4-x8", type:"explain", q:"Compare fact-checking and prebunking as responses to disinformation: how does each work, and what does the evidence in the lesson say about it? Then say what the debate over Meta’s switch to Community Notes is about.", size:"3–5 sentences", hint:"One works after people meet a false claim, the other before.", model:"Fact-checking works after the fact: professionals, many following the IFCN’s code, check a claim and publish a correction. Research suggests corrections reduce false beliefs modestly, and that the feared backfire effect is rare (Wood and Porter, 2019). Prebunking works earlier, like a vaccine: short warnings or games show common manipulation techniques before people meet them. Roozenbeek, van der Linden and colleagues (2022) found that videos of about 90 seconds improved recognition of techniques such as scapegoating, even when run as YouTube ads. Meta’s 2025 switch to crowdsourced Community Notes is debated: supporters say crowds are faster, critics that notes come too late and too rarely.", points:["Explains fact-checking as correcting a claim after it spreads", "Gives the evidence: corrections help modestly and backfire is rare", "Explains prebunking as warning people about techniques in advance", "Gives the evidence from the prebunking videos, including the field test", "Gives both sides of the Community Notes debate"]}
    ],
@@ -609,49 +609,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u7-l5-x1", type:"mcq", q:"A student studies how a border clash was reported in two neighboring countries, but searches only for the place name used by one country’s government. What is the main problem?", options:[
-      {t:"Articles using the other side’s name will be missed", ok:true, why:"Right. The sample is biased. Search terms must include each side’s vocabulary, in every language studied, or the corpus builds in one side’s framing."},
-      {t:"The sample is too large to code", why:"Size isn’t the issue; who is left out is."},
-      {t:"Place names don’t matter in framing analysis", why:"Names often carry claims and frames, which is exactly why they matter for sampling."},
-      {t:"Only television should be studied for border clashes", why:"Any medium can be studied; the problem is the search strategy."}
+      {t:"Articles using the other side’s name will be missed", ok:true, why:"The sample is biased. If your search terms don’t include the words that each side uses, in every language you study, one side’s framing is built into your corpus."},
+      {t:"The sample is too large to code", why:"The size of the sample isn’t the problem. The problem is who is left out."},
+      {t:"Place names don’t matter in framing analysis", why:"Place names often carry claims and frames, so they matter a lot when you choose your sample."},
+      {t:"Only television should be studied for border clashes", why:"You can study any medium. The problem here is the search strategy."}
     ]},
     {id:"e4u7-l5-x2", type:"sort", q:"Deductive or inductive framing analysis?", buckets:["Deductive","Inductive"], items:[
-      {t:"Coding every article for Semetko and Valkenburg’s five generic frames", b:0, why:"The frames are defined in advance."},
-      {t:"Reading 50 articles first and grouping recurring storylines into frames", b:1, why:"The frames emerge from the texts."},
-      {t:"Testing whether Entman’s four functions appear in each story", b:0, why:"A scheme defined in advance is applied to the texts."},
-      {t:"Building categories from interviews with local journalists before coding", b:1, why:"Categories emerge from the field, not from an existing list."},
-      {t:"Using a published codebook from an earlier study to compare results", b:0, why:"Reusing an existing scheme is deductive and helps comparison."}
+      {t:"Coding every article for Semetko and Valkenburg’s five generic frames", b:0, why:"Semetko and Valkenburg’s frames were defined before the coding started, so this is deductive."},
+      {t:"Reading 50 articles first and grouping recurring storylines into frames", b:1, why:"The researcher finds the frames while reading the texts, so this is inductive."},
+      {t:"Testing whether Entman’s four functions appear in each story", b:0, why:"The scheme was defined in advance, and the researcher applies it to the texts."},
+      {t:"Building categories from interviews with local journalists before coding", b:1, why:"The categories come from the interviews in the field and not from an existing list."},
+      {t:"Using a published codebook from an earlier study to compare results", b:0, why:"When you reuse an existing scheme, you work deductively, and it helps you compare results."}
     ]},
-    {id:"e4u7-l5-x3", type:"number", q:"Two coders independently code 80 articles for the conflict frame. They agree on 68. What is their simple percentage agreement?", answer:85, tol:0.5, unit:"%", why:"Agreement = 68 ÷ 80 = 0.85, so 85%. Remember from the methods unit that simple agreement flatters coders, because some agreement happens by chance; report a chance-corrected measure such as Krippendorff’s alpha too.", wrongs:[
-      {v:15, tol:0.5, why:"That is the disagreement rate: 12 of 80 articles."},
-      {v:68, tol:0.5, why:"That is the number of agreements, not a percentage. Divide by 80."},
-      {v:117.6, tol:1, why:"That divides 80 by 68. Put the agreements on top: 68 ÷ 80."}
+    {id:"e4u7-l5-x3", type:"number", q:"Two coders independently code 80 articles for the conflict frame. They agree on 68. What is their simple percentage agreement?", answer:85, tol:0.5, unit:"%", why:"Divide the agreements by the total: 68 ÷ 80 = 0.85, so 85%. As you saw in the methods unit, some agreement happens by chance, so simple agreement flatters coders. Report a chance-corrected measure such as Krippendorff’s alpha too.", wrongs:[
+      {v:15, tol:0.5, why:"You found the disagreement rate: the coders disagreed on 12 of 80 articles."},
+      {v:68, tol:0.5, why:"You gave the number of agreements, not a percentage. Divide it by 80."},
+      {v:117.6, tol:1, why:"You divided 80 by 68. Put the agreements on top: 68 ÷ 80."}
     ], hint2:"Agreements divided by total articles, times 100."},
     {id:"e4u7-l5-x4", type:"match", q:"Match each source to its best use.", pairs:[
-      ["GDELT","Tracking machine-coded events and tone in world news over time","It is free and open, is updated every 15 minutes and goes back to 1979."],
-      ["Media Cloud","Comparing attention to a topic across country collections of online news","It gives attention-over-time charts and story URL lists."],
-      ["Trove or Chronicling America","Reading historical newspapers from one country, free","These are national libraries’ digitized collections."],
-      ["Reuters Institute Digital News Report","Comparing how people in many countries get and trust news","It is a yearly survey; it covered 48 markets in 2026."],
-      ["TV News Archive","Searching captions of broadcast news","It is part of the Internet Archive."]
+      ["GDELT","Tracking machine-coded events and tone in world news over time","GDELT is free and open. It’s updated every 15 minutes and goes back to 1979."],
+      ["Media Cloud","Comparing attention to a topic across country collections of online news","Media Cloud gives you charts of attention over time and lists of story URLs."],
+      ["Trove or Chronicling America","Reading historical newspapers from one country, free","National libraries digitized these newspaper collections."],
+      ["Reuters Institute Digital News Report","Comparing how people in many countries get and trust news","This survey comes out every year, and it covered 48 markets in 2026."],
+      ["TV News Archive","Searching captions of broadcast news","You can find the TV News Archive at the Internet Archive."]
     ]},
     {id:"e4u7-l5-x5", type:"mcq", q:"GDELT shows almost no events in a remote province for a decade. What is the most careful interpretation?", options:[
-      {t:"The data may reflect low media coverage rather than an absence of events, so check other sources", ok:true, why:"Right. Event data built from news inherit news values: places the media ignore look quiet."},
-      {t:"Nothing happened there", why:"That treats news coverage as a full record of events, which it isn’t."},
-      {t:"GDELT deliberately excludes remote provinces", why:"There is no such rule; coverage depends on what the monitored media report."},
-      {t:"The province must be under censorship", why:"Possible, but the data alone can’t show it. Low coverage has many causes."}
+      {t:"The data may reflect low media coverage rather than an absence of events, so check other sources", ok:true, why:"Event data that are built from news inherit the media’s news values. When the media ignore a place, it looks quiet in the data."},
+      {t:"Nothing happened there", why:"You’d be treating news coverage as a full record of events, and it isn’t one."},
+      {t:"GDELT deliberately excludes remote provinces", why:"GDELT has no rule like that. Its coverage depends on what the monitored media report."},
+      {t:"The province must be under censorship", why:"Censorship is possible, but the data alone can’t show it. Low coverage can have many causes."}
     ]},
     {id:"e4u7-l5-x6", type:"order", q:"Order the steps of a framing analysis.", items:[
-      {t:"Set the research question and theory", why:"Everything else follows from the question."},
-      {t:"Define the corpus: outlets, dates, search terms, unit", why:"You need a defined set of texts before coding."},
-      {t:"Draft the codebook", why:"The codebook sets out categories, definitions, examples and rules."},
-      {t:"Pilot with two coders and check reliability", why:"Testing shows where the codebook is unclear."},
-      {t:"Revise the codebook, then code the full corpus", why:"Only a tested codebook should be applied to everything."},
-      {t:"Count, compare and interpret, reporting limits", why:"Interpretation comes last, with transparency about methods."}
+      {t:"Set the research question and theory", why:"You start with the question, because all the other steps depend on it."},
+      {t:"Define the corpus: outlets, dates, search terms, unit", why:"You need to define your set of texts before you can code them."},
+      {t:"Draft the codebook", why:"In the codebook, you write down your categories, definitions, examples and rules."},
+      {t:"Pilot with two coders and check reliability", why:"When two coders test the codebook, you find out where it’s unclear."},
+      {t:"Revise the codebook, then code the full corpus", why:"You should only use a codebook on all the texts after you’ve tested it."},
+      {t:"Count, compare and interpret, reporting limits", why:"You interpret the results at the end, and you say openly what your methods can’t show."}
     ]},
     {id:"e4u7-l5-x7", type:"mcq", q:"A researcher wants to quote word for word from posts by activists in a country where criticizing the government can lead to prison. The posts are public. What should she do?", options:[
-      {t:"Paraphrase or aggregate, and remove identifying details", ok:true, why:"Right. She should also get ethics approval, because exact quotes can be traced by search. Public visibility doesn’t remove the risk of harm; contextual integrity and do-no-harm guide the choice."},
-      {t:"Quote them exactly, since public posts carry no ethical duties", why:"This is the “it’s public” mistake. The AoIR guidelines ask researchers to weigh context and harm."},
-      {t:"Quote them but replace the usernames with “Activist A”", why:"Exact text can still be searched and traced back to the person."},
-      {t:"Ask the government’s permission first", why:"That could itself endanger the activists. Ethics review and anonymization are the right steps."}
+      {t:"Paraphrase or aggregate, and remove identifying details", ok:true, why:"People can find exact quotes with a search, so she should also get ethics approval. The posts are public, but the activists could still be harmed. Contextual integrity and the do-no-harm principle guide this choice."},
+      {t:"Quote them exactly, since public posts carry no ethical duties", why:"Many people think that anything public is free to use, but that’s a mistake. The AoIR guidelines ask researchers to weigh context and harm."},
+      {t:"Quote them but replace the usernames with “Activist A”", why:"Anyone can still search for the exact text and trace it back to the person."},
+      {t:"Ask the government’s permission first", why:"Asking the government could put the activists in danger. She needs an ethics review and should anonymize the posts."}
     ]},
     {id:"e4u7-l5-x8", type:"explain", q:"A research team will compare how newspapers in three languages framed the same summit, and plans to let a language model pre-code the articles. Explain what they must do to keep the framing analysis reliable across languages, and how they should treat the model’s codes.", size:"3–5 sentences", hint:"Does “conflict” mean the same in every language, and who checks the machine?", model:"Reliability means coders apply the same rules in the same way, and languages make that harder. The team should search in every language, using the words each side uses. They should code texts in their original languages where possible, with coders who read each language well. They should test the codebook’s translations, so that “conflict” or “responsibility” means the same thing in each language. They should also note where a frame has no close equivalent. The language model should be treated like a new coder. It should be tested against a human-coded sample, with its agreement reported and its errors checked by language, since accuracy is often lower outside English.", points:["Says search terms and coding should work in each language, ideally with coders who read it well", "Says the codebook’s translations must be tested so frames mean the same, noting missing equivalents", "Treats the language model as a new coder, tested against a human-coded sample", "Says to report its agreement and check its errors by language"]}
    ],
@@ -668,65 +668,65 @@ ICA.addUnit({
   checkpoint:["e4u7-q02","e4u7-q06","e4u7-q11","e4u7-q15","e4u7-q17","e4u7-q20","e4u7-q24","e4u7-q26","e4u7-q29","e4u7-q32","e4u7-q40","e4u7-q44"],
   cpBank:[
    {id:"e4u7-cp01", lesson:"e4u7-l1", level:1, q:"In Country R, journalists run their own ethics council, editors refuse owners’ demands to drop stories, and reporters share norms about checking facts. On which Hallin and Mancini dimension does R score high?", options:[
-     {t:"Political parallelism", why:"Political parallelism is how far outlets line up with parties. Nothing here is about party ties."},
-     {t:"The role of the state", why:"The state’s role covers subsidies, public broadcasting and censorship. Here journalists themselves set and enforce the norms."},
-     {t:"Journalistic professionalism", ok:true, why:"Right. Professionalism is how far journalists share their own norms and control their work rather than serving owners or parties."},
-     {t:"The development of media markets", why:"Media markets are about whether a mass or an elite press developed. The scenario is about journalists’ norms and autonomy."}]},
+     {t:"Political parallelism", why:"Political parallelism is how far outlets line up with parties, but the description doesn’t mention party ties."},
+     {t:"The role of the state", why:"The state’s role covers subsidies, public broadcasting and censorship. In Country R, the journalists themselves set the norms and enforce them."},
+     {t:"Journalistic professionalism", ok:true, why:"Professionalism is how far journalists share their own norms and control their own work, so that they don’t just serve owners or parties."},
+     {t:"The development of media markets", why:"This dimension asks whether a mass press or an elite press developed. The description is about the norms and autonomy of journalists."}]},
    {id:"e4u7-cp02", lesson:"e4u7-l1", level:2, q:"Mateus, a freelance reporter in Tokyo, is kept out of a ministry briefing held for its kisha club. His essay says this proves the government has captured the press. Which revision fits the unit best?", options:[
-     {t:"Keep the claim, because kisha clubs are censorship offices that each ministry runs", why:"The clubs are press clubs attached to ministries and parties, not government censorship offices, so the claim rests on a factual error."},
-     {t:"Describe the clubs as press clubs, then attribute what critics and defenders say", ok:true, why:"Right. One exclusion is an example of the critics’ point (closeness to officials, freelancers and foreign reporters kept out), not proof of capture. Defenders say the clubs secure access and accuracy. Attribute both views."},
-     {t:"Replace it with the view that the clubs have no drawbacks, since they give access", why:"That swaps one side’s view for the other’s. The critics’ points about closeness to officials and exclusion still need reporting."},
-     {t:"Add that Japan fits the Liberal model exactly, so its press cannot be captured", why:"Hallin and Mancini built their models from 18 Western cases, and Japan’s mix of NHK, huge dailies and kisha clubs doesn’t fit one box. No model rules out capture."}]},
+     {t:"Keep the claim, because kisha clubs are censorship offices that each ministry runs", why:"Kisha clubs are press clubs attached to ministries and parties, not government censorship offices. So the claim is based on a factual error."},
+     {t:"Describe the clubs as press clubs, then attribute what critics and defenders say", ok:true, why:"When Mateus is kept out once, it’s an example of what critics say (the clubs are close to officials and exclude freelancers and foreign reporters), but it doesn’t prove capture. Defenders say the clubs secure access and accuracy. He should attribute both views."},
+     {t:"Replace it with the view that the clubs have no drawbacks, since they give access", why:"Mateus would only replace one side’s view with the other’s. He still needs to report what critics say about closeness to officials and exclusion."},
+     {t:"Add that Japan fits the Liberal model exactly, so its press cannot be captured", why:"Hallin and Mancini built their models from 18 Western cases. Japan, with its mix of NHK, huge dailies and kisha clubs, doesn’t fit into one box. Also, no model rules out capture."}]},
    {id:"e4u7-cp03", lesson:"e4u7-l2", level:1, q:"A reporter covering a border war explains its causes, quotes people on all sides, and reports local efforts to stop the fighting, not only battles. Which idea is she following?", options:[
-     {t:"Episodic framing", why:"Episodic stories focus on one person or event. She is adding causes and context, which is closer to thematic coverage and to peace journalism."},
-     {t:"The indexing hypothesis", why:"Indexing says news mirrors the range of debate among officials. She is going beyond officials to all sides and local peacemakers."},
-     {t:"The CNN effect", why:"The CNN effect is about coverage pushing governments into decisions. This is a style of reporting, not an effect on policy."},
-     {t:"Peace journalism", ok:true, why:"Right. Galtung argued for peace journalism: reporting causes, voices on all sides and paths to peace, not only violence."}]},
+     {t:"Episodic framing", why:"Episodic stories focus on one person or event. She adds causes and context, so her work is closer to thematic coverage and to peace journalism."},
+     {t:"The indexing hypothesis", why:"Indexing says that the news mirrors the range of debate among officials. She goes further and talks to all sides and to local peacemakers."},
+     {t:"The CNN effect", why:"The CNN effect is about coverage that pushes governments into decisions. This question describes a style of reporting."},
+     {t:"Peace journalism", ok:true, why:"Galtung argued for peace journalism. Reporters should cover the causes, voices on all sides and ways to reach peace, not only the violence."}]},
    {id:"e4u7-cp04", lesson:"e4u7-l2", level:2, q:"After television shows the bodies of its soldiers killed abroad, a government finds it much harder to keep its troops in a peace mission. Which of Livingston’s effects is this?", options:[
-     {t:"An accelerant effect", why:"An accelerant speeds up a decision the government is already making. Here coverage makes continuing the mission harder."},
-     {t:"An impediment effect", ok:true, why:"Right. Livingston’s impediment effect is when images of casualties make intervention harder, as after the deaths of US soldiers in Mogadishu in 1993."},
-     {t:"An agenda-setting effect", why:"Agenda setting puts an issue on the list of what people think about. The mission was already on the agenda; the images make it harder to sustain."},
-     {t:"Priming", why:"Priming is about the yardsticks people use to judge leaders. Livingston’s three effects are accelerant, impediment and agenda-setting."}]},
+     {t:"An accelerant effect", why:"With an accelerant effect, coverage speeds up a decision that the government is already making. Here it makes it harder to continue the mission."},
+     {t:"An impediment effect", ok:true, why:"Livingston’s impediment effect happens when images of casualties make intervention harder. One example is what followed the deaths of US soldiers in Mogadishu in 1993."},
+     {t:"An agenda-setting effect", why:"With agenda setting, an issue becomes something that people think about. The mission was already on the agenda, and the images make it harder to keep going."},
+     {t:"Priming", why:"Priming is about the yardsticks that people use to judge leaders. Livingston’s three effects are accelerant, impediment and agenda-setting."}]},
    {id:"e4u7-cp05", lesson:"e4u7-l4", level:3, q:"Suppose researchers find a small fake-account network with almost no real engagement. It claims links to a powerful country and targets a celebrity. Several outlets rush to cover it. Which pair of ideas explains the rush and the risk?", options:[
-     {t:"Agenda setting explains the rush, and prebunking shows such coverage is always harmless", why:"Prebunking is about warning people about techniques in advance. It doesn’t show that covering a small operation is harmless."},
-     {t:"The propaganda model’s “flak” explains the rush, and the liar’s dividend shows coverage will reduce the network’s reach", why:"Flak is organized pressure on reporting, and the liar’s dividend is about dismissing genuine recordings as fake. Neither fits."},
-     {t:"News values such as elite nations, elite people and unexpectedness explain the rush; the Breakout Scale warns that coverage can give it the breakout it lacked", ok:true, why:"Right. This combines Lesson 2 (Galtung and Ruge’s news values) with Lesson 4 (Nimmo’s Breakout Scale and the risk of amplification)."},
-     {t:"Cascading activation explains the rush, and strategic silence means it must never be reported", why:"Donovan and boyd argue for strategic amplification. This means deciding deliberately what to cover and how. It is not a rule of never reporting."}]},
+     {t:"Agenda setting explains the rush, and prebunking shows such coverage is always harmless", why:"Prebunking means that you warn people about techniques in advance. It doesn’t show that it’s harmless to cover a small operation."},
+     {t:"The propaganda model’s “flak” explains the rush, and the liar’s dividend shows coverage will reduce the network’s reach", why:"Flak is organized pressure on reporting, and the liar’s dividend is about dismissing genuine recordings as fake. Neither idea fits here."},
+     {t:"News values such as elite nations, elite people and unexpectedness explain the rush; the Breakout Scale warns that coverage can give it the breakout it lacked", ok:true, why:"You need two lessons for this one. Lesson 2 has Galtung and Ruge’s news values, and Lesson 4 has Nimmo’s Breakout Scale and the risk of amplification."},
+     {t:"Cascading activation explains the rush, and strategic silence means it must never be reported", why:"Donovan and boyd argue for strategic amplification, which means that you decide deliberately what to cover and how. They don’t say that you should never report anything."}]},
    {id:"e4u7-cp06", lesson:"e4u7-l3", level:2, q:"A US-based app company decides to apply EU transparency rules to all its users worldwide, because running one standard is cheaper than running many. Which idea describes this?", options:[
-     {t:"The Brussels effect", ok:true, why:"Right. Anu Bradford argued that EU rules often spread globally because companies apply one standard everywhere."},
-     {t:"The splinternet", why:"The splinternet is the internet breaking into national or regional pieces. Here one standard spreads worldwide instead."},
-     {t:"Section 230", why:"Section 230 is a US law shielding platforms from liability for most user posts. It isn’t about EU rules spreading."},
-     {t:"Digital sovereignty", why:"Digital sovereignty is a state’s claim to control data and platforms within its borders. The spread here happens through a company’s choice."}]},
+     {t:"The Brussels effect", ok:true, why:"Anu Bradford argued that EU rules often spread around the world because companies use one standard everywhere."},
+     {t:"The splinternet", why:"The splinternet means that the internet breaks into national or regional pieces. Here one standard spreads worldwide."},
+     {t:"Section 230", why:"Section 230 is a US law that shields platforms from liability for most user posts. It has nothing to do with EU rules spreading."},
+     {t:"Digital sovereignty", why:"Digital sovereignty is a state’s claim to control data and platforms within its borders. Here the rules spread because a company chooses to use them."}]},
    {id:"e4u7-cp07", lesson:"e4u7-l3", level:2, q:"A government blocks several foreign platforms, citing national sovereignty and the spread of false information. Rights groups call it censorship. Which sentence suits a seminar paper?", options:[
-     {t:"The government censored the foreign platforms in order to silence its many critics.", why:"This states the rights groups’ view as fact. A seminar paper should attribute it."},
-     {t:"The government wisely protected its citizens from the fake news on foreign platforms.", why:"This states the government’s view as fact. A seminar paper should attribute it."},
-     {t:"The block created a splinternet, which all scholars agree strengthens sovereignty.", why:"Scholars disagree: critics warn of a splinternet, supporters defend state regulation. “All scholars agree” is false."},
-     {t:"The government cited sovereignty and false news; rights groups called it censorship.", ok:true, why:"Right. This combines Lesson 3 (digital sovereignty and its critics) with Lesson 4 (laws against false information): attribute each side, then analyze."}]},
+     {t:"The government censored the foreign platforms in order to silence its many critics.", why:"This sentence states the view of the rights groups as a fact. In a seminar paper, you should attribute it to them."},
+     {t:"The government wisely protected its citizens from the fake news on foreign platforms.", why:"This sentence states the view of the government as a fact. In a seminar paper, you should attribute it to the government."},
+     {t:"The block created a splinternet, which all scholars agree strengthens sovereignty.", why:"Scholars disagree about this. Critics warn of a splinternet, and supporters defend state regulation, so “all scholars agree” is false."},
+     {t:"The government cited sovereignty and false news; rights groups called it censorship.", ok:true, why:"This sentence attributes a view to each side, and then the paper can analyze them. It brings together digital sovereignty and its critics (Lesson 3) and laws against false information (Lesson 4)."}]},
    {id:"e4u7-cp08", lesson:"e4u7-l4", level:1, q:"Just before an election, someone leaks a candidate’s genuine medical records to damage her. In Wardle and Derakhshan’s terms, what is this?", options:[
-     {t:"Misinformation", why:"Misinformation is false content shared without intent to harm. These records are genuine and leaked to harm."},
-     {t:"Malinformation", ok:true, why:"Right. Malinformation is true information used to cause harm, such as leaking private records."},
-     {t:"Disinformation", why:"Disinformation is false and deliberate. The records here are genuine."},
-     {t:"Prebunking", why:"Prebunking is a response that warns people about manipulation techniques in advance, not a kind of harmful content."}]},
+     {t:"Misinformation", why:"Misinformation is false content that people share without wanting to cause harm. These records are genuine, and someone leaked them to do harm."},
+     {t:"Malinformation", ok:true, why:"Malinformation is true information that someone uses to cause harm, for example by leaking private records."},
+     {t:"Disinformation", why:"Disinformation is false, and people spread it on purpose. The records here are genuine."},
+     {t:"Prebunking", why:"Prebunking warns people about manipulation techniques in advance. It’s a response to harmful content, not a kind of harmful content."}]},
    {id:"e4u7-cp09", lesson:"e4u7-l4", level:3, q:"Suppose that after months of headlines about foreign fake-account networks, a survey finds that many people now trust no news at all, including accurate reporting. Which concern from the unit does this match?", options:[
-     {t:"The backfire effect, in which corrections make false beliefs even stronger", why:"The backfire effect is about corrections strengthening a false belief, and research finds it rare. The survey shows a general loss of trust."},
-     {t:"Proof that the networks broke out widely and changed many votes", why:"A survey on trust doesn’t show breakout or effects on votes. Size and impact must be measured separately."},
-     {t:"The worry that influence operations may harm trust itself most of all", ok:true, why:"Right. The lesson notes that this loss of trust may matter more than any single operation’s reach."},
-     {t:"Filter bubbles created by the ranking algorithms of news platforms", why:"Filter bubbles are about narrow exposure, and the evidence for them in news is weaker than often claimed. This is about distrust of all news."}]},
+     {t:"The backfire effect, in which corrections make false beliefs even stronger", why:"In the backfire effect, corrections strengthen a false belief, and research finds that this is rare. The survey shows that people have lost trust in general."},
+     {t:"Proof that the networks broke out widely and changed many votes", why:"A survey about trust doesn’t show that the networks broke out or changed votes. You need to measure size and impact separately."},
+     {t:"The worry that influence operations may harm trust itself most of all", ok:true, why:"The lesson says that this loss of trust may matter more than how many people any single operation reaches."},
+     {t:"Filter bubbles created by the ranking algorithms of news platforms", why:"Filter bubbles are about people who see only a narrow range of news, and the evidence for them is weaker than often claimed. In this survey, people distrust all news."}]},
    {id:"e4u7-cp10", lesson:"e4u7-l5", level:2, q:"Ana uses a language model to pre-code 50,000 Thai and English news articles for the conflict frame. What should she do next?", options:[
-     {t:"Test it like a new coder against a human-coded sample, checking each language", ok:true, why:"Right. The lesson says to test model output against human coding, report agreement and check by language, since accuracy is often lower outside English."},
-     {t:"Nothing more, because a computer model removes the coder bias that humans bring", why:"The lesson lists this as a misconception: automated tools inherit the biases of their training data and of the news they read."},
-     {t:"Report only the English results, because Thai articles are harder for models to code", why:"Dropping one language would distort a comparative study. She should test and report accuracy in both."},
-     {t:"Skip the codebook, because the model can define the frames itself from the articles", why:"A codebook makes the study replicable. Without it, no one can check what “conflict” meant."}]},
+     {t:"Test it like a new coder against a human-coded sample, checking each language", ok:true, why:"The lesson says that you should test the model’s output against human coding, report the agreement and check each language. Accuracy is often lower outside English."},
+     {t:"Nothing more, because a computer model removes the coder bias that humans bring", why:"The lesson lists this as a misconception. Automated tools inherit the biases of their training data and of the news that they read."},
+     {t:"Report only the English results, because Thai articles are harder for models to code", why:"If Ana drops one language, she distorts her comparative study. She should test and report the accuracy in both."},
+     {t:"Skip the codebook, because the model can define the frames itself from the articles", why:"With a codebook, other people can replicate the study. Without one, nobody can check what “conflict” meant."}]},
    {id:"e4u7-cp11", lesson:"e4u7-l5", level:3, q:"Suppose a research paper finds that 70% of articles about a neighboring country used the conflict frame, and concludes that readers became more hostile to that country. What is the best advice?", options:[
-     {t:"The claim stands, because 70% of articles is a clear and large majority", why:"A share of articles describes texts, not readers. However large, it can’t show what readers came to think."},
-     {t:"The claim stands, because agenda setting shows media tell people what to think", why:"Cohen’s point was the reverse: media are better at telling people what to think about than what to think."},
-     {t:"Recode the articles with inductive frames, which will then show the effect on readers", why:"Changing the coding method still only describes texts. Effects need evidence from the audience."},
-     {t:"Texts only show which frames are offered; claims about readers need audience data", ok:true, why:"Right. This combines Lesson 5 (framing analysis can’t speak to reception) with Lesson 2 (audiences can accept, negotiate or reject frames)."}]},
+     {t:"The claim stands, because 70% of articles is a clear and large majority", why:"The share of articles tells you about the texts, not about the readers. Even a very large share can’t show what readers came to think."},
+     {t:"The claim stands, because agenda setting shows media tell people what to think", why:"Cohen said the reverse: media are better at telling people what to think about than what to think."},
+     {t:"Recode the articles with inductive frames, which will then show the effect on readers", why:"Even with a different coding method, you’d still only describe texts. To show effects, you need evidence from the audience."},
+     {t:"Texts only show which frames are offered; claims about readers need audience data", ok:true, why:"Framing analysis can’t tell you how readers react (Lesson 5). Audiences can accept, negotiate or reject a frame (Lesson 2)."}]},
    {id:"e4u7-cp12", lesson:"e4u7-l5", level:3, q:"Kofi will study how newspapers framed a trade deal in a country with high political parallelism. Which choice of outlets is strongest?", options:[
-     {t:"Two papers with the same party ties, to keep the sample consistent", why:"In a system with high parallelism, choosing one camp would build bias into the sample and hide the contrast."},
-     {t:"Papers from different political camps, perhaps plus the public broadcaster, chosen for reach and leaning and justified in the methods section", ok:true, why:"Right. This combines Lesson 1 (political parallelism) with Lesson 5 (choose outlets by reach, ownership or leaning, and say so)."},
-     {t:"Whichever papers appear first in a database search", why:"Outlets should be chosen and justified on purpose, not left to the order of search results."},
-     {t:"Only the largest commercial paper, because commercial media are neutral", why:"Commercial media are not automatically neutral, and the lesson warns that a free market doesn’t guarantee free media."}]},
+     {t:"Two papers with the same party ties, to keep the sample consistent", why:"In a system with high parallelism, outlets from only one camp would build bias into the sample and hide the contrast."},
+     {t:"Papers from different political camps, perhaps plus the public broadcaster, chosen for reach and leaning and justified in the methods section", ok:true, why:"Because political parallelism is high (Lesson 1), Kofi needs papers from different camps. He should choose outlets by reach, ownership or leaning and say so in his paper (Lesson 5)."},
+     {t:"Whichever papers appear first in a database search", why:"Kofi should choose his outlets on purpose and justify them. He shouldn’t leave the choice to the order of the search results."},
+     {t:"Only the largest commercial paper, because commercial media are neutral", why:"Commercial media aren’t automatically neutral. The lesson warns that a free market doesn’t guarantee free media."}]},
   ],
   codex:[
    {id:"media-systems", title:"Comparing media systems", aka:["Hallin and Mancini’s three models","Media system typologies"], tags:["media","comparative politics","international studies"],
@@ -1142,233 +1142,233 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"e4u7-q01", lesson:"e4u7-l1", level:1, q:"How many countries did Hallin and Mancini compare in *Comparing Media Systems* (2004), and where?", options:[
-     {t:"18 democracies in Western Europe and North America", ok:true, why:"Correct. They stressed that the models were built from these cases and might not travel elsewhere."},
-     {t:"180 countries and territories worldwide", why:"That is the coverage of RSF’s World Press Freedom Index."},
-     {t:"48 markets on every continent", why:"That is the coverage of the *Digital News Report 2026*."},
-     {t:"The Soviet Union, the United States, Britain and China", why:"That is closer to the Cold War scope of *Four Theories of the Press* (1956)."}]},
+     {t:"18 democracies in Western Europe and North America", ok:true, why:"Hallin and Mancini stressed that they built their models from these cases and that the models might not travel elsewhere."},
+     {t:"180 countries and territories worldwide", why:"RSF’s World Press Freedom Index covers this many countries and territories."},
+     {t:"48 markets on every continent", why:"The *Digital News Report 2026* covers this many markets."},
+     {t:"The Soviet Union, the United States, Britain and China", why:"This list is closer to *Four Theories of the Press* (1956), with its Cold War scope."}]},
    {id:"e4u7-q02", lesson:"e4u7-l1", level:2, q:"In Country P, the main newspapers are read mostly by political elites, each is close to a party, and governments have long used state advertising to reward friendly outlets. Which model does it most resemble?", options:[
-     {t:"Polarized Pluralist", ok:true, why:"Correct. An elite press, high political parallelism and instrumentalization by governments are its core features."},
-     {t:"Democratic Corporatist", why:"That model has a mass press and strong professionalism; the state supports media but protects press freedom."},
-     {t:"Liberal", why:"The Liberal model has commercial, neutral-professional media and a limited state role."},
-     {t:"Soviet communist", why:"That is a category from *Four Theories of the Press*, and the country described has competing party-linked papers, not one party’s monopoly."}]},
+     {t:"Polarized Pluralist", ok:true, why:"In this model, elites read the press, outlets are close to parties (high political parallelism), and governments use the media for their own purposes."},
+     {t:"Democratic Corporatist", why:"The Democratic Corporatist model has a mass press and strong professionalism. The state supports the media but protects press freedom."},
+     {t:"Liberal", why:"In the Liberal model, media are commercial and professionally neutral, and the state plays a limited role."},
+     {t:"Soviet communist", why:"This category comes from *Four Theories of the Press*. Country P has competing papers with party links, not a monopoly of one party."}]},
    {id:"e4u7-q03", lesson:"e4u7-l1", level:1, q:"Which is one of RSF’s five World Press Freedom Index indicators?", options:[
-     {t:"The economic context", ok:true, why:"Correct. The five are political, legal, economic, sociocultural and safety."},
-     {t:"Internet speed", why:"Not an RSF indicator; connectivity is measured by other bodies."},
-     {t:"Number of newspapers per person", why:"Circulation is a Hallin and Mancini dimension, not an RSF indicator."},
-     {t:"Public trust in news", why:"Trust is measured by surveys such as the *Digital News Report*, not by RSF’s indicators."}]},
+     {t:"The economic context", ok:true, why:"RSF’s five indicators are political, legal, economic, sociocultural and safety."},
+     {t:"Internet speed", why:"RSF doesn’t use internet speed as an indicator. Other bodies measure connectivity."},
+     {t:"Number of newspapers per person", why:"Newspaper circulation belongs to one of Hallin and Mancini’s dimensions. RSF doesn’t use it as an indicator."},
+     {t:"Public trust in news", why:"Surveys such as the *Digital News Report* measure trust. RSF’s indicators don’t include it."}]},
    {id:"e4u7-q04", lesson:"e4u7-l1", level:2, q:"Suppose a student writes: “Freedom House’s *Freedom of the Press 2025* report shows…”. What should the tutor point out?", options:[
-     {t:"That report ended after its 2017 edition", ok:true, why:"Correct. Media freedom now appears in *Freedom in the World* and *Freedom on the Net*. Checking that a source still exists, and in what form, is part of using indices well."},
+     {t:"That report ended after its 2017 edition", ok:true, why:"Media freedom now appears in *Freedom in the World* and *Freedom on the Net*. When you use an index, always check that the source still exists and in what form."},
      {t:"Freedom House only measures economic freedom", why:"Freedom House measures political rights and civil liberties, including media freedom."},
-     {t:"The report is published by RSF, not Freedom House", why:"RSF publishes the World Press Freedom Index, a different product."},
-     {t:"Nothing: the citation is correct", why:"There is no 2025 *Freedom of the Press* report."}]},
+     {t:"The report is published by RSF, not Freedom House", why:"RSF publishes the World Press Freedom Index, which is a different product."},
+     {t:"Nothing: the citation is correct", why:"The citation can’t be right, because there’s no *Freedom of the Press* report for 2025."}]},
    {id:"e4u7-q05", lesson:"e4u7-l1", level:1, q:"What does “media capture” mean?", options:[
-     {t:"Outlets serving the powerful instead of the public", ok:true, why:"Correct. Outlets serve governments or business allies through ownership, advertising, licenses or other pressure. Capture can occur even where formal press freedom exists."},
-     {t:"Journalists recording video of events", why:"That is a literal reading; the term is about control of media."},
-     {t:"A platform’s algorithm choosing what appears in feeds", why:"That is recommendation or ranking, not capture."},
-     {t:"The arrest of journalists", why:"Arrests are a safety issue measured by indices; capture works mostly through economic and political pressure."}]},
+     {t:"Outlets serving the powerful instead of the public", ok:true, why:"Captured outlets serve governments or their business allies because of ownership, advertising, licenses or other pressure. This can happen even in countries where the press is formally free."},
+     {t:"Journalists recording video of events", why:"You’ve taken “capture” literally. The term is about who controls the media."},
+     {t:"A platform’s algorithm choosing what appears in feeds", why:"When an algorithm chooses what you see, that’s called recommendation or ranking."},
+     {t:"The arrest of journalists", why:"Arrests are a safety issue, and indices measure them. Capture works mostly through economic and political pressure."}]},
    {id:"e4u7-q06", lesson:"e4u7-l1", level:3, q:"Country Q climbs ten places in a press freedom index, but its overall score barely changes. What is the most careful reading?", options:[
-     {t:"Other countries’ scores fell, so the rank rose without much real change in Q; check the scores and indicators", ok:true, why:"Correct. Ranks are relative: they can move because of others. Scores and indicator breakdowns tell you more."},
-     {t:"Press freedom in Q has improved dramatically", why:"A rank rise with a stable score doesn’t show a dramatic change in Q itself."},
-     {t:"The index must have made an error", why:"Nothing suggests an error; this is how relative rankings work."},
-     {t:"Q’s government must have paid for a better rank", why:"There’s no evidence for this, and the pattern has an ordinary explanation."}]},
+     {t:"Other countries’ scores fell, so the rank rose without much real change in Q; check the scores and indicators", ok:true, why:"Ranks are relative, so a country can move up because others move down. The scores and the indicators tell you more."},
+     {t:"Press freedom in Q has improved dramatically", why:"The score is almost the same, so the higher rank doesn’t show a dramatic change in Q itself."},
+     {t:"The index must have made an error", why:"The numbers don’t suggest an error. A relative ranking can change like this."},
+     {t:"Q’s government must have paid for a better rank", why:"The question gives no sign of this, and there’s an ordinary explanation for the pattern."}]},
    {id:"e4u7-q07", lesson:"e4u7-l1", level:2, q:"Two publicly funded broadcasters are compared. Which evidence best shows whether each is public service or state media?", options:[
-     {t:"Who appoints the leaders and how editors are protected", ok:true, why:"Correct. Also check whether coverage scrutinizes the government. Governance and editorial track record, not funding, distinguish the two."},
-     {t:"Their annual budgets", why:"Budget size says nothing about independence."},
-     {t:"Whether they broadcast in several languages and regions", why:"Many independent and state-controlled broadcasters are multilingual."},
-     {t:"Their audience ratings", why:"Popularity doesn’t show who controls the content."}]},
+     {t:"Who appoints the leaders and how editors are protected", ok:true, why:"Funding doesn’t tell them apart, but governance and the editorial track record do. You should also check whether the coverage examines the government critically."},
+     {t:"Their annual budgets", why:"The size of the budget doesn’t tell you how independent a broadcaster is."},
+     {t:"Whether they broadcast in several languages and regions", why:"Many broadcasters use several languages, and some of them are independent while others are controlled by the state."},
+     {t:"Their audience ratings", why:"A broadcaster can be popular whoever controls its content."}]},
    {id:"e4u7-q08", lesson:"e4u7-l1", level:3, q:"A paper places a Southeast Asian country in Hallin and Mancini’s Liberal model because its media are commercial. A reviewer objects. Which objection is strongest?", options:[
-     {t:"Ownership is only one of four dimensions", ok:true, why:"Correct. Parallelism, professionalism and the state’s role may point elsewhere, and the models were built for Western cases. A placement needs evidence on all four dimensions, with awareness that the models stretch poorly outside their original cases."},
-     {t:"Asian countries can never be compared with Western ones", why:"Comparison is possible and common; the point is to do it carefully."},
-     {t:"The Liberal model only applies to the United States", why:"It also covers Britain, Ireland and Canada."},
-     {t:"Commercial media don’t exist in Southeast Asia", why:"They clearly do; the issue is whether commerce alone defines the system."}]},
+     {t:"Ownership is only one of four dimensions", ok:true, why:"Parallelism, professionalism and the state’s role may point to a different model. You need evidence on all four dimensions, and you should remember that the models were built for Western cases and don’t stretch well to others."},
+     {t:"Asian countries can never be compared with Western ones", why:"Researchers can compare these countries, and they often do. They just need to do it carefully."},
+     {t:"The Liberal model only applies to the United States", why:"The Liberal model also covers Britain, Ireland and Canada."},
+     {t:"Commercial media don’t exist in Southeast Asia", why:"Southeast Asia clearly has commercial media. The question is whether commerce alone defines the system."}]},
    {id:"e4u7-q09", lesson:"e4u7-l1", level:1, q:"According to the *Digital News Report 2026*, what happened to online news access across its 48 markets?", options:[
-     {t:"Social and video networks overtook news websites and apps for the first time", ok:true, why:"Correct: 54% against 51%."},
-     {t:"Print newspapers became the main source again", why:"Print continued to decline; the change was toward platforms."},
-     {t:"AI chatbots became the main source for most people", why:"Weekly use of chatbots for news was 10%."},
-     {t:"Trust in news reached a record high", why:"Trust fell to 37%, the lowest since 2015."}]},
+     {t:"Social and video networks overtook news websites and apps for the first time", ok:true, why:"Social and video networks reached 54%, and news websites and apps reached 51%."},
+     {t:"Print newspapers became the main source again", why:"Print continued to decline, and people moved toward platforms."},
+     {t:"AI chatbots became the main source for most people", why:"Only 10% of people used chatbots for news every week."},
+     {t:"Trust in news reached a record high", why:"Trust in news fell to 37%, which is the lowest since 2015."}]},
    /* Lesson 2 */
    {id:"e4u7-q10", lesson:"e4u7-l2", level:1, q:"Which statement captures agenda setting best?", options:[
-     {t:"Media influence what people think about more than what they think", ok:true, why:"Correct. This is Cohen’s formulation, tested by McCombs and Shaw."},
-     {t:"Media decide how people vote", why:"Agenda setting is about issue salience, not direct persuasion."},
-     {t:"Governments set newspapers’ daily agendas by law", why:"That describes control, not the agenda-setting effect."},
-     {t:"Audiences choose only news that agrees with them", why:"That describes selective exposure."}]},
+     {t:"Media influence what people think about more than what they think", ok:true, why:"Cohen put the idea this way, and McCombs and Shaw tested it."},
+     {t:"Media decide how people vote", why:"Agenda setting is about which issues seem important. It isn’t about persuading people directly."},
+     {t:"Governments set newspapers’ daily agendas by law", why:"If a government did this, it would be controlling the press. The agenda-setting effect is something else."},
+     {t:"Audiences choose only news that agrees with them", why:"When people choose only news that agrees with them, it’s called selective exposure."}]},
    {id:"e4u7-q11", lesson:"e4u7-l2", level:2, q:"A news story says: “A new trade pact will cost thousands of jobs. Negotiators ignored workers. Parliament should reject it.” Which sentence performs Entman’s treatment recommendation?", options:[
-     {t:"“Parliament should reject it.”", ok:true, why:"Correct. It proposes what should be done, the remedy."},
-     {t:"“A new trade pact will cost thousands of jobs.”", why:"This defines the problem."},
-     {t:"“Negotiators ignored workers.”", why:"This assigns cause and moral blame, not a remedy."},
-     {t:"None: news stories never recommend remedies", why:"Frames often include a remedy, stated or implied."}]},
+     {t:"“Parliament should reject it.”", ok:true, why:"This sentence says what should be done, so it suggests a remedy."},
+     {t:"“A new trade pact will cost thousands of jobs.”", why:"This sentence says what the problem is."},
+     {t:"“Negotiators ignored workers.”", why:"This sentence says who caused the problem and who is morally to blame. It doesn’t suggest a remedy."},
+     {t:"None: news stories never recommend remedies", why:"Frames often do include a remedy. Sometimes it’s stated, and sometimes it’s only implied."}]},
    {id:"e4u7-q12", lesson:"e4u7-l2", level:1, q:"Who proposed twelve news values in “The Structure of Foreign News” (1965)?", options:[
-     {t:"Johan Galtung and Mari Holmboe Ruge", ok:true, why:"Correct. They studied Norwegian coverage of the Congo, Cuba and Cyprus crises."},
-     {t:"Maxwell McCombs and Donald Shaw", why:"They wrote the 1972 agenda-setting study."},
-     {t:"Edward Herman and Noam Chomsky", why:"They wrote *Manufacturing Consent* (1988)."},
-     {t:"Daniel Hallin and Paolo Mancini", why:"They compared media systems (2004)."}]},
+     {t:"Johan Galtung and Mari Holmboe Ruge", ok:true, why:"Galtung and Ruge studied how the Norwegian press covered the Congo, Cuba and Cyprus crises."},
+     {t:"Maxwell McCombs and Donald Shaw", why:"McCombs and Shaw wrote the agenda-setting study of 1972."},
+     {t:"Edward Herman and Noam Chomsky", why:"Herman and Chomsky wrote *Manufacturing Consent* (1988)."},
+     {t:"Daniel Hallin and Paolo Mancini", why:"Hallin and Mancini compared media systems (2004)."}]},
    {id:"e4u7-q13", lesson:"e4u7-l2", level:2, q:"In an experiment, viewers who saw stories about one homeless family blamed the family; viewers who saw a report on housing policy blamed the government. Which finding does this match?", options:[
-     {t:"Episodic and thematic framing", ok:true, why:"Correct. This is Iyengar’s finding: episodic coverage encouraged individual blame, thematic coverage societal blame."},
-     {t:"Priming of leaders’ evaluations", why:"Priming concerns the standards used to judge leaders, not who is blamed for a problem."},
-     {t:"Indexing", why:"Indexing is about news following elite debate."},
-     {t:"The CNN effect on government policy", why:"That is about policy change, not audience attributions of blame."}]},
+     {t:"Episodic and thematic framing", ok:true, why:"Iyengar found this. After episodic coverage, viewers tended to blame individuals, and after thematic coverage they tended to blame society."},
+     {t:"Priming of leaders’ evaluations", why:"Priming is about how people judge leaders. It doesn’t say who they blame for a problem."},
+     {t:"Indexing", why:"Indexing means that the news follows elite debate."},
+     {t:"The CNN effect on government policy", why:"The CNN effect is about policy changes, not about who the audience blames."}]},
    {id:"e4u7-q14", lesson:"e4u7-l2", level:3, q:"A government is firmly committed to staying out of a distant civil war. Coverage becomes intensely critical, with images of civilian suffering. What does Robinson’s model predict?", options:[
-     {t:"Policy is likely to hold, since it is settled", ok:true, why:"Correct. Media influence depends on policy uncertainty. With a settled policy, even critical, empathy-framed coverage is unlikely to force a change, as in his Kosovo case."},
-     {t:"The government will intervene within days", why:"That is the strong CNN effect claim the model rejects for settled policies."},
-     {t:"Coverage will stop because of indexing", why:"Indexing would predict coverage follows elite debate; the scenario says coverage is already critical."},
-     {t:"Nothing can be predicted about media and policy", why:"The model makes a clear conditional prediction."}]},
+     {t:"Policy is likely to hold, since it is settled", ok:true, why:"In Robinson’s model, media only have influence when a policy is uncertain. This policy is settled, so even critical coverage with empathy for the victims is unlikely to force a change, as in his Kosovo case."},
+     {t:"The government will intervene within days", why:"This would be the strong version of the CNN effect. The model rejects it when a policy is settled."},
+     {t:"Coverage will stop because of indexing", why:"Indexing would predict that coverage follows elite debate, but the question says that the coverage is already critical."},
+     {t:"Nothing can be predicted about media and policy", why:"The model does make a clear prediction, and it depends on certain conditions."}]},
    {id:"e4u7-q15", lesson:"e4u7-l2", level:2, q:"Which of these is one of Herman and Chomsky’s five filters?", options:[
-     {t:"Reliance on official sources", ok:true, why:"Correct. This is sourcing: reliance on official and corporate sources. The others are ownership, advertising, flak and an enemy ideology."},
-     {t:"Algorithmic ranking of stories by platforms", why:"The model was written in 1988, before platforms; ranking isn’t one of the five."},
-     {t:"Fact-checking", why:"Not a filter in the model."},
-     {t:"Peace journalism in conflict reporting", why:"That is Galtung’s normative proposal."}]},
+     {t:"Reliance on official sources", ok:true, why:"This filter is called sourcing, and it means that journalists rely on official and corporate sources. The other four are ownership, advertising, flak and an enemy ideology."},
+     {t:"Algorithmic ranking of stories by platforms", why:"Herman and Chomsky wrote about the model in 1988, before there were platforms, so ranking isn’t one of the five."},
+     {t:"Fact-checking", why:"The model doesn’t have a filter for fact-checking."},
+     {t:"Peace journalism in conflict reporting", why:"Peace journalism is Galtung’s normative proposal."}]},
    {id:"e4u7-q16", lesson:"e4u7-l2", level:3, q:"Suppose a study finds that coverage of a foreign war turned critical only after senior politicians began disagreeing about it. Which explanation fits best?", options:[
-     {t:"Indexing to the range of elite debate", ok:true, why:"Correct. This is Bennett’s hypothesis, and Hallin’s Vietnam finding."},
-     {t:"Agenda setting by the public", why:"The change follows elite disagreement, not public priorities."},
-     {t:"The CNN effect", why:"Here media follow elites rather than drive policy."},
-     {t:"The news value of unexpectedness and surprise", why:"Unexpectedness explains whether events get covered, not when coverage turns critical."}]},
+     {t:"Indexing to the range of elite debate", ok:true, why:"This is Bennett’s hypothesis, and Hallin found the same pattern for Vietnam."},
+     {t:"Agenda setting by the public", why:"The coverage changed after politicians disagreed. It didn’t follow the priorities of the public."},
+     {t:"The CNN effect", why:"The media follow the elites here. They don’t drive the policy."},
+     {t:"The news value of unexpectedness and surprise", why:"Unexpectedness explains whether an event gets covered. It doesn’t explain when coverage turns critical."}]},
    {id:"e4u7-q17", lesson:"e4u7-l2", level:3, q:"Suppose researchers count foreign news stories in a country’s press: most stories about one region concern disasters, coups or epidemics. Which concept, and which old debate, fit best?", options:[
-     {t:"News values, and the NWICO debate at UNESCO", ok:true, why:"Correct. Galtung and Ruge’s negativity and elite-nation bias produce crisis-only coverage, the complaint behind calls for a New World Information and Communication Order."},
-     {t:"Priming and the Chapel Hill study", why:"Neither explains why coverage of a region is mostly negative."},
-     {t:"Connective action and online protest in the Arab uprisings", why:"Those concern protest organization online."},
-     {t:"The liar’s dividend and deepfakes", why:"Those concern synthetic media, not story selection."}]},
+     {t:"News values, and the NWICO debate at UNESCO", ok:true, why:"Galtung and Ruge’s news values favor negative events and elite nations, so some regions only appear in a crisis. Complaints about this led to calls for a New World Information and Communication Order."},
+     {t:"Priming and the Chapel Hill study", why:"Neither of these explains why the coverage of a region is mostly negative."},
+     {t:"Connective action and online protest in the Arab uprisings", why:"These ideas are about how people organize protests online."},
+     {t:"The liar’s dividend and deepfakes", why:"These ideas are about synthetic media, not about which stories get chosen."}]},
    {id:"e4u7-q18", lesson:"e4u7-l2", level:1, q:"Which is a major criticism of the propaganda model?", options:[
-     {t:"It is hard to falsify and neglects journalists’ agency", ok:true, why:"Correct. It leaves little room for journalists’ agency. These are two of the most common critiques."},
-     {t:"It ignores ownership", why:"Ownership is its first filter."},
-     {t:"It was only about social media", why:"It was written about pre-internet US mass media."},
-     {t:"It claims governments directly censor every news story", why:"It explains consensus without direct censorship."}]},
+     {t:"It is hard to falsify and neglects journalists’ agency", ok:true, why:"These are two of the most common critiques. The model leaves little room for what journalists decide themselves."},
+     {t:"It ignores ownership", why:"Ownership is the first of the model’s five filters."},
+     {t:"It was only about social media", why:"Herman and Chomsky wrote about US mass media before the internet."},
+     {t:"It claims governments directly censor every news story", why:"The model explains why the media agree without direct censorship."}]},
    /* Lesson 3 */
    {id:"e4u7-q19", lesson:"e4u7-l3", level:1, q:"In Habermas’s 1962 account, what is the public sphere?", options:[
-     {t:"The space where people discuss common affairs", ok:true, why:"Correct. There people form public opinion. Habermas located it between private life and the state, in coffee houses, salons and the press."},
-     {t:"All government-owned media", why:"The public sphere is about citizens’ debate, not state ownership."},
-     {t:"The set of publicly listed media companies in a country", why:"“Public” here means open debate, not stock market listing."},
-     {t:"Any place outdoors", why:"It is a social and communicative space, not a physical category."}]},
+     {t:"The space where people discuss common affairs", ok:true, why:"In the public sphere, people form public opinion together. Habermas placed it between private life and the state, in coffee houses, salons and the press."},
+     {t:"All government-owned media", why:"The public sphere is about debate among citizens. It doesn’t mean that the state owns the media."},
+     {t:"The set of publicly listed media companies in a country", why:"Here “public” means that the debate is open. It has nothing to do with the stock market."},
+     {t:"Any place outdoors", why:"The public sphere is a social space where people communicate. It isn’t a kind of physical place."}]},
    {id:"e4u7-q20", lesson:"e4u7-l3", level:2, q:"A critic says Habermas’s coffee-house public excluded women and workers, who built their own spaces of debate. Whose argument is this?", options:[
-     {t:"Nancy Fraser’s, on counterpublics (1990)", ok:true, why:"Correct. “Rethinking the Public Sphere” argued for plural publics, including counterpublics of excluded groups."},
-     {t:"Yochai Benkler’s, on the networked public sphere", why:"Benkler wrote about the internet’s networked public sphere."},
-     {t:"Evgeny Morozov’s, on the net delusion", why:"Morozov wrote about digital tools and authoritarian control."},
-     {t:"Robert Entman’s, on framing", why:"Entman defined news framing."}]},
+     {t:"Nancy Fraser’s, on counterpublics (1990)", ok:true, why:"In “Rethinking the Public Sphere”, Fraser argued that there are many publics, including counterpublics of excluded groups."},
+     {t:"Yochai Benkler’s, on the networked public sphere", why:"Benkler wrote about the networked public sphere of the internet."},
+     {t:"Evgeny Morozov’s, on the net delusion", why:"Morozov wrote about digital tools and how authoritarian states use them for control."},
+     {t:"Robert Entman’s, on framing", why:"Entman is known for his definition of news framing."}]},
    {id:"e4u7-q21", lesson:"e4u7-l3", level:2, q:"A movement grows from nothing to huge marches in two weeks, coordinated online, but collapses when it must negotiate. Which scholar’s argument does this illustrate?", options:[
-     {t:"Tufekci’s networked protest", ok:true, why:"Correct. Zeynep Tufekci argues that digital tools let movements scale fast without building organizational capacity. *Twitter and Tear Gas* (2017) calls this the power and fragility of networked protest."},
-     {t:"Habermas’s refeudalization", why:"That concerns the decline of the public sphere under mass media."},
-     {t:"Herman and Chomsky’s flak filter", why:"Flak is pressure on media, not movement fragility."},
-     {t:"Galtung’s news values", why:"News values explain coverage, not movement organization."}]},
+     {t:"Tufekci’s networked protest", ok:true, why:"Zeynep Tufekci argues that digital tools help movements to grow fast, but they don’t build the ability to organize. In *Twitter and Tear Gas* (2017), she calls this the power and fragility of networked protest."},
+     {t:"Habermas’s refeudalization", why:"Refeudalization is about how the public sphere declined under mass media."},
+     {t:"Herman and Chomsky’s flak filter", why:"Flak is pressure on the media. It doesn’t explain why a movement is fragile."},
+     {t:"Galtung’s news values", why:"News values explain what gets covered, not how a movement is organized."}]},
    {id:"e4u7-q22", lesson:"e4u7-l3", level:1, q:"How many internet shutdowns did Access Now count for 2025?", options:[
-     {t:"At least 313, in 52 countries", ok:true, why:"Correct, from its report published in March 2026."},
-     {t:"About 30, in 5 countries", why:"Far too low."},
-     {t:"Over 3,000, in 150 countries", why:"Far too high."},
-     {t:"None, because shutdowns ended in 2020", why:"Shutdowns continued and reached a record."}]},
+     {t:"At least 313, in 52 countries", ok:true, why:"This number comes from the report that Access Now published in March 2026."},
+     {t:"About 30, in 5 countries", why:"This number is far too low."},
+     {t:"Over 3,000, in 150 countries", why:"This number is far too high."},
+     {t:"None, because shutdowns ended in 2020", why:"Shutdowns didn’t end in 2020. They continued and reached a record."}]},
    {id:"e4u7-q23", lesson:"e4u7-l3", level:3, q:"A columnist cites the 2023 Facebook and Instagram experiments as proof that “algorithms are harmless everywhere”. What is the best response?", options:[
-     {t:"The studies covered one country, one election and a few months on Meta’s platforms, so they can’t show that", ok:true, why:"Correct. They found no measurable polarization effect from certain feed changes in that setting; generalizing further goes beyond the evidence."},
-     {t:"The studies found algorithms caused polarization", why:"They did not detect such an effect for the changes tested."},
-     {t:"The studies were never peer reviewed", why:"They were published in *Science* and *Nature*."},
-     {t:"Experiments can never tell us anything about platforms", why:"They can; the issue is the scope of the conclusions."}]},
+     {t:"The studies covered one country, one election and a few months on Meta’s platforms, so they can’t show that", ok:true, why:"In that setting, certain changes to the feed had no measurable effect on polarization. If you generalize further, you go beyond the evidence."},
+     {t:"The studies found algorithms caused polarization", why:"The studies didn’t detect an effect like that for the changes that they tested."},
+     {t:"The studies were never peer reviewed", why:"The studies were published in *Science* and *Nature*."},
+     {t:"Experiments can never tell us anything about platforms", why:"Experiments can tell us things about platforms. You just need to be careful about how far the conclusions go."}]},
    {id:"e4u7-q24", lesson:"e4u7-l3", level:2, q:"Which description of the EU’s Digital Services Act is accurate?", options:[
-     {t:"Very large platforms must reduce systemic risks", ok:true, why:"Correct. Platforms with 45 million or more EU users must assess and reduce systemic risks, and fines can reach 6% of global turnover. These are the core duties and penalties for very large online platforms."},
-     {t:"It bans all political content on platforms", why:"It sets risk and transparency duties; it doesn’t ban political content."},
-     {t:"It only applies to companies based in EU member states", why:"It applies to services offered in the EU wherever the company is based."},
-     {t:"It replaced Section 230 of US law on platform liability", why:"Section 230 is US law; the DSA is EU law."}]},
+     {t:"Very large platforms must reduce systemic risks", ok:true, why:"Platforms with 45 million or more EU users must assess and reduce systemic risks. If they don’t, fines can reach 6% of global turnover."},
+     {t:"It bans all political content on platforms", why:"The act doesn’t ban political content. It sets duties about risks and transparency."},
+     {t:"It only applies to companies based in EU member states", why:"The act applies to services that are offered in the EU, wherever the company is based."},
+     {t:"It replaced Section 230 of US law on platform liability", why:"Section 230 is US law, and the DSA is EU law, so one can’t replace the other."}]},
    {id:"e4u7-q25", lesson:"e4u7-l3", level:3, q:"A student must describe the Hong Kong protests of 2019 in a seminar paper. Which sentence is most appropriate?", options:[
-     {t:"“Supporters saw a fight for freedoms; officials saw foreign-backed unrest.”", ok:true, why:"Correct. It attributes each interpretation; a full paragraph would add the facts, such as protests against an extradition bill drawing very large numbers."},
-     {t:"“Brave Hongkongers rose up against tyranny and fought for the freedom of their city.”", why:"This adopts one side’s framing as the author’s own."},
-     {t:"“Foreign-backed rioters attacked the city.”", why:"This adopts the authorities’ framing as fact."},
-     {t:"“Twitter caused the protests.”", why:"This is inaccurate and technologically determinist. LIHKG and Telegram were more central, and causes were political."}]},
+     {t:"“Supporters saw a fight for freedoms; officials saw foreign-backed unrest.”", ok:true, why:"This sentence says who holds each view. A full paragraph would add the facts, such as protests against an extradition bill that drew very large numbers."},
+     {t:"“Brave Hongkongers rose up against tyranny and fought for the freedom of their city.”", why:"Here the author adopts one side’s framing as their own."},
+     {t:"“Foreign-backed rioters attacked the city.”", why:"Here the author presents the authorities’ framing as a fact."},
+     {t:"“Twitter caused the protests.”", why:"This sentence isn’t accurate, and it’s technologically determinist. LIHKG and Telegram were more central, and the causes were political."}]},
    {id:"e4u7-q26", lesson:"e4u7-l3", level:3, q:"After false rumors on a messaging app are linked to violence, the company limits how many chats a message can be forwarded to. Which concept best describes this kind of response?", options:[
-     {t:"Platform governance through product design (friction), not content removal", ok:true, why:"Correct. WhatsApp’s forwarding limits (India 2018, worldwide 2019) slow spread without judging each message."},
-     {t:"Indexing", why:"Indexing is about news following elite debate."},
-     {t:"An internet shutdown", why:"A shutdown cuts access entirely; this limits one feature."},
-     {t:"Prebunking", why:"Prebunking warns users about techniques in advance; this changes how the app works."}]},
+     {t:"Platform governance through product design (friction), not content removal", ok:true, why:"WhatsApp’s forwarding limits (India 2018, worldwide 2019) slow down how messages spread, and nobody has to judge each message."},
+     {t:"Indexing", why:"Indexing means that the news follows elite debate."},
+     {t:"An internet shutdown", why:"A shutdown cuts off access completely. Here the company only limits one feature."},
+     {t:"Prebunking", why:"Prebunking warns users about techniques in advance. Here the company changes how the app works."}]},
    {id:"e4u7-q27", lesson:"e4u7-l3", level:1, q:"What did Bennett and Segerberg call protest organized through personalized sharing on digital networks?", options:[
-     {t:"Connective action", ok:true, why:"Correct. They contrasted it with collective action built on formal organizations."},
-     {t:"Cascading activation", why:"That is Entman’s model of foreign policy framing."},
-     {t:"Resource mobilization", why:"That is McCarthy and Zald’s theory of movement resources."},
-     {t:"Agenda building", why:"That is research on who shapes the media agenda."}]},
+     {t:"Connective action", ok:true, why:"Bennett and Segerberg contrasted this with collective action, which is built on formal organizations."},
+     {t:"Cascading activation", why:"Cascading activation is Entman’s model of how foreign policy is framed."},
+     {t:"Resource mobilization", why:"Resource mobilization is McCarthy and Zald’s theory about the resources of movements."},
+     {t:"Agenda building", why:"Agenda building is research on who shapes the media agenda."}]},
    /* Lesson 4 */
    {id:"e4u7-q28", lesson:"e4u7-l4", level:1, q:"Who introduced the term “information disorder” in a 2017 Council of Europe report?", options:[
-     {t:"Claire Wardle and Hossein Derakhshan", ok:true, why:"Correct. Their report preferred “information disorder” to the vague term “fake news”."},
+     {t:"Claire Wardle and Hossein Derakhshan", ok:true, why:"Wardle and Derakhshan preferred “information disorder” in their report because “fake news” is too vague."},
      {t:"Harold Lasswell", why:"Lasswell analyzed propaganda in 1927."},
      {t:"Ben Nimmo", why:"Nimmo created the Breakout Scale (2020)."},
-     {t:"Robert Chesney and Danielle Citron", why:"They described the liar’s dividend (2019)."}]},
+     {t:"Robert Chesney and Danielle Citron", why:"Chesney and Citron described the liar’s dividend (2019)."}]},
    {id:"e4u7-q29", lesson:"e4u7-l4", level:2, q:"A network of 5,000 fake accounts posts on 40 platforms, but its posts are only liked by its own accounts. A newspaper then runs a front-page story about it. What risk does this create?", options:[
-     {t:"It may give the operation a breakout", ok:true, why:"Correct. Coverage may achieve the mainstream breakout the operation couldn’t achieve alone, moving it up the Breakout Scale, which is why “strategic silence” is debated."},
-     {t:"None: coverage always reduces an operation’s reach", why:"Coverage can raise awareness, but it can also amplify."},
-     {t:"The operation automatically reaches category 6", why:"Category 6 needs a policy response or a call for violence."},
-     {t:"It proves the operation changed public opinion", why:"Coverage of an operation is not evidence of its effect on opinion."}]},
+     {t:"It may give the operation a breakout", ok:true, why:"The operation couldn’t reach the mainstream alone, but a front-page story may give it that breakout and move it up the Breakout Scale. This is why people debate “strategic silence”."},
+     {t:"None: coverage always reduces an operation’s reach", why:"Coverage can make people aware of an operation, but it can also amplify it."},
+     {t:"The operation automatically reaches category 6", why:"An operation only reaches category 6 with a policy response or a call for violence."},
+     {t:"It proves the operation changed public opinion", why:"A story about an operation doesn’t show that the operation had an effect on opinion."}]},
    {id:"e4u7-q30", lesson:"e4u7-l4", level:1, q:"Which statement about documented influence operations is accurate?", options:[
-     {t:"They have been run by democracies too", ok:true, why:"Correct. Authoritarian states, parties and commercial firms run them as well. Cases in this lesson include Russia, China-linked networks, the US military, and PR firms in the Philippines."},
-     {t:"Only authoritarian states run them", why:"Documented cases include democracies, such as the US campaign in the Philippines."},
-     {t:"They are always run by individuals acting alone", why:"By definition they are coordinated."},
-     {t:"They only use text, never images or video", why:"They use all formats."}]},
+     {t:"They have been run by democracies too", ok:true, why:"Authoritarian states, parties and commercial firms run them as well. The cases in this lesson include Russia, China-linked networks, the US military, and PR firms in the Philippines."},
+     {t:"Only authoritarian states run them", why:"The documented cases include democracies, such as the US with its campaign in the Philippines."},
+     {t:"They are always run by individuals acting alone", why:"These operations are coordinated by definition, so a person acting alone doesn’t count."},
+     {t:"They only use text, never images or video", why:"Influence operations use every format, including images and video."}]},
    {id:"e4u7-q31", lesson:"e4u7-l4", level:2, q:"Which finding about corrections and fact-checks is best supported by research?", options:[
-     {t:"Corrections modestly reduce false beliefs, and backfire effects are rare", ok:true, why:"Correct (for example, Wood and Porter, 2019)."},
-     {t:"Corrections usually strengthen false beliefs", why:"The backfire effect turned out to be rare in large studies."},
-     {t:"Corrections permanently remove false beliefs", why:"Effects are modest and can fade."},
-     {t:"Corrections have no effect at all", why:"Studies find modest positive effects."}]},
+     {t:"Corrections modestly reduce false beliefs, and backfire effects are rare", ok:true, why:"Wood and Porter (2019), for example, found this in their research."},
+     {t:"Corrections usually strengthen false beliefs", why:"In large studies, the backfire effect turned out to be rare."},
+     {t:"Corrections permanently remove false beliefs", why:"Corrections have modest effects, and these can fade."},
+     {t:"Corrections have no effect at all", why:"Studies find that corrections have modest positive effects."}]},
    {id:"e4u7-q32", lesson:"e4u7-l4", level:3, q:"A government report says “state X ran this campaign” but gives no evidence, and state X denies it. How should a seminar paper describe it?", options:[
-     {t:"“Y attributed it to X without published evidence; X denied it.”", ok:true, why:"Correct. In full: “The government of Y attributed the campaign to X, without publishing its evidence; X denied involvement.” It attributes the claim, notes the evidence gap and records the denial."},
-     {t:"“X ran the campaign.”", why:"This states a contested attribution as fact."},
-     {t:"“The campaign was obviously fake news invented by Y’s government.”", why:"This takes the opposite side without evidence."},
-     {t:"Leave the campaign out entirely", why:"It can be discussed if attribution is reported accurately."}]},
+     {t:"“Y attributed it to X without published evidence; X denied it.”", ok:true, why:"In full, you’d write: “The government of Y attributed the campaign to X, without publishing its evidence; X denied involvement.” The reader learns who made the claim, that the evidence is missing and that X denied it."},
+     {t:"“X ran the campaign.”", why:"This sentence states an attribution as a fact, although it’s contested."},
+     {t:"“The campaign was obviously fake news invented by Y’s government.”", why:"This sentence takes the opposite side, and it doesn’t have evidence either."},
+     {t:"Leave the campaign out entirely", why:"You can discuss the campaign if you report accurately who attributed it to whom."}]},
    {id:"e4u7-q33", lesson:"e4u7-l4", level:1, q:"What is prebunking?", options:[
-     {t:"Warning people about manipulation in advance", ok:true, why:"Correct. People are warned about techniques or false claims before they meet them. It works like a vaccine."},
-     {t:"Deleting false posts before they are published", why:"That is pre-moderation, not prebunking."},
-     {t:"Fact-checking a claim after it goes viral", why:"That is debunking."},
-     {t:"Labeling AI-generated images", why:"That is labeling or provenance."}]},
+     {t:"Warning people about manipulation in advance", ok:true, why:"You warn people about techniques or false claims before they meet them, and that works like a vaccine."},
+     {t:"Deleting false posts before they are published", why:"When a platform checks posts before they appear, it’s called pre-moderation."},
+     {t:"Fact-checking a claim after it goes viral", why:"When you check a claim after it has spread, it’s called debunking."},
+     {t:"Labeling AI-generated images", why:"Labels like these belong to labeling or provenance."}]},
    {id:"e4u7-q34", lesson:"e4u7-l4", level:2, q:"What did Meta announce in January 2025 about fact-checking in the United States?", options:[
-     {t:"It would switch to Community Notes", ok:true, why:"Correct. It ended its third-party fact-checking program in the US, which closed in April 2025."},
-     {t:"It would double the number of fact-checkers", why:"It ended the US program."},
-     {t:"It would let governments decide what is false", why:"Not what was announced."},
-     {t:"It would ban all political posts", why:"Not what was announced."}]},
+     {t:"It would switch to Community Notes", ok:true, why:"Meta ended its third-party fact-checking program in the US, and the program closed in April 2025."},
+     {t:"It would double the number of fact-checkers", why:"Meta ended the program in the US, so it didn’t add fact-checkers."},
+     {t:"It would let governments decide what is false", why:"Meta didn’t announce anything like this."},
+     {t:"It would ban all political posts", why:"Meta didn’t announce a ban on political posts."}]},
    {id:"e4u7-q35", lesson:"e4u7-l4", level:3, q:"A politician is caught on a genuine recording making a damaging remark and immediately says it is an AI fake. Many supporters believe him. What does this illustrate, and what helps?", options:[
-     {t:"The liar’s dividend; provenance and corroboration help", ok:true, why:"Correct. Independent forensic checks and corroborating witnesses also help. When fakes are common, denial becomes easier; evidence of origin and corroboration counter it."},
-     {t:"Prebunking; nothing else helps", why:"This is denial of real evidence, not a pre-emptive warning."},
-     {t:"The CNN effect; more TV coverage helps", why:"The CNN effect concerns policy decisions."},
-     {t:"Malinformation; deleting the recording everywhere helps", why:"Deleting genuine evidence would not help establish the truth."}]},
+     {t:"The liar’s dividend; provenance and corroboration help", ok:true, why:"When fakes are common, it’s easier to deny something real. You can answer with evidence of where the recording comes from, independent forensic checks and witnesses who confirm it."},
+     {t:"Prebunking; nothing else helps", why:"The politician denies real evidence. Prebunking is a warning that comes in advance."},
+     {t:"The CNN effect; more TV coverage helps", why:"The CNN effect is about policy decisions."},
+     {t:"Malinformation; deleting the recording everywhere helps", why:"If you delete genuine evidence, you don’t help anyone to find out the truth."}]},
    {id:"e4u7-q36", lesson:"e4u7-l4", level:2, q:"As of November 2026, which statement about AI labeling rules is accurate?", options:[
-     {t:"The EU and China both have labeling rules in force", ok:true, why:"Correct. EU AI Act transparency duties, including deepfake disclosure, applied from August 2, 2026, and China’s labeling measures from September 1, 2025. Both dates are verified as of November 2026; check for later changes."},
-     {t:"No country has any rules on labeling AI content", why:"Both China and the EU have such rules."},
-     {t:"The EU postponed all AI Act transparency duties to 2030", why:"The transparency duties applied from August 2026; some high-risk rules were postponed to December 2027."},
-     {t:"Labels are now impossible to remove", why:"Watermarks and labels can often be removed or lost."}]},
+     {t:"The EU and China both have labeling rules in force", ok:true, why:"The transparency duties in the EU AI Act, including deepfake disclosure, applied from August 2, 2026. China’s labeling measures applied from September 1, 2025. Both dates were checked in November 2026, so look for later changes."},
+     {t:"No country has any rules on labeling AI content", why:"China and the EU both have rules like this."},
+     {t:"The EU postponed all AI Act transparency duties to 2030", why:"The transparency duties applied from August 2026. Only some high-risk rules were postponed, to December 2027."},
+     {t:"Labels are now impossible to remove", why:"Watermarks and labels can often be removed, and sometimes they get lost."}]},
    /* Lesson 5 */
    {id:"e4u7-q37", lesson:"e4u7-l5", level:1, q:"Which are Semetko and Valkenburg’s five generic frames?", options:[
-     {t:"Conflict, human interest, economic consequences, morality, attribution of responsibility", ok:true, why:"Correct. These come from their 2000 study of European news."},
-     {t:"Problem, cause, moral judgment, remedy, audience", why:"The first four are Entman’s framing functions; “audience” isn’t a frame."},
-     {t:"Ownership, advertising, sourcing, flak, ideology", why:"These are Herman and Chomsky’s filters."},
+     {t:"Conflict, human interest, economic consequences, morality, attribution of responsibility", ok:true, why:"Semetko and Valkenburg described these frames in their study of European news in 2000."},
+     {t:"Problem, cause, moral judgment, remedy, audience", why:"The first four are Entman’s framing functions, and “audience” isn’t a frame."},
+     {t:"Ownership, advertising, sourcing, flak, ideology", why:"These are the five filters of Herman and Chomsky’s model."},
      {t:"Threshold, negativity, elite nations, personalization, continuity", why:"These are some of Galtung and Ruge’s news values."}]},
    {id:"e4u7-q38", lesson:"e4u7-l5", level:2, q:"Two coders agree on 45 of 60 articles. What is their simple percentage agreement, and what else should be reported?", options:[
-     {t:"75%, plus a chance-corrected measure such as Krippendorff’s alpha", ok:true, why:"Correct: 45 ÷ 60 = 0.75. Simple agreement flatters coders, so a chance-corrected measure is expected."},
-     {t:"25%, and nothing else", why:"25% is the disagreement rate, and a chance-corrected measure is still needed."},
-     {t:"133%, plus the number of coders", why:"That divides 60 by 45; agreement can’t exceed 100%."},
-     {t:"45%, plus the word count", why:"45 is the number of agreements, not a percentage."}]},
+     {t:"75%, plus a chance-corrected measure such as Krippendorff’s alpha", ok:true, why:"Divide the agreements by the total: 45 ÷ 60 = 0.75. Simple agreement flatters coders, so readers also expect a chance-corrected measure."},
+     {t:"25%, and nothing else", why:"You found the disagreement rate, which is 25%. You also still need a chance-corrected measure."},
+     {t:"133%, plus the number of coders", why:"You divided 60 by 45. Agreement can’t be higher than 100%."},
+     {t:"45%, plus the word count", why:"The coders agreed on 45 articles, but that’s a number of articles and not a percentage."}]},
    {id:"e4u7-q39", lesson:"e4u7-l5", level:1, q:"Which describes GDELT accurately?", options:[
-     {t:"A free, open database monitoring world news", ok:true, why:"Correct. It covers over 100 languages, updates every 15 minutes and has archives from 1979, per the project’s own site."},
-     {t:"A subscription newspaper archive run by a publisher", why:"GDELT is free and open; subscription archives include Factiva and Nexis Uni."},
-     {t:"A survey of news habits in 48 markets", why:"That is the *Digital News Report*."},
-     {t:"Meta’s replacement for CrowdTangle", why:"That is the Meta Content Library."}]},
+     {t:"A free, open database monitoring world news", ok:true, why:"According to the project’s own site, GDELT covers over 100 languages, updates every 15 minutes and has archives from 1979."},
+     {t:"A subscription newspaper archive run by a publisher", why:"GDELT is free and open. Factiva and Nexis Uni are examples of subscription archives."},
+     {t:"A survey of news habits in 48 markets", why:"The *Digital News Report* is the survey that covers 48 markets."},
+     {t:"Meta’s replacement for CrowdTangle", why:"Meta replaced CrowdTangle with the Meta Content Library."}]},
    {id:"e4u7-q40", lesson:"e4u7-l5", level:3, q:"A research paper uses GDELT to claim that a border region was “peaceful” for ten years because few events were recorded. What is the strongest methodological objection?", options:[
-     {t:"Low coverage may mean neglect, not peace", ok:true, why:"Correct. Event data built from news inherit news values, so validate with other sources. Absence in the data is not evidence of absence of events."},
-     {t:"GDELT only covers Europe", why:"It monitors news from nearly every country."},
-     {t:"GDELT has no data before 2020", why:"Its archives go back to 1979."},
-     {t:"Event data are always more accurate than news", why:"Event data are derived from news and add coding errors."}]},
+     {t:"Low coverage may mean neglect, not peace", ok:true, why:"Event data that are built from news inherit the media’s news values, so check them against other sources. If an event isn’t in the data, it may still have happened."},
+     {t:"GDELT only covers Europe", why:"GDELT monitors news from nearly every country."},
+     {t:"GDELT has no data before 2020", why:"GDELT’s archives go back to 1979."},
+     {t:"Event data are always more accurate than news", why:"Event data come from the news, and the coding adds more errors."}]},
    {id:"e4u7-q41", lesson:"e4u7-l5", level:2, q:"Which source would best let you read a 1930s Australian newspaper for free?", options:[
-     {t:"Trove (National Library of Australia)", ok:true, why:"Correct. National libraries’ digitized collections are often free."},
-     {t:"Media Cloud", why:"Media Cloud covers recent online news."},
-     {t:"The *Digital News Report*", why:"It is a survey, not an archive."},
-     {t:"The Meta Content Library", why:"That covers Meta’s platforms."}]},
+     {t:"Trove (National Library of Australia)", ok:true, why:"National libraries often give free access to the collections that they’ve digitized."},
+     {t:"Media Cloud", why:"Media Cloud covers recent news from the internet."},
+     {t:"The *Digital News Report*", why:"The *Digital News Report* is a survey, so you can’t read old newspapers in it."},
+     {t:"The Meta Content Library", why:"The Meta Content Library covers only Meta’s platforms."}]},
    {id:"e4u7-q42", lesson:"e4u7-l5", level:3, q:"A researcher studies a protest movement’s public posts in a country where protesters are prosecuted. She plans to publish exact quotes with usernames removed. What is the main problem?", options:[
-     {t:"Exact quotes can be searched and traced to authors", ok:true, why:"Correct. That puts them at risk, so paraphrase or aggregate instead. Removing usernames is not enough when text is searchable."},
-     {t:"Public posts can never be studied", why:"They can, with care for context and harm."},
-     {t:"She should add the usernames back for accuracy and credit", why:"That would increase the risk to the authors."},
-     {t:"Quotes are only a problem in democracies", why:"The risk is greatest where protest is prosecuted."}]},
+     {t:"Exact quotes can be searched and traced to authors", ok:true, why:"The authors could be in danger, so she should paraphrase or aggregate the posts. If people can search for the text, it isn’t enough to remove the usernames."},
+     {t:"Public posts can never be studied", why:"Researchers can study public posts if they think carefully about context and harm."},
+     {t:"She should add the usernames back for accuracy and credit", why:"With the usernames, the authors would be in even more danger."},
+     {t:"Quotes are only a problem in democracies", why:"The risk is greatest in countries where protesters are prosecuted."}]},
    {id:"e4u7-q43", lesson:"e4u7-l5", level:2, q:"What does Helen Nissenbaum’s “contextual integrity” imply for social media research?", options:[
-     {t:"Public posts carry their context’s norms", ok:true, why:"Correct. Moving a post into a publication can be a harm even if it was public. Nissenbaum’s idea explains why “it’s public” doesn’t settle the ethics."},
-     {t:"Anything public may be used in any way", why:"That is the view contextual integrity challenges."},
-     {t:"Researchers must never use online data", why:"It asks for care, not a ban."},
-     {t:"Only images, not text, raise privacy concerns", why:"Text raises the same concerns."}]},
+     {t:"Public posts carry their context’s norms", ok:true, why:"When you move a post into a publication, you can do harm even if the post was public. Nissenbaum’s idea explains why “it’s public” doesn’t settle the ethical question."},
+     {t:"Anything public may be used in any way", why:"Nissenbaum’s contextual integrity challenges this view."},
+     {t:"Researchers must never use online data", why:"Nissenbaum’s idea asks researchers to be careful. It doesn’t forbid online data."},
+     {t:"Only images, not text, raise privacy concerns", why:"Texts raise the same privacy concerns as images."}]},
    {id:"e4u7-q44", lesson:"e4u7-l5", level:3, q:"A student wants to compare framing of the same summit in Indonesian, Australian and Indian newspapers. Which design is strongest?", options:[
-     {t:"Matched outlets and dates, a tested codebook and reliability check", ok:true, why:"Correct. For example: two outlets per country chosen for reach and contrasting lines, a fixed date window, search terms in each language, a piloted codebook and a reliability check. Each choice is justified and the coding is tested."},
-     {t:"Every article any search engine returns for the summit’s name, in English", why:"An unbounded, search-engine-ranked sample is neither defined nor comparable."},
-     {t:"One outlet chosen because the student likes it", why:"Choice by preference introduces bias and allows no comparison."},
-     {t:"Only headlines from one country, coded by the student alone", why:"No comparison, and no reliability check."}]},
+     {t:"Matched outlets and dates, a tested codebook and reliability check", ok:true, why:"The student could choose two outlets per country for their reach and contrasting lines, and use a fixed date window and search terms in each language. They justify each choice, and they test the coding with a pilot and a reliability check."},
+     {t:"Every article any search engine returns for the summit’s name, in English", why:"This sample has no limits, and a search engine ranks it. It isn’t defined, and you can’t compare it."},
+     {t:"One outlet chosen because the student likes it", why:"If you choose an outlet because you like it, your sample is biased. With only one outlet, you also can’t compare anything."},
+     {t:"Only headlines from one country, coded by the student alone", why:"With only one country, there’s no comparison, and with only one coder, there’s no reliability check."}]},
    {id:"e4u7-q45", lesson:"e4u7-l5", level:1, q:"Which tool did Meta close on August 14, 2024?", options:[
-     {t:"CrowdTangle", ok:true, why:"Correct. It was replaced by the Meta Content Library."},
-     {t:"GDELT", why:"GDELT is independent and still running."},
-     {t:"The Wayback Machine", why:"The Internet Archive runs it."},
+     {t:"CrowdTangle", ok:true, why:"Meta replaced CrowdTangle with the Meta Content Library."},
+     {t:"GDELT", why:"GDELT is independent of Meta, and it’s still running."},
+     {t:"The Wayback Machine", why:"The Wayback Machine belongs to the Internet Archive, not to Meta."},
      {t:"Community Notes", why:"Meta adopted Community Notes in 2025."}]}
   ]
 });

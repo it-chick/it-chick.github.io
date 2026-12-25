@@ -129,36 +129,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u2-l1-x1", type:"mcq", q:"In a formal essay, which sentence is the most academic?", options:[
-      {t:"Rents in the city center rose by 18% between 2019 and 2023.", ok:true, why:"It uses a precise single verb (“rose”), gives the size of the change and the period, and has no conversational features."},
-      {t:"Rents in the city center went up a lot over the last few years.", why:"“Went up” is a conversational phrasal verb, “a lot” is vague, and “the last few years” doesn’t say which years. The reader can’t check or compare the claim."},
-      {t:"Rents in the city center have gone through the roof!", why:"“Through the roof” is an idiom and the exclamation mark is conversational. Neither tells the reader how much rents changed."},
-      {t:"You’ll notice that rents in the city center are kind of high now.", why:"This has a contraction (“you’ll”), the general “you” and a vague hedge (“kind of”). It also gives no figure or date."}
+      {t:"Rents in the city center rose by 18% between 2019 and 2023.", ok:true, why:"The sentence uses a precise single verb (“rose”) and gives the size of the change and the period. Nothing in it sounds conversational."},
+      {t:"Rents in the city center went up a lot over the last few years.", why:"“Went up” is a conversational phrasal verb, “a lot” is vague, and “the last few years” doesn’t say which years. The reader can’t check the claim or compare it with others."},
+      {t:"Rents in the city center have gone through the roof!", why:"“Through the roof” is an idiom, and the exclamation mark is conversational. Neither one tells the reader how much rents changed."},
+      {t:"You’ll notice that rents in the city center are kind of high now.", why:"The sentence has a contraction (“you’ll”), the general “you” and a vague hedge (“kind of”). It also doesn’t give a figure or a date."}
     ]},
     {id:"e1u2-l1-x2", type:"match", q:"Match each conversational phrasal verb to a more formal single verb with the same meaning.", pairs:[
-      ["look into (a problem)","investigate","Both mean to study something carefully to find out the facts."],
-      ["come up with (a plan)","devise","Both mean to create a plan or method by thinking."],
-      ["get rid of (a source of error)","eliminate","Both mean to remove something completely."],
-      ["cut down on (sugar)","reduce","Both mean to use or have less of something."],
-      ["put off (a decision)","postpone","Both mean to move something to a later time."]
+      ["look into (a problem)","investigate","Both verbs mean that you study something carefully to find out the facts."],
+      ["come up with (a plan)","devise","Both verbs mean that you create a plan or a method by thinking."],
+      ["get rid of (a source of error)","eliminate","Both verbs mean that you remove something completely."],
+      ["cut down on (sugar)","reduce","Both verbs mean that you use or have less of something."],
+      ["put off (a decision)","postpone","Both verbs mean that you move something to a later time."]
     ]},
     {id:"e1u2-l1-x3", type:"spot", q:"Mei is revising a paragraph for a formal report. Tap every word or phrase that is too **informal** for that context. Some highlighted parts are fine.", ask:"informal", parts:[
-      "The project team ",{t:"carried out", flag:false, why:"“Carry out” is a phrasal verb, but it is standard in research writing. Keep it."}," a survey of 200 households. ",{t:"It’s", flag:true, why:"A contraction. In a formal report write “It is”."}," clear that ",{t:"lots of", flag:true, why:"Vague and conversational. Give the number (“143 of the 200 households”) or use “many”."}," families ",{t:"spend", flag:false, why:"A plain, precise verb. Nothing to change."}," more than a third of their income on rent. ",{t:"However", flag:false, why:"A formal transition signal that shows a contrast. Fine."},", ",{t:"you can’t tell", flag:true, why:"Two informal features: the general “you” and a contraction. Rephrase, for example “the data do not show…”."}," from the data ",{t:"why stuff differs", flag:true, why:"“Stuff” is vague and very informal. Name what you mean, for example “why housing costs differ”."}," between districts."
+      "The project team ",{t:"carried out", flag:false, why:"“Carry out” is a phrasal verb, but it’s standard in research writing, so Mei can keep it."}," a survey of 200 households. ",{t:"It’s", flag:true, why:"“It’s” is a contraction. In a formal report, write “It is”."}," clear that ",{t:"lots of", flag:true, why:"“Lots of” is vague and conversational. Give the number (“143 of the 200 households”) or use “many”."}," families ",{t:"spend", flag:false, why:"“Spend” is a plain, precise verb, so Mei doesn’t need to change it."}," more than a third of their income on rent. ",{t:"However", flag:false, why:"“However” is a formal transition signal that shows a contrast, so it’s fine here."},", ",{t:"you can’t tell", flag:true, why:"The phrase has two informal features: the general “you” and a contraction. Mei could write “the data do not show…”, for example."}," from the data ",{t:"why stuff differs", flag:true, why:"“Stuff” is vague and very informal. Name what you mean, for example “why housing costs differ”."}," between districts."
     ]},
     {id:"e1u2-l1-x4", type:"sort", q:"For a **formal academic essay**, sort each word or phrase: suitable as it is, or better replaced?", buckets:["Suitable","Better replaced"], items:[
-      {t:"focus on", b:0, why:"A standard multi-word verb in academic writing: “This chapter focuses on…”."},
-      {t:"considerable", b:0, why:"A precise, formal adjective: “considerable variation”."},
-      {t:"set up (a monitoring system)", b:0, why:"A normal phrasal verb in research writing. “Establish” is also fine, but “set up” is not wrong."},
-      {t:"approximately", b:0, why:"A precise hedge on a number: “approximately 40%”."},
-      {t:"kind of", b:1, why:"Conversational. Use “somewhat”, “partly” or “to some extent”, or remove it."},
-      {t:"don’t", b:1, why:"A contraction. Write “do not” in a formal essay."},
-      {t:"things", b:1, why:"Vague. Name the things: factors, problems, methods, costs…"},
-      {t:"you (meaning people in general)", b:1, why:"Rephrase with a specific noun (“patients”, “voters”) or a different structure."}
+      {t:"focus on", b:0, why:"“Focus on” is a standard multi-word verb in academic writing: “This chapter focuses on…”."},
+      {t:"considerable", b:0, why:"“Considerable” is a precise, formal adjective, as in “considerable variation”."},
+      {t:"set up (a monitoring system)", b:0, why:"“Set up” is a normal phrasal verb in research writing. You can also use “establish”, but “set up” isn’t wrong."},
+      {t:"approximately", b:0, why:"“Approximately” is a precise way to hedge a number, as in “approximately 40%”."},
+      {t:"kind of", b:1, why:"“Kind of” is conversational. Use “somewhat”, “partly” or “to some extent”, or leave it out."},
+      {t:"don’t", b:1, why:"“Don’t” is a contraction. In a formal essay, write “do not”."},
+      {t:"things", b:1, why:"“Things” is vague. Say what you mean, such as factors, problems, methods or costs."},
+      {t:"you (meaning people in general)", b:1, why:"In a formal essay, use a specific noun (“patients”, “voters”) or a different structure instead of the general “you”."}
     ]},
     {id:"e1u2-l1-x5", type:"mcq", q:"Kofi wants to replace “talks about” in this sentence: “The report talks about water prices in three regions.” Which version is correct and formal?", options:[
       {t:"The report discusses water prices in three regions.", ok:true, why:"“Discuss” takes a direct object, with no preposition. The subject “the report” is singular, so the verb is “discusses”."},
-      {t:"The report discusses about water prices in three regions.", why:"“Discuss” does not take “about”. This is a very common error when a writer swaps “talk about” for “discuss” and keeps the old preposition."},
+      {t:"The report discusses about water prices in three regions.", why:"“Discuss” doesn’t take “about”. Writers often make this error when they change “talk about” to “discuss” and keep the old preposition."},
       {t:"The report discuss water prices in three regions.", why:"“The report” is singular, so the present-tense verb needs -s: “discusses”."},
-      {t:"The report is discussing about water prices in three regions.", why:"Two problems: “about” again, and the progressive “is discussing”, which is unusual for describing what a document says. Use the simple present: “discusses”."}
+      {t:"The report is discussing about water prices in three regions.", why:"There are two problems. “Discuss” doesn’t take “about”, and the progressive “is discussing” is unusual when you say what a document contains. Use the simple present: “discusses”."}
     ]},
     {id:"e1u2-l1-x6", type:"mcq", q:"Ana replaces “a lot of” in “There is a lot of evidence that…”. Which version is correct?", options:[
       {t:"There is considerable evidence that…", ok:true, why:"“Evidence” is uncountable, so it takes a singular verb (“is”) and words such as “considerable”, “much” or “a great deal of”."},
@@ -167,10 +167,10 @@ ICA.addUnit({
       {t:"There are a considerable evidence that…", why:"Uncountable nouns don’t take “a” or a plural verb. “There is considerable evidence” is correct."}
     ]},
     {id:"e1u2-l1-x7", type:"mcq", q:"Priya has written “analyse” on page 1 and “analyze” on page 4 of her essay. What is the best advice?", options:[
-      {t:"Both spellings are correct; choose one (or the one your university or journal asks for) and use it throughout.", ok:true, why:"“Analyse” is UK spelling and “analyze” is US spelling. Neither is wrong, but mixing them looks careless."},
-      {t:"Change both to “analyze”, because US spelling is the international standard.", why:"There is no single international standard. Both varieties are used in academic publishing; consistency is what matters."},
-      {t:"Change both to “analyse”, because UK spelling is more formal.", why:"UK spelling is not more formal than US spelling. They are two equal standards."},
-      {t:"Leave them; readers don’t notice spelling.", why:"Inconsistent spelling is easy to notice and can make careful work look rushed. A spell checker set to one variety makes it quick to fix."}
+      {t:"Both spellings are correct; choose one (or the one your university or journal asks for) and use it throughout.", ok:true, why:"“Analyse” is the UK spelling and “analyze” is the US spelling. Neither is wrong, but it looks careless to mix them."},
+      {t:"Change both to “analyze”, because US spelling is the international standard.", why:"There’s no single international standard. Academic publishers use both varieties, and what matters is that you’re consistent."},
+      {t:"Change both to “analyse”, because UK spelling is more formal.", why:"UK spelling isn’t more formal than US spelling. They’re two equal standards."},
+      {t:"Leave them; readers don’t notice spelling.", why:"Readers do notice when the spelling changes, and it can make careful work look rushed. If you set a spell checker to one variety, you can fix it quickly."}
     ]},
     {id:"e1u2-l1-x8", type:"explain", q:"Your draft essay says: “In this essay I’ll talk about how rents went up a lot in Accra.” Rewrite it for a formal essay, and explain each change you made, including one grammar trap you avoided.", size:"3–4 sentences", prompt:"My version: … I changed …", hint:"Look at the contraction, the conversational phrasal verbs and the vague words.", model:"Formal version: “This essay discusses the sharp rise in rents in Accra.” I removed the contraction “I’ll” and let the essay be the subject. I replaced the conversational phrasal verbs “talk about” and “went up” with precise single words, “discusses” and “rise”, and changed the vague “a lot” to “sharp” (a real figure would be better still). The grammar trap: “discuss” takes no “about”, so “discusses about” would be wrong.", points:["Removes the contraction", "Replaces conversational phrasal verbs with single, more precise words", "Replaces vague “a lot” with something precise", "Notes that “discuss” takes no “about”"]}
    ],
@@ -285,46 +285,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u2-l2-x1", type:"sort", q:"Sort each sentence by type.", buckets:["Simple","Compound","Complex"], items:[
-      {t:"Rainfall in the region declined between 1990 and 2020.", b:0, why:"One clause: subject “rainfall”, verb “declined”."},
-      {t:"The rapid growth of informal settlements on the edges of large cities has put pressure on water supplies.", b:0, why:"Long, but still one clause: one subject (“the rapid growth…”) and one verb (“has put”). Simple doesn’t mean short."},
-      {t:"The clinic opened in 2018, but few patients used it at first.", b:1, why:"Two independent clauses joined by the coordinator “but”."},
-      {t:"Prices rose sharply; many families moved to cheaper districts.", b:1, why:"Two independent clauses joined by a semicolon."},
-      {t:"Because rainfall declined, crop yields fell.", b:2, why:"A dependent clause (“Because rainfall declined”) plus an independent clause."},
-      {t:"Crop yields fell in districts where rainfall declined.", b:2, why:"“Where rainfall declined” is a dependent clause with its own subject and verb, attached to the independent clause."}
+      {t:"Rainfall in the region declined between 1990 and 2020.", b:0, why:"The sentence has only one clause, with the subject “rainfall” and the verb “declined”."},
+      {t:"The rapid growth of informal settlements on the edges of large cities has put pressure on water supplies.", b:0, why:"The sentence is long, but it’s still one clause, with one subject (“the rapid growth…”) and one verb (“has put”). A simple sentence doesn’t have to be short."},
+      {t:"The clinic opened in 2018, but few patients used it at first.", b:1, why:"The coordinator “but” joins two independent clauses."},
+      {t:"Prices rose sharply; many families moved to cheaper districts.", b:1, why:"The semicolon joins two independent clauses."},
+      {t:"Because rainfall declined, crop yields fell.", b:2, why:"The sentence has a dependent clause (“Because rainfall declined”) and an independent clause."},
+      {t:"Crop yields fell in districts where rainfall declined.", b:2, why:"“Where rainfall declined” is a dependent clause with its own subject and verb. It’s attached to the independent clause."}
     ]},
     {id:"e1u2-l2-x2", type:"mcq", q:"Choose the word that fits: “_____ the drug reduced pain, it caused side effects in a third of patients.”", options:[
-      {t:"Although", ok:true, why:"The two ideas pull in opposite directions (a benefit, then a cost), so a contrast subordinator fits."},
-      {t:"Because", why:"“Because” says the first idea caused the second. Reducing pain didn’t cause the side effects, so the logic would be wrong."},
-      {t:"Unless", why:"“Unless” means “if not”, a condition. The sentence reports two facts that both happened."},
-      {t:"So that", why:"“So that” shows purpose. Nobody reduced pain in order to cause side effects."}
+      {t:"Although", ok:true, why:"The two ideas pull in opposite directions, because one is a benefit and the other is a cost. You need a subordinator that shows contrast."},
+      {t:"Because", why:"“Because” says that the first idea caused the second. The drug didn’t cause side effects by reducing pain, so the logic would be wrong."},
+      {t:"Unless", why:"“Unless” means “if not”, so it introduces a condition. The sentence reports two facts that both happened."},
+      {t:"So that", why:"“So that” shows a purpose. Nobody reduced the pain in order to cause side effects."}
     ]},
     {id:"e1u2-l2-x3", type:"mcq", q:"Which version correctly fixes this comma splice? “The sample was small, however the results were consistent.”", options:[
-      {t:"The sample was small; however, the results were consistent.", ok:true, why:"A semicolon can join two independent clauses, and “however” then takes a comma after it. A period before “However” would also work."},
-      {t:"The sample was small, however, the results were consistent.", why:"Adding a second comma doesn’t help: two independent clauses are still joined by a comma only. “However” is an adverb, not a conjunction."},
-      {t:"Although the sample was small, but the results were consistent.", why:"“Although” and “but” both mark the contrast. English uses one: drop “but”."},
-      {t:"The sample was small however the results were consistent.", why:"Removing the comma creates a run-on sentence: two independent clauses with nothing joining them."}
+      {t:"The sample was small; however, the results were consistent.", ok:true, why:"A semicolon can join two independent clauses, and “however” then has a comma after it. You could also put a period before “However”."},
+      {t:"The sample was small, however, the results were consistent.", why:"A second comma doesn’t help, because only a comma still joins the two independent clauses. “However” is an adverb, not a conjunction."},
+      {t:"Although the sample was small, but the results were consistent.", why:"“Although” and “but” both mark the contrast. English uses only one of them, so drop “but”."},
+      {t:"The sample was small however the results were consistent.", why:"Without the comma, you get a run-on sentence. There are two independent clauses, and nothing joins them."}
     ]},
     {id:"e1u2-l2-x4", type:"spot", q:"Tomás drafted this paragraph about bus fares. Tap every sentence that has a **sentence error** (comma splice, run-on or fragment). Some sentences are correct.", ask:"sentence errors", parts:[
-      {t:"Tomás compared bus use in two cities over six months.", flag:false, why:"A correct simple sentence."}," ",{t:"Ridership rose in both cities, the rise was larger in the city with lower fares.", flag:true, why:"A comma splice: two independent clauses joined by a comma only. Fix: “…in both cities, but the rise was larger…” or use a semicolon."}," ",{t:"Because fares were lower there.", flag:true, why:"A fragment: a dependent clause standing alone. Attach it to the sentence before, or rewrite it as a full sentence."}," ",{t:"He also interviewed 40 drivers, and most reported more crowded buses at peak times.", flag:false, why:"A correct compound sentence: two independent clauses joined by a comma and “and”."}," ",{t:"Although the study was short, its findings are useful for planners.", flag:false, why:"A correct complex sentence: the dependent clause comes first, followed by a comma."}," ",{t:"More research is needed it should cover a full year.", flag:true, why:"A run-on: two independent clauses with no punctuation or joining word between them. Fix: “More research is needed. It should cover a full year.”"}
+      {t:"Tomás compared bus use in two cities over six months.", flag:false, why:"The sentence is a correct simple sentence."}," ",{t:"Ridership rose in both cities, the rise was larger in the city with lower fares.", flag:true, why:"The sentence has a comma splice, because only a comma joins two independent clauses. Write “…in both cities, but the rise was larger…”, or use a semicolon."}," ",{t:"Because fares were lower there.", flag:true, why:"A dependent clause can’t stand alone, so this is a fragment. Attach it to the sentence before, or rewrite it as a full sentence."}," ",{t:"He also interviewed 40 drivers, and most reported more crowded buses at peak times.", flag:false, why:"The sentence is a correct compound sentence. A comma and “and” join two independent clauses."}," ",{t:"Although the study was short, its findings are useful for planners.", flag:false, why:"The sentence is a correct complex sentence. The dependent clause comes first, and a comma follows it."}," ",{t:"More research is needed it should cover a full year.", flag:true, why:"The sentence is a run-on, because there’s no punctuation or joining word between two independent clauses. Write “More research is needed. It should cover a full year.”"}
     ]},
     {id:"e1u2-l2-x5", type:"mcq", q:"Which sentence is correct?", options:[
-      {t:"Despite the small sample, the results were consistent.", ok:true, why:"“Despite” is followed by a noun phrase (“the small sample”). That is its normal pattern."},
-      {t:"Despite the sample was small, the results were consistent.", why:"“Despite” can’t be followed by a clause with a subject and verb. Use “Although the sample was small” or “Despite the small sample”."},
-      {t:"Despite of the small sample, the results were consistent.", why:"There is no “of” after “despite”. You may be thinking of “in spite of”, which is also correct."},
-      {t:"Although the small sample, the results were consistent.", why:"“Although” needs a clause after it: “Although the sample was small”."}
+      {t:"Despite the small sample, the results were consistent.", ok:true, why:"“Despite” normally has a noun phrase after it, and “the small sample” is one."},
+      {t:"Despite the sample was small, the results were consistent.", why:"“Despite” can’t have a clause with a subject and verb after it. Use “Although the sample was small” or “Despite the small sample”."},
+      {t:"Despite of the small sample, the results were consistent.", why:"There’s no “of” after “despite”. You may be thinking of “in spite of”, which is also correct."},
+      {t:"Although the small sample, the results were consistent.", why:"“Although” needs a clause after it, as in “Although the sample was small”."}
     ]},
     {id:"e1u2-l2-x6", type:"mcq", q:"Which sentence has parallel structure?", options:[
-      {t:"The workshop helped staff to plan lessons, assess progress and give feedback.", ok:true, why:"All three items in the list are the same form: a base verb plus its object (plan…, assess…, give…)."},
+      {t:"The workshop helped staff to plan lessons, assess progress and give feedback.", ok:true, why:"All three items in the list have the same form. Each one is a base verb with its object (plan…, assess…, give…)."},
       {t:"The workshop helped staff to plan lessons, assessing progress and feedback.", why:"The list mixes a verb (plan), an -ing form (assessing) and a noun (feedback)."},
-      {t:"The workshop helped staff with planning lessons, to assess progress and giving feedback.", why:"The list mixes -ing forms with a “to” infinitive."},
-      {t:"The workshop helped staff to plan lessons, progress assessment and to give feedback.", why:"The middle item is a noun phrase between two verbs, so the list is unbalanced."}
+      {t:"The workshop helped staff with planning lessons, to assess progress and giving feedback.", why:"The list mixes -ing forms with an infinitive with “to”."},
+      {t:"The workshop helped staff to plan lessons, progress assessment and to give feedback.", why:"The middle item is a noun phrase, but the items around it are verbs, so the list is unbalanced."}
     ]},
     {id:"e1u2-l2-x7", type:"match", q:"Match each subordinator to the relationship it shows.", pairs:[
-      ["whereas","contrast between two facts","“Urban rents rose, whereas rural rents fell.” It sets two facts side by side as opposites."],
+      ["whereas","contrast between two facts","In “Urban rents rose, whereas rural rents fell”, the word puts two opposite facts side by side."],
       ["unless","condition (if not)","“Unless funding increases, the program will end” means “if funding does not increase…”."],
-      ["so that","purpose","“The forms were translated so that all residents could take part.” It shows why something was done."],
-      ["because","reason","It gives the cause of the main clause."],
-      ["once","time (as soon as, after)","“Once the data were cleaned, the analysis began.”"]
+      ["so that","purpose","In “The forms were translated so that all residents could take part”, the word shows why something was done."],
+      ["because","reason","“Because” introduces the cause of what happens in the main clause."],
+      ["once","time (as soon as, after)","“Once the data were cleaned, the analysis began” means that the analysis started as soon as the data were clean."]
     ]},
     {id:"e1u2-l2-x8", type:"explain", q:"Explain why “The policy was popular, however it was expensive.” is a punctuation error, and show two correct ways to write it.", size:"2–4 sentences", hint:"Is “however” a conjunction or an adverb?", model:"Both parts are independent clauses, and “however” is a conjunctive adverb, not a conjunction, so it can’t join them with only a comma: that’s a comma splice. You can use a semicolon before it and a comma after it: “The policy was popular; however, it was expensive.” Or you can make two sentences, use a coordinator (“The policy was popular, but it was expensive.”) or a subordinator (“Although the policy was popular, it was expensive.”).", points:["Says both parts are independent clauses", "Says “however” is an adverb, not a joining word, so a comma alone is a comma splice", "Gives a correct version with a semicolon (or period) before “however”", "Gives a second correct version (coordinator, subordinator or two sentences)"]}
    ],
@@ -443,55 +443,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u2-l3-x1", type:"sort", q:"In academic English, is each noun usually countable or uncountable?", buckets:["Countable","Uncountable"], items:[
-      {t:"study", b:0, why:"A study, two studies. Use it when you need a countable word for research."},
-      {t:"finding", b:0, why:"A finding, the main findings."},
-      {t:"criterion", b:0, why:"One criterion, several criteria: a Greek plural, but countable."},
-      {t:"evidence", b:1, why:"No “an evidence” or “evidences”; say “a piece of evidence” or name the sources."},
-      {t:"information", b:1, why:"No “informations”; say “a piece of information” or “details”."},
-      {t:"equipment", b:1, why:"No “equipments”; say “a piece of equipment” or “instruments”."},
-      {t:"feedback", b:1, why:"No “a feedback”; say “some feedback” or “comments”."},
-      {t:"research (the noun)", b:1, why:"Usually uncountable in academic English. Write “studies” or “research projects” to count."}
+      {t:"study", b:0, why:"You can say “a study” and “two studies”. Use this word when you need a countable noun for research."},
+      {t:"finding", b:0, why:"You can say “a finding” and “the main findings”."},
+      {t:"criterion", b:0, why:"You can say “one criterion” and “several criteria”. The plural is Greek, but the noun is countable."},
+      {t:"evidence", b:1, why:"You can’t say “an evidence” or “evidences”. Say “a piece of evidence”, or name the sources."},
+      {t:"information", b:1, why:"You can’t say “informations”. Say “a piece of information” or “details”."},
+      {t:"equipment", b:1, why:"You can’t say “equipments”. Say “a piece of equipment” or “instruments”."},
+      {t:"feedback", b:1, why:"You can’t say “a feedback”. Say “some feedback” or “comments”."},
+      {t:"research (the noun)", b:1, why:"In academic English, “research” is usually uncountable. If you want to count, write “studies” or “research projects”."}
     ]},
     {id:"e1u2-l3-x2", type:"mcq", q:"Which sentence is correct as a **general** statement?", options:[
-      {t:"Access to clean water improves health.", ok:true, why:"All three nouns are uncountable and used in a general sense, so none needs an article."},
-      {t:"The access to the clean water improves the health.", why:"“The” makes each noun specific (which access? which water?). For a general statement, no article is needed."},
+      {t:"Access to clean water improves health.", ok:true, why:"All three nouns are uncountable, and they’re used in a general sense, so none of them needs an article."},
+      {t:"The access to the clean water improves the health.", why:"“The” makes each noun specific, so readers would ask which access and which water you mean. A general statement needs no article here."},
       {t:"An access to clean water improves health.", why:"“Access” is uncountable here, so it can’t take “an”."},
       {t:"Access to clean water improves the health.", why:"“The health” suggests a specific health the reader already knows about. It would work only with a phrase after it: “the health of young children”."}
     ]},
     {id:"e1u2-l3-x3", type:"spot", q:"Aoi, a master’s student in regional disaster and community studies, wrote this paragraph about a farm survey. Tap every **article error** (a missing, extra or wrong article). Some highlighted parts are correct.", ask:"article errors", parts:[
-      "In 2024, Aoi carried out ",{t:"a survey", flag:false, why:"Correct: the survey is mentioned for the first time, and it is one of many possible surveys."}," of 120 rice farmers. ",{t:"The survey", flag:false, why:"Correct: second mention, so the reader now knows which survey."}," asked about ",{t:"water use", flag:false, why:"Correct: “water use” is uncountable and used in a general sense here, so it needs no article."},". Most farmers said that ",{t:"an irrigation", flag:true, why:"“Irrigation” is uncountable, so it can’t take “an”: “irrigation was their largest cost”."}," was their largest cost. ",{t:"The farmers", flag:false, why:"Correct: the phrase after it (“who used…”) identifies which farmers."}," who used ",{t:"drip system", flag:true, why:"“System” is a singular countable noun, so it can’t stand alone: “who used a drip system” or “who used drip systems”."}," reported lower costs. ",{t:"Survey", flag:true, why:"A singular countable noun can’t stand alone: “The survey also showed…”."}," also showed that ",{t:"information", flag:false, why:"Correct: uncountable and general, so no article."}," about new methods was hard to find."
+      "In 2024, Aoi carried out ",{t:"a survey", flag:false, why:"The article is correct. The survey is mentioned for the first time, and it’s one of many possible surveys."}," of 120 rice farmers. ",{t:"The survey", flag:false, why:"The article is correct. The survey is mentioned for the second time, so the reader knows which one it is."}," asked about ",{t:"water use", flag:false, why:"No article is correct here, because “water use” is uncountable and has a general sense."},". Most farmers said that ",{t:"an irrigation", flag:true, why:"“Irrigation” is uncountable, so it can’t take “an”. Write “irrigation was their largest cost”."}," was their largest cost. ",{t:"The farmers", flag:false, why:"The article is correct, because the phrase after the noun (“who used…”) says which farmers are meant."}," who used ",{t:"drip system", flag:true, why:"“System” is a singular countable noun, so it can’t stand alone. Write “who used a drip system” or “who used drip systems”."}," reported lower costs. ",{t:"Survey", flag:true, why:"“Survey” is a singular countable noun, so it can’t stand alone. Write “The survey also showed…”."}," also showed that ",{t:"information", flag:false, why:"No article is correct here, because “information” is uncountable and has a general sense."}," about new methods was hard to find."
     ]},
     {id:"e1u2-l3-x4", type:"mcq", q:"Which sentence has correct subject–verb agreement?", options:[
-      {t:"The number of applicants has fallen since 2020.", ok:true, why:"“The number” is a single figure, so it takes a singular verb (“has”)."},
-      {t:"The results of the survey shows a clear pattern.", why:"The subject is “results” (plural), not “survey”. Write “The results of the survey show…”."},
-      {t:"Each of the participants were given a voucher.", why:"The subject is “each”, which is singular in formal writing: “Each of the participants was given…”."},
-      {t:"There is several reasons for this change.", why:"After “there”, the verb agrees with the noun that follows. “Reasons” is plural: “There are several reasons…”."}
+      {t:"The number of applicants has fallen since 2020.", ok:true, why:"“The number” is one figure, so it takes a singular verb (“has”)."},
+      {t:"The results of the survey shows a clear pattern.", why:"The subject is “results”, which is plural, and not “survey”. Write “The results of the survey show…”."},
+      {t:"Each of the participants were given a voucher.", why:"The subject is “each”, which is singular in formal writing. Write “Each of the participants was given…”."},
+      {t:"There is several reasons for this change.", why:"After “there”, the verb agrees with the noun that follows. “Reasons” is plural, so write “There are several reasons…”."}
     ]},
     {id:"e1u2-l3-x5", type:"mcq", q:"Lucía is writing the methods section of a report about a study she completed last year. Which sentence fits best?", options:[
-      {t:"We interviewed 24 nurses in two hospitals.", ok:true, why:"The method is finished, so the past simple fits. (In fields that prefer the passive: “Twenty-four nurses were interviewed…”.)"},
-      {t:"We interview 24 nurses in two hospitals.", why:"The present simple suggests a general habit, not a completed study. Methods are usually reported in the past."},
-      {t:"We have interviewed 24 nurses in 2025.", why:"The present perfect can’t be used with a finished time such as “in 2025”. Use the past simple: “In 2025, we interviewed…”."},
-      {t:"We will interview 24 nurses in two hospitals.", why:"The future fits a proposal for a study not yet done. Lucía’s study is finished."}
+      {t:"We interviewed 24 nurses in two hospitals.", ok:true, why:"The interviews are finished, so the past simple fits. (Some fields prefer the passive: “Twenty-four nurses were interviewed…”.)"},
+      {t:"We interview 24 nurses in two hospitals.", why:"The present simple sounds like a general habit, not like a completed study. Methods are usually reported in the past."},
+      {t:"We have interviewed 24 nurses in 2025.", why:"You can’t use the present perfect with a finished time such as “in 2025”. Use the past simple: “In 2025, we interviewed…”."},
+      {t:"We will interview 24 nurses in two hospitals.", why:"The future fits a proposal for a study that hasn’t been done yet, but Lucía’s study is finished."}
     ]},
     {id:"e1u2-l3-x6", type:"sort", q:"In most academic fields, which tense is usual for each job?", buckets:["Present simple","Past simple","Present perfect"], items:[
-      {t:"Saying what a table in your essay shows", b:0, why:"Your table exists now for the reader: “Table 2 shows…”."},
-      {t:"Stating a general, widely accepted fact", b:0, why:"General truths are timeless: “Malaria is transmitted by mosquitoes.”"},
-      {t:"Explaining what your findings mean", b:0, why:"Interpretation is current: “These results suggest…”."},
-      {t:"Describing the steps of your completed study", b:1, why:"Your method happened at a finished time: “We collected…”."},
-      {t:"Reporting your own results", b:1, why:"Results are what happened in your study: “Scores rose…”."},
-      {t:"Describing research activity from the past up to now, with no finished time", b:2, why:"“Several studies have examined…” connects past research to the present state of knowledge."}
+      {t:"Saying what a table in your essay shows", b:0, why:"The reader is looking at your table now, so you write “Table 2 shows…”."},
+      {t:"Stating a general, widely accepted fact", b:0, why:"A general truth isn’t tied to one time, so you write “Malaria is transmitted by mosquitoes.”"},
+      {t:"Explaining what your findings mean", b:0, why:"You’re explaining what the results mean now, so you write “These results suggest…”."},
+      {t:"Describing the steps of your completed study", b:1, why:"You used your method at a time that is finished, so you write “We collected…”."},
+      {t:"Reporting your own results", b:1, why:"Your results are what happened in your study, so you write “Scores rose…”."},
+      {t:"Describing research activity from the past up to now, with no finished time", b:2, why:"With “Several studies have examined…”, you connect past research to what is known now."}
     ]},
     {id:"e1u2-l3-x7", type:"mcq", q:"Which sentence is correct?", options:[
-      {t:"The error occurred during data entry.", ok:true, why:"“Occur” has no object, so it is used only in the active: “The error occurred”."},
-      {t:"The error was occurred during data entry.", why:"“Occur” can’t be passive, because nobody “occurs” an error. Drop “was”."},
-      {t:"The error was happened during data entry.", why:"“Happen” is like “occur”: it has no object and no passive. Write “The error happened…”."},
-      {t:"The error is occurred during data entry.", why:"Again, “occur” has no passive form. Use the past simple active: “occurred”."}
+      {t:"The error occurred during data entry.", ok:true, why:"“Occur” has no object, so you can only use it in the active: “The error occurred”."},
+      {t:"The error was occurred during data entry.", why:"“Occur” can’t be passive, because nobody can “occur” an error. Drop “was”."},
+      {t:"The error was happened during data entry.", why:"“Happen” is like “occur”. It has no object, so it can’t be passive. Write “The error happened…”."},
+      {t:"The error is occurred during data entry.", why:"“Occur” has no passive form. Use the past simple active: “occurred”."}
     ]},
     {id:"e1u2-l3-x8", type:"mcq", q:"Imagine a news report says: “Hundreds of residents were evicted last month.” What important question does the passive leave unanswered?", options:[
-      {t:"Who evicted them?", ok:true, why:"The passive lets the writer leave out the actor. Here the actor (a landlord, a company, the city?) is the key fact for judging responsibility."},
-      {t:"When did it happen?", why:"The sentence says “last month”."},
-      {t:"How many people were affected?", why:"The sentence says “hundreds of residents”, so an approximate number is given."},
-      {t:"Did it happen in the past?", why:"“Were evicted” is past, so the tense already tells you. Passive doesn’t hide time, only (sometimes) the actor."}
+      {t:"Who evicted them?", ok:true, why:"The passive lets the writer leave out the actor. Here you need to know whether it was a landlord, a company or the city before you can judge who is responsible."},
+      {t:"When did it happen?", why:"The sentence tells you when, because it says “last month”."},
+      {t:"How many people were affected?", why:"The sentence says “hundreds of residents”, so you know the approximate number."},
+      {t:"Did it happen in the past?", why:"“Were evicted” is a past form, so the tense already tells you. The passive can hide the actor, but it doesn’t hide the time."}
     ]},
     {id:"e1u2-l3-x9", type:"explain", q:"In your own report, when would you choose the passive (“The samples were collected in May”), and when should you name the actor with the active voice instead? Give an example of each.", size:"3–4 sentences", hint:"Ask whether the actor matters, and whether the passive could hide who is responsible.", model:"I’d use the passive when the actor is unknown, obvious or unimportant, as in a methods section: “The samples were collected in May and stored at 4 °C.” It also helps keep the topic at the start of a sentence. But the passive can hide who acted, so when responsibility is the point I’d name the actor: “The city council evicted hundreds of residents,” not “Hundreds of residents were evicted.” I’d also follow my field’s convention, since some fields prefer “we”.", points:["Gives a good reason to use the passive (actor unknown, obvious or unimportant, or topic first)", "Gives a passive example", "Explains that the passive can hide who is responsible", "Gives an active example that names the actor"]}
    ],
@@ -614,45 +614,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u2-l4-x1", type:"mcq", q:"Which is the best topic sentence for a paragraph about why a city’s bike-sharing scheme succeeded?", options:[
-      {t:"The scheme succeeded mainly because its stations were placed near bus and train stops.", ok:true, why:"It names the topic (the scheme) and a clear controlling idea (it succeeded because of where stations were placed). The rest of the paragraph can support that one point."},
-      {t:"Transport is an important issue in cities.", why:"Too broad: it could open thousands of different paragraphs and doesn’t say what this one will argue."},
-      {t:"The scheme had 120 stations in 2024.", why:"Too narrow: one fact, with no idea for the paragraph to develop. It might work as a supporting sentence."},
-      {t:"This paragraph will discuss the bike-sharing scheme.", why:"An announcement of the topic. It doesn’t say what the writer thinks about the scheme."}
+      {t:"The scheme succeeded mainly because its stations were placed near bus and train stops.", ok:true, why:"The sentence names the topic (the scheme) and has a clear controlling idea (it succeeded because of where the stations were). The rest of the paragraph can support that one point."},
+      {t:"Transport is an important issue in cities.", why:"The sentence is too broad. It could begin thousands of different paragraphs, and it doesn’t say what this one will argue."},
+      {t:"The scheme had 120 stations in 2024.", why:"The sentence is too narrow. It gives one fact, and the paragraph has no idea to develop. It might work as a supporting sentence."},
+      {t:"This paragraph will discuss the bike-sharing scheme.", why:"The sentence only announces the topic. It doesn’t say what the writer thinks about the scheme."}
     ]},
     {id:"e1u2-l4-x2", type:"spot", q:"Tap every sentence that **drifts** away from the paragraph’s main idea. The other sentences belong.", ask:"drifting sentences", parts:[
-      {t:"School meal programs can improve attendance in low-income areas.", flag:false, why:"The topic sentence: topic (school meal programs) and controlling idea (they can improve attendance)."}," ",{t:"When a free lunch is available, some families are more likely to send children to school every day.", flag:false, why:"It explains how meals could affect attendance. On topic."}," ",{t:"The history of school buildings in Europe goes back several centuries.", flag:true, why:"Drift: it is about buildings in Europe, not meals and attendance."}," ",{t:"Programs that buy food from local farmers may also support the local economy.", flag:true, why:"Possibly true and interesting, but it is about the economy, not attendance. It belongs in a different paragraph."}," ",{t:"Several evaluations have reported higher attendance after meal programs began.", flag:false, why:"Evidence for the controlling idea. On topic (a real paragraph would cite the evaluations)."}," ",{t:"The effect, however, appears to depend on whether meals are served reliably.", flag:false, why:"A qualification of the main idea. On topic, and a good concluding sentence."}
+      {t:"School meal programs can improve attendance in low-income areas.", flag:false, why:"This is the topic sentence. It has a topic (school meal programs) and a controlling idea (they can improve attendance)."}," ",{t:"When a free lunch is available, some families are more likely to send children to school every day.", flag:false, why:"The sentence explains how meals could affect attendance, so it belongs in the paragraph."}," ",{t:"The history of school buildings in Europe goes back several centuries.", flag:true, why:"The sentence drifts, because it’s about buildings in Europe and not about meals and attendance."}," ",{t:"Programs that buy food from local farmers may also support the local economy.", flag:true, why:"The sentence may be true and interesting, but it’s about the economy, not attendance. It belongs in a different paragraph."}," ",{t:"Several evaluations have reported higher attendance after meal programs began.", flag:false, why:"The sentence gives evidence for the controlling idea, so it belongs here. (A real paragraph would cite the evaluations.)"}," ",{t:"The effect, however, appears to depend on whether meals are served reliably.", flag:false, why:"The sentence limits the main idea, so it belongs here. It’s also a good concluding sentence."}
     ]},
     {id:"e1u2-l4-x3", type:"order", q:"Put these sentences in order to make a coherent paragraph. Use the topic sentence, the given-to-new links and the transition signals as clues.", items:[
-      {t:"Rainwater tanks can make schools in dry regions less dependent on piped water.", why:"First: the topic sentence states the main idea."},
-      {t:"A tank collects water from the school roof during the rainy season.", why:"Second: it explains how a tank works, picking up “rainwater tanks” from the topic sentence."},
-      {t:"This stored water can then be used for cleaning and gardening in the dry months.", why:"Third: “This stored water” refers back to the water collected in the previous sentence."},
-      {t:"However, tank water usually needs treatment before it is safe to drink, which adds cost.", why:"Fourth: “However” introduces a limitation after the benefits."},
-      {t:"Tanks are therefore most useful as a supplement to piped supplies, not a replacement.", why:"Last: “therefore” draws the conclusion from the benefit and the limitation together."}
+      {t:"Rainwater tanks can make schools in dry regions less dependent on piped water.", why:"The topic sentence comes first, because it states the main idea."},
+      {t:"A tank collects water from the school roof during the rainy season.", why:"The second sentence explains how a tank works, so it picks up “rainwater tanks” from the topic sentence."},
+      {t:"This stored water can then be used for cleaning and gardening in the dry months.", why:"“This stored water” refers to the water that was collected in the second sentence, so this one comes third."},
+      {t:"However, tank water usually needs treatment before it is safe to drink, which adds cost.", why:"“However” introduces a limitation, so this sentence comes fourth, after the benefits."},
+      {t:"Tanks are therefore most useful as a supplement to piped supplies, not a replacement.", why:"“Therefore” draws a conclusion from the benefits and the limitation together, so this sentence comes last."}
     ]},
     {id:"e1u2-l4-x4", type:"match", q:"Match each transition signal to the relationship it claims.", pairs:[
-      ["However,","contrast with the previous idea","It signals that the next idea pulls against the last one."],
-      ["Therefore,","a result or conclusion","It claims the next idea follows logically from the last."],
-      ["Moreover,","another point in the same direction","It adds a further point that supports the same argument."],
-      ["For instance,","a specific example","It introduces a case of the general point."],
-      ["In other words,","the same idea restated","It rephrases the previous point more clearly or simply."],
-      ["Nevertheless,","true despite what was just said","It concedes the previous point but keeps the claim."]
+      ["However,","contrast with the previous idea","“However” tells the reader that the next idea pulls against the last one."],
+      ["Therefore,","a result or conclusion","“Therefore” claims that the next idea follows logically from the last one."],
+      ["Moreover,","another point in the same direction","“Moreover” adds another point that supports the same argument."],
+      ["For instance,","a specific example","“For instance” introduces one case of the general point."],
+      ["In other words,","the same idea restated","“In other words” says the same point again, but more clearly or simply."],
+      ["Nevertheless,","true despite what was just said","“Nevertheless” accepts the previous point but keeps the claim."]
     ]},
     {id:"e1u2-l4-x5", type:"mcq", q:"Choose the signal that fits: “The vaccine was cheap and easy to store. _____, uptake remained low in the first year.”", options:[
-      {t:"However", ok:true, why:"Cheap and easy to store would lead you to expect high uptake, so the low uptake is a contrast."},
-      {t:"Therefore", why:"“Therefore” would claim that cheapness caused low uptake, which doesn’t make sense."},
-      {t:"Moreover", why:"“Moreover” adds another point in the same direction, but low uptake is not another advantage."},
-      {t:"For example", why:"Low uptake is not an example of being cheap and easy to store."}
+      {t:"However", ok:true, why:"If a vaccine is cheap and easy to store, you’d expect high uptake. The low uptake is a contrast."},
+      {t:"Therefore", why:"“Therefore” would claim that uptake was low because the vaccine was cheap, and that doesn’t make sense."},
+      {t:"Moreover", why:"“Moreover” adds another point in the same direction, but low uptake isn’t another advantage."},
+      {t:"For example", why:"Low uptake isn’t an example of a vaccine being cheap and easy to store."}
     ]},
     {id:"e1u2-l4-x6", type:"mcq", q:"Choose the signal that fits: “Urban rents rose by 20%. _____, rural rents fell slightly.”", options:[
-      {t:"In contrast", ok:true, why:"The sentence compares two different things (urban and rural rents) that moved in opposite directions."},
-      {t:"On the contrary", why:"“On the contrary” rejects the previous statement. Nobody is denying that urban rents rose; the writer is comparing."},
-      {t:"Therefore", why:"Falling rural rents don’t follow logically from rising urban rents."},
-      {t:"Moreover", why:"“Moreover” adds a point in the same direction, but these trends go in opposite directions."}
+      {t:"In contrast", ok:true, why:"The writer compares two different things (urban and rural rents) that moved in opposite directions."},
+      {t:"On the contrary", why:"“On the contrary” rejects the previous statement. Nobody denies here that urban rents rose, because the writer is only comparing."},
+      {t:"Therefore", why:"It doesn’t follow logically that rural rents fall when urban rents rise."},
+      {t:"Moreover", why:"“Moreover” adds a point in the same direction, but these two trends go in opposite directions."}
     ]},
     {id:"e1u2-l4-x7", type:"mcq", q:"“The council cut the bus budget and raised fares. This angered residents.” Which revision makes the reference clearest?", options:[
-      {t:"The council cut the bus budget and raised fares. These fare rises angered residents.", ok:true, why:"“These fare rises” names exactly what angered residents. Adding a noun after “this” or “these” removes the guesswork."},
-      {t:"The council cut the bus budget and raised fares. It angered residents.", why:"“It” could mean the budget cut, the fare rise or the council. The reference is still unclear."},
-      {t:"The council cut the bus budget and raised fares. This angered residents a lot.", why:"“A lot” is informal and doesn’t solve the problem: what does “this” refer to?"},
+      {t:"The council cut the bus budget and raised fares. These fare rises angered residents.", ok:true, why:"“These fare rises” says what angered the residents. With a noun after “this” or “these”, the reader doesn’t have to guess."},
+      {t:"The council cut the bus budget and raised fares. It angered residents.", why:"“It” could mean the budget cut, the fare rise or the council, so the reference is still unclear."},
+      {t:"The council cut the bus budget and raised fares. This angered residents a lot.", why:"“A lot” is informal, and the reader still doesn’t know what “this” refers to."},
       {t:"The council cut the bus budget and raised fares. That angered residents.", why:"“That” has the same problem as “this”: it doesn’t say which action caused the anger."}
     ]},
     {id:"e1u2-l4-x8", type:"explain", q:"Explain the “given-to-new” principle and show it with two connected sentences of your own. Why does it make a paragraph easier to read?", size:"3–4 sentences", hint:"Where does each sentence start, and where does it end?", model:"Readers of English expect a sentence to start with something they already know and end with something new; that new information then becomes the starting point of the next sentence. For example: “Many students in the city rely on buses. These buses are often late during the rainy season.” The second sentence begins with “these buses”, which the first sentence introduced. This chain shows the link between ideas, so the reader doesn’t have to work it out.", points:["States that sentences start with known information and end with new", "Gives two sentences where the new end of one becomes the start of the next", "Explains that it makes the links between ideas easy to follow", "Mentions a tool such as this/these + noun or the passive"]}
@@ -794,48 +794,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u2-l5-x1", type:"sort", q:"Sort each word or phrase: does it usually hedge a claim (make it more cautious) or boost it (make it more certain)?", buckets:["Hedge","Booster"], items:[
-      {t:"may", b:0, why:"A modal verb of possibility: “This may reflect…”."},
-      {t:"appears to", b:0, why:"A hedging verb: the writer reports how things look, not certain fact."},
-      {t:"it is likely that", b:0, why:"An it-clause that marks probability, not certainty."},
-      {t:"approximately", b:0, why:"An approximator: it signals that a number is not exact."},
-      {t:"clearly", b:1, why:"A booster adverb: it tells the reader the point is beyond doubt."},
-      {t:"undoubtedly", b:1, why:"A strong booster: no doubt at all."},
-      {t:"demonstrates", b:1, why:"A strong reporting verb: it claims the evidence is convincing."},
-      {t:"in fact", b:1, why:"A booster phrase that insists on the truth of what follows."}
+      {t:"may", b:0, why:"“May” is a modal verb that shows a possibility, as in “This may reflect…”."},
+      {t:"appears to", b:0, why:"With “appears to”, the writer says how things look, not that they’re certain."},
+      {t:"it is likely that", b:0, why:"“It is likely that” marks something as probable, not as certain."},
+      {t:"approximately", b:0, why:"“Approximately” is an approximator. It tells the reader that a number isn’t exact."},
+      {t:"clearly", b:1, why:"“Clearly” tells the reader that the point is beyond doubt."},
+      {t:"undoubtedly", b:1, why:"“Undoubtedly” is a strong booster, because it says that there’s no doubt at all."},
+      {t:"demonstrates", b:1, why:"“Demonstrates” is a strong reporting verb. It claims that the evidence is convincing."},
+      {t:"in fact", b:1, why:"With “in fact”, the writer insists that what follows is true."}
     ]},
     {id:"e1u2-l5-x2", type:"mcq", q:"Complete the sentence correctly: “Higher temperatures _____ the risk of crop failure.”", options:[
-      {t:"may increase", ok:true, why:"A modal is followed by the base form of the verb: may + increase."},
+      {t:"may increase", ok:true, why:"After a modal, you need the base form of the verb: may + increase."},
       {t:"may increases", why:"After a modal, the verb never takes -s, even with a singular subject."},
-      {t:"may to increase", why:"Modals are followed by the base form without “to”."},
+      {t:"may to increase", why:"After a modal, you need the base form without “to”."},
       {t:"may increased", why:"After a modal, use the base form. For the past, use “may have increased”."}
     ]},
     {id:"e1u2-l5-x3", type:"mcq", q:"Dmitri surveyed 300 adults in one city. Those who walked more reported better sleep. Which sentence is best for his discussion section?", options:[
-      {t:"In this sample, adults who walked more reported better sleep, which suggests a link worth testing in other settings.", ok:true, why:"It reports the finding accurately (reported sleep, in this sample). It uses one hedge (“suggests”). It doesn’t claim cause or generalize beyond the city."},
-      {t:"Walking improves sleep.", why:"A causal claim about everyone, from one survey in one city. A survey shows an association, not a cause, and the sample was one city."},
-      {t:"It might possibly be that walking could perhaps be linked to sleep.", why:"Over-hedged: four hedges make Dmitri sound unsure of what he found. He did find an association; say so once, carefully."},
-      {t:"Walking clearly causes better sleep in all adults.", why:"Two boosters (“clearly”, “all”) and a causal claim the design can’t support."}
+      {t:"In this sample, adults who walked more reported better sleep, which suggests a link worth testing in other settings.", ok:true, why:"The sentence reports the finding accurately (reported sleep, in this sample) and uses one hedge (“suggests”). It doesn’t claim a cause, and it doesn’t generalize beyond the city."},
+      {t:"Walking improves sleep.", why:"The sentence claims a cause for everyone, but Dmitri did one survey in one city. A survey shows an association, not a cause."},
+      {t:"It might possibly be that walking could perhaps be linked to sleep.", why:"With four hedges, Dmitri sounds unsure of what he found. He did find an association, so he should say so once, carefully."},
+      {t:"Walking clearly causes better sleep in all adults.", why:"The sentence has two boosters (“clearly”, “all”), and it claims a cause that a survey like this can’t support."}
     ]},
     {id:"e1u2-l5-x4", type:"spot", q:"Kenji is checking his discussion paragraph. Tap every claim that is **too strong** for the evidence and needs a hedge. Some parts are fine as they are.", ask:"over-claims", parts:[
-      "In our study, ",{t:"average test scores rose by 8 points", flag:false, why:"A measured result. Report it plainly; no hedge needed."}," after the tutoring program began. ",{t:"This proves that tutoring raises scores.", flag:true, why:"One study can’t prove cause, especially when scores also rose at schools without tutoring. “This suggests that tutoring may raise scores” fits the evidence."}," However, ",{t:"scores also rose at two comparison schools without tutoring", flag:false, why:"Another measured fact. Reporting it honestly is good practice."},", so other factors ",{t:"may have contributed", flag:false, why:"An appropriate hedge on an explanation."},". ",{t:"Tutoring will clearly work in every school in the country.", flag:true, why:"A booster (“clearly”), a confident prediction (“will”) and a huge generalization (“every school”), from one study. A cautious version: “The program could be tested in other schools.”"}," ",{t:"Further research could test the program in rural schools.", flag:false, why:"A suitably cautious recommendation."}
+      "In our study, ",{t:"average test scores rose by 8 points", flag:false, why:"Kenji measured this result, so he can report it plainly without a hedge."}," after the tutoring program began. ",{t:"This proves that tutoring raises scores.", flag:true, why:"One study can’t prove cause, especially when scores also rose at schools without tutoring. “This suggests that tutoring may raise scores” fits the evidence."}," However, ",{t:"scores also rose at two comparison schools without tutoring", flag:false, why:"Kenji measured this too, and it’s good practice to report it honestly."},", so other factors ",{t:"may have contributed", flag:false, why:"“May have” is a suitable hedge, because Kenji is offering an explanation."},". ",{t:"Tutoring will clearly work in every school in the country.", flag:true, why:"The sentence has a booster (“clearly”), a confident prediction (“will”) and a huge generalization (“every school”), all from one study. Kenji could write “The program could be tested in other schools.”"}," ",{t:"Further research could test the program in rural schools.", flag:false, why:"The recommendation is suitably cautious."}
     ]},
     {id:"e1u2-l5-x5", type:"mcq", q:"Lerato measured a 2-point rise in scores. Her draft says: “It could possibly be suggested that the results might perhaps indicate a small rise.” Which revision is best?", options:[
-      {t:"Scores rose by 2 points.", ok:true, why:"It is a measured result, so it needs no hedge. Giving the number is more precise than “a small rise”."},
-      {t:"It could be suggested that scores might have risen by 2 points.", why:"Still two hedges on a fact she measured. Hedging a plain result makes readers doubt the data."},
-      {t:"Scores clearly rose dramatically.", why:"A booster and an exaggeration: 2 points is not dramatic, and “clearly” adds nothing."},
-      {t:"Scores possibly rose.", why:"It hedges a measured fact and loses the size of the change."}
+      {t:"Scores rose by 2 points.", ok:true, why:"Lerato measured this result, so it needs no hedge. The number is also more precise than “a small rise”."},
+      {t:"It could be suggested that scores might have risen by 2 points.", why:"The sentence still has two hedges on a fact that she measured. If you hedge a plain result, readers start to doubt the data."},
+      {t:"Scores clearly rose dramatically.", why:"The sentence exaggerates, because 2 points isn’t dramatic. The booster “clearly” doesn’t add anything."},
+      {t:"Scores possibly rose.", why:"The sentence hedges a fact that she measured, and it doesn’t say how big the change was."}
     ]},
     {id:"e1u2-l5-x6", type:"match", q:"Match each wordy phrase to a concise replacement with the same meaning.", pairs:[
-      ["due to the fact that","because","Four words for one, with no extra meaning."],
+      ["due to the fact that","because","“Due to the fact that” needs more words than “because”, but it doesn’t mean anything more."],
       ["in order to","to","“In order” rarely adds anything before “to”."],
-      ["at this point in time","now","A long phrase for a short word."],
-      ["in the event that","if","Both introduce a condition."],
+      ["at this point in time","now","The long phrase means the same as the short word."],
+      ["in the event that","if","Both of them introduce a condition."],
       ["has the ability to","can","“Can” already means ability or possibility."]
     ]},
     {id:"e1u2-l5-x7", type:"mcq", q:"Which is the clearest rewrite of: “The implementation of a reduction in the use of plastic bags by supermarkets was achieved.”?", options:[
-      {t:"Supermarkets reduced their use of plastic bags.", ok:true, why:"The actor (supermarkets) becomes the subject and the hidden action (reduce) becomes the verb. Nothing important is lost."},
-      {t:"A reduction in plastic bag use was implemented and achieved by supermarkets.", why:"Still built around nouns (reduction, use) and passive verbs, and “implemented and achieved” is redundant."},
-      {t:"Supermarkets stopped using plastic bags.", why:"Shorter, but it changes the meaning: “reduced” is not “stopped”. Concision must keep the meaning."},
-      {t:"There was a reduction of bags.", why:"It drops the actor (supermarkets) and the word “plastic”, and still hides the action in a noun."}
+      {t:"Supermarkets reduced their use of plastic bags.", ok:true, why:"The actor (supermarkets) becomes the subject, and the hidden action (reduce) becomes the verb. Nothing important is lost."},
+      {t:"A reduction in plastic bag use was implemented and achieved by supermarkets.", why:"The sentence still depends on nouns (reduction, use) and passive verbs, and “implemented and achieved” says almost the same thing twice."},
+      {t:"Supermarkets stopped using plastic bags.", why:"The sentence is shorter, but its meaning has changed, because “reduced” isn’t the same as “stopped”. A concise sentence must keep the meaning."},
+      {t:"There was a reduction of bags.", why:"The sentence loses the actor (supermarkets) and the word “plastic”, and the action is still hidden in a noun."}
     ]},
     {id:"e1u2-l5-x8", type:"explain", q:"A classmate’s report says: “Attendance may have risen by 12% in the three schools. This proves the scheme works.” Explain why the hedge is in the wrong place, and rewrite the two sentences.", size:"3–4 sentences", hint:"Hedge what goes beyond what you observed; don’t hedge what you measured.", model:"The 12% rise was measured, so it needs no “may”: hedging a plain result makes readers wonder whether you trust your own data. The second sentence is the one that goes beyond the evidence, because it explains why attendance rose and generalizes from three schools, and “proves” is almost never justified. Better: “Attendance rose by 12% in the three schools. This suggests that the scheme helped, although other factors could also explain the rise.”", points:["Says the measured result shouldn’t be hedged", "Says the causal or general claim is the part that needs a hedge", "Notes that “proves” overclaims", "Gives a rewrite with a plain result and a hedged explanation"]}
    ],
@@ -859,25 +859,25 @@ ICA.addUnit({
      {t:"Many farmers have left the region.", ok:true, why:"*Farmers* is a countable plural, so *many* is right. A figure (“Over 2,000 farmers…”) would be even more precise."},
      {t:"Lots of farmers have left the region.", why:"*Lots of* is just as conversational as *a lot of*. Use *many* or give a figure."}]},
    {id:"e1u2-cp02", lesson:"e1u2-l1", level:2, q:"Wanjiru must write a reflective journal and a lab report for the same course. Which advice is most accurate?", options:[
-     {t:"Both should avoid “I” and “we”, because academic writing is meant to be impersonal", why:"The use of “I” varies by field and genre. A reflective journal is about the writer’s own experience, and many fields accept “I” or “we”."},
+     {t:"Both should avoid “I” and “we”, because academic writing is meant to be impersonal", why:"Whether you can use “I” depends on the field and the genre. A reflective journal is about the writer’s own experience, and many fields accept “I” or “we”."},
      {t:"The journal can be less formal; the lab report needs a formal style, without contractions", ok:true, why:"Register changes with the genre. Reflective journals can be less formal; lab reports are usually quite formal."},
      {t:"Both should use the same style, because register depends on the subject, not on the genre", why:"Register changes with the type of text, so one course can need different levels of formality."},
-     {t:"The lab report should use long, rare words, so that it sounds properly formal", why:"Formal means precise, not decorated. *Use* is usually better than *utilize*."}]},
+     {t:"The lab report should use long, rare words, so that it sounds properly formal", why:"Formal writing is precise. It doesn’t need rare words, and *use* is usually better than *utilize*."}]},
    {id:"e1u2-cp03", lesson:"e1u2-l2", level:2, q:"What type of sentence is this? “The survey was short, but many residents skipped it because they distrusted the council.”", options:[
-     {t:"Simple", why:"A simple sentence has only one clause. This one has three verbs that show tense: *was*, *skipped* and *distrusted*."},
-     {t:"Compound", why:"It does have two independent clauses joined by *but*, but it also has a dependent clause beginning with *because*."},
+     {t:"Simple", why:"A simple sentence has only one clause. This sentence has three verbs that show tense: *was*, *skipped* and *distrusted*."},
+     {t:"Compound", why:"The sentence does have two independent clauses joined by *but*, but it also has a dependent clause that begins with *because*."},
      {t:"Complex", why:"A complex sentence has only one independent clause. Here *but* joins two, and there is a *because* clause as well."},
-     {t:"Compound-complex", ok:true, why:"Two independent clauses (*The survey was short*; *many residents skipped it*) joined by *but*, plus one dependent clause (*because they distrusted the council*)."}]},
+     {t:"Compound-complex", ok:true, why:"*But* joins two independent clauses (*The survey was short*; *many residents skipped it*), and there’s one dependent clause (*because they distrusted the council*)."}]},
    {id:"e1u2-cp04", lesson:"e1u2-l2", level:2, q:"Noor’s draft says: “Many crops failed. Such as maize and beans.” Which revision is correct?", options:[
-     {t:"Many crops failed. For example, maize and beans.", why:"Still a fragment: there is no verb after *For example*. It can begin a sentence, but only a full one."},
-     {t:"Many crops failed, for example, maize and beans produced almost nothing.", why:"This joins two independent clauses with only commas: a comma splice. *For example* is not a conjunction."},
+     {t:"Many crops failed. For example, maize and beans.", why:"The second part is still a fragment, because there’s no verb after *For example*. The phrase can begin a sentence, but only a full one."},
+     {t:"Many crops failed, for example, maize and beans produced almost nothing.", why:"The sentence joins two independent clauses with only commas, so it’s a comma splice. *For example* isn’t a conjunction."},
      {t:"Many crops failed. For example, maize and beans produced almost nothing.", ok:true, why:"*For example* can begin a full sentence with its own subject and verb (*maize and beans produced*). *Such as* can’t."},
-     {t:"Many crops failed. Such as maize and beans, which produced almost nothing.", why:"Still a fragment: *such as* introduces examples inside a sentence, and this piece has no main verb."}]},
+     {t:"Many crops failed. Such as maize and beans, which produced almost nothing.", why:"The second part is still a fragment. *Such as* introduces examples inside a sentence, and this part has no main verb."}]},
    {id:"e1u2-cp05", lesson:"e1u2-l2", level:1, q:"Ines lists the aims of her project as three bullet points. Which list has parallel structure?", options:[
-     {t:"Map the clinics; Interview staff; Compare waiting times", ok:true, why:"Every bullet starts with a base verb, so items doing the same job have the same form."},
-     {t:"Map the clinics; Interviewing staff; Comparison of waiting times", why:"A verb, an *-ing* form and a noun phrase are mixed. If one bullet starts with a verb, they all should."},
-     {t:"Mapping the clinics; Interview staff; To compare waiting times", why:"Three different forms for three items that do the same job."},
-     {t:"Map the clinics; Staff interviews; Waiting times will be compared", why:"A verb, a noun phrase and a full passive sentence: the items are not parallel."}]},
+     {t:"Map the clinics; Interview staff; Compare waiting times", ok:true, why:"Every bullet starts with a base verb, so all the aims have the same form."},
+     {t:"Map the clinics; Interviewing staff; Comparison of waiting times", why:"The list mixes a verb, an *-ing* form and a noun phrase. If one bullet starts with a verb, they all should."},
+     {t:"Mapping the clinics; Interview staff; To compare waiting times", why:"All three items are aims, but each one has a different form."},
+     {t:"Map the clinics; Staff interviews; Waiting times will be compared", why:"The list has a verb, a noun phrase and a full passive sentence, so the items aren’t parallel."}]},
    {id:"e1u2-cp06", lesson:"e1u2-l3", level:1, q:"Which sentence is correct for a methods section?", options:[
      {t:"Two equipments were borrowed from the physics lab.", why:"*Equipment* is usually uncountable, so it has no plural. Count it with *pieces of equipment*, or name the instruments."},
      {t:"Two pieces of equipment were borrowed from the physics lab.", ok:true, why:"*Equipment* is uncountable, so you count it with *a piece of* / *pieces of*."},
@@ -886,33 +886,33 @@ ICA.addUnit({
    {id:"e1u2-cp07", lesson:"e1u2-l3", level:3, q:"Thabo is writing about a survey he finished last year. Which version uses tenses in the usual way for most fields?", options:[
      {t:"Several studies examine commuting stress. We survey 200 bus users. Most report long delays. These findings suggested that reliability matters.", why:"The method and results of a finished study are usually in the past simple, and what the findings mean is usually in the present."},
      {t:"Several studies examined commuting stress since 2015. We have surveyed 200 bus users. Most have reported long delays. These findings suggest that reliability matters.", why:"*Since 2015* needs the present perfect, and a finished method and its results are usually in the past simple."},
-     {t:"Several studies had examined commuting stress. We were surveying 200 bus users. Most were reporting long delays. These findings were suggesting that reliability matters.", why:"Past perfect and continuous forms don’t match these jobs. Use past simple for method and results, present simple for meaning."},
-     {t:"Several studies have examined commuting stress. We surveyed 200 bus users. Most reported long delays. These findings suggest that reliability matters.", ok:true, why:"Present perfect for research up to now, past simple for his method and results, present simple for what the results mean."}]},
+     {t:"Several studies had examined commuting stress. We were surveying 200 bus users. Most were reporting long delays. These findings were suggesting that reliability matters.", why:"The past perfect and the continuous forms don’t fit here. Use the past simple for the method and results, and the present simple for what they mean."},
+     {t:"Several studies have examined commuting stress. We surveyed 200 bus users. Most reported long delays. These findings suggest that reliability matters.", ok:true, why:"Thabo uses the present perfect for research up to now, the past simple for his method and results, and the present simple for what the results mean."}]},
    {id:"e1u2-cp08", lesson:"e1u2-l4", level:2, q:"Rohan’s paragraph explains why a city’s new bus lanes cut journey times. His topic sentence is: “In 2022, the city opened 14 km of bus lanes.” What is the main problem?", options:[
-     {t:"It states one fact, so it is too narrow to control the paragraph", ok:true, why:"A single fact gives a topic but no controlling idea. A better topic sentence says what the paragraph will show: why the lanes cut journey times."},
-     {t:"It is too broad to guide the paragraph", why:"It is very specific (one year, one figure). The problem is the opposite: it is too narrow."},
+     {t:"It states one fact, so it is too narrow to control the paragraph", ok:true, why:"A single fact gives a topic but no controlling idea. A better topic sentence would tell the reader why the lanes cut journey times."},
+     {t:"It is too broad to guide the paragraph", why:"The sentence is very specific, with one year and one figure. It’s too narrow, not too broad."},
      {t:"It only announces what the paragraph will talk about", why:"An announcement says “This paragraph will discuss…”. This sentence states a fact instead."},
-     {t:"There is no problem: a figure is the best way to begin any paragraph", why:"Figures make good support, but a topic sentence needs a controlling idea: what you will say about the topic."}]},
+     {t:"There is no problem: a figure is the best way to begin any paragraph", why:"Figures are good support, but a topic sentence needs a controlling idea. It has to say what you think about the topic."}]},
    {id:"e1u2-cp09", lesson:"e1u2-l4", level:3, q:"A writer chose this pair: “Many villages rely on a single well. These wells can be polluted by floodwater.” Why is the passive a good choice in the second sentence?", options:[
-     {t:"The passive is more formal than the active, so it suits academic writing", why:"Formality doesn’t depend on voice, and APA even recommends the active in most writing. The reason here is word order."},
-     {t:"The actor is unknown, so the passive is needed to leave it out", why:"The actor is named: *by floodwater*. The passive is doing a different job here."},
-     {t:"It puts the wells, already mentioned, at the start of the sentence", ok:true, why:"Given-to-new order: the wells were just mentioned, so they come first, and the new information (floodwater) comes at the end."},
+     {t:"The passive is more formal than the active, so it suits academic writing", why:"Formality doesn’t depend on voice, and APA even recommends the active in most writing. Look at the order of the words instead."},
+     {t:"The actor is unknown, so the passive is needed to leave it out", why:"The sentence does name the actor, *by floodwater*, so the passive must have another purpose here."},
+     {t:"It puts the wells, already mentioned, at the start of the sentence", ok:true, why:"The sentence has given-to-new order. The wells were just mentioned, so they come first, and the new information (floodwater) comes at the end."},
      {t:"Modal verbs such as *can* must be followed by a passive verb", why:"Modals can be followed by an active verb too: “Floodwater can pollute these wells” is correct grammar."}]},
    {id:"e1u2-cp10", lesson:"e1u2-l5", level:2, q:"Engineers have not finished checking an old bridge after last spring’s floods. Which sentence is correct and suitably cautious?", options:[
-     {t:"The bridge may have damaged by the floods.", why:"This is active in form, so it says the bridge damaged something. The bridge received the action: *may have been damaged*."},
-     {t:"The bridge may have been damaged by the floods.", ok:true, why:"Past possibility (*may have*) plus the passive (*been damaged*): the bridge received the action, and the hedge fits an unfinished check."},
-     {t:"The bridge may been damaged by the floods.", why:"Possibility in the past needs *have*: modal + *have* + *been* + past participle."},
-     {t:"The bridge must have been damaged by the floods.", why:"The grammar is right, but *must* is a strong deduction (a booster). With the checks unfinished, *may* fits the evidence."}]},
+     {t:"The bridge may have damaged by the floods.", why:"The verb is active, so the sentence says that the bridge damaged something. The bridge received the action, so you need *may have been damaged*."},
+     {t:"The bridge may have been damaged by the floods.", ok:true, why:"The sentence combines a past possibility (*may have*) with the passive (*been damaged*). The hedge fits because the check isn’t finished."},
+     {t:"The bridge may been damaged by the floods.", why:"For a possibility in the past, you need *have*: modal + *have* + *been* + past participle."},
+     {t:"The bridge must have been damaged by the floods.", why:"The grammar is right, but *must* is a strong deduction (a booster). The check isn’t finished, so *may* fits the evidence."}]},
    {id:"e1u2-cp11", lesson:"e1u2-l5", level:3, q:"Sofía measured carbon dioxide in 20 classrooms, and 18 were above the safe limit. Which pair of sentences hedges in the right places?", options:[
-     {t:"18 of the 20 classrooms may have been above the limit. This proves that ventilation is poor.", why:"This hedges the measured result and boosts the explanation: exactly the wrong way round."},
-     {t:"It could possibly be that some classrooms might have exceeded the limit. Ventilation may perhaps be a factor.", why:"Over-hedged: a measured result needs no hedge, and one hedge is enough for the explanation."},
-     {t:"18 of the 20 classrooms were above the limit. This clearly shows that poor ventilation is the cause.", why:"The result is stated well, but the cause was not measured. *Clearly shows* overclaims the explanation."},
-     {t:"18 of the 20 classrooms were above the limit. Poor ventilation may explain this.", ok:true, why:"Don’t hedge what you measured; do hedge the explanation, which goes beyond what you observed."}]},
+     {t:"18 of the 20 classrooms may have been above the limit. This proves that ventilation is poor.", why:"Sofía measured the result, but here it’s hedged. She didn’t measure the explanation, but here it’s boosted."},
+     {t:"It could possibly be that some classrooms might have exceeded the limit. Ventilation may perhaps be a factor.", why:"There are too many hedges. A measured result doesn’t need any, and one is enough for the explanation."},
+     {t:"18 of the 20 classrooms were above the limit. This clearly shows that poor ventilation is the cause.", why:"The result is stated well, but Sofía didn’t measure the cause. *Clearly shows* claims too much for the explanation."},
+     {t:"18 of the 20 classrooms were above the limit. Poor ventilation may explain this.", ok:true, why:"You don’t need to hedge what you measured. The explanation goes beyond what you observed, so it does need a hedge."}]},
    {id:"e1u2-cp12", lesson:"e1u2-l5", level:3, q:"Which is the best concise version of “Due to the fact that the past history of the site was unknown, the team took soil samples in order to check for pollution”?", options:[
      {t:"Because the site’s history was unknown, the team took soil samples to check for pollution.", ok:true, why:"*Due to the fact that* becomes *because*, *past history* becomes *history*, and *in order to* becomes *to*. All of the meaning stays."},
-     {t:"The team took soil samples.", why:"Shorter, but it cuts the reason and the purpose. Concision removes empty words, not meaning."},
-     {t:"Because the site’s past history was unknown, the team took soil samples in order to check for pollution.", why:"Still wordy: *past history* says the same thing twice, and *in order to* can simply be *to*."},
-     {t:"Owing to the fact of the site’s history being unknown, soil samples were taken for the purpose of pollution checking.", why:"As wordy as the original, with extra nominalizations. The action and the actor are harder to see."}]}
+     {t:"The team took soil samples.", why:"The sentence is shorter, but the reason and the purpose are gone. When you make a sentence concise, you cut empty words and keep the meaning."},
+     {t:"Because the site’s past history was unknown, the team took soil samples in order to check for pollution.", why:"The sentence is still wordy. *Past history* says the same thing twice, and *in order to* can just be *to*."},
+     {t:"Owing to the fact of the site’s history being unknown, soil samples were taken for the purpose of pollution checking.", why:"The sentence is as wordy as the original, and it has extra nominalizations. It’s harder to see who did what."}]}
   ],
   codex:[
    {id:"formal-informal-choices", title:"Formal and informal choices in academic English", aka:["formality","contractions","phrasal verbs","vague language","general you","US and UK spelling"], tags:["academic english","writing","style"],
@@ -1195,132 +1195,132 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e1u2-q01", lesson:"e1u2-l1", level:1, q:"In academic English, what does “formal” mainly mean?", options:[
-     {t:"Precise, written not spoken, and focused on the ideas", ok:true, why:"These are the core features: precise, written rather than spoken in style, and focused on the ideas. Formality is about saying exactly what you mean for a reader who can’t ask questions."},
-     {t:"Using the longest and rarest words available in English", why:"Long words are not more formal or precise. “Use” is usually better than “utilize”."},
-     {t:"Writing every verb in the passive", why:"The passive is useful in some places, but formal writing uses active verbs too."},
-     {t:"Never expressing any opinion", why:"Academic writing makes and argues claims. Formality is about how you express them."}
+     {t:"Precise, written not spoken, and focused on the ideas", ok:true, why:"Formal writing is written rather than spoken in style. Your readers can’t ask questions, so you have to say precisely what you mean."},
+     {t:"Using the longest and rarest words available in English", why:"Long words aren’t more formal or precise. “Use” is usually better than “utilize”."},
+     {t:"Writing every verb in the passive", why:"The passive is useful in some places, but formal writing also uses active verbs."},
+     {t:"Never expressing any opinion", why:"Academic writers make claims and argue for them. Formality is about how you express them."}
    ]},
    {id:"e1u2-q02", lesson:"e1u2-l1", level:2, q:"Which phrasal verb is standard in research writing and does not need replacing?", options:[
      {t:"carry out (a survey)", ok:true, why:"“Carry out” is a normal, widely used phrasal verb in academic writing."},
-     {t:"come up with (a theory)", why:"Conversational. “Propose”, “develop” or “devise” is more precise in a formal essay."},
-     {t:"get rid of (errors)", why:"Conversational. “Eliminate” or “remove” is the formal choice."},
-     {t:"cut down on (costs)", why:"Conversational. “Reduce” is shorter and more formal."}
+     {t:"come up with (a theory)", why:"“Come up with” is conversational. In a formal essay, “propose”, “develop” or “devise” is more precise."},
+     {t:"get rid of (errors)", why:"“Get rid of” is conversational. The formal choice is “eliminate” or “remove”."},
+     {t:"cut down on (costs)", why:"“Cut down on” is conversational. “Reduce” is shorter and more formal."}
    ]},
    {id:"e1u2-q03", lesson:"e1u2-l1", level:1, q:"Which sentence uses an apostrophe that is fine in a formal report?", options:[
-     {t:"The study’s main aim was to compare two clinics.", ok:true, why:"This apostrophe shows possession, not a contraction. It is completely formal."},
+     {t:"The study’s main aim was to compare two clinics.", ok:true, why:"The apostrophe shows possession, not a contraction, so it’s completely formal."},
      {t:"The results weren’t clear.", why:"“Weren’t” is a contraction. Write “were not”."},
      {t:"It’s been difficult to recruit participants.", why:"“It’s” is a contraction of “it has”. Write “It has been…”."},
      {t:"The team couldn’t finish the analysis.", why:"“Couldn’t” is a contraction. Write “could not”."}
    ]},
    {id:"e1u2-q04", lesson:"e1u2-l1", level:2, q:"Sione writes: “When you lose your job, you often feel anxious.” Which revision is best for a formal essay?", options:[
-     {t:"People who lose their jobs often experience anxiety.", ok:true, why:"It replaces the general “you” with a specific noun and keeps the meaning."},
-     {t:"When one loses one’s job, one often feels anxious.", why:"Correct, but “one” repeated three times sounds stiff and old-fashioned. A specific noun reads better."},
-     {t:"When you lose your job, you’re often anxious.", why:"Still uses the general “you”, and adds a contraction."},
-     {t:"Losing jobs is kind of stressful.", why:"“Kind of” is vague and conversational, and the meaning has changed."}
+     {t:"People who lose their jobs often experience anxiety.", ok:true, why:"The general “you” is replaced with a specific noun, and the meaning stays the same."},
+     {t:"When one loses one’s job, one often feels anxious.", why:"The sentence is correct, but “one” appears three times, and that sounds stiff and old-fashioned. A specific noun reads better."},
+     {t:"When you lose your job, you’re often anxious.", why:"The sentence still uses the general “you”, and it adds a contraction."},
+     {t:"Losing jobs is kind of stressful.", why:"“Kind of” is vague and conversational, and the meaning of the sentence has changed."}
    ]},
    {id:"e1u2-q05", lesson:"e1u2-l1", level:2, q:"Which sentence is correct?", options:[
-     {t:"The authors discuss three possible causes.", ok:true, why:"“Discuss” takes a direct object with no preposition."},
-     {t:"The authors discuss about three possible causes.", why:"“Discuss” does not take “about”. This error often comes from replacing “talk about”."},
-     {t:"The authors investigate into three possible causes.", why:"“Investigate” takes a direct object. (“An investigation into” is fine; the verb takes no “into”.)"},
+     {t:"The authors discuss three possible causes.", ok:true, why:"“Discuss” takes a direct object, without a preposition."},
+     {t:"The authors discuss about three possible causes.", why:"“Discuss” doesn’t take “about”. Writers often make this error when they replace “talk about”."},
+     {t:"The authors investigate into three possible causes.", why:"The verb “investigate” takes a direct object, without “into”. (The noun is different, so “an investigation into” is fine.)"},
      {t:"The authors discusses three possible causes.", why:"“The authors” is plural, so the verb is “discuss”."}
    ]},
    {id:"e1u2-q06", lesson:"e1u2-l1", level:1, q:"What is the best advice about US and UK spelling in an academic essay?", options:[
-     {t:"Either is correct; choose one and use it consistently.", ok:true, why:"Both are standard. Use the one your university or journal requires, if it names one. Consistency is what readers and editors look for."},
-     {t:"Always use US spelling, because it is the international standard.", why:"There is no single international standard; many publishers use UK spelling."},
-     {t:"Always use UK spelling, because it is more academic.", why:"UK spelling is not more academic than US spelling."},
-     {t:"Mix them freely; nobody notices.", why:"Inconsistent spelling is noticeable and looks careless."}
+     {t:"Either is correct; choose one and use it consistently.", ok:true, why:"Both spellings are standard. Use the one your university or journal asks for, if it names one. Readers and editors want you to be consistent."},
+     {t:"Always use US spelling, because it is the international standard.", why:"There’s no single international standard, and many publishers use UK spelling."},
+     {t:"Always use UK spelling, because it is more academic.", why:"UK spelling isn’t more academic than US spelling."},
+     {t:"Mix them freely; nobody notices.", why:"Readers do notice mixed spelling, and it looks careless."}
    ]},
    {id:"e1u2-q07", lesson:"e1u2-l1", level:3, q:"Amara’s draft says: “Lots of things affect how stuff gets to market.” What is the main weakness?", options:[
-     {t:"It is vague: the reader can’t tell which factors, which goods or how many.", ok:true, why:"“Lots of”, “things”, “stuff” and “gets” all hide the specific meaning. The fix requires deciding what she means, for example “Road quality and fuel prices affect how quickly farmers can transport crops to market.”"},
-     {t:"It is too short to be a sentence.", why:"Length is not the problem; it is a complete sentence."},
-     {t:"It uses the passive voice.", why:"There is no passive in the sentence."},
-     {t:"It should start with “And”.", why:"Starting with “And” would not help, and the problem is vagueness."}
+     {t:"It is vague: the reader can’t tell which factors, which goods or how many.", ok:true, why:"“Lots of”, “things”, “stuff” and “gets” all hide what Amara means. She has to decide on that first, for example: “Road quality and fuel prices affect how quickly farmers can transport crops to market.”"},
+     {t:"It is too short to be a sentence.", why:"The length isn’t the problem. It’s a complete sentence."},
+     {t:"It uses the passive voice.", why:"There’s no passive in the sentence."},
+     {t:"It should start with “And”.", why:"The sentence wouldn’t get any clearer if it started with “And”."}
    ]},
    {id:"e1u2-q08", lesson:"e1u2-l1", level:3, q:"Kenji’s tutor says, “Use fewer phrasal verbs.” Kenji replaces every one, including “carried out”, with long Latin-based verbs such as “utilize” and “effectuate”. What is the problem?", options:[
-     {t:"He has made the writing stiffer without making it more precise.", ok:true, why:"The aim is precision. Some phrasal verbs, such as “carried out”, are standard, and simple words like “use” are often best. Change conversational phrasal verbs; keep standard ones and prefer natural words."},
-     {t:"There is no problem: Latin-based verbs are always more academic.", why:"Rare Latinate verbs can make writing heavy and less clear. They are not automatically more academic."},
-     {t:"Phrasal verbs are forbidden, so he should delete the sentences.", why:"Phrasal verbs are not forbidden; many are standard."},
-     {t:"He should use contractions instead.", why:"Contractions are less formal, not more."}
+     {t:"He has made the writing stiffer without making it more precise.", ok:true, why:"The aim is precision. Some phrasal verbs, such as “carried out”, are standard, and simple words like “use” are often best. He only needs to change the conversational ones."},
+     {t:"There is no problem: Latin-based verbs are always more academic.", why:"Rare Latin-based verbs can make writing heavy and less clear. They aren’t automatically more academic."},
+     {t:"Phrasal verbs are forbidden, so he should delete the sentences.", why:"Phrasal verbs aren’t forbidden, and many of them are standard."},
+     {t:"He should use contractions instead.", why:"Contractions would make the writing less formal, not more."}
    ]},
    {id:"e1u2-q09", lesson:"e1u2-l1", level:2, q:"Which sentence is correct in a formal report?", options:[
      {t:"The committee published its report in May.", ok:true, why:"“Its” (no apostrophe) means “belonging to it”. Possessive pronouns such as its, their and whose never take an apostrophe."},
      {t:"The committee published it’s report in May.", why:"“It’s” always means “it is” or “it has”, and “published it is report” makes no sense. The possessive is “its”."},
-     {t:"The committee published its’ report in May.", why:"There is no form “its’” in English. The possessive is simply “its”."},
+     {t:"The committee published its’ report in May.", why:"The form “its’” doesn’t exist in English. The possessive is just “its”."},
      {t:"The committee’s report was published in it’s final form in May.", why:"“The committee’s” is a correct possessive, but “it’s final form” should be “its final form”: “it’s” means “it is”."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e1u2-q10", lesson:"e1u2-l2", level:1, q:"What is a dependent clause?", options:[
-     {t:"A clause that can’t stand alone, often beginning with because, although, when or which", ok:true, why:"It has a subject and verb but depends on an independent clause to complete the sentence."},
+     {t:"A clause that can’t stand alone, often beginning with because, although, when or which", ok:true, why:"A dependent clause has a subject and a verb, but it needs an independent clause to complete the sentence."},
      {t:"A clause with no verb", why:"Every clause has a verb that shows tense. A group of words with no verb is a phrase."},
-     {t:"Any clause that comes second in a sentence", why:"Position doesn’t decide it. A dependent clause can come first or second."},
+     {t:"Any clause that comes second in a sentence", why:"The position doesn’t decide it. A dependent clause can come first or second."},
      {t:"A short sentence", why:"Short sentences are usually independent clauses."}
    ]},
    {id:"e1u2-q11", lesson:"e1u2-l2", level:1, q:"What type of sentence is this? “Although the clinic was small, it served three villages.”", options:[
-     {t:"Complex", ok:true, why:"One dependent clause (“Although the clinic was small”) plus one independent clause."},
-     {t:"Simple", why:"It has two clauses, so it is not simple."},
-     {t:"Compound", why:"A compound sentence joins two independent clauses. “Although…” is dependent."},
-     {t:"A fragment", why:"It has an independent clause (“it served three villages”), so it is complete."}
+     {t:"Complex", ok:true, why:"The sentence has one dependent clause (“Although the clinic was small”) and one independent clause."},
+     {t:"Simple", why:"The sentence has two clauses, and a simple sentence has only one."},
+     {t:"Compound", why:"A compound sentence joins two independent clauses, but the clause with “Although” is dependent."},
+     {t:"A fragment", why:"The sentence has an independent clause (“it served three villages”), so it’s complete."}
    ]},
    {id:"e1u2-q12", lesson:"e1u2-l2", level:2, q:"Which sentence is punctuated correctly?", options:[
      {t:"Costs rose; therefore, the project was delayed.", ok:true, why:"A semicolon joins the two independent clauses, and “therefore” takes a comma after it."},
-     {t:"Costs rose, therefore the project was delayed.", why:"A comma splice: “therefore” is an adverb and can’t join clauses with only a comma."},
-     {t:"Costs rose therefore the project was delayed.", why:"A run-on: no punctuation between the two clauses."},
-     {t:"Costs rose, therefore, the project was delayed.", why:"Still a comma splice: commas alone can’t join two independent clauses."}
+     {t:"Costs rose, therefore the project was delayed.", why:"The sentence has a comma splice. “Therefore” is an adverb, so it can’t join clauses with only a comma."},
+     {t:"Costs rose therefore the project was delayed.", why:"The sentence is a run-on, because there’s no punctuation between the two clauses."},
+     {t:"Costs rose, therefore, the project was delayed.", why:"The sentence is still a comma splice, because commas alone can’t join two independent clauses."}
    ]},
    {id:"e1u2-q13", lesson:"e1u2-l2", level:2, q:"Which of these is a sentence fragment?", options:[
-     {t:"Such as maize, cassava and millet.", ok:true, why:"“Such as” introduces examples inside a sentence; on its own this has no subject or verb."},
-     {t:"Farmers grew maize, cassava and millet.", why:"Complete: subject “farmers”, verb “grew”."},
-     {t:"Maize was the main crop.", why:"Complete: subject “maize”, verb “was”."},
-     {t:"Most farmers grew several crops, such as maize and millet.", why:"Complete: “such as” is correctly inside a full sentence."}
+     {t:"Such as maize, cassava and millet.", ok:true, why:"“Such as” introduces examples inside a sentence. Here it stands alone, without a subject or a verb."},
+     {t:"Farmers grew maize, cassava and millet.", why:"The sentence is complete, with the subject “farmers” and the verb “grew”."},
+     {t:"Maize was the main crop.", why:"The sentence is complete, with the subject “maize” and the verb “was”."},
+     {t:"Most farmers grew several crops, such as maize and millet.", why:"The sentence is complete, and “such as” is correctly used inside it."}
    ]},
    {id:"e1u2-q14", lesson:"e1u2-l2", level:2, q:"Which sentence is correct?", options:[
-     {t:"Although prices fell, demand stayed low.", ok:true, why:"One joining word (“although”) for one contrast."},
-     {t:"Although prices fell, but demand stayed low.", why:"“Although” and “but” both mark the contrast; English uses only one."},
-     {t:"Despite prices fell, demand stayed low.", why:"“Despite” needs a noun phrase: “Despite the fall in prices”."},
-     {t:"Prices fell, however demand stayed low.", why:"A comma splice with “however”. Use a semicolon or period."}
+     {t:"Although prices fell, demand stayed low.", ok:true, why:"The sentence has one contrast, so it needs only one joining word (“although”)."},
+     {t:"Although prices fell, but demand stayed low.", why:"“Although” and “but” both mark the contrast, and English uses only one of them."},
+     {t:"Despite prices fell, demand stayed low.", why:"“Despite” needs a noun phrase after it, as in “Despite the fall in prices”."},
+     {t:"Prices fell, however demand stayed low.", why:"The sentence is a comma splice with “however”. Use a semicolon or a period."}
    ]},
    {id:"e1u2-q15", lesson:"e1u2-l2", level:3, q:"Fatima writes: “The training aimed to improve confidence, reducing errors and better teamwork.” What should she change?", options:[
-     {t:"Make the list parallel: “to improve confidence, reduce errors and strengthen teamwork.”", ok:true, why:"The original mixes a verb (improve), an -ing form (reducing) and a noun phrase (better teamwork). Parallel items share one form."},
-     {t:"Add “and” before every item.", why:"That doesn’t fix the mixed forms."},
-     {t:"Split it into three fragments.", why:"Fragments would create new errors."},
-     {t:"Nothing: lists can mix any forms.", why:"Mixed forms make lists harder to read; academic style expects parallel structure."}
+     {t:"Make the list parallel: “to improve confidence, reduce errors and strengthen teamwork.”", ok:true, why:"The original mixes a verb (improve), an -ing form (reducing) and a noun phrase (better teamwork). Parallel items all have the same form."},
+     {t:"Add “and” before every item.", why:"Even with “and” before every item, the list would still mix different forms."},
+     {t:"Split it into three fragments.", why:"Three fragments would be three new errors."},
+     {t:"Nothing: lists can mix any forms.", why:"A list with mixed forms is harder to read, and academic style expects parallel structure."}
    ]},
    {id:"e1u2-q16", lesson:"e1u2-l2", level:3, q:"Oluwaseun writes: “Since the bridge closed, traders have used the ferry.” A reader isn’t sure whether “since” means time (from that moment) or reason (because). What is the best fix if he means reason?", options:[
-     {t:"Use “Because the bridge closed, traders now use the ferry.”", ok:true, why:"“Because” has only the reason meaning, so the ambiguity disappears."},
-     {t:"Use “While the bridge closed, traders have used the ferry.”", why:"“While” means time or contrast, not reason, and the sentence no longer makes sense."},
-     {t:"Use “Since the bridge closed traders have used the ferry.”", why:"Removing the comma doesn’t change the meaning of “since”."},
-     {t:"Use “As the bridge closed, traders now use the ferry.”", why:"“As” can also mean time or reason, so it is still ambiguous."}
+     {t:"Use “Because the bridge closed, traders now use the ferry.”", ok:true, why:"“Because” can only show a reason, so the sentence is no longer ambiguous."},
+     {t:"Use “While the bridge closed, traders have used the ferry.”", why:"“While” shows time or contrast, not a reason, and the sentence no longer makes sense."},
+     {t:"Use “Since the bridge closed traders have used the ferry.”", why:"Without the comma, “since” can still mean either time or reason."},
+     {t:"Use “As the bridge closed, traders now use the ferry.”", why:"“As” can also mean time or reason, so the sentence is still ambiguous."}
    ]},
    {id:"e1u2-q17", lesson:"e1u2-l2", level:2, q:"Which word is a coordinating conjunction that can join two independent clauses with a comma before it?", options:[
      {t:"yet", ok:true, why:"“Yet” is one of the seven coordinators (for, and, nor, but, or, yet, so)."},
-     {t:"however", why:"“However” is a conjunctive adverb; it needs a semicolon or period before it."},
+     {t:"however", why:"“However” is a conjunctive adverb, so it needs a semicolon or a period before it."},
      {t:"moreover", why:"“Moreover” is a conjunctive adverb, not a coordinator."},
      {t:"therefore", why:"“Therefore” is a conjunctive adverb, not a coordinator."}
    ]},
    {id:"e1u2-q18", lesson:"e1u2-l2", level:2, q:"Which sentence is correct?", options:[
-     {t:"Because of the flood, the clinic closed for a week.", ok:true, why:"“Because of” is followed by a noun phrase (“the flood”). That is its normal pattern, like “despite”."},
+     {t:"Because of the flood, the clinic closed for a week.", ok:true, why:"“Because of” normally has a noun phrase after it, just like “despite”, and “the flood” is one."},
      {t:"Because of the river flooded, the clinic closed for a week.", why:"“Because of” can’t be followed by a clause with a subject and verb. Write “Because the river flooded” or “Because of the flood”."},
      {t:"Because the flood, the clinic closed for a week.", why:"“Because” on its own needs a clause: “Because the river flooded”. Before a noun phrase, use “because of”."},
-     {t:"Because the river flooded, so the clinic closed for a week.", why:"“Because” and “so” both mark the cause and result. English uses one joining word: drop “so”."}
+     {t:"Because the river flooded, so the clinic closed for a week.", why:"“Because” and “so” both mark the cause and its result. English uses only one of them, so drop “so”."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e1u2-q19", lesson:"e1u2-l3", level:1, q:"Which noun is usually uncountable in academic English?", options:[
-     {t:"information", ok:true, why:"No “an information” or “informations”; use “a piece of information” or “details”."},
-     {t:"study", why:"Countable: a study, two studies."},
-     {t:"finding", why:"Countable: a finding, several findings."},
-     {t:"hypothesis", why:"Countable: one hypothesis, two hypotheses."}
+     {t:"information", ok:true, why:"You can’t say “an information” or “informations”. Use “a piece of information” or “details”."},
+     {t:"study", why:"“Study” is countable. You can say “a study” and “two studies”."},
+     {t:"finding", why:"“Finding” is countable. You can say “a finding” and “several findings”."},
+     {t:"hypothesis", why:"“Hypothesis” is countable. You can say “one hypothesis” and “two hypotheses”."}
    ]},
    {id:"e1u2-q20", lesson:"e1u2-l3", level:2, q:"Which sentence follows the usual pattern in modern academic English?", options:[
      {t:"There is little research on this question.", ok:true, why:"“Research” is usually uncountable, so it takes “little” and a singular verb."},
-     {t:"There are few researches on this question.", why:"The plural “researches” exists but is rare in modern academic English, and editors usually change it. Use “few studies”."},
+     {t:"There are few researches on this question.", why:"The plural “researches” exists, but it’s rare in modern academic English, and editors usually change it. Use “few studies”."},
      {t:"There are many research on this question.", why:"“Many” needs a countable plural. Use “much research” or “many studies”."},
      {t:"There is a research on this question.", why:"“Research” doesn’t normally take “a”. Use “a study”."}
    ]},
    {id:"e1u2-q21", lesson:"e1u2-l3", level:1, q:"Which is correct?", options:[
-     {t:"an hour-long interview", ok:true, why:"“Hour” begins with a vowel sound (the h is silent), so “an”."},
-     {t:"an university course", why:"“University” begins with a “y” sound, so “a university”."},
-     {t:"a MRI scan", why:"“MRI” begins with the sound “em”, so “an MRI scan”."},
-     {t:"an one-year project", why:"“One” begins with a “w” sound, so “a one-year project”."}
+     {t:"an hour-long interview", ok:true, why:"The h in “hour” is silent, so the word begins with a vowel sound and takes “an”."},
+     {t:"an university course", why:"“University” begins with a “y” sound, so you need “a university”."},
+     {t:"a MRI scan", why:"“MRI” begins with the sound “em”, so you need “an MRI scan”."},
+     {t:"an one-year project", why:"“One” begins with a “w” sound, so you need “a one-year project”."}
    ]},
    {id:"e1u2-q22", lesson:"e1u2-l3", level:2, q:"Choose the correct sentence.", options:[
      {t:"The number of complaints has doubled.", ok:true, why:"“The number” is one figure, so it takes a singular verb."},
@@ -1330,27 +1330,27 @@ ICA.addUnit({
    ]},
    {id:"e1u2-q23", lesson:"e1u2-l3", level:3, q:"Ana writes in her results section: “Scores rise by 10% in the second term.” Her tutor marks the verb. Why?", options:[
      {t:"Completed results are usually reported in the past: “Scores rose…”.", ok:true, why:"Her results describe what happened in her completed study, so most fields expect the past simple."},
-     {t:"Results must always be written in the future tense: “Scores will rise…”.", why:"The future fits plans in a proposal, not results already found."},
+     {t:"Results must always be written in the future tense: “Scores will rise…”.", why:"The future fits the plans in a proposal, not results that you already have."},
      {t:"“Rise” can only be used in the passive.", why:"“Rise” has no object, so it can’t be passive at all."},
-     {t:"Results must be in the present perfect.", why:"APA guidance and common practice use the past for results."}
+     {t:"Results must be in the present perfect.", why:"APA guidance and common practice both use the past for results."}
    ]},
    {id:"e1u2-q24", lesson:"e1u2-l3", level:2, q:"Which sentence is correct?", options:[
      {t:"Since 2018, the city has built four new clinics.", ok:true, why:"“Since 2018” describes a period up to now, so the present perfect is needed."},
      {t:"Since 2018, the city built four new clinics.", why:"With “since” and a period up to now, use the present perfect, not the past simple."},
      {t:"In 2018, the city has built four new clinics.", why:"“In 2018” is a finished time, so use the past simple: “built”."},
-     {t:"Since 2018, the city is building four new clinics.", why:"The present progressive doesn’t fit “since 2018”; use “has built” or “has been building”."}
+     {t:"Since 2018, the city is building four new clinics.", why:"The present progressive doesn’t fit “since 2018”. Use “has built” or “has been building”."}
    ]},
    {id:"e1u2-q25", lesson:"e1u2-l3", level:3, q:"Imagine a company report says: “Unfortunately, 300 jobs were lost this year.” Why might a critical reader object to the passive here?", options:[
-     {t:"It hides who made the decision: the company cut the jobs.", ok:true, why:"The agentless passive makes the loss sound like something that just happened. Naming the actor shows responsibility: “The company cut 300 jobs.”"},
-     {t:"The passive is always grammatically wrong in a company report.", why:"The passive is correct English and often useful."},
+     {t:"It hides who made the decision: the company cut the jobs.", ok:true, why:"The passive has no agent, so it sounds as if the loss just happened. If you name the actor, readers see who is responsible: “The company cut 300 jobs.”"},
+     {t:"The passive is always grammatically wrong in a company report.", why:"The passive is correct English, and it’s often useful."},
      {t:"“Lost” cannot be used in the passive.", why:"“Lose” takes an object, so it has a normal passive."},
-     {t:"The sentence is in the present tense.", why:"“Were lost” is past."}
+     {t:"The sentence is in the present tense.", why:"“Were lost” is a past form."}
    ]},
    {id:"e1u2-q26", lesson:"e1u2-l3", level:2, q:"Which sentence is correct?", options:[
      {t:"A serious problem arose during the pilot study.", ok:true, why:"“Arise” has no object, so it is used only in the active."},
-     {t:"A serious problem was arisen during the pilot study.", why:"“Arise” can’t be passive."},
-     {t:"A serious problem was occurred during the pilot study.", why:"“Occur” can’t be passive."},
-     {t:"A serious problem was happened during the pilot study.", why:"“Happen” can’t be passive."}
+     {t:"A serious problem was arisen during the pilot study.", why:"“Arise” has no object, so it can’t be passive."},
+     {t:"A serious problem was occurred during the pilot study.", why:"“Occur” has no object, so it can’t be passive."},
+     {t:"A serious problem was happened during the pilot study.", why:"“Happen” has no object, so it can’t be passive."}
    ]},
    {id:"e1u2-q27", lesson:"e1u2-l3", level:3, q:"Kenji’s department asks students to follow APA Style. Which sentence matches APA’s usage?", options:[
      {t:"The data were collected in three provinces.", ok:true, why:"APA Style treats “data” as plural, so it takes a plural verb (“were”)."},
@@ -1360,113 +1360,113 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e1u2-q28", lesson:"e1u2-l4", level:1, q:"What are the two parts of a good topic sentence?", options:[
-     {t:"A topic and a controlling idea", ok:true, why:"The topic says what the paragraph is about; the controlling idea says what you claim about it."},
-     {t:"A question and an answer", why:"Some paragraphs open with a question, but that is not the standard definition."},
+     {t:"A topic and a controlling idea", ok:true, why:"The topic says what the paragraph is about, and the controlling idea says what you claim about it."},
+     {t:"A question and an answer", why:"Some paragraphs open with a question, but a topic sentence isn’t defined like that."},
      {t:"A citation and a statistic", why:"Evidence usually belongs in the supporting sentences."},
-     {t:"A greeting and a summary", why:"Paragraphs don’t have greetings."}
+     {t:"A greeting and a summary", why:"A paragraph doesn’t have a greeting."}
    ]},
    {id:"e1u2-q29", lesson:"e1u2-l4", level:1, q:"What is the difference between cohesion and coherence?", options:[
-     {t:"Cohesion means language links; coherence means ideas making sense together.", ok:true, why:"You can point to cohesion in the words that link sentences; coherence is about the logic and order of ideas."},
-     {t:"They mean exactly the same.", why:"They are related but different. A text can be cohesive yet incoherent."},
-     {t:"Cohesion is about accurate spelling; coherence is about accurate grammar and punctuation.", why:"Neither term is about spelling, grammar or punctuation accuracy."},
-     {t:"Cohesion is for speech; coherence is for writing.", why:"Both apply to speech and writing."}
+     {t:"Cohesion means language links; coherence means ideas making sense together.", ok:true, why:"You can point to the words that link sentences, and that’s cohesion. Coherence is about the logic and order of the ideas."},
+     {t:"They mean exactly the same.", why:"The two words are related but different. The sentences of a text can be linked while its ideas still don’t make sense together."},
+     {t:"Cohesion is about accurate spelling; coherence is about accurate grammar and punctuation.", why:"Neither word is about accurate spelling, grammar or punctuation."},
+     {t:"Cohesion is for speech; coherence is for writing.", why:"Both words are used for speech and for writing."}
    ]},
    {id:"e1u2-q30", lesson:"e1u2-l4", level:2, q:"Choose the best signal: “The new seeds produced higher yields. _____, they cost twice as much as local varieties.”", options:[
-     {t:"However", ok:true, why:"The higher price is a drawback that pulls against the benefit, so a contrast signal fits."},
-     {t:"Therefore", why:"“Therefore” claims that the price follows logically from the yields. The writer is setting a drawback against a benefit, not drawing a conclusion."},
-     {t:"For example", why:"Needing more water is not an example of higher yields."},
-     {t:"In other words", why:"The second sentence does not restate the first."}
+     {t:"However", ok:true, why:"The higher price is a drawback after a benefit, so you need a signal that shows contrast."},
+     {t:"Therefore", why:"“Therefore” would claim that the price follows logically from the yields. The writer is comparing a drawback with a benefit, not drawing a conclusion."},
+     {t:"For example", why:"A higher price isn’t an example of higher yields."},
+     {t:"In other words", why:"The second sentence gives a new fact. It doesn’t restate the first one."}
    ]},
    {id:"e1u2-q31", lesson:"e1u2-l4", level:2, q:"Which next sentence best follows given-to-new order? “Many schools now use tablets in class.”", options:[
-     {t:"These tablets are often bought with short-term grants.", ok:true, why:"It starts with the given idea (“these tablets”) and adds new information at the end."},
-     {t:"Short-term grants are often how tablets are bought by these schools.", why:"It starts with new information (short-term grants) and buries the link to the previous sentence."},
-     {t:"Grants, short-term ones, are what buy them, often.", why:"Awkward and starts with new information; “them” is also unclear."},
-     {t:"Short-term grants exist.", why:"It doesn’t connect to the previous sentence at all."}
+     {t:"These tablets are often bought with short-term grants.", ok:true, why:"The sentence starts with something the reader already knows (“these tablets”) and puts the new information at the end."},
+     {t:"Short-term grants are often how tablets are bought by these schools.", why:"The sentence starts with new information (short-term grants), so the link to the previous sentence comes too late."},
+     {t:"Grants, short-term ones, are what buy them, often.", why:"The sentence is awkward and starts with new information. It’s also unclear what “them” means."},
+     {t:"Short-term grants exist.", why:"The sentence has no connection to the previous one."}
    ]},
    {id:"e1u2-q32", lesson:"e1u2-l4", level:2, q:"“The policy did not reduce costs. _____, costs rose by 15%.” Which signal fits?", options:[
-     {t:"On the contrary", ok:true, why:"It rejects the idea that costs fell and gives the opposite fact."},
-     {t:"In contrast", why:"“In contrast” compares two different things; here the writer is correcting an expectation about one thing."},
-     {t:"Moreover", why:"“Moreover” adds a point in the same direction. The second sentence strengthens the denial instead of adding a separate point."},
-     {t:"For instance", why:"Rising costs are not an example of “did not reduce”; they go further."}
+     {t:"On the contrary", ok:true, why:"The writer rejects the idea that costs fell and then gives the opposite fact."},
+     {t:"In contrast", why:"“In contrast” compares two different things. Here the writer corrects an expectation about one thing."},
+     {t:"Moreover", why:"“Moreover” adds a separate point in the same direction. Here the second sentence makes the denial in the first one stronger."},
+     {t:"For instance", why:"Rising costs aren’t an example of “did not reduce”. They go further than that."}
    ]},
    {id:"e1u2-q33", lesson:"e1u2-l4", level:3, q:"Priya’s paragraph uses “participants”, “subjects”, “respondents” and “people” for the same group. Her reader is confused. Why?", options:[
-     {t:"Different terms suggest different groups; keep one key term.", ok:true, why:"In academic writing, consistent key terms are a cohesive device. Swapping synonyms for variety makes readers wonder if the groups differ."},
-     {t:"Synonyms are grammatically incorrect when they refer to the same people.", why:"They are correct English; the problem is clarity."},
-     {t:"She should have used pronouns only.", why:"Only pronouns would create unclear reference."},
-     {t:"Academic writing never repeats words.", why:"Repetition of key terms is normal and helpful in academic writing."}
+     {t:"Different terms suggest different groups; keep one key term.", ok:true, why:"In academic writing, consistent key terms are a cohesive device, because they help to hold the text together. If you switch between synonyms for variety, readers wonder if you mean different groups."},
+     {t:"Synonyms are grammatically incorrect when they refer to the same people.", why:"Synonyms are correct English, but here they make the text unclear."},
+     {t:"She should have used pronouns only.", why:"With only pronouns, readers wouldn’t know who is meant."},
+     {t:"Academic writing never repeats words.", why:"In academic writing, it’s normal and helpful to repeat key terms."}
    ]},
    {id:"e1u2-q34", lesson:"e1u2-l4", level:3, q:"Tomás’s paragraph is about why a recycling scheme succeeded. One sentence says the town also has a new football stadium. What is the problem?", options:[
-     {t:"It breaks the paragraph’s unity: it doesn’t support the controlling idea.", ok:true, why:"It may be true, but it is off topic. Cut it or move it to a relevant paragraph."},
-     {t:"The sentence is too short.", why:"Length is not the problem."},
-     {t:"The sentence needs a transition signal such as “In addition” before it.", why:"A signal can’t make an unrelated idea relevant."},
-     {t:"The paragraph now needs a second topic sentence to introduce the new stadium.", why:"That would make the paragraph do two jobs."}
+     {t:"It breaks the paragraph’s unity: it doesn’t support the controlling idea.", ok:true, why:"The sentence may be true, but it’s off topic. Tomás should cut it or move it to another paragraph."},
+     {t:"The sentence is too short.", why:"The length of the sentence isn’t the problem."},
+     {t:"The sentence needs a transition signal such as “In addition” before it.", why:"An unrelated idea doesn’t become relevant when you put a signal in front of it."},
+     {t:"The paragraph now needs a second topic sentence to introduce the new stadium.", why:"With a second topic sentence, the paragraph would have two main ideas."}
    ]},
    {id:"e1u2-q35", lesson:"e1u2-l4", level:2, q:"What should a concluding or linking sentence usually do?", options:[
-     {t:"Say why the point matters, qualify it, or link to the next paragraph", ok:true, why:"It should add something, not just repeat."},
-     {t:"Repeat the topic sentence in different words", why:"Pure repetition wastes the reader’s time."},
+     {t:"Say why the point matters, qualify it, or link to the next paragraph", ok:true, why:"The last sentence should add something, and not only repeat what you’ve said."},
+     {t:"Repeat the topic sentence in different words", why:"If you only repeat the topic sentence, you waste the reader’s time."},
      {t:"Introduce a completely new topic", why:"A new topic needs its own paragraph."},
-     {t:"Give the first piece of evidence that supports the paragraph’s main claim", why:"Evidence belongs in the supporting sentences."}
+     {t:"Give the first piece of evidence that supports the paragraph’s main claim", why:"The evidence belongs in the supporting sentences."}
    ]},
    {id:"e1u2-q36", lesson:"e1u2-l4", level:2, q:"“Water samples were collected from 12 wells.” Which next sentence keeps the given information (the samples) at the start?", options:[
-     {t:"The samples were then tested for bacteria in a district laboratory.", ok:true, why:"It starts with the given idea (“the samples”) and ends with the new information (the test and where it happened). The passive makes this order possible."},
-     {t:"A district laboratory then tested the samples for bacteria.", why:"Correct English, but it starts with new information (a laboratory the reader hasn’t met yet), so it doesn’t keep the samples first."},
-     {t:"Bacteria were then tested for in the samples by a district laboratory.", why:"It starts with “bacteria”, which is new, and “tested for in” is awkward."},
-     {t:"Testing then took place.", why:"It loses the link to the samples altogether and gives the reader almost no new information."}
+     {t:"The samples were then tested for bacteria in a district laboratory.", ok:true, why:"The sentence starts with “the samples”, which the reader already knows, and ends with the new information about the test. You need the passive to get this order."},
+     {t:"A district laboratory then tested the samples for bacteria.", why:"The English is correct, but the sentence starts with a laboratory that the reader hasn’t met yet, so the samples don’t come first."},
+     {t:"Bacteria were then tested for in the samples by a district laboratory.", why:"The sentence starts with “bacteria”, which is new, and “tested for in” is awkward."},
+     {t:"Testing then took place.", why:"The sentence doesn’t mention the samples at all, and the reader learns almost nothing new."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e1u2-q37", lesson:"e1u2-l5", level:1, q:"Which word is a booster rather than a hedge?", options:[
-     {t:"undoubtedly", ok:true, why:"It makes the claim more certain."},
-     {t:"perhaps", why:"A hedge: it adds caution."},
-     {t:"tend to", why:"A hedge: it softens a generalization."},
-     {t:"approximately", why:"A hedge (an approximator): it marks a number as not exact."}
+     {t:"undoubtedly", ok:true, why:"“Undoubtedly” makes a claim more certain."},
+     {t:"perhaps", why:"“Perhaps” is a hedge, because it makes a claim more cautious."},
+     {t:"tend to", why:"“Tend to” is a hedge, because it softens a generalization."},
+     {t:"approximately", why:"“Approximately” is a hedge (an approximator), because it shows that a number isn’t exact."}
    ]},
    {id:"e1u2-q38", lesson:"e1u2-l5", level:2, q:"Which sentence is grammatically correct?", options:[
-     {t:"The drought may have reduced yields.", ok:true, why:"Modal + have + past participle expresses possibility in the past."},
+     {t:"The drought may have reduced yields.", ok:true, why:"You use modal + have + past participle for a possibility in the past."},
      {t:"The drought may reduced yields.", why:"After a modal, use the base form, or “have + past participle” for the past."},
      {t:"The drought may to have reduced yields.", why:"Modals are never followed by “to”."},
      {t:"The drought mays have reduced yields.", why:"Modals never take -s."}
    ]},
    {id:"e1u2-q39", lesson:"e1u2-l5", level:2, q:"Which sentence is correct?", options:[
-     {t:"Rents are likely to rise next year.", ok:true, why:"“Be likely to + base verb” is the standard pattern."},
-     {t:"Rents are likely rise next year.", why:"“Likely” in this pattern needs “to”: “are likely to rise”."},
-     {t:"Rents are likely that they rise next year.", why:"The it-pattern is “It is likely that rents will rise”."},
-     {t:"Rents likely to rising next year.", why:"Missing verb “are”, and “to” needs the base form “rise”."}
+     {t:"Rents are likely to rise next year.", ok:true, why:"“Be likely to” with a base verb is the standard pattern."},
+     {t:"Rents are likely rise next year.", why:"In this pattern, “likely” needs “to”, so write “are likely to rise”."},
+     {t:"Rents are likely that they rise next year.", why:"If you want to use “that”, the pattern is “It is likely that rents will rise”."},
+     {t:"Rents likely to rising next year.", why:"The verb “are” is missing, and after “to” you need the base form “rise”."}
    ]},
    {id:"e1u2-q40", lesson:"e1u2-l5", level:3, q:"Hana measured a fall in water use from 120 to 95 liters per day. Which sentence is best?", options:[
-     {t:"Water use fell from 120 to 95 liters per day.", ok:true, why:"A measured result needs no hedge, and the figures are precise."},
-     {t:"Water use may have possibly fallen somewhat.", why:"Two hedges on a measured fact, and the figures are lost."},
-     {t:"Water use undoubtedly collapsed.", why:"A booster and an exaggeration: a fall of about a fifth is not a collapse."},
-     {t:"It could be suggested that water use might have fallen.", why:"Over-hedged: she measured the fall."}
+     {t:"Water use fell from 120 to 95 liters per day.", ok:true, why:"Hana measured the result, so it needs no hedge, and the figures are precise."},
+     {t:"Water use may have possibly fallen somewhat.", why:"The sentence puts two hedges on a fact that she measured, and the figures are gone."},
+     {t:"Water use undoubtedly collapsed.", why:"The sentence has a booster, and it exaggerates. Water use fell by about a fifth, and that isn’t a collapse."},
+     {t:"It could be suggested that water use might have fallen.", why:"The sentence has too many hedges. Hana measured the fall."}
    ]},
    {id:"e1u2-q41", lesson:"e1u2-l5", level:3, q:"Mei’s study found that districts with more clinics had lower infant mortality. Which claim fits the evidence?", options:[
-     {t:"More clinics were associated with lower infant mortality, possibly because care was easier to reach.", ok:true, why:"It reports an association and hedges the explanation, without claiming proven cause."},
-     {t:"This proves that building clinics reduces infant mortality.", why:"An association across districts can’t prove cause; richer districts might have both more clinics and lower mortality."},
-     {t:"Clinics clearly cause lower infant mortality everywhere.", why:"A causal claim, a booster and a generalization beyond the data."},
-     {t:"It might perhaps possibly be that clinics could be related.", why:"Over-hedged: she did find an association and can say so."}
+     {t:"More clinics were associated with lower infant mortality, possibly because care was easier to reach.", ok:true, why:"The sentence reports an association and hedges the explanation. It doesn’t claim that a cause is proven."},
+     {t:"This proves that building clinics reduces infant mortality.", why:"An association across districts can’t prove a cause. Richer districts might have both more clinics and lower mortality."},
+     {t:"Clinics clearly cause lower infant mortality everywhere.", why:"The sentence claims a cause, uses a booster and generalizes beyond the data."},
+     {t:"It might perhaps possibly be that clinics could be related.", why:"The sentence has too many hedges. Mei did find an association, and she can say so."}
    ]},
    {id:"e1u2-q42", lesson:"e1u2-l5", level:1, q:"Which is the most concise version that keeps the meaning of “in order to”?", options:[
      {t:"to", ok:true, why:"“In order” rarely adds meaning before “to”."},
-     {t:"so as to", why:"Correct, and it keeps the meaning, but it uses three words where one will do."},
-     {t:"for the purpose of", why:"Longer, not shorter, and it needs an -ing form after it (“for the purpose of reducing…”)."},
+     {t:"so as to", why:"“So as to” is correct and keeps the meaning, but it needs three words, and one is enough."},
+     {t:"for the purpose of", why:"The phrase is longer, not shorter, and it needs an -ing form after it (“for the purpose of reducing…”)."},
      {t:"because", why:"“Because” gives a reason, not a purpose, so the meaning changes."}
    ]},
    {id:"e1u2-q43", lesson:"e1u2-l5", level:3, q:"Dmitri cuts this sentence to save words: “Results suggest that the scheme may have helped in two of the three towns.” → “The scheme helped.” What went wrong?", options:[
-     {t:"He cut the hedge and the limitation, so the claim is now too strong.", ok:true, why:"Concision must keep needed hedges and limits; now the claim is stronger and wider than the evidence. A good cut: “The scheme may have helped in two of the three towns.”"},
-     {t:"Nothing: shorter is always better, so the new sentence is an improvement.", why:"Concise is not the same as short. Accuracy comes first."},
-     {t:"He should have added “clearly”.", why:"A booster would make the over-claim worse."},
-     {t:"The new sentence is a fragment.", why:"“The scheme helped” is a complete sentence; the problem is accuracy."}
+     {t:"He cut the hedge and the limitation, so the claim is now too strong.", ok:true, why:"A concise sentence must keep the hedges and limits it needs. Dmitri’s claim is now stronger and wider than his evidence. He could write “The scheme may have helped in two of the three towns.”"},
+     {t:"Nothing: shorter is always better, so the new sentence is an improvement.", why:"A shorter sentence isn’t always better. It has to be accurate first."},
+     {t:"He should have added “clearly”.", why:"With a booster, the claim would go even further beyond the evidence."},
+     {t:"The new sentence is a fragment.", why:"“The scheme helped” is a complete sentence, but it isn’t accurate."}
    ]},
    {id:"e1u2-q44", lesson:"e1u2-l5", level:2, q:"Which rewrite fixes nominalization overload in “The committee made a decision to give consideration to the proposal”?", options:[
      {t:"The committee decided to consider the proposal.", ok:true, why:"The hidden actions (decision, consideration) become verbs, and nothing is lost."},
-     {t:"A decision was made by the committee regarding consideration of the proposal.", why:"Still built on nouns, and now passive as well."},
-     {t:"The committee approved the proposal.", why:"Shorter, but it changes the meaning: deciding to consider is not approving."},
-     {t:"Consideration of the proposal was decided.", why:"It hides the actor and keeps the nouns."}
+     {t:"A decision was made by the committee regarding consideration of the proposal.", why:"The sentence still depends on nouns, and now it’s also passive."},
+     {t:"The committee approved the proposal.", why:"The sentence is shorter, but its meaning has changed. The committee only decided to consider the proposal and hasn’t approved it."},
+     {t:"Consideration of the proposal was decided.", why:"The sentence hides the actor and keeps the nouns."}
    ]},
    {id:"e1u2-q45", lesson:"e1u2-l5", level:2, q:"When is a booster such as “clearly” most appropriate in academic writing?", options:[
-     {t:"When the evidence is strong and consistent, for example when all 12 monitoring sites recorded the same decline", ok:true, why:"Boosters fit claims that the evidence firmly supports. Used there, they show justified confidence."},
-     {t:"When you expect a reader to disagree, to make the claim sound stronger", why:"A reader who disagrees needs evidence, not a stronger word. Boosting a disputed claim without support makes the writing less convincing."},
-     {t:"In most sentences of a discussion section, so the writer sounds confident", why:"Boosters lose their force when used everywhere, and many discussion claims are interpretations that need a hedge instead."},
-     {t:"When the evidence is weak, to make up for it", why:"That is over-claiming: the words promise more than the evidence can support."}
+     {t:"When the evidence is strong and consistent, for example when all 12 monitoring sites recorded the same decline", ok:true, why:"A booster fits a claim that the evidence firmly supports. The writer then has a good reason to sound confident."},
+     {t:"When you expect a reader to disagree, to make the claim sound stronger", why:"A reader who disagrees needs evidence, not a stronger word. If you boost a disputed claim without support, your writing is less convincing."},
+     {t:"In most sentences of a discussion section, so the writer sounds confident", why:"If you use boosters everywhere, they lose their force. Many claims in a discussion section are interpretations, and they need a hedge instead."},
+     {t:"When the evidence is weak, to make up for it", why:"This would be over-claiming, because the words promise more than the evidence can support."}
    ]}
   ]
 });

@@ -175,10 +175,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A report says that bookkeeping has “high exposure” to AI. What does this tell you?",
           options:[
-            {t:"Most bookkeepers will lose their jobs within ten years", why:"Exposure has no date, and it doesn’t predict job losses."},
-            {t:"AI could do or help with many bookkeeping tasks", ok:true, why:"Yes. Exposure is about tasks and what is possible."},
-            {t:"Bookkeepers already use AI more than other workers do", why:"Exposure measures what AI could do. How many people use it is a separate question."},
-            {t:"Bookkeeping will become a better-paid job", why:"Exposure says nothing about pay. It could go up or down."}
+            {t:"Most bookkeepers will lose their jobs within ten years", why:"Exposure doesn’t come with a date, and it doesn’t predict that people will lose their jobs."},
+            {t:"AI could do or help with many bookkeeping tasks", ok:true, why:"Exposure tells you which tasks AI could do or help with. It’s about what’s possible."},
+            {t:"Bookkeepers already use AI more than other workers do", why:"Exposure measures what AI could do. How many people already use it is a separate question."},
+            {t:"Bookkeeping will become a better-paid job", why:"Exposure doesn’t tell you anything about pay, which could go up or down."}
           ]
         },
         {
@@ -187,10 +187,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each fact with the question it helps to answer.",
           pairs:[
-            ["The tool makes serious errors with handwritten forms", "Quality", "Errors show whether the tool is good enough for this work."],
-            ["The license and the checking are more expensive than the old method", "Cost", "Checking time is part of the price."],
-            ["The law says a pharmacist must sign each prescription", "Rules and trust", "A legal duty can keep a person in the job, even if software does part of the work."],
-            ["Now that subtitles are cheaper, small film makers order them too", "Demand", "A lower price brought new customers, so there is more work in total."]
+            ["The tool makes serious errors with handwritten forms", "Quality", "If the tool makes serious errors, it may not be good enough for this work."],
+            ["The license and the checking are more expensive than the old method", "Cost", "The time that people spend on checking is part of the price of the tool."],
+            ["The law says a pharmacist must sign each prescription", "Rules and trust", "Because of a legal duty, a person can stay in the job even if software does part of the work."],
+            ["Now that subtitles are cheaper, small film makers order them too", "Demand", "Small film makers are new customers who came because of the lower price, so there’s more work in total."]
           ]
         },
         {
@@ -201,11 +201,11 @@ ICA.addUnit({
           answer:66000,
           tol:100,
           unit:"workers",
-          why:"2,000,000 × 0.033 = **66,000** workers. The “one in four” group would be 500,000, so the choice of figure changes the story a lot.",
+          why:"2,000,000 × 0.033 = **66,000** workers. The “one in four” group would be 500,000, so the figure you choose changes the story a lot.",
           wrongs:[
-            {v:500000, tol:100, why:"That is 25%, the group with some exposure. The question asks for the highest group."},
-            {v:660000, tol:1000, why:"Check the decimal point: 3.3% is 0.033, not 0.33."},
-            {v:16500, tol:100, why:"You took 3.3% of the 500,000 exposed workers. Both shares are of all workers."}
+            {v:500000, tol:100, why:"500,000 is 25% of the workers, the group with some exposure. The question asks for the highest group."},
+            {v:660000, tol:1000, why:"Check the decimal point. 3.3% is 0.033, not 0.33."},
+            {v:16500, tol:100, why:"You took 3.3% of the 500,000 exposed workers, but both shares are of all 2,000,000 workers."}
           ],
           hint2:"Write 3.3% as a decimal, then multiply it by all the workers."
         },
@@ -216,9 +216,9 @@ ICA.addUnit({
           q:"One source says 25% of workers are exposed to AI. Another says almost 40% of jobs are. What is the best first step?",
           options:[
             {t:"Take the average of the two figures", why:"The figures measure different things, so their average has no clear meaning."},
-            {t:"Trust the higher figure, to be safe", why:"A bigger number isn’t a more careful one. Look at the method first."},
-            {t:"Check what each source counts, and how", ok:true, why:"Yes. Different definitions and kinds of AI explain much of the gap."},
-            {t:"Ignore both, because experts who disagree can’t know anything", why:"Different methods can both be useful. You need to know what each one measures."}
+            {t:"Trust the higher figure, to be safe", why:"A higher figure isn’t a safer one. Look at how each source got its number first."},
+            {t:"Check what each source counts, and how", ok:true, why:"The two sources may use different definitions and look at different kinds of AI. That explains much of the gap."},
+            {t:"Ignore both, because experts who disagree can’t know anything", why:"Two different methods can both be useful, as long as you know what each one measures."}
           ]
         },
         {
@@ -228,15 +228,15 @@ ICA.addUnit({
           q:"Read this practice text about an exposure study. Tap the parts that go further than such a study can.",
           ask:"claims more than an exposure study can show",
           parts:[
-            {t:"The researchers scored the tasks in 400 occupations.", flag:false, why:"This describes a method, and exposure studies do work this way."},
+            {t:"The researchers scored the tasks in 400 occupations.", flag:false, why:"Exposure studies do score the tasks in different occupations, so this sentence is fine."},
             " ",
-            {t:"Office support jobs had the highest scores.", flag:false, why:"A study of exposure can report which jobs scored highest."},
+            {t:"Office support jobs had the highest scores.", flag:false, why:"A study of exposure can tell you which jobs scored highest, so this doesn’t go too far."},
             " ",
-            {t:"These workers will be out of work by 2030.", flag:true, why:"A task score has no date and doesn’t predict what employers will do."},
+            {t:"These workers will be out of work by 2030.", flag:true, why:"The score of a task has no date, and it doesn’t predict what employers will do."},
             " ",
-            {t:"Jobs with low scores are completely safe.", flag:true, why:"A low score covers AI only. Other things, such as lower demand, can still end a job."},
+            {t:"Jobs with low scores are completely safe.", flag:true, why:"A low score is only about AI. A job can still end for other reasons, such as lower demand."},
             " ",
-            {t:"The scores could change as the tools improve.", flag:false, why:"This is a fair limit to mention."}
+            {t:"The scores could change as the tools improve.", flag:false, why:"Tools do improve, so it’s fair to say that the scores could change."}
           ]
         },
         {
@@ -246,11 +246,11 @@ ICA.addUnit({
           q:"Which side of the debate would use each argument?",
           buckets:["Exposure figures are an early warning", "Exposure figures tell us too little"],
           items:[
-            {t:"Training programs need years to prepare, so we must look ahead", b:0, why:"This is about using the figures to plan early."},
-            {t:"Two respected methods rank the same job very differently", b:1, why:"If methods disagree, it is harder to act on one ranking."},
-            {t:"The figures show which groups to help first", b:0, why:"This side values the figures as a way to find people who may need help."},
-            {t:"The figures don’t say whether change means better work or no work", b:1, why:"The missing direction is this side’s main complaint."},
-            {t:"Scary numbers may turn students away from jobs that are still needed", b:1, why:"This side points to harm from reading the figures as forecasts."}
+            {t:"Training programs need years to prepare, so we must look ahead", b:0, why:"Someone who says this wants to use the figures to plan early."},
+            {t:"Two respected methods rank the same job very differently", b:1, why:"If two good methods disagree about a job, it’s harder to act on either ranking."},
+            {t:"The figures show which groups to help first", b:0, why:"People on this side value the figures because they can show who may need help."},
+            {t:"The figures don’t say whether change means better work or no work", b:1, why:"People on this side complain most that the figures don’t show which way a job will change."},
+            {t:"Scary numbers may turn students away from jobs that are still needed", b:1, why:"People on this side worry about the harm when someone reads the figures as a forecast."}
           ]
         },
         {
@@ -460,10 +460,10 @@ ICA.addUnit({
           type:"mcq",
           q:"In Denmark, fewer young people worked in some exposed jobs. Why does the study give a reason to doubt that AI was the cause?",
           options:[
-            {t:"Danish companies weren’t allowed to use chatbots at work", why:"Many workers used them, and many employers encouraged it."},
-            {t:"The drop was the same with and without employers’ support for AI", ok:true, why:"Yes. If AI were the main cause, you would expect a larger drop where it was encouraged."},
-            {t:"The study didn’t include any young workers", why:"It did include them. That is how the drop was found."},
-            {t:"Young people said in the survey that they liked AI", why:"Liking a tool says nothing about its effect on hiring."}
+            {t:"Danish companies weren’t allowed to use chatbots at work", why:"Many Danish workers used chatbots, and many employers encouraged it."},
+            {t:"The drop was the same with and without employers’ support for AI", ok:true, why:"If AI were the main cause, you’d expect a larger drop where employers encouraged people to use it."},
+            {t:"The study didn’t include any young workers", why:"The study did include young workers. The researchers found the drop by looking at them."},
+            {t:"Young people said in the survey that they liked AI", why:"People can like a tool, and it still doesn’t tell you how the tool affects hiring."}
           ]
         },
         {
@@ -473,10 +473,10 @@ ICA.addUnit({
           q:"Which question does each finding answer?",
           buckets:["Who improves, among people in the job?", "How many people get or have the job?"],
           items:[
-            {t:"New support workers solved more problems per hour with the tool", b:0, why:"This follows people who were already hired."},
-            {t:"Companies employed fewer 22- to 25-year-olds in exposed jobs", b:1, why:"This counts people in the job."},
-            {t:"The most skilled support workers gained little from the tool", b:0, why:"This compares workers inside the job."},
-            {t:"A firm advertised fewer openings for junior programmers", b:1, why:"Openings show how many people can enter, not how well anyone works."}
+            {t:"New support workers solved more problems per hour with the tool", b:0, why:"These support workers already had the job, and the finding shows how they improved."},
+            {t:"Companies employed fewer 22- to 25-year-olds in exposed jobs", b:1, why:"The finding counts how many young people have these jobs, not how well they work."},
+            {t:"The most skilled support workers gained little from the tool", b:0, why:"The finding compares more and less skilled people who already have the job."},
+            {t:"A firm advertised fewer openings for junior programmers", b:1, why:"Openings show how many people can get in. They don’t tell you how well anyone works."}
           ]
         },
         {
@@ -487,11 +487,11 @@ ICA.addUnit({
           answer:40,
           tol:0.5,
           unit:"%",
-          why:"5 + 9 = 14 hours. 14 ÷ 35 = 0.4, which is **40%** of the time. The shop still has to decide what to do with those hours.",
+          why:"5 + 9 = 14 hours, and 14 ÷ 35 = 0.4, so it’s **40%** of the week. The shop still has to decide what to do with those hours.",
           wrongs:[
-            {v:14, tol:0.1, why:"That is the number of hours. Divide by 35 to get the share."},
-            {v:35, tol:0.6, why:"14 ÷ 40 is 35%, but this person’s week has 35 hours."},
-            {v:60, tol:0.5, why:"That is the share of the week that is left for other tasks."}
+            {v:14, tol:0.1, why:"14 is the number of hours. Divide it by 35 to get the share of the week."},
+            {v:35, tol:0.6, why:"You divided 14 by 40, but this person’s week has 35 hours."},
+            {v:60, tol:0.5, why:"60% is the part of the week that’s left for other tasks."}
           ],
           hint2:"Add the two tasks, then divide by the whole week."
         },
@@ -501,9 +501,9 @@ ICA.addUnit({
           type:"order",
           q:"Think of generative AI today. Put these tasks in order, from the one that is likely to change **first** to the one likely to change **last**.",
           items:[
-            {t:"Drafting a reply to “What time do you open?”", why:"The text is simple, the question repeats, and a mistake is easy to fix."},
-            {t:"Drafting a contract that a lawyer then checks and signs", why:"Software can help with the text, but mistakes are serious, so a person checks everything."},
-            {t:"Fixing a leak behind the wall of an old house", why:"The work is physical, and no two walls are the same. Text tools can’t hold the pipe."}
+            {t:"Drafting a reply to “What time do you open?”", why:"The reply is short, the same question comes up often, and a mistake is easy to fix."},
+            {t:"Drafting a contract that a lawyer then checks and signs", why:"Software can help to write the contract, but a mistake is serious, so a lawyer still checks everything."},
+            {t:"Fixing a leak behind the wall of an old house", why:"This is physical work, and every wall is different. A text tool can’t hold the pipe."}
           ]
         },
         {
@@ -512,10 +512,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What does the study of telephone operators show?",
           options:[
-            {t:"Automation did no harm, because new jobs appeared", why:"New jobs did appear, but many women who were already operators ended up worse off."},
-            {t:"Automation left young women as a group with nothing to do", why:"The next generation of young women found other work."},
-            {t:"Later groups adapted, while many existing operators lost out", ok:true, why:"Yes. The average can recover while particular people don’t."},
-            {t:"The phone companies went back to connecting calls by hand", why:"Automatic dialing stayed and spread from city to city."}
+            {t:"Automation did no harm, because new jobs appeared", why:"New jobs did appear, but many of the women who were already operators ended up worse off."},
+            {t:"Automation left young women as a group with nothing to do", why:"The next generation of young women found other kinds of work."},
+            {t:"Later groups adapted, while many existing operators lost out", ok:true, why:"Young women who came later found other work, but many who were already operators didn’t recover."},
+            {t:"The phone companies went back to connecting calls by hand", why:"The phone companies kept automatic dialing, and it spread from city to city."}
           ]
         },
         {
@@ -524,10 +524,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which new finding would most help the view that AI, and not the wider economy, explains the gap for young workers?",
           options:[
-            {t:"Many young people say in a survey that they worry about AI", why:"Worry is real, but it doesn’t show what caused the change in hiring."},
-            {t:"Companies that use AI most cut beginner jobs more than similar companies", ok:true, why:"Yes. If the companies are alike in other ways, their use of AI becomes a better explanation."},
-            {t:"Technology companies had hired too many people a few years earlier, during a boom", why:"This supports the other view: a hiring boom ended."},
-            {t:"The drop began long before chatbots were available", why:"This would weaken the AI explanation, because a cause can’t come after its effect."}
+            {t:"Many young people say in a survey that they worry about AI", why:"The worry is real, but it doesn’t show what caused the change in hiring."},
+            {t:"Companies that use AI most cut beginner jobs more than similar companies", ok:true, why:"If the companies are alike in other ways, their use of AI is a better explanation for the difference."},
+            {t:"Technology companies had hired too many people a few years earlier, during a boom", why:"This helps the other view, because it suggests that jobs fell when a hiring boom ended."},
+            {t:"The drop began long before chatbots were available", why:"A cause can’t come after its effect, so an early drop would make the AI explanation weaker."}
           ]
         },
         {
@@ -723,10 +723,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which statement fits the Philippine figures?",
           options:[
-            {t:"The industry had collapsed by the end of 2026", why:"It expected 1.96 million jobs in 2026, more than in 2025."},
-            {t:"The industry still expected to grow, but less than it once planned", ok:true, why:"Yes. The goals for 2028 are lower than the old ones, and growth was still expected in 2026."},
-            {t:"The trade group said that AI was the only reason for the lower goals", why:"It also named competition and slower decisions by investors."},
-            {t:"The new goals promise that every worker will keep the same job", why:"The new range includes a result with fewer jobs than in 2025."}
+            {t:"The industry had collapsed by the end of 2026", why:"The industry expected 1.96 million jobs in 2026, which was more than in 2025."},
+            {t:"The industry still expected to grow, but less than it once planned", ok:true, why:"The goals for 2028 are lower than the old ones, but the industry still expected to grow in 2026."},
+            {t:"The trade group said that AI was the only reason for the lower goals", why:"The trade group also named competition and investors who were slower to decide."},
+            {t:"The new goals promise that every worker will keep the same job", why:"The new goals are a range, and at its low end there would be fewer jobs than in 2025."}
           ]
         },
         {
@@ -735,10 +735,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each change with the group that gets the saving.",
           pairs:[
-            ["The online shop lowers its prices", "Customers", "They pay less for the same goods."],
-            ["The staff move to a four-day week with the same pay", "Workers", "They get the saving as free time."],
-            ["The company pays a larger dividend", "Owners", "A dividend is profit paid to people who own shares."],
-            ["The city uses the extra tax for evening classes", "The public", "Taxes turn part of the gain into shared services."]
+            ["The online shop lowers its prices", "Customers", "Customers pay less for the same goods."],
+            ["The staff move to a four-day week with the same pay", "Workers", "The workers get the saving as free time, because their pay stays the same."],
+            ["The company pays a larger dividend", "Owners", "A dividend is profit that a company pays to the people who own its shares."],
+            ["The city uses the extra tax for evening classes", "The public", "Through taxes, part of the gain pays for services that everyone can use."]
           ]
         },
         {
@@ -749,11 +749,11 @@ ICA.addUnit({
           answer:35,
           tol:0.5,
           unit:"%",
-          why:"Last year: 50 million ÷ 2,500 = 20,000. This year: 54 million ÷ 2,000 = 27,000. The rise is 7,000 ÷ 20,000 = **35%**. Five hundred people no longer work there, and we still know nothing about pay.",
+          why:"Last year, it was 50 million ÷ 2,500 = 20,000 per worker. This year, it’s 54 million ÷ 2,000 = 27,000. The rise is 7,000 ÷ 20,000 = **35%**. Five hundred people no longer work there, and we still don’t know anything about pay.",
           wrongs:[
-            {v:8, tol:0.5, why:"That is the rise in total revenue. The question asks about revenue per worker."},
-            {v:7000, tol:10, why:"That is the rise in dollars per worker. Divide it by last year’s 20,000."},
-            {v:26, tol:0.6, why:"You divided 7,000 by this year’s figure. Use the starting figure, 20,000."}
+            {v:8, tol:0.5, why:"Total revenue rose by 8%, but the question asks about revenue per worker."},
+            {v:7000, tol:10, why:"Revenue per worker rose by 7,000 dollars. Divide that by last year’s 20,000 to get a percentage."},
+            {v:26, tol:0.6, why:"You divided 7,000 by this year’s 27,000. Use last year’s figure, 20,000."}
           ],
           hint2:"Find revenue per worker for each year first."
         },
@@ -763,10 +763,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Why can low exposure to AI be a disadvantage for a low-income country?",
           options:[
-            {t:"Low exposure means its workers can’t learn to use computers", why:"Exposure describes tasks in today’s jobs. It says nothing about what people can learn."},
-            {t:"Its jobs may gain less from AI, and access may be missing", ok:true, why:"Yes. Tools for text help office work most, and they need power, devices and connections."},
-            {t:"Low exposure forces employers to pay higher wages", why:"No such rule exists, and exposure doesn’t set pay."},
-            {t:"The ILO gives money only to countries with high exposure", why:"The index is research. It isn’t used to hand out money."}
+            {t:"Low exposure means its workers can’t learn to use computers", why:"Exposure describes the tasks in today’s jobs. It doesn’t tell you what people can learn."},
+            {t:"Its jobs may gain less from AI, and access may be missing", ok:true, why:"AI tools for text help office work most, and people need power, devices and connections to use them."},
+            {t:"Low exposure forces employers to pay higher wages", why:"There’s no rule like that, and exposure doesn’t decide what people are paid."},
+            {t:"The ILO gives money only to countries with high exposure", why:"The ILO’s index is a piece of research. It isn’t used to hand out money."}
           ]
         },
         {
@@ -776,11 +776,11 @@ ICA.addUnit({
           q:"Which view does each argument support?",
           buckets:["AI can narrow gaps between countries", "AI will widen gaps between countries"],
           items:[
-            {t:"Expert help on a phone matters most where experts are far away", b:0, why:"Places with few experts would gain most."},
-            {t:"The profits go to firms in a few rich countries", b:1, why:"Concentrated ownership sends gains to places that are already rich."},
-            {t:"A small firm in Nairobi can now sell well-written services in five languages", b:0, why:"Language support opens new markets to people in poorer countries."},
-            {t:"Automated support could replace the services that poorer countries sell abroad", b:1, why:"It would remove work that brought in foreign income."},
-            {t:"Tools work better in English than in languages with little online text", b:1, why:"People who speak well-supported languages would gain more."}
+            {t:"Expert help on a phone matters most where experts are far away", b:0, why:"If experts are far away, advice on a phone helps a lot, so places with few experts would gain most."},
+            {t:"The profits go to firms in a few rich countries", b:1, why:"If only a few firms own the technology, the gains go to places that are already rich."},
+            {t:"A small firm in Nairobi can now sell well-written services in five languages", b:0, why:"When a tool helps with languages, people in poorer countries can sell to new markets."},
+            {t:"Automated support could replace the services that poorer countries sell abroad", b:1, why:"Poorer countries would lose work that brings in money from abroad."},
+            {t:"Tools work better in English than in languages with little online text", b:1, why:"The gains would go mostly to people who speak languages that the tools handle well."}
           ]
         },
         {
@@ -790,15 +790,15 @@ ICA.addUnit({
           q:"Practice text: a short report about AI in one city. Tap the parts where a total or an average may hide a group.",
           ask:"may hide a group that gains or loses",
           parts:[
-            {t:"Average pay in the city rose by 3%.", flag:true, why:"The average can rise while pay falls for some groups."},
+            {t:"Average pay in the city rose by 3%.", flag:true, why:"The average can rise even while pay falls for some groups."},
             " ",
-            {t:"Pay for clerks fell by 6%, and pay for engineers rose by 11%.", flag:false, why:"This shows two groups separately, so you can compare them."},
+            {t:"Pay for clerks fell by 6%, and pay for engineers rose by 11%.", flag:false, why:"The report gives a figure for each group, so you can compare them."},
             " ",
-            {t:"The number of jobs didn’t change.", flag:true, why:"A steady total can hide many people who lost jobs while others were hired."},
+            {t:"The number of jobs didn’t change.", flag:true, why:"The total can stay the same while many people lose their jobs and others are hired."},
             " ",
-            {t:"Of 400 clerks who lost their jobs, 150 found new work within a year.", flag:false, why:"This follows one group over time, which is what you need."},
+            {t:"Of 400 clerks who lost their jobs, 150 found new work within a year.", flag:false, why:"The report follows the same 400 clerks over time, so you can see what happened to them."},
             " ",
-            {t:"Overall, everybody benefited.", flag:true, why:"The clerks’ figures show that this isn’t true."}
+            {t:"Overall, everybody benefited.", flag:true, why:"The clerks’ figures show that some people didn’t benefit."}
           ]
         },
         {
@@ -993,10 +993,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each piece of work with its stage.",
           pairs:[
-            ["Reading 200 sentences aloud in Swahili for a recording", "Collect", "The recording is a new example."],
-            ["Drawing a box around every bicycle in a street photo", "Label", "The box tells the system what is in the picture."],
-            ["Choosing the better of two answers to the same question", "Train and adjust", "Rankings teach the system which answers people prefer."],
-            ["Reviewing posts that users have reported as violent", "Use", "The product is already running, and people check what it can’t judge."]
+            ["Reading 200 sentences aloud in Swahili for a recording", "Collect", "Each recorded sentence gives the system a new example to learn from."],
+            ["Drawing a box around every bicycle in a street photo", "Label", "The box tells the system where the bicycle is in the picture."],
+            ["Choosing the better of two answers to the same question", "Train and adjust", "When people rank answers, the system learns which ones they prefer."],
+            ["Reviewing posts that users have reported as violent", "Use", "The product is already running, and people check the posts that it can’t judge."]
           ]
         },
         {
@@ -1007,11 +1007,11 @@ ICA.addUnit({
           answer:3,
           tol:0.02,
           unit:"dollars an hour",
-          why:"The real time is 2 + 1 = 3 hours. 9 ÷ 3 = **3 dollars** an hour. Without the unpaid hour, it would look like 4.50.",
+          why:"The worker really spends 2 + 1 = 3 hours, so the pay is 9 ÷ 3 = **3 dollars** an hour. Without the unpaid hour, it would look like 4.50.",
           wrongs:[
-            {v:4.5, tol:0.02, why:"That counts only the paid tasks. Searching and redoing are also working time."},
-            {v:9, tol:0.02, why:"That is the total for the whole job, not for one hour."},
-            {v:27, tol:0.1, why:"You multiplied by the hours. Divide the pay by the hours."}
+            {v:4.5, tol:0.02, why:"You counted only the 2 paid hours. The worker also spends time searching for tasks and redoing work."},
+            {v:9, tol:0.02, why:"9 dollars is the pay for the whole job, not for one hour."},
+            {v:27, tol:0.1, why:"You multiplied the pay by the hours. Divide it by the hours to get the pay for one hour."}
           ],
           hint2:"Add up all the time first, including the unpaid part."
         },
@@ -1021,10 +1021,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What did Kenya’s Court of Appeal decide in September 2024?",
           options:[
-            {t:"Meta must pay the moderators for harm to their health", why:"The court didn’t decide the main claims or order such payments."},
-            {t:"Sama, and not Meta, was the moderators’ only employer", why:"This is close to what Meta argues. The court didn’t accept it as a reason to stop the case."},
-            {t:"Kenyan courts can hear the case against Meta", ok:true, why:"Yes. It was a ruling about where the case can be heard."},
-            {t:"Content moderation is illegal in Kenya", why:"No court said this. The case is about working conditions and dismissals."}
+            {t:"Meta must pay the moderators for harm to their health", why:"The court didn’t decide the main claims, and it didn’t order Meta to pay for harm."},
+            {t:"Sama, and not Meta, was the moderators’ only employer", why:"Meta argues something close to this, but the court didn’t accept it as a reason to stop the case."},
+            {t:"Kenyan courts can hear the case against Meta", ok:true, why:"The ruling was only about where the case can be heard, and the court said that Kenyan judges can hear it."},
+            {t:"Content moderation is illegal in Kenya", why:"No court said that content moderation is illegal. The case is about working conditions and dismissals."}
           ]
         },
         {
@@ -1034,11 +1034,11 @@ ICA.addUnit({
           q:"Is it mainly a question of fact, or a question of values?",
           buckets:["Fact: evidence could answer it", "Value: people must decide"],
           items:[
-            {t:"How many hours a week do moderators in one city work?", b:0, why:"You can count hours."},
-            {t:"Should a rich company pay the same rate in every country?", b:1, why:"Evidence can inform the answer, but “should” depends on what people think is fair."},
-            {t:"Did pay rise after the workers formed an association?", b:0, why:"You can compare pay before and after, although the cause may be hard to prove."},
-            {t:"Is a job fair if a person freely chose it?", b:1, why:"This depends on what you mean by “fair” and “freely.”"},
-            {t:"Do former moderators report more health problems than similar workers?", b:0, why:"A careful study could compare the two groups."}
+            {t:"How many hours a week do moderators in one city work?", b:0, why:"You can find out by counting the hours that moderators work."},
+            {t:"Should a rich company pay the same rate in every country?", b:1, why:"Evidence can help here, but the answer to a “should” question depends on what people think is fair."},
+            {t:"Did pay rise after the workers formed an association?", b:0, why:"You can compare the pay before and after, although it may be hard to prove what caused a change."},
+            {t:"Is a job fair if a person freely chose it?", b:1, why:"People can mean different things by “fair” and “freely,” so evidence alone can’t answer this."},
+            {t:"Do former moderators report more health problems than similar workers?", b:0, why:"A careful study could compare the health of the two groups."}
           ]
         },
         {
@@ -1047,10 +1047,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which sentence gives the strongest form of the view that data work opens doors?",
           options:[
-            {t:"Workers in poor countries should be grateful for any job", why:"A serious defender wouldn’t say this. It insults the workers and gives no reason."},
-            {t:"It often pays better than local alternatives and gives a first office job", ok:true, why:"Yes. It names benefits that you could check with evidence."},
-            {t:"Critics only want to stop technology", why:"This attacks the other side and gives no argument."},
-            {t:"Nobody has ever been harmed by this work", why:"This is false. A strong case doesn’t need to deny the harm."}
+            {t:"Workers in poor countries should be grateful for any job", why:"A serious defender of this view wouldn’t say this. It insults the workers and gives no reason."},
+            {t:"It often pays better than local alternatives and gives a first office job", ok:true, why:"The sentence names two benefits, better pay and a first office job, and you could check both with evidence."},
+            {t:"Critics only want to stop technology", why:"The sentence attacks the critics but doesn’t give any argument for data work."},
+            {t:"Nobody has ever been harmed by this work", why:"Some people have been harmed by this work. You can make a strong case for it without denying that."}
           ]
         },
         {
@@ -1060,15 +1060,15 @@ ICA.addUnit({
           q:"Practice text: a post about data workers. Tap the parts that need a correction or more information.",
           ask:"needs a correction or more information",
           parts:[
-            {t:"AI systems use examples that people have labeled.", flag:false, why:"This is true of many systems, and the post doesn’t claim more."},
+            {t:"AI systems use examples that people have labeled.", flag:false, why:"Many AI systems do use examples like these, and the post doesn’t claim more than that."},
             " ",
-            {t:"Every data worker in the world earns 2 dollars an hour.", flag:true, why:"Pay differs greatly. The well-known report was about one project in Kenya."},
+            {t:"Every data worker in the world earns 2 dollars an hour.", flag:true, why:"Pay is very different from place to place. The well-known report was about one project in Kenya."},
             " ",
-            {t:"A Kenyan court has found Meta guilty of harming its moderators.", flag:true, why:"The courts have ruled that the cases can be heard. They haven’t decided the claims."},
+            {t:"A Kenyan court has found Meta guilty of harming its moderators.", flag:true, why:"The courts have ruled that the cases can be heard, but they haven’t decided the claims yet."},
             " ",
-            {t:"Some workers have formed associations.", flag:false, why:"This is correct. Kenya is one example."},
+            {t:"Some workers have formed associations.", flag:false, why:"Workers have formed associations in Kenya, for example, so this is correct."},
             " ",
-            {t:"The work pays well.", flag:true, why:"Compared with what, where and for which hours? A claim about pay needs all three."}
+            {t:"The work pays well.", flag:true, why:"The post should say what the pay is compared with, where the work is and which hours are counted."}
           ]
         },
         {
@@ -1262,10 +1262,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What did New Zealand’s Supreme Court decide in November 2025?",
           options:[
-            {t:"Everyone who works through any app is an employee", why:"The case was about four Uber drivers, not every app or worker."},
-            {t:"Four Uber drivers were employees while they worked with the app", ok:true, why:"Yes. The ruling was about those drivers and how their work was done."},
-            {t:"Uber may no longer operate in New Zealand", why:"The court ruled on the drivers’ status. It didn’t ban the company."},
-            {t:"The drivers’ contract settled the question", why:"The court looked at how the work was done in practice."}
+            {t:"Everyone who works through any app is an employee", why:"The case was about four Uber drivers, not about every app or every worker."},
+            {t:"Four Uber drivers were employees while they worked with the app", ok:true, why:"The ruling was only about those four drivers and how their work was done."},
+            {t:"Uber may no longer operate in New Zealand", why:"The court decided whether the drivers were employees. It didn’t ban Uber."},
+            {t:"The drivers’ contract settled the question", why:"The court looked at how the work was done in practice, not only at the contract."}
           ]
         },
         {
@@ -1275,11 +1275,11 @@ ICA.addUnit({
           q:"Does each fact point toward control by the platform, or toward the worker’s independence?",
           buckets:["Control by the platform", "Independence of the worker"],
           items:[
-            {t:"The app sets the price of every trip", b:0, why:"A person who runs a business usually sets prices."},
-            {t:"The worker has three regular customers and sends them invoices", b:1, why:"Finding and keeping customers is a sign of an independent business."},
-            {t:"A low rating leads to a blocked account", b:0, why:"The platform sets the standard and can stop the work."},
-            {t:"The worker may send a friend to do the job", b:1, why:"An independent business can usually choose who does the work."},
-            {t:"The worker hears where the trip goes only after accepting it", b:0, why:"The platform keeps information that a business owner would need."}
+            {t:"The app sets the price of every trip", b:0, why:"People who run their own business usually set their own prices."},
+            {t:"The worker has three regular customers and sends them invoices", b:1, why:"A worker who finds and keeps their own customers looks like an independent business."},
+            {t:"A low rating leads to a blocked account", b:0, why:"The platform decides what rating is good enough, and it can stop the person from working."},
+            {t:"The worker may send a friend to do the job", b:1, why:"Someone with an independent business can usually choose who does the work."},
+            {t:"The worker hears where the trip goes only after accepting it", b:0, why:"A business owner would need to know this before accepting, but the platform keeps it back."}
           ]
         },
         {
@@ -1290,11 +1290,11 @@ ICA.addUnit({
           answer:10,
           tol:0.05,
           unit:"per hour",
-          why:"800 − 160 (20%) = 640. 640 − 160 (costs) = 480. 480 ÷ 48 = **10** per hour.",
+          why:"The platform takes 20% of 800, which is 160, so 640 is left. Take away 160 for costs, and you have 480. 480 ÷ 48 = **10** per hour.",
           wrongs:[
-            {v:16.67, tol:0.05, why:"That is 800 ÷ 48. Take off the platform’s share and the costs first."},
-            {v:13.33, tol:0.05, why:"You took off only one of the two amounts. Both are 160."},
-            {v:12.63, tol:0.05, why:"You left out the 10 hours of waiting. The driver was working then too."}
+            {v:16.67, tol:0.05, why:"You divided the full 800 by 48. Take off the platform’s share and the costs first."},
+            {v:13.33, tol:0.05, why:"You took off only one of the two amounts. The platform’s share and the costs are 160 each."},
+            {v:12.63, tol:0.05, why:"You left out the 10 hours of waiting, but the driver was working then too."}
           ],
           hint2:"Two things come off the 800. Then use all 48 hours."
         },
@@ -1304,10 +1304,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each place with its route.",
           pairs:[
-            ["Singapore", "Parliament created a separate legal group", "Its law gives platform workers some rights without calling them employees."],
-            ["European Union", "Countries must presume employment where facts show control", "The platform then has to show that the person is independent."],
-            ["Brazil", "The top court hadn’t decided by the end of 2026", "The case was moved to 2027."],
-            ["ILO", "Basic rights follow the work, whatever the status", "The convention applies in countries that ratify it."]
+            ["Singapore", "Parliament created a separate legal group", "Singapore’s law gives platform workers some rights without calling them employees."],
+            ["European Union", "Countries must presume employment where facts show control", "If the facts show control, the platform has to prove that the person is independent."],
+            ["Brazil", "The top court hadn’t decided by the end of 2026", "The case in Brazil was moved to 2027."],
+            ["ILO", "Basic rights follow the work, whatever the status", "The ILO’s convention applies in countries that ratify it."]
           ]
         },
         {
@@ -1316,10 +1316,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Someone supports independent contracts for drivers. Which answer from the other side deals with the argument itself?",
           options:[
-            {t:"“You must be paid by the platforms”", why:"This attacks the person and leaves the argument unanswered."},
-            {t:"“Flexible hours and basic rights can exist together”", ok:true, why:"Yes. It answers the point that rights would end flexibility."},
-            {t:"“Everybody knows that gig work is terrible”", why:"This isn’t evidence, and many workers disagree with it."},
-            {t:"“Nobody really wants to choose their own hours”", why:"This denies something that studies and many workers report."}
+            {t:"“You must be paid by the platforms”", why:"The reply attacks the person and doesn’t answer the argument."},
+            {t:"“Flexible hours and basic rights can exist together”", ok:true, why:"Supporters of independent contracts often say that rights would end flexibility, and this reply answers that point."},
+            {t:"“Everybody knows that gig work is terrible”", why:"“Everybody knows” isn’t evidence, and many workers would disagree."},
+            {t:"“Nobody really wants to choose their own hours”", why:"Studies and many workers say that people do want to choose their hours, and this reply just denies it."}
           ]
         },
         {
@@ -1329,15 +1329,15 @@ ICA.addUnit({
           q:"Practice text: an advertisement for delivery riders. Tap the parts that leave out something a rider needs to know.",
           ask:"leaves out something important",
           parts:[
-            {t:"Earn up to 25 an hour!", flag:true, why:"“Up to” gives the best case. It doesn’t say whether costs and waiting are included."},
+            {t:"Earn up to 25 an hour!", flag:true, why:"“Up to” gives only the best case. Riders can’t tell whether costs and waiting time are included."},
             " ",
-            {t:"You choose your days in the app.", flag:false, why:"This is clear, and it is a real advantage for many people."},
+            {t:"You choose your days in the app.", flag:false, why:"The rule is clear, and choosing your own days is a real advantage for many people."},
             " ",
-            {t:"You need your own bicycle and phone.", flag:false, why:"This tells you about a cost before you start."},
+            {t:"You need your own bicycle and phone.", flag:false, why:"Riders learn before they start that they have to pay for a bicycle and a phone."},
             " ",
-            {t:"Riders with good ratings get more orders.", flag:true, why:"What happens to the others? The advertisement doesn’t explain how ratings affect income."},
+            {t:"Riders with good ratings get more orders.", flag:true, why:"The advertisement doesn’t say what happens to riders with lower ratings, or how much ratings change the income."},
             " ",
-            {t:"You are fully insured.", flag:true, why:"Insured against what, and by whom? Injury, theft and damage are different things."}
+            {t:"You are fully insured.", flag:true, why:"Riders need to know what they’re insured against, and by whom. Injury, theft and damage are different things."}
           ]
         },
         {
@@ -1556,9 +1556,9 @@ ICA.addUnit({
           q:"What did the French court refuse to accept in the warehouse case?",
           options:[
             {t:"Any use of scanners by warehouse workers", why:"The court accepted that scanners and some measures can be lawful."},
-            {t:"Keeping every worker’s detailed measures for 31 days", ok:true, why:"Yes. The company didn’t show that it needed so much data for so long."},
-            {t:"The idea that a company may look for mistakes in its work", why:"Finding mistakes was the reason that helped the company."},
-            {t:"The right of a company to appeal against a fine", why:"The company did appeal, and it partly won."}
+            {t:"Keeping every worker’s detailed measures for 31 days", ok:true, why:"The company didn’t show that it needed so much data about each worker for so long."},
+            {t:"The idea that a company may look for mistakes in its work", why:"Finding mistakes was a reason that helped the company in this case."},
+            {t:"The right of a company to appeal against a fine", why:"The company did appeal, and it won part of the case."}
           ]
         },
         {
@@ -1567,10 +1567,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each example with the manager’s job that the software does.",
           pairs:[
-            ["The app offers the next job to the nearest cleaner", "Assign work", "It decides who gets which job."],
-            ["A dashboard shows how many parcels each person packed", "Measure", "It turns work into a number."],
-            ["The rate for a trip rises when it rains", "Set pay", "A formula changes the price."],
-            ["An account is blocked after three complaints", "Punish or remove", "The software takes away access to work."]
+            ["The app offers the next job to the nearest cleaner", "Assign work", "The app decides which cleaner gets which job."],
+            ["A dashboard shows how many parcels each person packed", "Measure", "The dashboard turns each person’s work into a number."],
+            ["The rate for a trip rises when it rains", "Set pay", "A formula changes how much the driver gets for the trip."],
+            ["An account is blocked after three complaints", "Punish or remove", "The software stops the person from getting any more work."]
           ]
         },
         {
@@ -1579,11 +1579,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of a fair automated decision in order.",
           items:[
-            {t:"The app records that a driver canceled many trips", why:"Everything starts with data."},
-            {t:"A rule marks the driver’s account for a check", why:"The rule turns the data into a signal, not into a punishment."},
-            {t:"A person looks at the trips and asks the driver what happened", why:"A human check comes before the decision."},
-            {t:"The company decides and gives its reason in writing", why:"The decision follows the check, and it is explained."},
-            {t:"The driver appeals, and a second person reviews the case", why:"An appeal comes after a decision, and somebody new should look at it."}
+            {t:"The app records that a driver canceled many trips", why:"The app has to record what happened before a rule can react to it."},
+            {t:"A rule marks the driver’s account for a check", why:"The rule only marks the account so that someone looks at it. It doesn’t punish the driver."},
+            {t:"A person looks at the trips and asks the driver what happened", why:"A person should check the facts before the company decides anything."},
+            {t:"The company decides and gives its reason in writing", why:"The company decides after the check, and the driver gets to know the reason."},
+            {t:"The driver appeals, and a second person reviews the case", why:"A driver can only appeal after a decision, and somebody new should look at the case."}
           ]
         },
         {
@@ -1593,12 +1593,12 @@ ICA.addUnit({
           q:"A bakery wants to know how many staff it needs each morning. Which data does it need for this, and which goes further than it needs?",
           buckets:["Needed for this purpose", "More than needed"],
           items:[
-            {t:"The number of customers per hour", b:0, why:"This is what the bakery has to match."},
-            {t:"The minutes each worker spends in the restroom", b:1, why:"It is private, and it says nothing about how many customers will come."},
-            {t:"The days with a market or a holiday", b:0, why:"These days change the number of customers."},
-            {t:"The location of workers’ phones after work", b:1, why:"This is outside working time and outside the purpose."},
-            {t:"Records of each worker’s speed, kept for five years", b:1, why:"Planning next week doesn’t need five years of data about individuals."},
-            {t:"How long it takes to open the shop", b:0, why:"The bakery needs this to plan the first shift."}
+            {t:"The number of customers per hour", b:0, why:"The bakery needs enough staff for the number of customers."},
+            {t:"The minutes each worker spends in the restroom", b:1, why:"Restroom visits are private, and they don’t show how many customers will come."},
+            {t:"The days with a market or a holiday", b:0, why:"More or fewer customers come on market days and holidays."},
+            {t:"The location of workers’ phones after work", b:1, why:"Where workers go after work is their own business, and the bakery doesn’t need it to plan the mornings."},
+            {t:"Records of each worker’s speed, kept for five years", b:1, why:"The bakery can plan its mornings without five years of data about each person."},
+            {t:"How long it takes to open the shop", b:0, why:"The bakery needs to know this to plan the first shift."}
           ]
         },
         {
@@ -1607,10 +1607,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What is a careful conclusion from the study of schedules at Gap stores?",
           options:[
-            {t:"Every company earns more when it changes nothing", why:"The stores did change something: they made schedules more stable."},
-            {t:"Stable schedules can help workers and sales at the same time", ok:true, why:"Yes. “Can” fits one study in one company’s stores."},
-            {t:"Scheduling software should be against the law everywhere, because it harms workers", why:"The study tested better schedules. It didn’t test a ban."},
-            {t:"Sales rose because the stores lowered their prices", why:"The report links the rise to the schedules, and the test compared stores to check this."}
+            {t:"Every company earns more when it changes nothing", why:"The stores did change something. They made the schedules more stable."},
+            {t:"Stable schedules can help workers and sales at the same time", ok:true, why:"The word “can” is careful enough for one study in the stores of one company."},
+            {t:"Scheduling software should be against the law everywhere, because it harms workers", why:"The study tested better schedules. It didn’t test what happens if the software is banned."},
+            {t:"Sales rose because the stores lowered their prices", why:"The report links the rise in sales to the schedules, and the test compared stores to check this."}
           ]
         },
         {
@@ -1620,15 +1620,15 @@ ICA.addUnit({
           q:"Practice text: a message from a shift app. Tap the parts that a worker couldn’t check or answer.",
           ask:"gives the worker nothing to check or answer",
           parts:[
-            {t:"On May 6 and May 9, you started your shift more than 15 minutes late.", flag:false, why:"The dates and the reason are clear, so the worker can check them."},
+            {t:"On May 6 and May 9, you started your shift more than 15 minutes late.", flag:false, why:"The worker gets the dates and the reason, so they can check whether it’s true."},
             " ",
-            {t:"Your reliability score is now too low.", flag:true, why:"How is the score calculated, and how low is too low?"},
+            {t:"Your reliability score is now too low.", flag:true, why:"The message doesn’t say how the score is calculated or how low is too low."},
             " ",
-            {t:"You may therefore receive fewer shifts for some time.", flag:true, why:"How many fewer, and until when?"},
+            {t:"You may therefore receive fewer shifts for some time.", flag:true, why:"The worker can’t tell how many shifts they’ll lose or for how long."},
             " ",
-            {t:"If a date is wrong, reply before May 15, and a manager will check it.", flag:false, why:"This gives a way to answer, a date and a person."},
+            {t:"If a date is wrong, reply before May 15, and a manager will check it.", flag:false, why:"The worker can reply, knows the last day for it, and knows that a person will check."},
             " ",
-            {t:"Other decisions are automatic and can’t be discussed.", flag:true, why:"This closes the door to correcting a mistake."}
+            {t:"Other decisions are automatic and can’t be discussed.", flag:true, why:"If one of these decisions is a mistake, the worker has no way to correct it."}
           ]
         },
         {
@@ -1865,10 +1865,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which sentence reports the US cash study accurately?",
           options:[
-            {t:"The cash made most people give up their jobs", why:"Employment was about 2 percentage points lower. Most people who worked kept working."},
-            {t:"On average, people worked a little over an hour less a week", ok:true, why:"Yes. The difference was about 1.3 hours, compared with the group that got 50 dollars."},
-            {t:"The study proved that every country should pay a basic income", why:"A study of 1,000 people for three years can’t settle that, and it is also a question of values."},
-            {t:"The cash had no effect on work", why:"There was a measured difference in hours and employment."}
+            {t:"The cash made most people give up their jobs", why:"Employment was about 2 percentage points lower, so most people who worked kept working."},
+            {t:"On average, people worked a little over an hour less a week", ok:true, why:"They worked about 1.3 hours less a week than the group that got 50 dollars."},
+            {t:"The study proved that every country should pay a basic income", why:"One study of 1,000 people for three years can’t settle this, and it’s also a question of values."},
+            {t:"The cash had no effect on work", why:"The researchers did measure a difference in hours and in employment."}
           ]
         },
         {
@@ -1878,12 +1878,12 @@ ICA.addUnit({
           q:"At which moment does each measure help?",
           buckets:["Before: shape the change", "During: protect the income", "After: into new work"],
           items:[
-            {t:"The company and the union agree on how a new tool will be used", b:0, why:"This happens before jobs change."},
-            {t:"A worker receives benefits for the months without a job", b:1, why:"The money replaces part of the lost income."},
-            {t:"A course prepares former bank clerks for work in health offices", b:2, why:"It leads to a different job."},
-            {t:"A law says that workers must hear about big changes three months early", b:0, why:"Early information gives people time to act."},
-            {t:"The city helps a former driver to open a repair shop", b:2, why:"It supports new work."},
-            {t:"Health insurance continues after a job ends", b:1, why:"It protects people while they have no job."}
+            {t:"The company and the union agree on how a new tool will be used", b:0, why:"The company and the union decide this before any jobs change."},
+            {t:"A worker receives benefits for the months without a job", b:1, why:"The benefits replace part of the income that the worker has lost."},
+            {t:"A course prepares former bank clerks for work in health offices", b:2, why:"The former bank clerks learn what they need for a different job."},
+            {t:"A law says that workers must hear about big changes three months early", b:0, why:"Workers who hear about changes early have time to do something."},
+            {t:"The city helps a former driver to open a repair shop", b:2, why:"The former driver gets help to start a new kind of work."},
+            {t:"Health insurance continues after a job ends", b:1, why:"People stay insured while they don’t have a job."}
           ]
         },
         {
@@ -1892,10 +1892,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A city checks its training program after six months. Few people have found jobs, so the mayor wants to close it. What does the 2018 review suggest?",
           options:[
-            {t:"Six months may be too early to judge a training program", ok:true, why:"Yes. On average, effects were near zero in the first year and better after two or three."},
-            {t:"The mayor is right, because programs that work show results at once", why:"The review found the opposite pattern: results often come later."},
-            {t:"Training always works if people wait long enough", why:"The averages were better later, but many programs still had small or no effects."},
-            {t:"The city should stop measuring results", why:"The review shows how useful measuring is. The city should measure for longer."}
+            {t:"Six months may be too early to judge a training program", ok:true, why:"On average, the effects were near zero in the first year and better after two or three years."},
+            {t:"The mayor is right, because programs that work show results at once", why:"The review found the opposite. Results often come later."},
+            {t:"Training always works if people wait long enough", why:"The averages were better later, but many programs still had small effects or none."},
+            {t:"The city should stop measuring results", why:"The review shows how useful it is to measure results. The city should do it for longer."}
           ]
         },
         {
@@ -1906,11 +1906,11 @@ ICA.addUnit({
           answer:250,
           tol:0.4,
           unit:"courses",
-          why:"Advice: 400 × 500 = 200,000. That leaves 1,000,000. 1,000,000 ÷ 4,000 = **250** courses, so 150 workers get advice only.",
+          why:"The advice costs 400 × 500 = 200,000, so 1,000,000 is left. 1,000,000 ÷ 4,000 = **250** courses, so 150 workers get advice only.",
           wrongs:[
-            {v:300, tol:0.4, why:"That uses the whole budget for courses. Pay for the advice first."},
-            {v:400, tol:0.4, why:"Courses for all 400 would cost 1,600,000, which is more than the budget."},
-            {v:266, tol:1, why:"You divided by 4,500. Everyone gets advice, including people who take no course."}
+            {v:300, tol:0.4, why:"You spent the whole budget on courses. Pay for the advice first."},
+            {v:400, tol:0.4, why:"Courses for all 400 workers would cost 1,600,000, which is more than the budget."},
+            {v:266, tol:1, why:"You divided by 4,500. But everyone gets advice, including people who don’t take a course."}
           ],
           hint2:"Subtract the cost of the advice, then divide what is left."
         },
@@ -1920,9 +1920,9 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with the position it belongs to.",
           pairs:[
-            ["“Give people the skills for the next job, and they will find it”", "Help people adapt", "The focus is on moving people into new work."],
-            ["“We can’t guess the future, so make sure nobody falls too far”", "Protect incomes", "The focus is on security, whatever happens to jobs."],
-            ["“Workers should help to decide how the tool is used”", "Shape the technology", "The focus is on the choice of tools and rules."]
+            ["“Give people the skills for the next job, and they will find it”", "Help people adapt", "The speaker wants to help people move into new work."],
+            ["“We can’t guess the future, so make sure nobody falls too far”", "Protect incomes", "The speaker wants people to be secure, whatever happens to jobs."],
+            ["“Workers should help to decide how the tool is used”", "Shape the technology", "The speaker wants workers to have a say in the tools and the rules."]
           ]
         },
         {
@@ -1932,15 +1932,15 @@ ICA.addUnit({
           q:"Practice text: part of a speech about basic income. Tap the parts that are value judgments, not findings.",
           ask:"is a value judgment",
           parts:[
-            {t:"In the trial, employment fell by 2 percentage points.", flag:false, why:"This is a measured result."},
+            {t:"In the trial, employment fell by 2 percentage points.", flag:false, why:"The trial measured this, so it’s a finding."},
             " ",
-            {t:"That is a price worth paying.", flag:true, why:"“Worth” compares things that people value differently."},
+            {t:"That is a price worth paying.", flag:true, why:"What a result is “worth” depends on what people value, and they don’t all agree."},
             " ",
-            {t:"The payments ended after three years.", flag:false, why:"This is a fact about the design of the trial."},
+            {t:"The payments ended after three years.", flag:false, why:"The trial was planned to last three years, so this is a fact."},
             " ",
-            {t:"A decent society owes every person an income.", flag:true, why:"This is a belief about duty. Data can’t prove it or disprove it."},
+            {t:"A decent society owes every person an income.", flag:true, why:"The speaker believes that society has this duty. Data can’t prove it or disprove it."},
             " ",
-            {t:"Results could differ in a permanent program.", flag:false, why:"This is a careful statement about the limits of the evidence."}
+            {t:"Results could differ in a permanent program.", flag:false, why:"The speaker is being careful here about what the evidence can show."}
           ]
         },
         {
@@ -1998,10 +1998,10 @@ ICA.addUnit({
       level:1,
       q:"A report says that library work has “medium exposure” to AI. Which sentence repeats this correctly?",
       options:[
-        {t:"Half of all librarians will be replaced", why:"Exposure doesn’t predict replacement."},
-        {t:"Libraries spend a medium amount on AI", why:"Exposure isn’t about spending."},
-        {t:"AI could do or help with some library tasks", ok:true, why:"Yes. This says what is possible, and no more."},
-        {t:"Librarians are fairly good at using AI", why:"Exposure doesn’t measure skill."}
+        {t:"Half of all librarians will be replaced", why:"Exposure doesn’t predict that anyone will be replaced."},
+        {t:"Libraries spend a medium amount on AI", why:"Exposure is about the tasks in a job, not about how much money is spent."},
+        {t:"AI could do or help with some library tasks", ok:true, why:"The sentence only says what’s possible, and so does an exposure score."},
+        {t:"Librarians are fairly good at using AI", why:"Exposure doesn’t measure how well people use AI."}
       ]
     },
     {
@@ -2010,10 +2010,10 @@ ICA.addUnit({
       level:1,
       q:"A person listens to short recordings and types exactly what each speaker said. What kind of work is this?",
       options:[
-        {t:"Data work, at the labeling stage", ok:true, why:"Yes. The typed text tells the system what the sound means."},
-        {t:"Algorithmic management of other workers", why:"Nobody is being managed by software in this description."},
-        {t:"Content moderation of harmful videos", why:"The recordings aren’t being checked for harm."},
-        {t:"Unpaid practice for a language course", why:"The task produces labels for a system. It isn’t a course."}
+        {t:"Data work, at the labeling stage", ok:true, why:"The typed text tells the system what was said in the recording."},
+        {t:"Algorithmic management of other workers", why:"The description doesn’t mention any software that manages workers."},
+        {t:"Content moderation of harmful videos", why:"Nobody is checking the recordings for harmful content here."},
+        {t:"Unpaid practice for a language course", why:"The typed texts are labels for an AI system, not exercises for a course."}
       ]
     },
     {
@@ -2022,10 +2022,10 @@ ICA.addUnit({
       level:1,
       q:"Which question would a judge most likely ask about a dog walker who uses an app?",
       options:[
-        {t:"Does the walker love animals?", why:"This doesn’t show who controls the work."},
-        {t:"Who decides the price of a walk?", ok:true, why:"Yes. Setting the price is one sign of control."},
-        {t:"How many dogs are registered in the city?", why:"This says nothing about the working relationship."},
-        {t:"Is the app popular with young people?", why:"Popularity isn’t a legal test."}
+        {t:"Does the walker love animals?", why:"The answer wouldn’t show who controls the work."},
+        {t:"Who decides the price of a walk?", ok:true, why:"If the app sets the price, that’s one sign that it controls the work."},
+        {t:"How many dogs are registered in the city?", why:"The number of dogs doesn’t tell the judge how the walker and the app work together."},
+        {t:"Is the app popular with young people?", why:"It doesn’t matter to the law whether an app is popular."}
       ]
     },
     {
@@ -2034,10 +2034,10 @@ ICA.addUnit({
       level:2,
       q:"A travel agent’s week has 40 hours: 16 hours of price searches, 14 of advice to nervous travelers and 10 of solving problems during trips. Software could do most of the searches. What is a fair conclusion?",
       options:[
-        {t:"The agency can close 40% of its offices next month", why:"A share of one person’s hours doesn’t give a number of offices."},
-        {t:"The agent’s job won’t change at all, because advice needs a person", why:"Sixteen hours of the week may change a lot."},
-        {t:"Software could do the whole job within a year", why:"The other 24 hours depend on trust and unusual problems."},
-        {t:"About 40% of the hours may change, and the agency must decide how to use them", ok:true, why:"Yes. 16 ÷ 40 = 40%, and the use of the time is a choice."}
+        {t:"The agency can close 40% of its offices next month", why:"You know about one person’s hours, but that doesn’t tell you how many offices the agency needs."},
+        {t:"The agent’s job won’t change at all, because advice needs a person", why:"Software could do most of the searches, so 16 hours of the week may change a lot."},
+        {t:"Software could do the whole job within a year", why:"In the other 24 hours, the agent deals with nervous travelers and unusual problems."},
+        {t:"About 40% of the hours may change, and the agency must decide how to use them", ok:true, why:"16 ÷ 40 = 40%, and it’s the agency’s choice what to do with that time."}
       ]
     },
     {
@@ -2046,10 +2046,10 @@ ICA.addUnit({
       level:2,
       q:"After a bank automates its letters, its fees fall, its staff keep the same pay, and its profit stays the same. Who got the saving?",
       options:[
-        {t:"The owners", why:"Profit didn’t change."},
-        {t:"The staff", why:"Their pay didn’t change."},
-        {t:"The customers", ok:true, why:"Yes. Lower fees passed the saving to them."},
-        {t:"Nobody, because profit is the same", why:"Lower fees show where it went."}
+        {t:"The owners", why:"The bank’s profit stayed the same, so the owners didn’t get more."},
+        {t:"The staff", why:"The staff’s pay stayed the same, so they didn’t get the saving."},
+        {t:"The customers", ok:true, why:"The bank passed the saving on to its customers when it lowered the fees."},
+        {t:"Nobody, because profit is the same", why:"Look at the fees. They fell, so somebody did get the saving."}
       ]
     },
     {
@@ -2058,10 +2058,10 @@ ICA.addUnit({
       level:2,
       q:"A hotel records how long each cleaner takes in every room and shows the list on a wall. It says the purpose is to order enough soap. What is the main problem?",
       options:[
-        {t:"The data doesn’t fit the purpose", ok:true, why:"Yes. The number of rooms is enough to order soap."},
-        {t:"Hotels may never keep any records", why:"They may, if there is a good reason and a limit."},
-        {t:"Cleaners should be paid by the room", why:"This is a separate question about pay."},
-        {t:"The list should be on a website, so that everyone can see it", why:"This would show personal data to even more people."}
+        {t:"The data doesn’t fit the purpose", ok:true, why:"To order enough soap, the hotel only needs to know how many rooms there are."},
+        {t:"Hotels may never keep any records", why:"Hotels may keep records if they have a good reason and set a limit."},
+        {t:"Cleaners should be paid by the room", why:"How cleaners are paid is a separate question."},
+        {t:"The list should be on a website, so that everyone can see it", why:"Even more people would see the cleaners’ personal data."}
       ]
     },
     {
@@ -2070,10 +2070,10 @@ ICA.addUnit({
       level:2,
       q:"A city gives workers six months’ notice before it buys new software, and asks them to test it. At which moment does this help?",
       options:[
-        {t:"After the change, because testing is a kind of training", why:"The help comes while the decision is still open."},
-        {t:"During the change, because it replaces lost pay", why:"Nobody receives money here."},
-        {t:"It doesn’t help, because no money is paid", why:"Early information and a say are also help."},
-        {t:"Before the change, by shaping it", ok:true, why:"Yes. The workers can influence the tool and prepare."}
+        {t:"After the change, because testing is a kind of training", why:"The workers can help now because the city hasn’t made its decision yet."},
+        {t:"During the change, because it replaces lost pay", why:"The city isn’t paying the workers any money here."},
+        {t:"It doesn’t help, because no money is paid", why:"It also helps people to hear about a change early and to have a say in it."},
+        {t:"Before the change, by shaping it", ok:true, why:"The workers have time to prepare, and they can influence which tool the city chooses."}
       ]
     },
     {
@@ -2082,10 +2082,10 @@ ICA.addUnit({
       level:2,
       q:"Imagine that rider A keeps 14 an hour before costs of 4 an hour. Rider B is an employee and gets 11 an hour, plus sick pay. Which comparison is fair?",
       options:[
-        {t:"Rider A earns more, because 14 is higher than 11", why:"The 14 is before costs."},
-        {t:"After costs, A has 10, and B has 11 plus sick pay", ok:true, why:"Yes. 14 − 4 = 10. The sick pay is worth something too."},
-        {t:"They earn the same, because both ride a bicycle for a living", why:"The kind of work doesn’t make the pay equal."},
-        {t:"Nothing can be compared, because the contracts differ", why:"You can compare them if you count costs and rights."}
+        {t:"Rider A earns more, because 14 is higher than 11", why:"Rider A still has to pay the costs out of the 14."},
+        {t:"After costs, A has 10, and B has 11 plus sick pay", ok:true, why:"After costs, rider A has 14 − 4 = 10. Rider B’s sick pay is worth something too."},
+        {t:"They earn the same, because both ride a bicycle for a living", why:"They do the same kind of work, but they don’t get the same pay for it."},
+        {t:"Nothing can be compared, because the contracts differ", why:"You can compare the two if you count the costs and the rights."}
       ]
     },
     {
@@ -2094,10 +2094,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine a study of 20 similar hospitals. Ten used an AI tool for reports, and ten didn’t. Beginner jobs fell by 6% in both groups. A politician says that the tool destroyed the jobs. What is the best answer?",
       options:[
-        {t:"The politician is right, because jobs fell where the tool was used", why:"They fell equally where it wasn’t used."},
-        {t:"The study proves that AI creates jobs", why:"Jobs fell in both groups, so nothing like this is shown."},
-        {t:"Something else that affected both groups is a likelier cause", ok:true, why:"Yes. An equal fall points away from the tool."},
-        {t:"Twenty hospitals can’t tell us anything at all, so ignore the study", why:"It has limits, but the comparison is still useful evidence."}
+        {t:"The politician is right, because jobs fell where the tool was used", why:"Jobs fell just as much in the hospitals that didn’t use the tool."},
+        {t:"The study proves that AI creates jobs", why:"Jobs fell in both groups, so the study doesn’t show that AI creates any."},
+        {t:"Something else that affected both groups is a likelier cause", ok:true, why:"Both groups lost 6%, so the tool probably wasn’t the cause."},
+        {t:"Twenty hospitals can’t tell us anything at all, so ignore the study", why:"The study has limits, but the comparison is still useful evidence."}
       ]
     },
     {
@@ -2106,10 +2106,10 @@ ICA.addUnit({
       level:3,
       q:"A company says, “We don’t employ the people who label our data. Our supplier does.” Which response keeps facts and values apart?",
       options:[
-        {t:"“You are lying, so you must pay them”", why:"This accuses without evidence and mixes a claim with a demand."},
-        {t:"“The supplier employs them, so nobody else can have any duty”", why:"This moves from a fact to a value without a reason."},
-        {t:"“Labeling is easy, so the pay can’t matter”", why:"This is a judgment without evidence, and it avoids the question."},
-        {t:"“That may be true in law. Should buyers still check conditions?”", ok:true, why:"Yes. The first part is a fact to check, and the second is a question of values."}
+        {t:"“You are lying, so you must pay them”", why:"You’d be accusing the company without evidence, and mixing a claim with a demand."},
+        {t:"“The supplier employs them, so nobody else can have any duty”", why:"The first part is a fact, but it isn’t a reason for the judgment about duty in the second part."},
+        {t:"“Labeling is easy, so the pay can’t matter”", why:"The speaker judges the work without evidence and avoids the question about the company."},
+        {t:"“That may be true in law. Should buyers still check conditions?”", ok:true, why:"The first sentence is about a fact that you can check, and the second asks a question of values."}
       ]
     },
     {
@@ -2118,10 +2118,10 @@ ICA.addUnit({
       level:3,
       q:"An app blocks a driver because a customer reported a dangerous trip. Which rule protects passengers **and** the driver best?",
       options:[
-        {t:"Block the driver forever, because safety always comes first", why:"A false report would then end someone’s income for good."},
-        {t:"Pause the account, and have a person hear both sides within two days", ok:true, why:"Yes. It acts fast on the danger and still corrects mistakes."},
-        {t:"Do nothing until a court has decided the case", why:"A real danger could continue for months."},
-        {t:"Let the software decide, but use a longer list of data", why:"More data doesn’t replace a person who can listen."}
+        {t:"Block the driver forever, because safety always comes first", why:"If the report was false, the driver would lose this income for good."},
+        {t:"Pause the account, and have a person hear both sides within two days", ok:true, why:"The app reacts quickly to the danger, and a mistake can still be corrected."},
+        {t:"Do nothing until a court has decided the case", why:"If the danger is real, it could go on for months."},
+        {t:"Let the software decide, but use a longer list of data", why:"Even with more data, there’s still no person who can listen to the driver."}
       ]
     },
     {
@@ -2130,10 +2130,10 @@ ICA.addUnit({
       level:3,
       q:"A country’s index shows many exposed office workers. The government wants to spend its whole budget on one coding course for all of them. Which objection uses this unit’s evidence best?",
       options:[
-        {t:"Exposure isn’t a forecast, and training results are slow and mixed", ok:true, why:"Yes. The plan bets everything on one guess about the future."},
-        {t:"Office workers aren’t able to learn anything as difficult as coding", why:"This is an insult, and no evidence supports it."},
+        {t:"Exposure isn’t a forecast, and training results are slow and mixed", ok:true, why:"The government would be spending everything on one guess about the future."},
+        {t:"Office workers aren’t able to learn anything as difficult as coding", why:"This insults office workers, and no evidence supports it."},
         {t:"Training has never helped anyone", why:"The 2018 review found better results after two or three years."},
-        {t:"The index proves that the jobs are already gone", why:"Exposure doesn’t show that any job is gone."}
+        {t:"The index proves that the jobs are already gone", why:"An exposure index doesn’t show that any job is gone."}
       ]
     }
   ],
@@ -2382,10 +2382,10 @@ ICA.addUnit({
       level:1,
       q:"What does “exposure to AI” measure?",
       options:[
-        {t:"The chance that a worker loses the job this year", why:"Exposure has no date and isn’t a chance of losing a job."},
-        {t:"How far AI could do or help with a job’s tasks", ok:true, why:"Yes. It is a measure of what is possible."},
-        {t:"How often a worker uses a chatbot", why:"That is use. A job can be exposed even if nobody there uses AI."},
-        {t:"How much a company spends on AI tools", why:"Spending is a separate figure. Exposure is about tasks."}
+        {t:"The chance that a worker loses the job this year", why:"Exposure has no date, and it doesn’t tell you the chance of losing a job."},
+        {t:"How far AI could do or help with a job’s tasks", ok:true, why:"Exposure is about what AI could do, not about what will happen."},
+        {t:"How often a worker uses a chatbot", why:"A job can be exposed even if nobody there uses AI. How often people use it is a separate question."},
+        {t:"How much a company spends on AI tools", why:"Spending is a separate figure. Exposure is about the tasks in a job."}
       ]
     },
     {
@@ -2394,9 +2394,9 @@ ICA.addUnit({
       level:1,
       q:"In the ILO’s 2025 index, about how many workers worldwide have a job with **some** exposure to generative AI?",
       options:[
-        {t:"One in four", ok:true, why:"Yes. About 25% have some exposure."},
-        {t:"One in thirty", why:"That is close to the 3.3% in the highest group."},
-        {t:"Two in three", why:"This is far above the ILO’s figure."},
+        {t:"One in four", ok:true, why:"In the ILO’s index, about 25% of workers have a job with some exposure."},
+        {t:"One in thirty", why:"One in thirty is close to 3.3%, the share of workers in the highest group."},
+        {t:"Two in three", why:"Two in three is far above the ILO’s figure."},
         {t:"Almost everyone", why:"Many jobs, for example in farming and building, have little exposure."}
       ]
     },
@@ -2406,10 +2406,10 @@ ICA.addUnit({
       level:2,
       q:"A headline says, “AI will take 40% of jobs, says IMF.” Which correction is best?",
       options:[
-        {t:"The figure should be 25%, because the ILO’s number is right and the IMF’s is wrong", why:"The two bodies use different methods. The problem is in the wording."},
-        {t:"Nothing needs to change, because the IMF did publish the number", why:"The number is close, but “take” isn’t what it measures."},
-        {t:"“Will take” should be “could affect”", ok:true, why:"Yes. The IMF’s figure is about exposure."},
-        {t:"The IMF’s estimate covers only rich countries", why:"It covers the world. The figure for advanced economies was about 60%."}
+        {t:"The figure should be 25%, because the ILO’s number is right and the IMF’s is wrong", why:"The two organizations use different methods, so both figures can be right. The problem is in the wording."},
+        {t:"Nothing needs to change, because the IMF did publish the number", why:"The IMF did publish a number close to this, but it doesn’t measure how many jobs AI will “take.”"},
+        {t:"“Will take” should be “could affect”", ok:true, why:"The IMF’s figure is about exposure, so it shows how many jobs AI could affect."},
+        {t:"The IMF’s estimate covers only rich countries", why:"The estimate covers the whole world. The figure for advanced economies was about 60%."}
       ]
     },
     {
@@ -2418,10 +2418,10 @@ ICA.addUnit({
       level:2,
       q:"A translation tool halves the price of subtitles, and many small film makers start to order them. Which question does this answer?",
       options:[
-        {t:"Quality: is the tool good enough?", why:"The case says nothing about mistakes or quality."},
-        {t:"Rules and trust: is it allowed?", why:"No law or trust problem is mentioned."},
-        {t:"Cost: is the tool cheaper to run than a person, once checking is included?", why:"The price fell, but the news here is what customers did next."},
-        {t:"Demand: do people want more of it?", ok:true, why:"Yes. A lower price brought new orders."}
+        {t:"Quality: is the tool good enough?", why:"We don’t learn anything here about mistakes or quality."},
+        {t:"Rules and trust: is it allowed?", why:"The example doesn’t mention a law or a problem with trust."},
+        {t:"Cost: is the tool cheaper to run than a person, once checking is included?", why:"The tool did get cheaper, but the example is about what customers did next."},
+        {t:"Demand: do people want more of it?", ok:true, why:"More film makers ordered subtitles because the price was lower."}
       ]
     },
     {
@@ -2430,10 +2430,10 @@ ICA.addUnit({
       level:3,
       q:"Two indexes give the job of “teacher” very different exposure scores. What should a careful reader conclude?",
       options:[
-        {t:"The score depends on the method, so look at how each one was made", ok:true, why:"Yes. Choices about tasks and scoring can move a job up or down."},
-        {t:"One research team must have made a mistake in its calculations", why:"Both can be correct for their own definitions."},
-        {t:"Teaching can’t be affected by AI in any way", why:"Different scores don’t mean no effect."},
-        {t:"The average of the two scores is the true score", why:"An average of two different measures has no clear meaning."}
+        {t:"The score depends on the method, so look at how each one was made", ok:true, why:"A job’s score can go up or down with the way that researchers choose and score its tasks."},
+        {t:"One research team must have made a mistake in its calculations", why:"Both scores can be correct, because each team may use its own definitions."},
+        {t:"Teaching can’t be affected by AI in any way", why:"The scores are different, but that doesn’t mean AI has no effect on teaching."},
+        {t:"The average of the two scores is the true score", why:"The two scores measure different things, so their average has no clear meaning."}
       ]
     },
     {
@@ -2442,10 +2442,10 @@ ICA.addUnit({
       level:3,
       q:"Why is the radiology story weak evidence that AI will **never** replace workers?",
       options:[
-        {t:"Because radiologists don’t use AI", why:"Many do use it. The point is about one job and all jobs."},
-        {t:"Because the prediction was made by a scientist", why:"Who made it doesn’t decide what the story proves."},
-        {t:"Because pay for radiologists fell after 2016", why:"Reports in 2026 described higher pay."},
-        {t:"Because it is one job, in one country, over ten years", ok:true, why:"Yes. Other jobs have other tasks, rules and demand."}
+        {t:"Because radiologists don’t use AI", why:"Many radiologists do use AI. Think about what one job can tell us about all jobs."},
+        {t:"Because the prediction was made by a scientist", why:"It doesn’t matter for this question who made the prediction."},
+        {t:"Because pay for radiologists fell after 2016", why:"Reports in 2026 said that radiologists’ pay was higher."},
+        {t:"Because it is one job, in one country, over ten years", ok:true, why:"Other jobs have other tasks, other rules and a different demand, so they may not go the same way."}
       ]
     },
     {
@@ -2454,10 +2454,10 @@ ICA.addUnit({
       level:1,
       q:"What is augmentation?",
       options:[
-        {t:"A tool does the whole task alone", why:"That is automation."},
-        {t:"A tool helps a person who still does the task", ok:true, why:"Yes. The person remains in control."},
-        {t:"A company hires more people", why:"This may happen, but it isn’t the meaning of the word."},
-        {t:"A worker takes on a second job to earn more", why:"That has nothing to do with tools."}
+        {t:"A tool does the whole task alone", why:"When a tool does the whole task alone, it’s called automation."},
+        {t:"A tool helps a person who still does the task", ok:true, why:"The tool helps, but the person still does the task and stays in control."},
+        {t:"A company hires more people", why:"A company may hire more people, but the word doesn’t mean that."},
+        {t:"A worker takes on a second job to earn more", why:"A second job has nothing to do with tools."}
       ]
     },
     {
@@ -2466,10 +2466,10 @@ ICA.addUnit({
       level:1,
       q:"Which task is generative AI likely to reach **earliest**?",
       options:[
-        {t:"Repairing a roof after a storm", why:"This is physical work in a place that is always different."},
-        {t:"Comforting a patient before surgery", why:"People usually want a person for this."},
-        {t:"Signing a legal contract as the responsible lawyer", why:"Mistakes are serious, and a person must take responsibility."},
-        {t:"A first draft of a routine reply", ok:true, why:"Yes. The text is simple, and mistakes are easy to fix."}
+        {t:"Repairing a roof after a storm", why:"Repairing a roof is physical work, and every roof is different."},
+        {t:"Comforting a patient before surgery", why:"Before surgery, patients usually want a person to comfort them."},
+        {t:"Signing a legal contract as the responsible lawyer", why:"Mistakes in a contract are serious, and a person must take responsibility for it."},
+        {t:"A first draft of a routine reply", ok:true, why:"A routine reply is simple to write, and mistakes in a draft are easy to fix."}
       ]
     },
     {
@@ -2478,10 +2478,10 @@ ICA.addUnit({
       level:2,
       q:"In the Danish study, jobs for young people fell in some exposed occupations. The fall was the same whether or not employers encouraged AI. What does this suggest?",
       options:[
-        {t:"AI may not be the main cause of the fall", ok:true, why:"Yes. You would expect a bigger fall where AI was used more."},
-        {t:"Employers who encourage AI treat young people badly", why:"The fall was the same in both groups."},
-        {t:"Young people in Denmark can’t use chatbots", why:"The result says nothing about their ability."},
-        {t:"The study’s figures on pay must be wrong as well", why:"The figures on pay come from official records and answer another question."}
+        {t:"AI may not be the main cause of the fall", ok:true, why:"If AI were the main cause, you’d expect a bigger fall where people used it more."},
+        {t:"Employers who encourage AI treat young people badly", why:"Jobs fell just as much with employers who didn’t encourage AI."},
+        {t:"Young people in Denmark can’t use chatbots", why:"The result doesn’t tell you what young people can do with chatbots."},
+        {t:"The study’s figures on pay must be wrong as well", why:"The figures on pay come from official records, and they answer a different question."}
       ]
     },
     {
@@ -2490,10 +2490,10 @@ ICA.addUnit({
       level:2,
       q:"A nurse works 36 hours. Software could do most of the 9 hours of record keeping. Which sentence is correct?",
       options:[
-        {t:"The hospital can cut a quarter of its nurses", why:"A share of hours isn’t a share of people."},
-        {t:"The nurse’s job is safe from any change", why:"The job will probably change, because a quarter of its hours may."},
-        {t:"Software could do most of 25% of the hours", ok:true, why:"Yes. 9 ÷ 36 = 0.25."},
-        {t:"Software could do 9% of the job", why:"9 is the number of hours. The share is 9 ÷ 36."}
+        {t:"The hospital can cut a quarter of its nurses", why:"A quarter of the hours isn’t the same as a quarter of the nurses."},
+        {t:"The nurse’s job is safe from any change", why:"The job will probably change, because software could do a lot of the record keeping."},
+        {t:"Software could do most of 25% of the hours", ok:true, why:"Record keeping takes 9 of the 36 hours, and 9 ÷ 36 = 0.25, or 25%."},
+        {t:"Software could do 9% of the job", why:"9 is the number of hours. To get the share, divide 9 by 36."}
       ]
     },
     {
@@ -2502,10 +2502,10 @@ ICA.addUnit({
       level:3,
       q:"Telephone operators lost work to automatic dialing. Later groups of young women found other jobs. Which question does this history teach you to ask today?",
       options:[
-        {t:"Can we stop every new machine before it is used?", why:"The study doesn’t test this, and it isn’t a question about the workers."},
-        {t:"Do the new jobs go to the same people who lost the old ones?", ok:true, why:"Yes. The next generation did well, while many existing operators didn’t."},
-        {t:"Are young workers better at their jobs than older ones?", why:"The study compares outcomes, not ability."},
-        {t:"Did phone calls become cheaper for the customers after the change?", why:"This is a fair question about customers, but the story here is about workers."}
+        {t:"Can we stop every new machine before it is used?", why:"The study didn’t test this, and the question isn’t about what happened to the workers."},
+        {t:"Do the new jobs go to the same people who lost the old ones?", ok:true, why:"The next generation did well, but many women who were already operators didn’t."},
+        {t:"Are young workers better at their jobs than older ones?", why:"The study compares what happened to people. It doesn’t compare how good they were at their jobs."},
+        {t:"Did phone calls become cheaper for the customers after the change?", why:"It’s fair to ask about the customers, but this story is about the workers."}
       ]
     },
     {
@@ -2514,10 +2514,10 @@ ICA.addUnit({
       level:3,
       q:"A study finds that an AI assistant helps beginners most. Another finds that companies hire fewer beginners. Which statement is right?",
       options:[
-        {t:"The two results can’t both be true", why:"They answer different questions, so they can."},
-        {t:"The first study shows that hiring will rise", why:"It looked only at people who already had the job."},
-        {t:"The second study shows that the tool doesn’t work", why:"Fewer openings say nothing about how well the tool works."},
-        {t:"They look at different things: skill in the job, and entry to it", ok:true, why:"Yes. A tool can raise skill and also reduce the need for new people."}
+        {t:"The two results can’t both be true", why:"Both results can be true, because the studies answer different questions."},
+        {t:"The first study shows that hiring will rise", why:"The first study looked only at people who already had the job."},
+        {t:"The second study shows that the tool doesn’t work", why:"Companies can hire fewer people even if the tool works well."},
+        {t:"They look at different things: skill in the job, and entry to it", ok:true, why:"A tool can make beginners better at the job and also mean that companies need fewer new people."}
       ]
     },
     {
@@ -2526,10 +2526,10 @@ ICA.addUnit({
       level:1,
       q:"Which of these is **revenue** and not pay?",
       options:[
-        {t:"What a worker receives each month", why:"This is pay."},
-        {t:"All the money that comes into a company", ok:true, why:"Yes. Wages, rent, taxes and profit all come from it."},
-        {t:"What is left for the owners at the end", why:"This is profit."},
-        {t:"The money that a worker saves", why:"This is part of the worker’s own income."}
+        {t:"What a worker receives each month", why:"The money that a worker receives each month is pay."},
+        {t:"All the money that comes into a company", ok:true, why:"Revenue is all the money that comes in. The company uses it for wages, rent and taxes, and the rest is profit."},
+        {t:"What is left for the owners at the end", why:"The money that’s left for the owners at the end is profit."},
+        {t:"The money that a worker saves", why:"A worker’s savings come out of their own income."}
       ]
     },
     {
@@ -2538,10 +2538,10 @@ ICA.addUnit({
       level:1,
       q:"In the ILO’s 2025 index, which countries have the larger share of workers with some exposure?",
       options:[
-        {t:"Low-income countries, because they have fewer computers", why:"It is the other way round: 11% in low-income countries."},
-        {t:"Both groups have the same share", why:"The shares are 34% and 11%."},
-        {t:"High-income countries", ok:true, why:"Yes. More people there do office work."},
-        {t:"The index doesn’t compare countries by income", why:"It does, and the difference is large."}
+        {t:"Low-income countries, because they have fewer computers", why:"Low-income countries have the smaller share, 11%."},
+        {t:"Both groups have the same share", why:"The shares are very different: 34% and 11%."},
+        {t:"High-income countries", ok:true, why:"More people in high-income countries do office work, and AI can help with many office tasks."},
+        {t:"The index doesn’t compare countries by income", why:"The index does compare countries by income, and the difference is large."}
       ]
     },
     {
@@ -2550,10 +2550,10 @@ ICA.addUnit({
       level:2,
       q:"A supermarket saves money with new software. Prices, pay and hours stay the same. Where did most of the saving probably go?",
       options:[
-        {t:"To the owners, as profit", ok:true, why:"Yes. If customers and workers got nothing, profit is the likely place."},
-        {t:"To the customers, through better value", why:"Prices didn’t change, and no better service is mentioned."},
-        {t:"To the workers, because their work is easier", why:"It may be easier, but their pay and hours are the same."},
-        {t:"Nowhere, because a saving disappears", why:"A saving always goes to someone."}
+        {t:"To the owners, as profit", ok:true, why:"The customers and the workers didn’t get the saving, so it probably became profit."},
+        {t:"To the customers, through better value", why:"The prices didn’t change, and the example doesn’t mention better service."},
+        {t:"To the workers, because their work is easier", why:"The work may be easier, but the workers’ pay and hours are the same."},
+        {t:"Nowhere, because a saving disappears", why:"The money doesn’t disappear. Somebody always gets a saving."}
       ]
     },
     {
@@ -2562,10 +2562,10 @@ ICA.addUnit({
       level:2,
       q:"Why might a rural clinic gain nothing from a good AI translation tool?",
       options:[
-        {t:"Because translation isn’t useful in health care", why:"It is very useful when patients and staff speak different languages."},
-        {t:"Because clinics have high exposure to AI", why:"High exposure would mean more possible use, not less."},
-        {t:"Because the ILO doesn’t allow such tools in clinics", why:"The ILO has no such rule."},
-        {t:"Because it has no stable connection or power", ok:true, why:"Yes. The benefit depends on access."}
+        {t:"Because translation isn’t useful in health care", why:"Translation helps a lot when patients and staff speak different languages."},
+        {t:"Because clinics have high exposure to AI", why:"With high exposure, there would be more ways to use AI, not fewer."},
+        {t:"Because the ILO doesn’t allow such tools in clinics", why:"The ILO doesn’t have a rule like that."},
+        {t:"Because it has no stable connection or power", ok:true, why:"The clinic can’t use the tool without power and a connection, however good it is."}
       ]
     },
     {
@@ -2574,10 +2574,10 @@ ICA.addUnit({
       level:3,
       q:"A minister says, “Our workers have low exposure to AI, so we don’t need to do anything.” What is the best reply?",
       options:[
-        {t:"Low exposure means that the workers are badly educated", why:"Exposure describes tasks. It isn’t a grade for people."},
-        {t:"Low exposure figures are always false", why:"The figure may be right. The conclusion is the problem."},
-        {t:"Workers may also miss the benefits, or lose services sold abroad", ok:true, why:"Yes. Low exposure on average can hide both problems."},
-        {t:"Exposure will be the same in every country within a year, so wait for it", why:"No evidence supports this, and waiting isn’t a plan."}
+        {t:"Low exposure means that the workers are badly educated", why:"Exposure describes the tasks in a job. It isn’t a grade for the people who do it."},
+        {t:"Low exposure figures are always false", why:"The figure may be right. The problem is what the minister concludes from it."},
+        {t:"Workers may also miss the benefits, or lose services sold abroad", ok:true, why:"The minister’s average can hide both problems, so there may be a lot to do."},
+        {t:"Exposure will be the same in every country within a year, so wait for it", why:"There’s no evidence for this, and the country still wouldn’t have a plan."}
       ]
     },
     {
@@ -2586,10 +2586,10 @@ ICA.addUnit({
       level:3,
       q:"Total jobs in a city stay the same after a new tool arrives. What would you need to know before you say that nobody lost?",
       options:[
-        {t:"Whether the same people still have jobs, and at what pay", ok:true, why:"Yes. A steady total can hide people moving in and out."},
-        {t:"How many tools the city’s companies bought", why:"This doesn’t tell you what happened to people."},
-        {t:"Whether the city’s population is growing", why:"This may help to explain the total. It doesn’t show who lost a job."},
-        {t:"What the maker of the tool promised to its customers before the sale", why:"A promise isn’t evidence of what happened to workers."}
+        {t:"Whether the same people still have jobs, and at what pay", ok:true, why:"The total can stay the same while some people lose their jobs and others are hired."},
+        {t:"How many tools the city’s companies bought", why:"The number of tools doesn’t tell you what happened to the people."},
+        {t:"Whether the city’s population is growing", why:"A growing population may help to explain the total, but it doesn’t show who lost a job."},
+        {t:"What the maker of the tool promised to its customers before the sale", why:"The maker’s promise doesn’t show what really happened to workers."}
       ]
     },
     {
@@ -2598,10 +2598,10 @@ ICA.addUnit({
       level:1,
       q:"What is microwork?",
       options:[
-        {t:"Work that is done in very small companies", why:"The size of the company doesn’t matter."},
-        {t:"Work on very small machines, such as computer chips", why:"“Micro” is about the size of the tasks."},
-        {t:"Part-time work of any kind", why:"A part-time job can have normal, larger tasks."},
-        {t:"Very small online tasks, paid one by one", ok:true, why:"Yes. Labeling one photo is an example."}
+        {t:"Work that is done in very small companies", why:"The size of the company doesn’t matter. Big companies can use microwork too."},
+        {t:"Work on very small machines, such as computer chips", why:"“Micro” is about the size of the tasks, not the size of a machine."},
+        {t:"Part-time work of any kind", why:"You can have a part-time job with larger, normal tasks."},
+        {t:"Very small online tasks, paid one by one", ok:true, why:"For example, someone gets paid for labeling one photo, and then for the next one."}
       ]
     },
     {
@@ -2610,10 +2610,10 @@ ICA.addUnit({
       level:1,
       q:"Someone chooses the better of two chatbot answers, all day. Which stage of building AI is this?",
       options:[
-        {t:"Collecting examples", why:"Collecting means making or gathering new examples."},
-        {t:"Training and adjusting", ok:true, why:"Yes. The rankings teach the system which answers people prefer."},
-        {t:"Selling the product", why:"This work happens long before a sale."},
-        {t:"None, because machines do this alone", why:"People often do this ranking."}
+        {t:"Collecting examples", why:"People who collect examples make new ones or gather them."},
+        {t:"Training and adjusting", ok:true, why:"The system learns from these choices which answers people prefer."},
+        {t:"Selling the product", why:"People do this work long before the product is sold."},
+        {t:"None, because machines do this alone", why:"People often do this ranking, as in this example."}
       ]
     },
     {
@@ -2622,10 +2622,10 @@ ICA.addUnit({
       level:2,
       q:"A platform says, “Our workers earn 8 dollars an hour.” What should you ask first?",
       options:[
-        {t:"How many tasks are on the site each day?", why:"This shows how busy the site is, not which hours were counted."},
-        {t:"Do the workers have a university degree?", why:"This may be interesting, but it doesn’t explain the figure."},
-        {t:"Does the hour include unpaid searching and refused tasks?", ok:true, why:"Yes. Unpaid time can make the real rate much lower."},
-        {t:"Do other platforms have more workers?", why:"Size doesn’t tell you how pay was counted."}
+        {t:"How many tasks are on the site each day?", why:"The number of tasks shows how busy the site is, but not which hours were counted."},
+        {t:"Do the workers have a university degree?", why:"A degree may be interesting, but it doesn’t explain how the platform got 8 dollars."},
+        {t:"Does the hour include unpaid searching and refused tasks?", ok:true, why:"If the platform leaves out unpaid time, the real rate can be much lower."},
+        {t:"Do other platforms have more workers?", why:"The size of other platforms doesn’t show how this one counted the pay."}
       ]
     },
     {
@@ -2634,9 +2634,9 @@ ICA.addUnit({
       level:2,
       q:"A worker earns 12 dollars for 3 hours of paid tasks and 1 hour of unpaid tests. What is the real hourly rate?",
       options:[
-        {t:"4 dollars", why:"This leaves out the unpaid hour."},
-        {t:"3 dollars", ok:true, why:"Yes. 12 ÷ 4 hours = 3."},
-        {t:"12 dollars", why:"This is the total, not the rate per hour."},
+        {t:"4 dollars", why:"You left out the unpaid hour of tests."},
+        {t:"3 dollars", ok:true, why:"The worker spent 3 + 1 = 4 hours, and 12 ÷ 4 = 3."},
+        {t:"12 dollars", why:"12 dollars is the total for all the hours, not for one."},
         {t:"9 dollars", why:"Divide the pay by all the hours: 12 ÷ 4."}
       ]
     },
@@ -2647,9 +2647,9 @@ ICA.addUnit({
       q:"Kenyan judges ruled that a case against Meta can be heard in Kenya. What does this mean for the workers’ claims?",
       options:[
         {t:"The claims have been proved", why:"The court decided where the case can be heard, not who is right."},
-        {t:"The claims have been rejected", why:"The case goes on, so nothing has been rejected."},
-        {t:"Meta must stop its services in Kenya", why:"No such order follows from this ruling."},
-        {t:"They can now be argued and decided there", ok:true, why:"Yes. It opens the door to a trial."}
+        {t:"The claims have been rejected", why:"The case goes on, so the court hasn’t rejected the claims."},
+        {t:"Meta must stop its services in Kenya", why:"The ruling doesn’t order Meta to stop anything in Kenya."},
+        {t:"They can now be argued and decided there", ok:true, why:"The workers can now have a trial in Kenya, but nobody has decided yet who is right."}
       ]
     },
     {
@@ -2658,10 +2658,10 @@ ICA.addUnit({
       level:3,
       q:"Which plan would best test the claim that data work leads to better jobs later?",
       options:[
-        {t:"Follow data workers and similar people for five years, and compare their jobs", ok:true, why:"Yes. The comparison group shows what might have happened without data work."},
-        {t:"Ask the companies whether their workers are happy", why:"Companies have an interest in the answer, and happiness isn’t a later job."},
-        {t:"Interview the three most successful former workers", why:"Success stories leave out everyone who didn’t succeed."},
-        {t:"Count how many new data workers are hired each year", why:"Hiring shows growth. It says nothing about what happens later."}
+        {t:"Follow data workers and similar people for five years, and compare their jobs", ok:true, why:"If you compare them with similar people, you can see what might have happened without data work."},
+        {t:"Ask the companies whether their workers are happy", why:"The companies want to look good, and a happy worker doesn’t show that a better job comes later."},
+        {t:"Interview the three most successful former workers", why:"If you only ask successful people, you leave out everyone who didn’t succeed."},
+        {t:"Count how many new data workers are hired each year", why:"Hiring numbers show that the work is growing, but not what happens to people later."}
       ]
     },
     {
@@ -2670,10 +2670,10 @@ ICA.addUnit({
       level:1,
       q:"What does worker status decide?",
       options:[
-        {t:"How well someone does the job", why:"Status is a legal category, not a grade."},
-        {t:"How long someone has worked", why:"This is length of service."},
-        {t:"Which rights a worker has", ok:true, why:"Yes. Sick pay or paid holidays often depend on it."},
-        {t:"Which app someone must use", why:"Status doesn’t choose the app."}
+        {t:"How well someone does the job", why:"Status is a legal category. It isn’t a grade for someone’s work."},
+        {t:"How long someone has worked", why:"The time that someone has worked is called length of service."},
+        {t:"Which rights a worker has", ok:true, why:"For example, sick pay and paid holidays often depend on a worker’s status."},
+        {t:"Which app someone must use", why:"A worker’s status has nothing to do with the choice of app."}
       ]
     },
     {
@@ -2682,10 +2682,10 @@ ICA.addUnit({
       level:1,
       q:"What does a presumption of employment mean?",
       options:[
-        {t:"The worker counts as an employee unless the company proves otherwise", ok:true, why:"Yes. The company has to show that the person is independent."},
-        {t:"Every person who uses an app becomes an employee on the first day", why:"It applies when facts show control."},
-        {t:"The worker must prove everything in court", why:"The rule moves the duty to prove from the worker to the company."},
-        {t:"The company can presume that workers agree to its terms", why:"This is about status, not about agreeing to terms."}
+        {t:"The worker counts as an employee unless the company proves otherwise", ok:true, why:"If the company thinks that the person is independent, the company has to show it."},
+        {t:"Every person who uses an app becomes an employee on the first day", why:"The rule applies only when the facts show control, not to everyone with an app."},
+        {t:"The worker must prove everything in court", why:"With this rule, the company has to prove its side, not the worker."},
+        {t:"The company can presume that workers agree to its terms", why:"The rule is about a worker’s status, not about agreeing to a company’s terms."}
       ]
     },
     {
@@ -2694,10 +2694,10 @@ ICA.addUnit({
       level:2,
       q:"Which fact points most clearly toward an **independent** business?",
       options:[
-        {t:"The app sends a warning after two refused jobs", why:"A penalty for refusing is a sign of control."},
-        {t:"The app sets a fixed price for every job", why:"Setting the price is a sign of control."},
-        {t:"The worker wears the platform’s uniform", why:"This suggests that the platform sets the rules."},
-        {t:"The worker bargains with customers over the price", ok:true, why:"Yes. An independent business usually sets or bargains prices."}
+        {t:"The app sends a warning after two refused jobs", why:"If an app punishes people for refusing a job, that’s a sign of control."},
+        {t:"The app sets a fixed price for every job", why:"If the app sets the price, that’s a sign of control."},
+        {t:"The worker wears the platform’s uniform", why:"A uniform suggests that the platform makes the rules."},
+        {t:"The worker bargains with customers over the price", ok:true, why:"Independent businesses usually set their own prices or bargain over them."}
       ]
     },
     {
@@ -2706,10 +2706,10 @@ ICA.addUnit({
       level:2,
       q:"Customers pay 500 in a week. The platform keeps 20%, and costs are 100. The rider works 30 hours, waiting included. What is the hourly income?",
       options:[
-        {t:"16.67", why:"This is 500 ÷ 30, before the platform’s share and the costs."},
-        {t:"10", ok:true, why:"Yes. 500 − 100 − 100 = 300, and 300 ÷ 30 = 10."},
-        {t:"13.33", why:"Only one of the two amounts was taken off."},
-        {t:"3.33", why:"The 100 for costs was divided by 30. Divide what is left."}
+        {t:"16.67", why:"You divided 500 by 30, but the platform’s share and the costs have to come off first."},
+        {t:"10", ok:true, why:"The platform takes 100, and the costs are 100, so 300 is left. 300 ÷ 30 = 10."},
+        {t:"13.33", why:"You took off only one of the two amounts."},
+        {t:"3.33", why:"You divided the 100 for costs by 30. Divide the money that’s left."}
       ]
     },
     {
@@ -2718,10 +2718,10 @@ ICA.addUnit({
       level:3,
       q:"A blog says, “Courts have decided that Uber drivers are employees.” Which reply is most accurate?",
       options:[
-        {t:"No court has ever ruled for drivers", why:"Courts in the UK and New Zealand have."},
-        {t:"The blog is right, and the rule is the same in every country now", why:"Each ruling applies to one country’s law, and Brazil’s court hasn’t decided."},
-        {t:"It depends on the country and the case", ok:true, why:"Yes. The UK used a middle category, and New Zealand ruled on four drivers."},
-        {t:"Courts can’t rule on work that is done through an app", why:"They have done so several times."}
+        {t:"No court has ever ruled for drivers", why:"Courts in the UK and New Zealand have ruled for drivers."},
+        {t:"The blog is right, and the rule is the same in every country now", why:"Each ruling is about the law of one country, and Brazil’s court hasn’t decided yet."},
+        {t:"It depends on the country and the case", ok:true, why:"The UK used a middle category, for example, and New Zealand’s court ruled on four drivers."},
+        {t:"Courts can’t rule on work that is done through an app", why:"Courts have ruled on this kind of work several times."}
       ]
     },
     {
@@ -2730,10 +2730,10 @@ ICA.addUnit({
       level:3,
       q:"What is the main difference between Singapore’s approach and the EU’s directive?",
       options:[
-        {t:"Singapore bans platform work, and the EU allows it", why:"Singapore allows it and gives platform workers some rights."},
-        {t:"The EU’s rules cover only taxi drivers", why:"The directive covers platform work in general."},
-        {t:"Singapore left the question to its courts, and the EU left it to each platform", why:"Both acted by making law."},
-        {t:"Singapore made a new category, and the EU presumes the old one", ok:true, why:"Yes. The EU’s rule treats controlled workers as employees."}
+        {t:"Singapore bans platform work, and the EU allows it", why:"Singapore allows platform work and gives platform workers some rights."},
+        {t:"The EU’s rules cover only taxi drivers", why:"The EU’s directive covers platform work in general, not only taxis."},
+        {t:"Singapore left the question to its courts, and the EU left it to each platform", why:"Singapore and the EU both dealt with the question by making law."},
+        {t:"Singapore made a new category, and the EU presumes the old one", ok:true, why:"The EU treats workers as employees if the platform controls them. Singapore didn’t call them employees."}
       ]
     },
     {
@@ -2742,10 +2742,10 @@ ICA.addUnit({
       level:1,
       q:"What is an algorithmic wage?",
       options:[
-        {t:"A bonus for people who write software", why:"It isn’t about programmers."},
-        {t:"Pay that a formula keeps changing, using data", ok:true, why:"Yes. Demand, place or past choices may be used."},
-        {t:"The legal minimum wage in a technology company", why:"A minimum wage is set by law or agreement, not by a changing formula."},
-        {t:"Any salary that is paid through an online bank", why:"How the money is sent doesn’t matter."}
+        {t:"A bonus for people who write software", why:"The word isn’t about people who write software."},
+        {t:"Pay that a formula keeps changing, using data", ok:true, why:"The formula may use demand, the place or what the worker chose in the past."},
+        {t:"The legal minimum wage in a technology company", why:"A law or an agreement sets a minimum wage, not a formula that keeps changing."},
+        {t:"Any salary that is paid through an online bank", why:"It doesn’t matter how the money is sent to the worker."}
       ]
     },
     {
@@ -2754,10 +2754,10 @@ ICA.addUnit({
       level:1,
       q:"What does deactivation mean for a platform worker?",
       options:[
-        {t:"The account is blocked, so no work can be found there", ok:true, why:"Yes. It can be for a time or forever."},
-        {t:"The worker takes a holiday of a few days", why:"A holiday is the worker’s own choice."},
-        {t:"The phone’s battery is empty", why:"The word is about the account, not the phone."},
-        {t:"The worker’s rating goes up after a very good week", why:"A higher rating is the opposite kind of news."}
+        {t:"The account is blocked, so no work can be found there", ok:true, why:"The platform can block the account for a time or forever."},
+        {t:"The worker takes a holiday of a few days", why:"Workers choose their own holidays, but they don’t choose to be deactivated."},
+        {t:"The phone’s battery is empty", why:"The word is about the worker’s account, not about the phone."},
+        {t:"The worker’s rating goes up after a very good week", why:"A higher rating is good news for a worker, and deactivation isn’t."}
       ]
     },
     {
@@ -2766,10 +2766,10 @@ ICA.addUnit({
       level:2,
       q:"A store keeps second-by-second records of each worker for a year, “in case they are useful.” Which of the five questions does this fail most clearly?",
       options:[
-        {t:"Errors: the records must be wrong", why:"They may be correct. The amount and the time are the problem."},
-        {t:"Voice: workers may never speak", why:"The case doesn’t say anything about this."},
-        {t:"Need: it collects more than any stated purpose requires", ok:true, why:"Yes. “In case” isn’t a purpose."},
-        {t:"None of them, because the store owns the records", why:"Owning records doesn’t remove the duty to have a reason for them."}
+        {t:"Errors: the records must be wrong", why:"The records may be correct. The problem is how many there are and how long the store keeps them."},
+        {t:"Voice: workers may never speak", why:"The example doesn’t say whether workers may speak."},
+        {t:"Need: it collects more than any stated purpose requires", ok:true, why:"“In case they are useful” isn’t a purpose, so the store can’t say why it needs the records."},
+        {t:"None of them, because the store owns the records", why:"Even if the store owns the records, it still needs a reason to keep them."}
       ]
     },
     {
@@ -2778,10 +2778,10 @@ ICA.addUnit({
       level:2,
       q:"Which message gives a worker the best chance to correct a mistake?",
       options:[
-        {t:"“Your account is under review. Please wait.”", why:"No reason, date or way to answer is given."},
-        {t:"“You broke our rules several times this month, as our system has clearly shown.”", why:"It doesn’t say which rules, when or how to reply."},
-        {t:"“Our decision was made carefully and is final.”", why:"It closes the door to any correction."},
-        {t:"“Trips on May 2 look unusual. Reply by May 8.”", ok:true, why:"Yes. There is a fact to check and a date for an answer."}
+        {t:"“Your account is under review. Please wait.”", why:"The worker doesn’t get a reason, a date or a way to answer."},
+        {t:"“You broke our rules several times this month, as our system has clearly shown.”", why:"The worker can’t tell which rules they broke, when it happened or how to reply."},
+        {t:"“Our decision was made carefully and is final.”", why:"If the decision is final, the worker can’t correct anything."},
+        {t:"“Trips on May 2 look unusual. Reply by May 8.”", ok:true, why:"The worker can check what happened on May 2, and they know when to reply."}
       ]
     },
     {
@@ -2790,10 +2790,10 @@ ICA.addUnit({
       level:3,
       q:"What do the Amazon warehouse case and the Uber case have in common?",
       options:[
-        {t:"Each was about limits on data or on automated decisions", ok:true, why:"Yes. One was about keeping too much data, the other about blocking accounts without people."},
+        {t:"Each was about limits on data or on automated decisions", ok:true, why:"The Amazon case was about keeping too much data. The Uber case was about blocking accounts without a person deciding."},
         {t:"In each, all monitoring of workers was declared illegal", why:"The French court accepted that some measures can be lawful."},
         {t:"In each, the company agreed with the fine at once", why:"Both companies appealed."},
-        {t:"In each, the workers were accused of stealing data", why:"The cases were about how the companies used data on workers."}
+        {t:"In each, the workers were accused of stealing data", why:"The cases were about how the companies used data about their workers."}
       ]
     },
     {
@@ -2802,10 +2802,10 @@ ICA.addUnit({
       level:3,
       q:"A manager approves 400 automatic suspensions in one hour. Why is this not a real human review?",
       options:[
-        {t:"Because managers aren’t allowed to use computers", why:"They are. The speed is the problem."},
-        {t:"Because there was no time to look at any case", ok:true, why:"Yes. Nine seconds each isn’t enough to check facts or disagree."},
-        {t:"Because only a judge can suspend a worker’s account", why:"Companies can do this, but a serious decision needs a real check."},
-        {t:"Because software made the first list of cases", why:"Software can help to find cases. The missing part is a real check."}
+        {t:"Because managers aren’t allowed to use computers", why:"Managers may use computers. The problem here is the speed."},
+        {t:"Because there was no time to look at any case", ok:true, why:"With 400 cases in an hour, the manager has nine seconds for each one. You can’t check facts or disagree in that time."},
+        {t:"Because only a judge can suspend a worker’s account", why:"A company can suspend an account itself, but such a serious decision needs a real check."},
+        {t:"Because software made the first list of cases", why:"It’s fine if software helps to find the cases, but then a person really has to check them."}
       ]
     },
     {
@@ -2814,10 +2814,10 @@ ICA.addUnit({
       level:1,
       q:"What does flexicurity combine?",
       options:[
-        {t:"Flexible hours and secure passwords", why:"The “security” here is about income, not computers."},
+        {t:"Flexible hours and secure passwords", why:"The “security” in the word is about income, not computers."},
         {t:"Fixed jobs for life and low taxes", why:"Danish employers can dismiss people quite easily, and taxes are high."},
-        {t:"Easy hiring and firing with strong support", ok:true, why:"Yes. Benefits and active help are the “security” part."},
-        {t:"Free courses for everyone, but no benefits", why:"Income support is a central part of the mix."}
+        {t:"Easy hiring and firing with strong support", ok:true, why:"The “security” part means benefits and active help for people who lose a job."},
+        {t:"Free courses for everyone, but no benefits", why:"Income support is a central part of flexicurity."}
       ]
     },
     {
@@ -2826,10 +2826,10 @@ ICA.addUnit({
       level:1,
       q:"What did the 2018 review of programs for job seekers find about time?",
       options:[
-        {t:"Effects were strongest in the first month and then disappeared", why:"The pattern was the other way round."},
-        {t:"Time made no difference to the results", why:"The timing was one of the main findings."},
-        {t:"Results were better after two or three years", ok:true, why:"Yes. In the first year, the average effect was close to zero."},
-        {t:"Programs must last at least ten years to help anyone", why:"The review didn’t say this."}
+        {t:"Effects were strongest in the first month and then disappeared", why:"The review found the opposite. The effects grew with time."},
+        {t:"Time made no difference to the results", why:"The review did find a difference over time, and it was one of the main findings."},
+        {t:"Results were better after two or three years", ok:true, why:"In the first year, the average effect was close to zero."},
+        {t:"Programs must last at least ten years to help anyone", why:"The review didn’t say that programs have to last this long."}
       ]
     },
     {
@@ -2838,10 +2838,10 @@ ICA.addUnit({
       level:2,
       q:"Which statement is a **value**, not a finding?",
       options:[
-        {t:"Employment fell by 2 percentage points", why:"This can be measured."},
-        {t:"Everyone deserves a basic income", ok:true, why:"Yes. “Deserves” is about what is right."},
-        {t:"The payments lasted three years", why:"This is a fact about the study."},
-        {t:"Some people in Kenya started small businesses", why:"This was observed and counted."}
+        {t:"Employment fell by 2 percentage points", why:"You can measure employment, so this is a finding."},
+        {t:"Everyone deserves a basic income", ok:true, why:"People have to decide what others “deserve.” You can’t measure it."},
+        {t:"The payments lasted three years", why:"The length of the payments is a fact about the study."},
+        {t:"Some people in Kenya started small businesses", why:"Researchers saw and counted these businesses."}
       ]
     },
     {
@@ -2850,10 +2850,10 @@ ICA.addUnit({
       level:2,
       q:"A plan offers free courses but no income during them. Who is most likely to be left out?",
       options:[
-        {t:"People with no savings and bills to pay", ok:true, why:"Yes. They can’t stop earning while they learn."},
-        {t:"People who like studying", why:"They may enjoy the course."},
-        {t:"People who already have a new job", why:"They don’t need the course now."},
-        {t:"People with a partner who earns a high income", why:"They can manage more easily without pay for some months."}
+        {t:"People with no savings and bills to pay", ok:true, why:"They can’t stop earning money while they learn."},
+        {t:"People who like studying", why:"People who like studying may enjoy the course."},
+        {t:"People who already have a new job", why:"People with a new job don’t need the course now."},
+        {t:"People with a partner who earns a high income", why:"Their partner’s income makes it easier to manage without pay for some months."}
       ]
     },
     {
@@ -2862,10 +2862,10 @@ ICA.addUnit({
       level:3,
       q:"A trial gave cash to 1,000 people. Why might a program for a whole country have different effects?",
       options:[
-        {t:"Because trials are always dishonest", why:"Nothing suggests this. The limit is about size."},
-        {t:"Because people in trials never spend the money", why:"They do spend it."},
-        {t:"Because a country has only one kind of person", why:"A country has many kinds, which makes the difference larger."},
-        {t:"Because it could also change prices, wages and taxes", ok:true, why:"Yes. A small trial leaves these almost unchanged."}
+        {t:"Because trials are always dishonest", why:"Nothing suggests that trials are dishonest. Think about the size of this one."},
+        {t:"Because people in trials never spend the money", why:"People in trials do spend the money."},
+        {t:"Because a country has only one kind of person", why:"A country has many kinds of people, and that can make the difference even larger."},
+        {t:"Because it could also change prices, wages and taxes", ok:true, why:"A trial with 1,000 people hardly changes prices, wages or taxes, but a program for everyone could."}
       ]
     },
     {
@@ -2874,10 +2874,10 @@ ICA.addUnit({
       level:3,
       q:"“Technology isn’t weather.” Which position does this sentence support?",
       options:[
-        {t:"Help people adapt, because change is natural and can’t be influenced by anyone", why:"The sentence says the opposite: people choose."},
-        {t:"Protect incomes, because nobody can predict change", why:"This position doesn’t depend on who controls the technology."},
-        {t:"Shape the technology, because people make choices about it", ok:true, why:"Yes. If choices make the tools, rules can influence the choices."},
-        {t:"Do nothing, because forecasts are often wrong", why:"The sentence is about choice, not about forecasts."}
+        {t:"Help people adapt, because change is natural and can’t be influenced by anyone", why:"The sentence says the opposite. We can’t choose the weather, but people do make choices about technology."},
+        {t:"Protect incomes, because nobody can predict change", why:"You can want to protect incomes whoever controls the technology."},
+        {t:"Shape the technology, because people make choices about it", ok:true, why:"People choose which tools to make, so rules can influence what they choose."},
+        {t:"Do nothing, because forecasts are often wrong", why:"The sentence is about people’s choices, not about forecasts."}
       ]
     }
   ]

@@ -36,20 +36,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Open them all, so that the smoke passes through",
-     "why": "You’d fill the room with smoke."
+     "why": "If you open the windows, the smoke comes in and fills your rooms."
     },
     {
      "t": "Open them a little, only at the top",
-     "why": "Smoke comes through small openings too."
+     "why": "Smoke comes in through small openings too, even at the top of a window."
     },
     {
      "t": "Close them until the air is better",
      "ok": true,
-     "why": "The outside air is worse than the inside air now."
+     "why": "Right now, the air outside is worse than the air inside."
     },
     {
      "t": "Leave them, and spray perfume in each room",
-     "why": "Perfume doesn’t take smoke away."
+     "why": "Perfume only covers the smell. The smoke stays in the air."
     }
    ]
   },
@@ -62,19 +62,19 @@ ICA.addUnit({
     {
      "t": "A cloth strip that closes the gap",
      "ok": true,
-     "why": "Sound comes in where air comes in."
+     "why": "Air and sound come in through the same gap, so close it with the cloth strip."
     },
     {
      "t": "A rug in the middle of the floor",
-     "why": "It calms echoes, but the gap stays open."
+     "why": "A rug calms echoes in the room, but the gap in the window stays open."
     },
     {
      "t": "A brighter lamp beside the window",
-     "why": "Light doesn’t change the noise."
+     "why": "A lamp gives you more light, but it doesn’t change the noise."
     },
     {
      "t": "A cushion on each of the chairs",
-     "why": "Soft things help a little. The gap matters more."
+     "why": "Cushions help a little, but most of the noise comes in through the gap."
     }
    ]
   },
@@ -86,20 +86,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Every kitchen needs a large table in the middle",
-     "why": "This kitchen was far too small for that."
+     "why": "The Frankfurt Kitchen was far too small for a large table."
     },
     {
      "t": "Plan around the work people do there",
      "ok": true,
-     "why": "The architect talked with housewives about their daily work."
+     "why": "The architect asked housewives about their daily work and planned the kitchen around it."
     },
     {
      "t": "Small rooms work only with new machines",
-     "why": "The big idea was the arrangement."
+     "why": "The new idea was how everything was arranged, not the machines."
     },
     {
      "t": "Storage should be as high as possible",
-     "why": "Daily things belong within easy reach."
+     "why": "If storage is very high, you can’t reach it easily. Things for every day should be close to your hands."
     }
    ]
   },
@@ -111,20 +111,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sleeping bag on the hook, the bag up high",
-     "why": "You’d climb up for your bag every morning."
+     "why": "You need your bag every morning, so you’d have to climb up for it each time."
     },
     {
      "t": "Both on the hook, so that the shelf stays free",
-     "why": "The hook would be crowded, and the bag would be hard to get."
+     "why": "With both on one hook, it’s crowded there, and you can’t get your bag easily."
     },
     {
      "t": "Both up high, so that the wall looks empty",
-     "why": "It’s pretty, but the daily bag needs an easy place."
+     "why": "An empty wall is pretty, but you need your bag every day, so it should be easy to reach."
     },
     {
      "t": "The bag on the hook, the sleeping bag up high",
      "ok": true,
-     "why": "You touch the bag every day, and the sleeping bag a few times a year."
+     "why": "You need the bag every day, but the sleeping bag only a few times a year."
     }
    ]
   },
@@ -136,20 +136,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Dish soap and warm water",
-     "why": "This is the best everyday pair."
+     "why": "You can use these two together safely, and they clean most things in a home."
     },
     {
      "t": "Bleach and lemon juice",
      "ok": true,
-     "why": "Lemon juice is an acid. The two can make chlorine gas."
+     "why": "Lemon juice is an acid. If it meets bleach, the two can make chlorine gas."
     },
     {
      "t": "Vinegar and water",
-     "why": "This is just a weaker acid."
+     "why": "Water only makes the vinegar weaker, so this is safe."
     },
     {
      "t": "Citric acid and water",
-     "why": "That’s a gentle descaler."
+     "why": "Citric acid in water is a gentle descaler, and it’s safe."
     }
    ]
   },
@@ -161,20 +161,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The handle is now too clean to touch safely",
-     "why": "A handle can’t be too clean."
+     "why": "A door handle can’t be too clean to touch."
     },
     {
      "t": "Disinfectant works only on floors and in sinks",
-     "why": "It can be used on handles, if the label allows it."
+     "why": "You can use a disinfectant on handles too, if the label allows it."
     },
     {
      "t": "It had no time to work",
      "ok": true,
-     "why": "The surface must stay wet as long as the label says."
+     "why": "A disinfectant needs time. The handle must stay wet as long as the label says."
     },
     {
      "t": "The cloth has made the liquid much stronger",
-     "why": "A cloth takes the liquid away."
+     "why": "A cloth doesn’t make the liquid stronger. It only takes it away."
     }
    ]
   },
@@ -187,19 +187,19 @@ ICA.addUnit({
     {
      "t": "Wet air in the room that touches the cold glass",
      "ok": true,
-     "why": "This is condensation."
+     "why": "When wet air touches cold glass, it turns into drops of water. This is called condensation."
     },
     {
      "t": "Rain that comes through the middle of the glass",
-     "why": "Water doesn’t pass through whole glass."
+     "why": "Rain can’t pass through the middle of the glass if it isn’t broken."
     },
     {
      "t": "A pipe that leaks inside the window frame",
-     "why": "Windows don’t usually have pipes, and it happens only on cold mornings."
+     "why": "There usually aren’t any pipes in a window. A leak also wouldn’t happen only on cold mornings."
     },
     {
      "t": "Mold that makes water while it’s growing at night",
-     "why": "Mold needs water. It isn’t the source."
+     "why": "Mold needs water to grow, but it doesn’t make the drops on your window."
     }
    ]
   },
@@ -211,20 +211,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Paint over it with a thick, dark color each month",
-     "why": "The mold is hidden, and it keeps growing."
+     "why": "Paint only hides the mold, and it keeps growing underneath."
     },
     {
      "t": "Scrub it every week, with a harder brush",
-     "why": "The water is still there."
+     "why": "A harder brush doesn’t take away the water, so the mold will come back."
     },
     {
      "t": "Stop cooking and washing, so that the air stays dry",
-     "why": "People have to live in a home. The window is the problem."
+     "why": "People have to cook and wash at home. The real problem is a window that doesn’t open."
     },
     {
      "t": "Write to the owner, with photos and dates",
      "ok": true,
-     "why": "The building needs a repair. More scrubbing can’t fix a window."
+     "why": "The window needs a repair, and this is a job for the owner. Photos and dates show how long the problem has been there."
     }
    ]
   },
@@ -236,20 +236,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Take out all the screws, and start again from zero",
-     "why": "The door could fall. Work on one screw at a time."
+     "why": "If you take out all the screws, the door could fall. Work on one screw at a time."
     },
     {
      "t": "Hold the door up, and tighten the loose screw",
      "ok": true,
-     "why": "It’s the smallest step, and often it’s enough."
+     "why": "A loose screw is easy to tighten, and often you don’t need to do more."
     },
     {
      "t": "Glue the door to the cupboard frame",
-     "why": "Then it would never open again."
+     "why": "If you glue the door to the frame, you can’t open the cupboard anymore."
     },
     {
      "t": "Order a new cupboard door in the same color",
-     "why": "Try a screwdriver first. It’s cheaper."
+     "why": "The old door may be fine. Try a screwdriver first, because it’s cheaper."
     }
    ]
   },
@@ -261,20 +261,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Step in quickly, because the valve is only a few steps away from you",
-     "why": "The water could carry electricity."
+     "why": "There may be electricity in the water, so don’t step into it, not even for a moment."
     },
     {
      "t": "Unplug everything near the water with your bare hands, one by one",
-     "why": "You’d be touching electric things in a wet place."
+     "why": "You’d be touching electric things in a wet place, and you could get a shock."
     },
     {
      "t": "Stay out of the water, and close the main valve if it’s in a dry place",
      "ok": true,
-     "why": "Water and electricity together are dangerous. Then call for help."
+     "why": "Water and electricity together are dangerous, so stay out of the water. When the main valve is closed, call for help."
     },
     {
      "t": "Put towels around the socket, and wait for the water to stop by itself",
-     "why": "Towels get wet too, and the water keeps coming."
+     "why": "The towels will get wet too, and more water will keep coming."
     }
    ]
   },
@@ -287,19 +287,19 @@ ICA.addUnit({
     {
      "t": "The one that blocks the window or the door",
      "ok": true,
-     "why": "It gives back light, air or the way out."
+     "why": "When you move it, you get back light, fresh air or a clear way out."
     },
     {
      "t": "The one that’s the heaviest to lift",
-     "why": "Weight doesn’t tell you what’s in the way."
+     "why": "The heaviest piece may stand in a good place. Look for the one that’s in the way."
     },
     {
      "t": "The one that was the cheapest to buy",
-     "why": "The price doesn’t change the space."
+     "why": "The price of a piece doesn’t tell you how much space it takes away."
     },
     {
      "t": "The one that’s closest to the ceiling",
-     "why": "Height alone doesn’t block a path."
+     "why": "A piece can be tall and still not block your path."
     }
    ]
   },
@@ -311,20 +311,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Push it tightly against the wall",
-     "why": "Wet air would be trapped behind it."
+     "why": "Wet air would be trapped behind the wardrobe, and mold likes that."
     },
     {
      "t": "Fill it as full as you can",
-     "why": "The clothes keep each other damp."
+     "why": "If the wardrobe is very full, the clothes keep each other damp."
     },
     {
      "t": "Cover the wall behind it with plastic",
-     "why": "Water would collect behind the plastic."
+     "why": "Water would collect behind the plastic, and mold could grow there."
     },
     {
      "t": "Leave a hand’s width of space behind it",
      "ok": true,
-     "why": "Air can move there and keep the wall dry."
+     "why": "With a little space behind the wardrobe, air can move there and keep the wall dry."
     }
    ]
   }
@@ -594,27 +594,27 @@ ICA.addUnit({
       {
        "t": "You’re boiling pasta, and the kitchen is steamy",
        "b": 0,
-       "why": "The steam needs a way out."
+       "why": "The kitchen is full of steam, and it can leave through the window."
       },
       {
        "t": "It’s 38 °C outside and 30 °C inside",
        "b": 1,
-       "why": "The air outside would make the room hotter."
+       "why": "The air outside is hotter than your room, so it would only make things worse."
       },
       {
        "t": "Smoke from burning fields is in the air",
        "b": 1,
-       "why": "Wait until the smoke clears."
+       "why": "Smoke would come in with the air, so wait until it clears."
       },
       {
        "t": "After a hot day, it’s now cooler outside than inside",
        "b": 0,
-       "why": "This is the best time to let the heat out."
+       "why": "The heat can leave now, because the air outside is cooler than your room."
       },
       {
        "t": "Someone has just had a hot shower",
        "b": 0,
-       "why": "Send the wet air outside before it settles on the walls."
+       "why": "The air is wet after a shower. Let it out before the water settles on the walls."
       }
      ]
     },
@@ -626,16 +626,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "A door right beside the window",
-       "why": "The air would turn the corner and leave most of the room still."
+       "why": "The air would only turn the corner and go out, so most of the room would stay stuffy."
       },
       {
        "t": "No second opening, because one is always enough",
-       "why": "One opening helps, but air moves much better when it can also leave."
+       "why": "One opening helps a little, but air moves much better when it can also leave on another side."
       },
       {
        "t": "A door in the wall across from the window",
        "ok": true,
-       "why": "Air has to cross the whole room to leave."
+       "why": "The air has to cross the whole room to get out, so it freshens most of it."
       },
       {
        "t": "A cupboard door on the far side",
@@ -652,22 +652,22 @@ ICA.addUnit({
       [
        "A cold draft comes under the door",
        "Lay a rolled towel along the gap",
-       "It closes the place where the air comes in."
+       "The towel closes the gap where the cold air comes in."
       ],
       [
        "The afternoon sun heats the room",
        "Hang shade outside the glass",
-       "It stops the sun’s heat before it gets in."
+       "The shade stops the sun’s heat before it gets into the room."
       ],
       [
        "The room echoes when you talk",
        "Add a rug and curtains",
-       "Soft things keep sound from bouncing around."
+       "Soft things like rugs and curtains keep sound from bouncing around the room."
       ],
       [
        "The desk is dark all day",
        "Move it next to the window",
-       "Daylight is strongest there, and it’s free."
+       "Daylight is strongest near the window, and it doesn’t cost anything."
       ]
      ]
     },
@@ -680,19 +680,19 @@ ICA.addUnit({
       {
        "t": "The fan may warm the body, so another way to cool down is needed",
        "ok": true,
-       "why": "A fan helps less above 35 °C, and WHO says not to use one above 40 °C."
+       "why": "A fan helps less when it’s over 35 °C, and WHO says not to use one above 40 °C. Your friend needs to cool down in another way."
       },
       {
        "t": "The fan is lowering the temperature of the whole room",
-       "why": "A fan moves air. It doesn’t cool the room."
+       "why": "A fan only moves the air. The room stays as hot as before."
       },
       {
        "t": "The fan is fine if it runs at its highest speed",
-       "why": "Speed doesn’t help. The moving air is hotter than the body."
+       "why": "The air in the room is hotter than your friend’s body. A higher speed doesn’t change that."
       },
       {
        "t": "The fan should blow out of the window all afternoon",
-       "why": "It would draw even hotter air in from somewhere else."
+       "why": "If the fan blows air out, even hotter air will come in from somewhere else."
       }
      ]
     },
@@ -706,19 +706,19 @@ ICA.addUnit({
       {
        "t": "The heating was off, so we wore two sweaters.",
        "flag": false,
-       "why": "Layers are a simple way to keep warm."
+       "why": "It’s safe and simple to keep warm with an extra layer of clothes."
       },
       " ",
       {
        "t": "We brought the charcoal grill inside to warm the room.",
        "flag": true,
-       "why": "Burning charcoal makes carbon monoxide. It must stay outdoors."
+       "why": "Burning charcoal makes carbon monoxide, a dangerous gas. A grill like this must stay outdoors."
       },
       " ",
       {
        "t": "We put a rolled towel under the door.",
        "flag": false,
-       "why": "It stops a draft. The danger comes from the grill."
+       "why": "The towel only stops the cold air. The danger comes from the grill."
       },
       " ",
       {
@@ -730,7 +730,7 @@ ICA.addUnit({
       {
        "t": "We drank hot soup.",
        "flag": false,
-       "why": "Lovely, and safe."
+       "why": "Hot soup warms you, and there’s no danger in it."
       }
      ]
     },
@@ -742,20 +742,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The curtains need to be a darker color",
-       "why": "Color changes the light, not the sound."
+       "why": "The color of the curtains changes the light in the room, not the sound."
       },
       {
        "t": "Soft things calm echoes, but the sound still comes through the wall",
        "ok": true,
-       "why": "The curtains change the room’s own echo. Moving the bed or a friendly talk may help more."
+       "why": "Curtains only calm the echo inside the room. Moving the bed or a friendly talk with the neighbor may help more."
       },
       {
        "t": "The curtains make sounds from next door louder",
-       "why": "They don’t. They just can’t stop much of the sound in a wall."
+       "why": "Curtains don’t make the sound louder. They just can’t stop much of what comes through a wall."
       },
       {
        "t": "The room needs a brighter lamp near the wall",
-       "why": "Light and sound are two separate problems."
+       "why": "A lamp changes the light, but you’ll still hear the TV."
       }
      ]
     },
@@ -1069,23 +1069,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Walk your usual routes, and notice where you turn sideways",
-       "why": "First you need to know what’s wrong."
+       "why": "Walk around first, so that you find out what’s wrong."
       },
       {
        "t": "Clear the route from the bed to the door",
-       "why": "That’s your way out, so it comes before everything else."
+       "why": "If something happens at night, you need this way out. It’s more important than all the other changes."
       },
       {
        "t": "Give each spot one job, using the light",
-       "why": "With the paths clear, you can see what space is left."
+       "why": "The paths are clear now, so you can see how much space is left."
       },
       {
        "t": "Move daily things to hand height",
-       "why": "Now you know where each job happens, and what it needs."
+       "why": "You know now where you do each thing, so you can put what you need close to it."
       },
       {
        "t": "Buy a box or a hook, if something is still missing",
-       "why": "By now you may find that you need nothing."
+       "why": "Buy things last. Perhaps you’ll find that you don’t need anything."
       }
      ]
     },
@@ -1103,17 +1103,17 @@ ICA.addUnit({
       {
        "t": "The mug that you use each morning",
        "b": 1,
-       "why": "Daily things belong where your hands are."
+       "why": "You use the mug every morning, so keep it where your hands can reach it easily."
       },
       {
        "t": "A heavy toolbox",
        "b": 2,
-       "why": "Heavy things go low, so they can’t fall on anyone."
+       "why": "If something heavy stands high up, it can fall on someone. Keep it low."
       },
       {
        "t": "A light bag of winter hats, in summer",
        "b": 0,
-       "why": "It’s light, and you won’t need it for months."
+       "why": "The bag is light, and you won’t need it for months."
       },
       {
        "t": "Your keys and bus card",
@@ -1123,12 +1123,12 @@ ICA.addUnit({
       {
        "t": "A big sack of rice",
        "b": 2,
-       "why": "It’s heavy, and lifting it down from above would be risky."
+       "why": "The sack is heavy, and it would be risky to lift it down from a high place."
       },
       {
        "t": "An empty suitcase",
        "b": 0,
-       "why": "It’s light, and it’s used only now and then."
+       "why": "An empty suitcase is light, and you only need it now and then."
       }
      ]
     },
@@ -1140,11 +1140,11 @@ ICA.addUnit({
      "options": [
       {
        "t": "Hang it, because 950 g is less than 1 kg",
-       "why": "It’s very close to the limit, and a fall would drop glass on your pillow."
+       "why": "950 g is very close to the limit. If the hook lets go, the glass falls on your pillow."
       },
       {
        "t": "Use the hook on a dusty wall, so that it grips better",
-       "why": "Dust makes the hook hold less. The wall should be clean and dry."
+       "why": "On a dusty wall, the hook holds less. The wall should be clean and dry."
       },
       {
        "t": "Press the hook on harder, and hang the frame right away",
@@ -1153,7 +1153,7 @@ ICA.addUnit({
       {
        "t": "Hang something light there, and stand the frame on a low shelf",
        "ok": true,
-       "why": "The frame is close to the limit, it’s glass, and it’s over your head."
+       "why": "The frame is made of glass, and its weight is close to the limit. It’s safer on a low shelf than over your head."
       }
      ]
     },
@@ -1166,22 +1166,22 @@ ICA.addUnit({
       [
        "A light curtain in front of an open shelf",
        "A tension rod",
-       "It presses against two sides and needs no holes."
+       "A tension rod presses against both sides, so you don’t need any holes."
       ],
       [
        "A place for four wet towels",
        "Hooks over the door",
-       "Doors are strong, and the hooks lift off again."
+       "A door is strong enough for wet towels, and you can take the hooks off again later."
       ],
       [
        "A place for the front door key",
        "A small adhesive hook",
-       "A key is light, so it stays far below the limit."
+       "A key is very light, so the hook can hold it easily."
       ],
       [
        "Room for shirts and dresses",
        "A rail that stands on the floor",
-       "Clothes are heavy together. The floor can carry them."
+       "Many clothes together are heavy, and the floor can carry their weight."
       ]
      ]
     },
@@ -1195,31 +1195,31 @@ ICA.addUnit({
       {
        "t": "The bed is on the quiet side of the room.",
        "flag": false,
-       "why": "That’s a good place for sleeping."
+       "why": "A quiet corner is a good place for a bed."
       },
       " ",
       {
        "t": "I keep the boxes in front of the door at night, because there’s space.",
        "flag": true,
-       "why": "The way out must be clear, above all at night."
+       "why": "The door is your way out, so it must be clear, above all at night."
       },
       " ",
       {
        "t": "The desk is also my dinner table.",
        "flag": false,
-       "why": "Two jobs at two times of day work well."
+       "why": "One place can have two jobs if you do them at different times of the day."
       },
       " ",
       {
        "t": "The tall shelf rocks a bit, but the books on top hold it down.",
        "flag": true,
-       "why": "Weight at the top makes it easier to tip. Heavy things go low, and the shelf needs a strap."
+       "why": "Heavy books at the top make the shelf fall more easily. Put them low, and fix the shelf to the wall with a strap."
       },
       " ",
       {
        "t": "I hung a curtain on a tension rod.",
        "flag": false,
-       "why": "A light curtain is just right for a tension rod."
+       "why": "The curtain is light, so a tension rod can hold it."
       }
      ]
     },
@@ -1231,20 +1231,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Buy a second chair for the work hours",
-       "why": "The papers would still be on the table."
+       "why": "With a second chair, the papers would still be on the table at dinner."
       },
       {
        "t": "Keep all the work things on one tray",
        "ok": true,
-       "why": "One lift, and the table is free."
+       "why": "You lift the tray once, and the table is free for dinner."
       },
       {
        "t": "Put the laptop on the top shelf each evening",
-       "why": "It’s a good start, but pens and papers stay behind, and the shelf is hard to reach."
+       "why": "It’s a good start, but the pens and papers are still on the table. The top shelf is also hard to reach."
       },
       {
        "t": "Push the papers to one side and eat in the other half",
-       "why": "It works for a day or two. Then the soup meets the papers."
+       "why": "It may work for a day or two, but sooner or later someone will spill soup on the papers."
       }
      ]
     },
@@ -1597,32 +1597,32 @@ ICA.addUnit({
       {
        "t": "Dish soap and warm water",
        "b": 0,
-       "why": "This pair does most of the cleaning in a home."
+       "why": "You can do most of the cleaning at home with these two."
       },
       {
        "t": "Bleach and vinegar",
        "b": 1,
-       "why": "They can make chlorine gas."
+       "why": "Bleach and vinegar can make chlorine gas."
       },
       {
        "t": "Bleach and a glass spray with ammonia",
        "b": 1,
-       "why": "They make chloramine gases."
+       "why": "Bleach and ammonia make chloramine gases."
       },
       {
        "t": "Vinegar and water",
        "b": 0,
-       "why": "This is just a weaker acid, good for white crust."
+       "why": "Water makes the vinegar weaker, and you can still use it for white crust."
       },
       {
        "t": "Bleach and rubbing alcohol",
        "b": 1,
-       "why": "They can make chloroform, which is harmful."
+       "why": "Bleach and rubbing alcohol can make chloroform, which is harmful."
       },
       {
        "t": "Bleach and the amount of cool water on its label",
        "b": 0,
-       "why": "Water is the only thing that bleach should be mixed with."
+       "why": "You may only mix bleach with water. The label tells you how much."
       }
      ]
     },
@@ -1635,22 +1635,22 @@ ICA.addUnit({
       [
        "White crust on a shower head",
        "A mild acid, then a rinse",
-       "Acids dissolve the minerals in hard water."
+       "The crust is made of minerals from hard water, and an acid dissolves them."
       ],
       [
        "Grease on the wall behind the stove",
        "Dish soap and warm water",
-       "Soap holds on to grease and lets water carry it away."
+       "Soap holds on to grease, and then the water can carry it away."
       ],
       [
        "Dust on a bookshelf",
        "A damp cloth",
-       "It catches the dust and keeps it out of the air."
+       "A damp cloth catches the dust, so it doesn’t fly into the air."
       ],
       [
        "Rice burned onto a pot",
        "A long soak in soapy water",
-       "Time and water soften it, so you scrub less."
+       "The water makes the rice soft while you wait, so you don’t have to scrub so much."
       ]
      ]
     },
@@ -1662,15 +1662,15 @@ ICA.addUnit({
      "answer": 60,
      "tol": 0,
      "unit": "ml",
-     "why": "20 ml for each liter, and 3 liters: 20 × 3 = 60 ml.",
+     "why": "You need 20 ml for each liter, and you have 3 liters: 20 × 3 = 60 ml.",
      "wrongs": [
       {
        "v": 20,
-       "why": "That’s enough for only 1 liter."
+       "why": "20 ml is enough for only 1 liter of water."
       },
       {
        "v": 23,
-       "why": "You added 3. Multiply by the number of liters instead."
+       "why": "You added 20 + 3. Multiply 20 by the number of liters instead."
       }
      ],
      "hint2": "Each liter needs its own 20 ml."
@@ -1683,7 +1683,7 @@ ICA.addUnit({
      "items": [
       {
        "t": "Leave the room, and take everyone with you",
-       "why": "Getting away from the gas comes before everything else."
+       "why": "The smell may be a dangerous gas, so get everyone away from it first."
       },
       {
        "t": "Breathe fresh air outside or in another room with open windows",
@@ -1691,11 +1691,11 @@ ICA.addUnit({
       },
       {
        "t": "Call the poison center, or the emergency number if breathing is hard",
-       "why": "Now that you’re safe, get advice."
+       "why": "You’re safe now, so you can ask an expert for advice."
       },
       {
        "t": "Tell them which products were used",
-       "why": "The names help the expert to decide what you need."
+       "why": "When the experts know the names of the products, they can decide what you need."
       }
      ]
     },
@@ -1709,13 +1709,13 @@ ICA.addUnit({
       {
        "t": "Open the bathroom window first.",
        "flag": false,
-       "why": "Fresh air is always a good start."
+       "why": "It’s always good to have fresh air when you clean."
       },
       " ",
       {
        "t": "Pour bleach into the toilet, and add your descaler for extra shine.",
        "flag": true,
-       "why": "Descaler is an acid. With bleach it can make chlorine gas."
+       "why": "Descaler is an acid. If you add it to bleach, it can make chlorine gas."
       },
       " ",
       {
@@ -1727,13 +1727,13 @@ ICA.addUnit({
       {
        "t": "Keep the rest in an empty juice bottle for next time.",
        "flag": true,
-       "why": "Someone could drink it. Cleaners stay in their own bottles."
+       "why": "Someone could think that it’s juice and drink it. Always keep cleaners in their own bottles."
       },
       " ",
       {
        "t": "Wipe the mirror with a damp cloth.",
        "flag": false,
-       "why": "Simple, safe and good."
+       "why": "A damp cloth is safe, and a mirror doesn’t need more."
       }
      ]
     },
@@ -1746,19 +1746,19 @@ ICA.addUnit({
       {
        "t": "Soap and water, and a clean cloth",
        "ok": true,
-       "why": "Cleaning is enough most of the time."
+       "why": "Most of the time, it’s enough to clean the counter with soap and water."
       },
       {
        "t": "Bleach, and then soap to remove the smell",
-       "why": "A disinfectant isn’t needed here, and the order is wrong too."
+       "why": "Nobody is ill, so you don’t need bleach here. The order is wrong too, because you clean first and disinfect later."
       },
       {
        "t": "A strong disinfectant, three times a day",
-       "why": "That’s a lot of work and fumes for no real gain."
+       "why": "It’s a lot of work and a lot of fumes, and your kitchen won’t be safer."
       },
       {
        "t": "A dry cloth, so that no water stays on it",
-       "why": "A dry cloth moves dirt around but leaves the sticky film."
+       "why": "A dry cloth only moves the dirt around, and a sticky film stays on the counter."
       }
      ]
     },
@@ -2091,22 +2091,22 @@ ICA.addUnit({
       [
        "Black dots in the corner above a cold window",
        "Wet air that touches a cold surface",
-       "This is condensation, like the cold glass."
+       "This is condensation, like the drops on cold glass."
       ],
       [
        "A round stain on the ceiling that grows after rain",
        "A leak in the roof",
-       "One spot and a link to the weather point to a leak."
+       "The stain is in one place, and it grows when it rains. Both point to a leak."
       ],
       [
        "A damp band along the bottom of a ground-floor wall",
        "Water that comes up from the ground",
-       "It starts low and rises."
+       "The damp starts at the bottom of the wall and rises, so the water comes from the ground."
       ],
       [
        "A wet cupboard floor, right under the sink",
        "A loose or broken pipe",
-       "The water is where the pipes are."
+       "The water is right where the pipes are."
       ]
      ]
     },
@@ -2118,23 +2118,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find where the water comes from, and stop it",
-       "why": "Without this step, the mold comes back."
+       "why": "If the wall still gets wet, the mold will come back."
       },
       {
        "t": "Put on gloves, a mask and eye protection",
-       "why": "Protect yourself before you touch the patch."
+       "why": "Protect yourself before you touch the mold."
       },
       {
        "t": "Wet the patch, and wash it with soap and water",
-       "why": "Wet cleaning keeps the spores out of the air."
+       "why": "When the mold is wet, its spores don’t fly into the air so easily."
       },
       {
        "t": "Dry the wall completely",
-       "why": "A wet wall would start the story again."
+       "why": "If the wall stays wet, mold will start to grow again."
       },
       {
        "t": "Look at the same place again after two weeks",
-       "why": "Now you’ll know if the water has really stopped."
+       "why": "If the place is still dry and clean, the water has really stopped."
       }
      ]
     },
@@ -2151,27 +2151,27 @@ ICA.addUnit({
       {
        "t": "A patch as big as your hand, under a window",
        "b": 0,
-       "why": "It’s small and on a surface. Soap, water and drying can do it."
+       "why": "This patch is small and only on the surface, so you can clean it with soap and water and dry it."
       },
       {
        "t": "Mold on a wall after sewage came into the room",
        "b": 1,
-       "why": "Dirty water carries germs. This is a job for a professional."
+       "why": "Sewage carries germs, so a professional should do this."
       },
       {
        "t": "A patch as big as a door",
        "b": 1,
-       "why": "That’s more than 1 square meter."
+       "why": "A door is bigger than 1 square meter, and that’s too much to clean by yourself."
       },
       {
        "t": "A few dots on the bathroom tiles",
        "b": 0,
-       "why": "Tiles are hard, so they’re easy to wash and dry."
+       "why": "Tiles are hard, so you can wash and dry them easily."
       },
       {
        "t": "A strong moldy smell from inside a wall",
        "b": 1,
-       "why": "Someone has to find the water that you can’t see."
+       "why": "There’s water inside the wall that you can’t see, and someone has to find it."
       }
      ]
     },
@@ -2183,20 +2183,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Open every window all day and all night, for a week",
-       "why": "The air outside is wetter, so this could add water."
+       "why": "The air outside is wetter, so open windows could make the closet even damper."
       },
       {
        "t": "Put the shoes in a closed plastic bag",
-       "why": "The water would be locked in with them."
+       "why": "The bag would lock the water in with the shoes."
       },
       {
        "t": "Open the closet, and let a fan move air past the shoes",
        "ok": true,
-       "why": "Moving air dries the shoes, and nothing wetter comes in."
+       "why": "The moving air dries the shoes, and no wetter air comes in from outside."
       },
       {
        "t": "Spray perfume in the closet, and close the door",
-       "why": "It would smell nice and stay damp."
+       "why": "The closet would smell nice, but it would stay damp."
       }
      ]
     },
@@ -2210,31 +2210,31 @@ ICA.addUnit({
       {
        "t": "I’ll open the window and put on gloves.",
        "flag": false,
-       "why": "Good start."
+       "why": "It’s a good start to let fresh air in and protect your hands."
       },
       " ",
       {
        "t": "Then I’ll sweep everything up with a dry broom.",
        "flag": true,
-       "why": "Sweeping sends dust and germs into the air. Wet the droppings first."
+       "why": "When you sweep, dust and germs fly into the air. Wet the droppings first."
       },
       " ",
       {
        "t": "I’ll move the rice into a closed jar.",
        "flag": false,
-       "why": "No food, no reason to visit."
+       "why": "If the mice can’t find any food, they have no reason to come."
       },
       " ",
       {
        "t": "There’s a hole around the pipe, but it’s only as wide as my finger, so I’ll leave it.",
        "flag": true,
-       "why": "A mouse needs only about 6 mm. A finger is wider than that."
+       "why": "A mouse can get through a hole of only about 6 mm, and a finger is wider than that."
       },
       " ",
       {
        "t": "I’ll tell the landlord today.",
        "flag": false,
-       "why": "Yes. The mice may come from another part of the building."
+       "why": "The mice may come from another part of the building, so the landlord should know."
       }
      ]
     },
@@ -2246,20 +2246,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Wiping the kitchen table with a damp cloth",
-       "why": "That helps against ants. Mosquitoes need still water."
+       "why": "A clean table helps against ants, but mosquitoes look for still water."
       },
       {
        "t": "Closing the rice jar more tightly each evening",
-       "why": "That’s good against mice and insects that eat grain."
+       "why": "A closed jar helps against mice and against insects that eat grain. Mosquitoes don’t need your rice."
       },
       {
        "t": "Washing the curtains and the blankets in hot water",
-       "why": "That can help with bed bugs, not with mosquitoes."
+       "why": "Hot water can help with bed bugs, but not with mosquitoes."
       },
       {
        "t": "Emptying and scrubbing plant plates and buckets",
        "ok": true,
-       "why": "Mosquitoes lay eggs in still water. No water, no new mosquitoes."
+       "why": "Mosquitoes lay their eggs in still water. If you empty it every week, no new ones can grow there."
       }
      ]
     },
@@ -2610,23 +2610,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Push a folded towel under the open door",
-       "why": "It carries the door’s weight while you work."
+       "why": "The towel carries the weight of the door while you work."
       },
       {
        "t": "Take out the one loose screw",
-       "why": "Now you can reach the hole."
+       "why": "When the screw is out, you can get to the hole."
       },
       {
        "t": "Fill the hole with toothpicks and wood glue",
-       "why": "This gives the screw new wood to bite."
+       "why": "The hole was too wide. Now the screw has new wood to hold on to."
       },
       {
        "t": "Let the glue dry",
-       "why": "Wet glue can’t hold a screw."
+       "why": "The screw won’t hold while the glue is still wet."
       },
       {
        "t": "Turn the screw back in by hand until it’s snug",
-       "why": "By hand, you can feel when to stop."
+       "why": "If you turn it by hand, you can feel when to stop."
       }
      ]
     },
@@ -2643,27 +2643,27 @@ ICA.addUnit({
       {
        "t": "Hair in the shower drain",
        "b": 0,
-       "why": "Gloves and a steady hand are enough."
+       "why": "You only need gloves and a little patience to take the hair out."
       },
       {
        "t": "A lamp switch that’s hot and smells burned",
        "b": 1,
-       "why": "These are signs of an electrical fault."
+       "why": "Heat and a burned smell are signs of an electrical fault."
       },
       {
        "t": "A smell of gas in the hallway",
        "b": 1,
-       "why": "Leave, and call from outside."
+       "why": "Leave the building, and call from outside."
       },
       {
        "t": "A loose knob on a drawer",
        "b": 0,
-       "why": "One turn with a screwdriver usually does it."
+       "why": "You can usually fix this with one turn of a screwdriver."
       },
       {
        "t": "A bedroom ceiling that sags after a storm",
        "b": 1,
-       "why": "It could fall. Leave the room, and call."
+       "why": "The ceiling could fall. Leave the room, and call someone."
       }
      ]
     },
@@ -2675,20 +2675,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Pour in a chemical drain cleaner, and keep on plunging",
-       "why": "The cleaner could splash into your eyes. Never plunge after it."
+       "why": "If you plunge now, the cleaner could splash into your eyes. Never use a plunger after a drain cleaner."
       },
       {
        "t": "Press a wet cloth into the small hole, and try again",
        "ok": true,
-       "why": "Your push escapes through the overflow. Close it, and the push reaches the clog."
+       "why": "The small hole is the overflow, and your push escapes through it. When you close it, the push goes to the clog."
       },
       {
        "t": "Let the water out first, so that the cup is dry",
-       "why": "The cup needs water around it. Air doesn’t push well."
+       "why": "The cup needs water around it, because water pushes much better than air."
       },
       {
        "t": "Buy a longer plunger that reaches the small hole",
-       "why": "Length isn’t the problem. The open hole is."
+       "why": "Your plunger is long enough. The push escapes through the small open hole."
       }
      ]
     },
@@ -2701,19 +2701,19 @@ ICA.addUnit({
       {
        "t": "Water is leaking from the tank into the bowl",
        "ok": true,
-       "why": "The color could only get there through a leak."
+       "why": "The color was only in the tank. If it’s in the bowl now, water is leaking from one to the other."
       },
       {
        "t": "The toilet is working just as it should",
-       "why": "In a tight toilet, the bowl stays clear until you flush."
+       "why": "If nothing leaked, the water in the bowl would stay clear until you flush."
       },
       {
        "t": "The pipe under the floor has a crack",
-       "why": "The color shows only the path from the tank to the bowl."
+       "why": "This test only shows if water goes from the tank to the bowl. It can’t show you a crack under the floor."
       },
       {
        "t": "The food coloring was too strong for the test",
-       "why": "The amount changes how dark the color is, not where it goes."
+       "why": "If you use more color, the water gets darker, but it still doesn’t reach the bowl without a leak."
       }
      ]
     },
@@ -2727,31 +2727,31 @@ ICA.addUnit({
       {
        "t": "The kitchen smelled of gas when I came home.",
        "flag": false,
-       "why": "That’s what happened. Noticing it was good."
+       "why": "The roommate noticed the smell, and that was good."
       },
       " ",
       {
        "t": "I switched on the light so that I could look for the leak.",
        "flag": true,
-       "why": "A switch can make a tiny spark, on or off. Touch no switches, and don’t look for the leak."
+       "why": "A light switch can make a tiny spark when you turn it on or off. Don’t touch any switches, and don’t look for the leak."
       },
       " ",
       {
        "t": "I went outside and took the cat with me.",
        "flag": false,
-       "why": "Getting everyone out is right."
+       "why": "It was right to get everyone out."
       },
       " ",
       {
        "t": "I called the gas emergency number from the street.",
        "flag": false,
-       "why": "Outside is the right place for the call."
+       "why": "The street is a good place to call from, because it’s outside."
       },
       " ",
       {
        "t": "I was cold, so I went back in for my coat.",
        "flag": true,
-       "why": "Stay outside until the gas workers say that it’s safe."
+       "why": "Stay outside until the gas workers say that it’s safe, even if you’re cold."
       }
      ]
     },
@@ -2764,22 +2764,22 @@ ICA.addUnit({
       [
        "Water sprays from a pipe under the sink",
        "Close the shutoff valve",
-       "Stop the water, and then think about the pipe."
+       "First stop the water. Then you have time to think about the pipe."
       ],
       [
        "You want to sand very old paint",
        "Find out if it contains lead",
-       "Lead dust is harmful, so check before you make any."
+       "Dust from lead paint is harmful, so find out before you make any."
       ],
       [
        "The rented bathroom fan has stopped",
        "Write to the owner with a photo",
-       "It’s usually the owner’s job, and it has wires inside."
+       "This is usually the owner’s job, and a fan has electric wires inside."
       ],
       [
        "A socket feels hot",
        "Stop using it, and call an electrician",
-       "Heat in a socket can become a fire."
+       "A hot socket can start a fire."
       ]
      ]
     },
@@ -3115,19 +3115,19 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "cm",
-     "why": "200 cm is 2 meters, and each meter is 2 cm on paper: 2 × 2 = 4 cm.",
+     "why": "200 cm is 2 meters. Each meter is 2 cm on paper, so the bed is 2 × 2 = 4 cm long.",
      "wrongs": [
       {
        "v": 2,
-       "why": "That’s the number of meters. Each meter needs 2 cm on paper."
+       "why": "The bed is 2 meters long, but each meter needs 2 cm on paper."
       },
       {
        "v": 100,
-       "why": "You divided 200 by 2. First change the centimeters into meters."
+       "why": "You divided 200 by 2. Change the centimeters into meters first."
       },
       {
        "v": 1,
-       "why": "You divided the meters by 2. Multiply by 2 instead."
+       "why": "You divided the 2 meters by 2. Multiply them by 2 instead."
       }
      ],
      "hint2": "First say how many meters the bed is."
@@ -3141,22 +3141,22 @@ ICA.addUnit({
       [
        "The window is half hidden",
        "Move the wardrobe to an inside wall",
-       "It also gets the wardrobe away from the cold wall."
+       "You’ll have more light, and the wardrobe won’t stand against a cold wall anymore."
       ],
       [
        "The worker sits in the dark",
        "Put the desk beside the window",
-       "Daylight from the side is comfortable for eyes and screens."
+       "The person has daylight there. Light from the side is comfortable for your eyes and for a screen."
       ],
       [
        "You squeeze past wet shirts at night",
        "Fold the rack away after laundry day",
-       "The path is then free on all other days."
+       "The path is then free, except on laundry day."
       ],
       [
        "The bed feels a cold draft",
        "Leave a gap between the bed and the window wall",
-       "A little distance from the cold wall helps."
+       "The bed will be a little away from the cold wall, so you’ll feel the draft less."
       ]
      ]
     },
@@ -3168,23 +3168,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Measure the room, the window, the door and the furniture",
-       "why": "A plan is only as good as its measurements."
+       "why": "If the measurements are wrong, your plan won’t work in the real room."
       },
       {
        "t": "Draw the walls, and the things that can’t move",
-       "why": "These set the rules for everything else."
+       "why": "You can’t change the walls or the window, so you have to plan everything else around them."
       },
       {
        "t": "Keep the door and the window free",
-       "why": "Safety, light and air come first."
+       "why": "You need a safe way out, light and air more than anything else."
       },
       {
        "t": "Place the bed, the desk and the other big pieces",
-       "why": "Now you can see where they really fit."
+       "why": "Now you can see where the big pieces really fit."
       },
       {
        "t": "Try one change in the real room for two days",
-       "why": "Your body will tell you things that paper can’t."
+       "why": "When you live with the change for two days, you’ll notice things that you can’t see on paper."
       }
      ]
     },
@@ -3198,31 +3198,31 @@ ICA.addUnit({
       {
        "t": "The desk is beside the window.",
        "flag": false,
-       "why": "Good. It gets the daylight."
+       "why": "This is a good place, because the desk gets the daylight."
       },
       " ",
       {
        "t": "The wardrobe is by the door, so the door opens only halfway.",
        "flag": true,
-       "why": "The door must open fully. It’s the way out."
+       "why": "The door is the way out, so it must open fully."
       },
       " ",
       {
        "t": "The bed is along the right wall.",
        "flag": false,
-       "why": "That’s a quiet place, and it leaves the middle free."
+       "why": "It’s quiet there, and the middle of the room stays free."
       },
       " ",
       {
        "t": "The tall shelf stands loose, right beside the pillow.",
        "flag": true,
-       "why": "It could tip onto a sleeping person. Move it, and ask about a strap."
+       "why": "The shelf could fall on someone who’s asleep. Move it, and ask about a strap."
       },
       " ",
       {
        "t": "The laundry rack folds up behind the desk.",
        "flag": false,
-       "why": "Nice. It’s out of the way when nobody needs it."
+       "why": "This is a good idea, because the rack is out of the way when nobody needs it."
       }
      ]
     },
@@ -3234,20 +3234,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Spread them out evenly, so that every bit of the shelf is used",
-       "why": "Then there’s no empty place left for the eyes to rest."
+       "why": "If the whole shelf is full, your eyes have no empty place to rest."
       },
       {
        "t": "Add a bright picture and a plant behind them",
-       "why": "These may be lovely, but now there are sixteen things to see."
+       "why": "They may be lovely, but now there are sixteen things to look at."
       },
       {
        "t": "Put them into three groups, each on a tray or in a bowl",
        "ok": true,
-       "why": "The eye then sees three things and not fourteen."
+       "why": "Your eyes will see three groups and not fourteen single things."
       },
       {
        "t": "Throw half of them away, because less is always better",
-       "why": "The owner uses all of them. Calm doesn’t have to mean fewer things."
+       "why": "The owner uses all of these things. A shelf can look calm without losing any of them."
       }
      ]
     },
@@ -3259,12 +3259,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "In the corner beside a tall wardrobe",
-       "why": "The wardrobe keeps the breeze away."
+       "why": "The wardrobe stands in the way, so the breeze can’t reach the sleeper."
       },
       {
        "t": "Between the window and the door",
        "ok": true,
-       "why": "That’s the path of the breeze."
+       "why": "The breeze comes in on one side and goes out on the other, and it passes the sleeper on its way."
       },
       {
        "t": "Along a wall, behind a thick curtain",
@@ -3272,7 +3272,7 @@ ICA.addUnit({
       },
       {
        "t": "In the far corner, away from both openings",
-       "why": "Air takes the easy way, and that corner stays still."
+       "why": "The air goes straight from one opening to the other, so it hardly moves in that corner."
       }
      ]
     },
@@ -3345,20 +3345,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A machine pulls the water out of the air",
-     "why": "That’s a dehumidifier."
+     "why": "A machine that takes water out of the air is called a dehumidifier."
     },
     {
      "t": "Air comes in on one side and leaves on another",
      "ok": true,
-     "why": "Two openings let the air move through."
+     "why": "When there are two openings, fresh air can move through the whole room."
     },
     {
      "t": "One window stays open a crack all winter",
-     "why": "That cools the wall and moves little air."
+     "why": "If a window is open just a crack all winter, the wall gets cold and only a little air moves."
     },
     {
      "t": "A fan blows the same air around a closed room",
-     "why": "No fresh air comes in."
+     "why": "The fan only moves the old air. No fresh air comes in."
     }
    ]
   },
@@ -3370,20 +3370,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "10 °C (50 °F)",
-     "why": "That’s too cold for a home."
+     "why": "A home with only 10 °C is too cold."
     },
     {
      "t": "14 °C (57 °F)",
-     "why": "This is still below WHO’s suggestion."
+     "why": "14 °C is still colder than WHO suggests."
     },
     {
      "t": "18 °C (64 °F)",
      "ok": true,
-     "why": "It’s WHO’s number for the cold season in countries with a mild or cold climate."
+     "why": "WHO suggests this for the cold season in countries with a mild or cold climate."
     },
     {
      "t": "26 °C (79 °F)",
-     "why": "That’s warm, and more than you need."
+     "why": "26 °C is warm, and you don’t need that much."
     }
    ]
   },
@@ -3396,19 +3396,19 @@ ICA.addUnit({
     {
      "t": "Open windows on two sides",
      "ok": true,
-     "why": "The cooler air can push the heat out."
+     "why": "The air outside is cooler now. It can come in on one side and push the heat out on the other."
     },
     {
      "t": "Keep everything closed until the morning",
-     "why": "The heat would stay in the room all night."
+     "why": "If you don’t open a window, the heat will stay in the room all night."
     },
     {
      "t": "Open one window a little, and shut the inside doors",
-     "why": "Air has no easy way out, so the room cools slowly."
+     "why": "The air can’t get out easily, so the room will only cool down slowly."
     },
     {
      "t": "Close the curtains, because they keep a room cool",
-     "why": "That helps in the sun. At night they slow down the breeze."
+     "why": "Curtains help while the sun is shining. At night, they only slow down the breeze."
     }
    ]
   },
@@ -3420,11 +3420,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "On the wall across from the window",
-     "why": "The sun has already come in."
+     "why": "The sun has already come in when it reaches this wall."
     },
     {
      "t": "Inside, a little way from the glass",
-     "why": "It helps, but the heat is already in the room."
+     "why": "A shade inside helps a little, but the heat is already in the room."
     },
     {
      "t": "Over the door to the hallway",
@@ -3433,7 +3433,7 @@ ICA.addUnit({
     {
      "t": "Outside the glass",
      "ok": true,
-     "why": "It stops the sun before the heat gets in."
+     "why": "The shade stops the sun before its heat gets into the room."
     }
    ]
   },
@@ -3445,20 +3445,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Drink some water and go on cooking, because they’re probably just thirsty",
-     "why": "Water doesn’t help against a gas. They would breathe in more of it."
+     "why": "Water doesn’t help against a gas. If they stay in the kitchen, they’ll breathe in more of it."
     },
     {
      "t": "Leave, get fresh air, and call for help: it may be carbon monoxide",
      "ok": true,
-     "why": "A headache and dizziness are warning signs, above all when two people have them near a fire."
+     "why": "Headaches and dizziness are warning signs of carbon monoxide, above all when two people near a fire have them."
     },
     {
      "t": "Move to a darker corner of the kitchen, because the fire is too bright",
-     "why": "They’d still be breathing the same air."
+     "why": "In another corner of the kitchen, they’d still be breathing the same air."
     },
     {
      "t": "Use a room spray, because the smell of the food may be too strong",
-     "why": "A spray hides a smell. Carbon monoxide has no smell at all."
+     "why": "A spray only hides smells, and you can’t smell carbon monoxide at all."
     }
    ]
   },
@@ -3470,20 +3470,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Open the room’s window, and close the door tightly",
-     "why": "The air has only one opening, so it moves less."
+     "why": "The air has only one opening, so it can’t move through the room well."
     },
     {
      "t": "Open the hallway window only, and close the door",
-     "why": "The fresh air stays in the hallway."
+     "why": "If the door is closed, the fresh air stays in the hallway."
     },
     {
      "t": "Open the door and both windows",
      "ok": true,
-     "why": "The air can come in through one window and leave through the other."
+     "why": "The air can come in through one window, pass through the door and leave through the other window."
     },
     {
      "t": "Close both windows, and run a fan near the bed",
-     "why": "The fan moves the same old air."
+     "why": "The fan only moves the same old air around."
     }
    ]
   },
@@ -3496,19 +3496,19 @@ ICA.addUnit({
     {
      "t": "Between your knees and your shoulders",
      "ok": true,
-     "why": "You can reach them without bending or climbing."
+     "why": "You can reach things there without bending down or climbing."
     },
     {
      "t": "On the highest shelf, where they look tidy",
-     "why": "You’d have to climb for them every day."
+     "why": "They may look tidy up there, but you’d have to climb for them every day."
     },
     {
      "t": "At the back of a deep, low cupboard",
-     "why": "You’d have to kneel and dig."
+     "why": "You’d have to kneel down and search for them every day."
     },
     {
      "t": "In a closed box under the bed",
-     "why": "That’s better for things you rarely need."
+     "why": "A box under the bed is better for things that you rarely need."
     }
    ]
   },
@@ -3520,20 +3520,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It holds a door open in the wind",
-     "why": "That’s a doorstop."
+     "why": "You hold a door open with a doorstop."
     },
     {
      "t": "It keeps boxes closed when you move",
-     "why": "That’s tape or a cord."
+     "why": "You can keep boxes closed with tape or a cord."
     },
     {
      "t": "It lifts a bed so that you can clean",
-     "why": "It doesn’t lift anything."
+     "why": "An anti-tip strap doesn’t lift anything."
     },
     {
      "t": "It fixes tall furniture to the wall",
      "ok": true,
-     "why": "Then the furniture can’t fall forward."
+     "why": "Because the furniture is fixed to the wall, it can’t fall forward."
     }
    ]
   },
@@ -3545,12 +3545,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "A heavy metal rail with four screws",
-     "why": "Screws need holes."
+     "why": "You need holes for the screws, and you may not drill."
     },
     {
      "t": "A tension rod",
      "ok": true,
-     "why": "It presses against both walls and needs no holes."
+     "why": "A tension rod presses against both walls, so you don’t need any holes."
     },
     {
      "t": "Two magnets on the painted walls",
@@ -3558,7 +3558,7 @@ ICA.addUnit({
     },
     {
      "t": "A tall wardrobe in front of the shelf",
-     "why": "It would block the shelf."
+     "why": "You couldn’t get to the shelf anymore."
     }
    ]
   },
@@ -3570,20 +3570,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A larger desk with room for both",
-     "why": "A small room may not have space for it."
+     "why": "A larger desk may not fit into a small room."
     },
     {
      "t": "A rule that everyone eats faster",
-     "why": "The desk would be just as full tomorrow."
+     "why": "If they eat faster, the desk will still be full of work things tomorrow."
     },
     {
      "t": "One tray that holds all the work things",
      "ok": true,
-     "why": "One lift clears the table."
+     "why": "You lift the tray once, and the table is clear."
     },
     {
      "t": "A tablecloth over the papers and pens",
-     "why": "The plates wouldn’t stand flat."
+     "why": "With papers and pens under the cloth, the plates wouldn’t stand flat."
     }
    ]
   },
@@ -3596,19 +3596,19 @@ ICA.addUnit({
     {
      "t": "The bags, because the door is the way out",
      "ok": true,
-     "why": "Safety comes before comfort."
+     "why": "If you have to get out quickly, the bags are in your way. Safety comes before comfort."
     },
     {
      "t": "The cups, because they’re used every single day",
-     "why": "That’s a good second step."
+     "why": "Lower cups will make every day easier, but the pile of bags is more urgent."
     },
     {
      "t": "The lamp, because it’s what guests will notice",
-     "why": "Looks can wait."
+     "why": "An ugly lamp isn’t dangerous, so it can wait."
     },
     {
      "t": "All three together, on one very long day",
-     "why": "One thing at a time is easier, and the door matters most."
+     "why": "It’s easier to do one thing at a time, and the door is the most important."
     }
    ]
   },
@@ -3620,20 +3620,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Put the heaviest books on the top shelf",
-     "why": "That makes it easier to tip."
+     "why": "Heavy books at the top make the bookcase fall more easily."
     },
     {
      "t": "Lean it on the bed, so that it can’t fall",
-     "why": "It could fall on the person who sleeps there."
+     "why": "It could still fall, and then it would hit the person in the bed."
     },
     {
      "t": "Leave it, and ask people to walk past slowly",
-     "why": "A child or a bump could still bring it down."
+     "why": "If a child climbs on it or somebody bumps into it, it could still fall."
     },
     {
      "t": "Trade it for something low and wide",
      "ok": true,
-     "why": "A low piece is much harder to tip."
+     "why": "Low and wide furniture is much harder to tip over."
     }
    ]
   },
@@ -3645,20 +3645,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Vinegar",
-     "why": "This can make chlorine gas."
+     "why": "Bleach and vinegar can make chlorine gas."
     },
     {
      "t": "Glass cleaner",
-     "why": "Some contain ammonia, which makes toxic gases with bleach."
+     "why": "Some glass cleaners have ammonia in them, and with bleach it makes toxic gases."
     },
     {
      "t": "Water",
      "ok": true,
-     "why": "Use the amount on the label."
+     "why": "You can mix bleach with water. Use as much as the label says."
     },
     {
      "t": "Rubbing alcohol",
-     "why": "This can make chloroform, which is harmful."
+     "why": "Bleach and rubbing alcohol can make chloroform, which is harmful."
     }
    ]
   },
@@ -3670,20 +3670,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How long the bottle stays good after opening",
-     "why": "That’s its shelf life."
+     "why": "How long a product stays good is called its shelf life."
     },
     {
      "t": "How long the surface must stay wet",
      "ok": true,
-     "why": "The product needs that time to kill germs."
+     "why": "The disinfectant needs this time to kill the germs."
     },
     {
      "t": "How long you should wash your hands",
-     "why": "That’s good advice, but it’s something else."
+     "why": "It’s good to wash your hands long enough, but contact time is about something else."
     },
     {
      "t": "How long to wait before you call the shop",
-     "why": "This has nothing to do with cleaning."
+     "why": "A call to the shop has nothing to do with contact time."
     }
    ]
   },
@@ -3696,19 +3696,19 @@ ICA.addUnit({
     {
      "t": "Vinegar and water, then a rinse",
      "ok": true,
-     "why": "A mild acid dissolves the minerals."
+     "why": "The crust is made of minerals, and a mild acid dissolves them."
     },
     {
      "t": "Dish soap on a very soft, dry cloth",
-     "why": "Soap is for grease, and it leaves the minerals."
+     "why": "Soap helps against grease, but it doesn’t dissolve minerals."
     },
     {
      "t": "Bleach, left in the kettle overnight",
-     "why": "It doesn’t remove minerals, and you drink from this kettle."
+     "why": "Bleach doesn’t remove minerals, and you drink water from this kettle."
     },
     {
      "t": "Baking soda and vinegar, mixed first",
-     "why": "They mostly cancel each other out."
+     "why": "If you mix them first, they mostly cancel each other out."
     }
    ]
   },
@@ -3720,20 +3720,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "15 ml",
-     "why": "That’s enough for one liter."
+     "why": "15 ml is enough for only one liter."
     },
     {
      "t": "19 ml",
-     "why": "You added 4. Multiply instead."
+     "why": "You added 15 + 4. Multiply instead."
     },
     {
      "t": "45 ml",
-     "why": "That’s for three liters."
+     "why": "45 ml is enough for three liters, but you need four."
     },
     {
      "t": "60 ml",
      "ok": true,
-     "why": "15 × 4 = 60."
+     "why": "You need 15 ml for each of the 4 liters: 15 × 4 = 60 ml."
     }
    ]
   },
@@ -3745,20 +3745,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pour in the bleach right away, while the bowl is still wet",
-     "why": "The acid is still there, and the two can make chlorine gas."
+     "why": "The acid from the descaler is still in the bowl, and with bleach it can make chlorine gas."
     },
     {
      "t": "Rinse very well, and use the bleach another day",
      "ok": true,
-     "why": "The acid must be gone before any bleach comes near it."
+     "why": "Descaler is an acid. It must be gone before any bleach comes near it."
     },
     {
      "t": "Mix a little of both in a cup first, to see what happens",
-     "why": "That’s the dangerous step itself."
+     "why": "Even a little of both in a cup can make a dangerous gas."
     },
     {
      "t": "Add dish soap to both of them, so that they become milder",
-     "why": "Soap doesn’t stop bleach and acid from reacting."
+     "why": "Bleach and acid react with each other, and soap can’t stop that."
     }
    ]
   },
@@ -3770,20 +3770,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pour the bucket into the toilet, and flush twice",
-     "why": "You’d go into the gas yourself."
+     "why": "You’d go into the gas yourself, and then two people need help."
     },
     {
      "t": "Read both labels to find out what the gas is",
-     "why": "The labels help later, on the phone."
+     "why": "You’ll need the labels later, when you’re on the phone."
     },
     {
      "t": "Get the person out to fresh air",
      "ok": true,
-     "why": "Away from the gas is always first."
+     "why": "The gas is the danger, so the person needs to get away from it before anything else."
     },
     {
      "t": "Bring the person a glass of water and a chair",
-     "why": "They’d still be breathing in the gas."
+     "why": "If the person stays there, they’ll keep breathing in the gas."
     }
    ]
   },
@@ -3795,20 +3795,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Daylight",
-     "why": "Mold is happy in dark corners."
+     "why": "Mold doesn’t need daylight. It also grows in dark corners."
     },
     {
      "t": "Old paint",
-     "why": "It grows on new paint too, if it’s damp."
+     "why": "Mold grows on new paint too, if it’s damp."
     },
     {
      "t": "Fresh air",
-     "why": "Moving air usually helps to dry a wall."
+     "why": "Fresh air usually helps to dry a wall, and mold doesn’t like that."
     },
     {
      "t": "Water",
      "ok": true,
-     "why": "Spores are nearly everywhere, but they grow only where it’s damp."
+     "why": "Mold spores are nearly everywhere, but they can only grow where it’s damp."
     }
    ]
   },
@@ -3821,19 +3821,19 @@ ICA.addUnit({
     {
      "t": "1 square meter (10 square feet)",
      "ok": true,
-     "why": "For bigger patches, call a professional."
+     "why": "If the patch is bigger than this, call a professional."
     },
     {
      "t": "5 square meters (50 square feet)",
-     "why": "That’s far too large to do alone."
+     "why": "5 square meters is far too much to clean by yourself."
     },
     {
      "t": "10 square meters (110 square feet)",
-     "why": "That’s the size of a whole room’s floor."
+     "why": "10 square meters is as big as the floor of a whole room."
     },
     {
      "t": "Any size, if the window is open",
-     "why": "Size matters, even with fresh air."
+     "why": "Fresh air helps, but the size of the patch still matters."
     }
    ]
   },
@@ -3845,20 +3845,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The ceiling gets a new coat of paint",
-     "why": "Paint hides the message, and the water stays."
+     "why": "Paint only hides the ring. The water will still come in."
     },
     {
      "t": "The room is aired for an hour every day",
-     "why": "That helps with wet air, not with a leak."
+     "why": "Fresh air helps when the air is wet, but it can’t stop a leak."
     },
     {
      "t": "Someone finds and stops the leak",
      "ok": true,
-     "why": "Until then, the stain will come back."
+     "why": "The ring will come back until someone stops the water."
     },
     {
      "t": "The ring is washed off with soap and water",
-     "why": "The next rain would bring it back."
+     "why": "The ring would come back the next time it rains."
     }
    ]
   },
@@ -3870,20 +3870,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "So that the mold grows and is easier to see",
-     "why": "You don’t want it to grow."
+     "why": "You want to get rid of the mold, not help it grow."
     },
     {
      "t": "So that fewer spores fly into the air",
      "ok": true,
-     "why": "Dry brushing sends them all over the room."
+     "why": "If you brush dry mold, its spores fly all over the room."
     },
     {
      "t": "So that the paint comes off with it",
-     "why": "The paint can stay."
+     "why": "You don’t have to take the paint off."
     },
     {
      "t": "So that the wall stays damp until tomorrow",
-     "why": "The wall should be dry as soon as possible."
+     "why": "Dry the wall as soon as you can, because mold needs water."
     }
    ]
   },
@@ -3896,19 +3896,19 @@ ICA.addUnit({
     {
      "t": "Close the windows while the “dry” mode runs",
      "ok": true,
-     "why": "The machine can then take water out of the room’s air."
+     "why": "When the windows are closed, the machine can take water out of the air in the room."
     },
     {
      "t": "Open the windows wide while the “dry” mode runs",
-     "why": "It would try to dry the whole city."
+     "why": "Wet air would keep coming in, and the machine could never get the room dry."
     },
     {
      "t": "Turn the machine off, and keep the windows open day and night",
-     "why": "Wet air from outside would keep coming in."
+     "why": "Wet air from outside would come in all day and all night."
     },
     {
      "t": "Hang wet laundry in front of the machine every evening",
-     "why": "It would have to remove even more water."
+     "why": "The laundry makes the air even wetter, so the machine has more work."
     }
    ]
   },
@@ -3920,20 +3920,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Apartment A, because a spray works faster than cleaning",
-     "why": "It kills the ants you see. More will come for the food."
+     "why": "A spray kills the ants that you can see, but more of them will come for the food."
     },
     {
      "t": "Apartment A, because it repeats the work each day",
-     "why": "The spray doesn’t remove the reason, and people breathe it in."
+     "why": "The food is still there, so the ants will come back. People also breathe in the spray."
     },
     {
      "t": "Neither, because ants can’t be kept out of a home",
-     "why": "Closing gaps and jars makes a big difference."
+     "why": "You can do a lot against ants when you close the gaps and the jars."
     },
     {
      "t": "Apartment B, because the reasons to visit are gone",
      "ok": true,
-     "why": "No food, no water and no way in."
+     "why": "The ants can’t find food or water there, and they can’t get in through the crack."
     }
    ]
   },
@@ -3945,20 +3945,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It clears a clog",
-     "why": "That’s the plunger’s job."
+     "why": "You clear a clog with a plunger."
     },
     {
      "t": "It stops the water",
      "ok": true,
-     "why": "Close it before you repair a tap or a toilet."
+     "why": "Close the valve before you repair a tap or a toilet."
     },
     {
      "t": "It warms the water",
-     "why": "That’s a water heater."
+     "why": "A water heater warms the water."
     },
     {
      "t": "It shows a leak",
-     "why": "It can stop a leak, but it doesn’t find one."
+     "why": "A valve can stop a leak, but it doesn’t show you where the leak is."
     }
    ]
   },
@@ -3970,20 +3970,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "From the kitchen, next to the stove",
-     "why": "That may be the place with the most gas."
+     "why": "There may be more gas in the kitchen than anywhere else."
     },
     {
      "t": "From the bathroom, with the door closed",
-     "why": "You’d still be in the building."
+     "why": "Even behind a closed door, you’d still be in the building."
     },
     {
      "t": "From outside, away from the building",
      "ok": true,
-     "why": "A phone or a switch could make a spark indoors."
+     "why": "Inside, a phone or a switch could make a spark, and the gas could catch fire."
     },
     {
      "t": "From the hallway, after you find the leak",
-     "why": "Never look for the leak yourself."
+     "why": "Never look for the leak yourself. You’d also still be in the building."
     }
    ]
   },
@@ -3996,19 +3996,19 @@ ICA.addUnit({
     {
      "t": "The hole has become too wide",
      "ok": true,
-     "why": "The screw has nothing to hold on to."
+     "why": "The hole is wider than the screw now, so the screw can’t hold on to the wood."
     },
     {
      "t": "The screwdriver is too short",
-     "why": "The length doesn’t matter if the screw turns."
+     "why": "The screwdriver turns the screw, so it’s long enough."
     },
     {
      "t": "The door is too light for the hinge",
-     "why": "A light door is easier to hold."
+     "why": "A light door is easier for the screws to hold."
     },
     {
      "t": "The screw was turned the wrong way",
-     "why": "Then it would come out. This one only spins."
+     "why": "If you turn a screw the wrong way, it comes out. This one only spins."
     }
    ]
   },
@@ -4020,15 +4020,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "Tell the plumber about the cleaner",
-     "why": "That’s important for the plumber’s safety."
+     "why": "It’s important to tell the plumber, because the cleaner could hurt them."
     },
     {
      "t": "Keep children away from the sink",
-     "why": "That’s a good idea."
+     "why": "It’s good to keep children away, because the cleaner is dangerous."
     },
     {
      "t": "Read the instructions on the bottle",
-     "why": "The label says what to do next."
+     "why": "It’s good to read the bottle, because it says what to do next."
     },
     {
      "t": "Use the plunger",
@@ -4045,20 +4045,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Drill one small hole, and look at the dust",
-     "why": "The dust is exactly what you should avoid."
+     "why": "If there’s asbestos in the board, the dust is dangerous. Don’t make any."
     },
     {
      "t": "Ask someone who knows what the board is",
      "ok": true,
-     "why": "Old boards can contain asbestos, and dust is the danger."
+     "why": "Old boards can contain asbestos, and it’s dangerous to breathe in the dust."
     },
     {
      "t": "Sand the board first, so that the wall is flat",
-     "why": "Sanding makes even more dust."
+     "why": "If you sand the board, you make even more dust."
     },
     {
      "t": "Wet the wall, and then drill as fast as you can",
-     "why": "You still don’t know what you’re drilling into."
+     "why": "Even if the wall is wet, you still don’t know what you’re drilling into."
     }
    ]
   },
@@ -4070,20 +4070,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“The kitchen is a disaster again, so please come over as soon as you can!”",
-     "why": "It’s clear that you’re unhappy, but not what’s broken."
+     "why": "The plumber can see that you’re unhappy, but doesn’t know what’s broken."
     },
     {
      "t": "“Something is wet somewhere. I think that it’s been like this for a while.”",
-     "why": "There’s no place, no time and no size."
+     "why": "The message doesn’t say where the water is, since when or how much."
     },
     {
      "t": "“Kitchen tap: one drop per second since Monday. The valve is stiff.”",
      "ok": true,
-     "why": "It says what, where, since when and how bad."
+     "why": "The plumber learns what is wrong, where it is, when it started and how bad it is."
     },
     {
      "t": "“I watched some videos, and I believe the whole building needs new pipes.”",
-     "why": "Say what you see, and let the plumber find the cause."
+     "why": "Tell the plumber what you see. The plumber will find the cause."
     }
    ]
   },
@@ -4095,20 +4095,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A list of furniture with its prices",
-     "why": "That’s a budget."
+     "why": "A list with prices is a budget."
     },
     {
      "t": "A photo of the room from the door",
-     "why": "A photo shows a view, not the sizes."
+     "why": "A photo shows you one view of the room, but not its sizes."
     },
     {
      "t": "A cleaning plan for the floors",
-     "why": "That’s a routine."
+     "why": "A plan for cleaning is a routine."
     },
     {
      "t": "A room seen from above, to scale",
      "ok": true,
-     "why": "Everything has the right size compared with the rest."
+     "why": "On a floor plan, everything has the right size compared with the rest."
     }
    ]
   },
@@ -4121,15 +4121,15 @@ ICA.addUnit({
     {
      "t": "The space it needs to open",
      "ok": true,
-     "why": "A wardrobe there would stop the door."
+     "why": "If you put a wardrobe in this space, the door won’t open."
     },
     {
      "t": "The color of its handle",
-     "why": "It doesn’t change the plan."
+     "why": "The color of the handle doesn’t change where your furniture can go."
     },
     {
      "t": "The side with the lock",
-     "why": "This matters less than the space."
+     "why": "The lock is less important for your plan than the space the door needs."
     },
     {
      "t": "The weight of the wood",
@@ -4145,20 +4145,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1.5 cm",
-     "why": "That’s the number of meters. Multiply it by 2."
+     "why": "The desk is 1.5 meters wide. Multiply this by 2 to get the size on paper."
     },
     {
      "t": "7.5 cm",
-     "why": "That would be a desk of almost 4 meters."
+     "why": "A paper desk of 7.5 cm would be almost 4 meters wide in the real room."
     },
     {
      "t": "3 cm",
      "ok": true,
-     "why": "150 cm is 1.5 meters, and 1.5 × 2 = 3."
+     "why": "150 cm is 1.5 meters. Each meter is 2 cm on paper, so 1.5 × 2 = 3 cm."
     },
     {
      "t": "2 cm",
-     "why": "That’s a desk of just 1 meter."
+     "why": "A paper desk of 2 cm is just 1 meter wide in the real room."
     }
    ]
   },
@@ -4170,12 +4170,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "The desk is too wide to fit under the window",
-     "why": "It would fit. The light is the reason."
+     "why": "The desk would fit there. It stands sideways because of the light."
     },
     {
      "t": "The light comes from the side, not into the eyes",
      "ok": true,
-     "why": "It also keeps the sun from shining straight onto the screen."
+     "why": "Light from the side is easier on your eyes, and the sun doesn’t shine straight onto the screen."
     },
     {
      "t": "The person can hide the desk behind the bed",
@@ -4183,7 +4183,7 @@ ICA.addUnit({
     },
     {
      "t": "The desk keeps the window from being opened",
-     "why": "The window must stay easy to open."
+     "why": "The desk shouldn’t block the window, because it must stay easy to open."
     }
    ]
   },
@@ -4196,19 +4196,19 @@ ICA.addUnit({
     {
      "t": "80 cm",
      "ok": true,
-     "why": "200 − 90 − 30 = 80."
+     "why": "Take the bed and the shelf away from the width of the room: 200 − 90 − 30 = 80 cm."
     },
     {
      "t": "110 cm",
-     "why": "You forgot the shelf."
+     "why": "You took away the bed, but you forgot the shelf."
     },
     {
      "t": "170 cm",
-     "why": "You forgot the bed."
+     "why": "You took away the shelf, but you forgot the bed."
     },
     {
      "t": "60 cm",
-     "why": "You took away too much. Try 200 − 120."
+     "why": "You took away too much. The bed and the shelf together are 120 cm, so try 200 − 120."
     }
    ]
   },
@@ -4220,11 +4220,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Force yourself to use it, because the plan was right",
-     "why": "The plan serves you, not the other way around."
+     "why": "The plan should help you. If it doesn’t work in the real room, change it."
     },
     {
      "t": "Move all of the furniture back on the same evening",
-     "why": "The other changes may be good. Keep what works."
+     "why": "Some of the other changes may be good, so keep the ones that work."
     },
     {
      "t": "Buy a better desk, so that you’ll want to work there",
@@ -4233,7 +4233,7 @@ ICA.addUnit({
     {
      "t": "Find out why, and change one thing",
      "ok": true,
-     "why": "Maybe there’s noise, glare or no socket. The room is giving you information."
+     "why": "Maybe it’s noisy there, the light is too strong or there’s no socket. When you know the reason, you can change it."
     }
    ]
   }

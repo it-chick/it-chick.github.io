@@ -234,11 +234,11 @@ ICA.addUnit({
           q:"Type the missing words: 「[健康]{けんこう}（　）、毎朝三十分歩いています。」 (“I walk for thirty minutes every morning for my health.”) Type it in hiragana (romaji works too: it turns into kana as you type).",
           answer:"のために",
           wrongs:[
-            {v:"ために", why:"After a noun, ために needs の: [健康]{けんこう}のために."},
-            {v:"のように", why:"Noun + のように means “like”: “like health”. For a purpose after a noun, use のために."},
-            {v:"ように", why:"ように doesn’t follow a noun to mean “for”. A noun takes のために."}
+            {v:"ために", why:"You need の between a noun and ために: [健康]{けんこう}のために."},
+            {v:"のように", why:"A noun with のように means “like”, so you’d be saying “like health”. For a purpose after a noun, use のために."},
+            {v:"ように", why:"You can’t put ように after a noun to mean “for”. A noun takes のために."}
           ],
-          why:"Noun + のために gives a purpose: [健康]{けんこう}のために, “for my health”.",
+          why:"To give a purpose with a noun, you add のために: [健康]{けんこう}のために, “for my health”.",
           hint:"[健康]{けんこう} is a noun. What does a noun need before ために?",
           book:"Write the missing words: 健康（けんこう）（　）、毎朝三十分歩いています。(I walk for thirty minutes every morning for my health.)"
         },
@@ -251,16 +251,16 @@ ICA.addUnit({
             {
               t:"ように",
               ok:true,
-              why:"見える (be visible) is not something the people at the back do on purpose; it happens if the writing is big enough. And the subjects differ: they see, she writes."
+              why:"The people at the back don’t choose to see (見える, be visible). It happens if the writing is big enough. The subjects are different too: they see, and Cheska writes."
             },
             {
               t:"ために",
-              why:"ために needs an action the subject chooses, done by the same person in both halves. 見える happens to the people at the back, so ように fits."
+              why:"With ために, one person chooses the action and does both halves of the sentence. 見える happens to the people at the back, so ように fits."
             },
-            {t:"のために", why:"のために follows a noun ([健康]{けんこう}のために). After a verb, の is not used, and the meaning here needs ように anyway."},
+            {t:"のために", why:"のために goes after a noun ([健康]{けんこう}のために). After a verb you don’t use の, and the meaning here needs ように anyway."},
             {
               t:"ようになる",
-              why:"～ようになる describes a change over time and ends a clause or sentence. Here the first half is the purpose of writing big: ように."
+              why:"～ようになる describes a change over time, and it ends a clause or sentence. Here the first half is Cheska’s purpose for writing big, so you need ように."
             }
           ]
         },
@@ -274,11 +274,11 @@ ICA.addUnit({
           hint:"The ない-form of する is しない.",
           hint2:"[寝坊]{ねぼう} + しない + ように.",
           wrongs:[
-            {v:"ねぼうするないように", why:"ない replaces する: [寝坊]{ねぼう}しない. Then add ように."},
-            {v:"ねぼうしないために", why:"You may meet ～ないために in writing, but oversleeping isn’t something you choose, and the safe, natural choice for “so that I don’t” is ～ないように: [寝坊]{ねぼう}しないように."},
-            {v:"ねぼうしないで", why:"～ないで means “without doing” or starts a request. “So that I don’t” is ～ないように."}
+            {v:"ねぼうするないように", why:"You need the ない-form of する, which is しない: [寝坊]{ねぼう}しない. Then add ように."},
+            {v:"ねぼうしないために", why:"You may see ～ないために in writing, but you don’t choose to oversleep. The safe, natural way to say “so that I don’t” is ～ないように: [寝坊]{ねぼう}しないように."},
+            {v:"ねぼうしないで", why:"～ないで means “without doing”, or it starts a request. For “so that I don’t”, use ～ないように."}
           ],
-          why:"[寝坊]{ねぼう}する → [寝坊]{ねぼう}しない → [寝坊]{ねぼう}しないように: “so that I don’t oversleep, I’ll set two alarm clocks.”",
+          why:"First make the ない-form, [寝坊]{ねぼう}しない, and then add ように: [寝坊]{ねぼう}しないように, “so that I don’t oversleep”. The whole sentence means “So that I don’t oversleep, I’ll set two alarm clocks.”",
           book:"Write the ない-form + ように of 寝坊（ねぼう）する (oversleep): 明日は（　）、目覚まし時計を二つかけます。"
         },
         {
@@ -288,12 +288,12 @@ ICA.addUnit({
           q:"Choose the word for each gap, using the two-question test.",
           buckets:["ために", "ように"],
           items:[
-            {t:"家を買う（　）、お金を[貯]{た}めています。", b:0, why:"買う is an action you choose, and the same person saves and buys: ために."},
-            {t:"[留学]{りゅうがく}する（　）、アルバイトをしています。", b:0, why:"Studying abroad is a goal the speaker acts on, and the same person does both: ために."},
-            {t:"[健康]{けんこう}の（　）、毎朝歩いています。", b:0, why:"After noun + の, only ために works: [健康]{けんこう}のために (for my health)."},
-            {t:"子どもが[一人]{ひとり}で読める（　）、ひらがなで書きました。", b:1, why:"読める is a potential form, and the child reads while the adult writes: ように."},
-            {t:"道が分かる（　）、地図を送ります。", b:1, why:"分かる (understand, know) happens to you; you can’t choose to understand: ように."},
-            {t:"電車に[間]{ま}に[合]{あ}う（　）、タクシーに[乗]{の}りました。", b:1, why:"[間]{ま}に[合]{あ}う (be in time) is a result, not an action: ように."}
+            {t:"家を買う（　）、お金を[貯]{た}めています。", b:0, why:"You choose to buy a house, and the same person saves the money and buys it, so ために fits."},
+            {t:"[留学]{りゅうがく}する（　）、アルバイトをしています。", b:0, why:"Studying abroad is a goal that the speaker works for. The same person does both things, so it’s ために."},
+            {t:"[健康]{けんこう}の（　）、毎朝歩いています。", b:0, why:"After a noun and の, only ために works: [健康]{けんこう}のために (for my health)."},
+            {t:"子どもが[一人]{ひとり}で読める（　）、ひらがなで書きました。", b:1, why:"読める is a potential form. Also, the child reads but the adult writes, so you need ように."},
+            {t:"道が分かる（　）、地図を送ります。", b:1, why:"You can’t choose to understand something. 分かる (understand, know) happens to you, so it takes ように."},
+            {t:"電車に[間]{ま}に[合]{あ}う（　）、タクシーに[乗]{の}りました。", b:1, why:"[間]{ま}に[合]{あ}う (be in time) is a result, not something that you do, so it takes ように."}
           ]
         },
         {
@@ -304,10 +304,10 @@ ICA.addUnit({
           q:"Yến wrote a notice for the house so that Sōta can read it too. Type the missing word: 「そうたくんにも読める（　）、ひらがなで書きました。」",
           answer:"ように",
           wrongs:[
-            {v:"ために", why:"読める is a potential form: a state, not an action anyone chooses. A result you hope for takes ように."},
-            {v:"ことに", why:"ことに belongs to ～ことにする (decide), which comes in Lesson 3. “So that” is ように."}
+            {v:"ために", why:"読める is a potential form, so it describes a state and not an action that someone chooses. When you hope for a result, use ように."},
+            {v:"ことに", why:"ことに is part of ～ことにする (decide), which comes in Lesson 3. For “so that”, use ように."}
           ],
-          why:"The first half is a result Yến hopes for (Sōta being able to read it), and the second half is what she does to help it happen, so ように. Potential forms like 読める take ように.",
+          why:"Yến hopes that Sōta can read the notice, and she writes in hiragana to help with that, so it’s ように. Potential forms like 読める take ように.",
           hint:"Is 読める an action someone chooses, or something they are able to do?",
           book:"Write the missing word: そうたくんにも読める（　）、ひらがなで書きました。(Yến wrote a notice so that Sōta can read it too.)"
         },
@@ -318,10 +318,10 @@ ICA.addUnit({
           say:"電車に間に合うように、早く家を出ました。",
           q:"Listen. Why did the speaker leave home early?",
           options:[
-            {t:"To be in time for the train", ok:true, why:"[間]{ま}に[合]{あ}うように: “so that I would be in time”. Being in time is a result, so ように."},
-            {t:"Because the train had already left", why:"Nothing in the sentence says the train left. ように gives a hoped-for result: being in time."},
-            {t:"To meet someone at the station", why:"No one else is mentioned. The aim is [間]{ま}に[合]{あ}う, to be in time for the train."},
-            {t:"Because the trains were delayed", why:"That would be a cause, such as [遅]{おく}れているので. ように gives a purpose."}
+            {t:"To be in time for the train", ok:true, why:"[間]{ま}に[合]{あ}うように means “so that I would be in time”. Being in time is a result, so the speaker uses ように."},
+            {t:"Because the train had already left", why:"The speaker doesn’t say that the train left. ように shows a result that they hoped for: being in time."},
+            {t:"To meet someone at the station", why:"The speaker doesn’t mention anyone else. They wanted to be in time for the train ([間]{ま}に[合]{あ}う)."},
+            {t:"Because the trains were delayed", why:"For a cause, the speaker would say something like [遅]{おく}れているので. ように gives a purpose."}
           ],
           why:"You heard: [電車]{でんしゃ}に[間]{ま}に[合]{あ}うように、[早]{はや}く[家]{いえ}を[出]{で}ました。 (I left home early so that I would be in time for the train.)",
           book:"In the app you hear: 電車に間に合うように、早く家を出ました。(でんしゃにまにあうように、はやくいえをでました。) Why did the speaker leave home early?"
@@ -336,13 +336,13 @@ ICA.addUnit({
             {
               t:"To get into a university in Japan",
               ok:true,
-              why:"[入]{はい}るために: the goal is entering a Japanese university, and studying every day is the action."
+              why:"[入]{はい}るために tells you the goal, which is getting into a Japanese university. The speaker studies every day to reach it."
             },
-            {t:"To teach at a university in Japan", why:"[入]{はい}る means “enter, get into”, not “teach”."},
+            {t:"To teach at a university in Japan", why:"[入]{はい}る means “enter” or “get into”, not “teach”."},
             {t:"To study less every day", why:"The speaker studies every day (毎日勉強しています) in order to reach the goal."},
             {
               t:"To help a friend get into university",
-              why:"The same person does both halves with ために: the speaker studies, and the speaker wants to get in."
+              why:"With ために, the same person does both halves: the speaker studies, and the speaker wants to get in."
             }
           ],
           why:"You heard: [日本]{にほん}の[大学]{だいがく}に[入]{はい}るために、[毎日]{まいにち}[勉強]{べんきょう}しています。 (I study every day in order to get into a university in Japan.)",
@@ -571,11 +571,11 @@ ICA.addUnit({
             {
               t:"To make sure to come by eight tomorrow",
               ok:true,
-              why:"～ようにしてください is a polite “please make sure”: [来]{く}るようにしてください, “make sure you come”, by eight."
+              why:"～ようにしてください is a polite way to say “please make sure”. [来]{く}るようにしてください means “make sure you come”, by eight."
             },
-            {t:"Not to come before eight tomorrow", why:"There is no negative in the sentence: [来]{く}るように, not [来]{こ}ないように."},
-            {t:"To come at eight every day from tomorrow", why:"までに means “by (a deadline)”, and the sentence is about tomorrow only."},
-            {t:"Whether the listener can come at eight", why:"This is not a question. ～てください asks the listener to do something."}
+            {t:"Not to come before eight tomorrow", why:"The sentence has no negative in it. You heard [来]{く}るように, not [来]{こ}ないように."},
+            {t:"To come at eight every day from tomorrow", why:"までに means “by (a deadline)”, and the speaker is only talking about tomorrow."},
+            {t:"Whether the listener can come at eight", why:"The speaker isn’t asking a question. With ～てください, they ask the listener to do something."}
           ],
           why:"You heard: [明日]{あした}は[八時]{はちじ}までに[来]{く}るようにしてください。 (Please make sure you come by eight tomorrow.)",
           book:"In the app you hear: 明日は八時までに来るようにしてください。(あしたははちじまでにくるようにしてください。) What is the speaker asking?"
@@ -586,11 +586,11 @@ ICA.addUnit({
           type:"order",
           q:"Build the polite instruction “Please make sure you don’t forget your passport” from [忘]{わす}れる. Put the steps in order.",
           items:[
-            {t:"Start with the verb: パスポートを[忘]{わす}れる.", why:"First the plain verb and its object."},
-            {t:"Make the ない-form: [忘]{わす}れない.", why:"“Don’t forget” needs the negative, and ichidan [忘]{わす}れる drops る and adds ない."},
-            {t:"Add ように: [忘]{わす}れないように.", why:"ない-forms take ように, “so that… not”."},
-            {t:"Add して: [忘]{わす}れないようにして.", why:"ようにする in the て-form, ready for a request."},
-            {t:"Add ください: パスポートを[忘]{わす}れないようにしてください。", why:"Last, ください makes it a polite instruction."}
+            {t:"Start with the verb: パスポートを[忘]{わす}れる.", why:"You start with the plain verb and its object."},
+            {t:"Make the ない-form: [忘]{わす}れない.", why:"“Don’t forget” needs the negative. [忘]{わす}れる is an ichidan verb, so it drops る and adds ない."},
+            {t:"Add ように: [忘]{わす}れないように.", why:"To say “so that… not”, you add ように to the ない-form."},
+            {t:"Add して: [忘]{わす}れないようにして.", why:"Now you put ようにする into the て-form, so that you can make a request with it."},
+            {t:"Add ください: パスポートを[忘]{わす}れないようにしてください。", why:"At the end you add ください, and that makes it a polite instruction."}
           ]
         },
         {
@@ -599,13 +599,13 @@ ICA.addUnit({
           type:"mcq",
           q:"When Cheska arrived in Japan, she couldn’t read a newspaper. Now, a year later, she can. How does she say this?",
           options:[
-            {t:"新聞が読めるようになりました。", ok:true, why:"Potential form + ようになりました describes a change in ability: “I’ve become able to read newspapers.”"},
+            {t:"新聞が読めるようになりました。", ok:true, why:"You use the potential form with ようになりました when someone’s ability has changed: “I’ve become able to read newspapers.”"},
             {
               t:"新聞が読めるようにしました。",
-              why:"～ようにする means making an effort or arranging things so that something is possible. It doesn’t describe a change that came about over a year."
+              why:"With ～ようにする, you make an effort or arrange things so that something is possible. It doesn’t describe a change that came about over a year."
             },
-            {t:"新聞が読めるようにしています。", why:"～ようにしている is an effort you keep up: “I make sure I can read newspapers.” Cheska is describing a change."},
-            {t:"新聞が読めるになりました。", why:"A verb can’t go straight before になる. It needs よう: 読めるようになりました."}
+            {t:"新聞が読めるようにしています。", why:"～ようにしている is for an effort that you keep up: “I make sure I can read newspapers.” Cheska is describing a change."},
+            {t:"新聞が読めるになりました。", why:"You can’t put a verb straight before になる. It needs よう: 読めるようになりました."}
           ]
         },
         {
@@ -616,11 +616,11 @@ ICA.addUnit({
           q:"Three months ago Rodrigo couldn’t swim. He practiced, and now he can. Type the ending that describes the change: 「三か月[練習]{れんしゅう}して、[泳]{およ}げる（　）。」",
           answer:["ようになりました", "ようになった"],
           wrongs:[
-            {v:"ようにしました", why:"～ようにする is a deliberate effort (“I made a point of…”). Being able to swim is a change that came about: ～ようになる."},
-            {v:"になりました", why:"A verb needs よう before になる: [泳]{およ}げるようになりました. Plain になる follows nouns and な-adjectives."},
+            {v:"ようにしました", why:"～ようにする is a deliberate effort (“I made a point of…”). Rodrigo’s new ability is a change that came about, so use ～ようになる."},
+            {v:"になりました", why:"You need よう between a verb and になる: [泳]{およ}げるようになりました. Only nouns and な-adjectives go straight before になる."},
             {v:"ことになりました", why:"～ことになる reports a decision or an arrangement (Lesson 3 of this unit), not a new ability."}
           ],
-          why:"Potential form + ようになる describes a new ability: [泳]{およ}げるようになりました, “now I can swim”.",
+          why:"For a new ability, use the potential form with ようになる: [泳]{およ}げるようになりました, “now I can swim”.",
           book:"Write the ending that describes the change: 三か月練習して、泳（およ）げる（　）。(Three months ago Rodrigo couldn’t swim. He practiced, and now he can.)",
           hint:"Is this an effort he keeps up, or a change that came about?"
         },
@@ -630,10 +630,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Rodrigo moved into a shared house with a big kitchen. He didn’t plan it, but now he cooks every day. Which sentence describes this change?",
           options:[
-            {t:"毎日料理するようになりました。", ok:true, why:"～ようになる describes a new habit that came about, without stressing a decision or an effort."},
+            {t:"毎日料理するようになりました。", ok:true, why:"With ～ようになる, you say that a new habit came about. You don’t stress a decision or an effort."},
             {t:"毎日料理するようにしました。", why:"～ようにする stresses a deliberate effort: “I made a point of cooking”. Rodrigo didn’t plan it, so ～ようになる fits."},
-            {t:"毎日料理するようにしてください。", why:"This is an instruction to someone else: “Please make sure you cook every day.”"},
-            {t:"毎日料理しなくなりました。", why:"～なくなる says a habit has stopped. Rodrigo has started cooking, the opposite."}
+            {t:"毎日料理するようにしてください。", why:"Rodrigo would be giving someone else an instruction: “Please make sure you cook every day.”"},
+            {t:"毎日料理しなくなりました。", why:"～なくなる says that a habit has stopped. Rodrigo has started to cook, so it’s the opposite."}
           ]
         },
         {
@@ -645,11 +645,11 @@ ICA.addUnit({
           answer:["ようにしています", "ようにしている"],
           hint:"A habit you keep up on purpose: ように + する, in the ～ている form.",
           wrongs:[
-            {v:"ようになりました", why:"～ようになる reports a change that came about. Mariya’s habit is her own effort: ～ようにしています."},
-            {v:"ようにしてください", why:"～ようにしてください asks someone else to make sure. Mariya is talking about her own habit."},
-            {v:"ためにしています", why:"ために needs a second half (the action you take). A habit you keep up is ～ようにしている."}
+            {v:"ようになりました", why:"～ようになる reports a change that came about. Mariya keeps up her habit with her own effort, so it’s ～ようにしています."},
+            {v:"ようにしてください", why:"With ～ようにしてください, you ask someone else to make sure of something. Mariya is talking about her own habit."},
+            {v:"ためにしています", why:"After ために, you need a second half that says what you do. For a habit that you keep up, use ～ようにしている."}
           ],
-          why:"～ようにしている is an effort you keep up: 聞くようにしています, “I make a point of listening”.",
+          why:"You use ～ようにしている for an effort that you keep up: 聞くようにしています, “I make a point of listening”.",
           book:"Write the ending: 毎日、英語のニュースを聞く（　）。(I make a point of listening to the news in English every day.)"
         },
         {
@@ -661,11 +661,11 @@ ICA.addUnit({
           answer:["なくなりました", "なくなった"],
           hint:"“Stopped” is the ない-form with くなる: しない → しなく + なる.",
           wrongs:[
-            {v:"ないようにしています", why:"This is a deliberate effort: “I try not to play”. Kaito didn’t decide it; it just happened."},
-            {v:"ないになりました", why:"ない works like an い-adjective: drop い and add くなる: しなくなりました."},
-            {v:"なくにしました", why:"Use なる for a change: しなくなりました."}
+            {v:"ないようにしています", why:"This would be a deliberate effort: “I try not to play”. Kaito didn’t decide to stop. It just happened."},
+            {v:"ないになりました", why:"ない works like an い-adjective, so you drop the い and add くなる: しなくなりました."},
+            {v:"なくにしました", why:"For a change like this you need なる, not する: しなくなりました."}
           ],
-          why:"～なくなる is the everyday way to say a habit has stopped: ゲームをしなくなりました.",
+          why:"In everyday Japanese, you use ～なくなる to say that a habit has stopped: ゲームをしなくなりました.",
           book:"Write the ending: 最近、ゲームをし（　）。(Recently I’ve stopped playing games.)"
         },
         {
@@ -675,10 +675,10 @@ ICA.addUnit({
           say:"最近、日本語の新聞が読めるようになりました。",
           q:"Listen. What has changed for the speaker?",
           options:[
-            {t:"They can now read Japanese newspapers.", ok:true, why:"読めるようになりました: potential form + ようになる, “I’ve become able to read”."},
-            {t:"They have started delivering newspapers.", why:"読める is “can read”, not “deliver”."},
-            {t:"They make a point of reading the paper.", why:"An effort would be 読むようにしています. You heard ようになりました: a change."},
-            {t:"They have stopped reading newspapers.", why:"Stopping would be 読まなくなりました. You heard 読めるようになりました."}
+            {t:"They can now read Japanese newspapers.", ok:true, why:"読めるようになりました has the potential form and ようになる, so it means “I’ve become able to read”."},
+            {t:"They have started delivering newspapers.", why:"読める means “can read”, not “deliver”."},
+            {t:"They make a point of reading the paper.", why:"For an effort, the speaker would say 読むようにしています. You heard ようになりました, which reports a change."},
+            {t:"They have stopped reading newspapers.", why:"If the speaker had stopped, they’d say 読まなくなりました. You heard 読めるようになりました."}
           ],
           why:"You heard: [最近]{さいきん}、[日本語]{にほんご}の[新聞]{しんぶん}が[読]{よ}めるようになりました。 (Recently I’ve become able to read Japanese newspapers.)",
           book:"In the app you hear: 最近、日本語の新聞が読めるようになりました。(さいきん、にほんごのしんぶんがよめるようになりました。) What has changed for the speaker?"
@@ -689,11 +689,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with its meaning.",
           pairs:[
-            ["[野菜]{やさい}を食べるようにしています。", "I make a point of eating vegetables.", "～ようにしている: an effort you keep up."],
-            ["[野菜]{やさい}が食べられるようになりました。", "I’ve become able to eat vegetables.", "Potential + ようになる: “become able to”."],
-            ["[野菜]{やさい}を食べるようになりました。", "I’ve started eating vegetables.", "Ordinary verb + ようになる: a new habit."],
-            ["[野菜]{やさい}を食べるように言われました。", "I was told to eat vegetables.", "～ように言う reports an instruction; here in the passive, “I was told”."],
-            ["[野菜]{やさい}を食べなくなりました。", "I’ve stopped eating vegetables.", "～なくなる: a habit has stopped."]
+            ["[野菜]{やさい}を食べるようにしています。", "I make a point of eating vegetables.", "You use ～ようにしている for an effort that you keep up."],
+            ["[野菜]{やさい}が食べられるようになりました。", "I’ve become able to eat vegetables.", "The potential form with ようになる means “become able to”."],
+            ["[野菜]{やさい}を食べるようになりました。", "I’ve started eating vegetables.", "When you use an ordinary verb with ようになる, you talk about a new habit."],
+            ["[野菜]{やさい}を食べるように言われました。", "I was told to eat vegetables.", "You use ～ように言う to report an instruction. Here it’s in the passive: “I was told”."],
+            ["[野菜]{やさい}を食べなくなりました。", "I’ve stopped eating vegetables.", "～なくなる tells you that a habit has stopped."]
           ]
         },
         {
@@ -704,15 +704,15 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "去年から、[健康]{けんこう}の",
-            {t:"ように", flag:true, why:"After a noun + の, “for” is のために: [健康]{けんこう}のために. Noun + のように means “like”."},
+            {t:"ように", flag:true, why:"After a noun, “for” is のために: [健康]{けんこう}のために. A noun with のように means “like”."},
             "、毎朝走る",
-            {t:"ようにしています", flag:false, why:"Fine: ～ようにしている describes a habit he keeps up on purpose."},
+            {t:"ようにしています", flag:false, why:"This part is right. Rodrigo keeps up this habit on purpose, so ～ようにしている fits."},
             "。[最初]{さいしょ}は五分しか走れませんでしたが、今は三十分走れる",
-            {t:"ようになりました", flag:false, why:"Fine: potential + ようになりました, a change in ability."},
+            {t:"ようになりました", flag:false, why:"There’s no mistake here. The potential form with ようになりました describes a change in ability."},
             "。来年はマラソンに出る",
-            {t:"ために", flag:false, why:"Fine: entering a marathon is a goal he acts on, and he is the subject of both halves."},
+            {t:"ために", flag:false, why:"Rodrigo got this right. Entering a marathon is a goal that he works for, and he’s the subject of both halves."},
             "、[週末]{しゅうまつ}も[練習]{れんしゅう}しています。夜は車からよく見える",
-            {t:"ために", flag:true, why:"見える (be visible) is not an action he does; drivers see him if his clothes are bright. Use ように: よく見えるように."},
+            {t:"ために", flag:true, why:"見える (be visible) isn’t something that Rodrigo does. Drivers see him if his clothes are bright. Use ように: よく見えるように."},
             "、明るい色の服を着ています。"
           ]
         }
@@ -933,13 +933,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Aoi has made up her own mind to start running every morning. She tells a friend about her new resolution: 「[明日]{あした}から毎朝走る（　）。」",
           options:[
-            {t:"ことにしました", ok:true, why:"～ことにしました reports a decision Aoi made herself."},
+            {t:"ことにしました", ok:true, why:"Aoi made this decision herself, and that’s what you say with ～ことにしました."},
             {
               t:"ことになりました",
-              why:"～ことになりました presents the decision as coming from outside (a coach, a doctor, circumstances). For a personal resolution, use ～ことにしました."
+              why:"With ～ことになりました, the decision seems to come from outside (a coach, a doctor, circumstances). When you decide something for yourself, use ～ことにしました."
             },
-            {t:"ようになりました", why:"～ようになりました reports a change that came about. Aoi is announcing a decision she has just made."},
-            {t:"ようにしています", why:"～ようにしています is an effort she already keeps up. She is starting tomorrow, so this is a new decision: ことにしました."}
+            {t:"ようになりました", why:"You use ～ようになりました for a change that came about. Aoi is telling her friend about a decision that she has just made."},
+            {t:"ようにしています", why:"You use ～ようにしています for an effort that you already keep up. Aoi starts tomorrow, so this is a new decision: ことにしました."}
           ]
         },
         {
@@ -950,12 +950,12 @@ ICA.addUnit({
           q:"Kaito has made up his own mind: no more energy drinks on night shifts. He tells his friends: 「もうエナジードリンクは飲まない（　）。」 Type the ending.",
           answer:["ことにした", "ことにしました"],
           wrongs:[
-            {v:"ことになった", why:"～ことになる presents a decision as made by others or by circumstances. Kaito decided this himself: ～ことにした."},
-            {v:"ことになりました", why:"～ことになりました presents a decision as made for Kaito, by others or by circumstances. Kaito made up his own mind, so ～ことにしました. (People do use ことになりました for their own news to sound modest, but not for a personal choice like this one.)"},
-            {v:"ことをした", why:"The pattern is ことにする, with に."},
-            {v:"ことをしました", why:"The pattern is ことにする, with に: ことにしました."}
+            {v:"ことになった", why:"With ～ことになる, other people or circumstances seem to have made the decision. Kaito decided this himself, so it’s ～ことにした."},
+            {v:"ことになりました", why:"With ～ことになりました, other people or circumstances seem to have decided for Kaito. He made up his own mind, so it’s ～ことにしました. (People do use ことになりました for their own news to sound modest, but not for a personal choice like this one.)"},
+            {v:"ことをした", why:"The particle in this pattern is に: ことにする."},
+            {v:"ことをしました", why:"The particle in this pattern is に, so ことにする becomes ことにしました."}
           ],
-          why:"～ことにした reports a decision the speaker made. With the ない-form before こと, it is a decision not to do something: “I’ve decided not to drink them anymore.”",
+          why:"With ～ことにした, Kaito says that he made the decision. The ない-form before こと shows that he decided not to do something: “I’ve decided not to drink them anymore.”",
           book:"Write the ending: もうエナジードリンクは飲まない（　）。(Kaito has made up his own mind: no more energy drinks on night shifts.)",
           hint:"Who made the decision?"
         },
@@ -967,10 +967,10 @@ ICA.addUnit({
           q:"Toby’s professor has arranged for him to give a talk at a conference in Tokyo. Toby didn’t ask for it. Type the ending: 「来月、東京の[学会]{がっかい}で[発表]{はっぴょう}する（　）。」",
           answer:["ことになりました", "ことになった"],
           wrongs:[
-            {v:"ことにしました", why:"～ことにする means Toby decided it himself. The talk was arranged for him, so ～ことになりました."},
-            {v:"ようになりました", why:"～ようになる describes a change in ability or habit (Lesson 2), not an arrangement."}
+            {v:"ことにしました", why:"～ことにする would mean that Toby decided this himself. His professor arranged the talk for him, so it’s ～ことになりました."},
+            {v:"ようになりました", why:"～ようになる describes a change in ability or habit (Lesson 2). An arrangement like this one needs a different ending."}
           ],
-          why:"～ことになる presents a decision as something that came about, here arranged by Toby’s professor. It also sounds modest, as if he isn’t boasting.",
+          why:"With ～ことになる, you talk about a decision as something that came about. Here Toby’s professor arranged it. It also sounds modest, as if Toby isn’t boasting.",
           hint:"Who arranged the talk: Toby, or someone else?",
           book:"Write the ending: 来月、東京の学会（がっかい）で発表（はっぴょう）する（　）。(Toby’s professor has arranged for him to give a talk at a conference in Tokyo.)"
         },
@@ -984,11 +984,11 @@ ICA.addUnit({
             {
               t:"The organizers, because of the rain",
               ok:true,
-              why:"～ことになりました presents the decision as coming from outside: here the organizers, because of the rain."
+              why:"With ～ことになりました, the decision seems to come from outside. Here it probably came from the organizers, because of the rain."
             },
-            {t:"The speaker, on their own", why:"The speaker’s own choice would usually be ～ことにしました. You heard ことになりました."},
-            {t:"Nobody: the match will go ahead today", why:"The match is moving to next week (来週にする)."},
-            {t:"The listener", why:"Nothing suggests the listener decided. ～ことになりました reports an outside decision."}
+            {t:"The speaker, on their own", why:"If the speaker had chosen this, you’d usually hear ～ことにしました. You heard ことになりました."},
+            {t:"Nobody: the match will go ahead today", why:"The match won’t happen today, because it’s moving to next week (来週にする)."},
+            {t:"The listener", why:"The sentence doesn’t suggest that the listener decided. ～ことになりました reports a decision from outside."}
           ],
           why:"You heard: [雨]{あめ}なので、[試合]{しあい}は[来週]{らいしゅう}にすることになりました。 (Because of the rain, it’s been decided to move the match to next week.)",
           book:"In the app you hear: 雨なので、試合は来週にすることになりました。(あめなので、しあいはらいしゅうにすることになりました。) Who most likely decided to move the match?"
@@ -1000,12 +1000,12 @@ ICA.addUnit({
           q:"Sort by the ending that fits. Who decided, and is it one decision or a rule that holds?",
           buckets:["～ことにした", "～ことになった", "～ことにしている", "～ことになっている"],
           items:[
-            {t:"もうお[菓子]{かし}は食べない（　）。 (my own choice)", b:0, why:"One decision by the speaker: ことにした."},
-            {t:"来年、[留学]{りゅうがく}する（　）。 (I chose it)", b:0, why:"The speaker decided: ことにした."},
-            {t:"[大阪]{おおさか}に[転勤]{てんきん}する（　）。 (my company decided)", b:1, why:"Decided by the company: ことになった."},
-            {t:"[試合]{しあい}は中止する（　）。 (the organizers decided)", b:1, why:"Decided by other people because of circumstances: ことになった."},
-            {t:"夜はメールを見ない（　）。 (my own rule)", b:2, why:"A personal rule that holds over time: ことにしている."},
-            {t:"ここでは[靴]{くつ}を[脱]{ぬ}ぐ（　）。 (the office rule)", b:3, why:"An official rule: ことになっている."}
+            {t:"もうお[菓子]{かし}は食べない（　）。 (my own choice)", b:0, why:"The speaker makes one decision here, so it’s ことにした."},
+            {t:"来年、[留学]{りゅうがく}する（　）。 (I chose it)", b:0, why:"The speaker chose to study abroad, so you need ことにした."},
+            {t:"[大阪]{おおさか}に[転勤]{てんきん}する（　）。 (my company decided)", b:1, why:"The company made this decision for the speaker, so it’s ことになった."},
+            {t:"[試合]{しあい}は中止する（　）。 (the organizers decided)", b:1, why:"Other people decided this because of the circumstances, so you use ことになった."},
+            {t:"夜はメールを見ない（　）。 (my own rule)", b:2, why:"This is the speaker’s own rule, and it holds over time, so it’s ことにしている."},
+            {t:"ここでは[靴]{くつ}を[脱]{ぬ}ぐ（　）。 (the office rule)", b:3, why:"The office has an official rule about shoes, so you need ことになっている."}
           ]
         },
         {
@@ -1017,11 +1017,11 @@ ICA.addUnit({
           answer:["ことになっています", "ことになっている"],
           hint:"A rule made by others, which holds over time: なる + ている.",
           wrongs:[
-            {v:"ことにしています", why:"～ことにしている is your own personal rule. A dorm rule made by others is ～ことになっている."},
-            {v:"ことになりました", why:"～ことになりました reports one decision that was just made. A rule that holds is ～ことになっています."},
-            {v:"ようになっています", why:"～ようになっている describes how something works or a change that came about. A rule is ～ことになっている."}
+            {v:"ことにしています", why:"～ことにしている is for your own personal rule. Other people made this dorm rule, so it’s ～ことになっている."},
+            {v:"ことになりました", why:"～ことになりました reports one decision that has just been made. For a rule that holds, use ～ことになっています."},
+            {v:"ようになっています", why:"～ようになっている describes how something works, or a change that came about. For a rule, use ～ことになっている."}
           ],
-          why:"～ことになっている explains a rule or arrangement without naming who made it: ごみは月曜日に出すことになっています.",
+          why:"You can explain a rule or an arrangement with ～ことになっている, and you don’t have to say who made it: ごみは月曜日に出すことになっています.",
           book:"Write the ending: この寮（りょう）では、ごみは月曜日に出す（　）。(In this dorm, garbage is supposed to go out on Mondays.)"
         },
         {
@@ -1031,10 +1031,10 @@ ICA.addUnit({
           say:"寝る前は、スマホを見ないことにしています。",
           q:"Listen. What is the speaker telling you about?",
           options:[
-            {t:"A rule they set for themselves", ok:true, why:"～ことにしています is a personal rule: “I make it a rule not to look at my phone before bed.”"},
-            {t:"A rule their family made", why:"A rule made by others would be ～ことになっています. You heard ことにしています."},
-            {t:"Something they decided just now", why:"A decision made now would be ～ことにします. ～ことにしている is a rule that holds."},
-            {t:"A habit they have stopped", why:"Stopping would be 見なくなりました. Here the speaker keeps a rule not to look."}
+            {t:"A rule they set for themselves", ok:true, why:"You use ～ことにしています for a personal rule: “I make it a rule not to look at my phone before bed.”"},
+            {t:"A rule their family made", why:"For a rule that other people made, you’d hear ～ことになっています. You heard ことにしています."},
+            {t:"Something they decided just now", why:"If the speaker had decided just now, you’d hear ～ことにします. ～ことにしている is for a rule that holds."},
+            {t:"A habit they have stopped", why:"For a habit that has stopped, you’d hear 見なくなりました. Here the speaker keeps a rule not to look."}
           ],
           why:"You heard: [寝]{ね}る[前]{まえ}は、スマホを[見]{み}ないことにしています。 (I make it a rule not to look at my phone before bed.)",
           book:"In the app you hear: 寝る前は、スマホを見ないことにしています。(ねるまえは、スマホをみないことにしています。) What is the speaker telling you about?"
@@ -1243,10 +1243,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Your friend calls just as you are putting your shoes on to go out. She asks if you are at home. You say: 「うん、でも今ちょうど（　）。」",
           options:[
-            {t:"出かけるところ", ok:true, why:"Dictionary form + ところ: you are just about to go out."},
-            {t:"出かけたところ", why:"～たところ means you have just gone out. You are still at home."},
-            {t:"出かけているところ", why:"出かけている means “is out”, so this doesn’t fit someone who is still at home."},
-            {t:"出かけたばかり", why:"～たばかり means you went out a short time ago. You haven’t left yet."}
+            {t:"出かけるところ", ok:true, why:"The dictionary form with ところ means that you’re just about to go out."},
+            {t:"出かけたところ", why:"～たところ means that you have just gone out, but you’re still at home."},
+            {t:"出かけているところ", why:"出かけている means “is out”, so it doesn’t fit when you’re still at home."},
+            {t:"出かけたばかり", why:"～たばかり means that you went out a short time ago, but you haven’t left yet."}
           ]
         },
         {
@@ -1256,10 +1256,10 @@ ICA.addUnit({
           say:"ごめん、今ご飯を作っているところなの。",
           q:"Listen. A friend has just called. What is the speaker doing?",
           options:[
-            {t:"Cooking a meal right now", ok:true, why:"～ているところ: right in the middle of doing something. The speaker is making a meal."},
+            {t:"Cooking a meal right now", ok:true, why:"～ているところ means that you’re right in the middle of doing something. The speaker is making a meal."},
             {t:"About to start cooking", why:"“About to” would be 作るところ, with the dictionary form. You heard 作っているところ."},
             {t:"Has just finished cooking", why:"“Just finished” would be 作ったところ, with the た-form."},
-            {t:"Eating out at a restaurant", why:"作る means “make”. The speaker is making the meal, not eating out."}
+            {t:"Eating out at a restaurant", why:"作る means “make”, so the speaker is making the meal and isn’t eating out."}
           ],
           why:"You heard: ごめん、[今]{いま}ご[飯]{はん}を[作]{つく}っているところなの。 (Sorry, I’m in the middle of making dinner.)",
           book:"In the app you hear: ごめん、今ご飯を作っているところなの。(ごめん、いまごはんをつくっているところなの。) What is the speaker doing?"
@@ -1272,10 +1272,10 @@ ICA.addUnit({
           q:"Mariya is putting on her shoes by the door when a roommate asks her for help. Type the missing word: 「ごめん、今から出かける（　）なの。」 (“Sorry, I’m just about to go out.”)",
           answer:"ところ",
           wrongs:[
-            {v:"ばかり", why:"ばかり follows a た-form and means “only just did”. For “just about to”, use the dictionary form + ところ."},
-            {v:"はず", why:"はず is an expectation (Lesson 5). The moment just before an action is ところ."}
+            {v:"ばかり", why:"ばかり goes after a た-form and means “only just did”. For “just about to”, use the dictionary form with ところ."},
+            {v:"はず", why:"はず is for something you expect (Lesson 5). For the moment just before an action, use ところ."}
           ],
-          why:"Dictionary form + ところ is the moment just before an action: 出かけるところ, “just about to go out”.",
+          why:"For the moment just before an action, use the dictionary form with ところ: 出かけるところ, “just about to go out”.",
           hint:"The moment just before an action.",
           book:"Write the missing word: ごめん、今から出かける（　）なの。(Sorry, I’m just about to go out.)"
         },
@@ -1285,10 +1285,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Yến says: 「もう少しで大事な[書類]{しょるい}を[捨]{す}てるところでした。」 What happened?",
           options:[
-            {t:"She very nearly threw away an important document, but didn’t.", ok:true, why:"Dictionary form + ところだった: it almost happened."},
-            {t:"She had just thrown away an important document.", why:"That would be [捨]{す}てたところでした, with the た-form before ところ."},
-            {t:"She was in the middle of throwing it away.", why:"That would be [捨]{す}てているところでした."},
-            {t:"She decided to throw it away.", why:"That would be [捨]{す}てることにしました."}
+            {t:"She very nearly threw away an important document, but didn’t.", ok:true, why:"The dictionary form with ところだった means that something almost happened, but it didn’t."},
+            {t:"She had just thrown away an important document.", why:"For this, Yến would say [捨]{す}てたところでした, with the た-form before ところ."},
+            {t:"She was in the middle of throwing it away.", why:"“In the middle of” would be [捨]{す}てているところでした."},
+            {t:"She decided to throw it away.", why:"If she had decided to do it, Yến would say [捨]{す}てることにしました."}
           ]
         },
         {
@@ -1300,11 +1300,11 @@ ICA.addUnit({
           answer:["ところでした", "ところだった"],
           hint:"“Almost” is the dictionary form + ところ in the past.",
           wrongs:[
-            {v:"ところです", why:"ところです would mean “I’m just about to miss it”. It almost happened in the past: ところでした."},
-            {v:"ばかりでした", why:"ばかり follows a た-form and means “only just did”. “Almost” is ところでした."},
-            {v:"はずでした", why:"～はずでした means “was supposed to”, as if she was expected to miss the bus. “Almost” is ところでした."}
+            {v:"ところです", why:"ところです would mean “I’m just about to miss it”. Cheska almost missed the bus in the past, so it’s ところでした."},
+            {v:"ばかりでした", why:"ばかり goes after a た-form and means “only just did”. For “almost”, use ところでした."},
+            {v:"はずでした", why:"～はずでした means “was supposed to”, as if people expected Cheska to miss the bus. For “almost”, use ところでした."}
           ],
-          why:"Dictionary form + ところでした: it almost happened, but didn’t. [乗]{の}り[遅]{おく}れるところでした, “I nearly missed it.”",
+          why:"The dictionary form with ところでした says that something almost happened, but didn’t. [乗]{の}り[遅]{おく}れるところでした means “I nearly missed it.”",
           book:"Write the ending: もう少しで最終（さいしゅう）バスに乗り遅れる（　）。(I very nearly missed the last bus.)"
         },
         {
@@ -1313,10 +1313,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Toby bought a phone last month, and it has already broken. Which word fits the gap? 「先月買った（　）のスマホが[壊]{こわ}れました。」",
           options:[
-            {t:"ばかり", ok:true, why:"～たばかり covers a period that feels short to the speaker, and it can come before a noun with の."},
-            {t:"ところ", why:"～たところ is only for the moment straight after an action, and it isn’t used before a noun like this."},
-            {t:"ことにした", why:"～ことにした means “decided to”, and it doesn’t follow the past 買った."},
-            {t:"ようになった", why:"～ようになる describes a change in ability or habit. It doesn’t follow the past 買った, and it doesn’t fit the meaning."}
+            {t:"ばかり", ok:true, why:"You can use ～たばかり when the time feels short to the speaker, even if it’s a month. With の, it can also come before a noun."},
+            {t:"ところ", why:"～たところ is only for the moment straight after an action. You also can’t use it before a noun like this."},
+            {t:"ことにした", why:"～ことにした means “decided to”, and it can’t come after the past form 買った."},
+            {t:"ようになった", why:"～ようになる describes a change in ability or habit. It can’t come after the past form 買った, and the meaning doesn’t fit either."}
           ]
         },
         {
@@ -1328,10 +1328,10 @@ ICA.addUnit({
           answer:"ばかり",
           hint:"Last week feels recent to Rodrigo, and the word goes before なのに.",
           wrongs:[
-            {v:"ところ", why:"～たところ is only for the moment straight after an action. Last week is too long ago, and ところ doesn’t take なのに like this."},
-            {v:"はず", why:"はず is an expectation. “Only just bought” is ～たばかり."}
+            {v:"ところ", why:"～たところ is only for the moment straight after an action. Last week is too long ago, and you can’t use なのに after ところ like this."},
+            {v:"はず", why:"はず is for something you expect. For “only just bought”, use ～たばかり."}
           ],
-          why:"～たばかりなのに: “even though I only just…”. ばかり works like a noun, so it takes なのに, and it fits a time that feels short to the speaker, such as last week.",
+          why:"～たばかりなのに means “even though I only just…”. ばかり works like a noun, so it takes なのに. It also fits a time that feels short to the speaker, such as last week.",
           book:"Write the missing word: この靴（くつ）は先週買った（　）なのに、もう壊（こわ）れた。(I only bought these shoes last week, and they’re already broken.)"
         },
         {
@@ -1341,10 +1341,10 @@ ICA.addUnit({
           say:"引っ越してきたばかりなので、この町のことはよく分かりません。",
           q:"Listen. Why doesn’t the speaker know the town well?",
           options:[
-            {t:"They only moved here recently.", ok:true, why:"～たばかりなので: “because I’ve only just moved here”. ばかり gives a reason with なので."},
+            {t:"They only moved here recently.", ok:true, why:"～たばかりなので means “because I’ve only just moved here”. なので shows that this is the reason."},
             {t:"They are about to move away.", why:"“About to” would be [引]{ひ}っ[越]{こ}すところ. You heard [引]{ひ}っ[越]{こ}してきたばかり."},
-            {t:"They never go out.", why:"Nothing is said about going out. The reason is the recent move."},
-            {t:"They have lived here for many years.", why:"ばかり says only a short time has passed since the move."}
+            {t:"They never go out.", why:"The speaker doesn’t say anything about going out. The reason is that they moved recently."},
+            {t:"They have lived here for many years.", why:"ばかり tells you that only a short time has passed since the speaker moved."}
           ],
           why:"You heard: [引]{ひ}っ[越]{こ}してきたばかりなので、この[町]{まち}のことはよく[分]{わ}かりません。 (I’ve only just moved here, so I don’t know this town well.)",
           book:"In the app you hear: 引っ越してきたばかりなので、この町のことはよく分かりません。(ひっこしてきたばかりなので、このまちのことはよくわかりません。) Why doesn’t the speaker know the town well?"
@@ -1355,11 +1355,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with its meaning.",
           pairs:[
-            ["食べるところです", "I’m just about to eat.", "Dictionary form + ところ: the moment before the action."],
-            ["食べているところです", "I’m in the middle of eating.", "～ている + ところ: during the action."],
-            ["食べたところです", "I’ve just this moment finished eating.", "～た + ところ: straight after the action."],
-            ["食べたばかりです", "I ate not long ago (and it still feels recent).", "～たばかり: the speaker feels little time has passed."],
-            ["食べてばかりいます", "I do nothing but eat.", "～てばかりいる: nothing but, too much of one thing."]
+            ["食べるところです", "I’m just about to eat.", "The dictionary form with ところ is for the moment before you do something."],
+            ["食べているところです", "I’m in the middle of eating.", "When you put ところ after ～ている, you’re in the middle of the action."],
+            ["食べたところです", "I’ve just this moment finished eating.", "ところ after the た-form is for the moment straight after the action."],
+            ["食べたばかりです", "I ate not long ago (and it still feels recent).", "With ～たばかり, the speaker feels that only a little time has passed."],
+            ["食べてばかりいます", "I do nothing but eat.", "～てばかりいる means that someone does nothing but one thing, and does it too much."]
           ]
         },
         {
@@ -1370,13 +1370,13 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "はじめまして！三か月前に日本に",
-            {t:"[来]{き}たところ", flag:true, why:"Three months ago is not “this very moment”. Use ～たばかり: 三か月前に日本に[来]{き}たばかりなので…"},
+            {t:"[来]{き}たところ", flag:true, why:"Rodrigo came three months ago, so “this very moment” doesn’t fit. Use ～たばかり: 三か月前に日本に[来]{き}たばかりなので…"},
             "なので、まだ日本語が[下手]{へた}です。今、",
-            {t:"[宿題]{しゅくだい}をしているところ", flag:false, why:"Fine: ～ているところ for something he is in the middle of right now."},
+            {t:"[宿題]{しゅくだい}をしているところ", flag:false, why:"This phrase is right. Rodrigo is in the middle of his homework, so ～ているところ fits."},
             "です。来週から、[週末]{しゅうまつ}は[図書館]{としょかん}に",
-            {t:"通うことをしました", flag:true, why:"The pattern is ～ことにする: 通うことにしました."},
+            {t:"通うことをしました", flag:true, why:"The pattern is ～ことにする, with に: 通うことにしました."},
             "。学校では、[授業]{じゅぎょう}中は英語を",
-            {t:"使わないことになっています", flag:false, why:"Fine: a school rule, so ～ことになっている."},
+            {t:"使わないことになっています", flag:false, why:"There’s no mistake here. It’s a school rule, so Rodrigo uses ～ことになっている."},
             "。"
           ]
         }
@@ -1619,11 +1619,11 @@ ICA.addUnit({
             {
               t:"They’re sure they put it in their bag, from memory.",
               ok:true,
-              why:"入れたはずです: an expectation based on memory. The speaker hasn’t checked yet."
+              why:"With 入れたはずです, the speaker says what they expect from memory. They haven’t checked yet."
             },
-            {t:"They ought to put it in their bag.", why:"“Ought to” would be べき. はず is what you expect from what you know."},
+            {t:"They ought to put it in their bag.", why:"“Ought to” would be べき. You use はず for something you expect because of what you know."},
             {t:"They have just put it in their bag.", why:"“Just did” would be 入れたところです. You heard 入れたはずです."},
-            {t:"They plan to put it in their bag.", why:"A plan would be 入れるつもりです. はず is an expectation, not an intention."}
+            {t:"They plan to put it in their bag.", why:"For a plan, you’d hear 入れるつもりです. はず shows what someone expects, not what they intend to do."}
           ],
           why:"You heard: [鍵]{かぎ}はかばんに[入]{い}れたはずです。 (I’m sure I put the key in my bag.)",
           book:"In the app you hear: 鍵はかばんに入れたはずです。(かぎはかばんにいれたはずです。) What is the speaker saying about the key?"
@@ -1634,10 +1634,10 @@ ICA.addUnit({
           type:"mcq",
           q:"It’s Sunday, and you expect the bank to be closed. Choose the ending: 「[今日]{きょう}は日曜日だから、銀行は休み（　）。」",
           options:[
-            {t:"のはずです", ok:true, why:"An expectation from what you know, and a noun (休み) takes の before はず."},
-            {t:"なはずです", why:"な is for な-adjectives. 休み is a noun, so it takes の: 休みのはずです."},
-            {t:"のべきです", why:"べき is about what ought to be done, and it follows a verb’s dictionary form, not a noun with の."},
-            {t:"べきです", why:"べき means “ought to”. A bank being closed on Sunday is an expectation, not a duty."}
+            {t:"のはずです", ok:true, why:"You expect this because you know it’s Sunday. 休み is a noun, so it takes の before はず."},
+            {t:"なはずです", why:"You use な after な-adjectives. 休み is a noun, so it takes の: 休みのはずです."},
+            {t:"のべきです", why:"べき is about what people ought to do. It goes after the dictionary form of a verb, not after a noun with の."},
+            {t:"べきです", why:"べき means “ought to”. You expect the bank to be closed on Sunday, but that isn’t a duty."}
           ]
         },
         {
@@ -1648,11 +1648,11 @@ ICA.addUnit({
           q:"Tomorrow is a public holiday. Type the missing words: 「[明日]{あした}は[祝日]{しゅくじつ}だから、[郵便局]{ゆうびんきょく}は休み（　）です。」 (“Tomorrow is a holiday, so the post office should be closed.”)",
           answer:"のはず",
           wrongs:[
-            {v:"なはず", why:"な before はず is only for な-adjectives. 休み is a noun, so it takes の."},
-            {v:"はず", why:"A noun needs の before はず: 休みのはず."},
-            {v:"のべき", why:"べき is about what ought to be done. You are saying what you expect, so はず."}
+            {v:"なはず", why:"Only な-adjectives take な before はず. 休み is a noun, so it takes の."},
+            {v:"はず", why:"You need の between a noun and はず: 休みのはず."},
+            {v:"のべき", why:"べき is about what someone ought to do. You’re saying what you expect, so use はず."}
           ],
-          why:"はず is an expectation based on what you know. After a noun it takes の: 休みのはずです.",
+          why:"You use はず for something you expect because of what you know. After a noun it takes の: 休みのはずです.",
           hint:"休み is a noun. What does a noun need before はず?",
           book:"Write the missing words: 明日は祝日（しゅくじつ）だから、郵便局（ゆうびんきょく）は休み（　）です。(Tomorrow is a holiday, so the post office should be closed.)"
         },
@@ -1665,11 +1665,11 @@ ICA.addUnit({
           answer:["はずがない", "はずがありません", "はずはない", "はずはありません"],
           hint:"“No way” puts the negative on the whole judgment.",
           wrongs:[
-            {v:"はずじゃない", why:"For “there’s no way”, the negative goes after が: はずがない. はずじゃない is mostly used in set phrases and questions."},
-            {v:"しないはず", why:"The verb is already there (する). “No way” is はずがない after the verb."},
-            {v:"はずだ", why:"はずだ says you expect it to cost ¥10,000, the opposite of what you mean."}
+            {v:"はずじゃない", why:"For “there’s no way”, you put the negative after が: はずがない. You mostly see はずじゃない in set phrases and questions."},
+            {v:"しないはず", why:"The sentence already has the verb する. After it, you say “no way” with はずがない."},
+            {v:"はずだ", why:"はずだ says that you do expect it to cost ¥10,000. That’s the opposite of what you mean."}
           ],
-          why:"～はずがない rules something out from what you know: 一万円もするはずがない, “there’s no way it costs that much”.",
+          why:"With ～はずがない, you rule something out because of what you know. 一万円もするはずがない means “there’s no way it costs that much”.",
           book:"Write the ending: あの店で、Tシャツが一万円もする（　）。(There’s no way a T-shirt costs ¥10,000 at that store.)"
         },
         {
@@ -1678,10 +1678,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A parcel was supposed to arrive yesterday, but it hasn’t. Choose the ending: 「[荷物]{にもつ}は[昨日]{きのう}[届]{とど}く（　）が、まだ[来]{き}ません。」",
           options:[
-            {t:"はずでした", ok:true, why:"～はずだった (～はずでした) is an expectation that didn’t come true."},
-            {t:"べきでした", why:"～べきだった means “should have (done the right thing)”, a regret about duty. A parcel arriving isn’t a duty."},
-            {t:"つもりでした", why:"つもり is a person’s intention. A parcel can’t intend anything; this is an expectation: はず."},
-            {t:"ところでした", why:"Dictionary form + ところでした means “almost”: the parcel almost arrived. That isn’t what happened."}
+            {t:"はずでした", ok:true, why:"You use ～はずだった (～はずでした) when you expected something, but it didn’t come true."},
+            {t:"べきでした", why:"～べきだった means “should have (done the right thing)”, so it’s about regret and duty. A parcel doesn’t have a duty to arrive."},
+            {t:"つもりでした", why:"つもり is what a person intends to do, and a parcel can’t intend anything. You expected it to arrive, so use はず."},
+            {t:"ところでした", why:"The dictionary form with ところでした means “almost”, so the parcel almost arrived. That isn’t what happened."}
           ]
         },
         {
@@ -1692,15 +1692,15 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "このレストランは駅から[遠]{とお}いので、",
-            {t:"安いなはず", flag:true, why:"い-adjectives attach directly to はず: 安いはず."},
+            {t:"安いなはず", flag:true, why:"い-adjectives go straight before はず, without な: 安いはず."},
             "です。でも、味はいい",
-            {t:"はず", flag:false, why:"Fine: an い-adjective + はず."},
+            {t:"はず", flag:false, why:"This phrase is fine, because an い-adjective can go straight before はず."},
             "です。店の人はもっと[宣伝]{せんでん}",
-            {t:"すべき", flag:false, why:"Fine: すべき is a standard short form of するべき."},
+            {t:"すべき", flag:false, why:"There’s no mistake here. すべき is a standard short form of するべき."},
             "だと思います。でも、[値段]{ねだん}は",
-            {t:"上げないべき", flag:true, why:"The negative of べき is べきではない: 上げるべきではない."},
+            {t:"上げないべき", flag:true, why:"To make this negative, you change べき to べきではない: 上げるべきではない."},
             "です。それに、月曜日は",
-            {t:"休みのはず", flag:false, why:"Fine: a noun takes の before はず."},
+            {t:"休みのはず", flag:false, why:"This one is right, because a noun takes の before はず."},
             "です。"
           ]
         },
@@ -1710,10 +1710,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A friend has had a cough for two weeks, and he hates going to the doctor. You want to suggest, kindly, that he sees a doctor. Which is the best choice?",
           options:[
-            {t:"病院に行ったほうがいいよ。", ok:true, why:"～たほうがいい is the usual way to give friendly advice."},
-            {t:"病院に行くべきだよ。", why:"べき states a duty or principle. To a friend with a cough it can sound like a lecture, not a kind suggestion."},
-            {t:"病院に行くはずだよ。", why:"はず is an expectation: “you’re expected to go (by some plan)”. It isn’t advice."},
-            {t:"病院に行くことにしたよ。", why:"This says “I’ve decided to go to the hospital”: your own decision, not advice."}
+            {t:"病院に行ったほうがいいよ。", ok:true, why:"When you want to give a friend some advice, you usually say ～たほうがいい."},
+            {t:"病院に行くべきだよ。", why:"べき is for a duty or a principle. To a friend with a cough, it can sound like a lecture and not like a kind suggestion."},
+            {t:"病院に行くはずだよ。", why:"はず is about what you expect: “you’re expected to go (by some plan)”. You aren’t giving advice with it."},
+            {t:"病院に行くことにしたよ。", why:"This means “I’ve decided to go to the hospital”. You’d be telling your friend about your own decision, not giving advice."}
           ]
         },
         {
@@ -1723,10 +1723,10 @@ ICA.addUnit({
           say:"約束は守るべきだと思います。",
           q:"Listen. What kind of statement is this?",
           options:[
-            {t:"An opinion about what is right", ok:true, why:"べきだと思います: “I think one should keep promises”, a principle softened with と思います."},
-            {t:"An expectation about a schedule", why:"An expectation would use はず. べき is about what is right."},
-            {t:"A decision the speaker has just made", why:"A decision would be ～ことにしました."},
-            {t:"A request to the listener to promise something", why:"No request is made; the speaker states a general principle."}
+            {t:"An opinion about what is right", ok:true, why:"With べきだと思います, the speaker says “I think one should keep promises”. It’s a principle, and と思います makes it softer."},
+            {t:"An expectation about a schedule", why:"For something they expect, the speaker would use はず. べき is about what’s right."},
+            {t:"A decision the speaker has just made", why:"For a decision, the speaker would use ～ことにしました."},
+            {t:"A request to the listener to promise something", why:"The speaker doesn’t ask for anything. They state a general principle."}
           ],
           why:"You heard: [約束]{やくそく}は[守]{まも}るべきだと[思]{おも}います。 (I think promises should be kept.)",
           book:"In the app you hear: 約束は守るべきだと思います。(やくそくはまもるべきだとおもいます。) What kind of statement is this?"
@@ -1740,11 +1740,11 @@ ICA.addUnit({
           answer:"いうべき",
           accept:["言うべき"],
           wrongs:[
-            {v:"いわないべき", why:"The negative goes on べき, not on the verb: 言うべきではありません."},
-            {v:"ゆうべき", why:"Close. 言う sounds like ゆう, but it is written いう: 言うべき."},
-            {v:"いうはず", why:"言うはずではありません doesn’t mean “shouldn’t”. はず is about expectations; what ought (not) to be done is べき."}
+            {v:"いわないべき", why:"You make べき negative, not the verb: 言うべきではありません."},
+            {v:"ゆうべき", why:"言う sounds like ゆう, but you write it いう: 言うべき."},
+            {v:"いうはず", why:"言うはずではありません doesn’t mean “shouldn’t”. はず is about what you expect. For what people ought (not) to do, use べき."}
           ],
-          why:"べき takes the dictionary form, and its negative is べきではない: 言うべきではありません, “you shouldn’t say it”.",
+          why:"You put the dictionary form before べき, and its negative is べきではない. 言うべきではありません means “you shouldn’t say it”.",
           hint:"べき follows the dictionary form, and the sentence already has ではありません.",
           book:"Write the missing words for “You shouldn’t say that kind of thing” (言う = say): そんなことは（　）ではありません。"
         }
@@ -1968,11 +1968,11 @@ ICA.addUnit({
           wrongs:[
             {
               v:"はず",
-              why:"はず is what you expect but can’t check yet, like a bus that should come at ten. Megumi is working out what follows from what Sōta just told her: わけ."
+              why:"はず is what you expect but can’t check yet, like a bus that should come at ten. Megumi works this out from what Sōta has just told her, so it’s わけ."
             },
-            {v:"べき", why:"べき is what ought to be done. Megumi isn’t saying he should read seventy pages, only working out what follows."}
+            {v:"べき", why:"べき is about what someone ought to do. Megumi isn’t saying that Sōta should read seventy pages. She’s only working out the total."}
           ],
-          why:"わけ states what follows from a fact: “that means…”. It is common when you sum something up or work it out: 七十ページ読むわけだね.",
+          why:"You use わけ to say what follows from a fact: “that means…”. It’s common when you sum something up or work it out: 七十ページ読むわけだね.",
           hint:"Megumi is working out what follows from what Sōta just told her.",
           book:"Write the missing word: 一日十ページなら、一週間で七十ページ読む（　）だね。(Ten pages a day, so that means seventy pages a week.)"
         },
@@ -1985,11 +1985,11 @@ ICA.addUnit({
             {
               t:"どうりで[寒]{さむ}いわけだ。",
               ok:true,
-              why:"You knew it was cold and have just found the reason: わけだ, “no wonder”. (どうりで[寒]{さむ}いはずだ is also natural here.)"
+              why:"You knew it was cold, and now you’ve found the reason, so you say わけだ, “no wonder”. (どうりで[寒]{さむ}いはずだ is also natural here.)"
             },
-            {t:"どうりで[寒]{さむ}いべきだ。", why:"べき is about what ought to be done. Coldness isn’t a duty."},
-            {t:"どうりで[寒]{さむ}いはずがない。", why:"はずがない means “there’s no way it’s cold”, the opposite of what you mean."},
-            {t:"どうりで[寒]{さむ}いところだ。", why:"ところ marks the moment of an action. It doesn’t say “no wonder”."}
+            {t:"どうりで[寒]{さむ}いべきだ。", why:"べき is about what someone ought to do. A room doesn’t have a duty to be cold."},
+            {t:"どうりで[寒]{さむ}いはずがない。", why:"はずがない means “there’s no way it’s cold”, which is the opposite of what you mean."},
+            {t:"どうりで[寒]{さむ}いところだ。", why:"ところ is for the moment of an action, so you can’t say “no wonder” with it."}
           ]
         },
         {
@@ -2002,11 +2002,11 @@ ICA.addUnit({
             {
               t:"Someone realizing why Toby’s Japanese is good",
               ok:true,
-              why:"それで～わけですね: “so that’s why…”. A new fact explains something already known."
+              why:"それで～わけですね means “so that’s why…”. The colleague gives a new fact, and it explains something that the speaker already knew."
             },
-            {t:"Someone saying Toby’s Japanese ought to be better", why:"“Ought to” would be べき. わけ makes sense of facts."},
-            {t:"Someone guessing Toby’s Japanese will be good", why:"A guess you haven’t checked would be はず."},
-            {t:"Someone saying Toby’s Japanese isn’t that good", why:"That would be [上手]{じょうず}なわけではありません. You heard [上手]{じょうず}なわけですね."}
+            {t:"Someone saying Toby’s Japanese ought to be better", why:"“Ought to” would be べき. You use わけ when facts make sense to you."},
+            {t:"Someone guessing Toby’s Japanese will be good", why:"For a guess that they haven’t checked, the speaker would use はず."},
+            {t:"Someone saying Toby’s Japanese isn’t that good", why:"“Isn’t that good” would be [上手]{じょうず}なわけではありません. You heard [上手]{じょうず}なわけですね."}
           ],
           why:"You heard: それで[日本語]{にほんご}が[上手]{じょうず}なわけですね。 (So that’s why his Japanese is so good.)",
           book:"In the app you hear: それで日本語が上手なわけですね。(それでにほんごがじょうずなわけですね。) What are you hearing?"
@@ -2020,11 +2020,11 @@ ICA.addUnit({
             {
               t:"わけではありません",
               ok:true,
-              why:"～わけではない denies a conclusion your friend might draw (that you dislike all Japanese food) without denying everything."
+              why:"Your friend might think that you dislike all Japanese food. With ～わけではない you correct that idea, but you don’t deny everything."
             },
-            {t:"わけがありません", why:"～わけがない means “there’s no way”. “There’s no way I dislike Japanese food” doesn’t fit the explanation that follows."},
-            {t:"はずがありません", why:"～はずがない also means “there’s no way”. You are not ruling something out; you are correcting a wrong impression."},
-            {t:"べきではありません", why:"～べきではない means “shouldn’t”, and it follows a verb’s dictionary form. It doesn’t fit here."}
+            {t:"わけがありません", why:"～わけがない means “there’s no way”. “There’s no way I dislike Japanese food” doesn’t fit with the explanation that comes next."},
+            {t:"はずがありません", why:"～はずがない also means “there’s no way”. You don’t want to rule something out here. You want to correct a wrong impression."},
+            {t:"べきではありません", why:"～べきではない means “shouldn’t”, and it goes after the dictionary form of a verb, so it doesn’t fit here."}
           ]
         },
         {
@@ -2034,10 +2034,10 @@ ICA.addUnit({
           say:"いつも暇なわけではありません。",
           q:"Listen. What does the speaker mean?",
           options:[
-            {t:"They aren’t always free.", ok:true, why:"～わけではない is a partial denial: “It’s not that I’m always free.”"},
-            {t:"They are never free.", why:"A full denial would be [暇]{ひま}じゃない or [暇]{ひま}なわけがない. わけではない denies only part."},
-            {t:"They are always free.", why:"ではありません makes it negative: it’s not that they are always free."},
-            {t:"They should be free more often.", why:"“Should” would use べき. わけ is about what follows from facts."}
+            {t:"They aren’t always free.", ok:true, why:"～わけではない denies only a part: “It’s not that I’m always free.”"},
+            {t:"They are never free.", why:"To deny it completely, the speaker would say [暇]{ひま}じゃない or [暇]{ひま}なわけがない. わけではない denies only a part."},
+            {t:"They are always free.", why:"ではありません makes this negative, so the speaker isn’t always free."},
+            {t:"They should be free more often.", why:"“Should” would be べき. You use わけ for what follows from facts."}
           ],
           why:"You heard: いつも[暇]{ひま}なわけではありません。 (It’s not that I’m always free.)",
           book:"In the app you hear: いつも暇なわけではありません。(いつもひまなわけではありません。) What does the speaker mean?"
@@ -2051,11 +2051,11 @@ ICA.addUnit({
           answer:["わけではない", "わけじゃない", "わけではありません", "わけじゃありません"],
           hint:"A partial denial, followed by ただ.",
           wrongs:[
-            {v:"わけがない", why:"～わけがない means “there’s no way”. She is correcting a wrong idea, not ruling something out: わけではない."},
+            {v:"わけがない", why:"～わけがない means “there’s no way”. Min isn’t ruling something out. She’s correcting a wrong idea, so it’s わけではない."},
             {v:"はずがない", why:"～はずがない means “there’s no way”. For “it’s not that…”, use わけではない."},
-            {v:"わけだ", why:"わけだ would mean “that’s why I dislike it”. She needs the negative: わけではない."}
+            {v:"わけだ", why:"わけだ would mean “that’s why I dislike it”. Min needs the negative: わけではない."}
           ],
-          why:"～わけではない denies a conclusion someone might draw, and ただ gives the real reason: [嫌]{きら}いなわけではない。ただ、時間がないの。",
+          why:"Ana might think that Min dislikes cooking, and ～わけではない corrects that. ただ then gives the real reason: [嫌]{きら}いなわけではない。ただ、時間がないの。",
           book:"Write the missing words: 料理（りょうり）が嫌（きら）いな（　）。ただ、時間がないの。(It’s not that I dislike cooking. It’s just that I don’t have time.)"
         },
         {
@@ -2067,11 +2067,11 @@ ICA.addUnit({
           answer:["わけがない", "わけない", "わけはない"],
           hint:"“No way” with わけ: わけ + が + ない.",
           wrongs:[
-            {v:"わけではない", why:"～わけではない is a partial denial, “it’s not that…”. For “no way”, use わけがない."},
-            {v:"はずがない", why:"はずがない means the same, and it is natural, but this item asks for the form with わけ: わけがない."},
-            {v:"わけだ", why:"わけだ says it follows that you get good, the opposite of what Rodrigo means."}
+            {v:"わけではない", why:"～わけではない denies only a part: “it’s not that…”. For “no way”, use わけがない."},
+            {v:"はずがない", why:"はずがない means the same, and it sounds natural. But this question asks for the form with わけ: わけがない."},
+            {v:"わけだ", why:"わけだ would mean that it makes sense that you get good in a week. That’s the opposite of what Rodrigo means."}
           ],
-          why:"～わけがない rules something out: [上手]{じょうず}になるわけがないよ, “there’s no way”. In casual speech, が is often dropped (わけないよ), and わけはない works too, just like はずはない.",
+          why:"With ～わけがない, you rule something out: [上手]{じょうず}になるわけがないよ, “there’s no way”. In casual speech, people often drop が (わけないよ). わけはない works too, just like はずはない.",
           book:"Write the missing words, using わけ: 一週間で上手（じょうず）になる（　）よ。(There’s no way you get good in a week.)"
         },
         {
@@ -2081,12 +2081,12 @@ ICA.addUnit({
           q:"はず, わけ or べき? The context is in parentheses.",
           buckets:["はず", "わけ", "べき"],
           items:[
-            {t:"[鍵]{かぎ}はかけた（　）です。 (I remember doing it.)", b:0, why:"An expectation from memory: はず."},
-            {t:"電車はもう着いた（　）です。 (I expect so; I haven’t checked.)", b:0, why:"An expectation you haven’t checked yet: はず."},
-            {t:"つまり、会社をやめる（　）ですか。 (Checking what a colleague means.)", b:1, why:"“So you mean…?”: わけ restates the conclusion of what was said."},
-            {t:"つまり、来月から休む（　）ですね。 (Summing up what a friend said.)", b:1, why:"Summing up what you have just heard: つまり～わけですね."},
-            {t:"[約束]{やくそく}は[守]{まも}る（　）です。 (A principle.)", b:2, why:"What ought to be done: べき."},
-            {t:"もっと勉強する（　）でした。 (My regret.)", b:2, why:"Should have: べきだった."}
+            {t:"[鍵]{かぎ}はかけた（　）です。 (I remember doing it.)", b:0, why:"The speaker remembers locking the door and expects that it’s locked, so it’s はず."},
+            {t:"電車はもう着いた（　）です。 (I expect so; I haven’t checked.)", b:0, why:"The speaker expects this but hasn’t checked yet, so you need はず."},
+            {t:"つまり、会社をやめる（　）ですか。 (Checking what a colleague means.)", b:1, why:"The speaker is asking “So you mean…?” You can use わけ when you put the conclusion of someone’s words in your own words."},
+            {t:"つまり、来月から休む（　）ですね。 (Summing up what a friend said.)", b:1, why:"The speaker sums up what they have just heard, and you can do that with つまり～わけですね."},
+            {t:"[約束]{やくそく}は[守]{まも}る（　）です。 (A principle.)", b:2, why:"Keeping promises is something that people ought to do, so it’s べき."},
+            {t:"もっと勉強する（　）でした。 (My regret.)", b:2, why:"For something that you should have done, you say べきだった."}
           ]
         }
       ],
@@ -2330,11 +2330,11 @@ ICA.addUnit({
             {
               t:"The speaker’s younger brother",
               ok:true,
-              why:"弟に + ～てほしい: the person who should act takes に. The speaker wants the brother to come home early."
+              why:"The person who should act takes に, so 弟に～てほしい means that the speaker wants the brother to come home early."
             },
-            {t:"The speaker", why:"Wanting to go home yourself would be 帰りたい. ～てほしい is about someone else."},
+            {t:"The speaker", why:"If the speaker wanted to go home, they’d say 帰りたい. ～てほしい is about someone else."},
             {t:"The speaker’s older brother", why:"弟 is a younger brother. An older brother is 兄."},
-            {t:"Nobody: the brother is already home", why:"The speaker wants him to come home, so he isn’t home yet."}
+            {t:"Nobody: the brother is already home", why:"The speaker wants their brother to come home, so he isn’t there yet."}
           ],
           why:"You heard: [弟]{おとうと}に[早]{はや}く[帰]{かえ}ってきてほしいです。 (I want my younger brother to come home early.)",
           book:"In the app you hear: 弟に早く帰ってきてほしいです。(おとうとにはやくかえってきてほしいです。) Who should come home early?"
@@ -2345,13 +2345,13 @@ ICA.addUnit({
           type:"mcq",
           q:"Your roommate plays loud music late at night. In a calm talk, you say: “I’d like you not to play music late at night.” Which sentence says that?",
           options:[
-            {t:"夜[遅]{おそ}くに音楽をかけないでほしいです。", ok:true, why:"ない-form + でほしい: you want the other person not to do something."},
-            {t:"夜[遅]{おそ}くに音楽をかけたくないです。", why:"～たくない is about yourself: “I don’t want to play music.” The person playing it is your roommate."},
+            {t:"夜[遅]{おそ}くに音楽をかけないでほしいです。", ok:true, why:"You use the ない-form with でほしい when you want someone else not to do something."},
+            {t:"夜[遅]{おそ}くに音楽をかけたくないです。", why:"～たくない is about yourself, so this means “I don’t want to play music.” Your roommate is the one who plays it."},
             {
               t:"夜[遅]{おそ}くに音楽がほしくないです。",
-              why:"Noun + がほしい is about wanting a thing. This says “I don’t want music”, not what you want your roommate to do."
+              why:"You use がほしい after a noun when you want a thing. This means “I don’t want music”. It doesn’t say what your roommate should do."
             },
-            {t:"夜[遅]{おそ}くに音楽をかけないでほしがっています。", why:"～てほしがっている describes a third person’s wish. For your own wish, use ～てほしい."}
+            {t:"夜[遅]{おそ}くに音楽をかけないでほしがっています。", why:"～てほしがっている is for what a third person wants. For your own wish, use ～てほしい."}
           ]
         },
         {
@@ -2364,9 +2364,9 @@ ICA.addUnit({
           accept:["食べて"],
           wrongs:[
             {v:"たべたい", why:"～たい is for what you want to do yourself. To want someone else to do something, use the て-form + ほしい."},
-            {v:"たべる", why:"ほしい joins the て-form here: 食べてほしい."}
+            {v:"たべる", why:"You need the て-form before ほしい: 食べてほしい."}
           ],
-          why:"To want someone else to do something, use the て-form + ほしい: もっと[野菜]{やさい}を食べてほしい, “I want you to eat more vegetables”.",
+          why:"When you want someone else to do something, use the て-form with ほしい: もっと[野菜]{やさい}を食べてほしい, “I want you to eat more vegetables”.",
           hint:"Wanting someone else to act: the て-form + ほしい.",
           book:"Write the missing form of 食べる: そうた、もっと野菜（やさい）を（　）ほしいな。(Megumi wants Sōta to eat more vegetables.)"
         },
@@ -2379,11 +2379,11 @@ ICA.addUnit({
           answer:["ないでほしい", "ないでほしいです"],
           hint:"The ない-form is already started: 話さ… Add ない, then でほしい.",
           wrongs:[
-            {v:"なくてほしい", why:"For “I don’t want you to”, ない + で + ほしい: 話さないでほしい."},
-            {v:"たくない", why:"～たくない is about yourself (“I don’t want to talk”). Cheska means other people: ～ないでほしい."},
-            {v:"ないでください", why:"～ないでください is a request to the listener. Cheska is stating a wish about people in general: ～ないでほしい."}
+            {v:"なくてほしい", why:"For “I don’t want you to”, you put で between ない and ほしい: 話さないでほしい."},
+            {v:"たくない", why:"～たくない is about yourself (“I don’t want to talk”). Cheska means other people, so it’s ～ないでほしい."},
+            {v:"ないでください", why:"With ～ないでください, you ask the listener for something. Cheska says what she wants from people in general, so it’s ～ないでほしい."}
           ],
-          why:"ない-form + でほしい: you want others not to do something. 話さないでほしい, “I’d like people not to talk”.",
+          why:"When you want other people not to do something, use the ない-form with でほしい. 話さないでほしい means “I’d like people not to talk”.",
           book:"Write the missing words: 図書館では、大きい声で話さ（　）。(I’d like people not to talk loudly in the library.)"
         },
         {
@@ -2395,17 +2395,17 @@ ICA.addUnit({
             {
               t:"この[書類]{しょるい}を[確認]{かくにん}していただけませんか。",
               ok:true,
-              why:"～ていただけませんか is a polite request from Unit 6, Lesson 9, and suitable for a manager."
+              why:"～ていただけませんか is a polite request (Unit 6, Lesson 9), and you can use it with a manager."
             },
             {
               t:"この[書類]{しょるい}を[確認]{かくにん}してほしいです。",
-              why:"～てほしいです states your wish directly. To a manager it can sound like a demand rather than a request."
+              why:"With ～てほしいです, you say directly what you want. To a manager, it can sound like a demand and not like a request."
             },
             {
               t:"この[書類]{しょるい}を[確認]{かくにん}したいです。",
-              why:"～たい is about yourself: “I want to check this document.” Your manager is the one who should check it."
+              why:"～たい is about yourself, so this means “I want to check this document.” But your manager should check it."
             },
-            {t:"この[書類]{しょるい}を[確認]{かくにん}してほしがっています。", why:"～てほしがっている describes a third person’s wish, not your own request."}
+            {t:"この[書類]{しょるい}を[確認]{かくにん}してほしがっています。", why:"～てほしがっている is for what a third person wants. You can’t make your own request with it."}
           ]
         },
         {
@@ -2415,13 +2415,13 @@ ICA.addUnit({
           say:"明日、晴れればいいなあ。",
           q:"Listen. What is the speaker doing?",
           options:[
-            {t:"Hoping for good weather tomorrow", ok:true, why:"～ばいいなあ is a hope: “I hope it’s sunny tomorrow.”"},
-            {t:"Regretting yesterday’s weather", why:"Regret would be ～ばよかった. You heard ～ばいいなあ, about tomorrow."},
+            {t:"Hoping for good weather tomorrow", ok:true, why:"You use ～ばいいなあ when you hope for something: “I hope it’s sunny tomorrow.”"},
+            {t:"Regretting yesterday’s weather", why:"For regret, you’d hear ～ばよかった. You heard ～ばいいなあ, and it’s about tomorrow."},
             {
               t:"Telling someone what to do tomorrow",
-              why:"Advice would be addressed to someone, often with ですよ. なあ is the speaker talking to themselves."
+              why:"If the speaker were giving advice, they’d talk to someone, often with ですよ. With なあ, they’re talking to themselves."
             },
-            {t:"Asking whether it will be sunny", why:"This is not a question. なあ shows a hope or a feeling."}
+            {t:"Asking whether it will be sunny", why:"The speaker isn’t asking a question. なあ shows a hope or a feeling."}
           ],
           why:"You heard: [明日]{あした}、[晴]{は}れればいいなあ。 (I hope it’s sunny tomorrow.)",
           book:"In the app you hear: 明日、晴れればいいなあ。(あした、はれればいいなあ。) What is the speaker doing?"
@@ -2432,11 +2432,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with what the speaker is doing.",
           pairs:[
-            ["分からなければ、聞けばいいですよ。", "giving advice: that’s all you need to do", "～ばいい: one easy step is enough."],
-            ["[明日]{あした}、[晴]{は}れればいいなあ。", "hoping for something in the future", "～ばいい + なあ: a hope."],
-            ["もっと早く言えばよかった。", "regretting something in the past", "～ばよかった: “I should have…”"],
-            ["もっと早く言えばいいのに。", "wishing things were different, with a mild complaint", "～ばいいのに: wishing for what isn’t so."],
-            ["どうすればいいですか。", "asking what to do", "The advice question from Unit 6, Lesson 5."]
+            ["分からなければ、聞けばいいですよ。", "giving advice: that’s all you need to do", "～ばいい says that one easy step is enough."],
+            ["[明日]{あした}、[晴]{は}れればいいなあ。", "hoping for something in the future", "When you add なあ to ～ばいい, you say what you hope for."],
+            ["もっと早く言えばよかった。", "regretting something in the past", "～ばよかった is how you say “I should have…”"],
+            ["もっと早く言えばいいのに。", "wishing things were different, with a mild complaint", "With ～ばいいのに, you wish for something that isn’t so."],
+            ["どうすればいいですか。", "asking what to do", "You use this question when you need advice. You met it in Unit 6, Lesson 5."]
           ]
         },
         {
@@ -2448,11 +2448,11 @@ ICA.addUnit({
           answer:["ばいい", "ばよい"],
           hint:"Asking what you should do: ば-form + いい + ですか. The ば-form is started for you: 出せ…",
           wrongs:[
-            {v:"ばよかった", why:"～ばよかった is regret about the past. Rodrigo is asking what to do now: ～ばいいですか."},
-            {v:"てほしい", why:"ほしい follows a て-form (出して), and Rodrigo isn’t wishing for something; he is asking what to do."},
-            {v:"るべき", why:"べき follows the dictionary form (出すべき), and it sounds stiff in a question like this. Asking what to do is ～ばいいですか."}
+            {v:"ばよかった", why:"～ばよかった is for regret about the past. Rodrigo is asking what to do now, so it’s ～ばいいですか."},
+            {v:"てほしい", why:"ほしい goes after a て-form (出して). Also, Rodrigo isn’t saying what he wants. He’s asking what to do."},
+            {v:"るべき", why:"べき goes after the dictionary form (出すべき), and it sounds stiff in a question like this. To ask what to do, use ～ばいいですか."}
           ],
-          why:"～ばいいですか asks what you should do: どこに出せばいいですか, “Where should I hand this in?”",
+          why:"You use ～ばいいですか to ask what you should do: どこに出せばいいですか, “Where should I hand this in?”",
           book:"Write the missing words: この書類（しょるい）は、どこに出せ（　）ですか。(Where should I hand this form in?)"
         }
       ],
@@ -2658,8 +2658,8 @@ ICA.addUnit({
           hint2:"Four kana. It thanks a cause for a good result.",
           q:"Type the missing word: 「よく[寝]{ね}た（　）、[風邪]{かぜ}が[治]{なお}りました。」 (“Thanks to a good sleep, my cold got better.”)",
           answer:"おかげで",
-          wrongs:[{v:"せいで", why:"せいで blames a cause for a bad result. Getting better is good news, so おかげで."}],
-          why:"おかげで credits a cause for a good result. After a verb it takes the plain form: よく[寝]{ね}たおかげで.",
+          wrongs:[{v:"せいで", why:"With せいで, you blame a cause for a bad result. Getting better is good news, so use おかげで."}],
+          why:"With おかげで, you name the cause of a good result and give it the credit. A verb before it is in the plain form: よく[寝]{ね}たおかげで.",
           hint:"Getting better is a good result.",
           book:"Write the missing word: よく寝（ね）た（　）、風邪（かぜ）が治（なお）りました。(Thanks to a good sleep, my cold got better.)"
         },
@@ -2672,16 +2672,16 @@ ICA.addUnit({
             {
               t:"Maybe because she’s tired, she often gets headaches lately.",
               ok:true,
-              why:"～せいか gives a cause the speaker suspects but isn’t sure of."
+              why:"You use ～せいか when you think something is the cause but aren’t sure."
             },
             {
               t:"Thanks to being tired, she often gets headaches lately.",
-              why:"“Thanks to” is おかげで. せいか points to a cause of a bad result, with doubt."
+              why:"“Thanks to” is おかげで. With せいか, Yến names a possible cause of something bad."
             },
-            {t:"She gets headaches so that she can rest.", why:"A purpose would use ように or ために. せいか gives a cause."},
+            {t:"She gets headaches so that she can rest.", why:"A purpose would have ように or ために. せいか is for a cause."},
             {
               t:"She is definitely tired because of her headaches.",
-              why:"The cause is tiredness, not the headaches, and か adds doubt: “perhaps because”."
+              why:"Yến’s tiredness is the cause, not the headaches. か also shows that she isn’t sure: “perhaps because”."
             }
           ]
         },
@@ -2692,10 +2692,10 @@ ICA.addUnit({
           say:"雪のせいで、電車が遅れました。",
           q:"Listen. How does the speaker feel about the cause?",
           options:[
-            {t:"They blame the snow for the delay.", ok:true, why:"せいで gives the cause of a bad result and puts the blame on it."},
-            {t:"They are grateful for the snow.", why:"Thanks would be おかげで. You heard せいで."},
-            {t:"They have no feeling about it either way.", why:"A neutral cause would be ので or から. せいで adds blame."},
-            {t:"They aren’t sure the snow was the cause.", why:"A guess would be せいか. You heard せいで."}
+            {t:"They blame the snow for the delay.", ok:true, why:"You use せいで for the cause of a bad result, and you put the blame on it."},
+            {t:"They are grateful for the snow.", why:"If they were grateful, the speaker would say おかげで. You heard せいで."},
+            {t:"They have no feeling about it either way.", why:"For a neutral cause, the speaker would use ので or から. せいで adds blame."},
+            {t:"They aren’t sure the snow was the cause.", why:"If they were only guessing, the speaker would say せいか. You heard せいで."}
           ],
           why:"You heard: [雪]{ゆき}のせいで、[電車]{でんしゃ}が[遅]{おく}れました。 (The train was late because of the snow.)",
           book:"In the app you hear: 雪のせいで、電車が遅れました。(ゆきのせいで、でんしゃがおくれました。) How does the speaker feel about the cause?"
@@ -2707,12 +2707,12 @@ ICA.addUnit({
           q:"おかげで or せいで? Look at the result in each sentence.",
           buckets:["おかげで", "せいで"],
           items:[
-            {t:"先生が[手伝]{てつだ}ってくれた（　）、レポートが早く終わりました。", b:0, why:"A good result, with thanks to the teacher: おかげで."},
-            {t:"毎日[練習]{れんしゅう}した（　）、[上手]{じょうず}になりました。", b:0, why:"A good result of your own effort: おかげで."},
-            {t:"新しいエアコンの（　）、夏も[快適]{かいてき}です。", b:0, why:"A good result: おかげで."},
-            {t:"台風の（　）、[飛行機]{ひこうき}が[欠航]{けっこう}になりました。", b:1, why:"A bad result, blamed on the typhoon: せいで."},
-            {t:"夜[遅]{おそ}くまでゲームをした（　）、[授業]{じゅぎょう}中に[眠]{ねむ}くなりました。", b:1, why:"A bad result you blame on yourself: せいで."},
-            {t:"[隣]{となり}の工事の（　）、ゆうべは[眠]{ねむ}れませんでした。", b:1, why:"A bad result blamed on the building work: せいで."}
+            {t:"先生が[手伝]{てつだ}ってくれた（　）、レポートが早く終わりました。", b:0, why:"The report was finished early thanks to the teacher. That’s a good result, so it’s おかげで."},
+            {t:"毎日[練習]{れんしゅう}した（　）、[上手]{じょうず}になりました。", b:0, why:"The speaker’s own practice led to something good, so you use おかげで."},
+            {t:"新しいエアコンの（　）、夏も[快適]{かいてき}です。", b:0, why:"The new air conditioner keeps the summer comfortable. That’s good news, so it’s おかげで."},
+            {t:"台風の（　）、[飛行機]{ひこうき}が[欠航]{けっこう}になりました。", b:1, why:"The flights were canceled, and the speaker blames the typhoon, so you need せいで."},
+            {t:"夜[遅]{おそ}くまでゲームをした（　）、[授業]{じゅぎょう}中に[眠]{ねむ}くなりました。", b:1, why:"Getting sleepy in class is a bad result, and you blame yourself for it, so it’s せいで."},
+            {t:"[隣]{となり}の工事の（　）、ゆうべは[眠]{ねむ}れませんでした。", b:1, why:"The speaker couldn’t sleep and blames the building work, so you need せいで."}
           ]
         },
         {
@@ -2724,11 +2724,11 @@ ICA.addUnit({
           answer:"せいで",
           hint:"A bad result, and Aoi blames the cause.",
           wrongs:[
-            {v:"おかげで", why:"おかげで credits a cause for a good result. With a bad result it sounds sarcastic. Aoi is simply disappointed: せいで."},
-            {v:"ので", why:"ので doesn’t follow a noun + の like this (台風なので would be needed), and it is neutral. For blame, use 台風のせいで."},
-            {v:"せいか", why:"せいか means “perhaps because”. Aoi knows the typhoon was the cause: せいで."}
+            {v:"おかげで", why:"You use おかげで for a good result. With a bad result, it sounds sarcastic. Aoi is just disappointed, so it’s せいで."},
+            {v:"ので", why:"ので can’t come after a noun and の like this (you’d need 台風なので), and it’s neutral. To blame something, use 台風のせいで."},
+            {v:"せいか", why:"せいか means “perhaps because”. Aoi knows that the typhoon was the cause, so it’s せいで."}
           ],
-          why:"Noun + のせいで: the cause of a bad result, with blame. 台風のせいで、[旅行]{りょこう}に行けませんでした.",
+          why:"After a noun, you use のせいで to blame something for a bad result: 台風のせいで、[旅行]{りょこう}に行けませんでした.",
           book:"Write the missing words: 台風の（　）、旅行（りょこう）に行けませんでした。(I couldn’t go on my trip because of the typhoon.)"
         },
         {
@@ -2737,10 +2737,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Fill the gap to say “The more you practice, the better you get.” 「[練習]{れんしゅう}（　）、[上手]{じょうず}になります。」",
           options:[
-            {t:"すればするほど", ok:true, why:"The ば-form first (すれば), then the dictionary form + ほど (するほど)."},
-            {t:"すればしたほど", why:"The second verb stays in the dictionary form: するほど."},
-            {t:"するほどすれば", why:"The order is reversed. The ば-form comes first: すればするほど."},
-            {t:"すれば[練習]{れんしゅう}ほど", why:"ほど follows a verb or adjective here, not the noun [練習]{れんしゅう}. Repeat the verb: すればするほど."}
+            {t:"すればするほど", ok:true, why:"You say the ば-form first (すれば), and then the dictionary form with ほど (するほど)."},
+            {t:"すればしたほど", why:"The second verb has to be in the dictionary form: するほど."},
+            {t:"するほどすれば", why:"The two parts are in the wrong order. The ば-form comes first: すればするほど."},
+            {t:"すれば[練習]{れんしゅう}ほど", why:"In this pattern, ほど goes after a verb or an adjective, not after the noun [練習]{れんしゅう}. Repeat the verb: すればするほど."}
           ]
         },
         {
@@ -2752,10 +2752,10 @@ ICA.addUnit({
           answer:"よむ",
           accept:["読む"],
           wrongs:[
-            {v:"よめば", why:"The ば-form comes only once. The second verb is the dictionary form: 読めば読むほど."},
-            {v:"よんだ", why:"After the ば-form, repeat the verb in the dictionary form, not the past: 読めば読むほど."}
+            {v:"よめば", why:"You use the ば-form only once. The second verb is in the dictionary form: 読めば読むほど."},
+            {v:"よんだ", why:"After the ば-form, you repeat the verb in the dictionary form, not in the past: 読めば読むほど."}
           ],
-          why:"～ば～ほど: the ば-form, then the same verb in the dictionary form, then ほど: 読めば読むほど, “the more I read”.",
+          why:"In ～ば～ほど, you use the ば-form, then the same verb in the dictionary form, and then ほど: 読めば読むほど, “the more I read”.",
           hint:"Repeat the verb: first the ば-form, then the dictionary form.",
           book:"Write the missing word for “The more I read this book, the more interesting it gets”: この本は、読めば（　）ほど面白（おもしろ）い。"
         },
@@ -2769,11 +2769,11 @@ ICA.addUnit({
           accept:["広ければ"],
           hint:"い-adjectives: drop い, add ければ.",
           wrongs:[
-            {v:"ひろいば", why:"The ば-form of an い-adjective is ～ければ: 広ければ."},
-            {v:"ひろくて", why:"The pattern needs the ば-form first: 広ければ広いほど."},
-            {v:"ひろかったら", why:"～ば～ほど uses the ば-form: 広ければ広いほど."}
+            {v:"ひろいば", why:"い-adjectives make their ば-form with ～ければ: 広ければ."},
+            {v:"ひろくて", why:"You need the ば-form first in this pattern: 広ければ広いほど."},
+            {v:"ひろかったら", why:"This pattern takes the ば-form, not たら: 広ければ広いほど."}
           ],
-          why:"い-adjective ば-form: 広い → 広ければ. Then the plain form + ほど: 広ければ広いほどいい, “the bigger, the better”.",
+          why:"The ば-form of 広い is 広ければ. After it, you say the plain form with ほど: 広ければ広いほどいい, “the bigger, the better”.",
           book:"Write the ば-form of 広い (ひろい, big): 部屋は（　）広いほどいい。(The bigger the room, the better.)"
         },
         {
@@ -2783,10 +2783,10 @@ ICA.addUnit({
           say:"練習すればするほど、上手になります。",
           q:"Listen. What does the speaker say about practice?",
           options:[
-            {t:"The more you practice, the better you get.", ok:true, why:"～ば～ほど: as one thing grows, so does the other."},
+            {t:"The more you practice, the better you get.", ok:true, why:"With ～ば～ほど, you say that one thing grows as the other one grows."},
             {t:"You only need to practice once.", why:"“All you need to do” would be ～ばいい. You heard すればするほど."},
-            {t:"You should practice more.", why:"Advice would be ～たほうがいい or べき. This is a general statement."},
-            {t:"Practice doesn’t help.", why:"[上手]{じょうず}になります: you get better."}
+            {t:"You should practice more.", why:"For advice, the speaker would use ～たほうがいい or べき. This is a general statement."},
+            {t:"Practice doesn’t help.", why:"[上手]{じょうず}になります means that you get better, so practice does help."}
           ],
           why:"You heard: [練習]{れんしゅう}すればするほど、[上手]{じょうず}になります。 (The more you practice, the better you get.)",
           book:"In the app you hear: 練習すればするほど、上手になります。(れんしゅうすればするほど、じょうずになります。) What does the speaker say about practice?"
@@ -2799,13 +2799,13 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "[今日]{きょう}は雨の",
-            {t:"おかげで", flag:true, why:"The result (a canceled match) is bad, and Cheska is disappointed. Use せいで, or neutral ので: 雨のせいで."},
+            {t:"おかげで", flag:true, why:"The match was canceled, and Cheska is disappointed, so the result is bad. Use せいで, or the neutral ので: 雨のせいで."},
             "、[試合]{しあい}が中止になって[残念]{ざんねん}だった。でも、[友達]{ともだち}が電話をくれた",
-            {t:"おかげで", flag:false, why:"Fine: a good result (feeling better) thanks to a friend."},
+            {t:"おかげで", flag:false, why:"This phrase is right. Cheska feels better thanks to a friend, and that’s a good result."},
             "、元気が出た。[友達]{ともだち}には、また[試合]{しあい}を",
-            {t:"見に[来]{き}てほしい", flag:false, why:"Fine: Cheska wants her friend to come and watch: ～てほしい."},
+            {t:"見に[来]{き}てほしい", flag:false, why:"There’s no mistake here. Cheska wants her friend to come and watch, so she uses ～てほしい."},
             "。[練習]{れんしゅう}は",
-            {t:"するほどすれば", flag:true, why:"The order is reversed. The ば-form comes first, then the dictionary form + ほど: すればするほど."},
+            {t:"するほどすれば", flag:true, why:"The two parts are in the wrong order. The ば-form comes first, and then the dictionary form with ほど: すればするほど."},
             "、[上手]{じょうず}になると思う。"
           ]
         }
@@ -3007,10 +3007,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Aoi is writing a report on Japan’s aging society. Choose the particle: 「日本の[高齢化]{こうれいか}（　）レポートを書いています。」",
           options:[
-            {t:"についての", ok:true, why:"The aging society is the content of the report, and before a noun (レポート) について becomes についての."},
-            {t:"について", why:"について ends in a て-form, so it can’t go straight before the noun レポート. Add の."},
-            {t:"に[対]{たい}する", why:"に[対]{たい}する marks a target that an attitude or action is aimed at. A report is about its content: についての."},
-            {t:"に[対]{たい}して", why:"に[対]{たい}して marks a target, and before a noun it would become に[対]{たい}する. The report is about its content: についての."}
+            {t:"についての", ok:true, why:"The report is about the aging society. Before a noun (レポート), について becomes についての."},
+            {t:"について", why:"について ends in a て-form, so it can’t go straight before the noun レポート. You need to add の."},
+            {t:"に[対]{たい}する", why:"に[対]{たい}する is for a target that an attitude or action is aimed at. Aoi’s report has a topic, so you need についての."},
+            {t:"に[対]{たい}して", why:"に[対]{たい}して is for a target, and before a noun it would be に[対]{たい}する. Aoi’s report has a topic, so use についての."}
           ]
         },
         {
@@ -3020,10 +3020,10 @@ ICA.addUnit({
           say:"このアプリについて、どう思いますか。",
           q:"Listen. What is the speaker asking?",
           options:[
-            {t:"Your opinion about an app", ok:true, why:"について gives the topic: “What do you think about this app?”"},
-            {t:"How to download an app", why:"どう思いますか asks what you think, not how to do something."},
-            {t:"Whether you are kind to app users", why:"Kindness aimed at someone would use に[対]{たい}して. について gives a topic."},
-            {t:"Who made the app", why:"Asking who made it would use だれが作りましたか."}
+            {t:"Your opinion about an app", ok:true, why:"について gives the topic, so the speaker is asking “What do you think about this app?”"},
+            {t:"How to download an app", why:"With どう思いますか, you ask what someone thinks, not how to do something."},
+            {t:"Whether you are kind to app users", why:"If the question were about kindness to someone, you’d hear に[対]{たい}して. について gives a topic."},
+            {t:"Who made the app", why:"To ask who made it, the speaker would say だれが作りましたか."}
           ],
           why:"You heard: このアプリについて、どう[思]{おも}いますか。 (What do you think about this app?)",
           book:"In the app you hear: このアプリについて、どう思いますか。(このアプリについて、どうおもいますか。) What is the speaker asking?"
@@ -3037,11 +3037,11 @@ ICA.addUnit({
           answer:"について",
           hint:"The festivals are the topic of the report.",
           wrongs:[
-            {v:"にたいして", why:"に[対]{たい}して marks a target that an attitude or reaction is aimed at. A report is about its content: について."},
-            {v:"についての", why:"についての goes straight before a noun. Here a comma and the verb phrase follow, so について."},
-            {v:"を", why:"レポートを already has を. The festivals are the topic: について."}
+            {v:"にたいして", why:"に[対]{たい}して is for a target that an attitude or reaction is aimed at. Cheska’s report has a topic, so it’s について."},
+            {v:"についての", why:"You use についての straight before a noun. Here a comma and the verb phrase come next, so it’s について."},
+            {v:"を", why:"The sentence already has を after レポート. The festivals are the topic, so they take について."}
           ],
-          why:"について marks the content of writing, talking and research: 日本の[祭]{まつ}りについて、レポートを書きました.",
+          why:"You use について for what someone writes, talks or does research about: 日本の[祭]{まつ}りについて、レポートを書きました.",
           book:"Write the missing particle: 日本の祭（まつ）り（　）、レポートを書きました。(I wrote a report about Japanese festivals.)"
         },
         {
@@ -3051,9 +3051,9 @@ ICA.addUnit({
           say:"子どもに対して、厳しすぎると思います。",
           q:"Listen. What is the speaker’s opinion?",
           options:[
-            {t:"Someone is too strict with children.", ok:true, why:"に[対]{たい}して marks the target of an attitude: too strict toward children."},
-            {t:"Children are too strict.", why:"The children are the target (に[対]{たい}して), not the ones who are strict."},
-            {t:"Rules about children are too strict.", why:"No rules are mentioned. に[対]{たい}して points at the children as the target."},
+            {t:"Someone is too strict with children.", ok:true, why:"に[対]{たい}して shows who the attitude is aimed at, so someone is too strict toward children."},
+            {t:"Children are too strict.", why:"Someone is strict with the children (に[対]{たい}して). The children aren’t the strict ones."},
+            {t:"Rules about children are too strict.", why:"The speaker doesn’t mention any rules. に[対]{たい}して shows that the children are the target."},
             {
               t:"Children should be stricter with themselves.",
               why:"The speaker says someone is too strict (すぎる) with them, not that they should be stricter."
@@ -3072,11 +3072,11 @@ ICA.addUnit({
           accept:["に対して", "に対し"],
           hint:"The customers are the people the polite manner is aimed at.",
           wrongs:[
-            {v:"について", why:"について would make the customers the topic: “use polite language about customers”. They are the target: に[対]{たい}して."},
-            {v:"にとって", why:"にとって needs an evaluation (important, hard) and comes in the next lesson. A manner aimed at someone is に[対]{たい}して."},
-            {v:"にたいする", why:"に[対]{たい}する goes straight before a noun. Here the verb phrase follows: に[対]{たい}して."}
+            {v:"について", why:"With について, the customers would be the topic: “use polite language about customers”. The staff speak to them, so it’s に[対]{たい}して."},
+            {v:"にとって", why:"にとって needs an evaluation (important, hard), and it comes in the next lesson. When you behave in some way toward someone, use に[対]{たい}して."},
+            {v:"にたいする", why:"You use に[対]{たい}する straight before a noun. Here the verb phrase comes next, so it’s に[対]{たい}して."}
           ],
-          why:"に[対]{たい}して marks the target of an attitude or action: お[客]{きゃく}さんに[対]{たい}して[丁寧]{ていねい}な[言葉]{ことば}を使う.",
+          why:"You use に[対]{たい}して for the person that an attitude or action is aimed at: お[客]{きゃく}さんに[対]{たい}して[丁寧]{ていねい}な[言葉]{ことば}を使う.",
           book:"Write the missing particle: 店員（てんいん）は、お客（きゃく）さん（　）丁寧（ていねい）な言葉を使います。(Store staff use polite language with customers.)"
         },
         {
@@ -3089,11 +3089,11 @@ ICA.addUnit({
           accept:["のに対して", "のに対し"],
           hint:"A plain form + の + に[対]{たい}して.",
           wrongs:[
-            {v:"にたいして", why:"After a plain form like 長い, you need の first: 長いのに[対]{たい}して."},
-            {v:"のに", why:"のに alone means “even though”, which doesn’t fit a simple contrast. Add に[対]{たい}して: “whereas”."},
-            {v:"について", why:"について means “about”. A contrast between two facts is ～のに[対]{たい}して."}
+            {v:"にたいして", why:"After a plain form like 長い, you need の before に[対]{たい}して: 長いのに[対]{たい}して."},
+            {v:"のに", why:"のに alone means “even though”, and that doesn’t fit a simple contrast. Add に[対]{たい}して to say “whereas”."},
+            {v:"について", why:"について means “about”. To contrast two facts, use ～のに[対]{たい}して."}
           ],
-          why:"～のに[対]{たい}して sets two facts side by side: [昼]{ひる}が長いのに[対]{たい}して、冬は[短]{みじか}い.",
+          why:"With ～のに[対]{たい}して, you put two facts next to each other and compare them: [昼]{ひる}が長いのに[対]{たい}して、冬は[短]{みじか}い.",
           book:"Write the missing words for “whereas”: 夏は昼（ひる）が長い（　）、冬は短（みじか）い。"
         },
         {
@@ -3103,12 +3103,12 @@ ICA.addUnit({
           q:"について or に[対]{たい}して? Sort each phrase by the particle that fits the gap.",
           buckets:["について", "に[対]{たい}して"],
           items:[
-            {t:"[試験]{しけん}の[結果]{けっか}（　）話す", b:0, why:"Talking about a topic: について."},
-            {t:"この町の[歴史]{れきし}（　）[調]{しら}べる", b:0, why:"Research is about content: について."},
-            {t:"[留学]{りゅうがく}（　）[質問]{しつもん}する", b:0, why:"The topic of the questions: について."},
-            {t:"子ども（　）[優]{やさ}しい", b:1, why:"Kindness aimed at children: に[対]{たい}して."},
-            {t:"[値上]{ねあ}げ（　）[抗議]{こうぎ}する", b:1, why:"Protesting against a target: に[対]{たい}して."},
-            {t:"[目上]{めうえ}の人 (people above you)（　）[失礼]{しつれい}だ", b:1, why:"Rudeness aimed at someone: に[対]{たい}して."}
+            {t:"[試験]{しけん}の[結果]{けっか}（　）話す", b:0, why:"The results are the topic that you talk about, so it’s について."},
+            {t:"この町の[歴史]{れきし}（　）[調]{しら}べる", b:0, why:"When you do research, you look into a topic, so you need について."},
+            {t:"[留学]{りゅうがく}（　）[質問]{しつもん}する", b:0, why:"The questions are about studying abroad, so it’s について."},
+            {t:"子ども（　）[優]{やさ}しい", b:1, why:"Someone is kind to the children, so the children take に[対]{たい}して."},
+            {t:"[値上]{ねあ}げ（　）[抗議]{こうぎ}する", b:1, why:"You protest against something, so it takes に[対]{たい}して."},
+            {t:"[目上]{めうえ}の人 (people above you)（　）[失礼]{しつれい}だ", b:1, why:"Someone is rude to these people, so they take に[対]{たい}して."}
           ]
         }
       ],
@@ -3369,12 +3369,12 @@ ICA.addUnit({
           type:"mcq",
           q:"Choose the particle: 「[交換留学生]{こうかんりゅうがくせい}（　）日本に[来]{き}ました。」 (I came to Japan as an exchange student.)",
           options:[
-            {t:"として", ok:true, why:"として gives the role or status in which you came."},
+            {t:"として", ok:true, why:"You use として to say in which role or status you came."},
             {
               t:"にとって",
-              why:"にとって gives the point of view of a judgment, and it needs an evaluation such as 大切 or [難]{むずか}しい, not an action like coming."
+              why:"にとって shows whose point of view it is. It needs an evaluation such as 大切 or [難]{むずか}しい, not an action like coming."
             },
-            {t:"について", why:"について gives the topic of talking or thinking. Coming to Japan isn’t “about” being a student."},
+            {t:"について", why:"について is for a topic that you talk or think about. You didn’t come to Japan “about” being a student."},
             {t:"によって", why:"によって means “depending on” or “by means of”. You didn’t come by means of being a student."}
           ]
         },
@@ -3386,10 +3386,10 @@ ICA.addUnit({
           q:"Type the missing particle: 「チェスカさんは[大学院生]{だいがくいんせい}（　）日本に[来]{き}ました。」 (“Cheska came to Japan as a graduate student.”)",
           answer:"として",
           wrongs:[
-            {v:"について", why:"について means “about”, a topic you talk or write about. A role or status is として."},
-            {v:"にとって", why:"にとって means “for, from someone’s point of view”, before an evaluation. A role is として."}
+            {v:"について", why:"について means “about”, so it’s for a topic that you talk or write about. For a role or status, use として."},
+            {v:"にとって", why:"にとって means “for, from someone’s point of view”, and an evaluation comes after it. For a role, use として."}
           ],
-          why:"として gives a role or status: [大学院生]{だいがくいんせい}として, “as a graduate student”.",
+          why:"You use として for a role or status: [大学院生]{だいがくいんせい}として, “as a graduate student”.",
           hint:"A role or status.",
           book:"Write the missing particle: チェスカさんは大学院生（だいがくいんせい）（　）日本に来ました。(Cheska came to Japan as a graduate student.)"
         },
@@ -3403,14 +3403,14 @@ ICA.addUnit({
             {
               t:"Family is the most important thing to them.",
               ok:true,
-              why:"にとって + an evaluation (大切): “For me, my family is the most important thing.”"
+              why:"The speaker uses にとって with an evaluation (大切): “For me, my family is the most important thing.”"
             },
             {
               t:"They are the most important person in their family.",
-              why:"The family is what is important; 私にとって gives the speaker’s point of view."
+              why:"The family is the important thing here. 私にとって shows that it’s the speaker’s point of view."
             },
-            {t:"They are kind to their family.", why:"Kindness aimed at someone would use に[対]{たい}して and 親切."},
-            {t:"They work for their family.", why:"Working for someone would be 家族のために[働]{はたら}く."}
+            {t:"They are kind to their family.", why:"For kindness to someone, the speaker would use に[対]{たい}して and 親切."},
+            {t:"They work for their family.", why:"“I work for my family” would be 家族のために[働]{はたら}く."}
           ],
           why:"You heard: [私]{わたし}にとって、[家族]{かぞく}が[一番]{いちばん}[大切]{たいせつ}です。 (For me, my family is the most important thing.)",
           book:"In the app you hear: 私にとって、家族が一番大切です。(わたしにとって、かぞくがいちばんたいせつです。) What is the speaker saying?"
@@ -3425,11 +3425,11 @@ ICA.addUnit({
           wrongs:[
             {
               v:"にたいして",
-              why:"に[対]{たい}して is for actions and attitudes aimed at someone (kind to, strict with). A judgment from someone’s point of view takes にとって."
+              why:"You use に[対]{たい}して for actions and attitudes toward someone (kind to, strict with). When you judge something from someone’s point of view, use にとって."
             },
-            {v:"について", why:"について means “about”. Here you judge how hard something is for a group of people: にとって."}
+            {v:"について", why:"について means “about”. Here you say how hard something is for a group of people, so it’s にとって."}
           ],
-          why:"にとって + an evaluation (hard, important, easy) means “for, from the point of view of”: [留学生]{りゅうがくせい}にとって[大変]{たいへん}. にとっては, with は, is also fine: it makes the group a topic of contrast (“for international students, at least”).",
+          why:"にとって with an evaluation (hard, important, easy) means “for, from the point of view of”: [留学生]{りゅうがくせい}にとって[大変]{たいへん}. にとっては is also fine. The は adds a contrast (“for international students, at least”).",
           hint:"A judgment (hard work) from a group’s point of view.",
           book:"Write the missing particle: 留学生（りゅうがくせい）（　）、日本の銀行の手続（てつづ）きは大変です。(For international students, bank procedures in Japan are hard work.)"
         },
@@ -3440,12 +3440,12 @@ ICA.addUnit({
           q:"にとって or に[対]{たい}して?",
           buckets:["にとって", "に[対]{たい}して"],
           items:[
-            {t:"子ども（　）、この本は少し[難]{むずか}しい。", b:0, why:"An evaluation (difficult) from the children’s point of view: にとって."},
-            {t:"私（　）大切な人", b:0, why:"Important, judged from my point of view: にとって."},
-            {t:"[留学生]{りゅうがくせい}（　）、[部屋]{へや}を[探]{さが}すのは[大変]{たいへん}だ。", b:0, why:"Hard, from the students’ point of view: にとって."},
-            {t:"子ども（　）親切な先生", b:1, why:"Kindness aimed at the children: に[対]{たい}して."},
-            {t:"[目上]{めうえ}の人 (people above you)（　）[失礼]{しつれい}な[態度]{たいど}", b:1, why:"A rude attitude aimed at someone: に[対]{たい}して."},
-            {t:"新しい[制度]{せいど}（　）、[反対]{はんたい}の[声]{こえ}が上がっている。", b:1, why:"Objections aimed at the new system: に[対]{たい}して marks the target."}
+            {t:"子ども（　）、この本は少し[難]{むずか}しい。", b:0, why:"The book is difficult from the children’s point of view, so it’s にとって."},
+            {t:"私（　）大切な人", b:0, why:"This person is important from my point of view, so you need にとって."},
+            {t:"[留学生]{りゅうがくせい}（　）、[部屋]{へや}を[探]{さが}すのは[大変]{たいへん}だ。", b:0, why:"It’s hard for the students, and that’s an evaluation from their point of view, so you use にとって."},
+            {t:"子ども（　）親切な先生", b:1, why:"The teacher is kind to the children, so they take に[対]{たい}して."},
+            {t:"[目上]{めうえ}の人 (people above you)（　）[失礼]{しつれい}な[態度]{たいど}", b:1, why:"Someone has a rude attitude toward these people, so you need に[対]{たい}して."},
+            {t:"新しい[制度]{せいど}（　）、[反対]{はんたい}の[声]{こえ}が上がっている。", b:1, why:"People object to the new system, so the system takes に[対]{たい}して."}
           ]
         },
         {
@@ -3454,10 +3454,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A sign at a tourist office says: 「店によっては、カードが使えません。」 What does it mean?",
           options:[
-            {t:"Some stores don’t accept cards.", ok:true, why:"によっては means “in some cases, depending on”: it picks out some stores, not all."},
-            {t:"No stores accept cards.", why:"によっては doesn’t cover the whole group. “No stores” would be どの店でもカードが使えません."},
-            {t:"Because of the stores, cards can’t be used.", why:"によっては isn’t a cause here. It means “depending on the store”."},
-            {t:"You can’t use cards to pay for stores.", why:"The stores are the variable (“depending on the store”), not the thing being paid for."}
+            {t:"Some stores don’t accept cards.", ok:true, why:"によっては means “in some cases, depending on”, so the sign is about some stores and not all of them."},
+            {t:"No stores accept cards.", why:"によっては doesn’t include every store. “No stores” would be どの店でもカードが使えません."},
+            {t:"Because of the stores, cards can’t be used.", why:"によっては doesn’t give a cause here. It means “depending on the store”."},
+            {t:"You can’t use cards to pay for stores.", why:"It depends on the store whether you can use a card. You aren’t paying for the stores."}
           ]
         },
         {
@@ -3466,10 +3466,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Choose the form before the noun: 「[地震]{じしん}（　）[被害]{ひがい}は大きかった。」 (The damage from the earthquake was severe.)",
           options:[
-            {t:"による", ok:true, why:"Before a noun, によって becomes による."},
-            {t:"によって", why:"によって is a て-form, so it links to a verb or a clause, not straight to a noun such as [被害]{ひがい}."},
-            {t:"にとる", why:"にとって comes from とる, but its form before a noun is にとっての, and it means “for”, not “caused by”."},
-            {t:"によるの", why:"による goes straight before the noun, with no の."}
+            {t:"による", ok:true, why:"によって becomes による before a noun."},
+            {t:"によって", why:"によって is a て-form. It can go before a verb or a clause, but not straight before a noun such as [被害]{ひがい}."},
+            {t:"にとる", why:"にとって does come from とる, but before a noun you say にとっての. It also means “for”, not “caused by”."},
+            {t:"によるの", why:"You put による straight before the noun, without の."}
           ]
         },
         {
@@ -3480,10 +3480,10 @@ ICA.addUnit({
           q:"Type the missing particle: 「人（　）、考え方が[違]{ちが}います。」 (“Ways of thinking differ from person to person.”)",
           answer:["によって", "により"],
           wrongs:[
-            {v:"にとって", why:"にとって is “for, from someone’s point of view”, before an evaluation. “Depending on” is によって."},
-            {v:"について", why:"について means “about”. For things that vary from one person (or country, or store) to the next, use によって."}
+            {v:"にとって", why:"にとって means “for, from someone’s point of view”, and an evaluation comes after it. For “depending on”, use によって."},
+            {v:"について", why:"について means “about”. When something is different from one person (or country, or store) to the next, use によって."}
           ],
-          why:"によって with a verb like [違]{ちが}う or [変]{か}わる means “depending on”: 人によって[違]{ちが}う, “it differs from person to person”. (により is the more formal, written form.)",
+          why:"With a verb like [違]{ちが}う or [変]{か}わる, によって means “depending on”: 人によって[違]{ちが}う, “it differs from person to person”. (により is the more formal, written form.)",
           hint:"Something that varies from one person to the next.",
           book:"Write the missing particle: 人（　）、考え方が違（ちが）います。(Ways of thinking differ from person to person.)"
         },
@@ -3494,10 +3494,10 @@ ICA.addUnit({
           say:"店によって、値段が違います。",
           q:"Listen. What does the speaker say about prices?",
           options:[
-            {t:"They differ from store to store.", ok:true, why:"によって + [違]{ちが}う: “depending on the store, the price differs”."},
-            {t:"The stores set them all the same.", why:"[違]{ちが}います means they are different."},
-            {t:"Some stores don’t show prices.", why:"Nothing is said about showing prices. によって goes with a verb of difference."},
-            {t:"According to the store, prices will rise.", why:"“According to” would be によると, often with そうだ. You heard によって."}
+            {t:"They differ from store to store.", ok:true, why:"The speaker uses によって with [違]{ちが}う: “depending on the store, the price differs”."},
+            {t:"The stores set them all the same.", why:"[違]{ちが}います means that the prices are different."},
+            {t:"Some stores don’t show prices.", why:"The speaker doesn’t say anything about showing prices. They use によって with a verb of difference."},
+            {t:"According to the store, prices will rise.", why:"“According to” would be によると, often with そうだ at the end. You heard によって."}
           ],
           why:"You heard: [店]{みせ}によって、[値段]{ねだん}が[違]{ちが}います。 (Prices differ from store to store.)",
           book:"In the app you hear: 店によって、値段が違います。(みせによって、ねだんがちがいます。) What does the speaker say about prices?"
@@ -3508,11 +3508,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with the particle that fills the gap.",
           pairs:[
-            ["[通訳]{つうやく}（　）[働]{はたら}いています。 (I work as an interpreter.)", "として", "A role: として."],
-            ["この町の[歴史]{れきし}（　）[調]{しら}べています。 (I’m researching this town’s history.)", "について", "The content of research: について."],
-            ["私（　）、この写真は[宝物]{たからもの}です。 (To me, this photo is a treasure.)", "にとって", "An evaluation from my point of view: にとって."],
-            ["国（　）、[習慣]{しゅうかん}が[違]{ちが}います。 (Customs differ from country to country.)", "によって", "Depending on: によって."],
-            ["お[客様]{きゃくさま}（　）、[丁寧]{ていねい}に話してください。 (Please speak politely to customers.)", "に対して", "The target of your manner: に[対]{たい}して."]
+            ["[通訳]{つうやく}（　）[働]{はたら}いています。 (I work as an interpreter.)", "として", "“Interpreter” is a role, so the gap needs として."],
+            ["この町の[歴史]{れきし}（　）[調]{しら}べています。 (I’m researching this town’s history.)", "について", "The town’s history is the topic of the research, so it takes について."],
+            ["私（　）、この写真は[宝物]{たからもの}です。 (To me, this photo is a treasure.)", "にとって", "This is an evaluation from my point of view, so it’s にとって."],
+            ["国（　）、[習慣]{しゅうかん}が[違]{ちが}います。 (Customs differ from country to country.)", "によって", "The customs depend on the country, so you use によって."],
+            ["お[客様]{きゃくさま}（　）、[丁寧]{ていねい}に話してください。 (Please speak politely to customers.)", "に対して", "You’re polite toward the customers, so they take に[対]{たい}して."]
           ]
         },
         {
@@ -3523,18 +3523,18 @@ ICA.addUnit({
           ask:"is wrong",
           parts:[
             "私は日本の[文化]{ぶんか}",
-            {t:"に[対]{たい}して[調]{しら}べました", flag:true, why:"Research is about content, so use について: 日本の[文化]{ぶんか}について[調]{しら}べました."},
+            {t:"に[対]{たい}して[調]{しら}べました", flag:true, why:"Japanese culture is the topic of Cheska’s research, so she should use について: 日本の[文化]{ぶんか}について[調]{しら}べました."},
             "。[習慣]{しゅうかん}は[地方]{ちほう}",
-            {t:"によって[違]{ちが}います", flag:false, why:"Fine: によって for “depending on”."},
+            {t:"によって[違]{ちが}います", flag:false, why:"This phrase is right, because によって means “depending on” here."},
             "。外国人",
-            {t:"にとって、日本の電車はとても[便利]{べんり}です", flag:false, why:"Fine: にとって with an evaluation (convenient)."},
+            {t:"にとって、日本の電車はとても[便利]{べんり}です", flag:false, why:"There’s no mistake here. にとって goes with an evaluation (convenient)."},
             "。でも、[地震]{じしん}",
-            {t:"による[被害]{ひがい}", flag:false, why:"Fine: によって becomes による before a noun."},
+            {t:"による[被害]{ひがい}", flag:false, why:"Cheska got this right, because によって becomes による before a noun."},
             "も多いです。私",
             {
               t:"にとって、[防災]{ぼうさい}の[教育]{きょういく}に[賛成]{さんせい}です",
               flag:true,
-              why:"にとって needs an evaluation, not a statement of your own opinion. Use は: 私は、[防災]{ぼうさい}の[教育]{きょういく}に[賛成]{さんせい}です."
+              why:"にとって needs an evaluation, but here Cheska gives her own opinion. Use は: 私は、[防災]{ぼうさい}の[教育]{きょういく}に[賛成]{さんせい}です."
             },
             "。"
           ]
@@ -3584,10 +3584,10 @@ ICA.addUnit({
       level:1,
       q:"Rodrigo has a cold. Which word fits? 「早く[風邪]{かぜ}が[治]{なお}る（　）、[薬]{くすり}を飲んで[寝]{ね}ました。」",
       options:[
-        {t:"ために", why:"[治]{なお}る (get better) isn’t something you can just do at will. The two-question test sends it to ように."},
-        {t:"ことに", why:"～ことにする reports a decision. ことに alone can’t join a hoped-for result to an action."},
-        {t:"ところ", why:"ところ marks a moment in an action (about to, in the middle, just after), not a purpose."},
-        {t:"ように", ok:true, why:"The first half is a result he hopes for, not an action he chooses, so ように: “so that my cold gets better quickly”."}
+        {t:"ために", why:"You can’t just decide to get better ([治]{なお}る). If you ask the two questions from the lesson, you end up with ように."},
+        {t:"ことに", why:"～ことにする reports a decision. On its own, ことに can’t connect a result that you hope for with an action."},
+        {t:"ところ", why:"ところ is for a moment in an action (about to, in the middle, just after), not for a purpose."},
+        {t:"ように", ok:true, why:"Rodrigo hopes for this result, but he can’t choose it like an action, so it’s ように: “so that my cold gets better quickly”."}
       ]
     },
     {
@@ -3598,18 +3598,18 @@ ICA.addUnit({
       options:[
         {
           t:"News: she has become able to study abroad",
-          why:"That would be [留学]{りゅうがく}できるようになりました, a change that has happened. ～ますように on its own is a wish."
+          why:"For news like that, Mariya would write [留学]{りゅうがく}できるようになりました, a change that has happened. ～ますように on its own is a wish."
         },
         {
           t:"A wish: “May I be able to study abroad”",
           ok:true,
-          why:"～ますように at the end of a sentence is a wish or prayer, the kind people write on [絵馬]{えま} at shrines."
+          why:"When a sentence ends in ～ますように, it’s a wish or a prayer. People write wishes like this on [絵馬]{えま} at shrines."
         },
         {
           t:"An announcement: it has been decided that she will go",
-          why:"That would be [留学]{りゅうがく}することになりました: a decision presented as the way things worked out."
+          why:"For this, Mariya would write [留学]{りゅうがく}することになりました, which presents a decision as the way things worked out."
         },
-        {t:"A promise to herself to make more effort", why:"A promise or effort is ～ようにします. ～ますように on a plaque is a wish."}
+        {t:"A promise to herself to make more effort", why:"For a promise or an effort, Mariya would use ～ようにします. On a plaque, ～ますように is a wish."}
       ]
     },
     {
@@ -3621,14 +3621,14 @@ ICA.addUnit({
         {
           t:"Shioura has many stores, whereas Shiojima has few",
           ok:true,
-          why:"After a plain form + の, ～のに[対]{たい}して sets two facts against each other: “whereas”."
+          why:"After a plain form and の, ～に[対]{たい}して contrasts two facts: “whereas”."
         },
         {
           t:"Shiojima has few stores because Shioura has so many",
-          why:"のに[対]{たい}して puts two facts side by side. It doesn’t say that one causes the other."
+          why:"With のに[対]{たい}して, you put two facts next to each other. You don’t say that one causes the other."
         },
-        {t:"Shioura’s stores are aimed at people from Shiojima", why:"に[対]{たい}して can mark a target, but after a plain form + の it means “whereas”."},
-        {t:"Shiojima has about as many stores as Shioura", why:"多い and 少ない are opposites: the sentence contrasts the two places."}
+        {t:"Shioura’s stores are aimed at people from Shiojima", why:"に[対]{たい}して can show who something is aimed at. But after a plain form and の, it means “whereas”."},
+        {t:"Shiojima has about as many stores as Shioura", why:"多い and 少ない are opposites, so Mariya is saying that the two places are different."}
       ]
     },
     {
@@ -3637,10 +3637,10 @@ ICA.addUnit({
       level:1,
       q:"Toby says 「毎朝、新聞を読むことにしています。」 What does he mean?",
       options:[
-        {t:"It’s a rule he set himself, and he keeps it", ok:true, why:"～ことにしている is a rule or routine the speaker decided on and keeps up."},
-        {t:"It’s a rule his school set for students", why:"A rule made by others is ～ことになっている."},
-        {t:"He made the decision just this morning", why:"One decision is ～ことにした. ～ことにしている is a rule that holds."},
-        {t:"He is just about to read the paper", why:"That would be 読むところです, the moment just before an action."}
+        {t:"It’s a rule he set himself, and he keeps it", ok:true, why:"You use ～ことにしている for a rule or routine that you decided on yourself and keep up."},
+        {t:"It’s a rule his school set for students", why:"For a rule that other people made, Toby would use ～ことになっている."},
+        {t:"He made the decision just this morning", why:"For one decision, Toby would say ～ことにした. ～ことにしている is for a rule that holds."},
+        {t:"He is just about to read the paper", why:"“Just about to” would be 読むところです, for the moment just before an action."}
       ]
     },
     {
@@ -3649,10 +3649,10 @@ ICA.addUnit({
       level:3,
       q:"Mariya has made up her mind to apply for an exchange program, and she plans to write the essay next week. Which pair fits? 「[交換留学]{こうかんりゅうがく}に[申]{もう}し[込]{こ}む（ A ）。来週、作文を書く（ B ）です。」",
       options:[
-        {t:"A: ことになりました · B: はず", why:"ことになりました presents the choice as made by others or by circumstances, and はず is an expectation, not a plan."},
-        {t:"A: ようにしました · B: つもり", why:"～ようにする is an effort to make something happen. A one-time choice is ～ことにする."},
-        {t:"A: ことにしました · B: はず", why:"A is right, but はず about your own action means a schedule you rely on. For a plan you hold, use つもり."},
-        {t:"A: ことにしました · B: つもり", ok:true, why:"～ことにしました reports the moment she made the choice; つもりです describes the plan she now holds."}
+        {t:"A: ことになりました · B: はず", why:"With ことになりました, it sounds as if other people or circumstances decided for Mariya. はず is something you expect, not a plan."},
+        {t:"A: ようにしました · B: つもり", why:"～ようにする is an effort to make something happen. For a one-time choice, use ～ことにする."},
+        {t:"A: ことにしました · B: はず", why:"The first word is right. But はず about your own action means that you’re relying on a schedule. For your own plan, use つもり."},
+        {t:"A: ことにしました · B: つもり", ok:true, why:"With ～ことにしました, Mariya reports the moment when she made her choice. With つもりです, she describes the plan that she has now."}
       ]
     },
     {
@@ -3661,14 +3661,14 @@ ICA.addUnit({
       level:1,
       q:"A sign by an old bridge says 「この[橋]{はし}は、町の人たちによって作られました。」 What does によって mean here?",
       options:[
-        {t:"“depending on”: it differs by person", why:"によって can mean “depending on”, but with a passive verb (作られました) it names who did it."},
+        {t:"“depending on”: it differs by person", why:"によって can mean “depending on”. But with a passive verb (作られました), it tells you who did it."},
         {
           t:"“by”: the people of the town built it",
           ok:true,
-          why:"In a passive sentence, によって marks who made or did something: built by the townspeople."
+          why:"In a passive sentence, によって shows who made or did something. The townspeople built this bridge."
         },
-        {t:"“for”: it was built for the townspeople", why:"“For someone” would be のために. によって here names the builders."},
-        {t:"“according to”: the townspeople say so", why:"“According to” is によると, which gives a source of information."}
+        {t:"“for”: it was built for the townspeople", why:"“For someone” would be のために. Here によって tells you who built the bridge."},
+        {t:"“according to”: the townspeople say so", why:"“According to” is によると, and you use it to say where your information comes from."}
       ]
     },
     {
@@ -3679,15 +3679,15 @@ ICA.addUnit({
       options:[
         {
           t:"Predicting that his Japanese will turn out to be good",
-          why:"A prediction you haven’t checked is はず. Fumiko already knows his Japanese is good."
+          why:"はず would be a prediction that Fumiko hasn’t checked. She already knows that his Japanese is good."
         },
-        {t:"Saying that his Japanese ought to be good", why:"What ought to be is べき. わけ draws a conclusion from facts."},
+        {t:"Saying that his Japanese ought to be good", why:"For what ought to be, you use べき. With わけ, Fumiko draws a conclusion from facts."},
         {
           t:"Making sense of what she knew, now she has the reason",
           ok:true,
-          why:"わけだ says “that explains it”: a new fact (two years in Japan) makes sense of a known one (his good Japanese)."
+          why:"わけだ means “that explains it”. Fumiko knew that Toby’s Japanese was good, and his two years in Japan tell her why."
         },
-        {t:"Saying his Japanese isn’t really that good", why:"That would be the partial negation [上手]{じょうず}なわけではない. わけね agrees with the conclusion."}
+        {t:"Saying his Japanese isn’t really that good", why:"For this, Fumiko would say [上手]{じょうず}なわけではない, which denies a part. With わけね, she agrees with the conclusion."}
       ]
     },
     {
@@ -3696,10 +3696,10 @@ ICA.addUnit({
       level:3,
       q:"Ten minutes ago Rodrigo saw Toby get on the airport bus. Mariya asks if Toby is home. What does Rodrigo say?",
       options:[
-        {t:"「家にいないはずがないよ。」", why:"This is a double negative: “There’s no way he isn’t home”, so he must be home. That is the opposite."},
-        {t:"「家にいるべきじゃないよ。」", why:"べき is about what is right, not about what the facts show."},
-        {t:"「家にいるはずがないよ。」", ok:true, why:"～はずがない rules something out from the facts: Toby left for the airport, so “there’s no way he’s home”."},
-        {t:"「家にいるわけだよ。」", why:"～わけだ draws the conclusion that he **is** home: the opposite of what Rodrigo saw."}
+        {t:"「家にいないはずがないよ。」", why:"There are two negatives here: “There’s no way he isn’t home”. So Toby must be home, and that’s the opposite."},
+        {t:"「家にいるべきじゃないよ。」", why:"べき is about what’s right, not about what the facts show."},
+        {t:"「家にいるはずがないよ。」", ok:true, why:"You use ～はずがない when the facts rule something out. Toby left for the airport, so “there’s no way he’s home”."},
+        {t:"「家にいるわけだよ。」", why:"With ～わけだ, Rodrigo would conclude that Toby **is** home. That’s the opposite of what he saw."}
       ]
     },
     {
@@ -3710,14 +3710,14 @@ ICA.addUnit({
       options:[
         {
           t:"A: について · B: に[対]{たい}して",
-          why:"This is the wrong way round. について gives the content (how to put out garbage); に[対]{たい}して the target (the residents)."
+          why:"These two are the wrong way around. について gives the topic (how to put out garbage), and に[対]{たい}して shows who it’s for (the residents)."
         },
-        {t:"A: にとって · B: について", why:"にとって gives a point of view for a judgment, such as 大切 or [難]{むずか}しい. It can’t mark who an action is aimed at."},
-        {t:"A: として · B: について", why:"として gives a role (“as foreign residents”). The residents are the people the meeting is for."},
+        {t:"A: にとって · B: について", why:"にとって shows whose point of view it is when you judge something, for example as 大切 or [難]{むずか}しい. It can’t show who an action is aimed at."},
+        {t:"A: として · B: について", why:"として gives a role (“as foreign residents”). But the meeting is held for the residents."},
         {
           t:"A: に[対]{たい}して · B: について",
           ok:true,
-          why:"に[対]{たい}して marks the target (the residents); について gives the content (the garbage rules), as written reports do."
+          why:"The meeting is for the residents, so they take に[対]{たい}して. The garbage rules are the topic, so they take について. You often see this in written reports."
         }
       ]
     },
@@ -3727,10 +3727,10 @@ ICA.addUnit({
       level:2,
       q:"A visitor asks Toby how to get to the city office. Which reply gives friendly, simple advice?",
       options:[
-        {t:"「三[番]{ばん}のバスに[乗]{の}るべきです。」", why:"べき states a duty. Said to a stranger as advice, it sounds like a lecture."},
-        {t:"「三[番]{ばん}のバスに[乗]{の}ればいいですよ。」", ok:true, why:"～ばいい says that one easy step is all you need: “You just need to take the No. 3 bus.”"},
-        {t:"「三[番]{ばん}のバスに[乗]{の}ってほしいです。」", why:"～てほしい tells your own wish about what someone does. It isn’t advice."},
-        {t:"「三[番]{ばん}のバスに[乗]{の}るはずです。」", why:"はず is an expectation from facts: “He’s supposed to take the No. 3 bus.”"}
+        {t:"「三[番]{ばん}のバスに[乗]{の}るべきです。」", why:"べき is about a duty. If Toby says it to a stranger, his advice sounds like a lecture."},
+        {t:"「三[番]{ばん}のバスに[乗]{の}ればいいですよ。」", ok:true, why:"With ～ばいい, Toby says that one easy step is enough: “You just need to take the No. 3 bus.”"},
+        {t:"「三[番]{ばん}のバスに[乗]{の}ってほしいです。」", why:"With ～てほしい, Toby would say what he wants the visitor to do. That isn’t advice."},
+        {t:"「三[番]{ばん}のバスに[乗]{の}るはずです。」", why:"はず is something you expect because of facts: “He’s supposed to take the No. 3 bus.”"}
       ]
     },
     {
@@ -3739,10 +3739,10 @@ ICA.addUnit({
       level:2,
       q:"Cheska’s friend has a job interview tomorrow. How does Cheska wish her well?",
       options:[
-        {t:"「うまくいくはずがないですね。」", why:"～はずがない means “there’s no way”: “There’s no way it will go well.”"},
-        {t:"「うまくいけばいいのに。」", why:"～ばいいのに wishes for something that isn’t so. Said to the listener, it can sound like a complaint."},
-        {t:"「うまくいくといいですね。」", ok:true, why:"～といいですね is the usual way to hope something goes well for someone else."},
-        {t:"「うまくいってほしがっています。」", why:"～てほしがっている describes a third person’s wish. It isn’t what you say to wish someone well."}
+        {t:"「うまくいくはずがないですね。」", why:"～はずがない means “there’s no way”, so Cheska would be saying “There’s no way it will go well.”"},
+        {t:"「うまくいけばいいのに。」", why:"With ～ばいいのに, you wish for something that isn’t so. If you say it to someone, it can sound like a complaint."},
+        {t:"「うまくいくといいですね。」", ok:true, why:"When you hope that something goes well for someone else, you usually say ～といいですね."},
+        {t:"「うまくいってほしがっています。」", why:"～てほしがっている tells you what a third person wants. You don’t use it to wish someone well."}
       ]
     },
     {
@@ -3751,10 +3751,10 @@ ICA.addUnit({
       level:3,
       q:"The festival is tomorrow, and it is raining. Rodrigo wants the rain to stop. Which particle fits? 「[明日]{あした}までに雨（　）やんでほしいなあ。」",
       options:[
-        {t:"に", why:"With ～てほしい, the person you want to act usually takes に. For weather and events, the thing takes が."},
-        {t:"が", ok:true, why:"For weather, seasons and events, the thing takes が: 雨がやんでほしい, “I want the rain to stop”."},
-        {t:"を", why:"やむ (to stop, of rain) has no object, so it can’t take を."},
-        {t:"で", why:"で marks a place or a means. The rain is the thing that should stop."}
+        {t:"に", why:"With ～てほしい, the person who should act usually takes に. For weather and events, you use が."},
+        {t:"が", ok:true, why:"With weather, seasons and events, you use が: 雨がやんでほしい, “I want the rain to stop”."},
+        {t:"を", why:"やむ (to stop, of rain) has no object, so you can’t use を with it."},
+        {t:"で", why:"で is for a place or a means. Here the rain is the thing that should stop."}
       ]
     }
   ],
@@ -4345,10 +4345,10 @@ ICA.addUnit({
       level:1,
       q:"Choose the word for the gap: 「家族の（　）、毎日[働]{はたら}いています。」 (I work every day for my family.)",
       options:[
-        {t:"ために", ok:true, why:"Noun + のために means “for (the sake of)”: 家族のために."},
-        {t:"ように", why:"Noun + のように means “like”: “I work like my family”. That isn’t the meaning here."},
-        {t:"ことに", why:"ことに follows a verb in ～ことにする, not a noun + の."},
-        {t:"ところ", why:"ところ marks a moment in an action; it doesn’t mean “for”."}
+        {t:"ために", ok:true, why:"After a noun, のために means “for (the sake of)”: 家族のために."},
+        {t:"ように", why:"After a noun, のように means “like”, so this would be “I work like my family”. That doesn’t fit here."},
+        {t:"ことに", why:"ことに goes after a verb in ～ことにする. It doesn’t go after a noun and の."},
+        {t:"ところ", why:"ところ is for a moment in an action. It doesn’t mean “for”."}
       ]
     },
     {
@@ -4357,10 +4357,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the word for the gap: 「電車に[間]{ま}に[合]{あ}う（　）、タクシーで駅へ行きました。」",
       options:[
-        {t:"ように", ok:true, why:"[間]{ま}に[合]{あ}う (be in time) is a result, not an action you choose, so ように: “so that I would be in time”."},
-        {t:"ために", why:"ために needs an action the subject chooses to do. Being in time is a result, so ように fits."},
-        {t:"のために", why:"のために follows a noun. After a verb there is no の, and a result like being in time takes ように."},
-        {t:"ないように", why:"This would mean “so that I wouldn’t be in time”, the opposite of why you take a taxi."}
+        {t:"ように", ok:true, why:"You can’t choose [間]{ま}に[合]{あ}う (be in time) like an action, because it’s a result. So it takes ように: “so that I would be in time”."},
+        {t:"ために", why:"Before ために, you need an action that someone chooses to do. Being in time is a result, so ように fits."},
+        {t:"のために", why:"のために goes after a noun. After a verb there’s no の, and a result like being in time takes ように."},
+        {t:"ないように", why:"This would mean “so that I wouldn’t be in time”. You take a taxi for the opposite reason."}
       ]
     },
     {
@@ -4369,10 +4369,10 @@ ICA.addUnit({
       level:2,
       q:"Rodrigo studies kanji every day. His goal is being able to read the newspaper. Choose the word: 「新聞が読める（　）、毎日漢字を勉強しています。」",
       options:[
-        {t:"ように", ok:true, why:"読める is a potential form, a state rather than an action, so ように: “so that I can read”."},
-        {t:"ために", why:"ために follows an action you choose. A potential form such as 読める takes ように."},
-        {t:"のために", why:"のために follows a noun. After a verb there is no の, and the potential form needs ように anyway."},
-        {t:"ないように", why:"読めるないように isn’t a form: ない would replace る (読めないように), and it would mean “so that I can’t read”."}
+        {t:"ように", ok:true, why:"読める is a potential form. It describes a state and not an action, so it’s ように: “so that I can read”."},
+        {t:"ために", why:"ために goes with an action that you choose. A potential form such as 読める takes ように."},
+        {t:"のために", why:"のために goes after a noun. After a verb there’s no の, and the potential form needs ように anyway."},
+        {t:"ないように", why:"The form 読めるないように doesn’t exist. ない would replace る (読めないように), and then it would mean “so that I can’t read”."}
       ]
     },
     {
@@ -4381,10 +4381,10 @@ ICA.addUnit({
       level:1,
       q:"What does ～ようにしています express, as in 毎日[野菜]{やさい}を食べるようにしています?",
       options:[
-        {t:"An effort or habit you keep up on purpose", ok:true, why:"“I make a point of eating vegetables every day.”"},
-        {t:"A change that came about by itself", why:"That is ～ようになる: 食べるようになりました (I’ve started eating them)."},
-        {t:"A polite instruction to someone else", why:"That is ～ようにしてください: 食べるようにしてください."},
-        {t:"A goal you act on", why:"A goal with an action after it is ～ために: [野菜]{やさい}を食べるために…"}
+        {t:"An effort or habit you keep up on purpose", ok:true, why:"This sentence means “I make a point of eating vegetables every day.”"},
+        {t:"A change that came about by itself", why:"For a change like that, you use ～ようになる: 食べるようになりました (I’ve started eating them)."},
+        {t:"A polite instruction to someone else", why:"To tell someone else politely, you use ～ようにしてください: 食べるようにしてください."},
+        {t:"A goal you act on", why:"When you have a goal and do something to reach it, you use ～ために: [野菜]{やさい}を食べるために…"}
       ]
     },
     {
@@ -4393,10 +4393,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito’s doctor told him to sleep more. Kaito says: 「医者に、もっと[寝]{ね}る（　）言われました。」 Choose the word.",
       options:[
-        {t:"ように", ok:true, why:"～ように言う reports an instruction; in the passive, ～ように言われる means “was told to”."},
-        {t:"ために", why:"ために gives a purpose. “I was told in order to sleep more” isn’t the meaning; a reported instruction uses ように."},
-        {t:"ことに", why:"～ことに言われる is not a pattern. Reported instructions use ～ように言う."},
-        {t:"ところ", why:"ところ marks a moment in an action, not the content of an instruction."}
+        {t:"ように", ok:true, why:"You use ～ように言う to report an instruction. In the passive, ～ように言われる means “was told to”."},
+        {t:"ために", why:"ために gives a purpose, but Kaito doesn’t mean “I was told in order to sleep more”. To report an instruction, use ように."},
+        {t:"ことに", why:"The pattern ～ことに言われる doesn’t exist. To report an instruction, use ～ように言う."},
+        {t:"ところ", why:"ところ is for a moment in an action. It doesn’t tell you what an instruction says."}
       ]
     },
     {
@@ -4405,13 +4405,13 @@ ICA.addUnit({
       level:3,
       q:"Cheska couldn’t ride a bicycle as a child. At twenty-nine she took lessons in Shioura, and now she can. Which sentence describes this?",
       options:[
-        {t:"自転車に[乗]{の}れるようになりました。", ok:true, why:"Potential form + ようになる: a change in ability, “I’ve become able to ride a bike”."},
+        {t:"自転車に[乗]{の}れるようになりました。", ok:true, why:"The potential form with ようになる describes a change in ability: “I’ve become able to ride a bike”."},
         {
           t:"自転車に[乗]{の}れるようにしました。",
-          why:"～ようにする means making an effort or arranging things so that something is possible. It doesn’t report the change in her ability."
+          why:"With ～ようにする, you make an effort or arrange things so that something is possible. It doesn’t say that Cheska’s ability has changed."
         },
-        {t:"自転車に[乗]{の}れるようにしてください。", why:"This asks someone else to make sure they can ride a bike. It doesn’t describe Cheska."},
-        {t:"自転車に[乗]{の}るようにしています。", why:"This means “I make a point of riding my bike”, a habit she keeps up, not a new ability."}
+        {t:"自転車に[乗]{の}れるようにしてください。", why:"With this, Cheska would ask someone else to make sure they can ride a bike. It doesn’t describe her."},
+        {t:"自転車に[乗]{の}るようにしています。", why:"This means “I make a point of riding my bike”. It’s a habit that someone keeps up, not a new ability."}
       ]
     },
     {
@@ -4420,15 +4420,15 @@ ICA.addUnit({
       level:3,
       q:"Yến used to drink coffee every day. Recently she has lost interest and doesn’t drink it anymore. She didn’t decide this; it just happened. Which sentence fits?",
       options:[
-        {t:"[最近]{さいきん}、コーヒーを飲まなくなりました。", ok:true, why:"～なくなる is the everyday way to say a habit has stopped by itself."},
+        {t:"[最近]{さいきん}、コーヒーを飲まなくなりました。", ok:true, why:"In everyday Japanese, you use ～なくなる when a habit has stopped by itself."},
         {
           t:"[最近]{さいきん}、コーヒーを飲まないようにしています。",
-          why:"This is a deliberate effort: “I try not to drink coffee”. Yến made no effort; she just lost interest."
+          why:"This is a deliberate effort: “I try not to drink coffee”. Yến didn’t make an effort. She just lost interest."
         },
-        {t:"[最近]{さいきん}、コーヒーが飲めるようになりました。", why:"This says she has become able to drink coffee, the opposite direction."},
+        {t:"[最近]{さいきん}、コーヒーが飲めるようになりました。", why:"This says that Yến has become able to drink coffee, so it’s the opposite."},
         {
           t:"[最近]{さいきん}、コーヒーが飲めなくなりました。",
-          why:"This says she can no longer drink it, for example for health reasons. She still could; she just doesn’t want to."
+          why:"This says that Yến can’t drink coffee any longer, for example for health reasons. She still could, but she doesn’t want to."
         }
       ]
     },
@@ -4438,12 +4438,12 @@ ICA.addUnit({
       level:2,
       q:"A notice at a sports center says: 「[貴重品]{きちょうひん}は[置]{お}いていかないようにしてください。」 What does it ask?",
       options:[
-        {t:"Please don’t leave valuables behind.", ok:true, why:"ない-form + ようにしてください: a polite “please make sure not to”."},
-        {t:"Please leave your valuables here.", why:"That would be [置]{お}いていってください, without the negative."},
-        {t:"Valuables can no longer be left here.", why:"That would be ～[置]{お}いていけなくなりました, a change. ～ようにしてください is an instruction."},
+        {t:"Please don’t leave valuables behind.", ok:true, why:"The ない-form with ようにしてください is a polite way to say “please make sure not to”."},
+        {t:"Please leave your valuables here.", why:"This would be [置]{お}いていってください, without the negative."},
+        {t:"Valuables can no longer be left here.", why:"This would be ～[置]{お}いていけなくなりました, which describes a change. ～ようにしてください is an instruction."},
         {
           t:"Valuables are left here so that they are safe.",
-          why:"The sentence asks you to do something; it doesn’t describe what happens to valuables."
+          why:"The notice asks you to do something. It doesn’t describe what happens to the valuables."
         }
       ]
     },
@@ -4453,14 +4453,14 @@ ICA.addUnit({
       level:3,
       q:"On a station display you read: 「[事故]{じこ}のため、電車が[遅]{おく}れています。」 What does it mean?",
       options:[
-        {t:"Trains are delayed because of an accident.", ok:true, why:"In notices and announcements, noun + のため often means “because of”."},
+        {t:"Trains are delayed because of an accident.", ok:true, why:"In notices and announcements, のため after a noun often means “because of”."},
         {
           t:"Trains are delayed in order to cause an accident.",
-          why:"ため can mean “in order to”, but an accident is not a goal. Here it gives a cause."
+          why:"ため can mean “in order to”, but nobody has an accident as a goal. Here it gives a cause."
         },
         {
           t:"Trains are delayed for the accident victims’ benefit.",
-          why:"のために can mean “for the benefit of” a person, but an accident is not someone you help."
+          why:"のために can mean “for the benefit of” a person, but an accident isn’t someone you help."
         },
         {t:"Trains are delayed so that there will be no accident.", why:"“So that there will be no accident” would be [事故]{じこ}が起きないように."}
       ]
@@ -4471,10 +4471,10 @@ ICA.addUnit({
       level:1,
       q:"What does ～ことにする tell you about a decision?",
       options:[
-        {t:"The speaker made it.", ok:true, why:"～ことにする reports the speaker’s own decision: [留学]{りゅうがく}することにしました (I’ve decided to study abroad)."},
-        {t:"Other people or circumstances made it.", why:"That is ～ことになる."},
-        {t:"It is an official rule.", why:"That is ～ことになっている."},
-        {t:"Nobody made it: it is a change that came about.", why:"A change that came about is ～ようになる, from Lesson 2."}
+        {t:"The speaker made it.", ok:true, why:"With ～ことにする, the speaker reports their own decision: [留学]{りゅうがく}することにしました (I’ve decided to study abroad)."},
+        {t:"Other people or circumstances made it.", why:"If other people or circumstances decide, you use ～ことになる."},
+        {t:"It is an official rule.", why:"For an official rule, you use ～ことになっている."},
+        {t:"Nobody made it: it is a change that came about.", why:"For a change that came about, you use ～ようになる, which you learned in Lesson 2."}
       ]
     },
     {
@@ -4483,10 +4483,10 @@ ICA.addUnit({
       level:2,
       q:"Toby’s friend from his English-teaching days now works for a company, and it has told him he will move to its Fukuoka office. The friend tells Toby: 「来月から[福岡]{ふくおか}に[転勤]{てんきん}する（　）。」",
       options:[
-        {t:"ことになりました", ok:true, why:"The company decided, so ～ことになりました: “it’s been decided that I’ll transfer”."},
-        {t:"ことにしました", why:"～ことにしました says that the friend decided himself. His company made the decision."},
-        {t:"ようになりました", why:"～ようになりました reports a change in ability or habit, not an arrangement made by a company."},
-        {t:"ようにしました", why:"～ようにしました is an effort the speaker makes. The transfer was decided for him."}
+        {t:"ことになりました", ok:true, why:"The company decided this, so the friend says ～ことになりました: “it’s been decided that I’ll transfer”."},
+        {t:"ことにしました", why:"～ことにしました would mean that the friend decided this himself, but his company made the decision."},
+        {t:"ようになりました", why:"～ようになりました reports a change in ability or habit. A company’s decision is something different."},
+        {t:"ようにしました", why:"～ようにしました is about an effort that the speaker makes. Here the company decided on the transfer for him."}
       ]
     },
     {
@@ -4495,10 +4495,10 @@ ICA.addUnit({
       level:2,
       q:"Yến has her own rule: she doesn’t eat after nine at night. She says: 「夜九時を[過]{す}ぎたら食べない（　）。」",
       options:[
-        {t:"ことにしています", ok:true, why:"A personal rule that holds over time: ～ことにしている."},
-        {t:"ことになっています", why:"～ことになっている is an official rule or arrangement, made by others. This is her own rule."},
-        {t:"ようになっています", why:"～ようになっている describes how a system works or a change that has come about, not a personal rule."},
-        {t:"ことになりました", why:"～ことになりました is one decision made by others. Her rule is her own, and it holds over time."}
+        {t:"ことにしています", ok:true, why:"This is Yến’s own rule, and it holds over time, so it’s ～ことにしている."},
+        {t:"ことになっています", why:"～ことになっている is for an official rule or arrangement that other people made. This is Yến’s own rule."},
+        {t:"ようになっています", why:"～ようになっている describes how a system works, or a change that has come about. Yến is talking about a personal rule."},
+        {t:"ことになりました", why:"～ことになりました is for one decision that other people made. Yến made this rule herself, and it holds over time."}
       ]
     },
     {
@@ -4507,10 +4507,10 @@ ICA.addUnit({
       level:1,
       q:"Which word makes the sentence mean “The meeting is just about to start”? 「これから[会議]{かいぎ}が始まる（　）です。」",
       options:[
-        {t:"ところ", ok:true, why:"Dictionary form + ところ: just about to."},
-        {t:"ように", why:"ように needs する or なる after it, or a second half of the sentence. It doesn’t mean “about to”."},
-        {t:"ばかり", why:"ばかり after a dictionary form doesn’t mean “about to”."},
-        {t:"ことに", why:"ことに needs する or なる after it, and it is about decisions."}
+        {t:"ところ", ok:true, why:"The dictionary form with ところ means “just about to”."},
+        {t:"ように", why:"After ように, you need する or なる, or a second half of the sentence. It doesn’t mean “about to”."},
+        {t:"ばかり", why:"When ばかり comes after a dictionary form, it doesn’t mean “about to”."},
+        {t:"ことに", why:"After ことに, you need する or なる, and then the sentence is about a decision."}
       ]
     },
     {
@@ -4519,10 +4519,10 @@ ICA.addUnit({
       level:2,
       q:"A friend calls and asks if you are free to talk. You are busy cooking at this moment. You say: 「ごめん、今料理を（　）。」",
       options:[
-        {t:"しているところ", ok:true, why:"～ているところ: right in the middle of doing something."},
-        {t:"したところ", why:"～たところ means you have just finished cooking, so you would be free."},
-        {t:"するところ", why:"Dictionary form + ところ means you are about to start, not busy right now."},
-        {t:"したばかり", why:"～たばかり means you cooked a short time ago; it doesn’t say you are busy now."}
+        {t:"しているところ", ok:true, why:"～ているところ means that you’re right in the middle of doing something."},
+        {t:"したところ", why:"～たところ means that you’ve just finished cooking, so you’d be free to talk."},
+        {t:"するところ", why:"The dictionary form with ところ means that you’re about to start. It doesn’t mean that you’re busy right now."},
+        {t:"したばかり", why:"～たばかり means that you cooked a short time ago. It doesn’t say that you’re busy now."}
       ]
     },
     {
@@ -4531,10 +4531,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence is natural?",
       options:[
-        {t:"先週[引]{ひ}っ[越]{こ}してきたばかりです。", ok:true, why:"～たばかり works for a period that feels short to the speaker, even a week."},
-        {t:"先週[引]{ひ}っ[越]{こ}してきたところです。", why:"～たところ is only for the moment straight after an action. Last week is too long ago."},
-        {t:"先週[引]{ひ}っ[越]{こ}してくるところです。", why:"Dictionary form + ところ means “about to”, which clashes with 先週 (last week)."},
-        {t:"先週[引]{ひ}っ[越]{こ}してきてばかりいます。", why:"～てばかりいる means “does nothing but”, which doesn’t fit a single move."}
+        {t:"先週[引]{ひ}っ[越]{こ}してきたばかりです。", ok:true, why:"You can use ～たばかり when the time feels short to you, even if it’s a week."},
+        {t:"先週[引]{ひ}っ[越]{こ}してきたところです。", why:"～たところ is only for the moment straight after an action, and last week is too long ago."},
+        {t:"先週[引]{ひ}っ[越]{こ}してくるところです。", why:"The dictionary form with ところ means “about to”, so it clashes with 先週 (last week)."},
+        {t:"先週[引]{ひ}っ[越]{こ}してきてばかりいます。", why:"～てばかりいる means “does nothing but”. That doesn’t fit when someone moves only once."}
       ]
     },
     {
@@ -4543,10 +4543,10 @@ ICA.addUnit({
       level:3,
       q:"Toby was leaving for the airport when he saw his passport still on the table. He grabbed it just in time. He says: 「もう少しでパスポートを（　）。」",
       options:[
-        {t:"[忘]{わす}れるところでした", ok:true, why:"Dictionary form + ところでした: it almost happened, but didn’t."},
-        {t:"[忘]{わす}れたところでした", why:"With the た-form, this would mean “I had just forgotten it”, not “I nearly forgot”."},
-        {t:"[忘]{わす}れたばかりでした", why:"～たばかり means it happened a short time before; he didn’t actually forget it."},
-        {t:"[忘]{わす}れることにしました", why:"This means “I decided to forget it”."}
+        {t:"[忘]{わす}れるところでした", ok:true, why:"The dictionary form with ところでした says that something almost happened, but didn’t."},
+        {t:"[忘]{わす}れたところでした", why:"With the た-form, Toby would say “I had just forgotten it”, not “I nearly forgot”."},
+        {t:"[忘]{わす}れたばかりでした", why:"～たばかり means that it happened a short time before, but Toby didn’t actually forget his passport."},
+        {t:"[忘]{わす}れることにしました", why:"Toby would be saying “I decided to forget it”."}
       ]
     },
     {
@@ -4555,10 +4555,10 @@ ICA.addUnit({
       level:1,
       q:"What does 「弟はゲームをしてばかりいます。」 mean?",
       options:[
-        {t:"My younger brother only plays games.", ok:true, why:"て-form + ばかりいる: he does nothing but play games, too much of one thing."},
+        {t:"My younger brother only plays games.", ok:true, why:"The て-form with ばかりいる means that he does nothing but play games, and it’s too much."},
         {t:"My younger brother has just played a game.", why:"“Just did” is ～たばかり, with the た-form: ゲームをしたばかりです."},
-        {t:"My younger brother is about to play a game.", why:"“About to” is dictionary form + ところ: するところです."},
-        {t:"My younger brother has decided to play games.", why:"A decision would be ゲームをすることにしました."}
+        {t:"My younger brother is about to play a game.", why:"For “about to”, you use the dictionary form with ところ: するところです."},
+        {t:"My younger brother has decided to play games.", why:"If he had decided this, you’d say ゲームをすることにしました."}
       ]
     },
     {
@@ -4570,11 +4570,11 @@ ICA.addUnit({
         {
           t:"Writing your name first is the rule here.",
           ok:true,
-          why:"～ことになっている: an official rule or arrangement. Here you write your name before going in."
+          why:"You use ～ことになっている for an official rule or arrangement. Here you write your name before you go in."
         },
-        {t:"He has decided to write his name before going in.", why:"His own decision would be ～ことにしました, and he is explaining a rule to you."},
-        {t:"He makes a point of writing his name.", why:"His own effort would be 書くようにしています. ～ことになっている is a rule made by others."},
-        {t:"People have recently become able to write their names.", why:"A change would be ～ようになりました."}
+        {t:"He has decided to write his name before going in.", why:"For his own decision, your colleague would say ～ことにしました. He’s explaining a rule to you."},
+        {t:"He makes a point of writing his name.", why:"If it were his own effort, your colleague would say 書くようにしています. ～ことになっている is for a rule that other people made."},
+        {t:"People have recently become able to write their names.", why:"For a change, your colleague would use ～ようになりました."}
       ]
     },
     {
@@ -4583,10 +4583,10 @@ ICA.addUnit({
       level:1,
       q:"How does a noun such as 休み attach to はず?",
       options:[
-        {t:"With の: 休みのはず", ok:true, why:"Nouns take の before はず."},
-        {t:"With な: 休みなはず", why:"な is for な-adjectives ([静]{しず}かなはず). 休み is a noun."},
-        {t:"With だ: 休みだはず", why:"だ doesn’t come before はず."},
-        {t:"Directly: 休みはず", why:"A noun can’t attach directly; it needs の."}
+        {t:"With の: 休みのはず", ok:true, why:"A noun takes の before はず."},
+        {t:"With な: 休みなはず", why:"You use な with な-adjectives ([静]{しず}かなはず), but 休み is a noun."},
+        {t:"With だ: 休みだはず", why:"だ can’t come before はず."},
+        {t:"Directly: 休みはず", why:"You can’t put a noun straight before はず. It needs の."}
       ]
     },
     {
@@ -4595,10 +4595,10 @@ ICA.addUnit({
       level:2,
       q:"The store opens at ten, and it is now eleven. You say: 「もう十一時だから、店は開いている（　）です。」",
       options:[
-        {t:"はず", ok:true, why:"An expectation from what you know (the opening time): はず."},
-        {t:"べき", why:"べき is about what ought to be done. A store being open isn’t a duty here."},
-        {t:"ところ", why:"ところ marks a moment in an action; it doesn’t give your expectation."},
-        {t:"ばかり", why:"ばかり after ～ている doesn’t express an expectation."}
+        {t:"はず", ok:true, why:"You know the opening time, so you expect the store to be open. That’s はず."},
+        {t:"べき", why:"べき is about what someone ought to do. The store doesn’t have a duty to be open here."},
+        {t:"ところ", why:"ところ is for a moment in an action. It doesn’t say what you expect."},
+        {t:"ばかり", why:"When ばかり comes after ～ている, it doesn’t say what you expect."}
       ]
     },
     {
@@ -4607,10 +4607,10 @@ ICA.addUnit({
       level:1,
       q:"How do you say “should not say” with べき?",
       options:[
-        {t:"言うべきではない", ok:true, why:"The negative goes on the end: dictionary form + べきではない."},
-        {t:"言わないべきだ", why:"Textbooks don’t use ない + べき. The negative is べきではない."},
-        {t:"言うべきない", why:"べき works like a noun, so its negative is ではない (or じゃない), not ない alone."},
-        {t:"言ったべきではない", why:"べき follows the dictionary form, not the た-form."}
+        {t:"言うべきではない", ok:true, why:"You put the negative at the end: the dictionary form, and then べきではない."},
+        {t:"言わないべきだ", why:"Textbooks don’t put ない before べき. You make it negative with べきではない."},
+        {t:"言うべきない", why:"べき works like a noun, so its negative is ではない (or じゃない). ない alone isn’t enough."},
+        {t:"言ったべきではない", why:"You need the dictionary form before べき, not the た-form."}
       ]
     },
     {
@@ -4619,10 +4619,10 @@ ICA.addUnit({
       level:2,
       q:"Your team has practiced hard all year. You say, confidently: “There’s no way we’ll lose.” 「あんなに[練習]{れんしゅう}したんだから、[負]{ま}ける（　）。」",
       options:[
-        {t:"はずがない", ok:true, why:"～はずがない: there’s no way."},
-        {t:"はずだ", why:"This says “we should lose”, the opposite of what you mean."},
-        {t:"べきだ", why:"This says “we ought to lose”, which makes no sense here."},
-        {t:"ところだ", why:"[負]{ま}けるところだ means “we are just about to lose”, the opposite of your confidence."}
+        {t:"はずがない", ok:true, why:"～はずがない means “there’s no way”."},
+        {t:"はずだ", why:"You’d be saying “we should lose”, which is the opposite of what you mean."},
+        {t:"べきだ", why:"You’d be saying “we ought to lose”, and that makes no sense here."},
+        {t:"ところだ", why:"[負]{ま}けるところだ means “we are just about to lose”, so you wouldn’t sound confident at all."}
       ]
     },
     {
@@ -4631,10 +4631,10 @@ ICA.addUnit({
       level:2,
       q:"A classmate says: 「[明日]{あした}から一週間、国に帰ります。」 You sum up: “So that means you’ll miss next week’s classes.” 「じゃあ、来週の[授業]{じゅぎょう}は休む（　）ね。」",
       options:[
-        {t:"わけです", ok:true, why:"わけ sums up a conclusion that follows from what you’ve just heard."},
-        {t:"べきです", why:"べき says what someone ought to do. You are drawing a conclusion, not giving advice."},
-        {t:"はずがありません", why:"This means “there’s no way you’ll miss them”, the opposite of the conclusion."},
-        {t:"ところでした", why:"Dictionary form + ところでした means “almost”, which doesn’t fit."}
+        {t:"わけです", ok:true, why:"You use わけ to sum up a conclusion from what you’ve just heard."},
+        {t:"べきです", why:"べき says what someone ought to do. You’re drawing a conclusion, not giving advice."},
+        {t:"はずがありません", why:"This means “there’s no way you’ll miss them”, which is the opposite of your conclusion."},
+        {t:"ところでした", why:"The dictionary form with ところでした means “almost”, and that doesn’t fit here."}
       ]
     },
     {
@@ -4643,10 +4643,10 @@ ICA.addUnit({
       level:3,
       q:"Kaito has always been a great cook. Today he tells you his family runs a soba restaurant. You say: “So that’s why you’re such a good cook!” 「それで料理が[上手]{じょうず}な（　）ね。」",
       options:[
-        {t:"わけです", ok:true, why:"You knew the fact (he cooks well) and have just learned the reason: わけだ, “that explains it”."},
-        {t:"べきです", why:"べき would say he ought to be a good cook, as a duty."},
-        {t:"ところです", why:"ところ marks the moment of an action; it doesn’t explain a reason."},
-        {t:"ようにします", why:"～ようにする is making an effort, and it follows a verb, not an adjective with な."}
+        {t:"わけです", ok:true, why:"You knew that Kaito cooks well, and now you’ve learned the reason, so you say わけだ, “that explains it”."},
+        {t:"べきです", why:"With べき, you’d say that Kaito has a duty to be a good cook."},
+        {t:"ところです", why:"ところ is for the moment of an action. It doesn’t explain a reason."},
+        {t:"ようにします", why:"～ようにする means that you make an effort. It goes after a verb, not after an adjective with な."}
       ]
     },
     {
@@ -4655,10 +4655,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the ending: “It’s not that I have no money, but I don’t want to buy it now.” 「お金がない（　）が、今は買いたくない。」",
       options:[
-        {t:"わけではない", ok:true, why:"～わけではない denies a conclusion the listener might draw, without denying everything."},
-        {t:"わけがない", why:"～わけがない means “there’s no way I have no money”, which doesn’t lead into “but I don’t want to buy it”."},
-        {t:"はずだ", why:"This would mean “I expect I have no money”."},
-        {t:"べきだ", why:"べき follows the dictionary form of a verb and means “ought to”."}
+        {t:"わけではない", ok:true, why:"Someone might think that you have no money. ～わけではない corrects that idea, but you don’t deny everything."},
+        {t:"わけがない", why:"With ～わけがない, you’d say “there’s no way I have no money”. That doesn’t fit with “but I don’t want to buy it”."},
+        {t:"はずだ", why:"With はずだ, you’d say “I expect I have no money”."},
+        {t:"べきだ", why:"べき goes after the dictionary form of a verb and means “ought to”."}
       ]
     },
     {
@@ -4667,9 +4667,9 @@ ICA.addUnit({
       level:3,
       q:"Rodrigo didn’t book a hotel for the festival weekend. He never planned to, and now every hotel is full. He regrets it: 「もっと早く[予約]{よやく}する（　）。」",
       options:[
-        {t:"べきだった", ok:true, why:"～べきだった: should have (done the right thing), a regret."},
-        {t:"はずだった", why:"～はずだった means “was supposed to”, an expectation or plan that didn’t happen. Rodrigo never planned to book."},
-        {t:"ところだった", why:"Dictionary form + ところだった means “almost booked”, which isn’t what happened."},
+        {t:"べきだった", ok:true, why:"When you regret something, ～べきだった means “should have (done the right thing)”."},
+        {t:"はずだった", why:"～はずだった means “was supposed to”, for something you expected or planned that didn’t happen. Rodrigo never planned to book."},
+        {t:"ところだった", why:"The dictionary form with ところだった means “almost booked”, and that isn’t what happened."},
         {t:"つもりだった", why:"～つもりだった means “I intended to”. Rodrigo never planned to book."}
       ]
     },
@@ -4679,10 +4679,10 @@ ICA.addUnit({
       level:2,
       q:"Mariya is talking about her own plan: “I intend to study abroad next year.” 「来年、[留学]{りゅうがく}する（　）です。」",
       options:[
-        {t:"つもり", ok:true, why:"つもり is a person’s own intention."},
-        {t:"はず", why:"はず is an expectation based on facts, not a statement of your own intention."},
-        {t:"べき", why:"べき says what ought to be done, a duty, not a personal plan."},
-        {t:"ところ", why:"Dictionary form + ところ is the moment just before an action, not a plan for next year."}
+        {t:"つもり", ok:true, why:"You use つもり for what you intend to do yourself."},
+        {t:"はず", why:"はず is something you expect because of facts. Mariya is talking about what she intends to do."},
+        {t:"べき", why:"べき is about a duty, so it says what someone ought to do. Mariya is talking about her personal plan."},
+        {t:"ところ", why:"The dictionary form with ところ is for the moment just before an action. Mariya’s plan is for next year."}
       ]
     },
     {
@@ -4691,9 +4691,9 @@ ICA.addUnit({
       level:1,
       q:"In ～てほしい, which particle usually marks the person you want to do the action?",
       options:[
-        {t:"に", ok:true, why:"[友達]{ともだち}に[手伝]{てつだ}ってほしい: the person who should act takes に."},
-        {t:"を", why:"を marks the object of the action, not the person you want to act."},
-        {t:"で", why:"で marks a place or a means."},
+        {t:"に", ok:true, why:"The person who should act takes に: [友達]{ともだち}に[手伝]{てつだ}ってほしい."},
+        {t:"を", why:"を is for the object of the action, not for the person you want to act."},
+        {t:"で", why:"で is for a place or a means."},
         {t:"と", why:"と means “with” or “and” here, not the person who should act."}
       ]
     },
@@ -4703,10 +4703,10 @@ ICA.addUnit({
       level:2,
       q:"Complete the wish: “I want my parents to stay well forever.” 「[両親]{りょうしん}にはいつまでも元気で（　）。」",
       options:[
-        {t:"いてほしい", ok:true, why:"いる in the て-form + ほしい: you want someone else to be or do something."},
-        {t:"いたい", why:"～たい is about yourself: “I want to stay well”."},
-        {t:"いてほしがる", why:"～てほしがる describes a third person’s wish, not your own."},
-        {t:"いるほしい", why:"ほしい follows the て-form, not the dictionary form."}
+        {t:"いてほしい", ok:true, why:"You put いる into the て-form and add ほしい when you want someone else to be or do something."},
+        {t:"いたい", why:"～たい is about yourself, so this means “I want to stay well”."},
+        {t:"いてほしがる", why:"～てほしがる is for what a third person wants, not for your own wish."},
+        {t:"いるほしい", why:"You need the て-form before ほしい, not the dictionary form."}
       ]
     },
     {
@@ -4715,10 +4715,10 @@ ICA.addUnit({
       level:3,
       q:"Mariya needs her professor to write a recommendation letter. What should she say to the professor?",
       options:[
-        {t:"[推薦状]{すいせんじょう}を書いていただけませんか。", ok:true, why:"A polite request with ～ていただけませんか suits a professor."},
-        {t:"[推薦状]{すいせんじょう}を書いてほしいです。", why:"～てほしいです states her wish directly. To a professor it can sound like a demand."},
-        {t:"[推薦状]{すいせんじょう}を書きたいです。", why:"～たい is about herself: “I want to write a recommendation letter”."},
-        {t:"[推薦状]{すいせんじょう}を書いてほしがっています。", why:"～てほしがっている describes a third person’s wish."}
+        {t:"[推薦状]{すいせんじょう}を書いていただけませんか。", ok:true, why:"～ていただけませんか makes a polite request, so it’s a good choice for a professor."},
+        {t:"[推薦状]{すいせんじょう}を書いてほしいです。", why:"With ～てほしいです, Mariya says directly what she wants. To a professor, it can sound like a demand."},
+        {t:"[推薦状]{すいせんじょう}を書きたいです。", why:"～たい is about Mariya herself: “I want to write a recommendation letter”."},
+        {t:"[推薦状]{すいせんじょう}を書いてほしがっています。", why:"～てほしがっている is for what a third person wants, not for Mariya’s own request."}
       ]
     },
     {
@@ -4727,10 +4727,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the word: 「[友達]{ともだち}が[手伝]{てつだ}ってくれた（　）、[引]{ひ}っ[越]{こ}しが早く終わりました。」",
       options:[
-        {t:"おかげで", ok:true, why:"A good result, with thanks to the friend: おかげで."},
-        {t:"せいで", why:"せいで blames a cause for a bad result. Finishing early is good."},
-        {t:"のに", why:"のに means “even though”, which contradicts the good result."},
-        {t:"ように", why:"ように gives a purpose (“so that”), not a cause."}
+        {t:"おかげで", ok:true, why:"The move ended early thanks to the friend, and that’s a good result, so it’s おかげで."},
+        {t:"せいで", why:"With せいで, you blame a cause for a bad result, but it’s good that the move ended early."},
+        {t:"のに", why:"のに means “even though”, and that doesn’t fit with the good result."},
+        {t:"ように", why:"ように gives a purpose (“so that”), but you need a cause here."}
       ]
     },
     {
@@ -4739,10 +4739,10 @@ ICA.addUnit({
       level:3,
       q:"Building work next door kept Rodrigo awake all night, and he is annoyed. Which word puts the blame on the building work? 「[隣]{となり}の工事の（　）、ぜんぜん[眠]{ねむ}れなかった。」",
       options:[
-        {t:"せいで", ok:true, why:"せいで gives the cause of a bad result and blames it."},
-        {t:"おかげで", why:"おかげで means “thanks to”. With a bad result it sounds sarcastic or half-joking, not a plain complaint."},
-        {t:"ために", why:"Noun + のために can give a cause, but it is neutral and formal: it doesn’t blame."},
-        {t:"ように", why:"Noun + のように means “like”, not “because of”."}
+        {t:"せいで", ok:true, why:"せいで gives the cause of a bad result and puts the blame on it."},
+        {t:"おかげで", why:"おかげで means “thanks to”. With a bad result, it sounds sarcastic or half-joking, but Rodrigo has a plain complaint."},
+        {t:"ために", why:"After a noun, のために can give a cause. But it’s neutral and formal, so it doesn’t blame anyone."},
+        {t:"ように", why:"After a noun, のように means “like”, not “because of”."}
       ]
     },
     {
@@ -4751,10 +4751,10 @@ ICA.addUnit({
       level:1,
       q:"A neighbor asks you 「お元気ですか。」 Which reply politely thanks them for their concern?",
       options:[
-        {t:"はい、おかげさまで。", ok:true, why:"おかげさまで is the set phrase for this: “Yes, thank you (for asking)”."},
-        {t:"はい、せいで。", why:"せいで blames a cause and can’t stand alone as a reply."},
-        {t:"はい、おかげで。", why:"おかげで needs a cause before it (先生のおかげで). The set reply is おかげさまで."},
-        {t:"はい、ばいい。", why:"ばいい follows a ば-form and gives advice or a hope."}
+        {t:"はい、おかげさまで。", ok:true, why:"おかげさまで is the set phrase for this. You say “Yes, thank you (for asking)”."},
+        {t:"はい、せいで。", why:"With せいで you blame a cause, and you can’t use it alone as a reply."},
+        {t:"はい、おかげで。", why:"You need a cause before おかげで (先生のおかげで). The set reply is おかげさまで."},
+        {t:"はい、ばいい。", why:"ばいい goes after a ば-form. You use it for advice or a hope."}
       ]
     },
     {
@@ -4763,10 +4763,10 @@ ICA.addUnit({
       level:2,
       q:"How do you say “the cheaper, the better” with 安い?",
       options:[
-        {t:"安ければ安いほどいい", ok:true, why:"い-adjective: ば-form (～ければ), then the plain form + ほど."},
-        {t:"安いば安いほどいい", why:"The ば-form of an い-adjective is ～ければ, not ～いば."},
-        {t:"安ければ安ければほどいい", why:"The second word is in the plain form: 安いほど."},
-        {t:"安いほど安ければいい", why:"The order is reversed: the ば-form comes first."}
+        {t:"安ければ安いほどいい", ok:true, why:"For an い-adjective, you use the ば-form (～ければ) and then the plain form with ほど."},
+        {t:"安いば安いほどいい", why:"い-adjectives make their ば-form with ～ければ, not with ～いば."},
+        {t:"安ければ安ければほどいい", why:"The second word has to be in the plain form: 安いほど."},
+        {t:"安いほど安ければいい", why:"The two parts are in the wrong order. The ば-form comes first."}
       ]
     },
     {
@@ -4775,10 +4775,10 @@ ICA.addUnit({
       level:2,
       q:"You ask a passer-by for directions: “How do I get to the station?” 「駅までどうやって行け（　）ですか。」",
       options:[
-        {t:"ばいい", ok:true, why:"どうやって～ばいいですか asks what you should do."},
-        {t:"てほしい", why:"ほしい follows a て-form (行って), and “want someone to” doesn’t fit a request for directions."},
-        {t:"ばよかった", why:"～ばよかった is regret about the past: “I should have gone”."},
-        {t:"ばいいのに", why:"～ばいいのに is a wish against reality, and it can’t be a question asking for directions."}
+        {t:"ばいい", ok:true, why:"To ask what you should do, you can say どうやって～ばいいですか."},
+        {t:"てほしい", why:"ほしい goes after a て-form (行って). Also, “want someone to” doesn’t fit when you ask for directions."},
+        {t:"ばよかった", why:"～ばよかった is for regret about the past: “I should have gone”."},
+        {t:"ばいいのに", why:"With ～ばいいのに, you wish for something that isn’t so. You can’t ask for directions with it."}
       ]
     },
     {
@@ -4787,10 +4787,10 @@ ICA.addUnit({
       level:3,
       q:"Your friend only told you about the party after it had ended. You say: 「もっと早く言ってくれればよかったのに。」 What do you mean?",
       options:[
-        {t:"I wish you had told me sooner.", ok:true, why:"～ばよかったのに: a wish about the past, often with a mild complaint."},
-        {t:"Thank you for telling me so early.", why:"Thanks would use ありがとう. ～ばよかったのに expresses regret."},
-        {t:"Tell me early next time, or else.", why:"The sentence is about the past (よかった), not an instruction for next time."},
-        {t:"I’m glad you told me early.", why:"They didn’t tell you early; のに shows the wish didn’t come true."}
+        {t:"I wish you had told me sooner.", ok:true, why:"You use ～ばよかったのに for a wish about the past, often with a mild complaint."},
+        {t:"Thank you for telling me so early.", why:"To thank your friend, you’d use ありがとう. ～ばよかったのに shows regret."},
+        {t:"Tell me early next time, or else.", why:"The sentence is about the past (よかった). You aren’t telling your friend what to do next time."},
+        {t:"I’m glad you told me early.", why:"Your friend didn’t tell you early. のに shows that your wish didn’t come true."}
       ]
     },
     {
@@ -4799,9 +4799,9 @@ ICA.addUnit({
       level:1,
       q:"Which compound particle means “about”, giving the topic of talking, thinking or research?",
       options:[
-        {t:"について", ok:true, why:"について marks the topic or content: [歴史]{れきし}について話す."},
-        {t:"として", why:"として means “as”, a role."},
-        {t:"にとって", why:"にとって means “for, from the point of view of”, with evaluations."},
+        {t:"について", ok:true, why:"You use について for a topic: [歴史]{れきし}について話す."},
+        {t:"として", why:"として means “as”, so it’s for a role."},
+        {t:"にとって", why:"にとって means “for, from the point of view of”, and you use it with evaluations."},
         {t:"によって", why:"によって means “depending on”, “by means of” or “because of”."}
       ]
     },
@@ -4811,10 +4811,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the form before the noun: 「[環境]{かんきょう}（　）本を読みました。」 (I read a book about the environment.)",
       options:[
-        {t:"についての", ok:true, why:"Before a noun, について becomes についての."},
-        {t:"について", why:"について ends in a て-form, so it can’t go straight before a noun: add の."},
-        {t:"に[対]{たい}する", why:"に[対]{たい}する marks a target of an attitude, not the content of a book."},
-        {t:"に[対]{たい}しての", why:"に[対]{たい}しての also marks a target. A book is about its content: についての."}
+        {t:"についての", ok:true, why:"について becomes についての before a noun."},
+        {t:"について", why:"について ends in a て-form, so it can’t go straight before a noun. You need to add の."},
+        {t:"に[対]{たい}する", why:"に[対]{たい}する shows who or what an attitude is aimed at, not what a book is about."},
+        {t:"に[対]{たい}しての", why:"に[対]{たい}しての also shows a target. A book has a topic, so it’s についての."}
       ]
     },
     {
@@ -4823,10 +4823,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the particle: 「[留学生]{りゅうがくせい}（　）、アルバイトの[情報]{じょうほう}は大切だ。」 (For international students, information about part-time jobs is important.)",
       options:[
-        {t:"にとって", ok:true, why:"An evaluation (大切) from the students’ point of view: にとって."},
-        {t:"に[対]{たい}して", why:"に[対]{たい}して marks the target of an attitude or action, not the point of view of a judgment."},
-        {t:"として", why:"として gives a role (“as international students”), which doesn’t fit an evaluation like this."},
-        {t:"について", why:"について gives the topic of talking or thinking. The sentence judges importance from the students’ side."}
+        {t:"にとって", ok:true, why:"The information is important (大切) from the students’ point of view, so it’s にとって."},
+        {t:"に[対]{たい}して", why:"に[対]{たい}して shows who an attitude or action is aimed at, not whose point of view it is."},
+        {t:"として", why:"として gives a role (“as international students”), and that doesn’t fit with an evaluation like this."},
+        {t:"について", why:"について gives a topic that you talk or think about. This sentence says how important something is for the students."}
       ]
     },
     {
@@ -4835,10 +4835,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito works at a convenience store as a part-timer. Choose the particle: 「アルバイト（　）[働]{はたら}いています。」",
       options:[
-        {t:"として", ok:true, why:"として gives the role in which someone acts."},
-        {t:"にとって", why:"にとって needs an evaluation, and it can’t go with an action like working."},
-        {t:"について", why:"について means “about”; he isn’t working “about” a part-timer."},
-        {t:"によって", why:"によって means “depending on” or “by means of”."}
+        {t:"として", ok:true, why:"You use として for the role that someone has when they do something."},
+        {t:"にとって", why:"にとって needs an evaluation, so you can’t use it with an action like working."},
+        {t:"について", why:"について means “about”, but Kaito isn’t working “about” a part-timer."},
+        {t:"によって", why:"によって means “depending on” or “by means of”, so it doesn’t fit with a role."}
       ]
     },
     {
@@ -4847,10 +4847,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the particle: 「大西先生は学生（　）とても親切です。」 (Professor Ōnishi is very kind to her students.)",
       options:[
-        {t:"にたいして", ok:true, why:"Kindness is an attitude aimed at someone: にたいして (written に[対]{たい}して) marks the target."},
-        {t:"にとって", why:"にとって gives the point of view of an evaluation. For kindness aimed at someone, use に[対]{たい}して."},
-        {t:"として", why:"として means “as”: “kind as a student”, which isn’t the meaning."},
-        {t:"によって", why:"によって means “depending on”: “kind depending on the student”, which isn’t the meaning."}
+        {t:"にたいして", ok:true, why:"The professor’s kindness is aimed at her students, so they take にたいして (written に[対]{たい}して)."},
+        {t:"にとって", why:"にとって shows whose point of view an evaluation comes from. When someone is kind to a person, use に[対]{たい}して."},
+        {t:"として", why:"として means “as”, so this would be “kind as a student”. That isn’t the meaning here."},
+        {t:"によって", why:"によって means “depending on”, so this would be “kind depending on the student”. That isn’t the meaning here."}
       ]
     },
     {
@@ -4862,11 +4862,11 @@ ICA.addUnit({
         {
           t:"On some days, the bus is over 30 minutes late.",
           ok:true,
-          why:"によっては means “depending on”, “in some cases”: on some days, not every day."
+          why:"によっては means “depending on” or “in some cases”, so the bus is late on some days, but not every day."
         },
-        {t:"Every day, the bus is over 30 minutes late.", why:"によっては picks out some members of a group (some days), not every one."},
-        {t:"The bus is never more than 30 minutes late.", why:"～ことがあります says that it sometimes happens. The notice warns about delays."},
-        {t:"The date makes the bus late.", why:"によっては isn’t a cause here; it means “depending on the day”."}
+        {t:"Every day, the bus is over 30 minutes late.", why:"によっては is about some members of a group (some days), not about every one."},
+        {t:"The bus is never more than 30 minutes late.", why:"～ことがあります says that something sometimes happens. The notice warns you about delays."},
+        {t:"The date makes the bus late.", why:"によっては doesn’t give a cause here. It means “depending on the day”."}
       ]
     },
     {
@@ -4878,11 +4878,11 @@ ICA.addUnit({
         {
           t:"によって",
           ok:true,
-          why:"によって means “depending on”, and it goes naturally with verbs of change and difference such as [変]{か}わる and [違]{ちが}う."
+          why:"によって means “depending on”. It sounds natural with verbs of change and difference such as [変]{か}わる and [違]{ちが}う."
         },
-        {t:"にとって", why:"にとって gives the point of view of an evaluation, not what something depends on."},
-        {t:"について", why:"について gives a topic, “about the seasons”, which doesn’t fit [変]{か}わる here."},
-        {t:"として", why:"として gives a role: “as a season”."}
+        {t:"にとって", why:"にとって shows whose point of view an evaluation comes from. It doesn’t say what something depends on."},
+        {t:"について", why:"について would give a topic, “about the seasons”, and that doesn’t fit with [変]{か}わる here."},
+        {t:"として", why:"として gives a role, so this would mean “as a season”."}
       ]
     },
     {
@@ -4891,10 +4891,10 @@ ICA.addUnit({
       level:1,
       q:"What does によると mean, as in [天気予報]{てんきよほう}によると、[明日]{あした}は雨だそうです?",
       options:[
-        {t:"according to (a source of information)", ok:true, why:"によると gives the source, often with ～そうだ or ～らしい at the end."},
-        {t:"depending on", why:"That is によって."},
-        {t:"in the role of", why:"That is として."},
-        {t:"from the point of view of", why:"That is にとって."}
+        {t:"according to (a source of information)", ok:true, why:"によると tells you where the information comes from. You often see ～そうだ or ～らしい at the end."},
+        {t:"depending on", why:"“Depending on” is によって."},
+        {t:"in the role of", why:"“In the role of” is として."},
+        {t:"from the point of view of", why:"“From the point of view of” is にとって."}
       ]
     },
     {
@@ -4903,10 +4903,10 @@ ICA.addUnit({
       level:3,
       q:"Cheska is writing a report on her research. Which sentence is correct?",
       options:[
-        {t:"日本の[祭]{まつ}りについて[調]{しら}べました。", ok:true, why:"Research is about content, so について."},
-        {t:"日本の[祭]{まつ}りに[対]{たい}して[調]{しら}べました。", why:"に[対]{たい}して marks the target of an attitude or reaction. With research verbs, only について works."},
-        {t:"日本の[祭]{まつ}りにとって[調]{しら}べました。", why:"にとって needs an evaluation, not an action like researching."},
-        {t:"日本の[祭]{まつ}りとして[調]{しら}べました。", why:"として gives a role: “researched as a festival”, which isn’t the meaning."}
+        {t:"日本の[祭]{まつ}りについて[調]{しら}べました。", ok:true, why:"Japanese festivals are the topic of Cheska’s research, so she uses について."},
+        {t:"日本の[祭]{まつ}りに[対]{たい}して[調]{しら}べました。", why:"に[対]{たい}して shows what an attitude or reaction is aimed at. With research verbs, only について works."},
+        {t:"日本の[祭]{まつ}りにとって[調]{しら}べました。", why:"にとって needs an evaluation, not an action like doing research."},
+        {t:"日本の[祭]{まつ}りとして[調]{しら}べました。", why:"として gives a role, so this would be “researched as a festival”. That isn’t the meaning here."}
       ]
     },
     {
@@ -4915,10 +4915,10 @@ ICA.addUnit({
       level:1,
       q:"Which sentence uses ために correctly?",
       options:[
-        {t:"パソコンを買うために、お金を[貯]{た}めています。", ok:true, why:"Buying a computer is a goal the speaker acts on, and the same person does both halves: ために."},
-        {t:"先生の話がよく聞こえるために、前に[座]{すわ}りました。", why:"聞こえる (be audible) happens to you, so it takes ように: 聞こえるように."},
-        {t:"[健康]{けんこう}ために、毎日歩いています。", why:"A noun needs の before ために: [健康]{けんこう}のために."},
-        {t:"漢字が読めるために、毎日[練習]{れんしゅう}します。", why:"読める is a potential form, a state: 読めるように."}
+        {t:"パソコンを買うために、お金を[貯]{た}めています。", ok:true, why:"Buying a computer is a goal that the speaker works for, and the same person does both halves, so ために is right."},
+        {t:"先生の話がよく聞こえるために、前に[座]{すわ}りました。", why:"聞こえる (be audible) isn’t something you choose. It happens to you, so it takes ように: 聞こえるように."},
+        {t:"[健康]{けんこう}ために、毎日歩いています。", why:"You need の between a noun and ために: [健康]{けんこう}のために."},
+        {t:"漢字が読めるために、毎日[練習]{れんしゅう}します。", why:"読める is a potential form, so it describes a state and takes ように: 読めるように."}
       ]
     },
     {
@@ -4927,10 +4927,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the words for the gap: 「[約束]{やくそく}を[忘]{わす}れ（　）、カレンダーに書きました。」 (I wrote it on the calendar so that I wouldn’t forget the appointment.)",
       options:[
-        {t:"ないように", ok:true, why:"[忘]{わす}れない + ように: “so that I don’t forget”."},
-        {t:"るように", why:"[忘]{わす}れるように would mean “so that I forget”, the opposite."},
-        {t:"ないのに", why:"のに means “even though”: “even though I don’t forget, I wrote it down”. For “so that I don’t”, use ～ないように."},
-        {t:"るために", why:"Forgetting isn’t a goal you act on, and the meaning needs a negative."}
+        {t:"ないように", ok:true, why:"You put ように after [忘]{わす}れない, and it means “so that I don’t forget”."},
+        {t:"るように", why:"[忘]{わす}れるように would mean “so that I forget”, which is the opposite."},
+        {t:"ないのに", why:"のに means “even though”, so this says “even though I don’t forget, I wrote it down”. For “so that I don’t”, use ～ないように."},
+        {t:"るために", why:"Nobody has forgetting as a goal, and the meaning needs a negative."}
       ]
     },
     {
@@ -4939,10 +4939,10 @@ ICA.addUnit({
       level:2,
       q:"Aoi didn’t plan it, but since moving near the beach she jogs every morning. Which sentence describes this?",
       options:[
-        {t:"毎朝走るようになりました。", ok:true, why:"～ようになる: a new habit that came about."},
-        {t:"毎朝走るようにしています。", why:"This stresses her own effort (“I make a point of running”). The question says it just happened."},
-        {t:"毎朝走れるようにしてください。", why:"This is an instruction to someone else."},
-        {t:"毎朝走らなくなりました。", why:"～なくなる says a habit has stopped, the opposite."}
+        {t:"毎朝走るようになりました。", ok:true, why:"You use ～ようになる for a new habit that came about."},
+        {t:"毎朝走るようにしています。", why:"This stresses Aoi’s own effort (“I make a point of running”), but the question says that she didn’t plan it."},
+        {t:"毎朝走れるようにしてください。", why:"With this sentence, Aoi would give someone else an instruction."},
+        {t:"毎朝走らなくなりました。", why:"～なくなる says that a habit has stopped, so it’s the opposite."}
       ]
     },
     {
@@ -4951,10 +4951,10 @@ ICA.addUnit({
       level:1,
       q:"Kenji wants to tell his colleagues, modestly, that he is getting married. Which sentence fits?",
       options:[
-        {t:"[実]{じつ}は、[結婚]{けっこん}することになりました。", ok:true, why:"～ことになりました presents big personal news modestly, as the way things worked out."},
-        {t:"[実]{じつ}は、[結婚]{けっこん}するようになりました。", why:"～ようになる is for a change in ability or habit, not a one-time event like a wedding."},
-        {t:"[実]{じつ}は、[結婚]{けっこん}することにしています。", why:"～ことにしている is a personal rule that holds over time, not news."},
-        {t:"[実]{じつ}は、[結婚]{けっこん}することになっています。", why:"～ことになっている is a rule or a fixed arrangement. For an announcement, use ～ことになりました."}
+        {t:"[実]{じつ}は、[結婚]{けっこん}することになりました。", ok:true, why:"With ～ことになりました, Kenji can share big personal news modestly. It sounds like the way things worked out."},
+        {t:"[実]{じつ}は、[結婚]{けっこん}するようになりました。", why:"～ようになる is for a change in ability or habit, but a wedding happens only once."},
+        {t:"[実]{じつ}は、[結婚]{けっこん}することにしています。", why:"～ことにしている is for a personal rule that holds over time, so you can’t share news with it."},
+        {t:"[実]{じつ}は、[結婚]{けっこん}することになっています。", why:"～ことになっている is for a rule or a fixed arrangement. To announce something, use ～ことになりました."}
       ]
     },
     {
@@ -4963,10 +4963,10 @@ ICA.addUnit({
       level:1,
       q:"At a café, Mariya chooses what to drink. Which particle fits? 「私はアイスティー（　）します。」",
       options:[
-        {t:"に", ok:true, why:"Noun + にする: “I’ll have, I’ll go with”. With a noun there is no こと."},
-        {t:"を", why:"アイスティーをします would mean “I do iced tea”. Choosing is にする."},
-        {t:"が", why:"が marks a subject. For “I’ll have…”, use にする."},
-        {t:"ことに", why:"ことに follows a verb, not a noun. With a noun, just に: アイスティーにします."}
+        {t:"に", ok:true, why:"After a noun, にする means “I’ll have” or “I’ll go with”. You don’t need こと with a noun."},
+        {t:"を", why:"アイスティーをします would mean “I do iced tea”. When you choose something, you say にする."},
+        {t:"が", why:"が is for a subject. To say “I’ll have…”, use にする."},
+        {t:"ことに", why:"ことに goes after a verb, not after a noun. With a noun, you just use に: アイスティーにします."}
       ]
     },
     {
@@ -4975,9 +4975,9 @@ ICA.addUnit({
       level:1,
       q:"Which sentence means “I’m in the middle of writing a report”?",
       options:[
-        {t:"今、レポートを書いているところです。", ok:true, why:"～ている + ところ: right in the middle of an action."},
-        {t:"今、レポートを書くところです。", why:"Dictionary form + ところ means “just about to write”."},
-        {t:"今、レポートを書いたところです。", why:"た-form + ところ means “have just finished writing”."},
+        {t:"今、レポートを書いているところです。", ok:true, why:"ところ after ～ている means that you’re right in the middle of doing something."},
+        {t:"今、レポートを書くところです。", why:"The dictionary form with ところ means “just about to write”."},
+        {t:"今、レポートを書いたところです。", why:"The た-form with ところ means “have just finished writing”."},
         {t:"今、レポートを書いてばかりいます。", why:"～てばかりいる means “do nothing but write reports”."}
       ]
     },
@@ -4987,10 +4987,10 @@ ICA.addUnit({
       level:1,
       q:"How does the な-adjective [静]{しず}か attach to はず?",
       options:[
-        {t:"[静]{しず}かなはず", ok:true, why:"な-adjectives keep な before はず."},
-        {t:"[静]{しず}かのはず", why:"の is for nouns (休みのはず). [静]{しず}か is a な-adjective."},
-        {t:"[静]{しず}かだはず", why:"だ doesn’t come before はず."},
-        {t:"[静]{しず}かいはず", why:"[静]{しず}か is not an い-adjective; it keeps な."}
+        {t:"[静]{しず}かなはず", ok:true, why:"な-adjectives keep their な before はず."},
+        {t:"[静]{しず}かのはず", why:"You use の after nouns (休みのはず), but [静]{しず}か is a な-adjective."},
+        {t:"[静]{しず}かだはず", why:"だ can’t come before はず."},
+        {t:"[静]{しず}かいはず", why:"[静]{しず}か isn’t an い-adjective, so it doesn’t take い. It keeps な."}
       ]
     },
     {
@@ -4999,10 +4999,10 @@ ICA.addUnit({
       level:2,
       q:"Which sentence means “It’s not that I can’t cook”?",
       options:[
-        {t:"[料理]{りょうり}ができないわけではありません。", ok:true, why:"～わけではない is a partial denial: “it’s not that…”."},
-        {t:"[料理]{りょうり}ができないわけがありません。", why:"～わけがない means “there’s no way”: “There’s no way I can’t cook.”"},
-        {t:"[料理]{りょうり}ができないはずです。", why:"This is an expectation: “I expect I can’t cook.”"},
-        {t:"[料理]{りょうり}ができないべきではありません。", why:"べき follows the dictionary form, and this doesn’t make sense."}
+        {t:"[料理]{りょうり}ができないわけではありません。", ok:true, why:"～わけではない denies only a part: “it’s not that…”."},
+        {t:"[料理]{りょうり}ができないわけがありません。", why:"～わけがない means “there’s no way”, so you’d be saying “There’s no way I can’t cook.”"},
+        {t:"[料理]{りょうり}ができないはずです。", why:"はず is for something you expect, so this means “I expect I can’t cook.”"},
+        {t:"[料理]{りょうり}ができないべきではありません。", why:"べき goes after the dictionary form, and this sentence doesn’t make sense."}
       ]
     },
     {
@@ -5011,10 +5011,10 @@ ICA.addUnit({
       level:2,
       q:"How does the noun 休み attach to わけ?",
       options:[
-        {t:"休みなわけ", ok:true, why:"With わけ, a noun takes な (or という): 休みなわけ."},
-        {t:"休みのわけ", why:"の is how a noun attaches to はず (休みのはず). With the grammar わけ, nouns take な."},
-        {t:"休みだわけ", why:"だ doesn’t come before わけ; it changes to な."},
-        {t:"休みわけ", why:"A noun can’t attach directly; it needs な."}
+        {t:"休みなわけ", ok:true, why:"Before わけ, a noun takes な (or という): 休みなわけ."},
+        {t:"休みのわけ", why:"Nouns take の before はず (休みのはず). But before わけ, they take な."},
+        {t:"休みだわけ", why:"だ can’t come before わけ. It changes to な."},
+        {t:"休みわけ", why:"You can’t put a noun straight before わけ. It needs な."}
       ]
     },
     {
@@ -5023,10 +5023,10 @@ ICA.addUnit({
       level:1,
       q:"A friend says: 「来年は一年、[留学]{りゅうがく}します。」 Which reply sums up what she said?",
       options:[
-        {t:"つまり、来年は日本にいないわけですね。", ok:true, why:"つまり～わけですね draws the conclusion that follows from what you just heard."},
-        {t:"つまり、来年は日本にいないべきですね。", why:"べき says what ought to be. You are drawing a conclusion."},
-        {t:"つまり、来年は日本にいないところですね。", why:"ところ marks the moment of an action."},
-        {t:"つまり、来年は日本にいないことにしますね。", why:"～ことにする reports your own decision, not a conclusion about her."}
+        {t:"つまり、来年は日本にいないわけですね。", ok:true, why:"With つまり～わけですね, you draw a conclusion from what you’ve just heard."},
+        {t:"つまり、来年は日本にいないべきですね。", why:"べき says what ought to be, but you’re drawing a conclusion."},
+        {t:"つまり、来年は日本にいないところですね。", why:"ところ is for the moment of an action, so you can’t sum something up with it."},
+        {t:"つまり、来年は日本にいないことにしますね。", why:"～ことにする reports your own decision. You’re drawing a conclusion about your friend."}
       ]
     },
     {
@@ -5035,10 +5035,10 @@ ICA.addUnit({
       level:2,
       q:"Your roommate always leaves her dishes in the sink. You tell a friend: “I want her to wash the dishes.” 「ルームメイトにお[皿]{さら}を[洗]{あら}って（　）。」",
       options:[
-        {t:"ほしい", ok:true, why:"て-form + ほしい: you want someone else to do something."},
-        {t:"ほしがっている", why:"～てほしがっている describes a third person’s wish, not your own."},
-        {t:"たい", why:"たい follows the ます stem, and it is about yourself: [洗]{あら}いたい."},
-        {t:"ばいい", why:"ばいい follows the ば-form ([洗]{あら}えばいい), and it gives advice."}
+        {t:"ほしい", ok:true, why:"When you want someone else to do something, you use the て-form with ほしい."},
+        {t:"ほしがっている", why:"～てほしがっている is for what a third person wants, not for your own wish."},
+        {t:"たい", why:"たい goes after the ます stem, and it’s about yourself: [洗]{あら}いたい."},
+        {t:"ばいい", why:"ばいい goes after the ば-form ([洗]{あら}えばいい), and you use it to give advice."}
       ]
     },
     {
@@ -5047,10 +5047,10 @@ ICA.addUnit({
       level:2,
       q:"Kaito’s friend spilled coffee on his laptop. Kaito says, smiling: 「[君]{きみ}のおかげで、パソコンが[壊]{こわ}れたよ。」 How does it sound?",
       options:[
-        {t:"Sarcastic, half-joking", ok:true, why:"おかげで with a bad result is ironic: “thanks a lot”. It is milder than せいで."},
-        {t:"Sincerely grateful", why:"The result is bad, so real thanks doesn’t fit."},
-        {t:"Completely neutral", why:"Neutral would be ので. おかげで always carries a feeling."},
-        {t:"A polite set greeting", why:"The set phrase is おかげさまで, used about your own good news."}
+        {t:"Sarcastic, half-joking", ok:true, why:"When the result is bad, おかげで is ironic: “thanks a lot”. It’s milder than せいで."},
+        {t:"Sincerely grateful", why:"The laptop is broken, so Kaito isn’t really thanking his friend."},
+        {t:"Completely neutral", why:"For a neutral cause, Kaito would use ので. おかげで always shows a feeling."},
+        {t:"A polite set greeting", why:"The set phrase is おかげさまで, and you use it about your own good news."}
       ]
     },
     {
@@ -5059,10 +5059,10 @@ ICA.addUnit({
       level:1,
       q:"Fill the gap for “The more I think, the less I understand”: 「考えれば（　）ほど、分からなくなる。」",
       options:[
-        {t:"考える", ok:true, why:"The second word is the dictionary form: 考えれば考えるほど."},
-        {t:"考えた", why:"After the ば-form, repeat the verb in the dictionary form, not the past."},
-        {t:"考えれば", why:"The ば-form comes only once."},
-        {t:"考えて", why:"The second verb isn’t a て-form: 考えるほど."}
+        {t:"考える", ok:true, why:"The second verb is in the dictionary form: 考えれば考えるほど."},
+        {t:"考えた", why:"After the ば-form, you repeat the verb in the dictionary form, not in the past."},
+        {t:"考えれば", why:"You use the ば-form only once in this pattern."},
+        {t:"考えて", why:"The second verb can’t be a て-form. It’s 考えるほど."}
       ]
     },
     {
@@ -5071,10 +5071,10 @@ ICA.addUnit({
       level:1,
       q:"Choose the form before the noun: 「日本の[文化]{ぶんか}（　）本を読んでいます。」 (I’m reading a book about Japanese culture.)",
       options:[
-        {t:"についての", ok:true, why:"Before a noun, について becomes についての."},
-        {t:"について", why:"について can’t go straight before a noun: add の."},
-        {t:"に[対]{たい}する", why:"に[対]{たい}する marks a target, not the content of a book."},
-        {t:"についてな", why:"な doesn’t join a particle to a noun. Use の: についての本."}
+        {t:"についての", ok:true, why:"について becomes についての before a noun."},
+        {t:"について", why:"You can’t put について straight before a noun. You need to add の."},
+        {t:"に[対]{たい}する", why:"に[対]{たい}する shows who or what something is aimed at, not what a book is about."},
+        {t:"についてな", why:"You can’t join a particle to a noun with な. Use の: についての本."}
       ]
     },
     {
@@ -5083,10 +5083,10 @@ ICA.addUnit({
       level:2,
       q:"Choose the form before the noun: 「[上司]{じょうし}（　）[失礼]{しつれい}な[態度]{たいど}」 (a rude attitude toward the boss)",
       options:[
-        {t:"に[対]{たい}する", ok:true, why:"A target before a noun: に[対]{たい}して becomes に[対]{たい}する."},
+        {t:"に[対]{たい}する", ok:true, why:"The attitude is aimed at the boss. Before a noun, に[対]{たい}して becomes に[対]{たい}する."},
         {t:"に[対]{たい}して", why:"に[対]{たい}して ends in a て-form, so it can’t go straight before the noun [失礼]{しつれい}な[態度]{たいど}."},
-        {t:"についての", why:"についての gives the content (“an attitude about the boss”). Rudeness is aimed at someone."},
-        {t:"について", why:"について gives a topic and can’t go before a noun without の."}
+        {t:"についての", why:"についての would mean “an attitude about the boss”. But when you’re rude, you’re rude to someone."},
+        {t:"について", why:"について gives a topic, and it can’t go before a noun without の."}
       ]
     },
     {
@@ -5098,19 +5098,19 @@ ICA.addUnit({
         {
           t:"My older brother likes playing outside, whereas my younger brother likes reading at home.",
           ok:true,
-          why:"～のに[対]{たい}して after a plain form sets two facts against each other."
+          why:"After a plain form, ～のに[対]{たい}して puts two facts next to each other and contrasts them."
         },
         {
           t:"My older brother likes playing outside even though my younger brother reads at home.",
-          why:"のに alone can mean “even though”, but のに[対]{たい}して is a contrast, “whereas”."
+          why:"のに alone can mean “even though”, but のに[対]{たい}して shows a contrast, “whereas”."
         },
         {
           t:"My older brother likes playing outside with my younger brother.",
-          why:"The sentence contrasts the two brothers; they don’t play together."
+          why:"The sentence shows how the two brothers are different. It doesn’t say that they play together."
         },
         {
           t:"My older brother is kind to my younger brother, who reads at home.",
-          why:"に[対]{たい}して can mark a target, but after a plain form + の it means “whereas”."
+          why:"に[対]{たい}して can show who something is aimed at. But after a plain form and の, it means “whereas”."
         }
       ]
     },
@@ -5120,10 +5120,10 @@ ICA.addUnit({
       level:2,
       q:"Which predicate goes with について, not に[対]{たい}して?",
       options:[
-        {t:"[調]{しら}べる (research)", ok:true, why:"Research is about content, so only について works with it."},
-        {t:"親切だ (kind)", why:"Kindness is aimed at someone: に[対]{たい}して."},
-        {t:"[反対]{はんたい}する (oppose)", why:"Opposing has a target: に[対]{たい}して."},
-        {t:"[厳]{きび}しい (strict)", why:"Strictness is aimed at someone: に[対]{たい}して."}
+        {t:"[調]{しら}べる (research)", ok:true, why:"You do research about a topic, so [調]{しら}べる only works with について."},
+        {t:"親切だ (kind)", why:"You’re kind to someone, so 親切だ goes with に[対]{たい}して."},
+        {t:"[反対]{はんたい}する (oppose)", why:"You oppose a person or a thing, so this verb goes with に[対]{たい}して."},
+        {t:"[厳]{きび}しい (strict)", why:"When you’re strict, you’re strict with someone, so it’s に[対]{たい}して."}
       ]
     },
     {
@@ -5133,9 +5133,9 @@ ICA.addUnit({
       q:"In a polite business email, what does について often become?",
       options:[
         {t:"につきまして", ok:true, why:"につきまして is the polite form of について: [日程]{にってい}につきまして (regarding the schedule)."},
-        {t:"に[対]{たい}しまして", why:"This is not the polite form of について; に[対]{たい}して has a different meaning (toward)."},
-        {t:"についてです", why:"です after a particle phrase doesn’t make it more polite in the middle of a sentence."},
-        {t:"についての", why:"についての is the form before a noun, not a polite form."}
+        {t:"に[対]{たい}しまして", why:"This isn’t the polite form of について. に[対]{たい}して has a different meaning (toward)."},
+        {t:"についてです", why:"In the middle of a sentence, です after a particle phrase doesn’t make it more polite."},
+        {t:"についての", why:"についての is the form that you use before a noun. It isn’t a polite form."}
       ]
     }
   ]

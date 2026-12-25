@@ -231,18 +231,18 @@ ICA.addUnit({
           options:[
             {
               t:"Leaving out nationality and gender is enough to prevent bias",
-              why:"None of the details named them, and gaps between groups still appeared."
+              why:"None of the details named nationality or gender, and there were still gaps between groups."
             },
             {
               t:"A correction on old data may not hold with new cases",
               ok:true,
-              why:"Yes. Most of the first gap closed on paper, and a new one appeared in the trial."
+              why:"On paper, most of the first gap closed. Then a new gap appeared in the trial with real cases."
             },
             {
               t:"City staff make fairer choices than any computer model can",
-              why:"The trial tested one model. It says nothing about every model."
+              why:"The trial tested only one model, so you can’t draw conclusions about every other model."
             },
-            {t:"The city kept using the model after it had found the problem", why:"It stopped the project in November 2023."}
+            {t:"The city kept using the model after it had found the problem", why:"The city stopped the project in November 2023."}
           ]
         },
         {
@@ -254,22 +254,22 @@ ICA.addUnit({
             [
               "“If two forms are the same, the answers must be the same.”",
               "Same rules",
-              "It compares single applications and ignores groups."
+              "This sentence compares two single applications and doesn’t look at groups."
             ],
             [
               "“40% of the applicants are women, so about 40% of the places should go to women.”",
               "Same share",
-              "It compares each group’s part of the places with its part of the applicants."
+              "This sentence compares each group’s part of the places with its part of the applicants."
             ],
             [
               "“A strong student from any school should be equally likely to get in.”",
               "Same chance if you qualify",
-              "It looks only at the strong candidates in each group."
+              "This sentence looks only at the strong candidates and asks for the same chance in every group."
             ],
             [
               "“Children without a computer at home should get the first laptops.”",
               "More for those with less",
-              "It starts from what people already have."
+              "This sentence starts from what the children already have at home."
             ]
           ]
         },
@@ -281,11 +281,11 @@ ICA.addUnit({
           answer:60,
           tol:0.5,
           unit:"%",
-          why:"Chosen and strong ÷ strong: 36 ÷ 60 = 0.60, or **60%**. The other 24 strong students were missed.",
+          why:"Divide the strong students who were chosen by all the strong students: 36 ÷ 60 = 0.60, or **60%**. The system missed the other 24.",
           wrongs:[
-            {v:80, tol:0.5, why:"That is 36 ÷ 45, the hit rate. It tells you about the chosen students."},
-            {v:30, tol:0.5, why:"That is 45 ÷ 150, the selection rate. It includes students who weren’t strong."},
-            {v:24, tol:0.5, why:"That is 36 ÷ 150. Divide by the strong students, not by all applicants."}
+            {v:80, tol:0.5, why:"You divided 36 by 45, and that’s the hit rate. It tells you only about the students who were chosen."},
+            {v:30, tol:0.5, why:"You divided 45 by 150, and that’s the selection rate. It includes students who weren’t strong."},
+            {v:24, tol:0.5, why:"You divided 36 by 150. Divide by the number of strong students, not by all the applicants."}
           ],
           hint2:"The question is about the strong students, so their number goes at the bottom."
         },
@@ -299,24 +299,24 @@ ICA.addUnit({
             {
               t:"What part of all women who applied got an interview?",
               b:0,
-              why:"It compares the chosen women with all women who applied."
+              why:"To answer this, you compare the women who were chosen with all the women who applied."
             },
             {
               t:"Of the people who really qualified, how many did we choose?",
               b:1,
-              why:"It starts with those who qualify and asks how many were chosen."
+              why:"You start with the people who qualify and ask how many of them were chosen."
             },
-            {t:"When the system says yes, how often is that right?", b:2, why:"It starts with the chosen ones."},
+            {t:"When the system says yes, how often is that right?", b:2, why:"You start with the people the system said yes to and check how many of them were really strong."},
             {
               t:"How many good applicants from the islands did we miss?",
               b:1,
-              why:"Missed good applicants are the other side of the same measure."
+              why:"If you know how many good applicants were chosen, you also know how many were missed. It’s the same measure."
             },
-            {t:"Did 10% of each age group receive a place?", b:0, why:"It asks about shares of all applicants."},
+            {t:"Did 10% of each age group receive a place?", b:0, why:"The question is about a share of all the applicants in each age group."},
             {
               t:"Were the chosen candidates from both cities equally often strong?",
               b:2,
-              why:"It looks only at people who were chosen."
+              why:"The question looks only at people who were chosen."
             }
           ]
         },
@@ -328,17 +328,17 @@ ICA.addUnit({
           options:[
             {
               t:"One of them has made a mistake in the calculation",
-              why:"Both calculations can be right. The groups differ, so the goals ask for different numbers."
+              why:"Both calculations can be right. The groups are different, so the two goals ask for different numbers."
             },
-            {t:"The table must contain wrong or missing data", why:"Correct data can lead to this result."},
+            {t:"The table must contain wrong or missing data", why:"This can happen even when all the data is correct."},
             {
               t:"A better computer model would reach both goals exactly",
-              why:"When the groups differ in how many are strong, the two goals ask for different numbers."
+              why:"A better model can’t solve this. When one group has more strong candidates than the other, the two goals ask for different numbers."
             },
             {
               t:"Someone has to choose a goal and give reasons",
               ok:true,
-              why:"Yes. The numbers show the choice, but they don’t make it."
+              why:"The numbers show what each plan would do, but people have to decide which goal matters more."
             }
           ]
         },
@@ -352,26 +352,26 @@ ICA.addUnit({
             {
               t:"Town applicants were chosen twice as often as village applicants.",
               flag:false,
-              why:"30% is twice 15%, so the table shows this."
+              why:"The rates in the table are 30% and 15%, and 30% is twice as much."
             },
             " ",
             {
               t:"The makers of the system dislike village students.",
               flag:true,
-              why:"The table shows results. It doesn’t show feelings or intentions."
+              why:"The table shows results. You can’t read anyone’s feelings or intentions from it."
             },
             " ",
-            {t:"Of the 40 strong village students, 30 weren’t chosen.", flag:false, why:"40 minus 10 is 30."},
+            {t:"Of the 40 strong village students, 30 weren’t chosen.", flag:false, why:"The table says that 10 of the 40 strong village students were chosen, and 40 − 10 = 30."},
             " ",
             {
               t:"The points for clubs are certainly the only cause.",
               flag:true,
-              why:"Clubs are a likely cause. The table doesn’t show any causes."
+              why:"Clubs are a likely cause, but the table doesn’t show any causes, so “certainly” goes too far."
             },
             " ",
-            {t:"The hit rate was about the same for both groups.", flag:false, why:"It was 83% for both."},
+            {t:"The hit rate was about the same for both groups.", flag:false, why:"The hit rate was 83% for both groups."},
             " ",
-            {t:"Next year’s results will be the same.", flag:true, why:"One year’s table can’t tell us this."}
+            {t:"Next year’s results will be the same.", flag:true, why:"The table covers only one year, so it can’t tell you what will happen next year."}
           ]
         },
         {
@@ -637,16 +637,16 @@ ICA.addUnit({
           type:"mcq",
           q:"What did the EU’s court say about trade secrets in the Austrian case?",
           options:[
-            {t:"A firm can refuse to answer any question whenever it says it has a trade secret", why:"The court rejected such an automatic refusal."},
-            {t:"A firm must publish its secrets for everyone", why:"The court didn’t ask for that."},
+            {t:"A firm can refuse to answer any question whenever it says it has a trade secret", why:"The court said that a firm can’t refuse automatically like this."},
+            {t:"A firm must publish its secrets for everyone", why:"The court didn’t ask firms to publish their secrets."},
             {
               t:"A court or an authority looks at them and decides what the person may see",
               ok:true,
-              why:"Yes. The secret and the person’s right are weighed against each other."
+              why:"The court or authority weighs the firm’s secret against the person’s right to an explanation."
             },
             {
               t:"Credit firms aren’t allowed to have any trade secrets",
-              why:"They are. The question is how far a secret can limit an explanation."
+              why:"Credit firms may have trade secrets. The question is how far a secret can limit an explanation."
             }
           ]
         },
@@ -660,24 +660,24 @@ ICA.addUnit({
             {
               t:"“For every tenant, we look at income, past rent payments and length of contract.”",
               b:0,
-              why:"It is true for everyone, not for one case."
+              why:"The company looks at these things for every tenant, so the sentence doesn’t explain one person’s result."
             },
             {
               t:"“Two rent payments were more than a month late, and this was the main reason.”",
               b:1,
-              why:"It names the main reason in one person’s case."
+              why:"The sentence gives the main reason for one person’s result."
             },
-            {t:"“If these payments were recorded by mistake, send us your bank statement.”", b:2, why:"It gives a next step."},
+            {t:"“If these payments were recorded by mistake, send us your bank statement.”", b:2, why:"The tenant learns what to do next if there’s a mistake."},
             {
               t:"“A computer sorts the forms, and a person reads the ones near the limit.”",
               b:0,
-              why:"It describes the process in general."
+              why:"The sentence describes how all the forms are handled."
             },
-            {t:"“You were two points below the limit.”", b:1, why:"It is about this person’s result."},
+            {t:"“You were two points below the limit.”", b:1, why:"The sentence is about one person’s own result."},
             {
               t:"“A member of staff will look again if you write by Friday.”",
               b:2,
-              why:"It says how to ask a person, and until when."
+              why:"The person learns how to ask for a second look, and until when."
             }
           ]
         },
@@ -689,20 +689,20 @@ ICA.addUnit({
           options:[
             {
               t:"“We used 14 details about your finances.”",
-              why:"This says what went in. It doesn’t say what would change the result."
+              why:"You learn what information went into the system, but not what would change the result."
             },
             {
               t:"“With a deposit of 500 instead of 200, we would have said yes.”",
               ok:true,
-              why:"Yes. It names a change that would have led to another answer."
+              why:"The sentence names a change, a higher deposit, that would have led to another answer."
             },
             {
               t:"“The system was tested by independent experts last year.”",
-              why:"This is about trust in the system, not about this decision."
+              why:"A test like this may help you to trust the system, but it doesn’t explain this decision."
             },
             {
               t:"“Most people in your situation receive the same answer from us.”",
-              why:"It compares people, but it gives no reason and no change."
+              why:"The sentence compares you with other people, but it gives no reason and names no change."
             }
           ]
         },
@@ -712,13 +712,13 @@ ICA.addUnit({
           type:"mcq",
           q:"What did New York’s regulator conclude about the Apple Card in 2021?",
           options:[
-            {t:"The bank had broken the law by discriminating against women", why:"It found no unlawful discrimination."},
-            {t:"The complaints were made up by a competitor", why:"The report says nothing like this."},
-            {t:"The card must stop using computer models", why:"It didn’t order this."},
+            {t:"The bank had broken the law by discriminating against women", why:"The regulator found no unlawful discrimination."},
+            {t:"The complaints were made up by a competitor", why:"The report doesn’t say anything about a competitor."},
+            {t:"The card must stop using computer models", why:"The regulator didn’t order the bank to stop using its models."},
             {
               t:"No unlawful discrimination was found, but communication was poor",
               ok:true,
-              why:"Yes. The two findings are separate, and both matter."
+              why:"The regulator made two separate findings, and both of them matter."
             }
           ]
         },
@@ -729,28 +729,28 @@ ICA.addUnit({
           q:"Practice text: a gym refuses a monthly contract. Tap the parts that explain nothing.",
           ask:"explains nothing",
           parts:[
-            {t:"Our system returned a negative outcome.", flag:true, why:"It repeats the refusal in other words."},
+            {t:"Our system returned a negative outcome.", flag:true, why:"The gym only repeats its refusal in other words."},
             " ",
-            {t:"We check whether earlier bills were paid.", flag:false, why:"It says what the gym looks at."},
+            {t:"We check whether earlier bills were paid.", flag:false, why:"The customer learns what the gym looks at."},
             " ",
             {
               t:"In your case, a bill of 60 from March is still open.",
               flag:false,
-              why:"It gives the reason, and it can be checked."
+              why:"The customer learns the reason and can check whether the bill is really still open."
             },
             " ",
             {
               t:"This is in line with our standards.",
               flag:true,
-              why:"Which standards? The sentence sounds official and has no content."
+              why:"The sentence sounds official, but it doesn’t say which standards the gym means."
             },
             " ",
-            {t:"If you have paid it, send us the receipt.", flag:false, why:"It tells the person what to do."},
+            {t:"If you have paid it, send us the receipt.", flag:false, why:"The customer learns what to do next."},
             " ",
             {
               t:"We use advanced technology for quality reasons.",
               flag:true,
-              why:"It praises the tool and explains nothing about the decision."
+              why:"The gym praises its technology but explains nothing about the decision."
             }
           ]
         },
@@ -763,17 +763,17 @@ ICA.addUnit({
             [
               "In a test, a simple points table predicts missed payments as well as a complex model.",
               "“Use only systems we can explain”",
-              "If nothing is lost, the clear system has the advantage."
+              "If the simple table works just as well, you lose nothing by choosing the system you can explain."
             ],
             [
               "A complex model finds clearly more early tumors than any simple model.",
               "“Judge systems by their results”",
-              "Refusing it would mean missing patients."
+              "If doctors refused this model, they’d miss some patients with tumors."
             ],
             [
               "People follow explained advice more often, even when it is wrong.",
               "A warning for both sides",
-              "An explanation doesn’t guarantee careful checking."
+              "People may not check advice carefully, even when they get an explanation."
             ]
           ]
         },
@@ -1033,11 +1033,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the events of the Tempe case in order.",
           items:[
-            {t:"A test car drives itself with an operator in the seat", why:"The test was already under way on public roads."},
-            {t:"Sensors notice a person, and the software can’t classify her", why:"This was 5.6 seconds before the crash."},
-            {t:"The crash kills Elaine Herzberg", why:"March 18, 2018."},
-            {t:"The safety board publishes a cause and several contributing factors", why:"November 2019."},
-            {t:"The operator pleads guilty to endangerment", why:"July 2023, more than five years after the crash."}
+            {t:"A test car drives itself with an operator in the seat", why:"The test on public roads was already under way before anything went wrong."},
+            {t:"Sensors notice a person, and the software can’t classify her", why:"The sensors noticed her 5.6 seconds before the crash."},
+            {t:"The crash kills Elaine Herzberg", why:"Elaine Herzberg died on March 18, 2018."},
+            {t:"The safety board publishes a cause and several contributing factors", why:"The safety board published its findings in November 2019, after the investigation."},
+            {t:"The operator pleads guilty to endangerment", why:"The operator pleaded guilty in July 2023, more than five years after the crash."}
           ]
         },
         {
@@ -1046,10 +1046,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each question with the right word.",
           pairs:[
-            ["“What must we change so that this never happens again?”", "Prevention", "It looks forward."],
-            ["“Who has to pay for the hospital?”", "Liability", "It is about a legal duty."],
-            ["“Which events led to the fire?”", "Cause", "It describes what happened, without judging."],
-            ["“Who should have behaved better?”", "Blame", "It judges how people acted."]
+            ["“What must we change so that this never happens again?”", "Prevention", "The question looks forward and asks what should be different next time."],
+            ["“Who has to pay for the hospital?”", "Liability", "The question asks who has a legal duty to pay."],
+            ["“Which events led to the fire?”", "Cause", "The question asks what happened, and it doesn’t judge anyone."],
+            ["“Who should have behaved better?”", "Blame", "The question judges how people acted."]
           ]
         },
         {
@@ -1060,11 +1060,11 @@ ICA.addUnit({
           answer:43,
           tol:1,
           unit:"million dollars",
-          why:"129 × 0.33 = 42.57, so about **$43 million**. The $200 million to punish the company was added to this.",
+          why:"33% of 129 is 129 × 0.33 = 42.57, so about **$43 million**. Tesla also had to pay the $200 million that was meant to punish the company.",
           wrongs:[
-            {v:86, tol:1, why:"That is the driver’s part, 67%."},
-            {v:96, tol:1, why:"That is 129 − 33. You need 33 percent **of** 129."},
-            {v:243, tol:1, why:"That is the total, with the $200 million added as punishment."}
+            {v:86, tol:1, why:"$86 million is the driver’s part, 67%."},
+            {v:96, tol:1, why:"You subtracted 33 from 129. You need 33 percent **of** 129."},
+            {v:243, tol:1, why:"You’ve included the $200 million that was added as punishment. The question asks only about the damages for the losses."}
           ],
           hint2:"33% of a number is the number times 0.33."
         },
@@ -1078,21 +1078,21 @@ ICA.addUnit({
             {
               t:"Test the software with children’s doses before selling it",
               b:0,
-              why:"Tests before the sale belong to the maker."
+              why:"The maker has to test the software before selling it."
             },
-            {t:"Give staff training and enough time to check", b:1, why:"The hospital plans work and training."},
-            {t:"Compare a surprising dose with the patient’s record", b:2, why:"This can only happen at the moment of use."},
+            {t:"Give staff training and enough time to check", b:1, why:"The hospital plans the work and the training."},
+            {t:"Compare a surprising dose with the patient’s record", b:2, why:"Only the person who is using the software at that moment can compare the dose with the record."},
             {
               t:"Write clearly in the program that it wasn’t tested for babies",
               b:0,
-              why:"The maker knows the limits and must state them."
+              why:"The maker knows the limits of the software and must tell people about them."
             },
             {
               t:"Read the monthly list of corrected doses and look for a pattern",
               b:1,
-              why:"One nurse sees one case. The hospital can see them all."
+              why:"One nurse sees only a few of the cases. The hospital can look at all of them together."
             },
-            {t:"Report the wrong suggestion on the same day", b:2, why:"The person who saw it can report it."}
+            {t:"Report the wrong suggestion on the same day", b:2, why:"The person who saw the wrong suggestion can report it."}
           ]
         },
         {
@@ -1103,15 +1103,15 @@ ICA.addUnit({
           options:[
             {
               t:"Which punishment did the signal worker receive?",
-              why:"That is about one person. It doesn’t show whether it could happen again."
+              why:"The punishment concerns one person. It doesn’t tell you whether the accident could happen again."
             },
             {
               t:"Why was it possible to press the wrong button without a warning?",
               ok:true,
-              why:"Yes. It looks at the system around the person."
+              why:"This question looks at the system around the worker, and so it can help to prevent the next accident."
             },
-            {t:"Is the signal worker sorry about the accident?", why:"Feelings matter, but they don’t explain the cause."},
-            {t:"Can the signal worker be replaced by software?", why:"Software has makers and users who can make mistakes, too."}
+            {t:"Is the signal worker sorry about the accident?", why:"The worker’s feelings matter, but they don’t explain what caused the accident."},
+            {t:"Can the signal worker be replaced by software?", why:"People make software and people use it, and they can make mistakes too."}
           ]
         },
         {
@@ -1122,17 +1122,17 @@ ICA.addUnit({
           options:[
             {
               t:"Injured people should never receive money from companies",
-              why:"This side accepts payment when someone was careless."
+              why:"People on this side do accept that a company pays when it was careless."
             },
-            {t:"Every maker should pay for every accident with its product", why:"This goes even further than the other side."},
+            {t:"Every maker should pay for every accident with its product", why:"Not even the other side of the debate would go this far."},
             {
               t:"A company that did everything right shouldn’t pay for bad luck",
               ok:true,
-              why:"Yes. The idea connects payment with careless behavior."
+              why:"On this side, a company pays only if it behaved carelessly."
             },
             {
               t:"Software isn’t a product, so no law can cover it",
-              why:"That is a question about definitions, not this argument."
+              why:"Whether software counts as a product is a question about definitions. This argument is about carelessness."
             }
           ]
         },
@@ -1435,17 +1435,17 @@ ICA.addUnit({
             {
               t:"“They downloaded my novels from a pirate website.”",
               b:0,
-              why:"The complaint is about where the copies came from."
+              why:"The author complains about where the company got its copies."
             },
             {
               t:"“They may own a copy, but they never asked me before the model learned from it.”",
               b:1,
-              why:"The copy is legal. The use for learning is the problem."
+              why:"The copy may be legal. The author’s problem is that the model learned from it without permission."
             },
-            {t:"“When I ask for a poem about rain, I get my own poem back.”", b:2, why:"It is about what comes out."},
-            {t:"“The answer repeats three paragraphs of our article.”", b:2, why:"The user receives a text that is too close."},
-            {t:"“They broke the lock on our photo archive.”", b:0, why:"It is about how the works were taken."},
-            {t:"“My illustrations helped to set the model’s numbers.”", b:1, why:"Adjusting the numbers is the training."}
+            {t:"“When I ask for a poem about rain, I get my own poem back.”", b:2, why:"The author complains about what comes out of the model."},
+            {t:"“The answer repeats three paragraphs of our article.”", b:2, why:"The user gets a text that’s too close to the article."},
+            {t:"“They broke the lock on our photo archive.”", b:0, why:"The complaint is about how the company got the photos."},
+            {t:"“My illustrations helped to set the model’s numbers.”", b:1, why:"A model’s numbers are set during training."}
           ]
         },
         {
@@ -1457,22 +1457,22 @@ ICA.addUnit({
             [
               "Free for analysis",
               "A lab uses millions of texts to study language and needs no permission",
-              "The rule allows data analysis in general."
+              "The rule allows data analysis in general, so the lab doesn’t need to ask."
             ],
             [
               "Free unless the owner objects",
               "A photographer puts a machine-readable “no” on the website",
-              "The owner must act to keep the right."
+              "The photographer has to do something to keep the right."
             ],
             [
               "A judge decides case by case",
               "A court weighs the purpose and the effect on the market",
-              "Nobody knows the answer for certain before the ruling."
+              "Nobody knows for certain what’s allowed before the judge has ruled."
             ],
             [
               "Allowed, but paid",
               "Every developer pays into a fund, and creators get a share",
-              "Use is open, and money goes to the makers of the works."
+              "Developers may use the works, and the people who made them get money."
             ]
           ]
         },
@@ -1484,11 +1484,11 @@ ICA.addUnit({
           answer:500000,
           tol:20000,
           unit:"books",
-          why:"1,500,000,000 ÷ 3,000 = **500,000**. The real list was a little shorter, so each book received slightly more than $3,000.",
+          why:"Divide the total by the amount per book: 1,500,000,000 ÷ 3,000 = **500,000**. The real list was a little shorter, so each book received slightly more than $3,000.",
           wrongs:[
-            {v:5000, tol:100, why:"Check the zeros: 5,000 books × $3,000 is only $15 million."},
-            {v:50000, tol:1000, why:"Check the zeros: 50,000 × $3,000 is $150 million."},
-            {v:5000000, tol:100000, why:"That would cost $15 billion."}
+            {v:5000, tol:100, why:"Check your zeros. 5,000 books × $3,000 is only $15 million."},
+            {v:50000, tol:1000, why:"Check your zeros. 50,000 × $3,000 is $150 million."},
+            {v:5000000, tol:100000, why:"Check your zeros. So many books would cost $15 billion."}
           ],
           hint2:"Divide the total by the amount for each book."
         },
@@ -1500,15 +1500,15 @@ ICA.addUnit({
           options:[
             {
               t:"That training an AI model on photos is always legal in the United Kingdom",
-              why:"Getty had dropped its claim about training, so the court didn’t decide this."
+              why:"Getty had dropped its claim about training, so the court didn’t decide this question."
             },
             {
               t:"That a downloaded model isn’t an “article” in the sense of the law",
               ok:true,
-              why:"Yes. The word means a physical object, so Getty’s appeal failed."
+              why:"In this law, the word “article” means a physical object, so Getty’s appeal failed."
             },
-            {t:"That Getty Images doesn’t own its photos", why:"Nobody decided this."},
-            {t:"That Stability AI must pay Getty for each photo used", why:"Getty lost the appeal."}
+            {t:"That Getty Images doesn’t own its photos", why:"The court didn’t decide who owns the photos."},
+            {t:"That Stability AI must pay Getty for each photo used", why:"Getty lost the appeal, so the court didn’t order any payment like this."}
           ]
         },
         {
@@ -1518,29 +1518,29 @@ ICA.addUnit({
           q:"Practice text: a summary for a school newsletter. Tap the parts that say more than the rulings do.",
           ask:"says more than the ruling",
           parts:[
-            {t:"In June 2025, a US judge decided for Meta in a case about books.", flag:false, why:"This matches the table."},
+            {t:"In June 2025, a US judge decided for Meta in a case about books.", flag:false, why:"The date, the country and the result are the same as in the table."},
             " ",
             {
               t:"So authors can never win such a case.",
               flag:true,
-              why:"The judge said that better evidence could lead to another result."
+              why:"The judge said that better evidence could lead to another result, so “never” goes too far."
             },
             " ",
             {
               t:"In India, a court refused to stop OpenAI for now.",
               flag:false,
-              why:"“For now” is correct. The order isn’t the final judgment."
+              why:"The words “for now” are important here, because this order isn’t the final judgment."
             },
             " ",
             {
               t:"The European Court has therefore forbidden chatbots to use news.",
               flag:true,
-              why:"Only an adviser has spoken, and about some answers."
+              why:"The European Court hasn’t decided yet. Only an adviser has spoken, and only about some answers."
             },
             " ",
-            {t:"In Japan, publishers have sued an AI search company.", flag:false, why:"A lawsuit was filed in August 2025."},
+            {t:"In Japan, publishers have sued an AI search company.", flag:false, why:"The publishers filed a lawsuit in August 2025."},
             " ",
-            {t:"This proves that the company broke the law.", flag:true, why:"A lawsuit is a claim. It proves nothing yet."}
+            {t:"This proves that the company broke the law.", flag:true, why:"In a lawsuit, one side makes a claim. Nothing has been proven yet."}
           ]
         },
         {
@@ -1549,14 +1549,14 @@ ICA.addUnit({
           type:"mcq",
           q:"Which finding would most strengthen the creators’ argument about the market?",
           options:[
-            {t:"Many people enjoy using AI image tools in their free time", why:"Enjoyment doesn’t show an effect on creators."},
-            {t:"AI companies employ more people than they did five years ago", why:"This is about the companies’ size."},
+            {t:"Many people enjoy using AI image tools in their free time", why:"People may enjoy the tools, but you don’t learn how the tools affect creators."},
+            {t:"AI companies employ more people than they did five years ago", why:"The number of employees tells you how big the companies are, not what happens to creators."},
             {
               t:"Orders for illustrators fall sharply where similar AI pictures are sold",
               ok:true,
-              why:"Yes. It measures the harm that creators describe."
+              why:"This finding measures the harm that creators describe."
             },
-            {t:"Some illustrators say that they dislike computers", why:"A dislike isn’t evidence of a loss."}
+            {t:"Some illustrators say that they dislike computers", why:"Some illustrators may dislike computers, but that doesn’t show that they’ve lost any work."}
           ]
         },
         {
@@ -1829,13 +1829,13 @@ ICA.addUnit({
           type:"mcq",
           q:"What does the Detroit settlement require before an arrest?",
           options:[
-            {t:"A face search with a better camera", why:"A better picture helps, but the rule is about other evidence."},
+            {t:"A face search with a better camera", why:"A better picture helps, but the rule asks for other evidence."},
             {t:"Permission from the person in the photo", why:"Police don’t need a suspect’s permission. The rule is about evidence."},
-            {t:"A judge’s order to stop using face recognition", why:"The city may still use it, under new rules."},
+            {t:"A judge’s order to stop using face recognition", why:"The city may still use face recognition, but under new rules."},
             {
               t:"Evidence besides the face recognition result",
               ok:true,
-              why:"Yes. According to the ACLU, the search result alone can’t be the reason for an arrest."
+              why:"According to the ACLU, police can’t arrest someone only because of the search result."
             }
           ]
         },
@@ -1846,12 +1846,12 @@ ICA.addUnit({
           q:"Is each tool about places or about people?",
           buckets:["Places", "People"],
           items:[
-            {t:"A map that marks streets where car theft is likely tonight", b:0, why:"It predicts where, not who."},
-            {t:"A list of young people “at risk” of being in a shooting", b:1, why:"It is about named people."},
-            {t:"Extra patrols in three small areas chosen by software", b:0, why:"The software chose areas."},
-            {t:"A score for each person released from prison", b:1, why:"Each score belongs to one person."},
-            {t:"A ranking of parking lots by the risk of break-ins", b:0, why:"It ranks places."},
-            {t:"A warning letter sent to people whose friends were arrested", b:1, why:"It is aimed at people because of their contacts."}
+            {t:"A map that marks streets where car theft is likely tonight", b:0, why:"The map predicts where a theft may happen, not who may do it."},
+            {t:"A list of young people “at risk” of being in a shooting", b:1, why:"The list names certain people."},
+            {t:"Extra patrols in three small areas chosen by software", b:0, why:"The software chose three areas for the patrols."},
+            {t:"A score for each person released from prison", b:1, why:"Every score belongs to one person."},
+            {t:"A ranking of parking lots by the risk of break-ins", b:0, why:"The tool ranks parking lots, and those are places."},
+            {t:"A warning letter sent to people whose friends were arrested", b:1, why:"These people get a letter because of who their friends are."}
           ]
         },
         {
@@ -1863,22 +1863,22 @@ ICA.addUnit({
             [
               "Field trials in Los Angeles and Kent (2015)",
               "Patrols guided by the computer’s map were linked to somewhat less crime",
-              "It compared the computer with crime analysts."
+              "The trials compared the computer’s choices with those of crime analysts."
             ],
             [
               "RAND’s study of Chicago’s list (2016)",
               "No difference in becoming a victim, more arrests for people on the list",
-              "It followed people, not places."
+              "RAND’s study followed people on a list, not places on a map."
             ],
             [
               "The Markup’s check in Plainfield (2023)",
               "Fewer than 1 in 200 predictions matched a crime reported later",
-              "It counted how often predictions came true."
+              "The Markup counted how often the predictions came true."
             ],
             [
               "The National Academies’ review (2018)",
               "Patrols in small hot spots can reduce crime in the short term",
-              "It looked at many studies of proactive policing."
+              "The review looked at many studies of proactive policing."
             ]
           ]
         },
@@ -1890,11 +1890,11 @@ ICA.addUnit({
           answer:0.5,
           tol:0.05,
           unit:"%",
-          why:"20 ÷ 4,000 = 0.005, or **0.5%**. That is 1 in 200.",
+          why:"Divide the matches by all the predictions: 20 ÷ 4,000 = 0.005, or **0.5%**. In other words, 1 in 200 predictions matched.",
           wrongs:[
-            {v:5, tol:0.1, why:"Check the decimal point: 20 ÷ 4,000 is 0.005, which is 0.5%."},
+            {v:5, tol:0.1, why:"Check the decimal point. 20 ÷ 4,000 is 0.005, and that’s 0.5%."},
             {v:20, tol:0.1, why:"20 is the number of matches. Divide it by all the predictions."},
-            {v:200, tol:1, why:"That is how many predictions there are for each match. The question asks for a percent."}
+            {v:200, tol:1, why:"There are 200 predictions for each match, but the question asks for a percent."}
           ],
           hint2:"Divide the matches by all predictions, then multiply by 100."
         },
@@ -1904,11 +1904,11 @@ ICA.addUnit({
           type:"order",
           q:"Put these steps in the UN talks on autonomous weapons in order.",
           items:[
-            {t:"States begin to discuss these weapons under the CCW in Geneva", why:"2014."},
-            {t:"A group of government experts starts to meet", why:"2017."},
-            {t:"33 Latin American and Caribbean states call for a binding agreement", why:"February 2023, in Belén, Costa Rica."},
-            {t:"West African states adopt the Freetown Communiqué", why:"April 2024."},
-            {t:"The Review Conference gives the experts until 2028", why:"November 2026."}
+            {t:"States begin to discuss these weapons under the CCW in Geneva", why:"The talks in Geneva began in 2014."},
+            {t:"A group of government experts starts to meet", why:"The group of experts first met in 2017."},
+            {t:"33 Latin American and Caribbean states call for a binding agreement", why:"The states made this call in February 2023, in Belén, Costa Rica."},
+            {t:"West African states adopt the Freetown Communiqué", why:"West African states adopted the Freetown Communiqué in April 2024."},
+            {t:"The Review Conference gives the experts until 2028", why:"The Review Conference made this decision in November 2026."}
           ]
         },
         {
@@ -1921,31 +1921,31 @@ ICA.addUnit({
             {
               t:"States have discussed autonomous weapons at the UN since 2014.",
               flag:false,
-              why:"Correct. The talks began under the CCW in 2014."
+              why:"The talks began under the CCW in 2014, so this sentence is fine."
             },
             " ",
             {
               t:"In November 2026, they finally agreed on a treaty that bans them.",
               flag:true,
-              why:"There is no treaty. The experts got two more years, and the legal status is still open."
+              why:"There’s no treaty. The experts got two more years, and the legal status is still open."
             },
             " ",
             {
               t:"Groups of states in Latin America and West Africa have asked for a binding agreement.",
               flag:false,
-              why:"Correct: the Belén and Freetown communiqués."
+              why:"The Belén and Freetown communiqués both ask for a binding agreement."
             },
             " ",
             {
               t:"Only small countries care about this question.",
               flag:true,
-              why:"States of every size take part, and they disagree about the answer."
+              why:"States of every size take part in the talks, and they disagree about the answer."
             },
             " ",
             {
               t:"Countries against a treaty say that the laws of war don’t apply to new weapons.",
               flag:true,
-              why:"They say the opposite: the existing laws already apply to every weapon."
+              why:"These countries say the opposite. They think that the existing laws already apply to every weapon."
             }
           ]
         },
@@ -2237,10 +2237,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What does Australia’s National AI Plan (December 2025) rely on to deal with harm from AI?",
           options:[
-            {t:"A new AI act with fines for high-risk uses", why:"The plan set this idea aside."},
-            {t:"Existing laws, plus voluntary guidance", ok:true, why:"Yes. Consumer, privacy and other laws already apply."},
-            {t:"A license that every AI company must buy each year", why:"The plan creates no such license."},
-            {t:"Rules written separately by each Australian state", why:"The plan is national. It doesn’t hand AI rules to the states."}
+            {t:"A new AI act with fines for high-risk uses", why:"The plan set the idea of a new AI act aside."},
+            {t:"Existing laws, plus voluntary guidance", ok:true, why:"Consumer, privacy and other laws already apply to AI, and the plan adds voluntary guidance."},
+            {t:"A license that every AI company must buy each year", why:"The plan doesn’t create a license like this."},
+            {t:"Rules written separately by each Australian state", why:"The plan is national and doesn’t leave AI rules to the states."}
           ]
         },
         {
@@ -2249,10 +2249,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each place with its approach, as of December 2026.",
           pairs:[
-            ["European Union", "Bans some uses and sets duties by risk, step by step until 2028", "The AI Act and its 2026 amendment."],
-            ["Japan", "A law that promotes research and use, with no penalties", "The AI Promotion Act of May 2025."],
-            ["China", "Binding rules for specific services, and labels on AI content", "Labels have been required since September 2025."],
-            ["Australia", "No AI act: existing laws and voluntary guidance", "The National AI Plan of December 2025."]
+            ["European Union", "Bans some uses and sets duties by risk, step by step until 2028", "The EU has the AI Act and an amendment to it from 2026."],
+            ["Japan", "A law that promotes research and use, with no penalties", "Japan passed its AI Promotion Act in May 2025."],
+            ["China", "Binding rules for specific services, and labels on AI content", "China has required labels on AI content since September 2025."],
+            ["Australia", "No AI act: existing laws and voluntary guidance", "Australia set out this approach in its National AI Plan of December 2025."]
           ]
         },
         {
@@ -2262,12 +2262,12 @@ ICA.addUnit({
           q:"Which tool does each rule use?",
           buckets:["A ban", "Duties by risk", "Labels and openness", "Promotion and guidance"],
           items:[
-            {t:"“No school may use AI to read students’ emotions.”", b:0, why:"It forbids a use completely."},
-            {t:"“Systems used in hiring must be tested every year.”", b:1, why:"A risky use gets an extra duty."},
-            {t:"“Pictures made by AI must carry a visible mark.”", b:2, why:"It tells people that AI made it."},
-            {t:"“The ministry will fund AI courses for teachers.”", b:3, why:"It supports use, with no duty or penalty."},
-            {t:"“A chatbot must say that it isn’t a person.”", b:2, why:"Openness: people learn what they are talking to."},
-            {t:"“Medical AI needs a safety review before sale.”", b:1, why:"A high-risk area gets a stricter duty."}
+            {t:"“No school may use AI to read students’ emotions.”", b:0, why:"The rule forbids this use completely."},
+            {t:"“Systems used in hiring must be tested every year.”", b:1, why:"Hiring is a risky use of AI, so it gets an extra duty."},
+            {t:"“Pictures made by AI must carry a visible mark.”", b:2, why:"With a visible mark, people know that AI made the picture."},
+            {t:"“The ministry will fund AI courses for teachers.”", b:3, why:"The ministry supports the use of AI here, and nobody has a duty or gets a penalty."},
+            {t:"“A chatbot must say that it isn’t a person.”", b:2, why:"With this rule, people learn that they’re talking to a machine."},
+            {t:"“Medical AI needs a safety review before sale.”", b:1, why:"Medicine is a high-risk area, so the duty is stricter there."}
           ]
         },
         {
@@ -2276,11 +2276,11 @@ ICA.addUnit({
           type:"order",
           q:"Put these steps of the EU AI Act in order.",
           items:[
-            {t:"The AI Act enters into force", why:"August 2024."},
-            {t:"Its bans on some uses start to apply", why:"February 2025."},
-            {t:"Duties for makers of general-purpose models start", why:"August 2025."},
-            {t:"Most duties for high-risk uses, such as hiring, apply", why:"December 2027, after the 2026 amendment."},
-            {t:"Duties for high-risk AI inside products apply", why:"August 2028."}
+            {t:"The AI Act enters into force", why:"The AI Act entered into force in August 2024."},
+            {t:"Its bans on some uses start to apply", why:"The bans came first and have applied since February 2025."},
+            {t:"Duties for makers of general-purpose models start", why:"These duties started in August 2025."},
+            {t:"Most duties for high-risk uses, such as hiring, apply", why:"Since the 2026 amendment, the date for these duties is December 2027."},
+            {t:"Duties for high-risk AI inside products apply", why:"The duties for AI inside products come last, in August 2028."}
           ]
         },
         {
@@ -2290,15 +2290,15 @@ ICA.addUnit({
           q:"Practice text: a company newsletter from December 2026. Tap the sentences that are wrong or too vague to be useful.",
           ask:"wrong or too vague",
           parts:[
-            {t:"South Korea’s AI Basic Act has applied since January 2026.", flag:false, why:"Correct."},
+            {t:"South Korea’s AI Basic Act has applied since January 2026.", flag:false, why:"The act has applied since January 2026, and the sentence says so clearly."},
             " ",
-            {t:"The United States passed a federal AI law in 2025.", flag:true, why:"There is no general federal AI law. A 2025 executive order isn’t a law passed by Congress."},
+            {t:"The United States passed a federal AI law in 2025.", flag:true, why:"There’s no general federal AI law. In 2025 there was an executive order, but Congress didn’t pass it as a law."},
             " ",
-            {t:"Kenya has an AI strategy for 2025 to 2030.", flag:false, why:"Correct. A strategy sets goals."},
+            {t:"Kenya has an AI strategy for 2025 to 2030.", flag:false, why:"Kenya’s strategy does cover 2025 to 2030. A strategy sets goals."},
             " ",
-            {t:"Brazil regulates AI now.", flag:true, why:"Too vague, and wrong for now: the bill is still before the Chamber of Deputies."},
+            {t:"Brazil regulates AI now.", flag:true, why:"The sentence is too vague, and it’s wrong for now. The bill is still before the Chamber of Deputies."},
             " ",
-            {t:"Europe’s rules are fully in force.", flag:true, why:"Most high-risk duties apply from December 2027 or August 2028."}
+            {t:"Europe’s rules are fully in force.", flag:true, why:"Most of the high-risk duties apply only from December 2027 or August 2028."}
           ]
         },
         {
@@ -2310,11 +2310,11 @@ ICA.addUnit({
             {
               t:"Most AI harms in one country were settled under existing laws",
               ok:true,
-              why:"Yes. It suggests that existing laws can deal with the harms."
+              why:"This finding suggests that existing laws can deal with the harms."
             },
-            {t:"Many people say in a national survey that they are worried about AI and want more rules", why:"Worry shows opinion. It doesn’t test which laws work."},
-            {t:"A new AI law was passed with a large majority", why:"A vote shows support, not whether the law works."},
-            {t:"Large AI companies wrote long reports about their own safety", why:"A company’s own report isn’t independent evidence."}
+            {t:"Many people say in a national survey that they are worried about AI and want more rules", why:"The survey tells you what people think, but not which laws work."},
+            {t:"A new AI law was passed with a large majority", why:"The vote shows that many politicians supported the law, not that it works."},
+            {t:"Large AI companies wrote long reports about their own safety", why:"When a company reports on itself, that isn’t independent evidence."}
           ]
         },
         {
@@ -2617,10 +2617,10 @@ ICA.addUnit({
           type:"mcq",
           q:"What do the stories from New York (2023) and South Korea (2025) have in common?",
           options:[
-            {t:"Both governments banned AI in all their schools", why:"South Korea had introduced AI textbooks. It didn’t ban AI."},
-            {t:"Courts forced both school systems to change their plans", why:"The changes came from the school system and from the National Assembly."},
-            {t:"Teachers in both places refused to use any computers", why:"Neither story says this."},
-            {t:"A first decision about AI in schools was soon reversed", ok:true, why:"Yes. One ban and one rollout were both changed."}
+            {t:"Both governments banned AI in all their schools", why:"South Korea had brought in AI textbooks, so it didn’t ban AI."},
+            {t:"Courts forced both school systems to change their plans", why:"No court was involved. The changes came from the school system in New York and from the National Assembly in South Korea."},
+            {t:"Teachers in both places refused to use any computers", why:"Neither story says that teachers refused to use computers."},
+            {t:"A first decision about AI in schools was soon reversed", ok:true, why:"New York changed its ban, and South Korea changed its plan for AI textbooks."}
           ]
         },
         {
@@ -2630,12 +2630,12 @@ ICA.addUnit({
           q:"Which part of a policy is each sentence?",
           buckets:["Uses", "Human check", "Fairness", "Review"],
           items:[
-            {t:"“AI may not be used to read employees’ private messages.”", b:0, why:"It names a use that is never allowed: a red line."},
-            {t:"“A teacher must read every essay that a tool marks as copied.”", b:1, why:"A person checks before the result matters."},
-            {t:"“Each term, we compare how often each group is flagged.”", b:2, why:"It names a measure by group, and how often."},
-            {t:"“The policy will be reviewed with students by June 30.”", b:3, why:"It sets a date and names who takes part."},
-            {t:"“Tools may draft replies to routine questions.”", b:0, why:"It names an allowed use."},
-            {t:"“We publish the share of applicants chosen from each region.”", b:2, why:"A selection rate by group."}
+            {t:"“AI may not be used to read employees’ private messages.”", b:0, why:"The sentence names a use that’s never allowed, so it’s a red line."},
+            {t:"“A teacher must read every essay that a tool marks as copied.”", b:1, why:"A person checks the essay before the tool’s result has any effect on the student."},
+            {t:"“Each term, we compare how often each group is flagged.”", b:2, why:"The sentence says what the school measures for each group, and how often."},
+            {t:"“The policy will be reviewed with students by June 30.”", b:3, why:"The sentence sets a date and says who takes part."},
+            {t:"“Tools may draft replies to routine questions.”", b:0, why:"The sentence names something that tools are allowed to do."},
+            {t:"“We publish the share of applicants chosen from each region.”", b:2, why:"The share of applicants chosen from each region is a selection rate by group."}
           ]
         },
         {
@@ -2646,11 +2646,11 @@ ICA.addUnit({
           answer:10,
           tol:0.5,
           unit:"%",
-          why:"Chosen ÷ applied: 10 ÷ 100 = **10%**.",
+          why:"Divide the students who were chosen by those who applied: 10 ÷ 100 = **10%**.",
           wrongs:[
-            {v:20, tol:0.5, why:"That is 8 ÷ 40, the chance for strong candidates."},
-            {v:80, tol:0.5, why:"That is 8 ÷ 10, the hit rate."},
-            {v:25, tol:0.5, why:"That is the rate for the other applicants."}
+            {v:20, tol:0.5, why:"You divided 8 by 40, and that’s the chance for strong candidates."},
+            {v:80, tol:0.5, why:"You divided 8 by 10, and that’s the hit rate."},
+            {v:25, tol:0.5, why:"25% is the rate for the other applicants."}
           ],
           hint2:"Use the chosen and the applied rows."
         },
@@ -2660,10 +2660,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Why do equal shares and equal chances ask for the same plan in the scholarship project, but not in Lesson 1?",
           options:[
-            {t:"Because this project has more scholarships", why:"The number of places doesn’t decide it."},
-            {t:"Because this panel was stricter than the teachers", why:"Strictness changes both groups. The shares are what matter."},
-            {t:"Because both groups here have 40% strong applicants", ok:true, why:"Yes. When the shares of strong applicants are equal, the two goals agree."},
-            {t:"Because a hit rate of 80% in both groups removes every problem", why:"The hit rate was equal, and the gap in chances was still large."}
+            {t:"Because this project has more scholarships", why:"You could have more or fewer places, and it wouldn’t explain the difference between the two lessons."},
+            {t:"Because this panel was stricter than the teachers", why:"A stricter panel changes both groups. Look at the shares instead."},
+            {t:"Because both groups here have 40% strong applicants", ok:true, why:"When both groups have the same share of strong applicants, the two goals ask for the same plan."},
+            {t:"Because a hit rate of 80% in both groups removes every problem", why:"The hit rate was equal, but there was still a large gap in the chances."}
           ]
         },
         {
@@ -2673,17 +2673,17 @@ ICA.addUnit({
           q:"Practice text: part of a school’s draft AI policy. Tap the sentences that a reader couldn’t check or follow.",
           ask:"can’t be checked or followed",
           parts:[
-            {t:"Students may use the approved assistant to plan essays.", flag:false, why:"Clear: who, which tool, which task."},
+            {t:"Students may use the approved assistant to plan essays.", flag:false, why:"The sentence says clearly who may use which tool, and for which task."},
             " ",
-            {t:"AI must be used in an appropriate way.", flag:true, why:"Appropriate according to whom? It gives nothing to check."},
+            {t:"AI must be used in an appropriate way.", flag:true, why:"Nobody says what “appropriate” means here, so a reader can’t check it."},
             " ",
-            {t:"Teachers must tell the class which tasks allow AI, in writing, before each task.", flag:false, why:"Who, what and when are all clear."},
+            {t:"Teachers must tell the class which tasks allow AI, in writing, before each task.", flag:false, why:"The sentence says clearly who has to do what, and when."},
             " ",
-            {t:"The school takes fairness very seriously.", flag:true, why:"A value without a measure, a group or a date."},
+            {t:"The school takes fairness very seriously.", flag:true, why:"The school names a value, but there’s no measure, no group and no date to check."},
             " ",
-            {t:"Concerns can be raised with the relevant people.", flag:true, why:"Which people, how, and by when?"},
+            {t:"Concerns can be raised with the relevant people.", flag:true, why:"The reader doesn’t learn who these people are, how to contact them or by when."},
             " ",
-            {t:"This policy will be reviewed with student representatives by June 30.", flag:false, why:"A date and named participants."}
+            {t:"This policy will be reviewed with student representatives by June 30.", flag:false, why:"The sentence gives a date and says who takes part in the review."}
           ]
         },
         {
@@ -2692,10 +2692,10 @@ ICA.addUnit({
           type:"match",
           q:"Who would most likely add each point to a school’s AI policy?",
           pairs:[
-            ["Students", "“Tell us before each task whether AI is allowed.”", "They are the ones who must follow the rule."],
-            ["The data protection officer", "“No names or health details in tools we haven’t approved.”", "This person knows the data law."],
-            ["Parents of younger children", "“Follow an age limit for using AI tools in class.”", "UNESCO suggested 13 as a minimum age."],
-            ["The person who handles complaints", "“Give every student a way to ask for a review.”", "They see what happens when a decision is wrong."]
+            ["Students", "“Tell us before each task whether AI is allowed.”", "Students have to follow the rule, so they need to know it before they start."],
+            ["The data protection officer", "“No names or health details in tools we haven’t approved.”", "The data protection officer knows the data law."],
+            ["Parents of younger children", "“Follow an age limit for using AI tools in class.”", "Parents of younger children think about age, and UNESCO suggested 13 as a minimum."],
+            ["The person who handles complaints", "“Give every student a way to ask for a review.”", "This person sees what happens when a decision is wrong."]
           ]
         },
         {
@@ -2791,10 +2791,10 @@ ICA.addUnit({
       level:1,
       q:"A library lends 30 laptops for a term. 120 adults and 80 students asked for one. 18 adults and 12 students got one. What are the selection rates?",
       options:[
-        {t:"Adults 18%, students 12%", why:"These are the numbers of laptops. Divide each by the people who asked."},
-        {t:"Adults 15%, students 15%", ok:true, why:"Yes. 18 ÷ 120 and 12 ÷ 80 are both 15%."},
-        {t:"Adults 60%, students 40%", why:"These are each group’s share of the laptops, not of its applicants."},
-        {t:"Adults 15%, students 12%", why:"The students’ number is a count. 12 ÷ 80 is 15%."}
+        {t:"Adults 18%, students 12%", why:"18 and 12 are the numbers of laptops. Divide each one by the number of people who asked."},
+        {t:"Adults 15%, students 15%", ok:true, why:"18 ÷ 120 and 12 ÷ 80 are both 15%."},
+        {t:"Adults 60%, students 40%", why:"You worked out each group’s share of the laptops. Compare the laptops with the applicants in that group."},
+        {t:"Adults 15%, students 12%", why:"12 is the number of students who got a laptop, not a rate. 12 ÷ 80 is 15%."}
       ]
     },
     {
@@ -2803,10 +2803,10 @@ ICA.addUnit({
       level:1,
       q:"A hotel’s booking chatbot promises a guest a free night by mistake. The question is now who must pay for it by law. Which word describes this question?",
       options:[
-        {t:"Cause", why:"Cause asks what led to the mistake."},
-        {t:"Prevention", why:"Prevention asks what must change next time."},
-        {t:"Blame", why:"Blame asks who acted wrongly. The law may answer differently."},
-        {t:"Liability", ok:true, why:"Yes. Liability is a legal duty to pay or to answer for harm."}
+        {t:"Cause", why:"If you ask about the cause, you want to know what led to the mistake."},
+        {t:"Prevention", why:"If you ask about prevention, you want to know what must change next time."},
+        {t:"Blame", why:"If you ask about blame, you want to know who acted wrongly. The law may give a different answer."},
+        {t:"Liability", ok:true, why:"Liability is a legal duty to pay for harm or to answer for it."}
       ]
     },
     {
@@ -2815,9 +2815,9 @@ ICA.addUnit({
       level:1,
       q:"A minister announces, “Next year, parliament will vote on our AI proposal.” What is the proposal now?",
       options:[
-        {t:"A law in force", why:"Nobody has voted on it yet."},
+        {t:"A law in force", why:"Parliament hasn’t voted on the proposal yet."},
         {t:"A court ruling", why:"Courts don’t write proposals for parliament."},
-        {t:"A bill", ok:true, why:"Yes. A bill becomes a law only after it passes."},
+        {t:"A bill", ok:true, why:"A bill becomes a law only after parliament has passed it."},
         {t:"A treaty", why:"A treaty is an agreement between states."}
       ]
     },
@@ -2827,10 +2827,10 @@ ICA.addUnit({
       level:2,
       q:"An apartment rental agency writes to a refused tenant, “Our model weighed 37 factors. Your result: declined.” Which added sentence would be a useful “what if” explanation?",
       options:[
-        {t:"“With a guarantor, the answer would have been yes.”", ok:true, why:"Yes. It names a change that would have led to another answer."},
-        {t:"“Our model is reviewed by outside experts each year.”", why:"This is about trust in the model, not about this decision."},
-        {t:"“Many applicants receive the same result from us.”", why:"It compares people, but gives no reason and no change."},
-        {t:"“The 37 factors are protected as a trade secret.”", why:"A secret doesn’t end the duty to explain."}
+        {t:"“With a guarantor, the answer would have been yes.”", ok:true, why:"The tenant learns which change would have led to another answer."},
+        {t:"“Our model is reviewed by outside experts each year.”", why:"The experts’ review may help you to trust the model, but it doesn’t explain this decision."},
+        {t:"“Many applicants receive the same result from us.”", why:"The tenant is compared with other people but doesn’t learn the reason or what to change."},
+        {t:"“The 37 factors are protected as a trade secret.”", why:"The agency still has a duty to explain, even if it has a trade secret."}
       ]
     },
     {
@@ -2839,10 +2839,10 @@ ICA.addUnit({
       level:2,
       q:"A photographer asks an image tool for a picture “in the style of” her name. The tool produces a picture almost identical to one of her photos. Which moment is this, and what is the word for it?",
       options:[
-        {t:"Collecting; text and data mining", why:"Collecting is about getting the copies. This is about what came out."},
-        {t:"Training; fair use", why:"Fair use is a US legal test, and this is about the output."},
-        {t:"Producing; memorization", ok:true, why:"Yes. A near-copy came out, which suggests the work was memorized."},
-        {t:"Producing; preemption", why:"Preemption is about which level of government makes rules."}
+        {t:"Collecting; text and data mining", why:"Collecting is about how the company gets its copies. The photographer’s problem is the picture that came out."},
+        {t:"Training; fair use", why:"Fair use is a legal test in the US, and the problem here is the picture that came out."},
+        {t:"Producing; memorization", ok:true, why:"A near-copy of her photo came out, so the model has probably memorized it."},
+        {t:"Producing; preemption", why:"Preemption is about which level of government makes the rules."}
       ]
     },
     {
@@ -2851,10 +2851,10 @@ ICA.addUnit({
       level:2,
       q:"A police force says that its new software “identified” a burglar. A reporter wants to describe this carefully. Which sentence is best?",
       options:[
-        {t:"“The software proved who did the burglary.”", why:"A search result isn’t proof."},
-        {t:"“A search suggested a name for police to check.”", ok:true, why:"Yes. It treats the result as a lead."},
-        {t:"“The suspect was arrested by a computer.”", why:"People decide on arrests."},
-        {t:"“The burglar was found without any people taking part.”", why:"People ran the search and decided what to do with it."}
+        {t:"“The software proved who did the burglary.”", why:"The software only gave a search result, and that isn’t proof."},
+        {t:"“A search suggested a name for police to check.”", ok:true, why:"The sentence treats the result as a lead that police still have to check."},
+        {t:"“The suspect was arrested by a computer.”", why:"People decide on arrests, not computers."},
+        {t:"“The burglar was found without any people taking part.”", why:"People ran the search and decided what to do with the result."}
       ]
     },
     {
@@ -2863,10 +2863,10 @@ ICA.addUnit({
       level:2,
       q:"A school’s AI policy says, “Each term, we check that the tool flags the same share of students in every class.” Which meaning of fair does this check follow?",
       options:[
-        {t:"Same chance if you qualify", why:"That would look only at the students who really copied."},
-        {t:"More for those with less", why:"That would give extra help to some groups."},
-        {t:"Same rules", why:"That compares single cases, not shares of groups."},
-        {t:"Same share", ok:true, why:"Yes. It compares each class’s share of flags."}
+        {t:"Same chance if you qualify", why:"For this meaning, the school would look only at the students who really copied."},
+        {t:"More for those with less", why:"For this meaning, the school would give extra help to some groups."},
+        {t:"Same rules", why:"For this meaning, the school would compare single cases, not shares of groups."},
+        {t:"Same share", ok:true, why:"The school compares the share of flagged students in each class."}
       ]
     },
     {
@@ -2875,10 +2875,10 @@ ICA.addUnit({
       level:2,
       q:"A draft law says that companies must “tell each person that AI was used” in a decision about them. A citizens’ group says this isn’t enough. What would it most likely ask to add?",
       options:[
-        {t:"The main reason, and a way to ask for a review", ok:true, why:"Yes. Knowing that AI was used doesn’t tell a person why, or what to do next."},
-        {t:"A visible label on every picture that AI has made", why:"Labels matter, but they don’t help a refused person."},
-        {t:"A ban on all scoring of people by any organization", why:"The group asks for more explanation, not a total ban."},
-        {t:"A rule that only very large companies must follow", why:"That would protect fewer people."}
+        {t:"The main reason, and a way to ask for a review", ok:true, why:"If you know only that AI was used, you still don’t know why you got this answer or what to do next."},
+        {t:"A visible label on every picture that AI has made", why:"Labels on pictures are useful, but they don’t help a person who was refused something."},
+        {t:"A ban on all scoring of people by any organization", why:"The group wants a better explanation, not a total ban."},
+        {t:"A rule that only very large companies must follow", why:"If only very large companies had to follow the rule, it would protect fewer people."}
       ]
     },
     {
@@ -2887,10 +2887,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic buys an AI tool that suggests doses. The contract says the seller “is not responsible for any clinical decision.” Nurses rarely have time to check the suggestions. What should the clinic’s policy do first?",
       options:[
-        {t:"Nothing, because the seller has taken no responsibility", why:"The clinic still chose the tool and plans the work."},
-        {t:"Let the tool decide alone, to save the nurses’ time", why:"That removes the only check."},
-        {t:"Give staff time to check, and name who answers for errors", ok:true, why:"Yes. Otherwise the nurse becomes the crumple zone."},
-        {t:"Ask patients to sign that they accept all risks", why:"Patients have the least control and information."}
+        {t:"Nothing, because the seller has taken no responsibility", why:"The clinic still chose the tool, and it plans the nurses’ work."},
+        {t:"Let the tool decide alone, to save the nurses’ time", why:"The nurses’ check is the only one there is, and this would remove it."},
+        {t:"Give staff time to check, and name who answers for errors", ok:true, why:"Without enough time and a clear rule, the nurse would become the crumple zone and take the blame."},
+        {t:"Ask patients to sign that they accept all risks", why:"Patients know the least about the tool and have the least control over it."}
       ]
     },
     {
@@ -2899,10 +2899,10 @@ ICA.addUnit({
       level:3,
       q:"Two cities buy the same crime-mapping tool. City A publishes its results each year and lets researchers compare them with other areas. City B publishes nothing. Five years later, people argue about whether the tool worked. Where can the argument be settled better?",
       options:[
-        {t:"City B, because fewer numbers lead to fewer disagreements", why:"Fewer numbers leave the question open."},
-        {t:"Both equally, because they use exactly the same tool", why:"The same tool can work differently in different places."},
-        {t:"Neither, because no tool of this kind can ever be studied", why:"Such tools have been studied, with mixed results."},
-        {t:"City A, because there is evidence that others can check", ok:true, why:"Yes. Published, comparable results let both sides test their claims."}
+        {t:"City B, because fewer numbers lead to fewer disagreements", why:"With fewer numbers, people still can’t find out whether the tool worked."},
+        {t:"Both equally, because they use exactly the same tool", why:"The same tool can work differently in two different places."},
+        {t:"Neither, because no tool of this kind can ever be studied", why:"Researchers have studied tools like this, and the results were mixed."},
+        {t:"City A, because there is evidence that others can check", ok:true, why:"City A publishes results that others can compare, so both sides can test what they claim."}
       ]
     },
     {
@@ -2911,10 +2911,10 @@ ICA.addUnit({
       level:3,
       q:"Country P allows text and data mining unless the owner has reserved the right. In Country Q, judges decide case by case. A small company wants to know before training whether it may use a set of public web pages. Where is the answer more certain?",
       options:[
-        {t:"In P, if the company respects owners’ machine-readable reservations", ok:true, why:"Yes. The rule is clear in advance. In Q, the answer comes only after a court case."},
-        {t:"In Q, because judges in such cases usually decide in favor of developers", why:"Nobody can know a case-by-case result in advance."},
-        {t:"In both, because both countries allow all training", why:"P allows it with exceptions, and Q hasn’t decided."},
-        {t:"In neither, because training is banned in both countries", why:"Neither rule is a ban."}
+        {t:"In P, if the company respects owners’ machine-readable reservations", ok:true, why:"In P, the rule is clear before the company starts. In Q, it gets an answer only after a court case."},
+        {t:"In Q, because judges in such cases usually decide in favor of developers", why:"When judges decide case by case, nobody can know the result in advance."},
+        {t:"In both, because both countries allow all training", why:"P allows training with exceptions, and Q hasn’t decided."},
+        {t:"In neither, because training is banned in both countries", why:"Neither country has a rule that bans training."}
       ]
     },
     {
@@ -2923,10 +2923,10 @@ ICA.addUnit({
       level:3,
       q:"A company’s AI policy has 40 rules on 15 pages. Staff say they have never read it. What is the best first change?",
       options:[
-        {t:"Add ten more rules, so that every possible case is covered", why:"A longer policy will be read even less."},
-        {t:"Put the main rules on one page, each with who, what and a limit", ok:true, why:"Yes. People follow rules that they can find and check."},
-        {t:"Remove the review date, so that the rules never change", why:"A review date keeps the policy useful."},
-        {t:"Rewrite every rule in formal legal language for the lawyers", why:"Staff must follow it, and most of them aren’t lawyers."}
+        {t:"Add ten more rules, so that every possible case is covered", why:"If the policy gets even longer, even fewer people will read it."},
+        {t:"Put the main rules on one page, each with who, what and a limit", ok:true, why:"People can follow rules if they can find them and check them."},
+        {t:"Remove the review date, so that the rules never change", why:"The policy needs a review date to stay useful."},
+        {t:"Rewrite every rule in formal legal language for the lawyers", why:"The staff have to follow the policy, and most of them aren’t lawyers."}
       ]
     }
   ],
@@ -3172,13 +3172,13 @@ ICA.addUnit({
       level:1,
       q:"What does the **selection rate** of a group tell you?",
       options:[
-        {t:"What share of its applicants was chosen", ok:true, why:"Yes. It is chosen ÷ applied."},
+        {t:"What share of its applicants was chosen", ok:true, why:"You divide the number of people chosen by the number who applied."},
         {
           t:"What share of its strong applicants was chosen",
-          why:"That is the chance for strong candidates, a different measure."
+          why:"If you look only at the strong applicants, you get their chance of being chosen. That’s a different measure."
         },
-        {t:"How many of the chosen people did good work later", why:"Later work isn’t part of this measure."},
-        {t:"How quickly the group’s applications were read", why:"Speed has nothing to do with it."}
+        {t:"How many of the chosen people did good work later", why:"The selection rate doesn’t include anything about people’s later work."},
+        {t:"How quickly the group’s applications were read", why:"The selection rate doesn’t tell you anything about speed."}
       ]
     },
     {
@@ -3187,10 +3187,10 @@ ICA.addUnit({
       level:1,
       q:"A rule says, “Identical applications must get identical answers.” Which meaning of fair is this?",
       options:[
-        {t:"Same share", why:"That compares groups. This rule compares single applications."},
-        {t:"Same rules", ok:true, why:"Yes. It treats each form alike and ignores the group."},
-        {t:"More for those with less", why:"This rule doesn’t look at what people started with."},
-        {t:"Same chance if you qualify", why:"That looks at strong candidates in each group."}
+        {t:"Same share", why:"For “same share,” you compare groups. The rule in the question compares single applications."},
+        {t:"Same rules", ok:true, why:"The rule treats every form in the same way and ignores the group."},
+        {t:"More for those with less", why:"The rule doesn’t look at what people had when they started."},
+        {t:"Same chance if you qualify", why:"For this meaning, you’d look at the strong candidates in each group."}
       ]
     },
     {
@@ -3200,9 +3200,9 @@ ICA.addUnit({
       q:"A job site’s system chose 20 of 100 older applicants and 45 of 150 younger ones. What are the selection rates?",
       options:[
         {t:"Older 20%, younger 45%", why:"45 is a number of people. Divide it by 150."},
-        {t:"Older 30%, younger 20%", why:"The two groups have changed places here."},
-        {t:"Older 20%, younger 30%", ok:true, why:"Yes. 20 ÷ 100 and 45 ÷ 150."},
-        {t:"Older 31%, younger 69%", why:"These are shares of all chosen people, not of applicants."}
+        {t:"Older 30%, younger 20%", why:"You’ve swapped the two groups."},
+        {t:"Older 20%, younger 30%", ok:true, why:"For the older applicants, 20 ÷ 100 is 20%. For the younger ones, 45 ÷ 150 is 30%."},
+        {t:"Older 31%, younger 69%", why:"You divided by all the people who were chosen. Divide by the applicants in each group."}
       ]
     },
     {
@@ -3213,15 +3213,15 @@ ICA.addUnit({
       options:[
         {
           t:"The system can’t treat religions differently, because it doesn’t know them",
-          why:"It may do so through the neighborhood, without the word."
+          why:"The system may still treat religions differently, because the neighborhood often shows which one it is."
         },
         {
           t:"The neighborhood may work as a proxy for religion",
           ok:true,
-          why:"Yes. That is why the results need a check by group."
+          why:"In this city, the neighborhood often tells you the religion. So the auditor needs to check the results by group."
         },
-        {t:"The bank has broken the law in every country", why:"Laws differ, and the auditor hasn’t looked at any results yet."},
-        {t:"The form is safe, since nobody at the bank planned to use religion", why:"Good intentions don’t remove a proxy."}
+        {t:"The bank has broken the law in every country", why:"Laws are different in each country, and the auditor hasn’t looked at any results yet."},
+        {t:"The form is safe, since nobody at the bank planned to use religion", why:"Even if nobody planned it, a proxy can still lead to unfair results."}
       ]
     },
     {
@@ -3232,14 +3232,14 @@ ICA.addUnit({
       options:[
         {
           t:"No, because both sentences describe accuracy",
-          why:"They describe different things: the chosen people and the qualified people."
+          why:"The company talks about the people who were chosen, and the union talks about the people who qualified."
         },
-        {t:"No, because 90% and 50% can’t come from one system", why:"They can. The two numbers divide by different groups."},
-        {t:"Yes, but only if one of them used old data", why:"The same data can give both numbers."},
+        {t:"No, because 90% and 50% can’t come from one system", why:"Both numbers can come from one system, because you divide by a different group each time."},
+        {t:"Yes, but only if one of them used old data", why:"You can get both numbers from the same data."},
         {
           t:"Yes, because they measure different groups",
           ok:true,
-          why:"Right. One looks at the people chosen, and the other at those who qualify."
+          why:"The company looks at the people who were chosen, and the union looks at those who qualify."
         }
       ]
     },
@@ -3249,19 +3249,19 @@ ICA.addUnit({
       level:3,
       q:"An audit finds a gap between two groups in one year of data. Which conclusion is the most careful?",
       options:[
-        {t:"The designers planned the gap from the beginning", why:"A table shows results. It doesn’t show intentions."},
+        {t:"The designers planned the gap from the beginning", why:"The table shows results. You can’t see from it what the designers planned."},
         {
           t:"There is a gap by this measure, and its cause is still open",
           ok:true,
-          why:"Yes. It says what was measured and what isn’t known yet."
+          why:"This conclusion says what was measured and also what nobody knows yet."
         },
         {
           t:"The gap is a coincidence, since one year is too short to count",
-          why:"One year is little, but that doesn’t prove a coincidence."
+          why:"One year of data isn’t much, but that doesn’t prove that the gap is a coincidence."
         },
         {
           t:"The system should be replaced by staff, because people don’t have such gaps",
-          why:"People can have gaps too. Check both on the same cases."
+          why:"People can have gaps like this too. Check the staff and the system on the same cases."
         }
       ]
     },
@@ -3271,16 +3271,16 @@ ICA.addUnit({
       level:1,
       q:"What are the three questions behind “Why?” in this lesson?",
       options:[
-        {t:"Who built it, what did it cost, and how old is it?", why:"These are about the product, not the decision."},
+        {t:"Who built it, what did it cost, and how old is it?", why:"These questions are about the product. They don’t help you to understand the decision."},
         {
           t:"How does it work, why this answer for me, and what can I do now?",
           ok:true,
-          why:"Yes. They move from the system to the person to the next step."
+          why:"The first question is about the system, the second about the person and the third about the next step."
         },
-        {t:"Is it legal, is it popular, and is it fast?", why:"A person who was refused needs other answers."},
+        {t:"Is it legal, is it popular, and is it fast?", why:"A person who was refused needs to know other things."},
         {
           t:"Which data center, which language and which software version did it use?",
-          why:"These technical details don’t explain a refusal."
+          why:"These technical details don’t explain why someone was refused."
         }
       ]
     },
@@ -3293,14 +3293,14 @@ ICA.addUnit({
         {
           t:"It names a change that would have led to another answer",
           ok:true,
-          why:"Yes. It gives the person something to check or to do."
+          why:"With a “what if” explanation, the person has something to check or to do."
         },
         {
           t:"It lists all the people who received the same answer",
-          why:"That would share other people’s data and explain little."
+          why:"A list like this would share other people’s data and explain very little."
         },
-        {t:"It guesses what the person will do in the next year", why:"That is a prediction."},
-        {t:"It describes what happens if the computer breaks down", why:"That is an emergency plan."}
+        {t:"It guesses what the person will do in the next year", why:"A guess about the next year is a prediction."},
+        {t:"It describes what happens if the computer breaks down", why:"What to do when the computer breaks down belongs in an emergency plan."}
       ]
     },
     {
@@ -3309,12 +3309,12 @@ ICA.addUnit({
       level:2,
       q:"A letter says, “Your score was 540.” What is missing most?",
       options:[
-        {t:"The brand of the computer that calculated the score", why:"The brand doesn’t help the person."},
-        {t:"A more exact score, for example 540.3", why:"More digits don’t explain anything."},
-        {t:"The main reason for the score, and a next step", ok:true, why:"Yes. A number alone gives nothing to check or do."},
+        {t:"The brand of the computer that calculated the score", why:"The brand of the computer doesn’t help the person."},
+        {t:"A more exact score, for example 540.3", why:"540.3 is more exact, but it doesn’t explain any more than 540."},
+        {t:"The main reason for the score, and a next step", ok:true, why:"If you get only a number, you have nothing to check and don’t know what to do."},
         {
           t:"The scores of other customers with the same family name",
-          why:"These are private, and they don’t explain the result."
+          why:"Other customers’ scores are private, and they don’t explain this result."
         }
       ]
     },
@@ -3331,10 +3331,10 @@ ICA.addUnit({
         {
           t:"Relying heavily on a score can make the score an automated decision",
           ok:true,
-          why:"Yes. That was the SCHUFA ruling."
+          why:"The court said this in its SCHUFA ruling."
         },
-        {t:"Scores are only private opinions, so European data law doesn’t cover them at all", why:"The court applied data law to them."},
-        {t:"Credit scores are forbidden in the European Union", why:"They aren’t. Rules apply to their use."}
+        {t:"Scores are only private opinions, so European data law doesn’t cover them at all", why:"The court did apply data law to scores."},
+        {t:"Credit scores are forbidden in the European Union", why:"Credit scores are allowed in the EU, but there are rules for using them."}
       ]
     },
     {
@@ -3345,18 +3345,18 @@ ICA.addUnit({
       options:[
         {
           t:"The complex one must be used, because every case matters more than any other question",
-          why:"One case matters. But the gain is small, and losing the reasons can hide errors."
+          why:"Every case does matter. But the gain is small here, and if nobody can follow the reasons, errors can stay hidden."
         },
         {
           t:"The two tools can’t be compared, because only one can be explained",
-          why:"They can be compared on the same patients."
+          why:"You can test both tools on the same patients and compare the results."
         },
         {
           t:"Little accuracy is lost with the simple tool, so its clear reasons weigh more here",
           ok:true,
-          why:"Yes. With results this close, the case for the clear tool is strong."
+          why:"The two results are so close that there’s a strong case for the tool people can follow."
         },
-        {t:"The simple tool should be made more complex until nobody can follow it", why:"That gives up its advantage."}
+        {t:"The simple tool should be made more complex until nobody can follow it", why:"The simple tool’s advantage is that people can follow it, and you’d be giving that up."}
       ]
     },
     {
@@ -3368,14 +3368,14 @@ ICA.addUnit({
         {
           t:"Whether staff also follow the advice more often when it is wrong",
           ok:true,
-          why:"Yes. In a 2021 study, explanations raised acceptance in both cases."
+          why:"In a 2021 study, people accepted advice more often when it came with an explanation, whether the advice was right or wrong."
         },
         {
           t:"Whether the explanations can be made longer and more technical",
-          why:"Length isn’t the question. Good decisions are."
+          why:"The length isn’t important here. The company needs to know whether staff make good decisions."
         },
-        {t:"Nothing, because more trust in the tool was the goal", why:"Trust helps only when the advice is right."},
-        {t:"Whether staff enjoy reading the explanations", why:"That is pleasant, but it doesn’t show better decisions."}
+        {t:"Nothing, because more trust in the tool was the goal", why:"More trust in the tool helps only when its advice is right."},
+        {t:"Whether staff enjoy reading the explanations", why:"It’s nice if staff enjoy the explanations, but you can’t see from this whether they decide better."}
       ]
     },
     {
@@ -3386,11 +3386,11 @@ ICA.addUnit({
       options:[
         {
           t:"The feeling of being sorry after an accident",
-          why:"A person can be sorry without a legal duty, or liable without being sorry."
+          why:"You can be sorry without having a legal duty, and you can be liable without being sorry."
         },
-        {t:"The full list of all the events that led to an accident", why:"That describes the cause."},
-        {t:"A plan to stop the same accident next time", why:"That is prevention."},
-        {t:"A legal duty to pay for harm or be punished for it", ok:true, why:"Yes. A law or a court decides it."}
+        {t:"The full list of all the events that led to an accident", why:"A list of the events that led to an accident describes its cause."},
+        {t:"A plan to stop the same accident next time", why:"A plan to stop the next accident is called prevention."},
+        {t:"A legal duty to pay for harm or be punished for it", ok:true, why:"A law or a court decides who has this duty."}
       ]
     },
     {
@@ -3402,11 +3402,11 @@ ICA.addUnit({
         {
           t:"A person near the machine takes blame for a system they hardly controlled",
           ok:true,
-          why:"Yes. The person absorbs the blame, as the front of a car absorbs a crash."
+          why:"The person takes in the blame, just as the front of a car takes in the force of a crash."
         },
-        {t:"A part of a car that protects the people inside", why:"That is a real crumple zone. The term borrows the picture."},
-        {t:"A rule that forbids companies to sell unsafe cars", why:"It isn’t a rule. It describes how blame moves."},
-        {t:"A place where accidents happen more often than elsewhere", why:"That would be a dangerous road."}
+        {t:"A part of a car that protects the people inside", why:"Cars do have a crumple zone like this. The term “moral crumple zone” borrows the picture."},
+        {t:"A rule that forbids companies to sell unsafe cars", why:"The term isn’t the name of a rule. It describes how blame moves from one place to another."},
+        {t:"A place where accidents happen more often than elsewhere", why:"A place with many accidents would be something like a dangerous road."}
       ]
     },
     {
@@ -3417,15 +3417,15 @@ ICA.addUnit({
       options:[
         {
           t:"Then the chatbot’s maker must always pay the fee",
-          why:"The maker may share responsibility, but the town chose and offered the tool."
+          why:"The maker may share the responsibility, but the town chose the tool and offered it to residents."
         },
-        {t:"The resident should have asked a second chatbot", why:"This moves the town’s duty to the resident."},
+        {t:"The resident should have asked a second chatbot", why:"The town has the duty here, and this reply passes it on to the resident."},
         {
           t:"The town put the chatbot on its website, so it has to answer for it",
           ok:true,
-          why:"Yes. A tool has no duties. The organization that offers it does."
+          why:"A chatbot can’t have duties, but the organization that offers it does."
         },
-        {t:"Nobody is responsible when a computer program makes a mistake on its own", why:"People chose, installed and supervised it."}
+        {t:"Nobody is responsible when a computer program makes a mistake on its own", why:"People chose the program, installed it and supervised it."}
       ]
     },
     {
@@ -3434,14 +3434,14 @@ ICA.addUnit({
       level:2,
       q:"After an accident with a delivery robot, a court fines the worker who was watching it. What can the fine not show by itself?",
       options:[
-        {t:"That the worker broke a rule", why:"A fine is usually based on exactly this."},
+        {t:"That the worker broke a rule", why:"A court usually fines someone because they broke a rule, so the fine does suggest this."},
         {
           t:"Whether the robot’s design made the accident likely",
           ok:true,
-          why:"Yes. The court looked at one person, not at the whole chain."
+          why:"The court looked at one person, not at everyone who was involved with the robot."
         },
-        {t:"That a court has decided the case", why:"The fine shows this clearly."},
-        {t:"How much money the worker has to pay, and by which date", why:"The fine states the amount."}
+        {t:"That a court has decided the case", why:"There’s a fine because a court has decided the case."},
+        {t:"How much money the worker has to pay, and by which date", why:"The fine states how much the worker has to pay."}
       ]
     },
     {
@@ -3450,16 +3450,16 @@ ICA.addUnit({
       level:3,
       q:"A country changes its law: makers of software now pay for defects, even if they were careful. Which result would support the critics of the change?",
       options:[
-        {t:"More injured people receive money within a year", why:"This is what defenders of the change hope for."},
-        {t:"Makers test their products longer before selling them", why:"Defenders would point to this as a success."},
+        {t:"More injured people receive money within a year", why:"People who defend the change hope for this result."},
+        {t:"Makers test their products longer before selling them", why:"Defenders of the change would call this a success."},
         {
           t:"Several useful small products disappear, and accidents don’t fall",
           ok:true,
-          why:"Yes. Costs without more safety would support the critics."
+          why:"If the law costs a lot and doesn’t make people safer, the critics have a point."
         },
         {
           t:"Newspapers write more articles about the new law",
-          why:"Attention shows interest. It doesn’t show whether the law works."
+          why:"More articles show that people are interested in the law, not that it works."
         }
       ]
     },
@@ -3469,10 +3469,10 @@ ICA.addUnit({
       level:3,
       q:"A jury gives a driver 60% and a car maker 40% of the responsibility for losses of $50 million. The jury adds $10 million to punish the maker. How much does the maker have to pay in total?",
       options:[
-        {t:"$20 million", why:"That is 40% of $50 million. Add the punishment."},
-        {t:"$24 million", why:"That takes 40% of $60 million. The punishment isn’t shared."},
-        {t:"$30 million", ok:true, why:"Yes. 40% of 50 is 20, plus 10."},
-        {t:"$60 million", why:"That is everything. The driver’s share isn’t the maker’s."}
+        {t:"$20 million", why:"$20 million is 40% of $50 million. Now add the punishment."},
+        {t:"$24 million", why:"You took 40% of $60 million, but the driver and the maker don’t share the punishment."},
+        {t:"$30 million", ok:true, why:"40% of $50 million is $20 million. Add the $10 million that punishes the maker."},
+        {t:"$60 million", why:"$60 million is the whole amount. The maker doesn’t have to pay the driver’s share."}
       ]
     },
     {
@@ -3481,9 +3481,9 @@ ICA.addUnit({
       level:1,
       q:"Which three moments does this lesson separate?",
       options:[
-        {t:"Buying, selling and returning the product", why:"These are steps in a shop."},
-        {t:"Collecting, training and producing", ok:true, why:"Yes. Each one raises its own question."},
-        {t:"Writing, printing and reading", why:"These belong to books, not to AI models."},
+        {t:"Buying, selling and returning the product", why:"You’d buy, sell or return a product in a shop. The lesson is about how AI uses people’s works."},
+        {t:"Collecting, training and producing", ok:true, why:"Each of the three moments raises its own question."},
+        {t:"Writing, printing and reading", why:"These are steps in the life of a book, not of an AI model."},
         {t:"Complaint, trial and appeal", why:"These are stages of a court case."}
       ]
     },
@@ -3493,19 +3493,19 @@ ICA.addUnit({
       level:1,
       q:"What does it mean when a model has **memorized** a work?",
       options:[
-        {t:"The model likes this work more than others", why:"A model has no preferences."},
+        {t:"The model likes this work more than others", why:"A model can’t like one work more than another."},
         {
           t:"The work was in the training data, together with millions of others",
-          why:"Being in the data doesn’t mean that it can be repeated."
+          why:"A model can’t always repeat a work just because it was in the training data."
         },
         {
           t:"The work, or a large part of it, can come out nearly word for word",
           ok:true,
-          why:"Yes. In Munich, this happened with song texts."
+          why:"In the Munich case, this happened with song texts."
         },
         {
           t:"The owner has allowed the company to store it",
-          why:"Memorizing is a technical fact. It says nothing about permission."
+          why:"“Memorized” describes a technical fact. You can’t tell from it whether the owner gave permission."
         }
       ]
     },
@@ -3515,14 +3515,14 @@ ICA.addUnit({
       level:2,
       q:"Under the EU’s rule on text and data mining, a photographer doesn’t want her photos used by a company. What must she do?",
       options:[
-        {t:"Nothing, because the company has to ask first", why:"Under this rule, the owner has to act."},
+        {t:"Nothing, because the company has to ask first", why:"Under this rule, the company doesn’t have to ask. The owner has to act."},
         {
           t:"Reserve her rights in a way that machines can read",
           ok:true,
-          why:"Yes. Without this, mining is allowed on works that are legally accessible."
+          why:"If she doesn’t do this, companies may mine works that are legally accessible."
         },
-        {t:"Move her website to a country outside the European Union", why:"A move isn’t what the rule asks for."},
-        {t:"Pay a yearly fee for protection", why:"Copyright protection doesn’t need a fee."}
+        {t:"Move her website to a country outside the European Union", why:"The rule doesn’t ask her to move her website."},
+        {t:"Pay a yearly fee for protection", why:"Copyright protects her photos without a fee."}
       ]
     },
     {
@@ -3534,11 +3534,11 @@ ICA.addUnit({
         {
           t:"The two sides reached an agreement",
           ok:true,
-          why:"Yes. A settlement is a deal, and often neither side admits a mistake."
+          why:"A settlement is a deal between the two sides, and often neither of them admits a mistake."
         },
-        {t:"A court decided that the company had broken the law", why:"A settlement usually ends a case before such a decision."},
-        {t:"The songwriters’ complaint was false", why:"The deal doesn’t show this."},
-        {t:"Similar companies must now pay, too", why:"A settlement binds only the parties to it."}
+        {t:"A court decided that the company had broken the law", why:"When two sides settle, the case usually ends before a court makes a decision like this."},
+        {t:"The songwriters’ complaint was false", why:"The two sides made a deal, but you can’t tell from it whether the complaint was true."},
+        {t:"Similar companies must now pay, too", why:"A settlement applies only to the two sides that agreed to it."}
       ]
     },
     {
@@ -3547,14 +3547,14 @@ ICA.addUnit({
       level:3,
       q:"A court says that a model contains copies of poems. Another court, in another country, says that a different model contains no copies of photos. What is the best explanation?",
       options:[
-        {t:"One of the courts must have made a mistake", why:"Both can be right about their own case."},
-        {t:"Poems are protected by copyright, and photos aren’t", why:"Both can be protected."},
+        {t:"One of the courts must have made a mistake", why:"Both courts can be right about their own case."},
+        {t:"Poems are protected by copyright, and photos aren’t", why:"Copyright can protect both poems and photos."},
         {
           t:"Different models, evidence and laws can lead to different answers",
           ok:true,
-          why:"Yes. Each court judged its own facts under its own law."
+          why:"Each court looked at the facts of its own case and used the law of its own country."
         },
-        {t:"Courts can’t decide technical questions", why:"They do so often, with the help of experts."}
+        {t:"Courts can’t decide technical questions", why:"Courts often decide technical questions, and experts help them."}
       ]
     },
     {
@@ -3565,15 +3565,15 @@ ICA.addUnit({
       options:[
         {
           t:"A list of the biggest AI companies in the world today",
-          why:"It shows the present. It doesn’t show the effect of a rule."
+          why:"The list tells you who’s big today, but not what a permission rule would change."
         },
         {
           t:"The number of small developers before and after a permission rule",
           ok:true,
-          why:"Yes. It compares the same thing with and without the rule."
+          why:"You’d compare the same number with and without the rule, so you could see its effect."
         },
-        {t:"A survey of how many people like the politician", why:"Being liked doesn’t make a claim true."},
-        {t:"The price of the most popular AI subscription", why:"A price alone says little about small developers."}
+        {t:"A survey of how many people like the politician", why:"People may like a politician whose claim is wrong."},
+        {t:"The price of the most popular AI subscription", why:"The price of one subscription tells you little about small developers."}
       ]
     },
     {
@@ -3582,10 +3582,10 @@ ICA.addUnit({
       level:1,
       q:"According to this lesson, what is a face recognition match?",
       options:[
-        {t:"Proof that this person committed the crime", why:"A match can be wrong, as the Detroit case showed."},
-        {t:"An order from a judge that allows the police to arrest", why:"A judge’s order is a separate legal step."},
-        {t:"A photo that the suspect agreed to share", why:"Searches usually use photos without asking the person."},
-        {t:"A lead that must be checked with other evidence", ok:true, why:"Yes. It suggests a name. People must check it."}
+        {t:"Proof that this person committed the crime", why:"A match can be wrong, as it was in the Detroit case."},
+        {t:"An order from a judge that allows the police to arrest", why:"An order from a judge is a separate legal step."},
+        {t:"A photo that the suspect agreed to share", why:"In most searches, nobody asks the person in the photo."},
+        {t:"A lead that must be checked with other evidence", ok:true, why:"The search only suggests a name, and then people must check it."}
       ]
     },
     {
@@ -3594,10 +3594,10 @@ ICA.addUnit({
       level:1,
       q:"What did RAND’s study of Chicago’s list of people at risk find?",
       options:[
-        {t:"People on the list became victims far less often", why:"The study found no difference in becoming a victim."},
-        {t:"The list predicted places, not people", why:"It was a list of people."},
-        {t:"No difference in becoming a victim, and more arrests for those on it", ok:true, why:"Yes. Being on the list didn’t protect people, and it was linked to arrests."},
-        {t:"The city closed the list after one month because it cost too much money", why:"The study reports results, not a closure for cost."}
+        {t:"People on the list became victims far less often", why:"The study found no difference in how often people became victims."},
+        {t:"The list predicted places, not people", why:"The list named people, not places."},
+        {t:"No difference in becoming a victim, and more arrests for those on it", ok:true, why:"The list didn’t protect the people on it, and it was linked to more arrests."},
+        {t:"The city closed the list after one month because it cost too much money", why:"The study reports what the list achieved. It doesn’t say that the city closed it because of the cost."}
       ]
     },
     {
@@ -3606,10 +3606,10 @@ ICA.addUnit({
       level:2,
       q:"A police chief says, “Our crime map is 90% accurate.” Which question should you ask first?",
       options:[
-        {t:"Accurate at what, compared with what, and who measured it?", ok:true, why:"Yes. The number means little until you know what was measured."},
-        {t:"Which company designed the map, and in which country is it based?", why:"The maker matters less than what the number means."},
-        {t:"How often is the map updated during a normal working day?", why:"Speed of updates doesn’t explain “90% accurate.”"},
-        {t:"How many officers say in a survey that they like using it?", why:"Liking a tool isn’t evidence that it works."}
+        {t:"Accurate at what, compared with what, and who measured it?", ok:true, why:"“90%” means little until you know what was measured."},
+        {t:"Which company designed the map, and in which country is it based?", why:"It’s more important to know what the number means than who made the map."},
+        {t:"How often is the map updated during a normal working day?", why:"You still wouldn’t know what “90% accurate” means."},
+        {t:"How many officers say in a survey that they like using it?", why:"Officers can like a tool that doesn’t work."}
       ]
     },
     {
@@ -3618,10 +3618,10 @@ ICA.addUnit({
       level:2,
       q:"Which use has the EU’s AI Act banned since February 2025?",
       options:[
-        {t:"Maps that show where car theft is likely tonight", why:"Predictions about places aren’t covered by this ban."},
-        {t:"Predicting a person’s crimes from profiling alone", ok:true, why:"Yes. Predictions about a person based only on profiling or personality traits are banned."},
-        {t:"Any use of cameras by police in public places", why:"Cameras aren’t banned. Some uses of face recognition have limits."},
-        {t:"Recording calls made to emergency numbers", why:"The ban is about predicting crimes, not recording calls."}
+        {t:"Maps that show where car theft is likely tonight", why:"This ban doesn’t cover predictions about places."},
+        {t:"Predicting a person’s crimes from profiling alone", ok:true, why:"The ban covers predictions about a person that are based only on profiling or personality traits."},
+        {t:"Any use of cameras by police in public places", why:"Police may still use cameras. There are limits on some uses of face recognition."},
+        {t:"Recording calls made to emergency numbers", why:"The ban is about predicting crimes, not about recording calls."}
       ]
     },
     {
@@ -3630,10 +3630,10 @@ ICA.addUnit({
       level:3,
       q:"In the UN talks, a state says, “The laws of war already apply to every weapon, so a new treaty isn’t needed.” Which evidence would most weaken this argument?",
       options:[
-        {t:"A survey showing that many people dislike the idea of machines in war", why:"A dislike doesn’t show that the existing law fails."},
-        {t:"Reports that weapons with autonomy are cheaper than older weapons", why:"Cost doesn’t show whether the law is enough."},
-        {t:"The fact that talks in Geneva have continued since 2014 without a treaty", why:"Slow talks don’t show that the existing law fails."},
-        {t:"Records of wrong attacks for which nobody could be held responsible", ok:true, why:"Yes. That would show a gap in the existing law."}
+        {t:"A survey showing that many people dislike the idea of machines in war", why:"Many people may dislike the idea, but that doesn’t show that the existing law fails."},
+        {t:"Reports that weapons with autonomy are cheaper than older weapons", why:"The price of a weapon doesn’t tell you whether the law is good enough."},
+        {t:"The fact that talks in Geneva have continued since 2014 without a treaty", why:"The talks are slow, but that doesn’t show that the existing law fails."},
+        {t:"Records of wrong attacks for which nobody could be held responsible", ok:true, why:"Records like these would show that there’s a gap in the existing law."}
       ]
     },
     {
@@ -3642,10 +3642,10 @@ ICA.addUnit({
       level:3,
       q:"Imagine a website that writes, “In November 2026, the UN agreed to ban autonomous weapons.” What is the most accurate correction?",
       options:[
-        {t:"The UN agreed on a ban, but only for its smaller member states", why:"There was no ban for any states."},
-        {t:"No talks on these weapons have ever taken place at the UN", why:"Talks have taken place under the CCW since 2014."},
-        {t:"The experts got until 2028, and the legal status is open", ok:true, why:"Yes. The Review Conference didn’t decide whether the agreement will bind states."},
-        {t:"The ban was agreed in 2014 and renewed in November 2026", why:"The talks began in 2014. There has been no ban."}
+        {t:"The UN agreed on a ban, but only for its smaller member states", why:"The UN didn’t agree on a ban for any state, large or small."},
+        {t:"No talks on these weapons have ever taken place at the UN", why:"States have talked about these weapons under the CCW since 2014."},
+        {t:"The experts got until 2028, and the legal status is open", ok:true, why:"The Review Conference didn’t decide whether the agreement will bind states."},
+        {t:"The ban was agreed in 2014 and renewed in November 2026", why:"The talks began in 2014, but there has never been a ban."}
       ]
     },
     {
@@ -3654,10 +3654,10 @@ ICA.addUnit({
       level:1,
       q:"What is **preemption**?",
       options:[
-        {t:"A federal rule that overrides state laws", ok:true, why:"Yes. It is at the center of the US debate about state AI laws."},
-        {t:"A ban on a use before anyone has tried it", why:"That is a ban, whatever its timing."},
-        {t:"A trial period before a new law applies", why:"Preemption is about which level of government decides."},
-        {t:"A rule that only large companies must follow", why:"That describes the scope of a rule, not preemption."}
+        {t:"A federal rule that overrides state laws", ok:true, why:"Preemption is at the center of the US debate about state AI laws."},
+        {t:"A ban on a use before anyone has tried it", why:"A ban is still called a ban when it comes early."},
+        {t:"A trial period before a new law applies", why:"Preemption is about which level of government decides, not about when a law starts."},
+        {t:"A rule that only large companies must follow", why:"If a rule covers only large companies, that’s called its scope."}
       ]
     },
     {
@@ -3666,10 +3666,10 @@ ICA.addUnit({
       level:1,
       q:"Which tool does a rule like “Pictures made by AI must carry a visible mark” use?",
       options:[
-        {t:"A ban", why:"The pictures are still allowed."},
-        {t:"Duties by risk", why:"The rule doesn’t depend on how risky the use is."},
-        {t:"Labels and openness", ok:true, why:"Yes. It tells people that AI made the picture."},
-        {t:"Promotion and guidance", why:"A rule with “must” isn’t guidance."}
+        {t:"A ban", why:"People may still make and use these pictures, so they aren’t banned."},
+        {t:"Duties by risk", why:"The rule is the same for every picture, however risky its use is."},
+        {t:"Labels and openness", ok:true, why:"The mark tells people that AI made the picture."},
+        {t:"Promotion and guidance", why:"The rule says “must,” so it’s more than guidance."}
       ]
     },
     {
@@ -3678,10 +3678,10 @@ ICA.addUnit({
       level:2,
       q:"A government publishes a national AI strategy. What does a strategy usually do?",
       options:[
-        {t:"Creates fines for companies that break its rules", why:"Fines need a law. A strategy rarely creates them."},
-        {t:"Sets goals and plans, usually with no duties", ok:true, why:"Yes. It shows a direction. Duties need a law."},
-        {t:"Replaces all existing laws on data and consumers", why:"Existing laws still apply."},
-        {t:"Bans the use of AI by all government offices", why:"Strategies usually promote use, with conditions."}
+        {t:"Creates fines for companies that break its rules", why:"A government needs a law for fines, and a strategy rarely creates them."},
+        {t:"Sets goals and plans, usually with no duties", ok:true, why:"A strategy shows where a country wants to go. If people should have duties, the country needs a law."},
+        {t:"Replaces all existing laws on data and consumers", why:"The existing laws still apply when there’s a strategy."},
+        {t:"Bans the use of AI by all government offices", why:"Most strategies want people to use AI, with some conditions."}
       ]
     },
     {
@@ -3690,10 +3690,10 @@ ICA.addUnit({
       level:2,
       q:"As of December 2026, which statement about the EU AI Act is correct?",
       options:[
-        {t:"It was withdrawn in 2026 and replaced by a new, shorter law on AI", why:"It was amended in 2026, not withdrawn."},
-        {t:"It applies only to AI made by companies based in the EU", why:"It applies to AI offered in the EU, wherever the maker is based."},
-        {t:"All its parts have applied in full since it entered into force in 2024", why:"Its parts apply step by step until 2028."},
-        {t:"Its bans apply, and most high-risk duties start in 2027 or 2028", ok:true, why:"Yes. The 2026 amendment moved the high-risk dates."}
+        {t:"It was withdrawn in 2026 and replaced by a new, shorter law on AI", why:"The act was amended in 2026, but it wasn’t withdrawn."},
+        {t:"It applies only to AI made by companies based in the EU", why:"The act applies to AI that’s offered in the EU, wherever the maker is based."},
+        {t:"All its parts have applied in full since it entered into force in 2024", why:"The parts of the act start to apply step by step until 2028."},
+        {t:"Its bans apply, and most high-risk duties start in 2027 or 2028", ok:true, why:"The 2026 amendment moved the dates for the high-risk duties."}
       ]
     },
     {
@@ -3702,10 +3702,10 @@ ICA.addUnit({
       level:3,
       q:"Which finding would most support the side that wants “clear, binding rules now”?",
       options:[
-        {t:"Many AI harms went without a remedy because no law clearly covered them", ok:true, why:"Yes. It shows the gap that this side warns about."},
-        {t:"New AI firms grew faster in countries with fewer rules than elsewhere", why:"This would support the other side."},
-        {t:"Old consumer and discrimination laws settled most AI complaints quickly", why:"This would support using existing laws first."},
-        {t:"Many companies reported that complying with new rules was very expensive", why:"This supports the worry about costs."}
+        {t:"Many AI harms went without a remedy because no law clearly covered them", ok:true, why:"This finding shows the gap in the law that this side warns about."},
+        {t:"New AI firms grew faster in countries with fewer rules than elsewhere", why:"The other side would use this finding as an argument for fewer rules."},
+        {t:"Old consumer and discrimination laws settled most AI complaints quickly", why:"This finding supports using existing laws first."},
+        {t:"Many companies reported that complying with new rules was very expensive", why:"This finding supports people who worry about the costs of new rules."}
       ]
     },
     {
@@ -3714,10 +3714,10 @@ ICA.addUnit({
       level:3,
       q:"Law A lists many duties, but names no office to check them and no start date. Law B has fewer duties, a regulator, fines and a start date. What is the most careful conclusion?",
       options:[
-        {t:"Law A is stricter, because it lists more duties", why:"Duties that nobody checks may change little."},
-        {t:"Law B may change more in practice, because it can be enforced", ok:true, why:"Yes. Questions 4 and 5 decide whether a law bites."},
-        {t:"Both laws will have the same effect, since both regulate AI", why:"“Regulates AI” hides the differences that matter."},
-        {t:"Neither law matters until the UN agrees on a treaty", why:"National laws apply without a treaty."}
+        {t:"Law A is stricter, because it lists more duties", why:"If nobody checks the duties, they may not change much."},
+        {t:"Law B may change more in practice, because it can be enforced", ok:true, why:"A regulator checks Law B, and it has a start date. Questions 4 and 5 from the lesson ask about this, and they decide whether a law works."},
+        {t:"Both laws will have the same effect, since both regulate AI", why:"Both laws regulate AI, but they do it very differently, and those differences matter."},
+        {t:"Neither law matters until the UN agrees on a treaty", why:"A country’s own laws apply even if there’s no treaty."}
       ]
     },
     {
@@ -3726,10 +3726,10 @@ ICA.addUnit({
       level:1,
       q:"What is a **red line** in an AI policy?",
       options:[
-        {t:"A rule that applies only to managers", why:"A red line is about a use, not a group of staff."},
-        {t:"The date when the policy will be reviewed", why:"That is the review date."},
-        {t:"A use that the policy forbids completely", ok:true, why:"Yes. For example, no tool may decide alone about a punishment."},
-        {t:"A warning printed in red on a screen", why:"The name is a picture, not a color on a screen."}
+        {t:"A rule that applies only to managers", why:"A red line is about a use of AI, not about a group of staff."},
+        {t:"The date when the policy will be reviewed", why:"The date for looking at the policy again is called the review date."},
+        {t:"A use that the policy forbids completely", ok:true, why:"One example is a rule that no tool may decide alone about a punishment."},
+        {t:"A warning printed in red on a screen", why:"The red line is only a picture for a rule. You won’t see it on a screen."}
       ]
     },
     {
@@ -3738,10 +3738,10 @@ ICA.addUnit({
       level:1,
       q:"What does an **impact assessment** do?",
       options:[
-        {t:"Measures how fast a tool answers a question", why:"Speed isn’t the point."},
-        {t:"Checks before use who could be harmed, and how to prevent it", ok:true, why:"Yes. It is written before a tool is used."},
-        {t:"Calculates how much money the tool will save the organization in a year", why:"Savings may matter, but this check is about harm."},
-        {t:"Records how many people used a tool last month", why:"That is a usage count."}
+        {t:"Measures how fast a tool answers a question", why:"An impact assessment doesn’t look at speed."},
+        {t:"Checks before use who could be harmed, and how to prevent it", ok:true, why:"The assessment is written before anyone uses the tool."},
+        {t:"Calculates how much money the tool will save the organization in a year", why:"Savings may matter to the organization, but this check is about harm."},
+        {t:"Records how many people used a tool last month", why:"The number of people who used a tool is a usage count."}
       ]
     },
     {
@@ -3750,10 +3750,10 @@ ICA.addUnit({
       level:2,
       q:"Which rule could a reader best check and follow?",
       options:[
-        {t:"AI should be used responsibly by everyone at all times", why:"No limit, no who, nothing to check."},
-        {t:"We value fairness and take it very seriously in our work", why:"A value without a measure or a date."},
-        {t:"Concerns will be dealt with by the relevant people as appropriate", why:"Which people, how, and by when?"},
-        {t:"Staff must not enter students’ health details into unapproved tools", ok:true, why:"Yes. Who, what and a clear limit."}
+        {t:"AI should be used responsibly by everyone at all times", why:"The rule sets no limit and gives you nothing to check."},
+        {t:"We value fairness and take it very seriously in our work", why:"The sentence names a value, but there’s no measure and no date."},
+        {t:"Concerns will be dealt with by the relevant people as appropriate", why:"You don’t learn who these people are, what they’ll do or by when."},
+        {t:"Staff must not enter students’ health details into unapproved tools", ok:true, why:"The rule says who it’s for and what they must not do, so the limit is clear."}
       ]
     },
     {
@@ -3762,10 +3762,10 @@ ICA.addUnit({
       level:2,
       q:"In the scholarship project, the company says its tool is equally accurate for every group. Which numbers support this?",
       options:[
-        {t:"The selection rates: 25% and 10%", why:"These show a large gap."},
-        {t:"The chances for strong candidates: 50% and 20%", why:"These show the largest gap."},
-        {t:"The hit rates: 80% and 80%", ok:true, why:"Yes. A chosen student is equally likely to be strong in both groups."},
-        {t:"The number of scholarships: 60", why:"This says nothing about accuracy."}
+        {t:"The selection rates: 25% and 10%", why:"The selection rates show a large gap between the groups."},
+        {t:"The chances for strong candidates: 50% and 20%", why:"The chances for strong candidates show the largest gap of all."},
+        {t:"The hit rates: 80% and 80%", ok:true, why:"In both groups, a student who was chosen is equally likely to be strong."},
+        {t:"The number of scholarships: 60", why:"The number of scholarships doesn’t tell you anything about accuracy."}
       ]
     },
     {
@@ -3774,10 +3774,10 @@ ICA.addUnit({
       level:3,
       q:"A school policy says, “A teacher must read every essay that the tool flags as copied.” What important part is still missing?",
       options:[
-        {t:"What a flagged student can do to explain or ask for a review", ok:true, why:"Yes. The person affected needs a way to answer."},
-        {t:"The name of the company that made the tool and where it is based", why:"Useful to know, but it doesn’t protect the student."},
-        {t:"The colors and the font that the tool uses on its screen", why:"Design details don’t affect the decision."},
-        {t:"How many essays the tool is able to read in one hour", why:"Speed doesn’t make the decision fair."}
+        {t:"What a flagged student can do to explain or ask for a review", ok:true, why:"The student is affected by the decision and needs a way to answer."},
+        {t:"The name of the company that made the tool and where it is based", why:"The company’s name is useful to know, but it doesn’t protect the student."},
+        {t:"The colors and the font that the tool uses on its screen", why:"The colors and the font don’t affect the decision."},
+        {t:"How many essays the tool is able to read in one hour", why:"A fast tool can still make unfair decisions."}
       ]
     },
     {
@@ -3786,10 +3786,10 @@ ICA.addUnit({
       level:3,
       q:"A workplace is choosing who will write its AI policy. Which group would most likely notice problems that managers miss?",
       options:[
-        {t:"A company that sells AI tools to the workplace", why:"A seller has its own interest in the rules."},
-        {t:"Managers from another branch of the same firm", why:"They may share the same blind spots."},
-        {t:"The outside auditors who check the firm’s accounts", why:"They know finance, not the daily work."},
-        {t:"The staff whose work the tool will check", ok:true, why:"Yes. They know how the work is really done."}
+        {t:"A company that sells AI tools to the workplace", why:"The seller has its own interest in what the rules say."},
+        {t:"Managers from another branch of the same firm", why:"Managers from another branch may miss the same things."},
+        {t:"The outside auditors who check the firm’s accounts", why:"The auditors know the firm’s finances, but not its daily work."},
+        {t:"The staff whose work the tool will check", ok:true, why:"The staff know how the work is really done."}
       ]
     }
   ]

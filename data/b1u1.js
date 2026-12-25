@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first week in a new job",
-     "why": "By then, you’ve already moved."
+     "why": "By your first week in a new job, you’ve already moved, so it’s too late for a test."
     },
     {
      "t": "A test that an immigration office gives",
-     "why": "The person chooses the step, not an office."
+     "why": "You choose a trial step yourself. An office doesn’t give it to you."
     },
     {
      "t": "A small, legal way to try out part of a plan",
      "ok": true,
-     "why": "A language class is one example."
+     "why": "You could take a language class, for example."
     },
     {
      "t": "A month of work on a visitor’s stay, to see if you like it",
-     "why": "Visitors often aren’t allowed to work."
+     "why": "Visitors often aren’t allowed to work, so this could break the law."
     }
    ]
   },
@@ -63,19 +63,19 @@ ICA.addUnit({
     {
      "t": "“Then stay, and choose a review date.”",
      "ok": true,
-     "why": "It respects the reason and keeps the question open."
+     "why": "The answer respects the reason for staying, and the review date keeps the question open."
     },
     {
      "t": "“With an offer in your hand, you have to go.”",
-     "why": "An offer is a chance, not a duty."
+     "why": "An offer gives you a chance to go. You don’t have to take it."
     },
     {
      "t": "“Ask your father to decide for you.”",
-     "why": "He can say what he thinks, but it isn’t his decision alone."
+     "why": "The father can say what he thinks, but it isn’t his decision alone."
     },
     {
      "t": "“You clearly don’t want it enough.”",
-     "why": "That turns a reason into a fault."
+     "why": "The person gave a real reason, and this answer treats it like a weakness."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "520 units",
-     "why": "The flight is missing: 60 units a month."
+     "why": "You forgot the flight home. It costs 60 units a month."
     },
     {
      "t": "460 units",
      "ok": true,
-     "why": "Costs are 1,280 + 60 = 1,340, and 1,800 − 1,340 = 460."
+     "why": "The costs are 1,280 + 60 = 1,340 units a month, and 1,800 − 1,340 = 460."
     },
     {
      "t": "−200 units",
-     "why": "That takes off the whole flight in one month."
+     "why": "You took off the whole flight in one month. It’s a cost for the whole year."
     },
     {
      "t": "1,340 units",
-     "why": "Those are the costs."
+     "why": "You found the costs. Now take them away from the pay."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which beach is the most beautiful?",
-     "why": "That’s a good question for a holiday."
+     "why": "It’s a good question for a vacation, but it doesn’t tell you about daily life."
     },
     {
      "t": "What’s the most famous dish?",
-     "why": "Tasty, but it’s a visitor’s question."
+     "why": "The answer may be tasty, but only a visitor would need it."
     },
     {
      "t": "How many tourists come each year?",
-     "why": "It doesn’t show daily life."
+     "why": "The number of tourists doesn’t show you what daily life is like."
     },
     {
      "t": "What was last Wednesday like for you?",
      "ok": true,
-     "why": "It asks about an ordinary day."
+     "why": "You hear about an ordinary day, and that’s what a postcard doesn’t show."
     }
    ]
   },
@@ -137,20 +137,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "In which year was the law passed?",
-     "why": "That’s about the paper."
+     "why": "The year only tells you about the law on paper."
     },
     {
      "t": "Do wheelchair users go to this school?",
      "ok": true,
-     "why": "It asks what happens in real life."
+     "why": "You find out what really happens at the school."
     },
     {
      "t": "Which ministry wrote the law?",
-     "why": "It’s a fact about the law, not its use."
+     "why": "The ministry is a fact about the law. It doesn’t show how people use the law."
     },
     {
      "t": "Does the law use the word “every”?",
-     "why": "That’s reading the paper more closely."
+     "why": "If you look at one word, you’re only reading the paper more closely."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“He lived there for five years, so he must be right.”",
-     "why": "He knows his own walks."
+     "why": "He knows what his own walks were like, but not everyone else’s."
     },
     {
      "t": "“He’s wrong. No city is safe at night.”",
-     "why": "You can’t know that, either."
+     "why": "You can’t know that no city is safe at night, either."
     },
     {
      "t": "“That’s his walk. Let’s ask women there.”",
      "ok": true,
-     "why": "Their walk home may be different."
+     "why": "Women there may have had a different experience on their way home."
     },
     {
      "t": "“Safety is the same for everybody in a safe country.”",
-     "why": "This lesson shows why that’s rarely true."
+     "why": "In this lesson, you saw that safety is rarely the same for everybody."
     }
    ]
   },
@@ -188,19 +188,19 @@ ICA.addUnit({
     {
      "t": "Goes ahead, and gets things ready",
      "ok": true,
-     "why": "A home, a school and papers can be ready."
+     "why": "The first mover can have a home, a school and papers ready when the others arrive."
     },
     {
      "t": "Packs the boxes for the moving company",
-     "why": "That’s a job for many hands."
+     "why": "Everyone in the family can help to pack."
     },
     {
      "t": "Decides alone if the family will come",
-     "why": "The decision belongs to everyone."
+     "why": "Everyone in the family should have a part in the decision."
     },
     {
      "t": "Arrives first at the airport on the day",
-     "why": "That’s only a careful traveler."
+     "why": "Somebody who is early at the airport is just a careful traveler."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The office made a mistake in one of the two cases",
-     "why": "It’s possible, but there’s a more likely reason."
+     "why": "A mistake is possible, but there’s a more likely reason."
     },
     {
      "t": "One of them asked more politely than the other",
-     "why": "Rules don’t work like that."
+     "why": "The rules for a visa don’t change because somebody asks politely."
     },
     {
      "t": "The rule depends on the job or the date, too",
      "ok": true,
-     "why": "The UK rule for care workers is an example."
+     "why": "The UK has a rule like this for care workers, for example."
     },
     {
      "t": "Only one of the two partners wanted to come",
-     "why": "The question is about who could, not who wanted to."
+     "why": "The question is about who was allowed to come, not about who wanted to."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of sunny days",
-     "why": "That’s nice to have for most people."
+     "why": "Most people like sunny days, but they don’t decide whether a place is possible."
     },
     {
      "t": "The must-haves, such as permission",
      "ok": true,
-     "why": "A closed door ends the comparison."
+     "why": "If a must-have is missing, you don’t need to compare the place any further."
     },
     {
      "t": "The number of points for each place",
-     "why": "This page doesn’t use points."
+     "why": "This page uses words, not points."
     },
     {
      "t": "The price of a plane ticket there",
-     "why": "It’s one small cost."
+     "why": "A ticket is only one small cost."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes, because it’s an official page",
-     "why": "Official, but maybe out of date."
+     "why": "The page is official, but it may be out of date."
     },
     {
      "t": "No, because it’s too old to be true",
-     "why": "It may still be true."
+     "why": "The page is old, but what it says may still be true."
     },
     {
      "t": "Nothing, until you’ve moved",
-     "why": "That would be a big surprise to risk."
+     "why": "If you wait until you’ve moved, you risk a very bad surprise."
     },
     {
      "t": "Open: ask the office if it’s still valid",
      "ok": true,
-     "why": "The source is good. The date isn’t."
+     "why": "The source is good, but 2019 is a long time ago, so ask."
     }
    ]
   },
@@ -288,15 +288,15 @@ ICA.addUnit({
     {
      "t": "Arrange private cover for the gap before you go",
      "ok": true,
-     "why": "Then you’re covered from the first day."
+     "why": "With private cover, you’re insured from the first day."
     },
     {
      "t": "Wait and see, because three months is short",
-     "why": "An accident doesn’t look at the calendar."
+     "why": "You could have an accident in the first week."
     },
     {
      "t": "Take a relative’s insurance card with you",
-     "why": "It’s only valid for the person on it."
+     "why": "The card is only valid for the person whose name is on it."
     },
     {
      "t": "Plan to visit a hospital only in the third month",
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cancel it, because nothing has changed yet",
-     "why": "A lot has changed for the child."
+     "why": "For the child, a lot has changed. They’ve stopped joining the calls."
     },
     {
      "t": "Tell the child to be more patient from now on",
-     "why": "That closes a door that should open."
+     "why": "If you only tell the child to be patient, you won’t find out what’s wrong."
     },
     {
      "t": "Ask everyone how it is, and choose again: go on, wait or return",
      "ok": true,
-     "why": "That’s what the day is for."
+     "why": "A review day is for looking at how everyone feels and what you know now."
     },
     {
      "t": "Decide that the move was a mistake, and don’t speak about the last five months again",
-     "why": "One hard part doesn’t say everything, and silence won’t help."
+     "why": "One hard part doesn’t mean that the whole move was a mistake, and silence won’t help the child."
     }
    ]
   }
@@ -601,7 +601,7 @@ ICA.addUnit({
       [
        "“More money”",
        "“I can save 100 units each month.”",
-       "A number after costs can be worked out."
+       "You can work out how much is left after your costs."
       ],
       [
        "“A better job”",
@@ -611,12 +611,12 @@ ICA.addUnit({
       [
        "“More time”",
        "“I finish at five on most days.”",
-       "Working hours can be written into a contract."
+       "The employer can write the working hours into the contract."
       ],
       [
        "“Better health care”",
        "“I can see a doctor within a week.”",
-       "You can ask people there, and look at the official rules."
+       "You can ask people who live there, and look at the official rules."
       ]
      ]
     },
@@ -633,32 +633,32 @@ ICA.addUnit({
       {
        "t": "“I’d like to study the sea, and the course is there.”",
        "b": 0,
-       "why": "It names something that the person wants."
+       "why": "The person says what they want to study and why they’d go there."
       },
       {
        "t": "“My uncle has already told everyone that I’m leaving.”",
        "b": 1,
-       "why": "The uncle has a plan. The person may not."
+       "why": "The uncle has made a plan, but the person may not want it."
       },
       {
        "t": "“The recruiter says that I must sign today.”",
        "b": 1,
-       "why": "The hurry helps the recruiter."
+       "why": "The recruiter is the one who gains from the hurry."
       },
       {
        "t": "“I want to be close to my partner.”",
        "b": 0,
-       "why": "This is a personal wish, and a common one."
+       "why": "It’s a personal wish, and many people have it."
       },
       {
        "t": "“All of my classmates have applied.”",
        "b": 1,
-       "why": "That says what they want."
+       "why": "The sentence only tells you what the classmates want."
       },
       {
        "t": "“I’ve wanted to speak this language since I was ten.”",
        "b": 0,
-       "why": "It’s old, and it’s the person’s own."
+       "why": "The person has had this wish for a long time, and nobody else gave it to them."
       }
      ]
     },
@@ -670,23 +670,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Write down the big reason",
-       "why": "It’s the start, and it may be vague."
+       "why": "You start with the big reason. It can still be vague."
       },
       {
        "t": "Turn it into something you’d notice on a normal day",
-       "why": "Now it can be checked."
+       "why": "When the reason is about a normal day, you can check it."
       },
       {
        "t": "Ask: is it there, is it nearer, what’s the price?",
-       "why": "You test the small version."
+       "why": "You ask these three questions about the small version of your reason."
       },
       {
        "t": "Choose go, not yet or stay",
-       "why": "The answers help you to choose for now."
+       "why": "The answers help you to choose, but only for now."
       },
       {
        "t": "Put a review date in the calendar",
-       "why": "You’ll look again when you know more."
+       "why": "You’ll look at the decision again when you know more."
       }
      ]
     },
@@ -698,20 +698,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Does the hospital abroad have night shifts for new nurses?",
-       "why": "This is “Is it there?”"
+       "why": "With this question, you find out if it’s there, not if it’s nearer."
       },
       {
        "t": "Could I get night shifts in a hospital here?",
        "ok": true,
-       "why": "It looks for the same thing without a move."
+       "why": "The nurse may be able to get the same thing without moving."
       },
       {
        "t": "How will night work feel after two years?",
-       "why": "This is about the price."
+       "why": "With this question, you find out about the price of the choice."
       },
       {
        "t": "Which country has the longest nights?",
-       "why": "It’s a nice fact, but it doesn’t test the reason."
+       "why": "The answer may be interesting, but it doesn’t test the nurse’s reason."
       }
      ]
     },
@@ -725,31 +725,31 @@ ICA.addUnit({
       {
        "t": "I’ll decide on June 1.",
        "flag": true,
-       "why": "A date turns a wish into a plan."
+       "why": "With a date, the wish becomes a plan."
       },
       " ",
       {
        "t": "I’ll see how I feel.",
        "flag": false,
-       "why": "When, and about what?"
+       "why": "The person doesn’t say when they’ll look, or at what."
       },
       " ",
       {
        "t": "I’ll phone one person who does this job there.",
        "flag": true,
-       "why": "It’s one small step, and you’ll know when it’s done."
+       "why": "It’s one small step, and you’ll know when you’ve done it."
       },
       " ",
       {
        "t": "Things will work out somehow.",
        "flag": false,
-       "why": "That’s hope. It’s nice to have, but it isn’t a step."
+       "why": "It’s nice to have hope, but this sentence doesn’t tell you what to do."
       },
       " ",
       {
        "t": "If they ask for money for the job, I won’t go.",
        "flag": true,
-       "why": "It’s a stop line: you’ll know at once if it’s been crossed."
+       "why": "It’s a stop line. You’ll know at once if somebody crosses it."
       }
      ]
     },
@@ -761,20 +761,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Staying is only a decision if you’ve lived abroad first",
-       "why": "Nobody has to leave in order to choose home."
+       "why": "You don’t have to live abroad before you can choose your home."
       },
       {
        "t": "The choir doesn’t count, because it earns no money",
-       "why": "A reason doesn’t need a price tag."
+       "why": "A reason can be good even if it doesn’t earn any money."
       },
       {
        "t": "Staying for a reason is a decision, like going",
        "ok": true,
-       "why": "The friend can name the reasons, so it’s a choice."
+       "why": "Your friend can name the reasons, so it’s a real choice."
       },
       {
        "t": "It’s fear, because moving is always the brave choice",
-       "why": "Both can be brave, and both can be easy."
+       "why": "Moving isn’t always the brave choice. Staying can be brave too, and both can be easy."
       }
      ]
     },
@@ -1166,7 +1166,7 @@ ICA.addUnit({
      "answer": 500,
      "tol": 0,
      "unit": "units",
-     "why": "Costs: 900 + 380 + 90 + 150 + 30 = 1,550. The flight is 600 ÷ 12 = 50 a month, so 1,600. Then 2,100 − 1,600 = 500.",
+     "why": "The costs are 900 + 380 + 90 + 150 + 30 = 1,550. The flight is 600 ÷ 12 = 50 a month, so that makes 1,600. Then 2,100 − 1,600 = 500.",
      "wrongs": [
       {
        "v": 550,
@@ -1178,7 +1178,7 @@ ICA.addUnit({
       },
       {
        "v": 1600,
-       "why": "That’s the total of the costs. Take it away from the pay."
+       "why": "You found the total of the costs. Now take it away from the pay."
       }
      ],
      "hint2": "Turn the yearly flight into a monthly cost first."
@@ -1192,22 +1192,22 @@ ICA.addUnit({
       [
        "“It’s sunny all year!”",
        "What is it like to work outside in July?",
-       "Heat is part of daily life, too."
+       "If you work outside, you feel the heat every day."
       ],
       [
        "“Rents are so low!”",
        "How much do people there earn in a month?",
-       "A price means little without the pay beside it."
+       "A low rent doesn’t mean much until you know what people earn."
       ],
       [
        "“Everybody speaks English!”",
        "Which language do the doctor and the school use?",
-       "The answer may differ from the hotel."
+       "People may speak English at the hotel but not at the doctor’s or at school."
       ],
       [
        "“Trains are great!”",
        "Does one run near this job at 5 a.m.?",
-       "Early and late shifts need their own check."
+       "You need to check early and late shifts separately, because trains may not run then."
       ]
      ]
     },
@@ -1224,32 +1224,32 @@ ICA.addUnit({
       {
        "t": "“You’re covered from the first day of the contract.”",
        "b": 0,
-       "why": "It gives a clear start."
+       "why": "You know from which day you’re covered."
       },
       {
        "t": "“Don’t worry, it’s a modern country.”",
        "b": 1,
-       "why": "Modern countries can have waits and gaps, too."
+       "why": "In a modern country, you can still have to wait, or have no cover for a while."
       },
       {
        "t": "“Your child is included. Dental care isn’t.”",
        "b": 0,
-       "why": "It says who is in, and what’s out."
+       "why": "You know that the child is covered and that you have to pay for the dentist."
       },
       {
        "t": "“It’s all free, I think.”",
        "b": 1,
-       "why": "“I think” means: look it up."
+       "why": "“I think” shows that the person isn’t sure, so look it up."
       },
       {
        "t": "“You pay 20% of each hospital visit, up to 1,000 a year.”",
        "b": 0,
-       "why": "You can put this into a budget."
+       "why": "You can put these numbers into a budget."
       },
       {
        "t": "“Most people never need it.”",
        "b": 1,
-       "why": "It doesn’t say what happens if you do."
+       "why": "The answer doesn’t say what happens if you do need it."
       }
      ]
     },
@@ -1261,20 +1261,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Life in country D is twice as good",
-       "why": "The index measures prices, not lives."
+       "why": "The index only measures prices. It doesn’t say how good life is."
       },
       {
        "t": "On average, prices in D are about twice as high as in C",
        "ok": true,
-       "why": "120 is two times 60."
+       "why": "The index is 120 for D and 60 for C, and 120 is two times 60."
       },
       {
        "t": "Pay in country D must also be exactly twice as high",
-       "why": "Pay is a separate number. You have to look it up."
+       "why": "The index doesn’t include pay. You have to look that up."
       },
       {
        "t": "Rent in every town in D is higher than in every town in C",
-       "why": "It’s an average for a country, not for each town."
+       "why": "The index gives an average for the whole country, not for each town."
       }
      ]
     },
@@ -1288,13 +1288,13 @@ ICA.addUnit({
       {
        "t": "The sunsets are magic.",
        "flag": false,
-       "why": "Lovely, but what happens at seven the next morning?"
+       "why": "A sunset is lovely, but it doesn’t tell you what happens at seven the next morning."
       },
       " ",
       {
        "t": "I leave at 6:40, and the bus takes 50 minutes.",
        "flag": true,
-       "why": "This is a real morning, with numbers."
+       "why": "The person describes a real morning, with times that you can compare with yours."
       },
       " ",
       {
@@ -1306,13 +1306,13 @@ ICA.addUnit({
       {
        "t": "The office for permits was full, so I went three times.",
        "flag": true,
-       "why": "It shows the paperwork as it was for one person."
+       "why": "You see how the paperwork went for one real person."
       },
       " ",
       {
        "t": "In winter, I pay almost double for heating.",
        "flag": true,
-       "why": "It names a season and a cost."
+       "why": "The sentence tells you about one season and what it costs."
       }
      ]
     },
@@ -1324,20 +1324,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The recruiter, who has a lovely brochure",
-       "why": "The brochure shows the offer."
+       "why": "The recruiter’s brochure shows you the offer, not the first weeks."
       },
       {
        "t": "An uncle who worked in a hotel there twenty years ago",
-       "why": "Much may have changed since."
+       "why": "Twenty years is a long time, and much may have changed."
       },
       {
        "t": "A nurse from abroad who started there last year",
        "ok": true,
-       "why": "It’s the same job, and it’s recent."
+       "why": "The other nurse did the same paperwork for the same job, and it was only last year."
       },
       {
        "t": "A traveler who spent ten days at the beach",
-       "why": "Visitors don’t need these papers."
+       "why": "A traveler doesn’t need these papers, so they can’t tell you how long it takes."
       }
      ]
     },
@@ -1667,32 +1667,32 @@ ICA.addUnit({
       {
        "t": "“Employers must not refuse someone because of religion.”",
        "b": 0,
-       "why": "It’s a rule."
+       "why": "The sentence says what employers must not do, so it’s a rule."
       },
       {
        "t": "“Landlords often say that the flat has just gone.”",
        "b": 1,
-       "why": "It’s what people meet when they look for a home."
+       "why": "People hear this sentence when they’re really looking for a home."
       },
       {
        "t": "“The equality office must answer within 60 days.”",
        "b": 0,
-       "why": "It’s a duty that is written down."
+       "why": "The 60 days are written down as a duty."
       },
       {
        "t": "“The equality office usually needs half a year.”",
        "b": 1,
-       "why": "It’s what happens when people use it."
+       "why": "You learn how long people really wait for an answer."
       },
       {
        "t": "“The station has an elevator, but it’s broken every week.”",
        "b": 1,
-       "why": "A plan with an elevator isn’t the same as a working one."
+       "why": "There’s an elevator in the plan, but often nobody can use it."
       },
       {
        "t": "“A married woman can open an account in her own name.”",
        "b": 0,
-       "why": "It’s a legal right. Ask how banks treat it."
+       "why": "It’s a legal right. You’d still have to ask how banks treat it."
       }
      ]
     },
@@ -1705,22 +1705,22 @@ ICA.addUnit({
       [
        "A person who prays during the workday",
        "Is there a break and a quiet room at midday?",
-       "It’s about an ordinary workday."
+       "The break and the room show what an ordinary workday would be like."
       ],
       [
        "A nurse who finishes at midnight",
        "How do people get home from here at that hour?",
-       "The way home is part of the job."
+       "The nurse has to get home after every late shift, so it’s part of the job."
       ],
       [
        "A couple of two men with a joint plan",
        "Is our relationship legal, and does it count for a permit?",
-       "Both answers can change the plan."
+       "The answers to both questions can change their plan."
       ],
       [
        "A person who is deaf",
        "Can I get a sign language interpreter at the hospital?",
-       "Without one, health care is hard to use."
+       "Without an interpreter, it’s hard for a deaf person to talk to the doctor."
       ]
      ]
     },
@@ -1732,20 +1732,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "There’s nothing to think about, because practice is good",
-       "why": "It’s good for these two people so far."
+       "why": "Practice has been good for these two people so far, but you don’t know about others."
       },
       {
        "t": "Their experience is good news, but little protects a person on a bad day",
        "ok": true,
-       "why": "Kindness helps. A right helps when kindness ends."
+       "why": "These two met kind people. If somebody isn’t kind, there’s no law that helps."
       },
       {
        "t": "Those two people must be lying",
-       "why": "There’s no reason to think so."
+       "why": "You have no reason to think that they’re lying."
       },
       {
        "t": "The country should be taken off the list at once, for everybody, whatever they need",
-       "why": "Another person may weigh it differently."
+       "why": "For another person, this may be less important."
       }
      ]
     },
@@ -1759,31 +1759,31 @@ ICA.addUnit({
       {
        "t": "I’ll search on my office laptop.",
        "flag": true,
-       "why": "An employer may see it."
+       "why": "On an office laptop, the employer may see the search."
       },
       " ",
       {
        "t": "I’ll ask a group for LGBTIQ+ people that knows country B.",
        "flag": false,
-       "why": "They know the law and daily life."
+       "why": "People in this group know the law and what daily life is like."
       },
       " ",
       {
        "t": "I’ll tell the recruiter everything in the chat.",
        "flag": true,
-       "why": "A chat can be saved and passed on. Get advice first."
+       "why": "Somebody can save the chat and pass it on. Get advice first."
       },
       " ",
       {
        "t": "I’ll read the travel advice of three governments.",
        "flag": false,
-       "why": "It’s public information, and each page may add something."
+       "why": "The information is public, and each page may add something."
       },
       " ",
       {
        "t": "If it’s dangerous, I’ll leave the box on the visa form wrong.",
        "flag": true,
-       "why": "A false answer can bring serious trouble. Get advice first."
+       "why": "A false answer on a form can bring serious trouble. Get advice first."
       }
      ]
     },
@@ -1795,20 +1795,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It always means a refusal",
-       "why": "The page says that it isn’t automatic."
+       "why": "The official page says that it isn’t automatic."
       },
       {
        "t": "It never makes a difference",
-       "why": "It can, if the expected cost is above the limit."
+       "why": "A condition can make a difference if the expected cost is above the limit."
       },
       {
        "t": "It doesn’t automatically mean a no",
        "ok": true,
-       "why": "The cost is estimated, and some visas allow a waiver."
+       "why": "The office estimates the cost, and for some visas the rule can be waived."
       },
       {
        "t": "It only counts for people above the age of 75",
-       "why": "Age changes the calculation, but it isn’t the only case."
+       "why": "Age changes the calculation, but the rule isn’t only for people above 75."
       }
      ]
     },
@@ -1820,19 +1820,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Choose a device and a place that are private",
-       "why": "Safety comes before the search."
+       "why": "The person should be safe before they start to search."
       },
       {
        "t": "Read what the law says on official pages",
-       "why": "Now you know the rule on paper."
+       "why": "When you’ve read the official pages, you know the rule on paper."
       },
       {
        "t": "Ask a specialist group how it works in daily life",
-       "why": "They can add the practice."
+       "why": "The group can tell you what happens in practice."
       },
       {
        "t": "Decide what to tell an employer, and when",
-       "why": "By now, you know the risks."
+       "why": "At this point, you know the risks, so you can decide what to say."
       }
      ]
     },
@@ -2193,22 +2193,22 @@ ICA.addUnit({
       [
        "Alone",
        "A person who wants to take one course for ten months",
-       "The time is short, and there’s one plan."
+       "A course of ten months is short, and only one person has a plan there."
       ],
       [
        "Together",
        "Parents with a baby, and one offer with family housing",
-       "The home is ready, and nobody has to wait."
+       "The home is ready for all of them, so nobody has to wait."
       ],
       [
        "One first",
        "A family that needs a school place before the child comes",
-       "The first person can prepare it."
+       "The person who goes first can find the school place."
       ],
       [
        "Apart, on purpose",
        "A couple where one cares for a father who can’t travel",
-       "Care goes on, and the plan keeps them close."
+       "The father still gets his care, and with a plan the couple can stay close."
       ]
      ]
     },
@@ -2222,37 +2222,37 @@ ICA.addUnit({
       {
        "t": "Each family member needs a separate application.",
        "flag": false,
-       "why": "It’s a step, but it doesn’t say no to anyone."
+       "why": "The family has to do this, but it doesn’t stop anyone from coming."
       },
       " ",
       {
        "t": "Partners must be married to the worker.",
        "flag": true,
-       "why": "An unmarried partner couldn’t come this way."
+       "why": "If the cook and the partner aren’t married, the partner couldn’t come this way."
       },
       " ",
       {
        "t": "Children must be under 18.",
        "flag": false,
-       "why": "The child is seven, so it’s fine for this family."
+       "why": "The child is seven, so the rule doesn’t limit this family."
       },
       " ",
       {
        "t": "Family members may not take paid work.",
        "flag": true,
-       "why": "The partner couldn’t work as a hairdresser."
+       "why": "The partner couldn’t work as a hairdresser there."
       },
       " ",
       {
        "t": "The worker must earn at least 2,600 units a month.",
        "flag": true,
-       "why": "It depends on the cook’s pay, so check it."
+       "why": "The cook may earn less than this, so they must check it."
       },
       " ",
       {
        "t": "Decisions are sent by email.",
        "flag": false,
-       "why": "That’s only how you hear about it."
+       "why": "The sentence only says how you get the answer."
       }
      ]
     },
@@ -2264,20 +2264,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Leave during the school holidays, and call him later",
-       "why": "This can count as wrongful removal, and a court may order a return."
+       "why": "This can count as wrongful removal, and a court may order the child’s return."
       },
       {
        "t": "Get legal advice, and ask a court if they can’t agree",
        "ok": true,
-       "why": "The question is settled before anybody travels."
+       "why": "With advice or a court, the question is settled before anybody travels."
       },
       {
        "t": "Say that it’s a vacation, and then stay for good",
-       "why": "Keeping a child abroad can count, too."
+       "why": "It can also be wrongful if you keep a child abroad after a vacation."
       },
       {
        "t": "Ask the boy to choose, and then follow what he says",
-       "why": "He should be heard, but he shouldn’t carry this alone."
+       "why": "The adults should listen to him, but he shouldn’t have to decide this alone."
       }
      ]
     },
@@ -2289,27 +2289,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Check when the family may apply to follow",
-       "why": "If it takes a year, the plan may change."
+       "why": "If the family has to wait a year, you may want to change the plan."
       },
       {
        "t": "Agree on calls, money and a review day",
-       "why": "Do this while you’re all at one table."
+       "why": "It’s easier to agree while you’re all still in the same place."
       },
       {
        "t": "The first person travels",
-       "why": "Now the plan has a start."
+       "why": "One person leaves now, and the others stay at home for a while."
       },
       {
        "t": "Find a home and ask about a school",
-       "why": "Someone who’s there can do this best."
+       "why": "It’s easiest to find a home and a school when you’re already there."
       },
       {
        "t": "Hold the review day",
-       "why": "You decide with what you know now."
+       "why": "You know more on this day than you did at the start, so you can decide again."
       },
       {
        "t": "The others travel",
-       "why": "The door has a key, and dinner is ready."
+       "why": "When the others arrive, there’s already a home for them."
       }
      ]
     },
@@ -2326,32 +2326,32 @@ ICA.addUnit({
       {
        "t": "“I call on Sundays at 11:00 your time.”",
        "b": 0,
-       "why": "Everyone knows when."
+       "why": "Everyone knows the day and the time of the call."
       },
       {
        "t": "“We’ll be in touch.”",
        "b": 1,
-       "why": "When, and who calls?"
+       "why": "Nobody knows who will call, or when."
       },
       {
        "t": "“If Mom falls, Rosa next door calls me first.”",
        "b": 0,
-       "why": "There’s a person and an order."
+       "why": "Everyone knows who makes the first call and who gets it."
       },
       {
        "t": "“I’ll send something when I can.”",
        "b": 1,
-       "why": "Even a small, sure amount is easier to plan with."
+       "why": "It’s easier to plan with a small amount if it’s sure."
       },
       {
        "t": "“I’ll visit for ten days in August.”",
        "b": 0,
-       "why": "It has a month and a length."
+       "why": "The family knows the month and how long the visit will be."
       },
       {
        "t": "“Everything will stay the same.”",
        "b": 1,
-       "why": "It won’t, and that’s all right. Say what will stay."
+       "why": "Some things will change, and that’s all right. Say what will stay the same."
       }
      ]
     },
@@ -2363,11 +2363,11 @@ ICA.addUnit({
      "answer": 1200,
      "tol": 0,
      "unit": "Singapore dollars",
-     "why": "Only the worker’s own salary counts: 6,000 − 4,800 = 1,200.",
+     "why": "Only the worker’s own salary counts, so 6,000 − 4,800 = 1,200.",
      "wrongs": [
       {
        "v": 0,
-       "why": "4,800 + 2,000 is above 6,000, but the partner’s income doesn’t count."
+       "why": "It’s true that 4,800 + 2,000 is more than 6,000, but the partner’s income doesn’t count."
       },
       {
        "v": -800,
@@ -2375,7 +2375,7 @@ ICA.addUnit({
       },
       {
        "v": 4000,
-       "why": "You used the partner’s 2,000. Use the cook’s salary."
+       "why": "You used the partner’s 2,000. Use the cook’s salary instead."
       }
      ],
      "hint2": "Whose salary does the rule look at?"
@@ -2761,32 +2761,32 @@ ICA.addUnit({
       {
        "t": "“My family may come with me.” (We won’t go without each other.)",
        "b": 0,
-       "why": "The cook says that the plan ends without it."
+       "why": "The cook says that they won’t go without each other."
       },
       {
        "t": "“The kitchen has a view of the harbor.” (That would be lovely!)",
        "b": 1,
-       "why": "“Lovely” isn’t a door."
+       "why": "“Lovely” shows that the cook would like it, but would go without it too."
       },
       {
        "t": "“Our child can go to school from the first month.” (Or we stay here.)",
        "b": 0,
-       "why": "If the answer is no, the family stays."
+       "why": "If the child can’t go to school there, the family stays."
       },
       {
        "t": "“There’s a market in our street.” (I’d enjoy that.)",
        "b": 1,
-       "why": "It makes a good week better."
+       "why": "The cook would enjoy the market, but it doesn’t decide anything."
       },
       {
        "t": "“The restaurant pays at least the legal wage.” (I’d refuse anything less.)",
        "b": 0,
-       "why": "The cook would say no without it."
+       "why": "The cook would refuse a lower wage."
       },
       {
        "t": "“We can bring the piano.” (We could buy an old one there.)",
        "b": 1,
-       "why": "There’s another way to have it."
+       "why": "They could still have a piano, because they could buy one there."
       }
      ]
     },
@@ -2798,20 +2798,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Yes, because somebody has already done it",
-       "why": "It was one person, under the rules of 2022."
+       "why": "One person did it, and that was under the rules of 2022."
       },
       {
        "t": "No, because forums are always wrong",
-       "why": "It may be right. You don’t know yet."
+       "why": "The forum post may be right. You don’t know yet."
       },
       {
        "t": "Open, with the official page to check and a day",
        "ok": true,
-       "why": "That’s what you know today."
+       "why": "You don’t know the answer today, but you know where to look and when."
       },
       {
        "t": "Nothing, because it’s only a small detail for later",
-       "why": "It’s a must-have, so it needs an answer."
+       "why": "It’s one of your must-haves, so you need an answer."
       }
      ]
     },
@@ -2823,19 +2823,19 @@ ICA.addUnit({
      "answer": 60,
      "tol": 0,
      "unit": "units",
-     "why": "Place 1: 1,700 − 1,320 = 380. Place 2: 2,450 − 2,130 = 320. And 380 − 320 = 60.",
+     "why": "In place 1, 1,700 − 1,320 = 380 units are left. In place 2, it’s 2,450 − 2,130 = 320. The difference is 380 − 320 = 60.",
      "wrongs": [
       {
        "v": 380,
-       "why": "That’s what’s left in place 1. Now compare it with place 2."
+       "why": "You found what’s left in place 1. Now compare it with place 2."
       },
       {
        "v": 750,
-       "why": "That’s the difference in pay. Costs come first."
+       "why": "You compared the pay. Take away the costs in each place first."
       },
       {
        "v": 320,
-       "why": "That’s what’s left in place 2."
+       "why": "You found what’s left in place 2. Now compare it with place 1."
       }
      ],
      "hint2": "Work out the money left in each place first."
@@ -2850,37 +2850,37 @@ ICA.addUnit({
       {
        "t": "For now, we’ll stay, because school is going well here.",
        "flag": true,
-       "why": "It has a choice and a reason."
+       "why": "The friend can see the choice and the reason."
       },
       " ",
       {
        "t": "Country B seems nice in many ways.",
        "flag": false,
-       "why": "Which ways? It doesn’t help anyone to understand."
+       "why": "The friend doesn’t learn which ways are meant."
       },
       " ",
       {
        "t": "We give up a higher wage this year.",
        "flag": true,
-       "why": "It names the price of the choice."
+       "why": "The friend can see what the family loses with this choice."
       },
       " ",
       {
        "t": "We’ll see.",
        "flag": false,
-       "why": "See what, and when?"
+       "why": "The friend doesn’t learn what they’ll see, or when."
       },
       " ",
       {
        "t": "We’d change our minds if the school there has a place in autumn.",
        "flag": true,
-       "why": "It says exactly what would change things."
+       "why": "The friend knows what would change the decision."
       },
       " ",
       {
        "t": "We’ll look at it again on March 1.",
        "flag": true,
-       "why": "It’s a review date."
+       "why": "The page has a review date, so the friend knows when they’ll decide again."
       }
      ]
     },
@@ -2892,23 +2892,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Describe the person and a good week",
-       "why": "Everything else depends on it."
+       "why": "You need this first, because all the other steps depend on it."
       },
       {
        "t": "Check the must-haves",
-       "why": "A closed door can end the comparison early."
+       "why": "If a must-have is missing, you can stop comparing early."
       },
       {
        "t": "Work out the money left",
-       "why": "Do it for the places that are still possible."
+       "why": "You only work this out for the places that are still possible."
       },
       {
        "t": "Describe what matters, in words",
-       "why": "Now you see gains and losses."
+       "why": "In words, you can see what you’d gain and what you’d lose."
       },
       {
        "t": "Decide for now, with a review date",
-       "why": "The page ends with a choice, not with a score."
+       "why": "At the end of the page, you make a choice. You don’t add up a score."
       }
      ]
     },
@@ -2921,22 +2921,22 @@ ICA.addUnit({
       [
        "“Will my nursing certificate count?”",
        "The nursing council of that country",
-       "It decides, or knows who does."
+       "The council decides about certificates, or it can tell you who does."
       ],
       [
        "“May my partner work?”",
        "The immigration office’s family page",
-       "It’s about a permission."
+       "The question is about permission, so ask the office that gives it."
       ],
       [
        "“Which costs would I have to pay?”",
        "The employer, in writing",
-       "Then you have the answer in black and white."
+       "If the employer writes the answer down, you can show it later."
       ],
       [
        "“What’s the hardest month like?”",
        "Two people who live there",
-       "No office has a page about that."
+       "You won’t find this on an official page, but people who live there know."
       ]
      ]
     },
@@ -3004,16 +3004,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The day on which a visa runs out",
-     "why": "That’s an expiry date, set by an office."
+     "why": "The day when a visa runs out is called the expiry date, and an office sets it."
     },
     {
      "t": "A day when you look at your decision again",
      "ok": true,
-     "why": "You choose it, and you put it in your calendar."
+     "why": "You choose the day yourself, and you put it in your calendar."
     },
     {
      "t": "The day when an employer checks your work",
-     "why": "That’s a work review."
+     "why": "If an employer checks your work, it’s a work review."
     },
     {
      "t": "The last day on which you can still change your mind",
@@ -3038,11 +3038,11 @@ ICA.addUnit({
     },
     {
      "t": "Is it what my friends did?",
-     "why": "Their reasons may differ from yours."
+     "why": "Your friends’ reasons may be different from yours."
     },
     {
      "t": "Is it the richest country on the list?",
-     "why": "Rich for whom, and at what price?"
+     "why": "A country can be rich, and you may still not get what you want there."
     }
    ]
   },
@@ -3054,20 +3054,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "I want to feel that everything is new and good",
-     "why": "A feeling is real, but you can’t look it up."
+     "why": "The feeling is real, but you can’t look it up."
     },
     {
      "t": "I want what my cousin has over there",
-     "why": "What exactly does the cousin have?"
+     "why": "You’d first have to know what the cousin really has."
     },
     {
      "t": "I want to live in a place where people are happy",
-     "why": "That’s hard to measure, and it may not include you."
+     "why": "It’s hard to measure whether people are happy, and you may not be one of them."
     },
     {
      "t": "I want to be home by six on workdays",
      "ok": true,
-     "why": "You can ask about working hours and travel time."
+     "why": "You can ask about the working hours and how long the trip home takes."
     }
    ]
   },
@@ -3079,20 +3079,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A trial step",
-     "why": "A trial step is a small test before a decision."
+     "why": "A trial step is a small test before you decide."
     },
     {
      "t": "A review date",
-     "why": "There’s no date in it."
+     "why": "The sentence doesn’t have a date in it."
     },
     {
      "t": "A stop line",
      "ok": true,
-     "why": "It says in advance what would end the plan."
+     "why": "The person says in advance what would end the plan."
     },
     {
      "t": "A Tuesday version of a reason",
-     "why": "That would describe a normal day."
+     "why": "A Tuesday version would describe a normal day."
     }
    ]
   },
@@ -3105,19 +3105,19 @@ ICA.addUnit({
     {
      "t": "Write down likely gains and losses before deciding",
      "ok": true,
-     "why": "A move can bring both, in different parts of life."
+     "why": "With a move, some parts of life can get better and others worse."
     },
     {
      "t": "Don’t move, because it makes people unhappy",
-     "why": "The study also found big gains, and you aren’t an average."
+     "why": "The study also found big gains, and it only shows an average. Your life may be different."
     },
     {
      "t": "Move, because income is the thing that counts most",
-     "why": "The study doesn’t say what should count for you."
+     "why": "The study can’t tell you what is most important to you."
     },
     {
      "t": "Studies can’t say anything about moving",
-     "why": "This one compared similar people, so it’s useful."
+     "why": "This study compared similar people, so you can learn something from it."
     }
    ]
   },
@@ -3129,20 +3129,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which country has the fewest cars?",
-     "why": "That looks at one reason, and only from far away."
+     "why": "The number of cars has to do with only one of the reasons, and it says little about one street."
     },
     {
      "t": "Which of these would still be there after a move across town?",
      "ok": true,
-     "why": "Noise and the boss may have a nearer answer. The cuisine may not."
+     "why": "The cook could get away from the noise and the boss nearby. For the cuisine, that may not work."
     },
     {
      "t": "How many reasons does a person need before leaving?",
-     "why": "There’s no such number."
+     "why": "Nobody can say how many reasons a person needs."
     },
     {
      "t": "Why can’t the cook just accept things as they are?",
-     "why": "That judges the person. It doesn’t test the reasons."
+     "why": "The question judges the cook. It doesn’t test the reasons."
     }
    ]
   },
@@ -3154,20 +3154,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cash that you find in an old coat",
-     "why": "Nice, but no."
+     "why": "That would be a nice surprise, but the lesson means something else."
     },
     {
      "t": "Pay after tax minus the normal costs of the same place",
      "ok": true,
-     "why": "It joins the pay and the prices of one place."
+     "why": "You take the pay and the costs from the same place, so you see what you’d really have."
     },
     {
      "t": "The difference between your new pay and your pay at home",
-     "why": "That leaves out what things cost there."
+     "why": "You also need to know what things cost in the new place."
     },
     {
      "t": "The savings that you need before the day you move",
-     "why": "Those matter too, but they’re a different number."
+     "why": "You need these savings too, but they’re a different number."
     }
    ]
   },
@@ -3180,19 +3180,19 @@ ICA.addUnit({
     {
      "t": "A time when no health cover is in place yet",
      "ok": true,
-     "why": "It often comes just after arrival."
+     "why": "A coverage gap often comes just after you arrive."
     },
     {
      "t": "The part of a doctor’s bill that you have to pay yourself",
-     "why": "That’s your share of the cost."
+     "why": "What you pay yourself is your share of the cost."
     },
     {
      "t": "A country without any hospitals",
-     "why": "The word is about insurance, not buildings."
+     "why": "The word has to do with insurance, not with hospital buildings."
     },
     {
      "t": "A mistake on an insurance card",
-     "why": "That’s an error to correct."
+     "why": "A mistake on a card is an error that somebody can correct."
     }
    ]
   },
@@ -3204,20 +3204,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Country B, by 700 units",
-     "why": "That’s the difference in pay only."
+     "why": "You only compared the pay. The costs are different too."
     },
     {
      "t": "Country B, by 100 units",
-     "why": "It’s the other way around."
+     "why": "You found the right difference, but you mixed up the countries."
     },
     {
      "t": "Country A, by 100 units",
      "ok": true,
-     "why": "450 is left in A, and 350 in B."
+     "why": "In A, 450 units are left, and in B only 350."
     },
     {
      "t": "Country A, by 800 units",
-     "why": "That’s the difference in costs."
+     "why": "You only compared the costs. Look at the pay too."
     }
    ]
   },
@@ -3233,16 +3233,16 @@ ICA.addUnit({
     },
     {
      "t": "Use a friend’s health card in the first weeks",
-     "why": "A card is personal. Using another person’s is not allowed."
+     "why": "A health card is personal, so you aren’t allowed to use a friend’s."
     },
     {
      "t": "Go home for each visit to a doctor",
-     "why": "That’s expensive, and no help in an emergency."
+     "why": "The trips would be expensive, and they wouldn’t help you in an emergency."
     },
     {
      "t": "Have private health insurance for that time",
      "ok": true,
-     "why": "It closes the gap."
+     "why": "Private insurance covers you until the public insurance starts."
     }
    ]
   },
@@ -3254,20 +3254,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Don’t listen, because relatives always hide the truth about money",
-     "why": "“Always” isn’t fair. Many are open about it."
+     "why": "“Always” isn’t fair. Many relatives talk openly about money."
     },
     {
      "t": "Look up the usual pay for that job, and ask a second person",
      "ok": true,
-     "why": "One story can be too low or too high."
+     "why": "One person may earn much less or much more than others in the same job."
     },
     {
      "t": "The cousin must be bad at managing money",
-     "why": "There’s no reason to think so."
+     "why": "You have no reason to think that."
     },
     {
      "t": "Believe it, since family knows best",
-     "why": "Family may leave something out, even for kind reasons."
+     "why": "People in your family may leave something out, even for kind reasons."
     }
    ]
   },
@@ -3279,20 +3279,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It doesn’t, because the money is the same",
-     "why": "Money isn’t the only part of a working week."
+     "why": "The money is the same, but your working life could be very different."
     },
     {
      "t": "Place 2 must be breaking international law",
-     "why": "You can’t know that from this one rule."
+     "why": "One rule isn’t enough to know that."
     },
     {
      "t": "In place 2, it’s harder to leave a bad employer",
      "ok": true,
-     "why": "You’d lose the job and the permission together."
+     "why": "If you left the job, you’d lose your permission at the same time."
     },
     {
      "t": "Place 1 will surely have friendlier bosses",
-     "why": "The rule says nothing about how friendly people are."
+     "why": "The rule doesn’t say anything about how friendly the bosses are."
     }
    ]
   },
@@ -3304,20 +3304,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "What the law says about a right",
-     "why": "That’s “on paper”."
+     "why": "What the law says is called “on paper”."
     },
     {
      "t": "What usually happens when people use a right",
      "ok": true,
-     "why": "The two can be far apart."
+     "why": "What people really experience can be far from what the law says."
     },
     {
      "t": "What a country promises in a brochure for visitors",
-     "why": "A brochure sells a view."
+     "why": "A brochure only shows visitors the nice side."
     },
     {
      "t": "What you do to get ready for a language exam",
-     "why": "That’s another kind of practice."
+     "why": "When you get ready for an exam, you use the word “practice” in another sense."
     }
    ]
   },
@@ -3330,19 +3330,19 @@ ICA.addUnit({
     {
      "t": "Laws are often better than their use in daily life",
      "ok": true,
-     "why": "Enforcement got fewer points than the laws."
+     "why": "The enforcement of the laws got fewer points than the laws themselves."
     },
     {
      "t": "Women have the same rights in every country",
-     "why": "These are averages, and they aren’t at 100."
+     "why": "The numbers are averages, and even the averages aren’t at 100."
     },
     {
      "t": "The laws have no effect at all in any country of the world",
-     "why": "53 isn’t zero."
+     "why": "The enforcement got 53 points, and that’s much more than zero."
     },
     {
      "t": "Men have only 67% of women’s rights",
-     "why": "The report looks at women’s rights."
+     "why": "The report looks at women’s rights, so the 67 points don’t tell you anything about men’s."
     }
    ]
   },
@@ -3354,20 +3354,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Does the constitution protect freedom of religion?",
-     "why": "That’s about the law."
+     "why": "The constitution is a law, so this question is about the rule on paper."
     },
     {
      "t": "Is there a law against the unequal treatment of workers?",
-     "why": "This is on paper, too."
+     "why": "The question is only about whether a law exists on paper."
     },
     {
      "t": "Which office is responsible for complaints by law?",
-     "why": "It’s a rule about an office."
+     "why": "The question is about a rule for an office."
     },
     {
      "t": "How do colleagues there plan meetings during Ramadan?",
      "ok": true,
-     "why": "It asks what really happens at work."
+     "why": "The answer tells the engineer what really happens at work."
     }
    ]
   },
@@ -3379,20 +3379,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It hides you from everyone on the internet",
-     "why": "Websites and providers may still see a lot."
+     "why": "Websites and internet providers may still see a lot."
     },
     {
      "t": "It makes it legal to look at blocked pages",
-     "why": "It has nothing to do with the law."
+     "why": "A private window doesn’t change what the law allows."
     },
     {
      "t": "It doesn’t keep the history on that device",
      "ok": true,
-     "why": "But others may still see your visits."
+     "why": "The device doesn’t keep the history, but others may still see your visits."
     },
     {
      "t": "It deletes messages that you’ve already sent",
-     "why": "It can’t reach those."
+     "why": "A private window has no effect on messages you’ve already sent."
     }
    ]
   },
@@ -3404,7 +3404,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because careful people are never arrested",
-     "why": "Being careful can’t remove the law."
+     "why": "However careful he is, the law is still there."
     },
     {
      "t": "It leaves him with a serious risk and no protection",
@@ -3413,11 +3413,11 @@ ICA.addUnit({
     },
     {
      "t": "It’s wrong because the law is the same in every country",
-     "why": "Laws differ a lot."
+     "why": "Laws are very different from country to country."
     },
     {
      "t": "He should first ask the employer what they think of it",
-     "why": "That could put him at risk before he has advice."
+     "why": "If he asks the employer before he has advice, he could put himself at risk."
     }
    ]
   },
@@ -3429,20 +3429,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Believe the first one, because she stayed",
-     "why": "Staying doesn’t make her story the only one."
+     "why": "She stayed, but others may have a different story."
     },
     {
      "t": "Believe the second one, because bad news is more honest",
-     "why": "Neither is more honest because of what it says."
+     "why": "A story isn’t more honest because it’s bad news."
     },
     {
      "t": "Ignore both, because stories aren’t data",
-     "why": "Stories can show what to ask about."
+     "why": "Stories can show you what to ask about."
     },
     {
      "t": "Ask each what her week was like, and compare it with your own needs",
      "ok": true,
-     "why": "The reasons behind the stories are what helps."
+     "why": "You need to know why one liked it and the other left."
     }
    ]
   },
@@ -3454,20 +3454,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People who have a lot of worries",
-     "why": "The word is about permission, not feelings."
+     "why": "The word has to do with permission, not with feelings."
     },
     {
      "t": "Family members whose permission is linked to yours",
      "ok": true,
-     "why": "If yours ends, theirs may end too."
+     "why": "If your permission ends, theirs may end too."
     },
     {
      "t": "Workers who have more than one employer in the country",
-     "why": "That’s about jobs."
+     "why": "The number of employers has to do with jobs. The word means something else here."
     },
     {
      "t": "Children who travel without a passport",
-     "why": "A child usually needs a document, too."
+     "why": "The word isn’t about passports. A child usually needs a document, too."
     }
    ]
   },
@@ -3479,20 +3479,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The list of things to see in the new city",
-     "why": "That’s for a travel plan."
+     "why": "You need that list for a travel plan."
     },
     {
      "t": "The best price for a suitcase this month",
-     "why": "Useful, but not for the people who stay."
+     "why": "It’s useful for the traveler, but not for the people who stay."
     },
     {
      "t": "The full text of the visa rule for students",
-     "why": "That belongs with your papers."
+     "why": "Keep the visa rule with your papers."
     },
     {
      "t": "Who calls whom first in an emergency",
      "ok": true,
-     "why": "Everyone knows what to do on a hard day."
+     "why": "Everyone knows what to do when something bad happens."
     }
    ]
   },
@@ -3505,19 +3505,19 @@ ICA.addUnit({
     {
      "t": "Look for the official definition of “spouse”, and for partner rules",
      "ok": true,
-     "why": "Some countries accept partners, others only a marriage."
+     "why": "Some countries accept partners, and others accept only married couples."
     },
     {
      "t": "Pack, because a partner is always the same as a spouse",
-     "why": "The rule may see it differently."
+     "why": "The rule may make a difference between partners and spouses."
     },
     {
      "t": "Write “married” on the form to save time",
-     "why": "A false answer can bring serious trouble."
+     "why": "A false answer on a form can bring serious trouble."
     },
     {
      "t": "Give up the plan, because partners can never come",
-     "why": "In some countries, they can."
+     "why": "In some countries, partners can come."
     }
    ]
   },
@@ -3529,20 +3529,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "More video calls on each day of the week",
-     "why": "Calls help, but they don’t decide anything."
+     "why": "Calls help, but they don’t tell you when the family can come."
     },
     {
      "t": "A bigger suitcase for the first person",
-     "why": "It isn’t about luggage."
+     "why": "The suitcase has nothing to do with it."
     },
     {
      "t": "A check of the family rules, and a review day",
      "ok": true,
-     "why": "Then they’d know the date, or decide again."
+     "why": "They’d know when the family can follow, or they’d meet and decide again."
     },
     {
      "t": "A stronger love between the two of them",
-     "why": "A missing plan says nothing about love."
+     "why": "A plan can be missing even when two people love each other very much."
     }
    ]
   },
@@ -3554,20 +3554,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine, because the child has a passport",
-     "why": "A passport doesn’t replace the other parent’s rights."
+     "why": "The child’s passport doesn’t take away the other parent’s rights."
     },
     {
      "t": "It’s fine if they come back within two years",
-     "why": "The treaty has no such rule."
+     "why": "The treaty has no rule like that."
     },
     {
      "t": "It’s allowed for mothers, but not for fathers",
-     "why": "The rule is the same for both."
+     "why": "The rule is the same for mothers and fathers."
     },
     {
      "t": "A court could order the child’s return",
      "ok": true,
-     "why": "Moving against custody rights can be wrongful removal."
+     "why": "A move against the other parent’s custody rights can be wrongful removal."
     }
    ]
   },
@@ -3579,20 +3579,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which jobs are the most fun in that city?",
-     "why": "Nice, but there’s an earlier question."
+     "why": "It’s a nice question, but another one comes first."
     },
     {
      "t": "May a partner work with this permission?",
      "ok": true,
-     "why": "If not, the plan needs another income or another shape."
+     "why": "If the partner may not work, the family needs another income or a different plan."
     },
     {
      "t": "What did my old boss think of my work?",
-     "why": "A reference helps later."
+     "why": "An old boss can help with a reference, but that comes later."
     },
     {
      "t": "How do people dress for interviews there?",
-     "why": "That comes when an interview is possible."
+     "why": "You need to know this when you can have an interview."
     }
    ]
   },
@@ -3604,20 +3604,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Most people on the internet want it",
-     "why": "Your list is about one person."
+     "why": "Your list is about one person, not about most people."
     },
     {
      "t": "It’s written at the top of the page",
-     "why": "The place on the page doesn’t decide it."
+     "why": "It doesn’t matter where on the page it’s written."
     },
     {
      "t": "Without it, the person would say no to the place",
      "ok": true,
-     "why": "It’s a door, not a bonus."
+     "why": "If it’s missing, the place isn’t possible for this person."
     },
     {
      "t": "It would make the first weekend there much more fun",
-     "why": "That’s nice to have."
+     "why": "A fun weekend is nice to have, but the person would go without it."
     }
    ]
   },
@@ -3634,15 +3634,15 @@ ICA.addUnit({
     {
      "t": "A source and a date",
      "ok": true,
-     "why": "Rules change, so you need to know when you looked."
+     "why": "Rules change, so you need to know where you looked and when."
     },
     {
      "t": "The name of the most helpful friend",
-     "why": "A friend can help, but the rule is on the official page."
+     "why": "A friend can help, but you find the rule on the official page."
     },
     {
      "t": "A photo of the place",
-     "why": "It can’t show whether a rule is met."
+     "why": "A photo can’t show whether the place meets a rule."
     }
    ]
   },
@@ -3654,20 +3654,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Place 1, because more money is left",
-     "why": "Money can’t open this door."
+     "why": "The family won’t go if one of them can’t work, even for more money."
     },
     {
      "t": "Both, because 110 units is a small gap",
-     "why": "The gap isn’t the problem."
+     "why": "The difference in money isn’t the problem here."
     },
     {
      "t": "Neither, because no place is perfect",
-     "why": "Place 2 meets the must-have."
+     "why": "No place is perfect, but one of them does meet the must-have."
     },
     {
      "t": "Place 2, because it meets the must-have",
      "ok": true,
-     "why": "The family said that place 1’s rule would end the plan."
+     "why": "With the rule in place 1, one of them couldn’t work, and then the family wouldn’t go."
     }
    ]
   },
@@ -3680,19 +3680,19 @@ ICA.addUnit({
     {
      "t": "“Ask the school by May 5 if it has a place for a seven-year-old.”",
      "ok": true,
-     "why": "It has a place to ask, a day and a clear question."
+     "why": "You know who to ask, by which day, and what you want to find out."
     },
     {
      "t": "“I hope that the schools are good, but who can say before we’ve been there for a year or more?”",
-     "why": "It can’t be answered, and nobody is asked."
+     "why": "Nobody can answer this, and it doesn’t say who to ask."
     },
     {
      "t": "“Schools!!!”",
-     "why": "It shows a worry, but it doesn’t say what to find out."
+     "why": "You can see that the person is worried, but not what they want to find out."
     },
     {
      "t": "“My aunt thinks that schools are fine.”",
-     "why": "It’s an opinion. What does the school say?"
+     "why": "That’s only the aunt’s opinion. You’d still have to ask the school."
     }
    ]
   },
@@ -3704,20 +3704,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s finished, because there’s nothing left to ask",
-     "why": "Every move has something unknown."
+     "why": "There’s always something that you don’t know before a move."
     },
     {
      "t": "It’s a sign that this place is the right one",
-     "why": "A perfect page may only be a hopeful page."
+     "why": "If a page looks perfect, the person may just be hoping."
     },
     {
      "t": "Some answers may be hopes, so check the sources",
      "ok": true,
-     "why": "Ask where each “yes” comes from, and what the price is."
+     "why": "Ask where each “yes” comes from, and what the person gives up."
     },
     {
      "t": "The person should add a lot more boxes and colors",
-     "why": "More boxes don’t make the answers truer."
+     "why": "With more boxes, the answers don’t get any more reliable."
     }
    ]
   },
@@ -3729,20 +3729,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes, because everybody does it",
-     "why": "What others do doesn’t change the rule."
+     "why": "The rule stays the same, even if many people break it."
     },
     {
      "t": "Open, because the two sources disagree",
-     "why": "Only one of them makes the rule."
+     "why": "The two sources disagree, but only one of them makes the rule."
     },
     {
      "t": "Yes, but only for a few hours a week",
-     "why": "The page says nothing about a few hours."
+     "why": "The official page doesn’t say anything about a few hours."
     },
     {
      "t": "No, with the official page and its date",
      "ok": true,
-     "why": "Look for a permit that allows the work."
+     "why": "The official page makes the rule. Look for a permit that allows the work."
     }
    ]
   }

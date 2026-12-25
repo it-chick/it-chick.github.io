@@ -133,41 +133,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l1-x1", after:1, type:"mcq", q:"Which situation shows the rule of law working?", options:[
-      {t:"A court orders a minister to pay a fine for breaking a building rule, and the minister pays.", ok:true, why:"Right. The same rule applied to a powerful person, an independent court enforced it, and the minister obeyed. That is the core of the rule of law."},
-      {t:"A president announces that police may arrest anyone the president names.", why:"This puts one person’s wishes above the law. Arrests depend on a ruler’s order, not on a general, public rule."},
-      {t:"A new tax law is passed but kept secret from the public until after the tax has been collected.", why:"Laws must be public in advance so people can follow them. A secret law fails the test of legal certainty."},
-      {t:"Judges are told by the ruling party how to decide important cases.", why:"Independent courts are central to the rule of law. Judges who take orders from a party can’t hold that party to the law."}
+      {t:"A court orders a minister to pay a fine for breaking a building rule, and the minister pays.", ok:true, why:"The same rule applied to a powerful person, an independent court enforced it, and the minister obeyed. All three belong to the core of the rule of law."},
+      {t:"A president announces that police may arrest anyone the president names.", why:"The president’s wishes stand above the law here. People can be arrested because a ruler names them, and no general, public rule decides it."},
+      {t:"A new tax law is passed but kept secret from the public until after the tax has been collected.", why:"People can only follow laws that they know about, so laws must be public in advance. A secret law fails the test of legal certainty."},
+      {t:"Judges are told by the ruling party how to decide important cases.", why:"The rule of law needs independent courts. If judges take orders from a party, they can’t hold that party to the law."}
     ]},
     {id:"e2u20-l1-x2", after:2, type:"sort", q:"Is each situation closer to the **rule of law** or to **rule by law**?", buckets:["Rule of law","Rule by law"], items:[
-      {t:"A leader ignores a supreme court ruling that went against the government.", b:1, why:"Ignoring courts shows that the leader doesn’t accept the law as a limit. Law binds only those below the leader."},
-      {t:"A prime minister is questioned in court like any other witness.", b:0, why:"The law applies to the most powerful person in the same way as to others."},
-      {t:"A law makes it a crime to criticize the ruling family, but members of the family are immune from all prosecution.", b:1, why:"The law is used to protect the rulers and control others, while the rulers are exempt."},
-      {t:"An official who took a bribe is convicted by an independent court.", b:0, why:"Officials answer to the law and to independent judges, like everyone else."},
-      {t:"Parliament changes the voting rules a week before an election, to block one rival candidate.", b:1, why:"Rules changed at short notice to target one person are tools of power, not stable general rules."},
-      {t:"A citizen wins a case against a government agency that refused a permit without a legal reason.", b:0, why:"The agency had to follow the law, and a court held it to that."}
+      {t:"A leader ignores a supreme court ruling that went against the government.", b:1, why:"A leader who ignores the court doesn’t accept the law as a limit. The law then binds only the people below the leader."},
+      {t:"A prime minister is questioned in court like any other witness.", b:0, why:"The prime minister has to answer questions in court like anyone else, so the law applies to the most powerful person too."},
+      {t:"A law makes it a crime to criticize the ruling family, but members of the family are immune from all prosecution.", b:1, why:"The ruling family uses this law to protect itself and control others, but its own members can’t be prosecuted."},
+      {t:"An official who took a bribe is convicted by an independent court.", b:0, why:"This official has to answer to the law and to independent judges, like everyone else."},
+      {t:"Parliament changes the voting rules a week before an election, to block one rival candidate.", b:1, why:"The rules were changed at short notice to stop one person. Parliament is using the law as a tool of power here, when rules should be stable and general."},
+      {t:"A citizen wins a case against a government agency that refused a permit without a legal reason.", b:0, why:"The agency had to follow the law, and the court made sure that it did."}
     ]},
     {id:"e2u20-l1-x3", after:3, type:"match", q:"Match each thinker or document to the idea about law and power.", pairs:[
-      ["Aristotle","It is better for the law to rule than any single person","Aristotle argued this in his *Politics*."],
-      ["Magna Carta (1215)","No free man punished except by lawful judgment or the law of the land","The charter set limits on the English king."],
-      ["Han Fei","Clear laws for officials and people, but the ruler stands above them","Many scholars see this Legalist view as rule by law."],
-      ["A. V. Dicey (1885)","Officials answer to the same ordinary courts as everyone else","Dicey’s account shaped British ideas of the rule of law."]
+      ["Aristotle","It is better for the law to rule than any single person","Aristotle argued in his *Politics* that the law should rule, and not any single person."],
+      ["Magna Carta (1215)","No free man punished except by lawful judgment or the law of the land","Magna Carta set limits on what the English king could do to free men."],
+      ["Han Fei","Clear laws for officials and people, but the ruler stands above them","Han Fei was a Legalist. Many scholars see the Legalist view as rule by law, because the ruler stands above the laws."],
+      ["A. V. Dicey (1885)","Officials answer to the same ordinary courts as everyone else","Dicey wrote that officials answer to the ordinary courts, and his account shaped British ideas of the rule of law."]
     ]},
     {id:"e2u20-l1-x4", after:4, type:"spot", q:"A government in an imaginary country publishes this new rule. Tap the parts that break one of Fuller’s requirements for the rule of law.", ask:"breaks a requirement", parts:[
-      {t:"The Water Use Act applies to every household and business.", flag:false, why:"This is general: it applies to everyone in a category, not to one named person."},
+      {t:"The Water Use Act applies to every household and business.", flag:false, why:"The act is general, as Fuller requires: it applies to everyone in a category and doesn’t single out one named person."},
       " ",
-      {t:"It was published in the official journal on 1 May,", flag:false, why:"Publication makes the law public, as Fuller requires."},
+      {t:"It was published in the official journal on 1 May,", flag:false, why:"The law was published in an official journal, so people can read it. Fuller requires laws to be public."},
       " ",
-      {t:"and fines apply to water used since 1 January of last year.", flag:true, why:"This is retroactive. It punishes water use that was legal at the time."},
+      {t:"and fines apply to water used since 1 January of last year.", flag:true, why:"The fines are retroactive: they punish people for using water at a time when it was still legal."},
       " ",
-      {t:"Each household must use no more than 50 liters per day.", flag:false, why:"A clear, measurable limit. Whether it is wise is a policy question, but it is clear and possible to obey."},
+      {t:"Each household must use no more than 50 liters per day.", flag:false, why:"The limit of 50 liters is clear, and people can measure it and obey it. You could argue about whether it’s wise, but that’s a policy question."},
       " ",
-      {t:"Households must also obey any further limits the minister decides privately.", flag:true, why:"Secret, private limits can’t be known in advance, so people can’t obey them. That fails the requirement that law be public."}
+      {t:"Households must also obey any further limits the minister decides privately.", flag:true, why:"People can’t obey limits that the minister decides in private, because they can’t know them in advance. Fuller requires laws to be public."}
     ]},
     {id:"e2u20-l1-x5", after:5, type:"mcq", q:"Country A ranks 40th and Country B ranks 43rd in a rule-of-law index. What is the most careful conclusion?", options:[
-      {t:"The two are probably very close; check their scores, the factors and changes over time.", ok:true, why:"Right. A gap of a few places can come from tiny score differences. Scores, factors and trends tell you more than rank."},
-      {t:"Country A clearly protects rights better than Country B.", why:"A small rank gap doesn’t show a clear difference, and the overall rank mixes eight factors, not only rights."},
-      {t:"Country B’s courts are corrupt.", why:"Nothing in a rank tells you that. Corruption is only one of eight factors, and a rank is not evidence about specific courts."},
-      {t:"Indexes are useless, so the ranks should be ignored.", why:"Indexes are useful for broad comparisons and trends. They need careful reading, not dismissal."}
+      {t:"The two are probably very close; check their scores, the factors and changes over time.", ok:true, why:"Tiny differences in score can put two countries a few places apart. The scores, factors and trends tell you more than the rank does."},
+      {t:"Country A clearly protects rights better than Country B.", why:"A gap of three places is too small to show a clear difference. The overall rank also mixes eight factors, and rights are only one part of it."},
+      {t:"Country B’s courts are corrupt.", why:"A rank can’t tell you whether particular courts are corrupt. Corruption is only one of the eight factors behind it."},
+      {t:"Indexes are useless, so the ranks should be ignored.", why:"Indexes are useful for broad comparisons and for seeing trends. You just need to read them carefully."}
     ]},
     {id:"e2u20-l1-x6", after:4, type:"explain", q:"Explain to a friend the difference between the rule of law and rule by law. Use one example of each.", size:"3–4 sentences", model:"Under the rule of law, the law binds everyone, including the government, and independent courts can hold rulers to it. Under rule by law, rulers use laws to control other people but don’t accept that the law limits them. For example, a court fining a minister who broke a building rule shows the rule of law. A leader who passes a law that gives the leader immunity from prosecution, while jailing critics under other laws, shows rule by law.", points:["Says the rule of law binds the rulers too", "Says rule by law uses law as a tool on others only", "Mentions independent courts or accountability", "Gives an example of each"]}
    ],
@@ -260,37 +260,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l2-x1", after:1, type:"sort", q:"Sort each right into its family.", buckets:["Civil","Political","Social"], items:[
-      {t:"Freedom to practice a religion", b:0, why:"It protects a person’s beliefs from state interference: a civil right."},
-      {t:"The right to stand as a candidate in elections", b:1, why:"It is about taking part in governing: a political right."},
-      {t:"Free primary education", b:2, why:"It is about a basic service the state provides: a social right."},
-      {t:"Freedom from torture", b:0, why:"It protects the body and dignity of the person: a civil right."},
-      {t:"The right to form a political party", b:1, why:"Parties are how people compete for power: a political right."},
-      {t:"Support for people who can’t work because of illness", b:2, why:"This is social security: a social right."},
-      {t:"The right to a fair trial", b:0, why:"It protects the person against the state’s power to punish: a civil right."}
+      {t:"Freedom to practice a religion", b:0, why:"Freedom of religion protects a person’s beliefs from interference by the state, so it’s a civil right."},
+      {t:"The right to stand as a candidate in elections", b:1, why:"People who stand for election want to take part in governing, so this is a political right."},
+      {t:"Free primary education", b:2, why:"Free primary school is a basic service that the state provides, so it’s a social right."},
+      {t:"Freedom from torture", b:0, why:"The ban on torture protects a person’s body and dignity, so it’s a civil right."},
+      {t:"The right to form a political party", b:1, why:"People form parties to compete for political power, so this is a political right."},
+      {t:"Support for people who can’t work because of illness", b:2, why:"Support during an illness is a form of social security, so it’s a social right."},
+      {t:"The right to a fair trial", b:0, why:"A fair trial protects a person against the state’s power to punish, so it’s a civil right."}
     ]},
     {id:"e2u20-l2-x2", after:2, type:"mcq", q:"In the textbook sense, which situation is about **civil rights** rather than civil liberties?", options:[
-      {t:"A landlord refuses to rent an apartment to Kwame because of his ethnicity.", ok:true, why:"Right. The issue is unequal treatment because of who he is. Civil rights laws ask the state to prevent this kind of discrimination."},
-      {t:"The government bans a newspaper for criticizing the minister.", why:"This is about the state interfering with speech, which is a civil liberty."},
-      {t:"Police search Mei’s house without a warrant.", why:"This protects private life from the state. So it is a civil liberty."},
-      {t:"A law forbids people from changing their religion.", why:"Freedom of religion limits what the state may do to belief, so this is a civil liberty."}
+      {t:"A landlord refuses to rent an apartment to Kwame because of his ethnicity.", ok:true, why:"Kwame is treated unequally because of who he is. Civil rights laws ask the state to prevent this kind of discrimination."},
+      {t:"The government bans a newspaper for criticizing the minister.", why:"Here the state itself interferes with free speech, and freedom from that kind of interference is a civil liberty."},
+      {t:"Police search Mei’s house without a warrant.", why:"Mei’s private life should be protected from the state. That protection is a civil liberty."},
+      {t:"A law forbids people from changing their religion.", why:"Freedom of religion limits what the state may do about people’s beliefs, so it’s a civil liberty."}
     ]},
     {id:"e2u20-l2-x3", after:3, type:"match", q:"Match each state action to the layer of duty it shows (right to health).", pairs:[
-      ["Respect","The state doesn’t close a community clinic to punish a town that voted against it","Respecting means the state itself doesn’t interfere."],
-      ["Protect","The state inspects private factories so they don’t poison drinking water","Protecting means stopping others from harming the right."],
-      ["Fulfill","The state pays for vaccines in areas without health services","Fulfilling means providing what people can’t get alone."]
+      ["Respect","The state doesn’t close a community clinic to punish a town that voted against it","The duty to respect a right means that the state itself doesn’t interfere with it. Here, it leaves the clinic open."],
+      ["Protect","The state inspects private factories so they don’t poison drinking water","The duty to protect means that the state stops others from harming the right. Here, the others are private factories."],
+      ["Fulfill","The state pays for vaccines in areas without health services","The duty to fulfill means that the state provides what people can’t get on their own, such as vaccines in these areas."]
     ]},
     {id:"e2u20-l2-x4", after:3, type:"mcq", q:"Tomás says: “Freedom of speech is a negative right, so it costs the state nothing.” What is the best reply?", options:[
-      {t:"Protecting speech needs courts and police who protect speakers, and these cost money.", ok:true, why:"Correct. This is the argument of Holmes and Sunstein: even rights that ask the state to hold back need public institutions to work."},
-      {t:"He is right: negative rights never need any state action.", why:"The state must also protect speakers from others and provide courts to hear claims. That takes action and money."},
-      {t:"Freedom of speech is actually a social right.", why:"It is a civil right. The point is about cost and duties, not about which family it belongs to."},
-      {t:"Only social rights are protected by courts, so protecting free speech costs the state nothing at all.", why:"Courts protect civil rights in many countries; that protection is one of the costs."}
+      {t:"Protecting speech needs courts and police who protect speakers, and these cost money.", ok:true, why:"Holmes and Sunstein make this argument: even when a right asks the state to hold back, it needs public institutions to work."},
+      {t:"He is right: negative rights never need any state action.", why:"The state must also protect speakers from other people and provide courts to hear their claims. That takes action and money."},
+      {t:"Freedom of speech is actually a social right.", why:"Freedom of speech is a civil right. Tomás’s mistake is about what the right costs and which duties it brings, and its family doesn’t change that."},
+      {t:"Only social rights are protected by courts, so protecting free speech costs the state nothing at all.", why:"Courts protect civil rights in many countries, and those courts are one of the costs."}
     ]},
     {id:"e2u20-l2-x5", after:4, type:"sort", q:"In international human rights law, is each right **absolute**? Or is it **qualified**, so that the law may limit it?", buckets:["Absolute","Qualified"], items:[
-      {t:"Freedom from torture", b:0, why:"The ban on torture has no exceptions, even in war or emergency."},
-      {t:"Freedom of expression", b:1, why:"It can be limited by law to protect others’ rights, security or public order, within strict tests."},
+      {t:"Freedom from torture", b:0, why:"The ban on torture has no exceptions, even during a war or an emergency."},
+      {t:"Freedom of expression", b:1, why:"The law may limit expression to protect other people’s rights, security or public order, but the limits must pass strict tests."},
       {t:"Freedom of movement", b:1, why:"States may limit movement, for example when a disease is spreading. The limit must be lawful and needed."},
-      {t:"Freedom from slavery", b:0, why:"Slavery is banned absolutely."},
-      {t:"Freedom of peaceful assembly", b:1, why:"Assemblies can be regulated, for example to keep roads safe, as long as the limits are lawful and necessary."}
+      {t:"Freedom from slavery", b:0, why:"International law bans slavery with no exceptions."},
+      {t:"Freedom of peaceful assembly", b:1, why:"States can regulate assemblies, for example to keep roads safe, as long as the limits are lawful and necessary."}
     ]},
     {id:"e2u20-l2-x6", after:4, type:"explain", q:"Why do many scholars say the split between “negative” and “positive” rights is too simple? Use one right as an example.", size:"3–4 sentences", model:"The split suggests that some rights only need the state to hold back, while others need it to provide things. In fact almost every right needs both. Take the right to a fair trial: the state must not interfere with judges, but it must also pay for courts, judges and interpreters. That is why the UN describes duties to respect, protect and fulfill for every right.", points:["States the simple version of the split", "Says most rights need both holding back and action", "Gives a specific right as an example", "Mentions respect, protect and fulfill, or the cost of rights"]}
    ],
@@ -386,37 +386,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l3-x1", after:1, type:"order", q:"Put these rights documents in order, from oldest to newest.", items:[
-      {t:"Magna Carta, England", why:"1215: it limited the king’s power to jail and punish free men."},
-      {t:"English Bill of Rights", why:"1689: it limited the monarch and banned cruel and unusual punishments."},
-      {t:"Declaration of the Rights of Man and of the Citizen, France", why:"1789: it declared people born free and equal in rights."},
-      {t:"US Bill of Rights", why:"1791: ten amendments added to the US Constitution."},
-      {t:"Universal Declaration of Human Rights", why:"1948: adopted by the UN General Assembly, a model for later constitutions."},
-      {t:"South Africa’s constitution with its Bill of Rights", why:"1996: a newer constitution that includes social rights."}
+      {t:"Magna Carta, England", why:"Magna Carta is from 1215. It limited the king’s power to jail and punish free men."},
+      {t:"English Bill of Rights", why:"The English Bill of Rights is from 1689. It limited the monarch and banned cruel and unusual punishments."},
+      {t:"Declaration of the Rights of Man and of the Citizen, France", why:"The French declaration is from 1789. It says that people are born free and equal in rights."},
+      {t:"US Bill of Rights", why:"The US Bill of Rights was added to the Constitution in 1791. It’s made up of ten amendments."},
+      {t:"Universal Declaration of Human Rights", why:"The UN General Assembly adopted this declaration in 1948, and it became a model for later constitutions."},
+      {t:"South Africa’s constitution with its Bill of Rights", why:"South Africa’s constitution is from 1996. It’s the newest one here, and it includes social rights."}
     ]},
     {id:"e2u20-l3-x2", after:2, type:"mcq", q:"A constitution says: “The State shall strive to provide clean water to all. These principles shall guide legislation but shall not be enforced by any court.” What kind of provision is this?", options:[
-      {t:"A directive principle", ok:true, why:"Right. It sets a goal for law-making but says courts can’t enforce it directly, like Part IV of India’s constitution."},
-      {t:"An enforceable social right", why:"An enforceable right lets people go to court. This text says the opposite."},
-      {t:"A limitation clause", why:"A limitation clause says when rights may be limited. This text sets a goal."},
-      {t:"A statutory bill of rights", why:"A statutory bill of rights is an ordinary law listing rights. This is a single clause in a constitution."}
+      {t:"A directive principle", ok:true, why:"The text sets a goal for lawmakers but says that courts can’t enforce it directly. Part IV of India’s constitution works the same way."},
+      {t:"An enforceable social right", why:"If a right is enforceable, people can go to court to claim it. This text says that no court may enforce it."},
+      {t:"A limitation clause", why:"A limitation clause says when rights may be limited. This text sets a goal for the state."},
+      {t:"A statutory bill of rights", why:"A statutory bill of rights is an ordinary law that lists rights. This text is a single clause in a constitution."}
     ]},
     {id:"e2u20-l3-x3", after:3, type:"sort", q:"Is each bill of rights **entrenched** in a constitution or **statutory** (an ordinary law)?", buckets:["Entrenched","Statutory"], items:[
-      {t:"Germany’s Basic Law, Articles 1–19", b:0, why:"They are part of the constitution, and Article 79(3) even forbids changing the dignity principle."},
-      {t:"New Zealand’s Bill of Rights Act 1990", b:1, why:"It is an act of parliament that can be changed by the normal procedure."},
-      {t:"The United Kingdom’s Human Rights Act 1998", b:1, why:"It is an ordinary act of parliament that brings Convention rights into UK law."},
-      {t:"Chapter 2 of South Africa’s constitution", b:0, why:"It is part of the constitution and needs a special majority to amend."},
-      {t:"Kenya’s Bill of Rights in its 2010 constitution", b:0, why:"It is Chapter Four of the constitution."}
+      {t:"Germany’s Basic Law, Articles 1–19", b:0, why:"These articles are part of the constitution, and Article 79(3) even forbids changing the principle of dignity."},
+      {t:"New Zealand’s Bill of Rights Act 1990", b:1, why:"The Bill of Rights Act is an act of parliament, so parliament can change it by the normal procedure."},
+      {t:"The United Kingdom’s Human Rights Act 1998", b:1, why:"The Human Rights Act is an ordinary act of parliament. It brings the Convention rights into UK law."},
+      {t:"Chapter 2 of South Africa’s constitution", b:0, why:"Chapter 2 is part of the constitution, and changing it takes a special majority."},
+      {t:"Kenya’s Bill of Rights in its 2010 constitution", b:0, why:"Kenya’s Bill of Rights is Chapter Four of the constitution itself."}
     ]},
     {id:"e2u20-l3-x4", after:4, type:"order", q:"Put the steps of a proportionality test in the usual order.", items:[
-      {t:"Does the limit pursue a legitimate aim?", why:"First, the goal itself must be important and allowed."},
-      {t:"Is the limit suitable for reaching that aim?", why:"Second, the limit must actually help reach the goal."},
-      {t:"Is the limit necessary, or is there a less harmful way?", why:"Third, the court looks for less restrictive options."},
-      {t:"Is the benefit worth the harm to the right?", why:"Last, the court weighs the gain against the cost to the right."}
+      {t:"Does the limit pursue a legitimate aim?", why:"The court looks at the goal first, because it must be important and allowed."},
+      {t:"Is the limit suitable for reaching that aim?", why:"The second question is whether the limit really helps to reach the goal."},
+      {t:"Is the limit necessary, or is there a less harmful way?", why:"In the third step, the court looks for other options that would restrict the right less."},
+      {t:"Is the benefit worth the harm to the right?", why:"At the end, the court weighs what the limit gains against what it costs the right."}
     ]},
     {id:"e2u20-l3-x5", after:4, type:"mcq", q:"A law bans all street music in a city center to reduce noise at night. A court finds that a ban only after 10 p.m. would reduce night noise just as well. At which proportionality step does the full ban fail?", options:[
-      {t:"Legitimate aim", why:"Reducing night noise is a legitimate aim. The problem is the size of the ban."},
-      {t:"Necessity", ok:true, why:"Correct. A less harmful measure (a night-only ban) reaches the same aim, so the full ban is not necessary."},
-      {t:"Suitability", why:"The full ban does reduce night noise, so it is suitable. It just goes further than needed."},
-      {t:"It doesn’t fail, because noise affects many people", why:"Many people being affected supports the aim, but the ban still goes beyond what is needed."}
+      {t:"Legitimate aim", why:"Reducing noise at night is a legitimate aim. The problem is that the ban covers so much."},
+      {t:"Necessity", ok:true, why:"A ban that applies only at night would do less harm and still reach the same aim, so the full ban isn’t necessary."},
+      {t:"Suitability", why:"The full ban does reduce noise at night, so it’s suitable. It just goes further than it needs to."},
+      {t:"It doesn’t fail, because noise affects many people", why:"When noise affects many people, that’s a good reason for the aim. The ban still goes further than it needs to."}
     ]},
     {id:"e2u20-l3-x6", after:5, type:"explain", q:"Give one argument for and one argument against letting courts enforce a bill of rights against parliament. Present both fairly.", size:"3–4 sentences", model:"Supporters argue that courts can protect minorities and unpopular people whose rights a majority in parliament might ignore. They also note that judges must give public reasons. Critics, such as Jeremy Waldron, argue that broad rights involve deep moral choices that elected bodies, not unelected judges, should make. Both sides want rights protected; they disagree about who should have the final word.", points:["Gives an argument for, such as protecting minorities", "Gives an argument against, such as unelected judges deciding moral questions", "Presents both without taking a side", "Notes the disagreement is about who decides, not whether rights matter"]}
    ],
@@ -513,40 +513,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l4-x1", after:0, type:"sort", q:"Is each case a **criminal** case or a **civil** case?", buckets:["Criminal","Civil"], items:[
-      {t:"The state prosecutes a driver for causing a death by dangerous driving.", b:0, why:"The state accuses a person of a crime and seeks a penalty."},
-      {t:"A tenant sues a landlord for not returning a deposit.", b:1, why:"A private dispute about money between two parties."},
-      {t:"A company claims damages from a supplier who delivered late.", b:1, why:"A contract dispute between businesses."},
-      {t:"A prosecutor charges an official with taking bribes.", b:0, why:"Bribery is a crime, and the state brings the case."},
-      {t:"Two siblings disagree about how to divide an inheritance.", b:1, why:"A family and property dispute between private people."}
+      {t:"The state prosecutes a driver for causing a death by dangerous driving.", b:0, why:"The state says that the driver committed a crime, and it wants a penalty."},
+      {t:"A tenant sues a landlord for not returning a deposit.", b:1, why:"The tenant and the landlord are two private parties with a dispute about money."},
+      {t:"A company claims damages from a supplier who delivered late.", b:1, why:"Two businesses disagree about a contract, and one of them wants the other to pay damages."},
+      {t:"A prosecutor charges an official with taking bribes.", b:0, why:"Taking bribes is a crime, and a prosecutor brings the case for the state."},
+      {t:"Two siblings disagree about how to divide an inheritance.", b:1, why:"The siblings are private people with a dispute about family and property."}
     ]},
     {id:"e2u20-l4-x2", after:1, type:"order", q:"Fatima loses a case about her pension in the first-instance court. She thinks the judge misread the law. Put the steps her case could take in order.", items:[
-      {t:"The first-instance court hears evidence and decides.", why:"Every case starts at the first level, where facts are found."},
-      {t:"Fatima appeals to an appeal court.", why:"A party who thinks the law was misapplied can usually appeal."},
-      {t:"The appeal court checks the lower court’s reading of the law.", why:"Appeal courts mainly look for mistakes, especially about the law."},
-      {t:"If allowed, a final appeal goes to the highest court.", why:"The highest court gives the final answer, often only on important questions."}
+      {t:"The first-instance court hears evidence and decides.", why:"Every case starts at the first level, where the court finds out the facts."},
+      {t:"Fatima appeals to an appeal court.", why:"If one side thinks the law was applied wrongly, it can usually appeal."},
+      {t:"The appeal court checks the lower court’s reading of the law.", why:"Appeal courts mainly look for mistakes, especially mistakes about the law."},
+      {t:"If allowed, a final appeal goes to the highest court.", why:"The highest court gives the final answer. It often takes only cases that raise important questions."}
     ]},
     {id:"e2u20-l4-x3", after:2, type:"mcq", q:"A judge in a land case owns a large plot next to the disputed land. What should usually happen?", options:[
-      {t:"The judge should step aside (recusal), because of a personal interest in the outcome.", ok:true, why:"Right. Impartiality requires that judges have no personal stake. Stepping aside protects trust in the decision."},
-      {t:"The judge should hear the case, since independence means no one can question a judge’s choices.", why:"Independence protects judges from outside pressure. It doesn’t allow them to judge cases in which they have a stake."},
-      {t:"The government should choose a new judge for this case.", why:"Letting the government pick a judge for one case threatens independence. Courts usually reassign by their own rules."},
-      {t:"The case should be canceled.", why:"The case still needs a decision. Only the judge needs to change."}
+      {t:"The judge should step aside (recusal), because of a personal interest in the outcome.", ok:true, why:"A judge must be impartial, so they can’t have a personal stake in the case. People can trust the decision more if this judge steps aside."},
+      {t:"The judge should hear the case, since independence means no one can question a judge’s choices.", why:"Independence protects judges from outside pressure. It doesn’t allow them to decide cases in which they have a stake."},
+      {t:"The government should choose a new judge for this case.", why:"If the government picks a judge for one case, that threatens the court’s independence. Courts usually have their own rules for giving a case to another judge."},
+      {t:"The case should be canceled.", why:"The people in the case still need a decision. Only the judge has to change."}
     ]},
     {id:"e2u20-l4-x4", after:3, type:"match", q:"Match each method of choosing judges to an example from this lesson.", pairs:[
-      ["Political appointment with confirmation","US federal judges: nominated by the president, confirmed by the Senate","The executive picks and the legislature approves."],
-      ["Election by legislature with a supermajority","Germany’s Federal Constitutional Court","Two-thirds majorities in both chambers force parties to agree."],
-      ["Judicial council or commission","South Africa’s Judicial Service Commission","An independent body selects or proposes candidates."],
-      ["Popular election","Judges in many US states","Voters choose judges directly."]
+      ["Political appointment with confirmation","US federal judges: nominated by the president, confirmed by the Senate","The president picks a judge, and then the Senate has to approve the choice."],
+      ["Election by legislature with a supermajority","Germany’s Federal Constitutional Court","A judge needs a two-thirds majority in both chambers, so the parties have to agree with each other."],
+      ["Judicial council or commission","South Africa’s Judicial Service Commission","The commission is an independent body that selects or proposes candidates."],
+      ["Popular election","Judges in many US states","In a popular election, the voters choose the judges directly."]
     ]},
     {id:"e2u20-l4-x5", after:4, type:"spot", q:"A news report describes a government’s plan for the courts. Tap the parts that would most threaten judicial independence.", ask:"threatens independence", parts:[
-      {t:"The plan lowers judges’ retirement age from 70 to 62, starting next month.", flag:true, why:"This would force many sitting judges out at once, a known way to remove judges without impeaching them."},
+      {t:"The plan lowers judges’ retirement age from 70 to 62, starting next month.", flag:true, why:"Many judges would have to leave at once. Lowering the retirement age is a known way to remove judges without impeaching them."},
       " ",
-      {t:"It adds 20 new judges to the busiest trial courts to cut waiting times.", flag:false, why:"More trial judges for heavy caseloads, chosen through the normal process, is not by itself a threat."},
+      {t:"It adds 20 new judges to the busiest trial courts to cut waiting times.", flag:false, why:"Busy trial courts need more judges. If they’re chosen through the normal process, the new posts aren’t a threat by themselves."},
       " ",
-      {t:"It lets the justice minister choose which judge hears each corruption case.", flag:true, why:"Choosing judges for specific cases lets the government steer outcomes."},
+      {t:"It lets the justice minister choose which judge hears each corruption case.", flag:true, why:"A minister who picks the judge for a specific case can steer the outcome."},
       " ",
-      {t:"It requires every judgment to include written reasons.", flag:false, why:"Written reasons support accountability without pressuring judges."},
+      {t:"It requires every judgment to include written reasons.", flag:false, why:"Written reasons make judges more accountable, and they don’t put pressure on them."},
       " ",
-      {t:"It allows judges’ salaries to be cut if their rulings “harm the economy”.", flag:true, why:"Cutting pay because of rulings punishes judges for their decisions."}
+      {t:"It allows judges’ salaries to be cut if their rulings “harm the economy”.", flag:true, why:"Judges would be punished for their decisions if a ruling could cost them part of their pay."}
     ]},
     {id:"e2u20-l4-x6", after:4, type:"explain", q:"Explain why judges can be both independent and accountable. Give one example of each.", size:"3–4 sentences", model:"Independence means judges can’t be punished for what they decide, so they can rule against powerful people. Accountability means judges must answer for how they decide. For example, security of tenure and protected pay give independence. Written reasons, public hearings and appeals give accountability. Both together aim at fair decisions that people can trust and check.", points:["Defines independence as freedom from pressure over decisions", "Defines accountability as answering for how decisions are made", "Gives an example of an independence safeguard", "Gives an example of an accountability tool"]}
    ],
@@ -641,33 +641,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l5-x1", after:0, type:"sort", q:"Is each case about **review of a government action** or **review of a law** against the constitution?", buckets:["Government action","A law"], items:[
-      {t:"A court checks whether a tax office followed the right procedure before fining a shop.", b:0, why:"The court checks an official’s action against the law."},
-      {t:"A court decides whether a new election law conflicts with the constitution’s right to vote.", b:1, why:"The court tests a law passed by the legislature against the constitution."},
-      {t:"A court reviews a minister’s decision to close a hospital without consultation.", b:0, why:"This is about a minister’s decision and the procedure followed."},
-      {t:"A top court checks whether a law on surveillance breaks the right to privacy.", b:1, why:"A statute is tested against a constitutional right."}
+      {t:"A court checks whether a tax office followed the right procedure before fining a shop.", b:0, why:"The court checks whether the tax office, a government body, followed the law."},
+      {t:"A court decides whether a new election law conflicts with the constitution’s right to vote.", b:1, why:"The legislature passed the election law, and the court tests it against the constitution."},
+      {t:"A court reviews a minister’s decision to close a hospital without consultation.", b:0, why:"The court looks at one decision by a minister and at the procedure the minister followed."},
+      {t:"A top court checks whether a law on surveillance breaks the right to privacy.", b:1, why:"The surveillance law is a statute, and the court tests it against a constitutional right."}
     ]},
     {id:"e2u20-l5-x2", after:1, type:"mcq", q:"In a country with the **centralized** model, an ordinary judge thinks a law is unconstitutional. What does the judge usually do?", options:[
-      {t:"Refers the question to the constitutional court", ok:true, why:"Right. In the centralized model only the constitutional court can set laws aside; ordinary courts send their doubts to it."},
-      {t:"Refuses to apply the law and decides the case alone", why:"That describes the decentralized (US) model."},
-      {t:"Asks the government whether the law is valid", why:"The government is not the judge of constitutionality. That would break the separation of powers."},
-      {t:"Ignores the doubt and applies the law", why:"Judges in this model have a route for their doubts: they refer the question."}
+      {t:"Refers the question to the constitutional court", ok:true, why:"In the centralized model, only the constitutional court can set a law aside. Ordinary courts send their doubts to it."},
+      {t:"Refuses to apply the law and decides the case alone", why:"In the decentralized (US) model, a judge could do this. The question asks about the centralized model."},
+      {t:"Asks the government whether the law is valid", why:"The government doesn’t decide whether laws are constitutional. If it did, that would break the separation of powers."},
+      {t:"Ignores the doubt and applies the law", why:"Judges don’t have to ignore their doubts in this model. They can refer the question."}
     ]},
     {id:"e2u20-l5-x3", after:3, type:"match", q:"Match each country to its design of judicial review.", pairs:[
-      ["United States","Any court may refuse to apply an unconstitutional law (decentralized, strong)","This dates from Marbury v. Madison (1803)."],
-      ["Germany","A separate constitutional court with strong powers (centralized)","The Federal Constitutional Court began work in 1951."],
-      ["United Kingdom","Courts may declare a law incompatible, but it stays in force","Section 4 of the Human Rights Act 1998 (weak form)."],
-      ["Canada","Courts strike laws down, but legislatures can override some rights for five years","Section 33, the notwithstanding clause."]
+      ["United States","Any court may refuse to apply an unconstitutional law (decentralized, strong)","US courts have had this power since Marbury v. Madison (1803)."],
+      ["Germany","A separate constitutional court with strong powers (centralized)","Germany’s separate court is the Federal Constitutional Court. It began work in 1951."],
+      ["United Kingdom","Courts may declare a law incompatible, but it stays in force","Section 4 of the Human Rights Act 1998 gives courts this power. It’s a weak form of review, because the law stays in force."],
+      ["Canada","Courts strike laws down, but legislatures can override some rights for five years","Section 33 of Canada’s Charter, called the notwithstanding clause, lets legislatures do this."]
     ]},
-    {id:"e2u20-l5-x4", after:3, type:"number", q:"A provincial legislature in Canada first uses the notwithstanding clause for a law in 2019. It re-enacts the declaration once, as soon as the first one ends. In which year does the second declaration end, unless it is passed again?", answer:2029, tol:0, unit:"(year)", why:"Each declaration lasts five years. First: 2019 + 5 = 2024. Re-enacted in 2024, it lasts until 2024 + 5 = **2029**.", wrongs:[
-      {v:2024, tol:0, why:"2024 is when the **first** declaration ends. The question asks about the second one."},
-      {v:2034, tol:0, why:"That adds three five-year periods. The law was re-enacted only once."},
-      {v:2025, tol:0, why:"The limit is five years, not six."}
+    {id:"e2u20-l5-x4", after:3, type:"number", q:"A provincial legislature in Canada first uses the notwithstanding clause for a law in 2019. It re-enacts the declaration once, as soon as the first one ends. In which year does the second declaration end, unless it is passed again?", answer:2029, tol:0, unit:"(year)", why:"Each declaration lasts five years. The first one ends in 2019 + 5 = 2024. It’s re-enacted in 2024, so the second one lasts until 2024 + 5 = **2029**.", wrongs:[
+      {v:2024, tol:0, why:"The **first** declaration ends in 2024. The question asks about the second one."},
+      {v:2034, tol:0, why:"You added three periods of five years. The declaration was re-enacted only once, so there are two periods."},
+      {v:2025, tol:0, why:"The limit is five years, and you counted six. Also, the question asks when the second declaration ends."}
     ], hint2:"Each declaration lasts five years from when it takes effect."},
     {id:"e2u20-l5-x5", after:4, type:"mcq", q:"Under the UK Human Rights Act, a court issues a declaration of incompatibility about a law. What happens to the law?", options:[
-      {t:"It stays in force until parliament decides to change it.", ok:true, why:"Correct. Section 4(6) says the declaration doesn’t affect the law’s validity or enforcement."},
-      {t:"It is void from the date of the declaration.", why:"That would be strong-form review. The UK uses a weak form."},
-      {t:"The European Court of Human Rights must approve it before it takes effect.", why:"The declaration is a UK court’s act; no approval from Strasbourg is needed."},
-      {t:"It is suspended for one year, then falls.", why:"Suspended invalidity exists in some strong-form systems, such as South Africa’s, not under the UK act."}
+      {t:"It stays in force until parliament decides to change it.", ok:true, why:"Section 4(6) says that the declaration doesn’t affect whether the law is valid or can be enforced."},
+      {t:"It is void from the date of the declaration.", why:"If a court could make the law void, the UK would have strong-form review. It uses a weak form."},
+      {t:"The European Court of Human Rights must approve it before it takes effect.", why:"A UK court makes the declaration itself and doesn’t need approval from Strasbourg."},
+      {t:"It is suspended for one year, then falls.", why:"Courts can suspend a ruling like this in some strong-form systems, such as South Africa’s. The UK act doesn’t work that way."}
     ]},
     {id:"e2u20-l5-x6", after:5, type:"explain", q:"Explain the “counter-majoritarian difficulty” and one reply to it.", size:"3–4 sentences", model:"Alexander Bickel named the counter-majoritarian difficulty. Judicial review lets judges who were not elected overrule laws that elected majorities passed. Critics say this takes deep questions away from voters. One reply is that the constitution itself is a democratic choice, so courts enforce limits the people set. John Hart Ely argued that courts should protect the conditions of democracy and minorities shut out of politics.", points:["Says unelected judges overrule elected majorities", "Names or describes Bickel’s point", "Gives one reply, such as that courts guard minorities and fair voting", "Stays neutral between the sides"]}
    ],
@@ -756,41 +756,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l6-x1", after:2, type:"sort", q:"Is each feature more typical of the **common law** or the **civil law** tradition?", buckets:["Common law","Civil law"], items:[
-      {t:"Precedent from higher courts binds lower courts.", b:0, why:"Binding precedent (stare decisis) is the hallmark of common law."},
+      {t:"Precedent from higher courts binds lower courts.", b:0, why:"Binding precedent (stare decisis) is the best-known feature of common law."},
       {t:"A long, organized code tries to cover a whole field of law.", b:1, why:"Codes such as the French Civil Code of 1804 are central to civil law."},
-      {t:"The judge leads the questioning of witnesses.", b:1, why:"Inquisitorial trials, led by the judge, are typical of civil law systems."},
-      {t:"Each side’s lawyer gathers evidence and questions the other side’s witnesses.", b:0, why:"This is the adversarial style typical of common law trials."},
-      {t:"It grew from Roman law collected under Justinian.", b:1, why:"Civil law traces its roots to Roman law."},
-      {t:"It spread with the British Empire.", b:0, why:"English common law was carried to many colonies."}
+      {t:"The judge leads the questioning of witnesses.", b:1, why:"When the judge leads the questioning, the trial is inquisitorial. Trials like this are typical of civil law systems."},
+      {t:"Each side’s lawyer gathers evidence and questions the other side’s witnesses.", b:0, why:"When each side’s lawyer builds its own case, the trial is adversarial. Trials like this are typical of common law."},
+      {t:"It grew from Roman law collected under Justinian.", b:1, why:"The civil law tradition has its roots in Roman law."},
+      {t:"It spread with the British Empire.", b:0, why:"The British brought English common law to many of their colonies."}
     ]},
     {id:"e2u20-l6-x2", after:1, type:"mcq", q:"In a common law country, a regional appeal court made a decision ten years ago. A lower court in the same region now has a similar case. What must the lower court usually do?", options:[
-      {t:"Follow the appeal court’s decision, because a higher court’s precedent binds it", ok:true, why:"Right. Under stare decisis, lower courts follow precedents of courts above them."},
-      {t:"Ignore it, because decisions older than about five years expire and lose their force", why:"Precedents don’t expire with time. Only the same or a higher court can overturn them."},
-      {t:"Overturn it if the judge disagrees", why:"A lower court can’t overturn a higher court’s precedent."},
-      {t:"Ask parliament which rule to apply", why:"Parliament can change the law by statute, but courts don’t ask it to decide cases."}
+      {t:"Follow the appeal court’s decision, because a higher court’s precedent binds it", ok:true, why:"Under stare decisis, lower courts have to follow the precedents of the courts above them."},
+      {t:"Ignore it, because decisions older than about five years expire and lose their force", why:"Precedents don’t expire after some years. Only the same court or a higher one can overturn them."},
+      {t:"Overturn it if the judge disagrees", why:"A lower court doesn’t have the power to overturn a higher court’s precedent."},
+      {t:"Ask parliament which rule to apply", why:"Parliament can change the law with a statute, but courts don’t ask it to decide their cases."}
     ]},
     {id:"e2u20-l6-x3", after:4, type:"match", q:"Match each country or place to the feature of its legal system.", pairs:[
-      ["Vanuatu","Its constitution says customary law continues to have effect, and custom is the basis of land ownership","Articles 95 and 74 of its constitution."],
-      ["Louisiana","A private law based on the civil law tradition, within a common law country","Its law reflects its French and Spanish past."],
-      ["Malaysia","Syariah courts for Muslims in family and religious matters, beside common law courts","An example of religious law within a mixed system."],
-      ["Turkey","Adopted a civil code based on the Swiss one in 1926","An example of the civil law tradition spreading."]
+      ["Vanuatu","Its constitution says customary law continues to have effect, and custom is the basis of land ownership","You can find both points in the constitution of Vanuatu, in Articles 95 and 74."],
+      ["Louisiana","A private law based on the civil law tradition, within a common law country","Louisiana’s law still reflects its French and Spanish past."],
+      ["Malaysia","Syariah courts for Muslims in family and religious matters, beside common law courts","Malaysia has a mixed system, and its Syariah courts apply religious law within it."],
+      ["Turkey","Adopted a civil code based on the Swiss one in 1926","Turkey took over a code from Switzerland, so it shows how the civil law tradition spread."]
     ]},
     {id:"e2u20-l6-x4", after:4, type:"mcq", q:"South Africa’s constitution says courts must apply customary law “subject to the Constitution”. What does that mean in practice?", options:[
-      {t:"A customary rule that conflicts with a constitutional right, such as equality, can be struck down", ok:true, why:"Correct. In 2004 the Constitutional Court struck down a customary inheritance rule that favored the eldest male heir and excluded women."},
-      {t:"Customary law has no legal force at all", why:"It does have force: courts must apply it when it is applicable."},
-      {t:"Customary law overrides the constitution in rural areas", why:"The constitution is supreme everywhere; customary law operates within it."},
-      {t:"Only chiefs can decide what the constitution means", why:"Courts interpret the constitution. Traditional leaders have roles under customary law."}
+      {t:"A customary rule that conflicts with a constitutional right, such as equality, can be struck down", ok:true, why:"In 2004, the Constitutional Court struck down a customary inheritance rule that favored the eldest male heir and excluded women."},
+      {t:"Customary law has no legal force at all", why:"Customary law does have force: courts must apply it when it’s applicable."},
+      {t:"Customary law overrides the constitution in rural areas", why:"The constitution is supreme everywhere in the country, and customary law has to stay within it."},
+      {t:"Only chiefs can decide what the constitution means", why:"Courts interpret the constitution. Traditional leaders have their own roles under customary law."}
     ]},
     {id:"e2u20-l6-x5", after:5, type:"spot", q:"A student writes this paragraph. Tap the claims that are **wrong** according to this lesson.", ask:"is wrong", parts:[
-      {t:"The civil law tradition grew from Roman law.", flag:false, why:"Correct: Roman law, collected under Justinian, is its root."},
+      {t:"The civil law tradition grew from Roman law.", flag:false, why:"The claim is right. The civil law tradition goes back to Roman law, which was collected under Justinian."},
       " ",
-      {t:"In common law countries, all law is made by judges and nothing is written down.", flag:true, why:"Wrong. Most common law today is in statutes; judges interpret them, and precedent shapes how they are read."},
+      {t:"In common law countries, all law is made by judges and nothing is written down.", flag:true, why:"The claim is wrong. Most common law today is in statutes. Judges interpret them, and precedent shapes how they’re read."},
       " ",
-      {t:"Many countries mix more than one tradition.", flag:false, why:"Correct: mixed systems are common, and legal pluralism is widespread."},
+      {t:"Many countries mix more than one tradition.", flag:false, why:"The claim is right. Mixed systems are common, and legal pluralism is widespread."},
       " ",
-      {t:"Civil law judges never pay attention to earlier court decisions.", flag:true, why:"Wrong. Decisions of top courts guide lower courts strongly in civil law systems, even if not formally binding."},
+      {t:"Civil law judges never pay attention to earlier court decisions.", flag:true, why:"The claim is wrong. In civil law systems, the decisions of top courts strongly guide lower courts, even if they aren’t formally binding."},
       " ",
-      {t:"Customary law often covers land and family matters.", flag:false, why:"Correct: these are common areas for customary law."}
+      {t:"Customary law often covers land and family matters.", flag:false, why:"The claim is right. Land and family matters are common areas for customary law."}
     ]},
     {id:"e2u20-l6-x6", after:5, type:"explain", q:"Explain what precedent is, and how its role differs between the common law and civil law traditions.", size:"3–4 sentences", model:"Precedent is an earlier court decision that is followed in later similar cases. In common law systems, precedent is binding: lower courts must follow the decisions of higher courts, and only the same or a higher court can overturn them. In civil law systems, judges apply written codes, and past decisions are guides rather than binding rules. In practice, though, top court decisions carry great weight in both traditions.", points:["Defines precedent", "Says it binds lower courts in common law (stare decisis)", "Says codes come first in civil law and decisions guide rather than bind", "Notes that top court decisions matter in practice in both"]}
    ],
@@ -879,40 +879,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l7-x1", after:0, type:"mcq", q:"A city official cancels Lucía’s street-stall license without telling her why and without letting her respond. Which principle of fairness does this most clearly break?", options:[
-      {t:"Hear the other side (audi alteram partem)", ok:true, why:"Right. Lucía had no chance to answer before the decision. Due process applies to official decisions, not only trials."},
-      {t:"No one may be tried twice for the same offense", why:"That rule is about criminal trials after a final judgment. Here the problem is no hearing at all."},
-      {t:"The right to a jury", why:"Licensing decisions don’t involve juries. The issue is the chance to respond."},
-      {t:"Nothing, because due process applies only to criminal trials", why:"Due process also covers decisions by officials that affect people’s livelihood."}
+      {t:"Hear the other side (audi alteram partem)", ok:true, why:"Lucía had no chance to answer before the official decided. Due process applies to official decisions too, and not only to trials."},
+      {t:"No one may be tried twice for the same offense", why:"The rule about being tried twice is for criminal trials after a final judgment. Lucía had no hearing at all."},
+      {t:"The right to a jury", why:"Juries don’t decide about licenses. Lucía’s problem is that she had no chance to respond."},
+      {t:"Nothing, because due process applies only to criminal trials", why:"Due process also covers decisions by officials that affect how people earn a living."}
     ]},
     {id:"e2u20-l7-x2", after:2, type:"order", q:"Put the stages of a criminal case in order, as in the diagram.", items:[
-      {t:"Arrest: the person must be told the reasons.", why:"The case begins when the state takes a person into custody."},
-      {t:"Detention: the person must be brought promptly before a judge.", why:"A judge checks the detention soon after arrest."},
-      {t:"Charge: the person is told the charge in a language they understand.", why:"The formal accusation follows, so the defense can prepare."},
-      {t:"Trial: the person is presumed innocent before an independent court.", why:"The prosecution must prove guilt at a fair, public hearing."},
-      {t:"Appeal: a higher court can review a conviction.", why:"After a conviction, Article 14 gives a right to appeal."}
+      {t:"Arrest: the person must be told the reasons.", why:"A criminal case begins when the state takes a person into custody."},
+      {t:"Detention: the person must be brought promptly before a judge.", why:"Soon after the arrest, a judge checks whether the person may be held."},
+      {t:"Charge: the person is told the charge in a language they understand.", why:"Next comes the formal accusation, so that the defense can prepare."},
+      {t:"Trial: the person is presumed innocent before an independent court.", why:"At the trial, the prosecution must prove guilt in a fair, public hearing."},
+      {t:"Appeal: a higher court can review a conviction.", why:"A person who was convicted has a right to appeal under Article 14."}
     ]},
     {id:"e2u20-l7-x3", after:2, type:"match", q:"Match each situation to the right that protects the person.", pairs:[
-      ["Mateus doesn’t speak the court’s language.","A free interpreter","Article 14(3) of the ICCPR."],
-      ["Amara has been held for weeks and wants a judge to check whether it is lawful.","Habeas corpus","A court decides whether the detention is lawful."],
-      ["The prosecutor says Kofi must prove he didn’t steal.","Presumption of innocence","The prosecution must prove guilt."],
-      ["Police pressure Hana to sign a confession.","No compelled self-incrimination","No one may be forced to testify against themselves or confess."]
+      ["Mateus doesn’t speak the court’s language.","A free interpreter","Article 14(3) of the ICCPR gives Mateus the right to a free interpreter."],
+      ["Amara has been held for weeks and wants a judge to check whether it is lawful.","Habeas corpus","With habeas corpus, Amara can ask a court to decide whether her detention is lawful."],
+      ["The prosecutor says Kofi must prove he didn’t steal.","Presumption of innocence","Kofi doesn’t have to prove anything. The prosecution must prove that he’s guilty."],
+      ["Police pressure Hana to sign a confession.","No compelled self-incrimination","Nobody may be forced to confess or to testify against themselves."]
     ]},
     {id:"e2u20-l7-x4", after:4, type:"spot", q:"Read this imaginary news report. Tap the parts that show a breach of fair trial or detention rights.", ask:"is a breach", parts:[
-      {t:"The accused was arrested on Monday and told he was suspected of fraud.", flag:false, why:"He was told the reasons, as Article 9 requires."},
+      {t:"The accused was arrested on Monday and told he was suspected of fraud.", flag:false, why:"The police told him the reasons for his arrest, as Article 9 requires."},
       " ",
-      {t:"He then waited three years in jail for his trial to start.", flag:true, why:"Years of pretrial detention without trial breaks the right to trial within a reasonable time."},
+      {t:"He then waited three years in jail for his trial to start.", flag:true, why:"He spent years in jail without a trial. Everyone has the right to a trial within a reasonable time."},
       " ",
-      {t:"His lawyer was allowed to see the evidence before the trial.", flag:false, why:"Access to the evidence supports adequate time and facilities to prepare."},
+      {t:"His lawyer was allowed to see the evidence before the trial.", flag:false, why:"His lawyer could see the evidence, so the defense had a better chance to prepare. The accused must get enough time and facilities for that."},
       " ",
-      {t:"The judge refused to let the defense question the main prosecution witness.", flag:true, why:"The defense has a right to examine the witnesses against the accused."},
+      {t:"The judge refused to let the defense question the main prosecution witness.", flag:true, why:"The defense has the right to question the witnesses against the accused."},
       " ",
-      {t:"The trial was held in public, and journalists attended.", flag:false, why:"A public hearing is one of the guarantees in Article 14."}
+      {t:"The trial was held in public, and journalists attended.", flag:false, why:"Article 14 guarantees a public hearing, and this trial was public."}
     ]},
     {id:"e2u20-l7-x5", after:3, type:"sort", q:"Which model of deciding criminal cases does each description fit?", buckets:["Jury","Mixed panel","Professional judges only"], items:[
-      {t:"Twelve citizens decide guilt; the judge explains the law to them.", b:0, why:"Citizens decide the facts while a judge runs the trial: a jury."},
-      {t:"Three professional judges and six citizens decide guilt and sentence together.", b:1, why:"Judges and lay citizens deciding together is a mixed panel."},
-      {t:"A trained judge hears the evidence and writes a reasoned judgment.", b:2, why:"Only professional judges decide."},
-      {t:"Two citizen lay judges sit beside one professional judge and each has a vote.", b:1, why:"This is how lay judges work in Germany, for example."}
+      {t:"Twelve citizens decide guilt; the judge explains the law to them.", b:0, why:"In a jury trial, citizens decide the facts while a judge runs the trial."},
+      {t:"Three professional judges and six citizens decide guilt and sentence together.", b:1, why:"Judges and citizens decide together here, so it’s a mixed panel."},
+      {t:"A trained judge hears the evidence and writes a reasoned judgment.", b:2, why:"The trained judge decides without any citizens taking part."},
+      {t:"Two citizen lay judges sit beside one professional judge and each has a vote.", b:1, why:"Citizens and a professional judge vote together. Lay judges work this way in Germany, for example."}
     ]},
     {id:"e2u20-l7-x6", after:5, type:"explain", q:"Someone says: “Fair trial rights only protect criminals.” Explain why most legal systems protect them anyway.", size:"3–4 sentences", model:"Fair trial rights apply before anyone knows whether the accused is guilty, so they protect innocent people from being wrongly punished. The presumption of innocence, the right to question witnesses and the right to a lawyer help courts find the truth. When the procedure is fair, a guilty verdict is also more reliable and more widely trusted. And anyone, including the speaker, could one day be wrongly accused.", points:["Says the rights apply before guilt is known", "Says they protect innocent people from wrongful conviction", "Says fair procedure makes verdicts more reliable or trusted", "Gives at least one specific right as an example"]}
    ],
@@ -1009,34 +1009,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l8-x1", after:0, type:"mcq", q:"A town gives the same small grant to every school, rich or poor. Which idea of equality does this follow most clearly?", options:[
-      {t:"Formal equality: everyone gets identical treatment", ok:true, why:"Right. The rule treats each school the same. A substantive view would ask whether poorer schools still lag behind."},
-      {t:"Substantive equality: it looks at real outcomes for each school", why:"Substantive equality looks at outcomes and might give more to schools with greater needs."},
-      {t:"Affirmative action", why:"Affirmative action gives extra help to disadvantaged groups. Here everyone gets the same."},
-      {t:"Indirect discrimination", why:"Nothing here shows a disadvantage to a protected group; it is simply equal treatment."}
+      {t:"Formal equality: everyone gets identical treatment", ok:true, why:"The town treats each school the same. A substantive view would ask whether the poorer schools still lag behind."},
+      {t:"Substantive equality: it looks at real outcomes for each school", why:"Substantive equality looks at outcomes, so it might give more to schools with greater needs."},
+      {t:"Affirmative action", why:"Affirmative action gives extra help to disadvantaged groups. In this town, every school gets the same."},
+      {t:"Indirect discrimination", why:"The question doesn’t mention a disadvantage for a protected group. Every school is treated equally."}
     ]},
     {id:"e2u20-l8-x2", after:2, type:"sort", q:"Is each situation **direct** or **indirect** discrimination (if not justified)?", buckets:["Direct","Indirect"], items:[
-      {t:"A restaurant refuses to serve customers of one nationality.", b:0, why:"The decision openly names a protected group."},
-      {t:"A company requires all staff to work Saturdays, which many members of one faith can’t do.", b:1, why:"The rule applies to everyone but hits one religious group hardest."},
-      {t:"A job ad says “men only” for a clerical post.", b:0, why:"The rule openly excludes people because of sex."},
-      {t:"A school requires fluent speech in the national language for a cleaning job.", b:1, why:"The rule looks neutral. But it hits people from other countries hardest, and the job doesn’t need it."},
-      {t:"A landlord refuses to rent to anyone over 60.", b:0, why:"The rule names an age group directly."}
+      {t:"A restaurant refuses to serve customers of one nationality.", b:0, why:"The restaurant openly turns people away because they belong to a protected group."},
+      {t:"A company requires all staff to work Saturdays, which many members of one faith can’t do.", b:1, why:"The rule applies to all staff, but it hits one religious group hardest."},
+      {t:"A job ad says “men only” for a clerical post.", b:0, why:"The ad openly excludes people because of their sex."},
+      {t:"A school requires fluent speech in the national language for a cleaning job.", b:1, why:"The rule looks neutral, but it hits people from other countries hardest, and a cleaner doesn’t need fluent speech for the job."},
+      {t:"A landlord refuses to rent to anyone over 60.", b:0, why:"The landlord’s rule names an age group directly."}
     ]},
-    {id:"e2u20-l8-x3", after:2, type:"number", q:"A fire service uses a running test. Of 160 women applicants, 48 pass. Of 240 men, 192 pass. What is the pass rate for women, as a percentage?", answer:30, tol:0.1, unit:"%", why:"48 ÷ 160 = 0.30 = **30%**. For men, 192 ÷ 240 = 80%. The gap shows unequal impact, so the service must show the test is a proportionate way to check a real job need.", wrongs:[
-      {v:80, tol:0.1, why:"80% is the men’s pass rate (192 ÷ 240)."},
-      {v:20, tol:0.1, why:"20% is 48 ÷ 240: you divided by the number of men instead of women."},
-      {v:48, tol:0.1, why:"48 is the number of women who passed, not a percentage. Divide by 160."}
+    {id:"e2u20-l8-x3", after:2, type:"number", q:"A fire service uses a running test. Of 160 women applicants, 48 pass. Of 240 men, 192 pass. What is the pass rate for women, as a percentage?", answer:30, tol:0.1, unit:"%", why:"48 ÷ 160 = 0.30 = **30%**. For men, it’s 192 ÷ 240 = 80%. The gap shows an unequal impact, so the service must show that the test is a proportionate way to check a real job need.", wrongs:[
+      {v:80, tol:0.1, why:"80% is the pass rate for men (192 ÷ 240). The question asks about women."},
+      {v:20, tol:0.1, why:"You divided 48 by 240, but 240 is the number of men. Use the number of women."},
+      {v:48, tol:0.1, why:"48 is the number of women who passed. To get a percentage, divide it by 160."}
     ], hint2:"Pass rate = number who passed ÷ number who applied × 100."},
     {id:"e2u20-l8-x4", after:3, type:"mcq", q:"Mei is deaf. Her employer runs all staff training as audio-only videos. She asks for captions. What does reasonable accommodation require?", options:[
-      {t:"Adding captions or a sign-language interpreter, unless that would be an undue burden", ok:true, why:"Correct. Removing the barrier is usually reasonable; captions are low-cost for most employers."},
-      {t:"Nothing, because the same videos are shown to everyone", why:"The same treatment for all keeps Mei out. Under the UN disability convention, refusing such a change is a kind of discrimination."},
-      {t:"Excusing Mei from all training", why:"This would exclude her rather than remove the barrier."},
-      {t:"Paying Mei less because she needs help", why:"This would be discrimination because of disability."}
+      {t:"Adding captions or a sign-language interpreter, unless that would be an undue burden", ok:true, why:"Employers usually have to remove a barrier like this if it’s reasonable. For most of them, captions don’t cost much."},
+      {t:"Nothing, because the same videos are shown to everyone", why:"If everyone gets the same videos, Mei is left out. Under the UN disability convention, refusing such a change is a kind of discrimination."},
+      {t:"Excusing Mei from all training", why:"Mei would miss the training completely, and the barrier would still be there."},
+      {t:"Paying Mei less because she needs help", why:"Lower pay because of a disability is discrimination."}
     ]},
     {id:"e2u20-l8-x5", after:4, type:"match", q:"Match each country to its approach to affirmative action described in this lesson.", pairs:[
-      ["India","Reserved places in public universities, government jobs and legislatures","Allowed by Article 15(4) and related articles."],
-      ["Brazil","A 2012 law reserving at least half of federal university places for public-school students","With shares for Black, mixed-race, Indigenous and low-income students."],
-      ["South Africa","Employment Equity Act requiring plans to improve representation","Passed in 1998, after apartheid."],
-      ["United States","A 2023 Supreme Court ruling against race-conscious university admissions","It concerned Harvard and the University of North Carolina."]
+      ["India","Reserved places in public universities, government jobs and legislatures","India’s constitution allows this in Article 15(4) and related articles."],
+      ["Brazil","A 2012 law reserving at least half of federal university places for public-school students","The law also sets shares for Black, mixed-race, Indigenous and low-income students."],
+      ["South Africa","Employment Equity Act requiring plans to improve representation","South Africa passed this act in 1998, after apartheid."],
+      ["United States","A 2023 Supreme Court ruling against race-conscious university admissions","The ruling was about admissions at Harvard and the University of North Carolina."]
     ]},
     {id:"e2u20-l8-x6", after:4, type:"explain", q:"Present one argument for and one argument against affirmative action, without taking a side.", size:"3–4 sentences", model:"Supporters say affirmative action fixes the effects of past and present unfair treatment. Equal rules alone leave those effects in place, they argue, and mixed groups help everyone. Critics say that judging people by their group is itself unfair. They add that the benefits may go mainly to better-off members of a group. The evidence differs by country and by how a program is designed.", points:["Gives an argument for", "Gives an argument against", "Attributes each view to supporters or critics", "Notes that evidence depends on the program or country"]}
    ],
@@ -1131,35 +1131,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l9-x1", after:1, type:"mcq", q:"Under Article 19 of the ICCPR, which part of the right has **no** exceptions?", options:[
-      {t:"The right to hold opinions without interference", ok:true, why:"Correct. Article 19(1) protects holding opinions with no exceptions. Limits apply only to expressing them."},
-      {t:"The right to publish any information", why:"Publishing is part of expression, which can be limited by law for listed aims."},
-      {t:"The right to say anything online", why:"Online expression has the same protection and the same possible limits as offline expression."},
-      {t:"The right to protest", why:"Assembly is a separate right in Article 21, and it can be limited."}
+      {t:"The right to hold opinions without interference", ok:true, why:"Article 19(1) protects holding opinions with no exceptions. Only the expression of opinions can be limited."},
+      {t:"The right to publish any information", why:"Publishing is a form of expression, and the law can limit expression for the listed aims."},
+      {t:"The right to say anything online", why:"What you say online has the same protection as what you say offline, and it can be limited in the same ways."},
+      {t:"The right to protest", why:"Protest falls under the right of assembly, which is a separate right in Article 21. It can be limited too."}
     ]},
     {id:"e2u20-l9-x2", after:1, type:"sort", q:"Under Article 19(3), could a state lawfully aim to protect each of these, if the limit is set by law and necessary?", buckets:["A listed aim","Not a listed aim"], items:[
-      {t:"Other people’s reputations", b:0, why:"“The rights or reputations of others” is listed."},
-      {t:"Public health", b:0, why:"Public health is listed."},
-      {t:"The governing party’s popularity", b:1, why:"Protecting a party from criticism is not a listed aim; criticism of government is central to free expression."},
-      {t:"National security", b:0, why:"National security is listed, though limits must still be necessary."},
-      {t:"A minister’s feelings", b:1, why:"Officials must accept more criticism, not less. Hurt feelings are not a listed aim."},
-      {t:"Public order", b:0, why:"Public order is listed."}
+      {t:"Other people’s reputations", b:0, why:"Article 19(3) lists “the rights or reputations of others”."},
+      {t:"Public health", b:0, why:"Article 19(3) names public health as an aim."},
+      {t:"The governing party’s popularity", b:1, why:"Article 19(3) doesn’t list protecting a party from criticism. Criticizing the government is central to free expression."},
+      {t:"National security", b:0, why:"Article 19(3) lists national security, but the limits must still be necessary."},
+      {t:"A minister’s feelings", b:1, why:"Officials must accept more criticism than other people, and hurt feelings aren’t a listed aim."},
+      {t:"Public order", b:0, why:"Public order is one of the aims in Article 19(3)."}
     ]},
-    {id:"e2u20-l9-x3", after:3, type:"number", q:"Pew found blasphemy laws in 79 of 198 countries and territories in 2019. What percentage is that? Round to the nearest whole number.", answer:40, tol:0.5, unit:"%", why:"79 ÷ 198 = 0.399 → **40%**, or about 4 in 10.", wrongs:[
-      {v:79, tol:0.5, why:"79 is the number of countries and territories, not the percentage. Divide by 198."},
-      {v:60, tol:0.5, why:"60% is the share **without** blasphemy laws (100 − 40)."},
-      {v:2.5, tol:0.5, why:"That is 198 ÷ 79. Divide the part (79) by the whole (198)."}
+    {id:"e2u20-l9-x3", after:3, type:"number", q:"Pew found blasphemy laws in 79 of 198 countries and territories in 2019. What percentage is that? Round to the nearest whole number.", answer:40, tol:0.5, unit:"%", why:"79 ÷ 198 = 0.399, which rounds to **40%**. That’s about 4 in 10.", wrongs:[
+      {v:79, tol:0.5, why:"79 is the number of countries and territories with these laws. To get the percentage, divide it by 198."},
+      {v:60, tol:0.5, why:"60% of the countries and territories **don’t** have blasphemy laws (100 − 40). The question asks about those that do."},
+      {v:2.5, tol:0.5, why:"You divided 198 by 79. Divide the part (79) by the whole (198)."}
     ], hint2:"Percentage = part ÷ whole × 100."},
     {id:"e2u20-l9-x4", after:3, type:"match", q:"Match each country to how its law draws the line, as described in this lesson.", pairs:[
-      ["United States","Calls to break the law are protected, unless aimed at and likely to cause law-breaking very soon","From *Brandenburg v. Ohio* (1969)."],
-      ["Germany","Incitement to hatred against groups and Holocaust denial are crimes","Section 130 of the Criminal Code."],
-      ["India","“Reasonable restrictions” for listed interests such as public order and defamation","Article 19(2) of the constitution."],
-      ["Kenya","The constitution says expression does not extend to hate speech or incitement to violence","Article 33(2) of the 2010 constitution."]
+      ["United States","Calls to break the law are protected, unless aimed at and likely to cause law-breaking very soon","The US rule comes from the case *Brandenburg v. Ohio* (1969)."],
+      ["Germany","Incitement to hatred against groups and Holocaust denial are crimes","Germany’s ban is in Section 130 of the Criminal Code."],
+      ["India","“Reasonable restrictions” for listed interests such as public order and defamation","India’s “reasonable restrictions” are in Article 19(2) of the constitution."],
+      ["Kenya","The constitution says expression does not extend to hate speech or incitement to violence","Kenya’s rule is in Article 33(2) of its 2010 constitution."]
     ]},
     {id:"e2u20-l9-x5", after:4, type:"mcq", q:"A famous singer with millions of followers posts a joke that many people find offensive about a religion. There is no call to action, and no unrest follows. Using the Rabat factors, what is the best judgment?", options:[
-      {t:"It is unlikely to reach the level of incitement: there is no intent to stir up violence and no likely harm", ok:true, why:"Right. The speaker is influential and the reach is wide, but intent and likelihood of harm point away from incitement. Offense alone is not incitement."},
-      {t:"It is incitement, because the speaker is famous", why:"Influence is one factor of six. Without intent or likely harm, it doesn’t reach the threshold."},
-      {t:"It is incitement, because many people were offended", why:"Offense is not the test. Article 20 is about incitement to discrimination, hostility or violence."},
-      {t:"The Rabat factors don’t apply to jokes", why:"The factors apply to any expression; here they point away from incitement."}
+      {t:"It is unlikely to reach the level of incitement: there is no intent to stir up violence and no likely harm", ok:true, why:"The singer is influential and reaches many people, but there’s no intent to cause harm, and harm isn’t likely. A post can offend people without being incitement."},
+      {t:"It is incitement, because the speaker is famous", why:"The speaker’s influence is only one of six factors. Without intent or likely harm, the joke doesn’t reach the threshold."},
+      {t:"It is incitement, because many people were offended", why:"The test doesn’t ask whether people were offended. Article 20 is about incitement to discrimination, hostility or violence."},
+      {t:"The Rabat factors don’t apply to jokes", why:"The factors apply to any kind of expression, including jokes. In this case, they point away from incitement."}
     ]},
     {id:"e2u20-l9-x6", after:4, type:"explain", q:"Two democracies treat hate speech very differently. Describe the two approaches and the main reason each side gives, without saying which is better.", size:"3–5 sentences", model:"The United States protects most hateful speech and punishes only incitement to imminent lawless action, true threats and similar cases. Supporters say that giving the government power to decide which ideas are hateful is risky, and that bad ideas are best answered by more speech. Germany makes incitement to hatred against groups and Holocaust denial crimes. Supporters link this to its history and to protecting human dignity. Each approach has critics: one is said to leave groups unprotected, the other to risk limiting debate.", points:["Describes a broad-protection approach (such as the US)", "Describes a stricter approach (such as Germany)", "Gives the main reason supporters of each give", "Doesn’t rank them"]}
    ],
@@ -1254,41 +1254,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l10-x1", after:0, type:"sort", q:"Which area of privacy does each situation mainly involve?", buckets:["Body","Home and family","Communications","Information"], items:[
-      {t:"Police search a person’s pockets at a checkpoint.", b:0, why:"A search of a person concerns bodily privacy."},
-      {t:"Officers enter an apartment without a warrant.", b:1, why:"Entering a home concerns the privacy of the home."},
-      {t:"An agency reads a person’s emails.", b:2, why:"Emails are correspondence."},
-      {t:"A company sells customers’ location history.", b:3, why:"Location data is personal information."},
-      {t:"A hospital shares a patient’s test results with an employer.", b:3, why:"Health records are personal information."}
+      {t:"Police search a person’s pockets at a checkpoint.", b:0, why:"The police search the person, so it’s about the privacy of the body."},
+      {t:"Officers enter an apartment without a warrant.", b:1, why:"The officers enter someone’s home, and people have a right to privacy there."},
+      {t:"An agency reads a person’s emails.", b:2, why:"Emails are a kind of correspondence, like letters."},
+      {t:"A company sells customers’ location history.", b:3, why:"A record of where you’ve been is personal information."},
+      {t:"A hospital shares a patient’s test results with an employer.", b:3, why:"Test results and other health records are personal information."}
     ]},
     {id:"e2u20-l10-x2", after:1, type:"match", q:"Match each landmark to what it established.", pairs:[
-      ["Germany’s census judgment (1983)","A right to informational self-determination","The court said people decide, in principle, about the use of their data."],
-      ["India’s *Puttaswamy* decision (2017)","Privacy is a fundamental constitutional right","Nine judges of the Supreme Court agreed."],
-      ["The EU’s GDPR (2018)","Detailed rules on using personal data, with rights and large fines","It has applied since 25 May 2018."],
-      ["The US Fourth Amendment (1791)","Protection against unreasonable searches and seizures","Searches usually need a warrant."]
+      ["Germany’s census judgment (1983)","A right to informational self-determination","The court said that, in principle, people decide for themselves how their data are used."],
+      ["India’s *Puttaswamy* decision (2017)","Privacy is a fundamental constitutional right","Nine judges of India’s Supreme Court agreed on this."],
+      ["The EU’s GDPR (2018)","Detailed rules on using personal data, with rights and large fines","The GDPR has applied since 25 May 2018."],
+      ["The US Fourth Amendment (1791)","Protection against unreasonable searches and seizures","Under the Fourth Amendment, the police usually need a warrant for a search."]
     ]},
     {id:"e2u20-l10-x3", after:2, type:"mcq", q:"An agency collects the call records of every phone user in a country and searches them later. What kind of surveillance is this?", options:[
-      {t:"Bulk (mass) surveillance", ok:true, why:"Right. It collects data about very large numbers of people, most not suspected of anything."},
-      {t:"Targeted surveillance", why:"Targeted surveillance focuses on specific suspects. This covers everyone."},
-      {t:"Not surveillance, because only records are collected", why:"Records of who called whom, when and where reveal a lot; collecting them is surveillance."},
-      {t:"A census", why:"A census collects data openly for statistics, not secretly for searches."}
+      {t:"Bulk (mass) surveillance", ok:true, why:"The agency collects data about very large numbers of people, and most of them aren’t suspected of anything."},
+      {t:"Targeted surveillance", why:"Targeted surveillance focuses on specific suspects. This agency collects the records of every phone user."},
+      {t:"Not surveillance, because only records are collected", why:"Records of who called whom, when and where reveal a lot about people, so collecting them is surveillance."},
+      {t:"A census", why:"A census collects data openly, for statistics. This agency collects records to search them later."}
     ]},
     {id:"e2u20-l10-x4", after:3, type:"order", q:"Put the five tests for lawful surveillance in the order used in this lesson.", items:[
-      {t:"Legality: a clear, public law allows it", why:"First check that a proper law exists."},
-      {t:"Legitimate aim: it serves a recognized purpose", why:"Then check the purpose."},
-      {t:"Necessary and proportionate: no less intrusive way, and the harm fits the aim", why:"Then check the means against the aim."},
-      {t:"Independent approval: a judge or independent body signs off", why:"Then check who authorized it."},
-      {t:"Oversight and remedies: reviews and a way to complain", why:"Finally, check the safeguards afterward."}
+      {t:"Legality: a clear, public law allows it", why:"The first question is whether there’s a proper law at all."},
+      {t:"Legitimate aim: it serves a recognized purpose", why:"Once you know there’s a law, ask what the surveillance is for."},
+      {t:"Necessary and proportionate: no less intrusive way, and the harm fits the aim", why:"When the aim is clear, check whether the method fits it."},
+      {t:"Independent approval: a judge or independent body signs off", why:"After the method, check who approved the surveillance."},
+      {t:"Oversight and remedies: reviews and a way to complain", why:"The last test is about what happens afterward, such as reviews and complaints."}
     ]},
     {id:"e2u20-l10-x5", after:4, type:"spot", q:"Read this imaginary plan for tracking phones during a disease outbreak. Tap the parts that would likely **fail** the tests for lawful surveillance.", ask:"likely fails", parts:[
-      {t:"A new law, debated and published, allows the health ministry to use phone location data.", flag:false, why:"A clear, public law meets the legality test."},
+      {t:"A new law, debated and published, allows the health ministry to use phone location data.", flag:false, why:"The law is clear and public, so the plan meets the legality test."},
       " ",
-      {t:"The purpose is to warn people who were near an infected person.", flag:false, why:"Protecting public health is a legitimate aim."},
+      {t:"The purpose is to warn people who were near an infected person.", flag:false, why:"The plan wants to protect public health, and that’s a legitimate aim."},
       " ",
-      {t:"The police may also use the data to investigate any crime.", flag:true, why:"This is function creep: data gathered for health are used for unrelated purposes."},
+      {t:"The police may also use the data to investigate any crime.", flag:true, why:"The data were collected for health, but the police would use them for something unrelated. This problem is called function creep."},
       " ",
-      {t:"The data will be kept with no time limit.", flag:true, why:"Keeping data forever goes beyond what the aim needs, so it is not proportionate."},
+      {t:"The data will be kept with no time limit.", flag:true, why:"The health ministry doesn’t need the data forever to warn people, so keeping them with no time limit isn’t proportionate."},
       " ",
-      {t:"An independent data authority will report to parliament every three months.", flag:false, why:"Regular independent reports are a form of oversight."}
+      {t:"An independent data authority will report to parliament every three months.", flag:false, why:"Regular reports from an independent authority are a form of oversight."}
     ]},
     {id:"e2u20-l10-x6", after:4, type:"explain", q:"Someone says: “If you have nothing to hide, you have nothing to fear from surveillance.” Give a fair reply using this lesson.", size:"3–4 sentences", model:"States use surveillance to prevent crime and terrorism, and some of it is lawful and useful. But it can also harm people who did nothing wrong. Data can be misused against journalists or rivals. Wrong matches can lead to wrongful stops. People who feel watched may avoid lawful speech. So most legal systems accept some surveillance but set rules: a clear law, a good aim, need and balance, outside approval and oversight. The question that matters is whether the rules prevent abuse and mistakes.", points:["Names at least one risk for innocent people (abuse, errors, chilling)", "Accepts that some surveillance can be lawful", "Mentions the tests or safeguards", "Avoids taking a political side"]}
    ],
@@ -1380,39 +1380,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l11-x1", after:0, type:"match", q:"Match each case to the form of corruption.", pairs:[
-      ["A tax inspector takes cash to ignore unpaid taxes","Bribery","Something of value is exchanged to influence a decision."],
-      ["A hospital manager moves medicine money into a private account","Embezzlement","Stealing funds one is trusted to manage."],
-      ["A governor gives all senior posts to relatives","Nepotism","Family is favored over the best candidates."],
-      ["A mining company drafts the law that sets its own royalties","State capture","Private interests shape the rules themselves."]
+      ["A tax inspector takes cash to ignore unpaid taxes","Bribery","The inspector takes something of value and changes a decision in return."],
+      ["A hospital manager moves medicine money into a private account","Embezzlement","The manager steals money that they were trusted to manage."],
+      ["A governor gives all senior posts to relatives","Nepotism","The governor favors family members over the best candidates."],
+      ["A mining company drafts the law that sets its own royalties","State capture","A private company shapes the rules that it has to follow."]
     ]},
     {id:"e2u20-l11-x2", after:1, type:"sort", q:"Which direction of accountability does each example show?", buckets:["Vertical","Horizontal","Diagonal"], items:[
-      {t:"Voters remove a mayor at the next election.", b:0, why:"Citizens hold rulers to account through elections."},
-      {t:"The auditor-general reports that a ministry overspent its budget.", b:1, why:"One state body checks another."},
-      {t:"A newspaper publishes leaked contracts.", b:2, why:"Pressure comes from outside the state through public information."},
-      {t:"A court convicts a former minister of fraud.", b:1, why:"Courts are state bodies that check other parts of the state."},
-      {t:"A citizens’ group uses an information law to publish school spending.", b:2, why:"Civil society uses information to press for answers."}
+      {t:"Voters remove a mayor at the next election.", b:0, why:"Elections let citizens hold their rulers to account."},
+      {t:"The auditor-general reports that a ministry overspent its budget.", b:1, why:"The auditor-general and the ministry are both part of the state, and one checks the other."},
+      {t:"A newspaper publishes leaked contracts.", b:2, why:"The newspaper is outside the state, and it creates pressure by making information public."},
+      {t:"A court convicts a former minister of fraud.", b:1, why:"A court is a state body, and here it checks someone from another part of the state."},
+      {t:"A citizens’ group uses an information law to publish school spending.", b:2, why:"The group is part of civil society, and it uses information to press for answers."}
     ]},
     {id:"e2u20-l11-x3", after:2, type:"mcq", q:"Fatima believes a government office lost her pension file through carelessness and won’t answer her letters. Which body is designed for this kind of complaint?", options:[
-      {t:"An ombudsman", ok:true, why:"Right. Ombudsmen investigate complaints from the public about unfair or unlawful treatment by government bodies."},
-      {t:"The supreme audit institution", why:"Auditors check public accounts and spending, not individual complaints."},
-      {t:"The constitutional court, first of all", why:"A constitutional court answers questions about the constitution. For poor service, an ombudsman is the usual first step."},
-      {t:"An anti-corruption agency", why:"Nothing suggests corruption here; it is a complaint about careless administration."}
+      {t:"An ombudsman", ok:true, why:"An ombudsman investigates complaints from the public about unfair or unlawful treatment by government bodies."},
+      {t:"The supreme audit institution", why:"Auditors check public accounts and spending. They don’t handle complaints from individual people."},
+      {t:"The constitutional court, first of all", why:"A constitutional court answers questions about the constitution. Fatima’s problem is poor service from an office."},
+      {t:"An anti-corruption agency", why:"Fatima is complaining about carelessness, and she doesn’t suspect corruption."}
     ]},
-    {id:"e2u20-l11-x4", after:3, type:"number", q:"A country appears in five CPI-style sources, with scores of 52, 47, 55, 50 and 46. What is the simple average?", answer:50, tol:0, unit:"points", why:"52 + 47 + 55 + 50 + 46 = 250. Then 250 ÷ 5 = **50**.", wrongs:[
-      {v:250, tol:0, why:"250 is the total. Divide by the number of sources (5)."},
-      {v:62.5, tol:0, why:"That divides by 4. There are five sources."},
-      {v:9, tol:0, why:"9 is the range (55 − 46), not the average."}
+    {id:"e2u20-l11-x4", after:3, type:"number", q:"A country appears in five CPI-style sources, with scores of 52, 47, 55, 50 and 46. What is the simple average?", answer:50, tol:0, unit:"points", why:"52 + 47 + 55 + 50 + 46 = 250. Then divide by the five sources: 250 ÷ 5 = **50**.", wrongs:[
+      {v:250, tol:0, why:"250 is the total of all the scores. Divide it by the number of sources (5)."},
+      {v:62.5, tol:0, why:"You divided by 4, but there are five sources."},
+      {v:9, tol:0, why:"9 is the range (55 − 46). The question asks for the average."}
     ], hint2:"Add all the scores, then divide by how many there are."},
     {id:"e2u20-l11-x5", after:3, type:"spot", q:"A news article reports on the CPI. Tap the claims that misread the index.", ask:"misreads the index", parts:[
-      {t:"The index scores countries from 0 (highly corrupt) to 100 (very clean).", flag:false, why:"This is the CPI’s scale."},
+      {t:"The index scores countries from 0 (highly corrupt) to 100 (very clean).", flag:false, why:"The CPI does use this scale, so the sentence is fine."},
       " ",
-      {t:"Our country’s score rose by one point, which proves bribery has fallen.", flag:true, why:"A one-point change may be within the margin of error, and the CPI measures perceptions, not bribes paid."},
+      {t:"Our country’s score rose by one point, which proves bribery has fallen.", flag:true, why:"A change of one point may be within the margin of error. The CPI also measures perceptions, so it can’t count the bribes that people paid."},
       " ",
-      {t:"The index is based on surveys of experts and business people.", flag:false, why:"Its sources are expert and business assessments."},
+      {t:"The index is based on surveys of experts and business people.", flag:false, why:"The CPI does use assessments by experts and business people, so the sentence is fine."},
       " ",
-      {t:"A neighboring country isn’t in the index, so it must have no corruption.", flag:true, why:"Countries are left out when there are fewer than three sources, not because they are clean."},
+      {t:"A neighboring country isn’t in the index, so it must have no corruption.", flag:true, why:"A country is left out when fewer than three sources cover it. That doesn’t tell you whether it’s clean."},
       " ",
-      {t:"The index also measures money laundering by private banks.", flag:true, why:"The index makers say it leaves out money laundering. It also leaves out bribes between private firms."}
+      {t:"The index also measures money laundering by private banks.", flag:true, why:"The makers of the index say that it leaves out money laundering. It also leaves out bribes between private firms."}
     ]},
     {id:"e2u20-l11-x6", after:3, type:"explain", q:"Explain to a friend what the “perceptions” in the Corruption Perceptions Index means, and why the index uses perceptions at all.", size:"3–4 sentences", model:"The CPI doesn’t count corrupt acts. It combines surveys and assessments in which experts and business people say how corrupt they believe a country’s public sector is. It uses perceptions because corruption is hidden: people who pay or take bribes don’t report it, and court cases measure enforcement as well as wrongdoing. So the scores are informed estimates, and they may differ from what ordinary citizens experience.", points:["Says it combines views of experts and business people", "Says it doesn’t count corrupt acts directly", "Explains that corruption is hidden, so direct counts are hard", "Notes a limit, such as not reflecting citizens’ experience"]}
    ],
@@ -1513,35 +1513,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u20-l12-x1", after:0, type:"mcq", q:"What was the main safeguard on the Roman Republic’s dictator?", options:[
-      {t:"A fixed time limit, usually up to six months", ok:true, why:"Right. The dictator had wide power, but only for a short, fixed period."},
-      {t:"A court that could overturn every decision the dictator made", why:"The safeguard was mainly the time limit, not court review."},
-      {t:"An election every week", why:"There were no weekly elections; the limit was time."},
-      {t:"There was no limit at all", why:"Roman dictators served for a fixed period, which was the key limit."}
+      {t:"A fixed time limit, usually up to six months", ok:true, why:"The dictator had wide power, but only for a short, fixed period."},
+      {t:"A court that could overturn every decision the dictator made", why:"Court review wasn’t the main safeguard on a Roman dictator. The main one was about time."},
+      {t:"An election every week", why:"Rome didn’t hold weekly elections. The main limit was about time."},
+      {t:"There was no limit at all", why:"There was a limit: a Roman dictator could serve only for a fixed period."}
     ]},
     {id:"e2u20-l12-x2", after:1, type:"sort", q:"Under Article 4 of the ICCPR, can each right be suspended in a declared emergency (if strictly required)?", buckets:["Can be suspended","Can never be suspended"], items:[
-      {t:"Freedom from torture", b:1, why:"Article 7 is on the list of rights that can never be suspended."},
-      {t:"Freedom of movement", b:0, why:"Movement can be limited if strictly required, for example by a curfew."},
-      {t:"Freedom of thought, conscience and religion", b:1, why:"Article 18 is on the non-derogable list."},
-      {t:"Freedom of peaceful assembly", b:0, why:"Assembly can be limited during an emergency, within strict conditions."},
-      {t:"No punishment under laws made after the act", b:1, why:"Article 15 can never be suspended."},
-      {t:"The right to life", b:1, why:"Article 6 is non-derogable."}
+      {t:"Freedom from torture", b:1, why:"Freedom from torture is in Article 7, and that article is on the list of rights that can never be suspended."},
+      {t:"Freedom of movement", b:0, why:"A state can limit movement if it’s strictly required, for example with a curfew."},
+      {t:"Freedom of thought, conscience and religion", b:1, why:"This freedom is in Article 18, which is on the non-derogable list."},
+      {t:"Freedom of peaceful assembly", b:0, why:"A state can limit assemblies during an emergency, but only under strict conditions."},
+      {t:"No punishment under laws made after the act", b:1, why:"This rule is in Article 15, which can never be suspended."},
+      {t:"The right to life", b:1, why:"The right to life is in Article 6, which is non-derogable."}
     ]},
-    {id:"e2u20-l12-x3", after:2, type:"number", q:"An imaginary country copies Kenya’s rule: later extensions of an emergency need at least three-quarters of **all** members. Its parliament has 300 members. How many votes are needed?", answer:225, tol:0, unit:"votes", why:"300 × 3 ÷ 4 = **225 votes**. The rule counts all members, not only those present.", wrongs:[
-      {v:200, tol:0, why:"200 is two-thirds of 300. That is the rule for the **first** extension."},
+    {id:"e2u20-l12-x3", after:2, type:"number", q:"An imaginary country copies Kenya’s rule: later extensions of an emergency need at least three-quarters of **all** members. Its parliament has 300 members. How many votes are needed?", answer:225, tol:0, unit:"votes", why:"300 × 3 ÷ 4 = **225 votes**. The rule counts all the members, even those who aren’t present.", wrongs:[
+      {v:200, tol:0, why:"200 is two-thirds of 300. You’d need that many votes for the **first** extension, but the question asks about later ones."},
       {v:151, tol:0, why:"151 is a simple majority. Later extensions need three-quarters."},
-      {v:75, tol:0, why:"75 is one-quarter of 300: the number who could block, not the number needed."}
+      {v:75, tol:0, why:"75 is one-quarter of 300. You need three-quarters of the members."}
     ], hint2:"Multiply the total members by 3, then divide by 4."},
     {id:"e2u20-l12-x4", after:2, type:"match", q:"Match each safeguard to the risk it guards against.", pairs:[
-      ["A short first period, such as 14 or 21 days","Leaders keeping power long after the crisis","The government must return to parliament soon."],
-      ["Larger majorities for later extensions","One party extending an emergency alone","Broad support is needed for a long emergency."],
-      ["Court review of the declaration","An emergency declared without a real crisis","Judges can check whether the conditions are met."],
-      ["Rights that can never be suspended","Torture or punishment under new laws during the crisis","Some protections stay in force whatever happens."]
+      ["A short first period, such as 14 or 21 days","Leaders keeping power long after the crisis","After a short first period, the government must go back to parliament soon."],
+      ["Larger majorities for later extensions","One party extending an emergency alone","A long emergency needs broad support, so one party can’t extend it without the others."],
+      ["Court review of the declaration","An emergency declared without a real crisis","Judges can check whether the conditions for an emergency are really met."],
+      ["Rights that can never be suspended","Torture or punishment under new laws during the crisis","These protections stay in force whatever happens, even during the crisis."]
     ]},
     {id:"e2u20-l12-x5", after:3, type:"mcq", q:"A government ends a two-year state of emergency, but on the same day passes an ordinary law that keeps most of its emergency powers. Which risk does this illustrate?", options:[
-      {t:"Normalization: emergency powers become part of ordinary law", ok:true, why:"Correct. The exception continues under another name. Supporters and critics may disagree about whether the new safeguards are enough."},
-      {t:"Derogation", why:"Derogation means suspending rights while an emergency is in force. Here the emergency has ended."},
-      {t:"Judicial review", why:"Judicial review is courts checking laws. Nothing here describes a court."},
-      {t:"Prior restraint", why:"Prior restraint is about stopping speech before it is published."}
+      {t:"Normalization: emergency powers become part of ordinary law", ok:true, why:"The emergency has ended, but its powers continue under another name. Supporters and critics may disagree about whether the new safeguards are enough."},
+      {t:"Derogation", why:"A state derogates when it suspends rights while an emergency is in force. This emergency has ended."},
+      {t:"Judicial review", why:"In judicial review, a court checks a law. The question doesn’t mention a court."},
+      {t:"Prior restraint", why:"Prior restraint means that speech is stopped before it’s published. This law is about emergency powers."}
     ]},
     {id:"e2u20-l12-x6", after:4, type:"explain", q:"Choose two habits from the send-off and explain how you would use them to follow one political news story.", size:"3–5 sentences", model:"I would ask who holds power and who checks it. In a story about a new emergency decree, that means asking whether parliament must approve it and whether courts can review it. I would also read the primary text, such as the decree itself or the constitution’s emergency article on constituteproject.org, instead of relying on a summary. Then I would compare what the decree does with what the constitution allows.", points:["Names two habits from the lesson", "Applies them to a specific kind of story", "Shows a concrete step for each habit", "Stays descriptive rather than taking a political side"]}
    ],
@@ -1569,65 +1569,65 @@ ICA.addUnit({
   checkpoint:["e2u20-q02","e2u20-q08","e2u20-q14","e2u20-q20","e2u20-q26","e2u20-q32","e2u20-q38","e2u20-q44","e2u20-q50","e2u20-q56","e2u20-q62","e2u20-q68"],
   cpBank:[
    {id:"e2u20-cp01", lesson:"e2u20-l1", level:1, q:"A new rule in an imaginary country fines people for posts written before the rule existed. Which rule-of-law requirement does it break most clearly?", options:[
-     {t:"It must apply to everyone", why:"The rule may apply to everyone. Its problem is about timing."},
-     {t:"It must not reach back in time", ok:true, why:"Right. A retroactive rule punishes acts that were legal when done, so no one could obey it."},
-     {t:"It must be passed by a large majority", why:"Most laws need only a simple majority. The issue is that the rule reaches back in time."},
-     {t:"It must be approved by a judge first", why:"Laws are made by legislatures, not approved in advance by judges."}]},
+     {t:"It must apply to everyone", why:"The rule may well apply to everyone. Its problem is about timing."},
+     {t:"It must not reach back in time", ok:true, why:"The rule is retroactive: it punishes posts that were legal when people wrote them, so nobody could have obeyed it."},
+     {t:"It must be passed by a large majority", why:"Most laws need only a simple majority. The problem here is that the rule reaches back in time."},
+     {t:"It must be approved by a judge first", why:"Legislatures make laws, and judges don’t have to approve them in advance."}]},
    {id:"e2u20-cp02", lesson:"e2u20-l2", level:1, q:"Which of these is a **social** right?", options:[
-     {t:"Forming or joining a political party of your choice", why:"That is a political right: it concerns taking part in governing."},
-     {t:"Freedom of religion", why:"That is a civil right: it protects belief from interference."},
-     {t:"Access to basic health care", ok:true, why:"Correct. Health care is a basic need that social rights cover."},
-     {t:"A public trial", why:"That is a civil right connected to fair trials."}]},
+     {t:"Forming or joining a political party of your choice", why:"Joining a party is a way to take part in governing, so it’s a political right."},
+     {t:"Freedom of religion", why:"Freedom of religion protects belief from interference, so it’s a civil right."},
+     {t:"Access to basic health care", ok:true, why:"Health care is a basic need, and social rights cover basic needs."},
+     {t:"A public trial", why:"A public trial is part of the right to a fair trial, so it’s a civil right."}]},
    {id:"e2u20-cp03", lesson:"e2u20-l6", level:1, q:"In which tradition are lower courts bound to follow the earlier decisions of higher courts?", options:[
-     {t:"The civil law tradition", why:"In civil law systems, decisions guide but are rarely formally binding."},
-     {t:"Customary law, applied by chiefs and elders in local courts", why:"Customary law rests on community practice, not on a formal system of binding precedent."},
-     {t:"Religious law", why:"Religious law rests on sacred texts and their interpretation, not on binding precedent."},
-     {t:"The common law tradition", ok:true, why:"Right. Binding precedent (stare decisis) is the hallmark of common law."}]},
+     {t:"The civil law tradition", why:"In civil law systems, earlier decisions guide the courts, but they’re rarely formally binding."},
+     {t:"Customary law, applied by chiefs and elders in local courts", why:"Customary law rests on what a community does. It doesn’t have a formal system of binding precedent."},
+     {t:"Religious law", why:"Religious law rests on sacred texts and how people interpret them. It isn’t built on binding precedent."},
+     {t:"The common law tradition", ok:true, why:"In common law countries, precedents from higher courts are binding. The principle is called stare decisis."}]},
    {id:"e2u20-cp04", lesson:"e2u20-l3", level:2, q:"A constitution says a right “may be limited only by a law of general application, to the extent reasonable and justifiable in an open and democratic society”. What is this?", options:[
-     {t:"A limitation clause", ok:true, why:"Correct. It sets the conditions under which rights may be limited, like South Africa’s section 36."},
-     {t:"A directive principle", why:"A directive principle sets a goal that courts can’t enforce. This clause sets conditions for limits."},
-     {t:"A notwithstanding clause", why:"A notwithstanding clause lets a legislature override rights. This clause restricts limits instead."},
-     {t:"A declaration of incompatibility", why:"That is a court’s statement under the UK Human Rights Act, not a clause in a constitution."}]},
+     {t:"A limitation clause", ok:true, why:"The clause sets the conditions under which rights may be limited, like section 36 of South Africa’s constitution."},
+     {t:"A directive principle", why:"A directive principle sets a goal that courts can’t enforce. This clause says when a right may be limited."},
+     {t:"A notwithstanding clause", why:"A notwithstanding clause lets a legislature override rights. This clause makes it harder to limit them."},
+     {t:"A declaration of incompatibility", why:"A court makes a declaration of incompatibility under the UK Human Rights Act. The text here is a clause in a constitution."}]},
    {id:"e2u20-cp05", lesson:"e2u20-l4", level:2, q:"A government proposes that the justice minister may reduce the salary of any judge whose rulings “damage national interests”. Which safeguard of independence would this remove?", options:[
-     {t:"Assigning cases to judges at random or by fixed rules", why:"Case assignment is about who hears which case. This proposal targets pay."},
-     {t:"Written reasons for judgments", why:"Written reasons support accountability; the proposal targets judges’ pay."},
-     {t:"Protected pay for judges", ok:true, why:"Right. Pay that can be cut because of rulings lets the government punish judges for what they decide."},
-     {t:"The right to appeal", why:"Appeals are for parties, not a safeguard of judges’ pay."}]},
+     {t:"Assigning cases to judges at random or by fixed rules", why:"These rules decide which judge hears which case. The proposal is about what judges are paid."},
+     {t:"Written reasons for judgments", why:"Written reasons help to keep judges accountable. The proposal is about what judges are paid."},
+     {t:"Protected pay for judges", ok:true, why:"If the government can cut a judge’s pay because of a ruling, it can punish judges for what they decide."},
+     {t:"The right to appeal", why:"Appeals are for the people in a case. They don’t protect what judges are paid."}]},
    {id:"e2u20-cp06", lesson:"e2u20-l5", level:2, q:"In Country A, any judge may refuse to apply a law that breaks the constitution. In Country B, judges must send such doubts to one special court. Which pairing is right?", options:[
-     {t:"A is weak-form; B is strong-form", why:"The difference described is about who reviews, not about strength."},
-     {t:"A is decentralized; B is centralized", ok:true, why:"Correct. In the decentralized model all courts share the power; in the centralized model one constitutional court holds it."},
-     {t:"A is centralized; B is decentralized", why:"This reverses the two models."},
-     {t:"Neither has judicial review, because judges only apply laws", why:"Both review laws; they just organize it differently."}]},
+     {t:"A is weak-form; B is strong-form", why:"Weak and strong describe how much power the courts have. The question describes who does the reviewing."},
+     {t:"A is decentralized; B is centralized", ok:true, why:"In the decentralized model, all courts share the power. In the centralized model, one constitutional court holds it."},
+     {t:"A is centralized; B is decentralized", why:"You have the two models the wrong way around."},
+     {t:"Neither has judicial review, because judges only apply laws", why:"Courts in both countries review laws. The two countries just organize it differently."}]},
    {id:"e2u20-cp07", lesson:"e2u20-l7", level:2, q:"Tomás is held by police for nine days. No judge has seen him, and his lawyer’s request for a hearing on the detention is ignored. Which protection is most directly denied?", options:[
-     {t:"The right not to be tried twice for the same offense after a final judgment", why:"He hasn’t been tried at all. The issue is detention without a judge."},
-     {t:"Freedom of expression", why:"Nothing here concerns speech."},
-     {t:"The right to an interpreter", why:"Nothing suggests a language problem."},
-     {t:"Habeas corpus: a quick court ruling on the detention", ok:true, why:"Right. ICCPR Article 9 requires prompt access to a judge and a court ruling on lawfulness."}]},
+     {t:"The right not to be tried twice for the same offense after a final judgment", why:"Tomás hasn’t been tried at all yet. The problem is that he’s being held without seeing a judge."},
+     {t:"Freedom of expression", why:"The police aren’t stopping Tomás from expressing an opinion. The problem is how he’s being held."},
+     {t:"The right to an interpreter", why:"The question doesn’t say that Tomás has a problem with the language."},
+     {t:"Habeas corpus: a quick court ruling on the detention", ok:true, why:"Under Article 9 of the ICCPR, Tomás must see a judge promptly, and a court must rule on whether his detention is lawful."}]},
    {id:"e2u20-cp08", lesson:"e2u20-l8", level:2, q:"A bank requires all branch staff to have no gaps in their work history. Many women who took time off for childcare are rejected. The rule doesn’t mention sex. What should be checked next?", options:[
-     {t:"Nothing, because the rule is neutral", why:"Neutral words can still have an unequal effect: that is indirect discrimination."},
-     {t:"Whether the rule has a fair aim and goes no further than needed", ok:true, why:"Correct. The unequal effect starts the inquiry; justification decides it."},
-     {t:"Whether the managers who wrote the rule personally dislike women", why:"Indirect discrimination doesn’t require bad intent."},
-     {t:"Whether the bank used affirmative action", why:"Affirmative action helps groups; this rule may disadvantage one."}]},
+     {t:"Nothing, because the rule is neutral", why:"A rule with neutral words can still have an unequal effect. That would be indirect discrimination."},
+     {t:"Whether the rule has a fair aim and goes no further than needed", ok:true, why:"The unequal effect is a reason to look more closely. The bank’s justification then decides whether the rule is lawful."},
+     {t:"Whether the managers who wrote the rule personally dislike women", why:"Indirect discrimination can happen without any bad intent."},
+     {t:"Whether the bank used affirmative action", why:"Affirmative action helps disadvantaged groups. This rule may put one at a disadvantage."}]},
    {id:"e2u20-cp09", lesson:"e2u20-l9", level:3, q:"A government bans a satirical cartoon of the president, saying it “insults the nation”. Using Article 19(3) and what you learned about the rule of law, what is the strongest concern?", options:[
-     {t:"Cartoons are not expression, so Article 19 doesn’t apply", why:"Article 19 covers expression in any form, including art."},
+     {t:"Cartoons are not expression, so Article 19 doesn’t apply", why:"Article 19 covers expression in any form, including art such as cartoons."},
      {t:"Article 20 requires such bans", why:"Article 20 is about war propaganda and calls to hatred. It doesn’t cover jokes about leaders."},
-     {t:"Shielding a leader from mockery is not a listed aim; it looks like rule by law", ok:true, why:"Right. This combines Article 19(3)’s listed aims with Lesson 1’s point that rule by law protects rulers."},
-     {t:"The ban is acceptable because the president was elected by a majority of voters", why:"Being elected doesn’t remove the limits on restricting speech."}]},
+     {t:"Shielding a leader from mockery is not a listed aim; it looks like rule by law", ok:true, why:"Article 19(3) doesn’t list protecting leaders from jokes. As you saw in Lesson 1, a law that protects the rulers is a sign of rule by law."},
+     {t:"The ban is acceptable because the president was elected by a majority of voters", why:"An elected president still has to respect the limits on restricting speech."}]},
    {id:"e2u20-cp10", lesson:"e2u20-l10", level:3, q:"A new law lets police read any phone messages without a judge if they think it “useful”. The law is public. Which combination of tests is it most likely to fail?", options:[
-     {t:"Legality only", why:"The law is public, so legality is partly met. The bigger failures are elsewhere."},
-     {t:"Necessity, and independent approval", ok:true, why:"Correct. “Useful” is far below “necessary”, and no judge or independent body approves anything."},
-     {t:"None of them, because the law was published and anyone can read it", why:"A public law is only the first test. The means and safeguards must also pass."},
-     {t:"Legitimate aim only", why:"Police work can serve legitimate aims. The problem is the means and the missing approval."}]},
+     {t:"Legality only", why:"The law is public, so it partly meets the legality test. It has bigger problems with other tests."},
+     {t:"Necessity, and independent approval", ok:true, why:"Something can be “useful” without being necessary. There’s also no judge or independent body that approves the searches."},
+     {t:"None of them, because the law was published and anyone can read it", why:"A public law passes only the first test. The means and the safeguards must pass too."},
+     {t:"Legitimate aim only", why:"Police work can serve legitimate aims. The problem is how the police may do it and that nobody has to approve it."}]},
    {id:"e2u20-cp11", lesson:"e2u20-l11", level:3, q:"A country’s corruption-perception score rose by 2 points this year, while the share of citizens who said they paid a bribe stayed the same. What is the most careful reading?", options:[
-     {t:"Corruption has clearly fallen", why:"A 2-point change may be within the margin of error, and citizens’ experience didn’t change."},
-     {t:"The experience survey must be wrong", why:"Different measures capture different things; neither is automatically wrong."},
-     {t:"The perception score is meaningless and should simply be ignored from now on", why:"Perception indexes are useful. But they need careful reading, next to other evidence."},
-     {t:"There is little evidence of a real change yet", ok:true, why:"Right. Perceptions and experience measure different things, and small changes need caution."}]},
+     {t:"Corruption has clearly fallen", why:"A change of 2 points may be within the margin of error, and the citizens’ own experience didn’t change."},
+     {t:"The experience survey must be wrong", why:"The two measures look at different things, so they can differ without either one being wrong."},
+     {t:"The perception score is meaningless and should simply be ignored from now on", why:"Perception indexes are useful, but you need to read them carefully and next to other evidence."},
+     {t:"There is little evidence of a real change yet", ok:true, why:"Perceptions and experience measure different things, and a change of 2 points is small, so it’s too early to say that corruption has fallen."}]},
    {id:"e2u20-cp12", lesson:"e2u20-l12", level:3, q:"During an emergency, a government issues a decree that allows detention without any court review and bans one religious minority from praying in public. Under ICCPR Article 4 and this unit’s ideas about courts, which problems stand out?", options:[
      {t:"None, because a declared emergency allows the government to take any measure it wants", why:"Under Article 4, measures must be strictly required and must not discriminate. Some rights can never be suspended."},
-     {t:"Only that the decree was not published in a newspaper", why:"Publication matters, but the bigger problems are the missing court check and the targeting of one religion."},
-     {t:"No court review, and unequal treatment of one religion", ok:true, why:"Correct. Freedom of religion (Article 18) can never be suspended. Measures must not discriminate. And courts check emergencies."},
-     {t:"Only that the minority might protest", why:"The legal problems are in the decree itself, not in any reaction to it."}]}
+     {t:"Only that the decree was not published in a newspaper", why:"It matters that a decree is published, but this one has bigger problems: no court can check it, and it targets one religion."},
+     {t:"No court review, and unequal treatment of one religion", ok:true, why:"Freedom of religion (Article 18) can never be suspended, and emergency measures must not discriminate. Courts should also be able to check what the government does."},
+     {t:"Only that the minority might protest", why:"The legal problems are in the decree itself. They don’t depend on how the minority reacts."}]}
   ],
   codex:[
    {id:"rule-of-law-concept", title:"The rule of law", aka:["rule of law","rule by law","legality"], tags:["political science","law","rights"],
@@ -1936,375 +1936,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u20-l1) ---- */
    {id:"e2u20-q01", lesson:"e2u20-l1", level:1, q:"Which statement best describes the rule of law?", options:[
-     {t:"Everyone, including the government, is bound by public laws applied by independent courts", ok:true, why:"Correct. The core idea is that the law limits the rulers as well as everyone else, and that independent courts apply it."},
-     {t:"A country has a large number of written laws", why:"Every state has laws. The question is whether the law also binds those in power."},
-     {t:"The police enforce the law strictly", why:"Strict enforcement against ordinary people can happen under rule by law too. The rule of law also requires that rulers be bound."},
+     {t:"Everyone, including the government, is bound by public laws applied by independent courts", ok:true, why:"Under the rule of law, the law limits the rulers as well as everyone else, and independent courts apply it."},
+     {t:"A country has a large number of written laws", why:"Every state has laws. You also need to ask whether the law binds the people in power."},
+     {t:"The police enforce the law strictly", why:"The police can also be strict with ordinary people under rule by law. Under the rule of law, the rulers must be bound too."},
      {t:"The majority of voters decide every legal question", why:"Majority rule is part of democracy. The rule of law can even protect a person against the majority."}]},
    {id:"e2u20-q02", lesson:"e2u20-l1", level:1, q:"What does “rule by law” mean?", options:[
-     {t:"Governing by law in general, which is the same as the rule of law", why:"The two phrases are used to mark a difference, not as synonyms."},
-     {t:"A system in which judges make all the laws", why:"That describes neither idea. Rule by law is about rulers using law as a tool."},
-     {t:"Rulers use law on others but are not limited by it", ok:true, why:"Right. Law points only downward. The rulers stay above it."},
-     {t:"Government by religious leaders", why:"Rule by law can happen under any kind of ruler. It is about the direction of the law, not who rules."}]},
+     {t:"Governing by law in general, which is the same as the rule of law", why:"People use the two phrases to show a difference, so they don’t mean the same."},
+     {t:"A system in which judges make all the laws", why:"Judges who make all the laws don’t fit either idea. Under rule by law, rulers use the law as a tool."},
+     {t:"Rulers use law on others but are not limited by it", ok:true, why:"The law applies only to the people below the rulers, and the rulers stay above it."},
+     {t:"Government by religious leaders", why:"Rule by law can happen under any kind of ruler. What matters is whether the law also limits them."}]},
    {id:"e2u20-q03", lesson:"e2u20-l1", level:2, q:"Which requirement from Lon Fuller’s list does a law break if it punishes people for something that was legal when they did it?", options:[
-     {t:"Generality", why:"Generality means the law applies to everyone in a category, not to one person. The problem here is timing."},
+     {t:"Generality", why:"A general law applies to everyone in a category and doesn’t single out one person. The problem here is about timing."},
      {t:"Clarity", why:"The law might be perfectly clear. The problem is that it reaches back in time."},
-     {t:"Possible to obey", why:"Close, but Fuller lists retroactivity as its own requirement. The problem is that the law punishes past acts."},
-     {t:"Not retroactive", ok:true, why:"Correct. A retroactive law punishes past acts that were legal, so people could not have known to avoid them."}]},
+     {t:"Possible to obey", why:"You’re close, because nobody can obey a law like this. But Fuller has a separate requirement for laws that punish past acts."},
+     {t:"Not retroactive", ok:true, why:"A retroactive law punishes past acts that were legal at the time, so people couldn’t have known to avoid them."}]},
    {id:"e2u20-q04", lesson:"e2u20-l1", level:2, q:"What is the main difference between “thin” and “thick” views of the rule of law?", options:[
-     {t:"The thin view applies only to small countries", why:"Size has nothing to do with it. The difference is about how much the idea includes."},
-     {t:"The thick view adds the protection of basic rights, and often democracy, to the formal requirements", ok:true, why:"Right. The thin view asks about the form of law: public, clear, stable, general. The thick view also asks about its content."},
+     {t:"The thin view applies only to small countries", why:"The size of a country doesn’t matter here. The two views differ in how much the idea includes."},
+     {t:"The thick view adds the protection of basic rights, and often democracy, to the formal requirements", ok:true, why:"The thin view asks about the form of the law: is it public, clear, stable and general? The thick view also asks about its content."},
      {t:"The thin view rejects independent courts", why:"Both views require courts that apply the law impartially."},
-     {t:"The thick view says laws do not need to be public", why:"The thick view includes all the thin requirements, publicity among them."}]},
+     {t:"The thick view says laws do not need to be public", why:"The thick view includes everything in the thin view, so laws must be public there too."}]},
    {id:"e2u20-q05", lesson:"e2u20-l1", level:3, q:"In an imaginary country, a court rules that the president’s new decree is unlawful. The president says the court is “out of touch” but withdraws the decree. What does this show?", options:[
-     {t:"The rule of law is collapsing, because the president publicly criticized the court’s judges", why:"Criticizing a ruling is allowed in many systems. What matters most is that the president obeyed it."},
-     {t:"The rule of law worked: the court checked the president, and the president complied", ok:true, why:"Correct. The president disliked the ruling but accepted the court’s authority. That compliance is the central test."},
-     {t:"Rule by law, because the decree was written down", why:"Writing a decree down doesn’t make it rule by law. Here the law limited the ruler, which is the opposite."},
-     {t:"Nothing, because courts never decide questions about presidents", why:"In many countries courts can review decrees and other government actions. This court did."}]},
+     {t:"The rule of law is collapsing, because the president publicly criticized the court’s judges", why:"In many systems, a president may criticize a ruling. What matters most is that this one obeyed it."},
+     {t:"The rule of law worked: the court checked the president, and the president complied", ok:true, why:"The president disliked the ruling but accepted the court’s authority. Whether rulers comply is the central test."},
+     {t:"Rule by law, because the decree was written down", why:"A written decree isn’t a sign of rule by law. Here, the law limited the ruler, and under rule by law it wouldn’t."},
+     {t:"Nothing, because courts never decide questions about presidents", why:"In many countries, courts can review decrees and other government actions. This court did."}]},
    {id:"e2u20-q06", lesson:"e2u20-l1", level:3, q:"Ayesha reads that her country fell two places in a rule-of-law index this year. What should she check first?", options:[
-     {t:"Whether a journalist she trusts agrees with the index’s ranking of her country", why:"Opinions help, but she should first understand what the index measured and how the score changed."},
-     {t:"Nothing: two places proves the courts got worse", why:"A small rank change can come from tiny score changes, or from other countries moving. It proves little by itself."},
-     {t:"How many laws her parliament passed this year", why:"The number of laws isn’t one of the index’s factors, and more laws don’t mean more rule of law."},
-     {t:"The score change, which factors moved, and how the data were collected", ok:true, why:"Right. Scores and factors show what changed, and the method shows how far to trust it. Rank alone hides that."}]},
+     {t:"Whether a journalist she trusts agrees with the index’s ranking of her country", why:"A journalist’s opinion can help, but Ayesha should first find out what the index measured and how the score changed."},
+     {t:"Nothing: two places proves the courts got worse", why:"A country can drop two places because of tiny score changes or because other countries moved. The rank proves little by itself."},
+     {t:"How many laws her parliament passed this year", why:"The index doesn’t count how many laws a country has, and more laws don’t mean more rule of law."},
+     {t:"The score change, which factors moved, and how the data were collected", ok:true, why:"The scores and factors show Ayesha what changed, and the method shows how far she can trust it. She can’t see any of this in the rank."}]},
    /* ---- Lesson 2 (e2u20-l2) ---- */
    {id:"e2u20-q07", lesson:"e2u20-l2", level:1, q:"Which treaty sets out rights such as education, health and social security?", options:[
-     {t:"The International Covenant on Civil and Political Rights (ICCPR, 1966)", why:"That treaty covers civil and political rights such as speech, a fair trial and voting."},
-     {t:"The International Covenant on Economic, Social and Cultural Rights", ok:true, why:"Correct. The ICESCR (1966, in force 1976) covers social rights such as education, health and social security."},
+     {t:"The International Covenant on Civil and Political Rights (ICCPR, 1966)", why:"The ICCPR covers civil and political rights such as speech, a fair trial and voting."},
+     {t:"The International Covenant on Economic, Social and Cultural Rights", ok:true, why:"The ICESCR (1966, in force 1976) covers social rights such as education, health and social security."},
      {t:"Magna Carta", why:"Magna Carta (1215) limited an English king’s power. It doesn’t list social rights."},
-     {t:"The Vienna Declaration and Programme of Action (1993)", why:"The 1993 Vienna Declaration says all rights are indivisible, but it is not the treaty that lists social rights."}]},
+     {t:"The Vienna Declaration and Programme of Action (1993)", why:"The Vienna Declaration says that all rights are indivisible, but another document lists the social rights."}]},
    {id:"e2u20-q08", lesson:"e2u20-l2", level:1, q:"What does the Vienna Declaration (1993) say about the families of human rights?", options:[
-     {t:"Civil and political rights come first, and social rights follow when money allows", why:"The declaration rejected any ranking between the families."},
-     {t:"Social rights matter more in poorer countries", why:"The declaration did not rank rights by a country’s wealth."},
-     {t:"They are universal, indivisible, interdependent and interrelated", ok:true, why:"Right. The phrase answers the Cold War split by saying no family should come first."},
-     {t:"Only collective rights are universal", why:"The declaration says all human rights are universal."}]},
+     {t:"Civil and political rights come first, and social rights follow when money allows", why:"The declaration refused to rank one family of rights above another."},
+     {t:"Social rights matter more in poorer countries", why:"The declaration didn’t rank rights by how rich a country is."},
+     {t:"They are universal, indivisible, interdependent and interrelated", ok:true, why:"The two sides in the Cold War had split the rights into families. The declaration answered that no family should come first."},
+     {t:"Only collective rights are universal", why:"The declaration says that all human rights are universal."}]},
    {id:"e2u20-q09", lesson:"e2u20-l2", level:2, q:"Which right is the clearest example of a **political** right?", options:[
-     {t:"Freedom of religion", why:"Religion concerns belief and conscience: a civil right."},
-     {t:"The right to housing", why:"Housing is a basic need the state helps secure: a social right."},
-     {t:"Freedom from torture", why:"This protects the body and dignity: a civil right, and an absolute one."},
-     {t:"The right to vote in elections", ok:true, why:"Correct. Voting is the central way people share in governing."}]},
+     {t:"Freedom of religion", why:"Freedom of religion is about belief and conscience, so it’s a civil right."},
+     {t:"The right to housing", why:"Housing is a basic need that the state helps to secure, so it’s a social right."},
+     {t:"Freedom from torture", why:"Freedom from torture protects a person’s body and dignity, so it’s a civil right. It’s also an absolute one."},
+     {t:"The right to vote in elections", ok:true, why:"Voting is the main way that people share in governing."}]},
    {id:"e2u20-q10", lesson:"e2u20-l2", level:2, q:"A government takes land for a dam and pays nothing to the farmers who farmed it. Which state duty under the right to food does this most directly break?", options:[
-     {t:"The duty to respect", ok:true, why:"Correct. The state itself interfered with people’s means of feeding themselves. Respecting means not doing that."},
-     {t:"The duty to protect", why:"Protecting is about stopping other actors, such as companies. Here the state acted itself."},
-     {t:"The duty to fulfill", why:"Fulfilling is about providing for people who can’t provide for themselves. The first problem here is that the state took something away."},
-     {t:"No duty, because food is not a human right", why:"The right to food is in the ICESCR. States that join it accept duties to respect, protect and fulfill it."}]},
+     {t:"The duty to respect", ok:true, why:"The state itself interfered with the way these farmers feed themselves. Under the duty to respect, it must not do that."},
+     {t:"The duty to protect", why:"The duty to protect is about stopping others, such as companies. Here, the state itself took the land."},
+     {t:"The duty to fulfill", why:"The duty to fulfill is about people who can’t provide for themselves. The first problem here is that the state took something away."},
+     {t:"No duty, because food is not a human right", why:"The right to food is in the ICESCR. States that join it accept duties to respect, protect and fulfill the right."}]},
    {id:"e2u20-q11", lesson:"e2u20-l2", level:3, q:"Priya argues: “Our constitution should protect only negative rights, because positive rights cost money.” What is the strongest objection based on this lesson?", options:[
-     {t:"Negative rights are illegal under international law", why:"Negative rights are central to international law. The objection is about cost, not legality."},
-     {t:"Positive rights cost nothing if a court orders them", why:"Court orders don’t make services free. Someone still pays."},
-     {t:"Negative rights also cost money, because courts, police and elections need public budgets", ok:true, why:"Right. If cost were the test, almost every right would fail. That is the point made by Holmes and Sunstein."},
-     {t:"Every constitution in the world includes positive rights", why:"Many constitutions include them, but not all do. This is not the strongest objection."}]},
+     {t:"Negative rights are illegal under international law", why:"Negative rights are central to international law. Priya’s argument is about cost, so the objection should be too."},
+     {t:"Positive rights cost nothing if a court orders them", why:"A court order doesn’t make a service free. Someone still has to pay for it."},
+     {t:"Negative rights also cost money, because courts, police and elections need public budgets", ok:true, why:"If we protected only rights that cost nothing, almost every right would fail the test. Holmes and Sunstein make this point."},
+     {t:"Every constitution in the world includes positive rights", why:"Many constitutions include positive rights, but not all of them do. There’s also a stronger objection."}]},
    {id:"e2u20-q12", lesson:"e2u20-l2", level:3, q:"A city bans all street protests near a hospital, citing patients’ need for quiet. Protesters say their right to assembly is broken. How would most legal systems approach this?", options:[
-     {t:"Assembly is absolute, so any ban is unlawful", why:"Assembly is a qualified right. It can be limited, within strict tests."},
-     {t:"The city may do anything it likes near a hospital, because patients’ health always wins over protest", why:"Limits must still be lawful, have a legitimate aim and go no further than needed."},
-     {t:"Ask whether the limit is set by law, has a legitimate aim and is no wider than necessary", ok:true, why:"Correct. That is the usual test for qualified rights. A total ban might fail if a smaller limit would protect patients."},
-     {t:"Only the protesters’ political party can decide", why:"Courts or other independent bodies decide whether a limit on rights is lawful."}]},
+     {t:"Assembly is absolute, so any ban is unlawful", why:"The right of assembly is a qualified right. The law can limit it, within strict tests."},
+     {t:"The city may do anything it likes near a hospital, because patients’ health always wins over protest", why:"A limit must still be lawful, have a legitimate aim and go no further than needed."},
+     {t:"Ask whether the limit is set by law, has a legitimate aim and is no wider than necessary", ok:true, why:"Courts usually ask these questions about qualified rights. A total ban might fail if a smaller limit would protect the patients too."},
+     {t:"Only the protesters’ political party can decide", why:"A political party can’t decide this. Courts or other independent bodies check whether a limit on rights is lawful."}]},
    /* ---- Lesson 3 (e2u20-l3) ---- */
    {id:"e2u20-q13", lesson:"e2u20-l3", level:1, q:"What is a bill of rights?", options:[
-     {t:"A bill that parliament is still debating", why:"In this phrase, “bill” means a formal list. A bill of rights is usually part of a constitution or an act already in force."},
-     {t:"A list of rights, usually in a constitution, that the state must respect", ok:true, why:"Correct. Many bills of rights also say how rights may be limited and who enforces them."},
-     {t:"A list of fees that courts charge", why:"Court fees have nothing to do with it."},
-     {t:"A treaty between two countries", why:"Treaties are agreements between states. A bill of rights is part of one state’s law."}]},
+     {t:"A bill that parliament is still debating", why:"In this phrase, “bill” means a formal list. A bill of rights is usually part of a constitution or an act that’s already in force."},
+     {t:"A list of rights, usually in a constitution, that the state must respect", ok:true, why:"Many bills of rights also say how rights may be limited and who enforces them."},
+     {t:"A list of fees that courts charge", why:"A bill of rights doesn’t have anything to do with court fees."},
+     {t:"A treaty between two countries", why:"A treaty is an agreement between states. A bill of rights is part of one state’s own law."}]},
    {id:"e2u20-q14", lesson:"e2u20-l3", level:1, q:"Which describes a **statutory** bill of rights?", options:[
-     {t:"It is part of the constitution and very hard to change, even by a large majority", why:"That describes an entrenched bill of rights."},
-     {t:"It is an ordinary law that parliament can change in the normal way", ok:true, why:"Right. New Zealand’s Bill of Rights Act 1990 and the UK’s Human Rights Act 1998 are examples."},
-     {t:"It is a list of rights made by judges", why:"Judges interpret bills of rights; they don’t enact statutory ones."},
+     {t:"It is part of the constitution and very hard to change, even by a large majority", why:"If a bill of rights is in the constitution and hard to change, it’s entrenched."},
+     {t:"It is an ordinary law that parliament can change in the normal way", ok:true, why:"New Zealand’s Bill of Rights Act 1990 and the UK’s Human Rights Act 1998 are examples."},
+     {t:"It is a list of rights made by judges", why:"Judges interpret bills of rights, but they don’t enact statutory ones."},
      {t:"It is a UN treaty", why:"UN treaties bind states in international law. A statutory bill of rights is part of national law."}]},
    {id:"e2u20-q15", lesson:"e2u20-l3", level:2, q:"Why do some constitutions put social goals in “directive principles” that courts can’t enforce?", options:[
      {t:"Because the goals are considered unimportant", why:"The goals are often seen as very important. The question is who should decide how to reach them."},
-     {t:"Because courts are not allowed to read the constitution", why:"Courts read and apply the whole constitution. Directive principles just don’t create a direct court remedy."},
-     {t:"To set goals the state must pursue, while leaving spending choices to elected bodies", ok:true, why:"Correct. Directive principles guide law-making without asking judges to decide budgets."},
-     {t:"Because international law forbids courts from enforcing social rights such as housing or health", why:"International law doesn’t forbid them. South Africa and Kenya, for example, have enforceable social rights."}]},
+     {t:"Because courts are not allowed to read the constitution", why:"Courts read and apply the whole constitution. Directive principles just don’t give people a claim that a court can enforce directly."},
+     {t:"To set goals the state must pursue, while leaving spending choices to elected bodies", ok:true, why:"Directive principles guide the people who make laws, and judges don’t have to decide about budgets."},
+     {t:"Because international law forbids courts from enforcing social rights such as housing or health", why:"International law allows courts to enforce social rights. South Africa and Kenya, for example, have social rights that are enforceable."}]},
    {id:"e2u20-q16", lesson:"e2u20-l3", level:2, q:"Germany’s Basic Law, Article 79(3), forbids amendments that affect the principles of human dignity in Article 1. What does this show?", options:[
-     {t:"Some parts of a constitution can be made unchangeable by normal amendment", ok:true, why:"Right. This “eternity clause” shows the strongest form of entrenchment."},
-     {t:"Germany has a statutory bill of rights that parliament can change by a normal vote", why:"Germany’s rights are entrenched in the constitution, the opposite of statutory."},
+     {t:"Some parts of a constitution can be made unchangeable by normal amendment", ok:true, why:"Article 79(3) is called an “eternity clause”. It’s the strongest form of entrenchment."},
+     {t:"Germany has a statutory bill of rights that parliament can change by a normal vote", why:"Germany’s rights are entrenched in the constitution. A normal vote can’t change them the way it can change a statute."},
      {t:"Germany has no limits on any rights", why:"Many rights in the Basic Law can be limited by law. Article 79(3) is about amendments."},
      {t:"Courts can’t enforce human dignity", why:"Germany’s Federal Constitutional Court enforces the Basic Law, including Article 1."}]},
    {id:"e2u20-q17", lesson:"e2u20-l3", level:3, q:"A government limits newspaper reporting on a trial to protect a child witness. It bans all reporting for ten years, although naming the child is already illegal. Which step of the proportionality test is the government most likely to fail?", options:[
-     {t:"Legitimate aim, because protecting a witness is never a good enough reason to limit the press", why:"Protecting a child witness is a widely accepted aim. The problem is elsewhere."},
-     {t:"Suitability, because banning reporting can’t protect anyone", why:"A ban would protect the child, so it is suitable. It just goes too far."},
-     {t:"Necessity, because the rule against naming the child already protects the child", ok:true, why:"Correct. A less harmful measure exists, so a ten-year total ban is not necessary."},
+     {t:"Legitimate aim, because protecting a witness is never a good enough reason to limit the press", why:"Protecting a child witness is widely accepted as a good aim. The ban has a problem at another step."},
+     {t:"Suitability, because banning reporting can’t protect anyone", why:"The ban would protect the child, so it’s suitable. It just goes too far."},
+     {t:"Necessity, because the rule against naming the child already protects the child", ok:true, why:"The rule against naming the child does less harm and already protects the child, so a total ban for ten years isn’t necessary."},
      {t:"None, because press freedom can never be limited", why:"Press freedom is a qualified right. It can be limited, but only in a proportionate way."}]},
    {id:"e2u20-q18", lesson:"e2u20-l3", level:3, q:"Two friends argue. Ana says courts should strike down laws that break rights. Dmitri says elected parliaments should have the final word. Which statement describes the debate fairly?", options:[
-     {t:"Ana wants rights protected, and Dmitri doesn’t care whether rights are protected at all", why:"Critics of strong courts usually care about rights. They disagree about who should decide."},
-     {t:"Dmitri is right, because judges are always biased", why:"That is not a fair summary. Both sides have serious arguments."},
-     {t:"Ana is right, because parliaments never protect rights", why:"Parliaments often protect rights. The debate is about the final word."},
-     {t:"Both want rights protected; they disagree about who should decide hard cases", ok:true, why:"Right. That is the core of the debate between supporters of strong courts and critics such as Waldron."}]},
+     {t:"Ana wants rights protected, and Dmitri doesn’t care whether rights are protected at all", why:"People who criticize strong courts usually care about rights too. They disagree about who should decide."},
+     {t:"Dmitri is right, because judges are always biased", why:"A fair summary would show that both sides have serious arguments."},
+     {t:"Ana is right, because parliaments never protect rights", why:"Parliaments often do protect rights. Ana and Dmitri are arguing about who should have the final word."},
+     {t:"Both want rights protected; they disagree about who should decide hard cases", ok:true, why:"Supporters of strong courts and critics such as Waldron disagree about who should decide, and both sides care about rights."}]},
    /* ---- Lesson 4 (e2u20-l4) ---- */
    {id:"e2u20-q19", lesson:"e2u20-l4", level:1, q:"In a criminal case, who usually brings the case?", options:[
-     {t:"The victim’s family, always", why:"In most systems the state prosecutes crimes. Some systems let victims take part, but the state leads."},
-     {t:"The state, through a prosecutor", ok:true, why:"Correct. Crimes are treated as wrongs against society, so the state brings the case."},
-     {t:"The judge", why:"The judge decides the case. Bringing it is the prosecutor’s job."},
-     {t:"Any member of the public who wants to", why:"Criminal cases are normally brought by a public prosecutor."}]},
+     {t:"The victim’s family, always", why:"In most systems, the state prosecutes crimes. Some systems let victims take part, but the state leads."},
+     {t:"The state, through a prosecutor", ok:true, why:"A crime is treated as a wrong against society, so the state brings the case."},
+     {t:"The judge", why:"The judge decides the case, but someone else has to bring it."},
+     {t:"Any member of the public who wants to", why:"Normally, a public prosecutor brings a criminal case."}]},
    {id:"e2u20-q20", lesson:"e2u20-l4", level:1, q:"What is judicial independence?", options:[
-     {t:"Judges never have to explain their decisions", why:"Independent judges usually must give reasons. Independence is about freedom from pressure."},
-     {t:"Judges can make any law they like", why:"Judges apply and interpret the law; independence doesn’t let them ignore it."},
-     {t:"Judges decide cases on law and facts, free from pressure by the government or others", ok:true, why:"Right. That freedom lets courts rule against the powerful when the law requires it."},
-     {t:"Courts pay for themselves without public money", why:"Courts are publicly funded in most countries. Independence is about who can influence decisions."}]},
+     {t:"Judges never have to explain their decisions", why:"Even independent judges usually have to give reasons. They’re independent because they’re free from pressure."},
+     {t:"Judges can make any law they like", why:"Judges apply and interpret the law. Their independence doesn’t let them ignore it."},
+     {t:"Judges decide cases on law and facts, free from pressure by the government or others", ok:true, why:"With this freedom, a court can rule against powerful people when the law requires it."},
+     {t:"Courts pay for themselves without public money", why:"In most countries, courts are paid for with public money. Independence is about who can influence decisions."}]},
    {id:"e2u20-q21", lesson:"e2u20-l4", level:2, q:"Why do some countries require a two-thirds majority in parliament to choose top judges?", options:[
-     {t:"To make the process faster", why:"A supermajority usually makes it slower, not faster."},
-     {t:"So that no single party can choose judges alone, and parties must agree", ok:true, why:"Correct. A two-thirds rule pushes rival parties to agree on judges acceptable to both."},
-     {t:"So that judges can be removed more easily", why:"The rule is about appointment, and it makes capture harder, not easier."},
-     {t:"Because judges must belong to two parties", why:"Judges are not required to belong to any party."}]},
+     {t:"To make the process faster", why:"It usually takes longer to get a supermajority, so the process gets slower."},
+     {t:"So that no single party can choose judges alone, and parties must agree", ok:true, why:"If one party doesn’t have two-thirds alone, rival parties have to agree on judges that both can accept."},
+     {t:"So that judges can be removed more easily", why:"The rule is about choosing judges, and doesn’t deal with removing them. It makes it harder for one side to capture the court."},
+     {t:"Because judges must belong to two parties", why:"Judges don’t have to belong to any party."}]},
    {id:"e2u20-q22", lesson:"e2u20-l4", level:2, q:"Which reform would most likely **strengthen** judicial independence?", options:[
-     {t:"Letting the government transfer judges without giving reasons", why:"This lets the government pressure judges with unwanted moves."},
-     {t:"Lowering the retirement age so most senior judges leave this year", why:"This removes sitting judges at once, a known way to weaken courts."},
-     {t:"Assigning cases to judges by a transparent, rule-based system", ok:true, why:"Right. Rule-based assignment stops anyone from choosing a friendly judge for a case."},
-     {t:"Linking judges’ pay to how often they rule for the government", why:"This would punish or reward judges for their decisions."}]},
+     {t:"Letting the government transfer judges without giving reasons", why:"The government could put pressure on judges by threatening to move them somewhere they don’t want to go."},
+     {t:"Lowering the retirement age so most senior judges leave this year", why:"Many judges would have to leave at once. This is a known way to weaken courts."},
+     {t:"Assigning cases to judges by a transparent, rule-based system", ok:true, why:"If fixed rules decide who gets a case, nobody can choose a friendly judge for it."},
+     {t:"Linking judges’ pay to how often they rule for the government", why:"Judges would be punished or rewarded for their decisions."}]},
    {id:"e2u20-q23", lesson:"e2u20-l4", level:3, q:"In an imaginary country, the government adds four seats to a seven-judge supreme court and fills them all in one week, just before a major case. What is the best description?", options:[
-     {t:"Court packing, which can change the court’s majority", ok:true, why:"Correct. Adding seats and filling them quickly with chosen judges can change the outcome of cases."},
-     {t:"A normal increase in court staff to reduce waiting times", why:"Adding top-court seats just before a major case, all chosen by the government, points to packing, not workload."},
-     {t:"Recusal", why:"Recusal is a judge stepping aside from a case. This is about adding judges."},
-     {t:"An appeal", why:"An appeal is when a party asks a higher court to review a decision."}]},
+     {t:"Court packing, which can change the court’s majority", ok:true, why:"When a government adds seats and quickly fills them with judges it has chosen, it can change how cases turn out."},
+     {t:"A normal increase in court staff to reduce waiting times", why:"The government chose all four judges just before a major case. That points to court packing, not to a plan for shorter waiting times."},
+     {t:"Recusal", why:"Recusal means that a judge steps aside from a case. Here, the government adds judges."},
+     {t:"An appeal", why:"In an appeal, someone in a case asks a higher court to review a decision."}]},
    {id:"e2u20-q24", lesson:"e2u20-l4", level:3, q:"Kenji says: “If judges are independent, nobody can hold them to account.” Which reply is most accurate?", options:[
-     {t:"He is right: judges answer to no one", why:"Judges answer through reasons, appeals, public hearings and fair removal procedures."},
-     {t:"He is wrong, because judges are elected everywhere", why:"Judges are elected only in some places. Accountability works in other ways too."},
-     {t:"He is wrong, because the government can fire judges whose rulings it thinks are bad for the country", why:"If the government could fire judges for their rulings, they would not be independent."},
-     {t:"Judges answer for how they decide (reasons, appeals, hearings), but not for what they decide", ok:true, why:"Right. Independence and accountability work together when they target different things."}]},
+     {t:"He is right: judges answer to no one", why:"Judges answer for their work through written reasons, appeals, public hearings and fair rules for removing them."},
+     {t:"He is wrong, because judges are elected everywhere", why:"Judges are elected only in some places. There are also other ways to hold them to account."},
+     {t:"He is wrong, because the government can fire judges whose rulings it thinks are bad for the country", why:"If the government could fire judges for their rulings, they wouldn’t be independent."},
+     {t:"Judges answer for how they decide (reasons, appeals, hearings), but not for what they decide", ok:true, why:"Judges can be independent and accountable at once: independence protects what they decide, and accountability is about how they decide it."}]},
    /* ---- Lesson 5 (e2u20-l5) ---- */
    {id:"e2u20-q25", lesson:"e2u20-l5", level:1, q:"Which case established judicial review of laws in the United States?", options:[
-     {t:"*Marbury v. Madison* (1803)", ok:true, why:"Correct. The Supreme Court held that a law conflicting with the Constitution is void."},
-     {t:"Magna Carta (1215)", why:"Magna Carta is an English charter that limited the king, centuries earlier."},
-     {t:"The Human Rights Act (1998)", why:"That is a UK law, which created a weak form of review."},
-     {t:"The US Constitution’s first article", why:"The Constitution doesn’t state judicial review in so many words; the court drew it from the Constitution in 1803."}]},
+     {t:"*Marbury v. Madison* (1803)", ok:true, why:"The Supreme Court held in this case that a law is void if it conflicts with the Constitution."},
+     {t:"Magna Carta (1215)", why:"Magna Carta is an English charter that limited the king, and it’s centuries older."},
+     {t:"The Human Rights Act (1998)", why:"The Human Rights Act is a UK law, and it created a weak form of review."},
+     {t:"The US Constitution’s first article", why:"The Constitution doesn’t state judicial review in so many words. The Supreme Court drew it from the Constitution in 1803."}]},
    {id:"e2u20-q26", lesson:"e2u20-l5", level:1, q:"Whose ideas shaped the centralized model of constitutional courts?", options:[
-     {t:"John Marshall", why:"Marshall wrote *Marbury v. Madison*, the basis of the decentralized US model."},
-     {t:"Alexander Bickel", why:"Bickel named the counter-majoritarian difficulty; he did not design courts."},
-     {t:"Hans Kelsen", ok:true, why:"Right. Kelsen helped draft Austria’s 1920 constitution, which gave a special constitutional court the power to review laws."},
-     {t:"A. V. Dicey", why:"Dicey wrote about the rule of law in Britain, where courts did not review acts of parliament."}]},
+     {t:"John Marshall", why:"Marshall wrote *Marbury v. Madison*, and the decentralized US model is based on it."},
+     {t:"Alexander Bickel", why:"Bickel gave the counter-majoritarian difficulty its name, but he didn’t design courts."},
+     {t:"Hans Kelsen", ok:true, why:"Kelsen helped to draft Austria’s 1920 constitution, which gave a special constitutional court the power to review laws."},
+     {t:"A. V. Dicey", why:"Dicey wrote about the rule of law in Britain, where courts didn’t review acts of parliament."}]},
    {id:"e2u20-q27", lesson:"e2u20-l5", level:2, q:"What makes judicial review “weak-form”?", options:[
-     {t:"Courts can only review government actions, never laws", why:"Weak-form courts do review laws; they just don’t have the final word."},
-     {t:"Courts can say a law conflicts with rights, but the legislature keeps the last word", ok:true, why:"Correct. The UK’s declarations of incompatibility are the standard example."},
-     {t:"Judges serve short terms", why:"The length of judges’ terms is a separate question from the strength of review."},
-     {t:"Only lower courts can review laws", why:"In weak-form systems it is usually the higher courts that can issue declarations."}]},
+     {t:"Courts can only review government actions, never laws", why:"In a weak-form system, courts do review laws. They just don’t have the final word."},
+     {t:"Courts can say a law conflicts with rights, but the legislature keeps the last word", ok:true, why:"The UK’s declarations of incompatibility are the standard example."},
+     {t:"Judges serve short terms", why:"How long judges serve is a separate question. It doesn’t make review weak or strong."},
+     {t:"Only lower courts can review laws", why:"In weak-form systems, it’s usually the higher courts that can issue declarations."}]},
    {id:"e2u20-q28", lesson:"e2u20-l5", level:2, q:"What is Colombia’s acción de tutela?", options:[
-     {t:"A tax on court cases", why:"It is a legal action, not a tax."},
-     {t:"A way for parliament to override court rulings", why:"That describes Canada’s notwithstanding clause, not the tutela."},
-     {t:"A review of laws before they take effect", why:"That describes a priori review, as in France. The tutela protects individuals’ rights in concrete situations."},
-     {t:"A quick action anyone can bring before any judge to protect a fundamental right, decided within ten days", ok:true, why:"Right. Article 86 of the 1991 constitution created it, and it is widely used."}]},
+     {t:"A tax on court cases", why:"The tutela is a legal action, and it has nothing to do with taxes."},
+     {t:"A way for parliament to override court rulings", why:"A parliament can override rulings with Canada’s notwithstanding clause. The tutela is a tool for individual people."},
+     {t:"A review of laws before they take effect", why:"When a law is reviewed before it takes effect, that’s a priori review, as in France. The tutela protects individuals’ rights in concrete situations."},
+     {t:"A quick action anyone can bring before any judge to protect a fundamental right, decided within ten days", ok:true, why:"Article 86 of the 1991 constitution created the tutela, and many people use it."}]},
    {id:"e2u20-q29", lesson:"e2u20-l5", level:3, q:"In an imaginary country, the constitutional court strikes down a law on how prisoners vote and gives parliament 12 months to pass a new one. Which design does this match most closely?", options:[
-     {t:"Weak form, like the UK", why:"In the UK the law would stay valid after a declaration. Here the court struck it down."},
-     {t:"Strong form with suspended invalidity, like South Africa’s section 172", ok:true, why:"Correct. The court invalidates the law but delays the effect so parliament can fix it."},
-     {t:"No judicial review, like the Netherlands, where courts may not test laws against the constitution", why:"Here a court reviewed a law and set it aside, so review exists."},
-     {t:"A notwithstanding override", why:"An override is used by the legislature against a ruling; here the court is acting."}]},
+     {t:"Weak form, like the UK", why:"In the UK, the law would stay valid after a declaration. Here, the court struck it down."},
+     {t:"Strong form with suspended invalidity, like South Africa’s section 172", ok:true, why:"The court makes the law invalid but delays the effect, so that parliament has time to fix it."},
+     {t:"No judicial review, like the Netherlands, where courts may not test laws against the constitution", why:"The court in the question reviewed a law and set it aside, so the country does have judicial review."},
+     {t:"A notwithstanding override", why:"A legislature uses an override against a ruling. Here, it’s the court that acts."}]},
    {id:"e2u20-q30", lesson:"e2u20-l5", level:3, q:"A newspaper says: “Judges blocked the will of the people again.” A second says: “Judges protected a minority from the majority.” Both describe the same ruling. What explains the difference?", options:[
-     {t:"One newspaper must be reporting false facts", why:"Both could report the facts accurately. They frame the ruling through different sides of a real debate."},
-     {t:"The ruling must have been weak-form review", why:"Either framing could apply to strong or weak review. The difference is in the argument, not the design."},
-     {t:"Each shows one side of a real debate: judges overrule majorities, but can also protect minorities", ok:true, why:"Right. Bickel and Waldron stress the first concern; Ely and others stress the second."},
-     {t:"Judicial review always protects minorities, so the first newspaper is simply wrong about the ruling", why:"Whether a ruling protects minorities depends on the case. Both views are part of a serious debate."}]},
+     {t:"One newspaper must be reporting false facts", why:"Both newspapers could have their facts right. Each one shows a different side of a real debate."},
+     {t:"The ruling must have been weak-form review", why:"You could describe both weak-form and strong-form review in either of these ways. The newspapers differ in how they argue."},
+     {t:"Each shows one side of a real debate: judges overrule majorities, but can also protect minorities", ok:true, why:"Bickel and Waldron stress that judges overrule majorities. Ely and others stress that judges can protect minorities."},
+     {t:"Judicial review always protects minorities, so the first newspaper is simply wrong about the ruling", why:"It depends on the case whether a ruling protects a minority. Both newspapers express views from a serious debate."}]},
    /* ---- Lesson 6 (e2u20-l6) ---- */
    {id:"e2u20-q31", lesson:"e2u20-l6", level:1, q:"What is the central feature of the civil law tradition?", options:[
-     {t:"Binding precedent from higher courts", why:"That is the hallmark of the common law tradition."},
+     {t:"Binding precedent from higher courts", why:"Binding precedent is typical of the common law tradition."},
      {t:"Juries that decide the facts", why:"Juries are more typical of some common law countries."},
-     {t:"Long, organized written codes, rooted in Roman law", ok:true, why:"Correct. Codes such as France’s Civil Code of 1804 and Germany’s BGB are central."},
-     {t:"Rules based only on religious texts", why:"That describes religious law, a different tradition."}]},
+     {t:"Long, organized written codes, rooted in Roman law", ok:true, why:"Codes such as France’s Civil Code of 1804 and Germany’s BGB are central to this tradition."},
+     {t:"Rules based only on religious texts", why:"Rules based on religious texts belong to religious law, which is a different tradition."}]},
    {id:"e2u20-q32", lesson:"e2u20-l6", level:1, q:"What does “stare decisis” mean?", options:[
-     {t:"Standing by things decided: following precedent", ok:true, why:"Right. It is the common law principle that courts follow earlier decisions."},
-     {t:"The judge leads the questioning", why:"That describes an inquisitorial trial."},
-     {t:"Customary law applies to land", why:"That is a feature of customary law, not the meaning of stare decisis."},
-     {t:"A law can’t punish past acts", why:"That is the rule against retroactive laws (Lesson 1)."}]},
+     {t:"Standing by things decided: following precedent", ok:true, why:"Stare decisis is the common law principle that courts follow earlier decisions."},
+     {t:"The judge leads the questioning", why:"When the judge leads the questioning, the trial is inquisitorial. Stare decisis is about something else."},
+     {t:"Customary law applies to land", why:"Customary law often covers land, but stare decisis doesn’t mean that."},
+     {t:"A law can’t punish past acts", why:"You’re thinking of the rule against retroactive laws from Lesson 1."}]},
    {id:"e2u20-q33", lesson:"e2u20-l6", level:2, q:"Which word has two different meanings in law, so you must check the context?", options:[
-     {t:"Precedent", why:"Precedent has one main meaning: an earlier decision followed in later cases."},
-     {t:"Code", why:"In this lesson “code” means a written body of law. The confusing word is another one."},
-     {t:"Civil", ok:true, why:"Correct. “Civil law” can mean the Roman-based tradition, or law about private disputes as opposed to criminal law."},
-     {t:"Custom", why:"Custom refers to accepted community practice. The word with two legal meanings is “civil”."}]},
+     {t:"Precedent", why:"Precedent has one main meaning: an earlier decision that courts follow in later cases."},
+     {t:"Code", why:"In this lesson, “code” means a written body of law. The confusing word is another one."},
+     {t:"Civil", ok:true, why:"“Civil law” can mean the tradition based on Roman law. It can also mean the law about private disputes, as opposed to criminal law."},
+     {t:"Custom", why:"Custom means the accepted practice of a community. Another word here has two legal meanings."}]},
    {id:"e2u20-q34", lesson:"e2u20-l6", level:2, q:"Why is South Africa described as a mixed legal system?", options:[
-     {t:"Because it has no written constitution", why:"South Africa has a written constitution (1996)."},
-     {t:"Because it combines Roman-Dutch civil law, English common law and customary law", ok:true, why:"Right. Several traditions apply side by side, all subject to the constitution."},
-     {t:"Because its judges are partly elected by voters and partly appointed by the president", why:"How judges are chosen doesn’t make a system mixed."},
-     {t:"Because it uses only religious law", why:"South Africa’s system is not based on religious law."}]},
+     {t:"Because it has no written constitution", why:"South Africa does have a written constitution, from 1996."},
+     {t:"Because it combines Roman-Dutch civil law, English common law and customary law", ok:true, why:"Several legal traditions apply side by side in South Africa, and all of them are subject to the constitution."},
+     {t:"Because its judges are partly elected by voters and partly appointed by the president", why:"A country’s way of choosing judges doesn’t make its legal system mixed."},
+     {t:"Because it uses only religious law", why:"South Africa’s system isn’t based on religious law."}]},
    {id:"e2u20-q35", lesson:"e2u20-l6", level:3, q:"Sione, a lawyer in a civil law country, prepares a case. Which step is most typical of his tradition?", options:[
-     {t:"Searching for a binding precedent from a lower court in another region", why:"Lower-court decisions from elsewhere are not binding in either tradition."},
-     {t:"Planning to cross-examine the other side’s witnesses at length, since the judge will stay silent", why:"In inquisitorial trials the judge leads the questioning; lawyers play a smaller role."},
-     {t:"Finding the relevant article of the code and how the top court has applied it", ok:true, why:"Correct. The code comes first, and top court decisions guide how it is read."},
-     {t:"Asking a jury to decide the facts", why:"Juries are rare in most civil law systems."}]},
+     {t:"Searching for a binding precedent from a lower court in another region", why:"In both traditions, decisions from lower courts in other regions aren’t binding."},
+     {t:"Planning to cross-examine the other side’s witnesses at length, since the judge will stay silent", why:"In inquisitorial trials, the judge leads the questioning, and the lawyers play a smaller role."},
+     {t:"Finding the relevant article of the code and how the top court has applied it", ok:true, why:"A lawyer in a civil law country starts with the code. The top court’s decisions then guide how to read it."},
+     {t:"Asking a jury to decide the facts", why:"Most civil law systems rarely use juries."}]},
    {id:"e2u20-q36", lesson:"e2u20-l6", level:3, q:"A student says: “In that country, family law follows religious law, so the whole country is ruled by religious law.” What is the best response?", options:[
-     {t:"That is correct, because family law is the most important area of any country’s legal system", why:"Family law is one area. Other areas may follow civil or common law."},
-     {t:"Many states use religious law only in some areas, such as family law; check which ones", ok:true, why:"Right. India, Israel and Malaysia, for example, use religious law mainly for family matters beside secular law."},
-     {t:"That is impossible, because no state uses religious law", why:"Several states use religious law in some areas."},
-     {t:"Religious law and state law can never exist in one country", why:"They often coexist; this is part of legal pluralism."}]},
+     {t:"That is correct, because family law is the most important area of any country’s legal system", why:"Family law is only one area. Other areas may follow civil law or common law."},
+     {t:"Many states use religious law only in some areas, such as family law; check which ones", ok:true, why:"India, Israel and Malaysia, for example, use religious law mainly for family matters, next to secular law."},
+     {t:"That is impossible, because no state uses religious law", why:"Several states do use religious law in some areas."},
+     {t:"Religious law and state law can never exist in one country", why:"Religious law and state law often exist side by side. This is part of legal pluralism."}]},
    /* ---- Lesson 7 (e2u20-l7) ---- */
    {id:"e2u20-q37", lesson:"e2u20-l7", level:1, q:"What does habeas corpus allow?", options:[
-     {t:"A detained person can ask a court to decide whether the detention is lawful", ok:true, why:"Correct. The judge orders the jailer to explain the legal basis for holding the person."},
-     {t:"Police can hold people without charge for as long as an investigation needs", why:"Habeas corpus protects against that kind of detention."},
-     {t:"A person can be tried twice for the same crime", why:"Fair trial rules protect people from being tried twice; habeas corpus is about detention."},
-     {t:"Parliament can override a court decision", why:"That describes an override such as Canada’s notwithstanding clause."}]},
+     {t:"A detained person can ask a court to decide whether the detention is lawful", ok:true, why:"The judge orders the jailer to explain the legal basis for holding the person."},
+     {t:"Police can hold people without charge for as long as an investigation needs", why:"Habeas corpus protects people from being held like this."},
+     {t:"A person can be tried twice for the same crime", why:"Other fair trial rules protect people from being tried twice. Habeas corpus is about detention."},
+     {t:"Parliament can override a court decision", why:"Parliament can do this with an override, such as Canada’s notwithstanding clause."}]},
    {id:"e2u20-q38", lesson:"e2u20-l7", level:1, q:"What does the presumption of innocence mean?", options:[
-     {t:"The accused must prove they did nothing wrong", why:"That reverses the rule. The prosecution must prove guilt."},
-     {t:"Nobody can ever be convicted", why:"People can be convicted when guilt is proved by law."},
-     {t:"The accused is treated as innocent until the prosecution proves guilt", ok:true, why:"Right. It is in Article 14(2) of the ICCPR."},
-     {t:"Judges must be innocent of all crimes", why:"The rule is about the accused, not the judges."}]},
+     {t:"The accused must prove they did nothing wrong", why:"You have the rule the wrong way around: the prosecution must prove guilt."},
+     {t:"Nobody can ever be convicted", why:"People can be convicted when their guilt is proved by law."},
+     {t:"The accused is treated as innocent until the prosecution proves guilt", ok:true, why:"You can find the presumption of innocence in Article 14(2) of the ICCPR."},
+     {t:"Judges must be innocent of all crimes", why:"The rule protects the accused. It doesn’t say anything about the judges."}]},
    {id:"e2u20-q39", lesson:"e2u20-l7", level:2, q:"Which phrase from an old principle of fairness means “hear the other side”?", options:[
-     {t:"Stare decisis", why:"That means following precedent."},
-     {t:"Nemo iudex in causa sua", why:"That means no one may judge their own case."},
-     {t:"Habeas corpus", why:"That is the court order about detention."},
-     {t:"Audi alteram partem", ok:true, why:"Correct. A person must have a fair chance to answer the case against them."}]},
+     {t:"Stare decisis", why:"Stare decisis means that courts follow precedent."},
+     {t:"Nemo iudex in causa sua", why:"Nemo iudex in causa sua means that nobody may judge their own case."},
+     {t:"Habeas corpus", why:"Habeas corpus is the name of the court order about detention."},
+     {t:"Audi alteram partem", ok:true, why:"The principle says that a person must have a fair chance to answer the case against them."}]},
    {id:"e2u20-q40", lesson:"e2u20-l7", level:2, q:"In which model do trained judges and ordinary people decide a crime case side by side?", options:[
-     {t:"A jury", why:"In a jury trial, citizens decide guilt and a judge runs the trial; they don’t vote together."},
-     {t:"A mixed panel", ok:true, why:"Right. Germany’s lay judges and Japan’s lay judge system are examples."},
+     {t:"A jury", why:"In a jury trial, the citizens decide about guilt and the judge runs the trial. They don’t vote together."},
+     {t:"A mixed panel", ok:true, why:"Germany’s lay judges and Japan’s lay judge system are examples of mixed panels."},
      {t:"An appeal court", why:"Appeal courts are usually made up of professional judges only."},
-     {t:"An inquisitorial investigation by police", why:"Police don’t decide guilt in any of these models."}]},
+     {t:"An inquisitorial investigation by police", why:"The police don’t decide about guilt in any of these models."}]},
    {id:"e2u20-q41", lesson:"e2u20-l7", level:3, q:"Oluwaseun is charged with theft. The court gives his lawyer the evidence only on the morning of the trial. Which guarantee is most at risk?", options:[
-     {t:"The right to a public hearing", why:"Nothing suggests the hearing is closed."},
-     {t:"The right to an interpreter", why:"Nothing suggests a language problem."},
-     {t:"Adequate time and facilities to prepare a defense", ok:true, why:"Correct. Seeing the evidence only on the day of trial leaves no real time to prepare."},
-     {t:"Protection from being tried twice", why:"This is his first trial for the offense."}]},
+     {t:"The right to a public hearing", why:"The question doesn’t say that the hearing is closed to the public."},
+     {t:"The right to an interpreter", why:"The question doesn’t say that Oluwaseun has a problem with the language."},
+     {t:"Adequate time and facilities to prepare a defense", ok:true, why:"If the lawyer sees the evidence only on the day of the trial, there’s no real time to prepare."},
+     {t:"Protection from being tried twice", why:"Oluwaseun is being tried for this offense for the first time."}]},
    {id:"e2u20-q42", lesson:"e2u20-l7", level:3, q:"A country’s law lists all the fair trial rights, but half of its prisoners have waited over a year without trial. What is the best conclusion?", options:[
-     {t:"Fair trial rights are fully respected, because every one of them is written in the country’s law", why:"The text is good, but practice also matters. Long waits suggest a problem."},
-     {t:"Rights in practice fall short of rights on paper, especially trial within a reasonable time", ok:true, why:"Right. That is why studies look at data like pretrial detention, not only at the law."},
-     {t:"The prisoners must all be guilty", why:"They haven’t been tried, so they are presumed innocent."},
-     {t:"Waiting time has nothing to do with fair trials", why:"Trial without undue delay is one of the Article 14 guarantees."}]},
+     {t:"Fair trial rights are fully respected, because every one of them is written in the country’s law", why:"The law looks good on paper, but what happens in practice also matters. The long waits suggest a problem."},
+     {t:"Rights in practice fall short of rights on paper, especially trial within a reasonable time", ok:true, why:"A country’s laws can’t show you how long prisoners wait for a trial, so studies also look at data such as pretrial detention."},
+     {t:"The prisoners must all be guilty", why:"The prisoners haven’t been tried yet, so they’re presumed innocent."},
+     {t:"Waiting time has nothing to do with fair trials", why:"Article 14 guarantees a trial without undue delay, so waiting time does matter."}]},
    /* ---- Lesson 8 (e2u20-l8) ---- */
    {id:"e2u20-q43", lesson:"e2u20-l8", level:1, q:"What is indirect discrimination?", options:[
-     {t:"Openly refusing someone because of their religion", why:"That is direct discrimination."},
-     {t:"A rule that applies to everyone but puts one group at a particular disadvantage without good reason", ok:true, why:"Correct. The unfairness is in the rule’s effect, not in its words."},
-     {t:"Discrimination that happens in another country", why:"“Indirect” is about how the rule works, not where."},
-     {t:"Any rule an employer makes", why:"Most rules are fair. This kind of unfair treatment needs an unequal effect and no good reason."}]},
+     {t:"Openly refusing someone because of their religion", why:"If someone is openly refused because of their religion, that’s direct discrimination."},
+     {t:"A rule that applies to everyone but puts one group at a particular disadvantage without good reason", ok:true, why:"The words of the rule sound fair to everyone, but its effect isn’t."},
+     {t:"Discrimination that happens in another country", why:"“Indirect” describes how the rule works, and the place doesn’t matter."},
+     {t:"Any rule an employer makes", why:"Most rules are fair. A rule is indirect discrimination only if it has an unequal effect and there’s no good reason for it."}]},
    {id:"e2u20-q44", lesson:"e2u20-l8", level:1, q:"Which UN treaty treats the refusal of reasonable accommodation as discrimination?", options:[
-     {t:"The Convention on the Rights of Persons with Disabilities (2006)", ok:true, why:"Right. Under this treaty, refusing such a change is unfair treatment of disabled people."},
-     {t:"The Convention on the Elimination of All Forms of Racial Discrimination (1965)", why:"That treaty is about race. The rule on changes for disabled people comes from the 2006 convention."},
-     {t:"Magna Carta", why:"Magna Carta is a 1215 English charter, not a UN treaty."},
-     {t:"The International Covenant on Economic, Social and Cultural Rights", why:"It covers social rights in general. The rule on changes for disabled people is in the 2006 convention."}]},
+     {t:"The Convention on the Rights of Persons with Disabilities (2006)", ok:true, why:"Under this treaty, refusing such a change is unfair treatment of disabled people."},
+     {t:"The Convention on the Elimination of All Forms of Racial Discrimination (1965)", why:"The 1965 convention is about race. The rule on changes for disabled people comes from a different treaty."},
+     {t:"Magna Carta", why:"Magna Carta is an English charter from 1215, long before the UN existed."},
+     {t:"The International Covenant on Economic, Social and Cultural Rights", why:"The ICESCR covers social rights in general. The rule on changes for disabled people is in a different treaty."}]},
    {id:"e2u20-q45", lesson:"e2u20-l8", level:2, q:"What does “substantive equality” focus on?", options:[
-     {t:"Treating everyone in exactly the same way", why:"That is formal equality."},
-     {t:"Only the words of the law", why:"Substantive equality looks beyond the words to real effects."},
-     {t:"Giving every group identical incomes", why:"It looks at barriers and outcomes, but doesn’t require identical incomes."},
-     {t:"Real outcomes, and removing barriers that leave some groups worse off in practice", ok:true, why:"Correct. It asks how rules work in real life."}]},
+     {t:"Treating everyone in exactly the same way", why:"If everyone is treated in the same way, that’s formal equality."},
+     {t:"Only the words of the law", why:"Substantive equality looks beyond the words of the law to its real effects."},
+     {t:"Giving every group identical incomes", why:"Substantive equality looks at barriers and outcomes, but incomes don’t have to be identical."},
+     {t:"Real outcomes, and removing barriers that leave some groups worse off in practice", ok:true, why:"Substantive equality asks how rules work in real life."}]},
    {id:"e2u20-q46", lesson:"e2u20-l8", level:2, q:"A rule has an unequal effect on one group. When can it still be lawful in most systems?", options:[
-     {t:"Never: any unequal effect is unlawful", why:"Most systems allow justified rules. Unequal effect starts the inquiry."},
-     {t:"When it serves a legitimate aim and is a proportionate way to reach it", ok:true, why:"Right. If no less harmful rule would work as well, the rule may be justified."},
-     {t:"When the employer didn’t mean to discriminate and wrote the rule for other reasons", why:"Intent doesn’t decide indirect discrimination; effect and justification do."},
-     {t:"When most workers support the rule", why:"Popularity doesn’t justify discrimination."}]},
+     {t:"Never: any unequal effect is unlawful", why:"Most systems allow a rule like this if it’s justified. The unequal effect is only a reason to look more closely."},
+     {t:"When it serves a legitimate aim and is a proportionate way to reach it", ok:true, why:"If no less harmful rule would work as well, this one may be justified."},
+     {t:"When the employer didn’t mean to discriminate and wrote the rule for other reasons", why:"The employer’s intent doesn’t decide it. For indirect discrimination, the effect and the justification count."},
+     {t:"When most workers support the rule", why:"A rule can be popular and still be discrimination."}]},
    {id:"e2u20-q47", lesson:"e2u20-l8", level:3, q:"A call center requires staff to work only night shifts. Many parents of young children, most of them women, can’t apply. The center could easily offer day shifts too. What is the best analysis?", options:[
-     {t:"No discrimination, because the rule doesn’t mention sex and applies to every worker", why:"Indirect discrimination doesn’t need to mention a group."},
-     {t:"Direct discrimination, because it names women", why:"The rule doesn’t name women; the effect falls on them."},
-     {t:"Likely indirect discrimination: it hits women harder, and a milder option exists", ok:true, why:"Correct. The easy alternative suggests the rule is not proportionate."},
+     {t:"No discrimination, because the rule doesn’t mention sex and applies to every worker", why:"A rule can be indirect discrimination even if it doesn’t mention a group."},
+     {t:"Direct discrimination, because it names women", why:"The rule doesn’t name women. It just affects them more."},
+     {t:"Likely indirect discrimination: it hits women harder, and a milder option exists", ok:true, why:"The center could easily offer day shifts, so the rule probably isn’t proportionate."},
      {t:"Affirmative action", why:"Affirmative action helps disadvantaged groups. This rule harms one."}]},
    {id:"e2u20-q48", lesson:"e2u20-l8", level:3, q:"Two students debate university quotas. Which statement presents the debate fairly?", options:[
-     {t:"Quotas are always unfair, so the debate is over", why:"This takes a side and ignores serious arguments for quotas."},
-     {t:"Quotas fix all inequality in every country, so critics of quotas have no serious case", why:"This takes a side and ignores serious arguments against quotas."},
-     {t:"Every country has banned quotas", why:"Many countries use them, including India and Brazil."},
-     {t:"Supporters say quotas fix past unfairness; critics say they judge people by group", ok:true, why:"Right. This attributes each view to its holders without taking a side. Evidence on specific programs can then be compared."}]},
+     {t:"Quotas are always unfair, so the debate is over", why:"The statement takes a side and ignores serious arguments for quotas."},
+     {t:"Quotas fix all inequality in every country, so critics of quotas have no serious case", why:"The statement takes a side and ignores serious arguments against quotas."},
+     {t:"Every country has banned quotas", why:"Many countries use quotas, including India and Brazil."},
+     {t:"Supporters say quotas fix past unfairness; critics say they judge people by group", ok:true, why:"The statement says who holds each view and doesn’t take a side. You can then compare the evidence on specific programs."}]},
    /* ---- Lesson 9 (e2u20-l9) ---- */
    {id:"e2u20-q49", lesson:"e2u20-l9", level:1, q:"Which thinker argued in *On Liberty* (1859) that silencing even a false opinion is wrong, because open debate tests ideas?", options:[
-     {t:"Hans Kelsen", why:"Kelsen is linked to constitutional courts (Lesson 5)."},
-     {t:"John Stuart Mill", ok:true, why:"Correct. Mill’s argument from truth is one of the classic reasons for free expression."},
+     {t:"Hans Kelsen", why:"Kelsen’s name goes with constitutional courts (Lesson 5)."},
+     {t:"John Stuart Mill", ok:true, why:"Mill’s argument from truth is one of the classic reasons for free expression."},
      {t:"A. V. Dicey", why:"Dicey wrote about the rule of law (Lesson 1)."},
      {t:"Isaiah Berlin", why:"Berlin wrote about two concepts of liberty in 1958 (Lesson 2)."}]},
    {id:"e2u20-q50", lesson:"e2u20-l9", level:1, q:"What does Article 20 of the ICCPR require states to ban by law?", options:[
-     {t:"All speech that offends any religion or the beliefs of its followers, even without a call to harm", why:"Article 20 targets incitement, not offense in general."},
-     {t:"Criticism of the government", why:"Criticism of government is protected expression."},
-     {t:"Propaganda for war, and calls to hatred that push people to harm or exclude a group", ok:true, why:"Right. The bar is high: incitement, not merely offensive speech."},
+     {t:"All speech that offends any religion or the beliefs of its followers, even without a call to harm", why:"Article 20 is about incitement. Speech that only offends people isn’t covered."},
+     {t:"Criticism of the government", why:"Criticism of the government is protected expression."},
+     {t:"Propaganda for war, and calls to hatred that push people to harm or exclude a group", ok:true, why:"The bar is high: Article 20 covers incitement, and speech that only offends people doesn’t reach it."},
      {t:"All false statements", why:"Article 20 doesn’t ban false statements in general."}]},
    {id:"e2u20-q51", lesson:"e2u20-l9", level:2, q:"What is a “chilling effect”?", options:[
-     {t:"People stay silent even on lawful topics because vague or harsh laws scare them", ok:true, why:"Correct. This is one reason courts look closely at how speech laws are written."},
-     {t:"Speech that makes listeners feel cold and unfriendly toward a whole group of people", why:"The phrase describes self-censorship caused by laws, not the effect of speech on listeners."},
-     {t:"A rule that stops speech before it is published", why:"That is prior restraint, a related but different idea."},
-     {t:"A court order to remove a post", why:"Removal orders may cause chilling effects, but the term refers to the wider silencing."}]},
+     {t:"People stay silent even on lawful topics because vague or harsh laws scare them", ok:true, why:"Because of this effect, courts look closely at how laws about speech are written."},
+     {t:"Speech that makes listeners feel cold and unfriendly toward a whole group of people", why:"The “chill” is about the people who might speak. It isn’t about how listeners feel."},
+     {t:"A rule that stops speech before it is published", why:"If speech is stopped before it’s published, that’s prior restraint. The idea is related, but it’s different."},
+     {t:"A court order to remove a post", why:"A removal order may lead to a chilling effect, but the term means that people more widely stay silent."}]},
    {id:"e2u20-q52", lesson:"e2u20-l9", level:2, q:"In General Comment 34 (2011), what did the UN Human Rights Committee say states should do about defamation?", options:[
-     {t:"Make it punishable by long prison terms, so that people think before they speak", why:"The committee said prison is never a suitable penalty for defamation."},
-     {t:"Ban all reporting about public figures", why:"Public figures should accept more criticism, not less."},
-     {t:"Think about taking it out of criminal law. Prison is never a fit penalty", ok:true, why:"Right. Civil remedies can still protect reputations."},
-     {t:"Leave it entirely to social media companies", why:"The committee addressed states’ laws, not company rules."}]},
+     {t:"Make it punishable by long prison terms, so that people think before they speak", why:"The committee said that prison is never a suitable penalty for defamation."},
+     {t:"Ban all reporting about public figures", why:"Public figures should accept more criticism than other people, so a ban like this would go the wrong way."},
+     {t:"Think about taking it out of criminal law. Prison is never a fit penalty", ok:true, why:"People can still protect their reputation in a civil case."},
+     {t:"Leave it entirely to social media companies", why:"The committee was writing about the laws of states. It didn’t deal with the rules of companies."}]},
    {id:"e2u20-q53", lesson:"e2u20-l9", level:3, q:"A new law in an imaginary country bans “any statement that harms national dignity”, with prison terms. Critics say it will be used against journalists. Which concern from this lesson fits best?", options:[
-     {t:"The law is too narrow to be useful", why:"The problem is the opposite: the wording is very broad."},
-     {t:"Vague wording and harsh penalties can chill speech, and the aim may not be a listed one", ok:true, why:"Correct. “National dignity” is vague and not clearly one of Article 19(3)’s aims."},
+     {t:"The law is too narrow to be useful", why:"The wording of this law is very broad, so it isn’t too narrow."},
+     {t:"Vague wording and harsh penalties can chill speech, and the aim may not be a listed one", ok:true, why:"“National dignity” is vague, and it isn’t clearly one of the aims in Article 19(3)."},
      {t:"The law is required by Article 20, which asks states to ban speech that harms national pride", why:"Article 20 asks for bans on war propaganda and on calls to hatred. It doesn’t ask for bans on criticism."},
-     {t:"Laws can never limit expression", why:"Laws can limit expression, but only by clear law, for listed aims, and as far as necessary."}]},
+     {t:"Laws can never limit expression", why:"A law can limit expression, but it must be clear, serve one of the listed aims and go only as far as necessary."}]},
    {id:"e2u20-q54", lesson:"e2u20-l9", level:3, q:"A student writes: “Country X limits hate speech, so it doesn’t believe in free speech.” How should a political scientist respond?", options:[
-     {t:"Agree, because any limit means rejecting free speech", why:"Almost every legal system has limits. Having them doesn’t mean rejecting the right."},
-     {t:"Say Country X is right and the student is wrong", why:"That takes a side. The neutral approach describes the balance and its reasons."},
-     {t:"Say only the United States protects free speech", why:"Many countries protect free speech strongly while drawing lines differently."},
-     {t:"Explain how Country X weighs speech against other values. Give its reasons and the main criticisms", ok:true, why:"Right. Describing the rule, its supporters’ reasons and its critics is the neutral way to compare."}]},
+     {t:"Agree, because any limit means rejecting free speech", why:"Almost every legal system has limits on speech. A country can have them and still believe in the right."},
+     {t:"Say Country X is right and the student is wrong", why:"If you say who’s right, you take a side. A neutral answer describes the balance and the reasons for it."},
+     {t:"Say only the United States protects free speech", why:"Many countries protect free speech strongly, but they draw the lines differently."},
+     {t:"Explain how Country X weighs speech against other values. Give its reasons and the main criticisms", ok:true, why:"It’s neutral to describe the rule, the reasons of its supporters and what its critics say."}]},
    /* ---- Lesson 10 (e2u20-l10) ---- */
    {id:"e2u20-q55", lesson:"e2u20-l10", level:1, q:"Which article of the ICCPR protects privacy, family, home and correspondence?", options:[
-     {t:"Article 9", why:"Article 9 protects liberty and security of the person (arrest and detention)."},
+     {t:"Article 9", why:"Article 9 protects the liberty and security of the person. It’s about arrest and detention."},
      {t:"Article 14", why:"Article 14 covers fair trials."},
-     {t:"Article 17", ok:true, why:"Correct. It forbids unlawful or arbitrary interference with privacy, family, home or correspondence."},
+     {t:"Article 17", ok:true, why:"Article 17 forbids unlawful or arbitrary interference with privacy, family, home or correspondence."},
      {t:"Article 19", why:"Article 19 covers freedom of expression."}]},
    {id:"e2u20-q56", lesson:"e2u20-l10", level:1, q:"What did India’s Supreme Court decide in *Puttaswamy* (2017)?", options:[
-     {t:"Privacy is a fundamental right protected by the constitution", ok:true, why:"Right. Nine judges agreed on this."},
+     {t:"Privacy is a fundamental right protected by the constitution", ok:true, why:"Nine judges agreed on this in *Puttaswamy*."},
      {t:"Privacy is not a right in India", why:"The court decided the opposite."},
-     {t:"All surveillance is banned", why:"The court recognized privacy as a right; limits are still possible under the usual tests."},
-     {t:"Only companies may collect personal data", why:"The case was about the constitutional right to privacy, not a rule for companies."}]},
+     {t:"All surveillance is banned", why:"The court said that privacy is a right. It can still be limited under the usual tests."},
+     {t:"Only companies may collect personal data", why:"The case was about the constitutional right to privacy, and it didn’t set a rule for companies."}]},
    {id:"e2u20-q57", lesson:"e2u20-l10", level:2, q:"Which example is **targeted** surveillance?", options:[
-     {t:"Recording every car license plate on every road", why:"This covers everyone: bulk surveillance."},
-     {t:"Tapping one suspect’s phone after a judge approves it", ok:true, why:"Correct. It focuses on a specific person linked to a suspected crime."},
-     {t:"Collecting all the internet traffic that crosses a border", why:"This is bulk collection, searched later."},
-     {t:"Keeping images of every passenger in a station", why:"This covers everyone who passes, so it is bulk."}]},
+     {t:"Recording every car license plate on every road", why:"The cameras would record every driver, so this is bulk surveillance."},
+     {t:"Tapping one suspect’s phone after a judge approves it", ok:true, why:"The police listen to one specific person who’s linked to a suspected crime."},
+     {t:"Collecting all the internet traffic that crosses a border", why:"All the traffic is collected and searched later, so this is bulk surveillance."},
+     {t:"Keeping images of every passenger in a station", why:"The cameras cover everyone who passes through the station, so this is bulk surveillance."}]},
    {id:"e2u20-q58", lesson:"e2u20-l10", level:2, q:"What is “function creep”?", options:[
-     {t:"A slow computer system", why:"The term is about how data are used, not about speed."},
-     {t:"A court slowly approving a warrant", why:"The term refers to the use of data, not court timing."},
-     {t:"People slowly getting used to cameras", why:"That may happen, but function creep means something more specific."},
-     {t:"Data collected for one purpose being used later for other purposes", ok:true, why:"Right. For example, health data later used for unrelated police work."}]},
+     {t:"A slow computer system", why:"Function creep is about how data are used. It has nothing to do with the speed of a computer."},
+     {t:"A court slowly approving a warrant", why:"The term is about how data are used. It isn’t about how fast a court works."},
+     {t:"People slowly getting used to cameras", why:"People may well get used to cameras, but function creep means something more specific."},
+     {t:"Data collected for one purpose being used later for other purposes", ok:true, why:"For example, the police might use health data later for work that has nothing to do with health."}]},
    {id:"e2u20-q59", lesson:"e2u20-l10", level:3, q:"A secret government rule, never published, allows officials to read any citizen’s messages. Which test fails first?", options:[
-     {t:"Legality: the rule is secret, so people can’t foresee when they might be watched", ok:true, why:"Correct. A law must be public and clear before any other test even starts."},
-     {t:"Legitimate aim, because governments never have good reasons", why:"Governments can have legitimate aims, such as fighting serious crime. The first failure here is legality."},
-     {t:"Oversight is the only problem, because the other four tests are all clearly passed", why:"Oversight is also missing, but the secret rule fails the very first test."},
-     {t:"None, because governments can always read messages", why:"Under Article 17, interference must be lawful and not arbitrary."}]},
+     {t:"Legality: the rule is secret, so people can’t foresee when they might be watched", ok:true, why:"A law must be public and clear before you even start with the other tests."},
+     {t:"Legitimate aim, because governments never have good reasons", why:"A government can have a legitimate aim, such as fighting serious crime. This rule already fails at an earlier test."},
+     {t:"Oversight is the only problem, because the other four tests are all clearly passed", why:"The rule has no oversight either, but it already fails the very first test."},
+     {t:"None, because governments can always read messages", why:"Article 17 says that interference must be lawful and must not be arbitrary."}]},
    {id:"e2u20-q60", lesson:"e2u20-l10", level:3, q:"A city wants cameras that recognize faces near schools to find missing children. It will delete non-matching images at once, a judge approves the list, and an independent body reports yearly. What is the most careful assessment?", options:[
-     {t:"It is automatically unlawful, because facial recognition near schools is banned in every country", why:"Rules differ by country; this design should be judged with the tests."},
-     {t:"It needs no checks, because the aim is good", why:"A good aim is only one test. Means and safeguards matter too."},
-     {t:"It has several safeguards. Still to check: is there a clear law, and is it really needed?", ok:true, why:"Right. Deletion, judicial approval and reports help. Legality and necessity must still be checked."},
-     {t:"It is lawful only if every parent agrees", why:"The legal tests don’t require unanimous consent; they require law, aim, necessity and safeguards."}]},
+     {t:"It is automatically unlawful, because facial recognition near schools is banned in every country", why:"The rules differ from country to country, so you should judge this plan with the tests."},
+     {t:"It needs no checks, because the aim is good", why:"A good aim passes only one test. The means and the safeguards matter too."},
+     {t:"It has several safeguards. Still to check: is there a clear law, and is it really needed?", ok:true, why:"It helps that images are deleted, a judge approves the list and an independent body reports. The city must still show that the plan is legal and necessary."},
+     {t:"It is lawful only if every parent agrees", why:"Not every parent has to agree. The tests ask about the law, the aim, necessity and safeguards."}]},
    /* ---- Lesson 11 (e2u20-l11) ---- */
    {id:"e2u20-q61", lesson:"e2u20-l11", level:1, q:"How does Transparency International define corruption?", options:[
-     {t:"Any act that breaks a law", why:"Many illegal acts are not corruption. The definition is about misusing power that was given in trust."},
-     {t:"The abuse of entrusted power for private gain", ok:true, why:"Correct. Power given for others is used for oneself or one’s friends."},
-     {t:"Any gift between two people", why:"Gifts are not corruption unless they buy the misuse of entrusted power."},
+     {t:"Any act that breaks a law", why:"Many illegal acts aren’t corruption. The definition is about people who misuse power that was given to them in trust."},
+     {t:"The abuse of entrusted power for private gain", ok:true, why:"Someone was given power to use for others, but uses it for themselves or their friends."},
+     {t:"Any gift between two people", why:"A gift isn’t corruption unless it’s meant to buy the misuse of entrusted power."},
      {t:"Losing an election", why:"Losing an election has nothing to do with corruption."}]},
    {id:"e2u20-q62", lesson:"e2u20-l11", level:1, q:"What does a supreme audit institution do?", options:[
-     {t:"Hears criminal trials of officials", why:"Courts do that. Auditors check accounts and spending."},
+     {t:"Hears criminal trials of officials", why:"Courts hear criminal trials. A supreme audit institution has a different task."},
      {t:"Runs elections", why:"Election commissions run elections."},
-     {t:"Checks whether public money was spent lawfully and well", ok:true, why:"Right. Auditors-general and courts of audit are examples."},
+     {t:"Checks whether public money was spent lawfully and well", ok:true, why:"Auditors-general and courts of audit are examples of supreme audit institutions."},
      {t:"Writes the national budget each year and sends it to the legislature for approval", why:"The government usually writes the budget, and parliament approves it. Auditors check the spending afterward."}]},
    {id:"e2u20-q63", lesson:"e2u20-l11", level:2, q:"Which is an example of **horizontal** accountability?", options:[
-     {t:"Citizens vote a government out of office after a corruption scandal", why:"That is vertical accountability."},
-     {t:"A blogger criticizes a minister", why:"That is diagonal (social) accountability."},
-     {t:"A company changes its prices", why:"This is not about holding public power to account."},
-     {t:"A parliamentary committee questions a minister about missing funds", ok:true, why:"Correct. One state body (the legislature) checks another (the executive)."}]},
+     {t:"Citizens vote a government out of office after a corruption scandal", why:"When voters remove a government, that’s vertical accountability."},
+     {t:"A blogger criticizes a minister", why:"The blogger is outside the state, so this is diagonal (social) accountability."},
+     {t:"A company changes its prices", why:"A company’s prices have nothing to do with holding public power to account."},
+     {t:"A parliamentary committee questions a minister about missing funds", ok:true, why:"The legislature and the executive are both parts of the state, and here one checks the other."}]},
    {id:"e2u20-q64", lesson:"e2u20-l11", level:2, q:"Why does the CPI measure perceptions instead of counting corrupt acts?", options:[
-     {t:"Because corruption is hidden, so direct counts are very hard to get", ok:true, why:"Right. People don’t report bribes, and court records measure enforcement too."},
-     {t:"Because perceptions are always more accurate than any facts about crime", why:"Perceptions are estimates; they are used because direct facts are hard to get."},
-     {t:"Because the law forbids counting crimes", why:"No such law exists. The difficulty is practical."},
-     {t:"Because only business people can be corrupt", why:"Business people are survey respondents, not the only possible wrongdoers."}]},
+     {t:"Because corruption is hidden, so direct counts are very hard to get", ok:true, why:"People don’t report bribes, and the number of court cases also depends on how well the law is enforced."},
+     {t:"Because perceptions are always more accurate than any facts about crime", why:"Perceptions are only estimates, and they aren’t always accurate."},
+     {t:"Because the law forbids counting crimes", why:"No law forbids counting crimes. The difficulty is practical."},
+     {t:"Because only business people can be corrupt", why:"Business people answer the surveys, but other people can be corrupt too."}]},
    {id:"e2u20-q65", lesson:"e2u20-l11", level:3, q:"After a new anti-corruption agency starts work, the number of corruption convictions in a country triples. What is the most careful reading?", options:[
-     {t:"Corruption has tripled, because each conviction shows a corrupt act that was not there before", why:"More convictions may mean better detection, not more wrongdoing."},
-     {t:"The rise may show better enforcement; other evidence, such as experience surveys, is needed", ok:true, why:"Correct. Records measure detection as well as wrongdoing."},
-     {t:"Corruption has ended", why:"Convictions show enforcement; they don’t show that corruption is gone."},
-     {t:"The agency must be corrupt", why:"Nothing in the facts suggests that."}]},
+     {t:"Corruption has tripled, because each conviction shows a corrupt act that was not there before", why:"More convictions may just mean that more cases are detected. They don’t have to mean more corruption."},
+     {t:"The rise may show better enforcement; other evidence, such as experience surveys, is needed", ok:true, why:"The number of convictions depends on how much corruption there is and also on how much of it is detected."},
+     {t:"Corruption has ended", why:"Convictions show that the law is being enforced. They don’t show that corruption is gone."},
+     {t:"The agency must be corrupt", why:"The question doesn’t give you any reason to think that the agency is corrupt."}]},
    {id:"e2u20-q66", lesson:"e2u20-l11", level:3, q:"Amara reads a local health budget released under an information law and finds that a clinic was paid for but never built. She shares it with a journalist, who publishes a story. The audit office then investigates. What does this chain show?", options:[
-     {t:"Only vertical accountability at work", why:"No election is involved; the chain uses diagonal and horizontal tools."},
-     {t:"That information laws are useless", why:"The information law started the whole chain."},
-     {t:"Diagonal and horizontal accountability supporting each other, made possible by transparency", ok:true, why:"Right. Open information enabled the press (diagonal) and then the audit office (horizontal)."},
-     {t:"State capture", why:"State capture is when private interests shape the rules. This is accountability for possible fraud."}]},
+     {t:"Only vertical accountability at work", why:"No election is involved in this story, so it needs other kinds of accountability."},
+     {t:"That information laws are useless", why:"The information law started the whole chain, so it was very useful."},
+     {t:"Diagonal and horizontal accountability supporting each other, made possible by transparency", ok:true, why:"Because the budget was open, the press could act first (diagonal) and then the audit office (horizontal)."},
+     {t:"State capture", why:"In state capture, private interests shape the rules. In this story, people are looking into possible fraud."}]},
    /* ---- Lesson 12 (e2u20-l12) ---- */
    {id:"e2u20-q67", lesson:"e2u20-l12", level:1, q:"Under Article 4 of the ICCPR, what must a state do when it suspends rights in an emergency?", options:[
-     {t:"Nothing: emergencies have no rules", why:"Article 4 sets strict conditions."},
-     {t:"Ask every citizen for permission", why:"No such rule exists; the conditions concern the emergency and notification."},
-     {t:"Close all courts", why:"Closing courts is not required and would cause serious concern."},
-     {t:"Declare it in public, and tell other states through the UN’s top official", ok:true, why:"Correct. It must also go only as far as strictly required and must not suspend non-derogable rights."}]},
+     {t:"Nothing: emergencies have no rules", why:"Emergencies do have rules, and Article 4 sets strict conditions."},
+     {t:"Ask every citizen for permission", why:"Article 4 doesn’t ask for this. Its conditions are about the emergency itself and about who has to be told."},
+     {t:"Close all courts", why:"A state doesn’t have to close its courts, and it would be very worrying if it did."},
+     {t:"Declare it in public, and tell other states through the UN’s top official", ok:true, why:"The state must also go only as far as strictly required, and it must not suspend non-derogable rights."}]},
    {id:"e2u20-q68", lesson:"e2u20-l12", level:1, q:"Which right can **never** be suspended under Article 4?", options:[
-     {t:"Freedom of movement", why:"Movement can be limited in an emergency if strictly required."},
-     {t:"Freedom from torture", ok:true, why:"Right. Article 7 is on the non-derogable list."},
-     {t:"Freedom of assembly", why:"Assembly can be limited during an emergency."},
-     {t:"The right to vote on a fixed date", why:"Elections are not on the non-derogable list, though delays raise serious concerns."}]},
+     {t:"Freedom of movement", why:"A state can limit movement in an emergency if it’s strictly required."},
+     {t:"Freedom from torture", ok:true, why:"Freedom from torture is in Article 7, which is on the non-derogable list."},
+     {t:"Freedom of assembly", why:"A state can limit assemblies during an emergency."},
+     {t:"The right to vote on a fixed date", why:"Elections aren’t on the non-derogable list, though it’s a serious concern when they’re delayed."}]},
    {id:"e2u20-q69", lesson:"e2u20-l12", level:2, q:"Kenya needs a bigger vote in parliament for later extensions of an emergency. Why?", options:[
-     {t:"So that a long emergency needs support from beyond the governing side", ok:true, why:"Correct. The longer the emergency, the broader the agreement needed."},
-     {t:"To make the first declaration harder", why:"The first period is short and easier to start; it is the later extensions that get harder."},
-     {t:"Because courts can’t review emergencies", why:"Kenya’s Supreme Court can review the declaration."},
-     {t:"To allow the president to rule without parliament once the first period is over", why:"The rule does the opposite: it ties extensions to parliament."}]},
+     {t:"So that a long emergency needs support from beyond the governing side", ok:true, why:"The longer an emergency lasts, the more members of parliament have to agree to it."},
+     {t:"To make the first declaration harder", why:"The first period is short and easier to start. Only the later extensions get harder."},
+     {t:"Because courts can’t review emergencies", why:"Kenya’s Supreme Court can review the declaration of an emergency."},
+     {t:"To allow the president to rule without parliament once the first period is over", why:"The president can’t extend the emergency without parliament, so the rule does the opposite."}]},
    {id:"e2u20-q70", lesson:"e2u20-l12", level:2, q:"What is a “sunset clause”?", options:[
-     {t:"A rule that parliament meets only in the evening during a state of emergency", why:"The name is a metaphor for an ending, not about time of day."},
-     {t:"A rule that suspends torture bans", why:"Torture bans can never be suspended."},
-     {t:"A rule that makes a law expire on a set date unless it is renewed", ok:true, why:"Right. It is a common safeguard for emergency laws."},
+     {t:"A rule that parliament meets only in the evening during a state of emergency", why:"The name is a metaphor for an ending. It has nothing to do with the time of day."},
+     {t:"A rule that suspends torture bans", why:"The ban on torture can never be suspended."},
+     {t:"A rule that makes a law expire on a set date unless it is renewed", ok:true, why:"Many emergency laws have a sunset clause as a safeguard, so that they don’t go on forever."},
      {t:"A court order to end an emergency", why:"Courts can review emergencies, but a sunset clause is written into the law itself."}]},
    {id:"e2u20-q71", lesson:"e2u20-l12", level:3, q:"An imaginary country’s parliament has 180 members. Its rule says an emergency extension needs “at least two-thirds of all members”. On the day of the vote, 150 members are present and 110 vote yes. Is the extension approved?", options:[
-     {t:"Yes, because 110 is more than two-thirds of the 150 members present", why:"The rule counts all members (180), not those present."},
-     {t:"No, because two-thirds of 180 is 120, and only 110 voted yes", ok:true, why:"Correct. 180 × 2 ÷ 3 = 120 votes are needed."},
-     {t:"Yes, because a simple majority is enough", why:"The rule requires two-thirds, not a simple majority."},
-     {t:"No, because all 180 members must vote yes", why:"Two-thirds is needed, not unanimity."}]},
+     {t:"Yes, because 110 is more than two-thirds of the 150 members present", why:"The rule counts all 180 members, even those who aren’t present."},
+     {t:"No, because two-thirds of 180 is 120, and only 110 voted yes", ok:true, why:"180 × 2 ÷ 3 = 120, so the extension needed 120 votes."},
+     {t:"Yes, because a simple majority is enough", why:"A simple majority isn’t enough here, because the rule asks for two-thirds."},
+     {t:"No, because all 180 members must vote yes", why:"The rule asks for two-thirds of the members, so they don’t all have to vote yes."}]},
    {id:"e2u20-q72", lesson:"e2u20-l12", level:3, q:"During an epidemic, a government bans all gatherings, sets no end date, and says courts may not review the ban. Using this unit, which concerns are strongest?", options:[
-     {t:"None, because health emergencies allow anything", why:"Even in emergencies, rules must be strictly required, limited in time and open to checks by courts."},
-     {t:"Only that the ban hurts businesses", why:"Economic effects matter, but the main legal concerns are time limits and review."},
-     {t:"No time limit and no court review, which weaken the main safeguards against abuse and normalization", ok:true, why:"Right. Time limits and review are central safeguards; their absence is the main concern."},
-     {t:"That freedom of assembly can never be limited", why:"Assembly can be limited in an emergency if strictly required. The problem is the missing safeguards."}]}
+     {t:"None, because health emergencies allow anything", why:"Even in an emergency, rules must be strictly required and limited in time, and courts must be able to check them."},
+     {t:"Only that the ban hurts businesses", why:"The effects on businesses matter, but the main legal concerns are the missing time limit and the missing review."},
+     {t:"No time limit and no court review, which weaken the main safeguards against abuse and normalization", ok:true, why:"Time limits and court review are central safeguards against abuse, and this ban has neither."},
+     {t:"That freedom of assembly can never be limited", why:"A state can limit assemblies in an emergency if it’s strictly required. The problem is that the safeguards are missing."}]}
   ]
 });

@@ -113,49 +113,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u2-l1-x1", type:"sort", q:"Hana’s question: “Does mindfulness training reduce stress among nurses?” Sort each word: is it a concept to search, or should it stay out of the search?", buckets:["Concept to search","Leave out"], items:[
-      {t:"mindfulness", b:0, why:"A main idea every relevant paper must involve (the intervention)."},
-      {t:"stress", b:0, why:"The outcome being studied: a core concept."},
-      {t:"nurses", b:0, why:"The group the question is about: a core concept."},
-      {t:"reduce", b:1, why:"A relationship word. Studies that found no change, or that measured “burnout scores”, may never say “reduce”. Searching for it would drop relevant work."},
-      {t:"does", b:1, why:"A question word with no meaning for the search."},
-      {t:"among", b:1, why:"A linking word. It adds nothing a database can match usefully."}
+      {t:"mindfulness", b:0, why:"Mindfulness is the intervention Hana is asking about, so every relevant paper has to involve it."},
+      {t:"stress", b:0, why:"Stress is the outcome that Hana wants to know about, so it’s one of her core concepts."},
+      {t:"nurses", b:0, why:"Hana’s question is about nurses, so they’re one of her core concepts."},
+      {t:"reduce", b:1, why:"“Reduce” describes a relationship. Studies that found no change, or that measured “burnout scores”, may never say “reduce”, so searching for it would drop relevant work."},
+      {t:"does", b:1, why:"“Does” only turns the sentence into a question. It tells the database nothing about the topic."},
+      {t:"among", b:1, why:"“Among” only links the other words together, so it gives the database nothing useful to match."}
     ]},
     {id:"t4u2-l1-x2", type:"match", q:"Match each concept to a set of words authors might use for it.", pairs:[
-      ["teenagers","adolescents, youth, young people","These are the common synonyms; “adolescents” is especially common in health and psychology research."],
-      ["heart attack","myocardial infarction, MI","The technical term medical researchers use for a heart attack, and its abbreviation."],
-      ["small businesses","SMEs, small and medium-sized enterprises","Economics and business research often uses the abbreviation SMEs."],
-      ["older adults","elderly, seniors, aged","Different eras and fields use different words for older people; searching only one misses work using the others."]
+      ["teenagers","adolescents, youth, young people","Authors use all of these words for teenagers. “Adolescents” is especially common in health and psychology research."],
+      ["heart attack","myocardial infarction, MI","Medical researchers call a heart attack a “myocardial infarction”, and MI is the abbreviation."],
+      ["small businesses","SMEs, small and medium-sized enterprises","Research in economics and business often uses the abbreviation SMEs for small and medium-sized enterprises."],
+      ["older adults","elderly, seniors, aged","The words for older people vary between fields and have changed over time. If you search only one, you miss the papers that use the others."]
     ]},
     {id:"t4u2-l1-x3", type:"mcq", q:"Lucía searches a database for `community gardens improve mental health in cities` and gets two results. What’s the best next step?", options:[
-      {t:"Cut it to the concepts and add synonyms such as “allotments” and “wellbeing”", ok:true, why:"Right. Dropping relationship and filler words (“improve”, “in”) and adding synonyms raises recall; there is plenty of research on this under other words. The concepts are community gardens, mental health and urban; other synonyms include “urban gardening” and “psychological”. “Allotments” is the British word for garden plots that people rent, so British studies often use it."},
-      {t:"Conclude that almost no research exists on community gardens and mental health", why:"Two results usually means the words don’t match how authors describe the topic, not that the research doesn’t exist."},
-      {t:"Add more words, such as `benefits` and `evidence`", why:"In most databases each added word is another condition every result must meet, so this would find even fewer."},
-      {t:"Put the whole sentence in quotation marks", why:"Quotation marks demand that exact phrase. Almost no paper contains that sentence word for word, so this finds fewer, not more."}
+      {t:"Cut it to the concepts and add synonyms such as “allotments” and “wellbeing”", ok:true, why:"Lucía raises recall when she drops relationship and filler words (“improve”, “in”) and adds synonyms, because there is plenty of research on this under other words. Her concepts are community gardens, mental health and urban. She could also try “urban gardening” and “psychological”. “Allotments” is the British word for garden plots that people rent, so British studies often use it."},
+      {t:"Conclude that almost no research exists on community gardens and mental health", why:"When a search finds only two results, the words usually don’t match how authors describe the topic. The research may well exist."},
+      {t:"Add more words, such as `benefits` and `evidence`", why:"In most databases, every result has to meet each word you add, so Lucía would find even fewer papers."},
+      {t:"Put the whole sentence in quotation marks", why:"Quotation marks ask for that exact phrase. Almost no paper contains Lucía’s sentence word for word, so she’d find fewer results."}
     ]},
-    {id:"t4u2-l1-x4", type:"number", q:"Tomás runs a search that returns 250 results. He checks them all and finds 50 relevant ones. What is the search’s **precision**, as a percentage?", answer:20, tol:0, unit:"%", why:"Precision = relevant results ÷ all results = 50 ÷ 250 = 0.2 = 20%.", wrongs:[
-      {v:50, tol:0, why:"50 is the number of relevant results, not the share. Divide it by the 250 results."},
-      {v:500, tol:0, why:"That’s 250 ÷ 50 × 100, the division the wrong way round. Precision puts relevant results on top: 50 ÷ 250."},
-      {v:80, tol:0, why:"80% is the share that was **not** relevant (200 of 250). Precision is the relevant share: 50 ÷ 250."}
+    {id:"t4u2-l1-x4", type:"number", q:"Tomás runs a search that returns 250 results. He checks them all and finds 50 relevant ones. What is the search’s **precision**, as a percentage?", answer:20, tol:0, unit:"%", why:"Precision is the number of relevant results divided by the number of all results: 50 ÷ 250 = 0.2 = 20%.", wrongs:[
+      {v:50, tol:0, why:"You entered the number of relevant results, but precision is a share. Divide the 50 by all 250 results."},
+      {v:500, tol:0, why:"You divided the wrong way round: 250 ÷ 50 × 100. For precision, the relevant results go on top: 50 ÷ 250."},
+      {v:80, tol:0, why:"You found the share that was **not** relevant (200 of 250). Precision is the relevant share, so divide 50 by 250."}
     ]},
-    {id:"t4u2-l1-x5", type:"number", q:"Amara knows of 40 key studies on her topic from a published review. Her new search finds 30 of them. Estimate her search’s **recall** as a percentage.", answer:75, tol:0, unit:"%", why:"Recall = relevant items found ÷ all relevant items = 30 ÷ 40 = 0.75 = 75%. Using known items like this is a practical way to estimate recall.", wrongs:[
-      {v:30, tol:0, why:"30 is the number found, not the share. Divide by the 40 that exist."},
-      {v:133, tol:1, why:"That’s 40 ÷ 30, the division the wrong way round. Recall is found ÷ all relevant: 30 ÷ 40."},
-      {v:25, tol:0, why:"25% is the share she **missed** (10 of 40). Recall is the share found."}
+    {id:"t4u2-l1-x5", type:"number", q:"Amara knows of 40 key studies on her topic from a published review. Her new search finds 30 of them. Estimate her search’s **recall** as a percentage.", answer:75, tol:0, unit:"%", why:"Recall is the number of relevant items found divided by the number of all relevant items: 30 ÷ 40 = 0.75 = 75%. Checking against studies you already know is a practical way to estimate it.", wrongs:[
+      {v:30, tol:0, why:"You entered the number of studies Amara found, but recall is a share. Divide the 30 by the 40 key studies that exist."},
+      {v:133, tol:1, why:"You divided the wrong way round: 40 ÷ 30. For recall, divide what she found by all the relevant studies: 30 ÷ 40."},
+      {v:25, tol:0, why:"You found the share that Amara **missed** (10 of 40). Recall is the share that she found."}
     ]},
     {id:"t4u2-l1-x6", type:"order", q:"Put the start of a research search in a sensible order.", items:[
-      {t:"Turn the topic into a question", why:"A question tells you what you’re actually looking for."},
-      {t:"Pick out the two to four concepts", why:"Concepts come from the question; filler and relationship words stay out."},
-      {t:"Read background sources to collect the words experts use", why:"You need the field’s vocabulary before you can list good synonyms."},
-      {t:"Add those words to a concept table of synonyms and variants", why:"The table turns concepts and vocabulary into a plan for the search string."},
-      {t:"Run a first search and note it in your log", why:"Only now is there something to run, and recording it lets you compare later versions."},
-      {t:"Read the best results and add their words to the table", why:"Results teach you vocabulary; this is where the cycle starts again."}
+      {t:"Turn the topic into a question", why:"Start with a question, because it tells you what you’re actually looking for."},
+      {t:"Pick out the two to four concepts", why:"You take the concepts from your question and leave out filler and relationship words."},
+      {t:"Read background sources to collect the words experts use", why:"You need to know the words experts use before you can list good synonyms."},
+      {t:"Add those words to a concept table of synonyms and variants", why:"Once you have your concepts and the experts’ words, the table turns them into a plan for your search string."},
+      {t:"Run a first search and note it in your log", why:"With the table ready, you have something to search for. Note the search in your log so you can compare it with later versions."},
+      {t:"Read the best results and add their words to the table", why:"Good results show you new words to search for. Add them to your table, and the cycle starts again."}
     ]},
     {id:"t4u2-l1-x7", type:"mcq", q:"Which of these belong in a useful search log entry? Choose all that apply.", options:[
-      {t:"The exact search string, copied and pasted", ok:true, why:"Without the exact string you can’t rerun or report the search; small changes alter results."},
-      {t:"The tool and the date", ok:true, why:"Results differ between tools and change over time as new records are added."},
-      {t:"The filters used and the number of results", ok:true, why:"Filters change what you see, and the count lets you compare versions of a search."},
-      {t:"Only the titles of the papers you liked, without the search", why:"You need those too, but on their own they don’t let you repeat or explain how you found them."},
-      {t:"A copy of every result page as a screenshot", why:"Not needed and hard to use. The string, tool, date, filters and count let you rerun the search."}
+      {t:"The exact search string, copied and pasted", ok:true, why:"You need the exact string to rerun or report your search, because even small changes alter the results."},
+      {t:"The tool and the date", ok:true, why:"Different tools give different results, and the results change over time as new records are added."},
+      {t:"The filters used and the number of results", ok:true, why:"Filters change what you see, and the number of results helps you compare versions of a search."},
+      {t:"Only the titles of the papers you liked, without the search", why:"You need the titles too, but on their own they don’t let you repeat the search or explain how you found the papers."},
+      {t:"A copy of every result page as a screenshot", why:"Screenshots are hard to use, and you don’t need them. With the string, tool, date, filters and number of results, you can rerun the search."}
     ]},
     {id:"t4u2-l1-x8", type:"explain", q:"Kofi wants research on “Does homework improve exam results in primary schools?” and types the whole question into a database. Explain why that’s a weak search and what he should do instead.", size:"3–4 sentences", hint:"Which words name the main ideas, and which describe the relationship he expects?", model:"Many research databases match words literally, so filler words and relationship words like “improve” become conditions every result must meet. Papers that found no effect, or that describe it differently, may never say “improve”, so he’d miss exactly the studies that disagree. He should pull out the concepts (homework, exam results, primary schools), list synonyms for each, such as “academic achievement” or “elementary school”, and search with those.", points:["Says databases match words literally, so extra words narrow or hide results", "Explains why the relationship word “improve” should be left out", "Picks out the two to four concepts", "Mentions adding synonyms for each concept"]}
    ],
@@ -257,49 +257,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u2-l2-x1", type:"sort", q:"Starting from `sleep AND adolescents`, will each change usually give more results or fewer?", buckets:["More results","Fewer results"], items:[
-      {t:"Add `OR teenagers` inside the parentheses with adolescents", b:0, why:"OR accepts records with either word, so it broadens the set."},
-      {t:"Add `AND smartphone*`", b:1, why:"AND adds a condition every record must meet, so it narrows."},
-      {t:"Change `adolescents` to `adolescen*` (in a tool that supports truncation)", b:0, why:"Truncation also finds adolescent and adolescence, so it broadens."},
-      {t:"Put `\"sleep quality\"` in quotation marks instead of `sleep`", b:1, why:"A phrase is stricter than a single word: records must contain both words together."},
-      {t:"Add `NOT children`", b:1, why:"NOT removes every record mentioning children, so it narrows (often too much)."},
-      {t:"Search the words only in titles", b:1, why:"Titles contain far fewer words than full records, so fewer records match."}
+      {t:"Add `OR teenagers` inside the parentheses with adolescents", b:0, why:"OR accepts records with either word, so the search gets broader."},
+      {t:"Add `AND smartphone*`", b:1, why:"AND adds a condition that every record has to meet, so the search gets narrower."},
+      {t:"Change `adolescents` to `adolescen*` (in a tool that supports truncation)", b:0, why:"The asterisk also finds “adolescent” and “adolescence”, so the search gets broader."},
+      {t:"Put `\"sleep quality\"` in quotation marks instead of `sleep`", b:1, why:"Records now need both words together as a phrase, which is stricter than asking for one word."},
+      {t:"Add `NOT children`", b:1, why:"NOT removes every record that mentions children, so the search gets narrower, often too much."},
+      {t:"Search the words only in titles", b:1, why:"A title has far fewer words than a full record, so fewer records match."}
     ]},
     {id:"t4u2-l2-x2", type:"mcq", q:"Priya’s concept table has three columns: (nurses, midwives), (burnout, “emotional exhaustion”), (rural). Which string matches the table?", options:[
-      {t:"`(nurses OR midwives) AND (burnout OR \"emotional exhaustion\") AND rural`", ok:true, why:"OR joins words inside each concept and AND joins the concepts, with parentheses making the grouping clear."},
-      {t:"`(nurses AND midwives) OR (burnout AND \"emotional exhaustion\") OR rural`", why:"The operators are swapped. This demands both job titles together and accepts any record that just says “rural”."},
-      {t:"`nurses OR midwives AND burnout OR \"emotional exhaustion\" AND rural`", why:"Without parentheses the tool decides the grouping. PubMed, for example, reads left to right, which gives a very different set from the one intended."},
-      {t:"`\"nurses midwives burnout emotional exhaustion rural\"`", why:"That demands the whole string as one exact phrase, which almost no record contains."}
+      {t:"`(nurses OR midwives) AND (burnout OR \"emotional exhaustion\") AND rural`", ok:true, why:"OR joins the words inside each concept, and AND joins the concepts. The parentheses make the grouping clear."},
+      {t:"`(nurses AND midwives) OR (burnout AND \"emotional exhaustion\") OR rural`", why:"AND and OR are swapped here. The search asks for both job titles together, and it also accepts any record that just says “rural”."},
+      {t:"`nurses OR midwives AND burnout OR \"emotional exhaustion\" AND rural`", why:"Without parentheses, the tool decides how to group the words. PubMed, for example, reads from left to right, so Priya would get a very different set from the one she wants."},
+      {t:"`\"nurses midwives burnout emotional exhaustion rural\"`", why:"The quotation marks ask for all of these words as one exact phrase, and almost no record contains that."}
     ]},
     {id:"t4u2-l2-x3", type:"spot", q:"Ana wants to run this search in PubMed. Tap the parts that break the rules in PubMed’s help.", ask:"breaks a PubMed rule", mono:true, parts:[
-      "(", {t:"teen*", flag:false, why:"“teen” has four letters before the asterisk, which meets PubMed’s minimum of four."},
-      " OR ", {t:"adolescen*", flag:false, why:"A well-chosen stem: finds adolescent, adolescents and adolescence."},
-      ") ", {t:"and", flag:true, why:"PubMed’s help says to type Boolean operators in capitals: `AND`."},
-      " (", {t:"\"screen time\"", flag:false, why:"A correctly quoted phrase."},
-      " OR ", {t:"smartphone*", flag:false, why:"A valid truncation with a long stem."},
-      ") AND ", {t:"sl*", flag:true, why:"Only two letters before the asterisk. PubMed requires at least four (`sleep*` would work)."}
+      "(", {t:"teen*", flag:false, why:"PubMed needs at least four letters before the asterisk, and “teen” has four."},
+      " OR ", {t:"adolescen*", flag:false, why:"Ana chose this stem well. It finds “adolescent”, “adolescents” and “adolescence”."},
+      ") ", {t:"and", flag:true, why:"PubMed’s help says to type Boolean operators in capitals, so Ana needs `AND`."},
+      " (", {t:"\"screen time\"", flag:false, why:"Ana put the quotation marks around the phrase correctly."},
+      " OR ", {t:"smartphone*", flag:false, why:"“Smartphone” is a long stem, so the asterisk works well here."},
+      ") AND ", {t:"sl*", flag:true, why:"There are only two letters before the asterisk, and PubMed requires at least four. `sleep*` would work."}
     ]},
     {id:"t4u2-l2-x4", type:"match", q:"Match each tool to a fact about how its search works.", pairs:[
-      ["Semantic Scholar","Quoted phrases work, but Boolean operators and wildcards don’t","Its FAQ says exactly this, so run several short keyword searches there."],
-      ["PubMed","Truncation needs at least four letters before the asterisk","PubMed’s help gives `colo*` as the example."],
-      ["Google Scholar","`author:` finds papers by a named author","Its help page shows `author:\"d knuth\"` as an example."],
-      ["OpenAlex","Boolean operators must be typed in capitals","AND, OR and NOT in uppercase combine terms in its search."]
+      ["Semantic Scholar","Quoted phrases work, but Boolean operators and wildcards don’t","Semantic Scholar’s FAQ says this, so run several short keyword searches there."],
+      ["PubMed","Truncation needs at least four letters before the asterisk","PubMed’s help gives `colo*` as an example, with four letters before the asterisk."],
+      ["Google Scholar","`author:` finds papers by a named author","Google Scholar’s help page shows `author:\"d knuth\"` as an example."],
+      ["OpenAlex","Boolean operators must be typed in capitals","OpenAlex combines search terms with AND, OR and NOT when you type them in uppercase."]
     ]},
     {id:"t4u2-l2-x5", type:"mcq", q:"Tomás is studying teenagers and wants to avoid studies of young children, so he searches `adolescents NOT children`. What’s the main problem?", options:[
-      {t:"It also removes studies of “children and adolescents”, which he may need", ok:true, why:"NOT removes any record that mentions the word at all, even studies that include his group alongside another."},
-      {t:"NOT isn’t a real Boolean operator", why:"NOT is one of the three standard Boolean operators; the problem is how bluntly it works."},
-      {t:"It will return even more results than searching for `adolescents` on its own", why:"NOT can only remove records, never add them."},
-      {t:"Nothing: NOT is the best way to focus on a group", why:"An age filter, or adding a concept with AND, focuses a search without throwing away mixed-age studies."}
+      {t:"It also removes studies of “children and adolescents”, which he may need", ok:true, why:"NOT removes every record that mentions the word at all. Tomás would lose studies that include teenagers together with children."},
+      {t:"NOT isn’t a real Boolean operator", why:"NOT is one of the three standard Boolean operators. The problem is how bluntly it works."},
+      {t:"It will return even more results than searching for `adolescents` on its own", why:"NOT can only remove records. It never adds any."},
+      {t:"Nothing: NOT is the best way to focus on a group", why:"Tomás could use an age filter or add a concept with AND. Then he wouldn’t throw away studies with mixed ages."}
     ]},
-    {id:"t4u2-l2-x6", type:"number", q:"In a small database, 120 records mention “anxiety”, 80 mention “depression”, and 30 mention both. How many records does `anxiety OR depression` find?", answer:170, tol:0, unit:"records", why:"OR finds records with either word. Add the two sets and subtract the overlap, which would otherwise be counted twice: 120 + 80 − 30 = 170.", wrongs:[
-      {v:200, tol:0, why:"120 + 80 counts the 30 records that mention both words twice. Subtract the overlap once."},
-      {v:30, tol:0, why:"30 is the answer for `anxiety AND depression`: records with both words."},
-      {v:90, tol:0, why:"90 is `anxiety NOT depression` (120 − 30). OR includes the depression-only records too."}
+    {id:"t4u2-l2-x6", type:"number", q:"In a small database, 120 records mention “anxiety”, 80 mention “depression”, and 30 mention both. How many records does `anxiety OR depression` find?", answer:170, tol:0, unit:"records", why:"OR finds records with either word. Add the two sets, then subtract the overlap so it isn’t counted twice: 120 + 80 − 30 = 170.", wrongs:[
+      {v:200, tol:0, why:"You added 120 + 80, which counts the 30 records with both words twice. Subtract the overlap once."},
+      {v:30, tol:0, why:"You found the answer for `anxiety AND depression`, because 30 records mention both words."},
+      {v:90, tol:0, why:"You worked out `anxiety NOT depression` (120 − 30). OR also includes the records that mention only depression."}
     ]},
     {id:"t4u2-l2-x7", type:"mcq", q:"In PubMed, which processes searches left to right, what does `allergy AND cats OR dogs` find?", options:[
-      {t:"Records about allergy and cats, plus every record about dogs, allergy or not", ok:true, why:"Read left to right it becomes `(allergy AND cats) OR dogs`. Writing `allergy AND (cats OR dogs)` gives what was probably meant."},
-      {t:"Records about allergy and either cats or dogs", why:"That needs parentheses: `allergy AND (cats OR dogs)`. Without them PubMed combines allergy with cats first."},
-      {t:"Only records mentioning all three words", why:"That would be `allergy AND cats AND dogs`. The OR accepts dog records on their own."},
-      {t:"An error, because operators can’t be mixed", why:"Mixing operators is normal; parentheses just make the grouping clear."}
+      {t:"Records about allergy and cats, plus every record about dogs, allergy or not", ok:true, why:"PubMed reads this from left to right as `(allergy AND cats) OR dogs`. The person probably meant `allergy AND (cats OR dogs)`."},
+      {t:"Records about allergy and either cats or dogs", why:"You’d need parentheses for this: `allergy AND (cats OR dogs)`. Without them, PubMed combines allergy with cats first."},
+      {t:"Only records mentioning all three words", why:"You’d need `allergy AND cats AND dogs` for this. With OR, a record about dogs is accepted on its own."},
+      {t:"An error, because operators can’t be mixed", why:"It’s normal to mix operators. Parentheses just make the grouping clear."}
     ]},
     {id:"t4u2-l2-x8", type:"explain", q:"Explain why, in a search string, the synonyms for one concept are joined with OR but the different concepts are joined with AND. Use an example.", size:"3–4 sentences", hint:"Think about what each operator does to the set of results.", model:"OR finds records with any of the words, so it broadens: a paper about teenagers counts whether it says “adolescents”, “teenagers” or “youth”. AND finds records with all of the words, so it narrows: a relevant paper must be about sleep and about teenagers and about phones. Parentheses keep each group of synonyms together, as in (adolescen* OR teenager*) AND sleep*, so the tool doesn’t combine them in the wrong order.", points:["Says OR broadens: any of the words will do", "Says AND narrows: every concept must appear", "Gives an example with synonyms in one concept and two or more concepts", "Explains that parentheses group each concept’s synonyms"]}
    ],
@@ -419,47 +419,47 @@ ICA.addUnit({
       ["Which libraries near you hold a particular book","WorldCat","WorldCat combines library catalogs worldwide and shows which libraries hold an item."],
       ["Biomedical studies, searched with MeSH headings","PubMed","PubMed is the National Library of Medicine’s free database, indexed with MeSH."],
       ["Education research, filtered to peer-reviewed work","ERIC","ERIC covers education and has a “Peer reviewed only” filter."],
-      ["Whether a journal is a listed open access journal","DOAJ","DOAJ is an index of open access journals; checking a journal’s listing is a common use."],
-      ["Theses and reports held in university repositories","BASE","BASE, run by Bielefeld University Library, searches what repositories hold."]
+      ["Whether a journal is a listed open access journal","DOAJ","DOAJ is an index of open access journals, and people often use it to check whether a journal is listed."],
+      ["Theses and reports held in university repositories","BASE","BASE is run by Bielefeld University Library and searches what repositories hold."]
     ]},
     {id:"t4u2-l3-x2", type:"mcq", q:"Amara types `(stress OR anxiety) AND nurses` into Semantic Scholar and the results look odd. What’s the most likely reason?", options:[
-      {t:"Semantic Scholar doesn’t treat AND, OR and parentheses as instructions", ok:true, why:"Its FAQ says Boolean operators and wildcards aren’t supported (quoted phrases are). Run short keyword searches there instead."},
-      {t:"The operators must be typed in lowercase letters for Semantic Scholar to use them", why:"Case isn’t the issue; Semantic Scholar doesn’t support Boolean operators at all."},
-      {t:"Semantic Scholar only covers computer science", why:"It covers all fields of science, though mostly English-language work."},
-      {t:"There is no research on stress in nurses", why:"There’s plenty. The search syntax, not the topic, is the problem."}
+      {t:"Semantic Scholar doesn’t treat AND, OR and parentheses as instructions", ok:true, why:"Semantic Scholar’s FAQ says that Boolean operators and wildcards aren’t supported, though quoted phrases are. Amara should run short keyword searches there instead."},
+      {t:"The operators must be typed in lowercase letters for Semantic Scholar to use them", why:"Lowercase letters won’t help Amara, because Semantic Scholar doesn’t support Boolean operators at all."},
+      {t:"Semantic Scholar only covers computer science", why:"Semantic Scholar covers all fields of science, though mostly work in English."},
+      {t:"There is no research on stress in nurses", why:"There’s plenty of research on stress in nurses. The problem is how Amara typed the search."}
     ]},
     {id:"t4u2-l3-x3", type:"sort", q:"Sort each feature. Is it typical of a subject database (such as PubMed or ERIC) or of a broad academic search engine (such as Google Scholar)?", buckets:["Subject database","Broad academic search engine"], items:[
-      {t:"Records tagged with standard subject headings by indexers", b:0, why:"Controlled vocabularies such as MeSH or the ERIC Thesaurus are a hallmark of subject databases."},
-      {t:"Covers a defined set of sources chosen by its producers", b:0, why:"Subject databases select what they index; you can usually see the list."},
-      {t:"Finds theses, preprints and course material from across the web", b:1, why:"Broad engines crawl widely, which is why their results mix many document types."},
-      {t:"Detailed field searching with tags or drop-down menus", b:0, why:"Field-level searching (title, abstract, subject, author) is a core database feature."},
-      {t:"Doesn’t publish a list of what it covers", b:1, why:"Google Scholar gives no full coverage list, so you can’t tell what’s missing."},
-      {t:"Groups copies of a paper from different sites as “All versions”", b:1, why:"Gathering versions from across the web is a Google Scholar feature."}
+      {t:"Records tagged with standard subject headings by indexers", b:0, why:"Subject databases typically use controlled vocabularies, such as MeSH or the ERIC Thesaurus."},
+      {t:"Covers a defined set of sources chosen by its producers", b:0, why:"The producers of a subject database select what goes into it, and you can usually see the list."},
+      {t:"Finds theses, preprints and course material from across the web", b:1, why:"Broad search engines crawl large parts of the web, so their results mix many types of documents."},
+      {t:"Detailed field searching with tags or drop-down menus", b:0, why:"Subject databases let you search one field at a time, such as the title, abstract, subject or author."},
+      {t:"Doesn’t publish a list of what it covers", b:1, why:"Google Scholar doesn’t publish a full list of what it covers, so you can’t tell what’s missing."},
+      {t:"Groups copies of a paper from different sites as “All versions”", b:1, why:"Google Scholar gathers versions of the same paper from across the web."}
     ]},
     {id:"t4u2-l3-x4", type:"mcq", q:"Fatima’s keyword search in a health database misses several papers she knows are relevant, because their authors used unusual terms. What’s the best fix?", options:[
-      {t:"Search the subject heading for her concept, combined with her keywords using OR", ok:true, why:"Headings gather papers whatever words authors used, and keywords still catch records that haven’t been indexed. Together they raise recall."},
-      {t:"Replace all her keywords with the subject heading, so only indexed papers are found", why:"Headings alone miss the newest records and any that are never indexed. Combine them with keywords."},
-      {t:"Switch to Google Scholar only", why:"Google Scholar has no subject headings, so it doesn’t solve the vocabulary problem, and it has its own coverage gaps."},
-      {t:"Add NOT for the unusual terms", why:"NOT removes records, which is the opposite of what she needs."}
+      {t:"Search the subject heading for her concept, combined with her keywords using OR", ok:true, why:"A subject heading finds papers whatever words their authors used, and keywords still catch records that haven’t been indexed. Together they raise recall."},
+      {t:"Replace all her keywords with the subject heading, so only indexed papers are found", why:"With headings alone, Fatima would miss the newest records and any that are never indexed. She should combine them with keywords."},
+      {t:"Switch to Google Scholar only", why:"Google Scholar has no subject headings, so Fatima would still miss papers with unusual terms. It also has its own gaps in coverage."},
+      {t:"Add NOT for the unusual terms", why:"NOT removes records, and Fatima wants to find more of them."}
     ]},
     {id:"t4u2-l3-x5", type:"mcq", q:"What can a university login or public library card typically add to your searching? Choose all that apply.", options:[
-      {t:"Full text of articles and e-books the library pays for", ok:true, why:"Libraries license content their users can read, often from home with a login."},
-      {t:"Access to subscription databases", ok:true, why:"Databases such as PsycInfo or Scopus are usually reached through a library."},
-      {t:"Interlibrary loan for items the library doesn’t hold", ok:true, why:"Libraries can borrow from or request copies from other libraries (Lesson 5)."},
-      {t:"Permission to share your login with friends", why:"Library logins are personal; sharing them breaks the library’s license terms and puts your account at risk."},
-      {t:"Every paper ever published, free", why:"No library licenses everything. This is why open copies and interlibrary loan matter."}
+      {t:"Full text of articles and e-books the library pays for", ok:true, why:"Libraries pay for licenses so their users can read this content, often from home with a login."},
+      {t:"Access to subscription databases", ok:true, why:"You usually need a library to use databases such as PsycInfo or Scopus."},
+      {t:"Interlibrary loan for items the library doesn’t hold", ok:true, why:"Your library can borrow items or request copies from other libraries (Lesson 5)."},
+      {t:"Permission to share your login with friends", why:"Your library login is only for you. Sharing it breaks the library’s license terms and puts your account at risk."},
+      {t:"Every paper ever published, free", why:"No library can license everything, so you’ll sometimes need open copies and interlibrary loan."}
     ]},
     {id:"t4u2-l3-x6", type:"mcq", q:"Kenji searches PubMed using only the MeSH heading for his topic. Why might he miss some of the newest papers?", options:[
-      {t:"The newest records may not have been given MeSH headings yet", ok:true, why:"Indexing takes time, and some records are never indexed with MeSH. Adding keywords with OR catches them."},
-      {t:"MeSH headings only exist for papers published before 2000", why:"MeSH is used for current indexing and updated regularly."},
-      {t:"PubMed hides new papers for a year", why:"PubMed adds new records continually; the gap is in indexing, not in visibility."},
-      {t:"MeSH can’t be searched; it’s only for display", why:"MeSH headings can be searched directly, for example with the [mh] tag."}
+      {t:"The newest records may not have been given MeSH headings yet", ok:true, why:"Indexing takes time, and some records are never indexed with MeSH. Kenji can catch them if he adds keywords with OR."},
+      {t:"MeSH headings only exist for papers published before 2000", why:"MeSH is updated regularly, and new papers are still indexed with it."},
+      {t:"PubMed hides new papers for a year", why:"PubMed adds new records all the time, so new papers aren’t hidden. The delay is in the indexing."},
+      {t:"MeSH can’t be searched; it’s only for display", why:"You can search MeSH headings directly, for example with the [mh] tag."}
     ]},
     {id:"t4u2-l3-x7", type:"mcq", q:"Oluwaseun has no university access and wants a free tool to explore research across all fields, including work from many countries and languages. What’s a fair summary of OpenAlex for this?", options:[
-      {t:"Free and broad, but records are often less complete, so he should check details", ok:true, why:"That matches how librarians describe it: inclusive and free, with gaps such as missing abstracts. Curated subscription databases are often more complete, and he still has to judge quality himself."},
-      {t:"A paid database he can only use through a university", why:"OpenAlex is free to use."},
-      {t:"Complete and fully checked by expert indexers, so he never needs to use another tool", why:"No tool is complete; OpenAlex’s records can be patchy, and quality judgments are up to the user."},
-      {t:"Only useful for computer science", why:"OpenAlex covers all fields."}
+      {t:"Free and broad, but records are often less complete, so he should check details", ok:true, why:"Librarians describe OpenAlex as inclusive and free, with gaps such as missing abstracts. Curated subscription databases are often more complete, and Oluwaseun still has to judge quality himself."},
+      {t:"A paid database he can only use through a university", why:"OpenAlex is free, so Oluwaseun doesn’t need a university to use it."},
+      {t:"Complete and fully checked by expert indexers, so he never needs to use another tool", why:"No tool is complete. OpenAlex’s records can be patchy, and Oluwaseun has to judge the quality himself."},
+      {t:"Only useful for computer science", why:"OpenAlex covers all fields, so it’s useful far beyond computer science."}
     ]},
     {id:"t4u2-l3-x8", type:"explain", q:"Why is Google Scholar described as “an excellent first stop and a poor only stop”?", size:"3–4 sentences", hint:"Think about what it does well, and what you can’t see or control in it.", model:"Google Scholar is free, fast and very broad, so it’s a good way to start and to find what a field is talking about. But it doesn’t say which sources it covers, so you can’t tell what’s missing, and it has no truncation or subject headings. It also mixes peer-reviewed articles with theses, preprints and slides without labeling them. So you should pair it with a subject database such as PubMed or ERIC, or an open index, and search at least two places.", points:["Gives a strength (free, fast, broad)", "Says its coverage isn’t published, so gaps can’t be seen", "Names another limit (limited syntax, no subject headings, or an unlabeled mix of sources)", "Recommends pairing it with a subject database or open index"]}
    ],
@@ -558,58 +558,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u2-l4-x1", type:"sort", q:"Sort each action: backward or forward citation chasing?", buckets:["Backward","Forward"], items:[
-      {t:"Reading a 2019 paper’s reference list", b:0, why:"A reference list points to earlier work the paper cites."},
-      {t:"Clicking “Cited by” under a result in Google Scholar", b:1, why:"Cited by lists newer papers that cite this one."},
-      {t:"Looking up a classic study mentioned in a paper’s introduction", b:0, why:"The introduction discusses earlier work: following it goes back in time."},
-      {t:"Finding newer studies that tried to repeat a famous experiment", b:1, why:"Later replication attempts cite the original, so you find them by going forward."},
-      {t:"Getting an email when a new paper cites one you rely on", b:1, why:"A citation alert is automated forward chasing."},
-      {t:"Checking which sources a review article used", b:0, why:"The review’s sources are in its reference list: backward."}
+      {t:"Reading a 2019 paper’s reference list", b:0, why:"A reference list shows the earlier work that the paper cites, so you’re going back in time."},
+      {t:"Clicking “Cited by” under a result in Google Scholar", b:1, why:"“Cited by” lists newer papers that cite this one, so you’re moving forward in time."},
+      {t:"Looking up a classic study mentioned in a paper’s introduction", b:0, why:"An introduction discusses earlier work, so you go back in time when you follow it."},
+      {t:"Finding newer studies that tried to repeat a famous experiment", b:1, why:"Researchers who repeat an experiment later cite the original, so you find their studies by going forward."},
+      {t:"Getting an email when a new paper cites one you rely on", b:1, why:"A citation alert does your forward chasing automatically, because it tells you about new papers."},
+      {t:"Checking which sources a review article used", b:0, why:"The sources of a review are in its reference list, and they’re older than the review."}
     ]},
     {id:"t4u2-l4-x2", type:"mcq", q:"Mei sees a paper with 412 citations in Google Scholar and 268 in another database. What’s the most likely explanation?", options:[
-      {t:"Each tool counts citations only from the documents it covers", ok:true, why:"Google Scholar also counts theses, preprints and other web documents, so its counts are often higher."},
-      {t:"One of the tools has made a counting error, so its number should be ignored", why:"Different counts are normal; both can be accurate for what each tool covers."},
-      {t:"The paper lost citations after a retraction", why:"Citations don’t disappear when a paper is retracted, and a retraction wouldn’t explain a gap between two tools."},
-      {t:"Citation counts are random", why:"They follow from each tool’s coverage, which is why they differ in predictable ways."}
+      {t:"Each tool counts citations only from the documents it covers", ok:true, why:"Google Scholar also counts citations in theses, preprints and other web documents, so its numbers are often higher."},
+      {t:"One of the tools has made a counting error, so its number should be ignored", why:"It’s normal for the counts to differ. Both can be accurate for the documents each tool covers."},
+      {t:"The paper lost citations after a retraction", why:"A paper keeps its citations when it’s retracted, and a retraction wouldn’t explain why two tools show different numbers."},
+      {t:"Citation counts are random", why:"Citation counts depend on what each tool covers, so the differences between tools are predictable."}
     ]},
     {id:"t4u2-l4-x3", type:"mcq", q:"Paper A (published 1998) has 900 citations. Paper B (published last year) has 12. Both study the same question. What can Sione conclude?", options:[
-      {t:"Not much about quality: A has simply had far longer to collect citations", ok:true, why:"Counts reflect attention, not soundness. Age, field size, criticism and visibility all affect counts. He needs to read both and judge their methods."},
-      {t:"Paper A is more reliable, because far more researchers have cited it", why:"High counts can include criticism, and older papers simply had more time. Counts aren’t quality scores."},
-      {t:"Paper B is probably wrong, because so few researchers have chosen to cite it", why:"A new paper’s low count says nothing about whether it’s right."},
-      {t:"He should only read Paper A", why:"Newer work may update or overturn older findings. Read both."}
+      {t:"Not much about quality: A has simply had far longer to collect citations", ok:true, why:"A citation count shows how much attention a paper got, and doesn’t tell you whether it’s sound. Age, field size, criticism and visibility all affect it. Sione needs to read both papers and judge their methods."},
+      {t:"Paper A is more reliable, because far more researchers have cited it", why:"Some of the 900 citations may be criticism, and an older paper has had more time to collect them. A citation count isn’t a quality score."},
+      {t:"Paper B is probably wrong, because so few researchers have chosen to cite it", why:"Paper B is new, so its low count says nothing about whether it’s right."},
+      {t:"He should only read Paper A", why:"Newer work may update or overturn older findings, so Sione should read both."}
     ]},
     {id:"t4u2-l4-x4", type:"order", q:"Put a round of citation chasing in a sensible order.", items:[
-      {t:"Choose a highly relevant seed paper", why:"Chasing works only as well as the paper you start from."},
-      {t:"Read its introduction and note the key works it cites", why:"Backward first: the introduction explains which earlier work matters."},
-      {t:"Look those works up in a database to get full details", why:"Check the details and get abstracts and links rather than trusting the reference list."},
-      {t:"Open “Cited by” for the seed paper and filter the citing papers", why:"Then go forward to newer work, narrowing a long list."},
-      {t:"Add the new relevant papers to your list and log what you did", why:"Record the round so you know what’s covered."},
-      {t:"Repeat with the best new papers as seeds", why:"The snowball grows from each new good paper until you mostly see papers you already have."}
+      {t:"Choose a highly relevant seed paper", why:"Choose the seed paper carefully, because everything else you find depends on it."},
+      {t:"Read its introduction and note the key works it cites", why:"Go backward first. The introduction explains which earlier work matters."},
+      {t:"Look those works up in a database to get full details", why:"Look up each work to check its details and get the abstract and links. Don’t just trust the reference list."},
+      {t:"Open “Cited by” for the seed paper and filter the citing papers", why:"After going backward, go forward to newer work. Filters help you narrow a long list."},
+      {t:"Add the new relevant papers to your list and log what you did", why:"Keep a record of this round so you know what you’ve covered."},
+      {t:"Repeat with the best new papers as seeds", why:"Each good new paper leads you to more. Keep going until you mostly see papers you already have."}
     ]},
     {id:"t4u2-l4-x5", type:"match", q:"Match each feature to what it does.", pairs:[
-      ["Cited by (Google Scholar)","Lists newer papers that cite this one","Google Scholar’s help: click Cited by to see newer papers that referenced it."],
-      ["Related articles (Google Scholar)","Finds documents similar to this result","Its help suggests Related articles for exploring similar papers."],
-      ["All versions (Google Scholar)","Shows other copies of the same paper on different sites","Useful for finding a freely available copy (Lesson 5)."],
-      ["Similar articles (PubMed)","Compares words in titles, abstracts and MeSH headings to suggest papers","PubMed computes these with a word-weighted algorithm."],
-      ["Create Alert (Semantic Scholar)","Emails you about new papers or citations for an author, paper or topic","Its FAQ describes alerts on author, paper and topic pages."]
+      ["Cited by (Google Scholar)","Lists newer papers that cite this one","Google Scholar’s help says you can click “Cited by” to see newer papers that referenced this one."],
+      ["Related articles (Google Scholar)","Finds documents similar to this result","Google Scholar’s help suggests “Related articles” for exploring similar papers."],
+      ["All versions (Google Scholar)","Shows other copies of the same paper on different sites","“All versions” is useful when you’re looking for a copy you can read for free (Lesson 5)."],
+      ["Similar articles (PubMed)","Compares words in titles, abstracts and MeSH headings to suggest papers","PubMed finds similar articles with an algorithm that compares and weighs their words."],
+      ["Create Alert (Semantic Scholar)","Emails you about new papers or citations for an author, paper or topic","Semantic Scholar’s FAQ describes alerts that you can set on author, paper and topic pages."]
     ]},
     {id:"t4u2-l4-x6", type:"mcq", q:"Lucía wants PubMed to email her every week when new papers match her search. What does she need?", options:[
       {t:"A free My NCBI account, then Create alert below the search box", ok:true, why:"PubMed’s help says you must sign in to My NCBI to use email alerts. The account is free."},
-      {t:"A university subscription to PubMed", why:"PubMed is free; alerts need only a free My NCBI account."},
-      {t:"Nothing: she can save it to the Clipboard and it updates itself", why:"The Clipboard holds items for a short time only (it expires after 8 hours of inactivity). It doesn’t send alerts."},
-      {t:"A paid reference manager", why:"Not needed. Alerts are built into PubMed with a free account."}
+      {t:"A university subscription to PubMed", why:"Lucía doesn’t need a subscription, because PubMed is free. For alerts she only needs a free My NCBI account."},
+      {t:"Nothing: she can save it to the Clipboard and it updates itself", why:"The Clipboard only holds items for a short time (it expires after 8 hours of inactivity), and it doesn’t send alerts."},
+      {t:"A paid reference manager", why:"Alerts are built into PubMed, so Lucía can set them up with a free account and no other tool."}
     ]},
     {id:"t4u2-l4-x7", type:"spot", q:"Dmitri wrote these notes after a workshop. Tap the statements that are wrong.", ask:"is wrong", parts:[
-      {t:"“Cited by” shows newer papers that cite the one I’m reading.", flag:false, why:"Correct: that’s forward chasing."},
+      {t:"“Cited by” shows newer papers that cite the one I’m reading.", flag:false, why:"Dmitri got this one right. Following “Cited by” to newer papers is called forward chasing."},
       " ",
-      {t:"The paper with the most citations is the most reliable one.", flag:true, why:"Counts reflect attention and age, and include criticism. They aren’t quality scores."},
+      {t:"The paper with the most citations is the most reliable one.", flag:true, why:"A citation count reflects attention and age, and it also includes criticism. It isn’t a quality score."},
       " ",
-      {t:"A reference list can only lead to older work.", flag:false, why:"Correct: a paper can only cite what already existed."},
+      {t:"A reference list can only lead to older work.", flag:false, why:"Dmitri got this one right. A paper can only cite work that already existed."},
       " ",
-      {t:"Citation counts are the same in every tool.", flag:true, why:"Each tool counts citations from what it covers, so counts differ."},
+      {t:"Citation counts are the same in every tool.", flag:true, why:"Each tool counts citations only from the documents it covers, so the counts differ."},
       " ",
-      {t:"Once a paper is retracted, nobody cites it any more.", flag:true, why:"Retracted papers often keep being cited, sometimes by authors unaware of the retraction."},
+      {t:"Once a paper is retracted, nobody cites it any more.", flag:true, why:"Retracted papers often keep being cited, sometimes by authors who don’t know about the retraction."},
       " ",
-      {t:"Alerts can bring new matching papers to my inbox.", flag:false, why:"Correct: Google Scholar, PubMed and Semantic Scholar all offer them."}
+      {t:"Alerts can bring new matching papers to my inbox.", flag:false, why:"Dmitri got this one right. Google Scholar, PubMed and Semantic Scholar all offer alerts."}
     ]},
     {id:"t4u2-l4-x8", type:"explain", q:"You have found one excellent 2018 paper on your topic. Explain how you could use it to find both older and newer relevant work, and why this can turn up papers your keyword searches missed.", size:"3–4 sentences", hint:"Citations point in two directions.", model:"I’d chase its citations in both directions. Backward: I’d read its introduction and reference list to find the earlier work it builds on, especially works several good papers cite. Forward: I’d use “Cited by” in Google Scholar or Semantic Scholar to see newer papers that cite it, and search within them for my concepts. This finds papers keyword searches miss, because it follows what researchers actually read and used, not the words in their titles.", points:["Describes backward chasing through the reference list (older work)", "Describes forward chasing with a “Cited by” feature (newer work)", "Explains that citations follow what researchers used, not the words they chose"]}
    ],
@@ -708,56 +708,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u2-l5-x1", type:"sort", q:"Sort each way of getting a paywalled article.", buckets:["Legal route","Not acceptable"], items:[
-      {t:"Opening a repository copy that Unpaywall’s green tab finds", b:0, why:"Unpaywall points to free copies in legal sources such as repositories and open journals."},
-      {t:"Emailing the corresponding author to ask for a copy", b:0, why:"Asking is legal; the author decides what their agreement lets them share."},
-      {t:"Requesting it through a public library’s interlibrary loan", b:0, why:"ILL is a standard library service for getting items from other libraries."},
-      {t:"Downloading it from a shadow library", b:1, why:"Shadow libraries distribute copyrighted papers without permission; using them infringes copyright."},
-      {t:"Using a friend’s university login", b:1, why:"It breaks the library’s license terms and puts your friend’s account at risk."},
-      {t:"Reading the author’s accepted manuscript in their university repository", b:0, why:"Depositing accepted manuscripts in repositories is the “green” open access route."}
+      {t:"Opening a repository copy that Unpaywall’s green tab finds", b:0, why:"Unpaywall points you to free copies in legal places, such as repositories and open journals."},
+      {t:"Emailing the corresponding author to ask for a copy", b:0, why:"It’s legal to ask. The author decides what their agreement lets them share."},
+      {t:"Requesting it through a public library’s interlibrary loan", b:0, why:"Interlibrary loan (ILL) is a standard library service for getting items from other libraries."},
+      {t:"Downloading it from a shadow library", b:1, why:"Shadow libraries distribute copyrighted papers without permission, so using them infringes copyright."},
+      {t:"Using a friend’s university login", b:1, why:"Using someone else’s login breaks the library’s license terms and puts your friend’s account at risk."},
+      {t:"Reading the author’s accepted manuscript in their university repository", b:0, why:"Authors can deposit their accepted manuscripts in a repository. This is called the “green” open access route."}
     ]},
     {id:"t4u2-l5-x2", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Preprint","The authors’ version shared before peer review","Preprints are posted on servers such as arXiv or medRxiv before (or without) peer review."],
-      ["Accepted manuscript","The authors’ final text after peer review, without the publisher’s layout","Also called a postprint; often deposited in repositories."],
-      ["Version of record","The publisher’s final formatted version","The one with the journal’s layout and page numbers."],
-      ["Embargo","A delay before a repository copy can be made public","Publishers may set a period after publication before the accepted manuscript can be free."]
+      ["Preprint","The authors’ version shared before peer review","Authors post preprints on servers such as arXiv or medRxiv before peer review, or without it."],
+      ["Accepted manuscript","The authors’ final text after peer review, without the publisher’s layout","An accepted manuscript is also called a postprint, and authors often deposit it in a repository."],
+      ["Version of record","The publisher’s final formatted version","The version of record has the journal’s layout and page numbers."],
+      ["Embargo","A delay before a repository copy can be made public","Publishers may ask authors to wait for a period after publication before the accepted manuscript can be free."]
     ]},
     {id:"t4u2-l5-x3", type:"order", q:"Put Kenji’s full-text hunt in a sensible order, quickest and easiest first.", items:[
-      {t:"Check Google Scholar for a [PDF] link and All versions", why:"Fast and free; it often finds a repository or author copy."},
-      {t:"Try an open-copy finder or a title search in CORE or BASE", why:"These search open sources that Scholar may have missed."},
-      {t:"Look in his public library’s online databases", why:"If no free copy exists, a library may license it."},
-      {t:"Ask the library for an interlibrary loan", why:"If his library doesn’t have it, it can request it from another library."},
-      {t:"Email the corresponding author", why:"Also worth doing in parallel; authors can often share a copy."}
+      {t:"Check Google Scholar for a [PDF] link and All versions", why:"Google Scholar is fast and free, and it often finds a repository copy or one from the author."},
+      {t:"Try an open-copy finder or a title search in CORE or BASE", why:"These tools search open sources that Google Scholar may have missed."},
+      {t:"Look in his public library’s online databases", why:"If Kenji can’t find a free copy, his library may have a license for the article."},
+      {t:"Ask the library for an interlibrary loan", why:"If Kenji’s library doesn’t have the article, it can request it from another library."},
+      {t:"Email the corresponding author", why:"Authors can often share a copy. Kenji could also write to the author while he tries the other steps."}
     ]},
     {id:"t4u2-l5-x4", type:"mcq", q:"Priya installs Unpaywall. On one article page the tab is gray. What does that mean?", options:[
-      {t:"Unpaywall didn’t find a free legal copy in its index; one might still exist elsewhere", ok:true, why:"Gray means none found by Unpaywall. Try Google Scholar’s All versions, CORE, the library or the author."},
-      {t:"The article has been retracted", why:"The tab’s color is about free copies, not about corrections or retractions."},
-      {t:"No free copy exists anywhere", why:"Unpaywall’s index is large but not complete, so gray isn’t proof."},
-      {t:"The extension is broken", why:"Gray is a normal result meaning no free copy was found."}
+      {t:"Unpaywall didn’t find a free legal copy in its index; one might still exist elsewhere", ok:true, why:"A gray tab means that Unpaywall found no free copy. Priya can still try Google Scholar’s “All versions”, CORE, the library or the author."},
+      {t:"The article has been retracted", why:"The color of the tab tells you about free copies. It says nothing about corrections or retractions."},
+      {t:"No free copy exists anywhere", why:"Unpaywall’s index is large but not complete, so a gray tab doesn’t prove there’s no free copy."},
+      {t:"The extension is broken", why:"The extension is working. Gray is a normal result when Unpaywall finds no free copy."}
     ]},
     {id:"t4u2-l5-x5", type:"mcq", q:"Hana found a free accepted manuscript of a paper. She wants to quote one sentence with a page number. What’s the best approach?", options:[
-      {t:"Use the version of record’s page number if possible; if not, say she used the manuscript", ok:true, why:"The accepted manuscript has the peer-reviewed text but not the journal’s page numbers. Being clear about the version keeps the citation honest."},
-      {t:"Use the manuscript’s page number and present it as if it were the journal’s page number", why:"The manuscript’s pages don’t match the published version, so a reader couldn’t find the quote."},
-      {t:"Don’t use the manuscript at all, because it isn’t peer reviewed", why:"An accepted manuscript has been through peer review; it’s the preprint that hasn’t."},
-      {t:"Quote it without any page number or citation", why:"Quotations always need a citation, and usually a page or location (Unit 4)."}
+      {t:"Use the version of record’s page number if possible; if not, say she used the manuscript", ok:true, why:"The accepted manuscript has the peer-reviewed text but not the journal’s page numbers. If Hana says which version she used, her readers can trust the citation."},
+      {t:"Use the manuscript’s page number and present it as if it were the journal’s page number", why:"The manuscript’s pages don’t match the published version, so readers couldn’t find the quote."},
+      {t:"Don’t use the manuscript at all, because it isn’t peer reviewed", why:"An accepted manuscript has been through peer review. Hana may be thinking of a preprint, which hasn’t."},
+      {t:"Quote it without any page number or citation", why:"A quotation always needs a citation, and usually a page number or location too (Unit 4)."}
     ]},
     {id:"t4u2-l5-x6", type:"spot", q:"Tomás drafted this email to an author. Tap the parts that could cause problems.", ask:"could cause a problem", parts:[
-      {t:"Dear Professor Nakamura,", flag:false, why:"A polite, normal greeting."},
+      {t:"Dear Professor Nakamura,", flag:false, why:"Tomás starts with a polite, normal greeting."},
       " ",
-      {t:"I couldn’t access your 2023 article on coastal erosion through my library.", flag:false, why:"Explains the situation briefly and identifies the article."},
+      {t:"I couldn’t access your 2023 article on coastal erosion through my library.", flag:false, why:"Tomás briefly explains his situation and says which article he needs."},
       " ",
-      {t:"Could you send me a copy for my own study?", flag:false, why:"A clear request for private study, which authors can often help with."},
+      {t:"Could you send me a copy for my own study?", flag:false, why:"Tomás clearly asks for a copy for private study, and authors can often help with that."},
       " ",
-      {t:"I’ll also post it on my public blog so everyone can read it.", flag:true, why:"Public reposting is redistribution the author may not be allowed to approve; it can put them in breach of their agreement."},
+      {t:"I’ll also post it on my public blog so everyone can read it.", flag:true, why:"If Tomás posts the article publicly, he’s redistributing it. The author may not be allowed to approve this and could end up breaking their own agreement."},
       " ",
-      {t:"If that’s difficult, could you send me your university login instead?", flag:true, why:"Logins are personal; sharing one breaks license terms and risks the account."},
+      {t:"If that’s difficult, could you send me your university login instead?", flag:true, why:"A login is personal. If the author shares it, they break the license terms and put their account at risk."},
       " ",
-      {t:"Thank you for your work on this topic.", flag:false, why:"A courteous close."}
+      {t:"Thank you for your work on this topic.", flag:false, why:"Tomás ends his email politely."}
     ]},
     {id:"t4u2-l5-x7", type:"mcq", q:"Fatima needs a 1990s book chapter. Her public library doesn’t hold the book, and no free copy exists. What’s the best next step?", options:[
-      {t:"Ask her public library for an interlibrary loan", ok:true, why:"WorldCat can show which libraries hold the book. ILL is designed for this, and many public libraries offer it, sometimes for a small fee."},
-      {t:"Give up: if her library doesn’t have it, she can’t get it", why:"Interlibrary loan exists exactly for items a library doesn’t hold."},
-      {t:"Download it from a shadow library", why:"That infringes copyright; ILL is a legal route."},
-      {t:"Cite it anyway based on its title", why:"Citing what you haven’t read misrepresents your research."}
+      {t:"Ask her public library for an interlibrary loan", ok:true, why:"Interlibrary loan (ILL) is designed for this situation. WorldCat can show which libraries hold the book, and many public libraries offer ILL, sometimes for a small fee."},
+      {t:"Give up: if her library doesn’t have it, she can’t get it", why:"Fatima can still get the chapter. Libraries offer interlibrary loan for items they don’t hold."},
+      {t:"Download it from a shadow library", why:"Downloading from a shadow library infringes copyright. Interlibrary loan is a legal way to get the chapter."},
+      {t:"Cite it anyway based on its title", why:"If Fatima cites a chapter she hasn’t read, she misrepresents her research."}
     ]},
     {id:"t4u2-l5-x8", type:"explain", q:"A paper is behind a paywall on the journal’s website. Explain why a free, legal copy of it often exists somewhere else.", size:"3–4 sentences", hint:"One paper usually exists in more than one version.", model:"One paper usually exists in several versions. Before peer review the authors may post a preprint on a server like arXiv or medRxiv, and after peer review many authors may, or must, deposit their accepted manuscript in a university repository or an archive like PubMed Central, sometimes after an embargo. Those copies are legal even though the publisher’s version of record is paywalled. Tools like Google Scholar’s “All versions”, Unpaywall or CORE find them.", points:["Says a paper exists in more than one version", "Names the preprint or the accepted manuscript", "Says repositories or archives hold these legally (green open access)", "Names a way to find them"]}
    ],
@@ -774,65 +774,65 @@ ICA.addUnit({
   checkpoint:["t4u2-q02","t4u2-q05","t4u2-q10","t4u2-q12","t4u2-q14","t4u2-q19","t4u2-q21","t4u2-q26","t4u2-q28","t4u2-q31","t4u2-q35","t4u2-q38"],
   cpBank:[
    {id:"t4u2-cp01", lesson:"t4u2-l1", level:1, q:"One column of Kaveh’s concept table holds: **elderly, older adults, seniors, aged**. How should these words be joined in his search string?", options:[
-     {t:"With AND, so every result is clearly about older people", why:"AND would demand all four words in every record, which narrows sharply. Words for the same concept are alternatives."},
-     {t:"With NOT, to keep the results tidy", why:"NOT removes records that mention a word. It would throw out exactly the papers he wants."},
-     {t:"As one phrase in quotation marks", why:"A phrase requires the words side by side in that order, which no paper would contain. Quote only short fixed terms like `\"older adults\"`."},
-     {t:"With OR inside parentheses, because any one of them will do", ok:true, why:"Words in one column are synonyms: OR within a column, AND between columns. Parentheses keep the group together."}]},
+     {t:"With AND, so every result is clearly about older people", why:"AND would ask for all four words in every record, so Kaveh would find far fewer papers. Words for the same concept are alternatives."},
+     {t:"With NOT, to keep the results tidy", why:"NOT removes records that mention a word, so Kaveh would lose the papers he wants."},
+     {t:"As one phrase in quotation marks", why:"A phrase search needs the words side by side in that order, and no paper would contain that. Only quote short fixed terms like `\"older adults\"`."},
+     {t:"With OR inside parentheses, because any one of them will do", ok:true, why:"The words in one column are synonyms, so join them with OR. Use AND between the columns. The parentheses keep each group together."}]},
    {id:"t4u2-cp02", lesson:"t4u2-l2", level:1, q:"Ravi wants records where *food* and *insecurity* appear next to each other, in that order. Which search does that?", options:[
-     {t:"`food AND insecurity`", why:"AND finds both words anywhere in the record, not necessarily together."},
-     {t:"`\"food insecurity\"`", ok:true, why:"Quotation marks make a phrase search: the words must appear together, in that order. It raises precision."},
-     {t:"`food OR insecurity`", why:"OR finds records with either word, which broadens the search a lot."},
+     {t:"`food AND insecurity`", why:"AND finds both words anywhere in the record, so they might not be next to each other."},
+     {t:"`\"food insecurity\"`", ok:true, why:"Quotation marks turn this into a phrase search, so the words must appear together and in that order. A phrase search raises precision."},
+     {t:"`food OR insecurity`", why:"OR finds records with either word, so Ravi’s search would become much broader."},
      {t:"`food* insecurit*`", why:"Truncation finds different word endings. It doesn’t make the words appear together, and some tools don’t support it."}]},
    {id:"t4u2-cp03", lesson:"t4u2-l3", level:1, q:"Nikhil’s library catalog shows that the library subscribes to the journal *Ecology Letters*. But when he types the title of one article from that journal, the catalog finds nothing. What is the most likely reason?", options:[
-     {t:"The article must have been retracted from the journal", why:"Nothing suggests a retraction. The search failed because of what the catalog lists, not because of the article."},
-     {t:"The library doesn’t really have the journal", why:"The catalog says it does. The problem is that the catalog describes the journal, not each article inside it."},
-     {t:"Catalogs list journals, not the articles inside them", ok:true, why:"A catalog lists what a library owns or licenses at the level of titles. Discovery search and databases cover individual articles."},
-     {t:"He needs to add truncation to the words of the article title", why:"Truncation helps match word endings. It can’t find records that the tool doesn’t hold."}]},
+     {t:"The article must have been retracted from the journal", why:"You can’t tell from this search that the article was retracted. The search failed because of what the catalog lists."},
+     {t:"The library doesn’t really have the journal", why:"The catalog says that the library has the journal. The problem is that it describes the journal as a whole and doesn’t list each article inside it."},
+     {t:"Catalogs list journals, not the articles inside them", ok:true, why:"A catalog lists the titles that a library owns or licenses, such as a whole journal. To find individual articles, Nikhil can use discovery search or a database."},
+     {t:"He needs to add truncation to the words of the article title", why:"Truncation helps you match different word endings. It can’t find records that the tool doesn’t hold."}]},
    {id:"t4u2-cp04", lesson:"t4u2-l1", level:2, q:"Zainab’s search returns **120** results, and **48** of them are relevant. Later she learns the database holds **64** relevant papers on her question. What are her search’s precision and recall?", options:[
-     {t:"Precision 75%, recall 40%", why:"These are swapped. Precision is relevant results ÷ all results (48 ÷ 120); recall is relevant results ÷ all relevant items (48 ÷ 64)."},
-     {t:"Precision 53%, recall 75%", why:"53% is 64 ÷ 120, which compares the total relevant in the database with her results. Precision uses only the relevant results she actually got: 48 ÷ 120."},
-     {t:"Precision 40%, recall 53%", why:"Recall divides by all relevant items in the database: 48 ÷ 64 = 75%, not 64 ÷ 120."},
-     {t:"Precision 40%, recall 75%", ok:true, why:"Precision = 48 ÷ 120 = 40% (how clean the results are). Recall = 48 ÷ 64 = 75% (how complete they are)."}]},
+     {t:"Precision 75%, recall 40%", why:"You swapped the two. For precision, divide the relevant results by all results (48 ÷ 120). For recall, divide them by all the relevant papers (48 ÷ 64)."},
+     {t:"Precision 53%, recall 75%", why:"You got 53% from 64 ÷ 120, but 64 is the number of relevant papers in the whole database. For precision, use only the relevant results that Zainab got: 48 ÷ 120."},
+     {t:"Precision 40%, recall 53%", why:"For recall, you divided 64 by 120. Divide the relevant results by all the relevant papers in the database: 48 ÷ 64 = 75%."},
+     {t:"Precision 40%, recall 75%", ok:true, why:"Precision is 48 ÷ 120 = 40%, and it tells Zainab how clean her results are. Recall is 48 ÷ 64 = 75%, and it tells her how complete they are."}]},
    {id:"t4u2-cp05", lesson:"t4u2-l2", level:2, q:"Tunde searches PubMed for `\"night shift nurses\"`. This phrase is not in PubMed’s phrase index. According to PubMed’s help, what happens?", options:[
-     {t:"PubMed returns no results at all", why:"PubMed doesn’t simply fail. It falls back to searching the words separately."},
-     {t:"The quotes are dropped and the words searched separately", ok:true, why:"PubMed checks quoted phrases against its phrase index. If the phrase isn’t there, the quotes are dropped. Search Details shows how a search was translated."},
-     {t:"PubMed adds the phrase to its index and searches it exactly", why:"Searching doesn’t change PubMed’s phrase index. Phrases not in the index are searched as separate words."},
-     {t:"PubMed searches the phrase in titles only", why:"Quotation marks don’t limit a search to titles. Field tags such as `[ti]` do that."}]},
+     {t:"PubMed returns no results at all", why:"Tunde will still get results if the words match. PubMed falls back to searching for the words separately."},
+     {t:"The quotes are dropped and the words searched separately", ok:true, why:"PubMed looks for quoted phrases in its phrase index. If the phrase isn’t there, it drops the quotes. Tunde can open Search Details to see how his search was translated."},
+     {t:"PubMed adds the phrase to its index and searches it exactly", why:"PubMed’s phrase index doesn’t change when you search. If a phrase isn’t in the index, PubMed searches for the separate words."},
+     {t:"PubMed searches the phrase in titles only", why:"Quotation marks don’t limit a search to titles. You need a field tag such as `[ti]` for that."}]},
    {id:"t4u2-cp06", lesson:"t4u2-l2", level:2, q:"Mariam wants *economy*, *economic*, *economics* and *economies* in a tool that supports `*` truncation. Which stem is the best choice?", options:[
-     {t:"`eco*`", why:"Too short: it also finds ecology, ecosystem and many more, so precision falls. In PubMed it would also break the four-letter rule."},
+     {t:"`eco*`", why:"This stem is too short. It also finds ecology, ecosystem and many more words, so precision falls. In PubMed it would also break the four-letter rule."},
      {t:"`economic*`", why:"This misses *economy* and *economies*, because those words don’t start with “economic”."},
-     {t:"`econom*`", ok:true, why:"This stem covers all four forms with little noise. Choose the shortest stem that every form shares, but no shorter."},
+     {t:"`econom*`", ok:true, why:"This stem covers all four forms and brings in few unrelated words. Choose the shortest stem that every form shares, but don’t go any shorter."},
      {t:"`economy*`", why:"This misses *economic*, *economics* and *economies*, which don’t begin with “economy”."}]},
    {id:"t4u2-cp07", lesson:"t4u2-l3", level:3, q:"Ibrahim searched only Google Scholar for his thesis literature review. His supervisor asks, “Which sources does it cover, and what might you have missed?” What is the main problem?", options:[
-     {t:"Its coverage isn’t published, so he should add a subject database", ok:true, why:"Scholar is an excellent first stop and a poor only stop. A thesis review leans toward recall, so a second, field-specific tool is needed, with every search logged."},
-     {t:"Google Scholar contains only preprints, which aren’t peer-reviewed", why:"Scholar includes journal articles, books, theses and preprints. The problem is that its coverage is unknown and its results are unlabeled, not that it lacks articles."},
-     {t:"There is no problem: Google Scholar covers everything other tools do", why:"This is a common misconception. Scholar is broad, but it misses things that subject databases index carefully."},
-     {t:"He used too few search words; a longer string in Scholar would fix it", why:"Scholar’s syntax is limited and adding words usually narrows results. The issue is relying on one tool, not string length."}]},
+     {t:"Its coverage isn’t published, so he should add a subject database", ok:true, why:"Google Scholar is an excellent place to start, but it isn’t enough on its own. A thesis review leans toward recall, so Ibrahim needs a second tool for his field, and he should log every search."},
+     {t:"Google Scholar contains only preprints, which aren’t peer-reviewed", why:"Google Scholar includes journal articles, books, theses and preprints, so it has plenty of articles. The problem is that its coverage is unknown and its results are unlabeled."},
+     {t:"There is no problem: Google Scholar covers everything other tools do", why:"Many people believe this. Google Scholar is broad, but it misses things that subject databases index carefully."},
+     {t:"He used too few search words; a longer string in Scholar would fix it", why:"Google Scholar’s syntax is limited, and adding words usually narrows the results. Ibrahim’s problem is that he relied on one tool."}]},
    {id:"t4u2-cp08", lesson:"t4u2-l4", level:2, q:"Tamsin is chasing the references of a seed paper on youth unemployment. All 40 references are English-language studies from North America. What should she do?", options:[
-     {t:"Nothing: if the authors didn’t cite other studies, none exist", why:"Authors cite selectively, often favoring their own language and well-known work. Missing regions don’t mean missing research."},
-     {t:"Search deliberately for studies from other regions and languages", ok:true, why:"Noticing what’s missing is part of backward chasing. Its limits (selective citing, one language) are reasons to search beyond the list."},
-     {t:"Drop the seed paper, because its reference list is biased", why:"The paper can still be a good seed. Use its references, and fill the gaps with other searches."},
-     {t:"Only use forward chasing from now on, because backward chasing is unreliable", why:"Both directions are useful. Forward chasing finds newer work but won’t fix a gap in region or language by itself."}]},
+     {t:"Nothing: if the authors didn’t cite other studies, none exist", why:"Authors choose what they cite, and they often favor their own language and well-known work. There may be plenty of research from the missing regions."},
+     {t:"Search deliberately for studies from other regions and languages", ok:true, why:"When you chase references backward, also notice what’s missing. Authors cite selectively, and here they cite only one language, so Tamsin should search beyond the list."},
+     {t:"Drop the seed paper, because its reference list is biased", why:"The paper can still be a good seed. Tamsin can use its references and fill the gaps with other searches."},
+     {t:"Only use forward chasing from now on, because backward chasing is unreliable", why:"Both directions are useful. Forward chasing finds newer work, but it won’t fix a gap in region or language by itself."}]},
    {id:"t4u2-cp09", lesson:"t4u2-l4", level:3, q:"Ama finished her literature search in March, at the point where new searches kept returning papers she already had. She kept a search log. She will submit her thesis in October. What should she do before writing up?", options:[
-     {t:"Nothing more: reaching saturation in March means the search is finished", why:"Stopping isn’t the same as finishing. New work appears all the time, and key papers can be corrected or retracted."},
-     {t:"Start a completely new search with different words, because the old one is out of date", why:"There’s no need to start again. The log lets her rerun the same searches and see only what has changed."},
-     {t:"Check only the first page of Google Scholar for anything new", why:"Ranking isn’t a quality judgment, and one tool on one page is far less than her original search."},
-     {t:"Rerun the logged searches and check key papers for retractions", ok:true, why:"A log with exact strings makes rerunning easy. Rechecking before writing up catches new studies and changes in a paper’s status."}]},
+     {t:"Nothing more: reaching saturation in March means the search is finished", why:"Ama had good reason to stop in March, but new work appears all the time, and key papers can be corrected or retracted."},
+     {t:"Start a completely new search with different words, because the old one is out of date", why:"Ama doesn’t need to start again. With her log, she can rerun the same searches and see only what has changed."},
+     {t:"Check only the first page of Google Scholar for anything new", why:"The first page isn’t a selection of the best papers, because ranking isn’t a quality judgment. One page in one tool is also far less than Ama’s original search."},
+     {t:"Rerun the logged searches and check key papers for retractions", ok:true, why:"Ama’s log has the exact strings, so she can easily rerun her searches. Checking again before she writes up catches new studies and changes in a paper’s status."}]},
    {id:"t4u2-cp10", lesson:"t4u2-l5", level:2, q:"Kofi finds a free copy of a paywalled article in two places: on an academic networking site and in the author’s university repository. Which should he prefer, and why?", options:[
-     {t:"The networking site, because more researchers use and share it", why:"Popularity doesn’t make a copy permitted. The publisher doesn’t always allow uploads to commercial networking sites."},
-     {t:"Either one, because any free copy found online is legal to read", why:"Free doesn’t automatically mean legal. Some uploads break publisher agreements."},
-     {t:"The repository, as networking-site uploads aren’t always allowed", ok:true, why:"Institutional repositories hold copies that authors are allowed to deposit (“green” open access). So a repository copy is the safer choice when there is one."},
-     {t:"Neither; he should buy the article from the publisher to be safe", why:"Paying isn’t required when a legal free copy exists. The repository copy is a legal route."}]},
+     {t:"The networking site, because more researchers use and share it", why:"A copy can be popular and still not be permitted. The publisher doesn’t always allow uploads to commercial networking sites."},
+     {t:"Either one, because any free copy found online is legal to read", why:"A free copy isn’t automatically a legal one. Some uploads break the author’s agreement with the publisher."},
+     {t:"The repository, as networking-site uploads aren’t always allowed", ok:true, why:"University repositories hold copies that authors are allowed to deposit (“green” open access). If there’s a repository copy, it’s the safer choice."},
+     {t:"Neither; he should buy the article from the publisher to be safe", why:"Kofi doesn’t have to pay when there’s a legal free copy, and the repository has one."}]},
    {id:"t4u2-cp11", lesson:"t4u2-l5", level:3, q:"Thandiwe is a nurse with a public library card but no university access. She needs health research for a workplace project. Which plan is strongest?", options:[
-     {t:"Search Google Scholar only, and use a shadow library for anything behind a paywall", why:"One tool misses a lot, and shadow libraries infringe copyright. There are legal routes that often work."},
-     {t:"PubMed’s Free full text filter, then library databases, interlibrary loan and authors", ok:true, why:"PubMed is free, carefully indexed for health, and its filter finds free copies. Then her library’s databases, interlibrary loan and author requests follow the legal routes in order."},
-     {t:"Buy every paywalled article she finds, since public libraries can’t help with research", why:"Many public libraries give cardholders access to databases and interlibrary loan. Free copies often exist too."},
-     {t:"Read only abstracts, and cite the papers as if she had read them in full", why:"Citing a paper as if read in full when you’ve seen only the abstract isn’t honest, and legal full-text routes are available."}]},
+     {t:"Search Google Scholar only, and use a shadow library for anything behind a paywall", why:"Thandiwe would miss a lot with only one tool, and shadow libraries infringe copyright. She has legal options that often work."},
+     {t:"PubMed’s Free full text filter, then library databases, interlibrary loan and authors", ok:true, why:"PubMed is free, carefully indexed for health, and has a filter for free copies. After that, Thandiwe can legally try her library’s databases, then interlibrary loan, then the authors."},
+     {t:"Buy every paywalled article she finds, since public libraries can’t help with research", why:"Many public libraries give cardholders access to databases and interlibrary loan. There are often free copies too."},
+     {t:"Read only abstracts, and cite the papers as if she had read them in full", why:"Thandiwe would mislead her readers if she cited a paper as if she’d read all of it. She also has legal ways to get the full text."}]},
    {id:"t4u2-cp12", lesson:"t4u2-l5", level:3, q:"Yuki has tried every legal route for a key paper: no free copy, no library access, interlibrary loan failed and the author hasn’t replied. She can read only the abstract. What is the honest way forward?", options:[
-     {t:"Cite the paper as usual, adding details she guesses from the abstract", why:"Guessing details and citing as if read misrepresents her reading. Abstracts leave out much of the method and the limits."},
-     {t:"Use a shadow library just this once, since every legal route has failed", why:"Failing to find a legal copy doesn’t make copyright infringement acceptable."},
-     {t:"Drop the whole topic, because she can’t read every paper on it", why:"That overreacts. She can still use what she can read and be open about it."},
-     {t:"Work from the abstract and citing papers, and say so openly", ok:true, why:"When full text is out of reach, use the abstract and citing papers carefully, and never present the paper as if you had read it in full."}]},
+     {t:"Cite the paper as usual, adding details she guesses from the abstract", why:"If Yuki guesses details and cites the paper as if she’d read it, she misleads her readers. An abstract leaves out much of the method and the limits."},
+     {t:"Use a shadow library just this once, since every legal route has failed", why:"Shadow libraries infringe copyright, and that doesn’t become acceptable because Yuki couldn’t find a legal copy."},
+     {t:"Drop the whole topic, because she can’t read every paper on it", why:"Yuki doesn’t need to go that far. She can still use what she can read and be open about it."},
+     {t:"Work from the abstract and citing papers, and say so openly", ok:true, why:"When Yuki can’t get the full text, she can use the abstract and citing papers carefully. She should never present the paper as if she had read it in full."}]},
   ],
   codex:[
    {id:"search-strategy", title:"Planning a research search", aka:["search strategy","concept table","keyword grid","search log","precision and recall"], tags:["research","search"],
@@ -1229,248 +1229,248 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"t4u2-q01", lesson:"t4u2-l1", level:1, q:"What is a “concept” when planning a research search?", options:[
-     {t:"One of the two to four main ideas every relevant paper must involve", ok:true, why:"Concepts come from the question, such as phone use, sleep and teenagers."},
-     {t:"Any word that appears in your research question, including linking words", why:"Question words, linking words and relationship words usually stay out of the search."},
-     {t:"The name of the database you search", why:"The tool is where you search, not what you search for."},
-     {t:"A filter such as the year of publication or the language of the paper", why:"Years and languages are better handled as filters, separate from concepts."}
+     {t:"One of the two to four main ideas every relevant paper must involve", ok:true, why:"You take the concepts from your question. They could be phone use, sleep and teenagers, for example."},
+     {t:"Any word that appears in your research question, including linking words", why:"You usually leave question words, linking words and relationship words out of the search."},
+     {t:"The name of the database you search", why:"A database is the place where you search. A concept is something you search for."},
+     {t:"A filter such as the year of publication or the language of the paper", why:"It’s better to set the year and language with filters and keep them separate from your concepts."}
    ]},
    {id:"t4u2-q02", lesson:"t4u2-l1", level:2, q:"Ana’s question is “Do school breakfast programs improve attendance in primary schools?” Which set of concepts is best to search?", options:[
-     {t:"school breakfast programs; attendance; primary schools", ok:true, why:"These are the main ideas. “Do” and “improve” stay out: studies finding no effect may never say “improve”."},
-     {t:"do; improve; attendance", why:"“Do” is a question word and “improve” is a relationship word; including it drops studies that found no change."},
-     {t:"breakfast programs improve attendance", why:"Searching the claim as a phrase would only find papers using those exact words, and biases results toward positive findings."},
-     {t:"education", why:"Far too broad: it would return a huge, mostly irrelevant set."}
+     {t:"school breakfast programs; attendance; primary schools", ok:true, why:"These are Ana’s main ideas. She leaves out “do” and “improve”, because studies that found no effect may never say “improve”."},
+     {t:"do; improve; attendance", why:"“Do” is a question word, and “improve” is a relationship word. If Ana includes “improve”, she loses studies that found no change."},
+     {t:"breakfast programs improve attendance", why:"As a phrase, this would only find papers with those exact words, and it would bias Ana’s results toward positive findings."},
+     {t:"education", why:"“Education” is far too broad. Ana would get a huge number of results, and most would be irrelevant."}
    ]},
    {id:"t4u2-q03", lesson:"t4u2-l1", level:1, q:"Which pair shows a spelling variant you should include in a concept table?", options:[
-     {t:"behaviour and behavior", ok:true, why:"British and American spellings differ; tools may not match both automatically."},
-     {t:"behaviour and attitude", why:"These are different concepts, not spellings of one word."},
-     {t:"behaviour and psychology", why:"Psychology is a broader field, not a spelling variant."},
-     {t:"behavior and AND", why:"AND is an operator, not a variant of a search term."}
+     {t:"behaviour and behavior", ok:true, why:"British and American spellings differ, and a tool may not match both automatically."},
+     {t:"behaviour and attitude", why:"Behavior and attitude are different concepts, so they aren’t two spellings of one word."},
+     {t:"behaviour and psychology", why:"Psychology is a broader field that studies behavior. It isn’t another spelling of the word."},
+     {t:"behavior and AND", why:"AND is an operator that joins search terms. It isn’t another spelling of “behavior”."}
    ]},
    {id:"t4u2-q04", lesson:"t4u2-l1", level:2, q:"A search returns 300 results, of which 60 are relevant. What is its precision?", options:[
-     {t:"20%", ok:true, why:"Precision = relevant ÷ results = 60 ÷ 300 = 20%."},
-     {t:"60%", why:"60 is the count of relevant results, not a percentage of the 300."},
-     {t:"80%", why:"80% is the share that isn’t relevant."},
-     {t:"500%", why:"That’s 300 ÷ 60 × 100, the division the wrong way round."}
+     {t:"20%", ok:true, why:"Precision is the number of relevant results divided by all results: 60 ÷ 300 = 20%."},
+     {t:"60%", why:"There are 60 relevant results, but that’s a count. You need to turn it into a percentage of the 300."},
+     {t:"80%", why:"You found the share that isn’t relevant. Precision is the share that is."},
+     {t:"500%", why:"You divided the wrong way round: 300 ÷ 60 × 100. The relevant results go on top."}
    ]},
    {id:"t4u2-q05", lesson:"t4u2-l1", level:3, q:"Dmitri is starting a systematic review, where missing an eligible study is a serious flaw. Which should his search favor?", options:[
-     {t:"Recall, accepting many irrelevant results to screen", ok:true, why:"Systematic reviews aim to find every eligible study. So completeness matters more than a short, clean result list."},
-     {t:"Precision, so that he only has a small number of relevant results to read", why:"A highly precise search risks missing eligible studies, and this weakens a systematic review."},
-     {t:"Neither: one quick search is enough", why:"Systematic reviews need thorough, documented searches across several sources."},
-     {t:"Whatever gives the fewest results", why:"Few results usually means low recall, the opposite of what he needs."}
+     {t:"Recall, accepting many irrelevant results to screen", ok:true, why:"A systematic review aims to find every eligible study, so completeness matters more than a short, clean list of results."},
+     {t:"Precision, so that he only has a small number of relevant results to read", why:"With a very precise search, Dmitri risks missing eligible studies, and that would weaken his systematic review."},
+     {t:"Neither: one quick search is enough", why:"A systematic review needs thorough, documented searches in several sources."},
+     {t:"Whatever gives the fewest results", why:"A search with few results usually has low recall, and Dmitri needs to avoid missing studies."}
    ]},
    {id:"t4u2-q06", lesson:"t4u2-l1", level:2, q:"Mei asks an AI chatbot for help with her search. Which use is safest?", options:[
-     {t:"Brainstorming synonyms and spelling variants for her concepts", ok:true, why:"Words are easy to test in a real database. Lists of papers are risky because chatbots can invent references."},
-     {t:"Copying the list of papers it suggests straight into her reference list", why:"Chatbots can produce references that look real but don’t exist. Every paper must be checked in a real index."},
-     {t:"Asking it how many studies exist on her topic", why:"It can’t reliably count; only searching the databases tells you."},
-     {t:"Letting it decide which papers are relevant without reading them", why:"Relevance judgments need the papers themselves; summaries can be wrong."}
+     {t:"Brainstorming synonyms and spelling variants for her concepts", ok:true, why:"Mei can easily test words in a real database. Lists of papers are risky, because chatbots can invent references."},
+     {t:"Copying the list of papers it suggests straight into her reference list", why:"Chatbots can produce references that look real but don’t exist. Mei must check every paper in a real index."},
+     {t:"Asking it how many studies exist on her topic", why:"A chatbot can’t count studies reliably. Mei has to search the databases to find out."},
+     {t:"Letting it decide which papers are relevant without reading them", why:"Mei needs the papers themselves to judge whether they’re relevant, because a chatbot’s summary can be wrong."}
    ]},
    {id:"t4u2-q07", lesson:"t4u2-l1", level:1, q:"Why record the exact search string in a search log?", options:[
-     {t:"So you can rerun and report the search; small changes alter the results", ok:true, why:"A missing parenthesis or different word changes what you get, so only the exact string lets you repeat it."},
-     {t:"Because databases delete searches after one use", why:"Some tools keep a history, but your log is what makes searches repeatable and reportable."},
-     {t:"So the database charges you less", why:"Logging has nothing to do with cost."},
-     {t:"It isn’t useful; titles of good papers are enough", why:"Titles show what you found, not how, so you can’t repeat or explain the search."}
+     {t:"So you can rerun and report the search; small changes alter the results", ok:true, why:"If you leave out a parenthesis or change a word, you get different results. You need the exact string to repeat the search."},
+     {t:"Because databases delete searches after one use", why:"Some tools do keep a history of your searches. You still need your own log to repeat and report them."},
+     {t:"So the database charges you less", why:"A search log has no effect on what a database costs."},
+     {t:"It isn’t useful; titles of good papers are enough", why:"The titles show what you found but not how you found it, so you can’t repeat or explain the search."}
    ]},
    {id:"t4u2-q08", lesson:"t4u2-l1", level:3, q:"Sione’s search finds 400 results, but two papers he knows are central to his topic aren’t among them. What should he do first?", options:[
-     {t:"Add the words those two papers use for his concepts to his search", ok:true, why:"Missing known items reveal missing vocabulary; adding their terms raises recall."},
-     {t:"Ignore it, since 400 results is plenty", why:"A large number doesn’t mean good recall; missing key papers shows the search has gaps."},
-     {t:"Add NOT for words in his irrelevant results so the two papers rise to the top", why:"NOT removes records; it won’t bring the missing papers in."},
-     {t:"Search only in titles", why:"That narrows the search further, making it even less likely to find them."}
+     {t:"Add the words those two papers use for his concepts to his search", ok:true, why:"If a search misses papers you know, it’s probably missing the words they use. When Sione adds those words, he raises recall."},
+     {t:"Ignore it, since 400 results is plenty", why:"A search can return many results and still have low recall. Sione’s search missed two key papers, so it has gaps."},
+     {t:"Add NOT for words in his irrelevant results so the two papers rise to the top", why:"NOT only removes records, so it won’t bring the two missing papers in."},
+     {t:"Search only in titles", why:"Searching only in titles narrows the search further, so Sione is even less likely to find the two papers."}
    ]},
    /* Lesson 2 */
    {id:"t4u2-q09", lesson:"t4u2-l2", level:1, q:"Which operator would you use to join synonyms for the same concept?", options:[
-     {t:"OR", ok:true, why:"OR accepts any of the words, which is what you want for synonyms."},
-     {t:"AND", why:"AND would demand every synonym in the same record, finding very few."},
-     {t:"NOT", why:"NOT removes records containing a word."},
-     {t:"Quotation marks", why:"Quotes make a phrase; they don’t combine alternatives."}
+     {t:"OR", ok:true, why:"OR accepts any of the words, and that’s what you want for synonyms."},
+     {t:"AND", why:"AND would ask for every synonym in the same record, so you’d find very few."},
+     {t:"NOT", why:"NOT removes the records that contain a word, so you’d lose papers that use your synonym."},
+     {t:"Quotation marks", why:"Quotation marks make a phrase. They don’t combine alternatives."}
    ]},
    {id:"t4u2-q10", lesson:"t4u2-l2", level:2, q:"Which string correctly searches for nurses or midwives, and burnout?", options:[
      {t:"`(nurses OR midwives) AND burnout`", ok:true, why:"The parentheses group the synonyms, and AND adds the second concept."},
-     {t:"`nurses AND midwives AND burnout`", why:"This demands both job titles in every record, missing studies of only one group."},
-     {t:"`nurses OR midwives OR burnout`", why:"This returns any record about nurses, any about midwives and any about burnout. Most of them are not relevant."},
-     {t:"`(nurses AND midwives) OR burnout`", why:"This accepts every record about burnout in any group."}
+     {t:"`nurses AND midwives AND burnout`", why:"This search asks for both job titles in every record, so it misses studies of only one group."},
+     {t:"`nurses OR midwives OR burnout`", why:"This finds any record about nurses, any about midwives and any about burnout, and most of them aren’t relevant."},
+     {t:"`(nurses AND midwives) OR burnout`", why:"This search accepts every record about burnout, whichever group it’s about."}
    ]},
    {id:"t4u2-q11", lesson:"t4u2-l2", level:1, q:"What does `educat*` find in a tool that supports truncation?", options:[
      {t:"Words starting with “educat”, such as education and educator", ok:true, why:"The asterisk stands for any ending, so it also finds educational."},
-     {t:"Only the exact word “educat”, because the asterisk is ignored", why:"The asterisk is the instruction to include all endings."},
-     {t:"Records that don’t mention education", why:"That would be a NOT search."},
-     {t:"Words that end in “educat”", why:"Truncation varies the end of the word, not the beginning."}
+     {t:"Only the exact word “educat”, because the asterisk is ignored", why:"The tool doesn’t ignore the asterisk. It’s an instruction to include all endings."},
+     {t:"Records that don’t mention education", why:"To leave out records that mention education, you’d use NOT."},
+     {t:"Words that end in “educat”", why:"Truncation changes the end of the word, so the beginning stays the same."}
    ]},
    {id:"t4u2-q12", lesson:"t4u2-l2", level:3, q:"Kenji pastes `(climat* OR \"global warming\") AND farm*` into Semantic Scholar and Google Scholar. What should he expect?", options:[
-     {t:"Neither tool will run it as written; use short keyword searches with a quoted phrase", ok:true, why:"Both support quoted phrases, but not the asterisk, and Semantic Scholar doesn’t support Boolean operators at all."},
-     {t:"Both tools will run it exactly as written", why:"Neither supports truncation, and Semantic Scholar doesn’t support Boolean operators."},
-     {t:"Only the quotation marks will be ignored", why:"Quoted phrases are one of the few things both tools do support."},
-     {t:"Both tools will report a syntax error and refuse to run the search until he removes the parentheses", why:"They usually run the search anyway, which is why unsupported syntax can give odd results without warning."}
+     {t:"Neither tool will run it as written; use short keyword searches with a quoted phrase", ok:true, why:"Both tools support quoted phrases but not the asterisk, and Semantic Scholar doesn’t support Boolean operators at all."},
+     {t:"Both tools will run it exactly as written", why:"Neither tool supports truncation, and Semantic Scholar doesn’t support Boolean operators either."},
+     {t:"Only the quotation marks will be ignored", why:"Quoted phrases are one of the few things in this search that both tools do support."},
+     {t:"Both tools will report a syntax error and refuse to run the search until he removes the parentheses", why:"The tools usually run the search anyway. If they don’t support part of it, Kenji can get odd results without any warning."}
    ]},
    {id:"t4u2-q13", lesson:"t4u2-l2", level:2, q:"PubMed processes searches left to right. What does `diabetes AND diet OR exercise` find there?", options:[
-     {t:"Records on diabetes and diet, plus every record about exercise", ok:true, why:"Left to right it becomes `(diabetes AND diet) OR exercise`. Use `diabetes AND (diet OR exercise)` for the likely meaning."},
-     {t:"Records on diabetes with either diet or exercise", why:"That needs parentheses around `diet OR exercise`."},
-     {t:"Only records mentioning all three words", why:"OR lets exercise records in on their own."},
-     {t:"Nothing, because AND and OR can’t be mixed", why:"Mixing operators is allowed; parentheses control the grouping."}
+     {t:"Records on diabetes and diet, plus every record about exercise", ok:true, why:"PubMed reads this from left to right as `(diabetes AND diet) OR exercise`. The person probably meant `diabetes AND (diet OR exercise)`."},
+     {t:"Records on diabetes with either diet or exercise", why:"You’d need parentheses around `diet OR exercise` for this."},
+     {t:"Only records mentioning all three words", why:"With OR, a record that only mentions exercise is accepted too."},
+     {t:"Nothing, because AND and OR can’t be mixed", why:"You can mix AND and OR in one search. Parentheses control how they’re grouped."}
    ]},
    {id:"t4u2-q14", lesson:"t4u2-l2", level:3, q:"Lucía searches `depression NOT anxiety` to focus on depression. Why might this be a poor choice?", options:[
-     {t:"It also throws away depression studies that measured anxiety", ok:true, why:"Depression and anxiety are often studied together; NOT throws all of those away."},
-     {t:"The NOT operator works in Google but not in databases", why:"Most databases support NOT; the issue is what it removes."},
-     {t:"It will find more results than searching for `depression` on its own", why:"NOT can only remove records."},
-     {t:"There’s nothing wrong with it", why:"NOT is blunt; it often discards relevant work."}
+     {t:"It also throws away depression studies that measured anxiety", ok:true, why:"Depression and anxiety are often studied together, and NOT throws all of those studies away."},
+     {t:"The NOT operator works in Google but not in databases", why:"Most databases support NOT. Think about which records it removes."},
+     {t:"It will find more results than searching for `depression` on its own", why:"NOT can only remove records, so Lucía can’t get more results this way."},
+     {t:"There’s nothing wrong with it", why:"NOT is a blunt tool, and it often throws away relevant work."}
    ]},
    {id:"t4u2-q15", lesson:"t4u2-l2", level:2, q:"Why does `sl*` fail as a truncation in PubMed?", options:[
-     {t:"PubMed requires at least four characters before the asterisk", ok:true, why:"Its help gives `colo*` as an example; `sleep*` would work."},
-     {t:"PubMed doesn’t support truncation", why:"It does, with an asterisk after at least four letters."},
-     {t:"The asterisk must come before the word", why:"Truncation goes at the end of the stem."},
-     {t:"Truncation only works inside quotation marks", why:"Quotes are optional; PubMed truncates unquoted words too."}
+     {t:"PubMed requires at least four characters before the asterisk", ok:true, why:"PubMed’s help gives `colo*` as an example, with four letters before the asterisk. `sleep*` would work too."},
+     {t:"PubMed doesn’t support truncation", why:"PubMed does support truncation, with an asterisk after at least four letters."},
+     {t:"The asterisk must come before the word", why:"In truncation, the asterisk goes at the end of the stem."},
+     {t:"Truncation only works inside quotation marks", why:"You don’t need quotation marks for this, because PubMed also truncates words without them."}
    ]},
    {id:"t4u2-q16", lesson:"t4u2-l2", level:1, q:"Which is a field search?", options:[
-     {t:"`sleep[ti]` in PubMed", ok:true, why:"It looks for sleep in titles only. Field tags limit words to one part of the record, here the title."},
-     {t:"`sleep OR insomnia` in PubMed", why:"That combines terms; it doesn’t restrict where they appear."},
-     {t:"`\"sleep quality\"` in PubMed", why:"That’s a phrase search."},
-     {t:"`sleep*` in PubMed", why:"That’s truncation."}
+     {t:"`sleep[ti]` in PubMed", ok:true, why:"This search looks for “sleep” in titles only. A field tag limits a word to one part of the record."},
+     {t:"`sleep OR insomnia` in PubMed", why:"OR combines the two terms, but it doesn’t limit where they appear in the record."},
+     {t:"`\"sleep quality\"` in PubMed", why:"The quotation marks make this a phrase search."},
+     {t:"`sleep*` in PubMed", why:"The asterisk makes this a truncation search."}
    ]},
    /* Lesson 3 */
    {id:"t4u2-q17", lesson:"t4u2-l3", level:1, q:"What does a library catalog usually list?", options:[
-     {t:"What the library owns or licenses, such as books and journal titles", ok:true, why:"Catalogs describe the library’s holdings; they usually list journals by title, not each article."},
-     {t:"Every journal article ever published, searchable one by one", why:"No catalog does that; article indexes and databases cover articles."},
-     {t:"Only the books currently on loan", why:"It lists the whole collection, with availability."},
-     {t:"Websites and online articles that the librarians recommend to readers", why:"Some libraries keep such guides, but that isn’t the catalog."}
+     {t:"What the library owns or licenses, such as books and journal titles", ok:true, why:"A catalog describes what the library holds. It usually lists journals by title and doesn’t list each article."},
+     {t:"Every journal article ever published, searchable one by one", why:"No catalog lists every article. Article indexes and databases cover articles."},
+     {t:"Only the books currently on loan", why:"A catalog lists the whole collection and shows what’s available."},
+     {t:"Websites and online articles that the librarians recommend to readers", why:"Some libraries do keep guides like this, but they’re separate from the catalog."}
    ]},
    {id:"t4u2-q18", lesson:"t4u2-l3", level:2, q:"Fatima wants to know which libraries near her hold a specific out-of-print book. Which free tool fits best?", options:[
-     {t:"WorldCat", ok:true, why:"WorldCat combines library catalogs worldwide and lists holding libraries by distance."},
-     {t:"PubMed", why:"PubMed indexes biomedical literature, not library holdings."},
-     {t:"Semantic Scholar", why:"It indexes papers, not which libraries hold books."},
-     {t:"DOAJ", why:"DOAJ indexes open access journals."}
+     {t:"WorldCat", ok:true, why:"WorldCat combines library catalogs worldwide and lists the libraries that hold an item, sorted by distance."},
+     {t:"PubMed", why:"PubMed indexes biomedical literature. It doesn’t show what libraries hold."},
+     {t:"Semantic Scholar", why:"Semantic Scholar indexes papers. It doesn’t show which libraries hold a book."},
+     {t:"DOAJ", why:"DOAJ indexes open access journals, so it can’t help Fatima find a book in a library."}
    ]},
    {id:"t4u2-q19", lesson:"t4u2-l3", level:2, q:"What do subject headings such as MeSH add to a search?", options:[
-     {t:"They gather records on a concept whatever words the authors used", ok:true, why:"Indexers assign the same heading to papers on a topic, so differences in wording don’t matter."},
-     {t:"They give access to full text", why:"Headings describe content; they don’t provide access."},
-     {t:"They rank papers by quality", why:"Headings say what a record is about, not how good it is."},
-     {t:"They replace the need for keywords entirely", why:"New and unindexed records lack headings, so combine headings with keywords."}
+     {t:"They gather records on a concept whatever words the authors used", ok:true, why:"Indexers give the same heading to papers on the same topic, so differences in wording don’t matter."},
+     {t:"They give access to full text", why:"A heading describes what a paper is about. It doesn’t give you access to the text."},
+     {t:"They rank papers by quality", why:"A heading tells you what a record is about, but not how good the paper is."},
+     {t:"They replace the need for keywords entirely", why:"New and unindexed records don’t have headings, so combine headings with keywords."}
    ]},
    {id:"t4u2-q20", lesson:"t4u2-l3", level:1, q:"What happened to Microsoft Academic?", options:[
      {t:"It stopped at the end of 2021; OpenAlex launched in 2022 as a free successor", ok:true, why:"The Microsoft Academic Graph stopped updating on December 31, 2021. The nonprofit OurResearch built OpenAlex to replace it."},
-     {t:"It merged into Google Scholar at the end of 2021, which now hosts all of its records", why:"Google Scholar is a separate service; Microsoft Academic was retired."},
-     {t:"It’s still the main free index", why:"It no longer exists."},
-     {t:"It became PubMed", why:"PubMed is run by the US National Library of Medicine and long predates it."}
+     {t:"It merged into Google Scholar at the end of 2021, which now hosts all of its records", why:"Google Scholar is a separate service. Microsoft Academic was retired and didn’t become part of it."},
+     {t:"It’s still the main free index", why:"Microsoft Academic no longer exists, so you can’t use it as an index."},
+     {t:"It became PubMed", why:"PubMed is run by the US National Library of Medicine, and it’s much older than Microsoft Academic."}
    ]},
    {id:"t4u2-q21", lesson:"t4u2-l3", level:3, q:"Priya, a teacher, wants peer-reviewed education research and has no university access. Which plan is strongest?", options:[
-     {t:"Search ERIC with its Peer reviewed only filter, plus Google Scholar or OpenAlex", ok:true, why:"ERIC is free and built for education, with a peer-review filter; a broad tool adds coverage. Use its Thesaurus descriptors too, and log both searches."},
-     {t:"Search Google Scholar only, because it already includes everything that ERIC and other databases have", why:"Scholar doesn’t publish its coverage and lacks subject headings and a peer-review filter."},
-     {t:"Use PubMed, because it’s the biggest free database", why:"PubMed covers biomedicine; ERIC fits education."},
-     {t:"Search DOAJ only", why:"DOAJ covers only open access journals, a small part of education research."}
+     {t:"Search ERIC with its Peer reviewed only filter, plus Google Scholar or OpenAlex", ok:true, why:"ERIC is free, made for education, and has a peer-review filter. A broad tool adds more coverage. Priya should also use ERIC’s Thesaurus descriptors and log both searches."},
+     {t:"Search Google Scholar only, because it already includes everything that ERIC and other databases have", why:"Google Scholar doesn’t publish what it covers, and it has no subject headings or peer-review filter."},
+     {t:"Use PubMed, because it’s the biggest free database", why:"PubMed covers biomedicine. For education research, ERIC is a better fit."},
+     {t:"Search DOAJ only", why:"DOAJ covers only open access journals, and they’re a small part of education research."}
    ]},
    {id:"t4u2-q22", lesson:"t4u2-l3", level:2, q:"Which statement about Google Scholar is accurate?", options:[
-     {t:"It mixes peer-reviewed articles with theses and preprints, without labeling them", ok:true, why:"That’s why each result needs judging; it’s part of Scholar’s breadth."},
-     {t:"It only includes peer-reviewed journal articles", why:"It covers many document types."},
-     {t:"It supports truncation with an asterisk", why:"It has no truncation; it matches some word forms automatically."},
-     {t:"It publishes a full, regularly updated list of all the journals and sources it covers", why:"It doesn’t, so you can’t tell exactly what’s missing."}
+     {t:"It mixes peer-reviewed articles with theses and preprints, without labeling them", ok:true, why:"Google Scholar covers many types of documents, so you need to judge each result yourself."},
+     {t:"It only includes peer-reviewed journal articles", why:"Google Scholar also covers many other types of documents."},
+     {t:"It supports truncation with an asterisk", why:"Google Scholar has no truncation, but it matches some word forms automatically."},
+     {t:"It publishes a full, regularly updated list of all the journals and sources it covers", why:"Google Scholar doesn’t publish a list like this, so you can’t tell what’s missing."}
    ]},
    {id:"t4u2-q23", lesson:"t4u2-l3", level:3, q:"Oluwaseun’s PubMed search uses only the MeSH heading for his topic. A colleague mentions a relevant paper from last month that his search missed. What’s the likely reason and fix?", options:[
-     {t:"New records may not have MeSH headings yet; add keywords with OR alongside the heading", ok:true, why:"Indexing lags behind publication, and keywords catch unindexed records."},
-     {t:"PubMed doesn’t include recent papers; wait a year", why:"PubMed adds records continually; the gap is in MeSH indexing."},
-     {t:"MeSH headings only cover older topics; stop using them", why:"MeSH is current and valuable; just don’t rely on it alone."},
-     {t:"He needs a paid subscription to see recent records", why:"PubMed is free."}
+     {t:"New records may not have MeSH headings yet; add keywords with OR alongside the heading", ok:true, why:"Papers are often published before they’re indexed with MeSH. Keywords catch the records that haven’t been indexed yet."},
+     {t:"PubMed doesn’t include recent papers; wait a year", why:"PubMed adds new records all the time. The delay is in the MeSH indexing."},
+     {t:"MeSH headings only cover older topics; stop using them", why:"MeSH is up to date and valuable. Oluwaseun just shouldn’t rely on it alone."},
+     {t:"He needs a paid subscription to see recent records", why:"PubMed is free, so Oluwaseun doesn’t need a subscription to see recent records."}
    ]},
    {id:"t4u2-q24", lesson:"t4u2-l3", level:1, q:"What is discovery search?", options:[
-     {t:"A library’s single search box across its catalog and licensed databases", ok:true, why:"It searches many of the library’s resources at once."},
-     {t:"A tool that emails you when new papers match your search", why:"That describes a search alert. Discovery search is a library’s single search box."},
-     {t:"Any Google search", why:"Discovery search is a library service."},
-     {t:"An AI tool that searches every database at once and writes the literature review for you", why:"Discovery systems search and link; they don’t write reviews."}
+     {t:"A library’s single search box across its catalog and licensed databases", ok:true, why:"With discovery search, you search many of the library’s resources at once."},
+     {t:"A tool that emails you when new papers match your search", why:"A tool that emails you about new papers is a search alert. Discovery search is a library’s single search box."},
+     {t:"Any Google search", why:"Google isn’t part of this. Discovery search is a service that a library offers."},
+     {t:"An AI tool that searches every database at once and writes the literature review for you", why:"Discovery search finds sources and links you to them. It doesn’t write reviews."}
    ]},
    /* Lesson 4 */
    {id:"t4u2-q25", lesson:"t4u2-l4", level:1, q:"What is forward citation chasing?", options:[
-     {t:"Finding later papers that cite a paper you already have", ok:true, why:"For example, using a “Cited by” link."},
-     {t:"Reading a paper’s reference list", why:"That’s backward chasing."},
-     {t:"Searching for the next issue of a journal", why:"That’s a table-of-contents alert, not citation chasing."},
-     {t:"Sorting results by date", why:"Sorting doesn’t follow citations."}
+     {t:"Finding later papers that cite a paper you already have", ok:true, why:"You can do this with a “Cited by” link, for example."},
+     {t:"Reading a paper’s reference list", why:"When you read a reference list, you go back to earlier work, so it’s backward chasing."},
+     {t:"Searching for the next issue of a journal", why:"You’d use a table-of-contents alert to hear about the next issue. It has nothing to do with citations."},
+     {t:"Sorting results by date", why:"Sorting changes the order of your results, but it doesn’t follow any citations."}
    ]},
    {id:"t4u2-q26", lesson:"t4u2-l4", level:2, q:"Hana has a 2016 seed paper and wants to see whether later studies confirmed its findings. Where should she look?", options:[
-     {t:"The seed paper’s “Cited by” list, filtered for her concepts", ok:true, why:"Later studies testing the findings would cite the seed paper."},
-     {t:"The seed paper’s reference list", why:"References are older than the paper, so they can’t include later studies."},
-     {t:"The seed paper’s keywords only", why:"Keywords help searching but don’t point to studies that tested this one."},
-     {t:"The journal’s homepage", why:"A homepage won’t show later work from other journals."}
+     {t:"The seed paper’s “Cited by” list, filtered for her concepts", ok:true, why:"Later studies that test the findings would cite the seed paper, so they appear in this list."},
+     {t:"The seed paper’s reference list", why:"The references are older than the paper, so they can’t include later studies."},
+     {t:"The seed paper’s keywords only", why:"Keywords help you search, but they don’t lead Hana to the studies that tested this paper."},
+     {t:"The journal’s homepage", why:"The journal’s homepage won’t show Hana later work from other journals."}
    ]},
    {id:"t4u2-q27", lesson:"t4u2-l4", level:1, q:"Which part of a seed paper is the best place to start backward chasing?", options:[
-     {t:"The introduction or literature review", ok:true, why:"That’s where authors explain which earlier work matters. It shows which references are central rather than passing mentions."},
-     {t:"The acknowledgments and funding statement", why:"Acknowledgments thank people and funders; they don’t discuss earlier research."},
-     {t:"The author biographies", why:"Biographies describe the authors, not the research they built on."},
-     {t:"The figures", why:"Figures show results, not the earlier work."}
+     {t:"The introduction or literature review", ok:true, why:"In the introduction or literature review, authors explain which earlier work matters. You can see which references are central and which are only mentioned in passing."},
+     {t:"The acknowledgments and funding statement", why:"In the acknowledgments, authors thank people and funders. They don’t discuss earlier research there."},
+     {t:"The author biographies", why:"The biographies describe the authors. They don’t tell you which research the authors built on."},
+     {t:"The figures", why:"The figures show the paper’s own results, so they don’t lead you to the earlier work."}
    ]},
    {id:"t4u2-q28", lesson:"t4u2-l4", level:3, q:"A paper shows 512 citations in Google Scholar and 301 in Scopus. Ana concludes one tool must be wrong. What should you tell her?", options:[
-     {t:"Both can be right: each counts only citations from the documents it covers", ok:true, why:"Different coverage, not error, explains most of the gap. Google Scholar covers more document types."},
-     {t:"Google Scholar is right, because Scopus misses citations from its own journals", why:"Scopus isn’t making an error: it counts citations only from the documents it covers. The gap comes mainly from different coverage."},
-     {t:"Scopus is always right", why:"Its count reflects its own coverage; neither is “the” true count."},
-     {t:"The paper must have been retracted", why:"Retraction doesn’t remove citations or explain a gap between tools."}
+     {t:"Both can be right: each counts only citations from the documents it covers", ok:true, why:"The two tools cover different documents, and that explains most of the gap. Google Scholar covers more document types."},
+     {t:"Google Scholar is right, because Scopus misses citations from its own journals", why:"Scopus isn’t making an error. It counts citations only from the documents it covers, and the gap comes mainly from this difference in coverage."},
+     {t:"Scopus is always right", why:"The Scopus count depends on what Scopus covers. Neither tool has the one “true” count."},
+     {t:"The paper must have been retracted", why:"A paper keeps its citations after a retraction, so this wouldn’t explain a gap between tools."}
    ]},
    {id:"t4u2-q29", lesson:"t4u2-l4", level:2, q:"What does Semantic Scholar mean by a “highly influential citation”?", options:[
-     {t:"A citation its model judges to have strongly shaped the citing paper", ok:true, why:"A machine-learning model flags these; its FAQ notes it depends on full-text access."},
-     {t:"A citation from a famous researcher", why:"It’s about the role of the citation in the paper, not the citer’s fame."},
-     {t:"Any citation in a top journal", why:"The journal doesn’t decide it."},
-     {t:"A citation that appears in a paper which has passed peer review at least twice", why:"Citations aren’t peer reviewed separately."}
+     {t:"A citation its model judges to have strongly shaped the citing paper", ok:true, why:"A machine-learning model marks these citations. Semantic Scholar’s FAQ notes that it depends on having access to the full text."},
+     {t:"A citation from a famous researcher", why:"The label is about how the citation is used in the paper. It doesn’t matter how famous the researcher is."},
+     {t:"Any citation in a top journal", why:"The label doesn’t depend on which journal the citation is in."},
+     {t:"A citation that appears in a paper which has passed peer review at least twice", why:"Citations don’t go through a peer review of their own."}
    ]},
    {id:"t4u2-q30", lesson:"t4u2-l4", level:2, q:"What does PubMed need before it will email you alerts for a saved search?", options:[
      {t:"A free My NCBI account", ok:true, why:"PubMed’s help says you must sign in to My NCBI to use email alerts."},
-     {t:"A university subscription", why:"PubMed and My NCBI are free."},
-     {t:"Nothing; the Clipboard sends alerts", why:"The Clipboard is temporary and sends nothing."},
-     {t:"A reference manager", why:"Not needed for alerts."}
+     {t:"A university subscription", why:"PubMed and My NCBI are free, so you don’t need a subscription."},
+     {t:"Nothing; the Clipboard sends alerts", why:"The Clipboard only stores items for a short time, and it doesn’t send anything."},
+     {t:"A reference manager", why:"You don’t need a reference manager to get alerts from PubMed."}
    ]},
    {id:"t4u2-q31", lesson:"t4u2-l4", level:3, q:"Tomás has done four rounds of citation chasing and several database searches. Almost every new result is a paper he already has. What does that suggest?", options:[
-     {t:"He’s probably near saturation, so he can stop searching widely and keep alerts on", ok:true, why:"Repeated results are a sign he has covered the field; alerts keep it up to date. He should also log what he did."},
-     {t:"His searches are broken", why:"Repeats are expected once coverage is good."},
-     {t:"He should switch topics", why:"Nothing suggests the topic is wrong."},
-     {t:"He must keep searching until no tool he can find shows any new results at all", why:"That point may never come; for most projects, saturation plus alerts is enough."}
+     {t:"He’s probably near saturation, so he can stop searching widely and keep alerts on", ok:true, why:"When the same papers keep coming up, Tomás has probably covered the field. Alerts will keep his search up to date, and he should also log what he did."},
+     {t:"His searches are broken", why:"His searches are working. You can expect repeats once you’ve covered a topic well."},
+     {t:"He should switch topics", why:"Tomás doesn’t need a new topic. Repeated results don’t mean that there’s a problem with it."},
+     {t:"He must keep searching until no tool he can find shows any new results at all", why:"Tomás may never reach that point. For most projects, it’s enough to reach saturation and set up alerts."}
    ]},
    {id:"t4u2-q32", lesson:"t4u2-l4", level:1, q:"Which is a reason a high citation count doesn’t prove a paper is good?", options:[
-     {t:"Papers are also cited to criticize them, and older papers have had more time to be cited", ok:true, why:"Counts reflect attention and age, not soundness."},
-     {t:"Citation counts are invented by publishers, who raise them to help sell journal subscriptions", why:"They’re counted from reference lists, but they measure attention, not quality."},
-     {t:"Only bad papers get cited", why:"Good and bad papers are both cited."},
-     {t:"Counts are always identical across tools", why:"They differ by tool, and that isn’t the reason they can’t prove quality."}
+     {t:"Papers are also cited to criticize them, and older papers have had more time to be cited", ok:true, why:"A citation count reflects attention and age. It doesn’t tell you whether the research is sound."},
+     {t:"Citation counts are invented by publishers, who raise them to help sell journal subscriptions", why:"Citations are counted from reference lists, so publishers don’t invent them. But they measure attention and not quality."},
+     {t:"Only bad papers get cited", why:"Both good and bad papers get cited."},
+     {t:"Counts are always identical across tools", why:"The counts differ from tool to tool. Even if they were identical, they wouldn’t prove that a paper is good."}
    ]},
    /* Lesson 5 */
    {id:"t4u2-q33", lesson:"t4u2-l5", level:1, q:"What is an accepted manuscript?", options:[
-     {t:"The authors’ final text after peer review, without the publisher’s formatting", ok:true, why:"It has the peer-reviewed content but not the journal’s layout or page numbers."},
-     {t:"The version the authors share before peer review, which is often called a preprint", why:"That’s a preprint."},
-     {t:"The publisher’s final formatted version", why:"That’s the version of record."},
-     {t:"A rejected paper", why:"“Accepted” means the journal accepted it."}
+     {t:"The authors’ final text after peer review, without the publisher’s formatting", ok:true, why:"An accepted manuscript has the peer-reviewed content, but not the journal’s layout or page numbers."},
+     {t:"The version the authors share before peer review, which is often called a preprint", why:"The version that authors share before peer review is a preprint. An accepted manuscript comes later."},
+     {t:"The publisher’s final formatted version", why:"The publisher’s final formatted version is called the version of record."},
+     {t:"A rejected paper", why:"The word “accepted” means that the journal said yes to the paper."}
    ]},
    {id:"t4u2-q34", lesson:"t4u2-l5", level:2, q:"Unpaywall shows a green tab on an article page. What does that mean?", options:[
-     {t:"It found a free legal copy, which you can open by clicking the tab", ok:true, why:"Green means a free copy was found in its index of legal open sources."},
-     {t:"The article is retracted", why:"The tab is about free copies, not retraction status."},
-     {t:"You must pay to read it", why:"Gray would mean no free copy found; green means one was."},
-     {t:"The article isn’t peer reviewed", why:"The tab doesn’t judge peer review."}
+     {t:"It found a free legal copy, which you can open by clicking the tab", ok:true, why:"The tab turns green when Unpaywall finds a free copy in its index of legal open sources."},
+     {t:"The article is retracted", why:"The tab tells you about free copies. It doesn’t show whether an article was retracted."},
+     {t:"You must pay to read it", why:"You don’t have to pay, because green means that Unpaywall found a free copy. If it hadn’t, the tab would be gray."},
+     {t:"The article isn’t peer reviewed", why:"The tab doesn’t tell you anything about peer review."}
    ]},
    {id:"t4u2-q35", lesson:"t4u2-l5", level:3, q:"Mei can’t get a paper: no free copy, and her library doesn’t subscribe. A classmate suggests a shadow library. What’s the best response?", options:[
-     {t:"Decline; ask the library for an interlibrary loan and email the author instead", ok:true, why:"Shadow libraries infringe copyright; ILL and author requests are legal and often work."},
-     {t:"Use it, since everyone does", why:"Popularity doesn’t change copyright law, and courts in several countries have ruled against these sites."},
-     {t:"Use it, but leave the paper out of her reference list so nobody can tell where it came from", why:"Not citing a source you used is a separate problem, and the download still infringes copyright."},
-     {t:"Borrow a friend’s login instead", why:"That breaks library license terms and risks the friend’s account."}
+     {t:"Decline; ask the library for an interlibrary loan and email the author instead", ok:true, why:"Shadow libraries infringe copyright. Interlibrary loan and a request to the author are legal, and they often work."},
+     {t:"Use it, since everyone does", why:"Copyright law still applies when many people use a site. Courts in several countries have ruled against shadow libraries."},
+     {t:"Use it, but leave the paper out of her reference list so nobody can tell where it came from", why:"If Mei hides a source she used, she creates a second problem. The download still infringes copyright."},
+     {t:"Borrow a friend’s login instead", why:"Using a friend’s login breaks the library’s license terms and puts the friend’s account at risk."}
    ]},
    {id:"t4u2-q36", lesson:"t4u2-l5", level:1, q:"What is interlibrary loan?", options:[
-     {t:"Your library getting a book or article for you from another library", ok:true, why:"It extends your library’s collection; some libraries charge a fee."},
-     {t:"Borrowing money from a library", why:"It’s about items, not money."},
-     {t:"Downloading from a shadow library", why:"Shadow libraries are unauthorized; ILL is a legal library service."},
-     {t:"Lending your library card to a friend at another library so they can borrow", why:"Library cards are personal."}
+     {t:"Your library getting a book or article for you from another library", ok:true, why:"With interlibrary loan, you can get items that your own library doesn’t have. Some libraries charge a fee."},
+     {t:"Borrowing money from a library", why:"With interlibrary loan, you get books and articles. It has nothing to do with money."},
+     {t:"Downloading from a shadow library", why:"Shadow libraries share papers without permission. Interlibrary loan is a legal library service."},
+     {t:"Lending your library card to a friend at another library so they can borrow", why:"A library card is personal, so you shouldn’t lend it to anyone."}
    ]},
    {id:"t4u2-q37", lesson:"t4u2-l5", level:2, q:"Why might a free copy of a paper in a university repository appear only months after the journal published it?", options:[
-     {t:"The publisher set an embargo on the accepted manuscript", ok:true, why:"Publishers often set an embargo period. The accepted manuscript can be made public in a repository only after this period ends."},
-     {t:"Repositories only update once a year", why:"Timing usually follows publisher policy, not a fixed schedule."},
-     {t:"The paper had to be peer reviewed again", why:"Repository copies aren’t re-reviewed."},
-     {t:"Free copies are always illegal until a court approves them", why:"Repository copies are legal when they follow the publisher’s policy."}
+     {t:"The publisher set an embargo on the accepted manuscript", ok:true, why:"Publishers often set an embargo period. The accepted manuscript can only go public in a repository after this period ends."},
+     {t:"Repositories only update once a year", why:"Repositories don’t follow a fixed schedule like this. The timing usually depends on the publisher’s policy."},
+     {t:"The paper had to be peer reviewed again", why:"A paper isn’t peer reviewed again when it goes into a repository."},
+     {t:"Free copies are always illegal until a court approves them", why:"A repository copy is legal when it follows the publisher’s policy. No court has to approve it."}
    ]},
    {id:"t4u2-q38", lesson:"t4u2-l5", level:3, q:"Kenji found a preprint that exactly matches his argument, posted two years ago. What should he check before relying on it?", options:[
-     {t:"Whether a peer-reviewed version has been published since", ok:true, why:"Preprints aren’t peer reviewed, results can change before publication, and some are never published. If one has, check whether the results changed."},
-     {t:"Nothing, because preprints are final once they have been posted online", why:"Preprints come before peer review and can change."},
-     {t:"Only the number of downloads", why:"Popularity doesn’t show whether it passed peer review."},
-     {t:"Whether it’s in PDF format", why:"The file format says nothing about its status."}
+     {t:"Whether a peer-reviewed version has been published since", ok:true, why:"Preprints aren’t peer reviewed, results can change before publication, and some are never published. If Kenji finds a published version, he should check whether the results changed."},
+     {t:"Nothing, because preprints are final once they have been posted online", why:"Preprints are posted before peer review, and they can still change."},
+     {t:"Only the number of downloads", why:"Many people may have downloaded the preprint, but that doesn’t show whether it passed peer review."},
+     {t:"Whether it’s in PDF format", why:"Any version of a paper can be a PDF, so the file format tells Kenji nothing about its status."}
    ]},
    {id:"t4u2-q39", lesson:"t4u2-l5", level:2, q:"Which is the most sensible first step when you hit a paywall?", options:[
-     {t:"Check Google Scholar’s [PDF] link and All versions for a free legal copy", ok:true, why:"It’s quick, free, and often finds a repository or author copy."},
-     {t:"Pay for the article immediately", why:"Free legal routes often work; try them first."},
-     {t:"Give up on the paper", why:"Several legal routes remain: open copies, libraries, ILL and the author."},
-     {t:"Search a shadow library", why:"That infringes copyright and isn’t an acceptable route."}
+     {t:"Check Google Scholar’s [PDF] link and All versions for a free legal copy", ok:true, why:"Google Scholar is quick and free, and it often finds a repository copy or one from the author."},
+     {t:"Pay for the article immediately", why:"You can often get a paper for free and legally, so try that before you pay."},
+     {t:"Give up on the paper", why:"You still have several legal options: open copies, libraries, interlibrary loan and the author."},
+     {t:"Search a shadow library", why:"Shadow libraries infringe copyright, so don’t use them to get around a paywall."}
    ]},
    {id:"t4u2-q40", lesson:"t4u2-l5", level:3, q:"Amara has an accepted manuscript of a paper and wants to post it on her public blog so others can read it. What should she know?", options:[
-     {t:"Reposting may not be allowed; link to the repository copy instead", ok:true, why:"Whether a version may be shared, and where, depends on the publisher’s policy. Linking avoids redistributing it."},
-     {t:"Anything free to read is free to repost", why:"Free to read isn’t the same as free to redistribute; licenses and policies differ."},
-     {t:"Accepted manuscripts aren’t covered by copyright", why:"They’re covered by copyright like any other version."},
-     {t:"She can repost it, but must convert it to a different file format first", why:"The file format doesn’t change the rights."}
+     {t:"Reposting may not be allowed; link to the repository copy instead", ok:true, why:"The publisher’s policy decides whether a version may be shared, and where. If Amara links to the repository copy, she doesn’t redistribute it."},
+     {t:"Anything free to read is free to repost", why:"You may be allowed to read something for free but not to share it again. Licenses and policies differ."},
+     {t:"Accepted manuscripts aren’t covered by copyright", why:"Copyright covers an accepted manuscript like any other version of the paper."},
+     {t:"She can repost it, but must convert it to a different file format first", why:"Amara doesn’t get any new rights by changing the file format."}
    ]}
   ]
 });

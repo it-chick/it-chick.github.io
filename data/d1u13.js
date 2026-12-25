@@ -161,41 +161,41 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l1-x1", after:3, type:"match", q:"Match each movement to the job it does.", pairs:[["A heart grows when you tap it","Feedback","It shows the tap was noticed."],["A Play icon turns into Pause","Change of state","It shows what the button now does."],["A new screen slides in from the right","Where am I going?","It shows you moved forward."],["A dot pulses once on a new message","Attention","It points to something new."]]},
+    {id:"d1u13-l1-x1", after:3, type:"match", q:"Match each movement to the job it does.", pairs:[["A heart grows when you tap it","Feedback","The heart shows you that the app noticed your tap."],["A Play icon turns into Pause","Change of state","The icon shows you what the button does now."],["A new screen slides in from the right","Where am I going?","The movement shows you that you went forward."],["A dot pulses once on a new message","Attention","The dot points to something new."]]},
     {id:"d1u13-l1-x2", after:4, type:"mcq", q:"Cartoons drawn “on twos” for 24 fps film show how many different drawings each second?", options:[
-      {t:"12", ok:true, why:"Each drawing is held for two of the 24 frames."},
-      {t:"24", why:"That is the film’s frame rate; on twos, each drawing fills two frames."},
-      {t:"48", why:"That would need two drawings per frame."},
-      {t:"Only 2", why:"“Twos” means each drawing lasts two frames, not two drawings a second."}
+      {t:"12", ok:true, why:"Each drawing is held for two of the 24 frames, so you need 12."},
+      {t:"24", why:"24 is the frame rate of the film. On twos, each drawing fills two frames."},
+      {t:"48", why:"For 48, you’d need two drawings per frame."},
+      {t:"Only 2", why:"“Twos” means that each drawing lasts two frames, not that there are two drawings a second."}
     ]},
     {id:"d1u13-l1-x3", after:5, type:"mcq", q:"What is a keyframe?", options:[
-      {t:"A frame showing an important moment, like a move’s end", ok:true, why:"Yes. A keyframe shows an important moment, and the in-betweens fill the gaps between keyframes."},
-      {t:"Any of the many frames that come in the middle of a movement", why:"Those are usually in-betweens."},
-      {t:"The first frame of every video", why:"A first frame can be a keyframe, but so can many others."},
-      {t:"A frame with a key or lock symbol", why:"The word means an important frame, not a picture of a key."}
+      {t:"A frame showing an important moment, like a move’s end", ok:true, why:"A keyframe shows an important moment, and the in-betweens fill the gaps between keyframes."},
+      {t:"Any of the many frames that come in the middle of a movement", why:"The frames in the middle of a movement are usually in-betweens."},
+      {t:"The first frame of every video", why:"The first frame can be a keyframe, but many others can be keyframes too."},
+      {t:"A frame with a key or lock symbol", why:"“Key” means important here. It has nothing to do with a picture of a key."}
     ]},
     {id:"d1u13-l1-x4", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-ink" x="10" y="20" width="60" height="60" stroke-width="2.5"/><circle class="d-rose" cx="26" cy="64" r="8" stroke-width="1.5"/><rect class="d-panel" x="80" y="20" width="60" height="60" stroke-width="1" stroke-dasharray="3 3"/><circle class="d-rose" cx="110" cy="50" r="8" stroke-width="1.5"/><rect class="d-panel" x="150" y="20" width="60" height="60" stroke-width="1" stroke-dasharray="3 3"/><circle class="d-rose" cx="180" cy="38" r="8" stroke-width="1.5"/><rect class="d-ink" x="220" y="20" width="60" height="60" stroke-width="2.5"/><circle class="d-rose" cx="250" cy="34" r="8" stroke-width="1.5"/><text x="40" y="100" text-anchor="middle" class="s">A</text><text x="110" y="100" text-anchor="middle" class="s">B</text><text x="180" y="100" text-anchor="middle" class="s">C</text><text x="250" y="100" text-anchor="middle" class="s">D</text></svg>', alt:"Four frames, A to D. A and D have thick outlines; B and C have thin dashed outlines. A ball rises from low left in A to high in D.", q:"In this strip, which frames are the in-betweens?", options:[
-      {t:"A and D", why:"These start and end the move: they are the keyframes."},
-      {t:"B and C", ok:true, why:"They fill the gap between the two keyframes, A and D."},
-      {t:"Only D", why:"D is where the move ends, so it is a keyframe."},
-      {t:"All four", why:"A and D are the important moments, so they are keyframes."}
+      {t:"A and D", why:"The move starts at A and ends at D, so these two are the keyframes."},
+      {t:"B and C", ok:true, why:"B and C fill the gap between the two keyframes, A and D."},
+      {t:"Only D", why:"The move ends at D, so it’s a keyframe."},
+      {t:"All four", why:"A and D are the important moments, so they’re keyframes."}
     ]},
     {id:"d1u13-l1-x5", after:10, type:"order", q:"Put the four notes of a motion storyboard box in the order this lesson gives them.", items:[
       {t:"What we see", why:"First, you note the picture at this moment."},
       {t:"What moves", why:"Then you note which part changes, and how."},
       {t:"How long", why:"Then you note the time to the next keyframe."},
-      {t:"Why", why:"Last, you note the job the motion does. If it has no job, cut the movement."}
+      {t:"Why", why:"Last, you note why it moves. If the movement has no job, cut it."}
     ]},
     {id:"d1u13-l1-x6", after:13, type:"sort", q:"Sort each movement: functional or decorative?", buckets:["Functional","Decorative"], items:[
-      {t:"A spinner while a payment is processed", b:0, why:"It shows a change of state: wait, it is working."},
-      {t:"A logo that spins all the time in a page corner", b:1, why:"It moves only to look lively."},
-      {t:"A menu that slides out from the button you tapped", b:0, why:"It shows where the menu came from."},
-      {t:"Stars that twinkle behind a sign-up form", b:1, why:"They do no job and pull eyes from the form."},
-      {t:"A form field that shakes once after a wrong code", b:0, why:"It gives feedback: something in this field needs fixing. A written message should explain it too."}
+      {t:"A spinner while a payment is processed", b:0, why:"The spinner shows a change of state. It tells you to wait because the app is working."},
+      {t:"A logo that spins all the time in a page corner", b:1, why:"The logo only moves to make the page look lively."},
+      {t:"A menu that slides out from the button you tapped", b:0, why:"The movement shows you where the menu came from."},
+      {t:"Stars that twinkle behind a sign-up form", b:1, why:"The stars have no job, and they pull people’s eyes away from the form."},
+      {t:"A form field that shakes once after a wrong code", b:0, why:"The shake gives feedback: something in this field needs fixing. A written message should explain it too."}
     ]},
     {id:"d1u13-l1-x7", after:13, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="140" rx="10" stroke-width="2"/><rect class="d-softf" x="42" y="40" width="80" height="8"/><rect class="d-softf" x="42" y="56" width="86" height="6"/><rect class="d-softf" x="42" y="68" width="70" height="6"/><rect class="d-softf" x="42" y="80" width="84" height="6"/><rect class="d-rose" x="42" y="104" width="86" height="40" stroke-width="1.5"/><text x="85" y="128" text-anchor="middle" class="s">moving ad</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="140" rx="10" stroke-width="2"/><rect class="d-softf" x="212" y="40" width="80" height="8"/><rect class="d-softf" x="212" y="56" width="86" height="6"/><rect class="d-softf" x="212" y="68" width="70" height="6"/><rect class="d-softf" x="212" y="80" width="84" height="6"/><rect class="d-soft" x="212" y="104" width="86" height="40" stroke-width="1.5"/><text x="255" y="128" text-anchor="middle" class="s">still ad</text></svg>', alt:"Two article screens with the same text. In A, a box below the text is labeled moving ad. In B, the same box is labeled still ad.", q:"People came to read the article. Which screen makes reading easier?", options:[
-      {t:"A", why:"Movement pulls attention from the article people came to read."},
-      {t:"B", ok:true, why:"The eye is drawn to movement, so a still box competes less with the text."}
+      {t:"A", why:"The movement pulls people’s attention away from the article that they came to read."},
+      {t:"B", ok:true, why:"Movement draws the eye, so a box that stays still competes less with the text."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -300,38 +300,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l2-x1", after:1, type:"mcq", q:"A checkbox gets a small check mark animation. Which duration fits the guidance in this lesson?", options:[
-      {t:"About 100 ms", ok:true, why:"Small feedback should be quick; Laubheimer suggests about 100 ms."},
-      {t:"About 1 second", why:"That is far too long for feedback people see again and again."},
+      {t:"About 100 ms", ok:true, why:"Small feedback should be quick. Laubheimer suggests about 100 ms."},
+      {t:"About 1 second", why:"People see this feedback again and again, so a second is far too long."},
       {t:"About 3 seconds", why:"People would have to wait every time they checked a box."},
       {t:"0 ms, because any motion at all is bad", why:"Brief feedback helps people see that the tap worked."}
     ]},
     {id:"d1u13-l2-x2", after:1, type:"sort", q:"Sort each statement: does it follow the duration guidance or not?", buckets:["Follows it","Doesn’t follow it"], items:[
-      {t:"A screen change takes about 250 ms", b:0, why:"This is within the 200–300 ms suggested for bigger changes."},
-      {t:"A menu that opens 50 times a day takes 800 ms", b:1, why:"Frequent motion should be shorter, not longer."},
-      {t:"Things leaving the screen move a little faster than things entering", b:0, why:"Material’s numbers are 225 ms in and 195 ms out."},
+      {t:"A screen change takes about 250 ms", b:0, why:"For bigger changes, 200–300 ms is suggested, and 250 ms is within that range."},
+      {t:"A menu that opens 50 times a day takes 800 ms", b:1, why:"If people see a motion often, it should be shorter, not longer."},
+      {t:"Things leaving the screen move a little faster than things entering", b:0, why:"Material gives 225 ms for things coming in and 195 ms for things going out."},
       {t:"Desktop menus take longer than phone menus", b:1, why:"Material advised faster, simpler motion on desktop: 150–200 ms."},
-      {t:"A large move across a wide screen takes about 400 ms", b:0, why:"Longer distances may need a little more time to stay smooth."}
+      {t:"A large move across a wide screen takes about 400 ms", b:0, why:"If something moves a long way, it may need a little more time to stay smooth."}
     ]},
-    {id:"d1u13-l2-x3", after:2, type:"match", q:"Match each kind of easing to its best use.", pairs:[["Ease-out","Something entering the screen","Fast start, gentle stop: it reacts at once."],["Ease-in","Something leaving the screen","It speeds away; nobody needs to watch it go."],["Ease-in-out","Moving from one place to another on screen","The move is slow, then fast, then slow."],["Linear","A steady loading bar","Some things really do move at one speed."]]},
+    {id:"d1u13-l2-x3", after:2, type:"match", q:"Match each kind of easing to its best use.", pairs:[["Ease-out","Something entering the screen","It starts fast, so the screen reacts at once, and then it stops gently."],["Ease-in","Something leaving the screen","The object speeds away, because nobody needs to watch it go."],["Ease-in-out","Moving from one place to another on screen","The object starts slowly, gets faster and slows down again."],["Linear","A steady loading bar","Some things really do move at one speed."]]},
     {id:"d1u13-l2-x4", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="22" font-weight="bold">B</text><line class="d-ink" x1="30" y1="30" x2="330" y2="30" stroke-width="1"/><circle class="d-inkf" cx="36" cy="30" r="5"/><circle class="d-inkf" cx="40" cy="30" r="5"/><circle class="d-inkf" cx="56" cy="30" r="5"/><circle class="d-inkf" cx="100" cy="30" r="5"/><circle class="d-inkf" cx="186" cy="30" r="5"/><circle class="d-inkf" cx="324" cy="30" r="5"/><text x="10" y="80" font-weight="bold">A</text><line class="d-ink" x1="30" y1="88" x2="330" y2="88" stroke-width="1"/><circle class="d-inkf" cx="36" cy="88" r="5"/><circle class="d-inkf" cx="174" cy="88" r="5"/><circle class="d-inkf" cx="260" cy="88" r="5"/><circle class="d-inkf" cx="304" cy="88" r="5"/><circle class="d-inkf" cx="320" cy="88" r="5"/><circle class="d-inkf" cx="324" cy="88" r="5"/></svg>', alt:"Two rows of frame dots moving left to right. In B, the dots are bunched at the left and spread out toward the right. In A, the dots are spread out at the left and bunched at the right.", q:"A message card slides onto the screen from the left. Which spacing suits it better?", options:[
-      {t:"A", ok:true, why:"Ease-out: it reacts at once and settles gently where people will read it."},
-      {t:"B", why:"This is ease-in: it starts slowly and arrives at full speed, which feels slow to react."}
+      {t:"A", ok:true, why:"This is ease-out. The card reacts at once and settles gently where people will read it."},
+      {t:"B", why:"This is ease-in. The card starts slowly and arrives at full speed, so it feels slow to react."}
     ]},
     {id:"d1u13-l2-x5", after:4, type:"mcq", q:"A box moves 200 px in 5 frames with linear motion, starting at 0. Where is it in the third frame?", options:[
-      {t:"100 px", ok:true, why:"There are four equal gaps of 50 px: 0, 50, 100, 150, 200."},
-      {t:"120 px", why:"That would need gaps of 60 px; 200 ÷ 4 gaps = 50 px."},
-      {t:"About 66 px", why:"There are four gaps between five frames, not three."},
-      {t:"150 px", why:"That is the fourth frame."}
+      {t:"100 px", ok:true, why:"Five frames have four equal gaps of 50 px between them: 0, 50, 100, 150, 200."},
+      {t:"120 px", why:"For 120 px, the gaps would have to be 60 px, but 200 ÷ 4 gaps = 50 px."},
+      {t:"About 66 px", why:"Between five frames there are four gaps, not three."},
+      {t:"150 px", why:"The box gets to 150 px in the fourth frame."}
     ]},
     {id:"d1u13-l2-x9", after:9, type:"mcq", q:"After you save a file, a small “Saved” message slides up from the bottom of a phone screen. Which timing fits this lesson’s guidance?", options:[
-      {t:"About 250 ms, with ease-out", ok:true, why:"It enters the screen, so it starts fast and settles, in the 200–300 ms range."},
-      {t:"About 1.5 seconds, with ease-out", why:"The easing is right, but people would wait for it every time."},
-      {t:"About 250 ms, with ease-in", why:"Ease-in starts slowly, so an arriving message feels slow to react."},
-      {t:"About 250 ms, linear", why:"Linear looks mechanical for something that arrives."}
+      {t:"About 250 ms, with ease-out", ok:true, why:"The message enters the screen, so it should start fast and settle, and 250 ms is in the 200–300 ms range."},
+      {t:"About 1.5 seconds, with ease-out", why:"The easing is right, but people would have to wait for the message every time."},
+      {t:"About 250 ms, with ease-in", why:"Ease-in starts slowly, so a message that arrives like this feels slow to react."},
+      {t:"About 250 ms, linear", why:"When something arrives with linear motion, it looks mechanical."}
     ]},
     {id:"d1u13-l2-x10", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="22" font-weight="bold">A</text><line class="d-ink" x1="30" y1="30" x2="330" y2="30" stroke-width="1"/><circle class="d-inkf" cx="36" cy="30" r="5"/><circle class="d-inkf" cx="174" cy="30" r="5"/><circle class="d-inkf" cx="260" cy="30" r="5"/><circle class="d-inkf" cx="304" cy="30" r="5"/><circle class="d-inkf" cx="320" cy="30" r="5"/><circle class="d-inkf" cx="324" cy="30" r="5"/><text x="10" y="80" font-weight="bold">B</text><line class="d-ink" x1="30" y1="88" x2="330" y2="88" stroke-width="1"/><circle class="d-inkf" cx="36" cy="88" r="5"/><circle class="d-inkf" cx="40" cy="88" r="5"/><circle class="d-inkf" cx="56" cy="88" r="5"/><circle class="d-inkf" cx="100" cy="88" r="5"/><circle class="d-inkf" cx="186" cy="88" r="5"/><circle class="d-inkf" cx="324" cy="88" r="5"/><text x="200" y="58" class="s">leaving the screen →</text></svg>', alt:"Two rows of frame dots moving left to right, toward the edge of the screen. In A, the dots are spread out at the left and bunched at the right. In B, the dots are bunched at the left and spread out toward the right.", q:"A message card is dismissed and leaves the screen to the right. Which spacing suits it?", options:[
-      {t:"A", why:"This is ease-out: it slows down at the end, as if it wanted to stay and be read."},
-      {t:"B", ok:true, why:"Ease-in: it starts slowly and speeds away. Nobody needs to watch it go."}
+      {t:"A", why:"This is ease-out. The card slows down at the end, as if it wanted to stay and be read."},
+      {t:"B", ok:true, why:"This is ease-in. The card starts slowly and speeds away, because nobody needs to watch it go."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -438,39 +438,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l2-x6", after:0, type:"mcq", q:"Who described the twelve principles of animation, and in which book?", options:[
-      {t:"Frank Thomas and Ollie Johnston, in a 1981 book", ok:true, why:"Two senior Disney animators wrote The Illusion of Life: Disney Animation."},
-      {t:"Walt Disney himself, in the studio’s training notes from the 1930s", why:"The studio developed the ideas, but the book by Thomas and Johnston named the twelve."},
-      {t:"Jakob Nielsen, in his ten usability heuristics", why:"Those are rules of thumb for usability, from 1994."},
-      {t:"Google, in the Material Design guidelines", why:"Material borrowed ideas from animation but didn’t write the twelve."}
+      {t:"Frank Thomas and Ollie Johnston, in a 1981 book", ok:true, why:"The two were senior Disney animators, and their book is called The Illusion of Life: Disney Animation."},
+      {t:"Walt Disney himself, in the studio’s training notes from the 1930s", why:"The studio developed the ideas, but the twelve principles were named in the book by Thomas and Johnston."},
+      {t:"Jakob Nielsen, in his ten usability heuristics", why:"Nielsen’s ten heuristics are rules of thumb for usability, from 1994."},
+      {t:"Google, in the Material Design guidelines", why:"Material borrowed ideas from animation, but Google didn’t write the twelve principles."}
     ]},
     {id:"d1u13-l2-x7", after:2, type:"sort", q:"Sort these principles: often useful in interfaces, or mostly for cartoons and characters?", buckets:["Often useful in interfaces","Mostly for cartoons"], items:[
-      {t:"Slow in and slow out", b:0, why:"This is easing, used everywhere."},
-      {t:"Staging", b:0, why:"Staging shows one clear movement at a time."},
-      {t:"Timing", b:0, why:"This is duration."},
-      {t:"Solid drawing", b:1, why:"It is about drawing forms with volume."},
-      {t:"Squash and stretch", b:1, why:"It is fine for a playful brand, but odd in most apps."},
-      {t:"Follow through and overlapping action", b:0, why:"A short stagger in a list uses it."}
+      {t:"Slow in and slow out", b:0, why:"This principle is easing, and interfaces use it everywhere."},
+      {t:"Staging", b:0, why:"With staging, you show one clear movement at a time."},
+      {t:"Timing", b:0, why:"Timing means how long a movement takes."},
+      {t:"Solid drawing", b:1, why:"Solid drawing is about drawing forms that have volume."},
+      {t:"Squash and stretch", b:1, why:"This is fine for a playful brand, but it looks odd in most apps."},
+      {t:"Follow through and overlapping action", b:0, why:"When list items arrive in a short stagger, the list uses this principle."}
     ]},
     {id:"d1u13-l2-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="10" stroke-width="2"/><rect class="d-sage" x="42" y="40" width="86" height="20" rx="5" stroke-width="1.5"/><rect class="d-sage" x="50" y="70" width="78" height="20" rx="5" stroke-width="1.5" opacity="0.7"/><rect class="d-sage" x="60" y="100" width="68" height="20" rx="5" stroke-width="1.5" opacity="0.4"/><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="10" stroke-width="2"/><rect class="d-rose" x="212" y="40" width="86" height="20" rx="5" stroke-width="1.5" transform="rotate(-8 255 50)"/><rect class="d-gold" x="216" y="70" width="80" height="20" rx="5" stroke-width="1.5" transform="rotate(6 256 80)"/><rect class="d-sage" x="208" y="100" width="94" height="22" rx="5" stroke-width="1.5" transform="rotate(-5 255 111)"/></svg>', alt:"Two phone screens showing a list as it appears. In A, three rows slide in one after another from the same side, the later ones paler. In B, three rows in three colors tumble in at different angles.", q:"A list of saved recipes appears when an app opens. Which motion follows the principles that suit interfaces?", options:[
-      {t:"A", ok:true, why:"A calm stagger shows the order of the items, with staging and overlapping action."},
-      {t:"B", why:"Tumbling at odd angles is exaggeration; it is slower to read and adds nothing."}
+      {t:"A", ok:true, why:"The calm stagger shows the order of the items. It uses staging and overlapping action."},
+      {t:"B", why:"Items that tumble at odd angles are exaggeration. They take longer to read, and the motion adds nothing."}
     ]},
     {id:"d1u13-l10-x1", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 190"><text x="20" y="18" font-weight="bold">B</text><text x="190" y="18" font-weight="bold">A</text><line class="d-ink" x1="40" y1="172" x2="150" y2="172" stroke-width="2"/><line class="d-ink" x1="210" y1="172" x2="320" y2="172" stroke-width="2"/><circle class="d-panel" cx="95" cy="22" r="9" stroke-width="1.5"/><circle class="d-panel" cx="95" cy="52" r="9" stroke-width="1.5"/><circle class="d-panel" cx="95" cy="82" r="9" stroke-width="1.5"/><circle class="d-panel" cx="95" cy="112" r="9" stroke-width="1.5"/><circle class="d-panel" cx="95" cy="142" r="9" stroke-width="1.5"/><circle class="d-inkf" cx="95" cy="163" r="9"/><circle class="d-panel" cx="265" cy="22" r="9" stroke-width="1.5"/><circle class="d-panel" cx="265" cy="27" r="9" stroke-width="1.5"/><circle class="d-panel" cx="265" cy="40" r="9" stroke-width="1.5"/><circle class="d-panel" cx="265" cy="64" r="9" stroke-width="1.5"/><circle class="d-panel" cx="265" cy="104" r="9" stroke-width="1.5"/><ellipse class="d-inkf" cx="265" cy="166" rx="12" ry="6"/></svg>', alt:"Two plans for a falling ball, each a column of ball drawings above a ground line. In B, the drawings are evenly spaced all the way down. In A, they are very close together at the top and far apart near the ground, and the last one is squashed flat on the ground.", q:"Which drawing plan makes the ball look heavy as it falls?", options:[
-      {t:"A", ok:true, why:"It speeds up as it falls (slow in and slow out) and squashes when it lands."},
-      {t:"B", why:"Even spacing keeps one speed, so the ball floats down like a balloon."}
+      {t:"A", ok:true, why:"The ball speeds up as it falls (slow in and slow out) and squashes when it lands."},
+      {t:"B", why:"The spacing is even, so the ball keeps one speed and floats down like a balloon."}
     ]},
-    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","The small dip is a move before the main one."],["Only the new message moves; the rest stays still","Staging","Only one thing moves, so the idea is clear."],["Menu items arrive one after another","Follow through and overlapping action","The items arrive in a short stagger."],["A paper plane icon flies along a curve","Arcs","Natural moves follow curves."]]},
+    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","The small dip is a move before the main one."],["Only the new message moves; the rest stays still","Staging","Only one thing moves, so the idea is clear."],["Menu items arrive one after another","Follow through and overlapping action","The items arrive in a short stagger."],["A paper plane icon flies along a curve","Arcs","Things in nature move along curves, and the paper plane does too."]]},
     {id:"d1u13-l10-x3", after:6, type:"mcq", q:"Four list items fade in. Each fade takes 200 ms, and each starts 100 ms after the one before. When is the fourth item solid?", options:[
-      {t:"At 500 ms", ok:true, why:"It starts at 300 ms (0, 100, 200, 300) and its fade takes 200 ms."},
-      {t:"At 400 ms", why:"That is when the third item is solid."},
-      {t:"At 800 ms, after four fades of 200 ms", why:"That would be four fades one after another, with no overlap."},
-      {t:"At 300 ms", why:"That is when the fourth item starts to fade in."}
+      {t:"At 500 ms", ok:true, why:"The items start at 0, 100, 200 and 300 ms. The fourth starts at 300 ms, and its fade takes 200 ms."},
+      {t:"At 400 ms", why:"At 400 ms, the third item is solid."},
+      {t:"At 800 ms, after four fades of 200 ms", why:"You’d get 800 ms if the four fades came one after another, with no overlap."},
+      {t:"At 300 ms", why:"At 300 ms, the fourth item only starts to fade in."}
     ]},
     {id:"d1u13-l10-x4", after:4, type:"mcq", q:"In your ibisPaint X bounce, the ball looks like jelly when it lands. Which principle went too far?", options:[
-      {t:"Squash and stretch, pushed too far", ok:true, why:"A small squash looks lively; a big one looks soft and wobbly."},
-      {t:"Staging, because the landing isn’t clear enough", why:"Staging is about showing one idea clearly."},
-      {t:"Timing", why:"Timing sets speed; the jelly look comes from the shape."},
-      {t:"Solid drawing", why:"Solid drawing is about volume, not the squash on landing."}
+      {t:"Squash and stretch, pushed too far", ok:true, why:"With a small squash, the ball looks lively. With a big one, it looks soft and wobbly."},
+      {t:"Staging, because the landing isn’t clear enough", why:"Staging is about showing one idea clearly, and the landing isn’t unclear here."},
+      {t:"Timing", why:"Timing sets the speed, but the ball looks like jelly because of its shape."},
+      {t:"Solid drawing", why:"Solid drawing is about volume and not about the squash when the ball lands."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -598,49 +598,49 @@ ICA.addUnit({
     {id:"d1u13-l3-x1", after:0, type:"mcq", q:"Which of these is kinetic typography?", options:[
       {t:"Lyrics that appear word by word with the music", ok:true, why:"The words move and change over time to show meaning."},
       {t:"A printed poster with a bold headline", why:"Nothing moves on a printed poster."},
-      {t:"A photo of a store sign", why:"A still photo has no motion."},
-      {t:"A video of a landscape, with no words in it at all", why:"Kinetic typography needs text."}
+      {t:"A photo of a store sign", why:"A photo is still, so there’s no motion."},
+      {t:"A video of a landscape, with no words in it at all", why:"You can’t have kinetic typography without text."}
     ]},
     {id:"d1u13-l3-x2", after:1, type:"mcq", q:"Which designer’s titles for North by Northwest (1959) are often named as an early feature-film use of kinetic type?", options:[
-      {t:"Saul Bass", ok:true, why:"His names slide along a grid of lines."},
-      {t:"Paul Rand", why:"Rand is known mainly for logos and print, not these titles."},
-      {t:"Jakob Nielsen", why:"Nielsen studies usability; he didn’t design film titles."},
+      {t:"Saul Bass", ok:true, why:"In his titles, the names slide along a grid of lines."},
+      {t:"Paul Rand", why:"Rand is known mainly for logos and print. He didn’t make these titles."},
+      {t:"Jakob Nielsen", why:"Nielsen studies usability, and he didn’t design film titles."},
       {t:"Frank Thomas", why:"Thomas was a Disney animator and co-author of The Illusion of Life."}
     ]},
     {id:"d1u13-l3-x3", after:2, type:"mcq", q:"Use this lesson’s rule (words ÷ 3, plus 1 second). How long should a 9-word line hold?", options:[
       {t:"About 4 seconds", ok:true, why:"9 ÷ 3 = 3 seconds, plus 1 = 4 seconds."},
-      {t:"About 1 second", why:"That is far too short for 9 words in motion."},
+      {t:"About 1 second", why:"One second is far too short for 9 moving words."},
       {t:"About 3 seconds", why:"You forgot to add the extra second."},
       {t:"About 10 seconds", why:"You added 1 to the number of words instead of the seconds."}
     ]},
     {id:"d1u13-l3-x4", after:3, type:"order", q:"Put these beats for a lost-cat poster video in a good order.", items:[
-      {t:"Have you seen Miso?", why:"Open with a question that hooks people."},
-      {t:"Small, gray, one white paw", why:"Then what she looks like."},
-      {t:"Missing since Tuesday, near Hill Street", why:"Next, the video says when and where."},
+      {t:"Have you seen Miso?", why:"Open with a question that gets people interested."},
+      {t:"Small, gray, one white paw", why:"Next, tell people what she looks like."},
+      {t:"Missing since Tuesday, near Hill Street", why:"After that, the video says when and where she went missing."},
       {t:"Miso · gray cat · Hill Street · Call 555-0142", why:"The last beat holds the whole message."}
     ]},
     {id:"d1u13-l3-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="10" stroke-width="2"/><text x="85" y="62" text-anchor="middle" class="s">Our garden opens</text><text x="85" y="78" text-anchor="middle" class="s">on Saturday with</text><text x="85" y="94" text-anchor="middle" class="s">plants, music, food</text><text x="85" y="110" text-anchor="middle" class="s">and a seed swap!</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="10" stroke-width="2"/><text x="255" y="80" text-anchor="middle" font-weight="bold">Seed swap</text><text x="255" y="98" text-anchor="middle" font-weight="bold">on Saturday</text></svg>', alt:"Two phone story frames. A has four lines of small text: Our garden opens on Saturday with plants, music, food and a seed swap. B has two lines of large bold text: Seed swap on Saturday.", q:"Each frame stays on screen for 2 seconds. Which one works as a beat?", options:[
-      {t:"A", why:"Thirteen small words need over 5 seconds by this lesson’s rule."},
-      {t:"B", ok:true, why:"One idea in a few large words; it can be read in 2 seconds."}
+      {t:"A", why:"By this lesson’s rule, thirteen small words need over 5 seconds."},
+      {t:"B", ok:true, why:"There’s one idea in a few large words, so people can read it in 2 seconds."}
     ]},
-    {id:"d1u13-l3-x6", after:6, type:"match", q:"Match each move to what it is good for.", pairs:[["Fade in","Calm, serious messages","It is gentle and quiet."],["Word-by-word reveal","Building a sentence to a point","Words arrive in reading order."],["Scale up","Stressing one key word","The word grows a little."],["Swap","Showing a contrast in the same place","It says “not this, but this” in one place."]]},
+    {id:"d1u13-l3-x6", after:6, type:"match", q:"Match each move to what it is good for.", pairs:[["Fade in","Calm, serious messages","A fade is gentle and quiet."],["Word-by-word reveal","Building a sentence to a point","The words arrive in the order that people read them."],["Scale up","Stressing one key word","The word grows a little, so people notice it more."],["Swap","Showing a contrast in the same place","One text replaces another in the same place, as if you said “not this, but this”."]]},
     {id:"d1u13-l3-x7", after:8, type:"sort", q:"Sort each choice: does it help moving words stay readable, or not?", buckets:["Helps","Doesn’t help"], items:[
-      {t:"A bold sans serif at a large size", b:0, why:"Sturdy strokes survive motion and small screens."},
-      {t:"A thin script face", b:1, why:"Thin, joined letters break up when they move."},
-      {t:"A scrim behind words over a busy video", b:0, why:"It evens out the background and raises contrast."},
-      {t:"Each beat in a different place on the screen", b:1, why:"The eye has to hunt for every beat."},
-      {t:"Moving, then holding still", b:0, why:"People read during the hold."},
-      {t:"Words that slowly drift the whole time", b:1, why:"Drifting text is harder to read."}
+      {t:"A bold sans serif at a large size", b:0, why:"Thick strokes stay clear when the words move and on small screens."},
+      {t:"A thin script face", b:1, why:"When thin, joined letters move, they break up."},
+      {t:"A scrim behind words over a busy video", b:0, why:"The scrim makes the background more even and gives the words more contrast."},
+      {t:"Each beat in a different place on the screen", b:1, why:"People’s eyes have to search for every beat."},
+      {t:"Moving, then holding still", b:0, why:"People read the words while they hold still."},
+      {t:"Words that slowly drift the whole time", b:1, why:"Text that drifts is harder to read."}
     ]},
     {id:"d1u13-l3-x8", after:8, type:"mcq", q:"Ana’s story ends with the date and place on a frame that lasts 1 second. What should she change first?", options:[
-      {t:"Hold the last frame much longer", ok:true, why:"The last beat carries the whole message and needs the longest hold."},
-      {t:"Add a spin to the date so people notice it", why:"Spinning makes the date harder to read."},
-      {t:"Move the date to the first frame only", why:"People who look up late would miss it; keep it in the last frame."},
-      {t:"Use a lighter, thinner weight for the date", why:"Thin type is harder to read in motion."}
+      {t:"Hold the last frame much longer", ok:true, why:"The last beat has the whole message, so it needs the longest hold."},
+      {t:"Add a spin to the date so people notice it", why:"If the date spins, it’s harder to read."},
+      {t:"Move the date to the first frame only", why:"People who look up late would miss the date, so keep it in the last frame."},
+      {t:"Use a lighter, thinner weight for the date", why:"Thin type is harder to read when it moves."}
     ]},
     {id:"d1u13-l3-x9", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 160"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="130" rx="10" stroke-width="2"/><rect class="d-gold" x="36" y="30" width="98" height="118" rx="6" stroke-width="0"/><rect class="d-rose" x="44" y="36" width="40" height="40" rx="20" stroke-width="0"/><rect class="d-sage" x="90" y="40" width="36" height="36" stroke-width="0"/><text x="85" y="104" text-anchor="middle" class="s">Fix it</text><text x="85" y="120" text-anchor="middle" class="s">together</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="130" rx="10" stroke-width="2"/><rect class="d-gold" x="206" y="30" width="98" height="118" rx="6" stroke-width="0"/><rect class="d-rose" x="214" y="36" width="40" height="40" rx="20" stroke-width="0"/><rect class="d-sage" x="260" y="40" width="36" height="36" stroke-width="0"/><rect class="d-inkf" x="206" y="88" width="98" height="44" opacity="0.75"/><text x="255" y="106" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">Fix it</text><text x="255" y="124" text-anchor="middle" class="d-panel" stroke-width="0" font-weight="bold">together</text></svg>', alt:"Two story frames over the same busy, colorful picture. In A, small thin words Fix it together are placed straight on the picture. In B, the same words are bold and light, on a dark see-through band across the picture.", q:"Both frames show over a moving video. Which keeps the words readable?", options:[
-      {t:"A", why:"Thin words straight on a busy picture lose contrast as the video changes."},
-      {t:"B", ok:true, why:"A scrim gives the words an even, dark background, and the bold type survives motion."}
+      {t:"A", why:"Thin words directly on a busy picture lose contrast as the video changes."},
+      {t:"B", ok:true, why:"The scrim gives the words an even, dark background, and the bold type stays clear in motion."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -775,50 +775,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l4-x1", after:1, type:"mcq", q:"Which slide headline follows the assertion–evidence approach?", options:[
-      {t:"Night buses cut late shifts’ travel time in half", ok:true, why:"It is a short sentence that makes a claim the slide can prove."},
-      {t:"Night buses", why:"This is only a topic, so people must guess the point."},
-      {t:"Night buses: background, data, discussion and next steps", why:"It is a list of topics, not a claim."},
+      {t:"Night buses cut late shifts’ travel time in half", ok:true, why:"The headline is a short sentence that makes a claim, and the slide can prove it."},
+      {t:"Night buses", why:"This is only a topic, so people have to guess the point."},
+      {t:"Night buses: background, data, discussion and next steps", why:"This headline is a list of topics. It doesn’t make a claim."},
       {t:"Questions?", why:"This says nothing about the content."}
     ]},
     {id:"d1u13-l4-x2", after:1, type:"mcq", q:"What did Garner and Alley (2013) find about assertion–evidence slides?", options:[
-      {t:"Students understood and recalled more", ok:true, why:"They also had fewer misconceptions than with bullet slides."},
-      {t:"Students liked them more, but learned exactly the same", why:"The study measured better understanding and recall."},
-      {t:"They work only for very short talks", why:"The study didn’t find a length limit."},
-      {t:"Bullet points worked better for engineering students", why:"It was the other way around."}
+      {t:"Students understood and recalled more", ok:true, why:"They also had fewer misconceptions than students who saw bullet slides."},
+      {t:"Students liked them more, but learned exactly the same", why:"The students did learn more. The study measured better understanding and recall."},
+      {t:"They work only for very short talks", why:"The study didn’t find a limit for the length of a talk."},
+      {t:"Bullet points worked better for engineering students", why:"For these students, the bullet points worked less well."}
     ]},
     {id:"d1u13-l4-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="90" rx="4" stroke-width="1.5"/><text x="22" y="42" class="s">Visitors per month</text><text x="85" y="88" text-anchor="middle" font-weight="bold">+40%</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="90" rx="4" stroke-width="1.5"/><text x="192" y="42" class="s">Visitors per month</text><text x="192" y="58" class="s">rose from 50 to 70,</text><text x="192" y="74" class="s">or 40%, after we</text><text x="192" y="90" class="s">moved to Sundays and</text><text x="192" y="106" class="s">added a kids’ corner</text></svg>', alt:"Two slides. A shows a small label, Visitors per month, and a large +40%. B shows the same label and five lines of small text explaining the rise from 50 to 70 visitors.", q:"Which slide is more likely to pass a three-second glance test?", options:[
-      {t:"A", ok:true, why:"One big number is read at a glance; the speaker adds the details."},
-      {t:"B", why:"Five lines of small text can’t be read in three seconds."}
+      {t:"A", ok:true, why:"People can read one big number at a glance, and the speaker adds the details."},
+      {t:"B", why:"Nobody can read five lines of small text in three seconds."}
     ]},
     {id:"d1u13-l4-x4", after:2, type:"mcq", q:"Lucía adds a beautiful beach photo to a slide about tax deadlines, “to make it less boring”. What is the risk?", options:[
-      {t:"It is a seductive detail that distracts", ok:true, why:"Research has found that unrelated pictures can distract."},
-      {t:"There is no risk, because pictures always help", why:"Only pictures that support the point help."},
-      {t:"The photo will make the slide too small", why:"Slide size doesn’t change with a photo."},
-      {t:"Beach photos are not allowed in slides", why:"They are allowed; the problem is that this one is unrelated."}
+      {t:"It is a seductive detail that distracts", ok:true, why:"Research has found that unrelated pictures can distract people."},
+      {t:"There is no risk, because pictures always help", why:"A picture only helps if it supports the point."},
+      {t:"The photo will make the slide too small", why:"A photo doesn’t change the size of the slide."},
+      {t:"Beach photos are not allowed in slides", why:"Lucía may use a beach photo, but this one has nothing to do with taxes."}
     ]},
-    {id:"d1u13-l4-x5", after:5, type:"match", q:"Match each slide type to its job.", pairs:[["Section divider","Starting a new part of the talk","It is big and quiet."],["Big number","Making one figure memorable","It shows one number, with a short label of what it means."],["Claim and picture","Proving a point with a photo or drawing","It has a headline sentence plus evidence."],["Ask or close","Telling people what to do next","It is the last thing people see, so it says what to do."]]},
+    {id:"d1u13-l4-x5", after:5, type:"match", q:"Match each slide type to its job.", pairs:[["Section divider","Starting a new part of the talk","A divider is a big, quiet slide."],["Big number","Making one figure memorable","The slide shows one number, with a short label that says what it means."],["Claim and picture","Proving a point with a photo or drawing","The slide has a headline sentence and shows evidence for it."],["Ask or close","Telling people what to do next","This is the last slide that people see, so it says what to do."]]},
     {id:"d1u13-l4-x6", after:5, type:"sort", q:"Sort each habit: does it keep a deck consistent, or not?", buckets:["Consistent","Not consistent"], items:[
-      {t:"The headline is always on the same line", b:0, why:"People stop searching for it."},
-      {t:"The same margins on every slide", b:0, why:"This is a slide grid."},
-      {t:"A different font for each section", b:1, why:"It makes each part look like a different deck."},
-      {t:"A few slide types used again and again", b:0, why:"Repetition makes the deck feel designed."},
-      {t:"Pictures placed wherever there is space", b:1, why:"They should line up with the grid."}
+      {t:"The headline is always on the same line", b:0, why:"People don’t have to search for the headline anymore."},
+      {t:"The same margins on every slide", b:0, why:"Margins that stay the same are part of a slide grid."},
+      {t:"A different font for each section", b:1, why:"Each part would look like a different deck."},
+      {t:"A few slide types used again and again", b:0, why:"When slide types repeat, the deck feels designed."},
+      {t:"Pictures placed wherever there is space", b:1, why:"The pictures should line up with the grid."}
     ]},
     {id:"d1u13-l4-x7", after:6, type:"mcq", q:"Which use of motion in slides fits this lesson?", options:[
-      {t:"Reveal each step as you explain it", ok:true, why:"Progressive reveal stops people reading ahead and points their eyes."},
-      {t:"A different transition on every slide", why:"Varied effects draw attention to the effects."},
-      {t:"Every bullet flies in from a different side", why:"Motion with no meaning distracts."},
-      {t:"A title that spins for three seconds", why:"It wastes time and explains nothing."}
+      {t:"Reveal each step as you explain it", ok:true, why:"With progressive reveal, people can’t read ahead, and their eyes go to the right step."},
+      {t:"A different transition on every slide", why:"If the effects vary, people pay attention to the effects."},
+      {t:"Every bullet flies in from a different side", why:"Motion without a meaning distracts people."},
+      {t:"A title that spins for three seconds", why:"The spin wastes time and doesn’t explain anything."}
     ]},
     {id:"d1u13-l4-x8", after:9, type:"mcq", q:"Priya will present on a video call. Which change helps most?", options:[
-      {t:"Bigger type, fewer words, a clear bottom edge", ok:true, why:"Slides may be small, and captions or controls often appear at the bottom."},
-      {t:"Smaller type, so more fits on each slide", why:"Online slides are often seen in small windows; text must be bigger."},
-      {t:"More builds and effects on every slide, to keep people interested", why:"Shared screens can lag, so motion may stutter."},
-      {t:"Pale gray text for a softer look", why:"Video compression blurs soft colors; contrast must be strong."}
+      {t:"Bigger type, fewer words, a clear bottom edge", ok:true, why:"The slides may be small on a call, and captions or controls often appear at the bottom."},
+      {t:"Smaller type, so more fits on each slide", why:"People often see online slides in small windows, so the text must be bigger."},
+      {t:"More builds and effects on every slide, to keep people interested", why:"A shared screen can lag, so the motion may stutter."},
+      {t:"Pale gray text for a softer look", why:"Video compression blurs soft colors, so the contrast must be strong."}
     ]},
     {id:"d1u13-l4-x9", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="14" font-weight="bold">A</text><rect class="d-panel" x="10" y="20" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="18" y="28" width="70" height="7"/><rect class="d-panel" x="120" y="20" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="128" y="28" width="66" height="7"/><rect class="d-panel" x="230" y="20" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="238" y="28" width="74" height="7"/><rect class="d-soft" x="18" y="44" width="84" height="30" stroke-width="1"/><rect class="d-soft" x="128" y="44" width="40" height="30" stroke-width="1"/><rect class="d-soft" x="238" y="44" width="84" height="30" stroke-width="1"/><text x="10" y="102" font-weight="bold">B</text><rect class="d-panel" x="10" y="108" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="30" y="150" width="60" height="7"/><rect class="d-panel" x="120" y="108" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="128" y="116" width="66" height="7"/><rect class="d-panel" x="230" y="108" width="100" height="62" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="270" y="130" width="54" height="7"/><rect class="d-soft" x="18" y="116" width="60" height="28" stroke-width="1"/><rect class="d-soft" x="150" y="132" width="64" height="30" stroke-width="1"/><rect class="d-soft" x="236" y="146" width="40" height="18" stroke-width="1"/></svg>', alt:"Two rows of three slide thumbnails. In row A, the dark headline bar is at the top left of every slide, and the pictures line up under it. In row B, the headline bar is at the bottom on one slide, the top on another and the middle right on the third, and the pictures are scattered.", q:"Which row of slides uses a slide grid?", options:[
       {t:"A", ok:true, why:"The headline is on the same line on every slide, and the pictures line up with it."},
-      {t:"B", why:"The headline jumps around, so people must search for it on every slide."}
+      {t:"B", why:"The headline jumps around, so people have to search for it on every slide."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -938,45 +938,45 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l5-x1", after:1, type:"match", q:"Match each aspect ratio to a common size.", pairs:[["1:1","1080 × 1080 px","It is a square."],["4:5","1080 × 1350 px","It is a portrait shape."],["9:16","1080 × 1920 px","It is vertical and fills the screen."],["16:9","1920 × 1080 px","It is a landscape shape."]]},
+    {id:"d1u13-l5-x1", after:1, type:"match", q:"Match each aspect ratio to a common size.", pairs:[["1:1","1080 × 1080 px","Both sides are equal, so it’s a square."],["4:5","1080 × 1350 px","The post is a little taller than it’s wide, so it’s a portrait shape."],["9:16","1080 × 1920 px","The post is vertical and fills the screen of a phone."],["16:9","1920 × 1080 px","The post is wider than it’s tall, so it’s a landscape shape."]]},
     {id:"d1u13-l5-x2", after:2, type:"mcq", q:"Why put the focal point and key words near the middle of a post?", options:[
       {t:"Edges are cropped or covered first", ok:true, why:"Grids, previews and overlays all affect the edges first."},
-      {t:"Because centered text is always easier for people to read", why:"Centered text isn’t easier to read; the reason is cropping."},
-      {t:"Apps reject posts with text near the edge", why:"They accept them; the text may just be hidden."},
-      {t:"The middle prints better", why:"Social posts are seen on screens, not printed."}
+      {t:"Because centered text is always easier for people to read", why:"Centered text isn’t easier to read. The middle is safer because posts get cropped."},
+      {t:"Apps reject posts with text near the edge", why:"Apps do accept these posts, but the text may be hidden."},
+      {t:"The middle prints better", why:"People see social posts on screens, not on paper."}
     ]},
     {id:"d1u13-l5-x3", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 200"><text x="40" y="16" font-weight="bold">A</text><rect class="d-panel" x="60" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="60" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="60" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="105" y="88" text-anchor="middle" font-weight="bold">Book fair</text><text x="105" y="158" text-anchor="middle" class="s">Sat 10 a.m.</text><text x="190" y="16" font-weight="bold">B</text><rect class="d-panel" x="210" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="210" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="210" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="255" y="80" text-anchor="middle" font-weight="bold">Book fair</text><text x="255" y="100" text-anchor="middle" class="s">Sat 10 a.m.</text></svg>', alt:"Two story frames with shaded bands at the top and bottom. In A, Book fair is in the middle, and Sat 10 a.m. is inside the bottom shaded band. In B, Book fair and Sat 10 a.m. are together in the clear middle.", q:"The shaded bands show where the app’s controls appear. Which story is safe?", options:[
-      {t:"A", why:"The time is in the bottom band, where a reply box or caption may cover it."},
+      {t:"A", why:"The time is in the bottom band, so a reply box or caption may cover it."},
       {t:"B", ok:true, why:"Both lines are in the clear middle."}
     ]},
     {id:"d1u13-l5-x4", after:3, type:"sort", q:"Sort each item: may it run under the app’s overlays, or should it stay in the safe zone?", buckets:["May run under","Keep in the safe zone"], items:[
-      {t:"A background color", b:0, why:"Covering part of it loses nothing."},
+      {t:"A background color", b:0, why:"If part of a background color is covered, you don’t lose anything."},
       {t:"The date and place", b:1, why:"Key words must stay readable."},
       {t:"A photo of a sky", b:0, why:"A background picture can run to the edges."},
-      {t:"A person’s face", b:1, why:"Faces covered by buttons look careless."},
-      {t:"The headline", b:1, why:"It is the main message."}
+      {t:"A person’s face", b:1, why:"It looks careless when buttons cover someone’s face."},
+      {t:"The headline", b:1, why:"The headline is the main message."}
     ]},
     {id:"d1u13-l5-x5", after:6, type:"mcq", q:"Hana needs a story version of her square post. What should she do?", options:[
-      {t:"Recompose it, with bigger words in the middle", ok:true, why:"Format adaptation keeps the hierarchy, not the positions."},
-      {t:"Stretch the square to 9:16", why:"Stretching spreads the text into the covered bands."},
-      {t:"Put the square in the middle with empty bands above and below", why:"The words stay safe, but it wastes most of the screen and keeps the type small."},
+      {t:"Recompose it, with bigger words in the middle", ok:true, why:"When you adapt a design to a new format, you keep the hierarchy, but the positions can change."},
+      {t:"Stretch the square to 9:16", why:"If Hana stretches the post, the text spreads into the covered bands."},
+      {t:"Put the square in the middle with empty bands above and below", why:"The words stay safe, but most of the screen is wasted and the type stays small."},
       {t:"Crop the top and bottom of the square", why:"Cropping a square can’t make it taller."}
     ]},
     {id:"d1u13-l5-x6", after:9, type:"mcq", q:"Which hashtag is easiest for everyone, including screen reader users, to read?", options:[
       {t:"#NightMarketFriday", ok:true, why:"CamelCase shows where each word starts."},
       {t:"#fridaynightmarket", why:"In lowercase, the words run together."},
-      {t:"#NIGHTMARKETFRI", why:"All capitals also hide the word breaks."},
-      {t:"#night_market_fri_2026", why:"It is long and cluttered, and screen readers may read every underscore aloud."}
+      {t:"#NIGHTMARKETFRI", why:"In all capitals, you can’t see where each word starts either."},
+      {t:"#night_market_fri_2026", why:"This hashtag is long and cluttered, and screen readers may read every underscore aloud."}
     ]},
     {id:"d1u13-l5-x7", after:9, type:"mcq", q:"Why repeat the date and place in the post text when they are already in the picture?", options:[
       {t:"So it arrives if the picture can’t be seen", ok:true, why:"Screen readers, slow connections, crops and translation tools all use the text."},
       {t:"Apps require every post to have text", why:"Most apps allow posts without text."},
-      {t:"To make the post longer for the algorithm", why:"The reason is access, not length."},
-      {t:"There is no good reason; it is only repetition that wastes space", why:"The repetition makes the message reach more people."}
+      {t:"To make the post longer for the algorithm", why:"You do it so that more people can get the message, not to make the post longer."},
+      {t:"There is no good reason; it is only repetition that wastes space", why:"When you repeat the facts, the message reaches more people."}
     ]},
     {id:"d1u13-l5-x8", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="90" rx="6" stroke-width="1.5"/><text x="20" y="46" class="s">Market on Friday!</text><text x="20" y="64" class="s">🍞🍞🍞🎉🎉🎉🎶🎶🎶</text><text x="20" y="82" class="s">#fridaynightmarket</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="90" rx="6" stroke-width="1.5"/><text x="190" y="46" class="s">Night market, Friday</text><text x="190" y="64" class="s">6–10 p.m., Hill Street 🍞</text><text x="190" y="82" class="s">#FridayNightMarket</text></svg>', alt:"Two post texts. A says Market on Friday!, then nine emojis of bread, party poppers and music notes, then #fridaynightmarket in lowercase. B says Night market, Friday, 6 to 10 p.m., Hill Street, one bread emoji, then #FridayNightMarket in CamelCase.", q:"Which post text works better with a screen reader?", options:[
-      {t:"A", why:"A screen reader would say nine emoji names, and the hashtag runs together."},
-      {t:"B", ok:true, why:"The facts come first, there is one emoji, and the hashtag is in CamelCase."}
+      {t:"A", why:"A screen reader would say nine emoji names, and the words in the hashtag run together."},
+      {t:"B", ok:true, why:"The facts come first, there’s only one emoji, and the hashtag is in CamelCase."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1100,46 +1100,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l6-x1", after:0, type:"mcq", q:"Which of these is a cover, in this lesson’s sense?", options:[
-      {t:"A podcast’s square picture in a list", ok:true, why:"It stands for the content in a list, like a thumbnail."},
-      {t:"The last frame of a video", why:"A cover is shown before people open the content."},
-      {t:"The caption written under a video in the feed", why:"That is text, not a preview picture."},
-      {t:"The app’s own logo", why:"That belongs to the app, not to your content."}
+      {t:"A podcast’s square picture in a list", ok:true, why:"The square picture stands for the content in a list, like a thumbnail."},
+      {t:"The last frame of a video", why:"People see a cover before they open the content, not at the end."},
+      {t:"The caption written under a video in the feed", why:"A caption is text, and a cover is a preview picture."},
+      {t:"The app’s own logo", why:"The logo belongs to the app and not to your content."}
     ]},
     {id:"d1u13-l6-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="120" height="68" stroke-width="1.5"/><circle class="d-rose" cx="60" cy="58" r="6" stroke-width="1"/><circle class="d-sage" cx="80" cy="46" r="6" stroke-width="1"/><circle class="d-gold" cx="100" cy="66" r="6" stroke-width="1"/><circle class="d-soft" cx="120" cy="50" r="6" stroke-width="1"/><rect class="d-softf" x="36" y="80" width="108" height="4"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-inkf" x="200" y="24" width="120" height="68"/><circle class="d-rose" cx="285" cy="58" r="26" stroke-width="1.5"/><rect class="d-panel" x="208" y="46" width="40" height="9" stroke-width="0"/><rect class="d-panel" x="208" y="60" width="32" height="9" stroke-width="0"/></svg>', alt:"Two small thumbnails. B has four tiny colored dots and a thin line of small text on a light background. A has a dark background, one large round subject and two thick light bars of text.", q:"These thumbnails are shown at list size. Which passes the shrink test?", options:[
-      {t:"A", ok:true, why:"It has one large subject and two big words on a dark, plain background."},
-      {t:"B", why:"Small objects and a thin line of text vanish at list size."}
+      {t:"A", ok:true, why:"There’s one large subject and two big words on a dark, plain background."},
+      {t:"B", why:"At list size, small objects and a thin line of text disappear."}
     ]},
     {id:"d1u13-l6-x3", after:1, type:"sort", q:"Sort each choice for a thumbnail: helps at a tiny size, or hurts?", buckets:["Helps","Hurts"], items:[
-      {t:"A close crop of one object", b:0, why:"A big subject survives shrinking."},
-      {t:"A full sentence of text", b:1, why:"It becomes thin lines at list size."},
-      {t:"Light words on a dark, plain background", b:0, why:"It gives strong value contrast."},
-      {t:"Words in the bottom-right corner", b:1, why:"Many sites put the video length there."},
-      {t:"A busy, detailed background", b:1, why:"It competes with the subject."}
+      {t:"A close crop of one object", b:0, why:"You can still recognize a big subject when it gets small."},
+      {t:"A full sentence of text", b:1, why:"At list size, a full sentence turns into thin lines."},
+      {t:"Light words on a dark, plain background", b:0, why:"The light words stand out strongly from the dark background."},
+      {t:"Words in the bottom-right corner", b:1, why:"Many sites put the length of the video there."},
+      {t:"A busy, detailed background", b:1, why:"The background competes with the subject."}
     ]},
     {id:"d1u13-l6-x4", after:5, type:"mcq", q:"A 1920 px wide thumbnail is shown 160 px wide in a list. How tall does a 360 px heading look?", options:[
       {t:"About 30 px", ok:true, why:"1920 ÷ 160 = 12, and 360 ÷ 12 = 30."},
-      {t:"About 360 px", why:"That is its size in the design, not in the list."},
-      {t:"About 12 px", why:"12 is how many times smaller it looks, not the size."},
+      {t:"About 360 px", why:"360 px is the size in the design, not in the list."},
+      {t:"About 12 px", why:"12 is how many times smaller the heading looks. It isn’t the size."},
       {t:"About 3 px", why:"Divide by 12, not by 120."}
     ]},
     {id:"d1u13-l6-x5", after:6, type:"mcq", q:"Kwame’s video teaches how to change a bike tire. Which thumbnail is honest?", options:[
-      {t:"His hands fitting the tire: “Flat tire? 10 min”", ok:true, why:"It shows what the video really contains."},
-      {t:"A crash scene that isn’t in the video", why:"That promises drama the video doesn’t have. This is clickbait."},
+      {t:"His hands fitting the tire: “Flat tire? 10 min”", ok:true, why:"The thumbnail shows what the video really contains."},
+      {t:"A crash scene that isn’t in the video", why:"The crash promises drama that the video doesn’t have. This is clickbait."},
       {t:"A fake red play button and a fake “LIVE” badge in the corner", why:"Fake interface parts are deceptive patterns."},
-      {t:"A stranger’s face from the internet looking shocked", why:"It isn’t in the video, and it uses someone’s face without permission."}
+      {t:"A stranger’s face from the internet looking shocked", why:"The face isn’t in the video, and Kwame would be using it without permission."}
     ]},
     {id:"d1u13-l6-x6", after:9, type:"sort", q:"In a thumbnail series, what usually stays the same and what changes?", buckets:["Stays the same","Changes each time"], items:[
       {t:"The position of the words", b:0, why:"People learn where to look."},
-      {t:"The picture", b:1, why:"It shows each episode’s content."},
-      {t:"The typeface", b:0, why:"It is part of the series’ look."},
-      {t:"The words themselves", b:1, why:"Each episode has its own hook."},
-      {t:"A small symbol or logo", b:0, why:"It marks the series."}
+      {t:"The picture", b:1, why:"The picture shows what this episode is about."},
+      {t:"The typeface", b:0, why:"The typeface is part of the look of the series."},
+      {t:"The words themselves", b:1, why:"Each episode has its own hook, so the words change."},
+      {t:"A small symbol or logo", b:0, why:"The symbol shows that a video belongs to the series."}
     ]},
     {id:"d1u13-l6-x7", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">B</text><rect class="d-inkf" x="30" y="24" width="80" height="45"/><rect class="d-panel" x="36" y="34" width="30" height="6" stroke-width="0"/><rect class="d-inkf" x="120" y="24" width="80" height="45"/><rect class="d-panel" x="126" y="34" width="30" height="6" stroke-width="0"/><rect class="d-inkf" x="210" y="24" width="80" height="45"/><rect class="d-panel" x="216" y="34" width="30" height="6" stroke-width="0"/><text x="10" y="96" font-weight="bold">A</text><rect class="d-inkf" x="30" y="104" width="80" height="45"/><rect class="d-panel" x="36" y="114" width="30" height="6" stroke-width="0"/><circle class="d-rose" cx="90" cy="130" r="12" stroke-width="1"/><rect class="d-inkf" x="120" y="104" width="80" height="45"/><rect class="d-panel" x="126" y="114" width="30" height="6" stroke-width="0"/><rect class="d-sage" x="168" y="118" width="24" height="24" stroke-width="1"/><rect class="d-inkf" x="210" y="104" width="80" height="45"/><rect class="d-panel" x="216" y="114" width="30" height="6" stroke-width="0"/><path class="d-gold" d="M268 144 L280 116 L292 144 Z" stroke-width="1"/></svg>', alt:"Two rows of three dark thumbnails with a light word bar at the top left. In row B, the three are identical. In row A, they share the dark color and word bar, but each has a different picture: a circle, a square and a triangle.", q:"Which row works as a series?", options:[
-      {t:"A", ok:true, why:"They share a frame but have different pictures, so they belong together and can still be told apart."},
-      {t:"B", why:"Identical thumbnails can’t be told apart; people may think they have seen it already."}
+      {t:"A", ok:true, why:"They share a frame but have different pictures, so they belong together and you can still tell them apart."},
+      {t:"B", why:"If the thumbnails are identical, people can’t tell them apart and may think they’ve already seen the video."}
     ]},
-    {id:"d1u13-l6-x8", after:6, type:"match", q:"Match each thumbnail problem to the better choice.", pairs:[["A long sentence in small type","Up to four large words","The title appears beside the thumbnail anyway."],["A dramatic scene that isn’t in the video","A real moment from the video","Thumbnails are a promise."],["Words in the bottom-right corner","Words away from the corners","Many sites show the length there."],["Ten small objects","One subject, cropped close","Only big shapes survive at list size."]]}
+    {id:"d1u13-l6-x8", after:6, type:"match", q:"Match each thumbnail problem to the better choice.", pairs:[["A long sentence in small type","Up to four large words","You don’t need a sentence, because the title appears beside the thumbnail anyway."],["A dramatic scene that isn’t in the video","A real moment from the video","A thumbnail promises something, so the video should show it."],["Words in the bottom-right corner","Words away from the corners","Many sites show the length of the video in that corner."],["Ten small objects","One subject, cropped close","At list size, people can only recognize big shapes."]]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"A real cover", how:["Make a cover for something real: a family video, a club’s photo album, a recipe post or a podcast episode.","Do the shrink test on your phone before you share it."]},
@@ -1261,40 +1261,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l7-x1", after:1, type:"match", q:"Match each shot size to the question it answers.", pairs:[["Wide","Where are we?","It shows the whole place."],["Medium","Who is this, and what are they doing?","It shows the person from the waist up."],["Close-up","How do they feel?","A face fills the frame."],["Detail","How exactly does it work?","It shows one object or one step."]]},
+    {id:"d1u13-l7-x1", after:1, type:"match", q:"Match each shot size to the question it answers.", pairs:[["Wide","Where are we?","The shot shows the whole place."],["Medium","Who is this, and what are they doing?","The shot shows the person from the waist up."],["Close-up","How do they feel?","The face fills the frame, so you can see the feelings in it."],["Detail","How exactly does it work?","The shot shows one object or one step."]]},
     {id:"d1u13-l7-x2", after:1, type:"mcq", q:"Tomás films a cooking video. While he talks, what is B-roll?", options:[
-      {t:"Shots of his hands chopping", ok:true, why:"B-roll is extra shots that show what the words describe."},
-      {t:"The shot of his face as he speaks to the camera", why:"That is the main shot, sometimes called A-roll."},
-      {t:"The captions", why:"Captions are text, not shots."},
-      {t:"The music track", why:"B-roll is pictures, not sound."}
+      {t:"Shots of his hands chopping", ok:true, why:"B-roll means extra shots that show what the words describe."},
+      {t:"The shot of his face as he speaks to the camera", why:"The shot of his face is the main shot, sometimes called A-roll."},
+      {t:"The captions", why:"Captions are text, and B-roll is made of shots."},
+      {t:"The music track", why:"B-roll is pictures and not sound."}
     ]},
     {id:"d1u13-l7-x3", after:1, type:"sort", q:"Sort each habit: does it help a phone video, or hurt it?", buckets:["Helps","Hurts"], items:[
-      {t:"Resting the phone on a shelf", b:0, why:"It gives a steady picture."},
-      {t:"Filming with a bright window behind the person", b:1, why:"The face becomes a dark shape."},
-      {t:"Moving close to the speaker for sound", b:0, why:"The microphone picks up the voice, not the room."},
-      {t:"Holding the phone sideways for a vertical story", b:1, why:"Most of the picture is lost later."},
-      {t:"Turning on the grid lines", b:0, why:"They help with the rule of thirds and level horizons."}
+      {t:"Resting the phone on a shelf", b:0, why:"The picture is steady when the phone rests on something."},
+      {t:"Filming with a bright window behind the person", b:1, why:"Against a bright window, the person’s face becomes a dark shape."},
+      {t:"Moving close to the speaker for sound", b:0, why:"The microphone picks up the voice and not the room."},
+      {t:"Holding the phone sideways for a vertical story", b:1, why:"When you fit the video into a vertical story later, you lose most of the picture."},
+      {t:"Turning on the grid lines", b:0, why:"The lines help you use the rule of thirds and keep the horizon level."}
     ]},
     {id:"d1u13-l7-x4", after:7, type:"mcq", q:"According to the WHO fact sheet (March 2026), about how many people need rehabilitation for disabling hearing loss?", options:[
-      {t:"About 430 million", ok:true, why:"That is more than 5% of the world’s population."},
-      {t:"About 4 million", why:"The figure is about a hundred times larger."},
+      {t:"About 430 million", ok:true, why:"That’s more than 5% of the world’s population."},
+      {t:"About 4 million", why:"The real figure is about a hundred times larger."},
       {t:"Over 4 billion", why:"That would be about half the world."},
-      {t:"Nobody knows, because no one has ever counted", why:"The WHO publishes an estimate."}
+      {t:"Nobody knows, because no one has ever counted", why:"The WHO does publish an estimate."}
     ]},
-    {id:"d1u13-l7-x5", after:7, type:"match", q:"Match each word to its meaning.", pairs:[["Captions","Speech and important sounds as text, in the same language","For people who can’t hear or play the sound."],["Subtitles","A translation of the speech","For people who don’t know the language."],["Closed captions","Can be turned on or off","They come from a caption file or the app."],["Open captions","Burned into the picture","They are always visible."]]},
+    {id:"d1u13-l7-x5", after:7, type:"match", q:"Match each word to its meaning.", pairs:[["Captions","Speech and important sounds as text, in the same language","Captions are for people who can’t hear or play the sound."],["Subtitles","A translation of the speech","Subtitles are for people who don’t know the language."],["Closed captions","Can be turned on or off","Closed captions come from a caption file or from the app."],["Open captions","Burned into the picture","Open captions are always visible."]]},
     {id:"d1u13-l7-x6", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="24" y="24" width="140" height="140" rx="8" stroke-width="2"/><rect class="d-inkf" x="30" y="70" width="128" height="40" rx="4"/><text x="94" y="86" text-anchor="middle" class="d-panel" stroke-width="0">Bring your lamp</text><text x="94" y="102" text-anchor="middle" class="d-panel" stroke-width="0">on Sunday.</text><text x="176" y="16" font-weight="bold">B</text><rect class="d-panel" x="192" y="24" width="140" height="140" rx="8" stroke-width="2"/><rect class="d-inkf" x="198" y="70" width="128" height="40" rx="4"/><text x="262" y="86" text-anchor="middle" class="d-panel" stroke-width="0">Bring your lamp on</text><text x="262" y="102" text-anchor="middle" class="d-panel" stroke-width="0">Sunday.</text></svg>', alt:"Two caption boxes. A breaks the line as: Bring your lamp / on Sunday. B breaks it as: Bring your lamp on / Sunday.", q:"Which caption has the better line break?", options:[
-      {t:"A", ok:true, why:"It breaks where a speaker would pause, between phrases."},
-      {t:"B", why:"It splits the phrase “on Sunday” across two lines."}
+      {t:"A", ok:true, why:"The line breaks where a speaker would pause, between two phrases."},
+      {t:"B", why:"The break splits the phrase “on Sunday” across two lines."}
     ]},
     {id:"d1u13-l7-x7", after:8, type:"mcq", q:"In a video, a dog barks and the speaker turns to look. What should the captions show?", options:[
-      {t:"[dog barking]", ok:true, why:"This is a sound description. It is needed because the sound matters to the story."},
+      {t:"[dog barking]", ok:true, why:"This is a sound description. The viewers need it, because the sound matters to the story."},
       {t:"Nothing, because only speech is captioned", why:"Captions include important sounds too."},
-      {t:"WOOF WOOF WOOF", why:"A sound description is clearer and calmer in brackets."},
-      {t:"The speaker’s next sentence, early", why:"Captions should match the timing of the sound."}
+      {t:"WOOF WOOF WOOF", why:"A short sound description in brackets is clearer and calmer."},
+      {t:"The speaker’s next sentence, early", why:"Captions should appear at the same time as the sound."}
     ]},
     {id:"d1u13-l7-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 190"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="100" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="30" y="148" width="100" height="36" rx="8" opacity="0.2"/><circle class="d-rose" cx="80" cy="70" r="22" stroke-width="0"/><rect class="d-inkf" x="38" y="156" width="84" height="22" rx="3"/><text x="80" y="171" text-anchor="middle" class="d-panel" stroke-width="0">Caption</text><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="100" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="200" y="148" width="100" height="36" rx="8" opacity="0.2"/><circle class="d-rose" cx="250" cy="62" r="22" stroke-width="0"/><rect class="d-inkf" x="208" y="114" width="84" height="22" rx="3"/><text x="250" y="129" text-anchor="middle" class="d-panel" stroke-width="0">Caption</text></svg>', alt:"Two vertical frames with a shaded band at the bottom for the app’s controls. In B, the caption box is inside the shaded band. In A, the caption box is just above the band, below the face.", q:"The shaded band is where the app shows its own caption and buttons. Where should your open caption go?", options:[
-      {t:"A", ok:true, why:"It is above the band and below the face, so nothing covers it and it covers nothing."},
-      {t:"B", why:"The app’s text and buttons may cover it."}
+      {t:"A", ok:true, why:"The caption is above the band and below the face, so nothing covers it and it covers nothing."},
+      {t:"B", why:"The app’s own text and buttons may cover the caption."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1426,50 +1426,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l8-x1", after:3, type:"sort", q:"Sort each movement: more likely to cause problems for people with vestibular disorders, or usually fine?", buckets:["More likely to cause problems","Usually fine"], items:[
-      {t:"A full-screen zoom into a photo", b:0, why:"Large zooms are common triggers."},
-      {t:"Parallax scrolling", b:0, why:"Layers move at different speeds."},
-      {t:"A button that darkens for 0.1 s when tapped", b:1, why:"It is small and short, and it doesn’t move across the screen."},
-      {t:"Shapes sliding sideways while you scroll down", b:0, why:"Things move in a different direction from the scroll."},
-      {t:"A check mark that appears in a checkbox", b:1, why:"It is tiny, brief feedback."}
+      {t:"A full-screen zoom into a photo", b:0, why:"Large zooms are a common trigger."},
+      {t:"Parallax scrolling", b:0, why:"In parallax scrolling, layers move at different speeds, and that can cause problems."},
+      {t:"A button that darkens for 0.1 s when tapped", b:1, why:"The change is small and short, and nothing moves across the screen."},
+      {t:"Shapes sliding sideways while you scroll down", b:0, why:"The shapes move in a different direction from the scroll."},
+      {t:"A check mark that appears in a checkbox", b:1, why:"The check mark is tiny, brief feedback."}
     ]},
     {id:"d1u13-l8-x2", after:3, type:"mcq", q:"Which symptoms does the W3C list for people with vestibular disorders who meet large screen motion?", options:[
       {t:"Dizziness, nausea and headaches", ok:true, why:"Severe reactions can include migraines and needing bed rest."},
-      {t:"Better concentration", why:"Large motion can make concentration harder, not easier."},
+      {t:"Better concentration", why:"Large motion can make it harder to concentrate, not easier."},
       {t:"Only mild boredom, and nothing that affects the body", why:"The effects can be physical and serious."},
-      {t:"Seizures from any color", why:"Seizures are linked to flashing, which is a separate rule."}
+      {t:"Seizures from any color", why:"Seizures are linked to flashing, and there’s a separate rule for that."}
     ]},
     {id:"d1u13-l8-x3", after:3, type:"mcq", q:"With reduce motion turned on, what should a well-designed app do with a panel that normally slides in?", options:[
-      {t:"Fade it in, or show it at once", ok:true, why:"The information stays; the big movement goes."},
-      {t:"Hide the panel completely", why:"Reduced motion keeps the content; it only changes how it appears."},
-      {t:"Make it slide in more slowly, over two or three seconds", why:"Slower sliding is still sliding."},
-      {t:"Ignore the setting", why:"People turned it on for a reason."}
+      {t:"Fade it in, or show it at once", ok:true, why:"People still get the information, but the big movement is gone."},
+      {t:"Hide the panel completely", why:"Reduce motion keeps the content and only changes how it appears."},
+      {t:"Make it slide in more slowly, over two or three seconds", why:"If the panel slides more slowly, it’s still sliding."},
+      {t:"Ignore the setting", why:"People turned this setting on for a reason."}
     ]},
     {id:"d1u13-l8-x4", after:6, type:"mcq", q:"A news ticker scrolls across a website forever and starts on its own. Which WCAG rule applies, and what does it ask?", options:[
-      {t:"2.2.2: a way to pause, stop or hide it", ok:true, why:"It starts by itself, lasts more than five seconds and runs beside other content."},
-      {t:"2.3.1: it must not flash", why:"A ticker scrolls; it doesn’t flash."},
-      {t:"No rule at all, because WCAG ignores text that moves on its own", why:"2.2.2 covers moving and scrolling content."},
-      {t:"1.2.2: it needs captions", why:"Captions are for audio in video."}
+      {t:"2.2.2: a way to pause, stop or hide it", ok:true, why:"The ticker starts by itself, lasts more than five seconds and runs beside other content."},
+      {t:"2.3.1: it must not flash", why:"A ticker scrolls and doesn’t flash."},
+      {t:"No rule at all, because WCAG ignores text that moves on its own", why:"WCAG does have a rule for this. 2.2.2 covers moving and scrolling content."},
+      {t:"1.2.2: it needs captions", why:"Captions are for the audio in a video."}
     ]},
     {id:"d1u13-l8-x5", after:7, type:"mcq", q:"How many times may something flash in any one second under WCAG 2.3.1, if it isn’t below the thresholds?", options:[
-      {t:"No more than three", ok:true, why:"The rule is “three flashes or below threshold”."},
-      {t:"No more than ten", why:"Ten a second is far more than three, and it can trigger seizures."},
-      {t:"No more than 25", why:"16 to 25 a second is the range most likely to trigger seizures."},
+      {t:"No more than three", ok:true, why:"The rule is called “three flashes or below threshold”."},
+      {t:"No more than ten", why:"Ten flashes a second are far more than the rule allows, and they can trigger seizures."},
+      {t:"No more than 25", why:"The range that’s most likely to trigger seizures is 16 to 25 flashes a second."},
       {t:"Any number, if the flashes are short", why:"Short flashes still count."}
     ]},
     {id:"d1u13-l8-x6", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="16" font-weight="bold">A</text><line class="d-ink" x1="30" y1="44" x2="330" y2="44" stroke-width="1"/><rect class="d-rose" x="40" y="24" width="12" height="20" stroke-width="1"/><rect class="d-rose" x="80" y="24" width="12" height="20" stroke-width="1"/><rect class="d-rose" x="120" y="24" width="12" height="20" stroke-width="1"/><rect class="d-rose" x="160" y="24" width="12" height="20" stroke-width="1"/><rect class="d-rose" x="200" y="24" width="12" height="20" stroke-width="1"/><rect class="d-rose" x="240" y="24" width="12" height="20" stroke-width="1"/><text x="10" y="86" font-weight="bold">B</text><line class="d-ink" x1="30" y1="114" x2="330" y2="114" stroke-width="1"/><rect class="d-soft" x="40" y="94" width="280" height="20" stroke-width="1"/><text x="180" y="108" text-anchor="middle" class="s">steady glow</text></svg>', alt:"Two timelines of one second. A has six red flashes. B has one long steady block labeled steady glow.", q:"A designer wants a red “LIVE” badge to catch the eye. Each timeline shows one second. Which is safer?", options:[
       {t:"A", why:"Six red flashes a second break the three-flash rule, and red flashes are especially risky."},
-      {t:"B", ok:true, why:"A steady badge doesn’t flash at all."}
+      {t:"B", ok:true, why:"The badge is steady and doesn’t flash at all."}
     ]},
-    {id:"d1u13-l8-x7", after:9, type:"spot", q:"Tap the parts of this video plan that could harm someone or break a WCAG rule.", ask:"could harm or break a rule", parts:["Opening: ", {t:"the title flickers black and white very fast", flag:true, why:"Flashing more than three times a second can trigger seizures (2.3.1)."}, ". Then ", {t:"a calm fade to the speaker", flag:false, why:"A gentle fade is fine."}, ". During the talk, ", {t:"captions in a dark box", flag:false, why:"Readable captions help."}, ". At the end, ", {t:"a red strobe behind the logo", flag:true, why:"A strobe flashes, and red is especially risky."}, " and ", {t:"the website address held still for five seconds", flag:false, why:"It is still, readable and shown long enough."}, "."]},
+    {id:"d1u13-l8-x7", after:9, type:"spot", q:"Tap the parts of this video plan that could harm someone or break a WCAG rule.", ask:"could harm or break a rule", parts:["Opening: ", {t:"the title flickers black and white very fast", flag:true, why:"If something flashes more than three times a second, it can trigger seizures (2.3.1)."}, ". Then ", {t:"a calm fade to the speaker", flag:false, why:"A gentle fade is fine."}, ". During the talk, ", {t:"captions in a dark box", flag:false, why:"Captions that are easy to read help people."}, ". At the end, ", {t:"a red strobe behind the logo", flag:true, why:"A strobe flashes, and red is especially risky."}, " and ", {t:"the website address held still for five seconds", flag:false, why:"The address doesn’t move, and people have enough time to read it."}, "."]},
     {id:"d1u13-l8-x8", after:10, type:"mcq", q:"What is a still version of a moving design?", options:[
-      {t:"One frame that carries the whole message", ok:true, why:"It works with reduced motion, in screenshots and on slow connections."},
+      {t:"One frame that carries the whole message", ok:true, why:"You can use it for reduced motion, in screenshots and on slow connections."},
       {t:"The first frame, whatever it shows", why:"The first frame often shows only part of the message."},
-      {t:"A blank frame shown while the animation loads", why:"A blank frame carries no message."},
-      {t:"The animation played more slowly", why:"Slower motion is still motion."}
+      {t:"A blank frame shown while the animation loads", why:"A blank frame doesn’t tell people anything."},
+      {t:"The animation played more slowly", why:"If the animation plays more slowly, it’s still moving."}
     ]},
     {id:"d1u13-l8-x9", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 180"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="90" height="150" rx="8" stroke-width="2"/><text x="75" y="80" text-anchor="middle" font-weight="bold">Plant</text><text x="75" y="96" text-anchor="middle" font-weight="bold">swap</text><text x="75" y="124" text-anchor="middle" class="s" opacity="0.25">Sat 10 a.m.</text><text x="75" y="140" text-anchor="middle" class="s" opacity="0.25">Park gate</text><text x="190" y="16" font-weight="bold">B</text><rect class="d-panel" x="210" y="24" width="90" height="150" rx="8" stroke-width="2"/><text x="255" y="80" text-anchor="middle" font-weight="bold">Plant</text><text x="255" y="96" text-anchor="middle" font-weight="bold">swap</text><text x="255" y="124" text-anchor="middle" class="s">Sat 10 a.m.</text><text x="255" y="140" text-anchor="middle" class="s">Park gate</text></svg>', alt:"Two story frames. Both say Plant swap in bold. In A, the time and place, Sat 10 a.m. and Park gate, are very faint, halfway through a fade-in. In B, the time and place are fully visible.", q:"Which frame works as the still version for people with reduced motion?", options:[
-      {t:"A", why:"It is a frame from the middle of a fade; the time and place are too faint to read."},
-      {t:"B", ok:true, why:"It shows the whole message at full strength."}
+      {t:"A", why:"This frame is from the middle of a fade, so the time and place are too faint to read."},
+      {t:"B", ok:true, why:"This frame shows the whole message at full strength."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1558,37 +1558,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l9-x1", after:2, type:"order", q:"Put these planning steps in a good order.", items:[
-      {t:"Decide the whole message", why:"Everything else follows from it."},
+      {t:"Decide the whole message", why:"You need the message first, because everything else follows from it."},
       {t:"Split it into beats", why:"Each beat holds one idea."},
       {t:"Sketch a keyframe for each beat", why:"Each keyframe shows what people see at that moment."},
-      {t:"Choose the moves, durations and easing", why:"Motion is the last layer."},
-      {t:"Plan the reduced-motion version", why:"Check it works for everyone before you build it."}
+      {t:"Choose the moves, durations and easing", why:"Add the motion last, when the content is clear."},
+      {t:"Plan the reduced-motion version", why:"Check that the plan works for everyone before you build it."}
     ]},
     {id:"d1u13-l9-x2", after:2, type:"mcq", q:"In the model plan, why does the promise appear in the same place as the question?", options:[
-      {t:"So the eyes needn’t hunt for it", ok:true, why:"It keeps a stable reading line, from lesson 4."},
-      {t:"Because the Design Lab can’t place text anywhere else on the page", why:"You can place text anywhere."},
-      {t:"To save time when making the frames", why:"The reason is reading, not speed of work."},
-      {t:"Because rules require it", why:"It is a readability choice, not a rule."}
+      {t:"So the eyes needn’t hunt for it", ok:true, why:"When the words stay in one place, people always know where to read. You learned this in lesson 4."},
+      {t:"Because the Design Lab can’t place text anywhere else on the page", why:"You can place text anywhere in the Design Lab."},
+      {t:"To save time when making the frames", why:"The plan does this for the readers, not to save time."},
+      {t:"Because rules require it", why:"There’s no rule about this. The text is just easier to read this way."}
     ]},
     {id:"d1u13-l9-x3", after:2, type:"mcq", q:"Beat 3 shows about 21 words on screen. Using the unit’s rule, what is the shortest sensible hold?", options:[
       {t:"About 8 seconds", ok:true, why:"21 ÷ 3 = 7 seconds, plus 1 = 8 seconds."},
-      {t:"About 2 seconds", why:"That is far too short for 21 words."},
-      {t:"About 7 seconds", why:"You need 21 ÷ 3 = 7, plus 1."},
+      {t:"About 2 seconds", why:"Two seconds is far too short for 21 words."},
+      {t:"About 7 seconds", why:"You calculated 21 ÷ 3 = 7, but you still need to add 1."},
       {t:"About 22 seconds", why:"You added 1 to the words instead of the seconds."}
     ]},
     {id:"d1u13-l9-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 200"><text x="40" y="16" font-weight="bold">A</text><rect class="d-panel" x="60" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="60" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="60" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="105" y="70" text-anchor="middle" font-weight="bold">Repair</text><text x="105" y="86" text-anchor="middle" font-weight="bold">Café</text><text x="105" y="108" text-anchor="middle" class="s">Sun, June 7</text><text x="105" y="124" text-anchor="middle" class="s">Library hall</text><text x="190" y="16" font-weight="bold">B</text><rect class="d-panel" x="210" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="210" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="210" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="255" y="70" text-anchor="middle" font-weight="bold">Repair</text><text x="255" y="86" text-anchor="middle" font-weight="bold">Café</text><text x="255" y="152" text-anchor="middle" class="s">Sun, June 7</text><text x="255" y="166" text-anchor="middle" class="s">Library hall</text></svg>', alt:"Two last frames of a story, each with shaded bands at the top and bottom. In A, the name, date and place are together in the clear middle. In B, the name is in the middle, but the date and place are inside the bottom shaded band.", q:"Which last frame is ready to share?", options:[
       {t:"A", ok:true, why:"The whole message is in the clear middle."},
-      {t:"B", why:"The date and place are where the app’s reply box may cover them."}
+      {t:"B", why:"The app’s reply box may cover the date and place where they are now."}
     ]},
     {id:"d1u13-l9-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="60" height="110" rx="6" stroke-width="1.5"/><text x="60" y="80" text-anchor="middle" class="s">Hi!</text><rect class="d-panel" x="96" y="24" width="60" height="110" rx="6" stroke-width="1.5"/><text x="126" y="80" text-anchor="middle" class="s">Fun!</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="60" height="110" rx="6" stroke-width="1.5"/><text x="230" y="80" text-anchor="middle" class="s">Fix it?</text><rect class="d-panel" x="266" y="24" width="64" height="110" rx="6" stroke-width="2.5"/><text x="298" y="66" text-anchor="middle" class="s">Repair</text><text x="298" y="80" text-anchor="middle" class="s">Café</text><text x="298" y="98" text-anchor="middle" class="s">Sun, Hall</text></svg>', alt:"Two two-frame plans. A: frame 1 says Hi!, frame 2 says Fun!. B: frame 1 says Fix it?, frame 2, with a thicker outline, says Repair Café, Sun, Hall.", q:"Which plan ends with a frame that works as the still version?", options:[
       {t:"A", why:"Neither frame says what, when or where."},
-      {t:"B", ok:true, why:"Its last frame holds the name, day and place."}
+      {t:"B", ok:true, why:"The last frame shows the name, day and place."}
     ]},
     {id:"d1u13-l9-x9", after:6, type:"mcq", q:"In a timing sheet, Beat 1 starts at 0 s. Its move takes 0.3 s and it holds for 2 s. When does Beat 2 start?", options:[
       {t:"At 2.3 s", ok:true, why:"Add 0.3 s for the move and 2 s for the hold."},
-      {t:"At 2 s, when the hold is over", why:"You left out the time the move takes."},
-      {t:"At 0.3 s", why:"That is when the move ends and the hold begins."},
-      {t:"At 4.3 s", why:"The hold is counted once, not twice."}
+      {t:"At 2 s, when the hold is over", why:"You left out the time that the move takes."},
+      {t:"At 0.3 s", why:"At 0.3 s, the move ends and the hold begins."},
+      {t:"At 4.3 s", why:"You counted the hold twice. Count it only once."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1669,38 +1669,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u13-l9-x7", after:0, type:"mcq", q:"Which tool can make a real frame-by-frame animation on a phone, as used in this unit?", options:[
-      {t:"ibisPaint X", ok:true, why:"It has frames, onion skin, frame rate and frame duration."},
-      {t:"The Design Lab’s Poster Desk", why:"The lab makes still frames, which you use to plan."},
-      {t:"A PDF reader", why:"PDFs are documents, not animations."},
-      {t:"A contrast checker", why:"It checks colors; it doesn’t animate."}
+      {t:"ibisPaint X", ok:true, why:"This app has frames, onion skin, frame rate and frame duration."},
+      {t:"The Design Lab’s Poster Desk", why:"The lab makes still frames, and you use those to plan."},
+      {t:"A PDF reader", why:"A PDF is a document, and a PDF reader can’t animate anything."},
+      {t:"A contrast checker", why:"A contrast checker only checks colors."}
     ]},
     {id:"d1u13-l11-x1", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="34" font-weight="bold">A</text><rect class="d-sage" x="30" y="20" width="20" height="22" stroke-width="1.5"/><rect class="d-sage" x="50" y="20" width="20" height="22" stroke-width="1.5"/><rect class="d-gold" x="70" y="20" width="20" height="22" stroke-width="1.5"/><text x="10" y="84" font-weight="bold">B</text><rect class="d-sage" x="30" y="70" width="40" height="22" stroke-width="1.5"/><rect class="d-sage" x="70" y="70" width="60" height="22" stroke-width="1.5"/><rect class="d-gold" x="130" y="70" width="160" height="22" stroke-width="1.5"/><text x="50" y="86" text-anchor="middle" class="s">1</text><text x="100" y="86" text-anchor="middle" class="s">2</text><text x="210" y="86" text-anchor="middle" class="s">3</text><line class="d-ink" x1="30" y1="108" x2="310" y2="108" stroke-width="1"/><text x="30" y="124" text-anchor="middle" class="s">0 s</text><text x="130" y="124" text-anchor="middle" class="s">5 s</text><text x="230" y="124" text-anchor="middle" class="s">10 s</text></svg>', alt:"Two timelines of three beats, on a scale from 0 to about 13 seconds. In A, each beat is a short bar of about 1 second. In B, beat 1 lasts 2 seconds, beat 2 lasts 3 seconds and beat 3 lasts 8 seconds.", q:"The timing sheet says: Beat 1 holds 2 s, Beat 2 holds 3 s, Beat 3 holds 8 s. Which timeline follows it?", options:[
-      {t:"A", why:"Every beat lasts about 1 second, too short to read, and the last isn’t held longest."},
+      {t:"A", why:"Every beat lasts about 1 second, which is too short to read, and the last one isn’t held longest."},
       {t:"B", ok:true, why:"The beats last 2, 3 and 8 seconds, and the last beat is held longest."}
     ]},
     {id:"d1u13-l9-x5", after:3, type:"mcq", q:"After one viewing, Aiko’s test viewer remembers the name and day but not the place. What should Aiko do?", options:[
-      {t:"Make the place clearer, then test again", ok:true, why:"Fix what the test showed, then check the fix."},
+      {t:"Make the place clearer, then test again", ok:true, why:"Fix what the test showed, then check whether the fix worked."},
       {t:"Add a flashing effect to the place", why:"Flashing is dangerous and against WCAG 2.3.1."},
-      {t:"Nothing, because one viewer isn’t enough", why:"One person’s miss is a useful warning."},
+      {t:"Nothing, because one viewer isn’t enough", why:"If even one person misses something, that’s a useful warning."},
       {t:"Move the place into an early beat only, so it comes first", why:"The last frame must hold the whole message."}
     ]},
     {id:"d1u13-l11-x3", after:3, type:"order", q:"Put the steps of a one-person test in order.", items:[
-      {t:"Play the animation once, without explaining it", why:"This is how people would meet it in a feed."},
-      {t:"Ask what it was about", why:"You ask about the main message first."},
-      {t:"Ask when and where", why:"Then you ask for the details people need to act."},
-      {t:"Write down what they missed", why:"Write it in their own words."},
-      {t:"Change one thing and test again", why:"One change at a time shows what helped."}
+      {t:"Play the animation once, without explaining it", why:"In a feed, people would see the animation once and without an explanation."},
+      {t:"Ask what it was about", why:"Ask about the main message first."},
+      {t:"Ask when and where", why:"After that, ask for the details that people need if they want to come."},
+      {t:"Write down what they missed", why:"Write it in the person’s own words."},
+      {t:"Change one thing and test again", why:"If you only change one thing at a time, you can see what helped."}
     ]},
     {id:"d1u13-l11-x2", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 200"><text x="40" y="16" font-weight="bold">A</text><rect class="d-panel" x="60" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="60" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="60" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="105" y="62" text-anchor="middle" font-weight="bold">Repair</text><text x="105" y="78" text-anchor="middle" font-weight="bold">Café</text><text x="105" y="100" text-anchor="middle" class="s">Sun, June 7</text><text x="105" y="122" text-anchor="middle" font-weight="bold">Library hall</text><text x="190" y="16" font-weight="bold">B</text><rect class="d-panel" x="210" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="210" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="210" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="255" y="62" text-anchor="middle" font-weight="bold">Repair</text><text x="255" y="78" text-anchor="middle" font-weight="bold">Café</text><text x="255" y="100" text-anchor="middle" class="s">June 7 · hall</text></svg>', alt:"Two revised last frames of a story. In A, Library hall has its own line in bold under the date. In B, the place is only one small word at the end of the date line.", q:"The test viewer forgot the place. Which revised last frame fixes that?", options:[
-      {t:"A", ok:true, why:"The place has its own line, big and bold enough to notice."},
-      {t:"B", why:"The place is now even smaller, so people will miss it again."}
+      {t:"A", ok:true, why:"The place has its own line, and it’s big and bold enough to notice."},
+      {t:"B", why:"The place is even smaller now, so people will miss it again."}
     ]},
     {id:"d1u13-l9-x6", after:6, type:"sort", q:"Sort each finding: ready to share, or fix first?", buckets:["Ready","Fix first"], items:[
-      {t:"The last frame holds the whole message", b:0, why:"The still version works."},
-      {t:"The title flickers four times a second", b:1, why:"That is more than three flashes a second."},
-      {t:"Each beat holds for its words ÷ 3, plus 1 second", b:0, why:"People have time to read."},
-      {t:"The date is in the bottom band of the story", b:1, why:"The app may cover it."},
-      {t:"One gentle fade between every beat", b:0, why:"It is calm and consistent."},
+      {t:"The last frame holds the whole message", b:0, why:"You can use this frame as the still version."},
+      {t:"The title flickers four times a second", b:1, why:"Four times a second is more than the three flashes that the rule allows."},
+      {t:"Each beat holds for its words ÷ 3, plus 1 second", b:0, why:"People have time to read every beat."},
+      {t:"The date is in the bottom band of the story", b:1, why:"The app may cover the date there."},
+      {t:"One gentle fade between every beat", b:0, why:"The animation is calm and consistent."},
       {t:"The thumbnail shows a crowd that wasn’t there", b:1, why:"A thumbnail must be honest."}
     ]}
    ],
@@ -1718,75 +1718,75 @@ ICA.addUnit({
 
   cpBank:[
    {id:"d1u13-cp01", lesson:"d1u13-l1", level:2, q:"A shopping app makes its logo spin slowly in the corner of every screen. Which job does that motion do?", options:[
-     {t:"None: it is decorative motion", ok:true, why:"It gives no feedback, change, direction or story, and it pulls the eye."},
-     {t:"Feedback", why:"Nothing was tapped; the logo just spins."},
+     {t:"None: it is decorative motion", ok:true, why:"The spin gives no feedback and shows no change, direction or story, and it pulls the eye away."},
+     {t:"Feedback", why:"Nobody tapped anything. The logo just spins."},
      {t:"Change of state", why:"Nothing changed in the app."},
-     {t:"Where am I going? It shows the next screen", why:"It doesn’t show any move between screens."}
+     {t:"Where am I going? It shows the next screen", why:"The logo doesn’t show any move between screens."}
    ]},
    {id:"d1u13-cp02", lesson:"d1u13-l2", level:2, fig:'<svg viewBox="0 0 340 110"><text x="10" y="22" font-weight="bold">A</text><line class="d-ink" x1="30" y1="30" x2="330" y2="30" stroke-width="1"/><circle class="d-inkf" cx="36" cy="30" r="5"/><circle class="d-inkf" cx="94" cy="30" r="5"/><circle class="d-inkf" cx="152" cy="30" r="5"/><circle class="d-inkf" cx="210" cy="30" r="5"/><circle class="d-inkf" cx="268" cy="30" r="5"/><circle class="d-inkf" cx="324" cy="30" r="5"/><text x="10" y="80" font-weight="bold">B</text><line class="d-ink" x1="30" y1="88" x2="330" y2="88" stroke-width="1"/><circle class="d-inkf" cx="36" cy="88" r="5"/><circle class="d-inkf" cx="176" cy="88" r="5"/><circle class="d-inkf" cx="262" cy="88" r="5"/><circle class="d-inkf" cx="306" cy="88" r="5"/><circle class="d-inkf" cx="321" cy="88" r="5"/><circle class="d-inkf" cx="324" cy="88" r="5"/></svg>', alt:"Two rows of frame dots. In A, the dots are evenly spaced. In B, the gaps start wide and get smaller toward the right.", q:"A notification card enters the screen. Which spacing is ease-out?", options:[
-     {t:"A", why:"Even gaps mean linear motion."},
-     {t:"B", ok:true, why:"Wide gaps first, small gaps at the end: fast start, gentle stop."},
-     {t:"Both", why:"Only B changes speed; A keeps one speed."},
-     {t:"Neither", why:"B slows down at the end, which is ease-out."}
+     {t:"A", why:"The gaps are even, so this is linear motion."},
+     {t:"B", ok:true, why:"The gaps are wide first and small at the end, so the card starts fast and stops gently."},
+     {t:"Both", why:"Only B changes its speed. A keeps the same speed."},
+     {t:"Neither", why:"B slows down at the end, and that’s ease-out."}
    ]},
    {id:"d1u13-cp03", lesson:"d1u13-l3", level:2, q:"With the rule words ÷ 3, plus 1 second, how long should a 6-word beat hold?", options:[
      {t:"About 3 seconds", ok:true, why:"6 ÷ 3 = 2 seconds, plus 1 = 3 seconds."},
-     {t:"About 1 second", why:"That is too short to read six moving words."},
-     {t:"About 2 seconds", why:"You forgot the extra second."},
+     {t:"About 1 second", why:"One second is too short to read six moving words."},
+     {t:"About 2 seconds", why:"You forgot to add the extra second."},
      {t:"About 7 seconds or longer", why:"You added 1 to the words instead of the seconds."}
    ]},
    {id:"d1u13-cp04", lesson:"d1u13-l4", level:2, q:"Which slide follows the assertion–evidence approach?", options:[
-     {t:"“Bike lanes cut accidents on Elm Road by a third”, with a simple chart", ok:true, why:"It has a claim headline with visual evidence."},
-     {t:"“Bike lanes”, with eight bullet points", why:"A topic title and a list; people read instead of listening."},
-     {t:"“Bike lanes: introduction”, with a large stock photo of a sunset over the city", why:"It gives a topic and a seductive detail, not a claim."},
-     {t:"No title, and a full paragraph of the report", why:"It has no claim, and too much text."}
+     {t:"“Bike lanes cut accidents on Elm Road by a third”, with a simple chart", ok:true, why:"The headline makes a claim, and the chart is the evidence for it."},
+     {t:"“Bike lanes”, with eight bullet points", why:"With a topic title and a long list, people read instead of listening."},
+     {t:"“Bike lanes: introduction”, with a large stock photo of a sunset over the city", why:"The headline is only a topic, and the sunset is a seductive detail."},
+     {t:"No title, and a full paragraph of the report", why:"The slide has no claim, and there’s too much text."}
    ]},
    {id:"d1u13-cp05", lesson:"d1u13-l5", level:2, q:"Hana stretches her square post into a 9:16 story. What is the most likely problem?", options:[
-     {t:"Some key words end up where the app’s controls cover them", ok:true, why:"Stretching spreads text toward the top and bottom bands."},
-     {t:"The colors change", why:"Stretching doesn’t change colors."},
-     {t:"The file becomes too small to upload", why:"A bigger shape doesn’t make the file too small."},
-     {t:"Nothing, because stretching is the right way to adapt a post to a new shape", why:"Recomposing is the right way."}
+     {t:"Some key words end up where the app’s controls cover them", ok:true, why:"When Hana stretches the post, the text moves toward the top and bottom bands."},
+     {t:"The colors change", why:"Stretching doesn’t change the colors."},
+     {t:"The file becomes too small to upload", why:"The file doesn’t get too small because the shape is bigger."},
+     {t:"Nothing, because stretching is the right way to adapt a post to a new shape", why:"Hana should recompose the post for the new shape instead."}
    ]},
    {id:"d1u13-cp06", lesson:"d1u13-l6", level:2, fig:'<svg viewBox="0 0 340 110"><text x="10" y="16" font-weight="bold">A</text><rect class="d-inkf" x="30" y="24" width="120" height="68"/><circle class="d-gold" cx="118" cy="58" r="26" stroke-width="1.5"/><rect class="d-panel" x="38" y="44" width="44" height="10" stroke-width="0"/><rect class="d-panel" x="38" y="60" width="34" height="10" stroke-width="0"/><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="120" height="68" stroke-width="1.5"/><rect class="d-softf" x="206" y="32" width="108" height="3"/><rect class="d-softf" x="206" y="40" width="100" height="3"/><rect class="d-softf" x="206" y="48" width="104" height="3"/><rect class="d-softf" x="206" y="56" width="96" height="3"/><circle class="d-gold" cx="300" cy="80" r="6" stroke-width="1"/></svg>', alt:"Two small thumbnails. A: dark background, two thick light word bars and one large gold circle. B: light background, four thin lines of small text and a tiny gold circle in the corner.", q:"Which thumbnail is more likely to read in a list on a phone?", options:[
-     {t:"A", ok:true, why:"It has one big subject, a few big words and strong contrast."},
-     {t:"B", why:"Thin lines of text and a tiny subject vanish at list size."},
-     {t:"Both", why:"B’s thin lines and tiny subject won’t read when small."},
-     {t:"Neither", why:"A has what reads at list size: a big subject and big words."}
+     {t:"A", ok:true, why:"There’s one big subject, a few big words and strong contrast."},
+     {t:"B", why:"At list size, thin lines of text and a tiny subject disappear."},
+     {t:"Both", why:"People can’t read B’s thin lines or see its tiny subject when it’s small."},
+     {t:"Neither", why:"A has a big subject and big words, and people can read those at list size."}
    ]},
    {id:"d1u13-cp07", lesson:"d1u13-l7", level:2, q:"Where should open captions go on a vertical short video?", options:[
-     {t:"In one place, above the app’s bottom band, away from faces", ok:true, why:"Nothing covers them, and they cover nothing important."},
-     {t:"At the very bottom edge", why:"The app’s caption, buttons or reply box may cover them."},
-     {t:"In a different place for each line, to keep the video lively and surprising", why:"People have to hunt for every line."},
-     {t:"Over the speaker’s mouth", why:"It hides the face and lip movements some people rely on."}
+     {t:"In one place, above the app’s bottom band, away from faces", ok:true, why:"Nothing covers the captions there, and they don’t cover anything important."},
+     {t:"At the very bottom edge", why:"The app’s own caption, buttons or reply box may cover them."},
+     {t:"In a different place for each line, to keep the video lively and surprising", why:"People would have to search for every line."},
+     {t:"Over the speaker’s mouth", why:"The captions would hide the face, and some people rely on the lip movements."}
    ]},
    {id:"d1u13-cp08", lesson:"d1u13-l8", level:2, q:"Which is allowed by WCAG 2.3.1?", options:[
-     {t:"A badge that glows steadily without flashing", ok:true, why:"Nothing flashes."},
-     {t:"Text that flashes five times a second", why:"That is more than three flashes in a second."},
-     {t:"A red strobe for one second", why:"A strobe flashes many times; red is especially risky."},
-     {t:"A logo that flashes ten times a second, but only once a day", why:"Any second with more than three flashes fails."}
+     {t:"A badge that glows steadily without flashing", ok:true, why:"A steady badge doesn’t flash."},
+     {t:"Text that flashes five times a second", why:"Five times a second is more than the three flashes that are allowed."},
+     {t:"A red strobe for one second", why:"A strobe flashes many times, and red is especially risky."},
+     {t:"A logo that flashes ten times a second, but only once a day", why:"If any second has more than three flashes, the design fails the rule."}
    ]},
    {id:"d1u13-cp09", lesson:"d1u13-l9", level:3, q:"Your animated announcement is ready. Which check matters most before you share it?", options:[
-     {t:"A person who sees it once can tell you what, when and where", ok:true, why:"Motion is finished when the message arrives."},
+     {t:"A person who sees it once can tell you what, when and where", ok:true, why:"Your animation is ready when people understand the message."},
      {t:"It uses as many different effects as possible", why:"Many effects draw attention away from the message."},
-     {t:"It is as short as possible, even if some beats flash past before anyone can read them", why:"Beats must hold long enough to read."},
-     {t:"The colors match your phone’s wallpaper", why:"That doesn’t affect whether others understand it."}
+     {t:"It is as short as possible, even if some beats flash past before anyone can read them", why:"People need enough time to read each beat."},
+     {t:"The colors match your phone’s wallpaper", why:"Your wallpaper doesn’t affect whether other people understand the message."}
    ]},
    {id:"d1u13-cp10", lesson:"d1u13-l10", level:2, q:"In Sam’s bouncing-ball animation, the drawings are evenly spaced all the way down. What should he change to make the ball look heavy?", options:[
-     {t:"Draw them close together at the top and far apart near the ground", ok:true, why:"Slow in and slow out: the ball speeds up as it falls."},
-     {t:"Draw them far apart at the top and close together near the ground", why:"Then the ball slows down as it falls, like a feather."},
-     {t:"Add more color to the ball", why:"Color doesn’t change how heavy the movement looks."},
-     {t:"Raise the frame rate to 24 fps, but keep exactly the same even spacing", why:"Even spacing still looks like one steady speed."}
+     {t:"Draw them close together at the top and far apart near the ground", ok:true, why:"This is slow in and slow out. The ball speeds up as it falls."},
+     {t:"Draw them far apart at the top and close together near the ground", why:"With this spacing, the ball slows down as it falls, like a feather."},
+     {t:"Add more color to the ball", why:"The color doesn’t change how heavy the movement looks."},
+     {t:"Raise the frame rate to 24 fps, but keep exactly the same even spacing", why:"If the spacing is even, the ball still seems to fall at one steady speed."}
    ]},
    {id:"d1u13-cp11", lesson:"d1u13-l11", level:3, q:"After one viewing, your test person can’t say where the event is. What is the best next step?", options:[
-     {t:"Make the place clearer in the last frame, then test again", ok:true, why:"Fix what the test showed, then check the fix."},
-     {t:"Explain the place to the next test person before you play it", why:"Then the test no longer checks the animation."},
+     {t:"Make the place clearer in the last frame, then test again", ok:true, why:"Fix what the test showed, then check whether the fix worked."},
+     {t:"Explain the place to the next test person before you play it", why:"If you explain the place, you aren’t testing the animation anymore."},
      {t:"Add a flashing effect to the place", why:"Flashing is dangerous and against WCAG 2.3.1."},
-     {t:"Nothing: one person isn’t enough to learn from", why:"One person’s miss is a useful warning."}
+     {t:"Nothing: one person isn’t enough to learn from", why:"If even one person misses something, that’s a useful warning."}
    ]},
    {id:"d1u13-cp12", lesson:"d1u13-l9", level:2, q:"The last beat of your plan shows 21 words. Using the unit’s rule, counting every word on screen, how long should it hold?", options:[
      {t:"About 8 seconds", ok:true, why:"21 ÷ 3 = 7 seconds, plus 1 = 8 seconds."},
-     {t:"About 7 seconds", why:"You forgot the extra second."},
-     {t:"About 3 seconds", why:"That is far too short for 21 words."},
+     {t:"About 7 seconds", why:"You forgot to add the extra second."},
+     {t:"About 3 seconds", why:"Three seconds is far too short for 21 words."},
      {t:"About 22 seconds", why:"You added 1 to the words instead of the seconds."}
    ]}
   ],
@@ -2031,451 +2031,451 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u13-q01", lesson:"d1u13-l1", level:1, q:"What is an animation made of?", options:[
-     {t:"Still frames shown quickly", ok:true, why:"The brain sees the quick change as movement."},
-     {t:"One picture that the screen bends and stretches over time", why:"Every animation is a series of separate frames."},
-     {t:"Sound waves", why:"Sound can go with it, but the movement is frames."},
-     {t:"Only computer code", why:"Paper flipbooks are animations too."}
+     {t:"Still frames shown quickly", ok:true, why:"The frames change so quickly that your brain sees movement."},
+     {t:"One picture that the screen bends and stretches over time", why:"An animation is always a series of separate frames."},
+     {t:"Sound waves", why:"There can be sound too, but the movement comes from the frames."},
+     {t:"Only computer code", why:"A paper flipbook is an animation too, and it has no code."}
    ]},
    {id:"d1u13-q02", lesson:"d1u13-l1", level:2, q:"Mei taps “Add to cart”, and a small dot jumps onto the cart icon. Which job does the motion do?", options:[
-     {t:"Feedback", ok:true, why:"It shows the tap worked, and where the item went."},
-     {t:"None; it is pure decoration", why:"It tells her something happened."},
-     {t:"Story", why:"Story is the order of ideas in posts and videos."},
-     {t:"It warns her of an error", why:"Nothing went wrong."}
+     {t:"Feedback", ok:true, why:"The dot shows Mei that her tap worked and where the item went."},
+     {t:"None; it is pure decoration", why:"The dot does have a job. It tells Mei that something happened."},
+     {t:"Story", why:"Story is about the order of ideas in posts and videos."},
+     {t:"It warns her of an error", why:"Nothing went wrong, so there’s no error to warn her about."}
    ]},
    {id:"d1u13-q03", lesson:"d1u13-l1", level:1, q:"Which frames do designers plan first?", options:[
-     {t:"Keyframes", ok:true, why:"Keyframes are the important moments, and in-betweens fill the gaps."},
-     {t:"In-betweens", why:"They come after the keyframes."},
-     {t:"The blank frames", why:"Blank frames aren’t planned first."},
-     {t:"Every frame at once, in random order", why:"Animators work from the important moments."}
+     {t:"Keyframes", ok:true, why:"Keyframes are the important moments, and the in-betweens fill the gaps."},
+     {t:"In-betweens", why:"Designers add the in-betweens after the keyframes."},
+     {t:"The blank frames", why:"Designers don’t start by planning blank frames."},
+     {t:"Every frame at once, in random order", why:"Animators start from the important moments."}
    ]},
    {id:"d1u13-q04", lesson:"d1u13-l1", level:2, q:"A motion storyboard box has a picture, “what moves” and “how long”. What is the fourth note?", options:[
-     {t:"Why it moves", ok:true, why:"It names the job the motion does. If there is no job, there should be no motion."},
-     {t:"The file size", why:"That isn’t part of a motion storyboard."},
+     {t:"Why it moves", ok:true, why:"This note names the job that the motion does. If it has no job, leave the motion out."},
+     {t:"The file size", why:"A motion storyboard doesn’t say anything about the file size."},
      {t:"The color of every block", why:"The picture already shows the colors."},
-     {t:"The music", why:"The music is not one of the four notes."}
+     {t:"The music", why:"Music isn’t one of the four notes."}
    ]},
    {id:"d1u13-q05", lesson:"d1u13-l1", level:3, q:"A news website adds a large banner that slides every three seconds beside each article. Readers complain. What is the most likely reason?", options:[
-     {t:"Motion pulls the eye away from the article", ok:true, why:"Attention motion competes with the content people came for."},
-     {t:"The banner slides too slowly to keep readers interested", why:"Faster sliding would pull even more attention."},
-     {t:"Banners are always illegal", why:"They aren’t; the problem is the motion."},
-     {t:"Readers can’t see moving things", why:"They see them very well; that is the problem."}
+     {t:"Motion pulls the eye away from the article", ok:true, why:"The banner’s motion competes with the article that people came to read."},
+     {t:"The banner slides too slowly to keep readers interested", why:"If the banner moved faster, it would pull even more attention."},
+     {t:"Banners are always illegal", why:"Banners aren’t illegal. This one bothers people because it moves."},
+     {t:"Readers can’t see moving things", why:"Readers see moving things very well, and that’s why the banner bothers them."}
    ]},
    {id:"d1u13-q06", lesson:"d1u13-l1", level:1, q:"What does frame rate measure?", options:[
-     {t:"Frames shown each second", ok:true, why:"It is written as fps."},
-     {t:"How long the whole animation lasts", why:"That is its duration."},
-     {t:"How big each frame is", why:"That is the frame’s size."},
-     {t:"How many colors each frame uses", why:"That is color depth."}
+     {t:"Frames shown each second", ok:true, why:"The unit is written as fps, which means frames per second."},
+     {t:"How long the whole animation lasts", why:"How long an animation lasts is called its duration."},
+     {t:"How big each frame is", why:"How big a frame is on the screen is called its size."},
+     {t:"How many colors each frame uses", why:"The number of colors is called color depth."}
    ]},
    {id:"d1u13-q07", lesson:"d1u13-l1", level:2, q:"Which Gestalt idea from Unit 3 explains why fast frames look like movement?", options:[
-     {t:"Apparent movement", ok:true, why:"Two lights flashing one after the other seem to be one moving light."},
-     {t:"Closure", why:"Closure fills gaps in shapes, not in time."},
-     {t:"Figure and ground", why:"That separates an object from its background."},
-     {t:"Proximity", why:"That groups things that are close together."}
+     {t:"Apparent movement", ok:true, why:"For example, when two lights flash one after the other, you seem to see one moving light."},
+     {t:"Closure", why:"Closure fills gaps in shapes, not gaps in time."},
+     {t:"Figure and ground", why:"Figure and ground is about separating an object from its background."},
+     {t:"Proximity", why:"Proximity means that we group things that are close together."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u13-q08", lesson:"d1u13-l2", level:1, q:"According to Laubheimer (NN/g, 2020), how long should most interface animations last?", options:[
-     {t:"100–500 ms", ok:true, why:"That is from a tenth of a second to half a second."},
-     {t:"1–2 seconds", why:"That is far too long for interfaces."},
-     {t:"10–50 ms", why:"That is too short to see."},
-     {t:"5 seconds", why:"People would wait for every movement."}
+     {t:"100–500 ms", ok:true, why:"That’s from a tenth of a second to half a second."},
+     {t:"1–2 seconds", why:"For an interface, one or two seconds is far too long."},
+     {t:"10–50 ms", why:"Motion this short is too quick to see."},
+     {t:"5 seconds", why:"People would have to wait for every movement."}
    ]},
    {id:"d1u13-q09", lesson:"d1u13-l2", level:2, q:"A menu opens dozens of times a day. How should its animation be?", options:[
-     {t:"Short and subtle", ok:true, why:"The more often motion plays, the shorter and quieter it should be."},
-     {t:"Long and rich, because people see it often", why:"Frequent long motion becomes a constant delay."},
-     {t:"Different each time, to stay interesting", why:"Changing motion is confusing and slow."},
-     {t:"As slow as possible, so it feels calm", why:"Slow frequent motion feels like waiting."}
+     {t:"Short and subtle", ok:true, why:"The more often people see a motion, the shorter and quieter it should be."},
+     {t:"Long and rich, because people see it often", why:"If people see a long motion often, they have to wait again and again."},
+     {t:"Different each time, to stay interesting", why:"If the motion keeps changing, it’s confusing and slow."},
+     {t:"As slow as possible, so it feels calm", why:"When people see a slow motion often, it feels like waiting."}
    ]},
    {id:"d1u13-q10", lesson:"d1u13-l2", level:1, q:"Which easing do most guides recommend for things entering the screen?", options:[
-     {t:"Ease-out", ok:true, why:"It reacts at once and settles gently."},
-     {t:"Ease-in", why:"That suits things leaving."},
-     {t:"Linear", why:"Linear motion often looks mechanical for something that arrives."},
-     {t:"No easing and no duration at all", why:"Then there is no motion to ease."}
+     {t:"Ease-out", ok:true, why:"The object reacts at once and settles gently."},
+     {t:"Ease-in", why:"Ease-in works well for things that leave the screen."},
+     {t:"Linear", why:"When something arrives with linear motion, it often looks mechanical."},
+     {t:"No easing and no duration at all", why:"With no duration, there would be no motion at all."}
    ]},
    {id:"d1u13-q11", lesson:"d1u13-l2", level:2, q:"In Material Design’s older guidelines, which was faster: things entering or things leaving?", options:[
-     {t:"Leaving (about 195 ms)", ok:true, why:"Entering was about 225 ms."},
+     {t:"Leaving (about 195 ms)", ok:true, why:"Things entering the screen took about 225 ms."},
      {t:"Entering (about 225 ms)", why:"Entering was the slower of the two."},
-     {t:"They were exactly the same", why:"Leaving was a little shorter."},
-     {t:"Neither; they gave no numbers", why:"They gave specific durations."}
+     {t:"They were exactly the same", why:"The two weren’t the same. One of them was a little shorter."},
+     {t:"Neither; they gave no numbers", why:"The guidelines gave specific durations."}
    ]},
    {id:"d1u13-q12", lesson:"d1u13-l2", level:3, q:"Diego plans a 200 px slide in 5 frames: 0, 120, 170, 192, 200. What kind of easing is it?", options:[
-     {t:"Ease-out", ok:true, why:"The gaps shrink: 120, 50, 22, 8."},
-     {t:"Ease-in", why:"Ease-in gaps grow from small to large."},
-     {t:"Linear", why:"Linear gaps would all be 50."},
-     {t:"Ease-in-out", why:"That would be small, large, small."}
+     {t:"Ease-out", ok:true, why:"The gaps get smaller: 120, 50, 22, 8."},
+     {t:"Ease-in", why:"With ease-in, the gaps would get bigger."},
+     {t:"Linear", why:"With linear motion, all the gaps would be 50."},
+     {t:"Ease-in-out", why:"With ease-in-out, the gaps would be small, then large, then small."}
    ]},
    {id:"d1u13-q13", lesson:"d1u13-l10", level:2, q:"Thomas and Johnston described staging as showing an idea so that it is completely and unmistakably clear. Which screen follows it?", options:[
-     {t:"Only the new message moves; everything else stays still", ok:true, why:"One movement at a time, so the eye knows where to look."},
-     {t:"The message, the header and the background all move at once", why:"Three moves at once compete for the eye."},
-     {t:"Every icon bounces when the screen opens", why:"Many moving things hide the one that matters."},
-     {t:"The new message spins as it arrives", why:"Spinning adds motion with no job and makes it harder to read."}
+     {t:"Only the new message moves; everything else stays still", ok:true, why:"There’s only one movement, so people know where to look."},
+     {t:"The message, the header and the background all move at once", why:"Three things move at once, and they compete for people’s attention."},
+     {t:"Every icon bounces when the screen opens", why:"When many things move, people can’t see which one matters."},
+     {t:"The new message spins as it arrives", why:"The spin has no job, and it makes the message harder to read."}
    ]},
    {id:"d1u13-q14", lesson:"d1u13-l10", level:2, q:"A list of five items appears one after another, 50 ms apart. Which principle does this borrow?", options:[
-     {t:"Follow through and overlapping action", ok:true, why:"On screens, it shows up as a short stagger."},
-     {t:"Solid drawing", why:"That is about drawing forms with volume."},
-     {t:"Squash and stretch, used in a calm way", why:"Nothing squashes."},
-     {t:"Appeal", why:"Appeal is about characters people like."}
+     {t:"Follow through and overlapping action", ok:true, why:"On screens, you see this principle as a short stagger."},
+     {t:"Solid drawing", why:"Solid drawing is about drawing forms that have volume."},
+     {t:"Squash and stretch, used in a calm way", why:"The items only appear one after another. Nothing squashes."},
+     {t:"Appeal", why:"Appeal is about characters that people like."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u13-q15", lesson:"d1u13-l3", level:1, q:"What is kinetic typography?", options:[
      {t:"Text that moves or changes to show meaning", ok:true, why:"You see it in film titles, lyric videos and phone stories."},
-     {t:"A typeface for sports logos", why:"It is about motion, not a style of letters."},
-     {t:"Printing with movable metal letters, as in early print shops", why:"That is movable type, from Unit 2."},
-     {t:"Text that readers can edit", why:"Editable text isn’t the point."}
+     {t:"A typeface for sports logos", why:"Kinetic typography is about motion, not about a style of letters."},
+     {t:"Printing with movable metal letters, as in early print shops", why:"Printing with metal letters is called movable type, and you met it in Unit 2."},
+     {t:"Text that readers can edit", why:"Whether people can edit the text doesn’t matter here."}
    ]},
    {id:"d1u13-q16", lesson:"d1u13-l3", level:2, q:"Ravi’s story beat says “Join us for the river cleanup on Saturday, 9 a.m.” (10 words). Using words ÷ 3, plus 1 second, how long should it hold?", options:[
-     {t:"About 4.5 seconds", ok:true, why:"10 ÷ 3 ≈ 3.3, plus 1 ≈ 4.3; round up to 4.5 seconds."},
-     {t:"About 1 second", why:"That is far too short for ten words."},
-     {t:"About 3.5 seconds", why:"You forgot the extra second."},
-     {t:"About 11 seconds or more", why:"You added 1 to the words instead."}
+     {t:"About 4.5 seconds", ok:true, why:"10 ÷ 3 ≈ 3.3, plus 1 ≈ 4.3. Round this up to 4.5 seconds."},
+     {t:"About 1 second", why:"One second is far too short for ten words."},
+     {t:"About 3.5 seconds", why:"You forgot to add the extra second."},
+     {t:"About 11 seconds or more", why:"You added 1 to the words instead of the seconds."}
    ]},
    {id:"d1u13-q17", lesson:"d1u13-l3", level:2, q:"Brysbaert’s review puts silent reading at about four words a second, for still text. A moving 12-word line stays on screen for 2 seconds. What is the problem?", options:[
-     {t:"Even still text needs about 3 seconds for 12 words", ok:true, why:"12 ÷ 4 = 3 seconds for still text; motion and a second language slow people down more."},
-     {t:"There is no problem: 2 seconds is enough for 12 words", why:"At four words a second, 2 seconds covers only about 8 words."},
-     {t:"The line is too short to need any hold at all", why:"Every line needs time to be read."},
-     {t:"Four words a second is the speed for moving text, so it just fits", why:"The estimate is for still text; moving text is slower to read."}
+     {t:"Even still text needs about 3 seconds for 12 words", ok:true, why:"For still text, 12 ÷ 4 = 3 seconds. Motion and a second language slow people down more."},
+     {t:"There is no problem: 2 seconds is enough for 12 words", why:"At four words a second, people can only read about 8 words in 2 seconds."},
+     {t:"The line is too short to need any hold at all", why:"People need time to read every line, even a short one."},
+     {t:"Four words a second is the speed for moving text, so it just fits", why:"The estimate is for still text, and people read moving text more slowly."}
    ]},
    {id:"d1u13-q18", lesson:"d1u13-l3", level:2, q:"What should the last beat of a moving announcement do?", options:[
-     {t:"Hold the whole message, longest", ok:true, why:"Late viewers and screenshots need it all in one frame."},
-     {t:"Show only the logo", why:"People need what, when and where."},
-     {t:"Flash several times to grab people’s attention", why:"Flashing is dangerous and hard to read."},
-     {t:"Be the shortest beat", why:"It needs the longest hold."}
+     {t:"Hold the whole message, longest", ok:true, why:"People who look up late or take a screenshot need everything in one frame."},
+     {t:"Show only the logo", why:"A logo doesn’t tell people what, when and where."},
+     {t:"Flash several times to grab people’s attention", why:"Flashing is dangerous, and it makes the text hard to read."},
+     {t:"Be the shortest beat", why:"The last beat needs the longest hold, not the shortest."}
    ]},
    {id:"d1u13-q19", lesson:"d1u13-l3", level:3, q:"Kemal’s lyric video changes effect on every line: spin, bounce, blur, zoom. Viewers say it is tiring. What would help most?", options:[
-     {t:"Use one or two moves throughout", ok:true, why:"Consistent moves keep the eye on the words."},
-     {t:"Add more effects to keep it fresh", why:"More effects pull more attention from the words."},
+     {t:"Use one or two moves throughout", ok:true, why:"If the moves are consistent, viewers can keep their eyes on the words."},
+     {t:"Add more effects to keep it fresh", why:"More effects would pull even more attention away from the words."},
      {t:"Make every line smaller", why:"Smaller text is harder to read."},
-     {t:"Remove all the pauses", why:"People need holds to read."}
+     {t:"Remove all the pauses", why:"Viewers need the pauses to read the words."}
    ]},
    {id:"d1u13-q20", lesson:"d1u13-l3", level:1, q:"Which designer’s 1959 film titles, with names sliding along a grid, are often named as an early use of kinetic type?", options:[
-     {t:"Saul Bass", ok:true, why:"He made them for North by Northwest."},
-     {t:"Paula Scher", why:"Scher is known for posters and brand identities, from later decades."},
-     {t:"Frank Thomas", why:"He was a Disney animator."},
+     {t:"Saul Bass", ok:true, why:"Bass made these titles for North by Northwest."},
+     {t:"Paula Scher", why:"Scher is known for posters and brand identities, and she worked in later decades."},
+     {t:"Frank Thomas", why:"Thomas was a Disney animator."},
      {t:"Wim Crouwel", why:"Crouwel is known for grids and type in print."}
    ]},
    {id:"d1u13-q21", lesson:"d1u13-l3", level:2, q:"Which type choice suits moving words on a phone?", options:[
-     {t:"A large, sturdy sans serif", ok:true, why:"Strong strokes survive motion and small screens."},
-     {t:"A thin script", why:"Thin, joined letters break up when they move."},
-     {t:"A tiny, light weight", why:"Small and light is hard to read in motion."},
-     {t:"A different typeface for each word", why:"It makes the eye work harder."}
+     {t:"A large, sturdy sans serif", ok:true, why:"Strong strokes stay clear when the words move and on small screens."},
+     {t:"A thin script", why:"When thin, joined letters move, they break up."},
+     {t:"A tiny, light weight", why:"Small, light letters are hard to read when they move."},
+     {t:"A different typeface for each word", why:"People would have to get used to a new typeface with every word."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u13-q22", lesson:"d1u13-l4", level:1, q:"In the assertion–evidence approach, what is the headline?", options:[
-     {t:"A short sentence that makes a claim", ok:true, why:"The body then shows evidence for it."},
-     {t:"One or two words that name the topic of the slide", why:"A topic title makes people guess the point."},
-     {t:"The speaker’s name", why:"That belongs on the title slide."},
-     {t:"A question with no answer", why:"The headline states the point."}
+     {t:"A short sentence that makes a claim", ok:true, why:"The rest of the slide then shows evidence for the claim."},
+     {t:"One or two words that name the topic of the slide", why:"If the title is only a topic, people have to guess the point."},
+     {t:"The speaker’s name", why:"The speaker’s name belongs on the title slide."},
+     {t:"A question with no answer", why:"In this approach, the headline states the point instead of asking about it."}
    ]},
    {id:"d1u13-q23", lesson:"d1u13-l4", level:2, q:"Ines shows her slide to a friend for three seconds. The friend can’t say what it is about. What should Ines do?", options:[
-     {t:"Simplify it to one clear point", ok:true, why:"It failed the glance test."},
-     {t:"Add more text to explain", why:"More text makes the glance test harder."},
-     {t:"Show the same slide for much longer in the talk", why:"The slide itself needs a clearer point."},
-     {t:"Make the transition fancier", why:"The transition doesn’t affect the point."}
+     {t:"Simplify it to one clear point", ok:true, why:"The slide didn’t pass the glance test."},
+     {t:"Add more text to explain", why:"With more text, it’s even harder to understand the slide at a glance."},
+     {t:"Show the same slide for much longer in the talk", why:"More time doesn’t help enough. The slide itself needs a clearer point."},
+     {t:"Make the transition fancier", why:"A fancier transition doesn’t make the point clearer."}
    ]},
    {id:"d1u13-q24", lesson:"d1u13-l4", level:1, q:"What is progressive reveal?", options:[
      {t:"Showing parts as you talk about them", ok:true, why:"People can’t read ahead."},
-     {t:"Showing the whole deck at the start, as an overview", why:"That is an overview, not a reveal."},
-     {t:"Revealing the answers to a quiz", why:"That is not what progressive reveal means in this lesson."},
-     {t:"Making slides brighter over time", why:"It is about order, not brightness."}
+     {t:"Showing the whole deck at the start, as an overview", why:"If you show the whole deck first, you’re giving an overview."},
+     {t:"Revealing the answers to a quiz", why:"In this lesson, progressive reveal has nothing to do with quizzes."},
+     {t:"Making slides brighter over time", why:"Progressive reveal is about the order of the parts, not about brightness."}
    ]},
    {id:"d1u13-q25", lesson:"d1u13-l4", level:2, q:"Why put the headline in the same place on every slide?", options:[
      {t:"People stop searching for it", ok:true, why:"A slide grid makes the deck easy to follow."},
-     {t:"Slide apps won’t allow anything else", why:"They do; it is a design choice."},
-     {t:"It makes the file smaller", why:"Position doesn’t change file size."},
-     {t:"It hides the speaker notes", why:"Notes aren’t shown to the audience anyway."}
+     {t:"Slide apps won’t allow anything else", why:"Slide apps do allow other positions. You choose to do this."},
+     {t:"It makes the file smaller", why:"The position of a headline doesn’t change the file size."},
+     {t:"It hides the speaker notes", why:"The audience doesn’t see the notes anyway."}
    ]},
    {id:"d1u13-q26", lesson:"d1u13-l4", level:3, q:"Chen adds a stock photo of happy people to a slide about water pipe repairs. The photo has nothing to do with pipes. What does research suggest?", options:[
-     {t:"It may distract from the point", ok:true, why:"Unrelated pictures act as seductive details."},
-     {t:"It will help people remember the pipes", why:"Only pictures that support the point help."},
-     {t:"It doesn’t matter what the picture shows", why:"Relevance matters."},
-     {t:"Photos of people always make slides clearer", why:"Photos of people help only if they show the point."}
+     {t:"It may distract from the point", ok:true, why:"A picture that has nothing to do with the topic works as a seductive detail."},
+     {t:"It will help people remember the pipes", why:"A picture only helps if it supports the point."},
+     {t:"It doesn’t matter what the picture shows", why:"It does matter whether the picture fits the topic."},
+     {t:"Photos of people always make slides clearer", why:"Photos of people only help if they show the point."}
    ]},
    {id:"d1u13-q27", lesson:"d1u13-l4", level:2, q:"For an online talk, where should key slide content stay away from?", options:[
      {t:"The bottom edge", ok:true, why:"Live captions and controls often appear there."},
-     {t:"The center", why:"The center is the safest place."},
-     {t:"The headline line", why:"That is where the headline belongs."},
+     {t:"The center", why:"The center is the safest place for content."},
+     {t:"The headline line", why:"The headline belongs there."},
      {t:"Nowhere; online slides are the same", why:"Online slides may be small and partly covered."}
    ]},
    {id:"d1u13-q28", lesson:"d1u13-l4", level:1, q:"What did Garner and Alley (2013) compare?", options:[
      {t:"Assertion–evidence and bullet slides", ok:true, why:"Students understood and recalled more with assertion–evidence slides."},
-     {t:"Paper handouts and recorded videos of the same talk", why:"They compared two slide designs."},
-     {t:"Different projector brands", why:"Projector brands were not part of the study."},
-     {t:"Long talks and short talks", why:"Talk length wasn’t the comparison."}
+     {t:"Paper handouts and recorded videos of the same talk", why:"The study compared two slide designs."},
+     {t:"Different projector brands", why:"The study had nothing to do with projector brands."},
+     {t:"Long talks and short talks", why:"The study didn’t compare the length of the talks."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u13-q29", lesson:"d1u13-l5", level:1, q:"As of December 2026, which ratio is the usual full-screen vertical format on phones?", options:[
-     {t:"9:16", ok:true, why:"1080 × 1920 px is common."},
-     {t:"16:9, the widescreen shape", why:"That is landscape."},
-     {t:"1:1", why:"That is square."},
-     {t:"4:3", why:"It is an older, squarer screen shape."}
+     {t:"9:16", ok:true, why:"A common size is 1080 × 1920 px."},
+     {t:"16:9, the widescreen shape", why:"Widescreen is a landscape shape."},
+     {t:"1:1", why:"1:1 is a square."},
+     {t:"4:3", why:"4:3 is an older screen shape, and it’s closer to a square."}
    ]},
    {id:"d1u13-q30", lesson:"d1u13-l5", level:2, q:"Where should key words go in a vertical story?", options:[
      {t:"In the clear middle", ok:true, why:"Apps cover the top, the bottom and often one side."},
-     {t:"At the very top", why:"Names and progress bars appear there."},
-     {t:"At the very bottom", why:"Captions and reply boxes appear there."},
-     {t:"Along the right edge", why:"Buttons often appear there."}
+     {t:"At the very top", why:"Names and progress bars appear at the top."},
+     {t:"At the very bottom", why:"Captions and reply boxes appear at the bottom."},
+     {t:"Along the right edge", why:"Buttons often appear along the edge."}
    ]},
    {id:"d1u13-q31", lesson:"d1u13-l5", level:1, q:"Which common size is a 4:5 portrait post?", options:[
-     {t:"1080 × 1350 px", ok:true, why:"1080 ÷ 4 × 5 = 1350."},
-     {t:"1080 × 1080 px", why:"That is square."},
-     {t:"1080 × 1920 px", why:"That is 9:16."},
-     {t:"1920 × 1080 px, wider than tall", why:"That is 16:9."}
+     {t:"1080 × 1350 px", ok:true, why:"You can calculate it: 1080 ÷ 4 × 5 = 1350."},
+     {t:"1080 × 1080 px", why:"Both sides are equal, so this is a square."},
+     {t:"1080 × 1920 px", why:"This size has a ratio of 9:16."},
+     {t:"1920 × 1080 px, wider than tall", why:"This size has a ratio of 16:9."}
    ]},
    {id:"d1u13-q32", lesson:"d1u13-l5", level:3, q:"Yusuf’s square post shows a cake on the left half and the bakery name on the right. In his profile grid, the app shows a narrow crop from the center. What may happen?", options:[
-     {t:"Parts of the cake and the name are cut", ok:true, why:"Grids often crop from the center, so the edges go."},
+     {t:"Parts of the cake and the name are cut", ok:true, why:"Grids often crop from the center, so the edges are cut off."},
      {t:"Nothing; grids show the whole post", why:"Many profile grids crop the post."},
-     {t:"The app will move the name to the middle for him automatically", why:"Apps don’t recompose posts."},
-     {t:"The colors will be inverted", why:"Cropping doesn’t change colors."}
+     {t:"The app will move the name to the middle for him automatically", why:"Apps don’t move the parts of a post for you."},
+     {t:"The colors will be inverted", why:"When a picture is cropped, its colors stay the same."}
    ]},
    {id:"d1u13-q33", lesson:"d1u13-l5", level:2, q:"Which hashtag is written for screen readers?", options:[
-     {t:"#CommunityGarden", ok:true, why:"CamelCase shows the word breaks."},
+     {t:"#CommunityGarden", ok:true, why:"CamelCase shows where each word starts."},
      {t:"#ourcommunitygarden", why:"The words run together."},
-     {t:"#COMMUNITYGDN", why:"All capitals hide the breaks too."},
-     {t:"#c_o_m_m_u_n_i_t_y", why:"A screen reader may read every symbol."}
+     {t:"#COMMUNITYGDN", why:"In all capitals, you can’t see where each word starts either."},
+     {t:"#c_o_m_m_u_n_i_t_y", why:"A screen reader may read every symbol aloud."}
    ]},
    {id:"d1u13-q34", lesson:"d1u13-l5", level:2, q:"What does “format adaptation” mean?", options:[
-     {t:"Recomposing a design for a new shape", ok:true, why:"Keep the hierarchy; move and resize the parts."},
-     {t:"Stretching a design to fit", why:"Stretching spreads words into covered areas."},
-     {t:"Changing the file type from PNG to JPG", why:"That is a file format, not a layout shape."},
-     {t:"Posting the same image in every app unchanged", why:"That ignores each shape."}
+     {t:"Recomposing a design for a new shape", ok:true, why:"You keep the hierarchy, but you move and resize the parts."},
+     {t:"Stretching a design to fit", why:"If you stretch a design, the words spread into covered areas."},
+     {t:"Changing the file type from PNG to JPG", why:"PNG and JPG are file formats. Here, “format” means the shape of the layout."},
+     {t:"Posting the same image in every app unchanged", why:"This ignores that each app may use a different shape."}
    ]},
    {id:"d1u13-q35", lesson:"d1u13-l5", level:1, q:"Why repeat the date and place in the post text?", options:[
      {t:"The message still arrives without the picture", ok:true, why:"This helps with screen readers, slow connections and translation."},
-     {t:"Apps often delete any text that is inside pictures", why:"They don’t; the reason is access."},
-     {t:"It makes the post load faster", why:"Text doesn’t speed up loading."},
-     {t:"Hashtags need it", why:"Hashtags are separate."}
+     {t:"Apps often delete any text that is inside pictures", why:"Apps don’t delete this text. You repeat it so that more people can get the message."},
+     {t:"It makes the post load faster", why:"Extra text doesn’t make a post load faster."},
+     {t:"Hashtags need it", why:"Hashtags work without the date and place."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u13-q36", lesson:"d1u13-l6", level:1, q:"What is a shrink test?", options:[
-     {t:"Checking a design at the size people see it", ok:true, why:"For thumbnails, that is often list size on a phone."},
-     {t:"Making a file smaller so that it uploads faster", why:"That is compression."},
-     {t:"Measuring a printed poster", why:"It is about how small something is seen."},
-     {t:"Cutting words from a title", why:"That may follow, but it isn’t the test."}
+     {t:"Checking a design at the size people see it", ok:true, why:"For thumbnails, that’s often list size on a phone."},
+     {t:"Making a file smaller so that it uploads faster", why:"Making a file smaller is called compression."},
+     {t:"Measuring a printed poster", why:"A shrink test is about how small people see a design, not about a printed size."},
+     {t:"Cutting words from a title", why:"You may cut some words after the test, but that isn’t the test itself."}
    ]},
    {id:"d1u13-q37", lesson:"d1u13-l6", level:2, q:"Ama’s thumbnail has a 12-word sentence in small type over a busy photo. What should she change first?", options:[
-     {t:"Up to four big words on a calmer background", ok:true, why:"Few big words and strong contrast read at list size."},
-     {t:"Add a second sentence", why:"More words shrink to lines."},
-     {t:"Make the words thinner", why:"Thin words vanish when small."},
-     {t:"Move the words to the corner with the length badge", why:"That corner is often covered."}
+     {t:"Up to four big words on a calmer background", ok:true, why:"People can read a few big words with strong contrast at list size."},
+     {t:"Add a second sentence", why:"At list size, more words just turn into lines."},
+     {t:"Make the words thinner", why:"Thin words disappear when they’re small."},
+     {t:"Move the words to the corner with the length badge", why:"The length badge often covers that corner."}
    ]},
    {id:"d1u13-q38", lesson:"d1u13-l6", level:1, q:"According to YouTube’s help page (checked December 2026), what shape are thumbnails for ordinary videos?", options:[
-     {t:"16:9", ok:true, why:"Shorts use 9:16."},
+     {t:"16:9", ok:true, why:"Shorts have a different shape, 9:16."},
      {t:"1:1", why:"Podcast covers are usually square."},
-     {t:"4:5, the portrait feed shape", why:"That is a portrait feed shape, not the shape for ordinary videos."},
-     {t:"3:2", why:"That is not the shape the page asks for."}
+     {t:"4:5, the portrait feed shape", why:"4:5 is a portrait shape for feeds. Ordinary videos use another shape."},
+     {t:"3:2", why:"The help page doesn’t ask for 3:2."}
    ]},
    {id:"d1u13-q39", lesson:"d1u13-l6", level:3, q:"A channel’s thumbnail shows a shark, but the video is about cleaning a fish tank with no shark. What is the problem?", options:[
-     {t:"It is clickbait and breaks trust", ok:true, why:"A thumbnail is a promise the content should keep."},
-     {t:"Sharks are hard to draw", why:"The problem is honesty."},
-     {t:"The shark is too small", why:"Size isn’t the problem."},
-     {t:"There is no problem if people click", why:"People who feel tricked leave and don’t return."}
+     {t:"It is clickbait and breaks trust", ok:true, why:"A thumbnail makes a promise, and the video should keep it."},
+     {t:"Sharks are hard to draw", why:"It doesn’t matter how hard a shark is to draw. The problem is honesty."},
+     {t:"The shark is too small", why:"The size of the shark isn’t the problem."},
+     {t:"There is no problem if people click", why:"People who feel tricked leave and don’t come back."}
    ]},
    {id:"d1u13-q40", lesson:"d1u13-l6", level:2, q:"What usually stays the same across a thumbnail series?", options:[
      {t:"The word position and typeface", ok:true, why:"People learn to recognize the series."},
      {t:"The picture", why:"The picture changes with each episode."},
      {t:"The exact words of the headline, every time", why:"Each episode has its own words."},
-     {t:"Nothing", why:"Then it isn’t a series."}
+     {t:"Nothing", why:"If nothing stays the same, it isn’t a series."}
    ]},
    {id:"d1u13-q41", lesson:"d1u13-l6", level:2, q:"A 1920 × 1080 thumbnail appears 320 px wide in a list. How tall does a 120 px heading look there?", options:[
      {t:"About 20 px", ok:true, why:"1920 ÷ 320 = 6, and 120 ÷ 6 = 20."},
-     {t:"About 120 px", why:"That is its size in the design."},
-     {t:"About 6 px", why:"6 is how many times smaller it looks."},
-     {t:"About 60 px", why:"That would be only half the size."}
+     {t:"About 120 px", why:"120 px is the size in the design."},
+     {t:"About 6 px", why:"6 is how many times smaller the heading looks."},
+     {t:"About 60 px", why:"60 px would only be half the size."}
    ]},
    {id:"d1u13-q42", lesson:"d1u13-l6", level:1, q:"Why keep a video thumbnail’s bottom-right corner clear?", options:[
-     {t:"Many sites show the length there", ok:true, why:"The badge would cover words or a face."},
-     {t:"It is bad luck", why:"The reason is practical."},
-     {t:"Printers can’t reach that corner of the picture", why:"Thumbnails are seen on screens."},
-     {t:"Corners are always blurred", why:"They aren’t; they are covered."}
+     {t:"Many sites show the length there", ok:true, why:"The length badge would cover your words or a face."},
+     {t:"It is bad luck", why:"There’s a practical reason for this, and it isn’t about luck."},
+     {t:"Printers can’t reach that corner of the picture", why:"People see thumbnails on screens, so printers don’t matter."},
+     {t:"Corners are always blurred", why:"The corners aren’t blurred, but one of them is covered."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u13-q43", lesson:"d1u13-l7", level:1, q:"Which shot shows a face filling the frame?", options:[
-     {t:"Close-up", ok:true, why:"It shows feeling and detail."},
-     {t:"Wide shot", why:"That shows the whole place."},
-     {t:"Medium shot", why:"That shows a person from the waist up."},
-     {t:"Establishing shot", why:"It is another name for a wide shot of the place."}
+     {t:"Close-up", ok:true, why:"A close-up shows feelings and details."},
+     {t:"Wide shot", why:"A wide shot shows the whole place."},
+     {t:"Medium shot", why:"A medium shot shows a person from the waist up."},
+     {t:"Establishing shot", why:"An establishing shot is another name for a wide shot of the place."}
    ]},
    {id:"d1u13-q44", lesson:"d1u13-l7", level:2, q:"Who do captions help?", options:[
      {t:"Many people, including deaf viewers", ok:true, why:"They also help people with the sound off and people watching in a second language."},
-     {t:"Only deaf people", why:"Many others use them too."},
-     {t:"Only people learning English", why:"Many others use them too."},
+     {t:"Only deaf people", why:"Many other people use captions too."},
+     {t:"Only people learning English", why:"Captions also help many people who already know English."},
      {t:"Nobody, as long as the sound is clear and loud", why:"Many people can’t hear or play the sound."}
    ]},
    {id:"d1u13-q45", lesson:"d1u13-l7", level:1, q:"What are open captions?", options:[
-     {t:"Captions burned into the picture", ok:true, why:"They are always visible and can’t be turned off."},
-     {t:"Captions viewers can switch off", why:"Those are closed captions."},
-     {t:"Translations into another language", why:"Those are subtitles."},
-     {t:"Captions anyone may edit", why:"“Open” means always visible."}
+     {t:"Captions burned into the picture", ok:true, why:"Open captions are always visible, and you can’t turn them off."},
+     {t:"Captions viewers can switch off", why:"Captions that you can switch off are closed captions."},
+     {t:"Translations into another language", why:"Translations into another language are subtitles."},
+     {t:"Captions anyone may edit", why:"“Open” means that the captions are always visible, not that anyone can edit them."}
    ]},
    {id:"d1u13-q46", lesson:"d1u13-l7", level:2, q:"Which WCAG success criterion requires captions for prerecorded video, and at what level?", options:[
-     {t:"1.2.2, level A", ok:true, why:"Captions (Prerecorded) is a basic requirement."},
-     {t:"2.3.1, level A", why:"That is the flashing rule."},
-     {t:"2.3.3, level AAA", why:"That is about animation from interactions."},
-     {t:"There is no caption rule", why:"1.2.2 is the rule."}
+     {t:"1.2.2, level A", ok:true, why:"The criterion is called Captions (Prerecorded), and it’s a basic requirement."},
+     {t:"2.3.1, level A", why:"2.3.1 is the rule about flashing."},
+     {t:"2.3.3, level AAA", why:"2.3.3 is about animation from interactions."},
+     {t:"There is no caption rule", why:"WCAG does have a rule for captions."}
    ]},
    {id:"d1u13-q47", lesson:"d1u13-l7", level:3, q:"Nadia’s automatic captions say “Ms. Kwak” as “Miss Quack”. What should she do?", options:[
-     {t:"Correct the caption before posting", ok:true, why:"Automatic captions often get names wrong; always check them."},
-     {t:"Leave it, because it is close enough to the real name", why:"Wrong names confuse and can offend."},
-     {t:"Remove all captions", why:"Captions help many people; fix them instead."},
-     {t:"Speak faster next time", why:"Speed won’t fix names."}
+     {t:"Correct the caption before posting", ok:true, why:"Automatic captions often get names wrong, so always check them."},
+     {t:"Leave it, because it is close enough to the real name", why:"A wrong name is confusing and can offend people."},
+     {t:"Remove all captions", why:"Captions help many people, so it’s better to fix them."},
+     {t:"Speak faster next time", why:"If Nadia speaks faster, the captions still won’t get the name right."}
    ]},
    {id:"d1u13-q48", lesson:"d1u13-l7", level:2, q:"What is B-roll?", options:[
-     {t:"Extra shots of what someone talks about", ok:true, why:"It is used to cut away from the speaker."},
-     {t:"The second take of a scene", why:"That is a retake."},
-     {t:"Background music", why:"B-roll is pictures."},
-     {t:"Captions for the second speaker in a conversation", why:"B-roll is not captions."}
+     {t:"Extra shots of what someone talks about", ok:true, why:"You use B-roll to cut away from the speaker."},
+     {t:"The second take of a scene", why:"When you film a scene again, it’s called a retake."},
+     {t:"Background music", why:"B-roll is pictures and not music."},
+     {t:"Captions for the second speaker in a conversation", why:"Captions are text, and B-roll is made of shots."}
    ]},
    {id:"d1u13-q49", lesson:"d1u13-l7", level:2, q:"How should a dog barking be shown in captions, if it matters to the scene?", options:[
-     {t:"[dog barking]", ok:true, why:"It is a short sound description in brackets."},
-     {t:"Leave it out", why:"Important sounds belong in captions."},
-     {t:"A picture of a dog", why:"Captions are text."},
-     {t:"WOOF in huge red letters", why:"Loud styling distracts; brackets are clearer."}
+     {t:"[dog barking]", ok:true, why:"This is a short sound description in brackets."},
+     {t:"Leave it out", why:"Important sounds belong in the captions."},
+     {t:"A picture of a dog", why:"Captions are text, so you don’t use a picture."},
+     {t:"WOOF in huge red letters", why:"Loud styling distracts people, and brackets are clearer."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u13-q50", lesson:"d1u13-l8", level:1, q:"What does the vestibular system do?", options:[
-     {t:"Senses balance and movement", ok:true, why:"It is made of parts of the inner ear and brain, and it works with the eyes."},
-     {t:"Controls color vision", why:"That is the cone cells in the eye."},
-     {t:"It controls hearing only, and nothing else", why:"It is about balance and movement."},
-     {t:"Controls reading speed", why:"That is not its job."}
+     {t:"Senses balance and movement", ok:true, why:"The system includes parts of the inner ear and brain, and it works with the eyes."},
+     {t:"Controls color vision", why:"The cone cells in the eye do that."},
+     {t:"It controls hearing only, and nothing else", why:"The vestibular system isn’t about hearing."},
+     {t:"Controls reading speed", why:"The vestibular system doesn’t control how fast you read."}
    ]},
    {id:"d1u13-q51", lesson:"d1u13-l8", level:2, q:"A visitor has reduce motion turned on. Your site has a panel that zooms in. What should it do?", options:[
-     {t:"Fade in or appear at once", ok:true, why:"It keeps the content and drops the big movement."},
-     {t:"Zoom in more slowly, over a few seconds", why:"Slow zooming is still zooming."},
-     {t:"Not appear at all", why:"Reduced motion isn’t reduced content."},
-     {t:"Zoom twice to be clear", why:"More motion is the opposite of the request."}
+     {t:"Fade in or appear at once", ok:true, why:"The visitor still gets the content, but without the big movement."},
+     {t:"Zoom in more slowly, over a few seconds", why:"If the panel zooms more slowly, it’s still zooming."},
+     {t:"Not appear at all", why:"The visitor asked for less motion, not for less content."},
+     {t:"Zoom twice to be clear", why:"The visitor asked for less motion, and this would give them more."}
    ]},
    {id:"d1u13-q52", lesson:"d1u13-l8", level:1, q:"Which CSS media feature tells a website about the reduce-motion setting?", options:[
-     {t:"prefers-reduced-motion", ok:true, why:"Its value is reduce when the setting is on."},
-     {t:"prefers-color-scheme: dark", why:"That is about light and dark mode."},
-     {t:"max-width", why:"That is about screen width."},
-     {t:"font-size", why:"That is a property, not a setting check."}
+     {t:"prefers-reduced-motion", ok:true, why:"When the setting is on, its value is reduce."},
+     {t:"prefers-color-scheme: dark", why:"This media feature is about light and dark mode."},
+     {t:"max-width", why:"This media feature is about the width of the screen."},
+     {t:"font-size", why:"Font-size is a CSS property. It doesn’t check any setting."}
    ]},
    {id:"d1u13-q53", lesson:"d1u13-l8", level:2, q:"Under WCAG 2.2.2, when does auto-starting moving content need a way to pause, stop or hide it?", options:[
-     {t:"When it lasts over 5 s beside other content", ok:true, why:"Five seconds is long enough to distract."},
-     {t:"Only when it plays sound as well as moving on screen", why:"The rule covers motion, not sound."},
-     {t:"Never", why:"2.2.2 is a level A rule."},
-     {t:"Only on phones", why:"It applies on all devices."}
+     {t:"When it lasts over 5 s beside other content", ok:true, why:"If something moves for five seconds, that’s long enough to distract people."},
+     {t:"Only when it plays sound as well as moving on screen", why:"The rule is about motion and not about sound."},
+     {t:"Never", why:"WCAG does ask for this. 2.2.2 is a level A rule."},
+     {t:"Only on phones", why:"The rule applies on all devices."}
    ]},
    {id:"d1u13-q54", lesson:"d1u13-l8", level:1, q:"According to the UK Epilepsy Society, about what share of people with epilepsy have photosensitive epilepsy?", options:[
-     {t:"About 3%", ok:true, why:"It is most common between ages 7 and 19."},
+     {t:"About 3%", ok:true, why:"Photosensitive epilepsy is most common between ages 7 and 19."},
      {t:"About 50%", why:"The real share is far lower than that."},
      {t:"About 90%", why:"The real share is far lower than that."},
-     {t:"None", why:"It is a known type of epilepsy."}
+     {t:"None", why:"Photosensitive epilepsy is a known type of epilepsy."}
    ]},
    {id:"d1u13-q55", lesson:"d1u13-l8", level:3, q:"Luca wants a “sale” banner to flash red and white eight times a second for attention. What is the best advice?", options:[
-     {t:"Don’t flash; use size and color", ok:true, why:"Eight flashes a second breaks WCAG 2.3.1 and red flashes are especially risky."},
-     {t:"Flash only on weekends", why:"Any second with more than three flashes fails."},
-     {t:"Flash in blue instead", why:"Blue flashing still breaks the three-flash rule."},
-     {t:"Make it smaller and keep flashing", why:"Avoid flashing altogether; it’s the safe choice."}
+     {t:"Don’t flash; use size and color", ok:true, why:"Eight flashes a second break WCAG 2.3.1, and red flashes are especially risky."},
+     {t:"Flash only on weekends", why:"If any second has more than three flashes, the banner fails the rule."},
+     {t:"Flash in blue instead", why:"If the banner flashes in blue, it still breaks the three-flash rule."},
+     {t:"Make it smaller and keep flashing", why:"It’s safest to avoid flashing altogether."}
    ]},
    {id:"d1u13-q56", lesson:"d1u13-l8", level:2, q:"Which WCAG success criterion asks that interaction-triggered motion can be disabled, and at what level?", options:[
-     {t:"2.3.3, level AAA", ok:true, why:"It is called Animation from Interactions."},
-     {t:"2.3.1, level A", why:"That is the flashing rule."},
-     {t:"1.2.2, level A", why:"That is captions."},
-     {t:"2.2.2, level AA, Pause, Stop, Hide", why:"2.2.2 is Pause, Stop, Hide, at level A."}
+     {t:"2.3.3, level AAA", ok:true, why:"The criterion is called Animation from Interactions."},
+     {t:"2.3.1, level A", why:"2.3.1 is the rule about flashing."},
+     {t:"1.2.2, level A", why:"1.2.2 is about captions."},
+     {t:"2.2.2, level AA, Pause, Stop, Hide", why:"2.2.2 is called Pause, Stop, Hide, but it’s a level A rule about something else."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u13-q57", lesson:"d1u13-l9", level:1, q:"What should you decide first when planning an animated announcement?", options:[
-     {t:"The whole message", ok:true, why:"Beats, keyframes and motion all follow from it."},
-     {t:"The fanciest effect", why:"Motion is the last layer."},
-     {t:"The music", why:"Music comes after the message."},
-     {t:"The file name", why:"The file name is not a design decision."}
+     {t:"The whole message", ok:true, why:"The beats, the keyframes and the motion all depend on it."},
+     {t:"The fanciest effect", why:"Motion is the last thing that you add."},
+     {t:"The music", why:"Choose the music after the message."},
+     {t:"The file name", why:"The file name isn’t a design decision."}
    ]},
    {id:"d1u13-q58", lesson:"d1u13-l9", level:2, q:"Which frame should be the still version of an animated story?", options:[
-     {t:"The last beat, with the whole message", ok:true, why:"It works with reduced motion and in screenshots."},
-     {t:"The first frame of the animation, whatever it shows", why:"It often shows only part of the message."},
-     {t:"A blurred frame from the middle", why:"Mid-motion frames are unclear."},
-     {t:"A blank frame", why:"A blank frame says nothing."}
+     {t:"The last beat, with the whole message", ok:true, why:"People can use this frame with reduced motion and in screenshots."},
+     {t:"The first frame of the animation, whatever it shows", why:"The first frame often shows only part of the message."},
+     {t:"A blurred frame from the middle", why:"A frame from the middle of a movement is unclear."},
+     {t:"A blank frame", why:"A blank frame doesn’t tell people anything."}
    ]},
    {id:"d1u13-q59", lesson:"d1u13-l9", level:2, q:"In the Design Lab, how can you show the start of a fade in a keyframe?", options:[
-     {t:"Set the block’s Opacity to 0%", ok:true, why:"At 0% it disappears; the in-betweens raise it to 100%."},
-     {t:"Delete the block", why:"Then the next keyframe has nothing to fade in; you would have to build it again."},
-     {t:"Turn on Squint test for that frame", why:"That blurs the view to check hierarchy."},
-     {t:"Change the Format", why:"Format sets the page shape."}
+     {t:"Set the block’s Opacity to 0%", ok:true, why:"At 0%, you can’t see the block. The in-betweens raise it to 100%."},
+     {t:"Delete the block", why:"If you delete it, the next keyframe has nothing to fade in, and you’d have to build the block again."},
+     {t:"Turn on Squint test for that frame", why:"The Squint test blurs the view so that you can check the hierarchy."},
+     {t:"Change the Format", why:"The Format sets the shape of the page."}
    ]},
    {id:"d1u13-q60", lesson:"d1u13-l11", level:3, q:"Sofía’s test viewer says, “It was pretty, but I don’t know when it is.” What does that show?", options:[
-     {t:"The date needs more weight or hold time", ok:true, why:"The test shows the message didn’t arrive."},
-     {t:"The viewer wasn’t paying attention, so the test doesn’t count", why:"Design for real viewers, who don’t look carefully."},
-     {t:"Pretty is enough", why:"An announcement must be understood."},
-     {t:"She should add more effects", why:"More effects pull attention from the date."}
+     {t:"The date needs more weight or hold time", ok:true, why:"The test shows that the viewer didn’t get an important part of the message."},
+     {t:"The viewer wasn’t paying attention, so the test doesn’t count", why:"Real viewers don’t look carefully either, so design for them."},
+     {t:"Pretty is enough", why:"People must understand an announcement, even if it looks pretty."},
+     {t:"She should add more effects", why:"More effects would pull attention away from the date."}
    ]},
    {id:"d1u13-q61", lesson:"d1u13-l9", level:2, q:"Why does the model plan use fades for most moves?", options:[
-     {t:"They are calm and close to reduced motion", ok:true, why:"They are easy to read and safe for more people."},
-     {t:"Slides are not allowed", why:"One slide, used once, is fine."},
-     {t:"Fades are the only moves that ibisPaint X can make", why:"You can draw any move frame by frame."},
-     {t:"Fades are faster to export", why:"The reason is readability and access."}
+     {t:"They are calm and close to reduced motion", ok:true, why:"The text is easy to read, and the motion is safe for more people."},
+     {t:"Slides are not allowed", why:"One slide is fine if you only use it once."},
+     {t:"Fades are the only moves that ibisPaint X can make", why:"In ibisPaint X, you can draw any move frame by frame."},
+     {t:"Fades are faster to export", why:"The plan uses fades because they’re easy to read and safe for more people."}
    ]},
    {id:"d1u13-q62", lesson:"d1u13-l9", level:1, q:"What does the final task in lesson 10 let you do?", options:[
      {t:"Compare your new frame with the first one", ok:true, why:"The lab shows Before and after with a wipe."},
-     {t:"Delete your starting version and replace it with the new one", why:"It keeps it for comparison."},
-     {t:"Publish to social media", why:"The lab saves on your device only."},
-     {t:"Record a video", why:"The lab makes still pictures."}
+     {t:"Delete your starting version and replace it with the new one", why:"The lab keeps your starting version, so you can compare the two."},
+     {t:"Publish to social media", why:"The lab only saves on your device."},
+     {t:"Record a video", why:"The lab makes still pictures, not videos."}
    ]},
    {id:"d1u13-q63", lesson:"d1u13-l11", level:2, q:"Which tool makes frame-by-frame animation on a computer for free, with a timeline and onion skin?", options:[
      {t:"Krita", ok:true, why:"Krita is free, and Pencil2D is another free option. Both need a computer."},
-     {t:"A spreadsheet app", why:"Spreadsheets don’t animate frames."},
-     {t:"A PDF reader", why:"PDF readers show documents."},
-     {t:"A contrast checker", why:"It checks colors only."}
+     {t:"A spreadsheet app", why:"A spreadsheet app can’t animate frames."},
+     {t:"A PDF reader", why:"A PDF reader only shows documents."},
+     {t:"A contrast checker", why:"A contrast checker only checks colors."}
    ]},
    /* ---- Added after the learner test: lesson 2, lesson 10 (shown 3rd), lesson 9 and lesson 11 (shown last) ---- */
    {id:"d1u13-q64", lesson:"d1u13-l2", level:2, q:"A side menu slides in from the left edge of a phone screen. Which timing fits this lesson?", options:[
-     {t:"About 250 ms, with ease-out", ok:true, why:"It enters, so it starts fast and settles, in the 200–300 ms range."},
-     {t:"About 250 ms, with ease-in", why:"Ease-in suits things that leave the screen."},
-     {t:"About 2 seconds, with ease-out", why:"That is far too long for a menu people open often."},
-     {t:"About 250 ms, linear", why:"Linear looks mechanical for something that arrives."}
+     {t:"About 250 ms, with ease-out", ok:true, why:"The menu enters the screen, so it should start fast and settle, and 250 ms is in the 200–300 ms range."},
+     {t:"About 250 ms, with ease-in", why:"Ease-in works better for things that leave the screen."},
+     {t:"About 2 seconds, with ease-out", why:"People open a menu often, so two seconds is far too long."},
+     {t:"About 250 ms, linear", why:"When something arrives with linear motion, it looks mechanical."}
    ]},
    {id:"d1u13-q65", lesson:"d1u13-l10", level:2, q:"In a bouncing-ball animation, where should the drawings be closest together?", options:[
-     {t:"Near the top of the bounce", ok:true, why:"The ball slows down there: slow in and slow out."},
-     {t:"Near the ground", why:"The ball moves fastest there, so the drawings are far apart."},
-     {t:"Evenly spaced all the way", why:"That makes it float like a balloon."},
-     {t:"Only on the frame where it lands", why:"Landing is one frame; spacing is about the whole path."}
+     {t:"Near the top of the bounce", ok:true, why:"The ball slows down near the top, so this is slow in and slow out."},
+     {t:"Near the ground", why:"The ball moves fastest near the ground, so the drawings are far apart there."},
+     {t:"Evenly spaced all the way", why:"With even spacing, the ball seems to float like a balloon."},
+     {t:"Only on the frame where it lands", why:"The ball only lands in one frame, and spacing is about the whole path."}
    ]},
    {id:"d1u13-q66", lesson:"d1u13-l10", level:1, q:"A ball flattens a little on the frame where it hits the ground. Which principle is this?", options:[
-     {t:"Squash and stretch", ok:true, why:"Shapes squash on impact and stretch when fast."},
+     {t:"Squash and stretch", ok:true, why:"A shape squashes when it hits something and stretches when it moves fast."},
      {t:"Staging", why:"Staging is about showing one idea clearly."},
-     {t:"Appeal", why:"Appeal is about characters people like."},
-     {t:"Secondary action, a small extra move", why:"That is a small extra move, not a change of shape."}
+     {t:"Appeal", why:"Appeal is about characters that people like."},
+     {t:"Secondary action, a small extra move", why:"The ball changes its shape here. It doesn’t make a small extra move."}
    ]},
    {id:"d1u13-q67", lesson:"d1u13-l10", level:1, q:"What does “pose to pose” mean?", options:[
-     {t:"Design the keyframes first, then fill the in-betweens", ok:true, why:"It is how you plan in the Design Lab."},
-     {t:"Draw every frame in order, from the very first to the last", why:"That is “straight ahead”."},
-     {t:"Copy a pose from a photo", why:"It is about the order of work, not copying."},
-     {t:"Hold every pose for one second", why:"It says nothing about hold times."}
+     {t:"Design the keyframes first, then fill the in-betweens", ok:true, why:"You plan like this in the Design Lab."},
+     {t:"Draw every frame in order, from the very first to the last", why:"Drawing every frame in order is called “straight ahead”."},
+     {t:"Copy a pose from a photo", why:"“Pose to pose” is about the order you work in, not about copying."},
+     {t:"Hold every pose for one second", why:"“Pose to pose” doesn’t say how long to hold anything."}
    ]},
    {id:"d1u13-q68", lesson:"d1u13-l10", level:3, q:"A banking app’s Pay button bounces for two seconds after every tap. What is wrong?", options:[
-     {t:"Cartoon motion in a serious app, and it wastes time on every tap", ok:true, why:"Keep bounce for playful work, and keep interface motion short."},
+     {t:"Cartoon motion in a serious app, and it wastes time on every tap", ok:true, why:"Keep the bounce for playful projects, and keep motion in an interface short."},
      {t:"Nothing: bouncing always makes apps friendlier", why:"In a banking app, a bounce feels wrong and slows people down."},
-     {t:"Only that it should bounce for even longer, so that people notice it", why:"Longer is worse: people see it every time they pay."},
-     {t:"It should spin as well as bounce", why:"More motion adds no job."}
+     {t:"Only that it should bounce for even longer, so that people notice it", why:"A longer bounce is worse, because people see it every time they pay."},
+     {t:"It should spin as well as bounce", why:"A spin would add more motion, but it has no job either."}
    ]},
    {id:"d1u13-q69", lesson:"d1u13-l9", level:2, q:"In a timing sheet, Beat 2 starts at 2.3 s. Its move takes 0.3 s and it holds for 3 s. When does Beat 3 start?", options:[
      {t:"At 5.6 s", ok:true, why:"2.3 + 0.3 + 3 = 5.6 seconds."},
-     {t:"At 5.3 s", why:"You left out the time the move takes."},
-     {t:"At 3 s, the length of the hold", why:"The hold starts after the move, at 2.6 s."},
-     {t:"At 2.6 s", why:"That is when Beat 2’s move ends and its hold begins."}
+     {t:"At 5.3 s", why:"You left out the time that the move takes."},
+     {t:"At 3 s, the length of the hold", why:"The hold only starts after the move, at 2.6 s."},
+     {t:"At 2.6 s", why:"At 2.6 s, Beat 2’s move ends and its hold begins."}
    ]},
    {id:"d1u13-q70", lesson:"d1u13-l11", level:1, q:"How many times should your test person see the animation before you ask your questions?", options:[
-     {t:"Once, as people would see it in a feed", ok:true, why:"The test shows what arrives in one viewing."},
-     {t:"Five times, so they surely understand it", why:"Real viewers rarely watch five times."},
-     {t:"Once, after you explain what it is about", why:"Then they hear the message from you, not from the animation."},
-     {t:"Never: show them the plan instead", why:"A plan can’t show whether the timing works."}
+     {t:"Once, as people would see it in a feed", ok:true, why:"The test shows you what people understand after one viewing."},
+     {t:"Five times, so they surely understand it", why:"Real viewers rarely watch something five times."},
+     {t:"Once, after you explain what it is about", why:"If you explain it first, people get the message from you and not from the animation."},
+     {t:"Never: show them the plan instead", why:"A plan can’t show you whether the timing works."}
    ]},
    {id:"d1u13-q71", lesson:"d1u13-l11", level:2, q:"You make your animation in a slide app. How do you hold each beat for its hold time?", options:[
-     {t:"Set each slide to advance after that time", ok:true, why:"Each slide is one beat, held for its time."},
-     {t:"Add a new effect to each slide, so it stays longer", why:"Effects don’t set how long a slide stays."},
-     {t:"Put all beats on one slide", why:"Then nothing changes over time."},
-     {t:"Click as fast as you can", why:"The beats would flash past before anyone can read them."}
+     {t:"Set each slide to advance after that time", ok:true, why:"Each slide is one beat, and it stays on screen for its hold time."},
+     {t:"Add a new effect to each slide, so it stays longer", why:"An effect doesn’t change how long a slide stays."},
+     {t:"Put all beats on one slide", why:"If everything is on one slide, nothing changes over time."},
+     {t:"Click as fast as you can", why:"People couldn’t read the beats, because they’d be gone too quickly."}
    ]},
    {id:"d1u13-q72", lesson:"d1u13-l11", level:2, q:"You change the last frame after a test. What should you do next?", options:[
      {t:"Test it again, ideally with another person", ok:true, why:"A new test shows whether the change helped."},
-     {t:"Change four more things at once", why:"Then you can’t tell which change helped."},
-     {t:"Share it at once; one test is always enough", why:"Check that the fix works first."},
-     {t:"Delete the earlier version", why:"Keep it, to compare before and after."}
+     {t:"Change four more things at once", why:"If you change many things at once, you can’t tell which one helped."},
+     {t:"Share it at once; one test is always enough", why:"Check first whether your fix works."},
+     {t:"Delete the earlier version", why:"Keep the earlier version, so you can compare before and after."}
    ]},
    {id:"d1u13-q73", lesson:"d1u13-l11", level:3, q:"Your test person says, “I saw a lamp, and then it was over.” What is the most likely problem?", options:[
-     {t:"The last beat, with the whole message, is held too briefly", ok:true, why:"Hold the last beat longest, so people can read it."},
-     {t:"The lamp symbol is too small", why:"They noticed the lamp, so its size worked."},
-     {t:"The animation needs more beats in the middle, so it lasts longer", why:"More beats make it longer, but the message still needs a long last hold."},
-     {t:"The colors are wrong", why:"They didn’t mention colors; they missed the message."}
+     {t:"The last beat, with the whole message, is held too briefly", ok:true, why:"Hold the last beat longest, so people have time to read it."},
+     {t:"The lamp symbol is too small", why:"The person noticed the lamp, so it’s big enough."},
+     {t:"The animation needs more beats in the middle, so it lasts longer", why:"The animation gets longer with more beats, but the message still needs a long hold at the end."},
+     {t:"The colors are wrong", why:"The person didn’t say anything about colors. They missed the message."}
    ]}
   ]
 });

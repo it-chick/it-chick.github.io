@@ -26,10 +26,10 @@ ICA.addUnit({
       level:1,
       q:"Someone types: “Write something about the swimming pool.” What is mainly missing?",
       options:[
-        {t:"A polite greeting for the tool", why:"Politeness is fine, but it gives no information about the text."},
-        {t:"A role, such as “you are a writer”", why:"A role doesn’t say what the text is for."},
-        {t:"What readers should know or do", ok:true, why:"Right. “Something about the pool” is only a topic."},
-        {t:"A longer sentence with more adjectives", why:"Adjectives don’t replace a goal and facts."}
+        {t:"A polite greeting for the tool", why:"Being polite is fine, but a greeting doesn’t tell the tool anything about the text you need."},
+        {t:"A role, such as “you are a writer”", why:"If you give the tool a role, it still doesn’t know what the text is for."},
+        {t:"What readers should know or do", ok:true, why:"“Something about the pool” is only a topic. The tool also needs to know what readers should learn or do."},
+        {t:"A longer sentence with more adjectives", why:"More adjectives won’t help if the goal and the facts are still missing."}
       ]
     },
     {
@@ -38,10 +38,10 @@ ICA.addUnit({
       level:1,
       q:"What is the safest way to use an old invoice as an example?",
       options:[
-        {t:"Leave everything in it, so the tool sees a real one", why:"Real details are private, and they can appear in the new invoice."},
-        {t:"Replace the names, dates and prices with clear blanks", ok:true, why:"Right. The format stays, and no old or private fact can be copied."},
-        {t:"Remove the format and keep only the names and prices", why:"The format is the useful part of the example."},
-        {t:"Explain that the example is old and paste it unchanged", why:"The old facts may still be copied, and private details would be shared."}
+        {t:"Leave everything in it, so the tool sees a real one", why:"The real details are private, and the tool may also copy them into the new invoice."},
+        {t:"Replace the names, dates and prices with clear blanks", ok:true, why:"The tool can still see the format, but there’s no old or private fact left for it to copy."},
+        {t:"Remove the format and keep only the names and prices", why:"The format is the useful part of the example, so you’d want to keep it."},
+        {t:"Explain that the example is old and paste it unchanged", why:"Even with a warning, the tool may copy the old facts, and you’d be sharing private details."}
       ]
     },
     {
@@ -50,10 +50,10 @@ ICA.addUnit({
       level:1,
       q:"Which question is most useful for testing a plan?",
       options:[
-        {t:"“Can you see why this plan is so good?”", why:"It assumes that the plan is good."},
-        {t:"“Could you write this plan more nicely?”", why:"That improves the wording, not the plan."},
-        {t:"“You agree with this plan, don’t you?”", why:"It invites a yes."},
-        {t:"“What could make this plan fail this year?”", ok:true, why:"Right. It asks for risks and not for support."}
+        {t:"“Can you see why this plan is so good?”", why:"This question already assumes that the plan is good, so the tool won’t look for problems."},
+        {t:"“Could you write this plan more nicely?”", why:"You’d get nicer wording, but you still wouldn’t know if the plan works."},
+        {t:"“You agree with this plan, don’t you?”", why:"A question like this invites the tool to say yes."},
+        {t:"“What could make this plan fail this year?”", ok:true, why:"This question asks for risks. The other three ask for praise, agreement or nicer wording."}
       ]
     },
     {
@@ -62,10 +62,10 @@ ICA.addUnit({
       level:2,
       q:"An office worker wants one request to read 40 comments, count the topics, choose the main problem and write a letter. What is the best first step?",
       options:[
-        {t:"Write the letter first, so that the tone is clear", why:"The letter depends on a problem that nobody has identified yet."},
-        {t:"Choose the main problem from the first comment", why:"One comment can’t show what is most common in 40."},
-        {t:"Sort the comments into topics, and check a sample", ok:true, why:"Right. It’s one job with a check, and everything later depends on it."},
-        {t:"Ask for all of it twice, and use the longer answer", why:"Two unchecked answers are not better than one."}
+        {t:"Write the letter first, so that the tone is clear", why:"The letter has to be about the main problem, and nobody has identified it yet."},
+        {t:"Choose the main problem from the first comment", why:"One comment can’t show you which problem is the most common in all 40."},
+        {t:"Sort the comments into topics, and check a sample", ok:true, why:"Sorting is one job, and you can check it. Everything later depends on it, so it’s a good place to start."},
+        {t:"Ask for all of it twice, and use the longer answer", why:"If nobody has checked the answers, two of them are no better than one."}
       ]
     },
     {
@@ -74,10 +74,10 @@ ICA.addUnit({
       level:2,
       q:"The source says: “The course is free for residents. Others pay 15.” The AI answer says: “The course is free.” What should you do before you use it?",
       options:[
-        {t:"Add the condition, because visitors from elsewhere pay", ok:true, why:"Right. The answer kept one part of the rule and lost the other."},
-        {t:"Use the answer, because the word “free” is in the source", why:"The word is there, but only for residents."},
-        {t:"Throw away the source, because it has two prices", why:"The source is clear. It gives one rule for each group."},
-        {t:"Ask for a friendlier answer, because it is too short", why:"The problem is the missing condition, not the tone."}
+        {t:"Add the condition, because visitors from elsewhere pay", ok:true, why:"The answer kept the first part of the rule and lost the second. Visitors from elsewhere would think they don’t have to pay."},
+        {t:"Use the answer, because the word “free” is in the source", why:"The word “free” is in the source, but it’s only true for residents."},
+        {t:"Throw away the source, because it has two prices", why:"The source is clear. It has two prices because there’s one rule for each group."},
+        {t:"Ask for a friendlier answer, because it is too short", why:"A friendlier answer would still be missing the condition."}
       ]
     },
     {
@@ -86,10 +86,10 @@ ICA.addUnit({
       level:2,
       q:"A draft has a wrong room number, a long introduction and two spelling mistakes. What should the first feedback be about?",
       options:[
-        {t:"The introduction", why:"This is next. It affects length and order."},
-        {t:"The spelling mistakes", why:"They’re quick to fix at the end. The sentences may change before then."},
-        {t:"The general style", why:"Style comes after facts, goal and order."},
-        {t:"The room number", ok:true, why:"Right. Facts come first, because a wrong one sends people to the wrong place."}
+        {t:"The introduction", why:"The introduction comes next, because it affects the length and order. Something else is more urgent."},
+        {t:"The spelling mistakes", why:"Spelling is quick to fix at the end, and those sentences may change before then."},
+        {t:"The general style", why:"Look at the style later, after the facts, the goal and the order."},
+        {t:"The room number", ok:true, why:"Fix facts first. A wrong room number sends people to the wrong place."}
       ]
     },
     {
@@ -100,14 +100,14 @@ ICA.addUnit({
       options:[
         {
           t:"The tool found new information; keep it, because visitors will like it",
-          why:"Nothing shows that it searched for anything. The claim has no source."
+          why:"Nobody told you that the tool searched for anything, so the claim about parking has no source."
         },
-        {t:"A detail was added in the rewriting; compare all of it with the facts", ok:true, why:"Right. Each round can change parts you didn’t ask about."},
+        {t:"A detail was added in the rewriting; compare all of it with the facts", ok:true, why:"Each new round can change parts you didn’t ask about, so check the whole text again."},
         {
           t:"The feedback was too clear; use less exact words in the next round",
-          why:"Clear feedback worked for the opening. Vague feedback adds more guesses."
+          why:"Your clear feedback worked well for the opening. If you’re vague, the tool has to guess even more."
         },
-        {t:"The first draft was better; go back to it and accept it unchanged", why:"The opening is better now. You only have to remove one claim."}
+        {t:"The first draft was better; go back to it and accept it unchanged", why:"The opening is better now, so keep this draft. You only have to remove one claim."}
       ]
     },
     {
@@ -116,10 +116,10 @@ ICA.addUnit({
       level:2,
       q:"A shop owner gives two examples of product labels, both for red items: “Red scarf, wool” and “Red hat, cotton.” The new label for a blue bag says “Red bag, leather.” What is the best explanation?",
       options:[
-        {t:"The shared color was copied as part of the pattern", ok:true, why:"Right. Examples should vary in the features that change."},
-        {t:"Two examples are never enough for a tool to work with", why:"Two can be enough if they differ in a useful way."},
-        {t:"The tool prefers red and will always choose it", why:"A tool has no favorite color. It continued a pattern."},
-        {t:"Examples can’t be used for labels, only for longer texts", why:"Short repeated texts are a good use for examples."}
+        {t:"The shared color was copied as part of the pattern", ok:true, why:"Both examples were red, so the tool treated the color as part of the pattern. Choose examples that differ in the features that change."},
+        {t:"Two examples are never enough for a tool to work with", why:"Two examples can be enough if they differ in a useful way."},
+        {t:"The tool prefers red and will always choose it", why:"A tool has no favorite color. It continued the pattern it saw in the examples."},
+        {t:"Examples can’t be used for labels, only for longer texts", why:"Labels are short and repeat the same format, so examples work well for them."}
       ]
     },
     {
@@ -128,10 +128,10 @@ ICA.addUnit({
       level:3,
       q:"You ask a tool to compare two insurance letters, using only the letters. The table looks perfect. Then you notice that one letter is from last year. What is the main problem?",
       options:[
-        {t:"The table can’t be right, because tools can’t compare two texts", why:"They can. The question here is which texts were compared."},
-        {t:"The request should have asked for a paragraph and not a table", why:"The layout doesn’t change whether the letter is current."},
-        {t:"The comparison may be faithful to a text that is out of date", ok:true, why:"Right. Good reading of an old document still gives an old answer."},
-        {t:"The tool should have noticed the date and refused to answer", why:"It may not mention dates at all. Checking them is your job."}
+        {t:"The table can’t be right, because tools can’t compare two texts", why:"Tools can compare two texts. You need to ask which texts this one compared."},
+        {t:"The request should have asked for a paragraph and not a table", why:"A paragraph would have the same problem, because the layout doesn’t change whether a letter is current."},
+        {t:"The comparison may be faithful to a text that is out of date", ok:true, why:"The tool may have read the old letter correctly, but the answer is still out of date."},
+        {t:"The tool should have noticed the date and refused to answer", why:"The tool may not mention dates at all, so you have to check them yourself."}
       ]
     },
     {
@@ -140,16 +140,16 @@ ICA.addUnit({
       level:3,
       q:"You ask for a plan in steps. In step 1, the tool lists the facts and gets one wrong. You don’t notice, and you write: “OK, now write the text.” After three more messages, the wrong fact is still there. Which two ideas from this unit explain this?",
       options:[
-        {t:"Use more examples, and never ask for more than one paragraph at a time", why:"Examples show format. They wouldn’t correct this fact."},
+        {t:"Use more examples, and never ask for more than one paragraph at a time", why:"Examples show the tool a format. They wouldn’t correct a wrong fact."},
         {
           t:"Check each step before the next, and long chats hold on to early errors",
           ok:true,
-          why:"Right. You skipped the check, and the early mistake stayed."
+          why:"You went on without checking step 1, and the early mistake stayed in the chat."
         },
-        {t:"Give the tool an expert role, and keep all the instructions very short", why:"A role gives no facts, and length isn’t the cause."},
+        {t:"Give the tool an expert role, and keep all the instructions very short", why:"A role doesn’t give the tool any facts, and long instructions didn’t cause this mistake."},
         {
           t:"Ask for the case against the plan, and write down your own ideas first",
-          why:"These help with decisions. Here, a fact in step 1 needed checking."
+          why:"Both ideas help when you make a decision. This time, somebody needed to check a fact in step 1."
         }
       ]
     },
@@ -159,13 +159,13 @@ ICA.addUnit({
       level:3,
       q:"A club has twelve members. The leader wants varied ideas for a festival and also wants help from an AI tool. Which plan fits this unit best?",
       options:[
-        {t:"All members ask the tool first, then choose their favorite answer", why:"They may all bring similar ideas."},
-        {t:"The leader asks the tool, then members vote on its three ideas", why:"Twelve people’s own knowledge never enters the list."},
-        {t:"Members ask the tool to agree on one idea and write the plan", why:"A tool can’t agree for them, and the variety is lost."},
+        {t:"All members ask the tool first, then choose their favorite answer", why:"If everyone starts with the same tool, they may all bring similar ideas."},
+        {t:"The leader asks the tool, then members vote on its three ideas", why:"The twelve members never get to add what they know. They can only vote on three ideas from a tool."},
+        {t:"Members ask the tool to agree on one idea and write the plan", why:"A tool can’t agree on something for the members, and you’d lose the variety the leader wants."},
         {
           t:"All members write ideas alone, then use a tool to look for gaps",
           ok:true,
-          why:"Right. The variety is on paper before a shared tool can reduce it."
+          why:"Everyone’s different ideas are already on paper before a shared tool can make them more alike."
         }
       ]
     },
@@ -175,10 +175,10 @@ ICA.addUnit({
       level:3,
       q:"You write to a tool: “We hope to open the new playground in June.” The draft says: “The new playground opens in June!” You reply: “Good, but make it more fun.” What did you do wrong?",
       options:[
-        {t:"You should have asked for a more serious style", why:"The style isn’t the main problem. The promise is."},
-        {t:"You should have started a new chat after one draft", why:"The draft needs one correction, so steering or fixing by hand is enough."},
-        {t:"You asked about wording before correcting a promise", ok:true, why:"Right. “Hope” disappeared. Facts and promises come before style."},
-        {t:"You gave too much context in your first message", why:"The context was useful. The draft lost part of it."}
+        {t:"You should have asked for a more serious style", why:"A serious style wouldn’t solve the main problem, which is the promise in the draft."},
+        {t:"You should have started a new chat after one draft", why:"The draft needs only one correction. You can ask the tool for it or fix it by hand."},
+        {t:"You asked about wording before correcting a promise", ok:true, why:"“We hope to open” became “opens,” and that’s a promise. Correct facts and promises before you work on the style."},
+        {t:"You gave too much context in your first message", why:"The context you gave was useful. The draft lost part of it."}
       ]
     }
   ],
@@ -341,15 +341,15 @@ ICA.addUnit({
           ask:"was filled in by the tool",
           parts:[
             "Join us for ",
-            {t:"a chess evening at the library", flag:false, why:"The request gave this: a chess evening at the library."},
+            {t:"a chess evening at the library", flag:false, why:"The librarian’s request already said that this is a chess evening at the library."},
             "! ",
-            {t:"Doors open at 7:00 p.m.", flag:true, why:"The request gave no time. This is a typical starting time, not the real one."},
+            {t:"Doors open at 7:00 p.m.", flag:true, why:"The request gave no time. The tool chose a typical starting time, and the real one may be different."},
             " ",
-            {t:"Boards and refreshments are provided", flag:true, why:"The request mentioned neither. If there are no refreshments, someone will be disappointed."},
+            {t:"Boards and refreshments are provided", flag:true, why:"The request didn’t mention boards or refreshments. If there are no refreshments, someone will be disappointed."},
             ". This is ",
-            {t:"a notice for the chess evening", flag:false, why:"This only repeats the request."},
+            {t:"a notice for the chess evening", flag:false, why:"These words only repeat what the librarian asked for."},
             ", and ",
-            {t:"players of all levels are welcome", flag:true, why:"It sounds friendly and may even be true, but the request didn’t say it. The librarian has to check it."},
+            {t:"players of all levels are welcome", flag:true, why:"This sounds friendly and may even be true, but the request didn’t say it. The librarian has to check it."},
             "."
           ]
         },
@@ -360,15 +360,15 @@ ICA.addUnit({
           q:"The office manager of a language school is preparing a request. Which part is each line?",
           buckets:["Goal", "Audience", "Context", "Limits"],
           items:[
-            {t:"Parents should choose one of two meeting times by Friday.", b:0, why:"It says what readers should do afterward."},
+            {t:"Parents should choose one of two meeting times by Friday.", b:0, why:"This line says what the parents should do after they read the message."},
             {
               t:"The readers are parents of new students, and most don’t know the school yet.",
               b:1,
-              why:"It says who reads the message and what they already know."
+              why:"Here you learn who will read the message and what they already know."
             },
-            {t:"Room 4 is being painted, so classes are in Room 7 this week.", b:2, why:"This is a fact the tool can’t know."},
-            {t:"Under 100 words, and don’t mention the fees.", b:3, why:"It sets the length and something to leave out."},
-            {t:"The two possible times are Tuesday at 17:00 and Thursday at 18:30.", b:2, why:"These are facts the message needs."}
+            {t:"Room 4 is being painted, so classes are in Room 7 this week.", b:2, why:"The tool can’t know about the painting unless the office manager mentions it."},
+            {t:"Under 100 words, and don’t mention the fees.", b:3, why:"This line limits the length and names something to leave out."},
+            {t:"The two possible times are Tuesday at 17:00 and Thursday at 18:30.", b:2, why:"The message needs these two times, and the tool can’t know them."}
           ]
         },
         {
@@ -377,10 +377,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Which line is a goal, not only a topic?",
           options:[
-            {t:"A text about library cards and how the library uses them.", why:"This names a subject. It doesn’t say what readers should know or do."},
-            {t:"Something friendly about membership for the front page.", why:"It gives a tone and a place, but no result for the reader."},
-            {t:"Members should know how to renew their card online.", ok:true, why:"Right. It says what readers will be able to do after reading."},
-            {t:"Information on renewals, cards, fees and opening hours.", why:"This is a list of topics. A tool would have to guess which one matters."}
+            {t:"A text about library cards and how the library uses them.", why:"This line names a subject, but it doesn’t say what readers should know or do."},
+            {t:"Something friendly about membership for the front page.", why:"You learn the tone and the place, but not what the reader should get from the text."},
+            {t:"Members should know how to renew their card online.", ok:true, why:"This line says what readers will be able to do after they read the text."},
+            {t:"Information on renewals, cards, fees and opening hours.", why:"This is a list of topics. A tool would have to guess which one matters most."}
           ]
         },
         {
@@ -389,12 +389,12 @@ ICA.addUnit({
           type:"mcq",
           q:"In the second draft for the bike shop, “the supplier expects Thursday, but that isn’t certain” became “will arrive on Thursday.” Why does this matter?",
           options:[
-            {t:"It turns a possibility into a promise the shop may break.", ok:true, why:"Right. The customer may plan the trip around Thursday."},
-            {t:"It makes the message longer than 80 words.", why:"The wording is shorter, not longer, and the draft is under the limit."},
-            {t:"It shows that the request forgot to give the delivery day.", why:"The request gave the day and the doubt. The draft dropped the doubt."},
+            {t:"It turns a possibility into a promise the shop may break.", ok:true, why:"The customer may plan the trip around Thursday, and the part may not be there yet."},
+            {t:"It makes the message longer than 80 words.", why:"The new wording is shorter, and the draft is under the limit."},
+            {t:"It shows that the request forgot to give the delivery day.", why:"The request gave the day and said that it wasn’t certain. The draft left out the doubt."},
             {
               t:"It shows that the tool contacted the supplier for news.",
-              why:"The tool only produced text. Nothing in the lesson suggests it checked with anyone."
+              why:"The tool only wrote a text. The lesson doesn’t suggest that it checked with anyone."
             }
           ]
         },
@@ -405,11 +405,11 @@ ICA.addUnit({
           q:"A bike shop owner wants a sign that says the shop closes early on Friday. Which details help, and which only add length?",
           buckets:["Helps", "Only adds length"],
           items:[
-            {t:"The shop closes at 15:00 on Friday, May 21.", b:0, why:"This is the message itself."},
-            {t:"The sign will be read from the street.", b:0, why:"It changes the text: few words, large type."},
-            {t:"The shop opened eleven years ago.", b:1, why:"It wouldn’t change what the sign says."},
-            {t:"Customers can collect bikes until 14:45.", b:0, why:"Readers need this to act in time."},
-            {t:"The owner chose the paint for the front door.", b:1, why:"It’s a nice story, but it has no effect on the sign."}
+            {t:"The shop closes at 15:00 on Friday, May 21.", b:0, why:"The closing time is the message of the sign, so it has to be there."},
+            {t:"The sign will be read from the street.", b:0, why:"People will read the sign from a distance, so it needs few words in large type."},
+            {t:"The shop opened eleven years ago.", b:1, why:"The shop’s age wouldn’t change what the sign says."},
+            {t:"Customers can collect bikes until 14:45.", b:0, why:"Customers need this time so they can collect their bikes before the shop closes."},
+            {t:"The owner chose the paint for the front door.", b:1, why:"It’s a nice story, but the paint on the door has no effect on the sign."}
           ]
         },
         {
@@ -638,14 +638,14 @@ ICA.addUnit({
           options:[
             {
               t:"They work only if every answer in them is correct.",
-              why:"In this study, results hardly fell with random answers. Correct ones are still the sensible choice."
+              why:"In this study, results hardly fell when the answers were random. It’s still sensible to use correct ones."
             },
             {
               t:"They teach a model new facts that it then remembers.",
-              why:"The study was about solving tasks with examples in view, not about learning facts for later."
+              why:"The models had the examples in view while they solved the tasks. The study didn’t test if they learned facts for later."
             },
-            {t:"They mostly show the layout and the possible answers.", ok:true, why:"Right. Those parts stayed the same when the answers became random."},
-            {t:"They are useless, so a description is always better.", why:"Examples did help. Changing their answers made little difference."}
+            {t:"They mostly show the layout and the possible answers.", ok:true, why:"The layout and the possible answers stayed the same when the answers became random, and results hardly fell."},
+            {t:"They are useless, so a description is always better.", why:"Examples did help in this study. It only made little difference when their answers were changed."}
           ]
         },
         {
@@ -655,17 +655,17 @@ ICA.addUnit({
           q:"A bike shop asked for a quote for a new saddle, 35 in total, ready tomorrow. Its example was: “Thanks for the photo of your brakes! Brake repair: 40 in total. Ready on Friday. Please bring your lock key. The bike shop.” Tap what was copied from the example by mistake.",
           ask:"was copied by mistake",
           parts:[
-            {t:"Thanks for the photo of your brakes!", flag:true, why:"The customer in the old quote sent that photo. This job is a saddle."},
+            {t:"Thanks for the photo of your brakes!", flag:true, why:"The customer in the old quote sent a photo of their brakes. This job is about a saddle."},
             " ",
-            {t:"New saddle", flag:false, why:"This is the new job, from the request."},
+            {t:"New saddle", flag:false, why:"The new saddle is the job in this request."},
             ": ",
-            {t:"35 in total", flag:false, why:"This is the new price, from the request."},
+            {t:"35 in total", flag:false, why:"The request gives 35 as the new price."},
             ". ",
-            {t:"Ready tomorrow", flag:false, why:"The request says this."},
+            {t:"Ready tomorrow", flag:false, why:"The request says that the saddle will be ready tomorrow."},
             ". ",
-            {t:"Please bring your lock key", flag:true, why:"That belonged to the old job. A saddle doesn’t need it."},
+            {t:"Please bring your lock key", flag:true, why:"The lock key belonged to the old job. The shop doesn’t need it for a saddle."},
             ". ",
-            {t:"The bike shop", flag:false, why:"The sender is the same, so copying this is fine."},
+            {t:"The bike shop", flag:false, why:"The same shop sends both quotes, so it’s fine to copy the name."},
             "."
           ]
         },
@@ -675,10 +675,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A school office uses a tool to sort messages. It puts “Is the school open on the holiday, and what does the summer course cost?” only under Schedule. The three examples in the request have one topic each. What is the best next step?",
           options:[
-            {t:"Add an example with two topics and two groups.", ok:true, why:"Right. The pattern so far says “one message, one group”."},
-            {t:"Add six more examples that have one topic each.", why:"More of the same makes the unwanted pattern stronger."},
-            {t:"Remove all the examples and ask for better work.", why:"The format would be lost, and the problem would still not be explained."},
-            {t:"Change the group names to longer, clearer phrases.", why:"The names are fine. The pattern of one group per message is the problem."}
+            {t:"Add an example with two topics and two groups.", ok:true, why:"So far, every example shows one message in one group. The tool needs to see that a message can go in two."},
+            {t:"Add six more examples that have one topic each.", why:"Six more examples with one topic would make the unwanted pattern even stronger."},
+            {t:"Remove all the examples and ask for better work.", why:"You’d lose the format, and the tool still wouldn’t know what went wrong."},
+            {t:"Change the group names to longer, clearer phrases.", why:"The group names are fine. The tool learned from the examples that each message goes in only one group."}
           ]
         },
         {
@@ -688,12 +688,12 @@ ICA.addUnit({
           q:"Would you describe it or show examples?",
           buckets:["Describe it", "Show examples"],
           items:[
-            {t:"One thank-you card, under 40 words", b:0, why:"It’s one text, and the rule is easy to say."},
-            {t:"Sixty product names in the same style as your list", b:1, why:"Many items must match a pattern that is hard to describe."},
-            {t:"A shorter version of one paragraph", b:0, why:"“Half as long” says it all."},
-            {t:"Meeting notes turned into lines that fit your table", b:1, why:"A sample line shows order and layout at once."},
-            {t:"Replies in your shop’s usual tone", b:1, why:"Tone is hard to describe and easy to show."},
-            {t:"Ten very different ideas for a window display", b:0, why:"Examples would pull the ideas in one direction."}
+            {t:"One thank-you card, under 40 words", b:0, why:"You need only one text, and it’s easy to say what you want."},
+            {t:"Sixty product names in the same style as your list", b:1, why:"All sixty names have to match a style that’s hard to put into words."},
+            {t:"A shorter version of one paragraph", b:0, why:"You can say “half as long,” and the tool has all it needs."},
+            {t:"Meeting notes turned into lines that fit your table", b:1, why:"One sample line shows the order and the layout right away."},
+            {t:"Replies in your shop’s usual tone", b:1, why:"A tone is hard to describe, but a few of your old replies show it easily."},
+            {t:"Ten very different ideas for a window display", b:0, why:"You want very different ideas, and examples would pull them all in one direction."}
           ]
         },
         {
@@ -702,10 +702,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each set of examples to what it may teach by accident.",
           pairs:[
-            ["Three reviews, all with five stars", "Every new review is positive", "There is no sample of a mixed or bad opinion."],
-            ["Three notices, all from December", "Winter details appear in a spring notice", "The season is a feature the samples share."],
-            ["Three replies that begin “Dear parent”", "The same opening for every reader", "The tool can’t tell that you meant only the tone."],
-            ["One quote with a real price in it", "An old number in a new quote", "A blank would have prevented this."]
+            ["Three reviews, all with five stars", "Every new review is positive", "The tool never sees a mixed or bad opinion, so it may write only positive reviews."],
+            ["Three notices, all from December", "Winter details appear in a spring notice", "All three notices are from winter, so the tool may think the season is part of the pattern."],
+            ["Three replies that begin “Dear parent”", "The same opening for every reader", "You wanted to show only the tone, but the tool can’t tell that."],
+            ["One quote with a real price in it", "An old number in a new quote", "The tool may copy the old price. If you’d put a blank there, this couldn’t happen."]
           ]
         },
         {
@@ -941,15 +941,15 @@ ICA.addUnit({
           type:"mcq",
           q:"What is a fair summary of the “AI Chains” study?",
           options:[
-            {t:"Working in steps always saves a lot of time with every AI tool.", why:"The time was about the same, and the study used one model."},
+            {t:"Working in steps always saves a lot of time with every AI tool.", why:"Both ways took about the same time, and the study used only one model."},
             {
               t:"The study proves that people can’t get good results from one request.",
-              why:"Judges preferred the steps most of the time, not every time. One small study doesn’t prove a rule."
+              why:"Judges preferred the steps most of the time, but not every time. One small study doesn’t prove a rule."
             },
             {
               t:"In a small study, steps gave people more control and usually better-liked results.",
               ok:true,
-              why:"Right. It keeps the size of the study and says what was measured."
+              why:"This summary says that the study was small, and it sticks to what was measured."
             },
             {t:"Steps helped because the people were experts in writing French.", why:"The study didn’t say this. It compared two ways of working."}
           ]
@@ -961,15 +961,15 @@ ICA.addUnit({
           q:"Here is another line from a one-step report, made from the food bank’s notes in this lesson. Tap the claims that the notes don’t support.",
           ask:"isn’t supported by the notes",
           parts:[
-            {t:"In January we gave out 412 parcels.", flag:false, why:"The notes say 412."},
+            {t:"In January we gave out 412 parcels.", flag:false, why:"The notes give the same number, 412."},
             " ",
-            {t:"In February, volunteers worked fewer hours than in January.", flag:true, why:"February’s hours were not recorded, so nobody can compare them."},
+            {t:"In February, volunteers worked fewer hours than in January.", flag:true, why:"Nobody recorded the hours for February, so you can’t compare them with January."},
             " ",
-            {t:"Evening pickup started in February.", flag:false, why:"The notes say so."},
+            {t:"Evening pickup started in February.", flag:false, why:"The notes also say that evening pickup started in February."},
             " ",
-            {t:"Because of evening pickup, March was our best month.", flag:true, why:"March had the most parcels, but the notes don’t say why."},
+            {t:"Because of evening pickup, March was our best month.", flag:true, why:"March did have the most parcels, but the notes don’t say why."},
             " ",
-            {t:"Our van was out of use for nine days.", flag:false, why:"This is in the notes for March."}
+            {t:"Our van was out of use for nine days.", flag:false, why:"You can find this in the notes for March."}
           ]
         },
         {
@@ -980,10 +980,10 @@ ICA.addUnit({
           answer:1221,
           tol:0,
           unit:"parcels",
-          why:"1,256 − 35 = **1,221**. This is a quick sum for you, and an easy place for a hidden mistake in a long text.",
+          why:"1,256 − 35 = **1,221**. The sum is quick for you to do, but a mistake here would be easy to miss in a long text.",
           wrongs:[
             {v:1291, tol:0, why:"You added 35. The school parcels are already part of the total, so subtract them."},
-            {v:420, tol:0, why:"That is March only: 455 − 35. The question asks about all three months."}
+            {v:420, tol:0, why:"You used only March: 455 − 35. The question asks about all three months."}
           ],
           hint2:"The 35 parcels are included in the 1,256."
         },
@@ -993,11 +993,11 @@ ICA.addUnit({
           type:"order",
           q:"You work in a school office and want to send parents a summary of 60 survey answers. Put the steps in a sensible order.",
           items:[
-            {t:"Remove names and private details from the answers", why:"This comes before anything goes into a tool."},
-            {t:"Ask for the answers to be sorted into groups", why:"Sorting comes before counting, because you count the groups."},
-            {t:"Check ten answers against their groups, then count", why:"Test the sorting before you build on it."},
-            {t:"Decide which three results parents need", why:"A person chooses what matters, once the numbers are known."},
-            {t:"Ask for a short message about those three results", why:"Writing comes last, from checked facts."}
+            {t:"Remove names and private details from the answers", why:"Private details have to come out before you put anything into a tool."},
+            {t:"Ask for the answers to be sorted into groups", why:"You’ll count the groups later, so sort the answers first."},
+            {t:"Check ten answers against their groups, then count", why:"Make sure the sorting is right before you count anything."},
+            {t:"Decide which three results parents need", why:"Once you know the numbers, a person should choose what matters to parents."},
+            {t:"Ask for a short message about those three results", why:"The message comes last, when the facts in it have been checked."}
           ]
         },
         {
@@ -1007,11 +1007,11 @@ ICA.addUnit({
           q:"One request or several steps?",
           buckets:["One request", "Several steps"],
           items:[
-            {t:"Five titles for a poster", b:0, why:"You can judge the whole list in one look."},
-            {t:"A yearly report made from twelve monthly files", b:1, why:"It mixes finding, calculating, planning and writing."},
-            {t:"A politer version of one sentence", b:0, why:"It’s short, and you know what it should say."},
-            {t:"A work schedule for 20 people with different free days", b:1, why:"There are many facts, and a mistake early on affects the rest."},
-            {t:"A comparison of three suppliers, then a recommendation", b:1, why:"Check the facts in the comparison before anyone recommends."}
+            {t:"Five titles for a poster", b:0, why:"It’s easy to judge a list of five titles in one look."},
+            {t:"A yearly report made from twelve monthly files", b:1, why:"For this report, somebody has to find facts, calculate, plan and write. Each of these jobs needs a check."},
+            {t:"A politer version of one sentence", b:0, why:"One sentence is short, and you already know what it should say."},
+            {t:"A work schedule for 20 people with different free days", b:1, why:"There are many facts here, and a mistake early on affects the rest of the schedule."},
+            {t:"A comparison of three suppliers, then a recommendation", b:1, why:"Somebody should check the facts in the comparison before anyone recommends a supplier."}
           ]
         },
         {
@@ -1231,16 +1231,16 @@ ICA.addUnit({
           type:"mcq",
           q:"What can we safely say about the New York City chatbot’s $15 answer?",
           options:[
-            {t:"It came from an old city page that nobody had updated.", why:"That’s possible, but no one confirmed it. A likely story is still a guess."},
-            {t:"It shows that official documents are usually wrong.", why:"The city’s pages may have been right. The answer was wrong."},
+            {t:"It came from an old city page that nobody had updated.", why:"That’s possible, but no one confirmed it. Even a likely story is still a guess."},
+            {t:"It shows that official documents are usually wrong.", why:"The city’s pages may have been right. The chatbot’s answer was wrong."},
             {
               t:"It was a small mistake, because $15 is close to $16.",
-              why:"For a person paid by the hour, a dollar less is real money, and it’s against the law."
+              why:"If you’re paid by the hour, a dollar less is real money, and paying it is against the law."
             },
             {
               t:"It was an old figure, and the cause was not explained.",
               ok:true,
-              why:"Right. The rate had changed on January 1, 2024, and Reuters got no explanation of the cause."
+              why:"The rate had changed on January 1, 2024, so $15 was out of date. Reuters asked about the cause but got no explanation."
             }
           ]
         },
@@ -1251,11 +1251,11 @@ ICA.addUnit({
           q:"You want a tool to answer questions about booking library rooms. Which material should you give it?",
           buckets:["Give it", "Keep it out"],
           items:[
-            {t:"The booking rules, dated last month", b:0, why:"They are current and on the topic."},
-            {t:"The booking rules from three years ago", b:1, why:"Old and new rules could be mixed in one answer."},
-            {t:"The page with the exceptions for school groups", b:0, why:"Without the exceptions, the answers would be incomplete."},
-            {t:"A list of people who booked rooms, with phone numbers", b:1, why:"This is personal information, and the answers don’t need it."},
-            {t:"The full 90-page building manual", b:1, why:"One relevant page is easier to use and to check."}
+            {t:"The booking rules, dated last month", b:0, why:"These rules are current, and they’re about booking rooms."},
+            {t:"The booking rules from three years ago", b:1, why:"The tool could mix old and new rules in one answer."},
+            {t:"The page with the exceptions for school groups", b:0, why:"If you leave out the exceptions, school groups will get incomplete answers."},
+            {t:"A list of people who booked rooms, with phone numbers", b:1, why:"Names and phone numbers are personal information, and the tool doesn’t need them for its answers."},
+            {t:"The full 90-page building manual", b:1, why:"One page about booking is easier to use and to check than a 90-page manual."}
           ]
         },
         {
@@ -1265,18 +1265,18 @@ ICA.addUnit({
           q:"The source says: “Members can borrow up to six books for three weeks. Films can be borrowed for one week. Members under 12 need a parent’s signature to join.” Tap the parts of the AI answer that the source doesn’t support.",
           ask:"isn’t supported by the source",
           parts:[
-            {t:"You can borrow six books at a time", flag:false, why:"This matches “up to six books”."},
+            {t:"You can borrow six books at a time", flag:false, why:"The source says “up to six books,” so this part is right."},
             ", and ",
-            {t:"you can keep them for three weeks", flag:false, why:"This matches the source."},
+            {t:"you can keep them for three weeks", flag:false, why:"The source gives three weeks for books too."},
             ". ",
-            {t:"Films are also lent for three weeks", flag:true, why:"The source says one week for films."},
+            {t:"Films are also lent for three weeks", flag:true, why:"Films can be borrowed for only one week, according to the source."},
             ". ",
-            {t:"Children under 12 need a parent’s signature to join", flag:false, why:"This matches the source."},
+            {t:"Children under 12 need a parent’s signature to join", flag:false, why:"The source has the same rule about the signature."},
             ", and ",
             {
               t:"a parent must stay with them in the library",
               flag:true,
-              why:"The source says nothing about this. It’s a typical library rule, so it sounds right."
+              why:"The source says nothing about a parent staying. Many libraries have a rule like this, so it sounds right."
             },
             "."
           ]
@@ -1287,11 +1287,11 @@ ICA.addUnit({
           type:"order",
           q:"Put these steps for working from a document in a sensible order.",
           items:[
-            {t:"Check that the document is the current version", why:"If this is wrong, everything after it is wrong."},
-            {t:"Remove private details and choose the pages you need", why:"Do this before anything goes into the tool."},
-            {t:"Ask for answers with the sentences they come from", why:"The quotes make the next step possible."},
-            {t:"Find each quote in the document", why:"A quote can be changed or invented, so look for it first."},
-            {t:"Compare each answer with its quote", why:"Now you can see whether the meaning is the same."}
+            {t:"Check that the document is the current version", why:"If you start with an old version, all the answers after it can be wrong."},
+            {t:"Remove private details and choose the pages you need", why:"Take out private details before you put anything into the tool."},
+            {t:"Ask for answers with the sentences they come from", why:"You need these sentences for the next step, when you look them up in the document."},
+            {t:"Find each quote in the document", why:"The tool can change or invent a quote, so make sure that it’s really there."},
+            {t:"Compare each answer with its quote", why:"Once you’ve found the quote, you can see whether the answer means the same thing."}
           ]
         },
         {
@@ -1300,10 +1300,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A tool answers: “Your deposit is always returned. (‘Deposits are returned if the room is left clean.’)” The quote is really in the document. What is the problem?",
           options:[
-            {t:"The quote is invented, so the answer can’t be used.", why:"The question says that the quote is in the document."},
-            {t:"There is no problem, because there is a real quote.", why:"A quote is a place to look, not the end of the check."},
-            {t:"The quote is real, but it doesn’t support “always”.", ok:true, why:"Right. The condition, a clean room, has disappeared from the answer."},
-            {t:"The answer should not include a quote for the reader.", why:"You can remove it later. You need it for checking."}
+            {t:"The quote is invented, so the answer can’t be used.", why:"The question says that the quote is really in the document."},
+            {t:"There is no problem, because there is a real quote.", why:"A real quote shows you where to look. You still have to compare it with the answer."},
+            {t:"The quote is real, but it doesn’t support “always”.", ok:true, why:"The room has to be left clean. The answer lost this condition when it said “always.”"},
+            {t:"The answer should not include a quote for the reader.", why:"You need the quote to check the answer. You can remove it later, before readers see the text."}
           ]
         },
         {
@@ -1572,10 +1572,10 @@ ICA.addUnit({
           type:"mcq",
           q:"In the study by Laban and others, why did results fall when details came a little at a time?",
           options:[
-            {t:"Real users became tired and wrote unclear messages.", why:"An AI model played the users, so nobody got tired."},
-            {t:"Some of the details were never given to the models.", why:"All the details arrived in the end. The timing was different."},
-            {t:"The models had too little time for each message.", why:"The study didn’t point to time. It pointed to early guesses."},
-            {t:"Models guessed early and held on to the guess.", ok:true, why:"Right. Later facts arrived, but the first wrong idea stayed in the answer."}
+            {t:"Real users became tired and wrote unclear messages.", why:"No real users took part. An AI model played the users, so nobody got tired."},
+            {t:"Some of the details were never given to the models.", why:"The models did get all the details in the end. Only the timing was different."},
+            {t:"The models had too little time for each message.", why:"The study didn’t say that time was the problem. It found that models guess too early."},
+            {t:"Models guessed early and held on to the guess.", ok:true, why:"The models got the later facts, but their first wrong idea stayed in the answer."}
           ]
         },
         {
@@ -1584,10 +1584,10 @@ ICA.addUnit({
           type:"order",
           q:"A draft has these four problems. In which order should you deal with them?",
           items:[
-            {t:"It gives the wrong price", why:"A wrong fact can cost someone money, so it comes first."},
-            {t:"It doesn’t tell readers how to sign up", why:"The goal fails if readers can’t act."},
-            {t:"The date is in the last line", why:"This is about order. Fix it when the content is right."},
-            {t:"It uses the word “great” three times", why:"Wording comes last. The sentence may change anyway."}
+            {t:"It gives the wrong price", why:"A wrong price can cost someone money, so correct it first."},
+            {t:"It doesn’t tell readers how to sign up", why:"Readers can’t sign up if they don’t know how, so the text misses its goal."},
+            {t:"The date is in the last line", why:"Moving the date changes only the order. Do it when the content is right."},
+            {t:"It uses the word “great” three times", why:"Leave the wording for last, because this sentence may change anyway."}
           ]
         },
         {
@@ -1597,12 +1597,12 @@ ICA.addUnit({
           q:"Is this feedback clear or weak?",
           buckets:["Clear", "Weak"],
           items:[
-            {t:"“Move the phone number to the first line.”", b:0, why:"It names one thing and where it should go."},
-            {t:"“I don’t like it. Try again.”", b:1, why:"The tool can only make another guess."},
-            {t:"“Explain ‘deposit’ in five or six words after you use it.”", b:0, why:"It says which word, what to do and how long."},
-            {t:"“Give it more personality.”", b:1, why:"Whose personality? A sample or a clear feature would help."},
-            {t:"“Keep paragraph 1. Cut paragraph 2 to one sentence.”", b:0, why:"It says what to keep and what to change."},
-            {t:"“Make it perfect.”", b:1, why:"It names no problem and no change."}
+            {t:"“Move the phone number to the first line.”", b:0, why:"The tool learns what to move and where to put it."},
+            {t:"“I don’t like it. Try again.”", b:1, why:"The tool doesn’t know what you disliked, so it can only make another guess."},
+            {t:"“Explain ‘deposit’ in five or six words after you use it.”", b:0, why:"This feedback names the word, says what to do and gives a length."},
+            {t:"“Give it more personality.”", b:1, why:"The tool can’t know whose personality you mean. A sample or a clear feature would help."},
+            {t:"“Keep paragraph 1. Cut paragraph 2 to one sentence.”", b:0, why:"The tool knows what to keep and what to change."},
+            {t:"“Make it perfect.”", b:1, why:"“Perfect” doesn’t tell the tool what the problem is or what to change."}
           ]
         },
         {
@@ -1612,15 +1612,15 @@ ICA.addUnit({
           q:"A bike shop’s facts: spring check, 25 per bike, March 1 to 31, book by phone, closed on Mondays. The owner asked for one change only: “Make the first line shorter.” Tap everything in the new draft that no longer matches the facts.",
           ask:"doesn’t match the facts",
           parts:[
-            {t:"Spring check for your bike!", flag:false, why:"This is the shorter first line that the owner asked for."},
+            {t:"Spring check for your bike!", flag:false, why:"The owner asked for a shorter first line, and here it is."},
             " ",
-            {t:"Only 25 per bike", flag:false, why:"The price is still right."},
+            {t:"Only 25 per bike", flag:false, why:"The price is still 25 per bike, as in the facts."},
             ", ",
-            {t:"from March 1 to April 30", flag:true, why:"The end date changed from March 31. Nobody asked for this."},
+            {t:"from March 1 to April 30", flag:true, why:"The offer should end on March 31. The tool changed the date, and nobody asked for that."},
             ". ",
-            {t:"Book online or by phone", flag:true, why:"“Online” is new. The shop takes bookings by phone."},
+            {t:"Book online or by phone", flag:true, why:"The shop takes bookings only by phone. The tool added “online.”"},
             ". ",
-            {t:"We’re closed on Mondays", flag:false, why:"This matches."},
+            {t:"We’re closed on Mondays", flag:false, why:"The facts also say that the shop is closed on Mondays."},
             "."
           ]
         },
@@ -1630,14 +1630,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each situation to the best next move.",
           pairs:[
-            ["The draft is right and clear", "Accept it", "More rounds bring new risks and no benefit."],
-            ["One good paragraph is in the wrong place", "Steer: say where to move it", "The problem is easy to name, and the rest can stay."],
+            ["The draft is right and clear", "Accept it", "If the draft is already good, another round brings new risks and no benefit."],
+            ["One good paragraph is in the wrong place", "Steer: say where to move it", "You can easily say what’s wrong, and the rest of the draft can stay."],
             [
               "You have corrected the same thing twice, and it keeps coming back",
               "Start again with one full request",
-              "The chat is holding on to an early guess."
+              "The chat is holding on to an early guess, so a third correction probably won’t help."
             ],
-            ["A name is missing one letter", "Fix it by hand", "It’s faster and can’t change anything else."]
+            ["A name is missing one letter", "Fix it by hand", "You can add one letter faster than you can ask for it, and nothing else will change."]
           ]
         },
         {
@@ -1854,7 +1854,7 @@ ICA.addUnit({
               t:"AI tools make every person less creative in every kind of task.",
               why:"In the story study, readers rated the stories with AI ideas a little higher."
             },
-            {t:"One person’s idea may improve while the group’s ideas become more alike.", ok:true, why:"Right. Both effects can be true at the same time."},
+            {t:"One person’s idea may improve while the group’s ideas become more alike.", ok:true, why:"Each study found one of these effects, and both can be true at the same time."},
             {t:"Groups with AI tools have more varied ideas than groups without them.", why:"The toy study found the opposite in most comparisons."},
             {t:"People who use AI tools copy each other’s work on purpose.", why:"The nine people worked separately and didn’t know about each other."}
           ]
@@ -1866,11 +1866,11 @@ ICA.addUnit({
           q:"Does this question invite a yes, or does it help you think?",
           buckets:["Invites a yes", "Helps you think"],
           items:[
-            {t:"“I’m sure we should move the event. Do you agree?”", b:0, why:"It gives your opinion and asks for support."},
-            {t:"“What would have to be true for this plan to work?”", b:1, why:"It makes you look at the conditions behind the plan."},
-            {t:"“Which cost have I forgotten?”", b:1, why:"It asks for a gap that you can check."},
-            {t:"“Isn’t this a great name for our club?”", b:0, why:"The question already contains the answer."},
-            {t:"“What would a person who dislikes this plan say first?”", b:1, why:"It asks for the case against."}
+            {t:"“I’m sure we should move the event. Do you agree?”", b:0, why:"You’ve already given your opinion, and now you’re asking for support."},
+            {t:"“What would have to be true for this plan to work?”", b:1, why:"To answer this, you have to look at the conditions behind the plan."},
+            {t:"“Which cost have I forgotten?”", b:1, why:"You’re asking what’s missing, and you can check the answer."},
+            {t:"“Isn’t this a great name for our club?”", b:0, why:"The words “isn’t this a great name” already contain the answer you want."},
+            {t:"“What would a person who dislikes this plan say first?”", b:1, why:"This question makes you look at the plan as a critic would."}
           ]
         },
         {
@@ -1880,24 +1880,24 @@ ICA.addUnit({
           q:"A librarian asked a tool what might be missing in a plan for a reading club. Tap the parts that should **not** stay in the plan without a check.",
           ask:"shouldn’t be used as it is",
           parts:[
-            {t:"Have you asked people which day suits them?", flag:false, why:"This is a useful question, and it makes no claim."},
+            {t:"Have you asked people which day suits them?", flag:false, why:"This is a useful question, and it doesn’t claim anything."},
             " ",
             {
               t:"Research shows that 83% of reading clubs fail in their first year.",
               flag:true,
-              why:"There is no source. A number like this can frighten or impress without any evidence."
+              why:"The tool gives no source for the 83%. A number like this can frighten or impress people without any evidence."
             },
             " ",
             {
               t:"Some people may not have money for a new book each month.",
               flag:false,
-              why:"It’s a possible problem that the librarian can easily think about and check."
+              why:"The librarian can easily think about this possible problem and check it."
             },
             " ",
             {
               t:"Your library’s Tuesday group had the same problem last year.",
               flag:true,
-              why:"The tool has no way to know this unless someone told it. The librarian should ask the group."
+              why:"The tool can’t know this unless someone told it. The librarian should ask the group."
             },
             " ",
             {t:"What will you do if only three people come?", flag:false, why:"This is a good question about how the plan could fail."}
@@ -1909,11 +1909,11 @@ ICA.addUnit({
           type:"order",
           q:"You must decide whether your school will offer Saturday classes. Put the steps in the order from this lesson.",
           items:[
-            {t:"Write down your own reasons, ideas and doubts", why:"Your own list comes first, before a fluent answer can replace it."},
-            {t:"Ask a tool which questions and causes are missing", why:"This adds to your list."},
+            {t:"Write down your own reasons, ideas and doubts", why:"Make your own list first. A fluent answer from a tool could easily replace what you think."},
+            {t:"Ask a tool which questions and causes are missing", why:"Now the tool can add to the list you already have."},
             {t:"Ask a tool for the strongest case against your favorite idea", why:"You need a favorite idea before you can test it."},
-            {t:"Talk to two teachers and two parents", why:"They know things that no tool has."},
-            {t:"Decide, and write down the reason", why:"The decision is yours, and the reason helps you later."}
+            {t:"Talk to two teachers and two parents", why:"Teachers and parents know things that no tool has."},
+            {t:"Decide, and write down the reason", why:"You make the decision yourself, and it’ll help you later to know why."}
           ]
         },
         {
@@ -1922,10 +1922,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each request to what it gives you.",
           pairs:[
-            ["“Imagine this failed. Why?”", "Risks, before they happen", "This is a premortem."],
-            ["“What should I find out before I decide?”", "Missing information", "It turns doubts into questions."],
-            ["“What is the best argument for the other choice?”", "The case against your favorite", "It tests your first idea."],
-            ["“Give an early sign for each risk.”", "Something to watch", "A sign helps you act in time."]
+            ["“Imagine this failed. Why?”", "Risks, before they happen", "You imagine the failure before it happens and look for the causes. This method is called a premortem."],
+            ["“What should I find out before I decide?”", "Missing information", "Your doubts become questions that you can go and answer."],
+            ["“What is the best argument for the other choice?”", "The case against your favorite", "You see whether your first idea still looks good next to a strong argument against it."],
+            ["“Give an early sign for each risk.”", "Something to watch", "If you know the early signs, you can act in time."]
           ]
         },
         {
@@ -1991,13 +1991,13 @@ ICA.addUnit({
       level:1,
       q:"What does an AI tool usually do when a request leaves out an important fact?",
       options:[
-        {t:"It leaves a clear blank in the text for you.", why:"It may do this if you ask, but usually the text looks complete."},
+        {t:"It leaves a clear blank in the text for you.", why:"A tool may do this if you ask for it, but usually the text looks complete."},
         {t:"It stops and refuses to write until you add it.", why:"Tools sometimes ask questions, but very often they write anyway."},
-        {t:"It looks the fact up in your private records or on your phone.", why:"It has only what you give it or connect it to."},
+        {t:"It looks the fact up in your private records or on your phone.", why:"The tool has only what you give it or connect it to."},
         {
           t:"It fills the gap with something typical, without telling you.",
           ok:true,
-          why:"Right. The guess looks like the rest of the text, so you have to look for it."
+          why:"The guess looks like the rest of the text, so you have to look for it."
         }
       ]
     },
@@ -2007,10 +2007,10 @@ ICA.addUnit({
       level:1,
       q:"Which question helps you find the **goal** of a message?",
       options:[
-        {t:"How many words can the message have in total?", why:"That is a limit."},
-        {t:"What should the reader know or do afterward?", ok:true, why:"Right. A goal is a result for the reader."},
-        {t:"Which facts about this case are not public?", why:"That helps with context, not with the goal."},
-        {t:"What is the general subject of the message?", why:"A subject is a topic. Many different goals fit one topic."}
+        {t:"How many words can the message have in total?", why:"The number of words is a limit. It doesn’t tell you what the message is for."},
+        {t:"What should the reader know or do afterward?", ok:true, why:"A goal is a result for the reader, so ask what they should know or do."},
+        {t:"Which facts about this case are not public?", why:"The answer to this would be part of the context. You still wouldn’t know the goal."},
+        {t:"What is the general subject of the message?", why:"The subject is only the topic, and many different goals fit one topic."}
       ]
     },
     {
@@ -2019,10 +2019,10 @@ ICA.addUnit({
       level:2,
       q:"You type: “Write a sign about the air pump.” The pump outside your shop is broken until Tuesday. What is the most useful thing to add?",
       options:[
-        {t:"It’s broken until Tuesday; use the one inside.", ok:true, why:"Right. These are the facts the reader needs, and the tool can’t know them."},
-        {t:"You are the best sign writer in the whole world.", why:"A role gives no facts, so the sign would still be a guess."},
+        {t:"It’s broken until Tuesday; use the one inside.", ok:true, why:"People with a flat tire need these two facts, and the tool can’t know them."},
+        {t:"You are the best sign writer in the whole world.", why:"The tool still wouldn’t have any facts about the pump, so the sign would be a guess."},
         {t:"Make the sign really good and very professional.", why:"“Good” doesn’t say what the sign is for."},
-        {t:"The pump is blue and was bought four years ago.", why:"It’s true context, but it wouldn’t change the sign."}
+        {t:"The pump is blue and was bought four years ago.", why:"Both facts are true, but they wouldn’t change what the sign says."}
       ]
     },
     {
@@ -2031,9 +2031,9 @@ ICA.addUnit({
       level:2,
       q:"Which instruction gives a tool the clearest direction?",
       options:[
-        {t:"Don’t make it sound strange or too stiff.", why:"It says what to avoid, but not what to do instead."},
+        {t:"Don’t make it sound strange or too stiff.", why:"The tool learns what to avoid, but not what to do instead."},
         {t:"Write it in the normal way, as people do.", why:"“Normal” means different things to different readers."},
-        {t:"Use short sentences and words from everyday life.", ok:true, why:"Right. It says what to do."},
+        {t:"Use short sentences and words from everyday life.", ok:true, why:"The tool can follow this directly, because it says what to do."},
         {t:"Try not to sound like most of the messages of this type.", why:"The tool still has to guess what you prefer."}
       ]
     },
@@ -2043,10 +2043,10 @@ ICA.addUnit({
       level:3,
       q:"An organizer asks for a message to volunteers and writes: “We might need extra drivers on Saturday.” The draft says: “We need extra drivers on Saturday.” What should the organizer do first?",
       options:[
-        {t:"Send it, because the draft is clearer than the request.", why:"It’s shorter, but it says something that isn’t certain."},
-        {t:"Put “might” back, because a possibility became a fact.", ok:true, why:"Right. Without it, drivers may keep the day free for nothing."},
-        {t:"Start again with a much longer list of details.", why:"The request had the fact. One word needs correcting."},
-        {t:"Ask the tool to sound more confident throughout.", why:"More confidence would make the same problem worse."}
+        {t:"Send it, because the draft is clearer than the request.", why:"The draft is shorter, but it says something that isn’t certain."},
+        {t:"Put “might” back, because a possibility became a fact.", ok:true, why:"The organizer isn’t sure yet. Without “might,” drivers may keep the day free for nothing."},
+        {t:"Start again with a much longer list of details.", why:"The request already had this fact. Only one word in the draft needs correcting."},
+        {t:"Ask the tool to sound more confident throughout.", why:"The draft already sounds too certain, so more confidence would make the problem worse."}
       ]
     },
     {
@@ -2055,10 +2055,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic’s request gives a goal, readers and limits, but no facts about the new opening hours. The draft looks excellent. What is the best conclusion?",
       options:[
-        {t:"The hours are right, because the rest is so good.", why:"Good writing says nothing about whether a detail is true."},
-        {t:"The draft is useless, and none of it can be kept.", why:"The structure and tone may be fine. The hours need replacing."},
-        {t:"The goal was unclear, so that must change first.", why:"The goal was given. The missing part is the context."},
-        {t:"The hours in it are guesses until someone checks them.", ok:true, why:"Right. The request never gave them, so they came from typical patterns."}
+        {t:"The hours are right, because the rest is so good.", why:"A text can be very well written and still have a wrong detail in it."},
+        {t:"The draft is useless, and none of it can be kept.", why:"The structure and tone may be fine. Only the hours need replacing."},
+        {t:"The goal was unclear, so that must change first.", why:"The request did give a goal. The new opening hours are missing, and they’re part of the context."},
+        {t:"The hours in it are guesses until someone checks them.", ok:true, why:"The request never gave the hours, so the tool wrote typical ones."}
       ]
     },
     {
@@ -2067,10 +2067,10 @@ ICA.addUnit({
       level:1,
       q:"What are small examples in a request best at showing?",
       options:[
-        {t:"Which facts in the world are true", why:"Examples are weak at this. Facts need checking against a source."},
-        {t:"How private your information is", why:"The tool can’t judge that from a sample."},
-        {t:"Why your organization has a rule", why:"A reason has to be explained in words."},
-        {t:"The format and style you want", ok:true, why:"Right. A sample shows layout, length and tone quickly."}
+        {t:"Which facts in the world are true", why:"Examples aren’t good at showing facts. You need to check facts against a source."},
+        {t:"How private your information is", why:"The tool can’t judge from a sample how private something is."},
+        {t:"Why your organization has a rule", why:"An example can’t show a reason. You have to explain it in words."},
+        {t:"The format and style you want", ok:true, why:"The tool can quickly see the layout, the length and the tone in a sample."}
       ]
     },
     {
@@ -2079,10 +2079,10 @@ ICA.addUnit({
       level:1,
       q:"Why should you put blanks such as [price] and [day] in an example?",
       options:[
-        {t:"So that the tool looks up the missing facts for you", why:"Blanks don’t make a tool search. You supply the facts."},
-        {t:"So that old facts can’t slip into the new text by mistake", ok:true, why:"Right. The shape stays, but there is no old fact to copy."},
-        {t:"So that the example becomes long enough to be useful", why:"Length isn’t the aim. One short line can be enough."},
-        {t:"So that readers can fill in the blanks by themselves later on", why:"The blanks are for you and the tool. The final text has real facts."}
+        {t:"So that the tool looks up the missing facts for you", why:"A blank doesn’t make a tool search for anything. You give it the facts yourself."},
+        {t:"So that old facts can’t slip into the new text by mistake", ok:true, why:"The tool still sees the shape of the text, but there’s no old fact to copy."},
+        {t:"So that the example becomes long enough to be useful", why:"An example doesn’t have to be long. One short line can be enough."},
+        {t:"So that readers can fill in the blanks by themselves later on", why:"The blanks are there for you and the tool. Readers get a final text with real facts."}
       ]
     },
     {
@@ -2091,10 +2091,10 @@ ICA.addUnit({
       level:2,
       q:"A library’s request has three examples, and all of them describe free events. A group’s message says that its concert costs 8. What might go wrong?",
       options:[
-        {t:"The new line may say that the concert is free.", ok:true, why:"Right. The examples share that feature, so it can be copied."},
-        {t:"The concert may be put on two lines.", why:"Nothing in the examples suggests two lines."},
-        {t:"The tool may refuse to list a concert that costs money.", why:"A new kind of case usually gets an answer, sometimes a wrong one."},
-        {t:"The date may be left out of the new line.", why:"The examples all have dates, so the pattern supports including one."}
+        {t:"The new line may say that the concert is free.", ok:true, why:"All three examples describe free events, so the tool may copy “free” into the new line too."},
+        {t:"The concert may be put on two lines.", why:"The examples don’t suggest that a concert should go on two lines."},
+        {t:"The tool may refuse to list a concert that costs money.", why:"When a tool meets a new kind of case, it usually writes an answer anyway, and sometimes that answer is wrong."},
+        {t:"The date may be left out of the new line.", why:"All the examples have dates, so the new line will probably have one too."}
       ]
     },
     {
@@ -2103,10 +2103,10 @@ ICA.addUnit({
       level:2,
       q:"A clinic needs one short, polite sentence for its door: “Closed for training, back at 13:00.” What is the simplest good approach?",
       options:[
-        {t:"Collect five door signs and use them as examples.", why:"That is a lot of work for one sentence."},
-        {t:"Give one long example from last year’s holiday sign.", why:"Its old dates and reasons could be copied."},
-        {t:"Describe it: one polite sentence with the two facts.", ok:true, why:"Right. It’s one text, once, and the rule is easy to say."},
-        {t:"Ask for a sign and let the tool choose the reason.", why:"The reason and the time are facts that only the clinic has."}
+        {t:"Collect five door signs and use them as examples.", why:"Collecting five signs is a lot of work for one sentence."},
+        {t:"Give one long example from last year’s holiday sign.", why:"The tool could copy the old dates and reasons from the holiday sign."},
+        {t:"Describe it: one polite sentence with the two facts.", ok:true, why:"The clinic needs this text only once, and it’s easy to say what should be in it."},
+        {t:"Ask for a sign and let the tool choose the reason.", why:"Only the clinic knows why it’s closed and when it’ll be back."}
       ]
     },
     {
@@ -2115,10 +2115,10 @@ ICA.addUnit({
       level:3,
       q:"A shop gives three examples of replies to complaints. In all three, the shop offers money back. A new complaint is about a wrong opening time on the website. What should the owner check most carefully?",
       options:[
-        {t:"Whether the reply has the same length as before", why:"Length is easy to fix and costs nothing."},
-        {t:"Whether the reply offers money back when nobody needs it", ok:true, why:"Right. The examples may have taught “complaint = refund”."},
-        {t:"Whether the reply uses the customer’s language", why:"That is always useful, but the examples create a bigger risk here."},
-        {t:"Whether the reply mentions the three customers from before", why:"Possible, but the shared pattern is the refund, not the names."}
+        {t:"Whether the reply has the same length as before", why:"You can see and fix the length easily, and a mistake there costs nothing."},
+        {t:"Whether the reply offers money back when nobody needs it", ok:true, why:"All three examples offer money back, so the tool may have learned “complaint = refund.”"},
+        {t:"Whether the reply uses the customer’s language", why:"The language is always worth checking, but these examples create a bigger risk."},
+        {t:"Whether the reply mentions the three customers from before", why:"The old names could appear, but the three examples share the refund and not the names."}
       ]
     },
     {
@@ -2127,13 +2127,13 @@ ICA.addUnit({
       level:3,
       q:"A tool returns 40 lines in exactly the format you showed. You decide that the content must be right too. What is the problem with this?",
       options:[
-        {t:"Forty lines is too many for any tool to format.", why:"The format came out well. The number of lines isn’t the issue."},
-        {t:"Examples should never be used when there are more than ten lines.", why:"There is no such rule. Repeated formats are a good use for examples."},
-        {t:"A perfect format shows that the examples were copied.", why:"Copying the format was the aim. The open question is the facts."},
+        {t:"Forty lines is too many for any tool to format.", why:"The tool formatted all 40 lines well, so the number of lines isn’t the problem."},
+        {t:"Examples should never be used when there are more than ten lines.", why:"There’s no such rule. Examples are useful when you need the same format many times."},
+        {t:"A perfect format shows that the examples were copied.", why:"You wanted the tool to copy the format. You still don’t know if the facts are right."},
         {
           t:"Format and content need separate checks, because one can be wrong.",
           ok:true,
-          why:"Right. A tool can copy a layout perfectly and still have a fact wrong."
+          why:"A tool can copy a layout perfectly and still get a fact wrong."
         }
       ]
     },
@@ -2143,10 +2143,10 @@ ICA.addUnit({
       level:1,
       q:"What two things should every step have?",
       options:[
-        {t:"One job and one check", ok:true, why:"Right. You know what the step is for and how to see whether it worked."},
-        {t:"One tool and one price", why:"Steps can use the same tool, or no tool."},
-        {t:"One page and one title", why:"A step can be one line. Its length doesn’t matter."},
-        {t:"One writer and one reader", why:"Sometimes the same person does both. The check is what counts."}
+        {t:"One job and one check", ok:true, why:"With one job and one check, you know what the step is for and whether it worked."},
+        {t:"One tool and one price", why:"Several steps can use the same tool, and some steps need no tool."},
+        {t:"One page and one title", why:"The length of a step doesn’t matter. It can be just one line."},
+        {t:"One writer and one reader", why:"Sometimes the same person writes and reads. Each step needs a way to see if it worked."}
       ]
     },
     {
@@ -2155,10 +2155,10 @@ ICA.addUnit({
       level:1,
       q:"Which task is easiest to do in one request?",
       options:[
-        {t:"A budget made from thirty receipts", why:"It mixes finding facts and calculating, so it needs checks between."},
-        {t:"A report that combines four surveys", why:"It has sorting, counting and writing in it."},
-        {t:"A travel plan for a group of fifteen people", why:"There are many facts that depend on each other."},
-        {t:"A shorter title for the poster of an event", ok:true, why:"Right. You can judge the result in one look."}
+        {t:"A budget made from thirty receipts", why:"Someone has to find the facts and then calculate, so you’d want to check in between."},
+        {t:"A report that combines four surveys", why:"For this report you have to sort, count and write, and each part needs a check."},
+        {t:"A travel plan for a group of fifteen people", why:"A plan for fifteen people has many facts that depend on each other."},
+        {t:"A shorter title for the poster of an event", ok:true, why:"It’s only one title, so you can judge the result in one look."}
       ]
     },
     {
@@ -2167,10 +2167,10 @@ ICA.addUnit({
       level:2,
       q:"You ask for a table of 30 parts and prices from a supplier’s list. Next, you want a quote made from the table. What should you do between the two steps?",
       options:[
-        {t:"Ask the tool whether the table is correct", why:"It may simply agree. The list is the real check."},
-        {t:"Compare the table with the supplier’s list", ok:true, why:"Right. A wrong price here would go into every quote."},
+        {t:"Ask the tool whether the table is correct", why:"The tool may just say yes. You need to compare the table with the supplier’s list."},
+        {t:"Compare the table with the supplier’s list", ok:true, why:"If a price is wrong in the table, it’ll be wrong in every quote you make from it."},
         {t:"Write the quote first and check the total later", why:"A wrong price would then be hidden inside the total."},
-        {t:"Make the table look good for the customer", why:"The customer won’t see it, and looks don’t show errors."}
+        {t:"Make the table look good for the customer", why:"The customer won’t see this table, and a nice design doesn’t show you any errors."}
       ]
     },
     {
@@ -2179,10 +2179,10 @@ ICA.addUnit({
       level:2,
       q:"A clinic worker’s task has these jobs: find the facts in three leaflets, choose what patients need, and write a page. Where is a good place to cut?",
       options:[
-        {t:"After the facts and after the choice, because each can be checked there", ok:true, why:"Right. The kind of work changes at both points."},
-        {t:"Only after the page is written, so that the work is not interrupted", why:"Then a wrong fact would already be inside the page."},
-        {t:"After every sentence of the page, so that nothing can go wrong", why:"That is far too many steps, and the facts would still be unchecked."},
-        {t:"Nowhere, because all three jobs are about the same leaflets", why:"The subject is the same, but the kinds of work are different."}
+        {t:"After the facts and after the choice, because each can be checked there", ok:true, why:"The kind of work changes at both points, from finding to choosing and then to writing."},
+        {t:"Only after the page is written, so that the work is not interrupted", why:"By then, a wrong fact would already be inside the page."},
+        {t:"After every sentence of the page, so that nothing can go wrong", why:"You’d have far too many steps, and still nobody would have checked the facts."},
+        {t:"Nowhere, because all three jobs are about the same leaflets", why:"The leaflets have the same subject, but finding, choosing and writing are different kinds of work."}
       ]
     },
     {
@@ -2191,14 +2191,14 @@ ICA.addUnit({
       level:3,
       q:"A plan made by a tool has six good lines and one invented line. You think, “I’ll fix it when the full text is ready.” Why is this risky?",
       options:[
-        {t:"The tool will not write a text if the plan has an error", why:"It will write one, and that is the problem."},
-        {t:"A plan with one mistake must be thrown away completely", why:"You can change the one line and keep the rest."},
+        {t:"The tool will not write a text if the plan has an error", why:"The tool will write a text anyway, and the error will be in it."},
+        {t:"A plan with one mistake must be thrown away completely", why:"You can change the one invented line and keep the other six."},
         {
           t:"Later steps build on the line and make it harder to see",
           ok:true,
-          why:"Right. In the plan it’s one line. In the text it may be in several places."
+          why:"The plan has the error in one line. In the full text, it may be in several places."
         },
-        {t:"The full text will always repeat the line word for word", why:"It may use different words, which makes the error harder to find."}
+        {t:"The full text will always repeat the line word for word", why:"The text may say it in different words, and then the error is harder to find."}
       ]
     },
     {
@@ -2208,9 +2208,9 @@ ICA.addUnit({
       q:"A tool puts a food bank’s monthly numbers in a table. The organizer checks it, adds up the parcels with a calculator, and decides not to add up the monthly volunteers. What does this show?",
       options:[
         {t:"Chatbots can never be used when a report has numbers in it", why:"The tool copied the numbers into a table, and the organizer checked them."},
-        {t:"Some steps need a calculator or local knowledge, not a chatbot", ok:true, why:"Right. The organizer knew that the volunteers were mostly the same people each month."},
+        {t:"Some steps need a calculator or local knowledge, not a chatbot", ok:true, why:"The organizer knew that the volunteers were mostly the same people each month, so adding them up would make no sense."},
         {t:"Every step should be done by a person, and tools only cause errors", why:"The tool helped with the table, and a check showed that it was right."},
-        {t:"Totals are not important in a report to people who give money", why:"They often ask for totals. That’s why the sum needs a calculator."}
+        {t:"Totals are not important in a report to people who give money", why:"People who give money often ask for totals, so it’s worth using a calculator for the sum."}
       ]
     },
     {
@@ -2219,10 +2219,10 @@ ICA.addUnit({
       level:1,
       q:"What does “grounding” an AI answer mean?",
       options:[
-        {t:"Basing it on a text or data that you or the tool provides", ok:true, why:"Right. The answer can then be compared with that text."},
-        {t:"Making it shorter, so that it has only the main points", why:"That is summarizing."},
-        {t:"Asking the same question again until the answer is stable", why:"Repeating a question adds no source."},
-        {t:"Teaching the model new facts that it will always remember", why:"The material is used for this answer. It isn’t permanent training."}
+        {t:"Basing it on a text or data that you or the tool provides", ok:true, why:"You can then compare the answer with the text or data it’s based on."},
+        {t:"Making it shorter, so that it has only the main points", why:"Making a text shorter is called summarizing."},
+        {t:"Asking the same question again until the answer is stable", why:"You can ask the same question many times, but that doesn’t give the tool a source."},
+        {t:"Teaching the model new facts that it will always remember", why:"The tool uses the material for this answer. It isn’t permanent training."}
       ]
     },
     {
@@ -2231,10 +2231,10 @@ ICA.addUnit({
       level:1,
       q:"Why is it useful to ask for “Not in the text” when a document has no answer?",
       options:[
-        {t:"It makes sure that every other answer is correct", why:"The other answers still need to be compared with the text."},
-        {t:"It helps the tool search the web for the missing answer", why:"The phrase asks it to stay within the text."},
-        {t:"It shows readers that the document is a bad one", why:"A missing answer is normal. No document covers everything."},
-        {t:"It gives the tool something to write instead of a guess", ok:true, why:"Right. You also learn which questions a person must answer."}
+        {t:"It makes sure that every other answer is correct", why:"You still need to compare the other answers with the text."},
+        {t:"It helps the tool search the web for the missing answer", why:"With this phrase, you ask the tool to stay within the text."},
+        {t:"It shows readers that the document is a bad one", why:"No document covers everything, so a missing answer is normal."},
+        {t:"It gives the tool something to write instead of a guess", ok:true, why:"You also find out which questions a person has to answer."}
       ]
     },
     {
@@ -2243,10 +2243,10 @@ ICA.addUnit({
       level:2,
       q:"Your school’s folder has “Fees 2025” and “Fees 2027”. You want a tool to answer parents’ questions about fees. What should you do first?",
       options:[
-        {t:"Give it both files, so that it has more information", why:"More isn’t better when one file is out of date."},
-        {t:"Give the tool only the 2027 file", ok:true, why:"Right. With both files there, old and new prices can be mixed."},
-        {t:"Give it neither, and ask for typical school fees", why:"Typical fees are not your school’s fees."},
-        {t:"Give it both, and ask it to be very careful", why:"“Be careful” doesn’t say which file is right."}
+        {t:"Give it both files, so that it has more information", why:"More information doesn’t help when one of the files is out of date."},
+        {t:"Give the tool only the 2027 file", ok:true, why:"If the tool had both files, it could mix old and new prices."},
+        {t:"Give it neither, and ask for typical school fees", why:"Parents want to know what your school costs, and typical fees may be different."},
+        {t:"Give it both, and ask it to be very careful", why:"“Be careful” doesn’t tell the tool which file is right."}
       ]
     },
     {
@@ -2255,10 +2255,10 @@ ICA.addUnit({
       level:2,
       q:"An answer about a gym’s rules comes with a quoted sentence. What should you check first?",
       options:[
-        {t:"That the sentence is really in the rules", ok:true, why:"Right. Then check that it supports the answer."},
-        {t:"That the sentence has good grammar", why:"A false quote can have perfect grammar."},
-        {t:"That the answer is longer than the quote", why:"Length says nothing about support."},
-        {t:"That the tool is sure about the quote", why:"A tool’s confident words aren’t evidence."}
+        {t:"That the sentence is really in the rules", ok:true, why:"First make sure that the quote is real. Then check that it supports the answer."},
+        {t:"That the sentence has good grammar", why:"An invented quote can have perfect grammar."},
+        {t:"That the answer is longer than the quote", why:"The length doesn’t tell you whether the quote supports the answer."},
+        {t:"That the tool is sure about the quote", why:"A tool can sound sure and still be wrong."}
       ]
     },
     {
@@ -2267,10 +2267,10 @@ ICA.addUnit({
       level:3,
       q:"Rules: “Dogs are allowed on the terrace, except on market days.” AI answer: “Yes, dogs are welcome on the terrace.” What happened?",
       options:[
-        {t:"The tool used an old version of the rules", why:"The answer comes from this text. Nothing suggests another version."},
-        {t:"The tool found nothing and invented the answer", why:"Most of the answer is in the text. The problem is what’s missing."},
-        {t:"The right part was used, but a condition was lost", ok:true, why:"Right. “Except on market days” is missing, so some visitors will be misled."},
-        {t:"Nothing: the answer gives the main point correctly", why:"On a market day, the answer is wrong for the visitor."}
+        {t:"The tool used an old version of the rules", why:"The answer comes from this text, and nothing suggests that there’s another version."},
+        {t:"The tool found nothing and invented the answer", why:"Most of the answer is in the text. Look for what’s missing."},
+        {t:"The right part was used, but a condition was lost", ok:true, why:"The answer leaves out “except on market days,” so some visitors will be misled."},
+        {t:"Nothing: the answer gives the main point correctly", why:"A visitor who comes on a market day would get the wrong answer."}
       ]
     },
     {
@@ -2279,10 +2279,10 @@ ICA.addUnit({
       level:3,
       q:"The study of legal research tools found errors even though the tools searched real documents. What is the best lesson for an ordinary office?",
       options:[
-        {t:"Searching documents is useless, so an ordinary chatbot is just as good", why:"The document tools did better than the general chatbot."},
-        {t:"Searching real documents reduces errors, and people still need to open the source", ok:true, why:"Right. Both parts are true, and both matter."},
+        {t:"Searching documents is useless, so an ordinary chatbot is just as good", why:"The tools that searched documents did better than the general chatbot."},
+        {t:"Searching real documents reduces errors, and people still need to open the source", ok:true, why:"Searching did reduce the errors, but some were left, so people still have to look at the source."},
         {t:"Only lawyers need to worry about this, because laws are difficult", why:"Any document can be old, misread or shortened too much."},
-        {t:"Tools with documents are safe if the company is well known", why:"The study tested tools from well-known companies."}
+        {t:"Tools with documents are safe if the company is well known", why:"The study tested tools from well-known companies, and they made errors too."}
       ]
     },
     {
@@ -2291,10 +2291,10 @@ ICA.addUnit({
       level:1,
       q:"What should you do before you ask a tool to change its draft?",
       options:[
-        {t:"Ask for three more drafts and compare the titles", why:"More guesses don’t tell you what is wrong."},
-        {t:"Tell the tool that the draft was disappointing", why:"It gives no direction for the next draft."},
-        {t:"Judge the draft yourself, and name the biggest problem", ok:true, why:"Right. Otherwise the tool has to guess what you didn’t like."},
-        {t:"Correct the punctuation and spelling in every sentence first", why:"Wording and punctuation come last."}
+        {t:"Ask for three more drafts and compare the titles", why:"You’d get three more guesses, and you still wouldn’t know what’s wrong with the first draft."},
+        {t:"Tell the tool that the draft was disappointing", why:"If you say only that you’re disappointed, the tool doesn’t know what to change."},
+        {t:"Judge the draft yourself, and name the biggest problem", ok:true, why:"If you don’t name the problem, the tool has to guess what you didn’t like."},
+        {t:"Correct the punctuation and spelling in every sentence first", why:"Leave wording and punctuation for the end."}
       ]
     },
     {
@@ -2303,10 +2303,10 @@ ICA.addUnit({
       level:1,
       q:"Which problem should you deal with first in a draft?",
       options:[
-        {t:"A wrong date", ok:true, why:"Right. Facts come before structure and style."},
-        {t:"A dull title", why:"Titles are part of the wording. They can wait."},
-        {t:"A repeated word", why:"It’s a small wording problem."},
-        {t:"A long last line", why:"Length matters, but only after the facts are right."}
+        {t:"A wrong date", ok:true, why:"A wrong date is a wrong fact, and facts come before structure and style."},
+        {t:"A dull title", why:"A title is part of the wording, so it can wait."},
+        {t:"A repeated word", why:"A repeated word is only a small wording problem."},
+        {t:"A long last line", why:"Length does matter, but look at it after the facts are right."}
       ]
     },
     {
@@ -2315,10 +2315,10 @@ ICA.addUnit({
       level:2,
       q:"You ask for one change in a leaflet. The new draft has the change. What should you do next?",
       options:[
-        {t:"Print it, because the change was made just as you asked", why:"The change is right, but the rest is not checked yet."},
-        {t:"Ask the tool to promise that nothing else changed", why:"A promise from the tool isn’t evidence."},
-        {t:"Ask for the same change again to make it stronger", why:"The change is done. Another round adds risk."},
-        {t:"Compare the whole draft with your facts once more", ok:true, why:"Right. Other details may have changed in the rewriting."}
+        {t:"Print it, because the change was made just as you asked", why:"The change is right, but you haven’t checked the rest yet."},
+        {t:"Ask the tool to promise that nothing else changed", why:"The tool can promise this and still be wrong."},
+        {t:"Ask for the same change again to make it stronger", why:"You already have the change you wanted. Another round only adds risk."},
+        {t:"Compare the whole draft with your facts once more", ok:true, why:"The tool may have changed other details when it rewrote the text."}
       ]
     },
     {
@@ -2327,10 +2327,10 @@ ICA.addUnit({
       level:2,
       q:"Which feedback is most likely to improve a draft?",
       options:[
-        {t:"“This is not what I had in mind, so please do it again.”", why:"It says that there is a problem, but not which one."},
-        {t:"“Put the price in line 1 and cut the history of the shop.”", ok:true, why:"Right. It names two changes that anyone could check."},
-        {t:"“Use your best skills and write it like a real expert.”", why:"It gives no information about the text you need."},
-        {t:"“Make it shorter, longer in some parts, and more natural.”", why:"The changes conflict, and “some parts” is unclear."}
+        {t:"“This is not what I had in mind, so please do it again.”", why:"The tool learns that there’s a problem, but not which one."},
+        {t:"“Put the price in line 1 and cut the history of the shop.”", ok:true, why:"This feedback names two changes, and anyone could check whether they were made."},
+        {t:"“Use your best skills and write it like a real expert.”", why:"The tool still knows nothing more about the text you need."},
+        {t:"“Make it shorter, longer in some parts, and more natural.”", why:"“Shorter” and “longer” conflict, and “some parts” is unclear."}
       ]
     },
     {
@@ -2339,10 +2339,10 @@ ICA.addUnit({
       level:3,
       q:"You have told a tool three times that your shop has no parking. The word “parking” returns in each draft. What is the best next move?",
       options:[
-        {t:"Open a new chat and give all the facts in one request", ok:true, why:"Right. The old chat keeps returning to an early guess."},
-        {t:"Say it a fourth time in capital letters", why:"It’s the same message in the same chat, and it has failed three times."},
+        {t:"Open a new chat and give all the facts in one request", ok:true, why:"The old chat keeps going back to an early guess. In a new one, the tool starts with the right facts."},
+        {t:"Say it a fourth time in capital letters", why:"You’d be sending the same message in the same chat, and it has already failed three times."},
         {t:"Accept the draft, because the rest of it is correct", why:"Customers would look for parking that isn’t there."},
-        {t:"Ask why it likes parking so much, and discuss it", why:"A tool has no likes. This adds more text to a chat that has lost its way."}
+        {t:"Ask why it likes parking so much, and discuss it", why:"A tool doesn’t like or dislike anything. You’d only add more text to a chat that has lost its way."}
       ]
     },
     {
@@ -2351,10 +2351,10 @@ ICA.addUnit({
       level:3,
       q:"After three rounds, a notice is right except for the time, which changed from 16:00 to 17:00 in the last round. The writer corrects it by hand and doesn’t ask for another round. Why is this a good decision?",
       options:[
-        {t:"A tool is not able to change numbers that are in a text", why:"It can change them. It had just done so by mistake."},
-        {t:"Three rounds is the official limit for a good conversation", why:"There is no such limit. The reason was the size of the fix."},
-        {t:"The fix was tiny, and a new round could change other details", ok:true, why:"Right. It’s time to stop when asking again costs more than doing it yourself."},
-        {t:"Changes by hand never need to be checked afterward", why:"People make typing mistakes too. The writer should still read it once."}
+        {t:"A tool is not able to change numbers that are in a text", why:"A tool can change numbers. It did so by mistake in the last round."},
+        {t:"Three rounds is the official limit for a good conversation", why:"There’s no such limit. The writer stopped because the fix was so small."},
+        {t:"The fix was tiny, and a new round could change other details", ok:true, why:"You can stop when it’s more trouble to ask again than to do it yourself."},
+        {t:"Changes by hand never need to be checked afterward", why:"People make typing mistakes too, so the writer should still read the notice once."}
       ]
     },
     {
@@ -2363,10 +2363,10 @@ ICA.addUnit({
       level:1,
       q:"What should you do before you ask a tool about a decision?",
       options:[
-        {t:"Look for a tool that always gives short answers", why:"Length isn’t the problem. The order is."},
-        {t:"Tell the tool which answer you are hoping for", why:"Then you will probably get that answer."},
-        {t:"Ask a second tool the same question and compare them", why:"Two tools may give similar typical ideas. Start with yours."},
-        {t:"Write down your own ideas and the facts you know", ok:true, why:"Right. A fluent answer can easily replace thoughts you haven’t written."}
+        {t:"Look for a tool that always gives short answers", why:"The length of the answer doesn’t matter here. Think about what you should do first."},
+        {t:"Tell the tool which answer you are hoping for", why:"If you say what you’re hoping for, you’ll probably get that answer."},
+        {t:"Ask a second tool the same question and compare them", why:"Two tools may give you similar, typical ideas. Start with your own."},
+        {t:"Write down your own ideas and the facts you know", ok:true, why:"If you haven’t written your thoughts down, a fluent answer can easily replace them."}
       ]
     },
     {
@@ -2375,10 +2375,10 @@ ICA.addUnit({
       level:1,
       q:"What do you do in a premortem?",
       options:[
-        {t:"Study a project after it ends, to see what went well", why:"That is a review afterward. A premortem happens before."},
-        {t:"Ask everyone to vote on a plan before they discuss it", why:"A vote shows support. It doesn’t look for risks."},
-        {t:"Imagine that a plan has failed, and look for the reasons", ok:true, why:"Right. It helps you see risks while you can still change the plan."},
-        {t:"Write a list of people who are responsible for mistakes", why:"The aim is to find causes and signs, not people to blame."}
+        {t:"Study a project after it ends, to see what went well", why:"You’d do a review like that afterward. A premortem happens before the project."},
+        {t:"Ask everyone to vote on a plan before they discuss it", why:"A vote shows how many people support the plan. It doesn’t look for risks."},
+        {t:"Imagine that a plan has failed, and look for the reasons", ok:true, why:"A premortem helps you see risks while you can still change the plan."},
+        {t:"Write a list of people who are responsible for mistakes", why:"In a premortem, you look for causes and early signs, and you don’t blame anyone."}
       ]
     },
     {
@@ -2387,10 +2387,10 @@ ICA.addUnit({
       level:2,
       q:"Which request is most likely to show you a real weakness in your idea of opening your shop on Sundays?",
       options:[
-        {t:"“What is the strongest reason not to open on Sundays?”", ok:true, why:"Right. It asks directly for the case against."},
-        {t:"“I want to open on Sundays. Can you say why it’s smart?”", why:"It asks for support, so support is what comes back."},
-        {t:"“Write a happy notice about our new Sunday hours.”", why:"This assumes that the decision has been made."},
-        {t:"“Sunday opening is a good idea for a shop, isn’t it?”", why:"The question invites a yes."}
+        {t:"“What is the strongest reason not to open on Sundays?”", ok:true, why:"You’re asking directly for the case against your idea."},
+        {t:"“I want to open on Sundays. Can you say why it’s smart?”", why:"You’re asking for support, so the tool will give you support."},
+        {t:"“Write a happy notice about our new Sunday hours.”", why:"If you ask for a notice, the tool will assume that you’ve already decided."},
+        {t:"“Sunday opening is a good idea for a shop, isn’t it?”", why:"“Isn’t it?” invites the tool to say yes."}
       ]
     },
     {
@@ -2399,10 +2399,10 @@ ICA.addUnit({
       level:2,
       q:"A tool’s list of risks includes: “Surveys show that 60% of customers dislike this.” There is no source. What should you do with this line?",
       options:[
-        {t:"Use it, because it supports the careful choice", why:"A helpful number still needs evidence."},
-        {t:"Change it to “about half”, to be safe", why:"That only makes an unsupported claim less exact."},
-        {t:"Ask the tool if it is sure, and use it if it says yes", why:"The tool may simply confirm its own mistake."},
-        {t:"Leave it out unless you can find the survey", ok:true, why:"Right. Without a source, it can’t support a decision."}
+        {t:"Use it, because it supports the careful choice", why:"The number may support your choice, but you still need evidence for it."},
+        {t:"Change it to “about half”, to be safe", why:"“About half” is less exact, but it still has no source."},
+        {t:"Ask the tool if it is sure, and use it if it says yes", why:"The tool may just confirm its own mistake."},
+        {t:"Leave it out unless you can find the survey", ok:true, why:"If you can’t find the survey, the number can’t support a decision."}
       ]
     },
     {
@@ -2411,14 +2411,14 @@ ICA.addUnit({
       level:3,
       q:"Eight members of a team each ask an AI tool for a slogan. Five bring almost the same one. What could the team do differently next time?",
       options:[
-        {t:"Choose the slogan that five people brought, because most of them agree", why:"They didn’t agree with each other. They had the same source."},
+        {t:"Choose the slogan that five people brought, because most of them agree", why:"The five people didn’t agree with each other. They all got their idea from the same source."},
         {
           t:"Write their own slogans first, then use a tool to improve or question them",
           ok:true,
-          why:"Right. This keeps the variety, and the tool still helps."
+          why:"Everyone starts with their own idea, so the team keeps its variety and the tool can still help."
         },
-        {t:"Ask the tool for eight slogans and give one to each member of the team", why:"There would be eight texts, but still only one source of ideas."},
-        {t:"Stop using slogans, because all of the good ones have been taken", why:"Five similar results don’t show that no other ideas exist."}
+        {t:"Ask the tool for eight slogans and give one to each member of the team", why:"The team would have eight slogans, but they’d all come from the same source."},
+        {t:"Stop using slogans, because all of the good ones have been taken", why:"Five people got similar results from a tool. That doesn’t mean there are no other ideas."}
       ]
     },
     {
@@ -2427,12 +2427,12 @@ ICA.addUnit({
       level:3,
       q:"Volunteers leave a food bank’s evening shift because the last bus now goes earlier. The organizer doesn’t know this. A tool gets the organizer’s own list and returns useful questions, but it can’t name the cause. Why not?",
       options:[
-        {t:"It is a local fact that the organizer hasn’t given and doesn’t know", ok:true, why:"Right. The former volunteers have it, so someone has to ask them."},
-        {t:"The organizer asked for questions, and tools are weak at questions", why:"The questions were useful. A good one can lead you to call people."},
-        {t:"The organizer’s list was too short for the tool to work with it", why:"A longer list still wouldn’t have included the bus."},
+        {t:"It is a local fact that the organizer hasn’t given and doesn’t know", ok:true, why:"The former volunteers know about the bus, so someone has to ask them."},
+        {t:"The organizer asked for questions, and tools are weak at questions", why:"The tool’s questions were useful. A good question can lead you to call people."},
+        {t:"The organizer’s list was too short for the tool to work with it", why:"The organizer doesn’t know about the bus, so a longer list wouldn’t have included it."},
         {
           t:"The tool hid the cause because it had been asked not to solve the problem",
-          why:"A tool doesn’t hide things. The fact is not in anything it has."
+          why:"A tool doesn’t hide things. It never got any information about the bus."
         }
       ]
     }

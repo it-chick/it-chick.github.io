@@ -34,10 +34,10 @@ ICA.addUnit({
    level:1,
    q:"A village radio station wants a web address that ends in its country’s code. Who looks after that ending?",
    options:[
-    {t:"The IETF, because it writes standards", why:"It writes rules for machines and doesn’t keep lists of names."},
-    {t:"The nearest internet exchange point", why:"Networks swap data there. Names aren’t sold there."},
-    {t:"The registry for that country’s code", ok:true, why:"Each country code has an organization that keeps its list."},
-    {t:"The company that owns the ocean cable", why:"A cable owner carries data and has no role in names."}
+    {t:"The IETF, because it writes standards", why:"The IETF writes rules for machines. It doesn’t keep lists of names."},
+    {t:"The nearest internet exchange point", why:"Networks swap data at an exchange point, but nobody sells names there."},
+    {t:"The registry for that country’s code", ok:true, why:"Every country code has an organization, called a registry, that keeps the list of names under it."},
+    {t:"The company that owns the ocean cable", why:"The owner of a cable carries data and has no role in giving out names."}
    ]
   },
   {
@@ -46,10 +46,10 @@ ICA.addUnit({
    level:1,
    q:"Two hospitals in one city use different internet companies, and pictures between them travel through another country. What could shorten the trip?",
    options:[
-    {t:"Both companies join a local exchange point", ok:true, why:"Then the data can stay in the city."},
-    {t:"Both hospitals choose the same web ending", why:"An ending doesn’t change the route."},
-    {t:"One hospital buys larger screens", why:"Screens don’t change the way of the data."},
-    {t:"The city orders a longer undersea cable", why:"The hospitals are on land in the same city."}
+    {t:"Both companies join a local exchange point", ok:true, why:"If both companies meet at a local exchange point, the pictures can stay in the city."},
+    {t:"Both hospitals choose the same web ending", why:"The ending of a web address doesn’t change the route of the data."},
+    {t:"One hospital buys larger screens", why:"A larger screen doesn’t change the route that the data takes."},
+    {t:"The city orders a longer undersea cable", why:"The two hospitals are on land in the same city, so an undersea cable wouldn’t help."}
    ]
   },
   {
@@ -58,10 +58,10 @@ ICA.addUnit({
    level:1,
    q:"In a province, the net works, but by order it is so slow that no picture opens. What is the right word?",
    options:[
-    {t:"Shutdown", why:"The net isn’t switched off completely."},
-    {t:"Removal", why:"No single post was taken down."},
-    {t:"Zero rating", why:"This is about data that isn’t counted."},
-    {t:"Throttling", ok:true, why:"The connection is made slow on purpose."}
+    {t:"Shutdown", why:"The net still works a little, so it hasn’t been switched off completely."},
+    {t:"Removal", why:"Removal means that one item, such as a post, is taken down. Here the whole connection is affected."},
+    {t:"Zero rating", why:"Zero rating means that some data isn’t counted. It doesn’t make the connection slow."},
+    {t:"Throttling", ok:true, why:"Throttling means that somebody makes the connection slow on purpose."}
    ]
   },
   {
@@ -70,10 +70,10 @@ ICA.addUnit({
    level:2,
    q:"A bus company publishes its timetable in a free, public format. The program that makes it is secret. What does this mean for a student who writes an app?",
    options:[
-    {t:"The student must buy the secret program first", why:"The format is public, so other programs can read it."},
-    {t:"The student can use the timetable without seeing the program", ok:true, why:"The shared format is enough to work together."},
-    {t:"The student can change the company’s program", why:"Its code is secret and belongs to the company."},
-    {t:"The student must wait until the company’s program is open source", why:"Open format and open source are different things."}
+    {t:"The student must buy the secret program first", why:"The format of the timetable is public, so the student’s own app can read it."},
+    {t:"The student can use the timetable without seeing the program", ok:true, why:"The student only needs to know the format, and that’s public. Then the two programs can work together."},
+    {t:"The student can change the company’s program", why:"The program’s code is secret, and it belongs to the bus company."},
+    {t:"The student must wait until the company’s program is open source", why:"The timetable has an open format, and that’s enough for the app. The program itself doesn’t have to be open source."}
    ]
   },
   {
@@ -82,10 +82,10 @@ ICA.addUnit({
    level:2,
    q:"A phone company offers free data for one shoe shop’s app. The shop pays for this. Which words describe the offer best?",
    options:[
-    {t:"Blocking of all the other shoe shops", why:"The other shops still work. Their data costs money."},
-    {t:"Zero rating, paid by a content company", ok:true, why:"The app’s data isn’t counted, because the shop pays."},
-    {t:"Neutral management of heavy traffic for all", why:"Nothing here is about too much traffic."},
-    {t:"Peering between two equal networks", why:"A shop isn’t a network that swaps data."}
+    {t:"Blocking of all the other shoe shops", why:"The other shoe shops still work, but customers pay for the data they use there."},
+    {t:"Zero rating, paid by a content company", ok:true, why:"The shoe shop pays, so the app’s data isn’t counted for the customer."},
+    {t:"Neutral management of heavy traffic for all", why:"The offer has nothing to do with too much traffic, and it doesn’t treat all shops the same."},
+    {t:"Peering between two equal networks", why:"A shoe shop isn’t a network that swaps data with another network."}
    ]
   },
   {
@@ -94,10 +94,10 @@ ICA.addUnit({
    level:2,
    q:"In a standards group, a tired leader says, “Nobody has spoken for a minute, so we all agree.” What would RFC 7282’s idea suggest?",
    options:[
-    {t:"Count the people in the room and divide by two", why:"The groups don’t decide by counting."},
-    {t:"Let the oldest member of the group decide", why:"Age gives no extra right."},
-    {t:"Send the question to the United Nations", why:"The group itself must work on the objections."},
-    {t:"Ask directly whether anyone sees a problem", ok:true, why:"Silence doesn’t show that objections were heard and answered."}
+    {t:"Count the people in the room and divide by two", why:"These groups don’t decide by counting people."},
+    {t:"Let the oldest member of the group decide", why:"The oldest member has no more rights than the others."},
+    {t:"Send the question to the United Nations", why:"The group has to work on the objections itself."},
+    {t:"Ask directly whether anyone sees a problem", ok:true, why:"If nobody speaks, you still don’t know whether all objections were heard and answered. So the leader should ask."}
    ]
   },
   {
@@ -106,10 +106,10 @@ ICA.addUnit({
    level:2,
    q:"A museum’s virtual tour shows “not available in your region”. The museum explains that its picture licenses cover only two countries. What kind of split is this?",
    options:[
-    {t:"By an organization’s own contracts", ok:true, why:"The museum follows its licenses. No state order is involved."},
-    {t:"By a government’s order", why:"The museum names licenses, not a law or an order."},
-    {t:"Technical, in the address system", why:"The page loads, so names and addresses work."},
-    {t:"None, because museums aren’t companies", why:"It is still a private decision that divides what people see."}
+    {t:"By an organization’s own contracts", ok:true, why:"The museum is following its own picture licenses. No government ordered this."},
+    {t:"By a government’s order", why:"The museum talks about licenses. It doesn’t mention a law or a government order."},
+    {t:"Technical, in the address system", why:"The page loads, so the names and addresses are working."},
+    {t:"None, because museums aren’t companies", why:"A museum isn’t a company, but its private decision still divides what people can see."}
    ]
   },
   {
@@ -118,10 +118,10 @@ ICA.addUnit({
    level:2,
    q:"A court in an imagined case says, “The aim is serious and the law is clear. But closing two pages would have been enough.” Which question did the government fail?",
    options:[
-    {t:"Is it in a law?", why:"The court says that the law is clear."},
-    {t:"Is the aim serious?", why:"The court accepts the aim."},
-    {t:"Was it needed?", ok:true, why:"A smaller step could have reached the aim."},
-    {t:"Is the internet popular?", why:"This isn’t part of the test."}
+    {t:"Is it in a law?", why:"The court says that the law is clear, so the government passed this question."},
+    {t:"Is the aim serious?", why:"The court says that the aim is serious, so the government passed this question."},
+    {t:"Was it needed?", ok:true, why:"The government closed more than it had to. Closing two pages would have reached the aim."},
+    {t:"Is the internet popular?", why:"The test doesn’t ask how popular the internet is."}
    ]
   },
   {
@@ -130,13 +130,13 @@ ICA.addUnit({
    level:3,
    q:"A minister says: “Platforms cause 60 percent of traffic. So it is only fair that they pay for the networks.” What does this argument need most?",
    options:[
-    {t:"A larger figure, such as 80 or even 90 percent", why:"A larger number still wouldn’t explain the duty."},
-    {t:"A list of the most popular videos", why:"The titles don’t matter for the argument."},
-    {t:"The date when the internet was invented", why:"History doesn’t close the gap between the two sentences."},
+    {t:"A larger figure, such as 80 or even 90 percent", why:"Even a larger number wouldn’t explain why platforms have a duty to pay."},
+    {t:"A list of the most popular videos", why:"The titles of the videos make no difference to this argument."},
+    {t:"The date when the internet was invented", why:"The minister goes from a figure to a duty, and a date from history doesn’t explain that step."},
     {
      t:"A reason why causing traffic creates a duty to pay",
      ok:true,
-     why:"The first part is a figure. “Fair” is a value, and the step between them is missing."
+     why:"The minister gives a figure and then says what’s “fair”, which is a value. The reason that connects the two is missing."
     }
    ]
   },
@@ -146,10 +146,10 @@ ICA.addUnit({
    level:3,
    q:"Two countries block each other’s news sites. Both still use the same names and addresses. An editor wants the headline “The internet is dead.” Which headline is the most accurate?",
    options:[
-    {t:"“Two countries block each other’s news”", ok:true, why:"It names who did what, and doesn’t claim a technical split."},
-    {t:"“The internet’s addresses have stopped working”", why:"The addresses still work."},
-    {t:"“Cables between two countries were cut”", why:"Nothing says that a cable was cut."},
-    {t:"“Two countries end all contact by internet”", why:"Only news sites are blocked."}
+    {t:"“Two countries block each other’s news”", ok:true, why:"This headline says who did what, and it doesn’t claim that the net has split technically."},
+    {t:"“The internet’s addresses have stopped working”", why:"Both countries still use the same addresses, and they work."},
+    {t:"“Cables between two countries were cut”", why:"The story doesn’t say that anybody cut a cable."},
+    {t:"“Two countries end all contact by internet”", why:"The two countries block only news sites, so other contact is still possible."}
    ]
   },
   {
@@ -158,14 +158,14 @@ ICA.addUnit({
    level:3,
    q:"A regional group offers an island a cable that every local network may use, and it requires that repair orders come from one named office, in writing. Which two problems does this offer try to avoid?",
    options:[
-    {t:"Slow light in the long fiber, and the large number of languages on the web", why:"The offer changes neither physics nor language."},
+    {t:"Slow light in the long fiber, and the large number of languages on the web", why:"The offer can’t change how fast light travels, and it can’t change which languages people use on the web."},
     {
      t:"High prices from a single seller, and unclear responsibility",
      ok:true,
-     why:"Open access allows competition, and a named office can be held to its decisions."
+     why:"If every network may use the cable, sellers have to compete. And if one named office gives the orders, everyone knows who’s responsible."
     },
-    {t:"Too many exchange points, and free documents", why:"These aren’t problems that the offer mentions."},
-    {t:"Rough consensus, and the island’s country code", why:"The offer is about a cable, not about standards or names."}
+    {t:"Too many exchange points, and free documents", why:"The offer doesn’t mention either of these as a problem."},
+    {t:"Rough consensus, and the island’s country code", why:"The offer is about a cable. It has nothing to do with standards or names."}
    ]
   },
   {
@@ -174,14 +174,14 @@ ICA.addUnit({
    level:3,
    q:"A ministry wants to require one file format in all public offices. Which plan learns most from OSI’s failure **and** from the USB-C rule?",
    options:[
-    {t:"Design a perfect new format first, with every wish of every office included", why:"OSI grew slow in this way, while a working rival spread."},
-    {t:"Let each office invent its own format, and compare in ten years", why:"Then files can’t be shared, which was the first problem."},
+    {t:"Design a perfect new format first, with every wish of every office included", why:"OSI became slow in this way, and meanwhile a rival that already worked spread."},
+    {t:"Let each office invent its own format, and compare in ten years", why:"The offices couldn’t share their files, and that was the problem in the first place."},
     {
      t:"Choose a free format that already works, and review it on fixed dates",
      ok:true,
-     why:"OSI came late and was heavy. A review answers the fear that a law freezes progress."
+     why:"OSI came late and was too heavy, so it’s better to start with something that works. The fixed reviews help against the fear that a law stops progress."
     },
-    {t:"Choose the format of one company, and keep its rules secret", why:"Offices would depend on one maker, and nobody could check the format."}
+    {t:"Choose the format of one company, and keep its rules secret", why:"The offices would depend on one company, and nobody could check the format."}
    ]
   }
  ],
@@ -363,15 +363,15 @@ ICA.addUnit({
      type:"mcq",
      q:"Why did ICANN say that it couldn’t do what Ukraine’s minister asked?",
      options:[
-      {t:"It said that the request came too late in the year", why:"Time wasn’t the reason. The answer came within days."},
+      {t:"It said that the request came too late in the year", why:"ICANN didn’t talk about the date. It answered within days."},
       {
        t:"It first needed written permission from Russia’s government",
-       why:"It didn’t ask a government. It said that the action was outside its role."
+       why:"ICANN didn’t ask any government. It said that the action was outside its role."
       },
-      {t:"Its role is to keep the shared names working for all", ok:true, why:"It described itself as a neutral technical coordinator."},
+      {t:"Its role is to keep the shared names working for all", ok:true, why:"ICANN described itself as a neutral technical coordinator."},
       {
        t:"It had no list that contains the ending `.ru`",
-       why:"It does look after the top list of endings. It said that this isn’t a tool for sanctions."
+       why:"ICANN does look after the top list of endings. It said that this list isn’t a tool for sanctions."
       }
      ]
     },
@@ -381,10 +381,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each event with the job it belongs to.",
      pairs:[
-      ["A group improves the rules for video calls in browsers", "Standards", "This is about how machines talk to each other."],
-      ["A registry gives a new university a block of addresses", "Names and numbers", "Each address must be used only once."],
-      ["A phone company builds ten new antennas", "Networks", "Each network owns and builds its own part."],
-      ["A court orders a local host to remove a page", "National law", "The host is in that country, so its courts can act there."]
+      ["A group improves the rules for video calls in browsers", "Standards", "These rules are about how machines talk to each other, so they’re standards."],
+      ["A registry gives a new university a block of addresses", "Names and numbers", "An address may be used only once, so somebody has to keep a list of who has which numbers."],
+      ["A phone company builds ten new antennas", "Networks", "Every network owns its own part of the internet and builds it itself."],
+      ["A court orders a local host to remove a page", "National law", "The host is in that country, so the country’s courts can give it orders."]
      ]
     },
     {
@@ -396,13 +396,13 @@ ICA.addUnit({
       {
        t:"The group must answer the student’s point before it goes on",
        ok:true,
-       why:"Rough consensus looks at reasons, so 60 supporters don’t cancel one real problem."
+       why:"For rough consensus, the reasons matter. Even 60 supporters can’t cancel one real problem."
       },
-      {t:"The idea passes, because 60 people are more than one", why:"That would be a vote. The groups avoid votes for exactly this reason."},
-      {t:"The idea is dead, because one person said no", why:"A “no” alone isn’t enough. The reason must be serious and without an answer."},
+      {t:"The idea passes, because 60 people are more than one", why:"This would be a vote. The groups avoid votes so that a big number of people can’t win against a good reason."},
+      {t:"The idea is dead, because one person said no", why:"One “no” isn’t enough to stop an idea. There has to be a serious reason behind it that nobody can answer."},
       {
        t:"The group waits and asks the student’s government for its opinion",
-       why:"People take part as individuals. Governments don’t approve the standards."
+       why:"People take part as individuals, and governments don’t approve the standards."
       }
      ]
     },
@@ -413,24 +413,24 @@ ICA.addUnit({
      q:"Tap the sentences in this practice text that claim something the lesson shows to be wrong.",
      ask:"is wrong",
      parts:[
-      {t:"The internet consists of many separate networks.", flag:false, why:"This is true. They agree on common rules."},
+      {t:"The internet consists of many separate networks.", flag:false, why:"This is true. The internet consists of many networks that agree on common rules."},
       " ",
       {
        t:"ICANN decides which countries get a two-letter code.",
        flag:true,
-       why:"The codes come from the ISO 3166 standard, so ICANN doesn’t have to judge."
+       why:"The codes come from the ISO 3166 standard, so ICANN doesn’t have to decide this."
       },
       " ",
-      {t:"Tuvalu earns money from its ending.", flag:false, why:"True: `.tv` brings in millions of dollars a year."},
+      {t:"Tuvalu earns money from its ending.", flag:false, why:"This is true. The ending `.tv` brings in millions of dollars a year."},
       " ",
-      {t:"Any person can take part in the IETF’s work.", flag:false, why:"True, although time, language and money make it harder for some."},
+      {t:"Any person can take part in the IETF’s work.", flag:false, why:"This is true, although time, language and money make it harder for some people."},
       " ",
-      {t:"Its standards are laws in every country.", flag:true, why:"Using them is a choice. A government can require one inside its own country."},
+      {t:"Its standards are laws in every country.", flag:true, why:"People choose to use these standards. A government can require one, but only inside its own country."},
       " ",
       {
        t:"Since 2016, ICANN has worked without a US government contract for these tasks.",
        flag:false,
-       why:"True: the contract ended on October 1, 2016."
+       why:"This is true. The contract ended on October 1, 2016."
       }
      ]
     },
@@ -441,12 +441,12 @@ ICA.addUnit({
      q:"The `.amazon` dispute: whose argument is each one?",
      buckets:["The countries", "The company"],
      items:[
-      {t:"The name belonged to a region before it was a brand.", b:0, why:"This is the point about shared heritage."},
-      {t:"We met every condition in the published rules.", b:1, why:"This is the argument from equal rules."},
-      {t:"One firm shouldn’t control a word that millions of people use for their home.", b:0, why:"This is about who may own a public name."},
-      {t:"Our customers have known us by this name for years.", b:1, why:"This is the argument from long use in business."},
-      {t:"States must be able to speak for the culture of their people.", b:0, why:"The governments claimed this duty."},
-      {t:"If rules change after we apply, nobody can plan.", b:1, why:"This is a concern about fair and stable procedure."}
+      {t:"The name belonged to a region before it was a brand.", b:0, why:"The countries said that the name is part of a shared heritage."},
+      {t:"We met every condition in the published rules.", b:1, why:"The company argued that the same rules should apply to everyone, and it had followed them."},
+      {t:"One firm shouldn’t control a word that millions of people use for their home.", b:0, why:"This argument asks who may own a public name, and the countries were worried about that."},
+      {t:"Our customers have known us by this name for years.", b:1, why:"The company argued that it had used the name in business for a long time."},
+      {t:"States must be able to speak for the culture of their people.", b:0, why:"The governments said that it was their duty to speak for their people’s culture."},
+      {t:"If rules change after we apply, nobody can plan.", b:1, why:"The company wanted a fair procedure with rules that stay the same."}
      ]
     },
     {
@@ -457,17 +457,17 @@ ICA.addUnit({
      options:[
       {
        t:"African networks would work better without a registry of their own",
-       why:"The story shows why a working registry matters. It doesn’t show that it is unnecessary."
+       why:"The story shows why a working registry matters. It doesn’t show that Africa could do without one."
       },
       {
        t:"Courts should never judge a technical organization",
-       why:"The registry is a legal body in Mauritius, so its law applies. The courts are also where this dispute can be settled."
+       why:"The registry is a legal body in Mauritius, so the law there applies to it. The courts are also where this dispute can be settled."
       },
-      {t:"The US government took over the registry in 2025", why:"This isn’t part of the story. A court in Mauritius decided."},
+      {t:"The US government took over the registry in 2025", why:"The US government didn’t do this. In this story, a court in Mauritius decided."},
       {
        t:"A technical body also needs sound rules, elections and courts",
        ok:true,
-       why:"The addresses still existed. The organization around them was in trouble."
+       why:"The addresses were still there, but the organization that looked after them was in trouble."
       }
      ]
     },
@@ -736,10 +736,10 @@ ICA.addUnit({
      type:"mcq",
      q:"A university and a local internet company exchange a lot of data. They connect directly, and neither pays the other. What is this?",
      options:[
-      {t:"Peering", ok:true, why:"Each one carries data for its own users and swaps with the other."},
-      {t:"Transit", why:"In transit, one side pays the other to reach the whole internet."},
-      {t:"A consortium", why:"This is a group that shares the cost of something, such as an ocean cable."},
-      {t:"Roaming", why:"This is about a phone that uses a foreign network."}
+      {t:"Peering", ok:true, why:"In peering, each network carries the data for its own users and swaps data with the other one."},
+      {t:"Transit", why:"In transit, one side pays the other so that it can reach the whole internet. Here, nobody pays."},
+      {t:"A consortium", why:"A consortium is a group that shares the cost of something, such as an ocean cable."},
+      {t:"Roaming", why:"Roaming means that a phone uses a foreign network."}
      ]
     },
     {
@@ -750,11 +750,11 @@ ICA.addUnit({
      answer:300,
      tol:0,
      unit:"dollars",
-     why:"30% of 500 is 150 units. 150 × $4 = $600 less for transit. Minus the $300 fee, the saving is **$300**.",
+     why:"30% of 500 is 150 units. The company pays 150 × $4 = $600 less for transit. Take away the $300 fee, and it saves **$300**.",
      wrongs:[
-      {v:600, tol:0, why:"This is the saving on transit. Subtract the fee for the exchange."},
-      {v:1700, tol:0, why:"This is the new total cost: $1,400 for transit plus $300. The question asks for the saving."},
-      {v:1400, tol:0, why:"This is the new transit bill."}
+      {v:600, tol:0, why:"The company does save this much on transit, but you still have to subtract the fee for the exchange."},
+      {v:1700, tol:0, why:"This is what the company pays now: $1,400 for transit plus $300. The question asks how much it saves."},
+      {v:1400, tol:0, why:"This is only the new bill for transit."}
      ]
     },
     {
@@ -763,10 +763,10 @@ ICA.addUnit({
      type:"order",
      q:"You are in a city **without** an exchange. Put the trip of a message to a neighbor at another company in order.",
      items:[
-      {t:"Your phone sends it to Network A", why:"This is your own provider."},
-      {t:"Network A gives it to a larger network that it pays", why:"Without a local meeting place, A uses transit."},
-      {t:"The larger network passes it on in another country", why:"The meeting point is far away."},
-      {t:"Network B receives it and brings it to your neighbor", why:"B serves the neighbor, a few meters from you."}
+      {t:"Your phone sends it to Network A", why:"Your message starts at your own provider, Network A."},
+      {t:"Network A gives it to a larger network that it pays", why:"There’s no local place where the networks meet, so Network A has to use transit."},
+      {t:"The larger network passes it on in another country", why:"The networks meet far away, so your message has to leave the country."},
+      {t:"Network B receives it and brings it to your neighbor", why:"Network B is your neighbor’s provider, so it brings the message back, a few meters from you."}
      ]
     },
     {
@@ -776,12 +776,12 @@ ICA.addUnit({
      q:"Platforms pay for more and more ocean cables. Which side does each argument support?",
      buckets:["Good news", "A risk"],
      items:[
-      {t:"A break hurts less when there are more routes.", b:0, why:"More cables give data other ways to go."},
-      {t:"The same firm could own the app and the road to it.", b:1, why:"This is a concern about too much power in one place."},
-      {t:"Local companies share a cable that none could pay for alone.", b:0, why:"This is the advantage of a group."},
-      {t:"Places without big business may be left out.", b:1, why:"The investor follows its own needs."},
-      {t:"A government with one offer can’t bargain.", b:1, why:"This is about unequal power in the talks."},
-      {t:"The money is there today, without new taxes.", b:0, why:"Private investment can be quick."}
+      {t:"A break hurts less when there are more routes.", b:0, why:"When there are more cables, the data can take another way if one breaks."},
+      {t:"The same firm could own the app and the road to it.", b:1, why:"One company could get too much power this way."},
+      {t:"Local companies share a cable that none could pay for alone.", b:0, why:"As a group, the companies can afford a cable that each one couldn’t pay for alone."},
+      {t:"Places without big business may be left out.", b:1, why:"The investor builds where it needs a cable itself, not where people need one most."},
+      {t:"A government with one offer can’t bargain.", b:1, why:"If there’s only one offer, the government is in a weak position when they talk about the terms."},
+      {t:"The money is there today, without new taxes.", b:0, why:"Private companies can invest quickly, and nobody has to wait for tax money."}
      ]
     },
     {
@@ -790,9 +790,9 @@ ICA.addUnit({
      type:"match",
      q:"Who mainly pays in each case?",
      pairs:[
-      ["Eight telecom companies and a platform each pay a part", "A group (consortium)", "They share the cost and the capacity."],
-      ["A search company builds a cable between its two data centers", "One company", "It pays alone and controls it alone."],
-      ["Three governments pay for a cable to small islands", "Public money", "The cable can’t earn back its price, so states pay."]
+      ["Eight telecom companies and a platform each pay a part", "A group (consortium)", "These companies share the cost, and they share the capacity too."],
+      ["A search company builds a cable between its two data centers", "One company", "The search company pays for the cable alone, so it also controls it alone."],
+      ["Three governments pay for a cable to small islands", "Public money", "The cable can’t earn enough to pay for itself, so the governments pay."]
      ]
     },
     {
@@ -801,10 +801,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why was the exchange in Nairobi useful for companies that compete with each other?",
      options:[
-      {t:"It lets them agree on one common price for all customers", why:"An exchange passes data. An agreement on prices could be illegal."},
-      {t:"Each one saves money and gets faster local connections", ok:true, why:"They compete for customers and still gain from a shared room."},
-      {t:"It gives the government control over each company", why:"The companies themselves founded it."},
-      {t:"It replaces the cables to other continents", why:"Data for other countries still needs long cables."}
+      {t:"It lets them agree on one common price for all customers", why:"An exchange only passes data on. If the companies agreed on prices, that could even be illegal."},
+      {t:"Each one saves money and gets faster local connections", ok:true, why:"The companies compete for customers, but all of them gain when they connect in one shared room."},
+      {t:"It gives the government control over each company", why:"The companies founded the exchange themselves."},
+      {t:"It replaces the cables to other continents", why:"Data for other countries still has to travel through long cables."}
      ]
     },
     {
@@ -1048,10 +1048,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which reason did **not** help TCP/IP to win, according to this lesson?",
      options:[
-      {t:"Its documents were free for everyone who wanted them", why:"This helped. OSI’s paper documents had to be bought."},
-      {t:"It was already working in many places", why:"This helped a lot. People could use it now."},
-      {t:"Public money had paid for its development", why:"This helped. The US Defense Department paid for the research."},
-      {t:"More kinds of groups were allowed to write it", ok:true, why:"OSI was the one that invited more groups, and this slowed it down."}
+      {t:"Its documents were free for everyone who wanted them", why:"Free documents did help TCP/IP. People had to buy OSI’s documents on paper."},
+      {t:"It was already working in many places", why:"This helped TCP/IP a lot, because people could use it right away."},
+      {t:"Public money had paid for its development", why:"Public money did help TCP/IP. The US Defense Department paid for the research."},
+      {t:"More kinds of groups were allowed to write it", ok:true, why:"It was OSI that invited more groups, and this slowed it down."}
      ]
     },
     {
@@ -1061,12 +1061,12 @@ ICA.addUnit({
      q:"Standard, open source software or product?",
      buckets:["Open standard", "Open source software", "Closed product"],
      items:[
-      {t:"The public rule for how an email address is written", b:0, why:"It is a rule that every program can follow."},
-      {t:"A calendar program whose code anyone may change", b:1, why:"The code is open. It is a program, not a rule."},
-      {t:"A phone app with secret code that you buy", b:2, why:"You can use it, but you can’t see or change the code."},
-      {t:"The published form of a QR code", b:0, why:"Any maker can build a printer or reader for it."},
-      {t:"The Linux system, which many people improve", b:1, why:"Its code is public and may be changed."},
-      {t:"A paid photo program that opens common picture files", b:2, why:"The file format is open. The program itself is closed."}
+      {t:"The public rule for how an email address is written", b:0, why:"This is a rule, and every program can follow it."},
+      {t:"A calendar program whose code anyone may change", b:1, why:"This is a program, not a rule, and anyone may change its code."},
+      {t:"A phone app with secret code that you buy", b:2, why:"You can use the app, but you can’t see its code or change it."},
+      {t:"The published form of a QR code", b:0, why:"The form is published, so any maker can build a printer or a reader for it."},
+      {t:"The Linux system, which many people improve", b:1, why:"Linux is software. Its code is public, and people may change it."},
+      {t:"A paid photo program that opens common picture files", b:2, why:"The program can open files in an open format, but the program itself is closed."}
      ]
     },
     {
@@ -1075,10 +1075,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each statement with the question it answers.",
      pairs:[
-      ["“The full text is on a public website.”", "Can I read it?", "Reading comes first."],
-      ["“You can build it into your device without a contract.”", "Can I use it?", "This is about permission and fees."],
-      ["“Suggestions are discussed on an open list.”", "Can I help to change it?", "Others can take part in the process."],
-      ["“Seven companies sell programs for it.”", "Is there more than one maker?", "The rule survives if one of them stops."]
+      ["“The full text is on a public website.”", "Can I read it?", "If the text is public, you can read it."],
+      ["“You can build it into your device without a contract.”", "Can I use it?", "This sentence is about permission and fees, so it tells you whether you can use the standard."],
+      ["“Suggestions are discussed on an open list.”", "Can I help to change it?", "The list is open, so other people can take part in the discussion."],
+      ["“Seven companies sell programs for it.”", "Is there more than one maker?", "With seven makers, the standard survives even if one of them stops."]
      ]
     },
     {
@@ -1090,11 +1090,11 @@ ICA.addUnit({
       {
        t:"Its owner chose not to use its patent against users of the standard",
        ok:true,
-       why:"Denso Wave kept the rights, and let people use the code freely."
+       why:"Denso Wave kept its rights, but it let people use the code freely."
       },
-      {t:"It was invented by a large group of governments that shared the costs equally", why:"One Japanese company presented it in 1994."},
-      {t:"It has never had an owner or a patent", why:"There was a patent. The company decided how to use it."},
-      {t:"A law forced all shops in the world to print it", why:"Shops chose it because it is easy and cheap."}
+      {t:"It was invented by a large group of governments that shared the costs equally", why:"One Japanese company presented the QR code in 1994."},
+      {t:"It has never had an owner or a patent", why:"There was a patent, and the company decided how to use it."},
+      {t:"A law forced all shops in the world to print it", why:"No law forced the shops. They chose the QR code because it’s easy and cheap."}
      ]
     },
     {
@@ -1104,15 +1104,15 @@ ICA.addUnit({
      q:"Which sentences in this practice speech are **arguments** that a serious supporter or critic of a required charger could use? Tap the ones that are only attacks or empty claims.",
      ask:"isn’t an argument",
      parts:[
-      {t:"One charger for five devices means less waste.", flag:false, why:"This is a reason, and it can be checked with figures."},
+      {t:"One charger for five devices means less waste.", flag:false, why:"This is a real argument, because it gives a reason that you can check with figures."},
       " ",
-      {t:"Only idiots like many different cables.", flag:true, why:"This insults people and gives no reason."},
+      {t:"Only idiots like many different cables.", flag:true, why:"This sentence insults people and gives no reason."},
       " ",
-      {t:"A law may slow down a better connector.", flag:false, why:"This is a reason that critics use. Time will show how strong it is."},
+      {t:"A law may slow down a better connector.", flag:false, why:"Critics use this reason. Time will show how strong it is."},
       " ",
-      {t:"Everybody knows that the rule is perfect.", flag:true, why:"“Everybody knows” takes the place of a reason."},
+      {t:"Everybody knows that the rule is perfect.", flag:true, why:"The speaker says “everybody knows” but gives no reason."},
       " ",
-      {t:"Small makers gain when the rule is the same for all.", flag:false, why:"This can be tested: do more small makers sell devices?"}
+      {t:"Small makers gain when the rule is the same for all.", flag:false, why:"You can test this argument: do more small makers sell devices now?"}
      ]
     },
     {
@@ -1123,11 +1123,11 @@ ICA.addUnit({
      answer:3,
      tol:0,
      unit:"years",
-     why:"40 × $30 = $1,200 a year. After 2 years it has saved $2,400, which is less than $2,500. After **3** years it has saved $3,600.",
+     why:"The school pays 40 × $30 = $1,200 a year. After 2 years it has saved $2,400, but moving cost $2,500. After **3** years it has saved $3,600.",
      wrongs:[
-      {v:2, tol:0, why:"After 2 years the saving is $2,400. The move cost $2,500."},
-      {v:1, tol:0, why:"One year saves $1,200, less than half of the cost."},
-      {v:83, tol:0, why:"You divided $2,500 by $30. The school pays for 40 licenses."}
+      {v:2, tol:0, why:"After 2 years the school has saved $2,400, but the move cost $2,500."},
+      {v:1, tol:0, why:"In one year the school saves $1,200. That’s less than half of what the move cost."},
+      {v:83, tol:0, why:"You divided $2,500 by $30, but the school pays for 40 licenses, not for one."}
      ]
     },
     {
@@ -1377,10 +1377,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Which part of Free Basics broke the new rule in India?",
      options:[
-      {t:"Its price depended on which services people used", ok:true, why:"Chosen services cost nothing, and all others cost money."},
-      {t:"It was offered by a company from another country, not India", why:"The rule doesn’t look at the nationality of a company."},
-      {t:"It gave people access to news and weather", why:"The kind of information wasn’t the problem."},
-      {t:"It worked on simple mobile phones", why:"The device plays no role in the rule."}
+      {t:"Its price depended on which services people used", ok:true, why:"People could use the chosen services for free, but they had to pay for all the others."},
+      {t:"It was offered by a company from another country, not India", why:"The rule doesn’t ask which country a company comes from."},
+      {t:"It gave people access to news and weather", why:"The rule wasn’t about the kind of information that people could read."},
+      {t:"It worked on simple mobile phones", why:"The rule doesn’t look at which device people use."}
      ]
     },
     {
@@ -1389,13 +1389,13 @@ ICA.addUnit({
      type:"match",
      q:"Match each case with the treatment.",
      pairs:[
-      ["A chat app doesn’t work at all in one network, and works in every other one", "Blocking", "Nothing gets through in this network."],
-      ["One company’s films start faster because it pays the provider", "Paid fast lane", "Payment moves its data to the front."],
-      ["Radio by internet doesn’t use up your monthly data", "Zero rating", "The data arrives as usual. It isn’t counted."],
+      ["A chat app doesn’t work at all in one network, and works in every other one", "Blocking", "In this network, the app’s data doesn’t get through at all."],
+      ["One company’s films start faster because it pays the provider", "Paid fast lane", "The company pays, so the provider moves its data to the front."],
+      ["Radio by internet doesn’t use up your monthly data", "Zero rating", "The radio’s data arrives as usual, but it isn’t counted."],
       [
        "A rival’s video calls are always poor in the evening, and other data is fine",
        "Slowing",
-       "Only one service is slower, so this isn’t normal congestion."
+       "Only the rival’s service is slower. With normal congestion, the other data would be slower too."
       ]
      ]
     },
@@ -1406,12 +1406,12 @@ ICA.addUnit({
      q:"Which side would use each argument?",
      buckets:["Rules are needed", "Rules do harm, or aren’t needed"],
      items:[
-      {t:"In my village there is one provider. I can’t punish it by leaving.", b:0, why:"This is the argument from missing choice."},
-      {t:"Investors build more when they can try new kinds of offers.", b:1, why:"This is the argument from investment."},
-      {t:"A student’s new website should load like a famous one.", b:0, why:"This is the argument for open doors for newcomers."},
-      {t:"Punish real abuse. Don’t forbid offers before any harm.", b:1, why:"This is the case-by-case argument."},
-      {t:"Some free pages are better than an empty screen.", b:1, why:"This is the argument from access today."},
-      {t:"Damage to a free press is hard to repair afterward.", b:0, why:"This is the argument for prevention."}
+      {t:"In my village there is one provider. I can’t punish it by leaving.", b:0, why:"This person has no other provider to choose, so they want rules to protect them."},
+      {t:"Investors build more when they can try new kinds of offers.", b:1, why:"This side says that strict rules make companies invest less."},
+      {t:"A student’s new website should load like a famous one.", b:0, why:"This side wants newcomers to have the same chance as famous websites."},
+      {t:"Punish real abuse. Don’t forbid offers before any harm.", b:1, why:"This side wants to look at each case and punish real abuse, without general rules in advance."},
+      {t:"Some free pages are better than an empty screen.", b:1, why:"This side cares most about giving people some access today."},
+      {t:"Damage to a free press is hard to repair afterward.", b:0, why:"This side wants rules early, because some damage can’t easily be repaired."}
      ]
     },
     {
@@ -1420,10 +1420,10 @@ ICA.addUnit({
      type:"mcq",
      q:"“Our customers asked for those videos, and they already pay you.” Who says this in the dispute about network fees?",
      options:[
-      {t:"A telecom company", why:"It would point out how much must be built for the traffic."},
-      {t:"A regulator that supports a fee", why:"It would talk about costs, bargaining or fairness between companies."},
-      {t:"A customer who wants a cheaper phone", why:"The customer isn’t the speaker: “our customers” belongs to a company."},
-      {t:"A content company", ok:true, why:"It argues that the traffic starts with the wish of a paying customer."}
+      {t:"A telecom company", why:"A telecom company would talk about how much it has to build for all this traffic."},
+      {t:"A regulator that supports a fee", why:"This regulator would talk about costs, bargaining or fairness between companies."},
+      {t:"A customer who wants a cheaper phone", why:"The speaker says “our customers”, so a company must be talking."},
+      {t:"A content company", ok:true, why:"This side says that the traffic starts when a paying customer asks for a video."}
      ]
     },
     {
@@ -1433,15 +1433,15 @@ ICA.addUnit({
      q:"A practice letter to a newspaper. Tap the **value** sentences.",
      ask:"is a value",
      parts:[
-      {t:"The appeals court gave its decision on January 2, 2025.", flag:false, why:"This is a fact with a date."},
+      {t:"The appeals court gave its decision on January 2, 2025.", flag:false, why:"This is a fact, and it has a date that you can check."},
       " ",
-      {t:"Freedom of choice should come before low prices.", flag:true, why:"“Should come before” ranks two good things."},
+      {t:"Freedom of choice should come before low prices.", flag:true, why:"“Should come before” puts one good thing above another, so this is a value."},
       " ",
-      {t:"In five years, half of the small video services will be gone.", flag:false, why:"This is a forecast. We can check it later."},
+      {t:"In five years, half of the small video services will be gone.", flag:false, why:"This is a forecast. We can check in five years whether it was right."},
       " ",
-      {t:"Some states have rules of their own.", flag:false, why:"This is a fact that you can look up."},
+      {t:"Some states have rules of their own.", flag:false, why:"You can look this up, so it’s a fact."},
       " ",
-      {t:"It is wrong that one company picks the news for poor families.", flag:true, why:"“It is wrong” is a judgment about what matters."}
+      {t:"It is wrong that one company picks the news for poor families.", flag:true, why:"“It is wrong” shows that the writer is judging what matters."}
      ]
     },
     {
@@ -1452,11 +1452,11 @@ ICA.addUnit({
      answer:0.5,
      tol:0,
      unit:"GB",
-     why:"The music isn’t counted. 3 + 1.5 = 4.5 GB, and 5 − 4.5 = **0.5 GB**.",
+     why:"The music isn’t counted. You used 3 + 1.5 = 4.5 GB of your plan, so 5 − 4.5 = **0.5 GB** are left.",
      wrongs:[
-      {v:-1.5, tol:0, why:"You counted the music as well. Zero rating means that it doesn’t use up the plan."},
-      {v:2, tol:0, why:"You left out the web pages. They are counted."},
-      {v:4.5, tol:0, why:"This is what you used from the plan. The question asks what is left."}
+      {v:-1.5, tol:0, why:"You counted the music too. With zero rating, it doesn’t use up the plan."},
+      {v:2, tol:0, why:"You left out the web pages, but they count toward the plan."},
+      {v:4.5, tol:0, why:"This is how much of the plan you’ve used. The question asks how much is left."}
      ]
     },
     {
@@ -1724,10 +1724,10 @@ ICA.addUnit({
      type:"match",
      q:"Match each situation with the right word.",
      pairs:[
-      ["Nobody in a province has mobile data for three days, by order", "Shutdown", "A large part of the net is off on purpose."],
-      ["Messages arrive, but no photo ever loads, by order", "Slowing", "The net works, but only for small things."],
-      ["One news site can’t be opened in a country", "Blocking", "The site still exists. The way to it is closed."],
-      ["A platform deletes a post after a court order", "Removal", "One item is taken away at its source."]
+      ["Nobody in a province has mobile data for three days, by order", "Shutdown", "A large part of the net has been switched off on purpose."],
+      ["Messages arrive, but no photo ever loads, by order", "Slowing", "The net still works, but only small things get through."],
+      ["One news site can’t be opened in a country", "Blocking", "The site still exists, but people in this country can’t reach it."],
+      ["A platform deletes a post after a court order", "Removal", "The platform takes this one post away at its source."]
      ]
     },
     {
@@ -1736,10 +1736,10 @@ ICA.addUnit({
      type:"mcq",
      q:"Why did Togo lose the case?",
      options:[
-      {t:"No law allowed a shutdown", ok:true, why:"The court stopped at this point: a limit must be provided for by law."},
-      {t:"National security is never a valid reason", why:"The court accepted that it can be one."},
-      {t:"The shutdown lasted longer than a month", why:"It lasted several days, in two parts."},
-      {t:"The government refused to admit the shutdown", why:"It didn’t deny it. It gave a reason."}
+      {t:"No law allowed a shutdown", ok:true, why:"A limit like this must be provided for by law, and the court found no such law. So it didn’t have to go any further."},
+      {t:"National security is never a valid reason", why:"The court accepted that national security can be a valid reason."},
+      {t:"The shutdown lasted longer than a month", why:"The shutdown lasted several days, in two parts."},
+      {t:"The government refused to admit the shutdown", why:"The government didn’t deny the shutdown. It gave a reason for it."}
      ]
     },
     {
@@ -1749,12 +1749,12 @@ ICA.addUnit({
      q:"Which question of the test does each point belong to?",
      buckets:["1. Law", "2. Aim", "3. Needed", "4. Proportion"],
      items:[
-      {t:"The order was secret, and no rule mentions it.", b:0, why:"People must be able to know the rule."},
-      {t:"The minister wanted to avoid jokes about his speech.", b:1, why:"Embarrassment isn’t a serious aim."},
-      {t:"Closing three pages would have been enough.", b:2, why:"A smaller step was possible."},
-      {t:"The whole country was cut because of one town.", b:3, why:"The area is far too large for the problem."},
-      {t:"The cut was meant to stop calls for killings.", b:1, why:"Protecting lives is a serious aim."},
-      {t:"Hospitals lost contact with patients for a week.", b:3, why:"This is a heavy harm to people outside the conflict."}
+      {t:"The order was secret, and no rule mentions it.", b:0, why:"People must be able to know the rule, so a secret order fails the question about law."},
+      {t:"The minister wanted to avoid jokes about his speech.", b:1, why:"The minister only wants to avoid embarrassment, and that isn’t a serious aim."},
+      {t:"Closing three pages would have been enough.", b:2, why:"There was a smaller step that would have worked, so the big one wasn’t needed."},
+      {t:"The whole country was cut because of one town.", b:3, why:"One town had a problem, but the whole country lost its connection. That’s far too much."},
+      {t:"The cut was meant to stop calls for killings.", b:1, why:"The government wanted to protect lives, and that’s a serious aim."},
+      {t:"Hospitals lost contact with patients for a week.", b:3, why:"The shutdown did heavy harm to people who had nothing to do with the conflict."}
      ]
     },
     {
@@ -1767,9 +1767,9 @@ ICA.addUnit({
      unit:"percent",
      why:"125 ÷ 313 = 0.399…, which is about **40 percent**.",
      wrongs:[
-      {v:60, tol:0, why:"This is the share of all the **other** cases."},
-      {v:125, tol:0, why:"This is the number of cases. Divide it by 313."},
-      {v:3, tol:0, why:"You divided 313 by 125. Turn it around."}
+      {v:60, tol:0, why:"This is the percentage for all the **other** cases."},
+      {v:125, tol:0, why:"This is the number of cases, not a percentage. Divide it by 313."},
+      {v:3, tol:0, why:"You divided 313 by 125, but it has to be the other way around."}
      ]
     },
     {
@@ -1778,12 +1778,12 @@ ICA.addUnit({
      type:"mcq",
      q:"Which argument **for** a shutdown would a thoughtful defender use?",
      options:[
-      {t:"Everyone who uses the internet has something to hide", why:"This insults all users and gives no reason."},
-      {t:"A false story can lead to killings before anyone can correct it", ok:true, why:"It names a serious aim and explains why time matters."},
-      {t:"The internet is only for entertainment", why:"People use it for health, work and money, as defenders know."},
+      {t:"Everyone who uses the internet has something to hide", why:"This insults everyone who uses the internet, and it gives no reason."},
+      {t:"A false story can lead to killings before anyone can correct it", ok:true, why:"This argument names a serious aim, and it explains why there’s so little time."},
+      {t:"The internet is only for entertainment", why:"People also use the internet for health, work and money, and a thoughtful defender knows that."},
       {
        t:"Citizens have no right to ask questions about decisions of their state",
-       why:"A defender can accept questions and still argue for a short cut."
+       why:"A thoughtful defender can accept questions and still argue for a short shutdown."
       }
      ]
     },
@@ -1797,18 +1797,18 @@ ICA.addUnit({
       {
        t:"Our region has had no internet since this morning,",
        flag:false,
-       why:"This describes what the writer sees. Other people there can confirm it."
+       why:"The writer describes what they see, and other people there can confirm it."
       },
       " ",
-      {t:"and the government did it.", flag:true, why:"A cable or power problem can look the same. Is there an order or a measurement?"},
+      {t:"and the government did it.", flag:true, why:"A broken cable or a power problem can look the same. Is there an order or a measurement?"},
       " ",
-      {t:"The electricity works in my street,", flag:false, why:"This is the writer’s own observation. It helps a little."},
+      {t:"The electricity works in my street,", flag:false, why:"The writer has seen this with their own eyes. It helps a little."},
       " ",
-      {t:"so 5 million people are cut off.", flag:true, why:"Where does the number come from? One street can’t show it."},
+      {t:"so 5 million people are cut off.", flag:true, why:"Where does this number come from? The writer can’t know it from one street."},
       " ",
-      {t:"I’m writing this from a friend’s office across the border.", flag:false, why:"This explains how the person can post."},
+      {t:"I’m writing this from a friend’s office across the border.", flag:false, why:"This explains how the writer can post without internet at home."},
       " ",
-      {t:"It will stay like this until the election.", flag:true, why:"This is a forecast without a source."}
+      {t:"It will stay like this until the election.", flag:true, why:"This is a forecast, and the writer doesn’t give a source for it."}
      ]
     },
     {
@@ -2056,12 +2056,12 @@ ICA.addUnit({
      q:"On which level is each split?",
      buckets:["Company", "Government", "Technical"],
      items:[
-      {t:"A streaming service has no license for a series in your country.", b:0, why:"The company’s contract decides."},
-      {t:"A regulator orders providers to block an app.", b:1, why:"The order comes from the state."},
-      {t:"Two networks use the same address for different machines.", b:2, why:"The shared system of numbers no longer works."},
-      {t:"A chat app can’t send messages to other chat apps.", b:0, why:"The company chose a closed design."},
-      {t:"A law demands that school data stays inside the country.", b:1, why:"This is a data law."},
-      {t:"A region stops using the common list of names.", b:2, why:"The same name could lead to different places."}
+      {t:"A streaming service has no license for a series in your country.", b:0, why:"The company’s contract decides where it may show the series."},
+      {t:"A regulator orders providers to block an app.", b:1, why:"The regulator is part of the state, so this split comes from the government."},
+      {t:"Two networks use the same address for different machines.", b:2, why:"An address should belong to only one machine, so the shared system of numbers no longer works here."},
+      {t:"A chat app can’t send messages to other chat apps.", b:0, why:"The company decided to build a closed app."},
+      {t:"A law demands that school data stays inside the country.", b:1, why:"The government made this law about data, so the split is on its level."},
+      {t:"A region stops using the common list of names.", b:2, why:"Without a common list, the same name could lead to different places."}
      ]
     },
     {
@@ -2070,13 +2070,13 @@ ICA.addUnit({
      type:"mcq",
      q:"What is Milton Mueller’s main point?",
      options:[
-      {t:"The internet has already broken into many separate technical pieces", why:"He argues against this reading."},
-      {t:"Governments have no interest in the internet", why:"He says that states try hard to control it."},
-      {t:"Companies should write all the laws", why:"This isn’t his argument in this lesson."},
+      {t:"The internet has already broken into many separate technical pieces", why:"Mueller argues against this view."},
+      {t:"Governments have no interest in the internet", why:"Mueller says that states try hard to control the internet."},
+      {t:"Companies should write all the laws", why:"Mueller doesn’t argue for this in the lesson."},
       {
        t:"The technical net holds; the dispute is about state control",
        ok:true,
-       why:"He says that “fragmentation” hides the question of borders and power."
+       why:"Mueller says that the word “fragmentation” hides the real question, which is about borders and power."
       }
      ]
     },
@@ -2089,11 +2089,11 @@ ICA.addUnit({
       {
        t:"Several countries leave the shared system of names and addresses",
        ok:true,
-       why:"The bottom level would split, and machines would stop understanding each other."
+       why:"This would split the bottom level, and machines would stop understanding each other."
       },
-      {t:"A popular app adds a new language", why:"This connects more people."},
-      {t:"One film is shown by a streaming service in only two countries", why:"This is common, and it touches only the top level."},
-      {t:"A country repairs an old cable", why:"A repair joins networks."}
+      {t:"A popular app adds a new language", why:"With a new language, the app connects more people."},
+      {t:"One film is shown by a streaming service in only two countries", why:"This is common, and it only affects the top level."},
+      {t:"A country repairs an old cable", why:"A repaired cable connects networks again."}
      ]
     },
     {
@@ -2102,10 +2102,10 @@ ICA.addUnit({
      type:"match",
      q:"The roundtable: match each side with the sentence it would say.",
      pairs:[
-      ["A, the island", "“Tell us when you cut the line. Our shops depend on it.”", "A can’t accept a cut without a warning."],
-      ["B, after attacks", "“At three in the morning, we can’t wait for a meeting.”", "B must be able to act before it informs others."],
-      ["C, the poorer country", "“We’ll sign if someone helps us to train people.”", "C can’t carry new duties without support."],
-      ["The company", "“Send it on paper, with a name and an office.”", "It needs a clear written order."]
+      ["A, the island", "“Tell us when you cut the line. Our shops depend on it.”", "A can’t accept a cut that comes without a warning."],
+      ["B, after attacks", "“At three in the morning, we can’t wait for a meeting.”", "B must be able to act first and inform the others later."],
+      ["C, the poorer country", "“We’ll sign if someone helps us to train people.”", "C can’t take on new duties without support."],
+      ["The company", "“Send it on paper, with a name and an office.”", "The company needs a clear order in writing."]
      ]
     },
     {
@@ -2114,14 +2114,14 @@ ICA.addUnit({
      type:"mcq",
      q:"Someone proposes: “A cut ends after 72 hours, unless the **same minister** extends it.” Which side has the best reason to object?",
      options:[
-      {t:"The company, because the text is too long", why:"The company wants a clear written order. Length isn’t its problem."},
-      {t:"C, because it doesn’t have any ministers", why:"Nothing in the role says this."},
+      {t:"The company, because the text is too long", why:"The company wants a clear written order. It doesn’t mind a long text."},
+      {t:"C, because it doesn’t have any ministers", why:"The role doesn’t say anything like this about C."},
       {
        t:"D, because the time limit could become empty",
        ok:true,
-       why:"If the person who ordered the cut can always extend it, nothing really ends it."
+       why:"If the minister who ordered the cut can always make it longer, the time limit means nothing."
       },
-      {t:"B, because it wants to be warned before each cut", why:"B doesn’t want a duty to warn in advance."}
+      {t:"B, because it wants to be warned before each cut", why:"B doesn’t want a duty to warn others in advance."}
      ]
     },
     {
@@ -2130,11 +2130,11 @@ ICA.addUnit({
      type:"order",
      q:"Put the steps of a fair negotiation in a useful order.",
      items:[
-      {t:"Each side says what it needs, and why", why:"Start with reasons, so that people understand each other."},
-      {t:"The group collects the limits that nobody can cross", why:"Now everyone sees what is impossible."},
-      {t:"The sides trade: one point for another", why:"With the limits on the table, trades become visible."},
-      {t:"Someone writes the rule in plain words", why:"A clear text shows whether everyone means the same thing."},
-      {t:"All sides read it aloud and check it", why:"The last check finds different readings before anyone signs."}
+      {t:"Each side says what it needs, and why", why:"When people hear each other’s reasons first, they understand each other better."},
+      {t:"The group collects the limits that nobody can cross", why:"Now everyone can see what isn’t possible."},
+      {t:"The sides trade: one point for another", why:"The sides know each other’s limits now, so they can see where a trade is possible."},
+      {t:"Someone writes the rule in plain words", why:"When the rule is written in plain words, people notice whether they all mean the same thing."},
+      {t:"All sides read it aloud and check it", why:"This last check shows whether somebody reads the rule differently, before anyone signs."}
      ]
     },
     {
@@ -2214,10 +2214,10 @@ ICA.addUnit({
    level:1,
    q:"Which body looks after the shared list of internet names?",
    options:[
-    {t:"The IETF", why:"It writes technical standards, for example for email."},
-    {t:"ICANN", ok:true, why:"It coordinates names, so that no name is used twice."},
-    {t:"The United Nations", why:"It hosts debates about the internet. It doesn’t run the list."},
-    {t:"Each phone company", why:"Phone companies run their own networks."}
+    {t:"The IETF", why:"The IETF writes technical standards, for example for email."},
+    {t:"ICANN", ok:true, why:"ICANN coordinates the names, so that no name is used twice."},
+    {t:"The United Nations", why:"The United Nations hosts debates about the internet, but it doesn’t run the list."},
+    {t:"Each phone company", why:"Phone companies run only their own networks."}
    ]
   },
   {
@@ -2226,10 +2226,10 @@ ICA.addUnit({
    level:1,
    q:"What is an RFC?",
    options:[
-    {t:"A license that every website must buy before it can go online", why:"Nobody needs a license like this to open a website."},
-    {t:"A free public document, for example with an internet standard", ok:true, why:"The IETF publishes its standards this way."},
-    {t:"A list of websites that were removed", why:"RFCs describe technical rules and practices."},
-    {t:"A court that decides about web addresses", why:"It is a document. Courts belong to countries."}
+    {t:"A license that every website must buy before it can go online", why:"You don’t need a license like this to open a website."},
+    {t:"A free public document, for example with an internet standard", ok:true, why:"The IETF publishes its standards as RFCs."},
+    {t:"A list of websites that were removed", why:"RFCs don’t list websites. They describe technical rules and practices."},
+    {t:"A court that decides about web addresses", why:"An RFC is a document. Courts belong to countries."}
    ]
   },
   {
@@ -2238,10 +2238,10 @@ ICA.addUnit({
    level:2,
    q:"A shop in your country takes money online and sends nothing. Who is the best first contact among these?",
    options:[
-    {t:"ICANN", why:"It looks after names and can’t judge a sale."},
-    {t:"The IETF", why:"It writes standards for machines."},
-    {t:"The registry for internet addresses", why:"It gives out numbers, and it doesn’t protect customers."},
-    {t:"Your country’s consumer authority", ok:true, why:"It can use national law against a local shop."}
+    {t:"ICANN", why:"ICANN looks after names, and it can’t judge a sale."},
+    {t:"The IETF", why:"The IETF writes standards for machines, so it can’t help you with a shop."},
+    {t:"The registry for internet addresses", why:"This registry gives out numbers. It doesn’t protect customers."},
+    {t:"Your country’s consumer authority", ok:true, why:"The shop is in your country, so the consumer authority can use national law against it."}
    ]
   },
   {
@@ -2253,11 +2253,11 @@ ICA.addUnit({
     {
      t:"When the three people’s reasons were discussed and answered",
      ok:true,
-     why:"They may still disagree. Their serious points must have been dealt with."
+     why:"The three people may still disagree, but the group must have dealt with their serious points."
     },
-    {t:"As soon as more than half of the people raise a hand", why:"That is a majority vote, which these groups avoid."},
-    {t:"Only when the three people have changed their minds and agree", why:"That would be full agreement. Rough consensus asks for less."},
-    {t:"When the largest company in the room is satisfied", why:"Size gives no extra right."}
+    {t:"As soon as more than half of the people raise a hand", why:"This would be a majority vote, and these groups avoid voting."},
+    {t:"Only when the three people have changed their minds and agree", why:"If everyone had to agree, it would be full agreement. Rough consensus asks for less."},
+    {t:"When the largest company in the room is satisfied", why:"A large company has no more rights than anyone else in the room."}
    ]
   },
   {
@@ -2266,14 +2266,14 @@ ICA.addUnit({
    level:3,
    q:"Why is it useful that country codes come from an outside standard?",
    options:[
-    {t:"Every country then receives the same number of websites and names", why:"The code says nothing about the number of sites."},
-    {t:"Countries can never sell names under their code", why:"Tuvalu lets a company sell names under `.tv`."},
+    {t:"Every country then receives the same number of websites and names", why:"A country code doesn’t say how many sites or names a country gets."},
+    {t:"Countries can never sell names under their code", why:"Countries can do this. Tuvalu lets a company sell names under `.tv`."},
     {
      t:"ICANN doesn’t have to judge what counts as a country",
      ok:true,
-     why:"It can follow a list that others keep, and so avoid a political decision."
+     why:"ICANN can follow a list that somebody else keeps, so it avoids a political decision."
     },
-    {t:"It stops companies from asking for endings of their own", why:"Companies can apply for other endings, as Amazon did."}
+    {t:"It stops companies from asking for endings of their own", why:"Companies can still apply for other endings, as Amazon did."}
    ]
   },
   {
@@ -2282,10 +2282,10 @@ ICA.addUnit({
    level:3,
    q:"“Technical lists have nothing to do with values.” Which case is the best answer to this claim?",
    options:[
-    {t:"A mistake in a video standard that engineers repaired", why:"This shows technical work, with little about values."},
-    {t:"A cable that broke in a storm", why:"This is a physical problem of a network."},
-    {t:"A home router that needs an update", why:"This is maintenance, and nobody’s values clash."},
-    {t:"The dispute over `.amazon`", ok:true, why:"No calculation could decide between a region’s name and a brand’s name."}
+    {t:"A mistake in a video standard that engineers repaired", why:"This was technical work, and it doesn’t tell us much about values."},
+    {t:"A cable that broke in a storm", why:"A storm broke the cable, so this is a physical problem."},
+    {t:"A home router that needs an update", why:"This is ordinary maintenance, and nobody’s values are in conflict."},
+    {t:"The dispute over `.amazon`", ok:true, why:"One side had the name of a region and the other had the name of a brand. No calculation could decide between them."}
    ]
   },
   {
@@ -2294,10 +2294,10 @@ ICA.addUnit({
    level:1,
    q:"What happens at an internet exchange point?",
    options:[
-    {t:"Customers change their phone contracts", why:"Customers don’t go there. Networks do."},
-    {t:"Engineers repair undersea cables", why:"Repairs happen at sea, from ships."},
-    {t:"Networks pass data to each other directly", ok:true, why:"They meet in one place, so the data doesn’t need a long trip."},
-    {t:"Governments check every message before it leaves the country", why:"An exchange passes data on. It isn’t a control post."}
+    {t:"Customers change their phone contracts", why:"An exchange point is a place for networks, not for their customers."},
+    {t:"Engineers repair undersea cables", why:"Engineers repair these cables at sea, from ships."},
+    {t:"Networks pass data to each other directly", ok:true, why:"The networks meet in one place, so their data doesn’t have to take a long trip."},
+    {t:"Governments check every message before it leaves the country", why:"An exchange point passes data on. Nobody checks messages there."}
    ]
   },
   {
@@ -2306,10 +2306,10 @@ ICA.addUnit({
    level:1,
    q:"What does a network buy when it buys transit?",
    options:[
-    {t:"A share of the cables of its neighbor", why:"It buys a service, not a cable."},
+    {t:"A share of the cables of its neighbor", why:"A network that buys transit pays for a service. It doesn’t own part of a cable."},
     {t:"The right to use one web address for a whole year", why:"Addresses come from registries."},
-    {t:"Delivery of its data to the whole internet", ok:true, why:"A larger network carries the data anywhere."},
-    {t:"Free exchange with one other network", why:"That describes peering, which is often without payment."}
+    {t:"Delivery of its data to the whole internet", ok:true, why:"The network pays a larger one to carry its data anywhere on the internet."},
+    {t:"Free exchange with one other network", why:"This describes peering, and often nobody pays for that."}
    ]
   },
   {
@@ -2318,10 +2318,10 @@ ICA.addUnit({
    level:2,
    q:"An exchange point in a small country has only two members after three years. What is the best explanation?",
    options:[
-    {t:"With few members, joining brings each network little", ok:true, why:"The value grows with each member, so the start is hard."},
-    {t:"Exchange points work only in large countries", why:"Small countries have them as well."},
-    {t:"Two networks alone can never exchange any data directly", why:"Two can. It helps them only a little if others stay away."},
-    {t:"The members must live in the same street", why:"They need a connection to the room, not a home nearby."}
+    {t:"With few members, joining brings each network little", ok:true, why:"An exchange becomes more useful with every new member, so the beginning is hard."},
+    {t:"Exchange points work only in large countries", why:"Small countries have exchange points as well."},
+    {t:"Two networks alone can never exchange any data directly", why:"Two networks can exchange data. It just helps them only a little if the others stay away."},
+    {t:"The members must live in the same street", why:"The members need a connection to the room. They don’t have to live nearby."}
    ]
   },
   {
@@ -2330,10 +2330,10 @@ ICA.addUnit({
    level:2,
    q:"Which fact would best show whether a new cable helped the people of a country?",
    options:[
-    {t:"The length of the cable in kilometers", why:"A long cable can still bring high prices."},
-    {t:"The number of guests at the opening party", why:"This says nothing about the service."},
-    {t:"The highest speed that the cable could reach one day in the future", why:"People feel what they get now, not what is possible."},
-    {t:"The price of home internet before and after it arrived", ok:true, why:"It measures what people pay, which is one main goal."}
+    {t:"The length of the cable in kilometers", why:"A cable can be long, and people can still pay high prices."},
+    {t:"The number of guests at the opening party", why:"A big party tells you nothing about the service."},
+    {t:"The highest speed that the cable could reach one day in the future", why:"People only notice the speed they get now, not the speed that may be possible one day."},
+    {t:"The price of home internet before and after it arrived", ok:true, why:"This shows what people really pay, and lower prices are one main goal of a new cable."}
    ]
   },
   {
@@ -2342,10 +2342,10 @@ ICA.addUnit({
    level:3,
    q:"An offer says, “The cable is free for your country.” Which question is the most useful next step?",
    options:[
-    {t:"“What color will the landing station have?”", why:"This makes no difference to the service."},
-    {t:"“Which networks may connect, and at what price?”", ok:true, why:"The later cost for people depends on this."},
-    {t:"“Can we also have a second free cable next year?”", why:"First understand the conditions of this one."},
-    {t:"“Why don’t you build it in another country?”", why:"This could end the talks, and it brings no facts."}
+    {t:"“What color will the landing station have?”", why:"The color makes no difference to the service."},
+    {t:"“Which networks may connect, and at what price?”", ok:true, why:"The answer tells you what people may have to pay later."},
+    {t:"“Can we also have a second free cable next year?”", why:"First you should understand the conditions for this cable."},
+    {t:"“Why don’t you build it in another country?”", why:"This question could end the talks, and you wouldn’t learn any facts from it."}
    ]
   },
   {
@@ -2354,10 +2354,10 @@ ICA.addUnit({
    level:3,
    q:"Two people disagree about platforms that own cables. Both accept that prices fell. What is their disagreement probably about?",
    options:[
-    {t:"Whether prices can be measured in money at all", why:"Both have accepted the price figures."},
-    {t:"How much power one company should have", ok:true, why:"They share the fact, and they weigh power differently."},
-    {t:"Whether cables are placed under the sea", why:"This is a known fact."},
-    {t:"Whether the lower prices are real", why:"The question says that both accept them."}
+    {t:"Whether prices can be measured in money at all", why:"Both people have accepted the price figures, so they don’t disagree about measuring prices."},
+    {t:"How much power one company should have", ok:true, why:"They agree on the facts, but they don’t agree on how much power is too much."},
+    {t:"Whether cables are placed under the sea", why:"Everyone knows that these cables are under the sea."},
+    {t:"Whether the lower prices are real", why:"Both people accept that the prices fell. The question says so."}
    ]
   },
   {
@@ -2366,10 +2366,10 @@ ICA.addUnit({
    level:1,
    q:"What is an open standard?",
    options:[
-    {t:"A program that costs nothing to download", why:"A free program can still use a secret format."},
-    {t:"A product that is sold in almost every country", why:"Sales don’t make a rule open."},
-    {t:"A shared rule that anyone can read and use", ok:true, why:"Different makers can follow it and work together."},
-    {t:"A quality mark on the box of a device", why:"A mark may say that a device follows a rule. It isn’t the rule."}
+    {t:"A program that costs nothing to download", why:"A program can be free and still use a secret format."},
+    {t:"A product that is sold in almost every country", why:"A product can sell everywhere and still have secret rules."},
+    {t:"A shared rule that anyone can read and use", ok:true, why:"Different makers can follow the same rule, so their products work together."},
+    {t:"A quality mark on the box of a device", why:"The mark may say that a device follows a rule, but it isn’t the rule itself."}
    ]
   },
   {
@@ -2378,10 +2378,10 @@ ICA.addUnit({
    level:1,
    q:"What did CERN do on April 30, 1993?",
    options:[
-    {t:"It sold the web to a group of large computer companies", why:"No sale was made. Nobody had to pay."},
-    {t:"It closed the web to people outside science", why:"The opposite happened: it was opened to everyone."},
-    {t:"It chose OSI as the standard for the web", why:"The web runs on the internet’s own rules."},
-    {t:"It let anyone use the web’s software for free", ok:true, why:"It put the software in the public domain."}
+    {t:"It sold the web to a group of large computer companies", why:"CERN didn’t sell the web, and nobody had to pay for it."},
+    {t:"It closed the web to people outside science", why:"It was the other way around. CERN opened the web to everyone."},
+    {t:"It chose OSI as the standard for the web", why:"The web doesn’t use OSI. It runs on the internet’s own rules."},
+    {t:"It let anyone use the web’s software for free", ok:true, why:"CERN put the web’s software in the public domain."}
    ]
   },
   {
@@ -2390,10 +2390,10 @@ ICA.addUnit({
    level:2,
    q:"A clinic wants to change its patient software in five years. What should it ask for today?",
    options:[
-    {t:"Export of all data in a common format", ok:true, why:"Then another program can read the data later."},
-    {t:"A bigger screen for each reception desk", why:"This doesn’t help it to leave."},
-    {t:"The names of all the programmers who wrote the software", why:"Names don’t make the files readable."},
-    {t:"A lower price for the first month", why:"This may be nice, but it doesn’t keep the exit open."}
+    {t:"Export of all data in a common format", ok:true, why:"If the clinic can take its data with it, another program can read the data later."},
+    {t:"A bigger screen for each reception desk", why:"A bigger screen won’t help the clinic to change its software."},
+    {t:"The names of all the programmers who wrote the software", why:"Even if the clinic knows the names, it still can’t read the files."},
+    {t:"A lower price for the first month", why:"A low price is nice, but it doesn’t make it easier to leave later."}
    ]
   },
   {
@@ -2402,10 +2402,10 @@ ICA.addUnit({
    level:2,
    q:"A browser with secret parts shows web pages that follow public rules. How would you describe it?",
    options:[
-    {t:"Open source, because the web is open", why:"The code of this browser isn’t public."},
-    {t:"A closed product that follows open standards", ok:true, why:"The two things are separate, and here they go together."},
-    {t:"Illegal, because the web must stay free", why:"Companies may build closed products on open rules."},
-    {t:"A closed standard that uses open products", why:"It is the other way around."}
+    {t:"Open source, because the web is open", why:"This browser has secret parts, so it isn’t open source."},
+    {t:"A closed product that follows open standards", ok:true, why:"A product can be closed and still follow open standards. This browser does both."},
+    {t:"Illegal, because the web must stay free", why:"Companies are allowed to build closed products on open rules."},
+    {t:"A closed standard that uses open products", why:"It’s the other way around. The rules are open, and the product is closed."}
    ]
   },
   {
@@ -2414,14 +2414,14 @@ ICA.addUnit({
    level:3,
    q:"“OSI failed because governments always choose badly.” What does this claim leave out?",
    options:[
-    {t:"The fact that no government ever supported OSI", why:"Governments in the US and Europe did support it."},
-    {t:"The rule that all good standards must come from the military", why:"There is no such rule."},
+    {t:"The fact that no government ever supported OSI", why:"Governments in the US and Europe did support OSI."},
+    {t:"The rule that all good standards must come from the military", why:"There’s no rule like that."},
     {
      t:"Committee fights, and a rival that already worked",
      ok:true,
-     why:"Several causes came together, and official support wasn’t one of the weak points."
+     why:"OSI had several problems at once, and a lack of official support wasn’t one of them."
     },
-    {t:"The date when the first QR code was printed", why:"This belongs to a different story."}
+    {t:"The date when the first QR code was printed", why:"The QR code has nothing to do with OSI."}
    ]
   },
   {
@@ -2430,10 +2430,10 @@ ICA.addUnit({
    level:3,
    q:"Which finding would most weaken the argument that a charger law slows down new ideas?",
    options:[
-    {t:"Most people in Europe own more than one device", why:"This says nothing about new ideas."},
-    {t:"The law has more pages than an older one", why:"Length doesn’t show an effect on inventions."},
-    {t:"Better chargers reached Europe as early as other regions", ok:true, why:"Then the feared delay didn’t happen."},
-    {t:"Many buyers like the color of their new cable", why:"Liking a color isn’t evidence about delay."}
+    {t:"Most people in Europe own more than one device", why:"The number of devices says nothing about new ideas."},
+    {t:"The law has more pages than an older one", why:"A long law doesn’t have to slow down inventions."},
+    {t:"Better chargers reached Europe as early as other regions", ok:true, why:"Critics feared a delay. If better chargers came just as early, the delay didn’t happen."},
+    {t:"Many buyers like the color of their new cable", why:"The color of a cable doesn’t show whether new ideas came later."}
    ]
   },
   {
@@ -2442,10 +2442,10 @@ ICA.addUnit({
    level:1,
    q:"What does net neutrality ask of an internet provider?",
    options:[
-    {t:"To give every customer exactly the same speed", why:"Customers may pay for different speeds."},
-    {t:"To treat all legal data in the same way", ok:true, why:"The sender, the content and the app make no difference."},
-    {t:"To offer internet access for free", why:"The principle says nothing about free access."},
-    {t:"To store a copy of every message", why:"This would be a question of privacy, not of neutrality."}
+    {t:"To give every customer exactly the same speed", why:"Customers may pay for different speeds, and that’s allowed."},
+    {t:"To treat all legal data in the same way", ok:true, why:"It should make no difference who sent the data, what’s in it or which app it’s for."},
+    {t:"To offer internet access for free", why:"Net neutrality doesn’t ask anyone to give internet access away for free."},
+    {t:"To store a copy of every message", why:"This would be a question about privacy, not about neutrality."}
    ]
   },
   {
@@ -2454,10 +2454,10 @@ ICA.addUnit({
    level:1,
    q:"What is zero rating?",
    options:[
-    {t:"Giving a website zero stars in a review", why:"The word “rating” means charging here, not reviewing."},
-    {t:"Not counting certain services toward a data plan", ok:true, why:"The user pays nothing for the data of these services."},
-    {t:"A connection that has completely stopped working", why:"The service works normally."},
-    {t:"Hiding a website from search results", why:"This is about visibility. Zero rating is about price."}
+    {t:"Giving a website zero stars in a review", why:"The word “rating” is about charging money here, not about reviews."},
+    {t:"Not counting certain services toward a data plan", ok:true, why:"The user doesn’t pay for the data that these services use."},
+    {t:"A connection that has completely stopped working", why:"With zero rating, the service works normally."},
+    {t:"Hiding a website from search results", why:"This decides whether people can find a site. Zero rating is about the price of data."}
    ]
   },
   {
@@ -2466,10 +2466,10 @@ ICA.addUnit({
    level:2,
    q:"A provider slows down all video by the same amount for two hours, because a cable broke. How would most neutrality rules see this?",
    options:[
-    {t:"As forbidden, because nothing may ever be slowed", why:"Most rules allow reasonable management."},
-    {t:"As zero rating, because the data arrives later", why:"Zero rating is about the price of data."},
+    {t:"As forbidden, because nothing may ever be slowed", why:"Most rules allow a provider to manage its traffic in a reasonable way."},
+    {t:"As zero rating, because the data arrives later", why:"Zero rating is about the price of data, not about its speed."},
     {t:"As a paid fast lane for the other services", why:"Nobody paid to be faster."},
-    {t:"As allowed: technical, short and equal for all", ok:true, why:"It doesn’t favor one company."}
+    {t:"As allowed: technical, short and equal for all", ok:true, why:"The slowdown has a technical reason and ends soon. It’s the same for all video, so no company has an advantage."}
    ]
   },
   {
@@ -2479,9 +2479,9 @@ ICA.addUnit({
    q:"What did the US appeals court decide on January 2, 2025?",
    options:[
     {t:"The agency lacks the power to make these rules", ok:true, why:"The court read the law in this way and struck down the rules of 2024."},
-    {t:"Net neutrality is a bad idea for the whole country", why:"The court judged the agency’s power, not whether the idea is good."},
-    {t:"States must remove all their own rules at once", why:"States such as California kept theirs."},
-    {t:"Phone companies must pay Netflix", why:"Payments between companies weren’t the subject."}
+    {t:"Net neutrality is a bad idea for the whole country", why:"The court judged the agency’s power. It didn’t say whether net neutrality is a good idea."},
+    {t:"States must remove all their own rules at once", why:"States such as California kept their own rules."},
+    {t:"Phone companies must pay Netflix", why:"The case wasn’t about payments between companies."}
    ]
   },
   {
@@ -2490,14 +2490,14 @@ ICA.addUnit({
    level:3,
    q:"A person says, “Zero rating is bad in Colombia and good in South Africa? That makes no sense!” What is the best answer?",
    options:[
-    {t:"Explain that rich countries always decide this better", why:"Neither wealth nor a “better” country explains the difference."},
-    {t:"Agree, because two courts gave opposite judgments", why:"South Africa’s step was a government direction, not a judgment."},
+    {t:"Explain that rich countries always decide this better", why:"The countries’ wealth doesn’t explain the difference, and neither does the idea that one is “better”."},
+    {t:"Agree, because two courts gave opposite judgments", why:"South Africa’s step wasn’t a judgment. It was a direction from the government."},
     {
      t:"Ask who chose the sites, why, and for how long",
      ok:true,
-     why:"Companies chose apps for business; a state chose public sites in an emergency."
+     why:"In one case, companies chose apps for business. In the other, a state chose public sites in an emergency."
     },
-    {t:"Say that both cases were about the same free app", why:"The cases were about different kinds of services."}
+    {t:"Say that both cases were about the same free app", why:"The two cases were about different kinds of services."}
    ]
   },
   {
@@ -2506,13 +2506,13 @@ ICA.addUnit({
    level:3,
    q:"Which study would help most to judge the claim “Network fees bring better networks to villages”?",
    options:[
-    {t:"A survey on how many people in villages and cities like watching films online", why:"Liking films isn’t a measure of networks."},
-    {t:"The profits of one video company in a single year", why:"This shows money in one place, and nothing about villages."},
-    {t:"A count of articles in which the claim appears", why:"A claim that is repeated isn’t proved."},
+    {t:"A survey on how many people in villages and cities like watching films online", why:"This tells you what people like to watch, but not how good their networks are."},
+    {t:"The profits of one video company in a single year", why:"You’d see how much one company earned, but you’d learn nothing about villages."},
+    {t:"A count of articles in which the claim appears", why:"A claim can be repeated many times and still be unproved."},
     {
      t:"Village networks before and after a fee, next to places without one",
      ok:true,
-     why:"It compares the same kind of places and shows change over time."
+     why:"This study compares similar places, and it shows what changed over time."
     }
    ]
   },
@@ -2522,10 +2522,10 @@ ICA.addUnit({
    level:1,
    q:"What does “throttling” mean?",
    options:[
-    {t:"Deleting one post at its source", why:"This is removal."},
-    {t:"Closing the way to one website or app", why:"This is blocking."},
-    {t:"Making a connection slow on purpose", ok:true, why:"Small messages may still pass, while pictures and calls fail."},
-    {t:"Repairing a cable under the sea", why:"A repair makes the connection better."}
+    {t:"Deleting one post at its source", why:"This is called removal."},
+    {t:"Closing the way to one website or app", why:"This is called blocking."},
+    {t:"Making a connection slow on purpose", ok:true, why:"Small messages may still get through, but pictures and calls fail."},
+    {t:"Repairing a cable under the sea", why:"A repair makes the connection better, and throttling makes it worse."}
    ]
   },
   {
@@ -2534,10 +2534,10 @@ ICA.addUnit({
    level:1,
    q:"What does “proportionality” ask about a restriction?",
    options:[
-    {t:"Is the restriction popular with voters?", why:"A popular step can still harm too many people."},
-    {t:"Do other countries have about the same number of cases?", why:"The test looks at this case and its reasons."},
-    {t:"Is the harm in balance with the aim?", ok:true, why:"It looks at the area, the time and the people affected."},
-    {t:"Does the restriction cost less than last year’s?", why:"Money isn’t the main question here."}
+    {t:"Is the restriction popular with voters?", why:"Voters may like a step that still harms too many people."},
+    {t:"Do other countries have about the same number of cases?", why:"The test looks at this case and the reasons for it, not at other countries."},
+    {t:"Is the harm in balance with the aim?", ok:true, why:"To answer this, you look at the area, the time and the people who are affected."},
+    {t:"Does the restriction cost less than last year’s?", why:"The test isn’t mainly about money."}
    ]
   },
   {
@@ -2546,10 +2546,10 @@ ICA.addUnit({
    level:2,
    q:"A government blocks one site after a judge’s public order under a clear law. The owner can appeal. Which statement is the most careful?",
    options:[
-    {t:"It passes question 1; now look at the other three", ok:true, why:"A clear law is a good start, and the test isn’t finished."},
-    {t:"It is lawful, because a judge signed the order in public", why:"The aim, the need and the proportion still matter."},
-    {t:"It is censorship, so the test isn’t needed", why:"The word is a judgment. The test helps to give reasons."},
-    {t:"It is a shutdown of the country’s internet", why:"Only one site is blocked."}
+    {t:"It passes question 1; now look at the other three", ok:true, why:"A clear law is a good start, but there are still three questions to answer."},
+    {t:"It is lawful, because a judge signed the order in public", why:"A judge’s order isn’t enough. You still have to ask about the aim, the need and the proportion."},
+    {t:"It is censorship, so the test isn’t needed", why:"“Censorship” is already a judgment. The test helps you to give reasons for it."},
+    {t:"It is a shutdown of the country’s internet", why:"The government blocked only one site, so this isn’t a shutdown."}
    ]
   },
   {
@@ -2558,10 +2558,10 @@ ICA.addUnit({
    level:2,
    q:"A report says, “Shutdowns rose from 304 to 313.” Which question is the most useful?",
    options:[
-    {t:"Who designed the cover of the report?", why:"The design doesn’t change the count."},
+    {t:"Who designed the cover of the report?", why:"The cover has nothing to do with the count."},
     {t:"Why isn’t the number exactly 310?", why:"A round number wouldn’t be better evidence."},
-    {t:"Is 313 an even or an odd number?", why:"This has no meaning for the topic."},
-    {t:"Did the way of counting stay the same?", ok:true, why:"Better detection can raise a number without more events."}
+    {t:"Is 313 an even or an odd number?", why:"It makes no difference to the topic whether the number is even or odd."},
+    {t:"Did the way of counting stay the same?", ok:true, why:"If people get better at finding shutdowns, the number can go up without more shutdowns."}
    ]
   },
   {
@@ -2572,15 +2572,15 @@ ICA.addUnit({
    options:[
     {
      t:"Yes, because the violence and the shutdown happened in the same city at the same time",
-     why:"Things can happen together without one causing the other."
+     why:"Two things can happen together without one causing the other."
     },
     {
      t:"Perhaps, but the state may have cut the net because it expected violence",
      ok:true,
-     why:"The cause could run in the other direction, so we need comparisons."
+     why:"It could be the other way around, so we need comparisons to find out."
     },
-    {t:"No, because the internet has no influence on people", why:"This goes too far. It can influence events in several ways."},
-    {t:"This can be decided only by the government’s own report", why:"Independent evidence is needed, too."}
+    {t:"No, because the internet has no influence on people", why:"This goes too far, because the internet can influence events in several ways."},
+    {t:"This can be decided only by the government’s own report", why:"We also need evidence that doesn’t come from the government."}
    ]
   },
   {
@@ -2589,10 +2589,10 @@ ICA.addUnit({
    level:3,
    q:"What do the judgments on Togo (2020) and RT France (2022) have in common?",
    options:[
-    {t:"Both courts ended the restriction on the same day", why:"The EU ban stayed, and Togo’s shutdown was already over."},
-    {t:"Both courts asked if a legal basis existed", ok:true, why:"Togo had none. The EU court found one and went on to the next questions."},
-    {t:"Both courts said that security is never a good reason for a limit", why:"Both accepted it as a possible aim."},
-    {t:"Both courts found for the media organizations", why:"RT France lost its case."}
+    {t:"Both courts ended the restriction on the same day", why:"The EU ban stayed in place, and Togo’s shutdown was already over."},
+    {t:"Both courts asked if a legal basis existed", ok:true, why:"In Togo there was no legal basis. The EU court found one and went on to the next questions."},
+    {t:"Both courts said that security is never a good reason for a limit", why:"Both courts accepted security as a possible aim."},
+    {t:"Both courts found for the media organizations", why:"RT France is a media organization, and it lost its case."}
    ]
   },
   {
@@ -2601,10 +2601,10 @@ ICA.addUnit({
    level:1,
    q:"What does “internet fragmentation” mean?",
    options:[
-    {t:"A large file is sent in many small pieces", why:"This is how data normally travels. It isn’t a split of the net."},
-    {t:"A cable breaks and must be repaired", why:"A repair ends the problem in days or weeks."},
-    {t:"Old websites are deleted to save space", why:"This has nothing to do with splitting networks."},
-    {t:"The net splits into parts that connect less well", ok:true, why:"It can happen by companies, by governments or in the technical rules."}
+    {t:"A large file is sent in many small pieces", why:"Data normally travels in small pieces. That doesn’t split the net."},
+    {t:"A cable breaks and must be repaired", why:"A broken cable is repaired in days or weeks, so the problem ends."},
+    {t:"Old websites are deleted to save space", why:"Deleting old websites doesn’t split any networks."},
+    {t:"The net splits into parts that connect less well", ok:true, why:"Companies, governments or changes in the technical rules can cause this."}
    ]
   },
   {
@@ -2613,10 +2613,10 @@ ICA.addUnit({
    level:1,
    q:"Which of these is a split by a **company**?",
    options:[
-    {t:"A film is missing in your country for lack of a license", ok:true, why:"A contract, not the state, decides."},
-    {t:"A court orders providers to block a site", why:"This comes from the state."},
+    {t:"A film is missing in your country for lack of a license", ok:true, why:"The company has no license, so its contract decides this, not the state."},
+    {t:"A court orders providers to block a site", why:"A court is part of the state, so this isn’t a company’s decision."},
     {t:"Two regions of the world use different systems of addresses", why:"This would be a technical split."},
-    {t:"A ministry cuts mobile data in a province", why:"This is an act of government."}
+    {t:"A ministry cuts mobile data in a province", why:"A ministry is part of the government, so this isn’t a company’s decision."}
    ]
   },
   {
@@ -2627,11 +2627,11 @@ ICA.addUnit({
    options:[
     {
      t:"It is a technical split, because storing data is a technical matter",
-     why:"The law decides where data is stored. It doesn’t change the shared rules."
+     why:"The law decides where the data is stored, but it doesn’t change the shared technical rules."
     },
-    {t:"It is a government-level split; the basic rules still work", ok:true, why:"The app still uses the same names, addresses and rules."},
-    {t:"It isn’t a split at all, because the law is national", why:"Drake, Cerf and Kleinwächter count such laws as a kind of splitting."},
-    {t:"It is a split by a company, because an app is involved", why:"The company acts because of a law."}
+    {t:"It is a government-level split; the basic rules still work", ok:true, why:"The app still uses the same names, addresses and rules as before."},
+    {t:"It isn’t a split at all, because the law is national", why:"Drake, Cerf and Kleinwächter count laws like this as a kind of splitting."},
+    {t:"It is a split by a company, because an app is involved", why:"The company only does this because the law tells it to."}
    ]
   },
   {
@@ -2641,9 +2641,9 @@ ICA.addUnit({
    q:"In the roundtable, why does “neighbors are told a day before” fail?",
    options:[
     {t:"A doesn’t want to receive any warnings from other countries", why:"A wants a warning very much."},
-    {t:"The company has no telephone for the call", why:"The company’s limit is about who gives the order, and in what form."},
-    {t:"B can’t accept a duty to warn before an emergency", ok:true, why:"Its limit rules out a warning in advance."},
-    {t:"C can’t read the language of the others", why:"Nothing in the role says this."}
+    {t:"The company has no telephone for the call", why:"The company’s limit is about who gives the order and in what form."},
+    {t:"B can’t accept a duty to warn before an emergency", ok:true, why:"B says that it can’t warn anyone in advance, so it can’t accept this rule."},
+    {t:"C can’t read the language of the others", why:"The role doesn’t say anything like this about C."}
    ]
   },
   {
@@ -2652,14 +2652,14 @@ ICA.addUnit({
    level:3,
    q:"One side says, “Blocking has increased.” Another says, “The networks still connect.” What is the best comment?",
    options:[
-    {t:"One of them must be lying about the facts", why:"The two facts don’t exclude each other."},
-    {t:"The second claim proves that blocking a service is harmless to people", why:"People who lose a service are still affected."},
+    {t:"One of them must be lying about the facts", why:"Both facts can be true at the same time."},
+    {t:"The second claim proves that blocking a service is harmless to people", why:"When people lose a service, it still affects them."},
     {
      t:"Both can be true, because they describe different levels",
      ok:true,
-     why:"One speaks about governments’ rules, the other about the technical base."
+     why:"One side is talking about what governments do, and the other about the technical base."
     },
-    {t:"The first claim proves that the cables were cut", why:"Blocking works without cutting any cable."}
+    {t:"The first claim proves that the cables were cut", why:"A government can block a site without cutting any cable."}
    ]
   },
   {
@@ -2668,10 +2668,10 @@ ICA.addUnit({
    level:3,
    q:"All five sides sign the model rule. What does this show?",
    options:[
-    {t:"Each side can accept it; it may still be unfair to others", ok:true, why:"People who weren’t at the table may lose."},
-    {t:"The rule is the best possible one for all users of the internet", why:"An agreement shows acceptance, not perfection."},
-    {t:"Every side reached its whole goal", why:"Each one gave something up."},
-    {t:"No country will ever cut its connection again", why:"The rule allows cuts under conditions."}
+    {t:"Each side can accept it; it may still be unfair to others", ok:true, why:"Some people weren’t at the table, and the rule may be bad for them."},
+    {t:"The rule is the best possible one for all users of the internet", why:"The five sides can live with the rule, but that doesn’t make it perfect."},
+    {t:"Every side reached its whole goal", why:"Every side gave something up to reach the agreement."},
+    {t:"No country will ever cut its connection again", why:"The rule still allows cuts, but only under certain conditions."}
    ]
   }
  ],

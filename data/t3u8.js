@@ -296,16 +296,16 @@ ICA.addUnit({
             {
               t:"Run `library(tidyverse)` at the start of the session",
               ok:true,
-              why:"Right. (`library(dplyr)` also works.) Installing puts the package on the computer once; loading makes its functions available in each new session. A restart forgets what was loaded."
+              why:"Installing puts the package on the computer once, but you have to load it in each new session. When Kaito restarted R, it forgot what was loaded. (`library(dplyr)` also works.)"
             },
             {
               t:"Run `install.packages(\"tidyverse\")` again to reinstall it",
-              why:"It’s already installed, so reinstalling doesn’t help: he’d still need `library()` afterwards. The missing step is loading, not installing."
+              why:"The tidyverse is already installed, so reinstalling won’t help. Kaito would still need `library()` afterwards, because the missing step is loading."
             },
             {t:"Use `Mutate()` with a capital M", why:"R names are case-sensitive, and the function is `mutate()` in lower case. The problem is that dplyr isn’t loaded."},
             {
               t:"Convert survey to a tibble first",
-              why:"`mutate()` works on ordinary data frames too. R can’t find the function at all, which means the package isn’t loaded."
+              why:"`mutate()` works on ordinary data frames too. R can’t find the function at all, and that means the package isn’t loaded."
             }
           ],
           after:1
@@ -317,14 +317,14 @@ ICA.addUnit({
           answer:3,
           tol:0,
           unit:"rows",
-          why:"The comma means *and*: the row must be in group A **and** have at least 4 hours. That’s ids 2 (5 h), 5 (4 h) and 7 (7 h): 3 rows.",
+          why:"The comma means *and*, so the row must be in group A **and** have at least 4 hours. Ids 2 (5 h), 5 (4 h) and 7 (7 h) fit, so you get 3 rows.",
           wrongs:[
-            {v:2, tol:0, why:"That’s the count for `hours > 4`. `>=` includes exactly 4, so person 5 counts."},
-            {v:6, tol:0, why:"That’s every row in group A. The second condition also has to be TRUE."},
+            {v:2, tol:0, why:"You’d get 2 rows with `hours > 4`. `>=` also includes 4 itself, so person 5 counts."},
+            {v:6, tol:0, why:"6 is every row in group A. The second condition also has to be TRUE."},
             {
               v:7,
               tol:0,
-              why:"That’s how many people *in the whole survey* have 4 or more hours, as if the group condition were ignored. (Reading the comma as “or” would give 10: all 6 in group A plus 4 more from B.)"
+              why:"7 people *in the whole survey* have 4 or more hours, so you left out the group condition. (If the comma meant “or”, you’d get 10: all 6 in group A plus 4 more from B.)"
             }
           ],
           after:3
@@ -337,9 +337,9 @@ ICA.addUnit({
           mono:true,
           parts:[
             "filter(",
-            {t:"survey", flag:false, why:"The data frame goes first. That’s correct."},
+            {t:"survey", flag:false, why:"It’s right to put the data frame first."},
             ", ",
-            {t:"group = \"A\"", flag:true, why:"One `=` names an argument; it doesn’t compare. Use `group == \"A\"`."},
+            {t:"group = \"A\"", flag:true, why:"One `=` names an argument and doesn’t compare anything. Use `group == \"A\"`."},
             ", ",
             {
               t:"answer == \"Yes\" | \"Unsure\"",
@@ -347,7 +347,7 @@ ICA.addUnit({
               why:"`| \"Unsure\"` doesn’t compare anything. Write `answer == \"Yes\" | answer == \"Unsure\"`, or `answer %in% c(\"Yes\", \"Unsure\")`."
             },
             ", ",
-            {t:"hours >= 0", flag:false, why:"This condition is pointless, because everyone has 0 or more hours. But it isn’t a mistake: it keeps every row."},
+            {t:"hours >= 0", flag:false, why:"Everyone has 0 or more hours, so Mei doesn’t need this condition. But it isn’t a mistake, because it keeps every row."},
             ")"
           ],
           after:3
@@ -360,10 +360,10 @@ ICA.addUnit({
             {
               t:"The missing age makes the condition NA",
               ok:true,
-              why:"Exactly. R can’t tell whether a missing age is over 30, and brackets turn an NA condition into a row of NAs. `filter()` and `subset()` treat NA as “don’t keep”; plain brackets don’t. `which(d$age > 30)` or `subset()` avoids the surprise."
+              why:"R can’t tell whether a missing age is over 30, and brackets turn an NA condition into a row of NAs. `filter()` and `subset()` leave out rows with NA, but plain brackets don’t. With `which(d$age > 30)` or `subset()`, Tomás won’t get the extra row."
             },
-            {t:"The file is corrupted and needs to be read again", why:"Nothing is wrong with the file; this is how bracket subsetting treats missing values."},
-            {t:"He forgot the comma inside the brackets", why:"The comma is there: `d[d$age > 30, ]`. Without it he’d get an error about columns, not an NA row."},
+            {t:"The file is corrupted and needs to be read again", why:"There’s nothing wrong with the file. Brackets treat missing values this way."},
+            {t:"He forgot the comma inside the brackets", why:"The comma is there: `d[d$age > 30, ]`. Without it, Tomás would get an error about columns, not a row of NAs."},
             {t:"`>` can’t be used with ages; he needs `>=`", why:"`>` works fine with numbers. The extra row comes from the missing value."}
           ],
           after:3
@@ -388,11 +388,11 @@ ICA.addUnit({
           buckets:["Runs in the Data Lab", "Needs the tidyverse"],
           items:[
             {t:"`subset(d, age >= 30)`", b:0, why:"`subset()` is part of base R."},
-            {t:"`filter(survey, age >= 30)`", b:1, why:"This `filter()` comes from dplyr. (Base R’s own `filter()` does something else entirely.)"},
+            {t:"`filter(survey, age >= 30)`", b:1, why:"This `filter()` comes from dplyr. (Base R has its own `filter()`, but it does something else.)"},
             {t:"`d[order(-d$score), ]`", b:0, why:"Square brackets and `order()` are base R."},
-            {t:"`read_csv(\"survey.csv\")`", b:1, why:"`read_csv()` with an underscore is from readr. Base R’s is `read.csv()` with a dot."},
+            {t:"`read_csv(\"survey.csv\")`", b:1, why:"`read_csv()` with an underscore comes from readr. The one in base R is `read.csv()` with a dot."},
             {t:"`arrange(survey, desc(score))`", b:1, why:"`arrange()` and `desc()` are dplyr functions."},
-            {t:"`d[, c(\"id\", \"score\")]`", b:0, why:"Picking columns by name in brackets is base R."}
+            {t:"`d[, c(\"id\", \"score\")]`", b:0, why:"You can pick columns by name in brackets with base R alone."}
           ],
           after:5
         },
@@ -409,13 +409,13 @@ ICA.addUnit({
             [
               "`select(d, id, score)`",
               "`d[, c(\"id\", \"score\")]`",
-              "The space before the comma means all rows; the names pick the columns."
+              "The empty space before the comma means all rows, and the names pick the columns."
             ],
-            ["`arrange(d, score)`", "`d[order(d$score), ]`", "`order()` gives row positions from smallest to largest score."],
+            ["`arrange(d, score)`", "`d[order(d$score), ]`", "`order()` gives the row positions from the smallest to the largest score."],
             [
               "`arrange(d, desc(score))`",
               "`d[order(-d$score), ]`",
-              "The minus sign reverses the order of a number column: largest first."
+              "The minus sign reverses the order of a number column, so the largest score comes first."
             ]
           ],
           after:5
@@ -639,17 +639,17 @@ ICA.addUnit({
             {
               t:"The same columns, but `hours` now holds minutes (hours × 60)",
               ok:true,
-              why:"Right. Reusing an existing column name replaces that column. No new column is added and no warning is given."
+              why:"If you use the name of an existing column, `mutate()` replaces that column. It doesn’t add a new one, and it doesn’t warn you."
             },
             {
               t:"A new seventh column called `hours`, placed next to the old `hours` column",
-              why:"A data frame can’t hold two columns with the same name this way; mutate() overwrites the existing one."
+              why:"`mutate()` overwrites the existing column. A data frame can’t hold two columns with the same name this way."
             },
             {
               t:"An error, because hours already exists",
-              why:"No error: replacing a column is allowed, which is why you should choose a new name unless you mean to overwrite."
+              why:"You’re allowed to replace a column, so there’s no error. That’s why you should choose a new name unless you want to overwrite."
             },
-            {t:"The original survey is changed too", why:"mutate() returns a new tibble; `survey` itself stays the same. Only `survey2` has the change."}
+            {t:"The original survey is changed too", why:"`mutate()` returns a new tibble, and `survey` itself stays the same. Only `survey2` has the change."}
           ],
           after:0
         },
@@ -660,11 +660,11 @@ ICA.addUnit({
           answer:1,
           tol:0.006,
           unit:"hours per day",
-          why:"hours_year = 7 × 52 = 364. hours_day = 364 ÷ 365 = 0.997…, which is 1.00 to two decimal places. Inside one mutate(), the second column can use the first.",
+          why:"hours_year = 7 × 52 = 364, and hours_day = 364 ÷ 365 = 0.997…, which is 1.00 to two decimal places. Inside one mutate(), the second column can use the first.",
           wrongs:[
-            {v:364, tol:0.5, why:"That’s hours_year, the first new column. hours_day divides it by 365."},
-            {v:0.02, tol:0.006, why:"That’s 7 ÷ 365: weekly hours divided by days in a year, skipping the × 52 step."},
-            {v:7, tol:0.01, why:"That’s the weekly hours you started with."}
+            {v:364, tol:0.5, why:"364 is hours_year, the first new column. Divide it by 365 to get hours_day."},
+            {v:0.02, tol:0.006, why:"You divided 7 by 365. The code first multiplies the weekly hours by 52."},
+            {v:7, tol:0.01, why:"7 is the number of weekly hours that you started with."}
           ],
           after:0
         },
@@ -676,16 +676,16 @@ ICA.addUnit({
             {
               t:"`transform()` can’t use a column it makes in the same call",
               ok:true,
-              why:"Right. `transform()` works from the original data, where `mins` doesn’t exist yet. Make `mins` first in its own step, or write `per_day = hours * 60 / 7`. (dplyr’s `mutate()` allows it.)"
+              why:"`transform()` works from the original data, and `mins` doesn’t exist there yet. Make `mins` first in its own step, or write `per_day = hours * 60 / 7`. (dplyr’s `mutate()` allows it.)"
             },
-            {t:"The column should be called `minutes`, not `mins`", why:"Any new name is allowed. The problem is that `per_day` uses `mins` before it exists."},
+            {t:"The column should be called `minutes`, not `mins`", why:"You can choose any new name. The problem is that `per_day` uses `mins` before it exists."},
             {
               t:"`transform()` needs `<-` inside it instead of `=`",
-              why:"`transform()`, like `mutate()`, names new columns with `=`. Using `<-` inside it would cause other problems."
+              why:"`transform()` names new columns with `=`, like `mutate()`. If you used `<-` inside it, you’d get other problems."
             },
             {
               t:"`hours` must be written `survey$hours` inside `transform()`",
-              why:"Inside `transform()` you can use column names on their own, as in `subset()`. `hours * 60` works."
+              why:"Inside `transform()`, you can use column names on their own, as in `subset()`, so `hours * 60` works."
             }
           ],
           after:0
@@ -698,17 +698,17 @@ ICA.addUnit({
             [
               "Add a column of hours per year",
               "`survey$hours_year <- survey$hours * 52`",
-              "A calculation with `$` and `<-` adds a column, row by row."
+              "With `$` and `<-`, you add a column, and R does the calculation for every row."
             ],
             [
               "Label each score \"pass\" or \"retake\"",
               "`ifelse(survey$score >= 60, \"pass\", \"retake\")`",
-              "Two labels: one for TRUE, one for FALSE."
+              "There are two labels, so `ifelse()` fits. It gives one for TRUE and one for FALSE."
             ],
             [
               "Put ages into three bands",
               "`cut(survey$age, breaks = c(-Inf, 30, 45, Inf), …)`",
-              "`cut()` uses fence posts to make bands of numbers."
+              "You give `cut()` the fence posts, and it puts the numbers into bands."
             ],
             [
               "A new table with an extra column, leaving `survey` as it is",
@@ -726,14 +726,14 @@ ICA.addUnit({
             {
               t:"They’re labeled “30 to 44”: the first TRUE condition wins",
               ok:true,
-              why:"Right. 24 < 45 is TRUE, and case_when() checks conditions top to bottom and stops at the first TRUE. Put the narrower condition (`age < 30`) first."
+              why:"24 < 45 is TRUE. case_when() checks the conditions from top to bottom and stops at the first TRUE. Put the narrower condition (`age < 30`) first."
             },
             {
               t:"They’re labeled “under 30”, because R picks the most specific condition",
-              why:"R doesn’t judge which condition is more specific; it uses order. The first TRUE condition wins."
+              why:"R doesn’t check which condition is more specific. It goes in order, and the first TRUE condition wins."
             },
-            {t:"They get both labels", why:"Each row gets exactly one value: the one from the first matching condition."},
-            {t:"They get “45 and over”, the default", why:"The default is only used when no condition is TRUE. Here `age < 45` is TRUE."}
+            {t:"They get both labels", why:"Each row gets only one value, the one from the first condition that is TRUE."},
+            {t:"They get “45 and over”, the default", why:"R only uses the default when no condition is TRUE, and here `age < 45` is TRUE."}
           ],
           after:2
         },
@@ -744,11 +744,11 @@ ICA.addUnit({
           answer:6,
           tol:0,
           unit:"people",
-          why:"With `right = FALSE`, a band includes its lower post and stops before its upper one: 30 up to but not including 45. That is 31, 38, 33, 41, 36 and 30: **6** people. 45 goes into “45 and over”.",
+          why:"With `right = FALSE`, a band includes its lower post and stops before its upper one, so this one goes from 30 up to but not including 45. That’s 31, 38, 33, 41, 36 and 30: **6** people. 45 goes into “45 and over”.",
           wrongs:[
-            {v:5, tol:0, why:"That leaves out the 30-year-old. With `right = FALSE`, a value on a post goes into the band on its right, so 30 is in “30 to 44”."},
-            {v:7, tol:0, why:"That includes the 45-year-old. 45 is a post, and with `right = FALSE` it goes into the band on its right: “45 and over”."},
-            {v:4, tol:0, why:"4 is the number under 30 (24, 29, 27 and 22)."}
+            {v:5, tol:0, why:"You left out the 30-year-old. With `right = FALSE`, a value on a post goes into the band on its right, so 30 is in “30 to 44”."},
+            {v:7, tol:0, why:"You included the 45-year-old. 45 is a post, and with `right = FALSE` it goes into the band on its right, “45 and over”."},
+            {v:4, tol:0, why:"4 is the number of people under 30 (24, 29, 27 and 22)."}
           ],
           after:3
         }
@@ -953,10 +953,10 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps in order to make a pipeline that gives exactly the same result as `arrange(select(filter(survey, answer == \"Yes\"), id, score), desc(score))`.",
           items:[
-            {t:"`survey |>`", why:"Nested code is read from the inside out, and the innermost thing is the data."},
+            {t:"`survey |>`", why:"You read nested code from the inside out, and here the data are in the middle."},
             {t:"`filter(answer == \"Yes\") |>`", why:"filter() is the innermost function, so it runs first."},
-            {t:"`select(id, score) |>`", why:"select() wraps the filter() result, so it runs second."},
-            {t:"`arrange(desc(score))`", why:"arrange() is outermost: it runs last, and needs no pipe after it."}
+            {t:"`select(id, score) |>`", why:"select() goes around the result of filter(), so it runs second."},
+            {t:"`arrange(desc(score))`", why:"arrange() is the outermost function, so it runs last and doesn’t need a pipe after it."}
           ],
           after:0
         },
@@ -967,9 +967,9 @@ ICA.addUnit({
           answer:4.24,
           tol:0.006,
           unit:"",
-          why:"Read it with “then”: take x, then sum it (3 + 5 + 10 = 18), then take the square root: √18 ≈ **4.24**. The pipe runs the steps from left to right.",
+          why:"Read the pipe as “then”. Take x, then sum it (3 + 5 + 10 = 18), then take the square root: √18 ≈ **4.24**. The steps run from left to right.",
           wrongs:[
-            {v:7.13, tol:0.01, why:"That is `sum(sqrt(x))`, the steps in the other order: √3 + √5 + √10 ≈ 1.73 + 2.24 + 3.16. Here `sum()` comes first."},
+            {v:7.13, tol:0.01, why:"You did the steps in the other order, `sum(sqrt(x))`: √3 + √5 + √10 ≈ 1.73 + 2.24 + 3.16. Here `sum()` comes first."},
             {v:18, tol:0, why:"18 is the sum. The pipe then passes it on to `sqrt()`."}
           ],
           after:1
@@ -982,17 +982,17 @@ ICA.addUnit({
             {
               t:"`survey |> subset(group == \"B\") |> nrow()`",
               ok:true,
-              why:"Right. The innermost thing, `survey`, comes first. Then the inner function, `subset()`, then the outer one, `nrow()`."
+              why:"Start with the innermost thing, `survey`. Then comes the inner function, `subset()`, and then the outer one, `nrow()`."
             },
             {
               t:"`nrow() |> subset(group == \"B\") |> survey`",
-              why:"That is backwards: the data comes first, and the right side of `|>` must be a call. `survey` on its own is not a call."
+              why:"The order is backwards, because the data come first. The right side of `|>` must also be a call, and `survey` on its own isn’t one."
             },
             {
               t:"`survey |> nrow() |> subset(group == \"B\")`",
-              why:"That counts all the rows first (12), then tries to pick rows from a single number. The order of the steps matters."
+              why:"This counts all the rows first (12) and then tries to pick rows from a single number. The order of the steps matters."
             },
-            {t:"`subset(survey |> nrow(), group == \"B\")`", why:"This passes the number 12 into `subset()` as its data, so it fails. The steps are in the wrong order."}
+            {t:"`subset(survey |> nrow(), group == \"B\")`", why:"This gives `subset()` the number 12 as its data, so it fails. The steps are in the wrong order."}
           ],
           after:1
         },
@@ -1020,12 +1020,12 @@ ICA.addUnit({
             {
               t:"mutate(hours_day = hours_year / 365, hours_year = hours * 52)",
               flag:true,
-              why:"hours_day uses hours_year before it has been created. Inside mutate(), columns are made left to right: put hours_year first."
+              why:"hours_day uses hours_year before it exists. mutate() makes columns from left to right, so put hours_year first."
             },
             " |> ",
-            {t:"arrange(desc(hours_day))", flag:false, why:"This part is correct: it sorts the rows, largest first."},
+            {t:"arrange(desc(hours_day))", flag:false, why:"This part is correct. It sorts the rows with the largest first."},
             " |> ",
-            {t:"head", flag:true, why:"The native pipe needs a function call: `head()`, or `head(5)`. A bare `head` is an error with |>."}
+            {t:"head", flag:true, why:"The native pipe needs a function call, such as `head()` or `head(5)`. With |>, `head` without parentheses is an error."}
           ],
           after:2
         },
@@ -1035,16 +1035,16 @@ ICA.addUnit({
           q:"Which pipe does each statement describe? (Some are true of both.)",
           buckets:["Only |>", "Only %>%", "Both"],
           items:[
-            {t:"Works in R 4.1+ without loading any package", b:0, why:"`|>` is part of base R; `%>%` needs magrittr (loaded with the tidyverse)."},
+            {t:"Works in R 4.1+ without loading any package", b:0, why:"`|>` is part of base R, but `%>%` needs magrittr (loaded with the tidyverse)."},
             {
               t:"A bare function name without parentheses, as in `x %>% sum`, is allowed",
               b:1,
-              why:"magrittr accepts a bare function name. The built-in pipe requires a call: `x |> sum()`."
+              why:"magrittr accepts a function name without parentheses. The built-in pipe needs a call: `x |> sum()`."
             },
-            {t:"Uses `.` as the placeholder", b:1, why:"magrittr’s placeholder is a dot; the built-in pipe’s is `_`."},
+            {t:"Uses `.` as the placeholder", b:1, why:"magrittr’s placeholder is a dot, and the built-in pipe uses `_`."},
             {t:"Uses `_`, which must be a named argument", b:0, why:"Since R 4.2.0, `|>` accepts `_` as in `data = _`."},
-            {t:"Passes the left side as the first argument", b:2, why:"That’s the main job of both pipes."},
-            {t:"Works in the Data Lab", b:0, why:"The lab is base R, so `|>` works there; magrittr isn’t available."}
+            {t:"Passes the left side as the first argument", b:2, why:"Both pipes pass the left side on as the first argument. That’s the main reason to use them."},
+            {t:"Works in the Data Lab", b:0, why:"The lab has only base R, so `|>` works there. magrittr isn’t available."}
           ],
           after:4
         }
@@ -1266,11 +1266,11 @@ ICA.addUnit({
           answer:69.5,
           tol:0.05,
           unit:"points",
-          why:"55 + 78 + 49 + 72 + 88 + 75 = 417, and 417 ÷ 6 = 69.5. group_by() makes summarize() compute this separately for each group.",
+          why:"55 + 78 + 49 + 72 + 88 + 75 = 417, and 417 ÷ 6 = 69.5. Because of group_by(), summarize() works out the mean for each group separately.",
           wrongs:[
-            {v:67.4, tol:0.1, why:"67.4 is the mean of all 12 people, as if group_by() were missing."},
-            {v:73.5, tol:0.05, why:"73.5 is the median of group B (the middle of 72 and 75). The code asks for mean()."},
-            {v:417, tol:0, why:"That’s the total. The mean divides by the 6 people."}
+            {v:67.4, tol:0.1, why:"67.4 is the mean of all 12 people. You’d get it without group_by()."},
+            {v:73.5, tol:0.05, why:"73.5 is the median of group B (halfway between 72 and 75). The code asks for mean()."},
+            {v:417, tol:0, why:"417 is the total. Divide it by the 6 people to get the mean."}
           ],
           after:1
         },
@@ -1295,11 +1295,11 @@ ICA.addUnit({
             {
               t:"6 rows, still grouped by `group`",
               ok:true,
-              why:"One row per combination (2 × 3 = 6). summarize() peels off the last grouping level (answer) and keeps the rest, which is what its message says. Use ungroup() or .groups to change that."
+              why:"You get one row for each combination (2 × 3 = 6). summarize() removes the last grouping level (answer) and keeps the rest, and its message tells you so. Use ungroup() or .groups to change that."
             },
-            {t:"6 rows, no grouping left", why:"summarize() drops only the last grouping level by default; the result is still grouped by group."},
-            {t:"2 rows, one per group", why:"With two grouping columns you get one row per combination of both."},
-            {t:"12 rows, one per person", why:"That would be a grouped mutate(). summarize() collapses each group to one row."}
+            {t:"6 rows, no grouping left", why:"By default, summarize() removes only the last grouping level, so the result is still grouped by group."},
+            {t:"2 rows, one per group", why:"With two grouping columns, you get one row for each combination of both."},
+            {t:"12 rows, one per person", why:"You’d get 12 rows with a grouped mutate(). summarize() turns each group into one row."}
           ],
           after:2
         },
@@ -1311,17 +1311,17 @@ ICA.addUnit({
             [
               "How many people gave each answer?",
               "`count(survey, answer)`",
-              "count() is group_by() + summarize(n = n()) in one step."
+              "count() does group_by() and summarize(n = n()) in one step."
             ],
             [
               "What’s the mean score of everyone?",
               "`summarize(survey, m = mean(score))`",
-              "No grouping, so one row for the whole table."
+              "Without grouping, you get one row for the whole table."
             ],
             [
               "What’s the mean score in each group?",
               "`survey |> group_by(group) |> summarize(m = mean(score))`",
-              "Grouping first gives one row per group."
+              "If you group first, you get one row per group."
             ],
             [
               "How far is each person from their group’s mean?",
@@ -1338,11 +1338,11 @@ ICA.addUnit({
           answer:0.25,
           tol:0.001,
           unit:"",
-          why:"`margin = 1` divides each row by its own total. Group B’s row adds up to 4, and 1 said Yes: 1 ÷ 4 = **0.25**.",
+          why:"`margin = 1` divides each row by its own total. Group B’s row adds up to 4, and 1 person said Yes: 1 ÷ 4 = **0.25**.",
           wrongs:[
-            {v:0.083, tol:0.002, why:"That is 1 ÷ 12, the grand total. That is what `prop.table(tab)` with no margin gives."},
-            {v:0.167, tol:0.002, why:"That is 1 ÷ 6, the Yes column’s total: `margin = 2`. `margin = 1` uses the row total."},
-            {v:1, tol:0, why:"1 is the count. A share divides it by the group’s total, 4."}
+            {v:0.083, tol:0.002, why:"You divided 1 by 12, the total of the whole table. `prop.table(tab)` without a margin does this."},
+            {v:0.167, tol:0.002, why:"You divided 1 by 6, the total of the Yes column, and that’s `margin = 2`. `margin = 1` uses the row total."},
+            {v:1, tol:0, why:"1 is the count. To get the share, divide it by the group’s total, 4."}
           ],
           after:3
         },
@@ -1354,11 +1354,11 @@ ICA.addUnit({
             {
               t:"Use `na.rm = TRUE` and report how many values it uses",
               ok:true,
-              why:"`mean(score, na.rm = TRUE)` averages the values you have; reporting the count (for example with `sum(!is.na(score))`) keeps readers informed that one value is missing."
+              why:"`mean(score, na.rm = TRUE)` averages the values you have. If you also report the count (for example with `sum(!is.na(score))`), readers know that one value is missing."
             },
-            {t:"Replace the missing score with 0 and recompute", why:"0 is a real score, not “unknown”. It would pull the mean down and misrepresent that person."},
-            {t:"Delete the whole column", why:"That throws away 11 good scores to hide one missing one."},
-            {t:"Nothing: an NA mean means the scores average to exactly zero", why:"NA means R can’t compute the answer because a value is unknown. It doesn’t mean zero."}
+            {t:"Replace the missing score with 0 and recompute", why:"A score of 0 is a real score and doesn’t mean “unknown”. It would pull the mean down and misrepresent that person."},
+            {t:"Delete the whole column", why:"You’d throw away 11 good scores because of one missing one."},
+            {t:"Nothing: an NA mean means the scores average to exactly zero", why:"NA means that R can’t work out the answer because a value is unknown. It doesn’t mean zero."}
           ],
           after:4
         }
@@ -1576,11 +1576,11 @@ ICA.addUnit({
           answer:35,
           tol:0,
           unit:"rows",
-          why:"Each route contributes one row per stacked column: 5 routes × 7 days = 35 rows (with columns route, day and passengers).",
+          why:"Each route gets one row for every stacked column: 5 routes × 7 days = 35 rows (with the columns route, day and passengers).",
           wrongs:[
-            {v:12, tol:0, why:"That adds 5 + 7. Each of the 5 rows is repeated 7 times, so multiply."},
-            {v:40, tol:0, why:"That counts 8 columns per route (including route itself). Only the 7 day columns are stacked."},
-            {v:7, tol:0, why:"That’s the number of day columns. Each one becomes a row for every route."}
+            {v:12, tol:0, why:"You added 5 + 7. Each of the 5 rows is repeated 7 times, so multiply."},
+            {v:40, tol:0, why:"You counted 8 columns per route, including route itself. Only the 7 day columns are stacked."},
+            {v:7, tol:0, why:"7 is the number of day columns. Each one becomes a row for every route."}
           ],
           after:1
         },
@@ -1589,10 +1589,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each `reshape()` argument to what it does in `reshape(walks, direction = \"long\", varying = c(\"week1\", \"week2\", \"week3\"), v.names = \"km\", timevar = \"week\", idvar = \"name\")`.",
           pairs:[
-            ["`varying`", "The columns to stack into rows", "week1, week2 and week3 are stacked."],
-            ["`v.names`", "The name of the new column of values", "The values go into a column called km."],
-            ["`timevar`", "The name of the new column that says which week", "It holds 1, 2 and 3."],
-            ["`idvar`", "The column that says whose row it is", "name is repeated, once per week."]
+            ["`varying`", "The columns to stack into rows", "The code stacks the three columns week1, week2 and week3."],
+            ["`v.names`", "The name of the new column of values", "All the values go into one new column called km."],
+            ["`timevar`", "The name of the new column that says which week", "The new column week holds the numbers 1, 2 and 3."],
+            ["`idvar`", "The column that says whose row it is", "Each name appears several times in the long table, once per week."]
           ],
           after:2
         },
@@ -1603,7 +1603,7 @@ ICA.addUnit({
           answer:13,
           tol:0.01,
           unit:"km",
-          why:"(14 + 9 + 16) ÷ 3 = 39 ÷ 3 = **13** km. In the long table, the three week-3 rows form one group.",
+          why:"(14 + 9 + 16) ÷ 3 = 39 ÷ 3 = **13** km. In the long table, the three rows for week 3 form one group.",
           wrongs:[
             {v:39, tol:0, why:"39 is the total. `mean` divides it by the 3 people."},
             {v:12, tol:0.01, why:"12 is Amara’s mean over the three weeks. The question groups by week, not by person."}
@@ -1618,11 +1618,11 @@ ICA.addUnit({
             {
               t:"6, one per classroom",
               ok:true,
-              why:"Right. Going wide gives one row per id (`room`), with one temperature column per day: `temp.1` to `temp.5` or similar."
+              why:"A wide table has one row per id (`room`) and one temperature column per day, `temp.1` to `temp.5` or similar."
             },
-            {t:"30, the same as before", why:"Going wide puts the five days side by side, so each classroom needs only one row."},
-            {t:"5, one per day", why:"The days become columns. The rows come from `idvar`, the classrooms."},
-            {t:"150, 30 × 5", why:"Reshaping never multiplies values. The 30 temperatures are rearranged into 6 rows × 5 columns."}
+            {t:"30, the same as before", why:"In the wide table, the five days are side by side, so each classroom needs only one row."},
+            {t:"5, one per day", why:"The days become columns. The rows come from `idvar`, and that’s the classrooms."},
+            {t:"150, 30 × 5", why:"Reshaping never makes more values. It rearranges the 30 temperatures into 6 rows × 5 columns."}
           ],
           after:3
         },
@@ -1632,10 +1632,10 @@ ICA.addUnit({
           q:"Does each call make the table **longer** (more rows) or **wider** (more columns)?",
           buckets:["Longer", "Wider"],
           items:[
-            {t:"`pivot_longer(walks, week1:week3, names_to = \"week\", values_to = \"km\")`", b:0, why:"Stacks 3 columns into rows: 3 rows become 9."},
-            {t:"`pivot_wider(long, names_from = week, values_from = km)`", b:1, why:"Spreads the week values into columns: 9 rows become 3."},
-            {t:"`count(survey, group, answer) |> pivot_wider(names_from = answer, values_from = n)`", b:1, why:"Each answer becomes a column: a cross-table."},
-            {t:"`reshape(walks, direction = \"long\", …)`", b:0, why:"Base R’s reshape with direction = \"long\" stacks columns into rows."}
+            {t:"`pivot_longer(walks, week1:week3, names_to = \"week\", values_to = \"km\")`", b:0, why:"This call stacks 3 columns into rows, so 3 rows become 9."},
+            {t:"`pivot_wider(long, names_from = week, values_from = km)`", b:1, why:"Each week gets its own column, so 9 rows become 3."},
+            {t:"`count(survey, group, answer) |> pivot_wider(names_from = answer, values_from = n)`", b:1, why:"Each answer becomes a column, and you get a cross-table."},
+            {t:"`reshape(walks, direction = \"long\", …)`", b:0, why:"In base R, reshape() with direction = \"long\" stacks columns into rows."}
           ],
           after:3
         }
@@ -1817,11 +1817,11 @@ ICA.addUnit({
           answer:4,
           tol:0,
           unit:"rows",
-          why:"Each match is one row. Club 1 matches three members (3 rows), club 3 matches one (1 row). Club 2 has no members, and the member with id 4 has no club, so neither appears: **4** rows.",
+          why:"Each match gives one row. Club 1 matches three members (3 rows), and club 3 matches one (1 row). Club 2 has no members, and the member with id 4 has no club, so neither appears: **4** rows.",
           wrongs:[
-            {v:5, tol:0, why:"That keeps all 5 members. The member with id 4 has no club, and an inner join leaves unmatched rows out."},
-            {v:3, tol:0, why:"That is one row per club. Club 1 has three members, so it appears three times."},
-            {v:8, tol:0, why:"That adds the two tables. A join pairs matching rows; it doesn’t stack the tables."}
+            {v:5, tol:0, why:"You kept all 5 members. The member with id 4 has no club, and an inner join leaves out rows without a match."},
+            {v:3, tol:0, why:"You counted one row per club. Club 1 has three members, so it appears three times."},
+            {v:8, tol:0, why:"You added the rows of both tables. A join pairs matching rows and doesn’t stack the tables."}
           ],
           after:1
         },
@@ -1833,11 +1833,11 @@ ICA.addUnit({
             {
               t:"20 patients have no test, so the inner join left them out",
               ok:true,
-              why:"Right. `merge()` keeps only matching rows by default. Add `all.x = TRUE` to keep all 200 patients, with `NA` for the 20 without a test."
+              why:"By default, `merge()` keeps only the rows that match. Add `all.x = TRUE` to keep all 200 patients, with `NA` for the 20 without a test."
             },
             {t:"merge() deleted 20 rows from `patients`", why:"`merge()` never changes the tables you give it. The 20 patients are only missing from the result."},
-            {t:"Some ids were repeated, so merge() combined their rows into one", why:"Repeated keys make **more** rows, not fewer. Fewer rows means some rows had no match."},
-            {t:"The key must be called `patient_id`", why:"Any column name works as a key, as long as `by` names it in both tables."}
+            {t:"Some ids were repeated, so merge() combined their rows into one", why:"Repeated keys give you **more** rows, not fewer. If there are fewer rows, some of them had no match."},
+            {t:"The key must be called `patient_id`", why:"A key column can have any name, as long as `by` names it in both tables."}
           ],
           after:2
         },
@@ -1848,8 +1848,8 @@ ICA.addUnit({
           buckets:["In the result", "Not in the result"],
           items:[
             {t:"Person 1 with their visits", b:0, why:"Person 1 matches, so each of their visits gives a row."},
-            {t:"Person 4, with `NA` for minutes", b:0, why:"`all.x = TRUE` keeps every person, even with no visit. The visit columns get `NA`."},
-            {t:"The visit by id 5", b:1, why:"Id 5 isn’t in `people`. `all.x` keeps unmatched rows of the first table only; `all = TRUE` would keep this one too."},
+            {t:"Person 4, with `NA` for minutes", b:0, why:"`all.x = TRUE` keeps every person, even one without a visit. The visit columns then get `NA`."},
+            {t:"The visit by id 5", b:1, why:"Id 5 isn’t in `people`. `all.x` only keeps unmatched rows of the first table. With `all = TRUE`, this visit would stay too."},
             {t:"Person 3 with their visits", b:0, why:"Person 3 matches, so each of their visits gives a row."}
           ],
           after:2
@@ -1862,11 +1862,11 @@ ICA.addUnit({
             {
               t:"People with several visits are counted several times, and people with none are left out",
               ok:true,
-              why:"Right. The joined table has one row per visit, not per person. Use `mean(people$age)`, or summarize the visits before joining."
+              why:"The joined table has one row per visit, not per person. Use `mean(people$age)`, or summarize the visits before the join."
             },
-            {t:"`mean()` can’t be used on a merged table", why:"It can. The problem is what the rows stand for: visits, not people."},
-            {t:"The age column was changed by `merge()`", why:"`merge()` copies the values unchanged. They are just repeated once for each visit."},
-            {t:"Nothing, as long as there are no `NA`s", why:"Even with no missing values, repeated rows give some people more weight than others."}
+            {t:"`mean()` can’t be used on a merged table", why:"`mean()` works on a merged table. The problem is what each row stands for: a visit, not a person."},
+            {t:"The age column was changed by `merge()`", why:"`merge()` copies the values without changing them. They’re just repeated once for each visit."},
+            {t:"Nothing, as long as there are no `NA`s", why:"Even without missing values, some people count more than others because their rows are repeated."}
           ],
           after:3
         },
@@ -1875,13 +1875,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each base R call to the dplyr join that keeps the same rows.",
           pairs:[
-            ["`merge(x, y, by = \"id\")`", "`inner_join(x, y, by = join_by(id))`", "Only the rows that match on both sides."],
+            ["`merge(x, y, by = \"id\")`", "`inner_join(x, y, by = join_by(id))`", "Both calls keep only the rows that match in both tables."],
             [
               "`merge(x, y, by = \"id\", all.x = TRUE)`",
               "`left_join(x, y, by = join_by(id))`",
-              "Every row of x; `NA` where y has no match."
+              "Both calls keep every row of x and put `NA` where y has no match."
             ],
-            ["`merge(x, y, by = \"id\", all = TRUE)`", "`full_join(x, y, by = join_by(id))`", "Every row of both tables."]
+            ["`merge(x, y, by = \"id\", all = TRUE)`", "`full_join(x, y, by = join_by(id))`", "Both calls keep every row of both tables."]
           ],
           after:2
         }
@@ -2105,12 +2105,12 @@ ICA.addUnit({
           q:"For each instruction, does the code go inside `aes()` (mapping) or outside it, in the geom (setting)?",
           buckets:["Inside aes()", "Outside aes()"],
           items:[
-            {t:"Color each point by its group", b:0, why:"The color depends on a column, so it’s a mapping."},
-            {t:"Make every point size 3", b:1, why:"A fixed value for all points is a setting: `geom_point(size = 3)`."},
-            {t:"Put hours on the x-axis", b:0, why:"Position comes from a column: `aes(x = hours)`."},
-            {t:"Make all bars gray", b:1, why:"One color for everything: `geom_bar(fill = \"gray\")`."},
-            {t:"Use a different shape for each answer", b:0, why:"Shape depends on the answer column: `aes(shape = answer)`."},
-            {t:"Make every point half transparent", b:1, why:"A fixed transparency: `geom_point(alpha = 0.5)`."}
+            {t:"Color each point by its group", b:0, why:"The color depends on a column, so this is a mapping."},
+            {t:"Make every point size 3", b:1, why:"Every point gets the same fixed size, so this is a setting: `geom_point(size = 3)`."},
+            {t:"Put hours on the x-axis", b:0, why:"The position comes from a column, so it’s a mapping: `aes(x = hours)`."},
+            {t:"Make all bars gray", b:1, why:"All bars get the same color, so this is a setting: `geom_bar(fill = \"gray\")`."},
+            {t:"Use a different shape for each answer", b:0, why:"The shape depends on the answer column, so it’s a mapping: `aes(shape = answer)`."},
+            {t:"Make every point half transparent", b:1, why:"Every point gets the same transparency, so this is a setting: `geom_point(alpha = 0.5)`."}
           ],
           after:2
         },
@@ -2132,11 +2132,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each question to the geom that answers it best.",
           pairs:[
-            ["How are study hours spread out?", "`geom_histogram()`", "One number’s distribution: bins along x, counts up y."],
-            ["Do scores differ between groups A and B?", "`geom_boxplot()`", "Compares medians, spread and outliers across groups."],
-            ["How many people gave each answer?", "`geom_bar()`", "Counts the rows in each category for you."],
-            ["Do more hours go with higher scores?", "`geom_point()`", "Two numbers, one point per person: a scatterplot."],
-            ["How did each walker’s distance change week by week?", "`geom_line()`", "Change over time, one line per person."]
+            ["How are study hours spread out?", "`geom_histogram()`", "A histogram shows how one number is spread out, with bins along x and counts up y."],
+            ["Do scores differ between groups A and B?", "`geom_boxplot()`", "Boxplots let you compare the medians, the spread and the outliers of the groups."],
+            ["How many people gave each answer?", "`geom_bar()`", "`geom_bar()` counts the rows in each category for you."],
+            ["Do more hours go with higher scores?", "`geom_point()`", "There are two numbers for each person, so draw one point per person in a scatterplot."],
+            ["How did each walker’s distance change week by week?", "`geom_line()`", "The distance changes over time, so draw one line per person."]
           ],
           after:3
         },
@@ -2147,10 +2147,10 @@ ICA.addUnit({
           answer:6,
           tol:0,
           unit:"people",
-          why:"geom_bar() counts the rows in each category. Yes has 6 rows, so its bar reaches 6.",
+          why:"geom_bar() counts the rows in each category. Yes has 6 rows, so its bar goes up to 6.",
           wrongs:[
-            {v:12, tol:0, why:"12 is the total. geom_bar() draws one bar per answer, each with that answer’s count."},
-            {v:0.5, tol:0, why:"0.5 is Yes’s share. geom_bar() shows counts unless you ask for proportions."}
+            {v:12, tol:0, why:"12 is the total. geom_bar() draws one bar per answer, and each bar shows only the count of that answer."},
+            {v:0.5, tol:0, why:"0.5 is the share of Yes. geom_bar() shows counts unless you ask for proportions."}
           ],
           after:3
         },
@@ -2159,10 +2159,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Lucía has a table `answers` with columns `answer` and `n` (already counted). Which code draws a bar chart of those counts?",
           options:[
-            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_col()`", ok:true, why:"geom_col() draws the y values it’s given, which are her counts."},
-            {t:"`ggplot(answers, aes(x = answer)) + geom_bar()`", why:"geom_bar() counts rows. Each answer has one row in `answers`, so every bar would be 1 high."},
-            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_histogram()`", why:"Histograms bin a numeric x; they’re for distributions, not counts of categories."},
-            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_line()`", why:"A line joins points in order, suggesting change over time, which categories don’t have."}
+            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_col()`", ok:true, why:"geom_col() draws the y values you give it, and here those are Lucía’s counts."},
+            {t:"`ggplot(answers, aes(x = answer)) + geom_bar()`", why:"geom_bar() counts rows. Each answer has only one row in `answers`, so every bar would be 1 high."},
+            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_histogram()`", why:"A histogram puts a numeric x into bins. It shows a distribution, not counts of categories."},
+            {t:"`ggplot(answers, aes(x = answer, y = n)) + geom_line()`", why:"A line joins points in order and suggests a change over time, but categories have no such order."}
           ],
           after:3
         },
@@ -2171,10 +2171,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Ana wants separate panels for groups A and B, with the same axes so they’re easy to compare. Which layer does that?",
           options:[
-            {t:"`facet_wrap(~ group)`", ok:true, why:"Facets split the chart into small multiples, one per group, sharing scales by default."},
-            {t:"`aes(color = group)`", why:"That colors the groups within a single panel; it doesn’t split the chart."},
-            {t:"`geom_boxplot()`", why:"A boxplot compares groups in one panel; it doesn’t make panels, and it summarizes rather than showing points."},
-            {t:"`group_by(group)`", why:"group_by() is dplyr; it affects later dplyr verbs, not the chart layout."}
+            {t:"`facet_wrap(~ group)`", ok:true, why:"Facets split the chart into small multiples, one per group. They share the same scales by default."},
+            {t:"`aes(color = group)`", why:"This colors the groups within one panel, but it doesn’t split the chart."},
+            {t:"`geom_boxplot()`", why:"A boxplot compares the groups in one panel. It doesn’t make separate panels, and it shows a summary instead of the points."},
+            {t:"`group_by(group)`", why:"group_by() belongs to dplyr. It affects later dplyr verbs, not the layout of a chart."}
           ],
           after:4
         },
@@ -2186,11 +2186,11 @@ ICA.addUnit({
           mono:true,
           parts:[
             "survey |> ",
-            {t:"ggplot(aes(x = hours, y = score))", flag:false, why:"Piping data into ggplot() is fine; the data becomes its first argument."},
-            {t:" |> ", flag:true, why:"Between layers ggplot2 needs `+`, not a pipe. R even suggests this in its error message."},
-            {t:"geom_point(color = \"darkgreen\")", flag:false, why:"Setting one color outside aes() is correct."},
-            {t:" + ", flag:false, why:"This part is correct: + joins the layers."},
-            {t:"facet_wrap(~ group)", flag:false, why:"This part is correct: it makes one panel per group."}
+            {t:"ggplot(aes(x = hours, y = score))", flag:false, why:"You can pipe data into ggplot(). The data become its first argument."},
+            {t:" |> ", flag:true, why:"Between layers, ggplot2 needs `+` and not a pipe. The error message in R even suggests this."},
+            {t:"geom_point(color = \"darkgreen\")", flag:false, why:"It’s correct to set one fixed color outside aes()."},
+            {t:" + ", flag:false, why:"This part is correct, because + joins the layers."},
+            {t:"facet_wrap(~ group)", flag:false, why:"This part is correct. It makes one panel per group."}
           ],
           after:5
         }
@@ -2391,10 +2391,10 @@ ICA.addUnit({
           type:"mcq",
           q:"Kenji’s chart maps `color = group`. The legend title says “group” and he wants “Study group”. Which addition does that?",
           options:[
-            {t:"`labs(color = \"Study group\")`", ok:true, why:"Each mapped aesthetic’s legend is labeled through labs(), using the aesthetic’s name: color here."},
-            {t:"`labs(legend = \"Study group\")`", why:"There’s no `legend` label; legends are named after the aesthetic they explain (color, fill, shape…)."},
-            {t:"`labs(title = \"Study group\")`", why:"That sets the chart’s title, not the legend’s."},
-            {t:"`theme(legend.position = \"Study group\")`", why:"legend.position moves the legend (\"bottom\", \"none\"…); it doesn’t set its text."}
+            {t:"`labs(color = \"Study group\")`", ok:true, why:"You can label the legend of each mapped aesthetic in labs(). Use the aesthetic’s name, which is color here."},
+            {t:"`labs(legend = \"Study group\")`", why:"labs() has no `legend` label. You name a legend after the aesthetic it explains (color, fill, shape…)."},
+            {t:"`labs(title = \"Study group\")`", why:"With `title`, you set the title of the chart, not of the legend."},
+            {t:"`theme(legend.position = \"Study group\")`", why:"legend.position moves the legend (\"bottom\", \"none\"…). It doesn’t change its text."}
           ],
           after:0
         },
@@ -2406,16 +2406,16 @@ ICA.addUnit({
             {
               t:"`palette.colors(3, \"Okabe-Ito\")[2:3]`",
               ok:true,
-              why:"Right. The Okabe-Ito palette was designed for color vision deficiency. Its first color is black, so `[2:3]` takes orange and sky blue."
+              why:"The Okabe-Ito palette was designed for people with color vision deficiency. Its first color is black, so `[2:3]` takes orange and sky blue."
             },
-            {t:"`c(\"red\", \"green\")`", why:"Red and green are the pair that the most common kinds of color vision deficiency confuse."},
+            {t:"`c(\"red\", \"green\")`", why:"With the most common kinds of color vision deficiency, people confuse red and green."},
             {
               t:"`c(\"darkgreen\", \"darkred\")`",
-              why:"Dark green and dark red differ mainly in red and green, which many people with color vision deficiency can’t tell apart."
+              why:"Dark green and dark red differ mainly in red and green, and many people with color vision deficiency can’t tell those apart."
             },
             {
               t:"`rainbow(2)`",
-              why:"`rainbow()` spreads colors evenly around the color wheel. It isn’t designed for color vision deficiency, and with more groups its reds and greens clash."
+              why:"`rainbow()` spreads the colors evenly around the color wheel. It isn’t designed for color vision deficiency, and with more groups its reds and greens clash."
             }
           ],
           after:1
@@ -2426,9 +2426,9 @@ ICA.addUnit({
           q:"Kenji will show a ggplot2 chart on slides and on phones, and the text is too small. What is the quickest fix?",
           options:[
             {t:"Add `theme_minimal(base_size = 16)`", ok:true, why:"`base_size` makes all the text in the theme bigger at once: titles, labels and legend."},
-            {t:"Add `labs(size = 16)`", why:"`labs()` sets the text of labels (and the legend title for a size mapping), not how big the text is."},
-            {t:"Save it again with a higher `dpi`, such as 600", why:"Higher dpi gives more pixels, but the text stays the same size compared with the chart."},
-            {t:"Use `geom_point(size = 16)`", why:"That makes the points huge and leaves the text as it was."}
+            {t:"Add `labs(size = 16)`", why:"`labs()` sets the words in the labels (and the legend title for a size mapping), not how big the text is."},
+            {t:"Save it again with a higher `dpi`, such as 600", why:"A higher dpi gives you more pixels, but the text stays the same size compared with the chart."},
+            {t:"Use `geom_point(size = 16)`", why:"The points would be huge, and the text would stay as it was."}
           ],
           after:2
         },
@@ -2438,11 +2438,11 @@ ICA.addUnit({
           q:"Pixel image or vector image?",
           buckets:["Pixel (like PNG)", "Vector (like PDF or SVG)"],
           items:[
-            {t:"Stores a grid of colored dots", b:0, why:"A pixel image is a grid of dots; its sharpness depends on how many."},
-            {t:"Stores shapes, so it stays sharp at any size", b:1, why:"Vector formats describe lines and letters as shapes, which can be drawn at any size."},
-            {t:"Its size can be given in dpi", b:0, why:"dpi (dots per inch) only makes sense for an image made of dots."},
-            {t:"Good for a printed poster that will be enlarged", b:1, why:"A vector chart doesn’t blur when it is enlarged."},
-            {t:"Can blur when you enlarge it a lot", b:0, why:"Enlarging a pixel image spreads the same dots over more space."}
+            {t:"Stores a grid of colored dots", b:0, why:"A pixel image is a grid of dots. How sharp it is depends on how many dots there are."},
+            {t:"Stores shapes, so it stays sharp at any size", b:1, why:"Vector formats describe lines and letters as shapes, and a computer can draw those at any size."},
+            {t:"Its size can be given in dpi", b:0, why:"dpi means dots per inch, so it only makes sense for an image made of dots."},
+            {t:"Good for a printed poster that will be enlarged", b:1, why:"A vector chart doesn’t blur when you enlarge it."},
+            {t:"Can blur when you enlarge it a lot", b:0, why:"When you enlarge a pixel image, the same dots have to fill more space."}
           ],
           after:3
         },
@@ -2455,8 +2455,8 @@ ICA.addUnit({
           unit:"pixels",
           why:"16 cm ÷ 2.54 = 6.30 inches; 6.30 × 300 dots per inch ≈ 1,890 pixels. (The saved file may be 1,889 or 1,890 pixels wide, depending on how the saving tool rounds.)",
           wrongs:[
-            {v:4800, tol:5, why:"That’s 16 × 300: it treats centimeters as inches. Convert to inches first (÷ 2.54)."},
-            {v:189, tol:2, why:"That would be at 30 dpi. Check the multiplication: 6.3 × 300."},
+            {v:4800, tol:5, why:"You multiplied 16 by 300, as if the 16 were inches. Convert the centimeters to inches first (÷ 2.54)."},
+            {v:189, tol:2, why:"You’d get 189 pixels at 30 dpi. Check your multiplication: 6.3 × 300."},
             {v:16, tol:0, why:"16 is the width in centimeters, not pixels."}
           ],
           after:3
@@ -2628,12 +2628,12 @@ ICA.addUnit({
           q:"In a Quarto `.qmd` file, where does each line belong?",
           buckets:["YAML header", "Code chunk", "Markdown text"],
           items:[
-            {t:"`title: \"Study hours and scores\"`", b:0, why:"Document settings like the title go in the YAML header between --- lines."},
-            {t:"`format: html`", b:0, why:"The output format is a YAML setting."},
-            {t:"`#| echo: false`", b:1, why:"Lines starting #| are chunk options, at the top of a code chunk."},
-            {t:"`survey <- read_csv(\"survey.csv\")`", b:1, why:"R code to run goes in a chunk."},
+            {t:"`title: \"Study hours and scores\"`", b:0, why:"Settings for the whole document, such as the title, go in the YAML header between the --- lines."},
+            {t:"`format: html`", b:0, why:"The output format is a setting for the whole document, so it goes in the YAML header."},
+            {t:"`#| echo: false`", b:1, why:"Lines that start with #| are chunk options. They go at the top of a code chunk."},
+            {t:"`survey <- read_csv(\"survey.csv\")`", b:1, why:"This is R code that should run, so it goes in a chunk."},
             {t:"`## Results`", b:2, why:"This is a Markdown heading, so it goes in the text."},
-            {t:"`The mean score was **67.4**.`", b:2, why:"Ordinary prose with Markdown bold. (Better still, compute the number with inline code.)"}
+            {t:"`The mean score was **67.4**.`", b:2, why:"This is a normal sentence with Markdown bold, so it goes in the text. (It’s even better to compute the number with inline code.)"}
           ],
           after:1
         },
@@ -2642,10 +2642,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each chunk option to what you’ll see in the rendered report.",
           pairs:[
-            ["`echo: false`", "The result, but not the code", "Hides the code; the chunk still runs and shows output."],
-            ["`eval: false`", "The code, but it isn’t run", "Useful for showing an example without running it."],
-            ["`include: false`", "Nothing, though the code runs", "Good for setup chunks whose objects are used later."],
-            ["`message: false`", "Output without R’s messages", "Hides notes such as the tidyverse start-up list."]
+            ["`echo: false`", "The result, but not the code", "With `echo: false`, the code is hidden, but the chunk still runs and shows its output."],
+            ["`eval: false`", "The code, but it isn’t run", "`eval: false` is useful when you want to show an example without running it."],
+            ["`include: false`", "Nothing, though the code runs", "`include: false` is good for setup chunks that make objects you need later."],
+            ["`message: false`", "Output without R’s messages", "`message: false` hides notes such as the start-up list of the tidyverse."]
           ],
           after:1
         },
@@ -2654,11 +2654,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of rendering a Quarto report in order.",
           items:[
-            {t:"You write report.qmd: YAML, text and R chunks", why:"Everything starts from the plain-text source file."},
-            {t:"You click Render (or run quarto render)", why:"Rendering is what triggers the rest."},
-            {t:"knitr runs every R chunk, top to bottom, in a fresh session", why:"The code runs first, so results are current."},
-            {t:"knitr writes a Markdown (.md) file with text, code and results", why:"The results are woven into the text."},
-            {t:"Pandoc converts it into HTML, Word or PDF", why:"Pandoc does the final conversion into the format in the YAML."}
+            {t:"You write report.qmd: YAML, text and R chunks", why:"You start with the source file, and it’s plain text."},
+            {t:"You click Render (or run quarto render)", why:"Nothing happens until you render the report. The other steps follow by themselves."},
+            {t:"knitr runs every R chunk, top to bottom, in a fresh session", why:"The code runs first, so the results are up to date."},
+            {t:"knitr writes a Markdown (.md) file with text, code and results", why:"knitr puts the results into the text, next to the code."},
+            {t:"Pandoc converts it into HTML, Word or PDF", why:"At the end, Pandoc makes the format that you chose in the YAML."}
           ],
           after:2
         },
@@ -2670,11 +2670,11 @@ ICA.addUnit({
             {
               t:"Add `library(tidyverse)` in a chunk at the top of the report",
               ok:true,
-              why:"Rendering starts a fresh R session that doesn’t see what was loaded in the Console. A report must load its own packages (and the colleague needs them installed)."
+              why:"Rendering starts a fresh R session, and that session doesn’t know what Yến loaded in the Console. A report must load its own packages (and the colleague needs to have them installed)."
             },
-            {t:"Ask the colleague to restart their computer", why:"A restart doesn’t load packages. The report itself needs the library() line."},
-            {t:"Switch the format from html to pdf", why:"The format only affects the final conversion; the R code fails before that."},
-            {t:"Replace the code chunk with the numbers typed by hand", why:"That would “work” but loses reproducibility, which is the point of the report."}
+            {t:"Ask the colleague to restart their computer", why:"A restart doesn’t load any packages. The report itself needs the library() line."},
+            {t:"Switch the format from html to pdf", why:"The format only matters for the final conversion, and the R code fails before that."},
+            {t:"Replace the code chunk with the numbers typed by hand", why:"The report would render, but nobody could reproduce the numbers, and that’s the reason for writing a report this way."}
           ],
           after:2
         },
@@ -2969,15 +2969,15 @@ ICA.addUnit({
           answer:1,
           tol:0,
           unit:"",
-          why:"Both people in group B said Yes: 2 ÷ 2 = 1 (100%). That’s the answer `prop.table(tab, margin = 1)` gives, and the one the AI’s code had to match.",
+          why:"Both people in group B said Yes: 2 ÷ 2 = 1 (100%). `prop.table(tab, margin = 1)` gives this answer too, and the AI’s code had to match it.",
           wrongs:[
             {
               v:0.5,
               tol:0,
-              why:"0.5 is what the AI’s `prop.table(tab)` printed: 2 Yes divided by all 4 people in the table. A group’s share divides by that group’s size, 2."
+              why:"0.5 is what the AI’s `prop.table(tab)` printed: 2 Yes divided by all 4 people in the table. For a group’s share, divide by the size of that group, 2."
             },
-            {v:0.75, tol:0, why:"That’s the share of all four people who said Yes (3 of 4). The question asks about group B only."},
-            {v:2, tol:0, why:"2 is the count of Yes answers. A share divides the count by the group’s size: 2 ÷ 2."}
+            {v:0.75, tol:0, why:"0.75 is the share of all four people who said Yes (3 of 4). The question asks only about group B."},
+            {v:2, tol:0, why:"2 is the number of Yes answers. To get the share, divide it by the size of the group: 2 ÷ 2."}
           ],
           after:1
         },
@@ -3001,27 +3001,27 @@ ICA.addUnit({
           ask:"is a problem",
           mono:true,
           parts:[
-            {t:"d <- read.csv(\"survey.csv\")", flag:false, why:"This line is fine: it reads the file, and the blank score becomes NA."},
+            {t:"d <- read.csv(\"survey.csv\")", flag:false, why:"This line is fine. It reads the file, and the blank score becomes NA."},
             "\n",
             {
               t:"d <- d[d$score > 50, ]",
               flag:true,
-              why:"Nobody asked for this filter. It drops everyone scoring 50 or less, and the blank score’s NA condition adds a row of NAs."
+              why:"Nobody asked for this filter. It drops everyone who scored 50 or less, and the blank score adds a row of NAs because its condition is NA."
             },
             "\n",
             "a <- ",
-            {t:"d[d$group == \"A\", ]", flag:false, why:"This line is fine: it keeps group A’s rows with all their columns, as asked."},
+            {t:"d[d$group == \"A\", ]", flag:false, why:"This line is fine. It keeps the rows of group A with all their columns, as asked."},
             "\n",
             "m <- ",
             {
               t:"mean(a$score, na.omit = TRUE)",
               flag:true,
-              why:"`na.omit` isn’t an argument of mean(), so R silently ignores it and m stays NA. The argument is `na.rm = TRUE`; then report how many scores the mean uses."
+              why:"mean() has no argument called `na.omit`, so R ignores it without a warning, and m stays NA. Use `na.rm = TRUE`, and report how many scores the mean uses."
             },
             "\n",
-            {t:"n <- 6", flag:true, why:"This number is typed in, not counted. With a blank score or new data it’s wrong. Count it: `sum(!is.na(a$score))`."},
+            {t:"n <- 6", flag:true, why:"The assistant typed this number in instead of counting. With a blank score or new data, it’s wrong. Count the scores with `sum(!is.na(a$score))`."},
             "\n",
-            {t:"round(m, 1)", flag:false, why:"This line is fine: it rounds only at the end, for display."}
+            {t:"round(m, 1)", flag:false, why:"This line is fine. It rounds only at the end, for display."}
           ],
           after:2
         },
@@ -3033,14 +3033,14 @@ ICA.addUnit({
             {
               t:"Recompute it himself with `median()` in R or a spreadsheet",
               ok:true,
-              why:"Right. Without code, nothing guarantees the number was calculated. One line of R (or MEDIAN() in a spreadsheet) gives the real median, and then the chatbot’s answer doesn’t matter."
+              why:"The chatbot couldn’t run code, so nobody knows if the number was really calculated. One line of R (or MEDIAN() in a spreadsheet) gives Oluwaseun the real median, and then he doesn’t need the chatbot’s answer."
             },
-            {t:"Ask “Are you sure?” and use it if the chatbot says yes", why:"A chatbot can confidently confirm its own mistake. Checks have to happen outside the tool."},
+            {t:"Ask “Are you sure?” and use it if the chatbot says yes", why:"A chatbot can confidently confirm its own mistake. You have to check the number outside the tool."},
             {
               t:"Use it as given, because medians are too simple to get wrong",
-              why:"Simple for a calculator, but a chat model writes likely-looking text. With 300 values, nothing guarantees it sorted them and found the middle."
+              why:"A median is simple for a calculator, but a chat model writes text that looks likely. With 300 values, nothing guarantees that it sorted them and found the middle."
             },
-            {t:"Round it to 42 minutes to allow for small errors", why:"Rounding doesn’t fix a number that may be wrong by any amount. Recompute it."}
+            {t:"Round it to 42 minutes to allow for small errors", why:"The number could be wrong by any amount, so rounding doesn’t fix it. Recompute it."}
           ],
           after:3
         },
@@ -3052,16 +3052,16 @@ ICA.addUnit({
             {
               t:"p = 0.03 is about the data, assuming no difference; it isn’t the chance the schedule works",
               ok:true,
-              why:"Right. A p-value is about the data, assuming no real difference. It isn’t the probability of any hypothesis, as the ASA’s 2016 statement stresses."
+              why:"A p-value tells you about the data, assuming that there’s no real difference. It isn’t the probability of any hypothesis, as the ASA’s 2016 statement stresses."
             },
-            {t:"It should say there’s a 3% chance the schedule works", why:"That misreads p the other way. p isn’t the probability that the schedule works or doesn’t."},
+            {t:"It should say there’s a 3% chance the schedule works", why:"This misreads p in the other direction. p doesn’t say how likely it is that the schedule works, or that it doesn’t."},
             {
               t:"It’s correct: 1 − p is the chance the effect is real",
-              why:"This is the classic misreading. The chance that an effect is real depends on much more than one p-value."
+              why:"Many people misread p this way. How likely it is that an effect is real depends on much more than one p-value."
             },
             {
               t:"It should say the effect is large, since p is below 0.05",
-              why:"p doesn’t measure size. A tiny effect can be significant in a big sample; look at the effect and its interval."
+              why:"p doesn’t measure the size of an effect. In a big sample, even a tiny effect can be significant, so look at the effect and its interval."
             }
           ],
           after:3
@@ -3074,27 +3074,27 @@ ICA.addUnit({
             [
               "`merge()` turns 4 people into 6 rows",
               "Compare `nrow()` before and after",
-              "Repeated keys multiply rows, and unmatched ones vanish; the row count shows both."
+              "Repeated keys give you extra rows, and rows without a match disappear. You can see both in the row count."
             ],
             [
               "A mean comes out as NA",
               "Count missing values with `colSums(is.na(d))`",
-              "One missing value makes mean() return NA; counting NAs shows where and how many."
+              "One missing value is enough to make mean() return NA. If you count the NAs, you see where they are and how many."
             ],
             [
               "Shares that may use the wrong denominator",
               "Run it on a 4-row case worked out by hand",
-              "On a case you know, a wrong denominator gives an obviously wrong share."
+              "If you know the right answer for a small case, you’ll notice at once that a share is wrong."
             ],
             [
               "A bar of 417 for a test scored out of 100",
               "Ask whether the value is even possible",
-              "A mean can’t exceed the maximum score; an impossible value means the wrong summary."
+              "A mean can’t be higher than the maximum score. If a value is impossible, the code used the wrong summary."
             ],
             [
               "A reference to a 2021 journal article",
               "Find it outside the chatbot and open it",
-              "Invented references look real; only the source itself can confirm it."
+              "Invented references look real. You can only be sure if you open the source itself."
             ]
           ],
           after:4
@@ -3108,21 +3108,21 @@ ICA.addUnit({
             {
               t:"`geom_col()` on the raw rows, for a chart of each group’s mean",
               b:0,
-              why:"geom_col() stacks the rows, so each bar shows a total. Summarize to means first."
+              why:"geom_col() stacks the rows, so each bar shows a total. Calculate the means first."
             },
             {
               t:"A bar chart of two means with the y-axis from 60 to 72",
               b:0,
-              why:"Bars are judged by length, so the axis must start at 0. Here a 6% difference looks like nearly 80%."
+              why:"People judge bars by their length, so the axis must start at 0. Here, a difference of 6% looks like nearly 80%."
             },
             {
               t:"A line chart of daily temperatures with the y-axis from 10 to 25 °C",
               b:1,
-              why:"Line charts show change by position, not length, so an axis that fits the data is fine (Unit 4)."
+              why:"A line chart shows change by position, not by length, so the axis can fit the data (Unit 4)."
             },
-            {t:"`scale_color_viridis_d()` to tell two groups apart", b:1, why:"viridis is designed to read for common color vision deficiencies and in grayscale."},
+            {t:"`scale_color_viridis_d()` to tell two groups apart", b:1, why:"viridis was designed so that people with common color vision deficiencies can read it, and it also works in grayscale."},
             {t:"Only red and green to tell two groups apart", b:0, why:"Many people can’t tell red from green. Use a color-blind-safe palette, or add shapes or labels."},
-            {t:"Means calculated first, then `geom_col()`, with the axis from 0", b:1, why:"Each bar shows the intended summary on an honest baseline."}
+            {t:"Means calculated first, then `geom_col()`, with the axis from 0", b:1, why:"Each bar shows a mean, as intended, and the axis starts at 0."}
           ],
           after:4
         },
@@ -3131,11 +3131,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the routine for checking AI-written analysis code in order.",
           items:[
-            {t:"Read every line and say what it does", why:"Reading first catches invented functions, unwanted filters and typed-in numbers before anything runs."},
+            {t:"Read every line and say what it does", why:"If you read first, you find invented functions, unwanted filters and typed-in numbers before anything runs."},
             {t:"Run it on a tiny known case worked out by hand", why:"You can only judge the output if you already know the right answer."},
-            {t:"Run it on the real data and check rows, NAs and ranges", why:"Real data brings missing values, repeats and odd codes the tiny case may not have."},
-            {t:"Cross-check the key numbers another way", why:"A second method, tool or person catches what one route can hide."},
-            {t:"Record the prompt, code and versions, and disclose", why:"Last, keep the trail so others can check the work, and say how AI was used."}
+            {t:"Run it on the real data and check rows, NAs and ranges", why:"Real data can have missing values, repeats and odd codes that your tiny case didn’t have."},
+            {t:"Cross-check the key numbers another way", why:"Another method, tool or person may notice a mistake that you missed the first time."},
+            {t:"Record the prompt, code and versions, and disclose", why:"At the end, write down how you did it so that others can check the work, and say how you used AI."}
           ],
           after:5
         }
@@ -3196,10 +3196,10 @@ ICA.addUnit({
       level:1,
       q:"The survey tibble has the columns id, group, age, hours, score and answer, in that order. Which columns does `select(survey, group:hours)` keep?",
       options:[
-        {t:"group and hours only", why:"The colon means a range of neighboring columns, so everything between them is kept too."},
-        {t:"group, age and hours", ok:true, why:"`group:hours` keeps every column from group to hours: group, age and hours."},
-        {t:"id, group, age and hours", why:"The range starts at group, so id (before it) is not included."},
-        {t:"Every column except group and hours", why:"Dropping columns needs a minus sign, such as `-group`. The colon picks a range to keep."}
+        {t:"group and hours only", why:"The colon means a range of neighboring columns, so `select()` also keeps everything between the two."},
+        {t:"group, age and hours", ok:true, why:"`group:hours` keeps every column from group to hours, and that includes age."},
+        {t:"id, group, age and hours", why:"The range starts at group, and id comes before it, so id isn’t included."},
+        {t:"Every column except group and hours", why:"To drop columns, you need a minus sign, such as `-group`. The colon picks a range to keep."}
       ]
     },
     {
@@ -3208,10 +3208,10 @@ ICA.addUnit({
       level:2,
       q:"In the 12-person survey, the people under 30 are ids 1, 4, 7 and 11, and the people who scored over 80 are ids 7 and 10. How many rows does `filter(survey, age < 30 | score > 80)` return?",
       options:[
-        {t:"1", why:"That is the count for *and* (a comma or `&`): only id 7 is both. `|` means or."},
-        {t:"6", why:"That counts id 7 twice. A row is kept once if either condition is TRUE."},
+        {t:"1", why:"You’d get 1 row with *and* (a comma or `&`), because only id 7 fits both. `|` means or."},
+        {t:"6", why:"You counted id 7 twice. A row is kept once if either condition is TRUE."},
         {t:"5", ok:true, why:"`|` keeps rows where at least one condition is TRUE: ids 1, 4, 7, 10 and 11."},
-        {t:"2", why:"2 is just the number who scored over 80. Rows meeting the age condition are kept too."}
+        {t:"2", why:"2 is only the number of people who scored over 80. The filter also keeps rows that meet the age condition."}
       ]
     },
     {
@@ -3223,7 +3223,7 @@ ICA.addUnit({
         {t:"`filter(age > 40, survey)`", why:"The pipe puts the left side in as the **first** argument, not the last."},
         {t:"`survey(filter(age > 40))`", why:"`survey` is data, not a function. The pipe passes survey into filter()."},
         {t:"`filter(survey) > 40`", why:"The condition stays inside filter(). The pipe only adds survey as the first argument."},
-        {t:"`filter(survey, age > 40)`", ok:true, why:"`x |> f(y)` becomes `f(x, y)`: the left side becomes the first argument."}
+        {t:"`filter(survey, age > 40)`", ok:true, why:"R turns `x |> f(y)` into `f(x, y)`, so the left side becomes the first argument."}
       ]
     },
     {
@@ -3232,10 +3232,10 @@ ICA.addUnit({
       level:2,
       q:"Survey scores are 61, 70, 55, 78, 66, 49, 83, 72, 60, 88, 52 and 75. After `mutate(band = case_when(score >= 80 ~ \"high\", score >= 60 ~ \"mid\", .default = \"low\"))`, `count(band)` shows how many in \"mid\"?",
       options:[
-        {t:"9", why:"That puts 83 and 88 in “mid” too. case_when uses the first TRUE condition, so they are already “high”."},
-        {t:"7", ok:true, why:"Conditions are checked top to bottom. 83 and 88 are high; 61, 70, 78, 66, 72, 60 and 75 are mid (7); 55, 49 and 52 are low."},
-        {t:"5", why:"Check each score against 60: seven scores are from 60 to 79."},
-        {t:"10", why:"That counts every score of 55 or more. The `.default` covers scores below 60, which are “low”."}
+        {t:"9", why:"You put 83 and 88 in “mid” too. case_when uses the first condition that is TRUE, so they’re already “high”."},
+        {t:"7", ok:true, why:"R checks the conditions from top to bottom. 83 and 88 are high. 61, 70, 78, 66, 72, 60 and 75 are mid (7), and 55, 49 and 52 are low."},
+        {t:"5", why:"Check each score against 60 again. Seven scores are from 60 to 79."},
+        {t:"10", why:"You counted every score of 55 or more. Scores below 60 get the `.default`, which is “low”."}
       ]
     },
     {
@@ -3244,13 +3244,13 @@ ICA.addUnit({
       level:3,
       q:"Group B’s scores are 55, 78, 49, 72, 88 and 75. In `survey |> group_by(group) |> mutate(vs_group = score - mean(score)) |> ungroup()`, what is `vs_group` for person 10 (group B, score 88)?",
       options:[
-        {t:"About 20.6", why:"That uses the mean of all 12 people (67.4). After group_by(), mean(score) is computed within each group."},
+        {t:"About 20.6", why:"You used the mean of all 12 people (67.4). After group_by(), R works out mean(score) within each group."},
         {
           t:"0, because mutate() after group_by() returns one row per group",
-          why:"That is what summarize() does. Grouped mutate() keeps every row and adds the group’s value to each."
+          why:"You’re thinking of summarize(). A grouped mutate() keeps every row and adds the group’s value to each one."
         },
-        {t:"88, because the mean is subtracted only in summarize()", why:"mutate() does the calculation for every row. Here it subtracts B’s mean from each B score."},
-        {t:"18.5", ok:true, why:"B’s mean is 417 ÷ 6 = 69.5. Grouped mutate() keeps every row: 88 − 69.5 = 18.5."}
+        {t:"88, because the mean is subtracted only in summarize()", why:"mutate() does the calculation for every row, so here it subtracts B’s mean from each B score."},
+        {t:"18.5", ok:true, why:"B’s mean is 417 ÷ 6 = 69.5. A grouped mutate() keeps every row, so person 10 gets 88 − 69.5 = 18.5."}
       ]
     },
     {
@@ -3259,10 +3259,10 @@ ICA.addUnit({
       level:1,
       q:"In the survey, `answer` is Yes, No or Unsure. How many rows does `summarize(survey, m = mean(score), .by = answer)` return?",
       options:[
-        {t:"1", why:"Without `.by`, summarize() gives one row. With `.by = answer`, it gives one row per answer."},
-        {t:"12", why:"summarize() boils rows down; it doesn’t keep one row per person. That would be mutate()."},
-        {t:"3", ok:true, why:"`.by` groups for this one summary: one row each for Yes, No and Unsure."},
-        {t:"6", why:"6 would be the combinations of group and answer. Here the grouping is by answer alone."}
+        {t:"1", why:"You’d get one row without `.by`. With `.by = answer`, summarize() gives one row per answer."},
+        {t:"12", why:"To keep one row per person, you’d use mutate(). summarize() turns many rows into a few."},
+        {t:"3", ok:true, why:"`.by` groups the table for this one summary, so you get one row each for Yes, No and Unsure."},
+        {t:"6", why:"There are 6 combinations of group and answer, but here the code groups only by answer."}
       ]
     },
     {
@@ -3272,9 +3272,9 @@ ICA.addUnit({
       q:"The four people who answered No scored 55, 49, 60 and 52. In `survey |> group_by(answer) |> summarize(mean_score = mean(score))`, what is `mean_score` for No?",
       options:[
         {t:"54", ok:true, why:"(55 + 49 + 60 + 52) ÷ 4 = 216 ÷ 4 = 54. Each answer gets its own mean."},
-        {t:"67.4", why:"That is the mean of all 12 scores. group_by(answer) makes summarize() work within each answer."},
-        {t:"53.5", why:"That is the median of the four scores (52 and 55 averaged). mean() adds them and divides by 4."},
-        {t:"216", why:"That is the sum. mean() divides it by the 4 people."}
+        {t:"67.4", why:"67.4 is the mean of all 12 scores. Because of group_by(answer), summarize() works within each answer."},
+        {t:"53.5", why:"53.5 is the median of the four scores (halfway between 52 and 55). mean() adds them all and divides by 4."},
+        {t:"216", why:"216 is the sum. mean() divides it by the 4 people."}
       ]
     },
     {
@@ -3283,14 +3283,14 @@ ICA.addUnit({
       level:3,
       q:"A wide table has 6 rows (classrooms) and the columns `room`, `floor` and `temp_mon` to `temp_fri`. After `pivot_longer(cols = starts_with(\"temp_\"), names_to = \"day\", values_to = \"temp\")`, how many rows does `summarize(m = mean(temp), .by = day)` return?",
       options:[
-        {t:"6, one per classroom", why:"That would need `.by = room`. Here the grouping column is day, which holds 5 values (temp_mon to temp_fri)."},
-        {t:"30, one for each room and day", why:"30 (6 × 5) is the size of the long table. summarize() boils each group down to one row."},
+        {t:"6, one per classroom", why:"You’d need `.by = room` for that. Here the code groups by day, and day has 5 values (temp_mon to temp_fri)."},
+        {t:"30, one for each room and day", why:"30 (6 × 5) is the size of the long table. summarize() turns each group into one row."},
         {
           t:"5, one per day",
           ok:true,
-          why:"pivot_longer() makes 6 × 5 = 30 rows, with a day column holding 5 different values. Grouping by day gives one summary row for each."
+          why:"pivot_longer() makes 6 × 5 = 30 rows, and the day column holds 5 different values. If you group by day, you get one summary row for each of them."
         },
-        {t:"1, the mean of all readings", why:"Without `.by`, summarize() would give one row. `.by = day` gives one row per day."}
+        {t:"1, the mean of all readings", why:"You’d get one row without `.by`. With `.by = day`, summarize() gives one row per day."}
       ]
     },
     {
@@ -3299,10 +3299,10 @@ ICA.addUnit({
       level:2,
       q:"Which line makes each point’s size depend on study hours, with a legend explaining it?",
       options:[
-        {t:"`geom_point(aes(size = hours))`", ok:true, why:"Inside `aes()` is a mapping: size comes from the hours column, and ggplot2 adds a legend."},
-        {t:"`geom_point(size = hours)`", why:"Outside `aes()` is a setting, which expects a fixed value. R looks for an object called hours and doesn’t find one."},
-        {t:"`geom_point(size = 3)`", why:"That sets every point to size 3. Nothing depends on the data, so there is no legend."},
-        {t:"`geom_point(aes(size = \"hours\"))`", why:"In quotes, “hours” is one fixed value, so every point gets the same size and the legend is pointless."}
+        {t:"`geom_point(aes(size = hours))`", ok:true, why:"Inside `aes()`, you make a mapping. The size comes from the hours column, and ggplot2 adds a legend."},
+        {t:"`geom_point(size = hours)`", why:"Outside `aes()`, R expects a fixed value. It looks for an object called hours and doesn’t find one."},
+        {t:"`geom_point(size = 3)`", why:"Every point gets size 3 here. The size doesn’t depend on the data, so there’s no legend."},
+        {t:"`geom_point(aes(size = \"hours\"))`", why:"In quotes, “hours” is just one fixed value. Every point gets the same size, and the legend doesn’t tell you anything."}
       ]
     },
     {
@@ -3311,10 +3311,10 @@ ICA.addUnit({
       level:3,
       q:"In group B, two people answered No, three Yes and one Unsure. How tall is the tallest bar in `survey |> filter(group == \"B\") |> ggplot(aes(x = answer)) + geom_bar()`?",
       options:[
-        {t:"6, the number of rows in group B", why:"geom_bar() draws one bar per answer, each counting its own rows. The six rows are split into 2, 3 and 1."},
-        {t:"3, the Yes bar", ok:true, why:"filter() keeps group B’s 6 rows; geom_bar() counts rows for each answer. Yes has 3."},
-        {t:"6, the Yes bar for the whole survey", why:"The pipe passes only group B into ggplot(). Across all 12 people Yes is 6, but here it is 3."},
-        {t:"An error, because a pipe can’t lead into ggplot()", why:"Piping data into ggplot() is fine. Only the layers after it must be joined with `+`."}
+        {t:"6, the number of rows in group B", why:"geom_bar() draws one bar per answer, and each bar counts only its own rows. The six rows are split into 2, 3 and 1."},
+        {t:"3, the Yes bar", ok:true, why:"filter() keeps the 6 rows of group B, and geom_bar() counts the rows for each answer. Yes has 3."},
+        {t:"6, the Yes bar for the whole survey", why:"Only group B goes into ggplot(). Yes has 6 rows among all 12 people, but only 3 here."},
+        {t:"An error, because a pipe can’t lead into ggplot()", why:"You can pipe data into ggplot(). Only the layers after it must be joined with `+`."}
       ]
     },
     {
@@ -3323,10 +3323,10 @@ ICA.addUnit({
       level:2,
       q:"A Quarto report says “The mean score was `r round(mean(survey$score), 1)`.” The 12 scores add up to 809. Two new responses, scoring 90 and 58, are added and the report is rendered again. What does the sentence say now?",
       options:[
-        {t:"67.4, because inline values are fixed once written", why:"Inline code is rerun at every render. That’s what keeps the sentence in step with the data."},
-        {t:"74.0, the mean of the two new scores", why:"mean() uses every score in the data, old and new: 14 in all."},
-        {t:"68.4", ok:true, why:"(809 + 90 + 58) ÷ 14 = 957 ÷ 14 ≈ 68.36, which rounds to 68.4. The render recomputes it."},
-        {t:"79.8, because the new total is divided by 12", why:"There are now 14 responses, so the total is divided by 14."}
+        {t:"67.4, because inline values are fixed once written", why:"Inline code runs again at every render, so the number in the sentence always fits the data."},
+        {t:"74.0, the mean of the two new scores", why:"mean() uses every score in the data, the old ones and the new ones, so there are 14 in all."},
+        {t:"68.4", ok:true, why:"(809 + 90 + 58) ÷ 14 = 957 ÷ 14 ≈ 68.36, which rounds to 68.4. The render works it out again."},
+        {t:"79.8, because the new total is divided by 12", why:"There are 14 responses now, so divide the total by 14."}
       ]
     },
     {
@@ -3337,15 +3337,15 @@ ICA.addUnit({
       options:[
         {
           t:"viridis only works on scatterplots; use a Brewer palette instead",
-          why:"viridis scales work with any geom. The problem is which aesthetic the scale is for."
+          why:"viridis scales work with any geom. The problem is which aesthetic this scale is for."
         },
-        {t:"The scale must come before `geom_col()`; move it up", why:"Layer order doesn’t matter for scales. The scale has to match the aesthetic that was mapped."},
+        {t:"The scale must come before `geom_col()`; move it up", why:"For scales, the order of the layers doesn’t matter. The scale has to match the aesthetic that Ravi mapped."},
         {
           t:"The bars use fill, not color; use `scale_fill_viridis_d()`",
           ok:true,
-          why:"Each scale controls one aesthetic. A color scale changes outlines and points; a fill scale changes bar insides."
+          why:"Each scale controls one aesthetic. A color scale changes outlines and points, and a fill scale changes the inside of bars."
         },
-        {t:"`_d` is for numbers; use `scale_color_viridis_c()`", why:"`_d` is for discrete categories, which group is. The fix is a fill scale, not a continuous one."}
+        {t:"`_d` is for numbers; use `scale_color_viridis_c()`", why:"`_d` is for discrete categories, and group is one. Ravi needs a fill scale, not a continuous one."}
       ]
     }
   ],
@@ -4096,11 +4096,11 @@ ICA.addUnit({
         {
           t:"A collection of R packages that work together on tidy data",
           ok:true,
-          why:"dplyr, tidyr, ggplot2, readr and others share one design: data first, verbs, tidy tables."
+          why:"dplyr, tidyr, ggplot2, readr and the others follow the same design: the data come first, functions are named after verbs, and tables are tidy."
         },
-        {t:"A separate programming language that replaces R for data work", why:"It’s a set of R packages; you still write R."},
-        {t:"The built-in part of R that needs no installing", why:"That’s base R. The tidyverse is installed with install.packages()."},
-        {t:"A website for sharing data sets", why:"It’s software (packages), not a data site."}
+        {t:"A separate programming language that replaces R for data work", why:"The tidyverse is a set of R packages, so you still write R."},
+        {t:"The built-in part of R that needs no installing", why:"The built-in part is called base R. You install the tidyverse with install.packages()."},
+        {t:"A website for sharing data sets", why:"The tidyverse is software (a set of packages), not a website with data."}
       ]
     },
     {
@@ -4112,11 +4112,11 @@ ICA.addUnit({
         {
           t:"Install once per computer (or to update); load in every new R session",
           ok:true,
-          why:"Installing puts the files on the computer; loading makes the functions available in the current session."
+          why:"Installing puts the files on your computer. Loading makes the functions available in the current session."
         },
-        {t:"Both every time you open R", why:"Reinstalling each time is unnecessary and slow; only loading is needed per session."},
-        {t:"Both only once, ever", why:"A new session forgets loaded packages, so library() is needed each time."},
-        {t:"Load once per computer; install every session", why:"It’s the other way round."}
+        {t:"Both every time you open R", why:"You don’t need to reinstall it each time, and it would be slow. You only have to load it in each session."},
+        {t:"Both only once, ever", why:"A new session forgets the packages you loaded, so you need library() each time."},
+        {t:"Load once per computer; install every session", why:"You have it the other way round."}
       ]
     },
     {
@@ -4128,11 +4128,11 @@ ICA.addUnit({
         {
           t:"Plain `filter()` now means dplyr’s version",
           ok:true,
-          why:"stats’ version is still reachable as `stats::filter()`. Two packages have a function with that name; the one loaded last wins. `package::function()` chooses explicitly."
+          why:"Two packages have a function with this name, and the one you loaded last wins. You can still use the version from stats with `stats::filter()`, because `package::function()` lets you choose."
         },
-        {t:"An error: the tidyverse didn’t load", why:"It’s an informational note; loading succeeded."},
-        {t:"stats::filter() has been deleted from your computer", why:"Nothing is deleted; it’s only hidden behind the newer name."},
-        {t:"You must uninstall the stats package", why:"stats is part of R and shouldn’t be removed; the note is normal."}
+        {t:"An error: the tidyverse didn’t load", why:"R is only giving you information here. The tidyverse loaded without a problem."},
+        {t:"stats::filter() has been deleted from your computer", why:"R hasn’t deleted anything. The old function is only hidden behind the newer one."},
+        {t:"You must uninstall the stats package", why:"stats is part of R, so don’t remove it. This note is normal."}
       ]
     },
     {
@@ -4141,10 +4141,10 @@ ICA.addUnit({
       level:2,
       q:"Which code runs in the app’s Data Lab?",
       options:[
-        {t:"`subset(d, group == \"B\")`", ok:true, why:"subset() is base R, which is all the lab has."},
-        {t:"`filter(d, group == \"B\")`", why:"dplyr isn’t available in the lab; base R’s own filter() is a different function and fails here."},
-        {t:"`library(dplyr)`", why:"The lab can’t install or load packages."},
-        {t:"`read_csv(\"survey.csv\")`", why:"read_csv() is from readr; the lab has base R’s read.csv()."}
+        {t:"`subset(d, group == \"B\")`", ok:true, why:"subset() is part of base R, and the lab has only base R."},
+        {t:"`filter(d, group == \"B\")`", why:"dplyr isn’t available in the lab. Base R has its own filter(), but it’s a different function and fails here."},
+        {t:"`library(dplyr)`", why:"You can’t install or load packages in the lab."},
+        {t:"`read_csv(\"survey.csv\")`", why:"read_csv() comes from readr. The lab has read.csv() from base R."}
       ]
     },
     {
@@ -4153,10 +4153,10 @@ ICA.addUnit({
       level:2,
       q:"Which call keeps the rows where answer is Yes **or** Unsure?",
       options:[
-        {t:"`filter(survey, answer %in% c(\"Yes\", \"Unsure\"))`", ok:true, why:"%in% tests whether each value is one of the listed values."},
-        {t:"`filter(survey, answer == \"Yes\" | \"Unsure\")`", why:"The part after | doesn’t compare anything with answer; it’s an error."},
-        {t:"`filter(survey, answer == \"Yes\", answer == \"Unsure\")`", why:"A comma means and: no answer can be both, so no rows."},
-        {t:"`filter(survey, answer = c(\"Yes\", \"Unsure\"))`", why:"One = is a naming mistake, and dplyr stops with an error."}
+        {t:"`filter(survey, answer %in% c(\"Yes\", \"Unsure\"))`", ok:true, why:"%in% checks whether each value is one of the values in the list."},
+        {t:"`filter(survey, answer == \"Yes\" | \"Unsure\")`", why:"The part after | doesn’t compare anything with answer, so you get an error."},
+        {t:"`filter(survey, answer == \"Yes\", answer == \"Unsure\")`", why:"The comma means and. No answer can be both Yes and Unsure, so you get no rows."},
+        {t:"`filter(survey, answer = c(\"Yes\", \"Unsure\"))`", why:"One = gives a name to an argument and doesn’t compare, so dplyr stops with an error."}
       ]
     },
     {
@@ -4165,10 +4165,10 @@ ICA.addUnit({
       level:2,
       q:"Which base R code gives the same result as `arrange(d, desc(score))` for a numeric score?",
       options:[
-        {t:"`d[order(-d$score), ]`", ok:true, why:"order() of the negated scores lists rows from largest to smallest score."},
-        {t:"`d[order(d$score), ]`", why:"That sorts smallest first, like arrange(d, score)."},
-        {t:"`sort(d$score, decreasing = TRUE)`", why:"That sorts only the score values, not whole rows."},
-        {t:"`d[-order(d$score), ]`", why:"A minus in front of positions *drops* those rows; here it drops them all."}
+        {t:"`d[order(-d$score), ]`", ok:true, why:"With the minus sign, order() lists the rows from the largest to the smallest score."},
+        {t:"`d[order(d$score), ]`", why:"This puts the smallest score first, like arrange(d, score)."},
+        {t:"`sort(d$score, decreasing = TRUE)`", why:"sort() only sorts the score values, not whole rows."},
+        {t:"`d[-order(d$score), ]`", why:"A minus in front of positions *drops* those rows, and here it drops them all."}
       ]
     },
     {
@@ -4180,11 +4180,11 @@ ICA.addUnit({
         {
           t:"dplyr verbs return a new table, and she didn’t store it",
           ok:true,
-          why:"So survey is unchanged. To keep the sorted version: `survey_sorted <- arrange(survey, score)`."
+          why:"survey itself hasn’t changed. To keep the sorted version, Ama can write `survey_sorted <- arrange(survey, score)`."
         },
-        {t:"arrange() only sorts temporarily, for about five minutes", why:"There’s no timer; the sorted result was simply never stored."},
-        {t:"head() always unsorts data", why:"head() shows the first rows in their current order."},
-        {t:"She needed `sort = TRUE`", why:"arrange() has no sort argument; the sorting worked, it just wasn’t saved."}
+        {t:"arrange() only sorts temporarily, for about five minutes", why:"There’s no timer. Ama just never stored the sorted result."},
+        {t:"head() always unsorts data", why:"head() shows the first rows in the order they have now."},
+        {t:"She needed `sort = TRUE`", why:"arrange() has no sort argument. The sorting worked, but Ama didn’t save it."}
       ]
     },
     {
@@ -4196,14 +4196,14 @@ ICA.addUnit({
         {
           t:"Posit Cloud, which runs RStudio in the browser",
           ok:true,
-          why:"Each project can install the tidyverse, and it needs only a browser and an account. Check the free plan’s compute-hour limit before relying on it for a whole class."
+          why:"You only need a browser and an account, and you can install the tidyverse in each project. Check the limit on compute hours in the free plan before you use it with a whole class."
         },
-        {t:"The app’s Data Lab", why:"The lab runs base R only; it can’t load dplyr or ggplot2."},
+        {t:"The app’s Data Lab", why:"The lab runs only base R, so it can’t load dplyr or ggplot2."},
         {
           t:"Email the code to one student with a laptop to run for everyone",
-          why:"Possible, but then the other students never run R themselves. Posit Cloud gives each of them R in the browser."
+          why:"This is possible, but then the other students never run R themselves. With Posit Cloud, each of them has R in the browser."
         },
-        {t:"There’s no way to do it without installing R locally", why:"Posit Cloud runs R on a server, so nothing is installed on the Chromebook."}
+        {t:"There’s no way to do it without installing R locally", why:"Posit Cloud runs R on a server, so nobody has to install anything on the Chromebooks."}
       ]
     },
     {
@@ -4215,11 +4215,11 @@ ICA.addUnit({
         {
           t:"Brackets return an all-NA row for each missing age; subset() drops them, so 2 ages are probably missing",
           ok:true,
-          why:"An NA condition can’t be TRUE or FALSE; brackets keep a placeholder row, subset() and filter() drop it."
+          why:"If the condition is NA, it’s neither TRUE nor FALSE. Brackets then return a row full of NAs, but subset() and filter() drop the row."
         },
-        {t:"subset() has a bug", why:"It’s deliberate: subset() keeps only rows where the condition is TRUE."},
-        {t:"Brackets count the header row", why:"nrow() never counts the header; the extra rows are NA rows."},
-        {t:"`>` behaves differently in brackets", why:"The comparison is the same; the difference is how NA results are treated."}
+        {t:"subset() has a bug", why:"subset() does this on purpose. It keeps only rows where the condition is TRUE."},
+        {t:"Brackets count the header row", why:"nrow() never counts the header. The extra rows are rows full of NAs."},
+        {t:"`>` behaves differently in brackets", why:"The comparison works the same way in both. They differ in what they do with an NA result."}
       ]
     },
     {
@@ -4231,11 +4231,11 @@ ICA.addUnit({
         {
           t:"Adds new columns (or replaces existing ones) calculated from other columns",
           ok:true,
-          why:"Every row gets the calculation, like filling a formula down a spreadsheet column."
+          why:"Every row gets the calculation, as when you fill a formula down a column in a spreadsheet."
         },
-        {t:"Removes rows that don’t match a condition", why:"That’s filter()."},
-        {t:"Changes the order of rows", why:"That’s arrange()."},
-        {t:"Combines two tables into one", why:"That is a join, such as `merge()` (Lesson 6). `mutate()` works on one table."}
+        {t:"Removes rows that don’t match a condition", why:"You’d use filter() to remove rows."},
+        {t:"Changes the order of rows", why:"You’d use arrange() to change the order of rows."},
+        {t:"Combines two tables into one", why:"To combine two tables, you need a join, such as `merge()` (Lesson 6). `mutate()` works on one table."}
       ]
     },
     {
@@ -4245,9 +4245,9 @@ ICA.addUnit({
       q:"`x <- c(1, 4, 9)`. What does `x |> sum() |> sqrt()` return?",
       options:[
         {t:"About 3.74", ok:true, why:"Take x, then sum it (14), then take the square root: √14 ≈ 3.74. The steps run from left to right."},
-        {t:"6", why:"That is `sum(sqrt(x))`: the square roots 1, 2 and 3 added up. Here `sum()` comes first."},
+        {t:"6", why:"You’d get 6 with `sum(sqrt(x))`, because the square roots 1, 2 and 3 add up to 6. Here `sum()` comes first."},
         {t:"14", why:"14 is the sum. The pipe passes it on to `sqrt()`."},
-        {t:"An error", why:"Both functions have parentheses, so the built-in pipe is happy."}
+        {t:"An error", why:"Both functions have their parentheses, so the built-in pipe accepts them."}
       ]
     },
     {
@@ -4256,10 +4256,10 @@ ICA.addUnit({
       level:1,
       q:"Which pipe works in the Data Lab without loading any package?",
       options:[
-        {t:"`|>`", ok:true, why:"The built-in pipe is part of base R (since 4.1.0), so it works anywhere R runs, including the Data Lab."},
-        {t:"`%>%`", why:"`%>%` comes from the magrittr package, which the Data Lab doesn’t have."},
+        {t:"`|>`", ok:true, why:"The built-in pipe has been part of base R since 4.1.0, so it also works in the Data Lab."},
+        {t:"`%>%`", why:"`%>%` comes from the magrittr package, and the Data Lab doesn’t have it."},
         {t:"Both", why:"Only `|>` is built in. `%>%` needs magrittr, which loads with the tidyverse."},
-        {t:"Neither: pipes need the tidyverse", why:"The built-in pipe needs no package."}
+        {t:"Neither: pipes need the tidyverse", why:"R has a built-in pipe, and it doesn’t need any package."}
       ]
     },
     {
@@ -4268,10 +4268,10 @@ ICA.addUnit({
       level:2,
       q:"Which is valid with the native pipe?",
       options:[
-        {t:"`survey |> lm(score ~ hours, data = _)`", ok:true, why:"`_` used once as a named argument is allowed (R 4.2.0+)."},
-        {t:"`survey |> nrow`", why:"The right side must be a call: `nrow()`."},
-        {t:"`survey |> lm(score ~ hours, data = .)`", why:"The dot is magrittr’s placeholder; with |> it’s just an unknown object named `.`."},
-        {t:"`survey |> nrow(_)`", why:"`_` must be a named argument, so this is an error."}
+        {t:"`survey |> lm(score ~ hours, data = _)`", ok:true, why:"You can use `_` once, as a named argument (R 4.2.0+)."},
+        {t:"`survey |> nrow`", why:"The right side must be a call, so write `nrow()`."},
+        {t:"`survey |> lm(score ~ hours, data = .)`", why:"The dot is magrittr’s placeholder. With |>, R looks for an object named `.` and doesn’t find it."},
+        {t:"`survey |> nrow(_)`", why:"`_` must be a named argument, so you get an error here."}
       ]
     },
     {
@@ -4283,19 +4283,19 @@ ICA.addUnit({
         {
           t:"`case_when(score >= 80 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"retake\")`",
           ok:true,
-          why:"The stricter condition comes first, so 85 stops at `score >= 80`. Conditions are checked top to bottom."
+          why:"The stricter condition comes first. R checks from top to bottom, so 85 stops at `score >= 80`."
         },
         {
           t:"`case_when(score >= 50 ~ \"pass\", score >= 80 ~ \"distinction\", .default = \"retake\")`",
-          why:"85 ≥ 50 is TRUE on the first line, so it gets \"pass\" and never reaches the second line."
+          why:"85 ≥ 50 is TRUE on the first line, so 85 gets \"pass\" and never reaches the second line."
         },
         {
           t:"`case_when(score > 85 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"retake\")`",
-          why:"85 is not **more than** 85, so it falls through to \"pass\". Use `>=`."
+          why:"85 isn’t **more than** 85, so R goes on to the next condition, \"pass\". Use `>=`."
         },
         {
           t:"`case_when(score >= 50 ~ \"pass\", .default = \"distinction\")`",
-          why:"Every score of 50 or more gets \"pass\", and `.default` would label everything below 50 \"distinction\"."
+          why:"Every score of 50 or more gets \"pass\" here, and everything below 50 would get \"distinction\" from the `.default`."
         }
       ]
     },
@@ -4308,11 +4308,11 @@ ICA.addUnit({
         {
           t:"Create `a` first, then `b` in a second step (for example `d$a <- d$hours * 52; d$b <- d$a / 365`)",
           ok:true,
-          why:"transform() evaluates against the original data. So a column it creates isn’t visible to its other arguments."
+          why:"transform() works with the original data. If it creates a column, its other arguments can’t see that column yet."
         },
-        {t:"Swap the order: `b` first, then `a`", why:"b would still need a, which doesn’t exist yet."},
-        {t:"Use `==` instead of `=`", why:"`=` is right for naming new columns; `==` compares."},
-        {t:"Wrap it in `library(dplyr)`", why:"That isn’t base R (and can’t load in the Data Lab). In dplyr, mutate() would allow it."}
+        {t:"Swap the order: `b` first, then `a`", why:"b would still need a, and a doesn’t exist yet."},
+        {t:"Use `==` instead of `=`", why:"`=` is right when you name a new column. `==` compares two things."},
+        {t:"Wrap it in `library(dplyr)`", why:"dplyr isn’t base R, and the Data Lab can’t load it. In dplyr, mutate() would allow this."}
       ]
     },
     {
@@ -4324,11 +4324,11 @@ ICA.addUnit({
         {
           t:"Recognize both, and use one consistently in new code",
           ok:true,
-          why:"Either works: for everyday chains they behave the same; R for Data Science recommends |> for new code."
+          why:"For everyday chains, both pipes do the same. R for Data Science recommends |> for new code."
         },
-        {t:"%>% code is broken and must be rewritten", why:"It runs fine whenever magrittr (or the tidyverse) is loaded."},
-        {t:"|> only works on tibbles", why:"|> works with any function call, including base R functions on data frames."},
-        {t:"Mixing the two pipes in one script causes wrong answers", why:"Mixing works; it’s just less tidy."}
+        {t:"%>% code is broken and must be rewritten", why:"The old code runs fine when magrittr (or the tidyverse) is loaded."},
+        {t:"|> only works on tibbles", why:"|> works with any function call, and that includes base R functions on data frames."},
+        {t:"Mixing the two pipes in one script causes wrong answers", why:"You can mix the pipes and still get the right answers. The code just looks less tidy."}
       ]
     },
     {
@@ -4340,11 +4340,11 @@ ICA.addUnit({
         {
           t:"Break it up and give the intermediate result a good name",
           ok:true,
-          why:"Pipelines over about 10–15 lines get hard to follow; named pieces can be checked one at a time."
+          why:"Pipelines with more than about 10–15 lines get hard to follow. If the pieces have names, you can check them one at a time."
         },
-        {t:"Put it all on one line", why:"That makes it harder to read, not easier."},
-        {t:"Switch from |> to %>%", why:"The pipe type doesn’t change the length or readability."},
-        {t:"Nest every function inside the next one instead of piping", why:"Nesting is harder to read than a pipeline."}
+        {t:"Put it all on one line", why:"One long line is harder to read, not easier."},
+        {t:"Switch from |> to %>%", why:"With the other pipe, the code is just as long and just as hard to read."},
+        {t:"Nest every function inside the next one instead of piping", why:"Nested functions are harder to read than a pipeline."}
       ]
     },
     {
@@ -4353,10 +4353,10 @@ ICA.addUnit({
       level:3,
       q:"Hana has a single number column `rain_mm`. She wants a column `wet` that’s \"yes\" when rain_mm is over 1 and \"no\" otherwise, in base R in the Data Lab. Which works?",
       options:[
-        {t:"`d$wet <- ifelse(d$rain_mm > 1, \"yes\", \"no\")`", ok:true, why:"Base ifelse() needs no package and gives one value per row."},
-        {t:"`d <- mutate(d, wet = if_else(rain_mm > 1, \"yes\", \"no\"))`", why:"mutate() and if_else() are dplyr; the lab can’t load it."},
-        {t:"`d$wet <- if (d$rain_mm > 1) \"yes\" else \"no\"`", why:"`if` needs one TRUE or FALSE, not a whole column; R 4.2+ gives an error."},
-        {t:"`d$wet == ifelse(d$rain_mm > 1, \"yes\", \"no\")`", why:"`==` compares; it doesn’t store a new column."}
+        {t:"`d$wet <- ifelse(d$rain_mm > 1, \"yes\", \"no\")`", ok:true, why:"ifelse() in base R needs no package, and it gives one value per row."},
+        {t:"`d <- mutate(d, wet = if_else(rain_mm > 1, \"yes\", \"no\"))`", why:"mutate() and if_else() come from dplyr, and the lab can’t load it."},
+        {t:"`d$wet <- if (d$rain_mm > 1) \"yes\" else \"no\"`", why:"`if` needs a single TRUE or FALSE, not a whole column. R 4.2+ gives an error."},
+        {t:"`d$wet == ifelse(d$rain_mm > 1, \"yes\", \"no\")`", why:"`==` compares two things. It doesn’t store a new column."}
       ]
     },
     {
@@ -4368,11 +4368,11 @@ ICA.addUnit({
         {
           t:"Marks the groups for later verbs; the rows don’t change",
           ok:true,
-          why:"Printing shows `# Groups: group [2]`; the effect appears with summarize() or mutate()."
+          why:"When you print the table, you see `# Groups: group [2]`. You notice the effect when you use summarize() or mutate()."
         },
-        {t:"Sorts the rows by group", why:"It doesn’t reorder rows; use arrange() for that."},
-        {t:"Collapses the table to one row per group, like a summary", why:"That’s summarize() after group_by()."},
-        {t:"Deletes the group column", why:"Nothing is deleted."}
+        {t:"Sorts the rows by group", why:"group_by() doesn’t change the order of the rows. Use arrange() for that."},
+        {t:"Collapses the table to one row per group, like a summary", why:"You’d need summarize() after group_by() to get one row per group."},
+        {t:"Deletes the group column", why:"group_by() doesn’t delete anything."}
       ]
     },
     {
@@ -4381,10 +4381,10 @@ ICA.addUnit({
       level:2,
       q:"Group A’s weekly hours are 3, 5, 4, 7, 3 and 2. What’s `median(hours)` for group A?",
       options:[
-        {t:"3.5", ok:true, why:"Sorted: 2, 3, 3, 4, 5, 7. The median is halfway between the 3rd and 4th values: (3 + 4) ÷ 2 = 3.5."},
-        {t:"4", why:"4 is the mean (24 ÷ 6). The median is the middle of the sorted values."},
+        {t:"3.5", ok:true, why:"The sorted values are 2, 3, 3, 4, 5, 7. The median is halfway between the 3rd and the 4th: (3 + 4) ÷ 2 = 3.5."},
+        {t:"4", why:"4 is the mean (24 ÷ 6). The median is in the middle of the sorted values."},
         {t:"3", why:"3 is the most common value (the mode)."},
-        {t:"7", why:"7 is the maximum."}
+        {t:"7", why:"7 is the largest value (the maximum)."}
       ]
     },
     {
@@ -4393,10 +4393,10 @@ ICA.addUnit({
       level:2,
       q:"Which base R line matches `survey |> group_by(group) |> summarize(m = mean(score))`?",
       options:[
-        {t:"`tapply(d$score, d$group, mean)`", ok:true, why:"tapply(values, groups, function): the mean score for each group."},
-        {t:"`tapply(d$group, d$score, mean)`", why:"Values and groups are swapped; R would try to average the group letters."},
-        {t:"`mean(d$score)`", why:"That’s one mean for everyone, without groups."},
-        {t:"`table(d$group)`", why:"That counts people per group; it doesn’t average scores."}
+        {t:"`tapply(d$score, d$group, mean)`", ok:true, why:"tapply(values, groups, function) works out the mean score for each group."},
+        {t:"`tapply(d$group, d$score, mean)`", why:"The values and the groups are swapped, so R would try to average the letters of the groups."},
+        {t:"`mean(d$score)`", why:"You’d get one mean for everyone, without groups."},
+        {t:"`table(d$group)`", why:"table() counts the people in each group. It doesn’t average the scores."}
       ]
     },
     {
@@ -4405,10 +4405,10 @@ ICA.addUnit({
       level:2,
       q:"`count(survey, answer)` gives No 4, Unsure 2, Yes 6. Adding `|> mutate(share = n / sum(n))` gives what share for No?",
       options:[
-        {t:"0.333", ok:true, why:"4 ÷ 12 = 0.333: a third of the people."},
-        {t:"4", why:"That’s the count, n."},
-        {t:"0.4", why:"That’s 4 ÷ 10; the total is 4 + 2 + 6 = 12."},
-        {t:"33", why:"That’s a percentage. The code gives a proportion between 0 and 1."}
+        {t:"0.333", ok:true, why:"4 ÷ 12 = 0.333, so a third of the people said No."},
+        {t:"4", why:"4 is the count, n, and not the share."},
+        {t:"0.4", why:"You divided 4 by 10. The total is 4 + 2 + 6 = 12."},
+        {t:"33", why:"33 is a percentage. The code gives a proportion between 0 and 1."}
       ]
     },
     {
@@ -4420,11 +4420,11 @@ ICA.addUnit({
         {
           t:"Report the group sizes; a mean from 2 people is unstable",
           ok:true,
-          why:"It shouldn’t be headlined: small groups produce extreme averages by chance; always show n alongside a grouped mean."
+          why:"Small groups can have extreme averages just by chance, so don’t put this in a headline. Always show n next to a grouped mean."
         },
-        {t:"Delete group C from the data", why:"Hiding data isn’t honest; report it with its size and a caution."},
-        {t:"Average the group means together and report that single number instead", why:"That hides the problem, and it weights a 2-person group the same as a 150-person one."},
-        {t:"Nothing: a mean is a mean", why:"The same mean is far less trustworthy from 2 people than from 150."}
+        {t:"Delete group C from the data", why:"It isn’t honest to hide data. Report group C with its size and a warning."},
+        {t:"Average the group means together and report that single number instead", why:"That hides the problem, and a group of 2 people would count as much as a group of 150."},
+        {t:"Nothing: a mean is a mean", why:"You can trust a mean from 2 people far less than the same mean from 150."}
       ]
     },
     {
@@ -4436,11 +4436,11 @@ ICA.addUnit({
         {
           t:"12 rows, 3 columns (shop, month, sales)",
           ok:true,
-          why:"4 shops × 3 months = 12 rows; the three month columns become one name column and one value column."
+          why:"4 shops × 3 months = 12 rows. The three month columns become one column of names and one column of values."
         },
-        {t:"4 rows, 3 columns", why:"The row count grows: each shop gets one row per month."},
-        {t:"12 rows, 4 columns", why:"jan, feb and mar disappear into month and sales, leaving 3 columns."},
-        {t:"3 rows, 4 columns", why:"That’s more like the wide shape turned sideways."}
+        {t:"4 rows, 3 columns", why:"The table gets more rows, because each shop now has one row per month."},
+        {t:"12 rows, 4 columns", why:"jan, feb and mar are replaced by month and sales, so there are 3 columns."},
+        {t:"3 rows, 4 columns", why:"This looks more like the wide table turned on its side."}
       ]
     },
     {
@@ -4449,10 +4449,10 @@ ICA.addUnit({
       level:2,
       q:"In `pivot_wider(names_from = answer, values_from = n, values_fill = 0)`, what does `values_fill = 0` do?",
       options:[
-        {t:"Puts 0 where a combination doesn’t occur", ok:true, why:"Without it, those cells would be NA. For counts, an absent combination really is zero."},
-        {t:"Replaces every value in the table with 0", why:"Only the missing cells are filled."},
-        {t:"Removes any columns that contain a 0", why:"It adds zeros; it doesn’t remove columns."},
-        {t:"Starts the counts from 0 instead of 1", why:"Counts are unchanged; only gaps are filled."}
+        {t:"Puts 0 where a combination doesn’t occur", ok:true, why:"Without it, those cells would be NA. If you count things and a combination doesn’t occur, the count really is zero."},
+        {t:"Replaces every value in the table with 0", why:"Only the empty cells get a 0."},
+        {t:"Removes any columns that contain a 0", why:"It adds zeros, and it doesn’t remove any columns."},
+        {t:"Starts the counts from 0 instead of 1", why:"The counts stay the same. Only the gaps are filled."}
       ]
     },
     {
@@ -4464,11 +4464,11 @@ ICA.addUnit({
         {
           t:"A missing reading is unknown, not zero",
           ok:true,
-          why:"0 would wrongly pull averages down. values_fill = 0 suits counts, where absence means none, not measurements, where absence means unknown. Leave them NA."
+          why:"The zeros would wrongly pull the averages down. In a table of counts, an empty cell means none, so 0 is right. In a table of measurements, it means unknown, so leave it NA."
         },
-        {t:"Nothing; 0 is the standard code for missing", why:"0 is a real value; NA is R’s code for missing."},
-        {t:"values_fill only accepts text", why:"It accepts numbers; the problem is the meaning."},
-        {t:"pivot_wider() can’t be used on measurements", why:"It can; just don’t invent zeros."}
+        {t:"Nothing; 0 is the standard code for missing", why:"0 is a real value. In R, you write NA for a missing one."},
+        {t:"values_fill only accepts text", why:"values_fill accepts numbers too. The problem is what the 0 means."},
+        {t:"pivot_wider() can’t be used on measurements", why:"You can use pivot_wider() on measurements, but don’t invent zeros."}
       ]
     },
     {
@@ -4480,11 +4480,11 @@ ICA.addUnit({
         {
           t:"pivot_longer() the week columns into `week` and `km`",
           ok:true,
-          why:"Then each aesthetic has one column to map. ggplot2 maps columns to x, y and color; the week variable must be in a column, not spread across names."
+          why:"ggplot2 maps columns to x, y and color, so the week must be in a column of its own and not in the column names."
         },
-        {t:"pivot_wider() the table", why:"It’s already wide; it needs to get longer."},
-        {t:"Delete two of the week columns", why:"That throws away data instead of reshaping it."},
-        {t:"Nothing; ggplot2 reads the column names as the x values", why:"ggplot2 maps columns, not column names, to aesthetics."}
+        {t:"pivot_wider() the table", why:"The table is already wide. Kenji needs to make it longer."},
+        {t:"Delete two of the week columns", why:"Kenji would throw away data instead of reshaping them."},
+        {t:"Nothing; ggplot2 reads the column names as the x values", why:"ggplot2 maps columns to aesthetics. It doesn’t use the column names as values."}
       ]
     },
     {
@@ -4494,9 +4494,9 @@ ICA.addUnit({
       q:"In ggplot2, what does `aes()` do?",
       options:[
         {t:"Maps data columns to visual properties such as x and y", ok:true, why:"aes() is short for aesthetic mappings, such as x, y and color."},
-        {t:"Adds a title", why:"That’s labs(title = …)."},
-        {t:"Saves the chart", why:"That’s ggsave()."},
-        {t:"Chooses the type of mark to draw, such as points or bars", why:"That’s the geom."}
+        {t:"Adds a title", why:"You add a title with labs(title = …)."},
+        {t:"Saves the chart", why:"You save a chart with ggsave()."},
+        {t:"Chooses the type of mark to draw, such as points or bars", why:"The geom chooses the type of mark, such as points or bars."}
       ]
     },
     {
@@ -4505,13 +4505,13 @@ ICA.addUnit({
       level:2,
       q:"Which code draws every point dark green?",
       options:[
-        {t:"`ggplot(d, aes(hours, score)) + geom_point(color = \"darkgreen\")`", ok:true, why:"Setting a fixed color goes outside aes(), in the geom."},
+        {t:"`ggplot(d, aes(hours, score)) + geom_point(color = \"darkgreen\")`", ok:true, why:"A fixed color goes outside aes(), in the geom."},
         {
           t:"`ggplot(d, aes(hours, score, color = \"darkgreen\")) + geom_point()`",
-          why:"Inside aes(), \"darkgreen\" is treated as a data value: default color and a legend saying darkgreen."
+          why:"Inside aes(), R treats \"darkgreen\" as a data value. You get the default color and a legend that says darkgreen."
         },
-        {t:"`ggplot(d, aes(hours, score)) + geom_point(aes(color = group))`", why:"That colors by group."},
-        {t:"`ggplot(d, aes(hours, score)) + labs(color = \"darkgreen\")`", why:"labs() sets legend titles, not colors."}
+        {t:"`ggplot(d, aes(hours, score)) + geom_point(aes(color = group))`", why:"This gives each group its own color."},
+        {t:"`ggplot(d, aes(hours, score)) + labs(color = \"darkgreen\")`", why:"labs() sets the title of the legend, not the colors."}
       ]
     },
     {
@@ -4520,10 +4520,10 @@ ICA.addUnit({
       level:2,
       q:"Which geom should you use for the distribution of one numeric column, such as weekly hours?",
       options:[
-        {t:"`geom_histogram()` with a chosen binwidth", ok:true, why:"A histogram bins the values to show their shape."},
-        {t:"`geom_line()`", why:"Lines suggest change over an ordered variable such as time."},
-        {t:"`geom_col()`", why:"geom_col() needs a y value you supply, like precomputed counts."},
-        {t:"`facet_wrap()`", why:"That’s not a geom; it splits a chart into panels."}
+        {t:"`geom_histogram()` with a chosen binwidth", ok:true, why:"A histogram puts the values into bins, so you can see their shape."},
+        {t:"`geom_line()`", why:"A line suggests a change over something ordered, such as time."},
+        {t:"`geom_col()`", why:"geom_col() needs a y value from you, such as counts you’ve already worked out."},
+        {t:"`facet_wrap()`", why:"facet_wrap() isn’t a geom. It splits a chart into panels."}
       ]
     },
     {
@@ -4532,10 +4532,10 @@ ICA.addUnit({
       level:2,
       q:"What’s the difference between `geom_bar()` and `geom_col()`?",
       options:[
-        {t:"geom_bar() counts rows; geom_col() draws the y values given", ok:true, why:"Use geom_col() when the counts (or other values) are already in a column."},
-        {t:"geom_bar() draws horizontal bars and geom_col() draws vertical ones", why:"Both draw vertical bars by default; orientation is changed by mapping."},
-        {t:"geom_col() is only for colors", why:"The “col” is short for column (as in bar), not color."},
-        {t:"They’re identical", why:"They differ in where the bar heights come from."}
+        {t:"geom_bar() counts rows; geom_col() draws the y values given", ok:true, why:"Use geom_col() when you already have the counts (or other values) in a column."},
+        {t:"geom_bar() draws horizontal bars and geom_col() draws vertical ones", why:"Both draw vertical bars by default. You change the direction in the mapping."},
+        {t:"geom_col() is only for colors", why:"The “col” is short for column (as in bar), not for color."},
+        {t:"They’re identical", why:"They get the heights of the bars from different places."}
       ]
     },
     {
@@ -4547,11 +4547,11 @@ ICA.addUnit({
         {
           t:"The `+` must go at the end of the first line",
           ok:true,
-          why:"R ran the first line as complete. A line ending with + tells R more is coming. A line starting with + is a new command."
+          why:"The first line looked complete, so R ran it. A + at the end of a line tells R that more is coming, but a line that starts with + is a new command."
         },
-        {t:"geom_point() needs its own aes() inside the parentheses", why:"It inherits the mappings from ggplot(); the problem is the line break."},
-        {t:"hours and score need quotes", why:"aes() uses bare column names."},
-        {t:"She must use |> instead of +", why:"Layers are joined with +, never |>."}
+        {t:"geom_point() needs its own aes() inside the parentheses", why:"geom_point() takes the mappings from ggplot(). The problem is where the line breaks."},
+        {t:"hours and score need quotes", why:"In aes(), you write column names without quotes."},
+        {t:"She must use |> instead of +", why:"You join layers with +, never with |>."}
       ]
     },
     {
@@ -4563,11 +4563,11 @@ ICA.addUnit({
         {
           t:"Map shape to group too, and use a safer palette",
           ok:true,
-          why:"Use `aes(color = group, shape = group)` and a color-blind-safe palette. A second channel (shape) doesn’t rely on color at all, and palettes such as viridis or Dark2 are designed to stay distinguishable."
+          why:"Use `aes(color = group, shape = group)` and a color-blind-safe palette. Readers can see the shapes without any color, and palettes such as viridis or Dark2 are designed to stay distinguishable."
         },
-        {t:"Make the points bigger so the colors are easier to see", why:"Size alone doesn’t separate the two colors."},
-        {t:"Add a title", why:"Useful, but it doesn’t help tell the groups apart."},
-        {t:"Use theme_dark() so the colors stand out more", why:"A dark background doesn’t solve the red–green confusion."}
+        {t:"Make the points bigger so the colors are easier to see", why:"Even with bigger points, the two colors still look alike."},
+        {t:"Add a title", why:"A title is useful, but it doesn’t help anyone tell the groups apart."},
+        {t:"Use theme_dark() so the colors stand out more", why:"On a dark background, red and green are still hard to tell apart."}
       ]
     },
     {
@@ -4576,10 +4576,10 @@ ICA.addUnit({
       level:2,
       q:"Which base R code, runnable in the Data Lab, draws one box per group of score?",
       options:[
-        {t:"`boxplot(score ~ group, data = d)`", ok:true, why:"The formula score ~ group means score split by group."},
-        {t:"`ggplot(d, aes(group, score)) + geom_boxplot()`", why:"Correct ggplot2, but the lab can’t load ggplot2."},
-        {t:"`hist(d$score)`", why:"That’s one histogram of all scores."},
-        {t:"`barplot(d$score)`", why:"That draws one bar per person’s score."}
+        {t:"`boxplot(score ~ group, data = d)`", ok:true, why:"In the formula, score ~ group means score split by group."},
+        {t:"`ggplot(d, aes(group, score)) + geom_boxplot()`", why:"This is correct ggplot2 code, but the lab can’t load ggplot2."},
+        {t:"`hist(d$score)`", why:"You’d get one histogram of all the scores."},
+        {t:"`barplot(d$score)`", why:"This draws one bar for each person’s score."}
       ]
     },
     {
@@ -4591,11 +4591,11 @@ ICA.addUnit({
         {
           t:"Easier to read each panel, harder to compare across panels",
           ok:true,
-          why:"Each panel fits its own y-axis, so heights are no longer comparable. Shared scales allow fair comparison; free scales help reading within a panel. Say so in a note if you use them."
+          why:"Each panel gets its own y-axis, so you can’t compare the heights anymore. Shared scales are better for a fair comparison, and free scales make each panel easier to read. If you use free scales, say so in a note."
         },
-        {t:"No trade-off; free scales are always better than shared ones", why:"They make cross-panel comparison misleading if readers assume shared axes."},
-        {t:"It removes the large region", why:"No data is removed."},
-        {t:"It changes the data values", why:"Only the axis ranges change."}
+        {t:"No trade-off; free scales are always better than shared ones", why:"If readers think that all panels have the same axis, they’ll compare them in the wrong way."},
+        {t:"It removes the large region", why:"All the data are still there."},
+        {t:"It changes the data values", why:"Only the ranges of the axes change."}
       ]
     },
     {
@@ -4607,11 +4607,11 @@ ICA.addUnit({
         {
           t:"`ggplot(long, aes(x = week, y = km, color = name)) + geom_line()`",
           ok:true,
-          why:"Mapping color to name also groups the points, so each walker gets their own line."
+          why:"If you map color to name, ggplot2 also groups the points, so each walker gets their own line."
         },
-        {t:"`ggplot(long, aes(x = week, y = km)) + geom_line()`", why:"Without a grouping, ggplot2 joins all nine points into one zig-zag line."},
-        {t:"`ggplot(long, aes(x = name, y = km)) + geom_line()`", why:"That puts names on the x-axis; lines should follow time (week)."},
-        {t:"`ggplot(walks, aes(x = week1, y = week2)) + geom_line()`", why:"That plots week 1 against week 2 from the wide table, not change over time."}
+        {t:"`ggplot(long, aes(x = week, y = km)) + geom_line()`", why:"There’s no grouping here, so ggplot2 joins all nine points into one zigzag line."},
+        {t:"`ggplot(long, aes(x = name, y = km)) + geom_line()`", why:"The names would be on the x-axis, but a line should follow time (week)."},
+        {t:"`ggplot(walks, aes(x = week1, y = week2)) + geom_line()`", why:"This plots week 1 against week 2 from the wide table. It doesn’t show change over time."}
       ]
     },
     {
@@ -4620,10 +4620,10 @@ ICA.addUnit({
       level:1,
       q:"Which ggplot2 function sets the title, axis labels and caption?",
       options:[
-        {t:"`labs()`", ok:true, why:"labs(title, subtitle, x, y, caption, color…, alt) covers the text labels."},
-        {t:"`theme()`", why:"theme() controls appearance (fonts, grid, legend position), not the label text."},
+        {t:"`labs()`", ok:true, why:"In labs(), you can set all the text labels: title, subtitle, x, y, caption, color… and alt."},
+        {t:"`theme()`", why:"theme() changes how things look (fonts, grid, legend position), not the text of the labels."},
         {t:"`aes()`", why:"aes() maps data to visual properties."},
-        {t:"`ggsave()`", why:"ggsave() writes the chart to a file."}
+        {t:"`ggsave()`", why:"ggsave() saves the chart in a file."}
       ]
     },
     {
@@ -4635,11 +4635,11 @@ ICA.addUnit({
         {
           t:"The complete theme added afterwards resets it",
           ok:true,
-          why:"Put theme() after theme_minimal(). Later layers override earlier ones; a complete theme replaces all theme settings."
+          why:"Later layers override earlier ones, and a complete theme replaces all theme settings. Put theme() after theme_minimal()."
         },
-        {t:"legend.position doesn’t accept \"bottom\" as a value", why:"\"bottom\" is a valid value."},
-        {t:"theme_minimal() has no legend", why:"It does; the legend just moved back to its default."},
-        {t:"He must save the plot first", why:"Saving doesn’t affect theme order."}
+        {t:"legend.position doesn’t accept \"bottom\" as a value", why:"You can use \"bottom\" for legend.position."},
+        {t:"theme_minimal() has no legend", why:"theme_minimal() does have a legend. It just moved back to its default place."},
+        {t:"He must save the plot first", why:"Saving the plot doesn’t change the order of the themes."}
       ]
     },
     {
@@ -4651,11 +4651,11 @@ ICA.addUnit({
         {
           t:"`ggsave(\"p.png\", plot = p, width = 16, height = 10, units = \"cm\", dpi = 300)`",
           ok:true,
-          why:"Naming the plot and fixing size and resolution makes the same file every time."
+          why:"You name the plot and set the size and the resolution, so you get the same file every time."
         },
-        {t:"`ggsave(\"p.png\")`", why:"It saves the last plot shown at the current window size, which changes between sessions."},
-        {t:"A screenshot of the plot window", why:"Size and resolution depend on the screen, and it can’t be rerun from code."},
-        {t:"`ggsave(p)`", why:"The first argument is the file name; this fails."}
+        {t:"`ggsave(\"p.png\")`", why:"This saves the last plot shown at the current size of the window, and that size changes between sessions."},
+        {t:"A screenshot of the plot window", why:"The size and the resolution depend on your screen, and you can’t make a screenshot again from code."},
+        {t:"`ggsave(p)`", why:"ggsave() expects the file name first, so this fails."}
       ]
     },
     {
@@ -4664,10 +4664,10 @@ ICA.addUnit({
       level:1,
       q:"What are the three kinds of content in a Quarto `.qmd` file?",
       options:[
-        {t:"A YAML header, Markdown text and code chunks", ok:true, why:"Settings at the top, prose, and code that runs when rendered."},
-        {t:"Slides, tables and charts", why:"Those can be outputs; the source is header, text and chunks."},
-        {t:"HTML, CSS and JavaScript", why:"Those may be produced in HTML output, but you don’t write them."},
-        {t:"Only R code", why:"The point is mixing text and code in one file."}
+        {t:"A YAML header, Markdown text and code chunks", ok:true, why:"The settings are at the top. Below them, you have your text and the code that runs when you render."},
+        {t:"Slides, tables and charts", why:"A report can produce these, but the source file is made of a header, text and chunks."},
+        {t:"HTML, CSS and JavaScript", why:"The HTML output may contain these, but you don’t write them yourself."},
+        {t:"Only R code", why:"A Quarto file mixes text and code, so it isn’t only R code."}
       ]
     },
     {
@@ -4676,10 +4676,10 @@ ICA.addUnit({
       level:2,
       q:"A chunk has `#| echo: false`. What appears in the rendered report?",
       options:[
-        {t:"The chunk’s results (such as a chart), without its code", ok:true, why:"echo: false hides the code; the chunk still runs."},
-        {t:"The code, without results", why:"That’s eval: false."},
-        {t:"Nothing at all, but the code runs", why:"That’s include: false."},
-        {t:"An error", why:"It’s a normal option."}
+        {t:"The chunk’s results (such as a chart), without its code", ok:true, why:"echo: false hides the code, but the chunk still runs."},
+        {t:"The code, without results", why:"You’d get this with eval: false."},
+        {t:"Nothing at all, but the code runs", why:"You’d get this with include: false."},
+        {t:"An error", why:"echo is a normal chunk option, so there’s no error."}
       ]
     },
     {
@@ -4691,11 +4691,11 @@ ICA.addUnit({
         {
           t:"Inserts the computed value into the sentence",
           ok:true,
-          why:"The sentence updates when the data changes. It becomes “12” today and a new number after new data, with no retyping."
+          why:"The sentence updates when the data change. It says “12” today and another number after new data come in, and nobody has to retype it."
         },
-        {t:"Shows the code in gray, without running it", why:"It’s run and replaced by its result."},
-        {t:"Creates a new chunk", why:"Inline code is inside the sentence."},
-        {t:"Only works when the report is rendered to PDF", why:"It works in every format."}
+        {t:"Shows the code in gray, without running it", why:"Quarto runs the code and puts the result in its place."},
+        {t:"Creates a new chunk", why:"Inline code is part of the sentence and doesn’t start a new chunk."},
+        {t:"Only works when the report is rendered to PDF", why:"Inline code works in every output format."}
       ]
     },
     {
@@ -4707,11 +4707,11 @@ ICA.addUnit({
         {
           t:"`format: typst`, which needs no LaTeX",
           ok:true,
-          why:"It uses the Typst engine bundled with Quarto. Typst makes PDFs without a separate TeX installation; `format: pdf` needs LaTeX (for example TinyTeX)."
+          why:"Quarto comes with the Typst engine, so you can make PDFs without a separate TeX installation. `format: pdf` needs LaTeX (for example TinyTeX)."
         },
-        {t:"`format: html` and rename the file to .pdf", why:"Renaming doesn’t convert the file."},
-        {t:"There’s no way to make PDFs without LaTeX", why:"Typst is a bundled alternative."},
-        {t:"`format: docx`, then retype it", why:"Word output works, but retyping loses reproducibility."}
+        {t:"`format: html` and rename the file to .pdf", why:"A new name doesn’t turn an HTML file into a PDF."},
+        {t:"There’s no way to make PDFs without LaTeX", why:"You can make PDFs with Typst, and it comes with Quarto."},
+        {t:"`format: docx`, then retype it", why:"Word output works, but if you retype the report, it’s no longer reproducible."}
       ]
     },
     {
@@ -4723,11 +4723,11 @@ ICA.addUnit({
         {
           t:"Keep the file in the project and use a relative path",
           ok:true,
-          why:"Put survey.csv in the project folder and read it with `read_csv(\"survey.csv\")`. Relative paths work wherever the project folder is copied."
+          why:"Put survey.csv in the project folder and read it with `read_csv(\"survey.csv\")`. A relative path still works when you copy the project folder somewhere else."
         },
-        {t:"Ask the colleague to create a folder called amara on their C drive", why:"A workaround that breaks again on the next computer."},
-        {t:"Paste the data values into the text", why:"Then the analysis can’t be rerun on updated data."},
-        {t:"Render to PDF instead of HTML", why:"The format doesn’t change where R looks for the file."}
+        {t:"Ask the colleague to create a folder called amara on their C drive", why:"This might help one colleague, but it breaks again on the next computer."},
+        {t:"Paste the data values into the text", why:"If the data change, nobody can run the analysis again."},
+        {t:"Render to PDF instead of HTML", why:"Another format doesn’t change where R looks for the file."}
       ]
     },
     {
@@ -4739,10 +4739,10 @@ ICA.addUnit({
         {
           t:"Every number traces to code, but a mistake repeats exactly",
           ok:true,
-          why:"Reproducibility makes errors findable and fixable; it doesn’t guarantee correctness."
+          why:"In a reproducible report, you can find and fix errors, but the results aren’t automatically correct."
         },
-        {t:"A reproducible report is guaranteed to give correct results", why:"Wrong code gives the same wrong answer every time."},
-        {t:"Reproducible means new data will give the same results", why:"That’s closer to replicable. Reproducible means that the same data and the same code give the same results."},
+        {t:"A reproducible report is guaranteed to give correct results", why:"If the code is wrong, it gives the same wrong answer every time."},
+        {t:"Reproducible means new data will give the same results", why:"This is closer to replicable. Reproducible means that the same data and the same code give the same results."},
         {t:"They need paid software", why:"R, RStudio Desktop and Quarto are free and open source."}
       ]
     },
@@ -4754,18 +4754,18 @@ ICA.addUnit({
       options:[
         {
           t:"`table()` silently dropped every No and Unsure answer",
-          why:"table() counts every value it sees, so No and Unsure are still there. The shares are too small, which points to the wrong denominator."
+          why:"table() counts every value it sees, so No and Unsure are still there. The shares are too small, and that points to the wrong denominator."
         },
         {
           t:"`read.csv()` mixed up the group and answer columns",
-          why:"Mixed-up columns would give odd labels, not neat quarters. The numbers are exactly half of the right ones: the whole-table total was used."
+          why:"If the columns were mixed up, you’d see odd labels, not neat quarters. The numbers are half of the right ones, because the code used the total of the whole table."
         },
         {
           t:"`prop.table()` divided by the whole table’s total",
           ok:true,
-          why:"Without `margin = 1`, prop.table() divides every count by the grand total, so with two equal groups each share comes out at half its true value."
+          why:"Without `margin = 1`, prop.table() divides every count by the total of the whole table. With two equal groups, each share is then half its true value."
         },
-        {t:"`prop.table()` rounds each share down to a quarter", why:"prop.table() doesn’t round. The values are exact; they’re just divided by the wrong total."}
+        {t:"`prop.table()` rounds each share down to a quarter", why:"prop.table() doesn’t round. The values are exact, but they’re divided by the wrong total."}
       ]
     },
     {
@@ -4774,17 +4774,17 @@ ICA.addUnit({
       level:1,
       q:"What does `mean(x, na.omit = TRUE)` return in R when x contains an NA?",
       options:[
-        {t:"The mean of the values that aren’t missing", why:"That needs `na.rm = TRUE`. `na.omit` isn’t an argument of mean(), so it changes nothing."},
+        {t:"The mean of the values that aren’t missing", why:"You’d need `na.rm = TRUE` for this. mean() has no argument called `na.omit`, so adding it changes nothing."},
         {
           t:"An error saying na.omit is not an argument",
-          why:"mean() passes unknown arguments to `...` without complaint, so there’s no error. That’s what makes it a silent failure."
+          why:"mean() accepts unknown arguments in `...` and doesn’t complain, so you don’t get an error. That makes this mistake hard to notice."
         },
         {
           t:"NA: the unknown argument is ignored",
           ok:true,
           why:"R ignores `na.omit = TRUE`, and one missing value makes the mean NA. The right argument is `na.rm = TRUE`."
         },
-        {t:"Zero, because missing values count as 0", why:"R never treats NA as 0. A missing value makes the plain mean NA."}
+        {t:"Zero, because missing values count as 0", why:"R never treats NA as 0. If a value is missing, a plain mean() gives NA."}
       ]
     },
     {
@@ -4797,15 +4797,15 @@ ICA.addUnit({
         {
           t:"Repeated visits repeat people; no visits drops them",
           ok:true,
-          why:"merge() gives one row per match, so someone with three visits appears three times, and by default (an inner join) people with no visits are left out. `all.x = TRUE` keeps them."
+          why:"merge() gives one row per match, so someone with three visits appears three times. By default (an inner join), it leaves out people without visits. `all.x = TRUE` keeps them."
         },
         {
           t:"The id column was read as text, so ids were mixed up",
-          why:"Text ids still match exactly when they’re written the same way. The row changes come from the join itself."
+          why:"Ids stored as text still match if they’re written the same way. The number of rows changes because of the join itself."
         },
         {
           t:"merge() adds NA rows for every missing match",
-          why:"By default merge() drops unmatched people; only `all.x = TRUE` keeps them, with NAs. Neither explains the extra rows, which come from repeated visits."
+          why:"By default, merge() drops people without a match. Only `all.x = TRUE` keeps them, with NAs. And the extra rows come from repeated visits."
         }
       ]
     },
@@ -4817,17 +4817,17 @@ ICA.addUnit({
       options:[
         {
           t:"Nothing: both return NA until missing values are removed",
-          why:"pandas’ mean() has `skipna=True` by default, so it skips the missing value and returns a number."
+          why:"In pandas, mean() has `skipna=True` by default, so it skips the missing value and returns a number."
         },
-        {t:"Nothing: both skip the missing value and average the rest", why:"R’s mean() doesn’t skip NAs unless you add `na.rm = TRUE`; it returns NA."},
+        {t:"Nothing: both skip the missing value and average the rest", why:"In R, mean() only skips NAs if you add `na.rm = TRUE`. Without it, you get NA."},
         {
           t:"R returns NA; pandas skips the NA and returns a number",
           ok:true,
-          why:"The defaults differ: R’s mean() returns NA, pandas skips missing values (`skipna=True`). A translation can change the result without any error."
+          why:"The two have different defaults. mean() in R returns NA, and pandas skips missing values (`skipna=True`). A translation can change the result without any error."
         },
         {
           t:"pandas stops with an error that names the missing row",
-          why:"pandas raises no error here; it skips the missing value. That’s why you check with `df.isna().sum()`."
+          why:"pandas doesn’t give an error here. It skips the missing value, so check with `df.isna().sum()`."
         }
       ]
     },
@@ -4840,16 +4840,16 @@ ICA.addUnit({
         {
           t:"Add `paired = TRUE`, because each pair is one student",
           ok:true,
-          why:"Each before score and after score belong to the same student. A paired test looks at each student’s change, which the unpaired test ignores."
+          why:"Each student has a score before and a score after. A paired test looks at how much each student changed, and the unpaired test ignores that."
         },
         {
           t:"Nothing: R’s default t-test suits every comparison",
-          why:"R’s default is a Welch test for two independent groups. These scores aren’t independent: they come in pairs."
+          why:"By default, R runs a Welch test for two independent groups. These scores aren’t independent, because they come in pairs."
         },
         {t:"Use `chisq.test()`, because these are quiz scores", why:"Chi-square tests compare counts in categories, not mean scores."},
         {
           t:"Add `var.equal = TRUE`, so the two groups are pooled",
-          why:"That switches to the pooled two-sample test, which still treats the two columns as unrelated groups."
+          why:"This switches to the pooled two-sample test, but it still treats the two columns as groups of different people."
         }
       ]
     },
@@ -4862,14 +4862,14 @@ ICA.addUnit({
         {
           t:"It needs counts; percentages act like 100 people",
           ok:true,
-          why:"Chi-square treats the numbers as counts, so 30 and 60 out of 100 look like five times as much data. Here p falls from about 0.11 to about 0.00004."
+          why:"A chi-square test treats the numbers as counts, so 30 and 60 out of 100 look like five times as much data. Here, p falls from about 0.11 to about 0.00004."
         },
         {
           t:"Chi-square tests compare means, not proportions",
-          why:"Chi-square tests do compare counts in categories (and so proportions). The mistake is giving it percentages instead of counts."
+          why:"Chi-square tests do compare counts in categories (and so proportions). The mistake is that the test got percentages instead of counts."
         },
         {t:"The percentages should be rounded to whole tens first", why:"30% and 60% are already whole tens. Rounding doesn’t turn percentages into counts."},
-        {t:"Nothing: the test gives the same p for both", why:"It doesn’t: p ≈ 0.11 from the counts and p ≈ 0.00004 from the percentages."}
+        {t:"Nothing: the test gives the same p for both", why:"The p-values are very different: p ≈ 0.11 from the counts and p ≈ 0.00004 from the percentages."}
       ]
     },
     {
@@ -4881,14 +4881,14 @@ ICA.addUnit({
         {t:"There is a 97% chance that the effect is real", why:"A p-value isn’t the probability that a hypothesis is true or false."},
         {
           t:"There’s a 3% chance the results are due to chance alone",
-          why:"The ASA’s 2016 statement warns against exactly this reading. p assumes no effect; it doesn’t give the chance that chance alone was at work."
+          why:"The ASA’s 2016 statement warns against this reading. p assumes that there’s no effect, so it can’t tell you how likely it is that chance alone was at work."
         },
         {
           t:"Data this extreme would be unusual if there were no effect",
           ok:true,
           why:"p is the probability of results at least this extreme if there were no real effect (and the model holds)."
         },
-        {t:"The effect is large enough to matter in practice", why:"p doesn’t measure size or importance. Look at the effect and its confidence interval."}
+        {t:"The effect is large enough to matter in practice", why:"p doesn’t measure how big or how important an effect is. Look at the effect and its confidence interval."}
       ]
     },
     {
@@ -4899,14 +4899,14 @@ ICA.addUnit({
       options:[
         {
           t:"Ask the assistant to confirm that the paper is real",
-          why:"A chatbot can confidently confirm a reference it invented. The check has to happen outside the tool."
+          why:"A chatbot can confidently confirm a reference that it invented. Hana has to check it outside the tool."
         },
         {
           t:"Check that the reference follows APA style exactly",
-          why:"Invented references are often perfectly formatted. Style says nothing about whether the paper exists."
+          why:"Invented references often have perfect formatting. The style doesn’t show whether the paper exists."
         },
-        {t:"Open it via the DOI or a library search and read it", ok:true, why:"Only the source itself shows that it exists and says what the summary claims."},
-        {t:"Keep it if the journal and authors sound plausible", why:"Fabricated references are built to sound plausible. Look the source up and read it."}
+        {t:"Open it via the DOI or a library search and read it", ok:true, why:"Only the source itself shows that the paper exists and that it says what the summary claims."},
+        {t:"Keep it if the journal and authors sound plausible", why:"Invented references usually sound plausible too. Look the source up and read it."}
       ]
     },
     {
@@ -4918,14 +4918,14 @@ ICA.addUnit({
         {
           t:"`geom_col()` stacked every row’s score into a total",
           ok:true,
-          why:"geom_col() draws values as they are and stacks rows that share an x position, so each bar is six scores added up. Summarize to means first."
+          why:"geom_col() draws the values as they are and stacks rows with the same x position, so each bar is six scores added up. Calculate the means first."
         },
         {
           t:"The axis was truncated, which makes the gap look far bigger",
-          why:"A truncated axis changes how big the gap looks, not the values on the bars. Values of 392 and 417 are impossible as mean scores out of 100."
+          why:"A truncated axis changes how big the gap looks, not the values of the bars. A mean score can’t be 392 or 417 if the maximum is 100."
         },
-        {t:"The color palette isn’t color-blind-safe", why:"Color can make a chart hard to read, but it can’t change bar heights."},
-        {t:"R turned the scores into percentages", why:"Percentages of a score out of 100 would still be at most 100. These bars are totals."}
+        {t:"The color palette isn’t color-blind-safe", why:"Colors can make a chart hard to read, but they can’t change the height of the bars."},
+        {t:"R turned the scores into percentages", why:"Percentages of a score out of 100 still couldn’t be higher than 100. These bars show totals."}
       ]
     },
     {
@@ -4937,12 +4937,12 @@ ICA.addUnit({
         {
           t:"Prompts, final tested code, versions and the date",
           ok:true,
-          why:"The checked code is what reproduces the results; prompts, tool and software versions and the date show how it was made."
+          why:"With the checked code, someone can get the same results. The prompts, the versions of the tool and the software, and the date show how the code was made."
         },
-        {t:"A screenshot of each chart and the final numbers", why:"Screenshots show results but not how they were made, so nobody can rerun or check the analysis."},
+        {t:"A screenshot of each chart and the final numbers", why:"Screenshots show the results but not how Mei got them, so nobody can rerun or check the analysis."},
         {
           t:"The tool’s name, since asking again regenerates the code",
-          why:"Asking again can give different code: outputs vary and models are updated. Keep the code itself."
+          why:"If you ask again, you may get different code, because outputs vary and models are updated. Keep the code itself."
         },
         {t:"Nothing: the same prompt always gives the same code", why:"The same prompt can give different answers each time, and models change over time."}
       ]
@@ -4953,10 +4953,10 @@ ICA.addUnit({
       level:2,
       q:"`cut(c(10, 20, 30), breaks = c(-Inf, 20, Inf), labels = c(\"low\", \"high\"), right = FALSE)`. Which label does the value 20 get?",
       options:[
-        {t:"high", ok:true, why:"20 is exactly on the post. With `right = FALSE`, a value on a post goes into the band on its right: “high”."},
-        {t:"low", why:"That is what happens without `right = FALSE`: by default a value on a post goes into the band on its left."},
-        {t:"NA, because 20 is on the boundary", why:"Every value between −Inf and Inf gets a band. The question is only which one."},
-        {t:"Both labels", why:"Each value gets exactly one band."}
+        {t:"high", ok:true, why:"20 is right on the post. With `right = FALSE`, a value on a post goes into the band on its right, “high”."},
+        {t:"low", why:"You’d get “low” without `right = FALSE`. By default, a value on a post goes into the band on its left."},
+        {t:"NA, because 20 is on the boundary", why:"Every value between −Inf and Inf gets a band. You only have to work out which one."},
+        {t:"Both labels", why:"Each value goes into only one band."}
       ]
     },
     {
@@ -4968,11 +4968,11 @@ ICA.addUnit({
         {
           t:"NA",
           ok:true,
-          why:"`d$kg > 10` is NA for a missing weight, and `ifelse()` passes the NA through. That is honest: the size is unknown. Count them with `sum(is.na(d$size))`."
+          why:"If the weight is missing, `d$kg > 10` is NA, and `ifelse()` passes the NA on. That’s right, because nobody knows the size. Count these rows with `sum(is.na(d$size))`."
         },
-        {t:"\"small\"", why:"`ifelse()` gives \"small\" only where the condition is FALSE. For a missing weight it is NA, not FALSE."},
-        {t:"\"big\"", why:"The condition isn’t TRUE for a missing weight, so it doesn’t get \"big\" either."},
-        {t:"An error that stops the code", why:"`ifelse()` doesn’t stop on NA. It gives NA for that row and carries on."}
+        {t:"\"small\"", why:"`ifelse()` gives \"small\" only where the condition is FALSE. For a missing weight, the condition is NA, not FALSE."},
+        {t:"\"big\"", why:"For a missing weight, the condition isn’t TRUE, so the row doesn’t get \"big\" either."},
+        {t:"An error that stops the code", why:"`ifelse()` doesn’t stop when it finds an NA. It gives NA for that row and goes on."}
       ]
     },
     {
@@ -4984,11 +4984,11 @@ ICA.addUnit({
         {
           t:"Run it one step at a time, looking at the result after each step",
           ok:true,
-          why:"Delete the last step, run, look; then add the steps back one by one. The first surprising result points to the faulty step."
+          why:"Take steps away from the end, run what’s left and look at it. Then add the steps back one by one. The first surprising result points to the faulty step."
         },
-        {t:"Rewrite it as nested function calls", why:"Nesting does the same steps in a harder-to-read form, and makes the faulty step harder to find."},
-        {t:"Change `|>` to `%>%`", why:"For everyday steps both pipes behave the same, so this changes nothing."},
-        {t:"Add more steps at the end to correct the number", why:"That hides the problem instead of finding it."}
+        {t:"Rewrite it as nested function calls", why:"Nested calls do the same steps, but they’re harder to read, so the faulty step is harder to find."},
+        {t:"Change `|>` to `%>%`", why:"For everyday steps, both pipes do the same, so this changes nothing."},
+        {t:"Add more steps at the end to correct the number", why:"The faulty step would still be there, and Tomás would only hide it."}
       ]
     },
     {
@@ -4997,10 +4997,10 @@ ICA.addUnit({
       level:2,
       q:"What does `ave(c(10, 20, 60), c(\"x\", \"x\", \"y\"))` return?",
       options:[
-        {t:"15 15 60", ok:true, why:"`ave()` gives each value the mean of its own group: group x is (10 + 20) ÷ 2 = 15, group y is 60. One value per row."},
-        {t:"30 30 30", why:"That is the overall mean, (10 + 20 + 60) ÷ 3, given to every row. `ave()` uses each row’s own group."},
-        {t:"15 60", why:"That is one value per group, like `tapply()`. `ave()` keeps one value per row."},
-        {t:"10 20 60", why:"Those are the values themselves. `ave()` replaces each with its group’s mean."}
+        {t:"15 15 60", ok:true, why:"`ave()` gives each value the mean of its own group. Group x is (10 + 20) ÷ 2 = 15, and group y is 60. You get one value per row."},
+        {t:"30 30 30", why:"30 is the mean of all three values, (10 + 20 + 60) ÷ 3. `ave()` uses the group that each row belongs to."},
+        {t:"15 60", why:"You’d get one value per group with `tapply()`. `ave()` keeps one value per row."},
+        {t:"10 20 60", why:"These are the values you started with. `ave()` replaces each of them with the mean of its group."}
       ]
     },
     {
@@ -5028,10 +5028,10 @@ ICA.addUnit({
         },
         {
           t:"Nothing: reshaping often loses some rows",
-          why:"Reshaping never loses values on its own. A row count that doesn’t match rows × columns means something is wrong."
+          why:"Reshaping never loses values on its own. If the row count isn’t rows × columns, something is wrong."
         },
-        {t:"Some students have missing scores", why:"Missing scores still become rows, with NA in them, unless you ask to drop them."},
-        {t:"The table has 50 rows too many", why:"The wide table has 50 rows; the long one should have 50 × 4. The long table is short, not long."}
+        {t:"Some students have missing scores", why:"Missing scores also become rows, with NA in them, unless you ask to drop them."},
+        {t:"The table has 50 rows too many", why:"The wide table has 50 rows, so the long one should have 50 × 4. With 150, it has too few rows, not too many."}
       ]
     },
     {
@@ -5043,11 +5043,11 @@ ICA.addUnit({
         {
           t:"Only rows whose id appears in both tables",
           ok:true,
-          why:"By default `merge()` makes an inner join: one row for each match, and unmatched rows on either side are left out."
+          why:"By default, `merge()` makes an inner join. It gives one row for each match and leaves out rows without a match on either side."
         },
-        {t:"Every row of x", why:"That needs `all.x = TRUE` (a left join)."},
-        {t:"Every row of both tables", why:"That needs `all = TRUE`."},
-        {t:"The first matching row for each id that appears in x", why:"A merge keeps **every** match, so a repeated id gives several rows."}
+        {t:"Every row of x", why:"You’d need `all.x = TRUE` (a left join) for this."},
+        {t:"Every row of both tables", why:"You’d need `all = TRUE` for this."},
+        {t:"The first matching row for each id that appears in x", why:"A merge keeps **every** match, so you get several rows for a repeated id."}
       ]
     },
     {
@@ -5056,10 +5056,10 @@ ICA.addUnit({
       level:2,
       q:"`people` has 4 rows with ids 1, 2, 3 and 4. `orders` has 5 rows with ids 1, 1, 1, 2 and 4. How many rows does `merge(people, orders, by = \"id\")` give?",
       options:[
-        {t:"5", ok:true, why:"Each match is a row: id 1 matches three orders, id 2 one and id 4 one. Person 3 has no orders and is left out: 3 + 1 + 1 = 5."},
-        {t:"4", why:"That is one row per person. Person 1 has three orders, so they appear three times, and person 3 drops out."},
-        {t:"9", why:"That adds the two tables. A join pairs matching rows; it doesn’t stack the tables."},
-        {t:"6", why:"That would keep person 3 too, with no order. Only `all.x = TRUE` keeps unmatched people."}
+        {t:"5", ok:true, why:"Each match gives a row. Id 1 matches three orders, id 2 one and id 4 one. Person 3 has no orders and is left out: 3 + 1 + 1 = 5."},
+        {t:"4", why:"You counted one row per person. Person 1 has three orders, so they appear three times, and person 3 drops out."},
+        {t:"9", why:"You added the rows of both tables. A join pairs matching rows and doesn’t stack the tables."},
+        {t:"6", why:"You also kept person 3, who has no orders. Only `all.x = TRUE` keeps people without a match."}
       ]
     },
     {
@@ -5071,11 +5071,11 @@ ICA.addUnit({
         {
           t:"`merge(customers, orders, by = \"id\", all.x = TRUE)`",
           ok:true,
-          why:"`all.x = TRUE` keeps every row of the first table. Customers with no orders get `NA` in the order columns."
+          why:"`all.x = TRUE` keeps every row of the first table. Customers without orders get `NA` in the order columns."
         },
-        {t:"`merge(customers, orders, by = \"id\")`", why:"The default inner join leaves out customers with no orders."},
-        {t:"`merge(customers, orders, by = \"id\", all.y = TRUE)`", why:"That keeps every row of the **second** table, orders, not every customer."},
-        {t:"`merge(orders, customers, by = \"id\")`", why:"Swapping the tables doesn’t change an inner join: customers without orders are still left out."}
+        {t:"`merge(customers, orders, by = \"id\")`", why:"By default, `merge()` makes an inner join, and that leaves out customers without orders."},
+        {t:"`merge(customers, orders, by = \"id\", all.y = TRUE)`", why:"`all.y = TRUE` keeps every row of the **second** table, orders, but not every customer."},
+        {t:"`merge(orders, customers, by = \"id\")`", why:"An inner join gives the same matches if you swap the tables, so customers without orders are still left out."}
       ]
     },
     {
@@ -5089,9 +5089,9 @@ ICA.addUnit({
           ok:true,
           why:"The joined table has one row per visit. Members with many visits count many times, and members with none drop out. Use the members table for the mean age."
         },
-        {t:"`merge()` changed some ages", why:"`merge()` copies values unchanged; it only repeats them."},
-        {t:"The joined table has missing ages", why:"Missing ages would give NA, not a higher number."},
-        {t:"Rounding in `mean()`", why:"Rounding can’t move a mean by 7 years."}
+        {t:"`merge()` changed some ages", why:"`merge()` copies the values without changing them. It only repeats them."},
+        {t:"The joined table has missing ages", why:"If ages were missing, the mean would be NA, not a higher number."},
+        {t:"Rounding in `mean()`", why:"Rounding can’t change a mean by 7 years."}
       ]
     },
     {
@@ -5100,10 +5100,10 @@ ICA.addUnit({
       level:2,
       q:"`people` should have one row per person. Which line checks that no id is repeated?",
       options:[
-        {t:"`anyDuplicated(people$id)`, which should give 0", ok:true, why:"`anyDuplicated()` gives 0 when no value repeats, or the position of the first repeat."},
-        {t:"`nrow(people)`", why:"That counts rows, but can’t tell you whether an id appears twice."},
-        {t:"`table(people$name)`, which should show 1 for every name", why:"Names can repeat for different people, and ids are the key, not names."},
-        {t:"`mean(people$id)`", why:"A mean says nothing about repeats."}
+        {t:"`anyDuplicated(people$id)`, which should give 0", ok:true, why:"`anyDuplicated()` gives 0 when no value repeats. If one does, it gives the position of the first repeat."},
+        {t:"`nrow(people)`", why:"`nrow()` counts the rows, but it can’t tell you whether an id appears twice."},
+        {t:"`table(people$name)`, which should show 1 for every name", why:"Two different people can have the same name. The key here is the id, not the name."},
+        {t:"`mean(people$id)`", why:"The mean of the ids doesn’t tell you whether one of them repeats."}
       ]
     },
     {
@@ -5112,10 +5112,10 @@ ICA.addUnit({
       level:2,
       q:"Which `merge()` call keeps the same rows as dplyr’s `left_join(people, visits, by = join_by(id))`?",
       options:[
-        {t:"`merge(people, visits, by = \"id\", all.x = TRUE)`", ok:true, why:"A left join keeps every row of the first (left) table, as `all.x = TRUE` does."},
-        {t:"`merge(people, visits, by = \"id\")`", why:"That is an inner join, like `inner_join()`."},
-        {t:"`merge(people, visits, by = \"id\", all = TRUE)`", why:"That keeps every row of both tables, like `full_join()`."},
-        {t:"`merge(visits, people, by = \"id\")`", why:"That is still an inner join, with the tables in the other order."}
+        {t:"`merge(people, visits, by = \"id\", all.x = TRUE)`", ok:true, why:"A left join keeps every row of the first (left) table, and `all.x = TRUE` does the same."},
+        {t:"`merge(people, visits, by = \"id\")`", why:"This makes an inner join, like `inner_join()`."},
+        {t:"`merge(people, visits, by = \"id\", all = TRUE)`", why:"This keeps every row of both tables, like `full_join()`."},
+        {t:"`merge(visits, people, by = \"id\")`", why:"This is still an inner join, only with the tables in the other order."}
       ]
     },
     {
@@ -5127,11 +5127,11 @@ ICA.addUnit({
         {
           t:"Dots per inch: how many pixels go into each inch of the saved image",
           ok:true,
-          why:"Width in pixels = width in inches × dpi. More dpi gives a sharper, larger PNG."
+          why:"To get the width in pixels, multiply the width in inches by the dpi. With more dpi, you get a sharper, larger PNG."
         },
-        {t:"The file format", why:"The extension (.png, .pdf) sets the format."},
-        {t:"The text size", why:"Text size comes from the theme (`base_size`), not dpi."},
-        {t:"How many charts are saved", why:"`ggsave()` saves one chart per call."}
+        {t:"The file format", why:"You choose the format with the file extension (.png, .pdf)."},
+        {t:"The text size", why:"The text size comes from the theme (`base_size`), not from dpi."},
+        {t:"How many charts are saved", why:"`ggsave()` saves one chart each time you call it."}
       ]
     },
     {
@@ -5140,10 +5140,10 @@ ICA.addUnit({
       level:2,
       q:"Sione’s chart will be printed on a large poster. Which format stays sharp when it is enlarged?",
       options:[
-        {t:"PDF or SVG, which are vector formats", ok:true, why:"Vector files store shapes, so they can be drawn sharply at any size."},
-        {t:"PNG at 72 dpi", why:"A low-resolution pixel image blurs when it is enlarged."},
-        {t:"A screenshot of the chart", why:"A screenshot is a pixel image at screen resolution, and it can’t be remade from code."},
-        {t:"Any format, because posters are printed from far away", why:"People look at posters closely too, and blurred text is hard to read."}
+        {t:"PDF or SVG, which are vector formats", ok:true, why:"Vector files store shapes, so a printer can draw them sharply at any size."},
+        {t:"PNG at 72 dpi", why:"At 72 dpi, a PNG has few pixels, so it blurs when you enlarge it."},
+        {t:"A screenshot of the chart", why:"A screenshot has only as many pixels as your screen shows, and you can’t make it again from code."},
+        {t:"Any format, because posters are printed from far away", why:"People also look at posters from close up, and blurred text is hard to read."}
       ]
     },
     {
@@ -5152,10 +5152,10 @@ ICA.addUnit({
       level:3,
       q:"Ravi’s chart title is “Bar chart of answer”. Which title helps readers most?",
       options:[
-        {t:"“Half the group answered Yes”", ok:true, why:"A title that states the finding tells readers what to look for. The chart type and column name add nothing."},
-        {t:"“answer”", why:"A column name is not a title, and it says nothing about the result."},
-        {t:"“Figure 1”", why:"A number helps refer to the chart, but it says nothing about it."},
-        {t:"“Survey results”", why:"That names the topic, not the point."}
+        {t:"“Half the group answered Yes”", ok:true, why:"The title states the finding, so readers know what to look for. The chart type and the column name don’t tell them anything useful."},
+        {t:"“answer”", why:"“answer” is only the name of a column. It says nothing about the result."},
+        {t:"“Figure 1”", why:"With a number, you can refer to the chart, but readers don’t learn anything about it."},
+        {t:"“Survey results”", why:"“Survey results” names the topic, but it doesn’t say what the survey found."}
       ]
     }
   ]

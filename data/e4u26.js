@@ -77,53 +77,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u26-l1-x1", type:"match", q:"Match each state to its political system as of November 2026.", pairs:[
-      ["Bhutan","Constitutional monarchy since 2008","Its first parliamentary elections and its written constitution (both 2008) ended absolute monarchy."],
-      ["Sri Lanka","Executive presidency","The president is directly elected and heads the government."],
-      ["Nepal","Federal parliamentary republic, without a king since 2008","The monarchy was abolished in 2008; the federal constitution followed in 2015."],
-      ["Afghanistan","Taliban administration not recognized by most states","In power since August 2021."]
+      ["Bhutan","Constitutional monarchy since 2008","Bhutan held its first parliamentary elections and adopted a written constitution in 2008. Both ended the absolute monarchy."],
+      ["Sri Lanka","Executive presidency","Sri Lankans elect their president directly, and the president heads the government."],
+      ["Nepal","Federal parliamentary republic, without a king since 2008","Nepal abolished its monarchy in 2008. The federal constitution followed in 2015."],
+      ["Afghanistan","Taliban administration not recognized by most states","The Taliban have been in power in Afghanistan since August 2021."]
     ]},
     {id:"e4u26-l1-x2", type:"sort", q:"Each statement is part of the debate about India’s democracy. Is it mainly about **measurement**, or about **interpretation**?", buckets:["Measurement: how good is the indicator?","Interpretation: what do the trends mean?"], items:[
-      {t:"V-Dem’s scores rest on expert coders, and the EAC-PM paper calls such methods perception-based", b:0, why:"A claim about how the data are produced."},
-      {t:"Freedom House scored India 62 out of 100 in 2026, but critics question how its scores are weighted", b:0, why:"About the reliability of a measure."},
-      {t:"Jaffrelot argues India has become an “ethnic democracy”", b:1, why:"An interpretation of what political change amounts to."},
-      {t:"The BJP’s loss of its majority in 2024 shows elections remain competitive", b:1, why:"An argument about what an observed outcome means."},
-      {t:"Regular changes of government after state elections show that power still changes hands", b:1, why:"An argument about what observed evidence means."}
+      {t:"V-Dem’s scores rest on expert coders, and the EAC-PM paper calls such methods perception-based", b:0, why:"The statement is about how V-Dem’s data are produced."},
+      {t:"Freedom House scored India 62 out of 100 in 2026, but critics question how its scores are weighted", b:0, why:"The critics are asking whether Freedom House’s scores are a reliable measure."},
+      {t:"Jaffrelot argues India has become an “ethnic democracy”", b:1, why:"Jaffrelot is interpreting what the political changes in India add up to."},
+      {t:"The BJP’s loss of its majority in 2024 shows elections remain competitive", b:1, why:"Everyone can see that the BJP lost its majority. The argument is about what that result means."},
+      {t:"Regular changes of government after state elections show that power still changes hands", b:1, why:"The changes of government are observed facts. The argument is about what they mean."}
     ]},
     {id:"e4u26-l1-x3", type:"mcq", q:"Which statement about the 2024 Indian general election is accurate?", options:[
-      {t:"The BJP won 240 of 543 seats, short of a majority, and governs with allies in the National Democratic Alliance", ok:true, why:"Right: 272 seats are needed; the NDA won 293."},
-      {t:"The BJP won a two-thirds majority on its own", why:"It won 240 seats, fewer than in 2019, and needs its allies."},
-      {t:"The Congress party won the most seats", why:"Congress won 99; the opposition INDIA bloc won 234 in total."},
-      {t:"It was held in one day", why:"Polling ran in seven phases from April 19 to June 1, 2024."}
+      {t:"The BJP won 240 of 543 seats, short of a majority, and governs with allies in the National Democratic Alliance", ok:true, why:"A party needs 272 seats for a majority. The BJP’s alliance, the NDA, won 293."},
+      {t:"The BJP won a two-thirds majority on its own", why:"The BJP won 240 seats, fewer than in 2019, and needs its allies to govern."},
+      {t:"The Congress party won the most seats", why:"Congress won 99 seats. The whole opposition INDIA bloc won 234."},
+      {t:"It was held in one day", why:"People voted in seven phases, from April 19 to June 1, 2024."}
     ]},
     {id:"e4u26-l1-x4", type:"mcq", q:"Ayesha Siddiqa’s concept of Milbus describes…", options:[
-      {t:"Military business capital kept outside the defense budget", ok:true, why:"Right: military capital used for the benefit of officers and kept outside the defense budget, which gives the army a stake in steering politics. Her 2007 book *Military Inc.* traced the business empire and its political effects."},
-      {t:"A Pakistani bus company owned and run by the federal government", why:"A distractor based on the word’s sound; Milbus means military business."},
-      {t:"Foreign military aid from the United States", why:"Aid shaped the early state (Jalal’s argument), but Milbus is the military’s own internal economy."},
-      {t:"The army’s official defense budget", why:"Milbus is precisely what is *not* in the budget."}
+      {t:"Military business capital kept outside the defense budget", ok:true, why:"Milbus is military capital that benefits officers and stays outside the defense budget. It gives the army a stake in steering politics. In *Military Inc.* (2007), Siddiqa traced this business empire and its political effects."},
+      {t:"A Pakistani bus company owned and run by the federal government", why:"The word may sound like a bus company, but Milbus is short for military business."},
+      {t:"Foreign military aid from the United States", why:"Foreign aid did shape the early state, as Jalal argued. Milbus is about the military’s own economy inside the country."},
+      {t:"The army’s official defense budget", why:"Milbus means military capital that is *not* in the defense budget."}
     ]},
     {id:"e4u26-l1-x5", type:"order", q:"Put Bangladesh’s transition in order.", items:[
-      {t:"Students protest a court ruling that restores job quotas", why:"July 2024."},
-      {t:"Sheikh Hasina leaves for India; an interim government under Muhammad Yunus takes office", why:"August 5–8, 2024."},
-      {t:"A UN fact-finding report estimates up to 1,400 deaths in the crackdown", why:"February 2025."},
-      {t:"Most parties sign the July Charter", why:"October 2025."},
-      {t:"Election and referendum; the BNP wins and Tarique Rahman becomes prime minister", why:"February 12 and 17, 2026."}
+      {t:"Students protest a court ruling that restores job quotas", why:"The student protests began in July 2024."},
+      {t:"Sheikh Hasina leaves for India; an interim government under Muhammad Yunus takes office", why:"Hasina left on August 5, 2024, and the interim government was in office by August 8."},
+      {t:"A UN fact-finding report estimates up to 1,400 deaths in the crackdown", why:"The UN report came out in February 2025."},
+      {t:"Most parties sign the July Charter", why:"Most parties signed the July Charter in October 2025."},
+      {t:"Election and referendum; the BNP wins and Tarique Rahman becomes prime minister", why:"The election and the referendum were on February 12, 2026. Tarique Rahman became prime minister on February 17."}
     ]},
     {id:"e4u26-l1-x6", type:"spot", q:"A student’s summary of Pakistan’s 27th Amendment. Tap each sentence that is **wrong or one-sided**.", ask:"is wrong or one-sided", parts:[
-      {t:"Parliament passed it in November 2025.", flag:false, why:"Correct."},
+      {t:"Parliament passed it in November 2025.", flag:false, why:"Pakistan’s parliament did pass the amendment in November 2025."},
       " ",
-      {t:"It created a constitutional post of Chief of Defence Forces, held by the army chief.", flag:false, why:"Correct."},
+      {t:"It created a constitutional post of Chief of Defence Forces, held by the army chief.", flag:false, why:"The amendment did create this post, and the army chief holds it."},
       " ",
-      {t:"It abolished parliament and returned Pakistan to direct military rule.", flag:true, why:"Wrong. Parliament and an elected government remain; critics argue the amendment strengthens the military within that system."},
+      {t:"It abolished parliament and returned Pakistan to direct military rule.", flag:true, why:"Pakistan still has a parliament and an elected government. Critics argue that the amendment strengthens the military within that system."},
       " ",
-      {t:"The government said it modernized the command structure; critics said it entrenched military power and weakened the courts.", flag:false, why:"Balanced and attributed."},
+      {t:"The government said it modernized the command structure; critics said it entrenched military power and weakened the courts.", flag:false, why:"The sentence gives both views and says who holds each one."},
       " ",
-      {t:"Everyone agrees it was simply a technical reform.", flag:true, why:"One-sided and false: UN human rights officials, opposition parties and analysts criticized it."}
+      {t:"Everyone agrees it was simply a technical reform.", flag:true, why:"UN human rights officials, opposition parties and analysts all criticized the amendment, so the sentence is one-sided and false."}
     ]},
     {id:"e4u26-l1-x7", type:"mcq", q:"Priya argues: “Sri Lanka 2022, Bangladesh 2024 and Nepal 2025 prove that a single South Asian Spring is under way.” What is the strongest **neutral** response?", options:[
-      {t:"The cases share features, but triggers and outcomes differ, so compare carefully", ok:true, why:"Right: it takes the similarity seriously (youth mobilization, anti-incumbent elections). It tests the similarity against the differences in triggers, the roles of armies and courts, and outcomes."},
-      {t:"She is right; the three countries are essentially the same and followed one script", why:"That ignores very different triggers and institutions."},
-      {t:"Protests never matter in South Asia", why:"Untrue: these protests helped bring down three governments."},
-      {t:"Only economic crises cause protests", why:"Bangladesh began over job quotas and Nepal amid a social-media ban and wider grievances."}
+      {t:"The cases share features, but triggers and outcomes differ, so compare carefully", ok:true, why:"This reply takes the similarities seriously, such as young protesters and elections that went against those in power. It also looks at the differences in triggers, in the roles of armies and courts, and in outcomes."},
+      {t:"She is right; the three countries are essentially the same and followed one script", why:"The three countries had very different triggers and institutions, and this answer ignores them."},
+      {t:"Protests never matter in South Asia", why:"These protests helped bring down three governments."},
+      {t:"Only economic crises cause protests", why:"The protests in Bangladesh began over job quotas. In Nepal, they began amid a social-media ban and wider grievances."}
     ]},
     {id:"e4u26-l1-x8", type:"explain", q:"One classmate says: “India is no longer a democracy: V-Dem calls it an electoral autocracy.” Another replies: “The ruling party lost its majority in 2024, so India’s democracy is fine.” Explain why they are arguing past each other, and how a neutral seminar answer would handle the debate.", size:"3–5 sentences", hint:"Separate what the indicators measure, how good their methods are, and what the trends mean.", model:"They are answering different questions. V-Dem and Freedom House rely partly on expert judgments of freedoms such as speech, association and independent institutions, not only on whether elections are competitive. The 2024 result, when the BJP won 240 of 543 seats and lost its majority, is evidence about electoral competition. So both facts can be true at once. A neutral answer reports each index with its year, such as Freedom House’s 62 out of 100 in 2026, and notes that India’s government rejects the rankings as opaque and perception-based. It treats Jaffrelot’s “ethnic democracy” as an argument and attributes it.", points:["Explains that the indices measure freedoms, not only elections", "Explains that the 2024 result is evidence about electoral competition", "Concludes that both facts can be true at once", "Reports the Indian government’s rejection of the rankings, attributed", "Dates the figures and attributes interpretations such as Jaffrelot’s"]}
    ],
@@ -216,53 +216,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u26-l2-x1", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Non-alignment","Staying out of the Cold War blocs while taking positions issue by issue","Nehru’s policy, shared with the Non-Aligned Movement."],
-      ["Strategic autonomy","Keeping freedom of action by not joining any alliance","The aim behind India’s policy since the Cold War."],
-      ["Multi-alignment","Working closely with many partners on different issues, allied to none","Jaishankar: “convergence with many but congruence with none”."],
-      ["Panchsheel","Five principles of peaceful coexistence agreed with China in 1954","Mutual respect for each other’s sovereignty, non-aggression, non-interference, equality and mutual benefit, peaceful coexistence."]
+      ["Non-alignment","Staying out of the Cold War blocs while taking positions issue by issue","This was Nehru’s policy, and the Non-Aligned Movement shared it."],
+      ["Strategic autonomy","Keeping freedom of action by not joining any alliance","Strategic autonomy has been the aim behind India’s policy since the Cold War."],
+      ["Multi-alignment","Working closely with many partners on different issues, allied to none","Jaishankar describes this as “convergence with many but congruence with none”."],
+      ["Panchsheel","Five principles of peaceful coexistence agreed with China in 1954","The five principles are mutual respect for each other’s sovereignty, non-aggression, non-interference, equality and mutual benefit, and peaceful coexistence."]
     ]},
     {id:"e4u26-l2-x2", type:"sort", q:"Which region or policy circle does each initiative mainly target?", buckets:["South Asian neighbors","Indian Ocean","Southeast and East Asia"], items:[
-      {t:"Neighbourhood First", b:0, why:"Aimed at the immediate neighbors from 2014."},
-      {t:"SAGAR, announced in Mauritius in 2015", b:1, why:"Security and Growth for All in the Region: the Indian Ocean."},
-      {t:"Act East", b:2, why:"Successor to Look East (1992), aimed at ASEAN and East Asia."},
-      {t:"Look East (1992)", b:2, why:"The original policy toward Southeast Asia after 1991."}
+      {t:"Neighbourhood First", b:0, why:"Neighbourhood First has been aimed at India’s immediate neighbors since 2014."},
+      {t:"SAGAR, announced in Mauritius in 2015", b:1, why:"SAGAR stands for Security and Growth for All in the Region, and the region it means is the Indian Ocean."},
+      {t:"Act East", b:2, why:"Act East followed the Look East policy of 1992. It’s aimed at ASEAN and East Asia."},
+      {t:"Look East (1992)", b:2, why:"Look East was India’s original policy toward Southeast Asia after 1991."}
     ]},
     {id:"e4u26-l2-x3", type:"mcq", q:"Which description of the India–China boundary is accurate and neutral?", options:[
-      {t:"India claims Aksai Chin and the McMahon Line; China rejects both", ok:true, why:"Right: India treats the McMahon Line as the eastern boundary and Aksai Chin as Indian territory; China rejects the McMahon Line and administers Aksai Chin. It states both positions without endorsing either."},
+      {t:"India claims Aksai Chin and the McMahon Line; China rejects both", ok:true, why:"India treats the McMahon Line as the eastern boundary and Aksai Chin as Indian territory. China rejects the McMahon Line and administers Aksai Chin. The sentence states both positions without endorsing either."},
       {t:"The boundary was fixed by a treaty that both sides ratified in 1914", why:"China never accepted the 1914 McMahon Line."},
-      {t:"China illegally occupies Aksai Chin", why:"That is India’s position stated as fact; a neutral account attributes it."},
-      {t:"Arunachal Pradesh is Chinese territory known as Zangnan", why:"That is China’s position stated as fact."}
+      {t:"China illegally occupies Aksai Chin", why:"This is India’s position stated as fact. A neutral account would say that it’s India’s view."},
+      {t:"Arunachal Pradesh is Chinese territory known as Zangnan", why:"This is China’s position stated as fact. A neutral account would say that it’s China’s view."}
     ]},
     {id:"e4u26-l2-x4", type:"order", q:"Put these events in the India–China relationship in order.", items:[
-      {t:"The Panchsheel principles are agreed", why:"April 1954."},
-      {t:"A border war ends in Indian defeat and a Chinese ceasefire", why:"October–November 1962."},
-      {t:"An agreement sets political parameters for settling the boundary", why:"2005."},
-      {t:"A clash in the Galwan valley kills soldiers on both sides", why:"June 2020."},
-      {t:"An understanding ends the standoff in eastern Ladakh", why:"October 2024."},
-      {t:"Special Representatives agree an eight-point consensus in Beijing", why:"August 2026."}
+      {t:"The Panchsheel principles are agreed", why:"The two countries agreed on the Panchsheel principles in April 1954."},
+      {t:"A border war ends in Indian defeat and a Chinese ceasefire", why:"The border war lasted from October to November 1962."},
+      {t:"An agreement sets political parameters for settling the boundary", why:"This agreement was made in 2005."},
+      {t:"A clash in the Galwan valley kills soldiers on both sides", why:"The clash in the Galwan valley happened in June 2020."},
+      {t:"An understanding ends the standoff in eastern Ladakh", why:"The understanding was reached in October 2024."},
+      {t:"Special Representatives agree an eight-point consensus in Beijing", why:"The Special Representatives agreed on this in August 2026."}
     ]},
     {id:"e4u26-l2-x5", type:"spot", q:"A student’s paragraph on Kashmir. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
-      {t:"India and Pakistan each administer part of the former princely state, and China administers Aksai Chin.", flag:false, why:"Accurate."},
+      {t:"India and Pakistan each administer part of the former princely state, and China administers Aksai Chin.", flag:false, why:"The sentence is accurate and names all three countries that administer part of the area."},
       " ",
-      {t:"The Simla Agreement of 1972 turned the ceasefire line into the Line of Control.", flag:false, why:"Accurate."},
+      {t:"The Simla Agreement of 1972 turned the ceasefire line into the Line of Control.", flag:false, why:"The Simla Agreement did create the Line of Control in 1972."},
       " ",
-      {t:"Pakistan is right that the UN must settle the dispute.", flag:true, why:"Not neutral: this states one side’s position as correct. Attribute it: “Pakistan argues that…”."},
+      {t:"Pakistan is right that the UN must settle the dispute.", flag:true, why:"The sentence presents one side’s position as correct. A neutral version would begin “Pakistan argues that…”."},
       " ",
-      {t:"India’s Supreme Court upheld the 2019 change to Article 370 in December 2023.", flag:false, why:"Accurate."},
+      {t:"India’s Supreme Court upheld the 2019 change to Article 370 in December 2023.", flag:false, why:"India’s Supreme Court did uphold the change in December 2023."},
       " ",
-      {t:"The UN observer mission was closed in 1972.", flag:true, why:"Inaccurate. UNMOGIP still operates; India says its mandate lapsed, Pakistan disagrees, and the UN says only the Security Council can end it."}
+      {t:"The UN observer mission was closed in 1972.", flag:true, why:"The UN mission, UNMOGIP, still operates. India says its mandate lapsed, Pakistan disagrees, and the UN says only the Security Council can end it."}
     ]},
     {id:"e4u26-l2-x6", type:"mcq", q:"Hana says: “India’s membership of both the Quad and BRICS is a contradiction.” Which reply best uses this lesson’s concepts?", options:[
-      {t:"Under multi-alignment, joining rival clubs is the strategy", ok:true, why:"Right: India joins different groups for different purposes. The point of strategic autonomy is to avoid choosing one camp."},
-      {t:"India has left BRICS", why:"Inaccurate: India chaired BRICS in 2026."},
-      {t:"The Quad is a military alliance, so India must choose one camp", why:"The Quad has no mutual defense commitment, and India stresses that it is not an alliance."},
-      {t:"BRICS is a security alliance against the Quad", why:"BRICS is an economic and political club, not an alliance."}
+      {t:"Under multi-alignment, joining rival clubs is the strategy", ok:true, why:"India joins different groups for different purposes. With strategic autonomy, it tries to avoid choosing one camp."},
+      {t:"India has left BRICS", why:"India is still a member and chaired BRICS in 2026."},
+      {t:"The Quad is a military alliance, so India must choose one camp", why:"Members of the Quad haven’t promised to defend each other, and India stresses that the Quad isn’t an alliance."},
+      {t:"BRICS is a security alliance against the Quad", why:"BRICS is an economic and political club. Its members aren’t in an alliance."}
     ]},
     {id:"e4u26-l2-x7", type:"mcq", q:"Which piece of evidence would a **skeptic** of India’s claim to lead the Global South most likely cite?", options:[
-      {t:"India’s interests as a large economy and nuclear power do not always match those of small and poor states, and China makes a rival claim", ok:true, why:"Right: this questions whether one state can represent very different interests."},
-      {t:"India convened a Voice of the Global South summit with 125 countries in 2023", why:"Supporters cite this as evidence for the claim."},
-      {t:"The African Union joined the G20 during India’s presidency", why:"Supporters also cite this."},
-      {t:"India co-founded the Non-Aligned Movement", why:"This history supports, rather than weakens, India’s claim."}
+      {t:"India’s interests as a large economy and nuclear power do not always match those of small and poor states, and China makes a rival claim", ok:true, why:"A skeptic asks whether one state can speak for countries with very different interests."},
+      {t:"India convened a Voice of the Global South summit with 125 countries in 2023", why:"Supporters of India’s claim cite this summit as evidence."},
+      {t:"The African Union joined the G20 during India’s presidency", why:"Supporters of India’s claim cite this too."},
+      {t:"India co-founded the Non-Aligned Movement", why:"India’s role in the Non-Aligned Movement supports its claim. A skeptic would look for something that weakens it."}
     ]},
     {id:"e4u26-l2-x8", type:"explain", q:"Explain how non-alignment, strategic autonomy and multi-alignment are related. Use India’s membership of both the Quad and BRICS as your example, and say how scholars disagree about whether today’s approach is new.", size:"3–5 sentences", hint:"All three share one aim. What is it, and how do they differ in how actively India works with the great powers?", model:"All three share one aim: freedom of action. Nehru’s non-alignment kept India out of the Cold War blocs, though it still took strong positions, for example against colonialism. Strategic autonomy is today’s official goal of keeping freedom of action by joining no alliance. Multi-alignment, in Jaishankar’s words, means working with many partners on different issues, with “convergence with many but congruence with none”. India is in the Quad with Australia, Japan and the United States, and in BRICS with China and Russia. Some scholars see continuity with Nehru’s search for autonomy; others see a sharper, more transactional realism.", points:["Names the shared aim: freedom of action", "Explains Nehru’s non-alignment", "Explains strategic autonomy or multi-alignment, with Jaishankar’s phrase", "Uses India’s membership of both the Quad and BRICS (or the SCO) as an example", "Gives the scholarly disagreement over continuity or change"]}
    ],
@@ -338,56 +338,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u26-l3-x1", type:"mcq", q:"What was Hau‘ofa’s main argument in “Our Sea of Islands”?", options:[
-      {t:"Seeing only small land areas ignores the ocean that connects Oceanians", ok:true, why:"Right: the ocean, voyaging and kinship connect Oceanians, which makes them larger and less dependent than outsiders assume: a “sea of islands”, not “islands in a far sea”."},
-      {t:"Pacific states are too small to survive without aid", why:"That is the view he attacked."},
-      {t:"The region should be divided into Melanesia, Micronesia and Polynesia for study", why:"Those colonial categories are not his argument."},
-      {t:"Islanders should stop migrating", why:"He saw migration and remittances as part of an expanding Oceanian world."}
+      {t:"Seeing only small land areas ignores the ocean that connects Oceanians", ok:true, why:"Hau‘ofa argued that the ocean, voyaging and kinship connect Oceanians. This makes them larger and less dependent than outsiders assume. He called the region a “sea of islands”, not “islands in a far sea”."},
+      {t:"Pacific states are too small to survive without aid", why:"Hau‘ofa attacked this view."},
+      {t:"The region should be divided into Melanesia, Micronesia and Polynesia for study", why:"Hau‘ofa wasn’t arguing for these categories, which come from colonial times."},
+      {t:"Islanders should stop migrating", why:"Hau‘ofa saw migration and remittances as part of an Oceanian world that was growing."}
     ]},
     {id:"e4u26-l3-x2", type:"match", q:"Match each Pacific term to its meaning.", pairs:[
-      ["Blue Pacific","Leaders’ narrative of one ocean continent with a shared identity","Used by the Forum since 2017 and in the 2050 Strategy."],
-      ["Pacific Way","Consensus-based, consultative style of regional politics","Popularized by Ratu Mara around 1970."],
-      ["Vessel Day Scheme","Selling fishing days to foreign fleets","Run by the Parties to the Nauru Agreement."],
-      ["CROP agencies","Specialist regional bodies around the Forum","Science, fisheries, environment and more."],
-      ["Compact of Free Association","US agreements with three Micronesian states pairing economic support with defense rights","Renewed in 2023–24."]
+      ["Blue Pacific","Leaders’ narrative of one ocean continent with a shared identity","The Pacific Islands Forum has used this term since 2017, and it’s also in the 2050 Strategy."],
+      ["Pacific Way","Consensus-based, consultative style of regional politics","Ratu Mara made this term popular around 1970."],
+      ["Vessel Day Scheme","Selling fishing days to foreign fleets","The Parties to the Nauru Agreement run this scheme."],
+      ["CROP agencies","Specialist regional bodies around the Forum","These agencies work on science, fisheries, the environment and more."],
+      ["Compact of Free Association","US agreements with three Micronesian states pairing economic support with defense rights","The Compacts were renewed in 2023–24."]
     ]},
     {id:"e4u26-l3-x3", type:"sort", q:"Which external actor does each step belong to?", buckets:["China","United States","Australia"], items:[
-      {t:"Security agreement with Solomon Islands (2022)", b:0, why:"Signed by Solomon Islands and China; its text was not published."},
-      {t:"Renewed Compacts with Micronesia, the Marshall Islands and Palau", b:1, why:"Economic terms renewed in 2023–24."},
-      {t:"Falepili Union with Tuvalu", b:2, why:"In force since August 2024."},
-      {t:"Pukpuk mutual defense treaty with Papua New Guinea", b:2, why:"Signed in October 2025; in force since July 2026."},
-      {t:"Recognition switches by Solomon Islands and Kiribati (2019) and Nauru, now Naoero (2024)", b:0, why:"From Taipei to Beijing."},
-      {t:"First summits with Pacific Island leaders (2022, 2023)", b:1, why:"Held in Washington."}
+      {t:"Security agreement with Solomon Islands (2022)", b:0, why:"China and Solomon Islands signed this agreement, but its text wasn’t published."},
+      {t:"Renewed Compacts with Micronesia, the Marshall Islands and Palau", b:1, why:"The United States renewed the economic terms of these Compacts in 2023–24."},
+      {t:"Falepili Union with Tuvalu", b:2, why:"Australia’s treaty with Tuvalu has been in force since August 2024."},
+      {t:"Pukpuk mutual defense treaty with Papua New Guinea", b:2, why:"Australia and Papua New Guinea signed this treaty in October 2025. It has been in force since July 2026."},
+      {t:"Recognition switches by Solomon Islands and Kiribati (2019) and Nauru, now Naoero (2024)", b:0, why:"These countries used to recognize Taipei and switched to Beijing."},
+      {t:"First summits with Pacific Island leaders (2022, 2023)", b:1, why:"The United States held both summits in Washington."}
     ]},
     {id:"e4u26-l3-x4", type:"spot", q:"A news explainer on Bougainville, November 2026. Tap each sentence that is **wrong or not neutral**.", ask:"is wrong or not neutral", parts:[
-      {t:"In 2019, 97.7% of voters chose independence.", flag:false, why:"Correct."},
+      {t:"In 2019, 97.7% of voters chose independence.", flag:false, why:"In the 2019 vote, 97.7% did choose independence."},
       " ",
-      {t:"Bougainville became independent in 2025.", flag:true, why:"Wrong. As of late October 2026 PNG’s parliament had not voted to ratify the result."},
+      {t:"Bougainville became independent in 2025.", flag:true, why:"As of late October 2026, PNG’s parliament had not voted to ratify the result."},
       " ",
-      {t:"PNG’s government says 89 of 118 MPs must approve; Bougainville’s leaders dispute that threshold.", flag:false, why:"Correct and attributed."},
+      {t:"PNG’s government says 89 of 118 MPs must approve; Bougainville’s leaders dispute that threshold.", flag:false, why:"The sentence is correct, and it says who holds each position."},
       " ",
-      {t:"PNG’s parliament is obviously trying to cheat Bougainville.", flag:true, why:"Not neutral: an accusation stated as fact. Attribute: “Bougainville’s leaders argue that…”."},
+      {t:"PNG’s parliament is obviously trying to cheat Bougainville.", flag:true, why:"The sentence states an accusation as fact. A neutral version would begin “Bougainville’s leaders argue that…”."},
       " ",
-      {t:"The 2001 Peace Agreement promised autonomy and a deferred referendum.", flag:false, why:"Correct."}
+      {t:"The 2001 Peace Agreement promised autonomy and a deferred referendum.", flag:false, why:"The 2001 agreement did promise both of these things."}
     ]},
     {id:"e4u26-l3-x5", type:"order", q:"Put the New Caledonia steps in order.", items:[
-      {t:"The Nouméa Accord is signed", why:"1998."},
-      {t:"Three referendums reject independence, the last boycotted by pro-independence parties", why:"2018, 2020 and 2021."},
-      {t:"Riots over the electoral roll leave 14 dead", why:"May 2024."},
-      {t:"The Bougival agreement proposes a “State of New Caledonia” within France", why:"July 2025."},
-      {t:"France’s National Assembly rejects the constitutional bill", why:"April 2026."},
-      {t:"Provincial elections are held", why:"June 28, 2026."}
+      {t:"The Nouméa Accord is signed", why:"The Nouméa Accord was signed in 1998."},
+      {t:"Three referendums reject independence, the last boycotted by pro-independence parties", why:"The three referendums were held in 2018, 2020 and 2021."},
+      {t:"Riots over the electoral roll leave 14 dead", why:"The riots took place in May 2024."},
+      {t:"The Bougival agreement proposes a “State of New Caledonia” within France", why:"The Bougival agreement was made in July 2025."},
+      {t:"France’s National Assembly rejects the constitutional bill", why:"The National Assembly rejected the bill in April 2026."},
+      {t:"Provincial elections are held", why:"The provincial elections were held on June 28, 2026."}
     ]},
     {id:"e4u26-l3-x6", type:"mcq", q:"Sione writes: “The Pacific is just a chessboard for China, the US and Australia.” Which response draws best on the new Pacific diplomacy literature?", options:[
-      {t:"Island states have used competition to bargain, showing agency", ok:true, why:"Right: island states have built their own forums and used competition to bargain, so treating them as pawns misses their agency. This is Fry and Tarte’s argument, with examples such as fisheries bargaining and UN coalitions."},
-      {t:"Great powers have no real interest in the small Pacific island states", why:"Untrue: competition has clearly sharpened."},
-      {t:"All island states have chosen China", why:"Untrue: three recognize Taiwan, and many deepened ties with Australia and the US."},
-      {t:"The Forum has dissolved", why:"Untrue: it met in Palau in 2026."}
+      {t:"Island states have used competition to bargain, showing agency", ok:true, why:"Fry and Tarte argue that island states have built their own forums and used competition to bargain, for example over fishing rights and in UN coalitions. People who see them as pawns miss this agency."},
+      {t:"Great powers have no real interest in the small Pacific island states", why:"The great powers are clearly interested, because competition in the region has sharpened."},
+      {t:"All island states have chosen China", why:"Three island states recognize Taiwan, and many have deepened their ties with Australia and the US."},
+      {t:"The Forum has dissolved", why:"The Pacific Islands Forum met in Palau in 2026."}
     ]},
     {id:"e4u26-l3-x7", type:"mcq", q:"Why did pro-independence parties reject the result of New Caledonia’s 2021 referendum?", options:[
-      {t:"They had asked for a delay, then boycotted the vote", ok:true, why:"Right: they asked for a delay during a COVID-19 outbreak and mourning period, boycotted the vote, and say a vote with 43.9% turnout cannot settle the question. France’s government held that the vote was valid."},
-      {t:"They won it, but France ignored the result and kept New Caledonia", why:"96.5% voted against independence among those who voted."},
-      {t:"No referendum was held in 2021", why:"It was held on December 12, 2021."},
-      {t:"The UN canceled it", why:"The UN did not cancel it; New Caledonia remains on its list of non-self-governing territories."}
+      {t:"They had asked for a delay, then boycotted the vote", ok:true, why:"The parties asked for a delay because of a COVID-19 outbreak and a period of mourning, then boycotted the vote. They say a vote with 43.9% turnout can’t settle the question. France’s government held that the vote was valid."},
+      {t:"They won it, but France ignored the result and kept New Caledonia", why:"Among those who voted, 96.5% were against independence."},
+      {t:"No referendum was held in 2021", why:"The referendum was held on December 12, 2021."},
+      {t:"The UN canceled it", why:"The UN didn’t cancel the vote. New Caledonia is still on its list of non-self-governing territories."}
     ]},
     {id:"e4u26-l3-x8", type:"explain", q:"Explain Epeli Hau‘ofa’s idea of a “sea of islands” and how it connects to what Fry and Tarte call the “new Pacific diplomacy”. Give one example of island states acting on their own terms.", size:"3–5 sentences", hint:"What changes when you count the ocean, not only the land?", model:"Many economists and officials held that island states are too small, poor and isolated to stand alone. Hau‘ofa (1993) replied that there is a world of difference between seeing “islands in a far sea” and “a sea of islands”. Voyaging, kinship and migration had long connected Oceanians across vast distances. If we count the ocean, through exclusive economic zones, several small states control huge areas. Fry and Tarte argue that since 2009 island states have stopped being objects of others’ regional plans. They have become authors of their own. For example, the eight Parties to the Nauru Agreement made foreign fleets pay for fishing days, which raised their revenues sharply.", points:["Describes the view Hau‘ofa attacked: too small, poor and isolated", "Explains “a sea of islands”: connection through voyaging, kinship and migration", "Links the idea to counting the ocean, such as exclusive economic zones", "Explains Fry and Tarte’s “new Pacific diplomacy”", "Gives an example, such as the Vessel Day Scheme"]}
    ],
@@ -483,55 +483,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u26-l4-x1", type:"order", q:"Put the Indo-Pacific’s strategic career in order.", items:[
-      {t:"Gurpreet Khurana uses the term in an article on sea-lane security", why:"January 2007."},
-      {t:"Abe speaks of the “Confluence of the Two Seas” in India’s parliament", why:"August 2007."},
-      {t:"Australia’s Defence White Paper adopts the Indo-Pacific", why:"2013."},
-      {t:"Japan launches its Free and Open Indo-Pacific", why:"2016."},
-      {t:"The US Pacific Command becomes the Indo-Pacific Command", why:"May 2018."},
-      {t:"ASEAN adopts its Outlook on the Indo-Pacific", why:"June 2019."},
-      {t:"The EU publishes its Indo-Pacific strategy", why:"September 2021."}
+      {t:"Gurpreet Khurana uses the term in an article on sea-lane security", why:"Khurana’s article came out in January 2007."},
+      {t:"Abe speaks of the “Confluence of the Two Seas” in India’s parliament", why:"Abe gave this speech in August 2007."},
+      {t:"Australia’s Defence White Paper adopts the Indo-Pacific", why:"Australia’s Defence White Paper came out in 2013."},
+      {t:"Japan launches its Free and Open Indo-Pacific", why:"Japan launched this policy in 2016."},
+      {t:"The US Pacific Command becomes the Indo-Pacific Command", why:"The command was renamed in May 2018."},
+      {t:"ASEAN adopts its Outlook on the Indo-Pacific", why:"ASEAN adopted its Outlook in June 2019."},
+      {t:"The EU publishes its Indo-Pacific strategy", why:"The EU published its strategy in September 2021."}
     ]},
     {id:"e4u26-l4-x2", type:"match", q:"Match each version to its signature phrase.", pairs:[
-      ["ASEAN Outlook (2019)","“Dialogue and cooperation instead of rivalry”","Its key elements, with ASEAN centrality."],
-      ["India (Shangri-La, 2018)","Not “a strategy or a club of limited members”","India stresses inclusiveness."],
-      ["Australia (2013)","A “stable Indo-Pacific”","One of four key strategic interests."],
-      ["EU (2021)","From the east coast of Africa to the Pacific Islands","The EU’s geographical description."]
+      ["ASEAN Outlook (2019)","“Dialogue and cooperation instead of rivalry”","This phrase and ASEAN centrality are key elements of the Outlook."],
+      ["India (Shangri-La, 2018)","Not “a strategy or a club of limited members”","India stresses that the region should be open to all."],
+      ["Australia (2013)","A “stable Indo-Pacific”","Australia named this as one of its four key strategic interests."],
+      ["EU (2021)","From the east coast of Africa to the Pacific Islands","The EU used these words to describe where the region begins and ends."]
     ]},
     {id:"e4u26-l4-x3", type:"sort", q:"Which explanation of the Indo-Pacific’s rise does each argument use?", buckets:["Material","Strategic","Ideational"], items:[
-      {t:"Trade and energy flows tie the two oceans into one system", b:0, why:"An argument from economic and geographic reality."},
-      {t:"Governments wanted a frame that included India as a counterweight to China", b:1, why:"An argument about balancing power."},
-      {t:"Middle powers used the label to raise their own status and voice", b:2, why:"An argument about identity and status."},
-      {t:"India’s economic growth shifted the region’s center of gravity westward", b:0, why:"Material change in capabilities."},
-      {t:"The word reframed who counts as a natural partner", b:2, why:"An argument about how ideas shape perceptions."}
+      {t:"Trade and energy flows tie the two oceans into one system", b:0, why:"The argument starts from economic and geographic facts, so it’s material."},
+      {t:"Governments wanted a frame that included India as a counterweight to China", b:1, why:"The argument is about balancing China’s power, which is a matter of strategy."},
+      {t:"Middle powers used the label to raise their own status and voice", b:2, why:"Middle powers care about identity and status in this argument."},
+      {t:"India’s economic growth shifted the region’s center of gravity westward", b:0, why:"India’s economy really grew, so this is a material change."},
+      {t:"The word reframed who counts as a natural partner", b:2, why:"The argument is about how the ideas behind a word shape what people see."}
     ]},
     {id:"e4u26-l4-x4", type:"mcq", q:"Why can APEC include both China and Chinese Taipei?", options:[
-      {t:"APEC’s members are “economies”, not states, which allows Hong Kong and Chinese Taipei to join alongside China", ok:true, why:"Right: a deliberate design choice."},
-      {t:"China left APEC", why:"China is a member."},
-      {t:"APEC is a UN agency that admits all territories", why:"APEC is not a UN body."},
-      {t:"APEC recognizes Taiwan as a state", why:"It does not; that is why it uses “economies”."}
+      {t:"APEC’s members are “economies”, not states, which allows Hong Kong and Chinese Taipei to join alongside China", ok:true, why:"APEC chose the word “economies” on purpose so that all three could take part."},
+      {t:"China left APEC", why:"China is still a member of APEC."},
+      {t:"APEC is a UN agency that admits all territories", why:"APEC isn’t part of the UN."},
+      {t:"APEC recognizes Taiwan as a state", why:"APEC doesn’t recognize Taiwan as a state. It avoids the question with the word it uses for its members."}
     ]},
     {id:"e4u26-l4-x5", type:"spot", q:"An essay paragraph on the Indo-Pacific. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
-      {t:"Abe’s 2007 speech in New Delhi spoke of a “Confluence of the Two Seas”.", flag:false, why:"Accurate."},
+      {t:"Abe’s 2007 speech in New Delhi spoke of a “Confluence of the Two Seas”.", flag:false, why:"Abe did use this phrase in his 2007 speech."},
       " ",
-      {t:"The Indo-Pacific is a natural region that every government defines the same way.", flag:true, why:"Inaccurate: the lesson’s chart shows very different maps."},
+      {t:"The Indo-Pacific is a natural region that every government defines the same way.", flag:true, why:"The chart in the lesson shows that governments draw very different maps of the region."},
       " ",
-      {t:"China’s government prefers the term Asia-Pacific and has criticized Indo-Pacific strategies as aimed at containment.", flag:false, why:"Accurate and attributed."},
+      {t:"China’s government prefers the term Asia-Pacific and has criticized Indo-Pacific strategies as aimed at containment.", flag:false, why:"The sentence is accurate, and it says that this is the view of China’s government."},
       " ",
-      {t:"The ASEAN Outlook was ASEAN’s way of joining the US alliance system.", flag:true, why:"Inaccurate: the Outlook stresses inclusiveness and “dialogue … instead of rivalry”, and ASEAN is not an alliance."},
+      {t:"The ASEAN Outlook was ASEAN’s way of joining the US alliance system.", flag:true, why:"The Outlook stresses inclusiveness and “dialogue … instead of rivalry”. ASEAN isn’t an alliance."},
       " ",
-      {t:"Critics such as Rajagopalan and Taylor question whether their own governments’ Indo-Pacific strategies are coherent.", flag:false, why:"Accurate: each examines his own country’s strategy."}
+      {t:"Critics such as Rajagopalan and Taylor question whether their own governments’ Indo-Pacific strategies are coherent.", flag:false, why:"Rajagopalan and Taylor each examine the strategy of their own country."}
     ]},
     {id:"e4u26-l4-x6", type:"mcq", q:"Kenji says: “Calling the region ‘Indo-Pacific’ is just geography.” Which reply best uses the idea of a strategic narrative?", options:[
-      {t:"The label signals which partners and threats count", ok:true, why:"Right: so choosing it is a political act that shapes behavior. Regional names are stories meant to shape how others see and act."},
-      {t:"He is right: names never matter", why:"The lesson shows governments arguing over names precisely because they matter."},
-      {t:"Only China uses strategic narratives", why:"All governments do; the Indo-Pacific and the Blue Pacific are examples."},
-      {t:"Geography and politics have nothing to do with each other", why:"Mental maps join them."}
+      {t:"The label signals which partners and threats count", ok:true, why:"Names for regions are stories that shape how others see and act. This makes choosing a name a political act."},
+      {t:"He is right: names never matter", why:"In the lesson, governments argue over names because names matter to them."},
+      {t:"Only China uses strategic narratives", why:"All governments use strategic narratives. The Indo-Pacific and the Blue Pacific are both examples."},
+      {t:"Geography and politics have nothing to do with each other", why:"Mental maps connect geography and politics."}
     ]},
     {id:"e4u26-l4-x7", type:"mcq", q:"Which argument would Rory Medcalf most likely make?", options:[
-      {t:"The Indo-Pacific is a real region where middle powers can cooperate", ok:true, why:"Right: a real, connected maritime region where middle powers can cooperate so that no single state dominates. This is the case made in *Contest for the Indo-Pacific* (2020)."},
-      {t:"The Indo-Pacific will dissipate like sea foam", why:"That was Wang Yi’s prediction in 2018."},
-      {t:"Southeast Asia is consigned to hedge", why:"That is See Seng Tan’s argument."},
-      {t:"Pacific islands should use the Blue Pacific frame instead of the Indo-Pacific", why:"That is a Pacific perspective, not Medcalf’s argument."}
+      {t:"The Indo-Pacific is a real region where middle powers can cooperate", ok:true, why:"In *Contest for the Indo-Pacific* (2020), Medcalf describes a real, connected maritime region where middle powers can cooperate so that no single state dominates."},
+      {t:"The Indo-Pacific will dissipate like sea foam", why:"Wang Yi predicted this in 2018."},
+      {t:"Southeast Asia is consigned to hedge", why:"See Seng Tan makes this argument."},
+      {t:"Pacific islands should use the Blue Pacific frame instead of the Indo-Pacific", why:"This view comes from the Pacific islands. Medcalf argues something else."}
     ]},
     {id:"e4u26-l4-x8", type:"explain", q:"Explain why scholars say “Indo-Pacific” is not a neutral name for a region. Compare what it does with what “Asia-Pacific” did, and give two governments’ different uses of the word.", size:"3–5 sentences", hint:"Ask who is in, who is out, and what each label is for.", model:"Regions are mental maps. Governments use regional names as strategic narratives, meant to shape how others see the order and act in it. “Asia-Pacific”, built through APEC from 1989, stretched to the Americas but stopped at Southeast Asia, so India was at its edge. “Indo-Pacific” joins the two oceans and puts India at the center. Governments also use it differently. The United States stresses a “free and open” rules-based order and competition with China. ASEAN’s 2019 Outlook stresses “dialogue and cooperation instead of rivalry” and ASEAN centrality. China’s government prefers “Asia-Pacific” and describes US Indo-Pacific policy as aimed at containing it.", points:["Explains regions as mental maps or strategic narratives", "Says what “Asia-Pacific” included and left out (India at the edge)", "Explains that “Indo-Pacific” puts India at the center", "Contrasts two governments’ uses, such as the US and ASEAN", "Attributes China’s government’s view"]}
    ],
@@ -618,54 +618,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u26-l5-x1", type:"sort", q:"Regionalism (top-down, institutions) or regionalization (bottom-up, flows)?", buckets:["Regionalism","Regionalization"], items:[
-      {t:"Governments sign the BIMSTEC Charter", b:0, why:"States building an institution."},
-      {t:"Electronics firms spread production across five Asian countries", b:1, why:"Market-driven ties."},
-      {t:"Students from Nepal and Bangladesh move to study in other Asian countries", b:1, why:"Social flows, not an intergovernmental plan."},
-      {t:"Pacific leaders adopt the 2050 Strategy", b:0, why:"A political decision by governments."},
-      {t:"A diaspora sends remittances that link families across the Bay of Bengal", b:1, why:"Bottom-up economic ties."}
+      {t:"Governments sign the BIMSTEC Charter", b:0, why:"Governments are building an institution, so this is regionalism."},
+      {t:"Electronics firms spread production across five Asian countries", b:1, why:"The firms spread their production for business reasons. The ties between the countries come from the market."},
+      {t:"Students from Nepal and Bangladesh move to study in other Asian countries", b:1, why:"Students are moving across borders without a plan made by governments."},
+      {t:"Pacific leaders adopt the 2050 Strategy", b:0, why:"Governments made this political decision together, so it’s regionalism."},
+      {t:"A diaspora sends remittances that link families across the Bay of Bengal", b:1, why:"Families send the money themselves, so the economic ties grow from the bottom up."}
     ]},
     {id:"e4u26-l5-x2", type:"match", q:"Match each scholar to the idea.", pairs:[
-      ["Karl Deutsch","Security community: dependable expectations of peaceful change","Political Community and the North Atlantic Area (1957)."],
-      ["Peter Katzenstein","Porous regions tied to an American imperium","A World of Regions (2005)."],
-      ["T. J. Pempel","Regionalism versus regionalization in East Asia","Remapping East Asia (2005)."],
-      ["Chen Kuan-Hsing","Asia as method: Asian societies as each other’s reference points","Building on Takeuchi Yoshimi’s 1960 lecture."],
-      ["Amitav Acharya","ASEAN as a security community built on norms","Constructing a Security Community in Southeast Asia (2001)."]
+      ["Karl Deutsch","Security community: dependable expectations of peaceful change","Deutsch developed this idea in *Political Community and the North Atlantic Area* (1957)."],
+      ["Peter Katzenstein","Porous regions tied to an American imperium","Katzenstein made this argument in *A World of Regions* (2005)."],
+      ["T. J. Pempel","Regionalism versus regionalization in East Asia","Pempel drew this distinction in *Remapping East Asia* (2005)."],
+      ["Chen Kuan-Hsing","Asia as method: Asian societies as each other’s reference points","Chen built on a lecture that Takeuchi Yoshimi gave in 1960."],
+      ["Amitav Acharya","ASEAN as a security community built on norms","Acharya made this argument in *Constructing a Security Community in Southeast Asia* (2001)."]
     ]},
     {id:"e4u26-l5-x3", type:"mcq", q:"Which feature of SAARC’s Charter most directly explains why one dispute can freeze the organization?", options:[
-      {t:"Decisions require unanimity, and bilateral and contentious issues are excluded", ok:true, why:"Right: any member can block, and the main conflict cannot even be discussed inside the body."},
-      {t:"Its secretariat is in Kathmandu", why:"Location does not explain the blockage."},
-      {t:"It has eight members", why:"ASEAN has eleven and still meets."},
-      {t:"It was founded in 1985", why:"Age is not the issue; ASEAN is older."}
+      {t:"Decisions require unanimity, and bilateral and contentious issues are excluded", ok:true, why:"Any member can block a decision, and the main conflict can’t even be discussed inside SAARC."},
+      {t:"Its secretariat is in Kathmandu", why:"The location of the secretariat doesn’t explain why SAARC is blocked."},
+      {t:"It has eight members", why:"ASEAN has eleven members, and it still meets."},
+      {t:"It was founded in 1985", why:"SAARC’s age isn’t the reason. ASEAN is even older."}
     ]},
     {id:"e4u26-l5-x4", type:"spot", q:"A seminar handout on SAARC. Tap each sentence that is **inaccurate or not neutral**.", ask:"is inaccurate or not neutral", parts:[
-      {t:"SAARC’s last summit was held in Kathmandu in 2014.", flag:false, why:"Correct."},
+      {t:"SAARC’s last summit was held in Kathmandu in 2014.", flag:false, why:"There has been no SAARC summit since Kathmandu in 2014."},
       " ",
-      {t:"India’s government links the stalemate to what it describes as Pakistan’s support for cross-border terrorism.", flag:false, why:"Attributed correctly."},
+      {t:"India’s government links the stalemate to what it describes as Pakistan’s support for cross-border terrorism.", flag:false, why:"The sentence is accurate and says that this is the view of India’s government."},
       " ",
-      {t:"Pakistan is the only member that wants SAARC revived.", flag:true, why:"Inaccurate: in 2026 the Maldives, Bangladesh, Nepal, Sri Lanka and Bhutan also voiced support."},
+      {t:"Pakistan is the only member that wants SAARC revived.", flag:true, why:"In 2026, the Maldives, Bangladesh, Nepal, Sri Lanka and Bhutan also said they wanted SAARC revived."},
       " ",
-      {t:"BIMSTEC includes Pakistan and Afghanistan.", flag:true, why:"Inaccurate: BIMSTEC’s seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand."},
+      {t:"BIMSTEC includes Pakistan and Afghanistan.", flag:true, why:"BIMSTEC’s seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand."},
       " ",
-      {t:"Some analysts read India’s investment in BIMSTEC as a way around SAARC’s deadlock.", flag:false, why:"Attributed to analysts; a fair summary."}
+      {t:"Some analysts read India’s investment in BIMSTEC as a way around SAARC’s deadlock.", flag:false, why:"The sentence says that this is how some analysts see it, so it’s a fair summary."}
     ]},
     {id:"e4u26-l5-x5", type:"mcq", q:"Which statement about “open regionalism” is accurate?", options:[
-      {t:"It means lowering barriers without discriminating against outsiders", ok:true, why:"Right: the founding idea of APEC. Members cut barriers but extend the benefits to non-members too."},
-      {t:"It means a customs union with a common external tariff for all members", why:"That is closed, discriminatory regionalism, as in the EU’s customs union."},
-      {t:"It means any state can join any regional body", why:"Membership rules still apply; the term is about trade treatment."},
-      {t:"It was invented by SAARC", why:"It is associated with the Pacific Economic Cooperation Council and APEC."}
+      {t:"It means lowering barriers without discriminating against outsiders", ok:true, why:"Open regionalism was the founding idea of APEC. Members lower their barriers and extend the benefits to non-members too."},
+      {t:"It means a customs union with a common external tariff for all members", why:"A customs union treats outsiders differently from members, as the EU’s does. This is closed regionalism."},
+      {t:"It means any state can join any regional body", why:"Regional bodies still have membership rules. The term is about how trade is treated."},
+      {t:"It was invented by SAARC", why:"The idea is linked to the Pacific Economic Cooperation Council and APEC."}
     ]},
     {id:"e4u26-l5-x6", type:"sort", q:"Which kind of explanation for “no NATO in Asia” is each argument?", buckets:["Identity (constructivist)","Power (realist)"], items:[
-      {t:"US officials saw Western Europeans, but not Asian partners, as part of their own community", b:0, why:"Hemmer and Katzenstein’s argument about collective identity."},
-      {t:"The United States was so much stronger than its Asian allies that it preferred bilateral deals it could control", b:1, why:"An argument about the distribution of power."},
-      {t:"Asian partners feared being dragged into each other’s wars, while Washington feared allies dragging it in", b:1, why:"An alliance-politics argument about entrapment and interests."},
-      {t:"Memories of Japan’s wartime empire made a shared regional identity with Japan hard to build", b:0, why:"An argument about identity and memory."}
+      {t:"US officials saw Western Europeans, but not Asian partners, as part of their own community", b:0, why:"Hemmer and Katzenstein made this argument about collective identity."},
+      {t:"The United States was so much stronger than its Asian allies that it preferred bilateral deals it could control", b:1, why:"The argument is about how power is distributed between the US and its allies."},
+      {t:"Asian partners feared being dragged into each other’s wars, while Washington feared allies dragging it in", b:1, why:"This argument is about interests and the fear of being pulled into an ally’s war, which is called entrapment. It belongs to the realist side."},
+      {t:"Memories of Japan’s wartime empire made a shared regional identity with Japan hard to build", b:0, why:"The argument is about memory and identity."}
     ]},
     {id:"e4u26-l5-x7", type:"order", q:"Put the steps of a regional comparison in a sensible order.", items:[
-      {t:"State a puzzle that compares the two regions", why:"A question, not a topic, comes first."},
-      {t:"Define the regions and date their membership", why:"So readers know what is compared."},
-      {t:"Choose indicators", why:"How you will measure the outcome."},
-      {t:"Test rival explanations against the evidence", why:"The core of the analysis."},
-      {t:"Answer the strongest counter-argument", why:"Shows the argument can survive criticism."}
+      {t:"State a puzzle that compares the two regions", why:"Start with a question. A topic alone isn’t enough."},
+      {t:"Define the regions and date their membership", why:"Your readers need to know what you’re comparing."},
+      {t:"Choose indicators", why:"Indicators show how you’ll measure the outcome."},
+      {t:"Test rival explanations against the evidence", why:"Testing the explanations is the main part of the analysis."},
+      {t:"Answer the strongest counter-argument", why:"This last step shows that your argument can stand up to criticism."}
     ]},
     {id:"e4u26-l5-x8", type:"explain", q:"Is Southeast Asia a security community? Explain Deutsch’s concept, Acharya’s argument and the critics’ reply. Then explain why South Asia is usually described as the opposite case.", size:"3–5 sentences", hint:"A security community is about expectations: do members still prepare for war with each other?", model:"Deutsch defined a security community as a group whose members have dependable expectations of peaceful change, so they no longer prepare for war with each other. Acharya (2001) argued that ASEAN built at least a nascent security community through norms of non-interference and consultation, the ASEAN way. Critics point to border clashes between members, such as Thailand and Cambodia, and question how deep it goes. South Asia is usually described as the opposite case: a regional security complex defined by rivalry, with two nuclear-armed neighbors, India and Pakistan, who fought in 2025. So “nascent” is a careful word: expectations of peace can exist and still be tested.", points:["Defines a security community: dependable expectations of peaceful change", "Explains Acharya’s argument about ASEAN norms", "Gives the critics’ reply, such as the Thai–Cambodian clashes", "Explains why South Asia is the opposite case", "Notes why “nascent” or a careful conclusion is needed"]}
    ],
@@ -699,65 +699,65 @@ ICA.addUnit({
   checkpoint:["e4u26-q02","e4u26-q06","e4u26-q08","e4u26-q11","e4u26-q15","e4u26-q17","e4u26-q20","e4u26-q24","e4u26-q29","e4u26-q33","e4u26-q38","e4u26-q42"],
   cpBank:[
    {id:"e4u26-cp01", lesson:"e4u26-l1", level:1, q:"In an imaginary country, one large party absorbs rival factions and wins every national election. Smaller parties survive mainly by pressing it from the margins. Which concept from the lesson describes this?", options:[
-     {t:"Hindutva", why:"Hindutva is an ideology of Hindu nationalism, not a description of a party system."},
-     {t:"The Congress system", ok:true, why:"Yes. Rajni Kothari described a dominant “party of consensus” with opposition “parties of pressure” at its margins."},
+     {t:"Hindutva", why:"Hindutva is an ideology of Hindu nationalism. It doesn’t describe a party system."},
+     {t:"The Congress system", ok:true, why:"Rajni Kothari described a dominant “party of consensus” with opposition “parties of pressure” at its margins."},
      {t:"The establishment", why:"In Pakistan, “the establishment” means the army leadership and intelligence services."},
-     {t:"A caretaker government", why:"That is a temporary administration to run elections, not a dominant-party pattern."}]},
+     {t:"A caretaker government", why:"A caretaker government is a temporary administration that runs elections. The term doesn’t describe a system with one dominant party."}]},
    {id:"e4u26-cp02", lesson:"e4u26-l1", level:2, q:"A researcher finds that firms run by an army own banks, housing schemes and farms. Their profits benefit officers and are kept out of the defense budget. Which concept and argument fit?", options:[
-     {t:"Electoral autocracy: the army rigs elections to keep civilian leaders weak", why:"Electoral autocracy is V-Dem’s regime category; it does not describe military business interests."},
-     {t:"The July Charter: a reform program", why:"The July Charter is Bangladesh’s 2025 reform program, unrelated to military business."},
-     {t:"Panchsheel: principles of peaceful coexistence", why:"Panchsheel is the 1954 India–China set of principles."},
-     {t:"Siddiqa’s Milbus, which gives the army a stake in steering politics", ok:true, why:"Right. Siddiqa coined Milbus for military capital used for officers’ benefit and kept off the defense budget."}]},
+     {t:"Electoral autocracy: the army rigs elections to keep civilian leaders weak", why:"Electoral autocracy is one of V-Dem’s types of regime. It doesn’t describe the business interests of an army."},
+     {t:"The July Charter: a reform program", why:"The July Charter is Bangladesh’s reform program from 2025. It isn’t about military business."},
+     {t:"Panchsheel: principles of peaceful coexistence", why:"Panchsheel is the set of principles that India and China agreed on in 1954."},
+     {t:"Siddiqa’s Milbus, which gives the army a stake in steering politics", ok:true, why:"Siddiqa coined the word Milbus for military capital that benefits officers and is kept off the defense budget."}]},
    {id:"e4u26-cp03", lesson:"e4u26-l1", level:3, q:"Two indices downgrade an imaginary country’s democracy. Its government calls them biased. Months later, the ruling party loses its majority in an election. Which approach follows the lesson’s advice?", options:[
-     {t:"Conclude that the election proves the indices were simply wrong", why:"One election result does not settle whether the indices’ methods are sound or what the trend means."},
-     {t:"Separate what the indices measure, how sound their methods are, and what trends mean", ok:true, why:"Yes. People can agree on the first question and still disagree on the third, as in the debate about India."},
-     {t:"Accept the government’s view, because governments always know their own countries best", why:"A government’s objection is a position to report and weigh, not proof."},
-     {t:"Accept the indices without question, because they are international", why:"Their methods are themselves debated; a paper should examine them, not take them on trust."}]},
+     {t:"Conclude that the election proves the indices were simply wrong", why:"One election result can’t tell you whether the indices’ methods are sound or what the trend means."},
+     {t:"Separate what the indices measure, how sound their methods are, and what trends mean", ok:true, why:"People can agree on what the indices measure and still disagree about what the trends mean. The debate about India is an example."},
+     {t:"Accept the government’s view, because governments always know their own countries best", why:"A government’s objection is a position that you should report and weigh. It isn’t proof."},
+     {t:"Accept the indices without question, because they are international", why:"The methods of the indices are debated too, so a paper should examine them before trusting them."}]},
    {id:"e4u26-cp04", lesson:"e4u26-l2", level:1, q:"India calls the Indo-Pacific inclusive, “not a club of limited members”, and belongs to both the Quad and BRICS without joining any alliance. Drawing on Lessons 2 and 4, which idea links these choices?", options:[
-     {t:"Multi-alignment in pursuit of strategic autonomy", ok:true, why:"Right. Jaishankar’s “convergence with many but congruence with none” keeps freedom of action by working with many partners."},
-     {t:"Bandwagoning with whichever great power is strongest", why:"Bandwagoning means joining the strongest side; India explicitly avoids joining any bloc."},
-     {t:"The hub-and-spoke system", why:"That is the US system of separate Asian alliances, which India is not part of."},
+     {t:"Multi-alignment in pursuit of strategic autonomy", ok:true, why:"Jaishankar calls this “convergence with many but congruence with none”. India works with many partners and keeps its freedom of action."},
+     {t:"Bandwagoning with whichever great power is strongest", why:"Bandwagoning means joining the strongest side. India makes a point of not joining any bloc."},
+     {t:"The hub-and-spoke system", why:"The hub-and-spoke system is the US network of separate alliances in Asia. India isn’t part of it."},
      {t:"Open regionalism", why:"Open regionalism is APEC’s idea of lowering barriers without discriminating against outsiders."}]},
    {id:"e4u26-cp05", lesson:"e4u26-l2", level:2, q:"A third country’s foreign minister offers to mediate between India and Pakistan on Kashmir. Based on their stated positions, how would each government most likely respond?", options:[
-     {t:"Both would accept, since both governments rely on UN resolutions", why:"Only Pakistan stresses UN resolutions and international involvement; India rejects a third-party role."},
-     {t:"India would welcome it as neutral help; Pakistan would insist on bilateral talks only", why:"This reverses the positions."},
-     {t:"India would decline, citing Simla; Pakistan would welcome international involvement", ok:true, why:"Yes. India holds that the issue is bilateral; Pakistan calls for UN resolutions and international involvement."},
-     {t:"Both would refer it to UNMOGIP, which both say is active", why:"India says UNMOGIP’s mandate has lapsed; Pakistan says it continues."}]},
+     {t:"Both would accept, since both governments rely on UN resolutions", why:"Only Pakistan stresses UN resolutions and international involvement. India rejects a role for third parties."},
+     {t:"India would welcome it as neutral help; Pakistan would insist on bilateral talks only", why:"This answer has the two positions the wrong way around."},
+     {t:"India would decline, citing Simla; Pakistan would welcome international involvement", ok:true, why:"India holds that the two countries should settle the issue between themselves. Pakistan calls for UN resolutions and international involvement."},
+     {t:"Both would refer it to UNMOGIP, which both say is active", why:"India says that UNMOGIP’s mandate has lapsed, while Pakistan says it continues."}]},
    {id:"e4u26-cp06", lesson:"e4u26-l2", level:3, q:"While SAARC holds no summits, India invests in BIMSTEC around the Bay of Bengal. Drawing on Lessons 2 and 5, which explanation is most accurate and best attributed?", options:[
-     {t:"SAARC was formally dissolved in 2016, so BIMSTEC simply replaced it as the region’s body", why:"SAARC still exists, with a secretariat in Kathmandu; it has simply held no summit since 2014."},
-     {t:"BIMSTEC includes Pakistan as a full member, so it lets India and Pakistan cooperate without SAARC’s deadlock", why:"BIMSTEC leaves Pakistan out; it links five SAARC members with Myanmar and Thailand."},
-     {t:"India and Pakistan jointly agreed in 2016 to move all regional cooperation to BIMSTEC", why:"Pakistan blames India for blocking SAARC; there was no joint decision."},
-     {t:"BIMSTEC leaves out Pakistan; India says SAARC cannot work while Pakistan backs cross-border terrorism", ok:true, why:"Right. This attributes the claim to India’s government; Pakistan blames India for the stall, and some analysts add that India prefers forums it can shape."}]},
+     {t:"SAARC was formally dissolved in 2016, so BIMSTEC simply replaced it as the region’s body", why:"SAARC still exists and has a secretariat in Kathmandu. It just hasn’t held a summit since 2014."},
+     {t:"BIMSTEC includes Pakistan as a full member, so it lets India and Pakistan cooperate without SAARC’s deadlock", why:"Pakistan isn’t in BIMSTEC, which links five SAARC members with Myanmar and Thailand."},
+     {t:"India and Pakistan jointly agreed in 2016 to move all regional cooperation to BIMSTEC", why:"There was no joint decision. Pakistan blames India for blocking SAARC."},
+     {t:"BIMSTEC leaves out Pakistan; India says SAARC cannot work while Pakistan backs cross-border terrorism", ok:true, why:"This answer says that the claim comes from India’s government. Pakistan blames India for the stall, and some analysts add that India prefers forums it can shape."}]},
    {id:"e4u26-cp07", lesson:"e4u26-l3", level:1, q:"Suppose a donor report calls a Pacific state “tiny, remote and too isolated to stand alone”, counting only its land area. Whose argument most directly challenges this view?", options:[
-     {t:"Hau‘ofa’s “Our Sea of Islands”: count the ocean and its connections", ok:true, why:"Yes. Hau‘ofa contrasted “islands in a far sea” with “a sea of islands” linked by voyaging, kinship and migration."},
-     {t:"Dumont d’Urville’s division of the region into Melanesia, Micronesia and Polynesia", why:"That colonial scheme, with racial rankings, is part of the outside view Hau‘ofa criticized."},
-     {t:"Deutsch’s security community", why:"Deutsch’s concept concerns expectations of peaceful change, not how to see island states."},
-     {t:"Medcalf’s *Contest for the Indo-Pacific*", why:"Medcalf defends the Indo-Pacific frame; he is not answering the “too small” view of island states."}]},
+     {t:"Hau‘ofa’s “Our Sea of Islands”: count the ocean and its connections", ok:true, why:"Hau‘ofa wrote that outsiders see “islands in a far sea”. He saw “a sea of islands” linked by voyaging, kinship and migration."},
+     {t:"Dumont d’Urville’s division of the region into Melanesia, Micronesia and Polynesia", why:"This colonial scheme ranked people by race. It’s part of the outside view that Hau‘ofa criticized."},
+     {t:"Deutsch’s security community", why:"Deutsch’s idea is about groups that expect only peaceful change. It doesn’t deal with how people see island states."},
+     {t:"Medcalf’s *Contest for the Indo-Pacific*", why:"Medcalf defends the idea of the Indo-Pacific. He isn’t answering people who call island states too small."}]},
    {id:"e4u26-cp08", lesson:"e4u26-l3", level:2, q:"Island states that once accepted foreign fleets’ terms now act together to sell fishing days, and their revenues rise sharply. Which idea best describes this shift?", options:[
-     {t:"The great game: islanders as pawns of outside powers", why:"The scenario shows the opposite: island states bargaining skillfully on their own terms."},
-     {t:"The new Pacific diplomacy: islanders as authors of regional plans", ok:true, why:"Right. Fry and Tarte use the Vessel Day Scheme as an example of this shift."},
-     {t:"Open regionalism: lowering barriers to all outsiders without discrimination", why:"The island states are raising the price of access, not lowering barriers."},
-     {t:"The Compacts of Free Association", why:"The Compacts are US agreements with three Micronesian states, not a joint fishing scheme."}]},
+     {t:"The great game: islanders as pawns of outside powers", why:"The question shows the opposite. The island states bargain skillfully on their own terms."},
+     {t:"The new Pacific diplomacy: islanders as authors of regional plans", ok:true, why:"Fry and Tarte use the Vessel Day Scheme as an example of this shift."},
+     {t:"Open regionalism: lowering barriers to all outsiders without discrimination", why:"The island states aren’t lowering any barriers. They’re raising the price of access to their waters."},
+     {t:"The Compacts of Free Association", why:"The Compacts are US agreements with three Micronesian states. They aren’t a joint fishing scheme."}]},
    {id:"e4u26-cp09", lesson:"e4u26-l3", level:3, q:"Suppose a Pacific leader says she prefers “Blue Pacific” to “Indo-Pacific”. Drawing on Lessons 3 and 4, which analysis is strongest?", options:[
      {t:"The two labels describe the same space, so the choice is only a matter of style", why:"Lesson 4 warns that a regional label is never neutral."},
-     {t:"Blue Pacific centers islanders’ identity; some Indo-Pacific maps place them at the edge", ok:true, why:"Yes. Asking who drew a label, where its edges are and what it does shows why island governments prefer their own frame."},
-     {t:"“Blue Pacific” is a US military term for the Indo-Pacific Command’s area", why:"Pacific leaders adopted the Blue Pacific narrative themselves from 2017."},
-     {t:"The leader is signaling that climate change is no longer a priority for the region’s states", why:"Climate change is at the center of the Blue Pacific agenda and the 2050 Strategy."}]},
+     {t:"Blue Pacific centers islanders’ identity; some Indo-Pacific maps place them at the edge", ok:true, why:"Ask who drew a label, where its edges are and what it does. The answers show why island governments prefer their own frame."},
+     {t:"“Blue Pacific” is a US military term for the Indo-Pacific Command’s area", why:"Pacific leaders themselves have used the Blue Pacific narrative since 2017."},
+     {t:"The leader is signaling that climate change is no longer a priority for the region’s states", why:"Climate change is central to the Blue Pacific agenda and the 2050 Strategy."}]},
    {id:"e4u26-cp10", lesson:"e4u26-l4", level:2, q:"ASEAN adopts an outside idea, the Indo-Pacific, but reframes it around its own centrality, inclusion and “dialogue … instead of rivalry”. Which concept describes what ASEAN did?", options:[
-     {t:"Securitization", why:"Securitization means presenting an issue as an existential threat; ASEAN did the opposite, stressing dialogue."},
-     {t:"Bandwagoning", why:"ASEAN did not join one side; its Outlook avoids blocs."},
-     {t:"Norm localization", ok:true, why:"Right. ASEAN fitted an outside idea to its own norms of centrality and inclusion."},
-     {t:"Regionalization from below", why:"Regionalization is bottom-up integration through firms and flows, not reframing a concept."}]},
+     {t:"Securitization", why:"Securitization means presenting an issue as a threat to survival. ASEAN did the opposite and stressed dialogue."},
+     {t:"Bandwagoning", why:"Bandwagoning means joining the stronger side. ASEAN didn’t take sides, and its Outlook avoids blocs."},
+     {t:"Norm localization", ok:true, why:"ASEAN took an idea from outside and fitted it to its own norms of centrality and inclusion."},
+     {t:"Regionalization from below", why:"Regionalization is integration from below, through firms and flows. ASEAN was giving a concept a new meaning."}]},
    {id:"e4u26-cp11", lesson:"e4u26-l5", level:2, q:"Region X: members have not prepared for war with each other for decades and share norms of consultation. Region Y: two nuclear-armed rivals fought recently. Drawing on Lessons 1 and 5, which pair of concepts fits?", options:[
-     {t:"X is an insulator; Y is a security community", why:"Y’s rivalry is the opposite of a security community, and an insulator lies between complexes."},
-     {t:"X is a regional security complex defined by rivalry; Y is a mature security community", why:"This reverses the cases."},
-     {t:"Both are pluralistic security communities", why:"Y’s members clearly still prepare for war with each other."},
-     {t:"X: at least a nascent security community; Y: a regional security complex of rivalry", ok:true, why:"Yes. Acharya argued ASEAN built a nascent security community; South Asia is the classic rivalry complex."}]},
+     {t:"X is an insulator; Y is a security community", why:"Region Y has a rivalry, which is the opposite of a security community. An insulator is a state that lies between two security complexes."},
+     {t:"X is a regional security complex defined by rivalry; Y is a mature security community", why:"This answer has the two regions the wrong way around."},
+     {t:"Both are pluralistic security communities", why:"The two rivals in Region Y clearly still prepare for war with each other."},
+     {t:"X: at least a nascent security community; Y: a regional security complex of rivalry", ok:true, why:"Acharya argued that ASEAN had built a nascent security community. South Asia is the classic example of a complex shaped by rivalry."}]},
    {id:"e4u26-cp12", lesson:"e4u26-l5", level:3, q:"A student compares ASEAN in its busiest year with SAARC in its worst year, counts the meetings each held, and judges both against the EU. What are the main flaws?", options:[
-     {t:"There are none, because the number of meetings is the best measure of regional success", why:"The lesson warns not to confuse the number of meetings with results."},
-     {t:"Only that SAARC and ASEAN have different founding dates", why:"Founding dates are not the problem. The design of the comparison is."},
-     {t:"Different periods, meetings mistaken for results, and Europe as the yardstick", ok:true, why:"Right. Compare the same period, measure outcomes as well as meetings, and ask what each region’s members want from it."},
-     {t:"Regions cannot be compared at all", why:"They can, with a puzzle, defined regions, indicators and rival explanations."}]}
+     {t:"There are none, because the number of meetings is the best measure of regional success", why:"The lesson warns against confusing the number of meetings with results."},
+     {t:"Only that SAARC and ASEAN have different founding dates", why:"It doesn’t matter that the founding dates differ. The problem is how the comparison was designed."},
+     {t:"Different periods, meetings mistaken for results, and Europe as the yardstick", ok:true, why:"The student should compare the same period, measure results as well as meetings, and ask what the members of each region want from it."},
+     {t:"Regions cannot be compared at all", why:"Regions can be compared if you have a puzzle, clearly defined regions, indicators and rival explanations."}]}
   ],
   codex:[
    {id:"south-asia-politics", title:"South Asian politics: states, regimes and upheavals", aka:["South Asia","SAARC region","Indian subcontinent"], tags:["area studies","South Asia","comparative politics"],
@@ -1229,233 +1229,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u26-q01", lesson:"e4u26-l1", level:1, q:"Which eight states are usually meant by “South Asia” in IR?", options:[
-     {t:"The SAARC members: Afghanistan, Bangladesh, Bhutan, India, the Maldives, Nepal, Pakistan and Sri Lanka", ok:true, why:"Right: SAARC’s membership is the usual working definition."},
-     {t:"India, Pakistan, Bangladesh, Myanmar, Thailand, Nepal, Bhutan and Sri Lanka", why:"Myanmar and Thailand are BIMSTEC members but in Southeast Asia, not SAARC."},
-     {t:"India, China, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka and the Maldives", why:"China is an East Asian state, not a SAARC member."},
-     {t:"The members of the Indian Ocean Rim alone", why:"That is a different, much wider grouping."}]},
+     {t:"The SAARC members: Afghanistan, Bangladesh, Bhutan, India, the Maldives, Nepal, Pakistan and Sri Lanka", ok:true, why:"SAARC’s membership is the usual working definition of South Asia in IR."},
+     {t:"India, Pakistan, Bangladesh, Myanmar, Thailand, Nepal, Bhutan and Sri Lanka", why:"Myanmar and Thailand belong to BIMSTEC, but they’re in Southeast Asia and aren’t SAARC members."},
+     {t:"India, China, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka and the Maldives", why:"China is an East Asian state and isn’t a member of SAARC."},
+     {t:"The members of the Indian Ocean Rim alone", why:"The Indian Ocean Rim is a different and much wider group."}]},
    {id:"e4u26-q02", lesson:"e4u26-l1", level:2, q:"Suppose a news report says “V-Dem classifies India as an electoral autocracy, so India no longer holds elections.” What is wrong with this?", options:[
-     {t:"An electoral autocracy still holds multiparty elections", ok:true, why:"Right: the category concerns their fairness and wider freedoms. India held a general election with more than 960 million eligible voters in 2024."},
-     {t:"Nothing: V-Dem says India has abolished national elections", why:"V-Dem says no such thing."},
-     {t:"V-Dem only measures economic growth", why:"V-Dem measures democracy across many dimensions."},
-     {t:"V-Dem classifies India as a liberal democracy", why:"Its reports since 2021 classify India as an electoral autocracy, a classification India’s government disputes."}]},
+     {t:"An electoral autocracy still holds multiparty elections", ok:true, why:"The category is about how fair the elections are and how much freedom people have. India held a general election in 2024 with more than 960 million eligible voters."},
+     {t:"Nothing: V-Dem says India has abolished national elections", why:"V-Dem doesn’t say this."},
+     {t:"V-Dem only measures economic growth", why:"V-Dem measures many dimensions of democracy."},
+     {t:"V-Dem classifies India as a liberal democracy", why:"Since 2021, V-Dem’s reports have classified India as an electoral autocracy. India’s government disputes this."}]},
    {id:"e4u26-q03", lesson:"e4u26-l1", level:1, q:"In the 2024 Indian general election, how many seats did the BJP win on its own out of 543?", options:[
-     {t:"240", ok:true, why:"Right: short of the 272 needed for a majority; its alliance won 293."},
-     {t:"303", why:"That was its 2019 total."},
-     {t:"293", why:"That is the National Democratic Alliance’s total, not the BJP’s alone."},
-     {t:"99", why:"That is the Congress party’s total."}]},
+     {t:"240", ok:true, why:"The BJP fell short of the 272 seats needed for a majority. Its alliance won 293."},
+     {t:"303", why:"The BJP won 303 seats in 2019."},
+     {t:"293", why:"The whole National Democratic Alliance won 293 seats. The question asks about the BJP alone."},
+     {t:"99", why:"The Congress party won 99 seats."}]},
    {id:"e4u26-q04", lesson:"e4u26-l1", level:2, q:"Mei writes: “Since India’s government rejects the indices, they must be wrong.” What is the best response?", options:[
-     {t:"A rejection is a position to report, not proof", ok:true, why:"Right: judge the indices by their methods and other evidence. Attribute positions and evaluate evidence separately."},
-     {t:"She is right; governments always know best", why:"That is an appeal to authority."},
-     {t:"The indices must be right because they are foreign", why:"Also an appeal to authority, the other way around."},
-     {t:"Indices and governments never disagree", why:"They often do, as here."}]},
+     {t:"A rejection is a position to report, not proof", ok:true, why:"Judge the indices by their methods and by other evidence. Report the government’s position, but look at the evidence separately."},
+     {t:"She is right; governments always know best", why:"This is an appeal to authority. A claim isn’t true just because a government makes it."},
+     {t:"The indices must be right because they are foreign", why:"This is also an appeal to authority, only this time the authority is foreign."},
+     {t:"Indices and governments never disagree", why:"Indices and governments often disagree, as they do here."}]},
    {id:"e4u26-q05", lesson:"e4u26-l1", level:1, q:"Which pair of works is matched correctly?", options:[
-     {t:"Jalal, *The State of Martial Rule* (1990); Siddiqa, *Military Inc.* (2007)", ok:true, why:"Right: both on Pakistan’s military and state."},
-     {t:"Jalal, *Military Inc.* (2007); Siddiqa, *The Sole Spokesman* (1985)", why:"The titles are swapped: *The Sole Spokesman* and *The State of Martial Rule* are Jalal’s."},
-     {t:"Jaffrelot, *The India Way* (2020); Jaishankar, *Modi’s India* (2021)", why:"Swapped authors."},
-     {t:"Kothari, *A World of Regions* (2005)", why:"That book is Katzenstein’s; Kothari wrote on the Congress system."}]},
+     {t:"Jalal, *The State of Martial Rule* (1990); Siddiqa, *Military Inc.* (2007)", ok:true, why:"Both books are about Pakistan’s military and state."},
+     {t:"Jalal, *Military Inc.* (2007); Siddiqa, *The Sole Spokesman* (1985)", why:"*Military Inc.* isn’t by Jalal, and *The Sole Spokesman* isn’t by Siddiqa. Jalal wrote *The Sole Spokesman* and *The State of Martial Rule*."},
+     {t:"Jaffrelot, *The India Way* (2020); Jaishankar, *Modi’s India* (2021)", why:"The two authors are swapped here."},
+     {t:"Kothari, *A World of Regions* (2005)", why:"Katzenstein wrote this book. Kothari wrote about the Congress system."}]},
    {id:"e4u26-q06", lesson:"e4u26-l1", level:3, q:"An analyst calls Pakistan since 2018 a “hybrid regime”. Which evidence would best **support** the label, and which reply would its critics make?", options:[
-     {t:"Support: military influence beside elections; reply: elected bodies still govern", ok:true, why:"Right: evidence for the label plus the attributed counter-position. Elections and civilian governments exist together with strong military influence, as the 2025 amendment shows. The government says the changes modernize command and that elected institutions still govern."},
-     {t:"Support: Pakistan has no parliament; reply: none", why:"Pakistan has a parliament; the label assumes elections exist."},
-     {t:"Support: Pakistan is a monarchy; reply: it is a republic", why:"Pakistan is a federal parliamentary republic."},
-     {t:"Support: the army never takes positions on politics or elections; reply: it always does", why:"This contradicts the claim it is meant to support."}]},
+     {t:"Support: military influence beside elections; reply: elected bodies still govern", ok:true, why:"Pakistan has elections and civilian governments alongside strong military influence, as the 2025 amendment shows. The government replies that the changes modernize command and that elected institutions still govern. A good answer gives both sides."},
+     {t:"Support: Pakistan has no parliament; reply: none", why:"Pakistan has a parliament, and the label “hybrid regime” assumes that there are elections."},
+     {t:"Support: Pakistan is a monarchy; reply: it is a republic", why:"Pakistan is a federal parliamentary republic and has no monarch."},
+     {t:"Support: the army never takes positions on politics or elections; reply: it always does", why:"If the army never took positions on politics, that would speak against the label."}]},
    {id:"e4u26-q07", lesson:"e4u26-l1", level:2, q:"Which statement about Bangladesh’s February 2026 election is accurate?", options:[
-     {t:"The Awami League was barred, and the BNP won a large majority", ok:true, why:"Right: the BNP won 209 of 300 directly elected seats and Jamaat-e-Islami a record 68; a referendum on the July Charter was held the same day."},
-     {t:"The Awami League won a narrow majority", why:"The party was barred from the election."},
-     {t:"The student-founded NCP won a majority of directly elected seats", why:"It won 6 seats."},
-     {t:"The election was postponed to 2027", why:"It was held on February 12, 2026."}]},
+     {t:"The Awami League was barred, and the BNP won a large majority", ok:true, why:"The BNP won 209 of the 300 directly elected seats, and Jamaat-e-Islami won 68, its record. A referendum on the July Charter was held the same day."},
+     {t:"The Awami League won a narrow majority", why:"The Awami League wasn’t allowed to take part in the election."},
+     {t:"The student-founded NCP won a majority of directly elected seats", why:"The NCP won 6 seats."},
+     {t:"The election was postponed to 2027", why:"The election was held on February 12, 2026."}]},
    {id:"e4u26-q08", lesson:"e4u26-l1", level:3, q:"Oluwaseun is writing about Bangladesh’s 2024–26 transition. Which sentence is best for a neutral seminar paper?", options:[
-     {t:"A UN report found possible crimes against humanity; Hasina denies the charges", ok:true, why:"Right: findings attributed to their source, with the accused’s response. The UN report found reasonable grounds to believe crimes against humanity may have been committed in 2024; Hasina calls the tribunal that sentenced her “rigged”."},
-     {t:"Hasina is guilty of everything she was accused of, as the tribunal and the UN proved", why:"States a contested legal conclusion as fact."},
-     {t:"The uprising was a foreign plot", why:"An unsupported claim stated as fact."},
-     {t:"Nothing happened in 2024 that matters", why:"Ignores well-documented events."}]},
+     {t:"A UN report found possible crimes against humanity; Hasina denies the charges", ok:true, why:"The sentence names its source and gives Hasina’s response. The UN report found reasonable grounds to believe that crimes against humanity may have been committed in 2024. Hasina calls the tribunal that sentenced her “rigged”."},
+     {t:"Hasina is guilty of everything she was accused of, as the tribunal and the UN proved", why:"This sentence presents a contested legal conclusion as fact."},
+     {t:"The uprising was a foreign plot", why:"This sentence states a claim as fact without any support."},
+     {t:"Nothing happened in 2024 that matters", why:"This sentence ignores events that are well documented."}]},
    {id:"e4u26-q09", lesson:"e4u26-l1", level:2, q:"What do Sri Lanka 2022, Bangladesh 2024 and Nepal 2025 have in common, and what is the main caution?", options:[
-     {t:"Protests toppled governments, but the cases differ, so avoid one story", ok:true, why:"Right: similarity plus difference. Protests helped topple governments and new forces then won elections, but triggers and institutions differ, so avoid one “South Asian Spring” story."},
-     {t:"All were military coups", why:"None was a military coup."},
-     {t:"All were caused by the same court ruling on public-sector job quotas", why:"Only Bangladesh’s began with a ruling on job quotas."},
-     {t:"All ended with the same party in power everywhere", why:"Different parties won in each country."}]},
+     {t:"Protests toppled governments, but the cases differ, so avoid one story", ok:true, why:"In all three countries, protests helped topple governments, and new forces then won elections. The triggers and institutions were different, so one “South Asian Spring” story doesn’t fit them all."},
+     {t:"All were military coups", why:"None of the three was a military coup."},
+     {t:"All were caused by the same court ruling on public-sector job quotas", why:"Only the protests in Bangladesh began with a ruling on job quotas."},
+     {t:"All ended with the same party in power everywhere", why:"A different party won in each country."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u26-q10", lesson:"e4u26-l2", level:1, q:"Where did the Panchsheel principles first appear?", options:[
-     {t:"In a 1954 India–China agreement", ok:true, why:"Right: an agreement on trade and travel with the Tibet region, signed on April 29, 1954."},
-     {t:"In the UN Charter", why:"The Charter (1945) has its own principles, not Panchsheel."},
-     {t:"In the 1972 Simla Agreement with Pakistan", why:"That was an India–Pakistan agreement."},
-     {t:"In the 2019 ASEAN Outlook", why:"Far later and unrelated."}]},
+     {t:"In a 1954 India–China agreement", ok:true, why:"The agreement was about trade and travel with the Tibet region. It was signed on April 29, 1954."},
+     {t:"In the UN Charter", why:"The UN Charter (1945) has its own principles, but Panchsheel isn’t in it."},
+     {t:"In the 1972 Simla Agreement with Pakistan", why:"The Simla Agreement was between India and Pakistan and came much later."},
+     {t:"In the 2019 ASEAN Outlook", why:"The ASEAN Outlook came much later and has nothing to do with Panchsheel."}]},
    {id:"e4u26-q11", lesson:"e4u26-l2", level:2, q:"Which phrase from Jaishankar’s *The India Way* best captures multi-alignment?", options:[
-     {t:"“Convergence with many but congruence with none”", ok:true, why:"Right: close cooperation without alliance."},
-     {t:"“Asia of rivalry will hold us all back”", why:"That is from Modi’s 2018 Shangri-La speech."},
-     {t:"“Dialogue and cooperation instead of rivalry”", why:"That is from the ASEAN Outlook."},
-     {t:"“A sea of islands”", why:"That is Hau‘ofa’s phrase."}]},
+     {t:"“Convergence with many but congruence with none”", ok:true, why:"Jaishankar means that India works closely with many countries without joining an alliance."},
+     {t:"“Asia of rivalry will hold us all back”", why:"Modi said this in his Shangri-La speech in 2018."},
+     {t:"“Dialogue and cooperation instead of rivalry”", why:"This phrase comes from the ASEAN Outlook."},
+     {t:"“A sea of islands”", why:"Hau‘ofa used this phrase about the Pacific."}]},
    {id:"e4u26-q12", lesson:"e4u26-l2", level:1, q:"What does SAGAR stand for?", options:[
-     {t:"Security and Growth for All in the Region", ok:true, why:"Right: announced in Mauritius in March 2015."},
-     {t:"South Asian Growth and Aid Regime", why:"Not a real program."},
-     {t:"Strategic Alliance for Greater Asian Resilience", why:"India avoids alliances, and this isn’t what SAGAR stands for."},
-     {t:"Sea Area Governance and Rules", why:"This isn’t what the letters stand for; SAGAR is about security and growth in the Indian Ocean region."}]},
+     {t:"Security and Growth for All in the Region", ok:true, why:"India announced SAGAR in Mauritius in March 2015."},
+     {t:"South Asian Growth and Aid Regime", why:"There is no program with this name."},
+     {t:"Strategic Alliance for Greater Asian Resilience", why:"India avoids alliances, and these words aren’t what SAGAR stands for."},
+     {t:"Sea Area Governance and Rules", why:"The letters don’t stand for this. SAGAR is about security and growth in the Indian Ocean region."}]},
    {id:"e4u26-q13", lesson:"e4u26-l2", level:2, q:"Which statement about the Line of Actual Control is accurate?", options:[
-     {t:"It separates Indian and Chinese forces", ok:true, why:"Right; each side reads its exact course differently, one reason incidents occur."},
-     {t:"It is a treaty boundary both sides ratified in 1914", why:"China never accepted the 1914 McMahon Line, and the LAC is not a treaty line."},
-     {t:"It divides Indian- and Pakistan-administered Kashmir", why:"That is the Line of Control."},
-     {t:"It was abolished in 2024", why:"The 2024 understanding ended a standoff; the LAC still exists."}]},
+     {t:"It separates Indian and Chinese forces", ok:true, why:"Each side has its own view of where the line runs. This is one reason why incidents happen."},
+     {t:"It is a treaty boundary both sides ratified in 1914", why:"China never accepted the McMahon Line of 1914, and the LAC isn’t based on a treaty."},
+     {t:"It divides Indian- and Pakistan-administered Kashmir", why:"The line that divides Kashmir between India and Pakistan is called the Line of Control."},
+     {t:"It was abolished in 2024", why:"The 2024 understanding ended a standoff, but the LAC still exists."}]},
    {id:"e4u26-q14", lesson:"e4u26-l2", level:1, q:"What did India’s Supreme Court decide in December 2023?", options:[
-     {t:"It upheld ending Kashmir’s special status", ok:true, why:"Right: it unanimously upheld the 2019 removal of Jammu and Kashmir’s special status under Article 370, and ordered assembly elections by September 30, 2024."},
-     {t:"It restored Article 370", why:"It upheld the removal."},
-     {t:"It ruled the Indus Waters Treaty invalid for India", why:"That was not the case before it."},
-     {t:"It handed Kashmir to the UN", why:"No court did anything of the kind."}]},
+     {t:"It upheld ending Kashmir’s special status", ok:true, why:"The Court unanimously upheld the 2019 removal of Jammu and Kashmir’s special status under Article 370. It also ordered assembly elections by September 30, 2024."},
+     {t:"It restored Article 370", why:"The Court upheld the removal of the special status."},
+     {t:"It ruled the Indus Waters Treaty invalid for India", why:"The case before the Court wasn’t about the Indus Waters Treaty."},
+     {t:"It handed Kashmir to the UN", why:"No court has done this."}]},
    {id:"e4u26-q15", lesson:"e4u26-l2", level:3, q:"Fatima must summarize the May 2025 India–Pakistan ceasefire neutrally. Which sentence is best?", options:[
-     {t:"Pakistan credited US mediation; India said the militaries agreed it directly", ok:true, why:"Right: both accounts attributed. A ceasefire took effect on May 10, 2025; Pakistan’s prime minister credited US mediation, while India said the two militaries agreed it directly."},
-     {t:"The United States forced both sides to stop", why:"States one account as fact."},
-     {t:"India and Pakistan never fought in 2025", why:"They exchanged strikes from May 7 to 10."},
-     {t:"The ceasefire was agreed in a binding UN Security Council resolution on May 10, 2025", why:"No Council resolution produced it."}]},
+     {t:"Pakistan credited US mediation; India said the militaries agreed it directly", ok:true, why:"The sentence gives both accounts and says whose they are. The ceasefire took effect on May 10, 2025. Pakistan’s prime minister credited US mediation, while India said the two militaries agreed on it directly."},
+     {t:"The United States forced both sides to stop", why:"This sentence presents one side’s account as fact."},
+     {t:"India and Pakistan never fought in 2025", why:"India and Pakistan exchanged strikes from May 7 to 10."},
+     {t:"The ceasefire was agreed in a binding UN Security Council resolution on May 10, 2025", why:"The ceasefire didn’t come from a Security Council resolution."}]},
    {id:"e4u26-q16", lesson:"e4u26-l2", level:2, q:"What are India’s and Pakistan’s positions on UNMOGIP?", options:[
-     {t:"India says its mandate lapsed; Pakistan says it continues", ok:true, why:"Right: India says its mandate lapsed after 1972; Pakistan says it continues and lodges complaints; the UN says only the Security Council can end it."},
-     {t:"Both want it expanded into a full UN peacekeeping force in Kashmir", why:"Neither government has taken that position."},
-     {t:"Both say it ended in 1949", why:"It began in 1949."},
-     {t:"India lodges complaints; Pakistan ignores it", why:"Reversed: Pakistan lodges complaints; India has not since 1972."}]},
+     {t:"India says its mandate lapsed; Pakistan says it continues", ok:true, why:"India says that the mandate lapsed after 1972. Pakistan says it continues and still lodges complaints. The UN says that only the Security Council can end it."},
+     {t:"Both want it expanded into a full UN peacekeeping force in Kashmir", why:"Neither government has asked for this."},
+     {t:"Both say it ended in 1949", why:"UNMOGIP began in 1949."},
+     {t:"India lodges complaints; Pakistan ignores it", why:"It’s the other way around. Pakistan lodges complaints, and India hasn’t since 1972."}]},
    {id:"e4u26-q17", lesson:"e4u26-l2", level:3, q:"Which argument would a **constructivist** most likely make about India’s refusal to join alliances?", options:[
-     {t:"A post-colonial identity makes alliances feel like lost independence", ok:true, why:"Right: a post-colonial, civilizational identity and memory explain the preference."},
-     {t:"India hedges because China is strong and the United States is far away", why:"A realist, power-based argument."},
-     {t:"Trade ties make alliances unnecessary", why:"A liberal, interdependence argument."},
-     {t:"India has no foreign policy", why:"Plainly false."}]},
+     {t:"A post-colonial identity makes alliances feel like lost independence", ok:true, why:"Constructivists look at identity and memory. India’s sense of itself as a post-colonial nation and a civilization helps to explain why it avoids alliances."},
+     {t:"India hedges because China is strong and the United States is far away", why:"This argument is based on power, so a realist would make it."},
+     {t:"Trade ties make alliances unnecessary", why:"This argument is based on interdependence, so a liberal would make it."},
+     {t:"India has no foreign policy", why:"India clearly does have a foreign policy."}]},
    {id:"e4u26-q18", lesson:"e4u26-l2", level:2, q:"During India’s G20 presidency in 2023, what change to the G20’s membership was agreed?", options:[
-     {t:"The African Union became a permanent member", ok:true, why:"Right, at the New Delhi summit in September 2023."},
-     {t:"Pakistan joined", why:"Pakistan is not a G20 member."},
-     {t:"Russia was expelled", why:"Russia remains a member."},
-     {t:"ASEAN replaced Indonesia", why:"Indonesia remains a member; ASEAN is not a member."}]},
+     {t:"The African Union became a permanent member", ok:true, why:"G20 leaders agreed on this at the New Delhi summit in September 2023."},
+     {t:"Pakistan joined", why:"Pakistan isn’t a member of the G20."},
+     {t:"Russia was expelled", why:"Russia is still a member of the G20."},
+     {t:"ASEAN replaced Indonesia", why:"Indonesia is still a member of the G20, and ASEAN isn’t one."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u26-q19", lesson:"e4u26-l3", level:1, q:"Who wrote “Our Sea of Islands”?", options:[
-     {t:"Epeli Hau‘ofa", ok:true, why:"Right: the Tongan anthropologist and writer, in 1993."},
-     {t:"Ratu Sir Kamisese Mara", why:"Mara is associated with the Pacific Way."},
-     {t:"Greg Fry", why:"Fry co-edited *The New Pacific Diplomacy*."},
+     {t:"Epeli Hau‘ofa", ok:true, why:"Hau‘ofa was a Tongan anthropologist and writer. The essay came out in 1993."},
+     {t:"Ratu Sir Kamisese Mara", why:"Mara is known for the Pacific Way."},
+     {t:"Greg Fry", why:"Fry was one of the editors of *The New Pacific Diplomacy*."},
      {t:"Peter Katzenstein", why:"Katzenstein wrote *A World of Regions*."}]},
    {id:"e4u26-q20", lesson:"e4u26-l3", level:2, q:"Why do Pacific leaders describe their region as a “Blue Pacific Continent”?", options:[
-     {t:"To present scattered islands as one ocean community", ok:true, why:"Right: one large ocean community with shared interests and a stronger joint voice; an identity and a diplomatic strategy."},
-     {t:"Because the islands are joined by land", why:"They are not."},
-     {t:"Because the UN created a new continent", why:"No such decision exists."},
-     {t:"To exclude Australia and New Zealand from the Pacific Islands Forum", why:"Both remain members."}]},
+     {t:"To present scattered islands as one ocean community", ok:true, why:"The name describes one large ocean community with shared interests and a stronger joint voice. It’s both an identity and a diplomatic strategy."},
+     {t:"Because the islands are joined by land", why:"There is no land joining the islands."},
+     {t:"Because the UN created a new continent", why:"The UN has never decided this."},
+     {t:"To exclude Australia and New Zealand from the Pacific Islands Forum", why:"Australia and New Zealand are still members of the Forum."}]},
    {id:"e4u26-q21", lesson:"e4u26-l3", level:1, q:"What does the Vessel Day Scheme do?", options:[
-     {t:"It lets the Parties to the Nauru Agreement sell days of fishing to foreign fleets", ok:true, why:"Right: it sharply raised their revenues."},
-     {t:"It bans all fishing in the Pacific", why:"It regulates and prices fishing."},
-     {t:"It schedules cruise ships", why:"Unrelated: the scheme is about tuna fishing."},
-     {t:"It is a US naval patrol plan", why:"It is run by island states."}]},
+     {t:"It lets the Parties to the Nauru Agreement sell days of fishing to foreign fleets", ok:true, why:"The scheme sharply raised the revenues of these island states."},
+     {t:"It bans all fishing in the Pacific", why:"The scheme doesn’t ban fishing. It regulates fishing and puts a price on it."},
+     {t:"It schedules cruise ships", why:"The scheme is about tuna fishing and has nothing to do with cruise ships."},
+     {t:"It is a US naval patrol plan", why:"Island states run the scheme, not the US Navy."}]},
    {id:"e4u26-q22", lesson:"e4u26-l3", level:2, q:"Which description of the Falepili Union is accurate?", options:[
-     {t:"An Australia–Tuvalu treaty on climate, migration and security", ok:true, why:"Right: it has been in force since 2024. It combines climate cooperation, a migration pathway and a security guarantee. Any new third-party security engagement in Tuvalu must be agreed by both sides."},
-     {t:"A Chinese security pact with Tuvalu", why:"Tuvalu recognizes Taiwan, and the treaty is with Australia."},
-     {t:"A fisheries and shipping agreement among Micronesian states and Japan", why:"That describes neither the treaty nor its parties."},
-     {t:"A US Compact of Free Association", why:"The Compacts are with the FSM, the Marshall Islands and Palau."}]},
+     {t:"An Australia–Tuvalu treaty on climate, migration and security", ok:true, why:"The treaty has been in force since 2024. It combines climate cooperation, a migration pathway and a security guarantee. Both sides must agree to any new security engagement by a third party in Tuvalu."},
+     {t:"A Chinese security pact with Tuvalu", why:"Tuvalu recognizes Taiwan, and its treaty is with Australia."},
+     {t:"A fisheries and shipping agreement among Micronesian states and Japan", why:"The treaty isn’t about fisheries or shipping, and these aren’t the countries that signed it."},
+     {t:"A US Compact of Free Association", why:"The US has Compacts with the FSM, the Marshall Islands and Palau."}]},
    {id:"e4u26-q23", lesson:"e4u26-l3", level:3, q:"Ana argues that recent Pacific treaties with Australia “trade sovereignty for aid”. Which reply is most balanced?", options:[
-     {t:"Some clauses limit choices, but signatories call the treaties freely chosen", ok:true, why:"Right: it engages her point and the other side’s stated position. Clauses giving Australia a say over third-party security deals do limit choices, but the governments that signed them call them freely chosen partnerships, so the trade-off is contested."},
-     {t:"Treaties never affect sovereignty", why:"Some clauses clearly constrain choices."},
-     {t:"Island states had no say in the treaties, which Australia drafted and imposed", why:"They negotiated and signed them."},
-     {t:"Only China signs treaties in the Pacific", why:"Australia, the US and others do too."}]},
+     {t:"Some clauses limit choices, but signatories call the treaties freely chosen", ok:true, why:"This reply takes Ana’s point seriously and gives the other side too. Clauses that give Australia a say over security deals with third parties do limit choices. But the governments that signed the treaties call them freely chosen partnerships, so the trade-off is contested."},
+     {t:"Treaties never affect sovereignty", why:"Some clauses in these treaties clearly limit what a state can choose."},
+     {t:"Island states had no say in the treaties, which Australia drafted and imposed", why:"The island states negotiated the treaties and signed them."},
+     {t:"Only China signs treaties in the Pacific", why:"Australia, the US and other countries also sign treaties in the Pacific."}]},
    {id:"e4u26-q24", lesson:"e4u26-l3", level:2, q:"As of late October 2026, what was the status of Bougainville’s 2019 independence vote?", options:[
-     {t:"Papua New Guinea’s parliament had opened debate but not voted; the two governments disputed the majority required", ok:true, why:"Right: PNG’s government says 89 of 118 MPs; Bougainville’s leaders reject that threshold."},
-     {t:"Bougainville became independent in 2020", why:"Ratification by PNG’s parliament had not happened."},
-     {t:"The vote was annulled by the UN", why:"No such annulment occurred."},
-     {t:"Most voters chose to stay in PNG", why:"97.7% voted for independence."}]},
+     {t:"Papua New Guinea’s parliament had opened debate but not voted; the two governments disputed the majority required", ok:true, why:"PNG’s government says that 89 of 118 MPs must approve. Bougainville’s leaders reject that threshold."},
+     {t:"Bougainville became independent in 2020", why:"PNG’s parliament hadn’t ratified the vote."},
+     {t:"The vote was annulled by the UN", why:"The UN didn’t annul the vote."},
+     {t:"Most voters chose to stay in PNG", why:"In the vote, 97.7% chose independence."}]},
    {id:"e4u26-q25", lesson:"e4u26-l3", level:1, q:"Which agreement set up New Caledonia’s three independence referendums?", options:[
-     {t:"The Nouméa Accord (1998)", ok:true, why:"Right: referendums were held in 2018, 2020 and 2021."},
-     {t:"The Bougival agreement (2025)", why:"That came after the referendums."},
-     {t:"The Biketawa Declaration", why:"That is a Forum crisis-response framework."},
-     {t:"The Treaty of Rarotonga", why:"That created a South Pacific nuclear-free zone."}]},
+     {t:"The Nouméa Accord (1998)", ok:true, why:"The three referendums were held in 2018, 2020 and 2021."},
+     {t:"The Bougival agreement (2025)", why:"The Bougival agreement came after the referendums."},
+     {t:"The Biketawa Declaration", why:"The Biketawa Declaration is the Pacific Islands Forum’s framework for responding to crises."},
+     {t:"The Treaty of Rarotonga", why:"The Treaty of Rarotonga created a nuclear-free zone in the South Pacific."}]},
    {id:"e4u26-q26", lesson:"e4u26-l3", level:3, q:"Tomás writes: “New Caledonia settled its future in 2021 when 96.5% rejected independence.” What is the most important missing context?", options:[
-     {t:"Pro-independence parties boycotted it, so turnout was 43.9%", ok:true, why:"Right: the result is accurate but its legitimacy is disputed. Pro-independence parties had asked for a delay, boycotted the vote and do not accept it as settling the question."},
-     {t:"The vote was held in mainland France, not in New Caledonia itself", why:"It was held in New Caledonia."},
-     {t:"Independence actually won", why:"It did not: 96.5% of those who voted chose to stay with France."},
-     {t:"There was no vote in 2021", why:"It was held on December 12, 2021."}]},
+     {t:"Pro-independence parties boycotted it, so turnout was 43.9%", ok:true, why:"Tomás has the right number, but people disagree about whether the vote was legitimate. Pro-independence parties had asked for a delay. They boycotted the vote and don’t accept that it settled the question."},
+     {t:"The vote was held in mainland France, not in New Caledonia itself", why:"The vote was held in New Caledonia."},
+     {t:"Independence actually won", why:"Of those who voted, 96.5% chose to stay with France."},
+     {t:"There was no vote in 2021", why:"The vote was held on December 12, 2021."}]},
    {id:"e4u26-q27", lesson:"e4u26-l3", level:2, q:"Which statement about Pacific island recognition of Taiwan is accurate as of May 2026?", options:[
-     {t:"The Marshall Islands, Palau and Tuvalu recognized Taiwan", ok:true, why:"Right. Solomon Islands and Kiribati had switched to Beijing in 2019, and Nauru (renamed Naoero in 2026) in 2024."},
-     {t:"No Pacific state recognized Taiwan", why:"Three did: the Marshall Islands, Palau and Tuvalu."},
-     {t:"All Forum members recognized Taiwan", why:"Most recognize Beijing."},
-     {t:"Fiji, Papua New Guinea and Solomon Islands recognized Taiwan", why:"All three recognize Beijing; Solomon Islands switched in 2019."}]},
+     {t:"The Marshall Islands, Palau and Tuvalu recognized Taiwan", ok:true, why:"Solomon Islands and Kiribati had switched to Beijing in 2019. Nauru, which was renamed Naoero in 2026, switched in 2024."},
+     {t:"No Pacific state recognized Taiwan", why:"Three Pacific states did recognize Taiwan: the Marshall Islands, Palau and Tuvalu."},
+     {t:"All Forum members recognized Taiwan", why:"Most members of the Forum recognize Beijing."},
+     {t:"Fiji, Papua New Guinea and Solomon Islands recognized Taiwan", why:"All three countries recognize Beijing. Solomon Islands switched in 2019."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u26-q28", lesson:"e4u26-l4", level:1, q:"Where and when did Shinzo Abe give his “Confluence of the Two Seas” speech?", options:[
-     {t:"In India’s parliament, on August 22, 2007", ok:true, why:"Right: in the Central Hall of India’s parliament, during an official visit."},
-     {t:"At the UN General Assembly in 2016", why:"Wrong place and date."},
-     {t:"At the first Quad leaders’ summit in 2021", why:"Wrong event."},
-     {t:"At APEC in 1989", why:"Wrong event and date."}]},
+     {t:"In India’s parliament, on August 22, 2007", ok:true, why:"Abe spoke in the Central Hall of India’s parliament during an official visit."},
+     {t:"At the UN General Assembly in 2016", why:"Abe gave the speech in a different place and a different year."},
+     {t:"At the first Quad leaders’ summit in 2021", why:"Abe gave the speech at a different event."},
+     {t:"At APEC in 1989", why:"Abe gave the speech in a different year, and it wasn’t at APEC."}]},
    {id:"e4u26-q29", lesson:"e4u26-l4", level:2, q:"Which version of the Indo-Pacific describes the region “not as contiguous territorial spaces but as a closely integrated and interconnected region”?", options:[
-     {t:"The ASEAN Outlook (2019)", ok:true, why:"Right: the ASEAN Outlook on the Indo-Pacific, with ASEAN at the center."},
-     {t:"Australia’s 2013 Defence White Paper", why:"It described an arc from India to Northeast Asia."},
-     {t:"The EU strategy (2021)", why:"It describes a span from East Africa to the Pacific Islands."},
-     {t:"The US renaming of Pacific Command (2018)", why:"That was a military command decision."}]},
+     {t:"The ASEAN Outlook (2019)", ok:true, why:"The phrase comes from the ASEAN Outlook on the Indo-Pacific, which puts ASEAN at the center."},
+     {t:"Australia’s 2013 Defence White Paper", why:"Australia’s White Paper described an arc from India to Northeast Asia."},
+     {t:"The EU strategy (2021)", why:"The EU’s strategy describes an area from East Africa to the Pacific Islands."},
+     {t:"The US renaming of Pacific Command (2018)", why:"The renaming was a decision about the US military’s command structure."}]},
    {id:"e4u26-q30", lesson:"e4u26-l4", level:1, q:"What does a “mental map” mean in the study of regions?", options:[
-     {t:"A shared picture of which places belong together", ok:true, why:"Right: a shared picture of which places belong together and where a region’s edges are. Regions are drawn by people, not simply found."},
-     {t:"A map of the world drawn from memory in a geography exam", why:"Not the IR meaning."},
-     {t:"A satellite map", why:"Satellites show land and sea, not regions."},
-     {t:"A map of brain activity", why:"Unrelated to the study of regions."}]},
+     {t:"A shared picture of which places belong together", ok:true, why:"A mental map also shows where people think a region’s edges are. Regions aren’t just there to be found. People draw them."},
+     {t:"A map of the world drawn from memory in a geography exam", why:"In IR, the term means something different."},
+     {t:"A satellite map", why:"Satellites show land and sea, but they can’t show where a region begins or ends."},
+     {t:"A map of brain activity", why:"Brain activity has nothing to do with the study of regions."}]},
    {id:"e4u26-q31", lesson:"e4u26-l4", level:2, q:"Why is India’s absence from APEC relevant to the shift from “Asia-Pacific” to “Indo-Pacific”?", options:[
-     {t:"Asia-Pacific bodies stopped at Southeast Asia, leaving India out", ok:true, why:"Right: the Asia-Pacific institutions stopped at Southeast Asia, so the Indo-Pacific frame brought India into the regional picture. This is one material and strategic reason for the new label."},
-     {t:"India founded APEC", why:"India is not a member; APEC was founded by twelve other economies in 1989."},
-     {t:"APEC formally banned the term Asia-Pacific after India asked to join", why:"APEC still uses it."},
-     {t:"India left APEC in 2018", why:"India was never a member."}]},
+     {t:"Asia-Pacific bodies stopped at Southeast Asia, leaving India out", ok:true, why:"India was left out of the Asia-Pacific institutions, and the Indo-Pacific frame brought it into the regional picture. This is one material and strategic reason for the new label."},
+     {t:"India founded APEC", why:"India isn’t a member of APEC. Twelve other economies founded it in 1989."},
+     {t:"APEC formally banned the term Asia-Pacific after India asked to join", why:"APEC still uses the term “Asia-Pacific”."},
+     {t:"India left APEC in 2018", why:"India has never been a member of APEC."}]},
    {id:"e4u26-q32", lesson:"e4u26-l4", level:3, q:"Suppose Hana reads a 2025 speech by a Southeast Asian minister that uses “Asia-Pacific” throughout and never says “Indo-Pacific”. What is the best analytical response?", options:[
-     {t:"Treat it as possible evidence, and check other texts before concluding", ok:true, why:"Right: labels can signal positions, but one speech is thin evidence; check the speaker’s other texts and context."},
-     {t:"Conclude the minister supports China, since China prefers “Asia-Pacific”", why:"Overreads one word choice."},
-     {t:"Ignore it: words never matter", why:"Regional labels often carry meaning."},
-     {t:"Conclude the speech is from before 2007", why:"It is dated 2025."}]},
+     {t:"Treat it as possible evidence, and check other texts before concluding", ok:true, why:"A label can signal a position, but one speech isn’t much evidence. Hana should look at the minister’s other texts and the context."},
+     {t:"Conclude the minister supports China, since China prefers “Asia-Pacific”", why:"This reads too much into one choice of words."},
+     {t:"Ignore it: words never matter", why:"The names people use for regions often carry meaning."},
+     {t:"Conclude the speech is from before 2007", why:"The speech is dated 2025."}]},
    {id:"e4u26-q33", lesson:"e4u26-l4", level:3, q:"Which argument is a **realist** reading of the Indo-Pacific concept?", options:[
-     {t:"It is a balancing coalition against China in geographic language", ok:true, why:"Right: power and balancing against China’s rising power, expressed in geographic language."},
-     {t:"It is a narrative that helps create the region it names", why:"A constructivist reading."},
-     {t:"It is a project to spread rules, standards and connectivity across the region", why:"A liberal reading."},
-     {t:"It is an ocean science term with no politics", why:"Ignores its strategic use."}]},
+     {t:"It is a balancing coalition against China in geographic language", ok:true, why:"Realists look at power. In this reading, countries are balancing against China’s growing power and using a geographic name for it."},
+     {t:"It is a narrative that helps create the region it names", why:"This is a constructivist reading, because it’s about how stories shape the world."},
+     {t:"It is a project to spread rules, standards and connectivity across the region", why:"This is a liberal reading, because it’s about rules and connections."},
+     {t:"It is an ocean science term with no politics", why:"This answer ignores how governments use the term in their strategies."}]},
    {id:"e4u26-q34", lesson:"e4u26-l4", level:2, q:"How did China’s foreign minister Wang Yi describe the Indo-Pacific idea in 2018?", options:[
-     {t:"As something that would dissipate “like sea foam”", ok:true, why:"Right: China’s government prefers “Asia-Pacific”."},
-     {t:"As “a stable Indo-Pacific”", why:"That is Australia’s 2013 phrase."},
-     {t:"As “dialogue and cooperation instead of rivalry”", why:"That is the ASEAN Outlook."},
-     {t:"As “a confluence of the two seas”", why:"That was Abe in 2007."}]},
+     {t:"As something that would dissipate “like sea foam”", ok:true, why:"China’s government prefers the term “Asia-Pacific”."},
+     {t:"As “a stable Indo-Pacific”", why:"This phrase comes from Australia in 2013."},
+     {t:"As “dialogue and cooperation instead of rivalry”", why:"This phrase comes from the ASEAN Outlook."},
+     {t:"As “a confluence of the two seas”", why:"Abe used this phrase in 2007."}]},
    {id:"e4u26-q35", lesson:"e4u26-l4", level:1, q:"Which book defends the Indo-Pacific as describing a real, multipolar maritime region?", options:[
-     {t:"Rory Medcalf, *Contest for the Indo-Pacific* (2020)", ok:true, why:"Right: he argues the frame empowers middle powers in a multipolar region."},
-     {t:"Lewis and Wigen, *The Myth of Continents* (1997)", why:"A critique of how world regions are drawn in general."},
-     {t:"Chen Kuan-Hsing, *Asia as Method* (2010)", why:"About decolonizing knowledge in Asia."},
-     {t:"Ayesha Jalal, *The Sole Spokesman* (1985)", why:"About Jinnah and the demand for Pakistan."}]},
+     {t:"Rory Medcalf, *Contest for the Indo-Pacific* (2020)", ok:true, why:"Medcalf argues that the Indo-Pacific frame gives middle powers more weight in a multipolar region."},
+     {t:"Lewis and Wigen, *The Myth of Continents* (1997)", why:"Lewis and Wigen criticize how world regions are drawn in general."},
+     {t:"Chen Kuan-Hsing, *Asia as Method* (2010)", why:"Chen’s book is about decolonizing knowledge in Asia."},
+     {t:"Ayesha Jalal, *The Sole Spokesman* (1985)", why:"Jalal’s book is about Jinnah and the demand for Pakistan."}]},
    {id:"e4u26-q36", lesson:"e4u26-l4", level:2, q:"In 2018 India’s prime minister said India does not see the Indo-Pacific as…", options:[
-     {t:"“a strategy or as a club of limited members”", ok:true, why:"Right: India stresses inclusiveness and freedom of action."},
-     {t:"a region at all", why:"India uses the term and launched the IPOI in 2019."},
-     {t:"important for trade", why:"India stresses trade and connectivity."},
-     {t:"a region that stretches into the Indian Ocean", why:"The Indian Ocean is central to India’s view."}]},
+     {t:"“a strategy or as a club of limited members”", ok:true, why:"India stresses inclusiveness and its own freedom of action."},
+     {t:"a region at all", why:"India uses the term itself and launched the IPOI in 2019."},
+     {t:"important for trade", why:"India stresses trade and connectivity in the region."},
+     {t:"a region that stretches into the Indian Ocean", why:"The Indian Ocean is at the center of India’s view."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u26-q37", lesson:"e4u26-l5", level:1, q:"What is the difference between regionalism and regionalization?", options:[
-     {t:"Regionalism is state-led; regionalization is market- and people-led", ok:true, why:"Right: regionalism is state-led institution-building; regionalization is bottom-up integration through markets and people (Pempel and colleagues)."},
-     {t:"They are synonyms", why:"Scholars use them for different processes."},
-     {t:"Regionalism is economic, while regionalization is military and strategic", why:"Not the distinction."},
-     {t:"Regionalization means joining the EU", why:"It applies to any region."}]},
+     {t:"Regionalism is state-led; regionalization is market- and people-led", ok:true, why:"In regionalism, states build institutions from the top down. Regionalization is integration from below, through markets and people. The distinction comes from Pempel and colleagues."},
+     {t:"They are synonyms", why:"Scholars use the two words for different processes."},
+     {t:"Regionalism is economic, while regionalization is military and strategic", why:"The economy and the military aren’t what separates these two terms."},
+     {t:"Regionalization means joining the EU", why:"Regionalization can happen in any region, not only in Europe."}]},
    {id:"e4u26-q38", lesson:"e4u26-l5", level:2, q:"Which feature of SAARC’s Charter helps explain its paralysis?", options:[
-     {t:"Unanimity, and a bar on bilateral and contentious issues", ok:true, why:"Right: one member can block, and the main conflict cannot be discussed. This is because decisions need unanimity, and bilateral and contentious issues are excluded from its talks."},
-     {t:"A rule that summits must be held in India", why:"No such rule; the 2016 summit was due in Islamabad."},
-     {t:"Majority voting that lets the smaller members outvote India", why:"SAARC uses unanimity."},
-     {t:"A ban on trade agreements", why:"SAARC has a free-trade-area agreement (2004)."}]},
+     {t:"Unanimity, and a bar on bilateral and contentious issues", ok:true, why:"SAARC’s decisions need unanimity, so one member can block them. Bilateral and contentious issues are excluded, so the main conflict can’t even be discussed."},
+     {t:"A rule that summits must be held in India", why:"SAARC has no such rule. The 2016 summit was going to be in Islamabad."},
+     {t:"Majority voting that lets the smaller members outvote India", why:"SAARC doesn’t use majority voting. Its decisions need unanimity."},
+     {t:"A ban on trade agreements", why:"SAARC has a free-trade-area agreement from 2004."}]},
    {id:"e4u26-q39", lesson:"e4u26-l5", level:1, q:"Which states belong to both SAARC and BIMSTEC?", options:[
-     {t:"Bangladesh, Bhutan, India, Nepal and Sri Lanka", ok:true, why:"Right: BIMSTEC adds Myanmar and Thailand and leaves out Afghanistan, the Maldives and Pakistan."},
-     {t:"India and Pakistan only", why:"Pakistan is not in BIMSTEC."},
-     {t:"All eight SAARC members", why:"Three are not in BIMSTEC."},
-     {t:"Myanmar and Thailand", why:"They are in BIMSTEC and ASEAN, not SAARC."}]},
+     {t:"Bangladesh, Bhutan, India, Nepal and Sri Lanka", ok:true, why:"BIMSTEC also includes Myanmar and Thailand. It leaves out Afghanistan, the Maldives and Pakistan."},
+     {t:"India and Pakistan only", why:"Pakistan isn’t a member of BIMSTEC."},
+     {t:"All eight SAARC members", why:"Three of SAARC’s eight members aren’t in BIMSTEC."},
+     {t:"Myanmar and Thailand", why:"Myanmar and Thailand are in BIMSTEC and ASEAN, but not in SAARC."}]},
    {id:"e4u26-q40", lesson:"e4u26-l5", level:2, q:"Deutsch defined a security community as a group with…", options:[
-     {t:"dependable expectations of “peaceful change”", ok:true, why:"Right (1957): members no longer prepare for war with each other."},
-     {t:"a mutual defense treaty against outside threats", why:"That is an alliance; a security community concerns relations among members."},
-     {t:"a single government", why:"That is only the amalgamated type; pluralistic communities keep sovereignty."},
-     {t:"no armed forces", why:"Members can keep armies; they do not expect to use them on each other."}]},
+     {t:"dependable expectations of “peaceful change”", ok:true, why:"Deutsch wrote this in 1957. In a security community, members no longer prepare for war with each other."},
+     {t:"a mutual defense treaty against outside threats", why:"A mutual defense treaty creates an alliance against outsiders. A security community is about how its members treat each other."},
+     {t:"a single government", why:"A single government exists only in the amalgamated type. In a pluralistic security community, the members stay sovereign."},
+     {t:"no armed forces", why:"Members can keep their armies. They just don’t expect to use them against each other."}]},
    {id:"e4u26-q41", lesson:"e4u26-l5", level:2, q:"What does Chen Kuan-Hsing’s “Asia as method” propose?", options:[
-     {t:"Using other Asian societies as reference points", ok:true, why:"Right: instead of always measuring Asia against Europe or the US, building on Takeuchi Yoshimi’s 1960 lecture."},
-     {t:"Adopting European institutions everywhere in Asia", why:"The opposite of his argument."},
-     {t:"Studying only one Asian country at a time", why:"He urges inter-Asian comparison."},
-     {t:"Ending area studies", why:"He seeks to change, not end, how Asia is studied."}]},
+     {t:"Using other Asian societies as reference points", ok:true, why:"Chen built on Takeuchi Yoshimi’s 1960 lecture. He doesn’t want Asia to be measured against Europe or the US all the time."},
+     {t:"Adopting European institutions everywhere in Asia", why:"Chen argues the opposite."},
+     {t:"Studying only one Asian country at a time", why:"Chen wants people to compare Asian societies with each other."},
+     {t:"Ending area studies", why:"Chen wants to change how people study Asia. He doesn’t want to end it."}]},
    {id:"e4u26-q42", lesson:"e4u26-l5", level:3, q:"Kenji’s puzzle: “Why did ASEAN keep meeting through crises while SAARC stalled?” Which plan follows this lesson’s method best?", options:[
-     {t:"Define, choose indicators, test rival explanations, answer counter-arguments", ok:true, why:"Right: puzzle, definitions, indicators, rival explanations, counter-argument. Define both bodies and dates. Choose indicators (summits, trade, agreements). Test power, design and norms explanations. Answer the best counter-argument."},
-     {t:"Describe ASEAN’s history in detail and stop", why:"Description is not comparison."},
-     {t:"Assume ASEAN is better because it is older", why:"An assumption, not an explanation."},
-     {t:"Use the EU as the standard of success and grade both ASEAN and SAARC against it", why:"A Eurocentric yardstick the lesson warns against."}]},
+     {t:"Define, choose indicators, test rival explanations, answer counter-arguments", ok:true, why:"Kenji has his puzzle. Next, he defines both bodies and the dates, and chooses indicators such as summits, trade and agreements. Then he tests explanations based on power, design and norms, and answers the best counter-argument."},
+     {t:"Describe ASEAN’s history in detail and stop", why:"A description of ASEAN alone doesn’t compare the two bodies."},
+     {t:"Assume ASEAN is better because it is older", why:"This is an assumption, and it doesn’t explain anything."},
+     {t:"Use the EU as the standard of success and grade both ASEAN and SAARC against it", why:"The lesson warns against using Europe as the yardstick for other regions."}]},
    {id:"e4u26-q43", lesson:"e4u26-l5", level:3, q:"Hemmer and Katzenstein (2002) explain why there is no NATO in Asia mainly by…", options:[
-     {t:"US policymakers’ shared identity with Europe, not Asia", ok:true, why:"Right: a constructivist, identity-based argument. US policymakers felt a shared identity with Western Europeans but not with Asian partners."},
-     {t:"Asia’s lack of any serious security threats after 1945", why:"The Cold War in Asia brought wars in Korea and Vietnam."},
-     {t:"A UN ban on Asian alliances", why:"No such ban exists."},
-     {t:"Geography alone", why:"They stress identity, not geography alone."}]},
+     {t:"US policymakers’ shared identity with Europe, not Asia", ok:true, why:"US policymakers felt that they shared an identity with Western Europeans but not with Asian partners. This is a constructivist argument based on identity."},
+     {t:"Asia’s lack of any serious security threats after 1945", why:"The Cold War brought wars to Asia, in Korea and Vietnam."},
+     {t:"A UN ban on Asian alliances", why:"The UN has never banned alliances in Asia."},
+     {t:"Geography alone", why:"Geography alone isn’t their explanation. Hemmer and Katzenstein stress identity."}]},
    {id:"e4u26-q44", lesson:"e4u26-l5", level:2, q:"Which example best shows that institutions cross the lines drawn on regional maps?", options:[
-     {t:"The East Asia Summit includes India, Australia and the US", ok:true, why:"Right: it includes India, Australia, New Zealand, Russia and the United States as well as ASEAN, China, Japan and South Korea. So “East Asia” as an institution reaches far beyond East Asia."},
-     {t:"SAARC includes only South Asian states", why:"That is an example of a body matching its region."},
-     {t:"The Pacific Islands Forum meets in different Pacific countries", why:"Location is not the point."},
-     {t:"ASEAN has eleven members", why:"True but not an example of crossing regional lines."}]},
+     {t:"The East Asia Summit includes India, Australia and the US", ok:true, why:"The East Asia Summit includes India, Australia, New Zealand, Russia and the United States as well as ASEAN, China, Japan and South Korea. As an institution, “East Asia” reaches far beyond East Asia on the map."},
+     {t:"SAARC includes only South Asian states", why:"SAARC’s members match its region, so it doesn’t cross any lines."},
+     {t:"The Pacific Islands Forum meets in different Pacific countries", why:"The place where a body meets doesn’t tell you whether it crosses regional lines."},
+     {t:"ASEAN has eleven members", why:"ASEAN does have eleven members, but the number doesn’t show that it crosses regional lines."}]},
    {id:"e4u26-q45", lesson:"e4u26-l5", level:1, q:"Which idea is associated with APEC’s founding?", options:[
-     {t:"Open regionalism: lowering barriers without discriminating against outsiders", ok:true, why:"Right: the approach APEC adopted from its founding in 1989."},
-     {t:"A customs union with a common external tariff", why:"That is closed regionalism, as in the EU."},
-     {t:"Collective defense", why:"APEC is an economic forum."},
-     {t:"Supranational courts", why:"APEC has no court."}]}
+     {t:"Open regionalism: lowering barriers without discriminating against outsiders", ok:true, why:"APEC has used this approach since it was founded in 1989."},
+     {t:"A customs union with a common external tariff", why:"A customs union is closed regionalism, as in the EU."},
+     {t:"Collective defense", why:"APEC is an economic forum and has no defense role."},
+     {t:"Supranational courts", why:"APEC doesn’t have a court."}]}
   ]
 });

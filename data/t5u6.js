@@ -247,11 +247,11 @@ ICA.addUnit({
               t:"AI tools make most people slower at most kinds of work",
               why:"METR says clearly that its study doesn’t show this. It tested 16 experts on projects they knew very well."
             },
-            {t:"People can misjudge how much time a tool saves them", ok:true, why:"Yes. The developers felt about 20% faster, and the tasks took 19% longer."},
-            {t:"Developers with less experience would have been faster", why:"The study didn’t test that. All 16 were experienced."},
+            {t:"People can misjudge how much time a tool saves them", ok:true, why:"The developers felt about 20% faster, but their tasks took 19% longer."},
+            {t:"Developers with less experience would have been faster", why:"METR didn’t test less experienced developers. All 16 people in the study were experienced."},
             {
               t:"The developers were careless about their estimates",
-              why:"Nothing suggests that. Skilled people gave wrong estimates, and that makes the finding useful."
+              why:"The study doesn’t suggest that they were careless. Even skilled people gave wrong estimates, which is why the finding is useful."
             }
           ]
         },
@@ -261,12 +261,12 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of a fair test in order.",
           items:[
-            {t:"Choose one real task that you do often", why:"Everything else depends on the task."},
-            {t:"Write down what “good enough” means", why:"The bar has to be set before you see any answers."},
-            {t:"Toss a coin to share similar jobs between the two ways", why:"Chance stops you from giving the easy jobs to one side."},
-            {t:"Time each job until the result is ready to use", why:"Checking and fixing count as part of the work."},
-            {t:"Ask someone to score the results without labels", why:"A scorer who can’t see the source judges only the work."},
-            {t:"Decide to use the tool, limit it or skip it", why:"The decision comes last and uses the bar from step 2."}
+            {t:"Choose one real task that you do often", why:"You need the task first, because every other step depends on it."},
+            {t:"Write down what “good enough” means", why:"Decide what “good enough” means before you see any answers, so that the answers can’t change your mind."},
+            {t:"Toss a coin to share similar jobs between the two ways", why:"If chance shares out the jobs, you can’t give all the easy ones to one side."},
+            {t:"Time each job until the result is ready to use", why:"Checking and fixing are part of the work, so keep the clock running until the result is ready to use."},
+            {t:"Ask someone to score the results without labels", why:"If the scorer can’t see who wrote a text, they’ll judge only the work."},
+            {t:"Decide to use the tool, limit it or skip it", why:"You decide at the end, when you can compare the results with the bar from step 2."}
           ]
         },
         {
@@ -276,21 +276,21 @@ ICA.addUnit({
           q:"A library’s events organizer asked an assistant for a notice with these facts: chess club for beginners, Thursday, May 14, 5–6:30 p.m., Room 2, free, sets provided. Tap the parts of this sample AI answer that are wrong or invented.",
           ask:"is wrong or invented",
           parts:[
-            {t:"Beginners’ Chess Club", flag:false, why:"This matches the facts in the request."},
+            {t:"Beginners’ Chess Club", flag:false, why:"The request was about a chess club for beginners, so this title is fine."},
             " ",
-            {t:"Join us on Thursday, May 14, from 5 to 7 p.m.", flag:true, why:"The time is wrong. The club ends at 6:30."},
+            {t:"Join us on Thursday, May 14, from 5 to 7 p.m.", flag:true, why:"The end time is wrong. The club finishes at 6:30."},
             " ",
-            {t:"in Room 2.", flag:false, why:"The room is right."},
+            {t:"in Room 2.", flag:false, why:"The request says Room 2, so the room is right."},
             " ",
-            {t:"It’s free, and we provide the chess sets.", flag:false, why:"Both facts match."},
+            {t:"It’s free, and we provide the chess sets.", flag:false, why:"The request says that the club is free and that sets are provided."},
             " ",
             {
               t:"Our expert coach will help you improve quickly.",
               flag:true,
-              why:"Nobody mentioned a coach. Sentences like this are common in notices, so the tool produced one."
+              why:"Nobody mentioned a coach. Many notices have a sentence like this, so the tool made one up."
             },
             " ",
-            {t:"Snacks and drinks are included.", flag:true, why:"This is invented too, and visitors would expect it."}
+            {t:"Snacks and drinks are included.", flag:true, why:"The request doesn’t mention snacks or drinks. Visitors would expect them and be disappointed."}
           ]
         },
         {
@@ -301,11 +301,11 @@ ICA.addUnit({
           answer:14,
           tol:0.1,
           unit:"minutes",
-          why:"12 + 28 + 16 = 56 minutes. 56 ÷ 4 = **14 minutes** per notice.",
+          why:"Add the three times first: 12 + 28 + 16 = 56 minutes. Then divide by the four notices: 56 ÷ 4 = **14 minutes** per notice.",
           wrongs:[
-            {v:3, tol:0.1, why:"That counts only the asking (12 ÷ 4). Checking and fixing are part of the work."},
-            {v:10, tol:0.1, why:"That leaves out the fixing: (12 + 28) ÷ 4. The notice isn’t finished until it is fixed."},
-            {v:56, tol:0.1, why:"That is the total for all four notices. Divide by 4 for the average."}
+            {v:3, tol:0.1, why:"You counted only the time for asking (12 ÷ 4). Checking and fixing are part of the work too."},
+            {v:10, tol:0.1, why:"You left out the fixing: (12 + 28) ÷ 4. A notice isn’t finished until it’s fixed."},
+            {v:56, tol:0.1, why:"56 minutes is the total for all four notices. Divide it by 4 to get the average."}
           ],
           hint2:"Add all three kinds of time first. Then divide by the number of notices."
         },
@@ -316,16 +316,16 @@ ICA.addUnit({
           q:"Is each choice fair, or does it give one side an advantage?",
           buckets:["Fair", "Gives one side an advantage"],
           items:[
-            {t:"A coin decides which jobs are done with AI", b:0, why:"Chance shares easy and hard jobs without a favorite."},
-            {t:"The short jobs go to the tool, because it is new", b:1, why:"Short jobs are easier, so the tool will look better than it is."},
-            {t:"The scorer reads all the texts with the labels removed", b:0, why:"The scorer can judge only the text."},
+            {t:"A coin decides which jobs are done with AI", b:0, why:"A coin shares out the easy and hard jobs by chance, so neither side gets special treatment."},
+            {t:"The short jobs go to the tool, because it is new", b:1, why:"Short jobs are easier, so the tool will look better than it really is."},
+            {t:"The scorer reads all the texts with the labels removed", b:0, why:"Without labels, the scorer doesn’t know who wrote what and can judge only the text."},
             {
               t:"You write your versions tired, late at night, and test the tool in the morning",
               b:1,
-              why:"The conditions differ, so the comparison isn’t only about the tool."
+              why:"You’re tired in one half of the test and fresh in the other, so you’d be comparing more than the tool."
             },
-            {t:"You ask the tool six times and score only the best answer", b:1, why:"In real work, those six attempts all take time. Count them."},
-            {t:"Both ways use the same facts and the same pass bar", b:0, why:"This is what makes the results comparable."}
+            {t:"You ask the tool six times and score only the best answer", b:1, why:"All six attempts would take time in real work, so you need to count them."},
+            {t:"Both ways use the same facts and the same pass bar", b:0, why:"When both sides get the same facts and the same pass bar, you can compare the results."}
           ]
         },
         {
@@ -336,20 +336,20 @@ ICA.addUnit({
           options:[
             {
               t:"Stop checking the notices, because the tool has now passed a fair test",
-              why:"A few notices can’t show that errors never happen. The checking is what caught the wrong day."
+              why:"A few good notices can’t show that errors never happen. Checking is also how the wrong day was caught."
             },
             {
               t:"Use it for grant applications too, since writing is writing",
-              why:"A test covers only the task you tested. A grant application needs its own test."
+              why:"The test only tells you about event notices. A grant application is a different task and needs its own test."
             },
             {
               t:"Repeat the whole test every day until an error appears",
-              why:"That would cost more time than the tool saves. A simple count during normal work is enough."
+              why:"Testing every day would cost more time than the tool saves. You can just count the errors during your normal work."
             },
             {
               t:"Use it for notices, keep checking dates, and count errors for a month",
               ok:true,
-              why:"Yes. A small test can miss rare errors, so the checking and counting continue."
+              why:"A small test can miss rare errors, so it makes sense to keep checking and counting."
             }
           ]
         },
@@ -599,16 +599,16 @@ ICA.addUnit({
           type:"mcq",
           q:"Which sentence reports the UK trial fairly?",
           options:[
-            {t:"The trial proved that AI assistants are useless in offices", why:"People reported real savings in some tasks, and the summaries were better."},
+            {t:"The trial proved that AI assistants are useless in offices", why:"People reported real savings in some tasks, and the summaries were better, so “useless” isn’t fair."},
             {
               t:"Many users liked it and reported saving time, but there was no strong evidence that more work got done",
               ok:true,
-              why:"Yes. It gives both sides and stays with what was measured."
+              why:"This sentence gives both sides and claims only what the trial measured."
             },
-            {t:"72% of the department’s work was done by the assistant", why:"72% is the share of diary-keepers who were satisfied."},
+            {t:"72% of the department’s work was done by the assistant", why:"The 72% is the share of diary-keepers who were satisfied. It doesn’t tell you how much work the assistant did."},
             {
               t:"The assistant saved everyone time in every task, so the whole department became 72% more productive",
-              why:"The figure is about satisfaction. The trial found no strong evidence on productivity."
+              why:"The 72% is about satisfaction. The trial found no strong evidence that people were more productive."
             }
           ]
         },
@@ -618,11 +618,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each situation with the hidden cost.",
           pairs:[
-            ["An office worker spends Friday afternoons renewing passwords and permissions for the tool", "Upkeep", "Keeping a tool running takes regular work."],
-            ["A team would lose three years of notes if it changed apps", "Dependence", "Leaving has become expensive."],
-            ["Eight people read a six-page update that needed one page", "Readers’ time", "The writer saved time and the readers lost it."],
-            ["An editor compares each figure in a draft with the original", "Checking and fixing", "Someone has to do this each time."],
-            ["A feature moves from the free plan to a paid one", "Price changes", "Free today doesn’t mean free next year."]
+            ["An office worker spends Friday afternoons renewing passwords and permissions for the tool", "Upkeep", "Somebody has to renew these passwords and permissions regularly, just to keep the tool running."],
+            ["A team would lose three years of notes if it changed apps", "Dependence", "The team would lose so much that leaving the app has become expensive."],
+            ["Eight people read a six-page update that needed one page", "Readers’ time", "The writer saved time, but all eight readers lost some."],
+            ["An editor compares each figure in a draft with the original", "Checking and fixing", "Someone has to compare the figures again for every new draft, and that takes time."],
+            ["A feature moves from the free plan to a paid one", "Price changes", "A feature that’s free today may cost money next year."]
           ]
         },
         {
@@ -633,11 +633,11 @@ ICA.addUnit({
           answer:48,
           tol:0.5,
           unit:"minutes",
-          why:"12 × 10 = 120 saved. 12 × 4 = 48 for checking, and 3 × 8 = 24 for fixing. 120 − 48 − 24 = **48 minutes**.",
+          why:"The tool saves 12 × 10 = 120 minutes of writing. Checking takes 12 × 4 = 48, and fixing takes 3 × 8 = 24. 120 − 48 − 24 = **48 minutes**.",
           wrongs:[
-            {v:120, tol:0.5, why:"That is the writing time saved, before checking and fixing."},
-            {v:72, tol:0.5, why:"You subtracted the checking. Now subtract the fixing too: 3 × 8 = 24."},
-            {v:96, tol:0.5, why:"You subtracted the fixing but not the checking: 12 × 4 = 48."}
+            {v:120, tol:0.5, why:"120 minutes is the writing time you save. You still need to subtract the checking and the fixing."},
+            {v:72, tol:0.5, why:"You’ve subtracted the checking. Now subtract the fixing too: 3 × 8 = 24."},
+            {v:96, tol:0.5, why:"You’ve subtracted the fixing, but the checking is still missing: 12 × 4 = 48."}
           ],
           hint2:"Work out the three totals first: writing saved, checking, fixing."
         },
@@ -648,12 +648,12 @@ ICA.addUnit({
           q:"Does each habit make it easier to leave a tool, or harder?",
           buckets:["Easier to leave", "Harder to leave"],
           items:[
-            {t:"Keeping your best instructions in a shared document", b:0, why:"You can paste them into any other tool."},
-            {t:"Storing the only copy of your notes in the app", b:1, why:"If you leave, you may lose them."},
-            {t:"Exporting your files to a common format every month", b:0, why:"You always have a copy that other programs can open."},
+            {t:"Keeping your best instructions in a shared document", b:0, why:"Your instructions are outside the tool, so you can paste them into any other one."},
+            {t:"Storing the only copy of your notes in the app", b:1, why:"If you stop using the app, you may lose your only copy."},
+            {t:"Exporting your files to a common format every month", b:0, why:"With a regular export, you always have a copy that other programs can open."},
             {t:"Paying for three years in advance for a small discount", b:1, why:"You have already paid, so leaving early wastes money."},
-            {t:"Letting one person be the only one who knows how it works", b:1, why:"If that person is away, nobody can move the work anywhere else."},
-            {t:"Doing the task by hand from time to time", b:0, why:"The team still knows how to work without the tool."}
+            {t:"Letting one person be the only one who knows how it works", b:1, why:"If that person is away, nobody else can move the work to another tool."},
+            {t:"Doing the task by hand from time to time", b:0, why:"The team stays able to do the task without the tool."}
           ]
         },
         {
@@ -662,16 +662,16 @@ ICA.addUnit({
           type:"mcq",
           q:"Imagine a post that says: “Every AI question uses as much electricity as a house uses in a day!” What is the most useful reply?",
           options:[
-            {t:"Say that AI uses no important amount of energy", why:"Data centers used about 485 terawatt-hours in 2025, and AI is a growing part of that."},
+            {t:"Say that AI uses no important amount of energy", why:"Data centers used about 485 terawatt-hours in 2025, and AI is a growing part of that, so the amount does matter."},
             {
               t:"Share it, because the general message about energy is true",
-              why:"A true concern doesn’t make a wrong number right. It gives people a reason to doubt the concern."
+              why:"The concern is real, but the number is still wrong. If people notice that, they may start to doubt the concern too."
             },
-            {t:"Reply that Google’s figure of 0.24 watt-hours applies to every AI tool", why:"It covers one company’s text prompts, measured by that company."},
+            {t:"Reply that Google’s figure of 0.24 watt-hours applies to every AI tool", why:"Google’s figure covers only text prompts in its own product, and Google measured it itself."},
             {
               t:"Ask what kind of question it means, and where the number comes from",
               ok:true,
-              why:"Yes. A short text answer and a video differ greatly, and a good figure has a source."
+              why:"A short text answer and a video use very different amounts of energy, and a good figure comes with a source."
             }
           ]
         },
@@ -682,24 +682,24 @@ ICA.addUnit({
           q:"A manager asked an assistant whether to buy a translation tool. The only facts given were the price (20 a month) and the number of staff (6). Tap the claims in this sample AI answer that have no support.",
           ask:"has no support",
           parts:[
-            {t:"You have six staff, and the tool costs 20 a month.", flag:false, why:"Both facts come from the request."},
+            {t:"You have six staff, and the tool costs 20 a month.", flag:false, why:"The manager gave both of these facts in the request."},
             " ",
-            {t:"If the price is per person, that is 120 a month.", flag:false, why:"The sum is right, and “if” shows that this must be checked."},
+            {t:"If the price is per person, that is 120 a month.", flag:false, why:"6 × 20 is 120, and the word “if” shows that somebody still has to check the price."},
             " ",
-            {t:"Your team will save around 15 hours a week.", flag:true, why:"Nothing in the request says how much translation the team does."},
+            {t:"Your team will save around 15 hours a week.", flag:true, why:"The manager never said how much translation the team does, so the tool can’t know how many hours it would save."},
             " ",
             {
               t:"Most offices like yours recover the cost in ten days.",
               flag:true,
-              why:"There is no source, and the tool has no information about “offices like yours.”"
+              why:"The answer names no source, and the tool has no information about “offices like yours.”"
             },
             " ",
-            {t:"Before you buy, check whether the price is per person or per office.", flag:false, why:"This is a sensible question that the request left open."},
+            {t:"Before you buy, check whether the price is per person or per office.", flag:false, why:"The manager didn’t say what the price covers, so it’s sensible to check."},
             " ",
             {
               t:"Switching to another tool later will be easy.",
               flag:true,
-              why:"The assistant can’t know this. Ask the company about export and closing the account."
+              why:"The assistant can’t know this. Ask the company how you can export your data and close the account."
             }
           ]
         },
@@ -974,13 +974,13 @@ ICA.addUnit({
           options:[
             {
               t:"Voice bots never work, so companies shouldn’t use them",
-              why:"The case shows a poor decision about jobs. It doesn’t show that every voice bot fails."
+              why:"The bank made a poor decision about jobs. One case like this doesn’t show that every voice bot fails."
             },
-            {t:"Check the real workload before you cut roles", ok:true, why:"Yes. The bank said its assessment had missed important points."},
-            {t:"A company should never admit a mistake about AI", why:"Admitting it early let the staff keep their roles."},
+            {t:"Check the real workload before you cut roles", ok:true, why:"The bank said that its assessment had missed important points, so it cut the roles too soon."},
+            {t:"A company should never admit a mistake about AI", why:"The bank admitted its mistake early, and so the staff could keep their roles."},
             {
               t:"Unions are always right about technology",
-              why:"In this case the bank accepted that the roles were needed. That doesn’t settle every other case."
+              why:"In this case, the bank accepted that the roles were needed. Another case could turn out differently."
             }
           ]
         },
@@ -990,10 +990,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each sentence with the HEAR habit it shows.",
           pairs:[
-            ["“This could possibly save us an hour.”", "Hedge", "“Could possibly” leaves room for doubt."],
-            ["“We both want parents to get clear answers.”", "Emphasize agreement", "It starts from a shared goal."],
-            ["“You’re concerned that the tone will feel cold.”", "Acknowledge their view", "It repeats the other person’s point."],
-            ["“I’d be happy with it if you approved each reply.”", "Reframe to the positive", "It says what would work, instead of what won’t."]
+            ["“This could possibly save us an hour.”", "Hedge", "With “could possibly,” the speaker shows that they aren’t sure."],
+            ["“We both want parents to get clear answers.”", "Emphasize agreement", "The speaker starts with a goal that both people share."],
+            ["“You’re concerned that the tone will feel cold.”", "Acknowledge their view", "The speaker repeats the other person’s worry to show that they heard it."],
+            ["“I’d be happy with it if you approved each reply.”", "Reframe to the positive", "The speaker says what would work for them, instead of what they don’t want."]
           ]
         },
         {
@@ -1003,12 +1003,12 @@ ICA.addUnit({
           q:"Does each reply open the conversation or close it?",
           buckets:["Opens it", "Closes it"],
           items:[
-            {t:"“Which part of the job would you never give to a tool?”", b:0, why:"It asks for the person’s knowledge."},
-            {t:"“People said the same thing about calculators.”", b:1, why:"It treats a real worry as silly and answers no question."},
-            {t:"“You’ve seen this go wrong before. What happened?”", b:0, why:"It takes the person’s experience seriously."},
-            {t:"“We’re doing it, so please be positive.”", b:1, why:"The decision is already made, and the feeling is being corrected."},
-            {t:"“I hadn’t thought about the evening staff. Tell me more.”", b:0, why:"It admits a gap and invites more."},
-            {t:"“Trust me, it’s basically human now.”", b:1, why:"It asks for trust and gives a false claim as the reason."}
+            {t:"“Which part of the job would you never give to a tool?”", b:0, why:"This question shows that you want to learn from the person’s knowledge of the job."},
+            {t:"“People said the same thing about calculators.”", b:1, why:"The reply treats a real worry as silly and doesn’t answer it."},
+            {t:"“You’ve seen this go wrong before. What happened?”", b:0, why:"The reply takes the person’s experience seriously and asks to hear more about it."},
+            {t:"“We’re doing it, so please be positive.”", b:1, why:"The decision has already been made, and the person is told how to feel about it."},
+            {t:"“I hadn’t thought about the evening staff. Tell me more.”", b:0, why:"The speaker admits that they missed something and asks for more."},
+            {t:"“Trust me, it’s basically human now.”", b:1, why:"The speaker asks for trust, but the reason they give is false."}
           ]
         },
         {
@@ -1017,16 +1017,16 @@ ICA.addUnit({
           type:"order",
           q:"A team wants help from AI with customer questions. Put these setups in order, from the safest to the riskiest.",
           items:[
-            {t:"AI suggests wording, and staff read and send each reply", why:"A person sees every message before the customer does."},
+            {t:"AI suggests wording, and staff read and send each reply", why:"Staff see every message before a customer does, so they can stop a mistake."},
             {
               t:"AI answers questions about opening hours from approved text; staff answer the rest",
-              why:"A mistake could reach a customer, but only about simple facts."
+              why:"A mistake could reach a customer, but only about simple facts like opening hours."
             },
             {
               t:"AI answers every question alone, and staff read the messages each morning",
-              why:"Staff can find mistakes, but only after customers have received them."
+              why:"Staff can still find mistakes, but by then the customers have already received them."
             },
-            {t:"AI answers alone, issues refunds, and nobody reads the messages", why:"Mistakes cost money and nobody will notice them."}
+            {t:"AI answers alone, issues refunds, and nobody reads the messages", why:"Mistakes cost money here, and nobody will notice them."}
           ]
         },
         {
@@ -1036,21 +1036,21 @@ ICA.addUnit({
           q:"A customer of a language school wrote: “My son came home in tears. The teacher shouted at him. I want to talk to someone.” Tap the parts of this sample AI reply that a person should not send.",
           ask:"should not be sent",
           parts:[
-            {t:"Thank you for telling us about this.", flag:false, why:"This is a calm and polite opening."},
+            {t:"Thank you for telling us about this.", flag:false, why:"The reply opens calmly and politely, and that suits an upset parent."},
             " ",
-            {t:"We’re delighted that your son is enjoying his lessons!", flag:true, why:"The mother or father said the opposite. The tone is badly wrong."},
+            {t:"We’re delighted that your son is enjoying his lessons!", flag:true, why:"The parent wrote that the boy came home in tears. A cheerful sentence like this would hurt them."},
             " ",
-            {t:"We have spoken to the teacher, who will be removed.", flag:true, why:"Nobody has done this. It is an invented action about a real person’s job."},
+            {t:"We have spoken to the teacher, who will be removed.", flag:true, why:"Nobody has spoken to the teacher. The tool invented this, and it’s about a real person’s job."},
             " ",
-            {t:"We take what you say seriously.", flag:false, why:"This is fine if a person then acts on it."},
+            {t:"We take what you say seriously.", flag:false, why:"A person can send this sentence, as long as somebody then acts on it."},
             " ",
             {
               t:"Would you like our office manager to call you?",
               flag:false,
-              why:"The parent asked to talk to someone, and this offers it without inventing a time."
+              why:"The parent wants to talk to someone. This offers a call and doesn’t invent a time."
             },
             " ",
-            {t:"As compensation, next month’s fees are free.", flag:true, why:"This promises money that nobody approved."}
+            {t:"As compensation, next month’s fees are free.", flag:true, why:"Nobody at the school approved free fees, so the reply can’t promise them."}
           ]
         },
         {
@@ -1061,17 +1061,17 @@ ICA.addUnit({
           options:[
             {
               t:"“Let’s try it for two weeks and count the minutes.”",
-              why:"A trial would already share private health information. Some plans shouldn’t be tested."
+              why:"Even a short trial would share private health information, so this plan shouldn’t be tested at all."
             },
             {
               t:"“You obviously don’t care about our patients, or you would never suggest this.”",
-              why:"The coworker’s reason shows care. An attack makes it harder to agree on a safe way."
+              why:"Your coworker wants more time for patients, so they do care. If you attack them, it’s harder to agree on a safe way."
             },
-            {t:"“I’m not sure, maybe ask somebody else sometime.”", why:"This leaves the risk open. The coworker may take it as a yes."},
+            {t:"“I’m not sure, maybe ask somebody else sometime.”", why:"Your coworker may hear this as a yes, and then the private messages are still at risk."},
             {
               t:"“I want more time for care too, but this would share private details.”",
               ok:true,
-              why:"Yes. It accepts the goal, gives one clear reason and doesn’t offer a trial of something that shouldn’t happen."
+              why:"You accept your coworker’s goal and give one clear reason against the plan. You also don’t offer a trial, because this shouldn’t happen even once."
             }
           ]
         },
@@ -1326,12 +1326,12 @@ ICA.addUnit({
           type:"mcq",
           q:"Why did Amazon’s test tool lower the scores of some women’s resumes?",
           options:[
-            {t:"A programmer told it to prefer men", why:"The report describes no such instruction."},
-            {t:"It had learned from past resumes, mostly from men", ok:true, why:"Yes. Nobody wrote a rule against women. The pattern came from the data."},
-            {t:"Women’s resumes had more spelling mistakes", why:"The report says nothing like this."},
+            {t:"A programmer told it to prefer men", why:"The report doesn’t mention any instruction like this."},
+            {t:"It had learned from past resumes, mostly from men", ok:true, why:"Nobody wrote a rule against women. The tool picked up the pattern from the old resumes."},
+            {t:"Women’s resumes had more spelling mistakes", why:"The report says nothing about spelling mistakes."},
             {
               t:"It couldn’t read the resumes of people who had studied at a women’s college",
-              why:"It could read them. It lowered the score of graduates of two women’s colleges."
+              why:"The tool could read these resumes. It gave lower scores to graduates of two women’s colleges."
             }
           ]
         },
@@ -1342,11 +1342,11 @@ ICA.addUnit({
           q:"Would you let a tool do this with a light check, or does it need extra care?",
           buckets:["A light check is enough", "Needs extra care"],
           items:[
-            {t:"Suggesting three titles for a photo exhibition", b:0, why:"A poor title is easy to change and hurts nobody."},
-            {t:"Choosing which tenants must leave first during repairs", b:1, why:"It affects people’s homes and is hard to undo."},
-            {t:"Putting last year’s menus in order by date", b:0, why:"This is a simple task, and the result is easy to check."},
-            {t:"Ranking nurses for a promotion", b:1, why:"It affects careers and income."},
-            {t:"Marking an exam answer as “copied”", b:1, why:"An accusation can harm a student, even if it is later withdrawn."}
+            {t:"Suggesting three titles for a photo exhibition", b:0, why:"If a title is poor, you can easily change it, and nobody gets hurt."},
+            {t:"Choosing which tenants must leave first during repairs", b:1, why:"This decision affects people’s homes, and it’s hard to undo."},
+            {t:"Putting last year’s menus in order by date", b:0, why:"Sorting by date is a simple task, and you can check the result quickly."},
+            {t:"Ranking nurses for a promotion", b:1, why:"The ranking affects the nurses’ careers and income."},
+            {t:"Marking an exam answer as “copied”", b:1, why:"An accusation can harm a student, even if the school later takes it back."}
           ]
         },
         {
@@ -1355,10 +1355,10 @@ ICA.addUnit({
           type:"mcq",
           q:"In the Amsterdam case, why was the fourth driver’s result different?",
           options:[
-            {t:"That driver had never been suspected of anything", why:"All four accounts were closed because of suspected fraud."},
-            {t:"That driver used a different app", why:"The case was about four Uber drivers."},
-            {t:"The court didn’t have time to study that case in detail", why:"The court looked at it and gave a reason."},
-            {t:"Uber had held a personal interview with that driver", ok:true, why:"Yes. The court accepted this as real human involvement."}
+            {t:"That driver had never been suspected of anything", why:"All four accounts were closed because Uber suspected fraud."},
+            {t:"That driver used a different app", why:"All four of the people in this case drove for Uber."},
+            {t:"The court didn’t have time to study that case in detail", why:"The court did look at this driver’s case, and it gave a reason for the different result."},
+            {t:"Uber had held a personal interview with that driver", ok:true, why:"The court accepted the interview as real human involvement in the decision."}
           ]
         },
         {
@@ -1367,10 +1367,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each action with the duty it carries out.",
           pairs:[
-            ["“A program helped us sort the applications.”", "Tell", "The person learns that software was involved."],
-            ["“We couldn’t accept it because the budget page was empty.”", "Explain", "It gives the main reason in plain words."],
-            ["A staff member who didn’t make the first decision reads the whole file again", "Review", "Someone with a fresh view looks at the full case."],
-            ["The team changes the result and checks 30 other files for the same error", "Correct", "It repairs this case and the cause."]
+            ["“A program helped us sort the applications.”", "Tell", "The sentence tells the applicant that software was involved."],
+            ["“We couldn’t accept it because the budget page was empty.”", "Explain", "The applicant learns the main reason in plain words."],
+            ["A staff member who didn’t make the first decision reads the whole file again", "Review", "Someone who wasn’t involved before looks at the whole case again."],
+            ["The team changes the result and checks 30 other files for the same error", "Correct", "The team fixes this case and also looks for the same error in other files."]
           ]
         },
         {
@@ -1380,25 +1380,25 @@ ICA.addUnit({
           q:"Suppose a shop owner asked an assistant to compare two applicants for a sales job. Tap the statements in this sample AI answer that should not influence the decision.",
           ask:"should not influence the decision",
           parts:[
-            {t:"Applicant A has worked in a shop for three years.", flag:false, why:"This is relevant experience, if it’s in the application."},
+            {t:"Applicant A has worked in a shop for three years.", flag:false, why:"Work in a shop is relevant experience for a sales job, if it’s really in the application."},
             " ",
             {
               t:"Applicant B’s name suggests that customers may find it hard to talk with them.",
               flag:true,
-              why:"A name says nothing about how someone speaks or sells. This is unfair, and in many countries it is illegal to use."
+              why:"A name says nothing about how someone speaks or sells. Using it would be unfair, and in many countries it’s illegal."
             },
             " ",
-            {t:"Applicant A can work on Saturdays, which the job needs.", flag:false, why:"This is a real requirement of the job."},
+            {t:"Applicant A can work on Saturdays, which the job needs.", flag:false, why:"The job needs someone on Saturdays, so this is a fair point to compare."},
             " ",
             {
               t:"Applicant B had a gap of two years, so they are probably unreliable.",
               flag:true,
-              why:"A gap can have many causes, such as illness, study or care for a child. The tool guessed."
+              why:"A gap can have many causes, such as illness, study or care for a child. The tool only guessed that B is unreliable."
             },
             " ",
-            {t:"Applicant B speaks three languages.", flag:false, why:"This may help in the job."},
+            {t:"Applicant B speaks three languages.", flag:false, why:"Speaking three languages may help when you sell to customers."},
             " ",
-            {t:"Applicant A’s writing sounds more confident, so A will sell more.", flag:true, why:"Confident writing isn’t evidence of sales skill."}
+            {t:"Applicant A’s writing sounds more confident, so A will sell more.", flag:true, why:"Someone can write confidently and still not be good at selling."}
           ]
         },
         {
@@ -1407,12 +1407,12 @@ ICA.addUnit({
           type:"order",
           q:"A college uses software to help sort requests for financial help. Put these steps in a fair order.",
           items:[
-            {t:"Publish the criteria, and say that software helps with sorting", why:"People know the rules before they apply."},
-            {t:"Software checks that each form is complete", why:"This is a small task, and a person can check it."},
-            {t:"Two staff members read each case and decide", why:"People with time and information make the decision."},
-            {t:"Send each person the result and the main reason", why:"The person needs a reason in order to respond."},
-            {t:"A different staff member reviews any case that a student questions", why:"Someone new is more likely to see a mistake."},
-            {t:"Correct errors, and check whether others were affected", why:"One mistake may point to a wider problem."}
+            {t:"Publish the criteria, and say that software helps with sorting", why:"If you publish the criteria first, people know the rules before they apply."},
+            {t:"Software checks that each form is complete", why:"The software has only a small task here, and a person can check it."},
+            {t:"Two staff members read each case and decide", why:"The decision is made by people who have the time and the information for it."},
+            {t:"Send each person the result and the main reason", why:"Students need to know the reason before they can respond to it."},
+            {t:"A different staff member reviews any case that a student questions", why:"A new person is more likely to see a mistake than the one who made it."},
+            {t:"Correct errors, and check whether others were affected", why:"If one student’s case went wrong, the same thing may have happened to others."}
           ]
         },
         {
@@ -1714,15 +1714,15 @@ ICA.addUnit({
           options:[
             {
               t:"AI caused the doctors to lose about a fifth of their skill, and the study shows that they will not get it back",
-              why:"The study looked back at a few months. It can’t prove a cause or a lasting effect."
+              why:"The researchers looked back at a few months. A study like this can’t prove a cause or a lasting effect."
             },
             {
               t:"After AI arrived, doctors found growths in a smaller share of examinations without AI; the cause isn’t proven",
               ok:true,
-              why:"Yes. It gives the finding and its limit."
+              why:"This sentence gives the result and also says what the study can’t show."
             },
-            {t:"AI found fewer growths than the doctors did", why:"The study compared examinations without AI, before and after."},
-            {t:"The study shows that patients should refuse examinations with AI", why:"It studied examinations without AI and gives no such advice."}
+            {t:"AI found fewer growths than the doctors did", why:"The study didn’t compare AI with doctors. It compared examinations without AI, before and after AI arrived."},
+            {t:"The study shows that patients should refuse examinations with AI", why:"The researchers studied examinations without AI, and they don’t give this advice."}
           ]
         },
         {
@@ -1731,10 +1731,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each request with what it does for the learner.",
           pairs:[
-            ["“Give me the full answer.”", "You get a result with little practice", "This is close to the ordinary chatbot in the PNAS study."],
-            ["“Give me a hint for the next step.”", "You keep doing the thinking", "The tutor version worked in a similar way."],
-            ["“Here is my answer. Which part should I look at again?”", "You try first and then find your own mistake", "The effort comes before the help."],
-            ["“Ask me five questions about this page.”", "You practice remembering", "Pulling something from memory helps you to keep it."]
+            ["“Give me the full answer.”", "You get a result with little practice", "The ordinary chatbot in the PNAS study worked in much the same way."],
+            ["“Give me a hint for the next step.”", "You keep doing the thinking", "A hint helps you with one step and leaves the rest to you. The tutor version in the study was similar."],
+            ["“Here is my answer. Which part should I look at again?”", "You try first and then find your own mistake", "You make the effort first, and the help comes afterward."],
+            ["“Ask me five questions about this page.”", "You practice remembering", "When you pull something from memory, it’s easier to keep it there."]
           ]
         },
         {
@@ -1747,13 +1747,13 @@ ICA.addUnit({
             {
               t:"Noticing that a medicine leaflet contradicts what the pharmacist said",
               b:0,
-              why:"A mistake could hurt someone, and you need the skill to check."
+              why:"A mistake with medicine could hurt someone, and you need the skill to notice one."
             },
-            {t:"Putting 80 names in alphabetical order", b:1, why:"It’s dull, and errors are easy to see."},
-            {t:"Comforting a friend in your own words", b:0, why:"The person wants you, and the words come from knowing them."},
-            {t:"Making every bullet point in a list the same shape", b:1, why:"Nobody is hurt if a tool does it."},
-            {t:"Estimating whether a bill looks too high", b:0, why:"This is how you notice a wrong total."},
-            {t:"Renaming 200 photo files by date", b:1, why:"A tool can do this, and you can check a few."}
+            {t:"Putting 80 names in alphabetical order", b:1, why:"Sorting 80 names is dull work, and errors are easy to see."},
+            {t:"Comforting a friend in your own words", b:0, why:"Your friend wants to hear from you, and you find the right words because you know them."},
+            {t:"Making every bullet point in a list the same shape", b:1, why:"Nobody gets hurt if a tool makes the list look tidy."},
+            {t:"Estimating whether a bill looks too high", b:0, why:"If you can estimate a bill, you’ll notice when the total is wrong."},
+            {t:"Renaming 200 photo files by date", b:1, why:"A tool can rename the files, and you can check a few of them."}
           ]
         },
         {
@@ -1762,10 +1762,10 @@ ICA.addUnit({
           type:"order",
           q:"You want to improve your business emails in English. Put the steps of the “try first” loop in order.",
           items:[
-            {t:"You write the email yourself", why:"The first try is where the practice happens."},
-            {t:"You ask which two sentences are unclear, without asking for corrections", why:"You get help, and there is still work for you to do."},
-            {t:"You rewrite the sentences and explain to yourself what was wrong", why:"Explaining shows whether you understood."},
-            {t:"The next week, you write a similar email with no help", why:"This shows whether the skill stayed."}
+            {t:"You write the email yourself", why:"You get the most practice from the first try, so write it before you ask for help."},
+            {t:"You ask which two sentences are unclear, without asking for corrections", why:"The tool shows you where to look, but you still have to find the problem yourself."},
+            {t:"You rewrite the sentences and explain to yourself what was wrong", why:"If you can explain what was wrong, you’ve understood it."},
+            {t:"The next week, you write a similar email with no help", why:"A week later and without help, you’ll see whether you still have the skill."}
           ]
         },
         {
@@ -1775,17 +1775,17 @@ ICA.addUnit({
           q:"A new mechanic asked about a bike whose brakes squeal. Tap the parts of this sample AI answer that claim too much.",
           ask:"claims too much",
           parts:[
-            {t:"Squealing often comes from dirt or oil on the pads or the rim.", flag:false, why:"“Often” is careful, and this is a common cause."},
+            {t:"Squealing often comes from dirt or oil on the pads or the rim.", flag:false, why:"Dirt and oil are common causes, and the word “often” is careful enough."},
             " ",
-            {t:"Your brakes are definitely safe to use.", flag:true, why:"The tool can’t see the bike. A person has to check the brakes."},
+            {t:"Your brakes are definitely safe to use.", flag:true, why:"The tool can’t see the bike, so it can’t know this. A person has to check the brakes."},
             " ",
-            {t:"Clean the braking surfaces, and then test the brakes again.", flag:false, why:"This is a cheap first step with a check."},
+            {t:"Clean the braking surfaces, and then test the brakes again.", flag:false, why:"Cleaning is a cheap first step, and the mechanic tests the brakes afterward."},
             " ",
-            {t:"The pads may also be worn, so look at how thick they are.", flag:false, why:"“May” leaves room for other causes, and it gives a test."},
+            {t:"The pads may also be worn, so look at how thick they are.", flag:false, why:"“May” leaves room for other causes, and the mechanic learns how to check this one."},
             " ",
-            {t:"Cleaning will certainly solve the problem.", flag:true, why:"There are several possible causes, so nothing is certain yet."},
+            {t:"Cleaning will certainly solve the problem.", flag:true, why:"Squealing has several possible causes, so nobody can be certain yet that cleaning will help."},
             " ",
-            {t:"There is no need to ask an experienced mechanic.", flag:true, why:"Brakes affect safety. A new mechanic who isn’t sure should ask."}
+            {t:"There is no need to ask an experienced mechanic.", flag:true, why:"Brakes affect safety, so a new mechanic who isn’t sure should ask someone with experience."}
           ]
         },
         {
@@ -1794,10 +1794,10 @@ ICA.addUnit({
           type:"mcq",
           q:"You feel bad because you haven’t tried any of the five AI tools that a video called “essential this week.” What is the best plan?",
           options:[
-            {t:"Try all five this weekend, so that you don’t fall behind", why:"Tools change quickly. Most of that weekend would be wasted."},
+            {t:"Try all five this weekend, so that you don’t fall behind", why:"AI tools change quickly, so most of that weekend would be wasted."},
             {t:"Stop using technology, because it changes too fast", why:"You can ignore most news and still use what helps you."},
-            {t:"Choose the tool with the most views and use it for everything", why:"Views measure attention. They don’t show whether it does your task well."},
-            {t:"Wait for a real need, then test one tool on it", ok:true, why:"Yes. The need comes first, and a small test tells you whether the tool helps."}
+            {t:"Choose the tool with the most views and use it for everything", why:"Views show how many people watched. They don’t tell you whether the tool does your task well."},
+            {t:"Wait for a real need, then test one tool on it", ok:true, why:"With a real need, you know what the tool has to do, and a small test shows you whether it helps."}
           ]
         },
         {
@@ -1874,10 +1874,10 @@ ICA.addUnit({
       level:1,
       q:"You want to test an AI tool that writes product descriptions. What should you do first?",
       options:[
-        {t:"Ask the tool for its best description, to see what is possible", why:"Then your idea of “good” may follow whatever the tool produced."},
-        {t:"Ask other shops which tool they like", why:"Their task may be different, and you still need a standard."},
-        {t:"Write down what a good description must include", ok:true, why:"Yes. The pass bar comes before the first answer."},
-        {t:"Pay for the full version, so that the test is realistic", why:"You can decide about paying after the test."}
+        {t:"Ask the tool for its best description, to see what is possible", why:"If you see the tool’s texts first, your idea of “good” may follow whatever it wrote."},
+        {t:"Ask other shops which tool they like", why:"Other shops may have a different task, and you’d still need your own standard."},
+        {t:"Write down what a good description must include", ok:true, why:"Set the pass bar before you see the first answer, so that the tool can’t influence it."},
+        {t:"Pay for the full version, so that the test is realistic", why:"You can decide whether to pay after the test."}
       ]
     },
     {
@@ -1886,10 +1886,10 @@ ICA.addUnit({
       level:1,
       q:"Which question is about leaving a tool?",
       options:[
-        {t:"“Can we download all our records in a common format?”", ok:true, why:"Yes. An export lets you take your work with you."},
-        {t:"“How many languages does it support, and which ones are best?”", why:"This is about what the tool can do."},
-        {t:"“How long does it take to learn?”", why:"This is about the cost of starting."},
-        {t:"“Can two people use it at the same time?”", why:"This is about daily use."}
+        {t:"“Can we download all our records in a common format?”", ok:true, why:"If you can export your records, you can take your work with you when you leave."},
+        {t:"“How many languages does it support, and which ones are best?”", why:"The number of languages tells you what the tool can do, not how you’d leave it."},
+        {t:"“How long does it take to learn?”", why:"The time you need to learn a tool is a cost of starting with it."},
+        {t:"“Can two people use it at the same time?”", why:"Sharing a tool matters while you’re using it every day."}
       ]
     },
     {
@@ -1898,10 +1898,10 @@ ICA.addUnit({
       level:1,
       q:"What is the main purpose of AI-free practice?",
       options:[
-        {t:"To show coworkers and friends that you don’t depend on machines", why:"It isn’t a protest. Many people who use AI do it."},
-        {t:"To save the electricity that an assistant would use", why:"It saves a little, but that isn’t the purpose."},
-        {t:"To finish the work faster than the tool would", why:"It is often slower. The value is in the practice."},
-        {t:"To keep a skill that you may need when no tool is there", ok:true, why:"Yes. Regular practice helps to stop a skill from fading."}
+        {t:"To show coworkers and friends that you don’t depend on machines", why:"Practicing without AI isn’t a protest. Many people who use AI do it too."},
+        {t:"To save the electricity that an assistant would use", why:"You’d save a little electricity, but people practice for a different reason."},
+        {t:"To finish the work faster than the tool would", why:"Working without AI is often slower. People do it for the practice."},
+        {t:"To keep a skill that you may need when no tool is there", ok:true, why:"Regular practice helps to stop a skill from fading, so you’ll still have it when there’s no tool."}
       ]
     },
     {
@@ -1910,10 +1910,10 @@ ICA.addUnit({
       level:2,
       q:"You test a tool on six letters. You give it the three short ones and write the three long ones yourself. The tool’s letters take half the time. What can you conclude?",
       options:[
-        {t:"The tool halves the time you need for any kind of letter", why:"The short letters may explain the whole difference."},
-        {t:"Very little, because the two groups of letters were different", ok:true, why:"Yes. Shorter letters would be faster for anyone."},
-        {t:"The tool is faster, but only for people who write slowly", why:"Nothing in the test shows this."},
-        {t:"You should write long letters by hand and short ones with AI", why:"You haven’t compared the two ways on the same kind of letter."}
+        {t:"The tool halves the time you need for any kind of letter", why:"The tool only got short letters. Their length may explain the whole difference."},
+        {t:"Very little, because the two groups of letters were different", ok:true, why:"Anyone would finish the short letters faster, so you can’t tell how much the tool helped."},
+        {t:"The tool is faster, but only for people who write slowly", why:"The test doesn’t compare slow writers with fast ones, so you can’t know this."},
+        {t:"You should write long letters by hand and short ones with AI", why:"You can’t say which way is better for long or short letters until you’ve tried both ways on the same kind."}
       ]
     },
     {
@@ -1922,10 +1922,10 @@ ICA.addUnit({
       level:2,
       q:"An assistant saves a clinic’s office 6 hours a month. Checking takes 3 hours, fixing takes 1 hour, and updating its instructions takes 1 hour. A manager writes, “We save 6 hours.” What should the report say?",
       options:[
-        {t:"“We save about 3 hours, because checking is the only real cost.”", why:"Fixing and updating take time too."},
-        {t:"“We save about 1 hour after checking, fixing and updating.”", ok:true, why:"Yes. 6 − 3 − 1 − 1 = 1."},
-        {t:"“We save 6 hours, and checking is a separate matter.”", why:"The drafts can’t be used without checking."},
-        {t:"“We lose 5 hours a month.”", why:"The 5 hours are costs, but the tool also saves 6."}
+        {t:"“We save about 3 hours, because checking is the only real cost.”", why:"Fixing and updating take time too, so you have to subtract them as well."},
+        {t:"“We save about 1 hour after checking, fixing and updating.”", ok:true, why:"Subtract all three costs from the 6 hours: 6 − 3 − 1 − 1 = 1."},
+        {t:"“We save 6 hours, and checking is a separate matter.”", why:"The office can’t use the drafts without checking them, so the checking belongs in the sum."},
+        {t:"“We lose 5 hours a month.”", why:"The three costs do add up to 5 hours, but the tool also saves 6."}
       ]
     },
     {
@@ -1936,14 +1936,14 @@ ICA.addUnit({
       options:[
         {
           t:"“That’s awful. How could you suggest such a cold thing for people who have just lost someone they love?”",
-          why:"The shock is understandable, but the coworker’s good aim is lost."
+          why:"It’s understandable that you’re shocked, but your coworker means well, and this reply ignores that."
         },
-        {t:"“Great, let’s start today and see if anyone complains.”", why:"Grieving people would be the ones to find the mistakes."},
-        {t:"“AI will be banned soon, so there’s no point in planning anything.”", why:"This is an unsupported claim, and it avoids the question."},
+        {t:"“Great, let’s start today and see if anyone complains.”", why:"If a card has a mistake, a grieving person would be the one to find it."},
+        {t:"“AI will be banned soon, so there’s no point in planning anything.”", why:"You can’t support the claim that AI will be banned, and you haven’t answered your coworker."},
         {
           t:"“You want nobody to be forgotten, and I agree. Let’s have it remind us, and we’ll write the cards.”",
           ok:true,
-          why:"Yes. It accepts the good point and moves AI to a safer part of the task."
+          why:"You agree with the good part of the idea and give AI a safer part of the task."
         }
       ]
     },
@@ -1953,10 +1953,10 @@ ICA.addUnit({
       level:2,
       q:"A housing office says each AI-suggested refusal is “checked by a person.” Which fact would best support that claim?",
       options:[
-        {t:"Staff changed 14 of last month’s 90 suggestions and recorded why", ok:true, why:"Yes. Changes with reasons show that somebody is thinking."},
-        {t:"Staff approve each suggestion in under ten seconds, so nobody waits", why:"That speed suggests a rubber stamp."},
-        {t:"The software company says that its tool is very accurate", why:"This is about the tool, and it comes from the seller."},
-        {t:"No applicant has complained so far", why:"Applicants may not know that they can complain, or that software was used."}
+        {t:"Staff changed 14 of last month’s 90 suggestions and recorded why", ok:true, why:"The staff changed some suggestions and wrote down why, so they really thought about them."},
+        {t:"Staff approve each suggestion in under ten seconds, so nobody waits", why:"There’s hardly time to read a case in under ten seconds, so that speed suggests a rubber stamp."},
+        {t:"The software company says that its tool is very accurate", why:"The company sells the tool, and its claim doesn’t tell you whether the staff check anything."},
+        {t:"No applicant has complained so far", why:"Applicants may not know that they can complain, or even that software was used."}
       ]
     },
     {
@@ -1965,10 +1965,10 @@ ICA.addUnit({
       level:2,
       q:"You read: “This AI tutor doubles learning!” Which question matters most?",
       options:[
-        {t:"“How many people have downloaded it?”", why:"Downloads don’t measure learning."},
-        {t:"“Is the tutor friendly, and does it have a pleasant voice?”", why:"A pleasant voice may help people to continue, but it doesn’t show learning."},
-        {t:"“How did the students do later, without the tutor?”", ok:true, why:"Yes. Practice results can rise while learning doesn’t."},
-        {t:"“Does it use the newest AI model?”", why:"A newer model doesn’t show that students learn more."}
+        {t:"“How many people have downloaded it?”", why:"Many people can download a tutor without learning anything from it."},
+        {t:"“Is the tutor friendly, and does it have a pleasant voice?”", why:"A pleasant voice may help people to continue, but it doesn’t show that they learn more."},
+        {t:"“How did the students do later, without the tutor?”", ok:true, why:"Students can do better while they practice with the tutor and still not learn more."},
+        {t:"“Does it use the newest AI model?”", why:"A tutor with a newer model doesn’t always teach students more."}
       ]
     },
     {
@@ -1977,13 +1977,13 @@ ICA.addUnit({
       level:3,
       q:"Two coworkers disagree about AI notes. One, a fan, says they save an hour a week. The other, a skeptic, says they miss important decisions. What is the best next step?",
       options:[
-        {t:"Vote at the next team meeting, and let the majority choose the method", why:"A vote counts opinions. Neither claim would be tested."},
+        {t:"Vote at the next team meeting, and let the majority choose the method", why:"A vote only shows what people think. You still wouldn’t know who’s right about the notes."},
         {
           t:"Let the fan use AI notes and the skeptic write notes by hand, so nobody has to argue",
-          why:"The team would have two records, and nobody would know which is right."
+          why:"The team would have two sets of notes, and nobody would know which one is right."
         },
-        {t:"For three weeks, time the whole job, and let the skeptic check the decisions", ok:true, why:"Yes. It tests both claims and gives each person a part."},
-        {t:"Ask the assistant whether its notes are complete", why:"It isn’t an independent judge of its own notes."}
+        {t:"For three weeks, time the whole job, and let the skeptic check the decisions", ok:true, why:"The trial tests both claims, and both people have a part in it."},
+        {t:"Ask the assistant whether its notes are complete", why:"The assistant can’t judge its own notes independently."}
       ]
     },
     {
@@ -1992,10 +1992,10 @@ ICA.addUnit({
       level:3,
       q:"Suppose a company tests a hiring tool on 200 old applications. It agrees with past managers 97% of the time. The company calls the tool fair. What is missing?",
       options:[
-        {t:"A check on whether the past decisions were fair", ok:true, why:"Yes. A tool can agree perfectly with unfair decisions."},
-        {t:"A score of 100%, because anything less is unfair", why:"Full agreement with unfair decisions would be worse."},
-        {t:"More applications, because 200 are too few to compare anything", why:"More cases would still be compared with the same past decisions."},
-        {t:"The opinion of the managers who made the past decisions", why:"They are likely to agree with themselves."}
+        {t:"A check on whether the past decisions were fair", ok:true, why:"If the past managers were unfair, a tool that agrees with them is unfair too."},
+        {t:"A score of 100%, because anything less is unfair", why:"If the past decisions were unfair, agreeing with all of them would be even worse."},
+        {t:"More applications, because 200 are too few to compare anything", why:"You could add more applications, but you’d still compare them with the same past decisions."},
+        {t:"The opinion of the managers who made the past decisions", why:"The managers would probably agree with their own decisions."}
       ]
     },
     {
@@ -2004,10 +2004,10 @@ ICA.addUnit({
       level:3,
       q:"A museum’s guide texts are all in one AI app. The price will double. The staff no longer remember how to write the texts, and the app has no export button. Which two problems from this unit does this show?",
       options:[
-        {t:"A rubber stamp and a red line", why:"No review or test is described here."},
-        {t:"An unfair test and a missing pass bar", why:"These may be true as well, but the story doesn’t say so."},
-        {t:"Contestability and automation bias", why:"Nobody is questioning a decision or trusting a suggestion too much here."},
-        {t:"Vendor lock-in and deskilling", ok:true, why:"Yes. The files can’t leave easily, and the skill has faded."}
+        {t:"A rubber stamp and a red line", why:"The story doesn’t mention a review or a test."},
+        {t:"An unfair test and a missing pass bar", why:"Both of these may be true as well, but the story doesn’t mention them."},
+        {t:"Contestability and automation bias", why:"In this story, nobody questions a decision or trusts a suggestion too much."},
+        {t:"Vendor lock-in and deskilling", ok:true, why:"Without an export button, the museum can’t easily take its texts out of the app. The staff have also lost the skill of writing them."}
       ]
     },
     {
@@ -2016,14 +2016,14 @@ ICA.addUnit({
       level:3,
       q:"A tool passes a fair test for writing event posters. Then the office starts using it to answer complaints from residents. What is the most important problem?",
       options:[
-        {t:"The poster test should have included many more posters", why:"A longer poster test would still say nothing about complaints."},
+        {t:"The poster test should have included many more posters", why:"Even a longer test with posters wouldn’t tell you how the tool answers complaints."},
         {
           t:"The test covered a different task, with different risks",
           ok:true,
-          why:"Yes. A complaint involves a real person and needs its own test and more care."
+          why:"A complaint involves a real person, so it needs its own test and more care."
         },
-        {t:"Residents prefer posters to written answers", why:"Nothing supports this, and a complaint needs an answer."},
-        {t:"The tool will now forget how to write posters", why:"Using it for a second task doesn’t cause this."}
+        {t:"Residents prefer posters to written answers", why:"You can’t tell this from the story, and a resident who complains needs an answer."},
+        {t:"The tool will now forget how to write posters", why:"A tool doesn’t lose one task because you use it for another."}
       ]
     }
   ],
@@ -2310,13 +2310,13 @@ ICA.addUnit({
       level:1,
       q:"What is a pass bar in a small test of an AI tool?",
       options:[
-        {t:"A written rule for “good enough,” set before you see any answers", ok:true, why:"Yes. Setting it early stops you from lowering it later."},
+        {t:"A written rule for “good enough,” set before you see any answers", ok:true, why:"If you set the bar early, you can’t lower it later to fit the answers."},
         {
           t:"The highest score that the tool reached at any point during the whole test",
-          why:"That is a result. A pass bar is decided before there are results."
+          why:"The highest score is a result. You set a pass bar before you have any results."
         },
-        {t:"The number of people who must like the tool", why:"Being popular isn’t the same as doing the task well."},
-        {t:"A limit on how many questions a free account can ask", why:"That is a usage limit, which has nothing to do with quality."}
+        {t:"The number of people who must like the tool", why:"People can like a tool that doesn’t do the task well."},
+        {t:"A limit on how many questions a free account can ask", why:"A limit like this is about how much you can use the tool. It says nothing about quality."}
       ]
     },
     {
@@ -2325,12 +2325,12 @@ ICA.addUnit({
       level:1,
       q:"Why should a coin decide which jobs are done with AI?",
       options:[
-        {t:"So the test finishes sooner", why:"A coin doesn’t save time. It makes the comparison fair."},
-        {t:"So that the scorer can tell the two groups apart later", why:"The scorer should not be able to tell them apart."},
-        {t:"So the easy jobs don’t all go to one side", ok:true, why:"Yes. Chance has no favorite."},
+        {t:"So the test finishes sooner", why:"You don’t save any time with a coin. You use it to make the comparison fair."},
+        {t:"So that the scorer can tell the two groups apart later", why:"The scorer shouldn’t be able to tell the two groups apart."},
+        {t:"So the easy jobs don’t all go to one side", ok:true, why:"A coin decides by chance, so neither side gets all the easy jobs."},
         {
           t:"So the tool gets a mix of topics that it hasn’t seen before",
-          why:"The coin shares jobs between two ways of working. It says nothing about what the tool has seen."
+          why:"The coin shares the jobs between two ways of working. It has nothing to do with what the tool has seen before."
         }
       ]
     },
@@ -2340,10 +2340,10 @@ ICA.addUnit({
       level:2,
       q:"You time five reports with AI. You stop the clock when each draft appears, and then spend ten minutes correcting each one. What is wrong with your numbers?",
       options:[
-        {t:"They need more decimal places", why:"More precise numbers would still leave out the correcting."},
-        {t:"They should count only the time the tool spent producing the text", why:"That would hide even more of your work."},
-        {t:"They leave out part of the work", ok:true, why:"Yes. The ten minutes of correcting belong in the total."},
-        {t:"Nothing, because every report needs some correcting", why:"Then it should be counted for both ways, so that the totals can be compared."}
+        {t:"They need more decimal places", why:"You could time the drafts to the second, and the correcting would still be missing."},
+        {t:"They should count only the time the tool spent producing the text", why:"If you counted only the tool’s time, you’d hide even more of your own work."},
+        {t:"They leave out part of the work", ok:true, why:"You spent ten minutes correcting each report, and that time belongs in the total."},
+        {t:"Nothing, because every report needs some correcting", why:"If every report needs correcting, count that time for both ways. Then you can compare the totals."}
       ]
     },
     {
@@ -2352,10 +2352,10 @@ ICA.addUnit({
       level:2,
       q:"A shop owner’s test gives a tool an average of 5.6 out of 6, but one answer gave a customer the wrong delivery address. A wrong address was a red line. What should the owner report?",
       options:[
-        {t:"The average and the red-line error, separately", ok:true, why:"Yes. An average can hide one serious mistake, so both belong in the report."},
-        {t:"Only the average, because one error in many is normal", why:"The owner decided in advance that this error matters more than an average."},
-        {t:"Only the average, with a note that the tool will improve with time", why:"This hides the error, and nothing shows that the tool will improve."},
-        {t:"A new pass bar that allows one wrong address", why:"Changing the bar after seeing the results makes the test useless."}
+        {t:"The average and the red-line error, separately", ok:true, why:"The good average can hide one serious mistake, so the report should include both."},
+        {t:"Only the average, because one error in many is normal", why:"The owner decided before the test that a wrong address matters more than the average."},
+        {t:"Only the average, with a note that the tool will improve with time", why:"This report hides the error, and the owner has no reason to believe that the tool will improve."},
+        {t:"A new pass bar that allows one wrong address", why:"If you change the bar after you’ve seen the results, the test is useless."}
       ]
     },
     {
@@ -2364,13 +2364,13 @@ ICA.addUnit({
       level:3,
       q:"A team compares AI drafts with drafts by a new employee on the employee’s first day. The AI drafts score higher. The manager concludes that AI writes better than the team. What is the main problem?",
       options:[
-        {t:"The drafts were scored, and writing can’t be scored fairly", why:"Writing can be scored with clear points. The problem is what was compared."},
+        {t:"The drafts were scored, and writing can’t be scored fairly", why:"You can score writing if you decide on clear points. The problem is what the manager compared."},
         {
           t:"The manager should have asked the AI tool for its own opinion of the drafts",
-          why:"A tool’s opinion of its own work is not independent evidence."
+          why:"A tool can’t give you independent evidence about its own work."
         },
-        {t:"The new employee should have used AI as well", why:"Then nobody would have worked without it, and there would be nothing to compare."},
-        {t:"The comparison isn’t with how the team normally works", ok:true, why:"Yes. A first-day draft doesn’t represent the team’s usual quality."}
+        {t:"The new employee should have used AI as well", why:"If everyone used AI, you’d have no drafts without it to compare."},
+        {t:"The comparison isn’t with how the team normally works", ok:true, why:"Someone’s first-day draft doesn’t show how well the team usually writes."}
       ]
     },
     {
@@ -2380,9 +2380,9 @@ ICA.addUnit({
       q:"You tested a tool in January, and it passed. In June, the company announces a major new version. You still have your ten test jobs. What is the most sensible plan?",
       options:[
         {t:"Trust the new version, because an update improves every task", why:"An update can improve some tasks and make others worse."},
-        {t:"Run the ten jobs again with the same pass bar", ok:true, why:"Yes. The same jobs and the same bar show whether anything changed for your task."},
-        {t:"Stop using the tool until other people have reviewed it", why:"Reviews may help, but they won’t test your task, and you can check it yourself."},
-        {t:"Write ten harder jobs, so the new version has a challenge", why:"Then you couldn’t compare June with January."}
+        {t:"Run the ten jobs again with the same pass bar", ok:true, why:"If you use the same jobs and the same bar, you’ll see whether anything has changed for your task."},
+        {t:"Stop using the tool until other people have reviewed it", why:"Reviews may help, but the reviewers don’t test your task. You can do that yourself."},
+        {t:"Write ten harder jobs, so the new version has a challenge", why:"With different jobs, you couldn’t compare June with January."}
       ]
     },
     {
@@ -2391,10 +2391,10 @@ ICA.addUnit({
       level:1,
       q:"What does “total cost of ownership” mean?",
       options:[
-        {t:"Everything you spend on a tool while you use it, in money, time and effort", ok:true, why:"Yes. The price is only one part."},
-        {t:"The price of buying a tool for every person in the organization at the same time", why:"That is still only the price."},
-        {t:"The amount a company charges when you close your account", why:"That is one possible cost of leaving."},
-        {t:"The money you get back when you sell a tool to someone else", why:"That is a resale value."}
+        {t:"Everything you spend on a tool while you use it, in money, time and effort", ok:true, why:"The price is only one part of what a tool costs you."},
+        {t:"The price of buying a tool for every person in the organization at the same time", why:"Even if you buy the tool for everyone, you’ve counted only the price."},
+        {t:"The amount a company charges when you close your account", why:"A closing fee is only one of the costs you might have when you leave."},
+        {t:"The money you get back when you sell a tool to someone else", why:"The money you get back is called the resale value."}
       ]
     },
     {
@@ -2403,10 +2403,10 @@ ICA.addUnit({
       level:1,
       q:"Which is the clearest example of vendor lock-in?",
       options:[
-        {t:"A shop forgets its password and has to reset it", why:"That is a small problem with an account."},
+        {t:"A shop forgets its password and has to reset it", why:"The shop has a small problem with its account, and a reset will solve it."},
         {t:"A shop chooses a tool after comparing three", why:"The shop chose freely, and it can choose again."},
-        {t:"A shop can’t move its customer records to another app", ok:true, why:"Yes. Leaving has become so costly that the shop stays."},
-        {t:"A shop pays a little more for a tool that its staff enjoy using", why:"Paying for quality is a choice. Nothing stops the shop from leaving."}
+        {t:"A shop can’t move its customer records to another app", ok:true, why:"The shop would lose its customer records if it left, so it has to stay."},
+        {t:"A shop pays a little more for a tool that its staff enjoy using", why:"The shop chooses to pay for quality, and it could leave whenever it likes."}
       ]
     },
     {
@@ -2415,10 +2415,10 @@ ICA.addUnit({
       level:2,
       q:"A tool saves you 90 minutes a week in writing. You spend 50 minutes checking and 15 minutes fixing. What is your real saving?",
       options:[
-        {t:"40 minutes", why:"That leaves out the 15 minutes of fixing."},
-        {t:"75 minutes", why:"That leaves out the 50 minutes of checking."},
-        {t:"25 minutes", ok:true, why:"Yes. 90 − 50 − 15 = 25."},
-        {t:"155 minutes", why:"That adds the lost time to the saving. It should be subtracted."}
+        {t:"40 minutes", why:"You left out the 15 minutes of fixing."},
+        {t:"75 minutes", why:"You left out the 50 minutes of checking."},
+        {t:"25 minutes", ok:true, why:"Subtract the checking and the fixing from the time you save: 90 − 50 − 15 = 25."},
+        {t:"155 minutes", why:"You added the checking and fixing to the saving. They cost you time, so subtract them."}
       ]
     },
     {
@@ -2427,13 +2427,13 @@ ICA.addUnit({
       level:2,
       q:"Which action best protects a small charity from becoming too dependent on one AI app?",
       options:[
-        {t:"Keep copies of files and instructions outside the app", ok:true, why:"Yes. Then it can move to another tool, or work without one."},
+        {t:"Keep copies of files and instructions outside the app", ok:true, why:"With its own copies, the charity can move to another tool or work without one."},
         {
           t:"Ask the app’s company to promise never to raise its price",
-          why:"Few companies would promise that, and the files would still be only in the app."
+          why:"Few companies would promise that, and the charity’s files would still be only in the app."
         },
-        {t:"Buy the most expensive plan, because it includes more help", why:"More features can make leaving harder."},
-        {t:"Give every volunteer a separate account, so there is always a spare", why:"More accounts in the same app don’t make it easier to leave."}
+        {t:"Buy the most expensive plan, because it includes more help", why:"If the charity uses more features, it may find it even harder to leave."},
+        {t:"Give every volunteer a separate account, so there is always a spare", why:"All of these accounts are in the same app, so it doesn’t get any easier to leave."}
       ]
     },
     {
@@ -2442,13 +2442,13 @@ ICA.addUnit({
       level:3,
       q:"Suppose a report says: “Staff said the assistant saved them 30 minutes a day, so the office gained 30 minutes of output per person.” What is the best criticism?",
       options:[
-        {t:"Thirty minutes is too short to make any real difference in an office", why:"It could matter a lot. The problem is the missing evidence."},
-        {t:"Reports about time should never use numbers", why:"Numbers are useful when we know how they were collected."},
-        {t:"The staff were probably not telling the truth", why:"They may be sincere and still wrong, as the developers in Lesson 1 were."},
+        {t:"Thirty minutes is too short to make any real difference in an office", why:"Thirty minutes a day could matter a lot. The problem is that the evidence is missing."},
+        {t:"Reports about time should never use numbers", why:"Numbers are useful when we know how somebody collected them."},
+        {t:"The staff were probably not telling the truth", why:"The staff may be sincere and still be wrong, like the developers in Lesson 1."},
         {
           t:"The time is self-reported, and nobody showed what the saved time produced",
           ok:true,
-          why:"Yes. A feeling of saved time isn’t a measure of finished work."
+          why:"The staff feel that they save time, but nobody has measured how much more work gets finished."
         }
       ]
     },
@@ -2458,10 +2458,10 @@ ICA.addUnit({
       level:3,
       q:"You want to cut the energy your team uses for AI. The team asks 60 short text questions a week and makes 40 test videos for a small web page. What should you look at first?",
       options:[
-        {t:"The text questions, because there are more of them", why:"The number is higher, but each one uses far less energy."},
-        {t:"The videos", ok:true, why:"Yes. Video can use hundreds or thousands of times more energy than a short text answer."},
-        {t:"The length of the emails that the team writes by hand", why:"Typing an email uses very little energy next to 40 AI videos."},
-        {t:"Nothing, because one person’s team can’t change global figures", why:"Your team can still avoid waste, and the biggest use is easy to find."}
+        {t:"The text questions, because there are more of them", why:"There are more questions than videos, but each question uses far less energy."},
+        {t:"The videos", ok:true, why:"A video can use hundreds or thousands of times more energy than a short text answer."},
+        {t:"The length of the emails that the team writes by hand", why:"Typing an email uses very little energy compared with 40 AI videos."},
+        {t:"Nothing, because one person’s team can’t change global figures", why:"Your team can still avoid waste, and it’s easy to find out what uses the most energy."}
       ]
     },
     {
@@ -2470,10 +2470,10 @@ ICA.addUnit({
       level:1,
       q:"In the study by Yeomans, Minson and colleagues, what is conversational receptiveness?",
       options:[
-        {t:"Language that shows you are willing to engage with an opposing view", ok:true, why:"Yes. You can use it and still disagree."},
-        {t:"The habit of agreeing with everyone, so that no argument can begin", why:"Receptive people still disagree. They show that they listened first."},
-        {t:"Speaking as little as possible in a meeting", why:"Silence doesn’t show that you understood."},
-        {t:"The ability to change another person’s opinion quickly", why:"It may help with persuasion, but it describes how you talk, not whether you win."}
+        {t:"Language that shows you are willing to engage with an opposing view", ok:true, why:"You can talk in a receptive way and still disagree."},
+        {t:"The habit of agreeing with everyone, so that no argument can begin", why:"Receptive people do disagree with others, but they show that they listened first."},
+        {t:"Speaking as little as possible in a meeting", why:"If you stay silent, the other person can’t tell whether you understood them."},
+        {t:"The ability to change another person’s opinion quickly", why:"Receptiveness may help you to persuade people, but the word describes how you talk, not whether you win."}
       ]
     },
     {
@@ -2483,9 +2483,9 @@ ICA.addUnit({
       q:"What does the first step, “AI drafts, a person sends,” protect against?",
       options:[
         {t:"The cost of paying for an AI tool that nobody uses", why:"The step says nothing about price."},
-        {t:"Customers who write too many messages", why:"The number of messages stays the same."},
-        {t:"Mistakes that reach a customer before anyone sees them", ok:true, why:"Yes. A person reads each message first."},
-        {t:"Staff who prefer to write their own replies", why:"They can still write their own. The step is about reading before sending."}
+        {t:"Customers who write too many messages", why:"Customers will write as many messages as before."},
+        {t:"Mistakes that reach a customer before anyone sees them", ok:true, why:"A person reads each message first and can stop a mistake before it reaches the customer."},
+        {t:"Staff who prefer to write their own replies", why:"Staff can still write their own replies. The step only makes sure that a person reads every AI draft before it’s sent."}
       ]
     },
     {
@@ -2494,14 +2494,14 @@ ICA.addUnit({
       level:2,
       q:"A coworker says, “AI notes are useless. They got my name wrong twice.” Which reply uses the lesson’s advice best?",
       options:[
-        {t:"“Nobody else has complained about the notes, so it can’t be that bad.”", why:"This dismisses a real error."},
-        {t:"“You should try speaking more clearly in meetings, so that the tool can hear your name.”", why:"This blames the coworker for the tool’s mistake."},
+        {t:"“Nobody else has complained about the notes, so it can’t be that bad.”", why:"The tool really did get the name wrong, and this reply brushes that aside."},
+        {t:"“You should try speaking more clearly in meetings, so that the tool can hear your name.”", why:"The tool made the mistake, but this reply blames the coworker."},
         {
           t:"“Twice is annoying. Would it help if you checked the names before we share the notes?”",
           ok:true,
-          why:"Yes. It accepts the complaint and offers one small step."
+          why:"You accept that the mistake is annoying, and you offer one small step to prevent it."
         },
-        {t:"“Fine, then we’ll stop taking notes completely.”", why:"This jumps to an extreme and solves nothing."}
+        {t:"“Fine, then we’ll stop taking notes completely.”", why:"The reply jumps to an extreme, and the team would have no notes at all."}
       ]
     },
     {
@@ -2513,14 +2513,14 @@ ICA.addUnit({
         {
           t:"Draft replies about parking for two weeks, count the corrections, and stop after any wrong price",
           ok:true,
-          why:"Yes. It has a task, an end date, a count and a reason to stop."
+          why:"This plan has a clear task, an end date, something to count and a reason to stop."
         },
         {
           t:"Use AI for as many things as possible for a while and see how everybody feels about it",
-          why:"There is no clear task, no end date and nothing to count."
+          why:"This plan has no clear task and no end date, and there’s nothing to count."
         },
-        {t:"Let the most enthusiastic person try it privately and report whether it’s good", why:"One enthusiast’s impression isn’t a fair test."},
-        {t:"Buy it for a year, then review it", why:"A year is a long commitment before any evidence."}
+        {t:"Let the most enthusiastic person try it privately and report whether it’s good", why:"You’d hear only one enthusiast’s impression, and that isn’t a fair test."},
+        {t:"Buy it for a year, then review it", why:"You’d commit to a whole year before you have any evidence."}
       ]
     },
     {
@@ -2529,10 +2529,10 @@ ICA.addUnit({
       level:3,
       q:"A manager announces a “trial” of an AI phone system and, on the same day, cancels the contracts of the people who answer the phones. What is the strongest objection?",
       options:[
-        {t:"Trials should always last at least one year", why:"No fixed length fits every trial."},
-        {t:"Phone systems can’t use AI at all", why:"Some do. The problem is the order of the decisions."},
-        {t:"The staff should have been asked to praise the new system first", why:"They should be heard, but praise isn’t the goal."},
-        {t:"If the trial fails, there is no way back", ok:true, why:"Yes. A real trial keeps the old way available until the results are known."}
+        {t:"Trials should always last at least one year", why:"Different trials need different lengths, so no fixed length fits them all."},
+        {t:"Phone systems can’t use AI at all", why:"Some phone systems do use AI. The problem here is the order of the manager’s decisions."},
+        {t:"The staff should have been asked to praise the new system first", why:"The manager should listen to the staff, but nobody needs them to praise the system."},
+        {t:"If the trial fails, there is no way back", ok:true, why:"In a real trial, you keep the old way available until you know the results."}
       ]
     },
     {
@@ -2541,10 +2541,10 @@ ICA.addUnit({
       level:3,
       q:"A coworker who doubts AI asks: “What result would make you give up this plan?” The manager, who loves AI, can’t answer. What does this show?",
       options:[
-        {t:"The question is unfair, because plans should be positive", why:"It is one of the most useful questions about any plan."},
-        {t:"The manager hasn’t really planned a test", ok:true, why:"Yes. A test needs a result that could count against the idea."},
-        {t:"The tool can’t fail, so the question has no answer", why:"Any tool can fail at some task."},
-        {t:"They should ask the AI tool to settle the disagreement", why:"A tool can’t decide what risk the team should accept."}
+        {t:"The question is unfair, because plans should be positive", why:"You can ask this about any plan, and it’s one of the most useful questions there is."},
+        {t:"The manager hasn’t really planned a test", ok:true, why:"In a real test, you know beforehand which result would count against your idea."},
+        {t:"The tool can’t fail, so the question has no answer", why:"Any tool can fail at some task, so the question does have an answer."},
+        {t:"They should ask the AI tool to settle the disagreement", why:"The team has to decide what risk it accepts. A tool can’t do that."}
       ]
     },
     {
@@ -2556,11 +2556,11 @@ ICA.addUnit({
         {
           t:"A person affected by a decision can question it and get a real answer",
           ok:true,
-          why:"Yes. It needs information, a review and the chance of a correction."
+          why:"For this, people need information, a review and the chance of a correction."
         },
-        {t:"Two companies compete to sell the same tool", why:"That is competition between businesses."},
-        {t:"A tool’s answers are different each time you ask it the same question", why:"That describes variation in the output."},
-        {t:"Staff may argue about which AI tool to buy", why:"They may, but the word is about people affected by a decision."}
+        {t:"Two companies compete to sell the same tool", why:"When companies fight for the same customers, that’s competition."},
+        {t:"A tool’s answers are different each time you ask it the same question", why:"Answers that change each time show variation in the tool’s output."},
+        {t:"Staff may argue about which AI tool to buy", why:"Staff may argue about tools, but the word is about people who are affected by a decision."}
       ]
     },
     {
@@ -2569,10 +2569,10 @@ ICA.addUnit({
       level:1,
       q:"Which is a sign of a rubber stamp?",
       options:[
-        {t:"The reviewer sometimes asks for more documents", why:"That suggests a careful look."},
-        {t:"The reviewer writes down the reasons for each change", why:"A record like this belongs to a real review."},
-        {t:"The reviewer has never disagreed with the tool", ok:true, why:"Yes. Over many cases, a real review almost always changes something."},
-        {t:"The reviewer telephones people when a form is unclear", why:"Hearing from the person is part of a real review."}
+        {t:"The reviewer sometimes asks for more documents", why:"A reviewer who asks for more documents is probably looking at the case carefully."},
+        {t:"The reviewer writes down the reasons for each change", why:"In a real review, people do keep a record like this."},
+        {t:"The reviewer has never disagreed with the tool", ok:true, why:"In a real review of many cases, somebody almost always changes something."},
+        {t:"The reviewer telephones people when a form is unclear", why:"A careful reviewer wants to hear from the person, so a call like this belongs to a real review."}
       ]
     },
     {
@@ -2583,15 +2583,15 @@ ICA.addUnit({
       options:[
         {
           t:"“Our advanced system has carefully compared all the children and selected the best candidates for this season.”",
-          why:"It mentions a system but gives no reason, and it judges the children."
+          why:"The message mentions a system but gives no reason. It also sounds like a judgment of the children."
         },
-        {t:"“We’re sorry. We can’t discuss individual decisions.”", why:"This refuses to explain."},
+        {t:"“We’re sorry. We can’t discuss individual decisions.”", why:"The club refuses to explain anything to the parents."},
         {
           t:"“Software helped us sort the forms. Your form had no birth date, so we couldn’t check the age rule.”",
           ok:true,
-          why:"Yes. It says that software was used and gives the main reason."
+          why:"The message says that software was used, and it gives the parents the main reason."
         },
-        {t:"“You were not selected. Good luck!”", why:"It is short and friendly, but it says nothing about how or why."}
+        {t:"“You were not selected. Good luck!”", why:"The message is short and friendly, but parents don’t learn how or why the club decided."}
       ]
     },
     {
@@ -2603,11 +2603,11 @@ ICA.addUnit({
         {
           t:"“I can’t review these fairly at this speed. I need more time or fewer cases.”",
           ok:true,
-          why:"Yes. That is 12 seconds per case, which is too short to be a real review."
+          why:"You’d have only 12 seconds per case, and that’s too short for a real review."
         },
-        {t:"“I’ll approve them all, because the tool has seen more cases than I have.”", why:"The tool’s suggestions are what you were asked to check."},
-        {t:"“I’ll check the first ten and approve the others if those look right.”", why:"The other 290 people would get no review."},
-        {t:"“I’ll refuse to use the tool for anything from now on.”", why:"The tool may be useful elsewhere. The problem is the time for review."}
+        {t:"“I’ll approve them all, because the tool has seen more cases than I have.”", why:"Your job is to check the tool’s suggestions, so you can’t just trust them."},
+        {t:"“I’ll check the first ten and approve the others if those look right.”", why:"The other 290 people would get no review at all."},
+        {t:"“I’ll refuse to use the tool for anything from now on.”", why:"The tool may be useful for other work. The problem here is that you have too little time to review."}
       ]
     },
     {
@@ -2616,16 +2616,16 @@ ICA.addUnit({
       level:3,
       q:"A company removes names and gender from resumes before a tool scores them. Women still receive lower scores. What is the most likely explanation?",
       options:[
-        {t:"The tool must have found the names somewhere else", why:"No secret source is needed. The remaining details are enough."},
-        {t:"The scores must be fair now, because the names are gone", why:"Removing names doesn’t remove every pattern from past decisions."},
+        {t:"The tool must have found the names somewhere else", why:"The tool doesn’t need the names. It can learn enough from the details that are still there."},
+        {t:"The scores must be fair now, because the names are gone", why:"The tool can still follow other patterns from past decisions, even without the names."},
         {
           t:"The women in this group must have been less qualified",
-          why:"The result needs checking. A score from an unproven tool isn’t evidence of ability."
+          why:"Nobody has shown that this tool works well, so its scores aren’t evidence of ability. The company needs to check the result."
         },
         {
           t:"Other details, such as clubs or career breaks, point to the same information",
           ok:true,
-          why:"Yes. A pattern can return through details that are linked to gender."
+          why:"Some details are linked to gender, so the old pattern can come back through them."
         }
       ]
     },
@@ -2635,10 +2635,10 @@ ICA.addUnit({
       level:3,
       q:"A school’s software marks an essay as “92% AI.” The student denies using AI. What is the fairest next step?",
       options:[
-        {t:"Fail the essay, because 92% is close to complete certainty", why:"The number is an estimate by a program that makes mistakes."},
-        {t:"Talk with the student, and look at drafts and notes", ok:true, why:"Yes. The score isn’t proof, and the student must be heard."},
-        {t:"Run the essay through the same software again", why:"The same program can repeat the same error."},
-        {t:"Ask a chatbot whether it wrote the essay", why:"Its answer would not be reliable evidence."}
+        {t:"Fail the essay, because 92% is close to complete certainty", why:"The 92% is only an estimate, and the program that made it makes mistakes."},
+        {t:"Talk with the student, and look at drafts and notes", ok:true, why:"The score doesn’t prove anything, and the student must have a chance to explain."},
+        {t:"Run the essay through the same software again", why:"The same program can make the same mistake again."},
+        {t:"Ask a chatbot whether it wrote the essay", why:"You couldn’t rely on the chatbot’s answer as evidence."}
       ]
     },
     {
@@ -2647,10 +2647,10 @@ ICA.addUnit({
       level:1,
       q:"What does “deskilling” mean?",
       options:[
-        {t:"Losing a skill because a machine now does that work", ok:true, why:"Yes. The skill fades when you stop using it."},
-        {t:"Choosing not to learn a skill that you never needed", why:"That is a choice about learning. Nothing has been lost."},
-        {t:"Moving to a job that needs fewer qualifications", why:"That is a change of job."},
-        {t:"Teaching a machine to copy a human skill step by step", why:"That is about the machine. Deskilling happens to people."}
+        {t:"Losing a skill because a machine now does that work", ok:true, why:"A skill fades when you stop using it."},
+        {t:"Choosing not to learn a skill that you never needed", why:"You never had this skill, so you haven’t lost anything."},
+        {t:"Moving to a job that needs fewer qualifications", why:"You can change to a job like this and still keep all your skills."},
+        {t:"Teaching a machine to copy a human skill step by step", why:"Here the machine learns something. Deskilling happens to people."}
       ]
     },
     {
@@ -2659,9 +2659,9 @@ ICA.addUnit({
       level:1,
       q:"Which of these changes slowly, so that learning it well is a good use of your effort?",
       options:[
-        {t:"The names of this month’s newest tools", why:"Names change all the time."},
-        {t:"The position of the buttons in one app", why:"The next update may move them."},
-        {t:"Checking facts against a source", ok:true, why:"Yes. This habit works with every tool."},
+        {t:"The names of this month’s newest tools", why:"New tools come out all the time, so these names will soon be old."},
+        {t:"The position of the buttons in one app", why:"The next update may move the buttons."},
+        {t:"Checking facts against a source", ok:true, why:"You can use this habit with every tool, including future ones."},
         {t:"The limits of one company’s free plan", why:"Companies can change these at any time."}
       ]
     },
@@ -2671,14 +2671,14 @@ ICA.addUnit({
       level:2,
       q:"You are learning to write reports. Which request keeps the most practice for you?",
       options:[
-        {t:"“Write the report, and I’ll read it carefully to learn from it.”", why:"Reading a finished report is much less practice than writing one."},
-        {t:"“Rewrite my draft in a professional style, and explain each change to me.”", why:"The explanations may help, but the tool does the rewriting."},
+        {t:"“Write the report, and I’ll read it carefully to learn from it.”", why:"You practice much less when you read a finished report than when you write one."},
+        {t:"“Rewrite my draft in a professional style, and explain each change to me.”", why:"You may learn from the explanations, but the tool does the rewriting."},
         {
           t:"“Tell me which paragraph is hardest to follow, and don’t rewrite it.”",
           ok:true,
-          why:"Yes. You get useful information and still do the writing."
+          why:"You find out where the problem is, and you still do the writing yourself."
         },
-        {t:"“Give me three finished versions, so that I can choose the best one.”", why:"Choosing is useful, but you don’t practice writing."}
+        {t:"“Give me three finished versions, so that I can choose the best one.”", why:"It’s useful to compare versions, but you don’t practice writing."}
       ]
     },
     {
@@ -2687,10 +2687,10 @@ ICA.addUnit({
       level:2,
       q:"You manage a warehouse. An app now counts the stock. Which habit helps you most to notice when the app is wrong?",
       options:[
-        {t:"Counting one shelf a week yourself", ok:true, why:"Yes. You keep the skill and test the app at the same time."},
-        {t:"Reading the app’s own accuracy report every morning", why:"The app can’t report errors that it hasn’t noticed."},
-        {t:"Asking the app twice and comparing the two answers", why:"The same error can appear in both."},
-        {t:"Waiting for customers to report missing items", why:"By then, the mistake has already caused trouble."}
+        {t:"Counting one shelf a week yourself", ok:true, why:"When you count a shelf, you keep your skill and test the app at the same time."},
+        {t:"Reading the app’s own accuracy report every morning", why:"If the app doesn’t notice an error, it can’t tell you about it in a report."},
+        {t:"Asking the app twice and comparing the two answers", why:"The app can give you the same wrong number twice."},
+        {t:"Waiting for customers to report missing items", why:"When customers report a missing item, the mistake has already caused trouble."}
       ]
     },
     {
@@ -2699,13 +2699,13 @@ ICA.addUnit({
       level:3,
       q:"Suppose a newspaper writes: “AI makes doctors worse, study proves.” It means the Polish study. What is the best correction?",
       options:[
-        {t:"“The study was wrong, because AI always improves medical examinations.”", why:"The study’s result stands, and “always” has no support."},
+        {t:"“The study was wrong, because AI always improves medical examinations.”", why:"The study did find a drop, and nobody can support the word “always” here."},
         {
           t:"“The study is useless, because it looked at only 1,443 patients.”",
-          why:"That is a fair number. The main limit is the way the groups were compared."
+          why:"1,443 patients is a fair number. The main limit is the way the groups were compared."
         },
-        {t:"“AI makes doctors worse, but only doctors in Poland.”", why:"This still claims a proven cause, and it adds a claim about one country."},
-        {t:"“One study found a drop after AI arrived, but it can’t show that AI caused it.”", ok:true, why:"Yes. It keeps the finding and adds the limit."}
+        {t:"“AI makes doctors worse, but only doctors in Poland.”", why:"This sentence still says that AI was the cause, and it adds a claim about one country."},
+        {t:"“One study found a drop after AI arrived, but it can’t show that AI caused it.”", ok:true, why:"This sentence keeps the result and says what the study can’t show."}
       ]
     },
     {
@@ -2714,12 +2714,12 @@ ICA.addUnit({
       level:3,
       q:"You have used an AI translator for your emails in French for a year. Your French has become weaker, and now you can’t tell whether a translation is right. What is the most serious risk?",
       options:[
-        {t:"You will spend more time on each email than you did before", why:"You may even be faster. The risk is what you can’t see."},
-        {t:"You can no longer check the tool’s work", ok:true, why:"Yes. When the skill fades, the ability to check goes with it."},
-        {t:"Your readers will be sorry that you don’t write by hand", why:"The issue is mistakes that nobody notices."},
+        {t:"You will spend more time on each email than you did before", why:"You may even be faster than before. The risk is in what you can’t see."},
+        {t:"You can no longer check the tool’s work", ok:true, why:"When your French fades, you also lose the ability to check the translation."},
+        {t:"Your readers will be sorry that you don’t write by hand", why:"The way you write isn’t what matters here. The issue is mistakes that nobody notices."},
         {
           t:"The translator will get worse, because you no longer correct it",
-          why:"The tool’s quality doesn’t depend on your corrections. Your own checking does."
+          why:"Your corrections don’t affect the tool’s quality. They do affect how well you can check its work."
         }
       ]
     }

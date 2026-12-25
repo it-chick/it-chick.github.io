@@ -185,7 +185,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ],
       try:[
         {id:"t1u9-l1-x9", after:1, type:"number", q:"How many cells are in the range `A3:C7`?", answer:15, tol:0, unit:"cells",
-          why:"Columns A, B and C are 3 columns. Rows 3, 4, 5, 6 and 7 are 5 rows. A range is a rectangle, so multiply: 3 × 5 = **15** cells.",
+          why:"The range covers 3 columns (A, B and C) and 5 rows (3, 4, 5, 6 and 7). A range is a rectangle, so you multiply: 3 × 5 = **15** cells.",
           wrongs:[
             {v:8, tol:0, why:"You added the columns and the rows (3 + 5). A range is a rectangle, so multiply them: 3 × 5 = 15."},
             {v:12, tol:0, why:"You counted 4 rows (7 − 3). Count the first and the last row, too: 3, 4, 5, 6 and 7 are 5 rows, so 3 × 5 = 15."},
@@ -196,15 +196,15 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l1-x10", after:1, type:"mcq",
           q:"Hana wants to point at the costs in column B, from row 2 down to row 6. How does she write that range?",
           options:[
-            {t:"`B2:B6`", ok:true, why:"Right. First cell, colon, last cell. It includes B2, B3, B4, B5 and B6."},
-            {t:"`B2-B6`", why:"A minus sign means subtract. A spreadsheet would read this as B2 minus B6. A range needs a colon."},
-            {t:"`2B:6B`", why:"An address always starts with the column letter, then the row number: B2, not 2B."},
-            {t:"`B2,B6`", why:"A comma lists separate cells, so this means only B2 and B6, not the cells between them. A range uses a colon."}
+            {t:"`B2:B6`", ok:true, why:"Hana writes the first cell, a colon and the last cell. The range includes B2, B3, B4, B5 and B6."},
+            {t:"`B2-B6`", why:"A minus sign means subtract, so a spreadsheet would read this as B2 minus B6. A range needs a colon."},
+            {t:"`2B:6B`", why:"An address always starts with the column letter, and the row number comes after it. The cell is called B2, not 2B."},
+            {t:"`B2,B6`", why:"A comma lists separate cells, so this means only B2 and B6 and leaves out the cells between them. A range uses a colon."}
           ]
         },
         {id:"t1u9-l1-x11", after:3, type:"match", q:"Match each word with what it means.",
           pairs:[
-            ["Workbook", "The whole spreadsheet file", "A workbook is the file. Google Sheets calls it a spreadsheet."],
+            ["Workbook", "The whole spreadsheet file", "A workbook is the whole file. Google Sheets calls it a spreadsheet."],
             ["Worksheet", "One page of the file, shown as a tab", "A workbook can hold several worksheets (sheets), each with its own tab."],
             ["Cell", "One box where a column meets a row", "Each cell holds one value or one formula."],
             ["Range", "A rectangular block of cells, such as A2:C4", "You write a range with the first cell, a colon and the last cell."],
@@ -219,11 +219,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Cell B5 shows 60. When Kenji taps it, the formula bar shows `=B2+B3+B4`. What does B5 hold?",
           options:[
             {t:"A calculation that adds B2, B3 and B4; 60 is its answer", ok:true,
-              why:"Right. The formula bar shows the calculation. The cell shows its result."
+              why:"The formula bar shows the calculation that B5 holds, and the cell shows its result."
             },
-            {t:"The number 60, which someone typed in", why:"Then the formula bar would show 60. It shows a calculation instead."},
-            {t:"The text “=B2+B3+B4”", why:"If it were text, the cell would show those characters, not 60."},
-            {t:"Three numbers stored in one cell", why:"A cell holds one thing. Here it holds one calculation that uses three other cells."}
+            {t:"The number 60, which someone typed in", why:"If someone had typed in 60, the formula bar would show 60 too. It shows a calculation instead."},
+            {t:"The text “=B2+B3+B4”", why:"If B5 held text, the cell would show those characters and not 60."},
+            {t:"Three numbers stored in one cell", why:"A cell holds only one thing. B5 holds one calculation, and that calculation uses three other cells."}
           ]
         }
       ],
@@ -401,7 +401,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:67,
           tol:0,
           unit:"",
-          why:"The formula adds whatever is in the three cells now: 12 + 30 + 25 = **67**. Nobody has to retype it.",
+          why:"The formula adds whatever is in the three cells now, so B5 shows 12 + 30 + 25 = **67**. Nobody has to retype the formula.",
           wrongs:[
             {v:60, tol:0, why:"60 was the old total. When a cell changes, the formula calculates again: 12 + 30 + 25 = 67."},
             {v:25, tol:0, why:"25 is only the new value of B4. B5 adds all three cells: 12 + 30 + 25 = 67."}
@@ -410,10 +410,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l2-x11", after:1, type:"mcq",
           q:"Fatima’s sheet has an exchange rate in E1 and amounts in column B. Which formula in C2 will still be right after she updates E1?",
           options:[
-            {t:"`=B2*E1`", ok:true, why:"Right. It points at the rate cell, so it uses whatever rate E1 holds."},
-            {t:"`=B2*0.92`", why:"The rate is typed into the formula (hard-coded). When E1 changes, this formula doesn’t notice."},
-            {t:'`=B2*"E1"`', why:"Quotes turn E1 into the letters E and 1, not the cell. The app can’t multiply by text, so this gives an error."},
-            {t:"`B2*E1`", why:"Without the = at the start, the app stores this as text and doesn’t calculate."}
+            {t:"`=B2*E1`", ok:true, why:"This formula points at the rate cell, so it always uses the rate that E1 holds at the moment."},
+            {t:"`=B2*0.92`", why:"Here the rate is typed into the formula (hard-coded). When Fatima changes E1, this formula won’t notice."},
+            {t:'`=B2*"E1"`', why:"The quotes turn E1 into the letters E and 1, so the formula no longer points at the cell. The app can’t multiply by text and gives an error."},
+            {t:"`B2*E1`", why:"There’s no = at the start, so the app stores this as text and doesn’t calculate."}
           ]
         },
         {id:"t1u9-l2-x1", after:2, type:"order",
@@ -422,7 +422,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {t:"Parentheses: 10 + 2 = 12", why:"A spreadsheet always starts with the parentheses."},
             {t:"Multiply: 12 × 3 = 36", why:"Multiplication and division come next, from left to right. So 12 × 3 comes before 8 ÷ 4."},
             {t:"Divide: 8 ÷ 4 = 2", why:"Division comes in the same step as multiplication. The 8 ÷ 4 is further to the right, so it comes second."},
-            {t:"Subtract: 36 − 2 = 34", why:"Addition and subtraction come last. The result is 34."}
+            {t:"Subtract: 36 − 2 = 34", why:"Addition and subtraction come last, so the final step is 36 − 2, and the result is 34."}
           ]
         },
         {id:"t1u9-l2-x2", after:2, type:"number",
@@ -430,7 +430,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:180,
           tol:0,
           unit:"",
-          why:"Division happens before addition, so only C2 is divided: 70 + 80 + 90 ÷ 3 = 70 + 80 + 30 = **180**. The formula she needs is `=(A2+B2+C2)/3`, which gives 80, or simply `=AVERAGE(A2:C2)`.",
+          why:"Division happens before addition, so only C2 is divided: 70 + 80 + 90 ÷ 3 = 70 + 80 + 30 = **180**. Fatima needs `=(A2+B2+C2)/3`, which gives 80. `=AVERAGE(A2:C2)` gives the same result and is easier to type.",
           wrongs:[
             {v:80, tol:0,
               why:"80 is the real average, and that’s what Fatima wanted. But without parentheses, the app divides only C2 by 3: 70 + 80 + 30 = 180."
@@ -448,7 +448,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"The parentheses come first: 1 − 0.25 = 0.75. Then 40 × 0.75 = **30**, and that’s the price after the discount.",
           wrongs:[
             {v:10, tol:0.001,
-              why:"10 is the discount amount, `=B2*B3`. The formula multiplies by (1 − 0.25), which gives the price after the discount: 30."
+              why:"You found the discount itself, `=B2*B3`, which is 10. The formula multiplies by (1 − 0.25), and that gives the price after the discount: 30."
             },
             {v:39.75, tol:0.001, why:"You subtracted 0.25 from 40. The formula multiplies 40 by (1 − 0.25) = 0.75, and that gives 30."},
             {v:50, tol:0.001, why:"You added 25% (40 × 1.25). There’s a minus sign in the formula: 40 × (1 − 0.25) = 30."}
@@ -611,7 +611,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:2,
           tol:0.001,
           unit:"",
-          why:"Filling down turns `=B2*(1+D2)` into `=B3*(1+D3)`. D3 is empty, which counts as 0, so C3 = 2.00 × (1 + 0) = **2.00**. No error appears, which is why this mistake is easy to miss. `=B2*(1+$D$2)` would give 2.30.",
+          why:"When Mei fills down, `=B2*(1+D2)` turns into `=B3*(1+D3)`. D3 is empty and counts as 0, so C3 = 2.00 × (1 + 0) = **2.00**. No error appears, so this mistake is easy to miss. `=B2*(1+$D$2)` would give 2.30.",
           wrongs:[
             {v:2.3, tol:0.001,
               why:"2.30 is what Mei wanted, and `$D$2` would give her that. Without the $, the copy uses D3. That cell is empty, so the price stays 2.00."
@@ -625,10 +625,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l2-x4", after:3, type:"match",
           q:"Each formula below is in C1 and is copied to D2 (one column right, one row down). Match each reference with what it becomes.",
           pairs:[
-            ["`A1`", "`B2`", "Fully relative: both the column and the row shift by one."],
-            ["`$A$1`", "`$A$1`", "Fully absolute: the $ locks both parts, so it doesn’t change."],
-            ["`$A1`", "`$A2`", "The column is locked, so only the row shifts."],
-            ["`A$1`", "`B$1`", "The row is locked, so only the column shifts."]
+            ["`A1`", "`B2`", "This reference has no dollar signs, so it’s fully relative. Both the column and the row shift by one."],
+            ["`$A$1`", "`$A$1`", "The dollar signs lock both the column and the row, so this reference is fully absolute and doesn’t change."],
+            ["`$A1`", "`$A2`", "The $ locks the column here, so only the row shifts."],
+            ["`A$1`", "`B$1`", "The $ locks the row here, so only the column shifts."]
           ]
         },
         {id:"t1u9-l2-x8", after:2, type:"explain",
@@ -648,34 +648,34 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           mono:true,
           parts:[
             "D2: ",
-            {t:"=B2+C2", flag:false, why:"This is correct. It adds Saturday and Sunday hours for row 2."},
+            {t:"=B2+C2", flag:false, why:"This formula is correct. It adds the Saturday and Sunday hours in row 2."},
             "\nD3: ",
-            {t:"=B3+C3", flag:false, why:"This is correct. The filled-down copy uses row 3."},
+            {t:"=B3+C3", flag:false, why:"This formula is correct. It’s the filled-down copy, and it uses row 3."},
             "\nD4: ",
             {t:"=B3+C4", flag:true,
-              why:"The rows are mixed up: it adds Saturday from row 3 to Sunday from row 4. This was probably a typed edit. Each row should use only its own row: =B4+C4."
+              why:"This formula mixes up two rows: it adds Saturday from row 3 to Sunday from row 4. Someone probably edited it by hand. Each row should use only its own cells, so this one should be =B4+C4."
             },
             "\nD7: ",
-            {t:"=SUM(D2:D6)", flag:false, why:"This is correct. It totals the five people in rows 2 to 6."},
+            {t:"=SUM(D2:D6)", flag:false, why:"This formula is correct. It adds up the hours of the five people in rows 2 to 6."},
             "\nE2: ",
-            {t:"=D2/$D$7", flag:false, why:"This is correct. The total is locked with $, so copies keep dividing by D7."},
+            {t:"=D2/$D$7", flag:false, why:"This formula is correct. The total is locked with $, so the copies keep dividing by D7."},
             "\nE3: ",
             {t:"=D3/D8", flag:true,
-              why:"The grand total isn’t locked here. This is what filling down an unlocked =D2/D7 produces: the copy divides by D8, which is empty, so it shows #DIV/0!. It should be =D3/$D$7, like E2 and E4."
+              why:"The grand total isn’t locked here. If you fill down an unlocked =D2/D7, the copy divides by D8. That cell is empty, so you see #DIV/0!. The formula should be =D3/$D$7, like the ones in E2 and E4."
             },
             "\nE4: ",
-            {t:"=D4/$D$7", flag:false, why:"This is correct, because the total is locked."}
+            {t:"=D4/$D$7", flag:false, why:"This formula is correct, because the total is locked with $."}
           ]
         },
         {id:"t1u9-l2-x6", after:3, type:"mcq",
           q:"Oluwaseun is building a times-table grid: 1 to 10 down column A (from A2) and 1 to 10 across row 1 (from B1). B2 contains `=$A2*B$1`, filled across and down. What formula is in D5?",
           options:[
             {t:"`=$A5*D$1`", ok:true,
-              why:"Column A is locked ($A) and row 1 is locked (B$1). Moving to D5, the row part of $A2 moves to row 5 and the column part of B$1 moves to D. So D5 multiplies A5 (4) by D1 (3): 12."
+              why:"Column A is locked ($A) and so is row 1 (B$1). When the formula moves to D5, $A2 can only change its row, to 5, and B$1 can only change its column, to D. So D5 multiplies A5 (4) by D1 (3) and shows 12."
             },
-            {t:"`=$A2*B$1`", why:"That would be true only if both references were fully absolute. Here each has one unlocked part, which moves."},
-            {t:"`=$D5*A$1`", why:"The $ in $A locks the column to A, so it can’t become D. And B$1’s column moves from B to D, not to A."},
-            {t:"`=A5*D1`", why:"The dollar signs stay in the copied formula; only the unlocked parts change."}
+            {t:"`=$A2*B$1`", why:"The formula would stay the same only if both references were fully absolute. Here each one has an unlocked part, and that part moves."},
+            {t:"`=$D5*A$1`", why:"The $ in $A locks the column to A, so it can’t become D. In B$1 the column isn’t locked, and it moves from B to D, not to A."},
+            {t:"`=A5*D1`", why:"The dollar signs stay in the copied formula. Only the unlocked parts change."}
           ]
         }
       ],
@@ -860,10 +860,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       try:[
         {id:"t1u9-l3-x10", after:0, type:"mcq", q:"Which cells does `=SUM(B2:B4, B7)` add up?",
           options:[
-            {t:"B2, B3, B4 and B7", ok:true, why:"Right. The comma separates two arguments: the range B2:B4, and the single cell B7."},
-            {t:"Every cell from B2 to B7", why:"That would be `=SUM(B2:B7)`. Here B5 and B6 are not included."},
+            {t:"B2, B3, B4 and B7", ok:true, why:"The comma separates two arguments: the range B2:B4 and the single cell B7. SUM adds up both."},
+            {t:"Every cell from B2 to B7", why:"To add every cell from B2 to B7, you’d write `=SUM(B2:B7)`. This formula leaves out B5 and B6."},
             {t:"Only B4 and B7", why:"B2:B4 is a range, so it includes B2 and B3 as well."},
-            {t:"B2 to B4, multiplied by B7", why:"SUM only adds. The comma separates the things to add."}
+            {t:"B2 to B4, multiplied by B7", why:"SUM only ever adds. The comma separates the things that it should add."}
           ]
         },
         {id:"t1u9-l3-x1", after:1, type:"number",
@@ -871,7 +871,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:6,
           tol:0,
           unit:"",
-          why:"COUNTA counts every cell that isn’t empty: the five numbers (7, 2, 5, 6, 3) plus the text “sick” = **6**. Only the blank cell is skipped.",
+          why:"COUNTA counts every cell that isn’t empty. That’s the five numbers (7, 2, 5, 6, 3) plus the text “sick”, so the result is **6**. Only the blank cell is skipped.",
           wrongs:[
             {v:5, tol:0, why:"5 is the result of COUNT, because it counts only numbers. COUNTA also counts text, so “sick” is included: 6."},
             {v:7, tol:0, why:"There are seven cells, but one of them is empty, and COUNTA doesn’t count empty cells: 6."},
@@ -883,7 +883,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:4.6,
           tol:0.001,
           unit:"hours",
-          why:"AVERAGE adds the numbers and divides by how many numbers there are: (7 + 2 + 5 + 6 + 3) ÷ 5 = 23 ÷ 5 = **4.6**. The blank and the text are left out of both the total and the count.",
+          why:"AVERAGE adds the numbers and divides by how many numbers there are: (7 + 2 + 5 + 6 + 3) ÷ 5 = 23 ÷ 5 = **4.6**. It leaves the blank and the text out of both the total and the count.",
           wrongs:[
             {v:3.833, tol:0.01,
               why:"You divided by 6, as if the blank cell were a 0. AVERAGE skips blank cells and divides by the 5 cells with numbers: 4.6."
@@ -905,8 +905,8 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l3-x9", after:2, type:"match", q:"Match each function with what it gives for a range.",
           pairs:[
             ["SUM", "The total of the numbers", "SUM adds every number in the range and skips text and blanks."],
-            ["AVERAGE", "The total divided by how many numbers there are", "AVERAGE is SUM ÷ COUNT, so blanks and text are left out of both."],
-            ["COUNT", "How many cells hold numbers", "COUNT ignores text and blanks."],
+            ["AVERAGE", "The total divided by how many numbers there are", "AVERAGE divides the SUM by the COUNT, so it leaves blanks and text out of both."],
+            ["COUNT", "How many cells hold numbers", "COUNT only looks for numbers, so it ignores text and blanks."],
             ["COUNTA", "How many cells are not empty", "COUNTA counts numbers, text and anything else that isn’t blank."],
             ["MAX", "The largest number", "MAX gives you the largest number in the range. MIN gives you the smallest one."]
           ]
@@ -1048,7 +1048,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {t:"42", b:0, why:"The app stores plain digits as a number and shows them on the right side of the cell."},
             {t:"2026-03-02", b:0, why:"The app knows that this is a date. Inside the spreadsheet, a date is also a number."},
             {t:"Room 4B", b:1, why:"There are letters in it, so the app stores it as text."},
-            {t:"'15", b:1, why:"The apostrophe tells the app to store 15 as text. The apostrophe doesn’t show in the cell."},
+            {t:"'15", b:1, why:"The apostrophe tells the app to store 15 as text. You won’t see the apostrophe in the cell."},
             {t:"15 kg", b:1, why:"Because of the letters “kg”, the app stores it as text, and SUM would skip it. Put the unit in the header instead."},
             {t:"3.5", b:0, why:"3.5 is a decimal number. (In some countries, you’d type 3,5.)"}
           ]
@@ -1071,16 +1071,16 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Hana types `03/04/2026` for a meeting on April 3. Her colleague in another country opens the shared sheet and sees March 4. What’s the most reliable way to avoid this?",
           options:[
             {t:"Enter dates as year-month-day, such as 2026-04-03", ok:true,
-              why:"Year-month-day has only one reading, and the major apps recognize it as a date. Check the stored date in the formula bar. Each person can then choose a display format they like; the stored date stays the same."
+              why:"Everybody reads year-month-day the same way, and the major apps recognize it as a date. Check in the formula bar that the right date was stored. After that, each person can choose the display format they like, and the stored date stays the same."
             },
             {t:"Make the text bold so people read it carefully",
-              why:"Formatting the look doesn’t change which date was stored. The problem happened when 03/04 was read using one locale’s order."
+              why:"Bold text looks different, but it doesn’t change which date was stored. The problem started when the app read 03/04 in the order that one locale uses."
             },
             {t:"Type the date as text so the app can’t change it",
-              why:"The display would stay the same, but you could no longer sort by date or calculate days, and readers would still disagree about what 03/04 means."
+              why:"The display would stay the same, but you could no longer sort by date or calculate days. Readers would also still disagree about what 03/04 means."
             },
             {t:"Nothing can be done, because the colleague’s app is wrong",
-              why:"Neither app is wrong: they read the order of day and month differently. An unambiguous format solves it."
+              why:"Neither app is wrong. They read the day and the month in a different order, and a date format that can’t be misread solves this."
             }
           ]
         },
@@ -1088,27 +1088,27 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Kenji’s column of cake sales shows 12, 15 and 9, but `=SUM(B2:B4)` shows 21. He notices the 15 is on the left of its cell. What is the most likely cause?",
           options:[
             {t:"The 15 is stored as text, so SUM skips it", ok:true,
-              why:"Right. Text lines up on the left by default, and SUM ignores text. 12 + 9 = 21. Converting the 15 to a real number fixes the total."
+              why:"Text lines up on the left by default, and SUM ignores text, so Kenji’s total is only 12 + 9 = 21. If he converts the 15 to a real number, the total will be right."
             },
             {t:"SUM can’t add more than two cells",
-              why:"SUM can add thousands of cells. The total is exactly 12 + 9, which points to the 15 being skipped."
+              why:"SUM can add thousands of cells. Kenji’s total is 12 + 9, so it looks as if SUM skipped the 15."
             },
             {t:"The cells are formatted with no decimal places",
-              why:"Formats change only how values look; they can’t drop a whole value from a total."
+              why:"A format changes only how a value looks. It can’t make a whole value disappear from a total."
             },
             {t:"The spreadsheet needs to be restarted to recalculate",
-              why:"Spreadsheets recalculate automatically. The alignment clue shows the 15 is a different kind of value."
+              why:"Spreadsheets recalculate automatically. The 15 is on the left of its cell, and that’s a clue that it’s a different kind of value."
             }
           ]
         },
         {id:"t1u9-l6-x2", after:4, type:"mcq", q:"A2 holds `Mei` and B2 holds `Lin`. What does `=A2&B2` show?",
           options:[
             {t:"MeiLin", ok:true,
-              why:'Right. & joins exactly what is in the cells, with nothing between them. To add a space, join one in quotes: `=A2&" "&B2`.'
+              why:"The & sign joins what’s in the two cells and puts nothing between them. If you want a space, join one in quotes: `=A2&\" \"&B2`."
             },
-            {t:"Mei Lin", why:'That needs a space joined in the middle: `=A2&" "&B2`. & doesn’t add spaces by itself.'},
-            {t:"A2B2", why:"Without quotes, A2 and B2 are cell addresses, so the formula uses what is in those cells."},
-            {t:"An error, because you can’t add text", why:"& doesn’t add; it joins text, so there is no error."}
+            {t:"Mei Lin", why:"The & sign doesn’t add spaces by itself. To get Mei Lin, you’d join a space in the middle: `=A2&\" \"&B2`."},
+            {t:"A2B2", why:"A2 and B2 have no quotes here, so they’re cell addresses. The formula uses what’s in those cells."},
+            {t:"An error, because you can’t add text", why:"The & sign doesn’t add numbers. It joins text, so there’s no error."}
           ]
         }
       ],
@@ -1277,7 +1277,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:2.5,
           tol:0.001,
           unit:"",
-          why:"The formula adds the stored values: 1.26 + 1.26 = 2.52. Shown with one decimal place, 2.52 displays as **2.5**. The display rounds the result; it doesn’t add the rounded displays.",
+          why:"The formula adds the stored values: 1.26 + 1.26 = 2.52. With one decimal place, the cell displays 2.52 as **2.5**. Only the result is rounded for display, and the formula never uses the rounded 1.3s.",
           wrongs:[
             {v:2.6, tol:0.001,
               why:"You added the numbers that you see (1.3 + 1.3). The formula uses the stored values: 1.26 + 1.26 = 2.52, and that’s shown as 2.5."
@@ -1291,13 +1291,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Every one of these cells holds the same value, `0.25`. Match each number format with what the cell displays.",
           pairs:[
             ["Percent, no decimals", "25%", "The percent format shows the value times 100 with a % sign. The stored value is still 0.25."],
-            ["Fraction", "1/4", "A fraction format shows 0.25 as a quarter."],
+            ["Fraction", "1/4", "With a fraction format, 0.25 is shown as a quarter."],
             [
               "Number, 0 decimal places",
               "0",
               "Without decimal places, 0.25 is rounded to 0. The cell still holds 0.25, and a formula uses that value."
             ],
-            ["Scientific, 2 decimals", "2.50E-01", "Scientific notation shows 2.50 × 10⁻¹, which is 0.25."],
+            ["Scientific, 2 decimals", "2.50E-01", "2.50E-01 is scientific notation for 2.50 × 10⁻¹, which is 0.25."],
             ["Number, 2 decimal places", "0.25", "0.25 has two decimal places, so you see the exact value."]
           ]
         },
@@ -1317,28 +1317,28 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Ana splits a 100.00 bill between three people with `=B2/3` in three cells, formatted to two decimals. Each shows 33.33 and their SUM shows 100.00. Each person then pays exactly 33.33. What’s going on?",
           options:[
             {t:"The cells hold 33.333…; the format hides the extra digits", ok:true,
-              why:"Right. The stored shares add to exactly 100, but real payments of 33.33 add to 99.99. Formatting changes the display, not the value, so the SUM adds the unrounded shares. If the rounded amount is what people actually pay, use =ROUND(B2/3, 2), and the SUM will show 99.99."
+              why:"The stored shares add up to 100, but three real payments of 33.33 add up to 99.99. The format changes only the display, so SUM adds the unrounded shares. If people actually pay the rounded amount, use =ROUND(B2/3, 2), and the SUM will show 99.99."
             },
             {
               t:"Formatting to two decimals rounds the stored values, so the SUM is wrong",
-              why:"Formatting doesn’t change stored values; that’s why the SUM still shows 100.00. ROUND is the function that changes values."
+              why:"Formatting doesn’t change stored values, so the SUM still shows 100.00. If you want to change the values themselves, use the ROUND function."
             },
             {t:"Spreadsheets can’t divide by 3 accurately",
-              why:"The division is as accurate as it needs to be. The mismatch comes from rounding real payments while the sheet uses unrounded values."
+              why:"The division is as accurate as it needs to be. The totals differ because people pay rounded amounts while the sheet uses unrounded ones."
             },
-            {t:"The SUM function adds an extra cent to round totals", why:"SUM adds the stored values exactly. Three times 33.333… is 100."}
+            {t:"The SUM function adds an extra cent to round totals", why:"SUM adds the stored values and nothing extra. Three times 33.333… is 100."}
           ]
         },
         {id:"t1u9-l2-x7", after:1, type:"mcq",
           q:"Dmitri copies `=ROUND(B2,2)` from an English tutorial into a spreadsheet whose locale uses a comma as the decimal mark. The app says the formula has an error. What’s the most likely fix?",
           options:[
             {t:"Use a semicolon between the arguments: `=ROUND(B2;2)`", ok:true,
-              why:"In locales where the comma is the decimal mark, it can’t also separate arguments, so apps expect semicolons there. The formula itself is fine."
+              why:"In Dmitri’s locale the comma is the decimal mark, so it can’t separate arguments too. Apps expect a semicolon there instead. The rest of the formula is fine."
             },
-            {t:"Reinstall the spreadsheet app", why:"Nothing is broken. The app is following its locale’s rules for writing formulas."},
-            {t:"Remove the parentheses: `=ROUND B2,2`", why:"Functions always need parentheses around their arguments. The separator is the problem."},
+            {t:"Reinstall the spreadsheet app", why:"The app isn’t broken. It’s following its locale’s rules for writing formulas."},
+            {t:"Remove the parentheses: `=ROUND B2,2`", why:"A function always needs parentheses around its arguments. The problem here is the separator between them."},
             {t:"Write the number of decimals as a word: `=ROUND(B2,two)`",
-              why:"Arguments must be numbers or references; a word would cause a #NAME? error. The comma separator is what doesn’t fit this locale."
+              why:"The arguments here must be numbers or references, and a word would cause a #NAME? error. It’s the comma separator that doesn’t fit this locale."
             }
           ]
         },
@@ -1369,26 +1369,26 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           parts:[
             "Gene: ",
             {t:"SEPT2", flag:true,
-              why:"These letters and a number look like a month and a day, so Excel turns them into a date, 2-Sep. That’s exactly the gene-name problem."
+              why:"SEPT2 looks like a month and a day, so Excel turns it into a date, 2-Sep. Scientists had this problem with the names of genes."
             },
             "\nPostal code: ",
-            {t:"02134", flag:true, why:"In the automatic format the leading zero is removed and 2134 is stored."},
+            {t:"02134", flag:true, why:"With the automatic format, Excel removes the leading zero and stores 2134."},
             "\nName: ",
-            {t:"Ana Souza", flag:false, why:"Ordinary text stays as typed."},
+            {t:"Ana Souza", flag:false, why:"Ana Souza is ordinary text, so it stays as typed."},
             "\nAmount: ",
             {t:"12.50", flag:false,
-              why:"This is a real number. It may be shown as 12.5, but the stored number is still what Tomás meant: only the look changes."
+              why:"12.50 is a real number. Excel may show it as 12.5, but the stored number is still the one that Tomás meant."
             },
             "\nAge band: ",
             {t:"1-2", flag:true,
-              why:"Two numbers with a hyphen look like a day and month, so Excel stores a date (such as January 2 or February 1, depending on locale)."
+              why:"Two numbers with a hyphen look like a day and a month, so Excel stores a date. It could be January 2 or February 1, depending on the locale."
             },
             "\nBatch code: ",
             {t:"3E5", flag:true,
-              why:"Digits around an E are read as scientific notation: 3 × 10⁵, shown as 3.00E+05. Microsoft’s Automatic Data Conversion page lists this conversion."
+              why:"Excel reads digits around an E as scientific notation. 3E5 becomes 3 × 10⁵, shown as 3.00E+05. Microsoft’s Automatic Data Conversion page lists this conversion."
             },
             "\nCity: ",
-            {t:"Lagos", flag:false, why:"This is plain text, so there is nothing to convert."}
+            {t:"Lagos", flag:false, why:"Lagos is plain text, so Excel has no reason to convert it."}
           ]
         }
       ],
@@ -1540,24 +1540,24 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       try:[
         {id:"t1u9-l9-x1", after:0, type:"mcq", q:"B2 holds 49. What does `=B2>=50` show?",
           options:[
-            {t:"FALSE", ok:true, why:"Right. 49 is not greater than or equal to 50, so the comparison is FALSE."},
+            {t:"FALSE", ok:true, why:"49 is not greater than or equal to 50, so the comparison is FALSE."},
             {t:"TRUE", why:"49 is less than 50, so “greater than or equal to 50” is not true."},
-            {t:"49", why:"A comparison doesn’t show the value. It shows TRUE or FALSE."},
-            {t:"An error", why:"Comparing two numbers is fine. The result is TRUE or FALSE."}
+            {t:"49", why:"A comparison doesn’t show the value from the cell. It shows TRUE or FALSE."},
+            {t:"An error", why:"You’re allowed to compare two numbers, so there’s no error. The result is TRUE or FALSE."}
           ]
         },
         {id:"t1u9-l9-x2", after:1, type:"mcq",
           q:"A library charges a late fee when a book is out for **more than** 21 days. C2 holds the number of days. Which formula shows “On time” for exactly 21 days?",
           options:[
             {t:'`=IF(C2>21, "Late", "On time")`', ok:true,
-              why:"Right. 21 is not more than 21, so the test is FALSE and the formula shows On time. 22 days or more shows Late."
+              why:"21 is not more than 21, so the test is FALSE and the formula shows On time. From 22 days on, it shows Late."
             },
-            {t:'`=IF(C2>=21, "Late", "On time")`', why:"With `>=`, exactly 21 days counts as Late. The rule says “more than 21”."},
-            {t:'`=IF(C2<21, "Late", "On time")`', why:"This reverses the results: short loans would be Late."},
-            {t:"`=IF(C2>21, Late, On time)`", why:"The test is right, but the words have no quotes, so the app shows #NAME?."}
+            {t:'`=IF(C2>=21, "Late", "On time")`', why:"With `>=`, a book that’s out for 21 days counts as Late. The rule says “more than 21”."},
+            {t:'`=IF(C2<21, "Late", "On time")`', why:"This formula gives the opposite results: books that come back early would be Late."},
+            {t:"`=IF(C2>21, Late, On time)`", why:"The test is right, but Late and On time have no quotes around them, so the app shows #NAME?."}
           ]
         },
-        {id:"t1u9-l9-x3", after:2, type:"number", q:"B2 holds 64. What does `=IF(B2>=50, B2*0.1, 0)` show?", answer:6.4, tol:0.001, unit:"", why:"64 ≥ 50 is TRUE, so IF gives its second argument: 64 × 0.1 = **6.4**.",
+        {id:"t1u9-l9-x3", after:2, type:"number", q:"B2 holds 64. What does `=IF(B2>=50, B2*0.1, 0)` show?", answer:6.4, tol:0.001, unit:"", why:"64 is greater than or equal to 50, so the test is TRUE and IF gives its second argument: 64 × 0.1 = **6.4**.",
           wrongs:[
             {v:0, tol:0.001, why:"You get 0 only if the test is FALSE. But 64 is at least 50, so the test is TRUE."},
             {v:64, tol:0.001, why:"If the test is TRUE, the formula doesn’t show B2 itself. It calculates B2*0.1: 64 × 0.1 = 6.4."},
@@ -1569,18 +1569,18 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"won’t work",
           mono:true,
           parts:[
-            {t:'=IF(B2>=50,"Pass","Retake")', flag:false, why:"This is correct: the test comes first, then the two text results in straight quotes."},
+            {t:'=IF(B2>=50,"Pass","Retake")', flag:false, why:"This formula is correct. The test comes first, and the two text results after it are in straight quotes."},
             "\n",
-            {t:'=IF(B2=>50,"Pass","Retake")', flag:true, why:"`=>` is not an operator. Greater than or equal to is written `>=`."},
+            {t:'=IF(B2=>50,"Pass","Retake")', flag:true, why:"Spreadsheets don’t have an operator `=>`. You write “greater than or equal to” as `>=`."},
             "\n",
             {t:"=IF(B2>=50,Pass,Retake)", flag:true,
-              why:"The words have no quotes, so the app looks for names called Pass and Retake and shows #NAME?."
+              why:"Pass and Retake have no quotes here, so the app looks for things with those names and shows #NAME?."
             },
             "\n",
-            {t:'=IF(B2<50,"Retake","Pass")', flag:false, why:"This is correct, written the other way around: under 50 gives Retake, and anything else gives Pass."},
+            {t:'=IF(B2<50,"Retake","Pass")', flag:false, why:"This formula is correct too, only the other way around: a score under 50 gives Retake, and anything else gives Pass."},
             "\n",
             {t:"=IF(B2>=50,“Pass”,“Retake”)", flag:true,
-              why:'These are curly quotes (“ ”), often typed by phone keyboards. Formulas need straight quotes (").'
+              why:"This formula has curly quotes (“ ”), which phone keyboards often type. Formulas need straight quotes (\")."
             }
           ]
         }
@@ -1751,9 +1751,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:35,
           tol:0,
           unit:"",
-          why:"SUMIF checks B2:B7 for “Bus” (rows 2, 4 and 6) and adds the matching amounts in C: 12 + 8 + 15 = **35**.",
+          why:"SUMIF looks for “Bus” in B2:B7 and finds it in rows 2, 4 and 6 of the sheet. It adds the amounts from those rows: 12 + 8 + 15 = **35**.",
           wrongs:[
-            {v:400, tol:0, why:"400 is the total of every amount. SUMIF adds only the rows where the category is Bus."},
+            {v:400, tol:0, why:"You added up every amount, which gives 400. SUMIF adds only the rows where the category is Bus."},
             {v:3, tol:0, why:"3 is the number of Bus rows, and COUNTIF would give you that. SUMIF adds their amounts: 35."},
             {v:20, tol:0, why:"You added only 12 and 8. There’s one more Bus row with 15, so the total is 35."}
           ]
@@ -1763,26 +1763,26 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"won’t give Kenji’s total",
           mono:true,
           parts:[
-            {t:"=SUMIF(A2:A9,E2,C2:C9)", flag:false, why:"This is correct: it looks in the names, matches the name in E2 and adds the hours."},
+            {t:"=SUMIF(A2:A9,E2,C2:C9)", flag:false, why:"This formula is correct. It looks through the names for the one in E2 and adds up that person’s hours."},
             "\n",
-            {t:'=SUMIF(A2:A9,"E2",C2:C9)', flag:true, why:'With quotes, `"E2"` is the text E2, so it looks for someone called E2 and finds nobody.'},
+            {t:'=SUMIF(A2:A9,"E2",C2:C9)', flag:true, why:"In quotes, `\"E2\"` is only text. The formula looks for someone called E2 and finds nobody."},
             "\n",
-            {t:"=SUMIF(A2:A9,E2)", flag:true, why:"Without the sum range, SUMIF adds the checked cells themselves: the names, which gives 0."},
+            {t:"=SUMIF(A2:A9,E2)", flag:true, why:"This formula has no sum range, so SUMIF adds the cells that it checked. Those are names, so the result is 0."},
             "\n",
-            {t:"=SUMIF(C2:C9,E2,A2:A9)", flag:true, why:"The ranges are swapped. The first range is where to look for the name, A2:A9."},
+            {t:"=SUMIF(C2:C9,E2,A2:A9)", flag:true, why:"The two ranges are swapped. The first one should be the place to look for the name, A2:A9."},
             "\n",
-            {t:"=SUMIFS(C2:C9,A2:A9,E2)", flag:false, why:"This is correct. SUMIFS puts the sum range first, then the range to check and the criterion."}
+            {t:"=SUMIFS(C2:C9,A2:A9,E2)", flag:false, why:"This formula is correct. In SUMIFS the sum range comes first, and then the range to check and the criterion."}
           ]
         },
         {id:"t1u9-l10-x3", after:4, type:"mcq",
           q:"Using the reunion table (Category in B2:B6, Amount in C2:C6), which formula counts the Food rows with an amount over 100?",
           options:[
             {t:'`=COUNTIFS(B2:B6, "Food", C2:C6, ">100")`', ok:true,
-              why:"Right. Two pairs of range and criterion. A row is counted only if both are true: here, 1 row."
+              why:"This formula has two pairs of a range and a criterion. COUNTIFS counts a row only if both criteria are true, and that’s the case for 1 row here."
             },
-            {t:'`=COUNTIF(B2:B6, "Food", C2:C6, ">100")`', why:"COUNTIF takes one range and one criterion. For two conditions, use COUNTIFS."},
-            {t:"`=COUNTIFS(B2:B6, Food, C2:C6, >100)`", why:'The criteria need quotes: `"Food"` and `">100"`.'},
-            {t:'`=SUMIFS(C2:C6, B2:B6, "Food", C2:C6, ">100")`', why:"SUMIFS adds the amounts (120). The question asks how many rows."}
+            {t:'`=COUNTIF(B2:B6, "Food", C2:C6, ">100")`', why:"COUNTIF takes only one range and one criterion. If you have two conditions, use COUNTIFS."},
+            {t:"`=COUNTIFS(B2:B6, Food, C2:C6, >100)`", why:"Both criteria need quotes: `\"Food\"` and `\">100\"`."},
+            {t:'`=SUMIFS(C2:C6, B2:B6, "Food", C2:C6, ">100")`', why:"SUMIFS adds up the amounts and gives 120. The question asks how many rows there are."}
           ]
         }
       ],
@@ -1928,14 +1928,14 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               t:"Excel 2019 doesn’t have the XLOOKUP function, so it doesn’t recognize the name",
               ok:true,
-              why:"Microsoft says XLOOKUP isn’t available in Excel 2016 or 2019. An unknown function name produces #NAME?. To fix it, the colleague can use Excel for the web or a newer version, or Mei can use VLOOKUP with FALSE."
+              why:"Microsoft says XLOOKUP isn’t available in Excel 2016 or 2019, and an unknown function name gives #NAME?. The colleague can use Excel for the web or a newer version, or Mei can use VLOOKUP with FALSE."
             },
-            {t:"Mei misspelled XLOOKUP", why:"It works in Google Sheets, so the spelling is fine. The problem is the colleague’s older version."},
+            {t:"Mei misspelled XLOOKUP", why:"The formula works in Google Sheets, so Mei spelled the name right. The problem is her colleague’s older version of Excel."},
             {t:"The codes being looked up aren’t in the list",
-              why:"A missing code gives #N/A, not #NAME?. #NAME? means the app doesn’t recognize a name in the formula."
+              why:"If a code were missing from the list, you’d see #N/A. #NAME? means that the app doesn’t recognize a name in the formula."
             },
             {t:"Google Sheets files can never be opened in Excel",
-              why:"They can be downloaded as .xlsx and opened in Excel. Most functions carry over; newer ones need a version that has them."
+              why:"You can download a Google Sheets file as .xlsx and open it in Excel. Most functions still work there, but newer ones need a version of Excel that has them."
             }
           ]
         },
@@ -1944,11 +1944,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:3,
           tol:0,
           unit:"",
-          why:"Count from the table’s first column: Name = 1, Team = 2, Phone = **3**, Room = 4.",
+          why:"Count from the first column of the table: Name = 1, Team = 2, Phone = **3**, Room = 4.",
           wrongs:[
-            {v:4, tol:0, why:"Column 4 of the table is Room. Phone is the third column: 3."},
-            {v:1, tol:0, why:"Column 1 is the Name column, where VLOOKUP searches. Phone is column 3."},
-            {v:2, tol:0, why:"Column 2 is Team. Count again: Name 1, Team 2, Phone 3."}
+            {v:4, tol:0, why:"Column 4 of the table is Room. Phone is the third column, so the number is 3."},
+            {v:1, tol:0, why:"Column 1 is Name, and VLOOKUP searches in that one. Phone is column 3."},
+            {v:2, tol:0, why:"Column 2 is Team. Count again from the start: Name is 1, Team is 2 and Phone is 3."}
           ]
         },
         {id:"t1u9-l3-x5", after:3, type:"spot",
@@ -1956,32 +1956,32 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"has a mistake",
           mono:true,
           parts:[
-            {t:"=XLOOKUP(F2, A2:A5, C2:C5)", flag:false, why:"This is correct: it uses an exact match by default and returns the price."},
+            {t:"=XLOOKUP(F2, A2:A5, C2:C5)", flag:false, why:"This formula is correct. XLOOKUP looks for an exact match by default, and it returns the price."},
             "\n",
             {t:"=VLOOKUP(F2, A2:C5, 3)", flag:true,
-              why:"The last argument is missing, so VLOOKUP does an approximate match. It may happen to work on this sorted list. On an unsorted list it can return the wrong price without an error. A code that isn’t in the list can return a neighboring row’s price instead of #N/A. Add FALSE: =VLOOKUP(F2, A2:C5, 3, FALSE)."
+              why:"The last argument is missing, so VLOOKUP does an approximate match. That may happen to work on this sorted list. On an unsorted list it can return the wrong price without an error, and for a code that isn’t in the list it can return a neighboring row’s price instead of #N/A. Add FALSE: =VLOOKUP(F2, A2:C5, 3, FALSE)."
             },
             "\n",
             {t:'=IF(B2>=50, Pass, "Retake")', flag:true,
-              why:'Pass needs quotes. Without them the app looks for something named Pass and shows #NAME?. Write "Pass".'
+              why:"Pass needs quotes around it. Without them the app looks for something named Pass and shows #NAME?. Write \"Pass\"."
             },
             "\n",
-            {t:'=COUNTIF(C2:C6, ">100")', flag:false, why:"This is correct, because the comparison sign goes inside the quotes."},
+            {t:'=COUNTIF(C2:C6, ">100")', flag:false, why:"This formula is correct, because the comparison sign is inside the quotes."},
             "\n",
-            {t:"=AVERAGE(B2:B7)", flag:false, why:"This is correct. It averages the numbers in B2:B7."},
+            {t:"=AVERAGE(B2:B7)", flag:false, why:"This formula is correct. It gives the average of the numbers in B2:B7."},
             "\n",
             {t:"=VLOOKUP(F2, A2:C5, 4, FALSE)", flag:true,
-              why:"A2:C5 has only 3 columns, so asking for column 4 is an error: #REF! in Excel and Google Sheets, Err:502 in LibreOffice Calc. Price is column 3."
+              why:"The table A2:C5 has only 3 columns, and Price is column 3. If you ask for column 4, you get an error: #REF! in Excel and Google Sheets, Err:502 in LibreOffice Calc."
             }
           ]
         },
         {id:"t1u9-l11-x2", after:3, type:"mcq",
           q:"Using the band table in this lesson (From 0 Not yet, 50 Pass, 65 Merit, 80 Distinction), what does an approximate match give for a score of 64?",
           options:[
-            {t:"Pass", ok:true, why:"Right. The largest “From” value that is not bigger than 64 is 50, so the band is Pass."},
-            {t:"Merit", why:"Merit starts at 65, and 64 is below 65."},
-            {t:"Not yet", why:"64 is above 50, so it is at least Pass."},
-            {t:"#N/A", why:"An approximate match doesn’t need 64 to be in the table. It finds the band 64 falls into."}
+            {t:"Pass", ok:true, why:"An approximate match takes the largest “From” value that isn’t bigger than 64. That’s 50, so the band is Pass."},
+            {t:"Merit", why:"Merit only starts at 65, and 64 is below that."},
+            {t:"Not yet", why:"64 is above 50, so the score is at least a Pass."},
+            {t:"#N/A", why:"With an approximate match, 64 doesn’t have to be in the table. The formula finds the band that 64 falls into."}
           ]
         }
       ],
@@ -2131,25 +2131,25 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"B2 holds 40 and C2 holds the text “n/a”. What does `=B2+C2` show, and what would `=SUM(B2:C2)` show?",
           options:[
             {t:"`#VALUE!`, and SUM shows 40", ok:true,
-              why:"Right. The + sign can’t add text, so it gives #VALUE!. SUM skips text in a range and adds the 40."
+              why:"The + sign can’t add text, so the first formula gives #VALUE!. SUM skips text in a range, so the second one adds only the 40."
             },
-            {t:"40 for both", why:"SUM skips the text, but the + sign tries to use it and fails with #VALUE!."},
+            {t:"40 for both", why:"SUM does skip the text, but the + sign tries to use it and fails with #VALUE!."},
             {t:"`#NAME?` for both",
-              why:"#NAME? is for words in the formula that the app doesn’t know. Here the formula is fine; the value in C2 is text."
+              why:"You see #NAME? when the formula has a word in it that the app doesn’t know. This formula is fine, but the value in C2 is text."
             },
-            {t:"`#VALUE!` for both", why:"SUM is more forgiving: it skips text in a range, so it shows 40."}
+            {t:"`#VALUE!` for both", why:"SUM is more forgiving than the + sign. It skips text in a range, so it shows 40."}
           ]
         },
         {id:"t1u9-l12-x3", after:4, type:"mcq",
           q:"Hana’s `=XLOOKUP(E2, A2:A20, B2:B20)` shows `#N/A`. She can see the same name in the list. What should she try first?",
           options:[
             {t:"Look up `TRIM(E2)` instead, in case E2 has hidden spaces", ok:true,
-              why:"Right. Invisible spaces at the start or end are a common reason a lookup finds nothing. TRIM removes them."
+              why:"Lookups often find nothing because there are invisible spaces at the start or end of a value. TRIM removes them."
             },
-            {t:"Widen column E", why:"Width only changes what you see. #N/A means the lookup didn’t find a match."},
-            {t:"Sort the list from A to Z", why:"XLOOKUP matches exactly by default and doesn’t need a sorted list."},
+            {t:"Widen column E", why:"A wider column only lets you see more. #N/A means that the lookup didn’t find a match."},
+            {t:"Sort the list from A to Z", why:"XLOOKUP looks for an exact match by default, so the list doesn’t need to be sorted."},
             {t:"Change the name in E2 to capital letters",
-              why:"Lookups ignore the difference between capital and small letters. Spaces are a likelier cause."
+              why:"Lookups treat capital and small letters as the same. Extra spaces are a more likely cause."
             }
           ]
         },
@@ -2159,10 +2159,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               t:"Formulas that now show `#REF!` show 0 instead, so the mistake is hidden",
               ok:true,
-              why:"Right. IFERROR replaces every error, including ones caused by real mistakes. His totals now look normal but are wrong."
+              why:"IFERROR replaces every error, even one that comes from a real mistake. Dmitri’s totals now look normal, but they’re wrong."
             },
-            {t:"There is no risk: IFERROR fixes the deleted column", why:"IFERROR doesn’t fix anything. It only changes what the cell shows."},
-            {t:"IFERROR makes the file much larger", why:"Size isn’t the problem. Hidden mistakes are."},
+            {t:"There is no risk: IFERROR fixes the deleted column", why:"IFERROR can’t repair the deleted column. It only changes what the cell shows."},
+            {t:"IFERROR makes the file much larger", why:"The size of the file isn’t the risk here. IFERROR can hide mistakes that Dmitri should know about."},
             {t:"IFERROR only works in Excel",
               why:"IFERROR works in Excel, Google Sheets, LibreOffice Calc and Numbers. The risk is that it hides real errors."
             }
@@ -2314,7 +2314,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:15,
           tol:0,
           unit:"rows",
-          why:"Each plot-and-month combination becomes one record: 5 plots × 3 months = **15** rows, each holding one weight.",
+          why:"Each plot has one weight for each month, and every weight gets its own row: 5 plots × 3 months = **15** rows.",
           wrongs:[
             {v:5, tol:0, why:"5 is the number of rows in the original table. In the tidy table, every plot has one row for each month: 5 × 3 = 15."},
             {v:8, tol:0, why:"You added the plots and the months (5 + 3). Every plot needs one row for each month, so multiply: 15."},
@@ -2339,22 +2339,22 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           parts:[
             "Row 1: ",
             {t:"CLUB MEMBERS 2026 (merged A1:E1)", flag:true,
-              why:"A merged title directly on top of the data gets in the way of sorting and filtering. Put the title elsewhere or unmerge it and leave a blank row before the headers."
+              why:"A merged title directly above the data gets in the way when you sort or filter. Put the title somewhere else, or unmerge it and leave a blank row before the headers."
             },
             "\nRow 2: ",
-            {t:"Name | Joined | Fee | Paid | Team", flag:false, why:"This is a single header row with short, unique names, so it is fine."},
+            {t:"Name | Joined | Fee | Paid | Team", flag:false, why:"The table has a single header row with short names, and no name is used twice, so it’s fine."},
             "\nRow 3: ",
-            {t:"Ana Souza | 2026-01-14 | 45 | Yes | Blue", flag:false, why:"This is one record, with one value per cell and a real date, so it is fine."},
+            {t:"Ana Souza | 2026-01-14 | 45 | Yes | Blue", flag:false, why:"Ana’s row is one record with one value in each cell and a real date, so it’s fine."},
             "\nRow 4: ",
             {t:"Ben Ito | 14 Jan | 45 | yes  | blue", flag:true,
-              why:"“yes ” has a trailing space and different capitals, and the date may be text in a different style. A dropdown and real dates would keep entries consistent."
+              why:"In Ben’s row, “yes ” has a space at the end, and “yes” and “blue” don’t have capital letters like the other rows. The date is in a different style and may be text. A dropdown and real dates would keep the entries consistent."
             },
             "\nRow 5: ",
             {t:"Chen Wu | 2026-02-03 | 45 EUR | Yes | Red", flag:true,
-              why:"“45 EUR” is text, so SUM and AVERAGE will skip it. Put the currency in the header or its own column and just 45 in the cell."
+              why:"“45 EUR” is text, so SUM and AVERAGE will skip it. Type only 45 in the cell, and put the currency in the header or in its own column."
             },
             "\nRow 6: ",
-            {t:"Dina Haddad | 2026-02-10 | 45 | No | Red", flag:false, why:"This is a clean record, so it is fine."}
+            {t:"Dina Haddad | 2026-02-10 | 45 | No | Red", flag:false, why:"Dina’s row is a clean record with one value in each cell, so it’s fine."}
           ]
         }
       ],
@@ -2520,16 +2520,16 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Amara selects only column B (Hours) of her volunteer table and sorts it largest to smallest. Excel shows a warning, and she chooses “Continue with the current selection”. What has happened?",
           options:[
             {t:"The hours moved but the names didn’t, so records are mixed up", ok:true,
-              why:"Right. Only the selected column moved, so most names now have someone else’s hours. She should Undo right away, then sort again with “Expand the selection” (or by clicking a single cell in the table first)."
+              why:"Only the selected column moved, so most names now have someone else’s hours. Amara should use Undo right away and sort again with “Expand the selection”. She could also click a single cell in the table before she sorts."
             },
             {t:"The whole table was sorted, because Excel always keeps rows together",
-              why:"Excel warned her because it would not keep rows together if she continued with only column B selected."
+              why:"Excel doesn’t always keep rows together. It warned Amara because the rows would be split up if she sorted only column B."
             },
             {t:"Nothing changed, because you can’t sort numbers",
-              why:"Numbers sort largest to smallest perfectly well; that part worked. The problem is what it did to the records."
+              why:"You can sort numbers from largest to smallest, and that part worked. The problem is what the sort did to the records."
             },
             {t:"The hours were deleted and replaced with ranks",
-              why:"Sorting never deletes or replaces values; it only moves them. Here it moved them without their names."
+              why:"Sorting only moves values. It never deletes or replaces them. Here it moved the hours without their names."
             }
           ]
         },
@@ -2556,13 +2556,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Rodrigo keeps track of his money in a sheet. He filters his expense table to show only Category = Food. Below the table, a cell with `=SUM(C2:C40)` still shows the total of all categories. Why?",
           options:[
             {t:"A filter only hides rows; SUM still includes hidden rows", ok:true,
-              why:"Right. Filters change the view, not the data. For a total of just the visible rows, Excel and Google Sheets have SUBTOTAL (for example =SUBTOTAL(109, C2:C40)). Or use SUMIF on the category."
+              why:"A filter only changes what you see. To add up just the visible rows, Rodrigo can use SUBTOTAL in Excel or Google Sheets, for example =SUBTOTAL(109, C2:C40). He could also use SUMIF on the category."
             },
             {t:"The filter deleted the other rows, but SUM remembers old values",
-              why:"Filters don’t delete anything; clear the filter and all rows return. SUM is simply adding rows that are hidden."
+              why:"A filter doesn’t delete anything, and all the rows return when you clear it. SUM is still adding the hidden rows."
             },
-            {t:"SUM is broken when a filter is on", why:"SUM is working as designed: it adds every cell in the range, visible or not."},
-            {t:"He needs to press Enter to recalculate", why:"Spreadsheets recalculate automatically. The result is what SUM is supposed to give."}
+            {t:"SUM is broken when a filter is on", why:"SUM isn’t broken. It adds every cell in the range, whether you can see it or not."},
+            {t:"He needs to press Enter to recalculate", why:"Spreadsheets recalculate automatically. This total is the one that SUM is supposed to give."}
           ]
         },
         {id:"t1u9-l4-x6", after:3, type:"match", q:"Match each problem with the feature that solves it.",
@@ -2582,7 +2582,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             [
               "You want total sales for every month in a few clicks",
               "A pivot table",
-              "A pivot table groups and summarizes tidy data without writing formulas."
+              "A pivot table groups and summarizes tidy data, and you don’t have to write any formulas."
             ]
           ]
         }
@@ -2828,7 +2828,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:2.33,
           tol:0.02,
           unit:"times",
-          why:"Each bar is drawn from 45 upwards: A is 52 − 45 = 7 units tall, B is 48 − 45 = 3 units tall. 7 ÷ 3 ≈ **2.33**, so A looks more than twice as big. In reality 52 ÷ 48 ≈ 1.08: A is only about 8% bigger.",
+          why:"Each bar starts at 45, so A is 52 − 45 = 7 units tall and B is 48 − 45 = 3 units tall. 7 ÷ 3 ≈ **2.33**, so A looks more than twice as big. In reality 52 ÷ 48 ≈ 1.08, so A is only about 8% bigger.",
           wrongs:[
             {v:1.08, tol:0.02,
               why:"1.08 is the real ratio (52 ÷ 48). But the axis starts at 45, so the bars are only 7 and 3 units tall: 7 ÷ 3 ≈ 2.33."
@@ -2844,16 +2844,16 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               t:"Set the value axis minimum to 0, or show the change as a number or a line chart",
               ok:true,
-              why:"Column lengths should be honest, so the axis starts at zero. If the small change is the point, say it directly (“up 4%”) or use a line chart with a clearly labeled axis."
+              why:"People compare the lengths of the columns, so the axis should start at zero. If Sione wants to point out the small change, he can write it (“up 4%”) or use a line chart with a clearly labeled axis."
             },
             {t:"Keep it: the chart makes the growth easier to see",
-              why:"It makes a 4% rise look like a tripling. That’s exactly the truncated-axis problem: true numbers, false impression."
+              why:"With this axis, a 4% rise looks as if the donations tripled. The numbers are true, but the shortened axis gives a false impression."
             },
             {t:"Switch to a 3D column chart so the difference looks smaller",
-              why:"3D effects make values harder to read, and don’t fix the misleading axis start."
+              why:"3D effects make the values harder to read, and the axis would still start in a misleading place."
             },
             {t:"Remove the axis labels so nobody can tell where it starts",
-              why:"That hides the problem rather than fixing it, and makes the chart harder to read honestly."
+              why:"Without labels the problem is still there, but now nobody can see it. The chart also gets harder to read correctly."
             }
           ]
         },
@@ -2861,13 +2861,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Sione’s column chart shows one series: the donations for five months. The app added a legend that just says “Amount”. What should he do?",
           options:[
             {t:"Delete the legend, and give the chart a clear title and axis titles", ok:true,
-              why:"Right. With one series, the legend repeats what the title and axis title should say."
+              why:"There’s only one series, so the legend repeats what the title and the axis title should already say."
             },
-            {t:"Keep the legend, because every chart needs one", why:"A legend helps only when there are several series to tell apart."},
+            {t:"Keep the legend, because every chart needs one", why:"A legend helps only when the chart has several series that readers need to tell apart."},
             {t:"Color each column differently so the legend has more to explain",
-              why:"Different colors would suggest different series. They are all one series: donations."
+              why:"Different colors would make readers think of different series. All five columns belong to one series, the donations."
             },
-            {t:"Switch to a 3D chart so the legend stands out", why:"3D makes values harder to read and doesn’t help the legend."}
+            {t:"Switch to a 3D chart so the legend stands out", why:"A 3D chart makes values harder to read, and it doesn’t make the legend any more useful."}
           ]
         }
       ],
@@ -3070,16 +3070,16 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               t:"The file is in UTF-8 but was opened with a different encoding; re-importing as UTF-8 should fix it",
               ok:true,
-              why:"Right. Accented letters take two bytes in UTF-8. Read with an older encoding, each byte shows as a separate odd character. The data is intact; it was read with the wrong code."
+              why:"In UTF-8, an accented letter takes two bytes. An older encoding shows each byte as a separate odd character. The data in the file is fine, and the app only read it with the wrong code."
             },
             {t:"The file is corrupted and must be recreated",
-              why:"Each accented letter becomes Ã plus another character. This pattern is the signature of an encoding mismatch, not corruption."
+              why:"Each accented letter turned into Ã plus another character. You see this pattern when the encodings don’t match, not when a file is corrupted."
             },
             {t:"CSV files can’t store accented letters",
-              why:"They can: a CSV saved as UTF-8 can hold any script. The two programs just need to agree on the encoding."
+              why:"A CSV that’s saved as UTF-8 can hold any script. The two programs only need to use the same encoding."
             },
             {t:"The colleague’s spreadsheet has the wrong number format",
-              why:"Number formats affect how numbers display, not how letters are decoded."
+              why:"Number formats change how numbers are displayed. They have no effect on how the app reads letters."
             }
           ]
         },
@@ -3089,19 +3089,19 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           mono:true,
           parts:[
             "Name: ",
-            {t:"JosÃ© Ruiz", flag:true, why:"The UTF-8 bytes for é were read with the wrong encoding. Re-import the file as UTF-8."},
+            {t:"JosÃ© Ruiz", flag:true, why:"The app read the UTF-8 bytes for é with the wrong encoding. Import the file again as UTF-8."},
             "\nPostal code: ",
             {t:"2134", flag:true,
-              why:"The original was 02134; the leading zero was dropped when the column was guessed to be numbers. Import the column as Text."
+              why:"The original was 02134. The app guessed that the column held numbers and dropped the leading zero. Import the column as Text."
             },
             "\nTown: ",
-            {t:"Osaka", flag:false, why:"This is fine: it is plain text and unchanged."},
+            {t:"Osaka", flag:false, why:"Osaka is plain text and hasn’t changed, so it’s fine."},
             "\nGene: ",
-            {t:"2-Sep", flag:true, why:"This was SEPT2, turned into a date by type guessing: the same problem that affected published research."},
+            {t:"2-Sep", flag:true, why:"This value was SEPT2, and the app guessed that it was a date. The same problem has affected published research."},
             "\nAmount: ",
-            {t:"40.5", flag:false, why:"This is fine: 40.50 and 40.5 are the same number; only the display differs."},
+            {t:"40.5", flag:false, why:"40.50 and 40.5 are the same number and only look different, so this value is fine."},
             "\nName: ",
-            {t:"Ana Souza", flag:false, why:"This is fine: there are no special letters to garble."}
+            {t:"Ana Souza", flag:false, why:"Ana Souza has no special letters that could be garbled, so this name is fine."}
           ]
         },
         {id:"t1u9-l5-x6", after:3, type:"order",
@@ -3124,13 +3124,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Mei wants her club’s treasurer to check the budget sheet but not change it. What should she share?",
           options:[
             {t:"A link with Viewer (or Commenter) access", ok:true,
-              why:"Right. The treasurer can look, and with Commenter also leave notes, but can’t change anything."
+              why:"With Viewer access the treasurer can look at the sheet but can’t change anything. With Commenter access they can also leave notes."
             },
-            {t:"A link with Editor access", why:"Editors can change everything, including formulas. Mei only wants the sheet checked."},
+            {t:"A link with Editor access", why:"Editors can change everything, including the formulas. Mei only wants somebody to check the sheet."},
             {t:"Her account password, so the treasurer can sign in as her",
-              why:"Never share a password. Sharing settings exist so that each person uses their own account."
+              why:"Never share a password. With the sharing settings, each person can use their own account."
             },
-            {t:"A link posted on the club’s public social media page", why:"Anyone could then open it. Share with the treasurer only."}
+            {t:"A link posted on the club’s public social media page", why:"Anyone who sees the page could open the sheet. Mei should share it only with the treasurer."}
           ]
         }
       ],
@@ -3224,81 +3224,81 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
   cpBank:[
     {id:"t1u9-cp01", lesson:"t1u9-l1", level:1, q:"How many cells are in the range `B2:D5`?",
       options:[
-        {t:"7", why:"This adds 3 columns and 4 rows. A range is a rectangle, so multiply them instead."},
-        {t:"16", why:"This counts 4 columns and 4 rows. B, C and D make only 3 columns."},
-        {t:"12", ok:true, why:"Columns B, C and D are 3 columns; rows 2 to 5 are 4 rows. 3 × 4 = 12 cells."},
-        {t:"9", why:"This counts 3 rows (5 − 2). Count both ends: rows 2, 3, 4 and 5 make 4 rows."}
+        {t:"7", why:"You added 3 columns and 4 rows. A range is a rectangle, so multiply them instead."},
+        {t:"16", why:"You counted 4 columns and 4 rows. B, C and D are only 3 columns."},
+        {t:"12", ok:true, why:"There are 3 columns (B, C and D) and 4 rows (2 to 5), so the range has 3 × 4 = 12 cells."},
+        {t:"9", why:"You counted 3 rows (5 − 2). Count both ends: rows 2, 3, 4 and 5 make 4 rows."}
       ]
     },
     {id:"t1u9-cp02", lesson:"t1u9-l2", level:1, q:"Which formula multiplies the value in B3 by the value in C3?",
       options:[
-        {t:"`=B3xC3`", why:"The letter x isn’t an operator. Spreadsheets use `*` for multiply."},
-        {t:"`B3*C3`", why:"Without the equals sign, the app treats this as text, not a formula."},
-        {t:"`=B3×C3`", why:"The × sign isn’t used in formulas. Multiplication is `*`."},
-        {t:"`=B3*C3`", ok:true, why:"A formula starts with `=`, and `*` is the multiplication operator."}
+        {t:"`=B3xC3`", why:"A spreadsheet doesn’t read the letter x as an operator. It uses `*` for multiplication."},
+        {t:"`B3*C3`", why:"There’s no equals sign at the start, so the app treats this as text and not as a formula."},
+        {t:"`=B3×C3`", why:"Formulas don’t use the × sign. You multiply with `*`."},
+        {t:"`=B3*C3`", ok:true, why:"A formula starts with `=`, and you multiply with `*`."}
       ]
     },
     {id:"t1u9-cp03", lesson:"t1u9-l3", level:1,
       q:"Column B holds the daily temperatures for a month, in B2:B31. Which formula finds the highest temperature?",
       options:[
-        {t:"`=MAX(B2:B31)`", ok:true, why:"MAX returns the largest number in the range."},
-        {t:"`=COUNT(B2:B31)`", why:"COUNT tells you how many cells hold numbers, not which number is biggest."},
-        {t:"`=SUM(B2:B31)`", why:"SUM adds all the temperatures together. That isn’t the highest one."},
-        {t:"`=MIN(B2:B31)`", why:"MIN returns the smallest number, the opposite of what is needed."}
+        {t:"`=MAX(B2:B31)`", ok:true, why:"MAX gives you the largest number in the range, which is the highest temperature here."},
+        {t:"`=COUNT(B2:B31)`", why:"COUNT tells you how many cells hold numbers. It doesn’t tell you which number is biggest."},
+        {t:"`=SUM(B2:B31)`", why:"SUM adds all the temperatures together, so you’d get a total and not the highest one."},
+        {t:"`=MIN(B2:B31)`", why:"MIN gives you the smallest number, and you need the opposite."}
       ]
     },
     {id:"t1u9-cp04", lesson:"t1u9-l6", level:2,
       q:"B2 holds the order date `2026-05-28` and C2 holds the delivery date `2026-06-04`. D2 contains `=C2-B2` and is formatted as a Number. What does D2 show?",
       options:[
-        {t:"6", why:"Count again: May has 31 days, so May 28 to May 31 is 3 days, plus 4 days into June."},
-        {t:"7", ok:true, why:"Dates are stored as day numbers, so subtracting gives the days between: 3 days to the end of May plus 4 in June = 7."},
-        {t:"-7", why:"The later date minus the earlier date gives a positive number. It would be −7 only the other way around."},
-        {t:"An error, because dates can’t be subtracted", why:"Dates are numbers in disguise (date serial numbers), so subtraction works."}
+        {t:"6", why:"Count again. May has 31 days, so it’s 3 days from May 28 to May 31, and then 4 more days in June."},
+        {t:"7", ok:true, why:"Dates are stored as day numbers, so subtracting them gives the days in between. It’s 3 days to the end of May plus 4 in June, so 7."},
+        {t:"-7", why:"The later date minus the earlier date gives a positive number. You’d get −7 only if you subtracted them the other way around."},
+        {t:"An error, because dates can’t be subtracted", why:"The app stores dates as numbers (date serial numbers), so you can subtract them."}
       ]
     },
     {id:"t1u9-cp05", lesson:"t1u9-l7", level:2,
       q:"D2 contains `=B2+C2`. You copy D2 to F4, which is two columns to the right and two rows down. What formula is in F4?",
       options:[
-        {t:"`=B4+C4`", why:"This shifts only the rows. The columns move two to the right too."},
-        {t:"`=B2+C2`", why:"Only absolute references (with `$`) stay the same. These are relative, so they shift."},
-        {t:"`=D2+E2`", why:"This shifts only the columns. The rows move two down as well."},
-        {t:"`=D4+E4`", ok:true, why:"Relative references move the same way as the copy: two columns right (B→D, C→E) and two rows down (2→4)."}
+        {t:"`=B4+C4`", why:"Only the rows shift here. The formula also moved two columns to the right, so the columns have to change too."},
+        {t:"`=B2+C2`", why:"Only absolute references (with `$`) stay the same. These two are relative, so they shift."},
+        {t:"`=D2+E2`", why:"Only the columns shift here. The formula also moved two rows down, so the rows have to change too."},
+        {t:"`=D4+E4`", ok:true, why:"Relative references move the same way as the formula. The columns go two to the right (B→D, C→E), and the rows go two down (2→4)."}
       ]
     },
     {id:"t1u9-cp06", lesson:"t1u9-l9", level:2,
       q:'A store gives a discount on orders of 50 or more. Ines writes `=IF(B2>50, "Discount", "None")`. What happens for an order of exactly 50, and what is the fix?',
       options:[
-        {t:"It shows “Discount”; the formula is correct", why:"50 is not greater than 50, so the condition is FALSE. The formula shows “None”."},
-        {t:"It shows an error, because 50 is on the boundary", why:"IF works fine on the boundary. It simply follows the comparison you wrote."},
+        {t:"It shows “Discount”; the formula is correct", why:"50 is not greater than 50, so the condition is FALSE and the formula shows “None”."},
+        {t:"It shows an error, because 50 is on the boundary", why:"IF has no trouble with a number on the boundary. It follows the comparison that you wrote."},
         {t:"It shows “None”; use `>=` so that an order of 50 counts", ok:true,
-          why:"`>` excludes 50 itself. `B2>=50` includes it. Always test the exact boundary value."
+          why:"With `>`, 50 itself is left out, and `B2>=50` includes it. When you write a rule like this, always test the number on the boundary."
         },
-        {t:"It shows “None”; put quotes around 50", why:"Quotes would turn 50 into text. The problem is the comparison sign."}
+        {t:"It shows “None”; put quotes around 50", why:"Quotes would turn 50 into text. The comparison sign is what Ines needs to change."}
       ]
     },
     {id:"t1u9-cp07", lesson:"t1u9-l4", level:2,
       q:'Joon can see 45 cells saying “Paid” in column B, but `=COUNTIF(B2:B100, "Paid")` returns 41. What is the most likely cause, and what helps?',
       options:[
         {t:"COUNTIF is case-sensitive; make every entry capital letters",
-          why:"COUNTIF ignores capital letters. Case is not why some entries are missed."
+          why:"COUNTIF treats capital and small letters as the same, so that’s not why it misses some entries."
         },
         {t:"Some entries have stray spaces, such as “Paid ”", ok:true,
-          why:"COUNTIF won’t match an entry with a trailing space. TRIM removes the spaces, and a dropdown list keeps new entries consistent."
+          why:"COUNTIF doesn’t match an entry that has a space at the end. TRIM removes the spaces, and a dropdown list keeps new entries consistent."
         },
-        {t:"COUNTIF can only count up to 41 cells", why:"There is no such limit. The function is missing entries that don’t match exactly."},
-        {t:"Four of the cells are colored, and COUNTIF skips colored cells", why:"Color doesn’t affect COUNTIF. It compares the text in each cell."}
+        {t:"COUNTIF can only count up to 41 cells", why:"COUNTIF has no such limit. It’s missing the entries that don’t match “Paid” completely."},
+        {t:"Four of the cells are colored, and COUNTIF skips colored cells", why:"COUNTIF compares the text in each cell, and the color makes no difference."}
       ]
     },
     {id:"t1u9-cp08", lesson:"t1u9-l5", level:2,
       q:"For 30 students, Ama has the hours each one studied and their quiz score. She wants to see whether the two go together. Which chart fits best?",
       options:[
         {t:"A pie chart", why:"A pie chart shows how one whole splits into a few parts. It can’t show two measures together."},
-        {t:"A line chart", why:"A line chart shows change over time. These are separate students, not a time series."},
+        {t:"A line chart", why:"A line chart shows how something changes over time. Ama has 30 separate students, not a series of dates."},
         {t:"A bar chart of the 30 quiz scores, in order",
-          why:"Bars compare categories on one measure. They don’t show whether two measures move together."
+          why:"Bars compare categories on one measure. They don’t show whether the hours and the scores go up together."
         },
         {t:"A scatter chart, with one dot for each student", ok:true,
-          why:"A scatter chart places each record by two measures. A pattern shows a relationship, though not that one causes the other."
+          why:"In a scatter chart, each dot shows two measures for one student. If the dots form a pattern, the two are related, but that doesn’t prove that one causes the other."
         }
       ]
     },
@@ -3306,14 +3306,14 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Category names are in E2:E5. F2 contains `=SUMIF(B2:B20, E2, C2:C20)`. Malik fills it down to F5, but the totals in F3:F5 are too small. What is the fix?",
       options:[
         {t:"Lock all three references: `=SUMIF($B$2:$B$20, $E$2, $C$2:$C$20)`",
-          why:"Locking E2 makes every row use the first category, so all four totals would be the same."
+          why:"If E2 is locked, every row uses the first category, and all four totals will be the same."
         },
         {t:"Use `=SUMIF($B$2:$B$20, E2, $C$2:$C$20)`", ok:true,
-          why:"Filled down, the unlocked ranges slid to B3:B21, B4:B22 and so on, missing the top rows. Lock the ranges but keep E2 relative so each row reads its own category."
+          why:"When Malik filled the formula down, the unlocked ranges slid to B3:B21, B4:B22 and so on, and missed the top rows. Lock the ranges, but keep E2 relative so that each row reads its own category."
         },
-        {t:"Replace SUMIF with COUNTIF", why:"COUNTIF counts matching rows; it doesn’t add amounts. The problem is the moving ranges."},
+        {t:"Replace SUMIF with COUNTIF", why:"COUNTIF counts the matching rows and doesn’t add any amounts. The problem is that the ranges move."},
         {t:"Format F3:F5 to show more decimal places",
-          why:"Formatting changes only the display. The values themselves are wrong because the ranges moved."
+          why:"Formatting changes only the display. The totals are wrong because the ranges moved."
         }
       ]
     },
@@ -3321,29 +3321,29 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Five ratings in B2:B6 are 4, 0, 5, 0 and 3, and `=AVERAGE(B2:B6)` shows 2.4. The two 0s are people who didn’t answer. What is the real average, and what should change?",
       options:[
         {t:"2.4; a 0 and a blank cell mean the same thing to AVERAGE",
-          why:"AVERAGE skips blank cells but counts zeros as real values. That is why the 0s pull the result down to 12 ÷ 5 = 2.4."
+          why:"AVERAGE skips blank cells, but it counts a zero as a real value. So the two 0s pull the result down to 12 ÷ 5 = 2.4."
         },
         {t:"4; clear the two 0s so that AVERAGE skips them", ok:true,
-          why:"The real ratings are 4, 5 and 3: 12 ÷ 3 = 4. A blank means “not recorded”, and AVERAGE leaves blanks out. Use 0 only for a real zero."
+          why:"The real ratings are 4, 5 and 3, and 12 ÷ 3 = 4. A blank cell means “not recorded”, and AVERAGE leaves it out. Use 0 only for a real zero."
         },
         {t:"2.4; AVERAGE already ignores zeros, so nothing should change",
-          why:"AVERAGE ignores blanks, not zeros. The two 0s are counted, so the result is 12 ÷ 5 = 2.4 instead of 4."
+          why:"AVERAGE ignores blanks but not zeros. It counts the two 0s, so the result is 12 ÷ 5 = 2.4 instead of 4."
         },
         {t:"3.6; replace the 0s with 3, the middle rating, to fill the gaps",
-          why:"Typing a guessed rating invents data: (4 + 3 + 5 + 3 + 3) ÷ 5 = 3.6 isn’t anyone’s real answer. Leave unknown values blank."
+          why:"If you type in a guess, you’re inventing data. (4 + 3 + 5 + 3 + 3) ÷ 5 = 3.6 includes two ratings that nobody gave. Leave unknown values blank."
         }
       ]
     },
     {id:"t1u9-cp11", lesson:"t1u9-l4", level:3,
       q:"In Mateus’s attendance sheet, “March” is one merged cell covering A2:A9. Names are in column B. When he tries to sort by name, it fails. What is the best fix?",
       options:[
-        {t:"Select only column B and sort it", why:"Sorting one column scrambles the rows: names would no longer match their other values."},
-        {t:"Color the March rows and delete column A", why:"Color isn’t data that functions can use, and deleting the column loses the month."},
+        {t:"Select only column B and sort it", why:"If Mateus sorts only one column, the rows get mixed up, and the names no longer match their other values."},
+        {t:"Color the March rows and delete column A", why:"Functions can’t use a color as data, and without column A the month is lost."},
         {t:"Add blank rows between the months so that each month stays separate",
-          why:"Blank rows break up the table, which makes sorting and filtering worse."
+          why:"Blank rows break up the table, and then sorting and filtering get even harder."
         },
         {t:"Unmerge it and put “March” in the Month column of each row", ok:true,
-          why:"Merged cells block sorting. In tidy data, each row is one record with its own month."
+          why:"You can’t sort properly with merged cells in the table. In tidy data, each row is one record and has its own month."
         }
       ]
     },
@@ -3351,15 +3351,15 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"A colleague double-clicked Kwesi’s CSV of product codes, such as `00451`, and saved it. The codes now read `451`. Can formatting the column as Text bring the zeros back?",
       options:[
         {t:"Yes, formatting as Text restores the original digits",
-          why:"A format only changes the display. The zeros were removed when the value was stored, so they are gone from that file."
+          why:"A format only changes the display. The app removed the zeros when it stored the values, so they’re gone from that file."
         },
         {t:"No; re-import the untouched original CSV with codes set to Text", ok:true,
-          why:"Opening it let the app guess the codes were numbers, and saving made that permanent. Importing the original with Text columns keeps the zeros."
+          why:"When the colleague opened the file, the app guessed that the codes were numbers, and saving made that permanent. If Kwesi imports the original with Text columns, the zeros stay."
         },
-        {t:"Yes, if he re-saves the file as UTF-8", why:"UTF-8 is about how letters are encoded. It has nothing to do with lost zeros."},
+        {t:"Yes, if he re-saves the file as UTF-8", why:"UTF-8 is a way to store letters and other characters. It has nothing to do with the lost zeros."},
         {
           t:"No, and the codes never had zeros, because a CSV file can’t store them",
-          why:"CSV is plain text and stores `00451` perfectly. The zeros were lost when a spreadsheet app guessed the type."
+          why:"A CSV is plain text and can store `00451` without any trouble. The zeros got lost when a spreadsheet app guessed the type."
         }
       ]
     },
@@ -3367,13 +3367,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Rosa’s price list has its codes in no particular order. Her `=VLOOKUP(F2, A2:C50, 3)` sometimes shows the price of a different product, with no error. What is the fix?",
       options:[
         {t:"Add FALSE as the last argument: `=VLOOKUP(F2, A2:C50, 3, FALSE)`", ok:true,
-          why:"Without FALSE, VLOOKUP does an approximate match, which expects a sorted first column. FALSE asks for an exact match, and a missing code then shows #N/A instead of a wrong price."
+          why:"Without FALSE, VLOOKUP does an approximate match and expects the first column to be sorted. With FALSE it looks for an exact match. If a code is missing, Rosa then sees #N/A instead of a wrong price."
         },
         {t:"Change the column number from 3 to 2",
-          why:"If the prices are in the third column of the table, 3 is right. The missing FALSE is the problem."
+          why:"If the prices are in the third column of the table, 3 is the right number. The problem is the missing FALSE."
         },
-        {t:"Wrap the formula in IFERROR", why:"There is no error to catch: the wrong price looks like a normal result. FALSE fixes the cause."},
-        {t:"Format column C as Currency", why:"A format changes how the price looks, not which row VLOOKUP finds."}
+        {t:"Wrap the formula in IFERROR", why:"IFERROR has no error to catch here, because the wrong price looks like a normal result. FALSE fixes the cause."},
+        {t:"Format column C as Currency", why:"A format changes how the price looks. It doesn’t change which row VLOOKUP finds."}
       ]
     }
   ],
@@ -4280,36 +4280,36 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
   bank:[
     {id:"t1u9-q01", lesson:"t1u9-l1", level:1, q:"What does the cell reference C4 mean?",
       options:[
-        {t:"The cell in column C, row 4", ok:true, why:"References give the column letter first, then the row number."},
-        {t:"The cell in row C, column 4", why:"Columns are lettered and rows are numbered, so C is the column and 4 the row."},
-        {t:"The fourth sheet of workbook C", why:"Sheets are referred to by name, such as Sheet2!C4. C4 alone is a cell on the current sheet."},
-        {t:"A range of four cells starting at C", why:"A range is written with a colon, such as C1:C4. C4 is a single cell."}
+        {t:"The cell in column C, row 4", ok:true, why:"A reference gives the column letter first and then the row number."},
+        {t:"The cell in row C, column 4", why:"Columns have letters and rows have numbers, so C is the column and 4 is the row."},
+        {t:"The fourth sheet of workbook C", why:"You refer to a sheet by its name, as in Sheet2!C4. C4 alone is a cell on the current sheet."},
+        {t:"A range of four cells starting at C", why:"You write a range with a colon, such as C1:C4. C4 is a single cell."}
       ]
     },
     {id:"t1u9-q02", lesson:"t1u9-l8", level:1, q:"Which statement about number formats is true?",
       options:[
         {t:"They change how a value looks, not the value itself", ok:true,
-          why:"Formulas still use the stored value: a cell holding 1.26 shown with one decimal displays 1.3, but formulas use 1.26."
+          why:"Formulas still use the stored value. If a cell holds 1.26 and shows one decimal, you see 1.3, but formulas calculate with 1.26."
         },
         {t:"They round the stored value to the number of decimals shown",
-          why:"That’s what the ROUND function does. A format only changes the display."
+          why:"To round the stored value, you need the ROUND function. A format only changes the display."
         },
         {t:"They convert text into numbers",
-          why:"Changing the format of text that looks like a number usually doesn’t convert it; you need to re-enter it or use VALUE."
+          why:"If a number was stored as text, a new format usually doesn’t convert it. You have to type it again or use VALUE."
         },
-        {t:"They only work on dates", why:"Formats apply to numbers too: decimals, currency, percent, fractions, scientific notation."}
+        {t:"They only work on dates", why:"You can format ordinary numbers too, for example as decimals, currency, percent, fractions or scientific notation."}
       ]
     },
     {id:"t1u9-q03", lesson:"t1u9-l6", level:1, q:"Why can you subtract one date from another in a spreadsheet?",
       options:[
         {t:"Dates are stored as numbers counting days from a starting day", ok:true,
-          why:"Each date is a serial number, so subtracting gives the number of days between them."
+          why:"The app stores each date as a serial number. If you subtract one from another, you get the number of days between them."
         },
         {t:"Spreadsheets have a special subtract-dates button",
-          why:"You don’t need a special tool. Ordinary subtraction works because dates are numbers underneath."
+          why:"You don’t need a special button. Dates are stored as numbers, so ordinary subtraction works."
         },
         {t:"Dates are stored as text, and the app reads the words to count days",
-          why:"Text can’t be subtracted. Real dates are numbers; dates stored as text would give #VALUE!."
+          why:"You can’t subtract text. Real dates are stored as numbers, and dates stored as text would give #VALUE!."
         },
         {t:"Only Excel can do this", why:"Google Sheets, LibreOffice Calc and Numbers all calculate with dates."}
       ]
@@ -4317,306 +4317,306 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     {id:"t1u9-q04", lesson:"t1u9-l8", level:2, q:"Which entry should be stored as text rather than as a number?",
       options:[
         {t:"A staff ID such as 00731", ok:true,
-          why:"It’s a label with a leading zero. As a number it becomes 731, and nobody does arithmetic on IDs."
+          why:"The ID is a label with zeros at the start. As a number it would become 731, and nobody needs to calculate with an ID."
         },
-        {t:"The number of hours someone worked", why:"Hours are a quantity you’ll add or average, so a number is right."},
-        {t:"A price of 4.50", why:"Prices are added and multiplied; store them as numbers with a currency format if you like."},
-        {t:"A temperature reading of 21.5", why:"It is a measurement you might average or chart, so it is a number."}
+        {t:"The number of hours someone worked", why:"You’ll probably want to add up the hours or find their average, so store them as numbers."},
+        {t:"A price of 4.50", why:"You’ll add and multiply prices, so store them as numbers. You can give them a currency format if you like."},
+        {t:"A temperature reading of 21.5", why:"You might want to average temperatures or show them in a chart, so store them as numbers."}
       ]
     },
     {id:"t1u9-q05", lesson:"t1u9-l6", level:2,
       q:"A column of amounts has one value on the left edge of its cell while the others are on the right. What does this most likely mean?",
       options:[
         {t:"That value is stored as text, so SUM will skip it", ok:true,
-          why:"By default text aligns left and numbers right. SUM and AVERAGE skip a number stored as text, a common cause of totals that are too small."
+          why:"By default, text lines up on the left and numbers on the right. SUM and AVERAGE skip a number that’s stored as text, and that’s a common reason for totals that are too small."
         },
-        {t:"That value is negative", why:"Negative numbers still align right; they show a minus sign or parentheses."},
-        {t:"That value is the largest or smallest number in the column", why:"Alignment doesn’t depend on size."},
-        {t:"Nothing: alignment is random", why:"Default alignment follows the type of value, which is why it’s a useful clue."}
+        {t:"That value is negative", why:"Negative numbers still line up on the right. You can tell them by the minus sign or the parentheses."},
+        {t:"That value is the largest or smallest number in the column", why:"The size of a number has no effect on its place in the cell."},
+        {t:"Nothing: alignment is random", why:"The default alignment depends on the type of value, so it gives you a useful clue."}
       ]
     },
     {id:"t1u9-q06", lesson:"t1u9-l8", level:3,
       q:"Amara pastes 200 customer phone numbers into a sheet. Later she notices they all lost their first 0. What would have prevented it?",
       options:[
         {t:"Formatting the column as Text before pasting", ok:true,
-          why:"Text cells keep every character, including leading zeros. Changing the format afterwards can’t bring the zeros back."
+          why:"Cells formatted as Text keep every character, including zeros at the start. If Amara changes the format afterwards, the zeros don’t come back."
         },
-        {t:"Formatting the column as Currency", why:"Currency is a number format, so the zeros would still be dropped."},
-        {t:"Making the column wider", why:"Width affects display only; the zero was removed when the value was stored as a number."},
-        {t:"Sorting the column afterwards", why:"Sorting changes order, not values. The zeros were already gone."}
+        {t:"Formatting the column as Currency", why:"Currency is a number format, so the app would still drop the zeros."},
+        {t:"Making the column wider", why:"The width only changes the display. The app removed the 0 when it stored the phone number as a number."},
+        {t:"Sorting the column afterwards", why:"Sorting changes the order of the values, not the values themselves. The zeros were already gone."}
       ]
     },
     {id:"t1u9-q07", lesson:"t1u9-l8", level:3,
       q:"A researcher’s list of gene symbols includes SEPT2 and MARCH1. After pasting into Excel with default settings, some appear as 2-Sep and 1-Mar. What happened, and what’s a good habit?",
       options:[
         {t:"Excel guessed they were dates; set the column to Text first", ok:true,
-          why:"Set the column to Text before pasting, and check data after importing. This automatic conversion affected about a fifth of genomics papers with Excel gene lists in a 2016 study. Text format, or Excel’s Automatic Data Conversion settings, prevents it."
+          why:"Set the column to Text before you paste, and check the data afterwards. A 2016 study found that this automatic conversion affected about a fifth of genomics papers with Excel gene lists. You can also prevent it in Excel’s Automatic Data Conversion settings."
         },
         {t:"The file was corrupted during copying",
-          why:"The pattern (gene names becoming specific dates) is the app’s type guessing, not corruption."
+          why:"The gene names turned into specific dates. That comes from the app guessing the type, not from a corrupted file."
         },
-        {t:"Gene symbols can’t be stored in spreadsheets", why:"They can, as text. The problem is letting the app guess the type."},
-        {t:"Bold formatting on the column would have stopped the conversion", why:"Font formatting doesn’t affect how a value is interpreted."}
+        {t:"Gene symbols can’t be stored in spreadsheets", why:"You can store gene symbols as text. The problem starts when you let the app guess the type."},
+        {t:"Bold formatting on the column would have stopped the conversion", why:"Bold text only looks different. It has no effect on how the app reads a value."}
       ]
     },
     {id:"t1u9-q08", lesson:"t1u9-l8", level:2,
       q:"A1 and A2 both hold 3.14 and are formatted to show no decimals, so each shows 3. A3 holds =A1+A2, also with no decimals. What does A3 show?",
       options:[
-        {t:"6", ok:true, why:"The formula adds the stored values: 3.14 + 3.14 = 6.28, displayed with no decimals as 6."},
-        {t:"7", why:"The sum is 6.28, which rounds to 6 for display, not 7."},
-        {t:"6.28", why:"That’s the stored value, visible in the formula bar, but the cell is formatted to show no decimals."},
-        {t:"5", why:"Nothing here rounds down to 5; the sum is 6.28."}
+        {t:"6", ok:true, why:"The formula adds the stored values: 3.14 + 3.14 = 6.28. With no decimals, the cell shows 6."},
+        {t:"7", why:"The sum is 6.28, and that rounds to 6 and not to 7."},
+        {t:"6.28", why:"6.28 is the stored result of the formula, but the cell is formatted to show no decimals."},
+        {t:"5", why:"The sum is 6.28, and no kind of rounding here would turn that into 5."}
       ]
     },
     {id:"t1u9-q09", lesson:"t1u9-l8", level:3,
       q:"Lucía’s 16-digit membership numbers end in 0 after she types them into Excel, even though many should end in other digits. Why?",
       options:[
         {t:"Excel keeps only 15 digits; store them as text", ok:true,
-          why:"Excel keeps only 15 significant digits for numbers, so the 16th becomes 0. Microsoft’s support article explains the limit. Long codes must be text (format as Text first, or type an apostrophe)."
+          why:"Excel keeps only 15 significant digits of a number, so the 16th digit becomes 0. Microsoft’s support article explains this limit. Store long codes as text: format the cells as Text first, or type an apostrophe before the number."
         },
         {t:"The column is too narrow to show all sixteen digits",
-          why:"A narrow column shows #### or scientific notation, but the stored value is changed by the 15-digit limit."
+          why:"In a narrow column you’d see #### or scientific notation. Here the stored value itself has changed, because of the 15-digit limit."
         },
-        {t:"She typed them wrong", why:"The consistent 0 in the 16th place is the precision limit, not typing errors."},
-        {t:"Excel rounds all numbers to the nearest 10", why:"Only digits beyond the 15th are affected."}
+        {t:"She typed them wrong", why:"If Lucía had made typing mistakes, the last digits would vary. The 16th digit is always 0 because Excel’s precision ends before it."},
+        {t:"Excel rounds all numbers to the nearest 10", why:"Excel doesn’t round every number like this. Only the digits after the 15th are affected."}
       ]
     },
     {id:"t1u9-q10", lesson:"t1u9-l2", level:1, q:"What must a formula start with?",
       options:[
-        {t:"An equals sign =", ok:true, why:"Without =, the app treats the entry as text or a number."},
-        {t:"A dollar sign $", why:"$ locks a reference inside a formula; it doesn’t start one."},
-        {t:"An apostrophe '", why:"An apostrophe makes an entry text, the opposite of a formula."},
-        {t:"Parentheses ( )", why:"Parentheses group parts of a formula, but the formula still starts with =."}
+        {t:"An equals sign =", ok:true, why:"Without the =, the app treats what you type as text or a number."},
+        {t:"A dollar sign $", why:"The $ locks a reference inside a formula. It doesn’t start one."},
+        {t:"An apostrophe '", why:"An apostrophe turns the entry into text, and that’s the opposite of a formula."},
+        {t:"Parentheses ( )", why:"Parentheses group parts of a formula, but the formula still has to start with =."}
       ]
     },
     {id:"t1u9-q11", lesson:"t1u9-l2", level:2, q:"What does =10+6/2 return?",
       options:[
-        {t:"13", ok:true, why:"Division comes before addition: 6 ÷ 2 = 3, then 10 + 3 = 13."},
-        {t:"8", why:"That’s (10 + 6) ÷ 2, which needs parentheses: =(10+6)/2."},
-        {t:"16", why:"That ignores the division altogether."},
-        {t:"11", why:"6 ÷ 2 is 3, so the result is 13."}
+        {t:"13", ok:true, why:"Division comes before addition. 6 ÷ 2 = 3, and then 10 + 3 = 13."},
+        {t:"8", why:"You calculated (10 + 6) ÷ 2. For that, the formula would need parentheses: =(10+6)/2."},
+        {t:"16", why:"16 is 10 + 6, so you left out the division."},
+        {t:"11", why:"6 ÷ 2 is 3, so you add 3 to 10 and get 13."}
       ]
     },
     {id:"t1u9-q12", lesson:"t1u9-l7", level:1, q:"D2 contains =B2*C2. You copy D2 to D5. What formula does D5 contain?",
       options:[
         {t:"=B5*C5", ok:true,
-          why:"A relative reference keeps its position relative to the formula. So if the formula moves three rows down, each reference moves three rows down."
+          why:"A relative reference always keeps the same distance from the formula. The formula moves three rows down, so each reference moves three rows down too."
         },
-        {t:"=B2*C2", why:"That would need absolute references ($B$2*$C$2). Ordinary references adjust when copied."},
-        {t:"=E5*F5", why:"The columns don’t change, because D5 is in the same column as D2."},
+        {t:"=B2*C2", why:"The formula would stay the same only with absolute references ($B$2*$C$2). Ordinary references change when you copy them."},
+        {t:"=E5*F5", why:"D5 is in the same column as D2, so the columns don’t change."},
         {t:"=B3*C3", why:"D5 is three rows below D2, so the references move three rows, to row 5."}
       ]
     },
     {id:"t1u9-q13", lesson:"t1u9-l7", level:1,
       q:"Which reference stays exactly the same wherever the formula is copied?",
       options:[
-        {t:"$F$1", ok:true, why:"Dollar signs lock both the column and the row."},
-        {t:"F1", why:"A relative reference adjusts when copied."},
-        {t:"$F1", why:"Only the column is locked; the row changes when copied up or down."},
-        {t:"F$1", why:"Only the row is locked; the column changes when copied sideways."}
+        {t:"$F$1", ok:true, why:"The dollar signs lock both the column and the row."},
+        {t:"F1", why:"F1 is a relative reference, so it changes when you copy it."},
+        {t:"$F1", why:"Only the column is locked here. The row still changes when you copy the formula up or down."},
+        {t:"F$1", why:"Only the row is locked here. The column still changes when you copy the formula sideways."}
       ]
     },
     {id:"t1u9-q14", lesson:"t1u9-l7", level:3,
       q:"Kenji puts an exchange rate in E1 and writes =B2*E1 in C2, then fills it down. C2 is right, but C3 onwards show 0. What’s wrong?",
       options:[
         {t:"The copies point at empty cells; he needs =B2*$E$1", ok:true,
-          why:"Without $, E1 moves down with each copy to E2, E3 and so on, which are empty. Empty cells count as 0, so the results are 0. Locking E1 fixes every copy."
+          why:"Without $, E1 moves down with each copy, to E2, E3 and so on. Those cells are empty and count as 0, so the results are 0. If Kenji locks E1, every copy works."
         },
         {t:"The exchange rate in E1 is formatted as a percentage",
-          why:"Formatting wouldn’t make some rows 0 and others right. The pattern (only the first row works) points to the reference moving."
+          why:"A format wouldn’t give 0 in some rows and the right result in others. Only the first row works, so the reference has probably moved."
         },
         {t:"Fill down only copies values, not formulas",
-          why:"Filling copies formulas and adjusts their references. That is exactly what happened here."
+          why:"Filling down copies the formula and adjusts its references. The copies here have adjusted references, and that’s where the 0s come from."
         },
-        {t:"The B column contains text", why:"Then C2 would be affected too. Only the copies are wrong, so the copied reference is the problem."}
+        {t:"The B column contains text", why:"If column B held text, C2 would be wrong too. Only the copies are wrong, so the problem is the copied reference."}
       ]
     },
     {id:"t1u9-q15", lesson:"t1u9-l7", level:2, q:"B2 contains =$A2*B$1. It is copied to C3. What does C3 contain?",
       options:[
-        {t:"=$A3*C$1", ok:true, why:"The locked column A stays, but its row moves to 3; the locked row 1 stays, but its column moves to C."},
-        {t:"=$A2*B$1", why:"Each reference has one unlocked part, which changes when copied."},
-        {t:"=$B3*C$2", why:"$A can’t become B, and $1 can’t become 2: those parts are locked."},
-        {t:"=A3*C1", why:"Copying keeps the dollar signs; only the unlocked parts change."}
+        {t:"=$A3*C$1", ok:true, why:"In $A2, column A is locked and the row moves to 3. In B$1, row 1 is locked and the column moves to C."},
+        {t:"=$A2*B$1", why:"Each reference has one part that isn’t locked, and that part changes when you copy the formula."},
+        {t:"=$B3*C$2", why:"$A can’t become B, and $1 can’t become 2, because those parts are locked."},
+        {t:"=A3*C1", why:"The dollar signs stay when you copy a formula. Only the unlocked parts change."}
       ]
     },
     {id:"t1u9-q16", lesson:"t1u9-l2", level:3,
       q:"Fatima wants the percentage change from last year (A2 = 200) to this year (B2 = 250). Which formula, formatted as Percent, gives 25%?",
       options:[
-        {t:"=(B2-A2)/A2", ok:true, why:"(250 − 200) ÷ 200 = 0.25, which shows as 25%."},
-        {t:"=B2-A2/A2", why:"Division first: 250 − (200 ÷ 200) = 249, shown as 24900%."},
-        {t:"=(B2-A2)/B2", why:"That divides by this year: 50 ÷ 250 = 20%. Change is measured against the starting value."},
-        {t:"=B2/A2", why:"That gives 1.25 (125%), the ratio, not the change."}
+        {t:"=(B2-A2)/A2", ok:true, why:"The formula calculates (250 − 200) ÷ 200 = 0.25, and as a percentage that’s 25%."},
+        {t:"=B2-A2/A2", why:"Without parentheses, the app divides first: 250 − (200 ÷ 200) = 249. The cell would show 24900%."},
+        {t:"=(B2-A2)/B2", why:"This formula divides by this year’s value: 50 ÷ 250 = 20%. You measure a change against the value you started with."},
+        {t:"=B2/A2", why:"This formula gives 1.25 (125%). It’s the ratio of the two years, not the change between them."}
       ]
     },
     {id:"t1u9-q17", lesson:"t1u9-l3", level:3,
       q:"Tomás copies =SUM(A1,B1) from an English tutorial into his spreadsheet, which uses a decimal comma, and gets an error. What should he try first?",
       options:[
         {t:"Use a semicolon between the arguments: =SUM(A1;B1)", ok:true,
-          why:"In decimal-comma locales, apps use semicolons to separate arguments. The function is fine; only the comma needs replacing."
+          why:"Where people use a decimal comma, apps use semicolons to separate the arguments. The function is fine, and Tomás only has to replace the comma."
         },
-        {t:"Change his computer’s language to English permanently", why:"That’s drastic and unnecessary; the formula just needs the local separator."},
-        {t:"Use =ADD(A1,B1) instead", why:"There’s no ADD function in these apps, so it would give #NAME?. The separator is the issue."},
-        {t:"Type the formula without the =", why:"Without = it becomes text and won’t calculate at all."}
+        {t:"Change his computer’s language to English permanently", why:"Tomás doesn’t need such a big change. The formula only needs the separator that his locale uses."},
+        {t:"Use =ADD(A1,B1) instead", why:"These apps don’t have an ADD function, so he’d get #NAME?. The problem is the separator."},
+        {t:"Type the formula without the =", why:"Without the =, the app treats it as text and doesn’t calculate at all."}
       ]
     },
     {id:"t1u9-q18", lesson:"t1u9-l7", level:2,
       q:"A formula refers to a cell, and you delete the whole row containing that cell. What does the formula show?",
       options:[
-        {t:"#REF!", ok:true, why:"The cell it pointed to no longer exists, so the reference is broken."},
-        {t:"0", why:"Deleting a referenced cell breaks the reference rather than making it 0. (An empty cell that still exists would count as 0.)"},
-        {t:"The value the deleted cell used to have", why:"Formulas don’t remember old values; they recalculate from live references."},
-        {t:"#N/A", why:"#N/A means a lookup found no match. A broken reference is #REF!."}
+        {t:"#REF!", ok:true, why:"The cell that the formula pointed to doesn’t exist anymore, so the reference is broken."},
+        {t:"0", why:"If you delete a cell that a formula uses, the reference breaks and doesn’t turn into 0. (An empty cell that still exists would count as 0.)"},
+        {t:"The value the deleted cell used to have", why:"Formulas don’t remember old values. They recalculate from the cells that are there now."},
+        {t:"#N/A", why:"You see #N/A when a lookup finds no match. A broken reference gives #REF!."}
       ]
     },
     {id:"t1u9-q19", lesson:"t1u9-l3", level:1, q:"What is the difference between COUNT and COUNTA?",
       options:[
         {t:"COUNT counts numbers; COUNTA counts all non-empty cells", ok:true,
-          why:"COUNTA includes text, so a column with words in it gives a bigger COUNTA than COUNT."
+          why:"COUNTA counts text too. If a column has words in it, COUNTA gives a bigger number than COUNT."
         },
-        {t:"COUNT counts all the cells; COUNTA counts only the numbers", why:"It’s the other way around: the A is for “all non-empty”."},
-        {t:"COUNTA adds the values; COUNT counts them", why:"Neither adds; SUM adds."},
-        {t:"There’s no difference; COUNTA is the old name", why:"They give different results whenever cells hold text."}
+        {t:"COUNT counts all the cells; COUNTA counts only the numbers", why:"It’s the other way around. The A in COUNTA stands for “all non-empty”."},
+        {t:"COUNTA adds the values; COUNT counts them", why:"Neither of them adds. SUM is the function that adds."},
+        {t:"There’s no difference; COUNTA is the old name", why:"The two functions give different results as soon as some cells hold text."}
       ]
     },
     {id:"t1u9-q20", lesson:"t1u9-l3", level:2, q:"B2:B5 hold 10, 20, (blank) and 30. What does =AVERAGE(B2:B5) return?",
       options:[
-        {t:"20", ok:true, why:"AVERAGE skips the blank: (10 + 20 + 30) ÷ 3 = 20."},
-        {t:"15", why:"That treats the blank as 0 (60 ÷ 4). AVERAGE ignores empty cells."},
-        {t:"60", why:"60 is the SUM."},
-        {t:"30", why:"30 is the MAX."}
+        {t:"20", ok:true, why:"AVERAGE skips the blank cell, so it calculates (10 + 20 + 30) ÷ 3 = 20."},
+        {t:"15", why:"You counted the blank as 0 (60 ÷ 4). AVERAGE ignores empty cells."},
+        {t:"60", why:"60 is the SUM of the numbers, so you still need to divide."},
+        {t:"30", why:"30 is the largest number, so that would be the MAX."}
       ]
     },
     {id:"t1u9-q21", lesson:"t1u9-l9", level:2,
       q:"Which formula shows “Late” when C2 is greater than 7, and “On time” otherwise?",
       options:[
         {t:'=IF(C2>7, "Late", "On time")', ok:true,
-          why:"The test, then the result if true, then the result if false, with text in straight double quotes."
+          why:"The test comes first, then the result if it’s true, and then the result if it’s false. The text is in straight double quotes."
         },
-        {t:"=IF(C2>7, Late, On time)", why:"Without quotes the app looks for names called Late and On time, giving #NAME?."},
-        {t:'=IF("Late", C2>7, "On time")', why:"The test must come first."},
-        {t:'=IF(C2<7, "Late", "On time")', why:"That reverses the logic: values under 7 would be marked Late."}
+        {t:"=IF(C2>7, Late, On time)", why:"Late and On time have no quotes, so the app looks for things with those names and gives #NAME?."},
+        {t:'=IF("Late", C2>7, "On time")', why:"In an IF formula, the test must come first."},
+        {t:'=IF(C2<7, "Late", "On time")', why:"This formula does the opposite. Values under 7 would be marked Late."}
       ]
     },
     {id:"t1u9-q22", lesson:"t1u9-l10", level:2,
       q:'Amounts in C2:C6 are 120, 300, 80, 45 and 60. What does =COUNTIF(C2:C6, ">100") return?',
       options:[
-        {t:"2", ok:true, why:"Only 120 and 300 are greater than 100."},
-        {t:"420", why:"420 is the SUMIF of those values. COUNTIF counts them."},
-        {t:"3", why:"80, 45 and 60 aren’t over 100; only two values are."},
-        {t:"5", why:"5 is the number of cells, not the number meeting the condition."}
+        {t:"2", ok:true, why:"Only 120 and 300 are greater than 100, so COUNTIF returns 2."},
+        {t:"420", why:"You added the two values, 120 + 300 = 420, as SUMIF would. COUNTIF only counts them."},
+        {t:"3", why:"80, 45 and 60 aren’t over 100. Only the other two values are."},
+        {t:"5", why:"There are 5 cells in the range, but not all of them meet the condition."}
       ]
     },
     {id:"t1u9-q23", lesson:"t1u9-l10", level:1, q:'In =SUMIF(B2:B6, "Food", C2:C6), what does C2:C6 do?',
       options:[
         {t:"It holds the values to add up for the Food rows", ok:true,
-          why:"SUMIF checks the first range (B2:B6) for Food and adds the matching rows from this sum range."
+          why:"SUMIF looks for Food in the first range (B2:B6). Then it adds the values from the matching rows of this sum range."
         },
-        {t:"It’s where the condition is checked", why:"The condition is checked in the first range, B2:B6."},
-        {t:"It’s the cell range where the answer will be written", why:"The answer appears in the cell holding the formula."},
-        {t:"It lists the allowed categories", why:'The criterion is the second argument, "Food".'}
+        {t:"It’s where the condition is checked", why:"SUMIF checks the condition in the first range, B2:B6."},
+        {t:"It’s the cell range where the answer will be written", why:"The answer appears in the cell that holds the formula."},
+        {t:"It lists the allowed categories", why:"The category to look for is the second argument, \"Food\"."}
       ]
     },
     {id:"t1u9-q24", lesson:"t1u9-l11", level:3,
       q:"Mei’s VLOOKUP, =VLOOKUP(F2, A2:C50, 3), sometimes returns a price for the wrong product, with no error. Why?",
       options:[
         {t:"Without FALSE, it does an approximate match", ok:true,
-          why:"An approximate match needs a sorted first column. All four apps default to approximate matching. Add FALSE for an exact match, or use XLOOKUP, which is exact by default."
+          why:"An approximate match needs a sorted first column, and in all four apps VLOOKUP does an approximate match by default. Add FALSE to get an exact match, or use XLOOKUP, which is exact by default."
         },
-        {t:"VLOOKUP can only search 10 rows", why:"It can search thousands of rows. The missing last argument is the problem."},
+        {t:"VLOOKUP can only search 10 rows", why:"VLOOKUP can search thousands of rows. The problem is the missing last argument."},
         {t:"Column 3 should be column 2",
-          why:"If prices are in the third column of A2:C50, 3 is right. Wrong products come from approximate matching."
+          why:"If the prices are in the third column of A2:C50, 3 is right. Mei gets the wrong products because of the approximate match."
         },
-        {t:"The prices in column C are formatted as currency", why:"Formatting doesn’t change which row is matched."}
+        {t:"The prices in column C are formatted as currency", why:"A format doesn’t change which row VLOOKUP finds."}
       ]
     },
     {id:"t1u9-q25", lesson:"t1u9-l12", level:2, q:"A cell shows #DIV/0!. What is the most likely cause?",
       options:[
-        {t:"The formula divides by a cell that is empty or 0", ok:true, why:"Dividing by zero is undefined; empty cells count as 0."},
-        {t:"A function name is misspelled", why:"That gives #NAME?."},
-        {t:"A lookup didn’t find its value in the table", why:"That gives #N/A."},
-        {t:"The column is too narrow", why:"A narrow column shows ####, which isn’t an error."}
+        {t:"The formula divides by a cell that is empty or 0", ok:true, why:"You can’t divide by zero, and an empty cell counts as 0."},
+        {t:"A function name is misspelled", why:"A misspelled function name gives #NAME?."},
+        {t:"A lookup didn’t find its value in the table", why:"A lookup that finds nothing gives #N/A."},
+        {t:"The column is too narrow", why:"A narrow column shows ####, and that isn’t an error."}
       ]
     },
     {id:"t1u9-q26", lesson:"t1u9-l11", level:3,
       q:"Sione’s =XLOOKUP(F2, A2:A40, C2:C40) shows #N/A for code 0731, but he can see 0731 in the list. What should he check?",
       options:[
         {t:"Whether one 0731 is text and the other a number", ok:true,
-          why:"Lookups need an exact match, including type and spaces, so also check for an extra space. A code typed into a General-format cell becomes the number 731, which doesn’t equal the text “0731”."
+          why:"A lookup needs an exact match, and that includes the type and any extra spaces, so check for those too. If you type the code into a cell with the General format, it becomes the number 731, and that doesn’t equal the text “0731”."
         },
-        {t:"Whether XLOOKUP exists in his app", why:"If it didn’t, he’d see #NAME?, not #N/A."},
-        {t:"Whether the list is sorted", why:"XLOOKUP matches exactly by default and doesn’t need sorted data."},
-        {t:"Whether the result column is too narrow to show it", why:"A narrow column shows ####, not #N/A."}
+        {t:"Whether XLOOKUP exists in his app", why:"If Sione’s app didn’t have XLOOKUP, he’d see #NAME? and not #N/A."},
+        {t:"Whether the list is sorted", why:"XLOOKUP looks for an exact match by default, so the list doesn’t need to be sorted."},
+        {t:"Whether the result column is too narrow to show it", why:"In a narrow column Sione would see ####, not #N/A."}
       ]
     },
     {id:"t1u9-q27", lesson:"t1u9-l8", level:3,
       q:"Oluwaseun’s club treasurer pays out 25.00 ÷ 3 to each of three helpers, using =B2/3 formatted to two decimals (8.33 each). The sheet’s total shows 25.00, but the bank says 24.99 was paid. Which change makes the sheet match reality?",
       options:[
         {t:"Use =ROUND(B2/3, 2) so each share really is 8.33", ok:true,
-          why:"ROUND changes the stored value, so the total of the three shares becomes 24.99, matching what was paid."
+          why:"ROUND changes the value that’s stored. Each share is then 8.33, and the total becomes 24.99, the same as the amount that was paid."
         },
-        {t:"Increase the decimals shown to four", why:"That shows 8.3333, but the sheet still totals 25.00 while the payments were 8.33."},
-        {t:"Format the total as Currency", why:"Currency formatting changes the look of 25.00, not the mismatch."},
-        {t:"Use COUNT instead of SUM for the total", why:"COUNT would give 3, the number of shares."}
+        {t:"Increase the decimals shown to four", why:"With four decimals each share shows as 8.3333, but the sheet still adds up to 25.00. The payments were 8.33 each."},
+        {t:"Format the total as Currency", why:"The Currency format changes only how 25.00 looks. The total would still not match the bank."},
+        {t:"Use COUNT instead of SUM for the total", why:"COUNT would give 3, because there are 3 shares."}
       ]
     },
     {id:"t1u9-q28", lesson:"t1u9-l4", level:1, q:"Which is one of the three tidy-data rules?",
       options:[
-        {t:"Each cell holds one value", ok:true, why:"The rules are one record per row, one variable per column and one value per cell."},
-        {t:"Each sheet holds one row", why:"A sheet holds many records, one per row."},
-        {t:"Use color to show categories", why:"Color isn’t a value functions can count reliably; categories belong in a column."},
-        {t:"Merge cells to group related records", why:"Merged cells block sorting and filtering."}
+        {t:"Each cell holds one value", ok:true, why:"The three rules are one record per row, one variable per column and one value per cell."},
+        {t:"Each sheet holds one row", why:"One sheet can hold many records, with one in each row."},
+        {t:"Use color to show categories", why:"Functions can’t count colors reliably, so put the categories in a column of their own."},
+        {t:"Merge cells to group related records", why:"Merged cells get in the way when you want to sort or filter."}
       ]
     },
     {id:"t1u9-q29", lesson:"t1u9-l13", level:1, q:"What does a filter do to the rows that don’t match?",
       options:[
-        {t:"Hides them; they come back when the filter is cleared", ok:true, why:"Filters change the view, not the data."},
-        {t:"Deletes them permanently", why:"Nothing is deleted. Clear the filter and every row returns."},
-        {t:"Moves them to another sheet", why:"They stay where they are, just hidden."},
-        {t:"Sorts them to the bottom", why:"That would be sorting. Filtering hides."}
+        {t:"Hides them; they come back when the filter is cleared", ok:true, why:"A filter changes what you see, and the data stays the same."},
+        {t:"Deletes them permanently", why:"A filter doesn’t delete anything. When you clear it, every row comes back."},
+        {t:"Moves them to another sheet", why:"The rows stay where they are, but you can’t see them for the moment."},
+        {t:"Sorts them to the bottom", why:"If the rows moved to the bottom, that would be sorting. A filter hides them instead."}
       ]
     },
     {id:"t1u9-q30", lesson:"t1u9-l13", level:2,
       q:"Before sorting a table of 500 orders, why add an ID column numbered 1, 2, 3 …?",
       options:[
-        {t:"So you can restore the original order by sorting on ID", ok:true, why:"The original order is lost after a sort unless something records it."},
-        {t:"Because sorting needs a numbered column to work", why:"Sorting works without one; the ID is a safety net."},
-        {t:"To make the table look tidier", why:"Its purpose is practical: getting the original order back."},
-        {t:"So the app knows where the header is", why:"You tell the app about the header with a “has header row” option."}
+        {t:"So you can restore the original order by sorting on ID", ok:true, why:"Once you’ve sorted the table, the original order is lost unless you’ve recorded it somewhere."},
+        {t:"Because sorting needs a numbered column to work", why:"You can sort without an ID column. The IDs are there in case you need the old order again."},
+        {t:"To make the table look tidier", why:"The column has a practical use: you can get the original order back."},
+        {t:"So the app knows where the header is", why:"To tell the app about the header, you use an option like “has header row”."}
       ]
     },
     {id:"t1u9-q31", lesson:"t1u9-l13", level:2,
       q:"Which feature keeps the header row visible while you scroll down a long list?",
       options:[
         {t:"Freeze panes, such as Freeze Top Row", ok:true,
-          why:"Depending on the app it’s called Freeze Top Row, Freeze 1 row, Freeze First Row or Freeze Header Rows. Freezing pins rows or columns in place on screen."
+          why:"The name depends on the app: Freeze Top Row, Freeze 1 row, Freeze First Row or Freeze Header Rows. A frozen row or column stays in place on the screen."
         },
-        {t:"Data validation", why:"Validation limits what can be typed; it doesn’t affect scrolling."},
-        {t:"A filter", why:"A filter hides rows; it doesn’t pin the header."},
-        {t:"Merging all the header cells into one", why:"Merging joins cells; it doesn’t keep them on screen, and it causes sorting problems."}
+        {t:"Data validation", why:"Data validation limits what people can type. It has no effect on scrolling."},
+        {t:"A filter", why:"A filter hides rows, but it doesn’t keep the header in place."},
+        {t:"Merging all the header cells into one", why:"Merged cells still scroll off the screen, and they cause problems when you sort."}
       ]
     },
     {id:"t1u9-q32", lesson:"t1u9-l13", level:3,
       q:"Ana’s team logs expenses with categories typed freely, and COUNTIF misses many entries. What’s the best long-term fix?",
       options:[
         {t:"Add a dropdown list for categories, then clean old entries", ok:true,
-          why:"Data validation stops new entries that don’t match. A one-time clean-up fixes the old ones (validation doesn’t fix existing data)."
+          why:"A dropdown list (data validation) stops new entries that don’t match. It doesn’t fix the entries that are already there, so the team also needs to clean those up once."
         },
-        {t:"Color-code the categories", why:"Colors don’t make typed text consistent, and functions can’t reliably count colors."},
+        {t:"Color-code the categories", why:"Colors don’t make the typed text consistent, and functions can’t count colors reliably."},
         {t:"Ask everyone on the team to type the category names more carefully",
-          why:"Good intentions don’t stop stray spaces and spelling variants; a dropdown does."
+          why:"Even careful people type a stray space or a different spelling now and then. A dropdown list prevents that."
         },
-        {t:"Merge cells with the same category", why:"Merging breaks sorting and filtering and doesn’t fix spellings."}
+        {t:"Merge cells with the same category", why:"Merged cells cause trouble when you sort or filter, and the spellings would still be different."}
       ]
     },
     {id:"t1u9-q33", lesson:"t1u9-l13", level:3,
       q:"Dmitri sorts a table and notices row 1, his header row, has moved into the middle of the data. What went wrong?",
       options:[
         {t:"The sort treated the header as data", ok:true,
-          why:"He should check the “has header row” option (My data has headers, Data has header row, Range contains column labels) so the header stays on top."
+          why:"Dmitri should check the option that tells the app about the header row. It’s called My data has headers, Data has header row or Range contains column labels. Then the header stays on top."
         },
-        {t:"The header row was too long", why:"Length doesn’t matter; the app needs to know it’s a header."},
-        {t:"Sorting always moves headers", why:"It does only when the app thinks they’re data."},
-        {t:"He should have merged the header cells", why:"Merging causes sorting problems rather than solving them."}
+        {t:"The header row was too long", why:"The length of the header doesn’t matter. The app needs to know that the row is a header."},
+        {t:"Sorting always moves headers", why:"Headers move only when the app thinks that they’re data."},
+        {t:"He should have merged the header cells", why:"Merged cells cause problems when you sort. They don’t solve any."}
       ]
     },
     {id:"t1u9-q34", lesson:"t1u9-l4", level:3, q:"Which harvest record is laid out as tidy data?",
@@ -4624,23 +4624,23 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {
           t:"Columns Plot, Month, Crop, Kg, with one row for each plot-month-crop weighing",
           ok:true,
-          why:"It has one record per row, one variable per column and one value per cell."
+          why:"This table has one record per row, one variable per column and one value per cell."
         },
         {
           t:"One row per plot, with columns June, July and August containing “2 kg tomatoes”",
-          why:"Months as columns and several values in one cell break two rules."
+          why:"The months are used as columns, and one cell holds several values. That breaks two of the rules."
         },
-        {t:"One row per plot, with sold crops shaded yellow", why:"Color carries information that should be a column."},
-        {t:"A table with a TOTAL row after each month’s records", why:"Totals mixed with records break sorting and double-count in sums."}
+        {t:"One row per plot, with sold crops shaded yellow", why:"The yellow color tells you which crops were sold, and that information should have its own column."},
+        {t:"A table with a TOTAL row after each month’s records", why:"TOTAL rows between the records cause trouble when you sort, and a sum would count those amounts twice."}
       ]
     },
     {id:"t1u9-q35", lesson:"t1u9-l13", level:2,
       q:"Hana filters her sales table to show one month. She wants the total of only the rows she can see. In Excel or Google Sheets, which formula gives it?",
       options:[
-        {t:"`=SUBTOTAL(109, C2:C200)`", ok:true, why:"SUBTOTAL with 109 adds only the visible rows, leaving out the ones a filter hides."},
-        {t:"`=SUM(C2:C200)`", why:"SUM also adds the hidden rows, so it still shows the whole year."},
-        {t:"`=SUM(C2:C200)/12`", why:"That is the average month, not the total of the month she is looking at."},
-        {t:"`=COUNT(C2:C200)`", why:"COUNT counts cells with numbers. It doesn’t add amounts, and it includes hidden rows too."}
+        {t:"`=SUBTOTAL(109, C2:C200)`", ok:true, why:"With 109, SUBTOTAL adds only the visible rows and leaves out the ones that a filter hides."},
+        {t:"`=SUM(C2:C200)`", why:"SUM adds the hidden rows too, so Hana would still see the total of the whole table."},
+        {t:"`=SUM(C2:C200)/12`", why:"This formula gives the average month, but Hana wants the total of the month that she’s looking at."},
+        {t:"`=COUNT(C2:C200)`", why:"COUNT tells you how many cells hold numbers. It doesn’t add amounts, and it includes the hidden rows too."}
       ]
     },
     {id:"t1u9-q36", lesson:"t1u9-l4", level:1, q:"What is a pivot table for?",
@@ -4648,131 +4648,131 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {t:"Summarizing tidy data by categories, like sales per month", ok:true,
           why:"You choose rows, columns and values, and the app builds the summary in a few clicks."
         },
-        {t:"Rotating a chart or table by 90 degrees so it fits on the page", why:"“Pivot” here means rearranging a summary, not rotating a picture."},
-        {t:"Locking the header row", why:"That’s freezing panes."},
-        {t:"Checking spelling in a column", why:"Pivot tables summarize; data validation and filters help with spelling problems."}
+        {t:"Rotating a chart or table by 90 degrees so it fits on the page", why:"“Pivot” sounds like turning something, but here it means rearranging a summary."},
+        {t:"Locking the header row", why:"You lock the header row by freezing panes."},
+        {t:"Checking spelling in a column", why:"A pivot table summarizes data. For spelling problems, use data validation and filters."}
       ]
     },
     {id:"t1u9-q37", lesson:"t1u9-l5", level:1,
       q:"Which chart best shows how a value changed month by month over two years?",
       options:[
-        {t:"A line chart", ok:true, why:"Line charts show change over time, with time along the horizontal axis."},
-        {t:"A pie chart", why:"Pie charts show parts of one whole, not change over time."},
-        {t:"A scatter chart", why:"Scatter charts show the relationship between two measures."},
-        {t:"A histogram", why:"Histograms show how values are spread across ranges."}
+        {t:"A line chart", ok:true, why:"A line chart shows how something changes over time, and the time goes along the horizontal axis."},
+        {t:"A pie chart", why:"A pie chart shows the parts of one whole. It doesn’t show change over time."},
+        {t:"A scatter chart", why:"A scatter chart shows how two measures are related."},
+        {t:"A histogram", why:"A histogram shows how values are spread across ranges."}
       ]
     },
     {id:"t1u9-q38", lesson:"t1u9-l5", level:1, q:"Where should the value axis of a bar chart start?",
       options:[
-        {t:"At zero", ok:true, why:"Bars are compared by length. ONS guidance says bar chart axes should always start at zero."},
-        {t:"Just below the smallest value", why:"That exaggerates differences: small gaps look huge."},
-        {t:"Wherever makes the chart look most dramatic", why:"Drama at the cost of accuracy misleads readers."},
-        {t:"At the average value", why:"Bars would then grow from the average, which isn’t how readers interpret them."}
+        {t:"At zero", ok:true, why:"We compare bars by their length. The ONS guidance says that the axis of a bar chart should always start at zero."},
+        {t:"Just below the smallest value", why:"If the axis starts there, small differences look huge."},
+        {t:"Wherever makes the chart look most dramatic", why:"A dramatic chart that isn’t accurate misleads its readers."},
+        {t:"At the average value", why:"The bars would then grow from the average, and readers don’t expect that."}
       ]
     },
     {id:"t1u9-q39", lesson:"t1u9-l5", level:3,
       q:"Priya’s sales were 200 last month and 205 this month. She wants to show this small rise honestly. Which is the best choice?",
       options:[
         {t:"A bar chart with the axis starting at zero, plus the words “up 2.5%”", ok:true,
-          why:"Bars starting at zero show the real, small difference, and the words make the change clear."
+          why:"When the bars start at zero, readers see how small the difference really is, and the words make the change clear."
         },
         {t:"A bar chart with the axis starting at 195, so the rise is easy to see",
-          why:"Above 195 the bars are 10 and 5 units tall, so this month looks twice as big. That exaggerates a 2.5% rise."
+          why:"Above 195, the bars are only 5 and 10 units tall, so this month looks twice as big as last month. The real rise is only 2.5%."
         },
-        {t:"A pie chart of the two months", why:"A pie shows parts of one whole. Two months of sales aren’t parts of a whole."},
-        {t:"A 3D bar chart, so the bars look more solid", why:"3D makes values harder to read and doesn’t fix anything."}
+        {t:"A pie chart of the two months", why:"A pie chart shows the parts of one whole, and two months of sales aren’t parts of a whole."},
+        {t:"A 3D bar chart, so the bars look more solid", why:"A 3D chart makes the values harder to read, and it doesn’t help to show the rise."}
       ]
     },
     {id:"t1u9-q40", lesson:"t1u9-l14", level:1, q:"What is a CSV file?",
       options:[
         {t:"A plain-text table with commas between the values", ok:true,
-          why:"One row per line, with commas between the values: CSV stands for comma-separated values."
+          why:"Each line of the file is one row, and commas separate the values. CSV stands for comma-separated values."
         },
-        {t:"Excel’s own file format", why:"Excel’s own format is .xlsx. CSV is plain text that any app can read."},
-        {t:"A compressed folder that holds several spreadsheets", why:"That describes a .zip file, not CSV."},
-        {t:"An image of a spreadsheet", why:"CSV is text, not an image."}
+        {t:"Excel’s own file format", why:"Excel’s own format is .xlsx. A CSV is plain text that any app can read."},
+        {t:"A compressed folder that holds several spreadsheets", why:"A compressed folder with files in it is a .zip file."},
+        {t:"An image of a spreadsheet", why:"A CSV holds text and not an image."}
       ]
     },
     {id:"t1u9-q41", lesson:"t1u9-l14", level:2,
       q:"You save a workbook with three sheets, formulas and colored headers as CSV. What does the CSV contain?",
       options:[
         {t:"The values of the current sheet only, as plain text", ok:true,
-          why:"CSV keeps values for one sheet. Formulas become their results; formatting and other sheets are lost."
+          why:"A CSV keeps the values of only one sheet. It stores the results of the formulas, and you lose the formatting and the other sheets."
         },
         {t:"All three sheets, with formulas",
-          why:"CSV holds a single table of values. Excel’s help says each CSV format saves only the active sheet."
+          why:"A CSV holds a single table of values. Excel’s help says that each CSV format saves only the active sheet."
         },
-        {t:"Everything, including colors and charts", why:"CSV is plain text, so it has no formatting or charts."},
-        {t:"Only the formulas, not their results", why:"It’s the other way around: results are saved, formulas are not."}
+        {t:"Everything, including colors and charts", why:"A CSV is plain text, so it can’t hold any formatting or charts."},
+        {t:"Only the formulas, not their results", why:"It’s the other way around. The CSV keeps the results and loses the formulas."}
       ]
     },
     {id:"t1u9-q42", lesson:"t1u9-l14", level:2, q:"Why does “José” sometimes appear as “JosÃ©” after a CSV is opened?",
       options:[
         {t:"It was read with a different text encoding", ok:true,
-          why:"The file is UTF-8. é takes two bytes in UTF-8; read with an older encoding, they show as two separate characters. Re-import as UTF-8."
+          why:"The file is in UTF-8, where é takes two bytes. An older encoding shows them as two separate characters. Import the file again as UTF-8."
         },
-        {t:"CSV files can’t store accented letters correctly", why:"They can, in UTF-8. The reader just has to use the same encoding."},
-        {t:"The cell’s number format is wrong", why:"Number formats affect numbers and dates, not how letters are decoded."},
-        {t:"Someone typed the name incorrectly", why:"The same pattern (Ã plus another character) is the signature of an encoding mismatch."}
+        {t:"CSV files can’t store accented letters correctly", why:"A CSV in UTF-8 can store accented letters. The app that opens it has to use the same encoding."},
+        {t:"The cell’s number format is wrong", why:"Number formats affect numbers and dates. They don’t change how the app reads letters."},
+        {t:"Someone typed the name incorrectly", why:"When you see Ã plus another character, the file was read with a different encoding. A typing mistake wouldn’t look like that."}
       ]
     },
     {id:"t1u9-q43", lesson:"t1u9-l14", level:3,
       q:"Kenji receives a CSV of customer postal codes, several starting with 0. What’s the safest way to bring it into his spreadsheet?",
       options:[
         {t:"Import it and set the postal code column to Text", ok:true,
-          why:"He can use Data → From Text/CSV or a Text Import dialog, for example. Importing lets him choose column types, so leading zeros are kept. Double-clicking lets the app guess and drop them."
+          why:"When Kenji imports the file, he can choose the type of each column and keep the zeros at the start. He can use Data → From Text/CSV or a Text Import dialog, for example. If he double-clicks the file, the app guesses and drops them."
         },
-        {t:"Double-click it, then format the column as Text", why:"By then the zeros are already gone; formatting afterwards can’t restore them."},
+        {t:"Double-click it, then format the column as Text", why:"By then the zeros are already gone, and a new format can’t bring them back."},
         {t:"Open and save it a few times so the app learns the format",
-          why:"Each round trip can apply the same guessing again. Keep the original untouched."
+          why:"Each time you open the file, the app can make the same wrong guess again. Keep the original file as it is."
         },
-        {t:"Rename the file from .csv to .xlsx", why:"Renaming doesn’t convert the file and may stop it opening at all."}
+        {t:"Rename the file from .csv to .xlsx", why:"A new name doesn’t convert the file, and it may not open at all after that."}
       ]
     },
     {id:"t1u9-q44", lesson:"t1u9-l14", level:3,
       q:"Lucía downloads a CSV from a European website and every row appears in a single column, with semicolons between the values. What should she do?",
       options:[
         {t:"Import it again and choose semicolon as the separator", ok:true,
-          why:"In countries that use a decimal comma, CSVs often use semicolons. Import dialogs let you choose the separator (Google Sheets can detect it automatically)."
+          why:"In countries with a decimal comma, CSVs often use semicolons between the values. You can choose the separator when you import the file (Google Sheets can detect it automatically)."
         },
-        {t:"Delete the semicolons by hand", why:"That would merge all the values together. The semicolons are the separators."},
-        {t:"Assume the file is damaged and ask for a new one", why:"The file is fine; it just uses a different separator."},
-        {t:"Change the column’s number format", why:"Number formats don’t split text into columns."}
+        {t:"Delete the semicolons by hand", why:"The semicolons separate the values. Without them, all the values in a row would run together."},
+        {t:"Assume the file is damaged and ask for a new one", why:"The file is fine. It only uses a different separator."},
+        {t:"Change the column’s number format", why:"A number format can’t split text into columns."}
       ]
     },
     {id:"t1u9-q45", lesson:"t1u9-l5", level:2, q:"Which title and labels make a chart understandable on its own?",
       options:[
         {t:"A specific title, axis titles and the data source", ok:true,
-          why:"For example “Cake sales by type, October 2026”, with axis titles such as “Number sold” and the source noted. These let readers understand the chart without you."
+          why:"A good title is, for example, “Cake sales by type, October 2026”, with axis titles such as “Number sold” and a note about the source. Then readers can understand the chart without you."
         },
-        {t:"“Chart 1”, with the default legend", why:"A generic title tells readers nothing about what they’re looking at."},
-        {t:"No title or labels at all, so the chart looks cleaner", why:"Without a title readers have to guess the question the chart answers."},
-        {t:"A 3D effect to draw attention", why:"3D makes values harder to read and adds no information."}
+        {t:"“Chart 1”, with the default legend", why:"“Chart 1” doesn’t tell readers anything about what they’re looking at."},
+        {t:"No title or labels at all, so the chart looks cleaner", why:"Without a title, readers have to guess which question the chart answers."},
+        {t:"A 3D effect to draw attention", why:"A 3D effect makes the values harder to read and doesn’t add any information."}
       ]
     },
     {id:"t1u9-q46", lesson:"t1u9-l1", level:1, q:"Which cells does the range `A2:A5` include?",
       options:[
         {t:"A2, A3, A4 and A5", ok:true, why:"A range includes the first cell, the last cell and every cell between them."},
-        {t:"Only A2 and A5", why:"The colon means “from … to”, so the cells between are included too. Only A2 and A5 would be written A2,A5."},
-        {t:"Rows 2 to 5 in every column", why:"A range of whole rows would be written 2:5. A2:A5 stays in column A."},
-        {t:"Columns A to E, in row 2", why:"The numbers are rows, not columns. A2:A5 goes down column A, from row 2 to row 5."}
+        {t:"Only A2 and A5", why:"The colon means “from … to”, so the cells in between are included too. For only A2 and A5, you’d write A2,A5."},
+        {t:"Rows 2 to 5 in every column", why:"For whole rows you’d write 2:5. A2:A5 stays in column A."},
+        {t:"Columns A to E, in row 2", why:"The numbers stand for rows, not columns. A2:A5 goes down column A from row 2 to row 5."}
       ]
     },
     {id:"t1u9-q47", lesson:"t1u9-l1", level:2, q:"How many cells are in the range `A1:B10`?",
       options:[
-        {t:"20", ok:true, why:"2 columns (A and B) × 10 rows (1 to 10) = 20 cells."},
-        {t:"12", why:"That adds 2 columns and 10 rows. A range is a rectangle, so multiply: 2 × 10 = 20."},
-        {t:"18", why:"That uses 9 rows (10 − 1). Count both ends: rows 1 to 10 are 10 rows, so 2 × 10 = 20."},
-        {t:"10", why:"That counts one column. The range covers columns A and B: 2 × 10 = 20."}
+        {t:"20", ok:true, why:"There are 2 columns (A and B) and 10 rows (1 to 10), so the range has 2 × 10 = 20 cells."},
+        {t:"12", why:"You added 2 columns and 10 rows. A range is a rectangle, so multiply: 2 × 10 = 20."},
+        {t:"18", why:"You counted 9 rows (10 − 1). Count both ends: rows 1 to 10 are 10 rows, so 2 × 10 = 20."},
+        {t:"10", why:"You counted only one column. The range covers columns A and B, so 2 × 10 = 20."}
       ]
     },
     {id:"t1u9-q48", lesson:"t1u9-l1", level:1,
       q:"Which part of the screen shows what the selected cell really holds, such as a formula?",
       options:[
-        {t:"The formula bar", ok:true, why:"The cell shows a result or a rounded number. The formula bar shows the real contents."},
+        {t:"The formula bar", ok:true, why:"The cell itself shows a result or a rounded number. In the formula bar you see what it really holds."},
         {t:"The name box", why:"The name box shows the cell’s address, such as B5, not what it holds."},
-        {t:"The sheet tabs", why:"The tabs switch between worksheets in the file."},
-        {t:"The cell itself", why:"The cell shows the result, which may be rounded or the answer to a hidden formula."}
+        {t:"The sheet tabs", why:"You use the tabs to switch between the worksheets in the file."},
+        {t:"The cell itself", why:"The cell shows only the result. It may be rounded, or it may come from a formula that you can’t see there."}
       ]
     },
     {id:"t1u9-q49", lesson:"t1u9-l1", level:2,
@@ -4781,12 +4781,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {
           t:"Typing into a selected cell replaces it; she should Undo, then double-tap the cell to change only the number",
           ok:true,
-          why:"A selected cell is replaced by whatever you type. Undo brings the address back, and double-tapping lets her edit part of it."
+          why:"Whatever you type replaces the content of a selected cell. Undo brings the address back, and after a double-tap Lucía can edit only a part of it."
         },
         {t:"The phone deleted the whole column; she must retype the column", why:"Only that one cell changed, and Undo can bring it back."},
-        {t:"Phones can’t change cells; she needs a computer", why:"Phone apps can edit cells. Double-tap to change part of a cell."},
+        {t:"Phones can’t change cells; she needs a computer", why:"You can edit cells in the phone apps too. Double-tap a cell to change only a part of it."},
         {t:"The address was too long for the cell; she should widen the column",
-          why:"Width only changes how much is visible. The address disappeared because her typing replaced it."
+          why:"The width only changes how much of the text you can see. The address disappeared because Lucía’s typing replaced it."
         }
       ]
     },
@@ -4794,153 +4794,153 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Ana’s spreadsheet file has three tabs at the bottom: Budget, Shopping and Notes. What are they?",
       options:[
         {t:"Three worksheets in one workbook", ok:true, why:"A workbook (the file) can hold several worksheets, each with its own tab."},
-        {t:"Three separate files", why:"Tabs at the bottom are sheets inside the same file."},
-        {t:"Three cells", why:"Cells are the boxes in the grid. Tabs are whole pages."},
-        {t:"Three ranges", why:"A range is a block of cells on one sheet, written like A2:C4."}
+        {t:"Three separate files", why:"The tabs at the bottom are sheets inside the same file."},
+        {t:"Three cells", why:"Cells are the boxes in the grid. Each tab opens a whole page of them."},
+        {t:"Three ranges", why:"A range is a block of cells on one sheet, and you write it like A2:C4."}
       ]
     },
     {id:"t1u9-q51", lesson:"t1u9-l2", level:1, q:"Which formula divides the value in B2 by the value in C2?",
       options:[
-        {t:"`=B2/C2`", ok:true, why:"A formula starts with =, and `/` is the division sign."},
-        {t:"`=B2÷C2`", why:"The ÷ sign isn’t used in formulas. Spreadsheets divide with `/`."},
-        {t:"`=B2\\C2`", why:"That is a backslash. Division uses the forward slash `/`."},
-        {t:"`B2/C2`", why:"Without = at the start, the app stores this as text and doesn’t calculate."}
+        {t:"`=B2/C2`", ok:true, why:"A formula starts with =, and you divide with `/`."},
+        {t:"`=B2÷C2`", why:"Formulas don’t use the ÷ sign. In a spreadsheet you divide with `/`."},
+        {t:"`=B2\\C2`", why:"This formula has a backslash. For division you need the forward slash `/`."},
+        {t:"`B2/C2`", why:"There’s no = at the start, so the app stores this as text and doesn’t calculate."}
       ]
     },
     {id:"t1u9-q52", lesson:"t1u9-l2", level:2,
       q:"Cell B3 shows 15%. What number does a formula use when it refers to B3?",
       options:[
-        {t:"0.15", ok:true, why:"A spreadsheet stores a percent as a decimal. 15% is 15 ÷ 100 = 0.15."},
-        {t:"15", why:"The cell shows 15%, but it holds 0.15. Dividing by 100 again would be a mistake."},
-        {t:"1.5", why:"15% is 15 out of 100, which is 0.15, not 1.5."},
-        {t:"0.0015", why:"That would be 15% divided by 100 again. The cell holds 0.15."}
+        {t:"0.15", ok:true, why:"A spreadsheet stores a percentage as a decimal number, so 15% is 15 ÷ 100 = 0.15."},
+        {t:"15", why:"The cell shows 15%, but it holds 0.15. If your formula divided by 100 as well, the result would be wrong."},
+        {t:"1.5", why:"15% means 15 out of 100. That’s 0.15, not 1.5."},
+        {t:"0.0015", why:"You divided 15% by 100 one more time. The cell already holds 0.15."}
       ]
     },
     {id:"t1u9-q53", lesson:"t1u9-l2", level:3,
       q:"Kenji typed a tax rate of 0.08 into 40 different formulas. Now the rate has changed to 0.09. What would have saved him work?",
       options:[
-        {t:"Putting the rate in one labeled cell and pointing every formula at it", ok:true, why:"Then he would change one cell, and all 40 formulas would update."},
-        {t:"Rounding every result to whole numbers", why:"Rounding doesn’t change the rate inside the formulas. He would still have to edit all 40."},
-        {t:"Writing the formulas without the = sign", why:"Without = they wouldn’t calculate at all."},
-        {t:"Using a bigger font for the rate", why:"How the rate looks makes no difference. It is typed into 40 formulas, so all 40 need editing."}
+        {t:"Putting the rate in one labeled cell and pointing every formula at it", ok:true, why:"Kenji would only have to change that one cell, and all 40 formulas would update."},
+        {t:"Rounding every result to whole numbers", why:"Rounding doesn’t change the rate inside the formulas, so Kenji would still have to edit all 40."},
+        {t:"Writing the formulas without the = sign", why:"Without the = sign, the formulas wouldn’t calculate at all."},
+        {t:"Using a bigger font for the rate", why:"It makes no difference how the rate looks. Kenji typed it into 40 formulas, so he’d have to edit all 40."}
       ]
     },
     {id:"t1u9-q54", lesson:"t1u9-l7", level:2,
       q:"D2 holds `=B2*C2`. Mei **cuts** D2 and pastes it into F5, so the formula moves. What does F5 hold?",
       options:[
-        {t:"`=B2*C2`", ok:true, why:"Moving a formula (cut and paste) keeps it pointing at the same cells. Only copies adjust."},
-        {t:"`=D5*E5`", why:"That is what a **copy** would become, two columns right and three rows down. A moved formula doesn’t adjust."},
-        {t:"`=B5*C5`", why:"A moved formula keeps every reference as it was, so the rows don’t change either."},
-        {t:"`#REF!`", why:"Nothing was deleted. The cells B2 and C2 still exist, so the moved formula still works."}
+        {t:"`=B2*C2`", ok:true, why:"When you cut a formula and paste it somewhere else, it still points at the same cells. References only adjust when you copy."},
+        {t:"`=D5*E5`", why:"You’d get this formula from a **copy**, because D2 to F5 is two columns right and three rows down. A formula that you move doesn’t adjust."},
+        {t:"`=B5*C5`", why:"A formula that you move keeps every reference as it was, so the rows don’t change either."},
+        {t:"`#REF!`", why:"Mei didn’t delete anything. The cells B2 and C2 still exist, so the formula works in its new place too."}
       ]
     },
     {id:"t1u9-q55", lesson:"t1u9-l3", level:1, q:"Which function gives the smallest number in a range?",
       options:[
-        {t:"MIN", ok:true, why:"MIN gives the smallest number, and MAX the largest."},
-        {t:"MAX", why:"MAX gives the largest number, the opposite of what is needed."},
-        {t:"COUNT", why:"COUNT tells you how many cells hold numbers, not which number is smallest."},
-        {t:"AVERAGE", why:"AVERAGE gives the middle value in the sense of the mean, not the smallest."}
+        {t:"MIN", ok:true, why:"MIN gives you the smallest number, and MAX gives you the largest."},
+        {t:"MAX", why:"MAX gives you the largest number, and you need the opposite."},
+        {t:"COUNT", why:"COUNT tells you how many cells hold numbers. It doesn’t tell you which number is smallest."},
+        {t:"AVERAGE", why:"AVERAGE adds the numbers and divides by how many there are. That gives you the mean, not the smallest number."}
       ]
     },
     {id:"t1u9-q56", lesson:"t1u9-l3", level:2, q:"B2:B6 hold 4, 8, (blank), 6 and 2. What does `=COUNT(B2:B6)` return?",
       options:[
-        {t:"4", ok:true, why:"COUNT counts the cells holding numbers: 4, 8, 6 and 2. The blank is skipped."},
-        {t:"5", why:"There are five cells, but one is blank, and COUNT skips blanks."},
-        {t:"20", why:"20 is the SUM of the numbers. COUNT counts cells."},
-        {t:"8", why:"8 is the MAX. COUNT counts how many numbers there are."}
+        {t:"4", ok:true, why:"COUNT counts the cells that hold numbers. Those are 4, 8, 6 and 2, and the blank cell is skipped."},
+        {t:"5", why:"The range has five cells, but one of them is blank, and COUNT skips blanks."},
+        {t:"20", why:"You added the numbers, and 20 is their SUM. COUNT only counts the cells."},
+        {t:"8", why:"8 is the largest number, so that would be the MAX. COUNT tells you how many numbers there are."}
       ]
     },
     {id:"t1u9-q57", lesson:"t1u9-l3", level:3,
       q:"A club records fees in B2:B30. Members who haven’t paid have a blank cell. Lin wants to know **how many** members have paid. Which formula should she use?",
       options:[
-        {t:"`=COUNT(B2:B30)`", ok:true, why:"COUNT counts the cells holding numbers, which are the people who paid. Blanks are skipped."},
-        {t:"`=SUM(B2:B30)`", why:"SUM adds up the money paid. Lin wants how many people paid."},
-        {t:"`=COUNTA(A2:A30)`", why:"That counts the names in column A, so it includes everyone, paid or not."},
-        {t:"`=MAX(B2:B30)`", why:"MAX gives the largest fee, not how many people paid."}
+        {t:"`=COUNT(B2:B30)`", ok:true, why:"COUNT counts the cells that hold numbers, and those belong to the members who have paid. It skips the blanks."},
+        {t:"`=SUM(B2:B30)`", why:"SUM adds up the money, but Lin wants to know how many people have paid."},
+        {t:"`=COUNTA(A2:A30)`", why:"This formula counts the names in column A, so it includes everyone, whether they’ve paid or not."},
+        {t:"`=MAX(B2:B30)`", why:"MAX gives the largest fee. It doesn’t tell Lin how many people have paid."}
       ]
     },
     {id:"t1u9-q58", lesson:"t1u9-l6", level:2,
       q:"A spreadsheet stores a whole day as 1. What number does it store for the time 06:00 (six in the morning)?",
       options:[
-        {t:"0.25", ok:true, why:"6 hours is a quarter of 24 hours, so 06:00 is 0.25 of a day."},
-        {t:"6", why:"6 would mean six whole days. Times are fractions of one day."},
-        {t:"0.6", why:"That treats the time as a decimal number. 6 hours out of 24 is 6 ÷ 24 = 0.25."},
-        {t:"600", why:"Times aren’t stored as the digits you type. They are fractions of a day: 6 ÷ 24 = 0.25."}
+        {t:"0.25", ok:true, why:"6 hours are a quarter of 24 hours, so 06:00 is stored as 0.25 of a day."},
+        {t:"6", why:"A 6 would mean six whole days. A time is stored as a fraction of one day."},
+        {t:"0.6", why:"You turned 06:00 into the decimal number 0.6. But 6 hours out of 24 are 6 ÷ 24 = 0.25."},
+        {t:"600", why:"The app doesn’t store the digits that you type for a time. It stores a fraction of a day: 6 ÷ 24 = 0.25."}
       ]
     },
     {id:"t1u9-q59", lesson:"t1u9-l6", level:2,
       q:"A club shares one sheet with members in several countries. Which way of typing dates avoids mixing up day and month?",
       options:[
-        {t:"Year-month-day, such as 2026-04-03", ok:true, why:"Year-month-day has only one reading, and the major apps recognize it as a date."},
-        {t:"Day then month, such as 03/04", why:"In the United States, 03/04 means March 4; in most other countries, 3 April."},
-        {t:"Month then day, such as 04/03", why:"This is just as ambiguous: readers elsewhere would read it as 4 March."},
-        {t:"Typing every date as text", why:"Text dates can’t be sorted by date or subtracted, and readers still disagree about the order."}
+        {t:"Year-month-day, such as 2026-04-03", ok:true, why:"Everybody reads year-month-day the same way, and the major apps recognize it as a date."},
+        {t:"Day then month, such as 03/04", why:"In the United States, people read 03/04 as March 4. In most other countries it means 3 April."},
+        {t:"Month then day, such as 04/03", why:"This order causes the same problem, because readers in other countries would read it as 4 March."},
+        {t:"Typing every date as text", why:"You can’t subtract dates that are stored as text or sort them by date. Readers would also still disagree about the order."}
       ]
     },
     {id:"t1u9-q60", lesson:"t1u9-l6", level:2, q:'B5 holds the number 60. What does `="Total: "&B5` show?',
       options:[
-        {t:"Total: 60", ok:true, why:"& joins the text in quotes (including its space) with the value of B5."},
-        {t:"Total: B5", why:"B5 is outside the quotes, so it is a cell address. The formula uses the value in B5."},
-        {t:"Total:60", why:"The text in quotes ends with a space, so there is a space before 60."},
-        {t:"An error, because text and numbers can’t be joined", why:"& can join text and numbers. The result is text."}
+        {t:"Total: 60", ok:true, why:"The & sign joins the text in quotes, including the space at the end, with the value of B5."},
+        {t:"Total: B5", why:"B5 is outside the quotes, so it’s a cell address, and the formula uses the value in that cell."},
+        {t:"Total:60", why:"The text in quotes ends with a space, so you see a space before the 60."},
+        {t:"An error, because text and numbers can’t be joined", why:"The & sign can join text and numbers. The result is text."}
       ]
     },
     {id:"t1u9-q61", lesson:"t1u9-l6", level:3,
       q:"Tomás pastes 10, 20 and 30 into B2:B4 from a web page. `=SUM(B2:B4)` shows 30, and the 10 and 20 are on the left of their cells. What is the most likely cause?",
       options:[
         {t:"The 10 and 20 were pasted as text, so SUM skips them", ok:true,
-          why:"Text lines up on the left by default, and SUM skips text. Only the 30 was added. Retype them or convert them to numbers."
+          why:"Text lines up on the left by default, and SUM skips it, so it added only the 30. Tomás should retype the other two or convert them to numbers."
         },
         {t:"SUM only adds the last cell of a range",
-          why:"SUM adds every number in the range. The left alignment shows that two of the values are text."
+          why:"SUM adds every number in the range. Two of the values are on the left, so they’re probably text."
         },
-        {t:"The cells are formatted to hide decimals", why:"A format can’t remove a value from a total. Text values are skipped."},
-        {t:"The sheet needs to be saved before it recalculates the total", why:"Spreadsheets recalculate by themselves. The values are the problem."}
+        {t:"The cells are formatted to hide decimals", why:"A format can’t remove a value from a total. SUM skips values that are stored as text."},
+        {t:"The sheet needs to be saved before it recalculates the total", why:"Spreadsheets recalculate by themselves. The problem is in the values that Tomás pasted."}
       ]
     },
     {id:"t1u9-q62", lesson:"t1u9-l9", level:1, q:"What does `<>` mean in a comparison?",
       options:[
         {t:"Not equal to", ok:true, why:"`=B2<>50` is TRUE for any value except 50."},
-        {t:"Less than or equal to", why:"That is written `<=`."},
-        {t:"Greater than or equal to", why:"That is written `>=`."},
-        {t:"Join two values", why:"Joining text uses `&`."}
+        {t:"Less than or equal to", why:"You write “less than or equal to” as `<=`."},
+        {t:"Greater than or equal to", why:"You write “greater than or equal to” as `>=`."},
+        {t:"Join two values", why:"You use `&` to join two values."}
       ]
     },
     {id:"t1u9-q63", lesson:"t1u9-l9", level:2, q:'C2 holds 10. What does `=IF(C2<=10, "Reorder", "OK")` show?',
       options:[
         {t:"Reorder", ok:true, why:"10 is less than or equal to 10, so the test is TRUE and IF shows its first result."},
-        {t:"OK", why:"That would be the result with `<`. With `<=`, exactly 10 counts."},
-        {t:"10", why:"IF shows one of its two results, not the value it tested."},
-        {t:"TRUE", why:"The comparison is TRUE, but IF turns that into its first result: Reorder."}
+        {t:"OK", why:"You’d see OK if the formula used `<`. With `<=`, a value of 10 counts too."},
+        {t:"10", why:"IF shows one of its two results. It doesn’t show the value that it tested."},
+        {t:"TRUE", why:"The comparison is TRUE, but IF doesn’t show that word. It shows its first result, Reorder."}
       ]
     },
     {id:"t1u9-q64", lesson:"t1u9-l9", level:2, q:'B2 holds 70. What does `=IF(B2>=80, "A", IF(B2>=65, "B", "C"))` show?',
       options:[
-        {t:"B", ok:true, why:"70 is not 80 or more, so the second IF runs. 70 is 65 or more, so it shows B."},
-        {t:"A", why:"A needs 80 or more. 70 fails the first test."},
-        {t:"C", why:"C is shown only if both tests fail. 70 passes the second test (65 or more)."},
-        {t:"An error, because IF can’t contain another IF", why:"An IF can go inside another IF. This is called nesting."}
+        {t:"B", ok:true, why:"70 isn’t 80 or more, so the formula goes on to the second IF. 70 is 65 or more, so it shows B."},
+        {t:"A", why:"You need 80 or more for an A, so 70 doesn’t pass the first test."},
+        {t:"C", why:"You get a C only if both tests fail. 70 passes the second one, because it’s 65 or more."},
+        {t:"An error, because IF can’t contain another IF", why:"You can put one IF inside another. This is called nesting."}
       ]
     },
     {id:"t1u9-q65", lesson:"t1u9-l9", level:3,
       q:"Ana types `=IF(B2>=50,“Pass”,“Retake”)` on her phone, and the app refuses it. The test and the words are right. What is the most likely cause?",
       options:[
         {t:"Her keyboard typed curly quotes; formulas need straight quotes", ok:true,
-          why:'Many phone keyboards change " into “ ”. Retype the quotes, or use a straight-quote key such as the Formula Lab’s.'
+          why:"Many phone keyboards change \" into “ ”. Ana can retype the quotes or use a key for straight quotes, such as the one in the Formula Lab."
         },
-        {t:"IF doesn’t work on phones", why:"IF works the same way in phone apps. The quote marks are the problem."},
-        {t:"The words Pass and Retake are too long", why:"Text results can be long. The curly quotes are what the app can’t read."},
-        {t:"`>=` must be written as ≥", why:"It is the other way around: formulas need `>=`, not ≥."}
+        {t:"IF doesn’t work on phones", why:"IF works the same way in phone apps. The problem is the quote marks."},
+        {t:"The words Pass and Retake are too long", why:"A text result can be long. The app can’t read the curly quotes."},
+        {t:"`>=` must be written as ≥", why:"It’s the other way around. Formulas need `>=`, and they don’t understand ≥."}
       ]
     },
     {id:"t1u9-q66", lesson:"t1u9-l9", level:2,
       q:'Column C holds `=IF(B2>=40,"0","5")` for shipping. Why does a SUM of column C give 0?',
       options:[
         {t:"The quotes make the results text, and SUM skips text", ok:true,
-          why:'"0" and "5" are text. Leave numbers without quotes: `=IF(B2>=40,0,5)`.'
+          why:"In quotes, \"0\" and \"5\" are text. Write numbers without quotes: `=IF(B2>=40,0,5)`."
         },
-        {t:"IF results can never be added up", why:"Number results can be added. These results are text because of the quotes."},
-        {t:"SUM can’t add a column of formulas", why:"SUM adds the results of formulas, as long as they are numbers."},
+        {t:"IF results can never be added up", why:"You can add up IF results if they’re numbers. The quotes turned these ones into text."},
+        {t:"SUM can’t add a column of formulas", why:"SUM can add the results of formulas, as long as they’re numbers."},
         {t:"The boundary should be `>` instead of `>=`",
           why:"The boundary decides which result each row gets. It doesn’t explain why the total is 0."
         }
@@ -4949,107 +4949,107 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     {id:"t1u9-q67", lesson:"t1u9-l10", level:2,
       q:"Amounts are in C2:C9. Which formula counts the amounts of **at least** 100?",
       options:[
-        {t:'`=COUNTIF(C2:C9, ">=100")`', ok:true, why:"“At least 100” includes 100 itself, so use `>=`, inside the quotes."},
-        {t:'`=COUNTIF(C2:C9, ">100")`', why:"`>100` leaves out amounts of exactly 100."},
-        {t:"`=COUNTIF(C2:C9, >=100)`", why:'A comparison criterion needs quotes: `">=100"`.'},
-        {t:'`=SUMIF(C2:C9, ">=100")`', why:"SUMIF adds the amounts. The question asks how many."}
+        {t:'`=COUNTIF(C2:C9, ">=100")`', ok:true, why:"“At least 100” includes 100 itself, so you need `>=`, and it goes inside the quotes."},
+        {t:'`=COUNTIF(C2:C9, ">100")`', why:"With `>100`, amounts of 100 are left out."},
+        {t:"`=COUNTIF(C2:C9, >=100)`", why:"A criterion with a comparison sign needs quotes: `\">=100\"`."},
+        {t:'`=SUMIF(C2:C9, ">=100")`', why:"SUMIF adds up the amounts, but the question asks how many there are."}
       ]
     },
     {id:"t1u9-q68", lesson:"t1u9-l10", level:3,
       q:"E1 holds a minimum score, 60. Which criterion makes COUNTIF count the scores at or above the value in E1?",
       options:[
-        {t:'`">="&E1`', ok:true, why:'The operator is text in quotes, and & joins it to the value in E1, making `">=60"`.'},
-        {t:'`">=E1"`', why:"Inside quotes, E1 is just two letters, so the app compares the scores with the text E1."},
-        {t:"`>=E1`", why:'Without quotes the operator can’t stand on its own. Join the quoted operator to the cell: `">="&E1`.'},
-        {t:'`"E1"`', why:"That is the text E1, not the cell. It also has no comparison sign."}
+        {t:'`">="&E1`', ok:true, why:"The operator is text, so it’s in quotes. The & sign joins it to the value in E1, and together they make `\">=60\"`."},
+        {t:'`">=E1"`', why:"Inside quotes, E1 is only two characters. The app compares the scores with the text E1 and not with the cell."},
+        {t:"`>=E1`", why:"The operator can’t stand on its own without quotes. Put it in quotes and join it to the cell: `\">=\"&E1`."},
+        {t:'`"E1"`', why:"In quotes, E1 is text and not the cell. This criterion also has no comparison sign."}
       ]
     },
     {id:"t1u9-q69", lesson:"t1u9-l10", level:2,
       q:'A2:A9 hold names and C2:C9 hold hours. What does `=SUMIF(A2:A9, "Amara")` give?',
       options:[
         {t:"0, because without a sum range it adds the names", ok:true,
-          why:"Without the third argument, SUMIF adds the cells it checked. Names are text, so the result is 0."
+          why:"There’s no third argument, so SUMIF adds the cells that it checked. Those are names, and names are text, so the result is 0."
         },
-        {t:"Amara’s total hours", why:"The hours column isn’t in the formula. Add it as the third argument: C2:C9."},
-        {t:"How many rows are Amara’s", why:"Counting rows is COUNTIF. SUMIF adds."},
-        {t:"An error, because SUMIF needs three arguments", why:"The third argument is optional, so there is no error, just a total of 0."}
+        {t:"Amara’s total hours", why:"The formula doesn’t mention the hours column. You’d have to add it as the third argument: C2:C9."},
+        {t:"How many rows are Amara’s", why:"COUNTIF would count the rows. SUMIF adds."},
+        {t:"An error, because SUMIF needs three arguments", why:"The third argument is optional. You don’t get an error, only a total of 0."}
       ]
     },
     {id:"t1u9-q70", lesson:"t1u9-l10", level:1, q:"What two things does COUNTIF need?",
       options:[
-        {t:"Where to look, and what to look for", ok:true, why:"COUNTIF(range, criterion): the range to check and the condition to meet."},
-        {t:"Where to look, what to look for and what to add up", why:"Those are SUMIF’s three arguments. COUNTIF only counts."},
-        {t:"Only a range", why:"Without a criterion, COUNTIF wouldn’t know what to count."},
-        {t:"A range and a column number", why:"A column number is an argument of VLOOKUP, a lookup function."}
+        {t:"Where to look, and what to look for", ok:true, why:"In COUNTIF(range, criterion), you give the range to check and the condition to meet."},
+        {t:"Where to look, what to look for and what to add up", why:"SUMIF needs those three arguments. COUNTIF only counts, so it has nothing to add up."},
+        {t:"Only a range", why:"Without a criterion, COUNTIF wouldn’t know what it should count."},
+        {t:"A range and a column number", why:"VLOOKUP, a lookup function, is the one that needs a column number."}
       ]
     },
     {id:"t1u9-q71", lesson:"t1u9-l11", level:1, q:"In `=XLOOKUP(F2, A2:A40, C2:C40)`, what is A2:A40?",
       options:[
-        {t:"Where to look for the value in F2", ok:true, why:"XLOOKUP’s arguments are: what to find, where to look, what to bring back."},
-        {t:"What to bring back", why:"That is the third argument, C2:C40."},
-        {t:"The value to find", why:"That is the first argument, F2."},
-        {t:"The message to show if nothing is found", why:'That would be an optional fourth argument, such as "Not found".'}
+        {t:"Where to look for the value in F2", ok:true, why:"You tell XLOOKUP three things in this order: what to find, where to look and what to bring back."},
+        {t:"What to bring back", why:"What to bring back is the third argument, C2:C40."},
+        {t:"The value to find", why:"The value to find is the first argument, F2."},
+        {t:"The message to show if nothing is found", why:"A message like \"Not found\" would be a fourth argument, and it’s optional."}
       ]
     },
     {id:"t1u9-q72", lesson:"t1u9-l11", level:2,
       q:"A table is in C2:F30, and the price is in column E of the sheet. What column number does VLOOKUP need?",
       options:[
-        {t:"3", ok:true, why:"Count from the table’s first column: C = 1, D = 2, E = 3."},
-        {t:"5", why:"E is the 5th column of the sheet, but VLOOKUP counts from the table’s first column, C."},
-        {t:"E", why:"VLOOKUP needs a number, counted from the table’s first column."},
-        {t:"4", why:"C = 1, D = 2, E = 3. Column F would be 4."}
+        {t:"3", ok:true, why:"Count from the first column of the table: C is 1, D is 2 and E is 3."},
+        {t:"5", why:"E is the 5th column of the sheet, but VLOOKUP starts counting at the table’s first column, C."},
+        {t:"E", why:"VLOOKUP needs a number, not a letter. You count from the table’s first column."},
+        {t:"4", why:"C is 1, D is 2 and E is 3. The number 4 would be column F."}
       ]
     },
     {id:"t1u9-q73", lesson:"t1u9-l11", level:3,
       q:"A tax table lists the start of each bracket, sorted: 0, 10000, 40000. Which formula finds the bracket for an income of 25000 in B2? (The table is in H2:I4.)",
       options:[
         {t:"`=VLOOKUP(B2, H2:I4, 2, TRUE)`", ok:true,
-          why:"An approximate match finds the largest start value not above 25000, which is 10000. That is what brackets need."
+          why:"An approximate match finds the largest start value that isn’t above 25000. That’s 10000, so the formula brings back the right bracket."
         },
-        {t:"`=VLOOKUP(B2, H2:I4, 2, FALSE)`", why:"An exact match looks for exactly 25000, which isn’t in the table, so it shows #N/A."},
-        {t:"`=VLOOKUP(B2, H2:I4, 3, TRUE)`", why:"The table H2:I4 has only two columns, so column 3 gives #REF!."},
-        {t:"`=COUNTIF(H2:H4, B2)`", why:"COUNTIF counts matches. It doesn’t bring back a bracket."}
+        {t:"`=VLOOKUP(B2, H2:I4, 2, FALSE)`", why:"With FALSE, the formula looks for 25000 itself. That number isn’t in the table, so it shows #N/A."},
+        {t:"`=VLOOKUP(B2, H2:I4, 3, TRUE)`", why:"The table H2:I4 has only two columns, so you get #REF! if you ask for column 3."},
+        {t:"`=COUNTIF(H2:H4, B2)`", why:"COUNTIF only counts matches. It can’t bring back a bracket from the table."}
       ]
     },
     {id:"t1u9-q74", lesson:"t1u9-l11", level:2,
       q:"Kenji fills `=XLOOKUP(A2, D2:D5, E2:E5)` down a column. The first rows work, but lower rows show #N/A. What should he change?",
       options:[
         {t:"Lock the lookup ranges: `$D$2:$D$5` and `$E$2:$E$5`", ok:true,
-          why:"Unlocked, the ranges slide down with each copy and leave out the top rows of the table. A2 stays relative so each row looks up its own value."
+          why:"Without the $ signs, the ranges slide down with each copy and leave out the top rows of the table. A2 stays relative, so each row looks up its own value."
         },
-        {t:"Add FALSE at the end", why:"XLOOKUP already matches exactly. The moving ranges are the problem."},
-        {t:"Lock A2 as $A$2", why:"Then every row would look up the same value. The table ranges are the ones that must stay fixed."},
-        {t:"Sort the table", why:"XLOOKUP doesn’t need a sorted table. The ranges move when copied."}
+        {t:"Add FALSE at the end", why:"XLOOKUP already looks for an exact match. The problem is that the ranges move."},
+        {t:"Lock A2 as $A$2", why:"If Kenji locks A2, every row looks up the same value. The table ranges are the part that has to stay in place."},
+        {t:"Sort the table", why:"XLOOKUP doesn’t need a sorted table. The problem is that the ranges move when he copies the formula."}
       ]
     },
     {id:"t1u9-q75", lesson:"t1u9-l12", level:1, q:"A cell shows `#NAME?`. What is a likely cause?",
       options:[
         {t:"A misspelled function name, such as SUMM", ok:true,
-          why:"#NAME? means the app met a word it doesn’t know. Text without quotes causes it too."
+          why:"#NAME? means that the app found a word it doesn’t know. You also see it when text has no quotes."
         },
-        {t:"Dividing by zero", why:"That gives #DIV/0!."},
-        {t:"A lookup that found nothing", why:"That gives #N/A."},
-        {t:"A column that is too narrow", why:"That shows ####, which isn’t an error."}
+        {t:"Dividing by zero", why:"If you divide by zero, you get #DIV/0!."},
+        {t:"A lookup that found nothing", why:"A lookup that finds nothing gives #N/A."},
+        {t:"A column that is too narrow", why:"In a narrow column you see ####, and that isn’t an error."}
       ]
     },
     {id:"t1u9-q76", lesson:"t1u9-l12", level:2, q:"Which formula gives `#VALUE!` when C2 holds the word “none”?",
       options:[
         {t:"`=B2*C2`", ok:true, why:"The * sign can’t multiply text, so the result is #VALUE!."},
-        {t:"`=SUM(B2:C2)`", why:"SUM skips text in a range, so it adds the numbers and shows no error."},
-        {t:"`=COUNTA(B2:C2)`", why:"COUNTA counts non-empty cells, text included, so there is no error."},
-        {t:"`=COUNT(B2:C2)`", why:"COUNT counts the numbers and ignores the text, so there is no error."}
+        {t:"`=SUM(B2:C2)`", why:"SUM skips text in a range, so it adds the numbers and doesn’t show an error."},
+        {t:"`=COUNTA(B2:C2)`", why:"COUNTA counts every cell that isn’t empty, and that includes text. It doesn’t show an error."},
+        {t:"`=COUNT(B2:C2)`", why:"COUNT counts the numbers and ignores the text, so it doesn’t show an error."}
       ]
     },
     {id:"t1u9-q77", lesson:"t1u9-l12", level:3,
       q:"Codes pasted from an email make every lookup show `#N/A`, though the codes look right. Which change is most likely to help?",
       options:[
         {t:"Look up `TRIM(` of the code `)`, or clean the codes with TRIM first", ok:true,
-          why:"Pasted text often has spaces at the start or end. TRIM removes them, and the codes then match."
+          why:"Pasted text often has spaces at the start or end. TRIM removes them, and then the codes match."
         },
-        {t:"Use IFERROR to show 0 instead", why:"That hides the message but the lookups still find nothing."},
-        {t:"Make the column wider", why:"Width changes only the display, not whether the codes match."},
+        {t:"Use IFERROR to show 0 instead", why:"IFERROR would hide the message, but the lookups would still find nothing."},
+        {t:"Make the column wider", why:"The width changes only the display. It has no effect on whether the codes match."},
         {t:"Change the lookup to an approximate match",
-          why:"An approximate match on codes can return the wrong row. The spaces are the real problem."
+          why:"With codes, an approximate match can return the wrong row. The spaces are the real problem."
         }
       ]
     },
@@ -5060,63 +5060,63 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ok:true,
           why:"IFERROR hides every error, including the ones you need to see and fix."
         },
-        {t:"IFNA is faster than IFERROR", why:"Speed isn’t the reason. IFNA hides less."},
-        {t:"IFERROR doesn’t work with lookups", why:"It does work, but it hides too much."},
-        {t:"IFNA fixes the lookup, so that it finds the value after all", why:"IFNA only changes what is shown when nothing is found."}
+        {t:"IFNA is faster than IFERROR", why:"The reason isn’t speed. IFNA hides fewer errors."},
+        {t:"IFERROR doesn’t work with lookups", why:"IFERROR does work with lookups, but it hides too much."},
+        {t:"IFNA fixes the lookup, so that it finds the value after all", why:"IFNA can’t repair the lookup. It only changes what you see when nothing is found."}
       ]
     },
     {id:"t1u9-q79", lesson:"t1u9-l12", level:1, q:"In Excel, a cell with a date shows `########`. What should you do?",
       options:[
-        {t:"Make the column wider", ok:true, why:"#### means the value doesn’t fit. It isn’t an error."},
-        {t:"Retype the date", why:"The date is fine. It just doesn’t fit in the column."},
-        {t:"Wrap the formula in IFERROR", why:"There is no error to hide. Widen the column."},
-        {t:"Delete the column", why:"That would delete the data. Widening the column shows it."}
+        {t:"Make the column wider", ok:true, why:"#### means that the value doesn’t fit in the column. It isn’t an error."},
+        {t:"Retype the date", why:"The date is fine, but the column is too narrow for it."},
+        {t:"Wrap the formula in IFERROR", why:"There’s no error that you could hide. Make the column wider."},
+        {t:"Delete the column", why:"You’d delete the data too. If you make the column wider, you can see it."}
       ]
     },
     {id:"t1u9-q80", lesson:"t1u9-l4", level:2,
       q:'A Category column holds “Food” 10 times and “Food ” (with a space at the end) 3 times. What does `=COUNTIF(B2:B14, "Food")` return?',
       options:[
-        {t:"10", ok:true, why:"The three entries with a trailing space don’t match “Food”, so they aren’t counted."},
-        {t:"13", why:"Spaces matter to COUNTIF. “Food ” is a different entry from “Food”."},
-        {t:"3", why:"3 is the number of entries with the extra space. COUNTIF counts the exact matches: 10."},
-        {t:"0", why:"The ten plain “Food” entries match, so the count is 10."}
+        {t:"10", ok:true, why:"The three entries with a space at the end don’t match “Food”, so COUNTIF doesn’t count them."},
+        {t:"13", why:"COUNTIF pays attention to spaces. For the app, “Food ” and “Food” are different entries."},
+        {t:"3", why:"There are 3 entries with the extra space, and those don’t match. COUNTIF counts the 10 that do."},
+        {t:"0", why:"The ten entries without the extra space match “Food”, so the count is 10."}
       ]
     },
     {id:"t1u9-q81", lesson:"t1u9-l4", level:2,
       q:"In a tidy harvest table, nobody weighed one plot in July. How should that cell be recorded?",
       options:[
         {t:"Left blank, following one rule for missing values used everywhere", ok:true,
-          why:"A blank means “not recorded”. Use 0 only for a real zero, and never mix blank, 0, “n/a” and “-”."
+          why:"A blank cell means “not recorded”. Use 0 only for a real zero, and never mix blank, 0, “n/a” and “-”."
         },
-        {t:"0", why:"0 means the plot really produced nothing. That is a different fact from “not weighed”."},
-        {t:"“n/a” in this cell, “-” in others", why:"Mixing markers makes counting unreliable, and text in a number column is skipped by SUM."},
-        {t:"Colored red", why:"Functions can’t read color reliably. Missing values need a clear rule in the data itself."}
+        {t:"0", why:"A 0 says that the plot really produced nothing. Here nobody weighed it, so we don’t know."},
+        {t:"“n/a” in this cell, “-” in others", why:"With different markers, you can’t count the missing values reliably. SUM also skips any text in a number column."},
+        {t:"Colored red", why:"Functions can’t read colors reliably. You need a clear rule for missing values in the data itself."}
       ]
     },
     {id:"t1u9-q82", lesson:"t1u9-l4", level:1, q:"In a tidy table of weights, where does the unit “kg” belong?",
       options:[
-        {t:"In the column header, such as Kg", ok:true, why:"Then each cell holds just a number, which SUM and AVERAGE can use."},
+        {t:"In the column header, such as Kg", ok:true, why:"With the unit in the header, each cell holds only a number, and SUM and AVERAGE can use it."},
         {t:"In every cell, such as “5 kg”", why:"“5 kg” is text, so SUM and AVERAGE skip it."},
-        {t:"In a merged cell above the table", why:"Merged cells get in the way of sorting and filtering. The header is the place."},
-        {t:"Nowhere: units don’t matter", why:"Readers need the unit. Put it in the header."}
+        {t:"In a merged cell above the table", why:"Merged cells get in the way when you sort or filter. The unit belongs in the header."},
+        {t:"Nowhere: units don’t matter", why:"Readers need to know the unit, so put it in the header."}
       ]
     },
     {id:"t1u9-q83", lesson:"t1u9-l5", level:1, q:"In a chart, what is the legend?",
       options:[
-        {t:"The key that says which color or line is which series", ok:true, why:"A legend is needed when there are several series to tell apart."},
+        {t:"The key that says which color or line is which series", ok:true, why:"You need a legend when a chart has several series that readers have to tell apart."},
         {t:"The title above the chart", why:"The title says what the chart shows. The legend explains the colors or lines."},
-        {t:"The line with numbers along the side", why:"That is the value axis."},
-        {t:"The note about where the data came from", why:"That is the source note, usually under the chart."}
+        {t:"The line with numbers along the side", why:"The line with numbers along the side is the value axis."},
+        {t:"The note about where the data came from", why:"The note about where the data came from is the source note. It’s usually under the chart."}
       ]
     },
     {id:"t1u9-q84", lesson:"t1u9-l5", level:2,
       q:"Kenji’s line chart of monthly electricity use starts its value axis at 200, not 0. Is that acceptable?",
       options:[
         {t:"Yes, for a line chart, if the axis labels make the start clear", ok:true,
-          why:"We read a line by its position and slope, not its length, so a cropped axis can be fine when it is clearly labeled."
+          why:"We read a line by its position and slope, not by its length. So the axis doesn’t have to start at zero, as long as it’s clearly labeled."
         },
-        {t:"No: every chart’s axis must start at zero", why:"That rule is for bar and column charts, which we read by length."},
-        {t:"Yes, and bar charts can do the same", why:"Bars are read by length, so a bar chart’s axis should start at zero."},
+        {t:"No: every chart’s axis must start at zero", why:"Bar and column charts have to start at zero, because we read them by length. Line charts are different."},
+        {t:"Yes, and bar charts can do the same", why:"We read bars by their length, so the axis of a bar chart should start at zero."},
         {t:"No: line charts shouldn’t have a value axis", why:"A line chart needs a labeled value axis, so readers know where it starts."}
       ]
     },
@@ -5124,12 +5124,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Tomás will share a sheet of volunteer hours with a sponsor. It also holds every volunteer’s phone number. What should he do?",
       options:[
         {t:"Share a copy without the phone number column", ok:true,
-          why:"The sponsor doesn’t need phone numbers. Removing them from a copy keeps them private."
+          why:"The sponsor doesn’t need the phone numbers. If Tomás takes them out of a copy, they stay private."
         },
-        {t:"Share it as it is, because the sponsor is trusted", why:"Trust doesn’t make it necessary. Share only the data the other person needs."},
-        {t:"Hide the phone column and share the live sheet with Editor access", why:"An editor can easily unhide the column."},
+        {t:"Share it as it is, because the sponsor is trusted", why:"Even if you trust someone, share only the data that they need."},
+        {t:"Hide the phone column and share the live sheet with Editor access", why:"Someone with Editor access can easily unhide the column."},
         {t:"Color the phone numbers white so they can’t be seen",
-          why:"The numbers are still in the cells, and anyone can select them or change the color."
+          why:"The numbers are still in the cells. Anyone can select them or change the color."
         }
       ]
     }

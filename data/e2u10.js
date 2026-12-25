@@ -89,30 +89,30 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u10-l1-x1", after:1, type:"number", q:"A layer at a site is dated to about **9,500 years ago**. Using the lesson’s rule of thumb, about which year BCE is that? Give the number only.", answer:7500, tol:100, unit:"BCE", why:"Subtract about 2,000 years for the Common Era so far: 9,500 − 2,000 = 7,500. So the layer is from about **7500 BCE**. The answer is rough, which fits the rough date.", wrongs:[{v:11500, tol:100, why:"You added 2,000 instead of subtracting it. Years ago counts back from today, and today is about 2,000 years into the Common Era, so the BCE number is smaller."},{v:9500, tol:100, why:"This keeps the “years ago” number. BCE counts back from the start of the Common Era, not from today, so you need to subtract about 2,000."}]},
+    {id:"e2u10-l1-x1", after:1, type:"number", q:"A layer at a site is dated to about **9,500 years ago**. Using the lesson’s rule of thumb, about which year BCE is that? Give the number only.", answer:7500, tol:100, unit:"BCE", why:"Subtract about 2,000 years for the Common Era so far: 9,500 − 2,000 = 7,500. So the layer is from about **7500 BCE**. The answer is only rough, because the date itself is rough.", wrongs:[{v:11500, tol:100, why:"You added 2,000, but you need to subtract it. “Years ago” counts back from today, and today is about 2,000 years into the Common Era, so the BCE number is smaller."},{v:9500, tol:100, why:"You kept the “years ago” number. BCE counts back from the start of the Common Era, not from today, so you need to subtract about 2,000."}]},
     {id:"e2u10-l1-x2", after:3, type:"mcq", q:"What did the 2017 Jebel Irhoud finds change?", options:[
-      {t:"They moved the earliest known date for our species back to about 300,000 years ago.", ok:true, why:"Right. The fossils and the heated flints found with them are dated to about 300,000 years ago, about 100,000 years older than the earlier record."},
-      {t:"They showed that our species began in North Africa only, and nowhere else on the continent at all.", why:"The finds made a single birthplace less likely. Researchers suggest groups across much of Africa contributed to our species."},
-      {t:"They showed that Homo sapiens began outside Africa.", why:"Jebel Irhoud is in Morocco, in Africa. The evidence still points to Africa as the origin."},
-      {t:"They gave an exact year for the first Homo sapiens.", why:"No method gives an exact year this far back. The date is about 300,000 years, with a margin of error."}]},
+      {t:"They moved the earliest known date for our species back to about 300,000 years ago.", ok:true, why:"The fossils and the heated flints found with them are dated to about 300,000 years ago. That’s about 100,000 years older than the earlier record."},
+      {t:"They showed that our species began in North Africa only, and nowhere else on the continent at all.", why:"The finds made a single birthplace less likely. Researchers suggest that groups across much of Africa contributed to our species."},
+      {t:"They showed that Homo sapiens began outside Africa.", why:"Jebel Irhoud is in Morocco, which is in Africa. The evidence still points to Africa as the origin."},
+      {t:"They gave an exact year for the first Homo sapiens.", why:"No method can give an exact year this far back. The date is about 300,000 years ago, with a margin of error."}]},
     {id:"e2u10-l1-x3", after:4, type:"order", q:"Put these steps in the spread of our species in order, from earliest to latest.", items:[
-      {t:"Homo sapiens appears in Africa", why:"About 300,000 years ago, from fossils such as those at Jebel Irhoud."},
-      {t:"The main spread out of Africa", why:"Roughly 70,000 to 45,000 years ago; genetic studies place it no later than about 43,500 years ago."},
-      {t:"People reach Australia by boat", why:"At least 45,000 to 50,000 years ago, possibly earlier."},
-      {t:"People are in the Americas", why:"At least about 21,000 years ago on the White Sands evidence, which is still debated; much later than Australia in any case."},
-      {t:"People settle Aotearoa New Zealand", why:"About 1250–1300 CE, one of the last large places people reached."}]},
+      {t:"Homo sapiens appears in Africa", why:"Our species appeared about 300,000 years ago. We know this from fossils such as those at Jebel Irhoud."},
+      {t:"The main spread out of Africa", why:"People spread out of Africa roughly 70,000 to 45,000 years ago. Genetic studies say it happened no later than about 43,500 years ago."},
+      {t:"People reach Australia by boat", why:"People crossed the sea to Australia at least 45,000 to 50,000 years ago, and possibly earlier."},
+      {t:"People are in the Americas", why:"The White Sands evidence says that people were there at least about 21,000 years ago. That date is still debated, but it was much later than Australia in any case."},
+      {t:"People settle Aotearoa New Zealand", why:"People settled there in about 1250–1300 CE. It was one of the last large places that people reached."}]},
     {id:"e2u10-l1-x4", after:5, type:"sort", q:"Is each statement a settled finding or an open debate (as of 2026)?", buckets:["Settled finding","Open debate"], items:[
-      {t:"People outside Africa carry a small share of Neanderthal DNA.", b:0, why:"Many genome studies since 2010 agree on this, at about 1 to 2 percent."},
-      {t:"People reached Australia about 65,000 years ago.", b:1, why:"The Madjedbebe date is supported by its excavators but questioned by others. The safer statement is “at least 45,000 to 50,000 years ago”."},
+      {t:"People outside Africa carry a small share of Neanderthal DNA.", b:0, why:"Many genome studies since 2010 agree on this. The share is about 1 to 2 percent."},
+      {t:"People reached Australia about 65,000 years ago.", b:1, why:"The archaeologists who dug at Madjedbebe support this date, but others question it. It’s safer to say “at least 45,000 to 50,000 years ago”."},
       {t:"Homo sapiens first appeared in Africa.", b:0, why:"Every fossil and genetic study so far supports an African origin."},
-      {t:"Why Neanderthals died out.", b:1, why:"Climate, numbers, disease and competition have all been suggested. Researchers still disagree."},
-      {t:"The White Sands footprints show people in the Americas 21,000 years ago.", b:1, why:"A second study in 2023 supported the date, but some archaeologists still question it."},
-      {t:"People had reached every continent except Antarctica long before farming.", b:0, why:"Foragers lived in Africa, Asia, Europe, Australia and the Americas long before farming. Farming began only about 12,000 years ago."}]},
+      {t:"Why Neanderthals died out.", b:1, why:"Researchers have suggested climate, small numbers, disease and competition. They still disagree about the answer."},
+      {t:"The White Sands footprints show people in the Americas 21,000 years ago.", b:1, why:"A second study supported the date in 2023, but some archaeologists still question it."},
+      {t:"People had reached every continent except Antarctica long before farming.", b:0, why:"Foragers lived in Africa, Asia, Europe, Australia and the Americas long before anyone farmed. Farming only began about 12,000 years ago."}]},
     {id:"e2u10-l1-x5", after:6, type:"mcq", q:"Kenji reads: “Before farming, people were primitive and lived simple lives.” Which reply fits the evidence best?", options:[
-      {t:"That’s right, because they had no writing and so no culture.", why:"Culture does not need writing. Beads, art, tools and burials show rich cultures long before writing."},
-      {t:"Foragers made art, ornaments and complex tools, and crossed seas. “Primitive” does not fit.", ok:true, why:"Right. The evidence shows skilled, varied ways of life. Historians avoid “primitive” because it ranks peoples on a ladder."},
-      {t:"That’s right for Neanderthals but wrong for Homo sapiens.", why:"Neanderthals also made tools, used fire and made ornaments. The ranking is wrong for them too."},
-      {t:"We can’t say anything about foragers, because there are no written records from before farming and writing began.", why:"Archaeology, ancient DNA and dating methods tell us a lot, even without writing."}]},
+      {t:"That’s right, because they had no writing and so no culture.", why:"People can have a rich culture without writing. They made beads, art and tools and buried their dead long before anyone wrote."},
+      {t:"Foragers made art, ornaments and complex tools, and crossed seas. “Primitive” does not fit.", ok:true, why:"The evidence shows that foragers were skilled and lived in many different ways. Historians avoid “primitive” because it ranks peoples as if they stood on a ladder."},
+      {t:"That’s right for Neanderthals but wrong for Homo sapiens.", why:"Neanderthals also made tools and ornaments and used fire. It’s wrong to call them “primitive” too."},
+      {t:"We can’t say anything about foragers, because there are no written records from before farming and writing began.", why:"Archaeology, ancient DNA and dating methods can tell us a lot about foragers, even without writing."}]},
     {id:"e2u10-l1-x6", after:6, type:"explain", q:"A friend says, “The textbooks keep changing the dates of early humans, so scientists don’t really know anything.” Using the lesson, explain why the dates change and what is still well supported.", size:"3–5 sentences", model:"The dates come from physical evidence such as fossils, tools, layers of earth and ancient DNA, so they are estimates with ranges. When new sites are found or methods improve, the estimates move, as with Jebel Irhoud in 2017. That is how evidence-based knowledge should work. Some points are very well supported: our species began in Africa about 300,000 years ago, and people outside Africa carry some Neanderthal DNA. Other points, such as the first arrival in Australia or the Americas, are still debated.", points:["Says dates are estimates from physical evidence","Gives an example of a date that changed","Says changing with new evidence is normal","Separates well-supported findings from open debates"]}
    ],
    apply:{intro:"These tasks help you look at the deep past the way researchers do. They use free museum websites and need no account.",
@@ -204,28 +204,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l2-x1", after:1, type:"mcq", q:"Which of these is the best sign that a plant had been **domesticated**, not just gathered?", options:[
-      {t:"People ate a lot of it.", why:"People ate many wild plants in large amounts. Eating alone does not change the plant."},
-      {t:"Its seeds stayed on the stalk, so it needed people to plant it.", ok:true, why:"Right. This change in the plant’s body shows that people had shaped it over many generations."},
-      {t:"It grew near a village.", why:"Wild plants also grow near villages. Location alone is not enough."},
-      {t:"It was drawn many times in cave paintings near the fields of the village.", why:"Paintings show what people noticed, not whether a plant had changed."}]},
+      {t:"People ate a lot of it.", why:"People ate large amounts of many wild plants. Eating a plant doesn’t change it."},
+      {t:"Its seeds stayed on the stalk, so it needed people to plant it.", ok:true, why:"When seeds stay on the stalk, the plant can’t spread them by itself. A change like this shows that people had shaped the plant over many generations."},
+      {t:"It grew near a village.", why:"Wild plants grow near villages too, so the location isn’t enough."},
+      {t:"It was drawn many times in cave paintings near the fields of the village.", why:"Paintings show what people noticed. They can’t tell you whether a plant had changed."}]},
     {id:"e2u10-l2-x2", after:3, type:"match", q:"Match each region to a crop that was domesticated there.", pairs:[
-      ["Fertile Crescent","Wheat and barley","These were among the first crops, about 11,000 years ago."],
-      ["Mesoamerica","Maize (from teosinte)","Maize traces at Xihuatoxtla, Mexico, are at least 8,700 years old."],
-      ["New Guinea highlands","Taro and banana","Kuk Swamp shows farming for 7,000 and possibly 10,000 years."],
-      ["Eastern Sudan and the Sahel","Sorghum and pearl millet","Sorghum shows domestication traits in the fourth millennium BCE."],
-      ["Eastern North America","Sunflower","Indigenous peoples domesticated squash about 5,000 years ago, and sunflower soon after."]]},
-    {id:"e2u10-l2-x3", after:3, type:"number", q:"Wheat and barley were cultivated in the Fertile Crescent about **11,000 years ago**. Squash was domesticated in eastern North America about **5,000 years ago**. About how many years apart are these two starts?", answer:6000, tol:200, unit:"years", why:"Subtract the smaller from the larger: 11,000 − 5,000 = **6,000 years**. Both are “years ago”, so you subtract directly. Farming did not start everywhere at the same time.", wrongs:[{v:16000, tol:200, why:"You added the two numbers. To find the gap between two dates, subtract."},{v:4000, tol:200, why:"Check the subtraction: 11,000 − 5,000 is 6,000, not 4,000."}]},
+      ["Fertile Crescent","Wheat and barley","People in the Fertile Crescent grew wheat and barley about 11,000 years ago. They were among the first crops."],
+      ["Mesoamerica","Maize (from teosinte)","Traces of maize from Xihuatoxtla in Mexico are at least 8,700 years old."],
+      ["New Guinea highlands","Taro and banana","Kuk Swamp in New Guinea shows that people have farmed there for 7,000 years, and possibly 10,000."],
+      ["Eastern Sudan and the Sahel","Sorghum and pearl millet","Sorghum shows signs of domestication there in the fourth millennium BCE."],
+      ["Eastern North America","Sunflower","Indigenous peoples in eastern North America domesticated squash about 5,000 years ago, and sunflower soon after."]]},
+    {id:"e2u10-l2-x3", after:3, type:"number", q:"Wheat and barley were cultivated in the Fertile Crescent about **11,000 years ago**. Squash was domesticated in eastern North America about **5,000 years ago**. About how many years apart are these two starts?", answer:6000, tol:200, unit:"years", why:"Subtract the smaller number from the larger one: 11,000 − 5,000 = **6,000 years**. Both dates are “years ago”, so you can subtract them directly. As you can see, farming didn’t start everywhere at the same time.", wrongs:[{v:16000, tol:200, why:"You added the two numbers. To find the gap between two dates, subtract."},{v:4000, tol:200, why:"Check your subtraction: 11,000 − 5,000 is 6,000, not 4,000."}]},
     {id:"e2u10-l2-x4", after:4, type:"sort", q:"Which explanation of why farming began does each statement support?", buckets:["Climate","Population pressure","Social reasons"], items:[
-      {t:"The end of the Ice Age brought warmer and more stable weather.", b:0, why:"This is the climate explanation for the timing."},
-      {t:"More people in one valley needed more food from the same land.", b:1, why:"This is population pressure."},
-      {t:"Foragers gathered in large numbers for feasts at Göbekli Tepe.", b:2, why:"Gatherings and feasts needing extra food is a social explanation."},
-      {t:"Plants became easier to rely on year after year as rainfall steadied.", b:0, why:"Steadier weather is part of the climate explanation."},
-      {t:"Leaders wanted extra grain to share and gain prestige.", b:2, why:"Prestige and sharing are social reasons."},
-      {t:"Groups that had grown larger could no longer move to new hunting areas.", b:1, why:"Crowding and lack of space is population pressure."}]},
+      {t:"The end of the Ice Age brought warmer and more stable weather.", b:0, why:"This statement uses the weather to explain why farming began when it did, so it supports the climate explanation."},
+      {t:"More people in one valley needed more food from the same land.", b:1, why:"More people had to live from the same land, so they needed more food. That’s population pressure."},
+      {t:"Foragers gathered in large numbers for feasts at Göbekli Tepe.", b:2, why:"Big gatherings and feasts need extra food. If people farmed for that reason, the explanation is a social one."},
+      {t:"Plants became easier to rely on year after year as rainfall steadied.", b:0, why:"When rainfall is steadier, plants are easier to rely on. That’s part of the climate explanation."},
+      {t:"Leaders wanted extra grain to share and gain prestige.", b:2, why:"These leaders wanted to share food and gain prestige, which are social reasons."},
+      {t:"Groups that had grown larger could no longer move to new hunting areas.", b:1, why:"The groups were too crowded to move on and find new land. That’s population pressure."}]},
     {id:"e2u10-l2-x5", after:5, type:"mcq", q:"Ancient DNA from early farmers in Europe shows that most of their ancestry came from Anatolia. What does this suggest about how farming reached Europe?", options:[
-      {t:"Mainly by farmers moving and mixing with local foragers", ok:true, why:"Right. The DNA shows that people themselves moved."},
-      {t:"Only by local foragers copying their neighbors", why:"Copying alone would not change the ancestry of the people. The DNA shows newcomers."},
-      {t:"By farmers who pushed out every local forager, with no mixing between the two groups at all", why:"The DNA also shows mixing with local foragers."},
+      {t:"Mainly by farmers moving and mixing with local foragers", ok:true, why:"The farmers’ DNA came mostly from Anatolia, so the people themselves must have moved, and not just their ideas."},
+      {t:"Only by local foragers copying their neighbors", why:"If local people had only copied their neighbors, their ancestry wouldn’t have changed. The DNA shows that newcomers arrived."},
+      {t:"By farmers who pushed out every local forager, with no mixing between the two groups at all", why:"The DNA also shows that the farmers mixed with local foragers."},
       {t:"From the Americas, by sea", why:"There was no contact across the Atlantic at that time."}]},
     {id:"e2u10-l2-x6", after:5, type:"explain", q:"A textbook says: “Agriculture was invented in the Middle East and later spread to the rest of the world.” Explain what is wrong with this, using the lesson.", size:"3–5 sentences", model:"The Fertile Crescent was one early center, about 11,000 years ago, but it was not the only one. Researchers count at least about 11 regions where people domesticated plants or animals on their own. Examples are rice and millet in China, maize in Mesoamerica, taro and banana in New Guinea, sorghum in Africa and sunflower in eastern North America. Farming did spread from some centers, as people moved and ideas were copied. But many regions developed it on their own.", points:["Says the Fertile Crescent was early but not the only center","Gives the idea of many independent centers","Names at least two other centers with examples","Mentions that spreading also happened, by people or ideas"]}
    ],
@@ -319,33 +319,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l3-x1", after:2, type:"sort", q:"Sort each way of life by how its people mainly got food.", buckets:["Foraging","Farming","Pastoralism"], items:[
-      {t:"A group that moves with its cattle between wet-season and dry-season pastures", b:2, why:"Living mainly from herds is pastoralism."},
-      {t:"A village that plants maize, beans and squash in nearby fields", b:1, why:"Growing crops in fields is farming."},
-      {t:"A band that gathers wild nuts and fish along a river through the year", b:0, why:"Gathering wild food and fishing is foraging."},
-      {t:"Herders who trade camel milk for grain at a market town", b:2, why:"Their main food source is their herd; trading with farmers was common."},
-      {t:"Households that store barley in pits for the winter", b:1, why:"Storing a grown crop is a farming practice."}]},
-    {id:"e2u10-l3-x2", after:3, type:"number", q:"UNESCO dates the farming settlement of **Çatalhöyük** to about **7400–6200 BCE**. For about how many years were people living there?", answer:1200, tol:0, unit:"years", why:"With BCE dates, the bigger number is earlier, so subtract: 7400 − 6200 = **1,200 years**. That is many generations of farmers in one place, which shows how settled life had become.", wrongs:[{v:13600, tol:0, why:"You added the two dates. To find a length of time, subtract the later date from the earlier one: 7400 − 6200."},{v:-1200, tol:0, why:"The length of time cannot be negative. With BCE dates, subtract the smaller number from the bigger one: 7400 − 6200."}]},
+      {t:"A group that moves with its cattle between wet-season and dry-season pastures", b:2, why:"This group lives mainly from its cattle, so it’s pastoralist."},
+      {t:"A village that plants maize, beans and squash in nearby fields", b:1, why:"The villagers grow their crops in fields, so they’re farmers."},
+      {t:"A band that gathers wild nuts and fish along a river through the year", b:0, why:"This band gathers wild food and catches fish, so it lives by foraging."},
+      {t:"Herders who trade camel milk for grain at a market town", b:2, why:"These herders get their food mainly from their camels, even though they trade. It was common for herders to trade with farmers."},
+      {t:"Households that store barley in pits for the winter", b:1, why:"The households grew this barley and stored it for later, so they live by farming."}]},
+    {id:"e2u10-l3-x2", after:3, type:"number", q:"UNESCO dates the farming settlement of **Çatalhöyük** to about **7400–6200 BCE**. For about how many years were people living there?", answer:1200, tol:0, unit:"years", why:"With BCE dates, the bigger number is earlier, so subtract: 7400 − 6200 = **1,200 years**. Many generations of farmers lived in this one place, which shows how settled life had become.", wrongs:[{v:13600, tol:0, why:"You added the two dates. To find a length of time, subtract the later date from the earlier one: 7400 − 6200."},{v:-1200, tol:0, why:"A length of time can’t be negative. With BCE dates, subtract the smaller number from the bigger one: 7400 − 6200."}]},
     {id:"e2u10-l3-x3", after:3, type:"mcq", q:"Why did crowded farming villages have more infectious disease than forager camps?", options:[
-      {t:"Farmers were weaker by nature.", why:"There is no such natural difference. Living conditions explain it."},
-      {t:"Crowding, waste and close contact with animals helped diseases spread.", ok:true, why:"Right. Several diseases, such as measles, first came from animals and spread in dense settlements."},
-      {t:"Foragers had modern medicine.", why:"No one had modern medicine then. Foragers’ small, mobile groups made it harder for diseases to spread."},
-      {t:"Grain itself carries infections, so eating more bread made people sick more often.", why:"Grain does not carry these diseases. People and animals living close together do."}]},
+      {t:"Farmers were weaker by nature.", why:"Farmers weren’t weaker by nature. Their living conditions explain the difference."},
+      {t:"Crowding, waste and close contact with animals helped diseases spread.", ok:true, why:"Farmers lived close together, near their waste and their animals. Several diseases, such as measles, first came from animals and spread in dense settlements."},
+      {t:"Foragers had modern medicine.", why:"Nobody had modern medicine then. Foragers lived in small groups that moved around, so diseases couldn’t spread as easily."},
+      {t:"Grain itself carries infections, so eating more bread made people sick more often.", why:"Grain doesn’t carry these diseases. They spread when people and animals live close together."}]},
     {id:"e2u10-l3-x4", after:4, type:"match", q:"Match each researcher or work to its argument.", pairs:[
-      ["Cohen and Armelagos (1984)","Most studies, from 19 regions, found health declined after farming","Their edited book compared skeletons before and after farming in many regions."],
-      ["Mummert and colleagues (2011)","Most studies show adult height falling with farming","Their review found this in populations in Africa, Asia, Europe, the Middle East and the Americas."],
-      ["Diamond (1987 essay)","Farming was “the worst mistake” in human history","A deliberately provocative argument about health, work and inequality."],
-      ["Graeber and Wengrow (2021)","Inequality was not an automatic result of farming","They argue early societies organized themselves in many ways."]]},
+      ["Cohen and Armelagos (1984)","Most studies, from 19 regions, found health declined after farming","Cohen and Armelagos edited this book. It compared skeletons from before and after farming in many regions."],
+      ["Mummert and colleagues (2011)","Most studies show adult height falling with farming","Their review found this in Africa, Asia, Europe, the Middle East and the Americas."],
+      ["Diamond (1987 essay)","Farming was “the worst mistake” in human history","Diamond meant to provoke people with this phrase. His argument is about health, work and inequality."],
+      ["Graeber and Wengrow (2021)","Inequality was not an automatic result of farming","Graeber and Wengrow argue that early societies organized themselves in many different ways."]]},
     {id:"e2u10-l3-x5", after:5, type:"spot", q:"Tap the claims in this paragraph that go beyond the evidence in the lesson.", ask:"goes beyond the evidence", parts:[
       "Studies of skeletons ",
-      {t:"show that most early farming populations were shorter than the foragers before them.", flag:false, why:"This matches the 2011 review."},
+      {t:"show that most early farming populations were shorter than the foragers before them.", flag:false, why:"The 2011 review found this too, so the claim matches the evidence."},
       " ",
-      {t:"This proves that every farmer in history was unhealthy.", flag:true, why:"Overgeneralization. The finding is an average for early farming periods, with exceptions, and health later rose a lot."},
+      {t:"This proves that every farmer in history was unhealthy.", flag:true, why:"“Every farmer in history” goes too far. The finding is an average for early farming periods and has exceptions, and people’s health improved a lot later on."},
       " Farming also ",
-      {t:"allowed populations to grow much larger.", flag:false, why:"Larger populations are a well-supported result of farming."},
+      {t:"allowed populations to grow much larger.", flag:false, why:"The evidence supports this well. Farming did lead to larger populations."},
       " ",
-      {t:"So farming was clearly a mistake, and all historians agree.", flag:true, why:"This is one side of a debate, not a consensus. Others stress what farming made possible."},
+      {t:"So farming was clearly a mistake, and all historians agree.", flag:true, why:"Historians don’t all agree on this, because it’s only one side of a debate. Others stress what farming made possible."},
       " ",
-      {t:"Stored surpluses could be controlled by a few families.", flag:false, why:"This is a reasonable reading of grave evidence, which the lesson presents."}]},
+      {t:"Stored surpluses could be controlled by a few families.", flag:false, why:"The lesson shows evidence from graves, and this is a reasonable way to read it."}]},
     {id:"e2u10-l3-x6", after:5, type:"explain", q:"Mei asks: “Did farming make people’s lives better or worse?” Give her a balanced answer using the lesson.", size:"3–5 sentences", model:"For many people in the first farming generations, it probably made life harder. Most skeleton studies show shorter adults, more tooth decay, hunger and infection, partly because of narrow diets and crowded villages. But farming fed far more people, gave stored food for bad seasons and made later cities, writing and science possible. Researchers like Diamond stress the costs, while others stress the gains. The answer depends on whose life and which time span you look at.", points:["Gives evidence of health costs from skeletons","Gives at least one gain, such as larger populations or surpluses","Says that researchers disagree","Notes that the answer depends on who and which time span"]}
    ],
    apply:{intro:"These tasks help you look at the costs and gains of big changes the way historians do.",
@@ -425,31 +425,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l4-x1", after:1, type:"sort", q:"Which description fits a **farming village**, and which fits an early **city**?", buckets:["Farming village","Early city"], items:[
-      {t:"Most households grow their own food in nearby fields.", b:0, why:"Most village households farm."},
-      {t:"Many people work as scribes, potters and priests and eat food grown by others.", b:1, why:"Specialists who do not farm are a mark of a city."},
-      {t:"A large temple, built by thousands of workers, stands at the center.", b:1, why:"Big organized projects need a city-sized surplus and a government."},
-      {t:"A few hundred people live in it.", b:0, why:"Villages were usually small; cities held thousands or more."},
-      {t:"Officials collect grain from the countryside and give out rations.", b:1, why:"Collecting and sharing out surpluses is typical of early cities and states."}]},
+      {t:"Most households grow their own food in nearby fields.", b:0, why:"In a village, most households grow their own food."},
+      {t:"Many people work as scribes, potters and priests and eat food grown by others.", b:1, why:"Scribes, potters and priests don’t farm, so others must grow their food. Having many specialists like these is a sign of a city."},
+      {t:"A large temple, built by thousands of workers, stands at the center.", b:1, why:"Thousands of builders need food and someone to organize them. Only a city had a big enough surplus and a government."},
+      {t:"A few hundred people live in it.", b:0, why:"A few hundred people make a village. Early cities had thousands of people or more."},
+      {t:"Officials collect grain from the countryside and give out rations.", b:1, why:"Early cities and states typically collected surplus grain and shared it out."}]},
     {id:"e2u10-l4-x2", after:3, type:"match", q:"Match each early center to a feature the lesson describes.", pairs:[
       ["Uruk","Possibly the world’s largest settlement by about 3200 BCE","The Met describes Uruk this way."],
-      ["Mohenjo-daro","Streets at right angles and covered drains","UNESCO highlights its planning and sanitation."],
-      ["Caral","About 5,000 years old, with pyramid platforms, in Peru","UNESCO calls it the oldest center of civilization in the Americas."],
-      ["Anyang (Shang)","Oracle bones with the earliest known Chinese writing","Shang kings had questions carved on bones and shells."]]},
+      ["Mohenjo-daro","Streets at right angles and covered drains","UNESCO highlights how well Mohenjo-daro was planned and how it dealt with waste water."],
+      ["Caral","About 5,000 years old, with pyramid platforms, in Peru","UNESCO calls Caral the oldest center of civilization in the Americas."],
+      ["Anyang (Shang)","Oracle bones with the earliest known Chinese writing","Shang kings had questions carved on bones and shells at Anyang."]]},
     {id:"e2u10-l4-x3", after:4, type:"mcq", q:"Why do researchers call Chinese writing a **pristine** invention?", options:[
-      {t:"It is the oldest writing in the world.", why:"Mesopotamian writing is about 2,000 years older."},
-      {t:"Its makers had no known contact with any other writing system.", ok:true, why:"Right. “Pristine” means invented without having seen another script."},
-      {t:"It has never changed in any way since the Shang kings first carved it on bones.", why:"Chinese characters changed a lot over 3,000 years."},
-      {t:"It was copied from Egyptian hieroglyphs.", why:"There is no evidence of this. That would make it not pristine."}]},
+      {t:"It is the oldest writing in the world.", why:"Writing in Mesopotamia is about 2,000 years older than Chinese writing."},
+      {t:"Its makers had no known contact with any other writing system.", ok:true, why:"“Pristine” means that people invented a script without ever having seen another one."},
+      {t:"It has never changed in any way since the Shang kings first carved it on bones.", why:"Chinese characters have changed a lot over 3,000 years."},
+      {t:"It was copied from Egyptian hieroglyphs.", why:"There’s no evidence that Chinese writing was copied from Egypt. And if it had been copied, it wouldn’t be pristine."}]},
     {id:"e2u10-l4-x4", after:4, type:"order", q:"Put these in order, from earliest to latest.", items:[
-      {t:"Writing on clay tablets at Uruk", why:"About 3300–3100 BCE, the oldest known writing."},
-      {t:"The Indus cities at their height", why:"About 2600–1900 BCE."},
-      {t:"Shang oracle-bone writing in China", why:"By about 1200 BCE."},
-      {t:"The earliest Mesoamerican writing", why:"By about 400 BCE, perhaps earlier; the dates are debated."}]},
+      {t:"Writing on clay tablets at Uruk", why:"The tablets from Uruk are from about 3300–3100 BCE, and they have the oldest known writing."},
+      {t:"The Indus cities at their height", why:"The Indus cities were at their height in about 2600–1900 BCE."},
+      {t:"Shang oracle-bone writing in China", why:"People in China were writing on oracle bones by about 1200 BCE."},
+      {t:"The earliest Mesoamerican writing", why:"This writing appeared by about 400 BCE, or perhaps earlier. The dates are debated."}]},
     {id:"e2u10-l4-x5", after:5, type:"mcq", q:"An Inca official ties a set of colored, knotted cords to record how many people live in a valley. What is this, and what does it show?", options:[
-      {t:"A khipu; states could keep detailed records without a script like cuneiform.", ok:true, why:"Right. Knots, positions and colors stored numbers and other information."},
-      {t:"A decoration with no meaning; the Inca kept no records.", why:"Khipu stored numbers and more. Inca officials used them across the empire."},
-      {t:"A copy of Spanish writing, made by Inca officials after the Spanish arrived in the Andes in the 1530s", why:"Khipu are much older. The archaeologists at Caral report one from thousands of years before the Inca."},
-      {t:"A kind of oracle bone used to ask the gods questions", why:"Oracle bones are Shang Chinese. Khipu were for record-keeping."}]},
+      {t:"A khipu; states could keep detailed records without a script like cuneiform.", ok:true, why:"The knots, their positions and the colors stored numbers and other information. The Inca could run a large state this way."},
+      {t:"A decoration with no meaning; the Inca kept no records.", why:"The Inca did keep records. Their officials used khipu all over the empire to store numbers and more."},
+      {t:"A copy of Spanish writing, made by Inca officials after the Spanish arrived in the Andes in the 1530s", why:"Khipu are much older than Spanish rule. The archaeologists at Caral report one from thousands of years before the Inca."},
+      {t:"A kind of oracle bone used to ask the gods questions", why:"Oracle bones come from Shang China. People in the Andes used khipu to keep records."}]},
     {id:"e2u10-l4-x6", after:5, type:"explain", q:"Explain to a friend why historians say writing was invented “more than once”, and what early writing was mainly used for.", size:"3–5 sentences", model:"Researchers have found at least four writing systems made by people who had never seen another one: in Mesopotamia, Egypt, China and Mesoamerica. China and Mesoamerica had no contact with the older systems, so their writing must be separate inventions; Egypt’s independence is debated. Early writing was mostly practical. In Uruk it recorded goods and workers’ rations, and in China it recorded kings’ questions to the gods. Laws, letters and literature came later.", points:["Names at least three of the four places","Explains why some cannot be copies (no contact)","Says early writing was mostly for records or state needs","Gives one example of an early use"]}
    ],
    apply:{intro:"These tasks use free museum collections to look at early cities and writing.",
@@ -533,30 +533,30 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u10-l5-x1", after:2, type:"number", q:"The Royal Road was about **2,500 km** long. If a traveler walks about **30 km a day**, about how many days does the journey take? Round to the nearest whole day.", answer:83, tol:2, unit:"days", why:"Divide the distance by the distance per day: 2,500 ÷ 30 = 83.3, so about **83 days**, close to three months. Relay riders did it far faster.", wrongs:[{v:75000, tol:500, why:"You multiplied instead of dividing. To find time, divide distance by speed."},{v:8, tol:1, why:"This looks like 250 ÷ 30. Check the zeros: the road was 2,500 km."}]},
+    {id:"e2u10-l5-x1", after:2, type:"number", q:"The Royal Road was about **2,500 km** long. If a traveler walks about **30 km a day**, about how many days does the journey take? Round to the nearest whole day.", answer:83, tol:2, unit:"days", why:"Divide the distance by the distance per day: 2,500 ÷ 30 = 83.3, so it takes about **83 days**, or almost three months. Relay riders were far faster.", wrongs:[{v:75000, tol:500, why:"You multiplied, but you need to divide. To find the time, divide the distance by the speed."},{v:8, tol:1, why:"It looks like you worked out 250 ÷ 30. Check the zeros, because the road was 2,500 km long."}]},
     {id:"e2u10-l5-x2", after:3, type:"mcq", q:"What makes Ashoka’s Rock Edict 13 an unusual source?", options:[
-      {t:"It was written by Ashoka’s enemies in Kalinga after his death, to criticize him and his family.", why:"It was carved on Ashoka’s orders, in his own name."},
-      {t:"A conqueror recorded the deaths and deportations his own war caused.", ok:true, why:"Right. It gives 100,000 killed and 150,000 deported at Kalinga, and expresses his remorse."},
-      {t:"It is the oldest writing in India.", why:"It is from the 200s BCE. The Indus script is far older."},
-      {t:"It is a private letter never meant to be read.", why:"It was carved on rock for the public, as royal messaging."}]},
+      {t:"It was written by Ashoka’s enemies in Kalinga after his death, to criticize him and his family.", why:"Ashoka himself ordered this edict, and it was carved in his own name."},
+      {t:"A conqueror recorded the deaths and deportations his own war caused.", ok:true, why:"The edict says that 100,000 people were killed and 150,000 deported at Kalinga, and Ashoka says he’s sorry about it. It’s rare for a conqueror to record this about his own war."},
+      {t:"It is the oldest writing in India.", why:"The edict is from the 200s BCE. The Indus script is far older."},
+      {t:"It is a private letter never meant to be read.", why:"The edict was carved on rock where the public could see it. It was a royal message for everyone."}]},
     {id:"e2u10-l5-x3", after:4, type:"sort", q:"Which empire does each policy belong to?", buckets:["Achaemenid Persia","Qin and Han China","Rome"], items:[
-      {t:"Provinces run by satraps, checked by royal inspectors", b:0, why:"Satrapies were the Persian system of provinces."},
-      {t:"One standard script, currency and set of measures", b:1, why:"The Qin standardized these, and the Han kept them."},
-      {t:"Citizenship extended to almost all free people in 212 CE", b:2, why:"This was a Roman decision."},
-      {t:"Officials trained in Confucian teaching", b:1, why:"Han emperors made Confucian learning the basis for officials."},
-      {t:"A road of 111 stations from Sardis to Susa", b:0, why:"Herodotus describes the Persian Royal Road."},
-      {t:"Paved roads and a professional army across the Mediterranean", b:2, why:"These were key Roman tools."}]},
+      {t:"Provinces run by satraps, checked by royal inspectors", b:0, why:"The Persians called their provinces satrapies, and a satrap ran each one."},
+      {t:"One standard script, currency and set of measures", b:1, why:"The Qin introduced these standards, and the Han kept them."},
+      {t:"Citizenship extended to almost all free people in 212 CE", b:2, why:"Rome made this decision for its own empire."},
+      {t:"Officials trained in Confucian teaching", b:1, why:"Han emperors made Confucian learning the basis for training officials."},
+      {t:"A road of 111 stations from Sardis to Susa", b:0, why:"This is the Persian Royal Road, which Herodotus describes."},
+      {t:"Paved roads and a professional army across the Mediterranean", b:2, why:"Rome relied on its paved roads and its professional army to rule around the Mediterranean."}]},
     {id:"e2u10-l5-x4", after:5, type:"match", q:"Match each ruler to what the lesson records about them.", pairs:[
-      ["Sargon of Akkad","Conquered the city-states of Mesopotamia around 2300 BCE","One of the first empire builders."],
-      ["Darius I","Organized the Persian Empire into satrapies","Persian provincial government."],
-      ["Ashoka","Recorded the deaths at Kalinga and promoted dhamma","His Rock Edict 13 describes the war’s cost."],
-      ["Qin Shi Huang","Ordered the burning of many books in 213 BCE","Part of the Qin’s harsh Legalist rule."],
-      ["Augustus","Became the first Roman emperor in 27 BCE","He ended the Roman Republic’s system of rule."]]},
+      ["Sargon of Akkad","Conquered the city-states of Mesopotamia around 2300 BCE","Sargon was one of the first people to build an empire."],
+      ["Darius I","Organized the Persian Empire into satrapies","Under Darius, governors called satraps ran the Persian provinces."],
+      ["Ashoka","Recorded the deaths at Kalinga and promoted dhamma","Ashoka’s Rock Edict 13 describes how many people suffered in the war."],
+      ["Qin Shi Huang","Ordered the burning of many books in 213 BCE","The Qin ruled harshly and followed Legalist ideas, and burning books was part of that."],
+      ["Augustus","Became the first Roman emperor in 27 BCE","When Augustus became emperor, the Roman Republic’s system of rule was over."]]},
     {id:"e2u10-l5-x5", after:6, type:"mcq", q:"A documentary says: “Rome fell in 476 because of invasions.” What would a careful historian add?", options:[
-      {t:"Nothing; that is the agreed answer.", why:"Historians have debated the causes for centuries."},
-      {t:"Rome never ended at all.", why:"Roman rule in the west did end; the eastern empire lasted until 1453."},
-      {t:"Roman rule in the west ended over decades, the east lasted to 1453, and scholars debate the causes.", ok:true, why:"Right. Some stress invasions, others internal weakness or a slow transformation."},
-      {t:"It was caused only by climate change, because cold winters ruined the harvests and nothing else mattered at all.", why:"Climate is one suggested factor, but no single cause is agreed."}]},
+      {t:"Nothing; that is the agreed answer.", why:"Historians haven’t agreed on this. They’ve debated the causes for centuries."},
+      {t:"Rome never ended at all.", why:"Roman rule in the west did end, but the eastern empire lasted until 1453."},
+      {t:"Roman rule in the west ended over decades, the east lasted to 1453, and scholars debate the causes.", ok:true, why:"Some historians stress the invasions. Others point to weakness inside the empire or to a slow transformation."},
+      {t:"It was caused only by climate change, because cold winters ruined the harvests and nothing else mattered at all.", why:"Climate is one of the factors that have been suggested, but historians don’t agree on any single cause."}]},
     {id:"e2u10-l5-x6", after:6, type:"explain", q:"Choose one empire from the lesson. Explain how it held together, and name who paid the costs.", size:"3–5 sentences", model:"The Qin and Han empire held together through officials sent from the center. It had one script, one money and one set of measures, plus roads and canals. The Han added Confucian education, which gave officials shared values. The costs fell on the conquered states and on ordinary people. The Qin ruled with harsh laws and burned books in 213 BCE. They forced huge numbers of people to work on walls, roads and the First Emperor’s tomb.", points:["Names one empire","Gives at least two tools it used","Names who paid the costs (conquered people, forced workers, enslaved people)","Names the ruler or state responsible"]}
    ],
    apply:{intro:"These tasks help you see how states hold territory together, then and now.",
@@ -646,33 +646,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l6-x1", after:2, type:"match", q:"Match each tradition to its origins, as the lesson describes them.", pairs:[
-      ["Buddhism","Teaching of Siddhartha Gautama in northern India","He lived in about the 400s BCE; exact dates are debated."],
-      ["Confucianism","Teaching of Confucius on ethics and government in China","Traditional dates: 551–479 BCE."],
-      ["Islam","Revelations to Muhammad in Arabia from 610 CE","Recorded in the Qur’an."],
-      ["Hinduism","No single founder; the Vedas are its oldest texts","Composed from about 1500 BCE in South Asia."],
-      ["Christianity","Teaching of Jesus in Judea, first century CE","Then part of the Roman Empire."]]},
+      ["Buddhism","Teaching of Siddhartha Gautama in northern India","Siddhartha Gautama lived in about the 400s BCE. The exact dates are debated."],
+      ["Confucianism","Teaching of Confucius on ethics and government in China","By the traditional dates, Confucius lived from 551 to 479 BCE."],
+      ["Islam","Revelations to Muhammad in Arabia from 610 CE","These revelations are recorded in the Qur’an."],
+      ["Hinduism","No single founder; the Vedas are its oldest texts","The Vedas were composed in South Asia from about 1500 BCE."],
+      ["Christianity","Teaching of Jesus in Judea, first century CE","Judea was part of the Roman Empire when Jesus taught there."]]},
     {id:"e2u10-l6-x2", after:3, type:"mcq", q:"Which is a main criticism of Karl Jaspers’s idea of the “Axial Age”?", options:[
-      {t:"It covers too short a period to matter.", why:"Critics argue the opposite: the changes took longer than one period."},
-      {t:"It focuses on a few famous thinkers in parts of Eurasia and leaves out much of the world.", ok:true, why:"Right. Critics say it ignores Africa, the Americas and Oceania, and treats different changes as one."},
-      {t:"It claims that religion began in 1949.", why:"1949 is when Jaspers wrote. The idea is about 800–200 BCE."},
-      {t:"It ranks Christianity and Greek philosophy above all other religions and traditions of thought in the world.", why:"The idea covers several traditions; ranking is not its claim."}]},
+      {t:"It covers too short a period to matter.", why:"Critics say almost the opposite. They argue that the changes took longer than one period."},
+      {t:"It focuses on a few famous thinkers in parts of Eurasia and leaves out much of the world.", ok:true, why:"Critics say that the idea ignores Africa, the Americas and Oceania. They also say that it treats different changes as if they were one."},
+      {t:"It claims that religion began in 1949.", why:"Jaspers wrote about the idea in 1949. The Axial Age itself is about 800–200 BCE."},
+      {t:"It ranks Christianity and Greek philosophy above all other religions and traditions of thought in the world.", why:"Jaspers’s idea covers several traditions, and it doesn’t claim to rank them."}]},
     {id:"e2u10-l6-x3", after:4, type:"sort", q:"Which way of spreading does each example show?", buckets:["Missionaries","Trade","Ruler converts","Conquest"], items:[
-      {t:"Buddhist missions sent to Sri Lanka in the 200s BCE", b:0, why:"These were missions sent to teach."},
-      {t:"Muslim merchants settle in East African port towns", b:1, why:"Islam spread with traders and merchant communities."},
-      {t:"King Ezana of Aksum adopts Christianity in the 300s CE", b:2, why:"A ruler’s conversion changed the kingdom’s official religion."},
-      {t:"Arab-Islamic armies create a state from Spain to Central Asia", b:3, why:"This was conquest; conversion of the population took centuries."},
-      {t:"Monks travel with Silk Road caravans to teach in China", b:0, why:"Monks are teachers; they traveled with traders but came to teach."},
-      {t:"Emperor Constantine supports Christianity from 312 CE", b:2, why:"An emperor’s support changed the religion’s position in the empire."}]},
+      {t:"Buddhist missions sent to Sri Lanka in the 200s BCE", b:0, why:"These people were sent to Sri Lanka to teach, so they were missionaries."},
+      {t:"Muslim merchants settle in East African port towns", b:1, why:"The merchants settled in the port towns and brought Islam with them, so it spread through trade."},
+      {t:"King Ezana of Aksum adopts Christianity in the 300s CE", b:2, why:"When King Ezana converted, the official religion of his whole kingdom changed."},
+      {t:"Arab-Islamic armies create a state from Spain to Central Asia", b:3, why:"Armies created this state, so it’s an example of conquest. It took centuries for the population to convert."},
+      {t:"Monks travel with Silk Road caravans to teach in China", b:0, why:"The monks traveled with traders, but they came to teach. That makes them missionaries."},
+      {t:"Emperor Constantine supports Christianity from 312 CE", b:2, why:"Constantine was the emperor, so his support gave Christianity a new position in the empire."}]},
     {id:"e2u10-l6-x4", after:5, type:"order", q:"Put the steps of Buddhism’s journey in order, from earliest to latest.", items:[
-      {t:"The Buddha teaches in northern India", why:"About the 400s BCE."},
-      {t:"Missions reach Sri Lanka", why:"In the 200s BCE, in Ashoka’s time."},
-      {t:"Monks and merchants bring Buddhist texts to China", why:"From about the first century CE."},
-      {t:"Buddhism reaches Japan from Korea and China", why:"In the 500s CE."}]},
+      {t:"The Buddha teaches in northern India", why:"The Buddha lived and taught in about the 400s BCE."},
+      {t:"Missions reach Sri Lanka", why:"The missions reached Sri Lanka in the 200s BCE, in Ashoka’s time."},
+      {t:"Monks and merchants bring Buddhist texts to China", why:"Buddhist texts came to China from about the first century CE."},
+      {t:"Buddhism reaches Japan from Korea and China", why:"Buddhism came to Japan in the 500s CE."}]},
     {id:"e2u10-l6-x5", after:6, type:"mcq", q:"A post says: “Christians destroyed the old Roman religion.” Which version follows the lesson’s rule on naming responsibility?", options:[
-      {t:"“Christianity caused the end of Roman religion.”", why:"This blames a whole faith, not the people who acted."},
-      {t:"“Christian Roman emperors, such as Theodosius I, banned the old sacrifices and shut many temples.”", ok:true, why:"Right. It names the rulers responsible and what they did."},
-      {t:"“Roman religion just faded away by itself.”", why:"This hides the rulers’ actions, which are documented."},
-      {t:"“All Christians, in every century and every land, fought other religions and tried to wipe them out.”", why:"This blames a whole people across time, which the lesson warns against."}]},
+      {t:"“Christianity caused the end of Roman religion.”", why:"This version blames a whole faith and not the people who acted."},
+      {t:"“Christian Roman emperors, such as Theodosius I, banned the old sacrifices and shut many temples.”", ok:true, why:"This version names the rulers who were responsible and says what they did."},
+      {t:"“Roman religion just faded away by itself.”", why:"Roman religion didn’t just fade away. The rulers’ actions are documented, and this version hides them."},
+      {t:"“All Christians, in every century and every land, fought other religions and tried to wipe them out.”", why:"The lesson warns against sentences like this, because they blame a whole people across all times."}]},
     {id:"e2u10-l6-x6", after:6, type:"explain", q:"Using one example from the lesson, explain how a religion changed as it spread to a new region.", size:"3–5 sentences", model:"Buddhism began in northern India, and monks and merchants carried it along trade routes to China from about the first century CE. Translators used Chinese words, some borrowed from Daoism, to explain Buddhist ideas, and new schools such as Chan grew, which stressed meditation. Later, Buddhism reached Japan and lived alongside local Shinto traditions. So the same tradition took different forms in different places, which scholars call syncretism.", points:["Names a religion and the regions it moved between","Gives at least one specific change","Explains why it changed (language, local beliefs, culture)","Uses the idea of syncretism or adaptation correctly"]}
    ],
    apply:{intro:"These tasks use public sources to look at the history of religions respectfully. They never ask about your own beliefs.",
@@ -773,29 +773,29 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u10-l7-x1", after:1, type:"number", q:"Using the relay-trade example: a bale of cloth starts at **20 coins**, and **three** traders each add **25 percent**. What does it cost after the third trader? Round to two decimal places.", answer:39.06, tol:0.05, unit:"coins", why:"Multiply by 1.25 three times: 20 × 1.25 = 25; 25 × 1.25 = 31.25; 31.25 × 1.25 = **39.06 coins**. Each trader adds 25 percent of the new, higher price.", wrongs:[{v:35, tol:0.05, why:"This adds 25 percent of the starting price three times (20 + 5 + 5 + 5). Each trader adds 25 percent of the price they paid, which keeps rising."},{v:25, tol:0.05, why:"This is the price after one trader only. There are three."}]},
+    {id:"e2u10-l7-x1", after:1, type:"number", q:"Using the relay-trade example: a bale of cloth starts at **20 coins**, and **three** traders each add **25 percent**. What does it cost after the third trader? Round to two decimal places.", answer:39.06, tol:0.05, unit:"coins", why:"Multiply by 1.25 three times: 20 × 1.25 = 25, then 25 × 1.25 = 31.25, and then 31.25 × 1.25 = **39.06 coins**. Each trader adds 25 percent of the new, higher price.", wrongs:[{v:35, tol:0.05, why:"You added 25 percent of the starting price three times (20 + 5 + 5 + 5). Each trader adds 25 percent of the price they paid, and that price keeps rising."},{v:25, tol:0.05, why:"The cloth costs 25 coins after the first trader. There are three traders."}]},
     {id:"e2u10-l7-x2", after:3, type:"mcq", q:"Why could Indian Ocean sailors make regular voyages between India and East Africa?", options:[
-      {t:"They used steam engines.", why:"Steam ships came in the 1800s, long after this period."},
-      {t:"The monsoon winds blow one way for part of the year and the other way for the rest.", ok:true, why:"Right. Sailors went out with one monsoon and came home with the next."},
-      {t:"The Indian Ocean has almost no wind, so sailors rowed their ships calmly in every season of the year.", why:"The Indian Ocean has strong seasonal winds; ships used sails."},
-      {t:"They followed the coast of Europe.", why:"These routes ran between Africa, Arabia and Asia, far from Europe."}]},
+      {t:"They used steam engines.", why:"Steam ships only came in the 1800s, long after this period."},
+      {t:"The monsoon winds blow one way for part of the year and the other way for the rest.", ok:true, why:"Sailors could go out with one monsoon and come home with the next."},
+      {t:"The Indian Ocean has almost no wind, so sailors rowed their ships calmly in every season of the year.", why:"The Indian Ocean has strong seasonal winds, and the ships there used sails."},
+      {t:"They followed the coast of Europe.", why:"These routes ran between Africa, Arabia and Asia, far away from Europe."}]},
     {id:"e2u10-l7-x3", after:4, type:"sort", q:"On which network did each happen?", buckets:["Silk Roads","Indian Ocean","Trans-Saharan"], items:[
-      {t:"Sogdian merchants trade between Samarkand and Chinese cities.", b:0, why:"Sogdians were key traders on the overland Silk Roads."},
-      {t:"Kilwa’s merchants buy Chinese porcelain with gold and ivory.", b:1, why:"Kilwa was a Swahili port on the Indian Ocean."},
-      {t:"Camel caravans carry salt from Taghaza to the Sahel.", b:2, why:"Salt for gold was the core of trans-Saharan trade."},
-      {t:"Ships wait in Calicut for the monsoon to change.", b:1, why:"Monsoon timing ruled Indian Ocean voyages."},
-      {t:"Zhang Qian travels west on a Han mission.", b:0, why:"His journey helped open Han China’s contacts with Central Asia."},
-      {t:"Scholars bring manuscripts to Timbuktu.", b:2, why:"Timbuktu grew as a trans-Saharan trade and scholarship center."}]},
+      {t:"Sogdian merchants trade between Samarkand and Chinese cities.", b:0, why:"The Sogdians were some of the most important traders on the Silk Roads, which went over land."},
+      {t:"Kilwa’s merchants buy Chinese porcelain with gold and ivory.", b:1, why:"Kilwa was a Swahili port on the Indian Ocean, so its goods came by ship."},
+      {t:"Camel caravans carry salt from Taghaza to the Sahel.", b:2, why:"Traders crossed the Sahara mainly to exchange salt for gold."},
+      {t:"Ships wait in Calicut for the monsoon to change.", b:1, why:"Sailors on the Indian Ocean had to plan their voyages around the monsoon."},
+      {t:"Zhang Qian travels west on a Han mission.", b:0, why:"Zhang Qian’s journey helped Han China make contact with Central Asia."},
+      {t:"Scholars bring manuscripts to Timbuktu.", b:2, why:"Timbuktu grew because of trans-Saharan trade, and it became a center of scholarship too."}]},
     {id:"e2u10-l7-x4", after:5, type:"mcq", q:"Which sentence describes the Zanj revolt the way the lesson asks you to name actors?", options:[
-      {t:"“There was some unrest in Iraq in the 800s.”", why:"This hides who revolted and why."},
-      {t:"“Enslaved people, many of them African, revolted in southern Iraq against the Abbasid state from 869 to 883.”", ok:true, why:"Right. It names who acted, against whom, and when."},
-      {t:"“Africans attacked Iraq.”", why:"This is misleading. The rebels were mainly enslaved people who were already in Iraq. They rose up against their owners and the state."},
-      {t:"“Slavery in Iraq ended peacefully.”", why:"The revolt was long and violent, and slavery did not end."}]},
+      {t:"“There was some unrest in Iraq in the 800s.”", why:"“Some unrest” doesn’t say who revolted or why."},
+      {t:"“Enslaved people, many of them African, revolted in southern Iraq against the Abbasid state from 869 to 883.”", ok:true, why:"This sentence says who acted, against whom and when."},
+      {t:"“Africans attacked Iraq.”", why:"This sentence is misleading. The rebels were mainly enslaved people who were already in Iraq, and they rose up against their owners and the state."},
+      {t:"“Slavery in Iraq ended peacefully.”", why:"The revolt was long and violent, and slavery didn’t end."}]},
     {id:"e2u10-l7-x5", after:6, type:"match", q:"Match each item to what it shows about trade networks.", pairs:[
-      ["Blue-and-white bowl at Kilwa","Goods joined China, Persia and East Africa","Chinese porcelain, Persian cobalt, Swahili buyers."],
-      ["Paper in Samarkand by the 700s","Technologies moved west from China","Paper-making spread to Baghdad soon after."],
-      ["Buddhist monks with caravans","Religions traveled with traders","Monks and merchants used the same routes."],
-      ["Plague in the 1300s","Diseases spread along trade routes","Lesson 11 follows this story."]]},
+      ["Blue-and-white bowl at Kilwa","Goods joined China, Persia and East Africa","The porcelain was made in China with cobalt from Persia, and the buyers were Swahili."],
+      ["Paper in Samarkand by the 700s","Technologies moved west from China","Paper-making came from China to Samarkand, and it spread to Baghdad soon after."],
+      ["Buddhist monks with caravans","Religions traveled with traders","Monks and merchants used the same routes, so Buddhism traveled along with the goods."],
+      ["Plague in the 1300s","Diseases spread along trade routes","The plague moved along the same routes as the traders. You’ll read more about it in Lesson 11."]]},
     {id:"e2u10-l7-x6", after:6, type:"explain", q:"A textbook map shows only one “Silk Road” from China to Rome. Explain what it leaves out, using the lesson.", size:"3–5 sentences", model:"There was no single road: the Silk Roads were many land routes between oasis towns, and the name was only invented in 1877. Most goods moved in relays, not in one journey from China to Rome. The map also leaves out the Indian Ocean sea routes and the trans-Saharan routes, which linked Africa, Arabia, India and China. And it leaves out what else moved: religions, paper, ideas, enslaved people and diseases.", points:["Says it was many routes, not one","Mentions relay trade or the 1877 name","Names another network left out","Mentions things besides goods that moved"]}
    ],
    apply:{intro:"These tasks help you see long-distance exchange in objects and places you can find.",
@@ -885,34 +885,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l8-x1", after:2, type:"mcq", q:"Why did Chinggis Khan mix men from different groups in army units of ten, a hundred and a thousand?", options:[
-      {t:"To weaken old clan loyalties and make loyalty to him central", ok:true, why:"Right. Mixed units bound soldiers to the khan and his commanders, not to their clans."},
-      {t:"Because there were not enough men in any one clan", why:"The goal was loyalty and control rather than numbers."},
-      {t:"To make the whole army speak one foreign language, such as Chinese or Persian", why:"The units were about loyalty and command, not language."},
-      {t:"To let each clan choose its own leaders", why:"The opposite: leaders were appointed by Chinggis."}]},
+      {t:"To weaken old clan loyalties and make loyalty to him central", ok:true, why:"In a mixed unit, a soldier depended on the khan and his commanders and no longer on his own clan."},
+      {t:"Because there were not enough men in any one clan", why:"Chinggis wanted loyalty and control. He didn’t mix the units because of the numbers."},
+      {t:"To make the whole army speak one foreign language, such as Chinese or Persian", why:"The units were about loyalty and command, and language wasn’t the reason."},
+      {t:"To let each clan choose its own leaders", why:"Chinggis did the opposite and appointed the leaders himself."}]},
     {id:"e2u10-l8-x2", after:3, type:"order", q:"Put these events in order, from earliest to latest.", items:[
-      {t:"A kurultai proclaims Temüjin Chinggis Khan", why:"1206."},
-      {t:"Mongol forces capture the Jin capital, Zhongdu", why:"1215."},
-      {t:"Chinggis Khan begins his war on Khwarazm", why:"From 1219, after the killing of his merchants and an envoy."},
-      {t:"Hülegü’s army captures Baghdad", why:"1258."},
-      {t:"Kublai Khan declares the Yuan dynasty", why:"1271."}]},
+      {t:"A kurultai proclaims Temüjin Chinggis Khan", why:"The kurultai met in 1206."},
+      {t:"Mongol forces capture the Jin capital, Zhongdu", why:"Mongol forces took Zhongdu in 1215."},
+      {t:"Chinggis Khan begins his war on Khwarazm", why:"This war began in 1219, after his merchants and an envoy had been killed."},
+      {t:"Hülegü’s army captures Baghdad", why:"Hülegü’s army took Baghdad in 1258."},
+      {t:"Kublai Khan declares the Yuan dynasty", why:"Kublai declared the new dynasty in 1271."}]},
     {id:"e2u10-l8-x3", after:3, type:"spot", q:"Tap the sentences that hide who acted or overstate what is known.", ask:"hides the actor or overstates", parts:[
-      {t:"Baghdad was destroyed in 1258.", flag:true, why:"Passive voice hides the actor. Hülegü’s army captured the city and massacred its people."},
+      {t:"Baghdad was destroyed in 1258.", flag:true, why:"The passive “was destroyed” doesn’t say who did it. Hülegü’s army captured the city and massacred its people."},
       " ",
-      {t:"Hülegü, Chinggis Khan’s grandson, led the army that took the city.", flag:false, why:"This names the commander responsible."},
+      {t:"Hülegü, Chinggis Khan’s grandson, led the army that took the city.", flag:false, why:"This sentence names the commander who was responsible."},
       " ",
-      {t:"Exactly 2 million people died there.", flag:true, why:"Overstated precision. The OpenStax textbook says tens, possibly hundreds, of thousands; totals are debated."},
+      {t:"Exactly 2 million people died there.", flag:true, why:"Nobody knows an exact number. The OpenStax textbook says tens, possibly hundreds, of thousands, and historians debate the totals."},
       " ",
-      {t:"The Abbasid caliph was killed.", flag:false, why:"This is documented."}]},
+      {t:"The Abbasid caliph was killed.", flag:false, why:"The caliph’s death is documented, so this sentence is fine as a fact."}]},
     {id:"e2u10-l8-x4", after:4, type:"match", q:"Match each tool of Mongol rule to what it did.", pairs:[
-      ["Yam","Relay stations with fresh horses about a day apart","It carried messages and officials across the empire."],
-      ["Paiza","A pass showing a traveler had the khan’s protection","It gave access to yam horses and supplies."],
-      ["Yassa","Rules issued by Chinggis Khan","They included protection for religious leaders of many faiths."],
-      ["Local officials","Persian, Chinese and Uyghur experts who ran taxes and records","The Mongols relied on them to govern."]]},
+      ["Yam","Relay stations with fresh horses about a day apart","With fresh horses waiting about a day apart, messages and officials could cross the empire quickly."],
+      ["Paiza","A pass showing a traveler had the khan’s protection","Travelers with a paiza could use yam horses and get supplies."],
+      ["Yassa","Rules issued by Chinggis Khan","The yassa included protection for religious leaders of many faiths."],
+      ["Local officials","Persian, Chinese and Uyghur experts who ran taxes and records","The Mongols relied on these experts to govern their empire."]]},
     {id:"e2u10-l8-x5", after:6, type:"mcq", q:"Which statement about the Pax Mongolica matches the OpenStax textbook’s view in the lesson?", options:[
-      {t:"It was a peace treaty signed by all Eurasian states.", why:"It was not a treaty. It describes conditions under Mongol rule."},
-      {t:"It made travel safer for those who accepted Mongol rule, and rested on taxes and on repression of resisters.", ok:true, why:"Right. The “peace” depended on submission and force."},
-      {t:"It meant that the Mongols never fought again.", why:"The khanates fought each other and others."},
-      {t:"It ended all trade on the Silk Roads.", why:"It made trade and travel easier for a time."}]},
+      {t:"It was a peace treaty signed by all Eurasian states.", why:"Nobody signed a treaty. The term describes what conditions were like under Mongol rule."},
+      {t:"It made travel safer for those who accepted Mongol rule, and rested on taxes and on repression of resisters.", ok:true, why:"This “peace” depended on people submitting to Mongol rule, and on force against those who didn’t."},
+      {t:"It meant that the Mongols never fought again.", why:"The khanates fought each other and other states too."},
+      {t:"It ended all trade on the Silk Roads.", why:"Trade and travel became easier for a time under Mongol rule."}]},
     {id:"e2u10-l8-x6", after:6, type:"explain", q:"A friend asks: “Were the Mongols destroyers or connectors?” Give an answer that follows the lesson.", size:"3–5 sentences", model:"Both are part of the record, and one does not cancel the other. Armies led by Chinggis Khan and his family destroyed cities and killed and enslaved very many people. Hülegü’s army at Baghdad in 1258 is one example. The totals are debated, but who was responsible is clear. Under Mongol rule, the yam system and protection of travelers also linked Eurasia, so merchants, envoys, ideas and religions moved more easily. A careful answer names who did what and describes both, without treating the gains as making up for the deaths.", points:["Describes destruction and names who was responsible","Describes connections (yam, travel, trade, ideas)","Says the totals are debated","Avoids a balance-sheet where gains cancel deaths"]}
    ],
    apply:{intro:"These tasks help you look at a debated empire through sources and accounts from different places.",
@@ -1251,20 +1251,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They are neutral reports, written without any political purpose.",
-     "why": "They are royal texts. The ruler praises himself and warns his people to stay loyal."
+     "why": "These are royal texts with a clear purpose. The ruler praises himself and warns his people to stay loyal."
     },
     {
      "t": "They let a steppe court tell its own story in its own language.",
      "ok": true,
-     "why": "Right. Most earlier accounts of steppe peoples came from their neighbors."
+     "why": "Most of the earlier accounts of steppe peoples were written by their neighbors, so a text of their own is very valuable."
     },
     {
      "t": "They give exactly the same text in Turkic and in Chinese.",
-     "why": "The two texts are completely different. Each court told its own story."
+     "why": "The Turkic text and the Chinese text are completely different. Each court told its own story."
     },
     {
      "t": "They are the oldest writing in the world.",
-     "why": "They date from the 730s CE. Writing in Mesopotamia is about 4,000 years older."
+     "why": "The inscriptions are from the 730s CE. Writing in Mesopotamia is about 4,000 years older."
     }
    ]
   },
@@ -1277,19 +1277,19 @@ ICA.addUnit({
     {
      "t": "Bashkir is probably a Turkic language.",
      "ok": true,
-     "why": "Right. All three words fit the pattern in the table."
+     "why": "All three words fit the Turkic pattern in the table."
     },
     {
      "t": "Bashkir is a dialect of Persian.",
-     "why": "Persian has *ruz*, *mâh* and *sâl*, which are completely different."
+     "why": "The Persian words are *ruz*, *mâh* and *sâl*, and they’re completely different."
     },
     {
      "t": "Bashkirs and Turks in Türkiye have the same ancestors.",
-     "why": "Words show that languages are related. They do not show ancestry."
+     "why": "Words can show that two languages are related. They can’t tell you about people’s ancestry."
     },
     {
      "t": "Bashkirs moved to Russia from Türkiye.",
-     "why": "Related languages come from a shared older language. They do not have to come from today’s Türkiye."
+     "why": "Languages are related if they come from the same older language. Their speakers don’t have to come from today’s Türkiye."
     }
    ]
   },
@@ -1302,22 +1302,22 @@ ICA.addUnit({
     [
      "Second Türk khaganate",
      "Its rulers put up the Orkhon inscriptions",
-     "The stones date from the 730s."
+     "The rulers of this state had the stones put up in the 730s."
     ],
     [
      "Uyghur khaganate",
      "It helped the Tang and made Manichaeism the state religion",
-     "It ruled from 744 to 840."
+     "The Uyghur khaganate ruled from 744 to 840."
     ],
     [
      "Khazar khaganate",
      "Its rulers adopted Judaism",
-     "How many ordinary people did the same is debated."
+     "The rulers became Jewish, but historians debate how many ordinary people did the same."
     ],
     [
      "Karakhanids",
      "The first Muslim Turkic dynasty of Central Asia",
-     "They ruled Kashgar and later Samarkand."
+     "The Karakhanids ruled Kashgar and later Samarkand."
     ]
    ]
   },
@@ -1337,25 +1337,25 @@ ICA.addUnit({
     {
      "t": "Persian gradually replaced Sogdian in Bukhara and Samarkand.",
      "flag": false,
-     "why": "This matches the lesson."
+     "why": "The lesson says the same about Bukhara and Samarkand."
     },
     " ",
     {
      "t": "Navai wrote in both Turkic and Persian.",
      "flag": false,
-     "why": "This is correct. Many educated people used both languages."
+     "why": "The blog is right about this. Many educated people used both languages."
     },
     " ",
     {
      "t": "The two languages never influenced each other.",
      "flag": true,
-     "why": "Words moved both ways, and Persian speakers even changed the vowels of city Uzbek."
+     "why": "Words moved both ways between the two languages. Persian speakers even changed the vowels of the Uzbek that people spoke in cities."
     },
     " ",
     {
      "t": "The Seljuks, who were Turkic, supported Persian writers.",
      "flag": false,
-     "why": "This is correct."
+     "why": "The blog is right about this. The Seljuks were Turkic, and they supported Persian writers."
     }
    ]
   },
@@ -1367,23 +1367,23 @@ ICA.addUnit({
    "items": [
     {
      "t": "The Uyghur khaganate helps the Tang dynasty against a rebellion",
-     "why": "In the 750s and 760s."
+     "why": "The Uyghurs helped the Tang in the 750s and 760s."
     },
     {
      "t": "Alp Arslan defeats the Byzantines at Manzikert",
-     "why": "1071."
+     "why": "The battle of Manzikert was in 1071."
     },
     {
      "t": "Timur’s army destroys Delhi",
-     "why": "1398."
+     "why": "Timur’s army destroyed Delhi in 1398."
     },
     {
      "t": "Kazakh leaders break away from Abulkhayr’s Uzbeks",
-     "why": "Around 1460."
+     "why": "The Kazakh leaders broke away around 1460."
     },
     {
      "t": "Shibani Khan takes Samarkand from the Timurids",
-     "why": "1501."
+     "why": "Shibani Khan took Samarkand in 1501."
     }
    ]
   },
@@ -1400,27 +1400,27 @@ ICA.addUnit({
     {
      "t": "The Sakha and Turkish words for “day” are very close.",
      "b": 0,
-     "why": "This compares words."
+     "why": "The sentence compares two words, so it tells us about language."
     },
     {
      "t": "Turkic-speaking groups share much of their DNA with their neighbors.",
      "b": 1,
-     "why": "DNA is evidence about ancestors."
+     "why": "DNA is evidence about people’s ancestors."
     },
     {
      "t": "Persian took the word *otaq* from Turkic.",
      "b": 0,
-     "why": "This is about a borrowed word."
+     "why": "The sentence is about a borrowed word, so it tells us about language."
     },
     {
      "t": "Many Turkic-speaking groups have a small share of links to southern Siberia and Mongolia.",
      "b": 1,
-     "why": "This is about ancestors, from genetic evidence."
+     "why": "These links come from genetic evidence, so they tell us about ancestors."
     },
     {
      "t": "Chaghatay is an ancestor of modern Uzbek.",
      "b": 0,
-     "why": "“Ancestor” here means an older form of a language, not a person."
+     "why": "The word “ancestor” here means an older form of a language, not a person."
     }
    ]
   },
@@ -1589,33 +1589,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l9-x1", after:2, type:"mcq", q:"What do historians such as Dimitri Gutas argue about the House of Wisdom?", options:[
-      {t:"It never existed.", why:"They accept that it existed; they question how big a role it played."},
-      {t:"It was probably mostly a palace library and office. Many private patrons across the city paid for the translations.", ok:true, why:"Right. The translation movement was large, but it did not all happen in one famous academy."},
-      {t:"It was in Cairo, not Baghdad.", why:"It was in Baghdad, linked to the Abbasid court."},
-      {t:"It was founded in the 1800s by European scholars who wanted to collect Arabic books for their own universities.", why:"It belongs to the Abbasid period, from the late 700s and 800s."}]},
+      {t:"It never existed.", why:"These historians agree that it existed. They question how big a role it played."},
+      {t:"It was probably mostly a palace library and office. Many private patrons across the city paid for the translations.", ok:true, why:"The translation movement was large, and it didn’t all happen in one famous academy."},
+      {t:"It was in Cairo, not Baghdad.", why:"The House of Wisdom was in Baghdad and was linked to the Abbasid court."},
+      {t:"It was founded in the 1800s by European scholars who wanted to collect Arabic books for their own universities.", why:"The House of Wisdom is much older. It belongs to the Abbasid period, in the late 700s and the 800s."}]},
     {id:"e2u10-l9-x2", after:3, type:"match", q:"Match each scholar to a contribution.", pairs:[
-      ["Al-Khwarizmi","A book on equations whose title gave us “algebra”","He worked in Baghdad in the 800s."],
-      ["Ibn al-Haytham","Experiments on light and vision in the *Book of Optics*","About 965–1040."],
-      ["Ibn Sina","*The Canon of Medicine*, taught for centuries","980–1037."],
-      ["Hunayn ibn Ishaq","Translating Greek medical works into Arabic","A Christian physician, 809–873."],
-      ["Nasir al-Din al-Tusi","Leading the Maragha observatory","Built under the Ilkhan Hülegü."]]},
+      ["Al-Khwarizmi","A book on equations whose title gave us “algebra”","Al-Khwarizmi worked in Baghdad in the 800s."],
+      ["Ibn al-Haytham","Experiments on light and vision in the *Book of Optics*","Ibn al-Haytham lived from about 965 to 1040."],
+      ["Ibn Sina","*The Canon of Medicine*, taught for centuries","Ibn Sina lived from 980 to 1037."],
+      ["Hunayn ibn Ishaq","Translating Greek medical works into Arabic","Hunayn was a Christian physician who lived from 809 to 873."],
+      ["Nasir al-Din al-Tusi","Leading the Maragha observatory","The observatory was built under the Ilkhan Hülegü."]]},
     {id:"e2u10-l9-x3", after:4, type:"order", q:"Put the journey of our number system in order, from earliest to latest.", items:[
-      {t:"Brahmagupta writes rules for zero in India", why:"628 CE."},
-      {t:"Al-Khwarizmi explains Indian numerals in Baghdad", why:"About the 820s CE."},
-      {t:"Fibonacci’s *Liber Abaci* explains the numerals in Italy", why:"1202 CE, after he learned them in North Africa."},
-      {t:"The numerals slowly replace Roman numerals for calculation in Europe", why:"Over the 1200s to 1500s."}]},
+      {t:"Brahmagupta writes rules for zero in India", why:"Brahmagupta wrote his rules for zero in 628 CE."},
+      {t:"Al-Khwarizmi explains Indian numerals in Baghdad", why:"Al-Khwarizmi wrote about Indian numerals in about the 820s CE."},
+      {t:"Fibonacci’s *Liber Abaci* explains the numerals in Italy", why:"Fibonacci’s book came out in 1202 CE, after he had learned the numerals in North Africa."},
+      {t:"The numerals slowly replace Roman numerals for calculation in Europe", why:"This change was slow and took from the 1200s to the 1500s."}]},
     {id:"e2u10-l9-x4", after:5, type:"sort", q:"Was each place mainly a center of learning **within** the Islamic world, or **outside** it, before 1500?", buckets:["Within the Islamic world","Outside it"], items:[
-      {t:"Baghdad under the Abbasids", b:0, why:"The Abbasid capital and home of the translation movement."},
-      {t:"Nalanda in northeast India", b:1, why:"A Buddhist center of learning."},
-      {t:"Timbuktu in Mali", b:0, why:"A center of Islamic scholarship in West Africa."},
-      {t:"Song China", b:1, why:"A Chinese dynasty with printing and new science."},
-      {t:"Maragha observatory", b:0, why:"In Ilkhanid Persia, led by al-Tusi."},
-      {t:"Byzantine Constantinople", b:1, why:"The Christian Byzantine capital, which kept Greek texts."}]},
+      {t:"Baghdad under the Abbasids", b:0, why:"Baghdad was the Abbasid capital and the home of the translation movement."},
+      {t:"Nalanda in northeast India", b:1, why:"Nalanda was a Buddhist center of learning."},
+      {t:"Timbuktu in Mali", b:0, why:"Timbuktu was a center of Islamic scholarship in West Africa."},
+      {t:"Song China", b:1, why:"The Song were a Chinese dynasty, and their China had printing and new science."},
+      {t:"Maragha observatory", b:0, why:"The Maragha observatory was in Ilkhanid Persia, and al-Tusi led it."},
+      {t:"Byzantine Constantinople", b:1, why:"Constantinople was the capital of the Christian Byzantine Empire, where Greek texts were kept."}]},
     {id:"e2u10-l9-x5", after:6, type:"mcq", q:"Why do many historians question the phrase “Islamic Golden Age, followed by decline”?", options:[
-      {t:"Because nothing important happened in the Islamic world.", why:"The opposite: a great deal happened, in many places and periods."},
-      {t:"Because learning went on after 1258 in many places. And the idea partly came from judging others by what they gave Europe.", ok:true, why:"Right. It hides variety and later achievements."},
-      {t:"Because the Abbasid period did not exist.", why:"The Abbasid dynasty is well documented."},
-      {t:"Because all science stopped everywhere in 1258.", why:"Science continued, for example at Maragha and Samarkand."}]},
+      {t:"Because nothing important happened in the Islamic world.", why:"A great deal happened in the Islamic world, in many places and periods."},
+      {t:"Because learning went on after 1258 in many places. And the idea partly came from judging others by what they gave Europe.", ok:true, why:"The phrase hides how varied the Islamic world was, and it leaves out what people achieved later."},
+      {t:"Because the Abbasid period did not exist.", why:"The Abbasid dynasty did exist, and it’s well documented."},
+      {t:"Because all science stopped everywhere in 1258.", why:"Scientists went on working after 1258, for example at Maragha and Samarkand."}]},
     {id:"e2u10-l9-x6", after:6, type:"explain", q:"A textbook says: “Muslim scholars preserved Greek knowledge until Europe rediscovered it.” Explain why this is incomplete.", size:"3–5 sentences", model:"Scholars in the Islamic world did translate Greek books. But they also used Persian and Indian sources and added important new work. Examples are al-Khwarizmi’s algebra, Ibn al-Haytham’s tests on light and Ibn Sina’s medicine. The translators and scholars were not all Muslim; Christians, Jews and others took part. The sentence also makes Europe the end point, as if the knowledge mattered only once Europe used it. Scholarship in the Islamic world continued for centuries after 1258.", points:["Mentions original contributions, with at least one example","Mentions sources beyond Greek (Persian, Indian)","Notes that scholars came from several faiths","Questions treating Europe as the end point"]}
    ],
    apply:{intro:"These tasks help you look at the history of knowledge through objects and texts you can find online.",
@@ -1699,30 +1699,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l10-x1", after:2, type:"sort", q:"Which plague pandemic does each fact belong to?", buckets:["First","Second","Third"], items:[
-      {t:"Began in 541 CE, in the Mediterranean world", b:0, why:"This is the Plague of Justinian."},
-      {t:"Alexandre Yersin identifies the bacterium in Hong Kong in 1894", b:2, why:"Yersin worked during the third pandemic."},
-      {t:"Reached Caffa in 1346–1347", b:1, why:"Caffa was an early stop of the Black Death."},
-      {t:"Gravestones near Lake Issyk-Kul record deaths in 1338–1339", b:1, why:"These may mark the start of the Black Death."},
-      {t:"Spread to ports on every continent from the 1890s", b:2, why:"Steamships carried the third pandemic worldwide."}]},
+      {t:"Began in 541 CE, in the Mediterranean world", b:0, why:"The pandemic that began in 541 is called the Plague of Justinian."},
+      {t:"Alexandre Yersin identifies the bacterium in Hong Kong in 1894", b:2, why:"Yersin found the bacterium while the third pandemic was going on."},
+      {t:"Reached Caffa in 1346–1347", b:1, why:"Caffa was one of the first places that the Black Death reached."},
+      {t:"Gravestones near Lake Issyk-Kul record deaths in 1338–1339", b:1, why:"These graves may mark the start of the Black Death."},
+      {t:"Spread to ports on every continent from the 1890s", b:2, why:"By the 1890s there were steamships, and they carried the third pandemic around the world."}]},
     {id:"e2u10-l10-x2", after:3, type:"mcq", q:"Why do historians treat the story of plague bodies thrown into Caffa with caution?", options:[
       {t:"Because there was no siege of Caffa.", why:"The siege by the Golden Horde is documented."},
-      {t:"Because the writer was probably not there, and plague could have spread through rats and fleas anyway.", ok:true, why:"Right. The story may be true, but it rests on one distant source and is not needed to explain the spread."},
-      {t:"Because plague can never spread from dead bodies, so the story could not happen and someone must have made it up.", why:"The issue is the evidence for the story, not whether it was possible."},
-      {t:"Because Caffa was in Italy.", why:"Caffa was a Genoese port in Crimea, on the Black Sea."}]},
-    {id:"e2u10-l10-x3", after:4, type:"number", q:"A region had **2,000,000** people before the plague. Historians estimate it lost **one-third**. About how many people died? Round to the nearest thousand.", answer:667000, tol:1000, unit:"people", why:"Divide by three: 2,000,000 ÷ 3 = 666,667, so about **667,000** people. In a report, you would add that it is an estimate.", wrongs:[{v:1333000, tol:1000, why:"This is the number who survived (two-thirds). The question asks how many died."},{v:600000, tol:1000, why:"This uses 30 percent, not one-third. One-third is about 33.3 percent."}]},
+      {t:"Because the writer was probably not there, and plague could have spread through rats and fleas anyway.", ok:true, why:"The story may be true, but only one source tells it, and its writer was probably not there. Rats and fleas could also explain how the plague spread."},
+      {t:"Because plague can never spread from dead bodies, so the story could not happen and someone must have made it up.", why:"The problem is the weak evidence for the story. Whether it was possible is another question."},
+      {t:"Because Caffa was in Italy.", why:"Caffa was a Genoese port, but it was in Crimea, on the Black Sea."}]},
+    {id:"e2u10-l10-x3", after:4, type:"number", q:"A region had **2,000,000** people before the plague. Historians estimate it lost **one-third**. About how many people died? Round to the nearest thousand.", answer:667000, tol:1000, unit:"people", why:"Divide by three: 2,000,000 ÷ 3 = 666,667, so about **667,000** people died. In a report, you would add that this is an estimate.", wrongs:[{v:1333000, tol:1000, why:"You found how many people survived (two-thirds). The question asks how many died."},{v:600000, tol:1000, why:"You used 30 percent. One-third is about 33.3 percent."}]},
     {id:"e2u10-l10-x4", after:5, type:"spot", q:"Tap the sentences that hide who acted or blame a whole people.", ask:"hides the actor or blames a whole people", parts:[
-      {t:"In February 1349, Strasbourg’s leaders and townspeople killed many of the Jews who lived in the city.", flag:false, why:"This names who acted."},
+      {t:"In February 1349, Strasbourg’s leaders and townspeople killed many of the Jews who lived in the city.", flag:false, why:"This sentence says clearly who killed them."},
       " ",
-      {t:"Many Jews died in the plague years.", flag:true, why:"This hides that many were murdered, and by whom."},
+      {t:"Many Jews died in the plague years.", flag:true, why:"Many of these people were murdered. The sentence hides that, and it doesn’t say who did it."},
       " ",
-      {t:"Pope Clement VI condemned the attacks in 1348.", flag:false, why:"This is documented and names the actor."},
+      {t:"Pope Clement VI condemned the attacks in 1348.", flag:false, why:"This is documented, and the sentence names the person who acted."},
       " ",
-      {t:"Europeans killed the Jews.", flag:true, why:"This blames a whole people. Specific townspeople and authorities acted, and many did not."}]},
+      {t:"Europeans killed the Jews.", flag:true, why:"This sentence blames a whole people. Specific townspeople and authorities did the killing, and many other people didn’t."}]},
     {id:"e2u10-l10-x5", after:6, type:"mcq", q:"Why do historians say the Black Death had different long-term effects in different places?", options:[
-      {t:"Because the disease was different in each country.", why:"It was the same bacterium. Social systems differed."},
-      {t:"Because who held power shaped whether survivors gained, as in western Europe, or lost ground, as in eastern Europe.", ok:true, why:"Right. Landowners in some places tightened control; in others, laborers won higher wages."},
-      {t:"Because the plague killed no one in eastern Europe.", why:"Eastern Europe was affected too, though the pattern varied."},
-      {t:"Because laws had no effect on wages.", why:"Rulers did try to control wages with laws, such as England’s in 1349."}]},
+      {t:"Because the disease was different in each country.", why:"The bacterium was the same everywhere, but the social systems were different."},
+      {t:"Because who held power shaped whether survivors gained, as in western Europe, or lost ground, as in eastern Europe.", ok:true, why:"In some places, landowners tightened their control. In others, laborers won higher wages."},
+      {t:"Because the plague killed no one in eastern Europe.", why:"The plague affected eastern Europe too, though the pattern varied."},
+      {t:"Because laws had no effect on wages.", why:"Rulers did try to control wages with laws. England passed one in 1349, for example."}]},
     {id:"e2u10-l10-x6", after:6, type:"explain", q:"Compare the Black Death with one later pandemic you know about. Name two patterns they share, using the lesson.", size:"3–5 sentences", model:"The Black Death spread along trade routes by land and sea in the 1340s. COVID-19 spread along air routes in 2020. In both, people looked for someone to blame. In the 1300s, townspeople and leaders murdered Jewish communities after false rumors. During COVID-19, some people harassed people of East Asian origin. In both, death and hardship fell unequally. One difference is that we now know the germ that causes a disease.", points:["Names a later pandemic","Gives the travel or trade pattern","Gives the blame or scapegoating pattern, naming who acted in the 1300s","Notes one difference"]}
    ],
    apply:{intro:"These tasks help you look at pandemics through records and public health sources.",
@@ -1823,39 +1823,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l11-x1", after:1, type:"sort", q:"What kind of source is each one?", buckets:["Archaeology","Own writing","Oral tradition","Outside account"], items:[
-      {t:"A griot performs the epic of Sundiata.", b:2, why:"A history passed on by speaking and performance."},
-      {t:"A Maya king’s deeds carved on a stone monument", b:1, why:"Written by the society itself, in Maya script."},
-      {t:"Ibn Battuta’s description of Mali in the 1350s", b:3, why:"Written by a visitor from North Africa."},
-      {t:"Chinese porcelain found at Great Zimbabwe", b:0, why:"An object found by excavation."},
-      {t:"Excavated house floors at Cahokia", b:0, why:"Physical remains studied by archaeologists."},
-      {t:"A Spanish soldier’s letter about Tenochtitlan", b:3, why:"Written by an outsider with his own aims."}]},
+      {t:"A griot performs the epic of Sundiata.", b:2, why:"The griot passes on this history by speaking and performing it."},
+      {t:"A Maya king’s deeds carved on a stone monument", b:1, why:"The Maya wrote this themselves, in Maya script."},
+      {t:"Ibn Battuta’s description of Mali in the 1350s", b:3, why:"Ibn Battuta was a visitor from North Africa, so he saw Mali from the outside."},
+      {t:"Chinese porcelain found at Great Zimbabwe", b:0, why:"Archaeologists found this porcelain when they excavated the site."},
+      {t:"Excavated house floors at Cahokia", b:0, why:"The floors are physical remains, and archaeologists study them."},
+      {t:"A Spanish soldier’s letter about Tenochtitlan", b:3, why:"The soldier came from outside and had his own aims."}]},
     {id:"e2u10-l11-x2", after:2, type:"match", q:"Match each place to its region and a key fact.", pairs:[
-      ["Teotihuacan","Mesoamerica; one of the world’s largest cities in the first centuries CE","Near today’s Mexico City."],
-      ["Tenochtitlan","Mesoamerica; Mexica capital founded, by tradition, in 1325","On an island in Lake Texcoco."],
-      ["Cusco","Andes; capital of Tawantinsuyu","The Inca center of rule."],
-      ["Cahokia","North America; largest town north of Mexico, about 1050–1150","Near today’s St. Louis."],
-      ["Lalibela","Ethiopia; churches carved from rock, 1100s–1200s","Built under the Zagwe dynasty."]]},
+      ["Teotihuacan","Mesoamerica; one of the world’s largest cities in the first centuries CE","Teotihuacan is near today’s Mexico City."],
+      ["Tenochtitlan","Mesoamerica; Mexica capital founded, by tradition, in 1325","The Mexica built their capital on an island in Lake Texcoco."],
+      ["Cusco","Andes; capital of Tawantinsuyu","The Inca ruled their state from Cusco."],
+      ["Cahokia","North America; largest town north of Mexico, about 1050–1150","Cahokia is near today’s St. Louis."],
+      ["Lalibela","Ethiopia; churches carved from rock, 1100s–1200s","These churches were built under the Zagwe dynasty."]]},
     {id:"e2u10-l11-x3", after:3, type:"mcq", q:"Why do historians now treat 1438 as an uncertain start date for rapid Inca expansion?", options:[
-      {t:"Because the Inca never expanded.", why:"Inca expansion is well documented."},
-      {t:"Because new dating tests suggest the growth began some decades before the old accounts say.", ok:true, why:"Right. New dating evidence challenges the traditional chronology."},
-      {t:"Because the Inca used the Islamic calendar, which counts years differently, so 1438 must be converted to a later year.", why:"The Inca had their own calendar; the issue is the evidence for the date."},
-      {t:"Because khipu show the exact year 1500.", why:"Khipu have not given such a date; radiocarbon is the new evidence."}]},
+      {t:"Because the Inca never expanded.", why:"The Inca did expand, and that’s well documented."},
+      {t:"Because new dating tests suggest the growth began some decades before the old accounts say.", ok:true, why:"The new dating evidence doesn’t fit the traditional dates, so historians aren’t sure about 1438 anymore."},
+      {t:"Because the Inca used the Islamic calendar, which counts years differently, so 1438 must be converted to a later year.", why:"The Inca had their own calendar. Historians are unsure because of the evidence for the date."},
+      {t:"Because khipu show the exact year 1500.", why:"Khipu haven’t given us a date like that. The new evidence comes from radiocarbon dating."}]},
     {id:"e2u10-l11-x4", after:4, type:"order", q:"Put these in order of their beginnings or peak, from earliest to latest.", items:[
-      {t:"Teotihuacan at its height", why:"First centuries CE."},
-      {t:"Classic Maya city-states", why:"About 250–900 CE."},
-      {t:"Cahokia at its height", why:"About 1050–1150 CE."},
-      {t:"Mansa Musa’s pilgrimage", why:"1324–1325."},
-      {t:"The Triple Alliance formed", why:"1428."}]},
+      {t:"Teotihuacan at its height", why:"Teotihuacan was at its height in the first centuries CE."},
+      {t:"Classic Maya city-states", why:"The Classic Maya period lasted from about 250 to 900 CE."},
+      {t:"Cahokia at its height", why:"Cahokia was at its height in about 1050–1150 CE."},
+      {t:"Mansa Musa’s pilgrimage", why:"Mansa Musa made his pilgrimage in 1324–1325."},
+      {t:"The Triple Alliance formed", why:"The Triple Alliance was formed in 1428."}]},
     {id:"e2u10-l11-x5", after:6, type:"spot", q:"Tap the words or phrases in this museum label that need rewriting.", ask:"needs rewriting", parts:[
-      {t:"Before Europeans discovered Africa,", flag:true, why:"“Discovered” ignores the people already there and centers Europe."},
+      {t:"Before Europeans discovered Africa,", flag:true, why:"People already lived in Africa, so nobody had to “discover” it. The word ignores them and puts Europe at the center."},
       " ",
-      {t:"the Shona people’s ancestors built Great Zimbabwe", flag:false, why:"This is accurate and names the builders."},
+      {t:"the Shona people’s ancestors built Great Zimbabwe", flag:false, why:"This is accurate, and it says who built the city."},
       " ",
       {t:"from about the 1100s.", flag:false, why:"This date matches the evidence."},
       " ",
-      {t:"These primitive tribes", flag:true, why:"“Primitive” ranks peoples, and “tribes” lumps societies together. Name the state or people."},
+      {t:"These primitive tribes", flag:true, why:"“Primitive” ranks peoples, and “tribes” lumps different societies together. The label should name the state or the people."},
       " ",
-      {t:"traded gold with the Swahili coast.", flag:false, why:"This is supported by finds of imported goods."}]},
+      {t:"traded gold with the Swahili coast.", flag:false, why:"Archaeologists have found imported goods there, and they support this."}]},
     {id:"e2u10-l11-x6", after:6, type:"explain", q:"Choose one state from the lesson. Describe it “on its own terms”: how it was organized and what mattered to its people, without comparing it to Europe.", size:"3–5 sentences", model:"Tawantinsuyu, the Inca state, was ruled from Cusco and stretched along the Andes from Ecuador to Chile. Instead of money taxes, households owed labor in turns, called mit’a, on farms, roads and armies. Officials kept records on khipu and filled thousands of storehouses with food and cloth for hard years. About 30,000 km of roads linked its regions. Its rulers also expanded it by conquest and moved whole communities to secure control.", points:["Names the state and where and when it was","Describes how it was organized (rule, taxes, records)","Describes something that mattered to its people","Names a harm or conflict, without comparing to Europe"]}
    ],
    apply:{intro:"These tasks use free museum and UNESCO pages to study societies on their own terms.",
@@ -1954,33 +1954,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l12-x1", after:1, type:"sort", q:"Which of the unit’s five patterns does each example show best?", buckets:["Many centers","Surpluses and power","Force","Connection","Disease"], items:[
-      {t:"Writing invented in Mesopotamia, China and Mesoamerica separately", b:0, why:"Separate inventions show many centers."},
-      {t:"Uruk’s temples hand out grain rations to workers", b:1, why:"Controlling stored grain gave power."},
-      {t:"Ashoka’s war on Kalinga", b:2, why:"Conquest by a named ruler, with recorded deaths."},
-      {t:"Chinese porcelain at Kilwa", b:3, why:"Trade linked distant regions."},
-      {t:"Plague moving along caravan and sea routes", b:4, why:"Disease followed connection."},
-      {t:"Maize domesticated in Mesoamerica on its own", b:0, why:"An independent center of farming."}]},
+      {t:"Writing invented in Mesopotamia, China and Mesoamerica separately", b:0, why:"People in three places invented writing separately, so there were many centers."},
+      {t:"Uruk’s temples hand out grain rations to workers", b:1, why:"The temples controlled the stored grain, and that gave them power."},
+      {t:"Ashoka’s war on Kalinga", b:2, why:"A ruler we can name conquered Kalinga, and the deaths were recorded. That’s force."},
+      {t:"Chinese porcelain at Kilwa", b:3, why:"This porcelain came all the way from China to East Africa through trade."},
+      {t:"Plague moving along caravan and sea routes", b:4, why:"The plague used the same routes that connected people, so this example is about disease."},
+      {t:"Maize domesticated in Mesoamerica on its own", b:0, why:"Mesoamerica became a center of farming without help from any other region."}]},
     {id:"e2u10-l12-x2", after:2, type:"mcq", q:"Which is a main criticism of Diamond’s *Guns, Germs, and Steel*?", options:[
-      {t:"It claims some peoples are naturally superior.", why:"Diamond argued the opposite; critics focus on other problems."},
-      {t:"It gives geography too much weight and leaves too little room for choices, politics and chance.", ok:true, why:"Right. Critics call this environmental determinism."},
-      {t:"It ignores geography completely.", why:"Geography is its main explanation."},
-      {t:"It covers only the 1900s.", why:"It covers about 13,000 years."}]},
+      {t:"It claims some peoples are naturally superior.", why:"Diamond argued the opposite. His critics focus on other problems."},
+      {t:"It gives geography too much weight and leaves too little room for choices, politics and chance.", ok:true, why:"Critics call this environmental determinism."},
+      {t:"It ignores geography completely.", why:"Geography is the book’s main explanation."},
+      {t:"It covers only the 1900s.", why:"The book covers about 13,000 years."}]},
     {id:"e2u10-l12-x3", after:3, type:"match", q:"Match each word to a better alternative from the lesson.", pairs:[
-      ["Prehistory","Before writing, or the deep past","“Prehistory” can suggest people without writing had no history."],
-      ["Primitive tribes","The society’s own name, with what they did","Avoids ranking and lumping peoples together."],
-      ["The Middle Ages (for China)","A period named by region and dates, such as “Song China, 960–1279”","European period names fit other regions badly."],
-      ["Discovered (for a place where people lived)","Reached, or arrived in","People already lived there."]]},
+      ["Prehistory","Before writing, or the deep past","“Prehistory” can sound as if people without writing had no history."],
+      ["Primitive tribes","The society’s own name, with what they did","If you use a society’s own name, you don’t rank peoples or lump them together."],
+      ["The Middle Ages (for China)","A period named by region and dates, such as “Song China, 960–1279”","The names for periods in European history don’t fit other regions well."],
+      ["Discovered (for a place where people lived)","Reached, or arrived in","People already lived in these places, so nobody “discovered” them."]]},
     {id:"e2u10-l12-x4", after:4, type:"mcq", q:"What did the 2024 studies suggest about Rapa Nui?", options:[
-      {t:"That the population crashed long before 1722 because the islanders cut down every tree to move their statues, as the old story says.", why:"This is the older story the studies challenged."},
-      {t:"That the population stayed fairly stable until the 1860s, when Peruvian slave raids and disease caused great losses.", ok:true, why:"Right. They point to the documented disaster after 1862, with named perpetrators."},
-      {t:"That no one lived there before 1722.", why:"People settled Rapa Nui centuries earlier."},
-      {t:"That the statues were built by Europeans.", why:"The islanders’ ancestors made the statues."}]},
+      {t:"That the population crashed long before 1722 because the islanders cut down every tree to move their statues, as the old story says.", why:"This is the older story, and the 2024 studies challenged it."},
+      {t:"That the population stayed fairly stable until the 1860s, when Peruvian slave raids and disease caused great losses.", ok:true, why:"The studies point to the disaster after 1862. It’s documented, and we know who was responsible."},
+      {t:"That no one lived there before 1722.", why:"People had settled Rapa Nui centuries before 1722."},
+      {t:"That the statues were built by Europeans.", why:"The islanders’ own ancestors made the statues."}]},
     {id:"e2u10-l12-x5", after:5, type:"order", q:"Use the lesson’s five questions on a claim. Put the questions in the lesson’s order.", items:[
-      {t:"What is the evidence?", why:"Start with the sources behind the claim."},
-      {t:"Is it a range or an exact number?", why:"Then check whether it shows false precision."},
-      {t:"Who acted?", why:"Then check whether it names those responsible."},
-      {t:"Which regions are included?", why:"Then check whether one region is treated as the model."},
-      {t:"Is it a debate?", why:"Last, check whether other experts disagree."}]},
+      {t:"What is the evidence?", why:"Start by looking at the sources behind the claim."},
+      {t:"Is it a range or an exact number?", why:"Next, check whether the claim gives an exact number when only a range is known."},
+      {t:"Who acted?", why:"Then see whether the claim names the people who were responsible."},
+      {t:"Which regions are included?", why:"After that, check whether one region is treated as the model for all the others."},
+      {t:"Is it a debate?", why:"At the end, find out whether other experts disagree."}]},
     {id:"e2u10-l12-x6", after:6, type:"explain", q:"Choose one claim from this unit that you used to believe, or that you have heard often. Explain how the unit’s evidence changes it.", size:"3–5 sentences", model:"I used to think farming was invented in the Middle East and spread from there. The unit shows that people in at least about 11 regions, including China, New Guinea, Mesoamerica, Africa and eastern North America, domesticated plants or animals on their own. The evidence comes from seeds, bones and dating at sites such as Kuk Swamp and Xihuatoxtla. So the better claim is that farming began in many centers, with the Fertile Crescent as one early one.", points:["States the original claim","Gives the evidence from the unit","States a better, revised claim","Uses at least one specific example or date"]}
    ],
    apply:{intro:"These tasks pull the unit together and prepare you for Unit 14.",
@@ -1997,65 +1997,65 @@ ICA.addUnit({
   checkpoint:["e2u10-q02","e2u10-q08","e2u10-q15","e2u10-q20","e2u10-q27","e2u10-q33","e2u10-q40","e2u10-q45","e2u10-q51","e2u10-q57","e2u10-q63","e2u10-q69"],
   cpBank:[
     {id:"e2u10-cp01", lesson:"e2u10-l1", level:1, q:"Suppose a new fossil site is dated “about 120,000 years ago, plus or minus 15,000 years”. What does the range tell you?", options:[
-      {t:"The scientists made a mistake.", why:"A range is normal for the deep past; it shows the method’s uncertainty."},
-      {t:"The true age is probably between 105,000 and 135,000 years.", ok:true, why:"Right. Dates from physical evidence are estimates with margins."},
-      {t:"The fossil is exactly 120,000 years old, and the other numbers are only printing errors.", why:"The “plus or minus” shows it is not exact."},
-      {t:"The site is from after farming began.", why:"Farming began about 12,000 years ago, far later."}]},
+      {t:"The scientists made a mistake.", why:"A range is normal for dates this old. It shows how uncertain the method is."},
+      {t:"The true age is probably between 105,000 and 135,000 years.", ok:true, why:"Dates from physical evidence are estimates, so scientists give a margin with them."},
+      {t:"The fossil is exactly 120,000 years old, and the other numbers are only printing errors.", why:"“Plus or minus” tells you that the date isn’t exact."},
+      {t:"The site is from after farming began.", why:"Farming began about 12,000 years ago, which is far later."}]},
     {id:"e2u10-cp02", lesson:"e2u10-l2", level:2, q:"Hana finds seeds of a plant that cannot spread its own seeds, in a layer dated 4,800 years ago, in a region with no earlier contact with other farmers. What is the most reasonable conclusion?", options:[
-      {t:"The region was probably an independent center of domestication.", ok:true, why:"Right. A domesticated local plant with no outside contact points to independent domestication."},
-      {t:"Farming must have come from the Fertile Crescent.", why:"With no contact, a local origin is more likely."},
-      {t:"The seeds are wild, because they are old.", why:"Age does not make seeds wild; the seed shape shows domestication."},
-      {t:"People there must have been foragers who never planted anything, since farming came later.", why:"Domesticated seeds show people were planting."}]},
+      {t:"The region was probably an independent center of domestication.", ok:true, why:"The plant was domesticated, and there was no contact with other farmers. So people in this region probably did it on their own."},
+      {t:"Farming must have come from the Fertile Crescent.", why:"There was no contact with other farmers, so a local origin is more likely."},
+      {t:"The seeds are wild, because they are old.", why:"Old seeds aren’t always wild. These couldn’t spread by themselves, which shows domestication."},
+      {t:"People there must have been foragers who never planted anything, since farming came later.", why:"The seeds were domesticated, so people there must have been planting."}]},
     {id:"e2u10-cp03", lesson:"e2u10-l3", level:2, q:"Suppose that in one cemetery, skeletons from the farming period show more tooth decay and signs of childhood hunger than earlier forager skeletons nearby. Which explanation fits the unit best?", options:[
-      {t:"Farmers had better medicine, so they lived long enough to get cavities.", why:"Early farmers had no better medicine; the pattern fits diet and hunger."},
-      {t:"Foragers ate only sugar.", why:"Foragers usually had more varied diets, not sugary ones."},
-      {t:"A starchy, narrow diet and bad harvests affected the farmers.", ok:true, why:"Right. Bioarchaeologists link these signs to starchy crops and food shortages."},
-      {t:"The skeletons must be in the wrong layers.", why:"This pattern is common across many regions, so a dating error is unlikely."}]},
+      {t:"Farmers had better medicine, so they lived long enough to get cavities.", why:"Early farmers didn’t have better medicine. Diet and hunger fit this pattern better."},
+      {t:"Foragers ate only sugar.", why:"Foragers usually had a more varied diet, and it wasn’t sugary."},
+      {t:"A starchy, narrow diet and bad harvests affected the farmers.", ok:true, why:"Bioarchaeologists link tooth decay to starchy crops, and signs of childhood hunger to food shortages."},
+      {t:"The skeletons must be in the wrong layers.", why:"The same pattern shows up in many regions, so a dating error is unlikely."}]},
     {id:"e2u10-cp04", lesson:"e2u10-l4", level:2, q:"Archaeologists find a set of clay tablets in an early city. Most list sheep, barley and the names of workers. What were they most likely used for?", options:[
-      {t:"Poems for religious festivals", why:"Lists of goods and workers point to accounts, not poems."},
-      {t:"Records of goods and rations for a temple or palace", ok:true, why:"Right. The first Mesopotamian writing was mainly this kind of record."},
-      {t:"Letters between two traders", why:"Letters would have messages, not long lists."},
-      {t:"Children’s school exercises for learning the letters of the alphabet", why:"Early scripts were not alphabets, and the content is accounts."}]},
+      {t:"Poems for religious festivals", why:"Poems wouldn’t list sheep, barley and workers’ names. Lists like these are accounts."},
+      {t:"Records of goods and rations for a temple or palace", ok:true, why:"The first writing in Mesopotamia was mainly used for records like these."},
+      {t:"Letters between two traders", why:"In letters, you’d find messages and not long lists."},
+      {t:"Children’s school exercises for learning the letters of the alphabet", why:"Early scripts didn’t use an alphabet, and these tablets contain accounts."}]},
     {id:"e2u10-cp05", lesson:"e2u10-l5", level:3, q:"An empire collects grain from farmers, keeps a road network with runners, and moves conquered villages to new lands. Which pair of lessons best explains it, and what must a careful writer add?", options:[
-      {t:"Lessons 4 and 5: surpluses fund the state; the writer must name which rulers ordered the forced moves.", ok:true, why:"Right. Surpluses and imperial tools explain it; responsibility for forced moves must be named."},
-      {t:"Lessons 1 and 2: it is about foragers; nothing more is needed.", why:"Foragers did not collect taxes or build road networks."},
-      {t:"Lesson 10 only: it is about scholarship.", why:"Nothing here is about scholarship."},
-      {t:"Lessons 4 and 5: the writer should simply say “villages were moved to new lands” without naming anyone, to stay neutral and fair.", why:"Passive voice hides the actor, which the unit avoids."}]},
+      {t:"Lessons 4 and 5: surpluses fund the state; the writer must name which rulers ordered the forced moves.", ok:true, why:"The grain surplus pays for the state, and roads and forced moves are ways to control an empire. A careful writer also says which rulers were responsible."},
+      {t:"Lessons 1 and 2: it is about foragers; nothing more is needed.", why:"Foragers didn’t collect taxes or build road networks."},
+      {t:"Lesson 10 only: it is about scholarship.", why:"The description doesn’t mention scholarship at all."},
+      {t:"Lessons 4 and 5: the writer should simply say “villages were moved to new lands” without naming anyone, to stay neutral and fair.", why:"“Villages were moved” hides who did it. The unit avoids passive sentences like this."}]},
     {id:"e2u10-cp06", lesson:"e2u10-l6", level:1, q:"A ruler adopts a new religion, and over the next two centuries most of the population gradually follows. Which way of spreading does this show?", options:[
-      {t:"Migration", why:"No group moved; the ruler changed faith."},
-      {t:"A ruler’s conversion, followed by slow change", ok:true, why:"Right. Rulers’ choices often started a long process, as with Ezana or Constantine."},
-      {t:"Missionaries only, working without any help from rulers", why:"Missionaries may help, but the key step here is the ruler’s choice."},
-      {t:"Syncretism", why:"Syncretism is blending; the question describes adoption."}]},
+      {t:"Migration", why:"No group of people moved here. The ruler changed faith."},
+      {t:"A ruler’s conversion, followed by slow change", ok:true, why:"A ruler’s choice often started a long process. Ezana and Constantine are two examples."},
+      {t:"Missionaries only, working without any help from rulers", why:"Missionaries may have helped, but the ruler’s choice was the key step here."},
+      {t:"Syncretism", why:"Syncretism means that traditions blend. In this example, people adopt a new religion."}]},
     {id:"e2u10-cp07", lesson:"e2u10-l7", level:2, q:"A merchant in Malacca waits several months before sailing west to India. Why?", options:[
-      {t:"He is waiting for a new road to be built across the mountains to India.", why:"He is going by sea."},
-      {t:"He is waiting for the monsoon winds to change direction.", ok:true, why:"Right. Indian Ocean voyages were timed to the seasonal winds."},
-      {t:"Ships could only sail at night.", why:"Ships sailed in daylight too; the season mattered."},
-      {t:"Camels needed to rest.", why:"Camels belong to desert routes, not sea voyages."}]},
+      {t:"He is waiting for a new road to be built across the mountains to India.", why:"The merchant is traveling by sea, so he doesn’t need a road."},
+      {t:"He is waiting for the monsoon winds to change direction.", ok:true, why:"Sailors on the Indian Ocean timed their voyages to the seasonal winds."},
+      {t:"Ships could only sail at night.", why:"Ships sailed in daylight too. The season was what mattered."},
+      {t:"Camels needed to rest.", why:"Camels were used on desert routes, and this merchant is going by sea."}]},
     {id:"e2u10-cp08", lesson:"e2u10-l8", level:3, q:"A plague moved quickly from Central Asia to the Black Sea in the 1340s. Which two lessons together best explain why?", options:[
-      {t:"Lessons 1 and 4: early humans and writing", why:"Neither explains fast movement across Eurasia in the 1340s."},
-      {t:"Lessons 2 and 6: farming centers and religion", why:"These do not explain the routes the disease used."},
-      {t:"Lessons 8 and 11: Mongol rule kept routes busy, and plague traveled along them.", ok:true, why:"Right. Mongol-era trade, travel and armies helped carry the disease west."},
-      {t:"Lessons 12 and 13: Africa and the Americas", why:"The plague of the 1340s did not reach the Americas."}]},
+      {t:"Lessons 1 and 4: early humans and writing", why:"Neither lesson explains why something moved so fast across Eurasia in the 1340s."},
+      {t:"Lessons 2 and 6: farming centers and religion", why:"These lessons don’t explain which routes the disease used."},
+      {t:"Lessons 8 and 11: Mongol rule kept routes busy, and plague traveled along them.", ok:true, why:"Under the Mongols, traders, travelers and armies were on the move, and they helped carry the disease west."},
+      {t:"Lessons 12 and 13: Africa and the Americas", why:"The plague of the 1340s didn’t reach the Americas."}]},
     {id:"e2u10-cp09", lesson:"e2u10-l9", level:1, q:"Which word came into English from the name of a scholar who worked in Baghdad?", options:[
-      {t:"Algorithm", ok:true, why:"Right. It comes from al-Khwarizmi, through the Latin form Algoritmi."},
-      {t:"Zero", why:"Zero came through Arabic *sifr*, but not from a scholar’s name."},
-      {t:"Quarantine", why:"Quarantine comes from Italian for “forty days”."},
-      {t:"Caravan", why:"Caravan comes from Persian, not from a scholar’s name."}]},
+      {t:"Algorithm", ok:true, why:"“Algorithm” comes from al-Khwarizmi, through the Latin form Algoritmi."},
+      {t:"Zero", why:"“Zero” came through Arabic *sifr*, which isn’t a scholar’s name."},
+      {t:"Quarantine", why:"“Quarantine” comes from the Italian for “forty days”."},
+      {t:"Caravan", why:"“Caravan” comes from Persian, but not from a scholar’s name."}]},
     {id:"e2u10-cp10", lesson:"e2u10-l10", level:2, q:"Imagine a town council in 1349 that blames a minority group for the plague and allows a mob to attack them. How would the unit describe this?", options:[
-      {t:"As an unavoidable result of the disease, which no one in the town could have prevented", why:"The disease did not choose violence; people did."},
-      {t:"As scapegoating, with responsibility on the council and the mob", ok:true, why:"Right. The unit names the authorities and townspeople who acted."},
-      {t:"As a medical response, like quarantine", why:"Attacking people is not a health measure."},
-      {t:"As something all Europeans did", why:"This blames a whole people; specific authorities and groups acted."}]},
+      {t:"As an unavoidable result of the disease, which no one in the town could have prevented", why:"A disease can’t choose violence. People made that choice."},
+      {t:"As scapegoating, with responsibility on the council and the mob", ok:true, why:"The council and the mob both acted, so the unit would name them as responsible."},
+      {t:"As a medical response, like quarantine", why:"Attacking people isn’t a health measure."},
+      {t:"As something all Europeans did", why:"This blames a whole people, but only specific authorities and groups acted."}]},
     {id:"e2u10-cp11", lesson:"e2u10-l11", level:3, q:"A museum label calls Cahokia “a primitive village before America was discovered.” Which revision follows Lessons 12 and 13 best?", options:[
-      {t:"“Cahokia was a primitive tribe’s village.”", why:"Still uses ranking words."},
-      {t:"“Cahokia was a European colony.”", why:"Cahokia was built by Indigenous Mississippian peoples, centuries before Europeans."},
-      {t:"“Little is known, so it should not be described.”", why:"Archaeology tells a great deal about Cahokia."},
-      {t:"“Cahokia, near today’s St. Louis, was the largest town north of Mexico, at its height about 1050–1150 CE.”", ok:true, why:"Right. It removes ranking words and uses evidence and dates."}]},
+      {t:"“Cahokia was a primitive tribe’s village.”", why:"This version still uses words that rank peoples."},
+      {t:"“Cahokia was a European colony.”", why:"Indigenous Mississippian peoples built Cahokia, centuries before Europeans came."},
+      {t:"“Little is known, so it should not be described.”", why:"Archaeology can tell us a great deal about Cahokia."},
+      {t:"“Cahokia, near today’s St. Louis, was the largest town north of Mexico, at its height about 1050–1150 CE.”", ok:true, why:"This version drops the words that rank peoples and gives evidence and dates."}]},
     {id:"e2u10-cp12", lesson:"e2u10-l12", level:3, q:"A video claims: “Because of its geography, Eurasia was always going to dominate the world.” Using Lessons 2 and 13, what is the best critique?", options:[
-      {t:"Geography played no role at all in history.", why:"The unit shows that geography and crops mattered; the problem is treating them as deciding everything."},
-      {t:"It treats geography as fate. Farming began in many places, and people’s choices, politics and luck also shaped what happened.", ok:true, why:"Right. Independent centers and human decisions undercut a geography-only story."},
-      {t:"Eurasia had no domesticated plants.", why:"The Fertile Crescent and China were early centers."},
-      {t:"The video is right, because Diamond proved it in 1997 and no historian has disagreed with him since then.", why:"Diamond’s argument is influential but strongly debated."}]}
+      {t:"Geography played no role at all in history.", why:"The unit shows that geography and crops did matter. The problem is saying that they decided everything."},
+      {t:"It treats geography as fate. Farming began in many places, and people’s choices, politics and luck also shaped what happened.", ok:true, why:"Farming began independently in many places, and people made their own decisions. A story that’s only about geography can’t explain that."},
+      {t:"Eurasia had no domesticated plants.", why:"The Fertile Crescent and China are both in Eurasia, and both were early centers of domestication."},
+      {t:"The video is right, because Diamond proved it in 1997 and no historian has disagreed with him since then.", why:"Diamond’s argument is influential, but historians debate it strongly."}]}
   ],
   codex:[
 {
@@ -2421,11 +2421,11 @@ ICA.addUnit({
  "options": [
   {
    "t": "Letters from Sogdian merchants to their families",
-   "why": "Those were paper letters found near Dunhuang (Lesson 7)."
+   "why": "The Sogdian letters were written on paper and found near Dunhuang (Lesson 7)."
   },
   {
    "t": "A dictionary of Turkic words explained in Arabic",
-   "why": "That is Mahmud al-Kashgari’s book, from the 1070s."
+   "why": "Mahmud al-Kashgari wrote that dictionary in the 1070s."
   },
   {
    "t": "Laws that Chinggis Khan had carved in stone",
@@ -2434,7 +2434,7 @@ ICA.addUnit({
   {
    "t": "Stones with Turkic texts from the 730s",
    "ok": true,
-   "why": "Correct. They speak in the name of the Türk rulers in Mongolia."
+   "why": "The texts on these stones speak in the name of the Türk rulers in Mongolia."
   }
  ]
 },
@@ -2447,15 +2447,15 @@ ICA.addUnit({
   {
    "t": "The Khazar khaganate",
    "ok": true,
-   "why": "Correct. How widely the religion spread among ordinary Khazars is debated."
+   "why": "The Khazar rulers became Jewish. Historians debate how widely the religion spread among ordinary Khazars."
   },
   {
    "t": "The Uyghur khaganate",
-   "why": "Its rulers adopted Manichaeism."
+   "why": "The Uyghur rulers adopted Manichaeism."
   },
   {
    "t": "The Karakhanid state",
-   "why": "Its rulers became Muslim in the 900s."
+   "why": "The Karakhanid rulers became Muslim in the 900s."
   },
   {
    "t": "The Seljuk sultanate",
@@ -2471,20 +2471,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "Correct, because a language can only pass from parents to children.",
-   "why": "People also learn languages from rulers, neighbors and marriage partners."
+   "why": "People also learn languages from rulers, neighbors and the people they marry."
   },
   {
    "t": "Wrong, because Kazakh and Turkish are not related.",
-   "why": "Both are Turkic languages."
+   "why": "Kazakh and Turkish are related, because both are Turkic languages."
   },
   {
    "t": "Not proven, because a language can spread to people with other ancestors.",
    "ok": true,
-   "why": "Correct. Most Turkic-speaking groups share most of their ancestry with their neighbors."
+   "why": "Most Turkic-speaking groups share most of their ancestry with their neighbors, so the languages must have reached many people with other ancestors."
   },
   {
    "t": "Nobody can know, because DNA has never been studied in these populations.",
-   "why": "It has. A 2015 study compared 22 Turkic-speaking populations."
+   "why": "Scientists have studied this DNA. A 2015 study compared 22 Turkic-speaking populations."
   }
  ]
 },
@@ -2496,20 +2496,20 @@ ICA.addUnit({
  "options": [
   {
    "t": "He was too young to rule when he took power.",
-   "why": "He was an adult commander. The reason was descent, not age."
+   "why": "Timur was an adult commander at the time. The reason was his descent."
   },
   {
    "t": "He was not a descendant of Chinggis Khan.",
    "ok": true,
-   "why": "Correct. Only Chinggis Khan’s descendants could claim the title of khan."
+   "why": "Only Chinggis Khan’s descendants could claim the title of khan."
   },
   {
    "t": "The Ottoman sultan had ordered him to do so.",
-   "why": "The Ottomans had no power over him. He defeated them in 1402."
+   "why": "The Ottomans had no power over Timur. In fact, he defeated them in 1402."
   },
   {
    "t": "He wanted to hide his part in the massacres.",
-   "why": "His role was no secret. The reason was the prestige of Chinggis Khan’s family."
+   "why": "Everyone knew about Timur’s role. He ruled in a khan’s name because Chinggis Khan’s family had so much prestige."
   }
  ]
 },
@@ -2521,7 +2521,7 @@ ICA.addUnit({
  "options": [
   {
    "t": "Timur’s army defeated the Ottomans near Ankara in 1402.",
-   "why": "This is about war between two states ruled by Turkic speakers."
+   "why": "Turkic speakers ruled both of these states, so this is just about a war between them."
   },
   {
    "t": "The Uyghurs received silk from the Tang dynasty in return for military help.",
@@ -2529,12 +2529,12 @@ ICA.addUnit({
   },
   {
    "t": "The Chinese and Turkic texts on Kül Tegin’s stone are different.",
-   "why": "This shows two courts with different stories, and neither text is Persian."
+   "why": "These texts show two courts that told different stories, and neither of them is in Persian."
   },
   {
    "t": "Navai wrote in both languages, and each language borrowed words from the other.",
    "ok": true,
-   "why": "Correct. Bilingual writers and borrowed words show long, close contact."
+   "why": "Writers who used both languages and words borrowed in both directions show long, close contact."
   }
  ]
 },
@@ -2547,393 +2547,393 @@ ICA.addUnit({
   {
    "t": "It leaves out the massacres he ordered in cities such as Isfahan.",
    "ok": true,
-   "why": "Correct. A true sentence can still mislead when it leaves out half the record."
+   "why": "Every word on the label is true, but it can still mislead visitors because it leaves out half the record."
   },
   {
    "t": "It should say that he was a khan and a descendant of Chinggis Khan.",
-   "why": "He was neither. That would add a mistake."
+   "why": "Timur wasn’t a khan or a descendant of Chinggis Khan, so this would add a mistake."
   },
   {
    "t": "It should not mention buildings, because they are not important in history.",
-   "why": "The buildings are part of the record. The problem is what is missing."
+   "why": "The buildings are part of the record. The problem is what the label leaves out."
   },
   {
    "t": "It should give one exact number for the people he killed.",
-   "why": "No exact number is known. Medieval figures cannot be checked."
+   "why": "Nobody knows an exact number, because medieval figures can’t be checked."
   }
  ]
 },
 
     {id:"e2u10-q01", lesson:"e2u10-l1", level:1, q:"What is a **hominin**?", options:[
-      {t:"A human or close human relative after our line split from chimpanzees", ok:true, why:"Correct. The word covers our species and extinct relatives such as Neanderthals and *Homo erectus*."},
+      {t:"A human or close human relative after our line split from chimpanzees", ok:true, why:"The word covers our own species and extinct relatives such as Neanderthals and *Homo erectus*."},
       {t:"Any ape, including gorillas, orangutans and chimpanzees, living or extinct", why:"Apes are a wider group. Hominins are only the human branch after the split from chimpanzees."},
-      {t:"A member of our own species only", why:"That is *Homo sapiens*. Hominins include many other species too."},
-      {t:"An early farmer of the Neolithic period", why:"Farming is much later. Hominins appear millions of years before any farming."}]},
+      {t:"A member of our own species only", why:"Our own species is *Homo sapiens*. Hominins include many other species too."},
+      {t:"An early farmer of the Neolithic period", why:"Farming came much later. There were hominins millions of years before anyone farmed."}]},
     {id:"e2u10-q02", lesson:"e2u10-l1", level:1, q:"Where do all current fossil and genetic studies place the origin of *Homo sapiens*?", options:[
       {t:"In western Asia", why:"Some early groups reached western Asia, but our species began earlier, in Africa."},
-      {t:"In Africa", ok:true, why:"Correct. Fossils such as those at Jebel Irhoud (about 300,000 years ago) and genetic studies point to Africa."},
-      {t:"In several continents at the same time", why:"This is an older idea. The evidence points to Africa as the start, with mixing outside Africa later."},
-      {t:"In Europe, where Neanderthals lived", why:"Neanderthals lived in Europe and western Asia, but they are a different group. Our species began in Africa."}]},
+      {t:"In Africa", ok:true, why:"Genetic studies point to Africa, and so do fossils such as those at Jebel Irhoud (about 300,000 years ago)."},
+      {t:"In several continents at the same time", why:"This is an older idea. The evidence shows that our species started in Africa and mixed with others outside Africa later."},
+      {t:"In Europe, where Neanderthals lived", why:"Neanderthals lived in Europe and western Asia, but they were a different group. Our species began in Africa."}]},
     {id:"e2u10-q03", lesson:"e2u10-l1", level:2, q:"Which evidence shows that our ancestors had children with Neanderthals?", options:[
-      {t:"Cave paintings in Europe that show both groups living and hunting together", why:"No painting shows this. The evidence comes from DNA."},
-      {t:"Written accounts by early farmers", why:"Writing appears tens of thousands of years after Neanderthals died out."},
-      {t:"Neanderthal DNA in people whose ancestors lived outside Africa", ok:true, why:"Correct. Genome studies since 2010 show about 1 to 2 percent Neanderthal DNA in these populations."},
-      {t:"Stone tools made in the same style", why:"Similar tools could come from learning or copying. Only DNA shows shared ancestry."}]},
+      {t:"Cave paintings in Europe that show both groups living and hunting together", why:"No cave painting shows this. We know about it from DNA."},
+      {t:"Written accounts by early farmers", why:"Writing only appeared tens of thousands of years after the Neanderthals had died out."},
+      {t:"Neanderthal DNA in people whose ancestors lived outside Africa", ok:true, why:"Genome studies since 2010 have found about 1 to 2 percent Neanderthal DNA in these populations."},
+      {t:"Stone tools made in the same style", why:"People could make similar tools because they learned or copied from each other. Only DNA can show that they had children together."}]},
     {id:"e2u10-q04", lesson:"e2u10-l1", level:2, q:"A news headline says: “Humans reached Australia 65,000 years ago.” What is the most accurate comment?", options:[
-      {t:"That date is one team’s finding and is debated; “at least 45,000 to 50,000 years ago” is widely accepted.", ok:true, why:"Correct. The Madjedbebe date has support and critics. The safer, widely accepted claim is the earlier minimum."},
-      {t:"The headline is wrong: people reached Australia only about 10,000 years ago, after farming began in Asia and spread south by sea.", why:"People were in Australia tens of thousands of years earlier, long before farming."},
-      {t:"The headline is proven: all scientists agree on 65,000 years.", why:"Some researchers question the dating at Madjedbebe, so not all agree."},
-      {t:"It can’t be known, because there are no written records.", why:"Dating methods on tools and layers give evidence, even without writing."}]},
+      {t:"That date is one team’s finding and is debated; “at least 45,000 to 50,000 years ago” is widely accepted.", ok:true, why:"The Madjedbebe date has supporters and critics. The later date, “at least 45,000 to 50,000 years ago”, is safer because it’s widely accepted."},
+      {t:"The headline is wrong: people reached Australia only about 10,000 years ago, after farming began in Asia and spread south by sea.", why:"People were in Australia tens of thousands of years earlier, long before anyone farmed."},
+      {t:"The headline is proven: all scientists agree on 65,000 years.", why:"Some researchers question the dating at Madjedbebe, so scientists don’t all agree."},
+      {t:"It can’t be known, because there are no written records.", why:"Scientists can date tools and layers of soil, so we have evidence even without writing."}]},
     {id:"e2u10-q05", lesson:"e2u10-l1", level:3, q:"Amara visits a museum label that says: “The first humans appeared 300,000 years ago in Morocco.” What is the main problem with it?", options:[
-      {t:"The date is far too old for any hominin.", why:"Hominins are millions of years old. The 300,000 date is for our species."},
+      {t:"The date is far too old for any hominin.", why:"Hominins are millions of years old. The date of 300,000 years is for our own species."},
       {t:"Morocco is not in Africa.", why:"Morocco is in North Africa."},
-      {t:"It mixes up “humans” in general with our species, and turns one oldest find into a single birthplace.", ok:true, why:"Correct. Jebel Irhoud has the oldest known *Homo sapiens* fossils, not the first hominins. Researchers also suggest our species formed across much of Africa."},
-      {t:"It should say about 30,000 years ago instead, because that is when the first cave art and the first real humans appeared.", why:"Our species is much older than 30,000 years. Art does not mark its start."}]},
+      {t:"It mixes up “humans” in general with our species, and turns one oldest find into a single birthplace.", ok:true, why:"Jebel Irhoud has the oldest known *Homo sapiens* fossils, but they aren’t the first hominins. Researchers also suggest that our species formed across much of Africa."},
+      {t:"It should say about 30,000 years ago instead, because that is when the first cave art and the first real humans appeared.", why:"Our species is much older than 30,000 years. Its start isn’t marked by art."}]},
     {id:"e2u10-q06", lesson:"e2u10-l1", level:3, q:"A student writes: “Foraging was the first stage of history, and every people moved on from it to farming.” Which response is best?", options:[
-      {t:"Correct: foragers all became farmers within a few centuries.", why:"Many peoples kept foraging for thousands of years after farming began elsewhere, and some still do."},
-      {t:"Partly wrong: farming came first, then foraging.", why:"Foraging is far older. Farming began only about 12,000 years ago."},
-      {t:"Correct, because foraging cannot support people in cold places.", why:"Foragers lived successfully in cold places, such as the Arctic, for thousands of years."},
-      {t:"Misleading: many peoples kept foraging, and it was a successful way of life, not a step on a ladder.", ok:true, why:"Correct. Historians avoid “stage” thinking that ranks peoples. Foraging lasted in many regions and still exists."}]},
+      {t:"Correct: foragers all became farmers within a few centuries.", why:"Many peoples kept foraging for thousands of years after farming had begun elsewhere. Some still do."},
+      {t:"Partly wrong: farming came first, then foraging.", why:"Foraging is far older than farming, which only began about 12,000 years ago."},
+      {t:"Correct, because foraging cannot support people in cold places.", why:"Foragers lived successfully in cold places such as the Arctic for thousands of years."},
+      {t:"Misleading: many peoples kept foraging, and it was a successful way of life, not a step on a ladder.", ok:true, why:"Foraging lasted in many regions and still exists. Historians avoid talking about “stages”, because that ranks peoples."}]},
 
     {id:"e2u10-q07", lesson:"e2u10-l2", level:1, q:"What does **domestication** mean?", options:[
-      {t:"Collecting wild plants from forests for food", why:"That is gathering. Domestication changes the plants or animals over generations."},
-      {t:"A long process in which people shape plants or animals until they depend on people", ok:true, why:"Correct. Domesticated wheat, for example, cannot spread its own seeds."},
-      {t:"Keeping one wild animal in a cage or a pen for a season, then letting it go free again", why:"Taming one animal does not change the species. Domestication works over many generations."},
-      {t:"Moving from the countryside to a city", why:"That is urbanization, a much later change."}]},
+      {t:"Collecting wild plants from forests for food", why:"Collecting wild plants is gathering. When people domesticate plants or animals, they change them over generations."},
+      {t:"A long process in which people shape plants or animals until they depend on people", ok:true, why:"Domesticated wheat is a good example, because it can’t spread its own seeds anymore."},
+      {t:"Keeping one wild animal in a cage or a pen for a season, then letting it go free again", why:"You can tame one animal without changing its species. Domestication takes many generations."},
+      {t:"Moving from the countryside to a city", why:"Moving to a city is part of urbanization, which came much later."}]},
     {id:"e2u10-q08", lesson:"e2u10-l2", level:1, q:"Which was domesticated **before** any farming began?", options:[
-      {t:"Wheat", why:"Wheat was among the first crops, about 11,000 years ago, after farming had begun."},
-      {t:"Maize", why:"Maize was domesticated in Mesoamerica at least 8,700 years ago."},
-      {t:"The dog", ok:true, why:"Correct. Dogs were domesticated while all people were still foragers."},
-      {t:"The llama", why:"Llamas were domesticated in the Andes after plant farming had begun there."}]},
+      {t:"Wheat", why:"Wheat was among the first crops, about 11,000 years ago, so farming had already begun."},
+      {t:"Maize", why:"Maize was domesticated in Mesoamerica at least 8,700 years ago, when people in other regions were already farming."},
+      {t:"The dog", ok:true, why:"When people domesticated dogs, everyone in the world was still a forager."},
+      {t:"The llama", why:"People in the Andes were already growing plants when they domesticated llamas."}]},
     {id:"e2u10-q09", lesson:"e2u10-l2", level:2, q:"Why is Göbekli Tepe important for the history of farming?", options:[
-      {t:"It shows that foragers built large monuments before farming was fully established.", ok:true, why:"Correct. UNESCO dates it to 9600–8200 BCE and says hunter-gatherer groups built it."},
+      {t:"It shows that foragers built large monuments before farming was fully established.", ok:true, why:"UNESCO dates Göbekli Tepe to 9600–8200 BCE and says that groups of hunter-gatherers built it."},
       {t:"It is where wheat was first domesticated, according to the written records that its builders left on the pillars.", why:"There are no written records from this time. Göbekli Tepe is known for its monuments."},
-      {t:"It was the first city, with tens of thousands of people.", why:"It was a ritual site, not a city. The first cities came thousands of years later."},
-      {t:"It shows farming began in the Americas.", why:"Göbekli Tepe is in southeast Türkiye, in southwest Asia."}]},
+      {t:"It was the first city, with tens of thousands of people.", why:"Göbekli Tepe was a place for rituals. The first cities came thousands of years later."},
+      {t:"It shows farming began in the Americas.", why:"Göbekli Tepe is in southeast Türkiye, which is in southwest Asia."}]},
     {id:"e2u10-q10", lesson:"e2u10-l2", level:2, q:"Hana reads that a 2014 review counted “at least 11” independent centers, while an older book says “three”. What is the best explanation?", options:[
-      {t:"The older book is about a different planet’s history.", why:"Both are about Earth. The difference comes from evidence and definitions."},
-      {t:"The review is wrong, because new research is always less reliable than older books written by experts with more experience.", why:"New research often uses better methods. It should be checked, not dismissed."},
-      {t:"Farming began in more places after the older book was written.", why:"The past did not change. Our evidence about it did."},
-      {t:"Newer evidence found more centers, and the count depends on how strict the definition is.", ok:true, why:"Correct. Research since the 1990s found independent centers in places like New Guinea, Africa and eastern North America."}]},
+      {t:"The older book is about a different planet’s history.", why:"The review and the book are both about Earth. Their numbers differ because of the evidence and the definitions they use."},
+      {t:"The review is wrong, because new research is always less reliable than older books written by experts with more experience.", why:"New research often uses better methods. You should check it, but don’t dismiss it."},
+      {t:"Farming began in more places after the older book was written.", why:"The past hasn’t changed since the older book was written. We just have more evidence now."},
+      {t:"Newer evidence found more centers, and the count depends on how strict the definition is.", ok:true, why:"Since the 1990s, researchers have found independent centers in places like New Guinea, Africa and eastern North America."}]},
     {id:"e2u10-q11", lesson:"e2u10-l2", level:3, q:"Suppose that in one valley, archaeologists find that the farmers’ DNA is mostly from local foragers, but their crops came from a distant center. How did farming most likely reach this valley?", options:[
-      {t:"Farmers from the distant center moved in and replaced the locals.", why:"Then the DNA would mostly come from the newcomers."},
-      {t:"Local people adopted crops and methods from neighbors.", ok:true, why:"Correct. Local ancestry with outside crops points to ideas and crops spreading, not people."},
-      {t:"The crops were domesticated independently in the valley.", why:"The crops came from a distant center, so they were not local domesticates."},
-      {t:"Farming could not have reached the valley at all.", why:"The crops show it did. The question is how."}]},
+      {t:"Farmers from the distant center moved in and replaced the locals.", why:"If newcomers had replaced the locals, the DNA would mostly come from the newcomers."},
+      {t:"Local people adopted crops and methods from neighbors.", ok:true, why:"The people were local, but their crops weren’t. So the ideas and crops probably spread without many people moving."},
+      {t:"The crops were domesticated independently in the valley.", why:"The crops came from a distant center, so nobody domesticated them in this valley."},
+      {t:"Farming could not have reached the valley at all.", why:"The crops show that farming did reach the valley. The question is how."}]},
     {id:"e2u10-q12", lesson:"e2u10-l2", level:3, q:"A writer says: “The end of the Ice Age caused farming.” What is the strongest criticism?", options:[
-      {t:"The Ice Age ended after farming began.", why:"The Ice Age ended about 11,700 years ago, around the start of farming in the Fertile Crescent."},
-      {t:"Climate has no effect on plants.", why:"Climate clearly affects plants. The problem is giving it as the only cause."},
+      {t:"The Ice Age ended after farming began.", why:"The Ice Age ended about 11,700 years ago, and farming in the Fertile Crescent started around the same time."},
+      {t:"Climate has no effect on plants.", why:"Climate clearly affects plants. The problem is that the writer gives it as the only cause."},
       {t:"It ignores the fact that farming started only in cold places, where the end of the Ice Age changed the land the most.", why:"Farming began in many climates, from tropical New Guinea to dry southwest Asia."},
-      {t:"Climate made farming possible but does not explain where or why each region began; several causes worked together.", ok:true, why:"Correct. Most researchers see a multicausal story: climate plus local plants, population and social choices."}]},
+      {t:"Climate made farming possible but does not explain where or why each region began; several causes worked together.", ok:true, why:"Most researchers think that several causes worked together: the climate, the local plants, the population and people’s social choices."}]},
 
     {id:"e2u10-q13", lesson:"e2u10-l3", level:1, q:"What is a **food surplus**?", options:[
-      {t:"Food that a household needs to eat on a single day", why:"A surplus is food beyond immediate needs, kept or traded."},
-      {t:"Stored food beyond what people need right away", ok:true, why:"Correct. Surpluses could feed people in bad seasons, be traded, or support people who did not farm."},
-      {t:"Food that is thrown away", why:"A surplus is valuable stored food, not waste."},
-      {t:"Wild food gathered by foragers", why:"Foragers usually stored little. Surpluses became common with farming."}]},
+      {t:"Food that a household needs to eat on a single day", why:"A surplus is more than people need right now, so they can keep it or trade it."},
+      {t:"Stored food beyond what people need right away", ok:true, why:"With a surplus, people could get through bad seasons, trade, or feed people who didn’t farm."},
+      {t:"Food that is thrown away", why:"A surplus is stored because it’s valuable, so people don’t throw it away."},
+      {t:"Wild food gathered by foragers", why:"Foragers usually didn’t store much. Surpluses became common with farming."}]},
     {id:"e2u10-q14", lesson:"e2u10-l3", level:1, q:"What does **bioarchaeology** study?", options:[
-      {t:"Ancient plants only", why:"Plant remains are studied too, but bioarchaeology focuses on human remains."},
-      {t:"The DNA of living people, collected in hospitals and clinics", why:"Bioarchaeology works with remains from archaeological sites."},
-      {t:"Human bones and teeth from archaeological sites", ok:true, why:"Correct. They show height, diet, disease, injury and childhood hunger."},
+      {t:"Ancient plants only", why:"Archaeologists study plant remains too, but bioarchaeology focuses on human remains."},
+      {t:"The DNA of living people, collected in hospitals and clinics", why:"Bioarchaeologists work with remains from archaeological sites, not with living people."},
+      {t:"Human bones and teeth from archaeological sites", ok:true, why:"Bones and teeth can show how tall people were, what they ate, and whether they had diseases, injuries or hunger in childhood."},
       {t:"Written records about doctors", why:"Bioarchaeology is most useful where there are no written records."}]},
     {id:"e2u10-q15", lesson:"e2u10-l3", level:2, q:"Which is the best explanation for why many early farming populations grew even though health often got worse?", options:[
-      {t:"Farmers lived longer than foragers in every region.", why:"Most evidence shows health getting worse, not longer lives, in early farming."},
-      {t:"Settled life and grain foods allowed more births, and land fed more people.", ok:true, why:"Correct. Shorter gaps between births and more food per area let populations grow."},
-      {t:"Farmers stopped getting sick from animals.", why:"The opposite: living with animals spread zoonotic diseases."},
-      {t:"Foragers moved into farming villages in large numbers because they were forced to by written laws.", why:"There were no such laws then. Population growth came mainly from births."}]},
+      {t:"Farmers lived longer than foragers in every region.", why:"Most evidence shows that health got worse in early farming. It doesn’t show longer lives."},
+      {t:"Settled life and grain foods allowed more births, and land fed more people.", ok:true, why:"Women could have children closer together, and the same land fed more people. So populations grew."},
+      {t:"Farmers stopped getting sick from animals.", why:"Farmers lived with their animals, and that spread zoonotic diseases."},
+      {t:"Foragers moved into farming villages in large numbers because they were forced to by written laws.", why:"There were no laws like that at the time. Populations grew mainly because more children were born."}]},
     {id:"e2u10-q16", lesson:"e2u10-l3", level:2, q:"Suppose graves from a later farming period show a few people buried with many valuable objects and most with few. What is a reasonable reading?", options:[
-      {t:"Everyone in the village was equally rich.", why:"The differences in grave goods suggest the opposite."},
-      {t:"The graves prove the village had a king.", why:"Differences suggest inequality, but a king is a much stronger claim needing more evidence."},
-      {t:"Some people or families probably had more wealth or status.", ok:true, why:"Correct. This is the usual reading, though how it happened is debated."},
-      {t:"The rich graves must belong to foragers who lived there long before the farmers came.", why:"Dating would show this. The question says the graves are from the farming period."}]},
+      {t:"Everyone in the village was equally rich.", why:"Some graves had many valuable objects and most had few. That suggests that people weren’t equally rich."},
+      {t:"The graves prove the village had a king.", why:"The graves suggest inequality. To say that there was a king, you’d need much more evidence."},
+      {t:"Some people or families probably had more wealth or status.", ok:true, why:"Archaeologists usually read graves like these this way. How the inequality came about is debated."},
+      {t:"The rich graves must belong to foragers who lived there long before the farmers came.", why:"The question says that the graves are from the farming period. If they were older, dating would show it."}]},
     {id:"e2u10-q17", lesson:"e2u10-l3", level:3, q:"Oluwaseun says: “Farming caused inequality. Once people farmed, kings and classes always followed.” Which reply reflects the lesson best?", options:[
-      {t:"Farming made big gaps between rich and poor possible, but experts disagree on whether they had to follow.", ok:true, why:"Correct. Graeber and Wengrow, among others, argue that early farmers organized themselves in many ways."},
+      {t:"Farming made big gaps between rich and poor possible, but experts disagree on whether they had to follow.", ok:true, why:"Graeber and Wengrow, among others, argue that early farmers organized themselves in many different ways."},
       {t:"He is right: every farming society in every region had a king and a ruling class within about a century.", why:"Some farming communities stayed fairly equal for a long time."},
-      {t:"He is wrong: farming reduced inequality everywhere.", why:"Grave goods and stored wealth show inequality often grew."},
-      {t:"Inequality existed only among foragers, never among farmers.", why:"Inequality appears among both, in different forms."}]},
+      {t:"He is wrong: farming reduced inequality everywhere.", why:"Grave goods and stored wealth show that inequality often grew after farming began."},
+      {t:"Inequality existed only among foragers, never among farmers.", why:"There was inequality among both foragers and farmers, in different forms."}]},
     {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"Suppose a study of one valley finds early farmers there were *taller* than the foragers before them. How should a historian treat this?", options:[
-      {t:"As proof that the 2011 review was completely wrong", why:"One case does not overturn a pattern from many studies."},
-      {t:"As a mistake to ignore", why:"Exceptions are real evidence. The reviews themselves say not every case declined."},
-      {t:"As proof that farming improved people’s health everywhere, so the earlier studies can be set aside", why:"One valley cannot show what happened everywhere."},
-      {t:"As a real exception that fits a general pattern with regional variation", ok:true, why:"Correct. The reviews describe a majority trend. Local diets and conditions differed."}]},
+      {t:"As proof that the 2011 review was completely wrong", why:"One case can’t overturn a pattern that many studies have found."},
+      {t:"As a mistake to ignore", why:"An exception is real evidence, so you shouldn’t ignore it. The reviews themselves say that health didn’t decline in every case."},
+      {t:"As proof that farming improved people’s health everywhere, so the earlier studies can be set aside", why:"One valley can’t show what happened everywhere."},
+      {t:"As a real exception that fits a general pattern with regional variation", ok:true, why:"The reviews describe what happened in most places. Diets and conditions weren’t the same everywhere, so you’d expect some exceptions."}]},
 
     {id:"e2u10-q19", lesson:"e2u10-l4", level:1, q:"Which feature best marks a settlement as an early **city** rather than a village?", options:[
-      {t:"It has many houses made of mud brick, close together along narrow lanes.", why:"Villages also had mud-brick houses."},
+      {t:"It has many houses made of mud brick, close together along narrow lanes.", why:"People in villages built mud-brick houses too."},
       {t:"It is near a river.", why:"Many villages were near rivers too."},
-      {t:"It keeps animals.", why:"Villages kept animals as well."},
-      {t:"Many residents are specialists who eat food grown by others.", ok:true, why:"Correct. Specialists living on others’ surplus are a key mark of a city."}]},
+      {t:"It keeps animals.", why:"People in villages kept animals as well."},
+      {t:"Many residents are specialists who eat food grown by others.", ok:true, why:"In a city, many people can work as specialists because others grow a surplus of food for them."}]},
     {id:"e2u10-q20", lesson:"e2u10-l4", level:1, q:"A University of Chicago institute names four places where writing was invented independently. Which four?", options:[
-      {t:"Mesopotamia, Egypt, China and Mesoamerica", ok:true, why:"Correct. These are the four places where writing was invented without contact with another script."},
-      {t:"Greece, Rome, India and Persia", why:"These used scripts that came from or were influenced by older ones."},
-      {t:"Mesopotamia, the Indus valley, Peru and Japan", why:"No one can read the Indus script yet. Khipu are a different kind of record. Japanese writing came from Chinese."},
-      {t:"Egypt, Ethiopia, Mali and Kongo", why:"Egypt is on the list; the others are not among the four pristine inventions."}]},
+      {t:"Mesopotamia, Egypt, China and Mesoamerica", ok:true, why:"In each of these four places, people invented writing without knowing about any other script."},
+      {t:"Greece, Rome, India and Persia", why:"These places used scripts that came from older ones or were influenced by them."},
+      {t:"Mesopotamia, the Indus valley, Peru and Japan", why:"No one can read the Indus script yet. Khipu are a different kind of record, and Japanese writing came from Chinese."},
+      {t:"Egypt, Ethiopia, Mali and Kongo", why:"Egypt is on the list, but the other three aren’t among the four pristine inventions."}]},
     {id:"e2u10-q21", lesson:"e2u10-l4", level:2, q:"Why can’t researchers read the Indus script yet?", options:[
-      {t:"All the inscriptions were destroyed long ago.", why:"Hundreds of inscribed seals survive."},
-      {t:"Most texts are very short, and no bilingual text has been found.", ok:true, why:"Correct. Short texts and no known translation make decipherment very hard."},
-      {t:"It is a late copy of Mesopotamian cuneiform that no one has studied closely.", why:"It is a separate script and has been studied for a century."},
-      {t:"The Indus people did not use any signs.", why:"They used many signs, mostly on seals."}]},
+      {t:"All the inscriptions were destroyed long ago.", why:"Hundreds of seals with inscriptions have survived."},
+      {t:"Most texts are very short, and no bilingual text has been found.", ok:true, why:"It’s very hard to work out a script when the texts are so short and no translation is known."},
+      {t:"It is a late copy of Mesopotamian cuneiform that no one has studied closely.", why:"The Indus script is a separate script, and people have studied it for a century."},
+      {t:"The Indus people did not use any signs.", why:"The Indus people used many signs, mostly on seals."}]},
     {id:"e2u10-q22", lesson:"e2u10-l4", level:2, q:"An early state collects grain from farmers, uses workers to build a temple, and claims the gods support its ruler. Which features of an early state does this show?", options:[
-      {t:"Free trade between cities, regular elections and a written constitution", why:"None of these is in the description."},
-      {t:"Taxes or tribute, organized labor, and religious claims to rule", ok:true, why:"Correct. These are typical features of early states."},
-      {t:"Foraging, moving camps and small bands", why:"These describe foragers, not states."},
-      {t:"Independence from any religion", why:"The ruler claims the gods’ support."}]},
+      {t:"Free trade between cities, regular elections and a written constitution", why:"The description doesn’t mention trade, elections or a constitution."},
+      {t:"Taxes or tribute, organized labor, and religious claims to rule", ok:true, why:"Early states typically collected taxes or tribute, organized labor and used religion to support the ruler."},
+      {t:"Foraging, moving camps and small bands", why:"Foragers lived like this, but they didn’t have states."},
+      {t:"Independence from any religion", why:"This ruler claims that the gods support them, so the state isn’t independent from religion."}]},
     {id:"e2u10-q23", lesson:"e2u10-l4", level:3, q:"A video says: “Civilization started in Mesopotamia and then spread to Egypt, India, China and the Americas.” Which evidence best challenges it?", options:[
-      {t:"Uruk was the largest city of its time.", why:"This supports Mesopotamia’s importance, not the idea of separate starts."},
-      {t:"Mesopotamia traded with Egypt.", why:"Trade does not show that one created the other, and it says nothing about the Americas."},
-      {t:"The Indus script is undeciphered.", why:"This is true but does not show whether the Indus cities developed independently."},
-      {t:"Caral in Peru built monuments about 5,000 years ago with no contact with Mesopotamia.", ok:true, why:"Correct. Independent early centers in the Americas show that cities and states arose more than once."}]},
+      {t:"Uruk was the largest city of its time.", why:"The size of Uruk shows that Mesopotamia was important. It doesn’t show that cities started separately elsewhere."},
+      {t:"Mesopotamia traded with Egypt.", why:"Trade doesn’t show that one civilization created the other. It also doesn’t say anything about the Americas."},
+      {t:"The Indus script is undeciphered.", why:"This is true, but it doesn’t tell you whether the Indus cities developed on their own."},
+      {t:"Caral in Peru built monuments about 5,000 years ago with no contact with Mesopotamia.", ok:true, why:"Caral shows that cities and states developed more than once, and in the Americas they developed independently."}]},
     {id:"e2u10-q24", lesson:"e2u10-l4", level:3, q:"Lucía says: “The Inca had no writing, so they could not have run a big state.” What is the best reply?", options:[
-      {t:"She is right: states need alphabetic writing.", why:"Many states did not use an alphabet, and the Inca ran a huge state."},
-      {t:"She is right, which is why the Inca state stayed small and was run by local village chiefs without any records at all.", why:"The Inca state stretched along much of western South America."},
-      {t:"The Inca used khipu, knotted-cord records, to count people, goods and taxes across their empire.", ok:true, why:"Correct. Khipu let officials keep detailed records without a script like cuneiform."},
-      {t:"The Inca used Chinese characters brought across the Pacific.", why:"There is no evidence of this. Khipu were an Andean invention."}]},
+      {t:"She is right: states need alphabetic writing.", why:"Many states didn’t use an alphabet, and the Inca ran a huge one."},
+      {t:"She is right, which is why the Inca state stayed small and was run by local village chiefs without any records at all.", why:"The Inca state wasn’t small. It stretched along much of western South America."},
+      {t:"The Inca used khipu, knotted-cord records, to count people, goods and taxes across their empire.", ok:true, why:"With khipu, officials could keep detailed records without a script like cuneiform."},
+      {t:"The Inca used Chinese characters brought across the Pacific.", why:"There’s no evidence for this. Khipu were invented in the Andes."}]},
 
     {id:"e2u10-q25", lesson:"e2u10-l5", level:1, q:"What was a **satrapy**?", options:[
       {t:"A Roman army unit", why:"Satrapies were Persian, not Roman."},
-      {t:"A province of the Persian Empire, run by a governor", ok:true, why:"Correct. Darius I organized the empire into satrapies, each run by a satrap."},
-      {t:"A Chinese book of laws", why:"That is not a satrapy. Satrapies were Persian provinces."},
-      {t:"A yearly religious festival held in the city of Aksum", why:"Satrapies were units of Persian government."}]},
+      {t:"A province of the Persian Empire, run by a governor", ok:true, why:"Darius I organized the empire into satrapies, and a satrap ran each one."},
+      {t:"A Chinese book of laws", why:"The word has nothing to do with Chinese laws. Satrapies were part of the Persian Empire."},
+      {t:"A yearly religious festival held in the city of Aksum", why:"Satrapies were part of the Persian government, not a festival."}]},
     {id:"e2u10-q26", lesson:"e2u10-l5", level:1, q:"Which dynasty standardized China’s script, currency and measures, from 221 to 206 BCE?", options:[
-      {t:"The Han", why:"The Han kept the Qin system but came after it, from 206 BCE."},
-      {t:"The Shang", why:"The Shang came much earlier and left oracle-bone writing."},
-      {t:"The Qin", ok:true, why:"Correct. Qin Shi Huang’s government standardized these."},
-      {t:"The Maurya", why:"The Maurya ruled in South Asia, not China."}]},
+      {t:"The Han", why:"The Han came after the Qin, from 206 BCE, and kept their system."},
+      {t:"The Shang", why:"The Shang ruled much earlier, and they left us oracle-bone writing."},
+      {t:"The Qin", ok:true, why:"Qin Shi Huang’s government introduced one standard for all of these."},
+      {t:"The Maurya", why:"The Maurya ruled in South Asia, not in China."}]},
     {id:"e2u10-q27", lesson:"e2u10-l5", level:2, q:"Why did Persian kings usually allow conquered peoples to keep their own gods and many local laws?", options:[
-      {t:"Because they believed in modern human rights and wanted every people to have equal freedom", why:"That idea came much later. Tolerance was a practical policy."},
-      {t:"Because it made rule cheaper, as long as people paid tribute and obeyed", ok:true, why:"Correct. Tolerance reduced resistance; revolts were still crushed by force."},
+      {t:"Because they believed in modern human rights and wanted every people to have equal freedom", why:"The idea of human rights came much later. For the Persian kings, tolerance was a practical policy."},
+      {t:"Because it made rule cheaper, as long as people paid tribute and obeyed", ok:true, why:"People who could keep their gods and laws resisted less. If they revolted anyway, the kings still crushed them by force."},
       {t:"Because they had no army", why:"Persia had large armies and used them against revolts."},
-      {t:"Because the conquered peoples voted for it", why:"There were no such votes. It was a royal policy."}]},
+      {t:"Because the conquered peoples voted for it", why:"Nobody voted on this. The kings decided it."}]},
     {id:"e2u10-q28", lesson:"e2u10-l5", level:2, q:"Roman citizenship was extended to almost all free people in 212 CE. How did this help hold the empire together?", options:[
-      {t:"It ended slavery across the empire.", why:"It applied to free people; slavery continued."},
-      {t:"It gave legal rights and tied local elites more closely to Rome.", ok:true, why:"Correct. Shared citizenship made local leaders part of the Roman system."},
-      {t:"It replaced the army with elected officials chosen in every province of the empire.", why:"The army stayed. Citizenship was a legal status."},
-      {t:"It made Latin the only language allowed.", why:"Many languages, especially Greek, were still widely used."}]},
+      {t:"It ended slavery across the empire.", why:"The new rule only applied to free people, and slavery continued."},
+      {t:"It gave legal rights and tied local elites more closely to Rome.", ok:true, why:"When local leaders became citizens, they became part of the Roman system too."},
+      {t:"It replaced the army with elected officials chosen in every province of the empire.", why:"Citizenship was a legal status, and the army stayed."},
+      {t:"It made Latin the only language allowed.", why:"Many languages were still widely used in the empire, especially Greek."}]},
     {id:"e2u10-q29", lesson:"e2u10-l5", level:3, q:"Priya reads: “The Maurya Empire spread through Ashoka’s message of peace.” Which correction is most accurate?", options:[
       {t:"Correct: Ashoka never fought a war.", why:"Ashoka conquered Kalinga, and his own edict records the deaths."},
-      {t:"The empire was built by conquest; Ashoka turned to dhamma only after his war on Kalinga, and kept his army.", ok:true, why:"Correct. Chandragupta built the empire by war, and Ashoka’s remorse came after Kalinga."},
-      {t:"The empire was built by Persian kings.", why:"It was founded by Chandragupta Maurya in South Asia."},
-      {t:"Ashoka’s edicts are fiction, written by Buddhist monks centuries later to praise him, so they cannot be used as sources.", why:"They are real inscriptions from his reign, carved on rocks and pillars."}]},
+      {t:"The empire was built by conquest; Ashoka turned to dhamma only after his war on Kalinga, and kept his army.", ok:true, why:"Chandragupta built the empire by war. Ashoka only expressed remorse after he had conquered Kalinga."},
+      {t:"The empire was built by Persian kings.", why:"Chandragupta Maurya founded this empire in South Asia."},
+      {t:"Ashoka’s edicts are fiction, written by Buddhist monks centuries later to praise him, so they cannot be used as sources.", why:"The edicts are real inscriptions from Ashoka’s reign, carved on rocks and pillars."}]},
     {id:"e2u10-q30", lesson:"e2u10-l5", level:3, q:"Tomás compares two empires. In one, officials appointed from the center ran every county under one script and one set of measures. In the other, local rulers kept their own laws and paid tribute. Which pair matches best?", options:[
-      {t:"First: Rome; second: Qin", why:"Qin is the clearest example of central standardization, not local laws."},
-      {t:"First: Achaemenid Persia; second: Qin", why:"Persia allowed local laws; Qin did not."},
-      {t:"First: Aksum; second: Han", why:"The Han, like the Qin, ruled through central officials."},
-      {t:"First: Qin; second: Achaemenid Persia", ok:true, why:"Correct. Qin standardized and centralized; Persia allowed local customs in return for tribute."}]},
+      {t:"First: Rome; second: Qin", why:"Qin is the clearest example of central standards, so it doesn’t fit the empire with local laws."},
+      {t:"First: Achaemenid Persia; second: Qin", why:"Persia allowed local laws, and Qin didn’t."},
+      {t:"First: Aksum; second: Han", why:"The Han ruled through central officials, like the Qin before them."},
+      {t:"First: Qin; second: Achaemenid Persia", ok:true, why:"Qin standardized everything and ruled from the center. Persia let people keep local customs if they paid tribute."}]},
 
     {id:"e2u10-q31", lesson:"e2u10-l6", level:1, q:"What does **syncretism** mean?", options:[
-      {t:"Forcing people to change their religion", why:"That is forced conversion. Syncretism is the blending of traditions."},
-      {t:"The blending of religious traditions as they meet", ok:true, why:"Correct. Buddhism in China, for example, borrowed some Daoist words and ideas."},
-      {t:"A religion with no founder", why:"Some religions have no single founder, but that is not syncretism."},
-      {t:"A period when many great thinkers lived at the same time", why:"That describes the Axial Age idea."}]},
+      {t:"Forcing people to change their religion", why:"Making people change their religion is forced conversion. In syncretism, traditions blend."},
+      {t:"The blending of religious traditions as they meet", ok:true, why:"In China, for example, Buddhism borrowed some Daoist words and ideas."},
+      {t:"A religion with no founder", why:"Some religions have no single founder, but syncretism means something else. It’s about how traditions mix."},
+      {t:"A period when many great thinkers lived at the same time", why:"The idea of the Axial Age is about many great thinkers living at the same time."}]},
     {id:"e2u10-q32", lesson:"e2u10-l6", level:1, q:"Which ruler adopted Christianity in the 300s CE in northeast Africa?", options:[
-      {t:"Ashoka", why:"Ashoka was a Mauryan emperor in South Asia who supported Buddhism."},
-      {t:"Wuzong", why:"Wuzong was a Tang emperor who persecuted Buddhism in 845."},
+      {t:"Ashoka", why:"Ashoka was a Mauryan emperor in South Asia, and he supported Buddhism."},
+      {t:"Wuzong", why:"Wuzong was a Tang emperor in China, and he persecuted Buddhism in 845."},
       {t:"Diocletian", why:"Diocletian persecuted Christians from 303 CE."},
-      {t:"Ezana of Aksum", ok:true, why:"Correct. King Ezana made Aksum one of the earliest Christian kingdoms."}]},
+      {t:"Ezana of Aksum", ok:true, why:"King Ezana made Aksum one of the earliest Christian kingdoms."}]},
     {id:"e2u10-q33", lesson:"e2u10-l6", level:2, q:"Islam became the main religion in parts of West Africa and Southeast Asia that Arab armies never conquered. How did it mainly spread there?", options:[
-      {t:"Through merchants, scholars and local rulers who converted", ok:true, why:"Correct. Trade networks carried Islam; rulers and traders often converted first."},
-      {t:"Through conquest by Arab armies that crossed the desert and the ocean", why:"The question says these regions were not conquered by Arab armies."},
+      {t:"Through merchants, scholars and local rulers who converted", ok:true, why:"Islam came to these regions along the trade networks. Rulers and traders were often the first to convert."},
+      {t:"Through conquest by Arab armies that crossed the desert and the ocean", why:"The question says that Arab armies never conquered these regions."},
       {t:"Through Roman missionaries", why:"Roman missionaries spread Christianity, not Islam."},
-      {t:"Through the Axial Age", why:"The Axial Age is a label for 800–200 BCE, long before Islam began."}]},
+      {t:"Through the Axial Age", why:"“Axial Age” is a label for 800–200 BCE, long before Islam began."}]},
     {id:"e2u10-q34", lesson:"e2u10-l6", level:2, q:"Why do careful writers say “according to tradition” for the dates of some founders?", options:[
-      {t:"Because traditions are always wrong", why:"Traditions can be right. The phrase marks the source of a date."},
-      {t:"Because the founders never existed", why:"The phrase does not deny a founder’s existence; it marks uncertain dates."},
-      {t:"Because the earliest records were often written long after their lives, so dates are uncertain", ok:true, why:"Correct. Believers’ traditional dates and historians’ estimates can differ."},
-      {t:"Because religion is not a proper subject for historians, so they avoid giving exact dates on purpose", why:"Historians study religion; they describe it rather than judge it."}]},
+      {t:"Because traditions are always wrong", why:"Traditions can be right. The phrase just tells you where a date comes from."},
+      {t:"Because the founders never existed", why:"The phrase doesn’t say that a founder never lived. It tells you that the dates are uncertain."},
+      {t:"Because the earliest records were often written long after their lives, so dates are uncertain", ok:true, why:"Believers may have traditional dates that differ from historians’ estimates."},
+      {t:"Because religion is not a proper subject for historians, so they avoid giving exact dates on purpose", why:"Historians do study religion. They describe it and try not to judge it."}]},
     {id:"e2u10-q35", lesson:"e2u10-l6", level:3, q:"Fatima reads a sentence: “Buddhism was destroyed in China in 845.” What would make it more accurate?", options:[
-      {t:"Nothing: Buddhism disappeared from China in 845.", why:"Buddhism survived in China and remains important there."},
+      {t:"Nothing: Buddhism disappeared from China in 845.", why:"Buddhism survived in China, and it’s still important there."},
       {t:"Replace it with “Buddhism was never attacked in China, and every emperor gave Buddhist monks the same help and money.”", why:"The persecution of 845 is documented."},
-      {t:"Say that in 845 the Tang emperor Wuzong had thousands of monasteries closed, but Buddhism survived.", ok:true, why:"Correct. It names the ruler responsible and does not overstate the result."},
-      {t:"Say that Chinese people as a whole rejected Buddhism.", why:"This blames a whole people for an emperor’s policy."}]},
+      {t:"Say that in 845 the Tang emperor Wuzong had thousands of monasteries closed, but Buddhism survived.", ok:true, why:"This version names the ruler who was responsible, and it doesn’t exaggerate the result."},
+      {t:"Say that Chinese people as a whole rejected Buddhism.", why:"The emperor made this policy, so it’s wrong to blame a whole people."}]},
     {id:"e2u10-q36", lesson:"e2u10-l6", level:3, q:"A friend says the Axial Age proves that only Eurasia produced deep ideas about ethics. What is the best response?", options:[
-      {t:"Agree: Jaspers showed this in 1949.", why:"Jaspers made a proposal; critics say it leaves much of the world out."},
-      {t:"Disagree: Jaspers placed the Axial Age in the Americas and in Africa, not in Eurasia, so the friend has it backward.", why:"The label as Jaspers used it covers parts of Eurasia only."},
-      {t:"The label is debated. Critics say it leaves out the thinkers and traditions of Africa, the Americas and Oceania.", ok:true, why:"Correct. The label describes a selection, not proof about the rest of the world."},
-      {t:"Ethics did not exist before 800 BCE anywhere.", why:"People everywhere had ethical traditions long before. The label is about a particular kind of change."}]},
+      {t:"Agree: Jaspers showed this in 1949.", why:"Jaspers only proposed this idea. Critics say that it leaves out much of the world."},
+      {t:"Disagree: Jaspers placed the Axial Age in the Americas and in Africa, not in Eurasia, so the friend has it backward.", why:"Jaspers used the label only for parts of Eurasia."},
+      {t:"The label is debated. Critics say it leaves out the thinkers and traditions of Africa, the Americas and Oceania.", ok:true, why:"Jaspers selected certain thinkers and places. That doesn’t prove anything about the rest of the world."},
+      {t:"Ethics did not exist before 800 BCE anywhere.", why:"People everywhere had ethical traditions long before that. The label is about one particular kind of change."}]},
 
     {id:"e2u10-q37", lesson:"e2u10-l7", level:1, q:"What was the main exchange in trans-Saharan trade?", options:[
-      {t:"Silk for horses", why:"That was typical of the Silk Roads."},
-      {t:"Indian spices for Chinese porcelain and silk", why:"That was typical of the Indian Ocean."},
-      {t:"West African gold for desert salt", ok:true, why:"Correct. Gold from the south met salt from desert mines such as Taghaza."},
-      {t:"Oil for machines", why:"These were not traded in this period."}]},
+      {t:"Silk for horses", why:"Traders exchanged silk for horses on the Silk Roads."},
+      {t:"Indian spices for Chinese porcelain and silk", why:"These goods were typical of trade on the Indian Ocean."},
+      {t:"West African gold for desert salt", ok:true, why:"Gold came from the south, and salt came from desert mines such as Taghaza."},
+      {t:"Oil for machines", why:"Nobody traded oil and machines in this period."}]},
     {id:"e2u10-q38", lesson:"e2u10-l7", level:1, q:"What is **relay trade**?", options:[
-      {t:"Goods passing from trader to trader along a route, each adding a profit", ok:true, why:"Correct. Few merchants traveled the whole distance."},
-      {t:"A race between two merchants", why:"Relay trade is not a race; it is a chain of exchanges."},
-      {t:"Trade only by sea", why:"Relay trade happened on land and sea."},
-      {t:"Trade in which goods are swapped at the same price at every stop, so no one makes a profit", why:"Each trader adds a profit, which raises prices."}]},
+      {t:"Goods passing from trader to trader along a route, each adding a profit", ok:true, why:"Few merchants traveled the whole distance. Most of them sold their goods to the next trader along the route."},
+      {t:"A race between two merchants", why:"The word “relay” may make you think of a race, but here it means a chain of exchanges."},
+      {t:"Trade only by sea", why:"Relay trade happened both on land and at sea."},
+      {t:"Trade in which goods are swapped at the same price at every stop, so no one makes a profit", why:"Each trader adds a profit, so the price goes up at every stop."}]},
     {id:"e2u10-q39", lesson:"e2u10-l7", level:2, q:"The Swahili city-states’ language has many Arabic words. What does this suggest?", options:[
-      {t:"The Swahili coast was ruled straight from Arabia for its whole history, so everyone there was made to speak Arabic.", why:"The cities mostly ruled themselves. Borrowed words show that people met and traded, not that one ruled the other."},
-      {t:"Kiswahili is an Arabic dialect.", why:"Kiswahili is a Bantu language with borrowed words."},
-      {t:"Long contact and trade between East Africa and Arabic-speaking merchants", ok:true, why:"Correct. Trade, intermarriage and Islam brought many Arabic words."},
-      {t:"East Africans had no language before Arab traders came.", why:"Bantu languages were spoken there long before."}]},
+      {t:"The Swahili coast was ruled straight from Arabia for its whole history, so everyone there was made to speak Arabic.", why:"The cities mostly ruled themselves. Borrowed words show that people met and traded, but not that one group ruled the other."},
+      {t:"Kiswahili is an Arabic dialect.", why:"Kiswahili is a Bantu language that has borrowed words from Arabic."},
+      {t:"Long contact and trade between East Africa and Arabic-speaking merchants", ok:true, why:"Many Arabic words came into the language through trade, intermarriage and Islam."},
+      {t:"East Africans had no language before Arab traders came.", why:"People there spoke Bantu languages long before Arab traders came."}]},
     {id:"e2u10-q40", lesson:"e2u10-l7", level:2, q:"Why did Sahel states such as Ghana, Mali and Songhai grow rich?", options:[
-      {t:"They controlled and taxed trans-Saharan trade in gold and salt.", ok:true, why:"Correct. Controlling trade routes and gold fields brought wealth and power."},
-      {t:"They got gold and silver each year from the lands Europeans ruled in the Americas.", why:"European colonies in the region came much later."},
-      {t:"They mined salt in their own forests.", why:"Most salt came from desert mines to the north."},
-      {t:"They were isolated from other regions.", why:"Their wealth came from connections, not isolation."}]},
+      {t:"They controlled and taxed trans-Saharan trade in gold and salt.", ok:true, why:"Whoever controlled the trade routes and gold fields could tax the trade, and that brought wealth and power."},
+      {t:"They got gold and silver each year from the lands Europeans ruled in the Americas.", why:"Europeans only had colonies in the Americas much later."},
+      {t:"They mined salt in their own forests.", why:"Most of the salt came from desert mines to the north."},
+      {t:"They were isolated from other regions.", why:"These states weren’t isolated. They grew rich because they were connected to other regions."}]},
     {id:"e2u10-q41", lesson:"e2u10-l7", level:3, q:"A website says: “Before 1500, Africa had no part in world trade.” Which evidence from the lesson best refutes it?", options:[
-      {t:"The Sahara is the largest hot desert.", why:"A fact about geography, not about trade."},
-      {t:"Zhang Qian traveled to Central Asia.", why:"This is about China and Central Asia, not Africa."},
-      {t:"The Silk Road was named in 1877.", why:"This is about a name, not about Africa’s role."},
-      {t:"West African gold crossed the Sahara and Chinese porcelain reached Kilwa.", ok:true, why:"Correct. Africa was central to both trans-Saharan and Indian Ocean trade."}]},
+      {t:"The Sahara is the largest hot desert.", why:"This fact is about geography and doesn’t tell you anything about trade."},
+      {t:"Zhang Qian traveled to Central Asia.", why:"Zhang Qian’s journey is about China and Central Asia, not Africa."},
+      {t:"The Silk Road was named in 1877.", why:"This is about a name, and it doesn’t show what role Africa played."},
+      {t:"West African gold crossed the Sahara and Chinese porcelain reached Kilwa.", ok:true, why:"Africa was central to both trans-Saharan trade and Indian Ocean trade."}]},
     {id:"e2u10-q42", lesson:"e2u10-l7", level:3, q:"Kenji writes: “Slavery on these trade routes just happened.” How should he revise it?", options:[
-      {t:"Keep it: the record names no one.", why:"The record often names raiding states, traders and markets."},
-      {t:"Name who captured and sold people, such as raiding states and traders, and where the record shows it.", ok:true, why:"Correct. History names the actors where the evidence allows, and gives estimates as ranges."},
-      {t:"Say that the enslaved people chose to travel.", why:"Enslaved people were captured and sold; they did not choose."},
-      {t:"Remove the topic. The numbers are not certain, and historians should only write about events when they have exact figures.", why:"Uncertain numbers are given as ranges; the topic is not left out."}]},
+      {t:"Keep it: the record names no one.", why:"The record often does name raiding states, traders and markets."},
+      {t:"Name who captured and sold people, such as raiding states and traders, and where the record shows it.", ok:true, why:"Historians name the people who acted where the evidence allows it, and they give estimates as ranges."},
+      {t:"Say that the enslaved people chose to travel.", why:"Enslaved people had no choice. They were captured and sold."},
+      {t:"Remove the topic. The numbers are not certain, and historians should only write about events when they have exact figures.", why:"If the numbers are uncertain, historians give a range. They don’t leave the topic out."}]},
 
     {id:"e2u10-q43", lesson:"e2u10-l8", level:1, q:"What was a **kurultai**?", options:[
-      {t:"A Mongol relay station", why:"That was a yam station."},
-      {t:"A great assembly of steppe leaders", ok:true, why:"Correct. A kurultai proclaimed Temüjin Chinggis Khan in 1206."},
-      {t:"A type of bow", why:"Mongol bows were powerful, but a kurultai was an assembly."},
-      {t:"A Mongol tax paid by merchants on the Silk Roads", why:"A kurultai was a political meeting."}]},
+      {t:"A Mongol relay station", why:"A Mongol relay station was called a yam station."},
+      {t:"A great assembly of steppe leaders", ok:true, why:"A kurultai proclaimed Temüjin Chinggis Khan in 1206."},
+      {t:"A type of bow", why:"Mongol bows were powerful, but “kurultai” isn’t the word for one."},
+      {t:"A Mongol tax paid by merchants on the Silk Roads", why:"A kurultai was a political meeting, not a tax."}]},
     {id:"e2u10-q44", lesson:"e2u10-l8", level:1, q:"Which khanate ruled China from 1271 to 1368?", options:[
       {t:"The Golden Horde", why:"The Golden Horde ruled the western steppe and took tribute from Russian principalities."},
       {t:"The Ilkhanate", why:"The Ilkhanate ruled Persia and Iraq."},
       {t:"The Chagatai Khanate", why:"The Chagatai Khanate ruled Central Asia."},
-      {t:"The Yuan dynasty", ok:true, why:"Correct. Kublai declared it in 1271; the Ming drove it from China in 1368."}]},
+      {t:"The Yuan dynasty", ok:true, why:"Kublai declared the dynasty in 1271, and the Ming drove it out of China in 1368."}]},
     {id:"e2u10-q45", lesson:"e2u10-l8", level:2, q:"Why did the Mongols rely on Persian, Chinese and Uyghur officials?", options:[
-      {t:"They needed experts in local languages, taxes and records to govern many peoples.", ok:true, why:"Correct. Local experts made rule over huge, varied lands possible."},
-      {t:"The Mongols had no leaders of their own.", why:"The khans and commanders were Mongol. Officials handled administration."},
-      {t:"Those officials had conquered the Mongols.", why:"The Mongols were the conquerors."},
-      {t:"It was required by a treaty signed with the Ming dynasty after the Mongols lost a war.", why:"No such treaty existed."}]},
+      {t:"They needed experts in local languages, taxes and records to govern many peoples.", ok:true, why:"The Mongols ruled huge lands with many peoples, and local experts made that possible."},
+      {t:"The Mongols had no leaders of their own.", why:"The khans and commanders were Mongol. The officials took care of the administration."},
+      {t:"Those officials had conquered the Mongols.", why:"The Mongols were the conquerors here."},
+      {t:"It was required by a treaty signed with the Ming dynasty after the Mongols lost a war.", why:"There was never a treaty like this."}]},
     {id:"e2u10-q46", lesson:"e2u10-l8", level:2, q:"What started Chinggis Khan’s war against Khwarazm, according to the lesson?", options:[
-      {t:"A dispute over religion", why:"The yassa favored no religion; the war began over the killing of merchants and an envoy."},
-      {t:"A Khwarazmian invasion of Mongolia that burned Chinggis Khan’s home pastures", why:"Khwarazm did not invade Mongolia."},
-      {t:"The killing of a Mongol trade caravan and of one of Chinggis’s envoys", ok:true, why:"Correct. Chinggis then led a war of revenge from 1219."},
-      {t:"A famine on the steppe", why:"The sources give the killings as the cause."}]},
+      {t:"A dispute over religion", why:"The yassa didn’t favor any religion. The war began because merchants and an envoy were killed."},
+      {t:"A Khwarazmian invasion of Mongolia that burned Chinggis Khan’s home pastures", why:"Khwarazm didn’t invade Mongolia."},
+      {t:"The killing of a Mongol trade caravan and of one of Chinggis’s envoys", ok:true, why:"After these killings, Chinggis led a war of revenge from 1219."},
+      {t:"A famine on the steppe", why:"The sources say that the killings were the cause."}]},
     {id:"e2u10-q47", lesson:"e2u10-l8", level:3, q:"A chronicle written in the 1200s says that over a million people were killed in one city. How should a historian use this figure?", options:[
-      {t:"Accept it, because it was written close to the time.", why:"Being close in time does not make a number accurate. Chroniclers often exaggerated."},
-      {t:"Reject the chronicle entirely.", why:"The chronicle still shows that a massacre happened and how it was remembered."},
-      {t:"Use it to show that a massacre took place. But treat the number as probably too high, and compare other evidence.", ok:true, why:"Correct. Historians accept that massacres happened and debate the totals."},
-      {t:"Replace it with a smaller number without explanation.", why:"Historians explain their estimates and sources."}]},
+      {t:"Accept it, because it was written close to the time.", why:"A source can be close in time and still give a wrong number. Chroniclers often exaggerated."},
+      {t:"Reject the chronicle entirely.", why:"The chronicle still shows that a massacre happened and how people remembered it."},
+      {t:"Use it to show that a massacre took place. But treat the number as probably too high, and compare other evidence.", ok:true, why:"Historians accept that massacres happened, but they debate the totals."},
+      {t:"Replace it with a smaller number without explanation.", why:"When historians use a different number, they explain their estimate and their sources."}]},
     {id:"e2u10-q48", lesson:"e2u10-l8", level:3, q:"Ana writes: “The Mongols killed millions, but the trade they created made up for it.” What is the main problem?", options:[
-      {t:"It treats gains as cancelling deaths, a balance-sheet that the lesson rejects.", ok:true, why:"Correct. A careful account describes both, and names who did what, without one excusing the other."},
+      {t:"It treats gains as cancelling deaths, a balance-sheet that the lesson rejects.", ok:true, why:"Trade can’t cancel out deaths. A careful account describes both and names who did what, and it doesn’t use one to excuse the other."},
       {t:"The Mongols created no trade at all, because they destroyed every road and market they conquered.", why:"The Pax Mongolica did help trade and travel."},
-      {t:"The Mongols killed no one.", why:"Massacres are well documented; only the totals are debated."},
-      {t:"Trade is not a subject for historians.", why:"Trade is a central subject in history."}]},
+      {t:"The Mongols killed no one.", why:"The massacres are well documented. Only the totals are debated."},
+      {t:"Trade is not a subject for historians.", why:"Historians study trade a lot, and it’s a central subject."}]},
 
     {id:"e2u10-q49", lesson:"e2u10-l9", level:1, q:"What was the **translation movement**?", options:[
       {t:"The moving of the Abbasid capital, with all its offices and books, to a new city on the Tigris River", why:"Baghdad was founded in 762, but the translation movement was about texts."},
-      {t:"Translating Greek, Persian and Indian works into Arabic, mainly from the late 700s to the late 900s", ok:true, why:"Correct. Scholars of several faiths, paid by many patrons, did this work."},
-      {t:"Translating the Qur’an into Latin", why:"The movement translated other works into Arabic."},
-      {t:"A modern program to translate textbooks", why:"It happened over a thousand years ago."}]},
+      {t:"Translating Greek, Persian and Indian works into Arabic, mainly from the late 700s to the late 900s", ok:true, why:"Scholars of several faiths did this work, and many patrons paid them."},
+      {t:"Translating the Qur’an into Latin", why:"In this movement, people translated other works into Arabic."},
+      {t:"A modern program to translate textbooks", why:"The translation movement happened over a thousand years ago."}]},
     {id:"e2u10-q50", lesson:"e2u10-l9", level:1, q:"Where did the digits 0–9 and place value first develop?", options:[
-      {t:"In Rome", why:"Romans used letters as numerals, without zero."},
-      {t:"In Baghdad", why:"Baghdad scholars learned and spread the system, but it came from India."},
-      {t:"In India", ok:true, why:"Correct. Brahmagupta wrote rules for zero in 628 CE."},
-      {t:"In Italy", why:"Fibonacci explained the system in Italy in 1202, long after it developed."}]},
+      {t:"In Rome", why:"The Romans used letters as numerals, and they had no zero."},
+      {t:"In Baghdad", why:"Scholars in Baghdad learned the system and spread it, but it came from India."},
+      {t:"In India", ok:true, why:"Brahmagupta, for example, wrote rules for zero in India in 628 CE."},
+      {t:"In Italy", why:"Fibonacci explained the system in Italy in 1202, long after it had developed."}]},
     {id:"e2u10-q51", lesson:"e2u10-l9", level:2, q:"Why did paper matter for scholarship in Baghdad?", options:[
-      {t:"It was cheaper than parchment or papyrus, so books could be copied in large numbers.", ok:true, why:"Correct. Cheap paper supported a large market of books and copyists."},
-      {t:"It allowed printing with movable metal type, so every book in Baghdad was printed, not copied by hand.", why:"Printing was used in China, but Baghdad’s books were mainly copied by hand."},
+      {t:"It was cheaper than parchment or papyrus, so books could be copied in large numbers.", ok:true, why:"Because paper was cheap, there was a large market for books and for the people who copied them."},
+      {t:"It allowed printing with movable metal type, so every book in Baghdad was printed, not copied by hand.", why:"People in China used printing, but books in Baghdad were mainly copied by hand."},
       {t:"It was invented in Baghdad.", why:"Paper-making came from China."},
-      {t:"It replaced the need for translators.", why:"Paper made copying cheaper; translators were still needed."}]},
+      {t:"It replaced the need for translators.", why:"Paper made it cheaper to copy books, but people still needed translators."}]},
     {id:"e2u10-q52", lesson:"e2u10-l9", level:2, q:"In 1258 Hülegü’s army destroyed much of Baghdad. In 1259 Hülegü supported a new observatory at Maragha. What does this pair of facts show?", options:[
       {t:"That the destruction of Baghdad did not really happen", why:"Both events are documented."},
-      {t:"That the same ruler could cause great destruction and also pay for new science", ok:true, why:"Correct. History often holds both kinds of action by one actor."},
-      {t:"That all science ended in the Islamic world in 1258, and the observatory was only for show and astrology", why:"Maragha shows scholarship continuing."},
-      {t:"That Hülegü was a scientist himself", why:"He was a patron; al-Tusi led the observatory."}]},
+      {t:"That the same ruler could cause great destruction and also pay for new science", ok:true, why:"One person can do both kinds of things, and you’ll often find this in history."},
+      {t:"That all science ended in the Islamic world in 1258, and the observatory was only for show and astrology", why:"The observatory at Maragha shows that scholars went on working."},
+      {t:"That Hülegü was a scientist himself", why:"Hülegü was a patron, so he supported the work. Al-Tusi led the observatory."}]},
     {id:"e2u10-q53", lesson:"e2u10-l9", level:3, q:"Dmitri reads: “Europe got algebra from the Arabs.” What would make the sentence more accurate?", options:[
-      {t:"Say that Europe invented algebra itself.", why:"The word and key early texts came from al-Khwarizmi’s work in Baghdad."},
-      {t:"Say that Greeks invented all of algebra.", why:"Al-Khwarizmi’s systematic method was new, though it built on older traditions."},
-      {t:"Say that al-Khwarizmi’s work in Baghdad, building on Greek, Indian and earlier sources, reached Europe through Latin translations.", ok:true, why:"Correct. It names the scholar, his sources and the route."},
-      {t:"Say that algebra came from China only.", why:"Chinese mathematics was strong, but this word and book came from Baghdad."}]},
+      {t:"Say that Europe invented algebra itself.", why:"The word and the key early texts came from al-Khwarizmi’s work in Baghdad."},
+      {t:"Say that Greeks invented all of algebra.", why:"Al-Khwarizmi built on older traditions, but his systematic method was new."},
+      {t:"Say that al-Khwarizmi’s work in Baghdad, building on Greek, Indian and earlier sources, reached Europe through Latin translations.", ok:true, why:"This version names the scholar and his sources, and it shows how his work reached Europe."},
+      {t:"Say that algebra came from China only.", why:"Chinese mathematics was strong, but this word and this book came from Baghdad."}]},
     {id:"e2u10-q54", lesson:"e2u10-l9", level:3, q:"A website says Fatima al-Fihri founded “the world’s first university” in 859. How should a careful reader treat this?", options:[
-      {t:"Accept it fully; the date proves it.", why:"The claim depends on how “university” is defined, and the founding story comes from tradition."},
-      {t:"Reject the whole story as invented.", why:"Al-Qarawiyyin is a real and ancient center of learning; only the label is debated."},
-      {t:"Say it was founded in Europe instead. The first universities were in Italy and France, so the story about Fez must be made up.", why:"Al-Qarawiyyin is in Fez, Morocco."},
-      {t:"Say that, by tradition, she founded a mosque that grew into a place of learning. Add that the “oldest university” label is debated.", ok:true, why:"Correct. This keeps the well-supported part and flags the debated label."}]},
+      {t:"Accept it fully; the date proves it.", why:"A date doesn’t prove the claim. It depends on how you define “university”, and the founding story comes from tradition."},
+      {t:"Reject the whole story as invented.", why:"Al-Qarawiyyin is a real and very old center of learning. Only the label is debated."},
+      {t:"Say it was founded in Europe instead. The first universities were in Italy and France, so the story about Fez must be made up.", why:"Al-Qarawiyyin is in Fez, Morocco, not in Europe."},
+      {t:"Say that, by tradition, she founded a mosque that grew into a place of learning. Add that the “oldest university” label is debated.", ok:true, why:"This version keeps the part that’s well supported and tells readers that the label is debated."}]},
 
     {id:"e2u10-q55", lesson:"e2u10-l10", level:1, q:"What is a **pandemic**?", options:[
-      {t:"An outbreak of disease in one village", why:"That is a local outbreak."},
-      {t:"A disease that only affects animals", why:"Pandemics affect people across many regions."},
-      {t:"An epidemic that spreads across many countries or continents", ok:true, why:"Correct. The Black Death and COVID-19 are examples."},
-      {t:"A law that closes ports", why:"That is a response, such as quarantine, not the disease."}]},
+      {t:"An outbreak of disease in one village", why:"An outbreak in one village is only local."},
+      {t:"A disease that only affects animals", why:"A pandemic affects people, and it does so in many regions."},
+      {t:"An epidemic that spreads across many countries or continents", ok:true, why:"The Black Death and COVID-19 are two examples."},
+      {t:"A law that closes ports", why:"Closing ports is a way to respond to a disease, like quarantine."}]},
     {id:"e2u10-q56", lesson:"e2u10-l10", level:1, q:"What causes plague?", options:[
-      {t:"Bad air from swamps", why:"This “miasma” idea was common at the time but wrong."},
-      {t:"The bacterium *Yersinia pestis*, usually carried by rodent fleas", ok:true, why:"Correct. Alexandre Yersin identified it in 1894."},
-      {t:"A virus carried by mosquitoes", why:"Plague is a bacterial disease spread mainly by fleas."},
-      {t:"Eating too much grain", why:"Diet does not cause plague."}]},
+      {t:"Bad air from swamps", why:"Many people believed in this “miasma” at the time, but they were wrong."},
+      {t:"The bacterium *Yersinia pestis*, usually carried by rodent fleas", ok:true, why:"Alexandre Yersin identified this bacterium in 1894."},
+      {t:"A virus carried by mosquitoes", why:"Plague is caused by bacteria and spread mainly by fleas."},
+      {t:"Eating too much grain", why:"You can’t get plague from your diet."}]},
     {id:"e2u10-q57", lesson:"e2u10-l10", level:2, q:"How did the Black Death travel from Central Asia to the Mediterranean?", options:[
-      {t:"Along trade and military routes, then by ship across the Black Sea and Mediterranean", ok:true, why:"Correct. Caravans, armies and ships carried infected rodents, fleas and people."},
-      {t:"Only by wind blowing west", why:"The disease moved with people, animals and goods."},
-      {t:"By European sailors coming home from the Americas, whose ships brought the disease to Italian ports", why:"Contact with the Americas came 150 years later."},
-      {t:"It started separately in every city at once.", why:"The dates show it moving from place to place."}]},
+      {t:"Along trade and military routes, then by ship across the Black Sea and Mediterranean", ok:true, why:"Caravans, armies and ships carried infected rodents, fleas and people from place to place."},
+      {t:"Only by wind blowing west", why:"Wind didn’t carry the disease. It moved with people, animals and goods."},
+      {t:"By European sailors coming home from the Americas, whose ships brought the disease to Italian ports", why:"Europeans only had contact with the Americas 150 years later."},
+      {t:"It started separately in every city at once.", why:"The dates show that the plague moved from one place to the next."}]},
     {id:"e2u10-q58", lesson:"e2u10-l10", level:2, q:"Why did the port of Ragusa make travelers wait 30 days in 1377?", options:[
-      {t:"To collect higher taxes", why:"The aim was to keep plague out of the city."},
-      {t:"To keep people from plague areas apart until it was clear they were not sick", ok:true, why:"Correct. This was an early form of quarantine."},
-      {t:"Because ships could not sail safely in winter storms, so travelers had to wait in port anyway", why:"The waiting rule was about disease, not weather."},
-      {t:"Because doctors understood germs", why:"Germs were not understood until the 1800s; the rule came from experience."}]},
+      {t:"To collect higher taxes", why:"Ragusa didn’t do this for the money. The city wanted to keep the plague out."},
+      {t:"To keep people from plague areas apart until it was clear they were not sick", ok:true, why:"This was an early form of quarantine."},
+      {t:"Because ships could not sail safely in winter storms, so travelers had to wait in port anyway", why:"The rule was about disease and had nothing to do with the weather."},
+      {t:"Because doctors understood germs", why:"Doctors only understood germs in the 1800s. Ragusa’s rule came from experience."}]},
     {id:"e2u10-q59", lesson:"e2u10-l10", level:3, q:"A video says: “The Black Death killed exactly 50 percent of everyone in the world.” What is wrong with it?", options:[
-      {t:"Nothing; that is the agreed figure.", why:"There is no agreed world figure."},
-      {t:"It should say 5 percent.", why:"Estimates for affected regions are far higher than 5 percent."},
-      {t:"It gives false precision and a world total, when historians give regional ranges such as 30–65 percent for Europe.", ok:true, why:"Correct. Estimates are ranges, and many regions have no reliable figures."},
-      {t:"It should say the plague killed no one outside Europe, because Asia and Africa have no records from the 1300s at all.", why:"The Middle East and North Africa lost about a third of their people too."}]},
+      {t:"Nothing; that is the agreed figure.", why:"Historians don’t agree on any figure for the whole world."},
+      {t:"It should say 5 percent.", why:"Estimates for the affected regions are far higher than 5 percent."},
+      {t:"It gives false precision and a world total, when historians give regional ranges such as 30–65 percent for Europe.", ok:true, why:"Historians can only give ranges, and many regions have no reliable figures at all."},
+      {t:"It should say the plague killed no one outside Europe, because Asia and Africa have no records from the 1300s at all.", why:"The Middle East and North Africa also lost about a third of their people."}]},
     {id:"e2u10-q60", lesson:"e2u10-l10", level:3, q:"Mei is writing about Strasbourg in 1349. Which sentence follows the lesson’s rule on responsibility?", options:[
-      {t:"“Many Jews in Strasbourg, like many Christians, died during the plague years of 1348 and 1349, and the city suffered greatly.”", why:"This hides that they were murdered and by whom."},
-      {t:"“The plague caused violence against Jews.”", why:"A disease cannot choose to kill. People did."},
-      {t:"“Christians have always attacked Jews.”", why:"This blames a whole people across time."},
-      {t:"“After a new council took power, Strasbourg’s leaders and townspeople killed much of the Jewish community.”", ok:true, why:"Correct. It names who acted, where and when."}]},
+      {t:"“Many Jews in Strasbourg, like many Christians, died during the plague years of 1348 and 1349, and the city suffered greatly.”", why:"The Jews of Strasbourg were murdered. This sentence hides that, and it doesn’t say who did it."},
+      {t:"“The plague caused violence against Jews.”", why:"A disease can’t choose to kill a group of people. In Strasbourg, people did this."},
+      {t:"“Christians have always attacked Jews.”", why:"This sentence blames a whole people across all times."},
+      {t:"“After a new council took power, Strasbourg’s leaders and townspeople killed much of the Jewish community.”", ok:true, why:"This sentence says who acted, where and when."}]},
 
     {id:"e2u10-q61", lesson:"e2u10-l11", level:1, q:"What is an **oral tradition**?", options:[
-      {t:"A history passed down by speaking and performance", ok:true, why:"Correct. Griots’ recitations of the Sundiata epic are an example."},
-      {t:"A religious rule about food", why:"That is not what the term means."},
-      {t:"A written chronicle kept by kings and their scribes", why:"Written chronicles are written sources, not oral ones."},
-      {t:"A modern recording of a song", why:"A recording can keep an oral tradition safe. But the tradition is the history people speak and pass on."}]},
+      {t:"A history passed down by speaking and performance", ok:true, why:"Griots keep the Sundiata epic alive this way, for example."},
+      {t:"A religious rule about food", why:"“Oral” has to do with the mouth, but this term isn’t about food."},
+      {t:"A written chronicle kept by kings and their scribes", why:"If kings and scribes write a chronicle, it’s a written source."},
+      {t:"A modern recording of a song", why:"A recording can keep an oral tradition safe. But the tradition itself is the history that people speak and pass on."}]},
     {id:"e2u10-q62", lesson:"e2u10-l11", level:1, q:"What did the Inca call their state?", options:[
       {t:"Tenochtitlan", why:"Tenochtitlan was the Mexica capital in central Mexico."},
       {t:"Cahokia", why:"Cahokia was a town in North America."},
-      {t:"Tawantinsuyu", ok:true, why:"Correct. It means “the four parts together”."},
+      {t:"Tawantinsuyu", ok:true, why:"The name means “the four parts together”."},
       {t:"Teotihuacan", why:"Teotihuacan was an earlier city in central Mexico."}]},
     {id:"e2u10-q63", lesson:"e2u10-l11", level:2, q:"How did the Inca state collect most of its taxes?", options:[
-      {t:"In gold coins", why:"The Inca did not use coins."},
-      {t:"As labor owed in turns, called mit’a", ok:true, why:"Correct. Households worked on farms, roads, armies and buildings."},
-      {t:"As a share of all the trade with Europe and Asia, collected in silver", why:"There was no trade with Europe before the 1530s."},
-      {t:"In shells", why:"Shell currency was used in Kongo, not by the Inca."}]},
+      {t:"In gold coins", why:"The Inca didn’t use coins."},
+      {t:"As labor owed in turns, called mit’a", ok:true, why:"Households took turns working on farms, roads and buildings and in the army."},
+      {t:"As a share of all the trade with Europe and Asia, collected in silver", why:"The Inca had no trade with Europe before the 1530s."},
+      {t:"In shells", why:"People in Kongo used shells as money, but the Inca didn’t."}]},
     {id:"e2u10-q64", lesson:"e2u10-l11", level:2, q:"Why are Ibn Battuta’s writings about Mali useful but needing care?", options:[
-      {t:"They were written by Mali’s kings and court historians, so they show only the official view.", why:"He was a visitor from Morocco."},
-      {t:"They are oral traditions.", why:"They are written accounts."},
-      {t:"They are a visitor’s account, with his own views and aims.", ok:true, why:"Correct. Outside accounts add detail but reflect the writer’s viewpoint."},
-      {t:"They were written after 1700.", why:"He visited in the 1350s."}]},
+      {t:"They were written by Mali’s kings and court historians, so they show only the official view.", why:"Ibn Battuta didn’t belong to Mali’s court. He was a visitor from Morocco."},
+      {t:"They are oral traditions.", why:"Ibn Battuta’s accounts are written texts."},
+      {t:"They are a visitor’s account, with his own views and aims.", ok:true, why:"An outsider’s account can add useful details, but it also reflects the writer’s own point of view."},
+      {t:"They were written after 1700.", why:"Ibn Battuta visited Mali in the 1350s."}]},
     {id:"e2u10-q65", lesson:"e2u10-l11", level:3, q:"A tour guide says: “Africans could not have built Great Zimbabwe.” What is the best response?", options:[
-      {t:"Agree, because it is too large.", why:"Size is not evidence of foreign builders. The evidence shows local builders."},
-      {t:"Say that the question cannot be answered, because no written records survive and the stones have never been dated by scientists.", why:"Archaeologists have answered it clearly."},
-      {t:"Say it was built by Europeans.", why:"There is no evidence of this."},
-      {t:"Explain that archaeology shows the Shona people’s ancestors built it, and that the claim came from colonial-era writers.", ok:true, why:"Correct. The false claim served politics. Rhodesia’s white-minority government spread it, for example."}]},
+      {t:"Agree, because it is too large.", why:"The size of the buildings doesn’t show that foreigners built them. The evidence shows that local people did."},
+      {t:"Say that the question cannot be answered, because no written records survive and the stones have never been dated by scientists.", why:"Archaeologists have found a clear answer to this question."},
+      {t:"Say it was built by Europeans.", why:"There’s no evidence that Europeans built it."},
+      {t:"Explain that archaeology shows the Shona people’s ancestors built it, and that the claim came from colonial-era writers.", ok:true, why:"The false claim was useful in politics. Rhodesia’s white-minority government spread it, for example."}]},
     {id:"e2u10-q66", lesson:"e2u10-l11", level:3, q:"Sione is writing about Inca rule. Which sentence best follows the lesson?", options:[
-      {t:"“The Inca were a peaceful people who never fought.”", why:"Inca rulers expanded the state by conquest."},
-      {t:"“Inca rulers built roads and storehouses. They also conquered their neighbors and forced whole communities to move.”", ok:true, why:"Correct. It names the rulers and records both achievements and harms."},
+      {t:"“The Inca were a peaceful people who never fought.”", why:"Inca rulers fought wars and conquered other peoples to expand their state."},
+      {t:"“Inca rulers built roads and storehouses. They also conquered their neighbors and forced whole communities to move.”", ok:true, why:"This version says that the rulers acted, and it includes both their achievements and the harm they did."},
       {t:"“The Andes had no organized state before the Spanish.”", why:"Tawantinsuyu and earlier states such as Wari were highly organized."},
       {t:"“All Andean people were Inca and supported the state.”", why:"Many conquered peoples resented Inca rule, and some later allied with the Spanish."}]},
 
     {id:"e2u10-q67", lesson:"e2u10-l12", level:1, q:"What is **environmental determinism**?", options:[
-      {t:"The study of climate today", why:"That is climate science."},
-      {t:"The idea that geography and environment decide how societies develop", ok:true, why:"Correct. Most historians reject strong versions."},
-      {t:"A law that protects forests", why:"It is an idea about history, not a law."},
-      {t:"The belief that people control the weather", why:"That is not what the term means."}]},
+      {t:"The study of climate today", why:"The study of climate today is called climate science."},
+      {t:"The idea that geography and environment decide how societies develop", ok:true, why:"Most historians reject strong versions of this idea."},
+      {t:"A law that protects forests", why:"Environmental determinism is an idea about history. It isn’t a law."},
+      {t:"The belief that people control the weather", why:"People can’t control the weather, and the term doesn’t claim that they can."}]},
     {id:"e2u10-q68", lesson:"e2u10-l12", level:1, q:"What does **Eurocentrism** mean?", options:[
-      {t:"Studying European history at all", why:"Studying Europe is a normal part of world history."},
-      {t:"Treating Europe’s history as the normal pattern for everyone", ok:true, why:"Correct. It judges other regions by Europe’s path."},
-      {t:"The currency of the European Union", why:"That is the euro, not Eurocentrism."},
-      {t:"A theory from old maps that Europe is at the center of the Earth", why:"The term is about how history is told, not geography."}]},
+      {t:"Studying European history at all", why:"It’s fine to study European history. It’s a normal part of world history."},
+      {t:"Treating Europe’s history as the normal pattern for everyone", ok:true, why:"Eurocentrism judges other regions by the path that Europe took."},
+      {t:"The currency of the European Union", why:"The currency is called the euro. Eurocentrism is something else."},
+      {t:"A theory from old maps that Europe is at the center of the Earth", why:"The term isn’t about maps. It’s about how people tell history."}]},
     {id:"e2u10-q69", lesson:"e2u10-l12", level:2, q:"Why do historians often prefer “transformation” to “collapse” for the Classic Maya?", options:[
-      {t:"Because nothing important happened in the 800s and 900s, and the cities were never abandoned at all", why:"Many southern cities were abandoned; something serious happened."},
-      {t:"Because cities in the north continued, and Maya people still live in the region today", ok:true, why:"Correct. Political systems changed, but the people did not vanish."},
-      {t:"Because there was no drought", why:"Droughts are part of the evidence; the issue is what “collapse” implies."},
+      {t:"Because nothing important happened in the 800s and 900s, and the cities were never abandoned at all", why:"People abandoned many southern cities, so something serious did happen."},
+      {t:"Because cities in the north continued, and Maya people still live in the region today", ok:true, why:"The political systems changed, but the Maya people didn’t vanish."},
+      {t:"Because there was no drought", why:"Droughts are part of the evidence. Historians worry about what the word “collapse” suggests."},
       {t:"Because the Maya had no cities", why:"The Maya built many large cities."}]},
     {id:"e2u10-q70", lesson:"e2u10-l12", level:2, q:"Why do historians use the word “civilization” carefully?", options:[
-      {t:"Because it is too long for textbooks", why:"Length is not the reason."},
-      {t:"Because it was used in the 1800s to rank peoples and justify colonial rule", ok:true, why:"Correct. International Relations, Unit 25, described this as the “standard of civilization”."},
+      {t:"Because it is too long for textbooks", why:"Historians don’t mind long words. They have a different reason."},
+      {t:"Because it was used in the 1800s to rank peoples and justify colonial rule", ok:true, why:"You may remember this from International Relations, Unit 25, where it was called the “standard of civilization”."},
       {t:"Because the word was only invented in the year 2000, so older writers could not have used it in that sense", why:"The word is centuries old."},
-      {t:"Because it only applies to Rome", why:"It was applied to many societies, often to rank them."}]},
+      {t:"Because it only applies to Rome", why:"People have used the word for many societies, often to rank them."}]},
     {id:"e2u10-q71", lesson:"e2u10-l12", level:3, q:"Kenji reads: “Geography made European conquest of the Americas inevitable.” What is the strongest criticism?", options:[
-      {t:"Geography had no effect on history.", why:"Geography mattered; the problem is treating it as deciding everything."},
-      {t:"There was no European conquest of the Americas, only peaceful trade and treaties, so there is nothing to explain.", why:"The conquests are documented; Unit 14 covers them."},
-      {t:"Calling it inevitable hides the choices of the rulers, companies and soldiers who carried it out.", ok:true, why:"Correct. Explanations should not remove responsibility from those who acted."},
-      {t:"It should say the Americas conquered Europe.", why:"That did not happen."}]},
+      {t:"Geography had no effect on history.", why:"Geography did matter. The problem is saying that it decided everything."},
+      {t:"There was no European conquest of the Americas, only peaceful trade and treaties, so there is nothing to explain.", why:"The conquests are documented, and you can read about them in Unit 14."},
+      {t:"Calling it inevitable hides the choices of the rulers, companies and soldiers who carried it out.", ok:true, why:"People made these choices. An explanation shouldn’t take the responsibility away from those who acted."},
+      {t:"It should say the Americas conquered Europe.", why:"The Americas never conquered Europe."}]},
     {id:"e2u10-q72", lesson:"e2u10-l12", level:3, q:"A documentary says Rapa Nui’s people “destroyed themselves”. Using the lesson, which response is best?", options:[
-      {t:"Agree: the 2024 studies proved it.", why:"The 2024 studies challenged that story."},
-      {t:"Say that no one lived on the island before 1722, so the story is about European sailors, not islanders.", why:"People settled it centuries before 1722."},
-      {t:"Say nothing can be known.", why:"Evidence exists and is debated; that is different from knowing nothing."},
-      {t:"Note that 2024 studies found no collapse before contact, and that Peruvian slave raiders and disease caused great losses in the 1860s.", ok:true, why:"Correct. It uses new evidence and names those responsible, while noting the debate continues."}]}
+      {t:"Agree: the 2024 studies proved it.", why:"The 2024 studies challenged this story."},
+      {t:"Say that no one lived on the island before 1722, so the story is about European sailors, not islanders.", why:"People had settled the island centuries before 1722."},
+      {t:"Say nothing can be known.", why:"There is evidence, and experts debate it. That’s different from knowing nothing."},
+      {t:"Note that 2024 studies found no collapse before contact, and that Peruvian slave raiders and disease caused great losses in the 1860s.", ok:true, why:"This response uses the new evidence and names those responsible. The debate still goes on."}]}
   ]
 });

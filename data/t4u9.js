@@ -82,52 +82,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u9-l1-x1", type:"order", q:"Put these events in the order they happened, earliest first.", items:[
-      {t:"The US Public Health Service study at Tuskegee begins", why:"It began in 1932, years before the Nuremberg trials."},
-      {t:"The Nuremberg Code is set out in the Doctors’ Trial verdict", why:"The verdict was delivered on August 19, 1947."},
-      {t:"The World Medical Association adopts the Declaration of Helsinki", why:"It was first adopted in 1964."},
-      {t:"A news report leads to the Tuskegee study being stopped", why:"The Associated Press story and the advisory panel came in 1972."},
-      {t:"The Belmont Report is published", why:"It was published on April 18, 1979, by the commission the 1974 National Research Act created."},
-      {t:"The latest revision of the Declaration of Helsinki is adopted", why:"It was adopted in October 2024, 60 years after the original."}
+      {t:"The US Public Health Service study at Tuskegee begins", why:"The study began in 1932, years before the Nuremberg trials."},
+      {t:"The Nuremberg Code is set out in the Doctors’ Trial verdict", why:"The judges delivered the verdict on August 19, 1947."},
+      {t:"The World Medical Association adopts the Declaration of Helsinki", why:"The World Medical Association first adopted the declaration in 1964."},
+      {t:"A news report leads to the Tuskegee study being stopped", why:"The Associated Press published its story in 1972, and an advisory panel looked at the study the same year."},
+      {t:"The Belmont Report is published", why:"The Belmont Report came out on April 18, 1979. It was written by the commission that the 1974 National Research Act created."},
+      {t:"The latest revision of the Declaration of Helsinki is adopted", why:"The latest revision was adopted in October 2024, 60 years after the original."}
     ]},
     {id:"t4u9-l1-x2", type:"match", q:"Match each document to what it’s best known for.", pairs:[
-      ["Nuremberg Code (1947)","Voluntary consent is “absolutely essential”","Its first and longest point is about consent, written after the Doctors’ Trial."],
-      ["Declaration of Helsinki (1964, revised 2024)","Medical associations’ standard, including independent committee review","The World Medical Association wrote it for physicians. Its revisions require an independent ethics committee to review protocols."],
-      ["Belmont Report (1979)","Three principles: respect for persons, beneficence, justice","The US national commission’s report is famous for these three principles and their applications."],
-      ["TCPS 2 (Canada, 2022)","Respect for persons, concern for welfare, justice","Canada’s policy uses three core principles very close to Belmont’s."]
+      ["Nuremberg Code (1947)","Voluntary consent is “absolutely essential”","The Code was written after the Doctors’ Trial. Its first and longest point is about consent."],
+      ["Declaration of Helsinki (1964, revised 2024)","Medical associations’ standard, including independent committee review","The World Medical Association wrote it for physicians. Its revisions say that an independent ethics committee must review the protocol of a study."],
+      ["Belmont Report (1979)","Three principles: respect for persons, beneficence, justice","The US national commission wrote this report. It’s famous for these three principles and how to apply them."],
+      ["TCPS 2 (Canada, 2022)","Respect for persons, concern for welfare, justice","Canada’s policy has three core principles that are very close to Belmont’s."]
     ]},
     {id:"t4u9-l1-x3", type:"sort", q:"Which Belmont principle does each safeguard mainly put into practice?", buckets:["Respect for persons","Beneficence","Justice"], items:[
-      {t:"Explaining the study in plain words and letting people decide freely", b:0, why:"Treating people as able to decide for themselves is respect for persons, applied through informed consent."},
-      {t:"Asking a parent’s permission and the child’s own agreement", b:0, why:"Respect for persons includes extra protection for people who cannot fully decide for themselves, or who are still learning to."},
-      {t:"Dropping a distressing question that isn’t needed to answer the research question", b:1, why:"Minimizing possible harm is beneficence."},
-      {t:"Having a plan to stop the study if early results show participants are being harmed", b:1, why:"Weighing and limiting harms as the study runs is beneficence."},
-      {t:"Not recruiting only from a homeless shelter just because people there are easy to reach", b:2, why:"Choosing participants for convenience, so one group carries the burden, is the injustice Belmont warns about."},
-      {t:"Making sure the communities who took part can benefit from what is learned", b:2, why:"Fair distribution of benefits as well as burdens is justice."}
+      {t:"Explaining the study in plain words and letting people decide freely", b:0, why:"Respect for persons means treating people as able to decide for themselves. Researchers put it into practice through informed consent."},
+      {t:"Asking a parent’s permission and the child’s own agreement", b:0, why:"Some people can’t fully decide for themselves, or are still learning to. Respect for persons includes extra protection for them."},
+      {t:"Dropping a distressing question that isn’t needed to answer the research question", b:1, why:"Leaving this question out reduces possible harm, and that’s part of beneficence."},
+      {t:"Having a plan to stop the study if early results show participants are being harmed", b:1, why:"Beneficence also means weighing and limiting harms while the study is running."},
+      {t:"Not recruiting only from a homeless shelter just because people there are easy to reach", b:2, why:"If you choose people because they’re easy to reach, one group carries the burden. This is the injustice that Belmont warns about."},
+      {t:"Making sure the communities who took part can benefit from what is learned", b:2, why:"Justice means sharing the benefits of research fairly, as well as the burdens."}
     ]},
     {id:"t4u9-l1-x4", type:"spot", q:"Lucía wrote this summary for a study group. Tap each statement that is **inaccurate**.", ask:"is inaccurate", parts:[
       "The study at Tuskegee ",
-      {t:"was run by the US Public Health Service, with the Tuskegee Institute,", flag:false, why:"Correct: the CDC’s history describes it this way."},
+      {t:"was run by the US Public Health Service, with the Tuskegee Institute,", flag:false, why:"This part is accurate. The CDC’s history describes it this way."},
       " and ",
-      {t:"enrolled 600 Black men, 399 of whom had syphilis.", flag:false, why:"Correct: 399 had syphilis and 201 did not."},
+      {t:"enrolled 600 Black men, 399 of whom had syphilis.", flag:false, why:"These numbers are accurate: 399 men had syphilis and 201 didn’t."},
       " ",
-      {t:"It ended in 1947, as soon as penicillin became available.", flag:true, why:"Penicillin was the treatment of choice by 1943, but the men were not offered it. The study ran until 1972 and ended only after a news report."},
+      {t:"It ended in 1947, as soon as penicillin became available.", flag:true, why:"By 1943, penicillin was the treatment of choice, but the men weren’t offered it. The study ran until 1972 and ended only after a news report."},
       " ",
-      {t:"The men gave informed consent but were not told the full risks.", flag:true, why:"Informed consent was not collected at all. The men were told they were being treated for “bad blood”."},
+      {t:"The men gave informed consent but were not told the full risks.", flag:true, why:"The researchers didn’t collect informed consent at all. They told the men they were being treated for “bad blood”."},
       " Its legacy ",
-      {t:"helped lead to the 1974 National Research Act and the Belmont Report.", flag:false, why:"Correct: the Act created the commission that wrote the Belmont Report, which names Tuskegee as an example of injustice."},
+      {t:"helped lead to the 1974 National Research Act and the Belmont Report.", flag:false, why:"This part is accurate. The Act created the commission that wrote the Belmont Report, and the report names Tuskegee as an example of injustice."},
       " ",
-      {t:"The US President apologized formally in 1997.", flag:false, why:"Correct: President Bill Clinton issued the apology on May 16, 1997."}
+      {t:"The US President apologized formally in 1997.", flag:false, why:"This part is accurate. President Bill Clinton apologized on May 16, 1997."}
     ]},
     {id:"t4u9-l1-x5", type:"mcq", q:"Kenji wants to analyze posts from a public online support forum for people with depression, quoting some posts word for word. The posts are visible to anyone. What is the best view?", options:[
-      {t:"It still raises ethical questions, so he should seek ethics review.", ok:true, why:"Right. People didn’t expect to be studied, and exact quotes can be searched to find them. He should also think about consent and paraphrasing. “Public” isn’t the same as “fair to use any way you like”, especially on a sensitive topic."},
-      {t:"No ethics issue: anything that is posted publicly is free to use in research.", why:"This is a common misconception. Being visible online doesn’t remove the risk of harm. Many ethics codes ask for care with online communities, especially on health topics."},
-      {t:"It’s fine as long as he removes the usernames.", why:"Removing usernames helps. But exact quotes can still be searched, so people may still be identified."},
-      {t:"He can’t study online posts at all.", why:"Online research is common. It can be done ethically if you get review, take care with quotes and respect what the community expects."}
+      {t:"It still raises ethical questions, so he should seek ethics review.", ok:true, why:"The people in the forum didn’t expect to be studied, and anyone can search for an exact quote and find them. Kenji should also think about consent and paraphrasing. A public post isn’t free to use in any way you like, especially on a sensitive topic."},
+      {t:"No ethics issue: anything that is posted publicly is free to use in research.", why:"Many people think so, but research can still harm someone whose posts are visible online. Many ethics codes ask for care with online communities, especially on health topics."},
+      {t:"It’s fine as long as he removes the usernames.", why:"It helps to remove the usernames. But anyone can still search for an exact quote, so people may still be identified."},
+      {t:"He can’t study online posts at all.", why:"Online research is common, and Kenji can do it ethically. He needs to get review, take care with quotes and respect what the community expects."}
     ]},
     {id:"t4u9-l1-x6", type:"mcq", q:"Which statement about the Declaration of Helsinki is accurate?", options:[
-      {t:"It was first adopted by the World Medical Association in 1964 and was most recently revised in October 2024.", ok:true, why:"Correct. The 2024 revision was adopted in Helsinki, 60 years after the original."},
-      {t:"It is a law passed by the Finnish parliament.", why:"It isn’t a law. It is a statement of principles adopted by the World Medical Association, an organization of national medical associations. It is named after the city where it was first adopted."},
-      {t:"It replaced the Belmont Report in 1979.", why:"Helsinki (1964) is older than Belmont (1979), and neither replaced the other. They are separate documents with different authors."},
-      {t:"It has never been changed since 1964.", why:"It has been revised many times, most recently in 2024."}
+      {t:"It was first adopted by the World Medical Association in 1964 and was most recently revised in October 2024.", ok:true, why:"The 2024 revision was adopted in Helsinki, 60 years after the original."},
+      {t:"It is a law passed by the Finnish parliament.", why:"The declaration isn’t a law. It’s a statement of principles from the World Medical Association, an organization of national medical associations. It’s named after the city where it was first adopted."},
+      {t:"It replaced the Belmont Report in 1979.", why:"Helsinki (1964) is older than Belmont (1979), and neither replaced the other. They’re separate documents by different authors."},
+      {t:"It has never been changed since 1964.", why:"The declaration has been revised many times, most recently in 2024."}
     ]},
     {id:"t4u9-l1-x7", type:"explain", q:"Amira, a nurse, plans to interview patients on her own ward about the care they receive. Use the three Belmont principles to explain the ethical issues her plan raises, with one fix for each.", size:"3–5 sentences", hint:"Ask one question for each principle. Respect for persons: who can say no freely? Beneficence: what could harm them? Justice: is the burden fair?", model:"Respect for persons: patients depend on her for care, so a “yes” may not be free; someone without power over them should recruit, and patients must know saying no won’t affect their care. Beneficence: talking about care could cause distress or fear of consequences for complaints, so she should keep answers confidential, ask only what she needs and offer support contacts. Justice: using her own patients just because they’re convenient needs a reason, such as results that benefit this ward, shared with them.", points:["Applies respect for persons (dependent relationship, voluntary consent)", "Applies beneficence (possible harm or distress, and a way to reduce it)", "Applies justice (fair selection, not just convenience)", "Gives a concrete fix for each issue"]}
    ],
@@ -225,52 +225,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u9-l2-x1", type:"sort", q:"Each part of a consent process is described. Is it **sound**, or does it **undermine** informed consent?", buckets:["Sound","Undermines consent"], items:[
-      {t:"The information page starts with a short summary of what taking part involves", b:0, why:"A short key-information summary helps comprehension. The revised US Common Rule has required one since 2019."},
-      {t:"“By continuing you waive any right to complain about this study.”", b:1, why:"Consent documents must not ask people to give up their legal rights (US rules, for example, ban this “exculpatory” language). Telling people whom to contact with complaints is required, not banned."},
-      {t:"A lecturer hands out a survey in class and waits at the door to collect it", b:1, why:"Students may feel unable to refuse someone who grades them. Anonymous online submission, or a colleague collecting forms, protects voluntariness."},
-      {t:"Participants are told they may skip any question", b:0, why:"Letting people decline parts of a study supports voluntary, ongoing consent."},
-      {t:"The form is in English only, though many participants mainly read Tagalog", b:1, why:"Information people can’t understand fails the comprehension test. Translate and check understanding."},
-      {t:"A modest gift card thanks people for an hour of their time", b:0, why:"Fair compensation for time is usually fine. It becomes undue influence only if it is so large it pressures people to accept risks they otherwise wouldn’t."}
+      {t:"The information page starts with a short summary of what taking part involves", b:0, why:"A short summary of the key information helps people understand the study. The revised US Common Rule has required one since 2019."},
+      {t:"“By continuing you waive any right to complain about this study.”", b:1, why:"A consent document must not ask people to give up their legal rights. (US rules, for example, ban this “exculpatory” language.) Researchers have to tell people whom they can contact with complaints."},
+      {t:"A lecturer hands out a survey in class and waits at the door to collect it", b:1, why:"Students may feel they can’t say no to someone who grades them. They’re freer to choose if they can submit online anonymously, or if a colleague collects the forms."},
+      {t:"Participants are told they may skip any question", b:0, why:"If people can skip parts of a study, their consent stays voluntary all the way through."},
+      {t:"The form is in English only, though many participants mainly read Tagalog", b:1, why:"People can’t give informed consent if they don’t understand the information. Translate the form and check that people understand it."},
+      {t:"A modest gift card thanks people for an hour of their time", b:0, why:"It’s usually fine to pay people fairly for their time. A payment becomes undue influence only if it’s so large that it pressures people to accept risks they otherwise wouldn’t."}
     ]},
     {id:"t4u9-l2-x2", type:"match", q:"Match each place to the usual name of its research ethics review body.", pairs:[
-      ["United States","Institutional review board (IRB)","US federal rules (the Common Rule) use the term IRB."],
-      ["United Kingdom (health and social care)","Research ethics committee (REC)","In health and social care, RECs belong to the UK-wide Research Ethics Service. The Health Research Authority in England runs it with the devolved administrations (Scotland, Wales and Northern Ireland)."],
-      ["Australia","Human research ethics committee (HREC)","Australia’s National Statement refers to HRECs."],
-      ["Canada","Research ethics board (REB)","Canada’s TCPS 2 uses the term REB."],
-      ["India","Ethics committee (EC)","The ICMR’s 2017 National Ethical Guidelines call it an ethics committee."]
+      ["United States","Institutional review board (IRB)","The US federal rules (the Common Rule) call it an IRB."],
+      ["United Kingdom (health and social care)","Research ethics committee (REC)","In health and social care, RECs belong to the UK-wide Research Ethics Service. The Health Research Authority in England runs it together with the devolved administrations (Scotland, Wales and Northern Ireland)."],
+      ["Australia","Human research ethics committee (HREC)","Australia’s National Statement calls these committees HRECs."],
+      ["Canada","Research ethics board (REB)","Canada’s TCPS 2 calls it an REB."],
+      ["India","Ethics committee (EC)","In its 2017 National Ethical Guidelines, the ICMR calls it an ethics committee."]
     ]},
     {id:"t4u9-l2-x3", type:"mcq", q:"Tomás is designing a psychology study in which participants are told it tests memory, when it really tests how a confederate’s behavior affects their choices. Which plan fits most ethics codes?", options:[
-      {t:"Use mild deception only with minimal risk, committee approval and full debriefing.", ok:true, why:"Right. There must also be no non-deceptive way to answer the question, and everyone must be offered the chance to withdraw their data. That’s the usual set of conditions for deception, for example in the American Psychological Association’s and American Sociological Association’s ethics codes, and in most committee rules."},
-      {t:"Deception is never allowed, so he must drop the study.", why:"Many codes permit limited deception under strict conditions. A blanket ban isn’t the rule."},
-      {t:"Deception is fine as long as the consent form is signed.", why:"Consent obtained through deception isn’t fully informed. This is why debriefing and committee approval are required."},
-      {t:"He should debrief only the participants who ask afterwards what the study was really about.", why:"Debriefing is owed to everyone who was deceived, not only to those who ask."}
+      {t:"Use mild deception only with minimal risk, committee approval and full debriefing.", ok:true, why:"Tomás must also have no way to answer the question without deception, and he must offer everyone the chance to withdraw their data. These are the usual conditions, for example in the ethics codes of the American Psychological Association and the American Sociological Association, and in most committee rules."},
+      {t:"Deception is never allowed, so he must drop the study.", why:"Many codes allow limited deception under strict conditions, so it isn’t banned completely."},
+      {t:"Deception is fine as long as the consent form is signed.", why:"If people were deceived, their consent wasn’t fully informed. This is why Tomás needs debriefing and committee approval too."},
+      {t:"He should debrief only the participants who ask afterwards what the study was really about.", why:"Everyone who was deceived has to be debriefed, not only the people who ask."}
     ]},
     {id:"t4u9-l2-x4", type:"order", q:"Put the steps of an interview study’s consent process in order.", items:[
-      {t:"The ethics committee approves the plan and documents", why:"Nobody should be approached before approval."},
-      {t:"Give the person the information sheet and time to read it", why:"Information comes before any decision."},
-      {t:"Answer their questions and check they understand", why:"Comprehension is checked before asking for a decision."},
-      {t:"They decide freely and consent is recorded", why:"The record captures a decision that was informed and voluntary."},
-      {t:"At the start of the interview, remind them they can skip questions or stop", why:"Consent is ongoing; reminders keep it real."},
-      {t:"After the interview, explain what happens next and how to withdraw", why:"People need to know the deadline and route for withdrawing their data."}
+      {t:"The ethics committee approves the plan and documents", why:"Wait for the approval before you approach anyone."},
+      {t:"Give the person the information sheet and time to read it", why:"People need the information before they can decide anything."},
+      {t:"Answer their questions and check they understand", why:"Make sure that the person understands the study before you ask them to decide."},
+      {t:"They decide freely and consent is recorded", why:"Now the person is informed and free to choose, so you can record their decision."},
+      {t:"At the start of the interview, remind them they can skip questions or stop", why:"People can change their mind at any time, so remind them of their rights before you begin."},
+      {t:"After the interview, explain what happens next and how to withdraw", why:"People need to know how they can withdraw their data, and by when."}
     ]},
     {id:"t4u9-l2-x5", type:"mcq", q:"Megumi, a nurse at the city hospital, wants to interview patients on her own ward about their experience of care. What is the main ethical concern, and the best fix?", options:[
-      {t:"Patients may feel unable to refuse; someone not involved in their care should recruit.", ok:true, why:"Right. There should also be a clear promise that saying no won’t affect treatment. A dependent relationship threatens voluntariness. Separating recruitment from care, and saying so, protects free choice."},
-      {t:"There’s no concern, because patients like Megumi and will want to help her with the study.", why:"Wanting to please a caregiver is exactly what makes a “yes” less free."},
-      {t:"Patients can’t take part in research at all.", why:"Patients take part in research all the time. The answer is safeguards, not exclusion."},
-      {t:"The concern is only that interviews take time from her shifts.", why:"That’s a practical issue. The ethical issue is pressure on patients."}
+      {t:"Patients may feel unable to refuse; someone not involved in their care should recruit.", ok:true, why:"Patients depend on Megumi for their care, so it’s hard for them to choose freely. That’s why someone else should recruit them. There should also be a clear promise that saying no won’t affect their treatment."},
+      {t:"There’s no concern, because patients like Megumi and will want to help her with the study.", why:"If patients want to please the person who cares for them, their “yes” is less free."},
+      {t:"Patients can’t take part in research at all.", why:"Patients take part in research all the time. They need safeguards, but they don’t have to be left out."},
+      {t:"The concern is only that interviews take time from her shifts.", why:"Megumi’s shifts are a practical problem. The ethical problem is that patients may feel pressure."}
     ]},
     {id:"t4u9-l2-x6", type:"spot", q:"Here is part of a draft information sheet. Tap each sentence an ethics committee would ask to change.", ask:"needs changing", parts:[
-      {t:"This study looks at how families plan meals on a tight budget.", flag:false, why:"This is a clear, plain statement of purpose."},
+      {t:"This study looks at how families plan meals on a tight budget.", flag:false, why:"This sentence says clearly and in plain words what the study is for."},
       " ",
-      {t:"The interview will take about 45 minutes.", flag:false, why:"Telling people the expected time is required and helpful."},
+      {t:"The interview will take about 45 minutes.", flag:false, why:"People need to know how long the interview will take, and the sheet has to tell them."},
       " ",
-      {t:"Data will be processed pursuant to applicable regulatory frameworks.", flag:true, why:"This is jargon that tells people nothing. Say plainly who will see the data, where it is stored and when it will be deleted."},
+      {t:"Data will be processed pursuant to applicable regulatory frameworks.", flag:true, why:"This is jargon, and it doesn’t tell people anything. Say in plain words who will see the data, where it’s stored and when it will be deleted."},
       " ",
-      {t:"There are no risks of any kind.", flag:true, why:"Talking about money and food can be upsetting or embarrassing. Be honest about possible discomfort, and say people can skip questions."},
+      {t:"There are no risks of any kind.", flag:true, why:"It can be upsetting or embarrassing to talk about money and food. Say truthfully that people may feel uncomfortable, and tell them they can skip questions."},
       " ",
-      {t:"If you leave the study, you will not receive the shopping voucher.", flag:true, why:"Taking back a thank-you payment because someone withdraws pressures them to stay. Many committees expect payment for the time already given."},
+      {t:"If you leave the study, you will not receive the shopping voucher.", flag:true, why:"If people lose the voucher when they leave, they may feel pressured to stay. Many committees expect you to pay for the time already given."},
       " ",
-      {t:"You can contact the ethics committee if you have concerns.", flag:false, why:"Giving an independent contact is good practice and often required."}
+      {t:"You can contact the ethics committee if you have concerns.", flag:false, why:"It’s good practice to give people an independent contact, and it’s often required."}
     ]},
     {id:"t4u9-l2-x7", type:"explain", q:"A researcher says: “They signed the consent form at the start, so consent is done.” Explain why consent is better thought of as a process than a signature.", size:"3–4 sentences", hint:"What can change during a study, and what can participants still do?", model:"A signature records one moment in a continuing conversation. People can change their minds, so they must be free to stop at any time, with no penalty and no reason needed, and know in advance what happens to data already collected. If the study changes, for example adding recordings, new risks or new uses of the data, fresh consent is needed. Good researchers check in as the study goes on, because valid consent also needs understanding and voluntariness, not just paperwork.", points:["Says the form records only one point in time", "Mentions the right to withdraw at any time", "Says new procedures, risks or data uses need fresh consent", "Mentions checking in or understanding and voluntariness during the study"]}
    ],
@@ -368,51 +368,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u9-l3-x1", type:"sort", q:"How should each dataset be described?", buckets:["Identifiable","Pseudonymized","Anonymous or anonymized"], items:[
-      {t:"Interview transcripts with participants’ real first names and workplaces", b:0, why:"Names and workplaces identify people directly."},
-      {t:"Survey answers labeled R001, R002…, with a separate spreadsheet linking codes to email addresses", b:1, why:"A key exists that can re-link codes to people, so this is pseudonymized and still personal data."},
-      {t:"National statistics showing average income by region, with no small groups", b:2, why:"Aggregated figures with no small cells can’t reasonably identify anyone."},
-      {t:"Coded health records analyzed by a research team that also keeps the code list, in a separate locked file", b:1, why:"The team holds a key that can re-link the records, so the data are pseudonymized, and still personal data for the team. Keeping the key separate is a safeguard, not anonymization."},
-      {t:"An online poll that never collected names, emails or IP addresses, reporting only broad age bands", b:2, why:"No identifiers were collected and the details are broad, so the data are reasonably anonymous."},
-      {t:"Recorded video interviews with faces visible", b:0, why:"A face is a direct identifier, so video with visible faces is identifiable."}
+      {t:"Interview transcripts with participants’ real first names and workplaces", b:0, why:"With a first name and a workplace, you can tell directly who the person is."},
+      {t:"Survey answers labeled R001, R002…, with a separate spreadsheet linking codes to email addresses", b:1, why:"The spreadsheet is a key that can link the codes back to people. So the data are pseudonymized, and they’re still personal data."},
+      {t:"National statistics showing average income by region, with no small groups", b:2, why:"These are totals and averages for large groups, so you can’t reasonably identify anyone from them."},
+      {t:"Coded health records analyzed by a research team that also keeps the code list, in a separate locked file", b:1, why:"The team has a key that can link the records back to people. So the data are pseudonymized, and for the team they’re still personal data. It’s safer to keep the key separate, but this doesn’t make the data anonymous."},
+      {t:"An online poll that never collected names, emails or IP addresses, reporting only broad age bands", b:2, why:"The poll never collected any identifiers, and the age bands are broad. So the data are reasonably anonymous."},
+      {t:"Recorded video interviews with faces visible", b:0, why:"A face identifies a person directly, so a video with visible faces is identifiable."}
     ]},
     {id:"t4u9-l3-x2", type:"spot", q:"Mei is preparing a “de-identified” interview extract to share. Tap each detail that could still identify the participant.", ask:"could identify the person", parts:[
-      {t:"Participant P04", flag:false, why:"A study code on its own doesn’t identify anyone (as long as the key isn’t shared)."},
+      {t:"Participant P04", flag:false, why:"A study code doesn’t identify anyone on its own, as long as you don’t share the key."},
       ", ",
-      {t:"aged 67,", flag:true, why:"An exact age combined with other details narrows things down. An age band (60–69) is safer."},
+      {t:"aged 67,", flag:true, why:"Together with other details, an exact age makes it easier to work out who this is. An age band (60–69) is safer."},
       " ",
-      {t:"the only pharmacist on Kalani Island,", flag:true, why:"“The only…” in a small place points to one person. Generalize to “a health worker in a rural area”."},
+      {t:"the only pharmacist on Kalani Island,", flag:true, why:"In a small place, “the only…” points to one person. Write something more general, such as “a health worker in a rural area”."},
       " said: “",
-      {t:"I sometimes run out of medicines before the boat comes.", flag:false, why:"This experience is common to many remote areas and doesn’t point to one person on its own."},
+      {t:"I sometimes run out of medicines before the boat comes.", flag:false, why:"People in many remote areas have this experience, so on its own it doesn’t point to one person."},
       " ",
-      {t:"After my son’s accident at the harbor in March 2024,", flag:true, why:"A specific, datable event that local people would remember can identify the speaker. Remove or blur it unless essential."},
+      {t:"After my son’s accident at the harbor in March 2024,", flag:true, why:"Local people would remember an accident with a place and a date, so they could tell who’s speaking. Remove this detail or make it less specific, unless it’s essential."},
       " ",
-      {t:"I started ordering extra stock.”", flag:false, why:"This is an ordinary action that doesn’t single anyone out."}
+      {t:"I started ordering extra stock.”", flag:false, why:"Ordering extra stock is an ordinary thing to do, so it doesn’t point to anyone."}
     ]},
     {id:"t4u9-l3-x3", type:"sort", q:"Under the GDPR, is each item **special category data** or **ordinary personal data**?", buckets:["Special category","Ordinary personal data"], items:[
-      {t:"A participant’s HIV status", b:0, why:"Data concerning health is a special category."},
-      {t:"Membership of a trade union", b:0, why:"Trade union membership is listed in Article 9."},
-      {t:"A fingerprint scan used to sign people in", b:0, why:"Biometric data used to uniquely identify someone is a special category."},
-      {t:"A participant’s email address", b:1, why:"It is personal data, but not in the Article 9 list."},
-      {t:"Which political party someone supports", b:0, why:"Political opinions are a special category."},
-      {t:"Someone’s job title and employer", b:1, why:"It is personal data that needs protecting, but it isn’t special category data."}
+      {t:"A participant’s HIV status", b:0, why:"HIV status is health data, and health data are a special category."},
+      {t:"Membership of a trade union", b:0, why:"Article 9 lists trade union membership as a special category."},
+      {t:"A fingerprint scan used to sign people in", b:0, why:"A fingerprint is biometric data. When it’s used to identify one specific person, it’s a special category."},
+      {t:"A participant’s email address", b:1, why:"An email address is personal data, but it isn’t on the Article 9 list."},
+      {t:"Which political party someone supports", b:0, why:"The party someone supports shows their political opinions, and those are a special category."},
+      {t:"Someone’s job title and employer", b:1, why:"A job title and employer are personal data and need protecting, but they aren’t special category data."}
     ]},
     {id:"t4u9-l3-x4", type:"match", q:"Match each FAIR letter to a practice that supports it.", pairs:[
-      ["Findable","Give the dataset a DOI and describe it with rich metadata","Persistent identifiers and metadata let people and machines find data."],
-      ["Accessible","Make it retrievable by a standard method, with the metadata public even if the data are restricted","Accessible means a clear, standard route to the data, not necessarily open access."],
-      ["Interoperable","Use common file formats and shared vocabularies for variables","Shared formats and terms let data combine with other data and tools."],
-      ["Reusable","Add a clear license, a README and where the data came from","A license, documentation and provenance tell others how they may reuse it."]
+      ["Findable","Give the dataset a DOI and describe it with rich metadata","A DOI never changes, and metadata describes what’s in the dataset. Both help people and machines find it."],
+      ["Accessible","Make it retrievable by a standard method, with the metadata public even if the data are restricted","Accessible data have a clear, standard way to reach them. They don’t have to be open to everyone."],
+      ["Interoperable","Use common file formats and shared vocabularies for variables","When formats and terms are shared, you can combine the data with other data and use them in different tools."],
+      ["Reusable","Add a clear license, a README and where the data came from","With a license, a README and the source of the data, other people know how they may reuse them."]
     ]},
     {id:"t4u9-l3-x5", type:"mcq", q:"Sione’s interview study promised participants that only the research team would see transcripts. A journal now asks him to share his data openly. What should he do?", options:[
-      {t:"Not share them openly; explain the consent terms and offer controlled access.", ok:true, why:"Right. An anonymized extract (if consent allows) or a detailed description are other options. Consent terms come first. Data can still be findable and accessible under conditions, matching “as open as possible, as closed as necessary”."},
-      {t:"Share them; the journal’s policy overrides his consent forms.", why:"A journal policy can’t cancel promises made to participants. Most data-sharing policies allow exceptions for ethical and legal reasons."},
-      {t:"Remove the names and share everything openly.", why:"Interview transcripts often identify people through details, and his consent forms ruled out sharing beyond the team."},
-      {t:"Withdraw the paper, because qualitative research can never meet data-sharing rules.", why:"Data availability statements routinely explain restrictions. Withdrawing isn’t necessary."}
+      {t:"Not share them openly; explain the consent terms and offer controlled access.", ok:true, why:"Sione has to keep the promise in his consent forms. He could also share an anonymized extract (if consent allows) or a detailed description. Data can still be findable and accessible under conditions, “as open as possible, as closed as necessary”."},
+      {t:"Share them; the journal’s policy overrides his consent forms.", why:"A journal’s policy can’t cancel a promise made to participants. Most data-sharing policies allow exceptions for ethical and legal reasons."},
+      {t:"Remove the names and share everything openly.", why:"The details in an interview often show who the person is, even without a name. His consent forms also ruled out sharing beyond the team."},
+      {t:"Withdraw the paper, because qualitative research can never meet data-sharing rules.", why:"Sione doesn’t need to withdraw the paper. Many papers have a data availability statement that explains why the data are restricted."}
     ]},
     {id:"t4u9-l3-x6", type:"mcq", q:"Which statement about pseudonymized data under the GDPR is correct?", options:[
-      {t:"They are still personal data, but pseudonymization is a recommended safeguard.", ok:true, why:"Correct. For whoever holds the key, they remain personal data. Recital 26 treats pseudonymized data that can be re-linked as personal data; the GDPR still encourages pseudonymization as a safeguard (for example, in its rules for research)."},
-      {t:"They count as anonymous data, so the GDPR no longer applies to them in any way.", why:"This is the most common mix-up. While a key exists, people can be re-identified, so the data stay personal data."},
-      {t:"They are special category data.", why:"Special category depends on the content (health, religion and so on), not on whether the data are pseudonymized."},
-      {t:"Pseudonymization is banned in research.", why:"The opposite: it is one of the main safeguards for research data."}
+      {t:"They are still personal data, but pseudonymization is a recommended safeguard.", ok:true, why:"For anyone who holds the key, the data are still personal data. Recital 26 says this about pseudonymized data that can be re-linked. The GDPR still encourages pseudonymization as a safeguard (for example, in its rules for research)."},
+      {t:"They count as anonymous data, so the GDPR no longer applies to them in any way.", why:"Many people mix these two up. As long as a key exists, people can be re-identified, so the data are still personal data."},
+      {t:"They are special category data.", why:"Data are special category because of what they’re about (health, religion and so on). Pseudonymizing them doesn’t change that."},
+      {t:"Pseudonymization is banned in research.", why:"Pseudonymization isn’t banned. It’s one of the main safeguards for research data."}
     ]},
     {id:"t4u9-l3-x7", type:"explain", q:"A researcher removes all names from her interview transcripts and says the data is now anonymous. Explain why that may not be true, with an example.", size:"3–4 sentences", hint:"Think about indirect identifiers, which are harmless alone but identifying together.", model:"Names are only direct identifiers. Indirect identifiers, such as exact age, job, a small town or a rare illness, can identify someone when combined. For example, “the only female principal in a village of 800, diagnosed with MS in 2023” points to one person even without a name. Interview stories are especially identifying. To reduce the risk she could use age bands, broader job and place descriptions and drop details the question doesn’t need; and while she keeps a key linking codes to names, the data are pseudonymized, not anonymous.", points:["Distinguishes direct from indirect identifiers", "Gives an example of details that identify someone together", "Suggests a fix such as coarsening or removing details", "Notes that keeping a re-linking key makes data pseudonymized, not anonymous"]}
    ],
@@ -500,48 +500,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u9-l4-x1", type:"sort", q:"Classify each situation.", buckets:["Misconduct (FFP)","Questionable practice","Honest error or acceptable"], items:[
-      {t:"Inventing survey responses to reach the promised sample size", b:0, why:"Making up data is fabrication."},
-      {t:"Digitally removing a band from a lab image so the result looks cleaner", b:0, why:"Manipulating materials or images so the research is misrepresented is falsification."},
-      {t:"Trying five ways of handling outliers and reporting only the one that gives p < 0.05", b:1, why:"This is classic p-hacking: the analysis choice depended on the result and the other attempts are hidden."},
-      {t:"Writing the introduction as if a surprise finding had been predicted all along", b:1, why:"That’s HARKing. Kerr named it as a questionable practice because it misleads readers about how strong the evidence is."},
-      {t:"Discovering a spreadsheet formula error after publication and asking the journal to publish a correction", b:2, why:"This is an honest error, handled exactly as it should be. Misconduct excludes honest error."},
-      {t:"Reporting an unplanned analysis and labeling it clearly as exploratory", b:2, why:"Exploration is fine when it is presented honestly as exploration."}
+      {t:"Inventing survey responses to reach the promised sample size", b:0, why:"Making up data is called fabrication."},
+      {t:"Digitally removing a band from a lab image so the result looks cleaner", b:0, why:"If you change materials or images so that the research looks different from what really happened, it’s falsification."},
+      {t:"Trying five ways of handling outliers and reporting only the one that gives p < 0.05", b:1, why:"This is classic p-hacking. The researcher chose the analysis because of its result and hid the other attempts."},
+      {t:"Writing the introduction as if a surprise finding had been predicted all along", b:1, why:"This is called HARKing. Kerr named it as a questionable practice, because it misleads readers about how strong the evidence is."},
+      {t:"Discovering a spreadsheet formula error after publication and asking the journal to publish a correction", b:2, why:"The researcher made an honest error and did the right thing by asking for a correction. Honest errors aren’t misconduct."},
+      {t:"Reporting an unplanned analysis and labeling it clearly as exploratory", b:2, why:"It’s fine to explore your data, as long as you tell readers that you were exploring."}
     ]},
-    {id:"t4u9-l4-x2", type:"number", q:"A team runs 10 independent tests where no real effect exists, each at p < 0.05. What is the probability, as a percentage, of getting at least one false positive? (Round to the nearest whole percent.)", answer:40, tol:1, unit:"%", why:"The chance a single test avoids a false positive is 0.95. For all 10 to avoid one: 0.95¹⁰ ≈ 0.599. So at least one false positive: 1 − 0.599 ≈ 0.401, about 40%.", wrongs:[
-      {v:50, tol:0.5, why:"10 × 5% = 50% adds the probabilities, which double-counts the cases where more than one test is a false positive. Use 1 − 0.95¹⁰ instead."},
-      {v:5, tol:0.5, why:"5% is the false-positive rate for one test. With 10 tests, the chance of at least one false positive is much higher."},
-      {v:60, tol:1, why:"About 60% is the chance of **no** false positives (0.95¹⁰). The question asks for at least one, so subtract from 1."}
+    {id:"t4u9-l4-x2", type:"number", q:"A team runs 10 independent tests where no real effect exists, each at p < 0.05. What is the probability, as a percentage, of getting at least one false positive? (Round to the nearest whole percent.)", answer:40, tol:1, unit:"%", why:"One test has a 0.95 chance of avoiding a false positive. For all 10 tests, that’s 0.95¹⁰ ≈ 0.599. So the chance of at least one false positive is 1 − 0.599 ≈ 0.401, about 40%.", wrongs:[
+      {v:50, tol:0.5, why:"You added 10 × 5% = 50%. This counts some cases twice, because more than one test can be a false positive. Use 1 − 0.95¹⁰ instead."},
+      {v:5, tol:0.5, why:"5% is the false-positive rate for one test. With 10 tests, you’re much more likely to get at least one."},
+      {v:60, tol:1, why:"About 60% is the chance of **no** false positives (0.95¹⁰). The question asks for at least one, so subtract this from 1."}
     ], hint2:"Work out the chance that all 10 tests avoid a false positive, then subtract it from 1."},
     {id:"t4u9-l4-x3", type:"mcq", q:"Lucía’s preregistered plan said she would compare two groups on reading scores. After collecting data she finds no difference, but a big difference in math scores. What is the honest way to report this?", options:[
-      {t:"Report reading as the planned test, and math as exploratory, needing confirmation.", ok:true, why:"Right. The math finding needs confirming in a new study. Both are reported, and readers can see which was planned. That’s exactly what preregistration makes possible."},
-      {t:"Report only the math result, since it is the more interesting and significant one.", why:"That’s selective reporting. Readers would think math was the planned outcome."},
-      {t:"Update the preregistration to say math was the main outcome.", why:"Changing the plan after seeing results, without saying so, defeats the purpose of preregistering. Deviations must be reported openly."},
-      {t:"Don’t publish at all, because the planned result was null.", why:"Null results are valuable. Leaving them unpublished feeds publication bias."}
+      {t:"Report reading as the planned test, and math as exploratory, needing confirmation.", ok:true, why:"Lucía reports both results, and readers can see which one she planned. Preregistration makes this possible. The math finding still needs to be confirmed in a new study."},
+      {t:"Report only the math result, since it is the more interesting and significant one.", why:"This would be selective reporting. Readers would think that math was the planned outcome."},
+      {t:"Update the preregistration to say math was the main outcome.", why:"Preregistering is pointless if you change the plan after seeing the results and don’t say so. Lucía has to report openly what she did differently."},
+      {t:"Don’t publish at all, because the planned result was null.", why:"Null results are valuable too. If they stay unpublished, publication bias gets worse."}
     ]},
     {id:"t4u9-l4-x4", type:"match", q:"Match each person’s work on a project to the CRediT role that best describes it.", pairs:[
-      ["Came up with the research idea and overall aims","Conceptualization","Conceptualization is ideas and the formulation of overarching aims."],
-      ["Ran the interviews and collected the measurements","Investigation","Investigation covers carrying out experiments or collecting data."],
-      ["Cleaned, annotated and archived the dataset","Data curation","Data curation covers managing and maintaining data for use and reuse."],
-      ["Ran the statistical models","Formal analysis","Formal analysis covers statistical, mathematical or computational techniques to analyze data."],
-      ["Wrote the code for the analysis pipeline","Software","Software covers programming and developing code."],
+      ["Came up with the research idea and overall aims","Conceptualization","This role covers ideas and the overall aims of a project."],
+      ["Ran the interviews and collected the measurements","Investigation","People who carry out experiments or collect data have this role."],
+      ["Cleaned, annotated and archived the dataset","Data curation","This role covers managing and maintaining data so that people can use and reuse them."],
+      ["Ran the statistical models","Formal analysis","Using statistical, mathematical or computational techniques to analyze data counts as formal analysis."],
+      ["Wrote the code for the analysis pipeline","Software","Programming and developing code both belong to this role."],
       ["Wrote the first full draft of the paper","Writing – original draft","This role covers preparing the initial draft."]
     ]},
     {id:"t4u9-l4-x5", type:"mcq", q:"Under the ICMJE criteria, which person should be an **author** rather than acknowledged?", options:[
-      {t:"Dmitri, who designed the analysis, revised the draft critically, approved the final version and agreed to answer for the work", ok:true, why:"He meets all four criteria: substantial contribution, drafting or critical revision, final approval and accountability."},
-      {t:"The head of department, who secured the lab space but didn’t see the paper", why:"General support or leadership alone doesn’t meet the criteria. Adding them would be gift authorship."},
-      {t:"A translator who translated the questionnaire into Swahili", why:"This is valuable help that belongs in the acknowledgments, unless they also meet all four criteria."},
-      {t:"A friend who proofread the final draft", why:"Proofreading is acknowledged, not authorship."}
+      {t:"Dmitri, who designed the analysis, revised the draft critically, approved the final version and agreed to answer for the work", ok:true, why:"Dmitri meets all four criteria. He made a substantial contribution, revised the draft critically, gave final approval and is accountable for the work."},
+      {t:"The head of department, who secured the lab space but didn’t see the paper", why:"General support or leadership isn’t enough to meet the criteria. If you added the head of department, it would be gift authorship."},
+      {t:"A translator who translated the questionnaire into Swahili", why:"The translator’s help is valuable and belongs in the acknowledgments, unless they also meet all four criteria."},
+      {t:"A friend who proofread the final draft", why:"You’d thank a proofreader in the acknowledgments. Proofreading isn’t enough for authorship."}
     ]},
     {id:"t4u9-l4-x6", type:"spot", q:"Here is a draft “Declarations” section. Tap each sentence that is a problem.", ask:"is a problem", parts:[
-      {t:"This study was preregistered on OSF before data collection; deviations are listed in the supplement.", flag:false, why:"This is transparent: the plan is public and changes are reported."},
+      {t:"This study was preregistered on OSF before data collection; deviations are listed in the supplement.", flag:false, why:"This sentence is open about the plan and about everything that changed."},
       " ",
-      {t:"Professor Y is listed as an author as a courtesy because she leads the department.", flag:true, why:"That is gift authorship. Leading a department doesn’t meet the authorship criteria."},
+      {t:"Professor Y is listed as an author as a courtesy because she leads the department.", flag:true, why:"Professor Y would be a gift author. Leading a department doesn’t meet the authorship criteria."},
       " ",
-      {t:"The study was funded by a company that sells the app we tested; the funder had no role in the analysis.", flag:false, why:"This is a clear conflict-of-interest disclosure. Declaring it is what integrity requires."},
+      {t:"The study was funded by a company that sells the app we tested; the funder had no role in the analysis.", flag:false, why:"This sentence clearly discloses a conflict of interest, and the authors have to declare it."},
       " ",
-      {t:"We excluded participants whose results did not fit the expected pattern.", flag:true, why:"Excluding data because of the result can amount to falsification. Exclusions must follow rules set in advance and be reported."},
+      {t:"We excluded participants whose results did not fit the expected pattern.", flag:true, why:"If you exclude data because of the result, it can amount to falsification. You have to set the rules for exclusions in advance and report them."},
       " ",
-      {t:"Data and code are available in a repository under a CC BY license.", flag:false, why:"This is good practice that supports reuse and checking."}
+      {t:"Data and code are available in a repository under a CC BY license.", flag:false, why:"It’s good practice to share data and code, because other people can check and reuse them."}
     ]},
     {id:"t4u9-l4-x7", type:"explain", q:"Explain how trying several analyses and reporting only the one with p < 0.05 can make a chance result look like a discovery, and how preregistration helps prevent this.", size:"3–4 sentences", hint:"Think about the garden of forking paths.", model:"Every analysis involves choices, such as which outcome to use, whether to drop outliers or when to stop collecting data. Each is defensible, but if you try many and report only the one that crosses p < 0.05, you greatly raise the chance of a false positive: that’s p-hacking. Preregistration means writing down and time-stamping your hypotheses and analysis plan before seeing the data, so readers can compare the plan with the paper, and any extra analyses must be labeled as exploratory.", points:["Describes making several analysis choices after seeing the data", "Says reporting only the significant one inflates false positives", "Defines preregistration as a time-stamped plan made before seeing the data", "Says it lets readers compare plan and paper or forces exploratory analyses to be labeled"]}
    ],
@@ -632,48 +632,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u9-l5-x1", type:"mcq", q:"Why does COPE say an AI tool can’t be listed as an author?", options:[
-      {t:"It can’t take responsibility for the work. It is not a legal entity, so it can’t declare conflicts of interest or manage copyright.", ok:true, why:"Right. Authorship means accountability, which a tool can’t have."},
-      {t:"AI writing is always lower quality than human writing.", why:"COPE’s reasoning isn’t about quality. Even excellent AI text can’t take responsibility."},
-      {t:"Journals don’t want readers to know AI was used.", why:"The opposite: COPE requires authors to disclose AI use."},
-      {t:"Only because AI tools don’t have an ORCID iD.", why:"Identifiers aren’t the reason. The core issue is responsibility and accountability."}
+      {t:"It can’t take responsibility for the work. It is not a legal entity, so it can’t declare conflicts of interest or manage copyright.", ok:true, why:"An author is accountable for the work, and a tool can’t be accountable."},
+      {t:"AI writing is always lower quality than human writing.", why:"COPE’s reason has nothing to do with quality. Even an excellent AI text can’t take responsibility for itself."},
+      {t:"Journals don’t want readers to know AI was used.", why:"Journals do want readers to know. COPE requires authors to disclose AI use."},
+      {t:"Only because AI tools don’t have an ORCID iD.", why:"An ORCID iD doesn’t matter here. The main problem is responsibility and accountability."}
     ]},
     {id:"t4u9-l5-x2", type:"sort", q:"Kofi is writing up an interview study. Should he paste each item into a free public AI chatbot?", buckets:["Reasonable","Don’t paste it"], items:[
-      {t:"His own draft paragraph, asking for clearer wording", b:0, why:"His own unpublished prose carries little risk for most people, though he should still disclose the help if the venue requires it."},
-      {t:"A request to explain thematic analysis in simple terms", b:0, why:"A general question involves no confidential material. He should still check the explanation in a methods textbook."},
-      {t:"Full interview transcripts, to ask for themes", b:1, why:"Transcripts are personal and often sensitive data. His consent forms almost certainly didn’t cover a public AI service."},
-      {t:"A manuscript he has been sent to peer review", b:1, why:"Manuscripts under review are confidential. Many journals and funders forbid uploading them to AI tools."},
-      {t:"A participant’s email complaining about the study", b:1, why:"It is personal data and identifies the sender."},
-      {t:"A list of search terms he plans to use", b:0, why:"Nothing here is confidential, and AI can suggest synonyms, which he then tests in the databases."}
+      {t:"His own draft paragraph, asking for clearer wording", b:0, why:"It’s his own unpublished writing, so there’s little risk for most people. He should still disclose the help if the venue requires it."},
+      {t:"A request to explain thematic analysis in simple terms", b:0, why:"This is a general question, and it doesn’t contain anything confidential. Kofi should still check the explanation in a methods textbook."},
+      {t:"Full interview transcripts, to ask for themes", b:1, why:"Transcripts are personal and often sensitive data. The participants almost certainly didn’t agree to a public AI service in his consent forms."},
+      {t:"A manuscript he has been sent to peer review", b:1, why:"Manuscripts under review are confidential. Many journals and funders don’t allow reviewers to upload them to AI tools."},
+      {t:"A participant’s email complaining about the study", b:1, why:"The email is personal data, and it shows who sent it."},
+      {t:"A list of search terms he plans to use", b:0, why:"Search terms aren’t confidential. AI can suggest synonyms, and Kofi can then test them in the databases."}
     ]},
     {id:"t4u9-l5-x3", type:"order", q:"Put these steps for checking an AI-suggested reference in a sensible order.", items:[
-      {t:"Search for the title yourself in a database or library catalog", why:"First, confirm independently that the work exists, without asking the AI again."},
-      {t:"Resolve the DOI and check title, authors and year match", why:"A DOI that leads somewhere else, or nowhere, is a red flag."},
-      {t:"Open the source and read the abstract and the relevant section", why:"Existing isn’t enough; you need to see what it says."},
-      {t:"Check the source really supports the claim you want to make", why:"AI summaries can misstate or reverse findings."},
-      {t:"Cite it, and record in your notes that you checked it", why:"Only verified sources go into your reference list."}
+      {t:"Search for the title yourself in a database or library catalog", why:"First, find out for yourself whether the work exists. Don’t ask the AI again."},
+      {t:"Resolve the DOI and check title, authors and year match", why:"Be suspicious if the DOI leads somewhere else, or nowhere at all."},
+      {t:"Open the source and read the abstract and the relevant section", why:"It isn’t enough that the source exists. You need to see what it says."},
+      {t:"Check the source really supports the claim you want to make", why:"An AI summary can get a finding wrong or even reverse it."},
+      {t:"Cite it, and record in your notes that you checked it", why:"Put a source in your reference list only after you’ve verified it."}
     ]},
     {id:"t4u9-l5-x4", type:"spot", q:"Here is a draft AI-use statement. Tap each sentence that is a problem.", ask:"is a problem", parts:[
-      {t:"We used an AI writing assistant (named, with the dates used) to improve the clarity of the Discussion.", flag:false, why:"This names the tool, the dates and the purpose, which is good."},
+      {t:"We used an AI writing assistant (named, with the dates used) to improve the clarity of the Discussion.", flag:false, why:"This sentence is good, because it names the tool, the dates and the purpose."},
       " ",
-      {t:"ChatGPT is listed as a co-author in recognition of its contribution.", flag:true, why:"COPE and the ICMJE say AI tools can’t be authors, because they can’t be accountable."},
+      {t:"ChatGPT is listed as a co-author in recognition of its contribution.", flag:true, why:"COPE and the ICMJE say that AI tools can’t be authors, because they can’t be accountable."},
       " ",
-      {t:"The AI tool generated the reference list, which we did not need to check because it provided DOIs.", flag:true, why:"DOIs can be invented too. Every reference must be verified against the real source."},
+      {t:"The AI tool generated the reference list, which we did not need to check because it provided DOIs.", flag:true, why:"AI can invent DOIs too. The authors must check every reference against the real source."},
       " ",
-      {t:"All AI-assisted text was reviewed and edited by the authors.", flag:false, why:"This says how the output was checked."},
+      {t:"All AI-assisted text was reviewed and edited by the authors.", flag:false, why:"This sentence is good, because it tells readers how the output was checked."},
       " ",
-      {t:"The AI tool is responsible for any errors in the sections it wrote.", flag:true, why:"Authors are fully responsible for everything in the manuscript, including AI-produced parts."}
+      {t:"The AI tool is responsible for any errors in the sections it wrote.", flag:true, why:"The authors are fully responsible for everything in the manuscript, including the parts an AI tool wrote."}
     ]},
     {id:"t4u9-l5-x5", type:"mcq", q:"Hana is peer reviewing a manuscript for a journal. She is short of time and considers uploading it to an AI tool to summarize it. What should she do?", options:[
-      {t:"Not upload it unless the journal explicitly allows a specific tool.", ok:true, why:"Right. Manuscripts under review are confidential. If she can’t review in time, she should tell the editor. Confidentiality is a reviewer’s main duty. ICMJE guidance says that confidentiality may rule out uploading a manuscript to AI tools unless the journal clearly allows it. Many journals forbid it."},
-      {t:"Upload it, as long as she deletes the chat afterwards.", why:"Deleting the chat may not remove the data from the provider’s systems. The upload itself already breaks confidentiality."},
-      {t:"Upload it, but remove the authors’ names first.", why:"The unpublished content itself is confidential, not just the names."},
-      {t:"Ask a friend outside the field to read and summarize it for her instead.", why:"Sharing the manuscript with anyone the editor has not authorized also breaks confidentiality."}
+      {t:"Not upload it unless the journal explicitly allows a specific tool.", ok:true, why:"Manuscripts under review are confidential, and protecting them is a reviewer’s main duty. ICMJE guidance says this may rule out uploading one to an AI tool unless the journal clearly allows it, and many journals forbid it. If Hana can’t review in time, she should tell the editor."},
+      {t:"Upload it, as long as she deletes the chat afterwards.", why:"Even if she deletes the chat, the data may stay in the provider’s systems. She has already broken confidentiality by uploading it."},
+      {t:"Upload it, but remove the authors’ names first.", why:"The unpublished content is confidential too, not only the authors’ names."},
+      {t:"Ask a friend outside the field to read and summarize it for her instead.", why:"Hana may not share the manuscript with anyone the editor hasn’t authorized, so asking a friend also breaks confidentiality."}
     ]},
     {id:"t4u9-l5-x6", type:"match", q:"Match each situation to the best first step.", pairs:[
-      ["You aren’t sure if your course allows AI for drafting","Read the course or assignment policy, or ask the instructor","Coursework rules are set locally and vary a lot."],
-      ["An AI tool summarized a paper for you","Read the paper’s abstract and key sections yourself before citing it","Summaries can misstate findings."],
-      ["You used AI to help write code for your analysis","Test the code on data where you know the answer, and disclose the use","AI-written code can run without errors and still be wrong."],
-      ["You want AI help to find themes in interview data","Check your consent terms, ethics approval and approved tools first","Participant data may only go where people agreed it would."]
+      ["You aren’t sure if your course allows AI for drafting","Read the course or assignment policy, or ask the instructor","Each school or course sets its own rules, and they vary a lot."],
+      ["An AI tool summarized a paper for you","Read the paper’s abstract and key sections yourself before citing it","A summary can get the findings wrong, so check them in the paper itself."],
+      ["You used AI to help write code for your analysis","Test the code on data where you know the answer, and disclose the use","Code written by AI can run without errors and still give the wrong answer."],
+      ["You want AI help to find themes in interview data","Check your consent terms, ethics approval and approved tools first","You may only put participants’ data in places they agreed to."]
     ]},
     {id:"t4u9-l5-x7", type:"explain", q:"An AI tool drafted a large part of a paper’s discussion section. Explain why it still can’t be listed as an author, and what the human authors should do instead.", size:"3–4 sentences", hint:"What does authorship require besides writing words?", model:"Authorship means credit and responsibility. COPE and the ICMJE say AI tools can’t be authors because they can’t take responsibility for the work’s accuracy and integrity, give final approval, be accountable, or declare conflicts of interest. The human authors are fully responsible for everything in the paper, including the AI-drafted text, so they must check it carefully. They should disclose which tool they used, what for and how they checked the output, in the methods, acknowledgments or wherever the journal asks.", points:["Says authorship involves responsibility or accountability", "Says AI can’t take responsibility or meet the authorship criteria", "Says the human authors remain responsible for all content", "Says they should disclose the tool, purpose and how output was checked"]}
    ],
@@ -691,65 +691,65 @@ ICA.addUnit({
   checkpoint:["t4u9-q02","t4u9-q05","t4u9-q09","t4u9-q12","t4u9-q18","t4u9-q20","t4u9-q23","t4u9-q27","t4u9-q30","t4u9-q34","t4u9-q37","t4u9-q40"],
   cpBank:[
    {id:"t4u9-cp01", lesson:"t4u9-l1", level:1, q:"A researcher studying sleep habits removes questions about childhood trauma from her survey, because she doesn’t need them and they could cause distress. Which Belmont principle does this mainly put into practice?", options:[
-     {t:"Respect for persons", why:"Respect for persons is mainly applied through informed consent. Removing unneeded, distressing questions is about reducing harm."},
-     {t:"Justice", why:"Justice is about sharing the burdens and benefits of research fairly, for example in who is recruited."},
-     {t:"Beneficence", ok:true, why:"Beneficence means minimizing possible harms and maximizing benefits. Cutting questions that could cause distress, for no research gain, reduces harm."},
-     {t:"Accountability", why:"Accountability is one of Europe’s research integrity principles, not one of the Belmont Report’s three."}]},
+     {t:"Respect for persons", why:"Respect for persons is mainly applied through informed consent. Here the researcher removes distressing questions she doesn’t need, and that’s about reducing harm."},
+     {t:"Justice", why:"Justice is about sharing the burdens and benefits of research fairly, for example when you choose whom to recruit."},
+     {t:"Beneficence", ok:true, why:"Beneficence means keeping possible harms small and benefits large. These questions could cause distress and wouldn’t help the research, so removing them reduces harm."},
+     {t:"Accountability", why:"Accountability is one of Europe’s research integrity principles. It isn’t one of the three in the Belmont Report."}]},
    {id:"t4u9-cp02", lesson:"t4u9-l2", level:1, q:"Farmers are given a 30-page consent form in formal legal English. Most of them read a different language, and they have ten minutes to sign. Which element of informed consent fails most clearly?", options:[
-     {t:"Information", why:"The information is there, all 30 pages of it. The problem is whether people can understand it."},
-     {t:"Comprehension", ok:true, why:"Comprehension means information explained so that people can understand it: in their language, at their reading level, with time to ask questions."},
+     {t:"Information", why:"The farmers do get the information, all 30 pages of it. The problem is whether they can understand it."},
+     {t:"Comprehension", ok:true, why:"Comprehension means that people can understand the information. They need it in their own language and at their reading level, with time to ask questions."},
      {t:"Debriefing", why:"Debriefing comes after a study that used approved deception. It isn’t one of the three elements of consent."},
-     {t:"Confidentiality", why:"Confidentiality is about protecting what participants share, and nothing here is about that. The three elements of consent are information, comprehension and voluntariness."}]},
+     {t:"Confidentiality", why:"Confidentiality is about protecting what participants share, and the problem here is a different one. The three elements of consent are information, comprehension and voluntariness."}]},
    {id:"t4u9-cp03", lesson:"t4u9-l3", level:1, q:"An information sheet for face-to-face interviews says, “Your answers will be anonymous.” What is the accurate promise to make instead?", options:[
-     {t:"“Anonymous” is correct, because names won’t be published", why:"Anonymity means nobody, not even the researcher, can link answers to a person. The interviewer has met each participant."},
-     {t:"No promise is needed, because the data will be pseudonymized", why:"Participants should be told plainly how their information is protected. Pseudonymized data can still be re-linked with the key."},
-     {t:"“Confidential”: who said what is known but kept private", ok:true, why:"An interview study is almost never anonymous. Confidentiality is the promise you can truthfully make, perhaps with an anonymized dataset later."},
-     {t:"“Anonymous” is correct if the recordings are encrypted", why:"Encryption protects data from outsiders. The people who hold the key can still see who is who."}]},
+     {t:"“Anonymous” is correct, because names won’t be published", why:"Anonymity means that nobody can link the answers to a person, not even the researcher. This interviewer has met every participant."},
+     {t:"No promise is needed, because the data will be pseudonymized", why:"Participants should be told in plain words how their information is protected. Pseudonymized data can still be re-linked with the key."},
+     {t:"“Confidential”: who said what is known but kept private", ok:true, why:"An interview study is almost never anonymous, because the interviewer knows who said what. You can truthfully promise to keep it confidential, and perhaps make an anonymized dataset later."},
+     {t:"“Anonymous” is correct if the recordings are encrypted", why:"Encryption protects the recordings from outsiders. The people who hold the key can still see who is who."}]},
    {id:"t4u9-cp04", lesson:"t4u9-l3", level:2, q:"Kalani’s information sheet promised that nobody could be identified. Her results table includes one cell: **District D, aged 80+: 1 respondent, treated for depression**. What should she do?", options:[
-     {t:"Nothing: the table contains no names", why:"Small cells are a classic weak point. Anyone who knows District D may know who the one person over 80 is."},
-     {t:"Nothing: the survey collected no names, so it stays anonymous", why:"Even with anonymous collection, a published table can single someone out. That would break her promise."},
-     {t:"Delete that respondent from the whole study", why:"There’s no need to lose the data. Changing how the table is shown solves the problem."},
-     {t:"Merge groups or suppress small counts so no one stands out", ok:true, why:"Statistical agencies suppress small counts for this reason. Combining categories keeps the promise she made in the consent information."}]},
+     {t:"Nothing: the table contains no names", why:"Very small cells like this one are a well-known weak point in tables. Anyone who knows District D may know who the one person over 80 is."},
+     {t:"Nothing: the survey collected no names, so it stays anonymous", why:"Even if no names were collected, a published table can point to one person. Then Kalani would break her promise."},
+     {t:"Delete that respondent from the whole study", why:"Kalani doesn’t have to lose the data. She can solve the problem by changing how the table shows it."},
+     {t:"Merge groups or suppress small counts so no one stands out", ok:true, why:"Statistical agencies suppress small counts for the same reason. If Kalani combines categories, she keeps the promise she made in the consent information."}]},
    {id:"t4u9-cp05", lesson:"t4u9-l4", level:2, q:"After seeing his results, a researcher secretly deletes three participants whose scores didn’t fit his hypothesis, and doesn’t report it. Under the US ORI definitions, what is this?", options:[
-     {t:"Fabrication", why:"Fabrication means making up data or results. These participants were real; their data were removed."},
-     {t:"Plagiarism", why:"Plagiarism is using others’ ideas, results or words without credit. Nothing here is taken from someone else."},
-     {t:"Falsification", ok:true, why:"Falsification includes changing or leaving out data so that the research is not accurately represented. Secretly deleting inconvenient participants is a standard example."},
-     {t:"An honest mistake", why:"An honest error is a mistake you didn’t intend. Deleting data because it didn’t fit, and hiding it, is deliberate."}]},
+     {t:"Fabrication", why:"Fabrication means making up data or results. These participants were real, but he removed their data."},
+     {t:"Plagiarism", why:"Plagiarism means using other people’s ideas, results or words without credit. This researcher didn’t take anything from someone else."},
+     {t:"Falsification", ok:true, why:"Falsification includes changing or leaving out data so that the research isn’t represented accurately. Secretly deleting participants who don’t fit is a standard example."},
+     {t:"An honest mistake", why:"You don’t intend an honest error. He deleted the data on purpose because it didn’t fit, and he hid it."}]},
    {id:"t4u9-cp06", lesson:"t4u9-l4", level:2, q:"A PhD student ran all the data analysis and drafted half of a paper, but her name is left off the author list. What is this problem called?", options:[
-     {t:"Ghost authorship", ok:true, why:"Ghost authorship leaves out someone who did substantial work. Her contributions meet the authorship criteria if she also approves the final version and accepts accountability."},
-     {t:"Guest authorship", why:"Gift (guest) authorship is the opposite: adding someone who didn’t contribute."},
-     {t:"HARKing", why:"HARKing is presenting a hypothesis made up after the results as if it were predicted. It isn’t about who is credited."},
-     {t:"Salami slicing", why:"Salami slicing is splitting one study into many small papers. It isn’t about who is listed."}]},
+     {t:"Ghost authorship", ok:true, why:"Ghost authorship leaves out someone who did substantial work. She meets the authorship criteria if she also approves the final version and accepts accountability."},
+     {t:"Guest authorship", why:"Guest (or gift) authorship is the opposite. It means adding someone who didn’t contribute."},
+     {t:"HARKing", why:"HARKing means making up a hypothesis after you’ve seen the results and presenting it as if you’d predicted it. It has nothing to do with who gets credit."},
+     {t:"Salami slicing", why:"Salami slicing means splitting one study into many small papers. It has nothing to do with who is listed."}]},
    {id:"t4u9-cp07", lesson:"t4u9-l5", level:2, q:"Ji-ho writes in English as a second language. An AI-text detector flags his essay, which he wrote himself, as “likely AI-generated”. What is accurate?", options:[
-     {t:"The flag proves he used AI", why:"Detectors are unreliable. A flag is not proof."},
-     {t:"He should add some mistakes on purpose so detectors don’t flag him", why:"Trying to avoid detection is the wrong goal. Honest disclosure, and keeping drafts and notes, protect him far better."},
-     {t:"A flag isn’t proof; detectors misjudge second-language writing", ok:true, why:"Research has found detectors wrongly flag human writing, particularly by people writing in a second language. Honest disclosure protects writers far better."},
-     {t:"Detectors are reliable once a text is long enough", why:"Length doesn’t make detectors reliable. Their errors on human writing are a known problem, so a flag is never proof."}]},
+     {t:"The flag proves he used AI", why:"Detectors are unreliable, so a flag doesn’t prove anything."},
+     {t:"He should add some mistakes on purpose so detectors don’t flag him", why:"He shouldn’t aim to avoid the detector. He’s much better protected if he’s open about any help he used and keeps his drafts and notes."},
+     {t:"A flag isn’t proof; detectors misjudge second-language writing", ok:true, why:"Research has found that detectors wrongly flag human writing, particularly by people writing in a second language. Ji-ho is much better protected if he’s open about how he works."},
+     {t:"Detectors are reliable once a text is long enough", why:"A longer text doesn’t make a detector reliable. We know that detectors get human writing wrong, so a flag is never proof."}]},
    {id:"t4u9-cp08", lesson:"t4u9-l5", level:3, q:"An AI tool writes: “Okoro (2021) found that peer tutoring halves school dropout.” Mehmet resolves the DOI it gave, and it leads to a real 2021 paper by Okoro on peer tutoring. What should he do next?", options:[
-     {t:"Cite it now: the DOI works, so the reference is fully verified", why:"A real paper is only half the check. AI tools can attach real references to claims those papers don’t make."},
-     {t:"Ask the AI tool to confirm that the paper says this", why:"Asking the AI again isn’t independent checking. The paper itself is the evidence."},
-     {t:"Cite the AI tool as the source of the claim", why:"The AI is not a source for the finding. Either the paper supports the claim, or the claim shouldn’t be used."},
-     {t:"Open the paper and check it really reports that finding", ok:true, why:"The routine is: find it independently, resolve the DOI, open the source, and check the claim. Summaries can reverse findings or merge two papers."}]},
+     {t:"Cite it now: the DOI works, so the reference is fully verified", why:"It’s only half the check to find out that the paper is real. AI tools can attach a real reference to a claim that the paper doesn’t make."},
+     {t:"Ask the AI tool to confirm that the paper says this", why:"If Mehmet asks the AI again, he isn’t checking independently. He needs evidence from the paper itself."},
+     {t:"Cite the AI tool as the source of the claim", why:"The AI isn’t a source for this finding. If the paper doesn’t support the claim, Mehmet shouldn’t use it."},
+     {t:"Open the paper and check it really reports that finding", ok:true, why:"Find the paper independently, resolve the DOI, open the source and check the claim. AI summaries can reverse a finding or mix two papers together."}]},
    {id:"t4u9-cp09", lesson:"t4u9-l2", level:3, q:"A colleague recruits a lecturer’s students for an anonymous survey about cheating. The lecturer then adds 5% to the course grade of each student who took part. What problem remains?", options:[
-     {t:"None: once a colleague recruits, any reward is acceptable", why:"Separate recruitment helps, but the reward still comes from the person who grades them. A dependent relationship can pressure people whoever does the asking."},
-     {t:"A grade bonus from the person who grades them pressures students to join", ok:true, why:"A dependent relationship threatens voluntariness. A bonus on the course grade, given by their own lecturer, can work as undue influence and penalizes students who say no."},
-     {t:"Cheating is too sensitive a topic for students ever to be asked about", why:"Sensitive topics can be studied with care: consent, confidentiality or anonymity, and support. The problem here is the reward, not the topic."},
-     {t:"The bonus should be raised to 10% so that more students take part", why:"A bigger reward makes undue influence worse, not better. More pressure means a less free choice."}]},
+     {t:"None: once a colleague recruits, any reward is acceptable", why:"It helps that a colleague recruits, but the reward still comes from the person who grades the students. They depend on the lecturer, so they can feel pressure whoever asks them."},
+     {t:"A grade bonus from the person who grades them pressures students to join", ok:true, why:"The students depend on their lecturer, so it’s harder for them to choose freely. A bonus on the course grade can work as undue influence, and it penalizes students who say no."},
+     {t:"Cheating is too sensitive a topic for students ever to be asked about", why:"You can study sensitive topics with care, if you have consent, confidentiality or anonymity, and support. The problem here is the reward."},
+     {t:"The bonus should be raised to 10% so that more students take part", why:"A bigger reward makes the undue influence worse. The more pressure students feel, the less freely they choose."}]},
    {id:"t4u9-cp10", lesson:"t4u9-l3", level:3, q:"Rafael replaced names in his survey data with codes. He keeps the code list, and the files are encrypted. He plans to post the data publicly, described as “anonymous”. What is accurate?", options:[
-     {t:"The data are anonymous, because the files are encrypted", why:"Encryption protects data from outsiders. It doesn’t make anyone unidentifiable to people who hold the key."},
-     {t:"The data are anonymous under the GDPR, because codes replace the names", why:"Replacing names with codes, with a key kept, is pseudonymization. For Rafael, the data are still personal data."},
-     {t:"They are pseudonymized, not anonymous, while he keeps the code list", ok:true, why:"While a key exists, the data can be re-linked. Sharing depends on consent, the law and re-identification risk: “as open as possible, as closed as necessary”."},
-     {t:"Research data should never be shared", why:"Sharing is valuable when consent, law and risk allow it. Sensitive data can even be FAIR under restricted access."}]},
+     {t:"The data are anonymous, because the files are encrypted", why:"Encryption protects the data from outsiders. The people who hold the key can still identify everyone."},
+     {t:"The data are anonymous under the GDPR, because codes replace the names", why:"When you replace names with codes and keep the key, it’s called pseudonymization. For Rafael, the data are still personal data."},
+     {t:"They are pseudonymized, not anonymous, while he keeps the code list", ok:true, why:"As long as a key exists, the data can be re-linked. Whether Rafael can share them depends on consent, the law and the risk of re-identification. The rule is “as open as possible, as closed as necessary”."},
+     {t:"Research data should never be shared", why:"It’s valuable to share data when consent, law and risk allow it. Even sensitive data can be FAIR if access is restricted."}]},
    {id:"t4u9-cp11", lesson:"t4u9-l5", level:3, q:"Joon has no preregistered plan. He asks an AI tool to try different outcomes and exclusions until one analysis gives p < 0.05, and plans to report only that one. What is the right view?", options:[
-     {t:"It’s fine: the AI chose the analysis, so he isn’t responsible for it", why:"Responsibility can’t be delegated to a tool. Whatever ends up in the paper is his claim."},
-     {t:"It’s fine as long as he discloses that he used AI", why:"Disclosure is needed, but it doesn’t fix the problem. Trying analyses until one “works” and reporting only that one is p-hacking."},
-     {t:"It’s fine because p < 0.05 shows the effect is real", why:"When many analyses are tried, a “significant” result is much easier to get by chance."},
-     {t:"It’s p-hacking; he must report all the analyses he tried", ok:true, why:"Exploration isn’t wrong; presenting it as confirmation is. He remains responsible for the analysis, whoever or whatever ran it."}]},
+     {t:"It’s fine: the AI chose the analysis, so he isn’t responsible for it", why:"Joon can’t hand over his responsibility to a tool. If it’s in his paper, he’s the one claiming it."},
+     {t:"It’s fine as long as he discloses that he used AI", why:"Joon does need to disclose it, but that doesn’t fix the problem. If you try analyses until one “works” and report only that one, it’s p-hacking."},
+     {t:"It’s fine because p < 0.05 shows the effect is real", why:"When you try many analyses, it’s much easier to get a “significant” result by chance."},
+     {t:"It’s p-hacking; he must report all the analyses he tried", ok:true, why:"Joon may explore his data, but he can’t present the result as if he’d confirmed something. He’s responsible for the analysis, whoever or whatever ran it."}]},
    {id:"t4u9-cp12", lesson:"t4u9-l1", level:2, q:"Kemal says: “The Nuremberg Code covers consent, so my interview study doesn’t need an ethics committee.” What is the best reply?", options:[
-     {t:"He is right: the Nuremberg Code covers all research with people", why:"The Code was never clearly given legal force, and it had no independent review. Later standards added review."},
-     {t:"Committee review is only needed for medical trials", why:"Ethics review covers research with people or their identifiable data in many fields, including interview studies."},
-     {t:"He can start now and apply for approval later", why:"Never recruit or collect data before approval. Data collected without it may be unusable."},
-     {t:"No: later standards such as Helsinki added committee review", ok:true, why:"The Declaration of Helsinki’s revisions added review by an independent research ethics committee before research begins. Written principles needed independent review to support them."}]},
+     {t:"He is right: the Nuremberg Code covers all research with people", why:"The Code was never clearly given legal force, and it didn’t include independent review. Later standards added that."},
+     {t:"Committee review is only needed for medical trials", why:"Many fields need ethics review, not only medicine. It covers research with people or their identifiable data, and that includes interview studies."},
+     {t:"He can start now and apply for approval later", why:"Never recruit people or collect data before you have approval. You may not be able to use data collected without it."},
+     {t:"No: later standards such as Helsinki added committee review", ok:true, why:"The Code’s principles needed independent review to support them. Revisions of the Declaration of Helsinki added this: an independent ethics committee has to review the research before it begins."}]},
   ],
   codex:[
    {id:"ethics-history", title:"How research ethics began", aka:["Nuremberg Code","Declaration of Helsinki","Tuskegee","Henrietta Lacks","HeLa"], tags:["research","ethics","history"],
@@ -1176,248 +1176,248 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t4u9-q01", lesson:"t4u9-l1", level:1, q:"What does the first point of the Nuremberg Code (1947) say?", options:[
-     {t:"The voluntary consent of the human subject is absolutely essential.", ok:true, why:"That is its first and longest point, written after the Doctors’ Trial."},
-     {t:"All research must be approved by a national government.", why:"The Code doesn’t require government approval. Independent committee review came later, through other documents."},
-     {t:"Research must always benefit the participant directly.", why:"The Code asks for results that are valuable to society. They do not have to benefit each participant directly."},
-     {t:"Results must be published within a year.", why:"Publication timing isn’t part of the Code."}
+     {t:"The voluntary consent of the human subject is absolutely essential.", ok:true, why:"This is the first and longest point of the Code, which was written after the Doctors’ Trial."},
+     {t:"All research must be approved by a national government.", why:"The Code doesn’t ask for government approval. Review by independent committees came later, in other documents."},
+     {t:"Research must always benefit the participant directly.", why:"The Code asks for results that are valuable to society. They don’t have to benefit each participant directly."},
+     {t:"Results must be published within a year.", why:"The Code doesn’t say when results have to be published."}
    ]},
    {id:"t4u9-q02", lesson:"t4u9-l1", level:1, q:"Which three principles does the Belmont Report (1979) set out?", options:[
-     {t:"Respect for persons, beneficence, justice", ok:true, why:"These are the report’s three basic ethical principles."},
-     {t:"Consent, confidentiality, publication", why:"Consent is one way to apply respect for persons. Confidentiality and publication are not among the three principles."},
-     {t:"Reliability, honesty, respect, accountability", why:"Those are the four principles of Europe’s research integrity code (ALLEA)."},
-     {t:"Findable, accessible, interoperable, reusable", why:"Those are the FAIR principles for data."}
+     {t:"Respect for persons, beneficence, justice", ok:true, why:"The report calls these its three basic ethical principles."},
+     {t:"Consent, confidentiality, publication", why:"Consent is one way to apply respect for persons. Confidentiality and publication aren’t among the three principles."},
+     {t:"Reliability, honesty, respect, accountability", why:"These four principles come from Europe’s research integrity code (ALLEA)."},
+     {t:"Findable, accessible, interoperable, reusable", why:"These are the FAIR principles, which are about data."}
    ]},
    {id:"t4u9-q03", lesson:"t4u9-l1", level:1, q:"Which statement about the US Public Health Service study at Tuskegee is accurate?", options:[
-     {t:"It ran until 1972, and the men weren’t offered penicillin even once it was standard.", ok:true, why:"Correct, according to the CDC’s history of the study. It ran from 1932 to 1972. Penicillin became the treatment of choice, but the men with syphilis were not offered it."},
-     {t:"It ended in 1947 when the Nuremberg Code was published.", why:"It continued for 25 more years and ended only after a 1972 news report."},
-     {t:"The men gave full informed consent at the start, but were later not told about penicillin.", why:"Informed consent was never collected; the men were told they were being treated for “bad blood”."},
-     {t:"It was a secret study that was never acknowledged by the US government.", why:"A federal panel judged the study unjustified in 1972. There was a settlement in 1974 and a formal presidential apology in 1997."}
+     {t:"It ran until 1972, and the men weren’t offered penicillin even once it was standard.", ok:true, why:"The CDC’s history of the study says that it ran from 1932 to 1972. Penicillin became the treatment of choice, but the men with syphilis weren’t offered it."},
+     {t:"It ended in 1947 when the Nuremberg Code was published.", why:"The study went on for 25 more years and ended only after a news report in 1972."},
+     {t:"The men gave full informed consent at the start, but were later not told about penicillin.", why:"The researchers never collected informed consent. They told the men they were being treated for “bad blood”."},
+     {t:"It was a secret study that was never acknowledged by the US government.", why:"A federal panel judged the study unjustified in 1972. A settlement followed in 1974, and the president formally apologized in 1997."}
    ]},
    {id:"t4u9-q04", lesson:"t4u9-l1", level:1, q:"When was the Declaration of Helsinki most recently revised?", options:[
      {t:"October 2024", ok:true, why:"The World Medical Association adopted the latest revision at its General Assembly in Helsinki in October 2024."},
-     {t:"1964", why:"1964 is when it was first adopted."},
-     {t:"1979", why:"1979 is the year of the Belmont Report, a different document."},
-     {t:"It has never been revised.", why:"It has been revised many times."}
+     {t:"1964", why:"The declaration was first adopted in 1964, but it has been revised since then."},
+     {t:"1979", why:"1979 is the year of the Belmont Report, which is a different document."},
+     {t:"It has never been revised.", why:"The declaration has been revised many times."}
    ]},
    {id:"t4u9-q05", lesson:"t4u9-l1", level:3, q:"A health charity plans to test a new app only with people living in one low-income housing development, because they are easy to reach and unlikely to complain. Which Belmont principle is most clearly at risk?", options:[
-     {t:"Justice", ok:true, why:"Belmont warns about this injustice: choosing participants because they are convenient or less able to object, so that one group carries the burden."},
-     {t:"Respect for persons", why:"Consent could still be properly obtained. The core problem is who was selected and why."},
-     {t:"Beneficence", why:"The app’s risks aren’t described. The described problem is the unfair choice of participants."},
-     {t:"Accountability", why:"Accountability is an ALLEA integrity principle, not one of Belmont’s three."}
+     {t:"Justice", ok:true, why:"Belmont warns about this injustice. If you choose people because they’re convenient or less able to object, one group carries the burden."},
+     {t:"Respect for persons", why:"The charity could still get proper consent. The main problem is which people it chose, and why."},
+     {t:"Beneficence", why:"We don’t know anything about the app’s risks. The problem described here is that the participants were chosen unfairly."},
+     {t:"Accountability", why:"Accountability is an ALLEA integrity principle. It isn’t one of Belmont’s three."}
    ]},
    {id:"t4u9-q06", lesson:"t4u9-l1", level:2, q:"Priya says: “My survey is low-risk, so ethics doesn’t apply.” What’s the best reply?", options:[
-     {t:"Low-risk studies may get lighter review, but ethics still applies.", ok:true, why:"Right. Consent, privacy and honesty still matter. Risk changes how much review is needed, not whether ethics applies."},
+     {t:"Low-risk studies may get lighter review, but ethics still applies.", ok:true, why:"Priya still has to think about consent, privacy and honesty. When the risk is low, her study may need less review, but ethics applies to every study."},
      {t:"She’s right: only medical research needs to think about ethics at all.", why:"Social research, surveys and online studies all raise ethical questions about consent and privacy."},
-     {t:"She needs the same full review as a drug trial.", why:"Most systems scale review to risk; a low-risk survey usually has a lighter route."},
-     {t:"Ethics only matters if participants are paid.", why:"Payment is one issue among many; it doesn’t decide whether ethics applies."}
+     {t:"She needs the same full review as a drug trial.", why:"In most systems, the amount of review depends on the risk. There’s usually a lighter route for a low-risk survey."},
+     {t:"Ethics only matters if participants are paid.", why:"Payment is only one of many issues. Ethics applies whether you pay people or not."}
    ]},
    {id:"t4u9-q07", lesson:"t4u9-l1", level:2, q:"What happened to Henrietta Lacks’s cells in 1951?", options:[
-     {t:"They were taken without her knowledge or consent and grown continuously in a lab.", ok:true, why:"Correct, as described by the US NIH. They were taken during her cancer treatment and became the first human cells grown continuously in a lab."},
-     {t:"She donated them for research after signing a consent form that explained their use.", why:"There was no consent; the samples were taken without her knowledge."},
-     {t:"They were used only once, in a single study.", why:"HeLa cells have been used in a vast number of studies worldwide."},
-     {t:"They were taken as part of the study at Tuskegee.", why:"They were taken at Johns Hopkins Hospital in Baltimore, unrelated to the Tuskegee study."}
+     {t:"They were taken without her knowledge or consent and grown continuously in a lab.", ok:true, why:"The US NIH describes it this way. The cells were taken during her cancer treatment and became the first human cells grown continuously in a lab."},
+     {t:"She donated them for research after signing a consent form that explained their use.", why:"Henrietta Lacks didn’t give consent. The samples were taken without her knowledge."},
+     {t:"They were used only once, in a single study.", why:"HeLa cells have been used in a huge number of studies around the world."},
+     {t:"They were taken as part of the study at Tuskegee.", why:"The cells were taken at Johns Hopkins Hospital in Baltimore, and this had nothing to do with the Tuskegee study."}
    ]},
    {id:"t4u9-q08", lesson:"t4u9-l1", level:3, q:"Ana is writing an essay on research ethics history. Which sentence is written most accurately and respectfully?", options:[
-     {t:"“The US Public Health Service withheld effective treatment from Black men with syphilis in its study at Tuskegee, without their informed consent.”", ok:true, why:"It names the responsible institution, states the facts precisely and doesn’t blame the men."},
-     {t:"“The Tuskegee men agreed to be experimented on.”", why:"This is inaccurate, because they never gave informed consent. It also puts the responsibility on the people who were harmed."},
-     {t:"“Tuskegee Institute ran an experiment on its own students.”", why:"Inaccurate: the US Public Health Service ran the study with the institute, and the participants were local men, not students."},
-     {t:"“The Tuskegee subjects were a useful natural experiment.”", why:"This treats people who were harmed as material and ignores the ethical violation."}
+     {t:"“The US Public Health Service withheld effective treatment from Black men with syphilis in its study at Tuskegee, without their informed consent.”", ok:true, why:"This sentence names the institution that was responsible, gets the facts right and doesn’t blame the men."},
+     {t:"“The Tuskegee men agreed to be experimented on.”", why:"This sentence is inaccurate, because the men never gave informed consent. It also puts the responsibility on the people who were harmed."},
+     {t:"“Tuskegee Institute ran an experiment on its own students.”", why:"The facts are wrong here. The US Public Health Service ran the study with the institute, and the participants were local men, not students."},
+     {t:"“The Tuskegee subjects were a useful natural experiment.”", why:"This sentence talks about people who were harmed as if they were material, and it ignores the ethical violation."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t4u9-q09", lesson:"t4u9-l2", level:1, q:"According to the Belmont Report, informed consent has which three elements?", options:[
-     {t:"Information, comprehension, voluntariness", ok:true, why:"All three must be present for consent to be informed."},
-     {t:"Signature, witness, date", why:"These are features of some forms, not the ethical elements of consent."},
-     {t:"Risk, benefit, payment", why:"Risks and benefits are part of the information, but these aren’t Belmont’s three elements."},
-     {t:"Respect, beneficence, justice", why:"These are Belmont’s three principles, not the elements of consent."}
+     {t:"Information, comprehension, voluntariness", ok:true, why:"Consent is informed only when all three are present."},
+     {t:"Signature, witness, date", why:"You’ll find these on some forms, but they aren’t the ethical elements of consent."},
+     {t:"Risk, benefit, payment", why:"Risks and benefits are part of the information people need, but these three aren’t Belmont’s elements of consent."},
+     {t:"Respect, beneficence, justice", why:"These are Belmont’s three principles. The question asks for the elements of consent."}
    ]},
    {id:"t4u9-q10", lesson:"t4u9-l2", level:1, q:"In Canada, what is the research ethics review body usually called?", options:[
-     {t:"Research ethics board (REB)", ok:true, why:"Canada’s TCPS 2 uses the term REB."},
-     {t:"Institutional review board (IRB)", why:"IRB is the US term."},
-     {t:"Human research ethics committee (HREC)", why:"HREC is the Australian term."},
-     {t:"Data protection authority", why:"That’s a regulator for personal data, not a research ethics review body."}
+     {t:"Research ethics board (REB)", ok:true, why:"Canada’s TCPS 2 calls it an REB."},
+     {t:"Institutional review board (IRB)", why:"In the United States, it’s called an IRB."},
+     {t:"Human research ethics committee (HREC)", why:"In Australia, it’s called an HREC."},
+     {t:"Data protection authority", why:"A data protection authority makes sure that the rules for personal data are followed. It doesn’t review research ethics."}
    ]},
    {id:"t4u9-q11", lesson:"t4u9-l2", level:2, q:"Which of these is most likely to be **undue influence**?", options:[
-     {t:"A month’s wages for a risky study, offered to people struggling financially", ok:true, why:"A reward so large it could lead people to accept risks they otherwise wouldn’t is undue influence."},
-     {t:"A small shopping voucher to thank people for giving up 30 minutes for an interview", why:"Modest compensation for time is usually acceptable."},
-     {t:"Reimbursing bus fares to the study site", why:"Covering costs removes a barrier; it doesn’t distort judgment."},
-     {t:"Sending a summary of results to participants", why:"Sharing results is good practice, not pressure."}
+     {t:"A month’s wages for a risky study, offered to people struggling financially", ok:true, why:"A reward this large could lead people to accept risks they otherwise wouldn’t, so it’s undue influence."},
+     {t:"A small shopping voucher to thank people for giving up 30 minutes for an interview", why:"It’s usually acceptable to give people something modest for their time."},
+     {t:"Reimbursing bus fares to the study site", why:"If you cover people’s costs, it’s easier for them to take part, and it doesn’t affect their judgment."},
+     {t:"Sending a summary of results to participants", why:"It’s good practice to share the results with participants, and it doesn’t put pressure on anyone."}
    ]},
    {id:"t4u9-q12", lesson:"t4u9-l2", level:3, q:"Mei, a manager, wants to survey her own team about workplace stress. What change most improves voluntariness?", options:[
-     {t:"Have someone without authority over the team run it anonymously.", ok:true, why:"They should also state that taking part or not won’t affect anyone’s job. Removing the manager from recruitment and identification protects people’s freedom to say no and to answer honestly."},
-     {t:"Send the survey from her own email and ask people to reply by Friday.", why:"A deadline from one’s manager adds pressure; replies by email aren’t anonymous."},
-     {t:"Make the survey compulsory so the results are complete.", why:"Compulsory participation isn’t voluntary consent."},
-     {t:"Offer a day off only to those who take part.", why:"A sizeable reward from one’s manager pressures people and singles out those who decline."}
+     {t:"Have someone without authority over the team run it anonymously.", ok:true, why:"If their manager doesn’t recruit them or know who answered, people can say no more easily and answer honestly. They should also be told that taking part or not won’t affect their job."},
+     {t:"Send the survey from her own email and ask people to reply by Friday.", why:"A deadline from your own manager adds pressure, and replies by email aren’t anonymous."},
+     {t:"Make the survey compulsory so the results are complete.", why:"If people have to take part, their consent isn’t voluntary."},
+     {t:"Offer a day off only to those who take part.", why:"A day off is a big reward, and it comes from their manager. People would feel pressured, and everyone could see who said no."}
    ]},
    {id:"t4u9-q13", lesson:"t4u9-l2", level:2, q:"What must happen after a study that used approved deception?", options:[
-     {t:"Debriefing: telling participants the true purpose.", ok:true, why:"Participants are also offered the chance to withdraw their data. Debriefing is the standard condition attached to approved deception."},
-     {t:"Nothing, if the consent form was signed.", why:"Consent obtained under deception was incomplete, so debriefing is required."},
-     {t:"Participants must sign a confidentiality agreement.", why:"That isn’t a standard requirement; the duty is on the researcher to explain."},
-     {t:"The results must be kept secret.", why:"Results can be published; the requirement is to inform participants."}
+     {t:"Debriefing: telling participants the true purpose.", ok:true, why:"Debriefing is the standard condition when deception is approved. Participants also get the chance to withdraw their data."},
+     {t:"Nothing, if the consent form was signed.", why:"People agreed without knowing everything, so their consent wasn’t complete. They still need a debriefing."},
+     {t:"Participants must sign a confidentiality agreement.", why:"Participants don’t normally have to sign this. It’s the researcher who has a duty to explain."},
+     {t:"The results must be kept secret.", why:"The results can be published. What matters is that the participants are told."}
    ]},
    {id:"t4u9-q14", lesson:"t4u9-l2", level:3, q:"Oluwaseun wants to interview 12-year-olds about online gaming. Which consent plan fits most ethics rules?", options:[
-     {t:"A parent’s permission plus the child’s own assent, with the right to stop.", ok:true, why:"Children usually need both: a parent’s permission and their own agreement. Ask for the child’s assent in words they understand."},
-     {t:"Only the children’s agreement, since it is their own experience being studied.", why:"Most rules also require a parent’s or guardian’s permission for minors."},
-     {t:"Only the parents’ permission; children can’t decide.", why:"Children’s own assent is required too, respecting their developing autonomy."},
-     {t:"The school principal’s permission covers everyone.", why:"A school’s permission to access students doesn’t replace parents’ permission and children’s assent."}
+     {t:"A parent’s permission plus the child’s own assent, with the right to stop.", ok:true, why:"Children usually need a parent’s permission, and they also have to agree themselves. Ask for the child’s assent in words they understand."},
+     {t:"Only the children’s agreement, since it is their own experience being studied.", why:"For minors, most rules also require permission from a parent or guardian."},
+     {t:"Only the parents’ permission; children can’t decide.", why:"The children have to give their own assent too, because they’re learning to decide for themselves."},
+     {t:"The school principal’s permission covers everyone.", why:"A school can give Oluwaseun permission to contact its students. He still needs the parents’ permission and the children’s assent."}
    ]},
    {id:"t4u9-q15", lesson:"t4u9-l2", level:2, q:"Which statement about vulnerability in research is most accurate?", options:[
-     {t:"It often depends on the situation as well as on who the person is.", ok:true, why:"For example, a dependent relationship or a crisis. Guidelines such as India’s ICMR list vulnerability from the situation next to legal status and health conditions."},
-     {t:"Vulnerable people should always be excluded from research to protect them.", why:"Exclusion means they miss out on evidence about their own needs; safeguards are preferred."},
-     {t:"Only children can be vulnerable.", why:"Adults in many situations can be vulnerable too."},
-     {t:"Vulnerability is decided by the participant’s age alone.", why:"Age is one factor among many."}
+     {t:"It often depends on the situation as well as on who the person is.", ok:true, why:"For example, someone may depend on another person or be in a crisis. Guidelines such as India’s ICMR list vulnerability from the situation next to legal status and health conditions."},
+     {t:"Vulnerable people should always be excluded from research to protect them.", why:"If vulnerable people are left out, there’s no evidence about what they need. It’s better to include them with safeguards."},
+     {t:"Only children can be vulnerable.", why:"Adults can be vulnerable too, in many situations."},
+     {t:"Vulnerability is decided by the participant’s age alone.", why:"Age is only one of many factors."}
    ]},
    {id:"t4u9-q16", lesson:"t4u9-l2", level:3, q:"Lucía’s online survey says: “Once you press Submit, we can’t remove your answers, because we don’t know which are yours.” Why is this a good sentence to include?", options:[
-     {t:"It tells people honestly, before they agree, the limit of their right to withdraw.", ok:true, why:"People should know in advance what withdrawal can and can’t achieve."},
-     {t:"It stops people from withdrawing during the survey.", why:"People can still stop before submitting; the sentence only explains what happens after."},
-     {t:"It means she no longer needs ethics approval.", why:"Clear information is part of what the committee checks; it doesn’t replace review."},
-     {t:"It makes the data special category data.", why:"Special category depends on content, not on withdrawal rules."}
+     {t:"It tells people honestly, before they agree, the limit of their right to withdraw.", ok:true, why:"People should know before they agree what withdrawing can and can’t do."},
+     {t:"It stops people from withdrawing during the survey.", why:"People can still stop before they submit. The sentence only explains what happens after that."},
+     {t:"It means she no longer needs ethics approval.", why:"The committee checks whether the information is clear, but clear information doesn’t replace the review."},
+     {t:"It makes the data special category data.", why:"Data are special category because of what they’re about. The rules for withdrawing don’t change that."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"t4u9-q17", lesson:"t4u9-l3", level:1, q:"What is the difference between confidentiality and anonymity?", options:[
-     {t:"With confidentiality the researcher knows who said what; with anonymity no one does.", ok:true, why:"A researcher who promises confidentiality won’t reveal it; anonymous answers can’t be linked to a person at all. That is the key distinction."},
-     {t:"They mean the same thing.", why:"They make different promises; mixing them up can mislead participants."},
-     {t:"Anonymity means data are encrypted.", why:"Encryption protects stored data but doesn’t make it anonymous."},
+     {t:"With confidentiality the researcher knows who said what; with anonymity no one does.", ok:true, why:"With confidentiality, the researcher knows who you are and promises not to tell. With anonymity, the answers can’t be linked to a person at all."},
+     {t:"They mean the same thing.", why:"These are two different promises. If you mix them up, you can mislead participants."},
+     {t:"Anonymity means data are encrypted.", why:"Encryption protects stored data, but it doesn’t make the data anonymous."},
      {t:"Confidentiality applies only to medical research, and anonymity only to online surveys.", why:"Both can apply to any kind of research that collects information about people."}
    ]},
    {id:"t4u9-q18", lesson:"t4u9-l3", level:2, q:"A researcher replaces names with codes and keeps the code list on a separate encrypted drive. Under the GDPR, the coded data are…", options:[
-     {t:"Pseudonymized, and still personal data", ok:true, why:"A key exists that can re-link the data, so Recital 26 treats it as personal data."},
-     {t:"Anonymous, so the GDPR no longer applies", why:"Data are anonymous only if no one can reasonably re-identify people. Here a key exists."},
-     {t:"Special category data", why:"Special category depends on content such as health or religion, not on coding."},
-     {t:"Not data at all", why:"The coded records are still information about people."}
+     {t:"Pseudonymized, and still personal data", ok:true, why:"The code list is a key that can re-link the data, so Recital 26 treats them as personal data."},
+     {t:"Anonymous, so the GDPR no longer applies", why:"Data are anonymous only if nobody can reasonably re-identify people. Here a key exists."},
+     {t:"Special category data", why:"Special category data are about things like health or religion. Coding doesn’t make data special category."},
+     {t:"Not data at all", why:"The coded records still contain information about people."}
    ]},
    {id:"t4u9-q19", lesson:"t4u9-l3", level:1, q:"Which of these is special category data under the GDPR?", options:[
-     {t:"A participant’s religious beliefs", ok:true, why:"Religious or philosophical beliefs are listed in Article 9."},
-     {t:"A participant’s postal code", why:"It is personal data, but not a special category."},
-     {t:"A participant’s favorite food", why:"At most this is personal data, not a special category."},
-     {t:"A participant’s job title", why:"It is personal data, but not in the Article 9 list."}
+     {t:"A participant’s religious beliefs", ok:true, why:"Article 9 lists religious and philosophical beliefs as a special category."},
+     {t:"A participant’s postal code", why:"A postal code is personal data, but it isn’t a special category."},
+     {t:"A participant’s favorite food", why:"A favorite food is personal data at most. It isn’t a special category."},
+     {t:"A participant’s job title", why:"A job title is personal data, but it isn’t on the Article 9 list."}
    ]},
    {id:"t4u9-q20", lesson:"t4u9-l3", level:3, q:"Kenji’s anonymized spreadsheet lists: age 58, retired lighthouse keeper, island of 300 people, has a rare blood disorder. What is the main problem?", options:[
-     {t:"Together, the indirect identifiers point to one person.", ok:true, why:"Job, place and rare condition together can identify someone even without a name. So it isn’t really anonymous."},
-     {t:"Nothing: without a name, the data are already fully anonymous.", why:"Removing names isn’t enough when other details single someone out."},
-     {t:"Age should never be recorded.", why:"Age can be recorded; using bands (for example 50–59) reduces the risk."},
-     {t:"The file isn’t a CSV.", why:"File format doesn’t affect identifiability."}
+     {t:"Together, the indirect identifiers point to one person.", ok:true, why:"The job, the place and the rare condition together can show who this is, even without a name. So the data aren’t really anonymous."},
+     {t:"Nothing: without a name, the data are already fully anonymous.", why:"It isn’t enough to remove the names when other details point to one person."},
+     {t:"Age should never be recorded.", why:"You can record age. There’s less risk if you use bands (for example 50–59)."},
+     {t:"The file isn’t a CSV.", why:"The file format doesn’t change whether people can be identified."}
    ]},
    {id:"t4u9-q21", lesson:"t4u9-l3", level:1, q:"What do the letters of FAIR stand for?", options:[
-     {t:"Findable, Accessible, Interoperable, Reusable", ok:true, why:"From Wilkinson and colleagues’ 2016 principles."},
-     {t:"Free, Anonymous, Instant, Reliable", why:"These aren’t the FAIR principles; FAIR data needn’t be free, anonymous or instant."},
-     {t:"Fair, Accurate, Independent, Reviewed", why:"That isn’t what the acronym stands for."},
-     {t:"Filed, Archived, Indexed, Released", why:"That isn’t what the acronym stands for."}
+     {t:"Findable, Accessible, Interoperable, Reusable", ok:true, why:"The FAIR principles were published by Wilkinson and colleagues in 2016."},
+     {t:"Free, Anonymous, Instant, Reliable", why:"These aren’t the FAIR principles. FAIR data don’t have to be free, anonymous or instant."},
+     {t:"Fair, Accurate, Independent, Reviewed", why:"These words start with the right letters, but they aren’t the FAIR principles."},
+     {t:"Filed, Archived, Indexed, Released", why:"The letters stand for four other words."}
    ]},
    {id:"t4u9-q22", lesson:"t4u9-l3", level:2, q:"Which statement about FAIR data is correct?", options:[
-     {t:"Sensitive data can be FAIR, with public metadata and controlled access.", ok:true, why:"For example, access might be only under an agreement. FAIR isn’t the same as open: “as open as possible, as closed as necessary”."},
-     {t:"FAIR data must be freely downloadable by anyone, without any conditions.", why:"Accessible means a clear, standard route, which can include restrictions."},
+     {t:"Sensitive data can be FAIR, with public metadata and controlled access.", ok:true, why:"For example, people might get access only if they sign an agreement. FAIR data don’t have to be open. They should be “as open as possible, as closed as necessary”."},
+     {t:"FAIR data must be freely downloadable by anyone, without any conditions.", why:"Accessible means that there’s a clear, standard way to get the data. There can still be restrictions."},
      {t:"FAIR applies only to medical data.", why:"FAIR applies to research data in every field."},
-     {t:"FAIR means data are anonymized.", why:"FAIR is about findability and reuse, not identifiability."}
+     {t:"FAIR means data are anonymized.", why:"FAIR is about whether data can be found and reused, not about whether people can be identified."}
    ]},
    {id:"t4u9-q23", lesson:"t4u9-l3", level:3, q:"Fatima plans to store interview recordings on her personal phone and a free file-sharing app until her project ends. What is the best advice?", options:[
-     {t:"Move them to secure institutional storage and set a deletion date.", ok:true, why:"Secure storage means access control and encryption. The deletion date goes in her data management plan. The GDPR principles of integrity and confidentiality, and of storage limitation, call for secure storage and planned deletion."},
-     {t:"It’s fine if her phone has a passcode.", why:"A passcode helps, but a free sharing app and a personal phone may not meet her consent promises or institutional rules."},
-     {t:"Email the files to herself for backup.", why:"Email copies spread sensitive data to more places, often unencrypted."},
-     {t:"Delete the recordings immediately after each interview, before transcribing them.", why:"She may need them for transcription and checking; the point is secure storage and planned deletion."}
+     {t:"Move them to secure institutional storage and set a deletion date.", ok:true, why:"Secure storage has access control and encryption. The GDPR principles of integrity and confidentiality, and of storage limitation, ask for secure storage and planned deletion. Fatima should put the deletion date in her data management plan."},
+     {t:"It’s fine if her phone has a passcode.", why:"A passcode helps. But a personal phone and a free sharing app may not meet her consent promises or her institution’s rules."},
+     {t:"Email the files to herself for backup.", why:"If Fatima emails the files, she spreads sensitive data to more places, and often it isn’t encrypted there."},
+     {t:"Delete the recordings immediately after each interview, before transcribing them.", why:"She may need the recordings to transcribe them and check her work. She should store them securely and plan when to delete them."}
    ]},
    {id:"t4u9-q24", lesson:"t4u9-l3", level:2, q:"Which is an example of data minimization in a survey?", options:[
-     {t:"Asking for an age band instead of date of birth", ok:true, why:"The research question only needs age groups. Collecting only what the question needs is data minimization."},
-     {t:"Collecting full addresses in case they are useful later", why:"“Just in case” collection is what minimization rules out."},
-     {t:"Encrypting the survey database", why:"That’s security (integrity and confidentiality), a different principle."},
-     {t:"Keeping data forever for future research", why:"That conflicts with storage limitation unless justified and safeguarded."}
+     {t:"Asking for an age band instead of date of birth", ok:true, why:"The research question only needs age groups, so the survey doesn’t ask for more. This is data minimization."},
+     {t:"Collecting full addresses in case they are useful later", why:"Data minimization means that you don’t collect data “just in case”."},
+     {t:"Encrypting the survey database", why:"Encrypting the database is about security (integrity and confidentiality), which is a different principle."},
+     {t:"Keeping data forever for future research", why:"Keeping data forever goes against storage limitation, unless there’s a good reason and there are safeguards."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t4u9-q25", lesson:"t4u9-l4", level:1, q:"What does FFP stand for in research integrity?", options:[
      {t:"Fabrication, falsification, plagiarism", ok:true, why:"These are the three core forms of research misconduct."},
-     {t:"Funding, findings, publication", why:"That isn’t what FFP means."},
-     {t:"False positives, false negatives, p-values", why:"These are statistical terms, not the misconduct categories."},
-     {t:"Findable, fair, published", why:"That isn’t what FFP means."}
+     {t:"Funding, findings, publication", why:"These words start with the right letters, but FFP stands for something else."},
+     {t:"False positives, false negatives, p-values", why:"These are terms from statistics, not kinds of misconduct."},
+     {t:"Findable, fair, published", why:"FFP stands for three other words."}
    ]},
    {id:"t4u9-q26", lesson:"t4u9-l4", level:2, q:"Which situation is NOT research misconduct under the US ORI definition?", options:[
-     {t:"A researcher finds a coding error after publication and publishes a correction.", ok:true, why:"Misconduct excludes honest error; correcting it is responsible practice."},
-     {t:"A researcher invents data for missing participants.", why:"That is fabrication."},
-     {t:"A researcher edits an image to hide an inconvenient result.", why:"That is falsification."},
-     {t:"A researcher copies paragraphs from another paper without credit.", why:"That is plagiarism."}
+     {t:"A researcher finds a coding error after publication and publishes a correction.", ok:true, why:"An honest error isn’t misconduct, and it’s responsible to correct it."},
+     {t:"A researcher invents data for missing participants.", why:"Inventing data is fabrication, so it’s misconduct."},
+     {t:"A researcher edits an image to hide an inconvenient result.", why:"Editing an image to hide a result is falsification, so it’s misconduct."},
+     {t:"A researcher copies paragraphs from another paper without credit.", why:"Copying without credit is plagiarism, so it’s misconduct."}
    ]},
    {id:"t4u9-q27", lesson:"t4u9-l4", level:3, q:"Tomás runs his analysis with and without outliers, with three different outcome measures and with two sets of control variables, then reports only the version with p = 0.03. What is this?", options:[
-     {t:"P-hacking: choosing the analysis to report because it was significant.", ok:true, why:"The other analyses are hidden. If you choose among many analyses by their results, you get more false positives."},
-     {t:"Good practice: he was thorough and checked his results in several ways.", why:"Trying alternatives is fine if all are reported; hiding them is the problem."},
-     {t:"Fabrication.", why:"He didn’t invent data; this is a questionable practice, not fabrication."},
-     {t:"HARKing.", why:"HARKing means presenting a post hoc hypothesis (one made after the results) as if it were predicted. This case is about choosing analyses."}
+     {t:"P-hacking: choosing the analysis to report because it was significant.", ok:true, why:"Tomás hides the other analyses. If you try many analyses and choose one by its result, you get more false positives."},
+     {t:"Good practice: he was thorough and checked his results in several ways.", why:"It’s fine to try different analyses if you report all of them. The problem is that Tomás hides them."},
+     {t:"Fabrication.", why:"Tomás didn’t invent any data. What he did is a questionable practice, but it isn’t fabrication."},
+     {t:"HARKing.", why:"HARKing means presenting a post hoc hypothesis (one made after the results) as if you’d predicted it. Tomás’s case is about choosing analyses."}
    ]},
    {id:"t4u9-q28", lesson:"t4u9-l4", level:1, q:"Who named HARKing, and when?", options:[
-     {t:"Norbert Kerr, in 1998", ok:true, why:"Kerr’s paper “HARKing: Hypothesizing After the Results are Known” appeared in Personality and Social Psychology Review in 1998."},
-     {t:"The Belmont Report, in 1979", why:"Belmont is about participant protection, not HARKing."},
-     {t:"Wilkinson and colleagues, in 2016", why:"They published the FAIR principles."},
+     {t:"Norbert Kerr, in 1998", ok:true, why:"In 1998, Kerr published “HARKing: Hypothesizing After the Results are Known” in Personality and Social Psychology Review."},
+     {t:"The Belmont Report, in 1979", why:"The Belmont Report is about protecting participants, not about HARKing."},
+     {t:"Wilkinson and colleagues, in 2016", why:"Wilkinson and colleagues published the FAIR principles."},
      {t:"COPE, in 2023", why:"COPE’s 2023 statement was about AI and authorship."}
    ]},
    {id:"t4u9-q29", lesson:"t4u9-l4", level:2, q:"What is distinctive about a registered report?", options:[
-     {t:"The journal reviews the plan first and can accept it whatever the results.", ok:true, why:"Stage 1 review and in-principle acceptance remove the reward for “positive” results."},
-     {t:"The data are registered with the government before the study can be published.", why:"No government registration is involved."},
-     {t:"Only significant results can be published.", why:"The opposite: results are published regardless of outcome if the plan was followed."},
-     {t:"Peer review is skipped.", why:"Peer review happens twice: at Stage 1 and Stage 2."}
+     {t:"The journal reviews the plan first and can accept it whatever the results.", ok:true, why:"The plan is reviewed at Stage 1 and gets in-principle acceptance before there are any results. So there’s no extra reward for a “positive” result."},
+     {t:"The data are registered with the government before the study can be published.", why:"The government has nothing to do with registered reports."},
+     {t:"Only significant results can be published.", why:"The results can be anything. If the authors followed the plan, the journal publishes them."},
+     {t:"Peer review is skipped.", why:"Peer review happens twice, at Stage 1 and again at Stage 2."}
    ]},
    {id:"t4u9-q30", lesson:"t4u9-l4", level:3, q:"A department head asks to be added as an author to every paper from her department, though she didn’t work on them. Under ICMJE-style criteria, this is…", options:[
-     {t:"Gift (guest) authorship, which misrepresents who did and is accountable for the work", ok:true, why:"Authorship requires contribution, writing or revision, approval and accountability."},
-     {t:"Normal: leaders are always authors.", why:"Leadership or securing resources alone doesn’t meet the criteria."},
-     {t:"Ghost authorship.", why:"Ghost authorship is leaving out someone who did contribute; this is the reverse."},
-     {t:"Acceptable if she is listed last.", why:"Position in the list doesn’t change whether someone qualifies."}
+     {t:"Gift (guest) authorship, which misrepresents who did and is accountable for the work", ok:true, why:"An author has to contribute, write or revise, approve the final version and be accountable. She did none of this."},
+     {t:"Normal: leaders are always authors.", why:"Leading a department or getting resources for it isn’t enough to meet the criteria."},
+     {t:"Ghost authorship.", why:"Ghost authorship is the reverse. It means leaving out someone who did contribute."},
+     {t:"Acceptable if she is listed last.", why:"Her place in the list doesn’t matter. She doesn’t qualify as an author."}
    ]},
    {id:"t4u9-q31", lesson:"t4u9-l4", level:1, q:"How many contributor roles does CRediT define?", options:[
-     {t:"14", ok:true, why:"The roles run from Conceptualization to Writing – review & editing."},
-     {t:"4", why:"Four is the number of ICMJE authorship criteria, not CRediT roles."},
-     {t:"3", why:"Three is the number of Belmont principles."},
-     {t:"10", why:"Ten is the number of points in the Nuremberg Code."}
+     {t:"14", ok:true, why:"The 14 roles run from Conceptualization to Writing – review & editing."},
+     {t:"4", why:"The ICMJE has four criteria for authorship, but CRediT has more roles."},
+     {t:"3", why:"Belmont has three principles, but CRediT has more roles."},
+     {t:"10", why:"The Nuremberg Code has ten points, but CRediT has a different number of roles."}
    ]},
    {id:"t4u9-q32", lesson:"t4u9-l4", level:2, q:"Kofi’s study of a fitness tracker was funded by its manufacturer. What should he do?", options:[
-     {t:"Declare the funding as a potential conflict of interest.", ok:true, why:"He should also describe the funder’s role in the study. Disclosure lets readers judge; describing the funder’s role adds transparency."},
-     {t:"Leave it out, since he knows he wasn’t influenced by the funder.", why:"Conflicts include interests that could appear to affect judgment; they must be declared."},
-     {t:"Refuse to publish.", why:"Industry-funded research can be published with proper disclosure."},
-     {t:"Mention it only if a reviewer asks.", why:"Journals require proactive disclosure."}
+     {t:"Declare the funding as a potential conflict of interest.", ok:true, why:"When Kofi declares the funding, readers can judge for themselves. He should also describe what role the funder had in the study."},
+     {t:"Leave it out, since he knows he wasn’t influenced by the funder.", why:"A conflict of interest can also be something that only seems to affect your judgment. Kofi must declare it."},
+     {t:"Refuse to publish.", why:"Research funded by industry can be published, as long as the funding is properly disclosed."},
+     {t:"Mention it only if a reviewer asks.", why:"Journals expect authors to disclose this without being asked."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t4u9-q33", lesson:"t4u9-l5", level:1, q:"According to COPE (2023), can an AI tool be listed as an author?", options:[
-     {t:"No, because it can’t take responsibility for the work.", ok:true, why:"COPE also notes AI can’t declare conflicts of interest or manage copyright."},
-     {t:"Yes, if it wrote more than half the text.", why:"The amount of text isn’t the issue; responsibility is."},
-     {t:"Yes, if the journal agrees.", why:"COPE’s position, followed by many journals, is that AI tools can’t meet authorship requirements."},
-     {t:"Only in computer science journals.", why:"The position applies across fields."}
+     {t:"No, because it can’t take responsibility for the work.", ok:true, why:"COPE also says that AI can’t declare conflicts of interest or manage copyright."},
+     {t:"Yes, if it wrote more than half the text.", why:"It doesn’t matter how much text the AI wrote. What matters is who’s responsible for it."},
+     {t:"Yes, if the journal agrees.", why:"COPE says that AI tools can’t meet the requirements for authorship, and many journals follow this."},
+     {t:"Only in computer science journals.", why:"COPE’s position is the same for all fields."}
    ]},
    {id:"t4u9-q34", lesson:"t4u9-l5", level:3, q:"Amara used an AI tool to improve the English of her methods section and to suggest code for a chart. What is the best course?", options:[
-     {t:"Check the edits and test the code, then disclose both uses.", ok:true, why:"She stays responsible, checks the output, and is transparent about it. Follow the journal’s policy on disclosure."},
-     {t:"Say nothing, since the ideas are hers.", why:"Many policies require disclosure of AI help. Europe’s integrity code lists hiding it as unacceptable."},
-     {t:"List the AI tool as a co-author.", why:"AI tools can’t be authors."},
-     {t:"Cite the AI tool as the source of her methods and her chart.", why:"The methods are hers; AI use is disclosed, not cited as the source of the research."}
+     {t:"Check the edits and test the code, then disclose both uses.", ok:true, why:"Amara is responsible for the paper, so she checks the output and is open about how she used the tool. She should follow the journal’s policy on disclosure."},
+     {t:"Say nothing, since the ideas are hers.", why:"Many policies require authors to disclose AI help. Europe’s integrity code lists hiding it as unacceptable."},
+     {t:"List the AI tool as a co-author.", why:"AI tools can’t be authors, because they can’t take responsibility for the work."},
+     {t:"Cite the AI tool as the source of her methods and her chart.", why:"The methods are Amara’s own. She should disclose the AI use, but the tool isn’t the source of her research."}
    ]},
    {id:"t4u9-q35", lesson:"t4u9-l5", level:2, q:"An AI tool gives a reference with a DOI. What is the best first check?", options:[
-     {t:"Search for the work independently and resolve the DOI.", ok:true, why:"Confirm that the title, authors and year match. Independent confirmation catches invented or garbled references."},
-     {t:"Ask the same AI tool whether the reference it gave is real.", why:"It may confidently confirm its own invention."},
-     {t:"Assume it’s real because it has a DOI.", why:"DOIs can be made up or attached to the wrong work."},
-     {t:"Check that the journal name sounds academic.", why:"Invented references often use real journal names."}
+     {t:"Search for the work independently and resolve the DOI.", ok:true, why:"Check that the title, authors and year match. If you look for the work yourself, you’ll notice when a reference is invented or mixed up."},
+     {t:"Ask the same AI tool whether the reference it gave is real.", why:"The tool may tell you confidently that its own invention is real."},
+     {t:"Assume it’s real because it has a DOI.", why:"AI can make up a DOI, or attach a real one to the wrong work."},
+     {t:"Check that the journal name sounds academic.", why:"Invented references often use the names of real journals."}
    ]},
    {id:"t4u9-q36", lesson:"t4u9-l5", level:2, q:"Why should researchers avoid pasting interview transcripts into a free public AI chatbot?", options:[
-     {t:"The provider may store or use the data, which participants didn’t agree to.", ok:true, why:"Data protection law may not allow it either. Consent terms and data protection rules limit where participant data can go."},
-     {t:"AI tools can’t read transcripts.", why:"They can; the problem is confidentiality, not capability."},
-     {t:"Transcripts are always anonymous already, so there’s no need to worry about it.", why:"Transcripts often contain identifying details."},
-     {t:"It’s always illegal to use AI in research.", why:"AI can be used legitimately, with approved tools and appropriate safeguards."}
+     {t:"The provider may store or use the data, which participants didn’t agree to.", ok:true, why:"Researchers may only put participants’ data where the consent terms and data protection law allow it. The law may not allow a free public chatbot either."},
+     {t:"AI tools can’t read transcripts.", why:"AI tools can read transcripts. The problem is confidentiality."},
+     {t:"Transcripts are always anonymous already, so there’s no need to worry about it.", why:"Transcripts often contain details that show who the person is."},
+     {t:"It’s always illegal to use AI in research.", why:"You can use AI in research, with approved tools and the right safeguards."}
    ]},
    {id:"t4u9-q37", lesson:"t4u9-l5", level:3, q:"Dmitri is asked to review a grant application for the US NIH and wants an AI tool to draft his critique. What applies?", options:[
-     {t:"NIH has prohibited reviewers from using generative AI for critiques.", ok:true, why:"The reason is confidentiality. NIH announced this in June 2023."},
-     {t:"It’s fine, as long as he checks and edits the AI draft carefully afterwards.", why:"The upload itself breaches confidentiality, whatever editing follows."},
-     {t:"It’s fine if he uses a paid version.", why:"The prohibition isn’t about price."},
-     {t:"He should list the AI as a co-reviewer.", why:"The issue is confidentiality; AI use is prohibited, not something to credit."}
+     {t:"NIH has prohibited reviewers from using generative AI for critiques.", ok:true, why:"NIH announced this in June 2023. The reason is confidentiality."},
+     {t:"It’s fine, as long as he checks and edits the AI draft carefully afterwards.", why:"Dmitri would already break confidentiality by uploading the application, however carefully he edits the draft."},
+     {t:"It’s fine if he uses a paid version.", why:"The rule is the same for free and paid tools."},
+     {t:"He should list the AI as a co-reviewer.", why:"The problem is confidentiality. NIH prohibits this use of AI, so giving the AI credit doesn’t help."}
    ]},
    {id:"t4u9-q38", lesson:"t4u9-l5", level:1, q:"What is a hallucinated citation?", options:[
-     {t:"A reference produced by AI that doesn’t exist, has wrong details or doesn’t support the claim", ok:true, why:"That’s the definition used in this unit."},
-     {t:"Any citation of an AI tool", why:"Citing an AI tool correctly isn’t a hallucination."},
-     {t:"A citation to a retracted paper", why:"Retracted papers exist; citing them is a different problem."},
-     {t:"A citation with a typo in the page numbers", why:"A typo is a minor error. Hallucination means invented or unsupported references."}
+     {t:"A reference produced by AI that doesn’t exist, has wrong details or doesn’t support the claim", ok:true, why:"This is how the unit defines a hallucinated citation."},
+     {t:"Any citation of an AI tool", why:"If you cite an AI tool correctly, it isn’t a hallucination."},
+     {t:"A citation to a retracted paper", why:"A retracted paper does exist. Citing one is a different problem."},
+     {t:"A citation with a typo in the page numbers", why:"A typo is a small error. A hallucinated reference is invented or doesn’t support the claim."}
    ]},
    {id:"t4u9-q39", lesson:"t4u9-l5", level:2, q:"Which is the best AI-use statement?", options:[
-     {t:"“We used [tool name] in March 2026 to edit grammar; we checked all edits and take responsibility.”", ok:true, why:"It names the tool, the date and the purpose, says how output was checked and who is responsible."},
-     {t:"“AI was used.”", why:"It is too vague to tell readers anything."},
-     {t:"“The AI is responsible for any errors.”", why:"Authors remain responsible."},
-     {t:"“No disclosure is needed because we didn’t copy and paste any text from [tool name] into the paper.”", why:"Disclosure depends on how the tool was used, not on copying."}
+     {t:"“We used [tool name] in March 2026 to edit grammar; we checked all edits and take responsibility.”", ok:true, why:"This statement names the tool, the date and the purpose. It also says how the authors checked the output and who’s responsible."},
+     {t:"“AI was used.”", why:"This statement is too vague to tell readers anything useful."},
+     {t:"“The AI is responsible for any errors.”", why:"The authors are still responsible for errors."},
+     {t:"“No disclosure is needed because we didn’t copy and paste any text from [tool name] into the paper.”", why:"Whether you need to disclose AI depends on how you used it, not on whether you copied text."}
    ]},
    {id:"t4u9-q40", lesson:"t4u9-l5", level:3, q:"Sione finds that his journal allows AI for language editing, but his university’s ethics approval says transcripts may be stored only on university systems. He wants AI help to code the transcripts. What should he do?", options:[
-     {t:"Follow the stricter rule, which is his university’s ethics approval.", ok:true, why:"He should use only a tool that the university has approved and that the ethics approval covers. Or he should first ask the committee for an amendment. When policies differ, the strictest rule that applies wins. Changes to data handling need approval."},
-     {t:"Use any AI tool, because the journal allows AI.", why:"The journal’s rule is about language editing; it doesn’t override his ethics approval."},
-     {t:"Paste the transcripts into any AI tool, but delete the chat history afterwards.", why:"That still sends data outside approved systems."},
-     {t:"Stop using AI for anything, including language editing.", why:"That’s more than needed; he can still use AI where all applicable rules allow."}
+     {t:"Follow the stricter rule, which is his university’s ethics approval.", ok:true, why:"When policies differ, follow the strictest rule that applies. Sione can use a tool that the university has approved and that his ethics approval covers. Otherwise, he should first ask the committee for an amendment, because changes to how data are handled need approval."},
+     {t:"Use any AI tool, because the journal allows AI.", why:"The journal’s rule is about language editing. It doesn’t override his ethics approval."},
+     {t:"Paste the transcripts into any AI tool, but delete the chat history afterwards.", why:"The transcripts would still leave the approved systems, even if he deletes the chat."},
+     {t:"Stop using AI for anything, including language editing.", why:"Sione doesn’t have to go that far. He can still use AI wherever all the rules that apply to him allow it."}
    ]}
   ]
 });

@@ -121,50 +121,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l1-x1", after:2, type:"mcq", q:"A landlord writes to tenants: “Some work will be done on the building soon.” Which change makes it most **precise**?", options:[
-      {t:"“Workers from a local company will do some important work on the building soon.”", why:"*Some*, *important* and *soon* are still vague. Tenants still don’t know what work or when."},
-      {t:"“Please be aware that maintenance work is scheduled for the near future.”", why:"This is more formal, not more precise. “The near future” is as vague as “soon.”"},
-      {t:"“Workers will repaint the stairwell on June 3 and 4, from 9 a.m. to 4 p.m.”", ok:true, why:"It says what work, where and when, so tenants can plan."}
+      {t:"“Workers from a local company will do some important work on the building soon.”", why:"The words *some*, *important* and *soon* are still vague. Tenants still don’t know what work will be done or when."},
+      {t:"“Please be aware that maintenance work is scheduled for the near future.”", why:"The new sentence is more formal but no more precise. “The near future” is as vague as “soon.”"},
+      {t:"“Workers will repaint the stairwell on June 3 and 4, from 9 a.m. to 4 p.m.”", ok:true, why:"Now tenants know what work will be done, where and when, so they can plan."}
     ]},
     {id:"w1u3-l1-x2", after:2, type:"spot", q:"Ines wrote this note to a new colleague. Tap the words or phrases that are too **vague** for the colleague to act on.", ask:"too vague", parts:[
-      "Welcome! Please send me ", {t:"the stuff", flag:true, why:"Which documents? The colleague can’t act on “stuff.”"}, " for your contract ", {t:"soon", flag:true, why:"When is soon? Give a day."}, ". Your desk is ", {t:"on the second floor", flag:false, why:"A floor is a clear place."}, ", ", {t:"by the window", flag:false, why:"It is a landmark the colleague can find."}, ". Training starts ", {t:"on Monday at 9 a.m.", flag:false, why:"It gives a day and a time, so it is precise."}, " and lasts ", {t:"a while", flag:true, why:"An hour? A week? The colleague can’t plan."}, "."
+      "Welcome! Please send me ", {t:"the stuff", flag:true, why:"The colleague doesn’t know which documents Ines means by “stuff.”"}, " for your contract ", {t:"soon", flag:true, why:"“Soon” could mean today or next month. Ines should name a day."}, ". Your desk is ", {t:"on the second floor", flag:false, why:"The colleague knows which floor to go to, so this is clear."}, ", ", {t:"by the window", flag:false, why:"The colleague can look for the window, so this is clear."}, ". Training starts ", {t:"on Monday at 9 a.m.", flag:false, why:"Ines gives a day and a time, so this is precise."}, " and lasts ", {t:"a while", flag:true, why:"“A while” could mean an hour or a week, so the colleague can’t plan."}, "."
     ]},
     {id:"w1u3-l1-x3", after:3, type:"sort", q:"Is each word **concrete** (you can see, hear, touch or count it) or **abstract** (an idea or quality)?", buckets:["Concrete","Abstract"], items:[
-      {t:"a cracked phone screen", b:0, why:"You can see and touch it."},
-      {t:"reliability", b:1, why:"It is a quality, and you can’t photograph it."},
-      {t:"three missed calls", b:0, why:"You can count them."},
-      {t:"friendship", b:1, why:"It names an idea about a relationship."},
-      {t:"the smell of fresh bread", b:0, why:"You can smell it."},
-      {t:"improvement", b:1, why:"It is an idea. You need a detail to show it."}
+      {t:"a cracked phone screen", b:0, why:"You can see and touch a cracked screen."},
+      {t:"reliability", b:1, why:"Reliability is a quality, and you can’t photograph it."},
+      {t:"three missed calls", b:0, why:"You can count the calls."},
+      {t:"friendship", b:1, why:"Friendship is an idea about a relationship."},
+      {t:"the smell of fresh bread", b:0, why:"You can smell fresh bread."},
+      {t:"improvement", b:1, why:"Improvement is an idea, and you need a detail to show it."}
     ]},
     {id:"w1u3-l1-x4", after:3, type:"order", q:"Put these from the **most general** to the **most specific**.", items:[
-      {t:"an animal", why:"This is the most general: it covers every animal."},
-      {t:"a bird", why:"This is narrower: it covers only birds."},
-      {t:"a parrot", why:"It names one kind of bird."},
-      {t:"a gray parrot that whistles when the phone rings", why:"It names one parrot, with details you can picture and hear."}
+      {t:"an animal", why:"“An animal” is the most general, because it covers every kind of animal."},
+      {t:"a bird", why:"“A bird” is narrower, because it leaves out all the other animals."},
+      {t:"a parrot", why:"“A parrot” names one kind of bird."},
+      {t:"a gray parrot that whistles when the phone rings", why:"The last one describes a single parrot, with details you can picture and hear."}
     ]},
     {id:"w1u3-l1-x5", after:3, type:"mcq", q:"A school website says: “We are committed to excellence in student wellbeing.” What would improve it most?", options:[
-      {t:"Add more abstract words, such as “holistic,” “inclusive” and “caring”", why:"More abstract words make it even harder to picture."},
+      {t:"Add more abstract words, such as “holistic,” “inclusive” and “caring”", why:"If the school adds more abstract words, the sentence gets even harder to picture."},
       {t:"Delete it, because abstract words are always wrong", why:"Abstract words can state the main idea. They just need concrete support."},
-      {t:"Keep the idea and add concrete examples, such as a nurse on site", ok:true, why:"The example shows what “wellbeing” means at this school."},
-      {t:"Make the sentence longer and more formal", why:"Length and formality don’t add meaning."}
+      {t:"Keep the idea and add concrete examples, such as a nurse on site", ok:true, why:"An example like the nurse shows what “wellbeing” means at this school."},
+      {t:"Make the sentence longer and more formal", why:"A longer or more formal sentence doesn’t tell readers anything new."}
     ]},
     {id:"w1u3-l1-x6", after:6, type:"match", q:"Match each piled-up phrase to the single word that replaces it best.", pairs:[
-      ["said in a quiet, secret voice","whispered","*Whispered* means speaking very quietly, often so others can’t hear."],
-      ["very, very big","enormous","*Enormous* means extremely big."],
-      ["ate quickly and greedily","gulped","*Gulp* means to swallow fast, in large amounts."],
-      ["looked at it for a long time","stared","*Stare* means to look at something for a long time without looking away."]
+      ["said in a quiet, secret voice","whispered","When people whisper, they speak very quietly, often so that others can’t hear."],
+      ["very, very big","enormous","*Enormous* means extremely big, so you don’t need “very.”"],
+      ["ate quickly and greedily","gulped","If you gulp food or drink, you swallow it fast and in large amounts."],
+      ["looked at it for a long time","stared","When you stare at something, you look at it for a long time without looking away."]
     ]},
     {id:"w1u3-l1-x7", after:6, type:"mcq", q:"Tomás writes: “The nurse **walked** to the room where the alarm was ringing.” He wants to show the nurse was in a hurry. Which verb is best?", options:[
-      {t:"strolled", why:"*Strolled* means walking slowly and calmly: the opposite of a hurry."},
-      {t:"perambulated", why:"It is a rare, formal word for walking. It doesn’t show a hurry, and many readers won’t know it."},
-      {t:"rushed", ok:true, why:"*Rushed* shows speed and urgency in one common word."},
-      {t:"proceeded", why:"*Proceeded* is formal and tells us nothing about speed."}
+      {t:"strolled", why:"Somebody who strolls walks slowly and calmly, so this shows the opposite of a hurry."},
+      {t:"perambulated", why:"*Perambulated* is a rare, formal word for walking. It doesn’t show a hurry, and many readers won’t know it."},
+      {t:"rushed", ok:true, why:"*Rushed* is a common word, and it shows both speed and urgency."},
+      {t:"proceeded", why:"*Proceeded* is formal, and it tells us nothing about the nurse’s speed."}
     ]},
     {id:"w1u3-l1-x8", after:6, type:"mcq", q:"A writing guide says “Never use adverbs.” Which sentence shows why that rule is too strong?", options:[
-      {t:"“Take one tablet daily, with food.”", ok:true, why:"*Daily* gives information that no verb could carry. Cutting it would make the instruction wrong."},
-      {t:"“She shouted loudly at the referee.”", why:"Here *loudly* repeats the verb: shouting is already loud. This adverb can go."},
-      {t:"“He ran very quickly to the bus.”", why:"A stronger verb (*raced*, *sprinted*) could replace *ran very quickly*."},
-      {t:"“They whispered quietly in the library.”", why:"*Quietly* repeats *whispered*. This adverb can go."}
+      {t:"“Take one tablet daily, with food.”", ok:true, why:"No verb could tell you how often to take the tablet. If you cut *daily*, the instruction would be wrong."},
+      {t:"“She shouted loudly at the referee.”", why:"Shouting is already loud, so *loudly* only repeats the verb. You can cut this adverb."},
+      {t:"“He ran very quickly to the bus.”", why:"You could replace *ran very quickly* with a stronger verb, such as *raced* or *sprinted*. The adverb isn’t needed here."},
+      {t:"“They whispered quietly in the library.”", why:"Whispering is already quiet, so *quietly* only repeats the verb. You can cut this adverb."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -272,48 +272,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l2-x1", after:1, type:"match", q:"Match each formal word or phrase to its plain swap.", pairs:[
-      ["commence","start","*Commence* and *start* mean the same here; *start* is shorter and more common."],
-      ["in the event that","if","Four words do the job of one."],
+      ["commence","start","*Commence* and *start* mean the same here, but *start* is shorter and more common."],
+      ["in the event that","if","You can say the same thing with one word instead of four."],
       ["sufficient","enough","*Enough* is the everyday word for the same idea."],
       ["prior to","before","*Before* is plain and works in formal writing too."]
     ]},
     {id:"w1u3-l2-x2", after:0, type:"mcq", q:"Sione thinks plain words will make his report look less expert. What does the evidence in this lesson suggest?", options:[
-      {t:"He is right: long words make readers trust the writer more", why:"In Oppenheimer’s 2006 study, needless long words lowered readers’ opinion of the writer."},
-      {t:"Needless long words tend to make writers seem less intelligent", ok:true, why:"That is what the study found. Plain words also save expert readers time."},
-      {t:"It makes no difference, because readers don’t notice word choice", why:"Readers do notice: in the study, word choice changed how they judged the writer."}
+      {t:"He is right: long words make readers trust the writer more", why:"In Oppenheimer’s 2006 study, readers thought less of writers who used needless long words."},
+      {t:"Needless long words tend to make writers seem less intelligent", ok:true, why:"Oppenheimer’s study found this. Plain words also save expert readers time."},
+      {t:"It makes no difference, because readers don’t notice word choice", why:"Readers do notice. In the study, word choice changed how they judged the writer."}
     ]},
     {id:"w1u3-l2-x3", after:1, type:"mcq", q:"Which sign at a swimming pool is clearer for most readers?", options:[
-      {t:"“Prior to entering the pool, all patrons are required to shower.”", why:"*Prior to* and *patrons* are formal words that add nothing."},
-      {t:"“Showering is necessary in the event that you enter the pool.”", why:"*In the event that* is a stock phrase for *if*, and the order is awkward."},
-      {t:"“Patrons must commence showering prior to pool usage.”", why:"It uses three formal words where plain ones would do: *start*, *before* and *using*."},
-      {t:"“Please shower before you get into the pool.”", ok:true, why:"It uses short, common words, and it speaks to the reader directly."}
+      {t:"“Prior to entering the pool, all patrons are required to shower.”", why:"*Prior to* and *patrons* are formal words, and they don’t tell swimmers anything extra."},
+      {t:"“Showering is necessary in the event that you enter the pool.”", why:"*In the event that* is a stock phrase for *if*, and the order of the sentence is awkward."},
+      {t:"“Patrons must commence showering prior to pool usage.”", why:"The sign has three formal words where plain ones would do: *start*, *before* and *using*."},
+      {t:"“Please shower before you get into the pool.”", ok:true, why:"The words are short and common, and the sign speaks to the reader directly."}
     ]},
     {id:"w1u3-l2-x4", after:4, type:"sort", q:"Is the technical term **fine for this reader**, or should the writer **swap or define** it?", buckets:["Fine for this reader","Swap or define it"], items:[
-      {t:"A nurse writes “BP” in a patient chart for the next nurse.", b:0, why:"Both nurses know the term. It is fast and exact."},
-      {t:"A clinic flyer for patients says “Monitor your BP daily.”", b:1, why:"Many patients won’t know *BP*. Write *blood pressure*."},
-      {t:"A programmer writes “merged the branch” in a note to her team.", b:0, why:"Her team uses these words every day."},
-      {t:"A bank’s letter to customers says “Your APR will change.”", b:1, why:"Many customers don’t know *APR*. Spell it out and explain it."},
+      {t:"A nurse writes “BP” in a patient chart for the next nurse.", b:0, why:"Both nurses know the term, and “BP” is fast to write and exact."},
+      {t:"A clinic flyer for patients says “Monitor your BP daily.”", b:1, why:"Many patients won’t know what *BP* means, so write *blood pressure*."},
+      {t:"A programmer writes “merged the branch” in a note to her team.", b:0, why:"The programmer’s team uses these words every day."},
+      {t:"A bank’s letter to customers says “Your APR will change.”", b:1, why:"Many customers don’t know what *APR* means, so the bank should spell it out and explain it."},
       {t:"A cooking blog for beginners says “Deglaze the pan.”", b:1, why:"Beginners need a short explanation: pour in a little liquid and scrape up the brown bits."}
     ]},
     {id:"w1u3-l2-x5", after:4, type:"mcq", q:"A tenant guide must use the word **deposit**, because it appears on the lease. What is the best way to handle it?", options:[
-      {t:"Use it, and explain it in plain words the first time it appears", ok:true, why:"Define a term the reader needs, once, at first use."},
+      {t:"Use it, and explain it in plain words the first time it appears", ok:true, why:"Tenants need this term for their lease. If you define it the first time, you can use it freely afterward."},
       {t:"Avoid the word completely and say “money”", why:"Readers will see *deposit* on the lease, so they need the word itself."},
-      {t:"Use it without explanation, because it is a common word that everyone knows", why:"Many first-time renters don’t know exactly what a deposit is or when they get it back."},
-      {t:"Put it in capital letters so readers notice it", why:"Capitals don’t explain anything."}
+      {t:"Use it without explanation, because it is a common word that everyone knows", why:"Many people who rent for the first time don’t know what a deposit is or when they get it back."},
+      {t:"Put it in capital letters so readers notice it", why:"Capital letters make the word easier to see, but they don’t explain it."}
     ]},
     {id:"w1u3-l2-x6", after:7, type:"spot", q:"Tap the **clichés** in this message from a team leader.", ask:"cliché", parts:[
-      {t:"At the end of the day", flag:true, why:"It is a cliché that adds nothing. Cut it."}, ", ", {t:"the new schedule", flag:false, why:"This is a plain, specific phrase."}, " is ", {t:"a win-win", flag:true, why:"It is a worn-out phrase. Say who gains what."}, ". It gives us ", {t:"two free afternoons a month", flag:false, why:"It is a concrete fact. Keep it."}, ", so let’s ", {t:"hit the ground running", flag:true, why:"It is a cliché. Say what to do first."}, " ", {t:"on Monday", flag:false, why:"It gives a clear time."}, "."
+      {t:"At the end of the day", flag:true, why:"“At the end of the day” is a cliché that adds nothing, so you can cut it."}, ", ", {t:"the new schedule", flag:false, why:"“The new schedule” is plain and specific, so it can stay."}, " is ", {t:"a win-win", flag:true, why:"“A win-win” is a worn-out phrase. Say who gains what."}, ". It gives us ", {t:"two free afternoons a month", flag:false, why:"“Two free afternoons a month” is a concrete fact, so keep it."}, ", so let’s ", {t:"hit the ground running", flag:true, why:"“Hit the ground running” is a cliché. Tell the team what to do first."}, " ", {t:"on Monday", flag:false, why:"The team knows which day is meant, so this is clear."}, "."
     ]},
     {id:"w1u3-l2-x7", after:7, type:"mcq", q:"Which of these is a polite **convention** that a writer usually keeps, not a cliché to cut?", options:[
-      {t:"“Think outside the box”", why:"It is a cliché. Name the new method instead."},
-      {t:"“In this day and age”", why:"It is a cliché for *today*."},
-      {t:"“At the end of the day”", why:"It is a cliché that usually adds nothing."},
-      {t:"“Best regards”", ok:true, why:"It is a closing that readers expect in an email, and it does a job."}
+      {t:"“Think outside the box”", why:"“Think outside the box” is a cliché. Name the new method instead."},
+      {t:"“In this day and age”", why:"“In this day and age” is a cliché for *today*."},
+      {t:"“At the end of the day”", why:"“At the end of the day” is a cliché that usually adds nothing."},
+      {t:"“Best regards”", ok:true, why:"Readers expect a closing like “Best regards” at the end of an email, so it’s useful."}
     ]},
     {id:"w1u3-l2-x8", after:7, type:"mcq", q:"Ji-woo writes to partners in five countries. Which request is clearest for readers of English as a second language?", options:[
       {t:"“Could you give me a ballpark figure for the cost by EOD?”", why:"*Ballpark figure* is an idiom and *EOD* is an abbreviation. Both may confuse readers and translation tools."},
-      {t:"“Can you touch base and give me a rough idea ASAP?”", why:"*Touch base* is an idiom, and *ASAP* gives no real deadline."},
-      {t:"“Could you send me a rough cost estimate by Friday?”", ok:true, why:"It uses literal words and a clear day, so it is easy to read and to translate."}
+      {t:"“Can you touch base and give me a rough idea ASAP?”", why:"*Touch base* is an idiom, and *ASAP* doesn’t give a real deadline."},
+      {t:"“Could you send me a rough cost estimate by Friday?”", ok:true, why:"All the words are literal and the day is clear, so the request is easy to read and to translate."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -430,51 +430,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l3-x1", after:1, type:"mcq", q:"Priya writes to a landlord she has never met about an apartment for rent. Which opening fits best?", options:[
-      {t:"“Hey! Quick question about the place.”", why:"It is too informal for a first message to a stranger who may rent her a home."},
-      {t:"“To whom it may concern: I hereby write to inquire regarding the aforementioned property.”", why:"It is very stiff. *Hereby* and *aforementioned* make it sound like a legal document, and there is nothing “aforementioned.”"},
-      {t:"“Hello Mr. Osei, I have a question about the apartment on Hill Road.”", ok:true, why:"It is neutral and polite. It names the apartment, so the landlord knows which one."}
+      {t:"“Hey! Quick question about the place.”", why:"Priya has never met the landlord and wants to rent a home from them. “Hey!” is too informal for that."},
+      {t:"“To whom it may concern: I hereby write to inquire regarding the aforementioned property.”", why:"This opening is very stiff. *Hereby* and *aforementioned* sound like a legal document, and Priya hasn’t mentioned a property before."},
+      {t:"“Hello Mr. Osei, I have a question about the apartment on Hill Road.”", ok:true, why:"The opening is neutral and polite. It also names the apartment, so the landlord knows which one Priya means."}
     ]},
     {id:"w1u3-l3-x2", after:1, type:"sort", q:"Is each request **informal**, **neutral** or **formal**?", buckets:["Informal","Neutral","Formal"], items:[
-      {t:"“Got a sec to look at this?”", b:0, why:"It uses short, casual words and no greeting, so it is informal."},
-      {t:"“Could you look at this draft by Friday?”", b:1, why:"It is polite and direct, which is the everyday neutral register."},
-      {t:"“I would be most grateful if you could review the enclosed draft.”", b:2, why:"*Most grateful* and *enclosed* are formal."},
-      {t:"“Can you check this for me? Thanks!”", b:0, why:"It is friendly and casual, so it is informal."},
-      {t:"“Please send me your comments by Tuesday.”", b:1, why:"It is clear and polite, so it is neutral."},
-      {t:"“We respectfully request that you submit your response at your earliest convenience.”", b:2, why:"*Respectfully request* and *earliest convenience* are formal."}
+      {t:"“Got a sec to look at this?”", b:0, why:"The words are short and casual, and there’s no greeting, so the request is informal."},
+      {t:"“Could you look at this draft by Friday?”", b:1, why:"The question is polite and direct. That’s the neutral register you’d use every day."},
+      {t:"“I would be most grateful if you could review the enclosed draft.”", b:2, why:"*Most grateful* and *enclosed* are formal words."},
+      {t:"“Can you check this for me? Thanks!”", b:0, why:"The writer sounds friendly and casual, so the request is informal."},
+      {t:"“Please send me your comments by Tuesday.”", b:1, why:"The sentence is clear and polite, but not stiff, so it’s neutral."},
+      {t:"“We respectfully request that you submit your response at your earliest convenience.”", b:2, why:"*Respectfully request* and *earliest convenience* are formal phrases."}
     ]},
     {id:"w1u3-l3-x3", after:1, type:"mcq", q:"A colleague says: “Never use contractions such as *don’t* in a work email.” What does this lesson say?", options:[
-      {t:"The colleague is right: contractions are always unprofessional", why:"The Federal Plain Language Guidelines advise using contractions when appropriate."},
+      {t:"The colleague is right: contractions are always unprofessional", why:"Contractions can be professional. The Federal Plain Language Guidelines advise writers to use them when appropriate."},
       {t:"They are fine in most work emails, but not in very formal documents", ok:true, why:"Contractions sound natural in emails. Very formal documents, or a house style, may avoid them."},
       {t:"Contractions should be used in every document, including legal contracts", why:"Very formal documents, such as contracts, usually don’t use them."}
     ]},
     {id:"w1u3-l3-x4", after:4, type:"sort", q:"Does each word usually carry a **positive** or a **negative** connotation?", buckets:["Positive","Negative"], items:[
-      {t:"determined", b:0, why:"It sounds admirable: it describes someone who keeps going."},
-      {t:"stubborn", b:1, why:"It is the same behavior, but it sounds unreasonable."},
-      {t:"curious", b:0, why:"It sounds like a wish to learn."},
-      {t:"nosy", b:1, why:"It sounds like interest in things that aren’t your business."},
-      {t:"relaxed", b:0, why:"It sounds calm and easy."},
-      {t:"lazy", b:1, why:"It sounds like a failure to try."}
+      {t:"determined", b:0, why:"*Determined* sounds admirable, because it describes someone who keeps going."},
+      {t:"stubborn", b:1, why:"*Stubborn* can describe the same behavior as *determined*, but it makes the person sound unreasonable."},
+      {t:"curious", b:0, why:"*Curious* suggests that somebody wants to learn."},
+      {t:"nosy", b:1, why:"*Nosy* suggests that somebody is interested in things that aren’t their business."},
+      {t:"relaxed", b:0, why:"*Relaxed* makes a person sound calm and easy to be with."},
+      {t:"lazy", b:1, why:"*Lazy* suggests that somebody doesn’t even try."}
     ]},
     {id:"w1u3-l3-x5", after:4, type:"mcq", q:"Hana writes the minutes of a club meeting. Which verb reports the treasurer’s words **without** taking sides? “The treasurer ___ that the club has $1,200 in the bank.”", options:[
       {t:"claimed", why:"*Claimed* suggests that the statement may not be true."},
       {t:"admitted", why:"*Admitted* suggests something bad or embarrassing."},
       {t:"insisted", why:"*Insisted* suggests that others disagreed."},
-      {t:"said", ok:true, why:"*Said* just reports the words. Minutes should be neutral."}
+      {t:"said", ok:true, why:"*Said* only reports the treasurer’s words, and minutes should be neutral."}
     ]},
     {id:"w1u3-l3-x6", after:7, type:"mcq", q:"Which phrase is a euphemism that **hides** information the reader needs?", options:[
-      {t:"“The company is rightsizing its workforce.”", ok:true, why:"It hides the fact that people will lose their jobs."},
-      {t:"“Her grandfather passed away in the spring.”", why:"It is gentle, and the meaning is still clear."},
-      {t:"“The restroom is on the left.”", why:"It is a polite everyday word, and nobody is confused about what it means."},
-      {t:"“We have decided not to offer you the position.”", why:"It is direct and clear: this isn’t a euphemism."}
+      {t:"“The company is rightsizing its workforce.”", ok:true, why:"“Rightsizing” hides the fact that people will lose their jobs."},
+      {t:"“Her grandfather passed away in the spring.”", why:"“Passed away” is gentle, and the meaning is still clear."},
+      {t:"“The restroom is on the left.”", why:"“Restroom” is a polite everyday word, and nobody is confused about what it means."},
+      {t:"“We have decided not to offer you the position.”", why:"The sentence says the bad news directly and clearly, so it isn’t a euphemism."}
     ]},
     {id:"w1u3-l3-x7", after:7, type:"spot", q:"A support agent wrote this reply. Tap the phrases that make the tone **cold or blaming**.", ask:"cold or blaming", parts:[
-      "Thank you for your message. ", {t:"As clearly stated in our policy", flag:true, why:"*Clearly* suggests the customer should have known. Just state the policy."}, ", refunds take ", {t:"5 to 7 business days", flag:false, why:"This is a clear, useful fact."}, ". ", {t:"You obviously failed to", flag:true, why:"*Obviously* and *failed* blame the customer."}, " include your order number, so ", {t:"please reply with it", flag:false, why:"This is a polite, clear next step."}, " and ", {t:"we’ll process the refund the same day", flag:false, why:"This is a helpful promise with a time."}, "."
+      "Thank you for your message. ", {t:"As clearly stated in our policy", flag:true, why:"*Clearly* suggests that the customer should have known. The agent could just state the policy."}, ", refunds take ", {t:"5 to 7 business days", flag:false, why:"The customer learns how long it will take, and that’s clear and useful."}, ". ", {t:"You obviously failed to", flag:true, why:"*Obviously* and *failed* blame the customer."}, " include your order number, so ", {t:"please reply with it", flag:false, why:"The agent politely tells the customer what to do next."}, " and ", {t:"we’ll process the refund the same day", flag:false, why:"The agent makes a helpful promise and says when it will happen."}, "."
     ]},
     {id:"w1u3-l3-x8", after:7, type:"order", q:"Put the parts of a good bad-news message in the order this lesson suggests.", items:[
-      {t:"The news, said clearly", why:"Readers want the point early."},
-      {t:"One short reason", why:"The reason comes right after the news."},
-      {t:"What the reader can do now", why:"An option or next step gives the reader something to act on."},
-      {t:"A polite closing", why:"The closing comes last."}
+      {t:"The news, said clearly", why:"Give the news first, because readers want to know the main point early."},
+      {t:"One short reason", why:"Once readers know the news, they want to know why."},
+      {t:"What the reader can do now", why:"After the reason, readers want to know what they can do. Give them an option or a next step."},
+      {t:"A polite closing", why:"End with a polite closing, after you’ve said everything the reader needs."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -586,51 +586,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l4-x1", after:0, type:"sort", q:"Does each sentence **tell** or **show**?", buckets:["Tells","Shows"], items:[
-      {t:"Diego was angry.", b:0, why:"It names the feeling."},
-      {t:"Diego shut the laptop so hard that the screen flickered.", b:1, why:"An action lets the reader work out the anger."},
-      {t:"The hotel room was old.", b:0, why:"*Old* is a label."},
-      {t:"The hotel carpet was worn through by the door, and the TV had a dial.", b:1, why:"These details let readers see the age."},
-      {t:"The children were excited.", b:0, why:"It names the feeling."},
-      {t:"The children pressed their faces to the window every time a car passed.", b:1, why:"This behavior shows the excitement."}
+      {t:"Diego was angry.", b:0, why:"The sentence names Diego’s feeling directly."},
+      {t:"Diego shut the laptop so hard that the screen flickered.", b:1, why:"Diego’s action lets readers work out for themselves that he’s angry."},
+      {t:"The hotel room was old.", b:0, why:"*Old* is only a label, so readers can’t picture the room."},
+      {t:"The hotel carpet was worn through by the door, and the TV had a dial.", b:1, why:"The worn carpet and the dial let readers see how old the room is."},
+      {t:"The children were excited.", b:0, why:"The sentence names the children’s feeling directly."},
+      {t:"The children pressed their faces to the window every time a car passed.", b:1, why:"The children’s behavior shows how excited they are."}
     ]},
     {id:"w1u3-l4-x2", after:0, type:"mcq", q:"In which situation is **telling** the better choice?", options:[
-      {t:"The most important moment of a short story", why:"The key moment is usually where showing helps most."},
-      {t:"A sentence that moves a story forward by three weeks", ok:true, why:"“Three weeks passed” moves the story quickly. Showing every day would slow it down."},
-      {t:"A review that must explain why a meal was disappointing", why:"Readers need the details that show why: cold soup, a 40-minute wait."},
-      {t:"A cover letter that must prove you are reliable", why:"A label like *reliable* proves nothing. Evidence does."}
+      {t:"The most important moment of a short story", why:"Showing usually helps most at the key moment of a story."},
+      {t:"A sentence that moves a story forward by three weeks", ok:true, why:"“Three weeks passed” moves the story on quickly. If you showed every day, you’d slow it down."},
+      {t:"A review that must explain why a meal was disappointing", why:"Readers need details that show why the meal was disappointing, such as cold soup or a 40-minute wait."},
+      {t:"A cover letter that must prove you are reliable", why:"You can’t prove anything with a label like *reliable*. You need evidence."}
     ]},
     {id:"w1u3-l4-x3", after:1, type:"mcq", q:"Which sentence from a cover letter **shows** that the writer is organized?", options:[
-      {t:"“I am an extremely organized and detail-oriented person who always plans ahead carefully.”", why:"It gives only labels, made stronger with *extremely*. Any applicant can write this."},
-      {t:"“Organization is one of my greatest strengths.”", why:"It is still a label. It tells; it doesn’t show."},
-      {t:"“My friends say I am very organized.”", why:"It is a label again, now from other people."},
-      {t:"“I planned the club’s yearly trip for 45 people, including buses, meals and tickets.”", ok:true, why:"It gives evidence: a real task that needed organizing, with a number."}
+      {t:"“I am an extremely organized and detail-oriented person who always plans ahead carefully.”", why:"The sentence only gives labels and makes them stronger with *extremely*. Any applicant could write it."},
+      {t:"“Organization is one of my greatest strengths.”", why:"“Organization” is still a label. The writer tells us about a strength but doesn’t show it."},
+      {t:"“My friends say I am very organized.”", why:"“Very organized” is a label again. This time it comes from other people."},
+      {t:"“I planned the club’s yearly trip for 45 people, including buses, meals and tickets.”", ok:true, why:"The writer gives evidence: a real task that needed organizing, with a number."}
     ]},
     {id:"w1u3-l4-x4", after:5, type:"match", q:"Match each sentence to the figure of speech it uses.", pairs:[
-      ["The wind knocked at the window all night.","Personification","The wind is given a human action: knocking."],
-      ["Her laugh was like a bell.","Simile","It is a comparison with *like*."],
-      ["The inbox was a swamp.","Metaphor","It says the inbox **is** a swamp, without *like*."],
-      ["We waited at the foot of the hill.","Dead metaphor","Nobody pictures a real foot. It is a normal phrase now."]
+      ["The wind knocked at the window all night.","Personification","Knocking is something people do, and here the wind does it."],
+      ["Her laugh was like a bell.","Simile","The sentence compares her laugh to a bell with the word *like*."],
+      ["The inbox was a swamp.","Metaphor","The sentence says that the inbox **is** a swamp, without *like*."],
+      ["We waited at the foot of the hill.","Dead metaphor","Nobody pictures a real foot, because “the foot of the hill” is a normal phrase now."]
     ]},
     {id:"w1u3-l4-x5", after:4, type:"mcq", q:"“We **spent** an hour on it.” “That shortcut **saved** me ten minutes.” Which everyday metaphor do these phrases share?", options:[
-      {t:"Time is money", ok:true, why:"*Spend* and *save* are words for money, used here for time."},
+      {t:"Time is money", ok:true, why:"*Spend* and *save* are words for money, and here we use them for time."},
       {t:"Time is a river", why:"Words like *flow* or *pass by* would suggest a river."},
-      {t:"Time is a thief", why:"That would need words like *steal* or *rob*."},
-      {t:"There is no metaphor; these are literal", why:"Time isn’t really spent like coins. These are metaphors so common we don’t notice them."}
+      {t:"Time is a thief", why:"Words like *steal* or *rob* would suggest a thief."},
+      {t:"There is no metaphor; these are literal", why:"You can’t really spend time like coins. These metaphors are so common that we don’t notice them."}
     ]},
     {id:"w1u3-l4-x6", after:5, type:"mcq", q:"Which sentence contains a **mixed metaphor**?", options:[
-      {t:"“The new manager is a breath of fresh air in our busy office.”", why:"It is a cliché, but it has only one image."},
-      {t:"“The town square was as quiet as a library.”", why:"It is a simile with one image."},
-      {t:"“The printer groaned and gave up.”", why:"It is personification with one image."},
-      {t:"“The project is a ticking bomb that will sink the ship.”", ok:true, why:"It joins a bomb and a sinking ship, two images that don’t fit together."}
+      {t:"“The new manager is a breath of fresh air in our busy office.”", why:"“A breath of fresh air” is a cliché, but the sentence has only one image."},
+      {t:"“The town square was as quiet as a library.”", why:"The sentence is a simile, and it has only one image."},
+      {t:"“The printer groaned and gave up.”", why:"The printer behaves like a person here, so this is personification. The sentence has only one image."},
+      {t:"“The project is a ticking bomb that will sink the ship.”", ok:true, why:"A ticking bomb and a sinking ship are two different images, and they don’t fit together."}
     ]},
     {id:"w1u3-l4-x7", after:5, type:"mcq", q:"Where would a vivid metaphor most likely **cause problems**?", options:[
-      {t:"A personal essay about the house where you grew up", why:"Figures can help readers feel a place in an essay."},
-      {t:"A short story", why:"Stories are a natural place for fresh figures."},
-      {t:"The safety steps for using a pressure cooker", ok:true, why:"Readers must act on safety steps exactly. Literal words are safer."},
-      {t:"A speech at a friend’s wedding", why:"A fresh image can help listeners feel the moment."}
+      {t:"A personal essay about the house where you grew up", why:"Metaphors can help readers feel what a place is like, so they work well in a personal essay."},
+      {t:"A short story", why:"Fresh metaphors work well in stories."},
+      {t:"The safety steps for using a pressure cooker", ok:true, why:"Readers must follow safety steps exactly, so literal words are safer."},
+      {t:"A speech at a friend’s wedding", why:"A fresh image can help the wedding guests feel the moment."}
     ]},
     {id:"w1u3-l4-x8", after:5, type:"spot", q:"Tap the **clichéd** figures in this product description. Leave the fresh or literal parts.", ask:"clichéd", parts:[
-      "This backpack is ", {t:"as light as a feather", flag:true, why:"It is a worn-out simile. Give the weight instead."}, ": ", {t:"it weighs 600 grams", flag:false, why:"It is a literal fact the reader can check."}, ". The side pocket ", {t:"opens like a small mouth", flag:false, why:"It is a fresh simile that shows how the pocket opens."}, ", and the fabric is ", {t:"tough as nails", flag:true, why:"It is a cliché. Say what the fabric survives."}, ". It ", {t:"survived 200 washes in our tests", flag:false, why:"It is evidence: a fact that shows how tough the fabric is."}, "."
+      "This backpack is ", {t:"as light as a feather", flag:true, why:"“As light as a feather” is a worn-out simile. Give the weight instead."}, ": ", {t:"it weighs 600 grams", flag:false, why:"The weight is a literal fact that readers can check."}, ". The side pocket ", {t:"opens like a small mouth", flag:false, why:"“Like a small mouth” is a fresh simile, and it shows how the pocket opens."}, ", and the fabric is ", {t:"tough as nails", flag:true, why:"“Tough as nails” is a cliché. Say what the fabric survives."}, ". It ", {t:"survived 200 washes in our tests", flag:false, why:"The number of washes is a fact, and it shows how tough the fabric is."}, "."
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -765,50 +765,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l5-x1", after:1, type:"match", q:"Match each older word to a gender-neutral word that means the same.", pairs:[
-      ["chairman","chair","*Chair* (or *chairperson*) works for anyone who leads a meeting."],
-      ["fireman","firefighter","*Firefighter* describes the job, not the gender."],
+      ["chairman","chair","Anyone who leads a meeting can be called a *chair* (or *chairperson*)."],
+      ["fireman","firefighter","*Firefighter* describes the job and doesn’t mention the person’s gender."],
       ["manpower","staff","*Staff* or *workforce* covers everyone who works."],
       ["stewardess","flight attendant","*Flight attendant* is the usual job title today."]
     ]},
     {id:"w1u3-l5-x2", after:2, type:"mcq", q:"Wen sends an email to a new project team of eight people she hasn’t met. Which greeting includes everyone best?", options:[
-      {t:"“Dear Sirs,”", why:"It assumes that everyone on the team is a man."},
-      {t:"“Gentlemen,”", why:"It also assumes that everyone is a man."},
-      {t:"“Hi everyone,”", ok:true, why:"It works for any group and sounds friendly and neutral."}
+      {t:"“Dear Sirs,”", why:"“Dear Sirs” assumes that everyone on the team is a man."},
+      {t:"“Gentlemen,”", why:"“Gentlemen” assumes that everyone on the team is a man."},
+      {t:"“Hi everyone,”", ok:true, why:"“Hi everyone” works for any group, and it sounds friendly and neutral."}
     ]},
     {id:"w1u3-l5-x3", after:0, type:"mcq", q:"Imagine a local news story that begins: “A 62-year-old Muslim mother of three won the city’s pharmacist of the year award.” The story is about her work. What is the best revision?", options:[
-      {t:"“Pharmacist Aisha Rahman won the award for her free evening clinics.”", ok:true, why:"It names her and gives the detail that matters: why she won."},
-      {t:"Keep everything, because more details always make a news story more precise", why:"Precise details help only when they matter to the point. Here her religion and family don’t."},
-      {t:"“A woman won the city’s pharmacist of the year award.”", why:"It still labels her by gender, and it removes the facts that matter."},
-      {t:"Remove her name to protect her privacy", why:"She won a public award. Her name and her work are the point."}
+      {t:"“Pharmacist Aisha Rahman won the award for her free evening clinics.”", ok:true, why:"The new sentence gives her name and the detail that matters: why she won."},
+      {t:"Keep everything, because more details always make a news story more precise", why:"Precise details only help when they matter to the point. In a story about her work, her religion and family don’t."},
+      {t:"“A woman won the city’s pharmacist of the year award.”", why:"The sentence still labels her by gender, and it leaves out the facts that matter."},
+      {t:"Remove her name to protect her privacy", why:"She won a public award, so readers need to know her name and her work."}
     ]},
     {id:"w1u3-l5-x4", after:3, type:"sort", q:"Is each phrase **neutral and clear**, or **better rewritten**?", buckets:["Neutral and clear","Better rewritten"], items:[
-      {t:"uses a wheelchair", b:0, why:"It states a fact, with no pity."},
-      {t:"is confined to a wheelchair", b:1, why:"*Confined* adds pity. A wheelchair gives freedom to move. Write *uses a wheelchair*."},
-      {t:"has diabetes", b:0, why:"It states a plain fact."},
+      {t:"uses a wheelchair", b:0, why:"“Uses a wheelchair” states a fact and shows no pity."},
+      {t:"is confined to a wheelchair", b:1, why:"*Confined* adds pity, but a wheelchair gives people freedom to move. Write *uses a wheelchair*."},
+      {t:"has diabetes", b:0, why:"“Has diabetes” states a plain fact."},
       {t:"suffers from diabetes", b:1, why:"*Suffers* assumes how the person feels. Write *has diabetes*."},
-      {t:"older adults", b:0, why:"It is the form that many style guides prefer."},
-      {t:"the elderly", b:1, why:"It lumps a wide age range into one group. Write *older adults*, or give the ages."}
+      {t:"older adults", b:0, why:"Many style guides prefer “older adults.”"},
+      {t:"the elderly", b:1, why:"“The elderly” treats people of very different ages as one group. Write *older adults*, or give the ages."}
     ]},
     {id:"w1u3-l5-x5", after:3, type:"mcq", q:"Kenji is writing an article about a local group of autistic adults. He isn’t sure whether to write “autistic adults” or “adults with autism.” What should he do?", options:[
-      {t:"Always use person-first language, because it is the only respectful form", why:"Both forms are used. Many autistic people prefer identity-first language."},
-      {t:"Ask the group, or check how they describe themselves, and use that", ok:true, why:"Follow the preference of the group or person. That is what the APA guide advises."},
-      {t:"Avoid the topic, so that he can’t make a mistake", why:"Avoiding people isn’t inclusive. Asking is."},
+      {t:"Always use person-first language, because it is the only respectful form", why:"Both forms can be respectful, and many autistic people prefer identity-first language."},
+      {t:"Ask the group, or check how they describe themselves, and use that", ok:true, why:"The APA guide advises writers to follow the preference of the group or person."},
+      {t:"Avoid the topic, so that he can’t make a mistake", why:"If Kenji avoids the topic, he leaves these people out. It’s better to ask them."},
       {t:"Use a softer phrase such as “people who are differently wired”", why:"Vague euphemisms can sound patronizing. Many people prefer plain words."}
     ]},
     {id:"w1u3-l5-x6", after:4, type:"mcq", q:"Which sentence is **both** inclusive **and** clear?", options:[
-      {t:"“Our female engineer, Ana, fixed the problem.”", why:"Her gender has nothing to do with the repair."},
-      {t:"“A person of a certain age fixed the problem in two hours.”", why:"It is vague, and it hints at age for no reason."},
-      {t:"“Someone fixed the problem.”", why:"It is inclusive, but it removes the useful facts: who fixed it and how fast."},
-      {t:"“Our engineer, Ana, fixed the problem in two hours.”", ok:true, why:"It leaves out an irrelevant trait and adds a useful fact."}
+      {t:"“Our female engineer, Ana, fixed the problem.”", why:"Ana’s gender has nothing to do with the repair."},
+      {t:"“A person of a certain age fixed the problem in two hours.”", why:"“A person of a certain age” is vague, and it hints at age for no reason."},
+      {t:"“Someone fixed the problem.”", why:"“Someone” is inclusive, but readers no longer learn who fixed the problem or how fast."},
+      {t:"“Our engineer, Ana, fixed the problem in two hours.”", ok:true, why:"The sentence leaves out a trait that doesn’t matter and adds a useful fact."}
     ]},
     {id:"w1u3-l5-x7", after:6, type:"spot", q:"Tap the words in this ad that **exclude** people without a real reason.", ask:"exclude", parts:[
-      "Wanted: a ", {t:"young", flag:true, why:"Age isn’t a skill. Leave it out."}, " ", {t:"cook", flag:false, why:"This is the job title, and it is fine."}, " with ", {t:"two years’ experience", flag:false, why:"This is a real requirement for the job."}, ". ", {t:"He", flag:true, why:"It assumes the cook is a man. Use *you* or *they*."}, " must have ", {t:"a food safety certificate", flag:false, why:"This is a real requirement."}, " and be a ", {t:"native English speaker", flag:true, why:"Name the real skill instead, such as *good spoken English*."}, "."
+      "Wanted: a ", {t:"young", flag:true, why:"Being young isn’t a skill, so leave this word out."}, " ", {t:"cook", flag:false, why:"“Cook” is the job title, so it’s fine."}, " with ", {t:"two years’ experience", flag:false, why:"The job needs a cook with experience, so this is a real requirement."}, ". ", {t:"He", flag:true, why:"“He” assumes that the cook is a man. Use *you* or *they*."}, " must have ", {t:"a food safety certificate", flag:false, why:"A cook really needs a food safety certificate, so this can stay."}, " and be a ", {t:"native English speaker", flag:true, why:"People who learned English later can speak it well too. Name the real skill, such as *good spoken English*."}, "."
     ]},
     {id:"w1u3-l5-x8", after:7, type:"mcq", q:"The café review says: “The staff was nice.” Which revision uses **lesson 1** (precise words) and **lesson 4** (showing) together?", options:[
-      {t:"“The staff was very, very nice.”", why:"It is stronger, but it is still vague and still telling."},
-      {t:"“The staff was exceptionally pleasant, friendly and accommodating to us.”", why:"The words are fancier, but they are still labels. Nothing shows the kindness."},
-      {t:"“Our server remembered our oat milk without being asked.”", ok:true, why:"It gives a concrete action that shows the kindness, so readers can decide for themselves."},
-      {t:"“At the end of the day, the staff was great.”", why:"It adds a cliché to another label."}
+      {t:"“The staff was very, very nice.”", why:"“Very, very nice” is stronger, but it’s still vague, and it still tells."},
+      {t:"“The staff was exceptionally pleasant, friendly and accommodating to us.”", why:"The words are fancier, but they’re still labels. Readers don’t see what the staff did."},
+      {t:"“Our server remembered our oat milk without being asked.”", ok:true, why:"Remembering the oat milk is a concrete action that shows kindness, so readers can decide for themselves."},
+      {t:"“At the end of the day, the staff was great.”", why:"“Great” is another label, and the sentence now has a cliché as well."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -832,76 +832,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"w1u3-cp01", lesson:"w1u3-l1", level:2, q:"A gym notice says: “The pool will be closed for a while.” Which revision is most precise?", options:[
-     {t:"“The pool will be closed for some time.”", why:"It is still vague."},
-     {t:"“The pool will be closed for an extended period.”", why:"It is more formal, but just as vague."},
-     {t:"“From next month, the pool will be closed for a while for some work.”", why:"It is longer, but it still gives no dates: *a while* and *some work* stay vague."},
-     {t:"“The pool will be closed from July 1 to July 14 for cleaning.”", ok:true, why:"Dates and a reason: members can plan."}
+     {t:"“The pool will be closed for some time.”", why:"“Some time” is as vague as “a while.”"},
+     {t:"“The pool will be closed for an extended period.”", why:"“An extended period” is more formal, but just as vague."},
+     {t:"“From next month, the pool will be closed for a while for some work.”", why:"The notice is longer, but it still gives no end date. *A while* and *some work* stay vague."},
+     {t:"“The pool will be closed from July 1 to July 14 for cleaning.”", ok:true, why:"Members get the dates and the reason, so they can plan."}
    ]},
    {id:"w1u3-cp02", lesson:"w1u3-l1", level:2, q:"Which sentence moves **down** the ladder from general to specific?", options:[
-     {t:"“We bought a red kettle with a whistle.”", ok:true, why:"A specific object you can picture and hear."},
-     {t:"“We bought a few useful things for the kitchen.”", why:"It is general: *things* could be anything."},
-     {t:"“We bought an appliance.”", why:"It is still high on the ladder. Which appliance?"},
-     {t:"“We made a purchase.”", why:"It is the most general of all."}
+     {t:"“We bought a red kettle with a whistle.”", ok:true, why:"A red kettle with a whistle is a specific object that you can picture and hear."},
+     {t:"“We bought a few useful things for the kitchen.”", why:"*Things* is general, because it could be anything."},
+     {t:"“We bought an appliance.”", why:"“An appliance” is still high on the ladder. It could be a toaster or a fridge."},
+     {t:"“We made a purchase.”", why:"“A purchase” is the most general of all, because you can buy almost anything."}
    ]},
    {id:"w1u3-cp03", lesson:"w1u3-l1", level:1, q:"Which verb gives the most exact picture of someone speaking quietly so others can’t hear?", options:[
-     {t:"said", why:"It is general and gives no picture of the voice."},
-     {t:"stated", why:"It is formal, but still general."},
-     {t:"whispered", ok:true, why:"It shows the quiet voice in one word."},
-     {t:"talked", why:"It is general: it says nothing about the voice."}
+     {t:"said", why:"*Said* is general, so readers can’t imagine the voice."},
+     {t:"stated", why:"*Stated* is formal, but it’s still general."},
+     {t:"whispered", ok:true, why:"*Whispered* shows the quiet voice in one word."},
+     {t:"talked", why:"*Talked* is general and says nothing about the voice."}
    ]},
    {id:"w1u3-cp04", lesson:"w1u3-l2", level:2, q:"Which version of this sentence uses plain words? “Prior to the commencement of works, residents are requested to vacate the premises.”", options:[
-     {t:"“Before work begins, residents are requested to vacate the premises.”", why:"It is better, but *vacate the premises* is still formal."},
-     {t:"“Prior to work, please vacate.”", why:"It is shorter, but *prior to* and *vacate* stay."},
-     {t:"“Residents must exit the building prior to commencement.”", why:"The formal words are still there."},
-     {t:"“Please leave the building before the work starts.”", ok:true, why:"Every word is short and common, and the meaning is the same."}
+     {t:"“Before work begins, residents are requested to vacate the premises.”", why:"“Before work begins” is better, but *vacate the premises* is still formal."},
+     {t:"“Prior to work, please vacate.”", why:"The sentence is shorter, but *prior to* and *vacate* are still there."},
+     {t:"“Residents must exit the building prior to commencement.”", why:"*Exit* and *prior to commencement* are still formal."},
+     {t:"“Please leave the building before the work starts.”", ok:true, why:"The words are short and common, and the meaning is the same."}
    ]},
    {id:"w1u3-cp05", lesson:"w1u3-l2", level:3, q:"Rahul writes a guide for new volunteers at a food bank. He must use the term “intake form,” because it is printed on the form. What should he do?", options:[
-     {t:"Never mention the term, even though it is on the form", why:"Volunteers will see it on the form."},
-     {t:"Use it without explaining, because it is printed on the form", why:"New volunteers may not know it."},
-     {t:"Use the term and explain it the first time it appears", ok:true, why:"Define a needed term once, at first use: “the intake form (the sheet each visitor fills out).”"},
-     {t:"Replace it with a friendlier name of his own, such as “the hello sheet”", why:"Volunteers won’t find that name on the real form."}
+     {t:"Never mention the term, even though it is on the form", why:"The volunteers will see the term on the form, so they need to know it."},
+     {t:"Use it without explaining, because it is printed on the form", why:"New volunteers may not know what an intake form is."},
+     {t:"Use the term and explain it the first time it appears", ok:true, why:"If readers need a term, define it once at first use: “the intake form (the sheet each visitor fills out).”"},
+     {t:"Replace it with a friendlier name of his own, such as “the hello sheet”", why:"The volunteers won’t find the name “hello sheet” on the real form."}
    ]},
    {id:"w1u3-cp06", lesson:"w1u3-l3", level:2, q:"Which word gives a **positive** connotation for someone who spends little money?", options:[
-     {t:"stingy", why:"Negative: it sounds mean."},
-     {t:"thrifty", ok:true, why:"It sounds wise and careful."},
-     {t:"cheap", why:"It is usually negative about a person."},
-     {t:"tight-fisted", why:"It is negative. It is an informal word for stingy."}
+     {t:"stingy", why:"*Stingy* is negative, because it makes the person sound mean."},
+     {t:"thrifty", ok:true, why:"*Thrifty* makes the person sound wise and careful with money."},
+     {t:"cheap", why:"*Cheap* is usually negative when you use it about a person."},
+     {t:"tight-fisted", why:"*Tight-fisted* is an informal word for stingy, so it’s negative too."}
    ]},
    {id:"w1u3-cp07", lesson:"w1u3-l3", level:2, q:"A store must tell customers that a sale has ended early. Which message has the best tone?", options:[
-     {t:"“The sale is over. Deal with it. Check back some other time.”", why:"It is rude, and it gives no reason or real next step."},
-     {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"It gives clear news, one apology, a reason and a next step."},
-     {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"It is stiff, and it hides the reason."},
-     {t:"“So, so sorry!!! We feel terrible!!! The sale ended early!!!”", why:"It has too many apologies, and no reason or next step."}
+     {t:"“The sale is over. Deal with it. Check back some other time.”", why:"The message is rude, and it gives no reason or real next step."},
+     {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"Customers get the news clearly, with one apology, a reason and a next step."},
+     {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"The message is stiff, and it hides the reason."},
+     {t:"“So, so sorry!!! We feel terrible!!! The sale ended early!!!”", why:"The store apologizes too much and gives no reason or next step."}
    ]},
    {id:"w1u3-cp08", lesson:"w1u3-l3", level:1, q:"In the minutes of a meeting, which reporting verb is neutral?", options:[
-     {t:"explained", ok:true, why:"It reports the words without judging them."},
-     {t:"admitted", why:"Suggests something bad."},
-     {t:"boasted", why:"Suggests too much pride."},
-     {t:"insisted", why:"Suggests that others disagreed."}
+     {t:"explained", ok:true, why:"*Explained* reports the words without judging them."},
+     {t:"admitted", why:"*Admitted* suggests that somebody did something bad."},
+     {t:"boasted", why:"*Boasted* suggests that the person was too proud."},
+     {t:"insisted", why:"*Insisted* suggests that others disagreed."}
    ]},
    {id:"w1u3-cp09", lesson:"w1u3-l4", level:2, q:"Which review sentence **shows** that the service was slow?", options:[
-     {t:"“The service was extremely slow, and we were very unhappy.”", why:"It uses labels, made stronger, but it still tells."},
-     {t:"“The service was not fast.”", why:"It is still a label."},
-     {t:"“We waited 35 minutes for two coffees.”", ok:true, why:"A number lets readers judge for themselves."},
-     {t:"“Service: bad.”", why:"It is a label with no evidence."}
+     {t:"“The service was extremely slow, and we were very unhappy.”", why:"“Extremely slow” and “very unhappy” are stronger labels, but the sentence still tells."},
+     {t:"“The service was not fast.”", why:"“Not fast” is still a label, so readers can’t judge how long it took."},
+     {t:"“We waited 35 minutes for two coffees.”", ok:true, why:"The number of minutes lets readers judge the service for themselves."},
+     {t:"“Service: bad.”", why:"“Bad” is a label, and there’s no evidence for it."}
    ]},
    {id:"w1u3-cp10", lesson:"w1u3-l4", level:2, q:"Where is a fresh simile most useful?", options:[
-     {t:"In the numbered steps for resetting a home router", why:"Steps must be literal."},
-     {t:"In a fire safety notice", why:"Safety notices must be literal."},
-     {t:"In a contract", why:"Contracts must be exact and literal."},
-     {t:"In a travel essay about a market", ok:true, why:"Essays and descriptions are where images help readers see and feel."}
+     {t:"In the numbered steps for resetting a home router", why:"Readers have to follow the steps, so the words should be literal."},
+     {t:"In a fire safety notice", why:"People need to understand a safety notice at once, so the words should be literal."},
+     {t:"In a contract", why:"A contract has to be exact, so the words should be literal."},
+     {t:"In a travel essay about a market", ok:true, why:"In essays and descriptions, images help readers see and feel a place."}
    ]},
    {id:"w1u3-cp11", lesson:"w1u3-l5", level:2, q:"Which sentence is inclusive **and** precise?", options:[
-     {t:"“Nurses should check their patients’ charts every shift.”", ok:true, why:"It is plural and gender-neutral, with an exact time."},
-     {t:"“Every nurse should check her patients’ charts at the start of each shift.”", why:"It is precise, but *her* assumes all nurses are women."},
-     {t:"“Every nurse should check his or her charts sometimes.”", why:"Clumsy, and *sometimes* is vague."},
-     {t:"“Nurses, male and female, should check charts.”", why:"Mentions gender for no reason, and it is vague."}
+     {t:"“Nurses should check their patients’ charts every shift.”", ok:true, why:"The plural *nurses* includes everyone, and “every shift” gives an exact time."},
+     {t:"“Every nurse should check her patients’ charts at the start of each shift.”", why:"The sentence is precise, but *her* assumes that all nurses are women."},
+     {t:"“Every nurse should check his or her charts sometimes.”", why:"*His or her* is clumsy, and *sometimes* is vague."},
+     {t:"“Nurses, male and female, should check charts.”", why:"The sentence mentions gender for no reason, and it doesn’t say when to check the charts."}
    ]},
    {id:"w1u3-cp12", lesson:"w1u3-l5", level:3, q:"Mateus writes a profile of a colleague who is autistic. He isn’t sure which words she prefers. What is the best step?", options:[
-     {t:"Use the softest phrase he can find", why:"Soft phrases can be vague or patronizing."},
-     {t:"Ask her how she describes herself, and use her words", ok:true, why:"Use the words people use for themselves."},
-     {t:"Leave her out of the article", why:"Excluding her isn’t inclusive."},
-     {t:"Choose whichever form he hears most often in the news", why:"Her own preference matters more."}
+     {t:"Use the softest phrase he can find", why:"Soft phrases can sound vague or patronizing."},
+     {t:"Ask her how she describes herself, and use her words", ok:true, why:"It’s best to use the words that people use for themselves, and Mateus can just ask her."},
+     {t:"Leave her out of the article", why:"If Mateus leaves her out, he excludes her, and that isn’t inclusive."},
+     {t:"Choose whichever form he hears most often in the news", why:"The news can’t tell Mateus which words she prefers, and her own preference matters more."}
    ]}
   ],
   codex:[
@@ -1047,218 +1047,218 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"w1u3-q01", lesson:"w1u3-l1", level:1, q:"What makes a word **precise**?", options:[
-     {t:"It is long and formal", why:"Length and formality don’t narrow the meaning."},
-     {t:"It narrows the meaning", ok:true, why:"Precise words leave less to guess."},
-     {t:"It is a rare word that few people know", why:"Rare words often make readers stop, not understand."},
-     {t:"It expresses strong feelings", why:"Strong feelings can still be vague: “It was amazing.”"}
+     {t:"It is long and formal", why:"A long or formal word can still have a very wide meaning."},
+     {t:"It narrows the meaning", ok:true, why:"When a word has a narrow meaning, readers have less to guess."},
+     {t:"It is a rare word that few people know", why:"Many readers stop at a rare word because they don’t understand it."},
+     {t:"It expresses strong feelings", why:"A word with strong feelings can still be vague, as in “It was amazing.”"}
    ]},
    {id:"w1u3-q02", lesson:"w1u3-l1", level:1, q:"Which word is **concrete**?", options:[
-     {t:"loyalty", why:"An idea: you can’t see or touch it."},
-     {t:"progress", why:"An idea about change over time."},
-     {t:"a wet umbrella", ok:true, why:"You can see and touch it."},
-     {t:"convenience", why:"It names a quality, not a thing."}
+     {t:"loyalty", why:"Loyalty is an idea, so you can’t see or touch it."},
+     {t:"progress", why:"Progress is an idea about change over time."},
+     {t:"a wet umbrella", ok:true, why:"You can see and touch a wet umbrella."},
+     {t:"convenience", why:"Convenience is a quality, so you can’t see or touch it."}
    ]},
    {id:"w1u3-q03", lesson:"w1u3-l1", level:2, q:"Bilal’s message says: “The package will arrive soon.” What would make it most useful to the reader?", options:[
-     {t:"“The package will arrive very soon.”", why:"*Very* doesn’t add a time."},
-     {t:"“The package will be arriving at your address in the near future.”", why:"It is longer, but just as vague."},
-     {t:"“Good news: your package is on its way!”", why:"It is friendly, but it still gives no time."},
-     {t:"“The package will arrive on Wednesday between 2 and 5 p.m.”", ok:true, why:"A day and a time window let the reader plan."}
+     {t:"“The package will arrive very soon.”", why:"*Very* doesn’t tell the reader when the package will come."},
+     {t:"“The package will be arriving at your address in the near future.”", why:"The sentence is longer, but “in the near future” is just as vague as “soon.”"},
+     {t:"“Good news: your package is on its way!”", why:"The message is friendly, but it still gives no time."},
+     {t:"“The package will arrive on Wednesday between 2 and 5 p.m.”", ok:true, why:"With a day and a time window, the reader can plan."}
    ]},
    {id:"w1u3-q04", lesson:"w1u3-l1", level:2, q:"A hotel website says: “We offer a high level of comfort.” Which addition shows what *comfort* means here?", options:[
-     {t:"“Every room has blackout curtains and a quiet air conditioner.”", ok:true, why:"Concrete details support the abstract word."},
-     {t:"“Our comfort is truly second to none.”", why:"A cliché that adds no detail."},
-     {t:"“Our guests always tell us that they feel very comfortable here.”", why:"It is still abstract, and *always* is hard to believe."},
-     {t:"“Comfort is our top priority.”", why:"This is another abstract statement."}
+     {t:"“Every room has blackout curtains and a quiet air conditioner.”", ok:true, why:"The curtains and the quiet air conditioner are concrete details, so readers can see what *comfort* means here."},
+     {t:"“Our comfort is truly second to none.”", why:"“Second to none” is a cliché, and it adds no detail."},
+     {t:"“Our guests always tell us that they feel very comfortable here.”", why:"“Very comfortable” is still abstract, and *always* is hard to believe."},
+     {t:"“Comfort is our top priority.”", why:"“Our top priority” is another abstract statement."}
    ]},
    {id:"w1u3-q05", lesson:"w1u3-l1", level:1, q:"Which single word best replaces “walked in a slow, relaxed way, for pleasure”?", options:[
-     {t:"marched", why:"*Marched* is firm and regular, like soldiers."},
-     {t:"rushed", why:"*Rushed* means the opposite: moving fast."},
-     {t:"limped", why:"*Limped* means walking with an injury."},
-     {t:"strolled", ok:true, why:"*Strolled* means walking slowly and calmly, for pleasure."}
+     {t:"marched", why:"People who march walk with firm, regular steps, like soldiers."},
+     {t:"rushed", why:"*Rushed* means the opposite, because it’s about moving fast."},
+     {t:"limped", why:"Somebody who limps walks with an injury."},
+     {t:"strolled", ok:true, why:"*Strolled* has all of this in one word: walking slowly and calmly, for pleasure."}
    ]},
    {id:"w1u3-q06", lesson:"w1u3-l1", level:3, q:"Lucía’s report says only: “Customer satisfaction improved this year.” Her manager asks for more. What should she add?", options:[
-     {t:"A fact, such as complaints falling from 40 to 12 a month", ok:true, why:"A number shows what *improved* means."},
-     {t:"Stronger words: “dramatically improved”", why:"It is stronger, but it still gives no evidence."},
-     {t:"A longer sentence with more abstract words", why:"Abstract words make it harder to picture."},
-     {t:"Nothing: abstract words are clearer and more professional in reports", why:"Reports need the idea and the evidence."}
+     {t:"A fact, such as complaints falling from 40 to 12 a month", ok:true, why:"The numbers show what *improved* means."},
+     {t:"Stronger words: “dramatically improved”", why:"“Dramatically” sounds stronger, but Lucía still gives no evidence."},
+     {t:"A longer sentence with more abstract words", why:"If Lucía adds abstract words, the result gets harder to picture."},
+     {t:"Nothing: abstract words are clearer and more professional in reports", why:"A report needs the idea and the evidence for it."}
    ]},
    {id:"w1u3-q07", lesson:"w1u3-l1", level:2, q:"When is a vague word such as “a few minutes” acceptable?", options:[
-     {t:"Never: good writing must always give exact numbers and times", why:"That rule is too strong."},
-     {t:"Only in formal writing", why:"Formality has nothing to do with it."},
-     {t:"When the detail doesn’t matter, or nobody knows it", ok:true, why:"The problem is vagueness where the reader needs the detail."},
-     {t:"Whenever the writer is in a hurry", why:"Hurry is not a reason the reader cares about."}
+     {t:"Never: good writing must always give exact numbers and times", why:"Good writing doesn’t always need exact numbers, so this rule is too strong."},
+     {t:"Only in formal writing", why:"It doesn’t matter whether the text is formal or informal."},
+     {t:"When the detail doesn’t matter, or nobody knows it", ok:true, why:"A vague word is only a problem when the reader needs the detail."},
+     {t:"Whenever the writer is in a hurry", why:"Readers still need clear information, even if the writer was in a hurry."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"w1u3-q08", lesson:"w1u3-l2", level:1, q:"Which is the plain swap for “approximately”?", options:[
-     {t:"about", ok:true, why:"It has the same meaning, and it is short and common."},
-     {t:"roughly speaking", why:"It is longer, not plainer."},
-     {t:"in the region of", why:"It is a stock phrase, not a plain swap."},
-     {t:"exactly", why:"It means the opposite."}
+     {t:"about", ok:true, why:"*About* means the same as *approximately*, and it’s short and common."},
+     {t:"roughly speaking", why:"“Roughly speaking” is longer, so it isn’t a plainer choice."},
+     {t:"in the region of", why:"“In the region of” is a stock phrase, so it isn’t a plain swap."},
+     {t:"exactly", why:"*Exactly* means the opposite."}
    ]},
    {id:"w1u3-q09", lesson:"w1u3-l2", level:2, q:"When should a writer keep a longer word instead of a plain one?", options:[
-     {t:"When it sounds more professional", why:"Sounding professional isn’t a reason by itself; plain words can be professional."},
-     {t:"When the text is a formal letter", why:"Plain words work in formal writing too: *before*, not *prior to*."},
-     {t:"When it means something different and more exact", ok:true, why:"The test is meaning, not length."},
-     {t:"Whenever the text is longer than one or two pages", why:"Length of the text doesn’t change word choice."}
+     {t:"When it sounds more professional", why:"Plain words can be professional too, so this isn’t a good reason by itself."},
+     {t:"When the text is a formal letter", why:"Plain words work in formal letters too. For example, you can write *before* instead of *prior to*."},
+     {t:"When it means something different and more exact", ok:true, why:"Look at the meaning of the word. A long word is worth keeping if a plain one would say something different."},
+     {t:"Whenever the text is longer than one or two pages", why:"The length of the text doesn’t change which words are clear."}
    ]},
    {id:"w1u3-q10", lesson:"w1u3-l2", level:2, q:"A clinic flyer for patients says “Avoid NSAIDs.” What is the best fix?", options:[
-     {t:"Keep it: patients can search the internet", why:"The flyer should be clear on its own."},
-     {t:"Write “Avoid painkillers such as ibuprofen and aspirin (called NSAIDs).”", ok:true, why:"It swaps in everyday words and defines the term the patient may see again."},
-     {t:"Write it in bold so patients notice it", why:"Bold doesn’t explain the term."},
-     {t:"Remove the warning, because a short flyer with fewer details is easier to read", why:"The warning matters for safety."}
+     {t:"Keep it: patients can search the internet", why:"The flyer should be clear on its own, without an internet search."},
+     {t:"Write “Avoid painkillers such as ibuprofen and aspirin (called NSAIDs).”", ok:true, why:"The flyer now uses everyday words. It also explains the term, because patients may see it again."},
+     {t:"Write it in bold so patients notice it", why:"Patients would notice the word in bold, but they still wouldn’t know what it means."},
+     {t:"Remove the warning, because a short flyer with fewer details is easier to read", why:"Patients need this warning for their safety."}
    ]},
    {id:"w1u3-q11", lesson:"w1u3-l2", level:1, q:"What is a **buzzword**?", options:[
-     {t:"A technical term that experts in a field share", why:"That is jargon, which can be useful among insiders."},
-     {t:"A word that imitates a sound", why:"Words like *buzz* and *hiss* are a different idea."},
-     {t:"A polite phrase such as *Best regards*", why:"That is a convention."},
-     {t:"A fashionable word that says little", ok:true, why:"Examples are *synergy* and *game-changer*."}
+     {t:"A technical term that experts in a field share", why:"Technical terms that experts share are called jargon, and they can be useful among insiders."},
+     {t:"A word that imitates a sound", why:"Words like *buzz* and *hiss* do imitate sounds, but a buzzword is a different idea."},
+     {t:"A polite phrase such as *Best regards*", why:"A polite phrase like this is a convention."},
+     {t:"A fashionable word that says little", ok:true, why:"*Synergy* and *game-changer* are examples. They sound modern but don’t tell you much."}
    ]},
    {id:"w1u3-q12", lesson:"w1u3-l2", level:2, q:"A newsletter says: “Dev went above and beyond for the fundraiser.” What is the best revision?", options:[
-     {t:"“Dev went the extra mile for the fundraiser.”", why:"It swaps one cliché for another."},
-     {t:"“Dev was amazing at the fundraiser.”", why:"It gives a label without evidence."},
-     {t:"“Dev baked 120 cupcakes and ran the ticket table all day.”", ok:true, why:"Facts replace the cliché."},
-     {t:"“Dev truly and genuinely went above and beyond for everyone at the fundraiser.”", why:"Intensifiers don’t fix a cliché."}
+     {t:"“Dev went the extra mile for the fundraiser.”", why:"“Went the extra mile” is a cliché too."},
+     {t:"“Dev was amazing at the fundraiser.”", why:"“Amazing” is a label without evidence."},
+     {t:"“Dev baked 120 cupcakes and ran the ticket table all day.”", ok:true, why:"Now readers learn what Dev did, so the cliché isn’t needed."},
+     {t:"“Dev truly and genuinely went above and beyond for everyone at the fundraiser.”", why:"*Truly* and *genuinely* make the sentence stronger, but the cliché is still there."}
    ]},
    {id:"w1u3-q13", lesson:"w1u3-l2", level:3, q:"A study found that readers felt less able to understand science texts full of jargon, even when the terms were defined. What does this suggest for writers?", options:[
-     {t:"Defining terms is useless, so never define them", why:"Definitions still help when a term is needed."},
-     {t:"Jargon is fine as long as there is a glossary at the end", why:"The study suggests a glossary is not enough on its own."},
-     {t:"Swap jargon when you can; define what readers need", ok:true, why:"Swap first; define when you must."},
-     {t:"Write only for experts", why:"That leaves out most readers."}
+     {t:"Defining terms is useless, so never define them", why:"When readers need a term, a definition still helps them."},
+     {t:"Jargon is fine as long as there is a glossary at the end", why:"In the study, readers had trouble even with defined terms, so a glossary probably isn’t enough on its own."},
+     {t:"Swap jargon when you can; define what readers need", ok:true, why:"Use a plain word first if there is one. If readers need the technical term, define it."},
+     {t:"Write only for experts", why:"If you write only for experts, you leave out most readers."}
    ]},
    {id:"w1u3-q14", lesson:"w1u3-l2", level:2, q:"Why can idioms such as “ballpark figure” cause problems in international emails?", options:[
-     {t:"They are grammatically wrong in formal English", why:"They are correct English."},
-     {t:"They are too formal for an email to partners", why:"Many idioms are informal."},
-     {t:"They are always offensive to readers abroad", why:"Most idioms aren’t offensive, just unclear to some readers."},
-     {t:"They may be taken literally", ok:true, why:"An idiom’s meaning isn’t the sum of its words."}
+     {t:"They are grammatically wrong in formal English", why:"Idioms are correct English, so grammar isn’t the problem."},
+     {t:"They are too formal for an email to partners", why:"Many idioms are informal, so they aren’t too formal for an email."},
+     {t:"They are always offensive to readers abroad", why:"Most idioms aren’t offensive. They’re just unclear to some readers."},
+     {t:"They may be taken literally", ok:true, why:"You can’t work out the meaning of an idiom from its separate words."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"w1u3-q15", lesson:"w1u3-l3", level:1, q:"What is **tone** in writing?", options:[
-     {t:"The attitude the words show to the reader and topic", ok:true, why:"A tone can be friendly, cold, patient or annoyed, for example."},
-     {t:"The number of words in each sentence of the text", why:"That is sentence length."},
-     {t:"The typeface, size and color of the text on the page", why:"That is typography."},
-     {t:"The grammar rules that a text follows or breaks", why:"Correct grammar can still have a cold tone."}
+     {t:"The attitude the words show to the reader and topic", ok:true, why:"The tone of a text can be friendly, cold, patient or annoyed, for example."},
+     {t:"The number of words in each sentence of the text", why:"The number of words in a sentence is its length."},
+     {t:"The typeface, size and color of the text on the page", why:"The look of the text on the page is called typography."},
+     {t:"The grammar rules that a text follows or breaks", why:"A text can have correct grammar and still sound cold."}
    ]},
    {id:"w1u3-q16", lesson:"w1u3-l3", level:2, q:"Which register is the safe default for an email to a colleague you have never met?", options:[
-     {t:"Informal, with jokes to build a friendship", why:"Jokes can misfire with a stranger."},
-     {t:"Very formal, like a legal letter", why:"It can sound cold or distant."},
-     {t:"Neutral: polite, clear and friendly", ok:true, why:"Start neutral, then match the other person’s level."},
-     {t:"Any register, because colleagues don’t notice", why:"Readers react to register."}
+     {t:"Informal, with jokes to build a friendship", why:"A joke can easily go wrong with somebody you don’t know."},
+     {t:"Very formal, like a legal letter", why:"A very formal email can sound cold or distant."},
+     {t:"Neutral: polite, clear and friendly", ok:true, why:"Start with a neutral register, then match the other person’s level when they reply."},
+     {t:"Any register, because colleagues don’t notice", why:"Readers do react to the register, even if they don’t talk about it."}
    ]},
    {id:"w1u3-q17", lesson:"w1u3-l3", level:2, q:"Which pair of words has the same denotation but different connotations?", options:[
-     {t:"*brave* and *afraid*", why:"They have opposite meanings, so the difference is more than a feeling."},
-     {t:"*confident* and *arrogant*", ok:true, why:"Both describe strong belief in yourself; one sounds good, one bad."},
-     {t:"*borrow* and *lend*", why:"Different actions: one person takes, the other gives."},
-     {t:"*early* and *late*", why:"They have different meanings about time."}
+     {t:"*brave* and *afraid*", why:"*Brave* and *afraid* have opposite meanings, so they differ in more than the feeling they carry."},
+     {t:"*confident* and *arrogant*", ok:true, why:"Both words describe someone who strongly believes in themselves, but *confident* sounds good and *arrogant* sounds bad."},
+     {t:"*borrow* and *lend*", why:"*Borrow* and *lend* are different actions. One person takes something, and the other gives it."},
+     {t:"*early* and *late*", why:"*Early* and *late* have different meanings about time."}
    ]},
    {id:"w1u3-q18", lesson:"w1u3-l3", level:2, q:"In a news report, “The minister **claimed** the roads were safe” suggests what?", options:[
-     {t:"Nothing: *claimed* is the same as *said*", why:"*Claimed* adds doubt."},
-     {t:"That the minister was joking", why:"Nothing suggests a joke."},
-     {t:"That the reporter agrees", why:"It suggests the opposite."},
-     {t:"That the statement may not be true", ok:true, why:"*Claimed* is a loaded reporting verb."}
+     {t:"Nothing: *claimed* is the same as *said*", why:"*Claimed* isn’t the same as *said*, because it adds doubt."},
+     {t:"That the minister was joking", why:"*Claimed* doesn’t tell you anything about a joke."},
+     {t:"That the reporter agrees", why:"A reporter who writes *claimed* seems to have doubts about the statement."},
+     {t:"That the statement may not be true", ok:true, why:"*Claimed* is a loaded reporting verb. It makes readers doubt the minister’s words."}
    ]},
    {id:"w1u3-q19", lesson:"w1u3-l3", level:3, q:"Sofia’s landlord hasn’t fixed a leak for three weeks. Which email is most likely to get a repair?", options:[
-     {t:"“Your so-called maintenance is useless. Fix it now!”", why:"Insults make the reader defensive."},
-     {t:"“The leak under the kitchen sink, reported on May 2, is still there. Could someone repair it by Friday?”", ok:true, why:"It gives exact facts and a clear request, so it is firm and polite."},
-     {t:"“So sorry to bother you again, I know you are very busy, but maybe if it’s possible, could someone look at it?”", why:"It has too many apologies, no facts and no date."},
-     {t:"“It is hereby requested that attention be given to the matter of the leak.”", why:"It is stiff, and it gives no date."}
+     {t:"“Your so-called maintenance is useless. Fix it now!”", why:"If Sofia insults the landlord, they’ll defend themselves and may not help."},
+     {t:"“The leak under the kitchen sink, reported on May 2, is still there. Could someone repair it by Friday?”", ok:true, why:"Sofia gives exact facts and makes a clear request, so she sounds firm and polite."},
+     {t:"“So sorry to bother you again, I know you are very busy, but maybe if it’s possible, could someone look at it?”", why:"Sofia apologizes too much, and the landlord gets no facts and no date."},
+     {t:"“It is hereby requested that attention be given to the matter of the leak.”", why:"The email is stiff, and it gives no date."}
    ]},
    {id:"w1u3-q20", lesson:"w1u3-l3", level:2, q:"Which euphemism **hides** information that readers need?", options:[
-     {t:"“Our old cat was put to sleep last week.”", why:"It is gentle, and readers know what happened."},
-     {t:"“He is between jobs at the moment.”", why:"It is gentle, and readers still understand that he has no job now."},
-     {t:"“The store had a year of negative growth.”", ok:true, why:"It hides the plain fact: sales fell."},
-     {t:"“She is expecting a baby.”", why:"It is gentle and clear."}
+     {t:"“Our old cat was put to sleep last week.”", why:"“Put to sleep” is gentle, and readers know what happened to the cat."},
+     {t:"“He is between jobs at the moment.”", why:"“Between jobs” is gentle, and readers still understand that he has no job now."},
+     {t:"“The store had a year of negative growth.”", ok:true, why:"“Negative growth” hides the plain fact that sales fell."},
+     {t:"“She is expecting a baby.”", why:"“Expecting a baby” is gentle, and everybody knows what it means."}
    ]},
    {id:"w1u3-q21", lesson:"w1u3-l3", level:1, q:"According to the Federal Plain Language Guidelines, what is true of contractions such as *don’t*?", options:[
-     {t:"Use them when appropriate", ok:true, why:"That is the guideline’s heading (III.a.1.v)."},
-     {t:"Never use them in any writing", why:"The guidelines don’t say that."},
-     {t:"Use them only in legal documents", why:"Legal documents are where they are least used."},
-     {t:"They are always informal slang", why:"They are standard English."}
+     {t:"Use them when appropriate", ok:true, why:"The guidelines have a section with this advice as its heading (III.a.1.v)."},
+     {t:"Never use them in any writing", why:"The guidelines don’t forbid contractions."},
+     {t:"Use them only in legal documents", why:"Legal documents use contractions less than most other texts."},
+     {t:"They are always informal slang", why:"Contractions are standard English, so they aren’t slang."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"w1u3-q22", lesson:"w1u3-l4", level:1, q:"Which sentence **shows** instead of tells?", options:[
-     {t:"“The baby was tired.”", why:"It names the state."},
-     {t:"“The baby was very, very tired.”", why:"It is stronger, but it still tells."},
-     {t:"“Everyone in the room could tell the baby was very tired.”", why:"It is still a label, only from other people."},
-     {t:"“The baby rubbed his eyes and dropped his spoon.”", ok:true, why:"Actions let the reader see the tiredness."}
+     {t:"“The baby was tired.”", why:"The sentence names the baby’s state directly, so it tells."},
+     {t:"“The baby was very, very tired.”", why:"“Very, very tired” is stronger, but the sentence still tells."},
+     {t:"“Everyone in the room could tell the baby was very tired.”", why:"“Very tired” is still a label. This time it comes from other people."},
+     {t:"“The baby rubbed his eyes and dropped his spoon.”", ok:true, why:"Readers can see from the baby’s actions that he’s tired."}
    ]},
    {id:"w1u3-q23", lesson:"w1u3-l4", level:2, q:"Why is “Show, don’t tell” too strong as a rule?", options:[
-     {t:"Because showing is always confusing", why:"Showing is often clearer and stronger."},
+     {t:"Because showing is always confusing", why:"Showing isn’t always confusing. It’s often clearer and stronger."},
      {t:"Because readers usually prefer clear labels to details", why:"Readers often believe evidence more than labels."},
-     {t:"Because only poems should show", why:"Reports and letters can show with evidence too."},
-     {t:"Because telling is quicker, and texts need both", ok:true, why:"Both have jobs: tell to move fast, show what matters."}
+     {t:"Because only poems should show", why:"Reports and letters can show too, when they give evidence."},
+     {t:"Because telling is quicker, and texts need both", ok:true, why:"Tell when you want to move on fast, and show when something matters. Most texts need both."}
    ]},
    {id:"w1u3-q24", lesson:"w1u3-l4", level:1, q:"“The city at night was a jewelry box.” What figure of speech is this?", options:[
-     {t:"Metaphor", ok:true, why:"It says the city **is** a jewelry box, without *like* or *as*."},
-     {t:"Simile", why:"A simile uses *like* or *as*."},
-     {t:"Personification", why:"Nothing is given human actions."},
-     {t:"Dead metaphor", why:"This image is still alive: readers picture it."}
+     {t:"Metaphor", ok:true, why:"The sentence says that the city **is** a jewelry box, without *like* or *as*."},
+     {t:"Simile", why:"A simile needs *like* or *as*, and this sentence has neither."},
+     {t:"Personification", why:"The city doesn’t do anything human here, so it isn’t personification."},
+     {t:"Dead metaphor", why:"Readers still picture a jewelry box, so this metaphor is alive."}
    ]},
    {id:"w1u3-q25", lesson:"w1u3-l4", level:2, q:"Which is a **dead metaphor** that writers can use freely?", options:[
-     {t:"“Her smile was a sunrise.”", why:"It is a living metaphor: readers see the picture."},
-     {t:"“the leg of the table”", ok:true, why:"Nobody pictures a real leg. It is a normal phrase now."},
-     {t:"“as busy as a bee”", why:"It is a clichéd simile, not a dead metaphor."},
-     {t:"“The engine coughed.”", why:"It is personification, and it is still alive."}
+     {t:"“Her smile was a sunrise.”", why:"Readers can picture the sunrise, so this metaphor is still alive."},
+     {t:"“the leg of the table”", ok:true, why:"Nobody pictures a real leg, because “the leg of the table” is a normal phrase now."},
+     {t:"“as busy as a bee”", why:"“As busy as a bee” is a simile, because it uses *as*. It’s also a cliché."},
+     {t:"“The engine coughed.”", why:"Coughing is something people do, so this is personification, and readers still notice the image."}
    ]},
    {id:"w1u3-q26", lesson:"w1u3-l4", level:3, q:"Chloe writes the instructions for a new coffee machine: “Treat the steam wand like a sleeping dragon.” What should she do?", options:[
-     {t:"Keep it: it is vivid and memorable", why:"Vivid, but readers don’t know what to do."},
-     {t:"Add a second image, such as a storm, so the meaning of the first one is clearer", why:"That may create a mixed metaphor."},
-     {t:"Use literal words: “The steam wand gets very hot. Don’t touch it.”", ok:true, why:"Instructions must say exactly what to do."},
-     {t:"Change it to a simile with *as*", why:"It is still figurative and still unclear."}
+     {t:"Keep it: it is vivid and memorable", why:"The dragon is vivid, but readers don’t learn what to do."},
+     {t:"Add a second image, such as a storm, so the meaning of the first one is clearer", why:"With a second image, Chloe may create a mixed metaphor."},
+     {t:"Use literal words: “The steam wand gets very hot. Don’t touch it.”", ok:true, why:"Instructions must say exactly what to do, and now readers know not to touch the wand."},
+     {t:"Change it to a simile with *as*", why:"A simile is still figurative, so the instruction would stay unclear."}
    ]},
    {id:"w1u3-q27", lesson:"w1u3-l4", level:2, q:"Which cover-letter sentence gives **evidence** instead of a label?", options:[
-     {t:"“I am a creative problem-solver.”", why:"It is only a label."},
-     {t:"“I have excellent communication skills.”", why:"It is only a label."},
-     {t:"“I am passionate about customer service and always put the customer first.”", why:"It states a feeling, not evidence."},
-     {t:"“I wrote the store’s new returns guide, which cut return questions by half.”", ok:true, why:"It names a real task with a result."}
+     {t:"“I am a creative problem-solver.”", why:"“Creative problem-solver” is only a label."},
+     {t:"“I have excellent communication skills.”", why:"“Excellent communication skills” is only a label."},
+     {t:"“I am passionate about customer service and always put the customer first.”", why:"“Passionate” describes a feeling, but it doesn’t prove anything."},
+     {t:"“I wrote the store’s new returns guide, which cut return questions by half.”", ok:true, why:"The writer names a real task and its result."}
    ]},
    {id:"w1u3-q28", lesson:"w1u3-l4", level:2, q:"“We’ll cross that bridge when it rains.” What is the problem?", options:[
-     {t:"It is a simile", why:"There is no *like* or *as*."},
-     {t:"It mixes two images that don’t fit together", ok:true, why:"It joins a bridge to cross and rain to wait for, so it is a mixed metaphor."},
-     {t:"It is too literal", why:"It is figurative."},
-     {t:"It is a dead metaphor, so readers won’t notice it", why:"Readers notice both images, and they clash."}
+     {t:"It is a simile", why:"A simile needs *like* or *as*, and this sentence has neither."},
+     {t:"It mixes two images that don’t fit together", ok:true, why:"You cross a bridge, but you wait for rain. The two images don’t fit together, so this is a mixed metaphor."},
+     {t:"It is too literal", why:"The sentence is figurative, because nobody means a real bridge."},
+     {t:"It is a dead metaphor, so readers won’t notice it", why:"Readers notice both images, and the two clash."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"w1u3-q29", lesson:"w1u3-l5", level:1, q:"What is **inclusive language**?", options:[
-     {t:"A list of words that are banned in all public writing", why:"It is a set of habits, not a banned list."},
-     {t:"Writing that mentions everyone’s background in every text", why:"Mention traits only when they matter."},
-     {t:"Writing that uses only soft, gentle words", why:"Plain, respectful words are usually better than soft, vague ones."},
-     {t:"Wording that doesn’t leave out or talk down to people", ok:true, why:"It is often just more precise language."}
+     {t:"A list of words that are banned in all public writing", why:"Inclusive language is a set of habits. It isn’t a list of banned words."},
+     {t:"Writing that mentions everyone’s background in every text", why:"You only need to mention a person’s background when it matters."},
+     {t:"Writing that uses only soft, gentle words", why:"Soft words can be vague. Plain, respectful words are usually better."},
+     {t:"Wording that doesn’t leave out or talk down to people", ok:true, why:"Inclusive wording is often just more precise wording."}
    ]},
    {id:"w1u3-q30", lesson:"w1u3-l5", level:2, q:"A form says: “Each member should update his address.” Which revision is clear and inclusive?", options:[
-     {t:"“Each member should update his/her address.”", why:"Clumsy, and it still leaves out some members."},
-     {t:"“Each member should update one’s address.”", why:"It is stiff and unusual in modern English."},
-     {t:"“Each man should update his address.”", why:"It excludes everyone who isn’t a man."},
-     {t:"“Please update your address.”", ok:true, why:"Speaking to the reader as *you* is clear and includes everyone."}
+     {t:"“Each member should update his/her address.”", why:"“His/her” is clumsy, and it still leaves out some members."},
+     {t:"“Each member should update one’s address.”", why:"“One’s” sounds stiff and unusual in modern English."},
+     {t:"“Each man should update his address.”", why:"“Each man” excludes everyone who isn’t a man."},
+     {t:"“Please update your address.”", ok:true, why:"If you speak to the reader as *you*, the sentence is clear and includes everyone."}
    ]},
    {id:"w1u3-q31", lesson:"w1u3-l5", level:2, q:"Which phrase is **neutral**?", options:[
      {t:"“a victim of a stroke”", why:"*Victim* adds pity."},
      {t:"“suffers from epilepsy”", why:"*Suffers* assumes how the person feels."},
-     {t:"“uses a hearing aid”", ok:true, why:"It states a plain fact."},
+     {t:"“uses a hearing aid”", ok:true, why:"“Uses a hearing aid” states a plain fact."},
      {t:"“confined to bed”", why:"*Confined* adds pity."}
    ]},
    {id:"w1u3-q32", lesson:"w1u3-l5", level:1, q:"Which is an example of **identity-first** language?", options:[
-     {t:"“a person with a visual impairment”", why:"Person-first: the person comes first."},
-     {t:"“people living with diabetes”", why:"This is person-first language."},
-     {t:"“a teacher who has hearing loss”", why:"This is person-first language."},
-     {t:"“a Deaf teacher”", ok:true, why:"The identity comes first, as many Deaf people prefer."}
+     {t:"“a person with a visual impairment”", why:"The word *person* comes before the disability, so this is person-first language."},
+     {t:"“people living with diabetes”", why:"The word *people* comes before the condition, so this is person-first language."},
+     {t:"“a teacher who has hearing loss”", why:"The word *teacher* comes before the hearing loss, so this is person-first language."},
+     {t:"“a Deaf teacher”", ok:true, why:"*Deaf* comes before *teacher*, and many Deaf people prefer this order."}
    ]},
    {id:"w1u3-q33", lesson:"w1u3-l5", level:3, q:"A job ad asks for a “native English speaker.” The job is answering customer emails. What is the best fix?", options:[
-     {t:"Replace it with the real skill: “excellent written English”", ok:true, why:"It names what the job needs and doesn’t exclude good writers who learned English later."},
-     {t:"Keep it, because it is the usual phrase", why:"Usual isn’t the same as precise or fair."},
-     {t:"Replace it with “English speakers from the US, UK or Canada only”", why:"Still excludes people for where they come from, not for their skill."},
-     {t:"Remove all language requirements", why:"The job does need good written English."}
+     {t:"Replace it with the real skill: “excellent written English”", ok:true, why:"“Excellent written English” names what the job needs. It doesn’t exclude good writers who learned English later."},
+     {t:"Keep it, because it is the usual phrase", why:"A phrase can be usual and still not be precise or fair."},
+     {t:"Replace it with “English speakers from the US, UK or Canada only”", why:"This ad would still exclude people because of where they come from, even if their English is excellent."},
+     {t:"Remove all language requirements", why:"The person will answer customer emails, so the job does need good written English."}
    ]},
    {id:"w1u3-q34", lesson:"w1u3-l5", level:2, q:"Why might “differently abled” be a weak choice?", options:[
-     {t:"It is grammatically wrong", why:"It is grammatical."},
-     {t:"It is too precise", why:"The problem is the opposite."},
-     {t:"Many disabled people find it vague or patronizing", ok:true, why:"Plain and respectful is usually better than soft and vague."},
-     {t:"It is a medical term that only doctors and nurses should use", why:"It isn’t a medical term."}
+     {t:"It is grammatically wrong", why:"“Differently abled” has correct grammar."},
+     {t:"It is too precise", why:"“Differently abled” isn’t precise at all, so the problem is the opposite."},
+     {t:"Many disabled people find it vague or patronizing", ok:true, why:"Plain, respectful words are usually better than soft, vague ones."},
+     {t:"It is a medical term that only doctors and nurses should use", why:"“Differently abled” isn’t a medical term."}
    ]},
    {id:"w1u3-q35", lesson:"w1u3-l5", level:2, q:"You compare your first and final café reviews. Which note shows the most learning?", options:[
-     {t:"“My second one is better, because it is longer and uses more interesting words.”", why:"Length and fancy words aren’t the same as better choices, and it names no real change."},
-     {t:"“I replaced ‘the food was nice’ with the dish, its price and what made it good.”", ok:true, why:"It names a change and the reason for it."},
-     {t:"“My second one is longer.”", why:"Length alone isn’t a sign of quality."},
-     {t:"“I spent more time on it.”", why:"Time isn’t the same as better choices."}
+     {t:"“My second one is better, because it is longer and uses more interesting words.”", why:"Longer texts and fancy words aren’t always better, and the note doesn’t name a real change."},
+     {t:"“I replaced ‘the food was nice’ with the dish, its price and what made it good.”", ok:true, why:"The note names the change and shows what made it better."},
+     {t:"“My second one is longer.”", why:"A longer review isn’t always a better one."},
+     {t:"“I spent more time on it.”", why:"You can spend a lot of time on a text without making better choices."}
    ]}
   ]
 });

@@ -38,15 +38,15 @@ ICA.addUnit({
     {
      "t": "A question mark",
      "ok": true,
-     "why": "It keeps the card honest until you know."
+     "why": "The question mark shows that you still have to find out."
     },
     {
      "t": "“Freezer”, since most homes have one",
-     "why": "That’s a guess, and it isn’t true in many places."
+     "why": "You’d only be guessing, and in many places it isn’t true that most homes have a freezer."
     },
     {
      "t": "“No freezer”, to be careful",
-     "why": "That’s a guess in the other direction."
+     "why": "“No freezer” is a guess too, because you don’t know that either."
     },
     {
      "t": "Nothing, so that nobody notices the gap in your plan",
@@ -62,7 +62,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "A three-course supper with candles",
-     "why": "That’s a full version with extra butter."
+     "why": "Three courses with candles are more than even a full evening needs."
     },
     {
      "t": "Bread, cheese and an early night",
@@ -71,11 +71,11 @@ ICA.addUnit({
     },
     {
      "t": "No supper, because it’s late",
-     "why": "The tiny version still takes care of people."
+     "why": "Even on a tiny evening, people need to eat."
     },
     {
      "t": "Cleaning until the kitchen shines, and then a quick snack",
-     "why": "The order is upside down on a hard day."
+     "why": "On a hard day, people should eat and rest first. The kitchen can wait."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Monday’s supper is more important",
-     "why": "The arrow is about food that moves, not about rank."
+     "why": "The arrow shows food that moves to the next day. It doesn’t say which supper is more important."
     },
     {
      "t": "They shop on Sunday for the whole week",
-     "why": "Shopping has its own day. The arrow shows a leftover."
+     "why": "Shopping has its own day in the plan. The arrow shows a leftover."
     },
     {
      "t": "Sunday’s pot feeds Monday, too",
      "ok": true,
-     "why": "One evening of cooking makes two suppers."
+     "why": "They cook on one evening, and it makes two suppers."
     },
     {
      "t": "Nobody eats on Sunday",
-     "why": "They do! And some of it is left."
+     "why": "They do eat on Sunday, and some of the food is left over."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A blanket for a double bed",
-     "why": "That’s a friend for the whole winter."
+     "why": "A blanket this big will keep you busy for the whole winter."
     },
     {
      "t": "A button on a shirt",
      "ok": true,
-     "why": "It’s small, useful and finished tonight."
+     "why": "A button is small and useful, and you can finish it tonight."
     },
     {
      "t": "A sweater with two colors",
-     "why": "That takes many evenings, and a swatch first."
+     "why": "A sweater takes many evenings, and you need to knit a swatch first."
     },
     {
      "t": "Curtains for all of the windows in the home",
-     "why": "One curtain hem, perhaps. All of them need more time."
+     "why": "You could perhaps hem one curtain. All of them need more time."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "“Two people need the bathroom at 6:30.”",
      "ok": true,
-     "why": "It’s a spot that pinches every day, so you can begin there."
+     "why": "This problem comes back every day, so it’s a good place to begin."
     },
     {
      "t": "“We have two gas burners.”",
-     "why": "That’s a fact for the kitchen line."
+     "why": "The burners are a fact about the kitchen, so they go on the kitchen line."
     },
     {
      "t": "“Rent is due on the 3rd.”",
-     "why": "That’s a fixed date."
+     "why": "The rent has a fixed date, so it goes on that line."
     },
     {
      "t": "“Grandpa was born in a village by the sea.”",
-     "why": "That’s a lovely fact about who’s home."
+     "why": "This lovely fact belongs on the line about who’s home."
     }
    ]
   },
@@ -162,7 +162,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The window cleaning",
-     "why": "Jobs find a place later. Something else goes first."
+     "why": "Jobs find their place later. Something else goes first."
     },
     {
      "t": "A list of new recipes",
@@ -170,12 +170,12 @@ ICA.addUnit({
     },
     {
      "t": "All jobs that were left over from last month",
-     "why": "Then the month is full before it has started."
+     "why": "If you begin with these jobs, the month is full before it has started."
     },
     {
      "t": "The evenings for rest",
      "ok": true,
-     "why": "After the fixed dates, rest comes second."
+     "why": "The fixed dates are already in, and rest comes second."
     }
    ]
   },
@@ -187,11 +187,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "The squash, because it’s the biggest",
-     "why": "A whole squash is patient."
+     "why": "A whole squash keeps for a long time, so it can wait."
     },
     {
      "t": "The cabbage, because it takes space",
-     "why": "It’s firm, and it can wait."
+     "why": "A cabbage is firm, so it can wait."
     },
     {
      "t": "The lentils, because they’ve been in the cupboard the longest of all",
@@ -200,7 +200,7 @@ ICA.addUnit({
     {
      "t": "The spinach, because it’s the most fragile",
      "ok": true,
-     "why": "Leaves can’t wait. The others can."
+     "why": "Spinach leaves go bad quickly, and the other foods can wait."
     }
    ]
   },
@@ -212,12 +212,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "15",
-     "why": "That was before the surprise."
+     "why": "They had 15 left before the surprise came."
     },
     {
      "t": "0",
      "ok": true,
-     "why": "In: 420 + 25 = 445. Out: 405 + 40 = 445. It just balances."
+     "why": "In: 420 + 25 = 445. Out: 405 + 40 = 445. The two sides are equal, so nothing is left and nothing is missing."
     },
     {
      "t": "−25",
@@ -225,7 +225,7 @@ ICA.addUnit({
     },
     {
      "t": "40",
-     "why": "That’s the price of the surprise."
+     "why": "40 is the price of the surprise."
     }
    ]
   },
@@ -238,19 +238,19 @@ ICA.addUnit({
     {
      "t": "Ask the neighbor for one clear thing, with a day",
      "ok": true,
-     "why": "One piece with a day is easy to say yes to, and it doesn’t wear anyone out."
+     "why": "If you ask for one thing on one day, it’s easy to say yes, and the neighbor won’t get worn out."
     },
     {
      "t": "Add a second page of jobs for the neighbor",
-     "why": "The neighbor has knees and a life, too."
+     "why": "The neighbor gets tired too, and has a life of their own."
     },
     {
      "t": "Cross out the neighbor, because you should manage everything alone",
-     "why": "Nobody has to be the whole plan."
+     "why": "You don’t have to do everything alone."
     },
     {
      "t": "Write “as always” next to it",
-     "why": "Then nobody notices when it gets too much."
+     "why": "If the page says “as always”, nobody notices when it gets too much."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Pay 45 today, because surprises should end quickly",
-     "why": "The friend’s bicycle gives you time, and time saves 15."
+     "why": "With the friend’s bicycle, you don’t have to hurry, and you save 15 if you wait."
     },
     {
      "t": "Buy a new bicycle, so that it never happens again",
-     "why": "Question 2 asks for a smaller answer, not a bigger one."
+     "why": "Question 2 asks if a smaller answer is enough. A new bicycle is a bigger one."
     },
     {
      "t": "Borrow it, and repair yours on Saturday",
      "ok": true,
-     "why": "Work is safe, and the price is lower."
+     "why": "You can still get to work, and the repair costs less."
     },
     {
      "t": "Stop going to work until the jar is full again",
-     "why": "The jar fills from that work."
+     "why": "The money in the jar comes from that work."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“The desk goes in the corner, because a video said so.”",
-     "why": "The video has never met them."
+     "why": "The people in the video don’t know who lives here."
     },
     {
      "t": "“The bed moves, because it’s Sunday.”",
-     "why": "Sunday is a day, not a reason."
+     "why": "The day of the week doesn’t tell you why the bed should move."
     },
     {
      "t": "“The rug is gone, because rugs are old-fashioned now and everyone knows it.”",
-     "why": "That’s fashion. What about their feet?"
+     "why": "This reason is about fashion. Do the people here like a warm rug under their feet?"
     },
     {
      "t": "“The low lamp stays on, because she gets up at night.”",
      "ok": true,
-     "why": "It comes from how somebody really lives."
+     "why": "This reason comes from how somebody really lives."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write even more beautiful reasons",
-     "why": "Reasons are fine already. The month has no space."
+     "why": "The reasons are already fine. The month has no space left."
     },
     {
      "t": "Take one thing out, and leave the gap",
      "ok": true,
-     "why": "A little empty space lets the plan survive a cold or a cousin."
+     "why": "With a little empty space, the plan still works when somebody catches a cold or a cousin comes to visit."
     },
     {
      "t": "Begin again with another household",
-     "why": "This one only needs some air."
+     "why": "This plan can stay. It only needs some empty space."
     },
     {
      "t": "Add a second craft project, so that there’s something to look forward to",
-     "why": "That makes a full month fuller."
+     "why": "The month is full already, and a second project would make it even fuller."
     }
    ]
   }
@@ -601,32 +601,32 @@ ICA.addUnit({
       {
        "t": "The market is on Saturday.",
        "b": 0,
-       "why": "It’s in the kitchen line."
+       "why": "You can read this in the kitchen line."
       },
       {
        "t": "The granddaughter would rather be with her friends.",
        "b": 1,
-       "why": "Perhaps, or perhaps not. The card doesn’t say. Ask her."
+       "why": "Maybe she would, but the card doesn’t say so. Ask her."
       },
       {
        "t": "One wall of the home is cold.",
        "b": 0,
-       "why": "It’s in the line “Where”."
+       "why": "You can read this in the line “Where”."
       },
       {
        "t": "The grandmother finds sewing tiring at her age.",
        "b": 1,
-       "why": "The card says that sewing matters to her. The dark corner is the problem."
+       "why": "The card says that sewing matters to her. The problem is the dark corner."
       },
       {
        "t": "There are 40 units for surprises.",
        "b": 0,
-       "why": "It’s in the money line."
+       "why": "You can read this in the money line."
       },
       {
        "t": "The children’s mother doesn’t visit enough.",
        "b": 1,
-       "why": "That’s a judgment about someone’s life. The card gives only the dates."
+       "why": "This is a judgment about someone’s life. The card gives only the dates."
       }
      ]
     },
@@ -639,22 +639,22 @@ ICA.addUnit({
       [
        "What matters",
        "What should the plan protect?",
-       "The plan is there for these things."
+       "These things matter most to the people, so the plan should keep them safe."
       ],
       [
        "What’s hard right now",
        "Where should we begin?",
-       "One small change here helps every day."
+       "If you change one small thing here, it helps every day."
       ],
       [
        "Fixed dates",
        "What can’t move?",
-       "The rest of the month grows around them."
+       "These dates stay where they are, so you plan the rest of the month around them."
       ],
       [
        "Kitchen",
        "What can we cook with?",
-       "One burner and no fridge lead to other suppers than an oven does."
+       "With one burner and no fridge, you cook other suppers than with an oven."
       ]
      ]
     },
@@ -666,20 +666,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "480, because it’s in the middle",
-       "why": "In a month with 400, a plan for 480 would be 80 short."
+       "why": "In a month with 400, a plan for 480 would be 80 units short."
       },
       {
        "t": "400, because it’s a low month",
        "ok": true,
-       "why": "If the plan works with 400, every better month is good news."
+       "why": "If the plan works with 400, it also works in every better month."
       },
       {
        "t": "560, because a plan should be hopeful",
-       "why": "Hope is lovely. It can’t pay the rent on the 3rd."
+       "why": "It’s lovely to be hopeful, but hope can’t pay the rent on the 3rd."
       },
       {
        "t": "None, because it changes too much",
-       "why": "A changing income needs a planning number even more."
+       "why": "If the income changes, the plan needs a number even more."
       }
      ]
     },
@@ -693,31 +693,31 @@ ICA.addUnit({
       {
        "t": "Three housemates share one fridge.",
        "flag": false,
-       "why": "That’s a fact from the table."
+       "why": "You can find this fact in the table."
       },
       " ",
       {
        "t": "The students are probably messy.",
        "flag": true,
-       "why": "Nothing on the card says so. Some students iron their napkins."
+       "why": "Nothing on the card says so. Some students even iron their napkins."
       },
       " ",
       {
        "t": "Each pays 90 units a month for food.",
        "flag": false,
-       "why": "A clear number from the table."
+       "why": "The table gives this number, so it’s a fact."
       },
       " ",
       {
        "t": "The winters are long and icy.",
        "flag": false,
-       "why": "The climate is a fact that matters for meals and bills."
+       "why": "The climate is a fact, and it matters for meals and bills."
       },
       " ",
       {
        "t": "The conductor should be the one who decides.",
        "flag": true,
-       "why": "That’s an opinion about who counts more. Ask all three."
+       "why": "This is an opinion about who counts more. Ask all three."
       }
      ]
     },
@@ -729,11 +729,11 @@ ICA.addUnit({
      "items": [
       {
        "t": "Who’s home",
-       "why": "You can’t plan for people whom you haven’t met."
+       "why": "You need to meet the people first, before you can plan for them."
       },
       {
        "t": "Space and rhythm",
-       "why": "The room and the calendar come next, because meals need a place and a time."
+       "why": "Meals need a place and a time, so the room and the calendar come next."
       },
       {
        "t": "Meals and the pantry",
@@ -741,11 +741,11 @@ ICA.addUnit({
       },
       {
        "t": "Money and a surprise",
-       "why": "The food plan gives you one of the largest lines."
+       "why": "The food plan gives you one of the largest numbers for the money page."
       },
       {
        "t": "Making and care, and a look back",
-       "why": "The roof goes on last, and it keeps the others dry."
+       "why": "This part is like a roof. It goes on last, and it keeps the others dry."
       }
      ]
     },
@@ -757,15 +757,15 @@ ICA.addUnit({
      "answer": 240,
      "tol": 0,
      "unit": "hours",
-     "why": "8 × 30 = 240 hours. That’s a third of the whole month, so sleep deserves a good corner of the plan.",
+     "why": "8 × 30 = 240 hours. People sleep for a third of the whole month, so sleep needs a good place in the plan.",
      "wrongs": [
       {
        "v": 720,
-       "why": "That’s all the hours of the month: 24 × 30."
+       "why": "720 is the number of all the hours in the month: 24 × 30."
       },
       {
        "v": 480,
-       "why": "Those are the hours awake: 16 × 30."
+       "why": "480 is the number of hours awake: 16 × 30."
       }
      ]
     },
@@ -1062,19 +1062,19 @@ ICA.addUnit({
       },
       {
        "t": "Rest",
-       "why": "It doesn’t find a place by itself, so you give it one early."
+       "why": "Nobody gets rest by accident, so give it a place early."
       },
       {
        "t": "Market or big shop",
-       "why": "The suppers need these days, but they can go around the rest."
+       "why": "You need these days for the suppers, but you can plan them around the rest."
       },
       {
        "t": "A small slot for making",
-       "why": "It’s easier to keep if it’s regular and short."
+       "why": "If the slot is regular and short, it’s easier to keep."
       },
       {
        "t": "A look at the white days, to protect them",
-       "why": "Now you check that something is still empty."
+       "why": "At the end, check that some days are still empty."
       }
      ]
     },
@@ -1086,11 +1086,11 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "days",
-     "why": "Monday, Wednesday and Thursday have no R. That’s 3 days.",
+     "why": "Monday, Wednesday and Thursday have no R, so it’s 3 days.",
      "wrongs": [
       {
        "v": 6,
-       "why": "That’s the number of R boxes in the whole week."
+       "why": "6 is the number of R boxes in the whole week."
       },
       {
        "v": 4,
@@ -1098,7 +1098,7 @@ ICA.addUnit({
       },
       {
        "v": 1,
-       "why": "Thursday is the tightest, but look at Monday and Wednesday, too."
+       "why": "Thursday is the fullest day, but look at Monday and Wednesday, too."
       }
      ]
     },
@@ -1110,20 +1110,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The closet is heavier, and heavy things belong near the door",
-       "why": "Weight isn’t the reason here. The door needs a clear path."
+       "why": "The weight of the closet isn’t the reason. And the way to the door has to stay clear."
       },
       {
        "t": "Sewing needs daylight, and a closet doesn’t",
        "ok": true,
-       "why": "The best light goes to the work that uses it. The closet also dries out better away from the cold wall."
+       "why": "She needs the best light for her sewing. The closet doesn’t need light, and it also dries out better away from the cold wall."
       },
       {
        "t": "A sewing table looks nicer from the street",
-       "why": "Perhaps it does, but nobody in the plan asked for that."
+       "why": "Maybe it does, but nobody in the plan asked for that."
       },
       {
        "t": "The window can then stay closed all winter",
-       "why": "The room still needs fresh air, and now somebody can reach the window easily."
+       "why": "The room still needs fresh air. Now somebody can reach the window easily."
       }
      ]
     },
@@ -1140,27 +1140,27 @@ ICA.addUnit({
       {
        "t": "“…because the sun reaches the bed at three o’clock.”",
        "b": 0,
-       "why": "It’s a fact about this room."
+       "why": "The sun really does reach this bed, so the reason fits this room."
       },
       {
        "t": "“…because everybody in the magazines does it now.”",
        "b": 1,
-       "why": "The magazines don’t sleep in this bedroom."
+       "why": "The people in the magazines don’t sleep in this bedroom."
       },
       {
        "t": "“…because most customers come before eleven or after five.”",
        "b": 0,
-       "why": "It shows that a break costs little."
+       "why": "If few customers come around lunch, a break costs the shop only a little."
       },
       {
        "t": "“…because my own shop never closes at lunch.”",
        "b": 1,
-       "why": "Your shop has other customers, and another sun."
+       "why": "Your shop has other customers, and the sun reaches it at other times."
       },
       {
        "t": "“…because Fridays belong to the family lunch.”",
        "b": 0,
-       "why": "It protects something that matters to them."
+       "why": "The family lunch matters to them, and this reason protects it."
       }
      ]
     },
@@ -1172,20 +1172,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“You’re right, empty evenings are wasted time.”",
-       "why": "They have a job already: they hold the month together when something happens."
+       "why": "The empty evenings aren’t wasted. You need them when something unexpected happens."
       },
       {
        "t": "“I can’t, because plans must never be changed.”",
-       "why": "They can. That’s a reason for a pencil, not for an empty evening."
+       "why": "You can change a plan, and that’s why you write it in pencil. But it doesn’t tell anyone why the evenings are empty."
       },
       {
        "t": "“They’re empty on purpose. Ask me again on the 25th.”",
        "ok": true,
-       "why": "Breathing room stays free for surprises. If it’s still there at the end, you can enjoy it."
+       "why": "You keep these evenings free for surprises. If they’re still free at the end of the month, you can enjoy them."
       },
       {
        "t": "“Good idea, but only if I also clean the windows.”",
-       "why": "Now there are two new jobs and no room at all."
+       "why": "With the course and the windows, you’d have two new jobs and no free evening left."
       }
      ]
     },
@@ -1198,7 +1198,7 @@ ICA.addUnit({
       [
        "Toast, a story, and lights out",
        "Tiny",
-       "Everyone has eaten and rests. That’s enough."
+       "Everyone has eaten and can rest, and that’s enough."
       ],
       [
        "Soup from the freezer, and the dishes can soak",
@@ -1208,7 +1208,7 @@ ICA.addUnit({
       [
        "Fresh supper, clean sink, bags packed",
        "Full",
-       "It’s lovely on a good day, and not needed on every day."
+       "An evening like this is lovely on a good day, but you don’t need it every day."
       ]
      ]
     },
@@ -1570,7 +1570,7 @@ ICA.addUnit({
       {
        "t": "An open pot of yogurt",
        "b": 0,
-       "why": "Once it’s open, a new clock has started."
+       "why": "An open pot doesn’t keep as long as a closed one."
       },
       {
        "t": "Dried beans in a closed jar",
@@ -1580,22 +1580,22 @@ ICA.addUnit({
       {
        "t": "Spinach from Wednesday",
        "b": 0,
-       "why": "Leaves are the most fragile thing in the drawer."
+       "why": "Leaves go bad faster than anything else in the drawer."
       },
       {
        "t": "A whole cabbage",
        "b": 1,
-       "why": "It’s firm and patient."
+       "why": "A whole cabbage is firm, and it keeps for a long time."
       },
       {
        "t": "Two very soft tomatoes",
        "b": 0,
-       "why": "Today they’re soup. In three days, they’re a pity."
+       "why": "Today you can make soup from them. In three days, they’ll be too old."
       },
       {
        "t": "A bag of rice, not cooked",
        "b": 1,
-       "why": "Dry rice waits. Cooked rice doesn’t."
+       "why": "Dry rice keeps for a long time. Cooked rice doesn’t."
       }
      ]
     },
@@ -1607,15 +1607,15 @@ ICA.addUnit({
      "answer": 2,
      "tol": 0,
      "unit": "suppers",
-     "why": "Monday uses Sunday’s stew, and Thursday uses Wednesday’s lentils. That’s 2.",
+     "why": "Monday uses Sunday’s stew, and Thursday uses Wednesday’s lentils, so it’s 2.",
      "wrongs": [
       {
        "v": 4,
-       "why": "That’s the number of evenings on which someone cooks from the beginning."
+       "why": "4 is the number of evenings on which someone cooks from the beginning."
       },
       {
        "v": 3,
-       "why": "Friday is an open evening with bits and pieces. It isn’t yesterday’s supper."
+       "why": "Friday is an open evening, and they eat bits and pieces. This isn’t yesterday’s supper."
       },
       {
        "v": 1,
@@ -1631,20 +1631,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Because lentils are better for you than rice",
-       "why": "The plan doesn’t rank foods. It’s about time and storage."
+       "why": "The plan doesn’t say that one food is better for you. It’s about time and storage."
       },
       {
        "t": "Because Thursday’s supper uses lentils, and cooked rice has a shorter time",
        "ok": true,
-       "why": "The lentils have a job for the next evening. Extra rice would only be one more thing to chill quickly."
+       "why": "They need the extra lentils for the next evening. Extra rice would only be one more thing to chill quickly."
       },
       {
        "t": "Because rice can’t be put into a fridge",
-       "why": "It can, if it’s cooled fast. The ninth floor does it on Monday."
+       "why": "You can put cooked rice into a fridge if you cool it fast. The ninth floor does it on Monday."
       },
       {
        "t": "Because the grandson doesn’t like rice, and he chooses the dishes on Wednesday",
-       "why": "Nothing on the page says so. That would be a guess."
+       "why": "Nothing on the page says so. You’d only be guessing."
       }
      ]
     },
@@ -1660,7 +1660,7 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 112,
-       "why": "That’s only the four market days. Add the dry food."
+       "why": "112 is only the money for the four market days. Add the dry food."
       },
       {
        "v": 58,
@@ -1668,7 +1668,7 @@ ICA.addUnit({
       },
       {
        "v": 232,
-       "why": "The 30 units are paid once, not on every market day."
+       "why": "They pay the 30 units only once and not on every market day."
       }
      ]
     },
@@ -1680,7 +1680,7 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look at the shelves, the fridge and the freezer",
-       "why": "You start with what’s there."
+       "why": "First you look at the food that’s already there."
       },
       {
        "t": "Mark the evenings when somebody can really cook",
@@ -1688,15 +1688,15 @@ ICA.addUnit({
       },
       {
        "t": "Give the fragile food to the first evenings",
-       "why": "Fish and leaves can’t wait."
+       "why": "Fish and leaves go bad quickly, so they come first."
       },
       {
        "t": "Let one pot become two suppers",
-       "why": "Now the leftovers get a day of their own."
+       "why": "Now you know on which day you’ll eat the leftovers."
       },
       {
        "t": "Write down what’s missing",
-       "why": "The list comes at the end, and it’s short."
+       "why": "You write the list at the end, and it’s short because you know what you have."
       }
      ]
     },
@@ -1710,31 +1710,31 @@ ICA.addUnit({
       {
        "t": "Buy vegetables at the corner every second day.",
        "flag": false,
-       "why": "Small amounts, close to the time of cooking."
+       "why": "They buy small amounts and cook them soon, so they don’t need a fridge."
       },
       " ",
       {
        "t": "Cook a pot of beef stew on Sunday, and keep it for Tuesday.",
        "flag": true,
-       "why": "Cooked food can’t wait until Tuesday without a fridge."
+       "why": "Without a fridge, cooked food can’t wait until Tuesday."
       },
       " ",
       {
        "t": "Build the suppers on beans, maize flour and greens.",
        "flag": false,
-       "why": "The dry food keeps, and the greens are bought fresh."
+       "why": "Beans and maize flour keep well, and they buy the greens fresh."
       },
       " ",
       {
        "t": "Buy milk for the whole week on Monday.",
        "flag": true,
-       "why": "Fresh milk needs a fridge. Buy what today needs."
+       "why": "Fresh milk needs a fridge. They should buy only what they need today."
       },
       " ",
       {
        "t": "Cook only what this meal needs.",
        "flag": false,
-       "why": "Then there’s nothing to chill."
+       "why": "If nothing is left over, there’s nothing to chill."
       }
      ]
     },
@@ -2216,19 +2216,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Is anyone in danger, or can it wait until tomorrow?",
-       "why": "Water on the floor needs you now. A full laundry basket doesn’t."
+       "why": "If there’s water on the floor, you have to act now. A full laundry basket can wait."
       },
       {
        "t": "Can it be repaired, or can we use a neighbor’s machine?",
-       "why": "A smaller answer may be enough."
+       "why": "You may not need a new machine if a smaller answer is enough."
       },
       {
        "t": "What does it cost with the visit and the part?",
-       "why": "Now you compare full prices."
+       "why": "Now you can compare the full prices."
       },
       {
        "t": "Which money do we use?",
-       "why": "You can only choose the money when you know the number."
+       "why": "You need to know the price before you can choose where the money comes from."
       }
      ]
     },
@@ -2244,7 +2244,7 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 20,
-       "why": "That’s what was left before the surprise: 450 − 430."
+       "why": "20 is what they had left before the surprise: 450 − 430."
       },
       {
        "v": 35,
@@ -2252,7 +2252,7 @@ ICA.addUnit({
       },
       {
        "v": 25,
-       "why": "That’s 55 − 30. The 20 units that were left over help, too."
+       "why": "You calculated 55 − 30. The 20 units that were left over help, too."
       }
      ]
     },
@@ -2269,15 +2269,15 @@ ICA.addUnit({
       {
        "t": "40 units came in from the jar, and the 20 that were left over are used",
        "ok": true,
-       "why": "480 + 40 = 520 in, and 520 out."
+       "why": "They have 480 + 40 = 520 coming in, and 520 going out."
       },
       {
        "t": "A total that’s higher than the income is fine for one month",
-       "why": "The missing part has to come from somewhere. Here, it’s the jar."
+       "why": "Even in one month, the missing money has to come from somewhere. Here, it comes from the jar."
       },
       {
        "t": "The glasses are left out, because they’re a surprise",
-       "why": "They have their own line, with 90 units."
+       "why": "The glasses have a line of their own, with 90 units."
       }
      ]
     },
@@ -2294,22 +2294,22 @@ ICA.addUnit({
       {
        "t": "You smell gas in the kitchen",
        "b": 0,
-       "why": "Don’t touch any switches. Get everyone out, and call from outside. The bill comes later."
+       "why": "Don’t touch any switches. Get everyone out, and call from outside. You can think about the bill later."
       },
       {
        "t": "The strap of a school bag has torn",
        "b": 1,
-       "why": "Another bag works until Saturday. Perhaps you can sew it."
+       "why": "Another bag will do until Saturday. Perhaps you can sew the strap."
       },
       {
        "t": "Water is running from a pipe",
        "b": 0,
-       "why": "Close the valve, and then call someone."
+       "why": "Close the valve first, and then call someone."
       },
       {
        "t": "A friend invites you to a party in three weeks",
        "b": 1,
-       "why": "There’s time to plan, and to share a gift."
+       "why": "You have time to plan, and perhaps you can share a gift with someone."
       },
       {
        "t": "Somebody can’t get their daily medicine",
@@ -2326,20 +2326,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first, because fun always comes last",
-       "why": "In some homes, that’s right. In others, fun is what carries the month."
+       "why": "In some homes, this is right. In others, people need the fun to get through the month."
       },
       {
        "t": "The second, because relatives will understand",
-       "why": "Perhaps they will. It depends on the family, and on the call."
+       "why": "Maybe they will. It depends on the family and on the call."
       },
       {
        "t": "Neither, because no line should ever change",
-       "why": "A plan has to move when life does."
+       "why": "Life changes, so a plan has to change with it."
       },
       {
        "t": "Whichever has a reason that fits that home",
        "ok": true,
-       "why": "Both balance. The *because* depends on what matters to the people."
+       "why": "The money adds up in both plans. But the *because* depends on what matters to the people in that home."
       }
      ]
     },
@@ -2353,31 +2353,31 @@ ICA.addUnit({
       {
        "t": "The new boiler part costs 70 with the visit.",
        "flag": false,
-       "why": "That’s the full price, with the visit."
+       "why": "This is the full price, because the visit is already in it."
       },
       " ",
       {
        "t": "I’ll take 30 from the jar.",
        "flag": false,
-       "why": "That’s what the jar is for."
+       "why": "The money in the jar is there for surprises like this."
       },
       " ",
       {
        "t": "I’ll skip the medicine this month and save 20.",
        "flag": true,
-       "why": "Medicine keeps life going. Ask a clinic or pharmacist about help with the cost."
+       "why": "Never skip medicine to save money. Ask a clinic or pharmacist about help with the cost."
       },
       " ",
       {
        "t": "I’ve asked to pay the last 20 on the 5th, in writing.",
        "flag": false,
-       "why": "A clear amount, a date, and a note."
+       "why": "The plan has a clear amount and a date, and there’s something in writing."
       },
       " ",
       {
        "t": "A quick online loan covers the rest. I haven’t read the total cost.",
        "flag": true,
-       "why": "A loan comes last, and you need its total cost first."
+       "why": "A loan should come last, and you need to know its total cost first."
       }
      ]
     },
@@ -2749,22 +2749,22 @@ ICA.addUnit({
       [
        "One free evening before a job interview",
        "Sew on the missing button",
-       "It’s small, and it’s needed now."
+       "The project is small, and the person needs the button for the interview."
       ],
       [
        "Two quiet Sundays",
        "A pincushion",
-       "Cut and sew on the first, fill and close on the second."
+       "On the first Sunday you cut and sew, and on the second you fill it and close it."
       ],
       [
        "One slot a week for a month",
        "A crocheted dishcloth",
-       "A few rows each week, and it’s finished by the end."
+       "They crochet a few rows each week, and it’s finished at the end of the month."
       ],
       [
        "Sore hands this month",
        "Choosing yarn colors for later",
-       "The project waits. The pleasure doesn’t have to."
+       "Your hands can rest, and you can still enjoy the yarn."
       ]
      ]
     },
@@ -2776,7 +2776,7 @@ ICA.addUnit({
      "answer": 9,
      "tol": 0,
      "unit": "cm",
-     "why": "5 + 2 + 2 = 9 cm. There’s a left side and a right side.",
+     "why": "5 + 2 + 2 = 9 cm. Add 2 cm on the left side and 2 cm on the right.",
      "wrongs": [
       {
        "v": 7,
@@ -2784,11 +2784,11 @@ ICA.addUnit({
       },
       {
        "v": 5,
-       "why": "That’s the hole. The patch needs strong cloth to hold on to."
+       "why": "The hole is 5 cm wide. The patch has to be bigger, because you sew it onto the strong cloth around the hole."
       },
       {
        "v": 10,
-       "why": "Check the sum: 2 cm on the left, 2 cm on the right, and the 5 in the middle."
+       "why": "Check the sum. There are 2 cm on the left, 2 cm on the right, and the 5 in the middle."
       }
      ]
     },
@@ -2800,12 +2800,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "A reminder that she should try harder",
-       "why": "She’s already doing it every day. That’s a lot."
+       "why": "She already does it every day, and that’s a lot."
       },
       {
        "t": "A backup person who knows the list",
        "ok": true,
-       "why": "If she has the flu, an important job can’t wait until she’s well."
+       "why": "If she has the flu, her father still needs his medicines. Somebody else has to know what to do."
       },
       {
        "t": "A second daughter, if there is one",
@@ -2813,7 +2813,7 @@ ICA.addUnit({
       },
       {
        "t": "The exact doses and the names of all medicines, for everyone to see",
-       "why": "The list belongs with the people who need it, not on a public page."
+       "why": "The people who need this list should have it, but it doesn’t belong on a public page."
       }
      ]
     },
@@ -2830,32 +2830,32 @@ ICA.addUnit({
       {
        "t": "“We’ll eat soup on Tuesdays, because the evening is short.”",
        "b": 0,
-       "why": "There’s a reason that fits the week."
+       "why": "The reason fits their week, so it gets a dot."
       },
       {
        "t": "The curtains match the cushions.",
        "b": 1,
-       "why": "Lovely! But taste isn’t scored."
+       "why": "The room sounds lovely, but the checklist doesn’t score taste."
       },
       {
        "t": "In 610, out 598, left 12. After the surprise: left 0.",
        "b": 0,
-       "why": "The money adds up twice."
+       "why": "The money adds up before the surprise and after it."
       },
       {
        "t": "They cook meat every day.",
        "b": 1,
-       "why": "What people eat isn’t scored."
+       "why": "The checklist doesn’t score what people eat."
       },
       {
        "t": "“If I’m ill, my colleague feeds the cat.”",
        "b": 0,
-       "why": "That’s a backup, and the cat approves."
+       "why": "The colleague is a backup, and the cat will be happy about it."
       },
       {
        "t": "They own their home.",
        "b": 1,
-       "why": "Renting, owning and sharing are all fine."
+       "why": "People can rent, own or share. The checklist treats them all the same."
       }
      ]
     },
@@ -2867,19 +2867,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "“The Sunday soups were the best part.”",
-       "why": "It begins with what was good."
+       "why": "The look back begins with something good."
       },
       {
        "t": "“Week 3 was heavy, because two of us had a cold.”",
-       "why": "It names the heavy part and a reason, with no blame."
+       "why": "The sentence says what was heavy and why, and it doesn’t blame anybody."
       },
       {
        "t": "“We’ll keep the soups, and drop the Friday cleaning.”",
-       "why": "Now comes something to keep and something to let go."
+       "why": "Now they choose one thing to keep and one thing to let go."
       },
       {
        "t": "“Next look back: the 29th, with pancakes.”",
-       "why": "A date makes it easy to do again."
+       "why": "With a date, it’s easy to do it again."
       }
      ]
     },
@@ -2893,31 +2893,31 @@ ICA.addUnit({
       {
        "t": "On Mondays, my roommate cooks, because I have class.",
        "flag": false,
-       "why": "One evening, one person, one reason."
+       "why": "The page names one evening and one person, and it gives a reason."
       },
       " ",
       {
        "t": "I’ll knit six sweaters this month.",
        "flag": true,
-       "why": "Even one sweater is a long project. A swatch or a dishcloth fits a month."
+       "why": "One sweater alone is a long project. A swatch or a dishcloth fits into a month."
       },
       " ",
       {
        "t": "In 500, out 540, left 40.",
        "flag": true,
-       "why": "500 − 540 = −40. Forty units are missing."
+       "why": "500 − 540 = −40, so 40 units are missing."
       },
       " ",
       {
        "t": "Wednesday evenings stay empty.",
        "flag": false,
-       "why": "That’s breathing room."
+       "why": "The empty evenings are their breathing room."
       },
       " ",
       {
        "t": "If my bicycle breaks, I can borrow my uncle’s.",
        "flag": false,
-       "why": "A plan B for something important."
+       "why": "The bicycle is important, and there’s a plan B for it."
       }
      ]
     },
@@ -2987,11 +2987,11 @@ ICA.addUnit({
     {
      "t": "Seven short lines about the people and their home",
      "ok": true,
-     "why": "Who, where, kitchen, money, fixed dates, what matters and what’s hard."
+     "why": "The lines say who’s home, where they live, what kitchen and money they have, which dates are fixed, what matters and what’s hard."
     },
     {
      "t": "A full list of everything that the household owns, room by room",
-     "why": "That’s an inventory. The card has seven short lines."
+     "why": "A list like this is called an inventory. The card has only seven short lines."
     },
     {
      "t": "The household’s rules for guests",
@@ -3011,20 +3011,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Who and where",
-     "why": "They’re useful facts, but they don’t say what to protect."
+     "why": "These lines give you useful facts, but they don’t say what to protect."
     },
     {
      "t": "What matters, and what’s hard right now",
      "ok": true,
-     "why": "The first shows what to protect. The second shows where to begin."
+     "why": "“What matters” tells you what to protect, and “what’s hard right now” tells you where to begin."
     },
     {
      "t": "The kitchen and the fixed dates",
-     "why": "They shape the plan. They don’t tell you what it’s for."
+     "why": "The kitchen and the dates shape the plan, but they don’t tell you what it’s for."
     },
     {
      "t": "The money and the surprise jar",
-     "why": "The numbers matter in Lesson 4. The heart of the card is somewhere else."
+     "why": "You’ll need the numbers in Lesson 4. Other lines tell you what the people care about."
     }
    ]
   },
@@ -3040,7 +3040,7 @@ ICA.addUnit({
     },
     {
      "t": "He works three days a week.",
-     "why": "That’s on the card."
+     "why": "You can read this on the card."
     },
     {
      "t": "He’d like to stop driving soon.",
@@ -3049,7 +3049,7 @@ ICA.addUnit({
     },
     {
      "t": "He drives a taxi.",
-     "why": "That’s on the card, too."
+     "why": "You can read this on the card, too."
     }
    ]
   },
@@ -3061,15 +3061,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because real money is too private to talk about in any lesson",
-     "why": "You can talk about money. Units simply work in every country."
+     "why": "It’s fine to talk about money. The unit uses “units” because they work in every country."
     },
     {
      "t": "Because units are easier to spend",
-     "why": "Nobody can spend a unit. It’s a pretend coin."
+     "why": "Nobody can spend a unit. It’s only a pretend coin."
     },
     {
      "t": "Because all six homes pay the same prices",
-     "why": "They don’t, so you shouldn’t compare one door with another."
+     "why": "The six homes pay different prices, so you shouldn’t compare one door with another."
     },
     {
      "t": "Because prices differ a lot from place to place",
@@ -3086,20 +3086,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leave it, because people who live alone are usually lonely",
-     "why": "Many aren’t. It’s a picture from the writer’s own head."
+     "why": "Many people who live alone aren’t lonely. The writer has only imagined it."
     },
     {
      "t": "Change it to a question mark, and ask",
      "ok": true,
-     "why": "Now the card is honest, and the neighbor can answer."
+     "why": "Now the card doesn’t claim anything that nobody knows, and the neighbor can answer."
     },
     {
      "t": "Write “very lonely”, to be on the safe side",
-     "why": "That makes the guess bigger."
+     "why": "The guess gets even bigger if you add “very”."
     },
     {
      "t": "Delete the whole line, so that nobody can be hurt by it",
-     "why": "The line is useful. It only needs a real answer."
+     "why": "The line is useful. It just needs a real answer from the neighbor."
     }
    ]
   },
@@ -3111,11 +3111,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "About 550, the average",
-     "why": "In the months with 430 and 450, the plan would be too big."
+     "why": "In the months with 430 and 450, the plan would cost too much."
     },
     {
      "t": "700, because it can happen again",
-     "why": "It can. So can 430."
+     "why": "It can happen again, but a month with 430 can too."
     },
     {
      "t": "430, the lowest month",
@@ -3124,7 +3124,7 @@ ICA.addUnit({
     },
     {
      "t": "2,190, the total",
-     "why": "That’s four months together. The card needs one month."
+     "why": "2,190 is the money from four months together. The card needs the number for one month."
     }
    ]
   },
@@ -3136,20 +3136,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A room with a large window",
-     "why": "Fresh air is lovely, but this is about time, food and money."
+     "why": "Fresh air is lovely, but the term is about time, food and money."
     },
     {
      "t": "An hour for breathing exercises",
-     "why": "You may do that. The term means something wider."
+     "why": "You can do that too, but the term means more than breathing."
     },
     {
      "t": "Space that you leave empty on purpose",
      "ok": true,
-     "why": "An evening, a supper or a few units stay free for whatever comes."
+     "why": "You leave an evening, a supper or a few units free for whatever comes."
     },
     {
      "t": "A vacation that you book early",
-     "why": "A vacation is a plan. Breathing room has no plan in it."
+     "why": "A vacation is a plan. When you have breathing room, nothing is planned."
     }
    ]
   },
@@ -3161,20 +3161,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Repaint all of the walls in one weekend",
-     "why": "That’s big, it costs money, and it’s hard to undo."
+     "why": "This is a big job. It costs money, and it’s hard to undo."
     },
     {
      "t": "Move the reading chair to the window",
      "ok": true,
-     "why": "It’s free, it helps every day, and you can move it back."
+     "why": "It costs nothing, it helps every day, and you can move the chair back."
     },
     {
      "t": "Buy a new set of matching shelves",
-     "why": "Try what you have first. Buying comes last."
+     "why": "Try the things that you already have first, and buy something only at the end."
     },
     {
      "t": "Wait until you have a bigger home",
-     "why": "This room can get better today."
+     "why": "You can make this room better today."
     }
    ]
   },
@@ -3186,20 +3186,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Tell me what to cook, and I’ll cook it.”",
-     "why": "Then somebody else still does the thinking."
+     "why": "If she says this, somebody else still has to do the thinking."
     },
     {
      "t": "“I noticed that we’re out of oil, so I put it on the list.”",
      "ok": true,
-     "why": "She notices, decides and cooks. The job is hers from the idea to the plates."
+     "why": "She notices what’s missing, decides and cooks. She takes care of the whole supper, from the idea to the plates."
     },
     {
      "t": "“I only cook when Grandma asks me twice.”",
-     "why": "The remembering is still Grandma’s work."
+     "why": "Grandma still has to remember it for her."
     },
     {
      "t": "“I wash the plates, and Grandma does the other parts.”",
-     "why": "That’s one piece of the job."
+     "why": "The dishes are only one piece of the job."
     }
    ]
   },
@@ -3211,20 +3211,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because calendars are never correct",
-     "why": "They can be correct and still be too full."
+     "why": "A calendar can be correct and still be too full."
     },
     {
      "t": "Because people get bored without free time to fill with new jobs",
-     "why": "Free evenings aren’t there to be filled."
+     "why": "You don’t have to fill your free evenings with new jobs."
     },
     {
      "t": "Because white days bring luck",
-     "why": "A nice idea. The reason is more practical."
+     "why": "It’s a nice idea, but the reason is more practical."
     },
     {
      "t": "Because something unexpected always needs a place",
      "ok": true,
-     "why": "A cold or a cousin arrives, and there’s nowhere to put it."
+     "why": "Somebody catches a cold or a cousin arrives, and there’s no free day for it."
     }
    ]
   },
@@ -3237,11 +3237,11 @@ ICA.addUnit({
     {
      "t": "Shade it from noon, and open it at night",
      "ok": true,
-     "why": "Shade keeps the heat out, and the cooler night air comes in."
+     "why": "The shade keeps the heat out during the day, and at night the cooler air comes in."
     },
     {
      "t": "Keep it open all day, and closed at night",
-     "why": "This lets the hot air in and shuts the cool air out."
+     "why": "This lets the hot air in during the day, and the cool night air stays outside."
     },
     {
      "t": "Keep it closed and shaded, day and night",
@@ -3261,20 +3261,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Which song the choir is learning",
-     "why": "That’s fun to know, but it doesn’t make space."
+     "why": "It would be nice to know the song, but it doesn’t give them more time."
     },
     {
      "t": "Whether they can sleep a little less",
-     "why": "Sleep isn’t a drawer that you can borrow from."
+     "why": "They need their sleep, so they can’t take time away from it."
     },
     {
      "t": "Who could take that care evening, as a whole job",
      "ok": true,
-     "why": "The choir needs an evening that’s really free, with somebody dependable in their place."
+     "why": "They need an evening that’s really free, and somebody dependable who looks after the parent."
     },
     {
      "t": "How to do both at the same time",
-     "why": "Then neither the parent nor the choir gets their attention."
+     "why": "They couldn’t give enough attention to the parent or to the choir."
     }
    ]
   },
@@ -3286,20 +3286,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The heaviest food",
-     "why": "Weight doesn’t matter. Time does."
+     "why": "It doesn’t matter how heavy the food is. It matters how long it will keep."
     },
     {
      "t": "Everything that was expensive",
-     "why": "A cheap tomato can be in a hurry, too."
+     "why": "A cheap tomato can go bad quickly, too."
     },
     {
      "t": "Food for guests only",
-     "why": "It’s for anyone who opens the fridge."
+     "why": "The box is for anyone who opens the fridge."
     },
     {
      "t": "Food that won’t keep much longer",
      "ok": true,
-     "why": "You see it first, so you eat it first."
+     "why": "The box is easy to see, so you eat this food first."
     }
    ]
   },
@@ -3312,19 +3312,19 @@ ICA.addUnit({
     {
      "t": "Fresh fish is fragile, and Saturday is market day",
      "ok": true,
-     "why": "It comes home that morning, so it’s cooked first."
+     "why": "They bring the fish home from the market that morning, and they cook it soon, because it doesn’t keep long."
     },
     {
      "t": "Fish tastes better on the weekend",
-     "why": "It tastes the same. It just can’t wait."
+     "why": "Fish tastes the same on every day of the week."
     },
     {
      "t": "The freezer box is only for vegetables",
-     "why": "The box holds stew. Freshness is the reason."
+     "why": "They also keep stew in the freezer box, so that isn’t the reason."
     },
     {
      "t": "Saturday is the day with the least time for cooking",
-     "why": "Then something quicker or older might fit. The reason is the market."
+     "why": "If they had little time, they’d cook something quicker. Look at where the fish comes from."
     }
    ]
   },
@@ -3336,20 +3336,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leave the pot on the stove, and boil it again every day",
-     "why": "Room temperature is where trouble grows. Chill or freeze it."
+     "why": "Food isn’t safe on the stove for days, because germs grow at room temperature. Chill or freeze it."
     },
     {
      "t": "Cancel both evenings because of the stew",
-     "why": "Beans are nice. Friends are nicer."
+     "why": "The beans are nice, but the family doesn’t have to stay home for them."
     },
     {
      "t": "Freeze it on Tuesday evening, with the day on the box",
      "ok": true,
-     "why": "Freezing stops the clock, and there’s a supper for later."
+     "why": "In the freezer, the stew keeps for a long time, and they have a supper for later."
     },
     {
      "t": "Keep it in the fridge, and decide on Sunday whether it smells all right",
-     "why": "Smell can’t find every germ. Freeze it early."
+     "why": "You can’t smell every germ, so freeze it early."
     }
    ]
   },
@@ -3361,7 +3361,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "52 units",
-     "why": "That’s 20 + 32, with only one market day."
+     "why": "You added 20 + 32, so you counted only one market day."
     },
     {
      "t": "148 units",
@@ -3370,11 +3370,11 @@ ICA.addUnit({
     },
     {
      "t": "128 units",
-     "why": "The dry food is missing: add 20."
+     "why": "You left out the dry food. Add 20."
     },
     {
      "t": "208 units",
-     "why": "That’s 4 × 52. The dry food is bought only once."
+     "why": "You multiplied 4 × 52. The dry food is bought only once."
     }
    ]
   },
@@ -3387,19 +3387,19 @@ ICA.addUnit({
     {
      "t": "Buying the small bag, even at a higher price per gram",
      "ok": true,
-     "why": "The cheap gram is only cheap if it’s eaten."
+     "why": "The big bag costs less per gram, but half of it ends up in the trash. With the small bag, everything gets eaten."
     },
     {
      "t": "Eating spinach at every meal, to make the big bag worth it",
-     "why": "A bag of leaves shouldn’t write the menu."
+     "why": "You shouldn’t have to eat something at every meal just because the bag is big."
     },
     {
      "t": "Keeping the bag at the back of the fridge",
-     "why": "Then it’s forgotten even sooner."
+     "why": "At the back of the fridge, the spinach is forgotten even sooner."
     },
     {
      "t": "Buying two big bags when they’re on sale",
-     "why": "That makes more slime at a better price."
+     "why": "With two big bags, even more spinach goes slimy."
     }
    ]
   },
@@ -3411,7 +3411,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The one with the allergy cooks alone and eats later",
-     "why": "Then the shared supper isn’t shared."
+     "why": "The three of them want to share their suppers, and this way one person eats alone."
     },
     {
      "t": "They use peanut oil, but only a little, and tell everyone about it",
@@ -3419,12 +3419,12 @@ ICA.addUnit({
     },
     {
      "t": "They pick the peanuts out before serving",
-     "why": "Traces stay in the food. That isn’t safe."
+     "why": "Small traces of peanut stay in the food, so it isn’t safe."
     },
     {
      "t": "They cook without peanuts, and read every label each time",
      "ok": true,
-     "why": "Everyone eats from one pot, and labels can change."
+     "why": "Everyone can eat from the same pot. They read the labels each time because the ingredients can change."
     }
    ]
   },
@@ -3437,19 +3437,19 @@ ICA.addUnit({
     {
      "t": "How soon does it need an answer?",
      "ok": true,
-     "why": "Danger comes first. Many other things can wait a day or a week."
+     "why": "First find out if anyone is in danger. Many other things can wait a day or a week."
     },
     {
      "t": "Who’s to blame for it?",
-     "why": "Blame costs an evening and pays for nothing."
+     "why": "If you look for someone to blame, you lose an evening, and the cost is still there."
     },
     {
      "t": "Which money do we use?",
-     "why": "That’s the last of the four. First you need to know the time and the price."
+     "why": "This is the last of the four questions. First you need to know the time and the price."
     },
     {
      "t": "Can we get a loan today?",
-     "why": "A loan is the last thing on the list."
+     "why": "You think about a loan only at the very end."
     }
    ]
   },
@@ -3461,20 +3461,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "20 units are missing",
-     "why": "Then the number would be below zero."
+     "why": "If 20 units were missing, the number would be below zero."
     },
     {
      "t": "20 units have no job yet",
      "ok": true,
-     "why": "480 − 460 = 20. They’re your small cushion."
+     "why": "480 − 460 = 20. These units aren’t planned for anything yet, so they’re a small cushion."
     },
     {
      "t": "The rent went up by 20",
-     "why": "The “left” line compares everything in with everything out."
+     "why": "The “left” line compares all the money that comes in with all the money that goes out."
     },
     {
      "t": "The household has to spend 20 more before the end of the month",
-     "why": "Nobody has to. They can wait there until something happens."
+     "why": "Nobody has to spend them. They can stay there until something happens."
     }
    ]
   },
@@ -3512,19 +3512,19 @@ ICA.addUnit({
     {
      "t": "The frame wasn’t broken, so the smaller repair was enough",
      "ok": true,
-     "why": "That’s question 2: can it be smaller?"
+     "why": "This is question 2: can it be smaller?"
     },
     {
      "t": "New glasses take longer",
-     "why": "Time wasn’t the reason in the story."
+     "why": "The story doesn’t say that time was the reason."
     },
     {
      "t": "The grandson chose them",
-     "why": "He found the crunch. He didn’t choose the repair."
+     "why": "The grandson found the broken glasses, but he didn’t choose the repair."
     },
     {
      "t": "Lenses are free in many countries for people over 65",
-     "why": "That depends on the country. Here they cost 90 units."
+     "why": "This depends on the country. Here the lenses cost 90 units."
     }
    ]
   },
@@ -3536,7 +3536,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It balances, because 555 is close to 550",
-     "why": "Close isn’t balanced. The shop will want the other 5."
+     "why": "555 is close to 550, but the page doesn’t balance. The shop will want the other 5."
     },
     {
      "t": "5 units are missing",
@@ -3549,7 +3549,7 @@ ICA.addUnit({
     },
     {
      "t": "5 units are left over",
-     "why": "More goes out than comes in, so the sign is minus."
+     "why": "More money goes out than comes in, so nothing is left over."
     }
    ]
   },
@@ -3561,11 +3561,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Cut the helper, because that’s one simple change instead of two.”",
-     "why": "It’s simple on paper. In the week, it takes away her only rest."
+     "why": "It looks simple on paper, but the paid helper gives her the only rest she has in the week."
     },
     {
      "t": "“Cut the helper, because everyone could do more.”",
-     "why": "The card says that she can’t."
+     "why": "The card says that she’s had no rest for weeks, so she can’t do more."
     },
     {
      "t": "“Use fun and the jar, because round numbers look nicer.”",
@@ -3574,7 +3574,7 @@ ICA.addUnit({
     {
      "t": "“Use fun and the jar, because the helper is her rest.”",
      "ok": true,
-     "why": "The reason comes from the card, and the sum works."
+     "why": "The card says that she needs rest, and the money adds up."
     }
    ]
   },
@@ -3586,20 +3586,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Would strangers admire it?",
-     "why": "They don’t have to wear it."
+     "why": "The strangers don’t have to wear it."
     },
     {
      "t": "Does it fit the time that we have?",
      "ok": true,
-     "why": "A small project that’s finished is a joy."
+     "why": "It feels good to finish something, and a small project fits into the month."
     },
     {
      "t": "Is it the hardest thing that I can do?",
-     "why": "You can try that in a month with more time."
+     "why": "You can try the hardest thing in a month with more time."
     },
     {
      "t": "Did it win a prize somewhere?",
-     "why": "Prizes don’t tell you whether it fits your Tuesdays."
+     "why": "A prize doesn’t tell you whether the project fits your Tuesdays."
     }
    ]
   },
@@ -3611,20 +3611,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To give the household a grade",
-     "why": "There are no grades, only soup and honesty."
+     "why": "Nobody gives grades on that day. You eat soup together and talk openly."
     },
     {
      "t": "To find out who forgot something",
-     "why": "Then nobody would come. It’s about the plan, not the culprit."
+     "why": "If you looked for someone to blame, nobody would come. The day is there to talk about the plan."
     },
     {
      "t": "To decide what to keep, change or let go",
      "ok": true,
-     "why": "One of each is plenty."
+     "why": "One thing to keep, one to change and one to let go are plenty."
     },
     {
      "t": "To write down every hour of the month that has just ended",
-     "why": "Three questions are enough."
+     "why": "You don’t need every hour. Three questions are enough."
     }
    ]
   },
@@ -3645,11 +3645,11 @@ ICA.addUnit({
     },
     {
      "t": "4",
-     "why": "That’s one square a week. There are three evenings in each week."
+     "why": "4 would be one square a week. But there are three free evenings in each week."
     },
     {
      "t": "21",
-     "why": "That’s three evenings for each day of a week. Use the four weeks."
+     "why": "You multiplied three evenings by the seven days of a week. Multiply by the four weeks."
     }
    ]
   },
@@ -3661,20 +3661,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Somebody should check on Grandpa sometimes.”",
-     "why": "Who, and when? Nobody will know."
+     "why": "The line doesn’t say who should check, or when, so nobody will know."
     },
     {
      "t": "“Grandpa: he’ll call if he needs anything at all, day or night.”",
-     "why": "Many people don’t call. And what if he can’t?"
+     "why": "Many people don’t call when they need help. And what if he can’t?"
     },
     {
      "t": "“Grandpa: we’ll see how it goes.”",
-     "why": "That’s a hope. It needs a day and a person."
+     "why": "They’re only hoping that it works out. The line needs a day and a person."
     },
     {
      "t": "“Grandpa: lunch with me on Tuesdays. Backup: his neighbor.”",
      "ok": true,
-     "why": "It has a person, a day and a backup."
+     "why": "The line names a person, a day and a backup."
     }
    ]
   },
@@ -3686,20 +3686,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The bread home gets more points, because baking takes more work",
-     "why": "The list has no line for effort or for baking."
+     "why": "The checklist doesn’t score effort or baking."
     },
     {
      "t": "Both can get every point",
      "ok": true,
-     "why": "It looks at care, realism and reasons. Food style isn’t scored."
+     "why": "The checklist looks at care, realism and reasons. It doesn’t score what people eat."
     },
     {
      "t": "The noodle home gets more points, because it saves time",
-     "why": "Saving time isn’t a line on the list, either."
+     "why": "The checklist doesn’t score saved time, either."
     },
     {
      "t": "Neither can get full points without a vegetable in every supper",
-     "why": "The page isn’t about rules for eating."
+     "why": "The checklist has no rules about what people should eat."
     }
    ]
   },
@@ -3711,20 +3711,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Yes, you should have started on time.”",
-     "why": "That’s true of most things, and it helps with none."
+     "why": "Maybe that’s true, but it doesn’t help anyone now."
     },
     {
      "t": "“Never mind, patches aren’t important.”",
-     "why": "Perhaps it was important to them. Find out."
+     "why": "Maybe the patch was important to them. Ask first."
     },
     {
      "t": "“What was in the way? Shall we try a smaller one, or let it go?”",
      "ok": true,
-     "why": "It looks at the plan, and leaves two good choices."
+     "why": "This answer looks at the plan and not at the person, and it gives them two good choices."
     },
     {
      "t": "“Then next month we’ll do two patches, on Tuesdays and Fridays, to catch up.”",
-     "why": "Catching up doubles the thing that didn’t fit."
+     "why": "One patch didn’t fit into the month, so two patches won’t fit either."
     }
    ]
   }

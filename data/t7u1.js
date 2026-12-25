@@ -30,17 +30,17 @@ ICA.addUnit({
       level:1,
       q:"Which sentence shows **social shaping** at work?",
       options:[
-        {t:"“Once lifts were invented, tall buildings were certain to follow.”", why:"Here the invention decides everything, which is determinism."},
+        {t:"“Once lifts were invented, tall buildings were certain to follow.”", why:"In this sentence, the invention decides everything. That idea is called determinism."},
         {
           t:"“Residents, builders and shop owners argued for years about how high buildings should be.”",
           ok:true,
-          why:"Groups with different interests decide what the technology becomes."
+          why:"Several groups with different interests argue here, and together they decide what the technology becomes."
         },
         {
           t:"“Lifts are fast, safe and cheap to run in most of the modern buildings in our city.”",
-          why:"This describes the machine. It says nothing about who shaped it."
+          why:"This sentence describes the machine, but it doesn’t say who shaped it."
         },
-        {t:"“No city can escape the tall building.”", why:"This says that people have no choice, so it is determinism."}
+        {t:"“No city can escape the tall building.”", why:"The speaker thinks that people have no choice, and that’s determinism."}
       ]
     },
     {
@@ -49,10 +49,10 @@ ICA.addUnit({
       level:1,
       q:"Which one is an example of a **general-purpose technology**?",
       options:[
-        {t:"A machine that puts the lids on jam jars in one factory", why:"It does one job in one kind of factory."},
-        {t:"A song that is known in many countries", why:"It is popular, but it isn’t a tool for many kinds of work."},
-        {t:"A key that opens one kind of door", why:"It has a single purpose."},
-        {t:"Electric power, used in homes, farms, hospitals and factories", ok:true, why:"It is useful in almost every kind of work."}
+        {t:"A machine that puts the lids on jam jars in one factory", why:"This machine does one job in one kind of factory."},
+        {t:"A song that is known in many countries", why:"A song can be popular everywhere, but you can’t use it as a tool for many kinds of work."},
+        {t:"A key that opens one kind of door", why:"A key like this has only one purpose."},
+        {t:"Electric power, used in homes, farms, hospitals and factories", ok:true, why:"Almost every kind of work can use electric power."}
       ]
     },
     {
@@ -61,10 +61,10 @@ ICA.addUnit({
       level:1,
       q:"A student asks about a new school scanner: “If it reads a card wrongly, who can correct the mistake?” Which of the five questions is this?",
       options:[
-        {t:"Repair", ok:true, why:"It asks what happens when something goes wrong, and who can fix it."},
-        {t:"Purpose", why:"Purpose would ask what problem the scanner solves."},
-        {t:"Spread", why:"Spread would ask what happens if every school has one."},
-        {t:"Design", why:"Design would ask what the scanner makes easy or hard."}
+        {t:"Repair", ok:true, why:"The student wants to know what happens when something goes wrong, and who can fix it."},
+        {t:"Purpose", why:"A question about purpose would ask what problem the scanner solves."},
+        {t:"Spread", why:"A question about spread would ask what happens if every school has a scanner."},
+        {t:"Design", why:"A question about design would ask what the scanner makes easy or hard."}
       ]
     },
     {
@@ -73,10 +73,10 @@ ICA.addUnit({
       level:2,
       q:"A museum’s audio guide has a volume button that is hard to press. Visitors with arthritis, a painful joint disease, give up. The museum says, “We never meant to exclude anyone.” What is the best comment?",
       options:[
-        {t:"The museum is lying, because the effect proves the intention", why:"An effect alone doesn’t show what anybody intended."},
-        {t:"The complaint is false, because the museum meant well and paid for the guides", why:"Good intentions don’t change what the button does."},
-        {t:"Both can be true, and the button still needs to be changed", ok:true, why:"Intention and effect are separate. The effect can be fixed."},
-        {t:"The visitors chose the wrong guide, so the design is fine", why:"They used the guide correctly. The button didn’t fit their hands."}
+        {t:"The museum is lying, because the effect proves the intention", why:"You can’t tell from an effect alone what anybody intended."},
+        {t:"The complaint is false, because the museum meant well and paid for the guides", why:"The museum may have meant well, but the button is still hard to press."},
+        {t:"Both can be true, and the button still needs to be changed", ok:true, why:"The museum can mean well and still have a button that shuts people out. Whatever it intended, it can fix the effect."},
+        {t:"The visitors chose the wrong guide, so the design is fine", why:"The visitors used the guide correctly, but the button didn’t fit their hands."}
       ]
     },
     {
@@ -85,16 +85,16 @@ ICA.addUnit({
       level:2,
       q:"A town asks teenagers to choose between two finished plans for a skate park. Which step of user power is this?",
       options:[
-        {t:"Told, because the plans were on paper", why:"They were asked something, so it is more than being told."},
+        {t:"Told, because the plans were on paper", why:"The town asked the teenagers something, so this is more than being told."},
         {
           t:"Asked, because others made the plans and set the choice",
           ok:true,
-          why:"They give an opinion on finished plans, and they didn’t help to make them."
+          why:"The teenagers can give an opinion on finished plans, but they didn’t help to make them."
         },
-        {t:"Leading, because skaters are the main users", why:"Being the main users doesn’t mean that they started or own the project."},
+        {t:"Leading, because skaters are the main users", why:"The skaters are the main users, but that doesn’t mean that they started the project or own it."},
         {
           t:"Deciding together, because every teenager in the town can speak",
-          why:"Speaking isn’t the same as sharing the decision about the design."
+          why:"Every teenager can say something, but they don’t share the decision about the design."
         }
       ]
     },
@@ -104,10 +104,10 @@ ICA.addUnit({
       level:2,
       q:"A bakery gives a prize to the shop with the least food waste. One shop starts to bake very little and turns customers away. What kind of effect is this?",
       options:[
-        {t:"Hidden harm, because less waste is bad for the environment", why:"Less waste is good for the environment."},
-        {t:"A welcome surprise, because the shop won the prize", why:"The prize was planned, and customers left without bread."},
-        {t:"Foreseen and ignored, because one customer complained to the shop later", why:"A later complaint isn’t a warning given before."},
-        {t:"People respond, because the shop changed what it did to win", ok:true, why:"The number improved, and the real goal was missed."}
+        {t:"Hidden harm, because less waste is bad for the environment", why:"Less food waste is good for the environment, so look at what the shop did to win."},
+        {t:"A welcome surprise, because the shop won the prize", why:"The bakery planned the prize, and it isn’t welcome when customers go home without bread."},
+        {t:"Foreseen and ignored, because one customer complained to the shop later", why:"The customer complained later. For this kind of effect, someone has to give a warning before."},
+        {t:"People respond, because the shop changed what it did to win", ok:true, why:"The shop’s number got better, but customers left without bread. So the shop missed the real goal."}
       ]
     },
     {
@@ -118,15 +118,15 @@ ICA.addUnit({
       options:[
         {
           t:"The system is useless in a hospital, so it should be returned",
-          why:"Early disappointment with electric motors didn’t mean that they were useless."
+          why:"Electric motors were disappointing at first too, but they weren’t useless."
         },
         {
           t:"The gains may come when the signing process changes too",
           ok:true,
-          why:"As in the factories, the process around the machine has to be redesigned."
+          why:"In the factories, the big gains came after people redesigned the work around the machine. The hospital may need to do the same."
         },
-        {t:"The gains will come after exactly forty years", why:"History gives patterns, not dates."},
-        {t:"Paper is always better for hospitals", why:"The story doesn’t support a general rule like this."}
+        {t:"The gains will come after exactly forty years", why:"History can show you patterns, but it can’t give you dates."},
+        {t:"Paper is always better for hospitals", why:"The story of the factories doesn’t support a general rule like this."}
       ]
     },
     {
@@ -138,11 +138,11 @@ ICA.addUnit({
         {
           t:"The effect of a tool depends on how people around it use it",
           ok:true,
-          why:"The tool is the same, so the difference comes from the people and rules."
+          why:"Both schools have the same tool, so the difference must come from the people and their rules."
         },
-        {t:"The app decides how students behave", why:"Then the results should have been alike."},
-        {t:"The app has no effect in either school", why:"Behavior changed in both, in different directions."},
-        {t:"One of the schools must have reported false results", why:"Different results are possible without any false report."}
+        {t:"The app decides how students behave", why:"If the app decided this, students in both schools would behave in a similar way."},
+        {t:"The app has no effect in either school", why:"Students changed what they do in both schools, but in different directions."},
+        {t:"One of the schools must have reported false results", why:"Two schools can get different results even when both reports are true."}
       ]
     },
     {
@@ -151,17 +151,17 @@ ICA.addUnit({
       level:3,
       q:"Imagine that a paint sold since 2024 is found to make birds ill. The maker’s 2024 tests looked at people and fish only, and one tester had written “birds?” in the notes. Which conclusion is the most careful?",
       options:[
-        {t:"The maker planned to hurt birds, since the notes mention them", why:"A question in the notes shows doubt, not a plan."},
+        {t:"The maker planned to hurt birds, since the notes mention them", why:"The question in the notes shows that someone had a doubt. It doesn’t show a plan."},
         {
           t:"Nobody could have known, since the tests on people and fish were done well and both were fine",
-          why:"Someone had already thought about birds."
+          why:"The word “birds?” in the notes shows that someone had already thought about them."
         },
         {
           t:"The harm was not planned, but there was a sign, and somebody should have followed it",
           ok:true,
-          why:"This keeps intention apart from knowledge, and it uses the evidence in the notes."
+          why:"This conclusion keeps two things apart, what the maker wanted and what it could have known. It also uses the evidence in the notes."
         },
-        {t:"The maker has no duty, because birds don’t buy paint", why:"Harm to others is still harm. This is the idea of an externality."}
+        {t:"The maker has no duty, because birds don’t buy paint", why:"Harm to others still counts, even if they aren’t customers. This is the idea of an externality."}
       ]
     },
     {
@@ -170,10 +170,10 @@ ICA.addUnit({
       level:3,
       q:"A city tests delivery robots on two streets for three months, with a phone number for complaints and a date to decide. Which two ideas from this unit does the plan join?",
       options:[
-        {t:"Neutral tools, and the default user in the designer’s mind", why:"The plan says nothing about neutrality or about who was imagined."},
-        {t:"The control dilemma, and keeping a way back", ok:true, why:"It learns while the number of robots is small and change is still easy."},
-        {t:"Determinism, and the end of human choice", why:"A date to decide shows that the city still has a choice."},
-        {t:"The curb-cut effect, and movable type", why:"Neither idea is part of the plan."}
+        {t:"Neutral tools, and the default user in the designer’s mind", why:"The plan doesn’t say anything about neutral tools or about the users that somebody imagined."},
+        {t:"The control dilemma, and keeping a way back", ok:true, why:"The city learns while there are only a few robots and it’s still easy to change something."},
+        {t:"Determinism, and the end of human choice", why:"The city has set a date to decide, so it still has a choice."},
+        {t:"The curb-cut effect, and movable type", why:"You won’t find either of these ideas in the plan."}
       ]
     },
     {
@@ -182,13 +182,13 @@ ICA.addUnit({
       level:3,
       q:"A bank’s app was tested only by its young staff. Older customers now make mistakes on the payment page. The bank says, “It’s a neutral tool. They should learn.” Which reply uses **two** lessons well?",
       options:[
-        {t:"“Old people can’t learn apps, so close the app.”", why:"This is unfair to older people, and it helps nobody."},
-        {t:"“The bank wanted older customers to lose money.”", why:"Nothing shows such an intention."},
-        {t:"“All apps are the same, so try a different bank.”", why:"This gives up the question of design."},
+        {t:"“Old people can’t learn apps, so close the app.”", why:"This reply is unfair to older people, and closing the app doesn’t help anybody."},
+        {t:"“The bank wanted older customers to lose money.”", why:"This reply accuses the bank of a bad intention, but the story doesn’t mention one."},
+        {t:"“All apps are the same, so try a different bank.”", why:"This reply doesn’t ask how the app could be designed better."},
         {
           t:"“You chose the testers, so the design fits them. Test it with older customers.”",
           ok:true,
-          why:"It joins the default user with the idea that designs carry choices."
+          why:"This reply uses the idea of the default user, and also the idea that designs carry choices."
         }
       ]
     },
@@ -201,14 +201,14 @@ ICA.addUnit({
         {
           t:"“What had to exist besides the press, and does it exist for this network?”",
           ok:true,
-          why:"It looks for the other conditions, such as readers, trust, prices and rules."
+          why:"This question looks for the other conditions, such as readers, trust, prices and rules."
         },
         {
           t:"“Was Gutenberg a better engineer than the people who built this new network?”",
-          why:"The skill of the maker doesn’t decide whether the comparison works."
+          why:"The comparison doesn’t depend on how good the engineers were."
         },
-        {t:"“How many pages could a press print in one day?”", why:"This is a detail about the press. It doesn’t test the claim about the network."},
-        {t:"“Do you like reading books more than reading on a screen?”", why:"Personal taste isn’t evidence for or against the claim."}
+        {t:"“How many pages could a press print in one day?”", why:"The number of pages is a detail about the press. It doesn’t test what the speaker says about the network."},
+        {t:"“Do you like reading books more than reading on a screen?”", why:"What someone likes to read isn’t evidence for or against the speaker’s claim."}
       ]
     }
   ],
@@ -376,18 +376,18 @@ ICA.addUnit({
           options:[
             {
               t:"Phone companies can’t predict anything about their customers",
-              why:"The company tested its idea and learned from it. That is a way of predicting better."
+              why:"The company tested its idea and learned from the test, so it could predict better afterward."
             },
             {
               t:"A product’s main use can change after people try it",
               ok:true,
-              why:"It was first planned for loan payments. After the tests, sending money became its main purpose."
+              why:"M-Pesa was first planned for loan payments. After the tests, people mainly used it to send money."
             },
             {
               t:"Mobile money works in the same way in every country",
               why:"The story is about one country, with its own families, shops and regulator."
             },
-            {t:"Customers wrote the software for the service themselves", why:"Engineers wrote it. Customers showed what it was useful for."}
+            {t:"Customers wrote the software for the service themselves", why:"Engineers wrote the software, and customers showed them what it was useful for."}
           ]
         },
         {
@@ -397,27 +397,27 @@ ICA.addUnit({
           q:"Which view does each sentence assume?",
           buckets:["Technology drives change", "People steer technology"],
           items:[
-            {t:"“Television made families stop talking at dinner.”", b:0, why:"The machine is the one that acts in this sentence."},
-            {t:"“We got wide roads because car owners organized and asked for them.”", b:1, why:"A group with a goal is the cause here."},
+            {t:"“Television made families stop talking at dinner.”", b:0, why:"In this sentence, the television is the one that acts."},
+            {t:"“We got wide roads because car owners organized and asked for them.”", b:1, why:"The cause here is a group of people with a goal."},
             {
               t:"“Once cheap cameras exist, private life is over.”",
               b:0,
-              why:"It says that the result follows from the tool, with no choice in between."
+              why:"The speaker says that the tool leads straight to the result and that people have no choice in between."
             },
             {
               t:"“The same tablet was a success in one school and a failure in the next, because of the teachers.”",
               b:1,
-              why:"The tool is the same, so people explain the difference."
+              why:"Both schools have the same tablet, so the people are the reason for the difference."
             },
             {
               t:"“Every company will have to use this software, whether it likes it or not.”",
               b:0,
-              why:"This is the argument from pressure: refusing costs too much."
+              why:"This is the argument from pressure. A company that refuses would pay too high a price."
             },
             {
               t:"“Our bus app has large buttons because older riders asked for them.”",
               b:1,
-              why:"The cause in this sentence is a group of users with a need."
+              why:"A group of users needed something, and that’s the cause in this sentence."
             }
           ]
         },
@@ -430,22 +430,22 @@ ICA.addUnit({
             [
               "Prices in different fish markets became more alike after phones arrived",
               "A tool can change what many people do, without a campaign",
-              "This is Jensen’s 2007 finding in Kerala."
+              "Jensen found this in Kerala in 2007."
             ],
             [
               "Crews in debt had to sell to the agent who lent them money",
               "Local conditions limit what a tool can change",
-              "This comes from the 2013 visit by Srinivasan and Burrell."
+              "Srinivasan and Burrell reported this after their visit in 2013."
             ],
             [
               "Sporty riders liked the high-wheel bicycle, and others found it unsafe",
               "Different groups can see the same object differently",
-              "This is the point Pinch and Bijker made in 1984."
+              "Pinch and Bijker made this point in 1984."
             ],
             [
               "A central bank allowed a phone company to move money",
               "Rules shape a technology too",
-              "Without that decision, M-Pesa could not have grown in the same way."
+              "Without the bank’s decision, M-Pesa couldn’t have grown in the same way."
             ]
           ]
         },
@@ -455,19 +455,19 @@ ICA.addUnit({
           type:"mcq",
           q:"A bench in a park **affords** sitting. Which sentence uses the idea of an affordance correctly?",
           options:[
-            {t:"The bench makes everybody in the park sit down", why:"An affordance is a possibility. Nobody has to use it."},
+            {t:"The bench makes everybody in the park sit down", why:"An affordance is only a possibility, so nobody has to use it."},
             {
               t:"The bench has no effect, because people choose for themselves where to sit",
-              why:"It has an effect: sitting is now easy in that place."
+              why:"The bench does have an effect, because it’s now easy to sit in that place."
             },
             {
               t:"The bench was designed badly if anyone sleeps on it",
-              why:"Sleeping may be another thing the bench affords, whether or not the designer planned it."
+              why:"A bench may also afford sleeping, whether or not the designer planned it."
             },
             {
               t:"The bench makes sitting easy, and people decide whether to sit",
               ok:true,
-              why:"This keeps both parts: what the object allows and what people choose."
+              why:"This sentence says both what the bench allows and what people choose."
             }
           ]
         },
@@ -480,19 +480,19 @@ ICA.addUnit({
             {
               t:"People had been leaving the city for eight years before video calls became common",
               ok:true,
-              why:"If the change came first, the tool can’t have started it. It might still have made it faster."
+              why:"If people started leaving before the tool came, the tool can’t have started the change. It might still have made it faster."
             },
             {
               t:"Many of the people who left the city own a good laptop with a camera and a microphone",
-              why:"This fits the claim. It doesn’t weaken it."
+              why:"This fits the claim, so it doesn’t weaken it."
             },
             {
               t:"Some people enjoy video calls and others find them tiring",
-              why:"Liking the calls is a different question from moving because of them."
+              why:"People can like or dislike video calls, but that doesn’t tell you why they moved."
             },
             {
               t:"Video calls are now cheaper than they were ten years ago",
-              why:"Lower prices could help the claim, since more people could use them."
+              why:"Lower prices could even support the claim, because more people could use video calls."
             }
           ]
         },
@@ -750,11 +750,11 @@ ICA.addUnit({
           q:"You are checking the bridge story. Is each fact mainly about **intention** or mainly about **effect**?",
           buckets:["Intention", "Effect"],
           items:[
-            {t:"A letter in which the builder explains why he wants low bridges", b:0, why:"It would show what the builder had in mind."},
-            {t:"A count of buses that had to turn around", b:1, why:"It shows what happened on the road."},
-            {t:"A coworker’s memory of what the builder said", b:0, why:"It is evidence about a motive. Memory can be wrong, so it needs support."},
-            {t:"A comparison of who visited the beach, and how they traveled", b:1, why:"It shows a result for visitors."},
-            {t:"Notes from the meeting where the height was chosen", b:0, why:"They could show the reasons that people gave at the time."}
+            {t:"A letter in which the builder explains why he wants low bridges", b:0, why:"The letter would show what the builder had in mind."},
+            {t:"A count of buses that had to turn around", b:1, why:"When you count buses, you find out what happened on the road."},
+            {t:"A coworker’s memory of what the builder said", b:0, why:"The coworker’s memory is evidence about a motive. People can remember things wrongly, so it needs support."},
+            {t:"A comparison of who visited the beach, and how they traveled", b:1, why:"This comparison shows what the bridges meant for visitors."},
+            {t:"Notes from the meeting where the height was chosen", b:0, why:"The notes could show the reasons that people gave at the time."}
           ]
         },
         {
@@ -763,16 +763,16 @@ ICA.addUnit({
           type:"match",
           q:"Match each statement with the position it belongs to.",
           pairs:[
-            ["“Don’t blame the camera. Blame the person who hid it in a changing room.”", "Tools are neutral", "The value is in the person’s act."],
+            ["“Don’t blame the camera. Blame the person who hid it in a changing room.”", "Tools are neutral", "The speaker sees the good or bad in what the person does, not in the camera."],
             [
               "“The phone is too big for my hand because they measured other hands.”",
               "Designs carry choices",
-              "A choice about size favors some bodies."
+              "Somebody chose a size, and that choice suits some bodies better than others."
             ],
             [
               "“You can’t run a dam without a central authority that controls the water.”",
               "Some tools demand a certain society",
-              "The claim is that the system needs a certain kind of control."
+              "The speaker says that a dam needs a certain kind of control."
             ]
           ]
         },
@@ -784,17 +784,17 @@ ICA.addUnit({
           options:[
             {
               t:"The device is useless, and hospitals should throw it away",
-              why:"It has helped many patients. The studies show errors, not uselessness."
+              why:"The device has helped many patients. The studies found errors, but they didn’t find that it’s useless."
             },
             {
               t:"The 2020 result was a mistake, since the later studies found something different from it",
               why:"The October 2026 study also found larger errors for patients of color. The pattern is less simple than it first seemed."
             },
-            {t:"The inventor wanted the device to work badly for some people", why:"Nothing suggests this. The studies are about effects."},
+            {t:"The inventor wanted the device to work badly for some people", why:"The studies are about effects. They don’t say anything about what the inventor wanted."},
             {
               t:"Errors exist, they aren’t equal for all patients, and the details are still studied",
               ok:true,
-              why:"This fits all three studies and claims no more than they show."
+              why:"This fits all three studies, and it doesn’t claim more than they show."
             }
           ]
         },
@@ -807,11 +807,11 @@ ICA.addUnit({
             {
               t:"What if the ticket machine also had a voice and buttons with raised signs?",
               ok:true,
-              why:"The passengers stay the same, and one feature changes."
+              why:"The passengers are the same, and only one feature of the machine changes."
             },
-            {t:"What if tourists used the ticket machine instead of the people who live and work here?", why:"This swaps the users."},
-            {t:"Who made the ticket machine, and how much did the city pay?", why:"This may be useful to know, but nothing is swapped."},
-            {t:"Do most passengers say that they like the ticket machine?", why:"This is a survey question, not a swap."}
+            {t:"What if tourists used the ticket machine instead of the people who live and work here?", why:"In this question, the users are swapped, not the design."},
+            {t:"Who made the ticket machine, and how much did the city pay?", why:"It may be useful to know this, but nothing is swapped in the question."},
+            {t:"Do most passengers say that they like the ticket machine?", why:"You could ask this in a survey, but nothing is swapped here."}
           ]
         },
         {
@@ -820,17 +820,17 @@ ICA.addUnit({
           type:"mcq",
           q:"How could someone who believes that **tools are neutral** defend India’s 1994 law?",
           options:[
-            {t:"The machine has bad values, so the law had to punish it", why:"In this view a machine has no values at all."},
+            {t:"The machine has bad values, so the law had to punish it", why:"People with this view say that a machine has no values at all."},
             {
               t:"The law forbids a harmful use and leaves the useful machine in clinics",
               ok:true,
-              why:"This keeps the responsibility with people. You can understand this argument without agreeing with it."
+              why:"With this argument, people are responsible for what they do with the machine. You can understand it without agreeing with it."
             },
             {
               t:"Every machine that shows the inside of the body should be banned",
-              why:"A ban on the machine doesn’t fit the idea that only uses are good or bad."
+              why:"If only uses are good or bad, it makes no sense to ban the machine itself."
             },
-            {t:"No law about machines can ever be useful", why:"A law about what people do with machines fits this position well."}
+            {t:"No law about machines can ever be useful", why:"Someone with this view could easily support a law about what people do with machines."}
           ]
         },
         {
@@ -1077,14 +1077,14 @@ ICA.addUnit({
           type:"mcq",
           q:"Why did carved wooden blocks stay common in China long after Bi Sheng’s movable type?",
           options:[
-            {t:"Printers didn’t know that anybody had invented movable type", why:"It was known, and it was used at times."},
+            {t:"Printers didn’t know that anybody had invented movable type", why:"Printers knew about movable type, and some of them used it at times."},
             {
               t:"Blocks suited a script with thousands of characters",
               ok:true,
-              why:"A carved page was practical, and it could be stored and printed again."
+              why:"With thousands of characters, it was practical to carve a whole page. Printers could also store the block and use it again."
             },
-            {t:"People in China had little interest in books", why:"China had a large book trade. Blocks served it well."},
-            {t:"Wooden blocks were invented after movable type", why:"Block printing is older. A Chinese book from 868 was printed that way."}
+            {t:"People in China had little interest in books", why:"China had a large book trade, and wooden blocks served it well."},
+            {t:"Wooden blocks were invented after movable type", why:"Block printing is older than movable type. A Chinese book from 868 was printed that way."}
           ]
         },
         {
@@ -1093,11 +1093,11 @@ ICA.addUnit({
           type:"order",
           q:"A steam-powered factory changes to electricity. Put the steps in the order that this lesson describes.",
           items:[
-            {t:"One steam engine turns a long shaft for all the machines", why:"This is the starting point."},
-            {t:"One big electric motor replaces the steam engine", why:"The first change kept the shaft and the belts."},
-            {t:"Each machine gets its own small motor", why:"Now the long shaft isn’t needed."},
-            {t:"Machines are moved to follow the order of the work", why:"This became possible only when each machine had its own power."},
-            {t:"The factory produces much more in each hour of work", why:"The large gain came last, after the redesign."}
+            {t:"One steam engine turns a long shaft for all the machines", why:"This is how the factory works before the change."},
+            {t:"One big electric motor replaces the steam engine", why:"At first, factories only changed the engine and kept the shaft and the belts."},
+            {t:"Each machine gets its own small motor", why:"When every machine has a motor, nobody needs the long shaft anymore."},
+            {t:"Machines are moved to follow the order of the work", why:"The machines could only move after each one had its own power."},
+            {t:"The factory produces much more in each hour of work", why:"The large gain came at the end, after the factory had been redesigned."}
           ]
         },
         {
@@ -1106,19 +1106,19 @@ ICA.addUnit({
           type:"mcq",
           q:"What is the best explanation for the different results in South Africa and Kenya?",
           options:[
-            {t:"One of the two research teams must have made a mistake", why:"Two good studies can find different things in different conditions."},
+            {t:"One of the two research teams must have made a mistake", why:"Two good studies can get different results when the conditions are different."},
             {
               t:"Electricity works differently in different countries",
-              why:"The physics is the same. What people can afford and do with it is different."
+              why:"The physics is the same everywhere. But people can’t afford the same things or do the same things with electricity."
             },
             {
               t:"The places, prices and methods differed, so the results could too",
               ok:true,
-              why:"One study looked at whole areas, and the other at single homes chosen by lottery."
+              why:"One study looked at whole areas. The other looked at single homes that were chosen by lottery."
             },
             {
               t:"People in Kenya didn’t want electricity, and people in South Africa did",
-              why:"The study doesn’t say this. Cost was a large part of the story."
+              why:"The study doesn’t say this. The cost was a large part of the story."
             }
           ]
         },
@@ -1130,14 +1130,14 @@ ICA.addUnit({
           answer:2800,
           tol:1,
           unit:"people",
-          why:"Without a press: 8,000 × 1.25 = 10,000. With a press: 8,000 × 1.60 = 12,800. The difference is **2,800** people.",
+          why:"Without a press, the town has 8,000 × 1.25 = 10,000 people. With a press, it’s 8,000 × 1.60 = 12,800. The difference is **2,800** people.",
           wrongs:[
-            {v:12800, tol:1, why:"That is the size of the town with a press. The question asks for the difference."},
-            {v:35, tol:0.5, why:"That is the difference in percentage points. The question asks for people."},
+            {v:12800, tol:1, why:"You found the size of the town with a press. The question asks for the difference between the two towns."},
+            {v:35, tol:0.5, why:"You found the difference in percentage points. The question asks for people."},
             {
               v:3500,
               tol:1,
-              why:"That is 35% of the smaller town’s final size (10,000). Take each percentage from the size in 1500, which was 8,000."
+              why:"You took 35% of the smaller town’s final size (10,000). Take each percentage from the size in 1500, which was 8,000."
             }
           ],
           hint2:"Work out the size of each town in 1600 first. Then subtract."
@@ -1149,15 +1149,15 @@ ICA.addUnit({
           q:"Someone says, “Delivery drones are the new railways.” Is each point something **alike** or something **different**?",
           buckets:["Alike", "Different"],
           items:[
-            {t:"Both can move goods between places", b:0, why:"This is the reason for the comparison."},
-            {t:"A train carries thousands of tons, and a small drone carries one parcel", b:1, why:"The size of the job is very different."},
-            {t:"Both need new rules about safety", b:0, why:"Railways needed signals and laws. Drones need rules for shared airspace."},
+            {t:"Both can move goods between places", b:0, why:"Because of this similarity, people compare the two in the first place."},
+            {t:"A train carries thousands of tons, and a small drone carries one parcel", b:1, why:"A train and a small drone do jobs of very different sizes."},
+            {t:"Both need new rules about safety", b:0, why:"Railways needed signals and laws, and drones need rules for the airspace they share."},
             {
               t:"Railways needed land along the whole route, and drones need only places to land",
               b:1,
-              why:"Building a railway changed the places in between. A drone flies over them."
+              why:"A new railway changed the places along the way, but a drone only flies over them."
             },
-            {t:"Both worry some people who live near the route", b:0, why:"Noise and safety were questions for railways too."}
+            {t:"Both worry some people who live near the route", b:0, why:"People who lived near railways also asked about noise and safety."}
           ]
         },
         {
@@ -1385,18 +1385,18 @@ ICA.addUnit({
           options:[
             {
               t:"A ramp is so steep that nobody can use it",
-              why:"That is a bad ramp. The effect is about a design that helps more people than planned."
+              why:"This is only a bad ramp. The curb-cut effect is about a design that helps more people than planned."
             },
             {
               t:"A phone company makes a cheaper phone, and many more people than before buy one",
-              why:"A low price brings more buyers. Nothing was designed for a group that had been left out."
+              why:"People buy more phones because they’re cheaper. Nobody designed them for a group that had been left out."
             },
             {
               t:"A door handle for people with weak hands is popular with anyone carrying bags",
               ok:true,
-              why:"It was made for one group, and it helps many others."
+              why:"The handle was made for one group, but it helps many other people too."
             },
-            {t:"A city removes ramps because few wheelchair users come", why:"This is the opposite. It also forgets everybody else who uses ramps."}
+            {t:"A city removes ramps because few wheelchair users come", why:"This is the opposite of the curb-cut effect. The city also forgets everybody else who uses ramps."}
           ]
         },
         {
@@ -1408,19 +1408,19 @@ ICA.addUnit({
             {
               t:"Women were hurt more often, and the type of car and crash explains part of the gap",
               ok:true,
-              why:"It keeps the first finding and the reply."
+              why:"This summary includes both the first finding and the reply to it."
             },
             {
               t:"The 2019 study was wrong, because the 2021 study explained everything",
-              why:"The 2021 study still found higher risks for some injuries, such as those to the legs."
+              why:"The 2021 study still found higher risks for some injuries, such as leg injuries."
             },
             {
               t:"Women are worse drivers than men, and that is the reason why they are hurt more often",
-              why:"Neither study says this. Being in the car that is hit isn’t a sign of bad driving."
+              why:"Neither study says this. If someone else hits your car, that doesn’t make you a bad driver."
             },
             {
               t:"Cars are now equally safe for all bodies, so the question is closed",
-              why:"New dummies and rules were still being worked on in 2025 and 2026."
+              why:"In 2025 and 2026, people were still working on new dummies and rules."
             }
           ]
         },
@@ -1431,15 +1431,15 @@ ICA.addUnit({
           q:"On which step are the users?",
           buckets:["Told", "Asked", "Decide together or lead"],
           items:[
-            {t:"A school emails parents: “Our new app starts on Monday.”", b:0, why:"The decision has been made."},
+            {t:"A school emails parents: “Our new app starts on Monday.”", b:0, why:"The school has already decided, and parents only get the news."},
             {
               t:"A bank asks 500 customers which color they like, and the manager then chooses",
               b:1,
-              why:"They give an opinion, and somebody else decides."
+              why:"The customers give an opinion, but the manager decides."
             },
-            {t:"Half of the seats in a library’s planning group belong to readers, and the group votes", b:2, why:"Readers have real votes."},
-            {t:"A group of deaf gamers builds its own chat tool and runs it", b:2, why:"The users started it and own it."},
-            {t:"A poster on the wall explains how the new ticket gates work", b:0, why:"Information isn’t influence."}
+            {t:"Half of the seats in a library’s planning group belong to readers, and the group votes", b:2, why:"The readers can really vote on the plans, so they share the decision."},
+            {t:"A group of deaf gamers builds its own chat tool and runs it", b:2, why:"The gamers started the tool themselves, and they own it."},
+            {t:"A poster on the wall explains how the new ticket gates work", b:0, why:"The poster only informs people. They can’t change anything."}
           ]
         },
         {
@@ -1448,10 +1448,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each design with the knowledge that shaped it.",
           pairs:[
-            ["Tenji blocks", "What feet can feel when eyes can’t see", "Raised dots give a warning through a shoe."],
-            ["The Jaipur foot", "How people walk barefoot, squat and sit on the floor", "Many imported feet were made for shoes and chairs."],
-            ["The Australian ute", "A farm family’s week: church on Sunday, market on Monday", "One vehicle had to do two jobs."],
-            ["Curb ramps in Berkeley", "Wheelchair users’ experience of high curbs", "Disabled students and activists pushed for them."]
+            ["Tenji blocks", "What feet can feel when eyes can’t see", "People can feel the raised dots through their shoes, and the dots warn them."],
+            ["The Jaipur foot", "How people walk barefoot, squat and sit on the floor", "Many imported feet were made for people who wear shoes and sit on chairs."],
+            ["The Australian ute", "A farm family’s week: church on Sunday, market on Monday", "The family needed one vehicle for two different jobs."],
+            ["Curb ramps in Berkeley", "Wheelchair users’ experience of high curbs", "Disabled students and activists pushed for these ramps."]
           ]
         },
         {
@@ -1460,17 +1460,17 @@ ICA.addUnit({
           type:"mcq",
           q:"A city says, “We let experts choose the new playground surface, because parents can’t judge how well it protects a falling child.” Which reply takes this argument seriously **and** adds something?",
           options:[
-            {t:"“Experts always choose what is cheapest, so ignore them.”", why:"This attacks the experts and doesn’t answer their point."},
+            {t:"“Experts always choose what is cheapest, so ignore them.”", why:"This reply attacks the experts, but it doesn’t answer their point."},
             {
               t:"“Good point. Parents can still help decide where the shade and the benches go.”",
               ok:true,
-              why:"It accepts the expert’s reason for one decision, and finds others where parents know more."
+              why:"This reply accepts the city’s reason for one decision. Then it names other decisions where parents know more."
             },
             {
               t:"“Parents should vote on everything, including the safety tests.”",
-              why:"This ignores the reason given: some risks are hard for users to see."
+              why:"This reply ignores the city’s reason. Some risks are hard for users to see."
             },
-            {t:"“Children fall anyway, so the surface doesn’t matter.”", why:"This leaves the question of who should decide."}
+            {t:"“Children fall anyway, so the surface doesn’t matter.”", why:"This reply doesn’t say who should decide."}
           ]
         },
         {
@@ -1706,21 +1706,21 @@ ICA.addUnit({
           type:"match",
           q:"Match each short case with the kind of unintended consequence.",
           pairs:[
-            ["A game made for children turns out to help patients exercise their hands", "Welcome surprise", "Nobody planned this benefit."],
+            ["A game made for children turns out to help patients exercise their hands", "Welcome surprise", "Nobody planned that the game would help patients."],
             [
               "A quiet electric scooter is good for the air, and blind walkers can’t hear it",
               "Hidden harm",
-              "The plan works, and it creates a danger for somebody else."
+              "The scooter does what it should, but it puts other people in danger."
             ],
             [
               "A school counts library books borrowed, so students borrow books and don’t open them",
               "People respond",
-              "The number goes up, and the goal is missed."
+              "The number of borrowed books goes up, but the students don’t read more."
             ],
             [
               "An engineer reports a weak part, and the company sells the product anyway",
               "Foreseen and ignored",
-              "There was a warning, and it was known inside the company."
+              "The engineer gave a warning, so the company knew about the problem."
             ]
           ]
         },
@@ -1733,16 +1733,16 @@ ICA.addUnit({
             {
               t:"No evidence of cleaner air, partly because people found ways around the rule",
               ok:true,
-              why:"Some households got an extra car, for example."
+              why:"For example, some households got an extra car."
             },
             {
               t:"Proof that no rule about cars can ever improve the air anywhere",
-              why:"The study is about one program in one city. Supporters name other rules that could work better."
+              why:"The study looked at one program in one city. Supporters name other rules that could work better."
             },
-            {t:"Cleaner air on weekdays, and much dirtier air every weekend", why:"The 2008 paper found no evidence of an improvement."},
+            {t:"Cleaner air on weekdays, and much dirtier air every weekend", why:"The 2008 paper found no evidence that the air got better."},
             {
               t:"A large drop in the number of cars owned in the city",
-              why:"The study points the other way: the rule gave some people a reason to get another car."
+              why:"The study points the other way. Because of the rule, some people had a reason to get another car."
             }
           ]
         },
@@ -1752,11 +1752,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the history of leaded gasoline in order.",
           items:[
-            {t:"A General Motors laboratory finds that a lead compound stops engine knock", why:"This was in December 1921."},
-            {t:"Workers die after exposure at a refinery in New Jersey", why:"This was in October 1924."},
-            {t:"Doctors and companies argue at the Surgeon General’s meeting", why:"This was in May 1925, after the deaths."},
-            {t:"Countries begin to remove lead from gasoline", why:"This started in the 1970s."},
-            {t:"Algeria becomes the last country to stop selling it for cars", why:"This was in July 2021, a century after the discovery."}
+            {t:"A General Motors laboratory finds that a lead compound stops engine knock", why:"The laboratory found this in December 1921."},
+            {t:"Workers die after exposure at a refinery in New Jersey", why:"The workers died in October 1924."},
+            {t:"Doctors and companies argue at the Surgeon General’s meeting", why:"The meeting took place in May 1925, after the deaths."},
+            {t:"Countries begin to remove lead from gasoline", why:"Countries started to do this in the 1970s."},
+            {t:"Algeria becomes the last country to stop selling it for cars", why:"Algeria stopped in July 2021, a century after the discovery."}
           ]
         },
         {
@@ -1765,14 +1765,14 @@ ICA.addUnit({
           type:"mcq",
           q:"Which fact shows most clearly that the danger of leaded gasoline was **foreseen**?",
           options:[
-            {t:"It was sold for many decades in many countries", why:"Long use shows success in the market. It doesn’t show who knew what."},
-            {t:"It made car engines run more smoothly", why:"This was the benefit."},
+            {t:"It was sold for many decades in many countries", why:"The gasoline sold well for a long time, but this doesn’t tell you who knew what."},
+            {t:"It made car engines run more smoothly", why:"The smooth engines were the benefit. They don’t show what people knew about the danger."},
             {
               t:"Medical experts warned about it in public in 1925",
               ok:true,
-              why:"The warning came early, and the companies answered it. They had heard it."
+              why:"The experts warned people early, and the companies answered them. So the companies had heard the warning."
             },
-            {t:"The United Nations celebrated its end in 2021", why:"This is about the end of the story."}
+            {t:"The United Nations celebrated its end in 2021", why:"The year 2021 is the end of the story. The question is about what people knew before."}
           ]
         },
         {
@@ -1782,11 +1782,11 @@ ICA.addUnit({
           q:"Which view of responsibility does each argument support?",
           buckets:["Judge by what makers could have known", "Makers must answer for the results"],
           items:[
-            {t:"“The test for this poison didn’t exist when they built it.”", b:0, why:"This is about knowledge at the time."},
-            {t:"“They earned money from it, so they should pay to clean it up.”", b:1, why:"This argument doesn’t depend on what they knew."},
-            {t:"“If we punish every mistake, nobody will report one.”", b:0, why:"It worries about what fear of punishment does."},
-            {t:"“If not knowing is an excuse, companies will stop testing.”", b:1, why:"It worries about what the excuse does."},
-            {t:"“Families need treatment today, whoever was at fault.”", b:1, why:"It puts the results for people first."}
+            {t:"“The test for this poison didn’t exist when they built it.”", b:0, why:"This argument looks at what people knew at the time."},
+            {t:"“They earned money from it, so they should pay to clean it up.”", b:1, why:"It doesn’t matter for this argument what the makers knew."},
+            {t:"“If we punish every mistake, nobody will report one.”", b:0, why:"The speaker worries that people will be afraid of punishment and hide their mistakes."},
+            {t:"“If not knowing is an excuse, companies will stop testing.”", b:1, why:"The speaker worries about what companies will do if this excuse works."},
+            {t:"“Families need treatment today, whoever was at fault.”", b:1, why:"This argument starts with the results for the families, not with the question of fault."}
           ]
         },
         {
@@ -2021,11 +2021,11 @@ ICA.addUnit({
           options:[
             {
               t:"New technology is always more dangerous than old technology",
-              why:"The dilemma is about knowledge and change over time, not about danger."
+              why:"The dilemma isn’t about danger. It’s about how knowledge and the chance to change things develop over time."
             },
-            {t:"Governments and companies never agree about rules", why:"They sometimes do. The dilemma exists even when everybody agrees."},
-            {t:"Early on we know too little, and later it’s hard to change", ok:true, why:"This is the trap that Collingridge described in 1980."},
-            {t:"Users want to control a technology, and its makers don’t let them", why:"This can happen, but it is a different problem."}
+            {t:"Governments and companies never agree about rules", why:"They sometimes do agree. And you’d still have the dilemma even if everybody agreed."},
+            {t:"Early on we know too little, and later it’s hard to change", ok:true, why:"Collingridge described this trap in 1980."},
+            {t:"Users want to control a technology, and its makers don’t let them", why:"This can happen, but it’s a different problem."}
           ]
         },
         {
@@ -2038,16 +2038,16 @@ ICA.addUnit({
             {
               t:"“This chemical would stay in rivers for a century. Test it before it is sold.”",
               b:0,
-              why:"The harm couldn’t be undone, so protection comes first."
+              why:"Nobody could undo this harm, so the speaker wants protection first."
             },
-            {t:"“If every idea needed a permit, only rich companies would have ideas.”", b:1, why:"It names a cost of early rules."},
-            {t:"“The patients who might be saved this year can’t wait ten years.”", b:1, why:"It counts the cost of waiting."},
+            {t:"“If every idea needed a permit, only rich companies would have ideas.”", b:1, why:"The speaker names something that we lose when rules come early."},
+            {t:"“The patients who might be saved this year can’t wait ten years.”", b:1, why:"The speaker counts what it costs to wait."},
             {
               t:"“The company earns the money, and the neighbors take the risk.”",
               b:0,
-              why:"It asks for protection for people who didn’t choose the risk."
+              why:"The neighbors didn’t choose the risk, and the speaker wants to protect them."
             },
-            {t:"“We’ll only learn how people use it when they use it.”", b:1, why:"It says that real use teaches things that tests can’t."}
+            {t:"“We’ll only learn how people use it when they use it.”", b:1, why:"The speaker thinks that we learn things from real use that we can’t learn from tests."}
           ]
         },
         {
@@ -2056,11 +2056,11 @@ ICA.addUnit({
           type:"match",
           q:"A town may buy sensors that turn street lights down when nobody is there. Match each remark with one of the five questions.",
           pairs:[
-            ["“Is it about saving money, or about seeing the stars again?”", "Purpose", "It asks which problem is being solved."],
-            ["“Do people who walk home at night feel less safe?”", "People", "It asks who might pay a price."],
-            ["“Why can’t a resident turn a light up by hand?”", "Design", "It asks what the design makes hard, and whether it could be different."],
-            ["“What if every town did this, and bats and insects came back?”", "Spread", "It looks at wide use and what follows."],
-            ["“If the sensors fail, do the lights stay on or off?”", "Repair", "It asks what happens when something goes wrong."]
+            ["“Is it about saving money, or about seeing the stars again?”", "Purpose", "This remark asks which problem the town wants to solve."],
+            ["“Do people who walk home at night feel less safe?”", "People", "This remark asks who might have to pay a price for the new lights."],
+            ["“Why can’t a resident turn a light up by hand?”", "Design", "The resident asks what the design makes hard, and whether it could be different."],
+            ["“What if every town did this, and bats and insects came back?”", "Spread", "This remark imagines that many towns do the same, and asks what would follow."],
+            ["“If the sensors fail, do the lights stay on or off?”", "Repair", "This remark asks what happens when something goes wrong."]
           ]
         },
         {
@@ -2070,14 +2070,14 @@ ICA.addUnit({
           q:"People discuss a robot that delivers food in a town. Is each statement a **fact to check** or a **value**?",
           buckets:["Fact to check", "Value"],
           items:[
-            {t:"“The robot stopped working on 14 days last winter.”", b:0, why:"A record can show whether this is right."},
-            {t:"“A friendly face matters more than a fast delivery.”", b:1, why:"This says what someone cares about. No record can settle it."},
-            {t:"“Sidewalks should belong to people first.”", b:1, why:"“Should” shows a view about what is right."},
-            {t:"“Deliveries became cheaper by a fifth after the robots came.”", b:0, why:"Prices before and after can be compared."},
+            {t:"“The robot stopped working on 14 days last winter.”", b:0, why:"You can look at a record to see if this is right."},
+            {t:"“A friendly face matters more than a fast delivery.”", b:1, why:"This sentence says what someone cares about, and no record can settle that."},
+            {t:"“Sidewalks should belong to people first.”", b:1, why:"“Should” tells you that the speaker is giving a view about what is right."},
+            {t:"“Deliveries became cheaper by a fifth after the robots came.”", b:0, why:"You can compare the prices before and after the robots came."},
             {
               t:"“Wheelchair users had to go around the robots twelve times in one week.”",
               b:0,
-              why:"Someone could count this. What the town should do about it is a question of values."
+              why:"Someone could count this. But what the town should do about it is a question of values."
             }
           ]
         },
@@ -2091,22 +2091,22 @@ ICA.addUnit({
             {
               t:"The app saves each reader about a minute at the desk, according to our two-week count.",
               flag:false,
-              why:"It gives a measured benefit and says where the number comes from."
+              why:"The report names a benefit that was measured, and it says where the number comes from."
             },
             " ",
-            {t:"Everybody loves it.", flag:true, why:"“Everybody” can’t be right, and the text doesn’t say who was asked."},
+            {t:"Everybody loves it.", flag:true, why:"“Everybody” can’t be right, and the report doesn’t say who was asked."},
             " ",
-            {t:"Readers without a phone can still use a plastic card.", flag:false, why:"This answers the question of who is left out."},
+            {t:"Readers without a phone can still use a plastic card.", flag:false, why:"The report thinks about readers who might be left out."},
             " ",
             {
               t:"We didn’t look at problems, because the app is new.",
               flag:true,
-              why:"A new tool is the best time to look, while it is easy to change."
+              why:"The best time to look for problems is when a tool is new, because it’s still easy to change."
             },
             " ",
-            {t:"We will check the number of failed scans again in March.", flag:false, why:"A date for review is part of a good plan."},
+            {t:"We will check the number of failed scans again in March.", flag:false, why:"A good plan includes a date when people check the results again."},
             " ",
-            {t:"There is no way back now, so further questions are useless.", flag:true, why:"Being hard to reverse is a reason for more questions."}
+            {t:"There is no way back now, so further questions are useless.", flag:true, why:"If something is hard to undo, you should ask more questions, not fewer."}
           ]
         },
         {
@@ -2546,10 +2546,10 @@ ICA.addUnit({
       level:1,
       q:"What does **technological determinism** say?",
       options:[
-        {t:"People choose freely how each new tool will be used", why:"That is close to the opposite view, social shaping."},
-        {t:"Technology follows its own path, and society has to follow", ok:true, why:"In this view, tools are the main cause of social change."},
-        {t:"Governments should decide which tools people may own", why:"That is a proposal about rules. Determinism is a claim about causes."},
-        {t:"Old tools are usually better made than new ones", why:"Determinism says nothing about quality."}
+        {t:"People choose freely how each new tool will be used", why:"This is close to the opposite view, which is called social shaping."},
+        {t:"Technology follows its own path, and society has to follow", ok:true, why:"People with this view see tools as the main cause of social change."},
+        {t:"Governments should decide which tools people may own", why:"This sentence proposes a rule, but determinism is a claim about causes."},
+        {t:"Old tools are usually better made than new ones", why:"Determinism doesn’t say anything about how well tools are made."}
       ]
     },
     {
@@ -2562,9 +2562,9 @@ ICA.addUnit({
           t:"The price that most customers are able to pay for a tool",
           why:"The word looks like “afford” in the money sense, but here it means something else."
         },
-        {t:"The purpose that the makers wrote in the instructions", why:"People often use a tool for things the instructions never mention."},
-        {t:"Something an object lets a person do", ok:true, why:"A handle affords pulling, and a phone affords calling from a boat."},
-        {t:"A rule about who may use an object", why:"A rule is made by people. An affordance comes from the object and the person together."}
+        {t:"The purpose that the makers wrote in the instructions", why:"People often use a tool for things that the instructions never mention."},
+        {t:"Something an object lets a person do", ok:true, why:"A handle affords pulling, for example, and a phone affords calling from a boat."},
+        {t:"A rule about who may use an object", why:"People make rules. An affordance comes from the object and the person together."}
       ]
     },
     {
@@ -2573,10 +2573,10 @@ ICA.addUnit({
       level:2,
       q:"A company sells a small speaker for music. Parents start using it to listen for a baby in the next room, and the company later adds a “baby mode.” Which description fits best?",
       options:[
-        {t:"The speaker forced parents to change how they care for babies", why:"Nobody was forced. Parents found a use they wanted."},
-        {t:"The company had planned the baby use from the first day", why:"The question says that it was added later, after parents had started."},
-        {t:"Users found a new use, and the makers then changed the tool", ok:true, why:"This is the arrow back to the makers in the M-Pesa diagram."},
-        {t:"Neither side had any influence on what the speaker became", why:"Both did. Parents found the use, and the company built it in."}
+        {t:"The speaker forced parents to change how they care for babies", why:"Nobody forced the parents. They found a use that they wanted."},
+        {t:"The company had planned the baby use from the first day", why:"The question tells you that the company added the mode later, after parents had started."},
+        {t:"Users found a new use, and the makers then changed the tool", ok:true, why:"In the M-Pesa diagram, there’s an arrow that goes back to the makers. The same thing happens here."},
+        {t:"Neither side had any influence on what the speaker became", why:"Both sides had an influence. Parents found the new use, and the company built it in."}
       ]
     },
     {
@@ -2585,17 +2585,17 @@ ICA.addUnit({
       level:2,
       q:"Which sentence is the easiest to check with evidence?",
       options:[
-        {t:"“Smartphones have changed absolutely everything about modern life.”", why:"“Everything” can’t be measured."},
+        {t:"“Smartphones have changed absolutely everything about modern life.”", why:"Nobody can measure “everything”."},
         {
           t:"“In our town, fewer people under 20 joined a sports club in 2025 than in 2015.”",
           ok:true,
-          why:"It names a group, a place, two dates and something to count."
+          why:"This sentence names a group, a place, two dates and something that you can count."
         },
         {
           t:"“Young people today are the victims of their screens, and nobody in our town is doing anything.”",
-          why:"“Victims” is a judgment, and no group or date is given."
+          why:"“Victims” is a judgment, and the sentence gives no clear group or date to check."
         },
-        {t:"“Technology always wins in the end.”", why:"Nothing could show that this is false, so it can’t be tested."}
+        {t:"“Technology always wins in the end.”", why:"You can’t test this sentence, because nothing could show that it’s false."}
       ]
     },
     {
@@ -2606,17 +2606,17 @@ ICA.addUnit({
       options:[
         {
           t:"The first study must be wrong, because the second is newer",
-          why:"A newer study isn’t automatically better, and these two can both be right."
+          why:"A newer study isn’t automatically better, and both of these can be right."
         },
-        {t:"Phones have no effect on markets", why:"The first study found an effect, and the second doesn’t deny it."},
+        {t:"Phones have no effect on markets", why:"The first study found an effect, and the second one doesn’t deny it."},
         {
           t:"Debt is the only thing that decides prices, in this market and in any other market",
-          why:"One limit in one place is not a rule for every market."
+          why:"The second study found one limit in one place. You can’t make a rule for every market from that."
         },
         {
           t:"Phones helped, and how much they helped depended on local conditions",
           ok:true,
-          why:"This keeps both findings and says when each one matters."
+          why:"This conclusion keeps both findings and says when each one matters."
         }
       ]
     },
@@ -2629,13 +2629,13 @@ ICA.addUnit({
         {
           t:"“When banks, schools and jobs expect one, refusing costs more each year.”",
           ok:true,
-          why:"This is the argument from pressure. It accepts that people choose, and shows why the choice isn’t free of cost."
+          why:"This is the argument from pressure. The defender accepts that people can choose, but shows that it costs them something to refuse."
         },
-        {t:"“Phones have minds of their own, so they decide for us.”", why:"No serious defender says this. It is an easy version to attack."},
-        {t:"“Everybody who refuses a smartphone is afraid of progress.”", why:"This attacks people and gives no reason."},
+        {t:"“Phones have minds of their own, so they decide for us.”", why:"No serious defender says this. It would just be easy to attack."},
+        {t:"“Everybody who refuses a smartphone is afraid of progress.”", why:"This reply attacks people and doesn’t give a reason."},
         {
           t:"“Smartphones are good for people, so it doesn’t matter whether they choose them or not.”",
-          why:"Whether they are good is a different question from what causes change."
+          why:"Whether smartphones are good for people is one question. What causes change is another."
         }
       ]
     },
@@ -2645,13 +2645,13 @@ ICA.addUnit({
       level:1,
       q:"What does “tools are neutral” mean in this debate?",
       options:[
-        {t:"Good and bad come from the people who use a tool, not from the tool", ok:true, why:"This is the position that Joseph Pitt defends."},
+        {t:"Good and bad come from the people who use a tool, not from the tool", ok:true, why:"Joseph Pitt defends this position."},
         {
           t:"Every tool is equally useful to everybody, whatever body or skills they have",
-          why:"A defender of neutrality can agree that some tools are better made."
+          why:"Even a defender of neutrality can agree that some tools are better made than others."
         },
-        {t:"Tools should never be sold to governments", why:"This is about who may buy a tool. The debate is about where values are."},
-        {t:"Tools have no effect on anything", why:"A neutral tool can still have large effects, through its users."}
+        {t:"Tools should never be sold to governments", why:"This is about who may buy a tool. The debate is about where good and bad come from."},
+        {t:"Tools have no effect on anything", why:"A neutral tool can still have large effects through the people who use it."}
       ]
     },
     {
@@ -2660,16 +2660,16 @@ ICA.addUnit({
       level:1,
       q:"Why do scholars still disagree about the Long Island bridges?",
       options:[
-        {t:"Nobody knows where the bridges are", why:"They are well known. The argument is about the reason for their height."},
-        {t:"The bridges were all taken down before anyone could measure them", why:"Researchers have compared their heights."},
+        {t:"Nobody knows where the bridges are", why:"The bridges are well known. People argue about the reason for their height."},
+        {t:"The bridges were all taken down before anyone could measure them", why:"Researchers have compared how high the bridges are."},
         {
           t:"Evidence of the motive is thin, and buses were restricted anyway",
           ok:true,
-          why:"The motive depends mainly on one person’s memory, and critics point to the rules for parkways."
+          why:"The motive depends mainly on what one person remembered. Critics also point out that the parkway rules restricted buses anyway."
         },
         {
           t:"Winner said that his story was only a joke",
-          why:"Winner used it as a serious example. The joke is in the title of the reply by Joerges."
+          why:"Winner used the story as a serious example. The joke is in the title of the reply by Joerges."
         }
       ]
     },
@@ -2679,10 +2679,10 @@ ICA.addUnit({
       level:2,
       q:"An airport puts all charging sockets at floor level. Travelers in wheelchairs and with bad backs can’t reach them. Which statement is about **effect** only?",
       options:[
-        {t:"The airport doesn’t care about disabled travelers", why:"This is a claim about attitude. The sockets alone don’t show it."},
-        {t:"The designers wanted people to move on quickly", why:"This is a guess about intention."},
-        {t:"The architect forgot to think about wheelchairs", why:"This is a guess about what somebody was thinking."},
-        {t:"Some travelers can’t charge a phone without help", ok:true, why:"You can observe this, whatever anybody intended."}
+        {t:"The airport doesn’t care about disabled travelers", why:"This is a claim about what the airport cares about, and the sockets alone don’t show that."},
+        {t:"The designers wanted people to move on quickly", why:"This is a guess about what the designers intended."},
+        {t:"The architect forgot to think about wheelchairs", why:"This is a guess about what the architect was thinking."},
+        {t:"Some travelers can’t charge a phone without help", ok:true, why:"You can see this at the airport, whatever anybody intended."}
       ]
     },
     {
@@ -2691,10 +2691,10 @@ ICA.addUnit({
       level:2,
       q:"A city’s bike-share app needs a credit card. People without one can’t rent a bicycle. A planner asks, “What if riders could pay with cash at a shop?” Which test is this?",
       options:[
-        {t:"Swap the users, because riders without cards are different people", why:"The planner keeps the same riders and changes how to pay."},
-        {t:"Swap the design, because one feature changes for the same people", ok:true, why:"The way to pay is the feature that changes."},
-        {t:"A test of intention, because it shows why cards were chosen", why:"It says nothing about the reason for the first choice."},
-        {t:"A test of neutrality, because cash is a neutral way to pay", why:"Cash also suits some riders better than others."}
+        {t:"Swap the users, because riders without cards are different people", why:"The planner is thinking of the same riders but wants to change how they pay."},
+        {t:"Swap the design, because one feature changes for the same people", ok:true, why:"Only the way to pay changes. The riders stay the same."},
+        {t:"A test of intention, because it shows why cards were chosen", why:"The question doesn’t tell you why the city chose cards at first."},
+        {t:"A test of neutrality, because cash is a neutral way to pay", why:"Cash isn’t neutral either, because it suits some riders better than others."}
       ]
     },
     {
@@ -2706,17 +2706,17 @@ ICA.addUnit({
         {
           t:"When the harm comes from a setting that the company switched on for everyone",
           ok:true,
-          why:"The company made that choice, before any user decided anything."
+          why:"The company chose this setting before any user could decide anything."
         },
         {
           t:"When one user broke the law on purpose with an ordinary feature",
-          why:"Here the user’s choice does explain a lot, so the answer is stronger."
+          why:"In this case, the user’s choice explains a lot, so the company’s answer is stronger."
         },
         {
           t:"When the app has a clear warning and many settings that users can change",
-          why:"This gives users real control, so it helps the company’s argument."
+          why:"With a warning and settings like these, users really have control. This helps the company’s argument."
         },
-        {t:"When users of the app live in several countries", why:"The number of countries doesn’t show who caused the harm."}
+        {t:"When users of the app live in several countries", why:"The number of countries doesn’t tell you who caused the harm."}
       ]
     },
     {
@@ -2725,19 +2725,19 @@ ICA.addUnit({
       level:3,
       q:"Study A finds that a medical device reads too high for one group. Study B, six years later, finds that a newer set of devices reads too low. What should a careful reader do?",
       options:[
-        {t:"Trust Study A, since it was the first to look at the question", why:"Being first doesn’t make a study right."},
+        {t:"Trust Study A, since it was the first to look at the question", why:"A study isn’t right just because it was the first."},
         {
           t:"Decide that the two studies cancel each other, so there is no error",
-          why:"Two different errors don’t add up to a correct reading for a patient."
+          why:"If one device reads too high and another too low, the patient still doesn’t get a correct reading."
         },
         {
           t:"Compare the devices, patients and methods, and expect the picture to change",
           ok:true,
-          why:"Differences in how the studies were done may explain the results."
+          why:"The two studies weren’t done in the same way, and this may explain the different results."
         },
         {
           t:"Stop reading about it, because experts can’t agree",
-          why:"Disagreement is a reason to look closer. Both studies found errors that matter."
+          why:"When experts disagree, it’s worth looking closer. Both studies found errors that matter."
         }
       ]
     },
@@ -2749,15 +2749,15 @@ ICA.addUnit({
       options:[
         {
           t:"A machine that is sold in every country and has the same price everywhere",
-          why:"Where it is sold isn’t the point. The point is how many kinds of work use it."
+          why:"It doesn’t matter where the machine is sold. Ask how many kinds of work use it."
         },
-        {t:"A technology that anybody can use without training", why:"Electricity in factories needed a lot of learning."},
+        {t:"A technology that anybody can use without training", why:"People in factories had to learn a lot before they could use electricity well."},
         {
           t:"A technology useful in almost every kind of work, once other things change too",
           ok:true,
-          why:"Electricity is the example in this lesson."
+          why:"The example in this lesson is electricity."
         },
-        {t:"A product that a government gives to all its citizens", why:"This describes who pays, not what the technology can do."}
+        {t:"A product that a government gives to all its citizens", why:"This sentence tells you who pays, not what the technology can do."}
       ]
     },
     {
@@ -2769,11 +2769,11 @@ ICA.addUnit({
         {
           t:"They first sold the phone for business and practical tasks",
           ok:true,
-          why:"Friendly chat became an advertising theme only many years later."
+          why:"The companies only started to advertise friendly chat many years later."
         },
         {t:"They refused to serve anybody in the countryside", why:"Rural people did get telephones, and many farmers built their own lines."},
-        {t:"They designed the phone mainly for women", why:"Many women used it for friendly talk, but the companies had other customers in mind."},
-        {t:"They sold phones only to people who already had electricity", why:"The lesson doesn’t say this, and it isn’t what Fischer studied."}
+        {t:"They designed the phone mainly for women", why:"Many women used the phone for friendly talk, but the companies had other customers in mind."},
+        {t:"They sold phones only to people who already had electricity", why:"The lesson doesn’t say this, and Fischer didn’t study it."}
       ]
     },
     {
@@ -2782,13 +2782,13 @@ ICA.addUnit({
       level:2,
       q:"A clinic moves its paper forms to tablets. Nurses fill in the same twelve pages, in the same order, on a screen. Which story from the lesson does this look like?",
       options:[
-        {t:"The *Jikji*, printed with metal type", why:"That is a story about who printed first, not about keeping an old process."},
+        {t:"The *Jikji*, printed with metal type", why:"The story of the *Jikji* is about who printed first, not about people who keep an old process."},
         {
           t:"The village phone ladies in Bangladesh, who sold calls to neighbors",
-          why:"That is a story about work that a technology created and later removed."
+          why:"This story is about work that a technology created and later took away again."
         },
-        {t:"The first press in Istanbul", why:"That is a story about why a tool arrived when it did."},
-        {t:"One big electric motor on the old factory shaft", ok:true, why:"The power source is new, and the process around it hasn’t changed."}
+        {t:"The first press in Istanbul", why:"This story is about why a tool arrived when it did."},
+        {t:"One big electric motor on the old factory shaft", ok:true, why:"The factory got new power but kept its old way of working. The clinic is doing the same with its forms."}
       ]
     },
     {
@@ -2799,17 +2799,17 @@ ICA.addUnit({
       options:[
         {
           t:"To show that Mainz was the richest city in Europe",
-          why:"He didn’t need Mainz to be rich. He needed a reason for early presses that wasn’t growth itself."
+          why:"It didn’t matter for Dittmar whether Mainz was rich. He needed a reason for early presses that wasn’t growth itself."
         },
         {
           t:"To deal with the problem that printers may have chosen cities that would grow anyway",
           ok:true,
-          why:"Cities near Mainz got presses earlier because they were near, so distance helps to separate cause from choice."
+          why:"Cities near Mainz got presses earlier because they were near, not because they were growing. So the distance helps to separate cause from choice."
         },
-        {t:"To work out how long it took to carry a printed book", why:"The study is about city growth, not travel time."},
+        {t:"To work out how long it took to carry a printed book", why:"The study is about how cities grew, not about travel times."},
         {
           t:"To prove that Gutenberg was the first printer in the world",
-          why:"The study doesn’t claim this, and movable type was older in East Asia."
+          why:"The study doesn’t say this, and movable type was older in East Asia."
         }
       ]
     },
@@ -2819,16 +2819,16 @@ ICA.addUnit({
       level:3,
       q:"“The telephone took decades to change daily life, so this new gadget will change daily life in a few decades too.” What is the main weakness?",
       options:[
-        {t:"The telephone changed daily life immediately", why:"It didn’t. That part of the sentence is right."},
-        {t:"History can never teach us anything about new tools", why:"It can suggest questions. It can’t give a promise."},
+        {t:"The telephone changed daily life immediately", why:"The telephone was slow to change daily life, so that part of the sentence is right."},
+        {t:"History can never teach us anything about new tools", why:"History can suggest good questions, but it can’t promise you anything."},
         {
           t:"It picks one winner and forgets gadgets that never spread",
           ok:true,
-          why:"Slow growth doesn’t mean later success. Many slow gadgets simply failed."
+          why:"A slow start doesn’t mean that success will come later. Many slow gadgets simply failed."
         },
         {
           t:"A gadget must be compared with electricity, not with the telephone",
-          why:"Any comparison has to be tested. Choosing another famous winner has the same problem."
+          why:"You have to test every comparison. If you choose another famous winner, you get the same problem."
         }
       ]
     },
@@ -2840,12 +2840,12 @@ ICA.addUnit({
       options:[
         {
           t:"“Electricity always raises incomes, and the study is wrong.”",
-          why:"This throws away good evidence and makes a claim that is too strong the other way."
+          why:"This correction throws away good evidence, and its own claim is too strong in the other direction."
         },
         {
           t:"“In this trial, connections alone changed little in the first years.”",
           ok:true,
-          why:"It keeps the finding, the place in the evidence and the time limit."
+          why:"This correction keeps the finding, and it says where and for how long the study looked."
         },
         {
           t:"“Researchers disagree, so nobody can say anything about electricity.”",
@@ -2853,7 +2853,7 @@ ICA.addUnit({
         },
         {
           t:"“The study shows that people in Kenya prefer other kinds of power.”",
-          why:"The study measured effects and cost. It didn’t show this preference."
+          why:"The study measured effects and cost. It didn’t show what people prefer."
         }
       ]
     },
@@ -2863,13 +2863,13 @@ ICA.addUnit({
       level:1,
       q:"What is a **default user**?",
       options:[
-        {t:"A customer who never changes the settings", why:"“Default” can mean a setting, but here it describes a person in the designer’s mind."},
+        {t:"A customer who never changes the settings", why:"“Default” can be about a setting, but here it’s about a person in the designer’s mind."},
         {
           t:"The first person who buys a new product and tells others about it",
-          why:"That is an early customer. The default user is imagined before anyone buys."
+          why:"This person is an early customer. Designers imagine the default user before anyone buys."
         },
-        {t:"The person a designer imagines, often without saying so", ok:true, why:"This imagined person is often similar to the designer."},
-        {t:"A user who has broken the rules of a service", why:"The word has a legal meaning like this for debts. It isn’t the meaning here."}
+        {t:"The person a designer imagines, often without saying so", ok:true, why:"Designers often imagine a person who is similar to themselves."},
+        {t:"A user who has broken the rules of a service", why:"“Default” has a legal meaning like this for debts, but not here."}
       ]
     },
     {
@@ -2881,11 +2881,11 @@ ICA.addUnit({
         {
           t:"A design for people who were left out that helps many others too",
           ok:true,
-          why:"Sidewalk ramps help wheelchair users, and also people with strollers or suitcases."
+          why:"Ramps in sidewalks help wheelchair users, and also people with strollers or suitcases."
         },
-        {t:"The money that a city saves when it builds cheaper sidewalks", why:"The effect is about who benefits, not about cost."},
-        {t:"The danger that a new design brings to people who see well", why:"This would be a side effect, not the curb-cut effect."},
-        {t:"The way that old streets become narrower each time they are repaired", why:"This has nothing to do with the idea."}
+        {t:"The money that a city saves when it builds cheaper sidewalks", why:"The effect is about the people who benefit, not about the cost."},
+        {t:"The danger that a new design brings to people who see well", why:"This would be a side effect of the design."},
+        {t:"The way that old streets become narrower each time they are repaired", why:"The width of the streets has nothing to do with this idea."}
       ]
     },
     {
@@ -2894,14 +2894,14 @@ ICA.addUnit({
       level:2,
       q:"A company tests a voice assistant with its own staff, who are all between 22 and 35. Children’s voices are then badly understood at home. What went wrong first?",
       options:[
-        {t:"The families bought the assistant for the wrong room", why:"The room isn’t the cause. The problem follows the kind of voice."},
+        {t:"The families bought the assistant for the wrong room", why:"The assistant would have the same problem in any room, because it depends on the kind of voice."},
         {
           t:"The test group matched the makers and not the people who would use it",
           ok:true,
-          why:"The default user was a young adult who works at the company."
+          why:"The company tested the assistant only with young adults who work there, so its default user was someone like them."
         },
-        {t:"Voice assistants can’t be made to understand children", why:"The question doesn’t show that. The voices were never tested."},
-        {t:"The company asked too many people for their opinion", why:"It asked too narrow a group, not too many people."}
+        {t:"Voice assistants can’t be made to understand children", why:"You can’t know that from the question, because the company never tested children’s voices."},
+        {t:"The company asked too many people for their opinion", why:"The company didn’t ask too many people. The group was too narrow."}
       ]
     },
     {
@@ -2910,13 +2910,13 @@ ICA.addUnit({
       level:2,
       q:"A mayor says, “Residents helped design the new square.” Which fact would support this the best?",
       options:[
-        {t:"The plan was on a poster in the town hall for a month", why:"This puts residents on the step “told.”"},
-        {t:"Many residents came to the opening party", why:"A party comes after the decisions."},
+        {t:"The plan was on a poster in the town hall for a month", why:"A poster only informs the residents, so they’re on the step “told.”"},
+        {t:"Many residents came to the opening party", why:"When the party takes place, all the decisions have already been made."},
         {
           t:"The mayor has lived in the town since childhood and knows the square well",
-          why:"One resident with power isn’t the same as residents taking part."
+          why:"The mayor is one resident with power. That doesn’t mean that the other residents took part."
         },
-        {t:"The first plan had no trees, and residents voted to add them", ok:true, why:"Residents had a vote, and the design changed."}
+        {t:"The first plan had no trees, and residents voted to add them", ok:true, why:"The residents had a vote, and the design changed because of it."}
       ]
     },
     {
@@ -2927,15 +2927,15 @@ ICA.addUnit({
       options:[
         {
           t:"Remove the number, because a later study by a different group has made it completely worthless",
-          why:"The number is a real result. The later study helps to explain it."
+          why:"The 73% is a real result, and the later study helps to explain it."
         },
-        {t:"Keep it as it is, because a large number convinces readers", why:"A convincing number can still be used for a claim it doesn’t support."},
+        {t:"Keep it as it is, because a large number convinces readers", why:"A number can convince readers and still not support the claim."},
         {
           t:"Keep the number, name the study, and add that car type and crash type explain part of the gap",
           ok:true,
-          why:"This is honest about what was found and about other causes."
+          why:"Readers then learn what the study found, and also that there are other causes."
         },
-        {t:"Change it to “much more likely,” so that nobody can check it", why:"This hides the evidence from the reader."}
+        {t:"Change it to “much more likely,” so that nobody can check it", why:"This wording hides the evidence from the readers."}
       ]
     },
     {
@@ -2944,16 +2944,16 @@ ICA.addUnit({
       level:3,
       q:"Which finding would give the most support to people who want experts, not users, to lead a project?",
       options:[
-        {t:"Most users in a survey said that they like good design", why:"Everyone likes good design. This doesn’t compare the two ways of working."},
+        {t:"Most users in a survey said that they like good design", why:"Everyone likes good design. This finding doesn’t compare the two ways of working."},
         {
           t:"In similar projects, the user-led designs failed safety tests more often",
           ok:true,
-          why:"This compares the two ways on something that matters to both sides."
+          why:"This finding compares the two ways of working, and safety matters to both sides."
         },
-        {t:"An expert in one project was well known", why:"Fame isn’t a result."},
+        {t:"An expert in one project was well known", why:"An expert can be famous, but that doesn’t tell you how good the results were."},
         {
           t:"Users in one project disagreed with each other in the first meeting",
-          why:"Disagreement early on is normal. It says little about the final design."
+          why:"It’s normal that people disagree at the beginning. This tells you little about the final design."
         }
       ]
     },
@@ -2964,9 +2964,9 @@ ICA.addUnit({
       q:"What makes a consequence **unintended**?",
       options:[
         {t:"It is harmful to most people", why:"Some unintended effects are welcome."},
-        {t:"The people who acted did not aim for it", ok:true, why:"It can be good or bad, a surprise or something that others warned about."},
-        {t:"It happens many years later", why:"An unintended effect can appear on the first day."},
-        {t:"Nobody could possibly have predicted it", why:"Some unintended effects were predicted and ignored."}
+        {t:"The people who acted did not aim for it", ok:true, why:"An unintended effect can be good or bad. It can be a surprise, or others may have warned about it."},
+        {t:"It happens many years later", why:"An unintended effect can already appear on the first day."},
+        {t:"Nobody could possibly have predicted it", why:"In some cases, people predicted the effect and others ignored them."}
       ]
     },
     {
@@ -2975,10 +2975,10 @@ ICA.addUnit({
       level:1,
       q:"Why wasn’t the arsenic in Bangladesh’s wells found at the start?",
       options:[
-        {t:"Families hid the problem from the doctors", why:"People became ill only after years, and few knew the cause."},
-        {t:"The water had a strange color that people were used to", why:"The water was clear, with no smell or taste."},
+        {t:"Families hid the problem from the doctors", why:"People only became ill after years, and few of them knew why."},
+        {t:"The water had a strange color that people were used to", why:"The water was clear, and it had no smell or taste."},
         {t:"Factories added the arsenic much later", why:"The arsenic is natural and comes from the ground."},
-        {t:"The usual tests looked for germs, not for arsenic", ok:true, why:"Nobody was looking for it, and clear water seemed safe."}
+        {t:"The usual tests looked for germs, not for arsenic", ok:true, why:"The testers weren’t looking for arsenic, and clear water seemed safe."}
       ]
     },
     {
@@ -2987,13 +2987,13 @@ ICA.addUnit({
       level:2,
       q:"A city pays people for each kilogram of plastic they collect. Some people start buying clean plastic bags to hand in. Which kind of effect is this?",
       options:[
-        {t:"People respond to the rule, and the goal is missed", ok:true, why:"The payment rewards weight, not clean streets."},
-        {t:"A welcome surprise, because more plastic is collected", why:"The number rises, but the streets aren’t cleaner."},
+        {t:"People respond to the rule, and the goal is missed", ok:true, why:"The city pays for weight, not for clean streets, so people find the easiest way to get the money."},
+        {t:"A welcome surprise, because more plastic is collected", why:"The city collects more plastic, but the streets don’t get cleaner."},
         {
           t:"A hidden harm, because plastic is poisonous to touch",
-          why:"Nothing in the question says this. The problem is how people react to the payment."
+          why:"The question doesn’t say this. The problem is how people react to the payment."
         },
-        {t:"Foreseen and ignored, because an expert warned the city", why:"The question doesn’t mention a warning."}
+        {t:"Foreseen and ignored, because an expert warned the city", why:"The question doesn’t mention any warning."}
       ]
     },
     {
@@ -3002,10 +3002,10 @@ ICA.addUnit({
       level:2,
       q:"Which question is most useful for finding a **second-order** effect of a new free parking lot?",
       options:[
-        {t:"“How many cars fit in the parking lot?”", why:"This is about size, before any effect."},
-        {t:"“Will drivers be pleased on the first day?”", why:"This is a first effect."},
-        {t:"“If more people drive here, what happens to the bus line?”", ok:true, why:"It starts from the first effect and asks what that causes."},
-        {t:"“Which company will paint the white lines?”", why:"This is a practical detail of the plan."}
+        {t:"“How many cars fit in the parking lot?”", why:"This question is about the size of the lot. It doesn’t ask about any effect."},
+        {t:"“Will drivers be pleased on the first day?”", why:"Whether drivers are pleased is a first effect."},
+        {t:"“If more people drive here, what happens to the bus line?”", ok:true, why:"More drivers are the first effect, and this question asks what they will cause."},
+        {t:"“Which company will paint the white lines?”", why:"The lines are a practical detail of the plan."}
       ]
     },
     {
@@ -3014,10 +3014,10 @@ ICA.addUnit({
       level:3,
       q:"A company says about a harmful product, “Nobody could have known.” What would be the strongest evidence **against** this?",
       options:[
-        {t:"The product hurt a very large number of people in several countries", why:"The size of the harm doesn’t show what was known."},
-        {t:"The company’s own files contain a warning from before the sale", ok:true, why:"It shows that somebody knew, and when."},
-        {t:"A scientist explained the danger clearly ten years after the sale", why:"This knowledge came later, so it fits the company’s claim."},
-        {t:"Other products from the same company were also unpopular", why:"Being unpopular isn’t evidence of knowledge."}
+        {t:"The product hurt a very large number of people in several countries", why:"You can see how large the harm was, but not what the company knew."},
+        {t:"The company’s own files contain a warning from before the sale", ok:true, why:"The warning shows that somebody in the company knew, and when."},
+        {t:"A scientist explained the danger clearly ten years after the sale", why:"The scientist explained this after the sale, so it fits what the company says."},
+        {t:"Other products from the same company were also unpopular", why:"A product can be unpopular without anyone knowing that it’s harmful."}
       ]
     },
     {
@@ -3026,16 +3026,16 @@ ICA.addUnit({
       level:3,
       q:"“New technology has side effects, so we should wait until it is proved completely safe.” What does this argument leave out?",
       options:[
-        {t:"Side effects are always small and disappear quickly", why:"They can be large and can last for decades, as lead did."},
+        {t:"Side effects are always small and disappear quickly", why:"Side effects can be large and last for decades, as they did with lead."},
         {
           t:"Technology is made by companies, and companies are always careful about safety",
-          why:"The history of leaded gasoline shows that this isn’t always so."
+          why:"Companies aren’t always careful. The history of leaded gasoline shows that."
         },
-        {t:"Only governments can cause side effects", why:"Anyone who acts can cause them."},
+        {t:"Only governments can cause side effects", why:"Anyone who does something can cause side effects."},
         {
           t:"Waiting has effects too, and nothing is ever proved completely safe",
           ok:true,
-          why:"The old problem continues while people wait, as pond water did."
+          why:"While people wait, the old problem goes on, as it did with the pond water."
         }
       ]
     },
@@ -3047,18 +3047,18 @@ ICA.addUnit({
       options:[
         {
           t:"Companies may copy each other’s inventions freely",
-          why:"That is about ownership of ideas. This term is about whether trying needs approval."
+          why:"This is about who owns an idea. The term is about whether you need approval to try something."
         },
         {
           t:"Trying new things is allowed, unless there is good evidence of serious harm",
           ok:true,
-          why:"The burden is on the person who wants to stop it."
+          why:"With this rule, the person who wants to stop a new thing has to give the evidence."
         },
         {
           t:"New tools need no rules at any time, whatever they do and whoever is harmed by them",
-          why:"Serious defenders accept rules when there is evidence of harm."
+          why:"Serious defenders of the idea accept rules when there’s evidence of harm."
         },
-        {t:"Users must agree before a product can collect their data", why:"That is consent, a different idea."}
+        {t:"Users must agree before a product can collect their data", why:"When users have to agree first, it’s called consent. That’s a different idea."}
       ]
     },
     {
@@ -3067,10 +3067,10 @@ ICA.addUnit({
       level:1,
       q:"Which of the five questions asks, “What happens if almost everybody uses it?”",
       options:[
-        {t:"Purpose", why:"Purpose asks which problem it solves, and for whom."},
-        {t:"Design", why:"Design asks what it makes easy or hard."},
-        {t:"Repair", why:"Repair asks what happens when it goes wrong."},
-        {t:"Spread", ok:true, why:"It looks past the first users to the whole group."}
+        {t:"Purpose", why:"The question about purpose asks which problem the tool solves, and for whom."},
+        {t:"Design", why:"The question about design asks what the tool makes easy or hard."},
+        {t:"Repair", why:"The question about repair asks what happens when the tool goes wrong."},
+        {t:"Spread", ok:true, why:"This question looks past the first users and asks about the whole group."}
       ]
     },
     {
@@ -3082,11 +3082,11 @@ ICA.addUnit({
         {
           t:"Two classes try it for one term, with a review in May and the old way kept ready",
           ok:true,
-          why:"It is small, it is measured, and there is a way back."
+          why:"The trial is small, the school checks the results, and it can still go back to the old way."
         },
-        {t:"All classes start on Monday, so that nobody falls behind", why:"The effects are unknown, and change is hard once everyone uses it."},
-        {t:"The school waits until every other school has finished testing", why:"If every school did this, nobody would learn anything."},
-        {t:"The school signs for ten years, because this lowers the price", why:"A long contract removes the way back."}
+        {t:"All classes start on Monday, so that nobody falls behind", why:"Nobody knows the effects yet, and once everyone uses the app, it’s hard to change anything."},
+        {t:"The school waits until every other school has finished testing", why:"If every school waited for the others, nobody would learn anything."},
+        {t:"The school signs for ten years, because this lowers the price", why:"With a ten-year contract, the school can’t easily go back."}
       ]
     },
     {
@@ -3096,13 +3096,13 @@ ICA.addUnit({
       q:"Two neighbors agree that a new camera would cut bicycle theft and film people’s visitors. One is for it and one is against. What are they disagreeing about?",
       options:[
         {t:"A fact, because one of them must have the wrong numbers", why:"The question says that they agree on both effects."},
-        {t:"A definition, because they don’t know what a camera is", why:"Nothing suggests this."},
+        {t:"A definition, because they don’t know what a camera is", why:"The question doesn’t suggest that they misunderstand the word."},
         {
           t:"A value: how much safety is worth compared with privacy",
           ok:true,
-          why:"More facts might help, but they weigh the same facts differently."
+          why:"Both neighbors know the same facts but weigh them differently. More facts might help, but they may still disagree."
         },
-        {t:"Nothing, because people who agree on facts can’t disagree", why:"They can, and it happens every day."}
+        {t:"Nothing, because people who agree on facts can’t disagree", why:"People can agree on the facts and still disagree, and it happens every day."}
       ]
     },
     {
@@ -3115,9 +3115,9 @@ ICA.addUnit({
           t:"“Headsets can already read every thought that we have, whatever the scientists say.”",
           why:"This goes against what the critics report about today’s devices, and it doesn’t use the dilemma."
         },
-        {t:"“If we wait until they can, they may be everywhere and hard to change.”", ok:true, why:"It accepts the fact and argues about timing."},
-        {t:"“People who say this are paid by the industry.”", why:"This attacks people and doesn’t answer the point."},
-        {t:"“All new products should be banned for a hundred years.”", why:"This is extreme, and most supporters of caution would not say it."}
+        {t:"“If we wait until they can, they may be everywhere and hard to change.”", ok:true, why:"The speaker accepts the fact about today’s headsets but says that waiting could be a mistake."},
+        {t:"“People who say this are paid by the industry.”", why:"This reply attacks people and doesn’t answer their point."},
+        {t:"“All new products should be banned for a hundred years.”", why:"This demand is extreme, and most supporters of caution wouldn’t make it."}
       ]
     },
     {
@@ -3126,16 +3126,16 @@ ICA.addUnit({
       level:3,
       q:"Which conclusion about a new tool is the most useful for a discussion?",
       options:[
-        {t:"“It’s the future, and people will get used to it.”", why:"It gives no reason and nothing to check."},
-        {t:"“I’d never use it, and nothing could change my mind.”", why:"It closes the discussion."},
+        {t:"“It’s the future, and people will get used to it.”", why:"This conclusion gives no reason, and there’s nothing that you could check."},
+        {t:"“I’d never use it, and nothing could change my mind.”", why:"After a sentence like this, there’s nothing left to discuss."},
         {
           t:"“It has good sides and bad sides, like everything else in life, so each person has to decide alone.”",
-          why:"This is true of anything, so it helps with nothing."
+          why:"You could say this about anything, so it doesn’t help the discussion."
         },
         {
           t:"“I’d support it if a paper form stays. A trial with no complaints would change my mind.”",
           ok:true,
-          why:"It has a condition, and it says which evidence would count."
+          why:"The speaker names a condition and also says which evidence would change their mind."
         }
       ]
     }

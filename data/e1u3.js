@@ -87,55 +87,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u3-l1-x1", type:"match", q:"Match each essay question to the essay type it most likely asks for.", pairs:[
-      ["To what extent should cities ban private cars from their centers?","Argumentative","“To what extent” asks you to take and defend a position, usually somewhere between yes and no."],
-      ["Compare the health systems of Costa Rica and Thailand.","Compare–contrast","“Compare” asks for similarities and differences, organized to make a point."],
+      ["To what extent should cities ban private cars from their centers?","Argumentative","“To what extent” asks you to take a position and defend it. Your answer is usually somewhere between yes and no."],
+      ["Compare the health systems of Costa Rica and Thailand.","Compare–contrast","“Compare” asks for similarities and differences, and your essay should use them to make a point."],
       ["Explain the main causes of the 2008 global financial crisis.","Cause–effect","“Explain the causes” asks why something happened."],
-      ["How can small island states reduce their dependence on imported fuel?","Problem–solution","“How can … reduce” asks you to propose and evaluate solutions to a problem."]
+      ["How can small island states reduce their dependence on imported fuel?","Problem–solution","“How can … reduce” asks you to suggest solutions to a problem and judge how good they are."]
     ]},
     {id:"e1u3-l1-x2", type:"mcq", q:"Hana is comparing two water treatment methods on three points: cost, energy use and safety. Which plan is **point by point**?", options:[
-      {t:"Paragraph 1: cost of both methods. Paragraph 2: energy use of both. Paragraph 3: safety of both.", ok:true, why:"Right. Each paragraph covers one point for both methods, so the comparison stays in view throughout."},
-      {t:"Paragraph 1: everything about method A. Paragraph 2: everything about method B. Paragraph 3: comparison.", why:"That is the **block** pattern: all of A, then all of B. It is fine for short essays, but it isn’t point by point."},
-      {t:"Paragraph 1: the history of water treatment. Paragraph 2: method A. Paragraph 3: method B.", why:"This is a block pattern with a background paragraph added. Point by point organizes paragraphs by the points of comparison."},
-      {t:"One long paragraph that mentions both methods in any order.", why:"That has no organizing pattern at all. Readers need a clear structure to follow a comparison."}
+      {t:"Paragraph 1: cost of both methods. Paragraph 2: energy use of both. Paragraph 3: safety of both.", ok:true, why:"Each paragraph covers one point for both methods, so readers can compare the two all the way through."},
+      {t:"Paragraph 1: everything about method A. Paragraph 2: everything about method B. Paragraph 3: comparison.", why:"This plan covers all of A and then all of B, so it’s the **block** pattern. It works for short essays, but it isn’t point by point."},
+      {t:"Paragraph 1: the history of water treatment. Paragraph 2: method A. Paragraph 3: method B.", why:"This plan is a block pattern with a background paragraph added. In a point-by-point plan, each paragraph is about one point of comparison."},
+      {t:"One long paragraph that mentions both methods in any order.", why:"This plan has no pattern at all. Readers need a clear structure to follow a comparison."}
     ]},
     {id:"e1u3-l1-x3", type:"mcq", q:"Which sentence uses comparison language correctly in formal academic writing?", options:[
-      {t:"Rural schools often share teachers between classes, whereas urban schools usually have one teacher per class.", ok:true, why:"Correct. “Whereas” joins two clauses in one sentence and shows a contrast."},
-      {t:"Rural schools often share teachers between classes. Whereas, urban schools usually have one teacher per class.", why:"“Whereas” is a conjunction: it joins two clauses inside one sentence. To start a new sentence, use “In contrast,” instead."},
-      {t:"Rural schools often share teachers between classes. Similarly, urban schools usually have one teacher per class.", why:"“Similarly” signals a similarity, but these two facts are different. The signal must match the relationship."},
-      {t:"Unlike rural schools, urban schools’ classes usually have one teacher each.", why:"“Unlike rural schools” must be followed by something comparable to schools, but the subject is “classes”, so it compares schools with classes. Write “Unlike rural schools, urban schools usually have one teacher per class.”"}
+      {t:"Rural schools often share teachers between classes, whereas urban schools usually have one teacher per class.", ok:true, why:"“Whereas” joins two clauses in one sentence and shows a contrast between them."},
+      {t:"Rural schools often share teachers between classes. Whereas, urban schools usually have one teacher per class.", why:"“Whereas” is a conjunction, so it has to join two clauses inside one sentence. If you want to start a new sentence, use “In contrast,” instead."},
+      {t:"Rural schools often share teachers between classes. Similarly, urban schools usually have one teacher per class.", why:"“Similarly” tells readers that two facts are alike, but these two are different. Choose a signal that matches the relationship."},
+      {t:"Unlike rural schools, urban schools’ classes usually have one teacher each.", why:"After “Unlike rural schools”, readers expect the subject to be another kind of school. Here the subject is “classes”, so the sentence compares schools with classes. Write “Unlike rural schools, urban schools usually have one teacher per class.”"}
     ]},
     {id:"e1u3-l1-x4", type:"sort", q:"Sort each phrase by the direction it points: from cause to effect (“A ___ B”, where A is the cause), or from effect back to cause (“B ___ A”).", buckets:["From cause to effect","From effect back to cause"], items:[
-      {t:"leads to", b:0, why:"“Smoking leads to lung disease”: the cause comes first."},
-      {t:"results in", b:0, why:"“Drought results in crop losses”: cause first, effect second."},
-      {t:"results from", b:1, why:"“Crop losses result from drought”: the effect comes first. Mixing up “result in” and “result from” reverses your meaning."},
-      {t:"is caused by", b:1, why:"A passive form: the effect is the subject, the cause follows “by”."},
-      {t:"contributes to", b:0, why:"“Noise contributes to stress”: the cause is the subject. “Contributes” also shows it is one cause among several."},
-      {t:"stems from", b:1, why:"“The conflict stems from a land dispute”: the effect comes first, its source second."}
+      {t:"leads to", b:0, why:"In “Smoking leads to lung disease”, the cause comes first and the effect follows."},
+      {t:"results in", b:0, why:"In “Drought results in crop losses”, the cause comes first and the effect second."},
+      {t:"results from", b:1, why:"In “Crop losses result from drought”, the effect comes first. If you mix up “result in” and “result from”, you say the opposite of what you mean."},
+      {t:"is caused by", b:1, why:"This is a passive form. The effect is the subject, and the cause comes after “by”."},
+      {t:"contributes to", b:0, why:"In “Noise contributes to stress”, the cause is the subject. “Contributes” also shows that it’s one cause among several."},
+      {t:"stems from", b:1, why:"In “The conflict stems from a land dispute”, the effect comes first and its source second."}
     ]},
     {id:"e1u3-l1-x5", type:"spot", q:"Mei wrote this cause–effect paragraph. Tap each **grammar or meaning error**. Some highlighted parts are correct.", ask:"is an error", parts:[
-      {t:"Many coastal towns have lost beaches in recent decades.", flag:false, why:"Correct: a clear statement of the situation in the present perfect, which suits a change continuing up to now."},
+      {t:"Many coastal towns have lost beaches in recent decades.", flag:false, why:"This sentence describes the situation clearly. The present perfect fits because the change has continued up to now."},
       " ",
-      {t:"This partly results from the removal of sand for construction.", flag:false, why:"Correct: “results from” puts the effect first and the cause after, and “partly” hedges the claim fairly."},
+      {t:"This partly results from the removal of sand for construction.", flag:false, why:"“Results from” puts the effect first and the cause after it, so the direction is right. “Partly” is a fair hedge."},
       " ",
-      {t:"Due to sea levels are rising, storms also reach further inland.", flag:true, why:"“Due to” must be followed by a noun phrase, not a clause. Write “Because sea levels are rising,…” or “Due to rising sea levels,…”."},
+      {t:"Due to sea levels are rising, storms also reach further inland.", flag:true, why:"“Due to” needs a noun phrase after it, not a clause. Write “Because sea levels are rising,…” or “Due to rising sea levels,…”."},
       " ",
-      {t:"As a result, waves wash more sand away each winter.", flag:false, why:"Correct: “As a result,” starts a new sentence and introduces an effect of the previous one."},
+      {t:"As a result, waves wash more sand away each winter.", flag:false, why:"“As a result,” can start a new sentence, and it introduces an effect of the sentence before."},
       " ",
-      {t:"Losing beaches can also effect local tourism.", flag:true, why:"The verb is “affect”. “Effect” is usually the noun (“an effect on tourism”)."},
+      {t:"Losing beaches can also effect local tourism.", flag:true, why:"The verb should be “affect”. “Effect” is usually a noun, as in “an effect on tourism”."},
       " ",
-      {t:"Fewer visitors leads from smaller beaches.", flag:true, why:"The direction is reversed and the verb doesn’t agree. Write “Smaller beaches lead to fewer visitors” or “Fewer visitors result from smaller beaches”."}
+      {t:"Fewer visitors leads from smaller beaches.", flag:true, why:"The direction is reversed, and the verb doesn’t agree with its subject. Write “Smaller beaches lead to fewer visitors” or “Fewer visitors result from smaller beaches”."}
     ]},
     {id:"e1u3-l1-x6", type:"order", q:"Put these sentences into a problem–solution paragraph, in the usual order: situation, problem, solution, evaluation.", items:[
-      {t:"Many small stores in the market now accept mobile payments.", why:"Situation: the background the reader needs before the problem makes sense."},
-      {t:"However, older customers without smartphones are finding it harder to shop there.", why:"Problem: “However” signals that the situation has created a difficulty."},
-      {t:"One possible solution would be for the market association to keep a shared cash point open at the entrance.", why:"Solution: “would” marks it as a proposal, not something already done."},
-      {t:"This would cost little to run, although stores would still need to keep some change for cash payments.", why:"Evaluation: it weighs a benefit (“cost little”) against a limitation (“although…”)."}
+      {t:"Many small stores in the market now accept mobile payments.", why:"This is the situation. Readers need this background before the problem makes sense."},
+      {t:"However, older customers without smartphones are finding it harder to shop there.", why:"This is the problem. “However” shows that the situation has created a difficulty."},
+      {t:"One possible solution would be for the market association to keep a shared cash point open at the entrance.", why:"This is the solution. “Would” shows that it’s a proposal and hasn’t happened yet."},
+      {t:"This would cost little to run, although stores would still need to keep some change for cash payments.", why:"This is the evaluation. It weighs a benefit (“cost little”) against a limitation (“although…”)."}
     ]},
     {id:"e1u3-l1-x7", type:"mcq", q:"Which is the strongest thesis for an essay that asks: “Compare the use of public libraries in two cities you know” (Ana chose two towns she calls Riverton and Hillside)?", options:[
-      {t:"Libraries in both cities are well used, but Riverton’s longer evening hours draw more working adults than Hillside’s, which suggests that opening times matter as much as book collections.", ok:true, why:"Right. It names the comparison, states a specific difference and makes a point about what the difference shows, with a fair hedge (“suggests”)."},
-      {t:"This essay will compare libraries in Riverton and Hillside.", why:"This announces a topic but makes no claim. A reader still doesn’t know what the comparison will show."},
-      {t:"Libraries are important places in every city in the world.", why:"Too general and not arguable: almost nobody would disagree, and it doesn’t compare the two cities."},
-      {t:"There are many similarities and many differences between libraries in Riverton and Hillside.", why:"This is true of almost any two things. A thesis needs to say which similarity or difference matters, and why."}
+      {t:"Libraries in both cities are well used, but Riverton’s longer evening hours draw more working adults than Hillside’s, which suggests that opening times matter as much as book collections.", ok:true, why:"This thesis names the comparison, gives a specific difference and says what the difference shows. “Suggests” is a fair hedge."},
+      {t:"This essay will compare libraries in Riverton and Hillside.", why:"This sentence announces a topic but doesn’t claim anything. Readers still don’t know what the comparison will show."},
+      {t:"Libraries are important places in every city in the world.", why:"This sentence is too general, and almost nobody would disagree with it. It also doesn’t compare the two cities."},
+      {t:"There are many similarities and many differences between libraries in Riverton and Hillside.", why:"You could say this about almost any two things. A thesis needs to say which similarity or difference matters, and why."}
     ]},
     {id:"e1u3-l1-x8", type:"explain", q:"Explain the grammar difference between “whereas” and “in contrast” when you compare two things. Write one example sentence with each.", size:"2–4 sentences", hint:"One joins two clauses inside a sentence; the other links two sentences.", model:"“Whereas” is a conjunction, so it joins two clauses inside one sentence: “Rural clinics rely on nurses, whereas urban clinics employ more doctors.” “In contrast” is a linking adverb, so it starts a new sentence (or follows a semicolon) and takes a comma: “Rural clinics rely on nurses. In contrast, urban clinics employ more doctors.” So I shouldn’t start a separate sentence with “Whereas,” followed by a comma.", points:["Says “whereas” joins two clauses in one sentence", "Says “in contrast” starts a new sentence or follows a semicolon, with a comma", "Gives a correct example with “whereas”", "Gives a correct example with “in contrast”"]}
    ],
@@ -225,54 +225,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u3-l2-x1", type:"sort", q:"Kenji’s paragraph is split into parts. Is each part a claim, evidence or reasoning?", buckets:["Claim","Evidence","Reasoning"], items:[
-      {t:"Shared e-scooters have probably reduced short car trips in the city center.", b:0, why:"A statement the writer wants us to accept, hedged with “probably”. Someone could question it, so it is a claim."},
-      {t:"A council survey found that 30% of scooter users said they would otherwise have driven.", b:1, why:"A specific finding from a source: evidence."},
-      {t:"Traffic counts on the main shopping street fell by 8% in the year after scooters arrived.", b:1, why:"Measured data: evidence."},
-      {t:"Because both the survey and the traffic counts point the same way, scooters are a likely cause, although the counts could also reflect other changes.", b:2, why:"This explains how the evidence supports the claim, and notes a limit. That is reasoning."},
-      {t:"This suggests that scooters replaced some car journeys rather than only walking trips.", b:2, why:"“This suggests that” interprets the evidence: it tells the reader what the data show. That is reasoning."}
+      {t:"Shared e-scooters have probably reduced short car trips in the city center.", b:0, why:"Kenji wants readers to accept this statement, and he hedges it with “probably”. Someone could question it, so it’s a claim."},
+      {t:"A council survey found that 30% of scooter users said they would otherwise have driven.", b:1, why:"This is a specific finding from a source, so it’s evidence."},
+      {t:"Traffic counts on the main shopping street fell by 8% in the year after scooters arrived.", b:1, why:"Someone measured this, so it’s evidence."},
+      {t:"Because both the survey and the traffic counts point the same way, scooters are a likely cause, although the counts could also reflect other changes.", b:2, why:"This sentence explains how the evidence supports the claim, and it mentions a limit, so it’s reasoning."},
+      {t:"This suggests that scooters replaced some car journeys rather than only walking trips.", b:2, why:"“This suggests that” tells readers what the data show. When you interpret evidence, you’re reasoning."}
     ]},
     {id:"e1u3-l2-x2", type:"mcq", q:"Which sentence uses concession grammar correctly?", options:[
-      {t:"Despite the high cost of the equipment, the clinic bought two new scanners.", ok:true, why:"Correct. “Despite” is followed by a noun phrase (“the high cost of the equipment”)."},
-      {t:"Although the equipment was expensive, but the clinic bought two new scanners.", why:"This uses two linking words for one contrast. Use “Although…” *or* “…, but…”, not both."},
-      {t:"Despite of the high cost, the clinic bought two new scanners.", why:"“Despite” is never followed by “of”. Use “despite the high cost” or “in spite of the high cost”."},
-      {t:"Despite the equipment was expensive, the clinic bought two new scanners.", why:"“Despite” can’t be followed directly by a clause. Write “Although the equipment was expensive” or “Despite the fact that the equipment was expensive”."}
+      {t:"Despite the high cost of the equipment, the clinic bought two new scanners.", ok:true, why:"“Despite” needs a noun phrase after it, and “the high cost of the equipment” is one."},
+      {t:"Although the equipment was expensive, but the clinic bought two new scanners.", why:"There are two linking words here for one contrast. Use “Although…” *or* “…, but…”, not both."},
+      {t:"Despite of the high cost, the clinic bought two new scanners.", why:"“Despite” never has “of” after it. Use “despite the high cost” or “in spite of the high cost”."},
+      {t:"Despite the equipment was expensive, the clinic bought two new scanners.", why:"You can’t put a clause directly after “despite”. Write “Although the equipment was expensive” or “Despite the fact that the equipment was expensive”."}
     ]},
     {id:"e1u3-l2-x3", type:"mcq", q:"Priya’s evidence: “In the trial, students who slept at least eight hours scored 6% higher on memory tests.” Her claim: “Sleep may support learning.” Which sentence adds the best **reasoning**?", options:[
-      {t:"This suggests that sleep helps the brain store new information, although the trial measured only short-term memory.", ok:true, why:"Right. It explains how the evidence connects to the claim and notes a limit of the evidence. That is reasoning."},
-      {t:"Sleep is very important for everyone.", why:"This is a vague general statement. It doesn’t explain what the trial result shows."},
-      {t:"Another study found similar results with older adults.", why:"This is more evidence, which can help, but it doesn’t explain *why* the evidence supports the claim."},
-      {t:"Therefore, all students must sleep eight hours a night.", why:"This jumps to a much stronger claim than the evidence supports (one trial, short-term memory) and doesn’t explain the link."}
+      {t:"This suggests that sleep helps the brain store new information, although the trial measured only short-term memory.", ok:true, why:"This sentence explains how the trial supports the claim, and it mentions a limit of the evidence."},
+      {t:"Sleep is very important for everyone.", why:"This statement is too vague. It doesn’t explain what the trial result shows."},
+      {t:"Another study found similar results with older adults.", why:"A second study is more evidence. That can help, but it doesn’t explain *why* the evidence supports the claim."},
+      {t:"Therefore, all students must sleep eight hours a night.", why:"One trial of short-term memory can’t support such a strong claim, and the sentence doesn’t explain the link either."}
     ]},
     {id:"e1u3-l2-x4", type:"match", q:"Match each rebuttal to the strategy it uses.", pairs:[
-      ["“However, the survey that supports this view was answered by only 40 people.”","Refute: the objection’s evidence is weak","It attacks the quality of the evidence behind the objection."],
-      ["“This is true in large cities, but in small towns the effect is much weaker.”","Limit: true only in some cases","It accepts the point but narrows where it applies."],
-      ["“The start-up cost is real, but it is far smaller than the savings over ten years.”","Outweigh: other factors matter more","It accepts the point and argues something bigger matters more."]
+      ["“However, the survey that supports this view was answered by only 40 people.”","Refute: the objection’s evidence is weak","The writer says that the evidence behind the objection is weak, because only 40 people answered."],
+      ["“This is true in large cities, but in small towns the effect is much weaker.”","Limit: true only in some cases","The writer accepts the point but says that it’s only true in some places."],
+      ["“The start-up cost is real, but it is far smaller than the savings over ten years.”","Outweigh: other factors matter more","The writer accepts the point but argues that something bigger matters more."]
     ]},
     {id:"e1u3-l2-x5", type:"order", q:"Put this counterargument paragraph in a logical order.", items:[
-      {t:"Critics argue that a four-day working week would reduce productivity.", why:"Start by stating the counterargument fairly, with distance (“Critics argue”)."},
-      {t:"They point out that some tasks, such as customer support, need staff every weekday.", why:"Next, give the strongest support for the objection, so the reader sees it is taken seriously."},
-      {t:"However, in the trials discussed above, most firms reported that output stayed the same or rose.", why:"“However” turns to the rebuttal, using evidence."},
-      {t:"Staggered schedules can also keep services open five days a week.", why:"“Also” adds a second answer, this time to the specific point about customer support, so it must follow the first answer."},
-      {t:"The objection therefore applies to some jobs, but it does not undermine the overall case.", why:"Finish by stating what the rebuttal means for your main claim."}
+      {t:"Critics argue that a four-day working week would reduce productivity.", why:"Start with a fair statement of the counterargument. “Critics argue” shows that it isn’t your own view."},
+      {t:"They point out that some tasks, such as customer support, need staff every weekday.", why:"Next, give the strongest support for the objection, so that readers see you take it seriously."},
+      {t:"However, in the trials discussed above, most firms reported that output stayed the same or rose.", why:"“However” introduces the rebuttal, and the trials are its evidence."},
+      {t:"Staggered schedules can also keep services open five days a week.", why:"“Also” adds a second answer, so this sentence must follow the first one. It answers the specific point about customer support."},
+      {t:"The objection therefore applies to some jobs, but it does not undermine the overall case.", why:"At the end, say what the rebuttal means for your main claim."}
     ]},
     {id:"e1u3-l2-x6", type:"spot", q:"Tap each sentence that has a **concession grammar error**. Some sentences are correct.", ask:"concession error", parts:[
-      {t:"Although the sample was small, the results were consistent.", flag:false, why:"Correct: “Although” + clause, then the main clause."},
+      {t:"Although the sample was small, the results were consistent.", flag:false, why:"“Although” has a clause after it, and then the main clause follows, so the grammar is right."},
       " ",
-      {t:"In spite of the delays, the project finished on budget.", flag:false, why:"Correct: “In spite of” + noun phrase."},
+      {t:"In spite of the delays, the project finished on budget.", flag:false, why:"“In spite of” has a noun phrase after it, so the grammar is right."},
       " ",
-      {t:"Even though the data were incomplete, but the trend was clear.", flag:true, why:"Two linking words for one contrast. Drop “but”: “Even though the data were incomplete, the trend was clear.”"},
+      {t:"Even though the data were incomplete, but the trend was clear.", flag:true, why:"There are two linking words here for one contrast. Leave out “but”: “Even though the data were incomplete, the trend was clear.”"},
       " ",
-      {t:"While it is true that the method is slow, it is very accurate.", flag:false, why:"Correct: “While it is true that” + clause, then the main point."},
+      {t:"While it is true that the method is slow, it is very accurate.", flag:false, why:"“While it is true that” has a clause after it, and then the main point follows, so the grammar is right."},
       " ",
-      {t:"Despite the method is slow, many labs use it.", flag:true, why:"“Despite” can’t take a clause. Write “Although the method is slow” or “Despite being slow” or “Despite the fact that the method is slow”."},
+      {t:"Despite the method is slow, many labs use it.", flag:true, why:"“Despite” can’t have a clause after it. Write “Although the method is slow”, “Despite being slow” or “Despite the fact that the method is slow”."},
       " ",
-      {t:"Admittedly, the method is slow. However, many labs use it.", flag:false, why:"Correct: two sentences, “Admittedly” for the concession and “However” for the main point."}
+      {t:"Admittedly, the method is slow. However, many labs use it.", flag:false, why:"These are two correct sentences. “Admittedly” introduces the concession, and “However” introduces the main point."}
     ]},
     {id:"e1u3-l2-x7", type:"mcq", q:"Tomás wants readers to remember that the new bus route **helps commuters**, while admitting it is **expensive**. Which sentence does that best?", options:[
-      {t:"Although the new route is expensive, it helps thousands of commuters each day.", ok:true, why:"Right. The concession (cost) is in the “although” clause, and the point to remember (helping commuters) is in the main clause."},
-      {t:"Although the new route helps thousands of commuters each day, it is expensive.", why:"This puts the cost in the main clause, so the reader is left thinking about the cost: the opposite of what Tomás wants."},
-      {t:"The new route is expensive and it helps thousands of commuters each day.", why:"“And” presents the two facts as equal. It doesn’t show which one matters more."},
-      {t:"Despite it is expensive, the new route helps thousands of commuters each day.", why:"The emphasis is right, but the grammar isn’t: “despite” can’t be followed by a clause. Write “Despite its cost,…” or “Although it is expensive,…”."}
+      {t:"Although the new route is expensive, it helps thousands of commuters each day.", ok:true, why:"The cost is in the “although” clause. The main clause says that the route helps commuters, so that’s what readers remember."},
+      {t:"Although the new route helps thousands of commuters each day, it is expensive.", why:"The cost is in the main clause here, so readers will remember the cost. Tomás wants the opposite."},
+      {t:"The new route is expensive and it helps thousands of commuters each day.", why:"“And” makes the two facts equal, so readers can’t tell which one matters more."},
+      {t:"Despite it is expensive, the new route helps thousands of commuters each day.", why:"The emphasis is right, but “despite” can’t have a clause after it. Write “Despite its cost,…” or “Although it is expensive,…”."}
     ]},
     {id:"e1u3-l2-x8", type:"explain", q:"In your essay, why would you write “Although the scheme is expensive, it saves money over time” rather than “Although the scheme saves money over time, it is expensive”? Also explain one grammar mistake to avoid with “although”.", size:"3–4 sentences", hint:"Which clause carries more weight, and how many linking words does one contrast need?", model:"The idea after the concession, in the main clause, carries more weight and is what the reader remembers. If my argument is that the scheme is worth it, I concede the cost in the “although” clause and put the saving in the main clause. The second version would leave the reader thinking about the cost. The grammar mistake to avoid is using two linking words for one contrast: “Although the scheme is expensive, but it saves money” is wrong; choose “although” or “but”.", points:["Says the main clause carries the point the reader remembers", "Links the choice to the writer’s argument", "Explains the effect of the reversed version", "Names the “although … but” error (one linking word per contrast)"]}
    ],
@@ -372,54 +372,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u3-l3-x1", type:"sort", q:"Is each citation integral (the author is part of the sentence) or non-integral (the author is outside it)?", buckets:["Integral","Non-integral"], items:[
-      {t:"Nkosi (2020) argues that the tax is unfair to small firms.", b:0, why:"“Nkosi” is the subject of the verb “argues”: integral."},
-      {t:"The tax may be unfair to small firms (Nkosi, 2020).", b:1, why:"The name is in parentheses, outside the sentence’s grammar: non-integral."},
-      {t:"According to Nkosi (2020), the tax is unfair to small firms.", b:0, why:"The name is part of the sentence (in the phrase “According to Nkosi”), so this is integral, even though the year is in parentheses."},
-      {t:"Several studies have examined the tax [3, 7].", b:1, why:"A numbered citation outside the grammar of the sentence: non-integral."},
-      {t:"Nkosi’s (2020) survey of 200 firms found higher costs.", b:0, why:"The author’s name is part of the subject (“Nkosi’s survey”): integral."}
+      {t:"Nkosi (2020) argues that the tax is unfair to small firms.", b:0, why:"“Nkosi” is the subject of the verb “argues”, so the citation is integral."},
+      {t:"The tax may be unfair to small firms (Nkosi, 2020).", b:1, why:"The name is in parentheses, outside the grammar of the sentence, so the citation is non-integral."},
+      {t:"According to Nkosi (2020), the tax is unfair to small firms.", b:0, why:"The name is part of the phrase “According to Nkosi”, so the citation is integral. It doesn’t matter that the year is in parentheses."},
+      {t:"Several studies have examined the tax [3, 7].", b:1, why:"The numbers are outside the grammar of the sentence, so the citation is non-integral."},
+      {t:"Nkosi’s (2020) survey of 200 firms found higher costs.", b:0, why:"The name is part of the subject (“Nkosi’s survey”), so the citation is integral."}
     ]},
     {id:"e1u3-l3-x2", type:"mcq", q:"Which sentence uses the reporting verb correctly?", options:[
-      {t:"Ruiz (2020) describes the reform as a turning point for rural schools.", ok:true, why:"Correct. “Describe” takes an object and can add “as” + description: “describe X as Y”."},
-      {t:"Ruiz (2020) describes that the reform was a turning point for rural schools.", why:"“Describe” doesn’t take a “that” clause. Use “describes the reform as…”, or a verb like “argues that”."},
-      {t:"Ruiz (2020) discusses about the reform and its effects on rural schools.", why:"“Discuss” takes a direct object, with no “about”: “discusses the reform”."},
-      {t:"Ruiz (2020) emphasizes on the reform’s effects on rural schools.", why:"“Emphasize” takes a direct object, with no “on”: “emphasizes the reform’s effects”."}
+      {t:"Ruiz (2020) describes the reform as a turning point for rural schools.", ok:true, why:"“Describe” takes an object, and you can add “as” and a description: “describe X as Y”."},
+      {t:"Ruiz (2020) describes that the reform was a turning point for rural schools.", why:"“Describe” can’t have a “that” clause after it. Use “describes the reform as…”, or a verb like “argues that”."},
+      {t:"Ruiz (2020) discusses about the reform and its effects on rural schools.", why:"“Discuss” takes a direct object without “about”, so write “discusses the reform”."},
+      {t:"Ruiz (2020) emphasizes on the reform’s effects on rural schools.", why:"“Emphasize” takes a direct object without “on”, so write “emphasizes the reform’s effects”."}
     ]},
     {id:"e1u3-l3-x3", type:"match", q:"Match each reporting verb to the pattern it is used with here.", pairs:[
-      ["Lee (2018) argues…","…that prices will fall.","“Argue” is followed by a that-clause."],
-      ["Wu (2019) criticizes the study…","…for its small sample.","“Criticize X for Y” gives the reason for the criticism."],
-      ["Ali (2017) defines resilience…","…as the ability to recover after a shock.","“Define X as Y” gives the definition."],
+      ["Lee (2018) argues…","…that prices will fall.","“Argue” usually has a that-clause after it."],
+      ["Wu (2019) criticizes the study…","…for its small sample.","In “criticize X for Y”, Y is the reason for the criticism."],
+      ["Ali (2017) defines resilience…","…as the ability to recover after a shock.","In “define X as Y”, Y is the definition."],
       ["Diaz (2022) focuses…","…on urban schools.","“Focus” takes the preposition “on”."]
     ]},
     {id:"e1u3-l3-x4", type:"mcq", q:"Amara has read a study and is convinced its finding is well supported. Which verb shows her readers that she **accepts** the finding?", options:[
-      {t:"Osei (2022) demonstrates that the new seed variety needs less water.", ok:true, why:"Right. “Demonstrates” (like “shows” and “establishes”) tells the reader that the writer accepts the finding as well supported."},
-      {t:"Osei (2022) claims that the new seed variety needs less water.", why:"“Claims” keeps a distance and can even suggest doubt: the opposite of what Amara wants."},
-      {t:"Osei (2022) speculates that the new seed variety needs less water.", why:"“Speculates” suggests the idea is a guess without strong evidence."},
-      {t:"Osei (2022) alleges that the new seed variety needs less water.", why:"“Alleges” is used for accusations that are not proven. It suggests doubt and sounds odd for a research finding."}
+      {t:"Osei (2022) demonstrates that the new seed variety needs less water.", ok:true, why:"“Demonstrates” tells readers that the writer thinks the finding is well supported. “Shows” and “establishes” do the same."},
+      {t:"Osei (2022) claims that the new seed variety needs less water.", why:"“Claims” keeps a distance and can even suggest doubt, so it says the opposite of what Amara wants."},
+      {t:"Osei (2022) speculates that the new seed variety needs less water.", why:"“Speculates” suggests that the idea is a guess without strong evidence."},
+      {t:"Osei (2022) alleges that the new seed variety needs less water.", why:"“Alleges” is for accusations that haven’t been proven. It suggests doubt, and it sounds odd for a research finding."}
     ]},
     {id:"e1u3-l3-x5", type:"spot", q:"Tap each part with a **grammar error in how the source is reported**. Some parts are correct.", ask:"is an error", parts:[
-      {t:"Rao (2019) questions whether the savings last,", flag:false, why:"Correct: “question” + a whether-clause."},
+      {t:"Rao (2019) questions whether the savings last,", flag:false, why:"“Question” can have a whether-clause after it, so the grammar is right."},
       " ",
-      {t:"noting that many tanks were not maintained.", flag:false, why:"Correct: “noting that” + clause adds the source’s evidence."},
+      {t:"noting that many tanks were not maintained.", flag:false, why:"“Noting that” and a clause can add evidence from the source, so the grammar is right."},
       " ",
-      {t:"According to Rao’s study, it shows that costs rose later.", flag:true, why:"Two subjects for one idea (“According to Rao’s study” and “it shows”). Write “Rao’s study shows that…” or “According to Rao (2019), costs rose later.”"},
+      {t:"According to Rao’s study, it shows that costs rose later.", flag:true, why:"“According to Rao’s study” and “it shows” both name the source, so one of them is too many. Write “Rao’s study shows that…” or “According to Rao (2019), costs rose later.”"},
       " ",
-      {t:"Mensah and Osei (2021) argues that training helps.", flag:true, why:"Two authors make a plural subject, so the verb is “argue”: “Mensah and Osei (2021) argue that…”."},
+      {t:"Mensah and Osei (2021) argues that training helps.", flag:true, why:"Two authors make a plural subject, so the verb should be “argue”: “Mensah and Osei (2021) argue that…”."},
       " ",
-      {t:"Diaz (2022) suggests that councils fund repairs.", flag:false, why:"Correct: “suggest that” + clause. (Not “suggests councils to fund”.)"},
+      {t:"Diaz (2022) suggests that councils fund repairs.", flag:false, why:"“Suggest that” has a clause after it, so the grammar is right. “Suggests councils to fund” would be wrong."},
       " ",
-      {t:"Wu (2019) also mentions about the cost of spare parts.", flag:true, why:"“Mention” takes a direct object, with no “about”: “Wu (2019) also mentions the cost of spare parts.”"}
+      {t:"Wu (2019) also mentions about the cost of spare parts.", flag:true, why:"“Mention” takes a direct object without “about”: “Wu (2019) also mentions the cost of spare parts.”"}
     ]},
     {id:"e1u3-l3-x6", type:"mcq", q:"Lucía is writing an APA-style literature review in psychology. She is reporting what one specific study did and found. Which sentence follows APA’s tense guidance?", options:[
-      {t:"Park (2020) tested 80 adults and found that short naps improved recall.", ok:true, why:"Right. APA recommends the past tense (or present perfect) for describing others’ research, and the past simple suits one study’s procedure and results."},
-      {t:"Park (2020) tests 80 adults and finds that short naps improved recall.", why:"The present tense is common in humanities writing about texts, but APA recommends past or present perfect for others’ research. It also mixes tenses (“finds… improved”)."},
-      {t:"Park (2020) will test 80 adults and find that short naps improve recall.", why:"The future tense is for plans, such as in a proposal. This study has already been done."},
-      {t:"Park (2020) had tested 80 adults and had found that short naps improved recall.", why:"The past perfect is for something earlier than another past time. Here there is no second past time, so the simple past is clearer."}
+      {t:"Park (2020) tested 80 adults and found that short naps improved recall.", ok:true, why:"For other people’s research, APA recommends the past tense or the present perfect. The past simple fits here, because the sentence is about what one study did and found."},
+      {t:"Park (2020) tests 80 adults and finds that short naps improved recall.", why:"The present tense is common when humanities writers discuss texts, but APA recommends the past or present perfect for others’ research. This sentence also mixes tenses (“finds… improved”)."},
+      {t:"Park (2020) will test 80 adults and find that short naps improve recall.", why:"The future tense is for plans, for example in a proposal. This study has already been done."},
+      {t:"Park (2020) had tested 80 adults and had found that short naps improved recall.", why:"The past perfect is for something that happened before another past event. There’s no second past event here, so the simple past is clearer."}
     ]},
     {id:"e1u3-l3-x7", type:"order", q:"Put these sentences into a short paragraph that moves from the general picture, to specific studies, to the writer’s own conclusion.", items:[
-      {t:"Peer tutoring has been widely used in universities to support first-year students (Brown, 2017; Sato, 2020).", why:"General picture first, with a non-integral citation of two sources and the present perfect."},
-      {t:"Brown (2017) compared tutored and untutored students and found higher pass rates in the tutored group.", why:"Then one specific study, integral, in the past simple."},
-      {t:"However, Sato (2020) notes that the tutored students in Brown’s study were mostly those who already attended classes.", why:"“However” and “Brown’s study” point back to the previous sentence: a second, later source adds a limitation."},
-      {t:"These findings suggest that peer tutoring helps, but only if it reaches students who are at risk of dropping out.", why:"The writer’s own synthesis comes last, hedged with “suggest”."}
+      {t:"Peer tutoring has been widely used in universities to support first-year students (Brown, 2017; Sato, 2020).", why:"Start with the general picture. The present perfect and a non-integral citation of two sources both fit here."},
+      {t:"Brown (2017) compared tutored and untutored students and found higher pass rates in the tutored group.", why:"Next comes one specific study, with an integral citation and the past simple."},
+      {t:"However, Sato (2020) notes that the tutored students in Brown’s study were mostly those who already attended classes.", why:"“However” and “Brown’s study” both point back to the sentence before. A second, later source adds a limitation."},
+      {t:"These findings suggest that peer tutoring helps, but only if it reaches students who are at risk of dropping out.", why:"At the end, the writer puts the findings together. “Suggest” hedges this conclusion."}
     ]},
     {id:"e1u3-l3-x8", type:"explain", q:"When would you use an integral citation (“Mensah (2021) found that…”) and when a non-integral one (“…(Mensah, 2021)”)? Give an example of each from a topic you know.", size:"3–4 sentences", hint:"Where do you want the reader’s focus: on the researcher or on the idea?", model:"An integral citation puts the author in my sentence, so the focus is on the researcher and what they did. I’d use it when one study is central, when I contrast two researchers’ views, or when I want to show a claim is someone’s position: “Rao (2019) questions whether the savings last.” A non-integral citation keeps the focus on the finding, so I’d use it for well-supported points or to group several sources: “Rainwater tanks can reduce household water costs (Mensah, 2021; Rao, 2019).”", points:["Says integral citations focus on the researcher", "Says non-integral citations focus on the idea or finding", "Gives a reason for choosing each", "Gives a correctly formed example of each"]}
    ],
@@ -518,54 +518,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u3-l4-x1", type:"order", q:"Put these sentences into the order of the CARS model.", items:[
-      {t:"Urban heat is a serious health risk in many fast-growing cities.", why:"Move 1: establishes the territory by claiming the topic matters."},
-      {t:"Previous studies have measured temperatures in city centers and parks.", why:"Move 1 continues: reviews what earlier research has done."},
-      {t:"However, little is known about temperatures inside informal housing.", why:"Move 2: “However, little is known” indicates a gap."},
-      {t:"This study recorded indoor temperatures in 40 homes over one hot season.", why:"Move 3: occupies the niche by describing the present research."}
+      {t:"Urban heat is a serious health risk in many fast-growing cities.", why:"This sentence belongs to Move 1. It says that the topic matters, and that establishes the territory."},
+      {t:"Previous studies have measured temperatures in city centers and parks.", why:"This sentence is still part of Move 1, because it reviews what earlier research has done."},
+      {t:"However, little is known about temperatures inside informal housing.", why:"This sentence is Move 2. “However, little is known” shows that there’s a gap."},
+      {t:"This study recorded indoor temperatures in 40 homes over one hot season.", why:"This sentence is Move 3. It describes the present research, which fills the gap."}
     ]},
     {id:"e1u3-l4-x2", type:"mcq", q:"Which sentence most clearly does the job of **Move 2** (establishing a niche)?", options:[
-      {t:"However, it remains unclear whether these programs work for adult learners.", ok:true, why:"Right. “However” plus “it remains unclear whether” points to a gap: an open question this paper can address."},
-      {t:"Literacy programs have been studied in many countries.", why:"This reviews previous research, which is Move 1 (establishing the territory)."},
-      {t:"This paper reports a study of 120 adult learners in two cities.", why:"This describes the present research, which is Move 3 (occupying the niche)."},
-      {t:"Literacy is essential for full participation in society.", why:"This claims the topic is important, a typical first step of Move 1."}
+      {t:"However, it remains unclear whether these programs work for adult learners.", ok:true, why:"“However” and “it remains unclear whether” point to an open question. The paper can now try to answer it."},
+      {t:"Literacy programs have been studied in many countries.", why:"This sentence reviews previous research, so it’s part of Move 1 (establishing the territory)."},
+      {t:"This paper reports a study of 120 adult learners in two cities.", why:"This sentence describes the present research, so it’s Move 3 (occupying the niche)."},
+      {t:"Literacy is essential for full participation in society.", why:"This sentence says that the topic is important, and that’s a typical first step of Move 1."}
     ]},
     {id:"e1u3-l4-x3", type:"match", q:"Match each abstract sentence to its move (Hyland’s five moves).", pairs:[
-      ["Mobile banking has spread rapidly in many low-income countries.","Introduction","It sets the context and shows why the topic matters."],
-      ["This study asked whether mobile banking changes how small traders save.","Purpose","It states the aim or question."],
-      ["We interviewed 60 market traders in three towns.","Method","It says what was done and with whom."],
-      ["Most traders saved more often, but in smaller amounts.","Product","It gives the main finding."],
-      ["These results suggest that savings products should allow very small deposits.","Conclusion","It interprets the finding and points to an application."]
+      ["Mobile banking has spread rapidly in many low-income countries.","Introduction","This sentence gives the context and shows why the topic matters."],
+      ["This study asked whether mobile banking changes how small traders save.","Purpose","This sentence says what the study wanted to find out."],
+      ["We interviewed 60 market traders in three towns.","Method","This sentence says what the researchers did, and with whom."],
+      ["Most traders saved more often, but in smaller amounts.","Product","This sentence gives the main finding."],
+      ["These results suggest that savings products should allow very small deposits.","Conclusion","This sentence says what the finding means and how people could use it."]
     ]},
     {id:"e1u3-l4-x4", type:"mcq", q:"In an abstract, which sentence uses the **most usual** tense for reporting what the researchers did?", options:[
-      {t:"Participants completed a questionnaire about their sleep.", ok:true, why:"Right. What the researchers did is finished, so most abstracts use the past simple for the method and results."},
-      {t:"Participants complete a questionnaire about their sleep.", why:"The present simple is common for general truths and for what results mean, but the procedure happened in the past."},
-      {t:"Participants will complete a questionnaire about their sleep.", why:"The future suits a proposal for research not yet done, not an abstract of a finished study."},
-      {t:"Participants are completing a questionnaire about their sleep.", why:"The present continuous describes something happening now. The study is finished."}
+      {t:"Participants completed a questionnaire about their sleep.", ok:true, why:"The researchers have finished their work, so most abstracts use the past simple for the method and the results."},
+      {t:"Participants complete a questionnaire about their sleep.", why:"The present simple is for general truths and for what results mean. The participants did this in the past."},
+      {t:"Participants will complete a questionnaire about their sleep.", why:"The future fits a proposal for research that hasn’t been done yet, not the abstract of a finished study."},
+      {t:"Participants are completing a questionnaire about their sleep.", why:"The present continuous is for something that’s happening now, but the study is finished."}
     ]},
     {id:"e1u3-l4-x5", type:"mcq", q:"Sione is emailing a lecturer he has never met, at a university in an English-speaking country. Her staff page says “Dr Mei Lin, Lecturer in Statistics”. Which opening is the best choice?", options:[
-      {t:"Dear Dr Lin,", ok:true, why:"Right. Her title and family name, as shown on her staff page, is respectful and accurate. If she replies and signs “Mei”, he can follow her lead."},
-      {t:"Hi Mei,", why:"Using a first name in a first email to a lecturer can seem too familiar in many places. Start formal and wait for her lead."},
-      {t:"Dear Sir,", why:"This guesses the reader’s gender (wrongly here) and ignores the name and title he already knows."},
-      {t:"Dear Teacher,", why:"University lecturers are rarely addressed this way in English-speaking countries. Her title and name are better."}
+      {t:"Dear Dr Lin,", ok:true, why:"The title and family name come from her staff page, so the greeting is respectful and accurate. If she replies and signs “Mei”, he can use her first name too."},
+      {t:"Hi Mei,", why:"In many places, a first name can seem too familiar in a first email to a lecturer. Start formally and wait to see how she signs."},
+      {t:"Dear Sir,", why:"This greeting guesses the reader’s gender, and the guess is wrong here. Sione also already knows her name and title."},
+      {t:"Dear Teacher,", why:"In English-speaking countries, people rarely call a university lecturer “Teacher”. Her title and name are better."}
     ]},
     {id:"e1u3-l4-x6", type:"spot", q:"Yến, a master’s student in information engineering, wrote this email to her supervisor, Dr Amoako. Tap each part that is **unclear or too direct** for an academic email in English. Some parts are fine.", ask:"needs rewriting", parts:[
-      {t:"Subject: question", flag:true, why:"Too vague: the supervisor can’t tell what it’s about or how urgent it is. Try “Feedback on Chapter 2 draft: deadline question”."},
+      {t:"Subject: question", flag:true, why:"The subject is too vague. Dr Amoako can’t tell what the email is about or how urgent it is. Try “Feedback on Chapter 2 draft: deadline question”."},
       " ",
-      {t:"Dear Dr Amoako,", flag:false, why:"Fine: a title and family name is a safe, respectful greeting."},
+      {t:"Dear Dr Amoako,", flag:false, why:"A title and a family name make a safe, respectful greeting."},
       " ",
-      {t:"I am writing about the draft of Chapter 2 that I sent on Monday, March 3.", flag:false, why:"Fine: it states the purpose early and gives an unambiguous date."},
+      {t:"I am writing about the draft of Chapter 2 that I sent on Monday, March 3.", flag:false, why:"This sentence says early what the email is about, and nobody can misread the date."},
       " ",
-      {t:"I want your comments by tomorrow.", flag:true, why:"Too direct, and the deadline is very short. Try “Would it be possible to have your comments by Friday, March 14? I would like to revise the chapter before the progress meeting.”"},
+      {t:"I want your comments by tomorrow.", flag:true, why:"This is too direct, and the deadline is very short. Try “Would it be possible to have your comments by Friday, March 14? I would like to revise the chapter before the progress meeting.”"},
       " ",
-      {t:"I have attached the draft again for convenience.", flag:false, why:"Fine: it saves the reader from searching for the earlier email."},
+      {t:"I have attached the draft again for convenience.", flag:false, why:"With the draft attached, Dr Amoako doesn’t have to search for the earlier email."},
       " ",
-      {t:"Thanks in advance, Y.", flag:true, why:"The supervisor may need her full name to find her records. End with a closing and full name, for example “Kind regards, Ngô Hải Yến”."}
+      {t:"Thanks in advance, Y.", flag:true, why:"Dr Amoako may need her full name to find her records. End with a closing and your full name, for example “Kind regards, Ngô Hải Yến”."}
     ]},
     {id:"e1u3-l4-x7", type:"mcq", q:"Which request is the clearest and most polite for an email to a lecturer?", options:[
-      {t:"Would it be possible to submit my essay on Monday, March 17? I was ill, and I attach a medical note.", ok:true, why:"Right. Indirect (“Would it be possible…”), specific (an exact date in words), with a reason and evidence attached."},
-      {t:"I need an extension because I was ill.", why:"“I need” sounds like a demand, and it doesn’t say how long an extension or until when."},
-      {t:"I was wondering if maybe it might be possible to perhaps have some more time, if that is not too much trouble.", why:"Very polite, but so vague and hedged that the lecturer can’t tell what is being asked."},
-      {t:"Please give me until 17/3.", why:"Too direct for this request, and a date like “17/3” is clear only in day–month countries. Write the date in words."}
+      {t:"Would it be possible to submit my essay on Monday, March 17? I was ill, and I attach a medical note.", ok:true, why:"“Would it be possible…” is indirect, so it sounds polite. The email also gives an exact date in words, a reason and a medical note."},
+      {t:"I need an extension because I was ill.", why:"“I need” sounds like a demand, and the lecturer doesn’t learn how much extra time the student wants."},
+      {t:"I was wondering if maybe it might be possible to perhaps have some more time, if that is not too much trouble.", why:"This is very polite, but it’s so vague and hedged that the lecturer can’t tell what the student wants."},
+      {t:"Please give me until 17/3.", why:"This is too direct for such a request. A date like “17/3” is also only clear in countries that write the day first, so write the date in words."}
     ]},
     {id:"e1u3-l4-x8", type:"explain", q:"Write a three-sentence introduction on a topic of your choice that follows the three CARS moves, then explain what job each sentence does.", size:"4–5 sentences", prompt:"My introduction: … Sentence 1 …", hint:"Territory, niche, occupying the niche. The niche sentence often starts with “However,”.", model:"“Many cities now offer free public bicycles, and several studies have measured how often they are used. However, little is known about why some residents stop using them after the first month. This study interviews 25 former users in one city to explore their reasons.” Sentence 1 establishes the territory: the topic matters and research exists. Sentence 2 establishes the niche with “However” and “little is known”, showing a gap. Sentence 3 occupies the niche by stating the study’s aim.", points:["Writes a sentence establishing the topic and previous research (Move 1)", "Writes a sentence showing a gap, with language such as “However, little is known” (Move 2)", "Writes a sentence stating the aim (Move 3)", "Explains the job of each sentence"]}
    ],
@@ -668,58 +668,58 @@ ICA.addUnit({
    ],
    try:[
     {id:"e1u3-l5-x1", type:"order", q:"Put these tasks in the most efficient order for finishing an essay.", items:[
-      {t:"Check that every section answers the question, and move or cut paragraphs if needed.", why:"Revising comes first: big structural changes would waste any earlier sentence-level work."},
-      {t:"Improve topic sentences, transitions and hedging in each paragraph.", why:"Editing paragraphs and sentences comes once the structure is settled."},
-      {t:"Check your personal error list item by item.", why:"Targeted checks for your own patterns come after the sentences are in their final form."},
-      {t:"Proofread the final PDF for spelling, numbers and citations.", why:"Proofreading the exact version you’ll submit comes last, because conversion can introduce new problems."}
+      {t:"Check that every section answers the question, and move or cut paragraphs if needed.", why:"Start with revising. If you change the structure later, you waste the work that you’ve done on single sentences."},
+      {t:"Improve topic sentences, transitions and hedging in each paragraph.", why:"When the structure is settled, you can edit the paragraphs and sentences."},
+      {t:"Check your personal error list item by item.", why:"When your sentences have their final form, look for the mistakes that you often make."},
+      {t:"Proofread the final PDF for spelling, numbers and citations.", why:"Proofread at the very end, and use the version that you’ll submit. Converting a file can create new problems."}
     ]},
     {id:"e1u3-l5-x2", type:"sort", q:"Is each task mainly **editing** or **proofreading**?", buckets:["Editing","Proofreading"], items:[
-      {t:"Rewriting a long sentence as two clearer ones", b:0, why:"Improving clarity and flow is editing."},
-      {t:"Replacing “a lot of” with “many” in a formal essay", b:0, why:"Changing word choice for register is editing."},
-      {t:"Correcting “recieve” to “receive”", b:1, why:"Spelling is a surface error: proofreading."},
-      {t:"Checking that “(Lopez, 2019)” matches the reference list", b:1, why:"Checking citation details is part of the final proofread."},
-      {t:"Adding a hedge so a claim matches the evidence", b:0, why:"Adjusting the strength of claims is editing: it changes meaning, not just surface form."},
-      {t:"Fixing a missing period at the end of a paragraph", b:1, why:"Punctuation slips are proofreading."}
+      {t:"Rewriting a long sentence as two clearer ones", b:0, why:"You’re making the text clearer and smoother, so this is editing."},
+      {t:"Replacing “a lot of” with “many” in a formal essay", b:0, why:"You’re choosing a word that fits the register better, so this is editing."},
+      {t:"Correcting “recieve” to “receive”", b:1, why:"A spelling mistake is a surface error, so this is proofreading."},
+      {t:"Checking that “(Lopez, 2019)” matches the reference list", b:1, why:"You check citation details in the final proofread."},
+      {t:"Adding a hedge so a claim matches the evidence", b:0, why:"A hedge changes the meaning of the claim, not just its surface, so this is editing."},
+      {t:"Fixing a missing period at the end of a paragraph", b:1, why:"A missing period is a small surface error, so this is proofreading."}
     ]},
     {id:"e1u3-l5-x3", type:"spot", q:"Ana has “articles” on her error list. In this passage, tap **only the article errors**. Other parts are correct.", ask:"article error", parts:[
       "The survey asked ",
-      {t:"a sample of 200 nurses", flag:false, why:"Correct: “a sample” is singular and countable, mentioned for the first time."},
+      {t:"a sample of 200 nurses", flag:false, why:"“Sample” is singular and countable, and this is the first time that it’s mentioned, so “a” is right."},
       " about ",
-      {t:"stress at work.", flag:false, why:"Correct: “stress” here means stress in general, an uncountable idea, so it takes no article."},
+      {t:"stress at work.", flag:false, why:"“Stress” here means stress in general. It’s uncountable, so it needs no article."},
       " Most respondents reported ",
       {t:"increase in workload", flag:true, why:"“Increase” is a singular countable noun here, so it needs an article: “an increase in workload”."},
       " since ",
-      {t:"the pandemic,", flag:false, why:"Correct: “the pandemic” refers to a specific event the reader can identify."},
+      {t:"the pandemic,", flag:false, why:"Readers know which pandemic is meant, so “the” is right."},
       " and many described ",
-      {t:"a unusually long working week.", flag:true, why:"Before a vowel sound, use “an”: “an unusually long working week”. The choice depends on the sound of the next word, not the noun."},
+      {t:"a unusually long working week.", flag:true, why:"Use “an” before a vowel sound: “an unusually long working week”. It depends on the sound of the next word, not on the noun."},
       " This suggests that ",
-      {t:"hospitals need more staff.", flag:false, why:"Correct: a general plural (“hospitals” in general) usually takes no article."}
+      {t:"hospitals need more staff.", flag:false, why:"This is about hospitals in general, and a general plural usually takes no article."}
     ]},
     {id:"e1u3-l5-x4", type:"mcq", q:"Lucía writes in UK English. Her grammar checker underlines “analyse” and “behaviour” and suggests “analyze” and “behavior”. What should she do?", options:[
-      {t:"Ignore them and set the checker to UK English: her spelling is correct.", ok:true, why:"Right. Both spellings are correct. The checker is set to US English, so it flags UK forms. Consistency is what matters, unless her course requires one variety."},
-      {t:"Accept both changes, because the US spellings are the correct ones.", why:"Neither variety is “the correct one”. Accepting would also make her spelling inconsistent with the rest of her UK-spelled essay."},
-      {t:"Accept one change and ignore the other, so the essay shows both spellings.", why:"Mixing varieties looks careless. Choose one and use it throughout."},
-      {t:"Stop using a spelling checker altogether.", why:"The checker is still useful for real typos. She only needs to set it to the variety she uses."}
+      {t:"Ignore them and set the checker to UK English: her spelling is correct.", ok:true, why:"Both spellings are correct, but the checker is set to US English, so it marks UK forms. Lucía should use one variety all the way through, unless her course asks for a certain one."},
+      {t:"Accept both changes, because the US spellings are the correct ones.", why:"Both varieties are correct. If she accepts the changes, these words won’t match the UK spelling in the rest of her essay."},
+      {t:"Accept one change and ignore the other, so the essay shows both spellings.", why:"An essay that mixes US and UK spelling looks careless. Choose one and use it throughout."},
+      {t:"Stop using a spelling checker altogether.", why:"The checker is still useful for real typos. Lucía only needs to set it to the variety that she uses."}
     ]},
     {id:"e1u3-l5-x5", type:"sort", q:"Under a typical policy, sort each action: **can be acceptable** if your institution’s policy allows it, or **presents work you didn’t write as your own** (misconduct under almost any policy).", buckets:["Can be acceptable if allowed","Presents others’ or AI work as yours"], items:[
-      {t:"Asking a tool to explain why your sentence is a run-on, then fixing it yourself", b:0, why:"You do the writing; the tool helps you learn. Many policies allow this kind of language help, sometimes with disclosure."},
-      {t:"Using the built-in spelling checker in your word processor", b:0, why:"Spelling checkers are widely accepted, though check rules for exams or language assessments."},
-      {t:"Pasting a paragraph an AI chatbot wrote into your essay without saying so", b:1, why:"The text isn’t yours, and hiding its source presents it as your own work."},
-      {t:"Getting feedback on your draft from your university’s writing center", b:0, why:"Writing centers are designed for this: they comment, and you make the changes."},
-      {t:"Running a published article through a paraphrasing tool and submitting the result as your own analysis", b:1, why:"The ideas and structure come from the article and the wording from the tool. Neither is your work, and it isn’t cited."},
-      {t:"Asking an AI tool to write the whole essay and changing a few words", b:1, why:"Changing a few words doesn’t make the work yours. This is misconduct under almost any policy."}
+      {t:"Asking a tool to explain why your sentence is a run-on, then fixing it yourself", b:0, why:"You do the writing, and the tool helps you learn. Many policies allow this kind of language help, sometimes with disclosure."},
+      {t:"Using the built-in spelling checker in your word processor", b:0, why:"Most institutions accept spelling checkers, but look at the rules for exams or language assessments."},
+      {t:"Pasting a paragraph an AI chatbot wrote into your essay without saying so", b:1, why:"You didn’t write the text, and if you hide where it comes from, you present it as your own work."},
+      {t:"Getting feedback on your draft from your university’s writing center", b:0, why:"Writing centers are there for this. They comment on your draft, and you make the changes."},
+      {t:"Running a published article through a paraphrasing tool and submitting the result as your own analysis", b:1, why:"The ideas and structure come from the article, and the wording comes from the tool. None of it is your work, and the article isn’t cited."},
+      {t:"Asking an AI tool to write the whole essay and changing a few words", b:1, why:"The work doesn’t become yours when you change a few words. This is misconduct under almost any policy."}
     ]},
     {id:"e1u3-l5-x6", type:"match", q:"Match each tool problem to an example of it.", pairs:[
-      ["Removes a hedge","Changes “may increase” to “increases”","The grammar stays correct but the claim becomes stronger than the evidence."],
-      ["“Corrects” a technical term","Changes “ligand” to “legend” in a chemistry report","Specialist words are often missing from a checker’s dictionary."],
-      ["Invents a source","Adds “(Smith, 2018)” to a sentence, but no such study exists","AI tools can produce references that look real but aren’t: a hallucinated citation."],
-      ["Flattens your voice","Rewrites a clear personal argument into generic phrases","Rewrites tend toward common, general wording that sounds like everyone else."]
+      ["Removes a hedge","Changes “may increase” to “increases”","The grammar is still correct, but now the claim is stronger than the evidence."],
+      ["“Corrects” a technical term","Changes “ligand” to “legend” in a chemistry report","Specialist words are often missing from a checker’s dictionary, so it suggests a common word instead."],
+      ["Invents a source","Adds “(Smith, 2018)” to a sentence, but no such study exists","AI tools can produce references that look real but aren’t. This is called a hallucinated citation."],
+      ["Flattens your voice","Rewrites a clear personal argument into generic phrases","AI rewrites often use common, general wording, so your text sounds like everyone else’s."]
     ]},
     {id:"e1u3-l5-x7", type:"mcq", q:"Fatima’s course policy says: “You may use AI tools to check grammar, but you must say which tool you used.” She used an AI tool to correct grammar in her essay. What should she do?", options:[
-      {t:"Add the disclosure the policy asks for, and keep her drafts.", ok:true, why:"Right. Her use is allowed. Disclosing it as the policy requires (which tool, and that she used it for grammar) keeps her honest and protected. Drafts show how her work developed."},
-      {t:"Say nothing, because grammar correction is too small to matter.", why:"The policy explicitly asks for disclosure. Leaving it out breaks the rule, even though the use itself is allowed."},
-      {t:"Rewrite the essay without any tool, because AI is never allowed.", why:"Her course allows AI for grammar. Policies differ: read and follow the one that applies to you."},
-      {t:"Also ask the tool to add some references, since it is already allowed.", why:"The policy allows grammar checking, not adding content. AI tools can also invent references, so every source must be one she has read."}
+      {t:"Add the disclosure the policy asks for, and keep her drafts.", ok:true, why:"The policy allows grammar help, as long as Fatima says which tool she used. Her drafts can show how her work developed."},
+      {t:"Say nothing, because grammar correction is too small to matter.", why:"The policy clearly asks for disclosure. If Fatima leaves it out, she breaks the rule, even though using the tool is allowed."},
+      {t:"Rewrite the essay without any tool, because AI is never allowed.", why:"Fatima’s course allows AI for grammar. Policies differ, so read the one that applies to you and follow it."},
+      {t:"Also ask the tool to add some references, since it is already allowed.", why:"The policy allows grammar checking, but not adding content. AI tools can also invent references, so Fatima should only cite sources that she has read."}
     ]},
     {id:"e1u3-l5-x8", type:"explain", q:"A grammar tool suggests changing your sentence “The data suggest that the policy may have reduced absences” to “The data prove that the policy reduced absences.” Explain why you would reject the suggestion, and how you should use such tools.", size:"3–4 sentences", hint:"Did the tool fix grammar, or change the claim?", model:"The original sentence was grammatically correct; the tool didn’t fix an error, it changed the meaning. It removed two hedges and turned “suggest” into “prove”, so the claim is now stronger than the evidence. Grammar checkers and AI tools are good at typos and some agreement errors but unreliable about meaning, hedges and technical terms. So I treat each suggestion as a question, accept changes one at a time, and follow my institution’s rules on using and declaring them.", points:["Says the original was already correct", "Explains that the suggestion removes hedges and overclaims", "Says what such tools are good and bad at", "Describes careful use: one change at a time, suggestions as questions, follow the rules"]}
    ],
@@ -755,65 +755,65 @@ ICA.addUnit({
   checkpoint:["e1u3-q02","e1u3-q06","e1u3-q11","e1u3-q15","e1u3-q20","e1u3-q24","e1u3-q29","e1u3-q32","e1u3-q35","e1u3-q38","e1u3-q41","e1u3-q44"],
   cpBank:[
    {id:"e1u3-cp01", lesson:"e1u3-l1", level:1, q:"Laila’s essay question says: “Suggest ways to reduce litter on university campuses.” Which essay shape does it most likely call for?", options:[
-     {t:"Compare–contrast", why:"Compare–contrast questions say “Compare…”, “Contrast…” or ask for similarities and differences. This one asks for ways to solve something."},
-     {t:"Cause–effect", why:"Cause–effect questions ask why something happens or what its effects are. You may mention causes, but the task is to propose responses."},
+     {t:"Compare–contrast", why:"Compare–contrast questions say “Compare…” or “Contrast…”, or they ask for similarities and differences. This question asks for ways to solve something."},
+     {t:"Cause–effect", why:"Cause–effect questions ask why something happens or what its effects are. You may mention causes here, but your main task is to suggest what people could do."},
      {t:"Problem–solution", ok:true, why:"“Suggest ways to…” asks you to describe a problem, propose solutions and evaluate them."},
-     {t:"Argumentative, with no solutions needed", why:"Argumentative questions usually say “To what extent…?” or “Do you agree…?”. Here the task word asks for solutions."}]},
+     {t:"Argumentative, with no solutions needed", why:"Argumentative questions usually say “To what extent…?” or “Do you agree…?”. This question asks for solutions."}]},
    {id:"e1u3-cp02", lesson:"e1u3-l1", level:2, q:"Joon is comparing the cost of two kinds of transport. Which sentence compares like with like?", options:[
-     {t:"The cost of rail travel is much higher than traveling by bus.", why:"This compares a cost with an activity (traveling by bus). Add *that of* so that cost is compared with cost."},
-     {t:"The cost of rail travel is higher than that of bus travel.", ok:true, why:"*That of* stands for “the cost of”, so the sentence compares one cost with another cost."},
-     {t:"The cost of rail travel is higher than the bus.", why:"This compares a cost with a vehicle. Compare the cost with the cost of bus travel."},
-     {t:"Rail travel’s cost is higher than bus travel.", why:"Still a cost compared with travel. Write “higher than bus travel’s” or “than that of bus travel”."}]},
+     {t:"The cost of rail travel is much higher than traveling by bus.", why:"This sentence compares a cost with an activity (traveling by bus). Add *that of* so that it compares two costs."},
+     {t:"The cost of rail travel is higher than that of bus travel.", ok:true, why:"*That of* means “the cost of” here, so the sentence compares one cost with another."},
+     {t:"The cost of rail travel is higher than the bus.", why:"This sentence compares a cost with a vehicle. Compare it with the cost of bus travel instead."},
+     {t:"Rail travel’s cost is higher than bus travel.", why:"This sentence compares a cost with bus travel itself. Write “higher than bus travel’s” or “than that of bus travel”."}]},
    {id:"e1u3-cp03", lesson:"e1u3-l1", level:3, q:"Camila’s problem–solution essay proposes free bus passes for students to reduce parking problems on campus. Which sentence best does the **evaluation** step?", options:[
-     {t:"Free bus passes are introduced for all students in September, starting with first-years.", why:"This describes the solution as if it has already happened. A proposal uses modals (*would*, *could*), and evaluation weighs it."},
-     {t:"Many students drive to campus, and the parking lots are full by 9 a.m. on most weekdays.", why:"This describes the situation and the problem. Evaluation comes after the solution and judges how well it would work."},
-     {t:"Free bus passes will clearly solve every parking problem on campus, for every student.", why:"This overclaims with a booster and weighs nothing. Evaluation looks at costs, who benefits and what could go wrong."},
-     {t:"Although the passes would cost the university money, they would cut demand for parking.", ok:true, why:"It weighs a cost against a benefit, with *would* for a proposal. The main clause carries the point she wants remembered: the benefit."}]},
+     {t:"Free bus passes are introduced for all students in September, starting with first-years.", why:"This sentence sounds as if the solution has already happened. Use *would* or *could* for a proposal. An evaluation should also say how good the solution is."},
+     {t:"Many students drive to campus, and the parking lots are full by 9 a.m. on most weekdays.", why:"This sentence describes the situation and the problem. The evaluation comes after the solution and judges how well it would work."},
+     {t:"Free bus passes will clearly solve every parking problem on campus, for every student.", why:"This claim is much too strong, and it doesn’t weigh anything. An evaluation looks at costs, who benefits and what could go wrong."},
+     {t:"Although the passes would cost the university money, they would cut demand for parking.", ok:true, why:"The sentence weighs a cost against a benefit and uses *would* for a proposal. The benefit is in the main clause, so that’s the point readers remember."}]},
    {id:"e1u3-cp04", lesson:"e1u3-l2", level:2, q:"Claim: “Bike lanes can make cycling safer.” Evidence: “After lanes opened on two streets, cyclist injuries there fell by 40%, while injuries on similar nearby streets did not change.” Which sentence adds the best **reasoning**?", options:[
-     {t:"Since similar streets saw no change, the fall is more likely due to the lanes than to a general trend.", ok:true, why:"Reasoning explains why the evidence supports the claim: the comparison streets make a general trend unlikely, and *more likely* keeps it honest."},
-     {t:"In another city, cyclist injuries fell by 25% in the year after bike lanes were built there.", why:"This adds more evidence, but it doesn’t explain why the first evidence supports the claim. Evidence doesn’t speak for itself."},
-     {t:"Therefore, as the figures above show, bike lanes can make cycling safer on city streets.", why:"This only repeats the claim and points at the figures. Reasoning answers “so what?”: why does the evidence show this?"},
-     {t:"This proves that bike lanes prevent all cycling injuries, on every kind of street in a city.", why:"This overclaims: two streets can’t prove anything about all injuries. Reasoning should also be honest about limits."}]},
+     {t:"Since similar streets saw no change, the fall is more likely due to the lanes than to a general trend.", ok:true, why:"The sentence explains why the evidence supports the claim: nothing changed on similar streets, so a general trend is unlikely. *More likely* keeps the claim fair."},
+     {t:"In another city, cyclist injuries fell by 25% in the year after bike lanes were built there.", why:"This sentence adds more evidence, but readers still don’t know why the first evidence supports the claim."},
+     {t:"Therefore, as the figures above show, bike lanes can make cycling safer on city streets.", why:"This sentence only repeats the claim and points at the figures. Reasoning has to explain why the evidence shows this."},
+     {t:"This proves that bike lanes prevent all cycling injuries, on every kind of street in a city.", why:"This claim is much too strong. Two streets can’t prove anything about all injuries, and good reasoning also mentions limits."}]},
    {id:"e1u3-cp05", lesson:"e1u3-l2", level:1, q:"Critics say a new library booking app is expensive. Kwame replies: “The license is costly, but it is cheaper than keeping the library open two extra evenings a week.” Which rebuttal strategy is this?", options:[
-     {t:"Refute: it is wrong, or its evidence is weak", why:"Kwame accepts that the license is costly. Refuting would mean showing the objection or its evidence is wrong."},
-     {t:"Limit: it is true, but only in some cases", why:"He doesn’t say the cost matters only in some situations. He compares it with a bigger cost."},
-     {t:"A straw man: the critics’ view is made weaker than it is", why:"A straw man distorts the other side. Kwame states the objection fairly and accepts it."},
-     {t:"Outweigh: it is true, but something else matters more", ok:true, why:"He admits the cost and argues that the alternative would cost more, so the saving outweighs it."}]},
+     {t:"Refute: it is wrong, or its evidence is weak", why:"Kwame accepts that the license is costly. To refute the objection, he’d have to show that it or its evidence is wrong."},
+     {t:"Limit: it is true, but only in some cases", why:"Kwame doesn’t say that the cost only matters in some situations. He compares it with a bigger cost."},
+     {t:"A straw man: the critics’ view is made weaker than it is", why:"A straw man distorts what the other side says. Kwame states the objection fairly and accepts it."},
+     {t:"Outweigh: it is true, but something else matters more", ok:true, why:"Kwame admits the cost and argues that longer opening hours would cost even more, so the saving matters more."}]},
    {id:"e1u3-cp06", lesson:"e1u3-l2", level:2, q:"Esther is writing an essay that supports school uniforms. Which sentence introduces a counterargument **fairly**?", options:[
-     {t:"Some people think students should be allowed to wear anything at all, even pajamas.", why:"This is a straw man: a silly version of the other side that is easy to knock down. Nobody serious argues it."},
-     {t:"Critics argue that uniforms add costs for low-income families.", ok:true, why:"A reasonable objection that a thoughtful reader might hold, introduced with a reporting verb and some distance."},
-     {t:"Opponents of uniforms simply don’t care about discipline.", why:"This attacks the people, not their argument, and distorts their view. Present the strongest version of the objection."},
-     {t:"Obviously, no sensible person could object to uniforms.", why:"This dismisses the other side instead of presenting it. A fair counterargument is one your rebuttal must really answer."}]},
+     {t:"Some people think students should be allowed to wear anything at all, even pajamas.", why:"This is a straw man, a silly version of the other side that’s easy to defeat. Nobody seriously argues this."},
+     {t:"Critics argue that uniforms add costs for low-income families.", ok:true, why:"A thoughtful reader could really make this objection. The reporting verb “argue” also shows that it isn’t Esther’s own view."},
+     {t:"Opponents of uniforms simply don’t care about discipline.", why:"This sentence attacks the people instead of their argument, and it distorts their view. Give the strongest version of the objection."},
+     {t:"Obviously, no sensible person could object to uniforms.", why:"This sentence dismisses the other side and never says what its view is. A fair counterargument is one that your rebuttal really has to answer."}]},
    {id:"e1u3-cp07", lesson:"e1u3-l3", level:3, q:"Bao writes: “Okafor (2020) demonstrates that the tax reduced sugar intake.” Okafor’s study had 15 participants and no comparison group. What is the main problem?", options:[
-     {t:"*Demonstrates* needs a past tense here, so it should be *demonstrated*", why:"Tense is a choice of field and message; present or past can both work. The real problem is what the verb says about the evidence."},
-     {t:"*Demonstrates* signals strong evidence, but the evidence here is weak", ok:true, why:"*Demonstrates* tells readers that Bao accepts the finding as well supported. Accepting verbs (*shows*, *demonstrates*) are for strong evidence. *Suggests*, or a note on the small sample, would match it better."},
-     {t:"An integral citation can’t be used when only one study is cited", why:"Integral citations suit a study that is central to the point. The citation type is fine here."},
-     {t:"*Demonstrates* must be followed by an object, not by a that-clause", why:"*Demonstrate* can take a that-clause, like *show*. The grammar is fine; the strength of the claim is not."}]},
+     {t:"*Demonstrates* needs a past tense here, so it should be *demonstrated*", why:"The tense depends on the field and the message, and present or past can both work. The real problem is what the verb says about the evidence."},
+     {t:"*Demonstrates* signals strong evidence, but the evidence here is weak", ok:true, why:"*Demonstrates* tells readers that Bao accepts the finding as well supported. Verbs like *shows* and *demonstrates* need strong evidence. *Suggests*, or a note on the small sample, would fit better."},
+     {t:"An integral citation can’t be used when only one study is cited", why:"An integral citation works well when a study is central to your point, so it’s fine here."},
+     {t:"*Demonstrates* must be followed by an object, not by a that-clause", why:"*Demonstrate* can have a that-clause after it, just like *show*. The grammar is fine, but the claim is too strong."}]},
    {id:"e1u3-cp08", lesson:"e1u3-l3", level:2, q:"Yusuf’s tutor has marked “The study of Ahmed found…” in three of his essays. What is the best response?", options:[
-     {t:"Keep it, because the tutor’s mark is only about style", why:"It is a real pattern error: the study is *by* Ahmed. Repeated marks are exactly what an error list is for."},
-     {t:"Write “According to Ahmed, Ahmed’s study found…” and reread the essay once for every kind of error", why:"This doubles the source (choose one structure). One read looking for everything also misses a lot; check one problem at a time."},
-     {t:"Write “A study by Ahmed found…”, and add the pattern to his error list to search for", ok:true, why:"That fixes the structure, and a repeated mistake belongs on a personal error list, where a quick search can find every case."},
-     {t:"Write “The study of Ahmed’s found…” and let a grammar checker find any other cases", why:"This is still not the standard pattern, and checkers miss many errors. Check for your own patterns on purpose."}]},
+     {t:"Keep it, because the tutor’s mark is only about style", why:"The pattern is a real error, because the study is *by* Ahmed. When a tutor marks the same thing three times, it belongs on an error list."},
+     {t:"Write “According to Ahmed, Ahmed’s study found…” and reread the essay once for every kind of error", why:"This names the source twice, so choose one structure. If you look for everything in one reading, you also miss a lot, so check one problem at a time."},
+     {t:"Write “A study by Ahmed found…”, and add the pattern to his error list to search for", ok:true, why:"“By” fixes the structure. The mistake keeps coming back, so it belongs on a personal error list, and a quick search can find every case."},
+     {t:"Write “The study of Ahmed’s found…” and let a grammar checker find any other cases", why:"This still isn’t the standard pattern, and checkers miss many errors. Look for your own patterns yourself."}]},
    {id:"e1u3-cp09", lesson:"e1u3-l4", level:2, q:"Freya’s abstract says what the study investigated, how 30 teachers were interviewed, and what they reported. A reader says it never explains why the findings matter. Which move is missing?", options:[
-     {t:"Purpose", why:"The abstract already says what the study investigated, which is the purpose move."},
-     {t:"Method", why:"The interviews with 30 teachers are the method move, and they are there."},
-     {t:"Product", why:"What the teachers reported is the product (the main findings), and it is there."},
-     {t:"Conclusion", ok:true, why:"Hyland’s conclusion move says what the findings mean, with implications or applications. That is what the reader is missing."}]},
+     {t:"Purpose", why:"The abstract already says what the study investigated, and that’s the purpose move."},
+     {t:"Method", why:"The abstract already has a method move, because it says how 30 teachers were interviewed."},
+     {t:"Product", why:"The abstract says what the teachers reported. These main findings are the product move."},
+     {t:"Conclusion", ok:true, why:"Hyland’s conclusion move says what the findings mean, with implications or applications. The reader can’t find that in this abstract."}]},
    {id:"e1u3-cp10", lesson:"e1u3-l4", level:3, q:"Tariq studies in Australia. He writes his first email to his lecturer, Dr Ana Moreno: “Hi teacher, I want the slides from Tuesday’s lecture. Reply ASAP.” Which version fixes the main problems?", options:[
-     {t:"Dear Dr Moreno, I am in your Tuesday lecture. Could you tell me where the slides are? Kind regards, Tariq Aziz", ok:true, why:"Title and family name, who he is, an indirect but specific request, and his full name: the usual email moves."},
-     {t:"Respected Sir, I am a student in your Tuesday lecture. Kindly revert with the slides. Best regards, Tariq", why:"“Sir” guesses the reader’s gender (wrongly here), and “Kindly revert” may confuse readers in Australia. Use a title and family name and a clear request."},
+     {t:"Dear Dr Moreno, I am in your Tuesday lecture. Could you tell me where the slides are? Kind regards, Tariq Aziz", ok:true, why:"Tariq uses a title and family name, says who he is, asks for something specific in an indirect way and signs with his full name. Emails to lecturers usually have these moves."},
+     {t:"Respected Sir, I am a student in your Tuesday lecture. Kindly revert with the slides. Best regards, Tariq", why:"“Sir” guesses the reader’s gender, and the guess is wrong here. “Kindly revert” may confuse readers in Australia. Use a title and family name, and ask clearly."},
      {t:"Dear Ana, I am in your Tuesday lecture. Please send me the slides as soon as possible. Thanks, Tariq", why:"A first name alone is too familiar for a first email, and “as soon as possible” still sounds like a demand."},
-     {t:"Dear Teacher, Would it be possible to get the slides from the lecture? Thank you very much, Tariq", why:"The request is polite, but “Dear Teacher” is best avoided with lecturers in Australia, and he doesn’t say which lecture or who he is."}]},
+     {t:"Dear Teacher, Would it be possible to get the slides from the lecture? Thank you very much, Tariq", why:"The request is polite, but “Dear Teacher” isn’t a good greeting for lecturers in Australia. Tariq also doesn’t say which lecture he means or who he is."}]},
    {id:"e1u3-cp11", lesson:"e1u3-l5", level:1, q:"Two hours before her deadline, Aditi notices that her second paragraph doesn’t support her thesis, and that the essay has several typos. What should she do first?", options:[
-     {t:"Correct all the typos first, so that the essay at least looks finished", why:"Fixing typos in a paragraph she may rewrite wastes time. Fix big things first and proofread last."},
-     {t:"Fix or rewrite the second paragraph, then proofread the whole essay", ok:true, why:"Structure and argument come first; proofreading for typos is the final pass, on the text that will actually be submitted."},
-     {t:"Run a grammar checker and accept all its changes at once", why:"A checker can’t fix a paragraph that doesn’t support the thesis, and changes should be accepted one at a time."},
-     {t:"Read the essay backwards, sentence by sentence", why:"Reading backwards is a proofreading technique for grammar. It hides the argument, which is the bigger problem here."}]},
+     {t:"Correct all the typos first, so that the essay at least looks finished", why:"Aditi may rewrite the paragraph, and then she’d have fixed its typos for nothing. Fix big things first and proofread last."},
+     {t:"Fix or rewrite the second paragraph, then proofread the whole essay", ok:true, why:"Structure and argument come first. She should proofread at the end, when the text is the one that she’ll submit."},
+     {t:"Run a grammar checker and accept all its changes at once", why:"A checker can’t fix a paragraph that doesn’t support the thesis. It’s also safer to look at each change before you accept it."},
+     {t:"Read the essay backwards, sentence by sentence", why:"Reading backwards helps you find grammar mistakes. But you can’t follow the argument that way, and the argument is the bigger problem here."}]},
    {id:"e1u3-cp12", lesson:"e1u3-l5", level:3, q:"Mateus studies ecology. A tool rewrote his sentence “The data suggest that the species may be endemic to the island” (*endemic* means found only there) as “The data show that the species is common on the island.” What is the best response?", options:[
-     {t:"Accept it: the new sentence is more fluent, more confident and easier to read", why:"Fluent is not the same as accurate. The rewrite changes both the meaning and the strength of the claim."},
-     {t:"Accept it, but add a citation after it to make the stronger claim safe", why:"A citation doesn’t fix a changed meaning. He should keep his own accurate sentence."},
-     {t:"Reject it: the tool removed his hedges and changed a field term’s meaning", ok:true, why:"Tools are unreliable for claim strength and field terms: *endemic* (found only there) is not *common*. A suggestion is a question, not an instruction."},
-     {t:"Reject all tool suggestions from now on, since tools are never useful", why:"Tools are often helpful for typos and many grammar errors. Check each suggestion instead of accepting or rejecting everything."}]}
+     {t:"Accept it: the new sentence is more fluent, more confident and easier to read", why:"The new sentence is fluent, but it isn’t accurate. The tool changed both the meaning and the strength of the claim."},
+     {t:"Accept it, but add a citation after it to make the stronger claim safe", why:"A citation can’t repair a changed meaning. Mateus should keep his own accurate sentence."},
+     {t:"Reject it: the tool removed his hedges and changed a field term’s meaning", ok:true, why:"*Endemic* means found only there, and that isn’t the same as *common*. You can’t rely on tools for field terms or for the strength of a claim, so check each suggestion before you accept it."},
+     {t:"Reject all tool suggestions from now on, since tools are never useful", why:"Tools often help with typos and many grammar errors. Check each suggestion instead of accepting or rejecting them all."}]}
   ],
   codex:[
    {id:"essay-types", title:"Essay types and their shapes", aka:["essay structure","rhetorical modes","patterns of organization"], tags:["academic English","writing","essays"], summary:"Argumentative, compare–contrast, cause–effect and problem–solution essays: how to spot each from the question, how each is organized, and the language that holds it together.",
@@ -1007,233 +1007,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e1u3-q01", lesson:"e1u3-l1", level:1, q:"An essay question begins “To what extent…”. What kind of essay does it usually ask for?", options:[
-     {t:"An argumentative essay that takes and defends a position", ok:true, why:"“To what extent” asks how far you agree, so you need a position supported by reasons and evidence."},
-     {t:"A description with no position", why:"A description without a judgment doesn’t answer “to what extent”."},
-     {t:"A list of all the facts you know about the topic", why:"Listing facts isn’t an answer. The question asks for a judgment."},
-     {t:"A personal story about the topic", why:"Personal narrative is a different genre; this question asks for an argument."}]},
+     {t:"An argumentative essay that takes and defends a position", ok:true, why:"“To what extent” asks how far you agree, so you need a position with reasons and evidence."},
+     {t:"A description with no position", why:"“To what extent” asks for your judgment, and a description doesn’t give one."},
+     {t:"A list of all the facts you know about the topic", why:"A list of facts doesn’t answer the question, because it asks for your judgment."},
+     {t:"A personal story about the topic", why:"A personal story is a different genre. This question asks for an argument."}]},
    {id:"e1u3-q02", lesson:"e1u3-l1", level:2, q:"Which sentence uses “whereas” correctly?", options:[
-     {t:"Some species migrate in winter, whereas others hibernate.", ok:true, why:"Correct: “whereas” joins two contrasting clauses within one sentence."},
-     {t:"Some species migrate in winter. Whereas, others hibernate.", why:"“Whereas” is a conjunction and doesn’t start a separate sentence with a comma. Use “In contrast,” there."},
-     {t:"Some species migrate in winter, whereas hibernate.", why:"After “whereas” you need a full clause with a subject: “whereas others hibernate”."},
-     {t:"Whereas some species migrate in winter, and others hibernate.", why:"This has two linking words (“whereas” and “and”) and no main clause. Drop “and”."}]},
+     {t:"Some species migrate in winter, whereas others hibernate.", ok:true, why:"“Whereas” joins two contrasting clauses in one sentence."},
+     {t:"Some species migrate in winter. Whereas, others hibernate.", why:"“Whereas” is a conjunction, so it can’t start a separate sentence with a comma after it. Use “In contrast,” there."},
+     {t:"Some species migrate in winter, whereas hibernate.", why:"After “whereas” you need a full clause with a subject, such as “whereas others hibernate”."},
+     {t:"Whereas some species migrate in winter, and others hibernate.", why:"There are two linking words here (“whereas” and “and”) but no main clause. Leave out “and”."}]},
    {id:"e1u3-q03", lesson:"e1u3-l1", level:2, q:"Which sentence keeps the cause and effect in the right direction?", options:[
-     {t:"Higher fuel prices can result in higher food prices.", ok:true, why:"Right: “result in” goes from cause (fuel prices) to effect (food prices)."},
-     {t:"Higher fuel prices can result from higher food prices.", why:"“Result from” puts the effect first, so this says food prices cause fuel prices: the reverse of the intended meaning."},
-     {t:"Higher food prices can lead to higher fuel prices.", why:"“Lead to” goes from cause to effect, so this also reverses the relationship."},
-     {t:"Higher fuel prices are caused by higher food prices.", why:"This also makes food prices the cause. The intended cause is fuel prices."}]},
+     {t:"Higher fuel prices can result in higher food prices.", ok:true, why:"“Result in” goes from the cause (fuel prices) to the effect (food prices)."},
+     {t:"Higher fuel prices can result from higher food prices.", why:"“Result from” puts the effect first. The sentence now says that food prices cause fuel prices, and that’s the wrong way around."},
+     {t:"Higher food prices can lead to higher fuel prices.", why:"“Lead to” goes from cause to effect, so this sentence also makes food prices the cause."},
+     {t:"Higher fuel prices are caused by higher food prices.", why:"This sentence makes food prices the cause, but the cause should be fuel prices."}]},
    {id:"e1u3-q04", lesson:"e1u3-l1", level:1, q:"In a compare–contrast essay, what is the **block** pattern?", options:[
-     {t:"Everything about the first item, then everything about the second", ok:true, why:"That is the block pattern, often followed by a direct comparison. It suits short essays with few points."},
-     {t:"One paragraph per point of comparison, covering both items in each", why:"That is the point-by-point pattern."},
-     {t:"Similarities in one paragraph and nothing at all about the differences", why:"A comparison can focus on similarities, but that isn’t what “block” means."},
-     {t:"A table instead of paragraphs", why:"Essays use paragraphs; a table may help planning, but “block” describes paragraph order."}]},
+     {t:"Everything about the first item, then everything about the second", ok:true, why:"In a block pattern, you often compare the two items directly at the end. It works for short essays with few points."},
+     {t:"One paragraph per point of comparison, covering both items in each", why:"One paragraph for each point is the point-by-point pattern."},
+     {t:"Similarities in one paragraph and nothing at all about the differences", why:"A comparison can focus on similarities, but “block” doesn’t mean that."},
+     {t:"A table instead of paragraphs", why:"Essays use paragraphs, and “block” describes their order. A table may help you with planning."}]},
    {id:"e1u3-q05", lesson:"e1u3-l1", level:2, q:"Which sentence is grammatically correct in formal writing?", options:[
-     {t:"The flight was canceled because of the storm.", ok:true, why:"Correct: “because of” is followed by a noun phrase (“the storm”)."},
-     {t:"The flight was canceled due to the storm was severe.", why:"“Due to” can’t be followed by a clause. Use “because the storm was severe”."},
-     {t:"The flight was canceled because of the storm was severe.", why:"“Because of” needs a noun phrase, not a clause. Use “because the storm was severe”."},
-     {t:"The flight was canceled because the storm.", why:"“Because” needs a clause with a verb: “because the storm was severe”, or use “because of the storm”."}]},
+     {t:"The flight was canceled because of the storm.", ok:true, why:"“Because of” needs a noun phrase after it, and “the storm” is one."},
+     {t:"The flight was canceled due to the storm was severe.", why:"“Due to” can’t have a clause after it. Use “because the storm was severe”."},
+     {t:"The flight was canceled because of the storm was severe.", why:"“Because of” needs a noun phrase after it, not a clause. Use “because the storm was severe”."},
+     {t:"The flight was canceled because the storm.", why:"“Because” needs a clause with a verb, such as “because the storm was severe”. You could also write “because of the storm”."}]},
    {id:"e1u3-q06", lesson:"e1u3-l1", level:3, q:"Oluwaseun’s problem–solution essay describes a problem and proposes a solution, but his tutor says it is “incomplete”. What is most likely missing?", options:[
-     {t:"An evaluation of how well the solution would work, including its limits", ok:true, why:"The evaluation step (after situation, problem and solution) is the one most often forgotten, and markers expect it."},
-     {t:"A personal story", why:"Personal stories aren’t a standard part of a problem–solution essay."},
-     {t:"A second problem unrelated to the first", why:"Adding an unrelated problem would weaken the focus, not complete the essay."},
-     {t:"More boosters such as “clearly” and “undoubtedly” to make the solution convincing", why:"Boosters make claims stronger without evidence. They don’t replace evaluation."}]},
+     {t:"An evaluation of how well the solution would work, including its limits", ok:true, why:"The evaluation comes after the situation, the problem and the solution. Students often forget it, but markers expect it."},
+     {t:"A personal story", why:"A problem–solution essay doesn’t usually need a personal story."},
+     {t:"A second problem unrelated to the first", why:"With an unrelated second problem, the essay would lose its focus. It wouldn’t be more complete."},
+     {t:"More boosters such as “clearly” and “undoubtedly” to make the solution convincing", why:"Boosters make a claim sound stronger, but they don’t add evidence. The essay would still be incomplete."}]},
    {id:"e1u3-q07", lesson:"e1u3-l1", level:2, q:"In a proposal, which sentence best describes a solution that hasn’t happened yet?", options:[
-     {t:"Introducing a night bus would help shift workers get home safely.", ok:true, why:"Right: “would” marks a hypothetical proposal and its expected result."},
-     {t:"Introducing a night bus helped shift workers get home safely.", why:"The past tense says it already happened, which isn’t true of a proposal."},
-     {t:"Introducing a night bus has helped shift workers get home safely.", why:"The present perfect also suggests it has already happened."},
-     {t:"Introducing a night bus is helping shift workers get home safely.", why:"The present continuous says it is happening now."}]},
+     {t:"Introducing a night bus would help shift workers get home safely.", ok:true, why:"“Would” shows that this is only a proposal, and it introduces the result that the writer expects."},
+     {t:"Introducing a night bus helped shift workers get home safely.", why:"The past tense says that it already happened, but this is only a proposal."},
+     {t:"Introducing a night bus has helped shift workers get home safely.", why:"The present perfect also suggests that it has already happened."},
+     {t:"Introducing a night bus is helping shift workers get home safely.", why:"The present continuous says that it’s happening now."}]},
    {id:"e1u3-q08", lesson:"e1u3-l1", level:3, q:"Hana writes: “Cities with more parks have lower crime rates. Therefore parks cause lower crime.” What is the main language problem?", options:[
-     {t:"She claims a cause, but the evidence only shows the two occur together", ok:true, why:"A correlation doesn’t prove causation. A hedged claim fits better: “Parks may be one factor linked to lower crime.”"},
-     {t:"“Therefore” is never used in academic writing", why:"“Therefore” is common and correct. The problem is the strength of the causal claim."},
-     {t:"She should use “whereas” instead of “therefore” to join the two sentences", why:"“Whereas” shows contrast, which isn’t the relationship here."},
-     {t:"The sentences are too short", why:"Short sentences are fine. The problem is the overclaim."}]},
+     {t:"She claims a cause, but the evidence only shows the two occur together", ok:true, why:"Two things can occur together without one causing the other. A hedged claim fits better: “Parks may be one factor linked to lower crime.”"},
+     {t:"“Therefore” is never used in academic writing", why:"“Therefore” is common and correct in academic writing. The problem is that the causal claim is too strong."},
+     {t:"She should use “whereas” instead of “therefore” to join the two sentences", why:"“Whereas” shows a contrast, and there’s no contrast between these two sentences."},
+     {t:"The sentences are too short", why:"Short sentences are fine. The problem is that the claim is too strong."}]},
    {id:"e1u3-q09", lesson:"e1u3-l1", level:1, q:"Which is usually true of university essays?", options:[
-     {t:"They have as many body paragraphs as the argument needs", ok:true, why:"The five-paragraph essay is a school model; university essays follow the argument."},
-     {t:"They must have exactly five paragraphs", why:"That is a school teaching model, not a university requirement."},
-     {t:"They never include a thesis", why:"Most university essays in English state a thesis early."},
-     {t:"They are always organized with IMRaD headings", why:"IMRaD is common for reports and research articles in the sciences, not for most essays."}]},
+     {t:"They have as many body paragraphs as the argument needs", ok:true, why:"The five-paragraph essay is a model for schools. The number of paragraphs in a university essay depends on the argument."},
+     {t:"They must have exactly five paragraphs", why:"Schools use five paragraphs as a teaching model, but universities don’t require it."},
+     {t:"They never include a thesis", why:"Most university essays in English give a thesis early."},
+     {t:"They are always organized with IMRaD headings", why:"IMRaD is common in reports and research articles in the sciences, but not in most essays."}]},
    /* ---- Lesson 2 ---- */
    {id:"e1u3-q10", lesson:"e1u3-l2", level:1, q:"In the claim–evidence–reasoning model, what does the reasoning do?", options:[
-     {t:"It explains why the evidence supports the claim", ok:true, why:"Reasoning is the bridge between evidence and claim."},
-     {t:"It repeats the claim in different words", why:"Repeating the claim adds nothing; reasoning explains the link."},
-     {t:"It adds a second piece of evidence", why:"More evidence is still evidence. Reasoning explains what the evidence shows."},
-     {t:"It gives the reference list entry", why:"References are separate from the argument’s reasoning."}]},
+     {t:"It explains why the evidence supports the claim", ok:true, why:"Reasoning connects the evidence with the claim."},
+     {t:"It repeats the claim in different words", why:"If you only repeat the claim, readers don’t learn anything new. Reasoning explains how the evidence and the claim are linked."},
+     {t:"It adds a second piece of evidence", why:"A second piece of evidence is still evidence. Reasoning explains what the evidence shows."},
+     {t:"It gives the reference list entry", why:"The reference list tells readers where a source is. It isn’t part of your reasoning."}]},
    {id:"e1u3-q11", lesson:"e1u3-l2", level:2, q:"Which sentence is correct?", options:[
-     {t:"In spite of the rain, the festival went ahead.", ok:true, why:"Correct: “in spite of” + noun phrase."},
-     {t:"Despite of the rain, the festival went ahead.", why:"“Despite” is never followed by “of”."},
-     {t:"Although the rain, the festival went ahead.", why:"“Although” needs a clause: “Although it rained,…”."},
-     {t:"Despite it rained, the festival went ahead.", why:"“Despite” can’t be followed by a clause. Use “Although it rained” or “Despite the rain”."}]},
+     {t:"In spite of the rain, the festival went ahead.", ok:true, why:"“In spite of” has a noun phrase after it, so the sentence is correct."},
+     {t:"Despite of the rain, the festival went ahead.", why:"“Despite” never has “of” after it."},
+     {t:"Although the rain, the festival went ahead.", why:"“Although” needs a clause after it, such as “Although it rained,…”."},
+     {t:"Despite it rained, the festival went ahead.", why:"“Despite” can’t have a clause after it. Use “Although it rained” or “Despite the rain”."}]},
    {id:"e1u3-q12", lesson:"e1u3-l2", level:2, q:"Which sentence contains a concession error?", options:[
-     {t:"Even though the survey was short, but many people skipped questions.", ok:true, why:"This is the error: “even though” and “but” both mark the same contrast. Use only one."},
-     {t:"Even though the survey was short, many people skipped questions.", why:"This one is correct: one linking word, then the main clause."},
-     {t:"The survey was short, but many people skipped questions.", why:"This one is correct: “but” alone joins the contrast."},
-     {t:"Despite its short length, the survey had many skipped questions.", why:"This one is correct: “despite” + noun phrase."}]},
+     {t:"Even though the survey was short, but many people skipped questions.", ok:true, why:"“Even though” and “but” both mark the same contrast, so you should use only one of them."},
+     {t:"Even though the survey was short, many people skipped questions.", why:"This sentence has one linking word and then the main clause, so it’s correct."},
+     {t:"The survey was short, but many people skipped questions.", why:"This sentence is correct, because “but” alone shows the contrast."},
+     {t:"Despite its short length, the survey had many skipped questions.", why:"This sentence is correct, because “despite” has a noun phrase after it."}]},
    {id:"e1u3-q13", lesson:"e1u3-l2", level:3, q:"Dmitri answers an objection by saying: “This is true in the dry season, but in the wet season the effect disappears.” Which rebuttal strategy is this?", options:[
-     {t:"Limiting the objection to some cases", ok:true, why:"He accepts the point but narrows where it applies."},
-     {t:"Refuting the objection’s evidence", why:"He doesn’t say the evidence is wrong; he accepts it for the dry season."},
-     {t:"Outweighing the objection with a bigger factor", why:"He doesn’t introduce a more important factor; he restricts the objection’s scope."},
-     {t:"Making a straw man", why:"A straw man misrepresents the other side. He states the objection and partly accepts it."}]},
+     {t:"Limiting the objection to some cases", ok:true, why:"Dmitri accepts the point, but only for the dry season."},
+     {t:"Refuting the objection’s evidence", why:"Dmitri doesn’t say that the evidence is wrong. He accepts it for the dry season."},
+     {t:"Outweighing the objection with a bigger factor", why:"Dmitri doesn’t bring in anything more important. He says when the objection is true and when it isn’t."},
+     {t:"Making a straw man", why:"A straw man misrepresents the other side. Dmitri states the objection and partly accepts it."}]},
    {id:"e1u3-q14", lesson:"e1u3-l2", level:1, q:"What is a “straw man” in an argument?", options:[
-     {t:"A distorted version of the opposing view that is easy to defeat", ok:true, why:"That is a straw man: a weak or distorted version set up to be knocked down. Present the strongest opposing view instead."},
+     {t:"A distorted version of the opposing view that is easy to defeat", ok:true, why:"A straw man is weak on purpose, so it’s easy to defeat. In your essay, answer the strongest opposing view instead."},
      {t:"The strongest counterargument to your claim", why:"Answering the strongest objection is the opposite of a straw man."},
-     {t:"A claim supported by data", why:"That is just a supported claim."},
-     {t:"A hedge such as “may” or “suggests” that weakens your own claim", why:"Hedges adjust certainty; they are not a straw man."}]},
+     {t:"A claim supported by data", why:"A claim with data behind it is a supported claim, not a straw man."},
+     {t:"A hedge such as “may” or “suggests” that weakens your own claim", why:"Hedges show how certain you are about your own claim. A straw man is about the other side’s view."}]},
    {id:"e1u3-q15", lesson:"e1u3-l2", level:3, q:"Mei wants to admit that a new app is hard to learn, but leave readers thinking about how much **time it saves**. Which sentence is best?", options:[
-     {t:"Although the app is hard to learn at first, it saves staff several hours a week.", ok:true, why:"The concession is in the “although” clause, and the point to remember is in the main clause."},
-     {t:"Although the app saves staff several hours a week, it is hard to learn at first.", why:"This puts the difficulty in the main clause, so readers remember the difficulty."},
-     {t:"The app saves staff several hours a week and it is hard to learn at first.", why:"“And” gives both facts equal weight, ending on the difficulty."},
-     {t:"Despite the app is hard to learn, it saves staff several hours a week.", why:"The emphasis is right, but “despite” can’t take a clause."}]},
+     {t:"Although the app is hard to learn at first, it saves staff several hours a week.", ok:true, why:"The concession is in the “although” clause. The main clause is about the time saved, so readers remember that."},
+     {t:"Although the app saves staff several hours a week, it is hard to learn at first.", why:"The difficulty is in the main clause here, so readers remember the difficulty."},
+     {t:"The app saves staff several hours a week and it is hard to learn at first.", why:"“And” makes both facts equal, and the sentence ends with the difficulty."},
+     {t:"Despite the app is hard to learn, it saves staff several hours a week.", why:"The emphasis is right, but “despite” can’t have a clause after it."}]},
    {id:"e1u3-q16", lesson:"e1u3-l2", level:2, q:"Which phrase best introduces a counterargument fairly in an academic essay?", options:[
-     {t:"“Some researchers maintain that…”", ok:true, why:"It attributes the view to others and states it neutrally, ready for your answer."},
-     {t:"“Only foolish people think that…”", why:"This insults the other side. Academic writing presents opposing views respectfully."},
-     {t:"“Everyone knows that…”", why:"This overclaims and doesn’t signal an opposing view."},
-     {t:"“It is obvious that…”", why:"This is a booster for your own view, not a fair way to introduce an objection."}]},
+     {t:"“Some researchers maintain that…”", ok:true, why:"The phrase says neutrally that other people hold this view, and then you can answer it."},
+     {t:"“Only foolish people think that…”", why:"This phrase insults the other side. In academic writing, you present other views respectfully."},
+     {t:"“Everyone knows that…”", why:"This claim is too strong, and it doesn’t tell readers that another view is coming."},
+     {t:"“It is obvious that…”", why:"This is a booster for your own view. It doesn’t introduce an objection fairly."}]},
    {id:"e1u3-q17", lesson:"e1u3-l2", level:3, q:"Amara has one interview in which a farmer says a new seed failed. Which claim matches this evidence best?", options:[
-     {t:"At least one farmer reported that the new seed failed.", ok:true, why:"One interview can show that a problem exists, not how common it is. This claim stays within the evidence."},
-     {t:"The new seed fails for most of the farmers who plant it.", why:"One case can’t show what happens to “most” farmers."},
-     {t:"The new seed clearly does not work.", why:"“Clearly” is a booster unsupported by one interview."},
-     {t:"Farmers always reject new seeds.", why:"This generalizes far beyond the evidence, and to a different claim."}]},
+     {t:"At least one farmer reported that the new seed failed.", ok:true, why:"One interview can show that a problem exists, but not how common it is. This claim doesn’t say more than that."},
+     {t:"The new seed fails for most of the farmers who plant it.", why:"One case can’t show what happens to most farmers."},
+     {t:"The new seed clearly does not work.", why:"“Clearly” is a booster, and one interview doesn’t support it."},
+     {t:"Farmers always reject new seeds.", why:"This claim is about all farmers, and it’s also a different claim. One interview can’t support it."}]},
    {id:"e1u3-q18", lesson:"e1u3-l2", level:2, q:"What is the difference between “even though” and “even if”?", options:[
-     {t:"“Even though” concedes a fact; “even if” gives a possibility", ok:true, why:"“Even though prices rose” says they did; “even if prices rise” says they might, and they may not."},
-     {t:"There is no difference", why:"They differ: one is about facts, the other about possibilities."},
-     {t:"“Even if” is more formal than “even though”, so it suits essays", why:"The difference is meaning, not formality."},
+     {t:"“Even though” concedes a fact; “even if” gives a possibility", ok:true, why:"“Even though prices rose” says that they did rise. “Even if prices rise” says that they might rise, but they may not."},
+     {t:"There is no difference", why:"The two are different. One is about facts, and the other is about possibilities."},
+     {t:"“Even if” is more formal than “even though”, so it suits essays", why:"Both are formal enough for an essay. The difference is in what they mean."},
      {t:"“Even though” is only used in speech", why:"“Even though” is common in academic writing."}]},
    /* ---- Lesson 3 ---- */
    {id:"e1u3-q19", lesson:"e1u3-l3", level:1, q:"Which is a **non-integral** citation?", options:[
-     {t:"Urban gardens can improve diets (Rossi, 2018).", ok:true, why:"The author is in parentheses, outside the sentence’s grammar."},
-     {t:"Rossi (2018) found that urban gardens improved diets.", why:"Rossi is the subject of “found”: integral."},
-     {t:"According to Rossi (2018), urban gardens improve diets.", why:"Rossi is named in the sentence: integral."},
-     {t:"Rossi’s (2018) study of urban gardens found better diets.", why:"Rossi is part of the subject: integral."}]},
+     {t:"Urban gardens can improve diets (Rossi, 2018).", ok:true, why:"The author is in parentheses, outside the grammar of the sentence."},
+     {t:"Rossi (2018) found that urban gardens improved diets.", why:"Rossi is the subject of “found”, so this citation is integral."},
+     {t:"According to Rossi (2018), urban gardens improve diets.", why:"Rossi is named in the sentence itself, so this citation is integral."},
+     {t:"Rossi’s (2018) study of urban gardens found better diets.", why:"Rossi is part of the subject, so this citation is integral."}]},
    {id:"e1u3-q20", lesson:"e1u3-l3", level:2, q:"Which sentence is correct?", options:[
-     {t:"Kaya (2019) defines literacy as the ability to use written information.", ok:true, why:"Correct: “define X as Y”."},
-     {t:"Kaya (2019) defines that literacy is the ability to use written information.", why:"“Define” doesn’t take a that-clause. Use “defines literacy as…”."},
+     {t:"Kaya (2019) defines literacy as the ability to use written information.", ok:true, why:"The sentence uses the pattern “define X as Y”, so it’s correct."},
+     {t:"Kaya (2019) defines that literacy is the ability to use written information.", why:"“Define” can’t have a that-clause after it. Use “defines literacy as…”."},
      {t:"Kaya (2019) defines about literacy as the ability to use written information.", why:"“Define” takes a direct object without “about”."},
-     {t:"Kaya (2019) defines literacy like the ability to use written information.", why:"The pattern is “define X as Y”, not “like”."}]},
+     {t:"Kaya (2019) defines literacy like the ability to use written information.", why:"The pattern is “define X as Y”, so “like” doesn’t work here."}]},
    {id:"e1u3-q21", lesson:"e1u3-l3", level:2, q:"Which sentence uses “suggest” correctly?", options:[
-     {t:"Silva (2020) suggests that schools start later.", ok:true, why:"Correct: “suggest that” + clause (here with the base form “start”)."},
-     {t:"Silva (2020) suggests schools to start later.", why:"“Suggest” isn’t followed by object + to-infinitive. Use “suggests that schools start later”."},
-     {t:"Silva (2020) suggests to schools starting later.", why:"This mixes patterns. Use “suggests that…” or “suggests starting later”."},
-     {t:"Silva (2020) suggests about schools starting later.", why:"“Suggest” takes no “about”."}]},
+     {t:"Silva (2020) suggests that schools start later.", ok:true, why:"“Suggest that” has a clause after it, and here the verb is in the base form “start”."},
+     {t:"Silva (2020) suggests schools to start later.", why:"“Suggest” can’t have an object and a to-infinitive after it. Use “suggests that schools start later”."},
+     {t:"Silva (2020) suggests to schools starting later.", why:"This sentence mixes two patterns. Use “suggests that…” or “suggests starting later”."},
+     {t:"Silva (2020) suggests about schools starting later.", why:"“Suggest” never has “about” after it."}]},
    {id:"e1u3-q22", lesson:"e1u3-l3", level:1, q:"Which reporting verb shows that the writer **doubts** what the source says?", options:[
-     {t:"claims", ok:true, why:"“Claims” keeps a distance and can suggest the writer is not convinced."},
-     {t:"demonstrates", why:"“Demonstrates” shows the writer accepts the point as well supported."},
-     {t:"shows", why:"“Shows” signals acceptance."},
-     {t:"establishes", why:"“Establishes” signals strong acceptance."}]},
+     {t:"claims", ok:true, why:"“Claims” keeps a distance, so it can suggest that the writer isn’t convinced."},
+     {t:"demonstrates", why:"“Demonstrates” shows that the writer accepts the point as well supported."},
+     {t:"shows", why:"“Shows” tells readers that the writer accepts the point."},
+     {t:"establishes", why:"“Establishes” tells readers that the writer strongly accepts the point."}]},
    {id:"e1u3-q23", lesson:"e1u3-l3", level:2, q:"To describe research in general up to now, without naming one study, which tense is most typical?", options:[
-     {t:"Present perfect: “Several studies have shown that…”", ok:true, why:"The present perfect links past research to the present state of knowledge."},
-     {t:"Future: “Several studies will show that…”", why:"The research has already been done."},
-     {t:"Past perfect: “Several studies had shown that…”", why:"The past perfect needs a later past reference point, which isn’t present here."},
-     {t:"Present continuous: “Several studies are showing that…”", why:"This is unusual for reporting established research."}]},
+     {t:"Present perfect: “Several studies have shown that…”", ok:true, why:"The present perfect connects past research with what we know now."},
+     {t:"Future: “Several studies will show that…”", why:"The future doesn’t work here, because the research has already been done."},
+     {t:"Past perfect: “Several studies had shown that…”", why:"The past perfect needs a second, later point in the past, and there isn’t one here."},
+     {t:"Present continuous: “Several studies are showing that…”", why:"People rarely use the present continuous to report established research."}]},
    {id:"e1u3-q24", lesson:"e1u3-l3", level:3, q:"Kenji writes: “According to Ahmed (2017), he argues that wages fell.” What is the problem?", options:[
-     {t:"Two reporting frames for one idea; keep only one", ok:true, why:"Use “According to Ahmed (2017), wages fell” or “Ahmed (2017) argues that wages fell”."},
-     {t:"The year should not be in parentheses", why:"Author (year) is the normal APA integral format. The problem is the doubled frame."},
-     {t:"“Argues” must be in the past tense", why:"Present tense is acceptable for an author’s position. The problem is the double subject."},
-     {t:"There is no problem", why:"“According to Ahmed” and “he argues” repeat the same job."}]},
+     {t:"Two reporting frames for one idea; keep only one", ok:true, why:"“According to Ahmed” and “he argues” both name the source. Use “According to Ahmed (2017), wages fell” or “Ahmed (2017) argues that wages fell”."},
+     {t:"The year should not be in parentheses", why:"In APA, the year normally goes in parentheses after an author’s name in the sentence. The problem is that the source is named twice."},
+     {t:"“Argues” must be in the past tense", why:"You may use the present tense for an author’s position. The problem is that the source is named twice."},
+     {t:"There is no problem", why:"There is a problem, because “According to Ahmed” and “he argues” both tell readers whose idea it is."}]},
    {id:"e1u3-q25", lesson:"e1u3-l3", level:2, q:"Which sentence has correct subject–verb agreement?", options:[
-     {t:"Okafor and Bello (2020) report that costs fell.", ok:true, why:"Two authors form a plural subject, so “report”."},
-     {t:"Okafor and Bello (2020) reports that costs fell.", why:"A plural subject needs “report”, not “reports”."},
-     {t:"The report by Okafor and Bello (2020) report that costs fell.", why:"The subject is “the report” (singular), so “reports”."},
-     {t:"Okafor et al. (2020) reports that costs fell.", why:"“Et al.” means “and others”, a plural subject, so “report”."}]},
+     {t:"Okafor and Bello (2020) report that costs fell.", ok:true, why:"Two authors make a plural subject, so “report” is right."},
+     {t:"Okafor and Bello (2020) reports that costs fell.", why:"The subject is plural, so it needs “report”, not “reports”."},
+     {t:"The report by Okafor and Bello (2020) report that costs fell.", why:"The subject here is “the report”, which is singular, so the verb should be “reports”."},
+     {t:"Okafor et al. (2020) reports that costs fell.", why:"“Et al.” means “and others”, so the subject is plural and needs “report”."}]},
    {id:"e1u3-q26", lesson:"e1u3-l3", level:3, q:"Lucía wants to show that two studies disagree. Which sentence does this most clearly?", options:[
-     {t:"While Ito (2018) argues that the tax reduced smoking, Mwangi (2021) disagrees.", ok:true, why:"“While” sets the two positions against each other in one sentence, and “disagrees” makes the contrast explicit."},
-     {t:"Both Ito (2018) and Mwangi (2021) found that the tax reduced smoking in young adults.", why:"This shows agreement, not disagreement."},
-     {t:"The tax reduced smoking (Ito, 2018; Mwangi, 2021).", why:"Grouping the citations suggests both support the same claim."},
-     {t:"Ito (2018) and Mwangi (2021) wrote about smoking.", why:"This mentions both but says nothing about how they relate."}]},
+     {t:"While Ito (2018) argues that the tax reduced smoking, Mwangi (2021) disagrees.", ok:true, why:"“While” puts the two positions against each other in one sentence, and “disagrees” makes the contrast clear."},
+     {t:"Both Ito (2018) and Mwangi (2021) found that the tax reduced smoking in young adults.", why:"This sentence says that the two studies agree."},
+     {t:"The tax reduced smoking (Ito, 2018; Mwangi, 2021).", why:"When two citations are grouped like this, readers think that both studies support the same claim."},
+     {t:"Ito (2018) and Mwangi (2021) wrote about smoking.", why:"This sentence mentions both studies but doesn’t say how they relate to each other."}]},
    {id:"e1u3-q27", lesson:"e1u3-l3", level:1, q:"Why might a writer choose an integral citation?", options:[
-     {t:"To put the researcher or their position in focus", ok:true, why:"Integral citations foreground the author, which helps when who said it matters, for example when contrasting two scholars."},
-     {t:"Because integral citations don’t need a year", why:"Author–date styles include the year either way."},
-     {t:"Because non-integral citations are incorrect in academic writing", why:"Both kinds are correct; good writers mix them."},
-     {t:"To avoid citing the source at all", why:"Both kinds cite the source."}]},
+     {t:"To put the researcher or their position in focus", ok:true, why:"An integral citation puts the author in focus. That helps when it matters who said something, for example when you contrast two scholars."},
+     {t:"Because integral citations don’t need a year", why:"In author–date styles, you need the year in both kinds of citation."},
+     {t:"Because non-integral citations are incorrect in academic writing", why:"Both kinds are correct, and good writers mix them."},
+     {t:"To avoid citing the source at all", why:"Both kinds of citation name the source."}]},
    /* ---- Lesson 4 ---- */
    {id:"e1u3-q28", lesson:"e1u3-l4", level:1, q:"In the CARS model, what does Move 2 (“establish a niche”) do?", options:[
-     {t:"Shows a gap, problem or open question in existing research", ok:true, why:"Move 2 creates the space the paper will fill."},
-     {t:"Describes the method in detail", why:"Methods belong in the method section; Move 3 may only outline the research."},
-     {t:"Thanks the funders", why:"Acknowledgments are separate from the introduction’s moves."},
-     {t:"Summarizes the conclusions that the paper will reach at the end", why:"Conclusions come at the end; Move 3 may announce main findings briefly."}]},
+     {t:"Shows a gap, problem or open question in existing research", ok:true, why:"Move 2 shows what’s still missing, so that the paper can fill the gap."},
+     {t:"Describes the method in detail", why:"The method section describes the methods. In an introduction, Move 3 may only outline the research."},
+     {t:"Thanks the funders", why:"Writers thank the funders in the acknowledgments, which aren’t part of the introduction’s moves."},
+     {t:"Summarizes the conclusions that the paper will reach at the end", why:"Conclusions come at the end of a paper. In the introduction, Move 3 may announce the main findings briefly."}]},
    {id:"e1u3-q29", lesson:"e1u3-l4", level:2, q:"Which sentence is most typical of **Move 3** (occupying the niche)?", options:[
-     {t:"This paper examines how rent controls affect housing supply in two cities.", ok:true, why:"It announces what the present research does."},
-     {t:"Housing costs are a major concern in many cities.", why:"This establishes the territory (Move 1)."},
-     {t:"However, few studies have compared rent controls across cities.", why:"This indicates a gap (Move 2)."},
-     {t:"Previous research has examined the effects of rent controls in single cities.", why:"This reviews previous research (Move 1)."}]},
+     {t:"This paper examines how rent controls affect housing supply in two cities.", ok:true, why:"The sentence says what this paper does, and that’s Move 3."},
+     {t:"Housing costs are a major concern in many cities.", why:"This sentence says that the topic matters, so it establishes the territory (Move 1)."},
+     {t:"However, few studies have compared rent controls across cities.", why:"This sentence points to a gap, so it’s Move 2."},
+     {t:"Previous research has examined the effects of rent controls in single cities.", why:"This sentence reviews previous research, so it’s part of Move 1."}]},
    {id:"e1u3-q30", lesson:"e1u3-l4", level:1, q:"Hyland (2000) described five common moves in abstracts. Which list is right?", options:[
-     {t:"Introduction, purpose, method, product, conclusion", ok:true, why:"These are Hyland’s five moves; “product” means the main findings or argument."},
-     {t:"Title, author, date, keywords, references", why:"These are parts of a publication record, not abstract moves."},
-     {t:"Greeting, purpose, request, thanks, signature", why:"These are closer to the moves of an email."},
-     {t:"Territory, niche, occupation, gap, outline", why:"These mix up terms from the CARS model for introductions."}]},
+     {t:"Introduction, purpose, method, product, conclusion", ok:true, why:"These are the five moves that Hyland described. “Product” means the main findings or the argument."},
+     {t:"Title, author, date, keywords, references", why:"These are details about a publication, not moves in an abstract."},
+     {t:"Greeting, purpose, request, thanks, signature", why:"An email often has moves like these, but an abstract doesn’t."},
+     {t:"Territory, niche, occupation, gap, outline", why:"This list mixes up terms from the CARS model, which is for introductions."}]},
    {id:"e1u3-q31", lesson:"e1u3-l4", level:2, q:"In an abstract, which sentence would usually be in the **present** tense?", options:[
-     {t:"These findings suggest that peer feedback improves revision.", ok:true, why:"Interpreting what findings mean is usually in the present."},
-     {t:"We interviewed 30 teachers.", why:"What the researchers did is usually in the past, as here."},
-     {t:"Participants completed two writing tasks.", why:"Procedures are usually in the past, as here."},
-     {t:"Most students revised their drafts more after receiving peer feedback.", why:"Specific results are usually in the past, as here."}]},
+     {t:"These findings suggest that peer feedback improves revision.", ok:true, why:"When you say what findings mean, you usually use the present."},
+     {t:"We interviewed 30 teachers.", why:"This sentence says what the researchers did, and that’s usually in the past."},
+     {t:"Participants completed two writing tasks.", why:"This sentence describes the procedure, and that’s usually in the past."},
+     {t:"Most students revised their drafts more after receiving peer feedback.", why:"This sentence gives a specific result, and results are usually in the past."}]},
    {id:"e1u3-q32", lesson:"e1u3-l4", level:3, q:"Priya is writing her first email to a lecturer at a university in the UK. The staff page says “Dr Ana Ruiz, Lecturer”. Which greeting is the safest choice?", options:[
-     {t:"Dear Dr Ruiz,", ok:true, why:"Title and family name from the staff page: accurate and respectful. If she later signs “Ana”, Priya can follow her lead."},
-     {t:"Hey Ana,", why:"Too informal for a first email, and uses her first name before being invited."},
-     {t:"Dear Madam,", why:"This ignores the name and title Priya already knows, and is less personal."},
-     {t:"Dear Teacher Ana,", why:"This form isn’t usual for university lecturers in the UK."}]},
+     {t:"Dear Dr Ruiz,", ok:true, why:"The title and family name come from the staff page, so they’re accurate and respectful. If she later signs “Ana”, Priya can use her first name too."},
+     {t:"Hey Ana,", why:"“Hey” is too informal for a first email, and Priya hasn’t been invited to use her first name."},
+     {t:"Dear Madam,", why:"Priya already knows the lecturer’s name and title, and “Madam” sounds less personal."},
+     {t:"Dear Teacher Ana,", why:"In the UK, people don’t usually greet a university lecturer like this."}]},
    {id:"e1u3-q33", lesson:"e1u3-l4", level:2, q:"Which subject line is best for an email asking to change seminar groups?", options:[
-     {t:"Request to change seminar group: Urban Geography, Week 3", ok:true, why:"It names the request and the course, so the reader knows what it is about before opening it."},
-     {t:"Hello", why:"It says nothing about the topic."},
-     {t:"URGENT!!!", why:"It sounds demanding and doesn’t say what the email is about."},
-     {t:"(no subject)", why:"An empty subject line is easy to overlook and may be filtered."}]},
+     {t:"Request to change seminar group: Urban Geography, Week 3", ok:true, why:"The reader sees the request and the course before opening the email."},
+     {t:"Hello", why:"“Hello” doesn’t tell the reader what the email is about."},
+     {t:"URGENT!!!", why:"“URGENT!!!” sounds demanding, and it doesn’t say what the email is about."},
+     {t:"(no subject)", why:"People easily overlook an email without a subject, and a filter may remove it."}]},
    {id:"e1u3-q34", lesson:"e1u3-l4", level:2, q:"Which request is most polite and clear in an email to a supervisor?", options:[
-     {t:"Could we meet for 20 minutes next week to discuss my survey questions?", ok:true, why:"Indirect (“Could we…”), specific (20 minutes, next week, the topic) and easy to answer."},
-     {t:"I want to meet you.", why:"“I want” sounds demanding in English academic email, and there is no topic or time."},
-     {t:"We need to meet ASAP.", why:"“ASAP” sounds like a demand and gives no detail."},
-     {t:"Maybe if it’s possible at some point next week we could perhaps talk about things?", why:"Polite but too vague to act on."}]},
+     {t:"Could we meet for 20 minutes next week to discuss my survey questions?", ok:true, why:"“Could we…” is indirect, so it sounds polite. The request also names the length, the week and the topic, so it’s easy to answer."},
+     {t:"I want to meet you.", why:"“I want” sounds demanding in an academic email in English. The supervisor also doesn’t learn the topic or the time."},
+     {t:"We need to meet ASAP.", why:"“ASAP” sounds like a demand, and the supervisor doesn’t learn what the meeting is about."},
+     {t:"Maybe if it’s possible at some point next week we could perhaps talk about things?", why:"This is polite, but it’s so vague that the supervisor doesn’t know what to answer."}]},
    {id:"e1u3-q35", lesson:"e1u3-l4", level:3, q:"Tomás emailed his lecturer on Monday and has had no reply by Tuesday afternoon. What is the most appropriate next step?", options:[
-     {t:"Wait a few working days, then send a short, polite follow-up", ok:true, why:"Lecturers receive many emails. A polite follow-up after a few working days, referring to his first email, is normal."},
-     {t:"Email again immediately, marked urgent", why:"One day is not long; an “urgent” follow-up can seem demanding."},
-     {t:"Complain to the head of department", why:"Far too soon, and an escalation the situation doesn’t justify."},
+     {t:"Wait a few working days, then send a short, polite follow-up", ok:true, why:"Lecturers get many emails. After a few working days, it’s normal to send a polite follow-up that mentions the first email."},
+     {t:"Email again immediately, marked urgent", why:"One day isn’t long, and a follow-up marked “urgent” can seem demanding."},
+     {t:"Complain to the head of department", why:"It’s far too soon to complain. Tomás has only waited one day."},
      {t:"Write “You didn’t answer my email” in a new message to the lecturer", why:"This sounds like an accusation. “I am writing to follow up on my email of…” is better."}]},
    {id:"e1u3-q36", lesson:"e1u3-l4", level:1, q:"Why is “Friday, March 14” better than “14/3” in an email?", options:[
-     {t:"Number-only dates are read in different orders in different countries", ok:true, why:"Day–month and month–day orders differ, so words avoid confusion."},
-     {t:"Numbers are not allowed in emails", why:"Numbers are fine; the problem is the ambiguous order."},
-     {t:"“14/3” is informal slang", why:"It isn’t slang; it is ambiguous."},
-     {t:"Lecturers can’t read numbers", why:"The issue is the order of day and month, not reading numbers."}]},
+     {t:"Number-only dates are read in different orders in different countries", ok:true, why:"Some countries write the day first and others the month. If you write the month as a word, nobody gets confused."},
+     {t:"Numbers are not allowed in emails", why:"You can use numbers in an email. The problem is that readers may not know which number is the day."},
+     {t:"“14/3” is informal slang", why:"“14/3” isn’t slang. The problem is that people can read it in two ways."},
+     {t:"Lecturers can’t read numbers", why:"Lecturers can read numbers. The problem is the order of the day and the month."}]},
    /* ---- Lesson 5 ---- */
    {id:"e1u3-q37", lesson:"e1u3-l5", level:1, q:"What is the main difference between editing and proofreading?", options:[
-     {t:"Editing improves the writing; proofreading is the final surface check", ok:true, why:"Editing improves paragraphs and sentences; proofreading is the final check for surface errors such as spelling. That is the distinction used in this lesson and in Research Skills."},
-     {t:"They are the same thing", why:"They are different jobs, best done in order."},
-     {t:"Proofreading comes first, and editing is done after it at the very end", why:"Proofreading comes last; edits could introduce new surface errors."},
-     {t:"Editing is only for spelling", why:"Spelling belongs to proofreading."}]},
+     {t:"Editing improves the writing; proofreading is the final surface check", ok:true, why:"When you edit, you improve paragraphs and sentences. When you proofread, you do a last check for surface errors such as spelling. This lesson and Research Skills both use the words this way."},
+     {t:"They are the same thing", why:"They’re two different tasks, and it’s best to do them in the right order."},
+     {t:"Proofreading comes first, and editing is done after it at the very end", why:"Proofreading should be the last step, because editing can bring in new surface errors."},
+     {t:"Editing is only for spelling", why:"You check the spelling when you proofread. Editing is about more than that."}]},
    {id:"e1u3-q38", lesson:"e1u3-l5", level:2, q:"Why check one problem at a time when proofreading?", options:[
-     {t:"Attention is limited, so a focused pass catches more errors", ok:true, why:"Looking for everything at once makes it easy to read past small errors; a pass for one type catches more of that type."},
-     {t:"Because checkers can only find one error per page", why:"That isn’t a property of checkers; the reason is human attention."},
-     {t:"To make proofreading take less time overall", why:"Several passes may take longer; the aim is accuracy."},
-     {t:"Because only one error is allowed in each paragraph of an essay", why:"There is no such rule."}]},
+     {t:"Attention is limited, so a focused pass catches more errors", ok:true, why:"If you look for everything at once, you easily read past small errors. If you look for one type, you find more of that type."},
+     {t:"Because checkers can only find one error per page", why:"Checkers don’t have this limit. The reason has to do with people’s attention."},
+     {t:"To make proofreading take less time overall", why:"Reading a text several times may take longer, but you’ll find more errors."},
+     {t:"Because only one error is allowed in each paragraph of an essay", why:"There’s no such rule about errors in a paragraph."}]},
    {id:"e1u3-q39", lesson:"e1u3-l5", level:2, q:"A grammar checker suggests changing “The results suggest” to “The results prove”. What is the best response?", options:[
-     {t:"Reject it, unless the evidence really is conclusive", ok:true, why:"“Prove” is much stronger than “suggest”. The tool doesn’t know your evidence."},
-     {t:"Accept it, because checkers know academic style well", why:"Checkers can make claims stronger than the evidence."},
-     {t:"Accept it, because shorter words are better", why:"Length isn’t the issue; meaning is."},
-     {t:"Delete the sentence", why:"The original sentence was fine; just keep it."}]},
+     {t:"Reject it, unless the evidence really is conclusive", ok:true, why:"“Prove” is much stronger than “suggest”, and the tool doesn’t know your evidence."},
+     {t:"Accept it, because checkers know academic style well", why:"A checker can make a claim stronger than the evidence allows."},
+     {t:"Accept it, because shorter words are better", why:"The length of the word doesn’t matter here. What matters is what it means."},
+     {t:"Delete the sentence", why:"There was nothing wrong with the original sentence, so keep it."}]},
    {id:"e1u3-q40", lesson:"e1u3-l5", level:1, q:"Which statement about US and UK spelling in academic writing is accurate?", options:[
-     {t:"Both are correct; use one consistently", ok:true, why:"Neither variety is “the correct one”. Use one consistently, unless your course requires one."},
-     {t:"Only US spelling is accepted internationally", why:"UK spelling is widely accepted, as is US spelling."},
-     {t:"Only UK spelling is academic", why:"US spelling is equally academic."},
-     {t:"Mixing them shows a wide vocabulary", why:"Mixing looks careless."}]},
+     {t:"Both are correct; use one consistently", ok:true, why:"US and UK spelling are equally correct. Use one of them all the way through, unless your course asks for a certain one."},
+     {t:"Only US spelling is accepted internationally", why:"UK spelling is widely accepted too, just like US spelling."},
+     {t:"Only UK spelling is academic", why:"US spelling is just as academic as UK spelling."},
+     {t:"Mixing them shows a wide vocabulary", why:"If you mix the two, your text looks careless."}]},
    {id:"e1u3-q41", lesson:"e1u3-l5", level:3, q:"Sione’s course allows AI tools for grammar checking with disclosure. Which use goes beyond that policy?", options:[
-     {t:"Asking an AI tool to write a new paragraph and pasting it into his essay", ok:true, why:"That is content generation, not grammar checking, and presents AI text as his own."},
-     {t:"Asking an AI tool to mark grammar errors in a paragraph he wrote", why:"This is grammar checking, which the policy allows with disclosure."},
-     {t:"Asking an AI tool to check the verb tenses in a sentence he wrote", why:"This is grammar checking of his own writing, which the policy allows with disclosure."},
-     {t:"Disclosing which tool he used for grammar", why:"Disclosure is what the policy requires."}]},
+     {t:"Asking an AI tool to write a new paragraph and pasting it into his essay", ok:true, why:"The tool would write the content here, not check the grammar, and Sione would present AI text as his own."},
+     {t:"Asking an AI tool to mark grammar errors in a paragraph he wrote", why:"This is grammar checking, and the policy allows it with disclosure."},
+     {t:"Asking an AI tool to check the verb tenses in a sentence he wrote", why:"Sione only has the grammar of his own writing checked, and the policy allows this with disclosure."},
+     {t:"Disclosing which tool he used for grammar", why:"The policy asks him to say which tool he used, so this follows the rule."}]},
    {id:"e1u3-q42", lesson:"e1u3-l5", level:2, q:"Which is the best way to use a personal error list?", options:[
-     {t:"Check your draft for each item, one at a time", ok:true, why:"Before submitting, check your draft for each item on the list in turn. A targeted check finds your most frequent errors efficiently."},
-     {t:"Read it once at the start of the year", why:"It only helps if you use it while checking each piece of writing."},
-     {t:"Give it to a tool and accept all its suggestions", why:"Accepting suggestions blindly can introduce new problems."},
-     {t:"Hide it, because errors are embarrassing", why:"Errors are normal; the list is a learning tool."}]},
+     {t:"Check your draft for each item, one at a time", ok:true, why:"Before you submit, go through your draft once for each item on the list. This way, you quickly find the errors that you make most often."},
+     {t:"Read it once at the start of the year", why:"The list only helps if you use it every time you check a text."},
+     {t:"Give it to a tool and accept all its suggestions", why:"If you accept every suggestion without looking, you can get new mistakes in your text."},
+     {t:"Hide it, because errors are embarrassing", why:"Everybody makes errors. The list is there to help you learn from them."}]},
    {id:"e1u3-q43", lesson:"e1u3-l5", level:3, q:"Hana wrote her essay in Japanese and used a translation tool to make the English version. What should she check first?", options:[
-     {t:"Whether her course allows machine translation, then key terms and hedges", ok:true, why:"Translation is a language tool often covered by course policy, and its output can change technical terms or claim strength (hedges)."},
-     {t:"Nothing: translated text is always accurate", why:"Translation tools can choose wrong terms or lose hedges."},
-     {t:"Only the word count", why:"Word count matters, but policy and accuracy matter more."},
-     {t:"Whether the translation sounds more formal and academic than her own English", why:"Formality isn’t the first concern; permission and meaning are."}]},
+     {t:"Whether her course allows machine translation, then key terms and hedges", ok:true, why:"Course policies often have rules about translation tools. A translation can also change technical terms or the strength of a claim, so check the terms and hedges next."},
+     {t:"Nothing: translated text is always accurate", why:"A translation tool can choose the wrong term or lose a hedge."},
+     {t:"Only the word count", why:"The word count matters, but the policy and an accurate translation matter more."},
+     {t:"Whether the translation sounds more formal and academic than her own English", why:"A formal style isn’t the first concern. First Hana should check that the tool is allowed and that the meaning is right."}]},
    {id:"e1u3-q44", lesson:"e1u3-l5", level:3, q:"What did Liang and colleagues (2023) find about AI-writing detectors?", options:[
-     {t:"They often wrongly labeled non-native writers’ essays as AI-generated", ok:true, why:"On average, they labeled more than half of a set of essays by non-native English writers as AI-generated. This is why detector results alone are not reliable proof, and why keeping drafts helps."},
-     {t:"They never make mistakes", why:"The study found many false positives."},
-     {t:"They were most accurate for non-native writers", why:"The opposite: non-native writers’ essays were often misclassified."},
-     {t:"They can reliably detect any kind of plagiarism, including AI-written text", why:"The study tested AI-text detection, and found serious problems."}]},
+     {t:"They often wrongly labeled non-native writers’ essays as AI-generated", ok:true, why:"On average, the detectors labeled more than half of a set of essays by non-native English writers as AI-generated. That’s why a detector’s result alone isn’t reliable proof, and why it helps to keep your drafts."},
+     {t:"They never make mistakes", why:"The detectors did make mistakes. The study found many false positives."},
+     {t:"They were most accurate for non-native writers", why:"The study found the opposite. The detectors often got non-native writers’ essays wrong."},
+     {t:"They can reliably detect any kind of plagiarism, including AI-written text", why:"The study only tested whether the detectors can find AI text, and it found serious problems."}]},
    {id:"e1u3-q45", lesson:"e1u3-l5", level:1, q:"Which technique helps you notice missing or repeated words in your own writing?", options:[
-     {t:"Reading the text aloud slowly, or using text-to-speech", ok:true, why:"Hearing the text makes missing and repeated words stand out."},
-     {t:"Reading it quickly once straight after writing", why:"You tend to read what you meant, not what is on the page."},
-     {t:"Only relying on the spelling checker", why:"Spelling checkers miss many errors, such as a missing “the” or a wrong word that is spelled correctly."},
-     {t:"Making the font smaller", why:"This makes errors harder to see."}]}
+     {t:"Reading the text aloud slowly, or using text-to-speech", ok:true, why:"When you hear the text, you notice words that are missing or repeated."},
+     {t:"Reading it quickly once straight after writing", why:"Right after writing, you tend to read what you meant, not what’s on the page."},
+     {t:"Only relying on the spelling checker", why:"Spelling checkers miss many errors, such as a missing “the” or a wrong word that’s spelled correctly."},
+     {t:"Making the font smaller", why:"If the font is smaller, it’s harder to see errors."}]}
   ]
 });

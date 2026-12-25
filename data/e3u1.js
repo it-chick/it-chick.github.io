@@ -176,54 +176,54 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l1-x1", after:6, type:"sort", q:"Which script is each piece written in?", buckets:["Kanji","Hiragana","Katakana"],
         items:[
-          {t:"[山]{やま} (mountain)", b:0, why:"[山]{やま} is one kanji: a single character that carries the meaning “mountain”. The small やま above it is furigana showing the reading."},
-          {t:"ねこ (cat)", b:1, why:"ね and こ are curvy hiragana. Native words are often written in hiragana while you are learning, and in children’s books."},
-          {t:"テレビ (TV)", b:2, why:"テ, レ and ビ are angular katakana. テレビ is a loanword, short for “television”."},
-          {t:"を (object marker)", b:1, why:"を is a hiragana grammar word. Particles are always written in hiragana."},
-          {t:"ロドリゴ (Rodrigo, a name)", b:2, why:"Names from other languages are written in katakana: ロ, ド, リ and ゴ are angular katakana shapes."},
-          {t:"[本]{ほん} (book)", b:0, why:"[本]{ほん} is a single kanji meaning “book”, read ほん (*hon*)."}
+          {t:"[山]{やま} (mountain)", b:0, why:"[山]{やま} is one kanji, and this single character carries the meaning “mountain”. The small やま above it is furigana, which shows you how to read it."},
+          {t:"ねこ (cat)", b:1, why:"ね and こ have the curvy shapes of hiragana. While you’re learning, and in children’s books, native words like this one are often written in hiragana."},
+          {t:"テレビ (TV)", b:2, why:"テ, レ and ビ have the angular shapes of katakana. テレビ is a loanword that comes from “television”, cut short."},
+          {t:"を (object marker)", b:1, why:"を is a particle, a small grammar word, and particles are always written in hiragana."},
+          {t:"ロドリゴ (Rodrigo, a name)", b:2, why:"Rodrigo isn’t a Japanese name, and names from other languages are written in katakana. You can also tell from the angular shapes of ロ, ド, リ and ゴ."},
+          {t:"[本]{ほん} (book)", b:0, why:"[本]{ほん} is a single kanji that means “book”. You read it ほん (*hon*)."}
         ]
       },
       {id:"e3u1-l1-x2", after:6, type:"mcq", q:"Why is コーヒー (*kōhī*, coffee) written in katakana?",
         options:[
-          {t:"Because it is a loanword, a word Japanese took from another language", ok:true, why:"Katakana’s main job today is writing loanwords and names from other languages. Japan took this word from Dutch or English."},
-          {t:"Because katakana is used for all drinks", why:"Script choice doesn’t depend on the topic. The native word for tea, おちゃ (*ocha*), is written in hiragana or with kanji (お[茶]{ちゃ})."},
-          {t:"Because it is more polite than hiragana", why:"Scripts don’t show politeness. Politeness is shown by word choice and endings such as ～です and ～ます."},
-          {t:"Because katakana is used for words with long vowels", why:"Long vowels appear in all scripts: おかあさん (*okāsan*, mother) is hiragana. Katakana just marks them with a bar, ー."}
+          {t:"Because it is a loanword, a word Japanese took from another language", ok:true, why:"Today, katakana is mainly used for loanwords and for names from other languages. Japanese took this word from Dutch or English."},
+          {t:"Because katakana is used for all drinks", why:"The topic of a word doesn’t decide its script. Tea is a drink too, but the native word おちゃ (*ocha*) is written in hiragana or with kanji (お[茶]{ちゃ})."},
+          {t:"Because it is more polite than hiragana", why:"No script is more polite than another. In Japanese, you show politeness with your choice of words and with endings such as ～です and ～ます."},
+          {t:"Because katakana is used for words with long vowels", why:"You can find long vowels in every script. おかあさん (*okāsan*, mother) has one, and it’s written in hiragana. Katakana just marks them with a bar, ー."}
         ]
       },
       {id:"e3u1-l1-x9", after:6, type:"mcq", say:"コーヒー", q:"Listen. A Japanese writer would usually write this word in which script?", book:"In the app you hear a word: コーヒー (*kōhī*). Which script would a Japanese writer usually use for it?", why:"The word was コーヒー (*kōhī*, coffee).",
         options:[
-          {t:"Katakana", ok:true, why:"You heard *kōhī*, “coffee”, a loanword. Loanwords are usually written in katakana."},
-          {t:"Kanji", why:"Kanji are for words with meaning that came from Chinese or are native Japanese. *Kōhī* is a word Japanese took from Dutch or English."},
-          {t:"Hiragana", why:"Hiragana is mainly for grammar and native words. A loanword like *kōhī* is normally katakana."},
-          {t:"Romaji", why:"Real Japanese texts almost never use romaji, even for loanwords."}
+          {t:"Katakana", ok:true, why:"You heard *kōhī*, which means “coffee”. It’s a loanword, and those are usually written in katakana."},
+          {t:"Kanji", why:"Kanji are used for words that carry meaning, either native Japanese words or words from Chinese. *Kōhī* came into Japanese from Dutch or English."},
+          {t:"Hiragana", why:"Hiragana is mainly used for grammar and native words. *Kōhī* is a loanword, so it’s normally written in katakana."},
+          {t:"Romaji", why:"You’ll almost never see romaji in real Japanese texts, even for loanwords."}
         ]
       },
       {id:"e3u1-l1-x3", after:8, type:"match", q:"Match each script to its main job.",
         pairs:[
-          ["Kanji","Words and stems that carry meaning","Kanji stand for meanings, such as [山]{やま} (mountain) and the [飲]{の} (drink) in [飲]{の}みます."],
-          ["Hiragana","Grammar words and word endings","Particles like は and を, and endings like the みます in [飲]{の}みます, are hiragana."],
-          ["Katakana","Loanwords and names from other languages","コーヒー and names like チェスカ or トビー are written in katakana."],
+          ["Kanji","Words and stems that carry meaning","Each kanji stands for a meaning, such as [山]{やま} (mountain) or the [飲]{の} (drink) in [飲]{の}みます."],
+          ["Hiragana","Grammar words and word endings","Particles like は and を are written in hiragana, and so are endings like the みます in [飲]{の}みます."],
+          ["Katakana","Loanwords and names from other languages","The loanword コーヒー is written in katakana, and so are names like チェスカ or トビー."],
           [
             "Romaji",
             "Signs for visitors, passports and typing",
-            "Romaji is Japanese in Latin letters. Japanese people use it mainly for typing and for international signs."
+            "Romaji is Japanese written in Latin letters. Japanese people use it mainly for typing and for international signs."
           ]
         ]
       },
       {id:"e3u1-l1-x4", after:8, type:"mcq", q:"Which spelling of ふじさん (Mount Fuji) follows Hepburn romaji, the system used in this course?",
         options:[
-          {t:"Fujisan", ok:true, why:"In Hepburn, ふ is *fu* and じ is *ji*."},
-          {t:"Huzisan", why:"This follows the older Kunrei system (ふ = *hu*, じ = *zi*), which Japan’s 1954 rules preferred. The 2025 standard moved to Hepburn-style spellings."},
-          {t:"Fuzisan", why:"Half and half: *fu* is Hepburn, but *zi* is Kunrei. In Hepburn, じ is *ji*."},
-          {t:"Fujissan", why:"There is no doubled *s* in ふじさん. A double consonant in romaji shows a small っ, which this word doesn’t have."}
+          {t:"Fujisan", ok:true, why:"Hepburn writes ふ as *fu* and じ as *ji*, which gives you *Fujisan*."},
+          {t:"Huzisan", why:"This spelling follows the older Kunrei system, where ふ is *hu* and じ is *zi*. Japan’s 1954 rules preferred that system, but the 2025 standard moved to Hepburn-style spellings."},
+          {t:"Fuzisan", why:"This spelling mixes two systems. *Fu* is Hepburn, but *zi* is Kunrei. In Hepburn, じ is *ji*."},
+          {t:"Fujissan", why:"ふじさん has no doubled *s*. When romaji doubles a consonant, it stands for a small っ, and this word doesn’t have one."}
         ]
       },
-      {id:"e3u1-l1-x7", after:11, type:"type", q:"Type the word *hiragana* in hiragana (romaji works too: it turns into kana as you type).", answer:"ひらがな", hint:"Type it one syllable at a time: hi, ra, ga, na.", hint2:"Four kana: ひ・ら・が・な. Check the third one: *ga*, with a *g*.", why:"ひらがな is four kana: ひ (*hi*), ら (*ra*), が (*ga*), な (*na*). You type each syllable and the box writes the kana.", book:"On paper: copy the word ひらがな (*hiragana*) four times, saying each syllable as you write it.",
-        wrongs:[{v:"ひらかな", why:"The third syllable is *ga*, not *ka*. Type *g*: ひらがな."},{v:"ひらな", why:"A syllable is missing. *Hi-ra-ga-na* has four: ひ・ら・が・な."}]
+      {id:"e3u1-l1-x7", after:11, type:"type", q:"Type the word *hiragana* in hiragana (romaji works too: it turns into kana as you type).", answer:"ひらがな", hint:"Type it one syllable at a time: hi, ra, ga, na.", hint2:"Four kana: ひ・ら・が・な. Check the third one: *ga*, with a *g*.", why:"ひらがな has four kana: ひ (*hi*), ら (*ra*), が (*ga*) and な (*na*). You type one syllable at a time, and the box turns it into kana.", book:"On paper: copy the word ひらがな (*hiragana*) four times, saying each syllable as you write it.",
+        wrongs:[{v:"ひらかな", why:"You typed *ka* for the third syllable, but it’s *ga*. Use the letter *g*: ひらがな."},{v:"ひらな", why:"You left out a syllable. *Hi-ra-ga-na* has four of them: ひ・ら・が・な."}]
       },
-      {id:"e3u1-l1-x8", after:11, type:"type", say:"すし", q:"Listen, then type the word you hear in hiragana. Type the romaji; it becomes kana.", answer:"すし", hint:"Two syllables.", hint2:"It’s a food you may know: *su-shi*. In Hepburn, し is *shi*.", wrongs:[{v:"すす", why:"The second syllable is *shi*, not *su*. Type *shi* (or *si*): すし."}], why:"You heard すし (*sushi*): す (*su*) + し (*shi*). On a keyboard, *si* gives し as well.", book:"In the app you hear a word. Here: write *sushi* in hiragana, すし."}
+      {id:"e3u1-l1-x8", after:11, type:"type", say:"すし", q:"Listen, then type the word you hear in hiragana. Type the romaji; it becomes kana.", answer:"すし", hint:"Two syllables.", hint2:"It’s a food you may know: *su-shi*. In Hepburn, し is *shi*.", wrongs:[{v:"すす", why:"You typed *su* twice, but the second syllable is *shi*. Type *shi* (or *si*) to get すし."}], why:"You heard すし (*sushi*), which is す (*su*) + し (*shi*). When you type, *si* gives you し as well.", book:"In the app you hear a word. Here: write *sushi* in hiragana, すし."}
     ],
     apply:{intro:"Set up your keyboard and look at real Japanese with new eyes. These are for you; nobody else needs to see them.", proof:"A Japanese keyboard that turns *aiueo* into あいうえお, and one real line of Japanese with each piece labeled K, H or KA.",
       tasks:[
@@ -400,64 +400,64 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l6-x1", after:2, type:"match", q:"Match each vowel kana to its romaji.",
         pairs:[
-          ["あ","a","あ is the first kana of all: a short “a” as in “father”."],
-          ["い","i","い is a short “ee”: two strokes, the left one with a flick."],
-          ["う","u","う is a short “oo”, with relaxed lips."],
-          ["え","e","え is the “e” of “get”."],
-          ["お","o","お is a short, pure *o*. It looks like あ but has a separate dot."]
+          ["あ","a","あ is the first kana of all. It’s a short “a” that sounds like the one in “father”."],
+          ["い","i","い sounds like a short “ee”. You write it with two strokes, and the left one ends in a flick."],
+          ["う","u","う sounds like a short “oo”, but you keep your lips relaxed."],
+          ["え","e","え sounds like the “e” in “get”."],
+          ["お","o","お is a short, pure *o*. The kana looks a lot like あ, but it has a separate dot."]
         ]
       },
       {id:"e3u1-l6-x2", after:2, type:"mcq", q:"Which English word has a vowel closest to Japanese え (*e*)?",
         options:[
-          {t:"get", ok:true, why:"The *e* of “get” is short and steady, like え."},
-          {t:"day", why:"The vowel in “day” glides from *e* toward *i*. Japanese え stays on one sound."},
+          {t:"get", ok:true, why:"The *e* in “get” is short and stays the same from start to end, just like え."},
+          {t:"day", why:"When you say “day”, the vowel glides from *e* toward *i*. Japanese え stays on one sound."},
           {t:"see", why:"The vowel in “see” is closer to い (*i*)."},
           {t:"cut", why:"The vowel in “cut” is closer to a short あ (*a*)."}
         ]
       },
-      {id:"e3u1-l6-x3", after:5, type:"type", q:"Type *ie* (house) in hiragana.", answer:"いえ", hint:"Two vowel kana, one after the other.", hint2:"*I*, then *e*: い + え.", why:"いえ (*ie*, house) is two vowels, two beats: い + え.", book:"On paper: write *ie* (house) in hiragana. Answer: いえ.",
-        wrongs:[{v:"え", why:"That is only *e*. *Ie* has two beats: い, then え."},{v:"いい", why:"That is *ii*. The second vowel of *ie* is *e*: いえ."}]
+      {id:"e3u1-l6-x3", after:5, type:"type", q:"Type *ie* (house) in hiragana.", answer:"いえ", hint:"Two vowel kana, one after the other.", hint2:"*I*, then *e*: い + え.", why:"いえ (*ie*, house) has two vowels, い and え, and each one gets its own beat.", book:"On paper: write *ie* (house) in hiragana. Answer: いえ.",
+        wrongs:[{v:"え", why:"You typed only *e*. *Ie* has two beats, so type い first and then え."},{v:"いい", why:"You typed *ii*. The second vowel of *ie* is *e*, so the word is いえ."}]
       },
-      {id:"e3u1-l6-x4", after:5, type:"type", say:"あお", q:"Listen, then type the word in hiragana.", answer:"あお", hint:"Two vowels.", hint2:"It starts with the first vowel of all, *a*. Listen for the second one.", why:"You heard あお (*ao*, blue): あ + お. In kanji it is [青]{あお}.", book:"In the app you hear a word. Here: write *ao* (blue) in hiragana. Answer: あお.",
+      {id:"e3u1-l6-x4", after:5, type:"type", say:"あお", q:"Listen, then type the word in hiragana.", answer:"あお", hint:"Two vowels.", hint2:"It starts with the first vowel of all, *a*. Listen for the second one.", why:"You heard あお (*ao*, blue), which is あ + お. In kanji it’s written [青]{あお}.", book:"In the app you hear a word. Here: write *ao* (blue) in hiragana. Answer: あお.",
         wrongs:[
-          {v:"あう", why:"The second vowel is *o*, not *u*. Japanese う is short and relaxed; this one is rounder: お."},
-          {v:"おあ", why:"The order is the other way round: *a*, then *o*."}
+          {v:"あう", why:"The second vowel is *o*, not *u*. Japanese う is short and relaxed, and the vowel you heard is rounder: お."},
+          {v:"おあ", why:"You have the right two vowels in the wrong order. The word starts with *a* and ends with *o*."}
         ]
       },
-      {id:"e3u1-l6-x5", after:5, type:"mcq", say:"うえ", q:"Listen. Which word did you hear?", book:"In the app you hear a word: うえ (*ue*). Which word is it?", why:"The word was うえ (*ue*, above): two vowels, two beats.",
+      {id:"e3u1-l6-x5", after:5, type:"mcq", say:"うえ", q:"Listen. Which word did you hear?", book:"In the app you hear a word: うえ (*ue*). Which word is it?", why:"The word was うえ (*ue*, above). It has two vowels, and each one takes a beat.",
         options:[
-          {t:"うえ (*ue*, above)", ok:true, why:"You heard *u*, then *e*: うえ."},
+          {t:"うえ (*ue*, above)", ok:true, why:"You heard *u* first and then *e*, which makes うえ."},
           {t:"いえ (*ie*, house)", why:"いえ starts with *i*. The word you heard starts with a short, relaxed *u*."},
-          {t:"あい (*ai*, love)", why:"あい is *a*, then *i*. Listen again for the two vowels."},
+          {t:"あい (*ai*, love)", why:"あい is *a* and then *i*. Listen again and pay attention to the two vowels."},
           {t:"いいえ (*iie*, no)", why:"いいえ has three beats, *i-i-e*. The word you heard has two."}
         ]
       },
       {id:"e3u1-l1-x5", after:9, type:"order", q:"Put these rows in [五十音]{ごじゅうおん} (dictionary) order, starting with the first.",
         items:[
-          {t:"あ row (a i u e o)", why:"The vowel row always comes first."},
-          {t:"か row (ka ki ku ke ko)", why:"Then k: a, **ka**, sa, ta, na…"},
-          {t:"さ row (sa shi su se so)", why:"s comes third: a, ka, **sa**."},
-          {t:"な row (na ni nu ne no)", why:"After た (ta) comes な (na): a, ka, sa, ta, **na**."},
-          {t:"ま row (ma mi mu me mo)", why:"After は (ha) comes ま (ma): …na, ha, **ma**."},
-          {t:"ら row (ra ri ru re ro)", why:"Near the end: …ma, ya, **ra**, wa."}
+          {t:"あ row (a i u e o)", why:"The five vowels have a row of their own, and it always comes first."},
+          {t:"か row (ka ki ku ke ko)", why:"The *k* row comes right after the vowels: a, **ka**, sa, ta, na…"},
+          {t:"さ row (sa shi su se so)", why:"The *s* row is the third one: a, ka, **sa**."},
+          {t:"な row (na ni nu ne no)", why:"The な row (na) follows the た row (ta): a, ka, sa, ta, **na**."},
+          {t:"ま row (ma mi mu me mo)", why:"The ま row (ma) follows the は row (ha): …na, ha, **ma**."},
+          {t:"ら row (ra ri ru re ro)", why:"The ら row is near the end of the table: …ma, ya, **ra**, wa."}
         ]
       },
       {id:"e3u1-l6-x6", after:9, type:"order", q:"A Japanese class list is sorted in [五十音]{ごじゅうおん} order. Put these family names in that order, starting with the first.",
         items:[
-          {t:"*Abe*", why:"*A* is the very first sound of the table."},
-          {t:"*Imai*", why:"*I* comes straight after *a* in the vowel row."},
-          {t:"*Ueda*", why:"*U* is the third vowel: a, i, **u**, e, o."},
-          {t:"*Kondō*", why:"The か row (*ka ki ku ke ko*) comes after the whole vowel row."},
-          {t:"*Sasaki*", why:"The さ row comes after the か row."},
-          {t:"*Tanaka*", why:"The た row comes after さ: a, ka, sa, **ta**."}
+          {t:"*Abe*", why:"*Abe* starts with *a*, the very first sound of the table."},
+          {t:"*Imai*", why:"*Imai* starts with *i*, which comes straight after *a* in the vowel row."},
+          {t:"*Ueda*", why:"*Ueda* starts with *u*, the third vowel: a, i, **u**, e, o."},
+          {t:"*Kondō*", why:"*Kondō* starts with *ko*, from the か row (*ka ki ku ke ko*). That row comes after all five vowels."},
+          {t:"*Sasaki*", why:"*Sasaki* starts with *sa*, and the さ row comes after the か row."},
+          {t:"*Tanaka*", why:"*Tanaka* starts with *ta*, and the た row comes after the さ row: a, ka, sa, **ta**."}
         ]
       },
       {id:"e3u1-l6-x7", after:11, type:"mcq", q:"Five days ago you learned a kana. Today you can’t remember it. What is the best next step?",
         options:[
-          {t:"Look at it, say it, and let it come back in the next review", ok:true, why:"Forgetting is part of learning. Each time you relearn a kana you nearly lost, the memory gets stronger. Spaced review brings it back at the right time."},
-          {t:"Start the whole chart again from the beginning", why:"You only need to review what you forgot. Starting again wastes time on kana you already know."},
-          {t:"Stop learning new kana until you never forget any", why:"Some forgetting is normal at every stage. Keep a steady pace and let the reviews handle it."},
-          {t:"Switch to romaji so you don’t have to remember kana", why:"Real Japanese texts don’t use romaji. A forgotten kana is a sign to review, not to give up."}
+          {t:"Look at it, say it, and let it come back in the next review", ok:true, why:"Forgetting is part of learning. Each time you relearn a kana that you nearly lost, you remember it better, and spaced review brings it back at the right time."},
+          {t:"Start the whole chart again from the beginning", why:"You only need to review what you forgot. If you start the whole chart again, you spend time on kana that you already know."},
+          {t:"Stop learning new kana until you never forget any", why:"Everybody forgets some kana, at every stage. Keep a steady pace, and the reviews will bring back the ones you’ve lost."},
+          {t:"Switch to romaji so you don’t have to remember kana", why:"Real Japanese texts don’t use romaji, so you’ll need the kana. If you forget one, it only means that it’s time to review it."}
         ]
       }
     ],
@@ -618,64 +618,64 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l2-x2", after:4, type:"sort", q:"Which row of the [五十音]{ごじゅうおん} table does each kana belong to?", buckets:["か[行]{ぎょう} (k)","さ[行]{ぎょう} (s)","た[行]{ぎょう} (t)"],
         items:[
-          {t:"き (*ki*)", b:0, why:"き is the *i* column of the か row: ka **ki** ku ke ko."},
-          {t:"く (*ku*)", b:0, why:"く is the *u* column of the か row."},
-          {t:"し (*shi*)", b:1, why:"Its romaji starts with “sh”, but し is in the さ row: sa **shi** su se so."},
-          {t:"そ (*so*)", b:1, why:"そ ends the さ row."},
-          {t:"ち (*chi*)", b:2, why:"ち looks like it belongs elsewhere in romaji, but it is in the た row: ta **chi** tsu te to."},
-          {t:"つ (*tsu*)", b:2, why:"つ is the *u* column of the た row."},
-          {t:"す (*su*)", b:1, why:"す is the *u* column of the さ row."},
-          {t:"と (*to*)", b:2, why:"と ends the た row."}
+          {t:"き (*ki*)", b:0, why:"き is in the *i* column of the か row: ka **ki** ku ke ko."},
+          {t:"く (*ku*)", b:0, why:"く is in the か row, in the *u* column."},
+          {t:"し (*shi*)", b:1, why:"Its romaji starts with “sh”, but し still belongs to the さ row: sa **shi** su se so."},
+          {t:"そ (*so*)", b:1, why:"そ is the last kana of the さ row."},
+          {t:"ち (*chi*)", b:2, why:"The romaji *chi* makes ち look as if it belongs somewhere else, but it’s in the た row: ta **chi** tsu te to."},
+          {t:"つ (*tsu*)", b:2, why:"つ is in the た row, in the *u* column."},
+          {t:"す (*su*)", b:1, why:"す is in the さ row, in the *u* column."},
+          {t:"と (*to*)", b:2, why:"と is the last kana of the た row."}
         ]
       },
-      {id:"e3u1-l2-x9", after:4, type:"type", q:"Type *tsukue* (desk) in hiragana.", answer:"つくえ", hint:"Three kana, one for each beat: *tsu-ku-e*.", hint2:"The first kana is つ: type *tsu* (or *tu*).", why:"つくえ (*tsukue*, desk) is つ + く + え. In kanji it is [机]{つくえ}.", book:"On paper: write *tsukue* (desk) in hiragana. Answer: つくえ.",
-        wrongs:[{v:"すくえ", why:"す is *su*. The desk starts with *tsu*, the “ts” of “cats”: つ."},{v:"つくい", why:"The last vowel is *e*, not *i*: つくえ."}]
+      {id:"e3u1-l2-x9", after:4, type:"type", q:"Type *tsukue* (desk) in hiragana.", answer:"つくえ", hint:"Three kana, one for each beat: *tsu-ku-e*.", hint2:"The first kana is つ: type *tsu* (or *tu*).", why:"つくえ (*tsukue*, desk) is made of つ, く and え. In kanji it’s written [机]{つくえ}.", book:"On paper: write *tsukue* (desk) in hiragana. Answer: つくえ.",
+        wrongs:[{v:"すくえ", why:"You typed す, which is *su*. The word for desk starts with *tsu*, like the “ts” in “cats”: つ."},{v:"つくい", why:"You typed *i* at the end, but the last vowel is *e*: つくえ."}]
       },
       {id:"e3u1-l2-x12", after:4, type:"match", q:"Match each kana to its Hepburn romaji.",
         pairs:[
-          ["さ","sa","さ starts the さ row: *sa*."],
-          ["し","shi","し is in the さ row, but its sound is close to “she”: *shi*."],
-          ["ち","chi","ち is in the た row and sounds like the start of “cheese”: *chi*."],
-          ["つ","tsu","つ is “ts” as in “cats”, plus *u*: *tsu*."],
-          ["ぬ","nu","ぬ starts with crossed strokes and ends in a loop: *nu*."],
-          ["ね","ne","ね starts with a straight line down and ends in a loop: *ne*."]
+          ["さ","sa","さ is read *sa*, and it’s the first kana of the さ row."],
+          ["し","shi","し is in the さ row, but it sounds close to “she”, so it’s written *shi*."],
+          ["ち","chi","ち is in the た row and sounds like the start of “cheese”, so it’s written *chi*."],
+          ["つ","tsu","つ is the “ts” from “cats” with a *u* after it: *tsu*."],
+          ["ぬ","nu","ぬ is *nu*. It starts with crossed strokes and ends in a loop."],
+          ["ね","ne","ね is *ne*. It starts with a straight line down and ends in a loop."]
         ]
       },
-      {id:"e3u1-l2-x10", after:4, type:"type", say:"ちかてつ", q:"Listen, then type the word in hiragana.", answer:"ちかてつ", hint:"Four beats.", hint2:"It starts with the sound in “cheese” and ends with the “ts” sound: *chi-ka-te-tsu*.", why:"You heard ちかてつ (*chikatetsu*, subway): ち・か・て・つ. In kanji it is [地下鉄]{ちかてつ}.", book:"In the app you hear a word. Here: write *chikatetsu* (subway) in hiragana. Answer: ちかてつ.",
+      {id:"e3u1-l2-x10", after:4, type:"type", say:"ちかてつ", q:"Listen, then type the word in hiragana.", answer:"ちかてつ", hint:"Four beats.", hint2:"It starts with the sound in “cheese” and ends with the “ts” sound: *chi-ka-te-tsu*.", why:"You heard ちかてつ (*chikatetsu*, subway), which has four kana: ち・か・て・つ. In kanji it’s written [地下鉄]{ちかてつ}.", book:"In the app you hear a word. Here: write *chikatetsu* (subway) in hiragana. Answer: ちかてつ.",
         wrongs:[
-          {v:"しかてつ", why:"The first sound is *chi*, as in “cheese”, not *shi*: ちかてつ."},
-          {v:"ちかてす", why:"The last sound is *tsu*, with the “ts” of “cats”: つ, not す."}
+          {v:"しかてつ", why:"You typed *shi* at the start, but the first sound is *chi*, as in “cheese”: ちかてつ."},
+          {v:"ちかてす", why:"You typed す at the end, but the last sound is *tsu*, with the “ts” of “cats”: つ."}
         ]
       },
       {id:"e3u1-l2-x11", after:4, type:"mcq", say:"くつ", q:"Listen. Which word did you hear?", book:"In the app you hear a word: くつ (*kutsu*). Which word is it?", why:"The word was くつ (*kutsu*, shoes).",
         options:[
-          {t:"くつ (*kutsu*, shoes)", ok:true, why:"The second sound has the “ts” of “cats”: つ."},
+          {t:"くつ (*kutsu*, shoes)", ok:true, why:"The second sound starts with the “ts” of “cats”, so it’s つ."},
           {t:"くち (*kuchi*, mouth)", why:"くち ends in *chi*, as in “cheese”. The word you heard ends in *tsu*."},
-          {t:"くさ (*kusa*, grass)", why:"くさ ends in *sa*. Listen for the vowel *u* at the end."},
+          {t:"くさ (*kusa*, grass)", why:"くさ ends in *sa*. Listen again for the *u* at the end of the word."},
           {t:"かつ (*katsu*, to win)", why:"かつ starts with *ka*. The word you heard starts with *ku*."}
         ]
       },
       {id:"e3u1-l2-x7", after:7, type:"mcq", q:"How do you read さかな (fish)?",
         options:[
-          {t:"*sakana*", ok:true, why:"さ *sa*, か *ka*, な *na*."},
-          {t:"*sakama*", why:"The last kana is な (*na*), not ま (*ma*). ま has two cross strokes and a loop at the bottom."},
-          {t:"*chikana*", why:"The first kana is さ (*sa*), not ち (*chi*). The bottom of さ opens to the right; ち bulges to the right."},
+          {t:"*sakana*", ok:true, why:"The three kana are さ (*sa*), か (*ka*) and な (*na*)."},
+          {t:"*sakama*", why:"The last kana is な (*na*), not ま (*ma*). You can recognize ま by its two cross strokes and the loop at the bottom."},
+          {t:"*chikana*", why:"The first kana is さ (*sa*), not ち (*chi*). The bottom of さ opens to the right, while the bottom of ち bulges to the right."},
           {t:"*kisana*", why:"The first kana has one cross stroke, so it is さ (*sa*). き (*ki*) has two."}
         ]
       },
       {id:"e3u1-l2-x13", after:7, type:"spot", q:"Dewi copied six words from her flashcards, but some kana are wrong. Tap the words that don’t match their romaji.", ask:"has a wrong kana",
         parts:[
-          {t:"すき = *suki*", flag:false, why:"No mistake: す (*su*) + き (*ki*, two cross strokes)."},
+          {t:"すき = *suki*", flag:false, why:"Dewi copied this one well. す is *su*, and き is *ki*, with its two cross strokes."},
           " · ",
-          {t:"ちか = *saka*", flag:true, why:"ち is *chi*, with a bottom that bulges to the right. *Saka* (slope) needs さ: さか."},
+          {t:"ちか = *saka*", flag:true, why:"ち is *chi*, and its bottom bulges to the right. For *saka* (slope), Dewi needs さ: さか."},
           " · ",
-          {t:"ねこ = *neko*", flag:false, why:"No mistake: ね (straight line, then a loop) + こ."},
+          {t:"ねこ = *neko*", flag:false, why:"Dewi’s card is right. ね has a straight line and then a loop, and こ is *ko*."},
           " · ",
-          {t:"いぬ = *ine*", flag:true, why:"ぬ (crossed strokes, then a loop) is *nu*. This card says いぬ, *inu* (dog). For *ine* (rice plant) she needs ね: いね."},
+          {t:"いぬ = *ine*", flag:true, why:"ぬ has crossed strokes and then a loop, and it’s read *nu*. So this card says いぬ, *inu* (dog). For *ine* (rice plant), Dewi needs ね: いね."},
           " · ",
-          {t:"さけ = *kike*", flag:true, why:"さ has one cross stroke, so it is *sa*: さけ is *sake*. *Kike* would start with き, which has two."},
+          {t:"さけ = *kike*", flag:true, why:"さ has one cross stroke and is read *sa*, so さけ is *sake*. *Kike* would start with き, which has two cross strokes."},
           " · ",
-          {t:"くに = *kuni*", flag:false, why:"No mistake: く + に (*ni*, with the extra line on the left)."}
+          {t:"くに = *kuni*", flag:false, why:"This card matches its romaji. く is *ku*, and に is *ni*, with the extra line on the left."}
         ]
       }
     ],
@@ -817,70 +817,70 @@ ICA.addUnit({
       }
     ],
     try:[
-      {id:"e3u1-l2-x8", after:4, type:"type", q:"Listen, then type the word in hiragana.", book:"In the app you hear the word. Here: write *sakura* (cherry blossom) in hiragana.", say:"さくら", answer:"さくら", hint:"Three kana. Type the romaji you hear; it turns into hiragana as you type.", wrongs:[{v:"さくろ", why:"The last sound is *ra* (ら), not *ro* (ろ). Listen to the vowel at the end."}], why:"さくら (*sakura*, cherry blossom) is さ + く + ら: one kana from each of the さ, か and ら rows."},
+      {id:"e3u1-l2-x8", after:4, type:"type", q:"Listen, then type the word in hiragana.", book:"In the app you hear the word. Here: write *sakura* (cherry blossom) in hiragana.", say:"さくら", answer:"さくら", hint:"Three kana. Type the romaji you hear; it turns into hiragana as you type.", wrongs:[{v:"さくろ", why:"You typed *ro* (ろ) at the end, but the last sound is *ra* (ら). Listen to the vowel at the end."}], why:"さくら (*sakura*, cherry blossom) is さ + く + ら. It has one kana from each of the さ, か and ら rows."},
       {id:"e3u1-l2-x5", after:4, type:"spot", q:"A classmate wrote the Hepburn romaji for each word. Tap the romaji spellings that are wrong.", ask:"is wrong",
         parts:[
           "すし = ",
-          {t:"sushi", flag:false, why:"No mistake: す is *su*, し is *shi*."},
+          {t:"sushi", flag:false, why:"This spelling is fine, because す is *su* and し is *shi*."},
           " · しお (salt) = ",
-          {t:"sio", flag:true, why:"In Hepburn, し is *shi*, so しお is *shio*. *Sio* is the older Kunrei spelling."},
+          {t:"sio", flag:true, why:"In Hepburn, し is *shi*, so しお is written *shio*. *Sio* is the older Kunrei spelling."},
           " · ちかてつ = ",
-          {t:"chikatetsu", flag:false, why:"No mistake: ち *chi*, か *ka*, て *te*, つ *tsu*."},
+          {t:"chikatetsu", flag:false, why:"All four kana are spelled correctly here: ち is *chi*, か is *ka*, て is *te* and つ is *tsu*."},
           " · ふね (ship) = ",
           {t:"hune", flag:true, why:"ふ is *fu* in Hepburn, so ふね is *fune*. *Hune* is the Kunrei spelling."},
           " · はな = ",
-          {t:"hana", flag:false, why:"No mistake: inside a word, は keeps its normal sound *ha*."},
+          {t:"hana", flag:false, why:"This spelling is fine. Inside a word, は keeps its normal sound, *ha*."},
           " · つき (moon) = ",
           {t:"tuki", flag:true, why:"つ is *tsu* in Hepburn, so つき is *tsuki*. *Tuki* is the Kunrei spelling."},
           " · ひと (person) = ",
-          {t:"hito", flag:false, why:"No mistake: ひ is *hi*, と is *to*."}
+          {t:"hito", flag:false, why:"This spelling is fine, because ひ is *hi* and と is *to*."}
         ]
       },
       {id:"e3u1-l2-x6", after:4, type:"order", q:"Put these words in [五十音]{ごじゅうおん} (dictionary) order, as a Japanese dictionary would list them.",
         items:[
           {t:"あさ (*asa*, morning)", why:"あ is the very first kana, so あさ comes first."},
-          {t:"いぬ (*inu*, dog)", why:"い comes straight after あ in the vowel row."},
-          {t:"かさ (*kasa*, umbrella)", why:"The か row comes after the vowel row."},
-          {t:"ねこ (*neko*, cat)", why:"ね is in the な row, which comes after さ and た."},
-          {t:"はな (*hana*, flower)", why:"The は row comes after the な row."},
-          {t:"やま (*yama*, mountain)", why:"The や row comes after は and ま, near the end."}
+          {t:"いぬ (*inu*, dog)", why:"いぬ starts with い, which comes straight after あ in the vowel row."},
+          {t:"かさ (*kasa*, umbrella)", why:"かさ starts with か, and the か row comes right after the vowel row."},
+          {t:"ねこ (*neko*, cat)", why:"ねこ starts with ね from the な row. That row comes after さ and た."},
+          {t:"はな (*hana*, flower)", why:"はな starts with は, and the は row comes after the な row."},
+          {t:"やま (*yama*, mountain)", why:"やま starts with や. The や row is near the end, after は and ま."}
         ]
       },
       {id:"e3u1-l7-x2", after:4, type:"mcq", say:"ふゆ", q:"Listen. Which season did you hear?", book:"In the app you hear a word: ふゆ (*fuyu*). Which season is it?", why:"The word was ふゆ (*fuyu*, winter). The four seasons are はる, なつ, あき and ふゆ.",
         options:[
-          {t:"ふゆ (*fuyu*, winter)", ok:true, why:"It starts with the soft ふ, made with the lips only, then ゆ."},
+          {t:"ふゆ (*fuyu*, winter)", ok:true, why:"The word starts with the soft ふ, which you make with your lips only. After that you hear ゆ."},
           {t:"はる (*haru*, spring)", why:"はる starts with *ha* and ends with the tapped *ru*. The word you heard starts with *fu*."},
-          {t:"なつ (*natsu*, summer)", why:"なつ starts with *na* and ends with the “ts” of つ."},
+          {t:"なつ (*natsu*, summer)", why:"なつ starts with *na* and ends with つ, which has the “ts” of “cats”."},
           {t:"あき (*aki*, autumn)", why:"あき starts with a vowel, *a*. The word you heard starts with ふ."}
         ]
       },
       {id:"e3u1-l2-x1", after:4, type:"match", q:"Match each hiragana to its Hepburn romaji.",
         pairs:[
           ["し","shi","し is in the さ row, but Hepburn writes it *shi*, close to English “she”."],
-          ["ち","chi","ち is in the た row and sounds like the start of “cheese”: *chi*."],
-          ["つ","tsu","つ is “ts” as in “cats”, plus *u*: *tsu*."],
-          ["ふ","fu","ふ is in the は row, said with lips almost touching: *fu*."],
-          ["を","wo","を is only used as a particle. This course writes it *wo*, as you type it; it is said *o*."],
-          ["ん","n","ん is the consonant on its own, with a full beat. Romaji writes it *n*."]
+          ["ち","chi","ち belongs to the た row and sounds like the start of “cheese”, so it’s written *chi*."],
+          ["つ","tsu","つ sounds like the “ts” in “cats” with a *u* after it: *tsu*."],
+          ["ふ","fu","ふ is in the は row. You say it with your lips almost touching, and it’s written *fu*."],
+          ["を","wo","を is only used as a particle. You say it *o*, but this course writes it *wo* because that’s how you type it."],
+          ["ん","n","ん is a consonant with no vowel, and it takes a full beat. In romaji it’s written *n*."]
         ]
       },
       {id:"e3u1-l2-x3", after:7, type:"mcq", q:"In これは ほんです (“This is a book”), how do you say the は that comes after これ?",
         options:[
-          {t:"*wa*", ok:true, why:"Here は is the particle that marks the topic, “as for this…”, so it is said *wa*: *kore wa hon desu*."},
-          {t:"*ha*", why:"は is *ha* inside ordinary words, like はな (*hana*). As a particle it is always *wa*."},
-          {t:"*ho*", why:"*Ho* is ほ, a different kana with an extra line on top."},
-          {t:"*e*", why:"*E* is how the particle へ is said. The particle は is *wa*."}
+          {t:"*wa*", ok:true, why:"Here は is the particle that marks the topic (“as for this…”), so you say *wa*: *kore wa hon desu*."},
+          {t:"*ha*", why:"は is *ha* inside ordinary words, like はな (*hana*). When it’s a particle, you always say *wa*."},
+          {t:"*ho*", why:"*Ho* is ほ, which is a different kana. It has an extra line on top."},
+          {t:"*e*", why:"*E* is how you say the particle へ. The particle は is said *wa*."}
         ]
       },
-      {id:"e3u1-l7-x1", after:7, type:"type", q:"Type *kore wa* (“as for this…”, the start of a sentence) in hiragana. Write the particle the standard way.", answer:"これは", hint:"The particle is said *wa* but written with a different kana.", hint2:"The topic particle is written with the kana for *ha*: type *koreha*.", why:"これは (*kore wa*): the particle is written は and said *wa*. On a keyboard you type *ha* to get it.", book:"On paper: write *kore wa* in hiragana, with the particle spelled the standard way. Answer: これは.",
-        wrongs:[{v:"これわ", why:"That matches the sound, but the particle is written は, the kana for *ha*: これは. Type *koreha*."}]
+      {id:"e3u1-l7-x1", after:7, type:"type", q:"Type *kore wa* (“as for this…”, the start of a sentence) in hiragana. Write the particle the standard way.", answer:"これは", hint:"The particle is said *wa* but written with a different kana.", hint2:"The topic particle is written with the kana for *ha*: type *koreha*.", why:"In これは (*kore wa*), the particle is written は but said *wa*. On a keyboard, you type *ha* to get it.", book:"On paper: write *kore wa* in hiragana, with the particle spelled the standard way. Answer: これは.",
+        wrongs:[{v:"これわ", why:"You spelled it the way it sounds, but this particle is written は, the kana for *ha*: これは. Type *koreha*."}]
       },
       {id:"e3u1-l2-x4", after:8, type:"mcq", q:"Which kana is *ne*, as in ねこ (*neko*, cat)?",
         options:[
-          {t:"ね", ok:true, why:"ね ends in a loop, like a cat’s curled tail."},
-          {t:"れ", why:"れ (*re*) has the same left stroke, but it ends with a kick out to the right, not a loop."},
-          {t:"わ", why:"わ (*wa*) has the same left stroke, but it ends in a round curve with no loop."},
-          {t:"ぬ", why:"ぬ (*nu*) has a loop too, but its left part is a crossed stroke, not a straight vertical line."}
+          {t:"ね", ok:true, why:"ね ends in a loop. You can picture it as a cat’s curled tail."},
+          {t:"れ", why:"れ (*re*) has the same left stroke, but it doesn’t end in a loop. It kicks out to the right."},
+          {t:"わ", why:"わ (*wa*) has the same left stroke, but it ends in a round curve without a loop."},
+          {t:"ぬ", why:"ぬ (*nu*) has a loop too, but its left part is a crossed stroke. In ね, that part is a straight vertical line."}
         ]
       }
     ],
@@ -1052,56 +1052,56 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l3-x1", after:3, type:"match", q:"Add the mark and match the new kana.",
         pairs:[
-          ["か + ゛","が (ga)","The dakuten makes *k* voiced: *g*."],
-          ["し + ゛","じ (ji)","し (*shi*) with dakuten is じ (*ji*), not “zi” in Hepburn."],
-          ["つ + ゛","づ (zu)","つ (*tsu*) with dakuten is づ, said *zu*, the same as ず."],
-          ["ひ + ゛","び (bi)","On the は row, the dakuten gives *b*: ひ → び."],
-          ["ひ + ゜","ぴ (pi)","The handakuten (small circle) turns *h* into *p*: ひ → ぴ."],
-          ["ほ + ゜","ぽ (po)","ほ with the small circle is ぽ, *po*."]
+          ["か + ゛","が (ga)","The two strokes, called dakuten, make the *k* voiced, so it becomes *g*."],
+          ["し + ゛","じ (ji)","When し (*shi*) gets a dakuten, it becomes じ. Hepburn writes that *ji*, not “zi”."],
+          ["つ + ゛","づ (zu)","When つ (*tsu*) gets a dakuten, it becomes づ. You say it *zu*, the same as ず."],
+          ["ひ + ゛","び (bi)","In the は row, the dakuten turns *h* into *b*, so ひ becomes び."],
+          ["ひ + ゜","ぴ (pi)","The small circle, called handakuten, turns *h* into *p*, so ひ becomes ぴ."],
+          ["ほ + ゜","ぽ (po)","With the small circle, ほ (*ho*) becomes ぽ (*po*)."]
         ]
       },
-      {id:"e3u1-l1-x6", after:3, type:"number", q:"There are 46 basic hiragana. Adding the two marks gives 20 voiced kana with ゛ (が, ざ, だ, ば rows) and 5 with ゜ (ぱ row). How many hiragana is that altogether, not counting combinations such as きゃ?", answer:71, tol:0, unit:"hiragana", why:"46 basic kana + 20 with ゛ + 5 with ゜ = 71.",
+      {id:"e3u1-l1-x6", after:3, type:"number", q:"There are 46 basic hiragana. Adding the two marks gives 20 voiced kana with ゛ (が, ざ, だ, ば rows) and 5 with ゜ (ぱ row). How many hiragana is that altogether, not counting combinations such as きゃ?", answer:71, tol:0, unit:"hiragana", why:"There are 46 basic kana, 20 with ゛ and 5 with ゜, so you add 46 + 20 + 5 = 71.",
         wrongs:[
-          {v:50, tol:0, why:"50 is the number of places in the [五十音]{ごじゅうおん} grid (“fifty sounds”), not the number of kana in use. Start from 46 and add the 25 marked kana."},
+          {v:50, tol:0, why:"The [五十音]{ごじゅうおん} grid (“fifty sounds”) has 50 places, but not all of them are in use. Start from the 46 basic kana and add the 25 marked ones."},
           {v:66, tol:0, why:"You added the 20 voiced kana but forgot the 5 with ゜ (ぱ ぴ ぷ ぺ ぽ)."},
-          {v:51, tol:0, why:"You added only the 5 kana with ゜. Add the 20 with ゛ as well."}
+          {v:51, tol:0, why:"You added only the 5 kana with ゜. The 20 kana with ゛ count as well."}
         ]
       },
       {id:"e3u1-l3-x11", after:3, type:"type", q:"Type *kagi* (key) in hiragana.", answer:"かぎ", hint:"The second consonant is voiced: *g*, not *k*.", hint2:"き with the two strokes ゛ is ぎ. Type *ka*, then *gi*.", why:"かぎ (*kagi*, key) is か + ぎ. The two strokes ゛ turn き (*ki*) into ぎ (*gi*).", book:"On paper: write *kagi* (key) in hiragana. Answer: かぎ.",
         wrongs:[
-          {v:"かき", why:"かき (*kaki*) is a persimmon. The key has a voiced second consonant: ぎ, with ゛."},
-          {v:"がき", why:"The ゛ belongs on the second kana, not the first: か + ぎ."}
+          {v:"かき", why:"You typed かき (*kaki*), which is a persimmon. In the word for key, the second consonant is voiced, so you need ぎ, with ゛."},
+          {v:"がき", why:"You put the ゛ on the first kana, but it belongs on the second one: か + ぎ."}
         ]
       },
-      {id:"e3u1-l3-x13", after:3, type:"mcq", say:"ぶた", q:"Listen. Which word did you hear?", book:"In the app you hear a word: ぶた (*buta*). Which word is it?", why:"The word was ぶた (*buta*, pig): ふ + ゛ = ぶ.",
+      {id:"e3u1-l3-x13", after:3, type:"mcq", say:"ぶた", q:"Listen. Which word did you hear?", book:"In the app you hear a word: ぶた (*buta*). Which word is it?", why:"The word was ぶた (*buta*, pig). It starts with ぶ, which is ふ with ゛.",
         options:[
-          {t:"ぶた (*buta*, pig)", ok:true, why:"The first consonant is a voiced *b*: ぶ, with ゛."},
+          {t:"ぶた (*buta*, pig)", ok:true, why:"The word starts with a voiced *b*, so the first kana is ぶ, with ゛."},
           {t:"ふた (*futa*, lid)", why:"ふた starts with the soft, breathy *f* of ふ. The word you heard starts with a voiced *b*."},
           {t:"ふだ (*fuda*, a tag or card)", why:"In ふだ the ゛ is on the second kana, *da*. In the word you heard, the second sound is a plain *ta*."}
         ]
       },
       {id:"e3u1-l3-x8", after:3, type:"mcq", q:"Which is the standard spelling of *tsuzuku* (to continue)?",
         options:[
-          {t:"つづく", ok:true, why:"When つ repeats and the second one is voiced, the rules use づ: つづく."},
-          {t:"つずく", why:"ず sounds the same, but this is a repeated つ sound, so the rules use づ."},
-          {t:"づづく", why:"Only the second つ is voiced. The word starts with a plain つ (*tsu*)."},
-          {t:"つすく", why:"す (*su*) has no dakuten, so this would be *tsusuku*. The sound is *zu*."}
+          {t:"つづく", ok:true, why:"When つ repeats and the second one is voiced, the spelling rules use づ: つづく."},
+          {t:"つずく", why:"ず sounds the same, but here a つ sound is repeated, and the rules use づ for that."},
+          {t:"づづく", why:"Only the second つ is voiced. The word starts with an ordinary つ (*tsu*)."},
+          {t:"つすく", why:"す (*su*) has no dakuten, so you’d read this *tsusuku*. The sound you need is *zu*."}
         ]
       },
       {id:"e3u1-l3-x14", after:6, type:"sort", q:"One beat or two? Sort each pair of kana.", buckets:["One beat (small kana)","Two beats (full-size kana)"],
         items:[
-          {t:"きゃ", b:0, why:"Small ゃ joins き: one sound, *kya*."},
-          {t:"きや", b:1, why:"Full-size や is a beat of its own: *ki-ya*."},
-          {t:"しゅ", b:0, why:"Small ゅ joins し: *shu*, one beat."},
-          {t:"しゆ", b:1, why:"Full-size ゆ: *shi-yu*, two beats."},
-          {t:"ちょ", b:0, why:"Small ょ joins ち: *cho*, one beat."},
-          {t:"ちよ", b:1, why:"Full-size よ: *chi-yo*, two beats."}
+          {t:"きゃ", b:0, why:"The small ゃ blends with き into one sound, *kya*, so this is one beat."},
+          {t:"きや", b:1, why:"This や is full size, so it gets a beat of its own: *ki-ya*."},
+          {t:"しゅ", b:0, why:"The small ゅ blends with し, and you say *shu* in one beat."},
+          {t:"しゆ", b:1, why:"This ゆ is full size, so you say *shi-yu* in two beats."},
+          {t:"ちょ", b:0, why:"The small ょ blends with ち, and you say *cho* in one beat."},
+          {t:"ちよ", b:1, why:"This よ is full size, so you say *chi-yo* in two beats."}
         ]
       },
-      {id:"e3u1-l3-x12", after:8, type:"type", say:"でんしゃ", q:"Listen, then type the word in hiragana. Listen for the blended sound at the end.", answer:"でんしゃ", hint:"Three beats. The last one is a blended sound.", hint2:"*De-n-sha*. For the last beat, type *sha* (or *sya*).", why:"You heard でんしゃ (*densha*, train): で・ん・しゃ. しゃ is one beat, written with a small ゃ.", book:"In the app you hear a word. Here: write *densha* (train) in hiragana. Answer: でんしゃ.",
+      {id:"e3u1-l3-x12", after:8, type:"type", say:"でんしゃ", q:"Listen, then type the word in hiragana. Listen for the blended sound at the end.", answer:"でんしゃ", hint:"Three beats. The last one is a blended sound.", hint2:"*De-n-sha*. For the last beat, type *sha* (or *sya*).", why:"You heard でんしゃ (*densha*, train), which is で・ん・しゃ. The last part, しゃ, is one beat and has a small ゃ.", book:"In the app you hear a word. Here: write *densha* (train) in hiragana. Answer: でんしゃ.",
         wrongs:[
-          {v:"でんしや", why:"A full-size や makes two beats, *shi-ya*. The word has one blended beat at the end, *sha*: small ゃ, でんしゃ."},
-          {v:"てんしゃ", why:"The first consonant is voiced, *d*: で, with ゛."}
+          {v:"でんしや", why:"You typed a full-size や, which makes two beats, *shi-ya*. The word ends in one blended beat, *sha*, so it needs a small ゃ: でんしゃ."},
+          {v:"てんしゃ", why:"The word starts with a voiced *d*, so the first kana is で, with ゛."}
         ]
       }
     ],
@@ -1255,71 +1255,71 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l3-x2", after:2, type:"mcq", q:"Which spelling is *kitte* (postage stamp)?",
         options:[
-          {t:"きって", ok:true, why:"The small っ makes a one-beat pause before *t*, which romaji shows as *tt*: *ki-(pause)-te*."},
-          {t:"きつて", why:"With a full-size つ, this would be read *kitsute*, three full kana. The pause needs a small っ."},
-          {t:"きいて", why:"This is *kiite*, with a long *i*. A long vowel is not the same as a pause before a consonant."},
-          {t:"きて", why:"This is *kite*, with no pause at all. It has two beats; *kitte* has three."}
+          {t:"きって", ok:true, why:"The small っ is a pause of one beat before the *t*. Romaji shows it as *tt*: *ki-(pause)-te*."},
+          {t:"きつて", why:"This つ is full size, so you’d read the word *kitsute*, with three full kana. For the pause you need a small っ."},
+          {t:"きいて", why:"This is *kiite*, with a long *i*. In *kitte* the vowel is short, and there’s a pause before the consonant."},
+          {t:"きて", why:"This is *kite*, which has no pause and only two beats. *Kitte* has three."}
         ]
       },
-      {id:"e3u1-l3-x9", after:2, type:"type", q:"Listen, then type the word in hiragana. Listen for the short pause.", book:"In the app you hear the word. Here: write *kitte* (stamp) in hiragana.", say:"きって", answer:"きって", hint:"Double the consonant after the pause (tt) to get the small っ.", why:"きって (*kitte*, stamp) has a small っ: the pause before て counts as a beat of its own. On a keyboard you get it by doubling the next consonant: kitte.",
-        wrongs:[{v:"きて", why:"That is two beats, *ki-te*. The word you heard has a pause before て: three beats, き・っ・て, written with a small っ."}]
+      {id:"e3u1-l3-x9", after:2, type:"type", q:"Listen, then type the word in hiragana. Listen for the short pause.", book:"In the app you hear the word. Here: write *kitte* (stamp) in hiragana.", say:"きって", answer:"きって", hint:"Double the consonant after the pause (tt) to get the small っ.", why:"きって (*kitte*, stamp) has a small っ, and the pause before て counts as a beat of its own. To type it, double the next consonant: kitte.",
+        wrongs:[{v:"きて", why:"You typed two beats, *ki-te*. The word you heard also has a pause before て. That makes three beats, き・っ・て, and the pause is written with a small っ."}]
       },
-      {id:"e3u1-l3-x10", after:5, type:"type", q:"Listen, then type the word in hiragana. Count the beats.", book:"In the app you hear the word. Here: write *okaasan* (mother) in hiragana.", say:"おかあさん", answer:"おかあさん", hint:"Five beats. The long vowel after か is written with its own kana.", wrongs:[{v:"おかさん", why:"That drops the long vowel. The *a* after か is held for a whole beat, written あ: お・か・あ・さ・ん."}], why:"おかあさん (*okaasan*, mother) has five beats: お・か・あ・さ・ん. In hiragana a long *a* is written with an extra あ."},
+      {id:"e3u1-l3-x10", after:5, type:"type", q:"Listen, then type the word in hiragana. Count the beats.", book:"In the app you hear the word. Here: write *okaasan* (mother) in hiragana.", say:"おかあさん", answer:"おかあさん", hint:"Five beats. The long vowel after か is written with its own kana.", wrongs:[{v:"おかさん", why:"You left out the long vowel. The *a* after か lasts one more beat, and you write that beat as あ: お・か・あ・さ・ん."}], why:"おかあさん (*okaasan*, mother) has five beats: お・か・あ・さ・ん. In hiragana, you write a long *a* with an extra あ."},
       {id:"e3u1-l8-x2", after:5, type:"mcq", say:"ゆうき", q:"Listen. Did you hear “snow” or “courage”?", book:"In the app you hear a word: ゆうき (*yūki*). Is it “snow” or “courage”?", why:"The word was ゆうき (*yūki*, courage). ゆき (snow) is one beat shorter.",
         options:[
-          {t:"ゆうき (*yūki*, courage)", ok:true, why:"The first vowel is held for two beats: ゆ・う・き, three beats in all."},
-          {t:"ゆき (*yuki*, snow)", why:"ゆき has two short beats, ゆ・き. The word you heard has a long *ū*."}
+          {t:"ゆうき (*yūki*, courage)", ok:true, why:"The first vowel lasts two beats, so the word has three beats in all: ゆ・う・き."},
+          {t:"ゆき (*yuki*, snow)", why:"ゆき has only two beats, ゆ・き, and both are short. The word you heard has a long *ū*."}
         ]
       },
       {id:"e3u1-l3-x3", after:7, type:"sort", q:"Each word has a long *ō*. Is it spelled with おう or with おお in hiragana?", buckets:["Spelled with おう","Spelled with おお"],
         items:[
-          {t:"*otōsan* (father)", b:0, why:"おとうさん: like most long *o* sounds, it is spelled with う."},
-          {t:"*ōkii* (big)", b:1, why:"おおきい is one of the short list of common words spelled with お."},
-          {t:"*arigatō* (thank you)", b:0, why:"ありがとう: the usual おう spelling."},
-          {t:"*kōri* (ice)", b:1, why:"こおり is on the おお list, with おおきい, おおい, とおい, とおる and とお."},
-          {t:"*kōkō* (high school)", b:0, why:"こうこう: both long vowels use the usual う."},
-          {t:"*tōi* (far)", b:1, why:"とおい is on the おお list."},
-          {t:"*benkyō* (study)", b:0, why:"べんきょう: the long *o* after きょ is spelled with う."}
+          {t:"*otōsan* (father)", b:0, why:"*Otōsan* is spelled with う, like most words with a long *o*: おとうさん."},
+          {t:"*ōkii* (big)", b:1, why:"There’s a short list of common words that spell the long *ō* with お, and おおきい is one of them."},
+          {t:"*arigatō* (thank you)", b:0, why:"*Arigatō* has the usual spelling with おう: ありがとう."},
+          {t:"*kōri* (ice)", b:1, why:"こおり is one of the few words with おお. The others on the list are おおきい, おおい, とおい, とおる and とお."},
+          {t:"*kōkō* (high school)", b:0, why:"*Kōkō* has two long vowels, and both have the usual う: こうこう."},
+          {t:"*tōi* (far)", b:1, why:"とおい is on the short list of words with おお."},
+          {t:"*benkyō* (study)", b:0, why:"In べんきょう, the long *o* after きょ is spelled with う, as usual."}
         ]
       },
-      {id:"e3u1-l8-x1", after:7, type:"type", q:"Type *ōkii* (big) in hiragana.", answer:"おおきい", hint:"This word is on the short list.", hint2:"Long *ō* is usually おう, but *ōkii* is one of the おお words. Type *ookii*.", wrongs:[{v:"おうきい", why:"Most long *ō* sounds are spelled おう, but *ōkii* is on the short おお list: おおきい."}], why:"おおきい (*ōkii*, big) is one of the few words spelled with おお. On a keyboard you type *ookii*.", book:"On paper: write *ōkii* (big) in hiragana. Answer: おおきい."},
+      {id:"e3u1-l8-x1", after:7, type:"type", q:"Type *ōkii* (big) in hiragana.", answer:"おおきい", hint:"This word is on the short list.", hint2:"Long *ō* is usually おう, but *ōkii* is one of the おお words. Type *ookii*.", wrongs:[{v:"おうきい", why:"Most long *ō* sounds are spelled おう, but *ōkii* is one of the few words with おお: おおきい."}], why:"おおきい (*ōkii*, big) is one of the few words spelled with おお. On a keyboard you type *ookii*.", book:"On paper: write *ōkii* (big) in hiragana. Answer: おおきい."},
       {id:"e3u1-l3-x6", after:7, type:"spot", q:"Cheska wrote a list of words in hiragana. Tap the spellings that break the standard rules.", ask:"is misspelled",
         parts:[
-          {t:"おかあさん", flag:false, why:"No mistake: a long *ā* is written by adding あ."},
+          {t:"おかあさん", flag:false, why:"Cheska spelled this one well. In hiragana, you write a long *ā* by adding あ."},
           " · ",
-          {t:"せんせえ", flag:true, why:"*Sensei* is spelled せんせい. Most words with a long *e* sound are written with い."},
+          {t:"せんせえ", flag:true, why:"The standard spelling of *sensei* is せんせい. Most words with a long *e* sound are written with い."},
           " · ",
-          {t:"ちょっと", flag:false, why:"No mistake: small ょ for *cho*, small っ for the pause."},
+          {t:"ちょっと", flag:false, why:"This spelling is fine. The small ょ makes *cho*, and the small っ makes the pause."},
           " · ",
-          {t:"おうきい", flag:true, why:"*Ōkii* (big) is one of the words spelled with お: おおきい."},
+          {t:"おうきい", flag:true, why:"*Ōkii* (big) is one of the few words that spell the long *ō* with お: おおきい."},
           " · ",
-          {t:"がっこう", flag:false, why:"No mistake: small っ, then こう for the long *ō*."},
+          {t:"がっこう", flag:false, why:"This spelling is fine. It has a small っ for the pause and then こう for the long *ō*."},
           " · ",
-          {t:"ありがとお", flag:true, why:"*Arigatō* uses the usual おう spelling: ありがとう."},
+          {t:"ありがとお", flag:true, why:"*Arigatō* has the usual おう spelling, so Cheska should write ありがとう."},
           " · ",
-          {t:"でんしゃ", flag:false, why:"No mistake: で with dakuten, ん, and しゃ with a small ゃ."}
+          {t:"でんしゃ", flag:false, why:"This spelling follows the rules. It has で with dakuten, then ん, then しゃ with a small ゃ."}
         ]
       },
       {id:"e3u1-l3-x5", after:7, type:"mcq", q:"Kaito is talking about his grandmother. Which word does he need?",
         options:[
-          {t:"おばあさん (*obāsan*)", ok:true, why:"The long *ā*, written with an extra あ, makes it “grandmother” (or an elderly woman)."},
-          {t:"おばさん (*obasan*)", why:"With a short *a*, this means “aunt” or a woman of middle age. One missing beat changes the person."},
-          {t:"おぱあさん (*opāsan*)", why:"ぱ (*pa*) has the small circle, not the two strokes. Grandmother uses ば (*ba*)."},
-          {t:"おばさあん (*obasaan*)", why:"The long vowel is in the wrong place. In *obāsan* it is the *ba* that is long: お・ば・あ・さ・ん."}
+          {t:"おばあさん (*obāsan*)", ok:true, why:"The extra あ makes the *ā* long, and with the long vowel the word means “grandmother” (or an elderly woman)."},
+          {t:"おばさん (*obasan*)", why:"With a short *a*, this word means “aunt” or a woman of middle age. Kaito needs one more beat to talk about his grandmother."},
+          {t:"おぱあさん (*opāsan*)", why:"ぱ (*pa*) has the small circle, but the word for grandmother has ば (*ba*), with the two strokes."},
+          {t:"おばさあん (*obasaan*)", why:"The long vowel is in the wrong place. In *obāsan*, the *ba* is the long one: お・ば・あ・さ・ん."}
         ]
       },
-      {id:"e3u1-l3-x4", after:7, type:"number", q:"How many beats (morae) does がっこう (*gakkō*, school) have?", answer:4, tol:0, unit:"beats", why:"が (1) + っ (1, the pause) + こ (1) + う (1, the second half of the long *ō*) = 4 beats.",
+      {id:"e3u1-l3-x4", after:7, type:"number", q:"How many beats (morae) does がっこう (*gakkō*, school) have?", answer:4, tol:0, unit:"beats", why:"Count が (1), っ (1, the pause), こ (1) and う (1, the second half of the long *ō*). That makes 4 beats.",
         wrongs:[
-          {v:3, tol:0, why:"You probably left out the small っ. It is silent, but it still takes a full beat."},
-          {v:2, tol:0, why:"That is the English way of counting syllables (*gak-kō*). Japanese counts beats: っ and the long vowel each get one."}
+          {v:3, tol:0, why:"You probably left out the small っ. You don’t hear a sound there, but it still takes a full beat."},
+          {v:2, tol:0, why:"You counted English syllables (*gak-kō*). Japanese counts beats, and both the っ and the second half of the long vowel get one."}
         ]
       },
       {id:"e3u1-l3-x7", after:9, type:"mcq", q:"With a romaji keyboard, what do you type to get とうきょう (Tokyo)?",
         options:[
-          {t:"*toukyou*", ok:true, why:"Type each kana: to-u-kyo-u. The keyboard spells what you type, kana by kana."},
-          {t:"*tōkyō*", why:"That is the Hepburn spelling for reading. Keyboards don’t turn ō into おう; you type the う yourself."},
-          {t:"*tokyo*", why:"This gives ときょ, with no long vowels. Each long *ō* needs its う typed."},
-          {t:"*toukyo*", why:"This gives とうきょ: the second long vowel is missing its う."}
+          {t:"*toukyou*", ok:true, why:"You type each kana, one after the other: to-u-kyo-u. The keyboard writes the kana you type, so the う needs its own *u*."},
+          {t:"*tōkyō*", why:"*Tōkyō* is the Hepburn spelling, which is meant for reading. Keyboards don’t turn ō into おう, so you have to type the う yourself."},
+          {t:"*tokyo*", why:"This gives you ときょ, which has no long vowels. You need to type the う for each long *ō*."},
+          {t:"*toukyo*", why:"This gives you とうきょ. The second long vowel still needs its う."}
         ]
       }
     ],
@@ -1485,60 +1485,60 @@ ICA.addUnit({
       }
     ],
     try:[
-      {id:"e3u1-l4-x11", after:7, type:"mcq", say:"ビル", q:"Listen. Did you hear “building” or “beer”?", book:"In the app you hear a word: ビル (*biru*). Is it “building” or “beer”?", why:"The word was ビル (*biru*, building), short for “building”.",
+      {id:"e3u1-l4-x11", after:7, type:"mcq", say:"ビル", q:"Listen. Did you hear “building” or “beer”?", book:"In the app you hear a word: ビル (*biru*). Is it “building” or “beer”?", why:"The word was ビル (*biru*, building), which comes from a shortened form of “building”.",
         options:[
-          {t:"ビル (*biru*, building)", ok:true, why:"The *i* is short: two beats, ビ・ル."},
-          {t:"ビール (*bīru*, beer)", why:"ビール has a long *ī*, three beats: ビ・ー・ル. The word you heard has two."}
+          {t:"ビル (*biru*, building)", ok:true, why:"The *i* is short, so the word has two beats, ビ・ル."},
+          {t:"ビール (*bīru*, beer)", why:"ビール has a long *ī*, so it has three beats: ビ・ー・ル. The word you heard has two."}
         ]
       },
-      {id:"e3u1-l4-x10", after:7, type:"type", q:"Type *kēki* (cake) in katakana.", answer:"ケーキ", hint:"A hyphen (-) gives the long-vowel bar ー.", hint2:"Three beats: ケ, the bar, キ. Type *ke-ki*.", why:"ケーキ (*kēki*, cake): the bar ー makes ケ last two beats.", book:"On paper: write *kēki* (cake) in katakana. Answer: ケーキ.",
+      {id:"e3u1-l4-x10", after:7, type:"type", q:"Type *kēki* (cake) in katakana.", answer:"ケーキ", hint:"A hyphen (-) gives the long-vowel bar ー.", hint2:"Three beats: ケ, the bar, キ. Type *ke-ki*.", why:"In ケーキ (*kēki*, cake), the bar ー makes the vowel of ケ last two beats.", book:"On paper: write *kēki* (cake) in katakana. Answer: ケーキ.",
         wrongs:[
-          {v:"ケキ", why:"The first vowel is long, *kē*. Add the bar after ケ: ケーキ."},
-          {v:"ケイキ", why:"Katakana writes a long vowel with the bar ー, not an extra vowel kana: ケーキ."}
+          {v:"ケキ", why:"The first vowel is long, *kē*, so you need the bar after ケ: ケーキ."},
+          {v:"ケイキ", why:"You wrote the long vowel with an extra イ. Katakana uses the bar ー for that: ケーキ."}
         ]
       },
-      {id:"e3u1-l4-x9", after:7, type:"type", q:"Listen, then type the loanword in katakana.", book:"In the app you hear the word. Here: write *kōhī* (coffee) in katakana.", say:"コーヒー", answer:"コーヒー", hint:"Katakana marks long vowels with ー: type a hyphen after the syllable.", wrongs:[{v:"コヒー", why:"The first vowel is long too: *kō-hī*, four beats, コ・ー・ヒ・ー."}], why:"コーヒー (*kōhī*, coffee) has two long vowels, each written with ー. On a keyboard: ko-hi-."},
+      {id:"e3u1-l4-x9", after:7, type:"type", q:"Listen, then type the loanword in katakana.", book:"In the app you hear the word. Here: write *kōhī* (coffee) in katakana.", say:"コーヒー", answer:"コーヒー", hint:"Katakana marks long vowels with ー: type a hyphen after the syllable.", wrongs:[{v:"コヒー", why:"You left out a bar. The first vowel is long too, *kō-hī*, so the word has four beats: コ・ー・ヒ・ー."}], why:"コーヒー (*kōhī*, coffee) has two long vowels, and you write each one with ー. On a keyboard, type ko-hi-."},
       {id:"e3u1-l4-x5", after:7, type:"mcq", q:"Rodrigo is ordering a drink at a café and wants a beer. Which word should he say?",
         options:[
-          {t:"ビール (*bīru*)", ok:true, why:"The bar ー makes the *i* long: *bīru*, beer (from Dutch *bier*)."},
-          {t:"ビル (*biru*)", why:"With a short *i*, this is “building”. One beat makes the difference."},
-          {t:"ベル (*beru*)", why:"This is “bell”: ベ is *be*, not *bi*."},
-          {t:"ビイル", why:"Katakana writes long vowels with ー, not an extra イ. ビイル isn’t the standard spelling."}
+          {t:"ビール (*bīru*)", ok:true, why:"The bar ー makes the *i* long, and *bīru* means beer. The word comes from Dutch *bier*."},
+          {t:"ビル (*biru*)", why:"With a short *i*, this word means “building”. Rodrigo needs one more beat."},
+          {t:"ベル (*beru*)", why:"This word means “bell”. ベ is *be*, not *bi*."},
+          {t:"ビイル", why:"Katakana writes long vowels with ー and not with an extra イ, so ビイル isn’t the standard spelling."}
         ]
       },
       {id:"e3u1-l4-x7", after:9, type:"mcq", q:"Which description fits ツ (*tsu*)?",
         options:[
-          {t:"Two short strokes side by side along the top, and a long stroke that falls from the top right", ok:true, why:"That is ツ. Like ソ, its long stroke falls from the top."},
-          {t:"Two short strokes stacked on the left, and a long stroke that rises from the bottom left", why:"That is シ (*shi*). Its long stroke rises, like ン."},
-          {t:"One short stroke, and a long stroke that rises from the bottom left", why:"That is ン (*n*)."},
-          {t:"One short stroke, and a long stroke that falls from the top right", why:"That is ソ (*so*). ツ has two short strokes."}
+          {t:"Two short strokes side by side along the top, and a long stroke that falls from the top right", ok:true, why:"The two short strokes of ツ are along the top, and its long stroke falls from the top, like the one in ソ."},
+          {t:"Two short strokes stacked on the left, and a long stroke that rises from the bottom left", why:"This describes シ (*shi*). Its long stroke rises, like the one in ン."},
+          {t:"One short stroke, and a long stroke that rises from the bottom left", why:"This describes ン (*n*), which has only one short stroke."},
+          {t:"One short stroke, and a long stroke that falls from the top right", why:"This describes ソ (*so*), which has one short stroke. ツ has two."}
         ]
       },
       {id:"e3u1-l4-x1", after:10, type:"match", q:"Match each katakana to its romaji. Watch the look-alikes.",
         pairs:[
-          ["シ","shi","シ: short strokes stacked on the left, long stroke rising from the bottom."],
-          ["ツ","tsu","ツ: short strokes side by side on top, long stroke falling from the top."],
-          ["ソ","so","ソ: one short stroke, long stroke falling from the top right."],
-          ["ン","n","ン: one short stroke, long stroke rising from the bottom left."],
-          ["ヌ","nu","ヌ: the short stroke crosses the long stroke."],
-          ["ス","su","ス: the short stroke branches off to the lower right and doesn’t cross."]
+          ["シ","shi","In シ, the short strokes are stacked on the left, and the long stroke rises from the bottom."],
+          ["ツ","tsu","In ツ, the short strokes are side by side on top, and the long stroke falls from the top."],
+          ["ソ","so","ソ has one short stroke, and its long stroke falls from the top right."],
+          ["ン","n","ン has one short stroke, and its long stroke rises from the bottom left."],
+          ["ヌ","nu","In ヌ, the short stroke crosses the long one."],
+          ["ス","su","In ス, the short stroke branches off to the lower right and doesn’t cross the long one."]
         ]
       },
       {id:"e3u1-l4-x6", after:10, type:"spot", q:"Here is a café menu with some katakana mistakes. Tap the items that are misspelled.", ask:"is misspelled",
         parts:[
-          {t:"コーヒー", flag:false, why:"No mistake: coffee, *kōhī*."},
+          {t:"コーヒー", flag:false, why:"This is the standard spelling of coffee, *kōhī*."},
           " · ",
-          {t:"サンドイツチ", flag:true, why:"A full-size ツ would be read *tsu*: *sandoitsuchi*. Sandwich needs a small ッ: サンドイッチ."},
+          {t:"サンドイツチ", flag:true, why:"You’d read a full-size ツ as *tsu*, which gives *sandoitsuchi*. Sandwich needs a small ッ: サンドイッチ."},
           " · ",
-          {t:"ケーキ", flag:false, why:"No mistake: cake, *kēki*."},
+          {t:"ケーキ", flag:false, why:"This is the standard spelling of cake, *kēki*."},
           " · ",
-          {t:"ジユース", flag:true, why:"A full-size ユ makes two beats, *ji-yū*. Juice uses a small ュ: ジュース (*jūsu*)."},
+          {t:"ジユース", flag:true, why:"The full-size ユ makes two beats, *ji-yū*. Juice needs a small ュ: ジュース (*jūsu*)."},
           " · ",
-          {t:"トースト", flag:false, why:"No mistake: toast, *tōsuto*."},
+          {t:"トースト", flag:false, why:"This is the standard spelling of toast, *tōsuto*."},
           " · ",
-          {t:"ンーダ", flag:true, why:"ン (*n*) was written instead of ソ (*so*). Soda is ソーダ: the long stroke of ソ falls from the top."},
+          {t:"ンーダ", flag:true, why:"The menu has ン (*n*) where it should have ソ (*so*). Soda is ソーダ, and the long stroke of ソ falls from the top."},
           " · ",
-          {t:"スープ", flag:false, why:"No mistake: soup, *sūpu*."}
+          {t:"スープ", flag:false, why:"This is the standard spelling of soup, *sūpu*."}
         ]
       }
     ],
@@ -1705,57 +1705,57 @@ ICA.addUnit({
       {h:"Key words", body:[{terms:["loanword-katakana","gairaigo","katakana"]}]}
     ],
     try:[
-      {id:"e3u1-l9-x1", after:4, type:"type", q:"Type *pātī* (party) in katakana.", answer:["パーティー","パーティ"], hint:"For ティ, type *thi*. A hyphen gives ー.", hint2:"Four beats: パ, ー, ティ, ー. Type *pa-thi-*.", why:"パーティー (*pātī*, party): ティ is テ + a small ィ, one beat. Both vowels are long. You will also see パーティ, without the last ー: that spelling is common too.", book:"On paper: write *pātī* (party) in katakana. Answer: パーティー.",
+      {id:"e3u1-l9-x1", after:4, type:"type", q:"Type *pātī* (party) in katakana.", answer:["パーティー","パーティ"], hint:"For ティ, type *thi*. A hyphen gives ー.", hint2:"Four beats: パ, ー, ティ, ー. Type *pa-thi-*.", why:"In パーティー (*pātī*, party), ティ is テ with a small ィ, and it takes one beat. Both vowels are long. You’ll also often see パーティ, without the last ー.", book:"On paper: write *pātī* (party) in katakana. Answer: パーティー.",
         wrongs:[
-          {v:"パーチー", why:"チ is *chi*. The loanword keeps the *ti* sound: テ + small ィ, ティ. Type *thi*."},
-          {v:"パティ", why:"Both vowels are long: パー and ティー, each with the bar."}
+          {v:"パーチー", why:"チ is *chi*, but this loanword keeps the *ti* sound. You write it ティ, which is テ + a small ィ. Type *thi*."},
+          {v:"パティ", why:"Both vowels are long, so each one needs the bar: パー and ティー."}
         ]
       },
       {id:"e3u1-l4-x2", after:4, type:"mcq", q:"Which is the standard katakana spelling of “coffee”?",
         options:[
-          {t:"コーヒー", ok:true, why:"*kōhī*, with the bar ー for both long vowels."},
-          {t:"コオヒイ", why:"Katakana normally writes long vowels with the bar ー, not with an extra vowel kana as hiragana does."},
-          {t:"コーヒ", why:"This drops the second long vowel: *kōhi*. The word is *kōhī*."},
-          {t:"コーフィー", why:"フィ (*fi*) is a real combination, but this word was borrowed long ago with ヒ (*hi*): コーヒー."}
+          {t:"コーヒー", ok:true, why:"The word is *kōhī*, and both of its long vowels are written with the bar ー."},
+          {t:"コオヒイ", why:"Hiragana writes long vowels with an extra vowel kana, but katakana normally uses the bar ー."},
+          {t:"コーヒ", why:"This reads *kōhi*, because the second bar is missing. The word is *kōhī*, with two long vowels."},
+          {t:"コーフィー", why:"フィ (*fi*) is a real combination, but Japanese borrowed this word long ago with ヒ (*hi*): コーヒー."}
         ]
       },
       {id:"e3u1-l4-x8", after:4, type:"mcq", q:"Cheska is writing her name in katakana. Which spelling gives the sounds *che-su-ka*?",
         options:[
-          {t:"チェスカ", ok:true, why:"チ + small ェ makes one beat, *che*: three beats, *che-su-ka*."},
-          {t:"チエスカ", why:"With a full-size エ, チ and エ are separate beats: *chi-e-su-ka*."},
-          {t:"シェスカ", why:"シェ is *she*, so this reads *she-su-ka*. For *che* you need チ + small ェ."},
+          {t:"チェスカ", ok:true, why:"チ and the small ェ blend into one beat, *che*. The whole name then has three beats, *che-su-ka*."},
+          {t:"チエスカ", why:"This エ is full size, so チ and エ are separate beats: *chi-e-su-ka*."},
+          {t:"シェスカ", why:"シェ is *she*, so you’d read this *she-su-ka*. For *che* you need チ + a small ェ."},
           {t:"チェスカー", why:"The bar makes the last vowel long: *che-su-kā*. Her name ends in a short *ka*."}
         ]
       },
       {id:"e3u1-l9-x4", after:4, type:"mcq", say:"ファイル", q:"Listen. Which spelling matches the word you hear?", book:"In the app you hear a loanword: ファイル (*fairu*, a file folder). Which spelling matches it?", why:"The word was ファイル (*fairu*, a file folder).",
         options:[
-          {t:"ファイル", ok:true, why:"The word starts with *fa*, one beat: フ + small ァ."},
-          {t:"フアイル", why:"A full-size ア makes two beats, *fu-a*. The word starts with one beat, *fa*."},
+          {t:"ファイル", ok:true, why:"The word starts with *fa* in one beat, which is written フ + a small ァ."},
+          {t:"フアイル", why:"This ア is full size, so it makes two beats, *fu-a*. The word you heard starts with one beat, *fa*."},
           {t:"ハイル", why:"ハ is *ha*. The word you heard starts with the soft *f* of フ."},
-          {t:"パイル", why:"パ is *pa*. The word starts with *fa*."}
+          {t:"パイル", why:"パ is *pa*, but the word you heard starts with *fa*."}
         ]
       },
       {id:"e3u1-l4-x3", after:7, type:"sort", q:"When these English words became katakana, which vowel was added after the final consonant?", buckets:["Added *o*","Added *u*"],
         items:[
-          {t:"test → テスト", b:0, why:"After *t*, the extra vowel is *o*: テスト (*tesuto*). *Tu* would become *tsu*."},
-          {t:"bed → ベッド", b:0, why:"After *d*, the extra vowel is *o*: ベッド (*beddo*)."},
-          {t:"card → カード", b:0, why:"Again after *d*: カード (*kādo*)."},
-          {t:"bus → バス", b:1, why:"After *s*, the usual extra vowel *u*: バス (*basu*)."},
-          {t:"milk → ミルク", b:1, why:"After *k*, *u*: ミルク (*miruku*)."},
-          {t:"golf → ゴルフ", b:1, why:"After *f*, *u*: ゴルフ (*gorufu*)."}
+          {t:"test → テスト", b:0, why:"After *t*, Japanese adds *o*: テスト (*tesuto*). With a *u*, the *t* would become *tsu*."},
+          {t:"bed → ベッド", b:0, why:"“Bed” ends in *d*, and after *d* the extra vowel is *o*: ベッド (*beddo*)."},
+          {t:"card → カード", b:0, why:"“Card” ends in *d* as well, so it also gets an *o*: カード (*kādo*)."},
+          {t:"bus → バス", b:1, why:"“Bus” ends in *s*, which gets the usual extra vowel *u*: バス (*basu*)."},
+          {t:"milk → ミルク", b:1, why:"“Milk” ends in *k*, so the extra vowel is *u*: ミルク (*miruku*)."},
+          {t:"golf → ゴルフ", b:1, why:"“Golf” ends in *f*, so the extra vowel is *u*: ゴルフ (*gorufu*)."}
         ]
       },
-      {id:"e3u1-l9-x2", after:7, type:"type", q:"How does the English word “test” become katakana? Type it.", answer:"テスト", hint:"Add a vowel after each lone consonant.", hint2:"After *s* the extra vowel is *u*; after the final *t* it is *o*: *te-su-to*.", why:"テスト (*tesuto*): *s* gets *u* (ス), and the final *t* gets *o* (ト).", book:"On paper: write how “test” becomes katakana. Answer: テスト.",
-        wrongs:[{v:"テスツ", why:"After a final *t*, Japanese adds *o*, not *u*: ト, not ツ."},{v:"テスタ", why:"The usual vowel after a final *t* is *o*: テスト."}]
+      {id:"e3u1-l9-x2", after:7, type:"type", q:"How does the English word “test” become katakana? Type it.", answer:"テスト", hint:"Add a vowel after each lone consonant.", hint2:"After *s* the extra vowel is *u*; after the final *t* it is *o*: *te-su-to*.", why:"In テスト (*tesuto*), the *s* gets a *u* (ス), and the final *t* gets an *o* (ト).", book:"On paper: write how “test” becomes katakana. Answer: テスト.",
+        wrongs:[{v:"テスツ", why:"You added *u* after the final *t*. Japanese adds *o* there, so the last kana is ト, not ツ."},{v:"テスタ", why:"You added *a* at the end, but the usual vowel after a final *t* is *o*: テスト."}]
       },
-      {id:"e3u1-l9-x3", after:7, type:"type", say:"ベッド", q:"Listen, then type the loanword in katakana.", answer:"ベッド", hint:"Listen for the pause before the last beat.", hint2:"*Be-d-do*: double the *d* to get the small ッ.", why:"You heard ベッド (*beddo*, bed): the short vowel before the final *d* brings a small ッ.", book:"In the app you hear a loanword. Here: write *beddo* (bed) in katakana. Answer: ベッド.",
-        wrongs:[{v:"ベド", why:"There is a pause before ド, a beat of its own: ベッド. Type *beddo*."},{v:"ベット", why:"The last beat is voiced, *do*: ド, with ゛."}]
+      {id:"e3u1-l9-x3", after:7, type:"type", say:"ベッド", q:"Listen, then type the loanword in katakana.", answer:"ベッド", hint:"Listen for the pause before the last beat.", hint2:"*Be-d-do*: double the *d* to get the small ッ.", why:"You heard ベッド (*beddo*, bed). It has a small ッ because the vowel before the final *d* is short.", book:"In the app you hear a loanword. Here: write *beddo* (bed) in katakana. Answer: ベッド.",
+        wrongs:[{v:"ベド", why:"You left out the pause before ド, which is a beat of its own: ベッド. Type *beddo*."},{v:"ベット", why:"The last beat is voiced, *do*, so you need ド, with ゛."}]
       },
-      {id:"e3u1-l4-x4", after:7, type:"number", q:"How many beats (morae) does コンピューター (*konpyūtā*, computer) have?", answer:6, tol:0, unit:"beats", why:"コ (1) ン (1) ピュ (1) ー (1) タ (1) ー (1) = 6. The small ュ joins ピ into one beat, and each ー is a beat of its own.",
+      {id:"e3u1-l4-x4", after:7, type:"number", q:"How many beats (morae) does コンピューター (*konpyūtā*, computer) have?", answer:6, tol:0, unit:"beats", why:"Count コ (1), ン (1), ピュ (1), ー (1), タ (1) and ー (1), which makes 6. The small ュ blends with ピ into one beat, and each ー gets a beat of its own.",
         wrongs:[
-          {v:7, tol:0, why:"You counted the small ュ as a separate beat. ピュ is one beat, like きゃ."},
-          {v:4, tol:0, why:"You left out the two ー bars. Each long-vowel bar adds a full beat."},
-          {v:5, tol:0, why:"Close. Check that you counted ン and both ー bars: コ・ン・ピュ・ー・タ・ー."}
+          {v:7, tol:0, why:"You probably counted the small ュ as a separate beat. ピュ is one beat, like きゃ."},
+          {v:4, tol:0, why:"You probably left out the two ー bars. Each one adds a full beat."},
+          {v:5, tol:0, why:"You’re one beat short. Check that you counted ン and both ー bars: コ・ン・ピュ・ー・タ・ー."}
         ]
       }
     ],
@@ -1888,44 +1888,44 @@ ICA.addUnit({
     try:[
       {id:"e3u1-l5-x2", after:3, type:"mcq", q:"Which word has exactly four morae?",
         options:[
-          {t:"とうきょう (*Tōkyō*)", ok:true, why:"と・う・きょ・う. Each long vowel is two beats, and きょ is one."},
-          {t:"にほん (*Nihon*)", why:"に・ほ・ん: three morae."},
-          {t:"おばあさん (*obāsan*)", why:"お・ば・あ・さ・ん: five morae, because the long *ā* takes two beats."},
-          {t:"しゃしん (*shashin*)", why:"しゃ・し・ん: three morae. The small ゃ joins し into one beat."}
+          {t:"とうきょう (*Tōkyō*)", ok:true, why:"Count と・う・きょ・う. Each long vowel takes two beats, and きょ is only one."},
+          {t:"にほん (*Nihon*)", why:"*Nihon* has three morae: に・ほ・ん."},
+          {t:"おばあさん (*obāsan*)", why:"*Obāsan* has five morae, お・ば・あ・さ・ん, because the long *ā* takes two beats."},
+          {t:"しゃしん (*shashin*)", why:"*Shashin* has three morae, しゃ・し・ん, because the small ゃ blends with し into one beat."}
         ]
       },
-      {id:"e3u1-l5-x1", after:5, type:"number", q:"How many morae does しんかんせん (*shinkansen*, bullet train) have?", answer:6, tol:0, unit:"morae", why:"し・ん・か・ん・せ・ん: six kana, and each ん is a full beat, so 6 morae.",
+      {id:"e3u1-l5-x1", after:5, type:"number", q:"How many morae does しんかんせん (*shinkansen*, bullet train) have?", answer:6, tol:0, unit:"morae", why:"*Shinkansen* has six kana, し・ん・か・ん・せ・ん. Each ん is a full beat, so that makes 6 morae.",
         wrongs:[
-          {v:3, tol:0, why:"Three is the number of English syllables (*shin-kan-sen*). In morae, each ん counts as its own beat."},
-          {v:4, tol:0, why:"Check that you counted all three ん. Each one gets a beat: し・ん・か・ん・せ・ん."}
+          {v:3, tol:0, why:"You counted the three English syllables (*shin-kan-sen*). In morae, each ん gets a beat of its own."},
+          {v:4, tol:0, why:"Check that you counted every ん. There are three, and each one gets a beat: し・ん・か・ん・せ・ん."}
         ]
       },
       {id:"e3u1-l5-x11", after:5, type:"sort", q:"Sort the words by their number of beats.", buckets:["Three beats","Four beats"],
         items:[
-          {t:"にほん", b:0, why:"に・ほ・ん: ん is a full beat."},
-          {t:"ちょっと", b:0, why:"ちょ・っ・と: ちょ is one beat, っ is one."},
-          {t:"しゃしん", b:0, why:"しゃ・し・ん: the small ゃ joins し."},
-          {t:"とうきょう", b:1, why:"と・う・きょ・う: two long vowels, two extra beats."},
-          {t:"ラーメン", b:1, why:"ラ・ー・メ・ン: the bar and ン are beats."},
-          {t:"せっけん", b:1, why:"せ・っ・け・ん: the pause and ん each count."}
+          {t:"にほん", b:0, why:"The ん takes a full beat, so there are three beats: に・ほ・ん."},
+          {t:"ちょっと", b:0, why:"The beats are ちょ・っ・と. Both ちょ and the small っ take one beat."},
+          {t:"しゃしん", b:0, why:"The small ゃ blends with し into one beat, so the word has three: しゃ・し・ん."},
+          {t:"とうきょう", b:1, why:"The beats are と・う・きょ・う. Each of the two long vowels adds an extra beat."},
+          {t:"ラーメン", b:1, why:"In ラーメン, the bar and the ン each take a beat: ラ・ー・メ・ン."},
+          {t:"せっけん", b:1, why:"Count せ・っ・け・ん. The pause and the ん each take a beat."}
         ]
       },
-      {id:"e3u1-l5-x8", after:7, type:"number", say:"こうこう", q:"Listen. How many beats does the word have?", book:"In the app you hear a word: こうこう (*kōkō*, high school). How many beats does it have?", answer:4, tol:0, unit:"beats", why:"You heard こうこう (*kōkō*, high school): こ・う・こ・う, two long vowels, four beats. ここ (*koko*, here) has two.",
+      {id:"e3u1-l5-x8", after:7, type:"number", say:"こうこう", q:"Listen. How many beats does the word have?", book:"In the app you hear a word: こうこう (*kōkō*, high school). How many beats does it have?", answer:4, tol:0, unit:"beats", why:"You heard こうこう (*kōkō*, high school). It has two long vowels, so there are four beats: こ・う・こ・う. ここ (*koko*, here) has only two.",
         wrongs:[
-          {v:2, tol:0, why:"Two is ここ (*koko*, here). Both vowels in the word you heard are long, and each long vowel takes two beats."},
-          {v:3, tol:0, why:"Both vowels are long: こ・う・こ・う."}
+          {v:2, tol:0, why:"With two beats, the word would be ここ (*koko*, here). Both vowels in the word you heard are long, and each long vowel takes two beats."},
+          {v:3, tol:0, why:"You probably counted only one long vowel, but both are long: こ・う・こ・う."}
         ]
       },
-      {id:"e3u1-l5-x9", after:7, type:"type", say:"びょういん", q:"Listen, then type the word in hiragana. Count the beats first.", answer:"びょういん", hint:"Four beats. The first one is a blended sound.", hint2:"*Byo-u-i-n*: type *byouinn*.", why:"You heard びょういん (*byōin*, hospital): びょ・う・い・ん, four beats. In kanji: [病院]{びょういん}.", book:"In the app you hear a word. Here: write *byōin* (hospital) in hiragana. Answer: びょういん.",
+      {id:"e3u1-l5-x9", after:7, type:"type", say:"びょういん", q:"Listen, then type the word in hiragana. Count the beats first.", answer:"びょういん", hint:"Four beats. The first one is a blended sound.", hint2:"*Byo-u-i-n*: type *byouinn*.", why:"You heard びょういん (*byōin*, hospital). It has four beats: びょ・う・い・ん. In kanji it’s written [病院]{びょういん}.", book:"In the app you hear a word. Here: write *byōin* (hospital) in hiragana. Answer: びょういん.",
         wrongs:[
-          {v:"びよういん", why:"With a full-size よ, that is *bi-yō-in*, five beats: a beauty salon. The word you heard has four beats and starts with the blended *byo*: びょういん, a hospital."},
-          {v:"びょいん", why:"The *o* is long: びょ・う. Add the う."}
+          {v:"びよういん", why:"You typed a full-size よ, which gives *bi-yō-in*, a beauty salon, with five beats. The word you heard has four beats and starts with the blended *byo*: びょういん, a hospital."},
+          {v:"びょいん", why:"The *o* is long, びょ・う, so you need to add the う."}
         ]
       },
-      {id:"e3u1-l5-x10", after:7, type:"type", q:"おと (*oto*) means “sound”. Add one beat to make *otto* (husband), and type the word in hiragana.", answer:"おっと", hint:"The extra beat is a pause, not a vowel.", hint2:"Double the *t*: type *otto*.", why:"おっと (*otto*, husband): お・っ・と, three beats. The small っ is the pause.", book:"On paper: write *otto* (husband) in hiragana. Answer: おっと.",
+      {id:"e3u1-l5-x10", after:7, type:"type", q:"おと (*oto*) means “sound”. Add one beat to make *otto* (husband), and type the word in hiragana.", answer:"おっと", hint:"The extra beat is a pause, not a vowel.", hint2:"Double the *t*: type *otto*.", why:"おっと (*otto*, husband) has three beats, お・っ・と. The small っ is the pause you added.", book:"On paper: write *otto* (husband) in hiragana. Answer: おっと.",
         wrongs:[
-          {v:"おおと", why:"That adds a long vowel. *Otto* has a pause before と: a small っ."},
-          {v:"おつと", why:"A full-size つ is read *tsu*. The pause is a small っ: おっと."}
+          {v:"おおと", why:"You added a long vowel. *Otto* has a pause before と, and you write that with a small っ."},
+          {v:"おつと", why:"You typed a full-size つ, which is read *tsu*. The pause is a small っ: おっと."}
         ]
       }
     ],
@@ -2088,10 +2088,10 @@ ICA.addUnit({
       }
     ],
     try:[
-      {id:"e3u1-l10-x1", after:1, type:"mcq", say:"雨", q:"Listen to one word, said on its own. Does it go high, then low, or low, then high? Which word is it?", book:"In the app you hear one word, [雨]{あめ} (*ame*, rain), said on its own. Is it high–low (rain) or low–high (candy)?", why:"You heard [雨]{あめ} (rain), standard Tokyo pitch: high–low.",
+      {id:"e3u1-l10-x1", after:1, type:"mcq", say:"雨", q:"Listen to one word, said on its own. Does it go high, then low, or low, then high? Which word is it?", book:"In the app you hear one word, [雨]{あめ} (*ame*, rain), said on its own. Is it high–low (rain) or low–high (candy)?", why:"You heard [雨]{あめ} (rain). In standard Tokyo pitch it goes high–low.",
         options:[
-          {t:"[雨]{あめ} (rain): high, then low", ok:true, why:"The word starts high on あ and drops on め. That is the head-high pattern of rain."},
-          {t:"[飴]{あめ} (candy): low, then high", why:"Candy starts low and rises. The word you heard starts high and drops."}
+          {t:"[雨]{あめ} (rain): high, then low", ok:true, why:"The word starts high on あ and drops on め. This head-high pattern is the one for rain."},
+          {t:"[飴]{あめ} (candy): low, then high", why:"The word for candy starts low and rises. The word you heard starts high and drops."}
         ]
       },
       {id:"e3u1-l5-x3", after:4, type:"match", q:"Match each pitch-accent pattern (standard Tokyo Japanese) to its description.",
@@ -2099,66 +2099,66 @@ ICA.addUnit({
           [
             "[平板]{へいばん} heiban [0]",
             "Low, then high with no drop; a particle after it stays high",
-            "Heiban means “flat”: after the first rise there is no drop, as in [飴]{あめ} (candy)."
+            "Heiban means “flat”. The pitch rises after the start and then doesn’t drop, as in [飴]{あめ} (candy)."
           ],
-          ["[頭高]{あたまだか} atamadaka [1]","High on the first mora, then a drop","Atamadaka means “head-high”, as in [雨]{あめ} (rain): あ high, め low."],
-          ["[中高]{なかだか} nakadaka","Low, up, then a drop inside the word","Nakadaka means “middle-high”, as in [日本]{にほん} (*Nihon*): に low, ほ high, ん low."],
+          ["[頭高]{あたまだか} atamadaka [1]","High on the first mora, then a drop","Atamadaka means “head-high”. In [雨]{あめ} (rain), for example, あ is high and め is low."],
+          ["[中高]{なかだか} nakadaka","Low, up, then a drop inside the word","Nakadaka means “middle-high”. In [日本]{にほん} (*Nihon*), for example, に is low, ほ is high and ん is low."],
           [
             "[尾高]{おだか} odaka",
             "Low, then high up to the last mora; the drop falls on the particle",
-            "Odaka means “tail-high”, as in [橋]{はし} (bridge): the drop shows on が."
+            "Odaka means “tail-high”, as in [橋]{はし} (bridge). You only hear the drop on the particle, such as が."
           ]
         ]
       },
       {id:"e3u1-l5-x4", after:6, type:"mcq", q:"In standard Tokyo Japanese, someone says はしが with the melody high–low–low. Which word did they say?",
         options:[
-          {t:"[箸]{はし} (chopsticks)", ok:true, why:"[箸]{はし} is head-high (*atamadaka*): は high, し low, and the particle stays low."},
-          {t:"[橋]{はし} (bridge)", why:"[橋]{はし} is low–high, then the particle drops: low–high–low."},
-          {t:"[端]{はし} (edge)", why:"[端]{はし} is flat (*heiban*): low–high, and the particle stays high: low–high–high."},
-          {t:"You can’t tell from pitch at all", why:"In Tokyo Japanese you can: each of the three has its own melody when a particle follows."}
+          {t:"[箸]{はし} (chopsticks)", ok:true, why:"[箸]{はし} is head-high (*atamadaka*), so は is high, し is low, and the particle stays low."},
+          {t:"[橋]{はし} (bridge)", why:"[橋]{はし} goes low–high, and then the particle drops: low–high–low."},
+          {t:"[端]{はし} (edge)", why:"[端]{はし} is flat (*heiban*). It goes low–high, and the particle stays high: low–high–high."},
+          {t:"You can’t tell from pitch at all", why:"In Tokyo Japanese you can tell, because each of the three words has its own melody when a particle follows."}
         ]
       },
       {id:"e3u1-l5-x5", after:6, type:"sort", q:"Sort these words by their pitch pattern in standard Tokyo Japanese.", buckets:["Head-high [1]: high first, then a drop","Flat [0]: low first, then high, no drop"],
         items:[
-          {t:"[雨]{あめ} (rain)", b:0, why:"[雨]{あめ} starts high and drops: あ high, め low."},
-          {t:"[飴]{あめ} (candy)", b:1, why:"[飴]{あめ} is flat: あ low, め high, and a particle stays high."},
-          {t:"[箸]{はし} (chopsticks)", b:0, why:"[箸]{はし} is head-high: は high, し low."},
-          {t:"[端]{はし} (edge)", b:1, why:"[端]{はし} is flat: low–high, no drop."},
-          {t:"[鮭]{さけ} (salmon)", b:0, why:"[鮭]{さけ} is head-high: さ high, け low."},
-          {t:"[酒]{さけ} (alcohol)", b:1, why:"[酒]{さけ} is flat: さ low, け high."},
-          {t:"[牡蠣]{かき} (oyster)", b:0, why:"[牡蠣]{かき} is head-high: か high, き low."},
-          {t:"[柿]{かき} (persimmon)", b:1, why:"[柿]{かき} is flat: か low, き high."}
+          {t:"[雨]{あめ} (rain)", b:0, why:"[雨]{あめ} starts high and then drops, so あ is high and め is low."},
+          {t:"[飴]{あめ} (candy)", b:1, why:"[飴]{あめ} is flat. あ is low, め is high, and a particle after it stays high."},
+          {t:"[箸]{はし} (chopsticks)", b:0, why:"[箸]{はし} is head-high, so は is high and し is low."},
+          {t:"[端]{はし} (edge)", b:1, why:"[端]{はし} is flat. It goes from low to high and doesn’t drop."},
+          {t:"[鮭]{さけ} (salmon)", b:0, why:"[鮭]{さけ} is head-high, so さ is high and け is low."},
+          {t:"[酒]{さけ} (alcohol)", b:1, why:"[酒]{さけ} is flat, so さ is low and け is high."},
+          {t:"[牡蠣]{かき} (oyster)", b:0, why:"[牡蠣]{かき} is head-high, so か is high and き is low."},
+          {t:"[柿]{かき} (persimmon)", b:1, why:"[柿]{かき} is flat, so か is low and き is high."}
         ]
       },
-      {id:"e3u1-l10-x2", after:6, type:"mcq", say:"箸", q:"Listen to one word, said on its own. Is it “chopsticks” or “bridge”?", book:"In the app you hear one word, [箸]{はし} (*hashi*, chopsticks), said on its own. Is it chopsticks (high–low) or bridge (low–high)?", why:"You heard [箸]{はし} (chopsticks): high–low.",
+      {id:"e3u1-l10-x2", after:6, type:"mcq", say:"箸", q:"Listen to one word, said on its own. Is it “chopsticks” or “bridge”?", book:"In the app you hear one word, [箸]{はし} (*hashi*, chopsticks), said on its own. Is it chopsticks (high–low) or bridge (low–high)?", why:"You heard [箸]{はし} (chopsticks), which goes high–low.",
         options:[
-          {t:"[箸]{はし} (chopsticks)", ok:true, why:"It starts high on は and drops on し: head-high, the pattern of chopsticks."},
-          {t:"[橋]{はし} (bridge)", why:"Bridge starts low and rises to し. The word you heard starts high."}
+          {t:"[箸]{はし} (chopsticks)", ok:true, why:"The word starts high on は and drops on し. The word for chopsticks has this head-high pattern."},
+          {t:"[橋]{はし} (bridge)", why:"The word for bridge starts low and rises to し. The word you heard starts high."}
         ]
       },
       {id:"e3u1-l5-x6", after:6, type:"mcq", q:"Said on their own, without a particle, how do [橋]{はし} (bridge) and [端]{はし} (edge) sound in standard Tokyo Japanese?",
         options:[
-          {t:"The same: both low–high. The difference appears on a following particle.", ok:true, why:"[橋]{はし} is tail-high and [端]{はし} is flat; alone, both go low–high. After [橋]{はし} the particle drops; after [端]{はし} it stays high."},
-          {t:"Different: [橋]{はし} is high–low and [端]{はし} is low–high", why:"High–low is [箸]{はし} (chopsticks), not [橋]{はし}. [橋]{はし} starts low."},
+          {t:"The same: both low–high. The difference appears on a following particle.", ok:true, why:"[橋]{はし} is tail-high and [端]{はし} is flat, but on their own both go low–high. After [橋]{はし} the particle drops, and after [端]{はし} it stays high."},
+          {t:"Different: [橋]{はし} is high–low and [端]{はし} is low–high", why:"The word that goes high–low is [箸]{はし} (chopsticks). [橋]{はし} starts low."},
           {t:"Different: [橋]{はし} is louder", why:"Japanese pitch accent is about high and low pitch, not loudness."},
-          {t:"The same, and no particle can tell them apart", why:"A particle can: が after [橋]{はし} drops low, but after [端]{はし} it stays high."}
+          {t:"The same, and no particle can tell them apart", why:"A particle can tell them apart. After [橋]{はし}, が drops low, but after [端]{はし} it stays high."}
         ]
       },
-      {id:"e3u1-l10-x3", after:6, type:"type", say:"鮭", q:"Listen, then type the word in hiragana. Then think: was the melody high–low or low–high?", answer:"さけ", hint:"Two beats.", hint2:"*Sa-ke*. The melody tells you which *sake* it is.", wrongs:[{v:"さき", why:"The second vowel is *e*: さけ."}], why:"You heard [鮭]{さけ} (*sake*, salmon): high–low. [酒]{さけ} (alcohol) is written the same in kana but is low–high.", book:"In the app you hear a word. Here: write *sake* in hiragana (さけ), and say whether high–low means salmon or alcohol."},
-      {id:"e3u1-l10-x4", after:6, type:"type", say:"花", q:"Listen, then type the word in hiragana.", answer:"はな", hint:"Two beats.", hint2:"*Ha-na*: は + な.", wrongs:[{v:"ほな", why:"The first vowel is *a*: は, not ほ."}], why:"You heard [花]{はな} (*hana*, flower), low–high. Said alone, it sounds the same as [鼻]{はな} (nose). Only a particle after it shows the difference: [花]{はな}が drops on が, [鼻]{はな}が stays high.", book:"In the app you hear a word. Here: write *hana* (flower) in hiragana. Answer: はな."},
+      {id:"e3u1-l10-x3", after:6, type:"type", say:"鮭", q:"Listen, then type the word in hiragana. Then think: was the melody high–low or low–high?", answer:"さけ", hint:"Two beats.", hint2:"*Sa-ke*. The melody tells you which *sake* it is.", wrongs:[{v:"さき", why:"You typed *saki*, but the second vowel is *e*: さけ."}], why:"You heard [鮭]{さけ} (*sake*, salmon), which goes high–low. [酒]{さけ} (alcohol) has the same kana but goes low–high.", book:"In the app you hear a word. Here: write *sake* in hiragana (さけ), and say whether high–low means salmon or alcohol."},
+      {id:"e3u1-l10-x4", after:6, type:"type", say:"花", q:"Listen, then type the word in hiragana.", answer:"はな", hint:"Two beats.", hint2:"*Ha-na*: は + な.", wrongs:[{v:"ほな", why:"You typed ほ, but the first vowel is *a*, so the kana is は."}], why:"You heard [花]{はな} (*hana*, flower), which goes low–high. On its own, it sounds the same as [鼻]{はな} (nose). Only a particle shows the difference: [花]{はな}が drops on が, and [鼻]{はな}が stays high.", book:"In the app you hear a word. Here: write *hana* (flower) in hiragana. Answer: はな."},
       {id:"e3u1-l5-x7", after:8, type:"spot", q:"Here are a learner’s notes on Japanese sounds. Tap the statements that are wrong.", ask:"is wrong",
         parts:[
-          {t:"Japanese pitch accent is about high and low pitch, not loudness.", flag:false, why:"No mistake: each mora is high or low; loudness hardly changes."},
+          {t:"Japanese pitch accent is about high and low pitch, not loudness.", flag:false, why:"This note is right. Each mora is high or low, and the loudness hardly changes."},
           " ",
-          {t:"Every Japanese dialect uses the same pitch patterns.", flag:true, why:"Wrong. Kansai Japanese has a different accent system, and some dialects don’t distinguish words by pitch at all."},
+          {t:"Every Japanese dialect uses the same pitch patterns.", flag:true, why:"Dialects differ here. Kansai Japanese has a different accent system, and some dialects don’t use pitch to tell words apart at all."},
           " ",
-          {t:"In Tokyo Japanese, [雨]{あめ} (rain) starts high.", flag:false, why:"No mistake: [雨]{あめ} is head-high, あ high and め low."},
+          {t:"In Tokyo Japanese, [雨]{あめ} (rain) starts high.", flag:false, why:"This note is right. [雨]{あめ} is head-high, so あ is high and め is low."},
           " ",
-          {t:"ん and small っ don’t count as beats.", flag:true, why:"Wrong. ん and small っ each take a full mora, as does the second half of a long vowel."},
+          {t:"ん and small っ don’t count as beats.", flag:true, why:"ん and small っ do count. Each takes a full mora, and so does the second half of a long vowel."},
           " ",
-          {t:"After a tail-high word like [橋]{はし}, the drop shows on the particle.", flag:false, why:"No mistake: はし rises, and が after it drops low."},
+          {t:"After a tail-high word like [橋]{はし}, the drop shows on the particle.", flag:false, why:"This note is right. はし rises, and a が after it drops low."},
           " ",
-          {t:"If your pitch is wrong, nobody can understand you.", flag:true, why:"Wrong. Context usually makes the meaning clear. Good pitch makes you sound more natural and easier to follow, but a wrong pitch rarely stops people understanding you."}
+          {t:"If your pitch is wrong, nobody can understand you.", flag:true, why:"People will usually understand you from the context. Good pitch makes you sound more natural and easier to follow, but a wrong pitch rarely stops people from understanding you."}
         ]
       }
     ],
@@ -2195,18 +2195,18 @@ ICA.addUnit({
   ],
   checkpoint:["e3u1-q02","e3u1-q05","e3u1-q54","e3u1-q12","e3u1-q15","e3u1-q21","e3u1-q23","e3u1-q30","e3u1-q34","e3u1-q38","e3u1-q42","e3u1-q45"],
   cpBank:[
-    {id:"e3u1-cp01", lesson:"e3u1-l1", level:1, q:"Rodrigo wants to write *yama* (mountain) in a note, but he hasn’t learned its kanji yet. What should he do?", options:[{t:"Write it in katakana, ヤマ, because it is a noun", why:"Katakana is mainly for loanwords, foreign names, sound words and emphasis. *Yama* is a native Japanese word."},{t:"Write it in romaji, *yama*, until he learns the kanji", why:"Real Japanese text almost never uses romaji. Hiragana can already write any word by its sound."},{t:"Write it in hiragana, やま: that is normal and correct", ok:true, why:"Writing a word in hiragana when you don’t know its kanji is normal. Japanese children and adults do it too, and you can switch to the kanji later."},{t:"Leave the word out, because nouns must be in kanji", why:"Nouns don’t have to be in kanji. With hiragana you can write any word, even before you know its kanji."}]},
-    {id:"e3u1-cp02", lesson:"e3u1-l1", level:2, q:"Yến sees two signs for the same town, まつしま. A new one says *Matsushima*; an old one says *Matusima*. Why are they different?", options:[{t:"*Matusima* is the name of a different town", why:"Both spellings stand for the same kana, まつしま. Romaji systems differ in how they write し and つ."},{t:"*Matusima* leaves out a short pause in the name", why:"A pause (small っ) is shown by doubling a consonant, and neither spelling has one. They differ only in how they write し and つ."},{t:"*Matsushima* is English, and *Matusima* is Japanese", why:"Both are romaji, Japanese in Latin letters, in two different systems. Hepburn, the system this course uses, writes *shi* and *tsu*."},{t:"The old sign follows rules that wrote し and つ as *si* and *tu*", ok:true, why:"The 1954 rules preferred spellings such as *si* and *tu*. Hepburn, and Japan’s 2025 rules, write *shi* and *tsu*. Both signs name the same town."}]},
-    {id:"e3u1-cp03", lesson:"e3u1-l7", level:2, q:"How do you read the two は in はなは きれいです (“The flower is pretty”)?", options:[{t:"*wa*, then *wa*", why:"Only the particle は is said *wa*. Inside an ordinary word such as はな (*hana*, flower), は keeps its normal sound, *ha*."},{t:"*ha*, then *wa*", ok:true, why:"The first は is part of the word はな (*hana*), so it is *ha*. The second は is the particle after the word, so it is said *wa*."},{t:"*ha*, then *ha*", why:"The particle は is written with は but said *wa*. Its spelling is older than its pronunciation."},{t:"*wa*, then *ha*", why:"It is the other way round: the word はな keeps *ha*, and the particle after it is said *wa*."}]},
-    {id:"e3u1-cp04", lesson:"e3u1-l3", level:1, q:"Rodrigo is copying *gomi* (garbage) from the house’s garbage calendar. He knows こ is *ko*. How does he write *go*?", options:[{t:"Add the small circle ゜ to こ", why:"The circle ゜ is used only on the は row, where it turns *h* into *p*. To make *k* into *g* you need ゛."},{t:"Put a small っ in front of こ", why:"A small っ is a one-beat pause before a consonant. It doesn’t change *k* into *g*."},{t:"Add う after こ to make こう", why:"An extra う makes a long vowel, *kō*. The consonant is still *k*."},{t:"Add the two short strokes ゛ to こ", ok:true, why:"The dakuten ゛ makes the consonant voiced: *k* becomes *g*, so こ becomes ご, and the word is ごみ."}]},
-    {id:"e3u1-cp05", lesson:"e3u1-l8", level:2, q:"Cheska reads まっちゃ (green tea) on a café menu as *ma-tsu-cha*. What has she got wrong?", options:[{t:"The small っ is a pause, not *tsu*: *matcha*, three beats", ok:true, why:"A small っ is a beat of silence before the next consonant. ま・っ・ちゃ is three beats, written *matcha*."},{t:"The ちゃ should be two beats: *chi-ya*", why:"A small ゃ joins the kana before it, so ちゃ is one sound and one beat, *cha*."},{t:"The small っ is *tsu*, but it should be said very quietly", why:"A small っ has no sound of its own. It holds the next consonant for one beat."},{t:"The first vowel should be long: *mā-cha*", why:"There is no long vowel here. The extra beat comes from the pause of the small っ, not from a longer *a*."}]},
-    {id:"e3u1-cp06", lesson:"e3u1-l8", level:3, q:"Cheska wants to type *kōri* (ice) on a romaji keyboard and get the correct hiragana. What should she type?", options:[{t:"*kouri*", why:"Most long *o* sounds are spelled おう, but こおり is on the short list spelled with おお. *Kouri* would give こうり."},{t:"*kōri*", why:"The line over *ō* is Hepburn spelling for readers. A keyboard needs every kana, letter for letter."},{t:"*koori*", ok:true, why:"こおり is one of the few words that spell a long *o* with お, and a keyboard needs every kana, so you type *koori*."},{t:"*kori*", why:"*Kori* gives こり, with a short *o*. A long vowel is two beats, so it needs a second kana."}]},
-    {id:"e3u1-cp07", lesson:"e3u1-l4", level:2, q:"Cheska sees シャツ on a clothes label. Which reading is right?", options:[{t:"*tsatsu*: both long strokes fall from the top", why:"In the first kana the short strokes are stacked on the left and the long stroke rises. That is シ (*shi*)."},{t:"*shashi*: both long strokes rise from the bottom", why:"In the last kana the short strokes stand along the top and the long stroke falls. That is ツ (*tsu*)."},{t:"*shatsu*: the first long stroke rises, the last one falls", ok:true, why:"シ has a long stroke that rises; ツ has one that falls from the top. So シャツ is *sha-tsu*, “shirt”."},{t:"*tsashi*: the first long stroke falls, the last one rises", why:"It is the other way round: シ (rising) comes first and ツ (falling) comes last."}]},
-    {id:"e3u1-cp08", lesson:"e3u1-l9", level:3, q:"Using the usual patterns for loanwords, how does the English word “print” become katakana?", options:[{t:"プリンツ", why:"*Tu* would become *tsu* (ツ), so after a final *t* Japanese usually adds *o*: ト."},{t:"ピリント", why:"After most consonants the extra vowel is *u*, so *p* becomes プ, not ピ."},{t:"プリンチ", why:"An extra *i* comes after “ch” and “j” sounds, as in ランチ (lunch). “Print” ends in *t*."},{t:"プリント", ok:true, why:"*P* gets an extra *u* (プ), *ri* is リ, *n* is ン, and after the final *t* the extra vowel is *o*: プ・リ・ン・ト."}]},
-    {id:"e3u1-cp09", lesson:"e3u1-l9", level:3, q:"How many morae (beats) are there in チェックイン (*chekkuin*, check-in at a hotel)?", options:[{t:"6: one for each kana", why:"The small ェ joins チ, so チェ is a single beat. That leaves five."},{t:"5: チェ・ッ・ク・イ・ン", ok:true, why:"チェ is one beat, because the small ェ joins チ. The small ッ and ン each take a full beat."},{t:"4: チェ・ク・イ・ン", why:"The small ッ is a one-beat pause, and a pause still counts as a beat."},{t:"2, like the English syllables *check-in*", why:"English counts syllables; Japanese counts morae. ッ and ン each get a full beat, so it is five."}]},
-    {id:"e3u1-cp10", lesson:"e3u1-l10", level:1, q:"An accent dictionary shows a word with the number [0]. In standard Tokyo Japanese, what does that tell you?", options:[{t:"The first mora is high, and then the pitch drops", why:"That is [1], the head-high pattern, as in [雨]{あめ} (*ame*, rain)."},{t:"The pitch never drops, and a particle after it stays high", ok:true, why:"[0] means no drop: the flat ([平板]{へいばん}, *heiban*) pattern. The word starts low, rises and stays high, even on the particle."},{t:"The word has no pitch and is said all on one note", why:"Every mora is high or low. [0] means the word has no drop, not no melody: it starts low and rises."},{t:"The drop comes on the particle after the word", why:"That is the tail-high ([尾高]{おだか}, *odaka*) pattern, numbered by the word’s length, as in [橋]{はし} [2]."}]},
-    {id:"e3u1-cp11", lesson:"e3u1-l10", level:3, q:"A dictionary marks a three-mora word with the accent [3]. In standard Tokyo Japanese, how does it sound with が after it?", options:[{t:"high–low–low, and が stays low", why:"That is [1]: high on the first mora, then a drop after it."},{t:"low–high–low, and が stays low", why:"That is [2]: the drop comes after the second mora, inside the word ([中高]{なかだか}, *nakadaka*)."},{t:"low–high–high, and が stays high", why:"That is [0], the flat pattern with no drop at all."},{t:"low–high–high, and が drops low", ok:true, why:"[3] means the drop comes after the third mora, the last one. That is tail-high ([尾高]{おだか}): the drop only shows on the particle."}]},
-    {id:"e3u1-cp12", lesson:"e3u1-l5", level:2, q:"ラーメン has four morae: ラ・ー・メ・ン. Which of these words has the same number?", options:[{t:"きょうし (*kyōshi*, teacher)", why:"The small ょ joins き, so きょ is one beat: きょ・う・し is three."},{t:"しゃしん (*shashin*, photo)", why:"しゃ is one beat, so しゃ・し・ん is three."},{t:"ニュース (*nyūsu*, news)", why:"ニュ is one beat and ー adds one: ニュ・ー・ス is three."},{t:"せっけん (*sekken*, soap)", ok:true, why:"せ・っ・け・ん: the small っ and ん each take a full beat, so it is four, like ラーメン."}]}
+    {id:"e3u1-cp01", lesson:"e3u1-l1", level:1, q:"Rodrigo wants to write *yama* (mountain) in a note, but he hasn’t learned its kanji yet. What should he do?", options:[{t:"Write it in katakana, ヤマ, because it is a noun", why:"Katakana is mainly for loanwords, foreign names, sound words and emphasis. *Yama* is a native Japanese word, even though it’s a noun."},{t:"Write it in romaji, *yama*, until he learns the kanji", why:"You’ll almost never find romaji in real Japanese text. Rodrigo can already write any word by its sound in hiragana."},{t:"Write it in hiragana, やま: that is normal and correct", ok:true, why:"It’s normal to write a word in hiragana when you don’t know its kanji. Japanese children and adults do it too, and Rodrigo can switch to the kanji later."},{t:"Leave the word out, because nouns must be in kanji", why:"Nouns don’t have to be in kanji. Rodrigo can write any word in hiragana, even before he knows its kanji."}]},
+    {id:"e3u1-cp02", lesson:"e3u1-l1", level:2, q:"Yến sees two signs for the same town, まつしま. A new one says *Matsushima*; an old one says *Matusima*. Why are they different?", options:[{t:"*Matusima* is the name of a different town", why:"Both signs stand for the same kana, まつしま. Romaji systems differ in how they write し and つ."},{t:"*Matusima* leaves out a short pause in the name", why:"Romaji shows a pause (small っ) by doubling a consonant, and neither spelling does that. They only differ in how they write し and つ."},{t:"*Matsushima* is English, and *Matusima* is Japanese", why:"Both signs are in romaji, which is Japanese in Latin letters, but they follow two different systems. Hepburn, the one this course uses, writes *shi* and *tsu*."},{t:"The old sign follows rules that wrote し and つ as *si* and *tu*", ok:true, why:"The 1954 rules preferred spellings such as *si* and *tu*. Hepburn writes *shi* and *tsu*, and so do Japan’s 2025 rules. Both signs name the same town."}]},
+    {id:"e3u1-cp03", lesson:"e3u1-l7", level:2, q:"How do you read the two は in はなは きれいです (“The flower is pretty”)?", options:[{t:"*wa*, then *wa*", why:"You only say *wa* when は is a particle. Inside an ordinary word such as はな (*hana*, flower), は keeps its normal sound, *ha*."},{t:"*ha*, then *wa*", ok:true, why:"The first は is part of the word はな (*hana*), so you say *ha*. The second は is the particle after that word, so you say *wa*."},{t:"*ha*, then *ha*", why:"The particle is written は, but you say *wa*. Its spelling is older than its pronunciation."},{t:"*wa*, then *ha*", why:"You have them in the wrong order. In the word はな you say *ha*, and the particle after it is said *wa*."}]},
+    {id:"e3u1-cp04", lesson:"e3u1-l3", level:1, q:"Rodrigo is copying *gomi* (garbage) from the house’s garbage calendar. He knows こ is *ko*. How does he write *go*?", options:[{t:"Add the small circle ゜ to こ", why:"The circle ゜ is only used in the は row, where it turns *h* into *p*. To turn *k* into *g*, Rodrigo needs ゛."},{t:"Put a small っ in front of こ", why:"A small っ is a one-beat pause before a consonant. It doesn’t change *k* into *g*."},{t:"Add う after こ to make こう", why:"An extra う makes the vowel long, *kō*, but the consonant is still *k*."},{t:"Add the two short strokes ゛ to こ", ok:true, why:"The two strokes ゛ (dakuten) make the consonant voiced, so *k* becomes *g* and こ becomes ご. The word is ごみ."}]},
+    {id:"e3u1-cp05", lesson:"e3u1-l8", level:2, q:"Cheska reads まっちゃ (green tea) on a café menu as *ma-tsu-cha*. What has she got wrong?", options:[{t:"The small っ is a pause, not *tsu*: *matcha*, three beats", ok:true, why:"A small っ is a silent beat before the next consonant. That gives まっちゃ three beats, ま・っ・ちゃ, and it’s written *matcha*."},{t:"The ちゃ should be two beats: *chi-ya*", why:"A small ゃ blends with the kana before it, so ちゃ is one sound and one beat, *cha*."},{t:"The small っ is *tsu*, but it should be said very quietly", why:"A small っ has no sound of its own. It holds the next consonant for one beat."},{t:"The first vowel should be long: *mā-cha*", why:"This word has no long vowel. The extra beat is the pause of the small っ, and the *a* stays short."}]},
+    {id:"e3u1-cp06", lesson:"e3u1-l8", level:3, q:"Cheska wants to type *kōri* (ice) on a romaji keyboard and get the correct hiragana. What should she type?", options:[{t:"*kouri*", why:"Most long *o* sounds are spelled おう, but こおり is on the short list of words with おお. *Kouri* would give Cheska こうり."},{t:"*kōri*", why:"The line over the *ō* is part of the Hepburn spelling, which is meant for readers. On a keyboard, Cheska has to type every kana, letter by letter."},{t:"*koori*", ok:true, why:"こおり is one of the few words that spell a long *o* with お. A keyboard needs every kana, so Cheska has to type *koori*."},{t:"*kori*", why:"*Kori* gives you こり, with a short *o*. A long vowel takes two beats, so it needs a second kana."}]},
+    {id:"e3u1-cp07", lesson:"e3u1-l4", level:2, q:"Cheska sees シャツ on a clothes label. Which reading is right?", options:[{t:"*tsatsu*: both long strokes fall from the top", why:"In the first kana, the short strokes are stacked on the left and the long stroke rises, so it’s シ (*shi*)."},{t:"*shashi*: both long strokes rise from the bottom", why:"In the last kana, the short strokes stand along the top and the long stroke falls, so it’s ツ (*tsu*)."},{t:"*shatsu*: the first long stroke rises, the last one falls", ok:true, why:"The long stroke of シ rises, and the long stroke of ツ falls from the top. So シャツ is *sha-tsu*, “shirt”."},{t:"*tsashi*: the first long stroke falls, the last one rises", why:"You have them backward. シ, with the rising stroke, comes first, and ツ, with the falling one, comes last."}]},
+    {id:"e3u1-cp08", lesson:"e3u1-l9", level:3, q:"Using the usual patterns for loanwords, how does the English word “print” become katakana?", options:[{t:"プリンツ", why:"With a *u*, the *t* would become *tsu* (ツ). That’s why Japanese usually adds *o* after a final *t*: ト."},{t:"ピリント", why:"After most consonants the extra vowel is *u*, so the *p* becomes プ, not ピ."},{t:"プリンチ", why:"Japanese adds an *i* after “ch” and “j” sounds, as in ランチ (lunch), but “print” ends in *t*."},{t:"プリント", ok:true, why:"The *p* gets an extra *u* (プ), *ri* is リ and *n* is ン. After the final *t*, the extra vowel is *o*: プ・リ・ン・ト."}]},
+    {id:"e3u1-cp09", lesson:"e3u1-l9", level:3, q:"How many morae (beats) are there in チェックイン (*chekkuin*, check-in at a hotel)?", options:[{t:"6: one for each kana", why:"The small ェ blends with チ, so チェ is a single beat. That leaves five."},{t:"5: チェ・ッ・ク・イ・ン", ok:true, why:"チェ is one beat, because the small ェ blends with チ. The small ッ and the ン each take a full beat."},{t:"4: チェ・ク・イ・ン", why:"You left out the small ッ. It’s a pause of one beat, and a pause still counts."},{t:"2, like the English syllables *check-in*", why:"English counts syllables, but Japanese counts morae. ッ and ン each get a full beat, so the word has five."}]},
+    {id:"e3u1-cp10", lesson:"e3u1-l10", level:1, q:"An accent dictionary shows a word with the number [0]. In standard Tokyo Japanese, what does that tell you?", options:[{t:"The first mora is high, and then the pitch drops", why:"That pattern has the number [1]. It’s called head-high, as in [雨]{あめ} (*ame*, rain)."},{t:"The pitch never drops, and a particle after it stays high", ok:true, why:"[0] means that the pitch doesn’t drop. This is the flat ([平板]{へいばん}, *heiban*) pattern: the word starts low, rises and stays high, even on the particle."},{t:"The word has no pitch and is said all on one note", why:"In Tokyo Japanese, every mora is high or low. A word with [0] still has a melody, because it starts low and rises. It just never drops."},{t:"The drop comes on the particle after the word", why:"That’s the tail-high ([尾高]{おだか}, *odaka*) pattern. Its number is the length of the word, as in [橋]{はし} [2]."}]},
+    {id:"e3u1-cp11", lesson:"e3u1-l10", level:3, q:"A dictionary marks a three-mora word with the accent [3]. In standard Tokyo Japanese, how does it sound with が after it?", options:[{t:"high–low–low, and が stays low", why:"This melody is [1]. The first mora is high, and the pitch drops right after it."},{t:"low–high–low, and が stays low", why:"This melody is [2]. The pitch drops after the second mora, inside the word ([中高]{なかだか}, *nakadaka*)."},{t:"low–high–high, and が stays high", why:"This melody is [0], the flat pattern, which has no drop at all."},{t:"low–high–high, and が drops low", ok:true, why:"[3] means that the pitch drops after the third mora, which is the last one here. This is the tail-high pattern ([尾高]{おだか}), and you only hear the drop on the particle."}]},
+    {id:"e3u1-cp12", lesson:"e3u1-l5", level:2, q:"ラーメン has four morae: ラ・ー・メ・ン. Which of these words has the same number?", options:[{t:"きょうし (*kyōshi*, teacher)", why:"The small ょ blends with き, so きょ is one beat. That makes three beats: きょ・う・し."},{t:"しゃしん (*shashin*, photo)", why:"しゃ is one beat, so *shashin* has three: しゃ・し・ん."},{t:"ニュース (*nyūsu*, news)", why:"ニュ is one beat and ー adds another, so *nyūsu* has three: ニュ・ー・ス."},{t:"せっけん (*sekken*, soap)", ok:true, why:"The small っ and the ん each take a full beat, so *sekken* has four, like ラーメン: せ・っ・け・ん."}]}
   ],
   codex:[
     {id:"japanese-writing-system", title:"The Japanese writing system", aka:["three scripts","kanji, hiragana and katakana","日本語の文字"], tags:["japanese","writing","foundations"],
@@ -2427,77 +2427,77 @@ ICA.addUnit({
   ],
   bank:[
     /* How Japanese writing works */
-    {id:"e3u1-q01", lesson:"e3u1-l1", level:1, q:"Which Japanese script mainly carries the **meaning** of nouns and of verb and adjective stems?", options:[{t:"Kanji", ok:true, why:"Kanji are characters that stand for meanings, such as [山]{やま} (mountain) and the [飲]{の} (drink) in [飲]{の}みます."},{t:"Hiragana", why:"Hiragana mostly carries grammar: particles such as は and endings such as ～ます."},{t:"Katakana", why:"Katakana mostly writes loanwords and foreign names, by sound."},{t:"Romaji", why:"Romaji is Japanese in Latin letters, used for signs and typing, not for ordinary texts."}]},
-    {id:"e3u1-q02", lesson:"e3u1-l1", level:2, q:"In トビーさんは[毎朝]{まいあさ}コーヒーを[飲]{の}みます (“Toby drinks coffee every morning”), which part is written in katakana and is a loanword?", options:[{t:"コーヒー", ok:true, why:"コーヒー (*kōhī*, coffee) is angular katakana and a borrowed word. (トビー is katakana too, but it is a name.)"},{t:"[毎朝]{まいあさ}", why:"[毎朝]{まいあさ} (*maiasa*, every morning) is two kanji."},{t:"を", why:"を is the hiragana particle that marks the object."},{t:"みます", why:"みます is the hiragana ending of the verb [飲]{の}みます."}]},
-    {id:"e3u1-q03", lesson:"e3u1-l1", level:2, q:"Yến sees モンドラゴン on one of the mailboxes at her new share house. Why is the name written in katakana?", options:[{t:"It is a name from another language", ok:true, why:"Names of people and places from outside Japan are normally written in katakana."},{t:"Katakana shows that the person is a teacher", why:"Scripts don’t show someone’s job or status."},{t:"Katakana is the polite script for names", why:"Scripts don’t carry politeness. Japanese names are usually written in kanji."},{t:"Names always use katakana in Japanese", why:"Most Japanese names are written in kanji; katakana is typical for names from other languages."}]},
-    {id:"e3u1-q04", lesson:"e3u1-l1", level:1, q:"In Hepburn romaji, how is the kana つ written?", options:[{t:"*tsu*", ok:true, why:"つ sounds like the “ts” of “cats” plus *u*, and Hepburn writes it *tsu*."},{t:"*tu*", why:"*Tu* is the older Kunrei spelling. Hepburn writes the actual sound, *tsu*."},{t:"*su*", why:"*Su* is す, a different kana in the さ row."},{t:"*zu*", why:"*Zu* is ず or づ, with the dakuten."}]},
-    {id:"e3u1-q06", lesson:"e3u1-l1", level:3, q:"Rodrigo notices that Japanese text has no spaces between words. What mainly helps Japanese readers see where words begin and end?", options:[{t:"The changes between kanji, hiragana and katakana", ok:true, why:"Meaning words in kanji, grammar in hiragana and loanwords in katakana make word boundaries visible."},{t:"Capital letters at the start of each word", why:"Japanese scripts have no capital letters."},{t:"A comma after every word", why:"Japanese uses commas (、) for pauses in a sentence, not between every word."},{t:"Romaji printed under every line", why:"Ordinary Japanese text has no romaji."}]},
-    {id:"e3u1-q08", lesson:"e3u1-l1", level:3, q:"Cheska reads a Japanese children’s book written almost entirely in hiragana, with spaces between words. What is the best explanation?", options:[{t:"Books for young readers often avoid kanji", ok:true, why:"Hiragana can spell any word by sound, so children’s books (and learner materials) often use it instead of kanji, with spaces to help."},{t:"The writer has made a lot of spelling mistakes", why:"Writing words in hiragana is not a mistake; it is normal for young readers."},{t:"It must be an old book from before kanji were used", why:"Kanji have been used in Japan for more than a thousand years; children’s books use hiragana by choice."},{t:"It is written in a dialect that has no kanji", why:"Dialects use the same scripts. The choice of hiragana is about the readers, not the dialect."}]},
-    {id:"e3u1-q09", lesson:"e3u1-l1", level:2, q:"Why is it worth moving from romaji to kana early on?", options:[{t:"Kana show details that romaji hides", ok:true, why:"Kana show the spelling Japanese readers see, such as whether a long *ō* is spelled おう or おお. Romaji loses some of it and is rare in real texts."},{t:"Romaji is not allowed in Japan", why:"Romaji is used on signs, passports and keyboards; it just isn’t used for ordinary text."},{t:"Keyboards can’t type Japanese with romaji", why:"Most people type Japanese with romaji input; it turns into kana as you type."},{t:"Romaji can only write katakana words", why:"Romaji can write any Japanese word. The issue is that it hides spelling details and is rare in real texts."}]},
+    {id:"e3u1-q01", lesson:"e3u1-l1", level:1, q:"Which Japanese script mainly carries the **meaning** of nouns and of verb and adjective stems?", options:[{t:"Kanji", ok:true, why:"Each kanji stands for a meaning, such as [山]{やま} (mountain) or the [飲]{の} (drink) in [飲]{の}みます."},{t:"Hiragana", why:"Hiragana is mostly used for grammar, such as the particle は or the ending ～ます."},{t:"Katakana", why:"Katakana mostly writes loanwords and foreign names, and it shows how they sound."},{t:"Romaji", why:"Romaji is Japanese in Latin letters. It’s used for signs and typing, but not for ordinary texts."}]},
+    {id:"e3u1-q02", lesson:"e3u1-l1", level:2, q:"In トビーさんは[毎朝]{まいあさ}コーヒーを[飲]{の}みます (“Toby drinks coffee every morning”), which part is written in katakana and is a loanword?", options:[{t:"コーヒー", ok:true, why:"コーヒー (*kōhī*, coffee) has the angular shapes of katakana, and it’s a borrowed word. (トビー is in katakana too, but it’s a name.)"},{t:"[毎朝]{まいあさ}", why:"[毎朝]{まいあさ} (*maiasa*, every morning) is written with two kanji."},{t:"を", why:"を is the particle that marks the object, and it’s written in hiragana."},{t:"みます", why:"みます is the ending of the verb [飲]{の}みます, and it’s written in hiragana."}]},
+    {id:"e3u1-q03", lesson:"e3u1-l1", level:2, q:"Yến sees モンドラゴン on one of the mailboxes at her new share house. Why is the name written in katakana?", options:[{t:"It is a name from another language", ok:true, why:"Names of people and places from outside Japan are normally written in katakana."},{t:"Katakana shows that the person is a teacher", why:"A script doesn’t tell you anything about a person’s job or status."},{t:"Katakana is the polite script for names", why:"No script is more polite than another. Japanese names are usually written in kanji."},{t:"Names always use katakana in Japanese", why:"Most Japanese names are written in kanji. You usually see katakana when a name comes from another language."}]},
+    {id:"e3u1-q04", lesson:"e3u1-l1", level:1, q:"In Hepburn romaji, how is the kana つ written?", options:[{t:"*tsu*", ok:true, why:"つ sounds like the “ts” in “cats” with a *u* after it, and Hepburn writes it *tsu*."},{t:"*tu*", why:"*Tu* is the older Kunrei spelling. Hepburn shows how the kana really sounds, so it’s *tsu*."},{t:"*su*", why:"*Su* is how you write す, a different kana in the さ row."},{t:"*zu*", why:"*Zu* is how you write ず or づ, which have the dakuten."}]},
+    {id:"e3u1-q06", lesson:"e3u1-l1", level:3, q:"Rodrigo notices that Japanese text has no spaces between words. What mainly helps Japanese readers see where words begin and end?", options:[{t:"The changes between kanji, hiragana and katakana", ok:true, why:"Words with meaning are usually in kanji, grammar is in hiragana, and loanwords are in katakana. When the script changes, readers can see that a new part starts."},{t:"Capital letters at the start of each word", why:"There are no capital letters in the Japanese scripts."},{t:"A comma after every word", why:"Japanese has commas (、), but they mark pauses in a sentence and don’t come after every word."},{t:"Romaji printed under every line", why:"You won’t find romaji in ordinary Japanese text."}]},
+    {id:"e3u1-q08", lesson:"e3u1-l1", level:3, q:"Cheska reads a Japanese children’s book written almost entirely in hiragana, with spaces between words. What is the best explanation?", options:[{t:"Books for young readers often avoid kanji", ok:true, why:"Hiragana can spell any word by its sound. That’s why children’s books (and materials for learners) often use it instead of kanji, with spaces to help."},{t:"The writer has made a lot of spelling mistakes", why:"It isn’t a mistake to write words in hiragana, and it’s normal in books for young readers."},{t:"It must be an old book from before kanji were used", why:"Kanji have been used in Japan for more than a thousand years. The people who make children’s books choose hiragana."},{t:"It is written in a dialect that has no kanji", why:"Dialects use the same scripts. This book is in hiragana because of who reads it, not because of a dialect."}]},
+    {id:"e3u1-q09", lesson:"e3u1-l1", level:2, q:"Why is it worth moving from romaji to kana early on?", options:[{t:"Kana show details that romaji hides", ok:true, why:"With kana, you see the same spelling as Japanese readers, such as whether a long *ō* is おう or おお. Romaji loses some of this, and it’s rare in real texts."},{t:"Romaji is not allowed in Japan", why:"Romaji is allowed, and you’ll see it on signs, passports and keyboards. It just isn’t used for ordinary text."},{t:"Keyboards can’t type Japanese with romaji", why:"Most people do type Japanese with romaji, and it turns into kana as they type."},{t:"Romaji can only write katakana words", why:"Romaji can write any Japanese word. The problem is that it hides spelling details and is rare in real texts."}]},
     /* Five vowels and the kana table */
-    {id:"e3u1-q05", lesson:"e3u1-l6", level:1, q:"How many basic hiragana are used in modern Japanese, not counting kana with ゛ or ゜?", options:[{t:"46", ok:true, why:"The [五十音]{ごじゅうおん} grid has 50 places, but only 46 basic kana are in use today."},{t:"50", why:"50 is the number of places in the “fifty sounds” grid, some of which are empty or obsolete."},{t:"48", why:"48 includes ゐ and ゑ, which are no longer used in standard spelling."},{t:"71", why:"71 adds the 25 kana with ゛ and ゜. The question asks for the basic kana only."}]},
-    {id:"e3u1-q07", lesson:"e3u1-l6", level:1, q:"In [五十音]{ごじゅうおん} order, which row comes straight after the さ row?", options:[{t:"The た row", ok:true, why:"a, ka, sa, **ta**, na, ha, ma, ya, ra, wa."},{t:"The な row", why:"な comes after た: …sa, ta, **na**."},{t:"The は row", why:"は comes later: …ta, na, **ha**."},{t:"The か row", why:"か comes before さ: a, **ka**, sa."}]},
-    {id:"e3u1-q46", lesson:"e3u1-l6", level:1, q:"Which kana is the vowel *o*?", options:[{t:"お", ok:true, why:"お has three strokes, and the last one is a separate dot at the top right."},{t:"あ", why:"あ (*a*) looks like お but has no separate dot."},{t:"う", why:"う is *u*: a short dash, then a curved stroke."},{t:"え", why:"え is *e*: a short dash, then a zigzag stroke."}]},
-    {id:"e3u1-q47", lesson:"e3u1-l6", level:1, q:"Reading across one row of the [五十音]{ごじゅうおん} table (for example か き く け こ), what stays the same?", options:[{t:"The consonant", ok:true, why:"Each row keeps one consonant, here *k*, and runs through the five vowels."},{t:"The vowel", why:"The vowel changes along a row: *ka, ki, ku, ke, ko*. It stays the same down a column."},{t:"The number of strokes", why:"Kana in one row have different numbers of strokes. The row is about sound."},{t:"The pitch", why:"Pitch belongs to words, not to kana in the table."}]},
-    {id:"e3u1-q48", lesson:"e3u1-l6", level:2, q:"Which word is written only with vowel kana?", options:[{t:"いえ (*ie*, house)", ok:true, why:"い and え are both vowels from the あ row."},{t:"いぬ (*inu*, dog)", why:"ぬ is *n* + *u*, from the な row."},{t:"あさ (*asa*, morning)", why:"さ is *s* + *a*, from the さ row."},{t:"うみ (*umi*, sea)", why:"み is *m* + *i*, from the ま row."}]},
-    {id:"e3u1-q49", lesson:"e3u1-l6", level:3, q:"A friend wants to know both kana well before a trip in two months. Which plan fits best with what memory research says?", options:[{t:"A short session every day, recalling each kana before checking it", ok:true, why:"Spaced practice plus trying to recall before you check is the combination that lasts. The Kanji Lab is built on it."},{t:"One long session on the last weekend before the trip", why:"Cramming works for a day or two, then fades fast. Spreading practice out works much better."},{t:"Reading the whole chart once a week", why:"Reading a chart is looking, not recalling. It builds weak memories, and once a week is too far apart at first."},{t:"Writing each kana a hundred times on the first day, then stopping", why:"Lots of practice on one day, with no reviews later, is soon forgotten."}]},
+    {id:"e3u1-q05", lesson:"e3u1-l6", level:1, q:"How many basic hiragana are used in modern Japanese, not counting kana with ゛ or ゜?", options:[{t:"46", ok:true, why:"The [五十音]{ごじゅうおん} grid has 50 places, but only 46 basic kana are in use today."},{t:"50", why:"The “fifty sounds” grid has 50 places, but some of them are empty or obsolete."},{t:"48", why:"You get 48 if you include ゐ and ゑ, which are no longer used in standard spelling."},{t:"71", why:"You get 71 if you add the 25 kana with ゛ and ゜. The question only asks for the basic ones."}]},
+    {id:"e3u1-q07", lesson:"e3u1-l6", level:1, q:"In [五十音]{ごじゅうおん} order, which row comes straight after the さ row?", options:[{t:"The た row", ok:true, why:"The order of the rows is a, ka, sa, **ta**, na, ha, ma, ya, ra, wa."},{t:"The な row", why:"The な row comes after the た row: …sa, ta, **na**."},{t:"The は row", why:"The は row comes later: …ta, na, **ha**."},{t:"The か row", why:"The か row comes before the さ row: a, **ka**, sa."}]},
+    {id:"e3u1-q46", lesson:"e3u1-l6", level:1, q:"Which kana is the vowel *o*?", options:[{t:"お", ok:true, why:"お has three strokes, and the last one is a separate dot at the top right."},{t:"あ", why:"あ (*a*) looks like お but has no separate dot."},{t:"う", why:"う is *u*. It has a short dash and then a curved stroke."},{t:"え", why:"え is *e*. It has a short dash and then a zigzag stroke."}]},
+    {id:"e3u1-q47", lesson:"e3u1-l6", level:1, q:"Reading across one row of the [五十音]{ごじゅうおん} table (for example か き く け こ), what stays the same?", options:[{t:"The consonant", ok:true, why:"Every row has one consonant, here *k*, which is combined with each of the five vowels."},{t:"The vowel", why:"The vowel changes along a row: *ka, ki, ku, ke, ko*. It stays the same down a column."},{t:"The number of strokes", why:"The kana in one row have different numbers of strokes. A row groups them by their sound."},{t:"The pitch", why:"The table doesn’t show pitch. Pitch belongs to whole words, not to single kana."}]},
+    {id:"e3u1-q48", lesson:"e3u1-l6", level:2, q:"Which word is written only with vowel kana?", options:[{t:"いえ (*ie*, house)", ok:true, why:"い and え are both vowels, and they’re in the あ row."},{t:"いぬ (*inu*, dog)", why:"ぬ is *n* + *u*, so it has a consonant. It’s in the な row."},{t:"あさ (*asa*, morning)", why:"さ is *s* + *a*, so it has a consonant. It’s in the さ row."},{t:"うみ (*umi*, sea)", why:"み is *m* + *i*, so it has a consonant. It’s in the ま row."}]},
+    {id:"e3u1-q49", lesson:"e3u1-l6", level:3, q:"A friend wants to know both kana well before a trip in two months. Which plan fits best with what memory research says?", options:[{t:"A short session every day, recalling each kana before checking it", ok:true, why:"You remember best when you spread your practice out and try to recall each kana before you check it. The Kanji Lab is built on this combination."},{t:"One long session on the last weekend before the trip", why:"If you cram, you remember the kana for a day or two, and then you forget them quickly. It works much better to spread the practice out."},{t:"Reading the whole chart once a week", why:"When you read a chart, you look at the kana but don’t have to recall them, so you don’t remember them well. Once a week is also too far apart at first."},{t:"Writing each kana a hundred times on the first day, then stopping", why:"Even if you practice a lot on one day, you’ll soon forget it when no reviews follow."}]},
     /* Hiragana I: the か, さ, た and な rows */
-    {id:"e3u1-q10", lesson:"e3u1-l2", level:1, q:"How is the hiragana ち read?", options:[{t:"*chi*", ok:true, why:"ち is in the た row and sounds like the start of “cheese”: *chi*."},{t:"*ti*", why:"The た row has no plain *ti* in basic kana; ち is *chi*."},{t:"*shi*", why:"*Shi* is し, in the さ row."},{t:"*tsu*", why:"*Tsu* is つ, the next kana in the た row."}]},
-    {id:"e3u1-q50", lesson:"e3u1-l2", level:1, q:"Which kana is *ki*?", options:[{t:"き", ok:true, why:"き has two cross strokes. さ, its look-alike, has one."},{t:"さ", why:"さ (*sa*) has only one cross stroke."},{t:"ち", why:"ち is *chi*: one cross stroke and a bottom that bulges to the right."},{t:"こ", why:"こ is *ko*: two short separate strokes."}]},
-    {id:"e3u1-q51", lesson:"e3u1-l2", level:1, q:"How do you read なつ (summer)?", options:[{t:"*natsu*", ok:true, why:"な is *na*, and つ is *tsu*, the “ts” of “cats” plus *u*."},{t:"*nasu*", why:"*Nasu* would be なす, with す. つ has the “ts” sound."},{t:"*nachi*", why:"*Chi* is ち. The second kana here is つ, *tsu*."},{t:"*natu*", why:"*Natu* is the older Kunrei spelling. Hepburn writes つ as *tsu*."}]},
-    {id:"e3u1-q52", lesson:"e3u1-l2", level:2, q:"Which word is *inu* (dog)?", options:[{t:"いぬ", ok:true, why:"ぬ starts with two crossed strokes and ends in a loop: *nu*."},{t:"いね", why:"ね (*ne*) starts with a straight line down. いね is *ine*, a rice plant."},{t:"いの", why:"の is *no*: this reads *ino*."},{t:"ぬい", why:"The kana are in the wrong order: this reads *nui*."}]},
-    {id:"e3u1-q53", lesson:"e3u1-l2", level:2, q:"In everyday standard Tokyo speech, すき (*suki*, liked) often sounds like “ski”. Why?", options:[{t:"The *u* is whispered between the *s* and the *k*", ok:true, why:"い and う are often said without voice between sounds such as *s* and *k*. The beat is still there."},{t:"す is a silent kana", why:"す is a normal kana, *su*. Only its vowel is whispered here, and only in some speech."},{t:"It is a different word from すき", why:"It is the same word. Whispering a vowel doesn’t change the meaning."},{t:"Japanese drops every vowel after *s*", why:"Only some vowels are whispered, mainly い and う between or after voiceless sounds. How much people do it varies."}]},
-    {id:"e3u1-q54", lesson:"e3u1-l2", level:3, q:"Toby reads くつ (shoes) aloud as *kusu*. What should he fix?", options:[{t:"つ: it is *tsu*, with the “ts” of “cats”", ok:true, why:"*Kusu* uses the sound of す. つ starts with “ts”: *kutsu*."},{t:"く: it should be *ka*", why:"く is *ku*, and he read it right."},{t:"Nothing: *kusu* is an accepted reading", why:"つ and す are different kana with different sounds. *Kusu* would be くす."},{t:"He needs a long vowel: *kūtsu*", why:"There is no long vowel in くつ. Only the sound of つ is wrong."}]},
+    {id:"e3u1-q10", lesson:"e3u1-l2", level:1, q:"How is the hiragana ち read?", options:[{t:"*chi*", ok:true, why:"ち belongs to the た row, and it sounds like the start of “cheese”: *chi*."},{t:"*ti*", why:"The basic kana of the た row have no plain *ti*. The kana in that place is ち, and it’s read *chi*."},{t:"*shi*", why:"*Shi* is how you read し, which is in the さ row."},{t:"*tsu*", why:"*Tsu* is how you read つ, the next kana in the た row."}]},
+    {id:"e3u1-q50", lesson:"e3u1-l2", level:1, q:"Which kana is *ki*?", options:[{t:"き", ok:true, why:"き has two cross strokes. さ looks very similar but has only one."},{t:"さ", why:"さ (*sa*) has only one cross stroke."},{t:"ち", why:"ち is *chi*. It has one cross stroke, and its bottom bulges to the right."},{t:"こ", why:"こ is *ko*. It has two short, separate strokes."}]},
+    {id:"e3u1-q51", lesson:"e3u1-l2", level:1, q:"How do you read なつ (summer)?", options:[{t:"*natsu*", ok:true, why:"な is *na*, and つ is *tsu*, with the “ts” of “cats” and then a *u*."},{t:"*nasu*", why:"*Nasu* would be written なす, with す. The kana つ has the “ts” sound."},{t:"*nachi*", why:"*Chi* would be written ち, but the second kana here is つ, *tsu*."},{t:"*natu*", why:"*Natu* is the older Kunrei spelling. Hepburn writes つ as *tsu*."}]},
+    {id:"e3u1-q52", lesson:"e3u1-l2", level:2, q:"Which word is *inu* (dog)?", options:[{t:"いぬ", ok:true, why:"ぬ is *nu*. It starts with two crossed strokes and ends in a loop."},{t:"いね", why:"ね (*ne*) starts with a straight line down, so いね is *ine*, a rice plant."},{t:"いの", why:"の is *no*, so you’d read this *ino*."},{t:"ぬい", why:"The two kana are in the wrong order, so you’d read this *nui*."}]},
+    {id:"e3u1-q53", lesson:"e3u1-l2", level:2, q:"In everyday standard Tokyo speech, すき (*suki*, liked) often sounds like “ski”. Why?", options:[{t:"The *u* is whispered between the *s* and the *k*", ok:true, why:"Japanese speakers often say い and う without voice between sounds such as *s* and *k*. The beat is still there."},{t:"す is a silent kana", why:"す is an ordinary kana, *su*. Only its vowel is whispered here, and not everybody does it all the time."},{t:"It is a different word from すき", why:"It’s still the same word. A whispered vowel doesn’t change the meaning."},{t:"Japanese drops every vowel after *s*", why:"Only some vowels are whispered, mainly い and う between or after voiceless sounds. Some people do it more than others."}]},
+    {id:"e3u1-q54", lesson:"e3u1-l2", level:3, q:"Toby reads くつ (shoes) aloud as *kusu*. What should he fix?", options:[{t:"つ: it is *tsu*, with the “ts” of “cats”", ok:true, why:"In *kusu* you hear the sound of す. つ starts with “ts”, so the word is *kutsu*."},{t:"く: it should be *ka*", why:"く is *ku*, and Toby read that part right."},{t:"Nothing: *kusu* is an accepted reading", why:"つ and す are different kana with different sounds. *Kusu* would be written くす."},{t:"He needs a long vowel: *kūtsu*", why:"くつ has no long vowel. Toby only needs to fix the sound of つ."}]},
     /* Hiragana II: は to ん, and three particles */
-    {id:"e3u1-q11", lesson:"e3u1-l7", level:1, q:"How is を pronounced in みずを のみます (“I drink water”)?", options:[{t:"*o*, the same as お", ok:true, why:"を is only used as the object particle and is said *o*."},{t:"*wa*", why:"*Wa* is how the particle は is said."},{t:"*e*", why:"*E* is how the particle へ is said."},{t:"It is silent", why:"を is pronounced *o*: *mizu wo nomimasu* is said *mizu o nomimasu*."}]},
-    {id:"e3u1-q12", lesson:"e3u1-l7", level:2, q:"Rodrigo writes えきえ いきます for “I go to the station”. Which particle should he write after えき?", options:[{t:"へ, which is said *e*", ok:true, why:"The direction particle is written へ but said *e*: えきへ いきます (*eki e ikimasu*)."},{t:"え, because that is how it sounds", why:"The sound is *e*, but the spelling rules keep the old spelling へ for this particle."},{t:"は", why:"は (said *wa*) marks the topic, not direction."},{t:"を", why:"を (said *o*) marks the object of a verb, not where you are going."}]},
-    {id:"e3u1-q13", lesson:"e3u1-l7", level:1, q:"What is the clearest difference between ぬ (*nu*) and め (*me*)?", options:[{t:"ぬ ends in a small loop; め doesn’t", ok:true, why:"Both have crossed strokes; only ぬ has the loop at the end."},{t:"め has a dot on top", why:"Neither has a dot. Look at the end of the last stroke."},{t:"ぬ has two cross strokes", why:"The number of strokes isn’t the key difference; the loop is."},{t:"They are two ways of writing the same kana", why:"They are different kana with different sounds."}]},
-    {id:"e3u1-q14", lesson:"e3u1-l7", level:1, q:"How do you make the sound ふ (*fu*)?", options:[{t:"Blow gently through lips that almost touch", ok:true, why:"That gives the soft Japanese *f* sound. The top teeth don’t touch the lower lip."},{t:"Press the top teeth onto the lower lip, as in English “food”", why:"That is the English *f*. Japanese ふ uses the lips only."},{t:"Say a strong English *h*, as in “who”", why:"ふ is close to a breathy sound through the lips, but it isn’t an English “who”."},{t:"Tap the tongue behind the teeth", why:"A tongue tap is how the ら row is made."}]},
-    {id:"e3u1-q15", lesson:"e3u1-l7", level:3, q:"Rodrigo keeps reading れ (*re*) as わ (*wa*). Which feature should he check?", options:[{t:"How the last stroke ends", ok:true, why:"The left strokes are the same; only the ending of the right-hand stroke differs: れ kicks out to the right, わ curves round."},{t:"Whether there is a dot on top", why:"Neither has a dot."},{t:"How many cross strokes there are", why:"Both have one vertical and one cross stroke on the left; the difference is at the end."},{t:"The size of the kana", why:"Size doesn’t tell them apart; the shape of the last stroke does."}]},
-    {id:"e3u1-q16", lesson:"e3u1-l7", level:2, q:"Which is the word for “cat”, *neko*?", options:[{t:"ねこ", ok:true, why:"ね (*ne*), with its loop, plus こ (*ko*)."},{t:"れこ", why:"れ is *re*: this reads *reko*."},{t:"わこ", why:"わ is *wa*: this reads *wako*."},{t:"めこ", why:"め is *me*: this reads *meko*."}]},
-    {id:"e3u1-q17", lesson:"e3u1-l7", level:1, q:"How is the last kana of こんにちは (“hello”) pronounced?", options:[{t:"*wa*", ok:true, why:"こんにちは began as a phrase with the topic particle は, which is said *wa*: *konnichiwa*."},{t:"*ha*", why:"は is *ha* inside ordinary words, but here it is the old particle, said *wa*."},{t:"*e*", why:"*E* is the sound of the particle へ."},{t:"*o*", why:"*O* is the sound of を."}]},
-    {id:"e3u1-q18", lesson:"e3u1-l7", level:2, q:"In さんぽ (*sanpo*, a walk), what does ん sound like?", options:[{t:"Like *m*, because the next sound is *p*", ok:true, why:"Before m, b and p, ん is made with closed lips, like *m*. Romaji still writes *n*."},{t:"Like “ng” in “sing”", why:"ん sounds like “ng” before k and g, as in ぎんこう."},{t:"It is silent", why:"ん always takes a full beat of sound."},{t:"Like a short *nu*", why:"ん has no vowel: it is a nasal sound on its own."}]},
+    {id:"e3u1-q11", lesson:"e3u1-l7", level:1, q:"How is を pronounced in みずを のみます (“I drink water”)?", options:[{t:"*o*, the same as お", ok:true, why:"を is only used as the object particle, and you say it *o*."},{t:"*wa*", why:"*Wa* is how you say the particle は."},{t:"*e*", why:"*E* is how you say the particle へ."},{t:"It is silent", why:"You do hear を in the sentence. *Mizu wo nomimasu* is said *mizu o nomimasu*."}]},
+    {id:"e3u1-q12", lesson:"e3u1-l7", level:2, q:"Rodrigo writes えきえ いきます for “I go to the station”. Which particle should he write after えき?", options:[{t:"へ, which is said *e*", ok:true, why:"The particle for direction is written へ, but you say *e*: えきへ いきます (*eki e ikimasu*)."},{t:"え, because that is how it sounds", why:"The particle does sound like *e*, but the spelling rules keep the old spelling へ for it."},{t:"は", why:"は (said *wa*) marks the topic of a sentence. Rodrigo needs a particle for direction."},{t:"を", why:"を (said *o*) marks the object of a verb, but the station is where Rodrigo is going."}]},
+    {id:"e3u1-q13", lesson:"e3u1-l7", level:1, q:"What is the clearest difference between ぬ (*nu*) and め (*me*)?", options:[{t:"ぬ ends in a small loop; め doesn’t", ok:true, why:"Both kana have crossed strokes, but only ぬ has a loop at the end."},{t:"め has a dot on top", why:"Neither of them has a dot. Look at how the last stroke ends."},{t:"ぬ has two cross strokes", why:"The number of strokes isn’t the clearest difference. Look for the loop."},{t:"They are two ways of writing the same kana", why:"These are two different kana, and they have different sounds."}]},
+    {id:"e3u1-q14", lesson:"e3u1-l7", level:1, q:"How do you make the sound ふ (*fu*)?", options:[{t:"Blow gently through lips that almost touch", ok:true, why:"When you blow through your lips like this, you get the soft Japanese *f* sound. Your top teeth don’t touch your lower lip."},{t:"Press the top teeth onto the lower lip, as in English “food”", why:"This is how you make the English *f*. For Japanese ふ, you use only your lips."},{t:"Say a strong English *h*, as in “who”", why:"ふ is a breathy sound that you make with your lips. It isn’t the *h* of the English word “who”."},{t:"Tap the tongue behind the teeth", why:"With a tap of the tongue, you make the sounds of the ら row."}]},
+    {id:"e3u1-q15", lesson:"e3u1-l7", level:3, q:"Rodrigo keeps reading れ (*re*) as わ (*wa*). Which feature should he check?", options:[{t:"How the last stroke ends", ok:true, why:"The left strokes are the same, so Rodrigo should look at the end of the right-hand stroke. れ kicks out to the right, and わ curves around."},{t:"Whether there is a dot on top", why:"Neither of these kana has a dot."},{t:"How many cross strokes there are", why:"Both have one vertical and one cross stroke on the left, so Rodrigo should look at the end of the kana."},{t:"The size of the kana", why:"The size of a kana doesn’t help here. Rodrigo should look at the shape of the last stroke."}]},
+    {id:"e3u1-q16", lesson:"e3u1-l7", level:2, q:"Which is the word for “cat”, *neko*?", options:[{t:"ねこ", ok:true, why:"ね is *ne*, and you can recognize it by its loop. こ is *ko*."},{t:"れこ", why:"れ is *re*, so you’d read this *reko*."},{t:"わこ", why:"わ is *wa*, so you’d read this *wako*."},{t:"めこ", why:"め is *me*, so you’d read this *meko*."}]},
+    {id:"e3u1-q17", lesson:"e3u1-l7", level:1, q:"How is the last kana of こんにちは (“hello”) pronounced?", options:[{t:"*wa*", ok:true, why:"こんにちは was once the start of a phrase, and its は is the topic particle, which is said *wa*: *konnichiwa*."},{t:"*ha*", why:"は is *ha* inside ordinary words, but the は in こんにちは is the old particle, so you say *wa*."},{t:"*e*", why:"*E* is how you say the particle へ."},{t:"*o*", why:"*O* is how you say を."}]},
+    {id:"e3u1-q18", lesson:"e3u1-l7", level:2, q:"In さんぽ (*sanpo*, a walk), what does ん sound like?", options:[{t:"Like *m*, because the next sound is *p*", ok:true, why:"Before *m*, *b* and *p*, you close your lips for ん, so it sounds like *m*. Romaji still writes *n*."},{t:"Like “ng” in “sing”", why:"ん sounds like “ng” before *k* and *g*, as in ぎんこう. In さんぽ, the next sound is *p*."},{t:"It is silent", why:"You can always hear ん, and it takes a full beat."},{t:"Like a short *nu*", why:"ん has no vowel. It’s a nasal sound on its own."}]},
     /* New sounds: ゛, ゜ and small ゃ ゅ ょ */
-    {id:"e3u1-q19", lesson:"e3u1-l3", level:1, q:"What does the dakuten (゛) do to a kana?", options:[{t:"It makes the consonant voiced", ok:true, why:"The two strokes switch on the voice: k→g, s→z, t→d, h→b. For example, か (*ka*) → が (*ga*)."},{t:"It makes the vowel one beat longer", why:"Long vowels are written with an extra vowel kana or ー."},{t:"It turns an *h* sound into a *p* sound", why:"That is the handakuten, the small circle ゜."},{t:"It makes the kana silent", why:"Silence (a pause) is shown by a small っ."}]},
-    {id:"e3u1-q20", lesson:"e3u1-l3", level:1, q:"Which kana is *pi*?", options:[{t:"ぴ", ok:true, why:"ひ with the small circle ゜ is *pi*."},{t:"び", why:"ひ with the two strokes ゛ is *bi*."},{t:"ひ", why:"With no mark, ひ is *hi*."},{t:"ぴゃ", why:"ぴ plus small ゃ is *pya*."}]},
-    {id:"e3u1-q21", lesson:"e3u1-l3", level:2, q:"Which spelling is *kyaku* (guest, customer)?", options:[{t:"きゃく", ok:true, why:"き + small ゃ blends into one beat, *kya*, then く: *kyaku*."},{t:"きやく", why:"With a full-size や, this reads *kiyaku*, three separate beats."},{t:"きゅく", why:"Small ゅ gives *kyu*: this reads *kyuku*."},{t:"きゃっく", why:"The small っ adds a pause: *kyakku*."}]},
-    {id:"e3u1-q22", lesson:"e3u1-l3", level:1, q:"How is しゃ written in Hepburn romaji?", options:[{t:"*sha*", ok:true, why:"Hepburn writes the sound: し + small ゃ is *sha*."},{t:"*shya*", why:"Hepburn doesn’t keep the *y* after *sh*; the sound is *sha*."},{t:"*sya*", why:"*Sya* is the older Kunrei spelling."},{t:"*shiya*", why:"*Shiya* would be し plus a full-size や, two beats."}]},
-    {id:"e3u1-q55", lesson:"e3u1-l3", level:2, q:"Which pair of words differs only by a dakuten (゛)?", options:[{t:"かき (persimmon) / かぎ (key)", ok:true, why:"き becomes ぎ with the two strokes ゛: *ki* → *gi*."},{t:"きゃく (guest) / きやく (rules)", why:"These differ in the size of や: small ゃ blends, full-size や is a separate beat."},{t:"おと (sound) / おっと (husband)", why:"These differ by a small っ, a one-beat pause."},{t:"ここ (here) / こうこう (high school)", why:"These differ in vowel length, not in a ゛."}]},
-    {id:"e3u1-q56", lesson:"e3u1-l3", level:2, q:"Cheska writes *ocha* (tea) as おちや. What went wrong?", options:[{t:"The や should be small: おちゃ", ok:true, why:"A full-size や is a beat of its own, so おちや reads *o-chi-ya*. A small ゃ blends with ち into *cha*."},{t:"ち needs a ゛", why:"ぢ would be *ji*. *Ocha* needs a plain ち."},{t:"ち should be し", why:"し + ゃ would be *sha*: *osha*. The sound is *cha*."},{t:"Nothing: おちや is the standard spelling", why:"おちや reads *ochiya*, three beats after お. The word needs a small ゃ."}]},
+    {id:"e3u1-q19", lesson:"e3u1-l3", level:1, q:"What does the dakuten (゛) do to a kana?", options:[{t:"It makes the consonant voiced", ok:true, why:"With the two strokes, you use your voice for the consonant: k→g, s→z, t→d, h→b. For example, か (*ka*) becomes が (*ga*)."},{t:"It makes the vowel one beat longer", why:"A long vowel is written with an extra vowel kana or with ー."},{t:"It turns an *h* sound into a *p* sound", why:"The mark that does this is the small circle ゜, called handakuten."},{t:"It makes the kana silent", why:"Japanese shows a silent beat (a pause) with a small っ."}]},
+    {id:"e3u1-q20", lesson:"e3u1-l3", level:1, q:"Which kana is *pi*?", options:[{t:"ぴ", ok:true, why:"When ひ gets the small circle ゜, it’s read *pi*."},{t:"び", why:"When ひ gets the two strokes ゛, it’s read *bi*."},{t:"ひ", why:"This ひ has no mark, so it’s read *hi*."},{t:"ぴゃ", why:"This is ぴ with a small ゃ, so it’s read *pya*."}]},
+    {id:"e3u1-q21", lesson:"e3u1-l3", level:2, q:"Which spelling is *kyaku* (guest, customer)?", options:[{t:"きゃく", ok:true, why:"き and the small ゃ blend into one beat, *kya*. Then comes く, which gives you *kyaku*."},{t:"きやく", why:"This や is full size, so you’d read the word *kiyaku*, with three separate beats."},{t:"きゅく", why:"A small ゅ gives you *kyu*, so you’d read this *kyuku*."},{t:"きゃっく", why:"The small っ adds a pause, so you’d read this *kyakku*."}]},
+    {id:"e3u1-q22", lesson:"e3u1-l3", level:1, q:"How is しゃ written in Hepburn romaji?", options:[{t:"*sha*", ok:true, why:"Hepburn writes what you hear, and し with a small ゃ sounds like *sha*."},{t:"*shya*", why:"Hepburn leaves out the *y* after *sh*, because the sound is *sha*."},{t:"*sya*", why:"*Sya* is the spelling in the older Kunrei system."},{t:"*shiya*", why:"*Shiya* would be し with a full-size や, which makes two beats."}]},
+    {id:"e3u1-q55", lesson:"e3u1-l3", level:2, q:"Which pair of words differs only by a dakuten (゛)?", options:[{t:"かき (persimmon) / かぎ (key)", ok:true, why:"The only difference is the two strokes ゛, which turn き into ぎ: *ki* → *gi*."},{t:"きゃく (guest) / きやく (rules)", why:"These two words differ in the size of や. A small ゃ blends with the き, and a full-size や is a separate beat."},{t:"おと (sound) / おっと (husband)", why:"These two words differ by a small っ, which is a pause of one beat."},{t:"ここ (here) / こうこう (high school)", why:"These two words differ in the length of their vowels, and neither has a ゛."}]},
+    {id:"e3u1-q56", lesson:"e3u1-l3", level:2, q:"Cheska writes *ocha* (tea) as おちや. What went wrong?", options:[{t:"The や should be small: おちゃ", ok:true, why:"A full-size や is a beat of its own, so you’d read おちや *o-chi-ya*. A small ゃ blends with ち into *cha*."},{t:"ち needs a ゛", why:"With ゛, ち becomes ぢ, which is read *ji*. *Ocha* needs an ordinary ち."},{t:"ち should be し", why:"し with a small ゃ would be *sha*, and the word would be *osha*. The sound you need is *cha*."},{t:"Nothing: おちや is the standard spelling", why:"You’d read おちや as *o-chi-ya*, with three beats. *Ocha* has only two, so it needs a small ゃ."}]},
     /* Small っ and long vowels */
-    {id:"e3u1-q23", lesson:"e3u1-l8", level:3, q:"Cheska writes せんせえ for *sensei* (teacher), because that is how it sounds to her. What is the standard spelling?", options:[{t:"せんせい: most words with a long *e* sound are written with い", ok:true, why:"The rules write these words with い, whether said as a long *e* or as *ei*."},{t:"せんせえ is standard, because it matches the sound", why:"Only a few words, such as おねえさん and ええ, use え. *Sensei* uses い."},{t:"せんせ", why:"This drops a whole beat: *sense*."},{t:"せいせい", why:"The first syllable is *sen*, with ん."}]},
-    {id:"e3u1-q24", lesson:"e3u1-l8", level:2, q:"You hear the word for “ice”: *kōri*, with a long *ō*. How is it written in hiragana?", options:[{t:"こおり", ok:true, why:"Most long *ō* sounds are written with う, but こおり is on the short おお list, with おおきい, おおい, とおい, とおる and とお."},{t:"こうり", why:"The natural guess, because a long *ō* is usually written おう. But “ice” is one of the few words written with おお: こおり."},{t:"こーり", why:"The long-vowel mark ー is for katakana words. In hiragana, a long vowel is written with an extra vowel kana."},{t:"こり", why:"That has a short *o*: two beats, not three. The long *ō* needs an extra kana."}]},
-    {id:"e3u1-q25", lesson:"e3u1-l8", level:3, q:"Cheska is reading a word list aloud and says *oto* (おと) for “husband”. What did she leave out?", options:[{t:"The small っ pause: “husband” is おっと (*otto*)", ok:true, why:"おと is “sound”. The one-beat pause before と makes おっと, “husband”."},{t:"A long vowel: “husband” is おおと", why:"There is no long vowel in this word; the missing beat is a pause."},{t:"A dakuten: “husband” is おど", why:"The consonant stays *t*; the difference is the pause before it."},{t:"Nothing: おと also means “husband”", why:"おと means “sound”. The beat count changes the word."}]},
-    {id:"e3u1-q26", lesson:"e3u1-l8", level:1, q:"How many beats does a long vowel take?", options:[{t:"Two", ok:true, why:"A long vowel lasts two beats: おかあさん is お・か・あ・さ・ん."},{t:"One", why:"A short vowel takes one beat; a long one takes two."},{t:"Half a beat", why:"Long vowels are longer, not shorter."},{t:"It depends on the speaker", why:"Speakers vary a little in speed, but a long vowel always counts as two beats."}]},
-    {id:"e3u1-q27", lesson:"e3u1-l8", level:2, q:"What do you type on a romaji keyboard to get ちょっと (*chotto*, a little)?", options:[{t:"*chotto*", ok:true, why:"*Cho* gives ちょ, and doubling the *t* gives っと."},{t:"*choto*", why:"This gives ちょと, with no pause."},{t:"*chotsuto*", why:"This gives ちょつと, with a full-size つ."},{t:"*chooto*", why:"This gives ちょおと, with an extra お."}]},
-    {id:"e3u1-q57", lesson:"e3u1-l8", level:2, q:"Which spelling is *gakkō* (school)?", options:[{t:"がっこう", ok:true, why:"A small っ for the pause, then こう for the long *ō*, as in most words."},{t:"がこう", why:"This has no pause: *gakō*, three beats. *Gakkō* has four."},{t:"がっこお", why:"Most long *ō* sounds are spelled おう. *Gakkō* is not on the short おお list."},{t:"がつこう", why:"A full-size つ is read *tsu*: *gatsukō*. The pause needs a small っ."}]},
+    {id:"e3u1-q23", lesson:"e3u1-l8", level:3, q:"Cheska writes せんせえ for *sensei* (teacher), because that is how it sounds to her. What is the standard spelling?", options:[{t:"せんせい: most words with a long *e* sound are written with い", ok:true, why:"The spelling rules write these words with い, whether you say a long *e* or *ei*."},{t:"せんせえ is standard, because it matches the sound", why:"Only a few words, such as おねえさん and ええ, are written with え. *Sensei* is written with い."},{t:"せんせ", why:"This spelling leaves out a whole beat, so you’d read it *sense*."},{t:"せいせい", why:"The word starts with *sen*, so you need ん after the first せ."}]},
+    {id:"e3u1-q24", lesson:"e3u1-l8", level:2, q:"You hear the word for “ice”: *kōri*, with a long *ō*. How is it written in hiragana?", options:[{t:"こおり", ok:true, why:"Most long *ō* sounds are written with う, but こおり is on the short おお list, with おおきい, おおい, とおい, とおる and とお."},{t:"こうり", why:"This is a natural guess, because a long *ō* is usually written おう. But “ice” is one of the few words with おお: こおり."},{t:"こーり", why:"The long-vowel mark ー is for katakana words. In hiragana, a long vowel is written with an extra vowel kana."},{t:"こり", why:"This word has a short *o*, so it has two beats and not three. The long *ō* needs an extra kana."}]},
+    {id:"e3u1-q25", lesson:"e3u1-l8", level:3, q:"Cheska is reading a word list aloud and says *oto* (おと) for “husband”. What did she leave out?", options:[{t:"The small っ pause: “husband” is おっと (*otto*)", ok:true, why:"おと means “sound”. With a pause of one beat before と, it becomes おっと, “husband”."},{t:"A long vowel: “husband” is おおと", why:"The word for “husband” has no long vowel. The beat that Cheska left out is a pause."},{t:"A dakuten: “husband” is おど", why:"The consonant stays *t*. Cheska left out the pause before it."},{t:"Nothing: おと also means “husband”", why:"おと means “sound”. The word for “husband” has one more beat."}]},
+    {id:"e3u1-q26", lesson:"e3u1-l8", level:1, q:"How many beats does a long vowel take?", options:[{t:"Two", ok:true, why:"A long vowel lasts two beats. In おかあさん, you can count them: お・か・あ・さ・ん."},{t:"One", why:"One beat is the length of a short vowel. A long one takes two."},{t:"Half a beat", why:"A long vowel lasts longer than a short one, and a short one already takes a full beat."},{t:"It depends on the speaker", why:"Some people speak faster than others, but a long vowel always counts as two beats."}]},
+    {id:"e3u1-q27", lesson:"e3u1-l8", level:2, q:"What do you type on a romaji keyboard to get ちょっと (*chotto*, a little)?", options:[{t:"*chotto*", ok:true, why:"With *cho* you get ちょ, and when you double the *t* you get っと."},{t:"*choto*", why:"This gives you ちょと, without the pause."},{t:"*chotsuto*", why:"This gives you ちょつと, with a full-size つ."},{t:"*chooto*", why:"This gives you ちょおと, with an extra お."}]},
+    {id:"e3u1-q57", lesson:"e3u1-l8", level:2, q:"Which spelling is *gakkō* (school)?", options:[{t:"がっこう", ok:true, why:"The word has a small っ for the pause and then こう for the long *ō*, which is the usual spelling."},{t:"がこう", why:"This spelling has no pause, so you’d read it *gakō*, with three beats. *Gakkō* has four."},{t:"がっこお", why:"Most long *ō* sounds are spelled おう, and *gakkō* isn’t on the short list of words with おお."},{t:"がつこう", why:"This つ is full size, so you’d read the word *gatsukō*. The pause needs a small っ."}]},
     /* Katakana: same sounds, new shapes */
-    {id:"e3u1-q29", lesson:"e3u1-l4", level:1, q:"What does the bar ー do in ケーキ (*kēki*, cake)?", options:[{t:"It makes the vowel before it longer", ok:true, why:"It adds one beat: ケー is *kē*, two beats."},{t:"It is a hyphen that joins two separate words", why:"It is the long-vowel mark, not a hyphen."},{t:"It is the kanji for “one”", why:"It looks like [一]{いち}, but in katakana words it is the long-vowel mark."},{t:"It marks a short pause in the word", why:"A pause is shown by small ッ."}]},
-    {id:"e3u1-q30", lesson:"e3u1-l4", level:2, q:"Cheska sees ビル on a sign above a door. Is it a building or beer?", options:[{t:"A building: ビル (*biru*) has a short *i*", ok:true, why:"ビル is “building”; beer is ビール, with the long-vowel bar."},{t:"Beer: ビル is short for ビール", why:"ビル and ビール are different words."},{t:"A bell", why:"Bell is ベル, with ベ (*be*)."},{t:"You can’t tell from the spelling", why:"You can: the bar ー is the difference."}]},
-    {id:"e3u1-q31", lesson:"e3u1-l4", level:1, q:"Which katakana is *n*?", options:[{t:"ン", ok:true, why:"ン’s long stroke rises from the bottom left."},{t:"ソ", why:"ソ (*so*) looks similar, but its long stroke falls from the top."},{t:"シ", why:"シ (*shi*) has two short strokes on the left."},{t:"ツ", why:"ツ (*tsu*) has two short strokes along the top."}]},
-    {id:"e3u1-q58", lesson:"e3u1-l4", level:1, q:"Which katakana is *ka*?", options:[{t:"カ", ok:true, why:"カ looks like hiragana か without the small stroke on the right."},{t:"ケ", why:"ケ is *ke*: its long stroke hangs from the middle of a flat line."},{t:"ク", why:"ク is *ku*: two strokes, with no stroke crossing inside."},{t:"タ", why:"タ is *ta*: like ク with an extra short stroke inside."}]},
-    {id:"e3u1-q59", lesson:"e3u1-l4", level:2, q:"How do you read テスト?", options:[{t:"*tesuto* (test)", ok:true, why:"テ *te*, ス *su*, ト *to*."},{t:"*tsusuto*", why:"The first kana is テ (*te*), with two flat lines, not ツ (*tsu*)."},{t:"*tesoto*", why:"ス (*su*) has a short stroke that branches off; ソ (*so*) is a different shape."},{t:"*nesuto*", why:"The first kana is テ, not ネ (*ne*)."}]},
-    {id:"e3u1-q60", lesson:"e3u1-l4", level:3, q:"Toby is making a sign for a neighborhood fair: “Coffee and juice”. Which spelling of “juice” is standard?", options:[{t:"ジュース", ok:true, why:"ジ + small ュ blends into *ju*, and the bar makes it long: *jūsu*."},{t:"ジユース", why:"A full-size ユ makes two beats, *ji-yū*."},{t:"ジュウス", why:"Katakana writes a long vowel with the bar ー, not an extra ウ."},{t:"ジュス", why:"This has a short *u*. The word is *jūsu*, with a long vowel."}]},
+    {id:"e3u1-q29", lesson:"e3u1-l4", level:1, q:"What does the bar ー do in ケーキ (*kēki*, cake)?", options:[{t:"It makes the vowel before it longer", ok:true, why:"The bar adds one beat to the vowel, so ケー is *kē*, with two beats."},{t:"It is a hyphen that joins two separate words", why:"It looks like a hyphen, but in katakana it’s the mark for a long vowel."},{t:"It is the kanji for “one”", why:"It looks like [一]{いち}, but in katakana words this bar is the mark for a long vowel."},{t:"It marks a short pause in the word", why:"Katakana shows a pause with a small ッ."}]},
+    {id:"e3u1-q30", lesson:"e3u1-l4", level:2, q:"Cheska sees ビル on a sign above a door. Is it a building or beer?", options:[{t:"A building: ビル (*biru*) has a short *i*", ok:true, why:"ビル means “building”. The word for beer is ビール, with the bar for the long vowel."},{t:"Beer: ビル is short for ビール", why:"ビル and ビール are two different words. One isn’t a short form of the other."},{t:"A bell", why:"The word for “bell” is ベル, which starts with ベ (*be*)."},{t:"You can’t tell from the spelling", why:"You can tell from the spelling, because only one of the two words has the bar ー."}]},
+    {id:"e3u1-q31", lesson:"e3u1-l4", level:1, q:"Which katakana is *n*?", options:[{t:"ン", ok:true, why:"The long stroke of ン rises from the bottom left."},{t:"ソ", why:"ソ (*so*) looks similar, but its long stroke falls from the top."},{t:"シ", why:"This is シ (*shi*), which has two short strokes on the left."},{t:"ツ", why:"This is ツ (*tsu*), which has two short strokes along the top."}]},
+    {id:"e3u1-q58", lesson:"e3u1-l4", level:1, q:"Which katakana is *ka*?", options:[{t:"カ", ok:true, why:"カ looks like the hiragana か, but without the small stroke on the right."},{t:"ケ", why:"ケ is *ke*. Its long stroke hangs from the middle of a flat line."},{t:"ク", why:"ク is *ku*. It has two strokes, and no stroke crosses inside."},{t:"タ", why:"タ is *ta*. It looks like ク with an extra short stroke inside."}]},
+    {id:"e3u1-q59", lesson:"e3u1-l4", level:2, q:"How do you read テスト?", options:[{t:"*tesuto* (test)", ok:true, why:"テ is *te*, ス is *su* and ト is *to*."},{t:"*tsusuto*", why:"The first kana has two flat lines, so it’s テ (*te*), not ツ (*tsu*)."},{t:"*tesoto*", why:"The second kana is ス (*su*), with a short stroke that branches off. ソ (*so*) has a different shape."},{t:"*nesuto*", why:"The first kana is テ, not ネ (*ne*)."}]},
+    {id:"e3u1-q60", lesson:"e3u1-l4", level:3, q:"Toby is making a sign for a neighborhood fair: “Coffee and juice”. Which spelling of “juice” is standard?", options:[{t:"ジュース", ok:true, why:"ジ and the small ュ blend into *ju*, and the bar makes the vowel long: *jūsu*."},{t:"ジユース", why:"This ユ is full size, so it makes two beats, *ji-yū*."},{t:"ジュウス", why:"Katakana writes a long vowel with the bar ー and not with an extra ウ."},{t:"ジュス", why:"In this spelling the *u* is short, but the word is *jūsu*, with a long vowel."}]},
     /* Loanwords: how other languages become katakana */
-    {id:"e3u1-q28", lesson:"e3u1-l9", level:1, q:"What is katakana’s main job in modern Japanese?", options:[{t:"Writing loanwords and foreign names", ok:true, why:"Katakana also writes sound words and emphasis, but loanwords and foreign names are its main use."},{t:"Writing particles and grammar endings", why:"Grammar endings are written in hiragana."},{t:"Writing all the nouns in a sentence", why:"Most native nouns use kanji or hiragana."},{t:"Writing polite speech", why:"Scripts don’t mark politeness."}]},
-    {id:"e3u1-q32", lesson:"e3u1-l9", level:3, q:"Rodrigo wants to guess how “bed” is written in katakana. Using the usual patterns, which is right?", options:[{t:"ベッド", ok:true, why:"After *d* the extra vowel is *o*, and the short vowel before it brings a small ッ: *beddo*."},{t:"ベド", why:"The usual pattern adds a ッ after the short vowel: ベッド."},{t:"ベッズ", why:"After *d* the added vowel is *o*, giving ド, not ズ."},{t:"ベッドゥ", why:"ドゥ is a rare spelling for *du*; the standard word is ベッド."}]},
-    {id:"e3u1-q33", lesson:"e3u1-l9", level:1, q:"What sound does ティ make, as in パーティー (party)?", options:[{t:"*ti*", ok:true, why:"テ + small ィ blends into one beat, *ti*."},{t:"*chi*", why:"*Chi* is written チ, a different kana."},{t:"*tei*", why:"*Tei* would be テイ with a full-size イ, two beats."},{t:"*te*", why:"*Te* is テ alone; the small ィ changes the vowel."}]},
-    {id:"e3u1-q34", lesson:"e3u1-l9", level:3, q:"One sign says コンピューター and another says コンピュータ. Which is correct?", options:[{t:"Both: the official guide prefers the final ー, but allows it to be dropped where that is the custom", ok:true, why:"[外来語]{がいらいご}の[表記]{ひょうき} (1991) gives -er endings a long *ā* in principle but accepts dropping the ー, which is common in technical writing."},{t:"Only コンピューター: dropping the ー is a spelling mistake", why:"Dropping it is accepted by custom."},{t:"Only コンピュータ: the ー is old-fashioned", why:"Both spellings are in current use; the guide prefers the ー."},{t:"Neither: the word must be written in kanji", why:"This loanword is normally written in katakana."}]},
-    {id:"e3u1-q35", lesson:"e3u1-l9", level:1, q:"From which language did Japanese take パン (*pan*, bread)?", options:[{t:"Portuguese", ok:true, why:"From Portuguese *pão*, brought by Portuguese traders in the 1500s."},{t:"English", why:"The English word is “bread”, not similar at all."},{t:"French", why:"French *pain* sounds similar, but the Japanese word came from Portuguese."},{t:"German", why:"German gave Japanese words such as アルバイト, but not パン."}]},
-    {id:"e3u1-q36", lesson:"e3u1-l9", level:3, q:"Rodrigo sees an ad for a マンション (*manshon*) at a price he can afford, and expects a huge house. What does マンション usually mean in Japanese?", options:[{t:"An apartment in a building", ok:true, why:"Loanword meanings can shift: マンション is an apartment in an apartment building, often an ordinary one."},{t:"A large country house, as in English", why:"That is the English meaning, not the Japanese one."},{t:"A hotel", why:"Hotel is ホテル."},{t:"A store", why:"A store is usually みせ ([店]{みせ})."}]},
+    {id:"e3u1-q28", lesson:"e3u1-l9", level:1, q:"What is katakana’s main job in modern Japanese?", options:[{t:"Writing loanwords and foreign names", ok:true, why:"You’ll also see katakana for sound words and for emphasis, but it’s mainly used for loanwords and foreign names."},{t:"Writing particles and grammar endings", why:"Particles and grammar endings are written in hiragana."},{t:"Writing all the nouns in a sentence", why:"Most native nouns are written in kanji or hiragana."},{t:"Writing polite speech", why:"No script is more polite than another."}]},
+    {id:"e3u1-q32", lesson:"e3u1-l9", level:3, q:"Rodrigo wants to guess how “bed” is written in katakana. Using the usual patterns, which is right?", options:[{t:"ベッド", ok:true, why:"After *d* the extra vowel is *o*. The vowel before the *d* is short, so the word also gets a small ッ: *beddo*."},{t:"ベド", why:"The usual pattern adds a small ッ after the short vowel, which gives you ベッド."},{t:"ベッズ", why:"After *d* the extra vowel is *o*, so the last kana is ド and not ズ."},{t:"ベッドゥ", why:"ドゥ is a rare spelling for *du*. The standard word is ベッド."}]},
+    {id:"e3u1-q33", lesson:"e3u1-l9", level:1, q:"What sound does ティ make, as in パーティー (party)?", options:[{t:"*ti*", ok:true, why:"テ and the small ィ blend into one beat, *ti*."},{t:"*chi*", why:"*Chi* is written チ, which is a different kana."},{t:"*tei*", why:"*Tei* would be テイ, with a full-size イ and two beats."},{t:"*te*", why:"テ on its own is *te*, but the small ィ changes the vowel."}]},
+    {id:"e3u1-q34", lesson:"e3u1-l9", level:3, q:"One sign says コンピューター and another says コンピュータ. Which is correct?", options:[{t:"Both: the official guide prefers the final ー, but allows it to be dropped where that is the custom", ok:true, why:"The [外来語]{がいらいご}の[表記]{ひょうき} (1991) gives -er endings a long *ā* in principle. It also accepts words without the ー, which are common in technical writing."},{t:"Only コンピューター: dropping the ー is a spelling mistake", why:"Leaving out the ー isn’t a mistake. It’s accepted where that’s the custom."},{t:"Only コンピュータ: the ー is old-fashioned", why:"The ー isn’t old-fashioned. People use both spellings today, and the guide prefers the one with ー."},{t:"Neither: the word must be written in kanji", why:"This word is a loanword, so it’s normally written in katakana."}]},
+    {id:"e3u1-q35", lesson:"e3u1-l9", level:1, q:"From which language did Japanese take パン (*pan*, bread)?", options:[{t:"Portuguese", ok:true, why:"パン comes from Portuguese *pão*. Portuguese traders brought the word in the 1500s."},{t:"English", why:"The English word is “bread”, which doesn’t sound like *pan* at all."},{t:"French", why:"French *pain* sounds similar, but the Japanese word came from Portuguese."},{t:"German", why:"Japanese took words such as アルバイト from German, but not パン."}]},
+    {id:"e3u1-q36", lesson:"e3u1-l9", level:3, q:"Rodrigo sees an ad for a マンション (*manshon*) at a price he can afford, and expects a huge house. What does マンション usually mean in Japanese?", options:[{t:"An apartment in a building", ok:true, why:"The meaning of a loanword can change. In Japanese, マンション is an apartment in an apartment building, and often an ordinary one."},{t:"A large country house, as in English", why:"That’s what the word means in English, but it has a different meaning in Japanese."},{t:"A hotel", why:"The Japanese word for “hotel” is ホテル."},{t:"A store", why:"The usual word for a store is みせ ([店]{みせ})."}]},
     /* Rhythm: counting beats (morae) */
-    {id:"e3u1-q37", lesson:"e3u1-l5", level:1, q:"What is a mora?", options:[{t:"A beat of timing: most kana count as one", ok:true, why:"Morae are the beats Japanese speakers count, as in haiku. Each kana is one beat, except small ゃゅょ, which join the kana before them."},{t:"A syllable, counted exactly as in English", why:"Syllables and morae differ: *shinkansen* has three syllables but six morae."},{t:"A stressed, louder part of a word", why:"Japanese doesn’t mark words with loud stress; that is English."},{t:"The reading of one kanji", why:"A reading can contain several morae."}]},
-    {id:"e3u1-q38", lesson:"e3u1-l5", level:2, q:"How many morae are in にほん (*Nihon*, Japan)?", options:[{t:"3", ok:true, why:"に・ほ・ん: ん is a full beat."},{t:"2", why:"That counts syllables (*Ni-hon*). In morae, ん gets its own beat."},{t:"4", why:"There is no long vowel or pause in にほん."},{t:"5", why:"Each kana is one beat here: three in all."}]},
-    {id:"e3u1-q39", lesson:"e3u1-l5", level:2, q:"How many morae are in ちょっと (*chotto*, a little)?", options:[{t:"3", ok:true, why:"ちょ (1) + っ (1) + と (1) = 3."},{t:"2", why:"You probably skipped the small っ, which takes a full beat."},{t:"4", why:"You probably counted the small ょ separately; ちょ is one beat."},{t:"5", why:"There are only four kana, and ちょ counts as one beat."}]},
-    {id:"e3u1-q44", lesson:"e3u1-l5", level:1, q:"A haiku has a 5–7–5 pattern. What does it count?", options:[{t:"Morae (beats)", ok:true, why:"Japanese counts on morae: ふ・る・い・け・や is five."},{t:"English-style syllables", why:"Japanese poetry counts morae, so ん, っ and long vowels each count."},{t:"Kanji", why:"A haiku can use any mix of scripts; the count is in sound."},{t:"Words", why:"The count is of beats, not words."}]},
-    {id:"e3u1-q61", lesson:"e3u1-l5", level:2, q:"How many morae are in きょう (*kyō*, today)?", options:[{t:"2", ok:true, why:"きょ is one beat, and the long vowel adds one: きょ・う."},{t:"1", why:"English hears one syllable, but the long *ō* takes two beats."},{t:"3", why:"You probably counted the small ょ separately. きょ is one beat."},{t:"4", why:"There are only three kana, and きょ counts as one beat."}]},
-    {id:"e3u1-q62", lesson:"e3u1-l5", level:3, q:"Dewi wants to say “my friend’s grandmother”, but she says *obasan*. What did she drop?", options:[{t:"One beat: the long *ā* of おばあさん", ok:true, why:"おばさん (*obasan*) is an aunt or a middle-aged woman. Grandmother is おばあさん, with five beats."},{t:"A small っ: おっばさん", why:"There is no pause in the word. The missing beat is a long vowel."},{t:"A dakuten: おぱさん", why:"The consonant *b* is already right. The difference is the length of the *a*."},{t:"Nothing: both words mean grandmother", why:"The beat count changes the word: aunt versus grandmother."}]},
+    {id:"e3u1-q37", lesson:"e3u1-l5", level:1, q:"What is a mora?", options:[{t:"A beat of timing: most kana count as one", ok:true, why:"Japanese speakers count morae as beats, for example in haiku. Each kana is one beat, except small ゃゅょ, which join the kana before them."},{t:"A syllable, counted exactly as in English", why:"Syllables and morae aren’t the same. *Shinkansen* has three syllables but six morae."},{t:"A stressed, louder part of a word", why:"English makes part of a word louder to stress it, but Japanese doesn’t."},{t:"The reading of one kanji", why:"The reading of one kanji can have several morae."}]},
+    {id:"e3u1-q38", lesson:"e3u1-l5", level:2, q:"How many morae are in にほん (*Nihon*, Japan)?", options:[{t:"3", ok:true, why:"The ん takes a full beat, so there are three beats: に・ほ・ん."},{t:"2", why:"You counted the syllables (*Ni-hon*). In morae, ん gets a beat of its own."},{t:"4", why:"にほん has no long vowel and no pause, so nothing adds an extra beat."},{t:"5", why:"Each kana is one beat here, and there are three of them."}]},
+    {id:"e3u1-q39", lesson:"e3u1-l5", level:2, q:"How many morae are in ちょっと (*chotto*, a little)?", options:[{t:"3", ok:true, why:"Count ちょ (1), っ (1) and と (1), which makes 3."},{t:"2", why:"You probably skipped the small っ, but it takes a full beat."},{t:"4", why:"You probably counted the small ょ separately, but ちょ is one beat."},{t:"5", why:"The word has only four kana, and two of them, ちょ, share one beat."}]},
+    {id:"e3u1-q44", lesson:"e3u1-l5", level:1, q:"A haiku has a 5–7–5 pattern. What does it count?", options:[{t:"Morae (beats)", ok:true, why:"In a haiku, you count the morae. For example, ふ・る・い・け・や has five."},{t:"English-style syllables", why:"Japanese poetry counts morae, so ん, っ and the second half of a long vowel each count."},{t:"Kanji", why:"A haiku can mix the scripts in any way. You count its sounds, not its characters."},{t:"Words", why:"A haiku counts beats, and one word can have several of them."}]},
+    {id:"e3u1-q61", lesson:"e3u1-l5", level:2, q:"How many morae are in きょう (*kyō*, today)?", options:[{t:"2", ok:true, why:"The beats are きょ・う. きょ is one, and the long vowel adds another."},{t:"1", why:"In English, this sounds like one syllable, but the long *ō* takes two beats."},{t:"3", why:"You probably counted the small ょ separately. きょ is one beat."},{t:"4", why:"The word has only three kana, and two of them, きょ, share one beat."}]},
+    {id:"e3u1-q62", lesson:"e3u1-l5", level:3, q:"Dewi wants to say “my friend’s grandmother”, but she says *obasan*. What did she drop?", options:[{t:"One beat: the long *ā* of おばあさん", ok:true, why:"おばさん (*obasan*) is an aunt or a middle-aged woman. The word for grandmother is おばあさん, which has five beats."},{t:"A small っ: おっばさん", why:"The word for grandmother has no pause. Dewi left out part of a long vowel."},{t:"A dakuten: おぱさん", why:"Dewi’s *b* is already right. The two words differ in the length of the *a*."},{t:"Nothing: both words mean grandmother", why:"The two words have different meanings. With the short *a*, Dewi is talking about an aunt, not a grandmother."}]},
     /* Pitch accent: high and low */
-    {id:"e3u1-q40", lesson:"e3u1-l10", level:1, q:"Japanese pitch accent is mainly about…", options:[{t:"high and low pitch, especially where it drops", ok:true, why:"Each mora is high or low; the accent is where the pitch falls."},{t:"how loudly a syllable is said", why:"Loudness is a big part of English stress, but not of Japanese pitch accent."},{t:"how long a vowel is", why:"Vowel length is a separate feature (long and short vowels)."},{t:"which vowel is used", why:"Vowel quality doesn’t change with the accent."}]},
-    {id:"e3u1-q41", lesson:"e3u1-l10", level:2, q:"In standard Tokyo Japanese, what is the pitch of [雨]{あめ} (*ame*, rain)?", options:[{t:"High–low", ok:true, why:"[雨]{あめ} is head-high (*atamadaka*): あ high, め low."},{t:"Low–high, with a following particle staying high", why:"That is [飴]{あめ} (candy), which is flat (*heiban*)."},{t:"Low–high, with a following particle dropping", why:"That is the tail-high pattern, as in [橋]{はし} (bridge)."},{t:"Both morae equally high", why:"In Tokyo Japanese the first two morae of a word usually differ in pitch."}]},
-    {id:"e3u1-q42", lesson:"e3u1-l10", level:3, q:"A speaker of standard Tokyo Japanese says はなが, and the が is lower than the な before it. Is she talking about a flower ([花]{はな}) or a nose ([鼻]{はな})?", options:[{t:"A flower: [花]{はな} is tail-high, so the particle after it drops", ok:true, why:"[花]{はな} is [2]: は low, な high, が low. After [鼻]{はな} [0], が stays high."},{t:"A nose: [鼻]{はな} always drops on the particle", why:"[鼻]{はな} is flat [0]: the particle after it stays high."},{t:"You can’t tell: they sound identical", why:"Alone they do; the particle tells them apart."},{t:"Neither: はな has no pitch accent", why:"Every Tokyo word has a pattern, including the flat one."}]},
-    {id:"e3u1-q43", lesson:"e3u1-l10", level:3, q:"Toby’s friend from Osaka says some words with a different melody from the Tokyo patterns in his textbook. What is the best explanation?", options:[{t:"Kansai Japanese has its own accent system", ok:true, why:"Accent differs between dialects, and both are correct in their own dialect. Learner materials teach the standard, Tokyo-based accent."},{t:"His friend is making mistakes", why:"Dialect accents are not mistakes; they are different systems."},{t:"The textbook must be wrong", why:"The textbook teaches standard Tokyo-based accent, which is correct for standard Japanese."},{t:"Pitch accent only exists in Tokyo Japanese", why:"Most dialects have pitch accent, with different patterns; some have none."}]},
-    {id:"e3u1-q45", lesson:"e3u1-l10", level:3, q:"From Unit 2 on, the examples have no romaji. A word in kana slows you down. What is the best thing to do?", options:[{t:"Read it beat by beat, one kana at a time, the way this unit taught", ok:true, why:"Reading kana slowly is how it gets fast. Each word you read this way makes the next one easier."},{t:"Look up its romaji and read that instead", why:"Romaji hides details that kana show, such as long vowels and small っ. Reading the kana is the practice you need."},{t:"Guess the word from its first kana", why:"Words can differ by one small kana, like びょういん (hospital) and びよういん (beauty salon). Read every kana."},{t:"Go back and relearn the whole kana chart", why:"Only the kana that slowed you down need more review, and the Kanji Lab brings those back for you."}]},
-    {id:"e3u1-q63", lesson:"e3u1-l10", level:2, q:"In standard Tokyo Japanese, what melody does [橋]{はし}が (bridge + が) have?", options:[{t:"low–high–low", ok:true, why:"[橋]{はし} is tail-high: it rises to し, and the drop shows on が."},{t:"high–low–low", why:"That is [箸]{はし} (chopsticks), the head-high pattern."},{t:"low–high–high", why:"That is [端]{はし} (edge), the flat pattern, where が stays high."},{t:"high–high–high", why:"A Tokyo word doesn’t start high on two morae in a row; the first two morae differ."}]}
+    {id:"e3u1-q40", lesson:"e3u1-l10", level:1, q:"Japanese pitch accent is mainly about…", options:[{t:"high and low pitch, especially where it drops", ok:true, why:"Each mora is high or low, and the accent is the place where the pitch falls."},{t:"how loudly a syllable is said", why:"Loudness is a big part of stress in English, but not of pitch accent in Japanese."},{t:"how long a vowel is", why:"Japanese does have long and short vowels, but their length is separate from the pitch accent."},{t:"which vowel is used", why:"The accent doesn’t change which vowel you say."}]},
+    {id:"e3u1-q41", lesson:"e3u1-l10", level:2, q:"In standard Tokyo Japanese, what is the pitch of [雨]{あめ} (*ame*, rain)?", options:[{t:"High–low", ok:true, why:"[雨]{あめ} is head-high (*atamadaka*), so あ is high and め is low."},{t:"Low–high, with a following particle staying high", why:"This is the melody of [飴]{あめ} (candy), which is flat (*heiban*)."},{t:"Low–high, with a following particle dropping", why:"This is the tail-high pattern, as in [橋]{はし} (bridge)."},{t:"Both morae equally high", why:"In Tokyo Japanese the first two morae of a word usually differ in pitch."}]},
+    {id:"e3u1-q42", lesson:"e3u1-l10", level:3, q:"A speaker of standard Tokyo Japanese says はなが, and the が is lower than the な before it. Is she talking about a flower ([花]{はな}) or a nose ([鼻]{はな})?", options:[{t:"A flower: [花]{はな} is tail-high, so the particle after it drops", ok:true, why:"[花]{はな} has the accent [2], so は is low, な is high and が is low. After [鼻]{はな}, which has [0], が stays high."},{t:"A nose: [鼻]{はな} always drops on the particle", why:"[鼻]{はな} is flat, [0], so the particle after it stays high."},{t:"You can’t tell: they sound identical", why:"On their own, they do sound identical, but the particle tells them apart."},{t:"Neither: はな has no pitch accent", why:"Every word in Tokyo Japanese has a pitch pattern, and the flat one is a pattern too."}]},
+    {id:"e3u1-q43", lesson:"e3u1-l10", level:3, q:"Toby’s friend from Osaka says some words with a different melody from the Tokyo patterns in his textbook. What is the best explanation?", options:[{t:"Kansai Japanese has its own accent system", ok:true, why:"The accent is different from dialect to dialect, and each one is correct in its own dialect. Materials for learners teach the standard accent, which is based on Tokyo."},{t:"His friend is making mistakes", why:"Toby’s friend isn’t making mistakes. Dialects have their own accent systems."},{t:"The textbook must be wrong", why:"The textbook teaches the standard accent, which is based on Tokyo, and that’s correct for standard Japanese."},{t:"Pitch accent only exists in Tokyo Japanese", why:"Most dialects have pitch accent, but their patterns are different. Some dialects have none."}]},
+    {id:"e3u1-q45", lesson:"e3u1-l10", level:3, q:"From Unit 2 on, the examples have no romaji. A word in kana slows you down. What is the best thing to do?", options:[{t:"Read it beat by beat, one kana at a time, the way this unit taught", ok:true, why:"You read kana slowly at first, and that’s how you get faster. Each word you read this way makes the next one easier."},{t:"Look up its romaji and read that instead", why:"Romaji hides details that you can see in kana, such as long vowels and small っ. You need the practice of reading the kana."},{t:"Guess the word from its first kana", why:"Two words can differ by one small kana, like びょういん (hospital) and びよういん (beauty salon), so you need to read every kana."},{t:"Go back and relearn the whole kana chart", why:"You only need to review the kana that slowed you down, and the Kanji Lab brings those back for you."}]},
+    {id:"e3u1-q63", lesson:"e3u1-l10", level:2, q:"In standard Tokyo Japanese, what melody does [橋]{はし}が (bridge + が) have?", options:[{t:"low–high–low", ok:true, why:"[橋]{はし} is tail-high. The pitch rises to し, and you hear the drop on が."},{t:"high–low–low", why:"This is the melody of [箸]{はし} (chopsticks), which is head-high."},{t:"low–high–high", why:"This is the melody of [端]{はし} (edge). It’s flat, so が stays high."},{t:"high–high–high", why:"In Tokyo Japanese, the first two morae of a word have different pitch, so it can’t start high–high."}]}
   ]
 });

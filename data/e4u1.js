@@ -110,45 +110,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l1-x9", after:2, type:"mcq", q:"Suppose that in 1900 a foreign company owns a country’s main railway, its banks lend to the government, and foreign “advisers” work in the finance ministry. The country still has its own ruler and laws. Which idea from this lesson fits best?", options:[
-      {t:"Informal empire", ok:true, why:"Right. Outsiders steer the country through money and advisers, but there is no annexation. That is control short of formal rule."},
-      {t:"A colony under formal rule", why:"A colony is annexed and run by the outside power’s own officials. Here the local ruler and laws remain."},
-      {t:"The scramble for Africa", why:"The scramble was the rush to claim African land from about 1880. This case is about control without claiming land."},
-      {t:"Genocide", why:"Genocide is an attempt to destroy a people. Nothing in this case describes mass killing."}
+      {t:"Informal empire", ok:true, why:"Outsiders steer this country through money and advisers, but nobody has annexed it. Control without formal rule is called informal empire."},
+      {t:"A colony under formal rule", why:"A colony is annexed, and the outside power’s own officials run it. This country still has its own ruler and laws."},
+      {t:"The scramble for Africa", why:"The scramble was the rush to claim African land from about 1880. In this case, the outsiders control a country without claiming its land."},
+      {t:"Genocide", why:"Genocide is an attempt to destroy a people, and this case doesn’t describe any mass killing."}
     ]},
     {id:"e4u1-l1-x10", after:1, type:"match", q:"Daniel Headrick called these “tools of empire”. Match each tool to what it did.", pairs:[
-      ["Steamboat","Carried soldiers and traders far up rivers into the interior","Steam power let boats travel against the current, deep inland."],
+      ["Steamboat","Carried soldiers and traders far up rivers into the interior","With steam power, boats could travel against the current and get deep inland."],
       ["Quinine","Protected Europeans against malaria","Before quinine, malaria killed many Europeans in tropical Africa."],
-      ["Telegraph","Carried orders between capitals and colonies in hours","Messages that once took months by ship now took hours by cable."],
-      ["Machine gun","Let small forces defeat much larger armies","Its rate of fire gave a huge advantage in battle."]
+      ["Telegraph","Carried orders between capitals and colonies in hours","Messages used to take months by ship. By cable, they arrived within hours."],
+      ["Machine gun","Let small forces defeat much larger armies","It could fire so fast that even a small force had a huge advantage in battle."]
     ]},
     {id:"e4u1-l1-x11", after:2, type:"spot", q:"Ana drafted notes on Africa around 1900. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"By 1914 most of Africa was still independent.", flag:true, why:"Wrong. By 1914 only Ethiopia and Liberia were free of European rule."},
+      {t:"By 1914 most of Africa was still independent.", flag:true, why:"By 1914 most of Africa was under European rule. Only Ethiopia and Liberia were free of it."},
       " ",
-      {t:"Ethiopia defeated an Italian army at Adwa in 1896.", flag:false, why:"Correct. That victory is one reason Ethiopia stayed independent."},
+      {t:"Ethiopia defeated an Italian army at Adwa in 1896.", flag:false, why:"Ethiopia did win at Adwa, and that victory is one reason why it stayed independent."},
       " ",
-      {t:"African rulers took part in the Berlin Conference of 1884–85.", flag:true, why:"Wrong. Only outside powers attended; no African ruler was invited."},
+      {t:"African rulers took part in the Berlin Conference of 1884–85.", flag:true, why:"Only outside powers attended the conference. No African ruler was invited."},
       " ",
-      {t:"King Leopold II personally owned the Congo Free State until 1908.", flag:false, why:"Correct. After international campaigns, Belgium took it over in 1908."},
+      {t:"King Leopold II personally owned the Congo Free State until 1908.", flag:false, why:"The Congo Free State really was Leopold’s own property. After international campaigns, Belgium took it over in 1908."},
       " ",
-      {t:"Africans accepted European rule without resistance.", flag:true, why:"Wrong. There was resistance everywhere, from Adwa to the Maji Maji rising."},
+      {t:"Africans accepted European rule without resistance.", flag:true, why:"Africans resisted everywhere, from the battle of Adwa to the Maji Maji rising."},
       " ",
-      {t:"In 2021 Germany called the killings of Herero and Nama people a genocide.", flag:false, why:"Correct. The German government acknowledged it officially in 2021."}
+      {t:"In 2021 Germany called the killings of Herero and Nama people a genocide.", flag:false, why:"The German government officially acknowledged the genocide in 2021."}
     ]},
     {id:"e4u1-l1-x1", after:3, type:"sort", q:"Each statement explains the late 19th-century “new imperialism”. Sort it by the **kind** of explanation it gives.", buckets:["Economic","Strategic","Ideological"], items:[
-      {t:"Investors with spare money at home sought higher profits in railways and mines abroad.", b:0, why:"This is Hobson’s argument (1902): empire followed money looking for profit."},
-      {t:"Britain occupied Egypt in 1882 to protect the Suez Canal route to India.", b:1, why:"Protecting a route is a strategic reason, the core of Robinson and Gallagher’s account."},
-      {t:"Missionary societies and officials claimed a duty to bring “civilization” to others.", b:2, why:"A belief that empire was a moral duty is an ideological explanation."},
-      {t:"Factories needed rubber, cotton and palm oil from the tropics.", b:0, why:"Demand for raw materials is an economic reason."},
-      {t:"Each power feared that if it didn’t claim a territory, a rival would.", b:1, why:"Getting there before rivals is strategic competition, not profit or ideas."},
-      {t:"Racial theories ranked peoples and presented rule over others as natural.", b:2, why:"Ideas about race and ranking are ideological justifications."}
+      {t:"Investors with spare money at home sought higher profits in railways and mines abroad.", b:0, why:"Hobson argued this in 1902. In his view, empire followed money that was looking for profit."},
+      {t:"Britain occupied Egypt in 1882 to protect the Suez Canal route to India.", b:1, why:"Britain wanted to protect a route, and that’s a strategic reason. It’s at the core of Robinson and Gallagher’s account."},
+      {t:"Missionary societies and officials claimed a duty to bring “civilization” to others.", b:2, why:"These people believed that empire was a moral duty, so this is an ideological explanation."},
+      {t:"Factories needed rubber, cotton and palm oil from the tropics.", b:0, why:"Factories needed raw materials, and that’s an economic reason."},
+      {t:"Each power feared that if it didn’t claim a territory, a rival would.", b:1, why:"The powers wanted to get there before their rivals. That’s strategic competition, and it isn’t about profit or ideas."},
+      {t:"Racial theories ranked peoples and presented rule over others as natural.", b:2, why:"These theories used ideas about race to justify empire, so the explanation is ideological."}
     ]},
     {id:"e4u1-l1-x12", after:4, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"The Suez Canal opens", why:"1869. It made Egypt vital to Britain’s route to India."},
-      {t:"Egypt’s government goes bankrupt", why:"1876. British and French controllers then supervised its finances."},
-      {t:"Britain occupies Egypt", why:"1882, after ʿUrabi’s movement challenged foreign control."},
-      {t:"The Berlin Conference sets rules for claiming African coasts", why:"1884–85."},
-      {t:"Ethiopia defeats Italy at Adwa", why:"1896."},
-      {t:"Belgium takes the Congo Free State from King Leopold II", why:"1908, after international campaigns against abuses."}
+      {t:"The Suez Canal opens", why:"The canal opened in 1869, and it made Egypt vital to Britain’s route to India."},
+      {t:"Egypt’s government goes bankrupt", why:"Egypt went bankrupt in 1876. After that, British and French controllers supervised its finances."},
+      {t:"Britain occupies Egypt", why:"Britain occupied Egypt in 1882, after ʿUrabi’s movement had challenged foreign control."},
+      {t:"The Berlin Conference sets rules for claiming African coasts", why:"The conference met in 1884–85."},
+      {t:"Ethiopia defeats Italy at Adwa", why:"The battle of Adwa took place in 1896."},
+      {t:"Belgium takes the Congo Free State from King Leopold II", why:"Belgium took over in 1908, after international campaigns against the abuses there."}
     ]}
    ],
    apply:{intro:"Look at the world of 1900 from a region you choose. Use reputable sources such as national archives, university pages and encyclopedias, and note where each fact comes from.", tasks:[
@@ -260,53 +260,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l1-x2", after:0, type:"mcq", q:"Suppose that in 1880 a British sailor is accused of assault in Shanghai. Under the treaties then in force, which court tries him?", options:[
-      {t:"A British consular court, not a Chinese one", ok:true, why:"Right. That is extraterritoriality: people from treaty powers were tried by their own consuls’ courts, one of the main features of the unequal treaties."},
-      {t:"A Chinese magistrate’s court, as for anyone in China", why:"That is what sovereignty would normally mean, but the unequal treaties removed people from treaty powers from Chinese courts."},
-      {t:"A court in Japan, since Japan was the nearest power", why:"Japan had no say over British sailors. The treaties gave each power its own consular court."},
-      {t:"No court at all, because foreigners could not be tried in China", why:"Foreigners could be tried in China, but only by their own consul’s court."}
+      {t:"A British consular court, not a Chinese one", ok:true, why:"This is extraterritoriality. The courts of their own consuls tried people from treaty powers, and this was one of the main features of the unequal treaties."},
+      {t:"A Chinese magistrate’s court, as for anyone in China", why:"With full sovereignty, a Chinese court would normally try him. But under the unequal treaties, Chinese courts couldn’t try people from treaty powers."},
+      {t:"A court in Japan, since Japan was the nearest power", why:"Japan had no say over British sailors. Under the treaties, each power had its own consular court."},
+      {t:"No court at all, because foreigners could not be tried in China", why:"Foreigners could be tried in China, but only by the court of their own consul."}
     ]},
     {id:"e4u1-l1-x4", after:6, type:"match", q:"Match each term to the example that fits it best.", pairs:[
-      ["Unequal treaty","The Treaty of Nanjing (1842) fixing China’s tariffs and opening treaty ports","Forced on China after defeat, it limited China’s control of its own trade."],
-      ["Extraterritoriality","Foreigners tried only by their own consuls’ courts","Exemption from local courts was the clearest sign of unequal status."],
-      ["Protectorate","Korea after 1905, its foreign affairs run by Japan","A protectorate keeps a local ruler but hands key powers to the protecting state."],
-      ["Informal empire","Influence through loans, trade privileges and warships, without annexation","Gallagher and Robinson’s term for control short of formal rule (Lesson 1)."],
-      ["Alliance","Britain and Japan’s 1902 promise of neutrality or help in war","An alliance is a formal promise of military support between states."]
+      ["Unequal treaty","The Treaty of Nanjing (1842) fixing China’s tariffs and opening treaty ports","This treaty was forced on China after a defeat, and it limited China’s control of its own trade."],
+      ["Extraterritoriality","Foreigners tried only by their own consuls’ courts","Foreigners didn’t have to answer to local courts. This was the clearest sign that the two sides weren’t equal."],
+      ["Protectorate","Korea after 1905, its foreign affairs run by Japan","A protectorate still has its own local ruler, but the protecting state holds key powers."],
+      ["Informal empire","Influence through loans, trade privileges and warships, without annexation","Gallagher and Robinson used this term for control without formal rule (Lesson 1)."],
+      ["Alliance","Britain and Japan’s 1902 promise of neutrality or help in war","In an alliance, states formally promise each other military support."]
     ]},
     {id:"e4u1-l1-x7", after:5, type:"mcq", q:"In the early 20th century Siam’s government issued new legal codes, reformed its courts and asked the powers to give up their special legal privileges. Which idea from this lesson best explains the strategy?", options:[
-      {t:"Meeting the “standard of civilization” to win recognition as a full, equal member", ok:true, why:"Right. Like Japan before it, Siam reformed its laws so that the powers would accept ending extraterritoriality."},
-      {t:"Informal empire", why:"Informal empire describes the powers’ control over Siam, not Siam’s strategy for escaping it."},
-      {t:"The scramble for Africa", why:"That was the rush to claim African land, not Siam’s treaty revision."},
-      {t:"A most-favored-nation clause", why:"That clause spread privileges among the powers. It was part of the problem Siam wanted to escape, not its strategy."}
+      {t:"Meeting the “standard of civilization” to win recognition as a full, equal member", ok:true, why:"Siam did what Japan had done before. It reformed its laws so that the powers would agree to end extraterritoriality."},
+      {t:"Informal empire", why:"Informal empire describes how the powers controlled Siam. The question asks about Siam’s strategy for getting out of that control."},
+      {t:"The scramble for Africa", why:"The scramble was the rush to claim African land. It had no part in how Siam revised its treaties."},
+      {t:"A most-favored-nation clause", why:"This clause spread privileges among the powers. For Siam, it was part of the problem and not a strategy."}
     ]},
     {id:"e4u1-l1-x8", after:5, type:"explain", q:"A classmate writes: “Japan escaped the unequal treaties because it became civilized.” Using the idea of the “standard of civilization”, explain what is wrong with this sentence and how you would put the point better.", size:"3–4 sentences", hint:"Who set the test, and what did it actually measure?", model:"The “standard of civilization” was a test that European powers used to decide which states counted as full, equal members of international society. Gerrit Gong lists its conditions: protecting foreigners, an organized government, trusted courts and published laws, regular diplomacy, and European social norms such as banning slavery. Meiji Japan wrote European-style legal codes and a constitution partly to pass this test, and it worked: extraterritoriality ended in 1899 and Japan regained control of its tariffs in 1911. So Japan didn’t “become civilized”; it met a European yardstick. The test shows how the powerful ranked states, not facts about any society.", points:["Explains the standard as a test European powers used to rank states","Names at least one condition, such as trusted courts or published laws","Links Japan’s reforms to treaty revision (1899, 1911)","Says the test reflects a European ranking, not a fact about Japanese society"]},
     {id:"e4u1-l1-x5", after:6, type:"mcq", q:"Why do historians say Japan’s victory over Russia in 1905 mattered **far beyond** East Asia?", options:[
-      {t:"It showed nationalists that European great powers could be beaten.", ok:true, why:"Right. Many nationalists across Asia and the Middle East read it as proof that an Asian state could defeat a European great power, even though it also made Japan an empire in Korea."},
-      {t:"It ended imperialism in Asia.", why:"It didn’t: Japan itself took control of Korea, and European empires in Asia lasted decades longer."},
-      {t:"It made Japan give Taiwan back to China.", why:"Japan kept Taiwan, which it had taken in 1895. The 1905 treaty was with Russia."},
-      {t:"Russia had to give all of Siberia to Japan in the 1905 peace treaty.", why:"Japan gained the southern half of Sakhalin, a lease in southern Manchuria and a railway, not Siberia."}
+      {t:"It showed nationalists that European great powers could be beaten.", ok:true, why:"Many nationalists across Asia and the Middle East saw it as proof that an Asian state could defeat a European great power. This was true even though the victory also made Japan an empire in Korea."},
+      {t:"It ended imperialism in Asia.", why:"Imperialism in Asia went on. Japan itself took control of Korea, and European empires in Asia lasted for decades longer."},
+      {t:"It made Japan give Taiwan back to China.", why:"Japan kept Taiwan, which it had taken in 1895. The 1905 treaty was with Russia, not with China."},
+      {t:"Russia had to give all of Siberia to Japan in the 1905 peace treaty.", why:"Japan didn’t get Siberia. It gained the southern half of Sakhalin, a lease in southern Manchuria and a railway."}
     ]},
     {id:"e4u1-l1-x6", after:6, type:"spot", q:"Kenji drafted a paragraph for a seminar. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Japan ended extraterritoriality in 1899 and regained tariff control in 1911.", flag:false, why:"Correct: treaty revision came in two steps."},
+      {t:"Japan ended extraterritoriality in 1899 and regained tariff control in 1911.", flag:false, why:"Kenji has both dates right. Japan revised its treaties in two steps."},
       " ",
-      {t:"The Anglo-Japanese Alliance of 1902 made Japan a British protectorate.", flag:true, why:"Wrong. It was an alliance between equals, often described as the first between a European great power and an Asian state."},
+      {t:"The Anglo-Japanese Alliance of 1902 made Japan a British protectorate.", flag:true, why:"The two countries were equals in this alliance. It’s often described as the first between a European great power and an Asian state."},
       " ",
-      {t:"Theodore Roosevelt mediated the 1905 Treaty of Portsmouth.", flag:false, why:"Correct, and he won the 1906 Nobel Peace Prize for it."},
+      {t:"Theodore Roosevelt mediated the 1905 Treaty of Portsmouth.", flag:false, why:"Roosevelt did mediate the treaty, and he won the 1906 Nobel Peace Prize for it."},
       " ",
-      {t:"By 1914 most of Africa was still independent.", flag:true, why:"Wrong. By 1914 only Ethiopia and Liberia were free of European rule (Lesson 1)."},
+      {t:"By 1914 most of Africa was still independent.", flag:true, why:"By 1914 most of Africa was under European rule. Only Ethiopia and Liberia were free of it (Lesson 1)."},
       " ",
-      {t:"The Boxer Protocol of 1901 required China to pay a large indemnity.", flag:false, why:"Correct."},
+      {t:"The Boxer Protocol of 1901 required China to pay a large indemnity.", flag:false, why:"The protocol did make China pay a large indemnity."},
       " ",
-      {t:"The “standard of civilization” was applied in the same way to every people.", flag:true, why:"Wrong. It ranked peoples: some states could win full membership through reforms, while colonized peoples weren’t considered at all."}
+      {t:"The “standard of civilization” was applied in the same way to every people.", flag:true, why:"The standard ranked peoples. Some states could win full membership through reforms, while colonized peoples weren’t considered at all."}
     ]},
     {id:"e4u1-l1-x3", after:6, type:"order", q:"Put these East Asian events in time order, earliest first.", items:[
-      {t:"The Treaty of Nanjing opens five treaty ports", why:"1842, after the First Opium War."},
-      {t:"The Meiji Restoration", why:"1868."},
-      {t:"The Treaty of Shimonoseki ends the Sino-Japanese War", why:"1895: China gives Taiwan to Japan."},
-      {t:"Extraterritoriality ends in Japan", why:"1899, when the revised treaties took effect."},
-      {t:"The Anglo-Japanese Alliance is signed", why:"January 30, 1902."},
-      {t:"The Treaty of Portsmouth ends the Russo-Japanese War", why:"September 5, 1905."},
-      {t:"Japan annexes Korea", why:"1910."},
-      {t:"The Republic of China is proclaimed", why:"January 1, 1912, after the 1911 revolution."}
+      {t:"The Treaty of Nanjing opens five treaty ports", why:"The treaty was signed in 1842, after the First Opium War."},
+      {t:"The Meiji Restoration", why:"The Meiji Restoration was in 1868."},
+      {t:"The Treaty of Shimonoseki ends the Sino-Japanese War", why:"The war ended in 1895, and China gave Taiwan to Japan."},
+      {t:"Extraterritoriality ends in Japan", why:"It ended in 1899, when the revised treaties took effect."},
+      {t:"The Anglo-Japanese Alliance is signed", why:"The alliance was signed on January 30, 1902."},
+      {t:"The Treaty of Portsmouth ends the Russo-Japanese War", why:"The treaty was signed on September 5, 1905."},
+      {t:"Japan annexes Korea", why:"Japan annexed Korea in 1910."},
+      {t:"The Republic of China is proclaimed", why:"The republic was proclaimed on January 1, 1912, after the 1911 revolution."}
     ]}
    ],
    apply:{intro:"Read a treaty of the time and compare how a war is told. Use university or archive collections and reputable encyclopedias, and note where each source comes from.", tasks:[
@@ -407,50 +407,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l2-x1", after:1, type:"mcq", q:"Suppose that in 1916 a government rations bread, sends women to work in shell factories, censors newspapers and blockades its enemy’s ports to cut off food. Which idea do these measures show?", options:[
-      {t:"Total war", ok:true, why:"Right. Total war mobilizes the whole society and economy, and blurs the line between soldiers and civilians."},
-      {t:"Informal empire", why:"Informal empire is control over another country through money and pressure (Lesson 1). These measures mobilize the government’s own society for war."},
-      {t:"An unequal treaty", why:"An unequal treaty is an agreement forced on a weaker state (Lesson 2). Nothing here is a treaty."},
-      {t:"A protectorate", why:"A protectorate is a state whose foreign affairs another power runs (Lesson 2). These are wartime measures at home."}
+      {t:"Total war", ok:true, why:"In a total war, a government mobilizes the whole society and economy. The line between soldiers and civilians gets blurred."},
+      {t:"Informal empire", why:"With informal empire, a country controls another one through money and pressure (Lesson 1). Here, a government mobilizes its own society for war."},
+      {t:"An unequal treaty", why:"An unequal treaty is an agreement that is forced on a weaker state (Lesson 2). These measures aren’t part of any treaty."},
+      {t:"A protectorate", why:"A protectorate is a state whose foreign affairs are run by another power (Lesson 2). This government is taking wartime measures at home."}
     ]},
     {id:"e4u1-l2-x10", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"Archduke Franz Ferdinand is shot in Sarajevo", why:"June 28, 1914."},
-      {t:"Japan presses the Twenty-One Demands on China", why:"1915."},
-      {t:"The United States enters the war", why:"1917."},
-      {t:"The armistice stops the fighting", why:"November 11, 1918."},
-      {t:"The Treaty of Versailles is signed", why:"June 28, 1919."},
-      {t:"The Allies set reparations at 132 billion gold marks", why:"1921."},
-      {t:"The Treaty of Lausanne replaces the Treaty of Sèvres", why:"1923, after Turkey’s war of independence."}
+      {t:"Archduke Franz Ferdinand is shot in Sarajevo", why:"The archduke was shot on June 28, 1914."},
+      {t:"Japan presses the Twenty-One Demands on China", why:"Japan made these demands in 1915, during the war."},
+      {t:"The United States enters the war", why:"The United States entered the war in 1917."},
+      {t:"The armistice stops the fighting", why:"The armistice came on November 11, 1918."},
+      {t:"The Treaty of Versailles is signed", why:"The treaty was signed on June 28, 1919."},
+      {t:"The Allies set reparations at 132 billion gold marks", why:"The Allies set this sum in 1921."},
+      {t:"The Treaty of Lausanne replaces the Treaty of Sèvres", why:"The new treaty came in 1923, after Turkey’s war of independence."}
     ]},
     {id:"e4u1-l2-x12", after:5, type:"mcq", q:"Suppose a blog post says: “Germany was crushed by paying 132 billion gold marks.” What is the best correction?", options:[
-      {t:"132 billion was only the headline bill; much less was expected or paid", ok:true, why:"Right. About 50 billion was expected and a little over 20 billion paid. Say which figure you mean: demanded (1921), expected (Sally Marks’s reading of the bonds) or paid (by 1932)."},
-      {t:"Germany paid nothing at all, so reparations did not matter", why:"Germany did pay, a little over 20 billion by the usual count, and the bill mattered politically."},
-      {t:"Germany paid more than 132 billion, because of interest", why:"Payments ended in 1932, far below the headline figure."},
-      {t:"The figure is right; historians agree that Germany paid it in full by 1932", why:"Historians agree it was never paid in full. The usual count is a little over 20 billion."}
+      {t:"132 billion was only the headline bill; much less was expected or paid", ok:true, why:"About 50 billion was expected, and a little over 20 billion was paid. So say which figure you mean: the one demanded (1921), the one expected (Sally Marks’s reading of the bonds) or the one paid (by 1932)."},
+      {t:"Germany paid nothing at all, so reparations did not matter", why:"Germany did pay something, a little over 20 billion by the usual count. The bill also mattered politically."},
+      {t:"Germany paid more than 132 billion, because of interest", why:"When the payments ended in 1932, Germany had paid far less than the headline figure."},
+      {t:"The figure is right; historians agree that Germany paid it in full by 1932", why:"Historians agree that Germany never paid it in full. The usual count is a little over 20 billion."}
     ]},
     {id:"e4u1-l2-x13", after:4, type:"match", q:"Match each historian or economist to their argument.", pairs:[
-      ["Fritz Fischer","Germany’s leaders wanted and planned the war of 1914","His 1960s work started a long debate in Germany."],
-      ["Christopher Clark","All the powers “sleepwalked” into a war none fully intended","*The Sleepwalkers* (2012) spreads responsibility widely."],
-      ["John Maynard Keynes","The peace was too harsh and would ruin Europe","*The Economic Consequences of the Peace* (1919)."],
-      ["Margaret MacMillan","The peacemakers faced impossible choices; later decisions led to 1939","*Peacemakers* (2001)."],
-      ["Adam Tooze","The United States declined to underwrite the peace","*The Deluge* (2014)."]
+      ["Fritz Fischer","Germany’s leaders wanted and planned the war of 1914","Fischer published this argument in the 1960s, and it started a long debate in Germany."],
+      ["Christopher Clark","All the powers “sleepwalked” into a war none fully intended","In *The Sleepwalkers* (2012), Clark spreads the responsibility widely among the powers."],
+      ["John Maynard Keynes","The peace was too harsh and would ruin Europe","Keynes made this argument in *The Economic Consequences of the Peace* (1919)."],
+      ["Margaret MacMillan","The peacemakers faced impossible choices; later decisions led to 1939","MacMillan makes this argument in *Peacemakers* (2001)."],
+      ["Adam Tooze","The United States declined to underwrite the peace","Tooze makes this argument in *The Deluge* (2014)."]
     ]},
-    {id:"e4u1-l2-x9", after:6, type:"number", q:"On April 11, 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. What percentage voted for it? Round to one decimal place.", answer:64.7, tol:0.1, unit:"%", why:"11 ÷ 17 × 100 = 64.70…, about **64.7%**. That is a clear majority, yet the amendment was left out because Wilson ruled that unanimity was needed.", wrongs:[
-      {v:35.3, tol:0.1, why:"That is the share who did not vote for it (6 ÷ 17). The question asks for the yes share: 11 ÷ 17."},
-      {v:154.5, tol:0.2, why:"That divides 17 by 11. Divide the yes votes by all the delegates present: 11 ÷ 17 × 100."},
-      {v:11, tol:0.2, why:"11 is the number of votes. Turn it into a percentage: 11 ÷ 17 × 100."}
+    {id:"e4u1-l2-x9", after:6, type:"number", q:"On April 11, 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. What percentage voted for it? Round to one decimal place.", answer:64.7, tol:0.1, unit:"%", why:"11 ÷ 17 × 100 = 64.70…, which is about **64.7%**. That’s a clear majority. The amendment was still left out, because Wilson ruled that the vote had to be unanimous.", wrongs:[
+      {v:35.3, tol:0.1, why:"You worked out the share that did not vote for it (6 ÷ 17). The question asks for the yes votes: 11 ÷ 17."},
+      {v:154.5, tol:0.2, why:"You divided 17 by 11. Divide the yes votes by all the delegates who were present: 11 ÷ 17 × 100."},
+      {v:11, tol:0.2, why:"You gave the number of votes, 11. Turn it into a percentage: 11 ÷ 17 × 100."}
     ], hint2:"Divide the yes votes by the number of delegates present, then multiply by 100."},
     {id:"e4u1-l2-x11", after:6, type:"spot", q:"Mei is checking a summary of the Paris peace. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Germany’s rights in Shandong were given to Japan.", flag:false, why:"Correct. That decision set off the May Fourth Movement in China."},
+      {t:"Germany’s rights in Shandong were given to Japan.", flag:false, why:"Mei’s summary is right here. This decision set off the May Fourth Movement in China."},
       " ",
-      {t:"China signed the Treaty of Versailles happily.", flag:true, why:"Wrong. China refused to sign, in protest at the Shandong decision."},
+      {t:"China signed the Treaty of Versailles happily.", flag:true, why:"China refused to sign the treaty, in protest at the Shandong decision."},
       " ",
-      {t:"The defeated states negotiated the terms as equals.", flag:true, why:"Wrong. The defeated states were not allowed to negotiate."},
+      {t:"The defeated states negotiated the terms as equals.", flag:true, why:"The defeated states weren’t allowed to negotiate the terms."},
       " ",
-      {t:"Article 231 was the legal basis for reparations.", flag:false, why:"Correct. It stated Germany’s responsibility for the war’s loss and damage."},
+      {t:"Article 231 was the legal basis for reparations.", flag:false, why:"This article stated that Germany was responsible for the war’s loss and damage, and reparations were based on it."},
       " ",
-      {t:"The United States joined the League of Nations in 1920.", flag:true, why:"Wrong. The US Senate never approved the treaty, and the United States never joined."},
+      {t:"The United States joined the League of Nations in 1920.", flag:true, why:"The US Senate never approved the treaty, so the United States never joined."},
       " ",
-      {t:"Korea’s March First Movement of 1919 was crushed.", flag:false, why:"Correct."}
+      {t:"Korea’s March First Movement of 1919 was crushed.", flag:false, why:"The movement was crushed, as the summary says."}
     ]}
    ],
    apply:{intro:"Work with the peace treaty itself and with how it was argued about. Use official or university sources, and note the date of each page you use.", tasks:[
@@ -544,37 +544,37 @@ ICA.addUnit({
     {id:"e4u1-l2-x2", after:2, type:"match", q:"Match each agreement to what it did.", pairs:[
       ["Treaty of Versailles (1919)","Capped Germany’s army, took its colonies and set the basis for reparations","Article 231 stated Germany’s responsibility for the war’s loss and damage (Lesson 3)."],
       ["Treaty of Lausanne (1923)","Replaced the Treaty of Sèvres after Turkey’s war of independence","Lausanne also abolished the old Ottoman privileges for foreigners."],
-      ["Five-Power Treaty (1922)","Capped battleship fleets at 5 : 5 : 3 for the US, Britain and Japan","The main treaty of the Washington Naval Conference."],
-      ["Kellogg–Briand Pact (1928)","Renounced war “as an instrument of national policy”","It had no enforcement, but later shaped the charge of crimes against peace."],
-      ["Covenant of the League, Article 22","Set up the mandate system for former German and Ottoman territories","Territories were divided into A, B and C classes."]
+      ["Five-Power Treaty (1922)","Capped battleship fleets at 5 : 5 : 3 for the US, Britain and Japan","This was the main treaty of the Washington Naval Conference."],
+      ["Kellogg–Briand Pact (1928)","Renounced war “as an instrument of national policy”","The pact had no way to enforce this promise, but it later shaped the charge of crimes against peace."],
+      ["Covenant of the League, Article 22","Set up the mandate system for former German and Ottoman territories","The mandate system divided these territories into A, B and C classes."]
     ]},
-    {id:"e4u1-l2-x3", after:2, type:"number", q:"The 1922 Five-Power Treaty allowed the United States 525,000 tons of battleships and set the US : Japan ratio at 5 : 3. What was Japan’s limit, in tons?", answer:315000, tol:0, unit:"tons", why:"Japan gets 3/5 of the US figure: 525,000 × 3 ÷ 5 = 315,000 tons. (Britain also had 525,000; France and Italy each had 175,000.)", wrongs:[
-      {v:875000, tol:0, why:"That multiplies by 5/3 instead of 3/5. Japan’s share was smaller than the US share, not larger."},
-      {v:300000, tol:0, why:"That looks like a rounded guess. Work it out: 525,000 ÷ 5 = 105,000 per unit of the ratio, times 3."},
-      {v:105000, tol:0, why:"That is one “unit” of the ratio (525,000 ÷ 5). Japan had three units."}
+    {id:"e4u1-l2-x3", after:2, type:"number", q:"The 1922 Five-Power Treaty allowed the United States 525,000 tons of battleships and set the US : Japan ratio at 5 : 3. What was Japan’s limit, in tons?", answer:315000, tol:0, unit:"tons", why:"Japan gets 3/5 of the US figure: 525,000 × 3 ÷ 5 = 315,000 tons. (Britain also had 525,000, while France and Italy each had 175,000.)", wrongs:[
+      {v:875000, tol:0, why:"You multiplied by 5/3 instead of 3/5. Japan’s share was smaller than the US share, not larger."},
+      {v:300000, tol:0, why:"You may have rounded or guessed. One part of the ratio is 525,000 ÷ 5 = 105,000 tons, and Japan gets three parts."},
+      {v:105000, tol:0, why:"You found one part of the ratio (525,000 ÷ 5), but Japan had three parts."}
     ], hint2:"Divide the US figure by 5 to get one unit of the ratio, then multiply by 3."},
     {id:"e4u1-l7-x1", after:4, type:"mcq", q:"Why do many historians prefer the word “militarism” to “fascism” for Japan in the 1930s?", options:[
-      {t:"The army gained power without a mass fascist party taking over", ok:true, why:"Right. In Italy and Germany a mass fascist party took power; in Japan the military’s influence grew inside the existing system."},
-      {t:"Japan had no army in the 1930s", why:"Japan had a large army; the Kwantung Army occupied Manchuria in 1931."},
-      {t:"Historians agree that Japan was a democracy with no nationalism", why:"Nationalism was strong, and the army’s power grew. The debate is about which label fits best."},
-      {t:"Fascism only describes governments before 1900", why:"Fascism first took power in Italy in 1922."}
+      {t:"The army gained power without a mass fascist party taking over", ok:true, why:"In Italy and Germany, a mass fascist party took power. In Japan, the military became more powerful inside the system that already existed."},
+      {t:"Japan had no army in the 1930s", why:"Japan had a large army in the 1930s. Its Kwantung Army occupied Manchuria in 1931."},
+      {t:"Historians agree that Japan was a democracy with no nationalism", why:"Japan had strong nationalism, and the army’s power grew. Historians debate which label fits best."},
+      {t:"Fascism only describes governments before 1900", why:"Fascism came later than that. It first took power in Italy in 1922."}
     ]},
     {id:"e4u1-l2-x4", after:5, type:"sort", q:"Sort these episodes from the League of Nations’ record.", buckets:["Largely a success","Largely a failure"], items:[
-      {t:"Settling the Åland Islands dispute between Sweden and Finland (1921)", b:0, why:"Both sides accepted the League’s decision, which gave Finland the islands with guarantees of self-rule."},
-      {t:"Issuing “Nansen passports” so that stateless refugees could travel (1922)", b:0, why:"Dozens of states recognized them, and hundreds of thousands of refugees used them."},
-      {t:"Fighting epidemics through its health organization", b:0, why:"Its health work on disease reporting and prevention is widely judged a success."},
-      {t:"Responding to Japan’s seizure of Manchuria (1931–33)", b:1, why:"The League adopted the critical Lytton Report, but didn’t reverse the occupation, and Japan left."},
-      {t:"Sanctions against Italy for invading Ethiopia (1935–36)", b:1, why:"The sanctions left out oil, Italy conquered Ethiopia, and the sanctions were dropped in 1936."},
-      {t:"Keeping Germany committed after 1933", b:1, why:"Germany left the League in 1933 and rearmed."}
+      {t:"Settling the Åland Islands dispute between Sweden and Finland (1921)", b:0, why:"Both sides accepted the League’s decision. Finland got the islands, with guarantees that they could rule themselves."},
+      {t:"Issuing “Nansen passports” so that stateless refugees could travel (1922)", b:0, why:"Dozens of states recognized these passports, and hundreds of thousands of refugees used them."},
+      {t:"Fighting epidemics through its health organization", b:0, why:"The League’s work on reporting and preventing diseases is widely judged a success."},
+      {t:"Responding to Japan’s seizure of Manchuria (1931–33)", b:1, why:"The League adopted the critical Lytton Report, but it didn’t reverse the occupation, and Japan left the League."},
+      {t:"Sanctions against Italy for invading Ethiopia (1935–36)", b:1, why:"The sanctions left out oil, and Italy still conquered Ethiopia. They were dropped in 1936."},
+      {t:"Keeping Germany committed after 1933", b:1, why:"Germany left the League in 1933 and built up its army again."}
     ]},
     {id:"e4u1-l7-x2", after:5, type:"order", q:"Put these events of the 1930s in time order, earliest first.", items:[
-      {t:"Officers stage the Mukden incident; Japan occupies Manchuria", why:"From September 18, 1931."},
-      {t:"Hitler becomes chancellor of Germany", why:"January 1933."},
-      {t:"Japan announces it will leave the League after the Lytton Report", why:"1933."},
-      {t:"Italy invades Ethiopia", why:"1935."},
-      {t:"German troops enter the Rhineland", why:"1936."},
-      {t:"Britain and France accept Germany’s takeover of the Sudetenland at Munich", why:"September 1938."},
-      {t:"Germany and the Soviet Union sign a pact", why:"August 1939, days before Germany invaded Poland."}
+      {t:"Officers stage the Mukden incident; Japan occupies Manchuria", why:"The Mukden incident was on September 18, 1931, and the occupation followed."},
+      {t:"Hitler becomes chancellor of Germany", why:"Hitler became chancellor in January 1933."},
+      {t:"Japan announces it will leave the League after the Lytton Report", why:"Japan announced this in 1933, after the Lytton Report."},
+      {t:"Italy invades Ethiopia", why:"The invasion began in 1935."},
+      {t:"German troops enter the Rhineland", why:"The troops entered the Rhineland in 1936."},
+      {t:"Britain and France accept Germany’s takeover of the Sudetenland at Munich", why:"The Munich agreement was made in September 1938."},
+      {t:"Germany and the Soviet Union sign a pact", why:"They signed the pact in August 1939, only days before Germany invaded Poland."}
     ]},
     {id:"e4u1-l2-x8", after:5, type:"explain", q:"Explain how collective security was meant to work under the League of Nations, and how it differs from an alliance. Then explain how Italy’s invasion of Ethiopia or Japan’s occupation of Manchuria showed its weakness.", size:"3–5 sentences", hint:"Think about the neighborhood promise, and who had to keep it.", model:"Under collective security, every member treats aggression against any member as an attack on all, even if the aggressor is itself a member. An alliance is different: it faces a known outside threat. In the Covenant, members promised to respect each other’s territory (Article 10) and to cut trade with any member that went to war illegally (Article 16). But the League relied on its members to act, and great powers often wouldn’t. When Italy invaded Ethiopia in 1935, the sanctions left out oil and failed. When the League criticized Japan over Manchuria, Japan simply left.", points:["Says aggression against one member counts as an attack on all, even by a member","Contrasts this with an alliance against a known outside threat","Explains that the League depended on its members, especially great powers, to act","Uses Ethiopia or Manchuria as evidence"]}
    ],
@@ -667,47 +667,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l8-x1", after:0, type:"mcq", q:"Some people in Japan call the war the “Fifteen Years’ War”. From which event does that name count?", options:[
-      {t:"Japan’s occupation of Manchuria in 1931", ok:true, why:"Right. Fifteen years from 1931 to 1945 links Manchuria, the war in China and the Pacific War as one war."},
-      {t:"Germany’s invasion of Poland in 1939", why:"That is the European start date. 1939 to 1945 is six years, not fifteen."},
-      {t:"The attack on Pearl Harbor in 1941", why:"That is the start of the US–Japan war. 1941 to 1945 is four years."},
-      {t:"The Treaty of Versailles in 1919", why:"Versailles ended the First World War; it is not the start of this name’s count."}
+      {t:"Japan’s occupation of Manchuria in 1931", ok:true, why:"If you count from 1931 to 1945, you get fifteen years. The name treats Manchuria, the war in China and the Pacific War as one war."},
+      {t:"Germany’s invasion of Poland in 1939", why:"This is when the war started in Europe. From 1939 to 1945 it’s only six years, not fifteen."},
+      {t:"The attack on Pearl Harbor in 1941", why:"This is when the war between the US and Japan started. From 1941 to 1945 it’s only four years."},
+      {t:"The Treaty of Versailles in 1919", why:"The Treaty of Versailles ended the First World War. The name doesn’t count from there."}
     ]},
     {id:"e4u1-l2-x5", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"The Treaty of Versailles is signed", why:"June 28, 1919."},
-      {t:"The Washington Naval Conference ends", why:"1922."},
-      {t:"The Wall Street crash", why:"October 1929."},
-      {t:"The Mukden incident; Japan occupies Manchuria", why:"From September 18, 1931."},
-      {t:"Italy invades Ethiopia", why:"October 1935."},
-      {t:"Full-scale war between Japan and China begins", why:"July 1937."},
-      {t:"The Munich agreement", why:"September 1938."},
-      {t:"Germany invades Poland", why:"September 1, 1939."},
-      {t:"Japan attacks Pearl Harbor and Malaya", why:"December 7–8, 1941."}
+      {t:"The Treaty of Versailles is signed", why:"The treaty was signed on June 28, 1919."},
+      {t:"The Washington Naval Conference ends", why:"The conference ended in 1922."},
+      {t:"The Wall Street crash", why:"The stock market crashed in October 1929."},
+      {t:"The Mukden incident; Japan occupies Manchuria", why:"The Mukden incident was on September 18, 1931, and the occupation began after it."},
+      {t:"Italy invades Ethiopia", why:"Italy invaded in October 1935."},
+      {t:"Full-scale war between Japan and China begins", why:"The full-scale war began in July 1937."},
+      {t:"The Munich agreement", why:"The agreement was made in September 1938."},
+      {t:"Germany invades Poland", why:"Germany invaded Poland on September 1, 1939."},
+      {t:"Japan attacks Pearl Harbor and Malaya", why:"Japan attacked on December 7–8, 1941."}
     ]},
     {id:"e4u1-l2-x6", after:4, type:"mcq", q:"A classmate writes: “Historians agree that the atomic bombs alone made Japan surrender.” What is the best correction?", options:[
-      {t:"Historians disagree; the Soviet entry may have mattered as much.", ok:true, why:"Right. Some, such as Tsuyoshi Hasegawa, argue that the Soviet declaration of war on August 8 was at least as decisive. A careful sentence reports a live debate as one."},
-      {t:"Historians agree that the bombs played no role at all in the decision.", why:"That replaces one false agreement with another. The bombs are part of every account; the debate is about their weight."},
-      {t:"Japan surrendered before the bombs were dropped.", why:"The bombs fell on August 6 and 9; surrender was announced on August 15."},
-      {t:"Japan never formally surrendered.", why:"Japan signed the surrender on September 2, 1945."}
+      {t:"Historians disagree; the Soviet entry may have mattered as much.", ok:true, why:"Some historians, such as Tsuyoshi Hasegawa, argue that the Soviet declaration of war on August 8 was at least as decisive. When historians still debate something, a careful sentence says so."},
+      {t:"Historians agree that the bombs played no role at all in the decision.", why:"Historians don’t agree on that either. The bombs are part of every account, and the debate is about how much they mattered."},
+      {t:"Japan surrendered before the bombs were dropped.", why:"The bombs fell first, on August 6 and 9. Japan announced its surrender on August 15."},
+      {t:"Japan never formally surrendered.", why:"Japan did surrender formally. It signed the surrender on September 2, 1945."}
     ]},
     {id:"e4u1-l8-x2", after:5, type:"match", q:"Match each name to what it refers to.", pairs:[
-      ["The Holocaust","The Nazi state’s murder of six million Jews","The US Holocaust Memorial Museum calls it systematic and state-sponsored."],
-      ["The Kōno Statement (1993)","Japan’s government acknowledged the military’s involvement in the “comfort women” system and apologized","Disputes over responsibility and redress continue."],
-      ["The Tokyo tribunal (1946–48)","Tried Japanese leaders for war crimes and crimes against peace","It was the Asian counterpart to Nuremberg."],
-      ["Radhabinod Pal","An Indian judge who dissented at Tokyo","He would have acquitted all the accused, calling the trial victors’ justice."],
-      ["Tsuyoshi Hasegawa","Argued that Soviet entry was at least as decisive as the bombs","*Racing the Enemy* (2005)."]
+      ["The Holocaust","The Nazi state’s murder of six million Jews","The US Holocaust Memorial Museum describes this murder as systematic and state-sponsored."],
+      ["The Kōno Statement (1993)","Japan’s government acknowledged the military’s involvement in the “comfort women” system and apologized","Disputes continue about who was responsible and what redress the victims should get."],
+      ["The Tokyo tribunal (1946–48)","Tried Japanese leaders for war crimes and crimes against peace","This was the tribunal in Asia that matched the one in Nuremberg."],
+      ["Radhabinod Pal","An Indian judge who dissented at Tokyo","Pal would have acquitted all the accused. He called the trial victors’ justice."],
+      ["Tsuyoshi Hasegawa","Argued that Soviet entry was at least as decisive as the bombs","Hasegawa made this argument in *Racing the Enemy* (2005)."]
     ]},
     {id:"e4u1-l2-x7", after:5, type:"spot", q:"Hana is checking a summary of the war in Asia. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Officers of Japan’s Kwantung Army staged the Mukden railway explosion in 1931.", flag:false, why:"Correct. Historians agree on this (Lesson 4)."},
+      {t:"Officers of Japan’s Kwantung Army staged the Mukden railway explosion in 1931.", flag:false, why:"Historians agree that the officers staged this explosion (Lesson 4)."},
       " ",
-      {t:"The war between Japan and China only began in December 1941.", flag:true, why:"Wrong. Full-scale war began in July 1937; Japan had occupied Manchuria from 1931."},
+      {t:"The war between Japan and China only began in December 1941.", flag:true, why:"The full-scale war began in July 1937, and Japan had already occupied Manchuria from 1931."},
       " ",
-      {t:"Historians agree that a mass atrocity took place at Nanjing, while the death toll is disputed.", flag:false, why:"Correct. Estimates range widely, but the atrocity itself is established."},
+      {t:"Historians agree that a mass atrocity took place at Nanjing, while the death toll is disputed.", flag:false, why:"The summary puts this well. The estimates range widely, but the atrocity itself is established."},
       " ",
-      {t:"The Racial Equality Proposal was rejected by a majority vote.", flag:true, why:"Wrong. A majority (11 of 17) voted for it; the chair ruled that unanimity was required (Lesson 3)."},
+      {t:"The Racial Equality Proposal was rejected by a majority vote.", flag:true, why:"A majority (11 of 17) voted for it. It failed because the chair ruled that the vote had to be unanimous (Lesson 3)."},
       " ",
-      {t:"Japan signed the surrender on September 2, 1945.", flag:false, why:"Correct."},
+      {t:"Japan signed the surrender on September 2, 1945.", flag:false, why:"The summary has the right date for the signing."},
       " ",
-      {t:"The Tokyo tribunal tried Japanese leaders between 1946 and 1948.", flag:false, why:"Correct."}
+      {t:"The Tokyo tribunal tried Japanese leaders between 1946 and 1948.", flag:false, why:"The tribunal did sit from 1946 to 1948."}
     ]}
    ],
    apply:{intro:"Look at how the war is remembered, and practice writing about it carefully. Use official museum or memorial websites, and note the date of each page you use.", tasks:[
@@ -820,39 +820,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l3-x1", after:1, type:"mcq", q:"“The main element of any United States policy toward the Soviet Union must be that of a long-term, patient but firm and vigilant containment of Russian expansive tendencies.” Who wrote this, and what policy did it name?", options:[
-      {t:"George Kennan, in his 1947 “X” article; it named containment", ok:true, why:"Right. Kennan’s article in *Foreign Affairs* gave US Cold War strategy its name."},
-      {t:"Winston Churchill, in his 1946 Fulton speech; it named the iron curtain", why:"Churchill’s speech described Europe’s division with the image of an iron curtain. The quotation about containment is Kennan’s."},
-      {t:"President Truman, in March 1947; it named the Marshall Plan", why:"Truman’s 1947 speech launched the Truman Doctrine of aid to Greece and Turkey. The Marshall Plan is named after George Marshall, and the quotation is Kennan’s."},
-      {t:"Joseph Stalin, in 1948; it named the Berlin blockade", why:"Stalin led the Soviet Union, the country this policy was aimed at. The quotation is Kennan’s."}
+      {t:"George Kennan, in his 1947 “X” article; it named containment", ok:true, why:"Kennan wrote this in *Foreign Affairs*, and his article gave US Cold War strategy its name."},
+      {t:"Winston Churchill, in his 1946 Fulton speech; it named the iron curtain", why:"In his speech, Churchill used the image of an iron curtain to describe how Europe was divided. The quotation about containment is Kennan’s."},
+      {t:"President Truman, in March 1947; it named the Marshall Plan", why:"Truman’s 1947 speech launched the Truman Doctrine, which gave aid to Greece and Turkey. The Marshall Plan is named after George Marshall, and the quotation is Kennan’s."},
+      {t:"Joseph Stalin, in 1948; it named the Berlin blockade", why:"Stalin led the Soviet Union, which was the country this policy was aimed at. The quotation is Kennan’s."}
     ]},
     {id:"e4u1-l3-x5", after:2, type:"mcq", q:"A historian argues that the Cold War began mainly because the United States sought open markets and influence around the world. Which school does this argument belong to?", options:[
-      {t:"Revisionist", ok:true, why:"Right. Revisionists such as William Appleman Williams (1959) stressed US economic expansion."},
-      {t:"Orthodox", why:"Orthodox accounts blamed Soviet expansion, the opposite emphasis."},
-      {t:"Post-revisionist", why:"Post-revisionists, such as Gaddis in 1972, spread responsibility across both sides and stressed misjudgment."},
-      {t:"Containment", why:"Containment was a US strategy, not a school of historians."}
+      {t:"Revisionist", ok:true, why:"Revisionists such as William Appleman Williams (1959) stressed that the United States was expanding its economic reach."},
+      {t:"Orthodox", why:"Orthodox accounts did the opposite and blamed Soviet expansion."},
+      {t:"Post-revisionist", why:"Post-revisionists, such as Gaddis in 1972, saw responsibility on both sides and stressed misjudgment."},
+      {t:"Containment", why:"Containment was a strategy of the United States. It isn’t a school of historians."}
     ]},
     {id:"e4u1-l3-x11", after:5, type:"mcq", q:"In 1946 Bernard Brodie wrote that the military’s chief purpose “must be to avert” wars. Which idea was he pointing to?", options:[
-      {t:"Deterrence: preventing war by threatening costs the other side won’t accept", ok:true, why:"Right. With nuclear weapons, winning a war mattered less than making sure it never started."},
-      {t:"Containment: stopping the spread of Soviet power", why:"Containment was Kennan’s strategy (1947). Brodie was writing about what nuclear weapons did to the purpose of armed forces."},
-      {t:"Disarmament: removing all weapons", why:"Brodie expected states to keep nuclear weapons. His point was that their main use would be to prevent war."},
-      {t:"Historiography: how historians change their views", why:"Historiography is about how interpretations change, not about military strategy."}
+      {t:"Deterrence: preventing war by threatening costs the other side won’t accept", ok:true, why:"Once there were nuclear weapons, it mattered less to win a war than to make sure that it never started."},
+      {t:"Containment: stopping the spread of Soviet power", why:"Containment was Kennan’s strategy (1947). Brodie was writing about how nuclear weapons changed the purpose of armed forces."},
+      {t:"Disarmament: removing all weapons", why:"Brodie expected states to keep their nuclear weapons. He thought that their main use would be to prevent war."},
+      {t:"Historiography: how historians change their views", why:"Historiography is about how historians’ interpretations change, and Brodie was writing about military strategy."}
     ]},
     {id:"e4u1-l3-x10", after:5, type:"sort", q:"Sort each example by the idea it shows.", buckets:["Deterrence","Arms control","Containment"], items:[
-      {t:"Each superpower keeps enough missiles to strike back after any attack.", b:0, why:"Threatening unacceptable costs to prevent an attack is deterrence."},
-      {t:"Rivals agree to stop testing nuclear weapons in the air.", b:1, why:"A limit agreed between rivals is arms control, like the 1963 Partial Test Ban Treaty."},
-      {t:"The United States gives aid so that Western Europe recovers and resists communism.", b:2, why:"Using aid to stop the spread of Soviet influence is containment, like the Marshall Plan."},
-      {t:"Washington and Moscow set up a direct line to talk in a crisis.", b:1, why:"The 1963 hotline was an arms-control step to avoid war by accident."},
-      {t:"Twelve states form an alliance to resist Soviet pressure in Europe.", b:2, why:"NATO (1949) was a tool of containment."},
-      {t:"A leader warns that any attack will be answered with overwhelming force.", b:0, why:"A threat meant to prevent an attack is deterrence."}
+      {t:"Each superpower keeps enough missiles to strike back after any attack.", b:0, why:"Each side prevents an attack by threatening costs that the other won’t accept, so this is deterrence."},
+      {t:"Rivals agree to stop testing nuclear weapons in the air.", b:1, why:"The rivals agree on a limit, so this is arms control. The 1963 Partial Test Ban Treaty is an example."},
+      {t:"The United States gives aid so that Western Europe recovers and resists communism.", b:2, why:"The aid is meant to stop Soviet influence from spreading, so this is containment. The Marshall Plan is an example."},
+      {t:"Washington and Moscow set up a direct line to talk in a crisis.", b:1, why:"The 1963 hotline was a step in arms control, because it helped to avoid a war by accident."},
+      {t:"Twelve states form an alliance to resist Soviet pressure in Europe.", b:2, why:"NATO (1949) was one of the tools of containment."},
+      {t:"A leader warns that any attack will be answered with overwhelming force.", b:0, why:"The leader makes a threat in order to prevent an attack, so this is deterrence."}
     ]},
     {id:"e4u1-l3-x9", after:5, type:"order", q:"Put these early Cold War events in time order, earliest first.", items:[
-      {t:"Churchill’s “iron curtain” speech", why:"March 5, 1946."},
-      {t:"The Truman Doctrine", why:"March 1947."},
-      {t:"The Soviet blockade of West Berlin begins", why:"1948; the airlift lasted into 1949."},
-      {t:"NATO is founded", why:"1949."},
-      {t:"The Warsaw Pact is formed", why:"1955."},
-      {t:"The Cuban Missile Crisis", why:"October 1962."},
-      {t:"The Partial Test Ban Treaty", why:"1963."}
+      {t:"Churchill’s “iron curtain” speech", why:"Churchill gave this speech on March 5, 1946."},
+      {t:"The Truman Doctrine", why:"Truman announced it in March 1947."},
+      {t:"The Soviet blockade of West Berlin begins", why:"The blockade began in 1948, and the airlift lasted into 1949."},
+      {t:"NATO is founded", why:"NATO was founded in 1949."},
+      {t:"The Warsaw Pact is formed", why:"The Warsaw Pact was formed in 1955."},
+      {t:"The Cuban Missile Crisis", why:"The crisis happened in October 1962."},
+      {t:"The Partial Test Ban Treaty", why:"The treaty was signed in 1963."}
     ]}
    ],
    apply:{intro:"Read two famous Cold War texts the way historians do: who wrote this, for whom, when, and what does it show?", tasks:[
@@ -943,43 +943,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l9-x1", after:1, type:"mcq", q:"In June 1950 the UN Security Council recommended that members help South Korea. Why did the Soviet Union not block this with its veto?", options:[
-      {t:"Its delegate was boycotting the Council at the time", ok:true, why:"Right. Because he was absent, the Soviet veto was not used, and the Council could act."},
-      {t:"The Soviet Union supported the US-led UN Command", why:"The Soviet Union backed North Korea; Stalin had approved Kim Il-sung’s plan."},
-      {t:"The Soviet Union had no veto in 1950", why:"The five great powers had permanent seats and a veto from 1945 (Lesson 5)."},
-      {t:"China used its own veto to cancel the Soviet one", why:"A veto cannot cancel another veto; any permanent member’s no vote blocks a decision."}
+      {t:"Its delegate was boycotting the Council at the time", ok:true, why:"The Soviet delegate wasn’t there, so nobody used the Soviet veto and the Council could act."},
+      {t:"The Soviet Union supported the US-led UN Command", why:"The Soviet Union was on North Korea’s side. Stalin had approved Kim Il-sung’s plan."},
+      {t:"The Soviet Union had no veto in 1950", why:"The Soviet Union did have one. The five great powers had permanent seats and a veto from 1945 (Lesson 5)."},
+      {t:"China used its own veto to cancel the Soviet one", why:"One veto can’t cancel another. If any permanent member votes no, the decision is blocked."}
     ]},
     {id:"e4u1-l9-x2", after:2, type:"mcq", q:"Imagine a US official in 1965 who argues: “If South Vietnam falls, Laos, Cambodia and Thailand will soon follow.” Which idea is he using?", options:[
-      {t:"The domino theory", ok:true, why:"Right. Eisenhower’s “falling domino” principle (1954) held that one country falling to communism would bring down its neighbors."},
-      {t:"Mutually assured destruction", why:"MAD is about nuclear forces that could destroy each other (Lesson 6), not about countries falling one by one."},
-      {t:"Collective security", why:"Collective security is a promise by all members to act against any aggressor (Lesson 4). The official is predicting a chain of falls."},
-      {t:"Historiography", why:"Historiography is the study of how historians’ interpretations change, not a policy argument."}
+      {t:"The domino theory", ok:true, why:"Eisenhower described this “falling domino” principle in 1954. He said that if one country fell to communism, it would bring down its neighbors."},
+      {t:"Mutually assured destruction", why:"MAD is about nuclear forces that could destroy each other (Lesson 6). The official is talking about countries that fall one by one."},
+      {t:"Collective security", why:"In collective security, all members promise to act against any aggressor (Lesson 4). The official is predicting that one country after another will fall."},
+      {t:"Historiography", why:"Historiography is the study of how historians’ interpretations change. The official is arguing about policy."}
     ]},
     {id:"e4u1-l3-x8", after:3, type:"explain", q:"The example tested the “proxy war” label on Angola. Apply the same test to the Korean War: how far was it a proxy war, and what do Bruce Cumings and the Soviet documents each add?", size:"3–5 sentences", hint:"Whose aims started the war, who approved it, and who ended up fighting?", model:"In a proxy war, outside powers back local sides instead of fighting each other directly, so the real test is who took the key decisions. Korea fits only partly. Bruce Cumings stressed the war’s roots in a Korean civil conflict after colonial rule: Koreans on both sides had their own aim of unifying the country. Soviet documents studied by Kathryn Weathersby and others show that Stalin approved Kim Il-sung’s invasion plan in 1950 and that Mao agreed. And it didn’t stay a proxy war: US-led UN forces and Chinese troops fought each other directly. Most scholars now call it a civil war that outside powers turned into an international one.", points:["Uses the test of who took the key decisions","Gives Cumings’ point about a Korean civil conflict after colonial rule","Uses the Soviet documents: Stalin approved Kim Il-sung’s plan and Mao agreed","Notes that US-led and Chinese forces fought directly, which goes beyond a proxy war","Concludes that it was a civil war that outside powers turned into an international one"]},
     {id:"e4u1-l3-x4", after:4, type:"match", q:"Match each alliance to its description.", pairs:[
-      ["NATO (1949)","An alliance in which every member promises to treat an attack on one as an attack on all","Article 5 of the North Atlantic Treaty (Lesson 6)."],
-      ["Warsaw Pact (1955)","The Soviet-led alliance of Eastern European states","Formed after West Germany joined NATO."],
-      ["US–Japan Security Treaty (1951)","Signed on the same day as the San Francisco Peace Treaty","Revised in 1960; the core of the US alliance with Japan."],
-      ["ANZUS (1951)","Australia, New Zealand and the United States","One of the Pacific “spokes” of 1951."],
-      ["SEATO (1954)","A Southeast Asian treaty organization that was dissolved in 1977","Its members included Thailand and the Philippines."]
+      ["NATO (1949)","An alliance in which every member promises to treat an attack on one as an attack on all","This promise is in Article 5 of the North Atlantic Treaty (Lesson 6)."],
+      ["Warsaw Pact (1955)","The Soviet-led alliance of Eastern European states","It was formed after West Germany had joined NATO."],
+      ["US–Japan Security Treaty (1951)","Signed on the same day as the San Francisco Peace Treaty","The treaty was revised in 1960, and it’s the core of the US alliance with Japan."],
+      ["ANZUS (1951)","Australia, New Zealand and the United States","This was one of the “spokes” in the Pacific in 1951."],
+      ["SEATO (1954)","A Southeast Asian treaty organization that was dissolved in 1977","Thailand and the Philippines were among its members."]
     ]},
     {id:"e4u1-l3-x6", after:4, type:"mcq", q:"Why do US alliances in East Asia after 1951 look like a “hub and spokes” rather than one NATO-style alliance?", options:[
-      {t:"The US wanted control, and many neighbors distrusted Japan.", ok:true, why:"Right. The United States signed separate treaties with each ally, partly to keep control over them, and many Asian states were reluctant to ally with Japan. Cha’s argument and regional memories of Japan’s empire both help explain the design."},
-      {t:"Asian states signed no security treaties at all with the United States.", why:"Japan, South Korea, the Philippines, Australia, New Zealand and Thailand all had treaties with the United States."},
-      {t:"Japan was still occupied and could sign no treaties.", why:"Japan signed the peace treaty and the security treaty on the same day in 1951."},
-      {t:"NATO already covered East Asia.", why:"NATO’s treaty area is the North Atlantic, Europe and North America."}
+      {t:"The US wanted control, and many neighbors distrusted Japan.", ok:true, why:"The United States signed a separate treaty with each ally, partly to keep control over them. Many Asian states also didn’t want to ally with Japan. Both Cha’s argument and the region’s memories of Japan’s empire help to explain this design."},
+      {t:"Asian states signed no security treaties at all with the United States.", why:"Several countries in the region signed treaties with the United States: Japan, South Korea, the Philippines, Australia, New Zealand and Thailand."},
+      {t:"Japan was still occupied and could sign no treaties.", why:"Japan could sign treaties. In 1951, it signed the peace treaty and the security treaty on the same day."},
+      {t:"NATO already covered East Asia.", why:"NATO’s treaty covers the North Atlantic, Europe and North America, but not East Asia."}
     ]},
     {id:"e4u1-l9-x3", after:4, type:"spot", q:"Sione drafted notes on the Cold War in Asia. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Mao proclaimed the People’s Republic of China on October 1, 1949.", flag:false, why:"Correct."},
+      {t:"Mao proclaimed the People’s Republic of China on October 1, 1949.", flag:false, why:"Sione’s date for the proclamation is right."},
       " ",
-      {t:"The Geneva Accords of 1954 united Vietnam under one government.", flag:true, why:"Wrong. They divided Vietnam for the time being at the 17th parallel, and the planned elections were never held."},
+      {t:"The Geneva Accords of 1954 united Vietnam under one government.", flag:true, why:"The accords divided Vietnam for the time being at the 17th parallel. The elections that were planned never took place."},
       " ",
-      {t:"Chinese troops entered the Korean War in October 1950.", flag:false, why:"Correct."},
+      {t:"Chinese troops entered the Korean War in October 1950.", flag:false, why:"Chinese troops did enter the war in that month."},
       " ",
-      {t:"Both Chinese governments signed the San Francisco Peace Treaty.", flag:true, why:"Wrong. Neither Chinese government was invited."},
+      {t:"Both Chinese governments signed the San Francisco Peace Treaty.", flag:true, why:"Neither of the two Chinese governments was invited."},
       " ",
-      {t:"Saigon fell to North Vietnamese forces on April 30, 1975.", flag:false, why:"Correct."},
+      {t:"Saigon fell to North Vietnamese forces on April 30, 1975.", flag:false, why:"Sione’s date for the fall of Saigon is right."},
       " ",
-      {t:"Okinawa returned to Japanese administration in 1952.", flag:true, why:"Wrong. Okinawa stayed under US administration until 1972."}
+      {t:"Okinawa returned to Japanese administration in 1952.", flag:true, why:"Okinawa stayed under US administration until 1972."}
     ]}
    ],
    apply:{intro:"Read Cold War documents the way historians do. The Wilson Center’s Digital Archive (digitalarchive.wilsoncenter.org) offers free translated documents from many countries’ archives.", tasks:[
@@ -1067,47 +1067,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l3-x3", after:0, type:"order", q:"Put these events in Asia in time order, earliest first.", items:[
-      {t:"The People’s Republic of China is proclaimed", why:"October 1, 1949."},
-      {t:"North Korean forces invade South Korea", why:"June 25, 1950."},
-      {t:"The San Francisco Peace Treaty is signed", why:"September 8, 1951."},
-      {t:"The Korean armistice is signed", why:"July 27, 1953."},
-      {t:"The Geneva Accords divide Vietnam for the time being", why:"July 1954."},
-      {t:"Chinese and Soviet troops clash on the Ussuri River", why:"March 1969."},
-      {t:"President Nixon visits Beijing", why:"February 1972."},
-      {t:"Saigon falls to North Vietnamese forces", why:"April 30, 1975."}
+      {t:"The People’s Republic of China is proclaimed", why:"The People’s Republic was proclaimed on October 1, 1949."},
+      {t:"North Korean forces invade South Korea", why:"The invasion began on June 25, 1950."},
+      {t:"The San Francisco Peace Treaty is signed", why:"The treaty was signed on September 8, 1951."},
+      {t:"The Korean armistice is signed", why:"The armistice was signed on July 27, 1953."},
+      {t:"The Geneva Accords divide Vietnam for the time being", why:"The accords were agreed in July 1954."},
+      {t:"Chinese and Soviet troops clash on the Ussuri River", why:"The troops clashed in March 1969."},
+      {t:"President Nixon visits Beijing", why:"Nixon’s visit was in February 1972."},
+      {t:"Saigon falls to North Vietnamese forces", why:"Saigon fell on April 30, 1975."}
     ]},
     {id:"e4u1-l10-x1", after:1, type:"mcq", q:"Why do historians say the Helsinki Final Act (1975) mattered more than it first seemed?", options:[
-      {t:"Dissidents in Eastern Europe used its human rights promises against their own governments", ok:true, why:"Right. The Soviet bloc signed mainly to have Europe’s borders accepted, but the human rights promises gave dissidents a standard to point to."},
-      {t:"It reunified Germany", why:"Germany reunified in 1990. In 1975 the Act accepted Europe’s existing borders."},
-      {t:"It ended the war in Vietnam", why:"US forces left after the Paris Peace Accords of 1973. Helsinki was a European agreement."},
-      {t:"It created NATO", why:"NATO was founded in 1949 (Lesson 6)."}
+      {t:"Dissidents in Eastern Europe used its human rights promises against their own governments", ok:true, why:"The Soviet bloc signed mainly because it wanted Europe’s borders to be accepted. But the Act also promised human rights, and dissidents could now point to that promise."},
+      {t:"It reunified Germany", why:"Germany wasn’t reunified until 1990. In 1975, the Act accepted the borders that Europe already had."},
+      {t:"It ended the war in Vietnam", why:"US forces left Vietnam after the Paris Peace Accords of 1973. The Helsinki Act was a European agreement."},
+      {t:"It created NATO", why:"NATO is much older. It was founded in 1949 (Lesson 6)."}
     ]},
     {id:"e4u1-l3-x2", after:2, type:"sort", q:"Sort each event by its effect on superpower tension at the time.", buckets:["Raised tension","Lowered tension or limited arms"], items:[
-      {t:"The Soviet blockade of West Berlin (1948–49)", b:0, why:"It was the first major Cold War crisis in Europe, answered with an airlift."},
-      {t:"North Korea’s invasion of the South (1950)", b:0, why:"It turned the Cold War into a hot war in Asia."},
-      {t:"The Partial Test Ban Treaty (1963)", b:1, why:"It banned nuclear tests in the air, in space and under water."},
-      {t:"SALT I and the ABM Treaty (1972)", b:1, why:"The main arms-control results of détente."},
-      {t:"The Soviet invasion of Afghanistan (1979)", b:0, why:"It ended détente and opened what some call a second Cold War."},
-      {t:"The INF Treaty (1987)", b:1, why:"It removed a whole class of missiles, under Gorbachev."}
+      {t:"The Soviet blockade of West Berlin (1948–49)", b:0, why:"This was the first major Cold War crisis in Europe, and the West answered it with an airlift."},
+      {t:"North Korea’s invasion of the South (1950)", b:0, why:"With this invasion, the Cold War became a hot war in Asia."},
+      {t:"The Partial Test Ban Treaty (1963)", b:1, why:"The treaty banned nuclear tests in the air, in space and under water."},
+      {t:"SALT I and the ABM Treaty (1972)", b:1, why:"These were the main agreements on arms control during détente."},
+      {t:"The Soviet invasion of Afghanistan (1979)", b:0, why:"The invasion ended détente and began what some call a second Cold War."},
+      {t:"The INF Treaty (1987)", b:1, why:"The treaty was made under Gorbachev, and it removed a whole class of missiles."}
     ]},
     {id:"e4u1-l3-x7", after:3, type:"spot", q:"Tomás drafted a paragraph on the end of the Cold War. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"The Berlin Wall opened on November 9, 1989.", flag:false, why:"Correct."},
+      {t:"The Berlin Wall opened on November 9, 1989.", flag:false, why:"Tomás has the right date for the opening of the Wall."},
       " ",
-      {t:"China’s Communist Party also lost power in 1989.", flag:true, why:"Wrong. The protests were crushed on June 4, 1989, and the party kept power."},
+      {t:"China’s Communist Party also lost power in 1989.", flag:true, why:"The party kept power. It crushed the protests on June 4, 1989."},
       " ",
-      {t:"Vietnam began its Đổi Mới market reforms in 1986.", flag:false, why:"Correct."},
+      {t:"Vietnam began its Đổi Mới market reforms in 1986.", flag:false, why:"Vietnam did begin these reforms in 1986."},
       " ",
-      {t:"The Korean War ended with a peace treaty in 1953.", flag:true, why:"Wrong. It ended with an armistice; there is still no peace treaty (Lesson 7)."},
+      {t:"The Korean War ended with a peace treaty in 1953.", flag:true, why:"It ended with an armistice, and there’s still no peace treaty (Lesson 7)."},
       " ",
-      {t:"The Soviet Union broke up in December 1991.", flag:false, why:"Correct."},
+      {t:"The Soviet Union broke up in December 1991.", flag:false, why:"Tomás has the right date for the breakup."},
       " ",
-      {t:"Historians agree that one single cause ended the Cold War.", flag:true, why:"Wrong. Power, rules and norms, ideas and individual choices are all argued, and most accounts combine them."}
+      {t:"Historians agree that one single cause ended the Cold War.", flag:true, why:"Historians argue for different causes: power, rules and norms, ideas, and the choices of individuals. Most accounts combine them."}
     ]},
     {id:"e4u1-l10-x2", after:4, type:"match", q:"Match each scholar to the explanation for the end of the Cold War that they stress.", pairs:[
-      ["Stephen Brooks and William Wohlforth","Soviet economic decline left little choice","A power-based explanation (2000)."],
-      ["Daniel Thomas","Human rights promises at Helsinki strengthened reformers","*The Helsinki Effect* (2001): rules and norms."],
-      ["Robert English","Gorbachev’s “new thinking” changed how leaders saw the West","*Russia and the Idea of the West* (2000): ideas."],
-      ["John Lewis Gaddis","Pointed out that no main theory predicted a peaceful end","His 1992 article challenged the field’s theories."]
+      ["Stephen Brooks and William Wohlforth","Soviet economic decline left little choice","Their explanation (2000) is based on power."],
+      ["Daniel Thomas","Human rights promises at Helsinki strengthened reformers","In *The Helsinki Effect* (2001), Thomas stresses rules and norms."],
+      ["Robert English","Gorbachev’s “new thinking” changed how leaders saw the West","In *Russia and the Idea of the West* (2000), English stresses ideas."],
+      ["John Lewis Gaddis","Pointed out that no main theory predicted a peaceful end","His 1992 article questioned the main theories of the field."]
     ]}
    ],
    apply:{intro:"Look at how the Cold War ended from different places, and practice a seminar argument.", tasks:[
@@ -1203,41 +1203,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l4-x6", after:3, type:"spot", q:"Priya is checking notes on the partition of 1947. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Estimates of the deaths range from about 200,000 to 2 million.", flag:false, why:"Correct: the range reflects poor records and disagreement."},
+      {t:"Estimates of the deaths range from about 200,000 to 2 million.", flag:false, why:"Priya’s notes give the right range. It’s so wide because the records are poor and historians disagree."},
       " ",
-      {t:"The Radcliffe Line was announced two days after India’s independence.", flag:false, why:"Correct: on August 17, 1947, two days after India’s (August 15) and three after Pakistan’s (August 14)."},
+      {t:"The Radcliffe Line was announced two days after India’s independence.", flag:false, why:"The line was announced on August 17, 1947. India had become independent two days before (August 15), and Pakistan three days before (August 14)."},
       " ",
-      {t:"Partition was peaceful, with very few people displaced.", flag:true, why:"Wrong. Between 12 and 20 million people were displaced, amid mass violence."},
+      {t:"Partition was peaceful, with very few people displaced.", flag:true, why:"There was mass violence, and between 12 and 20 million people were displaced."},
       " ",
-      {t:"The Kashmir dispute was settled for good in 1948.", flag:true, why:"Wrong. A war in 1947–48 ended in a ceasefire, and the dispute remains unresolved as of December 2026."},
+      {t:"The Kashmir dispute was settled for good in 1948.", flag:true, why:"The war of 1947–48 ended in a ceasefire, but the dispute remains unresolved as of December 2026."},
       " ",
-      {t:"Bangladesh, formerly East Pakistan, became independent in 1971.", flag:false, why:"Correct."}
+      {t:"Bangladesh, formerly East Pakistan, became independent in 1971.", flag:false, why:"Priya’s notes have the right year and the right old name."}
     ]},
     {id:"e4u1-l4-x10", after:4, type:"mcq", q:"In December 1948 the United States suspended Marshall Plan aid meant for Indonesia. In the “who forced the pace?” habit, which group does this action belong to, and why did it matter?", options:[
-      {t:"Outsiders: it raised the cost of the war for the Dutch", ok:true, why:"Right. The Dutch government needed US aid for its own recovery. Outside pressure, from the UN and the United States, helped push the Netherlands to transfer sovereignty in December 1949."},
-      {t:"The colonized: Indonesians controlled Marshall Plan money", why:"The aid came from the United States. Indonesians were not the ones suspending it."},
-      {t:"The colonizer: the Netherlands chose to stop its own aid", why:"It was the United States, not the Netherlands, that suspended the aid."},
-      {t:"No group: aid had nothing to do with the outcome", why:"The Dutch government needed US aid for its own recovery, so the suspension raised the cost of fighting."}
+      {t:"Outsiders: it raised the cost of the war for the Dutch", ok:true, why:"The Dutch government needed US aid for its own recovery. Pressure from outside, from the UN and the United States, helped push the Netherlands to transfer sovereignty in December 1949."},
+      {t:"The colonized: Indonesians controlled Marshall Plan money", why:"The aid came from the United States, and it was the United States that suspended it."},
+      {t:"The colonizer: the Netherlands chose to stop its own aid", why:"The Netherlands didn’t stop this aid. The United States did."},
+      {t:"No group: aid had nothing to do with the outcome", why:"The Dutch government needed US aid for its own recovery, so fighting became more expensive when the aid was suspended."}
     ]},
     {id:"e4u1-l4-x11", after:6, type:"sort", q:"Sort each case by its main path to independence.", buckets:["Mainly negotiated","Mainly won through war"], items:[
-      {t:"Ghana, 1957", b:0, why:"Mass politics and an election win in 1951 led to a negotiated transfer."},
-      {t:"India and Pakistan, 1947", b:0, why:"A negotiated transfer of power, though partition brought mass violence."},
-      {t:"The Philippines, 1946", b:0, why:"Independence from the United States came on a date set in advance by a 1934 US law."},
-      {t:"Algeria, 1962", b:1, why:"Independence followed an eight-year war against France."},
-      {t:"Indonesia, 1949", b:1, why:"Four years of war and diplomacy after the 1945 proclamation."},
-      {t:"Mozambique, 1975", b:1, why:"A long armed struggle, and a revolution in Lisbon brought on by the colonial wars."}
+      {t:"Ghana, 1957", b:0, why:"Mass politics and an election win in 1951 led to a negotiated transfer of power."},
+      {t:"India and Pakistan, 1947", b:0, why:"The transfer of power was negotiated, although partition brought mass violence."},
+      {t:"The Philippines, 1946", b:0, why:"A 1934 US law had already set the date when the Philippines would become independent from the United States."},
+      {t:"Algeria, 1962", b:1, why:"Algeria became independent after eight years of war against France."},
+      {t:"Indonesia, 1949", b:1, why:"After the proclamation in 1945, it took four years of war and diplomacy."},
+      {t:"Mozambique, 1975", b:1, why:"There was a long armed struggle. Then the colonial wars brought on a revolution in Lisbon."}
     ]},
-    {id:"e4u1-l4-x9", after:5, type:"number", q:"In the Gold Coast election of 1951, Nkrumah’s party won 34 of the 38 elected seats. What percentage of the elected seats did it win? Round to one decimal place.", answer:89.5, tol:0.1, unit:"%", why:"34 ÷ 38 × 100 = 89.47…, about **89.5%**. A landslide like this, won while its leader was in prison, is why historians don’t call Ghana’s independence simply “granted”.", wrongs:[
-      {v:10.5, tol:0.1, why:"That is the share the party did not win (4 ÷ 38). The question asks for 34 ÷ 38."},
-      {v:111.8, tol:0.2, why:"That divides 38 by 34. Divide the seats won by all elected seats: 34 ÷ 38 × 100."},
-      {v:34, tol:0.2, why:"34 is the number of seats. Turn it into a percentage: 34 ÷ 38 × 100."}
+    {id:"e4u1-l4-x9", after:5, type:"number", q:"In the Gold Coast election of 1951, Nkrumah’s party won 34 of the 38 elected seats. What percentage of the elected seats did it win? Round to one decimal place.", answer:89.5, tol:0.1, unit:"%", why:"34 ÷ 38 × 100 = 89.47…, which is about **89.5%**. The party won this landslide while its leader was in prison. That’s why historians don’t say that Ghana’s independence was just “granted”.", wrongs:[
+      {v:10.5, tol:0.1, why:"You worked out the share of seats that the party did not win (4 ÷ 38). The question asks for 34 ÷ 38."},
+      {v:111.8, tol:0.2, why:"You divided 38 by 34. Divide the seats that the party won by all elected seats: 34 ÷ 38 × 100."},
+      {v:34, tol:0.2, why:"You gave the number of seats, 34. Turn it into a percentage: 34 ÷ 38 × 100."}
     ], hint2:"Divide the seats won by all the elected seats, then multiply by 100."},
     {id:"e4u1-l4-x2", after:6, type:"match", q:"Match each country to its path to independence.", pairs:[
-      ["India and Pakistan","A negotiated transfer of power in 1947, with violent partition","Britain left quickly; the Radcliffe Line was announced after independence."],
-      ["Indonesia","A 1945 proclamation, four years of war and diplomacy, Dutch transfer in 1949","UN and US pressure helped end the conflict."],
-      ["Algeria","An eight-year war against France, ending in 1962","France treated Algeria as part of France, with many settlers."],
-      ["Ghana","An early, largely negotiated independence in 1957","One of the first in sub-Saharan Africa, under Nkrumah."],
-      ["Mozambique","Independence in 1975 after a long war and a revolution in Portugal","Portugal’s 1974 revolution opened the way."]
+      ["India and Pakistan","A negotiated transfer of power in 1947, with violent partition","Britain left quickly, and the Radcliffe Line was only announced after independence."],
+      ["Indonesia","A 1945 proclamation, four years of war and diplomacy, Dutch transfer in 1949","Pressure from the UN and the US helped to end the conflict."],
+      ["Algeria","An eight-year war against France, ending in 1962","France treated Algeria as part of France, and many settlers lived there."],
+      ["Ghana","An early, largely negotiated independence in 1957","Under Nkrumah, Ghana was one of the first countries in sub-Saharan Africa to become independent."],
+      ["Mozambique","Independence in 1975 after a long war and a revolution in Portugal","The 1974 revolution in Portugal opened the way to independence."]
     ]}
    ],
    apply:{intro:"Read the founding words of new states, and practice a seminar argument.", tasks:[
@@ -1335,41 +1335,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l4-x1", after:0, type:"mcq", q:"Alfred Sauvy coined “Third World” in 1952 by comparing poorer countries to France’s “Third Estate” of 1789. What did the comparison suggest?", options:[
-      {t:"That these countries were ignored and exploited, yet wanted to count in world affairs", ok:true, why:"Right. Like the Third Estate in the French Revolution, they wanted to become something. The term began as a hopeful political idea, not a label for poverty."},
-      {t:"That they were the third-richest group of countries in the world", why:"It wasn’t a ranking by wealth; it was a political comparison."},
-      {t:"That they belonged to the Soviet bloc", why:"The Soviet bloc was sometimes called the “Second World”; the Third World stood apart from both blocs."},
-      {t:"That they had been colonized three times", why:"The “third” refers to the Third Estate, not to rounds of colonization."}
+      {t:"That these countries were ignored and exploited, yet wanted to count in world affairs", ok:true, why:"The Third Estate in the French Revolution wanted to become something, and so did these countries. “Third World” began as a hopeful political idea, not as a label for poverty."},
+      {t:"That they were the third-richest group of countries in the world", why:"Sauvy didn’t rank countries by wealth. He was making a political comparison."},
+      {t:"That they belonged to the Soviet bloc", why:"The Soviet bloc was sometimes called the “Second World”. The Third World stood apart from both blocs."},
+      {t:"That they had been colonized three times", why:"The word “third” comes from the Third Estate. It doesn’t count how often a country was colonized."}
     ]},
     {id:"e4u1-l4-x5", after:2, type:"mcq", q:"Which statement about the Bandung Conference (1955) is accurate?", options:[
-      {t:"It brought together communist China and US allies.", ok:true, why:"Right. Its 29 Asian and African governments included communist China and US allies such as Pakistan, the Philippines and Japan. Bandung was more varied than its legend."},
-      {t:"It founded the Non-Aligned Movement and chose its first leaders.", why:"The Non-Aligned Movement’s first summit was in Belgrade in 1961."},
-      {t:"Only communist states attended.", why:"Most participants weren’t communist, and several were allied with the United States."},
-      {t:"Latin American states led it.", why:"Bandung was an Asian-African conference; Latin American states did not take part."}
+      {t:"It brought together communist China and US allies.", ok:true, why:"Of the 29 Asian and African governments there, one was communist China, and others were US allies such as Pakistan, the Philippines and Japan. The conference was more varied than its legend suggests."},
+      {t:"It founded the Non-Aligned Movement and chose its first leaders.", why:"The Non-Aligned Movement came later. It held its first summit in Belgrade in 1961."},
+      {t:"Only communist states attended.", why:"Most of the governments there weren’t communist, and several were allied with the United States."},
+      {t:"Latin American states led it.", why:"Bandung was a conference of Asian and African states. Latin American states did not take part."}
     ]},
     {id:"e4u1-l4-x7", after:3, type:"mcq", q:"Imagine that in 1974 a minister from a copper-exporting country tells the UN: “We must own our mines, and the price of copper must stop falling against the price of the machines we import.” Which program is she speaking for?", options:[
-      {t:"The New International Economic Order", ok:true, why:"Right. Permanent sovereignty over natural resources and fairer prices for raw materials were central NIEO demands."},
-      {t:"Structural adjustment", why:"Structural adjustment (1980s–90s) pushed privatization and open markets, close to the opposite."},
-      {t:"The Marshall Plan", why:"The Marshall Plan was US aid for Europe’s recovery after 1948 (Lesson 6)."},
-      {t:"Containment", why:"Containment was US strategy against Soviet expansion, not a development program."}
+      {t:"The New International Economic Order", ok:true, why:"Two central demands of the NIEO were permanent sovereignty over natural resources and fairer prices for raw materials."},
+      {t:"Structural adjustment", why:"Structural adjustment (1980s–90s) pushed countries to privatize and open their markets, which is close to the opposite."},
+      {t:"The Marshall Plan", why:"The Marshall Plan was US aid that helped Europe recover after 1948 (Lesson 6)."},
+      {t:"Containment", why:"Containment was the US strategy against Soviet expansion. It wasn’t a program for development."}
     ]},
     {id:"e4u1-l4-x3", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"India and Pakistan become independent", why:"August 1947."},
-      {t:"The Netherlands transfers sovereignty to Indonesia", why:"December 27, 1949."},
-      {t:"The Bandung Conference", why:"April 18–24, 1955."},
-      {t:"Ghana becomes independent", why:"1957."},
-      {t:"Seventeen African states become independent", why:"1960, the “Year of Africa”."},
-      {t:"The first Non-Aligned summit in Belgrade", why:"September 1961."},
-      {t:"The Group of 77 forms", why:"1964, at the first UNCTAD."},
-      {t:"The General Assembly calls for a New International Economic Order", why:"May 1, 1974."}
+      {t:"India and Pakistan become independent", why:"Both countries became independent in August 1947."},
+      {t:"The Netherlands transfers sovereignty to Indonesia", why:"The Netherlands transferred sovereignty on December 27, 1949."},
+      {t:"The Bandung Conference", why:"The conference took place on April 18–24, 1955."},
+      {t:"Ghana becomes independent", why:"Ghana became independent in 1957."},
+      {t:"Seventeen African states become independent", why:"This happened in 1960, which is known as the “Year of Africa”."},
+      {t:"The first Non-Aligned summit in Belgrade", why:"The summit was held in September 1961."},
+      {t:"The Group of 77 forms", why:"The group formed in 1964, at the first UNCTAD."},
+      {t:"The General Assembly calls for a New International Economic Order", why:"The Assembly made this call on May 1, 1974."}
     ]},
     {id:"e4u1-l4-x8", after:3, type:"explain", q:"Explain what developing countries hoped the New International Economic Order (1974) would change, and why most historians say it failed as a program.", size:"3–5 sentences", hint:"Think about what a General Assembly resolution can and can’t do, and what happened in the early 1980s.", model:"In 1974 oil producers had quadrupled prices and developing countries felt confident. They used the UN General Assembly to demand a fairer world economy: better prices for raw materials, the right to control and nationalize their natural resources, rules for multinational companies, and a bigger say in the IMF and World Bank. It largely failed. Assembly resolutions are only recommendations, and the main industrial economies opposed most of it. Then interest rates rose and raw-material prices fell, and the 1982 debt crisis pushed indebted governments into structural adjustment, which went the other way. Some scholars, such as Getachew, argue that its vision of justice still matters.", points:["Names at least two demands, such as fairer prices for raw materials or control of natural resources","Explains that Assembly resolutions aren’t binding and industrial economies opposed it","Mentions the debt crisis and structural adjustment","Attributes the “still matters” view to some scholars, such as Getachew"]},
     {id:"e4u1-l4-x4", after:4, type:"sort", q:"Each claim explains East Asia’s fast growth. Sort it into the view it supports.", buckets:["The state led","Markets and fundamentals","Mostly more inputs"], items:[
-      {t:"Ministries steered cheap credit to chosen industries and demanded export results.", b:0, why:"Directed credit with export targets is the core of Amsden’s and Wade’s account."},
-      {t:"Governments kept inflation low, budgets stable and economies open to trade.", b:1, why:"Stable prices and openness are the “fundamentals” the World Bank’s 1993 report stressed."},
-      {t:"Growth came from more workers, machines and schooling, not from greater efficiency.", b:2, why:"That is Krugman’s 1994 argument: more inputs, not a miracle."},
-      {t:"States set some prices “wrong” on purpose to make new industries profitable.", b:0, why:"Amsden’s phrase “getting relative prices wrong” describes deliberate state action."},
-      {t:"Once the basics were sound, markets put resources to good use.", b:1, why:"Trusting markets once the basics are right is the market-friendly view."},
-      {t:"Growth from adding inputs will slow once the inputs run out.", b:2, why:"Krugman drew this conclusion."}
+      {t:"Ministries steered cheap credit to chosen industries and demanded export results.", b:0, why:"The state directed the credit and set export targets. This is the core of Amsden’s and Wade’s account."},
+      {t:"Governments kept inflation low, budgets stable and economies open to trade.", b:1, why:"Stable prices and open economies are the “fundamentals” that the World Bank stressed in its 1993 report."},
+      {t:"Growth came from more workers, machines and schooling, not from greater efficiency.", b:2, why:"Krugman argued this in 1994. In his view, the growth came from more inputs, so it wasn’t a miracle."},
+      {t:"States set some prices “wrong” on purpose to make new industries profitable.", b:0, why:"Amsden called this “getting relative prices wrong”. The state did it on purpose."},
+      {t:"Once the basics were sound, markets put resources to good use.", b:1, why:"In the market-friendly view, you can trust markets once the basics are right."},
+      {t:"Growth from adding inputs will slow once the inputs run out.", b:2, why:"This is the conclusion that Krugman drew."}
     ]}
    ],
    apply:{intro:"Read the founding texts of the Third World project in their own words. They are short and free online.", tasks:[
@@ -1468,39 +1468,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l5-x9", after:0, type:"mcq", q:"Which event of 1991 did commentators such as Krauthammer take as a sign of the “unipolar moment”?", options:[
-      {t:"A US-led coalition quickly drove Iraq’s army out of Kuwait", ok:true, why:"Right. With the Security Council’s approval, about 35 states under US leadership won in weeks, which seemed to show the reach of the one remaining superpower."},
-      {t:"The Berlin Wall opened", why:"That happened in November 1989, before the Soviet Union broke up; it marked the end in Europe, not US predominance after it."},
-      {t:"The Soviet Union and China formed a new alliance against the United States", why:"No such alliance formed; the Soviet Union broke up at the end of 1991."},
-      {t:"The Korean War armistice was signed", why:"The armistice was signed in 1953."}
+      {t:"A US-led coalition quickly drove Iraq’s army out of Kuwait", ok:true, why:"The Security Council approved, and about 35 states under US leadership won within weeks. This seemed to show how far the one remaining superpower could reach."},
+      {t:"The Berlin Wall opened", why:"The Wall opened in November 1989, before the Soviet Union broke up. It marked the end of the Cold War in Europe, not the US predominance that came after it."},
+      {t:"The Soviet Union and China formed a new alliance against the United States", why:"They never formed such an alliance, and the Soviet Union broke up at the end of 1991."},
+      {t:"The Korean War armistice was signed", why:"The armistice was signed much earlier, in 1953."}
     ]},
     {id:"e4u1-l5-x1", after:2, type:"mcq", q:"What did Francis Fukuyama mean by “the end of history”?", options:[
-      {t:"That liberal democracy had no serious rival left as an idea of how to govern", ok:true, why:"Right. His claim was about the contest of ideas, not about events."},
-      {t:"That there would be no more wars after 1989", why:"He never claimed that; he expected conflicts to continue, especially where liberal democracy hadn’t taken hold."},
-      {t:"That civilizations would clash along religious lines", why:"That is Huntington’s argument, written partly as a reply to Fukuyama."},
-      {t:"That historians would have nothing left to study", why:"“History” here means the historical struggle between ideologies, in a philosophical sense."}
+      {t:"That liberal democracy had no serious rival left as an idea of how to govern", ok:true, why:"Fukuyama’s claim was about the contest between ideas, not about events."},
+      {t:"That there would be no more wars after 1989", why:"Fukuyama never claimed this. He expected conflicts to continue, especially where liberal democracy hadn’t taken hold."},
+      {t:"That civilizations would clash along religious lines", why:"Huntington argued this, partly as a reply to Fukuyama."},
+      {t:"That historians would have nothing left to study", why:"Fukuyama used “history” in a philosophical sense. He meant the struggle between ideologies over time."}
     ]},
     {id:"e4u1-l5-x8", after:2, type:"explain", q:"Compare Fukuyama’s “end of history” with Huntington’s “clash of civilizations”. Then explain how you would answer a classmate who says “Fukuyama was wrong, because wars continued after 1989”.", size:"3–5 sentences", hint:"Was Fukuyama’s claim about events or about ideas?", model:"Fukuyama argued that liberal democracy had no serious rival left as an idea of how to govern. He meant the end of the great contest of ideas, not the end of events or wars. Huntington replied that future conflicts would run along the borders between civilizations, defined largely by religion and culture. Critics such as Edward Said attacked his picture of civilizations as solid blocks, and quantitative studies found little sign that such conflicts had grown. So the classmate misreads Fukuyama: wars don’t disprove a claim about ideas. A better question is whether rivals to liberal democracy have since returned.", points:["States that Fukuyama’s claim was about ideologies, not events","States Huntington’s claim about conflicts between civilizations","Mentions a criticism of Huntington, such as Said’s or the quantitative studies","Corrects the classmate and suggests a better question about rival ideologies"]},
     {id:"e4u1-l5-x10", after:4, type:"spot", q:"Dmitri drafted notes on globalization in the 1990s. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"The WTO opened in 1995.", flag:false, why:"Correct."},
+      {t:"The WTO opened in 1995.", flag:false, why:"Dmitri has the right year for the WTO."},
       " ",
-      {t:"The Asian financial crisis began in Japan in 1989.", flag:true, why:"Wrong. It began in Thailand in July 1997, when its currency collapsed."},
+      {t:"The Asian financial crisis began in Japan in 1989.", flag:true, why:"The crisis began in Thailand in July 1997, when the country’s currency collapsed."},
       " ",
-      {t:"The IMF lent to crisis countries with strict conditions.", flag:false, why:"Correct. Stiglitz later attacked those conditions."},
+      {t:"The IMF lent to crisis countries with strict conditions.", flag:false, why:"The IMF did set strict conditions, and Stiglitz later attacked them."},
       " ",
-      {t:"After the crisis, many Asian governments built up large foreign currency reserves.", flag:false, why:"Correct: so they would not need the IMF again."},
+      {t:"After the crisis, many Asian governments built up large foreign currency reserves.", flag:false, why:"They built up these reserves so that they wouldn’t need the IMF again."},
       " ",
-      {t:"China joined the WTO in 1995, as a founding member.", flag:true, why:"Wrong. China joined in December 2001."}
+      {t:"China joined the WTO in 1995, as a founding member.", flag:true, why:"China wasn’t a founding member. It joined in December 2001."}
     ]},
     {id:"e4u1-l5-x11", after:6, type:"mcq", q:"A post says: “The elephant curve proves that Western factory workers got poorer because of globalization.” What is the best response?", options:[
-      {t:"It compares income groups in two snapshots, and its dip partly reflects sampling", ok:true, why:"Right. Corlett found that much of the dip near the 80th percentile comes from which countries were surveyed and from population changes. The curve doesn’t follow the same people, or only Western workers."},
-      {t:"The post is right: the curve follows the same Western factory workers from 1988 to 2008", why:"The curve ranks the world’s people in two separate years; it doesn’t follow the same people."},
-      {t:"The curve shows that everyone’s income grew by the same amount", why:"The whole point of the shape is that growth was uneven across groups."},
-      {t:"The curve is about wealth in 1900", why:"It covers real income growth from 1988 to 2008."}
+      {t:"It compares income groups in two snapshots, and its dip partly reflects sampling", ok:true, why:"Corlett found that much of the dip near the 80th percentile has two causes: which countries were surveyed, and changes in population. The curve doesn’t follow the same people, and it doesn’t show only Western workers."},
+      {t:"The post is right: the curve follows the same Western factory workers from 1988 to 2008", why:"The curve ranks the world’s people in two separate years, so it doesn’t follow the same people."},
+      {t:"The curve shows that everyone’s income grew by the same amount", why:"The curve has this shape because income grew at different rates in different groups."},
+      {t:"The curve is about wealth in 1900", why:"The curve shows how real incomes grew from 1988 to 2008."}
     ]},
     {id:"e4u1-l5-x12", after:7, type:"match", q:"In Rodrik’s trilemma, match each pair of goals a country keeps to the name of the result.", pairs:[
-      ["Hyperglobalization and national sovereignty","The “golden straitjacket”: governments follow markets’ rules, so voters’ choices narrow","Democratic politics is the corner given up."],
-      ["Democratic politics and national sovereignty","The Bretton Woods compromise, with limited globalization","Hyperglobalization is the corner given up."],
-      ["Hyperglobalization and democratic politics","Global federalism, with democracy above the nation-state","National sovereignty is the corner given up."]
+      ["Hyperglobalization and national sovereignty","The “golden straitjacket”: governments follow markets’ rules, so voters’ choices narrow","In this case, the country gives up democratic politics."],
+      ["Democratic politics and national sovereignty","The Bretton Woods compromise, with limited globalization","In this case, the country gives up hyperglobalization."],
+      ["Hyperglobalization and democratic politics","Global federalism, with democracy above the nation-state","In this case, the country gives up national sovereignty."]
     ]}
    ],
    apply:{intro:"Practice the habits this lesson asks for: data with dates and sources, and positions with authors.", tasks:[
@@ -1605,52 +1605,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l5-x6", after:2, type:"spot", q:"Fatima is reviewing a paragraph on 2008 and after. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"The crisis spread worldwide after Lehman Brothers collapsed in September 2008.", flag:false, why:"Correct."},
+      {t:"The crisis spread worldwide after Lehman Brothers collapsed in September 2008.", flag:false, why:"The paragraph is right about this event and its date."},
       " ",
-      {t:"G20 leaders held their first summit in November 2008.", flag:false, why:"Correct: in Washington."},
+      {t:"G20 leaders held their first summit in November 2008.", flag:false, why:"The first summit was held in Washington in that month."},
       " ",
-      {t:"The crisis began in the Chinese housing market.", flag:true, why:"Wrong. It began in the US housing and mortgage market."},
+      {t:"The crisis began in the Chinese housing market.", flag:true, why:"The crisis began in the housing and mortgage market of the US."},
       " ",
-      {t:"The G20 then named itself the premier forum for international economic cooperation.", flag:false, why:"Correct: in 2009."},
+      {t:"The G20 then named itself the premier forum for international economic cooperation.", flag:false, why:"The G20 leaders did this in 2009."},
       " ",
-      {t:"Scholars agree the crisis had no effect on politics.", flag:true, why:"Wrong. Many scholars link it to rising populism and to damage to the Western model’s prestige."}
+      {t:"Scholars agree the crisis had no effect on politics.", flag:true, why:"Many scholars link the crisis to rising populism. They also say that it damaged the prestige of the Western model."}
     ]},
-    {id:"e4u1-l5-x5", after:3, type:"number", q:"On March 2, 2022, 141 of the UN’s 193 member states voted for the General Assembly resolution demanding Russia’s withdrawal from Ukraine. What **percentage of all members** voted in favor? Round to the nearest whole number.", answer:73, tol:0.6, unit:"%", why:"141 ÷ 193 × 100 = 73.06…, so about 73% of all members. (5 voted against, 35 abstained and the rest didn’t vote, so “141 votes to 5” and “73% of members” describe the same vote differently.)", wrongs:[
-      {v:78, tol:0.6, why:"That divides by 181, the number of states that voted yes, no or abstained. The question asks for the share of all 193 members."},
-      {v:97, tol:0.6, why:"That compares only yes and no votes (141 ÷ 146). Abstentions and non-votes count among all members."},
-      {v:141, tol:0.5, why:"141 is the number of votes, not a percentage. Divide by 193 and multiply by 100."}
+    {id:"e4u1-l5-x5", after:3, type:"number", q:"On March 2, 2022, 141 of the UN’s 193 member states voted for the General Assembly resolution demanding Russia’s withdrawal from Ukraine. What **percentage of all members** voted in favor? Round to the nearest whole number.", answer:73, tol:0.6, unit:"%", why:"141 ÷ 193 × 100 = 73.06…, so about 73% of all members voted in favor. (5 voted against, 35 abstained and the rest didn’t vote. So “141 votes to 5” and “73% of members” describe the same vote in different ways.)", wrongs:[
+      {v:78, tol:0.6, why:"You divided by 181, which is the number of states that voted yes, no or abstained. The question asks for the share of all 193 members."},
+      {v:97, tol:0.6, why:"You compared only the yes and no votes (141 ÷ 146). The question asks about all members, so the ones that abstained or didn’t vote count too."},
+      {v:141, tol:0.5, why:"You gave the number of votes, 141. To get a percentage, divide by 193 and multiply by 100."}
     ], hint2:"Divide the yes votes by all 193 members, then multiply by 100."},
     {id:"e4u1-l5-x3", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"A US-led coalition drives Iraq out of Kuwait", why:"January–February 1991."},
-      {t:"The World Trade Organization opens", why:"January 1, 1995."},
-      {t:"Thailand’s currency collapses, starting the Asian financial crisis", why:"July 1997."},
-      {t:"China joins the WTO", why:"December 2001, three months after 9/11."},
-      {t:"The invasion of Iraq", why:"March 2003."},
-      {t:"Lehman Brothers collapses", why:"September 15, 2008."},
-      {t:"China launches the Belt and Road Initiative", why:"2013."},
-      {t:"India becomes the world’s most populous country, by UN estimates", why:"2023."}
+      {t:"A US-led coalition drives Iraq out of Kuwait", why:"The coalition fought in January and February 1991."},
+      {t:"The World Trade Organization opens", why:"The WTO opened on January 1, 1995."},
+      {t:"Thailand’s currency collapses, starting the Asian financial crisis", why:"The currency collapsed in July 1997."},
+      {t:"China joins the WTO", why:"China joined in December 2001, three months after 9/11."},
+      {t:"The invasion of Iraq", why:"The invasion began in March 2003."},
+      {t:"Lehman Brothers collapses", why:"Lehman Brothers collapsed on September 15, 2008."},
+      {t:"China launches the Belt and Road Initiative", why:"China launched it in 2013."},
+      {t:"India becomes the world’s most populous country, by UN estimates", why:"According to the UN’s estimates, this happened in 2023."}
     ]},
     {id:"e4u1-l5-x4", after:4, type:"sort", q:"Sort each reading of the post-1991 world by the lens it uses.", buckets:["Realist","Liberal","Critical"], items:[
-      {t:"With no rival, the United States could act with few checks, and others would in time balance against it.", b:0, why:"Unchecked power and balancing are realist themes."},
-      {t:"China’s WTO entry tied it into shared rules that made cooperation more likely.", b:1, why:"Institutions shaping behavior is the liberal argument."},
-      {t:"The 1997 IMF programs showed who wrote the rules and who had to follow them.", b:2, why:"Asking whose interests the rules served is a critical reading."},
-      {t:"A rising China will compete with the United States for regional dominance.", b:0, why:"Shifts in power and great-power competition are realist themes."},
-      {t:"The G20 adapted after 2008 to give rising economies a voice.", b:1, why:"Institutions adapting to manage shared problems is a liberal reading."},
-      {t:"For many in the Global South, the “liberal order” meant intervention and unequal rules.", b:2, why:"Questioning the order’s claims from the view of the less powerful is critical."}
+      {t:"With no rival, the United States could act with few checks, and others would in time balance against it.", b:0, why:"Realists look at power that nobody checks, and at how other states balance against it."},
+      {t:"China’s WTO entry tied it into shared rules that made cooperation more likely.", b:1, why:"This reading says that institutions shape how states behave, which is the liberal argument."},
+      {t:"The 1997 IMF programs showed who wrote the rules and who had to follow them.", b:2, why:"A critical reading asks whose interests the rules served."},
+      {t:"A rising China will compete with the United States for regional dominance.", b:0, why:"Realists look at shifts in power and at how great powers compete."},
+      {t:"The G20 adapted after 2008 to give rising economies a voice.", b:1, why:"In this reading, an institution adapts so that states can manage shared problems. That’s a liberal view."},
+      {t:"For many in the Global South, the “liberal order” meant intervention and unequal rules.", b:2, why:"This reading questions the order’s claims from the view of the less powerful, so it’s critical."}
     ]},
     {id:"e4u1-l5-x2", after:5, type:"match", q:"Match each author to their claim.", pairs:[
-      ["Charles Krauthammer","The 1990s were a “unipolar moment” of US predominance","*Foreign Affairs*, 1990/91 (Lesson 11)."],
-      ["Samuel Huntington","Future conflicts would run along the borders of civilizations","*Foreign Affairs*, 1993; book 1996."],
-      ["Dani Rodrik","Countries can’t have hyperglobalization, democracy and national sovereignty all at once","*The Globalization Paradox*, 2011."],
-      ["G. John Ikenberry","The liberal order is easy to join and hard to overturn","*Liberal Leviathan* (2011)."],
-      ["John Mearsheimer","The post-1991 liberal order was bound to fail","“Bound to Fail”, 2019."],
-      ["Amitav Acharya","The world is becoming a “multiplex” of many actors and orders","*The End of American World Order*, 2014."]
+      ["Charles Krauthammer","The 1990s were a “unipolar moment” of US predominance","Krauthammer wrote this in *Foreign Affairs* in 1990/91 (Lesson 11)."],
+      ["Samuel Huntington","Future conflicts would run along the borders of civilizations","Huntington wrote this in *Foreign Affairs* in 1993, and his book followed in 1996."],
+      ["Dani Rodrik","Countries can’t have hyperglobalization, democracy and national sovereignty all at once","Rodrik makes this argument in *The Globalization Paradox* (2011)."],
+      ["G. John Ikenberry","The liberal order is easy to join and hard to overturn","Ikenberry makes this argument in *Liberal Leviathan* (2011)."],
+      ["John Mearsheimer","The post-1991 liberal order was bound to fail","Mearsheimer made this argument in “Bound to Fail” (2019)."],
+      ["Amitav Acharya","The world is becoming a “multiplex” of many actors and orders","Acharya makes this argument in *The End of American World Order* (2014)."]
     ]},
     {id:"e4u1-l5-x7", after:5, type:"mcq", q:"Mei must write a seminar paper on whether the liberal international order is ending. Which opening sentence best fits academic standards for a contested issue?", options:[
-      {t:"“As of December 2026, scholars disagree; this paper weighs the evidence.”", ok:true, why:"Right. It dates the claim and reports the disagreement: Ikenberry sees a resilient order that can be reformed, Mearsheimer one that was bound to fail, Acharya a “multiplex” world. And it promises to weigh evidence rather than assert a verdict."},
-      {t:"“The liberal order is obviously dead, as anyone can see from the news.”", why:"It asserts a contested claim without evidence or attribution."},
-      {t:"“The liberal order will certainly collapse by 2030.”", why:"It makes a prediction as if it were fact; academic writing on live debates avoids that."},
-      {t:"“Only Western scholars have serious, informed opinions on this question.”", why:"Untrue: scholars and governments across the world, including in Asia and the Global South, take part in the debate."}
+      {t:"“As of December 2026, scholars disagree; this paper weighs the evidence.”", ok:true, why:"This sentence gives a date for its claim and says that scholars disagree. Ikenberry sees a resilient order that can be reformed, Mearsheimer one that was bound to fail, and Acharya a “multiplex” world. It also promises to weigh the evidence instead of giving a verdict."},
+      {t:"“The liberal order is obviously dead, as anyone can see from the news.”", why:"Scholars contest this claim, but the sentence gives no evidence and doesn’t say whose view it is."},
+      {t:"“The liberal order will certainly collapse by 2030.”", why:"This sentence presents a prediction as if it were a fact. Academic writing avoids that when a debate is still going on."},
+      {t:"“Only Western scholars have serious, informed opinions on this question.”", why:"Scholars and governments across the world take part in this debate, including in Asia and the Global South."}
     ]}
    ],
    apply:{intro:"Practice the habits of this lesson: votes and data with dates and sources, positions with authors, and your own view kept separate.", tasks:[
@@ -1666,65 +1666,65 @@ ICA.addUnit({
   checkpoint:["e4u1-q07","e4u1-q02","e4u1-q11","e4u1-q14","e4u1-q17","e4u1-q19","e4u1-q20","e4u1-q24","e4u1-q28","e4u1-q31","e4u1-q39","e4u1-q43"],
   cpBank:[
    {id:"e4u1-cp01", lesson:"e4u1-l6", level:1, q:"Imagine a treaty with Qing China that says: “Any privilege China grants to another foreign power shall also be granted to us.” Which feature of the unequal treaties is this?", options:[
-     {t:"A clause granting extraterritoriality", why:"Extraterritoriality meant foreigners were tried by their own consuls’ courts. This clause is about sharing privileges, not about courts."},
-     {t:"A clause demanding a war indemnity", why:"An indemnity is a payment the loser makes after a war, like the one in the Treaty of Shimonoseki. This clause moves no money."},
-     {t:"A most-favored-nation clause", ok:true, why:"Right. A most-favored-nation clause meant a privilege won by one power went to all the others with the same clause, which spread the treaties’ burdens."},
-     {t:"A clause creating a leased territory", why:"Leased territories, like those seized in 1898, were pieces of coast held by one power. This clause covers all privileges, not one piece of land."}]},
+     {t:"A clause granting extraterritoriality", why:"Extraterritoriality meant that foreigners were tried by their own consuls’ courts. This clause is about sharing privileges and doesn’t mention courts."},
+     {t:"A clause demanding a war indemnity", why:"The loser of a war pays an indemnity, as in the Treaty of Shimonoseki. This clause doesn’t ask for any money."},
+     {t:"A most-favored-nation clause", ok:true, why:"When one power won a privilege, it also went to all the other powers with this clause. In this way, the burdens of the treaties spread."},
+     {t:"A clause creating a leased territory", why:"Leased territories, like those seized in 1898, were pieces of coast that one power held. This clause covers all privileges and not just one piece of land."}]},
    {id:"e4u1-cp02", lesson:"e4u1-l6", level:2, q:"Imagine that in 1890 a European diplomat explains why his government will not give up its consular courts in an Asian kingdom. Which reason applies the “standard of civilization” as Gerrit Gong describes it?", options:[
-     {t:"The kingdom’s population and army are too small for it to count as a great power", why:"Gong’s test was about how a state was governed and treated foreigners, not its size. Small Siam could and did renegotiate its treaties."},
-     {t:"The kingdom has no published laws or trusted courts to protect foreigners", ok:true, why:"Right. Trusted courts and published laws that protected foreigners’ lives and property were core parts of the test, which is why Japan and Siam reformed their legal systems."},
-     {t:"The kingdom has not yet joined the League of Nations and signed its Covenant", why:"The League began work only in 1920, so it could not be a test in 1890."},
-     {t:"The kingdom is ruled by a hereditary monarch rather than by elected leaders", why:"Monarchy was not a bar: Meiji Japan and Siam were both monarchies, and both won back their full sovereignty."}]},
+     {t:"The kingdom’s population and army are too small for it to count as a great power", why:"Gong’s test was about how a state was governed and how it treated foreigners. Size didn’t matter, and small Siam was able to renegotiate its treaties."},
+     {t:"The kingdom has no published laws or trusted courts to protect foreigners", ok:true, why:"The test asked for courts that people could trust, and for published laws that protected the lives and property of foreigners. That’s why Japan and Siam reformed their legal systems."},
+     {t:"The kingdom has not yet joined the League of Nations and signed its Covenant", why:"The League only began its work in 1920, so nobody could use it as a test in 1890."},
+     {t:"The kingdom is ruled by a hereditary monarch rather than by elected leaders", why:"A state could have a monarch and still pass the test. Meiji Japan and Siam were both monarchies, and both won back their full sovereignty."}]},
    {id:"e4u1-cp03", lesson:"e4u1-l7", level:1, q:"Seven states sign a pact: if any member attacks another member, all the others will cut their trade with the attacker. Which idea is this?", options:[
-     {t:"Containment", why:"Containment was the US Cold War strategy of resisting Soviet expansion. This pact is a promise among members, with no named rival."},
-     {t:"A mandate", why:"A mandate was a territory that a League member ran under international scrutiny. This pact is about responding to aggression."},
-     {t:"An ordinary alliance against an outside rival", why:"An alliance faces a known outside threat. Here the possible aggressor is any member, even one of the signers."},
-     {t:"Collective security", ok:true, why:"Right. Every member treats aggression against one member as an attack on all, even if the aggressor is a member. Article 16 of the League Covenant promised exactly this kind of trade cut-off."}]},
+     {t:"Containment", why:"Containment was the US strategy of resisting Soviet expansion in the Cold War. In this pact, the members make a promise to each other and don’t name a rival."},
+     {t:"A mandate", why:"A mandate was a territory that a League member ran under international scrutiny. This pact is about how to respond to aggression."},
+     {t:"An ordinary alliance against an outside rival", why:"An alliance faces a known threat from outside. In this pact, any member could be the aggressor, even one that signed it."},
+     {t:"Collective security", ok:true, why:"Every member treats aggression against one member as an attack on all, even if the aggressor is a member too. In Article 16 of the League Covenant, members promised to cut off trade in this way."}]},
    {id:"e4u1-cp04", lesson:"e4u1-l2", level:3, q:"Aiko writes: “Japan’s Racial Equality Proposal of 1919 shows that Japan rejected the ranked world of 1900.” Which feedback best uses the unit’s scholarship?", options:[
-     {t:"Partly true. Shimazu shows Japan sought great-power status and protection for its emigrants while it ruled Korea and Taiwan. Suzuki says Japan learned both equality and colonizing.", ok:true, why:"Right. The proposal challenged racial ranking among great powers, but Japan did not offer equality to its own colonial subjects. Using both authors gives a fuller picture."},
-     {t:"Correct, because Japan offered equal rights to the people of Korea and Taiwan at the same time", why:"Shimazu shows the opposite: Japan did not seek equality for its own colonial subjects, and it put down Korea’s March First Movement in 1919."},
-     {t:"Correct, because the proposal was adopted and ended racial ranking in international law", why:"It was not adopted. It won 11 of 17 votes, but Wilson ruled that unanimity was needed."},
-     {t:"Wrong, because the proposal actually came from Australia and Japan opposed it", why:"It was the other way round: Japan proposed it, and Australia’s prime minister Billy Hughes pressed the British Empire delegation to oppose it."}]},
+     {t:"Partly true. Shimazu shows Japan sought great-power status and protection for its emigrants while it ruled Korea and Taiwan. Suzuki says Japan learned both equality and colonizing.", ok:true, why:"The proposal challenged racial ranking among the great powers, but Japan didn’t offer equality to its own colonial subjects. With both authors, Aiko gets a fuller picture."},
+     {t:"Correct, because Japan offered equal rights to the people of Korea and Taiwan at the same time", why:"Shimazu shows the opposite. Japan did not seek equality for its own colonial subjects, and it put down Korea’s March First Movement in 1919."},
+     {t:"Correct, because the proposal was adopted and ended racial ranking in international law", why:"The proposal was not adopted. It won 11 of 17 votes, but Wilson ruled that the vote had to be unanimous."},
+     {t:"Wrong, because the proposal actually came from Australia and Japan opposed it", why:"The roles are reversed here. Japan proposed it, and Australia’s prime minister Billy Hughes pressed the British Empire delegation to oppose it."}]},
    {id:"e4u1-cp05", lesson:"e4u1-l12", level:3, q:"Adam Tooze shows that in 2008 the US Federal Reserve lent dollars to foreign central banks. Which link to the 1930s is best supported by the unit?", options:[
-     {t:"It matches Keynes’s warning that reparations would ruin Europe", why:"Keynes wrote about the 1919 peace terms, not about who stabilizes the world economy in a financial crisis."},
-     {t:"It matches Tooze’s claim in *The Deluge* that the United States fully underwrote the world economy and the peace after 1919", why:"*The Deluge* argues the reverse: the United States became central but declined to underwrite the peace."},
-     {t:"It fits Kindleberger: slumps deepen when no country acts as stabilizer, and in 2008 one country did", ok:true, why:"Right. Kindleberger said the 1930s slump was so deep because Britain could not and the United States would not stabilize it. In 2008 the Fed played that role, the idea behind hegemonic stability theory."},
-     {t:"It disproves hegemonic stability theory, which says a leading power makes crises worse", why:"The theory says the opposite: a leading power that acts as stabilizer makes crises less severe. The Fed’s lending fits it."}]},
+     {t:"It matches Keynes’s warning that reparations would ruin Europe", why:"Keynes was writing about the peace terms of 1919. He wasn’t asking who stabilizes the world economy in a financial crisis."},
+     {t:"It matches Tooze’s claim in *The Deluge* that the United States fully underwrote the world economy and the peace after 1919", why:"*The Deluge* argues the reverse. The United States became central, but it declined to underwrite the peace."},
+     {t:"It fits Kindleberger: slumps deepen when no country acts as stabilizer, and in 2008 one country did", ok:true, why:"Kindleberger said that the slump of the 1930s was so deep because Britain could not stabilize it and the United States would not. In 2008, the Fed played that role. This is the idea behind hegemonic stability theory."},
+     {t:"It disproves hegemonic stability theory, which says a leading power makes crises worse", why:"The theory says the opposite. When a leading power acts as stabilizer, crises get less severe, and the Fed’s lending fits that."}]},
    {id:"e4u1-cp06", lesson:"e4u1-l3", level:1, q:"Two rival states still distrust each other deeply. They agree to cap their long-range missiles and let inspectors count them. Which concept describes this agreement?", options:[
-     {t:"Collective security", why:"Collective security is a promise among many states to resist any aggressor. This is a deal between two rivals about their own weapons."},
-     {t:"Arms control", ok:true, why:"Right. Arms control means rivals limit, ban tests of or verify weapons while the rivalry continues, as with SALT I or the INF Treaty. Schelling and Halperin argued enemies share an interest in it."},
-     {t:"Containment", why:"Containment is one side’s strategy of resisting the other’s expansion. It is not a joint agreement about weapons."},
-     {t:"Mutually assured destruction", why:"Mutually assured destruction describes a situation in which both sides could destroy each other. It is not an agreement to limit or count weapons."}]},
+     {t:"Collective security", why:"In collective security, many states promise to resist any aggressor. Here, two rivals make a deal about their own weapons."},
+     {t:"Arms control", ok:true, why:"In arms control, rivals limit weapons, ban tests of them or verify them while they’re still rivals, as with SALT I or the INF Treaty. Schelling and Halperin argued that enemies share an interest in it."},
+     {t:"Containment", why:"Containment is a strategy of one side, which resists the other side’s expansion. It isn’t a joint agreement about weapons."},
+     {t:"Mutually assured destruction", why:"Mutually assured destruction describes a situation in which both sides could destroy each other. It doesn’t limit or count weapons."}]},
    {id:"e4u1-cp07", lesson:"e4u1-l9", level:2, q:"Jae-won writes: “The Korean War was simply a war started in Moscow; Koreans had no part in its causes.” Which feedback fits the scholarship in the unit?", options:[
-     {t:"Right: Bruce Cumings showed the war had no Korean roots and was planned entirely in Moscow", why:"Cumings argued the opposite: he stressed the war’s roots in a Korean civil conflict after colonial rule."},
-     {t:"Wrong: Soviet documents released in the 1990s show that the United States actually planned the invasion", why:"The documents studied by Kathryn Weathersby and others show that Stalin approved Kim Il-sung’s invasion plan, with Mao’s agreement."},
-     {t:"Wrong: Soviet documents released in the 1990s show that Stalin refused to approve any invasion", why:"The documents show Stalin did approve Kim Il-sung’s plan in 1950."},
-     {t:"Too simple: Stalin approved Kim’s plan, but Cumings shows Korean civil-war roots; most scholars combine both", ok:true, why:"Right. Most scholars now see a civil war that outside powers turned into an international one, so both the archives and the Korean roots matter."}]},
+     {t:"Right: Bruce Cumings showed the war had no Korean roots and was planned entirely in Moscow", why:"Cumings argued the opposite. He stressed that the war had its roots in a civil conflict among Koreans after colonial rule."},
+     {t:"Wrong: Soviet documents released in the 1990s show that the United States actually planned the invasion", why:"Kathryn Weathersby and others studied these documents. They show that Stalin approved Kim Il-sung’s invasion plan, with Mao’s agreement."},
+     {t:"Wrong: Soviet documents released in the 1990s show that Stalin refused to approve any invasion", why:"The documents show that Stalin did approve Kim Il-sung’s plan in 1950."},
+     {t:"Too simple: Stalin approved Kim’s plan, but Cumings shows Korean civil-war roots; most scholars combine both", ok:true, why:"Most scholars now see a civil war that outside powers turned into an international one. That’s why both the archives and the Korean roots matter."}]},
    {id:"e4u1-cp08", lesson:"e4u1-l9", level:3, q:"In the 1960s an independence movement fighting Portugal in Angola receives weapons from the Soviet bloc. A student calls it “a Soviet puppet”. Which question would a historian following Westad ask first?", options:[
-     {t:"What were the movement’s own goals, and how did it use its outside backers?", ok:true, why:"Right. Westad argues local actors had their own aims, such as independence, and used the superpowers as much as they were used. Here the war was also a decolonization struggle."},
-     {t:"Which Soviet official gave the movement its orders?", why:"This assumes the puppet picture is true. Westad’s point is that local actors were not simply run by their patrons."},
-     {t:"Why did Portugal decide to grant independence freely?", why:"This repeats the misconception that independence was simply granted. Portugal’s colonies won independence in 1974–75 after long wars and a revolution in Lisbon."},
-     {t:"Which civilization did the movement belong to?", why:"That is Huntington’s post-Cold War frame, and it does not help explain a 1960s anticolonial war with superpower support."}]},
+     {t:"What were the movement’s own goals, and how did it use its outside backers?", ok:true, why:"Westad argues that local actors had their own aims, such as independence. They used the superpowers as much as they were used by them. This war was also a struggle for decolonization."},
+     {t:"Which Soviet official gave the movement its orders?", why:"This question assumes that the movement was a puppet. Westad’s point is that local actors were not just run by their patrons."},
+     {t:"Why did Portugal decide to grant independence freely?", why:"This question assumes that independence was just granted, which is a common mistake. Portugal’s colonies won it in 1974–75 after long wars and a revolution in Lisbon."},
+     {t:"Which civilization did the movement belong to?", why:"Huntington used this idea for the time after the Cold War. It doesn’t help to explain an anticolonial war of the 1960s with superpower support."}]},
    {id:"e4u1-cp09", lesson:"e4u1-l12", level:2, q:"Imagine a leader in 1961 who says: “We join neither bloc, and we will choose our own course.” In the 2020s India’s leaders describe working with many partners without joining blocs. What links the two?", options:[
-     {t:"Both describe the hub-and-spokes alliance system", why:"Hub and spokes describes separate US alliances in the Asia-Pacific. Both speakers reject joining a bloc."},
-     {t:"Both are examples of détente between the superpowers", why:"Détente was a relaxation of tension between the United States and the Soviet Union, not a choice by other states to stay outside blocs."},
-     {t:"India’s “strategic autonomy” has roots in non-alignment", ok:true, why:"Right. The lesson traces strategic autonomy back to non-alignment: freedom to choose one’s own course without joining a bloc, while staying active in world affairs."},
-     {t:"Both show that “Third World” simply means poor countries", why:"“Third World” began as a political project, and the quotes are about bloc membership, not income."}]},
+     {t:"Both describe the hub-and-spokes alliance system", why:"Hub and spokes describes the separate US alliances in the Asia-Pacific. Both of these speakers refuse to join a bloc."},
+     {t:"Both are examples of détente between the superpowers", why:"Détente was a time when tension between the United States and the Soviet Union relaxed. These speakers are talking about other states that choose to stay outside the blocs."},
+     {t:"India’s “strategic autonomy” has roots in non-alignment", ok:true, why:"The lesson traces strategic autonomy back to non-alignment. In both, a country chooses its own course and doesn’t join a bloc, but it stays active in world affairs."},
+     {t:"Both show that “Third World” simply means poor countries", why:"“Third World” began as a political project, and these two quotes are about joining blocs, not about income."}]},
    {id:"e4u1-cp10", lesson:"e4u1-l11", level:2, q:"Two governments both give cheap loans to chosen industries. Country A lends only to firms that meet export targets. Country B protects firms that make goods to replace imports at home. Which reading is right?", options:[
-     {t:"A fits import substitution and B fits the developmental-state model", why:"This reverses them. Pushing firms to compete in export markets was the East Asian hallmark; making goods to replace imports is import substitution."},
-     {t:"A fits the East Asian developmental state; B fits import substitution", ok:true, why:"Right. Both models used state intervention, but East Asian states such as South Korea under Park tied support to export performance, while import substitution aimed at the home market."},
-     {t:"Both fit the World Bank’s “markets plus some intervention” view equally", why:"The World Bank view stressed sound fundamentals. The key difference here is export discipline versus home-market protection, which that label hides."},
-     {t:"Neither is state intervention, because loans are a normal market tool", why:"Directing cheap credit to chosen industries is a clear case of state intervention, as Amsden and Wade describe."}]},
+     {t:"A fits import substitution and B fits the developmental-state model", why:"These two are the wrong way round. East Asian states were known for pushing firms to compete in export markets. Import substitution means making goods at home to replace imports."},
+     {t:"A fits the East Asian developmental state; B fits import substitution", ok:true, why:"The state intervened in both models. East Asian states such as South Korea under Park only supported firms that exported well, while import substitution aimed at the home market."},
+     {t:"Both fit the World Bank’s “markets plus some intervention” view equally", why:"The World Bank view stressed sound fundamentals. That label hides the main difference here: A demands exports, and B protects the home market."},
+     {t:"Neither is state intervention, because loans are a normal market tool", why:"When a government directs cheap credit to chosen industries, as Amsden and Wade describe, it’s clearly intervening."}]},
    {id:"e4u1-cp11", lesson:"e4u1-l5", level:2, q:"Imagine a finance minister in Seoul in 2005 who says: “We hold huge foreign currency reserves so we never again need outside loans with strict conditions.” Which event is she most likely thinking of?", options:[
-     {t:"The 2008 global financial crisis", why:"She speaks in 2005, before 2008. The lesson links reserve-building to an earlier crisis, when the IMF lent to Asian states on strict terms."},
-     {t:"Mexico’s 1982 debt crisis", why:"That crisis hit Latin America and Africa. South Korea’s own experience of strict IMF conditions came later."},
-     {t:"The New International Economic Order of 1974", why:"The NIEO was a set of demands at the UN, not a crisis that forced countries to borrow on strict terms."},
-     {t:"The Asian financial crisis of 1997–98", ok:true, why:"Right. The crisis spread to South Korea, and the IMF lent with strict conditions. Many Asian governments then built large reserves so they wouldn’t need the IMF again."}]},
+     {t:"The 2008 global financial crisis", why:"She’s speaking in 2005, before 2008. The lesson links the reserves to an earlier crisis, when the IMF lent to Asian states on strict terms."},
+     {t:"Mexico’s 1982 debt crisis", why:"That crisis hit Latin America and Africa. South Korea got its own strict IMF conditions later."},
+     {t:"The New International Economic Order of 1974", why:"The NIEO was a set of demands at the UN. It wasn’t a crisis that forced countries to borrow on strict terms."},
+     {t:"The Asian financial crisis of 1997–98", ok:true, why:"The crisis spread to South Korea, and the IMF lent money with strict conditions. Many Asian governments then built up large reserves so that they wouldn’t need the IMF again."}]},
    {id:"e4u1-cp12", lesson:"e4u1-l5", level:3, q:"Leila must write about whether NATO enlargement after 1991 provoked Russia. Which plan best meets academic standards for a contested issue?", options:[
-     {t:"Set out Mearsheimer’s argument and his critics’ replies, and attribute each. Note that Sarotte shows even the 1990 promises are contested. Keep her own view separate", ok:true, why:"Right. This is a live debate, so she should attribute each position to its authors, show the evidence is disputed, and mark her own judgment clearly."},
-     {t:"State that enlargement caused Russia’s later actions, because a famous realist says so", why:"One scholar’s view is not settled fact. Critics reply that Central European states chose to join and Russia is responsible for its own decisions."},
-     {t:"Leave out the realist argument, because Russia is responsible for its own decisions", why:"That presents only one side. A fair paper reports Mearsheimer’s argument as well as the replies to it."},
-     {t:"Avoid the question, because no archive evidence on it exists yet", why:"Archive evidence exists: Mary Sarotte’s *Not One Inch* is based on it. It shows the question is contested, not unanswerable."}]},
+     {t:"Set out Mearsheimer’s argument and his critics’ replies, and attribute each. Note that Sarotte shows even the 1990 promises are contested. Keep her own view separate", ok:true, why:"Scholars still debate this question. So Leila should say who holds each position, show that the evidence is disputed, and mark her own judgment clearly."},
+     {t:"State that enlargement caused Russia’s later actions, because a famous realist says so", why:"One scholar’s view isn’t a settled fact. Critics reply that the Central European states chose to join and that Russia is responsible for its own decisions."},
+     {t:"Leave out the realist argument, because Russia is responsible for its own decisions", why:"With this plan, Leila would present only one side. A fair paper reports Mearsheimer’s argument as well as the replies to it."},
+     {t:"Avoid the question, because no archive evidence on it exists yet", why:"There is archive evidence. Mary Sarotte’s *Not One Inch* is based on it, and it shows that the question is contested, not that it can’t be answered."}]},
   ],
   codex:[
    {id:"world-in-1900", title:"The world around 1900", aka:["age of empire","new imperialism","standard of civilization"], tags:["international studies","history"],
@@ -2144,471 +2144,471 @@ ICA.addUnit({
   bank:[
     /* ---------- Lesson 1 · A world of empires (e4u1-l1) ---------- */
     {id:"e4u1-q04", lesson:"e4u1-l1", level:2, q:"Which explanation of the “new imperialism” is J. A. Hobson’s (1902)?", options:[
-      {t:"Spare money at home pushed investors to seek profits abroad", ok:true, why:"Right. Hobson argued that money which couldn’t find profitable uses at home was pushed abroad. His *Imperialism: A Study* is the classic economic explanation."},
-      {t:"Officials took territory mainly to protect sea routes to India", why:"That strategic argument is Robinson and Gallagher’s (1961)."},
-      {t:"Empire grew from a sense of religious duty alone", why:"That is an ideological explanation, and Hobson stressed economics."},
-      {t:"Officers on the frontier pulled reluctant capitals into wars", why:"That is the “local crises” explanation, also linked to Robinson and Gallagher."}
+      {t:"Spare money at home pushed investors to seek profits abroad", ok:true, why:"Hobson argued that some money couldn’t find profitable uses at home, so it was pushed abroad. His *Imperialism: A Study* is the classic economic explanation."},
+      {t:"Officials took territory mainly to protect sea routes to India", why:"Robinson and Gallagher made this strategic argument (1961)."},
+      {t:"Empire grew from a sense of religious duty alone", why:"This would be an ideological explanation, but Hobson stressed economics."},
+      {t:"Officers on the frontier pulled reluctant capitals into wars", why:"This is the “local crises” explanation, which is also linked to Robinson and Gallagher."}
     ]},
     {id:"e4u1-q07", lesson:"e4u1-l1", level:1, q:"By 1914 almost all of Africa had been claimed by European powers. Why was Ethiopia still independent?", options:[
-      {t:"Its army had defeated an Italian invasion at Adwa in 1896", ok:true, why:"Right. Ethiopia’s victory at Adwa stopped Italy’s attempt to conquer it."},
-      {t:"The Berlin Conference set Ethiopia aside for its own people", why:"No African ruler took part at Berlin, and the conference set rules for claiming land, not for protecting it."},
-      {t:"No European power had any interest in it", why:"Italy invaded it in 1895–96, so at least one power was very interested."},
-      {t:"It had been a colony and won independence in 1908", why:"1908 is when Belgium took over the Congo Free State. Ethiopia was never colonized before 1914."}
+      {t:"Its army had defeated an Italian invasion at Adwa in 1896", ok:true, why:"Italy tried to conquer Ethiopia, but the defeat at Adwa stopped it."},
+      {t:"The Berlin Conference set Ethiopia aside for its own people", why:"No African ruler took part at Berlin. The conference set rules for claiming land and didn’t protect any of it."},
+      {t:"No European power had any interest in it", why:"Italy invaded Ethiopia in 1895–96, so at least one power was very interested in it."},
+      {t:"It had been a colony and won independence in 1908", why:"In 1908, Belgium took over the Congo Free State. Ethiopia was never colonized before 1914."}
     ]},
     {id:"e4u1-q46", lesson:"e4u1-l1", level:2, q:"Which of these is an example of **formal** rule rather than informal empire?", options:[
-      {t:"A governor appointed by Britain’s Crown makes the laws for a territory", ok:true, why:"Right. An outside power ruling directly, with its own governor and laws, is formal rule."},
-      {t:"British banks lend to an independent government and own its railways", why:"That is control through money while the local government stays in place: informal empire."},
-      {t:"Warships wait offshore until a ruler opens his ports to trade", why:"Pressure without annexation is informal control."},
-      {t:"Foreign “advisers” work in the finance ministry of an independent kingdom", why:"The local ruler and laws remain, so this is informal control."}
+      {t:"A governor appointed by Britain’s Crown makes the laws for a territory", ok:true, why:"Britain rules this territory directly, with its own governor and laws, so this is formal rule."},
+      {t:"British banks lend to an independent government and own its railways", why:"The British have control through money, but the local government stays in place. That makes it informal empire."},
+      {t:"Warships wait offshore until a ruler opens his ports to trade", why:"The warships put pressure on the ruler, but nobody annexes the country, so this is informal control."},
+      {t:"Foreign “advisers” work in the finance ministry of an independent kingdom", why:"The kingdom keeps its own ruler and laws, so this is informal control."}
     ]},
     {id:"e4u1-q47", lesson:"e4u1-l1", level:3, q:"Kwame says: “Britain occupied Egypt in 1882 only to protect the Suez Canal.” Which reply uses the historians’ debate best?", options:[
-      {t:"Robinson and Gallagher stress Suez, but Hopkins stresses economic interests; most combine causes", ok:true, why:"Right. It names both sides of the debate and avoids calling one explanation “the cause”."},
-      {t:"Agreed: every historian accepts that protecting the Suez route was the only reason for the occupation", why:"Hopkins (1986) argued that British economic interests drove the decision, so there is no such agreement."},
-      {t:"Wrong: Britain never occupied Egypt", why:"British forces invaded and occupied Egypt in 1882."},
-      {t:"Wrong: Egypt was occupied because of the scramble for Africa that began after 1914", why:"The scramble ran from about 1880 to 1914, and the occupation came in 1882."}
+      {t:"Robinson and Gallagher stress Suez, but Hopkins stresses economic interests; most combine causes", ok:true, why:"This reply gives both sides of the debate and doesn’t call one explanation “the cause”."},
+      {t:"Agreed: every historian accepts that protecting the Suez route was the only reason for the occupation", why:"Historians don’t all agree on this. Hopkins (1986) argued that British economic interests drove the decision."},
+      {t:"Wrong: Britain never occupied Egypt", why:"British forces did invade and occupy Egypt in 1882."},
+      {t:"Wrong: Egypt was occupied because of the scramble for Africa that began after 1914", why:"The scramble ran from about 1880 to 1914, and Britain occupied Egypt in 1882."}
     ]},
     {id:"e4u1-q48", lesson:"e4u1-l1", level:1, q:"What does Daniel Headrick argue in *The Tools of Empire* (1981)?", options:[
-      {t:"Industrial tools such as steamboats and quinine made conquest possible", ok:true, why:"Right. Headrick shows how industry turned into conquest through specific tools."},
-      {t:"Empire was driven mainly by spare money at home looking for higher profits abroad", why:"That is Hobson’s economic argument."},
-      {t:"Africa was empty land waiting to be settled", why:"That was a colonizers’ claim. Africa was home to states, kingdoms and trading networks."},
-      {t:"Europeans won because Africans never resisted", why:"There was resistance everywhere, from Adwa to the Maji Maji rising."}
+      {t:"Industrial tools such as steamboats and quinine made conquest possible", ok:true, why:"Headrick shows how specific tools helped industrial countries to conquer others."},
+      {t:"Empire was driven mainly by spare money at home looking for higher profits abroad", why:"Hobson made this economic argument."},
+      {t:"Africa was empty land waiting to be settled", why:"The colonizers claimed this. In reality, Africa was home to states, kingdoms and trading networks."},
+      {t:"Europeans won because Africans never resisted", why:"Africans resisted everywhere, from the battle of Adwa to the Maji Maji rising."}
     ]},
     {id:"e4u1-q49", lesson:"e4u1-l1", level:2, q:"Which statement about the Congo Free State is accurate?", options:[
-      {t:"King Leopold II owned it personally, and forced rubber collection brought mass death until Belgium took it over in 1908", ok:true, why:"Right. International campaigns against the abuses pushed Belgium to take the territory away from Leopold."},
-      {t:"France ruled it as part of French West Africa", why:"It belonged personally to Belgium’s king, Leopold II."},
-      {t:"It stayed independent, like Liberia", why:"Only Ethiopia and Liberia stayed independent by 1914."},
-      {t:"Germany ruled it until 1919", why:"Germany’s African colonies included South West Africa and East Africa, not the Congo."}
+      {t:"King Leopold II owned it personally, and forced rubber collection brought mass death until Belgium took it over in 1908", ok:true, why:"There were international campaigns against the abuses, and they pushed Belgium to take the territory away from Leopold."},
+      {t:"France ruled it as part of French West Africa", why:"France didn’t rule it. The territory belonged personally to Leopold II, the king of Belgium."},
+      {t:"It stayed independent, like Liberia", why:"By 1914, only Ethiopia and Liberia were still independent."},
+      {t:"Germany ruled it until 1919", why:"Germany had other colonies in Africa, such as South West Africa and East Africa, but not the Congo."}
     ]},
     /* ---------- Lesson 2 · Unequal treaties and Japan’s rise (e4u1-l6) ---------- */
     {id:"e4u1-q01", lesson:"e4u1-l6", level:1, q:"What did extraterritoriality mean in the unequal treaties?", options:[
-      {t:"Foreigners were tried in their own consuls’ courts", ok:true, why:"Right. People from the treaty powers were exempt from local courts, the clearest sign of unequal status."},
-      {t:"Foreign states could annex any territory they occupied", why:"Annexation is formal rule. Extraterritoriality left the territory under local rule but took foreigners out of local courts."},
-      {t:"Local courts could try foreigners, but only for small crimes", why:"Under extraterritoriality, local courts could not try foreigners from the treaty powers at all."},
-      {t:"Foreign goods entered with no tariffs at all", why:"The treaties fixed low tariffs, which is a separate privilege. Extraterritoriality is about courts."}
+      {t:"Foreigners were tried in their own consuls’ courts", ok:true, why:"Local courts couldn’t try people from the treaty powers. This was the clearest sign that the two sides weren’t equal."},
+      {t:"Foreign states could annex any territory they occupied", why:"Annexation is formal rule. With extraterritoriality, the territory stayed under local rule, but foreigners didn’t have to go to local courts."},
+      {t:"Local courts could try foreigners, but only for small crimes", why:"Under extraterritoriality, local courts couldn’t try foreigners from the treaty powers at all."},
+      {t:"Foreign goods entered with no tariffs at all", why:"The treaties did fix low tariffs, but that’s a separate privilege. Extraterritoriality is about courts."}
     ]},
     {id:"e4u1-q02", lesson:"e4u1-l6", level:2, q:"Lucía reads that in 1898 Germany obtained a long lease on Jiaozhou Bay in China, with rights to railways and mines, without annexing China. Which idea best describes this kind of control over China?", options:[
-      {t:"Informal empire", ok:true, why:"Right. Control through leases, concessions and pressure, short of ruling the whole country, is what Gallagher and Robinson called informal empire."},
-      {t:"Formal rule over all of China", why:"Germany did not annex China; it held one piece of coast and some rights."},
-      {t:"A most-favored-nation clause", why:"That clause spread privileges among the powers. It doesn’t describe one power’s lease and rights."},
-      {t:"Extraterritoriality", why:"Extraterritoriality is about foreigners being tried in their own courts, not about leases and railways."}
+      {t:"Informal empire", ok:true, why:"Germany had control through a lease, concessions and pressure, but it didn’t rule the whole country. Gallagher and Robinson called this informal empire."},
+      {t:"Formal rule over all of China", why:"Germany did not annex China. It only held one piece of the coast and some rights."},
+      {t:"A most-favored-nation clause", why:"That clause spread privileges among the powers. Here, Lucía is reading about the lease and the rights of a single power."},
+      {t:"Extraterritoriality", why:"Extraterritoriality means that foreigners are tried in their own courts. It isn’t about leases and railways."}
     ]},
     {id:"e4u1-q03", lesson:"e4u1-l6", level:1, q:"What did the Anglo-Japanese Alliance of 1902 commit each partner to do?", options:[
-      {t:"Stay neutral in a war with one power; help if a second power joined", ok:true, why:"Right. If either partner fought one other power over China or Korea, the other stayed neutral; if a second power joined in, it came to its partner’s aid."},
-      {t:"Merge their navies under British command", why:"The alliance kept two separate navies and governments."},
-      {t:"Divide China between them into British and Japanese zones", why:"The treaty spoke of protecting each side’s interests in China, not of dividing it."},
-      {t:"Fight beside each other in any war, anywhere in the world", why:"The promise was limited: neutrality against one power, help only if a second joined."}
+      {t:"Stay neutral in a war with one power; help if a second power joined", ok:true, why:"If one partner fought a single other power over China or Korea, the other partner stayed neutral. If a second power joined in, it came to its partner’s aid."},
+      {t:"Merge their navies under British command", why:"Under the alliance, each country kept its own navy and its own government."},
+      {t:"Divide China between them into British and Japanese zones", why:"The treaty was meant to protect each side’s interests in China, not to divide the country."},
+      {t:"Fight beside each other in any war, anywhere in the world", why:"The promise had limits. Each partner stayed neutral if the other fought one power, and only helped if a second one joined."}
     ]},
     {id:"e4u1-q05", lesson:"e4u1-l6", level:3, q:"In a seminar, Amara says: “Japan’s victory in 1905 was a victory for all Asian peoples.” Which response best reflects the historical evidence?", options:[
-      {t:"It inspired many nationalists across Asia, but for Koreans it led to a protectorate and annexation, so its meaning depended on where you stood.", ok:true, why:"Right. Good analysis keeps both effects in view and asks “for whom?”."},
-      {t:"Agreed: it ended colonial rule throughout Asia.", why:"It didn’t: European empires in Asia lasted decades, and Japan itself expanded its empire."},
-      {t:"Wrong: no one outside Japan noticed the war.", why:"The war was reported worldwide and celebrated by many nationalists."},
+      {t:"It inspired many nationalists across Asia, but for Koreans it led to a protectorate and annexation, so its meaning depended on where you stood.", ok:true, why:"A good analysis keeps both effects in view and asks who the victory was good for."},
+      {t:"Agreed: it ended colonial rule throughout Asia.", why:"It didn’t end colonial rule. European empires in Asia lasted for decades, and Japan itself expanded its empire."},
+      {t:"Wrong: no one outside Japan noticed the war.", why:"Newspapers reported on the war worldwide, and many nationalists celebrated the result."},
       {t:"Wrong: Russia won the war.", why:"Japan won the main battles, and the Treaty of Portsmouth gave it Russia’s rights in southern Manchuria."}
     ]},
     {id:"e4u1-q06", lesson:"e4u1-l6", level:2, q:"Why did Meiji Japan adopt legal codes, courts and a constitution partly modeled on European examples?", options:[
-      {t:"To meet the “standard of civilization” and end the unequal treaties", ok:true, why:"Right. Japan partly aimed to satisfy the powers so they would revise the treaties. Extraterritoriality ended in 1899 and tariff control came back in 1911."},
-      {t:"Because the Treaty of Portsmouth required it", why:"Portsmouth (1905) ended the war with Russia; Japan’s reforms began decades earlier."},
-      {t:"Because Britain had colonized Japan and imposed its own laws", why:"Japan was never a colony; it was bound by unequal treaties."},
-      {t:"Because a most-favored-nation clause forced every state to copy Europe", why:"That clause spread privileges among foreign powers; it did not require legal reform."}
+      {t:"To meet the “standard of civilization” and end the unequal treaties", ok:true, why:"Part of the aim was to satisfy the powers so that they would revise the treaties. Extraterritoriality ended in 1899, and Japan got control of its tariffs back in 1911."},
+      {t:"Because the Treaty of Portsmouth required it", why:"The Treaty of Portsmouth (1905) ended the war with Russia. Japan’s reforms had begun decades earlier."},
+      {t:"Because Britain had colonized Japan and imposed its own laws", why:"Japan was never a colony, but it was bound by unequal treaties."},
+      {t:"Because a most-favored-nation clause forced every state to copy Europe", why:"That clause spread privileges among the foreign powers. It didn’t ask anyone to reform their laws."}
     ]},
     {id:"e4u1-q08", lesson:"e4u1-l6", level:3, q:"A student writes: “In 1900 international law treated every state as equal.” What is the best correction?", options:[
-      {t:"It openly ranked peoples as “civilized”, “barbarous” or “savage”.", ok:true, why:"Right. The ranking was written into the law of the time: states like China were bound by unequal treaties, and colonized peoples weren’t recognized as states."},
-      {t:"International law didn’t exist in 1900, so the claim makes no sense.", why:"It did: there were treaties, conferences and legal writers. It just wasn’t equal."},
-      {t:"The claim is correct; inequality began only after 1945.", why:"Inequality was open in 1900, through the standard of civilization and colonial rule."},
-      {t:"Only the United States was treated as a full member.", why:"European powers, Latin American republics and, from 1899, Japan were also full members."}
+      {t:"It openly ranked peoples as “civilized”, “barbarous” or “savage”.", ok:true, why:"The law of the time included this ranking. States like China were bound by unequal treaties, and colonized peoples weren’t recognized as states."},
+      {t:"International law didn’t exist in 1900, so the claim makes no sense.", why:"There were already treaties, conferences and legal writers in 1900, so international law existed. It just wasn’t equal."},
+      {t:"The claim is correct; inequality began only after 1945.", why:"Everyone could already see the inequality in 1900, in the standard of civilization and in colonial rule."},
+      {t:"Only the United States was treated as a full member.", why:"The European powers and the Latin American republics were full members too, and so was Japan from 1899."}
     ]},
     {id:"e4u1-q09", lesson:"e4u1-l6", level:1, q:"Who mediated the Treaty of Portsmouth (1905) that ended the Russo-Japanese War?", options:[
-      {t:"US president Theodore Roosevelt", ok:true, why:"Right, and he received the 1906 Nobel Peace Prize for it."},
-      {t:"The British government, as Japan’s ally", why:"Britain was Japan’s ally, so it was not a neutral mediator. Roosevelt mediated."},
-      {t:"The Qing emperor of China", why:"The war was fought partly on Chinese land, but China did not mediate the peace."},
-      {t:"Russia’s tsar", why:"Russia was one of the two sides at war."}
+      {t:"US president Theodore Roosevelt", ok:true, why:"Roosevelt mediated the treaty and received the 1906 Nobel Peace Prize for it."},
+      {t:"The British government, as Japan’s ally", why:"Britain was Japan’s ally, so it wasn’t a neutral mediator. Roosevelt mediated."},
+      {t:"The Qing emperor of China", why:"The war was fought partly on Chinese land, but China didn’t mediate the peace."},
+      {t:"Russia’s tsar", why:"Russia was one of the two sides in the war, so the tsar couldn’t mediate."}
     ]},
     /* ---------- Lesson 3 · The First World War and the Paris peace (e4u1-l2) ---------- */
     {id:"e4u1-q10", lesson:"e4u1-l2", level:1, q:"What was the armistice of November 11, 1918?", options:[
-      {t:"An agreement to stop the fighting, before any peace treaty", ok:true, why:"Right. The peace treaties came later, starting with Versailles in June 1919."},
-      {t:"The Treaty of Versailles", why:"Versailles was signed on June 28, 1919, months later."},
-      {t:"The treaty that set Germany’s reparations at 132 billion gold marks", why:"Reparations were set in 1921, and their legal basis was Article 231 of Versailles."},
-      {t:"The founding of the League of Nations", why:"The League’s Covenant was part of the peace treaties of 1919."}
+      {t:"An agreement to stop the fighting, before any peace treaty", ok:true, why:"The peace treaties came later. The first one was Versailles, in June 1919."},
+      {t:"The Treaty of Versailles", why:"The Treaty of Versailles was signed months later, on June 28, 1919."},
+      {t:"The treaty that set Germany’s reparations at 132 billion gold marks", why:"The Allies set the reparations in 1921. Their legal basis was Article 231 of the Treaty of Versailles."},
+      {t:"The founding of the League of Nations", why:"The Covenant of the League was part of the peace treaties of 1919."}
     ]},
     {id:"e4u1-q11", lesson:"e4u1-l2", level:2, q:"Lucía writes: “Japan’s Racial Equality Proposal was voted down by a large majority in 1919.” What is the best correction?", options:[
-      {t:"A majority backed it, but the chair ruled that unanimity was needed", ok:true, why:"Right. A majority (11 of 17) supported it, and the chair, Wilson, left it out by a ruling. It was not voted down."},
-      {t:"It was adopted and written into the Covenant", why:"It wasn’t included in the Covenant."},
-      {t:"Japan withdrew it before any vote", why:"Japan pressed it to a vote on April 11, 1919."},
-      {t:"The sentence is right: Japan was the only delegation that voted for it", why:"11 of the 17 delegates present voted for it."}
+      {t:"A majority backed it, but the chair ruled that unanimity was needed", ok:true, why:"A majority (11 of 17) supported it, so it wasn’t voted down. Wilson, who was the chair, ruled that it had to be left out."},
+      {t:"It was adopted and written into the Covenant", why:"The proposal didn’t make it into the Covenant."},
+      {t:"Japan withdrew it before any vote", why:"Japan didn’t withdraw it. It pressed for a vote on April 11, 1919, and got one."},
+      {t:"The sentence is right: Japan was the only delegation that voted for it", why:"Japan wasn’t alone. Of the 17 delegates present, 11 voted for it."}
     ]},
     {id:"e4u1-q50", lesson:"e4u1-l2", level:1, q:"Why is the First World War called a global war rather than a European one?", options:[
-      {t:"Empires drew in their colonies, spreading the war beyond Europe", ok:true, why:"Right. Over a million Indian soldiers served overseas, Africans fought and carried supplies, and Japan took German territories in China and the Pacific."},
-      {t:"Every country in the world declared war on Germany in August 1914", why:"Many countries stayed neutral, and the United States entered only in 1917."},
-      {t:"It was fought mainly in the Americas", why:"Most fighting was in Europe and the Middle East; its global reach came through empires."},
-      {t:"It was fought only at sea", why:"Most fighting was on land in Europe and the Middle East; its global reach came through empires."}
+      {t:"Empires drew in their colonies, spreading the war beyond Europe", ok:true, why:"Over a million Indian soldiers served overseas, and Africans fought and carried supplies. Japan took German territories in China and the Pacific."},
+      {t:"Every country in the world declared war on Germany in August 1914", why:"Many countries stayed neutral, and the United States only entered the war in 1917."},
+      {t:"It was fought mainly in the Americas", why:"Most of the fighting was in Europe and the Middle East. The war became global because empires took part in it."},
+      {t:"It was fought only at sea", why:"Most of the fighting was on land in Europe and the Middle East. The war became global because empires took part in it."}
     ]},
     {id:"e4u1-q51", lesson:"e4u1-l2", level:3, q:"Zainab writes: “The reparations of 1921 were so huge that they were bound to ruin Germany.” Whose 1919 argument is she repeating, and what did later research add?", options:[
-      {t:"Keynes’s; Sally Marks later argued the real bill was far smaller than the headline", ok:true, why:"Right. Keynes called the peace “Carthaginian”. Marks (1978) argued that only about 50 billion was expected, and a little over 20 billion was paid."},
-      {t:"MacMillan’s; later research showed Germany paid the full 132 billion", why:"MacMillan (2001) argued the peacemakers faced impossible choices, and Germany paid far less than 132 billion."},
+      {t:"Keynes’s; Sally Marks later argued the real bill was far smaller than the headline", ok:true, why:"Keynes called the peace “Carthaginian”. Marks (1978) argued that only about 50 billion was expected, and a little over 20 billion was paid."},
+      {t:"MacMillan’s; later research showed Germany paid the full 132 billion", why:"MacMillan (2001) argued that the peacemakers faced impossible choices. Germany paid far less than 132 billion."},
       {t:"Tooze’s; later research showed that the United States quietly paid the reparations for Germany", why:"Tooze (2014) argued that the United States declined to underwrite the peace."},
-      {t:"Fischer’s; later research showed reparations were never set", why:"Fischer wrote about who caused the war in 1914, and reparations were set in 1921."}
+      {t:"Fischer’s; later research showed reparations were never set", why:"Fischer wrote about who caused the war in 1914. The reparations were set in 1921."}
     ]},
     {id:"e4u1-q52", lesson:"e4u1-l2", level:2, q:"A textbook says Germany paid “a little over 20 billion gold marks”. Which reparations figure is this?", options:[
-      {t:"The amount actually paid before payments ended in 1932", ok:true, why:"Right. That is the usual count of what was paid, far below the headline bill."},
-      {t:"The headline bill set in 1921", why:"The headline bill was 132 billion gold marks."},
-      {t:"The amount the Allies really expected, by Sally Marks’s reading", why:"Marks put the expected amount at about 50 billion."},
-      {t:"The value of Germany’s colonies", why:"The figure is about reparations payments, not colonies."}
+      {t:"The amount actually paid before payments ended in 1932", ok:true, why:"This is the usual count of what Germany paid, and it’s far below the headline bill."},
+      {t:"The headline bill set in 1921", why:"The headline bill was much higher, at 132 billion gold marks."},
+      {t:"The amount the Allies really expected, by Sally Marks’s reading", why:"In Marks’s reading, the Allies expected about 50 billion."},
+      {t:"The value of Germany’s colonies", why:"This figure counts the reparations that were paid. It has no connection to the colonies."}
     ]},
     {id:"e4u1-q53", lesson:"e4u1-l2", level:1, q:"What set off China’s May Fourth Movement in 1919?", options:[
-      {t:"The peacemakers gave Germany’s rights in Shandong to Japan instead of China", ok:true, why:"Right. Students protested in Beijing on May 4, 1919, and China refused to sign the treaty."},
-      {t:"Japan’s Racial Equality Proposal was adopted", why:"It was not adopted, and it did not cause the May Fourth protests."},
-      {t:"Germany won back Qingdao", why:"Japan had taken Qingdao in 1914, and the peacemakers gave Germany’s rights in Shandong to Japan. That decision set off the protests."},
-      {t:"The armistice of November 1918", why:"The protests came in May 1919, after the Shandong decision in Paris."}
+      {t:"The peacemakers gave Germany’s rights in Shandong to Japan instead of China", ok:true, why:"Students protested in Beijing on May 4, 1919, and China refused to sign the treaty."},
+      {t:"Japan’s Racial Equality Proposal was adopted", why:"The proposal was not adopted, and it didn’t cause the May Fourth protests."},
+      {t:"Germany won back Qingdao", why:"Germany didn’t get Qingdao back. Japan had taken it in 1914, and the peacemakers then gave Germany’s rights in Shandong to Japan. That decision set off the protests."},
+      {t:"The armistice of November 1918", why:"The protests came later, in May 1919, after the decision about Shandong in Paris."}
     ]},
     {id:"e4u1-q54", lesson:"e4u1-l2", level:3, q:"Tariq argues: “The Paris peace applied self-determination everywhere.” Which evidence best challenges him?", options:[
-      {t:"Shandong went to Japan rather than China, and Korea’s March First Movement was crushed", ok:true, why:"Right. Self-determination was applied in parts of Europe but not in Asia, as Manela shows."},
-      {t:"Poland and Czechoslovakia became independent states", why:"That supports his claim for Europe; it doesn’t challenge it."},
-      {t:"The armistice was signed on November 11, 1918", why:"That date says nothing about how self-determination was applied."},
-      {t:"Germany’s army was capped at 100,000 men", why:"That is a military term of Versailles, not evidence about self-determination."}
+      {t:"Shandong went to Japan rather than China, and Korea’s March First Movement was crushed", ok:true, why:"Manela shows that self-determination was applied in parts of Europe but not in Asia."},
+      {t:"Poland and Czechoslovakia became independent states", why:"This supports Tariq’s claim for Europe, so it doesn’t challenge it."},
+      {t:"The armistice was signed on November 11, 1918", why:"This date doesn’t tell you anything about how self-determination was applied."},
+      {t:"Germany’s army was capped at 100,000 men", why:"This is a military term of the Treaty of Versailles. It isn’t evidence about self-determination."}
     ]},
     /* ---------- Lesson 4 · The League and the road to war (e4u1-l7) ---------- */
     {id:"e4u1-q12", lesson:"e4u1-l7", level:1, q:"How does collective security differ from an ordinary alliance?", options:[
-      {t:"It binds all members against any aggressor, even a member", ok:true, why:"Right. An alliance is aimed at a known outside threat. That universal promise was the League’s central idea."},
-      {t:"Under collective security, each state defends only itself", why:"That is the opposite: collective security is a shared promise."},
-      {t:"An alliance always includes every state in the world", why:"Alliances are limited groups facing a particular threat."},
-      {t:"There is no real difference; both are promises of mutual defense", why:"The difference in who the promise is aimed at is fundamental."}
+      {t:"It binds all members against any aggressor, even a member", ok:true, why:"An alliance is aimed at a known threat from outside. The League’s central idea was a promise that covered any aggressor."},
+      {t:"Under collective security, each state defends only itself", why:"It’s the other way round. In collective security, the states promise to act together."},
+      {t:"An alliance always includes every state in the world", why:"An alliance is a limited group of states that face a particular threat."},
+      {t:"There is no real difference; both are promises of mutual defense", why:"There is an important difference. Ask who each promise is aimed at."}
     ]},
     {id:"e4u1-q13", lesson:"e4u1-l7", level:2, q:"What was Japan’s “South Seas Mandate”?", options:[
-      {t:"Former German Pacific islands that Japan ran under League supervision", ok:true, why:"Right. The islands, in Micronesia north of the equator, were a C-class mandate, taken from Germany in 1914."},
-      {t:"Japan’s colony in Taiwan, won in 1895", why:"Taiwan was ceded by China in 1895, long before the mandate system."},
-      {t:"A trade agreement between Japan and Australia covering all the Pacific islands", why:"Mandates were territories, not trade deals."},
-      {t:"Islands Japan bought from Spain in 1898", why:"Japan received the islands as a League mandate after taking them from Germany."}
+      {t:"Former German Pacific islands that Japan ran under League supervision", ok:true, why:"These islands are in Micronesia, north of the equator. Japan took them from Germany in 1914, and they became a C-class mandate."},
+      {t:"Japan’s colony in Taiwan, won in 1895", why:"China ceded Taiwan to Japan in 1895, long before the mandate system existed."},
+      {t:"A trade agreement between Japan and Australia covering all the Pacific islands", why:"A mandate was a territory, not a trade deal."},
+      {t:"Islands Japan bought from Spain in 1898", why:"Japan didn’t buy the islands. It took them from Germany and then received them as a League mandate."}
     ]},
     {id:"e4u1-q14", lesson:"e4u1-l7", level:3, q:"Dmitri says: “The League of Nations failed completely, so it teaches us nothing.” Which reply is best supported by the lesson?", options:[
-      {t:"It failed against great powers but had real successes elsewhere.", ok:true, why:"Right. It settled smaller disputes, helped refugees and fought disease, and Pedersen shows the mandates exposed empire to scrutiny. A balanced verdict separates failures from lasting effects."},
-      {t:"Agreed: it never did anything.", why:"It had real successes, such as the Åland Islands settlement and Nansen passports."},
-      {t:"It was a complete success, because it prevented a second world war.", why:"It didn’t prevent the war; it failed over Manchuria and Ethiopia."},
-      {t:"The United States led it successfully until 1946.", why:"The United States never joined the League."}
+      {t:"It failed against great powers but had real successes elsewhere.", ok:true, why:"The League settled smaller disputes, helped refugees and fought disease. Pedersen also shows that the mandates exposed empire to scrutiny. A balanced answer looks at the failures and at these lasting effects."},
+      {t:"Agreed: it never did anything.", why:"The League did have successes, such as the settlement of the Åland Islands dispute and the Nansen passports."},
+      {t:"It was a complete success, because it prevented a second world war.", why:"The League didn’t prevent the war, and it failed over Manchuria and Ethiopia."},
+      {t:"The United States led it successfully until 1946.", why:"The United States never joined the League, so it couldn’t lead it."}
     ]},
     {id:"e4u1-q15", lesson:"e4u1-l7", level:2, q:"What did Charles Kindleberger argue in *The World in Depression, 1929–1939* (1973)?", options:[
-      {t:"No country acted as the world economy’s stabilizer", ok:true, why:"Right. The slump was so deep because Britain could not and the United States would not play that role. His argument became a root of hegemonic stability theory."},
-      {t:"The Depression was caused only by the Treaty of Versailles", why:"Kindleberger focused on the lack of international economic leadership, not on one treaty."},
-      {t:"Tariffs had no effect on world trade", why:"Rising tariffs and trading blocs were part of the collapse in world trade."},
-      {t:"The Soviet Union caused the crash of 1929", why:"The crash began on Wall Street; the Soviet economy was largely cut off from world markets."}
+      {t:"No country acted as the world economy’s stabilizer", ok:true, why:"Kindleberger argued that the slump was so deep because Britain could not play that role and the United States would not. Hegemonic stability theory partly grew out of this argument."},
+      {t:"The Depression was caused only by the Treaty of Versailles", why:"Kindleberger didn’t blame one treaty. He focused on the lack of international economic leadership."},
+      {t:"Tariffs had no effect on world trade", why:"They did have an effect. Rising tariffs and trading blocs were part of the collapse in world trade."},
+      {t:"The Soviet Union caused the crash of 1929", why:"The crash began on Wall Street, and the Soviet economy was largely cut off from world markets."}
     ]},
     {id:"e4u1-q16", lesson:"e4u1-l7", level:2, q:"What happened in the Mukden incident of September 18, 1931?", options:[
-      {t:"Japanese officers staged an explosion on a railway and blamed China", ok:true, why:"Right. Officers of Japan’s Kwantung Army staged it and used it to occupy Manchuria. Japan then set up Manchukuo."},
-      {t:"Chinese forces invaded Japan", why:"The incident took place in Manchuria, in China, and led to Japanese occupation."},
-      {t:"The League of Nations sent troops to Manchuria", why:"The League sent a commission of inquiry (Lytton), not troops."},
-      {t:"Japan and China signed a peace treaty ending their border clashes", why:"It began a period of Japanese expansion, not peace."}
+      {t:"Japanese officers staged an explosion on a railway and blamed China", ok:true, why:"The officers belonged to Japan’s Kwantung Army, which used the explosion as a reason to occupy Manchuria. Japan then set up Manchukuo."},
+      {t:"Chinese forces invaded Japan", why:"The incident took place in Manchuria, which is in China, and it led to the Japanese occupation."},
+      {t:"The League of Nations sent troops to Manchuria", why:"The League didn’t send troops. It sent a commission of inquiry, led by Lytton."},
+      {t:"Japan and China signed a peace treaty ending their border clashes", why:"The incident didn’t bring peace. It began a period of Japanese expansion."}
     ]},
     {id:"e4u1-q55", lesson:"e4u1-l7", level:3, q:"Yusuf writes: “Appeasement was simply cowardice.” Which reply best reflects how historians have judged it?", options:[
-      {t:"*Guilty Men* (1940) blamed the leaders, but later historians stressed military unreadiness, money problems and imperial commitments", ok:true, why:"Right. The judgment has moved from simple blame to explaining the limits leaders felt, though the debate continues."},
-      {t:"All historians agree appeasement was the right policy", why:"There is no such agreement; many still criticize it."},
-      {t:"Appeasement was Germany’s policy toward Britain", why:"It was Britain and France’s policy of concessions toward Germany."},
-      {t:"Appeasement means forming an alliance against an aggressor", why:"It means making concessions to a threatening power to avoid war."}
+      {t:"*Guilty Men* (1940) blamed the leaders, but later historians stressed military unreadiness, money problems and imperial commitments", ok:true, why:"At first, the leaders simply got the blame. Later, historians explained the limits that those leaders felt. The debate still continues."},
+      {t:"All historians agree appeasement was the right policy", why:"Historians don’t agree on this, and many still criticize the policy."},
+      {t:"Appeasement was Germany’s policy toward Britain", why:"It was the policy of Britain and France, which made concessions to Germany."},
+      {t:"Appeasement means forming an alliance against an aggressor", why:"Appeasement means that you make concessions to a threatening power to avoid war."}
     ]},
     {id:"e4u1-q56", lesson:"e4u1-l7", level:2, q:"Besides capping battleship fleets, what did the treaties of the Washington Naval Conference (1921–22) do?", options:[
-      {t:"They replaced the Anglo-Japanese Alliance and backed China’s sovereignty", ok:true, why:"Right. Akira Iriye calls the resulting order in East Asia the “Washington system”."},
-      {t:"They founded the League of Nations", why:"The League began work in 1920, and its Covenant was part of the Paris peace treaties."},
-      {t:"They gave Japan the rights in Shandong that Germany had held before the war", why:"That was decided at Paris in 1919, and it set off the May Fourth Movement."},
-      {t:"They set up the mandate system", why:"The mandate system came from Article 22 of the League Covenant."}
+      {t:"They replaced the Anglo-Japanese Alliance and backed China’s sovereignty", ok:true, why:"Akira Iriye uses the name “Washington system” for the order that these treaties created in East Asia."},
+      {t:"They founded the League of Nations", why:"The League began its work in 1920, and its Covenant was part of the Paris peace treaties."},
+      {t:"They gave Japan the rights in Shandong that Germany had held before the war", why:"The peacemakers in Paris decided that in 1919, and it set off the May Fourth Movement."},
+      {t:"They set up the mandate system", why:"The mandate system was set up by Article 22 of the League Covenant."}
     ]},
     /* ---------- Lesson 5 · The Second World War (e4u1-l8) ---------- */
     {id:"e4u1-q17", lesson:"e4u1-l8", level:3, q:"Kenji is writing a seminar paper that mentions the Nanjing Massacre of 1937. Which approach meets academic standards?", options:[
-      {t:"Treat the event as established and cite a range of death tolls", ok:true, why:"Right. Historians agree a mass atrocity took place; the death toll is disputed, so give the range of estimates with their sources."},
-      {t:"Choose the highest number found online and present it as certain fact", why:"Picking one number without sources or the range misrepresents the evidence."},
-      {t:"Leave the event out because it is contested", why:"The event itself is established; only the numbers are disputed."},
-      {t:"Average the estimates and report the result", why:"The estimates count different periods, areas and groups, so an average would mean nothing."}
+      {t:"Treat the event as established and cite a range of death tolls", ok:true, why:"Historians agree that a mass atrocity took place, but the death toll is disputed. So Kenji should give the range of estimates with their sources."},
+      {t:"Choose the highest number found online and present it as certain fact", why:"Kenji would misrepresent the evidence with a single number that has no source and no range."},
+      {t:"Leave the event out because it is contested", why:"The event itself is established, and only the numbers are disputed."},
+      {t:"Average the estimates and report the result", why:"The estimates count different periods, areas and groups, so their average wouldn’t mean anything."}
     ]},
     {id:"e4u1-q18", lesson:"e4u1-l8", level:2, q:"Which piece of evidence would Tsuyoshi Hasegawa use to argue that Soviet entry was decisive for Japan’s surrender?", options:[
-      {t:"Leaders had hoped Moscow would help them get better terms; Soviet entry ended that", ok:true, why:"Right. *Racing the Enemy* (2005) stresses that the Soviet declaration of war closed Japan’s last diplomatic option."},
-      {t:"The emperor’s surrender broadcast of August 15 spoke of a “new and most cruel bomb”", why:"That evidence supports the view that the bombs were decisive."},
-      {t:"Germany had surrendered in May 1945", why:"That happened months earlier and doesn’t explain the timing in August."},
-      {t:"The Tokyo tribunal began in 1946", why:"The tribunal came after the surrender, so it can’t explain it."}
+      {t:"Leaders had hoped Moscow would help them get better terms; Soviet entry ended that", ok:true, why:"In *Racing the Enemy* (2005), Hasegawa stresses that Japan lost its last diplomatic option when the Soviet Union declared war."},
+      {t:"The emperor’s surrender broadcast of August 15 spoke of a “new and most cruel bomb”", why:"This would support the other view, that the bombs were decisive."},
+      {t:"Germany had surrendered in May 1945", why:"Germany surrendered months earlier, so this doesn’t explain why Japan surrendered in August."},
+      {t:"The Tokyo tribunal began in 1946", why:"The tribunal only began after the surrender, so it can’t explain it."}
     ]},
     {id:"e4u1-q57", lesson:"e4u1-l8", level:1, q:"Why do many historians date the Second World War in Asia from 1937?", options:[
-      {t:"Full-scale war between Japan and China began in July 1937", ok:true, why:"Right. For China, the war began two years before Germany invaded Poland."},
-      {t:"Germany invaded Poland in 1937", why:"Germany invaded Poland on September 1, 1939."},
-      {t:"Japan attacked Pearl Harbor in 1937", why:"Pearl Harbor was attacked in December 1941."},
-      {t:"The League of Nations was founded in 1937", why:"The League began work in 1920."}
+      {t:"Full-scale war between Japan and China began in July 1937", ok:true, why:"For China, the war began two years before Germany invaded Poland."},
+      {t:"Germany invaded Poland in 1937", why:"Germany invaded Poland later, on September 1, 1939."},
+      {t:"Japan attacked Pearl Harbor in 1937", why:"Japan attacked Pearl Harbor later, in December 1941."},
+      {t:"The League of Nations was founded in 1937", why:"The League is older than that. It began its work in 1920."}
     ]},
     {id:"e4u1-q58", lesson:"e4u1-l8", level:1, q:"How does the US Holocaust Memorial Museum define the Holocaust?", options:[
-      {t:"State-sponsored persecution and murder of six million Jews by Nazi Germany", ok:true, why:"Right. Its words are “the systematic, state-sponsored persecution and murder of six million Jews” by Nazi Germany and its collaborators. The regime also murdered Roma, disabled people, Soviet prisoners of war and many others."},
-      {t:"The Allied bombing of German cities and civilians in the last years of the war", why:"That is a separate subject; the Holocaust was the Nazi state’s murder of Europe’s Jews."},
-      {t:"Germany’s invasion of the Soviet Union", why:"The invasion was a military campaign; the Holocaust was a program of murder."},
-      {t:"The trials of German leaders at Nuremberg", why:"The trials came after the war and judged the crimes."}
+      {t:"State-sponsored persecution and murder of six million Jews by Nazi Germany", ok:true, why:"The museum calls it “the systematic, state-sponsored persecution and murder of six million Jews” by Nazi Germany and its collaborators. The regime also murdered Roma, disabled people, Soviet prisoners of war and many others."},
+      {t:"The Allied bombing of German cities and civilians in the last years of the war", why:"The bombing is a separate subject. In the Holocaust, the Nazi state murdered Europe’s Jews."},
+      {t:"Germany’s invasion of the Soviet Union", why:"The invasion was a military campaign, while the Holocaust was a program of murder."},
+      {t:"The trials of German leaders at Nuremberg", why:"The trials came after the war, and they judged the crimes."}
     ]},
     {id:"e4u1-q59", lesson:"e4u1-l8", level:2, q:"Why did critics call the Nuremberg and Tokyo tribunals “victors’ justice”?", options:[
-      {t:"Only the defeated were tried, and the winners’ own actions were not judged", ok:true, why:"Right. At Tokyo, the Indian judge Radhabinod Pal dissented on such grounds."},
-      {t:"The tribunals acquitted every accused leader", why:"Many were convicted; Pal’s dissent argued for acquittal, but he was outvoted."},
-      {t:"The tribunals were run by the defeated states", why:"They were set up and run by the winning powers."},
-      {t:"They took place before the war ended", why:"Nuremberg ran from 1945 to 1946 and Tokyo from 1946 to 1948, after the war."}
+      {t:"Only the defeated were tried, and the winners’ own actions were not judged", ok:true, why:"In Tokyo, the Indian judge Radhabinod Pal dissented for reasons like these."},
+      {t:"The tribunals acquitted every accused leader", why:"Many of the accused were convicted. Pal argued in a dissent that they should be acquitted, but was outvoted."},
+      {t:"The tribunals were run by the defeated states", why:"The winning powers set up the tribunals and ran them."},
+      {t:"They took place before the war ended", why:"Both came after the war. Nuremberg ran from 1945 to 1946, and Tokyo from 1946 to 1948."}
     ]},
     {id:"e4u1-q60", lesson:"e4u1-l8", level:2, q:"The tribunals charged leaders with “crimes against peace”. Which earlier agreement did this charge build on?", options:[
-      {t:"The Kellogg–Briand Pact (1928)", ok:true, why:"Right. The pact renounced war as an instrument of national policy. Planning a war of aggression could be charged as a crime partly because states had renounced such war in 1928."},
-      {t:"The Five-Power Treaty (1922)", why:"That treaty capped battleships; it said nothing about aggression as a crime."},
-      {t:"The Treaty of Portsmouth (1905)", why:"Portsmouth ended the Russo-Japanese War."},
-      {t:"The Anglo-Japanese Alliance (1902)", why:"That was an alliance, not a promise to renounce war."}
+      {t:"The Kellogg–Briand Pact (1928)", ok:true, why:"In 1928, states had renounced war as an instrument of national policy. This was part of the reason why leaders could be charged with a crime for planning a war of aggression."},
+      {t:"The Five-Power Treaty (1922)", why:"That treaty capped battleship fleets. It didn’t say that aggression was a crime."},
+      {t:"The Treaty of Portsmouth (1905)", why:"The Treaty of Portsmouth ended the Russo-Japanese War."},
+      {t:"The Anglo-Japanese Alliance (1902)", why:"This was an alliance between two states. They didn’t promise to renounce war."}
     ]},
     /* ---------- Lesson 6 · The Cold War begins (e4u1-l3) ---------- */
     {id:"e4u1-q19", lesson:"e4u1-l3", level:1, q:"What did George Kennan call for in his 1947 “X” article?", options:[
-      {t:"Patient, firm containment of Soviet expansion over the long term", ok:true, why:"Right. His phrase “long-term, patient but firm and vigilant containment” gave US strategy its name."},
-      {t:"An immediate war to remove communist governments from Eastern Europe", why:"Kennan argued for patient pressure, not a war."},
-      {t:"Sharing US nuclear secrets with Moscow", why:"Nothing in the article proposed this."},
-      {t:"Leaving Europe to the Soviet Union", why:"Containment meant stopping the spread of Soviet power, not giving way to it."}
+      {t:"Patient, firm containment of Soviet expansion over the long term", ok:true, why:"Kennan wrote of “long-term, patient but firm and vigilant containment”, and this phrase gave US strategy its name."},
+      {t:"An immediate war to remove communist governments from Eastern Europe", why:"Kennan wanted patient pressure. He didn’t argue for a war."},
+      {t:"Sharing US nuclear secrets with Moscow", why:"Kennan’s article didn’t propose this."},
+      {t:"Leaving Europe to the Soviet Union", why:"Containment meant stopping the spread of Soviet power, so Kennan didn’t want to give Europe up."}
     ]},
     {id:"e4u1-q27", lesson:"e4u1-l3", level:2, q:"A historian writes: “Neither Truman nor Stalin wanted a long conflict, but each read the other’s moves as aggression.” Which school does this sentence fit, and which author is linked to it?", options:[
-      {t:"Post-revisionist, linked to John Lewis Gaddis (1972)", ok:true, why:"Right. Post-revisionists spread responsibility across both sides and stress fear and misjudgment."},
-      {t:"Orthodox, linked to early Western accounts", why:"Orthodox accounts blamed Soviet expansion, not mutual misjudgment."},
-      {t:"Revisionist, linked to William Appleman Williams (1959)", why:"Revisionists stressed US economic aims, such as open markets."},
-      {t:"No school: historians agree on who started the Cold War", why:"They don’t agree; orthodox, revisionist and post-revisionist readings all still have defenders."}
+      {t:"Post-revisionist, linked to John Lewis Gaddis (1972)", ok:true, why:"Post-revisionists see responsibility on both sides, and they stress fear and misjudgment."},
+      {t:"Orthodox, linked to early Western accounts", why:"Orthodox accounts blamed Soviet expansion. They didn’t see misjudgment on both sides."},
+      {t:"Revisionist, linked to William Appleman Williams (1959)", why:"Revisionists stressed the economic aims of the US, such as open markets."},
+      {t:"No school: historians agree on who started the Cold War", why:"Historians don’t agree on this. The orthodox, revisionist and post-revisionist readings all still have defenders."}
     ]},
     {id:"e4u1-q61", lesson:"e4u1-l3", level:1, q:"What did Churchill’s 1946 image of an “iron curtain” describe?", options:[
-      {t:"The division of Europe between the Soviet-dominated East and the West", ok:true, why:"Right. He said it ran “from Stettin in the Baltic to Trieste in the Adriatic”."},
-      {t:"A new defensive wall built by Britain", why:"It was an image for a political division, not a real wall built by Britain."},
-      {t:"The US strategy of containment", why:"Containment was named by Kennan in 1947."},
-      {t:"A nuclear weapons test", why:"The image was about Europe’s political division."}
+      {t:"The division of Europe between the Soviet-dominated East and the West", ok:true, why:"Churchill said that it ran “from Stettin in the Baltic to Trieste in the Adriatic”."},
+      {t:"A new defensive wall built by Britain", why:"Churchill’s curtain was an image for a political division. Britain didn’t build a real wall."},
+      {t:"The US strategy of containment", why:"Kennan gave containment its name a year later, in 1947."},
+      {t:"A nuclear weapons test", why:"Churchill’s image was about how Europe was divided politically."}
     ]},
     {id:"e4u1-q62", lesson:"e4u1-l3", level:2, q:"By the 1960s each superpower could strike back after any attack, so a nuclear war would destroy both. What is this situation called?", options:[
-      {t:"Mutually assured destruction", ok:true, why:"Right. Because neither side could escape destruction, neither had a reason to start a nuclear war."},
-      {t:"Containment", why:"Containment was a US strategy for stopping the spread of Soviet power."},
-      {t:"Arms control", why:"Arms control means agreements to limit weapons; this describes the balance of destructive power itself."},
-      {t:"Historiography", why:"Historiography is about how historians’ interpretations change."}
+      {t:"Mutually assured destruction", ok:true, why:"Neither side could escape destruction, so neither had a reason to start a nuclear war."},
+      {t:"Containment", why:"Containment was the US strategy for stopping the spread of Soviet power."},
+      {t:"Arms control", why:"Arms control means that rivals agree to limit weapons. The question describes the balance of destructive power itself."},
+      {t:"Historiography", why:"Historiography is about how the interpretations of historians change."}
     ]},
     {id:"e4u1-q63", lesson:"e4u1-l3", level:1, q:"How does arms control differ from disarmament?", options:[
-      {t:"Arms control limits weapons during a rivalry; disarmament aims to remove them", ok:true, why:"Right. The Partial Test Ban Treaty limited testing; disarmament would remove the weapons themselves."},
-      {t:"Arms control is agreed only among allies; disarmament is agreed only among enemies", why:"Arms control is usually agreed between rivals, as Schelling and Halperin argued."},
-      {t:"They mean exactly the same thing", why:"They differ in aim: limits versus reduction or removal."},
-      {t:"Disarmament means building more weapons", why:"Disarmament means reducing or removing weapons."}
+      {t:"Arms control limits weapons during a rivalry; disarmament aims to remove them", ok:true, why:"The Partial Test Ban Treaty, for example, only limited tests. Disarmament would remove the weapons themselves."},
+      {t:"Arms control is agreed only among allies; disarmament is agreed only among enemies", why:"Schelling and Halperin argued that arms control is usually agreed between rivals."},
+      {t:"They mean exactly the same thing", why:"They have different aims. Arms control sets limits, while disarmament reduces weapons or removes them."},
+      {t:"Disarmament means building more weapons", why:"It’s the opposite. Disarmament means reducing or removing weapons."}
     ]},
     {id:"e4u1-q64", lesson:"e4u1-l3", level:2, q:"How did the Cuban Missile Crisis of October 1962 end?", options:[
-      {t:"Moscow removed its missiles in return for US promises on Cuba and Turkey", ok:true, why:"Right. Washington promised not to invade Cuba and secretly agreed to remove its own missiles from Turkey. Both sides gave something, and the fright pushed them toward the 1963 hotline and test ban."},
-      {t:"The United States invaded Cuba", why:"There was no invasion; the crisis ended in a deal."},
-      {t:"The Soviet Union kept its missiles in Cuba until the Cold War ended in 1991", why:"The missiles were removed after the crisis."},
-      {t:"NATO was founded to end it", why:"NATO had existed since 1949."}
+      {t:"Moscow removed its missiles in return for US promises on Cuba and Turkey", ok:true, why:"Washington promised not to invade Cuba and secretly agreed to remove its own missiles from Turkey. Both sides gave something, and the fright pushed them toward the hotline and the test ban of 1963."},
+      {t:"The United States invaded Cuba", why:"The United States didn’t invade Cuba. The two sides made a deal."},
+      {t:"The Soviet Union kept its missiles in Cuba until the Cold War ended in 1991", why:"The Soviet Union removed its missiles after the crisis."},
+      {t:"NATO was founded to end it", why:"NATO was much older than the crisis. It had existed since 1949."}
     ]},
     /* ---------- Lesson 7 · The Cold War in Asia (e4u1-l9) ---------- */
     {id:"e4u1-q20", lesson:"e4u1-l9", level:2, q:"What does “hub and spokes” describe in the Asia-Pacific after 1951?", options:[
-      {t:"Separate treaties between the United States and each ally", ok:true, why:"Right. Each ally was linked to the United States by its own treaty, not to each other. NATO in Europe linked every member to every other."},
-      {t:"The Soviet alliance system in Eastern Europe", why:"That was the Warsaw Pact (1955), in Europe."},
-      {t:"An alliance of all Asian states against the United States", why:"The spokes were US allies."},
-      {t:"A single alliance in which every member defends every other", why:"That describes NATO’s design, the opposite of hub and spokes."}
+      {t:"Separate treaties between the United States and each ally", ok:true, why:"Each ally had its own treaty with the United States, but the allies weren’t linked to each other. In Europe, NATO linked every member to every other."},
+      {t:"The Soviet alliance system in Eastern Europe", why:"The Soviet alliance in Europe was the Warsaw Pact (1955)."},
+      {t:"An alliance of all Asian states against the United States", why:"The spokes were allies of the United States, not its opponents."},
+      {t:"A single alliance in which every member defends every other", why:"NATO was designed this way. Hub and spokes works in the opposite way."}
     ]},
     {id:"e4u1-q21", lesson:"e4u1-l9", level:2, q:"Why did Chinese “People’s Volunteers” enter the Korean War in October 1950?", options:[
-      {t:"The US-led UN Command had fought north toward China’s border", ok:true, why:"Right. As UN forces pushed toward the Chinese border, China entered the war, and the front later settled near the 38th parallel."},
-      {t:"South Korea had invaded China", why:"The war began when North Korea invaded the South on June 25, 1950."},
-      {t:"The armistice required China to send troops", why:"The armistice came in 1953 and stopped the fighting."},
-      {t:"The San Francisco Peace Treaty asked China to defend Korea", why:"Neither Chinese government took part in the San Francisco treaty (1951)."}
+      {t:"The US-led UN Command had fought north toward China’s border", ok:true, why:"UN forces were pushing toward the Chinese border, so China entered the war. Later, the front settled near the 38th parallel."},
+      {t:"South Korea had invaded China", why:"South Korea didn’t invade China. The war began when North Korea invaded the South on June 25, 1950."},
+      {t:"The armistice required China to send troops", why:"The armistice only came in 1953, and it stopped the fighting."},
+      {t:"The San Francisco Peace Treaty asked China to defend Korea", why:"Neither of the two Chinese governments took part in the San Francisco treaty (1951)."}
     ]},
     {id:"e4u1-q22", lesson:"e4u1-l9", level:2, q:"Which statement about the San Francisco Peace Treaty (1951) is accurate?", options:[
-      {t:"Neither Chinese government was invited to the conference", ok:true, why:"Right. The Soviet Union attended but refused to sign; Japan and 48 Allied nations signed."},
-      {t:"Every country that had fought against Japan signed it in the end", why:"China, the Soviet Union and others did not sign."},
-      {t:"It created NATO", why:"NATO was founded in 1949 by the North Atlantic Treaty."},
-      {t:"It ended US administration of Okinawa at once", why:"Okinawa stayed under US administration until 1972."}
+      {t:"Neither Chinese government was invited to the conference", ok:true, why:"The Soviet Union attended but refused to sign. Japan and 48 Allied nations signed."},
+      {t:"Every country that had fought against Japan signed it in the end", why:"China, the Soviet Union and some other countries didn’t sign it."},
+      {t:"It created NATO", why:"NATO was founded by a different treaty, the North Atlantic Treaty of 1949."},
+      {t:"It ended US administration of Okinawa at once", why:"The US administration of Okinawa went on until 1972."}
     ]},
     {id:"e4u1-q23", lesson:"e4u1-l9", level:3, q:"Kofi reads that the Vietnam War was “simply a proxy war between Moscow and Washington”. How would Odd Arne Westad’s work complicate this?", options:[
-      {t:"Vietnamese actors had their own aims and used superpower support", ok:true, why:"Right. Vietnamese communists and their opponents had aims such as independence and unification, and used outside support as much as they were used by it."},
-      {t:"Westad argues the superpowers had no real involvement in Vietnam", why:"He documents heavy superpower involvement; his point is that it wasn’t the whole story."},
-      {t:"Westad argues Moscow alone took every key decision", why:"That is the puppet picture Westad argues against."},
-      {t:"Westad argues the domino theory was proved right", why:"Westad’s argument is about local actors’ aims, not about the domino theory."}
+      {t:"Vietnamese actors had their own aims and used superpower support", ok:true, why:"Vietnamese communists and their opponents had aims such as independence and unification. They used support from outside as much as they were used by it."},
+      {t:"Westad argues the superpowers had no real involvement in Vietnam", why:"Westad does show that the superpowers were heavily involved. The point is that this wasn’t the whole story."},
+      {t:"Westad argues Moscow alone took every key decision", why:"Westad argues against this picture of Vietnam as a puppet."},
+      {t:"Westad argues the domino theory was proved right", why:"Westad writes about the aims of local actors, not about the domino theory."}
     ]},
     {id:"e4u1-q65", lesson:"e4u1-l9", level:1, q:"Who first described the “falling domino” idea for Southeast Asia, and when?", options:[
-      {t:"President Eisenhower, in April 1954", ok:true, why:"Right. He said that if one country fell to communism, its neighbors would follow."},
-      {t:"George Kennan, in 1947", why:"Kennan named containment, not the domino theory."},
-      {t:"Ho Chi Minh, in 1945", why:"Ho Chi Minh declared Vietnam’s independence; the domino idea was a US argument."},
-      {t:"Winston Churchill, in 1946", why:"Churchill’s 1946 image was the iron curtain in Europe."}
+      {t:"President Eisenhower, in April 1954", ok:true, why:"Eisenhower said that if one country fell to communism, its neighbors would follow."},
+      {t:"George Kennan, in 1947", why:"Kennan gave containment its name, but not the domino theory."},
+      {t:"Ho Chi Minh, in 1945", why:"Ho Chi Minh declared Vietnam’s independence. The domino idea was an argument from the US side."},
+      {t:"Winston Churchill, in 1946", why:"Churchill’s image from 1946 was the iron curtain in Europe."}
     ]},
     {id:"e4u1-q66", lesson:"e4u1-l9", level:3, q:"According to Victor Cha’s *Powerplay* (2016), why did Washington choose separate alliances in Asia instead of one NATO-style alliance?", options:[
-      {t:"To control its allies, so that they could not drag it into wars", ok:true, why:"Right. Cha calls this a “powerplay”. Others add that Japan’s former victims were reluctant to ally with Japan."},
-      {t:"Because Asian states refused all treaties with the United States", why:"Japan, South Korea, the Philippines, Australia, New Zealand and Thailand all had treaties with it."},
-      {t:"Because NATO already defended Asia", why:"NATO covers the North Atlantic area, not Asia."},
-      {t:"To give each Asian ally a veto over US policy", why:"Cha’s argument is the reverse: separate treaties gave Washington more control."}
+      {t:"To control its allies, so that they could not drag it into wars", ok:true, why:"Cha calls this a “powerplay”. Others add that Japan’s former victims didn’t want to ally with Japan."},
+      {t:"Because Asian states refused all treaties with the United States", why:"Japan, South Korea, the Philippines, Australia, New Zealand and Thailand all had treaties with the United States."},
+      {t:"Because NATO already defended Asia", why:"NATO covers the North Atlantic area, so it doesn’t defend Asia."},
+      {t:"To give each Asian ally a veto over US policy", why:"Cha argues the reverse. With separate treaties, Washington had more control."}
     ]},
     /* ---------- Lesson 8 · Détente and the end (e4u1-l10) ---------- */
     {id:"e4u1-q24", lesson:"e4u1-l10", level:2, q:"How did the Sino-Soviet split change Cold War diplomacy?", options:[
-      {t:"It turned a two-sided contest into a triangle", ok:true, why:"Right. The split let the United States open relations with China (Nixon’s 1972 visit)."},
-      {t:"It ended the Cold War in 1960", why:"The Cold War continued for three more decades."},
-      {t:"It made China and the Soviet Union allies again in 1972", why:"In 1972 China opened to the United States; the split continued."},
-      {t:"It led China to join the Warsaw Pact", why:"China never joined the Warsaw Pact, and the split pushed it further from Moscow."}
+      {t:"It turned a two-sided contest into a triangle", ok:true, why:"Because of the split, the United States could open relations with China, as Nixon did with the 1972 visit."},
+      {t:"It ended the Cold War in 1960", why:"The Cold War went on for three more decades."},
+      {t:"It made China and the Soviet Union allies again in 1972", why:"China opened to the United States in 1972, and the split with the Soviet Union continued."},
+      {t:"It led China to join the Warsaw Pact", why:"China never joined the Warsaw Pact, and the split pushed it further away from Moscow."}
     ]},
     {id:"e4u1-q25", lesson:"e4u1-l10", level:1, q:"Which pair belongs to the era of détente in the 1970s?", options:[
-      {t:"The SALT I and ABM agreements (1972) and the Helsinki Final Act (1975)", ok:true, why:"Right. Arms control and a European settlement with human rights promises."},
-      {t:"The Berlin blockade (1948) and the Korean War (1950)", why:"These were early Cold War crises, not détente."},
-      {t:"The Treaty of Versailles (1919) and the Kellogg–Briand Pact (1928)", why:"These belong to the period after the First World War."},
-      {t:"The Cuban Missile Crisis (1962) and the Soviet invasion of Afghanistan (1979)", why:"The 1962 crisis came before détente, and the 1979 invasion ended it."}
+      {t:"The SALT I and ABM agreements (1972) and the Helsinki Final Act (1975)", ok:true, why:"The first two were about arms control. The Helsinki Act was a European settlement that also promised human rights."},
+      {t:"The Berlin blockade (1948) and the Korean War (1950)", why:"These were crises early in the Cold War, long before détente."},
+      {t:"The Treaty of Versailles (1919) and the Kellogg–Briand Pact (1928)", why:"Both belong to the years after the First World War."},
+      {t:"The Cuban Missile Crisis (1962) and the Soviet invasion of Afghanistan (1979)", why:"The crisis of 1962 came before détente, and the invasion of 1979 ended it."}
     ]},
     {id:"e4u1-q26", lesson:"e4u1-l10", level:3, q:"Hana claims that “the Cold War ended in the same way everywhere in 1989–91.” Which evidence best challenges her?", options:[
-      {t:"China’s Communist Party kept power after crushing protests in June 1989", ok:true, why:"Right. In East Asia, communist parties kept power in China, Vietnam, Laos and North Korea, and Korea stayed divided."},
-      {t:"The Berlin Wall opened on November 9, 1989", why:"That supports the European story; it doesn’t challenge it."},
-      {t:"The Soviet Union broke up in December 1991", why:"That is part of the European ending, not evidence of a different ending."},
-      {t:"Germany reunified in 1990", why:"Also part of the European pattern."}
+      {t:"China’s Communist Party kept power after crushing protests in June 1989", ok:true, why:"In East Asia, communist parties kept power in China, Vietnam, Laos and North Korea. Korea also stayed divided."},
+      {t:"The Berlin Wall opened on November 9, 1989", why:"The Berlin Wall is part of the European story, so this supports Hana’s claim."},
+      {t:"The Soviet Union broke up in December 1991", why:"This is part of how the Cold War ended in Europe. Hana’s claim needs evidence of a different ending."},
+      {t:"Germany reunified in 1990", why:"Germany’s reunification also belongs to the European pattern, so it doesn’t challenge Hana."}
     ]},
     {id:"e4u1-q67", lesson:"e4u1-l10", level:1, q:"What did Gorbachev’s “glasnost” and “perestroika” mean?", options:[
-      {t:"Openness, with more freedom to speak, and restructuring of the economy and politics", ok:true, why:"Right. They were his reforms from the mid-1980s."},
-      {t:"Containment and détente", why:"Containment was a US strategy; détente was the relaxing of tension in the 1970s."},
-      {t:"Two new nuclear missiles", why:"They were reform programs, not weapons."},
-      {t:"China’s market reforms", why:"China’s reforms began under Deng Xiaoping in 1978; Vietnam’s were called Đổi Mới."}
+      {t:"Openness, with more freedom to speak, and restructuring of the economy and politics", ok:true, why:"These were the names of Gorbachev’s reforms from the mid-1980s."},
+      {t:"Containment and détente", why:"Containment was a US strategy, and détente was the time in the 1970s when tension relaxed."},
+      {t:"Two new nuclear missiles", why:"These words name programs of reform, not weapons."},
+      {t:"China’s market reforms", why:"China’s reforms began under Deng Xiaoping in 1978, and Vietnam’s were called Đổi Mới."}
     ]},
     {id:"e4u1-q68", lesson:"e4u1-l10", level:2, q:"A scholar argues: “The Soviet economy was falling so far behind that Gorbachev had little choice but to retreat.” Which kind of explanation is this?", options:[
-      {t:"Power: economic decline and overstretch", ok:true, why:"Right. This is the kind of argument Brooks and Wohlforth (2000) make."},
-      {t:"Ideas: “new thinking” changed how leaders saw the West", why:"That is Robert English’s emphasis, not economic decline."},
-      {t:"Rules and norms: the Helsinki promises strengthened reformers", why:"That is Daniel Thomas’s emphasis."},
-      {t:"People: mass protest in Eastern Europe", why:"The sentence is about economic decline, not protest."}
+      {t:"Power: economic decline and overstretch", ok:true, why:"Brooks and Wohlforth (2000) make this kind of argument."},
+      {t:"Ideas: “new thinking” changed how leaders saw the West", why:"Robert English puts the emphasis on ideas. This scholar is talking about economic decline."},
+      {t:"Rules and norms: the Helsinki promises strengthened reformers", why:"Daniel Thomas puts the emphasis on the Helsinki promises. This scholar doesn’t mention them."},
+      {t:"People: mass protest in Eastern Europe", why:"The scholar’s sentence is about economic decline and doesn’t mention protest."}
     ]},
     {id:"e4u1-q69", lesson:"e4u1-l10", level:1, q:"What happened in Beijing on June 4, 1989?", options:[
-      {t:"Troops crushed the protests in and around Tiananmen Square", ok:true, why:"Right. The Communist Party kept power. It was the same day as Poland’s first partly free elections."},
-      {t:"China held its first free elections", why:"China held no such elections; the protests were crushed."},
-      {t:"Nixon visited Beijing", why:"Nixon visited in February 1972."},
-      {t:"Chinese and Soviet troops clashed on the frozen Ussuri River border", why:"That border clash was in March 1969."}
+      {t:"Troops crushed the protests in and around Tiananmen Square", ok:true, why:"The Communist Party kept its power. On the same day, Poland held its first partly free elections."},
+      {t:"China held its first free elections", why:"China didn’t hold any such elections, and the protests were crushed."},
+      {t:"Nixon visited Beijing", why:"Nixon’s visit was much earlier, in February 1972."},
+      {t:"Chinese and Soviet troops clashed on the frozen Ussuri River border", why:"Those troops clashed much earlier, in March 1969."}
     ]},
     /* ---------- Lesson 9 · Decolonization (e4u1-l4) ---------- */
     {id:"e4u1-q28", lesson:"e4u1-l4", level:2, q:"How should you report the number of people killed in the partition of India in 1947?", options:[
-      {t:"As a range, about 200,000 to 2 million, with its sources", ok:true, why:"Right. Records are poor and sources disagree, so reporting the range and the historians who give it is the honest way."},
-      {t:"As exactly 1 million, since that is about the middle of the range", why:"A single precise figure suggests a certainty the evidence doesn’t support."},
-      {t:"As “very few”, since partition was peaceful", why:"Partition involved mass violence and displaced 12 to 20 million people."},
-      {t:"As unknowable, so it shouldn’t be mentioned", why:"Scale matters to the history; a sourced range is the right way to show it."}
+      {t:"As a range, about 200,000 to 2 million, with its sources", ok:true, why:"The records are poor and the sources disagree. So the fair way is to report the range and name the historians who give it."},
+      {t:"As exactly 1 million, since that is about the middle of the range", why:"If you give one precise figure, you suggest a certainty that the evidence doesn’t support."},
+      {t:"As “very few”, since partition was peaceful", why:"Partition came with mass violence, and it displaced 12 to 20 million people."},
+      {t:"As unknowable, so it shouldn’t be mentioned", why:"The scale is important for understanding this history, and you can show it with a range that has sources."}
     ]},
     {id:"e4u1-q36", lesson:"e4u1-l4", level:2, q:"Which describes Indonesia’s path to independence?", options:[
-      {t:"Proclaimed in 1945, won in 1949 after four years of war and diplomacy", ok:true, why:"Right. Independence was proclaimed on August 17, 1945, and the Netherlands transferred sovereignty in December 1949, under UN and US pressure."},
-      {t:"The Netherlands granted independence peacefully in 1945", why:"The Netherlands fought to return and launched two large military offensives."},
-      {t:"Indonesia became independent in 1960, the Year of Africa", why:"1960 was the Year of Africa; Indonesia’s independence came earlier."},
-      {t:"Indonesia was divided along religious lines in 1947", why:"That describes British India."}
+      {t:"Proclaimed in 1945, won in 1949 after four years of war and diplomacy", ok:true, why:"Indonesia proclaimed its independence on August 17, 1945. The Netherlands transferred sovereignty in December 1949, under pressure from the UN and the US."},
+      {t:"The Netherlands granted independence peacefully in 1945", why:"The Netherlands fought to return, and it launched two large military offensives."},
+      {t:"Indonesia became independent in 1960, the Year of Africa", why:"The Year of Africa was 1960, but Indonesia became independent earlier."},
+      {t:"Indonesia was divided along religious lines in 1947", why:"This is what happened to British India."}
     ]},
     {id:"e4u1-q70", lesson:"e4u1-l4", level:1, q:"What did UN General Assembly resolution 1514 (December 1960) declare?", options:[
-      {t:"That all peoples have the right to self-determination", ok:true, why:"Right. It made the end of colonial rule a UN principle."},
-      {t:"That the Cold War was over", why:"The Cold War lasted until 1991; resolution 1514 was about the right to self-determination."},
-      {t:"That Europe’s empires could keep their colonies until the people were ready", why:"It declared the opposite: a right to self-determination."},
-      {t:"That India should be partitioned", why:"Partition happened in 1947, by British decision."}
+      {t:"That all peoples have the right to self-determination", ok:true, why:"With this resolution, the end of colonial rule became a UN principle."},
+      {t:"That the Cold War was over", why:"The Cold War lasted until 1991. Resolution 1514 was about self-determination."},
+      {t:"That Europe’s empires could keep their colonies until the people were ready", why:"The resolution declared the opposite. It said that peoples have a right to self-determination."},
+      {t:"That India should be partitioned", why:"The partition of India was a British decision, and it happened in 1947."}
     ]},
     {id:"e4u1-q71", lesson:"e4u1-l4", level:2, q:"Which statement about Kenya’s path to independence is accurate?", options:[
-      {t:"Britain fought the Mau Mau rising with mass detention camps", ok:true, why:"Right. In 2013 the British government expressed regret for the torture of detainees and agreed to pay compensation. Kenya’s path included a violent war (1952–60) as well as negotiation."},
-      {t:"Kenya was one of the two African states free of colonial rule in 1914", why:"Those were Ethiopia and Liberia; Kenya was a British colony."},
-      {t:"Kenya became independent in 1957, before Ghana", why:"Ghana (1957) was one of the first in sub-Saharan Africa; Kenya became independent in 1963."},
-      {t:"Kenya was ruled by Portugal until 1975", why:"Kenya was British; Portugal’s colonies included Angola and Mozambique."}
+      {t:"Britain fought the Mau Mau rising with mass detention camps", ok:true, why:"In 2013, the British government expressed regret that detainees had been tortured, and it agreed to pay compensation. Kenya’s path included a violent war (1952–60) as well as negotiation."},
+      {t:"Kenya was one of the two African states free of colonial rule in 1914", why:"Those two states were Ethiopia and Liberia. Kenya was a British colony."},
+      {t:"Kenya became independent in 1957, before Ghana", why:"Ghana (1957) was one of the first countries in sub-Saharan Africa to become independent. Kenya followed in 1963."},
+      {t:"Kenya was ruled by Portugal until 1975", why:"Kenya was a British colony. Portugal’s colonies included Angola and Mozambique."}
     ]},
     {id:"e4u1-q72", lesson:"e4u1-l4", level:3, q:"Wei asks why Algeria’s independence came through war while the Gold Coast’s (Ghana’s) was negotiated. Which hypothesis does the lesson’s comparison suggest?", options:[
-      {t:"Where the colonial power had many settlers and treated the colony as home territory, independence came through war", ok:true, why:"Right. France treated Algeria as part of France, with many settlers. Two cases only suggest this; more cases would test it."},
-      {t:"Ghana had no nationalist movement, so Britain simply left", why:"Nkrumah’s mass party won 34 of 38 elected seats in 1951; negotiation followed pressure."},
-      {t:"Algeria was too small for France to care about", why:"France cared a great deal: it treated Algeria as part of France itself."},
-      {t:"Two cases prove a general law about all colonies", why:"Two cases can only suggest a hypothesis, not prove a law."}
+      {t:"Where the colonial power had many settlers and treated the colony as home territory, independence came through war", ok:true, why:"France treated Algeria as part of France, and many settlers lived there. Two cases only suggest this idea, and you’d need more cases to test it."},
+      {t:"Ghana had no nationalist movement, so Britain simply left", why:"Nkrumah’s mass party won 34 of the 38 elected seats in 1951. Britain negotiated because it was under pressure."},
+      {t:"Algeria was too small for France to care about", why:"France cared a great deal about Algeria and treated it as part of France itself."},
+      {t:"Two cases prove a general law about all colonies", why:"Two cases can suggest a hypothesis, but they can’t prove a law."}
     ]},
     {id:"e4u1-q73", lesson:"e4u1-l4", level:2, q:"After 1945 Britain, deep in debt, decided to leave India quickly. Which explanation of the end of empire does this fact support most directly?", options:[
-      {t:"European exhaustion", ok:true, why:"Right. Debt and rebuilding at home made holding empire costly, though Indian nationalism also forced the pace."},
-      {t:"New norms at the UN", why:"Resolution 1514 came in 1960. This fact is about Britain’s own weakness."},
-      {t:"Cold War pressures", why:"This fact is about Britain’s finances, not superpower competition."},
-      {t:"The standard of civilization", why:"That was a test from around 1900 for recognizing states, not an explanation of decolonization."}
+      {t:"European exhaustion", ok:true, why:"Britain was in debt and had to rebuild at home, so it was costly to hold an empire. Indian nationalism also forced the pace."},
+      {t:"New norms at the UN", why:"Resolution 1514 only came in 1960, and the fact in the question is about Britain’s own weakness."},
+      {t:"Cold War pressures", why:"The fact in the question is about Britain’s finances. It doesn’t mention the superpowers."},
+      {t:"The standard of civilization", why:"This was a test from around 1900 for recognizing states. It doesn’t explain why empires ended."}
     ]},
     /* ---------- Lesson 10 · The Third World project (e4u1-l11) ---------- */
     {id:"e4u1-q29", lesson:"e4u1-l11", level:1, q:"What was the Bandung Conference?", options:[
-      {t:"A 1955 meeting in Indonesia of 29 Asian and African governments", ok:true, why:"Right. It called for cooperation, self-determination and an end to racial discrimination."},
-      {t:"The first summit of the Non-Aligned Movement in 1961", why:"That was in Belgrade."},
-      {t:"A 1919 peace conference", why:"The 1919 conference was in Paris."},
-      {t:"The UN special session that called for a New International Economic Order", why:"That was in New York in 1974."}
+      {t:"A 1955 meeting in Indonesia of 29 Asian and African governments", ok:true, why:"The conference called for cooperation, self-determination and an end to racial discrimination."},
+      {t:"The first summit of the Non-Aligned Movement in 1961", why:"That summit was held in Belgrade."},
+      {t:"A 1919 peace conference", why:"The peace conference of 1919 was in Paris."},
+      {t:"The UN special session that called for a New International Economic Order", why:"That session took place in New York in 1974."}
     ]},
     {id:"e4u1-q30", lesson:"e4u1-l11", level:1, q:"Where and when did the first summit of the Non-Aligned Movement take place?", options:[
-      {t:"Belgrade, September 1961", ok:true, why:"Right. Leaders of 25 countries attended."},
-      {t:"Bandung, April 1955", why:"Bandung was an Asian-African conference that came before the movement."},
-      {t:"San Francisco, 1951", why:"That was the peace conference with Japan."},
+      {t:"Belgrade, September 1961", ok:true, why:"The leaders of 25 countries attended the summit."},
+      {t:"Bandung, April 1955", why:"Bandung was a conference of Asian and African states, and it came before the movement."},
+      {t:"San Francisco, 1951", why:"The conference in San Francisco made peace with Japan."},
       {t:"Geneva, 1954", why:"The 1954 Geneva conference dealt with Korea and Indochina."}
     ]},
     {id:"e4u1-q31", lesson:"e4u1-l11", level:3, q:"Oluwaseun argues: “Non-aligned states were passive bystanders in the Cold War.” Which response is best supported?", options:[
-      {t:"They campaigned actively against colonialism and racism", ok:true, why:"Right. They also campaigned for disarmament and for a new economic order through the UN, the G77 and UNCTAD. Non-alignment meant choosing one’s own course, not passivity."},
-      {t:"Agreed: they stayed out of the UN and world politics altogether", why:"They used the UN General Assembly heavily, for example resolution 1514 and the NIEO."},
-      {t:"Agreed: they refused all contact with both superpowers", why:"Non-aligned states dealt with both superpowers; they refused to join either bloc."},
-      {t:"They all joined NATO in secret", why:"Non-aligned states stayed outside both blocs; there is no evidence of secret membership."}
+      {t:"They campaigned actively against colonialism and racism", ok:true, why:"They also campaigned for disarmament and for a new economic order, through the UN, the G77 and UNCTAD. A non-aligned state chose its own course, but it wasn’t passive."},
+      {t:"Agreed: they stayed out of the UN and world politics altogether", why:"They used the UN General Assembly a lot, for example for resolution 1514 and the NIEO."},
+      {t:"Agreed: they refused all contact with both superpowers", why:"Non-aligned states did deal with both superpowers. They only refused to join either bloc."},
+      {t:"They all joined NATO in secret", why:"Non-aligned states stayed outside both blocs, and there’s no evidence of any secret membership."}
     ]},
     {id:"e4u1-q32", lesson:"e4u1-l11", level:2, q:"Which demand was central to the New International Economic Order (1974)?", options:[
-      {t:"Permanent sovereignty over natural resources", ok:true, why:"Right. It included the right to nationalize foreign-owned mines and plantations, along with fairer prices for raw materials and more voice in the IMF and World Bank."},
-      {t:"Privatizing state companies and opening markets to foreign firms", why:"That was a feature of later structural adjustment, the opposite direction."},
-      {t:"A military alliance against the Soviet Union", why:"The NIEO was an economic program, not a military alliance."},
-      {t:"Handing developing countries’ mines to multinational companies", why:"The NIEO asked for the opposite: national control and rules for multinationals."}
+      {t:"Permanent sovereignty over natural resources", ok:true, why:"This included the right to nationalize mines and plantations that foreigners owned. The NIEO also asked for fairer prices for raw materials and more voice in the IMF and World Bank."},
+      {t:"Privatizing state companies and opening markets to foreign firms", why:"This was part of structural adjustment, which came later and went in the opposite direction."},
+      {t:"A military alliance against the Soviet Union", why:"The NIEO was an economic program and had no military side."},
+      {t:"Handing developing countries’ mines to multinational companies", why:"The NIEO asked for the opposite. It wanted national control and rules for multinationals."}
     ]},
     {id:"e4u1-q33", lesson:"e4u1-l11", level:2, q:"A student writes: “The NIEO failed because developing countries voted against their own resolution.” What is the best correction?", options:[
-      {t:"Developing countries led it; it failed because Assembly resolutions are not binding, industrial economies opposed it, and the 1982 debt crisis pushed states toward structural adjustment", ok:true, why:"Right. Legal form, power and economic crisis all worked against it."},
-      {t:"The student is right: the G77 opposed the NIEO", why:"The G77 pushed the NIEO; it did not oppose it."},
-      {t:"It failed because the Security Council vetoed it", why:"It was a General Assembly declaration; the Security Council didn’t vote on it."},
-      {t:"It didn’t fail: all its demands were carried out by 1975", why:"Most of its demands were never carried out."}
+      {t:"Developing countries led it; it failed because Assembly resolutions are not binding, industrial economies opposed it, and the 1982 debt crisis pushed states toward structural adjustment", ok:true, why:"The resolution wasn’t binding, the industrial economies had more power, and then the debt crisis came. All three worked against the NIEO."},
+      {t:"The student is right: the G77 opposed the NIEO", why:"The G77 didn’t oppose the NIEO. It pushed for it."},
+      {t:"It failed because the Security Council vetoed it", why:"The NIEO was a declaration of the General Assembly, so the Security Council didn’t vote on it."},
+      {t:"It didn’t fail: all its demands were carried out by 1975", why:"Most of the NIEO’s demands were never carried out."}
     ]},
     {id:"e4u1-q34", lesson:"e4u1-l11", level:1, q:"Who coined the term “developmental state”, and for which country?", options:[
-      {t:"Chalmers Johnson, for Japan", ok:true, why:"Right. He coined it in *MITI and the Japanese Miracle* (1982). The term was then applied to South Korea, Taiwan and others."},
-      {t:"Raúl Prebisch, for Argentina", why:"Prebisch is linked to the terms-of-trade argument and UNCTAD, not this term."},
-      {t:"Paul Krugman, for the Soviet Union", why:"Krugman’s 1994 essay questioned the East Asian “miracle”; he didn’t coin this term."},
-      {t:"Alfred Sauvy, for France", why:"Sauvy coined “Third World”."}
+      {t:"Chalmers Johnson, for Japan", ok:true, why:"Johnson coined it in *MITI and the Japanese Miracle* (1982). Later, the term was also used for South Korea, Taiwan and others."},
+      {t:"Raúl Prebisch, for Argentina", why:"Prebisch is known for the terms-of-trade argument and for UNCTAD, not for this term."},
+      {t:"Paul Krugman, for the Soviet Union", why:"In a 1994 essay, Krugman questioned the East Asian “miracle”, but the term isn’t his."},
+      {t:"Alfred Sauvy, for France", why:"Sauvy coined a different term, “Third World”."}
     ]},
     {id:"e4u1-q35", lesson:"e4u1-l11", level:3, q:"A government wants to copy what Alice Amsden and Robert Wade saw as the key to South Korea’s and Taiwan’s growth. Which policy fits their account best?", options:[
-      {t:"Tying cheap credit to export targets", ok:true, why:"Right. The state steered cheap credit to chosen industries and demanded export results in return."},
-      {t:"Removing all state involvement in the economy at once", why:"That is closer to a pure free-market view, which they rejected."},
-      {t:"Closing the economy to all exports", why:"East Asian states pushed firms into export markets."},
-      {t:"Relying only on more workers and machines", why:"That is Krugman’s description of what happened, not a policy Amsden and Wade recommended."}
+      {t:"Tying cheap credit to export targets", ok:true, why:"The state steered cheap credit to chosen industries, and it demanded export results in return."},
+      {t:"Removing all state involvement in the economy at once", why:"This is closer to a pure free-market view, which Amsden and Wade rejected."},
+      {t:"Closing the economy to all exports", why:"East Asian states did the opposite and pushed firms into export markets."},
+      {t:"Relying only on more workers and machines", why:"Krugman said that this is what happened. Amsden and Wade didn’t recommend it as a policy."}
     ]},
     /* ---------- Lesson 11 · After 1991 (e4u1-l5) ---------- */
     {id:"e4u1-q37", lesson:"e4u1-l5", level:1, q:"What did Charles Krauthammer mean by the “unipolar moment”?", options:[
-      {t:"A period after the Cold War with only one superpower, the United States", ok:true, why:"Right. He used the phrase in *Foreign Affairs* in 1990/91."},
-      {t:"A moment in the 1990s when all states agreed on one ideology of government", why:"That is closer to Fukuyama’s argument about ideas."},
-      {t:"The founding of the United Nations", why:"The UN was founded in 1945, in a very different distribution of power."},
-      {t:"The Cuban Missile Crisis of 1962", why:"That crisis happened in a world with two superpowers."}
+      {t:"A period after the Cold War with only one superpower, the United States", ok:true, why:"Krauthammer used this phrase in *Foreign Affairs* in 1990/91."},
+      {t:"A moment in the 1990s when all states agreed on one ideology of government", why:"This is closer to what Fukuyama argued about ideas."},
+      {t:"The founding of the United Nations", why:"The UN was founded in 1945, when power was distributed very differently."},
+      {t:"The Cuban Missile Crisis of 1962", why:"In 1962, the world still had two superpowers."}
     ]},
     {id:"e4u1-q38", lesson:"e4u1-l5", level:2, q:"Which statement about Huntington’s “clash of civilizations” is accurate?", options:[
-      {t:"It predicted conflict along the borders between civilizations", ok:true, why:"Right. Critics such as Edward Said attacked its picture of civilizations as solid blocks, and quantitative studies found little support. It remains influential and heavily criticized."},
-      {t:"It argued that liberal democracy had no serious rivals left as an idea", why:"That was Fukuyama’s argument."},
-      {t:"It was a UN resolution", why:"It was an article (1993) and a book (1996) by a scholar."},
-      {t:"Scholars almost all accept it", why:"It is one of the most criticized arguments of the period."}
+      {t:"It predicted conflict along the borders between civilizations", ok:true, why:"Critics such as Edward Said attacked the way it pictures civilizations as solid blocks, and quantitative studies found little support for it. The idea is still influential, and it’s still heavily criticized."},
+      {t:"It argued that liberal democracy had no serious rivals left as an idea", why:"Fukuyama argued this, not Huntington."},
+      {t:"It was a UN resolution", why:"It wasn’t a resolution. A scholar wrote it as an article (1993) and then as a book (1996)."},
+      {t:"Scholars almost all accept it", why:"Scholars have criticized it a lot. It’s one of the most criticized arguments of the period."}
     ]},
     {id:"e4u1-q39", lesson:"e4u1-l5", level:3, q:"Ana writes: “Huntington argued that liberal democracy had defeated all its rivals.” What is the best feedback?", options:[
-      {t:"That is Fukuyama’s argument; Huntington predicted clashes of civilizations", ok:true, why:"Right. Keep the two apart: Fukuyama wrote about the contest of ideas, Huntington about cultural fault lines."},
-      {t:"Correct: Huntington and Fukuyama made the same argument about liberal democracy", why:"Huntington wrote partly as a reply to Fukuyama; their arguments differ."},
-      {t:"Huntington argued that history had literally stopped", why:"Neither author claimed events would stop."},
-      {t:"Huntington wrote about unequal treaties in China", why:"His argument was about civilizations after the Cold War."}
+      {t:"That is Fukuyama’s argument; Huntington predicted clashes of civilizations", ok:true, why:"It’s easy to confuse the two. Fukuyama wrote about the contest of ideas, and Huntington wrote about cultural fault lines."},
+      {t:"Correct: Huntington and Fukuyama made the same argument about liberal democracy", why:"Their arguments are different. Huntington wrote partly as a reply to Fukuyama."},
+      {t:"Huntington argued that history had literally stopped", why:"Neither Huntington nor Fukuyama claimed that events would stop."},
+      {t:"Huntington wrote about unequal treaties in China", why:"Huntington wrote about civilizations after the Cold War."}
     ]},
     {id:"e4u1-q40", lesson:"e4u1-l5", level:2, q:"According to Dani Rodrik’s trilemma, why can’t a country have hyperglobalization, democratic politics and national sovereignty all at once?", options:[
-      {t:"Deep integration moves rule-making to markets or above the nation-state", ok:true, why:"Right. Rules made by markets narrow what voters can choose, and rules made above the nation-state limit sovereignty. So a country can keep any two of the three goals, but must give up the third."},
-      {t:"Because democracy is impossible in any country that trades", why:"Rodrik’s point is about deep integration, not ordinary trade; democracies trade all the time."},
-      {t:"Because national sovereignty ended in 1991", why:"States remain sovereign; the trilemma is about trade-offs, not an ending."},
-      {t:"Because any two of the three goals already cancel each other out completely", why:"Rodrik says any two can be combined; it is all three together that cannot."}
+      {t:"Deep integration moves rule-making to markets or above the nation-state", ok:true, why:"When markets make the rules, voters have fewer choices. When rules are made above the nation-state, sovereignty is limited. So a country can keep any two of the three goals, but it must give up the third."},
+      {t:"Because democracy is impossible in any country that trades", why:"Rodrik is talking about deep integration, not ordinary trade. Democracies trade all the time."},
+      {t:"Because national sovereignty ended in 1991", why:"States are still sovereign. The trilemma describes trade-offs and doesn’t say that sovereignty ended."},
+      {t:"Because any two of the three goals already cancel each other out completely", why:"Rodrik says that a country can combine any two of the goals. It just can’t have all three together."}
     ]},
     {id:"e4u1-q41", lesson:"e4u1-l5", level:1, q:"Where and when did the Asian financial crisis begin?", options:[
-      {t:"Thailand, July 1997, when its currency collapsed", ok:true, why:"Right. It spread to Indonesia, South Korea, Malaysia and beyond."},
-      {t:"The United States, September 2008", why:"That was the global financial crisis."},
-      {t:"Mexico, August 1982", why:"That began the debt crisis in Latin America and Africa."},
-      {t:"New York, October 1929", why:"That was the Wall Street crash."}
+      {t:"Thailand, July 1997, when its currency collapsed", ok:true, why:"From there, it spread to Indonesia, South Korea, Malaysia and beyond."},
+      {t:"The United States, September 2008", why:"This was the global financial crisis, which came about ten years after the Asian one."},
+      {t:"Mexico, August 1982", why:"The debt crisis in Latin America and Africa began there."},
+      {t:"New York, October 1929", why:"This is where and when Wall Street crashed."}
     ]},
     {id:"e4u1-q74", lesson:"e4u1-l5", level:2, q:"What was Joseph Stiglitz’s criticism in *Globalization and Its Discontents* (2002)?", options:[
-      {t:"The IMF’s strict conditions in the Asian crisis made things worse", ok:true, why:"Right. Stiglitz, a former World Bank chief economist, attacked the IMF’s approach."},
-      {t:"Asian governments should have joined the WTO sooner", why:"His criticism was aimed at the IMF’s crisis lending, not WTO membership."},
-      {t:"Globalization had no costs at all", why:"He argued the opposite: globalization was being managed badly."},
-      {t:"Civilizations would clash along religious lines", why:"That is Huntington’s argument."}
+      {t:"The IMF’s strict conditions in the Asian crisis made things worse", ok:true, why:"Stiglitz, who had been chief economist of the World Bank, attacked the way the IMF acted."},
+      {t:"Asian governments should have joined the WTO sooner", why:"Stiglitz criticized how the IMF lent money in the crisis. The book’s criticism wasn’t about joining the WTO."},
+      {t:"Globalization had no costs at all", why:"Stiglitz argued the opposite, that globalization was being managed badly."},
+      {t:"Civilizations would clash along religious lines", why:"Huntington made this argument, not Stiglitz."}
     ]},
     /* ---------- Lesson 12 · 2001–2026 (e4u1-l12) ---------- */
     {id:"e4u1-q42", lesson:"e4u1-l12", level:2, q:"How did the 2008 financial crisis change global economic governance?", options:[
-      {t:"G20 leaders began meeting as the top economic forum", ok:true, why:"Right. G20 leaders met from 2008 and in 2009 named the G20 the premier forum for international economic cooperation, giving rising economies a seat at the top table."},
-      {t:"The IMF was abolished and its lending passed to the G20", why:"The IMF continued and lent heavily during the crisis."},
-      {t:"The WTO was founded", why:"The WTO opened in 1995."},
-      {t:"The Bretton Woods conference was held", why:"Bretton Woods met in 1944."}
+      {t:"G20 leaders began meeting as the top economic forum", ok:true, why:"G20 leaders met from 2008. In 2009, they named the G20 the premier forum for international economic cooperation, so rising economies now had a seat at the top table."},
+      {t:"The IMF was abolished and its lending passed to the G20", why:"The IMF still existed after the crisis, and it lent heavily while the crisis lasted."},
+      {t:"The WTO was founded", why:"The WTO is older than that. It opened in 1995."},
+      {t:"The Bretton Woods conference was held", why:"The Bretton Woods conference was much earlier, in 1944."}
     ]},
     {id:"e4u1-q43", lesson:"e4u1-l12", level:3, q:"Priya wants to test Ikenberry’s view that the order is resilient, after the US left the WHO in January 2026. Which evidence would help most?", options:[
-      {t:"Whether other members raise their funding and reform the WHO, so it keeps working", ok:true, why:"Right. Ikenberry expects institutions to adapt because others still gain from them; this evidence tests that."},
-      {t:"Whether newspapers call the order “dead”", why:"Headlines are opinions, not evidence about how the institution works."},
-      {t:"Whether the US government gave a reason for leaving", why:"A stated reason doesn’t show whether the WHO adapts after a member leaves."},
-      {t:"Whether the WHO was founded before or after 1945", why:"Its founding date doesn’t test whether it can adapt now."}
+      {t:"Whether other members raise their funding and reform the WHO, so it keeps working", ok:true, why:"Ikenberry expects institutions to adapt, because the other members still gain from them. With this evidence, Priya can test that."},
+      {t:"Whether newspapers call the order “dead”", why:"A headline is an opinion. It doesn’t show how the institution works."},
+      {t:"Whether the US government gave a reason for leaving", why:"Even if the US gave a reason, that wouldn’t show whether the WHO adapts after a member leaves."},
+      {t:"Whether the WHO was founded before or after 1945", why:"The founding date doesn’t show whether the WHO can adapt now."}
     ]},
     {id:"e4u1-q44", lesson:"e4u1-l12", level:2, q:"What happened to NATO’s Article 5 after the attacks of September 11, 2001?", options:[
-      {t:"NATO invoked it for the first time in its history", ok:true, why:"Right. Allies treated the attack on the United States as an attack on all."},
-      {t:"NATO abolished it", why:"Article 5 remains the core of the North Atlantic Treaty."},
-      {t:"The UN Security Council vetoed it", why:"Article 5 is part of NATO’s treaty, not a UN decision."},
-      {t:"It was used to authorize the invasion of Iraq in 2003", why:"Article 5 was invoked after 9/11; the Iraq invasion had no new Security Council authorization and was not an Article 5 action."}
+      {t:"NATO invoked it for the first time in its history", ok:true, why:"The allies treated the attack on the United States as an attack on all of them."},
+      {t:"NATO abolished it", why:"Article 5 still exists. It remains the core of the North Atlantic Treaty."},
+      {t:"The UN Security Council vetoed it", why:"Article 5 is part of NATO’s own treaty, so the Security Council doesn’t decide on it."},
+      {t:"It was used to authorize the invasion of Iraq in 2003", why:"Article 5 was invoked after 9/11. The invasion of Iraq was not an Article 5 action, and it had no new authorization from the Security Council."}
     ]},
     {id:"e4u1-q45", lesson:"e4u1-l12", level:3, q:"Suppose a headline says: “China is now the world’s biggest economy.” Another says the United States is. Before deciding, what should Tomás check first?", options:[
-      {t:"How GDP was measured, which source and which year", ok:true, why:"Right. Market exchange rates and purchasing power rank countries differently, so both headlines can be accurate for their own measure."},
-      {t:"Which country has more people", why:"Population is not the size of an economy."},
-      {t:"Which headline appeared first", why:"Being first doesn’t make a headline more accurate."},
-      {t:"Which country exports more", why:"Exports are only one part of an economy; the headlines are about GDP."}
+      {t:"How GDP was measured, which source and which year", ok:true, why:"Countries rank differently when you use market exchange rates and when you use purchasing power. So both headlines can be accurate for their own measure."},
+      {t:"Which country has more people", why:"The number of people doesn’t tell you the size of the economy."},
+      {t:"Which headline appeared first", why:"A headline isn’t more accurate because it appeared first."},
+      {t:"Which country exports more", why:"Exports are only one part of an economy, and the headlines are about GDP."}
     ]},
     {id:"e4u1-q75", lesson:"e4u1-l12", level:2, q:"Why is the label “war on terror” itself debated?", options:[
-      {t:"Critics said war can’t be waged on a tactic, and the label justified torture", ok:true, why:"Right. Critics also said it was used to justify detention without trial. Supporters used it for a fight against groups that had attacked them; critics questioned the frame."},
-      {t:"Because no attacks took place on September 11, 2001", why:"Nearly 3,000 people were killed in the attacks."},
-      {t:"Because the UN Security Council banned the phrase", why:"No such ban exists; the debate is among governments and scholars."},
-      {t:"Because the attacks of September 11 were carried out by a foreign state’s regular army", why:"The 9/11 attacks were carried out by al-Qaeda, a non-state group."}
+      {t:"Critics said war can’t be waged on a tactic, and the label justified torture", ok:true, why:"Critics also said that the label was used to justify detention without trial. Supporters used it for a fight against groups that had attacked them."},
+      {t:"Because no attacks took place on September 11, 2001", why:"The attacks did take place, and nearly 3,000 people were killed."},
+      {t:"Because the UN Security Council banned the phrase", why:"The Security Council never banned it. Governments and scholars debate the phrase."},
+      {t:"Because the attacks of September 11 were carried out by a foreign state’s regular army", why:"Al-Qaeda carried out the attacks, and it’s a non-state group."}
     ]},
     {id:"e4u1-q76", lesson:"e4u1-l12", level:2, q:"Indian leaders describe their foreign policy as “strategic autonomy”. What does this mean, and where are its roots?", options:[
-      {t:"Working with many partners without joining blocs; roots in non-alignment", ok:true, why:"Right. Like the Non-Aligned Movement of 1961, it stresses choosing one’s own course."},
-      {t:"Joining NATO as a full member", why:"India is not a NATO member; strategic autonomy means avoiding blocs."},
-      {t:"Refusing all trade and investment links with other countries, to stay self-reliant", why:"India trades widely; the idea is about alignments, not trade."},
-      {t:"Following the Soviet Union in all foreign policy", why:"The Soviet Union ended in 1991; strategic autonomy means independence from any bloc."}
+      {t:"Working with many partners without joining blocs; roots in non-alignment", ok:true, why:"Like the Non-Aligned Movement of 1961, India’s leaders stress that a country should choose its own course."},
+      {t:"Joining NATO as a full member", why:"India isn’t a member of NATO, and strategic autonomy means that it avoids blocs."},
+      {t:"Refusing all trade and investment links with other countries, to stay self-reliant", why:"India trades widely with other countries. The idea is about joining blocs, not about trade."},
+      {t:"Following the Soviet Union in all foreign policy", why:"The Soviet Union ended in 1991, and strategic autonomy means staying independent of any bloc."}
     ]}
   ]
 });

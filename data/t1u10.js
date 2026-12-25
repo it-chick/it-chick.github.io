@@ -287,19 +287,19 @@ ICA.addUnit({
       {
        "t": "A short document or PDF written in full sentences",
        "ok": true,
-       "why": "Nobody will be there to explain the slides. Slides for a talk rely on the speaker. A reading deck needs complete explanations, which a document does better."
+       "why": "Staff will read this alone, so nobody will be there to explain the slides. Slides for a talk rely on the speaker. A document can hold the complete explanations that readers need."
       },
       {
        "t": "Normal presentation slides with one word per slide, so it looks modern",
-       "why": "Without a speaker, single-word slides leave readers guessing what they mean."
+       "why": "There’s no speaker to explain them, so readers would have to guess what the single words mean."
       },
       {
        "t": "Slides with the full text in tiny type",
-       "why": "That is a document squeezed onto slides, and tiny type is hard to read, especially on phones."
+       "why": "Full text on slides is really a document squeezed into the wrong shape. Tiny type is also hard to read, especially on phones."
       },
       {
        "t": "A video of the slides with music and no narration",
-       "why": "Music adds nothing to understanding a policy, and there is still no explanation."
+       "why": "Music doesn’t help anyone understand a policy, and the staff still wouldn’t get an explanation."
       }
      ],
      "after": 1
@@ -341,19 +341,19 @@ ICA.addUnit({
       {
        "t": "“They know the old form well. They care about saving time.”",
        "ok": true,
-       "why": "This tells him what to skip (the basics they know) and what to stress (what changes and how it saves time)."
+       "why": "Now Kenji knows what he can skip (the basics they already know) and what to stress (what changes, and how it saves time)."
       },
       {
        "t": "“Audience: managers.”",
-       "why": "True, but too thin to plan with. What do they know, and what do they care about?"
+       "why": "“Managers” is true, but it’s too little to plan with. What do they know already, and what do they care about?"
       },
       {
        "t": "“I want to use the blue theme.”",
-       "why": "That is a design choice, not something about the audience. Design comes much later."
+       "why": "The theme is a design choice, and it tells Kenji nothing about his audience. Design comes much later."
       },
       {
        "t": "“The form has 14 fields.”",
-       "why": "A fact about the topic, not the audience. It doesn’t say what these managers need from the talk."
+       "why": "The number of fields is a fact about the form. It doesn’t tell Kenji what these managers need from the talk."
       }
      ]
     },
@@ -624,19 +624,19 @@ ICA.addUnit({
       {
        "t": "Instructional, structured step by step, with practice",
        "ok": true,
-       "why": "The audience needs to be able to *do* something afterward. A step-by-step structure matches how they will use the app."
+       "why": "After the training, the volunteers need to be able to *do* something. Going step by step matches how they’ll use the app."
       },
       {
        "t": "Inspirational, built around a moving story",
-       "why": "A story might open the session well, but the purpose is a skill. Without the steps, they won’t be able to use the app."
+       "why": "A story might open the session well, but the volunteers are there to learn a skill. Without the steps, they won’t be able to use the app."
       },
       {
        "t": "Persuasive, structured as problem → solution",
-       "why": "The volunteers don’t need convincing to use the app; they need to learn how."
+       "why": "The volunteers don’t need to be convinced to use the app. They need to learn how it works."
       },
       {
        "t": "Informational, a history of how the food bank chose the stock app",
-       "why": "Interesting background, but it doesn’t help anyone use the app on Monday."
+       "why": "The history may be interesting, but it won’t help anyone use the app on Monday."
       }
      ],
      "after": 1
@@ -735,37 +735,37 @@ ICA.addUnit({
       {
        "t": "“everyone”",
        "flag": true,
-       "why": "Too vague to plan with. Who exactly: store owners, their staff, how many, what do they already know?"
+       "why": "“Everyone” is too vague to plan with. Who will be there: store owners or their staff? How many? What do they already know?"
       },
       ". Purpose: ",
       {
        "t": "get at least five businesses to join the shared delivery scheme",
        "flag": false,
-       "why": "Clear and measurable: he will know afterward whether the talk worked."
+       "why": "This goal is clear and he can measure it. After the talk, he’ll know whether it worked."
       },
       ". Main message: ",
       {
        "t": "sharing one van cuts each store’s delivery costs",
        "flag": false,
-       "why": "A clear claim in one sentence that supports the purpose (he’ll need his figures to back it up)."
+       "why": "This is a clear claim in one sentence, and it supports his purpose. He’ll need his figures to back it up."
       },
       ". Slides: ",
       {
        "t": "30 slides, including the full 12-month spreadsheet",
        "flag": true,
-       "why": "Far too many for 10 minutes (about one a minute is a common starting point), and a full spreadsheet can’t be read on a slide. Show the one number that matters."
+       "why": "Thirty slides are far too many for 10 minutes (about one a minute is a common starting point), and nobody can read a full spreadsheet on a slide. He should show the one number that matters."
       },
       ". Opening: ",
       {
        "t": "a quick question: “Who paid for a half-empty van this week?”",
        "flag": false,
-       "why": "A good hook: short, relevant, and it gets the audience thinking about the problem."
+       "why": "This question is a good hook. It’s short and relevant, and it gets the audience thinking about the problem."
       },
       ". Ending: ",
       {
        "t": "a slide that just says “Questions?”",
        "flag": true,
-       "why": "The close should restate the message and give a call to action, such as “Sign up by Friday”. Questions can follow."
+       "why": "His close should repeat the message and ask people to do something, such as “Sign up by Friday”. Questions can come after that."
       }
      ],
      "after": 4
@@ -938,7 +938,7 @@ ICA.addUnit({
       [
        "Slide 5 belongs before slide 2",
        "Drag its thumbnail in the slide list",
-       "The slide list shows the order. Dragging a thumbnail changes it."
+       "The slide list shows the slides in order. When you drag a thumbnail, you change that order."
       ],
       [
        "You need a second slide like slide 3, with small changes",
@@ -948,12 +948,12 @@ ICA.addUnit({
       [
        "You just deleted the wrong slide",
        "Undo",
-       "Undo reverses the last change, including a deletion."
+       "Undo takes back the last thing you did, even if you deleted a slide."
       ],
       [
        "You want to see the slides as the audience will",
        "Play the deck (Present or Slideshow)",
-       "Playing shows each slide full screen, without notes or menus."
+       "When you play the deck, each slide fills the screen, without notes or menus."
       ]
      ]
     },
@@ -966,19 +966,19 @@ ICA.addUnit({
       {
        "t": "The speaker notes for that slide",
        "ok": true,
-       "why": "Notes are for the speaker. She sees them while presenting; the audience sees only the slide."
+       "why": "Speaker notes are for Mei. She sees them while she’s presenting, and the audience sees only the slide."
       },
       {
        "t": "A second slide straight after it",
-       "why": "The audience would see her reminder. Prompts for the speaker don’t belong on any slide."
+       "why": "The audience would see her reminder on that slide. Prompts for the speaker don’t belong on any slide."
       },
       {
        "t": "The slide’s title, so it is bigger",
-       "why": "The title should state the slide’s point for the audience. A reminder to herself isn’t that."
+       "why": "A title should tell the audience what the slide’s point is, and this is only a reminder to herself."
       },
       {
        "t": "Nowhere: speakers shouldn’t need reminders",
-       "why": "Short prompts are normal and useful. They just belong in the notes."
+       "why": "Plenty of speakers use short prompts, and they’re useful. Mei only needs to put hers in the notes."
       }
      ]
     },
@@ -1005,7 +1005,7 @@ ICA.addUnit({
       {
        "t": "Using the statistics it adds without checking where they come from",
        "b": 1,
-       "why": "AI tools can invent numbers. Every figure in your talk needs a source you can name."
+       "why": "AI tools can make up numbers. For every figure in your talk, you need a source you can name."
       },
       {
        "t": "Pasting in a colleague’s health details so the slides sound personal",
@@ -1033,19 +1033,19 @@ ICA.addUnit({
       {
        "t": "Slide 6 comes back; slide 4 stays in the wrong place",
        "ok": true,
-       "why": "Undo reverses the most recent change first. A second Undo would move slide 4 back too."
+       "why": "Undo takes back the most recent change first, and that was the deletion. If he taps Undo again, slide 4 moves back too."
       },
       {
        "t": "Both changes are reversed at once",
-       "why": "Each Undo reverses one change, starting with the last one."
+       "why": "One tap on Undo takes back one change, starting with the last one."
       },
       {
        "t": "Slide 4 moves back; slide 6 stays deleted",
-       "why": "The deletion was the last change, so it is the first one Undo reverses."
+       "why": "Deleting slide 6 was the last thing Tomás did, so Undo takes that back first."
       },
       {
        "t": "Nothing: deleted slides can’t be recovered",
-       "why": "Undo restores a deleted slide. Version history can also bring back older versions."
+       "why": "Undo can bring back a deleted slide. Version history can also bring back older versions of the deck."
       }
      ]
     }
@@ -1271,19 +1271,19 @@ ICA.addUnit({
       {
        "t": "The whole slide shows, with empty bands above and below",
        "ok": true,
-       "why": "A 16:9 slide fits the width of a 4:3 screen, leaving bands top and bottom, so it looks a little smaller. Nothing is cut off."
+       "why": "A 16:9 slide is wider than a 4:3 screen, so it’s shrunk to fit the width. That leaves bands at the top and bottom and makes the slide look a little smaller, but nothing is cut off."
       },
       {
        "t": "The left and right edges of every single slide are cut off",
-       "why": "Presentation software scales the slide to fit; it doesn’t crop it."
+       "why": "Presentation software shrinks or enlarges the slide until it fits. It doesn’t cut off the edges."
       },
       {
        "t": "The slides won’t display at all",
-       "why": "Mismatched ratios still display; they just don’t fill the screen."
+       "why": "Slides still show when the shapes don’t match. They just don’t fill the whole screen."
       },
       {
        "t": "All her text will be stretched taller",
-       "why": "The slide keeps its proportions; it isn’t distorted."
+       "why": "The slide keeps its proportions, so her text won’t be stretched."
       }
      ],
      "after": 0
@@ -1296,19 +1296,19 @@ ICA.addUnit({
       {
        "t": "That text was in text boxes she drew, not placeholders",
        "ok": true,
-       "why": "Placeholders follow the theme and layout; text boxes you draw yourself keep their own position and formatting."
+       "why": "Placeholders follow the theme and layout. If you draw a text box yourself, it keeps its own position and formatting."
       },
       {
        "t": "The new theme is broken and should be downloaded and reinstalled",
-       "why": "The theme worked on the other slides. The difference is in how those particular slides were built."
+       "why": "The theme worked on her other slides, so it isn’t broken. Think about how the slides that didn’t change were built."
       },
       {
        "t": "Themes can only change colors, never fonts",
-       "why": "Themes include fonts as well as colors. The text that changed shows the fonts were applied where placeholders were used."
+       "why": "A theme includes fonts as well as colors. On the slides where Amara’s text did change, the new fonts came from the theme too."
       },
       {
        "t": "She needs a faster computer to apply themes fully",
-       "why": "Applying a theme isn’t limited by speed. The text boxes simply aren’t linked to the theme."
+       "why": "A faster computer wouldn’t change anything here. The old text isn’t linked to the theme."
       }
      ],
      "after": 2
@@ -1363,19 +1363,19 @@ ICA.addUnit({
       {
        "t": "The web version can’t edit the slide master",
        "ok": true,
-       "why": "Microsoft’s help says viewing the slide master isn’t possible in PowerPoint for the web; that needs a desktop app. He can apply a different theme or variant on the Design tab, or open the file in a desktop app, or in another app, to edit the master."
+       "why": "Microsoft’s help says you can’t view the slide master in PowerPoint for the web; you need a desktop app. Dmitri can choose a different theme or variant on the Design tab, or open the file in a desktop app, or in another app, to edit the master."
       },
       {
        "t": "He has to switch on Slide Master in his account settings",
-       "why": "There is no such setting. The feature simply isn’t in the web version."
+       "why": "There’s no setting for this in his account, because the web version doesn’t have the feature."
       },
       {
        "t": "Slide masters only exist in Google Slides",
-       "why": "PowerPoint has slide masters; they are in the desktop apps (View → Slide Master)."
+       "why": "PowerPoint does have slide masters. You’ll find them in the desktop apps, under View → Slide Master."
       },
       {
        "t": "He must first delete all his slides",
-       "why": "That would lose his work and wouldn’t add the feature."
+       "why": "If he deleted his slides, he’d lose his work and still not have the feature."
       }
      ],
      "after": 3
@@ -1720,7 +1720,7 @@ ICA.addUnit({
       {
        "t": "18 pt regular text at 7.2:1",
        "b": 0,
-       "why": "7.2:1 passes every level, including the enhanced AAA level for normal text."
+       "why": "A ratio of 7.2:1 passes every level, even the stricter AAA level for normal text."
       }
      ],
      "after": 1
@@ -1735,37 +1735,37 @@ ICA.addUnit({
       {
        "t": "“Food waste now goes in the compost bin”",
        "flag": false,
-       "why": "A headline sentence that makes the point. Good."
+       "why": "This headline is a full sentence that makes the slide’s point, so it’s a good choice."
       },
       " is typed ",
       {
        "t": "in the layout’s title placeholder",
        "flag": false,
-       "why": "Right: it becomes the slide’s real title, for screen readers, navigation and theme changes."
+       "why": "Text in the title placeholder becomes the slide’s real title. Screen readers, navigation and theme changes all use it."
       },
       ". Below it, ",
       {
        "t": "light gray text on a white background",
        "flag": true,
-       "why": "Light gray on white often falls well below 4.5:1. Check it with a contrast checker; dark gray or black would be safer."
+       "why": "Light gray on white often falls well below 4.5:1. Mei can test it with a contrast checker. Dark gray or black would be safer."
       },
       " explains the scheme in ",
       {
        "t": "five full paragraphs, justified to both edges",
        "flag": true,
-       "why": "Paragraphs compete with the speaker, and justified text is harder to read. Move the detail to notes or a handout."
+       "why": "The audience can’t read five paragraphs and listen to Mei too, and justified text is harder to read. She can move the detail to her notes or a handout."
       },
       ", using ",
       {
        "t": "a common sans serif font from the theme",
        "flag": false,
-       "why": "Sensible: readable on screens and consistent with the rest of the deck."
+       "why": "A common sans serif font is easy to read on screens, and because it comes from the theme, it matches the rest of the deck."
       },
       ". A key warning is ",
       {
        "t": "written in 11 pt ALL CAPITALS",
        "flag": true,
-       "why": "Too small to read in most rooms, and all capitals are harder to read. Make it larger and use bold for emphasis."
+       "why": "In most rooms, 11 pt is too small to read, and all capitals make it harder. Mei should make the text larger and use bold for emphasis."
       }
      ],
      "after": 5
@@ -1778,19 +1778,19 @@ ICA.addUnit({
       {
        "t": "Use a headline that makes the point, plus one visual",
        "ok": true,
-       "why": "The details can go in her notes or a handout. The audience can listen instead of reading ahead, and the detail isn’t lost: it moves to where it is useful."
+       "why": "With less text on the slide, people can listen to Hana instead of reading ahead. The details aren’t lost, because she can put them in her notes or a handout."
       },
       {
        "t": "Keep the text but make the font smaller so it all fits with a picture",
-       "why": "Smaller text is harder to read and the competition between reading and listening remains."
+       "why": "Smaller text is harder to read, and people would still be trying to read and listen at the same time."
       },
       {
        "t": "Add a spinning entrance animation to each bullet",
-       "why": "Animation doesn’t fix too much text and can distract further."
+       "why": "The slide would still have too much text, and the spinning could distract people even more."
       },
       {
        "t": "Read faster so she finishes before the audience does",
-       "why": "Rushing makes it harder to follow and doesn’t solve the reading-versus-listening problem."
+       "why": "If Hana rushes, she’s harder to follow, and people are still trying to read and listen at the same time."
       }
      ],
      "after": 5
@@ -2014,19 +2014,19 @@ ICA.addUnit({
       {
        "t": "A clock-face sign showing the new hours, as it will hang on the door",
        "ok": true,
-       "why": "It shows people what they will actually see, so it helps them remember the change."
+       "why": "People will see this same sign on the door, so the picture helps them remember the new hours."
       },
       {
        "t": "A stock photo of people shaking hands",
-       "why": "It says nothing about opening hours. It is decoration and may distract."
+       "why": "A handshake says nothing about opening hours. The photo is only decoration, and it may distract people."
       },
       {
        "t": "A cartoon sun to show it is daytime",
-       "why": "It adds nothing the words don’t already say."
+       "why": "The words already say when the shop is open, and a sun adds nothing to that."
       },
       {
        "t": "Three photos of the building, taken from different sides of the street",
-       "why": "Nice, but they don’t show the hours, which are the point of the slide."
+       "why": "The photos may be nice, but they don’t show the hours, and the hours are the point of the slide."
       }
      ]
     },
@@ -2082,31 +2082,31 @@ ICA.addUnit({
       {
        "t": "Photo:",
        "flag": false,
-       "why": "A short label is fine; it tells people the line is a credit."
+       "why": "A short label like “Photo:” is fine. It tells people that this line is a credit."
       },
       " ",
       {
        "t": "“Harbor at night”",
        "flag": false,
-       "why": "The title, in quotation marks. Good."
+       "why": "The credit gives the photo’s title and puts it in quotation marks, as it should."
       },
       " by ",
       {
        "t": "unknown",
        "flag": true,
-       "why": "If the author is unknown, he probably hasn’t found the real source page. The license page names the author; find it, or choose another picture."
+       "why": "If Kenji doesn’t know the author, he probably hasn’t found the real source page. The license page names the author, so he should find it or choose another picture."
       },
       ", ",
       {
        "t": "Google Images",
        "flag": true,
-       "why": "A search engine isn’t the source. The source is the page that holds the picture, such as Wikimedia Commons."
+       "why": "Google Images is a search engine, so it isn’t the source. The source is the page where the picture is kept, such as Wikimedia Commons."
       },
       ", ",
       {
        "t": "CC BY 4.0",
        "flag": false,
-       "why": "The license, stated clearly. Good."
+       "why": "“CC BY 4.0” tells people clearly which license the photo has."
       }
      ]
     },
@@ -2128,12 +2128,12 @@ ICA.addUnit({
       [
        "A photo of the team that runs the clinic",
        "Say who is shown and what matters about it",
-       "For example: “The four nurses of the evening clinic team.”"
+       "You could write, for example, “The four nurses of the evening clinic team.”"
       ],
       [
        "A screenshot showing where the Share button is",
        "Describe what the screenshot shows the user to do",
-       "For example: “The Share button is at the top right, next to the profile picture.”"
+       "You could write, for example, “The Share button is at the top right, next to the profile picture.”"
       ],
       [
        "The organization’s logo on the title slide",
@@ -2376,31 +2376,31 @@ ICA.addUnit({
       {
        "t": "“Sales data”",
        "flag": true,
-       "why": "A topic, not a point. A headline such as “Online orders overtook store sales in June” tells people what to see."
+       "why": "“Sales data” names the topic but doesn’t make a point. A headline such as “Online orders overtook store sales in June” tells people what to look for."
       },
       ". Chart: ",
       {
        "t": "a 3D column chart with nine columns",
        "flag": true,
-       "why": "3D changes how tall the columns look, and nine columns in one color are hard to compare. A flat chart with one highlighted column would show the point clearly."
+       "why": "A 3D effect changes how tall the columns look, and nine columns in one color are hard to compare. In a flat chart with one highlighted column, people would see the point clearly."
       },
       ", ",
       {
        "t": "each column labeled with its value",
        "flag": false,
-       "why": "Good practice: people can read the values directly instead of guessing from the heights."
+       "why": "With a value on each column, people can read the numbers and don’t have to guess them from the heights."
       },
       ", with ",
       {
        "t": "a legend in a separate box at the bottom",
        "flag": true,
-       "why": "People must match colors back and forth, and with one set of columns a legend adds nothing. Label directly instead."
+       "why": "People have to look back and forth to match the colors, and with only one set of columns, a legend adds nothing. Kenji can put the labels on the chart itself."
       },
       " and ",
       {
        "t": "alt text that states the main finding and key numbers",
        "flag": false,
-       "why": "Exactly right for screen reader users."
+       "why": "With this alt text, people who use a screen reader get the main finding and the key numbers too."
       }
      ],
      "after": 1
@@ -2456,19 +2456,19 @@ ICA.addUnit({
       {
        "t": "Drop it: no study has been found behind these numbers",
        "ok": true,
-       "why": "Or replace it with a claim she can trace to a real source. The figures have been traced and found to be invented, and wrongly credited to Edgar Dale. A training session shouldn’t start with a myth."
+       "why": "These figures have been traced and found to be invented, and they were wrongly credited to Edgar Dale. A training session shouldn’t start with a myth. Ana could also replace it with a claim she can trace to a real source."
       },
       {
        "t": "Keep it, because it is widely quoted so it must be true",
-       "why": "Repetition doesn’t make a claim true. This one has been traced and debunked."
+       "why": "A claim doesn’t become true because many people repeat it. This one has been traced and debunked."
       },
       {
        "t": "Keep it but change the numbers to look more precise, such as 11.5%",
-       "why": "That would make an invented statistic look even more trustworthy. The problem is the missing evidence, not the rounding."
+       "why": "Precise-looking numbers would make an invented statistic seem even more trustworthy. Rounding isn’t the problem here. There’s no evidence behind the numbers."
       },
       {
        "t": "Credit it to Edgar Dale so it sounds authoritative",
-       "why": "Dale’s Cone of Experience contained no percentages. Crediting him would add a false citation to a false claim."
+       "why": "There were no percentages in Dale’s Cone of Experience. If Ana credited him, she’d add a false citation to a false claim."
       }
      ],
      "after": 4
@@ -2673,19 +2673,19 @@ ICA.addUnit({
       {
        "t": "The deck only linked to the video, which wasn’t copied",
        "ok": true,
-       "why": "The deck only pointed to the video’s location on his laptop. A linked video isn’t inside the deck, so on another computer the link points nowhere. Embed it, or copy the video alongside and relink it, and test on the presenting computer."
+       "why": "A linked video isn’t inside the deck. The deck only knows where it was on Tomás’s laptop, so on another computer the link leads nowhere. He can embed the video, or copy it along with the deck and relink it, and then test it on the computer he’ll present from."
       },
       {
        "t": "Presentation apps can’t play video at all",
-       "why": "They can. The problem is where this particular video was stored."
+       "why": "Presentation apps can play video. The problem is where this particular video was stored."
       },
       {
        "t": "The venue’s screen has the wrong aspect ratio for video",
-       "why": "The aspect ratio affects the shape of the picture, not whether a video plays."
+       "why": "The aspect ratio changes the shape of the picture, but it doesn’t decide whether a video plays."
       },
       {
        "t": "He needed to add captions first",
-       "why": "Captions matter for accessibility, but missing captions don’t stop a video playing."
+       "why": "Captions matter for accessibility, but a video plays without them."
       }
      ],
      "after": 0
@@ -2697,7 +2697,7 @@ ICA.addUnit({
      "answer": 135,
      "tol": 2,
      "unit": "MB",
-     "why": "3 minutes = 180 seconds. 180 × 6 megabits per second = 1,080 megabits. Divide by 8 bits per byte: 1,080 ÷ 8 = 135 MB.",
+     "why": "Three minutes is 180 seconds, and 180 × 6 megabits per second = 1,080 megabits. There are 8 bits in a byte, so divide by 8: 1,080 ÷ 8 = 135 MB.",
      "wrongs": [
       {
        "v": 1080,
@@ -2726,19 +2726,19 @@ ICA.addUnit({
       {
        "t": "Use an online version of the clip that already has captions",
        "ok": true,
-       "why": "Many online videos already have captions. She only needs to turn them on, then check they are accurate."
+       "why": "Many online videos already have captions. Fatima only needs to turn them on and check that they’re accurate."
       },
       {
        "t": "Type every word into the speaker notes",
-       "why": "Notes are only for the speaker. The audience never sees them."
+       "why": "Only the speaker sees the notes, so the captions would never reach the audience."
       },
       {
        "t": "Use Compress Media first, so captions are added automatically",
-       "why": "Compress Media removes caption files; it never adds them."
+       "why": "Compress Media never adds captions. It even removes caption files."
       },
       {
        "t": "Turn the volume up so captions aren’t needed",
-       "why": "Volume doesn’t help people who are deaf or hard of hearing, or people in a noisy room."
+       "why": "A louder clip doesn’t help people who are deaf or hard of hearing, or people in a noisy room."
       }
      ]
     },
@@ -2750,19 +2750,19 @@ ICA.addUnit({
       {
        "t": "Revealing the four steps of a process one at a time as Mei explains each",
        "ok": true,
-       "why": "The movement has a purpose: people follow her explanation instead of reading ahead to step four."
+       "why": "The animation has a purpose here. People follow Mei’s explanation instead of reading ahead to step four."
       },
       {
        "t": "Making every title spin in from a different direction",
-       "why": "Varied, spinning effects draw attention to the effect, not the content, and slow the talk."
+       "why": "When every title spins in differently, people watch the effects instead of the content, and the talk slows down."
       },
       {
        "t": "A flashing “Important!” banner that blinks five times a second",
-       "why": "Flashing more than three times a second is a seizure risk under WCAG, and it distracts everyone else."
+       "why": "Under WCAG, anything that flashes more than three times a second is a seizure risk. It also distracts everyone else."
       },
       {
        "t": "Bouncing clip art on the closing slide",
-       "why": "Decoration in motion pulls focus at the moment the call to action should be clearest."
+       "why": "On the closing slide, people should notice the call to action, and bouncing clip art pulls their eyes away from it."
       }
      ],
      "after": 3
@@ -2924,19 +2924,19 @@ ICA.addUnit({
       {
        "t": "“Point: costs fell 20%. Example: the March invoice. Next: why it matters.”",
        "ok": true,
-       "why": "Short prompts he can read in a glance: the point, an example and the link to the next slide."
+       "why": "Sione can read these short prompts at a glance. They give him the point, an example and the link to the next slide."
       },
       {
        "t": "A full paragraph of 150 words to read aloud",
-       "why": "A script tempts him to read, and it is easy to lose his place in a paragraph."
+       "why": "With a full script, he’ll be tempted to read it aloud, and it’s easy to lose your place in a long paragraph."
       },
       {
        "t": "An exact copy of the slide’s text",
-       "why": "He can already see the slide. The notes should add what isn’t on it."
+       "why": "Sione can already see the slide. His notes should add what isn’t on it."
       },
       {
        "t": "“Don’t look at Kenji, he always argues.”",
-       "why": "Notes are saved in the file and may be seen. Never write anything you wouldn’t say aloud."
+       "why": "Notes are saved in the file, so other people may see them. Never write anything there that you wouldn’t say aloud."
       }
      ]
     },
@@ -2957,7 +2957,7 @@ ICA.addUnit({
       {
        "v": 4.3,
        "tol": 0.05,
-       "why": "30 seconds is half a minute, so 14 minutes 30 seconds is 14.5 minutes, not 14.3."
+       "why": "Thirty seconds is half a minute, so 14 minutes 30 seconds is 14.5 minutes, not 14.3."
       },
       {
        "v": 2.3,
@@ -3262,19 +3262,19 @@ ICA.addUnit({
       {
        "t": "Set the screens to Extend instead of Duplicate",
        "ok": true,
-       "why": "Duplicate (mirror) shows one picture on both screens. Extend makes the TV a separate screen, so presenter view can put the slide there and the notes on her laptop."
+       "why": "Duplicate (mirror) shows the same picture on both screens. With Extend, the TV becomes a separate screen, so presenter view can put the slide there and keep the notes on her laptop."
       },
       {
        "t": "Turn the TV off and on again",
-       "why": "The TV is working; it shows exactly what the laptop sends. The setting on the laptop is the problem."
+       "why": "The TV works fine and is showing what the laptop sends it. Hana needs to change a setting on the laptop."
       },
       {
        "t": "Change the slide shape to 4:3",
-       "why": "Slide shape changes the bands around the slide, not which screen shows the notes."
+       "why": "The slide shape changes the empty bands around the slide. It has no effect on which screen shows the notes."
       },
       {
        "t": "Use a longer HDMI cable",
-       "why": "The cable works, because the TV shows a picture. The screen setting decides what appears on it."
+       "why": "The TV shows a picture, so the cable works. The screen setting decides what appears on the TV."
       }
      ]
     },
@@ -3286,12 +3286,12 @@ ICA.addUnit({
       [
        "Next slide preview",
        "Lead smoothly into the next point",
-       "You can say “Now let’s look at the cost…” before it appears."
+       "You know what’s coming, so you can say “Now let’s look at the cost…” before the slide appears."
       ],
       [
        "Timer",
        "Keep to your time slot",
-       "You can see whether you’re ahead or behind at each slide."
+       "At every slide, you can see whether you’re ahead or behind."
       ],
       [
        "Speaker notes",
@@ -3301,12 +3301,12 @@ ICA.addUnit({
       [
        "Black screen button",
        "Pull attention back to you for a story or discussion",
-       "With the screen blank, the audience looks at the speaker."
+       "When the screen goes blank, people look at the speaker."
       ],
       [
        "Slide overview (see all slides)",
        "Jump to a backup slide during questions",
-       "You can go straight to the slide that answers a question."
+       "If someone asks a question, you can go straight to the slide that answers it."
       ]
      ],
      "after": 3
@@ -3324,7 +3324,7 @@ ICA.addUnit({
       {
        "t": "A PDF of the slides on his phone and on a USB stick",
        "b": 0,
-       "why": "A PDF opens on almost any computer without internet."
+       "why": "Almost any computer can open a PDF, even without internet."
       },
       {
        "t": "Turning on offline use, or downloading a PowerPoint copy",
@@ -3334,7 +3334,7 @@ ICA.addUnit({
       {
        "t": "Printed notes in his pocket",
        "b": 0,
-       "why": "If presenter view or the laptop fails, he can still give the talk."
+       "why": "If presenter view or the laptop fails, Oluwaseun can still give the talk from his printed notes."
       },
       {
        "t": "Arriving five minutes before the start",
@@ -3356,19 +3356,19 @@ ICA.addUnit({
       {
        "t": "“I don’t have that figure with me. I’ll check and email it to you by Thursday.” Then he does.",
        "ok": true,
-       "why": "Honest, specific and followed up. The audience trusts the rest of his talk more, not less."
+       "why": "Kenji admits what he doesn’t know, says when he’ll answer, and then does it. People will trust the rest of his talk more because of that."
       },
       {
        "t": "Give his best guess as if it were the real figure",
-       "why": "A guess presented as fact can mislead decisions, and it damages trust if it turns out wrong."
+       "why": "If he presents a guess as fact, people may make bad decisions with it. And if it turns out to be wrong, they’ll trust him less."
       },
       {
        "t": "Say the question is off-topic and move on",
-       "why": "It may well be relevant. Dismissing it makes the audience less willing to ask."
+       "why": "The question may well be relevant. If Kenji brushes it off, people will be less willing to ask anything else."
       },
       {
        "t": "Skip ahead to finish early so there’s no time for questions",
-       "why": "Avoiding questions throws away the chance to clear up doubts about his message."
+       "why": "If he avoids questions, he loses the chance to clear up doubts about his message."
       }
      ],
      "after": 3
@@ -3572,19 +3572,19 @@ ICA.addUnit({
       {
        "t": "The monitor, or the slide show window, that shows only the slides",
        "ok": true,
-       "why": "The audience should see exactly what a room would see on a projector: the slide alone, not his notes."
+       "why": "The online audience should see what people in a room would see on a projector. That’s the slide alone, without his notes."
       },
       {
        "t": "His laptop screen, so that the audience can see his notes too",
-       "why": "His notes are for him. Sharing presenter view shows the next slide and his prompts, and shrinks the slide."
+       "why": "His notes are only for him. If he shares presenter view, people see his prompts and the next slide, and the current slide gets smaller."
       },
       {
        "t": "His entire desktop across both screens",
-       "why": "That shares everything, including notifications and private windows. It also makes the slide tiny."
+       "why": "With the entire desktop shared, everyone sees his notifications and private windows too. The slide also becomes tiny."
       },
       {
        "t": "Nothing; he should send the file and talk over it",
-       "why": "Then everyone moves through at their own pace and he can’t guide the talk."
+       "why": "Everyone would click through the file at their own pace, so he couldn’t guide the talk."
       }
      ],
      "after": 0
@@ -3596,27 +3596,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Close email and chat apps, and turn on Do not disturb",
-       "why": "Do this first, so nothing pops up once she starts sharing."
+       "why": "Amara should do this first, so that nothing pops up once she starts sharing."
       },
       {
        "t": "Open the deck and start the slide show in a window",
-       "why": "The slides need to be running before she can choose that window to share."
+       "why": "The slide show has to be running before she can choose its window to share."
       },
       {
        "t": "Join the call and check her microphone and camera",
-       "why": "Sound and picture are checked before the talk starts, with the slides already waiting."
+       "why": "She checks sound and picture before the talk starts, while the slides are already waiting."
       },
       {
        "t": "Share the slide show window (with sound on if she will play a video)",
-       "why": "She shares only that window, not the whole screen."
+       "why": "Amara shares only the slide show window, so the rest of her screen stays private."
       },
       {
        "t": "Ask one person whether they can see the first slide",
-       "why": "A quick check catches the wrong window or a frozen share before the talk is under way."
+       "why": "One quick question tells her if she’s sharing the wrong window or if the picture is frozen, before the talk is under way."
       },
       {
        "t": "Present, with a colleague watching the chat for questions",
-       "why": "Someone else reads the chat so she can concentrate."
+       "why": "A colleague reads the chat, so Amara can concentrate on her talk."
       }
      ],
      "after": 1
@@ -3629,19 +3629,19 @@ ICA.addUnit({
       {
        "t": "Turn on Slides’ live captions and put key terms on slides",
        "ok": true,
-       "why": "She should also test the microphone first. Captions show her words as she speaks, a tested microphone improves accuracy, and written terms help where automatic captions get names wrong. If Slides doesn’t support her spoken language, she can use the meeting app’s or the computer’s captions instead."
+       "why": "Live captions show Fatima’s words as she speaks, and written terms help when captions get names wrong. She should test the microphone first, because good sound makes captions more accurate. If Slides doesn’t support her spoken language, she can use the captions in the meeting app or on the computer."
       },
       {
        "t": "Speak louder and skip the captions",
-       "why": "Volume alone may not be enough, and shouting is tiring for everyone. Captions give a text version of the talk."
+       "why": "A louder voice may not be enough, and shouting is tiring for everyone. With captions, her colleague can read what she says."
       },
       {
        "t": "Turn on captions and rely on them completely without checking",
-       "why": "Automatic captions make mistakes, especially with names and technical terms. They need a good microphone and support on the slides."
+       "why": "Automatic captions make mistakes, especially with names and technical terms. They need a good microphone, and key terms on the slides help too."
       },
       {
        "t": "Email the slides afterward instead",
-       "why": "Sending slides later is useful, but her colleague would miss the talk itself as it happens."
+       "why": "It’s useful to send the slides later, but her colleague would still miss the talk itself as it happens."
       }
      ],
      "after": 2
@@ -3655,19 +3655,19 @@ ICA.addUnit({
       {
        "t": "Live captions appear on her own screen, and she is sharing only the slide window",
        "ok": true,
-       "why": "The computer’s captions are drawn on her screen, outside the shared window. He can turn on the meeting app’s own captions, or she can use her slides app’s captions, which appear on the slide."
+       "why": "Windows shows these captions on Amara’s own screen, outside the window she’s sharing. Her colleague can turn on the meeting app’s own captions, or she can use the captions in her slides app, which appear on the slide."
       },
       {
        "t": "Live captions only work in English",
-       "why": "Language isn’t the problem here: the captions work on her screen. They just aren’t part of what she shares."
+       "why": "Language isn’t the problem, because the captions do work on her screen. They just aren’t part of what she’s sharing."
       },
       {
        "t": "Her colleague’s internet is too slow for captions",
-       "why": "He sees the slides, so the share works. The captions were never in it."
+       "why": "Her colleague can see the slides, so the connection is good enough. The captions were never part of what she shared."
       },
       {
        "t": "Live captions only start after the meeting ends",
-       "why": "They work live; that is the point. They show on her screen only."
+       "why": "Live captions appear while people are speaking, so she doesn’t have to wait for the end. But only she can see them."
       }
      ]
     }
@@ -3941,19 +3941,19 @@ ICA.addUnit({
       {
        "t": "Change the reading order so the title is read first",
        "ok": true,
-       "why": "In PowerPoint, use the Reading Order pane (or rebuild with placeholders in other apps). Screen readers follow the reading order, which reflects the order objects were added. Fixing it puts the title first without changing the look."
+       "why": "Screen readers follow the reading order, which comes from the order the objects were added in. In PowerPoint, Mei can fix it in the Reading Order pane (in other apps, she can rebuild the slide with placeholders). The title is then read first, and the slide looks the same."
       },
       {
        "t": "Move the title to a different position on the slide",
-       "why": "Position on the slide doesn’t set the reading order, so this changes the look but not what is heard."
+       "why": "The place of the title on the slide doesn’t set the reading order. Moving it changes how the slide looks but not what people hear."
       },
       {
        "t": "Make the title bigger and bold",
-       "why": "Formatting doesn’t change the reading order."
+       "why": "Bigger, bold text looks different, but the screen reader still reads everything in the same order."
       },
       {
        "t": "Delete the caption",
-       "why": "That loses information and leaves the title still read after the photo."
+       "why": "Without the caption, some information is lost, and the title is still read after the photo."
       }
      ],
      "after": 3
@@ -3966,19 +3966,19 @@ ICA.addUnit({
       {
        "t": "Add a second signal, such as words or ✓ and ✗",
        "ok": true,
-       "why": "Put the words “on track” and “late”, or a ✓ and ✗, next to each bar. Then the meaning survives for people with color vision deficiency, on washed-out projectors and in grayscale printouts."
+       "why": "With the words “on track” and “late”, or a ✓ and ✗, next to each bar, nobody has to rely on color. The chart stays clear for people with color vision deficiency, on washed-out projectors and in grayscale printouts."
       },
       {
        "t": "Use brighter red and green",
-       "why": "Brightness doesn’t help people who can’t tell red from green; the meaning still depends on color alone."
+       "why": "Brighter colors don’t help people who can’t tell red from green. They’d still have only color to go by."
       },
       {
        "t": "Add a color legend in the corner of the chart",
-       "why": "A legend still relies on matching colors, which is the problem."
+       "why": "To use a legend, people still have to match the colors, and that’s the problem here."
       },
       {
        "t": "Swap red and green",
-       "why": "The two colors are just as hard to tell apart either way around."
+       "why": "If people can’t tell red from green, swapping them doesn’t help."
       }
      ],
      "after": 4
@@ -4232,19 +4232,19 @@ ICA.addUnit({
       {
        "t": "He chose a layout with notes, and his reminders were in the speaker notes",
        "ok": true,
-       "why": "Handout and PDF layouts with notes include the speaker notes. He should check the notes first, or choose a layout without notes."
+       "why": "Some handout and PDF layouts include the speaker notes. Kenji should check his notes before he prints, or choose a layout without notes."
       },
       {
        "t": "PDFs always include everything the presenter typed",
-       "why": "A PDF of the slides alone leaves the notes out. The layout he chose added them."
+       "why": "If you save only the slides as a PDF, the notes are left out. The layout Kenji chose added them."
       },
       {
        "t": "The partner used a special program to reveal hidden text",
-       "why": "No special program was needed: the notes were printed in the handout."
+       "why": "The partner didn’t need a special program, because the notes were printed right there in the handout."
       },
       {
        "t": "Speaker notes are shown to the audience on the big screen during every presentation",
-       "why": "Notes stay on the presenter’s screen during a show. The problem is what he put in the shared file."
+       "why": "During a show, notes stay on the presenter’s screen. The problem is what Kenji put in the file he shared."
       }
      ]
     },
@@ -4258,31 +4258,31 @@ ICA.addUnit({
       {
        "t": "the 180 MB deck with two embedded videos",
        "flag": true,
-       "why": "Far over most email attachment limits. Share a link, link the videos, or compress them."
+       "why": "A 180 MB file is far over the limit of most email services. Hana can share a link to the deck, link the videos or compress them."
       },
       ". ",
       {
        "t": "Every slide has its own title",
        "flag": false,
-       "why": "Good for screen reader users and for anyone skimming."
+       "why": "Slide titles help people who use a screen reader, and anyone who’s skimming the deck."
       },
       ". Speaker notes still say ",
       {
        "t": "“don’t mention the budget cut yet”",
        "flag": true,
-       "why": "Notes travel with the file. Remove anything not meant for the recipients, or send a PDF without notes."
+       "why": "Speaker notes travel with the file. Hana should remove anything the partner shouldn’t see, or send a PDF without notes."
       },
       ". ",
       {
        "t": "Alt text written for every chart",
        "flag": false,
-       "why": "Exactly what people using screen readers need."
+       "why": "Alt text tells people who use a screen reader what each chart shows."
       },
       ". The link on the last slide says ",
       {
        "t": "“click here”",
        "flag": true,
-       "why": "Link text should say where it goes, such as “the partnership agreement”, so it makes sense read on its own."
+       "why": "A link should say where it goes, such as “the partnership agreement”. Then it makes sense even when it’s read on its own."
       },
       "."
      ],
@@ -4414,7 +4414,7 @@ ICA.addUnit({
     {
      "t": "Instructional",
      "ok": true,
-     "why": "An instructional talk teaches people to do something. A step-by-step structure with practice suits it."
+     "why": "An instructional talk teaches people to do something, so it works well to go step by step and let them practice."
     },
     {
      "t": "Inspirational",
@@ -4422,7 +4422,7 @@ ICA.addUnit({
     },
     {
      "t": "Informational",
-     "why": "Informational talks share facts so people understand. The goal here is for colleagues to be able to do the task."
+     "why": "An informational talk shares facts so that people understand something. Here, the colleagues need to be able to do the task."
     }
    ]
   },
@@ -4434,20 +4434,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Repetition",
-     "why": "Repetition is about keeping titles, fonts and colors the same across slides. This problem is about distance."
+     "why": "Repetition means keeping titles, fonts and colors the same across slides. On Nuno’s slide, the problem is distance."
     },
     {
      "t": "Contrast",
-     "why": "Contrast makes important things look different. The problem here is that related things are far apart."
+     "why": "Contrast makes important things look different. On Nuno’s slide, the problem is that related things are far apart."
     },
     {
      "t": "Proximity",
      "ok": true,
-     "why": "Proximity means putting related things close together, such as a photo and its caption."
+     "why": "Proximity means putting related things close together, like a photo and its caption."
     },
     {
      "t": "White space",
-     "why": "White space is useful empty space. The issue is that the caption is far from the photo it describes."
+     "why": "White space is useful empty space. On Nuno’s slide, the problem is that the caption is far from its photo."
     }
    ]
   },
@@ -4460,19 +4460,19 @@ ICA.addUnit({
     {
      "t": "B",
      "ok": true,
-     "why": "Pressing B blacks the screen, and pressing it again brings the slide back. It pulls attention back to the speaker."
+     "why": "Press B and the screen goes black, so people look at the speaker again. Press it once more and the slide comes back."
     },
     {
      "t": "J",
-     "why": "In PowerPoint, J turns live subtitles on and off. It doesn’t black the screen."
+     "why": "In PowerPoint, J turns live subtitles on and off. The screen doesn’t go black."
     },
     {
      "t": "Enter",
-     "why": "Enter moves on, or jumps to a slide after typing its number. It doesn’t black the screen."
+     "why": "Enter takes you to the next slide, or to a certain slide if you type its number first. The screen doesn’t go black."
     },
     {
      "t": "Esc",
-     "why": "Esc ends the slide show. Aiko wants to pause on a black screen, not stop."
+     "why": "Esc ends the slide show. Aiko only wants to pause on a black screen."
     }
    ]
   },
@@ -4484,20 +4484,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Keep them all, because more slides show more effort",
-     "why": "Audiences remember clear messages, not slide counts. Repeating basics bores experts."
+     "why": "People remember a clear message, not the number of slides. Experts get bored when you repeat the basics."
     },
     {
      "t": "Move all five to the start so nobody gets lost",
-     "why": "Experts don’t need the basics, wherever they go. Their time is better spent on what changes."
+     "why": "These nurses don’t need the basics, wherever Tunde puts them. It’s better to spend the time on what changes."
     },
     {
      "t": "Cut or shorten them, and focus on what changes for the nurses",
      "ok": true,
-     "why": "Plan for the audience: what they already know and what they care about. Experts get bored by basics."
+     "why": "Tunde should think about what the nurses already know and what they care about. They use the basic terms every day, so five slides about them would be boring."
     },
     {
      "t": "Turn them into a long handout for the nurses to read during the talk",
-     "why": "Reading during the talk competes with listening. And these nurses don’t need the basics at all."
+     "why": "It’s hard to read a handout and listen at the same time. And these nurses don’t need the basics at all."
     }
    ]
   },
@@ -4510,19 +4510,19 @@ ICA.addUnit({
     {
      "t": "The checker can miss text over photos; put the title on a solid color band",
      "ok": true,
-     "why": "Text over a photo can be light on one part and dark on another. A solid band of color (or a darkened photo) gives steady contrast you can check."
+     "why": "A photo can be light in one place and dark in another, so the contrast changes behind the text. On a solid band of color (or a darkened photo), the contrast is steady and Leila can check it."
     },
     {
      "t": "The checker is always right, so the room’s lights are the only problem",
-     "why": "Microsoft says its checker misses some contrast problems. A human check catches them."
+     "why": "Microsoft says that its checker misses some contrast problems, so a person needs to look at the slides too."
     },
     {
      "t": "Make the title smaller so less of it covers the sky",
-     "why": "Smaller text is harder to read, not easier. The contrast is the problem."
+     "why": "Smaller text is even harder to read. Leila’s problem is the contrast between the title and the sky."
     },
     {
      "t": "Add a spinning animation so the title stands out",
-     "why": "Movement distracts and doesn’t fix contrast. The text still needs a steady background."
+     "why": "A spinning title distracts people, and the contrast is still bad. The text needs a steady background."
     }
    ]
   },
@@ -4534,20 +4534,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Use a 3D pie chart in seven colors with a legend",
-     "why": "3D effects distort sizes, and matching seven colors to a legend is slow. Bars compare amounts better."
+     "why": "A 3D effect distorts sizes, and it takes a long time to match seven colors to a legend. Bars make amounts easier to compare."
     },
     {
      "t": "Add a line for every product and every week of the year",
-     "why": "A slide chart should make one point. Extra lines turn it into a puzzle."
+     "why": "A chart on a slide should make one point. With so many extra lines, people would have to puzzle it out."
     },
     {
      "t": "Keep heavy gridlines and two decimal places so that the chart looks precise",
-     "why": "Clutter hides the point. Remove what the audience doesn’t need."
+     "why": "Extra lines and decimals make the point harder to see. Bruno should remove what the audience doesn’t need."
     },
     {
      "t": "Use a bar chart, label the Sunday bar, and state the point in the title",
      "ok": true,
-     "why": "One point per chart: a simple bar chart, the Sunday bar highlighted with a direct label (not color alone), and a headline that states the point."
+     "why": "A simple bar chart can make one clear point. The headline says it, and a label on the Sunday bar shows it without relying on color alone."
     }
    ]
   },
@@ -4559,20 +4559,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nerves are obvious to every audience, so she should apologize for them",
-     "why": "Research found the opposite: we overestimate how visible our nerves are."
+     "why": "The research found the opposite. We think our nerves are more visible than they are."
     },
     {
      "t": "Her nerves show much less than she thinks, and knowing it helps",
      "ok": true,
-     "why": "We overestimate how visible our nerves are. In the study, speakers told this gave speeches that observers rated better, and they felt calmer."
+     "why": "We think our nerves are more visible than they are. In the study, speakers who were told this felt calmer, and observers rated their speeches better."
     },
     {
      "t": "She should skip rehearsal so she feels more relaxed",
-     "why": "Rehearsing aloud is one of the things that does help. Skipping it usually makes nerves worse."
+     "why": "It does help to rehearse aloud. People who skip it usually get more nervous."
     },
     {
      "t": "She should memorize every word so nothing can go wrong",
-     "why": "A word-for-word script means any slip can throw her. Prompts and a well-practiced opening work better."
+     "why": "If Rosa learns a script word for word, any slip can throw her off. Prompts and a well-practiced opening work better."
     }
    ]
   },
@@ -4584,20 +4584,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the slide she is on will change",
-     "why": "Changing the aspect ratio changes every slide at once."
+     "why": "When you change the aspect ratio, every slide changes at once."
     },
     {
      "t": "Nothing changes, because the app adjusts every slide perfectly",
-     "why": "The app must stretch, shrink or crop. Content can spill off the slide or become smaller."
+     "why": "The app has to stretch, shrink or crop the slides. Some content can end up smaller or run off the slide."
     },
     {
      "t": "Every slide changes at once, so she must check each one afterward",
      "ok": true,
-     "why": "PowerPoint asks whether to Maximize (content may spill) or Ensure Fit (content shrinks). Either way, check each slide."
+     "why": "PowerPoint asks whether to Maximize (content may run off the slide) or Ensure Fit (content shrinks). Leah should check every slide, whichever one she picks."
     },
     {
      "t": "The slides will refuse to display on the 4:3 screen",
-     "why": "A mismatch doesn’t stop slides showing. A 16:9 deck on a 4:3 screen just gets empty bands."
+     "why": "Slides still show when the shapes don’t match. On a 4:3 screen, a 16:9 deck just gets empty bands."
     }
    ]
   },
@@ -4609,20 +4609,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Ignore the warning, because the lettering already shows the talk’s name clearly",
-     "why": "Screen-reader users move through a deck by slide titles. Words inside a picture aren’t a slide title, so this slide has no name for them."
+     "why": "People who use a screen reader move through a deck by its slide titles. Words inside a picture don’t count as a title, so for them this slide has no name."
     },
     {
      "t": "Type the name in a new text box placed on top of the lettering",
-     "why": "A loose text box isn’t treated as the slide’s title, and it would cover the lettering."
+     "why": "Apps don’t treat a loose text box as the slide’s title, and this one would also cover the lettering."
     },
     {
      "t": "Put the talk’s name into the image’s alt text instead of a title",
-     "why": "Alt text describes the image. The slide still needs its own title for navigation."
+     "why": "Alt text describes the image. The slide still needs a title of its own, so that people can find their way through the deck."
     },
     {
      "t": "Add a title placeholder with the name, moved just off the slide’s edge",
      "ok": true,
-     "why": "It counts as the slide’s title for screen readers and navigation, but the audience doesn’t see it, so the lettering stays as designed."
+     "why": "Screen readers and navigation still find the title there. The audience doesn’t see it, so the lettering stays as Omar designed it."
     }
    ]
   },
@@ -4634,20 +4634,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Keep them; more pictures always help people remember",
-     "why": "Irrelevant pictures, called seductive details, can pull attention away from the main point."
+     "why": "Pictures that have nothing to do with the topic are called seductive details. They can pull people’s attention away from the main point."
     },
     {
      "t": "Swap them for visuals that do a job, such as a map of the zone",
      "ok": true,
-     "why": "A good visual shows what words can’t, like where the zone is. Movement helps only when it means something, so one subtle transition is plenty."
+     "why": "A map shows parents where the zone is, which is hard to do in words. Movement only helps when it means something, so one subtle transition is plenty."
     },
     {
      "t": "Keep the photos but make the transitions faster",
-     "why": "Faster spinning still draws the eye to the effect. And the photos still don’t support her message."
+     "why": "A faster spin still draws people’s eyes to the effect, and the animal photos still don’t support Ewa’s message."
     },
     {
      "t": "Remove all the visuals and use only full paragraphs of text instead",
-     "why": "Text-heavy slides make people read instead of listen. Relevant visuals help."
+     "why": "When slides are full of text, people read instead of listening. Visuals that fit the topic help them."
     }
    ]
   },
@@ -4659,20 +4659,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Sharing the presenter view instead of the slides",
-     "why": "Presenter view would show her notes to everyone. It doesn’t stop pop-ups."
+     "why": "If Mirela shared presenter view, everyone would see her notes. Messages could still pop up, too."
     },
     {
      "t": "Turning up the meeting volume",
-     "why": "Volume has nothing to do with what appears on the shared screen."
+     "why": "The meeting volume has nothing to do with what people see on the shared screen."
     },
     {
      "t": "Sharing one window, with notifications turned off",
      "ok": true,
-     "why": "Sharing only the slide-show window shows less. Turning on Do not disturb (or a Focus) and closing chat apps stops messages appearing."
+     "why": "If Mirela shares only the slide show window, people see less of her screen. If she also turns on Do not disturb (or a Focus) and closes her chat apps, no messages pop up."
     },
     {
      "t": "Presenting faster so there is less time for messages to arrive",
-     "why": "Speed doesn’t stop notifications. Changing what she shares, and turning notifications off, does."
+     "why": "Messages can arrive however fast she talks. She needs to change what she shares and turn notifications off."
     }
    ]
   },
@@ -4684,20 +4684,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Email the deck file to everyone each time it changes",
-     "why": "Copies multiply and drift apart, and big decks can bounce off email limits."
+     "why": "Soon there would be many copies, and they wouldn’t all match. Big decks can also bounce because of email limits."
     },
     {
      "t": "Share an edit link with “anyone with the link” for all of them",
-     "why": "Anyone holding the link could change the deck. Colleagues who only need to read it should get view access."
+     "why": "Anyone who has the link could change the deck. If colleagues only need to read it, Joel should give them view access."
     },
     {
      "t": "Print handouts once and post them",
-     "why": "Printed copies go out of date as soon as the deck changes."
+     "why": "Printed copies are out of date as soon as Joel changes the deck."
     },
     {
      "t": "Give colleagues a view-only link and the partners a PDF",
      "ok": true,
-     "why": "A live link means one copy that is always the latest. A PDF works for people who can’t open the shared file."
+     "why": "With a live link, there’s only one copy, and it’s always the latest. The partners can’t open his shared file, so a PDF works for them."
     }
    ]
   }
@@ -5674,19 +5674,19 @@ ICA.addUnit({
     {
      "t": "To show what is easier to see than to hear",
      "ok": true,
-     "why": "Slides are a visual aid that supports the speaker. The speaker explains; the slides show pictures, charts, key words and numbers."
+     "why": "Slides are a visual aid that supports the speaker. The speaker explains, and the slides show pictures, charts, key words and numbers."
     },
     {
      "t": "To hold every word the speaker will say",
-     "why": "Then the audience reads instead of listening, and the speaker becomes a narrator."
+     "why": "If every word is on the slides, people read instead of listening, and the speaker is only reading along."
     },
     {
      "t": "To replace the speaker so the talk itself can be skipped",
-     "why": "If slides can replace the speaker, a document would do the job better."
+     "why": "If the slides could replace the speaker, a document would be the better choice."
     },
     {
      "t": "To show off the app’s animation effects",
-     "why": "Effects that don’t explain anything distract from the message."
+     "why": "If an effect doesn’t explain anything, it distracts people from the message."
     }
    ]
   },
@@ -5699,19 +5699,19 @@ ICA.addUnit({
     {
      "t": "“Switching to reusable cups would cut the café’s waste bill by a third”",
      "ok": true,
-     "why": "It makes a specific claim the audience can accept, question or act on."
+     "why": "This sentence makes a specific claim. People can accept it, question it or act on it."
     },
     {
      "t": "“Café waste”",
-     "why": "That names the topic but makes no claim."
+     "why": "“Café waste” names the topic, but it doesn’t claim anything."
     },
     {
      "t": "“Some thoughts on cups”",
-     "why": "Vague: the audience can’t tell what you want them to think or do."
+     "why": "“Some thoughts” is vague. The audience can’t tell what you want them to think or do."
     },
     {
      "t": "“An overview of our recycling bins”",
-     "why": "An overview is still a topic. What is the point?"
+     "why": "“An overview” is still only a topic. What do you want to say about the bins?"
     }
    ]
   },
@@ -5724,19 +5724,19 @@ ICA.addUnit({
     {
      "t": "As the action you want the audience to take",
      "ok": true,
-     "why": "Defining purpose from the audience’s side keeps the talk focused on what should change."
+     "why": "If you start with what the audience should do, it’s easier to keep the talk focused on what should change."
     },
     {
      "t": "As the number of slides you need",
-     "why": "Slide count follows from purpose and time, not the other way around."
+     "why": "First you need your purpose and your time. Then you can work out how many slides you need."
     },
     {
      "t": "As the theme and colors you choose",
-     "why": "Design serves the purpose; it isn’t the purpose."
+     "why": "The design should support your purpose, but it can’t tell you what the purpose is."
     },
     {
      "t": "As everything you know about the topic",
-     "why": "Including everything usually buries the message."
+     "why": "If you include everything you know, the message usually gets buried."
     }
    ]
   },
@@ -5749,19 +5749,19 @@ ICA.addUnit({
     {
      "t": "Boxes are easy to move, so you can fix the story first",
      "ok": true,
-     "why": "Paper boxes are quick to rearrange or discard, so you fix the story before spending time on design."
+     "why": "You can quickly move paper boxes around or throw them away. That way, you fix the story before you spend time on design."
     },
     {
      "t": "Apps can’t create more than ten slides without a storyboard",
-     "why": "There is no such limit. The benefit is in the thinking."
+     "why": "Apps have no such limit. A storyboard helps you think your talk through."
     },
     {
      "t": "Paper storyboards are required for slides to be accessible",
-     "why": "Accessibility depends on titles, alt text, contrast and so on, not on paper planning."
+     "why": "Accessibility depends on things like titles, alt text and contrast. It doesn’t matter whether you planned on paper."
     },
     {
      "t": "It makes the final file smaller",
-     "why": "File size depends on pictures and media, not planning."
+     "why": "File size depends on pictures and media, so planning doesn’t change it."
     }
    ]
   },
@@ -5774,19 +5774,19 @@ ICA.addUnit({
     {
      "t": "About 18",
      "ok": true,
-     "why": "25 − 7 = 18 minutes of talking time, so about 18 slides at most."
+     "why": "Mei has 25 − 7 = 18 minutes to talk, so she should plan about 18 slides at most."
     },
     {
      "t": "About 25",
-     "why": "That uses the whole slot and leaves no time for questions."
+     "why": "You used the whole slot, so there’s no time left for questions."
     },
     {
      "t": "About 32",
-     "why": "That adds the question time instead of subtracting it."
+     "why": "You added the 7 minutes for questions, but they have to come out of the 25 minutes."
     },
     {
      "t": "About 7",
-     "why": "That plans only for the question time, not the talk."
+     "why": "You planned for the 7 minutes of questions, but the slides are for the talk."
     }
    ]
   },
@@ -5799,7 +5799,7 @@ ICA.addUnit({
     {
      "t": "The headlines are topics; he should rewrite them as claims",
      "ok": true,
-     "why": "Topic labels suggest the slides don’t make clear points. Headlines that tell the story on their own (“Repairs fell by half after the change”) are a sign the structure works."
+     "why": "Labels like “Data” suggest that the slides don’t make clear points. When headlines tell the story on their own (“Repairs fell by half after the change”), it’s a sign that the structure works."
     },
     {
      "t": "The storyboard is perfect because it follows a standard order",
@@ -5807,11 +5807,11 @@ ICA.addUnit({
     },
     {
      "t": "He needs more slides of data",
-     "why": "The issue is clarity of each slide’s point, not the amount of data."
+     "why": "More data won’t help while it isn’t clear what each slide is trying to say."
     },
     {
      "t": "He should add a theme before going further",
-     "why": "Design comes later. The story isn’t clear yet."
+     "why": "Design comes later. Dmitri’s story isn’t clear yet."
     }
    ]
   },
@@ -5824,19 +5824,19 @@ ICA.addUnit({
     {
      "t": "A short document or PDF that explains each point in sentences",
      "ok": true,
-     "why": "Nobody will be there to explain. A reading document puts the explanation on the page, which slides for a talk leave to the speaker."
+     "why": "The client will read it alone, so nobody will be there to explain. A document has the explanation on the page, while slides for a talk leave that to the speaker."
     },
     {
      "t": "Talk slides with one-word headlines",
-     "why": "Without a speaker, readers can’t tell what the single words mean."
+     "why": "There’s no speaker to help, so the client can’t tell what the single words mean."
     },
     {
      "t": "A slide show with background music, pictures and no words at all",
-     "why": "Music explains nothing, and the client still gets no explanation."
+     "why": "Music and pictures without words don’t explain anything, so the client still wouldn’t know what’s going on."
     },
     {
      "t": "Slides with the full text squeezed in at 10 pt",
-     "why": "That is a document squeezed onto slides, and tiny text is very hard to read on a phone."
+     "why": "Full text on slides is really a document squeezed into the wrong shape, and tiny text is very hard to read on a phone."
     }
    ]
   },
@@ -5849,19 +5849,19 @@ ICA.addUnit({
     {
      "t": "Restate the message, then ask people to sign up by the door",
      "ok": true,
-     "why": "Restating the message and recapping the key points reinforces it. Asking people to sign up on the sheet by the door tonight gives a clear, easy call to action."
+     "why": "When you repeat the message and recap the key points, people remember them better. Then you ask for something clear and easy: sign up on the sheet by the door tonight."
     },
     {
      "t": "A slide that says only “Questions?”",
-     "why": "Questions can follow, but the close should end on the message and the action."
+     "why": "You can take questions afterward, but the talk itself should end with the message and the action."
     },
     {
      "t": "A new topic the talk hasn’t covered",
-     "why": "New material at the end confuses rather than reinforces."
+     "why": "A new topic at the end confuses people, and it doesn’t strengthen your message."
     },
     {
      "t": "Thanking the audience and leaving without saying what to do next",
-     "why": "Politeness is good, but without a call to action people don’t know the next step."
+     "why": "It’s good to thank people, but they also need to know what to do next."
     }
    ]
   },
@@ -5874,19 +5874,19 @@ ICA.addUnit({
     {
      "t": "Cut or merge whole points until it fits at a normal pace",
      "ok": true,
-     "why": "Cutting content keeps the talk clear. A talk that only fits when rushed is hard to follow."
+     "why": "If he cuts content, the talk stays clear. If it only fits when he rushes, people will find it hard to follow."
     },
     {
      "t": "Speak faster on the day",
-     "why": "Rushed talks are hard to follow and still tend to overrun."
+     "why": "A rushed talk is hard to follow, and it still tends to run over."
     },
     {
      "t": "Remove the time for questions",
-     "why": "That takes away the audience’s chance to clear up doubts, and the organizer may not allow it."
+     "why": "Without questions, people can’t clear up their doubts, and the organizer may not allow it."
     },
     {
      "t": "Make the text smaller so each slide holds more information",
-     "why": "Smaller text doesn’t shorten the talk and is harder to read."
+     "why": "Smaller text doesn’t make the talk any shorter, and it’s harder to read."
     }
    ]
   },
@@ -5899,19 +5899,19 @@ ICA.addUnit({
     {
      "t": "Holds the deck’s design, so one change updates every slide",
      "ok": true,
-     "why": "Fonts, colors, background and repeated items like a logo are on the master, and a change there updates every slide that uses it."
+     "why": "The master holds the fonts, colors, background and repeated items like a logo. When you change something there, every slide that uses the master changes too."
     },
     {
      "t": "Stores the speaker’s notes",
-     "why": "Notes are attached to each slide, not the master."
+     "why": "Notes belong to each slide, so they aren’t kept in the master."
     },
     {
      "t": "Controls the order of the slides",
-     "why": "Order is set in the slide sorter or thumbnail pane."
+     "why": "You set the order in the slide sorter or the thumbnail pane."
     },
     {
      "t": "Records how long each slide is shown when you rehearse the talk",
-     "why": "That is rehearsal timing, not the master."
+     "why": "You’re thinking of rehearsal timing, which is a separate feature."
     }
    ]
   },
@@ -5924,19 +5924,19 @@ ICA.addUnit({
     {
      "t": "4.5:1",
      "ok": true,
-     "why": "Level AA sets 4.5:1 for normal text and 3:1 for large text."
+     "why": "At level AA, normal text needs at least 4.5:1, and large text needs at least 3:1."
     },
     {
      "t": "3:1",
-     "why": "3:1 is the minimum for large text (18 pt, or 14 pt bold), not normal text."
+     "why": "A ratio of 3:1 is enough only for large text (18 pt, or 14 pt bold)."
     },
     {
      "t": "7:1",
-     "why": "7:1 is the enhanced AAA level for normal text, above the AA minimum."
+     "why": "A ratio of 7:1 is what the stricter AAA level asks for with normal text. AA asks for less."
     },
     {
      "t": "21:1",
-     "why": "21:1 is the maximum possible (black on white), not a minimum."
+     "why": "A ratio of 21:1 is the highest possible contrast, black on white. The minimum is much lower."
     }
    ]
   },
@@ -5949,19 +5949,19 @@ ICA.addUnit({
     {
      "t": "At least 18 point, or at least 14 point bold",
      "ok": true,
-     "why": "Large text needs a lower minimum ratio (3:1) because bigger letters are easier to see."
+     "why": "Bigger letters are easier to see, so large text can have a lower minimum ratio (3:1)."
     },
     {
      "t": "Anything in capitals",
-     "why": "Capitals don’t make text large, and long runs of capitals are harder to read."
+     "why": "Capital letters don’t count as large text, and a lot of capitals in a row are harder to read."
     },
     {
      "t": "Any slide title",
-     "why": "A title counts as large only if it meets the size definition."
+     "why": "A title only counts as large text if it’s big enough to meet the size rule."
     },
     {
      "t": "At least 12 point",
-     "why": "12 point is normal text and needs 4.5:1."
+     "why": "Text at 12 point is normal text, so it needs 4.5:1."
     }
    ]
   },
@@ -5974,19 +5974,19 @@ ICA.addUnit({
     {
      "t": "It becomes the slide’s real title, used by screen readers",
      "ok": true,
-     "why": "Placeholder text becomes the slide’s real title: it follows theme changes and is used by screen readers and navigation. A drawn text box looks the same but isn’t treated as the title and keeps its own formatting."
+     "why": "The app treats text in the placeholder as the slide’s real title, so it follows theme changes, and screen readers and navigation use it. A text box you draw may look the same, but it isn’t treated as the title and keeps its own formatting."
     },
     {
      "t": "Text boxes can’t hold bold text",
-     "why": "They can. The difference is how the app treats the text."
+     "why": "Text boxes can hold bold text too. What matters is how the app treats the text."
     },
     {
      "t": "Placeholders make the file smaller",
-     "why": "File size isn’t the reason; behavior is."
+     "why": "A placeholder doesn’t change the file size. What matters is how the app treats the text."
     },
     {
      "t": "Text boxes you draw yourself can’t be printed or exported to PDF",
-     "why": "They print fine. The problems are structure and consistency."
+     "why": "Text boxes print and export without trouble. The problems are structure and consistency."
     }
    ]
   },
@@ -5999,19 +5999,19 @@ ICA.addUnit({
     {
      "t": "No: normal text needs 4.5:1, with no rounding up",
      "ok": true,
-     "why": "WCAG says computed values shouldn’t be rounded, and 4.48 is below 4.5. Darken the band, or make it large text if the design allows."
+     "why": "WCAG says you shouldn’t round the values you calculate, and 4.48 is below 4.5. You could make the band darker, or make the text large if the design allows it."
     },
     {
      "t": "Yes: 4.48 rounds to 4.5",
-     "why": "WCAG explicitly says computed values shouldn’t be rounded."
+     "why": "WCAG clearly says that you shouldn’t round the values you calculate."
     },
     {
      "t": "Yes: 16 pt counts as large text",
-     "why": "Large text starts at 18 pt (or 14 pt bold)."
+     "why": "Text only counts as large from 18 pt (or 14 pt bold), so 16 pt regular text is too small."
     },
     {
      "t": "Contrast rules don’t apply to slides, only to websites",
-     "why": "They are the accepted reference for readable digital content, including slides."
+     "why": "The WCAG rules are the accepted reference for readable digital content, and that includes slides."
     }
    ]
   },
@@ -6024,19 +6024,19 @@ ICA.addUnit({
     {
      "t": "As a rule of thumb, not a standard",
      "ok": true,
-     "why": "Some presenters find it useful. Heuristics can help, but the real tests are readability and whether the slide supports what you say."
+     "why": "Some presenters find this advice useful, and rules of thumb can help. What really matters is whether people can read the slide and whether it supports what you say."
     },
     {
      "t": "As an international accessibility standard",
-     "why": "No standard sets bullet counts. WCAG sets things like contrast ratios."
+     "why": "No standard says how many bullets you can have. WCAG covers things like contrast ratios."
     },
     {
      "t": "As a legal requirement for workplace slides",
-     "why": "There is no such law."
+     "why": "No law limits the bullets on your slides at work."
     },
     {
      "t": "As a feature every app enforces automatically",
-     "why": "Apps don’t limit bullets."
+     "why": "Apps let you add as many bullets as you like."
     }
    ]
   },
@@ -6049,19 +6049,19 @@ ICA.addUnit({
     {
      "t": "Add it once to the theme in Slide → Edit theme",
      "ok": true,
-     "why": "The theme at the top of the theme builder works like a master: anything placed there appears on every slide that uses it."
+     "why": "In the theme builder, the theme at the top works like a master. If Ana puts the logo there, it appears on every slide that uses the theme."
     },
     {
      "t": "Paste the logo onto each slide by hand, in the same place",
-     "why": "It works, but every copy can drift out of place, and changing the logo later means editing every slide."
+     "why": "Pasting works, but the logos can end up in slightly different places. If the logo changes later, Ana has to edit every slide."
     },
     {
      "t": "Put the logo in the speaker notes",
-     "why": "Notes are only for the presenter; the audience never sees them."
+     "why": "Only the presenter sees the notes, so the audience would never see the logo."
     },
     {
      "t": "It can’t be done in Google Slides",
-     "why": "Google Slides has a theme builder for exactly this."
+     "why": "Google Slides can do this. It has a theme builder for changes that apply to the whole deck."
     }
    ]
   },
@@ -6074,19 +6074,19 @@ ICA.addUnit({
     {
      "t": "Projectors in lit rooms make low contrast even weaker",
      "ok": true,
-     "why": "Projectors in lit rooms wash out colors. WCAG minimums were written for screens; slides need more contrast, not less, to survive projection."
+     "why": "In a lit room, a projector’s colors look washed out. The WCAG minimums were written for screens, so projected slides need even more contrast than that."
     },
     {
      "t": "The hall’s projector can’t show the color blue at all",
-     "why": "Projectors show blue; the problem is contrast."
+     "why": "Projectors can show blue. Priya’s problem is the contrast between the text and the background."
     },
     {
      "t": "Her font is too modern",
-     "why": "Font style matters less than contrast here."
+     "why": "The style of the font matters less here than the contrast."
     },
     {
      "t": "The slide master is broken",
-     "why": "The master only sets the design. The design itself has too little contrast for the room."
+     "why": "The slide master only holds the design, and it’s working. The design itself has too little contrast for this room."
     }
    ]
   },
@@ -6099,19 +6099,19 @@ ICA.addUnit({
     {
      "t": "The audience reads ahead and stops listening, and you face the screen",
      "ok": true,
-     "why": "People read faster than you speak, so they finish first and switch off. Microsoft’s Speaker Coach even warns presenters who do this. Keep short headlines and explain aloud."
+     "why": "People read faster than you speak, so they finish first and stop listening. Microsoft’s Speaker Coach even warns presenters who do this. Keep the headlines short and explain the rest aloud."
     },
     {
      "t": "It damages the microphone",
-     "why": "It doesn’t. The problem is how people take in information."
+     "why": "The microphone will be fine. The trouble is how people take in information."
     },
     {
      "t": "Slides apps don’t allow it",
-     "why": "Apps can’t stop you reading. It is a habit, not a setting."
+     "why": "No app can stop you from reading aloud. It’s a habit that you can change yourself."
     },
     {
      "t": "It makes the deck file larger",
-     "why": "Reading aloud has nothing to do with file size."
+     "why": "Reading aloud has nothing to do with the size of the file."
     }
    ]
   },
@@ -6124,19 +6124,19 @@ ICA.addUnit({
     {
      "t": "No. You still need to check its license",
      "ok": true,
-     "why": "Check the license on the image’s source page. Google’s help says it can’t know whether your use is permitted and leaves that check to you."
+     "why": "You’ll find the license on the image’s source page. Google’s help says it can’t know whether you’re allowed to use an image, so it leaves that check to you."
     },
     {
      "t": "Yes, anything the app finds is licensed",
-     "why": "Search finds images; it doesn’t license them."
+     "why": "The search finds images, but it doesn’t give you a license to use them."
     },
     {
      "t": "Yes, as long as the deck is free to view",
-     "why": "Copyright applies whether or not you charge."
+     "why": "Copyright applies whether or not you charge people money."
     },
     {
      "t": "Only if you resize it",
-     "why": "Changing size doesn’t change permission."
+     "why": "If you change the size of an image, you still need permission to use it."
     }
    ]
   },
@@ -6149,19 +6149,19 @@ ICA.addUnit({
     {
      "t": "Make one point, stated in the headline",
      "ok": true,
-     "why": "Highlight the key data. The audience sees it for seconds, and one clear point is what they can take in."
+     "why": "People see the chart for a few seconds, and in that time they can take in one clear point. Highlight the data that shows it."
     },
     {
      "t": "Show every value from the spreadsheet it came from",
-     "why": "That is a spreadsheet’s job; on a slide it overwhelms."
+     "why": "If people need every value, give them the spreadsheet. On a slide, that many numbers are overwhelming."
     },
     {
      "t": "Use 3D to look more impressive",
-     "why": "3D distorts sizes and makes comparisons harder."
+     "why": "A 3D effect distorts sizes, so the values are harder to compare."
     },
     {
      "t": "Use as many colors as possible",
-     "why": "Too many colors hide what matters; highlight one thing."
+     "why": "With too many colors, people can’t see what matters. Highlight one thing."
     }
    ]
   },
@@ -6174,19 +6174,19 @@ ICA.addUnit({
     {
      "t": "“Bar chart of monthly sign-ups: steady at about 20 until June, then jumping to 55 after the school fair.”",
      "ok": true,
-     "why": "It gives the kind of chart, the point and the key numbers."
+     "why": "This alt text says what kind of chart it is, what it shows and which numbers matter."
     },
     {
      "t": "“Chart”",
-     "why": "A screen reader user learns nothing about what it shows."
+     "why": "Someone using a screen reader would hear only “Chart” and learn nothing about what it shows."
     },
     {
      "t": "“An image of a chart with blue bars”",
-     "why": "It starts with “an image of”, which screen readers already announce, and describes colors instead of meaning."
+     "why": "Screen readers already announce that it’s an image, so you don’t need “an image of”. The text also describes the colors and leaves out what the chart means."
     },
     {
      "t": "“signups_final_v3.png”",
-     "why": "A file name means nothing to a listener."
+     "why": "For someone who’s listening, a file name doesn’t mean anything."
     }
    ]
   },
@@ -6199,19 +6199,19 @@ ICA.addUnit({
     {
      "t": "Little evidence that teaching to a preferred style improves learning",
      "ok": true,
-     "why": "The review found the claim wasn’t supported. Relevant pictures with words tend to help most people, whatever style they prefer."
+     "why": "The review found little support for the trainer’s claim. Pictures that fit the words tend to help most people, whatever style they prefer."
     },
     {
      "t": "Strong proof that visual learners learn best from pictures and few words",
-     "why": "The review found no such proof."
+     "why": "The review looked for proof like this and didn’t find it."
     },
     {
      "t": "That everyone is an auditory learner",
-     "why": "The review made no such claim."
+     "why": "The review didn’t say that everyone is an auditory learner, or anything like it."
     },
     {
      "t": "That learning styles are a WCAG requirement",
-     "why": "WCAG is about access to content. It says nothing about learning styles."
+     "why": "WCAG is about access to content, and it doesn’t mention learning styles."
     }
    ]
   },
@@ -6224,19 +6224,19 @@ ICA.addUnit({
     {
      "t": "The video won’t play; he needed a downloaded copy or a still picture",
      "ok": true,
-     "why": "An online video plays from the internet. Without a connection, he needs a copy on the computer (if he may download it) or a fallback picture and a sentence about the clip."
+     "why": "An online video plays from the internet. For a room without a connection, Sione needs a copy on the computer (if he’s allowed to download it), or a still picture and a sentence about the clip."
     },
     {
      "t": "It plays from the deck file, because online videos are saved inside the deck",
-     "why": "Online videos stay on the internet; the deck only points to them."
+     "why": "Online videos stay on the internet. The deck only holds a link to them."
     },
     {
      "t": "It plays, but without sound",
-     "why": "Without a connection it doesn’t play at all."
+     "why": "Without a connection, the video doesn’t play at all."
     },
     {
      "t": "It plays in lower quality",
-     "why": "Lower quality needs a slow connection. With no connection there is nothing to play."
+     "why": "Lower quality can happen when the connection is slow. Here, there’s no connection, so nothing can play."
     }
    ]
   },
@@ -6249,19 +6249,19 @@ ICA.addUnit({
     {
      "t": "Whether the captions are still there",
      "ok": true,
-     "why": "Microsoft says Compress Media removes caption files. Compress first, then add captions, or keep an uncompressed copy."
+     "why": "Microsoft says that Compress Media removes caption files. Tomás should compress first and add the captions afterward, or keep an uncompressed copy."
     },
     {
      "t": "Whether the slide master was deleted",
-     "why": "Compressing media doesn’t affect the master."
+     "why": "Compress Media only works on media, so the slide master stays as it was."
     },
     {
      "t": "Whether his speaker notes were translated",
-     "why": "Compression doesn’t translate notes."
+     "why": "Compress Media doesn’t translate anything, so his notes are still the same."
     },
     {
      "t": "Nothing: compression never changes media",
-     "why": "Compression changes the media files, and Microsoft documents that captions are removed."
+     "why": "Compression does change the media files, and Microsoft’s help says that captions are removed."
     }
    ]
   },
@@ -6274,19 +6274,19 @@ ICA.addUnit({
     {
      "t": "NC means non-commercial, so this use may not be allowed",
      "ok": true,
-     "why": "A paid business workshop may fall outside the license, so she should find another image or ask permission. The NC condition restricts commercial use."
+     "why": "NC limits commercial use, and a paid workshop run as a business may fall outside the license. Lucía should find another image or ask for permission."
     },
     {
      "t": "No issue, because any Creative Commons image can be used for anything",
-     "why": "CC licenses have conditions; NC limits commercial use."
+     "why": "Creative Commons licenses come with conditions. NC, for example, limits commercial use."
     },
     {
      "t": "No issue if she removes the credit",
-     "why": "Removing credit breaks the license further; BY requires attribution."
+     "why": "BY means that she has to credit the author. If she removes the credit, she breaks the license in another way too."
     },
     {
      "t": "No issue if she crops the photo",
-     "why": "Cropping doesn’t change the license conditions."
+     "why": "If she crops the photo, the same license conditions still apply."
     }
    ]
   },
@@ -6299,19 +6299,19 @@ ICA.addUnit({
     {
      "t": "One gentle transition, such as a fade, used the same way throughout",
      "ok": true,
-     "why": "It moves smoothly from slide to slide without drawing attention to itself."
+     "why": "A gentle fade takes people smoothly from slide to slide, and they hardly notice it."
     },
     {
      "t": "A different flashy transition on every slide",
-     "why": "Varied effects draw the eye to the effects and slow the talk."
+     "why": "When every slide has a different effect, people watch the effects, and the talk slows down."
     },
     {
      "t": "A transition that flashes five times a second",
-     "why": "Flashing more than three times a second is a seizure risk under WCAG."
+     "why": "Under WCAG, anything that flashes more than three times a second is a seizure risk."
     },
     {
      "t": "A slow, spinning transition that takes five seconds between every slide",
-     "why": "It wastes time and pulls attention from the content."
+     "why": "Five seconds between every slide wastes time, and the spinning pulls attention away from the content."
     }
    ]
   },
@@ -6324,19 +6324,19 @@ ICA.addUnit({
     {
      "t": "Replace it with a visual that shows the point, or leave space",
      "ok": true,
-     "why": "Something such as a simple schedule diagram shows the point. Decorative pictures can pull attention away from the message; a relevant visual or white space works better."
+     "why": "A simple schedule diagram, for example, would show Fatima’s point. Decorative pictures can pull attention away from the message, so a relevant visual or some white space works better."
     },
     {
      "t": "Keep it, because any photo makes slides more memorable for people",
-     "why": "Irrelevant pictures don’t aid memory of the point and can distract."
+     "why": "A picture that has nothing to do with the point doesn’t help people remember it, and it can distract them."
     },
     {
      "t": "Add three more stock photos for balance",
-     "why": "More decoration makes the distraction worse."
+     "why": "One decorative photo already distracts people, and three more would make it worse."
     },
     {
      "t": "Animate the photo to spin in",
-     "why": "Motion draws even more attention to the irrelevant picture."
+     "why": "If the photo spins in, people pay even more attention to a picture that doesn’t matter."
     }
    ]
   },
@@ -6349,19 +6349,19 @@ ICA.addUnit({
     {
      "t": "The current slide, the next slide, speaker notes and a timer",
      "ok": true,
-     "why": "It also shows the time of day and tools such as a pen and a black-screen button. The audience sees only the slide."
+     "why": "The presenter also sees the time of day and tools such as a pen and a black-screen button. The audience sees only the slide."
     },
     {
      "t": "Only the current slide, exactly as the audience sees it on the big screen",
-     "why": "That is the audience’s view, not presenter view."
+     "why": "The audience sees only the current slide, but the presenter gets more than that."
     },
     {
      "t": "The slide master for editing",
-     "why": "The master is edited in Slide Master view, not while presenting."
+     "why": "You edit the master in Slide Master view, not while you’re presenting."
     },
     {
      "t": "The audience’s webcams",
-     "why": "That is the meeting app, not presenter view."
+     "why": "You’d see the audience’s webcams in the meeting app, not in presenter view."
     }
    ]
   },
@@ -6374,19 +6374,19 @@ ICA.addUnit({
     {
      "t": "Short prompts: the point, an example, a number",
      "ok": true,
-     "why": "Prompts such as the point, an example, a number and the link to the next slide let you glance and talk. A full script tempts you to read."
+     "why": "With short prompts, you can glance down and keep talking. You could also add the link to the next slide. If you have a full script, you’ll be tempted to read it."
     },
     {
      "t": "A full word-for-word script written out for every slide",
-     "why": "Reading a script usually sounds flat and is easy to lose your place in."
+     "why": "A script usually sounds flat when you read it aloud, and it’s easy to lose your place."
     },
     {
      "t": "A copy of the slide text",
-     "why": "That adds nothing you can’t already see."
+     "why": "You can already see the slide, so a copy of its text doesn’t help you."
     },
     {
      "t": "Private comments about audience members",
-     "why": "Notes travel with the file and may be seen. Never write anything you wouldn’t say."
+     "why": "Notes travel with the file, and other people may see them. Never write anything there that you wouldn’t say."
     }
    ]
   },
@@ -6399,19 +6399,19 @@ ICA.addUnit({
     {
      "t": "Two displays connected (one can be the laptop’s own screen)",
      "ok": true,
-     "why": "LibreOffice’s help says the console works only when two displays are connected."
+     "why": "LibreOffice’s help says that the console works only when two displays are connected."
     },
     {
      "t": "An internet connection",
-     "why": "The console runs locally; it doesn’t need the internet."
+     "why": "The console runs on your own computer, so it doesn’t need the internet."
     },
     {
      "t": "A paid license",
-     "why": "LibreOffice is free, including the Presenter Console."
+     "why": "LibreOffice is free, and that includes the Presenter Console."
     },
     {
      "t": "A Microsoft account",
-     "why": "LibreOffice doesn’t use Microsoft accounts."
+     "why": "You don’t need a Microsoft account for LibreOffice."
     }
    ]
   },
@@ -6424,19 +6424,19 @@ ICA.addUnit({
     {
      "t": "A window running the slide show, not his whole screen",
      "ok": true,
-     "why": "For example, PowerPoint’s “Browsed by an individual (window)” mode. Sharing just the slide window hides notifications and private windows and lets him still see the meeting."
+     "why": "In PowerPoint, for example, Sione can use the “Browsed by an individual (window)” mode. If he shares only that window, nobody sees his notifications or private windows, and he can still see the meeting."
     },
     {
      "t": "His entire screen, with email open in case questions arrive",
-     "why": "Everything on screen is shared, including messages that pop up."
+     "why": "People would see everything on his screen, including any messages that pop up."
     },
     {
      "t": "Presenter view, so people can read his notes",
-     "why": "Notes are for him, and the slide appears small."
+     "why": "The notes are only for Sione, and in presenter view the slide looks small."
     },
     {
      "t": "Nothing; he should describe the slides aloud",
-     "why": "That loses the visual aid entirely."
+     "why": "If he only describes the slides, people lose the visual aid completely."
     }
    ]
   },
@@ -6449,19 +6449,19 @@ ICA.addUnit({
     {
      "t": "A reliable internet connection and a good microphone",
      "ok": true,
-     "why": "The feature relies on Microsoft’s cloud speech service, so your speech is sent to Microsoft. Microsoft recommends a headset microphone."
+     "why": "Your speech is sent to Microsoft’s cloud speech service, which writes the subtitles, so you need the internet. Microsoft also recommends a headset microphone."
     },
     {
      "t": "Nothing special, because they work offline on any computer",
-     "why": "They rely on a cloud service, so a connection is needed."
+     "why": "The subtitles come from a cloud service, so they don’t work offline."
     },
     {
      "t": "A second monitor",
-     "why": "Subtitles work on one screen."
+     "why": "Live subtitles work with only one screen."
     },
     {
      "t": "A slide master with captions turned on",
-     "why": "Subtitles are set in Subtitle Settings, not the master."
+     "why": "You turn subtitles on in Subtitle Settings, not in the slide master."
     }
    ]
   },
@@ -6474,19 +6474,19 @@ ICA.addUnit({
     {
      "t": "Rehearse aloud, learn the first minute well, and call the feeling excitement",
      "ok": true,
-     "why": "Rehearsing aloud makes the talk familiar. Nerves are strongest at the start. In one study, people who said “I am excited” came across better."
+     "why": "When Amara rehearses aloud, the talk becomes familiar, and a well-learned first minute helps when nerves are strongest. In one study, people who said “I am excited” came across better."
     },
     {
      "t": "Avoid rehearsing so she doesn’t overthink it",
-     "why": "Skipping rehearsal means discovering problems in front of the audience."
+     "why": "If she skips rehearsal, she’ll find the problems when she’s already in front of the audience."
     },
     {
      "t": "Memorize every word so she never has to think",
-     "why": "A word-for-word script is fragile: one lost sentence can stop her."
+     "why": "If she memorizes every word, one forgotten sentence can stop her."
     },
     {
      "t": "Tell herself to calm down until her heart slows",
-     "why": "Trying to force calm is hard while nervous. In the study, calling the feeling excitement worked better than telling yourself to calm down."
+     "why": "It’s hard to force yourself to be calm when you’re nervous. In the study, people did better when they called the feeling excitement than when they told themselves to calm down."
     }
    ]
   },
@@ -6499,19 +6499,19 @@ ICA.addUnit({
     {
      "t": "Share the sound too: present a tab or turn on system audio",
      "ok": true,
-     "why": "In Meet, presenting a Chrome tab shares the tab’s audio; Google’s help says window and full-screen sharing need system audio turned on."
+     "why": "If you present a Chrome tab in Meet, the tab’s sound is shared too. Google’s help says that for a window or the full screen, you need to turn on system audio."
     },
     {
      "t": "Turn up the volume on his own laptop so the audience can hear",
-     "why": "The audience can’t hear what isn’t being shared, however loud it is locally."
+     "why": "However loud the video is on his laptop, the audience can’t hear sound that isn’t being shared."
     },
     {
      "t": "Switch to presenter view",
-     "why": "Presenter view doesn’t send sound to the meeting."
+     "why": "Presenter view doesn’t send any sound to the meeting."
     },
     {
      "t": "Add captions to the video",
-     "why": "Captions help, but they don’t fix missing audio."
+     "why": "Captions are helpful, but the audience still wouldn’t hear the video."
     }
    ]
   },
@@ -6524,19 +6524,19 @@ ICA.addUnit({
     {
      "t": "So everyone, including remote listeners, hears the question",
      "ok": true,
-     "why": "Microphones often don’t pick up questions from the floor, and people at the back may not hear them. So repeating the question helps the whole room, remote listeners and any recording."
+     "why": "Microphones often miss questions from the audience, and people at the back may not hear them. If you repeat the question, everyone in the room, online and on the recording knows what was asked."
     },
     {
      "t": "To use up time",
-     "why": "Repeating briefly isn’t about time; it is about everyone hearing the question."
+     "why": "It only takes a moment to repeat a question, and you do it for the listeners."
     },
     {
      "t": "Because you must never answer the first time",
-     "why": "There is no such rule; repetition is for clarity."
+     "why": "No rule says you have to wait. Speakers repeat a question to make things clear."
     },
     {
      "t": "To change the question into an easier one that you can answer",
-     "why": "Rephrasing should be faithful, not a way to dodge."
+     "why": "When you rephrase a question, it should still mean the same. Don’t use it to dodge the question."
     }
    ]
   },
@@ -6549,19 +6549,19 @@ ICA.addUnit({
     {
      "t": "Use the meeting app’s live captions, plus key terms on slides",
      "ok": true,
-     "why": "Keynote has no built-in live captions, but most meeting apps do (or the computer’s own captions), and everyone can turn them on. Written names and terms help when captions get them wrong."
+     "why": "Keynote has no built-in live captions, but most meeting apps do, and everyone in the meeting can turn them on. The computer’s own captions are another option. Written names and terms help when the captions get them wrong."
     },
     {
      "t": "Turn on Keynote’s Subtitle Settings before the meeting starts",
-     "why": "That is a PowerPoint feature; Keynote doesn’t have built-in live captions."
+     "why": "Subtitle Settings belongs to PowerPoint. Keynote doesn’t have built-in live captions."
     },
     {
      "t": "Speak more slowly and skip captions",
-     "why": "Pace helps a little, but captions give a text version of the talk."
+     "why": "It helps a little if Mei speaks more slowly, but with captions her colleague can read what she says."
     },
     {
      "t": "Send the slides afterward only",
-     "why": "Useful, but the colleague would miss the talk itself."
+     "why": "The slides are useful afterward, but her colleague would miss the talk itself."
     }
    ]
   },
@@ -6574,19 +6574,19 @@ ICA.addUnit({
     {
      "t": "Review → Check Accessibility",
      "ok": true,
-     "why": "It opens the Accessibility pane in desktop PowerPoint and PowerPoint for the web, and also runs in the background."
+     "why": "Check Accessibility opens the Accessibility pane in desktop PowerPoint and PowerPoint for the web. The checker also runs in the background."
     },
     {
      "t": "Design → Slide Size",
-     "why": "That sets the aspect ratio."
+     "why": "Slide Size is where you set the aspect ratio."
     },
     {
      "t": "Slide Show → Rehearse Timings",
-     "why": "That times your rehearsal."
+     "why": "Rehearse Timings records how long you take when you practice."
     },
     {
      "t": "View → Slide Master",
-     "why": "That edits the deck’s design."
+     "why": "Slide Master is where you edit the deck’s design."
     }
    ]
   },
@@ -6599,19 +6599,19 @@ ICA.addUnit({
     {
      "t": "Screen reader users move through a deck by slide titles",
      "ok": true,
-     "why": "Identical or missing titles leave them lost. Microsoft recommends a unique, descriptive title on every slide; a title can be moved off the slide if the design needs it hidden."
+     "why": "If titles are missing or all the same, these users get lost. Microsoft recommends a unique, descriptive title on every slide. If your design has no room for it, you can move the title off the slide."
     },
     {
      "t": "Titles make the file smaller",
-     "why": "Titles don’t affect file size meaningfully."
+     "why": "Titles make almost no difference to the size of the file."
     },
     {
      "t": "Apps won’t save a deck without titles",
-     "why": "They will; the problem is accessibility and navigation."
+     "why": "Apps will save a deck without titles, but it’s less accessible and harder to move around in."
     },
     {
      "t": "Titles are needed for slide transitions and animations to work",
-     "why": "Transitions work without titles."
+     "why": "Transitions work even if a slide has no title."
     }
    ]
   },
@@ -6624,19 +6624,19 @@ ICA.addUnit({
     {
      "t": "The order in which the objects were added to the slide",
      "ok": true,
-     "why": "It may not match where objects appear, so check it in desktop PowerPoint’s Reading Order pane, or add objects in a sensible order."
+     "why": "This order may not match what you see on the slide. You can check it in the Reading Order pane in desktop PowerPoint, or add your objects in a sensible order."
     },
     {
      "t": "Their position on the slide, from top to bottom and left to right",
-     "why": "Position doesn’t set the reading order."
+     "why": "A screen reader doesn’t go by where things are on the slide."
     },
     {
      "t": "Their color",
-     "why": "Color has no effect on reading order."
+     "why": "The color of an object makes no difference to a screen reader."
     },
     {
      "t": "Their size, largest first",
-     "why": "Size doesn’t set the order either."
+     "why": "A screen reader doesn’t go by the size of the objects."
     }
    ]
   },
@@ -6649,19 +6649,19 @@ ICA.addUnit({
     {
      "t": "About 100 MB",
      "ok": true,
-     "why": "40 seconds × 20 megabits per second = 800 megabits; ÷ 8 bits per byte = 100 megabytes."
+     "why": "First, 40 seconds × 20 megabits per second = 800 megabits. There are 8 bits in a byte, so 800 ÷ 8 = 100 megabytes."
     },
     {
      "t": "About 800 MB",
-     "why": "800 is the number of megabits. Divide by 8 to get megabytes."
+     "why": "You found the number of megabits, which is 800. Now divide by 8 to get megabytes."
     },
     {
      "t": "About 2.5 MB",
-     "why": "That divides the bit rate by 8 but forgets to multiply by the 40 seconds."
+     "why": "You divided the bit rate by 8, but you also need to multiply by the 40 seconds."
     },
     {
      "t": "About 5 MB",
-     "why": "That divides the 40 seconds by 8 but forgets the bit rate of 20 megabits per second."
+     "why": "You divided the 40 seconds by 8, but you also need the bit rate of 20 megabits per second."
     }
    ]
   },
@@ -6674,19 +6674,19 @@ ICA.addUnit({
     {
      "t": "You want a fixed final version that opens anywhere",
      "ok": true,
-     "why": "A PDF keeps the layout and fonts and can’t be accidentally edited; a link gives the latest version and control over access."
+     "why": "A PDF keeps the layout and fonts, and nobody can edit it by accident. A link is better when people need the latest version or when you want to control access."
     },
     {
      "t": "You want several people editing together this week",
-     "why": "That needs a shared link with edit permission."
+     "why": "To edit together, people need a shared link with edit permission."
     },
     {
      "t": "You want the animations to play",
-     "why": "PDFs don’t keep animations or video."
+     "why": "Animations and videos don’t play in a PDF."
     },
     {
      "t": "You want to update it later and have everyone see the change",
-     "why": "A PDF is a snapshot; only a live link updates."
+     "why": "A PDF stays as it was on the day you saved it. Only a live link shows later changes."
     }
    ]
   },
@@ -6699,19 +6699,19 @@ ICA.addUnit({
     {
      "t": "The whole slide shows, with empty bands at the left and right",
      "ok": true,
-     "why": "The slide fills the height and keeps its shape; nothing is cut off or stretched."
+     "why": "The slide fills the height of the screen and keeps its shape, so there’s empty space at the sides. Nothing is cut off or stretched."
     },
     {
      "t": "The top and bottom of each slide are cut off to fill the screen",
-     "why": "Slides apps scale slides to fit rather than crop them."
+     "why": "Slides apps shrink or enlarge a slide until it fits. They don’t cut parts off."
     },
     {
      "t": "The text is stretched sideways",
-     "why": "The slide keeps its proportions."
+     "why": "The slide keeps its proportions, so the text isn’t stretched."
     },
     {
      "t": "The deck refuses to play",
-     "why": "Mismatched shapes still play."
+     "why": "A deck still plays when its shape doesn’t match the screen."
     }
    ]
   },
@@ -6724,7 +6724,7 @@ ICA.addUnit({
     {
      "t": "Label each line directly and make one of them dashed",
      "ok": true,
-     "why": "A second signal (a direct label or a line style) survives grayscale printing and works for people with color vision deficiency."
+     "why": "A direct label or a dashed line is a second signal besides color. People can still see it in a grayscale printout, and it helps people with color vision deficiency."
     },
     {
      "t": "Make both colors brighter",
@@ -6732,11 +6732,11 @@ ICA.addUnit({
     },
     {
      "t": "Add a color legend in the corner",
-     "why": "A legend still depends on telling the colors apart."
+     "why": "To use a legend, people still have to tell the colors apart."
     },
     {
      "t": "Use two shades of blue instead",
-     "why": "Two similar colors are even harder to tell apart."
+     "why": "Two shades of blue are even harder to tell apart than blue and orange."
     }
    ]
   },
@@ -6749,19 +6749,19 @@ ICA.addUnit({
     {
      "t": "The speaker notes, comments and hidden slides",
      "ok": true,
-     "why": "They travel with the file, so private notes or comments can reach the recipients. PowerPoint’s Inspect Document can find and remove them."
+     "why": "Notes, comments and hidden slides travel with the file, so the other organization could read private remarks. PowerPoint’s Inspect Document can find and remove them."
     },
     {
      "t": "Whether the transitions are all the same style",
-     "why": "Consistency is nice, but it isn’t a risk when sharing."
+     "why": "It’s nice when transitions match, but it isn’t a risk if they don’t."
     },
     {
      "t": "Whether the file name is in capitals",
-     "why": "File name style isn’t the risk here."
+     "why": "A file name in capitals won’t cause Ana any trouble here."
     },
     {
      "t": "Whether the slide numbers start at 1",
-     "why": "Minor, and not a privacy or accessibility risk."
+     "why": "Slide numbers are a small detail, and they don’t put privacy or accessibility at risk."
     }
    ]
   },
@@ -6774,19 +6774,19 @@ ICA.addUnit({
     {
      "t": "It has no built-in checker, so she must check by hand",
      "ok": true,
-     "why": "Google Slides has no built-in accessibility checker, so she should check titles, alt text, contrast, color use and link text by hand. Google’s help covers alt text, contrast and links but doesn’t offer a checker."
+     "why": "Google Slides has no accessibility checker, so Lucía should go through titles, alt text, contrast, color use and link text herself. Google’s help covers alt text, contrast and links but doesn’t offer a checker."
     },
     {
      "t": "She can run Review → Check Accessibility in Google Slides",
-     "why": "That is PowerPoint’s menu, not Google Slides’."
+     "why": "You’ll find that menu in PowerPoint, but Google Slides doesn’t have it."
     },
     {
      "t": "Google Slides decks are automatically accessible",
-     "why": "Accessibility depends on how the deck is built."
+     "why": "No app makes a deck accessible automatically. It depends on how you build it."
     },
     {
      "t": "Accessibility checks only matter for printed handouts",
-     "why": "They matter most for people using the deck on screen, such as screen reader users."
+     "why": "These checks matter most for people who use the deck on a screen, such as people with a screen reader."
     }
    ]
   },
@@ -6799,19 +6799,19 @@ ICA.addUnit({
     {
      "t": "After the talk, at least ten parents sign up to help at the fair",
      "ok": true,
-     "why": "It says what the audience should do afterward, and you can check whether it happened."
+     "why": "This purpose says what the audience should do after the talk, and you can check whether it happened."
     },
     {
      "t": "I will talk about the school fair",
-     "why": "That describes what the speaker will do, not what should change for the audience."
+     "why": "Here, the speaker says what they’ll do, but we don’t learn what should change for the audience."
     },
     {
      "t": "To show my slides about the fair",
-     "why": "Showing slides is a method, not a purpose."
+     "why": "You show slides to reach your purpose, so showing them can’t be the purpose itself."
     },
     {
      "t": "To cover the full history of the fair, from its first year to today",
-     "why": "Covering a topic isn’t a purpose, and the full history may not serve one."
+     "why": "“Covering” a topic doesn’t say what should change for the audience, and they may not need the full history."
     }
    ]
   },
@@ -6824,19 +6824,19 @@ ICA.addUnit({
     {
      "t": "The talk has two messages: she should choose one, or plan two talks",
      "ok": true,
-     "why": "A main message fits in one sentence. Two changes usually mean two messages competing for attention."
+     "why": "A main message fits in one sentence. If Hana needs to explain two changes, she probably has two messages competing for attention."
     },
     {
      "t": "She should speak faster",
-     "why": "Speed doesn’t turn two messages into one."
+     "why": "Even if Hana speaks faster, she still has two messages."
     },
     {
      "t": "She needs more slides, so that both changes can fit into the same talk",
-     "why": "More slides make the talk longer, not clearer."
+     "why": "More slides would make the talk longer, but it wouldn’t be any clearer."
     },
     {
      "t": "A main message should be three sentences long",
-     "why": "A main message is one sentence: a claim people can repeat."
+     "why": "A main message is one sentence, a claim that people can repeat."
     }
    ]
   },
@@ -6849,19 +6849,19 @@ ICA.addUnit({
     {
      "t": "A headline, a rough sketch of the visual, and what you will say",
      "ok": true,
-     "why": "Those three things are enough to test the story before any slide is built."
+     "why": "With these three things, you can test your story before you build any slides."
     },
     {
      "t": "The final fonts and colors",
-     "why": "Design comes later, once the story works."
+     "why": "You choose the design later, once the story works."
     },
     {
      "t": "Every word of the talk",
-     "why": "A storyboard holds one line of what you’ll say, not a full script."
+     "why": "In a storyboard, you write one line about what you’ll say. You don’t need the full script."
     },
     {
      "t": "Only the slide number",
-     "why": "A number alone doesn’t show whether the story works."
+     "why": "From a number alone, you can’t tell whether the story works."
     }
    ]
   },
@@ -6874,19 +6874,19 @@ ICA.addUnit({
     {
      "t": "“Book your next meeting room in the new system before Friday.”",
      "ok": true,
-     "why": "It says exactly who does what, and by when."
+     "why": "People know what to do, where to do it and by when."
     },
     {
      "t": "“Thank you for listening.”",
-     "why": "Polite, but it doesn’t say what to do next."
+     "why": "It’s polite to thank people, but they still don’t know what to do next."
     },
     {
      "t": "“Any questions?”",
-     "why": "Questions can follow, but they don’t tell people what to do."
+     "why": "Questions can come afterward, but they don’t tell people what to do."
     },
     {
      "t": "“The new system has many useful features.”",
-     "why": "That is a claim, not an action."
+     "why": "This sentence praises the system, but it doesn’t ask people to do anything."
     }
    ]
   },
@@ -6899,19 +6899,19 @@ ICA.addUnit({
     {
      "t": "Small pictures of every slide, in order; you can drag them to reorder",
      "ok": true,
-     "why": "The thumbnails show the whole deck. Dragging one moves that slide."
+     "why": "The small pictures (thumbnails) show the whole deck. If you drag one, that slide moves."
     },
     {
      "t": "A list of the fonts in the deck",
-     "why": "Fonts are chosen in the theme or the text tools, not the slide list."
+     "why": "You choose fonts in the theme or with the text tools."
     },
     {
      "t": "A list of the people who can open and edit the deck, with their roles",
-     "why": "That is in the sharing settings."
+     "why": "You can see who has access in the sharing settings."
     },
     {
      "t": "The speaker notes for each slide",
-     "why": "Notes are in their own area under the slide."
+     "why": "The notes have their own area under the slide."
     }
    ]
   },
@@ -6924,19 +6924,19 @@ ICA.addUnit({
     {
      "t": "Duplicate slide 4, then replace the photo on the copy",
      "ok": true,
-     "why": "The copy keeps the layout and text, so only the photo changes."
+     "why": "The copy keeps the layout and the text, so Priya only has to change the photo."
     },
     {
      "t": "Start a blank slide and rebuild everything",
-     "why": "It works, but it takes longer and the two slides may not match."
+     "why": "Rebuilding the slide works, but it takes longer, and the two slides may not match."
     },
     {
      "t": "Copy the whole deck",
-     "why": "That makes a second deck, not a second slide."
+     "why": "If she copies the whole deck, she gets a second deck, and she only needs one more slide."
     },
     {
      "t": "Take a screenshot of slide 4 and paste it as a picture",
-     "why": "The text in a screenshot can’t be edited or read by screen readers."
+     "why": "Text in a screenshot is part of a picture, so Priya can’t edit it and screen readers can’t read it."
     }
    ]
   },
@@ -6949,19 +6949,19 @@ ICA.addUnit({
     {
      "t": "Not the audience: only you, under the slide while you edit",
      "ok": true,
-     "why": "Notes are for the speaker. They are hidden on the slides the audience sees, though anyone who gets the file can read them."
+     "why": "The audience sees only the slides, without your notes. But if you give someone the file, they can read them."
     },
     {
      "t": "Everyone, under each slide",
-     "why": "Notes never appear on the full-screen slides."
+     "why": "When you play the deck full screen, the notes never appear on the slides."
     },
     {
      "t": "Nobody, ever, not even people who open the deck as a shared file",
-     "why": "Notes are saved in the file, so people who get the file can read them."
+     "why": "Notes are saved in the file, so anyone who gets the file can read them."
     },
     {
      "t": "Only people watching online",
-     "why": "Online viewers see what you share, which should be the slides only."
+     "why": "People online see what you share, and you should share only the slides."
     }
    ]
   },
@@ -6974,7 +6974,7 @@ ICA.addUnit({
     {
      "t": "Find the study behind it, or remove the number",
      "ok": true,
-     "why": "AI tools can invent figures. A number on a slide needs a source she can name."
+     "why": "AI tools can make up figures. If Lucía puts a number on a slide, she needs a source she can name."
     },
     {
      "t": "Keep it, because the tool must have checked it",
@@ -6982,11 +6982,11 @@ ICA.addUnit({
     },
     {
      "t": "Round it to 90% so it is easier to remember",
-     "why": "Rounding an unchecked number doesn’t make it true."
+     "why": "If nobody has checked the number, rounding it doesn’t make it true."
     },
     {
      "t": "Keep it and add “Source: AI” under it",
-     "why": "An AI tool isn’t a source of evidence. She needs the original study."
+     "why": "An AI tool doesn’t count as evidence. Lucía needs the original study."
     }
    ]
   },
@@ -6999,19 +6999,19 @@ ICA.addUnit({
     {
      "t": "Play the deck from the start to check the headlines and the order",
      "ok": true,
-     "why": "Seeing it as the audience will shows long headlines and slides in the wrong place."
+     "why": "When you see the deck as the audience will, you notice headlines that are too long and slides in the wrong place."
     },
     {
      "t": "Add an animation to every slide",
-     "why": "Movement isn’t needed, and it doesn’t check the story."
+     "why": "Your slides don’t need movement, and adding it doesn’t tell you whether the story works."
     },
     {
      "t": "Email the deck to everyone straight away",
-     "why": "It hasn’t been checked or rehearsed yet."
+     "why": "You haven’t checked or rehearsed the deck yet, so it’s too early to send it."
     },
     {
      "t": "Throw the storyboard away",
-     "why": "It is still useful for checking the order and for rehearsal."
+     "why": "You can still use the storyboard to check the order and to rehearse."
     }
    ]
   },
@@ -7024,19 +7024,19 @@ ICA.addUnit({
     {
      "t": "Into the slide’s title box (“Click to add title”)",
      "ok": true,
-     "why": "Then it becomes the slide’s real title, and it follows the theme."
+     "why": "In the title box, the headline becomes the slide’s real title, and it follows the theme."
     },
     {
      "t": "Into the speaker notes",
-     "why": "Notes hold what you will say. The headline is for the audience."
+     "why": "Your notes are for what you’ll say. The audience needs to see the headline."
     },
     {
      "t": "Into a small text box at the bottom of the slide",
-     "why": "A drawn box isn’t treated as the slide’s title."
+     "why": "If you draw a text box yourself, the app doesn’t treat it as the slide’s title."
     },
     {
      "t": "Into the deck’s file name",
-     "why": "The file name names the whole deck, not one slide."
+     "why": "The file name is for the whole deck, but each storyboard box belongs to one slide."
     }
    ]
   },
@@ -7049,19 +7049,19 @@ ICA.addUnit({
     {
      "t": "A box from the slide’s layout, such as “Click to add title”, that follows the theme",
      "ok": true,
-     "why": "Text or pictures in it move and restyle when the layout or theme changes."
+     "why": "When you change the layout or theme, the text or picture in a placeholder moves and changes its style too."
     },
     {
      "t": "A blank slide kept for later",
-     "why": "That is just an empty slide."
+     "why": "A slide that you keep empty for later is only a blank slide. A placeholder is something on a slide."
     },
     {
      "t": "A text box you draw anywhere on the slide",
-     "why": "A drawn box is separate from the layout and keeps its own style."
+     "why": "If you draw a box yourself, it isn’t part of the layout, and it keeps its own style."
     },
     {
      "t": "A temporary file name",
-     "why": "Placeholders are on slides, not in file names."
+     "why": "You find placeholders on slides. They have nothing to do with file names."
     }
    ]
   },
@@ -7074,19 +7074,19 @@ ICA.addUnit({
     {
      "t": "Use a two-column or comparison layout for those slides",
      "ok": true,
-     "why": "The layout places the boxes the same way every time and keeps the title in the title placeholder."
+     "why": "With a layout, the boxes are in the same place every time, and the title stays in its placeholder."
     },
     {
      "t": "Draw new text boxes on each slide",
-     "why": "Drawn boxes drift out of line and don’t follow theme changes."
+     "why": "Boxes that you draw yourself end up out of line, and they don’t follow theme changes."
     },
     {
      "t": "Make the photos smaller so they fit anywhere",
-     "why": "The problem is the arrangement, not the size."
+     "why": "Smaller photos would still need to be lined up by hand on every slide."
     },
     {
      "t": "Change the theme for each of those slides",
-     "why": "A deck needs one theme; mixing them makes slides inconsistent."
+     "why": "A deck needs one theme. If Hana mixes several, the slides won’t match."
     }
    ]
   },
@@ -7099,19 +7099,19 @@ ICA.addUnit({
     {
      "t": "Photo: “Night market” by A. Mensah, Wikimedia Commons, CC BY 4.0",
      "ok": true,
-     "why": "It has the title, author, source and license: all four parts of TASL."
+     "why": "This credit has the title, author, source and license, so all four parts of TASL are there."
     },
     {
      "t": "Photo from Google",
-     "why": "A search engine isn’t the source, and there is no title, author or license."
+     "why": "Google is a search engine, so it isn’t the source. The title, author and license are missing too."
     },
     {
      "t": "© the internet",
-     "why": "Not a real credit: no author, no source, no license."
+     "why": "“The internet” doesn’t tell anyone who made the picture, where it’s from or which license it has."
     },
     {
      "t": "Photo: Wikimedia Commons",
-     "why": "The source is there, but the title, author and license are missing."
+     "why": "The credit names the source, but the title, author and license are missing."
     }
    ]
   },
@@ -7124,19 +7124,19 @@ ICA.addUnit({
     {
      "t": "Mark it as decorative, so screen readers skip it",
      "ok": true,
-     "why": "It carries no meaning, so reading it aloud would only slow listeners down."
+     "why": "The border has no meaning, so reading it aloud would only slow listeners down."
     },
     {
      "t": "Write “Border” as the alt text",
-     "why": "Listeners would hear “Border” on every slide, with nothing gained."
+     "why": "Listeners would hear “Border” on every slide and learn nothing from it."
     },
     {
      "t": "Write “An image of a border with green leaves”",
-     "why": "Detailed alt text for decoration wastes the listener’s time."
+     "why": "Listeners would lose time on a detailed description of something that’s only decoration."
     },
     {
      "t": "Keep whatever description the app wrote automatically",
-     "why": "Automatic descriptions for decoration still get read aloud. Mark it as decorative."
+     "why": "Screen readers would still read the automatic description aloud. Mark the border as decorative instead."
     }
    ]
   },
@@ -7149,19 +7149,19 @@ ICA.addUnit({
     {
      "t": "A line chart",
      "ok": true,
-     "why": "A line shows the rise and fall from one month to the next at a glance."
+     "why": "With a line, people can see at a glance how the numbers rise and fall from month to month."
     },
     {
      "t": "A pie chart",
-     "why": "A pie shows parts of a whole at one moment, not change over time."
+     "why": "A pie chart shows the parts of a whole at one moment. It can’t show change over time."
     },
     {
      "t": "A 3D chart",
-     "why": "3D changes how big things look and makes values harder to compare."
+     "why": "A 3D effect changes how big things look, so the values are harder to compare."
     },
     {
      "t": "A table of every daily figure",
-     "why": "Too much detail for a slide; it hides the trend."
+     "why": "A table like this has too much detail for a slide, and people would miss the trend."
     }
    ]
   },
@@ -7174,7 +7174,7 @@ ICA.addUnit({
     {
      "t": "There is nothing to tell apart, so it only adds clutter",
      "ok": true,
-     "why": "With one set of bars, a legend repeats what the headline and labels already say."
+     "why": "With one set of bars, the headline and labels already say everything a legend would say."
     },
     {
      "t": "Legends break WCAG rules",
@@ -7182,11 +7182,11 @@ ICA.addUnit({
     },
     {
      "t": "Legends make the file much bigger",
-     "why": "A legend adds almost nothing to the file size."
+     "why": "A legend adds almost nothing to the size of the file."
     },
     {
      "t": "Slides apps can’t show legends",
-     "why": "They can. On a slide, they are just often not needed."
+     "why": "Slides apps can show legends, but on a slide you often don’t need one."
     }
    ]
   },
@@ -7199,19 +7199,19 @@ ICA.addUnit({
     {
      "t": "Start the bars at zero, or state the small difference plainly",
      "ok": true,
-     "why": "Bars that don’t start at zero exaggerate differences and mislead the whole room."
+     "why": "When bars don’t start at zero, small differences look much bigger than they are, and the whole room is misled."
     },
     {
      "t": "Keep it, because it makes the point more dramatic and memorable",
-     "why": "A chart that exaggerates is misleading, even if the numbers are real."
+     "why": "If a chart exaggerates, it’s misleading, even when the numbers are real."
     },
     {
      "t": "Make it 3D so the bars look solid",
-     "why": "3D distorts sizes even more."
+     "why": "A 3D effect distorts the sizes even more."
     },
     {
      "t": "Remove the axis labels so nobody notices",
-     "why": "Hiding the scale makes the chart more misleading, not less."
+     "why": "If Kenji hides the scale, the chart becomes even more misleading."
     }
    ]
   },
@@ -7224,19 +7224,19 @@ ICA.addUnit({
     {
      "t": "Four labeled boxes joined by arrows that all point one way",
      "ok": true,
-     "why": "Short labels and one-way arrows show the order at a glance."
+     "why": "People can see the order at a glance when the labels are short and the arrows all point one way."
     },
     {
      "t": "Twelve boxes so nothing is left out",
-     "why": "Too many boxes can’t be read at a glance; details belong in a handout."
+     "why": "Nobody can take in twelve boxes at a glance. The details can go in a handout."
     },
     {
      "t": "A different icon style for each step",
-     "why": "Mixed styles look accidental and distract from the steps."
+     "why": "Mixed icon styles look like a mistake, and they distract people from the steps."
     },
     {
      "t": "Arrows pointing both ways for decoration",
-     "why": "Arrows should show flow. Two-way arrows make the order unclear."
+     "why": "Arrows show which step comes next. If they point both ways, the order isn’t clear."
     }
    ]
   },
@@ -7249,19 +7249,19 @@ ICA.addUnit({
     {
      "t": "A text file of the spoken words, with the time each line appears",
      "ok": true,
-     "why": "Formats such as WebVTT and SRT let some apps show captions on a video file."
+     "why": "Caption files come in formats such as WebVTT and SRT. Some apps use them to show captions on a video."
     },
     {
      "t": "A smaller, compressed copy of the video, made for slow connections",
-     "why": "That is compression, which can actually remove caption files."
+     "why": "Making a video smaller is called compression, and it can even remove caption files."
     },
     {
      "t": "The one-line credit under a picture",
-     "why": "That is an image credit, not a caption file."
+     "why": "The line under a picture that says who made it is an image credit."
     },
     {
      "t": "The speaker notes for a slide",
-     "why": "Notes are for the presenter and never appear on the video."
+     "why": "Speaker notes are for the presenter, and they never appear on the video."
     }
    ]
   },
@@ -7274,19 +7274,19 @@ ICA.addUnit({
     {
      "t": "About 30 MB",
      "ok": true,
-     "why": "30 seconds × 8 Mbps = 240 megabits; ÷ 8 = 30 megabytes."
+     "why": "First, 30 seconds × 8 Mbps = 240 megabits. There are 8 bits in a byte, so 240 ÷ 8 = 30 megabytes."
     },
     {
      "t": "About 240 MB",
-     "why": "240 is the number of megabits. Divide by 8 for megabytes."
+     "why": "You found the number of megabits, which is 240. Now divide by 8 to get megabytes."
     },
     {
      "t": "About 4 MB",
-     "why": "That divides the 30 seconds by 8 and forgets the bit rate."
+     "why": "You divided the 30 seconds by 8, but you also need the bit rate."
     },
     {
      "t": "About 1 MB",
-     "why": "That divides 8 Mbps by 8 and forgets the 30 seconds."
+     "why": "You divided 8 Mbps by 8, but you also need to multiply by the 30 seconds."
     }
    ]
   },
@@ -7299,19 +7299,19 @@ ICA.addUnit({
     {
      "t": "Nerves are strongest at the start, and a practiced opening helps",
      "ok": true,
-     "why": "After the first minute, prompts are enough and keep the talk sounding natural."
+     "why": "Nerves are strongest in the first minute. After that, prompts are enough, and the talk sounds more natural."
     },
     {
      "t": "Audiences only listen to the first minute",
-     "why": "People listen to the whole talk; the opening just matters most for the speaker’s nerves."
+     "why": "People listen to the whole talk. The opening matters most because of the speaker’s nerves."
     },
     {
      "t": "Slides apps only allow full sentences on the first slide",
-     "why": "Notes can hold anything on any slide."
+     "why": "You can write anything you like in the notes of any slide."
     },
     {
      "t": "Prompts are not allowed in the opening",
-     "why": "There is no such rule. Full sentences there are a choice that helps with nerves."
+     "why": "No rule forbids prompts in the opening. Many speakers choose full sentences there because it helps with nerves."
     }
    ]
   },
@@ -7324,19 +7324,19 @@ ICA.addUnit({
     {
      "t": "Cut about a minute and a half of content",
      "ok": true,
-     "why": "Talking time is 10 − 2 = 8 minutes. 9.5 − 8 = 1.5 minutes too long."
+     "why": "Sione has 10 − 2 = 8 minutes to talk. His rehearsal took 9.5 minutes, and 9.5 − 8 = 1.5, so he’s a minute and a half over."
     },
     {
      "t": "Nothing, because 9 minutes 30 seconds fits a 10-minute slot",
-     "why": "That forgets the 2 minutes kept for questions."
+     "why": "You forgot the 2 minutes that he’s keeping for questions."
     },
     {
      "t": "Speak faster on the day",
-     "why": "Rushing is hard to follow, and the talk would still be too long."
+     "why": "A rushed talk is hard to follow, and this one would still be too long."
     },
     {
      "t": "Cut 30 seconds",
-     "why": "That compares his run with the whole slot instead of his talking time."
+     "why": "You compared his rehearsal with the whole slot. Compare it with the time he has for talking."
     }
    ]
   },
@@ -7349,19 +7349,19 @@ ICA.addUnit({
     {
      "t": "Habits you don’t notice while speaking, such as filler words and speed",
      "ok": true,
-     "why": "You can’t hear your own “um”s while talking; a recording makes them obvious."
+     "why": "You don’t hear your own “um”s while you’re talking, but in a recording they’re obvious."
     },
     {
      "t": "Whether your slides have alt text",
-     "why": "Alt text is checked in the deck, not in a recording."
+     "why": "To check the alt text, you look in the deck. A video of you speaking won’t show it."
     },
     {
      "t": "How big the deck file is",
-     "why": "File size has nothing to do with rehearsal."
+     "why": "A rehearsal tells you nothing about the size of the file."
     },
     {
      "t": "Whether the audience will agree with you",
-     "why": "Only a real audience can tell you that."
+     "why": "You’ll only find that out from a real audience."
     }
    ]
   },
@@ -7374,19 +7374,19 @@ ICA.addUnit({
     {
      "t": "It shows the same picture on the laptop and the projector",
      "ok": true,
-     "why": "Both screens match, so private notes can’t be shown on the laptop only."
+     "why": "Both screens show the same thing, so you can’t keep your notes on the laptop only."
     },
     {
      "t": "It shows notes on the laptop and the slide on the projector",
-     "why": "That needs Extend, not Mirror."
+     "why": "For notes on one screen and the slide on the other, you need Extend."
     },
     {
      "t": "It turns the laptop screen off",
-     "why": "That is “Second screen only”."
+     "why": "The setting that turns the laptop screen off is called “Second screen only”."
     },
     {
      "t": "It flips the slide left to right",
-     "why": "Mirror means a copy of the screen, not a reversed picture."
+     "why": "“Mirror” means that both screens show the same picture. Nothing is reversed."
     }
    ]
   },
@@ -7399,19 +7399,19 @@ ICA.addUnit({
     {
      "t": "Win + P",
      "ok": true,
-     "why": "It opens the Project panel with PC screen only, Duplicate, Extend and Second screen only."
+     "why": "Win + P opens the Project panel, where you can choose PC screen only, Duplicate, Extend or Second screen only."
     },
     {
      "t": "Win + L",
-     "why": "That locks the computer."
+     "why": "Win + L locks the computer."
     },
     {
      "t": "Ctrl + P",
-     "why": "That prints in most apps."
+     "why": "In most apps, Ctrl + P prints."
     },
     {
      "t": "Alt + Tab",
-     "why": "That switches between open windows."
+     "why": "Alt + Tab switches between open windows."
     }
    ]
   },
@@ -7424,19 +7424,19 @@ ICA.addUnit({
     {
      "t": "Make the message clearer and say it at the start and at the close",
      "ok": true,
-     "why": "If a listener can’t repeat the message, it needs to be clearer, and repeated."
+     "why": "If a listener can’t repeat Mei’s message, she needs to make it clearer and say it more than once."
     },
     {
      "t": "Nothing: one listener’s view doesn’t matter",
-     "why": "One real listener is useful evidence. Others may hear the same thing."
+     "why": "Her friend is a real listener, and other people may hear the same thing, so this is useful to know."
     },
     {
      "t": "Add more slides about money",
-     "why": "That would push the talk further from her message."
+     "why": "More slides about money would take the talk even further from her message about volunteers."
     },
     {
      "t": "Speak louder next time",
-     "why": "Volume wasn’t the problem; the message didn’t come through."
+     "why": "Her friend heard her well enough, but Mei’s real message didn’t come through."
     }
    ]
   },
@@ -7449,19 +7449,19 @@ ICA.addUnit({
     {
      "t": "It silences notifications, so nothing pops up while you share",
      "ok": true,
-     "why": "Messages still arrive; you see them when you turn it off."
+     "why": "Your messages still arrive, and you’ll see them when you turn Do not disturb off."
     },
     {
      "t": "It blocks the internet",
-     "why": "Your meeting would stop working if it did."
+     "why": "If it blocked the internet, your online meeting would stop working."
     },
     {
      "t": "It deletes new messages",
-     "why": "Nothing is deleted; it only silences notifications."
+     "why": "Do not disturb only silences notifications. It doesn’t delete anything."
     },
     {
      "t": "It hides your camera from the meeting",
-     "why": "Your camera has its own button in the meeting app."
+     "why": "To turn off your camera, you use its own button in the meeting app."
     }
    ]
   },
@@ -7474,19 +7474,19 @@ ICA.addUnit({
     {
      "t": "Ask one person whether they can see the first slide",
      "ok": true,
-     "why": "A quick check catches the wrong window or a frozen share before the talk starts."
+     "why": "If the wrong window is shared or the picture is frozen, Lucía finds out before the talk starts."
     },
     {
      "t": "Read the whole first slide aloud",
-     "why": "Reading the slide doesn’t check what people see."
+     "why": "Even if she reads the slide aloud, she won’t know what people can see."
     },
     {
      "t": "Turn her camera off to save bandwidth",
-     "why": "That doesn’t tell her whether the share works."
+     "why": "With her camera off, she still doesn’t know whether people can see her slides."
     },
     {
      "t": "Apologize for any technical problems in advance, just in case",
-     "why": "That starts the talk on a weak note and checks nothing."
+     "why": "An apology makes a weak start, and she still doesn’t know whether people can see her slides."
     }
    ]
   },
@@ -7499,19 +7499,19 @@ ICA.addUnit({
     {
      "t": "“Download the volunteer schedule”",
      "ok": true,
-     "why": "It says where the link goes, so it makes sense when read on its own by a screen reader."
+     "why": "The link says where it goes. It makes sense even when a screen reader reads it on its own."
     },
     {
      "t": "“Click here”",
-     "why": "Read on its own, it doesn’t say where it goes."
+     "why": "If you hear only “Click here”, you don’t know where the link goes."
     },
     {
      "t": "“https://example.org/files/sched_v3_final.pdf”",
-     "why": "A long address is hard to listen to and doesn’t say what it is."
+     "why": "A long address is hard to listen to, and it doesn’t say what the file is."
     },
     {
      "t": "“More”",
-     "why": "More of what? It doesn’t say where it goes."
+     "why": "“More” of what? People can’t tell where the link goes."
     }
    ]
   },
@@ -7524,19 +7524,19 @@ ICA.addUnit({
     {
      "t": "Animations, transitions, video and sound",
      "ok": true,
-     "why": "A PDF is a fixed copy of each slide; nothing moves or plays."
+     "why": "A PDF is a fixed copy of each slide, so nothing moves or plays."
     },
     {
      "t": "The fonts",
-     "why": "A PDF keeps the fonts fixed; that is one of its strengths."
+     "why": "The fonts stay the same in a PDF. That’s one of its strengths."
     },
     {
      "t": "The layout of each slide",
-     "why": "The layout stays exactly the same."
+     "why": "In a PDF, the layout of each slide stays the same."
     },
     {
      "t": "All the text",
-     "why": "The text stays, and a well-made PDF can be read by screen readers."
+     "why": "The text is still there, and screen readers can read it if the PDF is well made."
     }
    ]
   },
@@ -7549,19 +7549,19 @@ ICA.addUnit({
     {
      "t": "Share a view-only link to the deck",
      "ok": true,
-     "why": "A link has no attachment limit, and the partner always sees the latest version."
+     "why": "There’s no attachment limit for a link, and the partner always sees the latest version."
     },
     {
      "t": "Rename the file so it ends in .pdf",
-     "why": "Renaming doesn’t change what the file is or how big it is."
+     "why": "A new name doesn’t change what kind of file it is or how big it is."
     },
     {
      "t": "Send it anyway; limits are rarely enforced",
-     "why": "Email services do enforce limits; the message would bounce."
+     "why": "Email services do enforce their limits, so the message would bounce."
     },
     {
      "t": "Zip the file, which always makes photos much smaller",
-     "why": "Photos are already compressed, so zipping saves little."
+     "why": "Photos are already compressed, so a zip file is hardly any smaller."
     }
    ]
   },
@@ -7574,19 +7574,19 @@ ICA.addUnit({
     {
      "t": "Sharing one live link to the deck instead of attachments",
      "ok": true,
-     "why": "Everyone would have opened the same, current deck, with older versions kept in version history."
+     "why": "Everyone would have opened the same, current deck, and the older versions would still be in the version history."
     },
     {
      "t": "Using shorter file names",
-     "why": "Short names don’t say which copy is current."
+     "why": "With short names, people still can’t tell which copy is current."
     },
     {
      "t": "Sending all three again",
-     "why": "More copies make the confusion worse."
+     "why": "If he sends even more copies, people will be more confused."
     },
     {
      "t": "Adding more slides to the last version",
-     "why": "The problem was which copy people used, not its content."
+     "why": "His colleague opened the wrong copy, and more slides wouldn’t have changed that."
     }
    ]
   },
@@ -7599,19 +7599,19 @@ ICA.addUnit({
     {
      "t": "A version of the deck for people to keep or print, often with notes",
      "ok": true,
-     "why": "It can hold the details you moved off the slides."
+     "why": "In a handout, you can put the details that you took off the slides."
     },
     {
      "t": "The first slide of a deck",
-     "why": "That is the title slide."
+     "why": "The first slide of a deck is called the title slide."
     },
     {
      "t": "A link that lets people edit the deck",
-     "why": "That is an edit link."
+     "why": "A link that lets people change the deck is an edit link."
     },
     {
      "t": "A paper copy of only the speaker notes, which the speaker reads from",
-     "why": "Speaker notes are for the presenter; a handout is for the audience."
+     "why": "Speaker notes are for the presenter, and a handout is for the audience."
     }
    ]
   }

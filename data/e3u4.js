@@ -135,14 +135,14 @@ ICA.addUnit({
       q:"Which script is each part of this sentence written in? [毎朝]{まいあさ}、[駅]{えき}の[前]{まえ}でコーヒーを[買]{か}います。",
       buckets:["Kanji", "Hiragana", "Katakana"],
       items:[
-        {t:"毎朝", b:0, why:"[毎朝]{まいあさ} (every morning) is two kanji: 毎 (every) and 朝 (morning). Kanji carry the core meaning of words."},
-        {t:"駅", b:0, why:"駅 (station) is a kanji. A noun like this is normally written in kanji."},
+        {t:"毎朝", b:0, why:"[毎朝]{まいあさ} (every morning) is written with two kanji: 毎 (every) and 朝 (morning). Kanji carry the core meaning of words."},
+        {t:"駅", b:0, why:"駅 (station) is a kanji. Nouns like this one are normally written in kanji."},
         {t:"の", b:1, why:"の is a particle, and particles are written in hiragana."},
-        {t:"コーヒー", b:2, why:"コーヒー (coffee) is a loanword, so it is written in katakana. The ー shows a long vowel."},
-        {t:"を", b:1, why:"を is the object particle, written in hiragana."},
+        {t:"コーヒー", b:2, why:"コーヒー (coffee) is a loanword, so it’s written in katakana. The ー shows a long vowel."},
+        {t:"を", b:1, why:"を is the object particle, and particles are written in hiragana."},
         {t:"います (in 買います)",
          b:1,
-         why:"The kanji 買 carries the meaning; the ending います carries the grammar, so it is hiragana. It changes in 買いました or 買いません while 買 stays the same."}
+         why:"The kanji 買 carries the meaning, and the ending います carries the grammar, so the ending is in hiragana. It changes in 買いました or 買いません, while 買 stays the same."}
       ]},
      {id:"e3u4-l1-x9",
       after:3,
@@ -152,8 +152,8 @@ ICA.addUnit({
       options:[
         {t:"Coffee",
          ok:true,
-         why:"コーヒー is a loanword, so it is written in katakana. [毎朝]{まいあさ} (every morning) and [買]{か} are kanji; を and います are hiragana."},
-        {t:"Tea", why:"Tea is お[茶]{ちゃ}. The speaker said コーヒー, coffee."},
+         why:"The speaker says コーヒー, a loanword that’s written in katakana. [毎朝]{まいあさ} (every morning) and [買]{か} are in kanji, and を and います are in hiragana."},
+        {t:"Tea", why:"Tea is お[茶]{ちゃ}. The speaker said コーヒー, which means coffee."},
         {t:"Bread", why:"Bread is パン. Listen again for コーヒー."},
         {t:"Water", why:"Water is [水]{みず}. The speaker said コーヒー."}
       ],
@@ -165,11 +165,11 @@ ICA.addUnit({
       q:"In [買]{か}います (buy), the kanji 買 covers only the sound か. Type the hiragana part that comes after it. Type it in hiragana (romaji works too: it turns into kana).",
       answer:"います",
       wrongs:[
-        {v:"ます", why:"Close, but い is part of the ending too. The kanji 買 covers only か, so the hiragana part is います."},
-        {v:"かいます", why:"That is the whole word. The question asks only for the hiragana that follow the kanji 買."}
+        {v:"ます", why:"You’re close, but い is part of the ending too. The kanji 買 covers only か, so the hiragana part is います."},
+        {v:"かいます", why:"You typed the whole word. The question asks only for the hiragana that follow the kanji 買."}
       ],
       hint:"The whole word is かいます. Take away what 買 covers.",
-      why:"[買]{か}います is 買 (か) plus います. The hiragana ending carries the grammar: it becomes いました in the past, but 買 stays the same.",
+      why:"[買]{か}います is made of 買 (か) and います. The hiragana ending carries the grammar, so it becomes いました in the past, but 買 stays the same.",
       book:"Write the hiragana after the kanji in [買]{か}います: います."},
      {id:"e3u4-l1-x2",
       after:5,
@@ -177,9 +177,9 @@ ICA.addUnit({
       q:"Match each kanji to the way it was built.",
       pairs:[
         ["山 (mountain)", "A picture of a thing", "山 is a simplified drawing of a mountain with peaks."],
-        ["上 (above)", "A sign that points to an idea", "上 marks a position above a base line: an idea, not a thing you can draw."],
-        ["林 (grove)", "Two meanings combined", "林 puts two trees 木 side by side: a grove, a small wood."],
-        ["時 (time)", "A meaning part plus a sound part", "時 combines 日 (sun, time: the meaning) with 寺 (read じ: the sound). 時 is also read じ."]
+        ["上 (above)", "A sign that points to an idea", "上 marks a position above a base line. “Above” is an idea, so you can’t draw it like a thing."],
+        ["林 (grove)", "Two meanings combined", "林 puts two trees (木) side by side, and together they mean a grove, a small wood."],
+        ["時 (time)", "A meaning part plus a sound part", "時 combines 日 (sun, time) for the meaning with 寺 (read じ) for the sound. That’s why 時 is also read じ."]
       ]},
      {id:"e3u4-l1-x11",
       after:5,
@@ -187,10 +187,10 @@ ICA.addUnit({
       say:"やま",
       q:"Listen. Which kanji writes the word you hear? It began as a picture.",
       options:[
-        {t:"山", ok:true, why:"You heard やま, mountain: [山]{やま}. It began as a drawing of a mountain with peaks."},
-        {t:"川", why:"川 is かわ, river. You heard やま."},
-        {t:"木", why:"木 is き, tree. You heard やま."},
-        {t:"日", why:"日 is ひ, sun. You heard やま."}
+        {t:"山", ok:true, why:"You heard やま, which means mountain: [山]{やま}. The kanji began as a drawing of a mountain with peaks."},
+        {t:"川", why:"川 is read かわ and means river. You heard やま."},
+        {t:"木", why:"木 is read き and means tree. You heard やま."},
+        {t:"日", why:"日 is read ひ and means sun. You heard やま."}
       ],
       book:"In the app you hear the word やま ([山]{やま}, mountain).",
       why:"Transcript: 「やま」"},
@@ -201,10 +201,10 @@ ICA.addUnit({
       answer:"やま",
       wrongs:[
         {v:"さん",
-         why:"サン is the reading from Chinese, used in names such as [富士山]{ふじさん}. On its own, a mountain is やま. Lesson 3 explains the two kinds of reading."}
+         why:"サン is the reading that came from Chinese. It’s used in names such as [富士山]{ふじさん}, but a mountain on its own is やま. Lesson 3 explains the two kinds of reading."}
       ],
       hint:"Look at the furigana on 山 in the table of four types.",
-      why:"On its own, 山 is read やま: [山]{やま}, mountain.",
+      why:"When 山 stands on its own, it’s read やま: [山]{やま}, mountain.",
       book:"Write the word for 山 on its own: やま."},
      {id:"e3u4-l1-x3",
       after:7,
@@ -213,12 +213,12 @@ ICA.addUnit({
       options:[
         {t:"耳 (ear) gives the meaning, and 門 (gate, read モン) gives the sound",
          ok:true,
-         why:"You hear with your ear, and 聞 can be read モン, like 門. This is the most common way kanji were built."},
+         why:"You hear with your ear, so 耳 gives the meaning. 聞 can be read モン, like 門, so the gate gives the sound. This is the most common way kanji were built."},
         {t:"門 (gate) gives the meaning, and 耳 gives the sound",
-         why:"Hearing has nothing to do with gates. The gate 門 is there for its sound (モン), not its meaning."},
-        {t:"It is a picture of an ear at a gate", why:"It is not a single drawing. It joins two existing characters, one for meaning and one for sound."},
+         why:"Hearing has nothing to do with gates. The gate 門 is there because of its sound, モン."},
+        {t:"It is a picture of an ear at a gate", why:"聞 joins two characters that already existed, one for the meaning and one for the sound. It didn’t start as a single drawing."},
         {t:"Both parts give the meaning: “listening at a gate”",
-         why:"That is a nice memory story, but it is not how 聞 was built. Memory stories are useful, but they are not history."}
+         why:"“Listening at a gate” is a nice story to help you remember 聞, but the kanji wasn’t built that way. A memory story can be useful without being real history."}
       ]}
    ],
    apply:{intro:"Short tasks to do with paper, a pen and the things around you. Keep your notes for yourself.",
@@ -355,11 +355,11 @@ ICA.addUnit({
       q:"Type the name of the radical 亻 (the person radical on the left).",
       answer:"にんべん",
       wrongs:[
-        {v:"ひとべん", why:"The name comes from the on reading of 人 (ニン): にんべん."},
-        {v:"ごんべん", why:"ごんべん is 言, the speech radical. 亻 is the person radical: にんべん."}
+        {v:"ひとべん", why:"The name uses the on reading of 人, which is ニン, so the radical is called にんべん."},
+        {v:"ごんべん", why:"ごんべん is the name of 言, the speech radical. 亻 is the person radical, and its name is にんべん."}
       ],
       hint:"Look at the table of seven radicals.",
-      why:"亻 is にんべん, as in [休]{やす}む and [何]{なに}. べん comes from へん, the name for the left position.",
+      why:"亻 is called にんべん, and you can see it in [休]{やす}む and [何]{なに}. The べん comes from へん, the name for the left position.",
       book:"Write the name of 亻: にんべん."},
      {id:"e3u4-l6-x2",
       after:3,
@@ -367,11 +367,11 @@ ICA.addUnit({
       q:"Type the name of the radical 木 when it is on the left side of a kanji, as in 校.",
       answer:"きへん",
       wrongs:[
-        {v:"きべん", why:"For 木 the name keeps へん without voicing: きへん. Radical names must be learned one by one."},
-        {v:"もくへん", why:"The name uses the kun reading of 木 (き): きへん."}
+        {v:"きべん", why:"In the name for 木, へん keeps its sound and doesn’t change to べん, so it’s きへん. You have to learn radical names one by one."},
+        {v:"もくへん", why:"The name uses the kun reading of 木, which is き, so the radical is called きへん."}
       ],
       hint:"き (tree) + the name for the left position.",
-      why:"木 on the left is きへん, as in [校]{こう} (school).",
+      why:"When 木 is on the left, it’s called きへん, as in [校]{こう} (school).",
       book:"Write the name of 木 on the left: きへん."},
      {id:"e3u4-l6-x3",
       after:3,
@@ -379,10 +379,10 @@ ICA.addUnit({
       say:"ごんべん",
       q:"Listen. The speaker names a radical. Which kanji has it?",
       options:[
-        {t:"話", ok:true, why:"You heard ごんべん: 言 on the left, the speech radical. 話 ([話]{はな}す, talk) has it."},
-        {t:"休", why:"休 has にんべん (亻), the person radical. You heard ごんべん."},
-        {t:"校", why:"校 has きへん (木), the tree radical. You heard ごんべん."},
-        {t:"時", why:"時 has ひへん (日), the sun radical. You heard ごんべん."}
+        {t:"話", ok:true, why:"You heard ごんべん, the name of the speech radical 言 on the left. You can see it in 話 ([話]{はな}す, talk)."},
+        {t:"休", why:"休 has the person radical 亻, called にんべん. You heard ごんべん."},
+        {t:"校", why:"校 has the tree radical 木, called きへん. You heard ごんべん."},
+        {t:"時", why:"時 has the sun radical 日, called ひへん. You heard ごんべん."}
       ],
       book:"In the app you hear the radical name ごんべん (言 on the left).",
       why:"Transcript: 「ごんべん」"},
@@ -392,40 +392,40 @@ ICA.addUnit({
       q:"Tap every kanji that has にんべん (亻, the person radical) on its left side.",
       ask:"has 亻 on the left",
       parts:[
-        {t:"休", flag:true, why:"休 (rest) is 亻 + 木: a person and a tree."},
+        {t:"休", flag:true, why:"休 (rest) is made of 亻 and 木, a person and a tree. The person radical is on the left."},
         " ",
-        {t:"校", flag:false, why:"校 (school) has 木 on the left (きへん), not 亻."},
+        {t:"校", flag:false, why:"校 (school) has 木 on the left, which is called きへん. It has no 亻."},
         " ",
-        {t:"何", flag:true, why:"何 (what) is 亻 + 可. It has the person radical on the left."},
+        {t:"何", flag:true, why:"何 (what) is made of 亻 and 可, with the person radical on the left."},
         " ",
-        {t:"話", flag:false, why:"話 (talk) has 言 on the left: ごんべん, the speech radical."},
+        {t:"話", flag:false, why:"話 (talk) has the speech radical 言 on the left, which is called ごんべん."},
         " ",
-        {t:"時", flag:false, why:"時 (time) has 日 on the left: ひへん, the sun radical."},
+        {t:"時", flag:false, why:"時 (time) has the sun radical 日 on the left, which is called ひへん."},
         " ",
         {t:"人",
          flag:false,
-         why:"人 is the full kanji for person. 亻 is the narrow form of 人 used on the left of other kanji, so 人 has no にんべん of its own."}
+         why:"人 is the full kanji for person, and 亻 is the narrow form that it takes on the left of other kanji. So 人 itself has no にんべん."}
       ]},
      {id:"e3u4-l1-x5",
       after:3,
       type:"mcq",
       q:"Cheska wants to look up 聞 in a paper dictionary that sorts kanji by radical. Under which radical will most dictionaries list it?",
       options:[
-        {t:"耳 (ear)", ok:true, why:"The ear is the meaning part, and most dictionaries file 聞 under 耳, even though the gate 門 is bigger."},
-        {t:"門 (gate)", why:"This is the natural guess, and it catches many people. 門 is only the sound part here; most dictionaries use the ear 耳."},
-        {t:"日 (sun)", why:"聞 does not contain 日. You may be thinking of 間 (interval), which is 門 + 日 and is listed under 門."},
-        {t:"口 (mouth)", why:"聞 has no 口. 問 (question) is 門 + 口 and is listed under 口; that is a different kanji."}
+        {t:"耳 (ear)", ok:true, why:"The ear is the part that gives the meaning, so most dictionaries list 聞 under 耳, even though the gate 門 is bigger."},
+        {t:"門 (gate)", why:"Many people guess 門, because it’s the bigger part. But it only gives the sound here, and most dictionaries use the ear 耳."},
+        {t:"日 (sun)", why:"There’s no 日 in 聞. You may be thinking of 間 (interval), which is made of 門 and 日 and is listed under 門."},
+        {t:"口 (mouth)", why:"There’s no 口 in 聞. You may be thinking of 問 (question), a different kanji that’s made of 門 and 口 and is listed under 口."}
       ]},
      {id:"e3u4-l1-x6",
       after:5,
       type:"order",
       q:"Put the four strokes of 中 (middle) in the standard order.",
       items:[
-        {t:"The short vertical on the left of the box", why:"Rule 6: start the box with its left side."},
+        {t:"The short vertical on the left of the box", why:"Rule 6 says that you start a box with its left side."},
         {t:"The top and right side of the box, in one stroke that turns the corner",
-         why:"The second stroke of a box goes across the top and turns down the right side without lifting."},
+         why:"The second stroke of a box goes across the top and then down the right side without lifting the pen."},
         {t:"The bottom of the box", why:"The bottom closes the box, so it comes after the top and right side."},
-        {t:"The long vertical through the middle", why:"Rule 7: a stroke that cuts through everything comes last."}
+        {t:"The long vertical through the middle", why:"Rule 7 says that a stroke that cuts through everything comes last."}
       ]},
      {id:"e3u4-l1-x7",
       after:5,
@@ -434,11 +434,11 @@ ICA.addUnit({
       options:[
         {t:"右 starts with the slanting ノ; 左 starts with the horizontal 一",
          ok:true,
-         why:"This is the famous pair: 右 breaks the usual pattern, so practice both."},
-        {t:"Both start with the horizontal 一, as rule 3 says", why:"That is true for 左 only. 右 starts with the slanting stroke."},
-        {t:"Both start with the slanting ノ", why:"That is true for 右 only. 左 starts with the horizontal."},
+         why:"右 starts with the slanting ノ and breaks the usual pattern, while 左 starts with the horizontal 一. This pair is famous for it, so practice both."},
+        {t:"Both start with the horizontal 一, as rule 3 says", why:"Rule 3 works for 左, but 右 starts with the slanting stroke."},
+        {t:"Both start with the slanting ノ", why:"右 does start with the slanting ノ, but 左 starts with the horizontal stroke."},
         {t:"The order doesn’t matter for these two",
-         why:"Japanese schools teach a standard order for both, and the two are often taught side by side because they differ."}
+         why:"Japanese schools teach a standard order for both kanji. They’re often taught side by side because their orders differ."}
       ]},
      {id:"e3u4-l1-x8",
       after:7,
@@ -447,10 +447,10 @@ ICA.addUnit({
       answer:7,
       tol:0,
       unit:"strokes",
-      why:"亻 is 2 strokes. The right part 可 is 5: the top horizontal, the 口 (3 strokes: left side, top-and-right, bottom) and the long vertical with a hook. 2 + 5 = 7.",
+      why:"亻 has 2 strokes. The right part 可 has 5: the top horizontal, the 口 (3 strokes: left side, top-and-right, bottom) and the long vertical with a hook. That makes 2 + 5 = 7.",
       wrongs:[
-        {v:8, tol:0, why:"You probably counted 口 as 4 strokes. The top and right side of a box are one stroke that turns the corner, so 口 is 3."},
-        {v:6, tol:0, why:"You probably counted 亻 as 1 stroke. It has 2: a short slanting stroke and a vertical."}
+        {v:8, tol:0, why:"You probably counted 口 as 4 strokes. The top and right side of a box are one stroke that turns the corner, so 口 has only 3."},
+        {v:6, tol:0, why:"You probably counted 亻 as 1 stroke. It has 2, a short slanting stroke and a vertical one."}
       ],
       hint2:"Count 亻 (2), then the right side: one horizontal, a box (3) and a long hooked vertical."},
      {id:"e3u4-l6-x4",
@@ -459,10 +459,10 @@ ICA.addUnit({
       say:"きへん",
       q:"Listen. Which kanji has the radical you hear on its left side?",
       options:[
-        {t:"校", ok:true, why:"You heard きへん: 木 (tree) on the left. 校 ([学校]{がっこう}, school) has it."},
-        {t:"何", why:"何 has にんべん (亻) on the left."},
-        {t:"語", why:"語 has ごんべん (言) on the left."},
-        {t:"電", why:"電 has あめかんむり (雨) on top, and no radical on the left."}
+        {t:"校", ok:true, why:"You heard きへん, which is 木 (tree) on the left. You can see it in 校 ([学校]{がっこう}, school)."},
+        {t:"何", why:"何 has the person radical 亻 on the left, and that’s called にんべん."},
+        {t:"語", why:"語 has the speech radical 言 on the left, and that’s called ごんべん."},
+        {t:"電", why:"電 has its radical on top: 雨, called あめかんむり. It has no radical on the left."}
       ],
       book:"In the app you hear the radical name きへん (木 on the left).",
       why:"Transcript: 「きへん」"}
@@ -608,21 +608,21 @@ ICA.addUnit({
       q:"Is the kanji in bold read with its on reading or its kun reading?",
       buckets:["On reading (音読み)", "Kun reading (訓読み)"],
       items:[
-        {t:"**山** in 富士山 (ふじさん)", b:0, why:"サン is the on reading of 山, from Chinese. It is common in names of mountains."},
-        {t:"**山** alone: 山 (やま)", b:1, why:"やま is the Japanese word for mountain: the kun reading."},
-        {t:"**一** in 一月 (いちがつ)", b:0, why:"イチ is the on reading. Month names use on readings: いちがつ, にがつ…"},
-        {t:"**一** in 一つ (ひとつ)", b:1, why:"ひと(つ) is the kun reading. The okurigana つ is a clue."},
-        {t:"**食** in 食べる (たべる)", b:1, why:"A kanji followed by okurigana usually takes its kun reading: た(べる)."},
-        {t:"**学** in 学生 (がくせい)", b:0, why:"ガク is the on reading. Two kanji together with no kana are usually read with on readings."}
+        {t:"**山** in 富士山 (ふじさん)", b:0, why:"サン is the on reading of 山, and it came from Chinese. You’ll often hear it in the names of mountains."},
+        {t:"**山** alone: 山 (やま)", b:1, why:"やま is the Japanese word for mountain, so it’s the kun reading."},
+        {t:"**一** in 一月 (いちがつ)", b:0, why:"イチ is the on reading. The names of the months use on readings: いちがつ, にがつ…"},
+        {t:"**一** in 一つ (ひとつ)", b:1, why:"ひと(つ) is the kun reading. The okurigana つ gives you a clue."},
+        {t:"**食** in 食べる (たべる)", b:1, why:"A kanji that’s followed by okurigana usually takes its kun reading, so 食べる is た(べる)."},
+        {t:"**学** in 学生 (がくせい)", b:0, why:"ガク is the on reading. When two kanji stand together with no kana, you usually use on readings."}
       ]},
      {id:"e3u4-l2-x8",
       after:3,
       type:"type",
       q:"Type the reading of 高い (high, expensive).",
       answer:"たかい",
-      wrongs:[{v:"こうい", why:"コウ is the on reading of 高, used in compounds such as [高校]{こうこう}. A kanji with okurigana usually takes its kun reading: たか + い."}],
+      wrongs:[{v:"こうい", why:"コウ is the on reading of 高, and it’s used in compounds such as [高校]{こうこう}. A kanji with okurigana usually takes its kun reading, so you need たか + い."}],
       hint:"A kanji followed by okurigana usually takes its kun reading.",
-      why:"[高]{たか}い: 高 is たか, and い is the okurigana.",
+      why:"In [高]{たか}い, the kanji 高 is read たか, and い is the okurigana.",
       book:"Write the reading of 高い: たかい."},
      {id:"e3u4-l2-x2",
       after:6,
@@ -630,20 +630,20 @@ ICA.addUnit({
       q:"How is 食べます read?",
       options:[
         {t:"たべます", ok:true, why:"In 食べます, the okurigana べます tell you to use the kun reading た."},
-        {t:"しょくべます", why:"ショク is the on reading of 食, used in compounds like 食堂 (しょくどう). With okurigana, use the kun reading."},
-        {t:"くべます", why:"く(う) is a rarer kun reading of 食 (in 食う, a casual word for eat). The verb in polite speech is たべます."},
-        {t:"じきべます", why:"ジキ is a rare on reading of 食. It never goes with the okurigana べます."}
+        {t:"しょくべます", why:"ショク is the on reading of 食, and it’s used in compounds like 食堂 (しょくどう). With okurigana, use the kun reading."},
+        {t:"くべます", why:"く(う) is a rarer kun reading of 食. You’ll find it in 食う, a casual word for eat, but the verb in polite speech is たべます."},
+        {t:"じきべます", why:"ジキ is a rare on reading of 食, and it never goes with the okurigana べます."}
       ]},
      {id:"e3u4-l2-x3",
       after:9,
       type:"match",
       q:"Match each word to its special reading.",
       pairs:[
-        ["今日", "きょう", "今日 is read きょう as a whole word. It is in the official list of special readings."],
-        ["大人", "おとな", "大人 (adult) is おとな, not だいにん or たいじん."],
-        ["一人", "ひとり", "一人 (one person, alone) is ひとり. Three people is さんにん, with the regular reading."],
-        ["時計", "とけい", "時計 (clock, watch) is とけい; the kanji were chosen for the word’s meaning."],
-        ["今年", "ことし", "今年 (this year) is ことし. Compare 来年 (らいねん), which uses regular on readings."]
+        ["今日", "きょう", "You read 今日 as one whole word, きょう. It’s in the official list of special readings."],
+        ["大人", "おとな", "大人 (adult) is read おとな, not だいにん or たいじん."],
+        ["一人", "ひとり", "一人 (one person, alone) is read ひとり. For three people, you use the regular reading, さんにん."],
+        ["時計", "とけい", "時計 (clock, watch) is read とけい. The kanji were chosen because of what the word means."],
+        ["今年", "ことし", "今年 (this year) is read ことし. Compare it with 来年 (らいねん), which uses regular on readings."]
       ]},
      {id:"e3u4-l2-x9",
       after:9,
@@ -651,10 +651,10 @@ ICA.addUnit({
       say:"大人二人、お願いします。",
       q:"Listen. At a movie theater ticket desk, which tickets does the speaker ask for?",
       options:[
-        {t:"Two adult tickets", ok:true, why:"[大人]{おとな} is adult and [二人]{ふたり} is two people: both special readings."},
-        {t:"One adult and one child", why:"A child’s ticket would be [子]{こ}ども. You heard おとな ふたり: two adults."},
-        {t:"Two children", why:"おとな means adult. Children are [子]{こ}ども."},
-        {t:"Twelve adults", why:"ふたり is two people. Twelve people would be じゅうににん."}
+        {t:"Two adult tickets", ok:true, why:"[大人]{おとな} means adult and [二人]{ふたり} means two people. Both words have special readings."},
+        {t:"One adult and one child", why:"For a child’s ticket, you’d hear [子]{こ}ども. The speaker said おとな ふたり, which means two adults."},
+        {t:"Two children", why:"おとな means adult. The word for children is [子]{こ}ども."},
+        {t:"Twelve adults", why:"ふたり means two people. Twelve people would be じゅうににん."}
       ],
       book:"In the app you hear: 「[大人]{おとな}[二人]{ふたり}、お[願]{ねが}いします。」",
       why:"Transcript: 「[大人]{おとな}[二人]{ふたり}、お[願]{ねが}いします。」"},
@@ -664,8 +664,8 @@ ICA.addUnit({
       say:"今日は休みです。",
       q:"Listen. Which day is the speaker talking about?",
       options:[
-        {t:"Today", ok:true, why:"[今日]{きょう} is a special reading: the whole word is read きょう."},
-        {t:"Tomorrow", why:"Tomorrow is あした. You heard きょう, today."},
+        {t:"Today", ok:true, why:"You heard [今日]{きょう}, which means today. It’s a special reading, so the whole word is read きょう."},
+        {t:"Tomorrow", why:"Tomorrow is あした. The speaker said きょう, which means today."},
         {t:"This year", why:"This year is [今年]{ことし}. You heard きょう."},
         {t:"Yesterday", why:"Yesterday is きのう. You heard きょう."}
       ],
@@ -677,11 +677,11 @@ ICA.addUnit({
       q:"Type the reading of 学校 (school).",
       answer:"がっこう",
       wrongs:[
-        {v:"がくこう", why:"When がく and こう join, the end of がく shrinks to a small っ: がっこう."},
-        {v:"がこう", why:"Don’t forget the small っ: がっこう has a short pause before こ."}
+        {v:"がくこう", why:"When がく and こう join, the end of がく shrinks to a small っ, so the word becomes がっこう."},
+        {v:"がこう", why:"Don’t forget the small っ. There’s a short pause before こ in がっこう."}
       ],
       hint:"がく + こう, with a small っ.",
-      why:"[学校]{がっこう}: がく + こう becomes がっこう.",
+      why:"When がく and こう join in [学校]{がっこう}, they become がっこう.",
       book:"Write the reading of 学校: がっこう."},
      {id:"e3u4-l2-x12",
       after:10,
@@ -689,11 +689,11 @@ ICA.addUnit({
       q:"Type the reading of 出口 (exit).",
       answer:"でぐち",
       wrongs:[
-        {v:"でくち", why:"くち becomes ぐち after another part: voicing (rendaku). The word is でぐち."},
-        {v:"しゅつこう", why:"These are on readings. 出口 is read with kun readings: で + ぐち."}
+        {v:"でくち", why:"くち becomes ぐち when it comes after another part of a word. This voicing is called rendaku, and it makes the word でぐち."},
+        {v:"しゅつこう", why:"You used the on readings of both kanji. 出口 is read with the kun readings で and ぐち."}
       ],
       hint:"で + くち, with voicing.",
-      why:"[出口]{でぐち}: くち becomes ぐち (rendaku).",
+      why:"In [出口]{でぐち}, くち becomes ぐち. This sound change is called rendaku.",
       book:"Write the reading of 出口: でぐち."}
    ],
    apply:{intro:"Learn readings as words, from your own life.",
@@ -831,11 +831,11 @@ ICA.addUnit({
       type:"match",
       q:"Match each kanji to its number.",
       pairs:[
-        ["四", "4", "四: よん or し, as in [四月]{しがつ} (April)."],
-        ["六", "6", "六: ろく, as in [六月]{ろくがつ} (June)."],
-        ["七", "7", "七: なな or しち, as in [七月]{しちがつ} (July)."],
-        ["八", "8", "八: はち, as in [八月]{はちがつ} (August)."],
-        ["九", "9", "九: きゅう or く, as in [九月]{くがつ} (September)."]
+        ["四", "4", "四 is 4. It’s read よん or し, and April is [四月]{しがつ}."],
+        ["六", "6", "六 is 6. It’s read ろく, as in [六月]{ろくがつ} (June)."],
+        ["七", "7", "七 is 7. It’s read なな or しち, and July is [七月]{しちがつ}."],
+        ["八", "8", "八 is 8. It’s read はち, as in [八月]{はちがつ} (August)."],
+        ["九", "9", "九 is 9. It’s read きゅう or く, and September is [九月]{くがつ}."]
       ]},
      {id:"e3u4-l7-x2",
       after:6,
@@ -843,8 +843,8 @@ ICA.addUnit({
       q:"Type 10,000 in hiragana, the way you say it when you count.",
       answer:"いちまん",
       wrongs:[
-        {v:"まん", why:"百 and 千 can stand alone, but 万 needs a number in front: いちまん."},
-        {v:"じゅうせん", why:"Japanese has its own unit for 10,000: 万. Ten thousand is いちまん."}
+        {v:"まん", why:"百 and 千 can stand alone, but 万 needs a number in front of it, so you say いちまん."},
+        {v:"じゅうせん", why:"Japanese has its own unit for 10,000, which is 万. So ten thousand is いちまん."}
       ],
       hint:"One 万.",
       why:"10,000 is [一万]{いちまん}.",
@@ -856,11 +856,11 @@ ICA.addUnit({
       answer:25000,
       tol:0,
       unit:"yen",
-      why:"[二万]{にまん} = 2 × 10,000 = 20,000, and [五千]{ごせん} = 5,000. 20,000 + 5,000 = 25,000 yen.",
+      why:"[二万]{にまん} is 2 × 10,000 = 20,000, and [五千]{ごせん} is 5,000. Together, that’s 20,000 + 5,000 = 25,000 yen.",
       wrongs:[
         {v:2500, tol:0, why:"You read 万 as if it were 千. 万 is 10,000, so [二万]{にまん} is 20,000."},
         {v:250000, tol:0, why:"You may have read 万 as 100,000. One 万 is 10,000 (four zeros)."},
-        {v:7000, tol:0, why:"You added the numbers 2 and 5 as thousands. [二万]{にまん} and [五千]{ごせん} are different units: 20,000 and 5,000."}
+        {v:7000, tol:0, why:"You added the numbers 2 and 5 as thousands, but the units are different. [二万]{にまん} is 20,000 and [五千]{ごせん} is 5,000."}
       ],
       hint2:"万 = 10,000 and 千 = 1,000. Work out each part, then add."},
      {id:"e3u4-l4-x6",
@@ -868,10 +868,10 @@ ICA.addUnit({
       type:"order",
       q:"Put these prices in order from cheapest to most expensive. (No furigana: read the number kanji.)",
       items:[
-        {t:"九百円", why:"[九百]{きゅうひゃく} is 900 yen, the cheapest."},
-        {t:"千二百円", why:"[千二百]{せんにひゃく} = 1,000 + 200 = 1,200 yen."},
+        {t:"九百円", why:"[九百]{きゅうひゃく} is 900 yen, so it’s the cheapest price here."},
+        {t:"千二百円", why:"[千二百]{せんにひゃく} is 1,000 + 200 = 1,200 yen."},
         {t:"三千円", why:"[三千]{さんぜん} is 3,000 yen."},
-        {t:"一万円", why:"[一万]{いちまん} is 10,000 yen, the most expensive. Remember that 万 is 10,000."}
+        {t:"一万円", why:"[一万]{いちまん} is 10,000 yen, so it’s the most expensive. Remember that 万 means 10,000."}
       ]},
      {id:"e3u4-l7-x3",
       after:9,
@@ -879,20 +879,20 @@ ICA.addUnit({
       q:"Type the reading of 六百 (600).",
       answer:"ろっぴゃく",
       wrongs:[
-        {v:"ろくひゃく", why:"六 and 百 join with a sound change: a small っ and ぴゃ. 600 is ろっぴゃく."},
-        {v:"ろっびゃく", why:"Close. After the small っ, ひゃく becomes ぴゃく (with ゜), not びゃく: ろっぴゃく."}
+        {v:"ろくひゃく", why:"The sound changes when 六 and 百 join: you get a small っ and ぴゃ. So 600 is ろっぴゃく."},
+        {v:"ろっびゃく", why:"You’re close. After the small っ, ひゃく becomes ぴゃく (with ゜), not びゃく, so 600 is ろっぴゃく."}
       ],
       hint:"Small っ, then ぴゃく.",
-      why:"[六百]{ろっぴゃく}: ろく + ひゃく → ろっぴゃく.",
+      why:"When ろく and ひゃく join in [六百]{ろっぴゃく}, the sound changes to ろっぴゃく.",
       book:"Write the reading of 六百: ろっぴゃく."},
      {id:"e3u4-l7-x4",
       after:9,
       type:"type",
       q:"Type the reading of 三千 (3,000).",
       answer:"さんぜん",
-      wrongs:[{v:"さんせん", why:"After さん, せん becomes ぜん: さんぜん."}],
+      wrongs:[{v:"さんせん", why:"せん becomes ぜん after さん, so 3,000 is さんぜん."}],
       hint:"せん changes after さん.",
-      why:"[三千]{さんぜん}: せん → ぜん after さん. The same happens with 三百 (さんびゃく).",
+      why:"In [三千]{さんぜん}, せん becomes ぜん after さん. The same kind of change happens in 三百 (さんびゃく).",
       book:"Write the reading of 三千: さんぜん."},
      {id:"e3u4-l7-x5",
       after:9,
@@ -900,10 +900,10 @@ ICA.addUnit({
       say:"これは八百円です。",
       q:"Listen. How much is it?",
       options:[
-        {t:"800 yen", ok:true, why:"はっぴゃく is 800, with the sound change."},
-        {t:"8,000 yen", why:"8,000 is はっせん. You heard はっぴゃく: 800."},
-        {t:"100 yen", why:"100 is ひゃく. はっぴゃく is eight hundred."},
-        {t:"1,800 yen", why:"1,800 is せんはっぴゃく. You heard only はっぴゃく."}
+        {t:"800 yen", ok:true, why:"You heard はっぴゃく, which is 800. The sounds change when はち and ひゃく join."},
+        {t:"8,000 yen", why:"8,000 is はっせん. The speaker said はっぴゃく, which is 800."},
+        {t:"100 yen", why:"100 is just ひゃく. You heard はっぴゃく, and that’s eight hundred."},
+        {t:"1,800 yen", why:"1,800 would be せんはっぴゃく. The speaker said only はっぴゃく."}
       ],
       book:"In the app you hear: 「これは[八百円]{はっぴゃくえん}です。」",
       why:"Transcript: 「これは[八百円]{はっぴゃくえん}です。」"},
@@ -915,11 +915,11 @@ ICA.addUnit({
       answer:3500,
       tol:0,
       unit:"yen",
-      why:"You heard 「[三千五百円]{さんぜんごひゃくえん}です。」 さんぜん is 3,000 and ごひゃく is 500: 3,500 yen.",
+      why:"You heard 「[三千五百円]{さんぜんごひゃくえん}です。」 さんぜん is 3,000 and ごひゃく is 500, so together that’s 3,500 yen.",
       wrongs:[
-        {v:350, tol:0, why:"さんぜん is 3,000, not 300. 300 is さんびゃく."},
-        {v:35000, tol:0, why:"There was no まん. さんぜん is 3,000."},
-        {v:3005, tol:0, why:"ごひゃく is 500 (five 百), not 5."}
+        {v:350, tol:0, why:"You wrote 300 for さんぜん, but さんぜん is 3,000. The word for 300 is さんびゃく."},
+        {v:35000, tol:0, why:"For 35,000 you’d need to hear まん, and the speaker didn’t say it. さんぜん is 3,000."},
+        {v:3005, tol:0, why:"You wrote 5 for ごひゃく, but ごひゃく is 500 (five 百)."}
       ],
       hint2:"Listen for さんぜん (3,000) and then ごひゃく.",
       book:"In the app you hear: 「[三千五百円]{さんぜんごひゃくえん}です。」 Write the number of yen: 3,500."}
@@ -1077,30 +1077,30 @@ ICA.addUnit({
       type:"match",
       q:"Match each time word to its meaning.",
       pairs:[
-        ["[先週]{せんしゅう}", "last week", "先 (earlier) + 週 (week)."],
-        ["[今週]{こんしゅう}", "this week", "今 (now) + 週."],
-        ["[来週]{らいしゅう}", "next week", "来 (coming) + 週."],
-        ["[毎日]{まいにち}", "every day", "毎 (every) + 日 (day)."],
-        ["[午前]{ごぜん}", "a.m., morning", "午 (noon) + 前 (before)."]
+        ["[先週]{せんしゅう}", "last week", "先 means earlier and 週 means week, so 先週 is last week."],
+        ["[今週]{こんしゅう}", "this week", "今 means now and 週 means week, so 今週 is this week."],
+        ["[来週]{らいしゅう}", "next week", "来 means coming, so 来週 is the coming week, or next week."],
+        ["[毎日]{まいにち}", "every day", "毎 means every and 日 means day, so 毎日 is every day."],
+        ["[午前]{ごぜん}", "a.m., morning", "午 means noon and 前 means before, so 午前 is the time before noon."]
       ]},
      {id:"e3u4-l8-x2",
       after:5,
       type:"type",
       q:"Type the reading of 毎日 (every day).",
       answer:"まいにち",
-      wrongs:[{v:"まいひ", why:"Two kanji with no kana usually take on readings: マイ + ニチ."}],
+      wrongs:[{v:"まいひ", why:"Two kanji with no kana usually take their on readings, so you need マイ + ニチ."}],
       hint:"On + on.",
-      why:"[毎日]{まいにち}: マイ + ニチ.",
+      why:"[毎日]{まいにち} uses the on readings of both kanji, マイ and ニチ.",
       book:"Write the reading of 毎日: まいにち."},
      {id:"e3u4-l2-x5",
       after:8,
       type:"mcq",
       q:"How is 四時 (four o’clock) read?",
       options:[
-        {t:"よじ", ok:true, why:"On the clock, 四 is よ: よじ. Compare 四人 (よにん) and 四月 (しがつ)."},
-        {t:"しじ", why:"し is used in 四月 (しがつ), but not for the hour. Four o’clock is よじ."},
-        {t:"よんじ", why:"よん is the usual way to say four, but the hour is the shorter よじ."},
-        {t:"よっじ", why:"There is no small っ here. よっつ (four things) has one, but four o’clock is よじ."}
+        {t:"よじ", ok:true, why:"When you tell the time, 四 is read よ, so four o’clock is よじ. Compare 四人 (よにん) and 四月 (しがつ)."},
+        {t:"しじ", why:"You use し in 四月 (しがつ), but not for the hour. Four o’clock is よじ."},
+        {t:"よんじ", why:"よん is the usual way to say four, but the hour uses the shorter よ, so it’s よじ."},
+        {t:"よっじ", why:"There’s no small っ in four o’clock, which is よじ. You may be thinking of よっつ (four things)."}
       ]},
      {id:"e3u4-l2-x7",
       after:8,
@@ -1108,37 +1108,37 @@ ICA.addUnit({
       q:"Rodrigo wrote readings for these words. Tap the readings that are wrong.",
       ask:"has a wrong reading",
       parts:[
-        {t:"三月 (さんがつ)", flag:false, why:"No mistake: March is さんがつ."},
+        {t:"三月 (さんがつ)", flag:false, why:"Rodrigo got this one right. March is さんがつ."},
         " · ",
-        {t:"九時 (きゅうじ)", flag:true, why:"Nine o’clock is くじ. 九 is く on the clock and in 九月 (くがつ)."},
+        {t:"九時 (きゅうじ)", flag:true, why:"Nine o’clock is くじ. You read 九 as く on the clock and in 九月 (くがつ)."},
         " · ",
-        {t:"四人 (よにん)", flag:false, why:"No mistake: four people is よにん."},
+        {t:"四人 (よにん)", flag:false, why:"This reading is right, because four people is よにん."},
         " · ",
-        {t:"六百 (ろくひゃく)", flag:true, why:"600 has a sound change: ろっぴゃく."},
+        {t:"六百 (ろくひゃく)", flag:true, why:"The sound changes in 600, so 六百 is read ろっぴゃく."},
         " · ",
-        {t:"七月 (しちがつ)", flag:false, why:"No mistake: July is しちがつ."},
+        {t:"七月 (しちがつ)", flag:false, why:"July is しちがつ, so there’s no mistake here."},
         " · ",
-        {t:"二月 (ふたがつ)", flag:true, why:"Month names use on readings: February is にがつ. ふた is the kun reading, used in 二つ (ふたつ)."},
+        {t:"二月 (ふたがつ)", flag:true, why:"The names of the months use on readings, so February is にがつ. ふた is the kun reading, and you use it in 二つ (ふたつ)."},
         " · ",
-        {t:"三百 (さんびゃく)", flag:false, why:"No mistake: 300 is さんびゃく, with the sound change to びゃく."}
+        {t:"三百 (さんびゃく)", flag:false, why:"This one is right. 300 is さんびゃく, because ひゃく changes to びゃく here."}
       ]},
      {id:"e3u4-l8-x3",
       after:8,
       type:"type",
       q:"Type the reading of 九時 (nine o’clock).",
       answer:"くじ",
-      wrongs:[{v:"きゅうじ", why:"On the clock, 九 is く: くじ. きゅう is used for many other things with nine."}],
+      wrongs:[{v:"きゅうじ", why:"On the clock, 九 is read く, so nine o’clock is くじ. You use きゅう for many other things with nine."}],
       hint:"Nine o’clock uses the short reading of 九.",
-      why:"[九時]{くじ}: 九 is く on the clock, as in [九月]{くがつ}.",
+      why:"In [九時]{くじ}, 九 is read く, just as it is in [九月]{くがつ}.",
       book:"Write the reading of 九時: くじ."},
      {id:"e3u4-l8-x4",
       after:8,
       type:"type",
       q:"Type the reading of 六分 (six minutes).",
       answer:"ろっぷん",
-      wrongs:[{v:"ろくふん", why:"After 六, ふん becomes ぷん with a small っ: ろっぷん."}, {v:"ろくぷん", why:"Close: ろく shrinks to ろっ before ぷん."}],
+      wrongs:[{v:"ろくふん", why:"After 六, ふん becomes ぷん, and you also need a small っ, so six minutes is ろっぷん."}, {v:"ろくぷん", why:"You’re close, but ろく shrinks to ろっ before ぷん."}],
       hint:"Like 六百: a small っ.",
-      why:"[六分]{ろっぷん}: ろく + ふん → ろっぷん.",
+      why:"When ろく and ふん join in [六分]{ろっぷん}, the sounds change to ろっぷん.",
       book:"Write the reading of 六分: ろっぷん."},
      {id:"e3u4-l2-x6",
       after:8,
@@ -1147,11 +1147,11 @@ ICA.addUnit({
       answer:150,
       tol:0,
       unit:"minutes",
-      why:"[午前十時半]{ごぜんじゅうじはん} is 10:30 a.m. and [午後一時]{ごごいちじ} is 1:00 p.m. (13:00). From 10:30 to 12:30 is 120 minutes, and 12:30 to 13:00 is 30 more: 150 minutes.",
+      why:"[午前十時半]{ごぜんじゅうじはん} is 10:30 a.m. and [午後一時]{ごごいちじ} is 1:00 p.m. (13:00). From 10:30 to 12:30 is 120 minutes, and from 12:30 to 13:00 is 30 more. That makes 150 minutes.",
       wrongs:[
-        {v:90, tol:0, why:"You may have stopped at 12:00. [午後一時]{ごごいちじ} is one hour after noon: 13:00."},
-        {v:2.5, tol:0, why:"That is the length in hours. The question asks for minutes: 2.5 × 60 = 150."},
-        {v:180, tol:0, why:"You may have read [十時半]{じゅうじはん} as 10:00. 半 means half past: 10:30."}
+        {v:90, tol:0, why:"You may have stopped at 12:00. [午後一時]{ごごいちじ} is one hour after noon, so the class ends at 13:00."},
+        {v:2.5, tol:0, why:"You gave the length in hours, but the question asks for minutes: 2.5 × 60 = 150."},
+        {v:180, tol:0, why:"You may have read [十時半]{じゅうじはん} as 10:00. 半 means half past, so the class starts at 10:30."}
       ],
       hint2:"[午前]{ごぜん} is a.m., [午後]{ごご} is p.m., and 半 is half past. Turn both times into a 24-hour clock first."},
      {id:"e3u4-l8-x5",
@@ -1160,10 +1160,10 @@ ICA.addUnit({
       say:"会議は午後二時半からです。",
       q:"Listen. When does the meeting start?",
       options:[
-        {t:"At 2:30 p.m.", ok:true, why:"[午後]{ごご} is p.m., and 半 is half past."},
-        {t:"At 2:30 a.m.", why:"ごご means p.m., after noon. For a.m., the speaker would say ごぜん."},
-        {t:"At 2:00 p.m.", why:"はん (半) means half past: 2:30."},
-        {t:"At 12:30 p.m.", why:"に is two: にじはん is 2:30."}
+        {t:"At 2:30 p.m.", ok:true, why:"[午後]{ごご} means p.m., [二時]{にじ} is two o’clock and 半 means half past."},
+        {t:"At 2:30 a.m.", why:"ごご means p.m., the time after noon. For a.m., the speaker would say ごぜん."},
+        {t:"At 2:00 p.m.", why:"You missed はん (半), which means half past. The meeting starts at 2:30."},
+        {t:"At 12:30 p.m.", why:"The に in にじはん means two, so the time is 2:30."}
       ],
       book:"In the app you hear: 「[会議]{かいぎ}は[午後]{ごご}[二時半]{にじはん}からです。」",
       why:"Transcript: 「[会議]{かいぎ}は[午後]{ごご}[二時半]{にじはん}からです。」"},
@@ -1173,10 +1173,10 @@ ICA.addUnit({
       say:"毎朝七時に起きます。",
       q:"Listen. What does the speaker say?",
       options:[
-        {t:"I get up at seven every morning.", ok:true, why:"しちじ is seven o’clock."},
-        {t:"I get up at four every morning.", why:"Four o’clock is よじ. You heard しちじ: seven."},
-        {t:"I got up at seven this morning.", why:"まいあさ is every morning, and おきます is present, not past."},
-        {t:"I go to bed at seven every evening.", why:"おきます is get up. Go to bed is [寝]{ね}ます."}
+        {t:"I get up at seven every morning.", ok:true, why:"You heard しちじ, which means seven o’clock, and まいあさ, which means every morning."},
+        {t:"I get up at four every morning.", why:"Four o’clock is よじ. The speaker said しちじ, which is seven o’clock."},
+        {t:"I got up at seven this morning.", why:"まいあさ means every morning, and おきます is present, not past."},
+        {t:"I go to bed at seven every evening.", why:"おきます means get up. For “go to bed”, you’d hear [寝]{ね}ます."}
       ],
       book:"In the app you hear: 「[毎朝]{まいあさ}[七時]{しちじ}に[起]{お}きます。」",
       why:"Transcript: 「[毎朝]{まいあさ}[七時]{しちじ}に[起]{お}きます。」"}
@@ -1321,10 +1321,10 @@ ICA.addUnit({
       type:"mcq",
       q:"How is 人 read in 日本人 (a Japanese person)?",
       options:[
-        {t:"じん", ok:true, why:"After a country name, 人 is じん: にほんじん, ブラジルじん."},
-        {t:"にん", why:"にん is used after numbers to count people: さんにん (three people)."},
-        {t:"ひと", why:"ひと is the reading when 人 stands alone: あの人 (that person)."},
-        {t:"り", why:"り appears only in the special readings 一人 (ひとり) and 二人 (ふたり)."}
+        {t:"じん", ok:true, why:"After the name of a country, 人 is read じん, as in にほんじん and ブラジルじん."},
+        {t:"にん", why:"You use にん after numbers to count people, as in さんにん (three people)."},
+        {t:"ひと", why:"You read 人 as ひと when it stands alone, as in あの人 (that person)."},
+        {t:"り", why:"り appears only in two special readings, 一人 (ひとり) and 二人 (ふたり)."}
       ]},
      {id:"e3u4-l3-x8",
       after:0,
@@ -1332,12 +1332,12 @@ ICA.addUnit({
       q:"Type the reading of 三人 (three people).",
       answer:"さんにん",
       wrongs:[
-        {v:"さんじん", why:"じん follows a country name ([日本人]{にほんじん}). After a number, 人 is にん."},
-        {v:"みにん", why:"Counting people uses the on reading of the number: さん. 三人 is さんにん."},
-        {v:"さにん", why:"Close: the ん is missing. Type nn for ん: sannin gives さんにん."}
+        {v:"さんじん", why:"You use じん after the name of a country, as in [日本人]{にほんじん}. After a number, 人 is read にん."},
+        {v:"みにん", why:"When you count three people, you use the on reading of the number, which is さん. So 三人 is さんにん."},
+        {v:"さにん", why:"You’re close, but the ん is missing. Type nn for ん, so sannin gives さんにん."}
       ],
       hint:"After a number, 人 is にん.",
-      why:"[三人]{さんにん}: さん + にん. Only one and two people are special: [一人]{ひとり}, [二人]{ふたり}.",
+      why:"[三人]{さんにん} is made of さん and にん. Only one person and two people have special readings: [一人]{ひとり} and [二人]{ふたり}.",
       book:"Write the reading of 三人: さんにん."},
      {id:"e3u4-l3-x3",
       after:3,
@@ -1345,9 +1345,9 @@ ICA.addUnit({
       q:"In class, your teacher asks about your family. Which word do you use for **your own** father when you talk to your teacher?",
       options:[
         {t:"[父]{ちち}", ok:true, why:"When you speak to people outside your family, you use the plain word 父 for your own father."},
-        {t:"お[父]{とう}さん", why:"お父さん is for someone else’s father, or for calling your own father at home. To your teacher, say 父."},
-        {t:"お[父様]{とうさま}", why:"お[父様]{とうさま} is a very polite word for someone else’s father. You never use it for your own."},
-        {t:"[父]{とう}さん", why:"[父]{とう}さん is a casual way to call your own father at home. To a teacher, use 父."}
+        {t:"お[父]{とう}さん", why:"You use お父さん for someone else’s father, or to call your own father at home. When you talk to your teacher, say 父."},
+        {t:"お[父様]{とうさま}", why:"お[父様]{とうさま} is a very polite word for someone else’s father, so you never use it for your own."},
+        {t:"[父]{とう}さん", why:"[父]{とう}さん is a casual way to call your own father at home. When you talk to a teacher, use 父."}
       ]},
      {id:"e3u4-l3-x9",
       after:3,
@@ -1355,10 +1355,10 @@ ICA.addUnit({
       say:"父は会社員です。",
       q:"Listen. Whose father is the speaker talking about?",
       options:[
-        {t:"The speaker’s own father", ok:true, why:"ちち is the word for your own father when you talk to others."},
-        {t:"The listener’s father", why:"For the listener’s father the speaker would say おとうさん. ちち is your own father."},
-        {t:"A teacher’s father", why:"Someone else’s father is おとうさん. The speaker said ちち."},
-        {t:"Nobody: ちち means “office worker”", why:"Office worker is かいしゃいん. ちち is father."}
+        {t:"The speaker’s own father", ok:true, why:"ちち is the word you use for your own father when you talk to other people."},
+        {t:"The listener’s father", why:"For the listener’s father, the speaker would say おとうさん. When you say ちち, you mean your own father."},
+        {t:"A teacher’s father", why:"You’d use おとうさん for someone else’s father, but the speaker said ちち."},
+        {t:"Nobody: ちち means “office worker”", why:"The word for office worker is かいしゃいん. ちち means father."}
       ],
       book:"In the app you hear: 「[父]{ちち}は[会社員]{かいしゃいん}です。」",
       why:"Transcript: 「[父]{ちち}は[会社員]{かいしゃいん}です。」 (My father is an office worker.)"},
@@ -1367,30 +1367,30 @@ ICA.addUnit({
       type:"match",
       q:"Match each kanji to its meaning.",
       pairs:[
-        ["男", "man", "男: おとこ, as in [男]{おとこ}の[人]{ひと}."],
-        ["女", "woman", "女: おんな, as in [女]{おんな}の[人]{ひと}."],
-        ["子", "child", "子: こ, as in [子]{こ}ども."],
-        ["友", "friend", "友: とも, as in [友]{とも}だち."],
-        ["名", "name", "名: な, as in [名前]{なまえ}."],
-        ["学", "study", "学: がく, as in [学生]{がくせい}."]
+        ["男", "man", "男 means man. It’s read おとこ, as in [男]{おとこ}の[人]{ひと}."],
+        ["女", "woman", "女 means woman. It’s read おんな, as in [女]{おんな}の[人]{ひと}."],
+        ["子", "child", "子 means child, and you read it こ in [子]{こ}ども."],
+        ["友", "friend", "友 means friend, and you read it とも in [友]{とも}だち."],
+        ["名", "name", "名 means name. In [名前]{なまえ}, it’s read な."],
+        ["学", "study", "学 means study. In [学生]{がくせい}, it’s read がく."]
       ]},
      {id:"e3u4-l3-x11",
       after:10,
       type:"type",
       q:"Type the reading of 先生 (teacher).",
       answer:"せんせい",
-      wrongs:[{v:"さきせい", why:"さき is the kun reading of 先 on its own. In the compound 先生 both kanji take on readings: せん + せい."}],
+      wrongs:[{v:"さきせい", why:"さき is the kun reading of 先 on its own. In the compound 先生, both kanji take their on readings, so it’s せん + せい."}],
       hint:"Two kanji, no kana: on + on.",
-      why:"[先生]{せんせい}: セン + セイ.",
+      why:"[先生]{せんせい} uses the on readings of both kanji, セン and セイ.",
       book:"Write the reading of 先生: せんせい."},
      {id:"e3u4-l3-x12",
       after:10,
       type:"type",
       q:"Type the reading of 日本語 (the Japanese language).",
       answer:["にほんご", "にっぽんご"],
-      wrongs:[{v:"にほんじん", why:"にほんじん (日本人) is a Japanese person. The language ends in 語: ご."}, {v:"にちほんご", why:"日本 is read にほん (or にっぽん)."}],
+      wrongs:[{v:"にほんじん", why:"にほんじん (日本人) is a Japanese person. For the language, the word ends in 語, which is read ご."}, {v:"にちほんご", why:"In this word, 日本 is read にほん (or にっぽん), not にちほん."}],
       hint:"Japan + 語.",
-      why:"[日本語]{にほんご}: [日本]{にほん} + [語]{ご}. にっぽんご is also correct, but にほんご is the usual everyday reading.",
+      why:"[日本語]{にほんご} is made of [日本]{にほん} and [語]{ご}. にっぽんご is also correct, but にほんご is the usual everyday reading.",
       book:"Write the reading of 日本語: にほんご."},
      {id:"e3u4-l3-x13",
       after:10,
@@ -1398,10 +1398,10 @@ ICA.addUnit({
       say:"ブラジルから来ました。英語と日本語を話します。",
       q:"Listen. Which languages does the speaker speak?",
       options:[
-        {t:"English and Japanese", ok:true, why:"えいご is English and にほんご is Japanese."},
-        {t:"Portuguese and Japanese", why:"The speaker is from Brazil, but named えいご (English) and にほんご."},
+        {t:"English and Japanese", ok:true, why:"えいご means English and にほんご means Japanese."},
+        {t:"Portuguese and Japanese", why:"The speaker comes from Brazil, but the languages they named are えいご (English) and にほんご (Japanese)."},
         {t:"Spanish and English", why:"Spanish would be スペインご. You heard えいご and にほんご."},
-        {t:"Only Japanese", why:"Listen for と (and): えいごと にほんご, two languages."}
+        {t:"Only Japanese", why:"Listen for と (and). In えいごと にほんご, it joins two languages."}
       ],
       book:"In the app you hear: 「ブラジルから[来]{き}ました。[英語]{えいご}と[日本語]{にほんご}を[話]{はな}します。」",
       why:"Transcript: 「ブラジルから[来]{き}ました。[英語]{えいご}と[日本語]{にほんご}を[話]{はな}します。」"}
@@ -1547,21 +1547,21 @@ ICA.addUnit({
       q:"Type the missing word: “The cat is under the chair.” 「ねこはいすの＿＿にいます。」",
       answer:"した",
       accept:["下"],
-      wrongs:[{v:"うえ", why:"うえ (上) is on top or above. Under is した (下)."}, {v:"なか", why:"なか (中) is inside. Under is した."}],
+      wrongs:[{v:"うえ", why:"うえ (上) means on top or above. The word for under is した (下)."}, {v:"なか", why:"なか (中) means inside. The word for under is した."}],
       hint:"The kanji is 下.",
-      why:"[下]{した}: under, below. ねこはいすの[下]{した}にいます。",
+      why:"[下]{した} means under or below, so the sentence is ねこはいすの[下]{した}にいます。",
       book:"Fill the gap: した (下)."},
      {id:"e3u4-l3-x1",
       after:6,
       type:"match",
       q:"Match each kanji to its meaning.",
       pairs:[
-        ["東", "east", "東 (ひがし): east, as in 東口 (east exit)."],
-        ["西", "west", "西 (にし): west, as in 西口 (west exit)."],
-        ["南", "south", "南 (みなみ): south, as in 南口 (south exit)."],
-        ["北", "north", "北 (きた): north, as in 北口 (north exit)."],
-        ["外", "outside", "外 (そと): outside, as in 外国 (foreign country)."],
-        ["中", "inside, middle", "中 (なか): inside, as in かばんの中 (in the bag)."]
+        ["東", "east", "東 (ひがし) means east, as in 東口 (east exit)."],
+        ["西", "west", "西 (にし) means west, so 西口 is a west exit."],
+        ["南", "south", "南 (みなみ) means south, as in 南口 (south exit)."],
+        ["北", "north", "北 (きた) means north, so 北口 is a north exit."],
+        ["外", "outside", "外 (そと) means outside. You also find it in 外国 (foreign country)."],
+        ["中", "inside, middle", "中 (なか) means inside, as in かばんの中 (in the bag)."]
       ]},
      {id:"e3u4-l9-x2",
       after:3,
@@ -1569,10 +1569,10 @@ ICA.addUnit({
       say:"銀行は駅の右にあります。",
       q:"Listen. Where is the bank?",
       options:[
-        {t:"To the right of the station", ok:true, why:"みぎ is right."},
-        {t:"To the left of the station", why:"Left is ひだり. You heard みぎ: right."},
-        {t:"Inside the station", why:"Inside would be なか. You heard みぎ."},
-        {t:"In front of the station", why:"In front would be まえ. You heard みぎ."}
+        {t:"To the right of the station", ok:true, why:"The speaker said みぎ, which means right."},
+        {t:"To the left of the station", why:"Left is ひだり. You heard みぎ, which means right."},
+        {t:"Inside the station", why:"For inside, the speaker would say なか. You heard みぎ."},
+        {t:"In front of the station", why:"For in front, the speaker would say まえ. You heard みぎ."}
       ],
       book:"In the app you hear: 「[銀行]{ぎんこう}は[駅]{えき}の[右]{みぎ}にあります。」",
       why:"Transcript: 「[銀行]{ぎんこう}は[駅]{えき}の[右]{みぎ}にあります。」"},
@@ -1581,19 +1581,19 @@ ICA.addUnit({
       type:"mcq",
       q:"Toby texts you: 「[駅]{えき}の[西口]{にしぐち}にいます。」 Where is he?",
       options:[
-        {t:"At the station’s west exit", ok:true, why:"西 is west, and 口 here means exit."},
-        {t:"At the station’s east exit", why:"East is 東 (ひがし). 西 (にし) is west."},
-        {t:"Inside the station, at the west platform", why:"口 means an opening or exit, not a platform. Toby is at the west exit."},
-        {t:"At the station’s south exit", why:"South is 南 (みなみ). Toby wrote 西, west."}
+        {t:"At the station’s west exit", ok:true, why:"西 means west, and 口 means exit here, so Toby is at the west exit."},
+        {t:"At the station’s east exit", why:"East is 東 (ひがし). Toby wrote 西 (にし), which means west."},
+        {t:"Inside the station, at the west platform", why:"口 means an opening or an exit, not a platform, so Toby is at the west exit."},
+        {t:"At the station’s south exit", why:"South is 南 (みなみ). Toby wrote 西, which means west."}
       ]},
      {id:"e3u4-l9-x3",
       after:6,
       type:"type",
       q:"Type the reading of 北口 (north exit).",
       answer:"きたぐち",
-      wrongs:[{v:"きたくち", why:"くち becomes ぐち after another word (rendaku): きたぐち."}, {v:"ほくこう", why:"Station exits use the kun readings: きた + ぐち."}],
+      wrongs:[{v:"きたくち", why:"くち becomes ぐち after another word, so it’s きたぐち. This sound change is called rendaku."}, {v:"ほくこう", why:"The names of station exits use kun readings, so you need きた + ぐち."}],
       hint:"きた + くち, with voicing.",
-      why:"[北口]{きたぐち}: north plus exit, with くち becoming ぐち.",
+      why:"[北口]{きたぐち} combines the kanji for north and exit, and くち becomes ぐち.",
       book:"Write the reading of 北口: きたぐち."},
      {id:"e3u4-l9-x4",
       after:6,
@@ -1601,10 +1601,10 @@ ICA.addUnit({
       say:"東口で待っています。",
       q:"Listen to a voice message. Where is your friend waiting?",
       options:[
-        {t:"At the east exit", ok:true, why:"ひがし is east."},
-        {t:"At the west exit", why:"West is にし. You heard ひがし: east."},
-        {t:"At the south exit", why:"South is みなみ. You heard ひがし."},
-        {t:"At the north exit", why:"North is きた. You heard ひがし."}
+        {t:"At the east exit", ok:true, why:"You heard ひがし, which means east."},
+        {t:"At the west exit", why:"West is にし. Your friend said ひがし, which means east."},
+        {t:"At the south exit", why:"South is みなみ. Your friend said ひがし."},
+        {t:"At the north exit", why:"North is きた. Your friend said ひがし."}
       ],
       book:"In the app you hear: 「[東口]{ひがしぐち}で[待]{ま}っています。」",
       why:"Transcript: 「[東口]{ひがしぐち}で[待]{ま}っています。」"},
@@ -1613,9 +1613,9 @@ ICA.addUnit({
       type:"type",
       q:"Type the reading of 外国 (foreign country).",
       answer:"がいこく",
-      wrongs:[{v:"そとくに", why:"These are the kun readings of 外 and 国. Two kanji with no kana usually take on readings: ガイ + コク."}],
+      wrongs:[{v:"そとくに", why:"You used the kun readings of 外 and 国. Two kanji with no kana usually take their on readings, so you need ガイ + コク."}],
       hint:"On + on.",
-      why:"[外国]{がいこく}: ガイ + コク. A foreigner is [外国人]{がいこくじん}.",
+      why:"[外国]{がいこく} uses the on readings ガイ and コク. A foreigner is [外国人]{がいこくじん}.",
       book:"Write the reading of 外国: がいこく."}
    ],
    apply:{intro:"Use the new kanji to describe your own home and neighborhood.",
@@ -1759,11 +1759,11 @@ ICA.addUnit({
       q:"Type the reading of 雨 (rain) when it stands alone.",
       answer:"あめ",
       wrongs:[
-        {v:"う", why:"ウ is the on reading, used in compounds such as [雨天]{うてん}. On its own, rain is あめ."},
-        {v:"あま", why:"あま is a form used at the start of some compounds ([雨戸]{あまど}). Rain on its own is あめ."}
+        {v:"う", why:"ウ is the on reading, and you use it in compounds such as [雨天]{うてん}. On its own, rain is あめ."},
+        {v:"あま", why:"You find あま at the start of some compounds, such as [雨戸]{あまど}. Rain on its own is あめ."}
       ],
       hint:"A kanji alone as a noun usually takes its kun reading.",
-      why:"[雨]{あめ}: rain.",
+      why:"When [雨]{あめ} stands alone, you read it あめ. It means rain.",
       book:"Write the reading of 雨: あめ."},
      {id:"e3u4-l10-x2",
       after:4,
@@ -1771,10 +1771,10 @@ ICA.addUnit({
       say:"あしたは雨です。",
       q:"Listen to a weather report. What will the weather be tomorrow?",
       options:[
-        {t:"Rain", ok:true, why:"あめ is rain, written with the kanji [雨]{あめ}."},
-        {t:"Sunny", why:"Sunny is はれ. You heard あめ."},
-        {t:"Snow", why:"Snow is ゆき. You heard あめ."},
-        {t:"Cloudy", why:"Cloudy is くもり. You heard あめ."}
+        {t:"Rain", ok:true, why:"You heard あめ, which means rain. The kanji is [雨]{あめ}."},
+        {t:"Sunny", why:"Sunny is はれ, but the speaker said あめ."},
+        {t:"Snow", why:"Snow is ゆき, but the speaker said あめ."},
+        {t:"Cloudy", why:"Cloudy is くもり, but the speaker said あめ."}
       ],
       book:"In the app you hear: 「あしたは[雨]{あめ}です。」",
       why:"Transcript: 「あしたは[雨]{あめ}です。」"},
@@ -1783,29 +1783,29 @@ ICA.addUnit({
       type:"order",
       q:"Put these days in order, from Monday to Friday.",
       items:[
-        {t:"[月曜日]{げつようび}", why:"Monday is the moon day."},
-        {t:"[火曜日]{かようび}", why:"Tuesday is the fire day."},
-        {t:"[水曜日]{すいようび}", why:"Wednesday is the water day."},
-        {t:"[木曜日]{もくようび}", why:"Thursday is the wood day."},
-        {t:"[金曜日]{きんようび}", why:"Friday is the metal (gold) day. Then come [土曜日]{どようび} (Saturday) and [日曜日]{にちようび} (Sunday)."}
+        {t:"[月曜日]{げつようび}", why:"月 means moon, so Monday is the moon day."},
+        {t:"[火曜日]{かようび}", why:"火 means fire, so Tuesday is the fire day."},
+        {t:"[水曜日]{すいようび}", why:"水 means water, so Wednesday is the water day."},
+        {t:"[木曜日]{もくようび}", why:"木 means wood, so Thursday is the wood day."},
+        {t:"[金曜日]{きんようび}", why:"金 means metal or gold, so Friday is the metal day. After it come [土曜日]{どようび} (Saturday) and [日曜日]{にちようび} (Sunday)."}
       ]},
      {id:"e3u4-l10-x3",
       after:8,
       type:"type",
       q:"Type the reading of 水曜日 (Wednesday).",
       answer:"すいようび",
-      wrongs:[{v:"みずようび", why:"The days of the week use on readings: 水 is スイ here, not みず."}],
+      wrongs:[{v:"みずようび", why:"The days of the week use on readings, so 水 is read スイ here, not みず."}],
       hint:"The days use on readings.",
-      why:"[水曜日]{すいようび}: スイ + ようび.",
+      why:"[水曜日]{すいようび} is made of スイ, the on reading of 水, and ようび.",
       book:"Write the reading of 水曜日: すいようび."},
      {id:"e3u4-l10-x4",
       after:8,
       type:"type",
       q:"Type the reading of 金曜日 (Friday).",
       answer:"きんようび",
-      wrongs:[{v:"かねようび", why:"かね is the kun reading (お[金]{かね}, money). The day uses the on reading キン."}, {v:"きにょうび", why:"Close: the reading is right, but one n before y makes にょ. For ん, type nn: kinnyoubi (or kin’youbi)."}],
+      wrongs:[{v:"かねようび", why:"かね is the kun reading, as in お[金]{かね} (money). The day of the week uses the on reading キン."}, {v:"きにょうび", why:"You have the right reading, but one n before y makes にょ. To get ん, type nn: kinnyoubi (or kin’youbi)."}],
       hint:"Use the on reading of 金, then ようび.",
-      why:"[金曜日]{きんようび}: キン + ようび.",
+      why:"[金曜日]{きんようび} is made of キン, the on reading of 金, and ようび.",
       book:"Write the reading of 金曜日: きんようび."},
      {id:"e3u4-l10-x5",
       after:8,
@@ -1813,10 +1813,10 @@ ICA.addUnit({
       say:"土曜日に山へ行きます。",
       q:"Listen. When and where is the speaker going?",
       options:[
-        {t:"To the mountains on Saturday", ok:true, why:"どようび is Saturday and やま is mountain."},
-        {t:"To the river on Saturday", why:"River is かわ. You heard やま: the mountains."},
-        {t:"To the mountains on Sunday", why:"Sunday is にちようび. どようび is Saturday."},
-        {t:"To the mountains on Thursday", why:"Thursday is もくようび. どようび is Saturday."}
+        {t:"To the mountains on Saturday", ok:true, why:"どようび means Saturday and やま means mountain."},
+        {t:"To the river on Saturday", why:"River is かわ. You heard やま, which means mountain."},
+        {t:"To the mountains on Sunday", why:"Sunday is にちようび. You heard どようび, which is Saturday."},
+        {t:"To the mountains on Thursday", why:"Thursday is もくようび. You heard どようび, which is Saturday."}
       ],
       book:"In the app you hear: 「[土曜日]{どようび}に[山]{やま}へ[行]{い}きます。」",
       why:"Transcript: 「[土曜日]{どようび}に[山]{やま}へ[行]{い}きます。」"},
@@ -1826,27 +1826,27 @@ ICA.addUnit({
       q:"Rodrigo added furigana to his homework. Tap the words with **wrong** readings.",
       ask:"has a wrong reading",
       parts:[
-        {t:"[外国]{がいこく}", flag:false, why:"No mistake: 外国 is がいこく, foreign country."},
+        {t:"[外国]{がいこく}", flag:false, why:"Rodrigo got this one right. 外国 is read がいこく and means foreign country."},
         " · ",
-        {t:"[先生]{さきせい}", flag:true, why:"先生 is せんせい. さき is the kun reading of 先 (ahead), used when 先 stands alone."},
+        {t:"[先生]{さきせい}", flag:true, why:"先生 is read せんせい. さき is the kun reading of 先 (ahead), and you use it when 先 stands alone."},
         " · ",
-        {t:"[女]{おんな}の[子]{こ}", flag:false, why:"No mistake: 女の子 is おんなのこ, girl."},
+        {t:"[女]{おんな}の[子]{こ}", flag:false, why:"This reading is right. 女の子 is おんなのこ, which means girl."},
         " · ",
-        {t:"[北口]{きたくち}", flag:true, why:"北口 is きたぐち: くち becomes ぐち after another word (voicing, rendaku)."},
+        {t:"[北口]{きたくち}", flag:true, why:"北口 is read きたぐち, because くち becomes ぐち after another word. This voicing is called rendaku."},
         " · ",
-        {t:"[天気]{てんき}", flag:false, why:"No mistake: 天気 is てんき, weather."},
+        {t:"[天気]{てんき}", flag:false, why:"There’s no mistake here. 天気 is read てんき and means weather."},
         " · ",
-        {t:"[学校]{がくこう}", flag:true, why:"学校 is がっこう: がく + こう shrinks to がっこう with a small っ."},
+        {t:"[学校]{がくこう}", flag:true, why:"When がく and こう join in 学校, they shrink to がっこう, with a small っ."},
         " · ",
-        {t:"[土曜日]{どようび}", flag:false, why:"No mistake: Saturday is どようび."}
+        {t:"[土曜日]{どようび}", flag:false, why:"Saturday is どようび, so this one is right."}
       ]},
      {id:"e3u4-l3-x7",
       after:10,
       type:"mcq",
       q:"Which word means **weather**?",
       options:[
-        {t:"天気", ok:true, why:"天気 (てんき) is sky plus air. [天気予報]{てんきよほう} is the weather forecast."},
-        {t:"元気", why:"元気 (げんき) means well, healthy, full of energy, as in お[元気]{げんき}ですか (How are you?)."},
+        {t:"天気", ok:true, why:"天気 (てんき) combines the kanji for sky and air. You’ll also see it in [天気予報]{てんきよほう}, the weather forecast."},
+        {t:"元気", why:"元気 (げんき) means well, healthy or full of energy. You know it from お[元気]{げんき}ですか (How are you?)."},
         {t:"電気", why:"電気 (でんき) means electricity, or the lights in a room."},
         {t:"人気", why:"人気 (にんき) means popularity, as in [人気]{にんき}があります (it is popular)."}
       ]}
@@ -2015,22 +2015,22 @@ ICA.addUnit({
       type:"mcq",
       q:"How is 来ない (does not come) read?",
       options:[
-        {t:"こない", ok:true, why:"来る is irregular: く in 来る, き in 来ます, こ in 来ない."},
-        {t:"きない", why:"き is the reading in 来ます. The ない-form uses こ: こない."},
-        {t:"くない", why:"く is only for the dictionary form 来る. The ない-form is こない."},
-        {t:"らいない", why:"ライ is the on reading, used in compounds like 来年 (らいねん). With okurigana, use the kun reading."}
+        {t:"こない", ok:true, why:"来る is irregular, so its reading changes. You say く in 来る, き in 来ます and こ in 来ない."},
+        {t:"きない", why:"You use き in 来ます. The ない-form uses こ, so it’s こない."},
+        {t:"くない", why:"You use く only in the dictionary form 来る. The ない-form is こない."},
+        {t:"らいない", why:"ライ is the on reading, and you use it in compounds like 来年 (らいねん). With okurigana, use the kun reading."}
       ]},
      {id:"e3u4-l4-x1",
       after:3,
       type:"match",
       q:"Match each verb to its meaning.",
       pairs:[
-        ["[行]{い}く", "go", "行く: go. Its on reading コウ appears in 銀行 (bank)."],
-        ["[来]{く}る", "come", "来る: come. Its reading changes: きます, こない."],
-        ["[出]{で}る", "go out, leave", "出る: go out, leave. 出口 is an exit."],
-        ["[入]{はい}る", "enter", "入る: enter. 入口 is an entrance."],
-        ["[見]{み}る", "see, watch", "見る: see, look, watch."],
-        ["[聞]{き}く", "hear, listen, ask", "聞く: hear, listen, and also ask, as in [先生]{せんせい}に[聞]{き}く (ask the teacher)."]
+        ["[行]{い}く", "go", "行く means go. Its on reading コウ appears in 銀行 (bank)."],
+        ["[来]{く}る", "come", "来る means come. Its reading changes in other forms, such as きます and こない."],
+        ["[出]{で}る", "go out, leave", "出る means go out or leave. The same kanji is in 出口, which is an exit."],
+        ["[入]{はい}る", "enter", "入る means enter. You’ll see the same kanji in 入口, which is an entrance."],
+        ["[見]{み}る", "see, watch", "見る means see, look or watch."],
+        ["[聞]{き}く", "hear, listen, ask", "聞く means hear or listen. It can also mean ask, as in [先生]{せんせい}に[聞]{き}く (ask the teacher)."]
       ]},
      {id:"e3u4-l4-x9",
       after:5,
@@ -2038,11 +2038,11 @@ ICA.addUnit({
       q:"Type the reading of 来ます (comes).",
       answer:"きます",
       wrongs:[
-        {v:"くます", why:"く is only in the dictionary form 来る. The ます form is きます."},
-        {v:"らいます", why:"ライ is the on reading, used in [来年]{らいねん}. With okurigana, use the kun reading: き."}
+        {v:"くます", why:"You use く only in the dictionary form 来る. The ます form is きます."},
+        {v:"らいます", why:"ライ is the on reading, and you use it in [来年]{らいねん}. With okurigana, use the kun reading, which is き here."}
       ],
       hint:"来る is irregular: く, き, こ.",
-      why:"[来]{き}ます: 来る changes its reading as it conjugates: [来]{く}る, [来]{き}ます, [来]{こ}ない.",
+      why:"The reading of 来る changes as you conjugate it: [来]{く}る, [来]{き}ます, [来]{こ}ない.",
       book:"Write the reading of 来ます: きます."},
      {id:"e3u4-l4-x3",
       after:5,
@@ -2050,14 +2050,14 @@ ICA.addUnit({
       q:"Sort these verbs into their groups (Unit 2).",
       buckets:["Godan (u-verbs)", "Ichidan (ru-verbs)", "Irregular"],
       items:[
-        {t:"[入]{はい}る enter", b:0, why:"入る is godan even though it ends in -iru: 入ります, 入らない. It is one of the common exceptions."},
-        {t:"[出]{で}る go out", b:1, why:"出る is ichidan: drop る and add ます: 出ます."},
-        {t:"[見]{み}る see", b:1, why:"見る is ichidan: 見ます, 見ない."},
-        {t:"[食]{た}べる eat", b:1, why:"食べる is ichidan: 食べます, 食べない."},
-        {t:"[行]{い}く go", b:0, why:"行く is godan: [行]{い}きます, 行かない. Only its て-form and past form (行って, 行った) are irregular."},
-        {t:"[話]{はな}す speak", b:0, why:"話す is godan: 話します, 話さない."},
-        {t:"[来]{く}る come", b:2, why:"来る is one of the two irregular verbs (with する): 来ます, 来ない (こない)."},
-        {t:"[休]{やす}む rest", b:0, why:"休む is godan: [休]{やす}みます, 休まない."}
+        {t:"[入]{はい}る enter", b:0, why:"入る is godan even though it ends in -iru, so you say 入ります and 入らない. It’s one of the common exceptions."},
+        {t:"[出]{で}る go out", b:1, why:"出る is ichidan, so you drop る and add ます to get 出ます."},
+        {t:"[見]{み}る see", b:1, why:"見る is ichidan. You drop る to make 見ます and 見ない."},
+        {t:"[食]{た}べる eat", b:1, why:"食べる is ichidan, so its forms are 食べます and 食べない."},
+        {t:"[行]{い}く go", b:0, why:"行く is godan, so you say [行]{い}きます and 行かない. Only its て-form and past form (行って, 行った) are irregular."},
+        {t:"[話]{はな}す speak", b:0, why:"話す is godan. す changes to し in 話します and to さ in 話さない."},
+        {t:"[来]{く}る come", b:2, why:"来る is one of the two irregular verbs, together with する. Its forms include 来ます and 来ない (こない)."},
+        {t:"[休]{やす}む rest", b:0, why:"休む is godan, so む changes to み in [休]{やす}みます and to ま in 休まない."}
       ]},
      {id:"e3u4-l4-x10",
       after:5,
@@ -2065,10 +2065,10 @@ ICA.addUnit({
       say:"毎晩、音楽を聞きます。",
       q:"Listen. What does the speaker do every evening?",
       options:[
-        {t:"Listens to music", ok:true, why:"[聞]{き}く with a sound or music means listen."},
-        {t:"Reads a book", why:"Read is よみます. You heard ききます."},
+        {t:"Listens to music", ok:true, why:"When you use [聞]{き}く with a sound or with music, it means listen."},
+        {t:"Reads a book", why:"Read is よみます. The speaker said ききます."},
         {t:"Asks the teacher", why:"聞く can mean ask, but here the object is おんがく (music), so it means listen."},
-        {t:"Writes a letter", why:"Write is かきます. You heard ききます."}
+        {t:"Writes a letter", why:"Write is かきます. The speaker said ききます."}
       ],
       book:"In the app you hear: 「[毎晩]{まいばん}、[音楽]{おんがく}を[聞]{き}きます。」",
       why:"Transcript: 「[毎晩]{まいばん}、[音楽]{おんがく}を[聞]{き}きます。」"},
@@ -2077,10 +2077,10 @@ ICA.addUnit({
       type:"mcq",
       q:"Choose the particle: 「[毎朝]{まいあさ}[電車]{でんしゃ}（　）[乗]{の}ります。」 (Every morning I take the train.)",
       options:[
-        {t:"に", ok:true, why:"[乗]{の}る takes に for the vehicle you get on: [電車]{でんしゃ}に乗ります."},
-        {t:"を", why:"In English you “take the train” with an object, but [乗]{の}る marks the vehicle with に. [電車]{でんしゃ}を乗ります is a common learner mistake."},
-        {t:"で", why:"で marks the means ([電車]{でんしゃ}で[行]{い}きます, I go by train), but with [乗]{の}る the vehicle takes に."},
-        {t:"が", why:"が marks a subject. The vehicle you board is marked with に."}
+        {t:"に", ok:true, why:"With [乗]{の}る, you mark the vehicle you get on with に, so it’s [電車]{でんしゃ}に乗ります."},
+        {t:"を", why:"In English, the train is the object when you “take the train”, but [乗]{の}る marks the vehicle with に. Many learners say [電車]{でんしゃ}を乗ります by mistake."},
+        {t:"で", why:"で marks how you travel, as in [電車]{でんしゃ}で[行]{い}きます (I go by train). But with [乗]{の}る, the vehicle takes に."},
+        {t:"が", why:"が marks a subject. With [乗]{の}る, you mark the vehicle you board with に."}
       ]},
      {id:"e3u4-l4-x11",
       after:8,
@@ -2088,11 +2088,11 @@ ICA.addUnit({
       q:"Type the missing particle: 「[部屋]{へや}＿＿[入]{はい}ります。」 (I go into the room.)",
       answer:["に","へ"],
       wrongs:[
-        {v:"を", why:"In English you “enter a room” with no preposition, but [入]{はい}る marks the place you go into with に."},
-        {v:"で", why:"で marks where an action happens. The place you go into takes に."}
+        {v:"を", why:"In English, you “enter a room” with no preposition, but with [入]{はい}る you mark the place you go into with に."},
+        {v:"で", why:"で marks the place where an action happens. The place you go into takes に."}
       ],
       hint:"Like [乗]{の}る and [会]{あ}う.",
-      why:"[部屋]{へや}に[入]{はい}ります: に marks the place you go into. へ (direction) also works: [部屋]{へや}へ[入]{はい}ります.",
+      why:"In [部屋]{へや}に[入]{はい}ります, に marks the place you go into. You can also use へ (direction): [部屋]{へや}へ[入]{はい}ります.",
       book:"Fill the gap: に (へ is also correct)."},
      {id:"e3u4-l4-x12",
       after:8,
@@ -2100,11 +2100,11 @@ ICA.addUnit({
       q:"Type the missing particle: 「[八時]{はちじ}に[家]{いえ}＿＿[出]{で}ます。」 (I leave the house at eight.)",
       answer:["を", "から"],
       wrongs:[
-        {v:"に", why:"に would mean going into the house. The place you leave takes を (or から, “from”)."},
-        {v:"で", why:"で marks where an action happens. The place you leave takes を."}
+        {v:"に", why:"に would mean that you’re going into the house. The place you leave takes を (or から, “from”)."},
+        {v:"で", why:"で marks the place where an action happens. The place you leave takes を."}
       ],
       hint:"The place you leave.",
-      why:"[家]{いえ}を[出]{で}ます: を marks the place you leave. [家]{いえ}から[出]{で}ます (out from the house) is also correct; this lesson teaches 出る with を.",
+      why:"In [家]{いえ}を[出]{で}ます, を marks the place you leave. You can also say [家]{いえ}から[出]{で}ます (out from the house), but this lesson teaches 出る with を.",
       book:"Fill the gap: を (から is also correct)."},
      {id:"e3u4-l4-x13",
       after:10,
@@ -2112,10 +2112,10 @@ ICA.addUnit({
       say:"先生に聞きましょう。",
       q:"Listen. What does the speaker suggest?",
       options:[
-        {t:"Asking the teacher", ok:true, why:"With a person and に, [聞]{き}く means ask. ～ましょう is “let’s”."},
-        {t:"Listening to the teacher’s music", why:"There is no おんがく (music). せんせいに + ききましょう means “let’s ask the teacher”."},
-        {t:"Going to the teacher’s house", why:"Go is いきましょう. You heard ききましょう."},
-        {t:"Waiting for the teacher", why:"Wait is まちましょう. You heard ききましょう."}
+        {t:"Asking the teacher", ok:true, why:"When you use [聞]{き}く with a person and に, it means ask. The ending ～ましょう means “let’s”."},
+        {t:"Listening to the teacher’s music", why:"The speaker didn’t say おんがく (music). せんせいに with ききましょう means “let’s ask the teacher”."},
+        {t:"Going to the teacher’s house", why:"For “let’s go”, you’d hear いきましょう. The speaker said ききましょう."},
+        {t:"Waiting for the teacher", why:"For “let’s wait”, you’d hear まちましょう. The speaker said ききましょう."}
       ],
       book:"In the app you hear: 「[先生]{せんせい}に[聞]{き}きましょう。」",
       why:"Transcript: 「[先生]{せんせい}に[聞]{き}きましょう。」"}
@@ -2257,10 +2257,10 @@ ICA.addUnit({
       say:"大きな白い車です。",
       q:"Listen. Which car is the speaker describing?",
       options:[
-        {t:"A big white car", ok:true, why:"おおきな is big, しろい is white, and くるま is car."},
-        {t:"A small white car", why:"Small would be ちいさな or ちいさい. You heard おおきな: big."},
-        {t:"A big white train", why:"Train is でんしゃ. You heard くるま: car."},
-        {t:"A long white car", why:"Long would be ながい. You heard おおきな: big."}
+        {t:"A big white car", ok:true, why:"おおきな means big, しろい means white and くるま means car."},
+        {t:"A small white car", why:"Small would be ちいさな or ちいさい. You heard おおきな, which means big."},
+        {t:"A big white train", why:"Train is でんしゃ. You heard くるま, which means car."},
+        {t:"A long white car", why:"Long would be ながい. You heard おおきな, which means big."}
       ],
       book:"In the app you hear: 「[大]{おお}きな[白]{しろ}い[車]{くるま}です。」",
       why:"Transcript: 「[大]{おお}きな[白]{しろ}い[車]{くるま}です。」"},
@@ -2269,9 +2269,9 @@ ICA.addUnit({
       type:"mcq",
       q:"「この[山]{やま}は[高]{たか}いです。」 means “This mountain is high.” Which word means the opposite, “low”?",
       options:[
-        {t:"[低]{ひく}い", ok:true, why:"For height, the opposite of [高]{たか}い is 低い."},
-        {t:"[安]{やす}い", why:"[安]{やす}い (cheap) is the opposite of [高]{たか}い only for prices. A mountain isn’t cheap."},
-        {t:"[小]{ちい}さい", why:"小さい means small in size, the opposite of 大きい. A low mountain is 低い."},
+        {t:"[低]{ひく}い", ok:true, why:"When you talk about height, the opposite of [高]{たか}い is 低い."},
+        {t:"[安]{やす}い", why:"[安]{やす}い means cheap, so it’s the opposite of [高]{たか}い only for prices. A mountain isn’t cheap."},
+        {t:"[小]{ちい}さい", why:"小さい means small in size, and it’s the opposite of 大きい. For a low mountain, you say 低い."},
         {t:"[短]{みじか}い", why:"短い (short) is the opposite of 長い (long), for length."}
       ]},
      {id:"e3u4-l4-x8",
@@ -2279,11 +2279,11 @@ ICA.addUnit({
       type:"mcq",
       q:"Which sentence is natural Japanese for “There are a lot of people at the station”?",
       options:[
-        {t:"[駅]{えき}は[人]{ひと}が[多]{おお}いです。", ok:true, why:"多い works at the end of the sentence: 人が多い (people are many)."},
+        {t:"[駅]{えき}は[人]{ひと}が[多]{おお}いです。", ok:true, why:"多い works at the end of the sentence, so you say 人が多い (people are many)."},
         {t:"[駅]{えき}に[多]{おお}い[人]{ひと}がいます。",
          why:"To mean “many people”, 多い doesn’t go straight before the noun, so 多い人 sounds wrong here. Use 人が多い, or たくさんの人."},
-        {t:"[駅]{えき}は[人]{ひと}が[大]{おお}きいです。", why:"大きい means big in size. This says the people are big!"},
-        {t:"[駅]{えき}は[人]{ひと}が[高]{たか}いです。", why:"[高]{たか}い means high, tall or expensive, not many."}
+        {t:"[駅]{えき}は[人]{ひと}が[大]{おお}きいです。", why:"大きい means big in size, so this sentence says that the people are big!"},
+        {t:"[駅]{えき}は[人]{ひと}が[高]{たか}いです。", why:"[高]{たか}い means high, tall or expensive. It doesn’t mean many."}
       ]},
      {id:"e3u4-l11-x2",
       after:5,
@@ -2293,10 +2293,10 @@ ICA.addUnit({
       accept:["安い"],
       wrongs:[
         {v:"ひくい", why:"[低]{ひく}い is the opposite of [高]{たか}い for height. For prices, the opposite is [安]{やす}い."},
-        {v:"ちいさい", why:"[小]{ちい}さい is the opposite of [大]{おお}きい (size)."}
+        {v:"ちいさい", why:"[小]{ちい}さい is the opposite of [大]{おお}きい, so you use it for size."}
       ],
       hint:"Cheap.",
-      why:"[安]{やす}い: cheap. [高]{たか}い has two opposites: [安]{やす}い for prices and [低]{ひく}い for height.",
+      why:"[安]{やす}い means cheap. [高]{たか}い has two opposites: [安]{やす}い for prices and [低]{ひく}い for height.",
       book:"Write the opposite of 高い for prices: やすい (安い)."},
      {id:"e3u4-l4-x7",
       after:5,
@@ -2304,19 +2304,19 @@ ICA.addUnit({
       q:"Tap the words written with the **wrong** okurigana.",
       ask:"has wrong okurigana",
       parts:[
-        {t:"[見]{み}ます", flag:false, why:"No mistake: 見ます. 見 is み, followed by ます."},
+        {t:"[見]{み}ます", flag:false, why:"見ます is written correctly. 見 is read み, and ます follows it."},
         " · ",
-        {t:"[高]{たか}かい", flag:true, why:"[高]{たか}い is written 高 + い. The kanji already covers たか, so 高かい adds an extra か."},
+        {t:"[高]{たか}かい", flag:true, why:"[高]{たか}い is written 高 + い. The kanji already covers たか, so 高かい has an extra か."},
         " · ",
-        {t:"[行]{い}きます", flag:false, why:"No mistake: [行]{い}きます."},
+        {t:"[行]{い}きます", flag:false, why:"There’s no mistake in [行]{い}きます. The kanji covers い, and きます follows it."},
         " · ",
-        {t:"[話]{はな}なします", flag:true, why:"話す is 話 + す: 話します. The kanji covers はな, so 話なします repeats な."},
+        {t:"[話]{はな}なします", flag:true, why:"話す is written 話 + す, so the polite form is 話します. The kanji covers はな, so 話なします repeats the な."},
         " · ",
-        {t:"[大]{おお}きい", flag:false, why:"No mistake: 大きい. 大 covers おお, and きい is the okurigana."},
+        {t:"[大]{おお}きい", flag:false, why:"大きい is written correctly. 大 covers おお, and きい is the okurigana."},
         " · ",
-        {t:"[休]{やす}みます", flag:false, why:"No mistake: [休]{やす}みます."},
+        {t:"[休]{やす}みます", flag:false, why:"[休]{やす}みます is right. The kanji covers やす, and みます follows it."},
         " · ",
-        {t:"[書]{か}きます", flag:false, why:"No mistake: 書きます."}
+        {t:"[書]{か}きます", flag:false, why:"書きます has no mistake. 書 is read か, and きます follows it."}
       ]},
      {id:"e3u4-l11-x3",
       after:6,
@@ -2324,22 +2324,22 @@ ICA.addUnit({
       q:"Type the reading of 電車 (train).",
       answer:"でんしゃ",
       wrongs:[
-        {v:"でんくるま", why:"くるま is the kun reading of 車 alone. Two kanji together take on readings: デン + シャ."},
-        {v:"でんしや", why:"Close: しゃ has a small ゃ."}
+        {v:"でんくるま", why:"くるま is the kun reading of 車 when it stands alone. Two kanji together usually take their on readings, so you need デン + シャ."},
+        {v:"でんしや", why:"You’re close, but しゃ is written with a small ゃ."}
       ],
       hint:"On + on.",
-      why:"[電車]{でんしゃ}: デン + シャ.",
+      why:"[電車]{でんしゃ} uses the on readings of both kanji, デン and シャ.",
       book:"Write the reading of 電車: でんしゃ."},
      {id:"e3u4-l11-x4",
       after:6,
       type:"match",
       q:"Match each word to its meaning.",
       pairs:[
-        ["[電気]{でんき}", "electricity, the lights", "電 (electricity) + 気."],
-        ["[電話]{でんわ}", "telephone", "電 + 話 (talk)."],
-        ["[電車]{でんしゃ}", "train", "電 + 車 (vehicle)."],
-        ["[自転車]{じてんしゃ}", "bicycle", "自 (self) + 転 (turn) + 車."],
-        ["[本]{ほん}", "book", "本 on its own is a book."]
+        ["[電気]{でんき}", "electricity, the lights", "電気 is made of 電 (electricity) and 気. It means electricity, and also the lights in a room."],
+        ["[電話]{でんわ}", "telephone", "電話 combines 電 (electricity) with 話 (talk), so it’s a telephone."],
+        ["[電車]{でんしゃ}", "train", "電車 combines 電 (electricity) with 車 (vehicle), so it’s a train."],
+        ["[自転車]{じてんしゃ}", "bicycle", "自転車 is made of 自 (self), 転 (turn) and 車 (vehicle), and it means bicycle."],
+        ["[本]{ほん}", "book", "When 本 stands on its own, it means book."]
       ]},
      {id:"e3u4-l11-x5",
       after:8,
@@ -2347,10 +2347,10 @@ ICA.addUnit({
       say:"この時計は高いですね。",
       q:"Listen. What does the speaker say about the watch?",
       options:[
-        {t:"It is expensive.", ok:true, why:"For a price, [高]{たか}い means expensive."},
-        {t:"It is cheap.", why:"Cheap is やすい. You heard たかい."},
-        {t:"It is big.", why:"Big is おおきい. You heard たかい."},
-        {t:"It is old.", why:"Old is ふるい. You heard たかい."}
+        {t:"It is expensive.", ok:true, why:"When you talk about a price, [高]{たか}い means expensive."},
+        {t:"It is cheap.", why:"Cheap is やすい, but the speaker said たかい."},
+        {t:"It is big.", why:"Big is おおきい, but the speaker said たかい."},
+        {t:"It is old.", why:"Old is ふるい, but the speaker said たかい."}
       ],
       book:"In the app you hear: 「この[時計]{とけい}は[高]{たか}いですね。」",
       why:"Transcript: 「この[時計]{とけい}は[高]{たか}いですね。」"},
@@ -2360,11 +2360,11 @@ ICA.addUnit({
       q:"Type the reading of 大学 (university).",
       answer:"だいがく",
       wrongs:[
-        {v:"おおがく", why:"おお is the kun reading in [大]{おお}きい. In the compound 大学, 大 takes its on reading ダイ."},
-        {v:"たいがく", why:"大 has two on readings, ダイ and タイ. In 大学 it is ダイ."}
+        {v:"おおがく", why:"おお is the kun reading, as in [大]{おお}きい. In the compound 大学, 大 takes its on reading ダイ."},
+        {v:"たいがく", why:"大 has two on readings, ダイ and タイ. In 大学, you use ダイ."}
       ],
       hint:"On + on.",
-      why:"[大学]{だいがく}: ダイ + ガク.",
+      why:"[大学]{だいがく} uses the on readings of both kanji, ダイ and ガク.",
       book:"Write the reading of 大学: だいがく."}
    ],
    apply:{intro:"Build vocabulary from your own home and day.",
@@ -2517,11 +2517,11 @@ ICA.addUnit({
       items:[
         {t:"Look at the layout: is it a sign, a notice, a message?",
          why:"First decide what kind of text it is. The layout often tells you before you read a word."},
-        {t:"Note what you need: a time", why:"Knowing the question tells you what to look for."},
-        {t:"Scan for 時, 分, 午前 or 午後 and the numbers around them", why:"Scanning finds the answer without reading everything."},
+        {t:"Note what you need: a time", why:"When you know the question, you know what to look for in the text."},
+        {t:"Scan for 時, 分, 午前 or 午後 and the numbers around them", why:"When you scan, you find the answer without reading everything."},
         {t:"Check the ending of that sentence (～からです, ～までです, ～ません)",
-         why:"The ending tells you whether it is an opening time, a closing time or a negative."},
-        {t:"Re-read the sentence to confirm your answer", why:"A final check catches mistakes, such as mixing up [午前]{ごぜん} and [午後]{ごご}."}
+         why:"The ending tells you whether the time is an opening time or a closing time, or whether the sentence is negative."},
+        {t:"Re-read the sentence to confirm your answer", why:"If you check at the end, you’ll catch mistakes, such as mixing up [午前]{ごぜん} and [午後]{ごご}."}
       ]},
      {id:"e3u4-l5-x2",
       after:3,
@@ -2530,10 +2530,10 @@ ICA.addUnit({
       options:[
         {t:"It is not open now; the staff are preparing",
          ok:true,
-         why:"[準備中]{じゅんびちゅう} means “in preparation”: closed for now, often between lunch and dinner."},
-        {t:"It is open: come in", why:"That would be 営業中 (えいぎょうちゅう). [準備中]{じゅんびちゅう} means not open yet."},
-        {t:"It is closed all day", why:"Closed for the day is 本日休業 (ほんじつきゅうぎょう). [準備中]{じゅんびちゅう} means closed for now, opening later."},
-        {t:"Seats inside are reserved", why:"[準備中]{じゅんびちゅう} is about the restaurant not being open yet, not about reservations."}
+         why:"[準備中]{じゅんびちゅう} means “in preparation”. The restaurant is closed for now, which often happens between lunch and dinner."},
+        {t:"It is open: come in", why:"If the restaurant were open, the sign would say 営業中 (えいぎょうちゅう). [準備中]{じゅんびちゅう} means that it isn’t open yet."},
+        {t:"It is closed all day", why:"If it were closed for the day, the sign would say 本日休業 (ほんじつきゅうぎょう). [準備中]{じゅんびちゅう} means that it’s closed for now and will open later."},
+        {t:"Seats inside are reserved", why:"[準備中]{じゅんびちゅう} tells you that the restaurant isn’t open yet. It says nothing about reservations."}
       ]},
      {id:"e3u4-l5-x6",
       after:3,
@@ -2541,14 +2541,14 @@ ICA.addUnit({
       q:"It is a weekday afternoon. Can you go in now?",
       buckets:["Yes, you can go in", "No, not now"],
       items:[
-        {t:"[営業中]{えいぎょうちゅう}", b:0, why:"[営業中]{えいぎょうちゅう} means open for business."},
-        {t:"[準備中]{じゅんびちゅう}", b:1, why:"[準備中]{じゅんびちゅう} means not open yet; staff are preparing."},
-        {t:"[本日休業]{ほんじつきゅうぎょう}", b:1, why:"[本日休業]{ほんじつきゅうぎょう} means closed today."},
+        {t:"[営業中]{えいぎょうちゅう}", b:0, why:"[営業中]{えいぎょうちゅう} means open for business, so you can go in."},
+        {t:"[準備中]{じゅんびちゅう}", b:1, why:"[準備中]{じゅんびちゅう} means that the place isn’t open yet because the staff are still preparing."},
+        {t:"[本日休業]{ほんじつきゅうぎょう}", b:1, why:"[本日休業]{ほんじつきゅうぎょう} means closed today, so you’ll have to come back another day."},
         {t:"[営業時間]{えいぎょうじかん} [午前]{ごぜん}[十時]{じゅうじ}～[午後]{ごご}[八時]{はちじ}",
          b:0,
-         why:"[営業時間]{えいぎょうじかん} means opening hours: 10 a.m. to 8 p.m., so on a weekday afternoon it is open."},
-        {t:"[立入禁止]{たちいりきんし}", b:1, why:"[立入禁止]{たちいりきんし} means no entry, at any time."},
-        {t:"(土)・(日) [休]{やす}み", b:0, why:"Closed on Saturdays and Sundays only, so on a weekday it is open."}
+         why:"[営業時間]{えいぎょうじかん} means opening hours. This place is open from 10 a.m. to 8 p.m., so you can go in on a weekday afternoon."},
+        {t:"[立入禁止]{たちいりきんし}", b:1, why:"[立入禁止]{たちいりきんし} means no entry, so you can’t go in at any time."},
+        {t:"(土)・(日) [休]{やす}み", b:0, why:"The sign says that it’s closed on Saturdays and Sundays. Today is a weekday, so it’s open."}
       ]},
      {id:"e3u4-l5-x9",
       after:3,
@@ -2556,12 +2556,12 @@ ICA.addUnit({
       q:"Type the reading of the sign 入口 (entrance).",
       answer:"いりぐち",
       wrongs:[
-        {v:"にゅうぐち", why:"ニュウ is an on reading of 入. The sign uses kun readings: いり + ぐち."},
-        {v:"はいりぐち", why:"はいる is the verb “enter”, but the word for entrance is いりぐち."},
-        {v:"いりくち", why:"くち becomes ぐち (rendaku): いりぐち."}
+        {v:"にゅうぐち", why:"ニュウ is an on reading of 入. The sign uses the kun readings いり and ぐち."},
+        {v:"はいりぐち", why:"はいる is the verb “enter”, but the word for entrance starts with いり: いりぐち."},
+        {v:"いりくち", why:"くち becomes ぐち here (rendaku), so the word is いりぐち."}
       ],
       hint:"Kun + kun, with ぐち.",
-      why:"[入口]{いりぐち}: いり + ぐち. It is also written [入]{い}り[口]{ぐち}.",
+      why:"[入口]{いりぐち} is made of いり and ぐち. You can also write it [入]{い}り[口]{ぐち}.",
       book:"Write the reading of 入口: いりぐち."},
      {id:"e3u4-l5-x3",
       after:5,
@@ -2570,10 +2570,10 @@ ICA.addUnit({
       options:[
         {t:"Inviting Cheska to meet at the station’s east exit at 2 p.m.",
          ok:true,
-         why:"～ませんか is an invitation (won’t you…?), [午後二時]{ごごにじ} is 2 p.m. and [東口]{ひがしぐち} is the east exit."},
-        {t:"Saying he can’t meet Cheska at 2 p.m.", why:"～ませんか looks negative, but with か it is a polite invitation, not a refusal."},
-        {t:"Asking Cheska to meet at the west exit at 2 a.m.", why:"東 is east, not west, and [午後]{ごご} is p.m. (afternoon)."},
-        {t:"Telling Cheska the station closes at 2 p.m.", why:"The verb is 会う (meet). The sentence is about meeting, not about the station’s hours."}
+         why:"～ませんか is an invitation (won’t you…?). Rodrigo suggests [午後二時]{ごごにじ}, which is 2 p.m., and the [東口]{ひがしぐち}, which is the east exit."},
+        {t:"Saying he can’t meet Cheska at 2 p.m.", why:"～ませんか looks negative, but with か it’s a polite invitation. Rodrigo isn’t refusing."},
+        {t:"Asking Cheska to meet at the west exit at 2 a.m.", why:"東 means east, not west, and [午後]{ごご} means p.m. (afternoon)."},
+        {t:"Telling Cheska the station closes at 2 p.m.", why:"The verb is 会う (meet), so the sentence is about meeting. It doesn’t say anything about the station’s hours."}
       ]},
      {id:"e3u4-l5-x10",
       after:5,
@@ -2582,11 +2582,11 @@ ICA.addUnit({
       answer:"みませんか",
       accept:["見ませんか"],
       wrongs:[
-        {v:"みましょう", why:"～ましょう is “let’s…”, a suggestion. The invitation “won’t you…?” is ～ませんか."},
-        {v:"みません", why:"～ません alone is a plain negative. Add か to make an invitation: みませんか."}
+        {v:"みましょう", why:"～ましょう means “let’s…” and makes a suggestion. For the invitation “won’t you…?”, use ～ませんか."},
+        {v:"みません", why:"～ません alone is a plain negative. To make an invitation, add か: みませんか."}
       ],
       hint:"The negative ending + か.",
-      why:"[見]{み}ませんか: a polite invitation, “won’t you watch…?”",
+      why:"[見]{み}ませんか is a polite invitation that means “won’t you watch…?”",
       book:"Write the invitation form: みませんか (見ませんか)."},
      {id:"e3u4-l5-x11",
       after:5,
@@ -2595,9 +2595,9 @@ ICA.addUnit({
       q:"Listen to a voice message. When and where are you meeting?",
       options:[
         {t:"Sunday, 10 a.m., at the station’s north exit", ok:true, why:"You heard にちようび (Sunday), ごぜん じゅうじ (10 a.m.) and きたぐち (the north exit)."},
-        {t:"Saturday, 10 a.m., at the north exit", why:"Saturday is どようび. You heard にちようび: Sunday."},
-        {t:"Sunday, 10 p.m., at the north exit", why:"ごぜん is a.m. 10 p.m. would be ごご じゅうじ."},
-        {t:"Sunday, 10 a.m., at the east exit", why:"East exit is ひがしぐち. You heard きたぐち: north exit."}
+        {t:"Saturday, 10 a.m., at the north exit", why:"Saturday is どようび. The message says にちようび, which is Sunday."},
+        {t:"Sunday, 10 p.m., at the north exit", why:"ごぜん means a.m. For 10 p.m., you’d hear ごご じゅうじ."},
+        {t:"Sunday, 10 a.m., at the east exit", why:"The east exit is ひがしぐち. The message says きたぐち, which is the north exit."}
       ],
       book:"In the app you hear: 「[日曜日]{にちようび}の[午前]{ごぜん}[十時]{じゅうじ}に、[駅]{えき}の[北口]{きたぐち}で[会]{あ}いましょう。」",
       why:"Transcript: 「[日曜日]{にちようび}の[午前]{ごぜん}[十時]{じゅうじ}に、[駅]{えき}の[北口]{きたぐち}で[会]{あ}いましょう。」"},
@@ -2610,8 +2610,8 @@ ICA.addUnit({
          ok:true,
          why:"The library is closed from December 29 to January 3, and the notice asks you to return books to the ブックポスト to the right (右) of the entrance ([入口]{いりぐち})."},
         {t:"Go in and hand it to the staff", why:"The library is closed ([休]{やす}み) from December 29 until January 3, so nobody will be at the desk."},
-        {t:"Wait until January 4, because returns are not possible", why:"Returns are possible: ～てください asks you to use the book drop."},
-        {t:"Put it in the book drop to the left of the exit", why:"Check the kanji: [入口]{いりぐち} is the entrance and 右 is right."}
+        {t:"Wait until January 4, because returns are not possible", why:"You don’t have to wait to return a book. ～てください asks you to use the book drop."},
+        {t:"Put it in the book drop to the left of the exit", why:"Check the kanji again. [入口]{いりぐち} means entrance and 右 means right."}
       ]},
      {id:"e3u4-l5-x12",
       after:6,
@@ -2619,10 +2619,10 @@ ICA.addUnit({
       say:"図書館は、月曜日は休みです。",
       q:"Listen. Which day is the library closed?",
       options:[
-        {t:"Monday", ok:true, why:"げつようび is Monday, and やすみ means closed."},
-        {t:"Sunday", why:"Sunday is にちようび. You heard げつようび."},
-        {t:"Tuesday", why:"Tuesday is かようび. You heard げつようび."},
-        {t:"Every day except Monday", why:"やすみ means closed, so Monday is the closed day."}
+        {t:"Monday", ok:true, why:"げつようび means Monday, and やすみ means closed."},
+        {t:"Sunday", why:"Sunday is にちようび, but the speaker said げつようび."},
+        {t:"Tuesday", why:"Tuesday is かようび, but the speaker said げつようび."},
+        {t:"Every day except Monday", why:"やすみ means closed, so Monday is the day when the library is closed."}
       ],
       book:"In the app you hear: 「[図書館]{としょかん}は、[月曜日]{げつようび}は[休]{やす}みです。」",
       why:"Transcript: 「[図書館]{としょかん}は、[月曜日]{げつようび}は[休]{やす}みです。」"},
@@ -2633,10 +2633,10 @@ ICA.addUnit({
       answer:90,
       tol:0,
       unit:"minutes",
-      why:"10:00 to 11:00 is 60 minutes, and 11:00 to 11:30 is 30 more: 90 minutes.",
+      why:"From 10:00 to 11:00 is 60 minutes, and from 11:00 to 11:30 is 30 more, so the class is 90 minutes long.",
       wrongs:[
         {v:60, tol:0, why:"You may have missed 半 (half past). The class ends at 11:30, not 11:00."},
-        {v:1.5, tol:0, why:"That is the length in hours. In minutes it is 1.5 × 60 = 90."},
+        {v:1.5, tol:0, why:"You gave the length in hours. In minutes, it’s 1.5 × 60 = 90."},
         {v:130, tol:0, why:"You may have treated the times like decimal numbers (11.30 − 10.00). An hour has 60 minutes, not 100."}
       ],
       hint2:"半 means half past. Count the minutes from 10:00 to 11:30."}
@@ -2776,11 +2776,11 @@ ICA.addUnit({
       q:"JLPT kanji-reading questions show an underlined word and ask for its reading. Try one: type the reading of 来年 (next year).",
       answer:"らいねん",
       wrongs:[
-        {v:"きねん", why:"き is the reading of 来 in [来]{き}ます. In the compound 来年, 来 takes its on reading ライ."},
-        {v:"くるとし", why:"Two kanji with no kana usually take on readings: ライ + ネン."}
+        {v:"きねん", why:"You read 来 as き in [来]{き}ます. In the compound 来年, 来 takes its on reading ライ."},
+        {v:"くるとし", why:"Two kanji with no kana usually take their on readings, so you need ライ + ネン."}
       ],
       hint:"On + on.",
-      why:"[来年]{らいねん}: ライ + ネン.",
+      why:"[来年]{らいねん} uses the on readings of both kanji, ライ and ネン.",
       book:"Write the reading of 来年: らいねん."},
      {id:"e3u4-l12-x2",
       after:0,
@@ -2788,11 +2788,11 @@ ICA.addUnit({
       q:"Another kanji-reading item: type the reading of 今月 (this month).",
       answer:"こんげつ",
       wrongs:[
-        {v:"いまつき", why:"These are kun readings. In the compound 今月, both kanji take on readings: コン + ゲツ."},
-        {v:"こんがつ", why:"ガツ is used for the names of months ([一月]{いちがつ}). This month is こんげつ."}
+        {v:"いまつき", why:"You used the kun readings. In the compound 今月, both kanji take their on readings, コン and ゲツ."},
+        {v:"こんがつ", why:"You use ガツ in the names of months, such as [一月]{いちがつ}. But “this month” is こんげつ."}
       ],
       hint:"Like [先月]{せんげつ} and [来月]{らいげつ}.",
-      why:"[今月]{こんげつ}: コン + ゲツ.",
+      why:"[今月]{こんげつ} uses the on readings コン and ゲツ.",
       book:"Write the reading of 今月: こんげつ."},
      {id:"e3u4-l5-x7",
       after:2,
@@ -2801,10 +2801,10 @@ ICA.addUnit({
       options:[
         {t:"No: her Listening score is below the sectional minimum of 19",
          ok:true,
-         why:"You need 80 in total and at least 38 and 19 in the two parts. 15 in Listening is a fail, even with a total of 85."},
-        {t:"Yes: 85 is above the passing score of 80", why:"The total is enough, but each part also has a minimum. Listening needs 19 or more."},
-        {t:"Yes: only the total counts at N5", why:"Every level has sectional passing scores. Failing one part means failing the test."},
-        {t:"No: the N5 passing score is 90", why:"90 is the N4 passing score. N5 needs 80, but Cheska fails because of her Listening score."}
+         why:"Cheska needs 80 points in total, and at least 38 and 19 in the two parts. Her 15 in Listening is too low, so she fails even with a total of 85."},
+        {t:"Yes: 85 is above the passing score of 80", why:"Her total is high enough, but each part also has a minimum. She needs 19 or more in Listening."},
+        {t:"Yes: only the total counts at N5", why:"Every JLPT level has a minimum score for each part. If you fail one part, you fail the test."},
+        {t:"No: the N5 passing score is 90", why:"90 is the passing score for N4. For N5 you need 80, and Cheska has that. She fails because of her Listening score."}
       ]},
      {id:"e3u4-l12-x3",
       after:2,
@@ -2815,7 +2815,7 @@ ICA.addUnit({
       unit:"points",
       why:"His total is 50 + 24 = 74. The passing score is 80, so he needs 80 − 74 = 6 more points. Both parts are already above their minimums (38 and 19).",
       wrongs:[
-        {v:74, tol:0, why:"74 is his total. The question asks how many more points he needs: 80 − 74."},
+        {v:74, tol:0, why:"74 is his total. The question asks how many more points he needs, so subtract: 80 − 74."},
         {v:106, tol:0, why:"You may have subtracted from 180. The passing score is 80."}
       ],
       hint2:"Add the two parts, then subtract from 80."},
@@ -2825,10 +2825,10 @@ ICA.addUnit({
       say:"駅は、あの銀行の右にあります。",
       q:"Listen, as in the JLPT listening section. Where is the station?",
       options:[
-        {t:"To the right of the bank", ok:true, why:"ぎんこうの みぎ is to the right of the bank."},
-        {t:"To the left of the bank", why:"Left would be ひだり. You heard みぎ: right."},
-        {t:"Inside the bank", why:"Inside would be なか. You heard ぎんこうの みぎ: to the right of the bank."},
-        {t:"Behind the post office", why:"No post office was mentioned. Listen for ぎんこう (bank) and みぎ (right)."}
+        {t:"To the right of the bank", ok:true, why:"You heard ぎんこうの みぎ, which means to the right of the bank."},
+        {t:"To the left of the bank", why:"Left would be ひだり. You heard みぎ, which means right."},
+        {t:"Inside the bank", why:"For inside, you’d hear なか. The speaker said ぎんこうの みぎ, which means to the right of the bank."},
+        {t:"Behind the post office", why:"The speaker didn’t mention a post office. Listen for ぎんこう (bank) and みぎ (right)."}
       ],
       book:"In the app you hear: 「[駅]{えき}は、あの[銀行]{ぎんこう}の[右]{みぎ}にあります。」",
       why:"Transcript: 「[駅]{えき}は、あの[銀行]{ぎんこう}の[右]{みぎ}にあります。」 (The station is to the right of that bank.)"},
@@ -2839,11 +2839,11 @@ ICA.addUnit({
       options:[
         {t:"No official list exists; it is an estimate based on old lists and textbooks",
          ok:true,
-         why:"The JLPT has published no kanji, vocabulary or grammar lists since the 2010 revision. Lists are useful guides, but not official."},
+         why:"The JLPT hasn’t published any kanji, vocabulary or grammar lists since the 2010 revision. The lists you find can be useful guides, but they aren’t official."},
         {t:"It must be accurate, because the JLPT publishes the lists every year",
-         why:"The JLPT does not publish lists. Its FAQ says a list of vocabulary, kanji and grammar was judged not necessarily appropriate, because the goal is to use Japanese to communicate."},
-        {t:"The list is official, but only for tests held in Japan", why:"There are no official lists for any country."},
-        {t:"Official lists exist but are secret", why:"The JLPT simply does not use published lists; it tests the ability to communicate."}
+         why:"The JLPT doesn’t publish lists. Its FAQ says that a list of vocabulary, kanji and grammar was judged not necessarily appropriate, because the goal is to use Japanese to communicate."},
+        {t:"The list is official, but only for tests held in Japan", why:"There are no official lists for tests in any country."},
+        {t:"Official lists exist but are secret", why:"The JLPT doesn’t use published lists, because it tests how well you can communicate."}
       ]},
      {id:"e3u4-l12-x5",
       after:8,
@@ -2852,9 +2852,9 @@ ICA.addUnit({
       q:"Listen. When is the speaker’s test, and what does she do every day?",
       options:[
         {t:"In December; she studies kanji every day", ok:true, why:"You heard じゅうにがつ (December) and かんじを べんきょうしています (she is studying kanji)."},
-        {t:"In February; she studies kanji every day", why:"February is にがつ. You heard じゅうにがつ: December."},
-        {t:"In December; she reads a book every day", why:"She said かんじを べんきょう: she studies kanji."},
-        {t:"On the 12th; she studies kanji every day", why:"じゅうにがつ is a month, December. The 12th would be じゅうににち."}
+        {t:"In February; she studies kanji every day", why:"February is にがつ. You heard じゅうにがつ, which is December."},
+        {t:"In December; she reads a book every day", why:"The speaker said かんじを べんきょう, so she studies kanji."},
+        {t:"On the 12th; she studies kanji every day", why:"じゅうにがつ is a month, December. For the 12th, you’d hear じゅうににち."}
       ],
       book:"In the app you hear: 「テストは[十二月]{じゅうにがつ}です。[毎日]{まいにち}、[漢字]{かんじ}を[勉強]{べんきょう}しています。」",
       why:"Transcript: 「テストは[十二月]{じゅうにがつ}です。[毎日]{まいにち}、[漢字]{かんじ}を[勉強]{べんきょう}しています。」"}
@@ -2890,13 +2890,13 @@ ICA.addUnit({
      level:1,
      q:"[男]{おとこ} (man) is [田]{た} (rice field) + [力]{ちから} (strength): the one who works in the fields. Which way of building kanji is this?",
      options:[
-       {t:"A picture of a thing", why:"A picture kanji is one simplified drawing, such as 山 or 木. 男 is made of two parts that each have a meaning."},
+       {t:"A picture of a thing", why:"A picture kanji is one simplified drawing, such as 山 or 木. 男 is made of two parts, and each of them has a meaning."},
        {t:"Two or more meanings combined",
         ok:true,
-        why:"Meaningful parts are put together for a new idea: a field and strength give “man”, just as a person and a tree give 休 (rest)."},
-       {t:"A sign that points to an idea", why:"Signs are marks or lines that point to an idea, such as 上 and 下, or the mark at the root of 木 in 本."},
+        why:"The two parts each have a meaning, and together they make a new idea. A field and strength give “man”, just as a person and a tree give 休 (rest)."},
+       {t:"A sign that points to an idea", why:"These signs are marks or lines that point to an idea, such as 上 and 下, or the mark at the root of 木 in 本. 男 is made of two whole kanji."},
        {t:"One part for meaning, one for sound",
-        why:"In a meaning + sound kanji, one part hints at the reading, as 寺 does in 時. In 男 both parts carry meaning."}
+        why:"In a meaning + sound kanji, one part hints at the reading, as 寺 does in 時. In 男, both parts are there for their meaning."}
      ]},
     {id:"e3u4-cp02",
      lesson:"e3u4-l2",
@@ -2904,19 +2904,19 @@ ICA.addUnit({
      q:"Rodrigo knows 外 (そと, outside) and 国 (くに, country). Now he meets the word 外国 (foreign country). Which reading is most likely? (Furigana left out on purpose.)",
      options:[
        {t:"そとくに",
-        why:"These are the kun readings, which a kanji usually has when it stands alone or takes okurigana. Two kanji together usually take on readings."},
-       {t:"がいくに", why:"This mixes an on reading with a kun reading. That happens, but the usual pattern for two kanji with no kana is on + on."},
-       {t:"がいこく", ok:true, why:"Two or more kanji together with no kana usually take their on readings: ガイ + コク. 外国 is read がいこく."},
-       {t:"そとこく", why:"This mixes a kun reading with an on reading. For two kanji with no kana, expect on + on: がいこく."}
+        why:"You used the kun readings, which a kanji usually has when it stands alone or takes okurigana. Two kanji together usually take on readings."},
+       {t:"がいくに", why:"You mixed an on reading with a kun reading. Some words do that, but two kanji with no kana usually both take on readings."},
+       {t:"がいこく", ok:true, why:"Two or more kanji together with no kana usually take their on readings, here ガイ and コク. So 外国 is read がいこく."},
+       {t:"そとこく", why:"You mixed a kun reading with an on reading. When two kanji have no kana, expect two on readings: がいこく."}
      ]},
     {id:"e3u4-cp03",
      lesson:"e3u4-l9",
      level:1,
      q:"A notice says to meet outside the building, not inside. Which kanji means **outside**? (Furigana left out on purpose.)",
      options:[
-       {t:"中", why:"中 (なか) means the middle or inside: the opposite of outside."},
+       {t:"中", why:"中 (なか) means the middle or inside, so it’s the opposite of outside."},
        {t:"上", why:"上 (うえ) means up, above or on top."},
-       {t:"外", ok:true, why:"外 (そと) means outside, as in 外国 (foreign country)."},
+       {t:"外", ok:true, why:"外 (そと) means outside. You also see it in 外国 (foreign country)."},
        {t:"下", why:"下 (した) means down, below or under."}
      ]},
     {id:"e3u4-cp04",
@@ -2924,10 +2924,10 @@ ICA.addUnit({
      level:1,
      q:"Which kanji fits both gaps, to make “train” and “telephone”? 「＿[車]{しゃ}」「＿[話]{わ}」",
      options:[
-       {t:"[電]{でん}", ok:true, why:"電 (electricity) + 車 (vehicle) is 電車, a train; 電 + 話 (talk) is 電話, a telephone. One kanji opens a family of words."},
-       {t:"[気]{き}", why:"気 appears in 電気 (electricity) and 天気 (weather), but 気車 and 気話 are not the words for train and telephone."},
+       {t:"[電]{でん}", ok:true, why:"電 means electricity. With 車 (vehicle) it makes 電車, a train, and with 話 (talk) it makes 電話, a telephone."},
+       {t:"[気]{き}", why:"You find 気 in 電気 (electricity) and 天気 (weather), but 気車 and 気話 aren’t the words for train and telephone."},
        {t:"[自]{じ}", why:"自 is in 自転車 (bicycle), but it doesn’t make “train” or “telephone”."},
-       {t:"[会]{かい}", why:"会 is in 会社 (company) and 会う (meet). It doesn’t join with 車 or 話 for these words."}
+       {t:"[会]{かい}", why:"会 is in 会社 (company) and 会う (meet). You can’t join it with 車 or 話 to make these words."}
      ]},
     {id:"e3u4-cp05",
      lesson:"e3u4-l2",
@@ -2935,51 +2935,51 @@ ICA.addUnit({
      q:"At the movie theater, Mariya buys tickets for 「大人二人」. How is it read? (Furigana left out on purpose.)",
      options:[
        {t:"だいじん ににん", why:"大人 and 二人 both have special readings for the whole word. You can’t build them from the readings of each kanji."},
-       {t:"おとな ににん", why:"大人 is right, but one and two people have special readings: ひとり, ふたり. Regular ～にん starts at three."},
-       {t:"たいじん ふたり", why:"ふたり is right, but 大人 (adult) is read as a whole word: おとな."},
-       {t:"おとな ふたり", ok:true, why:"大人 (adult) is a special reading, おとな, and 二人 (two people) is ふたり: “two adults”."}
+       {t:"おとな ににん", why:"You read 大人 correctly, but one person and two people have special readings, ひとり and ふたり. The regular ～にん starts at three."},
+       {t:"たいじん ふたり", why:"You read 二人 correctly as ふたり, but 大人 (adult) also has a reading for the whole word, おとな."},
+       {t:"おとな ふたり", ok:true, why:"大人 (adult) has the special reading おとな, and 二人 (two people) is ふたり. Together they mean “two adults”."}
      ]},
     {id:"e3u4-cp06",
      lesson:"e3u4-l9",
      level:2,
      q:"The weather forecast says 「あしたは[北東]{ほくとう}の[風]{かぜ}です。」 Which way does the wind come from?",
      options:[
-       {t:"The north-west", why:"北 is north and 東 is east, so this is north-east. North-west would be 北西."},
-       {t:"The south-east", why:"南 would be south. 北東 has 北 (north) first, then 東 (east)."},
-       {t:"The north-east", ok:true, why:"Modern Japanese puts 北 or 南 first for in-between directions, as weather forecasts do: 北 and 東 give north-east."},
-       {t:"The east, then the north", why:"北東 is one direction between north and east, not two directions one after the other."}
+       {t:"The north-west", why:"北 means north and 東 means east, so this is north-east. North-west would be 北西."},
+       {t:"The south-east", why:"For south, you’d see 南. In 北東, 北 (north) comes first and then 東 (east)."},
+       {t:"The north-east", ok:true, why:"For the directions in between, modern Japanese puts 北 or 南 first, as you hear in weather forecasts. So 北 and 東 make north-east."},
+       {t:"The east, then the north", why:"北東 is a single direction between north and east. The wind doesn’t come from one and then the other."}
      ]},
     {id:"e3u4-cp07",
      lesson:"e3u4-l4",
      level:2,
      q:"Fumiko asks Rodrigo to put the garbage out tomorrow morning. Which verb fits? 「[明日]{あした}の[朝]{あさ}、ごみを＿＿ください。」",
      options:[
-       {t:"[出]{で}て", why:"出る is going out yourself, so ごみを出て makes no sense. To put something out, use 出す."},
-       {t:"[出]{だ}して", ok:true, why:"出す means “put out, take out” something, and its て-form is 出して. 出る is about you going out."},
-       {t:"[入]{い}れて", why:"入れる means “put in”: the opposite of putting the garbage out."},
-       {t:"[入]{はい}って", why:"入る means “enter, go in” yourself. It can’t take ごみ as its object."}
+       {t:"[出]{で}て", why:"出る means that you go out yourself, so ごみを出て makes no sense. To put something out, use 出す."},
+       {t:"[出]{だ}して", ok:true, why:"出す means “put out” or “take out” something, and its て-form is 出して. You use 出る when you go out yourself."},
+       {t:"[入]{い}れて", why:"入れる means “put in”, so it’s the opposite of putting the garbage out."},
+       {t:"[入]{はい}って", why:"入る means that you enter or go in yourself. It can’t take ごみ as its object."}
      ]},
     {id:"e3u4-cp08",
      lesson:"e3u4-l5",
      level:2,
      q:"At 10 a.m. Toby finds 「[本日休業]{ほんじつきゅうぎょう}」 on the bakery door. What should he do?",
      options:[
-       {t:"Wait a little: they are preparing to open", why:"That would be 準備中 (preparing). 休業 contains 休 (rest): the store is not working."},
-       {t:"Go in: the store is open for business", why:"“Open for business” is 営業中. 本日休業 means closed today."},
-       {t:"Come back another day: it is closed today", ok:true, why:"本日 is a formal word for “today”, and 休 means rest: 本日休業 means “closed today”."},
-       {t:"Push the door, because it is an entrance", why:"Push is 押す and entrance is 入口. This sign is about whether the store is open."}
+       {t:"Wait a little: they are preparing to open", why:"If they were preparing to open, the sign would say 準備中 (preparing). 休業 contains 休 (rest), so the store isn’t working."},
+       {t:"Go in: the store is open for business", why:"For “open for business”, the sign would say 営業中. 本日休業 means closed today."},
+       {t:"Come back another day: it is closed today", ok:true, why:"本日 is a formal word for “today”, and 休 means rest, so 本日休業 means “closed today”."},
+       {t:"Push the door, because it is an entrance", why:"“Push” is 押す and “entrance” is 入口. This sign tells you whether the store is open."}
      ]},
     {id:"e3u4-cp09",
      lesson:"e3u4-l5",
      level:3,
      q:"Rodrigo is writing a short email to his teacher, [田中]{たなか}[先生]{せんせい}, to ask a question. Which start and end fit?",
      options:[
-       {t:"「[田中]{たなか}さん」 … 「よろしくお[願]{ねが}いします。」", why:"さん is for a classmate or colleague. For a teacher, write the name and 先生."},
-       {t:"「[田中]{たなか}[先生]{せんせい}さん」 … 「よろしくお[願]{ねが}いします。」", why:"先生 is already the title. Don’t add さん after it."},
+       {t:"「[田中]{たなか}さん」 … 「よろしくお[願]{ねが}いします。」", why:"You can use さん for a classmate or a colleague. For a teacher, write the name and 先生."},
+       {t:"「[田中]{たなか}[先生]{せんせい}さん」 … 「よろしくお[願]{ねが}いします。」", why:"先生 is already the title, so don’t add さん after it."},
        {t:"「[田中]{たなか}[先生]{せんせい}」 … 「よろしくお[願]{ねが}いします。」",
         ok:true,
-        why:"The name with 先生 for a teacher, and よろしくお願いします, the set closing for almost every request email."},
-       {t:"「[田中]{たなか}[先生]{せんせい}」 … 「じゃあ、また。」", why:"The name line is right, but a request email closes with よろしくお願いします, not a casual goodbye."}
+        why:"To write to a teacher, use the name with 先生. よろしくお願いします is the set closing for almost every request email."},
+       {t:"「[田中]{たなか}[先生]{せんせい}」 … 「じゃあ、また。」", why:"The first line is right, but a request email closes with よろしくお願いします. じゃあ、また is a casual goodbye."}
      ]},
     {id:"e3u4-cp10",
      lesson:"e3u4-l1",
@@ -2988,13 +2988,13 @@ ICA.addUnit({
      options:[
        {t:"日 is the meaning part of 時; the sound hint is 寺, and only sometimes",
         ok:true,
-        why:"In a meaning + sound kanji, one part gives the meaning and the other hints at the sound. In 時 that is 寺, and sound hints work only sometimes."},
+        why:"In a meaning + sound kanji, one part gives the meaning and the other hints at the sound. In 時, the hint is 寺, and hints like this work only sometimes."},
        {t:"Nothing: any kanji with 日 on the left is read じ",
-        why:"明 also has 日 on the left, but it is read めい or あかるい. In 時, 日 is the meaning part (sun, time)."},
+        why:"明 also has 日 on the left, but it’s read めい or あかるい. In 時, 日 gives the meaning (sun, time)."},
        {t:"日 gives the kun reading, so those kanji are read ひ",
-        why:"The meaning part of a kanji doesn’t give its reading. 日 tells you the meaning of 時; 寺 hints at the sound."},
+        why:"The meaning part of a kanji doesn’t give you its reading. In 時, 日 tells you about the meaning and 寺 hints at the sound."},
        {t:"Only picture kanji, such as 山 and 木, have readings to guess",
-        why:"Picture kanji are single drawings with no sound part. Sound hints belong to meaning + sound kanji, the largest type."}
+        why:"Picture kanji are single drawings, so they have no sound part. You find sound hints in meaning + sound kanji, which are the largest type."}
      ]},
     {id:"e3u4-cp11",
      lesson:"e3u4-l12",
@@ -3002,24 +3002,24 @@ ICA.addUnit({
      q:"Rodrigo is looking ahead to N3. On a practice test he gets Language Knowledge 40/60, Reading 18/60 and Listening 40/60: 98/180 in all. Would that pass?",
      options:[
        {t:"Yes: 98 is above the N3 total passing score of 95",
-        why:"The total is enough, but N3 also needs at least 19 in each of its three parts. Reading has only 18."},
+        why:"His total is high enough, but N3 also needs at least 19 in each of its three parts, and he has only 18 in Reading."},
        {t:"No: in N3, Reading is a separate part, and 18 is below 19",
         ok:true,
-        why:"N3 has three scoring parts, 0–60 each, and each needs 19. The total of 98 is above 95, but Reading fails."},
+        why:"N3 has three scoring parts, each worth 0 to 60 points, and you need at least 19 in each. His total of 98 is above 95, but his 18 in Reading is too low."},
        {t:"Yes: Language Knowledge and Reading together make 58, above 38",
-        why:"That is how N5 and N4 count, as one part out of 120. N3 scores Language Knowledge and Reading separately, 0–60 each."},
+        why:"N5 and N4 count these two together, as one part out of 120. N3 scores Language Knowledge and Reading separately, from 0 to 60 each."},
        {t:"No: the N3 total passing score is 100",
-        why:"N3 needs 95 in total, so 98 would be enough. The problem is Reading: 18 is below the minimum of 19."}
+        why:"You need 95 in total for N3, so 98 would be enough. The problem is Reading, because 18 is below the minimum of 19."}
      ]},
     {id:"e3u4-cp12",
      lesson:"e3u4-l11",
      level:3,
      q:"Cheska meets a neighbor’s dog. Which pair fills both gaps? 「＿＿[犬]{いぬ}ですね。[目]{め}も＿＿ね。」",
      options:[
-       {t:"[大]{おお}きい / [大]{おお}きなです", why:"[大]{おお}きい[犬]{いぬ} is fine, but 大きな can’t end a sentence. At the end, only 大きい works: [目]{め}も[大]{おお}きいですね."},
-       {t:"[大]{おお}きな / [大]{おお}きいです", ok:true, why:"大きな goes only before a noun (大きな犬). At the end of a sentence, use 大きい: [目]{め}も[大]{おお}きいですね."},
-       {t:"[大]{おお}きな / [大]{おお}きなです", why:"The first gap is right, but 大きな only goes before a noun. At the end of a sentence, say 大きいです."},
-       {t:"[大]{おお}きいな / [大]{おお}きいです", why:"大きい is an い-adjective, so it goes straight before a noun: 大きい犬 or 大きな犬, never 大きいな."}
+       {t:"[大]{おお}きい / [大]{おお}きなです", why:"[大]{おお}きい[犬]{いぬ} is fine, but 大きな can’t end a sentence. Only 大きい works there: [目]{め}も[大]{おお}きいですね."},
+       {t:"[大]{おお}きな / [大]{おお}きいです", ok:true, why:"You can use 大きな only before a noun, as in 大きな犬. At the end of a sentence, use 大きい: [目]{め}も[大]{おお}きいですね."},
+       {t:"[大]{おお}きな / [大]{おお}きなです", why:"The first gap is right, but you can use 大きな only before a noun. At the end of a sentence, say 大きいです."},
+       {t:"[大]{おお}きいな / [大]{おお}きいです", why:"大きい is an い-adjective, so it goes straight before a noun. You can say 大きい犬 or 大きな犬, but never 大きいな."}
      ]}
   ],
   codex:[
@@ -3381,21 +3381,21 @@ ICA.addUnit({
      options:[
        {t:"It is the grammar ending; the kanji 買 carries the meaning",
         ok:true,
-        why:"Hiragana carry particles and endings, which change (買いました, 買いません) while the kanji stays."},
-       {t:"Because います has no kanji at all", why:"The point is not whether a kanji exists; endings that conjugate are written in hiragana as okurigana."},
-       {t:"Because it is a loanword", why:"Loanwords are written in katakana, like コーヒー. います is Japanese grammar."},
-       {t:"Hiragana is used for the polite style only", why:"Hiragana is used for grammar in every style, polite or plain."}
+        why:"Particles and endings are written in hiragana. The endings change (買いました, 買いません), while the kanji stays the same."},
+       {t:"Because います has no kanji at all", why:"It doesn’t matter whether a kanji exists for it. Endings that conjugate are written in hiragana as okurigana."},
+       {t:"Because it is a loanword", why:"Loanwords are written in katakana, like コーヒー. The ending います is part of Japanese grammar."},
+       {t:"Hiragana is used for the polite style only", why:"Japanese uses hiragana for grammar in every style, polite or plain."}
      ]},
     {id:"e3u4-q02",
      lesson:"e3u4-l1",
      level:1,
      q:"Which is the most common way kanji were built?",
      options:[
-       {t:"A meaning part combined with a sound part", ok:true, why:"Meaning + sound compounds such as 時 (日 + 寺) are the largest group by far."},
-       {t:"Simple pictures of the things they mean", why:"Pictures such as 山 and 木 are famous, but they are a small minority."},
-       {t:"Signs that point to an idea", why:"Signs such as 上 and 下 are a small group."},
+       {t:"A meaning part combined with a sound part", ok:true, why:"Kanji such as 時 (日 + 寺) combine a meaning part with a sound part, and they’re by far the largest group."},
+       {t:"Simple pictures of the things they mean", why:"Picture kanji such as 山 and 木 are famous, but only a small minority of kanji were built this way."},
+       {t:"Signs that point to an idea", why:"Only a small group of kanji are signs like 上 and 下."},
        {t:"Two meaning parts combined, with no sound part",
-        why:"Combined-meaning kanji such as 休 exist, but meaning + sound kanji are far more numerous."}
+        why:"There are kanji that combine meanings, such as 休, but there are many more meaning + sound kanji."}
      ]},
     {id:"e3u4-q03",
      lesson:"e3u4-l6",
@@ -3404,10 +3404,10 @@ ICA.addUnit({
      options:[
        {t:"They share the radical ごんべん, which hints at words and speech",
         ok:true,
-        why:"言 on the left is ごんべん, the speech radical, and all three are about language."},
-       {t:"They are all read ごん", why:"The radical hints at meaning, not reading. The three are read ご, わ and どく (or はな, よ in verbs)."},
-       {t:"They are all verbs", why:"語 is not a verb (it means language or word). The shared part is about meaning, not word type."},
-       {t:"They were all pictures of mouths", why:"They are combinations of parts, not single pictures."}
+        why:"言 on the left is called ごんべん, the speech radical, and all three kanji have to do with language."},
+       {t:"They are all read ごん", why:"The radical hints at the meaning, not the reading. These three are read ご, わ and どく (or はな and よ in verbs)."},
+       {t:"They are all verbs", why:"語 isn’t a verb, because it means language or word. The shared part tells you about the meaning, not the type of word."},
+       {t:"They were all pictures of mouths", why:"These kanji are combinations of parts. None of them began as a single picture."}
      ]},
     {id:"e3u4-q04",
      lesson:"e3u4-l6",
@@ -3416,30 +3416,30 @@ ICA.addUnit({
      options:[
        {t:"Look under 耳 (ear)",
         ok:true,
-        why:"耳 is the part that carries the meaning, and most dictionaries file 聞 under 耳. If one part fails, try another, or search by reading."},
-       {t:"Look under 日 (sun)", why:"聞 has no 日. Cheska may be thinking of 間, which is 門 + 日."},
-       {t:"Give up: 聞 is not in kanji dictionaries", why:"聞 is a common N5 kanji, in every dictionary. It is just filed under a less obvious part."},
-       {t:"Look under 口 (mouth)", why:"聞 has no 口; 問 (question) does, and that is a different kanji."}
+        why:"耳 is the part that carries the meaning, and most dictionaries list 聞 under it. If you can’t find a kanji under one part, try another, or search by reading."},
+       {t:"Look under 日 (sun)", why:"There’s no 日 in 聞. Cheska may be thinking of 間, which is made of 門 and 日."},
+       {t:"Give up: 聞 is not in kanji dictionaries", why:"聞 is a common N5 kanji, so every dictionary has it. It’s just listed under a part that’s less obvious."},
+       {t:"Look under 口 (mouth)", why:"There’s no 口 in 聞. You can find it in 問 (question), but that’s a different kanji."}
      ]},
     {id:"e3u4-q05",
      lesson:"e3u4-l6",
      level:1,
      q:"Which stroke of 十 is written first?",
      options:[
-       {t:"The horizontal", ok:true, why:"When a horizontal and a vertical cross, the horizontal usually comes first."},
-       {t:"The vertical", why:"The vertical comes second in 十. A vertical that cuts through everything goes last (as in 中)."},
-       {t:"Either one; there is no standard", why:"Japanese schools teach a standard order, and for 十 it is horizontal first."},
-       {t:"The bottom half of the vertical", why:"A stroke is written in one movement; the vertical is a single stroke, written second."}
+       {t:"The horizontal", ok:true, why:"When a horizontal and a vertical stroke cross, you usually write the horizontal one first."},
+       {t:"The vertical", why:"You write the vertical second in 十. A vertical that cuts through everything goes last, as in 中."},
+       {t:"Either one; there is no standard", why:"Japanese schools teach a standard order, and in 十 the horizontal comes first."},
+       {t:"The bottom half of the vertical", why:"You write each stroke in one movement. The vertical is a single stroke, and it comes second."}
      ]},
     {id:"e3u4-q06",
      lesson:"e3u4-l6",
      level:1,
      q:"How many strokes does 口 (mouth) have?",
      options:[
-       {t:"3", ok:true, why:"It is the left side, then the top and right side in one stroke, then the bottom."},
-       {t:"4", why:"The top and right side are a single stroke that turns the corner, so 口 has 3."},
-       {t:"2", why:"The bottom is a separate stroke, closing the box last: 3 in all."},
-       {t:"1", why:"A box can’t be written in one stroke in standard Japanese order. It has 3."}
+       {t:"3", ok:true, why:"You write the left side first, then the top and right side in one stroke, and then the bottom."},
+       {t:"4", why:"The top and right side are a single stroke that turns the corner, so 口 has only 3 strokes."},
+       {t:"2", why:"You write the bottom as a separate stroke to close the box, so there are 3 in all."},
+       {t:"1", why:"In standard Japanese order, you can’t write a box in one stroke. It takes 3."}
      ]},
     {id:"e3u4-q07",
      lesson:"e3u4-l1",
@@ -3448,11 +3448,11 @@ ICA.addUnit({
      options:[
        {t:"As a useful memory aid that may not be the real history",
         ok:true,
-        why:"An ancient Chinese dictionary explains 明 as window + moon, and scholars still discuss its origin. Stories help memory, but they are not etymology."},
+        why:"An ancient Chinese dictionary explains 明 as window + moon, and scholars still discuss where it came from. Stories can help you remember a kanji, but they don’t tell you its real origin."},
        {t:"As the proven origin of 明",
-        why:"A memory story is not proof. For 明, an ancient dictionary gives a different explanation (window + moon), and the origin is still discussed."},
-       {t:"As something to avoid, because stories make kanji harder", why:"Stories are a fine memory tool. Just don’t treat them as history."},
-       {t:"As proof that all kanji are pictures", why:"Most kanji are meaning + sound compounds, not pictures."}
+        why:"A memory story doesn’t prove anything. An ancient dictionary explains 明 in a different way (window + moon), and people still discuss its origin."},
+       {t:"As something to avoid, because stories make kanji harder", why:"Stories can help you remember kanji, so you can use them. Just don’t treat them as history."},
+       {t:"As proof that all kanji are pictures", why:"Most kanji are meaning + sound compounds, not pictures. One memory story doesn’t prove anything about the others."}
      ]},
     {id:"e3u4-q08",
      lesson:"e3u4-l6",
@@ -3461,10 +3461,10 @@ ICA.addUnit({
      options:[
        {t:"Start 左 with the horizontal 一, then the slanting stroke",
         ok:true,
-        why:"The two look alike but start differently: 右 starts with ノ, and 左 starts with 一. Practice them side by side."},
-       {t:"Nothing: both kanji start with ノ", why:"Only 右 starts with ノ. 左 starts with the horizontal 一."},
-       {t:"Start 左 with the 工 at the bottom", why:"The top strokes come first in both kanji; 工 comes after them."},
-       {t:"Write 右 differently instead", why:"His 右 is fine: it starts with ノ. The change is in 左."}
+        why:"The two kanji look alike, but 右 starts with ノ and 左 starts with 一. It helps to practice them side by side."},
+       {t:"Nothing: both kanji start with ノ", why:"Rodrigo’s way works only for 右. For 左, you start with the horizontal 一."},
+       {t:"Start 左 with the 工 at the bottom", why:"In both kanji you write the top strokes first, and 工 comes after them."},
+       {t:"Write 右 differently instead", why:"He writes 右 correctly, starting with ノ. He needs to change 左."}
      ]},
     {id:"e3u4-q09",
      lesson:"e3u4-l6",
@@ -3473,11 +3473,11 @@ ICA.addUnit({
      options:[
        {t:"About 10 new kanji a day in words, reviewed daily",
         ok:true,
-        why:"Small daily sessions with spaced review, learning kanji through words, beat cramming."},
-       {t:"All 80 in one long weekend, then no review", why:"Cramming without review leads to fast forgetting. Spaced review over weeks works better."},
+        why:"You remember more with small daily sessions, spaced review and kanji learned in words than with cramming."},
+       {t:"All 80 in one long weekend, then no review", why:"If you cram and never review, you forget fast. Spaced review over several weeks works better."},
        {t:"Every reading of each kanji first, then words later",
-        why:"Learn the readings that come in words you need. Learning every reading at once is slow and confusing."},
-       {t:"Only reading them, never writing any by hand", why:"Reading is essential, but writing some kanji by hand helps memory. A mix works best."}
+        why:"Learn the readings that come up in the words you need. It’s slow and confusing to learn every reading at once."},
+       {t:"Only reading them, never writing any by hand", why:"Rodrigo does need to read a lot, but writing some kanji by hand helps him remember them. A mix works best."}
      ]},
     {id:"e3u4-q10",
      lesson:"e3u4-l2",
@@ -3486,51 +3486,51 @@ ICA.addUnit({
      options:[
        {t:"A reading based on the Chinese pronunciation borrowed with the kanji",
         ok:true,
-        why:"For 山 it is サン. Dictionaries write on readings in katakana."},
-       {t:"The native Japanese word for the kanji’s meaning", why:"That is the kun reading ([訓読]{くんよ}み), such as やま for 山."},
-       {t:"A reading used only in names", why:"On readings are used in everyday words like 電車 (でんしゃ) and 学生 (がくせい)."},
-       {t:"The reading written in small kana above a kanji", why:"That is furigana, which can show any reading."}
+        why:"On readings came to Japan with the kanji. For 山, the on reading is サン, and dictionaries write it in katakana."},
+       {t:"The native Japanese word for the kanji’s meaning", why:"The native Japanese word is the kun reading ([訓読]{くんよ}み), such as やま for 山."},
+       {t:"A reading used only in names", why:"You use on readings in everyday words like 電車 (でんしゃ) and 学生 (がくせい), not only in names."},
+       {t:"The reading written in small kana above a kanji", why:"The small kana above a kanji are called furigana, and they can show any reading."}
      ]},
     {id:"e3u4-q11",
      lesson:"e3u4-l2",
      level:2,
      q:"You see 高い. Which reading of 高 should you expect, and why?",
      options:[
-       {t:"The kun reading たか, because okurigana follow the kanji", ok:true, why:"A kanji followed by okurigana usually takes its kun reading: たかい."},
-       {t:"The on reading コウ, because it is a single kanji", why:"コウ is used in compounds like 高校 (こうこう). With okurigana, use たか."},
-       {t:"Either reading: こうい and たかい are both correct", why:"こうい is not how [高]{たか}い is read. The adjective is たかい."},
+       {t:"The kun reading たか, because okurigana follow the kanji", ok:true, why:"A kanji that’s followed by okurigana usually takes its kun reading, so 高い is たかい."},
+       {t:"The on reading コウ, because it is a single kanji", why:"You use コウ in compounds like 高校 (こうこう). With okurigana, use たか."},
+       {t:"Either reading: こうい and たかい are both correct", why:"[高]{たか}い has only one reading, たかい. You can’t read it こうい."},
        {t:"The reading たか, because adjectives always use on readings",
-        why:"たか is the kun reading, not an on reading. Okurigana point to the kun reading."}
+        why:"たか is the kun reading, not an on reading. When you see okurigana, expect the kun reading."}
      ]},
     {id:"e3u4-q12",
      lesson:"e3u4-l2",
      level:1,
      q:"How is 今日 (today) read in everyday writing?",
      options:[
-       {t:"きょう", ok:true, why:"今日 is a special reading, read as a whole word: きょう."},
-       {t:"いまひ", why:"The kun readings of 今 and 日 are not combined here. The whole word is きょう."},
-       {t:"こんび", why:"This mixes readings that don’t go together. 今日 is きょう."},
-       {t:"きんにち", why:"きん is not a reading of 今 in this word. In formal words 今日 can be こんにち, but on its own it is きょう."}
+       {t:"きょう", ok:true, why:"今日 has a special reading, so you read the whole word as きょう."},
+       {t:"いまひ", why:"You can’t join the kun readings of 今 and 日 here. The whole word is read きょう."},
+       {t:"こんび", why:"These two readings don’t go together. 今日 is read きょう."},
+       {t:"きんにち", why:"You don’t read 今 as きん in this word. In formal language, 今日 can be こんにち, but on its own it’s きょう."}
      ]},
     {id:"e3u4-q13",
      lesson:"e3u4-l2",
      level:2,
      q:"Which word shows rendaku (voicing) when two parts join?",
      options:[
-       {t:"[出口]{でぐち} (exit): くち becomes ぐち", ok:true, why:"The k-sound of くち becomes the voiced g-sound: でぐち."},
-       {t:"[学校]{がっこう}: がく becomes がっ", why:"That is a small っ, not voicing. The end of がく shrinks to っ."},
-       {t:"[一本]{いっぽん}: いち becomes いっ", why:"That is a small っ (and ほ becomes ぽ). Rendaku is voicing, such as く → ぐ."},
-       {t:"[電車]{でんしゃ}: no change", why:"でん + しゃ joins with no change."}
+       {t:"[出口]{でぐち} (exit): くち becomes ぐち", ok:true, why:"Voicing changes the k-sound of くち to a g-sound, so you say でぐち."},
+       {t:"[学校]{がっこう}: がく becomes がっ", why:"The end of がく shrinks to a small っ here, and that isn’t voicing."},
+       {t:"[一本]{いっぽん}: いち becomes いっ", why:"This word gets a small っ, and ほ becomes ぽ. Rendaku is voicing, such as く → ぐ."},
+       {t:"[電車]{でんしゃ}: no change", why:"でん and しゃ join without any change in sound."}
      ]},
     {id:"e3u4-q14",
      lesson:"e3u4-l7",
      level:2,
      q:"A ticket costs 三千八百円. How do you read it?",
      options:[
-       {t:"さんぜんはっぴゃくえん", ok:true, why:"三千 is さんぜん and 八百 is はっぴゃく, both with sound changes."},
-       {t:"さんせんはちひゃくえん", why:"The sounds change after these numbers: さんぜん and はっぴゃく."},
-       {t:"さんぜんはちひゃくえん", why:"[三千]{さんぜん} is right, but 八百 is はっぴゃく, with a small っ and ぴゃ."},
-       {t:"みっせんやおえん", why:"Prices use on readings. やお appears only in the special word 八百屋 (やおや)."}
+       {t:"さんぜんはっぴゃくえん", ok:true, why:"三千 is さんぜん and 八百 is はっぴゃく. The sounds change in both numbers."},
+       {t:"さんせんはちひゃくえん", why:"The sounds change in both of these numbers, so you say さんぜん and はっぴゃく."},
+       {t:"さんぜんはちひゃくえん", why:"You read [三千]{さんぜん} correctly, but 八百 is はっぴゃく, with a small っ and ぴゃ."},
+       {t:"みっせんやおえん", why:"You use on readings for prices. やお appears only in the special word 八百屋 (やおや)."}
      ]},
     {id:"e3u4-q15",
      lesson:"e3u4-l7",
@@ -3538,19 +3538,19 @@ ICA.addUnit({
      q:"What does 万 mean?",
      options:[
        {t:"ten thousand (10,000)", ok:true, why:"Japanese counts big numbers in groups of four digits, and 万 is the unit for 10,000."},
-       {t:"one thousand (1,000)", why:"That is 千 (せん)."},
-       {t:"one hundred (100)", why:"That is 百 (ひゃく)."},
-       {t:"one million (1,000,000)", why:"One million is 百万 (ひゃくまん): a hundred 万."}
+       {t:"one thousand (1,000)", why:"One thousand is 千 (せん)."},
+       {t:"one hundred (100)", why:"One hundred is 百 (ひゃく)."},
+       {t:"one million (1,000,000)", why:"One million is 百万 (ひゃくまん), which means a hundred 万."}
      ]},
     {id:"e3u4-q16",
      lesson:"e3u4-l8",
      level:2,
      q:"How is 九時 (nine o’clock) read?",
      options:[
-       {t:"くじ", ok:true, why:"On the clock, 九 is く: くじ. The same く is in 九月 (くがつ)."},
-       {t:"きゅうじ", why:"きゅう is used for many things with nine, but nine o’clock is くじ."},
-       {t:"ここのじ", why:"ここの is the kun reading in 九つ (ここのつ). Times use on readings: くじ."},
-       {t:"くうじ", why:"There is no long vowel: くじ."}
+       {t:"くじ", ok:true, why:"On the clock, you read 九 as く, so nine o’clock is くじ. You find the same く in 九月 (くがつ)."},
+       {t:"きゅうじ", why:"You use きゅう for many things with nine, but nine o’clock is くじ."},
+       {t:"ここのじ", why:"ここの is the kun reading, and you use it in 九つ (ここのつ). Times use on readings, so it’s くじ."},
+       {t:"くうじ", why:"This word has no long vowel, so you say くじ."}
      ]},
     {id:"e3u4-q17",
      lesson:"e3u4-l8",
@@ -3560,9 +3560,9 @@ ICA.addUnit({
        {t:"Yes: it is open from 10 a.m. to 7 p.m., and 18:30 is 6:30 p.m.",
         ok:true,
         why:"[午後七時]{ごごしちじ} is 19:00, so at 18:30 there are 30 minutes left."},
-       {t:"No: it closes at 7 a.m.", why:"[午後]{ごご} means p.m. The store closes at 7 p.m. (19:00)."},
-       {t:"No: it closes at 6 p.m.", why:"[七時]{しちじ} is seven o’clock, not six. Check the reading しちじ."},
-       {t:"Only if it is a weekday", why:"The sign gives only the hours, with no weekday limit."}
+       {t:"No: it closes at 7 a.m.", why:"[午後]{ごご} means p.m., so the store closes at 7 p.m. (19:00)."},
+       {t:"No: it closes at 6 p.m.", why:"[七時]{しちじ} is seven o’clock, not six."},
+       {t:"Only if it is a weekday", why:"The sign gives only the hours. It doesn’t say anything about weekdays."}
      ]},
     {id:"e3u4-q18",
      lesson:"e3u4-l8",
@@ -3571,49 +3571,49 @@ ICA.addUnit({
      options:[
        {t:"I have enough",
         ok:true,
-        why:"十分 read じゅうぶん means enough. Read じゅっぷん (or じっぷん), it means ten minutes; here the furigana and context show “enough”."},
-       {t:"Ten minutes, please", why:"Ten minutes is じゅっぷん. じゅうぶん is “enough”."},
-       {t:"Ten cups", why:"Cups are counted with a counter like 杯; 十分 is not about cups."},
-       {t:"Yes, ten more", why:"じゅうぶんです politely says you have enough: no more needed."}
+        why:"When you read 十分 as じゅうぶん, it means enough. It can also be read じゅっぷん (or じっぷん), which means ten minutes, but here the furigana and the context show “enough”."},
+       {t:"Ten minutes, please", why:"Ten minutes is じゅっぷん. The furigana here says じゅうぶん, which means “enough”."},
+       {t:"Ten cups", why:"十分 isn’t about cups. To count them, you use a counter like 杯."},
+       {t:"Yes, ten more", why:"じゅうぶんです is a polite way to say that you have enough and don’t need more."}
      ]},
     {id:"e3u4-q19",
      lesson:"e3u4-l9",
      level:1,
      q:"What does 南口 on a station sign mean?",
      options:[
-       {t:"South exit", ok:true, why:"南 is south, and 口 means an opening, an exit."},
-       {t:"North exit", why:"North is 北 (きた). 南 (みなみ) is south."},
-       {t:"South platform", why:"口 means opening or exit, not platform."},
-       {t:"Main entrance", why:"[南口]{みなみぐち} is the south exit; many stations also have a central exit, [中央口]{ちゅうおうぐち}."}
+       {t:"South exit", ok:true, why:"南 means south, and 口 means an opening or an exit."},
+       {t:"North exit", why:"North is 北 (きた). 南 (みなみ) means south."},
+       {t:"South platform", why:"口 means an opening or an exit, not a platform."},
+       {t:"Main entrance", why:"[南口]{みなみぐち} is the south exit. Many stations also have a central exit, which is [中央口]{ちゅうおうぐち}."}
      ]},
     {id:"e3u4-q20",
      lesson:"e3u4-l3",
      level:2,
      q:"Talking to a classmate, Rodrigo wants to say “My mother is a teacher.” Which is correct?",
      options:[
-       {t:"[母]{はは}は[先生]{せんせい}です。", ok:true, why:"For your own mother, talking to others, use 母."},
-       {t:"お[母]{かあ}さんは[先生]{せんせい}です。", why:"お母さん is for someone else’s mother, or for calling your own at home. To a classmate, say 母."},
-       {t:"[母]{はは}さんは[先生]{せんせい}です。", why:"はは doesn’t take さん. Use 母 alone for your own mother."},
-       {t:"お[母様]{かあさま}は[先生]{せんせい}です。", why:"お[母様]{かあさま} is a very polite word for someone else’s mother, never for your own."}
+       {t:"[母]{はは}は[先生]{せんせい}です。", ok:true, why:"When you talk to other people about your own mother, use 母."},
+       {t:"お[母]{かあ}さんは[先生]{せんせい}です。", why:"You use お母さん for someone else’s mother, or to call your own mother at home. When you talk to a classmate, say 母."},
+       {t:"[母]{はは}さんは[先生]{せんせい}です。", why:"You can’t add さん to はは. For your own mother, use 母 alone."},
+       {t:"お[母様]{かあさま}は[先生]{せんせい}です。", why:"お[母様]{かあさま} is a very polite word for someone else’s mother, so you never use it for your own."}
      ]},
     {id:"e3u4-q21",
      lesson:"e3u4-l3",
      level:1,
      q:"How is 人 read in 三人 (three people)?",
      options:[
-       {t:"にん", ok:true, why:"After a number, 人 is にん: さんにん."},
-       {t:"じん", why:"じん follows a country: 日本人 (にほんじん)."},
-       {t:"ひと", why:"ひと is used when 人 stands alone."},
-       {t:"り", why:"り is only in 一人 (ひとり) and 二人 (ふたり)."}
+       {t:"にん", ok:true, why:"After a number, you read 人 as にん, so three people is さんにん."},
+       {t:"じん", why:"You use じん after the name of a country, as in 日本人 (にほんじん)."},
+       {t:"ひと", why:"You read 人 as ひと when it stands alone."},
+       {t:"り", why:"You use り only in 一人 (ひとり) and 二人 (ふたり)."}
      ]},
     {id:"e3u4-q22",
      lesson:"e3u4-l3",
      level:2,
      q:"Which word means the English language?",
      options:[
-       {t:"[英語]{えいご}", ok:true, why:"英 plus 語 (language) makes “English”."},
-       {t:"イギリス[人]{じん}", why:"That is a British person. 人 makes a person, 語 makes a language."},
-       {t:"アメリカ[語]{ご}", why:"This isn’t used. The English language is [英語]{えいご}, wherever it is spoken."},
+       {t:"[英語]{えいご}", ok:true, why:"英 together with 語 (language) means “English”."},
+       {t:"イギリス[人]{じん}", why:"イギリス[人]{じん} is a British person. You use 人 for people and 語 for languages."},
+       {t:"アメリカ[語]{ご}", why:"Japanese doesn’t use this word. The English language is [英語]{えいご}, wherever people speak it."},
        {t:"[英国]{えいこく}", why:"[英国]{えいこく} is a formal word for Britain (the country), not the language."}
      ]},
     {id:"e3u4-q23",
@@ -3621,10 +3621,10 @@ ICA.addUnit({
      level:1,
      q:"What does [左]{ひだり} mean?",
      options:[
-       {t:"left", ok:true, why:"左 (ひだり) is left; 右 (みぎ) is right."},
-       {t:"right", why:"Right is 右 (みぎ). The two look similar: 右 has 口 below, 左 has 工."},
-       {t:"outside", why:"Outside is 外 (そと)."},
-       {t:"below", why:"Below is 下 (した)."}
+       {t:"left", ok:true, why:"左 (ひだり) means left, and 右 (みぎ) means right."},
+       {t:"right", why:"Right is 右 (みぎ). The two kanji look similar, but 右 has 口 below and 左 has 工."},
+       {t:"outside", why:"For outside, you’d write 外 (そと)."},
+       {t:"below", why:"For below, you’d write 下 (した)."}
      ]},
     {id:"e3u4-q24",
      lesson:"e3u4-l10",
@@ -3634,16 +3634,16 @@ ICA.addUnit({
        {t:"Choose another day: the café is closed on Wednesdays",
         ok:true,
         why:"(水) is short for [水曜日]{すいようび} (Wednesday), and [休]{やす}み means closed or a day off."},
-       {t:"Go: (水) means water is served free", why:"In a calendar, a single kanji in parentheses stands for the weekday: (水) means Wednesday."},
+       {t:"Go: (水) means water is served free", why:"In a calendar, a single kanji in parentheses stands for a day of the week. Here, (水) means Wednesday."},
        {t:"Go: 休み means there is a rest area", why:"On a store calendar, [休]{やす}み means the store is closed that day."},
-       {t:"Choose another day: the café is closed on Thursdays", why:"Thursday is (木). (水) is Wednesday."}
+       {t:"Choose another day: the café is closed on Thursdays", why:"Thursday would be (木), but this calendar says (水), which is Wednesday."}
      ]},
     {id:"e3u4-q25",
      lesson:"e3u4-l10",
      level:2,
      q:"Which day is [金曜日]{きんようび}?",
      options:[
-       {t:"Friday", ok:true, why:"金 (metal, gold) day is Friday."},
+       {t:"Friday", ok:true, why:"Friday is the day with 金, which means metal or gold."},
        {t:"Saturday", why:"Saturday is 土曜日 (どようび), the earth day."},
        {t:"Thursday", why:"Thursday is 木曜日 (もくようび), the wood day."},
        {t:"Monday", why:"Monday is 月曜日 (げつようび), the moon day."}
@@ -3653,8 +3653,8 @@ ICA.addUnit({
      level:2,
      q:"[本]{ほん}はかばんの（　）にあります。 Which word completes “The book is **in** the bag”?",
      options:[
-       {t:"[中]{なか}", ok:true, why:"かばんの中 means inside the bag."},
-       {t:"[外]{そと}", why:"外 is outside. The book is in the bag."},
+       {t:"[中]{なか}", ok:true, why:"かばんの中 means inside the bag, so it fits this sentence."},
+       {t:"[外]{そと}", why:"外 means outside, but the book is in the bag."},
        {t:"[上]{うえ}", why:"かばんの上 means on top of the bag."},
        {t:"[下]{した}", why:"かばんの下 means under the bag."}
      ]},
@@ -3663,89 +3663,89 @@ ICA.addUnit({
      level:3,
      q:"Cheska reads 「お[元気]{げんき}ですか」 at the start of an email from a friend. What is the friend asking?",
      options:[
-       {t:"How are you?", ok:true, why:"[元気]{げんき} means well, healthy, full of energy, so お[元気]{げんき}ですか asks how you are."},
-       {t:"How is the weather?", why:"The weather is 天気 (てんき). [元気]{げんき} is about a person."},
-       {t:"Is the electricity on?", why:"Electricity is 電気 (でんき)."},
-       {t:"Are you popular?", why:"Popularity is 人気 (にんき)."}
+       {t:"How are you?", ok:true, why:"[元気]{げんき} means well, healthy or full of energy, so お[元気]{げんき}ですか asks how Cheska is."},
+       {t:"How is the weather?", why:"The word for weather is 天気 (てんき). You use [元気]{げんき} for people."},
+       {t:"Is the electricity on?", why:"Electricity is 電気 (でんき), which shares only the kanji 気 with this word."},
+       {t:"Are you popular?", why:"Popularity is 人気 (にんき), which shares only the kanji 気 with this word."}
      ]},
     {id:"e3u4-q28",
      lesson:"e3u4-l4",
      level:1,
      q:"How is 来ます read?",
      options:[
-       {t:"きます", ok:true, why:"来る is irregular: くる, きます, こない."},
-       {t:"くます", why:"く is only in the dictionary form 来る. The ます form is きます."},
-       {t:"らいます", why:"ライ is the on reading, used in 来年 (らいねん). With okurigana, use the kun reading."},
-       {t:"こます", why:"こ is the reading in 来ない (こない), not in the ます form."}
+       {t:"きます", ok:true, why:"来る is irregular, so its reading changes. You say くる, きます and こない."},
+       {t:"くます", why:"You use く only in the dictionary form 来る. The ます form is きます."},
+       {t:"らいます", why:"ライ is the on reading, and you use it in 来年 (らいねん). With okurigana, use the kun reading."},
+       {t:"こます", why:"You use こ in 来ない (こない), not in the ます form."}
      ]},
     {id:"e3u4-q29",
      lesson:"e3u4-l4",
      level:2,
      q:"Which verb is godan even though it ends in -iru?",
      options:[
-       {t:"[入]{はい}る (enter)", ok:true, why:"入る is godan: 入ります, 入らない. It is a common exception."},
-       {t:"[見]{み}る (see)", why:"見る is a regular ichidan verb: 見ます."},
-       {t:"[起]{お}きる (get up)", why:"起きる is ichidan: 起きます."},
-       {t:"[出]{で}る (go out)", why:"出る ends in -eru and is ichidan: 出ます."}
+       {t:"[入]{はい}る (enter)", ok:true, why:"入る is godan, so you say 入ります and 入らない. It’s a common exception."},
+       {t:"[見]{み}る (see)", why:"見る is a regular ichidan verb, so its ます form is 見ます."},
+       {t:"[起]{お}きる (get up)", why:"起きる does end in -iru, but it’s ichidan, so its ます form is 起きます."},
+       {t:"[出]{で}る (go out)", why:"出る ends in -eru and it’s ichidan, so its ます form is 出ます."}
      ]},
     {id:"e3u4-q30",
      lesson:"e3u4-l4",
      level:1,
      q:"What does [聞]{き}く mean?",
      options:[
-       {t:"hear, listen, or ask", ok:true, why:"Context tells you which: [音楽]{おんがく}を[聞]{き}く (listen to music), [先生]{せんせい}に[聞]{き}く (ask the teacher)."},
-       {t:"read", why:"Read is 読む (よむ)."},
-       {t:"speak", why:"Speak is 話す (はなす)."},
-       {t:"write", why:"Write is 書く (かく)."}
+       {t:"hear, listen, or ask", ok:true, why:"The context tells you which one it is. [音楽]{おんがく}を[聞]{き}く means listen to music, and [先生]{せんせい}に[聞]{き}く means ask the teacher."},
+       {t:"read", why:"The verb for read is 読む (よむ)."},
+       {t:"speak", why:"The verb for speak is 話す (はなす)."},
+       {t:"write", why:"The verb for write is 書く (かく)."}
      ]},
     {id:"e3u4-q31",
      lesson:"e3u4-l11",
      level:2,
      q:"Which word means telephone?",
      options:[
-       {t:"[電話]{でんわ}", ok:true, why:"電 (electricity) plus 話 (talk) makes “telephone”."},
-       {t:"[電車]{でんしゃ}", why:"[電車]{でんしゃ} is a train: electricity + vehicle."},
-       {t:"[電気]{でんき}", why:"[電気]{でんき} is electricity, or the lights."},
-       {t:"[会話]{かいわ}", why:"[会話]{かいわ} is a conversation."}
+       {t:"[電話]{でんわ}", ok:true, why:"電 (electricity) and 話 (talk) together make “telephone”."},
+       {t:"[電車]{でんしゃ}", why:"[電車]{でんしゃ} means train. Its kanji are electricity and vehicle."},
+       {t:"[電気]{でんき}", why:"[電気]{でんき} means electricity, or the lights in a room."},
+       {t:"[会話]{かいわ}", why:"[会話]{かいわ} means conversation."}
      ]},
     {id:"e3u4-q32",
      lesson:"e3u4-l4",
      level:2,
      q:"Choose the natural sentence for “I meet a friend at the station.”",
      options:[
-       {t:"[駅]{えき}で[友]{とも}だちに[会]{あ}います。", ok:true, why:"会う marks the person you meet with に, and で marks where it happens."},
-       {t:"[駅]{えき}で[友]{とも}だちを[会]{あ}います。", why:"In English you “meet a friend” with no preposition, but 会う takes に for the person."},
-       {t:"[駅]{えき}に[友]{とも}だちを[会]{あ}います。", why:"Both particles are off: the place of an action takes で, and the person takes に."},
-       {t:"[駅]{えき}が[友]{とも}だちに[会]{あ}います。", why:"が would make the station the one doing the meeting."}
+       {t:"[駅]{えき}で[友]{とも}だちに[会]{あ}います。", ok:true, why:"With 会う, you mark the person you meet with に. The particle で marks the place where it happens."},
+       {t:"[駅]{えき}で[友]{とも}だちを[会]{あ}います。", why:"In English, you “meet a friend” with no preposition, but in Japanese 会う takes に for the person."},
+       {t:"[駅]{えき}に[友]{とも}だちを[会]{あ}います。", why:"Neither particle is right here. The place where you do something takes で, and the person you meet takes に."},
+       {t:"[駅]{えき}が[友]{とも}だちに[会]{あ}います。", why:"With が, the station would be the one that meets your friend."}
      ]},
     {id:"e3u4-q33",
      lesson:"e3u4-l11",
      level:2,
      q:"Which word fits 「この[部屋]{へや}は（　）です。」 to say “This room is cold” on a winter morning?",
      options:[
-       {t:"[寒]{さむ}い", ok:true, why:"寒い is for cold air and weather, including a cold room."},
-       {t:"[冷]{つめ}たい", why:"冷たい is for things you touch or drink, such as cold water or a cold hand."},
-       {t:"[低]{ひく}い", why:"低い means low (height, level), not cold."},
-       {t:"[古]{ふる}い", why:"古い means old (for things), not cold."}
+       {t:"[寒]{さむ}い", ok:true, why:"You use 寒い for cold air and cold weather, and also for a cold room."},
+       {t:"[冷]{つめ}たい", why:"You use 冷たい for things you touch or drink, such as cold water or a cold hand."},
+       {t:"[低]{ひく}い", why:"低い means low, for height or level. It doesn’t mean cold."},
+       {t:"[古]{ふる}い", why:"古い means old, and you use it for things. It doesn’t mean cold."}
      ]},
     {id:"e3u4-q34",
      lesson:"e3u4-l11",
      level:1,
      q:"What does [大]{おお}きい mean, and what is its opposite?",
      options:[
-       {t:"big; opposite [小]{ちい}さい (small)", ok:true, why:"大きい and 小さい are the pair for size."},
-       {t:"tall; opposite [低]{ひく}い (low)", why:"Tall or high is [高]{たか}い. 大きい is big in size."},
-       {t:"long; opposite [短]{みじか}い (short)", why:"Long is 長い (ながい); its opposite is 短い. 大きい is about size."},
-       {t:"many; opposite [少]{すく}ない (few)", why:"Many is 多い (おおい), which sounds similar but is a different word."}
+       {t:"big; opposite [小]{ちい}さい (small)", ok:true, why:"大きい (big) and 小さい (small) are opposites, and you use both for size."},
+       {t:"tall; opposite [低]{ひく}い (low)", why:"Tall or high is [高]{たか}い. 大きい means big in size."},
+       {t:"long; opposite [短]{みじか}い (short)", why:"Long is 長い (ながい), and its opposite is 短い. 大きい is about size."},
+       {t:"many; opposite [少]{すく}ない (few)", why:"Many is 多い (おおい). It sounds similar to 大きい, but it’s a different word."}
      ]},
     {id:"e3u4-q35",
      lesson:"e3u4-l11",
      level:3,
      q:"Cheska wants to say “This town has few stores.” Which sentence is natural?",
      options:[
-       {t:"この[町]{まち}は[店]{みせ}が[少]{すく}ないです。", ok:true, why:"少ない, like 多い, works at the end of the sentence: [店]{みせ}が[少]{すく}ない (stores are few)."},
-       {t:"この[町]{まち}に[少]{すく}ない[店]{みせ}があります。", why:"少ない doesn’t normally go straight before a noun in this meaning. Say [店]{みせ}が[少]{すく}ないです."},
-       {t:"この[町]{まち}は[店]{みせ}が[小]{ちい}さいです。", why:"[小]{ちい}さい means small in size. This says the stores are small, not few."},
+       {t:"この[町]{まち}は[店]{みせ}が[少]{すく}ないです。", ok:true, why:"少ない works at the end of the sentence, just like 多い. So you say [店]{みせ}が[少]{すく}ない (stores are few)."},
+       {t:"この[町]{まち}に[少]{すく}ない[店]{みせ}があります。", why:"With this meaning, 少ない doesn’t normally go straight before a noun. Say [店]{みせ}が[少]{すく}ないです."},
+       {t:"この[町]{まち}は[店]{みせ}が[小]{ちい}さいです。", why:"[小]{ちい}さい means small in size, so this sentence says that the stores are small, not few."},
        {t:"この[町]{まち}は[店]{みせ}が[短]{みじか}いです。", why:"[短]{みじか}い means short in length. It can’t describe how many stores there are."}
      ]},
     {id:"e3u4-q36",
@@ -3755,60 +3755,60 @@ ICA.addUnit({
      options:[
        {t:"Learn words in phrases and pairs, and review daily",
         ok:true,
-        why:"Phrases like [電車]{でんしゃ}に[乗]{の}る, pairs like [高]{たか}い/[安]{やす}い and a short daily review make words stick."},
+        why:"You remember words better in phrases like [電車]{でんしゃ}に[乗]{の}る and pairs like [高]{たか}い/[安]{やす}い, especially with a short review every day."},
        {t:"Memorize a long English–Japanese list once, in alphabetical order",
-        why:"Random lists learned once are quickly forgotten. Groups and spaced review work better."},
-       {t:"Learn only the kanji, and the words will follow", why:"Kanji help, but words, their readings and particles need learning as words."},
-       {t:"Wait until N4 to learn katakana words", why:"Katakana loanwords are core N5 vocabulary and often the easiest to learn."}
+        why:"If you learn a random list only once, you’ll quickly forget it. Groups of words and spaced review work better."},
+       {t:"Learn only the kanji, and the words will follow", why:"Kanji help, but Rodrigo still has to learn the words themselves, with their readings and particles."},
+       {t:"Wait until N4 to learn katakana words", why:"Katakana loanwords are core N5 vocabulary, and they’re often the easiest words to learn."}
      ]},
     {id:"e3u4-q37",
      lesson:"e3u4-l5",
      level:1,
      q:"What does 営業中 on a store door mean?",
      options:[
-       {t:"Open for business", ok:true, why:"営業中 (えいぎょうちゅう) means in business, open."},
-       {t:"Closed today", why:"Closed today is 本日休業 (ほんじつきゅうぎょう)."},
-       {t:"Not open yet today", why:"Not open yet is 準備中 (じゅんびちゅう)."},
-       {t:"No entry", why:"No entry is 立入禁止 (たちいりきんし)."}
+       {t:"Open for business", ok:true, why:"営業中 (えいぎょうちゅう) means that the store is open and doing business."},
+       {t:"Closed today", why:"For “closed today”, the sign would say 本日休業 (ほんじつきゅうぎょう)."},
+       {t:"Not open yet today", why:"For “not open yet”, the sign would say 準備中 (じゅんびちゅう)."},
+       {t:"No entry", why:"For “no entry”, the sign would say 立入禁止 (たちいりきんし)."}
      ]},
     {id:"e3u4-q38",
      lesson:"e3u4-l5",
      level:2,
      q:"In a message, a friend writes 「[一緒]{いっしょ}に[映画]{えいが}を[見]{み}ませんか。」 What is the friend doing?",
      options:[
-       {t:"Inviting you to watch a movie together", ok:true, why:"～ませんか is a polite invitation: won’t you…?"},
-       {t:"Saying they won’t watch the movie with you", why:"～ません alone is negative, but with か it becomes an invitation."},
-       {t:"Telling you they watched a movie together", why:"That would be 見ました (past)."},
-       {t:"Asking you to stop watching", why:"Asking someone not to do something is ～ないでください."}
+       {t:"Inviting you to watch a movie together", ok:true, why:"～ませんか is a polite invitation, like “won’t you…?” in English."},
+       {t:"Saying they won’t watch the movie with you", why:"～ません alone is negative, but when you add か, it becomes an invitation."},
+       {t:"Telling you they watched a movie together", why:"For something they already did, your friend would write 見ました (past)."},
+       {t:"Asking you to stop watching", why:"To ask someone not to do something, you use ～ないでください."}
      ]},
     {id:"e3u4-q39",
      lesson:"e3u4-l5",
      level:2,
      q:"You need to find what time a notice says a library opens. Which reading approach fits?",
      options:[
-       {t:"Scan for 時, 分, 午前 and 午後 and the numbers near them", ok:true, why:"Scanning finds one fact quickly without reading everything."},
-       {t:"Read every word slowly, looking up each one", why:"For one fact, that is slow. Scan first; read closely only around the answer."},
-       {t:"Read only the title", why:"The title tells you the topic (お[知]{し}らせ, notice), not the opening time."},
-       {t:"Look only for katakana words", why:"Times are written with numbers and kanji such as 時, not katakana."}
+       {t:"Scan for 時, 分, 午前 and 午後 and the numbers near them", ok:true, why:"When you scan, you find one fact quickly without reading everything."},
+       {t:"Read every word slowly, looking up each one", why:"It’s slow to read every word when you need only one fact. Scan first, and then read closely around the answer."},
+       {t:"Read only the title", why:"The title tells you the topic (お[知]{し}らせ, notice), but not the opening time."},
+       {t:"Look only for katakana words", why:"Times are written with numbers and kanji such as 時, so you won’t find them in katakana."}
      ]},
     {id:"e3u4-q40",
      lesson:"e3u4-l5",
      level:1,
      q:"Which phrase closes almost every Japanese request email?",
      options:[
-       {t:"よろしくお[願]{ねが}いします", ok:true, why:"It thanks the reader in advance and asks for their kindness, a set closing."},
-       {t:"いただきます", why:"いただきます is said before eating."},
-       {t:"おやすみなさい", why:"おやすみなさい means good night."},
-       {t:"いってきます", why:"いってきます is said when leaving home."}
+       {t:"よろしくお[願]{ねが}いします", ok:true, why:"This set closing thanks the reader in advance and asks for their kindness."},
+       {t:"いただきます", why:"You say いただきます before you eat."},
+       {t:"おやすみなさい", why:"おやすみなさい means good night, so you say it before bed."},
+       {t:"いってきます", why:"You say いってきます when you leave home."}
      ]},
     {id:"e3u4-q41",
      lesson:"e3u4-l12",
      level:1,
      q:"Which JLPT level is the easiest?",
      options:[
-       {t:"N5", ok:true, why:"N5 is the easiest and N1 the hardest."},
+       {t:"N5", ok:true, why:"N5 is the easiest level and N1 is the hardest."},
        {t:"N1", why:"N1 is the hardest level."},
-       {t:"N3", why:"N3 is the middle level, a bridge between basic and advanced."},
+       {t:"N3", why:"N3 is the middle level. It forms a bridge between basic and advanced Japanese."},
        {t:"N0", why:"There is no N0. The levels are N1 to N5."}
      ]},
     {id:"e3u4-q42",
@@ -3818,10 +3818,10 @@ ICA.addUnit({
      options:[
        {t:"No: the total is below 80",
         ok:true,
-        why:"Both parts are above their minimums (38 and 19), but the total must also reach the passing score of 80."},
-       {t:"Yes: both parts are above their minimums", why:"Sectional minimums are not enough on their own; the total must reach 80 too."},
+        why:"Rodrigo is above the minimum in both parts (38 and 19), but his total must also reach the passing score of 80."},
+       {t:"Yes: both parts are above their minimums", why:"It isn’t enough to reach the minimum in each part. The total must reach 80 too."},
        {t:"Yes: the N5 passing score is 60", why:"The N5 passing score is 80 out of 180."},
-       {t:"No: Listening needs at least 38", why:"38 is the minimum for the Language Knowledge・Reading part. Listening needs 19."}
+       {t:"No: Listening needs at least 38", why:"The minimum of 38 is for the Language Knowledge・Reading part. For Listening, you need 19."}
      ]},
     {id:"e3u4-q43",
      lesson:"e3u4-l12",
@@ -3830,10 +3830,10 @@ ICA.addUnit({
      options:[
        {t:"Twice a year, in July and December",
         ok:true,
-        why:"The exact dates are set each year by the organizers. Some cities outside Japan hold only one of the two sessions."},
-       {t:"Every month, online", why:"The JLPT is a paper test held on fixed dates, not monthly."},
-       {t:"Once a year, in April", why:"It is usually held in July and December."},
-       {t:"Whenever you book it, at a test center", why:"There are fixed dates, and you apply well in advance through your local host institution."}
+        why:"The organizers set the exact dates each year. Some cities outside Japan hold only one of the two sessions."},
+       {t:"Every month, online", why:"The JLPT is a paper test on fixed dates. You can’t take it every month."},
+       {t:"Once a year, in April", why:"There are usually two sessions a year, one in July and one in December."},
+       {t:"Whenever you book it, at a test center", why:"The dates are fixed, and you apply well in advance through your local host institution."}
      ]},
     {id:"e3u4-q44",
      lesson:"e3u4-l12",
@@ -3842,10 +3842,10 @@ ICA.addUnit({
      options:[
        {t:"The card comes back later than it should",
         ok:true,
-        why:"Good moves a card to a longer gap, so she may forget it by then. If she didn’t really know it, Again (once more at the end of the session, then tomorrow) would serve her better."},
-       {t:"Nothing: Good and Again do the same thing", why:"They differ: Again brings the card back tomorrow; Good makes it wait longer."},
-       {t:"The card is deleted from the deck", why:"No answer deletes a card; it only changes when the card comes back."},
-       {t:"She gets more new cards that day", why:"New cards depend on the daily setting, not on how she answers."}
+        why:"When she presses Good, the card waits longer, so she may forget it by then. If she didn’t really know it, Again would help her more: the card comes once more at the end of the session, and then tomorrow."},
+       {t:"Nothing: Good and Again do the same thing", why:"The two buttons do different things. Again brings the card back tomorrow, and Good makes it wait longer."},
+       {t:"The card is deleted from the deck", why:"No answer deletes a card. Your answer only changes when the card comes back."},
+       {t:"She gets more new cards that day", why:"The number of new cards depends on the daily setting, not on how she answers."}
      ]},
     {id:"e3u4-q45",
      lesson:"e3u4-l12",
@@ -3854,10 +3854,10 @@ ICA.addUnit({
      options:[
        {t:"A book written for learners at a set level",
         ok:true,
-        why:"Graded readers control their vocabulary and kanji, so they let you read a lot at your level, often with little or no dictionary use."},
-       {t:"A test that gives you a grade", why:"That would be a test like the JLPT. A graded reader is a book."},
-       {t:"A Japanese school textbook for children", why:"Graded readers are written for language learners, not for Japanese school subjects."},
-       {t:"An app that reads Japanese texts aloud to you", why:"A graded reader is a book (print or online), though some have audio."}
+        why:"Graded readers use only certain vocabulary and kanji, so you can read a lot at your level, often with little or no dictionary use."},
+       {t:"A test that gives you a grade", why:"A test like the JLPT gives you a result, but a graded reader is a book."},
+       {t:"A Japanese school textbook for children", why:"Graded readers are for people who are learning the language. They don’t teach the subjects of Japanese schools."},
+       {t:"An app that reads Japanese texts aloud to you", why:"A graded reader is a book, in print or online, though some have audio."}
      ]},
     {id:"e3u4-q46",
      lesson:"e3u4-l1",
@@ -3866,41 +3866,41 @@ ICA.addUnit({
      options:[
        {t:"They show where the words are in a text without spaces, and they separate words that sound the same",
         ok:true,
-        why:"For example, き can be [木]{き} (tree) or [気]{き} (spirit, feeling). Kanji make a text faster to read once you know them."},
-       {t:"Because hiragana can’t write some sounds", why:"Hiragana can write every sound of Japanese. Kanji are kept for meaning, not sound."},
-       {t:"Because kanji are faster to type", why:"Kanji are typed by typing the reading and choosing the kanji, so they are not faster to type."},
-       {t:"Because hiragana is only for children", why:"Adults use hiragana in every sentence, for particles and endings."}
+        why:"For example, き can be [木]{き} (tree) or [気]{き} (spirit, feeling). Once you know the kanji, you can read a text faster."},
+       {t:"Because hiragana can’t write some sounds", why:"Hiragana can write every sound of Japanese. People still use kanji because they show the meaning."},
+       {t:"Because kanji are faster to type", why:"To type a kanji, you type its reading and then choose the kanji, so it isn’t faster."},
+       {t:"Because hiragana is only for children", why:"Adults use hiragana in every sentence, because particles and endings are written in it."}
      ]},
     {id:"e3u4-q47",
      lesson:"e3u4-l1",
      level:1,
      q:"林 (grove, small wood) is two 木 (tree) side by side. Which way of building kanji is this?",
      options:[
-       {t:"Combined meanings", ok:true, why:"Two meaningful parts make a new meaning: two trees make a grove."},
-       {t:"A picture of a thing", why:"A picture kanji is one simplified drawing, such as 木 itself. 林 combines two of them."},
-       {t:"A sign that points to an idea", why:"Signs are marks for ideas such as 上 and 下."},
-       {t:"Meaning + sound", why:"Neither 木 is there for its sound. Both give meaning."}
+       {t:"Combined meanings", ok:true, why:"Two parts with a meaning make a new meaning here, because two trees make a grove."},
+       {t:"A picture of a thing", why:"A picture kanji is one simplified drawing, such as 木 itself. 林 puts two of them together."},
+       {t:"A sign that points to an idea", why:"These signs are marks that stand for ideas, such as 上 and 下. 林 is made of two trees."},
+       {t:"Meaning + sound", why:"Neither 木 tells you the sound of 林. Both are there for their meaning."}
      ]},
     {id:"e3u4-q48",
      lesson:"e3u4-l1",
      level:1,
      q:"In 「[駅]{えき}でパンを[買]{か}いました。」, why is パン (bread) written in katakana?",
      options:[
-       {t:"It is a loanword: Japanese took it from Portuguese pão", ok:true, why:"Loanwords are written in katakana, like コーヒー and テレビ."},
+       {t:"It is a loanword: Japanese took it from Portuguese pão", ok:true, why:"パン came into Japanese from another language. Loanwords are written in katakana, like コーヒー and テレビ."},
        {t:"It is a particle", why:"Particles such as で and を are written in hiragana. パン is a noun."},
-       {t:"It is the grammar ending of the verb", why:"The ending いました is hiragana. パン is a noun."},
+       {t:"It is the grammar ending of the verb", why:"The verb ending is いました, and it’s written in hiragana. パン is a noun."},
        {t:"Katakana is used for all food words",
-        why:"Many food words use kanji or hiragana: [肉]{にく}, [魚]{さかな}, ご[飯]{はん}. パン is katakana because it is a loanword."}
+        why:"Many food words use kanji or hiragana, such as [肉]{にく}, [魚]{さかな} and ご[飯]{はん}. パン is in katakana because it’s a loanword."}
      ]},
     {id:"e3u4-q49",
      lesson:"e3u4-l2",
      level:2,
      q:"Which word is read with two kun readings?",
      options:[
-       {t:"[名前]{なまえ} (name)", ok:true, why:"な + まえ: both are kun readings, although the word is two kanji."},
-       {t:"[学生]{がくせい} (student)", why:"ガク + セイ: both on readings."},
-       {t:"[電車]{でんしゃ} (train)", why:"デン + シャ: both on readings."},
-       {t:"[毎日]{まいにち} (every day)", why:"マイ + ニチ: both on readings."}
+       {t:"[名前]{なまえ} (name)", ok:true, why:"な and まえ are both kun readings, even though the word is written with two kanji."},
+       {t:"[学生]{がくせい} (student)", why:"ガク and セイ are both on readings."},
+       {t:"[電車]{でんしゃ} (train)", why:"デン and シャ are both on readings."},
+       {t:"[毎日]{まいにち} (every day)", why:"マイ and ニチ are both on readings."}
      ]},
     {id:"e3u4-q50",
      lesson:"e3u4-l2",
@@ -3909,28 +3909,28 @@ ICA.addUnit({
      options:[
        {t:"By the okurigana: 分かる (わかる) is understand, 分ける (わける) is divide",
         ok:true,
-        why:"The okurigana carry the different endings, so they tell the two verbs apart."},
-       {t:"She can’t: the two are the same word", why:"They are different verbs with different okurigana and meanings."},
-       {t:"By the on reading of 分", why:"Both verbs use the kun reading わ. The okurigana make the difference."},
-       {t:"By the stroke order of 分", why:"The kanji is the same in both words, written the same way."}
+        why:"The two verbs have different okurigana, so Amara can look at the endings to tell them apart."},
+       {t:"She can’t: the two are the same word", why:"They’re two different verbs, with different okurigana and different meanings."},
+       {t:"By the on reading of 分", why:"Both verbs use the kun reading わ, so she has to look at the okurigana."},
+       {t:"By the stroke order of 分", why:"The kanji is the same in both words, and you write it the same way."}
      ]},
     {id:"e3u4-q51",
      lesson:"e3u4-l7",
      level:1,
      q:"How is 四つ (four things) read?",
      options:[
-       {t:"よっつ", ok:true, why:"With つ, 四 takes its kun reading: よっつ."},
-       {t:"しつ", why:"し is used in [四月]{しがつ}. With つ, say よっつ."},
-       {t:"よんつ", why:"よん is how you say “four” when counting, but four things is よっつ."},
-       {t:"よつ", why:"Don’t forget the small っ: よっつ."}
+       {t:"よっつ", ok:true, why:"Before つ, 四 takes its kun reading, so four things is よっつ."},
+       {t:"しつ", why:"You use し in [四月]{しがつ}, but four things is よっつ."},
+       {t:"よんつ", why:"You say よん when you count “four”, but four things is よっつ."},
+       {t:"よつ", why:"Don’t forget the small っ in よっつ."}
      ]},
     {id:"e3u4-q52",
      lesson:"e3u4-l7",
      level:2,
      q:"How do you write one million yen in kanji?",
      options:[
-       {t:"百万円", ok:true, why:"One million is a hundred 万: 100 × 10,000. It is read ひゃくまんえん."},
-       {t:"千千円", why:"千千 is not a Japanese number. Big numbers group by 万 (10,000)."},
+       {t:"百万円", ok:true, why:"One million is a hundred 万, because 100 × 10,000 = 1,000,000. You read it ひゃくまんえん."},
+       {t:"千千円", why:"千千 isn’t a Japanese number. You count big numbers in groups of 万 (10,000)."},
        {t:"一万円", why:"一万円 is 10,000 yen."},
        {t:"十万円", why:"十万円 is 100,000 yen."}
      ]},
@@ -3939,20 +3939,20 @@ ICA.addUnit({
      level:3,
      q:"A jacket costs 一万二千円. Mariya has two 5,000-yen bills. Is that enough?",
      options:[
-       {t:"No: the jacket is 12,000 yen and she has 10,000", ok:true, why:"一万 is 10,000 and 二千 is 2,000: 12,000 yen. She is 2,000 yen short."},
-       {t:"Yes: the jacket is 1,200 yen", why:"万 is 10,000, not 1,000. 一万二千 is 12,000."},
-       {t:"Yes: the jacket is 10,002 yen, and that is close enough", why:"二千 is 2,000, not 2. The price is 12,000 yen."},
-       {t:"Yes: she has exactly 12,000 yen", why:"Two 5,000-yen bills make 10,000 yen."}
+       {t:"No: the jacket is 12,000 yen and she has 10,000", ok:true, why:"一万 is 10,000 and 二千 is 2,000, so the jacket costs 12,000 yen. Mariya is 2,000 yen short."},
+       {t:"Yes: the jacket is 1,200 yen", why:"万 is 10,000, not 1,000, so 一万二千 is 12,000."},
+       {t:"Yes: the jacket is 10,002 yen, and that is close enough", why:"二千 is 2,000, not 2, so the price is 12,000 yen."},
+       {t:"Yes: she has exactly 12,000 yen", why:"Her two 5,000-yen bills make only 10,000 yen."}
      ]},
     {id:"e3u4-q54",
      lesson:"e3u4-l7",
      level:2,
      q:"Which of these numbers has **no** sound change?",
      options:[
-       {t:"四百 (400)", ok:true, why:"400 is よんひゃく, with no change. Compare さんびゃく (300), ろっぴゃく (600) and はっぴゃく (800)."},
-       {t:"三百 (300)", why:"300 is さんびゃく: ひゃく becomes びゃく."},
-       {t:"六百 (600)", why:"600 is ろっぴゃく: a small っ and ぴゃく."},
-       {t:"八百 (800)", why:"800 is はっぴゃく: a small っ and ぴゃく."}
+       {t:"四百 (400)", ok:true, why:"400 is よんひゃく, so nothing changes. Compare さんびゃく (300), ろっぴゃく (600) and はっぴゃく (800)."},
+       {t:"三百 (300)", why:"ひゃく becomes びゃく in 300, so you say さんびゃく."},
+       {t:"六百 (600)", why:"600 is ろっぴゃく, with a small っ and ぴゃく."},
+       {t:"八百 (800)", why:"800 is はっぴゃく, with a small っ and ぴゃく."}
      ]},
     {id:"e3u4-q55",
      lesson:"e3u4-l8",
@@ -3960,19 +3960,19 @@ ICA.addUnit({
      q:"What does 半 mean in [三時半]{さんじはん}?",
      options:[
        {t:"Half past: 3:30", ok:true, why:"半 means half, so after a time it means half past."},
-       {t:"Half to: 2:30", why:"Japanese 半 always adds half an hour: 三時半 is 3:30."},
-       {t:"Exactly three o’clock", why:"That is [三時]{さんじ} alone."},
-       {t:"Three and a half hours", why:"A length of time would be [三時間半]{さんじかんはん}. 三時半 is a time on the clock."}
+       {t:"Half to: 2:30", why:"In Japanese, 半 always adds half an hour, so 三時半 is 3:30."},
+       {t:"Exactly three o’clock", why:"Three o’clock would be just [三時]{さんじ}, without 半."},
+       {t:"Three and a half hours", why:"三時半 is a time on the clock. The length of time would be [三時間半]{さんじかんはん}."}
      ]},
     {id:"e3u4-q56",
      lesson:"e3u4-l8",
      level:2,
      q:"How do you say “last year” in everyday Japanese?",
      options:[
-       {t:"[去年]{きょねん}", ok:true, why:"Year is the odd one out in the set: [去年]{きょねん}, [今年]{ことし}, [来年]{らいねん}."},
-       {t:"[先年]{せんねん}", why:"先年 is a rare, formal word for “some years ago”. Last week and last month use 先, but last year is [去年]{きょねん}."},
-       {t:"[来年]{らいねん}", why:"[来年]{らいねん} is next year."},
-       {t:"[今年]{ことし}", why:"[今年]{ことし} is this year."}
+       {t:"[去年]{きょねん}", ok:true, why:"The words for years don’t follow one pattern, so learn them together: [去年]{きょねん}, [今年]{ことし}, [来年]{らいねん}."},
+       {t:"[先年]{せんねん}", why:"先年 is a rare, formal word for “some years ago”. You use 先 for last week and last month, but last year is [去年]{きょねん}."},
+       {t:"[来年]{らいねん}", why:"[来年]{らいねん} means next year."},
+       {t:"[今年]{ことし}", why:"[今年]{ことし} means this year."}
      ]},
     {id:"e3u4-q57",
      lesson:"e3u4-l8",
@@ -3980,28 +3980,28 @@ ICA.addUnit({
      q:"Kaito’s train leaves at [午前十時十分]{ごぜんじゅうじじゅっぷん}. He reaches the platform at 10:05 a.m. What is true?",
      options:[
        {t:"He has five minutes to spare", ok:true, why:"[午前十時十分]{ごぜんじゅうじじゅっぷん} is 10:10 a.m., so he is five minutes early."},
-       {t:"He missed the train by five minutes", why:"The train leaves at 10:10, after he arrives at 10:05."},
-       {t:"He has ten minutes to spare", why:"The train leaves at ten past ten, not twenty past."},
-       {t:"He is twelve hours early", why:"[午前]{ごぜん} is a.m., the same morning."}
+       {t:"He missed the train by five minutes", why:"Kaito arrives at 10:05, and the train leaves at 10:10, so he hasn’t missed it."},
+       {t:"He has ten minutes to spare", why:"The train leaves at ten past ten, not at twenty past."},
+       {t:"He is twelve hours early", why:"[午前]{ごぜん} means a.m., so the train leaves on the same morning."}
      ]},
     {id:"e3u4-q58",
      lesson:"e3u4-l3",
      level:1,
      q:"Which word means “student”?",
      options:[
-       {t:"[学生]{がくせい}", ok:true, why:"学 (study) plus 生 (life) makes “student”."},
-       {t:"[先生]{せんせい}", why:"[先生]{せんせい} is a teacher."},
-       {t:"[学校]{がっこう}", why:"[学校]{がっこう} is a school."},
-       {t:"[大学]{だいがく}", why:"[大学]{だいがく} is a university."}
+       {t:"[学生]{がくせい}", ok:true, why:"学 (study) and 生 (life) together make “student”."},
+       {t:"[先生]{せんせい}", why:"[先生]{せんせい} means teacher."},
+       {t:"[学校]{がっこう}", why:"[学校]{がっこう} means school."},
+       {t:"[大学]{だいがく}", why:"[大学]{だいがく} means university."}
      ]},
     {id:"e3u4-q59",
      lesson:"e3u4-l3",
      level:2,
      q:"How is 生 read in 誕生日 (birthday)?",
      options:[
-       {t:"じょう", ok:true, why:"The on reading ショウ becomes voiced after ん: たんじょうび."},
-       {t:"せい", why:"セイ is the reading in [学生]{がくせい} and [先生]{せんせい}."},
-       {t:"う", why:"う(まれる) is the kun reading in [生]{う}まれる (be born)."},
+       {t:"じょう", ok:true, why:"The on reading ショウ becomes voiced after ん, so the word is たんじょうび."},
+       {t:"せい", why:"You read 生 as セイ in [学生]{がくせい} and [先生]{せんせい}."},
+       {t:"う", why:"う(まれる) is the kun reading, and you use it in [生]{う}まれる (be born)."},
        {t:"なま", why:"なま means raw, as in [生]{なま}の[魚]{さかな}."}
      ]},
     {id:"e3u4-q60",
@@ -4009,20 +4009,20 @@ ICA.addUnit({
      level:3,
      q:"Toby asks Amara: 「お[兄]{にい}さんはいますか。」 She has one older brother. Which answer is right?",
      options:[
-       {t:"「はい、[兄]{あに}が[一人]{ひとり}います。」", ok:true, why:"For her own brother, talking to someone else, Amara uses [兄]{あに}."},
-       {t:"「はい、お[兄]{にい}さんが[一人]{ひとり}います。」", why:"お兄さん is for someone else’s older brother. Her own is [兄]{あに}."},
-       {t:"「はい、[兄]{あに}さんが[一人]{ひとり}います。」", why:"[兄]{あに} doesn’t take さん."},
-       {t:"「はい、[弟]{おとうと}が[一人]{ひとり}います。」", why:"[弟]{おとうと} is a younger brother."}
+       {t:"「はい、[兄]{あに}が[一人]{ひとり}います。」", ok:true, why:"Amara is talking to someone else about her own brother, so she uses [兄]{あに}."},
+       {t:"「はい、お[兄]{にい}さんが[一人]{ひとり}います。」", why:"You use お兄さん for someone else’s older brother. For her own, Amara says [兄]{あに}."},
+       {t:"「はい、[兄]{あに}さんが[一人]{ひとり}います。」", why:"You can’t add さん to [兄]{あに}."},
+       {t:"「はい、[弟]{おとうと}が[一人]{ひとり}います。」", why:"[弟]{おとうと} means younger brother, but Amara’s brother is older."}
      ]},
     {id:"e3u4-q61",
      lesson:"e3u4-l9",
      level:1,
      q:"How is 東 (east) read when it stands alone?",
      options:[
-       {t:"ひがし", ok:true, why:"It takes the kun reading: [東]{ひがし}. In compounds it is トウ, as in [東京]{とうきょう}."},
-       {t:"にし", why:"にし is west (西)."},
-       {t:"みなみ", why:"みなみ is south (南)."},
-       {t:"とう", why:"トウ is the on reading, used in compounds. On its own, east is ひがし."}
+       {t:"ひがし", ok:true, why:"On its own, 東 takes the kun reading [東]{ひがし}. In compounds you read it トウ, as in [東京]{とうきょう}."},
+       {t:"にし", why:"にし means west (西)."},
+       {t:"みなみ", why:"みなみ means south (南)."},
+       {t:"とう", why:"トウ is the on reading, and you use it in compounds. On its own, east is ひがし."}
      ]},
     {id:"e3u4-q62",
      lesson:"e3u4-l9",
@@ -4030,7 +4030,7 @@ ICA.addUnit({
      q:"What does 外 add to the meaning of [外国人]{がいこくじん}?",
      options:[
        {t:"Outside: a person from outside the country, a foreigner", ok:true, why:"外 (outside), 国 (country) and 人 (person) together mean a foreigner."},
-       {t:"Big: a person from a big country", why:"Big is 大. 外 means outside."},
+       {t:"Big: a person from a big country", why:"Big would be 大, but this kanji is 外, which means outside."},
        {t:"Middle: a person from China", why:"China is [中国]{ちゅうごく}, with 中. 外 means outside."},
        {t:"Left: a person from the west", why:"Left is 左 and west is 西. 外 means outside."}
      ]},
@@ -4040,67 +4040,67 @@ ICA.addUnit({
      q:"In a station, an arrow points left to 北口 and right to 南口. Rodrigo’s friend is waiting at the north exit. Which way should he go?",
      options:[
        {t:"Left", ok:true, why:"北口 is the north exit, and its arrow points left."},
-       {t:"Right", why:"Right leads to 南口, the south exit."},
-       {t:"Straight ahead", why:"The signs only show left (北口) and right (南口)."},
+       {t:"Right", why:"If he goes right, he’ll come to 南口, the south exit."},
+       {t:"Straight ahead", why:"The signs show only two ways: left to 北口 and right to 南口."},
        {t:"Out of the nearest exit; they are all the same",
-        why:"Big stations have several exits, sometimes far apart. Meeting at the right one matters."}
+        why:"Big stations have several exits, sometimes far apart, so Rodrigo has to go to the one where his friend is waiting."}
      ]},
     {id:"e3u4-q64",
      lesson:"e3u4-l10",
      level:1,
      q:"Which kanji means fire?",
      options:[
-       {t:"火", ok:true, why:"火 (ひ) is fire, and [火曜日]{かようび} is Tuesday."},
-       {t:"水", why:"水 (みず) is water."},
-       {t:"木", why:"木 (き) is tree, wood."},
-       {t:"土", why:"土 (つち) is soil, earth."}
+       {t:"火", ok:true, why:"火 (ひ) means fire. You also find it in [火曜日]{かようび} (Tuesday)."},
+       {t:"水", why:"水 (みず) means water."},
+       {t:"木", why:"木 (き) means tree or wood."},
+       {t:"土", why:"土 (つち) means soil or earth."}
      ]},
     {id:"e3u4-q65",
      lesson:"e3u4-l10",
      level:2,
      q:"How is 火山 (volcano) read?",
      options:[
-       {t:"かざん", ok:true, why:"カ + ザン: two on readings, with サン voiced to ザン."},
-       {t:"ひやま", why:"These are kun readings. The compound uses on readings: かざん."},
-       {t:"かさん", why:"Close: サン becomes ザン in this word: かざん."},
-       {t:"ひざん", why:"火 takes its on reading カ in this compound: かざん."}
+       {t:"かざん", ok:true, why:"火山 uses two on readings, カ and サン, and voicing changes サン to ザン."},
+       {t:"ひやま", why:"You used the kun readings, but this compound uses on readings, so it’s かざん."},
+       {t:"かさん", why:"You’re close, but サン becomes ザン in this word, so it’s かざん."},
+       {t:"ひざん", why:"In this compound, 火 takes its on reading カ, so the word is かざん."}
      ]},
     {id:"e3u4-q66",
      lesson:"e3u4-l10",
      level:3,
      q:"A store sign says 「(月)～(金) [午前]{ごぜん}[九時]{くじ}～[午後]{ごご}[五時]{ごじ}」. Toby wants to go on Saturday morning. What should he do?",
      options:[
-       {t:"Go on a weekday instead: the hours are Monday to Friday", ok:true, why:"(月) is Monday and (金) is Friday. Saturday (土) is not listed."},
-       {t:"Go on Saturday at 9 a.m.", why:"Saturday is (土), and it is not in the range (月)～(金)."},
+       {t:"Go on a weekday instead: the hours are Monday to Friday", ok:true, why:"(月) is Monday and (金) is Friday. The sign doesn’t list Saturday (土)."},
+       {t:"Go on Saturday at 9 a.m.", why:"Saturday is (土), and it isn’t between (月) and (金)."},
        {t:"Go on Saturday after 5 p.m.", why:"The store closes at 5 p.m. on weekdays and isn’t open on Saturdays."},
-       {t:"Go any day: (月)～(金) means every month", why:"In a calendar or sign, (月) is Monday, not month."}
+       {t:"Go any day: (月)～(金) means every month", why:"In a calendar or on a sign, (月) means Monday, not month."}
      ]},
     {id:"e3u4-q67",
      lesson:"e3u4-l4",
      level:1,
      q:"How is 書きます read?",
      options:[
-       {t:"かきます", ok:true, why:"書く is かく, so the ます form is かきます."},
-       {t:"しょきます", why:"ショ is the on reading, used in [辞書]{じしょ}. With okurigana, use the kun reading."},
-       {t:"よみます", why:"よみます is 読みます (read)."},
-       {t:"ききます", why:"ききます is 聞きます (listen, ask)."}
+       {t:"かきます", ok:true, why:"書く is read かく, so its ます form is かきます."},
+       {t:"しょきます", why:"ショ is the on reading, and you use it in [辞書]{じしょ}. With okurigana, use the kun reading."},
+       {t:"よみます", why:"よみます is the reading of 読みます (read)."},
+       {t:"ききます", why:"ききます is the reading of 聞きます (listen, ask)."}
      ]},
     {id:"e3u4-q68",
      lesson:"e3u4-l4",
      level:2,
      q:"Japanese has several words for an entrance. Which one is read with two kun readings?",
      options:[
-       {t:"[入口]{いりぐち}", ok:true, why:"いり + ぐち: kun + kun, with くち voiced to ぐち."},
-       {t:"[玄関]{げんかん}", why:"[玄関]{げんかん} (the front entrance of a house) is on + on."},
-       {t:"[入場口]{にゅうじょうぐち}", why:"[入場口]{にゅうじょうぐち} (an entrance gate, at an event) starts with two on readings: ニュウ + ジョウ."},
-       {t:"[出口]{でぐち}", why:"[出口]{でぐち} is kun + kun too, but it is the exit, not an entrance."}
+       {t:"[入口]{いりぐち}", ok:true, why:"いり and ぐち are both kun readings. Voicing changes くち to ぐち here."},
+       {t:"[玄関]{げんかん}", why:"[玄関]{げんかん} (the front entrance of a house) uses two on readings."},
+       {t:"[入場口]{にゅうじょうぐち}", why:"[入場口]{にゅうじょうぐち} (an entrance gate at an event) starts with two on readings, ニュウ and ジョウ."},
+       {t:"[出口]{でぐち}", why:"[出口]{でぐち} has two kun readings too, but it means exit, not entrance."}
      ]},
     {id:"e3u4-q69",
      lesson:"e3u4-l11",
      level:2,
      q:"Which everyday adjective has 白 (white) hidden inside it?",
      options:[
-       {t:"[面白]{おもしろ}い (interesting)", ok:true, why:"面白い uses 白 for the sound しろ. It means interesting or funny."},
+       {t:"[面白]{おもしろ}い (interesting)", ok:true, why:"面白い uses 白 for the sound しろ. The word means interesting or funny."},
        {t:"[大]{おお}きい (big)", why:"大きい is written with 大 (big), not 白."},
        {t:"[高]{たか}い (expensive)", why:"高い is written with 高 (high), not 白."},
        {t:"[長]{なが}い (long)", why:"長い is written with 長 (long), not 白."}
@@ -4110,30 +4110,30 @@ ICA.addUnit({
      level:1,
      q:"A notice on a door begins with お[知]{し}らせ. What kind of text is it?",
      options:[
-       {t:"A notice or announcement", ok:true, why:"お知らせ means notice, announcement: read on for dates and changes."},
-       {t:"A menu", why:"A menu is メニュー. お知らせ tells you news or a change."},
-       {t:"A warning about danger", why:"A warning would say [注意]{ちゅうい} or [危険]{きけん}. お知らせ is a general notice."},
-       {t:"A personal letter to one person", why:"A letter starts with the reader’s name. お知らせ is for everyone."}
+       {t:"A notice or announcement", ok:true, why:"お知らせ means a notice or an announcement, so read on for dates and changes."},
+       {t:"A menu", why:"A menu would be メニュー. An お知らせ tells you about news or a change."},
+       {t:"A warning about danger", why:"A warning would say [注意]{ちゅうい} or [危険]{きけん}. An お知らせ is a general notice."},
+       {t:"A personal letter to one person", why:"A letter starts with the reader’s name. An お知らせ is for everyone."}
      ]},
     {id:"e3u4-q71",
      lesson:"e3u4-l5",
      level:2,
      q:"A Japanese email starts with 「[件名]{けんめい}：[土曜日]{どようび}のクラス」. What does this line tell you?",
      options:[
-       {t:"The subject: the email is about Saturday’s class", ok:true, why:"[件名]{けんめい} means subject."},
-       {t:"Who wrote it", why:"The writer says who they are in the greeting and signs at the end."},
-       {t:"That the class is cancelled", why:"The subject only names the topic. Read the message for the details."},
-       {t:"The time of the class", why:"The time is in the message: ～から～までです."}
+       {t:"The subject: the email is about Saturday’s class", ok:true, why:"[件名]{けんめい} means subject, so this line tells you that the email is about Saturday’s class."},
+       {t:"Who wrote it", why:"The writer says who they are in the greeting and signs their name at the end."},
+       {t:"That the class is cancelled", why:"The subject only names the topic. You have to read the message for the details."},
+       {t:"The time of the class", why:"You’ll find the time in the message, in a sentence with ～から～までです."}
      ]},
     {id:"e3u4-q72",
      lesson:"e3u4-l12",
      level:2,
      q:"In the Kanji Lab, a card you keep getting right comes back after 1, 3, 7, 14 and then 30 days. What is this method called?",
      options:[
-       {t:"Spaced review", ok:true, why:"Each card returns just as you start to forget it, with longer gaps each time."},
-       {t:"Cramming", why:"Cramming is a lot of study at once, just before a test."},
-       {t:"Scanning", why:"Scanning is a reading strategy: looking only for what you need."},
-       {t:"Extensive reading", why:"Extensive reading means reading a lot of easy text."}
+       {t:"Spaced review", ok:true, why:"Each card comes back when you’re just starting to forget it, and the gaps get longer each time."},
+       {t:"Cramming", why:"Cramming means that you study a lot at once, just before a test."},
+       {t:"Scanning", why:"Scanning is a reading strategy. You look only for the information that you need."},
+       {t:"Extensive reading", why:"Extensive reading means that you read a lot of easy text."}
      ]}
   ]
 });

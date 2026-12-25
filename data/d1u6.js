@@ -125,34 +125,34 @@ ICA.addUnit({
    try:[
     {id:"d1u6-l1-x1", after:2, type:"mcq", q:"How big is 1 point, the unit used for type in print?", options:[
       {t:"1/72 of an inch", ok:true, why:"There are 72 points in an inch, so 72 pt is one inch."},
-      {t:"1 millimeter", why:"A point is smaller: about 0.35 mm."},
-      {t:"One dot on the screen", why:"Points are a print unit with a fixed size, not screen dots."},
-      {t:"1/12 of an inch", why:"That is 6 points. An inch has 72 points."}
+      {t:"1 millimeter", why:"A point is smaller than that. It’s about 0.35 mm."},
+      {t:"One dot on the screen", why:"Points are a unit for print and always have the same size. A dot on a screen is a pixel."},
+      {t:"1/12 of an inch", why:"One twelfth of an inch is 6 points, because an inch has 72 points."}
     ]},
     {id:"d1u6-l1-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="10" width="150" height="104" rx="4" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="104" rx="4" stroke-width="2"/><path class="d-ink" d="M22 94 H148 M192 94 H318" stroke-width="1.5"/><rect class="d-lup" x="34" y="66" width="26" height="28" stroke-width="2"/><rect class="d-lup" x="66" y="66" width="26" height="28" stroke-width="2"/><rect class="d-lup" x="98" y="66" width="26" height="28" stroke-width="2"/><rect class="d-gold" x="204" y="48" width="26" height="46" stroke-width="2"/><rect class="d-gold" x="236" y="48" width="26" height="46" stroke-width="2"/><rect class="d-gold" x="268" y="48" width="26" height="46" stroke-width="2"/><text x="85" y="138" text-anchor="middle" font-weight="bold">A: 14 pt</text><text x="255" y="138" text-anchor="middle" font-weight="bold">B: 14 pt</text></svg>', alt:"Two panels, both labeled 14 point. In A, the blocks that stand for small letters are short. In B, they are much taller.", q:"Both words are set at 14 pt in different typefaces. Why does B look bigger?", options:[
-      {t:"Its small letters are taller (a bigger x-height)", ok:true, why:"The size is the same box; B fills more of it with its small letters."},
-      {t:"B is really set at a bigger size, and the label is wrong", why:"Both are 14 pt. The difference is in how each typeface uses the size."},
-      {t:"B is bold", why:"Weight changes thickness, not the height of the letters."},
-      {t:"A is printed farther away", why:"Both are on the same page at the same distance."}
+      {t:"Its small letters are taller (a bigger x-height)", ok:true, why:"Both words have the same size box around them, but the small letters in B fill more of that box."},
+      {t:"B is really set at a bigger size, and the label is wrong", why:"Both words are set at 14 pt. They look different because each typeface uses the size in its own way."},
+      {t:"B is bold", why:"Bold type has thicker strokes, but the letters don’t get taller."},
+      {t:"A is printed farther away", why:"Both words are on the same page, so you see them from the same distance."}
     ]},
     {id:"d1u6-l1-x3", after:3, type:"match", q:"Match each job to a sensible starting size for its body text.", pairs:[
-      ["A printed report","10–12 pt","This is Butterick’s range for print body text."],
-      ["A website","16 px or more","16 px is the usual browser default."],
-      ["An iPhone app at the default setting","17 pt","This is Apple’s default body size."],
-      ["A slide read across a room","Much bigger than any of these","The reading distance is several meters."]
+      ["A printed report","10–12 pt","Butterick recommends this range for body text in print."],
+      ["A website","16 px or more","Browsers usually show body text at 16 px, so that’s a sensible minimum."],
+      ["An iPhone app at the default setting","17 pt","Apple uses 17 pt as its default size for body text."],
+      ["A slide read across a room","Much bigger than any of these","People sit several meters away from a slide, so the letters have to be much bigger."]
     ]},
-    {id:"d1u6-l1-x4", after:5, type:"number", q:"A notice is comfortable to read at 50 cm. It will be put on a wall where people read it from 5 meters. How many times taller must its letters be to look the same size?", answer:10, tol:0, unit:"times", why:"5 meters is 500 cm, and 500 ÷ 50 = 10. Ten times farther needs letters ten times taller.", wrongs:[{v:5, tol:0, why:"You compared 5 meters with 1 meter. The comfortable distance is 50 cm, so convert 5 m to 500 cm first."},{v:100, tol:0, why:"Height grows with distance, not with distance squared: 10 times farther needs 10 times taller."}]},
+    {id:"d1u6-l1-x4", after:5, type:"number", q:"A notice is comfortable to read at 50 cm. It will be put on a wall where people read it from 5 meters. How many times taller must its letters be to look the same size?", answer:10, tol:0, unit:"times", why:"5 meters is 500 cm, and 500 ÷ 50 = 10. If people stand ten times farther away, the letters must be ten times taller.", wrongs:[{v:5, tol:0, why:"You compared 5 meters with 1 meter. The comfortable distance is 50 cm, so change 5 m to 500 cm first."},{v:100, tol:0, why:"You squared the distance. The height grows at the same rate as the distance, so 10 times farther means 10 times taller."}]},
     {id:"d1u6-l1-x8", after:8, type:"mcq", q:"Ravi sets an app’s body text at 17 px in a typeface with short small letters. Testers say it feels small. What should he try first?", options:[
-      {t:"Make the body text a few pixels bigger and test again on a real phone", ok:true, why:"Typefaces with short small letters need a bigger size to look the same."},
-      {t:"Make all the text bold", why:"Bold makes text heavier, not taller, and long bold text is tiring."},
-      {t:"Keep 17 px, because it is Apple’s default size, so it must be right for every typeface and every reader", why:"The default is a starting point. The typeface and readers decide the final size."},
-      {t:"Put the text in capitals", why:"Capitals are taller, but long text in capitals is slower to read."}
+      {t:"Make the body text a few pixels bigger and test again on a real phone", ok:true, why:"Typefaces with short small letters need a bigger size to look as big as others."},
+      {t:"Make all the text bold", why:"Bold makes the text heavier, not taller, and it’s tiring to read a lot of bold text."},
+      {t:"Keep 17 px, because it is Apple’s default size, so it must be right for every typeface and every reader", why:"Apple’s default is a good place to start, but the best size depends on the typeface and the readers."},
+      {t:"Put the text in capitals", why:"Capitals are taller, but people read long texts in capitals more slowly."}
     ]},
     {id:"d1u6-l1-x9", after:10, type:"mcq", q:"Body text that is comfortable in a booklet at 40 cm is 12 pt. The same words go on a notice read from 2 meters. Which size is a sensible start?", options:[
-      {t:"About 60 pt", ok:true, why:"2 meters is five times 40 cm, so the letters need to be about five times bigger: 5 × 12 = 60 pt."},
-      {t:"About 14 pt", why:"That is only a little bigger. The reader is five times farther away."},
-      {t:"About 24 pt", why:"That is twice the size, but the distance is five times greater."},
-      {t:"12 pt in bold", why:"Bold makes strokes thicker, not letters taller."}
+      {t:"About 60 pt", ok:true, why:"2 meters is five times 40 cm, so the letters should be about five times bigger: 5 × 12 = 60 pt."},
+      {t:"About 14 pt", why:"14 pt is only a little bigger than 12 pt, but the reader is five times farther away."},
+      {t:"About 24 pt", why:"24 pt is only twice the size, but the reader is five times farther away."},
+      {t:"12 pt in bold", why:"Bold makes the strokes thicker, but it doesn’t make the letters taller."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -237,34 +237,34 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u6-l1-x5", after:0, type:"number", q:"Your body text is 16 px and your ratio is 1.25. What size is the section heading, **two** steps up?", answer:25, tol:0.5, unit:"px", why:"One step: 16 × 1.25 = 20. Two steps: 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"That is one step up. Multiply by 1.25 once more."},{v:24, tol:0.1, why:"You added 4 px twice. A scale multiplies: 16 × 1.25 × 1.25 = 25."},{v:40, tol:0.1, why:"You multiplied 16 by 2.5. Two steps of 1.25 is 1.25 × 1.25 = 1.5625."}]},
+    {id:"d1u6-l1-x5", after:0, type:"number", q:"Your body text is 16 px and your ratio is 1.25. What size is the section heading, **two** steps up?", answer:25, tol:0.5, unit:"px", why:"One step up is 16 × 1.25 = 20. The second step is 20 × 1.25 = 25 px.", wrongs:[{v:20, tol:0.1, why:"You went up one step. Multiply by 1.25 once more."},{v:24, tol:0.1, why:"You added 4 px twice. In a scale you multiply each time: 16 × 1.25 × 1.25 = 25."},{v:40, tol:0.1, why:"You multiplied 16 by 2.5. For two steps, multiply by 1.25 twice: 1.25 × 1.25 = 1.5625."}]},
     {id:"d1u6-l1-x6", after:0, type:"mcq", q:"A friend says: “Always use the golden ratio, 1.618, for your type scale, because it is everywhere in nature and people prefer it.” What is the most accurate reply?", options:[
-      {t:"It’s one option, good for dramatic pages; the claims about nature and preference go too far", ok:true, why:"Choose the ratio by the job. A big ratio suits a poster, not a phone article."},
-      {t:"Yes: studies show that people always prefer it to every other ratio, so it is the safest choice", why:"Studies of this preference have given mixed results, not a clear “always”."},
-      {t:"No, ratios don’t matter at all in typography", why:"Ratios help the sizes on a page relate to each other."},
-      {t:"It only works for serif typefaces", why:"A ratio works with any typeface; it only sets the sizes."}
+      {t:"It’s one option, good for dramatic pages; the claims about nature and preference go too far", ok:true, why:"Choose the ratio that fits the job. A big ratio works well on a poster, but not for an article on a phone."},
+      {t:"Yes: studies show that people always prefer it to every other ratio, so it is the safest choice", why:"Studies of this preference have had mixed results, so “always” is too strong."},
+      {t:"No, ratios don’t matter at all in typography", why:"Ratios do matter, because they help the sizes on a page go together."},
+      {t:"It only works for serif typefaces", why:"A ratio only sets the sizes, so you can use it with any typeface."}
     ]},
     {id:"d1u6-l13-x1", after:2, type:"mcq", q:"Which set of sizes comes from one type scale with a body of 16 px and a ratio of 1.25?", options:[
-      {t:"13, 16, 20, 25 px", ok:true, why:"16 ÷ 1.25 ≈ 13; 16 × 1.25 = 20; 20 × 1.25 = 25."},
-      {t:"15, 16, 17, 24 px", why:"15, 16 and 17 are almost the same, and 24 doesn’t follow a ratio."},
-      {t:"16, 18, 20, 22 px", why:"These add 2 each time. A scale multiplies."},
-      {t:"12, 16, 24, 48 px", why:"The steps change: × 1.33, then × 1.5, then × 2."}
+      {t:"13, 16, 20, 25 px", ok:true, why:"Each size is 1.25 times the one before: 16 ÷ 1.25 ≈ 13, 16 × 1.25 = 20 and 20 × 1.25 = 25."},
+      {t:"15, 16, 17, 24 px", why:"15, 16 and 17 look almost the same, and 24 doesn’t follow from them with any ratio."},
+      {t:"16, 18, 20, 22 px", why:"These sizes go up by 2 each time. In a scale, you multiply by the ratio."},
+      {t:"12, 16, 24, 48 px", why:"The steps aren’t the same: first × 1.33, then × 1.5, then × 2."}
     ]},
     {id:"d1u6-l1-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-panel" x="180" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="22" y="22" width="90" height="12"/><rect class="d-softf" x="22" y="44" width="70" height="9"/><rect class="d-softf" x="22" y="62" width="120" height="6"/><rect class="d-softf" x="22" y="74" width="120" height="6"/><rect class="d-softf" x="22" y="86" width="100" height="6"/><rect class="d-inkf" x="192" y="20" width="126" height="34"/><rect class="d-softf" x="192" y="64" width="80" height="12"/><rect class="d-softf" x="192" y="88" width="120" height="6"/><rect class="d-softf" x="192" y="100" width="90" height="6"/><text x="85" y="140" text-anchor="middle" font-weight="bold">B</text><text x="255" y="140" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two page sketches. B has a heading only a little bigger than the text below it, in gentle steps. A has a very large, heavy title, a medium subtitle and small text, in big steps.", q:"Which scale suits a concert poster that must be noticed from across a street?", options:[
-      {t:"A", ok:true, why:"A big ratio makes the title dramatic and visible from a distance."},
-      {t:"B", why:"Gentle steps suit long reading on a phone, but the title won’t be seen from far away."}
+      {t:"A", ok:true, why:"With a big ratio, the title is so much bigger than the rest that people notice it from a distance."},
+      {t:"B", why:"Gentle steps are good for long reading on a phone, but nobody would see this title from far away."}
     ]},
     {id:"d1u6-l13-x2", after:4, type:"mcq", q:"A recipe app shows long recipes on a phone. Which ratio is a sensible start for its type scale?", options:[
-      {t:"About 1.2", ok:true, why:"Small ratios keep headings modest on a narrow screen."},
-      {t:"1.618, the golden ratio", why:"That big ratio suits posters; headings would break into many lines."},
-      {t:"2, so each level is twice the one below", why:"The title would be huge and push the recipe off the screen."},
-      {t:"1, so every text is the same size", why:"Then size gives no hierarchy at all."}
+      {t:"About 1.2", ok:true, why:"With a small ratio, the headings don’t get too big for a narrow screen."},
+      {t:"1.618, the golden ratio", why:"A ratio this big works on posters. On a phone, the headings would break into many lines."},
+      {t:"2, so each level is twice the one below", why:"The title would be so big that it pushes the recipe off the screen."},
+      {t:"1, so every text is the same size", why:"If every text has the same size, size can’t show readers what’s most important."}
     ]},
     {id:"d1u6-l13-x3", after:6, type:"mcq", q:"Your scale gives 14.4 pt for subheadings. What should you do?", options:[
-      {t:"Round it to 14 or 14.5 pt; nobody can see the difference", ok:true, why:"Scales are a guide. Rounding keeps the steps and makes the numbers easy."},
-      {t:"Use exactly 14.4 pt, or the scale stops working", why:"A tenth of a point is invisible. The scale still works after rounding."},
-      {t:"Choose a new ratio and keep trying until every size is a whole number", why:"The ratio should suit the job, not make round numbers."},
-      {t:"Use 18 pt instead, because round numbers look better", why:"18 pt is a whole step higher and changes the hierarchy."}
+      {t:"Round it to 14 or 14.5 pt; nobody can see the difference", ok:true, why:"A scale is only a guide. If you round the sizes, the steps still work and the numbers are easier to use."},
+      {t:"Use exactly 14.4 pt, or the scale stops working", why:"Nobody can see a tenth of a point, so the scale still works after you round it."},
+      {t:"Choose a new ratio and keep trying until every size is a whole number", why:"Choose a ratio because it suits the job. Whole numbers aren’t a good reason."},
+      {t:"Use 18 pt instead, because round numbers look better", why:"18 pt is a whole step higher in the scale, so the subheadings would look too important."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -380,45 +380,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l2-x1", after:0, type:"mcq", q:"A designer’s note says “body 11/15”. What does it mean?", options:[
-      {t:"11-point type with 15 points from one baseline to the next", ok:true, why:"Size first, then leading, both in points."},
-      {t:"11 lines of text in every 15-centimeter column of the printed page", why:"The numbers are sizes in points, not counts of lines."},
-      {t:"Type between 11 and 15 points", why:"It is one size (11) and one leading (15), not a range."},
-      {t:"11-point type with a 15-point gap between lines", why:"Leading includes the letters; it is baseline to baseline, not only the gap."}
+      {t:"11-point type with 15 points from one baseline to the next", ok:true, why:"The type size comes first and the leading second. Both are in points."},
+      {t:"11 lines of text in every 15-centimeter column of the printed page", why:"Both numbers are sizes in points. Neither of them counts lines."},
+      {t:"Type between 11 and 15 points", why:"The numbers aren’t a range. The type is 11 points, and the leading is 15 points."},
+      {t:"11-point type with a 15-point gap between lines", why:"Leading goes from baseline to baseline, so the 15 points include the letters as well as the gap."}
     ]},
     {id:"d1u6-l2-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 130"><path class="d-soft" d="M20 46 H300 M20 96 H300" stroke-width="1.5" stroke-dasharray="5 4"/><text x="24" y="46">Space between lines</text><text x="24" y="96">is called leading.</text><path class="d-ink" d="M232 46 V96" stroke-width="2"/><path class="d-ink" d="M226 46 H238 M226 96 H238" stroke-width="2"/><text x="246" y="76" font-weight="bold">A</text><path class="d-ink" d="M292 52 V82" stroke-width="2"/><path class="d-ink" d="M286 52 H298 M286 82 H298" stroke-width="2"/><text x="306" y="72" font-weight="bold">B</text><text class="s" x="24" y="120">dashed lines: baselines</text></svg>', alt:"Two lines of text with dashed baselines. Bracket A spans from the first baseline to the second baseline. Bracket B spans only the empty gap between the bottom of the first line and the top of the second.", q:"Which bracket shows the leading?", options:[
-      {t:"A", ok:true, why:"Leading is measured from baseline to baseline."},
-      {t:"B", why:"B is only the empty gap. Leading includes the letters too."}
+      {t:"A", ok:true, why:"Bracket A goes from one baseline to the next, and that distance is the leading."},
+      {t:"B", why:"Bracket B shows only the empty gap. Leading includes the letters too."}
     ]},
-    {id:"d1u6-l2-x3", after:1, type:"number", q:"Body text is 16 px with a line height of 1.5. What is the distance from one baseline to the next, in pixels?", answer:24, tol:0, unit:"px", why:"16 × 1.5 = 24 px.", wrongs:[{v:17.5, tol:0, why:"You added 1.5 px. A line height of 1.5 multiplies the size: 16 × 1.5."},{v:8, tol:0, why:"That is the extra space only (24 − 16). Leading is baseline to baseline: 24 px."}]},
+    {id:"d1u6-l2-x3", after:1, type:"number", q:"Body text is 16 px with a line height of 1.5. What is the distance from one baseline to the next, in pixels?", answer:24, tol:0, unit:"px", why:"Multiply the text size by the line height: 16 × 1.5 = 24 px.", wrongs:[{v:17.5, tol:0, why:"You added 1.5 px. A line height of 1.5 means that you multiply the size: 16 × 1.5."},{v:8, tol:0, why:"8 px is only the extra space (24 − 16). Leading goes from baseline to baseline, so it’s 24 px."}]},
     {id:"d1u6-l2-x4", after:1, type:"mcq", q:"What did the 2016 study by Rello and colleagues find about line spacing on screen?", options:[
-      {t:"It mattered less than font size, but the most extreme settings went with poorer understanding", ok:true, why:"Size had a clear effect; spacing mattered at the extremes."},
-      {t:"Double spacing made people read twice as fast", why:"No setting doubled reading speed."},
-      {t:"Line spacing was the most important setting of all, much more important than the size of the font itself", why:"Font size had the clearer effect."},
-      {t:"Any line spacing works equally well", why:"The most extreme settings were linked to poorer comprehension."}
+      {t:"It mattered less than font size, but the most extreme settings went with poorer understanding", ok:true, why:"Font size had a clear effect in this study. Line spacing mattered mainly at the extremes."},
+      {t:"Double spacing made people read twice as fast", why:"None of the settings made people read twice as fast."},
+      {t:"Line spacing was the most important setting of all, much more important than the size of the font itself", why:"The study found a clearer effect for font size than for line spacing."},
+      {t:"Any line spacing works equally well", why:"With the most extreme settings, people understood the text less well."}
     ]},
     {id:"d1u6-l2-x5", after:2, type:"sort", q:"Does each one usually need **more** or **less** leading than ordinary body text?", buckets:["More leading","Less leading"], items:[
-      {t:"Body text in very long lines", b:0, why:"The eye needs help finding the next line."},
-      {t:"A two-line headline at 48 px", b:1, why:"Big type looks gappy with body-text leading."},
-      {t:"A paragraph in Hindi, written in Devanagari", b:0, why:"Marks above and below the letters need room."},
-      {t:"A short heading in capitals", b:1, why:"Capitals have no descenders, so gaps already look bigger."},
-      {t:"A typeface with very tall small letters", b:0, why:"Tall small letters fill more of each line."}
+      {t:"Body text in very long lines", b:0, why:"After a very long line, your eye has a long way back, and more space helps it find the next line."},
+      {t:"A two-line headline at 48 px", b:1, why:"If a big headline has the leading of body text, the gap between its lines looks too large."},
+      {t:"A paragraph in Hindi, written in Devanagari", b:0, why:"Hindi has marks above and below the letters, and they need room."},
+      {t:"A short heading in capitals", b:1, why:"Capitals don’t have parts that hang below the line, so the gaps already look bigger."},
+      {t:"A typeface with very tall small letters", b:0, why:"Tall small letters fill more of each line, so the lines look crowded without extra space."}
     ]},
     {id:"d1u6-l2-x6", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-softf" x="22" y="12" width="56" height="5"/><rect class="d-softf" x="10" y="22" width="68" height="5"/><rect class="d-softf" x="10" y="32" width="40" height="5"/><rect class="d-softf" x="22" y="42" width="56" height="5"/><rect class="d-softf" x="10" y="52" width="68" height="5"/><rect class="d-softf" x="10" y="62" width="30" height="5"/><rect class="d-softf" x="148" y="12" width="56" height="5"/><rect class="d-softf" x="136" y="22" width="68" height="5"/><rect class="d-softf" x="136" y="32" width="40" height="5"/><rect class="d-softf" x="148" y="50" width="56" height="5"/><rect class="d-softf" x="136" y="60" width="68" height="5"/><rect class="d-softf" x="136" y="70" width="30" height="5"/><rect class="d-softf" x="262" y="12" width="68" height="5"/><rect class="d-softf" x="262" y="22" width="68" height="5"/><rect class="d-softf" x="262" y="32" width="40" height="5"/><rect class="d-softf" x="262" y="50" width="68" height="5"/><rect class="d-softf" x="262" y="60" width="68" height="5"/><rect class="d-softf" x="262" y="70" width="30" height="5"/><text x="44" y="108" text-anchor="middle" font-weight="bold">B</text><text x="170" y="108" text-anchor="middle" font-weight="bold">A</text><text x="296" y="108" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three sketches of two paragraphs. B: indented first lines, no gap. A: indented first lines and a gap between the paragraphs. C: no indent, a gap between the paragraphs.", q:"Which one uses a paragraph signal twice?", options:[
-      {t:"A", ok:true, why:"A has an indent and a gap. One signal is enough."},
-      {t:"B", why:"B uses only an indent. That is enough."},
-      {t:"C", why:"C uses only a gap. That is enough."}
+      {t:"A", ok:true, why:"A has an indent and a gap between the paragraphs. One of them is enough."},
+      {t:"B", why:"B uses only an indent to show a new paragraph, and that’s enough."},
+      {t:"C", why:"C uses only a gap to show a new paragraph, and that’s enough."}
     ]},
     {id:"d1u6-l2-x7", after:5, type:"mcq", q:"A report indents every paragraph, including the first one right after each heading. What should change?", options:[
-      {t:"Start the first paragraph after a heading at the margin", ok:true, why:"The heading already separates it; an indent there adds nothing."},
-      {t:"Remove all indents and also all space between paragraphs", why:"Then the paragraph breaks become hard to see."},
-      {t:"Make the indent much deeper, about half the column", why:"A very deep indent leaves a hole; about one em is common."},
-      {t:"Add an empty line after every paragraph as well as the indents", why:"Then there are two signals for one break."}
+      {t:"Start the first paragraph after a heading at the margin", ok:true, why:"The heading already shows that a new part starts, so the first paragraph doesn’t need an indent."},
+      {t:"Remove all indents and also all space between paragraphs", why:"Without indents or space, readers can hardly see where a new paragraph starts."},
+      {t:"Make the indent much deeper, about half the column", why:"A very deep indent leaves a hole in the text. Designers often use about one em."},
+      {t:"Add an empty line after every paragraph as well as the indents", why:"Every new paragraph would have two signals, and one is enough."}
     ]},
     {id:"d1u6-l2-x8", after:8, type:"mcq", q:"On an article page, the headline is set at 26 pt with a line height of 1.6. What will readers most likely notice?", options:[
-      {t:"The headline’s lines look like separate items", ok:true, why:"Big type with body-text leading falls apart."},
-      {t:"Nothing: 1.6 suits every size of text, from captions to headlines", why:"Large type needs a smaller multiple, about 1.0–1.2."},
-      {t:"The headline looks smaller", why:"Leading doesn’t change the letter size."},
-      {t:"The lines overlap", why:"Overlap comes from leading that is too small, below about 1.0."}
+      {t:"The headline’s lines look like separate items", ok:true, why:"Big type with the leading of body text falls apart, because the gap between the lines is so large."},
+      {t:"Nothing: 1.6 suits every size of text, from captions to headlines", why:"1.6 is too much for a headline. Large type needs a smaller multiple, about 1.0–1.2."},
+      {t:"The headline looks smaller", why:"Leading changes the space between the lines, but the letters stay the same size."},
+      {t:"The lines overlap", why:"Lines overlap when the leading is too small, below about 1.0. Here it’s 1.6."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -541,47 +541,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l3-x1", after:0, type:"mcq", q:"Why do typographers count line length in characters instead of centimeters?", options:[
-      {t:"Because the same width holds many more characters of small type than of big type", ok:true, why:"What the eye deals with is the number of characters on a line."},
-      {t:"Because a centimeter is too large a unit to measure a line of type with any accuracy", why:"Centimeters can be measured precisely; the reason is about reading."},
-      {t:"Because screens can’t measure centimeters", why:"The reason is the same for print and screens."},
-      {t:"Because the number of characters on a line never changes", why:"It changes with size, typeface and width."}
+      {t:"Because the same width holds many more characters of small type than of big type", ok:true, why:"Your eye has to deal with the number of characters on a line, and that number depends on the type size."},
+      {t:"Because a centimeter is too large a unit to measure a line of type with any accuracy", why:"You can measure centimeters very accurately. Typographers have a different reason, and it’s about reading."},
+      {t:"Because screens can’t measure centimeters", why:"Typographers count characters in print as well as on screens, so it isn’t about what screens can measure."},
+      {t:"Because the number of characters on a line never changes", why:"The number of characters does change. It depends on the size, the typeface and the width."}
     ]},
     {id:"d1u6-l3-x2", after:1, type:"mcq", q:"What did Bringhurst recommend for body text in a single column?", options:[
-      {t:"About 45 to 75 characters, with 66 as an ideal", ok:true, why:"That is his widely quoted guideline."},
-      {t:"Exactly 66 characters, or the text becomes much slower to read", why:"He gave a range, and research doesn’t show such a sharp limit."},
-      {t:"As many characters as fit on the page", why:"He warned against very long lines."},
-      {t:"25 to 35 characters", why:"That is very short; he suggested 40–50 even for multi-column text."}
+      {t:"About 45 to 75 characters, with 66 as an ideal", ok:true, why:"Bringhurst’s guideline of 45 to 75 characters is quoted very often."},
+      {t:"Exactly 66 characters, or the text becomes much slower to read", why:"Bringhurst gave a range, and research doesn’t show a sharp limit like this."},
+      {t:"As many characters as fit on the page", why:"Bringhurst warned designers about very long lines."},
+      {t:"25 to 35 characters", why:"25 to 35 characters is very short. Even for text in several columns, he suggested 40–50."}
     ]},
     {id:"d1u6-l3-x3", after:2, type:"mcq", q:"Which statement matches the research Mary Dyson reviewed in 2004?", options:[
-      {t:"Long lines were often read faster, but readers preferred medium lines", ok:true, why:"Speed and preference pointed in different directions."},
-      {t:"Lines of exactly 66 characters were always read the fastest", why:"No study found a special speed at 66."},
-      {t:"Very short lines of 25 characters were read fastest and liked most by readers", why:"25-character lines were slower than 100-character lines in Dyson and Kipping’s study."},
-      {t:"Line length has no effect on reading at all", why:"Studies found effects on speed, understanding and preference."}
+      {t:"Long lines were often read faster, but readers preferred medium lines", ok:true, why:"The lines that people read fastest weren’t always the ones they liked best."},
+      {t:"Lines of exactly 66 characters were always read the fastest", why:"No study found that 66 characters has a special effect on speed."},
+      {t:"Very short lines of 25 characters were read fastest and liked most by readers", why:"In Dyson and Kipping’s study, people read 25-character lines more slowly than 100-character lines."},
+      {t:"Line length has no effect on reading at all", why:"The studies found that line length affects speed, understanding and what readers prefer."}
     ]},
     {id:"d1u6-l3-x4", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-softf" x="10" y="14" width="40" height="5"/><rect class="d-softf" x="10" y="24" width="36" height="5"/><rect class="d-softf" x="10" y="34" width="40" height="5"/><rect class="d-softf" x="10" y="44" width="30" height="5"/><rect class="d-softf" x="10" y="54" width="40" height="5"/><rect class="d-softf" x="78" y="14" width="96" height="5"/><rect class="d-softf" x="78" y="24" width="92" height="5"/><rect class="d-softf" x="78" y="34" width="96" height="5"/><rect class="d-softf" x="78" y="44" width="70" height="5"/><rect class="d-softf" x="196" y="14" width="136" height="5"/><rect class="d-softf" x="196" y="24" width="136" height="5"/><rect class="d-softf" x="196" y="34" width="100" height="5"/><text x="30" y="96" text-anchor="middle" font-weight="bold">A</text><text class="s" x="30" y="112" text-anchor="middle">20</text><text x="126" y="96" text-anchor="middle" font-weight="bold">B</text><text class="s" x="126" y="112" text-anchor="middle">60</text><text x="264" y="96" text-anchor="middle" font-weight="bold">C</text><text class="s" x="264" y="112" text-anchor="middle">120</text></svg>', alt:"Three text columns at the same size: A with about 20 characters per line, B with about 60, C with about 120.", q:"Which column is inside the 45–75 guideline for body text?", options:[
-      {t:"A", why:"About 20 characters is far too short: too many jumps."},
-      {t:"B", ok:true, why:"About 60 characters is inside the comfortable range."},
-      {t:"C", why:"About 120 characters is too long; the eye loses its place."}
+      {t:"A", why:"About 20 characters is far too short. The eye has to jump to a new line all the time."},
+      {t:"B", ok:true, why:"Column B has about 60 characters per line, which is comfortable to read."},
+      {t:"C", why:"About 120 characters is too long, so the eye loses its place on the way back."}
     ]},
     {id:"d1u6-l3-x5", after:4, type:"mcq", q:"A column shows about 62 characters per line at 18 px. You change only the size to 24 px. What happens?", options:[
-      {t:"The line holds fewer characters, so the measure gets shorter", ok:true, why:"Bigger letters take more room, so fewer fit in the same width."},
-      {t:"Nothing: the column width hasn’t changed, so the measure stays at 62", why:"The measure is counted in characters, and fewer fit now."},
-      {t:"The line holds more characters", why:"Bigger letters fit fewer in the same width."},
-      {t:"The line height changes to match the new size", why:"Line height is a separate setting."}
+      {t:"The line holds fewer characters, so the measure gets shorter", ok:true, why:"Bigger letters need more room, so fewer of them fit into the same width."},
+      {t:"Nothing: the column width hasn’t changed, so the measure stays at 62", why:"The measure is counted in characters. The column is as wide as before, but fewer characters fit on a line."},
+      {t:"The line holds more characters", why:"Bigger letters take up more room, so you can’t fit more of them into the same width."},
+      {t:"The line height changes to match the new size", why:"Line height is a separate setting, and you changed only the size."}
     ]},
     {id:"d1u6-l3-x6", after:5, type:"mcq", q:"An article on a phone held upright shows about 38 characters per line at 17 px. What should the designer do?", options:[
-      {t:"Keep it: short lines are normal on narrow screens", ok:true, why:"Don’t shrink text to reach 45 on a phone. A comfortable size comes first."},
-      {t:"Make the text 12 px so that more characters fit on each line of the screen", why:"Small text on a phone hurts reading more than a short measure."},
-      {t:"Split the text into two columns", why:"Two columns on a narrow phone make lines even shorter."},
-      {t:"Turn the text sideways", why:"Readers shouldn’t have to rotate the phone to read."}
+      {t:"Keep it: short lines are normal on narrow screens", ok:true, why:"A comfortable text size comes first on a phone. Don’t make the text smaller just to reach 45 characters."},
+      {t:"Make the text 12 px so that more characters fit on each line of the screen", why:"Small text on a phone makes reading harder than short lines do."},
+      {t:"Split the text into two columns", why:"A phone is narrow, so two columns would make the lines even shorter."},
+      {t:"Turn the text sideways", why:"Readers shouldn’t have to turn their phone to read an article."}
     ]},
-    {id:"d1u6-l3-x7", after:6, type:"number", q:"Using the rough rule from this lesson (average character ≈ half the font size), how wide should a column of 18 px text be for about 60 characters per line?", answer:540, tol:20, unit:"px", why:"Half of 18 is 9 px per character, and 60 × 9 = 540 px.", wrongs:[{v:1080, tol:20, why:"You used the full font size per character. The rough rule is about half: 9 px."},{v:270, tol:20, why:"You halved twice. 60 characters × 9 px = 540 px."}]},
+    {id:"d1u6-l3-x7", after:6, type:"number", q:"Using the rough rule from this lesson (average character ≈ half the font size), how wide should a column of 18 px text be for about 60 characters per line?", answer:540, tol:20, unit:"px", why:"Half of 18 is 9 px per character, and 60 × 9 = 540 px.", wrongs:[{v:1080, tol:20, why:"You used the full font size for each character. By the rough rule it’s about half, so 9 px."},{v:270, tol:20, why:"You halved twice. One character is about 9 px wide, and 60 characters × 9 px = 540 px."}]},
     {id:"d1u6-l3-x8", after:9, type:"sort", q:"Is each layout likely to give a comfortable measure for body text?", buckets:["Comfortable","Too long or too short"], items:[
-      {t:"An A4 page with body text at 10.5 pt in one column across the full width", b:1, why:"That is about 95 characters or more."},
-      {t:"An A4 page with two columns of 10.5 pt body text", b:0, why:"It gives about 45 characters per column."},
-      {t:"A website that limits its text column to about 520 px at 16 px", b:0, why:"It gives about 65 characters per line."},
-      {t:"A text column 120 px wide beside a picture, at 16 px", b:1, why:"It gives about 15 characters per line, which is far too short."},
-      {t:"A novel page with about 60 characters per line", b:0, why:"That is inside the comfortable range."}
+      {t:"An A4 page with body text at 10.5 pt in one column across the full width", b:1, why:"One line would have about 95 characters or more."},
+      {t:"An A4 page with two columns of 10.5 pt body text", b:0, why:"Each column has about 45 characters per line."},
+      {t:"A website that limits its text column to about 520 px at 16 px", b:0, why:"Each line has about 65 characters."},
+      {t:"A text column 120 px wide beside a picture, at 16 px", b:1, why:"Each line has only about 15 characters, which is far too short."},
+      {t:"A novel page with about 60 characters per line", b:0, why:"About 60 characters per line is in the comfortable range."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -703,41 +703,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l4-x1", after:0, type:"match", q:"Match each change to its name.", pairs:[
-      ["Adding the same space between all the letters in a heading","Tracking","Tracking changes every pair in a range."],
-      ["Moving the V a little closer to the A in “AVENUE”","Kerning","Kerning changes one pair."],
-      ["The font’s built-in list of pairs that need special spacing","Kerning pairs","Type designers make this list."],
-      ["The gap between two words","Word spacing","It is a separate setting from letter spacing."]
+      ["Adding the same space between all the letters in a heading","Tracking","Tracking changes the space between all the letters in a piece of text."],
+      ["Moving the V a little closer to the A in “AVENUE”","Kerning","Kerning changes the space between one pair of letters, like the A and the V here."],
+      ["The font’s built-in list of pairs that need special spacing","Kerning pairs","The type designer makes this list, and it comes with the font."],
+      ["The gap between two words","Word spacing","You can change the space between words without changing the space between letters."]
     ]},
-    {id:"d1u6-l4-x2", after:1, type:"number", q:"A heading is 40 px with tracking +50. How many pixels of extra space does each letter get?", answer:2, tol:0, unit:"px", why:"+50 means 50/1000 em = 0.05 em. 0.05 × 40 = 2 px.", wrongs:[{v:50, tol:0, why:"Tracking is in thousandths of an em, not pixels."},{v:20, tol:0, why:"+50 is 0.05 em, not 0.5 em. 0.05 × 40 = 2."}]},
+    {id:"d1u6-l4-x2", after:1, type:"number", q:"A heading is 40 px with tracking +50. How many pixels of extra space does each letter get?", answer:2, tol:0, unit:"px", why:"+50 means 50/1000 em, which is 0.05 em. So each letter gets 0.05 × 40 = 2 px.", wrongs:[{v:50, tol:0, why:"Tracking isn’t measured in pixels. It’s measured in thousandths of an em."},{v:20, tol:0, why:"You used 0.5 em, but +50 is only 0.05 em. So it’s 0.05 × 40 = 2."}]},
     {id:"d1u6-l4-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="20" font-weight="bold">A</text><text transform="translate(40 30) scale(1.4)" font-weight="bold">EXIT ONLY</text><text x="10" y="80" font-weight="bold">B</text><text transform="translate(40 90) scale(1.4)" font-weight="bold" letter-spacing="1.2">EXIT ONLY</text></svg>', alt:"The words EXIT ONLY in bold capitals, twice. A is tracked at 0 and looks crowded. B has a little extra tracking and looks even.", q:"Which version follows the usual advice for text in capitals?", options:[
-      {t:"A", why:"Capitals with no tracking look crowded."},
-      {t:"B", ok:true, why:"A little tracking, about 5–12%, helps words in capitals."}
+      {t:"A", why:"Without tracking, the capitals look crowded."},
+      {t:"B", ok:true, why:"A little tracking, about 5–12%, makes words in capitals easier to read."}
     ]},
     {id:"d1u6-l4-x4", after:2, type:"sort", q:"Where should tracking usually go?", buckets:["Add a little","Leave at 0","Take a little away"], items:[
-      {t:"A label in capitals", b:0, why:"Capitals crowd each other."},
-      {t:"Paragraphs of lowercase body text", b:1, why:"The type designer spaced it for reading."},
-      {t:"A 96 px headline in lowercase", b:2, why:"Big type often looks loose."},
-      {t:"A tiny 7 pt label", b:0, why:"Very small text can use a little more space."},
-      {t:"A paragraph in Arabic", b:1, why:"Tracking breaks the joins between letters."}
+      {t:"A label in capitals", b:0, why:"Capitals look crowded when they stand so close together."},
+      {t:"Paragraphs of lowercase body text", b:1, why:"The type designer already spaced lowercase letters for comfortable reading."},
+      {t:"A 96 px headline in lowercase", b:2, why:"At a big size, the space between letters often looks too loose."},
+      {t:"A tiny 7 pt label", b:0, why:"Very small text is easier to read with a little more space between the letters."},
+      {t:"A paragraph in Arabic", b:1, why:"Arabic letters are joined, and tracking breaks those joins."}
     ]},
     {id:"d1u6-l4-x5", after:2, type:"mcq", q:"A volunteer tracks a paragraph of body text to +150 so that it fills a box. What is the main problem?", options:[
-      {t:"Words fall apart and reading slows down", ok:true, why:"Wide tracking on body text breaks the shapes of words."},
-      {t:"There is no problem: tracking is always invisible to readers", why:"Readers notice wide tracking quickly, even if they can’t name it."},
-      {t:"The letters get bigger", why:"Tracking changes spacing, not size."},
-      {t:"The line height changes", why:"Tracking is horizontal only."}
+      {t:"Words fall apart and reading slows down", ok:true, why:"When body text has a lot of tracking, the letters no longer look like whole words."},
+      {t:"There is no problem: tracking is always invisible to readers", why:"Readers notice wide tracking quickly, even if they can’t say what’s wrong."},
+      {t:"The letters get bigger", why:"Tracking changes the space between the letters. The letters stay the same size."},
+      {t:"The line height changes", why:"Tracking only changes the space from left to right, so the line height stays the same."}
     ]},
     {id:"d1u6-l4-x6", after:5, type:"mcq", q:"Why does kerning by eye aim at an even **area** of space instead of equal distances?", options:[
-      {t:"Because round, straight and diagonal letters hold different amounts of air at the same distance", ok:true, why:"Equal distances look uneven; even areas look even."},
-      {t:"Because measuring distances between letters needs special software that most designers don’t have", why:"The reason is how the eye sees, not the tools."},
-      {t:"Because every pair of letters should touch", why:"Kerning makes space even; it doesn’t close it."},
-      {t:"Because the eye can’t see the space between letters at all", why:"The eye sees it as areas of light."}
+      {t:"Because round, straight and diagonal letters hold different amounts of air at the same distance", ok:true, why:"If the distances are equal, the word still looks uneven. If the areas of space are even, the word looks even."},
+      {t:"Because measuring distances between letters needs special software that most designers don’t have", why:"Designers aim for even areas because of how our eyes see, not because of their tools."},
+      {t:"Because every pair of letters should touch", why:"Kerning makes the space look even. The letters don’t need to touch."},
+      {t:"Because the eye can’t see the space between letters at all", why:"The eye does see that space. It sees areas of light between the letters."}
     ]},
-    {id:"d1u6-l4-x7", after:5, type:"spot", q:"Tap the letter pairs that usually need kerning in a big headline.", ask:"needs kerning", parts:["The headline reads ", {t:"AV", flag:true, why:"Diagonals leave a triangle of air."}, " ", {t:"NH", flag:false, why:"Two straight sides space evenly."}, " ", {t:"To", flag:true, why:"The bar of the T leaves space under it."}, " ", {t:"MN", flag:false, why:"Straight stems space well."}, " ", {t:"LT", flag:true, why:"Both letters leave open space between them."}, " ", {t:"HI", flag:false, why:"Straight sides need no special pair."}]},
+    {id:"d1u6-l4-x7", after:5, type:"spot", q:"Tap the letter pairs that usually need kerning in a big headline.", ask:"needs kerning", parts:["The headline reads ", {t:"AV", flag:true, why:"The slanted sides of A and V leave a triangle of empty space between them."}, " ", {t:"NH", flag:false, why:"N and H both have straight sides, so the space between them already looks even."}, " ", {t:"To", flag:true, why:"The bar of the T sticks out over the o and leaves empty space under it."}, " ", {t:"MN", flag:false, why:"M and N both have straight sides here, so the space between them looks fine."}, " ", {t:"LT", flag:true, why:"The L is open at the top and the T is open at the bottom, so there’s a lot of space between them."}, " ", {t:"HI", flag:false, why:"H and I have straight sides, so you don’t need to change the space between them."}]},
     {id:"d1u6-l4-x8", after:8, type:"mcq", q:"A poster label in capitals is tracked at +300. People read “S U M M E R  F A I R” as separate letters. What is the best fix?", options:[
-      {t:"Reduce the tracking until the gap between words is clearly bigger than the gaps between letters", ok:true, why:"Word gaps must stay bigger, or words fall apart."},
-      {t:"Make the gap between the two words even smaller than the gaps between the letters inside each word", why:"Then the two words run together."},
-      {t:"Turn off kerning", why:"Kerning affects pairs; the problem is the very wide tracking."},
-      {t:"Use lowercase but keep +300", why:"Wide tracking breaks lowercase words even more."}
+      {t:"Reduce the tracking until the gap between words is clearly bigger than the gaps between letters", ok:true, why:"The gap between words must stay bigger than the gaps between letters, or people can’t see where a word ends."},
+      {t:"Make the gap between the two words even smaller than the gaps between the letters inside each word", why:"If the gap between the words is that small, the two words run together."},
+      {t:"Turn off kerning", why:"Kerning only changes single pairs of letters. The whole label has too much tracking."},
+      {t:"Use lowercase but keep +300", why:"Wide tracking breaks up lowercase words even more."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -867,51 +867,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l5-x1", after:0, type:"match", q:"Match each alignment to its edges.", pairs:[
-      ["Flush left","Straight left edge, ragged right","Lines start on one edge."],
-      ["Flush right","Straight right edge, ragged left","Lines end on one edge."],
-      ["Centered","Both edges ragged","Each line is centered on the middle."],
-      ["Justified","Both edges straight","Word spaces stretch to fill each line."]
+      ["Flush left","Straight left edge, ragged right","Every line starts at the same edge on the left."],
+      ["Flush right","Straight right edge, ragged left","Every line ends at the same edge on the right."],
+      ["Centered","Both edges ragged","Every line has its middle in the same place, so both edges are uneven."],
+      ["Justified","Both edges straight","The spaces between words stretch until each line fills the full width."]
     ]},
     {id:"d1u6-l5-x2", after:1, type:"mcq", q:"Why is flush left usually best for body text in English?", options:[
-      {t:"Readers return to the left edge after each line, so a straight edge helps them", ok:true, why:"The eye finds the start of each line quickly."},
-      {t:"Because flush left uses less paper", why:"All alignments use about the same space."},
-      {t:"Because computers can’t justify English text well", why:"They can; the reason is about reading."},
-      {t:"Because centered text is not allowed in official documents in most English-speaking countries", why:"It is allowed; it just reads slowly in long texts."}
+      {t:"Readers return to the left edge after each line, so a straight edge helps them", ok:true, why:"The start of the next line is always in the same place, so the eye finds it quickly."},
+      {t:"Because flush left uses less paper", why:"Every alignment uses about the same amount of space on the paper."},
+      {t:"Because computers can’t justify English text well", why:"Computers can justify English text. Flush left is usually better because it’s easier to read."},
+      {t:"Because centered text is not allowed in official documents in most English-speaking countries", why:"Centered text is allowed. In long texts, though, people read it slowly."}
     ]},
     {id:"d1u6-l5-x3", after:1, type:"sort", q:"Which alignment suits each job best?", buckets:["Flush left","Centered","Flush right"], items:[
-      {t:"A three-page report in English", b:0, why:"Long text needs a straight starting edge."},
-      {t:"A wedding invitation of six short lines", b:1, why:"Short, formal texts can be centered."},
-      {t:"A caption placed to the left of a photo, against the photo’s edge", b:2, why:"Flush right lines it up with the photo."},
-      {t:"A long paragraph in Hebrew", b:2, why:"Hebrew is read right to left, so the straight edge is on the right."},
-      {t:"A bulleted list of instructions in English", b:0, why:"Lists need a clear starting edge."}
+      {t:"A three-page report in English", b:0, why:"In a long text, readers need a straight edge where every line starts."},
+      {t:"A wedding invitation of six short lines", b:1, why:"Short, formal texts like an invitation look good centered."},
+      {t:"A caption placed to the left of a photo, against the photo’s edge", b:2, why:"With flush right, the straight edge of the caption lines up with the edge of the photo."},
+      {t:"A long paragraph in Hebrew", b:2, why:"Hebrew is read from right to left, so its lines need a straight edge on the right."},
+      {t:"A bulleted list of instructions in English", b:0, why:"Readers can find each item in a list more easily when all of them start at the same edge."}
     ]},
     {id:"d1u6-l5-x4", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 112"><rect class="d-softf" x="10" y="12" width="140" height="6"/><rect class="d-softf" x="10" y="24" width="132" height="6"/><rect class="d-softf" x="10" y="36" width="48" height="6"/><rect class="d-softf" x="10" y="48" width="138" height="6"/><rect class="d-softf" x="10" y="60" width="70" height="6"/><rect class="d-softf" x="190" y="12" width="138" height="6"/><rect class="d-softf" x="190" y="24" width="126" height="6"/><rect class="d-softf" x="190" y="36" width="132" height="6"/><rect class="d-softf" x="190" y="48" width="118" height="6"/><rect class="d-softf" x="190" y="60" width="74" height="6"/><text x="80" y="98" text-anchor="middle" font-weight="bold">B</text><text x="259" y="98" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two flush left paragraphs drawn as bars. In B, the third line is very short, making a deep hole in the right edge. In A, the line lengths vary only a little.", q:"Which paragraph has the better rag?", options:[
-      {t:"A", ok:true, why:"The lines go gently in and out."},
-      {t:"B", why:"The very short third line makes a hole that pulls the eye."}
+      {t:"A", ok:true, why:"In A, the line ends go gently in and out, so no line stands out."},
+      {t:"B", why:"The third line in B is so short that it leaves a hole, and your eye goes straight to it."}
     ]},
     {id:"d1u6-l5-x5", after:5, type:"mcq", q:"A newsletter uses justified text in very narrow columns, and readers see white paths running down the text. What is the best fix?", options:[
-      {t:"Set the columns flush left, or make them wider and turn on hyphenation", ok:true, why:"Rivers come from stretched word spaces in short lines."},
-      {t:"Add more tracking to every line", why:"Wider letter spacing makes the gaps worse, not better."},
-      {t:"Make the line height much tighter, so that the lines and the gaps between words almost touch", why:"Tighter lines don’t remove the stretched word spaces."},
-      {t:"Use bold text", why:"Bold doesn’t change the spacing problem."}
+      {t:"Set the columns flush left, or make them wider and turn on hyphenation", ok:true, why:"White paths appear when the spaces between words are stretched to fill short lines."},
+      {t:"Add more tracking to every line", why:"More space between the letters makes the gaps worse."},
+      {t:"Make the line height much tighter, so that the lines and the gaps between words almost touch", why:"If you move the lines closer together, the spaces between the words are still stretched."},
+      {t:"Use bold text", why:"Bold text would still have the same stretched spaces between the words."}
     ]},
     {id:"d1u6-l5-x6", after:6, type:"mcq", q:"Which headline break is best?", options:[
-      {t:"Night walks for / families in the / old town", why:"Each line splits a phrase."},
-      {t:"Night walks / for families / in the old town", ok:true, why:"Each line is one phrase."},
-      {t:"Night / walks for families in the old / town", why:"The lines are very uneven, and they split phrases."},
-      {t:"Night walks for families in / the old town", why:"The first line ends on the small word “in”."}
+      {t:"Night walks for / families in the / old town", why:"Every line break here splits words that belong together, such as “the” and “old town”."},
+      {t:"Night walks / for families / in the old town", ok:true, why:"Each line is one phrase, so people can read the headline easily."},
+      {t:"Night / walks for families in the old / town", why:"The lines have very different lengths, and the breaks split phrases."},
+      {t:"Night walks for families in / the old town", why:"The first line ends with the small word “in”, which belongs to “the old town”."}
     ]},
     {id:"d1u6-l5-x7", after:6, type:"mcq", q:"In a magazine, the last line of a paragraph appears alone at the top of the next column. What is this problem often called?", options:[
-      {t:"A widow", ok:true, why:"Many books call this a widow; some swap the names."},
-      {t:"A river", why:"A river is a white path of word gaps inside a paragraph."},
-      {t:"A kerning pair", why:"Kerning pairs are about two letters."},
+      {t:"A widow", ok:true, why:"Many books call this a widow, but some use the name for a different problem."},
+      {t:"A river", why:"A river is a white path of gaps between words inside a paragraph."},
+      {t:"A kerning pair", why:"A kerning pair is two letters that need special spacing."},
       {t:"A rag", why:"The rag is the uneven edge of a paragraph."}
     ]},
     {id:"d1u6-l5-x8", after:8, type:"mcq", q:"A poster designer fixes a bad rag in a long paragraph by pressing Enter in the middle of three lines. Why is this risky?", options:[
-      {t:"If the text, size or screen changes, those forced breaks land in the wrong places", ok:true, why:"Forced breaks in body text don’t move with the text."},
-      {t:"Pressing Enter in the middle of a line deletes the next word in the paragraph without warning", why:"Enter adds a line break; it doesn’t delete text."},
-      {t:"There is no risk: forced breaks always look good", why:"They break badly as soon as anything changes."},
-      {t:"Enter changes the alignment to centered", why:"It doesn’t change alignment."}
+      {t:"If the text, size or screen changes, those forced breaks land in the wrong places", ok:true, why:"The forced breaks stay where they are when the text around them moves."},
+      {t:"Pressing Enter in the middle of a line deletes the next word in the paragraph without warning", why:"Pressing Enter adds a line break. It doesn’t delete any text."},
+      {t:"There is no risk: forced breaks always look good", why:"Forced breaks look wrong as soon as the text, the size or the screen changes."},
+      {t:"Enter changes the alignment to centered", why:"Pressing Enter doesn’t change the alignment."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1030,49 +1030,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l6-x1", after:0, type:"mcq", q:"A subheading is set 1 px bigger than the body text and in the same weight. What is the problem?", options:[
-      {t:"The step is too small to see, so readers can’t tell it is a heading", ok:true, why:"Levels need clear, visible differences."},
-      {t:"Subheadings should always be smaller than the body text", why:"Subheadings are usually the same size or bigger, with more weight."},
-      {t:"There is no problem: any difference in size makes a new level that readers notice", why:"Tiny differences look like mistakes, not levels."},
-      {t:"It should be underlined", why:"Underlines mean links on screens; bold is clearer."}
+      {t:"The step is too small to see, so readers can’t tell it is a heading", ok:true, why:"Readers need to see a clear difference between a heading and the body text."},
+      {t:"Subheadings should always be smaller than the body text", why:"Subheadings are usually the same size as the body text or bigger, and they’re heavier."},
+      {t:"There is no problem: any difference in size makes a new level that readers notice", why:"If the difference is tiny, it looks like a mistake and not like a new level."},
+      {t:"It should be underlined", why:"On a screen, underlined text looks like a link. Bold is clearer."}
     ]},
     {id:"d1u6-l6-x2", after:1, type:"match", q:"Match each part of an article to its job.", pairs:[
-      ["Kicker","Names the section or topic above the headline","It is often set in small tracked capitals."],
-      ["Standfirst","Sums up the story in a sentence or two","It is also called a deck or dek."],
-      ["Byline","Says who wrote it","It is usually small."],
-      ["Subheading","Breaks the body into parts","It is bold, with space above it."]
+      ["Kicker","Names the section or topic above the headline","The kicker is often set in small capitals with some tracking."],
+      ["Standfirst","Sums up the story in a sentence or two","Some people call the standfirst a deck or dek."],
+      ["Byline","Says who wrote it","The byline is usually set in small type."],
+      ["Subheading","Breaks the body into parts","A subheading is bold and has some space above it."]
     ]},
     {id:"d1u6-l6-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="100" height="8"/><rect class="d-inkf" x="20" y="32" width="110" height="7"/><rect class="d-inkf" x="20" y="45" width="90" height="7"/><rect class="d-softf" x="20" y="60" width="128" height="6"/><rect class="d-softf" x="20" y="72" width="128" height="6"/><rect class="d-panel" x="180" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="16" width="128" height="16"/><rect class="d-softf" x="190" y="40" width="110" height="7"/><rect class="d-softf" x="190" y="58" width="128" height="4"/><rect class="d-softf" x="190" y="66" width="128" height="4"/><rect class="d-softf" x="190" y="74" width="90" height="4"/><text x="85" y="124" text-anchor="middle" font-weight="bold">B</text><text x="255" y="124" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two page sketches. B has three dark lines of almost the same size at the top, then body lines. A has one big heavy headline, a medium gray summary line and small body text.", q:"Which page shows the clearer hierarchy?", options:[
-      {t:"A", ok:true, why:"Each level is clearly different: big, medium, small."},
-      {t:"B", why:"Three dark lines of almost the same size compete with each other."}
+      {t:"A", ok:true, why:"In A, you can see three clearly different sizes: big, medium and small."},
+      {t:"B", why:"B has three dark lines of almost the same size, so they compete for your attention."}
     ]},
     {id:"d1u6-l6-x4", after:2, type:"mcq", q:"Why should you avoid underlining words for emphasis on screens?", options:[
-      {t:"Readers expect underlined text to be a link", ok:true, why:"Use bold or italic for emphasis instead."},
-      {t:"Underlines can’t be shown on phones", why:"They can; the problem is what they mean."},
-      {t:"Underlines make letters smaller", why:"Underlines don’t change size."},
-      {t:"WCAG forbids underlines anywhere on a page, including links", why:"WCAG doesn’t forbid underlines; underlined links are common and helpful."}
+      {t:"Readers expect underlined text to be a link", ok:true, why:"People will try to click underlined words. Use bold or italic for emphasis."},
+      {t:"Underlines can’t be shown on phones", why:"Phones can show underlines. The problem is what readers think an underline means."},
+      {t:"Underlines make letters smaller", why:"An underline doesn’t change the size of the letters."},
+      {t:"WCAG forbids underlines anywhere on a page, including links", why:"WCAG doesn’t forbid underlines. Underlined links are common and helpful."}
     ]},
     {id:"d1u6-l6-x5", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 126"><rect class="d-softf" x="10" y="10" width="140" height="5"/><rect class="d-softf" x="10" y="20" width="120" height="5"/><rect class="d-inkf" x="10" y="48" width="80" height="8"/><rect class="d-softf" x="10" y="76" width="140" height="5"/><rect class="d-softf" x="10" y="86" width="130" height="5"/><rect class="d-softf" x="190" y="10" width="140" height="5"/><rect class="d-softf" x="190" y="20" width="120" height="5"/><rect class="d-inkf" x="190" y="50" width="80" height="8"/><rect class="d-softf" x="190" y="64" width="140" height="5"/><rect class="d-softf" x="190" y="74" width="130" height="5"/><text x="80" y="116" text-anchor="middle" font-weight="bold">A</text><text x="260" y="116" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two sketches of a heading between two paragraphs. In A, the heading has the same space above and below. In B, it has a large space above and a small space below.", q:"In which sketch does the heading clearly belong to the paragraph below it?", options:[
-      {t:"A", why:"Equal space makes the heading float between the paragraphs."},
-      {t:"B", ok:true, why:"Less space below ties the heading to its text."}
+      {t:"A", why:"The space above and below the heading is the same, so you can’t tell which paragraph it belongs to."},
+      {t:"B", ok:true, why:"There’s less space below the heading, so it clearly belongs to the text that follows."}
     ]},
     {id:"d1u6-l6-x6", after:5, type:"order", q:"Put these parts of a typical article in order from most to least prominent.", items:[
-      {t:"Headline", why:"It is the biggest, boldest text."},
-      {t:"Standfirst", why:"It is smaller than the headline, but bigger or more striking than the body."},
-      {t:"Subheading", why:"It is bold, but close to body size."},
-      {t:"Body text", why:"It is set at a comfortable, regular size."},
-      {t:"Caption", why:"It is small and often lighter."}
+      {t:"Headline", why:"The headline is the biggest and boldest text on the page."},
+      {t:"Standfirst", why:"The standfirst is smaller than the headline, but bigger or more striking than the body text."},
+      {t:"Subheading", why:"A subheading is bold, but its size is close to the body text."},
+      {t:"Body text", why:"Body text has a regular weight and a comfortable size for reading."},
+      {t:"Caption", why:"A caption is small and often lighter than the body text."}
     ]},
     {id:"d1u6-l6-x7", after:8, type:"mcq", q:"An app screen needs a title, item names, item details and a button, but only three text sizes fit well. How can the designer still show four levels?", options:[
-      {t:"Use weight and color, such as bold names and gray details", ok:true, why:"Weight, color and space add levels without new sizes."},
-      {t:"Add a fourth size that is 1 px different", why:"A 1 px step is too small to see."},
-      {t:"Put everything in capitals so that every line looks equally important", why:"Capitals everywhere remove differences instead of adding them."},
-      {t:"Give up on hierarchy on small screens", why:"Small screens need hierarchy even more."}
+      {t:"Use weight and color, such as bold names and gray details", ok:true, why:"Weight, color and space can show different levels without a new size."},
+      {t:"Add a fourth size that is 1 px different", why:"A step of 1 px is too small for people to see."},
+      {t:"Put everything in capitals so that every line looks equally important", why:"If everything is in capitals, all the lines look the same and there are no levels."},
+      {t:"Give up on hierarchy on small screens", why:"On a small screen, it’s even more important to show people where to look first."}
     ]},
     {id:"d1u6-l6-x8", after:10, type:"mcq", q:"On a booking screen, “Reserve” and “Cancel” look exactly the same. What is the best change?", options:[
-      {t:"Make Reserve a strong button and Cancel a quiet link", ok:true, why:"The main action should stand out; the other stays findable."},
-      {t:"Remove Cancel", why:"People need a way out; just make it less prominent."},
-      {t:"Make Cancel bigger than Reserve", why:"That leads people to the wrong action."},
-      {t:"Make both buttons red and much bigger than the rest of the screen", why:"Two loud buttons still compete."}
+      {t:"Make Reserve a strong button and Cancel a quiet link", ok:true, why:"“Reserve” is what most people want to do, so it should stand out. They can still find “Cancel”."},
+      {t:"Remove Cancel", why:"People need a way out of the booking, so keep “Cancel” and make it less noticeable."},
+      {t:"Make Cancel bigger than Reserve", why:"If “Cancel” is bigger, people may tap the wrong button."},
+      {t:"Make both buttons red and much bigger than the rest of the screen", why:"Two big red buttons still compete with each other."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1225,46 +1225,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l7-x1", after:1, type:"match", q:"Match each mark to its use.", pairs:[
-      ["Hyphen","Joins words, as in “well-known”","It is the shortest mark."],
-      ["En dash","Ranges, as in “pages 10–14”","It means “to”."],
-      ["Em dash","A strong break in a sentence","It is the longest dash."],
-      ["Minus sign","Math, as in “−5 °C”","It is a separate mark from the hyphen."]
+      ["Hyphen","Joins words, as in “well-known”","The hyphen is the shortest of these marks. It joins two words into one."],
+      ["En dash","Ranges, as in “pages 10–14”","In a range, you can read the en dash as “to”."],
+      ["Em dash","A strong break in a sentence","The em dash is the longest dash, so it makes a strong break."],
+      ["Minus sign","Math, as in “−5 °C”","The minus sign and the hyphen are two different marks, even though they look alike."]
     ]},
-    {id:"d1u6-l7-x2", after:2, type:"spot", q:"Tap the marks that are wrong in this printed sign.", ask:"wrong mark", parts:["Open ", {t:"Mon-Fri", flag:true, why:"A range needs an en dash: Mon–Fri."}, ", ", {t:"2–4", flag:false, why:"An en dash in a time range is correct."}, " p.m. · ", {t:"‘90s", flag:true, why:"The apostrophe stands for missing digits, so it takes the closing shape: ’90s."}, " music night · ", {t:"\"Free\"", flag:true, why:"Straight typewriter quotes: printed text needs curly ones, “Free”."}, " entry · ", {t:"Kofi’s", flag:false, why:"A curly apostrophe is correct."}, " band"]},
+    {id:"d1u6-l7-x2", after:2, type:"spot", q:"Tap the marks that are wrong in this printed sign.", ask:"wrong mark", parts:["Open ", {t:"Mon-Fri", flag:true, why:"The days are a range, so you need an en dash: Mon–Fri."}, ", ", {t:"2–4", flag:false, why:"The times are a range, so the en dash is right."}, " p.m. · ", {t:"‘90s", flag:true, why:"The apostrophe stands for the missing digits, so it needs the closing shape: ’90s."}, " music night · ", {t:"\"Free\"", flag:true, why:"These are straight quotes from a typewriter. Printed text needs curly ones: “Free”."}, " entry · ", {t:"Kofi’s", flag:false, why:"The apostrophe in “Kofi’s” is curly, so it’s set correctly."}, " band"]},
     {id:"d1u6-l7-x3", after:2, type:"mcq", q:"A bilingual menu quotes a French chef inside an English design. Which quotation marks suit the French quote?", options:[
-      {t:"« »", ok:true, why:"French uses guillemets, with small spaces inside."},
-      {t:"„ “", why:"These are German quotation marks."},
-      {t:"「 」", why:"These are used in Japanese and in Chinese in Taiwan and Hong Kong."},
-      {t:"\" \"", why:"Straight quotes are typewriter marks in any language."}
+      {t:"« »", ok:true, why:"French uses these marks, called guillemets, with small spaces inside."},
+      {t:"„ “", why:"These are the quotation marks used in German."},
+      {t:"「 」", why:"These marks are used in Japanese, and in Chinese in Taiwan and Hong Kong."},
+      {t:"\" \"", why:"Straight quotes come from the typewriter, and that’s true in every language."}
     ]},
     {id:"d1u6-l7-x4", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 120"><circle class="d-inkf" cx="16" cy="18" r="3"/><rect class="d-softf" x="26" y="15" width="124" height="6"/><rect class="d-softf" x="10" y="27" width="110" height="6"/><circle class="d-inkf" cx="16" cy="45" r="3"/><rect class="d-softf" x="26" y="42" width="124" height="6"/><rect class="d-softf" x="10" y="54" width="80" height="6"/><circle class="d-inkf" cx="196" cy="18" r="3"/><rect class="d-softf" x="206" y="15" width="124" height="6"/><rect class="d-softf" x="206" y="27" width="104" height="6"/><circle class="d-inkf" cx="196" cy="45" r="3"/><rect class="d-softf" x="206" y="42" width="124" height="6"/><rect class="d-softf" x="206" y="54" width="74" height="6"/><text x="80" y="96" text-anchor="middle" font-weight="bold">B</text><text x="260" y="96" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two bulleted lists. In B, wrapped lines go back under the bullets. In A, wrapped lines line up with the text after the bullets.", q:"Which list uses a hanging indent?", options:[
-      {t:"A", ok:true, why:"In A, the text lines up and the bullets hang to the left."},
-      {t:"B", why:"In B, the wrapped lines go under the bullet."}
+      {t:"A", ok:true, why:"In A, all the lines of text start at the same place and the bullets hang to the left."},
+      {t:"B", why:"In B, the second line of an item starts under the bullet."}
     ]},
     {id:"d1u6-l7-x5", after:5, type:"sort", q:"Bullets or numbers?", buckets:["Bulleted list","Numbered list"], items:[
-      {t:"Steps to reset a router", b:1, why:"Here the order matters."},
-      {t:"Things to bring to a picnic", b:0, why:"Here the order doesn’t matter."},
-      {t:"The top five films of the year, ranked", b:1, why:"A ranking has an order."},
-      {t:"Features of a phone plan", b:0, why:"A set of features has no order."},
-      {t:"Directions from the station to the hall", b:1, why:"Directions are followed in order."}
+      {t:"Steps to reset a router", b:1, why:"You have to follow the steps in the right order."},
+      {t:"Things to bring to a picnic", b:0, why:"You can pack the things for a picnic in any order."},
+      {t:"The top five films of the year, ranked", b:1, why:"A ranking has a first place, a second place and so on."},
+      {t:"Features of a phone plan", b:0, why:"You can list the features of a phone plan in any order."},
+      {t:"Directions from the station to the hall", b:1, why:"You follow directions one after the other, so the order matters."}
     ]},
     {id:"d1u6-l7-x6", after:6, type:"mcq", q:"What is the difference between a block quote and a pull quote?", options:[
-      {t:"A block quote sets a long quote apart; a pull quote repeats a short line in big type", ok:true, why:"One quotes a source, the other is display type that catches the eye."},
-      {t:"They are two names for the same thing", why:"They do different jobs."},
-      {t:"A pull quote is always longer than a block quote, and it is always placed at the end of the article", why:"Pull quotes are short, and can go anywhere in the layout."},
-      {t:"A block quote must use straight quotation marks", why:"A block quote usually needs no quotation marks at all."}
+      {t:"A block quote sets a long quote apart; a pull quote repeats a short line in big type", ok:true, why:"A block quote shows the words of a source. A pull quote is display type that catches the reader’s eye."},
+      {t:"They are two names for the same thing", why:"A block quote and a pull quote are used for different things."},
+      {t:"A pull quote is always longer than a block quote, and it is always placed at the end of the article", why:"A pull quote is short, and you can put it anywhere in the layout."},
+      {t:"A block quote must use straight quotation marks", why:"A block quote is already set apart, so it usually needs no quotation marks."}
     ]},
     {id:"d1u6-l7-x7", after:8, type:"mcq", q:"A shopper in Germany sees the price “1.500” on a website made in the US. What might a German reader think it means?", options:[
-      {t:"One thousand five hundred", ok:true, why:"In Germany, the period groups thousands; the decimal mark is a comma."},
-      {t:"One and a half", why:"That is what a US reader would mean by 1.500."},
-      {t:"Fifteen", why:"No common format reads it as fifteen."},
-      {t:"An error the site makes on purpose", why:"Formats differ by country; it is not on purpose."}
+      {t:"One thousand five hundred", ok:true, why:"In Germany, a period separates the thousands, and a comma is the decimal mark."},
+      {t:"One and a half", why:"A US reader would read 1.500 as one and a half, but a German reader uses the period differently."},
+      {t:"Fifteen", why:"No common number format would make this fifteen."},
+      {t:"An error the site makes on purpose", why:"The site isn’t wrong on purpose. Countries write numbers in different ways."}
     ]},
     {id:"d1u6-l7-x8", after:8, type:"mcq", q:"A poster for an international conference gives the date as 07/08/2027. What is the clearest fix?", options:[
-      {t:"Write the month as a word: 7 August 2027 or July 8, 2027", ok:true, why:"A month name can’t be misread in any country."},
-      {t:"Use 07.08.27", why:"It is still ambiguous: is the day first or the month first?"},
-      {t:"Use a bigger and bolder font for the date so that nobody misreads it", why:"Size doesn’t fix the ambiguity."},
-      {t:"Add a hyphen: 07-08-2027", why:"It is still ambiguous, because readers can’t tell the day from the month."}
+      {t:"Write the month as a word: 7 August 2027 or July 8, 2027", ok:true, why:"When the month is a word, nobody can mix it up with the day."},
+      {t:"Use 07.08.27", why:"People still can’t tell if the day or the month comes first."},
+      {t:"Use a bigger and bolder font for the date so that nobody misreads it", why:"People can see the date well, but they still don’t know which number is the month."},
+      {t:"Add a hyphen: 07-08-2027", why:"With hyphens, readers still can’t tell the day from the month."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1389,50 +1389,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l8-x1", after:0, type:"mcq", q:"Which text is most likely to become hard to read on a low-density screen, such as an old projector?", options:[
-      {t:"A thin weight at 12 px", ok:true, why:"Small, thin strokes fall between pixels and turn faint."},
-      {t:"A bold heading at 40 px", why:"Big, heavy text survives coarse pixels well."},
-      {t:"Regular body text at 18 px", why:"Regular weight at a good size usually stays readable."},
-      {t:"A medium-weight label at 24 px", why:"Medium weight at that size is sturdy enough."}
+      {t:"A thin weight at 12 px", ok:true, why:"Thin strokes in small text fall between the pixels, so they look faint."},
+      {t:"A bold heading at 40 px", why:"Big, heavy text still looks clear when the pixels are large."},
+      {t:"Regular body text at 18 px", why:"Text with a regular weight and a good size usually stays readable."},
+      {t:"A medium-weight label at 24 px", why:"At 24 px, a medium weight is strong enough to stay readable."}
     ]},
     {id:"d1u6-l8-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-gold" x="10" y="14" width="140" height="40" rx="8" stroke-width="2"/><text transform="translate(80 43) scale(1.5)" text-anchor="middle">Sign up fr</text><rect class="d-gold" x="190" y="10" width="140" height="64" rx="8" stroke-width="2"/><text transform="translate(260 38) scale(1.5)" text-anchor="middle">Sign up for</text><text transform="translate(260 62) scale(1.5)" text-anchor="middle">free</text><text x="80" y="98" text-anchor="middle" font-weight="bold">A</text><text x="260" y="98" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two buttons with large text. In A, the button keeps its fixed size and the words are cut off: Sign up fr. In B, the button grew taller and the label wraps onto two lines: Sign up for free.", q:"A reader has set their phone to larger text. Which button was designed well?", options:[
-      {t:"A", why:"The fixed box cuts off the words."},
-      {t:"B", ok:true, why:"The box grows and the label wraps, so nothing is lost."}
+      {t:"A", why:"The box in A can’t grow, so it cuts off the words."},
+      {t:"B", ok:true, why:"The box in B grows and the label goes onto a second line, so you can read all of it."}
     ]},
     {id:"d1u6-l8-x3", after:2, type:"match", q:"Match each term to its description.", pairs:[
-      ["System font","Already on the device, loads instantly","Examples are San Francisco, Roboto and Segoe UI."],
-      ["Web font","Downloaded with a page","It adds loading time."],
-      ["Font stack","A list of fonts to try in order","The browser uses the first one available."],
-      ["Variable font","Many weights in one file","It can save downloads."]
+      ["System font","Already on the device, loads instantly","San Francisco, Roboto and Segoe UI are system fonts."],
+      ["Web font","Downloaded with a page","The browser has to load a web font first, so the page takes longer."],
+      ["Font stack","A list of fonts to try in order","The browser goes through the list and uses the first font it can find."],
+      ["Variable font","Many weights in one file","One file for many weights can mean fewer downloads."]
     ]},
     {id:"d1u6-l8-x4", after:2, type:"mcq", q:"A website’s web font loads slowly. For a moment, the text appears in a fallback font, then jumps when the web font arrives. How can the designer reduce the jump?", options:[
-      {t:"Choose a fallback system font with a similar width and x-height", ok:true, why:"Similar fallbacks keep lines in the same places."},
-      {t:"Remove the fallback fonts completely from the font stack", why:"Then nothing shows if the web font fails."},
-      {t:"Use a bigger web font file with more weights and more characters in it", why:"Bigger files load more slowly."},
-      {t:"Put the text in an image", why:"Images of text can’t be resized or read by screen readers."}
+      {t:"Choose a fallback system font with a similar width and x-height", ok:true, why:"If both fonts have a similar width and x-height, the lines stay in the same places."},
+      {t:"Remove the fallback fonts completely from the font stack", why:"Without a fallback font, readers may see nothing if the web font doesn’t load."},
+      {t:"Use a bigger web font file with more weights and more characters in it", why:"A bigger file takes even longer to load."},
+      {t:"Put the text in an image", why:"Readers can’t resize text in an image, and screen readers can’t read it."}
     ]},
     {id:"d1u6-l8-x5", after:5, type:"mcq", q:"What did Piepenbrock and colleagues (2013) find?", options:[
-      {t:"Both younger and older adults did better with dark on light", ok:true, why:"They recommended positive polarity for all ages."},
-      {t:"Dark mode was better for everyone in every room, including bright offices", why:"The study found the opposite in lit conditions."},
-      {t:"Only older adults read better with dark text on light", why:"Both age groups did better."},
-      {t:"There was no difference between dark on light and light on dark", why:"They found a clear advantage for dark on light."}
+      {t:"Both younger and older adults did better with dark on light", ok:true, why:"The researchers recommended dark text on a light background for all ages."},
+      {t:"Dark mode was better for everyone in every room, including bright offices", why:"In lit rooms, the study found the opposite."},
+      {t:"Only older adults read better with dark text on light", why:"Younger adults also did better with dark text on light, not only older ones."},
+      {t:"There was no difference between dark on light and light on dark", why:"The researchers found that dark on light had a clear advantage."}
     ]},
     {id:"d1u6-l8-x6", after:5, type:"mcq", q:"A gray caption passes contrast on a white background in light mode. In dark mode, the same gray appears on a dark gray background. What should the designer do?", options:[
-      {t:"Check the contrast again in dark mode and change the color if it fails", ok:true, why:"Contrast depends on both colors; each mode needs its own check."},
-      {t:"Nothing: if it passes in one mode, it automatically passes in the other mode too", why:"The background changed, so the ratio changed."},
-      {t:"Make the caption bold in both modes", why:"Bold may help a little, but contrast must still be checked."},
-      {t:"Remove dark mode", why:"Many readers need or prefer dark mode."}
+      {t:"Check the contrast again in dark mode and change the color if it fails", ok:true, why:"Contrast depends on the text color and the background, so you have to check it in both modes."},
+      {t:"Nothing: if it passes in one mode, it automatically passes in the other mode too", why:"The background is different in dark mode, so the contrast ratio is different too."},
+      {t:"Make the caption bold in both modes", why:"Bold may help a little, but you still have to check the contrast."},
+      {t:"Remove dark mode", why:"Many readers need dark mode or prefer it."}
     ]},
     {id:"d1u6-l8-x7", after:6, type:"sort", q:"Phone or wide screen: where does each setting belong?", buckets:["Phone","Wide screen"], items:[
-      {t:"A type scale ratio of about 1.2", b:0, why:"Smaller jumps keep headings from taking over a narrow screen."},
-      {t:"A text column limited to about 65 characters", b:1, why:"Wide windows need a limit."},
-      {t:"About 38 characters per line at 17 px", b:0, why:"That is normal for a narrow screen."},
-      {t:"A ratio of 1.333 for a dramatic title", b:1, why:"There is room for bigger headings."}
+      {t:"A type scale ratio of about 1.2", b:0, why:"With small steps between the sizes, the headings don’t fill a narrow screen."},
+      {t:"A text column limited to about 65 characters", b:1, why:"In a wide window, lines get too long if you don’t limit the column."},
+      {t:"About 38 characters per line at 17 px", b:0, why:"About 38 characters per line is normal on a narrow screen."},
+      {t:"A ratio of 1.333 for a dramatic title", b:1, why:"A wide screen has enough room for bigger headings."}
     ]},
     {id:"d1u6-l8-x8", after:8, type:"mcq", q:"A designer’s article page looks perfect on her own laptop at its normal size. What is the most useful next test?", options:[
-      {t:"Open it on a phone with the largest text setting", ok:true, why:"Real readers change size and screen; test those cases."},
-      {t:"Look at it again on the same laptop", why:"That only shows what she already knows."},
-      {t:"Make every heading bigger so that people notice them", why:"That doesn’t test how real readers see the page."},
-      {t:"Print it", why:"Print doesn’t show how a screen design behaves."}
+      {t:"Open it on a phone with the largest text setting", ok:true, why:"Real readers use different screens and text sizes, so test the page that way too."},
+      {t:"Look at it again on the same laptop", why:"On the same laptop, she’ll only see what she already knows."},
+      {t:"Make every heading bigger so that people notice them", why:"Bigger headings don’t show her how real readers see the page."},
+      {t:"Print it", why:"A printed page doesn’t show how the design behaves on a screen."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1547,46 +1547,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l9-x1", after:0, type:"mcq", q:"A web page shows small empty boxes instead of some Hindi words. What is the most likely cause?", options:[
-      {t:"The font has no Devanagari characters", ok:true, why:"Missing characters show as “tofu” boxes."},
-      {t:"Hindi can’t be shown on screens without special hardware", why:"Unicode and many fonts support Devanagari."},
-      {t:"The text is too small", why:"Small text is hard to read, but it doesn’t turn into boxes."},
-      {t:"The browser has dark mode on", why:"Color themes don’t remove characters."}
+      {t:"The font has no Devanagari characters", ok:true, why:"If a font doesn’t have a character, you see an empty box. People call these boxes “tofu”."},
+      {t:"Hindi can’t be shown on screens without special hardware", why:"Unicode includes Devanagari, and many fonts support it."},
+      {t:"The text is too small", why:"Small text can be hard to read, but it doesn’t turn into boxes."},
+      {t:"The browser has dark mode on", why:"Dark mode changes the colors, but all the characters are still there."}
     ]},
     {id:"d1u6-l9-x9", after:2, type:"mcq", q:"An Arabic headline must fill a wide banner. Which method suits Arabic?", options:[
-      {t:"Lengthen some joining strokes between letters (kashida)", ok:true, why:"Kashida stretches words without breaking the joins."},
-      {t:"Add wide tracking between all the letters until the line is full", why:"Tracking breaks the joins between Arabic letters."},
-      {t:"Set the headline in capital letters", why:"Arabic has no capital letters."},
+      {t:"Lengthen some joining strokes between letters (kashida)", ok:true, why:"Kashida makes the words longer, and the letters stay joined."},
+      {t:"Add wide tracking between all the letters until the line is full", why:"Arabic letters are joined, and tracking breaks those joins."},
+      {t:"Set the headline in capital letters", why:"Arabic doesn’t have capital letters."},
       {t:"Turn the headline so that it reads from left to right", why:"Arabic is always read from right to left."}
     ]},
     {id:"d1u6-l9-x11", after:2, type:"sort", q:"Which tools can make an Arabic heading stand out?", buckets:["Works for Arabic","Doesn’t work for Arabic"], items:[
-      {t:"A bigger size", b:0, why:"Size works in every script."},
-      {t:"A heavier weight", b:0, why:"Weight works in every script."},
-      {t:"Capital letters", b:1, why:"Arabic has no capitals."},
-      {t:"Wide tracking", b:1, why:"Tracking breaks the joins between letters."},
-      {t:"A different color", b:0, why:"Color works in every script, with enough contrast."}
+      {t:"A bigger size", b:0, why:"A bigger size stands out in every script."},
+      {t:"A heavier weight", b:0, why:"A heavier weight stands out in every script."},
+      {t:"Capital letters", b:1, why:"Arabic doesn’t have capital letters."},
+      {t:"Wide tracking", b:1, why:"Wide tracking breaks the joins between Arabic letters."},
+      {t:"A different color", b:0, why:"Color works in every script, as long as there’s enough contrast."}
     ]},
     {id:"d1u6-l9-x2", after:5, type:"sort", q:"Arabic or Hebrew? Sort each fact.", buckets:["Arabic","Hebrew","Both"], items:[
-      {t:"Most letters join and change shape by position", b:0, why:"Arabic letters connect; Hebrew letters don’t."},
-      {t:"22 letters, five with a special end-of-word form", b:1, why:"That describes the Hebrew alphabet."},
-      {t:"Written from right to left, with no capital letters", b:2, why:"This is true of both scripts."},
-      {t:"Lines are stretched with longer joining strokes (kashida)", b:0, why:"Kashida needs joined letters."},
-      {t:"Numbers inside the text run from left to right", b:2, why:"In both, numbers keep left-to-right order."}
+      {t:"Most letters join and change shape by position", b:0, why:"Arabic letters connect to each other, but Hebrew letters don’t."},
+      {t:"22 letters, five with a special end-of-word form", b:1, why:"The Hebrew alphabet has 22 letters, and five of them look different at the end of a word."},
+      {t:"Written from right to left, with no capital letters", b:2, why:"Both scripts are written from right to left, and neither has capital letters."},
+      {t:"Lines are stretched with longer joining strokes (kashida)", b:0, why:"You can only stretch joining strokes if the letters are joined, as they are in Arabic."},
+      {t:"Numbers inside the text run from left to right", b:2, why:"In both scripts, numbers are still written from left to right."}
     ]},
     {id:"d1u6-l9-x3", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="8" width="150" height="96" rx="8" stroke-width="2"/><text x="24" y="32" font-weight="bold">←</text><rect class="d-softf" x="24" y="48" width="120" height="6"/><rect class="d-softf" x="24" y="60" width="96" height="6"/><rect class="d-softf" x="24" y="72" width="110" height="6"/><rect class="d-panel" x="180" y="8" width="150" height="96" rx="8" stroke-width="2"/><text x="316" y="32" font-weight="bold" text-anchor="end">→</text><rect class="d-softf" x="196" y="48" width="120" height="6"/><rect class="d-softf" x="220" y="60" width="96" height="6"/><rect class="d-softf" x="206" y="72" width="110" height="6"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two phone screens with text in Arabic, drawn as bars. A has a back arrow pointing left in the top left corner and lines starting on the left. B has a back arrow pointing right in the top right corner and lines starting from a straight right edge.", q:"Both screens show an Arabic app. Which layout suits a right-to-left language?", options:[
-      {t:"A", why:"A keeps the left-to-right layout: wrong edge and wrong arrow."},
-      {t:"B", ok:true, why:"B is mirrored: text flush right, back arrow on the right."}
+      {t:"A", why:"A still has the layout for left-to-right languages, so the text starts at the wrong edge and the arrow is wrong."},
+      {t:"B", ok:true, why:"B is mirrored: the text is flush right and the back arrow is on the right."}
     ]},
     {id:"d1u6-l9-x10", after:5, type:"mcq", q:"A music app is being mirrored for Hebrew readers. Which icon should stay exactly as it is?", options:[
-      {t:"The play button ▶", ok:true, why:"Media icons aren’t mirrored; they point the same way in both directions."},
-      {t:"The back arrow in the top bar", why:"It shows direction, so it is mirrored."},
-      {t:"The “next song” arrow in the list", why:"It shows direction, so it is mirrored."},
-      {t:"The row of steps for setting up an account, from first to last", why:"Steps in order are mirrored, so they start on the right."}
+      {t:"The play button ▶", ok:true, why:"Media icons like the play button aren’t mirrored. They point the same way in both directions."},
+      {t:"The back arrow in the top bar", why:"The back arrow shows a direction, so it has to be mirrored."},
+      {t:"The “next song” arrow in the list", why:"The “next song” arrow shows a direction, so it has to be mirrored."},
+      {t:"The row of steps for setting up an account, from first to last", why:"Hebrew readers start on the right, so the row of steps has to be mirrored."}
     ]},
     {id:"d1u6-l9-x12", after:5, type:"mcq", q:"An Arabic product page mentions the model number “XR-200”. In which direction is the model number read?", options:[
-      {t:"From left to right, inside the Arabic sentence", ok:true, why:"Latin letters and numbers keep their own direction; this is bidirectional text."},
-      {t:"From right to left, like the Arabic words around it", why:"Latin letters and numbers run left to right."},
+      {t:"From left to right, inside the Arabic sentence", ok:true, why:"Latin letters and numbers keep their own direction inside Arabic text. It’s called bidirectional text."},
+      {t:"From right to left, like the Arabic words around it", why:"Latin letters and numbers run from left to right, even in an Arabic sentence."},
       {t:"From top to bottom", why:"Arabic and Latin are both written in horizontal lines."},
-      {t:"In any direction, because product codes have no rules", why:"Unicode’s bidirectional rules decide the order."}
+      {t:"In any direction, because product codes have no rules", why:"There are rules for this. Unicode’s bidirectional rules decide the order."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1730,45 +1730,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l9-x4", after:1, type:"mcq", q:"Which statement about Chinese, Japanese and Korean text is accurate?", options:[
-      {t:"Chinese and Japanese use no spaces between words; Korean does", ok:true, why:"Chinese and Japanese run words together, while Korean puts spaces between words."},
-      {t:"All three use italics for emphasis, the same way that English does", why:"They have no italic tradition; bold or emphasis dots are used."},
-      {t:"All three are only written vertically", why:"All three are commonly written horizontally too."},
-      {t:"A line may start with any character, including a period", why:"Line-breaking rules stop lines from starting with marks like 。"}
+      {t:"Chinese and Japanese use no spaces between words; Korean does", ok:true, why:"Chinese and Japanese words follow each other without spaces, but Korean puts spaces between words."},
+      {t:"All three use italics for emphasis, the same way that English does", why:"Italics aren’t a tradition in these scripts. They use bold or emphasis dots."},
+      {t:"All three are only written vertically", why:"All three are often written in horizontal lines too."},
+      {t:"A line may start with any character, including a period", why:"There are line-breaking rules, so a line can’t start with a mark like 。"}
     ]},
     {id:"d1u6-l9-x5", after:2, type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Vertical writing","Columns from top to bottom, usually right to left","It is used in Japanese novels and many books in Taiwan."],
-      ["Ruby","Small text beside characters showing how to read them","It goes above horizontal text and to the right of vertical text."],
-      ["Furigana","Ruby written in Japanese kana","It helps children and learners read difficult kanji."],
-      ["Kinsoku","Japanese rules about where a line may not break","For example, no 。 at the start of a line."]
+      ["Vertical writing","Columns from top to bottom, usually right to left","You’ll see vertical writing in Japanese novels and in many books in Taiwan."],
+      ["Ruby","Small text beside characters showing how to read them","Ruby goes above horizontal text and to the right of vertical text."],
+      ["Furigana","Ruby written in Japanese kana","Furigana helps children and learners read difficult kanji."],
+      ["Kinsoku","Japanese rules about where a line may not break","For example, a line may not start with 。"]
     ]},
     {id:"d1u6-l9-x6", after:4, type:"mcq", q:"Why should a designer avoid underlining words in Hindi text?", options:[
-      {t:"It can cut through the vowel signs below the letters", ok:true, why:"Devanagari has marks below the letters; use bold or color instead."},
-      {t:"Hindi has no words long enough to underline", why:"Hindi words come in all lengths."},
-      {t:"Underlines turn Devanagari text into a link that readers will try to tap", why:"An underline is just a line; the problem is the marks below."},
-      {t:"Devanagari letters don’t stand on a line at all", why:"They hang from a headline at the top; the issue is the signs below."}
+      {t:"It can cut through the vowel signs below the letters", ok:true, why:"Devanagari has marks below the letters, and an underline can run through them. Use bold or color."},
+      {t:"Hindi has no words long enough to underline", why:"Hindi has short words and long words, just like other languages."},
+      {t:"Underlines turn Devanagari text into a link that readers will try to tap", why:"An underline doesn’t create a link. The problem is that Hindi has marks below the letters."},
+      {t:"Devanagari letters don’t stand on a line at all", why:"Devanagari letters hang from a line at the top. The problem is the signs below the letters."}
     ]},
     {id:"d1u6-l12-x1", after:4, type:"sort", q:"Devanagari or Latin? Sort each feature.", buckets:["Devanagari","Latin alphabet"], items:[
-      {t:"Most letters hang from a line across the top", b:0, why:"That line is the headline, or shirorekha."},
-      {t:"Each consonant letter includes an “a” sound", b:0, why:"Other vowels are added as signs."},
-      {t:"Has capital and small letters", b:1, why:"Devanagari has no capitals."},
-      {t:"Two consonants can join into one new shape", b:0, why:"These shapes are called conjuncts."},
-      {t:"Every vowel is written as a letter of its own, in the order it is said", b:1, why:"In Devanagari, the sign for “i” comes before its consonant."}
+      {t:"Most letters hang from a line across the top", b:0, why:"The line across the top is called the headline, or shirorekha."},
+      {t:"Each consonant letter includes an “a” sound", b:0, why:"In Devanagari, a consonant already includes an “a”. You add a sign for any other vowel."},
+      {t:"Has capital and small letters", b:1, why:"Devanagari doesn’t have capital letters."},
+      {t:"Two consonants can join into one new shape", b:0, why:"These joined shapes are called conjuncts."},
+      {t:"Every vowel is written as a letter of its own, in the order it is said", b:1, why:"Devanagari works differently. For example, the sign for “i” comes before its consonant."}
     ]},
     {id:"d1u6-l9-x7", after:7, type:"mcq", q:"A bilingual English–Japanese poster uses the same size, 24 pt, for both languages. The Japanese looks bigger. What should the designer do?", options:[
-      {t:"Make the Japanese a little smaller until both look the same size", ok:true, why:"Match visual size by eye, not by the number."},
-      {t:"Nothing: the same number means they must look the same size to every reader", why:"Scripts use the size box differently."},
-      {t:"Track the Japanese tighter", why:"Tracking changes spacing, not the size of characters."},
-      {t:"Set the English in capitals", why:"That changes the style, not the balance."}
+      {t:"Make the Japanese a little smaller until both look the same size", ok:true, why:"Trust your eyes here. Two scripts can have the same number and still look different in size."},
+      {t:"Nothing: the same number means they must look the same size to every reader", why:"Each script uses the size box in its own way, so the same number can look different."},
+      {t:"Track the Japanese tighter", why:"Tracking changes the space between the characters, but they stay the same size."},
+      {t:"Set the English in capitals", why:"Capitals change the style of the English text, but the two sizes still don’t match."}
     ]},
     {id:"d1u6-l12-x2", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="20" y="38" font-weight="bold">A</text><text x="44" y="40" font-size="20">東京でiPhoneを買う</text><text x="20" y="88" font-weight="bold">B</text><text x="44" y="90" font-size="20">東京で</text><text x="109" y="90" font-size="20" textLength="58" lengthAdjust="spacingAndGlyphs">iPhone</text><text x="172" y="90" font-size="20">を買う</text></svg>', alt:"The same Japanese sentence twice, with the Latin word iPhone in the middle. In A, the Latin word touches the Japanese characters on both sides. In B, there is a small gap on each side of the Latin word.", q:"Which line follows the Japanese layout guidance for mixing Japanese and Latin text?", options:[
-      {t:"A", why:"With no gap, the Latin word crowds the Japanese characters."},
-      {t:"B", ok:true, why:"A small gap, about a quarter of a character, separates the two scripts."}
+      {t:"A", why:"A has no gap, so the Latin word looks squeezed between the Japanese characters."},
+      {t:"B", ok:true, why:"B has a small gap between the two scripts, about a quarter of a character."}
     ]},
     {id:"d1u6-l9-x8", after:8, type:"mcq", q:"A café wants a sign that says “Russian tea” in Latin letters, with the R replaced by Я “to look Russian”. What is the problem?", options:[
-      {t:"Я is a different letter, so Russian readers see nonsense; it plays on a stereotype", ok:true, why:"Use real Russian text, checked by a reader, or plain English."},
-      {t:"There is no problem: it is a common style that stores all over the world use for fun", why:"Common doesn’t make it readable or respectful."},
-      {t:"Я is too hard to type", why:"Typing is not the issue; meaning and respect are."},
-      {t:"Cyrillic letters can’t be printed", why:"Cyrillic prints like any script."}
+      {t:"Я is a different letter, so Russian readers see nonsense; it plays on a stereotype", ok:true, why:"If you want Russian on the sign, use real Russian text and ask a reader to check it. Plain English is fine too."},
+      {t:"There is no problem: it is a common style that stores all over the world use for fun", why:"Many stores do this, but that doesn’t make the sign readable or respectful."},
+      {t:"Я is too hard to type", why:"You can type Я easily. The problem is what it means to Russian readers, and whether it’s respectful."},
+      {t:"Cyrillic letters can’t be printed", why:"You can print Cyrillic letters like any other script."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1903,47 +1903,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l10-x1", after:0, type:"match", q:"Match each WCAG success criterion to what it asks.", pairs:[
-      ["1.4.4 Resize Text","Text can be made 200% bigger without losing content","Readers enlarge text with their browser or device."],
-      ["1.4.5 Images of Text","Use real text, not pictures of text","Logos are an exception."],
-      ["1.4.10 Reflow","Content works at 320 px wide without scrolling sideways","Lines wrap instead of running off."],
-      ["1.4.12 Text Spacing","Nothing breaks when readers increase spacing","It covers line, paragraph, letter and word spacing."]
+      ["1.4.4 Resize Text","Text can be made 200% bigger without losing content","Readers can make text bigger with their browser or their device."],
+      ["1.4.5 Images of Text","Use real text, not pictures of text","Logos are an exception to this rule."],
+      ["1.4.10 Reflow","Content works at 320 px wide without scrolling sideways","At this width, the lines should wrap and not run off the screen."],
+      ["1.4.12 Text Spacing","Nothing breaks when readers increase spacing","The criterion covers the space between lines, paragraphs, letters and words."]
     ]},
-    {id:"d1u6-l10-x2", after:1, type:"number", q:"Body text is 18 px. Under WCAG 1.4.12, a reader may set the space after paragraphs to at least how many pixels?", answer:36, tol:0, unit:"px", why:"Paragraph spacing is at least 2 times the font size: 18 × 2 = 36 px.", wrongs:[{v:27, tol:0, why:"That is 1.5 times, the value for line height."},{v:2.16, tol:0.01, why:"That is 0.12 times, the value for letter spacing."}]},
+    {id:"d1u6-l10-x2", after:1, type:"number", q:"Body text is 18 px. Under WCAG 1.4.12, a reader may set the space after paragraphs to at least how many pixels?", answer:36, tol:0, unit:"px", why:"The space after paragraphs is at least 2 times the font size, so 18 × 2 = 36 px.", wrongs:[{v:27, tol:0, why:"You multiplied by 1.5, which is the value for line height."},{v:2.16, tol:0.01, why:"You multiplied by 0.12, which is the value for letter spacing."}]},
     {id:"d1u6-l10-x3", after:1, type:"mcq", q:"What does WCAG 1.4.12 Text Spacing require of a designer?", options:[
-      {t:"That content still works when readers apply the spacing values", ok:true, why:"It is about not breaking; the default spacing is up to you."},
-      {t:"That every page uses line height 1.5 and letter spacing 0.12 by default", why:"W3C says content isn’t required to use these values."},
-      {t:"That all text is at least 18 px", why:"1.4.12 is about spacing, not size."},
-      {t:"That text is justified", why:"WCAG’s advice points away from justified text."}
+      {t:"That content still works when readers apply the spacing values", ok:true, why:"Your page has to keep working when readers change the spacing. You can choose the default spacing yourself."},
+      {t:"That every page uses line height 1.5 and letter spacing 0.12 by default", why:"W3C says that content doesn’t have to use these values."},
+      {t:"That all text is at least 18 px", why:"This criterion is about spacing. It doesn’t ask for a text size."},
+      {t:"That text is justified", why:"WCAG’s advice is to avoid justified text."}
     ]},
     {id:"d1u6-l10-x4", after:2, type:"mcq", q:"A town posts its bus schedule on its website as a photo of the printed schedule. Which problems does this cause?", options:[
-      {t:"Readers can’t enlarge, reflow or listen to it", ok:true, why:"Images of text fail 1.4.5 and make other needs hard to meet."},
-      {t:"None, as long as the photo is sharp and taken in good light", why:"Sharpness doesn’t make a picture behave like text."},
-      {t:"Only that it loads a little slowly", why:"Speed is a small issue; the access problems are bigger."},
-      {t:"It fails only the contrast rule", why:"It fails several needs, not only contrast."}
+      {t:"Readers can’t enlarge, reflow or listen to it", ok:true, why:"Images of text fail 1.4.5, and they make it hard to meet other needs too."},
+      {t:"None, as long as the photo is sharp and taken in good light", why:"Even a sharp photo is still a picture, so it doesn’t behave like text."},
+      {t:"Only that it loads a little slowly", why:"A slow photo is a small problem. It’s worse that some people can’t use the schedule."},
+      {t:"It fails only the contrast rule", why:"The photo fails several needs, and contrast is only one of them."}
     ]},
     {id:"d1u6-l10-x5", after:3, type:"mcq", q:"According to the studies Kevin Larson summarized, why is text in capitals read more slowly?", options:[
-      {t:"Readers have much more practice with lowercase", ok:true, why:"He describes it as a practice effect."},
-      {t:"Words in capitals lose their outline shape, and readers recognize words by their outline", why:"The word-shape model isn’t supported; readers recognize letters."},
-      {t:"Capitals are harder for screens to draw", why:"The effect appears in print too."},
+      {t:"Readers have much more practice with lowercase", ok:true, why:"Larson says that it’s a practice effect: we read lowercase much more often."},
+      {t:"Words in capitals lose their outline shape, and readers recognize words by their outline", why:"Research doesn’t support this idea. We recognize the letters, not the outline of the word."},
+      {t:"Capitals are harder for screens to draw", why:"People also read capitals more slowly in print, so screens aren’t the reason."},
       {t:"Capitals are always smaller", why:"Capitals are taller than lowercase letters."}
     ]},
     {id:"d1u6-l10-x6", after:3, type:"sort", q:"Does each choice help most readers, or make reading harder?", buckets:["Helps","Makes it harder"], items:[
-      {t:"Body text flush left", b:0, why:"It gives a straight starting edge."},
-      {t:"A long warning in capitals and underlined", b:1, why:"Capitals and underlines slow reading."},
-      {t:"Line spacing of about 1.5", b:0, why:"Both WCAG AAA and the BDA recommend it."},
-      {t:"Justified text in narrow columns", b:1, why:"It causes uneven gaps and rivers."},
-      {t:"Bold for emphasis", b:0, why:"Bold stands out without crowding letters."},
-      {t:"Links shown by color alone", b:1, why:"Some readers can’t see the color difference."}
+      {t:"Body text flush left", b:0, why:"Every line starts at the same straight edge, so readers find it easily."},
+      {t:"A long warning in capitals and underlined", b:1, why:"Capitals and underlines both slow people down, and this warning is long."},
+      {t:"Line spacing of about 1.5", b:0, why:"Both WCAG AAA and the BDA recommend spacing of about 1.5."},
+      {t:"Justified text in narrow columns", b:1, why:"In narrow columns, justified text gets uneven gaps and rivers."},
+      {t:"Bold for emphasis", b:0, why:"Bold words stand out, and their letters don’t get crowded."},
+      {t:"Links shown by color alone", b:1, why:"Some readers can’t see the difference in color, so they’ll miss the links."}
     ]},
     {id:"d1u6-l10-x7", after:4, type:"mcq", q:"A teacher asks whether to print all worksheets in a special dyslexia font. What is the most accurate advice?", options:[
-      {t:"Studies show no reliable gain; use clear type and let students choose", ok:true, why:"The evidence doesn’t support the special fonts, but preference matters."},
-      {t:"Yes: research shows that these fonts double the reading speed of every student who has dyslexia", why:"Research found no consistent effect on speed or accuracy."},
-      {t:"No font choice matters at all, so use any decorative font", why:"Clear letter shapes still matter."},
-      {t:"Use capitals for everything instead", why:"Capitals are read more slowly."}
+      {t:"Studies show no reliable gain; use clear type and let students choose", ok:true, why:"The evidence doesn’t support special fonts, but it still matters what students like to read."},
+      {t:"Yes: research shows that these fonts double the reading speed of every student who has dyslexia", why:"Research found no consistent effect on reading speed or accuracy."},
+      {t:"No font choice matters at all, so use any decorative font", why:"Font choice does matter, because readers need clear letter shapes."},
+      {t:"Use capitals for everything instead", why:"People read capitals more slowly."}
     ]},
     {id:"d1u6-l10-x8", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-gold" x="10" y="14" width="150" height="56" rx="6" stroke-width="2"/><rect class="d-softf" x="22" y="26" width="126" height="6"/><rect class="d-softf" x="22" y="42" width="126" height="6"/><rect class="d-softf" x="22" y="58" width="126" height="6"/><rect class="d-rose" x="22" y="74" width="80" height="6" stroke-width="1"/><rect class="d-gold" x="180" y="14" width="150" height="76" rx="6" stroke-width="2"/><rect class="d-softf" x="192" y="26" width="126" height="6"/><rect class="d-softf" x="192" y="42" width="126" height="6"/><rect class="d-softf" x="192" y="58" width="126" height="6"/><rect class="d-softf" x="192" y="74" width="80" height="6"/><text x="85" y="118" text-anchor="middle" font-weight="bold">B</text><text x="255" y="118" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two boxes after a reader increased the text spacing. In B, the box kept its height and the last line spills out below it. In A, the box grew taller and all four lines are inside it.", q:"A reader turned on bigger text spacing. Which box passes WCAG 1.4.12?", options:[
-      {t:"A", ok:true, why:"The box grew, so no content is lost."},
-      {t:"B", why:"The last line spills out of the fixed box."}
+      {t:"A", ok:true, why:"The box in A grew with the text, so you can still read everything."},
+      {t:"B", why:"The box in B couldn’t grow, so the last line spills out of it."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2039,37 +2039,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l11-x1", after:0, type:"match", q:"Match each problem to the setting that most directly fixes it.", pairs:[
-      ["The eye loses its place at the end of each very long line","Line length","Narrow the column or use two."],
-      ["The lines of a paragraph almost touch","Line spacing","Raise it to about 1.3–1.5."],
-      ["A label in capitals looks crowded","Tracking","Add about +50 to +120."],
-      ["A long paragraph is centered","Alignment","Set it flush left."],
-      ["Every line looks equally important","Hierarchy","Make clear steps between levels."]
+      ["The eye loses its place at the end of each very long line","Line length","Shorter lines help the eye keep its place, so make the column narrower or use two."],
+      ["The lines of a paragraph almost touch","Line spacing","Raise the line spacing to about 1.3–1.5, so the lines have room."],
+      ["A label in capitals looks crowded","Tracking","Add about +50 to +120 of tracking, so the capitals have some space between them."],
+      ["A long paragraph is centered","Alignment","Set the paragraph flush left, so every line starts in the same place."],
+      ["Every line looks equally important","Hierarchy","Make clear steps between the levels, so readers can see what’s most important."]
     ]},
     {id:"d1u6-l11-x2", after:1, type:"order", q:"Put these steps for setting a long text in a sensible order.", items:[
-      {t:"Read the text and mark its parts", why:"You need to know what you are setting."},
-      {t:"Choose the body size, leading and line length", why:"The body is where readers spend most time."},
-      {t:"Build the other sizes from a scale", why:"Headings relate to the body size."},
-      {t:"Decide alignment, paragraph signals and spacing", why:"These organize the text on the page."},
-      {t:"Check the small marks and numbers", why:"Details come last, before the final check."}
+      {t:"Read the text and mark its parts", why:"Read first, because you need to know what kind of text you’re setting."},
+      {t:"Choose the body size, leading and line length", why:"Readers spend most of their time on the body text, so get it right early."},
+      {t:"Build the other sizes from a scale", why:"The sizes of the headings come from the body size, so you need that first."},
+      {t:"Decide alignment, paragraph signals and spacing", why:"Now you have your sizes, and you can organize the text on the page."},
+      {t:"Check the small marks and numbers", why:"Look at small details at the end, just before the final check."}
     ]},
-    {id:"d1u6-l11-x3", after:1, type:"number", q:"A type plan uses a body of 10 pt and a ratio of 1.5. The headline is two steps up. What size is it?", answer:22.5, tol:0.1, unit:"pt", why:"One step: 10 × 1.5 = 15. Two steps: 15 × 1.5 = 22.5 pt.", wrongs:[{v:15, tol:0.1, why:"That is one step up."},{v:30, tol:0.1, why:"You multiplied by 3 instead of 1.5 twice."},{v:20, tol:0.1, why:"You added 5 pt twice. A scale multiplies."}]},
+    {id:"d1u6-l11-x3", after:1, type:"number", q:"A type plan uses a body of 10 pt and a ratio of 1.5. The headline is two steps up. What size is it?", answer:22.5, tol:0.1, unit:"pt", why:"One step up is 10 × 1.5 = 15. The second step is 15 × 1.5 = 22.5 pt.", wrongs:[{v:15, tol:0.1, why:"You went up only one step."},{v:30, tol:0.1, why:"You multiplied by 3. For two steps, multiply by 1.5 twice."},{v:20, tol:0.1, why:"You added 5 pt twice. In a scale, you multiply each time."}]},
     {id:"d1u6-l11-x4", after:3, type:"mcq", q:"Your plan uses EB Garamond for the body. Why might it need a slightly bigger size than Open Sans to look comfortable?", options:[
-      {t:"Its small letters are shorter, so it looks smaller", ok:true, why:"Typefaces use the size box differently."},
-      {t:"Serif typefaces must always be set at 14 pt or more in printed documents", why:"There is no such rule; it depends on the typeface."},
-      {t:"EB Garamond has no lowercase letters", why:"It has a full set of lowercase letters."},
+      {t:"Its small letters are shorter, so it looks smaller", ok:true, why:"Each typeface fills the size box in its own way, and EB Garamond’s small letters fill less of it."},
+      {t:"Serif typefaces must always be set at 14 pt or more in printed documents", why:"There’s no rule like this. The right size depends on the typeface."},
+      {t:"EB Garamond has no lowercase letters", why:"EB Garamond has all the lowercase letters."},
       {t:"Printers can’t print small serifs", why:"Serifs print well at normal sizes."}
     ]},
     {id:"d1u6-l11-x8", after:5, type:"mcq", q:"A type plan lists: headline 20 pt, standfirst 18 pt, subheadings 17 pt. What is the main problem?", options:[
-      {t:"The sizes are too close to show three different levels", ok:true, why:"Neighboring levels need clear steps, such as those of one scale."},
-      {t:"The headline is too big for an article", why:"20 pt is modest for an A4 headline."},
-      {t:"A plan shouldn’t name sizes; they are chosen while setting", why:"Naming sizes is the point of a plan."},
+      {t:"The sizes are too close to show three different levels", ok:true, why:"Readers need to see clear steps from one level to the next, like the steps of a scale."},
+      {t:"The headline is too big for an article", why:"20 pt isn’t very big for a headline on an A4 page."},
+      {t:"A plan shouldn’t name sizes; they are chosen while setting", why:"You write a type plan to decide things like sizes before you start."},
       {t:"Subheadings must always be bigger than the standfirst", why:"Subheadings are usually smaller than the standfirst."}
     ]},
     {id:"d1u6-l11-x9", after:7, type:"mcq", q:"You move a print article plan to a phone screen. Which change makes sense?", options:[
-      {t:"Pixels, a smaller ratio and one column of about 35–45 characters", ok:true, why:"A phone needs screen units, modest headings and a single column."},
-      {t:"Keep two columns of 255 pt each", why:"Two columns don’t fit on a phone; each would hold only a few words."},
-      {t:"Keep the 11.5 body size and the same scale, because the article hasn’t changed", why:"The medium changed, so the numbers change."},
-      {t:"Set the body at 12 px so more words fit on each line", why:"That is too small on a phone. Accept shorter lines instead."}
+      {t:"Pixels, a smaller ratio and one column of about 35–45 characters", ok:true, why:"On a phone you work in pixels, and a narrow screen needs smaller headings and one column."},
+      {t:"Keep two columns of 255 pt each", why:"Two columns don’t fit on a phone. Each one would have only a few words per line."},
+      {t:"Keep the 11.5 body size and the same scale, because the article hasn’t changed", why:"The article is the same, but a phone isn’t a printed page, so the numbers have to change."},
+      {t:"Set the body at 12 px so more words fit on each line", why:"12 px is too small on a phone. It’s better to accept shorter lines."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -2155,34 +2155,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l11-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="110" y="8" width="120" height="120" stroke-width="2"/><rect class="d-inkf" x="122" y="18" width="80" height="9"/><rect class="d-softf" x="122" y="36" width="96" height="3"/><rect class="d-softf" x="122" y="42" width="96" height="3"/><rect class="d-softf" x="122" y="48" width="96" height="3"/><rect class="d-softf" x="122" y="54" width="96" height="3"/><rect class="d-softf" x="122" y="60" width="96" height="3"/><rect class="d-softf" x="122" y="66" width="96" height="3"/><rect class="d-softf" x="122" y="72" width="96" height="3"/><rect class="d-softf" x="122" y="78" width="96" height="3"/><rect class="d-softf" x="122" y="84" width="70" height="3"/><text class="s" x="170" y="146" text-anchor="middle">one column across the whole page</text></svg>', alt:"A sketch of an A4 page with a headline and then one block of small body text whose lines run across the whole width of the page.", q:"In a final article, the body is in one column across the whole A4 page at 10 pt. What does the checklist say?", options:[
-      {t:"Lines are too long; use two columns or a narrower one", ok:true, why:"That is about 100 characters or more per line."},
-      {t:"It is fine, because type that small is quick to read across even a very wide page", why:"Small type makes lines even longer in characters."},
-      {t:"Center the text so that it looks tidier", why:"Centering long text makes it harder to read."},
-      {t:"Justify it to fill the page", why:"Justifying long lines doesn’t fix their length."}
+      {t:"Lines are too long; use two columns or a narrower one", ok:true, why:"Each line has about 100 characters or more, which is too many."},
+      {t:"It is fine, because type that small is quick to read across even a very wide page", why:"With small type, even more characters fit on each line, so the lines are too long."},
+      {t:"Center the text so that it looks tidier", why:"A long text is harder to read when it’s centered."},
+      {t:"Justify it to fill the page", why:"If you justify the text, the lines are still too long."}
     ]},
-    {id:"d1u6-l11-x7", after:1, type:"spot", q:"Tap the details that are set wrongly in this information box.", ask:"set wrongly", parts:["Open ", {t:"Tuesday-Saturday", flag:true, why:"A range needs an en dash: Tuesday–Saturday."}, ", ", {t:"10 a.m.", flag:false, why:"This is set correctly."}, " to 6 p.m. · Membership ", {t:"$0–$20", flag:false, why:"An en dash in a range is correct."}, " a year · Ask about our ", {t:"kids'", flag:true, why:"A straight apostrophe: printed text needs the curly one, kids’."}, " classes"]},
+    {id:"d1u6-l11-x7", after:1, type:"spot", q:"Tap the details that are set wrongly in this information box.", ask:"set wrongly", parts:["Open ", {t:"Tuesday-Saturday", flag:true, why:"The days are a range, so you need an en dash: Tuesday–Saturday."}, ", ", {t:"10 a.m.", flag:false, why:"The time “10 a.m.” is set correctly."}, " to 6 p.m. · Membership ", {t:"$0–$20", flag:false, why:"The prices are a range, so the en dash is right."}, " a year · Ask about our ", {t:"kids'", flag:true, why:"The apostrophe is straight, and printed text needs a curly one: kids’."}, " classes"]},
     {id:"d1u6-l11-x6", after:3, type:"mcq", q:"Which sentence from a before-and-after comparison is a judgment linked to the job?", options:[
-      {t:"“In the final version, a neighbor can read to the end without losing her place.”", ok:true, why:"It links what changed to what readers need."},
-      {t:"“I like the serif more, because serifs have always been my favorite kind of type.”", why:"That is taste without a reason linked to the job."},
-      {t:"“The final version uses two columns.”", why:"That describes; it doesn’t judge."},
-      {t:"“The first one is bad.”", why:"A judgment without a reason helps nobody."}
+      {t:"“In the final version, a neighbor can read to the end without losing her place.”", ok:true, why:"The sentence says how the change helps the person who reads the page."},
+      {t:"“I like the serif more, because serifs have always been my favorite kind of type.”", why:"The writer likes serifs, but doesn’t say how they help the reader."},
+      {t:"“The final version uses two columns.”", why:"The sentence describes the page, but it doesn’t say if two columns are better."},
+      {t:"“The first one is bad.”", why:"“Bad” doesn’t help anyone if there’s no reason."}
     ]},
     {id:"d1u6-l14-x1", after:3, type:"mcq", q:"Your final page looks good at Fit zoom on your phone. What should you check before you call it done?", options:[
-      {t:"Read a paragraph at 100% zoom, or on a printed copy", ok:true, why:"Small text can only be judged at the size people will read it."},
-      {t:"Nothing: if it looks good small, it will look good printed", why:"At Fit zoom, too-small or crowded text can look fine."},
-      {t:"Make the whole page bigger with Zoom, then save", why:"Zoom changes your view, not the page."},
-      {t:"Count the number of colors", why:"Color matters, but this check is about reading the text."}
+      {t:"Read a paragraph at 100% zoom, or on a printed copy", ok:true, why:"You can only judge small text at the size people will read it."},
+      {t:"Nothing: if it looks good small, it will look good printed", why:"At Fit zoom, a page can look fine even if the text is too small or crowded."},
+      {t:"Make the whole page bigger with Zoom, then save", why:"Zoom only changes how you see the page. The page itself stays the same."},
+      {t:"Count the number of colors", why:"Colors matter, but now you want to check if people can read the text."}
     ]},
     {id:"d1u6-l14-x2", after:5, type:"mcq", q:"In a reader test, why shouldn’t you say which version is new?", options:[
-      {t:"So the reader doesn’t pick the new one just to please you", ok:true, why:"Knowing which is yours can change what people say."},
-      {t:"Because readers can’t understand design words", why:"The reason is fairness, not vocabulary."},
-      {t:"So that the test takes less time", why:"It takes the same time either way."},
-      {t:"Because the old version should always lose, so their opinion doesn’t matter", why:"The test is to find out, not to confirm."}
+      {t:"So the reader doesn’t pick the new one just to please you", ok:true, why:"If people know which version is yours, they may say what you’d like to hear."},
+      {t:"Because readers can’t understand design words", why:"You can ask in plain words. The reason is that the test should be fair."},
+      {t:"So that the test takes less time", why:"The test takes the same time either way."},
+      {t:"Because the old version should always lose, so their opinion doesn’t matter", why:"You test because you want to find out which version is better. You don’t know that yet."}
     ]},
     {id:"d1u6-l14-x3", after:5, type:"mcq", q:"A reader says version B “feels calmer”. Which settings most likely explain it?", options:[
-      {t:"More line spacing and fewer text styles", ok:true, why:"Space and fewer styles make a page feel calm."},
-      {t:"A brighter headline color", why:"A brighter color adds energy, not calm."},
-      {t:"Smaller body text", why:"Smaller text usually feels more crowded."},
+      {t:"More line spacing and fewer text styles", ok:true, why:"A page feels calm when it has more space and only a few text styles."},
+      {t:"A brighter headline color", why:"A brighter color makes a page feel livelier, not calmer."},
+      {t:"Smaller body text", why:"Smaller text usually makes a page feel more crowded."},
       {t:"Justified text with wide gaps between the words", why:"Gaps and rivers make a page look busier."}
     ]}
    ],
@@ -2198,88 +2198,88 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u6-cp01", lesson:"d1u6-l1", level:2, q:"A museum label will be read from about 1 meter. A booklet with the same text is read at about 33 cm. Compared with the booklet, how big should the label’s text be to look the same?", options:[
-     {t:"About three times bigger", ok:true, why:"Three times the distance needs about three times the size."},
-     {t:"The same size, because the words are the same", why:"Distance changes how big text looks."},
-     {t:"About ten times bigger", why:"1 meter is about three times 33 cm, not ten."},
-     {t:"Smaller, because a label has fewer words than a booklet page", why:"The amount of text doesn’t change the reading distance."}
+     {t:"About three times bigger", ok:true, why:"People stand about three times farther from the label, so the text should be about three times bigger."},
+     {t:"The same size, because the words are the same", why:"The words are the same, but text looks smaller when you stand farther away."},
+     {t:"About ten times bigger", why:"1 meter is about three times 33 cm, not ten times."},
+     {t:"Smaller, because a label has fewer words than a booklet page", why:"The label may have fewer words, but people still read it from farther away."}
    ]},
    {id:"d1u6-cp02", lesson:"d1u6-l2", level:2, q:"A report uses 11 pt body text with line spacing set to “1.0”, and readers say the page feels crowded. What is the best first change?", options:[
-     {t:"Raise the line height to about 1.3–1.5", ok:true, why:"That is the usual comfortable range for body text."},
-     {t:"Make the text 9 pt so more white space appears", why:"Smaller text is harder to read; add leading instead."},
-     {t:"Add an indent and also an empty line between paragraphs", why:"Two paragraph signals don’t fix crowded lines."},
-     {t:"Set the line height to 3.0", why:"That is so loose that the lines fall apart."}
+     {t:"Raise the line height to about 1.3–1.5", ok:true, why:"Body text is usually comfortable to read in this range."},
+     {t:"Make the text 9 pt so more white space appears", why:"Smaller text is harder to read. Give the lines more leading."},
+     {t:"Add an indent and also an empty line between paragraphs", why:"The lines would still be crowded, and one signal for a new paragraph is enough."},
+     {t:"Set the line height to 3.0", why:"3.0 is so loose that the lines don’t seem to belong together."}
    ]},
    {id:"d1u6-cp03", lesson:"d1u6-l3", level:2, q:"A website’s article runs across the full width of a large monitor, about 140 characters per line. What should the designer change?", options:[
-     {t:"Limit the text column to about 45–75 characters", ok:true, why:"Very long lines make it hard to find the next line."},
-     {t:"Make the text smaller so the lines look shorter", why:"Smaller text puts even more characters on each line."},
-     {t:"Justify the text", why:"Justifying doesn’t change line length."},
-     {t:"Nothing: research shows long lines are always best", why:"Long lines can be fast, but readers prefer medium ones, and understanding can drop."}
+     {t:"Limit the text column to about 45–75 characters", ok:true, why:"When a line is very long, it’s hard to find the start of the next one."},
+     {t:"Make the text smaller so the lines look shorter", why:"If the text is smaller, even more characters fit on each line."},
+     {t:"Justify the text", why:"Justified lines are still just as long."},
+     {t:"Nothing: research shows long lines are always best", why:"People can read long lines fast, but they prefer medium ones, and they may understand less."}
    ]},
    {id:"d1u6-cp04", lesson:"d1u6-l4", level:2, q:"A business card has the label “BICYCLE REPAIR” in small capitals with no tracking, and the letters crowd each other. What is the best fix?", options:[
-     {t:"Add a little tracking, about +50 to +120", ok:true, why:"Capitals need extra space to look even."},
-     {t:"Add +300 tracking", why:"Very wide tracking breaks the words apart."},
-     {t:"Kern every pair by hand so that the letters touch", why:"Touching letters make crowding worse."},
-     {t:"Switch the label to a script font", why:"Script capitals are harder to read."}
+     {t:"Add a little tracking, about +50 to +120", ok:true, why:"Capitals need a little extra space between them to look even."},
+     {t:"Add +300 tracking", why:"+300 is so wide that the words break apart."},
+     {t:"Kern every pair by hand so that the letters touch", why:"The letters already crowd each other, and touching would make it worse."},
+     {t:"Switch the label to a script font", why:"Capitals in a script font are harder to read."}
    ]},
    {id:"d1u6-cp05", lesson:"d1u6-l5", level:2, q:"A volunteer centers a 12-line paragraph of instructions on a flyer. Why is this a problem?", options:[
-     {t:"Each line starts in a new place, so the eye must search", ok:true, why:"Flush left gives one fixed starting edge."},
-     {t:"Centered text can’t be printed", why:"It prints fine; it reads slowly."},
-     {t:"Centered text uses more ink", why:"Ink isn’t the issue."},
-     {t:"Centered text always has rivers", why:"Rivers come from justified text."}
+     {t:"Each line starts in a new place, so the eye must search", ok:true, why:"With flush left, every line starts at the same edge, and the eye doesn’t have to search."},
+     {t:"Centered text can’t be printed", why:"You can print centered text without any problem. It’s just slow to read."},
+     {t:"Centered text uses more ink", why:"The amount of ink doesn’t matter here."},
+     {t:"Centered text always has rivers", why:"You get rivers in justified text, not in centered text."}
    ]},
    {id:"d1u6-cp06", lesson:"d1u6-l6", level:2, q:"In a report, each heading is exactly halfway between the paragraph above and the paragraph below. What should change?", options:[
-     {t:"More space above each heading and less below it", ok:true, why:"The heading then belongs to the text it introduces."},
-     {t:"More space below each heading than above it", why:"That ties the heading to the wrong paragraph."},
-     {t:"Underline the headings so readers can tell them apart from the body", why:"Underlines mean links on screens and don’t fix grouping."},
-     {t:"Make the headings the same size as the body", why:"That weakens the hierarchy and doesn’t fix spacing."}
+     {t:"More space above each heading and less below it", ok:true, why:"When there’s less space below, readers see that the heading belongs to the text that follows."},
+     {t:"More space below each heading than above it", why:"The heading would look like it belongs to the paragraph above it."},
+     {t:"Underline the headings so readers can tell them apart from the body", why:"On screens, underlined text looks like a link, and underlines don’t change the spacing."},
+     {t:"Make the headings the same size as the body", why:"The headings would be harder to notice, and the spacing would still be wrong."}
    ]},
    {id:"d1u6-cp07", lesson:"d1u6-l7", level:2, q:"Which line is set correctly for a printed program?", options:[
-     {t:"Workshops 10–12 · “Bring your own tools” · It’s free", ok:true, why:"An en dash for the range, curly quotes and a curly apostrophe."},
-     {t:"Workshops 10-12 · \"Bring your own tools\" · It's free", why:"A hyphen for a range and straight typewriter quotes."},
-     {t:"Workshops 10—12 · “Bring your own tools” · It‘s free", why:"An em dash for a range, and the apostrophe has the opening shape."},
-     {t:"Workshops 10–12 · ”Bring your own tools” · It’s free", why:"The quotation opens with a closing mark."}
+     {t:"Workshops 10–12 · “Bring your own tools” · It’s free", ok:true, why:"The line has an en dash for the range, curly quotes and a curly apostrophe."},
+     {t:"Workshops 10-12 · \"Bring your own tools\" · It's free", why:"The line has a hyphen in the range, and the quotes are straight like on a typewriter."},
+     {t:"Workshops 10—12 · “Bring your own tools” · It‘s free", why:"The range has an em dash, and the apostrophe has the opening shape."},
+     {t:"Workshops 10–12 · ”Bring your own tools” · It’s free", why:"The quote starts with a closing quotation mark."}
    ]},
    {id:"d1u6-cp08", lesson:"d1u6-l8", level:2, q:"An app’s buttons have fixed heights. When readers choose larger text, the labels are cut off. What is the best fix?", options:[
-     {t:"Let the buttons grow with their text and let labels wrap", ok:true, why:"Boxes should grow, so nothing is lost."},
+     {t:"Let the buttons grow with their text and let labels wrap", ok:true, why:"When the button grows with its label, people can read all of it."},
      {t:"Block readers from changing the text size", why:"Many readers need bigger text."},
-     {t:"Make the default text smaller", why:"That hurts every reader and doesn’t fix the fixed boxes."},
-     {t:"Replace the labels with pictures of text", why:"Pictures of text can’t grow or be read aloud."}
+     {t:"Make the default text smaller", why:"Everyone would have smaller text, and the buttons still couldn’t grow."},
+     {t:"Replace the labels with pictures of text", why:"A picture of text can’t grow, and a screen reader can’t read it aloud."}
    ]},
    {id:"d1u6-cp09", lesson:"d1u6-l9", level:2, q:"A designer sets a sign in English and Arabic. The Arabic letters appear separated from each other and in the wrong order. What most likely happened?", options:[
-     {t:"The software couldn’t join and order Arabic letters", ok:true, why:"Arabic needs software and fonts that join letters and order them right to left."},
-     {t:"Arabic letters are always written separately on signs", why:"Arabic letters join; separated letters are an error."},
-     {t:"The tracking was too tight", why:"Tight tracking doesn’t reverse the order of letters."},
-     {t:"The sign was too small", why:"Size doesn’t separate or reorder letters."}
+     {t:"The software couldn’t join and order Arabic letters", ok:true, why:"Arabic needs software and fonts that join the letters and put them in order from right to left."},
+     {t:"Arabic letters are always written separately on signs", why:"Arabic letters are joined, so separate letters are a mistake."},
+     {t:"The tracking was too tight", why:"Tight tracking can’t change the order of the letters."},
+     {t:"The sign was too small", why:"A small sign can be hard to read, but its letters stay joined and in the right order."}
    ]},
    {id:"d1u6-cp10", lesson:"d1u6-l10", level:2, q:"A school asks whether its website meets WCAG 1.4.12 Text Spacing. What should it test?", options:[
-     {t:"Whether text is cut off or overlaps when readers add the spacing", ok:true, why:"The rule is about content surviving the reader’s spacing."},
-     {t:"Whether every page already uses line height 1.5 by default", why:"Content isn’t required to use the values by default."},
-     {t:"Whether the text is justified", why:"Justification is part of 1.4.8, not 1.4.12."},
+     {t:"Whether text is cut off or overlaps when readers add the spacing", ok:true, why:"The rule asks that people can still read everything after they change the spacing."},
+     {t:"Whether every page already uses line height 1.5 by default", why:"A page doesn’t have to use these values from the start."},
+     {t:"Whether the text is justified", why:"Justified text comes up in 1.4.8, not in 1.4.12."},
      {t:"Whether the font is a special dyslexia font", why:"WCAG doesn’t ask for any particular font."}
    ]},
    {id:"d1u6-cp11", lesson:"d1u6-l11", level:3, q:"A designer is setting a 6-page printed report. Which order of work is most sensible?", options:[
-     {t:"Body text first, then headings from a scale, then details", ok:true, why:"The body is where readers spend their time; everything else relates to it."},
-     {t:"Pick headline colors first, then fit the body into what space is left", why:"Squeezing the body into leftover space hurts reading."},
-     {t:"Choose the smallest size that fits all the text on fewer pages", why:"Shrinking text to fit hurts every reader."},
-     {t:"Set each page separately, with its own sizes", why:"One plan keeps the report consistent."}
+     {t:"Body text first, then headings from a scale, then details", ok:true, why:"Readers spend most of their time on the body text, and the other sizes depend on it."},
+     {t:"Pick headline colors first, then fit the body into what space is left", why:"If the body text only gets the space that’s left, it will be hard to read."},
+     {t:"Choose the smallest size that fits all the text on fewer pages", why:"Everyone finds it harder to read text that was made smaller just to save pages."},
+     {t:"Set each page separately, with its own sizes", why:"With one plan for all six pages, the report looks consistent."}
    ]},
    {id:"d1u6-cp12", lesson:"d1u6-l12", level:3, q:"A museum makes a sign in English and Japanese. Which plan is best?", options:[
-     {t:"A font made for each script, sizes matched by eye, and a check by a Japanese reader", ok:true, why:"Fonts, balance and a native check cover the main risks."},
-     {t:"The same point size for both, so they look equal", why:"Japanese characters fill their squares and often look bigger at the same size."},
-     {t:"A Latin font with a brush look for the English, so it matches Japan", why:"Stereotype fonts rely on clichés instead of good typography."},
-     {t:"Tracking +200 on the Japanese so it fills the same width as the English", why:"Wide tracking breaks the even rhythm of the characters."}
+     {t:"A font made for each script, sizes matched by eye, and a check by a Japanese reader", ok:true, why:"This plan covers the main risks: the wrong font, sizes that don’t match, and mistakes in the Japanese."},
+     {t:"The same point size for both, so they look equal", why:"Japanese characters fill their squares, so they often look bigger at the same point size."},
+     {t:"A Latin font with a brush look for the English, so it matches Japan", why:"A brush font like this relies on a cliché about Japan. It isn’t good typography."},
+     {t:"Tracking +200 on the Japanese so it fills the same width as the English", why:"Japanese characters have an even rhythm, and wide tracking breaks it."}
    ]},
    {id:"d1u6-cp13", lesson:"d1u6-l13", level:2, q:"A designer builds a scale with body 16 px and ratio 1.5 for a long article on a phone. Headings break into five lines. What is the best fix?", options:[
-     {t:"Use a smaller ratio, such as 1.2", ok:true, why:"Small ratios keep headings modest on narrow screens."},
-     {t:"Make the body text 12 px so the headings shrink too", why:"Body text that small is hard to read on a phone."},
-     {t:"Keep the scale and cut the heading words to one each", why:"Short headings help, but the ratio is the cause."},
-     {t:"Use capitals for the headings so they fit better", why:"Capitals are wider and slower to read."}
+     {t:"Use a smaller ratio, such as 1.2", ok:true, why:"With a smaller ratio, the headings don’t get too big for the narrow screen."},
+     {t:"Make the body text 12 px so the headings shrink too", why:"12 px is hard to read on a phone."},
+     {t:"Keep the scale and cut the heading words to one each", why:"Short headings help, but the big ratio is what makes them break."},
+     {t:"Use capitals for the headings so they fit better", why:"Capitals are wider, so they need more room, and people read them more slowly."}
    ]},
    {id:"d1u6-cp14", lesson:"d1u6-l14", level:2, q:"You compare your starting and final article pages. Which comparison is the most useful?", options:[
-     {t:"“Final lines hold 55 characters, not 95, so the next line is easy to find.”", ok:true, why:"It names a change, a number and the effect on readers."},
-     {t:"“The final one is better.”", why:"A judgment with no reason doesn’t teach you anything."},
-     {t:"“The final one took me longer to make.”", why:"Time spent doesn’t say whether the page reads better."},
-     {t:"“The final one uses more fonts and colors, so it is more interesting to look at for longer.”", why:"More fonts usually make a page less clear."}
+     {t:"“Final lines hold 55 characters, not 95, so the next line is easy to find.”", ok:true, why:"The sentence names a change, gives numbers and says how the change helps readers."},
+     {t:"“The final one is better.”", why:"Without a reason, you can’t learn anything from “better”."},
+     {t:"“The final one took me longer to make.”", why:"The time you spent doesn’t tell you if the page is easier to read."},
+     {t:"“The final one uses more fonts and colors, so it is more interesting to look at for longer.”", why:"A page usually gets less clear when you add more fonts."}
    ]}
   ],
   codex:[
@@ -2590,519 +2590,519 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u6-q01", lesson:"d1u6-l1", level:1, q:"Which kind of text is “display type”?", options:[
-     {t:"A headline on a poster", ok:true, why:"Display type is big and short, made to be noticed."},
-     {t:"The paragraphs of a novel", why:"That is body text, set for long reading."},
-     {t:"The footnotes in a report", why:"Footnotes are small notes, not display type."},
-     {t:"The ingredients list on a food package, set in very small type", why:"That is small text for reading, not display."}
+     {t:"A headline on a poster", ok:true, why:"Display type is big and short, because people should notice it."},
+     {t:"The paragraphs of a novel", why:"A novel is set in body text, which is made for long reading."},
+     {t:"The footnotes in a report", why:"Footnotes are small notes, and display type is meant to be noticed."},
+     {t:"The ingredients list on a food package, set in very small type", why:"An ingredients list is small text for reading. Display type is big."}
    ]},
    {id:"d1u6-q02", lesson:"d1u6-l1", level:2, q:"A slide will be read from the back of a room, about 8 meters away. A handout with the same words is read at about 40 cm. Roughly how many times taller must the slide’s letters be?", options:[
      {t:"About 20 times", ok:true, why:"8 m is 800 cm, and 800 ÷ 40 = 20."},
-     {t:"About 2 times", why:"The distance grows 20 times, so the size must too."},
-     {t:"About 8 times, one for every meter of distance from the screen", why:"Use the same unit for both distances: 800 cm compared with 40 cm is 20 times."},
-     {t:"The same height", why:"Farther text must be bigger to look the same."}
+     {t:"About 2 times", why:"The distance is 20 times greater, so the letters have to be 20 times taller too."},
+     {t:"About 8 times, one for every meter of distance from the screen", why:"You need the same unit for both distances. 800 cm is 20 times 40 cm."},
+     {t:"The same height", why:"When people are farther away, text must be bigger to look the same."}
    ]},
    {id:"d1u6-q03", lesson:"d1u6-l1", level:1, q:"On the web, what is the usual default size of body text in browsers?", options:[
-     {t:"16 px", ok:true, why:"Major browsers start at 16 px unless the reader changes it."},
-     {t:"10 px", why:"That is much smaller than the default."},
-     {t:"12 pt, the same as most printed letters and reports", why:"Browsers use pixels; the default is 16 px."},
-     {t:"24 px", why:"That is larger than the default."}
+     {t:"16 px", ok:true, why:"Major browsers start with 16 px unless the reader changes it."},
+     {t:"10 px", why:"The usual default is a lot bigger than 10 px."},
+     {t:"12 pt, the same as most printed letters and reports", why:"Browsers use pixels, and their default is 16 px."},
+     {t:"24 px", why:"The usual default is smaller than 24 px."}
    ]},
    {id:"d1u6-q04", lesson:"d1u6-l13", level:2, q:"Body text is 18 px and the ratio is 1.2. What size is the caption, one step **down**?", options:[
-     {t:"15 px", ok:true, why:"18 ÷ 1.2 = 15."},
-     {t:"21.6 px", why:"That is one step up: 18 × 1.2."},
-     {t:"16.8 px", why:"You subtracted 1.2 px. A scale divides: 18 ÷ 1.2."},
-     {t:"12 px", why:"That would be a ratio of 1.5."}
+     {t:"15 px", ok:true, why:"To go one step down, divide by the ratio: 18 ÷ 1.2 = 15."},
+     {t:"21.6 px", why:"You went one step up: 18 × 1.2."},
+     {t:"16.8 px", why:"You subtracted 1.2 px. To go down a scale, you divide: 18 ÷ 1.2."},
+     {t:"12 px", why:"You’d get 12 px with a ratio of 1.5."}
    ]},
    {id:"d1u6-q05", lesson:"d1u6-l1", level:3, q:"Hana designs a newsletter for a seniors’ club, to be printed and read at home. Which body size is the best starting point?", options:[
-     {t:"About 12–14 pt, checked with real readers", ok:true, why:"Older readers often need more than the usual 10–12 pt."},
-     {t:"8 pt, so that everything fits on one page", why:"Shrinking text to fit hurts older readers most."},
-     {t:"10 pt, because it is the smallest size in Butterick’s range for print", why:"The low end of the range is risky for this audience."},
-     {t:"Any size, because readers can zoom", why:"Printed pages can’t be zoomed."}
+     {t:"About 12–14 pt, checked with real readers", ok:true, why:"Older readers often need text that’s bigger than the usual 10–12 pt."},
+     {t:"8 pt, so that everything fits on one page", why:"Small text is hardest on older readers, even if it saves a page."},
+     {t:"10 pt, because it is the smallest size in Butterick’s range for print", why:"10 pt is at the low end of the range, so it may be too small for these readers."},
+     {t:"Any size, because readers can zoom", why:"The newsletter is printed, and nobody can zoom a printed page."}
    ]},
    {id:"d1u6-q06", lesson:"d1u6-l13", level:2, fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><text transform="translate(30 50) scale(1.3)">Aa</text><text transform="translate(80 50) scale(1.4)">Aa</text><text transform="translate(136 50) scale(1.5)">Aa</text><text transform="translate(196 50) scale(1.6)">Aa</text><text x="10" y="76" font-weight="bold">B</text><text transform="translate(30 108) scale(1.2)">Aa</text><text transform="translate(80 108) scale(1.8)">Aa</text><text transform="translate(150 108) scale(2.7)">Aa</text></svg>', alt:"Two rows of the letters Aa. Row A has four sizes that differ only a little from each other. Row B has three sizes with large, clear steps.", q:"Which row shows sizes from a type scale with clear steps?", options:[
-     {t:"A", why:"The sizes are so close that they look like mistakes."},
-     {t:"B", ok:true, why:"Each step is clearly bigger, as in a scale with a ratio of 1.5."},
-     {t:"Both", why:"Row A’s steps are too small to tell apart."},
-     {t:"Neither", why:"Row B shows clear steps."}
+     {t:"A", why:"The sizes in A are so close that the differences look like mistakes."},
+     {t:"B", ok:true, why:"In B, each size is clearly bigger than the last, as in a scale with a ratio of 1.5."},
+     {t:"Both", why:"The steps in row A are too small to see clearly."},
+     {t:"Neither", why:"Row B does have clear steps."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u6-q07", lesson:"d1u6-l2", level:1, q:"From where to where is leading measured?", options:[
-     {t:"From one baseline to the next", ok:true, why:"It includes the letters as well as the gap."},
-     {t:"From the bottom of one line to the top of the next", why:"That is only the gap."},
-     {t:"From the top of the page to the first line", why:"That is a margin."},
-     {t:"Between two letters", why:"That is letter spacing."}
+     {t:"From one baseline to the next", ok:true, why:"The distance includes the letters as well as the gap."},
+     {t:"From the bottom of one line to the top of the next", why:"You’d only measure the gap that way, without the letters."},
+     {t:"From the top of the page to the first line", why:"The space at the top of the page is the margin."},
+     {t:"Between two letters", why:"The space between two letters is letter spacing."}
    ]},
    {id:"d1u6-q08", lesson:"d1u6-l2", level:2, q:"Ji-woo sets a poster headline in two lines at 60 px with a line height of 1.5, the same as her body text. What should she change?", options:[
-     {t:"Reduce the headline’s line height to about 1.0–1.2", ok:true, why:"Big type needs a smaller multiple, or its lines fall apart."},
-     {t:"Increase the headline’s line height to 2.0 so that it looks more important", why:"More space would make it fall apart even more."},
-     {t:"Use the same line height everywhere, as she did", why:"Headings and body need different multiples."},
-     {t:"Make the headline smaller", why:"Size isn’t the problem; the leading is."}
+     {t:"Reduce the headline’s line height to about 1.0–1.2", ok:true, why:"Big type needs a smaller multiple, or the lines don’t seem to belong together."},
+     {t:"Increase the headline’s line height to 2.0 so that it looks more important", why:"With even more space, the two lines would look even less like one headline."},
+     {t:"Use the same line height everywhere, as she did", why:"Headings and body text need different line heights."},
+     {t:"Make the headline smaller", why:"The size is fine. The headline has too much leading."}
    ]},
    {id:"d1u6-q09", lesson:"d1u6-l2", level:1, q:"Which range does Butterick recommend for the line spacing of body text?", options:[
-     {t:"120–145% of the point size", ok:true, why:"That is about 1.2 to 1.45."},
-     {t:"80–100% of the point size", why:"That is tighter than the type itself."},
-     {t:"200–250% of the point size, like double spacing", why:"That is far too loose for body text."},
-     {t:"Exactly 100%", why:"That is very tight; lines may touch."}
+     {t:"120–145% of the point size", ok:true, why:"Butterick’s range is the same as a line height of about 1.2 to 1.45."},
+     {t:"80–100% of the point size", why:"80% would make the lines even closer than the size of the type."},
+     {t:"200–250% of the point size, like double spacing", why:"This much space is far too loose for body text."},
+     {t:"Exactly 100%", why:"100% is very tight, and the lines may touch."}
    ]},
    {id:"d1u6-q10", lesson:"d1u6-l2", level:2, q:"A website separates paragraphs with a gap. A designer also adds a first-line indent to every paragraph. What is the issue?", options:[
-     {t:"Two signals for one break; choose one", ok:true, why:"The indent and the gap say the same thing twice."},
-     {t:"Websites can’t show indents", why:"They can; the issue is doubling."},
-     {t:"Indents are only allowed in Japanese", why:"Indents are common in many languages."},
-     {t:"There is no issue: more signals always help readers find paragraphs", why:"Doubled signals make the page look full of holes."}
+     {t:"Two signals for one break; choose one", ok:true, why:"The indent and the gap both say “new paragraph”, so you only need one of them."},
+     {t:"Websites can’t show indents", why:"Websites can show indents. The problem is that there are two signals."},
+     {t:"Indents are only allowed in Japanese", why:"Many languages use indents."},
+     {t:"There is no issue: more signals always help readers find paragraphs", why:"With both signals, the page looks like it’s full of holes."}
    ]},
    {id:"d1u6-q11", lesson:"d1u6-l2", level:3, q:"A Hindi version of a flyer uses the same line height as the English one, 1.2, and vowel signs from one line almost touch the next. What is the best fix?", options:[
-     {t:"Increase the line height for the Hindi text", ok:true, why:"Devanagari has marks above and below and needs more leading."},
-     {t:"Make the Hindi text smaller", why:"Smaller text is harder to read; add leading instead."},
-     {t:"Add tracking to the Hindi text", why:"Tracking breaks the headline that joins Devanagari letters."},
-     {t:"Switch the Hindi text to capitals", why:"Devanagari has no capital letters."}
+     {t:"Increase the line height for the Hindi text", ok:true, why:"Devanagari has marks above and below the letters, so it needs more leading."},
+     {t:"Make the Hindi text smaller", why:"Smaller text is harder to read. Add more leading."},
+     {t:"Add tracking to the Hindi text", why:"Devanagari letters are joined by a line at the top, and tracking breaks it."},
+     {t:"Switch the Hindi text to capitals", why:"Devanagari doesn’t have capital letters."}
    ]},
    {id:"d1u6-q12", lesson:"d1u6-l2", level:2, q:"Text is 12 pt with 18 pt leading. How do designers write this, and what is the multiple?", options:[
-     {t:"12/18, a multiple of 1.5", ok:true, why:"18 ÷ 12 = 1.5."},
-     {t:"18/12, a multiple of 0.67", why:"Size comes first: 12/18."},
-     {t:"12/18, a multiple of 6", why:"The multiple is 18 ÷ 12, not 18 − 12."},
-     {t:"12 × 18, a multiple of 216", why:"Leading isn’t multiplied by the size."}
+     {t:"12/18, a multiple of 1.5", ok:true, why:"You write the size first and then the leading, and 18 ÷ 12 = 1.5."},
+     {t:"18/12, a multiple of 0.67", why:"The size comes first, so it’s 12/18."},
+     {t:"12/18, a multiple of 6", why:"You subtracted 12 from 18. To find the multiple, divide: 18 ÷ 12."},
+     {t:"12 × 18, a multiple of 216", why:"You don’t multiply the leading by the size."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u6-q13", lesson:"d1u6-l3", level:1, q:"What does a typographer mean by the “measure”?", options:[
-     {t:"The length of a line of text", ok:true, why:"It is usually counted in characters per line."},
-     {t:"The size of the type", why:"Size is a separate setting."},
-     {t:"The space between lines", why:"That is leading."},
-     {t:"The width of the page including margins", why:"The measure is the line, not the page."}
+     {t:"The length of a line of text", ok:true, why:"Typographers usually count the measure in characters per line."},
+     {t:"The size of the type", why:"The size of the type is a separate setting."},
+     {t:"The space between lines", why:"The space between lines is called leading."},
+     {t:"The width of the page including margins", why:"The measure is the length of a line of text, so the margins don’t count."}
    ]},
    {id:"d1u6-q14", lesson:"d1u6-l3", level:2, q:"A line holds about 2.5 alphabets’ worth of characters. What does Butterick’s alphabet test say?", options:[
-     {t:"It is a comfortable length", ok:true, why:"Two to three alphabets, about 52–78 characters, is comfortable."},
-     {t:"It is too short", why:"Too short would be under two alphabets."},
-     {t:"It is too long", why:"Too long would be over three alphabets."},
-     {t:"The test only works for languages other than English", why:"The test is for the Latin alphabet."}
+     {t:"It is a comfortable length", ok:true, why:"Two to three alphabets, or about 52–78 characters, is a comfortable length."},
+     {t:"It is too short", why:"A line is too short if it has fewer than two alphabets."},
+     {t:"It is too long", why:"A line is too long if it has more than three alphabets."},
+     {t:"The test only works for languages other than English", why:"The test uses the Latin alphabet, so it does work for English."}
    ]},
    {id:"d1u6-q15", lesson:"d1u6-l3", level:3, q:"A colleague says: “Research proves that 66 characters per line is the fastest to read.” What is the most accurate reply?", options:[
-     {t:"Not quite: long lines were often as fast or faster, but readers preferred medium ones", ok:true, why:"The evidence is more mixed than the claim."},
-     {t:"Yes, all studies agree that 66 characters is always the fastest", why:"Studies found long lines often read as fast or faster."},
-     {t:"No, research shows the shortest lines are best", why:"Very short lines were slower."},
-     {t:"Line length has never been studied", why:"It has been studied many times."}
+     {t:"Not quite: long lines were often as fast or faster, but readers preferred medium ones", ok:true, why:"The studies don’t all point the same way, so “proves” is too strong."},
+     {t:"Yes, all studies agree that 66 characters is always the fastest", why:"Studies found that people often read long lines as fast or faster."},
+     {t:"No, research shows the shortest lines are best", why:"People read very short lines more slowly."},
+     {t:"Line length has never been studied", why:"Researchers have studied line length many times."}
    ]},
    {id:"d1u6-q16", lesson:"d1u6-l3", level:2, q:"Which measure does WCAG 1.4.8 (level AAA) mention for Chinese, Japanese and Korean text?", options:[
-     {t:"40 characters or fewer", ok:true, why:"It is half of the 80 suggested for other scripts."},
-     {t:"80 characters or fewer, the same as for English", why:"CJK gets a lower limit: 40."},
-     {t:"120 characters", why:"That is much longer than suggested."},
-     {t:"There is no guidance for these scripts", why:"WCAG names CJK specifically."}
+     {t:"40 characters or fewer", ok:true, why:"For other scripts, WCAG suggests 80 characters, so this is half as many."},
+     {t:"80 characters or fewer, the same as for English", why:"The limit for Chinese, Japanese and Korean is lower: 40."},
+     {t:"120 characters", why:"120 characters is much longer than WCAG suggests."},
+     {t:"There is no guidance for these scripts", why:"WCAG does name Chinese, Japanese and Korean in this criterion."}
    ]},
    {id:"d1u6-q17", lesson:"d1u6-l3", level:2, q:"A designer widens a column from about 55 to about 80 characters per line. Which other setting should she check first?", options:[
-     {t:"Line height: longer lines need a little more", ok:true, why:"Size, measure and leading work as a team."},
-     {t:"The color of the headline", why:"Color doesn’t help the eye find the next line."},
-     {t:"Tracking: longer lines need negative tracking", why:"Tracking isn’t the tool for long lines."},
-     {t:"Nothing: line length doesn’t affect other settings", why:"It affects leading."}
+     {t:"Line height: longer lines need a little more", ok:true, why:"Size, line length and leading affect each other, so if you change one, check the others."},
+     {t:"The color of the headline", why:"The headline color doesn’t help the eye find the next line of body text."},
+     {t:"Tracking: longer lines need negative tracking", why:"Longer lines need a different change. Tracking won’t help here."},
+     {t:"Nothing: line length doesn’t affect other settings", why:"Line length does affect other settings, especially the leading."}
    ]},
    {id:"d1u6-q18", lesson:"d1u6-l3", level:2, fig:'<svg viewBox="0 0 340 128"><rect class="d-panel" x="10" y="8" width="150" height="94" rx="4" stroke-width="2"/><rect class="d-softf" x="18" y="18" width="134" height="4"/><rect class="d-softf" x="18" y="26" width="134" height="4"/><rect class="d-softf" x="18" y="34" width="134" height="4"/><rect class="d-softf" x="18" y="42" width="134" height="4"/><rect class="d-softf" x="18" y="50" width="134" height="4"/><rect class="d-softf" x="18" y="58" width="100" height="4"/><rect class="d-panel" x="180" y="8" width="150" height="94" rx="4" stroke-width="2"/><rect class="d-softf" x="188" y="18" width="62" height="4"/><rect class="d-softf" x="188" y="26" width="62" height="4"/><rect class="d-softf" x="188" y="34" width="62" height="4"/><rect class="d-softf" x="188" y="42" width="62" height="4"/><rect class="d-softf" x="188" y="50" width="40" height="4"/><rect class="d-softf" x="260" y="18" width="62" height="4"/><rect class="d-softf" x="260" y="26" width="62" height="4"/><rect class="d-softf" x="260" y="34" width="62" height="4"/><rect class="d-softf" x="260" y="42" width="50" height="4"/><text x="85" y="122" text-anchor="middle" font-weight="bold">A</text><text x="255" y="122" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two A4 page sketches with the same small body text. A has one block of lines across the whole page width. B has the same text in two columns.", q:"Both pages use 10 pt body text. Which gives a more comfortable measure?", options:[
-     {t:"A", why:"One column across A4 at 10 pt is about 100 characters or more."},
-     {t:"B", ok:true, why:"Two columns keep each line at about 45 characters."},
-     {t:"They are the same", why:"The line lengths are very different."},
-     {t:"Neither can be judged without the font name", why:"At this size, the difference is clear for any common typeface."}
+     {t:"A", why:"One column across an A4 page at 10 pt has about 100 characters or more per line."},
+     {t:"B", ok:true, why:"With two columns, each line has only about 45 characters."},
+     {t:"They are the same", why:"The lines in A are much longer than the lines in B."},
+     {t:"Neither can be judged without the font name", why:"The difference is so big that it’s clear with any common typeface."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u6-q19", lesson:"d1u6-l4", level:1, q:"What is the difference between tracking and kerning?", options:[
-     {t:"Tracking changes spacing across a range of text; kerning changes one pair", ok:true, why:"That is the key difference."},
-     {t:"Tracking is vertical; kerning is horizontal", why:"Both are horizontal; vertical space is leading."},
-     {t:"They are two names for the same setting, used by different apps and different countries", why:"They work on different amounts of text."},
-     {t:"Kerning changes the size of letters", why:"Kerning changes space, not size."}
+     {t:"Tracking changes spacing across a range of text; kerning changes one pair", ok:true, why:"You track a whole word or paragraph, and you kern two letters."},
+     {t:"Tracking is vertical; kerning is horizontal", why:"Both of them change horizontal space. Vertical space is called leading."},
+     {t:"They are two names for the same setting, used by different apps and different countries", why:"They’re two different settings, and they work on different amounts of text."},
+     {t:"Kerning changes the size of letters", why:"Kerning changes the space between letters. The letters stay the same size."}
    ]},
    {id:"d1u6-q20", lesson:"d1u6-l4", level:2, q:"Kwame sets the subtitle of a report in lowercase with tracking +80 “to look elegant”. What is the best advice?", options:[
-     {t:"Set lowercase text back to 0; keep extra tracking for capitals", ok:true, why:"Lowercase rarely needs tracking; capitals do."},
-     {t:"Increase it to +200 for more elegance", why:"Wider tracking makes lowercase words fall apart."},
+     {t:"Set lowercase text back to 0; keep extra tracking for capitals", ok:true, why:"Capitals often need extra tracking, but lowercase text rarely does."},
+     {t:"Increase it to +200 for more elegance", why:"With wider tracking, lowercase words fall apart."},
      {t:"Track the body text to match the subtitle", why:"Body text should stay at 0."},
-     {t:"Kern every letter pair by hand instead, so that the whole subtitle looks more even", why:"The problem is the tracking itself."}
+     {t:"Kern every letter pair by hand instead, so that the whole subtitle looks more even", why:"The tracking is what makes the subtitle look wrong, so kerning won’t fix it."}
    ]},
    {id:"d1u6-q21", lesson:"d1u6-l4", level:2, q:"In most design apps, tracking +150 on 24 px text adds how much space after each letter?", options:[
-     {t:"3.6 px", ok:true, why:"150/1000 em = 0.15 em; 0.15 × 24 = 3.6 px."},
-     {t:"150 px", why:"Tracking is in thousandths of an em."},
-     {t:"15 px", why:"That would be 0.625 em."},
-     {t:"0.15 px", why:"Multiply 0.15 by the font size: 3.6 px."}
+     {t:"3.6 px", ok:true, why:"+150 means 150/1000 em, or 0.15 em. So it’s 0.15 × 24 = 3.6 px."},
+     {t:"150 px", why:"Tracking isn’t measured in pixels. It’s measured in thousandths of an em."},
+     {t:"15 px", why:"15 px would be 0.625 em, and +150 is less than that."},
+     {t:"0.15 px", why:"0.15 is the value in em. Multiply it by the font size to get 3.6 px."}
    ]},
    {id:"d1u6-q22", lesson:"d1u6-l4", level:3, q:"A designer kerns a big headline by making the distance between every pair of letters exactly the same. Why might it still look uneven?", options:[
-     {t:"Letter shapes hold different amounts of space", ok:true, why:"The eye judges areas of space, not distances."},
-     {t:"Because equal distances are impossible to set", why:"Apps can set them; the eye still sees unevenness."},
-     {t:"Because kerning only works on lowercase", why:"Kerning works on any letters."},
-     {t:"Because headlines must always be tracked at +200", why:"Big headlines are often tracked slightly tighter."}
+     {t:"Letter shapes hold different amounts of space", ok:true, why:"The eye sees areas of space between letters. It doesn’t measure distances."},
+     {t:"Because equal distances are impossible to set", why:"Design apps can set equal distances. The word still looks uneven."},
+     {t:"Because kerning only works on lowercase", why:"You can kern any letters, including capitals."},
+     {t:"Because headlines must always be tracked at +200", why:"There’s no rule like this. Big headlines often have slightly tighter tracking."}
    ]},
    {id:"d1u6-q23", lesson:"d1u6-l4", level:2, q:"Why should you not add tracking to a heading in Arabic?", options:[
-     {t:"It breaks the joins between letters", ok:true, why:"Arabic letters connect; tracking separates them."},
-     {t:"Arabic has no headings", why:"Arabic texts have headings like any language."},
-     {t:"Arabic headings must always be set in capitals", why:"Arabic has no capital letters."},
-     {t:"Tracking makes Arabic run left to right", why:"Tracking doesn’t change direction."}
+     {t:"It breaks the joins between letters", ok:true, why:"Arabic letters are connected, and tracking pulls them apart."},
+     {t:"Arabic has no headings", why:"Arabic texts have headings, like texts in any language."},
+     {t:"Arabic headings must always be set in capitals", why:"Arabic doesn’t have capital letters."},
+     {t:"Tracking makes Arabic run left to right", why:"Tracking doesn’t change the direction of the text."}
    ]},
    {id:"d1u6-q24", lesson:"d1u6-l4", level:2, fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><g transform="translate(30 56) scale(2.6)"><text x="0" y="0">T</text><text x="10" y="0">o</text><text x="19" y="0">p</text></g><text x="180" y="18" font-weight="bold">B</text><g transform="translate(200 56) scale(2.6)"><text x="0" y="0">T</text><text x="6.6" y="0">o</text><text x="15.4" y="0">p</text></g><text class="s" x="10" y="104">The word Top, set large, twice.</text></svg>', alt:"The word Top set large, twice. In A, there is a wide gap between the T and the o. In B, the o is tucked under the bar of the T, so the spacing looks even.", q:"Which version is kerned well?", options:[
-     {t:"A", why:"The bar of the T leaves a big gap before the o."},
-     {t:"B", ok:true, why:"The o moves under the T’s bar, so the space looks even."},
-     {t:"Both are the same", why:"The T–o gap is clearly different."},
-     {t:"Neither, because the word is too short to kern", why:"Short words in big type often need kerning most."}
+     {t:"A", why:"In A, the bar of the T leaves a big gap before the o."},
+     {t:"B", ok:true, why:"In B, the o moves under the bar of the T, so the space looks even."},
+     {t:"Both are the same", why:"Look at the gap between the T and the o. It’s clearly different."},
+     {t:"Neither, because the word is too short to kern", why:"In big type, short words often need kerning the most."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u6-q25", lesson:"d1u6-l5", level:1, q:"What is the “rag” of a paragraph?", options:[
-     {t:"Its uneven edge", ok:true, why:"For flush left text, the rag is the right edge."},
-     {t:"Its first line", why:"That is just the first line."},
-     {t:"The gap between paragraphs", why:"That is paragraph spacing."},
-     {t:"A white path of gaps running down justified text", why:"That is a river."}
+     {t:"Its uneven edge", ok:true, why:"In flush left text, the rag is the edge on the right."},
+     {t:"Its first line", why:"The rag is a different part of the paragraph, not its first line."},
+     {t:"The gap between paragraphs", why:"The gap between paragraphs is called paragraph spacing."},
+     {t:"A white path of gaps running down justified text", why:"A white path of gaps is called a river."}
    ]},
    {id:"d1u6-q26", lesson:"d1u6-l5", level:2, q:"A Hebrew flyer is designed by someone used to English, and its paragraphs are set flush left. What should change?", options:[
-     {t:"Set the Hebrew paragraphs flush right", ok:true, why:"Hebrew readers return to the right edge."},
-     {t:"Center them", why:"Centered long text is hard to read in any language."},
-     {t:"Justify them, with no hyphens", why:"Flush right is the natural, safer choice."},
-     {t:"Nothing: alignment is the same in every language and every script", why:"Right-to-left scripts start lines on the right."}
+     {t:"Set the Hebrew paragraphs flush right", ok:true, why:"Hebrew readers go back to the right edge after each line, so that edge should be straight."},
+     {t:"Center them", why:"Long texts are hard to read in any language when they’re centered."},
+     {t:"Justify them, with no hyphens", why:"Justified text can leave gaps. Flush right is the natural and safer choice."},
+     {t:"Nothing: alignment is the same in every language and every script", why:"Hebrew is written from right to left, so its lines start on the right."}
    ]},
    {id:"d1u6-q27", lesson:"d1u6-l5", level:2, q:"What three things does justified text need to look good?", options:[
-     {t:"Long enough lines, hyphenation and a check for rivers", ok:true, why:"Short lines and no hyphens cause big gaps."},
-     {t:"Short lines, wide tracking and no hyphens", why:"Those make gaps and rivers worse."},
-     {t:"Capitals, centered titles and a serif typeface", why:"None of these fix stretched word spaces."},
-     {t:"Tight leading, bold text and underlines", why:"None of these affect word gaps."}
+     {t:"Long enough lines, hyphenation and a check for rivers", ok:true, why:"If the lines are short and there are no hyphens, you get big gaps between the words."},
+     {t:"Short lines, wide tracking and no hyphens", why:"With these settings, the gaps and rivers get worse."},
+     {t:"Capitals, centered titles and a serif typeface", why:"None of these stop the spaces between words from stretching."},
+     {t:"Tight leading, bold text and underlines", why:"None of these change the gaps between words."}
    ]},
    {id:"d1u6-q28", lesson:"d1u6-l5", level:3, q:"A one-page flyer for a lost cat has six short lines: “LOST CAT / Gray and white / Answers to Miso / Last seen on Oak Lane / Please call / 555 0118”. Which alignment is reasonable?", options:[
-     {t:"Centered, because the lines are short and few", ok:true, why:"Centering suits short texts like this."},
-     {t:"Justified, so the edges are straight", why:"Short lines would stretch badly."},
-     {t:"Flush right, because it looks unusual", why:"Unusual isn’t a reason here."},
-     {t:"Centered is never acceptable for any kind of text", why:"Centered works for short texts."}
+     {t:"Centered, because the lines are short and few", ok:true, why:"Centered text works well when there are only a few short lines."},
+     {t:"Justified, so the edges are straight", why:"The words in these short lines would be pulled far apart."},
+     {t:"Flush right, because it looks unusual", why:"A lost cat flyer has to be clear. It doesn’t need to look unusual."},
+     {t:"Centered is never acceptable for any kind of text", why:"Centered text is fine for short texts."}
    ]},
    {id:"d1u6-q29", lesson:"d1u6-l5", level:2, q:"Where is the best break for the headline “Free swimming lessons for adults at the city pool”?", options:[
-     {t:"Free swimming lessons / for adults / at the city pool", ok:true, why:"Each line is one phrase."},
-     {t:"Free swimming / lessons for adults at / the city pool", why:"It splits “swimming lessons” and ends on “at”."},
-     {t:"Free / swimming lessons for adults at the city / pool", why:"Very uneven, and it splits “city pool”."},
-     {t:"Free swimming lessons for / adults at the city pool", why:"The first line ends on the small word “for”."}
+     {t:"Free swimming lessons / for adults / at the city pool", ok:true, why:"Each line is one phrase, so the headline is easy to read."},
+     {t:"Free swimming / lessons for adults at / the city pool", why:"The breaks split “swimming lessons”, and the second line ends with “at”."},
+     {t:"Free / swimming lessons for adults at the city / pool", why:"The lines have very different lengths, and the last break splits “city pool”."},
+     {t:"Free swimming lessons for / adults at the city pool", why:"The first line ends with the small word “for”, which belongs to “adults”."}
    ]},
    {id:"d1u6-q30", lesson:"d1u6-l5", level:2, fig:'<svg viewBox="0 0 340 126"><rect class="d-softf" x="10" y="12" width="44" height="6"/><rect class="d-softf" x="80" y="12" width="40" height="6"/><rect class="d-softf" x="10" y="24" width="38" height="6"/><rect class="d-softf" x="74" y="24" width="46" height="6"/><rect class="d-softf" x="10" y="36" width="46" height="6"/><rect class="d-softf" x="82" y="36" width="38" height="6"/><rect class="d-softf" x="10" y="48" width="40" height="6"/><rect class="d-softf" x="76" y="48" width="44" height="6"/><rect class="d-softf" x="190" y="12" width="130" height="6"/><rect class="d-softf" x="190" y="24" width="122" height="6"/><rect class="d-softf" x="190" y="36" width="128" height="6"/><rect class="d-softf" x="190" y="48" width="110" height="6"/><text x="65" y="100" text-anchor="middle" font-weight="bold">A</text><text x="255" y="100" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two paragraphs drawn as bars. A is a narrow justified column with a big gap in the middle of every line, lining up down the paragraph. B is a wider flush left paragraph with even word spacing.", q:"Which paragraph shows a river?", options:[
-     {t:"A", ok:true, why:"The big gaps in a narrow justified column line up into a white path."},
-     {t:"B", why:"B is flush left with even spacing."},
-     {t:"Both", why:"B has no stretched gaps."},
-     {t:"Neither", why:"A’s gaps line up down the paragraph."}
+     {t:"A", ok:true, why:"The column in A is narrow and justified, and its big gaps line up into a white path."},
+     {t:"B", why:"B is flush left, so the spaces between its words are even."},
+     {t:"Both", why:"B has no stretched gaps, so it can’t have a river."},
+     {t:"Neither", why:"The gaps in A line up down the paragraph and make a river."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u6-q31", lesson:"d1u6-l6", level:1, q:"What is a standfirst?", options:[
-     {t:"A short summary under a headline", ok:true, why:"It is also called a deck or dek."},
-     {t:"The name of the writer", why:"That is the byline."},
-     {t:"A small label above the headline", why:"That is the kicker."},
-     {t:"The first paragraph of the body text, set in the same style as the rest of it", why:"The standfirst is set apart from the body."}
+     {t:"A short summary under a headline", ok:true, why:"Some people call it a deck or dek."},
+     {t:"The name of the writer", why:"The line with the writer’s name is called the byline."},
+     {t:"A small label above the headline", why:"The small label above the headline is called the kicker."},
+     {t:"The first paragraph of the body text, set in the same style as the rest of it", why:"A standfirst has its own style, so it’s separate from the body text."}
    ]},
    {id:"d1u6-q32", lesson:"d1u6-l6", level:2, q:"A report uses bold, italic, underline, capitals, three colors and five sizes for its headings. Readers say it looks noisy. What is the best advice?", options:[
-     {t:"Use a few clearly different styles", ok:true, why:"Few clear styles are easier to learn."},
-     {t:"Add a sixth size for balance", why:"More styles add more noise."},
-     {t:"Underline everything so it looks consistent", why:"Underlines mean links and add noise."},
-     {t:"Make every heading the same as the body", why:"Then there is no hierarchy."}
+     {t:"Use a few clearly different styles", ok:true, why:"Readers learn a few clear styles quickly."},
+     {t:"Add a sixth size for balance", why:"One more size would make the report look even noisier."},
+     {t:"Underline everything so it looks consistent", why:"Underlined text looks like a link, and more underlines add more noise."},
+     {t:"Make every heading the same as the body", why:"If the headings look like the body text, readers can’t find them."}
    ]},
    {id:"d1u6-q33", lesson:"d1u6-l6", level:2, q:"Which tool usually separates a subheading from the text above it most effectively?", options:[
-     {t:"Space above and below it", ok:true, why:"Lesson 7 calls space one of the strongest hierarchy tools: more space above a subheading than below ties it to its own text."},
-     {t:"Underlining", why:"On screens, underlines look like links, and they add noise to a heading."},
-     {t:"A much bigger size", why:"A small step is usually enough; a big jump makes the subheading compete with the headline."},
-     {t:"Using all capitals with a bright color, a line above and a line below", why:"Many cues together add noise."}
+     {t:"Space above and below it", ok:true, why:"In lesson 7, space is one of the strongest hierarchy tools. More space above a subheading than below it shows that it belongs to its own text."},
+     {t:"Underlining", why:"On a screen, underlined text looks like a link, and underlines add noise to a heading."},
+     {t:"A much bigger size", why:"A small step is usually enough. If the subheading is much bigger, it competes with the headline."},
+     {t:"Using all capitals with a bright color, a line above and a line below", why:"This is too much at once, and it makes the page noisy."}
    ]},
    {id:"d1u6-q34", lesson:"d1u6-l6", level:3, q:"On an app screen, details under each item are in a light gray with a contrast of 3 : 1 to make the hierarchy clear. What is the problem?", options:[
-     {t:"The details fail the 4.5 : 1 minimum for normal text", ok:true, why:"Lighter is fine, but readable contrast comes first."},
-     {t:"Gray can never be used for text", why:"Gray works if the contrast is high enough."},
-     {t:"There is no problem: hierarchy matters more than contrast on small screens", why:"Text that can’t be read has no place in the hierarchy."},
-     {t:"The details should be bigger than the titles", why:"That would reverse the hierarchy."}
+     {t:"The details fail the 4.5 : 1 minimum for normal text", ok:true, why:"The details can be lighter than the names, but people must still be able to read them."},
+     {t:"Gray can never be used for text", why:"You can use gray for text if the contrast is high enough."},
+     {t:"There is no problem: hierarchy matters more than contrast on small screens", why:"If people can’t read the details, the hierarchy doesn’t help them."},
+     {t:"The details should be bigger than the titles", why:"The details would look more important than the titles."}
    ]},
    {id:"d1u6-q35", lesson:"d1u6-l6", level:2, q:"Why might a news site give the byline and the photo caption the same style?", options:[
-     {t:"Both are small notes; one style keeps the styles few", ok:true, why:"Fewer styles make the hierarchy easier to learn."},
-     {t:"Because WCAG requires bylines and captions to match", why:"WCAG has no such rule."},
-     {t:"Because captions are always written by the same person", why:"The reason is visual, not who wrote them."},
-     {t:"It is a mistake", why:"It is a common, sensible choice."}
+     {t:"Both are small notes; one style keeps the styles few", ok:true, why:"The fewer styles you use, the faster readers understand what each one means."},
+     {t:"Because WCAG requires bylines and captions to match", why:"WCAG doesn’t have a rule about this."},
+     {t:"Because captions are always written by the same person", why:"It doesn’t matter who writes them. The reason is how they look on the page."},
+     {t:"It is a mistake", why:"Many sites do this, and it’s a sensible choice."}
    ]},
    {id:"d1u6-q36", lesson:"d1u6-l6", level:2, fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-rose" x="20" y="18" width="40" height="5" stroke-width="1"/><rect class="d-inkf" x="20" y="28" width="128" height="14"/><rect class="d-softf" x="20" y="50" width="110" height="7"/><rect class="d-softf" x="20" y="68" width="128" height="4"/><rect class="d-softf" x="20" y="76" width="128" height="4"/><rect class="d-softf" x="20" y="84" width="90" height="4"/><rect class="d-panel" x="180" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="128" height="8"/><rect class="d-inkf" x="190" y="32" width="110" height="8"/><rect class="d-inkf" x="190" y="46" width="70" height="8"/><rect class="d-inkf" x="190" y="60" width="128" height="8"/><rect class="d-inkf" x="190" y="74" width="100" height="8"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two page sketches. A has a small colored kicker, a big heavy headline, a medium gray standfirst and small body text. B has five lines that are all the same size and all bold.", q:"Which page lets readers see at once what to read first?", options:[
-     {t:"A", ok:true, why:"It has clear steps: kicker, headline, standfirst and body."},
-     {t:"B", why:"Everything is bold and the same size, so nothing leads."},
-     {t:"Both", why:"B has no levels."},
-     {t:"Neither", why:"A has a clear order."}
+     {t:"A", ok:true, why:"A has clear steps from the kicker and the headline to the standfirst and the body."},
+     {t:"B", why:"In B everything is bold and the same size, so you don’t know where to start."},
+     {t:"Both", why:"B has no levels, because all its text looks the same."},
+     {t:"Neither", why:"A does have a clear order."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u6-q37", lesson:"d1u6-l7", level:1, q:"Which mark belongs between the two city names in “the Nairobi … Mombasa railway”?", options:[
-     {t:"An en dash (–)", ok:true, why:"It shows a connection between two places."},
-     {t:"A hyphen (-)", why:"Hyphens join words into one, not two places."},
-     {t:"An em dash (—)", why:"Em dashes mark breaks in sentences."},
-     {t:"A slash (/)", why:"A slash suggests “or”."}
+     {t:"An en dash (–)", ok:true, why:"The en dash shows that the railway connects two places."},
+     {t:"A hyphen (-)", why:"A hyphen joins words into one word. Here you have two separate places."},
+     {t:"An em dash (—)", why:"An em dash makes a break in a sentence."},
+     {t:"A slash (/)", why:"A slash would look like “Nairobi or Mombasa”."}
    ]},
    {id:"d1u6-q38", lesson:"d1u6-l7", level:2, q:"A printed menu says “Rock ‘n’ roll night” with the first apostrophe as an opening quote mark (‘). What is the correct form?", options:[
-     {t:"Rock ’n’ roll, with two closing-shape apostrophes", ok:true, why:"Both apostrophes stand for missing letters, so both take the closing shape ’."},
-     {t:"Rock ‘n‘ roll, with two opening marks, because the words are quoted", why:"Apostrophes always use the closing shape."},
-     {t:"Rock \"n\" roll", why:"These are straight double quotes, not apostrophes."},
-     {t:"It is already correct", why:"The first mark has the wrong shape."}
+     {t:"Rock ’n’ roll, with two closing-shape apostrophes", ok:true, why:"The apostrophes stand for the missing letters, a and d, so both take the closing shape ’."},
+     {t:"Rock ‘n‘ roll, with two opening marks, because the words are quoted", why:"An apostrophe always has the closing shape, and these two have the opening shape."},
+     {t:"Rock \"n\" roll", why:"These are straight double quotes. You need apostrophes here."},
+     {t:"It is already correct", why:"The first apostrophe still has the wrong shape."}
    ]},
    {id:"d1u6-q39", lesson:"d1u6-l7", level:2, q:"Why should prices in a menu column use tabular figures, or a monospaced font, and be set flush right?", options:[
-     {t:"So the digits and decimal points line up", ok:true, why:"Same-width digits line up in columns."},
-     {t:"So the prices look bigger than the item names", why:"Alignment, not size, is the goal."},
-     {t:"Because flush left is not allowed for numbers", why:"It is allowed; it just aligns badly."},
-     {t:"So the prices use oldstyle figures that blend into the text", why:"Oldstyle figures are for running text, not columns."}
+     {t:"So the digits and decimal points line up", ok:true, why:"If every digit has the same width, the numbers line up under each other."},
+     {t:"So the prices look bigger than the item names", why:"The prices don’t get bigger. The figures are chosen so that the numbers line up well."},
+     {t:"Because flush left is not allowed for numbers", why:"You can set numbers flush left, but then they don’t line up well."},
+     {t:"So the prices use oldstyle figures that blend into the text", why:"Oldstyle figures are for numbers inside a text. They aren’t good for columns."}
    ]},
    {id:"d1u6-q40", lesson:"d1u6-l7", level:3, q:"An international event poster says “Tickets: 1.250”. Readers in some countries think it costs one and a quarter. What should the designer do?", options:[
-     {t:"Add the currency and a clear form, such as “1250 euros”", ok:true, why:"Number formats differ; give context and a clear format."},
-     {t:"Nothing: readers should know the format", why:"Readers from different countries use different formats."},
-     {t:"Use a smaller font", why:"Size doesn’t fix meaning."},
-     {t:"Use oldstyle figures", why:"Figure style doesn’t fix the separator."}
+     {t:"Add the currency and a clear form, such as “1250 euros”", ok:true, why:"Countries write numbers differently, so add the currency and use a form that everyone understands."},
+     {t:"Nothing: readers should know the format", why:"The readers come from different countries, and they’re used to different formats."},
+     {t:"Use a smaller font", why:"A smaller font doesn’t make the number any clearer."},
+     {t:"Use oldstyle figures", why:"Oldstyle figures would look different, but readers could still misread the period."}
    ]},
    {id:"d1u6-q41", lesson:"d1u6-l7", level:2, q:"What is the job of a pull quote?", options:[
-     {t:"To repeat a short line from the text in big type, to catch the eye", ok:true, why:"It is display type, word for word from the text."},
-     {t:"To add a new quote that isn’t in the article", why:"A pull quote repeats words from the text."},
-     {t:"To cite the source of a long quotation", why:"That is a block quote with a citation."},
-     {t:"To list the article’s references at the very end of the page in small type", why:"That is a reference list."}
+     {t:"To repeat a short line from the text in big type, to catch the eye", ok:true, why:"A pull quote is display type, and it repeats the text word for word."},
+     {t:"To add a new quote that isn’t in the article", why:"The words of a pull quote come from the article itself."},
+     {t:"To cite the source of a long quotation", why:"For a long quotation, you use a block quote and cite the source."},
+     {t:"To list the article’s references at the very end of the page in small type", why:"A list of references is called a reference list."}
    ]},
    {id:"d1u6-q42", lesson:"d1u6-l7", level:2, fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><text x="30" y="44">• Bring water and a hat,</text><text x="20" y="62">especially in summer</text><text x="190" y="18" font-weight="bold">B</text><text x="200" y="44">•</text><text x="212" y="44">Bring water and a</text><text x="212" y="62">hat, especially</text><text x="212" y="80">in summer</text></svg>', alt:"Two versions of one list item. In A, the second line wraps back under the bullet. In B, the second and third lines line up with the first word after the bullet.", q:"Which list item uses a hanging indent?", options:[
-     {t:"A", why:"The second line wraps under the bullet."},
-     {t:"B", ok:true, why:"Wrapped lines line up with the text, and the bullet hangs."},
-     {t:"Both", why:"A wraps under the bullet."},
-     {t:"Neither", why:"B uses a hanging indent: its wrapped lines line up with the text."}
+     {t:"A", why:"In A, the second line starts under the bullet."},
+     {t:"B", ok:true, why:"In B, the lines of text start at the same place, and the bullet hangs to the left."},
+     {t:"Both", why:"In A, the second line starts under the bullet, so it has no hanging indent."},
+     {t:"Neither", why:"B does have a hanging indent, because its second line lines up with the text."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u6-q43", lesson:"d1u6-l8", level:1, q:"What is a system font?", options:[
-     {t:"A font already installed on the device", ok:true, why:"It loads instantly."},
-     {t:"A font downloaded with a web page", why:"That is a web font."},
+     {t:"A font already installed on the device", ok:true, why:"The font is already there, so the text appears immediately."},
+     {t:"A font downloaded with a web page", why:"A font that’s downloaded with the page is called a web font."},
      {t:"A font for computer code only", why:"System fonts are used for all kinds of text."},
-     {t:"A font with many weights in one file", why:"That is a variable font."}
+     {t:"A font with many weights in one file", why:"One file with many weights is called a variable font."}
    ]},
    {id:"d1u6-q44", lesson:"d1u6-l8", level:2, q:"Amira uses a very thin weight for 13 px body text in an app. On older phones, users say the text is hard to read. Why?", options:[
-     {t:"Thin strokes at small sizes fall between pixels and look faint", ok:true, why:"Use regular weights for small screen text."},
-     {t:"Thin fonts can’t be shown on phones", why:"They can be shown; they just look faint when small."},
-     {t:"13 px is too big", why:"13 px is small, not big."},
-     {t:"Older phones can only show bold text, so the thin weight is replaced", why:"They show all weights."}
+     {t:"Thin strokes at small sizes fall between pixels and look faint", ok:true, why:"Small text on a screen is easier to read in a regular weight."},
+     {t:"Thin fonts can’t be shown on phones", why:"Phones can show thin fonts. They just look faint when they’re small."},
+     {t:"13 px is too big", why:"13 px is small for body text."},
+     {t:"Older phones can only show bold text, so the thin weight is replaced", why:"Older phones can show all the weights."}
    ]},
    {id:"d1u6-q45", lesson:"d1u6-l8", level:2, q:"Why should web text sizes use relative units such as rem?", options:[
-     {t:"They follow the reader’s text size setting", ok:true, why:"Readers who set bigger text get bigger text."},
-     {t:"They load faster than pixels", why:"Units don’t change loading speed."},
-     {t:"They make text the same size on every device, whatever the reader sets", why:"The point is the opposite: to follow the reader."},
-     {t:"Browsers don’t support pixels", why:"Browsers support pixels."}
+     {t:"They follow the reader’s text size setting", ok:true, why:"If readers choose bigger text on their device, the text on the page gets bigger too."},
+     {t:"They load faster than pixels", why:"The unit doesn’t change how fast the text loads."},
+     {t:"They make text the same size on every device, whatever the reader sets", why:"Relative units do the opposite: the text changes with the reader’s setting."},
+     {t:"Browsers don’t support pixels", why:"Browsers do support pixels."}
    ]},
    {id:"d1u6-q46", lesson:"d1u6-l8", level:3, q:"A designer moves a long article from a computer layout to a phone. The 48 px headline now breaks into five lines. What is the best change?", options:[
-     {t:"Use a smaller scale ratio on phones so the headline is smaller", ok:true, why:"Phones need smaller steps between sizes."},
-     {t:"Make the body text 12 px so the headline looks relatively bigger", why:"Shrinking body text hurts reading."},
-     {t:"Keep it: five lines is normal for a headline", why:"It pushes the article off the first screen."},
-     {t:"Turn the headline into an image", why:"Images of text can’t resize or be read aloud."}
+     {t:"Use a smaller scale ratio on phones so the headline is smaller", ok:true, why:"On a phone, the steps between the sizes should be smaller."},
+     {t:"Make the body text 12 px so the headline looks relatively bigger", why:"Smaller body text is harder to read, and the headline would still have five lines."},
+     {t:"Keep it: five lines is normal for a headline", why:"A headline with five lines pushes the article off the first screen."},
+     {t:"Turn the headline into an image", why:"Text in an image can’t be resized or read aloud by a screen reader."}
    ]},
    {id:"d1u6-q47", lesson:"d1u6-l8", level:2, q:"Which statement about dark mode fits the research in lesson 9?", options:[
-     {t:"Dark on light did better in lit rooms; design dark mode with care too", ok:true, why:"Many readers prefer or need dark mode."},
-     {t:"Dark mode is always better for everyone", why:"The study found an advantage for dark on light."},
-     {t:"Dark mode should be removed from all apps", why:"Readers may need it; design it well instead."},
-     {t:"Polarity has no effect on reading at all", why:"The study found an effect."}
+     {t:"Dark on light did better in lit rooms; design dark mode with care too", ok:true, why:"Many readers prefer dark mode or need it, so it should be easy to read too."},
+     {t:"Dark mode is always better for everyone", why:"The study found that dark text on a light background had an advantage."},
+     {t:"Dark mode should be removed from all apps", why:"Some readers need dark mode, so keep it and design it well."},
+     {t:"Polarity has no effect on reading at all", why:"The study did find an effect."}
    ]},
    {id:"d1u6-q48", lesson:"d1u6-l8", level:2, fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="10" width="150" height="80" rx="10" stroke-width="2"/><rect class="d-softf" x="22" y="26" width="126" height="8"/><rect class="d-softf" x="22" y="42" width="126" height="8"/><rect class="d-softf" x="22" y="58" width="126" height="8"/><rect class="d-softf" x="22" y="74" width="60" height="8"/><rect class="d-panel" x="180" y="10" width="150" height="80" rx="10" stroke-width="2"/><rect class="d-softf" x="192" y="26" width="160" height="8"/><rect class="d-softf" x="192" y="42" width="160" height="8"/><rect class="d-softf" x="192" y="58" width="160" height="8"/><text x="85" y="114" text-anchor="middle" font-weight="bold">A</text><text x="255" y="114" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two phone screens after the reader made text bigger. In A, the lines wrap inside the screen. In B, the lines run past the right edge of the screen.", q:"A reader zoomed text to 200%. Which screen meets the WCAG reflow idea?", options:[
-     {t:"A", ok:true, why:"Lines wrap, so there is no sideways scrolling."},
-     {t:"B", why:"Lines run off the edge, so the reader must scroll sideways."},
-     {t:"Both", why:"B’s lines run off the screen."},
-     {t:"Neither", why:"A wraps correctly."}
+     {t:"A", ok:true, why:"The lines wrap in A, so you don’t have to scroll sideways."},
+     {t:"B", why:"In B, the lines run off the edge, so you have to scroll sideways to read them."},
+     {t:"Both", why:"The lines in B run off the screen."},
+     {t:"Neither", why:"A does wrap its lines correctly."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u6-q49", lesson:"d1u6-l9", level:1, q:"What are “tofu” boxes?", options:[
-     {t:"Empty boxes shown when a font lacks a character", ok:true, why:"Noto was named for “no more tofu”."},
-     {t:"Square Chinese characters", why:"Characters in squares are normal text, not tofu."},
-     {t:"Boxes around pull quotes", why:"That is a layout choice."},
-     {t:"Text boxes that are too small for their text and cut off its last line", why:"That is a layout bug, not tofu."}
+     {t:"Empty boxes shown when a font lacks a character", ok:true, why:"The Noto fonts got their name from “no more tofu”."},
+     {t:"Square Chinese characters", why:"Chinese characters fill a square, but they’re normal text."},
+     {t:"Boxes around pull quotes", why:"A box around a pull quote is a choice in the layout."},
+     {t:"Text boxes that are too small for their text and cut off its last line", why:"If a box cuts off the text, there’s a mistake in the layout. Tofu is something else."}
    ]},
    {id:"d1u6-q50", lesson:"d1u6-l12", level:2, q:"In a Japanese text, a line starts with a closing bracket 」. What has gone wrong?", options:[
-     {t:"The line-breaking rules (kinsoku) weren’t applied", ok:true, why:"Closing brackets and periods shouldn’t start a line."},
-     {t:"Japanese doesn’t use brackets", why:"Japanese uses 「 」 often."},
-     {t:"The text should have been vertical", why:"The rule applies in both directions."},
-     {t:"Nothing: any character may start a line in Japanese", why:"Line-breaking rules forbid some characters at the start of a line."}
+     {t:"The line-breaking rules (kinsoku) weren’t applied", ok:true, why:"By these rules, a closing bracket or a period shouldn’t start a line."},
+     {t:"Japanese doesn’t use brackets", why:"Japanese often uses the brackets 「 」."},
+     {t:"The text should have been vertical", why:"The rule is the same for vertical and horizontal text."},
+     {t:"Nothing: any character may start a line in Japanese", why:"The line-breaking rules don’t allow some characters at the start of a line."}
    ]},
    {id:"d1u6-q51", lesson:"d1u6-l12", level:2, q:"In vertical Japanese text, where does ruby (furigana) usually go?", options:[
-     {t:"To the right of the characters", ok:true, why:"Ruby goes above horizontal text and to the right of vertical text."},
-     {t:"Below the characters", why:"That is not the usual position."},
-     {t:"At the end of the page as footnotes, numbered in order", why:"Ruby goes next to the characters."},
-     {t:"Inside the characters", why:"Ruby is beside them."}
+     {t:"To the right of the characters", ok:true, why:"Ruby goes to the right of vertical text and above horizontal text."},
+     {t:"Below the characters", why:"Ruby doesn’t usually go below the characters."},
+     {t:"At the end of the page as footnotes, numbered in order", why:"Ruby goes right next to the characters, so that readers can see it immediately."},
+     {t:"Inside the characters", why:"Ruby goes beside the characters, not inside them."}
    ]},
    {id:"d1u6-q52", lesson:"d1u6-l12", level:2, q:"In Devanagari, the vowel sign for “i” in कि (ki) appears where?", options:[
-     {t:"Before the consonant, though it is said after it", ok:true, why:"This is a well-known feature of Devanagari."},
-     {t:"Under the consonant", why:"Some vowel signs go below, but not the i-sign."},
-     {t:"After the consonant, in the order it is said, as in most alphabets", why:"The i-sign is written before."},
-     {t:"Nowhere: Devanagari has no vowel signs", why:"Vowel signs are central to Devanagari."}
+     {t:"Before the consonant, though it is said after it", ok:true, why:"Devanagari is well known for this: you write the sign first, but you say it second."},
+     {t:"Under the consonant", why:"Some vowel signs do go below the consonant, but the sign for “i” doesn’t."},
+     {t:"After the consonant, in the order it is said, as in most alphabets", why:"You say the “i” after the consonant, but you write its sign somewhere else."},
+     {t:"Nowhere: Devanagari has no vowel signs", why:"Vowel signs are a central part of Devanagari."}
    ]},
    {id:"d1u6-q53", lesson:"d1u6-l9", level:3, q:"A health flyer must be in English, Arabic and Urdu. What is the best plan?", options:[
-     {t:"Fonts for each script, Arabic and Urdu flush right, checked by native readers", ok:true, why:"That covers fonts, direction and accuracy."},
-     {t:"One Latin font for all three, all flush left", why:"A Latin font may not contain Arabic script, and the direction would be wrong."},
-     {t:"Machine-translate and print without checking", why:"Unchecked translations and shaping often contain errors."},
-     {t:"Put the Arabic and Urdu text in images", why:"Images of text can’t be resized or read aloud."}
+     {t:"Fonts for each script, Arabic and Urdu flush right, checked by native readers", ok:true, why:"This plan covers the fonts and the direction, and native readers can find mistakes."},
+     {t:"One Latin font for all three, all flush left", why:"A Latin font may not have the letters for Arabic and Urdu, and the direction would be wrong."},
+     {t:"Machine-translate and print without checking", why:"Machine translation often has mistakes, and the letters may not be joined correctly."},
+     {t:"Put the Arabic and Urdu text in images", why:"People can’t resize text in an image, and a screen reader can’t read it aloud."}
    ]},
    {id:"d1u6-q54", lesson:"d1u6-l12", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="70" rx="6" stroke-width="2"/><text x="24" y="38" font-weight="bold">Exit</text><text x="146" y="38" text-anchor="end" font-weight="bold">出口</text><text x="24" y="64" class="s">same size</text><rect class="d-panel" x="180" y="10" width="150" height="70" rx="6" stroke-width="2"/><text transform="translate(194 40) scale(1.15)" font-weight="bold">Exit</text><text x="316" y="38" text-anchor="end" font-weight="bold">出口</text><text x="194" y="64" class="s">matched by eye</text><text x="85" y="104" text-anchor="middle" font-weight="bold">A</text><text x="255" y="104" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two bilingual exit signs with the English word Exit and the Japanese word deguchi. In A, both are set at the same size and the Japanese looks bigger. In B, the English has been made slightly bigger so both look balanced.", q:"Which sign balances the two scripts better?", options:[
-     {t:"A", why:"The same number makes the Japanese look bigger."},
-     {t:"B", ok:true, why:"The sizes were matched by eye, so both look equal."},
-     {t:"Both", why:"In A, the scripts look unequal."},
-     {t:"Neither", why:"B looks balanced."}
+     {t:"A", why:"Both sizes have the same number in A, so the Japanese looks bigger."},
+     {t:"B", ok:true, why:"In B, someone matched the sizes by eye, so both scripts look equally big."},
+     {t:"Both", why:"In A, one script looks bigger than the other."},
+     {t:"Neither", why:"The two scripts in B do look balanced."}
    ]},
    {id:"d1u6-q67", lesson:"d1u6-l9", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="8" width="150" height="80" rx="6" stroke-width="2"/><text x="24" y="30" class="s">English</text><rect class="d-softf" x="24" y="38" width="56" height="5"/><rect class="d-softf" x="24" y="50" width="44" height="5"/><text x="88" y="30" class="s">العربية</text><rect class="d-softf" x="88" y="38" width="56" height="5"/><rect class="d-softf" x="88" y="50" width="40" height="5"/><rect class="d-panel" x="180" y="8" width="150" height="80" rx="6" stroke-width="2"/><text x="194" y="30" class="s">English</text><rect class="d-softf" x="194" y="38" width="56" height="5"/><rect class="d-softf" x="194" y="50" width="44" height="5"/><text x="316" y="30" class="s" text-anchor="end">العربية</text><rect class="d-softf" x="260" y="38" width="56" height="5"/><rect class="d-softf" x="276" y="50" width="40" height="5"/><text x="85" y="108" text-anchor="middle" font-weight="bold">B</text><text x="255" y="108" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two bilingual notices, each with an English column on the left and an Arabic column on the right, drawn as bars. In B, the lines of both columns start on the left. In A, the English lines start on the left and the Arabic lines start on a straight right edge.", q:"Which notice sets the Arabic column well?", options:[
-     {t:"A", ok:true, why:"The Arabic is flush right, so its lines start on a straight edge."},
-     {t:"B", why:"The Arabic lines start on a ragged edge, because Arabic is read from the right."},
-     {t:"Both", why:"In B, the Arabic has no straight starting edge."},
-     {t:"Neither", why:"A gives each language its own starting edge."}
+     {t:"A", ok:true, why:"The Arabic in A is flush right, so all its lines start at a straight edge."},
+     {t:"B", why:"Arabic is read from the right, and in B the right edge is ragged. The lines start in different places."},
+     {t:"Both", why:"The Arabic lines in B don’t start at a straight edge."},
+     {t:"Neither", why:"In A, each language has a straight edge on the side where its lines start."}
    ]},
    {id:"d1u6-q68", lesson:"d1u6-l9", level:1, q:"What is kashida?", options:[
-     {t:"Lengthening the joining strokes between Arabic letters", ok:true, why:"It stretches a line without breaking the joins."},
-     {t:"The Arabic name for capital letters", why:"Arabic has no capital letters."},
-     {t:"A style of Arabic writing used for Urdu", why:"That is Nastaliq."},
-     {t:"Extra space added between the letters of an Arabic word", why:"That is tracking, which breaks the joins."}
+     {t:"Lengthening the joining strokes between Arabic letters", ok:true, why:"Kashida makes a line longer, and the letters stay joined."},
+     {t:"The Arabic name for capital letters", why:"Arabic doesn’t have capital letters, so kashida must be something else."},
+     {t:"A style of Arabic writing used for Urdu", why:"The style of Arabic writing used for Urdu is called Nastaliq."},
+     {t:"Extra space added between the letters of an Arabic word", why:"Extra space between letters is called tracking, and it breaks the joins in Arabic."}
    ]},
    {id:"d1u6-q69", lesson:"d1u6-l9", level:2, q:"A video app is redesigned for Arabic readers. Which change is a mistake?", options:[
-     {t:"Flipping the play button so that it points left", ok:true, why:"Media icons such as play aren’t mirrored."},
-     {t:"Moving the back arrow to the top right", why:"The back arrow shows direction, so it is mirrored."},
-     {t:"Setting the video titles flush right", why:"Arabic text starts from the right edge."},
-     {t:"Putting the first item of a row on the right", why:"Reading order starts from the right."}
+     {t:"Flipping the play button so that it points left", ok:true, why:"Media icons such as play aren’t mirrored, so the button should still point right."},
+     {t:"Moving the back arrow to the top right", why:"The back arrow shows a direction, so it’s right to mirror it."},
+     {t:"Setting the video titles flush right", why:"Arabic lines start at the right edge, so this change is right."},
+     {t:"Putting the first item of a row on the right", why:"Arabic readers start on the right, so this change makes sense."}
    ]},
    {id:"d1u6-q70", lesson:"d1u6-l9", level:2, q:"Where do readers of Hebrew usually see vowel points (niqqud) printed?", options:[
-     {t:"In children’s books, poetry, religious texts and texts for learners", ok:true, why:"Most other Hebrew text leaves them out."},
-     {t:"In every newspaper and on every street sign", why:"Everyday Hebrew is usually written without them."},
-     {t:"Only in Arabic texts", why:"Niqqud is a Hebrew system."},
-     {t:"Only at the end of a word, in the five final letter forms", why:"Final forms are letter shapes, not vowel points."}
+     {t:"In children’s books, poetry, religious texts and texts for learners", ok:true, why:"Most other Hebrew texts leave out the vowel points."},
+     {t:"In every newspaper and on every street sign", why:"Everyday Hebrew is usually written without vowel points."},
+     {t:"Only in Arabic texts", why:"Niqqud is part of Hebrew writing."},
+     {t:"Only at the end of a word, in the five final letter forms", why:"The final forms are different shapes of five letters. Vowel points are something else."}
    ]},
    {id:"d1u6-q71", lesson:"d1u6-l12", level:2, q:"In which direction do the columns of traditional Mongolian script go?", options:[
-     {t:"From left to right", ok:true, why:"This is unlike vertical Chinese and Japanese, whose columns go from right to left."},
-     {t:"From right to left, like vertical Japanese", why:"Mongolian columns go the other way."},
-     {t:"From bottom to top", why:"Each column is read from top to bottom."},
-     {t:"Mongolian script is only written in horizontal lines", why:"The traditional script is vertical."}
+     {t:"From left to right", ok:true, why:"Vertical Chinese and Japanese are different, because their columns go from right to left."},
+     {t:"From right to left, like vertical Japanese", why:"Mongolian columns go in the other direction."},
+     {t:"From bottom to top", why:"You read each column from top to bottom."},
+     {t:"Mongolian script is only written in horizontal lines", why:"The traditional script is written vertically."}
    ]},
    {id:"d1u6-q72", lesson:"d1u6-l12", level:2, q:"A designer types a normal space on each side of every Latin word in a Japanese paragraph. What does the W3C guidance suggest instead?", options:[
-     {t:"Let the layout add a smaller gap, about a quarter of a character", ok:true, why:"A typed space is wider than the traditional gap."},
-     {t:"Remove all gaps, so Latin words touch the Japanese characters", why:"A small gap helps readers see where the scripts change."},
-     {t:"Type two spaces, to make the change of script clearer", why:"Typed spaces are already too wide."},
-     {t:"Replace every Latin word with katakana", why:"Latin words and names often belong in the text as they are."}
+     {t:"Let the layout add a smaller gap, about a quarter of a character", ok:true, why:"The space you type is wider than the traditional gap."},
+     {t:"Remove all gaps, so Latin words touch the Japanese characters", why:"A small gap helps readers see where one script ends and the other begins."},
+     {t:"Type two spaces, to make the change of script clearer", why:"Even one typed space is too wide."},
+     {t:"Replace every Latin word with katakana", why:"Latin words and names often belong in a Japanese text, so you can leave them as they are."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u6-q55", lesson:"d1u6-l10", level:1, q:"Which WCAG success criterion asks that text can be made 200% bigger without losing content?", options:[
-     {t:"1.4.4 Resize Text", ok:true, why:"It is a level AA rule about enlarging text to 200%."},
-     {t:"1.4.12 Text Spacing", why:"That one is about spacing, not size."},
-     {t:"1.4.3 Contrast (Minimum)", why:"That one is about contrast."},
-     {t:"1.4.5 Images of Text", why:"That one asks for real text instead of pictures."}
+     {t:"1.4.4 Resize Text", ok:true, why:"This level AA rule is about making text up to 200% bigger."},
+     {t:"1.4.12 Text Spacing", why:"1.4.12 is about spacing, not about size."},
+     {t:"1.4.3 Contrast (Minimum)", why:"1.4.3 is about contrast."},
+     {t:"1.4.5 Images of Text", why:"1.4.5 asks for real text and not pictures of text."}
    ]},
    {id:"d1u6-q56", lesson:"d1u6-l10", level:2, q:"Under WCAG 1.4.12, a reader sets letter spacing to 0.12 times the font size. For 20 px text, that is how much?", options:[
-     {t:"2.4 px", ok:true, why:"20 × 0.12 = 2.4 px."},
-     {t:"12 px", why:"That is 0.6 times the size."},
-     {t:"0.12 px", why:"Multiply by the font size: 2.4 px."},
-     {t:"30 px", why:"That is 1.5 times, the line height value."}
+     {t:"2.4 px", ok:true, why:"Multiply the font size by 0.12: 20 × 0.12 = 2.4 px."},
+     {t:"12 px", why:"You used 0.6 times the font size. The value is 0.12."},
+     {t:"0.12 px", why:"0.12 isn’t in pixels. Multiply it by the font size to get 2.4 px."},
+     {t:"30 px", why:"You multiplied by 1.5, which is the value for line height."}
    ]},
    {id:"d1u6-q57", lesson:"d1u6-l10", level:2, q:"Why does the British Dyslexia Association advise against italics for emphasis?", options:[
-     {t:"Italics can make letters seem to run together", ok:true, why:"It suggests bold instead."},
-     {t:"Italics are too big", why:"Italics aren’t bigger."},
-     {t:"Italics can’t be printed in color", why:"Color isn’t the issue."},
-     {t:"Italics are only for book and film titles in every style guide, and nowhere else", why:"The reason given is about readability."}
+     {t:"Italics can make letters seem to run together", ok:true, why:"The association suggests bold for emphasis."},
+     {t:"Italics are too big", why:"Italic letters aren’t bigger than others."},
+     {t:"Italics can’t be printed in color", why:"You can print italics in any color, so that isn’t the reason."},
+     {t:"Italics are only for book and film titles in every style guide, and nowhere else", why:"The association’s reason is that italics can be hard to read."}
    ]},
    {id:"d1u6-q58", lesson:"d1u6-l10", level:3, q:"A council puts its opening hours on its website as a designed image with small white text on a photo. Which WCAG needs does this fail or risk?", options:[
-     {t:"Images of text, resizing, and probably contrast", ok:true, why:"Text in an image can’t be resized or read aloud, and text on a photo often has poor contrast."},
-     {t:"None, if the image has a file name", why:"A file name doesn’t make the text accessible."},
-     {t:"Only reflow, because the image may be too wide for a phone screen", why:"Several needs are at risk."},
-     {t:"Only the rule about justified text", why:"Justification isn’t the issue here."}
+     {t:"Images of text, resizing, and probably contrast", ok:true, why:"Nobody can resize text in an image, and it can’t be read aloud. White text on a photo often has poor contrast too."},
+     {t:"None, if the image has a file name", why:"A file name doesn’t help people read the text in the image."},
+     {t:"Only reflow, because the image may be too wide for a phone screen", why:"The image may cause reflow problems, but other needs are at risk too."},
+     {t:"Only the rule about justified text", why:"The text isn’t justified, so that rule doesn’t matter here."}
    ]},
    {id:"d1u6-q59", lesson:"d1u6-l10", level:2, q:"What is the best summary of the research on special dyslexia fonts?", options:[
-     {t:"No consistent gain in speed or accuracy; some readers like them", ok:true, why:"Benefits appear to lie in comfort and preference."},
-     {t:"They double reading speed", why:"No study found that."},
-     {t:"They harm every reader who uses them, so they should be banned", why:"The evidence doesn’t support a ban; preference matters."},
-     {t:"They work only for adults", why:"The reviews looked mainly at children and found no consistent gain."}
+     {t:"No consistent gain in speed or accuracy; some readers like them", ok:true, why:"The benefits seem to be comfort and personal preference."},
+     {t:"They double reading speed", why:"No study found that these fonts double reading speed."},
+     {t:"They harm every reader who uses them, so they should be banned", why:"The evidence doesn’t support a ban, and it matters what readers like."},
+     {t:"They work only for adults", why:"The reviews looked mainly at children, and they found no consistent gain."}
    ]},
    {id:"d1u6-q60", lesson:"d1u6-l10", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="20" y="34" font-weight="bold">IMPORTANT: ALL</text><text x="20" y="52" font-weight="bold">VISITORS MUST SIGN</text><text x="20" y="70" font-weight="bold">IN AT RECEPTION</text><rect class="d-panel" x="180" y="10" width="150" height="74" rx="4" stroke-width="2"/><text x="190" y="34" font-weight="bold">Important:</text><text x="190" y="52">All visitors must</text><text x="190" y="70">sign in at reception</text><text x="85" y="106" text-anchor="middle" font-weight="bold">A</text><text x="255" y="106" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two versions of a notice. A is entirely in bold capitals: IMPORTANT: ALL VISITORS MUST SIGN IN AT RECEPTION. B has the word Important in bold, followed by the sentence in normal sentence case.", q:"Which notice follows the advice in lesson 12?", options:[
-     {t:"A", why:"Continuous text in capitals is read more slowly."},
-     {t:"B", ok:true, why:"Bold for one key word, sentence case for the rest."},
-     {t:"Both", why:"A uses capitals for the whole sentence."},
-     {t:"Neither", why:"B follows the advice."}
+     {t:"A", why:"People read a whole sentence in capitals more slowly."},
+     {t:"B", ok:true, why:"B has one key word in bold, and the rest is in normal sentence case."},
+     {t:"Both", why:"A has the whole sentence in capitals."},
+     {t:"Neither", why:"B does follow the advice."}
    ]},
    /* ---- Lesson 11 ---- */
    {id:"d1u6-q61", lesson:"d1u6-l11", level:1, q:"What is a type plan (type spec)?", options:[
-     {t:"A written list of the text styles and settings for a design", ok:true, why:"It lists the sizes, leading, line length, alignment and details."},
-     {t:"A license to use a font", why:"Licenses are covered in Unit 5."},
-     {t:"A drawing of a new typeface", why:"That is type design."},
-     {t:"A printed proof that the printer sends back for approval", why:"A proof shows the finished design; a type plan comes before it."}
+     {t:"A written list of the text styles and settings for a design", ok:true, why:"The plan lists the sizes, the leading, the line length, the alignment and the details."},
+     {t:"A license to use a font", why:"A license lets you use a font. You learned about licenses in Unit 5."},
+     {t:"A drawing of a new typeface", why:"Drawing a new typeface is called type design."},
+     {t:"A printed proof that the printer sends back for approval", why:"A proof shows the finished design. You write a type plan before you start."}
    ]},
    {id:"d1u6-q62", lesson:"d1u6-l14", level:2, q:"A final article page doesn’t fit on one page. What is the best first fix?", options:[
-     {t:"Cut words or use columns, rather than shrinking the text", ok:true, why:"Shrinking hurts every reader."},
-     {t:"Reduce the body to 7 pt", why:"That is far too small for body text."},
-     {t:"Reduce the line height to 1.0", why:"That crowds the lines."},
-     {t:"Remove all the space between paragraphs and all the margins around the page", why:"The page becomes a crowded block."}
+     {t:"Cut words or use columns, rather than shrinking the text", ok:true, why:"If you make the text smaller, it’s harder for everyone to read."},
+     {t:"Reduce the body to 7 pt", why:"7 pt is far too small for body text."},
+     {t:"Reduce the line height to 1.0", why:"With a line height of 1.0, the lines look crowded."},
+     {t:"Remove all the space between paragraphs and all the margins around the page", why:"Without any space or margins, the page turns into a crowded block of text."}
    ]},
    {id:"d1u6-q63", lesson:"d1u6-l11", level:2, q:"Why do designers usually set the body text before the headline?", options:[
-     {t:"Readers spend most time in the body; other sizes grow from it", ok:true, why:"A scale grows from the body size."},
-     {t:"Headlines are less important than captions", why:"Headlines matter; they are just built from the body."},
-     {t:"Body text is always the same in every project", why:"It changes with medium and readers."},
-     {t:"Apps don’t let you set the headline first", why:"They do; it is a matter of method."}
+     {t:"Readers spend most time in the body; other sizes grow from it", ok:true, why:"In a type scale, you start with the body size and work out the other sizes from it."},
+     {t:"Headlines are less important than captions", why:"Headlines are important too. Their size just comes from the body size."},
+     {t:"Body text is always the same in every project", why:"Body text is different on paper and on a phone, and it depends on the readers."},
+     {t:"Apps don’t let you set the headline first", why:"You can start with the headline in any app. Designers choose this order because it works better."}
    ]},
    {id:"d1u6-q64", lesson:"d1u6-l14", level:3, q:"Comparing two versions, Nikolai writes: “Version 2 is better.” What should he add to make it a useful judgment?", options:[
-     {t:"A reason linked to the readers and the job", ok:true, why:"For example: “neighbors can read to the end without losing their place”."},
-     {t:"A description of the fonts in each version", why:"A description says what changed, not why it is better."},
-     {t:"Nothing: an opinion needs no reason", why:"Without a reason, nobody learns from it."},
-     {t:"A note on which version he made first", why:"The order of work doesn’t say why one is better."}
+     {t:"A reason linked to the readers and the job", ok:true, why:"He could write: “Neighbors can read to the end without losing their place.”"},
+     {t:"A description of the fonts in each version", why:"A description says what’s different, but not why one version is better."},
+     {t:"Nothing: an opinion needs no reason", why:"If he doesn’t give a reason, nobody can learn from his opinion."},
+     {t:"A note on which version he made first", why:"It doesn’t matter which one he made first. That doesn’t show why one is better."}
    ]},
    {id:"d1u6-q65", lesson:"d1u6-l11", level:3, q:"Which type plan for a printed A4 article is strongest?", options:[
-     {t:"Body 11/15.5, two columns of about 50 characters, flush left, 1.25 scale", ok:true, why:"Each setting follows the unit’s guidelines."},
+     {t:"Body 11/15.5, two columns of about 50 characters, flush left, 1.25 scale", ok:true, why:"Every setting in this plan follows the guidelines from the unit."},
      {t:"Body 9 pt, line height 1.0, one column across the page, justified", why:"The text is small and crowded, and its long justified lines are hard to read."},
-     {t:"Body 11 pt, line height 1.4, one column across the page, centered", why:"Long centered lines are hard to read."},
-     {t:"Body 11 pt in capitals with tracking +100", why:"Continuous capitals read more slowly."}
+     {t:"Body 11 pt, line height 1.4, one column across the page, centered", why:"Long lines are hard to read when they’re centered."},
+     {t:"Body 11 pt in capitals with tracking +100", why:"People read a long text in capitals more slowly."}
    ]},
    {id:"d1u6-q66", lesson:"d1u6-l14", level:2, fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="10" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="70" height="8"/><rect class="d-softf" x="20" y="34" width="132" height="3"/><rect class="d-softf" x="20" y="40" width="132" height="3"/><rect class="d-softf" x="20" y="46" width="132" height="3"/><rect class="d-softf" x="20" y="52" width="132" height="3"/><rect class="d-softf" x="20" y="58" width="132" height="3"/><rect class="d-softf" x="20" y="64" width="132" height="3"/><rect class="d-panel" x="180" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="130" height="12"/><rect class="d-softf" x="190" y="36" width="96" height="6"/><rect class="d-softf" x="190" y="52" width="62" height="3"/><rect class="d-softf" x="190" y="58" width="62" height="3"/><rect class="d-softf" x="190" y="64" width="62" height="3"/><rect class="d-softf" x="190" y="70" width="50" height="3"/><rect class="d-softf" x="258" y="52" width="62" height="3"/><rect class="d-softf" x="258" y="58" width="62" height="3"/><rect class="d-softf" x="258" y="64" width="48" height="3"/><text x="85" y="132" text-anchor="middle" font-weight="bold">A</text><text x="255" y="132" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two article pages. A has a small headline and tight lines of text across the whole page. B has a large headline, a medium standfirst and two columns of body text.", q:"Which page is more likely to be the final version from this unit?", options:[
-     {t:"A", why:"It has a small headline and long, tight lines across the page."},
-     {t:"B", ok:true, why:"It has a clear hierarchy and a comfortable measure in two columns."},
-     {t:"Both are equally strong", why:"A breaks several guidelines."},
-     {t:"Neither", why:"B follows the unit’s guidelines."}
+     {t:"A", why:"A has a small headline, and its long, tight lines go across the whole page."},
+     {t:"B", ok:true, why:"B has a clear hierarchy and two columns with comfortable lines."},
+     {t:"Both are equally strong", why:"A breaks several of the guidelines."},
+     {t:"Neither", why:"B does follow the guidelines from the unit."}
    ]},
    /* ---- Added when lessons 1 and 11 were split (lessons 13 and 14) ---- */
    {id:"d1u6-q73", lesson:"d1u6-l1", level:2, q:"A café menu is read on a wall about 2 meters away. The same text in a handheld menu, at about 40 cm, is 12 pt. Which wall size is a sensible start?", options:[
-     {t:"About 60 pt", ok:true, why:"2 meters is five times 40 cm, so about five times 12 pt."},
-     {t:"About 18 pt", why:"That is too small for five times the distance."},
-     {t:"12 pt, because it is the same menu", why:"The distance changes the size needed."},
-     {t:"About 200 pt", why:"That is far more than five times 12 pt."}
+     {t:"About 60 pt", ok:true, why:"2 meters is five times 40 cm, so the text should be about five times 12 pt."},
+     {t:"About 18 pt", why:"18 pt is too small when people stand five times farther away."},
+     {t:"12 pt, because it is the same menu", why:"The menu is the same, but people read it from farther away."},
+     {t:"About 200 pt", why:"200 pt is far more than five times 12 pt."}
    ]},
    {id:"d1u6-q74", lesson:"d1u6-l1", level:1, q:"Why can two typefaces at 16 px look like different sizes?", options:[
-     {t:"Their small letters have different heights (x-heights)", ok:true, why:"The size is the box around the letters; each typeface fills it differently."},
-     {t:"One of them is always measured in points", why:"Both are measured in the same unit here."},
-     {t:"Screens always show serif typefaces bigger than sans serifs", why:"The kind of typeface doesn’t make it bigger."},
-     {t:"Pixels change size from letter to letter", why:"A pixel is a fixed unit."}
+     {t:"Their small letters have different heights (x-heights)", ok:true, why:"The size is the box around the letters, and each typeface fills that box differently."},
+     {t:"One of them is always measured in points", why:"Both typefaces are measured in the same unit here."},
+     {t:"Screens always show serif typefaces bigger than sans serifs", why:"A typeface isn’t shown bigger just because it has serifs."},
+     {t:"Pixels change size from letter to letter", why:"A pixel is a fixed unit, so it’s the same for every letter."}
    ]},
    {id:"d1u6-q75", lesson:"d1u6-l13", level:2, q:"Body text is 12 pt and the ratio is 1.5. What size is the heading two steps up?", options:[
-     {t:"27 pt", ok:true, why:"12 × 1.5 = 18, and 18 × 1.5 = 27."},
-     {t:"18 pt", why:"That is one step up."},
-     {t:"15 pt", why:"That adds 1.5 twice instead of multiplying."},
-     {t:"24 pt", why:"That doubles the body size."}
+     {t:"27 pt", ok:true, why:"One step up is 12 × 1.5 = 18, and the second step is 18 × 1.5 = 27."},
+     {t:"18 pt", why:"You went up only one step."},
+     {t:"15 pt", why:"You added 1.5 twice. In a scale, you multiply each time."},
+     {t:"24 pt", why:"You doubled the body size. Multiply by 1.5 for each step."}
    ]},
    {id:"d1u6-q76", lesson:"d1u6-l13", level:1, q:"What is a type scale?", options:[
-     {t:"A set of sizes made by multiplying a body size by one ratio", ok:true, why:"Each level is the level below it times the ratio."},
-     {t:"A list of every typeface in a family", why:"That is a type family."},
-     {t:"A ruler that measures the height of letters in points or pixels", why:"Points are units; a scale is a set of related sizes."},
-     {t:"The weights from thin to black", why:"Those are weights, not sizes."}
+     {t:"A set of sizes made by multiplying a body size by one ratio", ok:true, why:"To get each level, you multiply the one below it by the ratio."},
+     {t:"A list of every typeface in a family", why:"All the styles that belong together are called a type family."},
+     {t:"A ruler that measures the height of letters in points or pixels", why:"Points and pixels are units. A type scale is a set of sizes that go together."},
+     {t:"The weights from thin to black", why:"Thin and black are weights. A type scale is about sizes."}
    ]},
    {id:"d1u6-q77", lesson:"d1u6-l13", level:2, q:"A page uses 15, 16 and 17 px for three different kinds of text. What is the best fix?", options:[
-     {t:"Use clear steps of a scale, or one size with weight or space", ok:true, why:"Sizes that close look the same, so they can’t show order."},
-     {t:"Add an 18 px size as well, so the steps look more even across the page", why:"More close sizes make the problem worse."},
-     {t:"Make all three 17 px and underline one", why:"Underlines look like links."},
-     {t:"Keep them; small differences look more elegant", why:"Readers can’t see the order."}
+     {t:"Use clear steps of a scale, or one size with weight or space", ok:true, why:"The three sizes look almost the same, so readers can’t see which text is more important."},
+     {t:"Add an 18 px size as well, so the steps look more even across the page", why:"Another size that’s so close makes the problem worse."},
+     {t:"Make all three 17 px and underline one", why:"Underlined text looks like a link."},
+     {t:"Keep them; small differences look more elegant", why:"The differences are so small that readers can’t see the order."}
    ]},
    {id:"d1u6-q78", lesson:"d1u6-l13", level:2, q:"Which job suits a big ratio, such as 1.5 or 1.618?", options:[
-     {t:"A poster where one title must be seen from far away", ok:true, why:"Big ratios make the top size dramatic."},
-     {t:"A long report read on a phone", why:"Headings would take over the small screen."},
-     {t:"An app’s settings screen with many small labels and switches", why:"Apps need small steps."},
-     {t:"Footnotes in a book", why:"Footnotes need one small size, not drama."}
+     {t:"A poster where one title must be seen from far away", ok:true, why:"With a big ratio, the title is much bigger than everything else."},
+     {t:"A long report read on a phone", why:"The headings would take up most of the small screen."},
+     {t:"An app’s settings screen with many small labels and switches", why:"An app with many small labels needs small steps between its sizes."},
+     {t:"Footnotes in a book", why:"Footnotes only need one small size."}
    ]},
    {id:"d1u6-q79", lesson:"d1u6-l11", level:2, q:"A type plan says: “Body 10 pt, line height 1.4, 50 characters per line, flush left.” What should it also include?", options:[
-     {t:"The sizes of the other levels, the paragraph signal and the details", ok:true, why:"A plan covers every style and the small marks."},
-     {t:"Nothing more: a plan only needs the body, because the rest follows from it", why:"The headings and details are part of the plan."},
-     {t:"The exact words of the article", why:"The words come from the writer."},
-     {t:"The printing price", why:"That is not a type decision."}
+     {t:"The sizes of the other levels, the paragraph signal and the details", ok:true, why:"A plan should cover every text style and the small marks too."},
+     {t:"Nothing more: a plan only needs the body, because the rest follows from it", why:"The plan also has to say how the headings and the details look."},
+     {t:"The exact words of the article", why:"The writer decides on the words of the article."},
+     {t:"The printing price", why:"The price of printing isn’t part of the type."}
    ]},
    {id:"d1u6-q80", lesson:"d1u6-l11", level:2, q:"A plan for an A4 print article is reused, unchanged, for the website. What goes wrong most often on phones?", options:[
-     {t:"Print sizes and two-column measures don’t suit a narrow screen", ok:true, why:"Each medium needs its own numbers."},
-     {t:"The curly quotes turn straight", why:"Quotes don’t change with the medium."},
-     {t:"The text turns right to left", why:"Direction depends on the language."},
-     {t:"Nothing goes wrong, because a good plan works the same in every medium", why:"Sizes and measure depend on the medium."}
+     {t:"Print sizes and two-column measures don’t suit a narrow screen", ok:true, why:"A phone screen is much narrower than a page, so it needs its own sizes and line lengths."},
+     {t:"The curly quotes turn straight", why:"Curly quotes stay curly on a website."},
+     {t:"The text turns right to left", why:"The direction depends on the language, and the language is still the same."},
+     {t:"Nothing goes wrong, because a good plan works the same in every medium", why:"A phone needs different sizes and line lengths than a printed page."}
    ]},
    {id:"d1u6-q81", lesson:"d1u6-l11", level:1, q:"Why do designers write a type plan before setting a long text?", options:[
-     {t:"It keeps every part consistent and makes changes easy", ok:true, why:"One plan sets every style once."},
-     {t:"It makes the text shorter", why:"A plan doesn’t change the words."},
-     {t:"Printers refuse pages without one", why:"There is no such rule."},
-     {t:"It replaces the need to view the page at 100% before printing", why:"You still check the real page."}
+     {t:"It keeps every part consistent and makes changes easy", ok:true, why:"You set each style once in the plan, so every page looks the same."},
+     {t:"It makes the text shorter", why:"A plan is about how the text looks. The words stay the same."},
+     {t:"Printers refuse pages without one", why:"Printers don’t have a rule like this."},
+     {t:"It replaces the need to view the page at 100% before printing", why:"A plan helps, but you still have to check the real page."}
    ]},
    {id:"d1u6-q82", lesson:"d1u6-l14", level:2, q:"Your final article page doesn’t fill the whole A4 page. What should you do?", options:[
-     {t:"Leave the white space, or add a pull quote", ok:true, why:"Space is fine; don’t enlarge text just to fill the page."},
-     {t:"Make the body text 16 pt so the article fills the whole page nicely", why:"Print body text that big is hard to read in columns."},
-     {t:"Add line spacing of 2.5", why:"Very loose lines look like separate items."},
-     {t:"Stretch the columns across the whole page", why:"That makes lines far too long."}
+     {t:"Leave the white space, or add a pull quote", ok:true, why:"Empty space is fine. Don’t make the text bigger just to fill the page."},
+     {t:"Make the body text 16 pt so the article fills the whole page nicely", why:"16 pt is too big for printed body text in columns, and it’s hard to read."},
+     {t:"Add line spacing of 2.5", why:"With so much space, the lines look like separate items."},
+     {t:"Stretch the columns across the whole page", why:"The lines would be far too long."}
    ]},
    {id:"d1u6-q83", lesson:"d1u6-l14", level:2, q:"In a reader test, your friend prefers your starting version. What is the most useful next step?", options:[
-     {t:"Ask what they liked, and look for a setting you can learn from", ok:true, why:"Their reason is useful information."},
-     {t:"Tell them they are wrong", why:"The test is to learn, not to win."},
-     {t:"Delete the final version and go back to the starting version for good", why:"One reader is not research."},
-     {t:"Stop testing with readers", why:"Reader tests catch problems you can’t see."}
+     {t:"Ask what they liked, and look for a setting you can learn from", ok:true, why:"Your friend’s reason can show you what to improve."},
+     {t:"Tell them they are wrong", why:"You’re testing to learn something, so it doesn’t matter who’s right."},
+     {t:"Delete the final version and go back to the starting version for good", why:"One reader’s opinion isn’t enough for such a big decision."},
+     {t:"Stop testing with readers", why:"Readers notice problems that you can’t see yourself."}
    ]},
    {id:"d1u6-q84", lesson:"d1u6-l14", level:1, q:"What is the best way to judge small print text on a page you made?", options:[
-     {t:"Look at it at 100% zoom, or print it", ok:true, why:"Small text can only be judged at its real size."},
-     {t:"Look at the whole page with Fit on a phone", why:"At Fit, small text is too small to judge."},
-     {t:"Zoom in to 400% and check each letter", why:"That checks letters, not reading comfort."},
-     {t:"Ask the app for a readability score", why:"No score replaces reading it."}
+     {t:"Look at it at 100% zoom, or print it", ok:true, why:"You can only judge small text at its real size."},
+     {t:"Look at the whole page with Fit on a phone", why:"When the whole page fits on a phone, the small text is too small to judge."},
+     {t:"Zoom in to 400% and check each letter", why:"At 400% you can check the letters, but not if the text is comfortable to read."},
+     {t:"Ask the app for a readability score", why:"A score can’t replace reading the page yourself."}
    ]}
   ]
 });

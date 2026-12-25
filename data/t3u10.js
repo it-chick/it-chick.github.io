@@ -95,31 +95,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l1-x8", after:0, type:"mcq", q:"A dataset’s page says: “Free for any use by non-profit organizations.” Under the Open Definition, is it open?", options:[
-      {t:"No: it leaves out everyone who isn’t a non-profit.", ok:true, why:"Right. Open means anyone may use the data, for any purpose. A license that allows only some groups of people is a limit, however kind the reason."},
+      {t:"No: it leaves out everyone who isn’t a non-profit.", ok:true, why:"Open means that anyone may use the data, for any purpose. This license allows only some groups of people, and that’s a limit, however kind the reason."},
       {t:"Yes: it’s free and allows any use.", why:"It allows any use, but only for one group of people. Open data must be open to anyone, including businesses and individuals."},
       {t:"Yes, as long as non-profits credit the source.", why:"Credit is an allowed condition, but the problem is who may use it. Leaving out other groups makes it not open."},
-      {t:"It depends on whether the file is a CSV.", why:"The format matters too, but this license already fails the license test, whatever the format."}
+      {t:"It depends on whether the file is a CSV.", why:"The file format matters too, but this license already fails the license test, whatever the format is."}
     ]},
     {id:"t3u10-l1-x1", after:1, type:"sort", q:"Under the Open Definition, is each practice dataset **open** or **not open**?", buckets:["Open","Not open"], items:[
-      {t:"Air quality readings as a CSV file, under CC BY 4.0, free to download", b:0, why:"An open license, the whole dataset, and a machine-readable, open format: open. CC BY’s only condition, credit, is allowed."},
-      {t:"School locations as a CSV file; the publisher gives up all rights, with no conditions at all", b:0, why:"No conditions at all is even more open than CC BY. With a CSV file and a free download, it passes all four tests."},
-      {t:"Crop yields as a free CSV file, “for non-commercial use only”", b:1, why:"Free and usable, but the non-commercial condition limits the purpose. Open data must allow use for any purpose."},
-      {t:"Election results under CC BY 4.0, but only as photos of printed tables", b:1, why:"The license is open, but a photo of a table isn’t machine readable, so it fails a technical test."},
-      {t:"Public statistics as a CSV file; the license allows any use, including selling, if you include a credit line", b:0, why:"Any use with credit is exactly what an open license allows, and CSV passes the technical tests."},
-      {t:"A dashboard you can view online, with no download and terms that forbid copying", b:1, why:"You can look, but you can’t get the whole dataset or reuse it: not open."}
+      {t:"Air quality readings as a CSV file, under CC BY 4.0, free to download", b:0, why:"This dataset has an open license, you can get all of it, and CSV is an open format that machines can read. CC BY’s only condition is credit, and that’s allowed."},
+      {t:"School locations as a CSV file; the publisher gives up all rights, with no conditions at all", b:0, why:"Having no conditions at all is even more open than CC BY. With a CSV file and a free download, the dataset passes all four tests."},
+      {t:"Crop yields as a free CSV file, “for non-commercial use only”", b:1, why:"The file is free and easy to use, but the non-commercial condition limits what you may use it for. Open data must allow any purpose."},
+      {t:"Election results under CC BY 4.0, but only as photos of printed tables", b:1, why:"The license is open, but a computer can’t read the numbers in a photo of a table as data, so the dataset fails a technical test."},
+      {t:"Public statistics as a CSV file; the license allows any use, including selling, if you include a credit line", b:0, why:"An open license may ask for credit as long as it allows any use, and this one does. CSV passes the technical tests too."},
+      {t:"A dashboard you can view online, with no download and terms that forbid copying", b:1, why:"You can look at the dashboard, but you can’t get the whole dataset or reuse it."}
     ]},
     {id:"t3u10-l1-x3", after:3, type:"spot", q:"Tap each part of this practice portal listing that stops the data from being open.", ask:"stops it being open", parts:[
-      {t:"Publisher: Riverton City Transport Department.", flag:false, why:"Naming the publisher is good practice and doesn’t restrict anything."},
+      {t:"Publisher: Riverton City Transport Department.", flag:false, why:"It’s good practice to name the publisher, and it doesn’t restrict anybody."},
       " ",
-      {t:"License: CC BY 4.0.", flag:false, why:"An open license that allows any use with credit."},
+      {t:"License: CC BY 4.0.", flag:false, why:"CC BY 4.0 is an open license. It allows any use as long as you give credit."},
       " ",
-      {t:"Format: CSV (UTF-8).", flag:false, why:"An open, machine-readable format."},
+      {t:"Format: CSV (UTF-8).", flag:false, why:"CSV is an open format, and machines can read it."},
       " ",
-      {t:"Terms of use: you may not share these data with third parties.", flag:true, why:"This contradicts the CC BY license. The Open Definition says extra terms must not take away what the license gives."},
+      {t:"Terms of use: you may not share these data with third parties.", flag:true, why:"These terms contradict the CC BY license. The Open Definition says that extra terms must not take away what the license gives."},
       " ",
-      {t:"Updated monthly.", flag:false, why:"Regular updates are useful and don’t affect openness."},
+      {t:"Updated monthly.", flag:false, why:"Regular updates are useful, but they don’t make the data more or less open."},
       " ",
-      {t:"Full dataset available only by paid request; a 100-row sample is free.", flag:true, why:"Open data means access to the whole dataset, at no more than a reasonable cost of copying, ideally as a free download. A free sample isn’t enough."}
+      {t:"Full dataset available only by paid request; a 100-row sample is free.", flag:true, why:"With open data, you can get the whole dataset for no more than a reasonable cost of copying, ideally as a free download. A free sample isn’t enough."}
     ]},
     {id:"t3u10-l1-x7", after:4, type:"explain", q:"One city posts its bus schedule as a scanned PDF marked “all rights reserved”. Another posts a CSV file for “non-commercial use only”. Explain why neither counts as open data, and what would make a schedule open.", model:"Under the Open Definition, data are open only if anyone may access, use, change and share them for any purpose. At most, there can be conditions such as credit or keeping it open. The scanned PDF fails twice. “All rights reserved” isn’t an open license, and a picture of a table isn’t machine readable. The CSV is machine readable, but “non-commercial only” limits the purpose, so it isn’t legally open. Publishing the whole schedule as a downloadable CSV under an open license such as CC BY 4.0 would make it open.", points:["States what the Open Definition requires (use, change and share for any purpose)", "Says the PDF is neither openly licensed nor machine readable", "Says the non-commercial condition stops the CSV being legally open", "Gives the fix: a machine-readable format under an open license"]}
    ],
@@ -228,30 +228,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l1-x2", after:2, type:"match", q:"Match each need to the best first place to look.", pairs:[
-      ["The official unemployment rate for Brazil, by state","Brazil’s national statistics office (IBGE)","National offices run the labor force surveys and publish the most detailed official figures."],
+      ["The official unemployment rate for Brazil, by state","Brazil’s national statistics office (IBGE)","National statistics offices run the labor force surveys, so they publish the most detailed official figures."],
       ["Comparable child vaccination coverage for every WHO Member State","The WHO Global Health Observatory","WHO collects health figures and makes them comparable across countries."],
-      ["The data behind a published psychology experiment","The research repository linked from the paper","Researchers put study data in repositories such as Zenodo or Dataverse, usually with a DOI."],
-      ["Bus stop locations in your own city","The city’s open data portal","Local data come from local government, often through a city portal."],
-      ["A ready-made long-run chart, with its sources listed","Our World in Data","It builds charts from many producers and names each source."]
+      ["The data behind a published psychology experiment","The research repository linked from the paper","Researchers put their study data in repositories such as Zenodo or Dataverse, usually with a DOI."],
+      ["Bus stop locations in your own city","The city’s open data portal","Local data come from the local government, often through a city portal."],
+      ["A ready-made long-run chart, with its sources listed","Our World in Data","Our World in Data builds charts from many producers’ data and names each source."]
     ]},
     {id:"t3u10-l1-x4", after:3, type:"mcq", q:"Which statement about Google Dataset Search is accurate?", options:[
-      {t:"It lists publishers’ descriptions and links to the data.", ok:true, why:"Right. It doesn’t check quality or licenses. It relies on descriptions that publishers add to their pages, which can be incomplete or wrong, so you still judge each dataset yourself."},
-      {t:"It stores checked copies of every public dataset.", why:"It is a list of descriptions, not an archive, and it doesn’t check datasets."},
-      {t:"Only datasets with an open license are allowed to appear in it.", why:"Any publisher can describe a dataset for it, whatever the license."},
-      {t:"A dataset that doesn’t appear in it doesn’t exist.", why:"A common reason a dataset is missing is that its page has no description in the standard form. Always check the producer’s own site too."}
+      {t:"It lists publishers’ descriptions and links to the data.", ok:true, why:"Google Dataset Search doesn’t check quality or licenses. It relies on descriptions that publishers add to their pages, and these can be incomplete or wrong. You still have to judge each dataset yourself."},
+      {t:"It stores checked copies of every public dataset.", why:"Google Dataset Search lists descriptions of datasets. It doesn’t store the datasets, and it doesn’t check them."},
+      {t:"Only datasets with an open license are allowed to appear in it.", why:"Any publisher can describe a dataset for Google Dataset Search, whatever the license is."},
+      {t:"A dataset that doesn’t appear in it doesn’t exist.", why:"A dataset is often missing because its page has no description in the standard form. Always check the producer’s own site too."}
     ]},
     {id:"t3u10-l1-x5", after:3, type:"order", q:"Put Tomás’s search for rainfall data for his region in a sensible order.", items:[
-      {t:"Decide exactly what he needs: monthly rainfall, his region, 1991 to the latest year", why:"A precise question tells you which producer and which table to look for."},
-      {t:"Ask who measures rainfall officially: the national weather service", why:"Thinking about the producer points you to the original home."},
-      {t:"Search that service’s site, then a dataset search tool for other copies", why:"Start at the source; use search tools to find other copies or older series."},
-      {t:"Read the description and license: station list, units, gaps, terms", why:"Before downloading, check what the numbers mean and whether he may reuse them."},
-      {t:"Download from the original, noting the version or the date he downloaded it", why:"Recording when and where he got it lets him cite it and lets others repeat his work."}
+      {t:"Decide exactly what he needs: monthly rainfall, his region, 1991 to the latest year", why:"Once Tomás knows what he needs, he can tell which producer and which table to look for."},
+      {t:"Ask who measures rainfall officially: the national weather service", why:"If he asks who measures rainfall, he’ll find the place where the data were first published."},
+      {t:"Search that service’s site, then a dataset search tool for other copies", why:"He should start at the source. After that, search tools can help him find other copies or older series."},
+      {t:"Read the description and license: station list, units, gaps, terms", why:"Before he downloads anything, he should check what the numbers mean and whether he may reuse them."},
+      {t:"Download from the original, noting the version or the date he downloaded it", why:"If he notes when and where he got the data, he can cite them and others can repeat his work."}
     ]},
     {id:"t3u10-l1-x6", after:5, type:"mcq", q:"Kenji finds a Kaggle dataset of national happiness scores. The person who uploaded it labeled it CC0 (no conditions). He wants to use it in a published report. What should he do?", options:[
-      {t:"Find and check the original source, and cite that.", ok:true, why:"Right. The uploader may not have had the right to give someone else’s data away with no conditions. The original also has the definitions and version details he’ll need."},
-      {t:"Use it freely: CC0 means no conditions.", why:"A label only works if the person who applied it holds the rights. A copied dataset’s real terms are set by its original publisher."},
-      {t:"Cite Kaggle as the publisher of the data.", why:"Kaggle hosts the file; it didn’t produce the scores. Cite the producer of the data you actually rely on."},
-      {t:"Avoid it completely: data on Kaggle are never accurate.", why:"Many Kaggle datasets are fine and useful for practice. The issue is checking the source and the license, not banning a site."}
+      {t:"Find and check the original source, and cite that.", ok:true, why:"The person who uploaded it may not have had the right to give away someone else’s data with no conditions. The original source also has the definitions and version details that Kenji will need."},
+      {t:"Use it freely: CC0 means no conditions.", why:"A CC0 label only counts if the person who added it holds the rights. For a copied dataset, the original publisher sets the real terms."},
+      {t:"Cite Kaggle as the publisher of the data.", why:"Kaggle hosts the file, but it didn’t produce the scores. Kenji should cite the producer of the data he relies on."},
+      {t:"Avoid it completely: data on Kaggle are never accurate.", why:"Many Kaggle datasets are fine, and they’re useful for practice. Kenji needs to check the source and the license, but he doesn’t have to avoid the whole site."}
     ]}
    ],
    apply:{intro:"Trace a real chart back to its producer. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
@@ -344,37 +344,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l2-x5", after:1, type:"match", q:"Match each question to where you’d usually find the answer.", pairs:[
-      ["What does the column `hh_size` mean?","The data dictionary or codebook","The codebook explains every column and code."],
-      ["How were people chosen to take part?","The methods or technical notes","Methods notes describe sampling, fieldwork and how many people answered."],
-      ["Has last year’s figure changed since I saved it?","The revision notes or version history","Producers record what they changed and when."],
-      ["May I reuse this in a paid report?","The license or terms of use","Only the license says what reuse is allowed."],
-      ["Which regions and years are included?","The coverage section of the description","The description states the people, places and period covered."]
+      ["What does the column `hh_size` mean?","The data dictionary or codebook","The codebook explains every column and every code, so you’d find `hh_size` there."],
+      ["How were people chosen to take part?","The methods or technical notes","The methods notes describe the sampling, the fieldwork and how many people answered."],
+      ["Has last year’s figure changed since I saved it?","The revision notes or version history","Producers write down what they changed and when, so you can see whether a figure was revised."],
+      ["May I reuse this in a paid report?","The license or terms of use","Only the license tells you what kinds of reuse are allowed."],
+      ["Which regions and years are included?","The coverage section of the description","The description says which people, places and period the data cover."]
     ]},
     {id:"t3u10-l2-x1", after:3, type:"sort", q:"How was each practice dataset most likely collected?", buckets:["Census","Sample survey","Administrative records","Modeled estimate"], items:[
-      {t:"A count of everyone living in the country on one night", b:0, why:"Counting everyone in a place on one date is what a census does."},
-      {t:"5,000 randomly chosen households asked about their spending", b:1, why:"A part of the population chosen to stand for the whole is a sample survey."},
-      {t:"Hospital admissions recorded by staff as patients arrive", b:2, why:"These records are made while providing a service."},
-      {t:"Vaccine coverage for every year, worked out by a statistical model that combines surveys and clinic reports", b:3, why:"Combining sources in a model to fill gaps gives a modeled estimate."},
-      {t:"Student numbers taken from school enrollment lists", b:2, why:"Lists kept to run schools are administrative records."},
-      {t:"An opinion poll of 1,200 adults about trust in the courts", b:1, why:"A poll is a sample survey, with sampling error and people who don’t answer."}
+      {t:"A count of everyone living in the country on one night", b:0, why:"A census counts everyone in a place on one date."},
+      {t:"5,000 randomly chosen households asked about their spending", b:1, why:"These households are a part of the population, chosen to stand for all of it. That makes it a sample survey."},
+      {t:"Hospital admissions recorded by staff as patients arrive", b:2, why:"Hospital staff make these records while they provide a service, so they’re administrative records."},
+      {t:"Vaccine coverage for every year, worked out by a statistical model that combines surveys and clinic reports", b:3, why:"A model combines several sources here and fills the gaps, so the result is a modeled estimate."},
+      {t:"Student numbers taken from school enrollment lists", b:2, why:"Schools keep these lists so that they can run, which makes them administrative records."},
+      {t:"An opinion poll of 1,200 adults about trust in the courts", b:1, why:"A poll is a sample survey, so it has sampling error, and some people don’t answer."}
     ]},
     {id:"t3u10-l2-x4", after:3, type:"mcq", q:"Recorded thefts in a district rose 20% in the year a simple online reporting form started. What is the most careful conclusion?", options:[
-      {t:"The rise may be in reporting, not in thefts.", ok:true, why:"Right. Reporting became easier, so the rise could be partly or wholly in reporting. Recorded crime is administrative data: it counts what reaches police records. A crime survey could help check."},
-      {t:"Thefts definitely rose by 20%.", why:"That treats recorded crime as a count of all crime, which it isn’t."},
-      {t:"The online form caused more thefts.", why:"Nothing suggests the form changed what thieves do. It changed how easily victims could report."},
-      {t:"The recorded data are now useless and should be ignored.", why:"They are still useful, with the limit stated. Knowing how they were made is the point."}
+      {t:"The rise may be in reporting, not in thefts.", ok:true, why:"Reporting became easier, so some or all of the rise could come from more people reporting. Recorded crime is administrative data, which means it counts only what reaches police records. A crime survey could help check."},
+      {t:"Thefts definitely rose by 20%.", why:"Recorded crime isn’t a count of all crime. It includes only the thefts that were reported and recorded."},
+      {t:"The online form caused more thefts.", why:"Nothing suggests that the form changed what thieves do. It made reporting easier for victims."},
+      {t:"The recorded data are now useless and should be ignored.", why:"The recorded data are still useful if you state their limits. You just need to know how they were made."}
     ]},
     {id:"t3u10-l2-x2", after:4, type:"mcq", q:"Dmitri lost his job a year ago. He is available for work but stopped looking, because he believes there are no jobs in his town. Under the ILO definition, how is he counted?", options:[
-      {t:"Not as unemployed: he isn’t actively looking, so he’s outside the labor force.", ok:true, why:"Right. The ILO definition needs all three: without work, available and actively looking. People like Dmitri are often called discouraged job-seekers. Many offices publish extra measures that include them."},
-      {t:"As unemployed, because he has no job.", why:"Having no job isn’t enough under the ILO definition. The person must also be actively looking."},
-      {t:"As employed, because he was still employed at some point during the last year.", why:"Labor statistics describe a recent week or period, not last year."},
-      {t:"He isn’t counted in any statistics at all.", why:"He is still in the survey; he is counted as outside the labor force rather than unemployed."}
+      {t:"Not as unemployed: he isn’t actively looking, so he’s outside the labor force.", ok:true, why:"The ILO definition has three conditions: the person is without work, available and actively looking. People like Dmitri are often called discouraged job-seekers, and many offices publish extra measures that include them."},
+      {t:"As unemployed, because he has no job.", why:"Under the ILO definition, it isn’t enough to have no job. The person must also be actively looking for one."},
+      {t:"As employed, because he was still employed at some point during the last year.", why:"Labor statistics describe a recent week or period, so a job that ended a year ago doesn’t count."},
+      {t:"He isn’t counted in any statistics at all.", why:"Dmitri is still in the survey. He’s counted as outside the labor force rather than unemployed."}
     ]},
     {id:"t3u10-l2-x6", after:4, type:"mcq", q:"Hana reads that a city has 1.4 million people in one source and 4.1 million in another, both for the same year. What should she check first?", options:[
-      {t:"Whether both figures cover the same area.", ok:true, why:"Right. One may be the municipality and the other the metropolitan area. Different area definitions are the most common reason city populations differ, and the gap is far too big for rounding."},
-      {t:"Which source is newer, and use that one.", why:"Both are for the same year, and no city grows to almost three times its size in one year. The definitions differ."},
-      {t:"Average the two figures.", why:"Averaging two different definitions gives a number that describes nothing."},
-      {t:"Whichever has more decimal places, since it’s more precise.", why:"Decimal places show how a number is displayed, not whether it measures what you need."}
+      {t:"Whether both figures cover the same area.", ok:true, why:"One figure may be for the municipality and the other for the metropolitan area. Different area definitions are the most common reason why city populations differ, and this gap is far too big to come from rounding."},
+      {t:"Which source is newer, and use that one.", why:"Both figures are for the same year, and no city grows to almost three times its size in one year. The two sources must use different definitions."},
+      {t:"Average the two figures.", why:"If you average two figures with different definitions, you get a number that doesn’t describe anything real."},
+      {t:"Whichever has more decimal places, since it’s more precise.", why:"Decimal places tell you how a number is displayed. They don’t tell you whether it measures what you need."}
     ]},
     {id:"t3u10-l2-x7", after:5, type:"explain", q:"Two respected sources give different unemployment rates for the same country and year. Explain how both could be honest, and what you would check before using either.", model:"Honest sources can disagree because they define, collect or date things differently. Under the ILO definition, unemployed people are without work, available and actively looking; someone who has given up looking isn’t counted. A source using another definition gives a different number. One figure might come from a sample survey, with sampling error, and another from administrative records, which miss people who don’t use that service. One might be early and later revised. So I’d compare their definitions, methods and dates before deciding which fits my question.", points:["Says the definition of unemployment can differ between sources", "Says collection methods differ (survey or records) and each misses something", "Mentions timing: early figures and revisions", "Says to check definitions, methods and dates before choosing"]}
    ],
@@ -460,32 +460,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l2-x3", after:4, type:"spot", q:"Tap each part of this practice dataset description that should make you cautious.", ask:"is a warning sign", parts:[
-      {t:"Source: compiled from various websites.", flag:true, why:"Unclear provenance: you can’t check, update or cite the original sources."},
+      {t:"Source: compiled from various websites.", flag:true, why:"You don’t know which websites these are, so you can’t check, update or cite the original sources."},
       " ",
-      {t:"Collected in a national household survey, 2024 (8,400 households).", flag:false, why:"A clear method, date and sample size is exactly what you want."},
+      {t:"Collected in a national household survey, 2024 (8,400 households).", flag:false, why:"The description gives a clear method, a date and a sample size, so you know how the data were collected."},
       " ",
-      {t:"Income is in local money, current prices.", flag:false, why:"This is a useful definition. You may need to adjust for inflation, but it tells you so."},
+      {t:"Income is in local money, current prices.", flag:false, why:"This definition is useful. You may need to adjust for inflation, and the description lets you know that."},
       " ",
-      {t:"Missing answers are recorded as 0.", flag:true, why:"You can’t tell “no income” from “didn’t answer”, so averages and counts will be wrong."},
+      {t:"Missing answers are recorded as 0.", flag:true, why:"With 0 for missing answers, you can’t tell “no income” from “didn’t answer”, so averages and counts will be wrong."},
       " ",
       {t:"Last updated: unknown.", flag:true, why:"Without a date or version you can’t tell whether figures have been revised or which version you have."},
       " ",
-      {t:"Regions follow the 2019 borders.", flag:false, why:"Stating the borders is good practice; it helps you compare like with like."}
+      {t:"Regions follow the 2019 borders.", flag:false, why:"It’s good practice to state the borders, because then you can compare like with like."}
     ]},
-    {id:"t3u10-l7-x1", after:1, type:"number", q:"A market stall’s prices on three days were 200, 300 and “closed”. Someone typed the closed day as 0. What does the average of the three cells give?", answer:166.67, tol:0.05, why:"The 0 is averaged like a real price: (200 + 300 + 0) ÷ 3 = 500 ÷ 3 = **166.67**. A closed stall has no price that day, so the right average leaves it out: (200 + 300) ÷ 2 = 250.", wrongs:[
-      {v:250, tol:0.01, why:"250 is the right average of the two real prices. But the question asks what the sheet gives when the closed day is typed as 0, which includes it."},
-      {v:500, tol:0.01, why:"500 is the total. An average divides the total by how many numbers there are: 3."}
+    {id:"t3u10-l7-x1", after:1, type:"number", q:"A market stall’s prices on three days were 200, 300 and “closed”. Someone typed the closed day as 0. What does the average of the three cells give?", answer:166.67, tol:0.05, why:"The sheet averages the 0 like a real price: (200 + 300 + 0) ÷ 3 = 500 ÷ 3 = **166.67**. A closed stall has no price that day, so the right average leaves it out: (200 + 300) ÷ 2 = 250.", wrongs:[
+      {v:250, tol:0.01, why:"250 is the right average of the two real prices. But the question asks what the sheet gives when the closed day is typed as 0, and then the sheet counts that day too."},
+      {v:500, tol:0.01, why:"500 is the total. For the average, divide the total by how many numbers there are: 3."}
     ], hint2:"Add the three numbers, including the 0, then divide by 3."},
     {id:"t3u10-l7-x2", after:3, type:"mcq", q:"A yearly rate is 7.0, 7.2 and 7.1 for 2019 to 2021, then 8.5 in 2022. The notes say the definition changed in 2022. What is the most careful statement?", options:[
-      {t:"The jump to 8.5 may come from the new definition, so it can’t be read as a real rise.", ok:true, why:"Right. This is a break in the series. Compare only years with the same definition, or use a series the producer has recalculated for every year."},
-      {t:"The rate rose sharply in 2022.", why:"Part or all of the jump may come from the new definition. The notes warn about exactly this."},
-      {t:"The 2022 figure is an error and should be deleted.", why:"It isn’t an error: it is measured a different way. Keep it, and say where the break is."},
-      {t:"Average all four years to smooth out the jump.", why:"Averaging mixes two definitions, so the result describes neither."}
+      {t:"The jump to 8.5 may come from the new definition, so it can’t be read as a real rise.", ok:true, why:"The new definition causes a break in the series. Compare only years with the same definition, or use a series that the producer has recalculated for every year."},
+      {t:"The rate rose sharply in 2022.", why:"Some or all of the jump may come from the new definition. The notes warn you about this."},
+      {t:"The 2022 figure is an error and should be deleted.", why:"The 2022 figure isn’t an error. It was measured in a different way, so keep it and say where the break is."},
+      {t:"Average all four years to smooth out the jump.", why:"An average would mix two definitions, so the result wouldn’t describe either of them."}
     ]},
-    {id:"t3u10-l7-x3", after:4, type:"number", q:"A report says average income rose 12% in nominal terms but fell 3% in real terms over the same years. By about how much did prices rise? Give a percentage to one decimal place.", answer:15.5, tol:0.1, unit:"%", why:"Real multiplier = money multiplier ÷ price multiplier, so price multiplier = 1.12 ÷ 0.97 = 1.1546. That is a price rise of about **15.5%**.", wrongs:[
-      {v:15, tol:0.05, why:"15 adds the two percentages (12 + 3). Multipliers divide: 1.12 ÷ 0.97 = 1.1546, about 15.5%."},
-      {v:9, tol:0.05, why:"9 subtracts 3 from 12. If real income fell, prices must have risen by more than income, not less."},
-      {v:8.6, tol:0.1, why:"That is 1.12 × 0.97 = 1.0864. Divide instead: the price multiplier is 1.12 ÷ 0.97."}
+    {id:"t3u10-l7-x3", after:4, type:"number", q:"A report says average income rose 12% in nominal terms but fell 3% in real terms over the same years. By about how much did prices rise? Give a percentage to one decimal place.", answer:15.5, tol:0.1, unit:"%", why:"The real multiplier is the money multiplier ÷ the price multiplier, so the price multiplier is 1.12 ÷ 0.97 = 1.1546. Prices rose by about **15.5%**.", wrongs:[
+      {v:15, tol:0.05, why:"You added the two percentages (12 + 3). Divide the multipliers instead: 1.12 ÷ 0.97 = 1.1546, so about 15.5%."},
+      {v:9, tol:0.05, why:"You subtracted 3 from 12. If real income fell, prices must have risen by more than income, not less."},
+      {v:8.6, tol:0.1, why:"You multiplied: 1.12 × 0.97 = 1.0864. Divide instead, because the price multiplier is 1.12 ÷ 0.97."}
     ], hint2:"Price multiplier = 1.12 ÷ 0.97. Then subtract 1 and turn it into a percentage."}
    ],
    apply:{intro:"Read the small print of a real dataset. Long notes are easier to read on a computer.", tasks:[
@@ -580,25 +580,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l3-x1", after:1, type:"match", q:"Match each license to what it asks of someone reusing the data.", pairs:[
-      ["CC0","Nothing is legally required","CC0 gives up rights as far as the law allows. Researchers still cite the data as good practice."],
-      ["CC BY 4.0","Credit the creator, link the license and say what you changed","Credit is CC BY’s only condition; business use is allowed."],
-      ["ODbL","Credit, and offer changed databases you share publicly under the ODbL","The ODbL is a share-alike license for databases."],
-      ["UK OGL v3.0","Include the provider’s credit line","If no credit line is given, use the standard “Contains public sector information…” line."],
-      ["CC BY-NC","Use only for non-commercial purposes","The NC condition limits the purpose, so data under it aren’t open by the Open Definition."]
+      ["CC0","Nothing is legally required","With CC0, the creator gives up their rights as far as the law allows. Researchers still cite the data as good practice."],
+      ["CC BY 4.0","Credit the creator, link the license and say what you changed","Credit is CC BY’s only condition, and you may use the data for business."],
+      ["ODbL","Credit, and offer changed databases you share publicly under the ODbL","The ODbL is a share-alike license for databases, so changed versions that you share must stay under it."],
+      ["UK OGL v3.0","Include the provider’s credit line","If the provider gives no credit line, use the standard one that starts “Contains public sector information…”."],
+      ["CC BY-NC","Use only for non-commercial purposes","NC limits what you may use the data for, so these data aren’t open under the Open Definition."]
     ]},
     {id:"t3u10-l3-x2", after:4, type:"sort", q:"Is each use **allowed** or **not allowed** under the license named?", buckets:["Allowed","Not allowed"], items:[
       {t:"Selling an app that uses CC BY 4.0 data, with proper credit", b:0, why:"CC BY allows business use as long as you give credit."},
-      {t:"Using CC BY-NC data in a paid consulting report for a company", b:1, why:"A paid report for a business is mainly commercial, which NC forbids."},
-      {t:"Publishing an improved copy of an ODbL database under CC BY only", b:1, why:"The ODbL’s share-alike condition requires changed databases you share publicly to stay under the ODbL or a compatible license. CC BY has no share-alike, so it isn’t one."},
-      {t:"Printing a poster map made from ODbL data, with a notice that it uses that database under the ODbL", b:0, why:"A map image is a produced work. It needs the notice but doesn’t have to be under the ODbL itself."},
-      {t:"Putting CC0 data into a commercial textbook without naming the source", b:0, why:"CC0 sets no conditions. (Naming the source is still good practice.)"},
-      {t:"Combining UK OGL data and CC BY data in one report, crediting both", b:0, why:"Both allow reuse with credit, and they work together."}
+      {t:"Using CC BY-NC data in a paid consulting report for a company", b:1, why:"A company pays for this report, so the use is mainly commercial, and NC forbids that."},
+      {t:"Publishing an improved copy of an ODbL database under CC BY only", b:1, why:"Because of the ODbL’s share-alike condition, changed databases that you share publicly must stay under the ODbL or a compatible license. CC BY has no share-alike condition, so it isn’t compatible."},
+      {t:"Printing a poster map made from ODbL data, with a notice that it uses that database under the ODbL", b:0, why:"The ODbL calls a map image a produced work. The map needs the notice, but it doesn’t have to be under the ODbL itself."},
+      {t:"Putting CC0 data into a commercial textbook without naming the source", b:0, why:"CC0 sets no conditions, so you don’t have to name the source. It’s still good practice to do it."},
+      {t:"Combining UK OGL data and CC BY data in one report, crediting both", b:0, why:"Both licenses allow reuse with credit, and you can combine them."}
     ]},
     {id:"t3u10-l3-x5", after:4, type:"mcq", q:"Ana finds a useful CSV on a personal web page. There is no license and no terms. What can she safely assume?", options:[
-      {t:"Nothing about reuse: she should trace the source and ask.", ok:true, why:"Right. Without a license, the default rules of copyright and database law apply, and they vary by country. Tracing the source may lead to an original with a clear license."},
-      {t:"It’s public domain, because it’s on a public website.", why:"Being online doesn’t put something in the public domain."},
-      {t:"She may reuse it freely as long as she credits the web page.", why:"Credit is what CC BY asks; without a license, there’s no permission to rely on."},
-      {t:"Data can never be protected, so she may do anything.", why:"Single facts may not be protected in many places, but database rights and creative parts can still apply."}
+      {t:"Nothing about reuse: she should trace the source and ask.", ok:true, why:"Without a license, the default rules of copyright and database law apply, and they vary by country. If Ana traces the source, she may find an original with a clear license."},
+      {t:"It’s public domain, because it’s on a public website.", why:"Data don’t become public domain just because someone put them online."},
+      {t:"She may reuse it freely as long as she credits the web page.", why:"CC BY lets you reuse data if you give credit. This page has no license, so nobody has given Ana that permission."},
+      {t:"Data can never be protected, so she may do anything.", why:"In many places, single facts may not be protected. But database rights can still apply, and so can the rights to creative parts."}
     ]},
     {id:"t3u10-l3-x7", after:5, type:"explain", q:"Single facts, such as a town’s population, often can’t be protected by copyright. Explain why datasets still need licenses.", model:"Single facts usually aren’t protected by copyright, but an original selection or arrangement of facts can be. The EU and UK also have a database right that protects databases that took a large investment to build. The rules differ by country and by kind of data, so reusers often can’t tell what they may do. A license removes the doubt: the publisher gives permission in advance, on stated conditions. Licenses such as CC BY 4.0 cover both copyright and database rights. Without one, you shouldn’t assume you may republish.", points:["Says selections or arrangements of facts can be protected", "Mentions the database right in the EU and UK", "Says the law varies, so reusers can’t tell what’s allowed", "Explains that a license gives clear permission in advance"]}
    ],
@@ -696,36 +696,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l3-x3", after:1, type:"order", q:"Put the parts of a citation in DataCite’s suggested order.", items:[
-      {t:"Creator", why:"Who made the data comes first, as with an article’s author."},
-      {t:"Publication year", why:"Next, in parentheses: the year the data (or this version) were published."},
+      {t:"Creator", why:"The people who made the data come first, like the author of an article."},
+      {t:"Publication year", why:"The year comes next, in parentheses. It’s the year when the data (or this version) were published."},
       {t:"Title", why:"The dataset’s title follows the year."},
-      {t:"Version", why:"DataCite suggests adding the version after the title when there is one."},
-      {t:"Publisher", why:"The repository or organization that published it."},
-      {t:"Resource type, such as (dataset)", why:"Tells readers this is data, not an article."},
+      {t:"Version", why:"If there’s a version, DataCite suggests adding it after the title."},
+      {t:"Publisher", why:"The publisher is the repository or organization that published the data."},
+      {t:"Resource type, such as (dataset)", why:"The resource type tells readers that they’re looking at data and not at an article."},
       {t:"Identifier, such as https://doi.org/…", why:"The permanent link comes last."}
     ]},
     {id:"t3u10-l8-x1", after:3, type:"match", q:"Match each part of an APA data set reference to the job it does.", pairs:[
-      ["(2025)","Says when the version you used was published","APA uses the year of the version you used."],
-      ["(Version 3)","Says which state of the data you used","Datasets change; the version pins down which files you analyzed."],
-      ["[Data set]","Says what kind of work this is","The bracketed description tells readers it is data, not an article."],
+      ["(2025)","Says when the version you used was published","APA uses the year in which the version you used was published."],
+      ["(Version 3)","Says which state of the data you used","Datasets change, so the version tells readers which files you analyzed."],
+      ["[Data set]","Says what kind of work this is","The description in brackets tells readers that this is data and not an article."],
       ["https://doi.org/…","Gives a permanent link to the exact data","A DOI keeps working even if the website moves."]
     ]},
     {id:"t3u10-l3-x4", after:4, type:"spot", q:"Mei analyzed version 3 of a practice Zenodo dataset. Tap each part of her reference that needs fixing.", ask:"needs fixing", mono:true, parts:[
-      {t:"Okafor, C. (2025).", flag:false, why:"Creator and the year version 3 was published: correct."},
+      {t:"Okafor, C. (2025).", flag:false, why:"The reference names the creator and the year when version 3 was published, so this part is fine."},
       " ",
-      {t:"Weekly food prices in three Lagos markets (Version 3)", flag:false, why:"The title with its version in parentheses: correct (in italics in a real list)."},
+      {t:"Weekly food prices in three Lagos markets (Version 3)", flag:false, why:"The title is right, with its version in parentheses. In a real list, it would be in italics."},
       " ",
-      {t:"[Data set].", flag:false, why:"APA’s bracketed description for data."},
+      {t:"[Data set].", flag:false, why:"APA uses this description in brackets for data, so this part is fine."},
       " ",
-      {t:"Google Dataset Search.", flag:true, why:"A search tool isn’t the publisher. The publisher here is the repository, Zenodo."},
+      {t:"Google Dataset Search.", flag:true, why:"Google Dataset Search is a search tool, so it isn’t the publisher. The publisher here is the repository, Zenodo."},
       " ",
-      {t:"https://doi.org/10.5281/zenodo.example-all (the concept DOI, for all versions)", flag:true, why:"Writing the DOI as a link is right, but this is the wrong DOI. She analyzed version 3, so she should cite version 3’s own DOI. The concept DOI sends readers to whatever the latest version is. (Both DOIs here are only samples.)"}
+      {t:"https://doi.org/10.5281/zenodo.example-all (the concept DOI, for all versions)", flag:true, why:"It’s right to write the DOI as a link, but this is the wrong DOI. Mei analyzed version 3, so she should cite version 3’s own DOI. The concept DOI sends readers to whatever the latest version is. (Both DOIs here are only samples.)"}
     ]},
     {id:"t3u10-l3-x6", after:5, type:"mcq", q:"Priya downloads unemployment figures from a statistics portal that updates monthly and has no version numbers. What should her citation include so others can check her numbers?", options:[
-      {t:"The table name and code, the publisher, the link and the date she retrieved the data.", ok:true, why:"Right. For data that change without versions, a retrieval date and the exact table let others work out what she saw."},
-      {t:"Only the link to the portal’s home page, so readers can find the table there.", why:"A home page doesn’t identify the table, and the numbers may have changed since."},
-      {t:"The table name, with today’s date as the publication year.", why:"Today’s date would be false information about when it was published. Use the real date or n.d., and give the retrieval date separately."},
-      {t:"Nothing: government statistics are public, so they don’t need citing.", why:"All sources you rely on need citing, and official figures are often revised."}
+      {t:"The table name and code, the publisher, the link and the date she retrieved the data.", ok:true, why:"These data change without version numbers. With the retrieval date and the exact table, other people can work out what Priya saw."},
+      {t:"Only the link to the portal’s home page, so readers can find the table there.", why:"The home page doesn’t tell readers which table she used, and the numbers may have changed since then."},
+      {t:"The table name, with today’s date as the publication year.", why:"The table wasn’t published today, so today’s date would be false. She should use the real date or n.d., and give the retrieval date separately."},
+      {t:"Nothing: government statistics are public, so they don’t need citing.", why:"You need to cite every source you rely on, and official figures are often revised."}
     ]}
    ],
    apply:{intro:"Cite a real dataset. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
@@ -828,30 +828,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l4-x2", after:1, type:"match", q:"Match each problem to the fix that solves it.", pairs:[
-      ["A colleague can’t open your file, saved in a paid statistics program’s own format","Also export the data as a UTF-8 CSV","CSV is an open format that free tools can read."],
-      ["Nobody knows what column `q7_r` means","Add a data dictionary","A data dictionary explains each column, its codes and units."],
+      ["A colleague can’t open your file, saved in a paid statistics program’s own format","Also export the data as a UTF-8 CSV","CSV is an open format, so your colleague can read the file with free tools."],
+      ["Nobody knows what column `q7_r` means","Add a data dictionary","A data dictionary explains each column, with its codes and units."],
       ["The link in your report broke when you changed jobs","Put it in a repository that gives a DOI","A DOI keeps pointing to the data even if you or the files move."],
-      ["Reusers can’t tell whether they may use it in a business","State a clear license, such as CC BY 4.0","Only a license tells others what they may do."],
-      ["Two versions circulate and no one knows which was analyzed","Publish numbered versions, each with its own DOI","Version DOIs let a report point to exactly what it used."]
+      ["Reusers can’t tell whether they may use it in a business","State a clear license, such as CC BY 4.0","Only a license tells other people what they may do with the data."],
+      ["Two versions circulate and no one knows which was analyzed","Publish numbered versions, each with its own DOI","When each version has its own DOI, a report can point to the one it used."]
     ]},
     {id:"t3u10-l4-x5", after:2, type:"spot", q:"Tap each line of this practice README that needs improving.", ask:"needs improving", mono:true, parts:[
-      {t:"Title: Market stall prices, Mombasa, 2025", flag:false, why:"A specific title with place and year: good."},
+      {t:"Title: Market stall prices, Mombasa, 2025", flag:false, why:"The title is specific, with the place and the year, so it can stay."},
       "\n",
-      {t:"Dates: 03/04/25 to 06/05/25", flag:true, why:"Unclear: is 03/04 April 3 or March 4? Use ISO dates such as 2025-04-03."},
+      {t:"Dates: 03/04/25 to 06/05/25", flag:true, why:"Readers can’t tell whether 03/04 is April 3 or March 4. Use ISO dates such as 2025-04-03."},
       "\n",
-      {t:"Missing values: NA = not recorded; 0 = stall closed", flag:true, why:"A closed stall has no price that day, so it is missing too. Stored as 0, it pulls averages down (Lesson 4): prices of 200 and 300 plus one closed day average 250 with a blank, but 166.7 with a 0. Use NA, or a separate “status” column."},
+      {t:"Missing values: NA = not recorded; 0 = stall closed", flag:true, why:"A closed stall has no price that day, so the price is missing too. Stored as 0, it pulls averages down (Lesson 4): prices of 200 and 300 plus one closed day average 250 with a blank, but 166.7 with a 0. Use NA, or a separate “status” column."},
       "\n",
-      {t:"File: prices_final_FINAL2.xlsx", flag:true, why:"An unclear name and only a spreadsheet format. Use a versioned name and add a CSV."},
+      {t:"File: prices_final_FINAL2.xlsx", flag:true, why:"The name doesn’t say which version this is, and the data come only as a spreadsheet. Use a name with a version number and add a CSV file."},
       "\n",
-      {t:"License: ask me", flag:true, why:"Reusers need a clear license such as CC BY 4.0 or CC0; “ask me” stops working when you can’t be reached."},
+      {t:"License: ask me", flag:true, why:"Reusers need a clear license such as CC BY 4.0 or CC0. If they have to ask you, they’re stuck when they can’t reach you."},
       "\n",
       {t:"Contact: the project’s shared email address", flag:false, why:"A shared project address keeps working when one person leaves, so reusers can still ask questions."}
     ]},
     {id:"t3u10-l4-x6", after:3, type:"mcq", q:"Kenji has a survey of teachers’ workloads with no personal details left. His field has a national social science data archive that checks deposits. Which choice is usually best?", options:[
-      {t:"Put it in the national social science data archive.", ok:true, why:"Right. It will check the documentation, and it is where his field looks for data. A general repository would also be fine if the archive couldn’t take it."},
-      {t:"Put it in a shared cloud folder and post the link online.", why:"Links break, there’s no promise to keep the files and no DOI."},
-      {t:"Email it to anyone who asks.", why:"That isn’t findable, has no standard way to get it, and won’t last."},
-      {t:"Post it on his personal website with no license.", why:"No DOI, no promise to keep it and no license: reusers can’t rely on it."}
+      {t:"Put it in the national social science data archive.", ok:true, why:"The archive will check the documentation, and people in Kenji’s field look there for data. A general repository would also be fine if the archive couldn’t take the survey."},
+      {t:"Put it in a shared cloud folder and post the link online.", why:"Links break, and a shared folder comes with no DOI and no promise to keep the files."},
+      {t:"Email it to anyone who asks.", why:"Nobody can find the data this way, there’s no standard way to get them, and it won’t last."},
+      {t:"Post it on his personal website with no license.", why:"His website offers no DOI, no license and no promise to keep the file, so reusers can’t rely on it."}
     ]}
    ],
    apply:{intro:"Document a small dataset of your own. Use made-up data, or your own data that contain nothing about other people. Typing is quicker on a computer.", tasks:[
@@ -947,29 +947,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l9-x1", after:1, type:"number", q:"A table has eight people. For each person, a COUNTIFS check by age band and district gives: 2, 4, 4, 1, 2, 4, 1 and 4. How many people are unique in the file?", answer:2, tol:0, unit:"people", why:"A person is unique when their count is 1. Two people have a count of **1**, so **2** people stand out.", wrongs:[
-      {v:6, tol:0, why:"6 is the number of people who are **not** unique. Count only the people whose count is 1."},
+      {v:6, tol:0, why:"You counted the 6 people who are **not** unique. Count only the people whose count is 1."},
       {v:1, tol:0, why:"There are two 1s in the list, one for each unique person."}
     ], hint2:"Count how many times the number 1 appears in the list."},
     {id:"t3u10-l4-x1", after:4, type:"sort", q:"Lucía is preparing her practice commuting survey for a public repository. Where does each item belong?", buckets:["In the public package","Kept private, in secure storage"], items:[
-      {t:"README.txt describing the study, license and how to cite it", b:0, why:"The README is the front door of the package."},
-      {t:"The spreadsheet linking participant codes to names and emails", b:1, why:"This key re-identifies everyone. It stays in secure storage, then is destroyed when no longer needed."},
-      {t:"Signed consent forms", b:1, why:"They contain names and signatures. Keep them securely; never publish them."},
-      {t:"The cleaned CSV with age bands and districts, checked for people who stand out", b:0, why:"Once checked for indirect identifiers, this is the data others can reuse."},
-      {t:"The data dictionary", b:0, why:"Reusers need it to understand every column and code."},
-      {t:"The script that cleaned the raw responses", b:0, why:"Sharing code shows how the data were processed, as long as it contains no personal details."}
+      {t:"README.txt describing the study, license and how to cite it", b:0, why:"People read the README first. It tells them what’s in the package."},
+      {t:"The spreadsheet linking participant codes to names and emails", b:1, why:"With this key, anyone could identify every participant. Lucía keeps it in secure storage and destroys it when she no longer needs it."},
+      {t:"Signed consent forms", b:1, why:"The forms contain names and signatures. Lucía should keep them safe and never publish them."},
+      {t:"The cleaned CSV with age bands and districts, checked for people who stand out", b:0, why:"Other people can reuse this file, because Lucía has checked it for indirect identifiers."},
+      {t:"The data dictionary", b:0, why:"Reusers need the data dictionary to understand every column and code."},
+      {t:"The script that cleaned the raw responses", b:0, why:"The script shows how Lucía processed the data. She can share it as long as it contains no personal details."}
     ]},
     {id:"t3u10-l4-x3", after:4, type:"order", q:"Put the steps for sharing a survey dataset in order.", items:[
-      {t:"Check what participants agreed to, and the data protection rules that apply", why:"Consent and law decide what is possible, so they come first."},
-      {t:"Remove direct identifiers and reduce indirect ones", why:"Reduce the risk before anything leaves secure storage."},
-      {t:"Choose a license and a repository; write the README and data dictionary", why:"Document the version you’ll actually share, with its license and home."},
-      {t:"Upload with a full description and publish to get a DOI", why:"The repository gives the permanent identifier when you publish."},
-      {t:"Add the DOI to your report’s data availability statement", why:"Now readers can find exactly what you shared."}
+      {t:"Check what participants agreed to, and the data protection rules that apply", why:"Consent and the law decide what you’re allowed to share, so you check them first."},
+      {t:"Remove direct identifiers and reduce indirect ones", why:"Lower the risk before anything leaves secure storage."},
+      {t:"Choose a license and a repository; write the README and data dictionary", why:"Now you know which version you’ll share, so you can describe it and decide on its license and its repository."},
+      {t:"Upload with a full description and publish to get a DOI", why:"The repository gives you the DOI, a permanent identifier, when you publish."},
+      {t:"Add the DOI to your report’s data availability statement", why:"With the DOI in your report, readers can find the data you shared."}
     ]},
     {id:"t3u10-l4-x4", after:4, type:"mcq", q:"Sione surveyed all 40 adults on a small island about their health. His file has exact ages, jobs and the street each person lives on, but no names. Consent allowed sharing “anonymized data”. What is the best plan?", options:[
-      {t:"Not openly yet: reduce the detail a lot, or use controlled access.", ok:true, why:"Right. Use age bands, no streets and broad job groups, check the risk, and publish the description. In a community of 40, exact age, job and street identify almost everyone, so the data aren’t anonymized yet."},
-      {t:"Share it openly: there are no names.", why:"In a small community, age, job and street point to people easily. And health data need extra care."},
-      {t:"Share it openly under CC BY-NC, so that no one is allowed to misuse it.", why:"A license controls reuse rights, not privacy. Anyone could still read the file and recognize neighbors."},
-      {t:"Delete the data so no one can ever use it.", why:"Deleting loses useful data and may break the rules of a funder or journal. Controlled access or a less detailed version is usually possible."}
+      {t:"Not openly yet: reduce the detail a lot, or use controlled access.", ok:true, why:"Sione should use age bands and broad job groups, leave out the streets, check the risk, and publish the description. In a community of 40, exact age, job and street identify almost everyone, so the data aren’t anonymized yet."},
+      {t:"Share it openly: there are no names.", why:"In a small community, it’s easy to recognize people from their age, job and street. Health data also need extra care."},
+      {t:"Share it openly under CC BY-NC, so that no one is allowed to misuse it.", why:"A license says how people may reuse the data, but it doesn’t protect anyone’s privacy. Anyone could still read the file and recognize their neighbors."},
+      {t:"Delete the data so no one can ever use it.", why:"If Sione deletes the data, something useful is lost, and he may break the rules of a funder or journal. Controlled access or a less detailed version is usually possible."}
     ]},
     {id:"t3u10-l4-x7", after:5, type:"explain", q:"A researcher plans to share survey data openly after deleting the participants’ names. Explain why that may not be enough, and what else they should do.", model:"Removing direct identifiers such as names is only the first step. Indirect identifiers, like exact age, small areas, rare jobs, event dates and free-text answers, can combine to single people out. So the researcher should first check what participants agreed to and what the law allows, then reduce detail (age bands, larger areas, hiding small counts, editing free text) and count again for people who stand out. Finally they should choose an access level that matches the remaining risk, from an open deposit to controlled access or a public description only. FAIR doesn’t require open.", points:["Says indirect identifiers can still identify people", "Says to check consent and the law first", "Gives ways to reduce detail, and to check again", "Says to choose an access level to match the risk (controlled access is an option)"]}
    ],
@@ -1057,29 +1057,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l5-x1", after:1, type:"match", q:"Match each Data Feminism principle to an action that puts it into practice.", pairs:[
-      ["Examine power","Ask who gains and who loses from this dataset existing","Examining power starts by asking how power shapes what is collected, why, and for whose benefit."],
-      ["Challenge power","A community group collects its own counts to contest an incomplete official figure","Challenging power means using data to work against unfair systems. One way is to collect data that officials have ignored."],
-      ["Rethink binaries and hierarchies","Let people describe their gender with more than two options","Questioning the gender binary is part of rethinking categories."],
-      ["Embrace pluralism","Involve local and Indigenous knowledge holders in designing the study","Pluralism combines points of view, giving priority to local and Indigenous knowledge."],
-      ["Consider context","Explain how and by whom the data were collected before interpreting them","Data aren’t neutral; their context is essential to an accurate analysis."],
-      ["Make labor visible","Credit the field workers and data cleaners who produced the data","Data work is done by many hands, and that work should be recognized."]
+      ["Examine power","Ask who gains and who loses from this dataset existing","To examine power, you start by asking how it shapes what is collected, why, and for whose benefit."],
+      ["Challenge power","A community group collects its own counts to contest an incomplete official figure","To challenge power, you use data to work against unfair systems. One way is to collect data that officials have ignored."],
+      ["Rethink binaries and hierarchies","Let people describe their gender with more than two options","When a form goes beyond two genders, it questions the gender binary. That’s part of rethinking categories."],
+      ["Embrace pluralism","Involve local and Indigenous knowledge holders in designing the study","Pluralism brings different points of view together and gives priority to local and Indigenous knowledge."],
+      ["Consider context","Explain how and by whom the data were collected before interpreting them","Data aren’t neutral, so you need to know their context to analyze them accurately."],
+      ["Make labor visible","Credit the field workers and data cleaners who produced the data","Many people do data work, and they should all get credit for it."]
     ]},
-    {id:"t3u10-l5-x8", after:2, type:"number", q:"A town has 20,000 adults, and 85% of them use the internet. How many adults can an online-only survey not reach at all?", answer:3000, tol:0, unit:"adults", why:"The share not online is 100% − 85% = 15%. 20,000 × 0.15 = **3,000** adults.", wrongs:[
-      {v:17000, tol:0, why:"17,000 is the number who **are** online (20,000 × 0.85). The question asks for those who can’t be reached."},
-      {v:15, tol:0, why:"15 is the percentage not online. Turn it into people: 20,000 × 0.15."}
+    {id:"t3u10-l5-x8", after:2, type:"number", q:"A town has 20,000 adults, and 85% of them use the internet. How many adults can an online-only survey not reach at all?", answer:3000, tol:0, unit:"adults", why:"The share of adults who aren’t online is 100% − 85% = 15%. 20,000 × 0.15 = **3,000** adults.", wrongs:[
+      {v:17000, tol:0, why:"You found the number of adults who **are** online (20,000 × 0.85 = 17,000). The question asks for those who can’t be reached."},
+      {v:15, tol:0, why:"15 is the percentage of adults who aren’t online. Turn it into people: 20,000 × 0.15."}
     ], hint2:"Work out the share not online first, then multiply by 20,000."},
     {id:"t3u10-l5-x6", after:3, type:"spot", q:"Tap each part of this practice project plan that raises an ethical concern.", ask:"raises a concern", parts:[
-      {t:"We will survey residents about heat waves,", flag:false, why:"A useful purpose that could help the community."},
+      {t:"We will survey residents about heat waves,", flag:false, why:"Asking about heat waves is useful and could help the community."},
       " ",
-      {t:"by text message only, in one language,", flag:true, why:"This leaves out people without a cell phone and people who don’t read that language, often those most at risk."},
+      {t:"by text message only, in one language,", flag:true, why:"The survey leaves out people without a cell phone and people who don’t read that language. They’re often the people most at risk."},
       " ",
-      {t:"with questions written together with the residents’ association.", flag:false, why:"Involving the community in design is good practice (embrace pluralism)."},
+      {t:"with questions written together with the residents’ association.", flag:false, why:"It’s good practice to involve the community in the design (embrace pluralism)."},
       " ",
-      {t:"We will sell the exact addresses and answers to a property company,", flag:true, why:"Selling data that identify people, for a purpose they never agreed to, could harm them."},
+      {t:"We will sell the exact addresses and answers to a property company,", flag:true, why:"These data identify people, and the residents never agreed to have them sold. The sale could harm them."},
       " ",
       {t:"and publish a summary map by district,", flag:false, why:"A map of totals by district shares the benefits without exposing anyone."},
       " ",
-      {t:"crediting the volunteers who collected the data.", flag:false, why:"Making labor visible is one of the Data Feminism principles."}
+      {t:"crediting the volunteers who collected the data.", flag:false, why:"The volunteers get credit for their work. “Make labor visible” is one of the Data Feminism principles."}
     ]}
    ],
    apply:{intro:"Use a dataset from this unit, or an app or service that uses data about you.", tasks:[
@@ -1155,35 +1155,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u10-l10-x1", after:0, type:"number", q:"A system is tested on 800 photos from group A, with 98% correct, and 200 photos from group B, with 70% correct. What percentage of all 1,000 photos is correct?", answer:92.4, tol:0.05, unit:"%", why:"Group A: 800 × 0.98 = 784 correct. Group B: 200 × 0.70 = 140 correct. Together: (784 + 140) ÷ 1,000 = 924 ÷ 1,000 = **92.4%**.", wrongs:[
-      {v:84, tol:0.05, why:"84 is the plain average of 98 and 70. The groups are different sizes, so each must be weighted by its number of photos."},
+      {v:84, tol:0.05, why:"84 is the plain average of 98 and 70. The groups have different sizes, so weight each one by its number of photos."},
       {v:70, tol:0.05, why:"70% is group B’s accuracy. The question asks for all 1,000 photos together."}
     ], hint2:"Work out the number correct in each group, add them, then divide by 1,000."},
     {id:"t3u10-l5-x5", after:1, type:"mcq", q:"A company reports that its face analysis system is “97% accurate”. What does *Gender Shades* suggest asking?", options:[
-      {t:"How accurate is it for each group, especially combinations such as darker-skinned women?", ok:true, why:"Right. An overall average can hide very large differences between groups, which is what the study found."},
-      {t:"Nothing: 97% is high enough for any use.", why:"An average says nothing about who the 3% are, and errors may fall heavily on one group."},
-      {t:"Whether the system was built by a large company.", why:"The study tested systems from major companies; their size didn’t prevent the gaps."},
-      {t:"Whether it uses the newest kind of model.", why:"Newer models can still be biased. Testing by group is what shows it."}
+      {t:"How accurate is it for each group, especially combinations such as darker-skinned women?", ok:true, why:"An overall average can hide very large differences between groups. The study found such differences."},
+      {t:"Nothing: 97% is high enough for any use.", why:"An average doesn’t tell you who the other 3% are, and most of the errors may fall on one group."},
+      {t:"Whether the system was built by a large company.", why:"The study tested systems from major companies, and they had these gaps too."},
+      {t:"Whether it uses the newest kind of model.", why:"Newer models can still be biased. To find out, you have to test the system for each group."}
     ]},
     {id:"t3u10-l5-x2", after:4, type:"mcq", q:"In the Obermeyer et al. (2019) study, race was not an input to the algorithm. How did racial bias still arise?", options:[
-      {t:"The algorithm predicted health spending as a proxy for need, and less had been spent on equally sick Black patients.", ok:true, why:"Right. The proxy carried existing inequality in access to care into the scores."},
-      {t:"The training data contained no Black patients, so the model knew nothing about them.", why:"The data did include Black patients. The problem was what was measured, not who was missing."},
-      {t:"Hospital staff entered the spending data for Black patients incorrectly.", why:"Nothing suggests data-entry errors; the spending data were accurate. The choice of what to predict was the issue."},
-      {t:"It can’t have: without race as an input, an algorithm can’t be racially biased.", why:"This is the misconception the study disproved. Bias can enter through proxies that are linked to group membership."}
+      {t:"The algorithm predicted health spending as a proxy for need, and less had been spent on equally sick Black patients.", ok:true, why:"Black patients had less access to care, so less was spent on them. Because the algorithm used spending as a proxy for need, this inequality ended up in the scores."},
+      {t:"The training data contained no Black patients, so the model knew nothing about them.", why:"The data did include Black patients. The bias came from what the algorithm measured."},
+      {t:"Hospital staff entered the spending data for Black patients incorrectly.", why:"Nothing suggests that staff made mistakes, and the spending data were accurate. The bias came from the choice of what to predict."},
+      {t:"It can’t have: without race as an input, an algorithm can’t be racially biased.", why:"Many people believe this, but the study showed that it’s wrong. Bias can get in through proxies that are linked to group membership."}
     ]},
     {id:"t3u10-l5-x3", after:4, type:"sort", q:"Is each practice problem mainly about **who or what is counted**, or about **how an algorithm or measure works**?", buckets:["Who or what is counted","How an algorithm or measure works"], items:[
-      {t:"A housing survey only asks about people with a fixed address", b:0, why:"People who are homeless are left out of the count completely: a coverage problem."},
-      {t:"A hiring model marks down résumés containing the word “women’s”", b:1, why:"The model learned from past hiring decisions and now repeats them: a problem in how it works."},
-      {t:"A form offers only two gender options", b:0, why:"The categories decide who can be counted accurately."},
-      {t:"A loan model uses postal code, which closely tracks ethnicity in that city", b:1, why:"Postal code can act as a proxy, bringing in the effects of past segregation."},
-      {t:"A city plans services using data from a smartphone app", b:0, why:"People without smartphones aren’t counted, so the data overrepresent some groups."},
-      {t:"A school ranks students with a model trained on past grades from schools with unequal funding", b:1, why:"The model learns patterns shaped by past inequality, a historical bias in how it works."}
+      {t:"A housing survey only asks about people with a fixed address", b:0, why:"The survey leaves out people who are homeless, so they aren’t counted at all. This is called a coverage problem."},
+      {t:"A hiring model marks down résumés containing the word “women’s”", b:1, why:"The model learned from past hiring decisions and now repeats them, so the problem is in how it works."},
+      {t:"A form offers only two gender options", b:0, why:"The categories on the form decide who can be counted accurately."},
+      {t:"A loan model uses postal code, which closely tracks ethnicity in that city", b:1, why:"Postal code can act as a proxy here, so the effects of past segregation get into the model."},
+      {t:"A city plans services using data from a smartphone app", b:0, why:"People without smartphones aren’t counted, so other groups are overrepresented in the data."},
+      {t:"A school ranks students with a model trained on past grades from schools with unequal funding", b:1, why:"The model learns patterns that come from past inequality. This historical bias is part of how it works."}
     ]},
     {id:"t3u10-l5-x7", after:4, type:"explain", q:"A health system’s algorithm used past spending on each patient’s care to decide who needed extra help. Explain how this could be biased against a group even though the group wasn’t an input to the model.", model:"Past spending was a proxy: something measured in place of what really mattered, health need. But spending also reflects access to care, and for patients with less access, less was spent even when they were just as ill. The model learned that lower spending meant lower need, so equally sick patients from the group with less access got lower scores and fewer were offered help. The data were accurate; the proxy was unfair. Questioning every proxy and reporting accuracy for each group can catch this.", points:["Identifies past spending as a proxy for health need", "Explains that spending reflects unequal access to care", "Shows how that carries into lower scores for equally sick patients", "Suggests a safeguard: question proxies or report results by group"]},
     {id:"t3u10-l5-x4", after:5, type:"mcq", q:"Which statement about FAIR and CARE is accurate?", options:[
-      {t:"FAIR makes data reusable; CARE adds people and purpose.", ok:true, why:"Right. CARE means Indigenous peoples benefit from and keep authority over data about them, and the CARE authors want the two to be used together."},
-      {t:"CARE replaces FAIR for all research data.", why:"CARE adds to FAIR; it doesn’t replace it."},
-      {t:"CARE means Indigenous data must never be shared.", why:"CARE is about authority and benefit. Communities may choose to share widely, on conditions they set."},
-      {t:"FAIR already requires community consent, so CARE adds nothing.", why:"FAIR is about whether data can be found and reused. It says nothing about who has authority over them."}
+      {t:"FAIR makes data reusable; CARE adds people and purpose.", ok:true, why:"CARE means that Indigenous peoples benefit from data about them and keep authority over those data. The CARE authors want people to use the two sets of principles together."},
+      {t:"CARE replaces FAIR for all research data.", why:"CARE adds to FAIR and doesn’t replace it."},
+      {t:"CARE means Indigenous data must never be shared.", why:"CARE is about authority and benefit. Communities may choose to share widely, on conditions that they set."},
+      {t:"FAIR already requires community consent, so CARE adds nothing.", why:"FAIR asks whether people can find and reuse the data. It doesn’t say who has authority over them."}
     ]}
    ],
    apply:{intro:"Close the track with a plan of your own.", tasks:[
@@ -1197,65 +1197,65 @@ ICA.addUnit({
   checkpoint:["t3u10-q02","t3u10-q06","t3u10-q11","t3u10-q14","t3u10-q19","t3u10-q23","t3u10-q26","t3u10-q30","t3u10-q34","t3u10-q38","t3u10-q42","t3u10-q45"],
   cpBank:[
    {id:"t3u10-cp01", lesson:"t3u10-l1", level:1, q:"Nour is building a paid app about city parks. Suppose she finds four park datasets. Which one can she use without asking anyone?", options:[
-     {t:"A PDF of park opening hours, “all rights reserved”", why:"Neither legally open (no license to reuse) nor technically open (a PDF isn’t easily machine readable)."},
-     {t:"A CSV of park facilities, “for non-commercial use only”", why:"A non-commercial condition limits the purpose, so the data aren’t open, and a paid app is commercial use."},
-     {t:"A CSV of park trees, under CC BY 4.0", ok:true, why:"CC BY allows any use, including commercial, as long as she credits the city, links the license and notes changes."},
-     {t:"A CSV of playgrounds, “for personal use only”", why:"Personal-use terms forbid reuse in a product. Free to download isn’t the same as open."}]},
+     {t:"A PDF of park opening hours, “all rights reserved”", why:"“All rights reserved” means that Nour has no license to reuse the file. And a PDF isn’t easily machine readable, so it isn’t technically open either."},
+     {t:"A CSV of park facilities, “for non-commercial use only”", why:"A paid app is commercial use, and this license doesn’t allow that. The condition also means that the data aren’t open."},
+     {t:"A CSV of park trees, under CC BY 4.0", ok:true, why:"CC BY allows any use, even commercial, as long as Nour credits the city, links the license and notes her changes."},
+     {t:"A CSV of playgrounds, “for personal use only”", why:"These terms are only for personal use, so Nour can’t put the data in a product. Data can be free to download without being open."}]},
    {id:"t3u10-cp02", lesson:"t3u10-l6", level:2, q:"Joon finds a blog post with a table of literacy rates. Its footnote says “Source: World Bank”. He wants to use the figures in a published report. What is the best next step?", options:[
-     {t:"Cite the blog post, since that is where he found the numbers", why:"The blog is a copy. Cite the original producer, after checking the figures and their terms there."},
-     {t:"Find it on World Bank Open Data, check its license, cite it", ok:true, why:"Go upstream to the original home. World Bank data are usually CC BY 4.0, but the metadata can say otherwise."},
-     {t:"Use the numbers freely, because World Bank data are always public domain", why:"Most World Bank data are under CC BY 4.0, which needs credit, and some third-party data have stricter terms."},
-     {t:"Search Google Dataset Search and cite the search tool", why:"A search tool only points to datasets. Cite the dataset’s publisher, not the tool that found it."}]},
+     {t:"Cite the blog post, since that is where he found the numbers", why:"The blog only has a copy. Joon should cite the original producer, after he checks the figures and their terms there."},
+     {t:"Find it on World Bank Open Data, check its license, cite it", ok:true, why:"Joon should go to the place where the data were first published. World Bank data are usually CC BY 4.0, but the metadata can say otherwise."},
+     {t:"Use the numbers freely, because World Bank data are always public domain", why:"Most World Bank data are under CC BY 4.0, which asks for credit. Some third-party data have stricter terms."},
+     {t:"Search Google Dataset Search and cite the search tool", why:"A search tool only points to datasets. Joon should cite the publisher of the dataset and not the tool that found it."}]},
    {id:"t3u10-cp03", lesson:"t3u10-l2", level:1, q:"A city’s air-quality dataset comes from 12 sensors, all placed in the city center. What is this dataset most likely to miss?", options:[
-     {t:"Pollution levels in neighborhoods that have no sensors", ok:true, why:"Sensor data cover only where sensors are. Places with none, often outer districts, go unmeasured."},
-     {t:"Pollution levels in the city center", why:"The center is exactly where the sensors are, so it is well covered."},
-     {t:"Changes from hour to hour", why:"Continuous measurement over time is a strength of sensors, not a gap."},
-     {t:"Nothing, because sensors measure automatically", why:"Automatic doesn’t mean complete. Coverage depends on where sensors are placed, and faulty ones can miss readings."}]},
+     {t:"Pollution levels in neighborhoods that have no sensors", ok:true, why:"Sensors only measure the air around them. Places without sensors, often the outer districts, don’t get measured."},
+     {t:"Pollution levels in the city center", why:"All 12 sensors are in the center, so that area is well covered."},
+     {t:"Changes from hour to hour", why:"Sensors can measure all the time, so they’re good at showing changes from hour to hour."},
+     {t:"Nothing, because sensors measure automatically", why:"Automatic sensors can still leave gaps. The coverage depends on where they are, and faulty ones can miss readings."}]},
    {id:"t3u10-cp04", lesson:"t3u10-l7", level:2, q:"Report A says average household income rose 12% from 2016 to 2026. Report B, using the same survey, says it fell about 3%. What is the most likely explanation?", options:[
-     {t:"One report must contain a calculation error", why:"Two honest figures can differ because of definitions. Check them before deciding one is wrong."},
-     {t:"Report B used a smaller sample, so its result is random noise", why:"Both use the same survey. A gap this big in opposite directions points to a definition difference."},
-     {t:"A is nominal (current prices); B is adjusted for inflation", ok:true, why:"Money can be in current prices or real terms. If prices rose faster than incomes, real income fell while nominal income rose."},
-     {t:"Report B counted households and Report A counted people", why:"That could change levels, but it wouldn’t usually turn a 12% rise into a fall. Start with nominal versus real."}]},
+     {t:"One report must contain a calculation error", why:"Two correct figures can differ because they use different definitions. Check the definitions before you decide that one is wrong."},
+     {t:"Report B used a smaller sample, so its result is random noise", why:"Both reports use the same survey. When there’s a gap this big and the figures go in opposite directions, the definitions are probably different."},
+     {t:"A is nominal (current prices); B is adjusted for inflation", ok:true, why:"Income can be given in current prices or in real terms. If prices rose faster than incomes, real income fell while nominal income rose."},
+     {t:"Report B counted households and Report A counted people", why:"That could change how high the figures are, but it wouldn’t usually turn a 12% rise into a fall. Check nominal versus real first."}]},
    {id:"t3u10-cp05", lesson:"t3u10-l8", level:3, q:"In March, Dmitri downloaded monthly jobs figures from a statistics portal with no version numbers. In June a colleague downloads the same table and gets different figures for January. What explains this, and how should Dmitri cite his data?", options:[
-     {t:"The portal was hacked; he should cite the version he trusts", why:"Provisional figures are routinely revised as more information arrives. That is normal and documented."},
-     {t:"January was revised; cite the table and the retrieval date", ok:true, why:"For a live database without versions, the table and retrieval date pin down which state of the data he used."},
-     {t:"His colleague made an error; nothing needs changing", why:"Revisions are common in official figures. Without a retrieval date, readers can’t tell which state he used."},
-     {t:"The figures changed, so he should cite the concept DOI", why:"This portal has no DOIs. Concept DOIs belong to versioned repositories such as Zenodo, and point to the latest version."}]},
+     {t:"The portal was hacked; he should cite the version he trusts", why:"Provisional figures are regularly revised as more information arrives. Revisions are normal, and statistics offices document them."},
+     {t:"January was revised; cite the table and the retrieval date", ok:true, why:"This portal is live and has no versions. The table and the retrieval date tell readers which state of the data Dmitri used."},
+     {t:"His colleague made an error; nothing needs changing", why:"Official figures are often revised, so his colleague may have made no mistake. Without a retrieval date, readers can’t tell which state of the data Dmitri used."},
+     {t:"The figures changed, so he should cite the concept DOI", why:"This portal has no DOIs. You find concept DOIs in versioned repositories such as Zenodo, and they point to the latest version."}]},
    {id:"t3u10-cp06", lesson:"t3u10-l3", level:1, q:"Yuki improves a trail-marker dataset licensed CC BY-SA 4.0 and wants to publish her improved version. What must she do?", options:[
-     {t:"Nothing: once she has changed it, the data are hers", why:"Adapting data doesn’t remove the original license. Its conditions still apply to her version."},
-     {t:"Ask the original creator for permission first", why:"The license already gives permission in advance, on stated conditions."},
-     {t:"Publish it under CC BY-NC, so nobody profits from it", why:"Share-alike means the same or a compatible license. Adding a non-commercial condition breaks it."},
-     {t:"Credit the source and share it under CC BY-SA too", ok:true, why:"BY means credit; SA (share-alike) means adapted data stay under the same or compatible terms."}]},
+     {t:"Nothing: once she has changed it, the data are hers", why:"The original license still applies after Yuki adapts the data, so she has to follow its conditions for her version too."},
+     {t:"Ask the original creator for permission first", why:"The license already gives everyone permission in advance, as long as they follow its conditions."},
+     {t:"Publish it under CC BY-NC, so nobody profits from it", why:"With share-alike, Yuki has to use the same license or a compatible one. If she adds a non-commercial condition, she breaks it."},
+     {t:"Credit the source and share it under CC BY-SA too", ok:true, why:"BY means that Yuki has to give credit. SA (share-alike) means that adapted data stay under the same or compatible terms."}]},
    {id:"t3u10-cp07", lesson:"t3u10-l3", level:2, q:"A blogger republishes a UK council’s data under the Open Government Licence v3.0, credits the council, and adds “Officially endorsed by the council”. Which part breaks the license?", options:[
-     {t:"Republishing the data on a blog", why:"OGL v3.0 allows copying, adapting and publishing the information."},
-     {t:"Crediting the council by name", why:"Acknowledging the source is required, not forbidden."},
-     {t:"Claiming official endorsement", ok:true, why:"OGL v3.0 says you mustn’t suggest the provider endorses your use. Credit is required; endorsement claims aren’t allowed."},
-     {t:"Using the data on a site with ads", why:"OGL v3.0 allows commercial use. Ads aren’t the problem here."}]},
+     {t:"Republishing the data on a blog", why:"The OGL v3.0 allows people to copy, adapt and publish the information."},
+     {t:"Crediting the council by name", why:"The license requires the blogger to name the source, so this part is fine."},
+     {t:"Claiming official endorsement", ok:true, why:"The OGL v3.0 says that you mustn’t suggest that the provider endorses your use. You have to give credit, but you can’t claim an endorsement."},
+     {t:"Using the data on a site with ads", why:"The OGL v3.0 allows commercial use, so the blogger may show ads."}]},
    {id:"t3u10-cp08", lesson:"t3u10-l3", level:3, q:"Ines, a paid consultant, writes a report for a client. She uses rainfall data (CC0), a council’s road counts (UK OGL v3.0) and a survey table (CC BY-NC 4.0). Which source needs the owner’s permission?", options:[
-     {t:"The rainfall data, because CC0 gives no permission to reuse", why:"CC0 waives the rights: anyone may use the data for any purpose, commercial included. Credit is kind but not required."},
-     {t:"The road counts, because OGL v3.0 is only for public bodies", why:"OGL v3.0 lets anyone copy, adapt and use the information, commercially too, with the provider’s attribution statement."},
-     {t:"The survey table, because a paid report is commercial use", ok:true, why:"Work done for payment, such as a consultant’s report, is commercial, and the NC term forbids that. She needs the owner’s permission or another source."},
-     {t:"None: a report isn’t a product, so NC doesn’t apply", why:"NC is about the purpose, not the format. A report written for payment counts as commercial use."}]},
+     {t:"The rainfall data, because CC0 gives no permission to reuse", why:"CC0 gives up the rights, so anyone may use the data for any purpose, even a commercial one. Credit is kind but not required."},
+     {t:"The road counts, because OGL v3.0 is only for public bodies", why:"The OGL v3.0 lets anyone copy, adapt and use the information, also commercially, if they include the provider’s attribution statement."},
+     {t:"The survey table, because a paid report is commercial use", ok:true, why:"A client pays Ines for this report, so it’s commercial work, and the NC term forbids that. She needs the owner’s permission or another source."},
+     {t:"None: a report isn’t a product, so NC doesn’t apply", why:"NC looks at the purpose, whatever the format is. If someone pays for a report, it counts as commercial use."}]},
    {id:"t3u10-cp09", lesson:"t3u10-l4", level:2, q:"Which change mainly makes Leila’s shared dataset more **interoperable**?", options:[
-     {t:"Writing dates as `2026-05-02` and using standard country codes", ok:true, why:"Interoperable means others’ tools can combine and read the data: open formats and standard codes such as ISO dates."},
-     {t:"Getting a DOI from a repository", why:"A DOI mainly makes data findable (and citable). It doesn’t change how the data can be combined."},
-     {t:"Adding a license file", why:"A license makes data reusable by stating what’s allowed. It doesn’t change formats or codes."},
-     {t:"Keeping the description public while the files are restricted", why:"That supports accessibility: people can find out the data exist and how to request them."}]},
+     {t:"Writing dates as `2026-05-02` and using standard country codes", ok:true, why:"Interoperable means that other people’s tools can read the data and combine them with other data. Open formats and standard codes, such as ISO dates, make this possible."},
+     {t:"Getting a DOI from a repository", why:"A DOI mainly makes data findable (and citable). It doesn’t change how well you can combine them with other data."},
+     {t:"Adding a license file", why:"A license makes data reusable, because it says what’s allowed. It doesn’t change formats or codes."},
+     {t:"Keeping the description public while the files are restricted", why:"A public description helps with accessibility: people can find out that the data exist and how to request them."}]},
    {id:"t3u10-cp10", lesson:"t3u10-l5", level:2, q:"A city’s wellbeing survey offers only “male” and “female” for gender, and lets people check just one ethnicity. Which concern does this raise most directly?", options:[
-     {t:"The survey will have too large a sample", why:"Sample size isn’t the issue. The categories decide who can be counted at all."},
-     {t:"The answers won’t be machine readable", why:"Check boxes are easy for machines to read. The problem is who the boxes leave out."},
-     {t:"Some people, like non-binary people, can’t be counted", ok:true, why:"People of mixed ethnicity are squeezed out too. Every form forces people into boxes. What can’t be recorded can’t be noticed, funded or fixed."},
-     {t:"The data can’t then be shared under an open license", why:"Licensing is a separate question. The concern here is representation."}]},
+     {t:"The survey will have too large a sample", why:"The sample size isn’t the concern here. Look at the categories, because they decide who can be counted at all."},
+     {t:"The answers won’t be machine readable", why:"Machines can easily read check boxes. The problem is that these boxes leave some people out."},
+     {t:"Some people, like non-binary people, can’t be counted", ok:true, why:"People of mixed ethnicity don’t fit into this form either. If a survey can’t record a group of people, their needs can’t be noticed, funded or fixed."},
+     {t:"The data can’t then be shared under an open license", why:"The license is a separate question. The concern here is representation."}]},
    {id:"t3u10-cp11", lesson:"t3u10-l10", level:3, q:"Researchers mapped sacred sites together with an Indigenous community. Their journal asks for open data. What approach fits both FAIR and the CARE principles?", options:[
      {t:"Publish every exact location openly, because FAIR requires all data to be open", why:"FAIR doesn’t mean open. Data can be FAIR with controlled access and a public description."},
-     {t:"Delete the data so nobody can misuse them", why:"That loses the community’s data too. Shared decisions about access are better than destruction."},
-     {t:"Share the exact locations under CC BY-NC to protect the sites", why:"A license controls reuse rights, not harm. Anyone could still visit or disturb the sites."},
-     {t:"Agree access with the community: open description, restricted locations", ok:true, why:"CARE gives the community authority to control; FAIR is met through public metadata and a clear access route."}]},
+     {t:"Delete the data so nobody can misuse them", why:"The community would lose its data too. It’s better if they decide together who gets access."},
+     {t:"Share the exact locations under CC BY-NC to protect the sites", why:"A license controls how people may reuse the data, but it doesn’t prevent harm. Anyone could still visit or disturb the sites."},
+     {t:"Agree access with the community: open description, restricted locations", ok:true, why:"With CARE, the community has the authority to control the data. The project can still be FAIR, with public metadata and a clear way to ask for access."}]},
    {id:"t3u10-cp12", lesson:"t3u10-l10", level:3, q:"A school picks students for extra reading help by ranking them on how many library books they borrowed last year. What is the main ethical risk?", options:[
-     {t:"Borrowing is a proxy shaped by access to books, so it can misjudge need", ok:true, why:"A proxy stands in for what you care about. Distance to a library or books at home affect borrowing, so some students are wrongly picked or missed."},
-     {t:"Library records are administrative data, so they can’t be used for decisions", why:"Administrative data can be useful. The problem is what this measure stands in for."},
-     {t:"The ranking uses too few students to be reliable", why:"The issue isn’t sample size. A biased proxy stays biased with any number of students."},
-     {t:"There is no risk, because no personal characteristics such as ethnicity are used", why:"Bias can enter through a proxy even when protected characteristics aren’t inputs."}]},
+     {t:"Borrowing is a proxy shaped by access to books, so it can misjudge need", ok:true, why:"The number of borrowed books is used as a proxy for need. But borrowing also depends on how far away the library is or how many books a student has at home, so some students are wrongly picked or missed."},
+     {t:"Library records are administrative data, so they can’t be used for decisions", why:"Administrative data can be useful for decisions. The problem is what the school uses this number to stand for."},
+     {t:"The ranking uses too few students to be reliable", why:"The number of students isn’t the problem. A biased proxy stays biased with any number of students."},
+     {t:"There is no risk, because no personal characteristics such as ethnicity are used", why:"Bias can get in through a proxy, even when a model doesn’t use protected characteristics."}]},
   ],
   codex:[
    {id:"open-data-sources", title:"Finding open data", aka:["open data","Open Definition","data portals","where to find data","national statistics offices","dataset search"], tags:["data","open"],
@@ -1579,313 +1579,313 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"t3u10-q01", lesson:"t3u10-l1", level:1, q:"According to the Open Definition, which conditions may an open license impose?", options:[
-     {t:"Only attribution, share-alike and similar conditions", ok:true, why:"Keeping notices is another allowed condition. These preserve provenance and openness, which the Open Definition allows."},
-     {t:"Non-commercial use only", why:"Restricting purpose isn’t allowed: open means use for any purpose."},
-     {t:"A fee for each use", why:"Open licenses must not require royalties or fees."},
-     {t:"Use only by people living in certain approved countries", why:"Open licenses must not discriminate against any person or group."}]},
+     {t:"Only attribution, share-alike and similar conditions", ok:true, why:"A license may also ask you to keep notices. Conditions like these preserve provenance and openness, so the Open Definition allows them."},
+     {t:"Non-commercial use only", why:"An open license can’t limit the purpose, because open data may be used for any purpose."},
+     {t:"A fee for each use", why:"An open license must not ask for royalties or fees."},
+     {t:"Use only by people living in certain approved countries", why:"An open license must not discriminate against any person or group."}]},
    {id:"t3u10-q02", lesson:"t3u10-l1", level:2, q:"A hospital publishes its waiting times under CC BY 4.0, but only inside a chart image on a web page. Is this open data?", options:[
-     {t:"Not fully: the data aren’t machine readable", ok:true, why:"The license is open, but openness needs both an open license and a form a program can read value by value. A chart image fails that test."},
-     {t:"Yes: CC BY is an open license, so nothing else matters", why:"The Open Definition also requires machine readability and an open format."},
-     {t:"No, because CC BY requires credit", why:"Credit is an allowed condition; it doesn’t stop data being open."},
-     {t:"Yes, as long as the image is free to download", why:"A free download covers access, but a picture of numbers isn’t machine readable."}]},
+     {t:"Not fully: the data aren’t machine readable", ok:true, why:"The license is open, but open data must also be in a form that a program can read value by value. A program can’t do that with a chart image."},
+     {t:"Yes: CC BY is an open license, so nothing else matters", why:"The license isn’t enough. The Open Definition also requires machine readability and an open format."},
+     {t:"No, because CC BY requires credit", why:"Open licenses may ask for credit, so the data can still be open."},
+     {t:"Yes, as long as the image is free to download", why:"A free download gives you access, but a picture of numbers isn’t machine readable."}]},
    {id:"t3u10-q03", lesson:"t3u10-l6", level:2, q:"Amara’s notes from two years ago link to an international organization’s data table. The link no longer works. What should she do first?", options:[
      {t:"Search for the organization’s name plus “data”, and note the new link and date", ok:true, why:"Portals are often redesigned and renamed. The producer usually still publishes the same figures at a new address."},
-     {t:"Cite the old link anyway, since it worked when she first used the data two years ago", why:"Readers can’t follow a broken link. Find the current home and note when she retrieved the data."},
-     {t:"Use a copy of the table from a blog instead", why:"A copy may be old or incomplete. Go back to the producer first."},
-     {t:"Decide the data no longer exist and drop them", why:"A broken link usually means the site moved, not that the data are gone."}]},
+     {t:"Cite the old link anyway, since it worked when she first used the data two years ago", why:"Readers can’t follow a broken link. Amara should find the new address and note when she retrieved the data."},
+     {t:"Use a copy of the table from a blog instead", why:"A copy may be old or incomplete, so Amara should go back to the producer first."},
+     {t:"Decide the data no longer exist and drop them", why:"When a link is broken, the site has usually moved and the data still exist."}]},
    {id:"t3u10-q04", lesson:"t3u10-l6", level:2, q:"Sione needs the official population of Samoa by village. Where should he look first?", options:[
-     {t:"Samoa’s national statistics office, which runs the census", ok:true, why:"The national office conducts the census and publishes the most detailed official counts."},
-     {t:"A Kaggle upload of world populations", why:"A community copy is unlikely to have village detail, and its source and license need checking."},
-     {t:"A general web search for “Samoa population by village”, using the first result", why:"This tends to give headline figures and copies, not the detailed original tables."},
-     {t:"A global dataset search tool only", why:"Search tools help, but start at the producer who would have counted this."}]},
+     {t:"Samoa’s national statistics office, which runs the census", ok:true, why:"The national statistics office carries out the census, so it publishes the most detailed official counts."},
+     {t:"A Kaggle upload of world populations", why:"A copy that someone uploaded probably won’t have figures for each village, and Sione would need to check its source and license."},
+     {t:"A general web search for “Samoa population by village”, using the first result", why:"The first result is usually a headline figure or a copy. Sione needs the detailed original tables."},
+     {t:"A global dataset search tool only", why:"Search tools help, but Sione should start with the producer who would have counted the people in each village."}]},
    {id:"t3u10-q05", lesson:"t3u10-l6", level:2, q:"Kenji can’t find a well-known official dataset in Google Dataset Search, although it is on the producer’s website. What is the most likely reason?", options:[
-     {t:"Its page doesn’t describe the dataset in the standard form the tool reads", ok:true, why:"The tool lists only datasets whose publishers describe them in a standard way. Many real datasets are missing, so check the producer’s own site."},
-     {t:"The dataset failed a quality check that the search tool runs on every dataset", why:"The tool doesn’t check quality. It lists descriptions that publishers provide."},
-     {t:"Official datasets aren’t allowed in search tools", why:"Many official datasets are listed. Being missing says nothing about the data."},
-     {t:"The dataset must have been deleted", why:"Kenji can see it on the producer’s site, so it exists. It just isn’t described for the tool."}]},
+     {t:"Its page doesn’t describe the dataset in the standard form the tool reads", ok:true, why:"The tool lists a dataset only if its publisher describes it in a standard way. Many real datasets are missing, so check the producer’s own site."},
+     {t:"The dataset failed a quality check that the search tool runs on every dataset", why:"The tool doesn’t check quality. It lists the descriptions that publishers provide."},
+     {t:"Official datasets aren’t allowed in search tools", why:"Many official datasets are listed. A missing dataset can be just as good as a listed one."},
+     {t:"The dataset must have been deleted", why:"Kenji can see the dataset on the producer’s site, so it still exists. It just isn’t described for the tool."}]},
    {id:"t3u10-q06", lesson:"t3u10-l6", level:3, q:"Mei finds a chart on Our World in Data built from World Bank data and wants to reuse the data in a report. What should she do about credit?", options:[
-     {t:"Credit both, and check the World Bank’s terms", ok:true, why:"Credit Our World in Data and the World Bank, and check the terms for that indicator. Our World in Data asks for credit to itself and the original provider, and third-party data stay under the provider’s terms."},
-     {t:"Credit only Our World in Data, since its work is CC BY", why:"Its CC BY license covers its own work; the World Bank data remain under the World Bank’s terms."},
-     {t:"Credit only the World Bank", why:"Our World in Data also asks to be credited when its data or charts are reused."},
-     {t:"No credit is needed for numbers", why:"Both licenses involved require attribution."}]},
+     {t:"Credit both, and check the World Bank’s terms", ok:true, why:"Mei should credit Our World in Data and the World Bank, and check the terms for that indicator. Our World in Data asks for credit to itself and the original provider, and third-party data stay under the provider’s terms."},
+     {t:"Credit only Our World in Data, since its work is CC BY", why:"The CC BY license covers Our World in Data’s own work. The World Bank data stay under the World Bank’s terms."},
+     {t:"Credit only the World Bank", why:"Our World in Data also asks for credit when people reuse its data or charts."},
+     {t:"No credit is needed for numbers", why:"Both licenses here require attribution, also for numbers."}]},
    {id:"t3u10-q07", lesson:"t3u10-l6", level:2, q:"A dataset on GitHub is labeled CC BY by the person who uploaded it. Its notes say the numbers were copied from a national statistics office. What should you check before reusing it?", options:[
-     {t:"The statistics office’s own terms for those figures", ok:true, why:"A label only works if the person who applied it holds the rights. The original publisher’s terms decide what you may do."},
-     {t:"Nothing: the CC BY label settles it", why:"The uploader may have had no right to put someone else’s data under CC BY."},
-     {t:"Whether GitHub allows downloads", why:"Downloading is possible; the question is permission to reuse."},
-     {t:"How many stars the GitHub project has", why:"Popularity says nothing about the license or the accuracy of the data."}]},
+     {t:"The statistics office’s own terms for those figures", ok:true, why:"A label only counts if the person who added it holds the rights. The original publisher’s terms decide what you may do."},
+     {t:"Nothing: the CC BY label settles it", why:"The person who uploaded it may have had no right to put someone else’s data under CC BY."},
+     {t:"Whether GitHub allows downloads", why:"You can download the file, but that doesn’t tell you whether you have permission to reuse the data."},
+     {t:"How many stars the GitHub project has", why:"Many stars mean that a project is popular. They don’t tell you about the license or whether the data are accurate."}]},
    {id:"t3u10-q08", lesson:"t3u10-l6", level:2, q:"Which search is most likely to find a usable dataset?", options:[
-     {t:"“under-five mortality rate” Kenya dataset CSV", ok:true, why:"It uses the measure’s official name, a place and words that point to data files."},
-     {t:"how many kids die", why:"Informal wording misses the official term used in data catalogs."},
-     {t:"child health facts", why:"Too vague: no measure, place or file type."},
-     {t:"best data website", why:"This finds opinions about websites, not a specific dataset."}]},
+     {t:"“under-five mortality rate” Kenya dataset CSV", ok:true, why:"This search uses the official name of the measure, a place, and words that point to data files."},
+     {t:"how many kids die", why:"Data catalogs use the official term, so an informal search like this one misses it."},
+     {t:"child health facts", why:"This search is too vague. It doesn’t name a measure, a place or a file type."},
+     {t:"best data website", why:"This search finds people’s opinions about websites and not a specific dataset."}]},
    {id:"t3u10-q09", lesson:"t3u10-l1", level:3, q:"A portal page says “License: CC BY 4.0” and, in its terms, “You may not redistribute these data.” What follows under the Open Definition?", options:[
-     {t:"The terms clash with the license; ask the publisher", ok:true, why:"The data aren’t clearly open. Additional terms must not contradict the license. Conflicting terms create doubt, so seek clarification before redistributing."},
-     {t:"The CC BY label wins, so ignore the terms", why:"Contradictory terms create legal uncertainty; don’t assume either side wins."},
-     {t:"The data are open because they’re on a government site", why:"Being on a government site doesn’t make data open."},
-     {t:"CC BY always forbids redistribution", why:"CC BY explicitly allows redistribution with credit."}]},
+     {t:"The terms clash with the license; ask the publisher", ok:true, why:"It isn’t clear that these data are open, because extra terms must not contradict the license. Ask the publisher what’s allowed before you redistribute them."},
+     {t:"The CC BY label wins, so ignore the terms", why:"When the terms contradict each other, the legal situation is unclear. Don’t assume that either side wins."},
+     {t:"The data are open because they’re on a government site", why:"Data on a government site can still have terms that limit what you may do with them."},
+     {t:"CC BY always forbids redistribution", why:"CC BY clearly allows you to redistribute the data if you give credit."}]},
 
    /* Lesson 2 */
    {id:"t3u10-q10", lesson:"t3u10-l7", level:1, q:"What does a codebook or data dictionary tell you?", options:[
-     {t:"What each column and code means, including units", ok:true, why:"It also says how missing values are recorded. That’s its job: explaining every variable."},
-     {t:"Who is allowed to use the data, and on what terms", why:"That’s the license or terms of use."},
-     {t:"Where to download the data", why:"That’s the landing page or portal."},
-     {t:"Which statistical test to run", why:"A codebook describes the data, not the analysis."}]},
+     {t:"What each column and code means, including units", ok:true, why:"A codebook explains every variable. It also says how missing values are recorded."},
+     {t:"Who is allowed to use the data, and on what terms", why:"You find that in the license or the terms of use."},
+     {t:"Where to download the data", why:"You find the download on the landing page or the portal."},
+     {t:"Which statistical test to run", why:"A codebook describes the data. It doesn’t tell you how to analyze them."}]},
    {id:"t3u10-q11", lesson:"t3u10-l7", level:2, q:"A survey file records refused answers as 0. Three incomes are 1500, 900 and one refusal, and the average comes out as 800. What is going on?", options:[
-     {t:"The refusal is counted as a real income of 0, pulling the average down", ok:true, why:"(1500 + 900 + 0) ÷ 3 = 800. Leaving the refusal out gives (1500 + 900) ÷ 2 = 1200. Missing answers need their own documented code."},
-     {t:"Zero isn’t allowed in a CSV file", why:"CSV files can hold zeros; the problem is what the 0 means."},
-     {t:"The average is correct, because a refusal means no income", why:"A refusal is unknown, not zero. The person may have any income."},
-     {t:"Nothing: 0 is the standard missing code in surveys", why:"Using 0 for missing is a well-known error; use a blank, NA or a documented code."}]},
+     {t:"The refusal is counted as a real income of 0, pulling the average down", ok:true, why:"(1500 + 900 + 0) ÷ 3 = 800. Without the refusal, the average is (1500 + 900) ÷ 2 = 1200. Missing answers need their own documented code."},
+     {t:"Zero isn’t allowed in a CSV file", why:"A CSV file can contain zeros. The problem is what the 0 means here."},
+     {t:"The average is correct, because a refusal means no income", why:"We don’t know this person’s income, because they refused to answer. It could be any amount."},
+     {t:"Nothing: 0 is the standard missing code in surveys", why:"It’s a well-known mistake to use 0 for missing answers. Use a blank, NA or a documented code."}]},
    {id:"t3u10-q12", lesson:"t3u10-l2", level:1, q:"Which method collects information as a by-product of providing a service?", options:[
-     {t:"Administrative records", ok:true, why:"Tax, school, hospital and police records are created while running services."},
-     {t:"A census", why:"A census deliberately counts everyone for statistical purposes."},
-     {t:"A sample survey", why:"Surveys are designed specifically to collect data."},
-     {t:"A modeled estimate", why:"Models combine existing data; they don’t collect new records."}]},
+     {t:"Administrative records", ok:true, why:"Tax offices, schools, hospitals and the police create these records while they run their services."},
+     {t:"A census", why:"A census counts everyone on purpose, to produce statistics."},
+     {t:"A sample survey", why:"People design surveys specifically to collect data."},
+     {t:"A modeled estimate", why:"Models combine data that already exist. They don’t collect new records."}]},
    {id:"t3u10-q13", lesson:"t3u10-l2", level:2, q:"Under the ILO definition, which person is counted as unemployed?", options:[
-     {t:"Fatima, without work, available, and applied for three jobs last week", ok:true, why:"She meets all three conditions: without work, available and actively seeking."},
-     {t:"Tomás, without work, who has stopped looking because he thinks there are no jobs", why:"He isn’t actively looking, so he is outside the labor force. People like him are called discouraged job-seekers."},
-     {t:"Hana, a full-time student not looking for work", why:"She isn’t looking for work, so she is outside the labor force."},
-     {t:"Kenji, working 10 hours a week but wanting more", why:"He is employed (underemployed), not unemployed."}]},
+     {t:"Fatima, without work, available, and applied for three jobs last week", ok:true, why:"Fatima meets all three conditions: she’s without work, available and actively looking."},
+     {t:"Tomás, without work, who has stopped looking because he thinks there are no jobs", why:"Tomás isn’t actively looking, so he’s outside the labor force. People like him are called discouraged job-seekers."},
+     {t:"Hana, a full-time student not looking for work", why:"Hana isn’t looking for work, so she’s outside the labor force."},
+     {t:"Kenji, working 10 hours a week but wanting more", why:"Kenji has a job, so he’s employed. Because he wants more hours, he’s called underemployed."}]},
    {id:"t3u10-q14", lesson:"t3u10-l2", level:3, q:"A national survey and a UN IGME modeled estimate give different under-five mortality rates for the same country and year. What should Amara do?", options:[
-     {t:"Pick the method that fits her question, and say why", ok:true, why:"Read both methods: one may suit comparison across countries, the other local detail. Both can be honest; the right one depends on the purpose, and stating the choice keeps her work transparent."},
-     {t:"Assume the survey is wrong because the UN is bigger", why:"Size of organization doesn’t decide accuracy; methods do."},
-     {t:"Average the two figures so that neither method is favored", why:"Averaging different methods creates a figure with no clear meaning."},
-     {t:"Drop the topic, because the data are unreliable", why:"Differences between methods are normal and can be explained."}]},
+     {t:"Pick the method that fits her question, and say why", ok:true, why:"Amara should read how both were made. One may be better for comparing countries, and the other for local detail. Both can be sound, so she picks the one that fits her purpose and tells readers why."},
+     {t:"Assume the survey is wrong because the UN is bigger", why:"The size of the organization doesn’t decide which figure is accurate. Amara needs to look at the methods."},
+     {t:"Average the two figures so that neither method is favored", why:"If you average figures from different methods, the result has no clear meaning."},
+     {t:"Drop the topic, because the data are unreliable", why:"Different methods normally give different figures, and Amara can explain why."}]},
    {id:"t3u10-q15", lesson:"t3u10-l2", level:2, q:"Why might recorded crime rise when crime itself hasn’t?", options:[
-     {t:"Reporting or recording became easier or stricter", ok:true, why:"Recorded crime is administrative data; changes in reporting or recording change the count."},
-     {t:"Because statistics offices invent crimes", why:"There’s no basis for this; the issue is how records are made."},
-     {t:"Because surveys always overestimate", why:"Recorded crime doesn’t come from surveys."},
-     {t:"It can’t: recorded crime always equals all the crime that happens", why:"Many crimes are never reported, so recorded crime is not all crime."}]},
+     {t:"Reporting or recording became easier or stricter", ok:true, why:"Recorded crime is administrative data. If the way people report or record crimes changes, the count changes too."},
+     {t:"Because statistics offices invent crimes", why:"Nothing suggests that statistics offices do this. Look at how the records are made."},
+     {t:"Because surveys always overestimate", why:"Recorded crime comes from police records and not from surveys."},
+     {t:"It can’t: recorded crime always equals all the crime that happens", why:"Many crimes are never reported, so recorded crime doesn’t include all crime."}]},
    {id:"t3u10-q16", lesson:"t3u10-l7", level:1, q:"What is a “break in the series”?", options:[
-     {t:"A jump caused by a change in method or definition", ok:true, why:"The jump isn’t caused by the real world. Producers flag breaks so you don’t mistake them for real change."},
-     {t:"A year with no data", why:"That’s a gap, which may or may not be a break."},
-     {t:"A file that won’t open", why:"That’s a technical problem, not a statistical term."},
-     {t:"The point where a real-world trend reverses direction", why:"A real reversal isn’t a break in the series."}]},
+     {t:"A jump caused by a change in method or definition", ok:true, why:"Nothing in the real world caused this jump. Producers mark breaks so that you don’t mistake them for real change."},
+     {t:"A year with no data", why:"A year with no data is a gap, which may or may not be a break."},
+     {t:"A file that won’t open", why:"A file that won’t open is a technical problem. “Break in the series” is a statistical term."},
+     {t:"The point where a real-world trend reverses direction", why:"When a real trend changes direction, that isn’t a break in the series."}]},
    {id:"t3u10-q17", lesson:"t3u10-l7", level:3, q:"Dmitri saved a GDP growth figure from a statistics office last year. Today the same table shows a different number for that year. What is most likely?", options:[
-     {t:"The figure was revised as fuller information arrived", ok:true, why:"This is normal and documented. Early economic estimates are routinely revised; check the revision notes."},
-     {t:"The office is hiding something", why:"Revisions are planned and published; they aren’t evidence of wrongdoing."},
-     {t:"His saved figure must have been a typing error on his part", why:"Possible, but routine revision is far more likely."},
-     {t:"The website has been hacked", why:"There’s no reason to assume this when revisions are routine."}]},
+     {t:"The figure was revised as fuller information arrived", ok:true, why:"Early economic estimates are regularly revised, and the office documents the changes. Dmitri should check the revision notes."},
+     {t:"The office is hiding something", why:"Statistics offices plan and publish their revisions, so a changed figure doesn’t show that they did something wrong."},
+     {t:"His saved figure must have been a typing error on his part", why:"Dmitri may have made a typing error, but a routine revision is far more likely."},
+     {t:"The website has been hacked", why:"Figures like these are regularly revised, so there’s no reason to suspect a hack."}]},
    {id:"t3u10-q18", lesson:"t3u10-l2", level:2, q:"Which dataset description gives you the most confidence?", options:[
-     {t:"Household survey, 2024, 8,400 homes, methods and codebook, v2.1", ok:true, why:"It states method, date, size, documentation and version."},
-     {t:"Compiled from various websites", why:"Vague provenance can’t be checked or cited."},
-     {t:"Very large dataset, many millions of rows, updated every single day", why:"Size says nothing about coverage or quality."},
-     {t:"Popular dataset, downloaded 50,000 times and rated five stars", why:"Popularity isn’t evidence of accuracy."}]},
+     {t:"Household survey, 2024, 8,400 homes, methods and codebook, v2.1", ok:true, why:"The description gives the method, the date, the size, the documentation and the version."},
+     {t:"Compiled from various websites", why:"You can’t check or cite the sources if you don’t know which websites they were."},
+     {t:"Very large dataset, many millions of rows, updated every single day", why:"A dataset can be huge and still leave people out or contain mistakes."},
+     {t:"Popular dataset, downloaded 50,000 times and rated five stars", why:"Many people can download a dataset that isn’t accurate, so popularity doesn’t prove anything."}]},
 
    /* Lesson 3 */
    {id:"t3u10-q19", lesson:"t3u10-l3", level:1, q:"What does CC BY 4.0 require when you reuse data?", options:[
-     {t:"Credit the creator, link the license, note changes", ok:true, why:"Attribution is the only condition; commercial use is allowed."},
-     {t:"Non-commercial use only", why:"That’s an NC license, not CC BY."},
-     {t:"Share your adapted data under the same license as the original", why:"That’s share-alike (BY-SA or ODbL)."},
-     {t:"Nothing at all", why:"That describes CC0."}]},
+     {t:"Credit the creator, link the license, note changes", ok:true, why:"Attribution is CC BY’s only condition. You may use the data commercially."},
+     {t:"Non-commercial use only", why:"Only NC licenses, such as CC BY-NC, limit you to non-commercial use."},
+     {t:"Share your adapted data under the same license as the original", why:"You’d have to do this under a share-alike license (BY-SA or ODbL)."},
+     {t:"Nothing at all", why:"CC0 is the one that requires nothing. CC BY has a condition."}]},
    {id:"t3u10-q20", lesson:"t3u10-l3", level:2, q:"Oluwaseun prints walking maps made from OpenStreetMap data (ODbL) and sells them at a market. What must he do?", options:[
-     {t:"Put a notice on the map that it uses OpenStreetMap data under the ODbL", ok:true, why:"A printed map is a produced work: it needs the notice, but it doesn’t have to be under the ODbL itself. Selling it is allowed."},
-     {t:"Release the printed map itself under the ODbL, as share-alike requires", why:"Share-alike applies to changed databases, not to produced works like a printed map."},
-     {t:"Pay OpenStreetMap a fee for business use", why:"The ODbL is an open license with no fees, and it allows business use."},
-     {t:"Nothing: maps are facts", why:"The license requires the notice."}]},
+     {t:"Put a notice on the map that it uses OpenStreetMap data under the ODbL", ok:true, why:"A printed map is a produced work. It needs the notice, but it doesn’t have to be under the ODbL itself, and Oluwaseun may sell it."},
+     {t:"Release the printed map itself under the ODbL, as share-alike requires", why:"Share-alike applies to changed databases. A printed map is a produced work, so it doesn’t apply here."},
+     {t:"Pay OpenStreetMap a fee for business use", why:"The ODbL is an open license. It has no fees, and it allows business use."},
+     {t:"Nothing: maps are facts", why:"The ODbL requires a notice on the map, so he does have to do something."}]},
    {id:"t3u10-q21", lesson:"t3u10-l3", level:1, q:"Under the UK Open Government Licence v3.0, if a provider gives no attribution statement, what should you include?", options:[
-     {t:"“Contains public sector information licensed under the Open Government Licence v3.0.”", ok:true, why:"This is the license’s default attribution statement."},
-     {t:"“© Crown copyright, all rights reserved.”", why:"That contradicts the open license."},
-     {t:"Nothing: OGL data need no credit", why:"Attribution is the OGL’s main condition."},
-     {t:"The name of the person who downloaded it", why:"Credit goes to the source, not to you."}]},
+     {t:"“Contains public sector information licensed under the Open Government Licence v3.0.”", ok:true, why:"The license gives this sentence as its default attribution statement."},
+     {t:"“© Crown copyright, all rights reserved.”", why:"“All rights reserved” contradicts the open license."},
+     {t:"Nothing: OGL data need no credit", why:"Attribution is the OGL’s main condition, so you do have to give credit."},
+     {t:"The name of the person who downloaded it", why:"The credit goes to the source and not to the person who downloaded the data."}]},
    {id:"t3u10-q22", lesson:"t3u10-l3", level:2, q:"Which kind of information does the UK OGL v3.0 NOT cover?", options:[
-     {t:"Personal data", ok:true, why:"The OGL explicitly excludes personal data, along with logos, third-party rights and some other items."},
-     {t:"Statistics published by a government department", why:"That’s exactly what the OGL is for."},
-     {t:"Datasets in CSV format", why:"Format doesn’t matter to the license."},
-     {t:"Information used in a commercial product", why:"The OGL allows commercial use."}]},
+     {t:"Personal data", ok:true, why:"The OGL clearly leaves out personal data, along with logos, third-party rights and some other items."},
+     {t:"Statistics published by a government department", why:"The OGL was made for information like this, so government statistics are covered."},
+     {t:"Datasets in CSV format", why:"The license covers information in any format."},
+     {t:"Information used in a commercial product", why:"The OGL allows commercial use, so this information is covered."}]},
    {id:"t3u10-q23", lesson:"t3u10-l3", level:3, q:"Lucía improves an ODbL database of footpaths. She wants to publish her improved version under CC BY-NC, to keep businesses out. What’s the problem?", options:[
-     {t:"Share-alike requires the ODbL or a compatible license", ok:true, why:"Changed databases she shares publicly must stay under the ODbL or a compatible license. Adding a non-commercial condition takes away rights the ODbL gives."},
-     {t:"A stricter license is always allowed", why:"Share-alike means the same or a compatible license, not a stricter one."},
-     {t:"She may not change ODbL data at all, only use it unchanged", why:"Changing it is allowed; sharing the changed version has conditions."},
-     {t:"There is no problem", why:"Switching to a license with a non-commercial condition breaks the ODbL’s share-alike condition."}]},
+     {t:"Share-alike requires the ODbL or a compatible license", ok:true, why:"Changed databases that Lucía shares publicly must stay under the ODbL or a compatible license. A non-commercial condition would take away rights that the ODbL gives."},
+     {t:"A stricter license is always allowed", why:"Share-alike asks for the same license or a compatible one, and a stricter license doesn’t meet that."},
+     {t:"She may not change ODbL data at all, only use it unchanged", why:"Lucía may change the data. The conditions only start to matter when she shares her changed version."},
+     {t:"There is no problem", why:"A license with a non-commercial condition breaks the ODbL’s share-alike condition, so there is a problem."}]},
    {id:"t3u10-q24", lesson:"t3u10-l8", level:1, q:"Which part of a data citation tells readers exactly which state of the data you used?", options:[
-     {t:"The version, or the version’s own DOI", ok:true, why:"Datasets change. The version pins down the files you analyzed."},
-     {t:"The publisher", why:"The publisher says where the data are published, not which version."},
-     {t:"The resource type, such as “dataset”, in parentheses", why:"That says what kind of work it is."},
-     {t:"The creator", why:"That says who made the data."}]},
+     {t:"The version, or the version’s own DOI", ok:true, why:"Datasets change, so the version tells readers which files you analyzed."},
+     {t:"The publisher", why:"The publisher tells readers where the data are published, but not which version you used."},
+     {t:"The resource type, such as “dataset”, in parentheses", why:"The resource type tells readers what kind of work it is."},
+     {t:"The creator", why:"The creator’s name tells readers who made the data."}]},
    {id:"t3u10-q25", lesson:"t3u10-l8", level:2, q:"Priya analyzed version 2 of a Zenodo dataset that now has version 4. Which DOI should she cite?", options:[
-     {t:"The version 2 DOI", ok:true, why:"The version DOI points to exactly the files she analyzed."},
-     {t:"The concept DOI", why:"It resolves to the latest version (4), not the one she used."},
-     {t:"The version 4 DOI, since it’s newest", why:"She didn’t analyze version 4, so readers couldn’t check her work."},
-     {t:"No DOI; the Zenodo home page is enough", why:"A home page doesn’t identify the dataset or version."}]},
+     {t:"The version 2 DOI", ok:true, why:"The version DOI points to the files that Priya analyzed."},
+     {t:"The concept DOI", why:"The concept DOI leads to the latest version (4), and that isn’t the one Priya used."},
+     {t:"The version 4 DOI, since it’s newest", why:"Priya didn’t analyze version 4, so readers couldn’t use it to check her work."},
+     {t:"No DOI; the Zenodo home page is enough", why:"Zenodo’s home page doesn’t tell readers which dataset or version she used."}]},
    {id:"t3u10-q26", lesson:"t3u10-l8", level:3, q:"Tomás found a dataset through DataCite Commons and writes “Publisher: DataCite Commons” in his reference. What should he change?", options:[
-     {t:"Name the dataset’s actual publisher, such as the repository, and give its DOI", ok:true, why:"DataCite Commons is a search tool. The publisher and the DOI let others find the data."},
-     {t:"Nothing: the search tool that found the data counts as its publisher in a reference", why:"Search tools list descriptions; they don’t publish the data."},
-     {t:"Add the date he searched", why:"A date doesn’t fix the wrong publisher."},
-     {t:"Replace it with the search tool’s home page link", why:"That doesn’t identify the dataset at all."}]},
+     {t:"Name the dataset’s actual publisher, such as the repository, and give its DOI", ok:true, why:"DataCite Commons is a search tool. Other people need the real publisher and the DOI to find the data."},
+     {t:"Nothing: the search tool that found the data counts as its publisher in a reference", why:"Search tools list descriptions of datasets, but they don’t publish the data."},
+     {t:"Add the date he searched", why:"The publisher would still be wrong, even with a date."},
+     {t:"Replace it with the search tool’s home page link", why:"With only this link, readers wouldn’t know which dataset he means."}]},
    {id:"t3u10-q27", lesson:"t3u10-l3", level:2, q:"Why do many open data licenses explicitly cover database rights?", options:[
-     {t:"Databases can be protected by a separate database right", ok:true, why:"In the EU and UK this applies even when the facts in them aren’t copyrighted. Covering both rights gives reusers clear permission."},
+     {t:"Databases can be protected by a separate database right", ok:true, why:"In the EU and UK, a database can have this protection even when the facts in it aren’t copyrighted. A license that covers both rights gives reusers clear permission."},
      {t:"Because all facts are protected by copyright in every country", why:"In many countries individual facts aren’t protected by copyright."},
      {t:"To charge fees for databases", why:"Open licenses don’t charge fees."},
-     {t:"Because databases can’t be shared otherwise", why:"They can be shared; the license clarifies the rights involved."}]},
+     {t:"Because databases can’t be shared otherwise", why:"People can share databases without this. The license makes it clear which rights are involved."}]},
 
    /* Lesson 4 */
    {id:"t3u10-q28", lesson:"t3u10-l4", level:1, q:"Which file format is best for long-term sharing of a data table?", options:[
-     {t:"CSV in UTF-8", ok:true, why:"An open, plain-text format that free tools will read for decades."},
-     {t:"A screenshot of the spreadsheet", why:"Images aren’t machine readable."},
-     {t:"Only the format of the program you used", why:"Program-specific formats may not open in the future or in other tools; also export CSV."},
-     {t:"A PDF of the table", why:"PDF tables are hard to extract reliably."}]},
+     {t:"CSV in UTF-8", ok:true, why:"CSV is an open, plain-text format, and free tools will still be able to read it in decades."},
+     {t:"A screenshot of the spreadsheet", why:"A screenshot is an image, so it isn’t machine readable."},
+     {t:"Only the format of the program you used", why:"A program’s own format may not open in other tools or in the future. Export the table as CSV too."},
+     {t:"A PDF of the table", why:"It’s hard to get a table out of a PDF without errors."}]},
    {id:"t3u10-q29", lesson:"t3u10-l4", level:1, q:"What is a persistent identifier for a dataset?", options:[
-     {t:"A long-lasting reference, such as a DOI", ok:true, why:"It keeps working even if the web address changes. Repositories register and maintain DOIs so links don’t break."},
-     {t:"The file name", why:"File names change and aren’t globally unique."},
-     {t:"The email address of the dataset’s author", why:"Emails change and don’t identify the dataset."},
-     {t:"A password for the data", why:"That controls access; it doesn’t identify anything."}]},
+     {t:"A long-lasting reference, such as a DOI", ok:true, why:"A persistent identifier keeps working even if the web address changes. Repositories register DOIs and keep them up to date, so the links don’t break."},
+     {t:"The file name", why:"A file name can change, and another file somewhere may have the same one."},
+     {t:"The email address of the dataset’s author", why:"An email address can change, and it doesn’t identify the dataset."},
+     {t:"A password for the data", why:"A password controls who gets access. It doesn’t identify the dataset."}]},
    {id:"t3u10-q30", lesson:"t3u10-l4", level:2, q:"Sione wants to share a dataset that is not about people. Which home is usually best?", options:[
-     {t:"A repository that gives DOIs and preserves data", ok:true, why:"Ideally it is one his field uses. That makes it findable, citable and durable."},
-     {t:"His personal website, where he controls everything", why:"Links break when he moves jobs, and there’s no DOI or preservation promise."},
+     {t:"A repository that gives DOIs and preserves data", ok:true, why:"If possible, Sione should use one that people in his field use. They can find and cite his data there, and the data will last."},
+     {t:"His personal website, where he controls everything", why:"The links break if Sione moves to another job. There’s also no DOI and no promise to preserve the data."},
      {t:"A shared cloud folder", why:"A cloud folder has no DOI, no promise to keep the files and no metadata standard."},
-     {t:"Attached to emails, sent to anyone who asks for it", why:"Others can’t find the data, and there is no standard way to get them."}]},
+     {t:"Attached to emails, sent to anyone who asks for it", why:"Other people can’t find the data, and there’s no standard way to get them."}]},
    {id:"t3u10-q31", lesson:"t3u10-l4", level:2, q:"Which belongs in a dataset’s README?", options:[
-     {t:"Methods, file list, codes, license and how to cite", ok:true, why:"It says what the data are, who made them, how and when, and gives the missing-value codes. These let a stranger understand and reuse the data correctly."},
-     {t:"The key linking participant codes to people’s names", why:"That must stay in secure storage, never in a shared package."},
-     {t:"Signed consent forms", why:"These contain personal data and stay private."},
+     {t:"Methods, file list, codes, license and how to cite", ok:true, why:"A README says what the data are, who made them, how and when, and how missing values are coded. With this information, a stranger can understand the data and reuse them correctly."},
+     {t:"The key linking participant codes to people’s names", why:"The key must stay in secure storage. Never put it in a package that you share."},
+     {t:"Signed consent forms", why:"Consent forms contain personal data, so they stay private."},
      {t:"Only the title", why:"A title alone doesn’t explain how to use or cite the data."}]},
    {id:"t3u10-q32", lesson:"t3u10-l9", level:3, q:"Hana removed names from a survey of 300 nurses in one hospital, but kept exact age, ward and years of service. Can she share it openly?", options:[
-     {t:"Not yet: those details could still identify individuals", ok:true, why:"She should coarsen them or use controlled access. Indirect identifiers combine to single people out, especially in a small, known group."},
-     {t:"Yes: removing names makes data anonymous", why:"This is the most common misconception about anonymization."},
-     {t:"Yes, if she shares it under a non-commercial license only", why:"A license doesn’t stop people recognizing colleagues."},
-     {t:"Yes, if the file is a CSV", why:"File format has nothing to do with identifiability."}]},
+     {t:"Not yet: those details could still identify individuals", ok:true, why:"Hana should make these details less exact or use controlled access. Together, indirect identifiers can point to one person, especially in a small group that people know."},
+     {t:"Yes: removing names makes data anonymous", why:"Many people believe this, but other details in the file can still identify someone."},
+     {t:"Yes, if she shares it under a non-commercial license only", why:"A license doesn’t stop people from recognizing their colleagues."},
+     {t:"Yes, if the file is a CSV", why:"You can recognize a person in a CSV file just as easily as in any other format."}]},
    {id:"t3u10-q33", lesson:"t3u10-l4", level:1, q:"What does a metadata standard such as DataCite’s or Darwin Core provide?", options:[
-     {t:"Shared rules for describing data so people and machines can find and understand them", ok:true, why:"Standards fix which details to describe and how."},
-     {t:"A license for the data", why:"Licenses are separate from metadata standards."},
-     {t:"Encryption for sensitive data", why:"Standards describe data; they don’t protect it."},
-     {t:"A way to collect survey answers", why:"They describe data after collection."}]},
+     {t:"Shared rules for describing data so people and machines can find and understand them", ok:true, why:"A metadata standard says which details you should describe and how."},
+     {t:"A license for the data", why:"A license is separate from the metadata standard. It says what people may do with the data."},
+     {t:"Encryption for sensitive data", why:"Metadata standards describe data, but they don’t protect them."},
+     {t:"A way to collect survey answers", why:"You use a metadata standard to describe the data after you’ve collected them."}]},
    {id:"t3u10-q34", lesson:"t3u10-l9", level:3, q:"Aoi, a graduate student, told her interview participants that only the research team would see the transcripts. Her journal asks for open data. What should she do?", options:[
-     {t:"Keep them closed and explain why in a data availability statement", ok:true, why:"She can still publish a description and documentation. Consent comes first; FAIR can still be met through a findable description and a clear access explanation."},
-     {t:"Share the transcripts openly, because the journal’s policy requires it", why:"A journal policy can’t override promises made to participants."},
-     {t:"Remove names and share openly", why:"That would still break the consent terms, and stories can identify people."},
-     {t:"Withdraw the paper", why:"Journals routinely accept justified restrictions."}]},
+     {t:"Keep them closed and explain why in a data availability statement", ok:true, why:"Consent comes first. Aoi can still publish a description and documentation, and if people can find these and she explains the access clearly, her data can be FAIR."},
+     {t:"Share the transcripts openly, because the journal’s policy requires it", why:"Aoi made a promise to her participants, and a journal policy can’t override it."},
+     {t:"Remove names and share openly", why:"Aoi would still break the consent terms, and people can be recognized from their stories."},
+     {t:"Withdraw the paper", why:"Journals regularly accept restrictions when there’s a good reason, so Aoi doesn’t have to withdraw her paper."}]},
    {id:"t3u10-q35", lesson:"t3u10-l9", level:2, q:"Which statement about FAIR is correct?", options:[
-     {t:"Data can be FAIR with controlled access", ok:true, why:"FAIR doesn’t require openness. Data with controlled access can be FAIR if the description is public and the access route is clear."},
-     {t:"FAIR data must always be open to everyone", why:"FAIR and open are different ideas."},
+     {t:"Data can be FAIR with controlled access", ok:true, why:"FAIR doesn’t require openness. Data with controlled access can be FAIR if the description is public and it’s clear how to get access."},
+     {t:"FAIR data must always be open to everyone", why:"FAIR and open are two different ideas, so data can be FAIR without being open to everyone."},
      {t:"FAIR only applies to very large datasets", why:"FAIR applies to data of any size."},
-     {t:"FAIR means data must be free of errors", why:"FAIR is about findability and reuse, not perfection."}]},
+     {t:"FAIR means data must be free of errors", why:"FAIR is about how easily people can find and reuse the data. FAIR data can still contain errors."}]},
    {id:"t3u10-q36", lesson:"t3u10-l4", level:2, q:"Why put a version number in data file names and the README?", options:[
-     {t:"So everyone can tell which version was analyzed, and changes are traceable", ok:true, why:"Versions make results checkable and reuse safer."},
-     {t:"Because repositories reject files without numbers", why:"They don’t; versioning is good practice, not a rule."},
-     {t:"To make the files smaller", why:"Names don’t affect file size."},
-     {t:"To hide earlier mistakes", why:"Versioning documents changes openly, including fixes."}]},
+     {t:"So everyone can tell which version was analyzed, and changes are traceable", ok:true, why:"With version numbers, people can check your results and reuse your data more safely."},
+     {t:"Because repositories reject files without numbers", why:"Repositories don’t reject files for this. A version number is good practice and not a rule."},
+     {t:"To make the files smaller", why:"A file’s name doesn’t change its size."},
+     {t:"To hide earlier mistakes", why:"Version numbers show openly what has changed, including the mistakes you fixed."}]},
 
    /* Lesson 5 */
    {id:"t3u10-q37", lesson:"t3u10-l5", level:1, q:"Which of these is one of Data Feminism’s seven principles?", options:[
-     {t:"Consider context", ok:true, why:"The book argues data aren’t neutral and their context is essential."},
+     {t:"Consider context", ok:true, why:"The book argues that data aren’t neutral and that you need their context to understand them."},
      {t:"Maximize sample size", why:"Sample size isn’t one of the seven principles."},
-     {t:"Remove all emotion from data", why:"The book’s principle is the opposite: elevate emotion and embodiment."},
-     {t:"Trust official statistics", why:"This isn’t one of the principles. The book encourages examining power, including official sources."}]},
+     {t:"Remove all emotion from data", why:"The book says the opposite: elevate emotion and embodiment."},
+     {t:"Trust official statistics", why:"The book encourages you to examine power, and that includes official sources."}]},
    {id:"t3u10-q38", lesson:"t3u10-l10", level:2, q:"In the Obermeyer et al. (2019) health algorithm, which change would most directly reduce the bias?", options:[
-     {t:"Predicting a direct measure of health, instead of past spending", ok:true, why:"Spending was a proxy shaped by unequal access to care. Predicting health itself removes that route for bias."},
-     {t:"Removing race from the inputs", why:"Race wasn’t an input. The bias came through the spending proxy."},
-     {t:"Adding many more patients, with the same kind of spending data, to the training set", why:"More data with the same proxy repeats the same bias."},
-     {t:"Running the algorithm on faster computers", why:"Speed has nothing to do with what the algorithm predicts."}]},
+     {t:"Predicting a direct measure of health, instead of past spending", ok:true, why:"Spending was a proxy that depended on unequal access to care. If the algorithm predicts health itself, bias can’t get in that way."},
+     {t:"Removing race from the inputs", why:"Race wasn’t one of the inputs. The bias came in through spending, which was used as a proxy."},
+     {t:"Adding many more patients, with the same kind of spending data, to the training set", why:"If you add more data with the same proxy, you get the same bias again."},
+     {t:"Running the algorithm on faster computers", why:"A faster computer would still predict the same thing, with the same bias."}]},
    {id:"t3u10-q39", lesson:"t3u10-l10", level:1, q:"What does the A in the CARE principles stand for?", options:[
-     {t:"Authority to control", ok:true, why:"Indigenous peoples’ rights and authority over their data should be recognized."},
-     {t:"Accessible", why:"That’s the A in FAIR."},
+     {t:"Authority to control", ok:true, why:"CARE says that Indigenous peoples’ rights and authority over their data should be recognized."},
+     {t:"Accessible", why:"The A in FAIR stands for Accessible. CARE has a different one."},
      {t:"Anonymous", why:"Anonymity isn’t one of the CARE principles."},
      {t:"Accurate", why:"Accuracy isn’t one of the CARE principles."}]},
    {id:"t3u10-q40", lesson:"t3u10-l10", level:2, q:"What did Gender Shades (2018) find about three commercial face-classification systems?", options:[
-     {t:"Errors were far higher for darker-skinned women", ok:true, why:"Error rates were up to 34.7% for darker-skinned women but at most 0.8% for lighter-skinned men. The study showed large gaps hidden by overall accuracy."},
+     {t:"Errors were far higher for darker-skinned women", ok:true, why:"The error rates were up to 34.7% for darker-skinned women but at most 0.8% for lighter-skinned men. The overall accuracy had hidden these large gaps."},
      {t:"All groups had similar error rates", why:"The study found large differences between groups."},
-     {t:"Lighter-skinned men were most often misclassified", why:"They had the lowest error rates."},
-     {t:"The systems refused to classify anyone", why:"They classified faces, with unequal accuracy."}]},
+     {t:"Lighter-skinned men were most often misclassified", why:"Lighter-skinned men had the lowest error rates."},
+     {t:"The systems refused to classify anyone", why:"The systems did classify faces, but not equally well for every group."}]},
    {id:"t3u10-q41", lesson:"t3u10-l5", level:3, q:"A city decides where to put new public benches using data from a fitness-tracking app. Which question is most urgent?", options:[
-     {t:"Who is missing from the data?", ok:true, why:"Then ask how that will affect them. People without the app, often older or poorer residents, may need benches most and aren’t counted."},
-     {t:"Is the app’s logo attractive?", why:"A logo has nothing to do with whether the data represent the people who would use benches."},
-     {t:"How many rows does the dataset have, and is that enough?", why:"Size doesn’t fix who is missing."},
-     {t:"Is the data stored in an open format such as CSV?", why:"Format doesn’t affect who is covered."}]},
+     {t:"Who is missing from the data?", ok:true, why:"The next question is how that will affect them. People without the app, often older or poorer residents, may need benches most, and the data don’t include them."},
+     {t:"Is the app’s logo attractive?", why:"The logo doesn’t tell you whether the data represent the people who would use the benches."},
+     {t:"How many rows does the dataset have, and is that enough?", why:"Even a very large dataset can leave out the same people."},
+     {t:"Is the data stored in an open format such as CSV?", why:"The file format doesn’t change who is in the data."}]},
    {id:"t3u10-q42", lesson:"t3u10-l10", level:2, q:"A museum holds recordings of an Indigenous community’s songs and plans to put them all online under CC0, to make them FAIR. What would the CARE principles add?", options:[
-     {t:"Ask the community who may access which recordings, and how the community benefits", ok:true, why:"CARE gives the community authority over data about it and asks that it benefit. FAIR can still be met with a public description and a clear access route."},
-     {t:"Nothing: CC0 makes the recordings FAIR, which is enough", why:"FAIR is about findability and reuse. It says nothing about who has authority over the data."},
+     {t:"Ask the community who may access which recordings, and how the community benefits", ok:true, why:"CARE gives the community authority over data about it and says that the community should benefit. The recordings can still be FAIR, with a public description and a clear way to ask for access."},
+     {t:"Nothing: CC0 makes the recordings FAIR, which is enough", why:"FAIR is about whether people can find and reuse the data. It doesn’t say who has authority over them."},
      {t:"Never share any of the recordings", why:"CARE is about authority and benefit. The community may choose to share some or all of them."},
-     {t:"Use a non-commercial license instead", why:"A license controls reuse rights. It doesn’t give the community a say."}]},
+     {t:"Use a non-commercial license instead", why:"A license controls how people may reuse the recordings. It doesn’t give the community a say."}]},
    {id:"t3u10-q43", lesson:"t3u10-l10", level:3, q:"An insurance model doesn’t use ethnicity, but it uses the neighborhood people live in. In that city, neighborhood closely tracks ethnicity. What is the risk?", options:[
-     {t:"Neighborhood can act as a proxy and bring in ethnic bias", ok:true, why:"This happens even without ethnicity as an input. Proxies linked to group membership carry bias in."},
-     {t:"None: a model that doesn’t use ethnicity can’t be biased by ethnicity", why:"The Obermeyer study shows bias can enter through proxies."},
-     {t:"Neighborhood data make the model run slowly", why:"Speed isn’t the ethical concern."},
-     {t:"Neighborhood data are always illegal to use", why:"Laws vary; the issue here is unfair outcomes through a proxy."}]},
+     {t:"Neighborhood can act as a proxy and bring in ethnic bias", ok:true, why:"The model doesn’t need ethnicity as an input for this to happen. When a proxy is linked to membership of a group, it can carry bias into the model."},
+     {t:"None: a model that doesn’t use ethnicity can’t be biased by ethnicity", why:"The Obermeyer study shows that bias can get in through proxies."},
+     {t:"Neighborhood data make the model run slowly", why:"The speed of the model isn’t an ethical concern."},
+     {t:"Neighborhood data are always illegal to use", why:"Laws vary from place to place. The risk here is that a proxy leads to unfair results."}]},
    {id:"t3u10-q44", lesson:"t3u10-l5", level:2, q:"*Data Feminism* describes María Salguero mapping femicides in Mexico from news reports. What does this example show?", options:[
-     {t:"Communities collect their own data when official data are incomplete", ok:true, why:"The book calls this kind of work counting from below: it challenges power by filling a gap that institutions left."},
-     {t:"News reports are more accurate than official statistics", why:"The point isn’t that news is better, but that an important count was missing."},
-     {t:"Maps are the best way to show any data", why:"The example is about who collects data, not about chart types."},
-     {t:"Official statistics should never be used", why:"The book asks us to examine official data, not to ignore them."}]},
+     {t:"Communities collect their own data when official data are incomplete", ok:true, why:"The book calls this kind of work counting from below. It challenges power, because it fills a gap that institutions left."},
+     {t:"News reports are more accurate than official statistics", why:"The example doesn’t show that news reports are better. It shows that an important count was missing."},
+     {t:"Maps are the best way to show any data", why:"The example is about who collects data. It doesn’t compare types of charts."},
+     {t:"Official statistics should never be used", why:"The book asks us to examine official data, but it doesn’t tell us to ignore them."}]},
    {id:"t3u10-q45", lesson:"t3u10-l5", level:2, q:"A data team’s report credits only its two analysts. Which change puts the principle “make labor visible” into action?", options:[
-     {t:"Crediting the people who collected and cleaned the data", ok:true, why:"That includes field workers and data cleaners. The principle asks us to recognize the many hands behind data work."},
-     {t:"Automating data collection so that no people are involved", why:"This doesn’t recognize anyone’s work."},
-     {t:"Listing only the lead analyst", why:"That hides the work of even more people."},
-     {t:"Keeping the methods secret", why:"Hiding methods hides both the work and the context."}]},
+     {t:"Crediting the people who collected and cleaned the data", ok:true, why:"Field workers and data cleaners should be named too. The principle asks us to recognize all the people whose work is behind the data."},
+     {t:"Automating data collection so that no people are involved", why:"Automation doesn’t give anyone credit for their work."},
+     {t:"Listing only the lead analyst", why:"With only one name, the report hides the work of even more people."},
+     {t:"Keeping the methods secret", why:"If the methods are secret, readers can’t see the work or the context."}]},
    /* Added in the Dec 2026 redo */
    {id:"t3u10-q46", lesson:"t3u10-l1", level:2, q:"A dataset is under CC BY 4.0 as a CSV file, but only a 50-row sample is free. The full file costs $500. Which test of open data does it fail?", options:[
-     {t:"Access to the whole dataset", ok:true, why:"Open data means you can get the whole dataset, at no more than a reasonable cost of copying, ideally free."},
-     {t:"The open license test", why:"CC BY 4.0 is an open license."},
-     {t:"Machine readability", why:"A CSV file is machine readable."},
-     {t:"Open format", why:"CSV is an open format that free software can open."}]},
+     {t:"Access to the whole dataset", ok:true, why:"Open data means that you can get the whole dataset, at no more than a reasonable cost of copying, ideally for free."},
+     {t:"The open license test", why:"CC BY 4.0 is an open license, so the dataset passes this test."},
+     {t:"Machine readability", why:"A program can read a CSV file, so the dataset passes this test."},
+     {t:"Open format", why:"CSV is an open format, and free software can open it."}]},
    {id:"t3u10-q47", lesson:"t3u10-l1", level:1, q:"What does “machine readable” mean for data?", options:[
-     {t:"A program can pick out each value by itself, as in a CSV file", ok:true, why:"A photo or scan of a table shows the numbers to a person, but a program sees only a picture."},
-     {t:"It can be opened on any screen", why:"A photo opens on any screen, but a program still can’t read the values."},
-     {t:"It was produced by a machine, such as a sensor or a weather station", why:"Who or what produced the data doesn’t matter. What matters is whether a program can read each value."},
-     {t:"It is protected by a password", why:"A password controls access; it has nothing to do with machine readability."}]},
+     {t:"A program can pick out each value by itself, as in a CSV file", ok:true, why:"A person can read the numbers in a photo or scan of a table, but a program sees only a picture."},
+     {t:"It can be opened on any screen", why:"You can open a photo on any screen, but a program still can’t read the values in it."},
+     {t:"It was produced by a machine, such as a sensor or a weather station", why:"It doesn’t matter who or what produced the data. A program must be able to read each value."},
+     {t:"It is protected by a password", why:"A password controls who gets access. It doesn’t make the data easier or harder for a program to read."}]},
    {id:"t3u10-q48", lesson:"t3u10-l1", level:3, q:"Fatima’s charity wants anyone, including businesses, to reuse its volunteer-hours data with credit. Which way of publishing fits?", options:[
-     {t:"A CSV file under CC BY 4.0, free to download", ok:true, why:"It passes all four tests: an open license that asks only for credit, the whole dataset, machine readable and an open format."},
+     {t:"A CSV file under CC BY 4.0, free to download", ok:true, why:"This version passes all four tests. The license asks only for credit, people get the whole dataset, and CSV is an open format that machines can read."},
      {t:"A PDF file under CC BY 4.0", why:"The license is right, but a PDF table isn’t easily machine readable."},
-     {t:"A CSV file “free for other charities”", why:"Allowing only charities leaves out businesses and everyone else, so it isn’t open."},
-     {t:"A CSV file under CC BY-NC 4.0", why:"NC forbids business use, which the charity wants to allow."}]},
+     {t:"A CSV file “free for other charities”", why:"These terms leave out businesses and everyone else who isn’t a charity, so the data aren’t open."},
+     {t:"A CSV file under CC BY-NC 4.0", why:"NC forbids business use, but Fatima’s charity wants to allow it."}]},
    {id:"t3u10-q49", lesson:"t3u10-l2", level:2, q:"One report gives 40 hospital beds per 10,000 people for a city; another gives 12, for the same year. The first uses the municipality and the second the metropolitan area. What explains the gap?", options:[
-     {t:"The metropolitan population is much larger, so the same beds give a lower rate", ok:true, why:"A definition change in the denominator changes the rate. Compare cities only with the same kind of area."},
-     {t:"One report must contain an error", why:"Both can be right: they divide by different populations."},
-     {t:"Beds were closed between the two reports", why:"They are for the same year, and the reports state different areas."},
-     {t:"Rounding", why:"Rounding can’t turn 40 into 12."}]},
+     {t:"The metropolitan population is much larger, so the same beds give a lower rate", ok:true, why:"The rate divides the beds by the population, so it changes when the area changes. Compare cities only with the same kind of area."},
+     {t:"One report must contain an error", why:"Both reports can be right, because they divide by different populations."},
+     {t:"Beds were closed between the two reports", why:"Both reports are for the same year, and they use different areas."},
+     {t:"Rounding", why:"Rounding changes a number only a little. It can’t turn 40 into 12."}]},
    {id:"t3u10-q50", lesson:"t3u10-l7", level:2, q:"Wages rose 5% while prices rose 8% over the same years. In real terms, wages…", options:[
-     {t:"fell by about 2.8%", ok:true, why:"1.05 ÷ 1.08 = 0.972, so real wages fell about 2.8%."},
-     {t:"rose by 5%", why:"That is the nominal change, before adjusting for prices."},
-     {t:"fell by exactly 3%", why:"Subtracting percentages is close but not exact. Divide the multipliers: 1.05 ÷ 1.08."},
-     {t:"rose by 13%", why:"Adding the two changes makes no sense: rising prices reduce what wages buy."}]},
+     {t:"fell by about 2.8%", ok:true, why:"1.05 ÷ 1.08 = 0.972, so real wages fell by about 2.8%."},
+     {t:"rose by 5%", why:"5% is the nominal change, before you adjust it for prices."},
+     {t:"fell by exactly 3%", why:"If you subtract the percentages, you get close, but the result isn’t exact. Divide the multipliers: 1.05 ÷ 1.08."},
+     {t:"rose by 13%", why:"You added the two changes. But when prices rise, people can buy less with their wages."}]},
    {id:"t3u10-q51", lesson:"t3u10-l7", level:1, q:"Why should you note the date you downloaded figures from a portal that has no version numbers?", options:[
      {t:"The same link may give revised numbers later", ok:true, why:"Official figures are often revised. The date tells readers which state of the data you used."},
-     {t:"Portals delete data after one year", why:"Most don’t. The point is that the numbers can change."},
-     {t:"The license changes every month", why:"Licenses rarely change; the figures often do."},
-     {t:"It makes the file smaller", why:"A date in your notes has nothing to do with file size."}]},
+     {t:"Portals delete data after one year", why:"Most portals don’t delete their data after a year, but the numbers can change."},
+     {t:"The license changes every month", why:"Licenses rarely change, but the figures often do."},
+     {t:"It makes the file smaller", why:"The date is in your notes, so it doesn’t change the size of the file."}]},
    {id:"t3u10-q52", lesson:"t3u10-l8", level:1, q:"In an APA reference for a dataset, where does the version go?", options:[
-     {t:"In parentheses right after the title", ok:true, why:"For example: Weekly food prices in three Lagos markets (Version 3) [Data set]."},
-     {t:"At the very end, after the DOI", why:"The DOI comes last in APA style."},
-     {t:"Before the author’s name", why:"APA starts with the author."},
+     {t:"In parentheses right after the title", ok:true, why:"For example, you’d write: Weekly food prices in three Lagos markets (Version 3) [Data set]."},
+     {t:"At the very end, after the DOI", why:"In APA style, the DOI comes last, so nothing follows it."},
+     {t:"Before the author’s name", why:"An APA reference starts with the author."},
      {t:"APA leaves the version out", why:"APA includes the version, because datasets change."}]},
    {id:"t3u10-q53", lesson:"t3u10-l8", level:1, q:"What is a DOI?", options:[
-     {t:"A permanent ID for a published work, written as a link starting https://doi.org/", ok:true, why:"If the website moves, the DOI is updated so the link keeps working."},
-     {t:"The file name of a dataset", why:"File names change and aren’t unique."},
-     {t:"A license for reusing data", why:"A DOI identifies a work; a license says what you may do with it."},
-     {t:"The date a dataset was downloaded", why:"That is a retrieval date, which some citations add separately."}]},
+     {t:"A permanent ID for a published work, written as a link starting https://doi.org/", ok:true, why:"If the website moves, the DOI is updated so that the link keeps working."},
+     {t:"The file name of a dataset", why:"A file name can change, and other files may have the same one."},
+     {t:"A license for reusing data", why:"A DOI identifies a work. A license tells you what you may do with it."},
+     {t:"The date a dataset was downloaded", why:"The day you downloaded it is the retrieval date. Some citations add it separately."}]},
    {id:"t3u10-q54", lesson:"t3u10-l8", level:2, q:"A statistics portal’s table has no publication date. What does APA put in the date position of the reference?", options:[
-     {t:"(n.d.), and a separate retrieval date", ok:true, why:"“n.d.” means no date. For data designed to change, APA adds “Retrieved [date], from [link]”."},
-     {t:"Today’s date", why:"That would be false information about when it was published."},
-     {t:"The year you were born", why:"That has nothing to do with the source."},
-     {t:"Nothing at all; leave the parentheses out", why:"APA keeps a date position, using n.d. when there is no date."}]},
+     {t:"(n.d.), and a separate retrieval date", ok:true, why:"“n.d.” means “no date”. For data that are designed to change, APA adds “Retrieved [date], from [link]”."},
+     {t:"Today’s date", why:"Readers would think the table was published today, and that isn’t true."},
+     {t:"The year you were born", why:"Your year of birth doesn’t tell readers anything about the source."},
+     {t:"Nothing at all; leave the parentheses out", why:"APA always fills the date position. If there’s no date, it uses n.d."}]},
    {id:"t3u10-q55", lesson:"t3u10-l9", level:1, q:"Which of these is an indirect identifier?", options:[
-     {t:"A person’s exact age", ok:true, why:"Age alone doesn’t identify anyone, but combined with an area and a job it often does."},
-     {t:"A person’s full name", why:"A name is a direct identifier: it points to a person by itself."},
-     {t:"A person’s email address", why:"An email address is a direct identifier."},
-     {t:"A person’s phone number", why:"A phone number is a direct identifier."}]},
+     {t:"A person’s exact age", ok:true, why:"Age alone doesn’t identify anyone, but together with an area and a job it often does."},
+     {t:"A person’s full name", why:"A name points to a person by itself, so it’s a direct identifier."},
+     {t:"A person’s email address", why:"An email address points to a person by itself, so it’s a direct identifier."},
+     {t:"A person’s phone number", why:"A phone number points to a person by itself, so it’s a direct identifier."}]},
    {id:"t3u10-q56", lesson:"t3u10-l9", level:2, q:"In a study file, names are replaced by codes such as P017, and a key linking codes to names is kept in a locked file. These data are…", options:[
-     {t:"Pseudonymized, so they still count as personal data", ok:true, why:"While the key exists, someone could link the codes back to names."},
-     {t:"Anonymized, so they are no longer personal data", why:"Anonymized means no one can reasonably link the data to a person. The key makes that possible here."},
-     {t:"Safe to publish openly, because there are no names", why:"The codes can be re-linked, and other details may identify people too."},
-     {t:"Open data, because they have codes", why:"Codes have nothing to do with being open."}]},
+     {t:"Pseudonymized, so they still count as personal data", ok:true, why:"As long as the key exists, someone could link the codes back to the names."},
+     {t:"Anonymized, so they are no longer personal data", why:"Data are anonymized when no one can reasonably link them to a person. With the key, someone can do that here."},
+     {t:"Safe to publish openly, because there are no names", why:"Someone could link the codes to names again, and other details may identify people too."},
+     {t:"Open data, because they have codes", why:"Data are open when anyone may use them for any purpose. Codes don’t change that."}]},
    {id:"t3u10-q57", lesson:"t3u10-l9", level:2, q:"A table to be published shows exactly 1 person aged 80 or over in a small village. What do many statistics offices do with a cell like this?", options:[
-     {t:"Hide or merge the small count, for example showing “fewer than 5”", ok:true, why:"A count of 1 points to one person, who neighbors could recognize. The exact threshold differs between offices."},
-     {t:"Publish it, because a count isn’t personal data", why:"A count of one person in a small place can identify them."},
-     {t:"Round it up to 10", why:"Changing it to a false number misleads readers; offices hide or merge it instead."},
-     {t:"Add the person’s name, so the table is accurate", why:"That would publish personal data."}]},
+     {t:"Hide or merge the small count, for example showing “fewer than 5”", ok:true, why:"A count of 1 points to one person, and the neighbors could recognize them. The exact limit differs between offices."},
+     {t:"Publish it, because a count isn’t personal data", why:"If the count is one person in a small place, people can work out who it is."},
+     {t:"Round it up to 10", why:"A false number misleads readers, so offices hide or merge the count instead."},
+     {t:"Add the person’s name, so the table is accurate", why:"With the name, the office would publish personal data."}]},
    {id:"t3u10-q58", lesson:"t3u10-l5", level:1, q:"What does “intersectional” mean in *Data Feminism*?", options:[
-     {t:"Looking at how race, class, gender, disability and other kinds of power work together", ok:true, why:"The book’s feminism is about power of every kind; women are one part of it."},
-     {t:"Only about women’s data", why:"The authors say their approach is about many kinds of power, and for anyone who works with data."},
-     {t:"About crossing streets safely", why:"Not this meaning: the word describes how kinds of power combine."},
-     {t:"About combining two datasets", why:"That is joining data. Intersectional describes how kinds of power combine."}]},
+     {t:"Looking at how race, class, gender, disability and other kinds of power work together", ok:true, why:"The book’s feminism is about every kind of power, and women are one part of it."},
+     {t:"Only about women’s data", why:"The authors say that their approach is about many kinds of power, and that it’s for anyone who works with data."},
+     {t:"About crossing streets safely", why:"The word has nothing to do with streets here. It describes how different kinds of power combine."},
+     {t:"About combining two datasets", why:"When you combine two datasets, you join them. “Intersectional” describes how different kinds of power combine."}]},
    {id:"t3u10-q59", lesson:"t3u10-l5", level:3, q:"A town has 30,000 adults. An online survey can’t reach 4,000 of them, and 2,400 of those 4,000 are aged 75 or over. Only 5,000 adults in the town are 75 or over. What does this suggest?", options:[
-     {t:"Most of the people missed are older adults, so the results will underrepresent them", ok:true, why:"2,400 ÷ 4,000 = 60% of the missed people are 75 or over, although they are only 5,000 ÷ 30,000 ≈ 17% of adults. The gap isn’t random."},
-     {t:"The people missed are a random group of adults, so the results are still fair to everyone", why:"Older adults make up 60% of those missed but about 17% of adults, so the missed group is far from random."},
-     {t:"The survey reaches everyone aged 75 or over", why:"2,400 of the 5,000 older adults can’t be reached."},
-     {t:"A bigger online sample would fix it", why:"More online answers still miss the same people."}]},
+     {t:"Most of the people missed are older adults, so the results will underrepresent them", ok:true, why:"2,400 ÷ 4,000 = 60% of the missed people are 75 or over, but only 5,000 ÷ 30,000 ≈ 17% of all adults are. So the gap isn’t random."},
+     {t:"The people missed are a random group of adults, so the results are still fair to everyone", why:"Older adults are 60% of the people missed, but only about 17% of all adults. A random group wouldn’t look like that."},
+     {t:"The survey reaches everyone aged 75 or over", why:"The survey can’t reach 2,400 of the 5,000 older adults."},
+     {t:"A bigger online sample would fix it", why:"If more people answer online, the survey still misses the same people."}]},
    {id:"t3u10-q60", lesson:"t3u10-l10", level:2, q:"A model is 99% accurate for 950 people and 60% accurate for 50 people. What is its overall accuracy?", options:[
-     {t:"About 97%", ok:true, why:"(950 × 0.99 + 50 × 0.60) ÷ 1,000 = (940.5 + 30) ÷ 1,000 = 0.9705. The high overall figure hides the 60%."},
-     {t:"About 80%", why:"That is the plain average of 99 and 60. The groups are different sizes, so weight each by its number of people."},
-     {t:"60%", why:"That is the smaller group’s accuracy only."},
-     {t:"99%", why:"That is the larger group’s accuracy only; the 50 people pull the total down a little."}]}
+     {t:"About 97%", ok:true, why:"(950 × 0.99 + 50 × 0.60) ÷ 1,000 = (940.5 + 30) ÷ 1,000 = 0.9705. The overall figure is high, so you don’t notice the 60%."},
+     {t:"About 80%", why:"80 is the plain average of 99 and 60. The groups have different sizes, so weight each one by its number of people."},
+     {t:"60%", why:"60% is the accuracy for the smaller group only."},
+     {t:"99%", why:"99% is the accuracy for the larger group only. The other 50 people pull the total down a little."}]}
   ]
 });

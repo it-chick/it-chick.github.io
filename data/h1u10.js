@@ -341,23 +341,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Lay the long end of the thread along the needle",
-       "why": "The end has to be under the wraps, so it goes first."
+       "why": "The thread goes under the wraps, so you have to lay it down first."
       },
       {
        "t": "Wrap the thread around the needle three times",
-       "why": "Three wraps make a knot that is big enough for most cloth."
+       "why": "With three wraps, the knot is big enough for most cloth."
       },
       {
        "t": "Pinch the wraps with your thumb and finger",
-       "why": "Your fingers hold the shape of the knot."
+       "why": "You hold the wraps with your fingers so the knot keeps its shape."
       },
       {
        "t": "Pull the needle out through the wraps",
-       "why": "The wraps slide along the thread."
+       "why": "When you pull the needle out, the wraps slide along the thread and make the knot."
       },
       {
        "t": "Trim the tail to about 5 mm",
-       "why": "Cutting comes last, when the knot is safe."
+       "why": "Don’t cut the tail until the knot is safe."
       }
      ]
     },
@@ -370,22 +370,22 @@ ICA.addUnit({
       [
        "A tear in a cotton sheet",
        "Fine, sharp needle and ordinary thread",
-       "A thin needle leaves small holes in light cloth."
+       "A cotton sheet is light cloth, and a thin needle leaves only small holes in it."
       ],
       [
        "A heavy canvas bag",
        "Strong, sharp needle and strong thread",
-       "Thick cloth needs a needle that won’t bend."
+       "Canvas is thick, so you need a needle that won’t bend."
       ],
       [
        "A hole in a wool sweater",
        "Blunt needle and similar yarn",
-       "A blunt point pushes the loops aside."
+       "A blunt needle pushes the loops of the wool aside."
       ],
       [
        "A coat button",
        "Medium needle and double thread",
-       "A button is pulled every day, so it needs strength."
+       "People pull on a coat button every day, so it needs strong thread."
       ]
      ]
     },
@@ -402,32 +402,32 @@ ICA.addUnit({
       {
        "t": "Needles",
        "b": 0,
-       "why": "Nothing starts without one."
+       "why": "You can’t sew anything without a needle."
       },
       {
        "t": "Thread",
        "b": 0,
-       "why": "Black and white can fix most things."
+       "why": "You can fix most things with black and white thread."
       },
       {
        "t": "Small scissors",
        "b": 0,
-       "why": "You cut at the start and at the end."
+       "why": "You need scissors at the start and at the end of every repair."
       },
       {
        "t": "A pincushion in the shape of a fruit",
        "b": 1,
-       "why": "Lovely, but a cork works too."
+       "why": "A pincushion like this is lovely, but you can also use a cork."
       },
       {
        "t": "A chalk pen",
        "b": 1,
-       "why": "Useful for long lines. A sliver of dry soap works too."
+       "why": "A chalk pen is useful for long lines, but you can also use a sliver of dry soap."
       },
       {
        "t": "A thimble",
        "b": 1,
-       "why": "It protects your finger in thick cloth, but light cloth is fine without it."
+       "why": "A thimble protects your finger in thick cloth, but you don’t need one for light cloth."
       }
      ]
     },
@@ -439,20 +439,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A blue that is slightly lighter",
-       "why": "Light thread on darker cloth catches the eye."
+       "why": "When the thread is lighter than the cloth, people notice it."
       },
       {
        "t": "A blue that is slightly darker",
        "ok": true,
-       "why": "A darker thread looks like a shadow in the seam."
+       "why": "When the thread is a little darker, it looks like a shadow in the seam."
       },
       {
        "t": "White, because it goes with everything",
-       "why": "White stands out on blue."
+       "why": "White thread is easy to see on a blue shirt."
       },
       {
        "t": "Clear plastic, because it has no color",
-       "why": "It’s stiff, it can shine, and it’s harder to knot."
+       "why": "Clear plastic thread is stiff and can shine, and it’s harder to knot."
       }
      ]
     },
@@ -466,31 +466,31 @@ ICA.addUnit({
       {
        "t": "I cut two meters of thread, so I wouldn’t have to stop.",
        "flag": true,
-       "why": "Long thread twists and tangles. An arm’s length is enough."
+       "why": "Long thread twists and tangles. Cut a piece as long as your arm."
       },
       " ",
       {
        "t": "I cut the end with sharp scissors.",
        "flag": false,
-       "why": "A clean end goes through the eye easily."
+       "why": "When the end is cut cleanly, it goes through the eye easily."
       },
       " ",
       {
        "t": "I came up from the back of the cloth.",
        "flag": false,
-       "why": "The knot stays hidden there."
+       "why": "If you start from the back, nobody sees the knot."
       },
       " ",
       {
        "t": "I sewed until only 2 cm of thread was left.",
        "flag": true,
-       "why": "You need about 12 cm for the last knot."
+       "why": "You need about 12 cm of thread for the last knot, so 2 cm isn’t enough."
       },
       " ",
       {
        "t": "My stitches were a bit uneven.",
        "flag": false,
-       "why": "That’s normal at the start, and it holds."
+       "why": "Uneven stitches are normal when you’re starting, and they still hold."
       }
      ]
     },
@@ -502,15 +502,15 @@ ICA.addUnit({
      "answer": 90,
      "tol": 0,
      "unit": "cm",
-     "why": "Two threads of 45 cm come from one piece of 90 cm.",
+     "why": "You fold the thread in half, so you need 2 × 45 cm = 90 cm.",
      "wrongs": [
       {
        "v": 45,
-       "why": "That gives a double thread of only 22.5 cm."
+       "why": "If you cut 45 cm and double it, you get only 22.5 cm."
       },
       {
        "v": 180,
-       "why": "That’s double again. It would tangle."
+       "why": "You doubled the length twice. A thread that long would tangle."
       }
      ]
     },
@@ -939,22 +939,22 @@ ICA.addUnit({
       [
        "A split seam in trousers",
        "Backstitch",
-       "It’s strong, and it leaves no gaps."
+       "Trousers need a strong seam, and backstitch is strong and leaves no gaps."
       ],
       [
        "The last opening in a cushion",
        "Slip stitch",
-       "You can sew it from the outside, and it hides."
+       "You can sew a slip stitch from the outside, and nobody sees the thread."
       ],
       [
        "The edge of a felt patch",
        "Blanket stitch",
-       "The loop lies along the edge and holds it."
+       "The loop of a blanket stitch lies along the edge and holds it."
       ],
       [
        "Two layers that need to stay together for five minutes",
        "Running stitch",
-       "It’s quick, and easy to pull out."
+       "Running stitch is quick to sew, and it’s easy to pull out again."
       ]
      ]
     },
@@ -966,19 +966,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Come up one stitch away from the end of the line",
-       "why": "You leave room to go back."
+       "why": "You come up a little way from the end, so you have room to go back."
       },
       {
        "t": "Go back, and down at the end of the line",
-       "why": "This is the first stitch."
+       "why": "When you go down at the end of the line, you’ve made the first stitch."
       },
       {
        "t": "Travel under the cloth, and come up ahead",
-       "why": "The long part is on the back."
+       "why": "The long part of the thread is on the back of the cloth."
       },
       {
        "t": "Go back down at the end of the last stitch",
-       "why": "Now the two stitches touch."
+       "why": "If you go down where the last stitch ended, the two stitches touch."
       }
      ]
     },
@@ -990,20 +990,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Use thicker thread",
-       "why": "Thick thread would make the same slanting lines."
+       "why": "If you use thicker thread, you still get the same slanting lines."
       },
       {
        "t": "Make the stitches longer, and pull them tighter",
-       "why": "The length doesn’t catch the loop."
+       "why": "Longer or tighter stitches don’t catch the loop."
       },
       {
        "t": "Put the thread under the tip of the needle",
        "ok": true,
-       "why": "Then the loop is caught at the edge when you pull."
+       "why": "If the thread is under the tip, the needle catches the loop at the edge when you pull."
       },
       {
        "t": "Sew farther from the edge",
-       "why": "The loop would still be missing."
+       "why": "If you sew farther from the edge, there’s still no loop."
       }
      ]
     },
@@ -1020,27 +1020,27 @@ ICA.addUnit({
       {
        "t": "It leaves gaps on the front",
        "b": 0,
-       "why": "The gaps are where the thread is under the cloth."
+       "why": "You see a gap wherever the thread goes under the cloth."
       },
       {
        "t": "It looks almost the same on both sides",
        "b": 0,
-       "why": "Stitch and gap change places on the back."
+       "why": "On the back, there’s a gap where the front has a stitch, and a stitch where the front has a gap."
       },
       {
        "t": "Its stitches overlap on the back",
        "b": 1,
-       "why": "Each one goes back over the last."
+       "why": "Each backstitch goes back over the last one, so they overlap."
       },
       {
        "t": "It’s the better choice for a strong seam",
        "b": 1,
-       "why": "The overlap gives it strength."
+       "why": "The stitches overlap, so the seam is strong."
       },
       {
        "t": "It can gather cloth when you pull the thread",
        "b": 0,
-       "why": "The thread slides easily through the cloth."
+       "why": "The thread of a running stitch slides easily through the cloth, so you can pull it."
       }
      ]
     },
@@ -1052,7 +1052,7 @@ ICA.addUnit({
      "answer": 10,
      "tol": 0,
      "unit": "stitches",
-     "why": "One stitch and one gap take 8 mm. 80 ÷ 8 = 10.",
+     "why": "One stitch and one gap take 4 + 4 = 8 mm, and 80 ÷ 8 = 10.",
      "wrongs": [
       {
        "v": 20,
@@ -1060,7 +1060,7 @@ ICA.addUnit({
       },
       {
        "v": 8,
-       "why": "8 mm is the length of one stitch and one gap. Now divide 80 by it."
+       "why": "8 mm is the length of one stitch and one gap. Now divide 80 by 8."
       }
      ]
     },
@@ -1074,25 +1074,25 @@ ICA.addUnit({
       {
        "t": "I came out through the fold, so the knot is inside.",
        "flag": false,
-       "why": "That’s how the knot disappears."
+       "why": "If you start inside the fold, nobody can see the knot."
       },
       " ",
       {
        "t": "I crossed to the other fold at a slant.",
        "flag": true,
-       "why": "A slanting step stays visible. Cross straight."
+       "why": "People can see the thread when it crosses at a slant. Go straight across."
       },
       " ",
       {
        "t": "I slid the needle inside the fold for 5 mm.",
        "flag": false,
-       "why": "The thread travels where nobody looks."
+       "why": "Inside the fold, nobody can see the thread."
       },
       " ",
       {
        "t": "I never pulled the thread to close the ladder.",
        "flag": true,
-       "why": "The steps stay open until you pull gently."
+       "why": "If you don’t pull the thread gently, the steps of the ladder stay open and people can see them."
       }
      ]
     },
@@ -1453,23 +1453,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Make a small stitch at the mark",
-       "why": "It anchors the thread before the button goes on."
+       "why": "The small stitch holds the thread in place before you add the button."
       },
       {
        "t": "Sew through the holes, over a toothpick",
-       "why": "The toothpick keeps the thread loose."
+       "why": "The toothpick keeps the thread loose, so there’s some room under the button."
       },
       {
        "t": "Take out the toothpick, and lift the button",
-       "why": "Now there’s extra thread below it."
+       "why": "When you lift the button, you can see the extra thread below it."
       },
       {
        "t": "Wrap the thread around the stitches under the button",
-       "why": "This makes the shank."
+       "why": "The wrapped thread under the button is called the shank."
       },
       {
        "t": "Go to the back, and make the end knot",
-       "why": "The knot closes the work."
+       "why": "You make the end knot last, so your stitches don’t come out."
       }
      ]
     },
@@ -1481,15 +1481,15 @@ ICA.addUnit({
      "answer": 9,
      "tol": 0,
      "unit": "cm",
-     "why": "2 + 5 + 2 = 9 cm.",
+     "why": "Add the extra 2 cm on both sides of the split: 2 + 5 + 2 = 9 cm.",
      "wrongs": [
       {
        "v": 5,
-       "why": "That covers only the split. The ends could open again."
+       "why": "This line covers only the split itself, so the ends could open again."
       },
       {
        "v": 7,
-       "why": "You added 2 cm on one side only."
+       "why": "You added 2 cm on only one side of the split."
       }
      ]
     },
@@ -1501,20 +1501,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "So that the trousers look longer",
-       "why": "A hem makes them shorter."
+       "why": "The trousers get shorter when you make a hem, not longer."
       },
       {
        "t": "So that the rough edge is hidden inside",
        "ok": true,
-       "why": "A raw edge would fray and catch."
+       "why": "If the rough edge weren’t hidden, it would fray and catch on things."
       },
       {
        "t": "So that the stitches can be larger and quicker",
-       "why": "The stitches stay small."
+       "why": "The stitches stay small, even if you fold the hem twice."
       },
       {
        "t": "So that no thread is needed",
-       "why": "A fold without stitches falls down."
+       "why": "A fold falls down if you don’t sew it."
       }
      ]
     },
@@ -1531,22 +1531,22 @@ ICA.addUnit({
       {
        "t": "A split side seam in a skirt with no lining",
        "b": 0,
-       "why": "You can reach the seam, and it needs strength."
+       "why": "There’s no lining, so you can reach the seam from the inside. It also needs to be strong."
       },
       {
        "t": "An open seam in a stuffed toy",
        "b": 1,
-       "why": "The filling is inside, so you can’t turn it."
+       "why": "You can’t turn the toy inside out, because the filling is in there."
       },
       {
        "t": "A split in the back seam of trousers",
        "b": 0,
-       "why": "This seam works hard."
+       "why": "The back seam of trousers gets a lot of pull, so it needs a strong stitch."
       },
       {
        "t": "An opening in the lining of a jacket sleeve",
        "b": 1,
-       "why": "You can fold both edges in and close them from outside."
+       "why": "You can fold both edges in and close the opening from the outside."
       }
      ]
     },
@@ -1560,31 +1560,31 @@ ICA.addUnit({
       {
        "t": "I tried the trousers on with my shoes.",
        "flag": false,
-       "why": "The length depends on the shoes."
+       "why": "The right length depends on your shoes, so it’s a good idea to wear them."
       },
       " ",
       {
        "t": "I picked up a big piece of the outside cloth with every stitch.",
        "flag": true,
-       "why": "It makes visible dots. One or two threads are enough."
+       "why": "Big stitches show as dots on the outside. Pick up only one or two threads."
       },
       " ",
       {
        "t": "I hid the knot inside the fold.",
        "flag": false,
-       "why": "Nobody will see it there."
+       "why": "Nobody will see the knot inside the fold."
       },
       " ",
       {
        "t": "I pulled every stitch as tight as I could.",
        "flag": true,
-       "why": "The hem will make waves."
+       "why": "If you pull every stitch tight, the hem will make waves."
       },
       " ",
       {
        "t": "I pinned the fold before I sewed.",
        "flag": false,
-       "why": "Pins keep the length even."
+       "why": "The pins keep the hem the same length all the way around."
       }
      ]
     },
@@ -1597,22 +1597,22 @@ ICA.addUnit({
       [
        "The cloth wrinkles around a closed button",
        "There’s no room under the button",
-       "The other layer needs space."
+       "The other layer of cloth needs space under the button."
       ],
       [
        "The button hangs and swings",
        "The shank isn’t wrapped",
-       "Loose threads can’t hold it up."
+       "The threads under the button are loose, so they can’t hold it up."
       ],
       [
        "Tiny dots along the outside of a hem",
        "The needle caught too many threads",
-       "A smaller catch disappears."
+       "If the needle catches only one or two threads, you can’t see the stitches."
       ],
       [
        "A mended seam opens right beside the repair",
        "The new line started at the split",
-       "It should overlap the old stitches."
+       "The new line of stitches should start earlier, so that it overlaps the old ones."
       ]
      ]
     },
@@ -1992,22 +1992,22 @@ ICA.addUnit({
       {
        "t": "A pea-sized hole in a wool sock",
        "b": 0,
-       "why": "A small woven square is soft inside a shoe."
+       "why": "A small woven square stays soft inside your shoe."
       },
       {
        "t": "A tear as long as your hand in work trousers",
        "b": 1,
-       "why": "A long tear needs new cloth behind it."
+       "why": "A tear this long needs new cloth behind it."
       },
       {
        "t": "A tiny moth hole in a sweater",
        "b": 0,
-       "why": "A few threads of yarn can fill it."
+       "why": "You need only a few threads of yarn to fill such a small hole."
       },
       {
        "t": "A worn-through corner of a canvas bag",
        "b": 1,
-       "why": "The cloth is gone, and the bag carries weight."
+       "why": "The cloth in the corner is gone, and the bag has to carry weight."
       }
      ]
     },
@@ -2020,22 +2020,22 @@ ICA.addUnit({
       [
        "Sashiko",
        "Running stitch that strengthens layers of cloth, known in Japan",
-       "The V&A describes it as running stitches through layers."
+       "The V&A describes sashiko as running stitches that go through layers of cloth."
       ],
       [
        "Boro",
        "Cloth from Japan that was patched again and again",
-       "The word comes from boroboro, tattered or repaired."
+       "The word comes from boroboro, which means tattered or repaired."
       ],
       [
        "Kantha",
        "Quilts from layers of used cloth, known in Bengal",
-       "Lines of running stitch hold the layers."
+       "Lines of running stitch hold the layers of used cloth together."
       ],
       [
        "Barkcloth repair",
        "New pieces sewn in with plantain fiber, known in Uganda",
-       "On the back, the fine stitches stand up."
+       "You can see the fine stitches standing up on the back of the cloth."
       ]
      ]
     },
@@ -2047,23 +2047,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Put a smooth, round thing behind the hole",
-       "why": "It holds the cloth open and flat."
+       "why": "A smooth, round thing keeps the cloth open and flat while you work."
       },
       {
        "t": "Start in healthy cloth, 6 mm from the hole",
-       "why": "Weak cloth can’t hold the yarn."
+       "why": "The cloth near the hole is weak and can’t hold the yarn."
       },
       {
        "t": "Make lines past the hole, side by side",
-       "why": "These lines are the frame of your weaving."
+       "why": "You need these lines first, because you’ll weave through them."
       },
       {
        "t": "Weave across, over one line and under the next",
-       "why": "Now the hole begins to close."
+       "why": "As you weave over and under, the hole begins to close."
       },
       {
        "t": "Sew the tails back in, and cut them",
-       "why": "You do this when the weaving is done."
+       "why": "You sew in the tails when you’ve finished weaving."
       }
      ]
     },
@@ -2075,20 +2075,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "5 cm",
-       "why": "You added the thin part, but not the extra 2 cm on each side."
+       "why": "You added the thin part, but you forgot the extra 2 cm on each side."
       },
       {
        "t": "7 cm",
-       "why": "You added 2 cm on each side of the hole, but forgot the thin part."
+       "why": "You added 2 cm on each side of the hole, but you forgot the thin part."
       },
       {
        "t": "9 cm",
        "ok": true,
-       "why": "3 + 1 + 1 + 2 + 2 = 9 cm."
+       "why": "The hole is 3 cm wide. Add the thin part and the extra 2 cm on both sides: 3 + 1 + 1 + 2 + 2 = 9 cm."
       },
       {
        "t": "12 cm",
-       "why": "It would work, but it’s more than the plan asks for."
+       "why": "A patch of 12 cm would work, but it’s larger than it needs to be."
       }
      ]
     },
@@ -2102,31 +2102,31 @@ ICA.addUnit({
       {
        "t": "Boro is patched and mended cloth from Japan.",
        "flag": false,
-       "why": "That’s right."
+       "why": "This is how the lesson describes boro."
       },
       " ",
       {
        "t": "Rich families invented it as a fashion.",
        "flag": true,
-       "why": "It’s known from poor families in the countryside, who needed to keep cloth in use."
+       "why": "Boro is known from poor families in the countryside, who needed to keep their cloth in use."
       },
       " ",
       {
        "t": "Running stitches hold the layers together.",
        "flag": false,
-       "why": "Yes. This stitching is called sashiko."
+       "why": "This part is fine. The stitching is called sashiko."
       },
       " ",
       {
        "t": "Only Japan has a tradition of mending with running stitch.",
        "flag": true,
-       "why": "Kantha from Bengal uses running stitch through layers, too."
+       "why": "In Bengal, people also sew running stitch through layers. It’s called kantha."
       },
       " ",
       {
        "t": "Today, some museums show it as art.",
        "flag": false,
-       "why": "That’s right, too."
+       "why": "This part is fine, because some museums do show boro as art."
       }
      ]
     },
@@ -2138,20 +2138,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Make a bigger knot at the start",
-       "why": "A knot would hurt even more."
+       "why": "A bigger knot would hurt even more."
       },
       {
        "t": "Use thinner yarn, and pull less",
        "ok": true,
-       "why": "The darn becomes flat and soft."
+       "why": "With thinner yarn that you don’t pull tight, the darn is flat and soft."
       },
       {
        "t": "Weave over two lines, and under none",
-       "why": "Then nothing holds the threads together."
+       "why": "If you weave like this, nothing holds the threads together."
       },
       {
        "t": "Sew closer to the edge of the hole",
-       "why": "The weak edge could tear."
+       "why": "The cloth at the edge of the hole is weak and could tear."
       }
      ]
     },
@@ -2536,22 +2536,22 @@ ICA.addUnit({
       [
        "Feed dogs",
        "Move the cloth",
-       "The small teeth carry it, stitch by stitch."
+       "The small teeth of the feed dogs carry the cloth along, stitch by stitch."
       ],
       [
        "Presser foot",
        "Holds the cloth flat",
-       "Without it, the stitches tangle."
+       "If the presser foot doesn’t hold the cloth, the stitches tangle."
       ],
       [
        "Bobbin",
        "Gives the lower thread",
-       "It’s the small spool under the plate."
+       "The bobbin is the small spool under the plate."
       ],
       [
        "Handwheel",
        "Moves the needle by hand",
-       "Turn it toward you."
+       "To move the needle by hand, turn the handwheel toward you."
       ]
      ]
     },
@@ -2563,23 +2563,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Spool",
-       "why": "The thread starts here."
+       "why": "The upper thread starts at the spool."
       },
       {
        "t": "Thread guide",
-       "why": "It leads the thread across the top."
+       "why": "The guide leads the thread across the top of the machine."
       },
       {
        "t": "Tension",
-       "why": "The thread goes down and around it."
+       "why": "The thread goes down and around the tension."
       },
       {
        "t": "Take-up lever",
-       "why": "This part goes up and down with each stitch."
+       "why": "The take-up lever goes up and down with each stitch."
       },
       {
        "t": "Needle",
-       "why": "The last stop, just above the cloth."
+       "why": "The thread goes through the needle last, just above the cloth."
       }
      ]
     },
@@ -2596,27 +2596,27 @@ ICA.addUnit({
       {
        "t": "Switching off before you change the needle",
        "b": 0,
-       "why": "Your fingers are close to the moving parts."
+       "why": "Your fingers are close to the moving parts when you change the needle."
       },
       {
        "t": "Pulling the cloth hard from behind",
        "b": 1,
-       "why": "The needle can bend or break. Let the feed dogs work."
+       "why": "If you pull hard, the needle can bend or break. Let the feed dogs move the cloth."
       },
       {
        "t": "Taking out a pin before it reaches the foot",
        "b": 0,
-       "why": "A needle can break if it hits a pin."
+       "why": "If the needle hits a pin, it can break."
       },
       {
        "t": "Using a needle that is only slightly bent",
        "b": 1,
-       "why": "Put it in a jar, and take a new one."
+       "why": "Even a slightly bent needle should go in a jar. Take a new one."
       },
       {
        "t": "Unplugging the machine when you finish",
        "b": 0,
-       "why": "Manuals ask for this every time."
+       "why": "Sewing machine manuals ask you to do this every time."
       }
      ]
     },
@@ -2628,20 +2628,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Whether the cloth has the right color",
-       "why": "Color doesn’t tangle thread."
+       "why": "The color of the cloth doesn’t make the thread tangle."
       },
       {
        "t": "Whether the table is high enough",
-       "why": "That’s good for your back, not for this."
+       "why": "The right table height is good for your back, but it doesn’t stop thread nests."
       },
       {
        "t": "Whether the foot is down, and the upper thread is in its path",
        "ok": true,
-       "why": "These two things cause most thread nests."
+       "why": "Most thread nests happen because the foot is up or the upper thread isn’t in its path."
       },
       {
        "t": "Whether the pedal is under your other foot",
-       "why": "Either foot is fine."
+       "why": "You can use either foot for the pedal."
       }
      ]
     },
@@ -2653,11 +2653,11 @@ ICA.addUnit({
      "answer": 30,
      "tol": 0,
      "unit": "cm",
-     "why": "The pattern shows half. 15 × 2 = 30 cm.",
+     "why": "The pattern shows only half of the piece, so the cloth is 15 × 2 = 30 cm wide.",
      "wrongs": [
       {
        "v": 15,
-       "why": "That’s only one half. The fold gives you the other."
+       "why": "15 cm is only one half. You get the other half when you unfold the cloth."
       },
       {
        "v": 16,
@@ -2673,20 +2673,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Cut along it with sharp scissors",
-       "why": "It isn’t a cutting line."
+       "why": "The arrow isn’t a cutting line."
       },
       {
        "t": "Lay it parallel to the finished edge of the cloth",
        "ok": true,
-       "why": "Then the piece hangs straight."
+       "why": "If the arrow is parallel to the finished edge, the piece hangs straight."
       },
       {
        "t": "Sew over it with a long stitch",
-       "why": "Nothing is sewn there."
+       "why": "The arrow doesn’t show you where to sew."
       },
       {
        "t": "Fold the cloth exactly on top of it, and pin the fold",
-       "why": "A fold has its own sign, with bent arrows."
+       "why": "When a piece goes on a fold, the pattern shows a different sign, with bent arrows."
       }
      ]
     },
@@ -3042,15 +3042,15 @@ ICA.addUnit({
      "answer": 13,
      "tol": 0,
      "unit": "cm",
-     "why": "11 + 1 + 1 = 13 cm.",
+     "why": "The coaster needs a seam allowance on both sides, so add 1 cm twice: 11 + 1 + 1 = 13 cm.",
      "wrongs": [
       {
        "v": 12,
-       "why": "You added the allowance on one side only."
+       "why": "You added the seam allowance on only one side."
       },
       {
        "v": 11,
-       "why": "That’s the finished size. The seams would make it smaller."
+       "why": "11 cm is the finished size. If you cut the cloth that wide, the seams make the coaster smaller."
       }
      ]
     },
@@ -3062,23 +3062,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Lay the squares together, pretty sides inside",
-       "why": "You sew on the wrong side."
+       "why": "The pretty sides are inside, because you sew on the wrong side."
       },
       {
        "t": "Sew around, and leave a gap",
-       "why": "You need the gap to turn it."
+       "why": "You need the gap later to turn the pincushion."
       },
       {
        "t": "Trim the corners",
-       "why": "Less cloth inside gives neat corners."
+       "why": "With less cloth inside, the corners look neat."
       },
       {
        "t": "Turn it through the gap",
-       "why": "Now the pretty sides are outside."
+       "why": "When you’ve turned it, the pretty sides are on the outside."
       },
       {
        "t": "Fill it, and close the gap with slip stitch",
-       "why": "The last stitches hide in the fold."
+       "why": "With slip stitch, the last stitches hide in the fold."
       }
      ]
     },
@@ -3091,22 +3091,22 @@ ICA.addUnit({
       [
        "The seam is open, but the cloth is fine",
        "Backstitch from the inside",
-       "Only the thread was broken."
+       "Only the thread is broken, so you just need to sew the seam again."
       ],
       [
        "The elbow has a hole",
        "A patch behind it, with running stitch",
-       "The cloth itself needs help."
+       "The cloth itself is broken, so it needs a patch to support it."
       ],
       [
        "A trouser leg has come down",
        "Fold it twice, and use slip stitch",
-       "The hem goes back to its place."
+       "You fold the hem back into its place and sew it so that the stitches hardly show."
       ],
       [
        "A coat won’t stay closed at the top",
        "A new button with a shank",
-       "The button needs strength and room."
+       "A coat button has to be strong, and it needs some room under it."
       ]
      ]
     },
@@ -3120,31 +3120,31 @@ ICA.addUnit({
       {
        "t": "I put the pretty sides together, facing each other.",
        "flag": false,
-       "why": "That’s right. They’ll be outside after you turn it."
+       "why": "The pretty sides will be on the outside after you turn the cushion."
       },
       " ",
       {
        "t": "I sewed all four sides completely closed.",
        "flag": true,
-       "why": "Without a gap, you can’t turn it or fill it."
+       "why": "If you don’t leave a gap, you can’t turn the cushion or fill it."
       },
       " ",
       {
        "t": "I used backstitch, because the seam has to hold.",
        "flag": false,
-       "why": "Good choice."
+       "why": "Backstitch is a good choice, because it makes a strong seam."
       },
       " ",
       {
        "t": "I didn’t secure the thread at the ends of the gap.",
        "flag": true,
-       "why": "The seam opens there when you turn the cushion."
+       "why": "The seam will open at the ends of the gap when you turn the cushion."
       },
       " ",
       {
        "t": "I trimmed the corners, but not the stitches.",
        "flag": false,
-       "why": "That makes good corners."
+       "why": "If you trim the cloth but not the stitches, you get good corners."
       }
      ]
     },
@@ -3161,22 +3161,22 @@ ICA.addUnit({
       {
        "t": "The stitches aren’t all the same length",
        "b": 0,
-       "why": "They hold, and that’s what counts."
+       "why": "The stitches hold, even if some are longer than others."
       },
       {
        "t": "One end of the seam has no knot",
        "b": 1,
-       "why": "It can come undone at the first wash."
+       "why": "Without a knot, the seam can come undone at the first wash."
       },
       {
        "t": "The thread is a slightly different blue",
        "b": 0,
-       "why": "It’s a visible repair now."
+       "why": "A slightly different blue is fine. You can call it a visible repair now."
       },
       {
        "t": "A hard knot rubs against the heel",
        "b": 1,
-       "why": "It would hurt when you walk. Move it to the outside or flatten it."
+       "why": "The knot would hurt when you walk. Move it to the outside or flatten it."
       }
      ]
     },
@@ -3188,20 +3188,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It makes the handle longer",
-       "why": "The length doesn’t change."
+       "why": "The handle is still the same length after you sew the square."
       },
       {
        "t": "It hides the hem of the bag",
-       "why": "It’s usually quite visible."
+       "why": "The square doesn’t hide anything. You can usually see it quite well."
       },
       {
        "t": "It keeps the cloth from getting dirty",
-       "why": "Stitches don’t stop dirt."
+       "why": "Stitches don’t keep dirt away."
       },
       {
        "t": "It spreads the weight over more stitches",
        "ok": true,
-       "why": "A single line would carry everything."
+       "why": "With only one line of stitches, that line would have to carry all the weight."
       }
      ]
     },
@@ -3275,20 +3275,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The point",
-     "why": "The point goes through the cloth."
+     "why": "The point is the end that goes through the cloth."
     },
     {
      "t": "The eye",
      "ok": true,
-     "why": "The thread passes through this small hole."
+     "why": "The eye is the small hole that the thread goes through."
     },
     {
      "t": "The shaft",
-     "why": "The shaft is the body of the needle."
+     "why": "The shaft is the long body of the needle."
     },
     {
      "t": "The thimble",
-     "why": "A thimble goes on your finger."
+     "why": "A thimble isn’t part of a needle. You wear it on your finger."
     }
    ]
   },
@@ -3301,19 +3301,19 @@ ICA.addUnit({
     {
      "t": "Cutting stitches that you want to remove",
      "ok": true,
-     "why": "Its forked tip slides under a stitch and cuts it."
+     "why": "You slide the forked tip under a stitch, and it cuts the thread."
     },
     {
      "t": "Making a small hole for a button",
-     "why": "A buttonhole needs stitches around it, too."
+     "why": "A hole for a button also needs stitches around it."
     },
     {
      "t": "Pressing a seam flat before sewing",
-     "why": "An iron or your fingernail does that."
+     "why": "You can press a seam flat with an iron or your fingernail."
     },
     {
      "t": "Holding two layers of cloth together while you sew",
-     "why": "Pins or clips do that."
+     "why": "To hold two layers together, you use pins or clips."
     }
    ]
   },
@@ -3325,20 +3325,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The needle was too thin",
-     "why": "The needle’s size doesn’t decide where the knot stops."
+     "why": "The size of the needle doesn’t decide where the knot stops."
     },
     {
      "t": "The thread was too dark",
-     "why": "Color has nothing to do with it."
+     "why": "Dark thread makes knots as well as light thread does."
     },
     {
      "t": "The thread was wrapped only three times",
-     "why": "Three wraps are fine."
+     "why": "Three wraps are enough for a quilter’s knot."
     },
     {
      "t": "You stopped pinching before the end",
      "ok": true,
-     "why": "The wraps closed as soon as your fingers let go."
+     "why": "When your fingers let go too early, the wraps close right there."
     }
    ]
   },
@@ -3350,20 +3350,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It is cheaper than a sharp one",
-     "why": "The price isn’t the reason."
+     "why": "Blunt needles aren’t chosen because of the price."
     },
     {
      "t": "It makes the wool warmer",
-     "why": "A needle doesn’t change the yarn."
+     "why": "A needle doesn’t make the yarn any warmer."
     },
     {
      "t": "It slides between the loops",
      "ok": true,
-     "why": "A sharp point could split the yarn."
+     "why": "A sharp point could split the yarn, but a blunt one pushes the loops aside."
     },
     {
      "t": "It cuts the yarn at the end",
-     "why": "You cut yarn with scissors."
+     "why": "You cut the yarn with scissors, not with the needle."
     }
    ]
   },
@@ -3375,20 +3375,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start with a bigger knot, and with much thicker thread",
-     "why": "The first knot did its job."
+     "why": "The first knot is still there, so it was big enough."
     },
     {
      "t": "Use a thread of a darker color",
-     "why": "Color doesn’t hold the end."
+     "why": "A darker color doesn’t help the thread to hold."
     },
     {
      "t": "Pass the needle through a loop twice, then repeat",
      "ok": true,
-     "why": "This locks the thread at the end."
+     "why": "When you go through the loop twice, you lock the thread at the end."
     },
     {
      "t": "Sew much longer stitches",
-     "why": "Long stitches are looser, not safer."
+     "why": "Long stitches are looser, so they aren’t any safer."
     }
    ]
   },
@@ -3401,19 +3401,19 @@ ICA.addUnit({
     {
      "t": "Use it double, and knot both ends",
      "ok": true,
-     "why": "Double thread is strong, and 50 cm is a good working length."
+     "why": "Double thread is strong. When you fold 1 meter in half, you get 50 cm, and that’s easy to work with."
     },
     {
      "t": "Use it single, so that it lasts longer",
-     "why": "A coat button needs more strength, and 1 m tangles."
+     "why": "A coat button needs stronger thread, and a single thread of 1 m tangles."
     },
     {
      "t": "Cut it into ten pieces, and tie them together",
-     "why": "Knots in the middle won’t pass through the cloth."
+     "why": "If you tie knots in the middle of the thread, they won’t go through the cloth."
     },
     {
      "t": "Use it double, without a knot",
-     "why": "The first stitches would slip out."
+     "why": "Without a knot, the first stitches would slip out."
     }
    ]
   },
@@ -3425,16 +3425,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "Backstitch",
-     "why": "Backstitch has no gaps on the front."
+     "why": "On the front, backstitch has no gaps."
     },
     {
      "t": "Slip stitch",
-     "why": "Slip stitch hides in the fold."
+     "why": "You can hardly see slip stitch, because it hides in the fold."
     },
     {
      "t": "Running stitch",
      "ok": true,
-     "why": "The thread goes down and up in one line."
+     "why": "The thread goes down and up along one line, so every stitch is followed by a gap."
     },
     {
      "t": "Blanket stitch",
@@ -3451,19 +3451,19 @@ ICA.addUnit({
     {
      "t": "Joining folds so that the thread hardly shows",
      "ok": true,
-     "why": "The thread travels inside the fold."
+     "why": "The thread goes along inside the fold, so you can hardly see it."
     },
     {
      "t": "Holding a heavy bag handle",
-     "why": "That job needs backstitch."
+     "why": "A heavy handle needs a stronger stitch, such as backstitch."
     },
     {
      "t": "Gathering cloth into small, even waves with one thread",
-     "why": "Running stitch does that."
+     "why": "To gather cloth, you use running stitch."
     },
     {
      "t": "Making a thick line of color",
-     "why": "You hardly see slip stitch at all."
+     "why": "You hardly see slip stitch at all, so it can’t make a thick line of color."
     }
    ]
   },
@@ -3475,20 +3475,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Farther ahead, after a gap",
-     "why": "That’s running stitch."
+     "why": "If you leave a gap, you’re making running stitch."
     },
     {
      "t": "Into the same hole that it came out of",
-     "why": "The stitch would disappear."
+     "why": "If the needle went back into the same hole, the stitch would disappear."
     },
     {
      "t": "On the other side of the cloth’s edge",
-     "why": "That’s closer to blanket stitch."
+     "why": "Going over the edge of the cloth is closer to blanket stitch."
     },
     {
      "t": "At the end of the last stitch",
      "ok": true,
-     "why": "Then the two stitches touch."
+     "why": "If the needle goes down there, the two stitches touch."
     }
    ]
   },
@@ -3500,20 +3500,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut the thread, and start again with a much thicker one",
-     "why": "The thread isn’t the problem."
+     "why": "The thread is fine, so you don’t need a thicker one."
     },
     {
      "t": "Smooth the seam with your fingers, and pull less",
      "ok": true,
-     "why": "The cloth relaxes along the thread."
+     "why": "When you smooth the seam, the cloth relaxes along the thread."
     },
     {
      "t": "Add blanket stitch on top of it",
-     "why": "More thread won’t make it flat."
+     "why": "More thread on top won’t make the cloth flat."
     },
     {
      "t": "Sew the next stitches at a slant",
-     "why": "Slanting steps would show."
+     "why": "If the stitches go across at a slant, people can see them."
     }
    ]
   },
@@ -3525,20 +3525,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Slip stitch from the outside, with one thread",
-     "why": "It hides well, but it’s weaker than backstitch."
+     "why": "Slip stitch hides well, but it’s weaker than backstitch."
     },
     {
      "t": "Long running stitches, because they’re quick",
-     "why": "The gaps would open under the weight."
+     "why": "The potatoes are heavy, so the gaps in the running stitch would open."
     },
     {
      "t": "Blanket stitch around the opening at the top",
-     "why": "That decorates the wrong place."
+     "why": "The side seam is open, but these stitches would only decorate the top."
     },
     {
      "t": "Backstitch inside, with double thread",
      "ok": true,
-     "why": "It’s the strong stitch, with the stronger thread."
+     "why": "Backstitch is the strong stitch, and double thread makes it even stronger."
     }
    ]
   },
@@ -3550,20 +3550,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Running stitch, to hold layers for a moment",
-     "why": "Running stitch has gaps on the front."
+     "why": "Running stitch has gaps on the front, and this line has none."
     },
     {
      "t": "Backstitch, to make a strong seam",
      "ok": true,
-     "why": "The overlap on the back gives it away."
+     "why": "You can recognize backstitch by the stitches that overlap on the back. It makes a strong seam."
     },
     {
      "t": "Slip stitch, to close a cushion",
-     "why": "You would hardly see any thread."
+     "why": "With slip stitch, you would hardly see any thread."
     },
     {
      "t": "Blanket stitch, to protect an edge",
-     "why": "It would have a line along an edge."
+     "why": "With blanket stitch, there would be a line along an edge."
     }
    ]
   },
@@ -3575,20 +3575,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A spare button inside a shirt",
-     "why": "That’s just a spare button."
+     "why": "A button inside a shirt is just a spare one."
     },
     {
      "t": "The knot at the start of the thread",
-     "why": "The shank is under the button."
+     "why": "The shank isn’t at the start of the thread. You find it under the button."
     },
     {
      "t": "A small stem of thread under a button",
      "ok": true,
-     "why": "It leaves room for the other layer of cloth."
+     "why": "The shank leaves room under the button for the other layer of cloth."
     },
     {
      "t": "A tool that pulls thread through the eye",
-     "why": "That’s a needle threader."
+     "why": "The tool that pulls thread through the eye is called a needle threader."
     }
    ]
   },
@@ -3601,19 +3601,19 @@ ICA.addUnit({
     {
      "t": "On the inside, along the old line",
      "ok": true,
-     "why": "The new stitches are hidden there."
+     "why": "If you sew on the inside, nobody sees the new stitches."
     },
     {
      "t": "On the outside, next to the old line",
-     "why": "The seam would move, and the stitches would show."
+     "why": "If you sew next to the old line, the seam moves, and people see the stitches."
     },
     {
      "t": "On the outside, across the split",
-     "why": "That would make a bump."
+     "why": "Stitches across the split would make a bump."
     },
     {
      "t": "On a new line, 3 cm away",
-     "why": "The garment would become smaller."
+     "why": "If you move the seam by 3 cm, the garment gets smaller."
     }
    ]
   },
@@ -3625,20 +3625,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It keeps the button from breaking under the needle",
-     "why": "Buttons don’t break from sewing."
+     "why": "Buttons don’t break when you sew them on."
     },
     {
      "t": "It shows where the holes are",
-     "why": "You can see the holes from above."
+     "why": "You don’t need a toothpick to find the holes. You can see them from above."
     },
     {
      "t": "It makes the thread stronger",
-     "why": "The thread stays the same."
+     "why": "The toothpick doesn’t make the thread stronger."
     },
     {
      "t": "It leaves loose thread for the shank",
      "ok": true,
-     "why": "When you take it out, the thread can be wrapped."
+     "why": "When you take out the toothpick, the thread is loose, so you can wrap it."
     }
    ]
   },
@@ -3650,20 +3650,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The full width of the needle’s shaft, plus 1 cm",
-     "why": "That would be very visible."
+     "why": "If you catch that much cloth, everybody will see the stitch."
     },
     {
      "t": "One or two threads",
      "ok": true,
-     "why": "A tiny catch holds, and it hardly shows."
+     "why": "One or two threads are enough to hold the hem, and the stitch hardly shows."
     },
     {
      "t": "Half of a centimeter",
-     "why": "You would see a row of dots."
+     "why": "If you catch half a centimeter each time, you see a row of dots on the outside."
     },
     {
      "t": "Nothing at all",
-     "why": "Then the hem would fall down."
+     "why": "If the stitches don’t catch the outside cloth, the hem falls down."
     }
    ]
   },
@@ -3675,20 +3675,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Use slip stitch along the same 4 cm",
-     "why": "It’s weaker, and just as short."
+     "why": "Slip stitch is weaker, and the line would still be too short."
     },
     {
      "t": "Sew a second line on top of the first one",
-     "why": "The weak place is beside it."
+     "why": "The weak place is beside your stitches, so a second line on top doesn’t help."
     },
     {
      "t": "Overlap the old stitches at both ends",
      "ok": true,
-     "why": "The overlap locks the loose ends of the old thread."
+     "why": "When your line overlaps the old stitches, it locks the loose ends of the old thread."
     },
     {
      "t": "Glue the edges first, and then sew the same line",
-     "why": "Glue makes the seam stiff."
+     "why": "Glue makes the seam stiff, and the line would still be too short."
     }
    ]
   },
@@ -3701,19 +3701,19 @@ ICA.addUnit({
     {
      "t": "The coat needs a higher shank",
      "ok": true,
-     "why": "More cloth has to fit under its button."
+     "why": "The cloth of the coat is thicker, so its button needs more room."
     },
     {
      "t": "The shirt needs a higher shank",
-     "why": "Thin cloth needs only a little room."
+     "why": "The cloth of the shirt is thin, so its button needs only a little room."
     },
     {
      "t": "The coat needs single thread",
-     "why": "A coat button needs stronger thread."
+     "why": "A coat button gets pulled a lot, so it needs stronger thread."
     },
     {
      "t": "Nothing, because all buttons are sewn in the same way",
-     "why": "The thickness of the cloth changes the shank."
+     "why": "Look at the cloth. The thicker it is, the higher the shank has to be."
     }
    ]
   },
@@ -3725,20 +3725,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Mending only the parts that people can see",
-     "why": "Any part can be mended this way."
+     "why": "You can mend any part of a garment this way."
     },
     {
      "t": "Letting a repair show, and enjoying it",
      "ok": true,
-     "why": "The repair becomes part of the design."
+     "why": "You don’t try to hide the repair. It becomes part of the design."
     },
     {
      "t": "Mending in bright light",
-     "why": "Light helps, but it isn’t the meaning."
+     "why": "Bright light helps you to sew, but *visible mending* means something else."
     },
     {
      "t": "Wearing clothes with holes",
-     "why": "The holes are repaired."
+     "why": "In visible mending, you do repair the holes."
     }
    ]
   },
@@ -3750,20 +3750,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A ready-made patch that you iron on",
-     "why": "That’s a patch with glue."
+     "why": "The patch that you iron on is held by glue, and nothing is woven."
     },
     {
      "t": "A cut that opens a seam",
-     "why": "That’s the opposite of a repair."
+     "why": "A cut makes damage, but a darn repairs it."
     },
     {
      "t": "Threads that cross a hole, over and under each other",
      "ok": true,
-     "why": "It’s a small piece of weaving."
+     "why": "A woven darn is like a small piece of weaving that fills the hole."
     },
     {
      "t": "A line of blanket stitch that goes all around a hole",
-     "why": "That holds an edge, but the hole stays open."
+     "why": "Blanket stitch can hold the edge of a hole, but the hole stays open."
     }
    ]
   },
@@ -3776,15 +3776,15 @@ ICA.addUnit({
     {
      "t": "So that the stitches go into strong cloth",
      "ok": true,
-     "why": "Weak cloth tears again along the stitches."
+     "why": "If you sew into weak cloth, it tears again along the stitches."
     },
     {
      "t": "So that the garment becomes warmer in the winter",
-     "why": "Warmth isn’t the reason."
+     "why": "A larger patch isn’t there to keep you warm."
     },
     {
      "t": "So that you need less thread",
-     "why": "A bigger patch needs more thread."
+     "why": "A bigger patch needs more thread, not less."
     },
     {
      "t": "So that the hole can grow freely",
@@ -3800,20 +3800,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both come from the same country",
-     "why": "Sashiko is known in Japan, and kantha in Bengal."
+     "why": "Sashiko is known in Japan, and kantha is known in Bengal."
     },
     {
      "t": "Both use only white cloth",
-     "why": "Both can use many colors."
+     "why": "You can find many colors in both of them."
     },
     {
      "t": "Both are woven on a loom",
-     "why": "They’re sewn with a needle."
+     "why": "Both are sewn with a needle, not woven."
     },
     {
      "t": "Both use running stitch through layers of cloth",
      "ok": true,
-     "why": "The same small stitch holds the layers."
+     "why": "In both traditions, small running stitches hold the layers together."
     }
    ]
   },
@@ -3825,20 +3825,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The darn will be too strong",
-     "why": "It will be weaker."
+     "why": "A darn like this is weaker, not stronger."
     },
     {
      "t": "The rows slide together, and nothing locks",
      "ok": true,
-     "why": "Each row has to do the opposite."
+     "why": "In each row, the yarn has to go over the lines that the last row went under. If it doesn’t, the rows slide together."
     },
     {
      "t": "The yarn will change its color",
-     "why": "The path of the yarn doesn’t change its color."
+     "why": "The yarn keeps its color, whichever way you weave it."
     },
     {
      "t": "There’s no problem, as long as the yarn is thick enough",
-     "why": "Thick yarn slides in the same way."
+     "why": "Thick yarn slides together in the same way."
     }
    ]
   },
@@ -3850,20 +3850,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“It’s an old European stitch.”",
-     "why": "That isn’t where you learned this style."
+     "why": "You learned this style from a book about sashiko, and sashiko isn’t European."
     },
     {
      "t": "“I invented it last week.”",
-     "why": "You learned it from a tradition."
+     "why": "You didn’t invent it. You learned it from a tradition."
     },
     {
      "t": "“This is real antique boro.”",
-     "why": "Your new repair isn’t antique boro."
+     "why": "Your repair is new, so you can’t call it antique boro."
     },
     {
      "t": "“It’s inspired by sashiko, from Japan.”",
      "ok": true,
-     "why": "You name the tradition, and you don’t claim too much."
+     "why": "This answer names the tradition, and it doesn’t claim too much."
     }
    ]
   },
@@ -3875,7 +3875,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "They cut the thread",
-     "why": "Scissors or a small blade do that."
+     "why": "You cut the thread with scissors or with a small blade."
     },
     {
      "t": "They hold the spool",
@@ -3883,12 +3883,12 @@ ICA.addUnit({
     },
     {
      "t": "They light up the cloth",
-     "why": "That’s the lamp."
+     "why": "The lamp gives you light when you sew."
     },
     {
      "t": "They move the cloth forward",
      "ok": true,
-     "why": "These small teeth carry it, one stitch at a time."
+     "why": "The feed dogs are small teeth that carry the cloth along, one stitch at a time."
     }
    ]
   },
@@ -3901,19 +3901,19 @@ ICA.addUnit({
     {
      "t": "The space between the seam and the edge of the cloth",
      "ok": true,
-     "why": "It keeps the seam from pulling out."
+     "why": "This space is there so that the seam doesn’t pull out."
     },
     {
      "t": "The price of a pattern",
-     "why": "It has nothing to do with money."
+     "why": "The seam allowance has nothing to do with money."
     },
     {
      "t": "The number of stitches that fit in one centimeter of cloth",
-     "why": "That’s the stitch length."
+     "why": "The number of stitches in a centimeter depends on the stitch length."
     },
     {
      "t": "The time that a seam needs",
-     "why": "It’s a measure of space."
+     "why": "The seam allowance is a space that you can measure, not a time."
     }
    ]
   },
@@ -3925,20 +3925,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Press the pedal halfway",
-     "why": "The needle would move."
+     "why": "If you press the pedal, the needle moves."
     },
     {
      "t": "Switch the machine off",
      "ok": true,
-     "why": "Then it can’t start while your fingers are there."
+     "why": "When the machine is off, it can’t start while your fingers are near the needle."
     },
     {
      "t": "Take out the feed dogs",
-     "why": "They stay in the machine."
+     "why": "The feed dogs stay in the machine when you change the needle."
     },
     {
      "t": "Wind a full bobbin",
-     "why": "That can wait."
+     "why": "The bobbin can wait until later."
     }
    ]
   },
@@ -3950,20 +3950,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Exactly on the edge of the cloth",
-     "why": "The cloth would fray away from the seam."
+     "why": "If you sew right on the edge, the cloth frays away from the seam."
     },
     {
      "t": "1.5 cm outside the paper",
-     "why": "It’s already included, so don’t add it again."
+     "why": "The seam allowance is already included, so don’t add it again."
     },
     {
      "t": "1.5 cm inside the edge",
      "ok": true,
-     "why": "The seam lies inside the cut edge."
+     "why": "The allowance is already part of the piece, so you sew 1.5 cm in from the cut edge."
     },
     {
      "t": "In the middle of the piece",
-     "why": "The piece would become much too small."
+     "why": "If you sew in the middle, the piece becomes much too small."
     }
    ]
   },
@@ -3975,20 +3975,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The thread was too thin",
-     "why": "Thin thread would break before the needle."
+     "why": "If the thread were too thin, it would break before the needle did."
     },
     {
      "t": "The foot was lowered too early",
-     "why": "The foot should be down."
+     "why": "The foot should be down when you sew."
     },
     {
      "t": "The bobbin was almost empty",
-     "why": "The seam would just miss its lower thread."
+     "why": "With an empty bobbin, the seam has no lower thread, but the needle doesn’t break."
     },
     {
      "t": "The needle hit a pin",
      "ok": true,
-     "why": "Take each pin out before it reaches the foot."
+     "why": "A needle can break when it hits a pin. Take each pin out before it reaches the foot."
     }
    ]
   },
@@ -4001,19 +4001,19 @@ ICA.addUnit({
     {
      "t": "Cloth stretches more in some directions than in others",
      "ok": true,
-     "why": "The arrow keeps the strong direction straight."
+     "why": "If you follow the arrow, the strong direction of the cloth stays straight."
     },
     {
      "t": "The thread was longer than the seam",
-     "why": "You cut the extra thread off."
+     "why": "You cut off the extra thread at the end, so it can’t twist the bag."
     },
     {
      "t": "The pattern had too many notches",
-     "why": "Notches only show where edges meet."
+     "why": "Notches only show you where two edges meet."
     },
     {
      "t": "The bag was sewn by a machine",
-     "why": "A bag sewn by hand would twist in the same way."
+     "why": "If you sewed the bag by hand, it would twist in the same way."
     }
    ]
   },
@@ -4026,19 +4026,19 @@ ICA.addUnit({
     {
      "t": "Inside, facing each other",
      "ok": true,
-     "why": "After you turn it, they’re on the outside."
+     "why": "When you turn the cushion, the pretty sides come to the outside."
     },
     {
      "t": "Outside, so that you can see them",
-     "why": "Then the raw edges stay visible."
+     "why": "If the pretty sides are outside, everybody can see the raw edges later."
     },
     {
      "t": "One inside, and one outside",
-     "why": "One side would be wrong at the end."
+     "why": "If one pretty side is outside, one side of the finished cushion is wrong."
     },
     {
      "t": "It makes no difference",
-     "why": "You would see the seam edges."
+     "why": "It does make a difference, because you might see the seam edges on the finished cushion."
     }
    ]
   },
@@ -4050,20 +4050,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To save thread",
-     "why": "A few centimeters save very little."
+     "why": "A gap of a few centimeters saves very little thread."
     },
     {
      "t": "To let the pins breathe",
-     "why": "Pins don’t need air."
+     "why": "Pins don’t need any air."
     },
     {
      "t": "To turn it and fill it",
      "ok": true,
-     "why": "You close the gap at the end."
+     "why": "You turn and fill the pincushion through the gap, and then you close it."
     },
     {
      "t": "To hang it on a wall",
-     "why": "You could add a loop for that."
+     "why": "If you want to hang it up, you can add a loop."
     }
    ]
   },
@@ -4075,20 +4075,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "14 cm",
-     "why": "The seams would make it 12 cm wide."
+     "why": "14 cm is the finished width. After you sew the seams, the pocket would be only 12 cm wide."
     },
     {
      "t": "15 cm",
-     "why": "You added only one side."
+     "why": "You added the seam allowance on only one side."
     },
     {
      "t": "18 cm",
-     "why": "That’s 2 cm for each side."
+     "why": "You added 2 cm for each side, but the seam allowance is only 1 cm."
     },
     {
      "t": "16 cm",
      "ok": true,
-     "why": "14 + 1 + 1 = 16 cm."
+     "why": "Add 1 cm on both sides: 14 + 1 + 1 = 16 cm."
     }
    ]
   },
@@ -4100,20 +4100,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Is this color popular this year?",
-     "why": "It won’t help you to choose a stitch."
+     "why": "The answer to this question won’t help you to choose a repair."
     },
     {
      "t": "Is the thread broken, or the cloth?",
      "ok": true,
-     "why": "A broken seam needs stitches, and broken cloth needs a patch or a darn."
+     "why": "If only the thread is broken, you need new stitches. If the cloth is broken, you need a patch or a darn."
     },
     {
      "t": "How much did it cost when it was new?",
-     "why": "You can love cheap clothes, too."
+     "why": "The price doesn’t tell you how to repair it, and you can love cheap clothes too."
     },
     {
      "t": "Which hand do I use to write?",
-     "why": "Both hands can do every repair."
+     "why": "You can do every repair with either hand."
     }
    ]
   },
@@ -4125,20 +4125,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "31 cm",
-     "why": "You added the seam, but not the hem."
+     "why": "You added the bottom seam, but you forgot the hem."
     },
     {
      "t": "33 cm",
-     "why": "You added the hem, but not the bottom seam."
+     "why": "You added the hem, but you forgot the bottom seam."
     },
     {
      "t": "34 cm",
      "ok": true,
-     "why": "30 + 1 + 1 + 2 = 34 cm."
+     "why": "Add the bottom seam and both folds of the hem: 30 + 1 + 1 + 2 = 34 cm."
     },
     {
      "t": "36 cm",
-     "why": "You counted the hem twice, or added too much."
+     "why": "You may have counted part of the hem twice, or added too much somewhere."
     }
    ]
   },
@@ -4151,19 +4151,19 @@ ICA.addUnit({
     {
      "t": "Make one small thing that you can finish in an evening",
      "ok": true,
-     "why": "A finished thing teaches you more, and it feels good."
+     "why": "You learn more from something that you’ve finished, and it feels good."
     },
     {
      "t": "Buy more tools before you begin",
-     "why": "Your small kit is enough."
+     "why": "You already have a small kit, and it’s enough."
     },
     {
      "t": "Wait until your stitches are perfect",
-     "why": "They get better only when you sew."
+     "why": "Your stitches get better only when you sew."
     },
     {
      "t": "Start three big projects, and work on them at the same time",
-     "why": "That makes finishing harder."
+     "why": "With three big projects, it’s even harder to finish one."
     }
    ]
   }
@@ -4177,20 +4177,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It winds thread back onto a spool",
-     "why": "A machine or your hand does that."
+     "why": "You wind thread onto a spool with a machine or by hand."
     },
     {
      "t": "It ties the knot at the end",
-     "why": "You make that knot with your fingers."
+     "why": "You make the knot at the end with your fingers."
     },
     {
      "t": "It pulls the thread through the eye",
      "ok": true,
-     "why": "The thin wire goes through first, and brings the thread back."
+     "why": "The thin wire goes through the eye first and then pulls the thread back with it."
     },
     {
      "t": "It sharpens the point of an old needle",
-     "why": "Its wire is far too soft."
+     "why": "The wire of a needle threader is far too soft to sharpen anything."
     }
    ]
   },
@@ -4203,15 +4203,15 @@ ICA.addUnit({
     {
      "t": "Cut a shorter piece of thread",
      "ok": true,
-     "why": "About an arm’s length tangles much less."
+     "why": "A piece of thread as long as your arm tangles much less."
     },
     {
      "t": "Sew faster, before it can tangle",
-     "why": "Speed makes more tangles."
+     "why": "The thread tangles even more when you sew fast."
     },
     {
      "t": "Choose a needle with a larger eye",
-     "why": "The length of the thread matters more here."
+     "why": "A larger eye doesn’t help much. The thread is probably too long."
     },
     {
      "t": "Tie two more knots in the thread",
@@ -4227,20 +4227,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Running stitch",
-     "why": "It makes a line of gaps and stitches, away from the edge."
+     "why": "Running stitch makes a line of stitches and gaps, away from the edge."
     },
     {
      "t": "Slip stitch",
-     "why": "It hides inside a fold."
+     "why": "Slip stitch hides inside a fold."
     },
     {
      "t": "Backstitch",
-     "why": "It makes an unbroken line inside the cloth."
+     "why": "Backstitch makes a line without gaps, but it’s inside the cloth and not along the edge."
     },
     {
      "t": "Blanket stitch",
      "ok": true,
-     "why": "Its loops lie along the edge."
+     "why": "The loops of blanket stitch lie along the edge of the cloth."
     }
    ]
   },
@@ -4252,20 +4252,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Backstitch needs two needles",
-     "why": "One needle is enough."
+     "why": "You need only one needle for backstitch."
     },
     {
      "t": "It uses much more thread than the length of the seam",
      "ok": true,
-     "why": "The thread goes forward and back, and you need about 12 cm for the last knot."
+     "why": "In backstitch, the thread goes forward and back. You also need about 12 cm for the last knot."
     },
     {
      "t": "Short thread can’t go through the eye",
-     "why": "It can. You just run out of it."
+     "why": "Short thread does go through the eye, but it runs out too soon."
     },
     {
      "t": "Backstitch works only on long seams",
-     "why": "It works at any length."
+     "why": "You can use backstitch on a seam of any length."
     }
    ]
   },
@@ -4277,20 +4277,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut the thread close to the button",
-     "why": "The shank would have no wrap and no knot."
+     "why": "If you cut the thread now, there’s no wrapped shank and no knot."
     },
     {
      "t": "Pull the thread until the button lies completely flat",
-     "why": "Then the room under it is gone."
+     "why": "If you pull the button flat, there’s no room left under it."
     },
     {
      "t": "Lift the button, and wrap the thread under it",
      "ok": true,
-     "why": "The loose thread becomes a firm stem."
+     "why": "When you wrap the loose thread, it becomes a firm stem under the button."
     },
     {
      "t": "Sew through the four holes with a new thread",
-     "why": "The holes already have enough thread."
+     "why": "There’s already enough thread in the holes."
     }
    ]
   },
@@ -4303,19 +4303,19 @@ ICA.addUnit({
     {
      "t": "Backstitch the seam, and patch or darn the tear",
      "ok": true,
-     "why": "Broken thread and broken cloth need different repairs."
+     "why": "In the seam, only the thread is broken. Beside it, the cloth is broken too, so it needs a different repair."
     },
     {
      "t": "Backstitch across both, with the thread as tight as possible",
-     "why": "It would pull the torn cloth further."
+     "why": "Tight backstitch would pull the torn cloth even further apart."
     },
     {
      "t": "Slip stitch for both, from the outside",
-     "why": "It’s too weak for the seam, and it doesn’t fill the tear."
+     "why": "Slip stitch is too weak for the seam, and it doesn’t fill the tear."
     },
     {
      "t": "A new hem over the whole place",
-     "why": "A hem finishes an edge."
+     "why": "A hem is for finishing an edge, not for closing a split."
     }
    ]
   },
@@ -4327,20 +4327,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Blanket stitch",
-     "why": "It’s mostly used along an edge."
+     "why": "Blanket stitch is mostly used along an edge."
     },
     {
      "t": "Backstitch",
-     "why": "It’s strong, but it isn’t the typical stitch here."
+     "why": "Backstitch is strong, but it isn’t the typical stitch of sashiko and kantha."
     },
     {
      "t": "Slip stitch",
-     "why": "It would hide, and here the lines are visible."
+     "why": "Slip stitch hides, but in sashiko and kantha you can see the lines."
     },
     {
      "t": "Running stitch",
      "ok": true,
-     "why": "Rows of it go through all the layers."
+     "why": "Rows of running stitch go through all the layers."
     }
    ]
   },
@@ -4352,20 +4352,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Exactly on the edge of the hole",
-     "why": "The weak edge would tear."
+     "why": "The cloth at the edge is weak and would tear."
     },
     {
      "t": "In healthy cloth, a little away from the hole",
      "ok": true,
-     "why": "Strong cloth can hold the new threads."
+     "why": "The cloth a little away from the hole is strong, so it can hold the new threads."
     },
     {
      "t": "Through a big knot, right in the center of the hole",
-     "why": "There’s nothing to hold a knot."
+     "why": "In the center of the hole, there’s no cloth to hold a knot."
     },
     {
      "t": "On the other side of the garment",
-     "why": "That would sew the sock shut."
+     "why": "If you did this with a sock, you’d sew it shut."
     }
    ]
   },
@@ -4377,20 +4377,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The spool on top",
-     "why": "It gives the upper thread."
+     "why": "The spool on top gives the upper thread."
     },
     {
      "t": "The handwheel",
-     "why": "It moves the needle."
+     "why": "The handwheel moves the needle."
     },
     {
      "t": "The bobbin",
      "ok": true,
-     "why": "This small spool is under the plate."
+     "why": "The bobbin is the small spool under the plate."
     },
     {
      "t": "The presser foot",
-     "why": "It holds the cloth flat."
+     "why": "The presser foot holds the cloth flat."
     }
    ]
   },
@@ -4403,19 +4403,19 @@ ICA.addUnit({
     {
      "t": "34 cm",
      "ok": true,
-     "why": "Unfolded, it’s 36 cm. One seam on each side takes 1 cm: 36 − 2 = 34."
+     "why": "When you unfold the piece, it’s 36 cm wide. The seams take 1 cm on each side: 36 − 2 = 34."
     },
     {
      "t": "36 cm",
-     "why": "That’s the unfolded cloth, before you sew."
+     "why": "36 cm is the width of the unfolded cloth before you sew it."
     },
     {
      "t": "18 cm",
-     "why": "That’s only half of the piece."
+     "why": "18 cm is only half of the piece."
     },
     {
      "t": "17 cm",
-     "why": "You took away the seam, but forgot the other half."
+     "why": "You took away the seam, but you forgot the other half of the piece."
     }
    ]
   },
@@ -4427,20 +4427,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "So that the cushion becomes round",
-     "why": "The corners stay square."
+     "why": "The cushion still has square corners after you cut the cloth."
     },
     {
      "t": "So that the filling can move",
-     "why": "The filling doesn’t need the corners cut."
+     "why": "The filling can move without this."
     },
     {
      "t": "So that the thread is easier to remove at the end",
-     "why": "You want the thread to stay."
+     "why": "The thread should stay in the cushion, so you don’t need to remove it."
     },
     {
      "t": "So that there’s less cloth inside each corner",
      "ok": true,
-     "why": "Then the corners turn out neatly."
+     "why": "With less cloth inside, the corners look neat when you turn the cushion."
     }
    ]
   },
@@ -4456,12 +4456,12 @@ ICA.addUnit({
     },
     {
      "t": "42 × 42 cm",
-     "why": "That’s enough for one side in each direction."
+     "why": "You added enough for the hem on only one side in each direction."
     },
     {
      "t": "44 × 44 cm",
      "ok": true,
-     "why": "Each hem takes 2 cm, and there are two in each direction: 40 + 4."
+     "why": "Each hem takes 2 cm, and there are two hems in each direction: 40 + 4 = 44 cm."
     },
     {
      "t": "48 × 48 cm",

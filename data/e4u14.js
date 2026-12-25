@@ -90,52 +90,52 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u14-l1-x1", type:"number", q:"Use the rice table in the lesson. The government sets a **price ceiling of 0.80** a kilogram. How many tonnes is the shortage?", answer:80, tol:0, unit:"tonnes", why:"At 0.80, buyers want 140 tonnes and sellers offer 60. The shortage is 140 − 60 = 80 tonnes. A lower ceiling makes the shortage bigger, because it raises the quantity demanded and cuts the quantity supplied at the same time.", wrongs:[
-      {v:40, tol:0, why:"40 tonnes is the shortage at a ceiling of 1.00. At 0.80 the gap is wider."},
-      {v:60, tol:0, why:"60 tonnes is what sellers offer at 0.80, not the gap between buyers and sellers."},
-      {v:140, tol:0, why:"140 tonnes is what buyers want at 0.80. Subtract what sellers offer."}
+    {id:"e4u14-l1-x1", type:"number", q:"Use the rice table in the lesson. The government sets a **price ceiling of 0.80** a kilogram. How many tonnes is the shortage?", answer:80, tol:0, unit:"tonnes", why:"At 0.80, buyers want 140 tonnes and sellers offer 60, so the shortage is 140 − 60 = 80 tonnes. A lower ceiling makes the shortage bigger, because buyers want more and sellers offer less at the same time.", wrongs:[
+      {v:40, tol:0, why:"A shortage of 40 tonnes is what you get with a ceiling of 1.00. At 0.80 the gap is wider."},
+      {v:60, tol:0, why:"Sellers offer 60 tonnes at 0.80. The shortage is the gap between that amount and what buyers want."},
+      {v:140, tol:0, why:"Buyers want 140 tonnes at 0.80. To find the shortage, subtract what sellers offer."}
     ]},
     {id:"e4u14-l1-x2", type:"sort", q:"Each event hits one market. Does it shift **demand** or **supply** in that market?", buckets:["Shifts demand","Shifts supply"], items:[
-      {t:"Floods destroy part of the wheat harvest (market: wheat)", b:1, why:"Weather changes how much sellers can offer at each price."},
-      {t:"Incomes rise in a large country that eats more meat as it gets richer (market: meat)", b:0, why:"Income changes how much buyers want at each price."},
-      {t:"A cheaper way to make batteries is invented (market: batteries)", b:1, why:"Lower production costs let sellers offer more at each price."},
-      {t:"The price of tea rises (market: coffee, a substitute)", b:0, why:"A more expensive substitute makes buyers want more coffee at every coffee price."},
-      {t:"A new tax is charged to every seller per liter of fuel (market: fuel)", b:1, why:"A tax on sellers raises their cost of supplying each liter, shifting supply."},
-      {t:"Tourists stop visiting after a travel warning (market: hotel rooms)", b:0, why:"Fewer would-be buyers shift demand for rooms to the left."}
+      {t:"Floods destroy part of the wheat harvest (market: wheat)", b:1, why:"Floods and other bad weather change how much wheat sellers can offer at each price."},
+      {t:"Incomes rise in a large country that eats more meat as it gets richer (market: meat)", b:0, why:"When people’s incomes rise, they want to buy more meat at each price."},
+      {t:"A cheaper way to make batteries is invented (market: batteries)", b:1, why:"If batteries cost less to make, sellers can offer more of them at each price."},
+      {t:"The price of tea rises (market: coffee, a substitute)", b:0, why:"When tea gets more expensive, some tea drinkers switch, so people want more coffee at every coffee price."},
+      {t:"A new tax is charged to every seller per liter of fuel (market: fuel)", b:1, why:"The tax makes each liter more expensive to supply, so sellers offer less fuel at each price."},
+      {t:"Tourists stop visiting after a travel warning (market: hotel rooms)", b:0, why:"With fewer tourists, fewer people want hotel rooms at each price, so the demand curve shifts to the left."}
     ]},
     {id:"e4u14-l1-x3", type:"mcq", q:"A country’s newspapers write: “Higher bread prices reduced demand for bread.” What is the most precise correction?", options:[
-      {t:"Higher prices reduced the **quantity demanded**, not demand", ok:true, why:"Right: a movement along the demand curve, not a shift of it. The good’s own price moves you along the curve. “Demand fell” would mean the curve itself moved for some other reason, such as lower incomes."},
-      {t:"Higher prices increased demand, because people expect prices to rise further", why:"Expectations can shift demand, but nothing in the sentence suggests that, and it contradicts the law of demand as stated."},
-      {t:"Prices cannot affect demand at all; only incomes can", why:"Prices do affect how much people buy. The point is the vocabulary: a price change moves you along the curve."},
-      {t:"The sentence is correct as written", why:"It mixes up a movement along the curve with a shift of the curve, the most common mistake in reading markets."}
+      {t:"Higher prices reduced the **quantity demanded**, not demand", ok:true, why:"When bread itself gets more expensive, buyers move along the demand curve and the curve stays where it is. “Demand fell” would mean that the curve itself moved for some other reason, such as lower incomes."},
+      {t:"Higher prices increased demand, because people expect prices to rise further", why:"Expectations can shift demand, but the newspapers don’t mention any. This answer also goes against the law of demand, because it says that people want more when the price is higher."},
+      {t:"Prices cannot affect demand at all; only incomes can", why:"Prices do affect how much people buy. The problem is the wording: a price change moves you along the demand curve."},
+      {t:"The sentence is correct as written", why:"The sentence mixes up a movement along the curve with a shift of the curve. Many people make this mistake when they read about markets."}
     ]},
-    {id:"e4u14-l1-x4", type:"number", q:"Practice figures: a government raises the price of subsidized cooking gas by 25%. Households cut their use by 5%. What is the **price elasticity of demand**? (Ignore the minus sign.)", answer:0.2, tol:0.005, unit:"", why:"Elasticity = percentage change in quantity ÷ percentage change in price = 5 ÷ 25 = **0.2**. Demand is very inelastic: households keep cooking, so the price rise mostly raises their spending rather than cutting their use.", wrongs:[
+    {id:"e4u14-l1-x4", type:"number", q:"Practice figures: a government raises the price of subsidized cooking gas by 25%. Households cut their use by 5%. What is the **price elasticity of demand**? (Ignore the minus sign.)", answer:0.2, tol:0.005, unit:"", why:"Elasticity = percentage change in quantity ÷ percentage change in price = 5 ÷ 25 = **0.2**. Demand is very inelastic. Households still have to cook, so they use only a little less gas and mostly end up spending more.", wrongs:[
       {v:5, tol:0, why:"You divided the price change by the quantity change (25 ÷ 5). Put the quantity change on top."},
-      {v:20, tol:0, why:"20 is the difference between the two percentages, not their ratio."},
-      {v:0.05, tol:0.001, why:"0.05 is the 5% change in quantity written as a decimal. Divide it by the 25% change in price."}
+      {v:20, tol:0, why:"You subtracted one percentage from the other. Elasticity is a ratio, so divide them."},
+      {v:0.05, tol:0.001, why:"You wrote the 5% change in quantity as a decimal. You still need to divide it by the 25% change in price."}
     ]},
     {id:"e4u14-l1-x5", type:"mcq", q:"Two goods face the same new tax per unit. In both markets, sellers find it hard to change output quickly. For good A, buyers have many close substitutes; for good B, they have almost none. Who bears most of each tax?", options:[
-      {t:"Sellers bear most of the tax on A; buyers bear most of the tax on B", ok:true, why:"Right. The side that can walk away more easily pays less. A’s buyers can switch, so sellers absorb the tax; B’s buyers can’t, so the price they pay rises by most of the tax."},
-      {t:"Whoever pays the money to the government bears it in both cases", why:"Who hands over the money doesn’t decide the burden. Incidence depends on how easily each side can respond."},
-      {t:"Buyers bear most of both taxes, because taxes are always passed on", why:"Taxes are passed on fully only when buyers can’t respond at all. With good substitutes, buyers switch instead."},
-      {t:"The burden is always split 50–50", why:"An even split happens only when both sides respond equally, which is a special case."}
+      {t:"Sellers bear most of the tax on A; buyers bear most of the tax on B", ok:true, why:"The side that can walk away more easily pays less. A’s buyers can switch to something else, so sellers absorb the tax. B’s buyers can’t, so the price they pay rises by most of the tax."},
+      {t:"Whoever pays the money to the government bears it in both cases", why:"The person who hands the money to the government doesn’t always bear the tax. The burden depends on how easily buyers and sellers can each respond."},
+      {t:"Buyers bear most of both taxes, because taxes are always passed on", why:"A tax is passed on fully only when buyers can’t respond at all. If there are good substitutes, buyers switch to those instead."},
+      {t:"The burden is always split 50–50", why:"The tax is split evenly only when buyers and sellers respond equally, and that’s a special case."}
     ]},
     {id:"e4u14-l1-x6", type:"match", q:"Match each policy with its most likely side effect in the simple supply-and-demand model.", pairs:[
-      ["A rent cap set below the market rent","A shortage of rental housing","Buyers want more, sellers offer less at the capped price."],
-      ["A guaranteed grain price set above the market price","A surplus that the state must buy or store","Farmers grow more and buyers buy less at the floor."],
-      ["A per-unit tax on fuel","Higher prices paid, lower prices kept, fewer liters sold","The tax drives a wedge between buyers and sellers."],
-      ["A per-unit subsidy on fertilizer","Lower prices paid, more fertilizer used, a budget cost","The subsidy is a tax in reverse."]
+      ["A rent cap set below the market rent","A shortage of rental housing","At the capped rent, more people want a home but landlords offer fewer."],
+      ["A guaranteed grain price set above the market price","A surplus that the state must buy or store","At the guaranteed price, farmers grow more grain and buyers buy less, so some of it is left over."],
+      ["A per-unit tax on fuel","Higher prices paid, lower prices kept, fewer liters sold","The tax drives a wedge between the price buyers pay and the price sellers keep."],
+      ["A per-unit subsidy on fertilizer","Lower prices paid, more fertilizer used, a budget cost","A subsidy works like a tax in reverse. It costs the government money."]
     ]},
     {id:"e4u14-l1-x7", type:"spot", q:"A student’s summary of the debates. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Hayek argued in 1945 that prices pass on information that no single planner could gather.", flag:false, why:"Correct: that is the argument of “The Use of Knowledge in Society”."},
+      {t:"Hayek argued in 1945 that prices pass on information that no single planner could gather.", flag:false, why:"Hayek makes this argument in “The Use of Knowledge in Society”."},
       " ",
-      {t:"Card and Krueger’s 1994 study found that a minimum-wage rise caused large job losses in fast food.", flag:true, why:"Wrong. They found no fall in employment, which is why the study became famous."},
+      {t:"Card and Krueger’s 1994 study found that a minimum-wage rise caused large job losses in fast food.", flag:true, why:"Card and Krueger found no fall in employment, and the study became famous because of that."},
       " ",
-      {t:"Polanyi argued that markets are embedded in society and provoke a protective counter-movement.", flag:false, why:"Correct: the double movement, in *The Great Transformation* (1944)."},
+      {t:"Polanyi argued that markets are embedded in society and provoke a protective counter-movement.", flag:false, why:"Polanyi called this the double movement, in *The Great Transformation* (1944)."},
       " ",
-      {t:"Because prices are signals, economists of all schools agree that governments should never set prices.", flag:true, why:"Wrong. Economists accept the signaling idea but disagree, by school and by case, about when interventions help."},
+      {t:"Because prices are signals, economists of all schools agree that governments should never set prices.", flag:true, why:"Economists accept that prices work as signals. But they disagree about when governments should step in, depending on their school and on the case."},
       " ",
-      {t:"Externalities such as pollution are an example of market failure.", flag:false, why:"Correct: the price leaves out a cost that falls on others."}
+      {t:"Externalities such as pollution are an example of market failure.", flag:false, why:"The price of a polluting product leaves out a cost that falls on other people, so the market gets it wrong."}
     ]},
     {id:"e4u14-l1-x8", type:"explain", q:"A government caps the price of bread below its market equilibrium price. Use supply and demand to explain what happens, and why the lesson says that “the scarcity does not disappear”. Then say why the simple model is not the last word.", size:"3–5 sentences", hint:"At the capped price, compare how much buyers want with how much sellers offer.", model:"At the equilibrium price, buyers want exactly what sellers offer. A ceiling below it raises the quantity buyers want. This is a movement along the demand curve. It also lowers the quantity sellers offer, a movement along the supply curve. The gap is a shortage. The price can no longer signal scarcity, so the bread is rationed in other ways: lines, connections, black markets or falling quality. The scarcity has not gone. It appears somewhere else. The model is only a starting point, and evidence decides each case. Rent control in San Francisco helped sitting tenants stay, but landlords cut the supply of rental housing.", points:["Says buyers want more and sellers offer less at the capped price", "Names the result as a shortage", "Explains that the shortage is rationed by lines, black markets or lower quality", "Links this to the idea that a price signals scarcity", "Says evidence, not the diagram alone, decides real cases, with an example"]}
    ],
@@ -232,53 +232,53 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u14-l2-x1", type:"number", q:"Practice figures: a cotton farm sells cotton for 20 to a spinner. The spinner sells yarn for 45 to a clothing maker, who sells shirts to shoppers for 100. What do these activities add to **GDP**?", answer:100, tol:0, unit:"", why:"Value added: farm 20, spinner 45 − 20 = 25, clothing maker 100 − 45 = 55. Total 20 + 25 + 55 = **100**, the value of the final shirts.", wrongs:[
-      {v:165, tol:0, why:"165 adds up every sale (20 + 45 + 100), counting the cotton and yarn twice."},
-      {v:55, tol:0, why:"55 is only the clothing maker’s value added. Add the earlier stages too."},
-      {v:80, tol:0, why:"80 leaves out the farm’s 20. The farm’s value added counts too."}
+    {id:"e4u14-l2-x1", type:"number", q:"Practice figures: a cotton farm sells cotton for 20 to a spinner. The spinner sells yarn for 45 to a clothing maker, who sells shirts to shoppers for 100. What do these activities add to **GDP**?", answer:100, tol:0, unit:"", why:"Add up the value added at each stage: farm 20, spinner 45 − 20 = 25, clothing maker 100 − 45 = 55. The total is 20 + 25 + 55 = **100**, the same as the value of the final shirts.", wrongs:[
+      {v:165, tol:0, why:"You added up every sale (20 + 45 + 100), so the cotton and the yarn are counted more than once."},
+      {v:55, tol:0, why:"You counted only the clothing maker’s value added. Add the earlier stages too."},
+      {v:80, tol:0, why:"You left out the farm’s 20. The farm’s value added counts too."}
     ]},
     {id:"e4u14-l2-x2", type:"sort", q:"In the expenditure approach, where does each item go?", buckets:["Consumption","Investment","Government purchases","Net exports"], items:[
-      {t:"A family buys groceries", b:0, why:"Household spending on goods and services."},
-      {t:"A firm buys new machines for its factory", b:1, why:"Spending on capital goods is investment."},
-      {t:"The state pays teachers’ salaries", b:2, why:"Government purchases of services, here teaching."},
-      {t:"A foreign tourist pays for hotel nights", b:3, why:"Selling services to non-residents is an export."},
-      {t:"A domestic factory sells tractors to a buyer abroad", b:3, why:"Sales to non-residents are exports, the positive part of net exports."},
-      {t:"A construction company builds a new office block", b:1, why:"New buildings are investment."}
+      {t:"A family buys groceries", b:0, why:"Groceries are goods that a household buys for itself, so they count as consumption."},
+      {t:"A firm buys new machines for its factory", b:1, why:"Machines are capital goods, and a firm’s spending on capital goods is investment."},
+      {t:"The state pays teachers’ salaries", b:2, why:"By paying teachers, the state is buying a service: teaching."},
+      {t:"A foreign tourist pays for hotel nights", b:3, why:"The tourist lives abroad, and a service sold to a non-resident is an export."},
+      {t:"A domestic factory sells tractors to a buyer abroad", b:3, why:"The buyer is abroad, so the tractors are exports. Exports are the positive part of net exports."},
+      {t:"A construction company builds a new office block", b:1, why:"New buildings count as investment, just like new machines."}
     ]},
-    {id:"e4u14-l2-x3", type:"number", q:"Practice figures: nominal GDP grows by 15% in a year in which the GDP deflator rises by 10%. What is **real** growth, to one decimal place?", answer:4.5, tol:0.1, unit:"%", why:"Real growth = 1.15 ÷ 1.10 − 1 = 0.0455, about **4.5%**. The shortcut 15 − 10 = 5% overstates it slightly; the gap grows as inflation rises.", wrongs:[
-      {v:5, tol:0.05, why:"5% is the subtraction shortcut. Divide instead: 1.15 ÷ 1.10."},
-      {v:25, tol:0.1, why:"You added inflation instead of removing it."},
-      {v:1.5, tol:0.1, why:"1.5 is 15 ÷ 10, a ratio of the two rates, not real growth."}
+    {id:"e4u14-l2-x3", type:"number", q:"Practice figures: nominal GDP grows by 15% in a year in which the GDP deflator rises by 10%. What is **real** growth, to one decimal place?", answer:4.5, tol:0.1, unit:"%", why:"Real growth = 1.15 ÷ 1.10 − 1 = 0.0455, about **4.5%**. The shortcut 15 − 10 = 5% is slightly too high, and it gets further off as inflation rises.", wrongs:[
+      {v:5, tol:0.05, why:"You subtracted (15 − 10), which is only a shortcut. For the real figure, divide 1.15 by 1.10."},
+      {v:25, tol:0.1, why:"You added inflation to nominal growth. Real growth needs inflation taken out."},
+      {v:1.5, tol:0.1, why:"You divided one rate by the other (15 ÷ 10). That gives their ratio, which isn’t real growth."}
     ]},
     {id:"e4u14-l2-x4", type:"mcq", q:"Country K’s unemployment rate falls from 8% to 6% in a year in which almost no new jobs were created. What is the most likely explanation?", options:[
-      {t:"Discouraged job-seekers stopped looking and left the labor force", ok:true, why:"Right. People who stop looking are no longer counted as unemployed, so the rate falls even though no one found work. Check the participation rate."},
-      {t:"The country’s GDP must have risen sharply", why:"Without new jobs, nothing in the scenario points to strong growth."},
-      {t:"The unemployment rate is measured as a share of the whole population, which grew", why:"It is a share of the labor force, not of the whole population."},
-      {t:"Inflation fell, which lowers unemployment automatically", why:"Inflation and unemployment are measured separately. A fall in one does not automatically change the other."}
+      {t:"Discouraged job-seekers stopped looking and left the labor force", ok:true, why:"People who stop looking for work are no longer counted as unemployed, so the rate falls even though no one found a job. The participation rate would show you whether this happened."},
+      {t:"The country’s GDP must have risen sharply", why:"Almost no new jobs were created, so the question gives you no reason to expect strong growth."},
+      {t:"The unemployment rate is measured as a share of the whole population, which grew", why:"The unemployment rate is a share of the labor force. The whole population also includes people who aren’t in the labor force."},
+      {t:"Inflation fell, which lowers unemployment automatically", why:"Inflation and unemployment are measured separately. When one falls, the other doesn’t change automatically."}
     ]},
     {id:"e4u14-l2-x5", type:"match", q:"Match each question with the better measure.", pairs:[
-      ["Which country’s people can buy more goods and services at home?","GDP per person at PPP","PPP adjusts for local prices."],
-      ["How large a contribution can a country pay into an international budget in dollars?","GDP at market exchange rates","Payments abroad are made at market rates."],
-      ["Did the volume of output grow last year?","Real GDP growth","Real figures remove price changes."],
-      ["How fast is the cost of a typical household basket rising?","Consumer price index inflation","The CPI tracks a fixed basket."],
-      ["How much income do residents earn, including from abroad?","Gross national income","GNI adds income from abroad and subtracts income paid out."]
+      ["Which country’s people can buy more goods and services at home?","GDP per person at PPP","PPP takes local prices into account, so it shows what people can buy at home."],
+      ["How large a contribution can a country pay into an international budget in dollars?","GDP at market exchange rates","A country pays into an international budget in dollars, and it buys those dollars at the market rate."],
+      ["Did the volume of output grow last year?","Real GDP growth","Real figures take out price changes, so what’s left is the change in output."],
+      ["How fast is the cost of a typical household basket rising?","Consumer price index inflation","The CPI follows the cost of a fixed basket of things that households buy."],
+      ["How much income do residents earn, including from abroad?","Gross national income","GNI adds the income that residents earn abroad and subtracts the income paid to people abroad."]
     ]},
     {id:"e4u14-l2-x6", type:"spot", q:"A briefing note on a lower-middle-income country. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Its GDP at PPP is well above its GDP at market exchange rates, because local prices are low.", flag:false, why:"Correct: in poorer countries PPP-based GDP is usually well above market-rate GDP."},
+      {t:"Its GDP at PPP is well above its GDP at market exchange rates, because local prices are low.", flag:false, why:"Prices are usually lower in poorer countries, so their GDP at PPP is usually well above their GDP at market rates."},
       " ",
-      {t:"Its unemployment rate of 4% proves that almost everyone who wants a good job has one.", flag:true, why:"Wrong. Low measured unemployment often reflects informal work and underemployment, not good jobs for all."},
+      {t:"Its unemployment rate of 4% proves that almost everyone who wants a good job has one.", flag:true, why:"A low unemployment rate often hides informal work and underemployment. It doesn’t show that everyone has a good job."},
       " ",
-      {t:"Nominal GDP rose 18% last year, so living standards rose by 18%.", flag:true, why:"Wrong. Nominal growth includes inflation and says nothing about population growth. Use real GDP per person."},
+      {t:"Nominal GDP rose 18% last year, so living standards rose by 18%.", flag:true, why:"Nominal growth includes inflation, and it doesn’t tell you how much the population grew. Use real GDP per person to judge living standards."},
       " ",
-      {t:"GDP leaves out most unpaid care work done in households.", flag:false, why:"Correct: unpaid household work is mostly outside GDP."},
+      {t:"GDP leaves out most unpaid care work done in households.", flag:false, why:"Unpaid work at home, such as caring for family members, is mostly left out of GDP."},
       " ",
-      {t:"Its imports are subtracted in the expenditure approach because they were produced abroad.", flag:false, why:"Correct: they are already inside consumption and investment, so they are taken out to count only domestic output."}
+      {t:"Its imports are subtracted in the expenditure approach because they were produced abroad.", flag:false, why:"Imports are already included in consumption and investment. Subtracting them leaves only what was produced in the country."}
     ]},
     {id:"e4u14-l2-x7", type:"mcq", q:"A think-tank ranks countries by their share of world GDP to argue about who should pay for a global climate fund in dollars. Which measure suits that argument best, and why?", options:[
-      {t:"Market exchange rates, as payments are made in dollars", ok:true, why:"Right: contributions are paid in dollars bought at market rates, and for money that crosses borders, market rates are the relevant conversion. PPP would overstate what poorer countries can pay in dollars."},
-      {t:"PPP, because it is always more accurate", why:"PPP is better for comparing living standards, not for payments made abroad. Neither is “always” better."},
-      {t:"Nominal GDP in each country’s own currency, with no conversion", why:"Figures in different currencies can’t be ranked against each other."},
-      {t:"The consumer price index", why:"The CPI measures inflation, not the size of an economy."}
+      {t:"Market exchange rates, as payments are made in dollars", ok:true, why:"The contributions are paid in dollars, and countries buy those dollars at market rates. PPP would make it look as if poorer countries could pay more dollars than they can."},
+      {t:"PPP, because it is always more accurate", why:"PPP is better for comparing living standards, but the fund is paid in dollars across borders. Neither measure is “always” better."},
+      {t:"Nominal GDP in each country’s own currency, with no conversion", why:"You can’t rank figures that are in different currencies."},
+      {t:"The consumer price index", why:"The CPI measures inflation. It doesn’t tell you how large an economy is."}
     ]},
     {id:"e4u14-l2-x8", type:"explain", q:"A report says nominal GDP rose 10% this year, while prices rose 6%. Explain why this does not mean the economy grew 10%, work out the real growth rate, and name two other questions you should ask about any growth figure.", size:"3–5 sentences", prompt:"Nominal GDP is measured at…", hint:"Divide by 1.06, not just subtract. Then think about population and currency.", model:"Nominal GDP values output at the prices of the day, so it can rise just because prices rose. Real GDP values output at fixed base-year prices, so it moves only when the quantity of goods and services changes. Suppose nominal GDP rose from 1,000 to 1,100 while prices rose 6%. Then real GDP is 1,100 ÷ 1.06 ≈ 1,037.7. Real growth is about 3.8%, not 10%. The quick subtraction, 10 − 6 = 4%, works only for small numbers. I would also ask whether the figure is a total or per person. I would ask whether it is in local currency or dollars, because a falling currency can change the dollar story.", points:["Defines nominal GDP as measured at current prices", "Defines real GDP as measured at fixed base-year prices", "Calculates real growth correctly, at about 3.8%", "Asks whether the figure is total or per person", "Asks whether it is in local currency or dollars"]}
    ],
@@ -380,48 +380,48 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u14-l3-x1", type:"number", q:"Practice figures: in Country P one worker-day makes 6 tonnes of tea or 3 radios. In Country Q it makes 2 tonnes of tea or 2 radios. What is **P’s opportunity cost of one radio**, in tonnes of tea?", answer:2, tol:0, unit:"tonnes of tea", why:"In P, a day spent on 3 radios gives up 6 tonnes of tea, so 1 radio costs 6 ÷ 3 = **2 tonnes**. In Q a radio costs 2 ÷ 2 = 1 tonne. So Q has the comparative advantage in radios and P in tea, even though P is better at both.", wrongs:[
-      {v:0.5, tol:0.01, why:"0.5 is P’s cost of a tonne of tea in radios (3 ÷ 6). The question asks for the cost of a radio in tea."},
-      {v:1, tol:0, why:"1 tonne is Q’s opportunity cost of a radio, not P’s."},
-      {v:3, tol:0, why:"3 is how many radios P makes in a day, not what one radio costs."}
+    {id:"e4u14-l3-x1", type:"number", q:"Practice figures: in Country P one worker-day makes 6 tonnes of tea or 3 radios. In Country Q it makes 2 tonnes of tea or 2 radios. What is **P’s opportunity cost of one radio**, in tonnes of tea?", answer:2, tol:0, unit:"tonnes of tea", why:"In P, a day spent making 3 radios means giving up 6 tonnes of tea, so 1 radio costs 6 ÷ 3 = **2 tonnes**. In Q a radio costs 2 ÷ 2 = 1 tonne. So Q has the comparative advantage in radios and P has it in tea, even though P is better at both.", wrongs:[
+      {v:0.5, tol:0.01, why:"You worked out what a tonne of tea costs P in radios (3 ÷ 6). The question asks what a radio costs in tea."},
+      {v:1, tol:0, why:"A radio costs 1 tonne of tea in Q. The question asks about P."},
+      {v:3, tol:0, why:"P makes 3 radios in a day. The question asks how much tea P gives up for one radio."}
     ]},
     {id:"e4u14-l3-x2", type:"mcq", q:"In the lesson’s bicycle example, the tariff is removed and the domestic price falls back to the world price. Which statement fits the standard model?", options:[
-      {t:"Buyers gain more than producers lose, so the country gains overall", ok:true, why:"Right, though bicycle makers are worse off. Consumer surplus rises by more than producer surplus falls; the gains are spread out and the losses concentrated."},
-      {t:"Everyone in the country gains, including bicycle makers", why:"Domestic producers lose producer surplus when the price falls. Trade creates losers."},
-      {t:"The country loses, because it imports more", why:"In the model imports are not a loss: buyers get bicycles more cheaply than they can be made at home."},
-      {t:"Nothing changes for buyers, because foreign firms keep the difference", why:"For a small country the domestic price falls to the world price, so buyers pay less."}
+      {t:"Buyers gain more than producers lose, so the country gains overall", ok:true, why:"Bicycle makers are worse off, but buyers gain more than those makers lose. The gains are spread over many people, while the losses fall on a small group."},
+      {t:"Everyone in the country gains, including bicycle makers", why:"Domestic bicycle makers lose producer surplus when the price falls. Trade does create losers."},
+      {t:"The country loses, because it imports more", why:"In this model, imports aren’t a loss. Buyers get bicycles for less than it would cost to make them at home."},
+      {t:"Nothing changes for buyers, because foreign firms keep the difference", why:"In a small country, the domestic price falls to the world price, so buyers do pay less."}
     ]},
     {id:"e4u14-l3-x3", type:"sort", q:"After the 20 tariff on bicycles in the lesson, is each effect a **gain**, a **loss** or **revenue**?", buckets:["Gain to a group","Loss","Government revenue"], items:[
-      {t:"Domestic bicycle makers sell 160 instead of 100, at 120 each", b:0, why:"Producers gain producer surplus (area a, 2,600)."},
-      {t:"Residents pay 120 instead of 100 and buy 400 instead of 500", b:1, why:"Buyers lose consumer surplus (9,000 in all)."},
-      {t:"20 collected on each of 240 imported bicycles", b:2, why:"Tariff revenue (area c, 4,800)."},
-      {t:"Bicycles made at home that cost more than imports", b:1, why:"Area b, part of the deadweight loss."},
-      {t:"100 bicycles that are no longer bought at all", b:1, why:"Area d, the other part of the deadweight loss."}
+      {t:"Domestic bicycle makers sell 160 instead of 100, at 120 each", b:0, why:"Bicycle makers sell more bicycles at a higher price, so their producer surplus grows (area a, 2,600)."},
+      {t:"Residents pay 120 instead of 100 and buy 400 instead of 500", b:1, why:"Buyers pay more and get fewer bicycles, so they lose consumer surplus (9,000 in all)."},
+      {t:"20 collected on each of 240 imported bicycles", b:2, why:"The government collects 20 × 240 = 4,800 in tariffs (area c)."},
+      {t:"Bicycles made at home that cost more than imports", b:1, why:"The country spends more to make these bicycles than it would to import them. That waste is area b, part of the deadweight loss."},
+      {t:"100 bicycles that are no longer bought at all", b:1, why:"Buyers would have been happy to have these bicycles at the old price. Losing them is area d, the other part of the deadweight loss."}
     ]},
-    {id:"e4u14-l3-x4", type:"number", q:"Practice figures: world price 100. At 100, residents buy 400 tablets and local firms make 100. At 130 they buy 280 and local firms make 160. A quota allows only **120** imports, so the domestic price rises to 130. Licenses are given free to importers. How large is the **quota rent**?", answer:3600, tol:0, unit:"", why:"Each licensed tablet is bought abroad at 100 and sold at home at 130, a gain of 30. Quota rent = 30 × 120 = **3,600**, kept by the license holders. A tariff of 30 would have given the same price and sent 3,600 to the treasury instead.", wrongs:[
-      {v:9000, tol:0, why:"9,000 is 30 × 300, using imports under free trade (400 − 100). Under the quota only 120 come in."},
-      {v:30, tol:0, why:"30 is the gap per tablet. Multiply by the 120 tablets imported."},
-      {v:15600, tol:0, why:"15,600 is 130 × 120, the full value of imports at the home price, not the rent."}
+    {id:"e4u14-l3-x4", type:"number", q:"Practice figures: world price 100. At 100, residents buy 400 tablets and local firms make 100. At 130 they buy 280 and local firms make 160. A quota allows only **120** imports, so the domestic price rises to 130. Licenses are given free to importers. How large is the **quota rent**?", answer:3600, tol:0, unit:"", why:"An importer with a license buys a tablet abroad at 100 and sells it at home at 130, a gain of 30. The quota rent is 30 × 120 = **3,600**, and the license holders keep it. With a tariff of 30, the price would be the same but the 3,600 would go to the treasury.", wrongs:[
+      {v:9000, tol:0, why:"You multiplied 30 by 300, the imports under free trade (400 − 100). Under the quota, only 120 tablets come in."},
+      {v:30, tol:0, why:"The gap is 30 for each tablet. Multiply it by the 120 tablets that are imported."},
+      {v:15600, tol:0, why:"You multiplied 130 by 120. That gives the full value of the imports at the home price, which is much more than the rent."}
     ]},
     {id:"e4u14-l3-x5", type:"match", q:"Match each trade measure with its description.", pairs:[
-      ["Tariff","A tax on imports, collected at the border","Raises the home price and earns revenue."],
-      ["Import quota","A limit on the quantity that may be imported","The price gap becomes a quota rent."],
-      ["Export restriction","Keeping a good at home to hold its domestic price down","Can raise world prices for importing countries."],
-      ["Non-tariff measure","A standard, license or procedure that affects trade","May protect health or be hidden protection."],
-      ["Production subsidy","A payment to home producers that does not raise the price buyers pay","It costs the budget instead."]
+      ["Tariff","A tax on imports, collected at the border","A tariff makes imports more expensive at home, and the government earns revenue from it."],
+      ["Import quota","A limit on the quantity that may be imported","A quota pushes the home price above the world price, and that gap becomes a quota rent."],
+      ["Export restriction","Keeping a good at home to hold its domestic price down","Keeping a good at home leaves less for everyone else, so importing countries may have to pay higher world prices."],
+      ["Non-tariff measure","A standard, license or procedure that affects trade","A health standard, for example, may really protect people, or it may be a hidden way to keep imports out."],
+      ["Production subsidy","A payment to home producers that does not raise the price buyers pay","Buyers pay the same price as before, and the cost falls on the government’s budget."]
     ]},
     {id:"e4u14-l3-x6", type:"mcq", q:"A country assembles laptops from imported parts and exports them. It raises tariffs on imported parts “to protect national industry”. What is the most likely first effect on its laptop exporters?", options:[
-      {t:"Their costs rise, so they become less competitive abroad", ok:true, why:"Right. In a value chain, a tariff on inputs is a tax on one’s own exporters."},
-      {t:"Their exports rise, because tariffs always help domestic firms", why:"Tariffs protect firms that compete with imports, not firms that use imports as inputs."},
-      {t:"Nothing changes, because tariffs are paid by foreign suppliers", why:"Importers pay tariffs at the border; much of the cost usually reaches the buyers of the parts."},
-      {t:"The country’s gross exports fall, but its value added rises automatically", why:"Nothing makes value added rise automatically; higher input costs usually cut both."}
+      {t:"Their costs rise, so they become less competitive abroad", ok:true, why:"The exporters need those parts, so the tariff makes each laptop more expensive to build. In a value chain, a tariff on inputs is a tax on the country’s own exporters."},
+      {t:"Their exports rise, because tariffs always help domestic firms", why:"Tariffs protect firms that compete with imports. These laptop makers use imports as inputs."},
+      {t:"Nothing changes, because tariffs are paid by foreign suppliers", why:"Importers pay the tariff at the border, and much of the cost usually reaches the firms that buy the parts."},
+      {t:"The country’s gross exports fall, but its value added rises automatically", why:"A tariff doesn’t raise value added automatically. When inputs cost more, gross exports and value added usually both fall."}
     ]},
     {id:"e4u14-l3-x7", type:"sort", q:"Which school of thought does each claim belong to?", buckets:["Mainstream","Developmentalist","Critics of hyperglobalization"], items:[
-      {t:"Help displaced workers directly instead of blocking imports", b:0, why:"The compensation principle, the mainstream answer to trade’s losers."},
-      {t:"Rich countries protected their own industries, then urged free trade on others", b:1, why:"Chang’s “kicking away the ladder” argument."},
-      {t:"Deep integration can conflict with democratic choices and national social bargains", b:2, why:"Rodrik’s globalization paradox."},
-      {t:"New industries may need temporary protection before they can compete", b:1, why:"The infant-industry argument of Hamilton and List."},
-      {t:"Comparative advantage means both countries can gain even if one is better at everything", b:0, why:"Ricardo’s result, the core of the mainstream case."}
+      {t:"Help displaced workers directly instead of blocking imports", b:0, why:"Mainstream economists say that trade’s winners can compensate its losers, so they prefer helping workers to blocking imports."},
+      {t:"Rich countries protected their own industries, then urged free trade on others", b:1, why:"Chang calls this “kicking away the ladder”: rich countries climbed up with protection and then took it away from others."},
+      {t:"Deep integration can conflict with democratic choices and national social bargains", b:2, why:"Rodrik makes this argument in his work on the globalization paradox."},
+      {t:"New industries may need temporary protection before they can compete", b:1, why:"Hamilton and List made this case, which is known as the infant-industry argument."},
+      {t:"Comparative advantage means both countries can gain even if one is better at everything", b:0, why:"Ricardo showed this, and it’s still at the center of the mainstream case for trade."}
     ]},
     {id:"e4u14-l3-x8", type:"explain", q:"In the standard model, a tariff on imported bicycles helps home producers and raises revenue, yet makes the country as a whole worse off. Explain why, and then explain why tariffs often survive politically anyway.", size:"3–5 sentences", hint:"Compare the buyers’ loss with the producers’ gain plus the revenue. What is left over?", model:"A tariff raises the domestic price by the amount of the tariff. Buyers lose consumer surplus, because they pay more and buy fewer bicycles. Home producers gain some producer surplus, and the government collects revenue on the imports that remain. But the buyers’ loss is larger than the producers’ gain plus the revenue; the difference is the deadweight loss. It comes from making bicycles at home that cost more than imports, and from purchases that no longer happen. Tariffs survive politically because the protection and revenue go to a few groups, while the cost is spread thinly across all buyers.", points:["Says the tariff raises the domestic price", "Explains that buyers lose consumer surplus", "Explains that producers gain and the government collects revenue", "Explains the deadweight loss: buyers’ loss is larger than the gains", "Explains the politics: concentrated gains, spread-out costs"]}
    ],
@@ -509,53 +509,53 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u14-l4-x1", type:"number", q:"Practice figures for “Morea”: goods exports 200, goods imports 260, services exports 50, services imports 30, net primary income −15, remittances received 35. What is its **current account balance**?", answer:-20, tol:0, unit:"", why:"Goods −60, services +20, primary income −15, secondary income +35: −60 + 20 − 15 + 35 = **−20**. Morea must take in a net 20 on its financial account, by borrowing or selling assets.", wrongs:[
-      {v:-60, tol:0, why:"−60 is only the goods balance. The current account also includes services and both kinds of income."},
-      {v:-40, tol:0, why:"−40 is the goods and services balance (the trade balance). Add primary and secondary income."},
-      {v:-90, tol:0, why:"You subtracted the remittances instead of adding them. Remittances received are a credit."}
+    {id:"e4u14-l4-x1", type:"number", q:"Practice figures for “Morea”: goods exports 200, goods imports 260, services exports 50, services imports 30, net primary income −15, remittances received 35. What is its **current account balance**?", answer:-20, tol:0, unit:"", why:"Goods are −60, services +20, primary income −15 and secondary income +35, so −60 + 20 − 15 + 35 = **−20**. Morea has to bring in a net 20 on its financial account by borrowing or selling assets.", wrongs:[
+      {v:-60, tol:0, why:"You counted only goods. The current account also includes services and both kinds of income."},
+      {v:-40, tol:0, why:"You added up goods and services, which gives the trade balance. Now add primary and secondary income."},
+      {v:-90, tol:0, why:"You subtracted the remittances. Money received from abroad is a credit, so add it."}
     ]},
     {id:"e4u14-l4-x2", type:"sort", q:"Which account of the balance of payments records each transaction?", buckets:["Current account","Financial account"], items:[
-      {t:"A nurse working abroad sends money home to her family", b:0, why:"A remittance is secondary income, in the current account."},
-      {t:"A foreign carmaker builds a factory in the country", b:1, why:"Foreign direct investment, in the financial account."},
-      {t:"A foreign pension fund buys government bonds", b:1, why:"Portfolio investment, in the financial account."},
-      {t:"The country pays interest on its foreign loans", b:0, why:"Interest is primary income, in the current account."},
-      {t:"Tourists from abroad pay for hotels and tours", b:0, why:"An export of services, in the current account."},
-      {t:"The central bank sells dollars from its reserves", b:1, why:"Changes in reserve assets are in the financial account."}
+      {t:"A nurse working abroad sends money home to her family", b:0, why:"The money she sends home is a remittance. Remittances are secondary income, which belongs in the current account."},
+      {t:"A foreign carmaker builds a factory in the country", b:1, why:"Building a factory abroad is foreign direct investment, and that goes in the financial account."},
+      {t:"A foreign pension fund buys government bonds", b:1, why:"The pension fund is buying bonds, which is portfolio investment. It goes in the financial account."},
+      {t:"The country pays interest on its foreign loans", b:0, why:"Interest on loans is primary income, which belongs in the current account."},
+      {t:"Tourists from abroad pay for hotels and tours", b:0, why:"Hotels and tours for foreign tourists are an export of services, so they go in the current account."},
+      {t:"The central bank sells dollars from its reserves", b:1, why:"Dollar reserves are an asset, and changes in reserve assets go in the financial account."}
     ]},
-    {id:"e4u14-l4-x3", type:"number", q:"Practice figures: the “kora” moves from 40 to 50 kora per US dollar. By what **percentage did the kora depreciate** against the dollar?", answer:20, tol:0.2, unit:"%", why:"One kora was worth 1 ÷ 40 = 0.025 dollars and is now worth 1 ÷ 50 = 0.020. The fall is 0.005 ÷ 0.025 = **20%**. The dollar, meanwhile, rose 25% against the kora (from 40 to 50 kora).", wrongs:[
-      {v:25, tol:0.2, why:"25% is how much the dollar appreciated (10 ÷ 40). The kora’s own value fell by 20%."},
-      {v:10, tol:0, why:"10 is the change in kora per dollar, not a percentage."},
-      {v:80, tol:0, why:"80% is the kora’s new value as a share of its old value (40 ÷ 50). The fall is 100% − 80%."}
+    {id:"e4u14-l4-x3", type:"number", q:"Practice figures: the “kora” moves from 40 to 50 kora per US dollar. By what **percentage did the kora depreciate** against the dollar?", answer:20, tol:0.2, unit:"%", why:"One kora was worth 1 ÷ 40 = 0.025 dollars and is now worth 1 ÷ 50 = 0.020. It lost 0.005 ÷ 0.025 = **20%** of its value. The dollar rose 25% against the kora in the same period (from 40 to 50 kora).", wrongs:[
+      {v:25, tol:0.2, why:"You found how much the dollar appreciated (10 ÷ 40). The kora’s own value fell by 20%."},
+      {v:10, tol:0, why:"The rate changed by 10 kora per dollar, but the question asks for a percentage."},
+      {v:80, tol:0, why:"You found what’s left of the kora’s old value (40 ÷ 50). To get the fall, work out 100% − 80%."}
     ]},
     {id:"e4u14-l4-x4", type:"mcq", q:"A country invests 30% of its GDP and saves 25%. What does the saving–investment identity tell you?", options:[
-      {t:"It runs a current account deficit of about 5% of GDP, financed by borrowing from abroad or selling assets", ok:true, why:"Right. Investment above national saving must be financed from abroad, which is the current account deficit."},
-      {t:"It runs a current account surplus of 5%, because it invests so much", why:"Investing more than you save means borrowing from abroad, which is a deficit."},
-      {t:"Its trade must be balanced, because saving and investment are domestic matters", why:"The identity links domestic saving and investment directly to the current account."},
-      {t:"It proves that the country’s trade partners are behaving unfairly", why:"The identity is about saving and investment at home; it says nothing about partners’ conduct."}
+      {t:"It runs a current account deficit of about 5% of GDP, financed by borrowing from abroad or selling assets", ok:true, why:"The country invests more than it saves, so the extra money has to come from abroad. That gap is the current account deficit."},
+      {t:"It runs a current account surplus of 5%, because it invests so much", why:"A country that invests more than it saves has to borrow from abroad, so it runs a deficit."},
+      {t:"Its trade must be balanced, because saving and investment are domestic matters", why:"Saving and investment happen at home, but the identity links them directly to the current account."},
+      {t:"It proves that the country’s trade partners are behaving unfairly", why:"The identity only compares saving and investment at home. It can’t tell you how trade partners behave."}
     ]},
     {id:"e4u14-l4-x5", type:"order", q:"Put the steps of a speculative attack on a pegged currency in a typical order.", items:[
-      {t:"Markets start to doubt that the central bank has enough reserves", why:"Doubts come first: a large deficit, short-term foreign debt or falling reserves."},
-      {t:"Investors and firms sell the currency before it can be devalued", why:"If a devaluation is expected, selling now avoids a loss."},
-      {t:"The central bank sells reserves and raises interest rates to defend the peg", why:"Intervention and higher rates try to stop the selling."},
-      {t:"Reserves run low and the peg is abandoned", why:"The selling uses up reserves, which makes devaluation happen: the attack fulfills itself."},
-      {t:"The currency falls and foreign-currency debts swell in local terms", why:"The balance-sheet damage that turns a currency crisis into a wider crisis."}
+      {t:"Markets start to doubt that the central bank has enough reserves", why:"The attack begins with doubts, for example because of a large deficit, short-term foreign debt or falling reserves."},
+      {t:"Investors and firms sell the currency before it can be devalued", why:"People who expect a devaluation can avoid a loss by selling the currency now."},
+      {t:"The central bank sells reserves and raises interest rates to defend the peg", why:"The central bank buys its own currency and raises interest rates to try to stop the selling."},
+      {t:"Reserves run low and the peg is abandoned", why:"All that selling uses up the reserves, so the devaluation that people feared really happens. The attack fulfills itself."},
+      {t:"The currency falls and foreign-currency debts swell in local terms", why:"People and firms with debts in foreign currency suddenly owe much more in local money. This balance-sheet damage can turn a currency crisis into a wider one."}
     ]},
     {id:"e4u14-l4-x6", type:"match", q:"Match each regime with an example from the lesson.", pairs:[
-      ["Free float","Japan’s yen","The market sets the rate."],
-      ["Currency board","The Hong Kong dollar since 1983","Fixed by law and backed by reserves."],
-      ["Dollarization","Ecuador’s use of the US dollar","The country uses another country’s currency instead of its own."],
-      ["Monetary union","The euro area","Members share one currency and one central bank."]
+      ["Free float","Japan’s yen","Japan lets the market set the yen’s rate."],
+      ["Currency board","The Hong Kong dollar since 1983","The Hong Kong dollar’s rate is fixed by law and backed by reserves."],
+      ["Dollarization","Ecuador’s use of the US dollar","Ecuador uses the US dollar instead of a currency of its own."],
+      ["Monetary union","The euro area","The members of the euro area share one currency and one central bank."]
     ]},
     {id:"e4u14-l4-x7", type:"spot", q:"A student’s account of the Asian crisis. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Before 1997 many banks and firms in the region had borrowed short-term in dollars.", flag:false, why:"Correct, and much of that borrowing was unhedged."},
+      {t:"Before 1997 many banks and firms in the region had borrowed short-term in dollars.", flag:false, why:"Much of this borrowing was also unhedged, so the firms had no protection if the local currency fell."},
       " ",
-      {t:"Thailand floated the baht on July 2, 1997, and it fell sharply.", flag:false, why:"Correct."},
+      {t:"Thailand floated the baht on July 2, 1997, and it fell sharply.", flag:false, why:"Thailand gave up defending the baht on that date, and its value dropped sharply."},
       " ",
-      {t:"As local currencies fell, dollar debts became smaller in local currency, easing the crisis.", flag:true, why:"Wrong. A falling currency makes dollar debts larger in local currency. That balance-sheet effect deepened the crisis."},
+      {t:"As local currencies fell, dollar debts became smaller in local currency, easing the crisis.", flag:true, why:"When a local currency falls, you need more of it to pay back each dollar, so dollar debts get larger. That balance-sheet effect made the crisis deeper."},
       " ",
-      {t:"The IMF later accepted that its programs’ initial fiscal targets had been too tight.", flag:false, why:"Correct: the IMF said so in its own review."},
+      {t:"The IMF later accepted that its programs’ initial fiscal targets had been too tight.", flag:false, why:"The IMF said this in its own review of the programs."},
       " ",
-      {t:"Current account deficits in the crisis countries grew larger in 1998.", flag:true, why:"Wrong. Imports collapsed and current accounts swung into surplus."}
+      {t:"Current account deficits in the crisis countries grew larger in 1998.", flag:true, why:"Imports collapsed in 1998, so the current accounts of these countries swung into surplus."}
     ]},
     {id:"e4u14-l4-x8", type:"explain", q:"Is a current account deficit bad? Use the saving–investment identity to explain where a deficit comes from, and what makes one more or less risky. You may use Thailand before 1997 as an example.", size:"3–5 sentences", hint:"Current account balance = national saving − domestic investment. Then ask what the borrowing pays for.", model:"The saving–investment identity says a country’s current account balance equals its national saving minus its domestic investment. Suppose a country invests 26% of GDP but saves only 22%. It must borrow the other 4% from abroad, so it runs a current account deficit of about 4% of GDP. A deficit is not bad in itself. The question is what the borrowing pays for. Borrowing to build ports and factories that will raise future exports can be sensible. Borrowing for consumption, a property bubble or a government that cannot raise taxes is riskier. It is riskiest when the debt is short-term and in foreign currency, as much of Thailand’s was before 1997.", points:["States the saving–investment identity", "Shows how investment above saving creates a deficit, with numbers or an example", "Says a deficit is not bad in itself; it depends on what the borrowing pays for", "Contrasts productive borrowing with riskier uses", "Names short-term or foreign-currency debt as an added risk"]}
    ],
@@ -668,50 +668,50 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u14-l5-x1", type:"number", q:"Practice figures: a country’s real GDP per person rises from 1,000 to 1,500 over 10 years. What is the **compound annual growth rate**, to one decimal place?", answer:4.1, tol:0.1, unit:"%", why:"Total rise 1.5 times. The yearly rate r must satisfy: (1 + r) multiplied by itself 10 times = 1.5. So r = 1.5 to the power 1/10, minus 1 ≈ 0.0414: about **4.1%** a year. Simple division (50% ÷ 10 = 5%) overstates it because growth compounds.", wrongs:[
-      {v:5, tol:0.05, why:"5% is 50% ÷ 10, which ignores compounding. Each year’s growth builds on a larger base."},
-      {v:50, tol:0.5, why:"50% is the total rise over ten years, not the yearly rate."},
-      {v:15, tol:0.5, why:"15 is 1,500 ÷ 100; it is not a growth rate."}
+    {id:"e4u14-l5-x1", type:"number", q:"Practice figures: a country’s real GDP per person rises from 1,000 to 1,500 over 10 years. What is the **compound annual growth rate**, to one decimal place?", answer:4.1, tol:0.1, unit:"%", why:"Income grew to 1.5 times its old level. If r is the yearly rate, then (1 + r) multiplied by itself 10 times is 1.5. So r = 1.5 to the power 1/10, minus 1 ≈ 0.0414, or about **4.1%** a year. Dividing 50% by 10 gives 5%, which is too high because growth compounds.", wrongs:[
+      {v:5, tol:0.05, why:"You divided 50% by 10, but that ignores compounding. Each year’s growth builds on a larger base."},
+      {v:50, tol:0.5, why:"Income rose 50% over the whole ten years. The question asks for the yearly rate."},
+      {v:15, tol:0.5, why:"You divided 1,500 by 100, which doesn’t give a growth rate. Compare 1,500 with the starting value, 1,000."}
     ]},
     {id:"e4u14-l5-x2", type:"mcq", q:"Suppose an article says: “Inflation in Country R jumped by 3% this year, from 6% to 9%.” What is the precise way to say it?", options:[
-      {t:"Inflation rose by 3 percentage points", ok:true, why:"Right: a rise of 3 percentage points, which is a 50% increase in the rate. The gap between two rates is in percentage points; 3 is half of 6."},
-      {t:"Prices rose by 3% this year", why:"Prices rose by 9% this year. The 3 refers to the change in the inflation rate."},
-      {t:"Inflation rose by 50 percentage points", why:"The rate went from 6% to 9%, a 3-point rise. The 50% describes the proportional change."},
-      {t:"The sentence is already precise", why:"“Jumped by 3%” confuses a rise of 3 percentage points with a 3% rise in the rate."}
+      {t:"Inflation rose by 3 percentage points", ok:true, why:"The gap between two rates is measured in percentage points, and 9 − 6 = 3. You could also say that the rate itself rose by 50%, because 3 is half of 6."},
+      {t:"Prices rose by 3% this year", why:"Prices rose by 9% this year. The 3 tells you how much the inflation rate changed."},
+      {t:"Inflation rose by 50 percentage points", why:"The rate went from 6% to 9%, so it rose by 3 points. The 50% describes the change compared with the old rate."},
+      {t:"The sentence is already precise", why:"“Jumped by 3%” could mean a rise of 3 percentage points or a 3% rise in the rate itself, and those are very different."}
     ]},
     {id:"e4u14-l5-x3", type:"match", q:"Match each analysis with the best kind of figure.", pairs:[
-      ["How fast has the volume of output per person grown since 2015?","Constant prices (real) per person","Real figures remove inflation."],
-      ["How large is the economy relative to its foreign debt in dollars?","GDP in current US dollars","Debt is paid at market exchange rates."],
-      ["Who has the higher living standard this year?","GDP per person in PPP dollars","PPP adjusts for local price levels."],
-      ["What will growth be next year?","An IMF WEO projection, with its edition","Future years are projections, not data."]
+      ["How fast has the volume of output per person grown since 2015?","Constant prices (real) per person","Real figures take out inflation, so you see only the change in output."],
+      ["How large is the economy relative to its foreign debt in dollars?","GDP in current US dollars","The debt is in dollars and is repaid at market exchange rates, so GDP should be converted the same way."],
+      ["Who has the higher living standard this year?","GDP per person in PPP dollars","PPP takes into account how much things cost in each country."],
+      ["What will growth be next year?","An IMF WEO projection, with its edition","Next year hasn’t happened yet, so any figure for it is a projection."]
     ]},
     {id:"e4u14-l5-x4", type:"sort", q:"Is each statement a **projection** or **past data**, as of November 2026?", buckets:["Projection","Past data"], items:[
-      {t:"The IMF’s October 2026 figure for India’s growth in 2027", b:0, why:"A future year: a projection that will be revised."},
-      {t:"WDI’s figure for Bangladesh’s GDP per person in 2024", b:1, why:"WDI reports past values (which can still be revised)."},
-      {t:"The IMF’s October 2026 figure for Bangladesh’s GDP per person in 2026", b:0, why:"The year was not over when the WEO was published, so this is a projection."},
-      {t:"WDI’s figure for India’s real GDP per person in 2020", b:1, why:"A past year, reported from national accounts."}
+      {t:"The IMF’s October 2026 figure for India’s growth in 2027", b:0, why:"The year 2027 is still in the future, so this figure is a projection and will be revised."},
+      {t:"WDI’s figure for Bangladesh’s GDP per person in 2024", b:1, why:"WDI reports values for past years, though they can still be revised."},
+      {t:"The IMF’s October 2026 figure for Bangladesh’s GDP per person in 2026", b:0, why:"The year 2026 wasn’t over when the WEO came out in October, so its figure is a projection."},
+      {t:"WDI’s figure for India’s real GDP per person in 2020", b:1, why:"The year 2020 is in the past, and the figure comes from national accounts."}
     ]},
     {id:"e4u14-l5-x5", type:"mcq", q:"In the worked comparison, Bangladesh’s GDP per person in current dollars fell by 6.1% in 2023 while real GDP per person rose by 4.5%. What best explains the gap?", options:[
-      {t:"The taka lost value against the dollar", ok:true, why:"Right: the same output was worth fewer dollars. Current-dollar figures convert at the market exchange rate, so a depreciation lowers them even when output grows."},
-      {t:"Bangladesh’s output fell in 2023", why:"Real output per person rose by 4.5%. It was the dollar value that fell."},
-      {t:"Population fell sharply in 2023", why:"Both figures are per person, so a population change would affect both, not just one."},
-      {t:"The World Bank made an arithmetic error", why:"Nothing suggests an error; the gap is exactly what a currency fall produces."}
+      {t:"The taka lost value against the dollar", ok:true, why:"Current-dollar figures are converted at the market exchange rate. When the taka loses value, the same output is worth fewer dollars, so the figure can fall even when output grows."},
+      {t:"Bangladesh’s output fell in 2023", why:"Real output per person rose by 4.5%. Only its value in dollars fell."},
+      {t:"Population fell sharply in 2023", why:"Both figures are per person, so a change in population would affect both of them."},
+      {t:"The World Bank made an arithmetic error", why:"These two figures can both be right. A fall in the currency produces this kind of gap."}
     ]},
     {id:"e4u14-l5-x6", type:"spot", q:"A draft policy brief. Tap each sentence that **needs fixing**.", ask:"needs fixing", parts:[
-      {t:"India will grow by 7.0% in 2027.", flag:true, why:"This is an IMF projection, not a fact. Write “the IMF projected in October 2026 that…”."},
+      {t:"India will grow by 7.0% in 2027.", flag:true, why:"Nobody can know growth in 2027 yet, so this is an IMF projection. Write “the IMF projected in October 2026 that…”."},
       " ",
-      {t:"According to the World Bank’s WDI (July 2026 update), India’s GDP per person in 2025 was about 2,700 US dollars at market exchange rates.", flag:false, why:"Fine: source, vintage, unit and year are all given."},
+      {t:"According to the World Bank’s WDI (July 2026 update), India’s GDP per person in 2025 was about 2,700 US dollars at market exchange rates.", flag:false, why:"This sentence gives the source, the vintage, the unit and the year, so readers can check the figure."},
       " ",
-      {t:"Bangladesh’s 2026 GDP per person from the October WEO is compared with India’s 2026 figure from the April WEO.", flag:true, why:"Mixed vintages. Use the same edition for both countries."},
+      {t:"Bangladesh’s 2026 GDP per person from the October WEO is compared with India’s 2026 figure from the April WEO.", flag:true, why:"The two figures come from different vintages. Use the same edition for both countries."},
       " ",
-      {t:"At PPP, both countries’ figures are several times their market-rate figures. This is because many goods and services cost less there than in the United States.", flag:false, why:"Fine: PPP adjusts for local price levels, and both countries’ prices are well below US prices."},
+      {t:"At PPP, both countries’ figures are several times their market-rate figures. This is because many goods and services cost less there than in the United States.", flag:false, why:"PPP adjusts for local price levels, and prices in both countries are well below US prices."},
       " ",
-      {t:"Bangladesh is projected to edge ahead at market rates. So the typical Bangladeshi household is now richer than the typical Indian household.", flag:true, why:"An average at market rates says nothing about the typical household or about purchasing power; at PPP India is ahead."}
+      {t:"Bangladesh is projected to edge ahead at market rates. So the typical Bangladeshi household is now richer than the typical Indian household.", flag:true, why:"An average at market rates doesn’t tell you about the typical household or what people can buy. At PPP, India is ahead."}
     ]},
-    {id:"e4u14-l5-x7", type:"number", q:"Use the rule of 70. If a country’s real GDP per person grows steadily at **3.5%** a year, about how many years does it take to double?", answer:20, tol:0.5, unit:"years", why:"70 ÷ 3.5 = **20 years**. The exact figure at 3.5% is a little over 20, so the rule of thumb is close.", wrongs:[
-      {v:35, tol:0.5, why:"35 years is the doubling time at 2%. Divide 70 by 3.5."},
-      {v:28.6, tol:0.5, why:"You divided 100 by 3.5. The rule uses 70, because growth compounds."},
-      {v:245, tol:1, why:"You multiplied 70 by 3.5 instead of dividing."}
+    {id:"e4u14-l5-x7", type:"number", q:"Use the rule of 70. If a country’s real GDP per person grows steadily at **3.5%** a year, about how many years does it take to double?", answer:20, tol:0.5, unit:"years", why:"Divide 70 by 3.5 to get **20 years**. The exact figure is a little over 20, so the rule of thumb comes close.", wrongs:[
+      {v:35, tol:0.5, why:"Income doubles in 35 years when it grows at 2% a year. Here you need to divide 70 by 3.5."},
+      {v:28.6, tol:0.5, why:"You divided 100 by 3.5. The rule uses 70 because growth compounds."},
+      {v:245, tol:1, why:"You multiplied 70 by 3.5. The rule says to divide."}
     ]},
     {id:"e4u14-l5-x8", type:"explain", q:"Suppose a headline says: “Bangladesh overtakes India.” Using the four things an analyst checks before comparing two numbers, explain how this can be true and misleading at the same time.", size:"3–5 sentences", hint:"Source, vintage, unit, year. Is the figure data or a projection? Market rates or PPP?", model:"Before comparing numbers, an analyst checks the source, vintage, unit and year. The claim is true for one measure: the IMF’s October 2026 projections put Bangladesh ahead in GDP per person at market exchange rates in 2026. But that is a projection, not data, from one edition that will be revised. It is also mostly about exchange rates: in 2023 Bangladesh’s dollar figure fell because the taka lost value, even though real output per person grew. At purchasing power parity, India stays about a fifth ahead, and real GDP per person grew faster in India from 2019 to 2025. A careful sentence names the measure, the source and the date.", points:["Names the four checks: source, vintage, unit and year", "Says the claim holds only at market exchange rates", "Notes that the 2026 figure is a projection from one edition", "Explains how exchange-rate moves change dollar figures", "Gives the PPP or real-growth comparison, where India is ahead"]}
    ],
@@ -746,65 +746,65 @@ ICA.addUnit({
   checkpoint:["e4u14-q02","e4u14-q05","e4u14-q06","e4u14-q11","e4u14-q15","e4u14-q17","e4u14-q20","e4u14-q23","e4u14-q29","e4u14-q34","e4u14-q41","e4u14-q43"],
   cpBank:[
    {id:"e4u14-cp01", lesson:"e4u14-l1", level:1, q:"A new deep-water port halves the cost of shipping bananas from a growing region to its main market. In that market, what shifts?", options:[
-     {t:"Demand for bananas shifts left", why:"Shipping costs affect sellers, not how many bananas buyers want at each price."},
-     {t:"Supply of bananas shifts right", ok:true, why:"Yes. Lower costs let sellers offer more at every price, so price tends to fall and quantity to rise."},
-     {t:"Supply of bananas shifts left", why:"A cost cut makes supplying cheaper, which shifts supply to the right, not the left."},
-     {t:"Nothing shifts; the market moves along its curves", why:"A change in costs is a change in conditions, which shifts the supply curve itself."}]},
+     {t:"Demand for bananas shifts left", why:"Shipping costs affect sellers. They don’t change how many bananas buyers want at each price."},
+     {t:"Supply of bananas shifts right", ok:true, why:"With lower shipping costs, sellers can offer more bananas at every price. The price tends to fall and the quantity tends to rise."},
+     {t:"Supply of bananas shifts left", why:"Cheaper shipping makes it easier to supply bananas, so the supply curve moves to the right."},
+     {t:"Nothing shifts; the market moves along its curves", why:"The cost of supplying bananas has changed, and a change in costs shifts the supply curve itself."}]},
    {id:"e4u14-cp02", lesson:"e4u14-l1", level:2, q:"The only ferry to an island raises fares by 10%. Islanders have no other way to reach the mainland, and trips fall by just 2%. What happens to the ferry’s fare revenue?", options:[
-     {t:"It falls, because fewer people travel", why:"Fewer trips, but each pays 10% more; with demand this inelastic, revenue rises."},
-     {t:"It stays the same, because price and quantity changes always cancel", why:"They cancel only when elasticity is exactly 1. Here it is 0.2."},
-     {t:"It rises by roughly 8%", ok:true, why:"Yes. Elasticity is 2 ÷ 10 = 0.2. Revenue is about 1.10 × 0.98 = 1.078 times the old level."},
-     {t:"It doubles, because islanders must pay any price", why:"Islanders still cut trips a little, and nothing suggests revenue doubles from a 10% rise."}]},
+     {t:"It falls, because fewer people travel", why:"Fewer people travel, but each of them pays 10% more. Demand is so inelastic here that revenue rises."},
+     {t:"It stays the same, because price and quantity changes always cancel", why:"The two changes cancel out only when elasticity is 1. Here it’s 0.2."},
+     {t:"It rises by roughly 8%", ok:true, why:"Elasticity is 2 ÷ 10 = 0.2, so the ferry loses few trips. Revenue is about 1.10 × 0.98 = 1.078 times the old level."},
+     {t:"It doubles, because islanders must pay any price", why:"Islanders still travel a little less, and a 10% higher fare is far too small to double the revenue."}]},
    {id:"e4u14-cp03", lesson:"e4u14-l2", level:2, q:"In a mineral-rich country, most mines are foreign-owned and send their profits abroad. How will its GNI compare with its GDP?", options:[
-     {t:"GNI will be higher, because the mines produce a lot", why:"Production counts in GDP; the profits paid abroad are then subtracted to get GNI."},
-     {t:"They will be equal, because the mines and all their output are inside the country", why:"Location puts the output in GDP, but GNI depends on who receives the income."},
-     {t:"GNI cannot be calculated for such a country", why:"GNI is published for almost every country; it simply adjusts for income flows."},
-     {t:"GNI will be lower, as profits paid abroad are subtracted", ok:true, why:"Yes. GNI adds income residents earn abroad and subtracts income sent to non-residents."}]},
+     {t:"GNI will be higher, because the mines produce a lot", why:"The mines’ output counts in GDP. To get GNI, you then subtract the profits that are paid abroad."},
+     {t:"They will be equal, because the mines and all their output are inside the country", why:"The mines’ output counts in GDP because it’s produced inside the country. GNI depends on who receives the income."},
+     {t:"GNI cannot be calculated for such a country", why:"GNI is published for almost every country. You start from GDP and adjust it for income that flows in and out."},
+     {t:"GNI will be lower, as profits paid abroad are subtracted", ok:true, why:"GNI adds the income that residents earn abroad and subtracts the income that goes to non-residents. Here, a lot of mining profit goes to foreign owners."}]},
    {id:"e4u14-cp04", lesson:"e4u14-l2", level:3, q:"Practice figures: a country’s nominal GDP rises by 12% in a year, prices rise by 8%, and population grows by 2%. Roughly how much did real GDP **per person** grow?", options:[
-     {t:"About 12.0%", why:"That is nominal growth of the total, before removing inflation or dividing by population."},
-     {t:"About 4.0%", why:"That removes inflation but forgets that there are 2% more people to share the output."},
-     {t:"About 1.7%", ok:true, why:"Yes. 1.12 ÷ 1.08 ÷ 1.02 is about 1.017, so real output per person grew by about 1.7%."},
-     {t:"About 6.0%", why:"6% adds population growth instead of dividing by it."}]},
+     {t:"About 12.0%", why:"Total nominal GDP grew by 12%. You still have to take out inflation and divide by the larger population."},
+     {t:"About 4.0%", why:"You took out inflation, but there are also 2% more people to share the output."},
+     {t:"About 1.7%", ok:true, why:"1.12 ÷ 1.08 ÷ 1.02 is about 1.017, so real output per person grew by about 1.7%."},
+     {t:"About 6.0%", why:"You added population growth. More people share the output, so you need to divide by it."}]},
    {id:"e4u14-cp05", lesson:"e4u14-l3", level:2, q:"A very large importer of a commodity puts a tariff on it. World sellers have few other buyers, so the world price falls. Who pays part of the tariff?", options:[
-     {t:"Foreign sellers, who now receive a lower price", ok:true, why:"Yes. A large buyer can push the world price down, shifting part of the burden abroad. This is the optimal-tariff idea, and it invites retaliation."},
-     {t:"Only the importer’s own consumers, as always", why:"For a small country that is true; a large buyer can shift part of the cost to foreign sellers."},
-     {t:"Nobody, because the tariff revenue cancels the cost", why:"Revenue is a transfer, not a cancellation; someone still pays it."},
-     {t:"The WTO, which reimburses tariffs", why:"The WTO does not pay or reimburse tariffs."}]},
+     {t:"Foreign sellers, who now receive a lower price", ok:true, why:"This importer buys so much that its tariff pushes the world price down, and foreign sellers carry part of the burden. Economists call this the optimal-tariff idea, but other countries may well retaliate."},
+     {t:"Only the importer’s own consumers, as always", why:"In a small country, that would be true. A very large buyer can shift part of the cost to foreign sellers."},
+     {t:"Nobody, because the tariff revenue cancels the cost", why:"The revenue is a transfer to the government, so somebody still has to pay it."},
+     {t:"The WTO, which reimburses tariffs", why:"The WTO doesn’t pay or reimburse tariffs."}]},
    {id:"e4u14-cp06", lesson:"e4u14-l3", level:3, q:"A country with no domestic producers puts a 15% tariff on an imported medicine that patients cannot do without. Combining Lessons 1 and 3, what follows?", options:[
-     {t:"Domestic producers gain a lot, as in the bicycle example", why:"There are no domestic producers, so nobody at home gains producer surplus."},
-     {t:"Patients bear most of the cost; the tariff raises revenue but protects no industry", ok:true, why:"Yes. With inelastic demand, buyers absorb most of the tariff, and with no local producers it works as a tax, not protection."},
-     {t:"Imports fall sharply, so revenue is close to zero", why:"With inelastic demand, imports fall only a little, so the tariff raises revenue."},
-     {t:"Foreign makers bear all of it, because patients must keep buying the medicine whatever it costs", why:"Patients’ inability to do without is exactly why the burden falls mostly on them."}]},
+     {t:"Domestic producers gain a lot, as in the bicycle example", why:"The country has no domestic producers, so nobody at home gains producer surplus."},
+     {t:"Patients bear most of the cost; the tariff raises revenue but protects no industry", ok:true, why:"Patients need the medicine, so they absorb most of the tariff. There are no local producers to protect, so the tariff is really just a tax."},
+     {t:"Imports fall sharply, so revenue is close to zero", why:"Patients can’t do without the medicine, so imports fall only a little and the tariff does raise revenue."},
+     {t:"Foreign makers bear all of it, because patients must keep buying the medicine whatever it costs", why:"Patients have to keep buying the medicine even when it costs more, so most of the burden falls on them."}]},
    {id:"e4u14-cp07", lesson:"e4u14-l4", level:1, q:"A foreign company buys 40% of the voting shares of a local airline and joins its board. How is this recorded?", options:[
-     {t:"As an export of services in the current account", why:"No service is sold; ownership of an asset changes hands."},
-     {t:"As secondary income, like a remittance", why:"Secondary income covers transfers such as remittances and aid, not purchases of shares."},
-     {t:"As direct investment in the financial account", ok:true, why:"Yes. A lasting stake of 10% or more of voting power is direct investment."},
-     {t:"It is not recorded because it is a private deal", why:"Private cross-border transactions are what the balance of payments records."}]},
+     {t:"As an export of services in the current account", why:"The airline’s owners aren’t selling a service here. They’re selling part of the company, which is an asset."},
+     {t:"As secondary income, like a remittance", why:"Secondary income covers transfers such as remittances and aid. Buying shares isn’t a transfer."},
+     {t:"As direct investment in the financial account", ok:true, why:"A lasting stake with 10% or more of the voting power counts as direct investment, and this company has 40%."},
+     {t:"It is not recorded because it is a private deal", why:"The balance of payments does record private deals when they cross a border."}]},
    {id:"e4u14-cp08", lesson:"e4u14-l4", level:2, q:"A country imports most of its fuel and much of its food. Its currency falls 30% against the dollar. What is the likely effect on its consumer price index?", options:[
-     {t:"It falls, because exports become cheaper", why:"Cheaper exports help foreign buyers; at home, imported goods become more expensive."},
-     {t:"It rises, as imported fuel and food cost more in local currency", ok:true, why:"Yes. A depreciation raises import prices, which feed into the CPI basket, hitting poorer households hardest."},
-     {t:"It stays the same, because the CPI basket counts only goods made inside the country", why:"The CPI basket includes imported goods households buy, such as fuel and food."},
-     {t:"It cannot change, because the CPI is fixed in a base year", why:"The basket is fixed, but its cost is measured every period, so the index moves."}]},
+     {t:"It falls, because exports become cheaper", why:"Cheaper exports help foreign buyers. At home, imported goods become more expensive."},
+     {t:"It rises, as imported fuel and food cost more in local currency", ok:true, why:"When the currency falls, imports cost more, and fuel and food are part of the CPI basket. Poorer households are hit hardest."},
+     {t:"It stays the same, because the CPI basket counts only goods made inside the country", why:"The CPI basket also includes imported goods that households buy, such as fuel and food."},
+     {t:"It cannot change, because the CPI is fixed in a base year", why:"The basket stays the same, but its cost is measured again every period, so the index moves."}]},
    {id:"e4u14-cp09", lesson:"e4u14-l4", level:3, q:"A small country pegs its currency to the dollar and allows capital to move freely. It falls into recession and wants to cut interest rates. What is its dilemma?", options:[
-     {t:"None; a peg lets it set any interest rate it likes", why:"With free capital flows, rates below those abroad push money out and put pressure on the peg."},
-     {t:"It must first ask the IMF to change the peg", why:"Members choose their own regimes; the IMF does not set pegs."},
-     {t:"Cutting rates would make its currency appreciate", why:"Lower rates usually push a currency down, not up."},
-     {t:"Lower rates would push capital out and drain reserves, so it must choose between the peg and the rate cut", ok:true, why:"Yes. This is the impossible trinity: with a fixed rate and free capital, it cannot also run its own monetary policy."}]},
+     {t:"None; a peg lets it set any interest rate it likes", why:"Money can leave freely. If rates at home are lower than abroad, money flows out and puts pressure on the peg."},
+     {t:"It must first ask the IMF to change the peg", why:"IMF members choose their own exchange-rate regimes. The IMF doesn’t set pegs."},
+     {t:"Cutting rates would make its currency appreciate", why:"Lower interest rates usually push a currency down."},
+     {t:"Lower rates would push capital out and drain reserves, so it must choose between the peg and the rate cut", ok:true, why:"This problem is called the impossible trinity. A country with a fixed exchange rate and free capital flows can’t also run its own monetary policy."}]},
    {id:"e4u14-cp10", lesson:"e4u14-l5", level:1, q:"Amara needs the IMF’s growth projection for next year for twenty countries, from one consistent source. Where should she look first?", options:[
-     {t:"The World Development Indicators", why:"WDI reports past values, not IMF projections."},
-     {t:"The International Comparison Program", why:"The ICP produces price comparisons (PPPs), not growth projections."},
-     {t:"The World Economic Outlook database, noting the edition", ok:true, why:"Yes. The WEO gives projections for all members, updated in April and October."},
-     {t:"Each country’s latest consumer price index release from its statistics office", why:"CPI releases report inflation, not growth projections, and are not one consistent source."}]},
+     {t:"The World Development Indicators", why:"WDI reports values for past years. It doesn’t contain the IMF’s projections."},
+     {t:"The International Comparison Program", why:"The ICP compares prices between countries (PPPs). It doesn’t make growth projections."},
+     {t:"The World Economic Outlook database, noting the edition", ok:true, why:"The WEO has projections for all IMF members and is updated in April and October."},
+     {t:"Each country’s latest consumer price index release from its statistics office", why:"CPI releases report inflation, so Amara wouldn’t find growth projections there. She’d also be working with twenty different sources."}]},
    {id:"e4u14-cp11", lesson:"e4u14-l5", level:2, q:"Kiri wants to compare what a typical monthly pension buys in two countries for a social-policy essay. Which conversion fits best?", options:[
-     {t:"Purchasing power parity, because it adjusts for local prices", ok:true, why:"Yes. The question is what the pension buys at home, which is what PPP measures."},
-     {t:"Market exchange rates, because a pension is an amount of money like any other", why:"Market rates suit payments across borders; what a pension buys locally depends on local prices."},
-     {t:"Constant 2015 US dollars at market rates", why:"Constant dollars remove inflation over time but do not adjust for price differences between countries."},
-     {t:"No conversion; compare the local amounts directly", why:"Amounts in different currencies cannot be compared without converting them."}]},
+     {t:"Purchasing power parity, because it adjusts for local prices", ok:true, why:"Kiri wants to know what the pension buys at home, and PPP is made to measure that."},
+     {t:"Market exchange rates, because a pension is an amount of money like any other", why:"Market rates work well for payments across borders. What a pension buys at home depends on local prices."},
+     {t:"Constant 2015 US dollars at market rates", why:"Constant dollars take out inflation over time, but they don’t adjust for price differences between countries."},
+     {t:"No conversion; compare the local amounts directly", why:"The two pensions are in different currencies, so Kiri has to convert them before comparing."}]},
    {id:"e4u14-cp12", lesson:"e4u14-l5", level:3, q:"A report divides a country’s external debt, owed in dollars, by its GDP at PPP, and concludes that the debt burden is small. What is the main problem?", options:[
-     {t:"Nothing; PPP is always the more accurate measure", why:"PPP suits living standards; it is not more accurate for every question."},
-     {t:"Debt should be compared with exports, never with GDP", why:"Debt-to-exports is a useful ratio too, but debt-to-GDP is standard; the problem is the conversion."},
-     {t:"Dollar debt is repaid at market rates, so dividing by PPP-based GDP understates the burden", ok:true, why:"Yes. For a lower-income country PPP-based GDP is much larger than market-rate GDP, so the ratio looks far smaller than the real burden."},
-     {t:"The report should have used real GDP growth instead", why:"Growth rates matter for debt dynamics, but the error here is the mismatch between dollar debt and PPP GDP."}]}
+     {t:"Nothing; PPP is always the more accurate measure", why:"PPP is a good choice for comparing living standards, but it isn’t more accurate for every question."},
+     {t:"Debt should be compared with exports, never with GDP", why:"Comparing debt with exports is useful too, but debt-to-GDP is a standard ratio. The problem here is how GDP was converted."},
+     {t:"Dollar debt is repaid at market rates, so dividing by PPP-based GDP understates the burden", ok:true, why:"For a lower-income country, GDP at PPP is much larger than GDP at market rates. Dividing by it makes the debt look far smaller than the real burden."},
+     {t:"The report should have used real GDP growth instead", why:"Growth does matter for how debt develops over time. But the mistake here is comparing debt in dollars with GDP at PPP."}]}
   ],
   codex:[
    {id:"supply-and-demand", title:"Supply and demand", aka:["demand and supply","market equilibrium","law of demand","law of supply","shortage","surplus"], tags:["economics","markets"],
@@ -1285,233 +1285,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u14-q01", lesson:"e4u14-l1", level:1, q:"What is a market **equilibrium**?", options:[
-     {t:"The price at which the government says goods must be sold", why:"That would be a price control. Equilibrium comes from buyers and sellers, not a decree."},
-     {t:"The price at which the quantity buyers want equals the quantity sellers offer", ok:true, why:"Right. At that price there is neither a shortage nor a surplus, so there is no pressure for the price to change."},
-     {t:"The highest price any buyer is willing to pay", why:"Many buyers would pay more than the equilibrium price; the gap is their consumer surplus."},
-     {t:"The price at which sellers make the largest profit", why:"Equilibrium is where quantities match, not where profit is largest."}]},
+     {t:"The price at which the government says goods must be sold", why:"A price set by the government is a price control. An equilibrium comes from what buyers and sellers do."},
+     {t:"The price at which the quantity buyers want equals the quantity sellers offer", ok:true, why:"At that price there’s no shortage and no surplus, so nothing pushes the price up or down."},
+     {t:"The highest price any buyer is willing to pay", why:"Many buyers would be willing to pay more than the equilibrium price. The difference is their consumer surplus."},
+     {t:"The price at which sellers make the largest profit", why:"In equilibrium, the quantities that buyers want and sellers offer are equal. Sellers don’t necessarily make their largest profit there."}]},
    {id:"e4u14-q02", lesson:"e4u14-l1", level:2, q:"A disease kills many pigs in a large pork-producing country. Using the four-step method, what happens in the pork market?", options:[
-     {t:"Demand shifts left; price falls and quantity falls", why:"The disease affects producers, not how much buyers want at each price."},
-     {t:"Supply shifts right; price falls and quantity rises", why:"Fewer pigs means less supply, a shift to the left."},
-     {t:"Nothing shifts; only the price changes", why:"A change in conditions of production shifts the supply curve."},
-     {t:"Supply shifts left; price rises and quantity falls", ok:true, why:"Right. Sellers can offer less at every price, so the new equilibrium has a higher price and a lower quantity."}]},
+     {t:"Demand shifts left; price falls and quantity falls", why:"The disease affects producers. Buyers still want as much pork as before at each price."},
+     {t:"Supply shifts right; price falls and quantity rises", why:"With fewer pigs, producers have less pork to sell, so supply shifts to the left."},
+     {t:"Nothing shifts; only the price changes", why:"The disease changes the conditions of production, and that shifts the supply curve."},
+     {t:"Supply shifts left; price rises and quantity falls", ok:true, why:"Sellers can offer less pork at every price, so the new equilibrium has a higher price and a lower quantity."}]},
    {id:"e4u14-q03", lesson:"e4u14-l1", level:1, q:"Demand for a good is **inelastic** when…", options:[
-     {t:"the quantity bought changes by a smaller percentage than the price", ok:true, why:"Right. An elasticity below 1 means buyers respond only weakly to price, as with staple food or fuel in the short run."},
-     {t:"the quantity bought does not change at all, whatever the price", why:"That is the extreme case of perfectly inelastic demand; inelastic demand usually still responds a little."},
-     {t:"the good has many close substitutes", why:"Many substitutes make demand elastic, not inelastic."},
-     {t:"the price cannot change because the government fixes it", why:"Elasticity is about how buyers respond to price changes, not whether prices are fixed."}]},
+     {t:"the quantity bought changes by a smaller percentage than the price", ok:true, why:"When elasticity is below 1, buyers react only weakly to a price change. Staple food is an example, and so is fuel in the short run."},
+     {t:"the quantity bought does not change at all, whatever the price", why:"If the quantity didn’t change at all, demand would be perfectly inelastic, which is an extreme case. With inelastic demand, buyers usually still react a little."},
+     {t:"the good has many close substitutes", why:"If a good has many substitutes, buyers can switch easily, so demand is elastic."},
+     {t:"the price cannot change because the government fixes it", why:"Elasticity describes how buyers respond when a price changes. It doesn’t depend on whether the government fixes prices."}]},
    {id:"e4u14-q04", lesson:"e4u14-l1", level:2, q:"World oil output falls by 2% and the oil price rises by about 20%. What best explains such a large price rise?", options:[
-     {t:"Oil companies always raise prices by ten times any cut in output", why:"There is no such rule; the size of the rise depends on elasticities."},
-     {t:"Demand for oil is elastic, so buyers switch quickly", why:"If buyers switched quickly, the price would rise only a little."},
-     {t:"Demand and supply are both inelastic in the short run", ok:true, why:"Right. When buyers can’t easily cut back and new output can’t appear fast, a small shortfall needs a big price change to balance the market."},
-     {t:"Price controls held the price down before the cut", why:"Nothing in the scenario mentions controls; the swing follows from low elasticities."}]},
+     {t:"Oil companies always raise prices by ten times any cut in output", why:"Oil companies don’t follow a rule like this. How far the price rises depends on elasticities."},
+     {t:"Demand for oil is elastic, so buyers switch quickly", why:"If buyers could switch quickly, the price would rise only a little."},
+     {t:"Demand and supply are both inelastic in the short run", ok:true, why:"Buyers can’t easily cut back, and new oil can’t be produced quickly. So even a small shortfall needs a big price change to balance the market."},
+     {t:"Price controls held the price down before the cut", why:"The question doesn’t mention any price controls. Low elasticities are enough to explain a swing like this."}]},
    {id:"e4u14-q05", lesson:"e4u14-l1", level:2, q:"A government puts a tax on cigarettes. Smokers keep buying almost as much as before. Who bears most of the tax?", options:[
-     {t:"Cigarette sellers, because they pay the tax to the government", why:"Who pays the government does not decide the burden; elasticity does."},
-     {t:"Smokers, because their demand is inelastic", ok:true, why:"Right. Buyers who can’t or won’t cut back absorb most of the tax as a higher price."},
-     {t:"Nobody, because the tax money comes back as public spending", why:"Spending the revenue doesn’t change who bears the tax in the market."},
-     {t:"Tobacco farmers in other countries, always", why:"Foreign growers may bear some of the burden if they can’t sell elsewhere, but with inelastic demand most falls on smokers."}]},
+     {t:"Cigarette sellers, because they pay the tax to the government", why:"Sellers hand the money to the government, but that doesn’t decide who bears the tax. Elasticity does."},
+     {t:"Smokers, because their demand is inelastic", ok:true, why:"Buyers who can’t or won’t cut back end up paying most of the tax through a higher price."},
+     {t:"Nobody, because the tax money comes back as public spending", why:"The government may spend the money on useful things, but that doesn’t change who bears the tax in the market."},
+     {t:"Tobacco farmers in other countries, always", why:"Foreign growers may bear some of the tax if they can’t sell elsewhere. But smokers’ demand is inelastic, so most of it falls on them."}]},
    {id:"e4u14-q06", lesson:"e4u14-l1", level:3, q:"Ana reads that a country capped the price of cooking oil below the market price. Within weeks stores ran out and an informal market appeared. What is the best analysis?", options:[
-     {t:"The cap created a shortage, which showed up as lines and informal sales", ok:true, why:"Right. At the low price buyers wanted more and sellers offered less. A binding ceiling below equilibrium creates a shortage, and the scarcity shows up as lines and black-market prices."},
-     {t:"Sellers were simply greedy; the cap had no effect on how much they could offer", why:"The cap lowered the reward for supplying, so sellers offered less; this is the model’s prediction, not just a matter of character."},
-     {t:"The cap must have been set above the market price", why:"A ceiling above the market price would not bind and would cause no shortage."},
-     {t:"Demand for cooking oil must have collapsed", why:"Stores running out points to more demand than supply at the capped price, not less."}]},
+     {t:"The cap created a shortage, which showed up as lines and informal sales", ok:true, why:"At the low price, buyers wanted more cooking oil and sellers offered less. A ceiling below equilibrium creates a shortage, and you can see it in the lines and the black-market prices."},
+     {t:"Sellers were simply greedy; the cap had no effect on how much they could offer", why:"The cap made selling cooking oil less rewarding, so sellers offered less. The model predicts this whether or not the sellers are greedy."},
+     {t:"The cap must have been set above the market price", why:"A ceiling above the market price wouldn’t bind, so it wouldn’t cause a shortage."},
+     {t:"Demand for cooking oil must have collapsed", why:"The stores ran out, so at the capped price people wanted more oil than sellers offered."}]},
    {id:"e4u14-q07", lesson:"e4u14-l1", level:1, q:"What is a **deadweight loss**?", options:[
-     {t:"The revenue a government collects from a tax on a good", why:"Revenue is a transfer to the government; the deadweight loss is what nobody collects."},
-     {t:"The fall in a firm’s profits when its costs rise after a tax", why:"That is a loss to one firm, not the economy-wide loss from trades that no longer happen."},
-     {t:"The value of trades lost because of a tax or price control", ok:true, why:"Right: trades that no longer happen are lost to everyone. Buyers would have valued those units above their cost, but the wedge stopped them being traded."},
-     {t:"The cost of storing unsold goods", why:"Storage costs can follow a price floor, but the deadweight loss is a broader idea."}]},
+     {t:"The revenue a government collects from a tax on a good", why:"Tax revenue is a transfer to the government. A deadweight loss is value that nobody gets."},
+     {t:"The fall in a firm’s profits when its costs rise after a tax", why:"Lower profits are a loss for one firm. A deadweight loss affects the whole economy, because some trades no longer happen."},
+     {t:"The value of trades lost because of a tax or price control", ok:true, why:"Buyers valued these goods at more than they cost to supply, but the tax or price control stopped the trades. That value is lost to everyone."},
+     {t:"The cost of storing unsold goods", why:"A price floor can lead to storage costs, but a deadweight loss is a broader idea."}]},
    {id:"e4u14-q08", lesson:"e4u14-l1", level:3, q:"Oluwaseun argues that a minimum-wage rise must always cut jobs, “because the supply-and-demand diagram says so”. What is the strongest reply from this lesson?", options:[
-     {t:"The diagram says the opposite: price floors always raise employment for everyone", why:"In the simple model a floor above equilibrium reduces the quantity of labor hired."},
-     {t:"Card and Krueger found no job losses after one rise, so the model can fail", ok:true, why:"Right. Card and Krueger (1994) found no fall in fast-food jobs after a rise. Evidence tests the model; where employers have power over wages, the textbook prediction can fail. Other studies, such as Neumark and Wascher (2000), found job losses, so the effect is an empirical question."},
-     {t:"Minimum wages are not price floors, so the model doesn’t apply", why:"A minimum wage is a price floor in the labor market; the question is whether the model’s assumptions fit."},
-     {t:"Economists agree that minimum wages never affect jobs", why:"They don’t agree; effects depend on the size of the rise and the labor market."}]},
+     {t:"The diagram says the opposite: price floors always raise employment for everyone", why:"In the simple model, a wage floor above equilibrium means that fewer workers are hired."},
+     {t:"Card and Krueger found no job losses after one rise, so the model can fail", ok:true, why:"Card and Krueger (1994) found no fall in fast-food jobs after a rise. Where employers have power over wages, the textbook prediction can fail. Other studies, such as Neumark and Wascher (2000), did find job losses, so you have to look at the evidence for each case."},
+     {t:"Minimum wages are not price floors, so the model doesn’t apply", why:"A minimum wage is a price floor in the labor market. What we need to ask is whether the model’s assumptions fit."},
+     {t:"Economists agree that minimum wages never affect jobs", why:"Economists don’t agree on this. The effects depend on the size of the rise and on the labor market."}]},
    {id:"e4u14-q09", lesson:"e4u14-l1", level:2, q:"Which statement would Karl Polanyi most likely make?", options:[
-     {t:"Prices carry information no planner could gather", why:"That is Hayek’s argument."},
-     {t:"People often choose in ways the standard model doesn’t predict", why:"That is the behavioral economists’ argument."},
-     {t:"Whole economies can get stuck with idle workers unless demand is supported", why:"That is Keynes’s argument."},
-     {t:"Markets are embedded in society and provoke counter-movements", ok:true, why:"Right: markets are created and embedded in society, and their spread provokes protective counter-movements. This is the double movement, in *The Great Transformation* (1944)."}]},
+     {t:"Prices carry information no planner could gather", why:"Hayek made this argument about prices and planners."},
+     {t:"People often choose in ways the standard model doesn’t predict", why:"Behavioral economists make this argument."},
+     {t:"Whole economies can get stuck with idle workers unless demand is supported", why:"Keynes made this argument about idle workers and demand."},
+     {t:"Markets are embedded in society and provoke counter-movements", ok:true, why:"Polanyi said that markets are created and embedded in society, and that people push back to protect themselves when markets spread. He called this the double movement, in *The Great Transformation* (1944)."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u14-q10", lesson:"e4u14-l2", level:1, q:"Why does GDP count only **final** goods and services?", options:[
-     {t:"So that inputs are not counted twice", ok:true, why:"Right: inputs such as flour would otherwise be counted again inside the bread. Counting every sale would count the same value several times; value added avoids this."},
-     {t:"Because intermediate goods are always imported", why:"Many inputs are made at home; the rule is about double counting, not origin."},
+     {t:"So that inputs are not counted twice", ok:true, why:"The flour in a loaf is already part of the price of the bread. If you counted every sale, you’d count the same value several times, and value added avoids this."},
+     {t:"Because intermediate goods are always imported", why:"Many inputs are made at home. Where they come from isn’t the reason for the rule."},
      {t:"Because only consumers’ purchases matter", why:"Investment, government purchases and exports are final uses too."},
-     {t:"Because intermediate goods are not sold for money", why:"They are sold, between firms; that is exactly why counting them would double-count."}]},
+     {t:"Because intermediate goods are not sold for money", why:"Firms do sell intermediate goods to each other for money. If GDP included those sales, it would count the same value twice."}]},
    {id:"e4u14-q11", lesson:"e4u14-l2", level:2, q:"Practice figures: consumption 500, investment 150, government purchases 120, exports 200, imports 230. What is GDP?", options:[
-     {t:"970", why:"970 adds exports but forgets to subtract imports."},
-     {t:"1,200", why:"1,200 adds imports instead of subtracting them."},
-     {t:"740", ok:true, why:"Right. 500 + 150 + 120 + (200 − 230) = 740."},
-     {t:"770", why:"770 leaves out net exports entirely; here they are −30."}]},
+     {t:"970", why:"You added exports but forgot to subtract imports."},
+     {t:"1,200", why:"You added imports. They need to be subtracted."},
+     {t:"740", ok:true, why:"Add the parts: 500 + 150 + 120 + (200 − 230) = 740."},
+     {t:"770", why:"You left out net exports. Here they’re 200 − 230 = −30."}]},
    {id:"e4u14-q12", lesson:"e4u14-l2", level:2, q:"Country M’s nominal GDP grew by 30% last year while prices rose by 25%. What happened to real GDP?", options:[
-     {t:"It grew by about 30%", why:"That is nominal growth; most of it was inflation."},
-     {t:"It grew by about 4%", ok:true, why:"Right. 1.30 ÷ 1.25 − 1 = 0.04. With high inflation the subtraction shortcut (5%) overstates it."},
-     {t:"It grew by about 55%", why:"You added inflation instead of removing it."},
-     {t:"It fell by about 5%", why:"Nominal growth exceeded inflation, so real GDP rose."}]},
+     {t:"It grew by about 30%", why:"Nominal GDP grew by 30%, but most of that was inflation."},
+     {t:"It grew by about 4%", ok:true, why:"Divide to take out inflation: 1.30 ÷ 1.25 − 1 = 0.04. When inflation is high, the subtraction shortcut (5%) gives a figure that’s too high."},
+     {t:"It grew by about 55%", why:"You added inflation to nominal growth. Real growth needs inflation taken out."},
+     {t:"It fell by about 5%", why:"Nominal GDP grew faster than prices, so real GDP rose."}]},
    {id:"e4u14-q13", lesson:"e4u14-l2", level:1, q:"How is the **unemployment rate** calculated under the ILO definition?", options:[
-     {t:"People without a job as a share of the whole population", why:"Children, retirees and people not looking are not counted as unemployed."},
-     {t:"People receiving unemployment benefits as a share of all workers", why:"Benefit rules vary by country; the ILO measure comes from surveys of who is looking and available."},
-     {t:"People without a job as a share of all working-age adults", why:"The denominator is the labor force, not all working-age adults."},
-     {t:"Jobless people looking for work, as a share of the labor force", ok:true, why:"Right: people without work who are available and looking. The labor force is the employed plus the unemployed."}]},
+     {t:"People without a job as a share of the whole population", why:"Children, retirees and people who aren’t looking for work don’t count as unemployed."},
+     {t:"People receiving unemployment benefits as a share of all workers", why:"The rules for benefits differ from country to country. The ILO measure uses surveys that ask who is looking for work and available."},
+     {t:"People without a job as a share of all working-age adults", why:"The rate is a share of the labor force, which doesn’t include all working-age adults."},
+     {t:"Jobless people looking for work, as a share of the labor force", ok:true, why:"The ILO counts people who have no work, are available and are looking for a job. The labor force is the employed plus the unemployed."}]},
    {id:"e4u14-q14", lesson:"e4u14-l2", level:2, q:"Practice figures: a basket of goods cost 400 last year and 430 this year. What is the inflation rate?", options:[
-     {t:"7.5%", ok:true, why:"Right. 30 ÷ 400 = 0.075."},
-     {t:"30%", why:"30 is the change in cost, not a percentage."},
-     {t:"7.0%", why:"7.0% is 30 ÷ 430, using the new cost as the base."},
-     {t:"107.5%", why:"107.5 is this year’s index if last year is 100; inflation is the change, 7.5%."}]},
+     {t:"7.5%", ok:true, why:"The basket costs 30 more than last year, and 30 ÷ 400 = 0.075."},
+     {t:"30%", why:"The basket costs 30 more, but that’s an amount of money. Turn it into a percentage of last year’s cost."},
+     {t:"7.0%", why:"You divided 30 by 430, the new cost. Use last year’s cost as the base."},
+     {t:"107.5%", why:"107.5 is this year’s index if last year is 100. Inflation is only the change, 7.5%."}]},
    {id:"e4u14-q15", lesson:"e4u14-l2", level:3, q:"Priya compares two countries. At market exchange rates A’s GDP per person is three times B’s; at PPP it is only 1.5 times. What does this tell her?", options:[
-     {t:"The PPP figures must contain an error, because the two measures should agree", why:"A narrowing gap at PPP is normal when price levels differ."},
-     {t:"B’s currency is overvalued at market rates", why:"The pattern suggests B’s money buys more at home than its market rate implies, the opposite."},
-     {t:"Prices in B are much lower than in A", ok:true, why:"Right. A dollar converted at market rates buys more in B. PPP corrects for B’s lower price level, so the gap in purchasing power is smaller than the gap at market rates."},
-     {t:"A grew faster than B last year, which changed the gap", why:"These are levels in one year; they say nothing about growth."}]},
+     {t:"The PPP figures must contain an error, because the two measures should agree", why:"Price levels differ between countries, so it’s normal for the gap to be smaller at PPP."},
+     {t:"B’s currency is overvalued at market rates", why:"The figures suggest the opposite. B’s money buys more at home than its market rate would make you think."},
+     {t:"Prices in B are much lower than in A", ok:true, why:"A dollar converted at the market rate buys more in B than in A. PPP takes B’s lower prices into account, so the gap in what people can buy is smaller."},
+     {t:"A grew faster than B last year, which changed the gap", why:"These figures show levels in one year. They don’t tell Priya how fast either country grew."}]},
    {id:"e4u14-q16", lesson:"e4u14-l2", level:1, q:"According to the World Bank’s International Comparison Program, which economy was the largest in 2021 at PPP?", options:[
-     {t:"The United States, with 15.5% of world GDP", why:"The United States was second at PPP, though larger at market exchange rates."},
-     {t:"China, with 18.9% of world GDP", ok:true, why:"Right: about 28.8 trillion dollars in PPP terms."},
-     {t:"India, with 7.2% of world GDP", why:"India was third at PPP."},
-     {t:"The European Union as a single country", why:"The ICP ranks economies, and the EU is not one country; China ranked first."}]},
+     {t:"The United States, with 15.5% of world GDP", why:"The United States came second at PPP, though its economy was larger at market exchange rates."},
+     {t:"China, with 18.9% of world GDP", ok:true, why:"China’s economy was worth about 28.8 trillion dollars in PPP terms in 2021."},
+     {t:"India, with 7.2% of world GDP", why:"India came third at PPP."},
+     {t:"The European Union as a single country", why:"The ICP ranks economies, and the EU isn’t one country. China came first."}]},
    {id:"e4u14-q17", lesson:"e4u14-l2", level:3, q:"A minister says: “Our unemployment rate is only 3%, lower than in many rich countries. So our labor market is healthier.” Hana, a policy adviser, is unsure. What is the best question to ask next?", options:[
-     {t:"What is the GDP deflator, and how fast did it rise?", why:"The deflator measures prices, not labor-market health."},
-     {t:"How many work informally, and what is the participation rate?", ok:true, why:"Right. In many economies low measured unemployment hides informal work and underemployment, and people who stop looking drop out of the count."},
-     {t:"Is the rate measured in PPP dollars or at market rates?", why:"Unemployment rates are percentages of the labor force, not money."},
-     {t:"How large is the current account deficit, as a share of GDP?", why:"That concerns external accounts, not whether the labor market is healthy."}]},
+     {t:"What is the GDP deflator, and how fast did it rise?", why:"The deflator measures prices. It won’t tell Hana how healthy the labor market is."},
+     {t:"How many work informally, and what is the participation rate?", ok:true, why:"In many economies, a low unemployment rate hides informal work and underemployment. People who stop looking for work also drop out of the count."},
+     {t:"Is the rate measured in PPP dollars or at market rates?", why:"The unemployment rate is a percentage of the labor force, so it isn’t measured in any currency."},
+     {t:"How large is the current account deficit, as a share of GDP?", why:"The current account is about payments to and from other countries. It won’t tell Hana whether the labor market is healthy."}]},
    {id:"e4u14-q18", lesson:"e4u14-l2", level:2, q:"Which of these is **not** counted in GDP?", options:[
-     {t:"A hospital’s paid nursing services", why:"Paid services are counted."},
-     {t:"New houses built this year", why:"New construction is investment, counted in GDP."},
-     {t:"Unpaid care of a parent by a family member at home", ok:true, why:"Right. Most unpaid household work is outside GDP, the gap Waring’s *If Women Counted* (1988) highlighted."},
-     {t:"Exports of software to foreign firms", why:"Exports are part of GDP (net of imports)."}]},
+     {t:"A hospital’s paid nursing services", why:"The hospital’s nursing services are paid for, so they count."},
+     {t:"New houses built this year", why:"New houses count as investment, which is part of GDP."},
+     {t:"Unpaid care of a parent by a family member at home", ok:true, why:"Most unpaid work at home is left out of GDP. Waring drew attention to this gap in *If Women Counted* (1988)."},
+     {t:"Exports of software to foreign firms", why:"Exports are part of GDP, and imports are then subtracted."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u14-q19", lesson:"e4u14-l3", level:1, q:"A country has a **comparative advantage** in a good when…", options:[
-     {t:"it can make more of the good than any other country", why:"That is absolute advantage."},
-     {t:"its opportunity cost is lower than its partner’s", ok:true, why:"Right: its opportunity cost of making the good is lower than its trading partner’s. Trade based on comparative advantage can benefit both partners."},
-     {t:"it exports more of the good than it imports", why:"Trade flows can reflect comparative advantage, but the definition is about opportunity cost."},
-     {t:"its government subsidizes the good", why:"Subsidies can make a good cheap, but comparative advantage is about real costs of production."}]},
+     {t:"it can make more of the good than any other country", why:"A country that can make more of a good than others has an absolute advantage."},
+     {t:"its opportunity cost is lower than its partner’s", ok:true, why:"A country with a comparative advantage gives up less of other goods to make this one than its trading partner does. If both trade on that basis, both can benefit."},
+     {t:"it exports more of the good than it imports", why:"Exports can be a result of comparative advantage, but the definition is about opportunity cost."},
+     {t:"its government subsidizes the good", why:"A subsidy can make a good cheap for buyers, but comparative advantage depends on the real cost of making it."}]},
    {id:"e4u14-q20", lesson:"e4u14-l3", level:2, q:"Mei says: “Country X is better than Country Y at making both cloth and computers. So X can’t gain from trading with Y.” What is the correction?", options:[
-     {t:"She is right; trade only helps when each country is better at one good", why:"Ricardo showed the opposite: what matters is relative cost, not absolute ability."},
-     {t:"X should stop making both goods", why:"Specializing means making more of one good, not stopping production altogether."},
-     {t:"Y will refuse to trade, because it is worse at both", why:"Y also gains by specializing where its opportunity cost is lower."},
-     {t:"X can still gain by specializing where its advantage is greatest", ok:true, why:"Right. X should make the good where its advantage is greatest and import the other. Opportunity costs differ, so both can gain at a price between them."}]},
+     {t:"She is right; trade only helps when each country is better at one good", why:"Ricardo showed the opposite. Relative cost decides who gains from trade, and absolute ability doesn’t."},
+     {t:"X should stop making both goods", why:"A country that specializes makes more of one good. It doesn’t stop making everything."},
+     {t:"Y will refuse to trade, because it is worse at both", why:"Y gains too, by specializing in the good where its opportunity cost is lower."},
+     {t:"X can still gain by specializing where its advantage is greatest", ok:true, why:"X should make the good where its advantage is greatest and import the other one. The opportunity costs differ, so both countries gain if the price is somewhere between them."}]},
    {id:"e4u14-q21", lesson:"e4u14-l3", level:1, q:"The Heckscher–Ohlin model predicts that a labor-abundant country will export…", options:[
-     {t:"goods that use a lot of labor, such as garments", ok:true, why:"Right. Countries export goods that use their abundant factors intensively."},
-     {t:"goods that use a lot of capital, such as aircraft", why:"That is what a capital-abundant country would export."},
-     {t:"only raw materials", why:"The model is about factor intensity, not raw versus processed goods."},
-     {t:"the same goods it imports", why:"Intra-industry trade is explained by Krugman’s new trade theory, not Heckscher–Ohlin."}]},
+     {t:"goods that use a lot of labor, such as garments", ok:true, why:"This country has plenty of workers, so it exports goods that take a lot of labor to make. In the model, countries export goods that use their abundant factors intensively."},
+     {t:"goods that use a lot of capital, such as aircraft", why:"A country with abundant capital would export goods like aircraft."},
+     {t:"only raw materials", why:"The model looks at how much labor or capital a good needs. It doesn’t matter whether the good is raw or processed."},
+     {t:"the same goods it imports", why:"Krugman’s new trade theory explains why countries export and import similar goods. Heckscher–Ohlin doesn’t."}]},
    {id:"e4u14-q22", lesson:"e4u14-l3", level:2, q:"In the standard model of a small country, what happens when it **removes** a tariff on shoes?", options:[
-     {t:"Domestic shoemakers gain and buyers lose", why:"The reverse: the price falls, so buyers gain and shoemakers lose."},
-     {t:"Buyers gain more than producers and the treasury lose", ok:true, why:"Right, so the country gains overall. The deadweight loss of the tariff disappears; the losers are concentrated among shoemakers."},
-     {t:"Nobody gains, because the money just moves abroad to foreign firms", why:"Buyers pay less for shoes; the national gain is the deadweight loss recovered."},
-     {t:"The world price of shoes rises", why:"A small country can’t move the world price."}]},
+     {t:"Domestic shoemakers gain and buyers lose", why:"It’s the other way around: the price falls, so buyers gain and shoemakers lose."},
+     {t:"Buyers gain more than producers and the treasury lose", ok:true, why:"The country gains overall, because the deadweight loss of the tariff disappears. The losses fall mainly on a small group, the shoemakers."},
+     {t:"Nobody gains, because the money just moves abroad to foreign firms", why:"Buyers pay less for shoes, so they gain. The country as a whole gets back the deadweight loss."},
+     {t:"The world price of shoes rises", why:"A small country buys too few shoes to change the world price."}]},
    {id:"e4u14-q23", lesson:"e4u14-l3", level:3, q:"Tomás compares a 25% tariff on imported cars with a quota that produces the same rise in car prices. Licenses for the quota are given free to a few importers. What is the main difference?", options:[
-     {t:"The quota raises car prices more than the tariff does", why:"By assumption both raise prices by the same amount."},
-     {t:"The tariff protects domestic carmakers; the quota does not", why:"Both raise the domestic price, so both protect domestic carmakers."},
-     {t:"The tariff earns revenue for the state; the quota gives that gap to license holders", ok:true, why:"Right. With free licenses the treasury gives the money away as a quota rent."},
-     {t:"The quota has no deadweight loss, because no tax is collected", why:"Both create deadweight losses, because both raise the price and cut trade."}]},
+     {t:"The quota raises car prices more than the tariff does", why:"The question says that both raise car prices by the same amount."},
+     {t:"The tariff protects domestic carmakers; the quota does not", why:"Both raise the price of cars at home, so both protect domestic carmakers."},
+     {t:"The tariff earns revenue for the state; the quota gives that gap to license holders", ok:true, why:"With a tariff, the state collects the price gap. When licenses are free, the importers who hold them keep that money as a quota rent."},
+     {t:"The quota has no deadweight loss, because no tax is collected", why:"Both raise the price and cut trade, so both create deadweight losses."}]},
    {id:"e4u14-q24", lesson:"e4u14-l3", level:2, q:"A large rice exporter bans exports. What is the most likely effect on importing countries?", options:[
-     {t:"Lower world rice prices, because more rice stays in the market", why:"Rice that stays at home is removed from the world market, so world supply falls."},
-     {t:"No effect, because demand for rice is elastic", why:"Demand for staple food is inelastic, which makes the price effect larger, not smaller."},
-     {t:"Higher world rice prices, sharply so because demand for staples is inelastic", ok:true, why:"Right. Less supply on the world market and inelastic demand mean a big price rise for importers."},
+     {t:"Lower world rice prices, because more rice stays in the market", why:"The rice stays at home, so there’s less of it on the world market."},
+     {t:"No effect, because demand for rice is elastic", why:"Rice is a staple food, so demand for it is inelastic. That makes the effect on the price larger."},
+     {t:"Higher world rice prices, sharply so because demand for staples is inelastic", ok:true, why:"There’s less rice on the world market, but people still need to eat. With inelastic demand, the price rises a lot for importers."},
      {t:"Higher prices only inside the exporting country", why:"An export ban usually lowers prices at home and raises them abroad."}]},
    {id:"e4u14-q25", lesson:"e4u14-l3", level:3, q:"A government plans tariffs on imported steel to protect its steel mills. Its car and machinery makers buy much of that steel. What should an analyst point out?", options:[
-     {t:"The tariff helps everyone in the steel value chain", why:"It helps steel mills but raises costs for firms that use steel."},
-     {t:"Steel-using industries face higher costs and may lose more", ok:true, why:"Right: higher costs for steel users may cost more jobs and exports than the mills gain. In value chains a tariff on an input is a tax on the industries that use it; studies weigh both effects."},
+     {t:"The tariff helps everyone in the steel value chain", why:"The tariff helps the steel mills, but it raises costs for firms that use steel."},
+     {t:"Steel-using industries face higher costs and may lose more", ok:true, why:"A tariff on steel works like a tax on the industries that use it. They may lose more jobs and exports than the mills gain, so studies weigh both effects."},
      {t:"The tariff will be paid entirely by foreign steelmakers, not buyers", why:"Importers pay the tariff, and much of the cost usually reaches domestic buyers."},
-     {t:"Tariffs on inputs have no effect on exports", why:"Higher input costs make exports less competitive."}]},
+     {t:"Tariffs on inputs have no effect on exports", why:"If steel costs more, cars and machines cost more to make, so they’re harder to sell abroad."}]},
    {id:"e4u14-q26", lesson:"e4u14-l3", level:1, q:"Which work argues that rich countries protected their own industries while developing, then urged free trade on others?", options:[
      {t:"Rodrik, *The Globalization Paradox* (2011)", why:"Rodrik argues that hyperglobalization clashes with democracy and national sovereignty."},
-     {t:"Ricardo, *On the Principles of Political Economy and Taxation* (1817)", why:"Ricardo set out comparative advantage, the core of the case for trade."},
-     {t:"Waring, *If Women Counted* (1988)", why:"Waring wrote about unpaid work left out of national accounts."},
-     {t:"Chang, *Kicking Away the Ladder* (2002)", ok:true, why:"Right. Chang’s title names the argument."}]},
+     {t:"Ricardo, *On the Principles of Political Economy and Taxation* (1817)", why:"Ricardo’s book explains comparative advantage, which is at the center of the case for trade."},
+     {t:"Waring, *If Women Counted* (1988)", why:"Waring’s book is about unpaid work that national accounts leave out."},
+     {t:"Chang, *Kicking Away the Ladder* (2002)", ok:true, why:"The title sums up Chang’s argument: rich countries climbed the ladder of protection and then kicked it away so others couldn’t use it."}]},
    {id:"e4u14-q27", lesson:"e4u14-l3", level:2, q:"Opening to trade raises a country’s total income but closes factories in two regions. What is the **compensation principle**?", options:[
-     {t:"Winners gain enough that they could compensate the losers", ok:true, why:"Right: the winners could compensate the losers and still be better off. Whether governments actually compensate losers, for example through retraining or regional aid, is a political choice."},
-     {t:"A WTO rule that exporters must pay importers’ losses", why:"No such WTO rule exists."},
-     {t:"The rule that tariffs must be removed when losers are compensated", why:"The principle is about whether gains exceed losses, not a rule about tariffs."},
-     {t:"The claim that nobody loses from trade", why:"The principle starts from the fact that some do lose."}]},
+     {t:"Winners gain enough that they could compensate the losers", ok:true, why:"The winners could pay the losers back and still be better off. Whether governments do this, for example through retraining or regional aid, is a political choice."},
+     {t:"A WTO rule that exporters must pay importers’ losses", why:"The WTO has no rule like this."},
+     {t:"The rule that tariffs must be removed when losers are compensated", why:"The principle asks whether the gains are larger than the losses. It isn’t a rule about tariffs."},
+     {t:"The claim that nobody loses from trade", why:"The principle accepts that some people do lose from trade."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u14-q28", lesson:"e4u14-l4", level:1, q:"Where are remittances from workers abroad recorded in the balance of payments?", options:[
-     {t:"In the financial account, as direct investment", why:"Direct investment is a lasting stake in a firm; remittances are transfers."},
-     {t:"In the current account, as secondary income", ok:true, why:"Right. Transfers such as remittances and aid are secondary income."},
-     {t:"In the capital account, as debt forgiveness", why:"The capital account covers items such as debt forgiveness; remittances are current transfers."},
-     {t:"They are not recorded, because they are private", why:"Private transactions across borders are exactly what the BoP records."}]},
+     {t:"In the financial account, as direct investment", why:"Direct investment means a lasting stake in a firm. Workers who send money home are making a transfer."},
+     {t:"In the current account, as secondary income", ok:true, why:"Transfers such as remittances and aid are secondary income."},
+     {t:"In the capital account, as debt forgiveness", why:"The capital account covers items such as debt forgiveness. Remittances are current transfers."},
+     {t:"They are not recorded, because they are private", why:"The balance of payments does record private transactions when they cross a border."}]},
    {id:"e4u14-q29", lesson:"e4u14-l4", level:2, q:"Country T has a current account deficit of 6% of GDP. What must be true, apart from errors and omissions?", options:[
-     {t:"Its exports must have fallen since last year", why:"A deficit can arise from strong imports, high investment or income payments, not only falling exports."},
-     {t:"Its central bank must be printing money to pay for imports", why:"Nothing in the BoP identity requires that."},
-     {t:"It is borrowing abroad or selling assets, net, worth about 6% of GDP", ok:true, why:"Right. The financial account mirrors the current account: the country borrows from foreigners or sells them assets."},
-     {t:"It must have a trade surplus with every partner", why:"The overall deficit means the opposite on balance; bilateral balances can vary."}]},
+     {t:"Its exports must have fallen since last year", why:"Exports don’t have to fall for this. Strong imports, high investment or income payments can also lead to a deficit."},
+     {t:"Its central bank must be printing money to pay for imports", why:"The balance of payments doesn’t tell you that the central bank is printing money. A country can have a deficit without it."},
+     {t:"It is borrowing abroad or selling assets, net, worth about 6% of GDP", ok:true, why:"The financial account mirrors the current account. The country pays for its deficit by borrowing from foreigners or selling them assets."},
+     {t:"It must have a trade surplus with every partner", why:"An overall deficit means that the country isn’t in surplus on balance. With single partners, the balance can go either way."}]},
    {id:"e4u14-q30", lesson:"e4u14-l4", level:2, q:"The rupiah moves from 15,000 to 16,500 per US dollar. Which statement is correct?", options:[
-     {t:"The rupiah appreciated by 10%", why:"More rupiah per dollar means the rupiah buys fewer dollars: it depreciated."},
-     {t:"The dollar depreciated against the rupiah", why:"The dollar now buys more rupiah, so it appreciated."},
-     {t:"Nothing changed in value, only the way the rate is quoted", why:"The rate itself moved; the currencies’ values changed relative to each other."},
-     {t:"The dollar rose 10%; the rupiah fell about 9%", ok:true, why:"Right: the dollar appreciated by 10% and the rupiah depreciated by about 9%. 1,500 ÷ 15,000 = 10% for the dollar; the rupiah’s dollar value fell from 1/15,000 to 1/16,500, about 9.1%."}]},
+     {t:"The rupiah appreciated by 10%", why:"You now need more rupiah to buy a dollar, so each rupiah buys less. The rupiah depreciated."},
+     {t:"The dollar depreciated against the rupiah", why:"The dollar now buys more rupiah than before, so it appreciated."},
+     {t:"Nothing changed in value, only the way the rate is quoted", why:"The rate is quoted the same way as before, in rupiah per dollar. The currencies’ values changed relative to each other."},
+     {t:"The dollar rose 10%; the rupiah fell about 9%", ok:true, why:"The dollar went up by 1,500 ÷ 15,000 = 10%. The rupiah’s value in dollars fell from 1/15,000 to 1/16,500, which is about 9.1%."}]},
    {id:"e4u14-q31", lesson:"e4u14-l4", level:1, q:"Which force would usually make a floating currency **appreciate**?", options:[
-     {t:"Higher inflation than in partner countries", why:"Higher inflation erodes purchasing power and tends to weaken a currency."},
-     {t:"A sharp fall in the price of the country’s main export", why:"Less foreign demand for the currency tends to weaken it."},
-     {t:"A rise in interest rates at home relative to abroad", ok:true, why:"Right. Higher returns attract investors, who must buy the currency."},
-     {t:"Investors’ fear of a political crisis", why:"Fear usually makes investors sell the currency."}]},
+     {t:"Higher inflation than in partner countries", why:"Higher inflation means that the money buys less and less, and that tends to weaken a currency."},
+     {t:"A sharp fall in the price of the country’s main export", why:"The country earns less from its exports, so foreigners need less of its currency. That tends to weaken it."},
+     {t:"A rise in interest rates at home relative to abroad", ok:true, why:"Higher interest rates attract foreign investors, and they have to buy the currency to invest there."},
+     {t:"Investors’ fear of a political crisis", why:"Investors who are afraid of a crisis usually sell the currency."}]},
    {id:"e4u14-q32", lesson:"e4u14-l4", level:2, q:"Kenji says: “Our currency fell 20%. That is bad for everyone.” Which reply is most accurate?", options:[
-     {t:"It helps exporters, hurts importers and raises foreign-currency debts", ok:true, why:"Right: it also raises the burden of any debts owed in foreign currency. Who gains and who loses depends on what people sell, buy and owe."},
-     {t:"It helps everyone in the country, because exports become cheaper for foreign buyers", why:"Importers and foreign-currency borrowers lose."},
-     {t:"It affects only foreign tourists", why:"It affects import prices, inflation, exporters and debtors at home."},
-     {t:"It has no effect on prices at home", why:"Imported goods become more expensive in local currency, which pushes up inflation."}]},
+     {t:"It helps exporters, hurts importers and raises foreign-currency debts", ok:true, why:"A weaker currency also makes debts in foreign currency harder to pay back. Who gains and who loses depends on what people sell, buy and owe."},
+     {t:"It helps everyone in the country, because exports become cheaper for foreign buyers", why:"Importers lose, and so do people who borrowed in foreign currency."},
+     {t:"It affects only foreign tourists", why:"A weaker currency also affects import prices, inflation, exporters and debtors at home."},
+     {t:"It has no effect on prices at home", why:"Imported goods cost more in local currency, and that pushes up inflation."}]},
    {id:"e4u14-q33", lesson:"e4u14-l4", level:1, q:"How does a central bank defend a pegged exchange rate when people are selling its currency?", options:[
-     {t:"It sells its own currency and buys dollars", why:"That would push its currency down further."},
-     {t:"It buys its own currency with reserves", ok:true, why:"Right: it buys its own currency with foreign-exchange reserves, and may raise interest rates. Higher rates make holding the currency more attractive."},
-     {t:"It cuts interest rates to encourage borrowing", why:"Lower rates would make the currency less attractive."},
-     {t:"It asks the IMF to set a new rate", why:"The IMF lends and advises, but it does not set members’ exchange rates."}]},
+     {t:"It sells its own currency and buys dollars", why:"If the bank sold its own currency too, the rate would fall even further."},
+     {t:"It buys its own currency with reserves", ok:true, why:"The central bank uses its foreign-exchange reserves to buy the currency that others are selling. It may also raise interest rates, so that holding the currency becomes more attractive."},
+     {t:"It cuts interest rates to encourage borrowing", why:"With lower interest rates, people would have even less reason to hold the currency."},
+     {t:"It asks the IMF to set a new rate", why:"The IMF lends money and gives advice, but it doesn’t set its members’ exchange rates."}]},
    {id:"e4u14-q34", lesson:"e4u14-l4", level:3, q:"Fatima studies a country in the mid-1990s. It has a fixed exchange rate and a current account deficit of 8% of GDP. Its banks borrow short-term in dollars to lend for property. Which risk should she highlight?", options:[
-     {t:"Deflation caused by households saving too much", why:"The country is saving too little relative to investment, not too much."},
-     {t:"A trade war with its neighbors over its exports", why:"Nothing in the profile points to trade disputes."},
-     {t:"A speculative attack, then dollar debts swelling as the currency falls", ok:true, why:"Right. This is close to Thailand’s position before July 1997: short-term foreign-currency debt plus a peg and a large deficit."},
-     {t:"A lasting rise in the currency’s value as capital flows in", why:"Large deficits funded by short-term debt usually lead to pressure for a fall, not a rise."}]},
+     {t:"Deflation caused by households saving too much", why:"This country has a current account deficit, so it saves too little compared with what it invests."},
+     {t:"A trade war with its neighbors over its exports", why:"The description doesn’t mention any trade disputes."},
+     {t:"A speculative attack, then dollar debts swelling as the currency falls", ok:true, why:"Thailand was in a similar position before July 1997, with short-term debt in foreign currency, a peg and a large deficit."},
+     {t:"A lasting rise in the currency’s value as capital flows in", why:"When a large deficit is paid for with short-term debt, the currency usually comes under pressure to fall."}]},
    {id:"e4u14-q35", lesson:"e4u14-l4", level:2, q:"Which statement about the 1997–98 Asian crisis is supported by the IMF’s own later review?", options:[
-     {t:"The crisis was caused only by speculators, not by any weakness in the countries", why:"The IMF pointed to domestic weaknesses such as unhedged short-term foreign borrowing."},
-     {t:"The IMF’s programs were flawless", why:"The IMF said its advice “was not flawless”."},
-     {t:"Capital controls were the IMF’s main recommendation", why:"Malaysia imposed controls outside an IMF program."},
-     {t:"The programs’ initial fiscal targets were, in hindsight, too tight", ok:true, why:"Right. The IMF accepted that fiscal easing should have come earlier."}]},
+     {t:"The crisis was caused only by speculators, not by any weakness in the countries", why:"The IMF also pointed to weaknesses inside the countries, such as unhedged short-term borrowing from abroad."},
+     {t:"The IMF’s programs were flawless", why:"The IMF itself said that its advice “was not flawless”."},
+     {t:"Capital controls were the IMF’s main recommendation", why:"Malaysia did impose capital controls, but it did so outside an IMF program."},
+     {t:"The programs’ initial fiscal targets were, in hindsight, too tight", ok:true, why:"The IMF accepted that governments should have been allowed to ease their budgets earlier."}]},
    {id:"e4u14-q36", lesson:"e4u14-l4", level:3, q:"Dmitri argues: “Country S’s large current account surplus proves it is economically stronger than Country D, which runs a deficit.” What is the best critique?", options:[
-     {t:"A surplus shows S saves more than it invests, not that it is stronger", ok:true, why:"Right: D may be borrowing to finance productive investment. By the saving–investment identity, balances reflect saving and investment choices, not strength as such."},
-     {t:"Surpluses are always a sign of weakness", why:"Neither surpluses nor deficits are good or bad in themselves."},
-     {t:"Current accounts can’t be compared between countries of different sizes", why:"They can, usually as a share of GDP."},
-     {t:"D’s deficit must mean S is cheating in trade", why:"Overall balances reflect saving and investment, not any partner’s conduct."}]},
+     {t:"A surplus shows S saves more than it invests, not that it is stronger", ok:true, why:"D may be borrowing to pay for productive investment. A country’s balance reflects how much it saves and invests, and that doesn’t tell you how strong it is."},
+     {t:"Surpluses are always a sign of weakness", why:"Surpluses and deficits aren’t good or bad in themselves."},
+     {t:"Current accounts can’t be compared between countries of different sizes", why:"You can compare them, usually as a share of GDP."},
+     {t:"D’s deficit must mean S is cheating in trade", why:"A country’s overall balance reflects its saving and investment. It doesn’t show that a partner is cheating."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u14-q37", lesson:"e4u14-l5", level:1, q:"How often is the IMF’s World Economic Outlook database updated?", options:[
-     {t:"Every month", why:"The WEO is a twice-yearly product; other IMF data are monthly."},
-     {t:"Twice a year, in April and October", ok:true, why:"Right, with the report of the same name."},
-     {t:"Once every five years", why:"That is closer to the cycle of ICP price rounds."},
-     {t:"Only when a country asks for a loan", why:"The WEO covers all members on a fixed schedule."}]},
+     {t:"Every month", why:"Some other IMF data come out every month, but the WEO is published twice a year."},
+     {t:"Twice a year, in April and October", ok:true, why:"The database is updated together with the report of the same name."},
+     {t:"Once every five years", why:"Five years is closer to the time between ICP price rounds."},
+     {t:"Only when a country asks for a loan", why:"The WEO covers all IMF members and comes out on a fixed schedule."}]},
    {id:"e4u14-q38", lesson:"e4u14-l5", level:2, q:"Real GDP per person grows from 2,000 to 2,600 over 6 years. Which is the best statement of its average annual growth?", options:[
-     {t:"5% a year (30% ÷ 6)", why:"Simple division ignores compounding and overstates the rate."},
-     {t:"30% a year", why:"30% is the total rise over six years."},
-     {t:"About 4.5% a year", ok:true, why:"Right, compounded: 1.3 to the power 1/6 is about 1.045."},
-     {t:"About 1.3% a year", why:"1.3 is the ratio of the two values, not a growth rate."}]},
+     {t:"5% a year (30% ÷ 6)", why:"Dividing 30% by 6 ignores compounding, so the rate comes out too high."},
+     {t:"30% a year", why:"Income rose 30% over the whole six years. The question asks for the average per year."},
+     {t:"About 4.5% a year", ok:true, why:"Growth compounds, so take the sixth root: 1.3 to the power 1/6 is about 1.045."},
+     {t:"About 1.3% a year", why:"You divided 2,600 by 2,000 and got 1.3. That’s the ratio of the two values, so it still has to be turned into a yearly rate."}]},
    {id:"e4u14-q39", lesson:"e4u14-l5", level:2, q:"Sione wants to show how much real output per person grew in one country between 2015 and 2025. Which series should he use?", options:[
-     {t:"GDP per person in current US dollars", why:"Current dollars mix real growth with inflation and exchange-rate moves."},
-     {t:"GDP per person at constant prices (real)", ok:true, why:"Right. Constant-price series remove price changes."},
-     {t:"The consumer price index", why:"The CPI tracks prices, not output."},
-     {t:"Total GDP in current local currency", why:"Nominal totals include inflation and population growth."}]},
+     {t:"GDP per person in current US dollars", why:"Current dollars mix real growth with inflation and changes in the exchange rate."},
+     {t:"GDP per person at constant prices (real)", ok:true, why:"A series at constant prices takes out price changes, so Sione can see how much output itself grew."},
+     {t:"The consumer price index", why:"The CPI follows prices. Sione wants to show output."},
+     {t:"Total GDP in current local currency", why:"Nominal totals also include inflation and population growth."}]},
    {id:"e4u14-q40", lesson:"e4u14-l5", level:1, q:"What is a **data vintage**?", options:[
-     {t:"A dataset covering years that are more than a decade old", why:"Vintage refers to the release, not the age of the years covered."},
-     {t:"A projection for future years", why:"Projections are part of a release, but vintage means the release itself."},
-     {t:"One release of a dataset, which may later be revised", ok:true, why:"Right. Always note the edition or update date."},
-     {t:"Data from before the Second World War", why:"Vintage in statistics means a release, not a historical period."}]},
+     {t:"A dataset covering years that are more than a decade old", why:"The vintage tells you when the dataset was released. The years it covers can be old or recent."},
+     {t:"A projection for future years", why:"A release can contain projections, but “vintage” means the release itself."},
+     {t:"One release of a dataset, which may later be revised", ok:true, why:"Figures can change from one release to the next, so always note the edition or the date of the update."},
+     {t:"Data from before the Second World War", why:"In statistics, a vintage is a release of data. It isn’t a period in history."}]},
    {id:"e4u14-q41", lesson:"e4u14-l5", level:3, q:"Lucía’s table takes a country’s 2025 GDP from the April 2026 WEO and its 2026 GDP from the October 2026 WEO. It calls the difference “growth in 2026”. What is wrong?", options:[
-     {t:"Nothing is wrong, because both figures come from the IMF", why:"Same institution, different vintages; the gap may be partly a revision."},
-     {t:"She mixed vintages; part of the “growth” may be a revision", ok:true, why:"Right. The 2025 figure may have been revised between April and October. Take both years from the same edition."},
-     {t:"The WEO reports only growth rates, not GDP levels", why:"It reports both; GDP levels are a core WEO series."},
-     {t:"She should have used PPP instead of market rates", why:"The unit matters, but the main error is mixing editions."}]},
+     {t:"Nothing is wrong, because both figures come from the IMF", why:"Both figures come from the IMF, but from different vintages. Part of the gap may be a revision."},
+     {t:"She mixed vintages; part of the “growth” may be a revision", ok:true, why:"The IMF may have revised the 2025 figure between April and October. Lucía should take both years from the same edition."},
+     {t:"The WEO reports only growth rates, not GDP levels", why:"The WEO reports both, and GDP levels are one of its main series."},
+     {t:"She should have used PPP instead of market rates", why:"The choice of unit does matter, but the main error is mixing two editions."}]},
    {id:"e4u14-q42", lesson:"e4u14-l5", level:2, q:"In 2023 Bangladesh’s GDP per person in current dollars fell, while real GDP per person rose. Which conclusion is correct?", options:[
-     {t:"Bangladesh’s economy shrank in 2023", why:"Real output per person rose; only its dollar value fell."},
-     {t:"The fall was caused by unusually fast population growth in 2023", why:"Both series are per person, so population can’t explain the gap between them."},
-     {t:"The taka strengthened against the dollar", why:"A stronger taka would have raised the dollar value."},
-     {t:"The taka depreciated, so output was worth fewer dollars", ok:true, why:"Right: the fall in dollar terms mostly reflects the taka’s depreciation, not lower output. Converting the same output at a weaker exchange rate gives fewer dollars."}]},
+     {t:"Bangladesh’s economy shrank in 2023", why:"Real output per person rose. Only its value in dollars fell."},
+     {t:"The fall was caused by unusually fast population growth in 2023", why:"Both series are per person, so population growth can’t explain the gap between them."},
+     {t:"The taka strengthened against the dollar", why:"If the taka had become stronger, the dollar value would have gone up."},
+     {t:"The taka depreciated, so output was worth fewer dollars", ok:true, why:"When you convert the same output at a weaker exchange rate, you get fewer dollars. The fall in dollar terms mostly reflects the weaker taka, and output didn’t fall."}]},
    {id:"e4u14-q43", lesson:"e4u14-l5", level:3, q:"Suppose a headline says: “Bangladesh is now richer than India.” Using the lesson’s figures, what is the most careful judgment?", options:[
-     {t:"True for one measure and edition; India leads at PPP", ok:true, why:"Right: true only for one measure, one edition and a projected year. It holds for IMF market-rate projections for 2026, but India is about a fifth ahead at PPP. Name the measure, the source, the vintage and the year, and note that averages say nothing about typical households."},
-     {t:"True by every measure and in every source", why:"At PPP India is ahead; at market rates the two have swapped places more than once."},
-     {t:"False by every measure and in every source", why:"At market rates, in the IMF’s October 2026 projections, Bangladesh edges ahead in 2026."},
-     {t:"Impossible to judge, because the two countries use different currencies", why:"Market rates and PPP exist precisely to make such comparisons."}]},
+     {t:"True for one measure and edition; India leads at PPP", ok:true, why:"The headline holds for the IMF’s market-rate projections for 2026, but at PPP India is about a fifth ahead. Name the measure, the source, the vintage and the year. Remember too that averages don’t tell you about typical households."},
+     {t:"True by every measure and in every source", why:"At PPP, India is ahead. At market rates, the two countries have swapped places more than once."},
+     {t:"False by every measure and in every source", why:"The IMF’s October 2026 projections put Bangladesh slightly ahead in 2026 at market rates."},
+     {t:"Impossible to judge, because the two countries use different currencies", why:"Market rates and PPP let you convert both currencies, so you can compare the two countries."}]},
    {id:"e4u14-q44", lesson:"e4u14-l5", level:1, q:"Using the rule of 70, how long does it take an income growing at 5% a year to double?", options:[
-     {t:"About 7 years", why:"That would need 10% a year."},
-     {t:"About 14 years", ok:true, why:"Right. 70 ÷ 5 = 14."},
-     {t:"About 20 years", why:"That is the doubling time at 3.5%."},
-     {t:"About 35 years", why:"That is the doubling time at 2%."}]},
+     {t:"About 7 years", why:"To double in 7 years, the income would have to grow at 10% a year."},
+     {t:"About 14 years", ok:true, why:"Divide 70 by the growth rate: 70 ÷ 5 = 14."},
+     {t:"About 20 years", why:"An income takes about 20 years to double when it grows at 3.5% a year."},
+     {t:"About 35 years", why:"An income takes about 35 years to double when it grows at 2% a year."}]},
    {id:"e4u14-q45", lesson:"e4u14-l5", level:2, q:"A country rebases its national accounts and its measured GDP jumps by 40% overnight. What should an analyst conclude?", options:[
-     {t:"The economy grew by 40% that year", why:"Rebasing changes the measurement, not what was produced."},
-     {t:"The old figures were invented", why:"Rebasing updates the base year and coverage; the old figures were based on older information."},
-     {t:"The statistics were updated; compare growth only within the new series", ok:true, why:"Right: the measured size of the economy changed because the statistics were updated. Ratios to GDP (debt, tax, aid) also change, so use the rebased series consistently."},
-     {t:"The country’s currency appreciated by 40% against the US dollar overnight", why:"Rebasing is about national accounts, not the exchange rate."}]}
+     {t:"The economy grew by 40% that year", why:"Rebasing changes how GDP is measured. The country didn’t suddenly produce 40% more."},
+     {t:"The old figures were invented", why:"Nobody invented the old figures. They were based on older information, and rebasing updates the base year and the coverage."},
+     {t:"The statistics were updated; compare growth only within the new series", ok:true, why:"The economy looks larger because the statistics were updated. Ratios to GDP (debt, tax, aid) change too, so use the rebased series for all your comparisons."},
+     {t:"The country’s currency appreciated by 40% against the US dollar overnight", why:"Rebasing changes the national accounts. It doesn’t affect the exchange rate."}]}
   ]
 });

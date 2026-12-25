@@ -101,32 +101,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l1-x8", after:2, type:"mcq", q:"A frequency table uses the bins “0 to under 10”, “10 to under 20”, “20 to under 30”. Which bin does a wait of exactly 20 minutes go in?", options:[
-      {t:"20 to under 30", ok:true, why:"Right. “10 to under 20” stops just before 20, so 20 itself starts the next bin. With this rule every value goes in exactly one bin."},
-      {t:"10 to under 20", why:"That bin includes values up to, but not including, 20. A wait of exactly 20 belongs to the next bin."},
-      {t:"Both bins, so it isn’t lost", why:"Each value must be counted once. Counting it twice would make the total 1 more than the number of patients."},
-      {t:"Neither: leave boundary values out", why:"Every value must be counted, or the total won’t match the number of cases. The boundary rule says where it goes."}
+      {t:"20 to under 30", ok:true, why:"“10 to under 20” stops just before 20, so a wait of 20 minutes starts the next bin. With this rule, every value goes in only one bin."},
+      {t:"10 to under 20", why:"That bin goes up to 20 but doesn’t include it. A wait of 20 minutes belongs to the next bin."},
+      {t:"Both bins, so it isn’t lost", why:"You should count each value only once. If you counted this wait twice, the total would be 1 more than the number of patients."},
+      {t:"Neither: leave boundary values out", why:"You have to count every value, or the total won’t match the number of cases. The boundary rule tells you where this one goes."}
     ]},
-    {id:"t3u5-l1-x9", after:2, type:"number", q:"The clinic waits are in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. A cell has the formula `=COUNTIFS($A$2:$A$16,\">=\"&C3,$A$2:$A$16,\"<\"&D3)`, with 15 in C3 and 25 in D3. What number does it show?", answer:3, tol:0, unit:"waits", hint2:"Count the waits that are at least 15 and less than 25.", why:"The tests become `>=15` and `<25`. The waits from 15 up to (not including) 25 are 15, 18 and 22: 3 waits.", wrongs:[
-      {v:2, tol:0, why:"You left out the 15. `>=` means “at least”, so a wait of exactly 15 counts."},
+    {id:"t3u5-l1-x9", after:2, type:"number", q:"The clinic waits are in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. A cell has the formula `=COUNTIFS($A$2:$A$16,\">=\"&C3,$A$2:$A$16,\"<\"&D3)`, with 15 in C3 and 25 in D3. What number does it show?", answer:3, tol:0, unit:"waits", hint2:"Count the waits that are at least 15 and less than 25.", why:"The tests become `>=15` and `<25`. Three waits are at least 15 but less than 25 minutes: 15, 18 and 22.", wrongs:[
+      {v:2, tol:0, why:"You left out the 15. `>=` means “at least”, so a wait of 15 minutes counts too."},
       {v:4, tol:0, why:"You may have counted the 14 or the 41. Only 15, 18 and 22 are at least 15 and under 25."},
-      {v:7, tol:0, why:"7 is the count for 10 to under 20, the bin in Your turn 3. Here the bin is 15 to under 25."}
+      {v:7, tol:0, why:"You’d get 7 for the bin from 10 to under 20, as in Your turn 3. The bin here is 15 to under 25."}
     ]},
-    {id:"t3u5-l1-x1", after:4, type:"number", q:"Look at the museum frequency table: 16 visitors under 10 minutes, 27 from 10 to under 20, 11 from 20 to under 30, then 3, 1, 1, 1. How many of the 60 visitors stayed **less than 20 minutes**?", answer:43, tol:0, unit:"visitors", why:"Add the bins below 20 minutes: 16 (0 to under 10) + 27 (10 to under 20) = 43. That’s the running total at the end of the second row, and 43 ÷ 60 ≈ 72% of visitors.", wrongs:[
-      {v:27, tol:0, why:"27 is just the 10 to under 20 bin. Visitors who stayed under 10 minutes also stayed less than 20, so add the 16 too."},
-      {v:54, tol:0, why:"54 includes the 20 to under 30 bin, whose visitors stayed 20 minutes or more. Stop at the bin that ends at 20."},
-      {v:16, tol:0, why:"16 is only the visitors under 10 minutes. Add the next bin as well."}
+    {id:"t3u5-l1-x1", after:4, type:"number", q:"Look at the museum frequency table: 16 visitors under 10 minutes, 27 from 10 to under 20, 11 from 20 to under 30, then 3, 1, 1, 1. How many of the 60 visitors stayed **less than 20 minutes**?", answer:43, tol:0, unit:"visitors", why:"Add the two bins below 20 minutes: 16 (0 to under 10) + 27 (10 to under 20) = 43. You’d also find 43 as the running total at the end of the second row. 43 ÷ 60 ≈ 72% of visitors.", wrongs:[
+      {v:27, tol:0, why:"27 is only the bin from 10 to under 20. Visitors who stayed under 10 minutes also stayed less than 20, so add those 16 too."},
+      {v:54, tol:0, why:"You included the bin from 20 to under 30, but those visitors stayed 20 minutes or more. Stop at the bin that ends at 20."},
+      {v:16, tol:0, why:"You counted only the 16 visitors who stayed under 10 minutes. Add the next bin as well."}
     ], hint2:"Add up the counts of every bin that ends at or before 20 minutes."},
     {id:"t3u5-l1-x10", after:4, type:"match", q:"Match each picture or table to what it shows best.", pairs:[
-      ["Dot plot","Every single value, for a small data set","A dot plot has one dot per case, so you can see each value. It gets crowded with many values."],
-      ["Frequency table","How many values fall in each bin, as numbers","A frequency table lists the bins and their counts. You can check the counts add up to the total."],
-      ["Histogram","The same bin counts, drawn as touching bars","A histogram draws a frequency table, with bars that follow the number line."],
-      ["Bar chart","Counts for separate categories, such as bus, car and bicycle","A bar chart compares categories. Its bars have gaps and can be in any order."]
+      ["Dot plot","Every single value, for a small data set","A dot plot has one dot for each case, so you can see every value. With a lot of values, it gets crowded."],
+      ["Frequency table","How many values fall in each bin, as numbers","A frequency table lists the bins and their counts, so you can check that the counts add up to the total."],
+      ["Histogram","The same bin counts, drawn as touching bars","A histogram shows the counts from a frequency table as bars that follow the number line."],
+      ["Bar chart","Counts for separate categories, such as bus, car and bicycle","A bar chart compares categories. Its bars have gaps between them and can be in any order."]
     ]},
     {id:"t3u5-l1-x2", after:4, type:"mcq", q:"Two charts show the same 60 visit times. One uses bins 5 minutes wide, the other bins 30 minutes wide. Which statement is right?", options:[
-      {t:"Both are honest; they just show different detail.", ok:true, why:"The wide bins hide the long right tail, and the narrow bins show more detail but also more chance bumps. Bin width is a choice. Neither chart is false, but they emphasize different things, which is why you try several widths and report the one you use."},
-      {t:"The 30-minute version is more accurate because it has fewer bars.", why:"Fewer bars means less detail, not more accuracy. Here it squashes 54 of 60 visitors into one bar and hides the shape."},
-      {t:"The 5-minute version is always best because narrower bins mean more precision.", why:"With only 60 values, very narrow bins show random bumps that may not mean anything. More bins isn’t automatically better."},
-      {t:"They can’t both be right, so one must contain an error.", why:"Both count the same values correctly. They differ only in how the number line is cut into bins."}
+      {t:"Both are honest; they just show different detail.", ok:true, why:"Wide bins hide the long right tail. Narrow bins show more detail, but also more chance bumps. Neither chart is false, but they emphasize different things. That’s why you try several bin widths and report the one you use."},
+      {t:"The 30-minute version is more accurate because it has fewer bars.", why:"With fewer bars, you see less detail, and the chart doesn’t get more accurate. Here, 54 of the 60 visitors end up in one bar, so you can’t see the shape."},
+      {t:"The 5-minute version is always best because narrower bins mean more precision.", why:"With only 60 values, very narrow bins show random bumps that may not mean anything. More bins aren’t automatically better."},
+      {t:"They can’t both be right, so one must contain an error.", why:"Both charts count the same values correctly. They only cut the number line into bins in different ways."}
     ]}
    ],
    apply:{intro:"Make a frequency table of numbers from your own life, then draw it.", tasks:[
@@ -216,29 +216,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l1-x3", after:3, type:"sort", q:"Which shape would you expect for each variable?", buckets:["Skewed right","Roughly symmetric","Skewed left"], items:[
-      {t:"Monthly incomes of everyone in a city", b:0, why:"Incomes can’t go below zero but a few are very large, giving a long right tail."},
-      {t:"How long phone calls to a help line last", b:0, why:"Most calls are short; a few go on for a very long time. Durations are typically right-skewed."},
-      {t:"Small measurement errors when many people weigh the same 1 kg bag on good scales", b:1, why:"Random measurement errors from a good instrument tend to be as likely too high as too low, so they’re roughly symmetric."},
-      {t:"Scores on a very easy quiz, out of 10", b:2, why:"Most people score near the top, and a few score low: a long tail to the left. The maximum of 10 stops a tail on the right."},
-      {t:"The number of years people live, in a country where most people reach old age", b:2, why:"Most people live to old age, but some die young, giving a long tail toward low ages."}
+      {t:"Monthly incomes of everyone in a city", b:0, why:"Nobody earns less than zero, but a few people have very large incomes. They make a long tail on the right."},
+      {t:"How long phone calls to a help line last", b:0, why:"Most calls are short, but a few go on for a very long time. Data about how long things last are typically skewed right."},
+      {t:"Small measurement errors when many people weigh the same 1 kg bag on good scales", b:1, why:"On a good scale, random errors tend to be too high as often as too low, so the shape is roughly symmetric."},
+      {t:"Scores on a very easy quiz, out of 10", b:2, why:"Most people score near the top and a few score low, so there’s a long tail on the left. Nobody can get more than 10, so there’s no tail on the right."},
+      {t:"The number of years people live, in a country where most people reach old age", b:2, why:"Most people live to old age, but some die young. Those low ages make a long tail on the left."}
     ]},
     {id:"t3u5-l1-x4", after:3, type:"mcq", q:"Fatima’s histogram of house prices in a town has its peak near the left and a long tail stretching to the right. Which is most likely?", options:[
-      {t:"The mean price is higher than the median price.", ok:true, why:"In a right-skewed distribution, the few very expensive houses pull the mean up toward the tail. The median stays with the typical house."},
-      {t:"The median is higher than the mean.", why:"That’s the usual pattern for left skew. Here the tail is on the right, so it pulls the mean up, not down."},
-      {t:"The mean and median must be exactly equal.", why:"They’re equal (or close) for symmetric distributions. A long tail on one side usually separates them."},
-      {t:"The distribution is skewed left, because the peak is on the left.", why:"Skew is named after the tail, not the peak. A peak on the left with a tail to the right is skewed right."}
+      {t:"The mean price is higher than the median price.", ok:true, why:"The tail is on the right, so this distribution is right-skewed. The few very expensive houses pull the mean up, while the median stays near the typical house."},
+      {t:"The median is higher than the mean.", why:"You’d usually see that with left skew. Here the tail is on the right, so it pulls the mean up, not down."},
+      {t:"The mean and median must be exactly equal.", why:"The mean and median are equal or close when a distribution is symmetric. A long tail on one side usually separates them."},
+      {t:"The distribution is skewed left, because the peak is on the left.", why:"Skew is named after the tail, not the peak. If the peak is on the left and the tail goes to the right, the distribution is skewed right."}
     ]},
-    {id:"t3u5-l6-x1", after:3, type:"number", q:"Nine people’s weekly hours of volunteering are 2, 3, 3, 4, 5, 5, 5, 6, 30. What is the **mean**? (The median is 5.)", answer:7, tol:0.01, unit:"hours", hint2:"Add all nine values, then divide by 9.", why:"The total is 63, and 63 ÷ 9 = 7. The mean (7) is above the median (5) because the 30 makes a long tail to the right. Eight of the nine people gave less than the mean.", wrongs:[
-      {v:5, tol:0.01, why:"5 is the median, the middle value. The mean adds all the values and divides by 9."},
-      {v:4.125, tol:0.03, why:"That is the mean without the 30 (33 ÷ 8). Include all nine values: 63 ÷ 9 = 7."},
+    {id:"t3u5-l6-x1", after:3, type:"number", q:"Nine people’s weekly hours of volunteering are 2, 3, 3, 4, 5, 5, 5, 6, 30. What is the **mean**? (The median is 5.)", answer:7, tol:0.01, unit:"hours", hint2:"Add all nine values, then divide by 9.", why:"The total is 63, and 63 ÷ 9 = 7. The mean (7) is above the median (5) because the 30 makes a long tail on the right. Eight of the nine people gave less time than the mean.", wrongs:[
+      {v:5, tol:0.01, why:"5 is the median, the middle value. For the mean, add all the values and divide by 9."},
+      {v:4.125, tol:0.03, why:"You left out the 30, because 33 ÷ 8 = 4.125. Include all nine values: 63 ÷ 9 = 7."},
       {v:6.3, tol:0.01, why:"You divided 63 by 10. There are 9 values, so divide by 9."}
     ]},
     {id:"t3u5-l1-x7", after:4, type:"explain", q:"A café plots the arrival time of every customer over a day, and the histogram has two clear peaks. Explain what that shape probably means, and why a single average arrival time would mislead.", model:"Two peaks, a bimodal shape, usually mean two groups are mixed together: here probably a breakfast rush and a lunch rush. The mean arrival time would fall in the quiet gap between the peaks, a time when hardly anyone arrives, so it describes no real customer. It’s better to describe each peak separately, or split the data by group, and to show the histogram so the two rushes are visible.", points:["Names the shape as bimodal (two peaks)", "Says it suggests two groups mixed together", "Explains that the average falls between the peaks, where few values are", "Suggests describing the groups separately or showing the picture"]},
     {id:"t3u5-l1-x6", after:5, type:"mcq", q:"Kenji is analyzing the times volunteers took to sort a box of donations. One entry says 410 minutes; every other entry is between 15 and 60. What should he do first?", options:[
-      {t:"Check where the value came from before deciding.", ok:true, why:"It may be a typing error for 41, or a real case that needs explaining. An outlier is a question. If the original record shows 41, fix it and note the change; if 410 is real, keep it and report it."},
-      {t:"Delete it, because outliers always distort the analysis.", why:"Deleting it without checking could throw away a real and important case, and deleting it without saying so hides what you did."},
-      {t:"Keep it and report only the mean, so every value counts.", why:"If 410 is a typo, the mean would be badly wrong. And with a possible outlier, the median is the safer summary."},
-      {t:"Replace it with the mean of the other values.", why:"Inventing a value hides the problem. Fix it only if you can confirm the right value from the source."}
+      {t:"Check where the value came from before deciding.", ok:true, why:"The 410 could be a typing error for 41, or a real case that needs explaining. If the original record says 41, Kenji should fix it and note the change. If 410 is real, he should keep it and report it."},
+      {t:"Delete it, because outliers always distort the analysis.", why:"Kenji could throw away a real and important case if he doesn’t check first. And if he deletes it without saying so, nobody knows what he did."},
+      {t:"Keep it and report only the mean, so every value counts.", why:"If 410 is a typo, the mean would be badly wrong. When there may be an outlier, the median is the safer summary."},
+      {t:"Replace it with the mean of the other values.", why:"Kenji would be inventing a value, and that hides the problem. He should only change the number if the source confirms the right one."}
     ]}
    ],
    apply:{intro:"Describe the shape of your own numbers from Lesson 1.", tasks:[
@@ -332,33 +332,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u5-l2-x1", after:0, type:"number", q:"Daily rainfall (mm) at a weather station over a week: 0, 0, 2, 5, 0, 31, 4. What is the **range**?", answer:31, tol:0, unit:"mm", why:"Range = largest − smallest = 31 − 0 = 31 mm. Notice how one wet day sets the whole range.", wrongs:[
-      {v:42, tol:0, why:"42 is the total rainfall for the week. The range is the largest value minus the smallest."},
-      {v:6, tol:0.01, why:"6 is the mean (42 ÷ 7). The range measures spread, from the smallest to the largest value."},
-      {v:2, tol:0, why:"2 is the median (the middle of 0, 0, 0, 2, 4, 5, 31). The range is 31 − 0."}
+    {id:"t3u5-l2-x1", after:0, type:"number", q:"Daily rainfall (mm) at a weather station over a week: 0, 0, 2, 5, 0, 31, 4. What is the **range**?", answer:31, tol:0, unit:"mm", why:"The range is the largest value minus the smallest: 31 − 0 = 31 mm. One very wet day decides the whole range here.", wrongs:[
+      {v:42, tol:0, why:"You added up all the rain for the week. For the range, take the largest value minus the smallest."},
+      {v:6, tol:0.01, why:"6 is the mean (42 ÷ 7). The range tells you how far it is from the smallest to the largest value."},
+      {v:2, tol:0, why:"You found the median, the middle of 0, 0, 0, 2, 4, 5, 31. The range is 31 − 0."}
     ], hint2:"Find the largest and smallest values and subtract."},
-    {id:"t3u5-l2-x2", after:2, type:"number", q:"Calculate the **sample** standard deviation of 2, 4, 6, 8, 10. (Give two decimal places.)", answer:3.16, tol:0.01, unit:"", why:"Mean = 30 ÷ 5 = 6. Deviations: −4, −2, 0, 2, 4. Squares: 16, 4, 0, 4, 16, sum 40. Divide by n − 1 = 4: variance 10. Square root: √10 ≈ 3.16.", wrongs:[
-      {v:2.83, tol:0.01, why:"2.83 is √8: you divided 40 by n = 5, which gives the population SD. The sample SD divides by n − 1 = 4."},
+    {id:"t3u5-l2-x2", after:2, type:"number", q:"Calculate the **sample** standard deviation of 2, 4, 6, 8, 10. (Give two decimal places.)", answer:3.16, tol:0.01, unit:"", why:"The mean is 30 ÷ 5 = 6, so the deviations are −4, −2, 0, 2, 4. Their squares are 16, 4, 0, 4, 16, and they add up to 40. Divide by n − 1 = 4 to get the variance, 10. The square root is √10 ≈ 3.16.", wrongs:[
+      {v:2.83, tol:0.01, why:"You divided 40 by n = 5 and got √8 ≈ 2.83, which is the population SD. For the sample SD, divide by n − 1 = 4."},
       {v:10, tol:0.01, why:"10 is the variance. Take the square root to get back to the original units."},
-      {v:2.4, tol:0.01, why:"2.4 is the average distance from the mean without squaring (4 + 2 + 0 + 2 + 4 = 12, ÷ 5). The SD squares the deviations first."},
-      {v:6, tol:0.01, why:"6 is the mean. The SD measures how far values are from it."}
+      {v:2.4, tol:0.01, why:"You found the average distance from the mean without squaring: 4 + 2 + 0 + 2 + 4 = 12, and 12 ÷ 5 = 2.4. For the SD, square the deviations first."},
+      {v:6, tol:0.01, why:"6 is the mean. The SD tells you how far the values are from it."}
     ], hint2:"Mean, deviations, square them, add, ÷ (n − 1), square root."},
     {id:"t3u5-l2-x9", after:2, type:"mcq", q:"Ana records the ages of all 9 people who work in her small store. She wants to describe these 9 people, and nobody else. Which SD should she use?", options:[
-      {t:"The population SD (STDEV.P), because she has every member of the group", ok:true, why:"Right. Her data are the whole group she wants to describe, so there is nothing to correct for. She divides by n."},
-      {t:"The sample SD (STDEV.S), because 9 people is too small a group for the other one", why:"The choice depends on whether you have the whole group, not on how many values there are. Here she has all 9."},
-      {t:"Either: they always give the same answer", why:"They differ, most of all for small data sets. With 9 values, the sample SD is about 6% bigger."},
-      {t:"Neither: an SD needs at least 30 values", why:"You can calculate an SD for any 2 or more values (the population SD even for 1)."}
+      {t:"The population SD (STDEV.P), because she has every member of the group", ok:true, why:"Ana has data for the whole group that she wants to describe, so there’s nothing to correct for. She divides by n."},
+      {t:"The sample SD (STDEV.S), because 9 people is too small a group for the other one", why:"What matters is whether Ana has the whole group, not how many values there are. Here she has all 9 people."},
+      {t:"Either: they always give the same answer", why:"The two SDs are different, most of all for small data sets. With 9 values, the sample SD is about 6% bigger."},
+      {t:"Neither: an SD needs at least 30 values", why:"You can calculate an SD for any 2 or more values, and the population SD even for 1."}
     ]},
     {id:"t3u5-l2-x4", after:4, type:"mcq", q:"A teacher adds 5 bonus points to every student’s test score. What happens to the mean and the standard deviation?", options:[
-      {t:"The mean goes up by 5; the SD stays the same.", ok:true, why:"Every value moves by the same amount, so the center shifts by 5 but the distances between values, and from the mean, are unchanged."},
-      {t:"Both go up by 5.", why:"The SD measures distances from the mean. Moving everything together doesn’t change those distances."},
-      {t:"The mean stays the same; the SD goes up.", why:"Adding 5 to every score must raise the average by 5. And the spread doesn’t change."},
-      {t:"The SD goes up by a factor of 5.", why:"That would happen if every score were multiplied by 5. Adding a constant doesn’t change spread."}
+      {t:"The mean goes up by 5; the SD stays the same.", ok:true, why:"Every score moves up by 5, so the mean does too. The distances between the scores and the mean stay the same, so the SD doesn’t change."},
+      {t:"Both go up by 5.", why:"The SD measures distances from the mean. When all the scores move together, those distances don’t change."},
+      {t:"The mean stays the same; the SD goes up.", why:"If every score goes up by 5, the average has to go up by 5 too. The distances between the scores stay the same."},
+      {t:"The SD goes up by a factor of 5.", why:"The SD would be 5 times as big if every score were multiplied by 5. Adding the same number to every score doesn’t change the spread."}
     ]},
-    {id:"t3u5-l2-x8", after:4, type:"number", q:"The heights of a group of plants have an SD of 0.07 meters. What is the SD in **centimeters**? (1 meter = 100 centimeters.)", answer:7, tol:0.001, unit:"cm", hint2:"Changing meters to centimeters multiplies every value by 100.", why:"Every height is multiplied by 100, so every distance from the mean is too, and so is the SD: 0.07 × 100 = 7 cm.", wrongs:[
-      {v:0.07, tol:0.0001, why:"Changing units multiplies every value by 100, so the SD changes too."},
-      {v:100.07, tol:0.001, why:"The SD is multiplied by 100, not increased by 100."},
-      {v:700, tol:0.01, why:"0.07 × 100 = 7, not 700. Check where the decimal point goes."}
+    {id:"t3u5-l2-x8", after:4, type:"number", q:"The heights of a group of plants have an SD of 0.07 meters. What is the SD in **centimeters**? (1 meter = 100 centimeters.)", answer:7, tol:0.001, unit:"cm", hint2:"Changing meters to centimeters multiplies every value by 100.", why:"To change meters to centimeters, you multiply every height by 100. All the distances from the mean are multiplied by 100 too, and so is the SD: 0.07 × 100 = 7 cm.", wrongs:[
+      {v:0.07, tol:0.0001, why:"When you change the units, you multiply every value by 100, so the SD changes too."},
+      {v:100.07, tol:0.001, why:"You added 100 to the SD, but you need to multiply it by 100."},
+      {v:700, tol:0.01, why:"0.07 × 100 is 7, not 700. Check where the decimal point goes."}
     ]}
    ],
    apply:{intro:"Measure the spread of your own numbers.", tasks:[
@@ -445,27 +445,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u5-l1-x5", after:3, type:"number", q:"Suppose reaction times in a large study are roughly normal with mean 250 milliseconds and SD 30 milliseconds. About what **percentage** of people have reaction times between 190 and 310 milliseconds?", answer:95, tol:0.5, unit:"%", why:"190 is 250 − 60 and 310 is 250 + 60. That’s 2 standard deviations either side of the mean (60 ÷ 30 = 2), and the 68–95–99.7 rule says about 95% of values fall within 2 SD.", wrongs:[
-      {v:68, tol:0.5, why:"68% is the share within **1** SD (220 to 280). Here the interval reaches 60 ms either side, which is 2 SD."},
-      {v:99.7, tol:0.2, why:"99.7% is the share within **3** SD (160 to 340). This interval is 2 SD either side."},
-      {v:47.5, tol:0.5, why:"47.5% is the share between the mean and 2 SD on one side only. The interval covers both sides."}
+    {id:"t3u5-l1-x5", after:3, type:"number", q:"Suppose reaction times in a large study are roughly normal with mean 250 milliseconds and SD 30 milliseconds. About what **percentage** of people have reaction times between 190 and 310 milliseconds?", answer:95, tol:0.5, unit:"%", why:"190 is 250 − 60, and 310 is 250 + 60. Since 60 ÷ 30 = 2, this interval reaches 2 standard deviations on each side of the mean. The 68–95–99.7 rule says that about 95% of values are within 2 SD.", wrongs:[
+      {v:68, tol:0.5, why:"68% of people are within **1** SD of the mean (220 to 280). This interval goes 60 ms to each side, and that’s 2 SD."},
+      {v:99.7, tol:0.2, why:"99.7% of people are within **3** SD of the mean (160 to 340). This interval goes 2 SD to each side."},
+      {v:47.5, tol:0.5, why:"You found the share on only one side, from the mean to 2 SD. The interval covers both sides."}
     ], hint2:"How many standard deviations is 60 milliseconds?"},
-    {id:"t3u5-l7-x1", after:3, type:"number", q:"Adult heights in one group are roughly normal, with mean 170 cm and SD 7 cm. About what **percentage** are taller than 177 cm?", answer:16, tol:0.5, unit:"%", hint2:"177 is how many SDs above the mean? Then split what is left over between the two sides.", why:"177 = 170 + 7, one SD above the mean. About 68% are within 1 SD, so 32% are outside, half on each side: about 16% are taller than 177 cm.", wrongs:[
-      {v:32, tol:0.5, why:"32% are outside 1 SD on **both** sides together. Only half of them are on the tall side: 16%."},
-      {v:34, tol:0.5, why:"34% are between the mean and 1 SD above it (170 to 177 cm). The question asks for those above 177."},
-      {v:68, tol:0.5, why:"68% are within 1 SD (163 to 177 cm). The question asks for those above 177."}
+    {id:"t3u5-l7-x1", after:3, type:"number", q:"Adult heights in one group are roughly normal, with mean 170 cm and SD 7 cm. About what **percentage** are taller than 177 cm?", answer:16, tol:0.5, unit:"%", hint2:"177 is how many SDs above the mean? Then split what is left over between the two sides.", why:"177 cm is 170 + 7, so it’s one SD above the mean. About 68% of people are within 1 SD, which leaves 32% outside. Half of those are on the tall side, so about 16% are taller than 177 cm.", wrongs:[
+      {v:32, tol:0.5, why:"32% of people are more than 1 SD away on **both** sides together. Only half of them are on the tall side: 16%."},
+      {v:34, tol:0.5, why:"34% of people are between the mean and 1 SD above it (170 to 177 cm). The question asks about people taller than 177."},
+      {v:68, tol:0.5, why:"68% of people are within 1 SD of the mean (163 to 177 cm). The question asks about people taller than 177."}
     ]},
     {id:"t3u5-l7-x2", after:4, type:"mcq", q:"For which of these data sets would the 68–95–99.7 rule give a sensible rough answer?", options:[
-      {t:"Weights of 500 apples from one orchard, with a symmetric, single-peaked histogram", ok:true, why:"Right. The histogram has the bell-like shape the rule needs, and there are plenty of values."},
-      {t:"The incomes of everyone in a city", why:"Incomes are strongly skewed right. The rule would give negative incomes for mean − 2 SD."},
-      {t:"Arrival times at a café with a breakfast rush and a lunch rush", why:"Two peaks are not a bell shape. The rule describes one symmetric hill."},
-      {t:"The 15 clinic waits, with one 41-minute wait", why:"Skewed right with an outlier: 87% of the waits are within 1 SD, not 68%."}
+      {t:"Weights of 500 apples from one orchard, with a symmetric, single-peaked histogram", ok:true, why:"The histogram of the apple weights has the bell-like shape that the rule needs, and there are plenty of values."},
+      {t:"The incomes of everyone in a city", why:"Incomes are strongly skewed right. If you used the rule here, mean − 2 SD would give you negative incomes."},
+      {t:"Arrival times at a café with a breakfast rush and a lunch rush", why:"A bell shape has only one peak, and these arrival times have two. The rule describes one symmetric hill."},
+      {t:"The 15 clinic waits, with one 41-minute wait", why:"These waits are skewed right and have an outlier. In fact, 87% of them are within 1 SD, not 68%."}
     ]},
     {id:"t3u5-l2-x6", after:4, type:"mcq", q:"A report says: “Volunteers gave a mean of 7 hours (SD 8.7).” Lucía notices that the mean minus one SD is negative. What does that tell her?", options:[
-      {t:"The hours are probably strongly skewed right.", ok:true, why:"Hours can’t be negative. An SD larger than the mean, for data with a floor of zero, signals a long right tail (here one person gave 30 hours). Lesson 7 shows summaries that suit such data better."},
-      {t:"There must be a calculation error, because an SD can’t be bigger than the mean.", why:"An SD can be bigger than the mean. It just means the data are very spread out relative to their center, often because of a long tail."},
-      {t:"Some volunteers gave negative hours.", why:"Nobody can give negative hours. The negative number comes from applying a symmetric summary to skewed data."},
-      {t:"The sample is too small for an SD.", why:"You can calculate an SD for any data set with 2 or more values. The issue is shape, not size."}
+      {t:"The hours are probably strongly skewed right.", ok:true, why:"Hours can’t be negative. When the SD of such data is larger than the mean, there’s probably a long tail on the right. Here, one person gave 30 hours. In Lesson 7, you’ll see summaries that suit such data better."},
+      {t:"There must be a calculation error, because an SD can’t be bigger than the mean.", why:"An SD can be bigger than the mean. The data are then very spread out compared with their center, often because of a long tail."},
+      {t:"Some volunteers gave negative hours.", why:"Nobody can give negative hours. You get the negative number when you use a symmetric summary for skewed data."},
+      {t:"The sample is too small for an SD.", why:"You can calculate an SD for any data set with 2 or more values. The problem here is the shape of the data, not the size of the sample."}
     ]}
    ],
    apply:{intro:"Test the rule on your own numbers.", tasks:[
@@ -553,27 +553,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l3-x1", after:3, type:"mcq", q:"Tomás’s exam result is reported as “68%, 85th percentile”. Which statement is correct?", options:[
-      {t:"He scored 68%, and about 85% scored the same or lower.", ok:true, why:"The percentage is his own mark; the percentile is his position in the group. On a hard exam, 68% can be a high-ranking score."},
-      {t:"He answered 85% of the questions correctly.", why:"The percentile isn’t his score. It’s the percentage of candidates at or below his score."},
-      {t:"85% of candidates scored higher than him.", why:"That’s the wrong way round. At the 85th percentile, about 85% scored the same or lower, so only about 15% scored higher."},
-      {t:"The two numbers contradict each other, so one is a mistake.", why:"They measure different things: his score out of 100, and his rank within the group. Both can be true."}
+      {t:"He scored 68%, and about 85% scored the same or lower.", ok:true, why:"68% is Tomás’s own score, and the percentile is his position in the group. On a hard exam, 68% can be one of the higher scores."},
+      {t:"He answered 85% of the questions correctly.", why:"The percentile doesn’t say how many questions Tomás got right. It tells you the percentage of candidates at or below his score."},
+      {t:"85% of candidates scored higher than him.", why:"You have it the wrong way round. At the 85th percentile, about 85% scored the same or lower, so only about 15% scored higher."},
+      {t:"The two numbers contradict each other, so one is a mistake.", why:"One number is Tomás’s score out of 100, and the other is his rank within the group. Both can be true."}
     ]},
-    {id:"t3u5-l3-x9", after:3, type:"number", q:"Ten runners finished a race in these numbers of minutes: 21, 23, 24, 24, 26, 27, 29, 31, 34, 40. What is the **percentile rank** of a time of 27 minutes?", answer:60, tol:0.1, unit:"%", hint2:"Count the times at or below 27, divide by 10, and multiply by 100.", why:"Six times are at or below 27 (21, 23, 24, 24, 26, 27). 6 ÷ 10 = 0.6, so 27 minutes is at the 60th percentile of this group.", wrongs:[
-      {v:50, tol:0.1, why:"You counted only the times **below** 27. A percentile rank counts the times at or below it, so include the 27 itself: 6 of 10."},
-      {v:6, tol:0.1, why:"6 is the count. Divide by the 10 runners and multiply by 100: 60%."},
-      {v:40, tol:0.1, why:"40% of the runners were slower than 27 minutes. The percentile rank counts those at or below it: 60%."}
+    {id:"t3u5-l3-x9", after:3, type:"number", q:"Ten runners finished a race in these numbers of minutes: 21, 23, 24, 24, 26, 27, 29, 31, 34, 40. What is the **percentile rank** of a time of 27 minutes?", answer:60, tol:0.1, unit:"%", hint2:"Count the times at or below 27, divide by 10, and multiply by 100.", why:"Six times are at or below 27 minutes: 21, 23, 24, 24, 26 and 27. 6 ÷ 10 = 0.6, so 27 minutes is at the 60th percentile of this group.", wrongs:[
+      {v:50, tol:0.1, why:"You counted only the times **below** 27. A percentile rank counts the times at or below it, so include the 27 too. That makes 6 of 10."},
+      {v:6, tol:0.1, why:"You counted 6 times correctly. Now divide by the 10 runners and multiply by 100 to get 60%."},
+      {v:40, tol:0.1, why:"40% of the runners were slower than 27 minutes. The percentile rank counts the times at or below 27, and that’s 60%."}
     ]},
-    {id:"t3u5-l3-x2", after:3, type:"number", q:"Using the textbook method (median of each half, leaving out the median when n is odd), find **Q1** for: 3, 5, 7, 8, 10, 12, 13, 15, 20.", answer:6, tol:0, unit:"", why:"There are 9 values, so the median is the 5th: 10. The lower half is the four values below it: 3, 5, 7, 8. Its middle is (5 + 7) ÷ 2 = 6. (Q3 is (13 + 15) ÷ 2 = 14, so the IQR is 8.)", wrongs:[
-      {v:7, tol:0, why:"7 is what QUARTILE.INC gives (position 1 + 0.25 × 8 = 3, the 3rd value). It’s a valid method, but this question asks for the textbook method: the middle of the lower half 3, 5, 7, 8."},
-      {v:5, tol:0, why:"5 is one of the two middle values of the lower half. With four values, average the middle two: (5 + 7) ÷ 2."},
+    {id:"t3u5-l3-x2", after:3, type:"number", q:"Using the textbook method (median of each half, leaving out the median when n is odd), find **Q1** for: 3, 5, 7, 8, 10, 12, 13, 15, 20.", answer:6, tol:0, unit:"", why:"There are 9 values, so the median is the 5th one, 10. The lower half has the four values below it: 3, 5, 7, 8. Its middle is (5 + 7) ÷ 2 = 6. (Q3 is (13 + 15) ÷ 2 = 14, so the IQR is 8.)", wrongs:[
+      {v:7, tol:0, why:"QUARTILE.INC gives 7 (position 1 + 0.25 × 8 = 3, the 3rd value). That method is valid too, but this question asks for the textbook method. Find the middle of the lower half: 3, 5, 7, 8."},
+      {v:5, tol:0, why:"5 is one of the two middle values of the lower half. When there are four values, take the average of the middle two: (5 + 7) ÷ 2."},
       {v:10, tol:0, why:"10 is the median (Q2). Q1 is the middle of the lower half."},
-      {v:14, tol:0, why:"14 is Q3, the middle of the upper half. Q1 comes from the lower half."}
+      {v:14, tol:0, why:"You found Q3, the middle of the upper half. For Q1, look at the lower half."}
     ], hint2:"Find the median first, then the middle of the values below it."},
     {id:"t3u5-l3-x4", after:4, type:"match", q:"Eight test scores: 52, 60, 63, 67, 70, 74, 81, 95. Match each method to the result it gives.", pairs:[
-      ["Q1 by the textbook method (median of the lower half)","61.5","The lower half is 52, 60, 63, 67; its median is (60 + 63) ÷ 2."],
-      ["QUARTILE.INC(scores, 1)","62.25","Position 1 + 0.25 × 7 = 2.75: three quarters of the way from 60 to 63."],
-      ["QUARTILE.EXC(scores, 1)","60.75","Position 0.25 × 9 = 2.25: a quarter of the way from 60 to 63."],
-      ["PERCENTILE.EXC(scores, 0.9)","An error (#NUM! in Excel)","Position 0.9 × 9 = 8.1 is beyond the 8th (last) value, so the exclusive method refuses."]
+      ["Q1 by the textbook method (median of the lower half)","61.5","The lower half is 52, 60, 63, 67. Its median is (60 + 63) ÷ 2 = 61.5."],
+      ["QUARTILE.INC(scores, 1)","62.25","The position is 1 + 0.25 × 7 = 2.75. So you go three quarters of the way from the 2nd value, 60, to the 3rd, 63."],
+      ["QUARTILE.EXC(scores, 1)","60.75","The position is 0.25 × 9 = 2.25. So you go a quarter of the way from the 2nd value, 60, to the 3rd, 63."],
+      ["PERCENTILE.EXC(scores, 0.9)","An error (#NUM! in Excel)","The position is 0.9 × 9 = 8.1. There are only 8 values, so the exclusive method can’t give an answer."]
     ]}
    ],
    apply:{intro:"Find where values stand in your own data.", tasks:[
@@ -667,36 +667,36 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u5-l3-x3", after:4, type:"number", q:"For a set of delivery times, Q1 = 20 minutes and Q3 = 32 minutes. Using the 1.5 × IQR rule, what is the **upper fence**?", answer:50, tol:0, unit:"minutes", why:"IQR = 32 − 20 = 12. 1.5 × 12 = 18. Upper fence = Q3 + 18 = 50 minutes. Any delivery taking longer than 50 minutes would be drawn as a separate point.", wrongs:[
-      {v:44, tol:0, why:"44 is Q3 + 1 × IQR. The rule uses 1.5 × IQR: 1.5 × 12 = 18."},
-      {v:38, tol:0, why:"38 is Q1 + 1.5 × IQR. The upper fence starts from Q3, not Q1."},
-      {v:18, tol:0, why:"18 is 1.5 × IQR. Add it to Q3 to get the fence."},
-      {v:68, tol:0, why:"68 is Q3 + 3 × IQR, the outer fence for “extreme outliers”. The usual boxplot fence uses 1.5 × IQR."}
+    {id:"t3u5-l3-x3", after:4, type:"number", q:"For a set of delivery times, Q1 = 20 minutes and Q3 = 32 minutes. Using the 1.5 × IQR rule, what is the **upper fence**?", answer:50, tol:0, unit:"minutes", why:"The IQR is 32 − 20 = 12, and 1.5 × 12 = 18. Add this to Q3: 32 + 18 = 50 minutes. If a delivery takes longer than 50 minutes, the boxplot shows it as a separate point.", wrongs:[
+      {v:44, tol:0, why:"You added only 1 × IQR to Q3. The rule uses 1.5 × IQR: 1.5 × 12 = 18."},
+      {v:38, tol:0, why:"You added 1.5 × IQR to Q1. For the upper fence, start from Q3."},
+      {v:18, tol:0, why:"You found 1.5 × IQR, which is 18. Now add it to Q3 to get the fence."},
+      {v:68, tol:0, why:"You added 3 × IQR to Q3. That gives the outer fence for “extreme outliers”. The usual boxplot fence uses 1.5 × IQR."}
     ], hint2:"IQR first, then multiply by 1.5, then add to Q3."},
     {id:"t3u5-l3-x5", after:4, type:"order", q:"Put these steps for working out a boxplot’s whiskers and outlier points in order. Each step needs the result of the one before.", items:[
-      {t:"Sort the data", why:"Everything that follows (median, quartiles, extremes) depends on the order."},
-      {t:"Find Q1 and Q3", why:"You need the sorted data to find the quartiles, and the quartiles to find the IQR."},
-      {t:"Calculate the IQR (Q3 − Q1)", why:"The IQR needs both quartiles, and the fences need the IQR."},
-      {t:"Work out the fences: Q1 − 1.5 × IQR and Q3 + 1.5 × IQR", why:"The fences need the IQR, and they decide how far the whiskers may reach."},
-      {t:"Draw whiskers to the most extreme values inside the fences, and plot anything beyond them as points", why:"Last, because you can only tell which values are inside or beyond the fences once you know the fences."}
+      {t:"Sort the data", why:"You need the values in order before you can find the median, the quartiles and the extremes."},
+      {t:"Find Q1 and Q3", why:"You find the quartiles in the sorted data, and you need them for the IQR."},
+      {t:"Calculate the IQR (Q3 − Q1)", why:"You need both quartiles to calculate the IQR, and you need the IQR for the fences."},
+      {t:"Work out the fences: Q1 − 1.5 × IQR and Q3 + 1.5 × IQR", why:"You need the IQR to work out the fences. The fences then decide how far the whiskers may reach."},
+      {t:"Draw whiskers to the most extreme values inside the fences, and plot anything beyond them as points", why:"This step comes last, because you need the fences to tell which values are inside them and which are beyond."}
     ]},
     {id:"t3u5-l3-x6", after:4, type:"sort", q:"For the clinic data, Q1 = 8, Q3 = 15 and the fences are −2.5 and 25.5 minutes. If each of these new waits were added, would the boxplot draw it as a separate point? (Assume the quartiles don’t change.)", buckets:["Beyond a fence: drawn as a point","Inside the fences: within a whisker"], items:[
-      {t:"26 minutes", b:0, why:"26 is above the upper fence of 25.5, so it would be drawn separately, though only just."},
-      {t:"25 minutes", b:1, why:"25 is below 25.5, so the upper whisker would stretch to reach it."},
-      {t:"1 minute", b:1, why:"The lower fence is −2.5, so any real waiting time of zero or more is inside it."},
-      {t:"60 minutes", b:0, why:"Far beyond 25.5: a clear potential outlier."},
-      {t:"19 minutes", b:1, why:"Well inside the fences; it is between Q3 and the end of the whisker."}
+      {t:"26 minutes", b:0, why:"The upper fence is 25.5, and 26 is just above it. The boxplot shows this wait as a separate point."},
+      {t:"25 minutes", b:1, why:"25 is just below the upper fence of 25.5, so the upper whisker would get longer to reach it."},
+      {t:"1 minute", b:1, why:"The lower fence is −2.5, so every real wait of zero minutes or more is above it."},
+      {t:"60 minutes", b:0, why:"60 minutes is far beyond the upper fence of 25.5, so this wait is clearly a potential outlier."},
+      {t:"19 minutes", b:1, why:"19 minutes is well inside the fences, between Q3 and the end of the whisker."}
     ]},
-    {id:"t3u5-l8-x1", after:4, type:"number", q:"Eight bus trips took 14, 16, 17, 18, 19, 21, 22, 35 minutes. By the textbook method, Q1 = 16.5 and Q3 = 21.5. Where does the **upper whisker** end?", answer:22, tol:0, unit:"minutes", hint2:"Work out the upper fence first. Then find the largest trip that is not above it.", why:"IQR = 21.5 − 16.5 = 5, and 1.5 × 5 = 7.5. The upper fence is 21.5 + 7.5 = 29. The largest trip inside the fence is 22, so the whisker ends at 22, and the 35 is a separate point.", wrongs:[
-      {v:35, tol:0, why:"35 is the maximum, but it is beyond the upper fence (29). The whisker stops at the largest value inside the fence: 22."},
-      {v:29, tol:0, why:"29 is the fence. The whisker stops at a real data value inside the fence: 22."},
-      {v:21.5, tol:0, why:"21.5 is Q3, the end of the box. The whisker reaches out from the box to 22."}
+    {id:"t3u5-l8-x1", after:4, type:"number", q:"Eight bus trips took 14, 16, 17, 18, 19, 21, 22, 35 minutes. By the textbook method, Q1 = 16.5 and Q3 = 21.5. Where does the **upper whisker** end?", answer:22, tol:0, unit:"minutes", hint2:"Work out the upper fence first. Then find the largest trip that is not above it.", why:"The IQR is 21.5 − 16.5 = 5, and 1.5 × 5 = 7.5. So the upper fence is 21.5 + 7.5 = 29. The longest trip inside the fence took 22 minutes, so the whisker ends there. The 35 is a separate point.", wrongs:[
+      {v:35, tol:0, why:"35 is the maximum, but it’s beyond the upper fence (29). The whisker stops at the largest value inside the fence, which is 22."},
+      {v:29, tol:0, why:"29 is the fence, and no trip took 29 minutes. The whisker stops at a real data value inside the fence, which is 22."},
+      {v:21.5, tol:0, why:"21.5 is Q3, where the box ends. The whisker goes on from the box to 22."}
     ]},
     {id:"t3u5-l3-x7", after:5, type:"mcq", q:"Ana compares two boxplots that look identical: same median, same box, same whiskers. What could still be very different about the two data sets?", options:[
-      {t:"Their shapes and their numbers of values could differ.", ok:true, why:"One could have two separate peaks while the other has one, and the numbers of values could be very different. A boxplot shows only five numbers and the outliers. It hides the number of values and any bimodal shape, which is why showing the dots or n helps."},
-      {t:"Their medians could be different.", why:"The median is drawn as the line inside the box, so identical boxplots have identical medians."},
-      {t:"Their interquartile ranges could be different.", why:"The IQR is the length of the box. Identical boxes mean identical IQRs."},
-      {t:"Nothing: identical boxplots always mean identical data.", why:"Many different data sets share the same five-number summary."}
+      {t:"Their shapes and their numbers of values could differ.", ok:true, why:"A boxplot shows only five numbers and the outliers. One data set could have two peaks and the other only one, or one could have many more values, and you wouldn’t see it. It helps to show the dots or n too."},
+      {t:"Their medians could be different.", why:"The line inside the box is the median, so identical boxplots have identical medians."},
+      {t:"Their interquartile ranges could be different.", why:"The length of the box is the IQR, so identical boxes have identical IQRs."},
+      {t:"Nothing: identical boxplots always mean identical data.", why:"Many different data sets can have the same five-number summary."}
     ]},
     {id:"t3u5-l3-x8", after:5, type:"explain", q:"A delivery company’s times have the five-number summary 12, 17, 21, 28, 45 minutes, and the 45 is beyond the upper fence. Write a short report for a manager: what the boxplot shows, and what you would check next.", model:"The typical delivery took 21 minutes (the median), and the middle half took between 17 and 28 minutes, an IQR of 11. The fastest took 12 minutes. The upper part of the box and whisker is longer than the lower part, which suggests a slight right skew. One delivery took 45 minutes, beyond the upper fence of 44.5, so it is a potential outlier. It is only just beyond the fence, so I would check the record for that delivery: was it a typing error, a different kind of order, or a real delay worth fixing? With only 11 deliveries, I would also show the individual times.", points:["Gives the median and the middle half (Q1 to Q3, or the IQR) with numbers", "Mentions the shape or the balance of the plot", "Names the 45 as a potential outlier beyond the fence, not as an error", "Says what to check next, such as the original record, and notes the small number of values"]}
    ],
@@ -781,29 +781,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l2-x3", after:1, type:"sort", q:"Sione adds one very large value to a data set of 20 delivery times. Which summaries are likely to change **a lot**, and which **hardly at all**?", buckets:["Changes a lot","Hardly changes"], items:[
-      {t:"Mean", b:0, why:"The mean uses the size of every value, so one huge value pulls it toward the tail."},
-      {t:"Standard deviation", b:0, why:"The deviation of the new value is squared, so a single extreme value can make the SD much bigger."},
-      {t:"Range", b:0, why:"The range is the largest minus the smallest, so a new maximum changes it directly."},
-      {t:"Median", b:1, why:"The median depends only on the order. One extra value moves it at most half a step."},
-      {t:"Interquartile range", b:1, why:"The IQR ignores the top and bottom quarters, so the new extreme value barely affects Q1 and Q3."}
+      {t:"Mean", b:0, why:"The mean uses the size of every value, so one huge value pulls it up."},
+      {t:"Standard deviation", b:0, why:"The SD squares the deviation of the new value, so one extreme value can make it much bigger."},
+      {t:"Range", b:0, why:"The range is the largest value minus the smallest. A new largest value changes it directly."},
+      {t:"Median", b:1, why:"The median depends only on the order of the values. One extra value moves it by half a step at most."},
+      {t:"Interquartile range", b:1, why:"The IQR ignores the top and bottom quarters, so one extreme value hardly affects Q1 and Q3."}
     ]},
     {id:"t3u5-l2-x5", after:2, type:"match", q:"Match each data set to the summary that describes it best.", pairs:[
-      ["Household incomes in a region, strongly skewed right","Median and IQR","Skewed data: the median and IQR describe the typical household and aren’t dragged by the very rich."],
-      ["Heights of 500 adult women, roughly symmetric","Mean and SD","Symmetric with no strong outliers: the mean and SD use all the information."],
-      ["Four measurements from a first small test","List the values","With so few values, show them all; a summary would hide more than it shows."],
-      ["Favorite type of library event (talks, films, crafts)","Mode and percentages","Categories without an order have no mean or SD; report the most common one and the percentages."]
+      ["Household incomes in a region, strongly skewed right","Median and IQR","These incomes are skewed. The median and IQR describe the typical household, and the very rich don’t pull them up."],
+      ["Heights of 500 adult women, roughly symmetric","Mean and SD","These heights are symmetric and have no strong outliers, so the mean and SD work well. They use all the information in the data."],
+      ["Four measurements from a first small test","List the values","There are only four values, so you can show them all. A summary would hide more than it shows."],
+      ["Favorite type of library event (talks, films, crafts)","Mode and percentages","These are categories without an order, so they have no mean or SD. Report the most common one and the percentages."]
     ]},
     {id:"t3u5-l2-x7", after:2, type:"explain", q:"Clinic waiting times are skewed right, with one patient who waited 41 minutes. A report gives them as “mean 13.1 minutes, SD 9.0”. Explain why the median and interquartile range would be a better pair here.", hint:"Think about what happens to each summary if the 41-minute wait is removed.", model:"The mean and SD use the size of every value, so one long wait pulls the mean up and, because its deviation is squared, makes the SD much bigger. Removing the 41-minute wait cuts the mean from 13.1 to 11.1 and nearly halves the SD, from 9.0 to 4.9. The median and IQR depend only on the order of the values and ignore the top and bottom quarters, so they barely move (11 to 10.5, and 7 to 6). For skewed data with outliers they describe the typical patient fairly.", points:["Says the mean and SD are pulled by extreme values", "Uses the numbers to show how much one value changes them", "Says the median and IQR are robust (based on order, ignore the extremes)", "Concludes median and IQR suit skewed data; mean and SD suit symmetric data"]},
-    {id:"t3u5-l9-x1", after:3, type:"number", q:"Seven judges give a diver these scores: 6.5, 7.0, 7.0, 7.5, 7.5, 8.0, 9.5. The competition drops the highest and lowest score and takes the mean of the rest. What is the diver’s score?", answer:7.4, tol:0.001, unit:"points", hint2:"Cross out 6.5 and 9.5, then find the mean of the five scores left.", why:"Without 6.5 and 9.5, the scores are 7.0, 7.0, 7.5, 7.5, 8.0. They add up to 37, and 37 ÷ 5 = 7.4.", wrongs:[
-      {v:7.571, tol:0.01, why:"That is the mean of all seven scores (53 ÷ 7). The competition drops the highest and lowest first."},
-      {v:7.5, tol:0.001, why:"7.5 is the median. The trimmed mean averages the five middle scores: 37 ÷ 5 = 7.4."},
-      {v:5.286, tol:0.01, why:"You divided the five scores’ total (37) by 7. After dropping two scores, divide by 5."}
+    {id:"t3u5-l9-x1", after:3, type:"number", q:"Seven judges give a diver these scores: 6.5, 7.0, 7.0, 7.5, 7.5, 8.0, 9.5. The competition drops the highest and lowest score and takes the mean of the rest. What is the diver’s score?", answer:7.4, tol:0.001, unit:"points", hint2:"Cross out 6.5 and 9.5, then find the mean of the five scores left.", why:"Without 6.5 and 9.5, the scores are 7.0, 7.0, 7.5, 7.5 and 8.0. They add up to 37, and 37 ÷ 5 = 7.4.", wrongs:[
+      {v:7.571, tol:0.01, why:"You took the mean of all seven scores (53 ÷ 7). The competition drops the highest and the lowest score first."},
+      {v:7.5, tol:0.001, why:"7.5 is the median. Here you need the mean of the five middle scores: 37 ÷ 5 = 7.4."},
+      {v:5.286, tol:0.01, why:"You divided the total of the five scores (37) by 7. Two scores were dropped, so divide by 5."}
     ]},
     {id:"t3u5-l9-x2", after:4, type:"mcq", q:"Priya’s cell shows 13.1 after she formatted it to one decimal place. A formula elsewhere multiplies that cell by 1,000 and shows 13,133.3. Why?", options:[
-      {t:"Formatting only hides digits; the cell still holds 13.1333…", ok:true, why:"Right. The display was rounded, but the value wasn’t. `ROUND(…,1)` would really change the value to 13.1, and the product would be 13,100."},
-      {t:"Multiplying by 1,000 adds extra decimal places", why:"Multiplying by 1,000 moves the decimal point. The extra digits were already in the cell; formatting hid them."},
-      {t:"The spreadsheet made an arithmetic mistake", why:"The arithmetic is right for the value the cell really holds, 13.1333…"},
-      {t:"Formatting to one decimal place rounds the value down", why:"Formatting changes only what you see. The stored value is unchanged."}
+      {t:"Formatting only hides digits; the cell still holds 13.1333…", ok:true, why:"Priya’s cell shows a rounded number, but it still holds the full value. With `ROUND(…,1)`, the value would really change to 13.1, and the product would be 13,100."},
+      {t:"Multiplying by 1,000 adds extra decimal places", why:"Multiplying by 1,000 only moves the decimal point. The extra digits were already in the cell, but the formatting hid them."},
+      {t:"The spreadsheet made an arithmetic mistake", why:"The spreadsheet calculated correctly with the value that the cell really holds, 13.1333…"},
+      {t:"Formatting to one decimal place rounds the value down", why:"Formatting changes only what you see. The value in the cell stays the same."}
     ]}
    ],
    apply:{intro:"Choose and write an honest summary of your own data.", tasks:[
@@ -885,28 +885,28 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u5-l4-x1", after:2, type:"number", q:"A test has mean 50 and standard deviation 8. What is the z-score of a score of 62?", answer:1.5, tol:0.01, unit:"", why:"z = (62 − 50) ÷ 8 = 12 ÷ 8 = 1.5. The score is one and a half standard deviations above the mean.", wrongs:[
-      {v:12, tol:0.01, why:"12 is the distance from the mean in points. Divide by the SD (8) to express it in standard deviations."},
-      {v:-1.5, tol:0.01, why:"The score is above the mean, so the z-score is positive. Subtract the mean from the value, not the other way round."},
-      {v:7.75, tol:0.01, why:"7.75 is 62 ÷ 8. Subtract the mean first: (62 − 50) ÷ 8."}
+    {id:"t3u5-l4-x1", after:2, type:"number", q:"A test has mean 50 and standard deviation 8. What is the z-score of a score of 62?", answer:1.5, tol:0.01, unit:"", why:"z = (62 − 50) ÷ 8 = 12 ÷ 8 = 1.5. So a score of 62 is one and a half standard deviations above the mean.", wrongs:[
+      {v:12, tol:0.01, why:"You found the distance from the mean in points, which is 12. Divide it by the SD (8) to get the number of standard deviations."},
+      {v:-1.5, tol:0.01, why:"62 is above the mean, so the z-score is positive. Subtract the mean from the value, not the other way round."},
+      {v:7.75, tol:0.01, why:"You divided 62 by 8. Subtract the mean first: (62 − 50) ÷ 8."}
     ], hint2:"Subtract the mean, then divide by the SD."},
-    {id:"t3u5-l4-x3", after:2, type:"number", q:"Heights in a group have mean 170 cm and SD 8 cm. What height has a z-score of −1.5?", answer:158, tol:0.05, unit:"cm", why:"value = mean + z × SD = 170 + (−1.5 × 8) = 170 − 12 = 158 cm.", wrongs:[
-      {v:182, tol:0.05, why:"182 is 1.5 SDs **above** the mean. A negative z-score is below it."},
-      {v:168.5, tol:0.05, why:"168.5 subtracts 1.5 cm, not 1.5 standard deviations. Multiply by the SD first: 1.5 × 8 = 12."},
-      {v:12, tol:0.05, why:"12 cm is the distance from the mean. Subtract it from 170."}
+    {id:"t3u5-l4-x3", after:2, type:"number", q:"Heights in a group have mean 170 cm and SD 8 cm. What height has a z-score of −1.5?", answer:158, tol:0.05, unit:"cm", why:"Start at the mean and add z × SD: 170 + (−1.5 × 8) = 170 − 12 = 158 cm.", wrongs:[
+      {v:182, tol:0.05, why:"182 cm is 1.5 SDs **above** the mean. A negative z-score means that the height is below the mean."},
+      {v:168.5, tol:0.05, why:"You subtracted 1.5 cm, but the z-score counts standard deviations. Multiply by the SD first: 1.5 × 8 = 12."},
+      {v:12, tol:0.05, why:"12 cm is the distance from the mean. Now subtract it from 170."}
     ], hint2:"value = mean + z × SD, and z is negative here."},
     {id:"t3u5-l4-x7", after:2, type:"explain", q:"Tomás scored 62 on a math test (class mean 50, SD 6) and 81 on an English test (class mean 75, SD 12). Explain which is his stronger result compared with his class, even though 81 is the higher score.", model:"Scores from different tests can’t be compared directly, because the tests have different averages and spreads. A z-score measures distance from the mean in standard deviations: math (62 − 50) ÷ 6 = **2.0**, English (81 − 75) ÷ 12 = **0.5**. His math score is two SDs above the class mean, far more unusual than his English score, which is only half an SD above. Because z-scores have no units, they put both results on the same scale.", points:["Says raw scores on different tests aren’t directly comparable", "Defines a z-score as distance from the mean in SDs", "Calculates z = 2.0 for math and 0.5 for English", "Concludes the math result is stronger relative to the class"]},
     {id:"t3u5-l4-x2", after:4, type:"mcq", q:"In Hana’s running club, 5 km times have mean 28 minutes and SD 2 minutes; she ran 24. In her swimming club, 400 m times have mean 9 minutes and SD 0.5 minutes; she swam 8.25. Lower times are better. In which did she do better relative to her club?", options:[
-      {t:"Running: her z-score is −2, further below the mean than swimming’s −1.5.", ok:true, why:"Running: (24 − 28) ÷ 2 = −2. Swimming: (8.25 − 9) ÷ 0.5 = −1.5. For times, more negative means faster than typical, so running is the stronger result."},
-      {t:"Swimming, because −1.5 is bigger than −2.", why:"For times, lower is better, so the more negative z-score (−2) is the better performance."},
-      {t:"Equally well, because both of her times are faster than her club’s mean time.", why:"Both are below the mean, but by different numbers of SDs: 2 for running and 1.5 for swimming. The z-scores show how far, as well as which side."},
-      {t:"They can’t be compared because the sports are different.", why:"That’s exactly what z-scores make possible: each result is measured against its own club’s mean and spread."}
+      {t:"Running: her z-score is −2, further below the mean than swimming’s −1.5.", ok:true, why:"For running, Hana’s z-score is (24 − 28) ÷ 2 = −2. For swimming, it’s (8.25 − 9) ÷ 0.5 = −1.5. With times, a more negative z-score means faster than typical, so running is the stronger result."},
+      {t:"Swimming, because −1.5 is bigger than −2.", why:"Lower times are better, so the more negative z-score (−2) is the better result."},
+      {t:"Equally well, because both of her times are faster than her club’s mean time.", why:"Both of Hana’s times are below the mean, but by different numbers of SDs: 2 for running and 1.5 for swimming. A z-score tells you how far a value is from the mean, not only on which side."},
+      {t:"They can’t be compared because the sports are different.", why:"With z-scores, you can compare different sports, because each result is measured against its own club’s mean and spread."}
     ]},
     {id:"t3u5-l4-x4", after:5, type:"mcq", q:"Dmitri has 10 measurements, one of which is clearly a wild error. He flags as an outlier any value with z above 3 or below −3, and nothing is flagged. Why?", options:[
-      {t:"The extreme value inflates the mean and SD, and with only 10 values no z-score can go beyond about ±2.85.", ok:true, why:"This is masking. With 10 values and the sample SD, the largest possible z (ignoring its sign) is about 2.85, so a cut-off of 3 can never be reached. The IQR fences would catch it."},
+      {t:"The extreme value inflates the mean and SD, and with only 10 values no z-score can go beyond about ±2.85.", ok:true, why:"This problem is called masking. With 10 values and the sample SD, no z-score can go beyond about 2.85 in either direction, so none can reach the cut-off of 3. The IQR fences would catch the wild value."},
       {t:"The value can’t be an outlier, because the z-score rule is exact.", why:"The z-score rule is only a convention, and in small samples it can miss obvious problems."},
-      {t:"He should have used the population SD, which makes z-scores much bigger.", why:"The population SD makes z-scores only slightly bigger (with 10 values the limit rises to exactly 3), so the problem remains."},
-      {t:"z-scores only work for negative values.", why:"z-scores work on both sides of the mean; the issue is that the outlier shrinks its own z-score."}
+      {t:"He should have used the population SD, which makes z-scores much bigger.", why:"The population SD makes z-scores only slightly bigger. With 10 values, they could reach 3 but never go above it, so Dmitri would still have the problem."},
+      {t:"z-scores only work for negative values.", why:"You can use z-scores on both sides of the mean. The problem here is that the outlier makes its own z-score smaller."}
     ]}
    ],
    apply:{intro:"Use z-scores on numbers that matter to you.", tasks:[
@@ -988,28 +988,28 @@ ICA.addUnit({
    try:[
     {id:"t3u5-l4-x6", after:2, type:"match", q:"Match each part of a side-by-side boxplot to what it lets you compare.", pairs:[
       ["The median lines","Typical values (center)","The line inside each box marks the median."],
-      ["The box lengths","Spread of the middle half","Each box runs from Q1 to Q3, so its length is the IQR."],
-      ["Points beyond the whiskers","Potential outliers","Values beyond the 1.5 × IQR fences are drawn as separate points."],
-      ["Uneven whiskers and box halves","Skew","A longer upper part suggests right skew; a longer lower part, left skew."]
+      ["The box lengths","Spread of the middle half","Each box goes from Q1 to Q3, so its length is the IQR."],
+      ["Points beyond the whiskers","Potential outliers","The boxplot shows values beyond the 1.5 × IQR fences as separate points."],
+      ["Uneven whiskers and box halves","Skew","A longer upper part suggests right skew, and a longer lower part suggests left skew."]
     ]},
-    {id:"t3u5-l10-x1", after:2, type:"number", q:"Two cafés record service times in minutes. Café P: 3, 4, 4, 5, 6, 6, 7, 30. Café Q: 5, 6, 6, 7, 7, 8, 9, 10. What is the difference between the two **medians** (Q’s minus P’s)?", answer:1.5, tol:0.01, unit:"minutes", hint2:"Each café has 8 values, so each median is halfway between the 4th and 5th values.", why:"P’s median is (5 + 6) ÷ 2 = 5.5. Q’s median is (7 + 7) ÷ 2 = 7. The difference is 7 − 5.5 = 1.5 minutes. (The means, 8.1 and 7.25, would wrongly suggest P is slower, because of P’s one 30-minute order.)", wrongs:[
-      {v:-0.875, tol:0.01, why:"That is the difference between the **means** (7.25 − 8.125). P’s mean is pulled up by one 30-minute order. Use the medians."},
-      {v:0.875, tol:0.01, why:"That is the gap between the means. The question asks about the medians: 7 − 5.5."},
-      {v:2, tol:0.01, why:"With 8 values, the median is halfway between the 4th and 5th: P’s is (5 + 6) ÷ 2 = 5.5, not 5."}
+    {id:"t3u5-l10-x1", after:2, type:"number", q:"Two cafés record service times in minutes. Café P: 3, 4, 4, 5, 6, 6, 7, 30. Café Q: 5, 6, 6, 7, 7, 8, 9, 10. What is the difference between the two **medians** (Q’s minus P’s)?", answer:1.5, tol:0.01, unit:"minutes", hint2:"Each café has 8 values, so each median is halfway between the 4th and 5th values.", why:"P’s median is (5 + 6) ÷ 2 = 5.5, and Q’s is (7 + 7) ÷ 2 = 7. The difference is 7 − 5.5 = 1.5 minutes. (The means, 8.1 and 7.25, would wrongly suggest that P is slower, because of its one 30-minute order.)", wrongs:[
+      {v:-0.875, tol:0.01, why:"You compared the **means** (7.25 − 8.125). One 30-minute order pulls P’s mean up. Use the medians."},
+      {v:0.875, tol:0.01, why:"You found the gap between the means. The question asks about the medians: 7 − 5.5."},
+      {v:2, tol:0.01, why:"With 8 values, the median is halfway between the 4th and the 5th. P’s median is (5 + 6) ÷ 2 = 5.5, not 5."}
     ]},
     {id:"t3u5-l4-x5", after:3, type:"sort", q:"From the streetlight repair data (A: median 5, IQR 4, one 21-day repair; B: median 8.5, IQR 5, no outliers; 12 repairs each), which statements are justified?", buckets:["Justified by the data","Not justified"], items:[
-      {t:"The typical repair took longer in District B than in District A.", b:0, why:"B’s median (8.5 days) is well above A’s (5), and B’s median is even above A’s Q3."},
-      {t:"The middle halves of the two districts are similarly spread out.", b:0, why:"IQRs of 4 and 5 days are similar."},
-      {t:"District B’s crews are slower workers.", b:1, why:"The data show a difference, not its cause. Fault types, distances or staffing could explain it."},
-      {t:"District A’s repairs are far more variable, because its SD is larger.", b:1, why:"A’s larger SD comes mostly from one 21-day repair. Its IQR is actually slightly smaller than B’s."},
-      {t:"Every repair in B took longer than every repair in A.", b:1, why:"The groups overlap a lot: A’s 21-day repair is the slowest of all, and B’s fastest took 3 days."},
-      {t:"One repair in A was unusually slow and is worth investigating.", b:0, why:"21 days is beyond A’s upper fence (13.5), so it’s a potential outlier worth checking."}
+      {t:"The typical repair took longer in District B than in District A.", b:0, why:"B’s median (8.5 days) is well above A’s (5 days). It’s even above A’s Q3."},
+      {t:"The middle halves of the two districts are similarly spread out.", b:0, why:"The IQRs are 4 and 5 days, so the middle halves are about equally spread out."},
+      {t:"District B’s crews are slower workers.", b:1, why:"The data show that there’s a difference, but not why. The types of faults, the distances or the number of staff could explain it."},
+      {t:"District A’s repairs are far more variable, because its SD is larger.", b:1, why:"A’s SD is larger mostly because of one 21-day repair. A’s IQR is actually slightly smaller than B’s."},
+      {t:"Every repair in B took longer than every repair in A.", b:1, why:"The two groups overlap a lot. A’s 21-day repair is the slowest of all, and B’s fastest repair took 3 days."},
+      {t:"One repair in A was unusually slow and is worth investigating.", b:0, why:"21 days is beyond A’s upper fence (13.5), so this repair is a potential outlier and worth checking."}
     ]},
     {id:"t3u5-l10-x2", after:4, type:"mcq", q:"Suppose Town North had 120 bicycle thefts last year and Town South had 60. North has 200,000 people and South has 50,000. Which comparison is fairest?", options:[
-      {t:"Compare thefts per 1,000 people: North 0.6, South 1.2", ok:true, why:"Right. The towns are very different sizes, so compare rates. 120 ÷ 200,000 × 1,000 = 0.6 and 60 ÷ 50,000 × 1,000 = 1.2. South has twice the rate, though half the thefts."},
-      {t:"North has twice as many thefts, so North has the bigger problem", why:"North also has four times as many people. Counts can’t be compared fairly when the groups are different sizes."},
-      {t:"They can’t be compared, because the towns are different sizes", why:"They can, using rates per person or per 1,000 people."},
-      {t:"Compare the counts, then say South is safer because it has fewer thefts", why:"Per person, South has twice North’s theft rate."}
+      {t:"Compare thefts per 1,000 people: North 0.6, South 1.2", ok:true, why:"The towns have very different sizes, so compare rates. 120 ÷ 200,000 × 1,000 = 0.6 and 60 ÷ 50,000 × 1,000 = 1.2. South has half as many thefts, but twice the rate."},
+      {t:"North has twice as many thefts, so North has the bigger problem", why:"North also has four times as many people. When groups have different sizes, comparing the counts isn’t fair."},
+      {t:"They can’t be compared, because the towns are different sizes", why:"You can compare towns of different sizes if you use rates per person or per 1,000 people."},
+      {t:"Compare the counts, then say South is safer because it has fewer thefts", why:"South has fewer thefts because fewer people live there. Per person, its theft rate is twice as high as North’s."}
     ]}
    ],
    apply:{intro:"Compare two groups that matter to you.", tasks:[
@@ -1097,27 +1097,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l5-x1", after:3, type:"mcq", q:"Priya plots the age of 40 second-hand cars (x) against their price (y). The points fall steeply for the first few years and then level off, with little scatter around that curve. Which description fits best?", options:[
-      {t:"Negative, curved and fairly strong.", ok:true, why:"Prices go down as age goes up (negative), the pattern bends (curved), and points stay close to it (strong)."},
-      {t:"Positive and linear.", why:"A falling pattern is negative, and a pattern that levels off is curved, not a straight line."},
-      {t:"No relationship, because it isn’t a straight line.", why:"A curve is still a relationship, here a strong one. Only a straight-line measure like r might understate it."},
-      {t:"Negative and weak, because the points level off.", why:"Leveling off describes the form (curved). Strength is about how tightly points follow the pattern, and here they follow it closely."}
+      {t:"Negative, curved and fairly strong.", ok:true, why:"Prices go down as age goes up, so the relationship is negative. The pattern bends, so it’s curved. The points stay close to it, so it’s fairly strong."},
+      {t:"Positive and linear.", why:"When a pattern falls, it’s negative. And because this one levels off, it’s curved and not a straight line."},
+      {t:"No relationship, because it isn’t a straight line.", why:"A curve is a relationship too, and here it’s a strong one. But r measures only straight-line patterns, so it might make the relationship look weaker than it is."},
+      {t:"Negative and weak, because the points level off.", why:"Leveling off tells you about the form of the pattern, which is curved. Strength is about how closely the points follow the pattern, and here they follow it closely."}
     ]},
-    {id:"t3u5-l5-x2", after:3, type:"number", q:"For 5 cases, the products of the x and y z-scores add up to 3.6. What is Pearson’s r?", answer:0.9, tol:0.001, unit:"", why:"r = sum of z-score products ÷ (n − 1) = 3.6 ÷ 4 = 0.9: a strong positive linear relationship.", wrongs:[
-      {v:0.72, tol:0.001, why:"0.72 divides by n = 5. With z-scores built from sample SDs, r divides by n − 1 = 4."},
-      {v:3.6, tol:0.001, why:"3.6 is the sum of the products. Divide by n − 1. (Remember r can never be above 1.)"},
+    {id:"t3u5-l5-x2", after:3, type:"number", q:"For 5 cases, the products of the x and y z-scores add up to 3.6. What is Pearson’s r?", answer:0.9, tol:0.001, unit:"", why:"To get r, divide the sum of the products by n − 1: 3.6 ÷ 4 = 0.9. This is a strong positive linear relationship.", wrongs:[
+      {v:0.72, tol:0.001, why:"You divided by n = 5. When the z-scores use sample SDs, you divide by n − 1 = 4."},
+      {v:3.6, tol:0.001, why:"3.6 is the sum of the products, and you still have to divide it by n − 1. (Remember that r can never be above 1.)"},
       {v:0.81, tol:0.001, why:"0.81 is the square of 0.9. The question asks for r itself."}
     ], hint2:"Divide the sum by one less than the number of cases."},
     {id:"t3u5-l5-x8", after:3, type:"mcq", q:"In a scatterplot with dashed lines at the two means, a point is in the top-left region: below average on x, above average on y. What does it add to the sum that makes r?", options:[
-      {t:"A negative product, which pulls r down", ok:true, why:"Right. Its x z-score is negative and its y z-score is positive, and − × + = −. Points in the top-left and bottom-right regions pull r toward −1."},
-      {t:"A positive product, which pushes r up", why:"Only points above average on both, or below average on both, give positive products. Here the signs differ."},
-      {t:"Nothing, because it is on the left", why:"Every point adds a product. Only a point exactly on one of the mean lines adds zero."},
-      {t:"It depends on the units of x and y", why:"z-scores have no units, so the sign of the product depends only on which side of each mean the point is."}
+      {t:"A negative product, which pulls r down", ok:true, why:"The point’s x z-score is negative and its y z-score is positive, and − × + = −. Points in the top-left and bottom-right regions pull r toward −1."},
+      {t:"A positive product, which pushes r up", why:"You only get a positive product when a point is above average on both or below average on both. Here the signs are different."},
+      {t:"Nothing, because it is on the left", why:"Every point adds a product. It’s only zero for a point that lies right on one of the mean lines."},
+      {t:"It depends on the units of x and y", why:"z-scores have no units. The sign of the product depends only on which side of each mean the point is."}
     ]},
     {id:"t3u5-l5-x9", after:4, type:"match", q:"Match each value of r to the pattern it describes.", pairs:[
-      ["r = −1","Every point exactly on a falling straight line","−1 is the strongest possible falling straight-line pattern."],
-      ["r = −0.8","A strong falling pattern, with some scatter","Close to −1, so the points follow a falling line fairly closely."],
-      ["r = 0.1","Hardly any straight-line pattern","Close to 0: no clear rising or falling line (though a plot might show a curve)."],
-      ["r = 0.9","A strong rising pattern, with a little scatter","Close to +1, so the points rise together closely."]
+      ["r = −1","Every point exactly on a falling straight line","−1 is the lowest value that r can have. It means the points fall along a perfectly straight line."],
+      ["r = −0.8","A strong falling pattern, with some scatter","−0.8 is close to −1, so the points follow a falling line fairly closely."],
+      ["r = 0.1","Hardly any straight-line pattern","0.1 is close to 0, so there’s no clear rising or falling line. The plot might still show a curve, though."],
+      ["r = 0.9","A strong rising pattern, with a little scatter","0.9 is close to +1, so the points stay close to a rising line."]
     ]}
    ],
    apply:{intro:"Look for a straight-line pattern in two things you can measure.", tasks:[
@@ -1202,35 +1202,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u5-l5-x4", after:0, type:"mcq", q:"Oluwaseun finds r = 0.02 between the daily outdoor temperature and an office building’s daily energy use over a year. He concludes the two are unrelated. What should he do before concluding that?", options:[
-      {t:"Look at a scatterplot, since a curve can give r near 0.", ok:true, why:"Energy use may be high for heating on cold days and for cooling on hot days. r measures only straight-line patterns. A U-shape or other curve can be a strong relationship with r close to zero."},
-      {t:"Nothing: r = 0.02 proves there is no relationship of any kind.", why:"It shows little straight-line relationship, not no relationship. Curves can hide behind r ≈ 0."},
-      {t:"Multiply r by 100 to get the real strength.", why:"r isn’t a percentage, and changing its scale doesn’t reveal a curve. Only a plot does."},
-      {t:"Swap the axes, which will give a different r.", why:"r is symmetric: swapping x and y gives exactly the same value."}
+      {t:"Look at a scatterplot, since a curve can give r near 0.", ok:true, why:"Energy use may be high on cold days for heating and on hot days for cooling. r measures only straight-line patterns, so a strong U-shape or another curve can have an r close to zero."},
+      {t:"Nothing: r = 0.02 proves there is no relationship of any kind.", why:"r = 0.02 tells you that there’s hardly any straight-line relationship. There could still be a curve."},
+      {t:"Multiply r by 100 to get the real strength.", why:"r isn’t a percentage, and multiplying it doesn’t show you a curve. You can only see that in a plot."},
+      {t:"Swap the axes, which will give a different r.", why:"You can swap x and y, and r keeps the same value."}
     ]},
     {id:"t3u5-l5-x6", after:2, type:"match", q:"Match each data set in Anscombe’s quartet to what its scatterplot shows. (All four have r ≈ 0.82.)", pairs:[
-      ["Set I","A loose straight-line cloud","Set I looks like a typical linear relationship with scatter."],
-      ["Set II","A smooth curve","The points follow an arch, so a straight line is the wrong description."],
-      ["Set III","A near-perfect line plus one outlier","Ten points almost exactly on a line; one stray point pulls r down."],
-      ["Set IV","One far point creating the correlation","Ten points share the same x; the single far point produces the whole r."]
+      ["Set I","A loose straight-line cloud","Set I looks like a typical linear relationship with some scatter."],
+      ["Set II","A smooth curve","The points in Set II follow an arch, so a straight line describes them badly."],
+      ["Set III","A near-perfect line plus one outlier","Ten points are almost on one line, but a single stray point pulls r down."],
+      ["Set IV","One far point creating the correlation","Ten points have the same x value. Without the one far point, there would be no correlation."]
     ]},
     {id:"t3u5-l5-x3", after:3, type:"sort", q:"Which of these can Pearson’s r tell you on its own?", buckets:["r tells you this","r doesn’t tell you this"], items:[
-      {t:"Whether the linear trend is upward or downward", b:0, why:"The sign of r gives the direction of the linear trend."},
-      {t:"How closely points follow a straight line", b:0, why:"The closer r is to +1 or −1, the more tightly points cluster around a line."},
-      {t:"Whether x causes y", b:1, why:"Correlation alone can’t separate cause from a third variable, reverse direction or chance."},
-      {t:"How steep the best-fit line is", b:1, why:"Steepness depends on the units. Very different lines can share the same r."},
-      {t:"Whether there is a strong curved relationship", b:1, why:"A strong curve can have r near 0. Only a plot shows it."},
-      {t:"Whether one outlier is driving the result", b:1, why:"r can’t show this; Anscombe’s set IV has r = 0.82 created by a single point."}
+      {t:"Whether the linear trend is upward or downward", b:0, why:"The sign of r tells you if the linear trend goes up or down."},
+      {t:"How closely points follow a straight line", b:0, why:"The closer r is to +1 or −1, the closer the points are to a straight line."},
+      {t:"Whether x causes y", b:1, why:"A correlation alone can’t tell you if x causes y. There could also be a third variable, the reverse direction or chance."},
+      {t:"How steep the best-fit line is", b:1, why:"How steep a line is depends on the units. Very different lines can have the same r."},
+      {t:"Whether there is a strong curved relationship", b:1, why:"A strong curve can have an r near 0. You only see it in a plot."},
+      {t:"Whether one outlier is driving the result", b:1, why:"You can’t see an outlier in r. In Anscombe’s set IV, a single point is the reason that r is 0.82."}
     ]},
     {id:"t3u5-l5-x5", after:4, type:"spot", q:"Imagine Kenji is checking a news article about a study of 300 towns. Tap each sentence that misreads the correlation.", ask:"misreads the correlation", parts:[
-      {t:"“Towns with more cafés per resident had higher average incomes (r = 0.6).”", flag:false, why:"A fair description of a positive correlation, with r reported."},
+      {t:"“Towns with more cafés per resident had higher average incomes (r = 0.6).”", flag:false, why:"This sentence describes a positive correlation fairly, and it reports r."},
       "\n",
-      {t:"“So opening cafés makes towns richer.”", flag:true, why:"Correlation read as cause. Richer towns may attract more cafés (reverse direction), or a third factor such as tourism may drive both."},
+      {t:"“So opening cafés makes towns richer.”", flag:true, why:"The article reads a correlation as a cause. Richer towns may attract more cafés (reverse direction), or a third factor such as tourism may be behind both."},
       "\n",
-      {t:"“With r = 0.6, café numbers explain 60% of the difference in incomes.”", flag:true, why:"r isn’t a percentage, and a correlation isn’t an explanation."},
+      {t:"“With r = 0.6, café numbers explain 60% of the difference in incomes.”", flag:true, why:"r isn’t a percentage, and a correlation doesn’t explain anything."},
       "\n",
-      {t:"“The researchers published a scatterplot, and no single town dominated the pattern.”", flag:false, why:"Good practice: the plot lets readers check for curves and outliers."},
+      {t:"“The researchers published a scatterplot, and no single town dominated the pattern.”", flag:false, why:"The researchers did well here. With a plot, readers can check for curves and outliers."},
       "\n",
-      {t:"“Because r is positive, every town with more cafés is richer than every town with fewer.”", flag:true, why:"r = 0.6 describes a tendency with plenty of scatter. Many individual towns will go against the trend."}
+      {t:"“Because r is positive, every town with more cafés is richer than every town with fewer.”", flag:true, why:"r = 0.6 describes a tendency with plenty of scatter. Many individual towns won’t follow the trend."}
     ]},
     {id:"t3u5-l5-x7", after:4, type:"explain", q:"Across many towns, the number of cafés and the number of burglaries have a strong positive correlation (r = 0.8). Explain why this doesn’t show that cafés cause burglaries.", model:"Correlation only says the two counts move together. A third variable can drive both: bigger towns have more people, so more cafés and more burglaries. Reverse direction and chance are other explanations that a correlation alone can’t rule out. A strong r is a reason to look further. For example, compare rates per person, which removes the effect of town size, or use a study design that rules out other explanations. It isn’t evidence of cause on its own.", points:["Says correlation shows the variables move together, not cause", "Names a likely third variable, such as population", "Mentions another explanation: reverse direction or chance", "Suggests a fairer check, such as rates per person or a better design"]}
    ],
@@ -1256,66 +1256,66 @@ ICA.addUnit({
   checkpoint:["t3u5-q07","t3u5-q02","t3u5-q08","t3u5-q11","t3u5-q54","t3u5-q20","t3u5-q23","t3u5-q15","t3u5-q31","t3u5-q35","t3u5-q64","t3u5-q44"],
   cpBank:[
    {id:"t3u5-cp01", lesson:"t3u5-l6", level:1, q:"A school records the share of days each student attended. Most students are at 95–100%, and a few are far lower, around 40–60%. What shape is this?", options:[
-     {t:"Skewed right, because the peak is at the high end", why:"Skew is named after the side the tail points to, not the peak. Here the tail points to the low values."},
-     {t:"Skewed left: a tail stretches toward low values", ok:true, why:"The peak is near 100% and a few low values form a tail to the left. Values bunched against a top limit often look like this."},
-     {t:"Symmetric, because the values stay between 0 and 100%", why:"A fixed scale doesn’t make data symmetric. The two sides of the peak look very different here."},
-     {t:"Bimodal, because there are high values and low values", why:"Bimodal means two separate peaks. A few scattered low values form a tail, not a second peak."}]},
+     {t:"Skewed right, because the peak is at the high end", why:"Skew is named after the side where the tail is, not the peak. Here the tail points to the low values."},
+     {t:"Skewed left: a tail stretches toward low values", ok:true, why:"The peak is near 100%, and a few low values make a tail on the left. You often see this shape when values are bunched against an upper limit."},
+     {t:"Symmetric, because the values stay between 0 and 100%", why:"Data can have a lowest and a highest possible value and still not be symmetric. The two sides of the peak look very different here."},
+     {t:"Bimodal, because there are high values and low values", why:"Bimodal means that there are two separate peaks. A few scattered low values make a tail, not a second peak."}]},
    {id:"t3u5-cp02", lesson:"t3u5-l7", level:2, q:"A phone’s battery life is roughly normal, with mean 20 hours and SD 1.5 hours. About what percentage of phones last **more than 23 hours**?", options:[
-     {t:"About 2.5%", ok:true, why:"23 is 2 SDs above the mean. About 95% lie within 2 SDs, so 5% lie outside, half of them above: about 2.5%."},
-     {t:"About 5%", why:"5% lie outside 2 SDs on both sides together. Only half of that, about 2.5%, is above 23 hours."},
-     {t:"About 16%", why:"16% is roughly the share above 1 SD (21.5 hours). 23 hours is 2 SDs above the mean."},
-     {t:"About 0.15%", why:"0.15% is roughly the share more than 3 SDs above the mean (26.5 hours). 23 hours is only 2 SDs above."}]},
+     {t:"About 2.5%", ok:true, why:"23 hours is 2 SDs above the mean. About 95% of phones are within 2 SDs, so 5% are outside. Half of those are above, which is about 2.5%."},
+     {t:"About 5%", why:"5% of phones are outside 2 SDs on both sides together. Only half of them, about 2.5%, last more than 23 hours."},
+     {t:"About 16%", why:"About 16% of phones are more than 1 SD above the mean (21.5 hours). 23 hours is 2 SDs above it."},
+     {t:"About 0.15%", why:"About 0.15% of phones are more than 3 SDs above the mean (24.5 hours). 23 hours is only 2 SDs above it."}]},
    {id:"t3u5-cp03", lesson:"t3u5-l2", level:2, q:"Daily temperatures have mean 20 °C and SD 4 °C. Converted to Fahrenheit (multiply by 1.8, then add 32), what is the new standard deviation?", options:[
-     {t:"4 °F, because the spread of the days hasn’t changed", why:"Multiplying every value by 1.8 stretches the gaps between them, so the SD is multiplied by 1.8 too."},
-     {t:"39.2 °F", why:"That applies the whole formula (4 × 1.8 + 32). Adding 32 moves every value equally, so it doesn’t change the SD."},
-     {t:"68 °F", why:"68 °F is the new mean (20 × 1.8 + 32). The SD changes only with the multiplication."},
-     {t:"7.2 °F", ok:true, why:"Multiplying by 1.8 multiplies the SD by 1.8; adding 32 doesn’t change it. 4 × 1.8 = 7.2."}]},
+     {t:"4 °F, because the spread of the days hasn’t changed", why:"When you multiply every temperature by 1.8, the gaps between them get bigger. So the SD is multiplied by 1.8 too."},
+     {t:"39.2 °F", why:"You used the whole formula (4 × 1.8 + 32). Adding 32 moves every value by the same amount, so it doesn’t change the SD."},
+     {t:"68 °F", why:"68 °F is the new mean (20 × 1.8 + 32). For the SD, only the multiplication counts."},
+     {t:"7.2 °F", ok:true, why:"When you multiply by 1.8, the SD is multiplied by 1.8 too. Adding 32 doesn’t change it. So the new SD is 4 × 1.8 = 7.2."}]},
    {id:"t3u5-cp04", lesson:"t3u5-l9", level:3, q:"Nine people’s monthly mobile data use, in GB: 1, 2, 2, 3, 3, 4, 5, 6, 46. Which summary describes a typical person best? (Use the textbook quartile method.)", options:[
-     {t:"Mean 8 GB with SD about 14 GB", why:"The 46 pulls the mean above eight of the nine people and inflates the SD. For skewed data, use median and IQR."},
+     {t:"Mean 8 GB with SD about 14 GB", why:"The 46 pulls the mean above eight of the nine people, and it makes the SD much bigger. For skewed data, use the median and IQR."},
      {t:"Median 3 GB with IQR 45 GB", why:"45 is the range (46 − 1). The IQR is Q3 − Q1 = 5.5 − 2 = 3.5."},
-     {t:"Median 3 GB with IQR 3.5 GB", ok:true, why:"Median = 5th value = 3. Lower half 1, 2, 2, 3 gives Q1 = 2; upper half 4, 5, 6, 46 gives Q3 = 5.5. IQR = 3.5."},
-     {t:"Mean 8 GB with IQR 3.5 GB", why:"The IQR is right, but pair it with the median. The mean (8) is pulled up by one value."}]},
+     {t:"Median 3 GB with IQR 3.5 GB", ok:true, why:"The median is the 5th value, 3. The lower half is 1, 2, 2, 3, so Q1 = 2. The upper half is 4, 5, 6, 46, so Q3 = 5.5. The IQR is 5.5 − 2 = 3.5."},
+     {t:"Mean 8 GB with IQR 3.5 GB", why:"The IQR is right, but it belongs with the median. One value pulls the mean up to 8."}]},
    {id:"t3u5-cp05", lesson:"t3u5-l8", level:2, q:"Repair times have Q1 = 25 and Q3 = 41 minutes. The five largest values are 52, 58, 63, 67 and 80. In a boxplot that marks outliers, where does the upper whisker end?", options:[
-     {t:"At 80, the largest value in the whole data set", why:"That is the simpler style without fences. With fences, values beyond Q3 + 1.5 × IQR are drawn as points."},
-     {t:"At 65, exactly on the upper fence", why:"The fence is a cut-off, not a data value. The whisker stops at the largest value inside it."},
-     {t:"At 63, with 67 and 80 as separate points", ok:true, why:"IQR = 41 − 25 = 16, so the upper fence is 41 + 1.5 × 16 = 65. The largest value inside it is 63; 67 and 80 lie beyond."},
-     {t:"At 41, the third quartile (Q3)", why:"Q3 is the end of the box. The whisker reaches beyond it to the most extreme value inside the fence."}]},
+     {t:"At 80, the largest value in the whole data set", why:"There’s a simpler style of boxplot where the whisker goes this far. But a boxplot that marks outliers shows values beyond Q3 + 1.5 × IQR as points."},
+     {t:"At 65, exactly on the upper fence", why:"The fence is a cut-off, and no repair took 65 minutes. The whisker stops at the largest value inside the fence."},
+     {t:"At 63, with 67 and 80 as separate points", ok:true, why:"The IQR is 41 − 25 = 16, so the upper fence is 41 + 1.5 × 16 = 65. The largest value inside it is 63, and 67 and 80 are beyond it."},
+     {t:"At 41, the third quartile (Q3)", why:"The box ends at Q3. The whisker goes on from there to the most extreme value inside the fence."}]},
    {id:"t3u5-cp06", lesson:"t3u5-l3", level:1, q:"A city report says the third quartile (Q3) of commute times is 40 minutes. What does that tell you?", options:[
-     {t:"About 75% of commuters take 40 minutes or less", ok:true, why:"Q3 is the 75th percentile: about three quarters of the values are at or below it."},
-     {t:"The average commute is 40 minutes", why:"Q3 isn’t an average. The median is Q2; Q3 is a quarter of the way down from the top."},
-     {t:"About 25% of commuters take 40 minutes or less", why:"That describes Q1, the 25th percentile. At Q3, about 75% are at or below."},
-     {t:"Three commuters took 40 minutes", why:"“Third” names which quartile it is, not a count of people."}]},
+     {t:"About 75% of commuters take 40 minutes or less", ok:true, why:"Q3 is the 75th percentile, so about three quarters of the values are at or below it."},
+     {t:"The average commute is 40 minutes", why:"Q3 isn’t an average. The median is Q2, and Q3 is a quarter of the way down from the top."},
+     {t:"About 25% of commuters take 40 minutes or less", why:"You’re thinking of Q1, the 25th percentile. At Q3, about 75% are at or below."},
+     {t:"Three commuters took 40 minutes", why:"“Third” tells you which quartile it is. It doesn’t count people."}]},
    {id:"t3u5-cp07", lesson:"t3u5-l4", level:2, q:"Lina scored 31 on a reading test (mean 40, SD 6). What score on a math test (mean 70, SD 12) would be equally far below average?", options:[
-     {t:"61: the same 9 points below the mean", why:"Raw points ignore spread. 9 points is 1.5 SDs in reading but only 0.75 SDs in math."},
-     {t:"52: z = −1.5 on both tests", ok:true, why:"Reading: (31 − 40) ÷ 6 = −1.5. Math: 70 − 1.5 × 12 = 70 − 18 = 52."},
-     {t:"58: one SD below the math mean", why:"Lina was 1.5 SDs below in reading, not 1. One SD below the math mean is 70 − 12 = 58."},
-     {t:"54: the same share of the mean (77.5%)", why:"31 ÷ 40 = 77.5%, and 77.5% of 70 is about 54. But percentages of the mean ignore spread; z-scores use it."}]},
+     {t:"61: the same 9 points below the mean", why:"You compared the raw points, but the two tests have different spreads. 9 points are 1.5 SDs in reading but only 0.75 SDs in math."},
+     {t:"52: z = −1.5 on both tests", ok:true, why:"In reading, z = (31 − 40) ÷ 6 = −1.5. The math score with the same z is 70 − 1.5 × 12 = 70 − 18 = 52."},
+     {t:"58: one SD below the math mean", why:"58 is one SD below the math mean (70 − 12). But Lina was 1.5 SDs below the mean in reading."},
+     {t:"54: the same share of the mean (77.5%)", why:"31 is 77.5% of 40, and 77.5% of 70 is about 54. But percentages of the mean ignore the spread, and z-scores use it."}]},
    {id:"t3u5-cp08", lesson:"t3u5-l10", level:3, q:"Cafés P and Q have median service times of 6 and 8 minutes, with IQRs of 7 and 8. Cafés R and S also have medians of 6 and 8, with IQRs of 1 and 1.5. Where is the 2-minute gap clearer?", options:[
-     {t:"Equally clear: both gaps are 2 minutes", why:"A difference matters more when it is large compared with the spread within each group."},
-     {t:"Between P and Q, because their times vary more widely", why:"Wide spread makes a 2-minute gap small by comparison: P’s and Q’s boxes overlap a lot."},
-     {t:"R and S: 2 minutes is large next to IQRs of 1 and 1.5", ok:true, why:"With such narrow middle halves, S’s median is well above R’s box. For P and Q the gap is small next to IQRs of 7 and 8."},
-     {t:"Neither: only means can be compared, not medians", why:"Medians and IQRs are a fair way to compare groups, especially for skewed data."}]},
+     {t:"Equally clear: both gaps are 2 minutes", why:"Both gaps are 2 minutes, but a gap matters more when it’s large compared with the spread within each group."},
+     {t:"Between P and Q, because their times vary more widely", why:"When times vary a lot, a gap of 2 minutes is small by comparison. The boxes of P and Q overlap a lot."},
+     {t:"R and S: 2 minutes is large next to IQRs of 1 and 1.5", ok:true, why:"The middle halves of R and S are so narrow that S’s median is well above R’s box. For P and Q, 2 minutes is small next to IQRs of 7 and 8."},
+     {t:"Neither: only means can be compared, not medians", why:"You can compare groups fairly with medians and IQRs, especially when the data are skewed."}]},
    {id:"t3u5-cp09", lesson:"t3u5-l5", level:1, q:"The correlation between the hours a store is open (x) and its daily sales (y) is r = 0.62. What is the correlation between sales (as x) and opening hours (as y)?", options:[
-     {t:"−0.62, because the axes are swapped", why:"Swapping axes doesn’t change the direction. Points high on one are still high on the other."},
-     {t:"0.62", ok:true, why:"r is symmetric: the correlation of x with y equals that of y with x. That’s also why r alone can’t show which affects which."},
-     {t:"0.38, because 1 − 0.62 = 0.38", why:"There is no such rule. Swapping the variables leaves r exactly the same."},
-     {t:"It depends on which variable causes the other", why:"r says nothing about cause or direction, and it doesn’t change when the variables are swapped."}]},
+     {t:"−0.62, because the axes are swapped", why:"The direction stays the same when you swap the axes. Points that are high on one axis are still high on the other."},
+     {t:"0.62", ok:true, why:"The correlation of x with y is the same as that of y with x. That’s also why r alone can’t show which one affects the other."},
+     {t:"0.38, because 1 − 0.62 = 0.38", why:"There’s no rule like this. If you swap the variables, r stays the same."},
+     {t:"It depends on which variable causes the other", why:"r tells you nothing about which variable is the cause, and it doesn’t change when you swap the two."}]},
    {id:"t3u5-cp10", lesson:"t3u5-l11", level:2, q:"A coach finds r close to 0 between height and points scored, using only players in a professional league, who are all very tall. What is the best explanation?", options:[
-     {t:"Height probably has no link with scoring in this sport", why:"The data cover only a narrow slice of heights. A link could still exist across the full range of players."},
-     {t:"r can’t be used with heights measured in centimeters", why:"Units don’t affect r at all. The issue is the narrow range of heights."},
-     {t:"The relationship is probably negative instead", why:"r near 0 doesn’t point to a negative link. It means no straight-line pattern within these data."},
-     {t:"A narrow range of heights usually shrinks r", ok:true, why:"r depends on the range you look at. Measuring only very tall players hides a pattern that may exist across all players."}]},
+     {t:"Height probably has no link with scoring in this sport", why:"The coach has data for only a narrow range of heights. There could still be a link across all players."},
+     {t:"r can’t be used with heights measured in centimeters", why:"r is the same in any units. The problem is the narrow range of heights."},
+     {t:"The relationship is probably negative instead", why:"An r near 0 doesn’t point to a negative link. It means that there’s no straight-line pattern in these data."},
+     {t:"A narrow range of heights usually shrinks r", ok:true, why:"r depends on the range that you look at. If the coach measures only very tall players, a pattern that may exist across all players stays hidden."}]},
    {id:"t3u5-cp11", lesson:"t3u5-l11", level:3, q:"Suppose that across 60 days, umbrella sales and the number of traffic accidents in a city have r = 0.7. A blogger says umbrellas make people drive badly. What is the strongest objection?", options:[
-     {t:"An r of 0.7 is too weak to mean anything", why:"0.7 is a fairly strong straight-line pattern. The problem is what drives it, not its size."},
-     {t:"Rainy days bring both: check whether the link remains on days with the same weather", ok:true, why:"Rain is a likely third variable that raises both umbrella sales and accidents. Compare days with similar weather before any claim about cause."},
-     {t:"With only 60 days, r can’t be trusted at all", why:"60 days can show a clear pattern. Even a reliable r can’t show cause on its own."},
-     {t:"The accidents probably cause people to buy umbrellas", why:"Reversing the direction is just another guess. A third factor, rain, is much more likely."}
+     {t:"An r of 0.7 is too weak to mean anything", why:"0.7 shows a fairly strong straight-line pattern. The size of r isn’t the problem. Ask what is behind the pattern."},
+     {t:"Rainy days bring both: check whether the link remains on days with the same weather", ok:true, why:"Rain is a likely third variable, because it raises both umbrella sales and accidents. Compare days with similar weather before you say anything about the cause."},
+     {t:"With only 60 days, r can’t be trusted at all", why:"You can see a clear pattern in 60 days. But even a reliable r can’t show the cause on its own."},
+     {t:"The accidents probably cause people to buy umbrellas", why:"You’ve only turned the direction around, and that’s another guess. A third factor, rain, is much more likely."}
    ]},
    {id:"t3u5-cp12", lesson:"t3u5-l6", level:3, q:"A parent-and-child swim class has children about 130 cm tall and adults about 170 cm. A report calls the mean, 150 cm, “a typical height”. What is wrong?", options:[
-     {t:"Nothing: the mean is the typical value of any set of heights", why:"The mean is a balance point. With two groups far apart it can land where almost nobody is."},
-     {t:"The mean must be miscalculated, because no one is 150 cm tall", why:"The arithmetic can be right. A mean that matches nobody is a sign of two groups mixed together, not a slip."},
-     {t:"It is bimodal: few are near 150, so describe each group", ok:true, why:"Two peaks usually mean two groups. One center can’t describe both, so give each group’s center and spread, and show the histogram."},
-     {t:"Only the choice of average: the median would be typical", why:"With two peaks the median can also fall in the gap, and it still describes neither group. Describe the two groups separately."}]},
+     {t:"Nothing: the mean is the typical value of any set of heights", why:"The mean is a balance point. When two groups are far apart, the mean can be at a height that almost nobody has."},
+     {t:"The mean must be miscalculated, because no one is 150 cm tall", why:"The calculation can be right. If nobody is near the mean, there are probably two groups mixed together."},
+     {t:"It is bimodal: few are near 150, so describe each group", ok:true, why:"Two peaks usually mean that there are two groups, and one center can’t describe both. Give the center and spread of each group, and show the histogram."},
+     {t:"Only the choice of average: the median would be typical", why:"When there are two peaks, the median can also be in the gap between them. It still doesn’t describe either group, so describe them separately."}]},
   ],
   codex:[
    {id:"distributions", title:"Distributions and their shapes", aka:["distribution","histogram","dot plot","skew","skewness","bimodal","normal distribution","bell curve","68–95–99.7 rule","empirical rule"], tags:["statistics","data","charts"],
@@ -1555,410 +1555,410 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · Seeing a distribution ---- */
    {id:"t3u5-q01", lesson:"t3u5-l1", level:1, q:"What does a histogram show?", options:[
-     {t:"How many values fall in each equal-width interval", ok:true, why:"The intervals are on a number line. A histogram counts values in bins and draws touching bars, so you see the shape of a numeric distribution."},
-     {t:"How separate categories compare, with gaps between the bars", why:"That’s a bar chart. Histogram bars are on a continuous number line in a fixed order."},
-     {t:"How one variable changes over time", why:"That’s usually a line chart (a time series)."},
-     {t:"How two numeric variables relate", why:"That’s a scatterplot."}
+     {t:"How many values fall in each equal-width interval", ok:true, why:"A histogram cuts the number line into bins, counts the values in each one and shows the counts as touching bars. That way, you see the shape of a numeric distribution."},
+     {t:"How separate categories compare, with gaps between the bars", why:"You’re describing a bar chart. The bars of a histogram follow a number line, so their order is fixed."},
+     {t:"How one variable changes over time", why:"To show change over time, you’d usually use a line chart (a time series)."},
+     {t:"How two numeric variables relate", why:"To see how two numeric variables relate, you’d use a scatterplot."}
    ]},
    {id:"t3u5-q07", lesson:"t3u5-l1", level:3, q:"Mei shows her manager a histogram of delivery times with bins one hour wide; almost every delivery falls in a single bar. Her manager wants to know whether some deliveries are much slower than others. What should Mei try?", options:[
-     {t:"Narrower bins, such as 10 minutes, to reveal the shape and any long tail", ok:true, why:"Very wide bins squash the data into one bar and hide the shape. Trying narrower widths shows the detail the manager is asking about."},
-     {t:"Even wider bins, so the chart looks simpler", why:"Wider bins hide even more. The question is about differences within the data."},
-     {t:"Unequal bins, with narrow ones only where the slow deliveries are", why:"Unequal bin widths distort a histogram’s bar heights and can mislead. Keep widths equal."},
-     {t:"A pie chart of the bins instead", why:"A pie chart loses the order of the number line. A histogram with a sensible bin width is the right tool."}
+     {t:"Narrower bins, such as 10 minutes, to reveal the shape and any long tail", ok:true, why:"One-hour bins are so wide that almost all deliveries end up in one bar. With narrower bins, Mei can show her manager if some deliveries are much slower."},
+     {t:"Even wider bins, so the chart looks simpler", why:"Wider bins hide even more, and the manager wants to see the differences between deliveries."},
+     {t:"Unequal bins, with narrow ones only where the slow deliveries are", why:"When bins have different widths, the heights of the bars can mislead people. Keep all bins the same width."},
+     {t:"A pie chart of the bins instead", why:"A pie chart loses the order of the number line. A histogram with a sensible bin width works better here."}
    ]},
    {id:"t3u5-q09", lesson:"t3u5-l1", level:1, q:"What does a dot plot show that a single average can’t?", options:[
-     {t:"Every value, so you can see clusters, gaps and spread", ok:true, why:"Unusual values show up too. A dot plot keeps all the data, so the whole distribution is visible."},
-     {t:"The exact mean, more accurately than a calculation could", why:"A dot plot doesn’t calculate anything; the mean comes from a formula."},
-     {t:"Which variable causes which", why:"A dot plot shows one variable’s distribution. It can’t show cause."},
-     {t:"How values change over time", why:"Dot plots usually ignore order in time. A line chart shows change over time."}
+     {t:"Every value, so you can see clusters, gaps and spread", ok:true, why:"A dot plot keeps every value, so you see the whole distribution. You also notice unusual values."},
+     {t:"The exact mean, more accurately than a calculation could", why:"A dot plot doesn’t calculate anything. You get the mean from a formula."},
+     {t:"Which variable causes which", why:"A dot plot shows how the values of one variable are distributed. It can’t show a cause."},
+     {t:"How values change over time", why:"A dot plot usually ignores the order in time. You’d use a line chart to show change over time."}
    ]},
    {id:"t3u5-q46", lesson:"t3u5-l1", level:2, q:"Kenji makes a frequency table of 40 delivery times. His counts are 9, 14, 10, 5 and 3. What should he check?", options:[
-     {t:"The counts add up to 41, so one delivery was counted twice", ok:true, why:"9 + 14 + 10 + 5 + 3 = 41, one more than the 40 deliveries. A value on a boundary was probably put in two bins. Each value goes in exactly one bin."},
-     {t:"Nothing: the counts look sensible", why:"Add them up: 41, but there are only 40 deliveries. The total must match the number of values."},
-     {t:"Whether his bins are too wide", why:"Bin width changes the picture, but it can’t make the total wrong. The total of 41 shows a counting mistake."},
-     {t:"Whether he should use a bar chart instead", why:"The chart type doesn’t fix a counting error. First make the counts add up to 40."}
+     {t:"The counts add up to 41, so one delivery was counted twice", ok:true, why:"9 + 14 + 10 + 5 + 3 = 41, but there are only 40 deliveries. Kenji probably put a value on a boundary into two bins. Each value goes in only one."},
+     {t:"Nothing: the counts look sensible", why:"Add up the counts. You get 41, but there are only 40 deliveries, and the two numbers must match."},
+     {t:"Whether his bins are too wide", why:"Wide bins change the picture, but they can’t make the total wrong. The total is 41, so Kenji made a mistake when he counted."},
+     {t:"Whether he should use a bar chart instead", why:"Another type of chart doesn’t fix a counting error. Kenji first has to make the counts add up to 40."}
    ]},
    {id:"t3u5-q47", lesson:"t3u5-l1", level:2, q:"Waits are in A2:A16, with 20 in C4 and 30 in D4. What does `=COUNTIFS($A$2:$A$16,\">=\"&C4,$A$2:$A$16,\"<\"&D4)` count?", options:[
-     {t:"The waits of at least 20 and under 30 minutes", ok:true, why:"The `&` joins each sign to the number in its cell, so the tests become `>=20` and `<30`. COUNTIFS counts the waits that pass both."},
-     {t:"The waits of exactly 20 or exactly 30 minutes", why:"The signs `>=` and `<` make a range from 20 up to (not including) 30, not two exact values."},
-     {t:"The waits above 20 and up to and including 30", why:"`>=` includes 20 and `<` leaves out 30. That is the “20 to under 30” bin."},
-     {t:"The cells C4 and D4 themselves", why:"The range being counted is A2:A16. C4 and D4 only supply the numbers for the two tests."}
+     {t:"The waits of at least 20 and under 30 minutes", ok:true, why:"The `&` joins each sign to the number in its cell, so the tests become `>=20` and `<30`. COUNTIFS counts the waits that pass both tests."},
+     {t:"The waits of exactly 20 or exactly 30 minutes", why:"The signs `>=` and `<` describe a range from 20 up to (not including) 30, not two single values."},
+     {t:"The waits above 20 and up to and including 30", why:"`>=` includes 20, and `<` leaves out 30. So you get the bin “20 to under 30”."},
+     {t:"The cells C4 and D4 themselves", why:"COUNTIFS counts cells in the range A2:A16. C4 and D4 only give it the numbers for the two tests."}
    ]},
    {id:"t3u5-q48", lesson:"t3u5-l1", level:1, q:"Why do the bars of a histogram touch, while the bars of a bar chart usually have gaps?", options:[
-     {t:"A histogram’s bins follow each other along a number line with no gaps", ok:true, why:"Each bin starts where the last one ended, so the bars touch. A bar chart shows separate categories, so gaps between them make sense."},
-     {t:"Histograms always have more bars than bar charts, so they need to save space", why:"The number of bars isn’t the reason. A histogram with three bins still has touching bars."},
-     {t:"It is only a style choice with no meaning", why:"The touching bars show that the bins cover a continuous number line."},
-     {t:"Bar charts show bigger numbers than histograms", why:"Both can show any counts. The difference is number-line bins against separate categories."}
+     {t:"A histogram’s bins follow each other along a number line with no gaps", ok:true, why:"Each bin starts where the last one ended, so the bars touch. A bar chart shows separate categories, so it makes sense to leave gaps between them."},
+     {t:"Histograms always have more bars than bar charts, so they need to save space", why:"The number of bars isn’t the reason. Even a histogram with only three bins has touching bars."},
+     {t:"It is only a style choice with no meaning", why:"The touching bars do have a meaning. They show that the bins cover a continuous number line."},
+     {t:"Bar charts show bigger numbers than histograms", why:"Both charts can show any counts. But a histogram has bins on a number line, and a bar chart has separate categories."}
    ]},
    /* ---- Lesson 2 · Describing shape ---- */
    {id:"t3u5-q02", lesson:"t3u5-l6", level:1, q:"A distribution has its peak on the left and a long tail stretching to the right. What is it called?", options:[
-     {t:"Skewed right", ok:true, why:"Skew is named after the long tail. A tail to the right means skewed right (positive skew)."},
-     {t:"Skewed left (negatively skewed)", why:"The peak is on the left, but skew is named after the tail, which is on the right."},
-     {t:"Symmetric", why:"A symmetric distribution has matching halves, not a long tail on one side."},
-     {t:"Bimodal", why:"Bimodal means two peaks. This has one peak and a long tail."}
+     {t:"Skewed right", ok:true, why:"Skew is named after the long tail. If the tail is on the right, the distribution is skewed right (positive skew)."},
+     {t:"Skewed left (negatively skewed)", why:"The peak is on the left, but skew is named after the tail, and the tail is on the right."},
+     {t:"Symmetric", why:"In a symmetric distribution, the two halves match. Here there’s a long tail on one side only."},
+     {t:"Bimodal", why:"Bimodal means that there are two peaks. This distribution has one peak and a long tail."}
    ]},
    {id:"t3u5-q03", lesson:"t3u5-l6", level:2, q:"Which variable is most likely to be skewed right?", options:[
-     {t:"The time customers spend on hold before a help line answers", ok:true, why:"Times can’t be negative, most waits are short, and a few are very long: a classic long right tail."},
-     {t:"Scores on a very easy quiz", why:"Most people score near the maximum, with a few low scores: that’s a tail to the left."},
-     {t:"Heights of adult men in one country", why:"Heights of one sex are roughly symmetric."},
-     {t:"The last digit of randomly chosen phone numbers", why:"Each digit 0 to 9 is about equally likely, giving a flat (uniform) shape, not a skewed one."}
+     {t:"The time customers spend on hold before a help line answers", ok:true, why:"Waiting times can’t be negative. Most of them are short, and a few are very long, so there’s a long tail on the right."},
+     {t:"Scores on a very easy quiz", why:"Most people score near the maximum on an easy quiz. The few low scores make a tail on the left."},
+     {t:"Heights of adult men in one country", why:"The heights of one sex are roughly symmetric."},
+     {t:"The last digit of randomly chosen phone numbers", why:"Each digit from 0 to 9 is about equally likely. That gives a flat (uniform) shape, not a skewed one."}
    ]},
    {id:"t3u5-q04", lesson:"t3u5-l6", level:2, q:"In a right-skewed distribution, which is usually true?", options:[
-     {t:"The mean is greater than the median.", ok:true, why:"The long right tail pulls the mean up; the median depends only on order and stays nearer the bulk of the data. OpenStax notes this is usual, not guaranteed."},
-     {t:"The median is greater than the mean.", why:"That’s the usual pattern for left skew."},
-     {t:"The mean and median are always exactly equal.", why:"They’re roughly equal for symmetric data. Skew separates them."},
-     {t:"The mode is always the largest of the three.", why:"In right-skewed data the mode is usually the smallest, at the peak on the left."}
+     {t:"The mean is greater than the median.", ok:true, why:"The long tail on the right pulls the mean up. The median depends only on the order, so it stays closer to most of the data. OpenStax notes that this is usual, but not guaranteed."},
+     {t:"The median is greater than the mean.", why:"You’d usually see this with left skew."},
+     {t:"The mean and median are always exactly equal.", why:"The mean and the median are roughly equal when the data are symmetric. Skew separates them."},
+     {t:"The mode is always the largest of the three.", why:"In right-skewed data, the mode is usually the smallest of the three. It’s at the peak on the left."}
    ]},
    {id:"t3u5-q05", lesson:"t3u5-l6", level:3, q:"Lucía’s histogram of the ages of everyone attending a community festival shows two clear peaks, one around age 8 and one around age 38. What is the most likely explanation?", options:[
-     {t:"The crowd mixes two groups, such as children and parents.", ok:true, why:"Two peaks often mean two populations mixed together. Here children and the adults who bring them are a natural explanation, worth checking."},
-     {t:"The ages must have been entered wrongly.", why:"Two peaks are a common, real pattern. They’re a clue about the groups present, not a sign of error."},
-     {t:"The distribution is skewed right.", why:"Skew describes one peak with a long tail. Two separate peaks make it bimodal."},
-     {t:"The mean age, about 23, describes a typical attendee well.", why:"With two peaks, very few people may be near the mean. Describe both groups instead."}
+     {t:"The crowd mixes two groups, such as children and parents.", ok:true, why:"Two peaks often mean that two groups are mixed together. Children and the adults who bring them would be a natural explanation, and Lucía can check it."},
+     {t:"The ages must have been entered wrongly.", why:"Two peaks are common in real data. They don’t point to an error, but they do tell you something about who was there."},
+     {t:"The distribution is skewed right.", why:"A skewed distribution has one peak with a long tail. This one has two separate peaks, so it’s bimodal."},
+     {t:"The mean age, about 23, describes a typical attendee well.", why:"When there are two peaks, very few people may be near the mean. It’s better to describe both groups."}
    ]},
    {id:"t3u5-q08", lesson:"t3u5-l6", level:3, q:"In a survey of household sizes, one entry is 47 people; every other entry is between 1 and 9. Lucía checks the original form and finds it is real: a care home was recorded as one household. What should her report do?", options:[
-     {t:"Keep it, describe it separately or say clearly how it was handled, and use summaries that it doesn’t drag", ok:true, why:"It is real, so deleting it would hide a true case. A care home may belong in a separate group. Either way, say what you did, and prefer the median for a typical household."},
-     {t:"Delete it without comment, because it would distort the mean", why:"Deleting a real value without saying so hides a decision from readers."},
-     {t:"Replace it with the median household size", why:"Inventing a value hides the problem. The value is real."},
-     {t:"Keep it and report only the mean household size", why:"The 47 would pull the mean up, so a typical household would look bigger than it is. The median describes a typical household better."}
+     {t:"Keep it, describe it separately or say clearly how it was handled, and use summaries that it doesn’t drag", ok:true, why:"The care home is real, so deleting it would hide a true case. It may belong in a separate group. Either way, the report should say what Lucía did, and the median is better for a typical household."},
+     {t:"Delete it without comment, because it would distort the mean", why:"Lucía would be deleting a real value, and her readers wouldn’t know about it."},
+     {t:"Replace it with the median household size", why:"47 is the real value. If Lucía invents another one, she only hides the problem."},
+     {t:"Keep it and report only the mean household size", why:"The 47 would pull the mean up, so a typical household would look bigger than it is. The median describes it better."}
    ]},
    {id:"t3u5-q49", lesson:"t3u5-l6", level:2, q:"In a data set, the mean is 42 and the median is 30. Without seeing the data, which shape is most likely?", options:[
-     {t:"Skewed right", ok:true, why:"The mean is well above the median, the usual sign of a long right tail. It is a clue, not proof: check with a picture."},
-     {t:"Skewed left", why:"Left skew usually puts the mean below the median. Here it is above."},
-     {t:"Symmetric", why:"For symmetric data the mean and median are close. A gap of 12 is large here."},
-     {t:"It is impossible for the mean to be above the median", why:"It is very common: one long tail of large values is enough."}
+     {t:"Skewed right", ok:true, why:"The mean is well above the median, and that’s the usual sign of a long tail on the right. It’s a clue but not proof, so check with a picture."},
+     {t:"Skewed left", why:"With left skew, the mean is usually below the median. Here it’s above."},
+     {t:"Symmetric", why:"When data are symmetric, the mean and median are close. Here they’re 12 apart, which is a lot."},
+     {t:"It is impossible for the mean to be above the median", why:"You’ll see this very often. One long tail of large values is enough to pull the mean above the median."}
    ]},
    /* ---- Lesson 3 · Spread ---- */
    {id:"t3u5-q10", lesson:"t3u5-l2", level:1, q:"What is the range of 7, 3, 12, 9, 5?", options:[
-     {t:"9", ok:true, why:"Largest minus smallest: 12 − 3 = 9."},
-     {t:"12", why:"12 is the largest value. Subtract the smallest (3)."},
+     {t:"9", ok:true, why:"Take the largest value minus the smallest: 12 − 3 = 9."},
+     {t:"12", why:"12 is the largest value. Now subtract the smallest one (3)."},
      {t:"7", why:"7 is the median. The range is 12 − 3."},
-     {t:"36", why:"36 is the total. The range is the largest minus the smallest."}
+     {t:"36", why:"You added up all the values. The range is the largest value minus the smallest."}
    ]},
    {id:"t3u5-q11", lesson:"t3u5-l2", level:2, q:"Every value in a data set is converted from meters to centimeters (multiplied by 100). What happens to the standard deviation?", options:[
-     {t:"It is multiplied by 100.", ok:true, why:"Multiplying every value by a constant multiplies every distance from the mean by it, so the SD scales by 100 too."},
-     {t:"It stays the same.", why:"That happens when you add a constant. Multiplying stretches the distances between values."},
-     {t:"It increases by 100.", why:"The SD is multiplied, not increased by a fixed amount."},
-     {t:"It is multiplied by 10,000.", why:"That’s what happens to the variance (the square of the SD). The SD itself is multiplied by 100."}
+     {t:"It is multiplied by 100.", ok:true, why:"When you multiply every value by 100, every distance from the mean is multiplied by 100 too. So the SD is also 100 times as big."},
+     {t:"It stays the same.", why:"The SD stays the same when you add a number to every value. When you multiply, the distances between the values get bigger."},
+     {t:"It increases by 100.", why:"The SD is multiplied by a number. It doesn’t go up by a fixed amount."},
+     {t:"It is multiplied by 10,000.", why:"The variance is multiplied by 10,000, because it’s the square of the SD. The SD itself is multiplied by 100."}
    ]},
    {id:"t3u5-q13", lesson:"t3u5-l2", level:2, q:"What is the sample standard deviation of 4, 4, 4, 4, 4?", options:[
-     {t:"0", ok:true, why:"Every value equals the mean, so every deviation is 0 and the SD is 0. That’s the only way an SD can be 0."},
-     {t:"4", why:"4 is the mean. The SD measures spread around it, and there is none."},
-     {t:"1", why:"There is no spread at all, so the SD can’t be 1."},
-     {t:"It can’t be calculated.", why:"It can: all deviations are 0, so the SD is 0. (It can’t be calculated for a single value.)"}
+     {t:"0", ok:true, why:"Every value is equal to the mean, so every deviation is 0. This is the only way that an SD can be 0."},
+     {t:"4", why:"4 is the mean. The SD measures the spread around it, and here there isn’t any."},
+     {t:"1", why:"All the values are the same, so there’s no spread at all. The SD can’t be 1."},
+     {t:"It can’t be calculated.", why:"You can calculate it. All deviations are 0, so the SD is 0. (You can’t calculate the sample SD of a single value, though.)"}
    ]},
    {id:"t3u5-q17", lesson:"t3u5-l2", level:1, q:"When should you use the population standard deviation (dividing by n, STDEV.P) rather than the sample SD (dividing by n − 1, STDEV.S)?", options:[
-     {t:"When your data include every member of the group you want to describe", ok:true, why:"If you have the whole population, there’s nothing to estimate, so you divide by n. For a sample used to describe a bigger group, divide by n − 1."},
-     {t:"Whenever the data are skewed", why:"Skew affects which summary is suitable, not whether to divide by n or n − 1."},
-     {t:"Whenever you have more than 30 values", why:"The choice depends on whether you have a sample or the whole population, not on a size cut-off."},
-     {t:"Never: the population SD is always wrong.", why:"It’s correct when you really have the whole population, for example every employee of a small firm."}
+     {t:"When your data include every member of the group you want to describe", ok:true, why:"If you have the whole population, there’s nothing to estimate, so you divide by n. If you use a sample to describe a bigger group, divide by n − 1."},
+     {t:"Whenever the data are skewed", why:"Skew helps you decide which summary fits the data. It doesn’t tell you whether to divide by n or n − 1."},
+     {t:"Whenever you have more than 30 values", why:"What matters is whether you have a sample or the whole population. There’s no cut-off for the size."},
+     {t:"Never: the population SD is always wrong.", why:"The population SD is correct when you really have the whole population, for example every employee of a small firm."}
    ]},
    {id:"t3u5-q50", lesson:"t3u5-l2", level:2, q:"Ana works out the deviations from the mean for 4, 6, 8, 10 (mean 7) and adds them up. She gets 0. What has she found?", options:[
-     {t:"Deviations always add to zero, which is why the SD squares them first", ok:true, why:"The values above the mean exactly balance those below it. Squaring makes every deviation positive, so they can’t cancel."},
-     {t:"The SD of these values is 0", why:"The values differ, so the SD is not 0. The deviations cancel only because some are negative."},
-     {t:"She made an arithmetic mistake", why:"−3, −1, +1, +3 really do add to 0. This happens for every data set."},
-     {t:"The data have no spread", why:"They range from 4 to 10. Adding deviations without squaring always gives 0, whatever the spread."}
+     {t:"Deviations always add to zero, which is why the SD squares them first", ok:true, why:"The values above the mean always balance the ones below it. When you square the deviations, none of them is negative, so they can’t cancel out."},
+     {t:"The SD of these values is 0", why:"The four values are different, so the SD can’t be 0. The deviations only cancel out because some of them are negative."},
+     {t:"She made an arithmetic mistake", why:"Ana’s calculation is right: −3, −1, +1 and +3 add up to 0. This happens with every data set."},
+     {t:"The data have no spread", why:"The values go from 4 to 10, so there is spread. If you add deviations without squaring them, you always get 0."}
    ]},
    {id:"t3u5-q51", lesson:"t3u5-l2", level:2, q:"Which spreadsheet formula gives the **sample** standard deviation of the values in B2:B30?", options:[
-     {t:"`=STDEV.S(B2:B30)`", ok:true, why:"STDEV.S divides by n − 1, the sample SD. The older STDEV does the same."},
-     {t:"`=STDEV.P(B2:B30)`", why:"STDEV.P divides by n: the population SD, for when you have every member of the group."},
-     {t:"`=MAX(B2:B30)-MIN(B2:B30)`", why:"That is the range, not the SD."},
-     {t:"`=AVERAGE(B2:B30)`", why:"That is the mean, a center. The SD measures spread around it."}
+     {t:"`=STDEV.S(B2:B30)`", ok:true, why:"STDEV.S divides by n − 1, so it gives the sample SD. The older function STDEV does the same."},
+     {t:"`=STDEV.P(B2:B30)`", why:"STDEV.P divides by n. It gives the population SD, which you use when you have every member of the group."},
+     {t:"`=MAX(B2:B30)-MIN(B2:B30)`", why:"With this formula, you get the range, not the SD."},
+     {t:"`=AVERAGE(B2:B30)`", why:"AVERAGE gives you the mean, which is the center. The SD measures the spread around it."}
    ]},
    /* ---- Lesson 4 · The normal curve ---- */
    {id:"t3u5-q06", lesson:"t3u5-l7", level:2, q:"Exam scores are roughly normal with mean 60 and SD 12. About what percentage of students scored between 48 and 72?", options:[
-     {t:"About 68%", ok:true, why:"48 and 72 are 1 SD below and above the mean (60 ± 12), and about 68% of roughly normal data lie within 1 SD."},
-     {t:"About 95%", why:"95% is within 2 SD, here 36 to 84."},
-     {t:"About 50%", why:"50% of values lie below the mean. The interval from 48 to 72 covers ±1 SD, about 68%."},
-     {t:"About 99.7%", why:"99.7% is within 3 SD, here 24 to 96."}
+     {t:"About 68%", ok:true, why:"48 is 1 SD below the mean and 72 is 1 SD above it (60 ± 12). In roughly normal data, about 68% of the values are within 1 SD."},
+     {t:"About 95%", why:"About 95% of students are within 2 SD of the mean. Here that would be from 36 to 84."},
+     {t:"About 50%", why:"50% of the values are below the mean. The interval from 48 to 72 covers ±1 SD, so it holds about 68%."},
+     {t:"About 99.7%", why:"About 99.7% of students are within 3 SD of the mean. Here that would be from 24 to 96."}
    ]},
    {id:"t3u5-q16", lesson:"t3u5-l7", level:2, q:"Ten people report the hours they spent on a hobby last week. The mean is 6 hours and the SD is 9 hours. What does this suggest?", options:[
-     {t:"The data are probably strongly skewed right.", ok:true, why:"A few people probably gave many hours. Hours can’t be negative, yet mean − SD is −3. An SD larger than the mean for data with a floor at zero is a sign of a long right tail."},
-     {t:"There’s an error, because an SD can’t be bigger than the mean.", why:"It can. The SD measures spread, which can exceed the center when values are very uneven."},
-     {t:"Most people spent between −3 and 15 hours.", why:"Negative hours are impossible. Mean ± SD is the wrong summary for strongly skewed data."},
-     {t:"The data are roughly normal.", why:"Normal data with mean 6 and SD 9 would include many negative values, which can’t happen here."}
+     {t:"The data are probably strongly skewed right.", ok:true, why:"A few people probably spent many hours on their hobby. Hours can’t be negative, but mean − SD is −3. When data can’t go below zero and the SD is larger than the mean, there’s probably a long tail on the right."},
+     {t:"There’s an error, because an SD can’t be bigger than the mean.", why:"An SD can be bigger than the mean. The SD measures spread, and that can be large when the values are very uneven."},
+     {t:"Most people spent between −3 and 15 hours.", why:"Nobody can spend negative hours on a hobby. Mean ± SD is the wrong summary for strongly skewed data."},
+     {t:"The data are roughly normal.", why:"Normal data with a mean of 6 and an SD of 9 would include many negative values. Nobody can have negative hours."}
    ]},
    {id:"t3u5-q52", lesson:"t3u5-l7", level:2, q:"Bottle volumes are roughly normal with mean 500 ml and SD 2 ml. About what share of bottles hold less than 496 ml?", options:[
-     {t:"About 2.5%", ok:true, why:"496 is 2 SDs below the mean. About 95% are within 2 SDs, so 5% are outside, half of them below: 2.5%."},
-     {t:"About 5%", why:"5% are outside 2 SDs on both sides together. Only half are below 496."},
-     {t:"About 16%", why:"16% are more than 1 SD below (under 498). 496 is 2 SDs below."},
-     {t:"About 47.5%", why:"47.5% are between 496 and 500. The question asks for those below 496."}
+     {t:"About 2.5%", ok:true, why:"496 ml is 2 SDs below the mean. About 95% of bottles are within 2 SDs, so 5% are outside. Half of those are below, which is 2.5%."},
+     {t:"About 5%", why:"5% of bottles are outside 2 SDs on both sides together. Only half of them hold less than 496 ml."},
+     {t:"About 16%", why:"16% of bottles are more than 1 SD below the mean (under 498 ml). 496 ml is 2 SDs below."},
+     {t:"About 47.5%", why:"47.5% of bottles hold between 496 and 500 ml. The question asks about those below 496."}
    ]},
    {id:"t3u5-q53", lesson:"t3u5-l7", level:1, q:"Which two numbers describe a normal distribution completely?", options:[
-     {t:"Its mean and its standard deviation", ok:true, why:"The mean places the center of the bell, and the SD sets how wide it is."},
-     {t:"Its median and its range", why:"A normal curve has no smallest or largest value, so it has no range."},
-     {t:"Its mode and the number of values in it", why:"The curve is a model, not a list of values. Its mean and SD fix its shape."},
-     {t:"Its mean alone", why:"The mean places the center, but bells with the same center can be narrow or wide. You also need the SD."}
+     {t:"Its mean and its standard deviation", ok:true, why:"The mean tells you where the center of the bell is, and the SD tells you how wide it is."},
+     {t:"Its median and its range", why:"A normal curve has no smallest or largest value, so it doesn’t have a range."},
+     {t:"Its mode and the number of values in it", why:"The curve is a model and not a list of values, so you can’t count them. The mean and the SD decide its shape."},
+     {t:"Its mean alone", why:"The mean tells you where the center is. But two bells with the same center can be narrow or wide, so you also need the SD."}
    ]},
    {id:"t3u5-q54", lesson:"t3u5-l7", level:3, q:"Kenji counts how many of his 50 values are within 1 SD of the mean: 44 of them (88%). What is the most likely reason it isn’t close to 68%?", options:[
-     {t:"The data are not roughly normal, for example skewed with a few far values", ok:true, why:"The 68% rule works only for bell-shaped data. A tight cluster plus a few far values (which make the SD big) puts far more than 68% within 1 SD."},
-     {t:"He must have used the wrong formula", why:"The count may well be right. The rule doesn’t fit every shape."},
-     {t:"50 values are too few to count", why:"50 values are enough to see whether about two thirds are within 1 SD. The shape is the issue."},
-     {t:"The rule only works for data in centimeters", why:"Units don’t matter to the rule. Shape does."}
+     {t:"The data are not roughly normal, for example skewed with a few far values", ok:true, why:"The 68% rule works only for bell-shaped data. If most values are close together and a few are far away, the SD gets big. Then far more than 68% of the values are within 1 SD."},
+     {t:"He must have used the wrong formula", why:"Kenji may have counted correctly. The rule doesn’t fit every shape of data."},
+     {t:"50 values are too few to count", why:"With 50 values, you can see if about two thirds are within 1 SD. The shape of the data is the problem."},
+     {t:"The rule only works for data in centimeters", why:"The rule works in any units, but it doesn’t work for every shape."}
    ]},
    {id:"t3u5-q55", lesson:"t3u5-l7", level:2, q:"Test scores are roughly normal with mean 70 and SD 5. About what share of students scored between 70 and 80?", options:[
-     {t:"About 47.5%", ok:true, why:"80 is 2 SDs above the mean. About 95% are within 2 SDs, half of them on the upper side: 47.5%."},
-     {t:"About 95%", why:"95% are between 60 and 80, on both sides of the mean. From 70 to 80 is only the upper half."},
-     {t:"About 34%", why:"34% are between 70 and 75 (1 SD). 80 is 2 SDs above."},
-     {t:"About 2.5%", why:"2.5% scored **above** 80. The question asks about 70 to 80."}
+     {t:"About 47.5%", ok:true, why:"80 is 2 SDs above the mean. About 95% of students are within 2 SDs, and half of them are on the upper side: 47.5%."},
+     {t:"About 95%", why:"About 95% of students scored between 60 and 80, on both sides of the mean. From 70 to 80, you have only the upper half."},
+     {t:"About 34%", why:"About 34% of students scored between 70 and 75, which is 1 SD. 80 is 2 SDs above the mean."},
+     {t:"About 2.5%", why:"About 2.5% of students scored **above** 80. The question asks about scores from 70 to 80."}
    ]},
    /* ---- Lesson 5 · Percentiles and quartiles ---- */
    {id:"t3u5-q19", lesson:"t3u5-l3", level:1, q:"Which percentile is the same as the median?", options:[
-     {t:"The 50th percentile", ok:true, why:"Half the data are at or below the median, so it’s the 50th percentile (and Q2)."},
-     {t:"The 25th percentile", why:"That’s Q1, the first quartile."},
-     {t:"The 75th percentile", why:"That’s Q3, the third quartile."},
-     {t:"The 100th percentile", why:"That’s the maximum."}
+     {t:"The 50th percentile", ok:true, why:"Half of the data are at or below the median, so it’s the 50th percentile. It’s also called Q2."},
+     {t:"The 25th percentile", why:"The 25th percentile is Q1, the first quartile."},
+     {t:"The 75th percentile", why:"The 75th percentile is Q3, the third quartile."},
+     {t:"The 100th percentile", why:"The 100th percentile is the maximum."}
    ]},
    {id:"t3u5-q20", lesson:"t3u5-l3", level:2, q:"Using the textbook method, what are Q1 and Q3 of 2, 4, 5, 7, 9, 11, 12, 15?", options:[
-     {t:"Q1 = 4.5, Q3 = 11.5", ok:true, why:"8 values split into halves 2, 4, 5, 7 and 9, 11, 12, 15. Their medians are (4 + 5) ÷ 2 = 4.5 and (11 + 12) ÷ 2 = 11.5."},
-     {t:"Q1 = 4, Q3 = 12", why:"Each half has four values, so its median is the average of the middle two: 4.5 and 11.5."},
-     {t:"Q1 = 5, Q3 = 11", why:"These are single values from each half. Average the middle two of each half."},
-     {t:"Q1 = 7, Q3 = 9", why:"7 and 9 are the middle two values of the whole set; their average, 8, is the median."}
+     {t:"Q1 = 4.5, Q3 = 11.5", ok:true, why:"The 8 values split into two halves: 2, 4, 5, 7 and 9, 11, 12, 15. Their medians are (4 + 5) ÷ 2 = 4.5 and (11 + 12) ÷ 2 = 11.5."},
+     {t:"Q1 = 4, Q3 = 12", why:"Each half has four values, so its median is the average of the middle two. That gives 4.5 and 11.5."},
+     {t:"Q1 = 5, Q3 = 11", why:"You took one single value from each half. Take the average of the middle two values in each half."},
+     {t:"Q1 = 7, Q3 = 9", why:"7 and 9 are the middle two values of the whole set. Their average, 8, is the median."}
    ]},
    {id:"t3u5-q22", lesson:"t3u5-l3", level:3, q:"Ana and Tomás calculate Q1 for the same 8 values. Ana uses QUARTILE.INC and gets 62.25; Tomás uses QUARTILE.EXC and gets 60.75. What should they conclude?", options:[
-     {t:"Both are right; they should pick one method, say which, and use it every time.", ok:true, why:"The two functions use different standard methods for where Q1 falls between two values. Small data sets show the difference most."},
-     {t:"One of them typed the data wrongly.", why:"Same data, different methods: the functions are designed to give different answers here."},
-     {t:"QUARTILE.EXC is broken and should never be used.", why:"It is a standard method. It just refuses percentiles too close to the ends of a small list."},
-     {t:"They should average the two results and report that number as the one true quartile.", why:"There is no single “true” quartile for a small list. Averaging just makes another method; better to state the one you used."}
+     {t:"Both are right; they should pick one method, say which, and use it every time.", ok:true, why:"The two functions use different standard methods when Q1 falls between two values. You see the difference most in small data sets."},
+     {t:"One of them typed the data wrongly.", why:"Ana and Tomás can have the same data and still get different answers, because the two functions use different methods."},
+     {t:"QUARTILE.EXC is broken and should never be used.", why:"QUARTILE.EXC is a standard method too. It only refuses percentiles that are too close to the ends of a small list."},
+     {t:"They should average the two results and report that number as the one true quartile.", why:"A small list doesn’t have one “true” quartile. If they average the two results, they just make up another method. It’s better to say which one they used."}
    ]},
    {id:"t3u5-q26", lesson:"t3u5-l3", level:3, q:"Sione is told a reaction time is “at the 30th percentile” and that lower times are better. What does this mean?", options:[
-     {t:"It was quicker than about 70% of the group.", ok:true, why:"At the 30th percentile, about 30% of times are at or below it. Since lower is better, about 70% were slower."},
-     {t:"The time was 30% slower than average.", why:"A percentile is a position in the group, not a percentage difference from the mean."},
-     {t:"The person was slower than about 70% of the group.", why:"Most of the group (about 70%) had higher, slower times."},
-     {t:"It was 30 milliseconds.", why:"A percentile is a rank, not the measurement itself."}
+     {t:"It was quicker than about 70% of the group.", ok:true, why:"About 30% of the times are at or below this one. Lower times are better here, so about 70% of the group were slower."},
+     {t:"The time was 30% slower than average.", why:"A percentile is a position in the group. It doesn’t say how many percent a time is above or below the mean."},
+     {t:"The person was slower than about 70% of the group.", why:"About 70% of the group had higher times, so they were slower than this person."},
+     {t:"It was 30 milliseconds.", why:"A percentile is a rank in the group. It doesn’t tell you the time itself."}
    ]},
    {id:"t3u5-q27", lesson:"t3u5-l3", level:2, q:"`=PERCENTILE.EXC(A2:A11,0.95)` shows an error for a list of 10 values, but `=PERCENTILE.INC(A2:A11,0.95)` gives a number. Why?", options:[
-     {t:"The exclusive method can’t reach that close to the end of a short list", ok:true, why:"For 10 values it would need a position past the last value, so it refuses. The inclusive method always stays inside the list."},
-     {t:"The data must contain text", why:"Then both functions would have a problem. The difference is in the method."},
-     {t:"Percentiles above 90 can never be calculated", why:"PERCENTILE.INC calculates it. Only the exclusive method needs more data for extreme percentiles."},
-     {t:"The percentile must be written as 95, not 0.95", why:"Both functions take a decimal from 0 to 1, so 0.95 is correct."}
+     {t:"The exclusive method can’t reach that close to the end of a short list", ok:true, why:"For 10 values, the exclusive method would need a position after the last value, so it shows an error. The inclusive method always stays inside the list."},
+     {t:"The data must contain text", why:"If the data contained text, both functions would have the same problem. The two methods are different."},
+     {t:"Percentiles above 90 can never be calculated", why:"PERCENTILE.INC can calculate it. Only the exclusive method needs more data for extreme percentiles."},
+     {t:"The percentile must be written as 95, not 0.95", why:"Both functions take a decimal from 0 to 1, so 0.95 is right."}
    ]},
    {id:"t3u5-q56", lesson:"t3u5-l3", level:2, q:"Five friends’ step counts yesterday were 3,000, 5,000, 6,000, 8,000 and 12,000. What is the percentile rank of 8,000?", options:[
-     {t:"80%", ok:true, why:"Four of the five values (3,000, 5,000, 6,000, 8,000) are at or below 8,000. 4 ÷ 5 = 0.8, or 80%."},
-     {t:"60%", why:"60% counts only the values **below** 8,000. A percentile rank includes the value itself."},
-     {t:"8%", why:"A percentile rank is a share of the group, not the value divided by 1,000."},
-     {t:"4%", why:"4 is the count. Divide by the 5 friends and multiply by 100."}
+     {t:"80%", ok:true, why:"Four of the five values are at or below 8,000: 3,000, 5,000, 6,000 and 8,000. 4 ÷ 5 = 0.8, or 80%."},
+     {t:"60%", why:"You counted only the values **below** 8,000. A percentile rank includes the value itself."},
+     {t:"8%", why:"You divided the value by 1,000. A percentile rank tells you what share of the group is at or below the value."},
+     {t:"4%", why:"You counted 4 values correctly. Now divide by the 5 friends and multiply by 100."}
    ]},
    /* ---- Lesson 6 · Boxplots ---- */
    {id:"t3u5-q21", lesson:"t3u5-l8", level:2, q:"Q1 = 12 and Q3 = 20. Which value would a 1.5 × IQR boxplot draw as a separate point?", options:[
-     {t:"33", ok:true, why:"IQR = 8, 1.5 × 8 = 12, so the fences are 0 and 32. 33 is above the upper fence."},
-     {t:"31", why:"31 is below the upper fence of 32, so the whisker would reach it."},
-     {t:"1", why:"The lower fence is 12 − 12 = 0, so 1 is inside it."},
-     {t:"28", why:"28 is well inside the fences (0 to 32)."}
+     {t:"33", ok:true, why:"The IQR is 8, and 1.5 × 8 = 12, so the fences are 0 and 32. 33 is above the upper fence."},
+     {t:"31", why:"The upper fence is 32, and 31 is below it, so the whisker would reach this value."},
+     {t:"1", why:"The lower fence is 12 − 12 = 0, so 1 is still inside it."},
+     {t:"28", why:"The fences are 0 and 32, so 28 is well inside them."}
    ]},
    {id:"t3u5-q23", lesson:"t3u5-l8", level:2, q:"In a boxplot that marks outliers, where does the upper whisker end?", options:[
-     {t:"At the largest value still inside the upper fence", ok:true, why:"The fence is Q3 + 1.5 × IQR. The whisker reaches the most extreme value within the fence; values beyond it are drawn as points."},
-     {t:"Exactly at the upper fence itself, at Q3 + 1.5 × IQR", why:"The fence is usually not drawn. The whisker stops at an actual data value inside it."},
-     {t:"Always at the maximum", why:"That’s true only for the simpler style without outlier points, or when no value is beyond the fence."},
-     {t:"At the 90th percentile", why:"Some charts use other conventions, but the standard (Tukey-style) boxplot uses the fences."}
+     {t:"At the largest value still inside the upper fence", ok:true, why:"The fence is at Q3 + 1.5 × IQR. The whisker goes to the most extreme value inside it, and the boxplot shows values beyond it as points."},
+     {t:"Exactly at the upper fence itself, at Q3 + 1.5 × IQR", why:"You usually don’t see the fence in the chart. The whisker stops at a real data value inside it."},
+     {t:"Always at the maximum", why:"The whisker only ends there in the simpler style without outlier points, or when no value is beyond the fence."},
+     {t:"At the 90th percentile", why:"Some charts do it in other ways, but the standard (Tukey-style) boxplot uses the fences."}
    ]},
    {id:"t3u5-q24", lesson:"t3u5-l8", level:3, q:"Fatima analyzes 20,000 sensor readings that look roughly normal. Her boxplot flags about 140 points as outliers. What’s the most sensible interpretation?", options:[
-     {t:"That’s about what the rule flags by chance in normal data.", ok:true, why:"Most are probably ordinary; investigate any that are far beyond the fences. For normal data, the 1.5 × IQR fences are near ±2.7 SD and catch about 0.7% of values: 0.007 × 20,000 = 140."},
-     {t:"All 140 are errors and should be deleted.", why:"The rule is a screen, not a verdict, and in large data it flags many genuine values."},
-     {t:"The data can’t be normal, because normal data have no outliers.", why:"Normal data have tails; some values will always fall beyond the fences."},
-     {t:"She should switch to a method that flags nothing.", why:"Hiding flags doesn’t help. Understanding what the flags mean does."}
+     {t:"That’s about what the rule flags by chance in normal data.", ok:true, why:"For normal data, the 1.5 × IQR fences are near ±2.7 SD, and about 0.7% of the values are beyond them: 0.007 × 20,000 = 140. Most of these points are probably ordinary, but Fatima should look into any that are far beyond the fences."},
+     {t:"All 140 are errors and should be deleted.", why:"The rule only shows you which values to check. In large data sets, it flags many values that are real."},
+     {t:"The data can’t be normal, because normal data have no outliers.", why:"Normal data have tails too, so some values will always be beyond the fences."},
+     {t:"She should switch to a method that flags nothing.", why:"If Fatima hides the flags, she learns nothing. She needs to understand what they mean."}
    ]},
    {id:"t3u5-q25", lesson:"t3u5-l8", level:1, q:"Which five values make up the five-number summary?", options:[
-     {t:"Minimum, Q1, median, Q3, maximum", ok:true, why:"These are the five values a boxplot is built from."},
-     {t:"Mean, median, mode, range, SD", why:"These are different summaries of center and spread, not the five-number summary."},
-     {t:"Q1, Q2, Q3, IQR, mean", why:"The IQR and mean aren’t part of it; the minimum and maximum are."},
-     {t:"The five most common values", why:"The five-number summary is about positions in sorted data, not frequency."}
+     {t:"Minimum, Q1, median, Q3, maximum", ok:true, why:"A boxplot is built from these five values."},
+     {t:"Mean, median, mode, range, SD", why:"These are other summaries of center and spread. They aren’t part of the five-number summary."},
+     {t:"Q1, Q2, Q3, IQR, mean", why:"The IQR and the mean don’t belong to it, but the minimum and the maximum do."},
+     {t:"The five most common values", why:"The five-number summary is about positions in the sorted data, not about how often a value appears."}
    ]},
    {id:"t3u5-q57", lesson:"t3u5-l8", level:2, q:"A boxplot of 30 test scores has a long upper whisker and a short lower one, and the median line is near the bottom of the box. What does that suggest?", options:[
-     {t:"The scores are skewed right", ok:true, why:"The upper part of the plot is stretched out: a long tail of high scores, with most scores bunched lower down."},
+     {t:"The scores are skewed right", ok:true, why:"The upper part of the plot is stretched out. So most scores are close together lower down, and a few high ones make a long tail."},
      {t:"The scores are skewed left", why:"Left skew stretches the **lower** part of the plot. Here the upper part is longer."},
-     {t:"The scores are symmetric", why:"A symmetric data set gives a roughly balanced box and whiskers."},
-     {t:"There are two peaks", why:"A boxplot can’t show two peaks. Uneven parts show skew."}
+     {t:"The scores are symmetric", why:"If the data were symmetric, the two halves of the box and the two whiskers would be roughly balanced."},
+     {t:"There are two peaks", why:"You can’t see two peaks in a boxplot. When its parts are uneven, that shows skew."}
    ]},
    {id:"t3u5-q58", lesson:"t3u5-l8", level:2, q:"A data set has Q1 = 40 and Q3 = 60. Which value is beyond the **lower** fence?", options:[
-     {t:"8", ok:true, why:"IQR = 20, and 1.5 × 20 = 30. The lower fence is 40 − 30 = 10, and 8 is below it."},
-     {t:"12", why:"12 is above the lower fence of 10, so it is inside it."},
-     {t:"25", why:"25 is well inside the fences (10 and 90)."},
-     {t:"88", why:"88 is below the upper fence of 60 + 30 = 90, so it is inside."}
+     {t:"8", ok:true, why:"The IQR is 20, and 1.5 × 20 = 30. The lower fence is 40 − 30 = 10, and 8 is below it."},
+     {t:"12", why:"The lower fence is 10, and 12 is above it, so this value is inside."},
+     {t:"25", why:"The fences are 10 and 90, so 25 is well inside them."},
+     {t:"88", why:"The upper fence is 60 + 30 = 90, and 88 is below it, so this value is inside."}
    ]},
    /* ---- Lesson 7 · Choosing a summary ---- */
    {id:"t3u5-q12", lesson:"t3u5-l9", level:1, q:"Which pair of summaries is most robust to a few extreme values?", options:[
-     {t:"Median and interquartile range", ok:true, why:"Both depend on the order of values, not their sizes, so extreme values barely affect them."},
-     {t:"Mean and standard deviation, which use every value", why:"Both use every value’s size, so one extreme value can move them a lot."},
-     {t:"Mean and range", why:"Both are sensitive: the range depends entirely on the two most extreme values."},
-     {t:"Range and standard deviation", why:"Both are strongly affected by extreme values."}
+     {t:"Median and interquartile range", ok:true, why:"Both depend on the order of the values, not on their sizes, so extreme values hardly affect them."},
+     {t:"Mean and standard deviation, which use every value", why:"Both use the size of every value, so one extreme value can change them a lot."},
+     {t:"Mean and range", why:"Extreme values affect both of them. The range even depends entirely on the two most extreme values."},
+     {t:"Range and standard deviation", why:"Extreme values change both of these a lot."}
    ]},
    {id:"t3u5-q14", lesson:"t3u5-l9", level:3, q:"A housing report gives the mean house price in a city with its standard deviation. A few mansions sold that year for many times the typical price. What would describe a typical house better?", options:[
-     {t:"The median price with the interquartile range", ok:true, why:"Prices are right-skewed and the mansions inflate the mean and SD. The median and IQR describe the typical house and the middle half of the market."},
-     {t:"The mean with a larger number of decimal places", why:"More decimals don’t fix the problem: the mean is pulled up by the mansions."},
-     {t:"The range", why:"The range would be set by the cheapest house and the most expensive mansion, which is even more affected by extremes."},
-     {t:"The mode price", why:"With prices that are nearly all different, the mode is rarely meaningful."}
+     {t:"The median price with the interquartile range", ok:true, why:"House prices are right-skewed, and the mansions push up the mean and SD. The median describes the typical house, and the IQR describes the middle half of the market."},
+     {t:"The mean with a larger number of decimal places", why:"The mansions still pull the mean up, and more decimals don’t change that."},
+     {t:"The range", why:"The range depends only on the cheapest house and the most expensive mansion, so extreme prices affect it even more."},
+     {t:"The mode price", why:"Almost every house has a different price, so the mode rarely tells you anything useful."}
    ]},
    {id:"t3u5-q15", lesson:"t3u5-l9", level:3, q:"Mei runs a community survey. She says: “Our survey had 50 people last year and 500 this year. So the standard deviation of ages should be much smaller this year.” Is she right?", options:[
-     {t:"No. The SD measures how varied people are, not how many were asked.", ok:true, why:"Asking more people doesn’t make them more alike, so the SD stays about the same. What shrinks with more people is the uncertainty in the mean, the standard error."},
-     {t:"Yes. The SD always falls as the sample size grows.", why:"That mixes up the SD with the standard error. The SD of ages stays about the same if the people are similar."},
-     {t:"Yes, because dividing by n − 1 makes a bigger difference with large samples.", why:"The n − 1 correction matters more for small samples, and it is a small correction either way."},
-     {t:"No, because the SD always grows with sample size.", why:"The SD doesn’t grow steadily either. (The range does tend to grow with more data.)"}
+     {t:"No. The SD measures how varied people are, not how many were asked.", ok:true, why:"When Mei asks more people, they don’t become more alike, so the SD stays about the same. With more people, the uncertainty in the mean gets smaller. This uncertainty is called the standard error."},
+     {t:"Yes. The SD always falls as the sample size grows.", why:"You’re thinking of the standard error. The SD of ages stays about the same if the people are similar."},
+     {t:"Yes, because dividing by n − 1 makes a bigger difference with large samples.", why:"The n − 1 correction matters more in small samples, and even there the change is small."},
+     {t:"No, because the SD always grows with sample size.", why:"The SD doesn’t keep growing either. (The range does tend to grow when you have more data.)"}
    ]},
    {id:"t3u5-q18", lesson:"t3u5-l9", level:2, q:"Before one extreme value is removed, a data set has range 37 and IQR 7. After removing it, which pair of results is most plausible?", options:[
-     {t:"Range 18, IQR 6", ok:true, why:"The range depends on the extreme value, so it drops sharply; the IQR depends on the middle half and barely moves. (These are the clinic figures.)"},
-     {t:"Range 37, IQR 3", why:"Removing the most extreme value must change the range, and the IQR is robust, so it shouldn’t halve."},
-     {t:"Range 36, IQR 18", why:"The IQR can’t jump like that when one extreme value is removed; and the range would fall by more than one."},
-     {t:"Range and IQR both unchanged", why:"The range depends directly on the most extreme value, so it changes."}
+     {t:"Range 18, IQR 6", ok:true, why:"The range depends on the extreme value, so it gets much smaller. The IQR depends on the middle half, so it hardly moves. (These numbers come from the clinic data.)"},
+     {t:"Range 37, IQR 3", why:"If you remove the most extreme value, the range has to change. The IQR is robust, so it shouldn’t fall to less than half."},
+     {t:"Range 36, IQR 18", why:"One extreme value can’t make the IQR jump like that when it’s removed. And the range would fall by more than one."},
+     {t:"Range and IQR both unchanged", why:"The range depends directly on the most extreme value, so it has to change."}
    ]},
    {id:"t3u5-q59", lesson:"t3u5-l9", level:2, q:"Ten judges score a performance. The competition uses a trimmed mean that drops the highest and lowest score. Why?", options:[
-     {t:"So one very generous or very harsh judge can’t move the result much", ok:true, why:"Dropping the extremes makes the score robust to a single unusual judge, while still using the other eight scores."},
-     {t:"To make the arithmetic easier", why:"Dropping two scores doesn’t make the arithmetic much easier. The reason is to limit the effect of extreme scores."},
-     {t:"Because the highest and the lowest scores are always mistakes by the judges", why:"They may be honest. The trimmed mean just stops any one judge from deciding the result."},
-     {t:"To make the score higher", why:"Dropping both ends can raise or lower the result. It makes it steadier, not higher."}
+     {t:"So one very generous or very harsh judge can’t move the result much", ok:true, why:"Without the highest and lowest score, one unusual judge can’t change the result much. The other eight scores still count."},
+     {t:"To make the arithmetic easier", why:"The calculation doesn’t get much easier with two fewer scores. The rule is there to limit the effect of extreme scores."},
+     {t:"Because the highest and the lowest scores are always mistakes by the judges", why:"The judges may really mean these scores. The trimmed mean only stops one judge from deciding the result."},
+     {t:"To make the score higher", why:"When you drop both ends, the result can go up or down. It gets steadier, not higher."}
    ]},
    {id:"t3u5-q60", lesson:"t3u5-l9", level:3, q:"A village plans its water supply and needs the total use of its 400 households. Use per household is strongly skewed right. Which summary should the planners use?", options:[
-     {t:"The mean, because mean × number of households gives the total", ok:true, why:"For a total, the big users matter, and the mean includes them. The median would underestimate the total water needed."},
-     {t:"The median, because the data are skewed", why:"The median suits a question about a typical household. For a total, it leaves out the effect of the big users."},
-     {t:"The IQR", why:"The IQR is a spread, not a center. It can’t give a total."},
-     {t:"The mode", why:"The most common use says nothing about the total."}
+     {t:"The mean, because mean × number of households gives the total", ok:true, why:"For a total, the households that use a lot of water matter, and the mean includes them. With the median, the planners would expect too little."},
+     {t:"The median, because the data are skewed", why:"The median is good for a question about a typical household. If you use it for a total, you leave out the effect of the big users."},
+     {t:"The IQR", why:"The IQR tells you about the spread, not the center, so you can’t get a total from it."},
+     {t:"The mode", why:"The most common amount tells you nothing about the total."}
    ]},
    /* ---- Lesson 8 · z-scores ---- */
    {id:"t3u5-q28", lesson:"t3u5-l4", level:1, q:"What does a z-score of −2 mean?", options:[
-     {t:"The value is 2 standard deviations below the mean.", ok:true, why:"The sign gives the side (negative is below) and the size gives the distance in SDs."},
-     {t:"The value is 2 units of measurement, such as 2 cm, below the mean.", why:"z-scores measure distance in standard deviations, not in the original units."},
-     {t:"The value is negative.", why:"The value can be positive; only its distance from the mean is negative."},
-     {t:"The value is 2% below the mean.", why:"z-scores aren’t percentages."}
+     {t:"The value is 2 standard deviations below the mean.", ok:true, why:"The minus sign tells you that the value is below the mean. The 2 tells you how many SDs away it is."},
+     {t:"The value is 2 units of measurement, such as 2 cm, below the mean.", why:"A z-score measures the distance in standard deviations, not in the original units."},
+     {t:"The value is negative.", why:"The value itself can be positive. The minus sign tells you on which side of the mean it is."},
+     {t:"The value is 2% below the mean.", why:"A z-score isn’t a percentage, so −2 doesn’t mean 2% here."}
    ]},
    {id:"t3u5-q29", lesson:"t3u5-l4", level:2, q:"Times for a puzzle have mean 120 seconds and SD 15 seconds. What is the z-score of a time of 90 seconds?", options:[
-     {t:"−2", ok:true, why:"(90 − 120) ÷ 15 = −30 ÷ 15 = −2. It’s 2 SDs below (faster than) the mean."},
-     {t:"2", why:"90 is below the mean, so the z-score is negative."},
-     {t:"−30", why:"−30 is the difference in seconds. Divide by the SD."},
-     {t:"6", why:"6 is 90 ÷ 15. Subtract the mean first."}
+     {t:"−2", ok:true, why:"(90 − 120) ÷ 15 = −30 ÷ 15 = −2. The time is 2 SDs below the mean, so it’s faster."},
+     {t:"2", why:"90 seconds is below the mean, so the z-score is negative."},
+     {t:"−30", why:"−30 is the difference in seconds. Now divide it by the SD."},
+     {t:"6", why:"You divided 90 by 15. Subtract the mean first."}
    ]},
    {id:"t3u5-q30", lesson:"t3u5-l4", level:2, q:"Test A has mean 500 and SD 100; Test B has mean 25 and SD 5. Priya scored 650 on A and 33 on B. On which did she do better relative to other test-takers?", options:[
-     {t:"Test B: z = 1.6, compared with z = 1.5 on Test A", ok:true, why:"A: (650 − 500) ÷ 100 = 1.5. B: (33 − 25) ÷ 5 = 1.6. Slightly higher on B."},
-     {t:"Test A, because 650 is a much bigger number", why:"Raw scores on different scales can’t be compared directly."},
-     {t:"Test A: z = 1.6, compared with z = 1.5 on Test B", why:"The calculations are swapped. A gives 150 ÷ 100 = 1.5 and B gives 8 ÷ 5 = 1.6."},
-     {t:"Exactly equal on both", why:"The z-scores are close (1.5 and 1.6) but not equal."}
+     {t:"Test B: z = 1.6, compared with z = 1.5 on Test A", ok:true, why:"On Test A, Priya’s z-score is (650 − 500) ÷ 100 = 1.5. On Test B, it’s (33 − 25) ÷ 5 = 1.6, which is slightly higher."},
+     {t:"Test A, because 650 is a much bigger number", why:"The two tests use different scales, so you can’t compare the raw scores directly."},
+     {t:"Test A: z = 1.6, compared with z = 1.5 on Test B", why:"You swapped the two results. Test A gives 150 ÷ 100 = 1.5, and Test B gives 8 ÷ 5 = 1.6."},
+     {t:"Exactly equal on both", why:"The z-scores are close (1.5 and 1.6), but they aren’t equal."}
    ]},
    {id:"t3u5-q31", lesson:"t3u5-l4", level:3, q:"In the clinic data (mean 13.1, SD 9.0), the 41-minute wait has z ≈ 3.1 and the 4-minute wait has z ≈ −1.0. Why are these two z-scores so different in size, although both are the most extreme values?", options:[
-     {t:"The waits are skewed right: a long tail allows big positive z-scores, and the floor at zero stops big negative ones", ok:true, why:"For skewed data the same z means different things on the two sides. Percentiles describe position better here."},
-     {t:"One of the z-scores must be miscalculated", why:"(41 − 13.1) ÷ 9.0 ≈ 3.1 and (4 − 13.1) ÷ 9.0 ≈ −1.0 are both right."},
-     {t:"Negative z-scores are always smaller", why:"In symmetric data, large negative z-scores are as common as large positive ones."},
-     {t:"The SD was calculated with the wrong function", why:"Either SD gives the same pattern. The shape of the data causes it."}
+     {t:"The waits are skewed right: a long tail allows big positive z-scores, and the floor at zero stops big negative ones", ok:true, why:"In skewed data, the same z-score means different things on the two sides of the mean. Percentiles describe a position better here."},
+     {t:"One of the z-scores must be miscalculated", why:"Both calculations are right: (41 − 13.1) ÷ 9.0 ≈ 3.1 and (4 − 13.1) ÷ 9.0 ≈ −1.0."},
+     {t:"Negative z-scores are always smaller", why:"When data are symmetric, you find large negative z-scores as often as large positive ones."},
+     {t:"The SD was calculated with the wrong function", why:"You’d see the same pattern with either SD. The reason is the shape of the data."}
    ]},
    {id:"t3u5-q32", lesson:"t3u5-l4", level:2, q:"Weights in a group have mean 70 kg and SD 12 kg. What weight has z = 0.5?", options:[
-     {t:"76 kg", ok:true, why:"value = mean + z × SD = 70 + 0.5 × 12 = 76 kg."},
-     {t:"70.5 kg", why:"That adds 0.5 kg, not half a standard deviation."},
-     {t:"64 kg", why:"64 is half an SD below the mean; z = 0.5 is above it."},
-     {t:"82 kg", why:"82 is one full SD above the mean (z = 1)."}
+     {t:"76 kg", ok:true, why:"Start at the mean and add z × SD: 70 + 0.5 × 12 = 76 kg."},
+     {t:"70.5 kg", why:"You added 0.5 kg, but you need to add half a standard deviation."},
+     {t:"64 kg", why:"64 kg is half an SD below the mean, but z = 0.5 is above it."},
+     {t:"82 kg", why:"82 kg is one full SD above the mean, so its z-score is 1."}
    ]},
    {id:"t3u5-q36", lesson:"t3u5-l4", level:1, q:"In the formula `=(A2-$D$1)/$D$2`, filled down a column to calculate z-scores, why do D1 and D2 have $ signs?", options:[
-     {t:"So every row keeps using the same mean (D1) and SD (D2) while A2 changes to A3, A4…", ok:true, why:"Absolute references stay fixed when a formula is filled down. The relative reference A2 moves to each new row."},
-     {t:"To show that the values are in a currency", why:"In a formula, $ marks an absolute reference, not money."},
-     {t:"To make the result positive", why:"$ has no effect on the sign of the result."},
-     {t:"Because z-scores are always calculated in cell D", why:"The cells could be anywhere; the $ locks them wherever they are."}
+     {t:"So every row keeps using the same mean (D1) and SD (D2) while A2 changes to A3, A4…", ok:true, why:"When you fill the formula down, references with $ stay the same. A2 has no $, so it changes in each new row."},
+     {t:"To show that the values are in a currency", why:"In a formula, $ marks an absolute reference. It has nothing to do with money."},
+     {t:"To make the result positive", why:"The $ doesn’t change whether the result is positive or negative."},
+     {t:"Because z-scores are always calculated in cell D", why:"The mean and SD could be in any cells. The $ signs lock the references wherever they are."}
    ]},
    /* ---- Lesson 9 · Comparing groups ---- */
    {id:"t3u5-q33", lesson:"t3u5-l10", level:3, q:"Two clinics report waiting times. Clinic North: median 12 minutes, IQR 6, mean 18, SD 20 (a few very long waits). Clinic South: median 15, IQR 7, mean 15.5, SD 5. Which comparison is fairest?", options:[
-     {t:"North’s typical wait is shorter, but it has some very long waits.", ok:true, why:"The medians are 12 versus 15, and South has no very long waits. North’s mean and SD are inflated by a long tail, so medians compare typical waits fairly, and the tail is worth reporting separately."},
-     {t:"South is faster, because its mean is lower.", why:"North’s mean is pulled up by a few long waits. The typical (median) wait is shorter at North."},
-     {t:"North is four times as variable, because its SD is four times larger.", why:"The SD is dominated by a few long waits. The IQRs (6 and 7) show the middle halves are similarly spread."},
-     {t:"The clinics can’t be compared because they have different shapes.", why:"Different shapes are exactly why you compare medians and IQRs and describe the tail."}
+     {t:"North’s typical wait is shorter, but it has some very long waits.", ok:true, why:"The medians are 12 and 15, so a typical wait is shorter at North. A few very long waits push up North’s mean and SD, so it’s fairer to compare the medians and report the long waits separately."},
+     {t:"South is faster, because its mean is lower.", why:"A few long waits pull North’s mean up. The typical (median) wait is shorter at North."},
+     {t:"North is four times as variable, because its SD is four times larger.", why:"North’s SD is large mostly because of a few long waits. The IQRs (6 and 7) show that the middle halves are about equally spread out."},
+     {t:"The clinics can’t be compared because they have different shapes.", why:"You can compare groups with different shapes. Use the medians and IQRs, and describe the tail."}
    ]},
    {id:"t3u5-q34", lesson:"t3u5-l10", level:3, q:"Suppose a report finds that students at schools with breakfast clubs score higher, on average, than students at schools without. What’s the most careful conclusion from this comparison alone?", options:[
-     {t:"Other differences between the schools could explain it.", ok:true, why:"Examples are funding or the students’ backgrounds. A group comparison describes a difference; confounders could drive both breakfast clubs and scores. Showing cause needs a design that rules them out."},
-     {t:"Breakfast clubs raise test scores.", why:"That’s a causal claim the comparison can’t support on its own."},
-     {t:"Breakfast clubs make no difference.", why:"The data don’t show that either; they show a difference whose cause is unknown."},
-     {t:"The difference between the schools must be due to chance.", why:"It might partly be chance, but that needs an inferential test; and chance isn’t the only alternative to cause."}
+     {t:"Other differences between the schools could explain it.", ok:true, why:"The schools could also differ in funding or in the students’ backgrounds, and such confounders could affect both the breakfast clubs and the scores. To show a cause, you need a design that rules them out."},
+     {t:"Breakfast clubs raise test scores.", why:"This sentence names a cause, and the comparison alone can’t support that."},
+     {t:"Breakfast clubs make no difference.", why:"The data don’t show this either. They show a difference, but not where it comes from."},
+     {t:"The difference between the schools must be due to chance.", why:"Part of the difference might be chance, but you’d need an inferential test to find out. And chance isn’t the only other explanation."}
    ]},
    {id:"t3u5-q35", lesson:"t3u5-l10", level:2, q:"Why should you put side-by-side boxplots on the same scale?", options:[
-     {t:"So differences you see reflect the data, not different axes", ok:true, why:"Comparisons by eye only work when both groups are drawn against one shared axis."},
-     {t:"Because boxplot software requires a shared scale to draw them", why:"Software can draw separate axes; the point is that separate axes make comparisons misleading."},
-     {t:"So both boxes are the same size", why:"The boxes should differ if the data differ. A shared scale lets you see that."},
-     {t:"To hide outliers", why:"A shared scale doesn’t hide anything; it makes differences visible and honest."}
+     {t:"So differences you see reflect the data, not different axes", ok:true, why:"You can only compare two groups by eye when both are drawn on the same axis."},
+     {t:"Because boxplot software requires a shared scale to draw them", why:"Software can also draw two separate axes, but then the comparison can mislead people."},
+     {t:"So both boxes are the same size", why:"If the data are different, the boxes should be different too. On a shared scale, you can see that."},
+     {t:"To hide outliers", why:"You can still see all the outliers on a shared scale. It also shows the differences between the groups fairly."}
    ]},
    {id:"t3u5-q61", lesson:"t3u5-l10", level:2, q:"Two groups of 12 have medians of 5 and 8.5 days. In the slower group, 10 of the 12 values are above the faster group’s median. What does that count show?", options:[
-     {t:"A clear difference, with some overlap between the groups", ok:true, why:"Most of the slower group is above the faster group’s typical value, but 2 of its 12 are not: the groups overlap."},
-     {t:"Every value in the slower group is above every value in the faster group", why:"Only 10 of 12 are above the other group’s median, and that says nothing about the faster group’s highest values."},
-     {t:"The difference is caused by the groups", why:"Counts describe a difference. They can’t show what caused it."},
-     {t:"Nothing, because only means can compare groups", why:"Medians and counts are a fair way to compare groups, especially with outliers."}
+     {t:"A clear difference, with some overlap between the groups", ok:true, why:"Most of the slower group is above the faster group’s typical value. But 2 of the 12 values aren’t, so the groups overlap."},
+     {t:"Every value in the slower group is above every value in the faster group", why:"Only 10 of the 12 values are above the other group’s median. And you don’t know anything about the faster group’s highest values from this count."},
+     {t:"The difference is caused by the groups", why:"A count can describe a difference, but it can’t show the cause."},
+     {t:"Nothing, because only means can compare groups", why:"You can compare groups fairly with medians and counts, especially when there are outliers."}
    ]},
    {id:"t3u5-q62", lesson:"t3u5-l10", level:3, q:"Clinic A’s waits have median 10 minutes and Clinic B’s 14. Clinic B serves an area with many older patients who need longer visits. What is the best conclusion?", options:[
-     {t:"B’s typical wait is longer, but the patient mix may explain some or all of it", ok:true, why:"The patient mix is a possible confounder: it affects both which clinic people use and how long they wait. Compare similar patients before blaming the clinic."},
-     {t:"Clinic B is worse run", why:"That is a claim about cause. The patient mix could explain the difference."},
-     {t:"The difference must be chance", why:"It might partly be chance, but the patient mix is another explanation, and chance needs a test."},
-     {t:"The medians can’t be compared", why:"They can. The point is to be careful about what the difference means."}
+     {t:"B’s typical wait is longer, but the patient mix may explain some or all of it", ok:true, why:"The patient mix is a possible confounder. It affects which clinic people use and also how long they wait. Compare similar patients before you blame the clinic."},
+     {t:"Clinic B is worse run", why:"You’re making a claim about the cause here, but the patient mix could explain the difference."},
+     {t:"The difference must be chance", why:"Part of the difference might be chance, but you’d need a test for that. The patient mix is another explanation."},
+     {t:"The medians can’t be compared", why:"You can compare the medians. But be careful when you say what the difference means."}
    ]},
    {id:"t3u5-q63", lesson:"t3u5-l10", level:1, q:"When you compare two groups, which of these should you always report?", options:[
-     {t:"The number of cases in each group", ok:true, why:"A difference between two groups of 6 is much less trustworthy than the same difference between two groups of 600."},
-     {t:"Only the group with the higher center", why:"A comparison needs both groups’ summaries."},
-     {t:"Only the means, because they use every value", why:"With skewed data or outliers, medians and IQRs compare more fairly."},
-     {t:"The cause of the difference", why:"A description usually can’t show the cause. Say what it can’t show instead."}
+     {t:"The number of cases in each group", ok:true, why:"You can trust a difference between two groups of 600 much more than the same difference between two groups of 6."},
+     {t:"Only the group with the higher center", why:"Readers can only compare the groups if they see the summaries of both."},
+     {t:"Only the means, because they use every value", why:"When data are skewed or have outliers, it’s fairer to compare medians and IQRs."},
+     {t:"The cause of the difference", why:"A description usually can’t show the cause. You can tell your readers that instead."}
    ]},
    /* ---- Lesson 10 · Scatterplots and r ---- */
    {id:"t3u5-q37", lesson:"t3u5-l5", level:1, q:"What range of values can Pearson’s r take?", options:[
-     {t:"From −1 to +1", ok:true, why:"r = ±1 means all points lie exactly on a straight line; 0 means no straight-line pattern."},
-     {t:"From 0 to 1", why:"r can be negative, for relationships where one variable falls as the other rises."},
-     {t:"From 0 to 100", why:"r isn’t a percentage."},
-     {t:"Any number", why:"r is bounded: it can never be below −1 or above +1."}
+     {t:"From −1 to +1", ok:true, why:"When r is +1 or −1, all the points are on a straight line. When r is 0, there’s no straight-line pattern."},
+     {t:"From 0 to 1", why:"r can also be negative. That happens when one variable falls as the other rises."},
+     {t:"From 0 to 100", why:"r isn’t a percentage, so it doesn’t go up to 100."},
+     {t:"Any number", why:"r has limits. It can never be below −1 or above +1."}
    ]},
    {id:"t3u5-q38", lesson:"t3u5-l5", level:2, q:"For 6 cases, the sum of the products of the x and y z-scores is −4.0. What is r?", options:[
-     {t:"−0.8", ok:true, why:"r = sum ÷ (n − 1) = −4.0 ÷ 5 = −0.8: a strong negative linear relationship."},
-     {t:"−0.67", why:"That divides by n = 6. Divide by n − 1 = 5."},
+     {t:"−0.8", ok:true, why:"Divide the sum by n − 1: −4.0 ÷ 5 = −0.8. This is a strong negative linear relationship."},
+     {t:"−0.67", why:"You divided by n = 6. Divide by n − 1 = 5."},
      {t:"0.8", why:"The sum is negative, so r is negative."},
-     {t:"−4.0", why:"That’s the sum. r can’t be below −1."}
+     {t:"−4.0", why:"−4.0 is the sum of the products. r can’t be below −1."}
    ]},
    {id:"t3u5-q45", lesson:"t3u5-l5", level:1, q:"When describing a scatterplot, what does “form” mean?", options:[
-     {t:"Whether the pattern is roughly a straight line, a curve, or clusters", ok:true, why:"Form is the overall shape of the pattern; direction and strength are described separately."},
-     {t:"Whether the trend goes up or down", why:"That’s direction."},
-     {t:"How tightly the points follow the pattern", why:"That’s strength."},
-     {t:"The color and size of the dots", why:"That’s chart styling, not a property of the data."}
+     {t:"Whether the pattern is roughly a straight line, a curve, or clusters", ok:true, why:"Form means the overall shape of the pattern. You describe its direction and strength separately."},
+     {t:"Whether the trend goes up or down", why:"Whether the trend goes up or down is called the direction."},
+     {t:"How tightly the points follow the pattern", why:"How closely the points follow the pattern is called the strength."},
+     {t:"The color and size of the dots", why:"The color and size of the dots belong to the style of the chart. They don’t tell you anything about the data."}
    ]},
    {id:"t3u5-q64", lesson:"t3u5-l5", level:2, q:"Which description fits a scatterplot of house size (x) against price (y) where the points rise from left to right in a fairly tight, straight band?", options:[
-     {t:"Positive, linear and strong", ok:true, why:"Rising means positive, a straight band means linear, and tight means strong."},
-     {t:"Negative, linear and strong", why:"Points that rise from left to right show a positive direction."},
-     {t:"Positive, curved and weak", why:"A straight band is linear, and a tight band is strong."},
-     {t:"No pattern", why:"A tight rising band is a clear pattern."}
+     {t:"Positive, linear and strong", ok:true, why:"The points rise, so the pattern is positive. The band is straight, so it’s linear, and it’s tight, so it’s strong."},
+     {t:"Negative, linear and strong", why:"When points rise from left to right, the direction is positive."},
+     {t:"Positive, curved and weak", why:"The band is straight, so the pattern is linear. And because the band is tight, the pattern is strong."},
+     {t:"No pattern", why:"The points make a tight band that rises, and that’s a clear pattern."}
    ]},
    {id:"t3u5-q65", lesson:"t3u5-l5", level:2, q:"For 6 cases, the z-score products add up to 2.5. What is r?", options:[
-     {t:"0.5", ok:true, why:"r = sum ÷ (n − 1) = 2.5 ÷ 5 = 0.5."},
-     {t:"0.42", why:"That divides by n = 6. Divide by n − 1 = 5."},
-     {t:"2.5", why:"That is the sum. r can never be above 1."},
+     {t:"0.5", ok:true, why:"Divide the sum by n − 1: 2.5 ÷ 5 = 0.5."},
+     {t:"0.42", why:"You divided by n = 6. Divide by n − 1 = 5."},
+     {t:"2.5", why:"2.5 is the sum of the products. r can never be above 1."},
      {t:"−0.5", why:"The sum is positive, so r is positive."}
    ]},
    {id:"t3u5-q66", lesson:"t3u5-l5", level:1, q:"What does r = −0.9 mean?", options:[
-     {t:"A strong falling straight-line pattern: as x goes up, y tends to go down", ok:true, why:"The sign gives the direction (negative: falling) and the size, close to 1, gives the strength."},
-     {t:"A weak pattern, because the number is negative", why:"The sign shows direction, not strength. 0.9 in size is strong."},
-     {t:"90% of the points are on a line", why:"r isn’t a percentage of points."},
-     {t:"x causes y to fall", why:"r describes a pattern. It can’t show cause."}
+     {t:"A strong falling straight-line pattern: as x goes up, y tends to go down", ok:true, why:"The minus sign tells you that the pattern falls. The size, 0.9, is close to 1, so the pattern is strong."},
+     {t:"A weak pattern, because the number is negative", why:"The sign tells you the direction, not the strength. A size of 0.9 is strong."},
+     {t:"90% of the points are on a line", why:"r isn’t a percentage, and it doesn’t count points."},
+     {t:"x causes y to fall", why:"r describes a pattern, but it can’t show a cause."}
    ]},
    /* ---- Lesson 11 · When r misleads ---- */
    {id:"t3u5-q39", lesson:"t3u5-l11", level:3, q:"Hana finds r = 0.9 between two variables measured on 12 stores. Her scatterplot shows 11 stores in a shapeless cloud and one very large store far up and to the right. What should she report?", options:[
-     {t:"That one store creates the correlation: give r with and without it, and show the plot", ok:true, why:"Without the far point there is no pattern. A single case can create a high r, as in Anscombe’s set IV."},
-     {t:"A strong relationship, because r = 0.9", why:"The plot shows that the 11 other stores have no pattern. r alone hides that."},
-     {t:"Delete the large store and report only the new r", why:"Deleting it without saying so hides a real case. Report both values and explain."},
-     {t:"That bigger stores cause the other variable to rise", why:"A correlation can’t show cause, and here it rests on one store."}
+     {t:"That one store creates the correlation: give r with and without it, and show the plot", ok:true, why:"Without the far point, there’s no pattern. A single case can create a high r, as in Anscombe’s set IV."},
+     {t:"A strong relationship, because r = 0.9", why:"In the plot, the 11 other stores have no pattern. If Hana reports only r, nobody will see that."},
+     {t:"Delete the large store and report only the new r", why:"If Hana deletes the store without saying so, she hides a real case. She should report both values and explain them."},
+     {t:"That bigger stores cause the other variable to rise", why:"A correlation can’t show a cause, and this one depends on a single store."}
    ]},
    {id:"t3u5-q40", lesson:"t3u5-l11", level:2, q:"Which change leaves r exactly the same?", options:[
-     {t:"Converting x from kilograms to pounds", ok:true, why:"r has no units: changing units (multiplying by a positive constant, or adding one) doesn’t change it."},
-     {t:"Adding one point far from the others", why:"A single unusual point can change r dramatically."},
-     {t:"Keeping only cases with x between 3 and 4", why:"Restricting the range usually makes r smaller in size."},
-     {t:"Replacing one value with a wrongly typed one", why:"Changing the data changes r, sometimes a lot."}
+     {t:"Converting x from kilograms to pounds", ok:true, why:"r has no units. You can multiply all the values by a positive number or add a number to them, and r doesn’t change."},
+     {t:"Adding one point far from the others", why:"One unusual point can change r dramatically."},
+     {t:"Keeping only cases with x between 3 and 4", why:"If you keep only a narrow range of x, r usually gets smaller in size."},
+     {t:"Replacing one value with a wrongly typed one", why:"If you change the data, r changes too, sometimes a lot."}
    ]},
    {id:"t3u5-q41", lesson:"t3u5-l11", level:1, q:"What is the main lesson of Anscombe’s quartet?", options:[
-     {t:"Always plot the data: summaries can hide their shape.", ok:true, why:"Data sets with the same summary statistics, including r, can look completely different. Anscombe’s four sets share means, variances, r ≈ 0.82 and the same line, but their scatterplots tell four different stories."},
-     {t:"r is always wrong.", why:"r is calculated correctly for all four. It just can’t describe curves, outliers or single dominant points."},
-     {t:"Small data sets can’t have high correlations.", why:"The sets have only 11 points each and r ≈ 0.82."},
-     {t:"Correlation proves causation when r is above 0.8.", why:"No value of r proves causation."}
+     {t:"Always plot the data: summaries can hide their shape.", ok:true, why:"Anscombe’s four data sets have the same means, variances and line, and r ≈ 0.82 in all of them. But their scatterplots look completely different, and you only notice that when you plot the data."},
+     {t:"r is always wrong.", why:"r is calculated correctly for all four sets. But it can’t describe curves, outliers or a single point that decides the result."},
+     {t:"Small data sets can’t have high correlations.", why:"Each of these sets has only 11 points, and r is still about 0.82."},
+     {t:"Correlation proves causation when r is above 0.8.", why:"No value of r can prove a cause, however high it is."}
    ]},
    {id:"t3u5-q42", lesson:"t3u5-l11", level:3, q:"Suppose a blog reports, across 50 countries, r = 0.7 between the number of public libraries per person and life expectancy. What’s the best response?", options:[
-     {t:"It’s a correlation; national wealth could drive both.", ok:true, why:"It doesn’t show that libraries lengthen anyone’s life. A third variable (national wealth) is a plausible cause of both, and correlations between group averages don’t describe individuals."},
-     {t:"Using a library more will make you live longer.", why:"That turns a group-level correlation into an individual causal claim, which the data can’t support."},
-     {t:"r = 0.7 means 70% of life expectancy is explained by libraries.", why:"r isn’t a percentage, and correlation isn’t explanation."},
-     {t:"With 50 countries the correlation must be a coincidence.", why:"It might not be chance at all; a shared cause is a likelier explanation. Chance is only one possibility."}
+     {t:"It’s a correlation; national wealth could drive both.", ok:true, why:"National wealth is a third variable that could plausibly raise both numbers. The data don’t show that libraries make anyone live longer, and a correlation between countries doesn’t describe single people."},
+     {t:"Using a library more will make you live longer.", why:"The data compare countries. You can’t use them to say what will happen to one person, or what the cause is."},
+     {t:"r = 0.7 means 70% of life expectancy is explained by libraries.", why:"r isn’t a percentage, and a correlation doesn’t explain anything."},
+     {t:"With 50 countries the correlation must be a coincidence.", why:"Chance is only one possibility. It’s more likely that both numbers have a shared cause."}
    ]},
    {id:"t3u5-q43", lesson:"t3u5-l11", level:2, q:"Adding a single point to six well-behaved points changes r from 0.95 to −0.12. What should a report do?", options:[
-     {t:"Show the plot and report r with and without the point.", ok:true, why:"Also explain what is known about the point. Readers need to see that one case dominates. Checking whether it’s an error or a real case decides how to treat it."},
-     {t:"Report only r = −0.12, because all data must be included.", why:"Including it silently hides that one point controls the result."},
-     {t:"Report only r = 0.95 and delete the point without comment.", why:"Silent deletion hides a decision; the point might be real and important."},
-     {t:"Average the two values of r.", why:"An average of 0.95 and −0.12 means nothing; it doesn’t describe either version of the data."}
+     {t:"Show the plot and report r with and without the point.", ok:true, why:"Readers need to see that one case decides the result, and the report should say what is known about it. First check whether the point is an error or a real case. Then you can decide what to do with it."},
+     {t:"Report only r = −0.12, because all data must be included.", why:"If the report doesn’t mention the point, nobody will know that it controls the result."},
+     {t:"Report only r = 0.95 and delete the point without comment.", why:"If you delete the point without saying so, you hide a decision from your readers. The point might be real and important."},
+     {t:"Average the two values of r.", why:"The average of 0.95 and −0.12 has no meaning. It doesn’t describe the data with the point or without it."}
    ]},
    {id:"t3u5-q44", lesson:"t3u5-l11", level:3, q:"Suppose that in a study of 200 adults, people who walk more have lower blood pressure (r = −0.4). Tomás says this proves walking lowers blood pressure. What is the strongest objection?", options:[
-     {t:"Other factors, such as age, could affect both.", ok:true, why:"Overall health matters too, and people with health problems may walk less, so the direction and cause are unclear. A correlation can come from a third variable or reverse causation. Showing that walking lowers blood pressure needs an experiment or careful control of these factors."},
-     {t:"A negative r means there is no relationship.", why:"Negative r means one variable tends to fall as the other rises: here a moderate relationship."},
-     {t:"r = −0.4 is too small to mean anything.", why:"A moderate correlation in 200 people is worth attention; the problem is the causal claim, not the size."},
-     {t:"r should be positive for a healthy relationship.", why:"The sign shows direction, not whether something is good or bad."}
+     {t:"Other factors, such as age, could affect both.", ok:true, why:"Age or overall health could affect both walking and blood pressure, and people with health problems may walk less. So a third variable or reverse causation could be behind the correlation. To show that walking lowers blood pressure, you’d need an experiment or careful control of these factors."},
+     {t:"A negative r means there is no relationship.", why:"When r is negative, one variable tends to fall as the other rises. Here that’s a moderate relationship."},
+     {t:"r = −0.4 is too small to mean anything.", why:"A moderate correlation in 200 people is worth looking at. The size isn’t the problem, but Tomás’s claim about the cause is."},
+     {t:"r should be positive for a healthy relationship.", why:"The sign of r shows the direction. It doesn’t tell you if something is good or bad."}
    ]},
   ]
 });

@@ -38,20 +38,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A flat, still surface",
-     "why": "That’s too cool. Nothing is moving."
+     "why": "If nothing moves, the water is too cool for a simmer."
     },
     {
      "t": "Large bubbles that jump up and splash over the edge of the pot",
-     "why": "That’s a hard boil with too much heat."
+     "why": "Bubbles that big mean a hard boil, and the heat is too high."
     },
     {
      "t": "A few small bubbles that gently break the surface",
      "ok": true,
-     "why": "Low, steady heat keeps the beans whole."
+     "why": "At a simmer, the heat is low and steady, so the beans stay whole."
     },
     {
      "t": "A dry pot with a toasted smell",
-     "why": "The water is gone, and the beans will burn."
+     "why": "If you smell toast, the water is gone and the beans will soon burn."
     }
    ]
   },
@@ -64,19 +64,19 @@ ICA.addUnit({
     {
      "t": "One used a wide pan and dry slices",
      "ok": true,
-     "why": "Steam could escape, so the surface got hot enough to brown."
+     "why": "The steam could escape from the wide pan, so the dry slices got hot enough to brown."
     },
     {
      "t": "One cut the slices with a longer knife",
-     "why": "The length of the knife doesn’t change browning."
+     "why": "A longer knife doesn’t change how the slices brown."
     },
     {
      "t": "One added the salt with the left hand",
-     "why": "The hand makes no difference at all."
+     "why": "It makes no difference which hand adds the salt."
     },
     {
      "t": "One bought the zucchini on a different day",
-     "why": "A day in the shop doesn’t decide the color in the pan."
+     "why": "The shopping day doesn’t decide what color the slices get in the pan."
     }
    ]
   },
@@ -88,20 +88,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Soy sauce and salt",
-     "why": "Both of these pull the salt lever."
+     "why": "Soy sauce and salt both pull the salt lever."
     },
     {
      "t": "Fresh basil and cumin seeds",
-     "why": "Both of these are aromas."
+     "why": "Basil and cumin seeds are both there for their aroma."
     },
     {
      "t": "Chili and ginger",
-     "why": "These bring heat and aroma."
+     "why": "Chili brings heat, and ginger brings aroma."
     },
     {
      "t": "Lime and coconut milk",
      "ok": true,
-     "why": "Lime is sour, and coconut milk is rich."
+     "why": "Lime is sour, so it’s the acid. Coconut milk is rich, so it’s the fat."
     }
    ]
   },
@@ -113,20 +113,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Put whole seeds on top at the table",
-     "why": "You’d taste cumin only when you bite a seed."
+     "why": "You’d only taste cumin when you bite on a seed."
     },
     {
      "t": "Warm the seeds in oil, and stir it in",
      "ok": true,
-     "why": "The oil picks up the smell and carries it to every grain."
+     "why": "The oil takes on the smell of the cumin and carries it to every grain of rice."
     },
     {
      "t": "Soak the seeds in cold water, and throw the water out",
-     "why": "You’d throw away what little smell the water took."
+     "why": "The water would take on a little of the smell, and then you’d throw it away."
     },
     {
      "t": "Leave the closed jar beside the pot",
-     "why": "The smell stays in the jar."
+     "why": "The smell can’t get out of a closed jar."
     }
    ]
   },
@@ -139,11 +139,11 @@ ICA.addUnit({
     {
      "t": "A need for acid with a need for salt",
      "ok": true,
-     "why": "More of the same lever can’t fix a different gap."
+     "why": "The sauce already had enough salt. It was dull because it needed acid, and more salt can’t replace that."
     },
     {
      "t": "The hot pan with the cold pan",
-     "why": "A pan’s temperature doesn’t make a sauce salty."
+     "why": "The temperature of the pan doesn’t make a sauce salty."
     },
     {
      "t": "Fresh tomatoes with ripe tomatoes",
@@ -151,7 +151,7 @@ ICA.addUnit({
     },
     {
      "t": "Sea salt with table salt",
-     "why": "Both are mainly the same salt."
+     "why": "Sea salt and table salt are mainly the same thing."
     }
    ]
   },
@@ -163,20 +163,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It keeps the edge of the knife clean",
-     "why": "The towel never touches the knife."
+     "why": "The towel is under the board, so it never touches the knife."
     },
     {
      "t": "It cools the food while you cut",
-     "why": "The board is between the towel and the food."
+     "why": "The board is between the towel and the food, so the towel can’t cool it."
     },
     {
      "t": "It kills germs from raw meat",
-     "why": "Only soap, heat or a cleaner can deal with germs."
+     "why": "You need soap, heat or a cleaner to deal with germs."
     },
     {
      "t": "It stops the board from sliding",
      "ok": true,
-     "why": "A steady board makes every cut safer."
+     "why": "The towel keeps the board steady, and that makes every cut safer."
     }
    ]
   },
@@ -188,20 +188,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cut faster, so that the knife has less time to slip",
-     "why": "Speed makes a mistake worse."
+     "why": "If they cut faster, a mistake will hurt them more."
     },
     {
      "t": "Hold the carrot in the air, away from the board",
-     "why": "Food should rest on the board."
+     "why": "Food should rest on the board while you cut it."
     },
     {
      "t": "Curl the fingertips and thumb back",
      "ok": true,
-     "why": "Then the flat side of the blade can only touch the knuckles."
+     "why": "With curled fingers, only the knuckles can touch the flat side of the blade."
     },
     {
      "t": "Use an old, dull knife until you’ve had more practice",
-     "why": "A dull knife slips more easily."
+     "why": "A dull knife slips more easily, so it’s more dangerous for a beginner."
     }
    ]
   },
@@ -213,20 +213,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Spinach, sweet potatoes, onion, paste, coconut milk",
-     "why": "The spinach would be gray, and the onion and paste never meet the fat."
+     "why": "The spinach would turn gray, and the onion and paste would never get into the hot fat."
     },
     {
      "t": "Onion, paste, sweet potatoes with coconut milk and water, spinach",
      "ok": true,
-     "why": "Soften, wake up, simmer, and then add the quick one."
+     "why": "First you soften the onion and wake up the paste in the fat. Then the slow sweet potatoes simmer, and the quick spinach goes in last."
     },
     {
      "t": "Coconut milk, spinach, paste, onion, sweet potatoes",
-     "why": "The slowest food goes in last, so you’d wait a long time."
+     "why": "The sweet potatoes are the slowest, but here they go in last, so you’d wait a long time."
     },
     {
      "t": "Sweet potatoes, spinach, coconut milk, onion, paste",
-     "why": "The onion and the paste would taste raw."
+     "why": "The onion and the paste go in so late that they’d taste raw."
     }
    ]
   },
@@ -239,19 +239,19 @@ ICA.addUnit({
     {
      "t": "Cook the rice on Sunday, close to the party",
      "ok": true,
-     "why": "Cooked rice should be eaten within about a day."
+     "why": "Cooked rice should be eaten within about a day, so Friday is too early."
     },
     {
      "t": "Reheat the rice on Saturday and again on Sunday",
-     "why": "Rice should be reheated only once."
+     "why": "You should reheat rice only once."
     },
     {
      "t": "Take the rice out on Saturday night to warm up slowly",
-     "why": "A night at room temperature lets germs grow."
+     "why": "Germs can grow in the rice if it stands at room temperature all night."
     },
     {
      "t": "Wash the cooked rice under the tap on Sunday",
-     "why": "Rinsing can’t remove what germs have made."
+     "why": "Germs may have made something harmful in the rice, and you can’t rinse that off."
     }
    ]
   },
@@ -263,20 +263,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A spoon of salt",
-     "why": "Salt adds taste, but no moisture."
+     "why": "Salt adds taste, but it doesn’t make the muffins moist."
     },
     {
      "t": "A second spoon of baking powder",
-     "why": "That gives lift, and not moisture."
+     "why": "Baking powder makes muffins rise, but it doesn’t add moisture."
     },
     {
      "t": "Some mashed banana",
      "ok": true,
-     "why": "It’s soft and wet, so it keeps the muffin moist."
+     "why": "Mashed banana is soft and wet, so it keeps the muffins moist."
     },
     {
      "t": "A handful of dry flour",
-     "why": "Flour would take moisture away."
+     "why": "Dry flour would take moisture away."
     }
    ]
   },
@@ -288,20 +288,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Serve it, because a teaspoon is too little to matter",
-     "why": "A tiny amount can be enough for a reaction."
+     "why": "Even a tiny amount can be enough to cause a reaction."
     },
     {
      "t": "Boil the dressing, and then let it cool",
-     "why": "Heat in a kitchen doesn’t remove an allergen."
+     "why": "The heat of a kitchen doesn’t remove an allergen, so boiling won’t help."
     },
     {
      "t": "Tell the guest to eat around the dressing",
-     "why": "The dressing has touched everything in the bowl."
+     "why": "The dressing has already touched everything in the bowl."
     },
     {
      "t": "Make a new dressing without it, in a clean bowl with clean tools",
      "ok": true,
-     "why": "No mustard has touched it, and your guest can see what’s in it."
+     "why": "No mustard has touched this dressing, and your guest can see what’s in it."
     }
    ]
   },
@@ -318,15 +318,15 @@ ICA.addUnit({
     {
      "t": "The beans, because their time ends first",
      "ok": true,
-     "why": "Cooked food has the shortest time here."
+     "why": "Cooked food keeps for the shortest time here, and the beans have only until Tuesday evening."
     },
     {
      "t": "The bread, because it’s already dry",
-     "why": "Dry bread without mold can wait."
+     "why": "Dry bread can wait, as long as it has no mold."
     },
     {
      "t": "It doesn’t matter, because all three are plants",
-     "why": "Cooked plants spoil too."
+     "why": "Plants spoil too once they’re cooked."
     }
    ]
   }
@@ -633,17 +633,17 @@ ICA.addUnit({
       [
        "Big bubbles everywhere, moving fast",
        "A boil",
-       "The water has reached its highest temperature."
+       "The big, fast bubbles show that the water is as hot as it can get."
       ],
       [
        "Small bubbles that only just break the surface",
        "A simmer",
-       "This is the gentle heat for soups and stews."
+       "Soups and stews need this gentle heat."
       ],
       [
        "Steam, and almost no bubbles",
        "Poaching heat",
-       "It’s hot enough for an egg or fish, and very gentle."
+       "Poaching heat is very gentle, but it’s hot enough for an egg or fish."
       ],
       [
        "No water left, and a smell of toast",
@@ -660,20 +660,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The oil is too old to make food brown",
-       "why": "Old oil can taste stale, but it isn’t the reason for the hiss."
+       "why": "Old oil can taste stale, but the hiss has a different cause."
       },
       {
        "t": "The tofu has no protein, so it can’t brown",
-       "why": "Tofu is rich in protein. It browns well once it’s dry."
+       "why": "Tofu has a lot of protein, and it browns well once it’s dry."
       },
       {
        "t": "The pan is too hot for browning to begin",
-       "why": "A hotter pan browns faster. It doesn’t stop browning."
+       "why": "Food browns faster in a hotter pan. The heat doesn’t stop it."
       },
       {
        "t": "Water is leaving the surface as steam",
        "ok": true,
-       "why": "While it’s wet, the surface stays near 100 °C."
+       "why": "The hiss is water that turns to steam. As long as the surface is wet, it stays near 100 °C and can’t brown."
       }
      ]
     },
@@ -690,32 +690,32 @@ ICA.addUnit({
       {
        "t": "Toast",
        "b": 0,
-       "why": "The surface of the bread dries and browns."
+       "why": "In the toaster, the surface of the bread dries and browns."
       },
       {
        "t": "Roasted coffee beans",
        "b": 0,
-       "why": "Dry roasting makes the brown color and the smell."
+       "why": "Coffee beans get their brown color and their smell because they’re roasted dry."
       },
       {
        "t": "A soft-boiled egg",
        "b": 1,
-       "why": "Water keeps it at 100 °C or below, so it stays pale."
+       "why": "In water, the egg never gets hotter than 100 °C, so it stays pale."
       },
       {
        "t": "Steamed rice",
        "b": 1,
-       "why": "Steam in an open or loosely covered pot is about as hot as boiling water."
+       "why": "In an open or loosely covered pot, steam is about as hot as boiling water. The rice can’t brown."
       },
       {
        "t": "The crust on fried fish",
        "b": 0,
-       "why": "Hot oil dries the surface, and then it browns."
+       "why": "The hot oil dries the surface of the fish, and then it browns."
       },
       {
        "t": "Poached pears",
        "b": 1,
-       "why": "They cook gently in liquid."
+       "why": "Poached pears cook gently in liquid, so they don’t brown."
       }
      ]
     },
@@ -727,23 +727,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Pat the meat dry",
-       "why": "A dry surface browns sooner."
+       "why": "Start here, because a dry surface browns sooner."
       },
       {
        "t": "Brown it in hot oil, in one layer",
-       "why": "Browning needs dry heat, so it comes before the liquid."
+       "why": "Browning needs dry heat, so do it before you add any liquid."
       },
       {
        "t": "Add the broth or water",
-       "why": "Now the pan cools to about 100 °C, and browning stops."
+       "why": "The liquid cools the pan to about 100 °C, so browning stops now."
       },
       {
        "t": "Turn the flame down until you see small bubbles",
-       "why": "A simmer makes tough meat tender."
+       "why": "Tough meat gets tender at a simmer."
       },
       {
        "t": "Push a fork in to see if it’s tender",
-       "why": "The test comes at the end, after enough time."
+       "why": "Test the meat at the end, when it has had enough time."
       }
      ]
     },
@@ -760,11 +760,11 @@ ICA.addUnit({
       {
        "v": 92,
        "tol": 1,
-       "why": "You left out the first step. Subtract 32 before you multiply."
+       "why": "You left out the first step. Subtract 32 before you multiply by 5."
       },
       {
        "v": 133,
-       "why": "That’s only the first step. Now multiply by 5 and divide by 9."
+       "why": "You’ve done the first step. Now multiply by 5 and divide by 9."
       }
      ],
      "hint2": "Start with 165 − 32."
@@ -779,19 +779,19 @@ ICA.addUnit({
       {
        "t": "The skin was a beautiful dark brown.",
        "flag": true,
-       "why": "Brown skin tells you about the outside only."
+       "why": "Brown skin only tells you about the outside."
       },
       " ",
       {
        "t": "I cut into the thickest part, and the juices were clear.",
        "flag": false,
-       "why": "This is one of the signs that the UK agency lists."
+       "why": "Clear juices are one of the signs that the UK agency lists."
       },
       " ",
       {
        "t": "Steam came out of the middle.",
        "flag": false,
-       "why": "The middle is hot. It’s a useful sign together with the others."
+       "why": "The steam shows that the middle is hot. This is a useful sign when you see the others too."
       },
       " ",
       {
@@ -803,7 +803,7 @@ ICA.addUnit({
       {
        "t": "The thermometer in the middle showed 75 °C for a full minute.",
        "flag": false,
-       "why": "This meets both the UK and the US numbers."
+       "why": "A full minute at 75 °C meets both the UK and the US numbers."
       }
      ]
     },
@@ -1136,22 +1136,22 @@ ICA.addUnit({
       [
        "Soy sauce",
        "Salt",
-       "It’s very salty, and it brings umami too."
+       "Soy sauce is very salty, and it brings umami too."
       ],
       [
        "Coconut milk",
        "Fat",
-       "It’s rich and smooth, and it carries spice."
+       "Coconut milk is rich and smooth, and it carries the taste of spices."
       ],
       [
        "Tamarind",
        "Acid",
-       "It’s fruity and sour."
+       "Tamarind tastes fruity and sour, so it’s an acid."
       ],
       [
        "Fresh basil",
        "Aroma",
-       "Most of what you notice is its smell."
+       "When you eat fresh basil, you mostly notice its smell."
       ]
      ]
     },
@@ -1164,11 +1164,11 @@ ICA.addUnit({
       {
        "t": "The salt turns the bitterness down",
        "ok": true,
-       "why": "The sweetness was there already. The bitter notes were covering it."
+       "why": "The vegetable was already a little sweet, but the bitterness covered it."
       },
       {
        "t": "The salt turns into sugar when the vegetable is warm",
-       "why": "Salt stays salt in the pan."
+       "why": "Salt doesn’t turn into sugar. It stays salt in the pan."
       },
       {
        "t": "The salt closes your nose, so that you smell less",
@@ -1176,7 +1176,7 @@ ICA.addUnit({
       },
       {
        "t": "The salt cools the vegetable, and cold food is sweeter",
-       "why": "A pinch doesn’t change the temperature."
+       "why": "A pinch of salt doesn’t change the temperature of the vegetable."
       }
      ]
     },
@@ -1188,23 +1188,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Put the cooked lentils beside the stove",
-       "why": "The oil is ready in seconds, so the food has to wait for it."
+       "why": "The oil is ready in seconds, so you need the lentils right next to you."
       },
       {
        "t": "Warm the oil over medium heat",
-       "why": "Cold oil would only soak the seeds."
+       "why": "The oil has to be warm first. In cold oil, the seeds would only soak."
       },
       {
        "t": "Test the oil with one seed",
-       "why": "Small bubbles tell you that it’s hot enough."
+       "why": "If you see small bubbles around the seed, the oil is hot enough."
       },
       {
        "t": "Add the other seeds, and swirl for less than a minute",
-       "why": "They need only a short time to give their smell."
+       "why": "The seeds give off their smell in a very short time."
       },
       {
        "t": "Pour the oil and seeds over the lentils",
-       "why": "This stops the cooking before anything burns."
+       "why": "The lentils cool the oil, so nothing burns."
       }
      ]
     },
@@ -1216,20 +1216,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A large spoon of butter",
-       "why": "Butter is fat. It would make the soup richer."
+       "why": "Butter is a fat, so the soup would get richer."
       },
       {
        "t": "Ten more minutes of boiling",
-       "why": "The soup would only get thicker and saltier."
+       "why": "The soup would only get thicker and saltier if you boiled it longer."
       },
       {
        "t": "Some lime juice at the end",
        "ok": true,
-       "why": "Acid is the lever for brightness."
+       "why": "Lime juice is an acid, and acid makes food taste brighter."
       },
       {
        "t": "Another pinch of salt",
-       "why": "It already has enough salt."
+       "why": "The soup already has enough salt."
       }
      ]
     },
@@ -1246,22 +1246,22 @@ ICA.addUnit({
       {
        "t": "Umami",
        "b": 0,
-       "why": "It’s the savory taste that glutamate gives."
+       "why": "Umami is the savory taste that glutamate gives."
       },
       {
        "t": "The mint in a mint candy",
        "b": 1,
-       "why": "Hold your nose, and it’s gone."
+       "why": "If you hold your nose, you can’t taste the mint anymore."
       },
       {
        "t": "Sour",
        "b": 0,
-       "why": "Your tongue notices acid."
+       "why": "Your tongue notices acid, and we call that taste sour."
       },
       {
        "t": "The burn of chili",
        "b": 1,
-       "why": "Capsaicin acts on nerves that report burning."
+       "why": "The capsaicin in chili acts on nerves that report burning."
       },
       {
        "t": "Bitter",
@@ -1271,7 +1271,7 @@ ICA.addUnit({
       {
        "t": "Vanilla",
        "b": 1,
-       "why": "Vanilla is a smell. By itself it isn’t sweet."
+       "why": "Vanilla is a smell, and it isn’t sweet by itself."
       }
      ]
     },
@@ -1285,31 +1285,31 @@ ICA.addUnit({
       {
        "t": "I put the fresh parsley in first, and boiled it for an hour.",
        "flag": true,
-       "why": "The smell of soft herbs fades with long cooking. Add them at the end."
+       "why": "Soft herbs lose their smell when they cook for a long time. Add the parsley at the end."
       },
       " ",
       {
        "t": "I warmed the cumin in oil until I could smell it.",
        "flag": false,
-       "why": "The oil now carries the smell through the dish."
+       "why": "The warm oil takes on the smell and carries it through the whole dish."
       },
       " ",
       {
        "t": "The garlic went black, but I used it.",
        "flag": true,
-       "why": "Black garlic from a pan is burnt, and it makes the whole dish bitter."
+       "why": "The garlic is burnt, and it makes the whole dish bitter."
       },
       " ",
       {
        "t": "I tasted with a clean spoon and added a little salt.",
        "flag": false,
-       "why": "Small steps and tasting are how you find the right amount."
+       "why": "If you taste and add only a little salt each time, you’ll find the right amount."
       },
       " ",
       {
        "t": "I squeezed in some lemon just before serving.",
        "flag": false,
-       "why": "At the end, the lemon keeps its fresh smell."
+       "why": "The lemon keeps its fresh smell because it goes in at the end."
       }
      ]
     },
@@ -1688,31 +1688,31 @@ ICA.addUnit({
       {
        "t": "My fingertips are tucked behind my knuckles.",
        "flag": false,
-       "why": "The edge of the knife can’t reach them there."
+       "why": "The edge of the knife can’t reach your fingertips there."
       },
       " ",
       {
        "t": "My thumb sticks out toward the blade.",
        "flag": true,
-       "why": "Tuck the thumb behind the fingers."
+       "why": "The thumb is too close to the blade. Tuck it behind the fingers."
       },
       " ",
       {
        "t": "The flat side of the knife touches my knuckles.",
        "flag": false,
-       "why": "The knuckles guide the blade and set the thickness."
+       "why": "The knuckles guide the blade and decide how thick each slice is."
       },
       " ",
       {
        "t": "My index finger lies straight along the carrot.",
        "flag": true,
-       "why": "Its tip points at the blade. Bend it and pull it back."
+       "why": "The tip of this finger points at the blade. Bend it and pull it back."
       },
       " ",
       {
        "t": "I move my hand back a little after each slice.",
        "flag": false,
-       "why": "The size of that step is the thickness of the slice."
+       "why": "The farther you move your hand back, the thicker the slice is."
       }
      ]
     },
@@ -1724,20 +1724,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Hold the board still with your elbow while you cut",
-       "why": "That puts you in a twisted position, and the board can still move."
+       "why": "You’d have to twist your body, and the board could still move."
       },
       {
        "t": "Press harder with the knife so that the board stays down",
-       "why": "More pressure makes a slip more dangerous."
+       "why": "The knife can still slip, and it’s more dangerous when you press harder."
       },
       {
        "t": "Lay a damp towel flat under the board",
        "ok": true,
-       "why": "It grips the counter and the board."
+       "why": "The damp towel grips both the counter and the board."
       },
       {
        "t": "Pour a little oil under the board",
-       "why": "Oil makes it slide even more."
+       "why": "With oil under it, the board would slide even more."
       }
      ]
     },
@@ -1749,23 +1749,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Cut the onion in half through the root",
-       "why": "Each half gets a flat side and keeps a piece of root."
+       "why": "Each half now has a flat side and keeps a piece of the root."
       },
       {
        "t": "Lay a half on its flat side, and peel it",
-       "why": "Now it can’t roll while you cut."
+       "why": "The onion can’t roll on its flat side while you cut."
       },
       {
        "t": "Make long cuts toward the root, and stop before it",
-       "why": "The root still holds the layers together."
+       "why": "If you stop before the root, it still holds the layers together."
       },
       {
        "t": "Turn the onion, and cut across the lines, starting far from the root",
-       "why": "The small pieces fall off as you go."
+       "why": "Now the onion falls into small pieces as you cut."
       },
       {
        "t": "Stop near the root and put that piece aside",
-       "why": "It’s too small to hold safely, and it’s good in broth."
+       "why": "The last piece is too small to hold safely, but you can use it in broth."
       }
      ]
     },
@@ -1782,27 +1782,27 @@ ICA.addUnit({
       {
        "t": "Cut the cucumber for the salad",
        "b": 0,
-       "why": "It’s eaten raw, so it needs the clean board."
+       "why": "You eat the cucumber raw, so it needs a clean board."
       },
       {
        "t": "Wash the board and knife with soap",
        "b": 1,
-       "why": "Raw chicken juice has touched them."
+       "why": "Raw chicken juice has touched the board and the knife, so they have to be washed now."
       },
       {
        "t": "Chop the herbs for the top of the salad",
        "b": 0,
-       "why": "They’re eaten raw too."
+       "why": "The herbs are eaten raw too, so cut them on the clean board."
       },
       {
        "t": "Throw away the paper towel that dried the chicken",
        "b": 1,
-       "why": "It has raw juice on it. Then wash your hands."
+       "why": "The paper towel has raw juice on it. Throw it away, and then wash your hands."
       },
       {
        "t": "Put the finished salad in a covered bowl, away from the board",
        "b": 0,
-       "why": "It’s out of the way before any raw juice can drip."
+       "why": "Put the salad away early, so no raw juice can drip on it."
       }
      ]
     },
@@ -1814,7 +1814,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "Rinse it, but only with very cold water",
-       "why": "Cold water splashes germs in the same way."
+       "why": "Cold water splashes germs around too."
       },
       {
        "t": "Rinse it with lemon juice in the water",
@@ -1822,12 +1822,12 @@ ICA.addUnit({
       },
       {
        "t": "Rinse it in a bowl in the sink, not under the tap",
-       "why": "The bowl, the sink and your hands still get germs on them."
+       "why": "The germs still get on the bowl, the sink and your hands."
       },
       {
        "t": "Skip the rinse, and cook it all the way",
        "ok": true,
-       "why": "Cooking kills the germs. Rinsing only spreads them."
+       "why": "The heat kills the germs when you cook the chicken. Rinsing only spreads them."
       }
      ]
     },
@@ -1840,22 +1840,22 @@ ICA.addUnit({
       [
        "The doorbell rings while oil is heating",
        "Take the pan off the heat",
-       "Many kitchen fires begin when nobody is watching."
+       "Many kitchen fires start when nobody is watching the stove."
       ],
       [
        "Oil in a pan is burning",
        "Turn off the heat if it’s safe, slide a lid on, and leave the pan where it is",
-       "Moving it can spill burning oil."
+       "If you move the pan, burning oil can spill out."
       ],
       [
        "A pan handle points into the room",
        "Turn it inward",
-       "Then nobody can knock it as they walk past."
+       "When the handle points inward, nobody can knock it as they walk past."
       ],
       [
        "You’ve finished with the sharp knife",
        "Wash it alone, and put it away",
-       "Hidden knives cause cuts."
+       "People cut themselves on knives that they don’t see in the sink."
       ]
      ]
     },
@@ -2227,23 +2227,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Soften the onion in oil",
-       "why": "The aromatics give the soup its base."
+       "why": "The onion goes first because it gives the soup its base."
       },
       {
        "t": "Stir in the ground cumin for half a minute",
-       "why": "Spices wake up in the fat, before the liquid comes."
+       "why": "Spices wake up in hot fat, so add the cumin before any liquid."
       },
       {
        "t": "Add pumpkin and water, and simmer",
-       "why": "Pumpkin is slow, so it gets the long time."
+       "why": "Pumpkin cooks slowly, so it needs the most time."
       },
       {
        "t": "Add the spinach",
-       "why": "It needs only a minute or two."
+       "why": "The spinach goes in late because it needs only a minute or two."
       },
       {
        "t": "Taste, and squeeze in some lemon",
-       "why": "Acid is freshest at the end."
+       "why": "Lemon juice tastes freshest when you add it at the end."
       }
      ]
     },
@@ -2256,22 +2256,22 @@ ICA.addUnit({
       [
        "*Mirepoix*",
        "France",
-       "Onion, carrot and celery."
+       "A *mirepoix* is made of onion, carrot and celery."
       ],
       [
        "*Ginisa*",
        "The Philippines",
-       "Garlic, onion and often tomato."
+       "For *ginisa*, you use garlic, onion and often tomato."
       ],
       [
        "*Ata lilo*",
        "Nigeria",
-       "Yoruba cooks blend peppers, tomato and onion."
+       "Yoruba cooks blend peppers, tomato and onion for *ata lilo*."
       ],
       [
        "*Recaíto*",
        "Puerto Rico",
-       "It’s green and full of herbs, without tomato."
+       "*Recaíto* is green and full of herbs, and it has no tomato in it."
       ]
      ]
     },
@@ -2288,32 +2288,32 @@ ICA.addUnit({
       {
        "t": "Carrot chunks",
        "b": 0,
-       "why": "They need time to soften."
+       "why": "Carrot chunks need time to get soft."
       },
       {
        "t": "Frozen peas",
        "b": 1,
-       "why": "They’re ready in a few minutes."
+       "why": "Frozen peas are ready in a few minutes."
       },
       {
        "t": "Potato cubes",
        "b": 0,
-       "why": "A fork should slide in, and that takes a while."
+       "why": "Potatoes are done when a fork slides in, and that takes a while."
       },
       {
        "t": "Canned chickpeas",
        "b": 1,
-       "why": "They’re already cooked. They only need to get hot."
+       "why": "Canned chickpeas are already cooked, so they only need to get hot."
       },
       {
        "t": "Dry red lentils",
        "b": 0,
-       "why": "They have to cook until they’re soft."
+       "why": "Dry lentils have to cook until they’re soft, so they need an early start."
       },
       {
        "t": "Fresh spinach",
        "b": 1,
-       "why": "It wilts almost at once."
+       "why": "Fresh spinach wilts almost at once."
       }
      ]
     },
@@ -2326,19 +2326,19 @@ ICA.addUnit({
       {
        "t": "Take the pan off the heat, and cut everything first",
        "ok": true,
-       "why": "Hot oil shouldn’t wait alone, and a stir-fry leaves no time for cutting."
+       "why": "You shouldn’t leave hot oil alone, and you won’t have time to cut anything once the stir-fry starts."
       },
       {
        "t": "Put the vegetables in whole, and cut them in the pan",
-       "why": "They’d cook unevenly, and cutting in a hot pan is risky."
+       "why": "The big pieces would cook unevenly, and it’s risky to cut in a hot pan."
       },
       {
        "t": "Pour in the sauce so that the oil cools down",
-       "why": "Wet sauce in very hot oil spits at you."
+       "why": "The oil would spit at you if you poured wet sauce into it."
       },
       {
        "t": "Leave the oil on the flame while you cut",
-       "why": "Oil that nobody watches can overheat and catch fire."
+       "why": "If nobody watches the oil, it can overheat and catch fire."
       }
      ]
     },
@@ -2350,20 +2350,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Fry it on high heat, because heat kills germs",
-       "why": "The germ may have made a poison by now. Don’t count on heat to remove it."
+       "why": "The germ may have made a poison by now, and you can’t count on heat to remove it."
       },
       {
        "t": "Throw it away, and cool the next batch fast",
        "ok": true,
-       "why": "Seven warm hours gave the germ time to grow."
+       "why": "The rice was warm for seven hours, so the germ had time to grow."
       },
       {
        "t": "Rinse it with cold water, and then use it",
-       "why": "Rinsing doesn’t remove the poison."
+       "why": "You can’t rinse the poison off the rice."
       },
       {
        "t": "Put it in the fridge now, and eat it tomorrow",
-       "why": "Cooling it now can’t undo the warm hours."
+       "why": "The rice has already been warm for hours, and cooling it now can’t change that."
       }
      ]
     },
@@ -2375,19 +2375,19 @@ ICA.addUnit({
      "answer": 1500,
      "tol": 0,
      "unit": "ml",
-     "why": "1,000 ml ÷ 4 = 250 ml for one bowl. Then 250 × 6 = 1,500 ml.",
+     "why": "One bowl needs 1,000 ml ÷ 4 = 250 ml. For 6 bowls, that’s 250 × 6 = 1,500 ml.",
      "wrongs": [
       {
        "v": 1.5,
-       "why": "That’s right in liters. The question asks for milliliters: 1.5 × 1,000."
+       "why": "You have the right amount in liters. The question asks for milliliters, so multiply: 1.5 × 1,000."
       },
       {
        "v": 6000,
-       "why": "That gives every bowl a whole liter. One bowl needs 250 ml."
+       "why": "You gave every bowl a whole liter, but one bowl needs only 250 ml."
       },
       {
        "v": 1200,
-       "why": "You added 200 ml. Two more bowls need 2 × 250 = 500 ml more."
+       "why": "You added only 200 ml. Two more bowls need 2 × 250 = 500 ml more."
       }
      ],
      "hint2": "How much water is in one bowl?"
@@ -2733,22 +2733,22 @@ ICA.addUnit({
       [
        "Egg in a bean burger",
        "Holds it together",
-       "Without it, the burger may fall apart in the pan."
+       "Without the egg, the burger may fall apart in the pan."
       ],
       [
        "Lemon juice in a lentil soup",
        "Makes it bright",
-       "It’s the acid lever."
+       "Lemon juice is an acid, so it makes the soup taste brighter."
       ],
       [
        "Flour in a gravy",
        "Makes it thick",
-       "Starch swells in hot liquid."
+       "The starch in flour swells in hot liquid, and the gravy gets thick."
       ],
       [
        "Soy sauce in fried rice",
        "Brings salt and umami",
-       "A few drops season the whole pan."
+       "A few drops of soy sauce are enough to season the whole pan."
       ]
      ]
     },
@@ -2760,23 +2760,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Ask the guest what is safe, and plan the dish together",
-       "why": "It comes first, because the answer decides what you buy."
+       "why": "Ask first, because your guest’s answer decides what you buy."
       },
       {
        "t": "Read the labels of the noodles and the sauce",
-       "why": "Sesame can hide in sauces and oils."
+       "why": "Read the labels before you cook, because sesame can hide in sauces and oils."
       },
       {
        "t": "Wash the counter, the tools and your hands",
-       "why": "Old traces have to go before you start to cook."
+       "why": "Clean everything before you start to cook, so no old traces of sesame are left."
       },
       {
        "t": "Cook the sesame-free noodles, and cover the guest’s bowl",
-       "why": "It’s ready before any sesame comes out."
+       "why": "Your guest’s bowl is ready and covered before you take out any sesame."
       },
       {
        "t": "Put the seeds in a separate dish with its own spoon, for the others",
-       "why": "The sesame comes out last, and it stays away from the safe bowl."
+       "why": "The sesame comes out last, and it stays away from your guest’s bowl."
       }
      ]
     },
@@ -2788,11 +2788,11 @@ ICA.addUnit({
      "options": [
       {
        "t": "The cookie is safe, because vegan food has no milk",
-       "why": "No milk was added on purpose, but traces can get in."
+       "why": "Nobody added milk on purpose, but traces of it can still get in."
       },
       {
        "t": "The cookie was made in a kitchen without any milk",
-       "why": "The word “vegan” doesn’t say that."
+       "why": "The word “vegan” doesn’t tell you what else is made in that kitchen."
       },
       {
        "t": "No milk was added on purpose, but check the label",
@@ -2801,7 +2801,7 @@ ICA.addUnit({
       },
       {
        "t": "The cookie was baked, so any milk in it is harmless now",
-       "why": "Heat in ordinary cooking doesn’t remove an allergen."
+       "why": "Baking doesn’t remove an allergen, so traces of milk could still be harmful."
       }
      ]
     },
@@ -2818,17 +2818,17 @@ ICA.addUnit({
       {
        "t": "Stock cubes for soup",
        "b": 0,
-       "why": "Many are made with meat or bones."
+       "why": "Many stock cubes are made with meat or bones."
       },
       {
        "t": "Fish sauce",
        "b": 0,
-       "why": "It’s made from fish."
+       "why": "Fish sauce is made from fish, so a vegetarian doesn’t eat it."
       },
       {
        "t": "Canned chickpeas in water",
        "b": 1,
-       "why": "They’re chickpeas, water and maybe salt."
+       "why": "The can only has chickpeas, water and maybe salt in it."
       },
       {
        "t": "Jelly candy with gelatin",
@@ -2838,12 +2838,12 @@ ICA.addUnit({
       {
        "t": "Plain rice",
        "b": 1,
-       "why": "It’s only a grain."
+       "why": "Plain rice is only a grain, so there’s no need to check it."
       },
       {
        "t": "Fresh carrots",
        "b": 1,
-       "why": "Nothing is added to them."
+       "why": "Fresh carrots have nothing added to them."
       }
      ]
     },
@@ -2859,15 +2859,15 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 480,
-       "why": "That’s the total. Part of it is lemon juice."
+       "why": "480 ml is the total, but part of it is lemon juice."
       },
       {
        "v": 465,
-       "why": "You used one tablespoon of lemon juice. Two cups need two."
+       "why": "You used only one tablespoon of lemon juice, but two cups need two."
       },
       {
        "v": 225,
-       "why": "That’s the milk for one cup. You need two."
+       "why": "You found the milk for one cup, but you need two cups."
       }
      ],
      "hint2": "How much lemon juice do two cups need?"
@@ -2882,31 +2882,31 @@ ICA.addUnit({
       {
        "t": "I’ll ask them what they like to eat.",
        "flag": false,
-       "why": "Asking early is friendly and useful."
+       "why": "It’s friendly to ask early, and the answer will help you plan."
       },
       " ",
       {
        "t": "I’ll cook the sauce with white wine, because the alcohol cooks off.",
        "flag": true,
-       "why": "Alcoholic drinks aren’t halal. Use broth and a little lemon juice."
+       "why": "Alcoholic drinks aren’t halal, so leave the wine out. Use broth and a little lemon juice."
       },
       " ",
       {
        "t": "I’ll make a big pot of lentils with cumin.",
        "flag": false,
-       "why": "Lentils and spices are a lovely choice."
+       "why": "Lentils with spices are a lovely choice for your neighbor."
       },
       " ",
       {
        "t": "I’ll fry the onions in the pan where the bacon is, and pick the bacon out.",
        "flag": true,
-       "why": "The pork fat stays in the onions. Use a clean pan."
+       "why": "The fat from the bacon stays in the onions, even without the meat. Use a clean pan."
       },
       " ",
       {
        "t": "There’ll be fruit for dessert.",
        "flag": false,
-       "why": "Fresh fruit suits nearly every table."
+       "why": "Nearly everyone can eat fresh fruit."
       }
      ]
     },
@@ -3311,19 +3311,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Chicken stew cooked on Saturday evening",
-       "why": "Its 48 hours end this evening."
+       "why": "The stew’s 48 hours end this evening, so eat it first."
       },
       {
        "t": "Rice cooked at noon today",
-       "why": "It has until noon on Tuesday."
+       "why": "The rice has only 24 hours, so you have until noon on Tuesday."
       },
       {
        "t": "Beans cooked on Sunday evening",
-       "why": "They have until Tuesday evening."
+       "why": "The 48 hours for the beans end on Tuesday evening."
       },
       {
        "t": "Vegetable soup cooked this evening",
-       "why": "It has until Wednesday evening."
+       "why": "You’ve only just made the soup, so it keeps until Wednesday evening."
       }
      ]
     },
@@ -3336,22 +3336,22 @@ ICA.addUnit({
       [
        "Dry bread",
        "The crunch",
-       "Toast it for soup or salad."
+       "You can toast dry bread and put it in a soup or salad."
       ],
       [
        "Cold rice",
        "The base",
-       "It’s ideal for fried rice."
+       "Cold rice is ideal for making fried rice."
       ],
       [
        "Roasted carrots",
        "The body",
-       "Blend or mash them into a soup."
+       "You can blend or mash the carrots into a soup."
       ],
       [
        "Half a lemon",
        "The finish",
-       "A squeeze at the end makes everything brighter."
+       "If you squeeze some lemon on at the end, the whole dish tastes brighter."
       ]
      ]
     },
@@ -3367,16 +3367,16 @@ ICA.addUnit({
       },
       {
        "t": "Fried rice is too heavy for a Wednesday",
-       "why": "A dish has no right day of the week."
+       "why": "You can eat fried rice on any day of the week."
       },
       {
        "t": "Cabbage has to be cooked on the day you buy it",
-       "why": "The plan uses the same cabbage again on Wednesday."
+       "why": "The plan uses the same cabbage again on Wednesday, so it keeps for longer than a day."
       },
       {
        "t": "Rice has the shortest time limit",
        "ok": true,
-       "why": "It should be eaten within 24 hours."
+       "why": "Cooked rice should be eaten within 24 hours, so it can’t wait until Wednesday."
       }
      ]
     },
@@ -3393,32 +3393,32 @@ ICA.addUnit({
       {
        "t": "Lentils cooked yesterday, and in the fridge after one hour",
        "b": 0,
-       "why": "They’re inside 48 hours, and they were cooled in time."
+       "why": "The lentils were cooled in time, and their 48 hours aren’t over yet."
       },
       {
        "t": "Bread with one small green spot",
        "b": 1,
-       "why": "That’s mold, so the bread goes in the trash."
+       "why": "The green spot is mold, so the whole bread goes in the trash."
       },
       {
        "t": "Dry bread without any spots",
        "b": 0,
-       "why": "It’s only dry. Toast it."
+       "why": "The bread is only dry, so you can toast it."
       },
       {
        "t": "Meat stew that stood on the stove, turned off, all night",
        "b": 1,
-       "why": "The limit at room temperature is two hours."
+       "why": "Food shouldn’t stand at room temperature for more than two hours, and this stew stood there all night."
       },
       {
        "t": "Pumpkin roasted yesterday and chilled the same evening",
        "b": 0,
-       "why": "It’s well inside the time."
+       "why": "The pumpkin was chilled the same evening, and its 48 hours aren’t over yet."
       },
       {
        "t": "Rice cooked three days ago",
        "b": 1,
-       "why": "Rice should be eaten within 24 hours."
+       "why": "Rice should be eaten within 24 hours, so three days is too long."
       }
      ]
     },
@@ -3434,11 +3434,11 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 3,
-       "why": "That’s the number of cups that you freeze. Divide it by 1½."
+       "why": "You found the number of cups that you freeze. Divide it by 1½ to get the boxes."
       },
       {
        "v": 4,
-       "why": "That’s all 6 cups divided by 1½. Take away the two dinners first."
+       "why": "You divided all 6 cups by 1½. Take away the beans for the two dinners first."
       }
      ],
      "hint2": "How many cups are left after the two dinners?"
@@ -3453,31 +3453,31 @@ ICA.addUnit({
       {
        "t": "Tonight I’ll put the soup in the fridge in small boxes.",
        "flag": false,
-       "why": "Small boxes cool faster."
+       "why": "Soup cools faster in small boxes."
       },
       " ",
       {
        "t": "On Tuesday I’ll warm the soup until it’s pleasantly lukewarm.",
        "flag": true,
-       "why": "It has to steam all through."
+       "why": "Lukewarm isn’t hot enough. The soup has to steam all through."
       },
       " ",
       {
        "t": "I’ll freeze half of the beans tonight.",
        "flag": false,
-       "why": "Freezing early keeps them at their best."
+       "why": "The beans stay at their best if you freeze them early."
       },
       " ",
       {
        "t": "The rice from Friday is for Monday’s lunch.",
        "flag": true,
-       "why": "That’s three days. Rice should be eaten within 24 hours."
+       "why": "From Friday to Monday is three days, but rice should be eaten within 24 hours."
       },
       " ",
       {
        "t": "I’ll write the day on each box.",
        "flag": false,
-       "why": "The label is better than a guess."
+       "why": "With the day on the box, you don’t have to guess how old the food is."
       }
      ]
     },
@@ -3553,20 +3553,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Large bubbles that rise fast in every part of the pot",
-     "why": "That’s a full boil."
+     "why": "Large, fast bubbles in the whole pot mean a full boil."
     },
     {
      "t": "Small bubbles that only just break the surface",
      "ok": true,
-     "why": "This gentle heat is right for soups and stews."
+     "why": "At this gentle heat, soups and stews cook well."
     },
     {
      "t": "Still water with no steam above it",
-     "why": "That water is only warm."
+     "why": "Without steam or bubbles, the water is only warm."
     },
     {
      "t": "Oil that moves easily across a hot pan",
-     "why": "A simmer is about liquid like water or broth, not oil."
+     "why": "Only a liquid like water or broth can simmer. Oil in a pan is something else."
     }
    ]
   },
@@ -3579,19 +3579,19 @@ ICA.addUnit({
     {
      "t": "Its surface has to dry",
      "ok": true,
-     "why": "A wet surface stays near 100 °C."
+     "why": "While the surface is wet, it stays near 100 °C, and that isn’t hot enough for browning."
     },
     {
      "t": "It has to be covered with salt",
-     "why": "Salt adds taste, but food browns without it."
+     "why": "Salt adds taste, but food also browns without it."
     },
     {
      "t": "It has to reach 100 °C in the middle",
-     "why": "Browning happens on the outside. The middle can be much cooler."
+     "why": "Food browns on the outside, and the middle can be much cooler."
     },
     {
      "t": "It has to be cooked in water first",
-     "why": "Water keeps the food too cool to brown."
+     "why": "In water, food stays too cool to brown."
     }
    ]
   },
@@ -3603,20 +3603,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add more salt to make the fish firm",
-     "why": "Salt won’t stop the bubbles from breaking it."
+     "why": "The bubbles would still break the fish, with or without more salt."
     },
     {
      "t": "Turn the flame up so that it finishes sooner",
-     "why": "More bubbles would break it even more."
+     "why": "With more heat, there are more bubbles, and they’d break the fish even more."
     },
     {
      "t": "Lower the flame until the bubbles are small",
      "ok": true,
-     "why": "Gentle heat cooks the fish without throwing it around."
+     "why": "With small bubbles, the fish cooks gently and isn’t thrown around."
     },
     {
      "t": "Put a tight lid on and keep the flame high",
-     "why": "A lid keeps more heat in, so it would boil harder."
+     "why": "A lid keeps more heat in, so the soup would boil even harder."
     }
    ]
   },
@@ -3628,20 +3628,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cook them all at once, and stir without stopping",
-     "why": "A full pan traps steam, so they stew."
+     "why": "When the pan is full, the steam can’t escape, so the mushrooms stew."
     },
     {
      "t": "Add a cup of water at the start",
-     "why": "Water keeps them near 100 °C."
+     "why": "With water in the pan, the mushrooms stay near 100 °C and can’t brown."
     },
     {
      "t": "Put on the lid as soon as they go in",
-     "why": "The lid holds in the steam."
+     "why": "The lid keeps the steam in, so the mushrooms stay wet."
     },
     {
      "t": "Cook them in two batches, in one layer",
      "ok": true,
-     "why": "The steam escapes, and the surface can dry."
+     "why": "The steam can escape between the mushrooms, so their surface can dry and brown."
     }
    ]
   },
@@ -3653,20 +3653,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The dark color of the crust on both sides",
-     "why": "It shows only how hot the outside was."
+     "why": "A dark crust only shows how hot the outside was."
     },
     {
      "t": "How long it was in the pan",
-     "why": "Time helps, but thickness and heat change the result."
+     "why": "Time helps, but it also depends on how thick the burger is and how hot the pan was."
     },
     {
      "t": "The way it smells when you turn it",
-     "why": "The smell comes from the browned outside."
+     "why": "The smell comes from the browned outside, so it can’t tell you about the middle."
     },
     {
      "t": "Steam and no pink when you cut it open",
      "ok": true,
-     "why": "Several signs together are the UK advice for a kitchen without a thermometer."
+     "why": "If you have no thermometer, the UK advice is to look for several signs together."
     }
    ]
   },
@@ -3678,20 +3678,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Chickens in the two countries carry different germs",
-     "why": "The advice is about heat and time, not about different birds."
+     "why": "The advice is about heat and time. It doesn’t depend on where the chicken comes from."
     },
     {
      "t": "Lower heat for longer can kill germs as well as higher heat",
      "ok": true,
-     "why": "That’s why the UK number comes with a time."
+     "why": "The meat stays at 70 °C for 2 minutes, and that kills germs as well as a short time at 74 °C."
     },
     {
      "t": "One of the two numbers was printed by mistake",
-     "why": "Both are current official advice."
+     "why": "Both numbers are current official advice."
     },
     {
      "t": "Thermometers in the two countries measure different things",
-     "why": "Both measure the temperature in the middle of the meat."
+     "why": "In both countries, you measure the temperature in the middle of the meat."
     }
    ]
   },
@@ -3703,7 +3703,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Sesame oil",
-     "why": "Sesame oil is fat, with a strong smell."
+     "why": "Sesame oil is a fat with a strong smell."
     },
     {
      "t": "Fish sauce",
@@ -3716,7 +3716,7 @@ ICA.addUnit({
     },
     {
      "t": "Cinnamon",
-     "why": "Cinnamon is an aroma."
+     "why": "Cinnamon is there for its aroma."
     }
    ]
   },
@@ -3729,11 +3729,11 @@ ICA.addUnit({
     {
      "t": "A savory taste, found in foods like konbu and mushrooms",
      "ok": true,
-     "why": "Kikunae Ikeda described it in 1908."
+     "why": "Kikunae Ikeda described this savory taste in 1908."
     },
     {
      "t": "The burning feeling in your mouth after you eat chili",
-     "why": "That comes from capsaicin, and it isn’t a taste."
+     "why": "Capsaicin causes that burning feeling, and it isn’t a taste."
     },
     {
      "t": "A Japanese name for very salty food",
@@ -3741,7 +3741,7 @@ ICA.addUnit({
     },
     {
      "t": "The smell of spices in hot oil",
-     "why": "That’s aroma, which you notice with your nose."
+     "why": "The smell of spices is called aroma, and you notice it with your nose."
     }
    ]
   },
@@ -3753,20 +3753,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The sweet and salty tastes on your tongue",
-     "why": "Your tongue still notices these."
+     "why": "Your tongue still notices sweet and salty when you have a cold."
     },
     {
      "t": "The heat of the food in your mouth",
-     "why": "You can still feel warm and cold."
+     "why": "You can still feel whether food is warm or cold."
     },
     {
      "t": "The fat that makes food smooth",
-     "why": "You can still feel texture."
+     "why": "You can still feel whether food is smooth."
     },
     {
      "t": "The smells that travel from your mouth to your nose",
      "ok": true,
-     "why": "A blocked nose stops them, and they are a big part of flavor."
+     "why": "A blocked nose stops the smells, and they’re a big part of flavor."
     }
    ]
   },
@@ -3778,16 +3778,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "At the very start, with the cold oil",
-     "why": "An hour of cooking would drive its smell away."
+     "why": "The basil would lose its smell in an hour of cooking."
     },
     {
      "t": "In the last minute, or on the plate",
      "ok": true,
-     "why": "Its fresh smell stays in the food."
+     "why": "When basil goes in this late, its fresh smell stays in the food."
     },
     {
      "t": "Half an hour before the end",
-     "why": "That’s still long enough to lose most of the smell."
+     "why": "Half an hour is still long enough for basil to lose most of its smell."
     },
     {
      "t": "The day before, in the raw tomatoes",
@@ -3803,20 +3803,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Boiling made new salt out of the tomatoes",
-     "why": "Cooking can’t make salt."
+     "why": "Cooking can’t make salt, and tomatoes don’t turn into it."
     },
     {
      "t": "Your tongue gets used to salt when food is hot",
-     "why": "Then it would taste less salty, not more."
+     "why": "If you got used to the salt, the sauce would taste less salty, not more."
     },
     {
      "t": "Water left as steam, and all the salt stayed",
      "ok": true,
-     "why": "The same salt is now in less sauce."
+     "why": "There’s as much salt as before, but now it’s in less sauce."
     },
     {
      "t": "The pan gave some of its own salt to the sauce",
-     "why": "A clean pan has no salt to give."
+     "why": "A clean pan doesn’t give any salt to the sauce."
     }
    ]
   },
@@ -3829,19 +3829,19 @@ ICA.addUnit({
     {
      "t": "A glass of milk or soy milk",
      "ok": true,
-     "why": "Both reduced the burn more than water did."
+     "why": "In the study, both kinds of milk reduced the burn more than water did."
     },
     {
      "t": "A cup of very hot tea",
-     "why": "Heat adds to the burning feeling, and the study didn’t find that it helps."
+     "why": "Hot tea adds to the burning feeling, and the study didn’t find that it helps."
     },
     {
      "t": "Another glass of cold water",
-     "why": "Water worked less well than milk in the study."
+     "why": "In the study, water worked less well than milk."
     },
     {
      "t": "A spoon of the same chili sauce",
-     "why": "That adds more capsaicin."
+     "why": "Another spoon of chili sauce adds more capsaicin, so it burns even more."
     }
    ]
   },
@@ -3853,20 +3853,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Flat on the food, next to the blade",
-     "why": "The edge could reach them there."
+     "why": "The edge of the knife could reach the fingertips there."
     },
     {
      "t": "Tucked back, behind the knuckles",
      "ok": true,
-     "why": "The knuckles touch the blade, so the tips are safe."
+     "why": "The knuckles touch the side of the blade, so the fingertips are safe behind them."
     },
     {
      "t": "On top of the blade, pressing it down",
-     "why": "The guiding hand holds the food."
+     "why": "The guiding hand holds the food. It doesn’t press on the knife."
     },
     {
      "t": "Under the food, to lift it from the board",
-     "why": "The food should stay flat on the board."
+     "why": "The food should lie flat on the board, with no fingers under it."
     }
    ]
   },
@@ -3878,20 +3878,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It cooks faster as two halves",
-     "why": "That may be true, but it isn’t why cutting gets safer."
+     "why": "Two halves may cook faster, but that doesn’t make the cutting safer."
     },
     {
      "t": "It lets out the juice before you slice",
-     "why": "The juice doesn’t matter here."
+     "why": "It doesn’t matter for the cutting whether some juice runs out."
     },
     {
      "t": "It keeps the knife sharp for longer",
-     "why": "One cut makes no difference to the edge."
+     "why": "The knife doesn’t stay sharper because of one cut."
     },
     {
      "t": "It gives you a flat side that doesn’t roll",
      "ok": true,
-     "why": "Food that stays still is easier and safer to cut."
+     "why": "On its flat side, the vegetable stays still, so it’s easier and safer to cut."
     }
    ]
   },
@@ -3904,19 +3904,19 @@ ICA.addUnit({
     {
      "t": "Chop the parsley, and put it in a clean bowl",
      "ok": true,
-     "why": "It’s eaten raw, so it goes first on the clean board."
+     "why": "You eat the parsley raw, so cut it first, while the board is clean."
     },
     {
      "t": "Cut the fish, then wipe the board with a dry cloth",
-     "why": "A dry cloth leaves germs behind and picks some up."
+     "why": "A dry cloth leaves germs on the board, and it picks some up too."
     },
     {
      "t": "Cut both together to save time",
-     "why": "Raw fish juice would get on the parsley."
+     "why": "The juice of the raw fish would get on the parsley."
     },
     {
      "t": "Cut the fish, then turn the board over",
-     "why": "Juice can run under the board, and the knife is still dirty."
+     "why": "Fish juice can run under the board, and the knife is still dirty."
     }
    ]
   },
@@ -3928,20 +3928,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The knife was too short for an onion",
-     "why": "A short knife can dice an onion too."
+     "why": "You can dice an onion with a short knife too."
     },
     {
      "t": "The onion was too fresh",
-     "why": "Fresh onions hold together well."
+     "why": "A fresh onion holds together well."
     },
     {
      "t": "The root was cut off at the start",
      "ok": true,
-     "why": "The root holds the layers in place."
+     "why": "The root holds the layers in place. Without it, they fall apart."
     },
     {
      "t": "The board was on a damp towel",
-     "why": "That only keeps the board still."
+     "why": "The damp towel only keeps the board still."
     }
    ]
   },
@@ -3953,12 +3953,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Carry the pan to the sink",
-     "why": "Burning oil can spill on you and the floor."
+     "why": "The burning oil can spill on you and on the floor."
     },
     {
      "t": "Turn off the heat, and leave the pan where it is",
      "ok": true,
-     "why": "Without heat the fire has less to feed it, and nothing spills."
+     "why": "Without heat, the fire has less to feed it. And if the pan stays where it is, nothing spills."
     },
     {
      "t": "Throw a glass of water on it",
@@ -3966,7 +3966,7 @@ ICA.addUnit({
     },
     {
      "t": "Blow on it hard, like a candle",
-     "why": "Air feeds the fire and can spread it."
+     "why": "Your breath brings air to the fire and can spread it."
     }
    ]
   },
@@ -3978,20 +3978,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Chicken first, a rinse under cold water, then salad",
-     "why": "Cold water alone doesn’t clean a board well."
+     "why": "Cold water alone doesn’t get a board clean enough after raw chicken."
     },
     {
      "t": "Rinse the chicken, cut it, wipe the board, then cut the salad",
-     "why": "Rinsing splashes germs, and wiping isn’t enough."
+     "why": "Germs splash around when you rinse the chicken, and wiping the board isn’t enough."
     },
     {
      "t": "Salad on one side of the board, and chicken on the other",
-     "why": "Juice runs, and the knife touches both."
+     "why": "The juice runs across the board, and the knife touches both foods."
     },
     {
      "t": "Salad first, then chicken, then wash everything with soap",
      "ok": true,
-     "why": "The food that you eat raw never meets raw chicken."
+     "why": "The salad is already cut before the raw chicken touches the board."
     }
    ]
   },
@@ -4003,20 +4003,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Herbs that go on a plate for decoration",
-     "why": "They may look nice, but aromatics are cooked at the start."
+     "why": "Herbs on a plate may look nice, but aromatics are cooked at the start."
     },
     {
      "t": "Bottled smells that cooks add to a soup before serving",
-     "why": "Aromatics are ordinary foods, such as onion and ginger."
+     "why": "Aromatics don’t come in bottles. They’re ordinary foods, such as onion and ginger."
     },
     {
      "t": "Strong-smelling foods cooked in fat at the start",
      "ok": true,
-     "why": "Onion, garlic, ginger and spices are examples."
+     "why": "Onion, garlic, ginger and spices are often used this way."
     },
     {
      "t": "The brown spots at the bottom of a pan",
-     "why": "Those are what you lift when you deglaze."
+     "why": "You loosen those brown spots when you deglaze a pan."
     }
    ]
   },
@@ -4029,19 +4029,19 @@ ICA.addUnit({
     {
      "t": "Pour in a little liquid, and scrape up the brown bits",
      "ok": true,
-     "why": "They dissolve and flavor the sauce."
+     "why": "The brown bits dissolve in the liquid and give the sauce flavor."
     },
     {
      "t": "Heat it empty until the metal begins to shine",
-     "why": "That only makes the pan very hot."
+     "why": "An empty pan only gets very hot this way."
     },
     {
      "t": "Cover it with a lid so that nothing dries out",
-     "why": "That traps steam."
+     "why": "A lid only traps the steam in the pan."
     },
     {
      "t": "Rub it with oil after washing",
-     "why": "That’s a way to look after some metal pans."
+     "why": "Some metal pans need oil after washing, but that isn’t deglazing."
     }
    ]
   },
@@ -4053,20 +4053,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Kale, beans, potatoes",
-     "why": "The potatoes would be hard when the kale is already too soft."
+     "why": "The kale would be too soft while the potatoes were still hard."
     },
     {
      "t": "Everything at the same moment",
-     "why": "The kale would be gray before the potatoes were soft."
+     "why": "The kale would turn gray before the potatoes were soft."
     },
     {
      "t": "Beans at the start, kale next, and potatoes at the end",
-     "why": "The slow food has to come first, not last."
+     "why": "The slowest food goes in last here, but it has to come first."
     },
     {
      "t": "Potatoes, then kale and beans near the end",
      "ok": true,
-     "why": "The slow food gets the most time."
+     "why": "Potatoes need the longest, so they go in first."
     }
    ]
   },
@@ -4078,20 +4078,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Leave it in the rice cooker on the counter until morning",
-     "why": "It stays warm for hours, and germs can grow."
+     "why": "The rice would stay warm for hours, and germs could grow in it."
     },
     {
      "t": "Spread it out to cool, and chill it within about an hour",
      "ok": true,
-     "why": "Fast cooling gives the germs little time."
+     "why": "The rice cools fast this way, so germs have little time to grow."
     },
     {
      "t": "Put the lid on the hot pot, and leave it near an open window",
-     "why": "A closed pot cools slowly."
+     "why": "The rice cools too slowly in a closed pot, even near a window."
     },
     {
      "t": "Cook it for an extra hour so that it keeps longer",
-     "why": "The spores survive cooking."
+     "why": "The spores of the germ survive cooking, so an extra hour doesn’t help."
     }
    ]
   },
@@ -4104,19 +4104,19 @@ ICA.addUnit({
     {
      "t": "Quick-pickled onion and toasted seeds",
      "ok": true,
-     "why": "They bring something sour, something fresh and a crunch."
+     "why": "The onion is sour and fresh, and the seeds are crunchy. The bowl had none of that before."
     },
     {
      "t": "A second scoop of rice",
-     "why": "That adds more of the same soft food."
+     "why": "You’d only add more of the same soft food."
     },
     {
      "t": "Some mashed potato",
-     "why": "It’s soft and mild, like the rest."
+     "why": "Mashed potato is soft and mild, like the rest of the bowl."
     },
     {
      "t": "A few more white beans",
-     "why": "They don’t change the texture or the taste."
+     "why": "More white beans don’t change the texture or the taste."
     }
    ]
   },
@@ -4128,20 +4128,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Add the sauce at the beginning",
-     "why": "Then the food would be wet from the start."
+     "why": "With the sauce in the pan, the food would be wet from the start."
     },
     {
      "t": "Cover the pan with a lid",
-     "why": "A lid keeps the steam in."
+     "why": "A lid keeps the steam in, so the food would get even wetter."
     },
     {
      "t": "Cook it in two or three small batches",
      "ok": true,
-     "why": "Less food means that the steam can escape and the pan stays hot."
+     "why": "With less food in the pan, the steam can escape and the pan stays hot."
     },
     {
      "t": "Cut the vegetables into much bigger pieces",
-     "why": "Big pieces need longer and give off water the whole time."
+     "why": "Big pieces need more time, and they give off water all the while."
     }
    ]
   },
@@ -4153,20 +4153,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "What has the same color?",
-     "why": "Color doesn’t tell you what a food does."
+     "why": "The color of a food doesn’t tell you what it does in the dish."
     },
     {
      "t": "What costs about the same in my nearest shop?",
-     "why": "Price has nothing to do with how the dish works."
+     "why": "The price has nothing to do with how the dish works."
     },
     {
      "t": "What job does it do in the dish?",
      "ok": true,
-     "why": "Then you can look for something with the same job."
+     "why": "When you know what the ingredient does, you can look for another one that does the same."
     },
     {
      "t": "What does the most famous cook use?",
-     "why": "That may not suit your kitchen or your guest."
+     "why": "A famous cook’s choice may not suit your kitchen or your guest."
     }
    ]
   },
@@ -4179,19 +4179,19 @@ ICA.addUnit({
     {
      "t": "Meat and dairy",
      "ok": true,
-     "why": "They aren’t cooked or eaten together, and they have separate pots."
+     "why": "In a kosher kitchen, meat and dairy aren’t cooked or eaten together, and they have separate pots."
     },
     {
      "t": "Fruit and vegetables",
-     "why": "These are neutral, and they can go with either."
+     "why": "Fruit and vegetables are neutral, so they can go with meat or with dairy."
     },
     {
      "t": "Bread and salt",
-     "why": "There’s no rule that separates these two."
+     "why": "No kosher rule separates bread and salt."
     },
     {
      "t": "Rice and beans",
-     "why": "Both are plant foods."
+     "why": "Rice and beans both come from plants, so they can stay together."
     }
    ]
   },
@@ -4203,20 +4203,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Lemon juice",
-     "why": "It adds sourness, but it doesn’t hold anything together."
+     "why": "Lemon juice makes the burgers sour, but it doesn’t hold them together."
     },
     {
      "t": "Ground flaxseed mixed with water",
      "ok": true,
-     "why": "It turns into a thick gel that binds the burger."
+     "why": "Flaxseed and water turn into a thick gel, and it holds the burger together."
     },
     {
      "t": "An extra spoon or two of cooking oil",
-     "why": "Oil makes the burger richer and looser."
+     "why": "With more oil, the burger gets richer, but also looser."
     },
     {
      "t": "A pinch of yellow spice",
-     "why": "It copies the color, and not the job."
+     "why": "A yellow spice only gives the burger the color of egg."
     }
    ]
   },
@@ -4228,20 +4228,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The nut dish first, then the other with the same spoon",
-     "why": "The spoon carries traces of nuts."
+     "why": "There are traces of nuts on the spoon after the first dish."
     },
     {
      "t": "Both at once, with a clean space between the pans",
-     "why": "Drops, hands and spoons can cross a small space."
+     "why": "Nuts can still get across a small space with drops, hands or spoons."
     },
     {
      "t": "The nut dish first, then a quick rinse with cold water",
-     "why": "A quick rinse can leave traces."
+     "why": "Traces of nuts can still be there after a quick rinse."
     },
     {
      "t": "The nut-free dish first, with clean tools, and then cover it",
      "ok": true,
-     "why": "No nuts have come out yet, so there’s less to go wrong."
+     "why": "The nuts haven’t come out yet when you cook the first dish, so less can go wrong."
     }
    ]
   },
@@ -4253,7 +4253,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The beans, because they’re filling like meat",
-     "why": "Beans are plants."
+     "why": "Beans may be as filling as meat, but they’re plants."
     },
     {
      "t": "The herbs, because they were dried",
@@ -4262,11 +4262,11 @@ ICA.addUnit({
     {
      "t": "The stock cube, because it may contain meat",
      "ok": true,
-     "why": "Read the label, or use a vegetable one."
+     "why": "Many stock cubes contain meat. Read the label, or use a vegetable one."
     },
     {
      "t": "The vegetables, because they were frozen",
-     "why": "Freezing doesn’t change what they are."
+     "why": "Vegetables are still only vegetables after they’ve been frozen."
     }
    ]
   },
@@ -4278,20 +4278,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Fried tofu with soy sauce",
-     "why": "Tofu and soy sauce are both soy."
+     "why": "Tofu and soy sauce are both made from soy."
     },
     {
      "t": "Chickpea and pumpkin stew in coconut milk",
      "ok": true,
-     "why": "It’s all plants, and none of these foods is soy."
+     "why": "The stew is made only from plants, and none of these foods is soy."
     },
     {
      "t": "Chicken with lemon and herbs",
-     "why": "The vegan guest doesn’t eat chicken."
+     "why": "A vegan doesn’t eat chicken."
     },
     {
      "t": "Miso soup with mushrooms",
-     "why": "Miso is usually made from soybeans."
+     "why": "Miso is usually made from soybeans, so the guest with the allergy can’t eat it."
     }
    ]
   },
@@ -4304,19 +4304,19 @@ ICA.addUnit({
     {
      "t": "Check how long each food still has",
      "ok": true,
-     "why": "The food with the least time decides the first dinner."
+     "why": "You need to know which food has the least time left, because it becomes the first dinner."
     },
     {
      "t": "Look for a new recipe online",
-     "why": "A recipe comes later, when you know what has to go."
+     "why": "You can look for a recipe later, when you know what has to be eaten first."
     },
     {
      "t": "Buy fresh vegetables for the week",
-     "why": "Shopping comes last, when you know what’s missing."
+     "why": "Go shopping last, when you know what’s missing."
     },
     {
      "t": "Heat everything together in one pot",
-     "why": "Different foods need different care, and it may taste dull."
+     "why": "Different foods need different care, and the mix may taste dull."
     }
    ]
   },
@@ -4328,20 +4328,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "As soon as you wash the dishes the next morning",
-     "why": "A whole night at room temperature is too long."
+     "why": "The food would stand at room temperature all night, and that’s too long."
     },
     {
      "t": "Within five hours, if the kitchen is cool",
-     "why": "That’s more than the official limit."
+     "why": "Five hours is longer than the official limit, even in a cool kitchen."
     },
     {
      "t": "Only when it’s completely cold, however long that takes",
-     "why": "Large pots can take many hours. Use small, shallow boxes."
+     "why": "A large pot can take many hours to get cold. Use small, shallow boxes, so the food cools faster."
     },
     {
      "t": "Within two hours",
      "ok": true,
-     "why": "UK, US and WHO advice agree on this limit."
+     "why": "The UK, the US and the WHO all give this limit."
     }
    ]
   },
@@ -4353,20 +4353,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Soak it in water, and serve it plain",
-     "why": "That makes it soft, but it adds nothing to the meal."
+     "why": "The bread would get soft, but it wouldn’t add anything to the meal."
     },
     {
      "t": "Toast it, and toss the crisp pieces into a salad",
      "ok": true,
-     "why": "Dry bread makes good crunch, as in *fattoush*."
+     "why": "Dry bread gets nice and crunchy when you toast it. *Fattoush* is a salad made this way."
     },
     {
      "t": "Keep it in a closed plastic bag for another week",
-     "why": "It may get moldy, and it still has no job."
+     "why": "The bread may get moldy in the bag, and you still wouldn’t have a use for it."
     },
     {
      "t": "Boil it with the cucumber",
-     "why": "Both would turn to mush."
+     "why": "The bread and the cucumber would both turn to mush."
     }
    ]
   },
@@ -4378,20 +4378,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wednesday",
-     "why": "That’s only 24 hours."
+     "why": "Wednesday evening is only 24 hours later, so you’d have more time than that."
     },
     {
      "t": "Friday",
-     "why": "That’s 72 hours."
+     "why": "By Friday evening, 72 hours have passed."
     },
     {
      "t": "Thursday",
      "ok": true,
-     "why": "48 hours after Tuesday evening is Thursday evening."
+     "why": "The beans were cooked on Tuesday evening, and 48 hours later it’s Thursday evening."
     },
     {
      "t": "Saturday",
-     "why": "That’s four days, which is past the limit."
+     "why": "Saturday is four days later, so it’s past the limit."
     }
    ]
   },
@@ -4404,19 +4404,19 @@ ICA.addUnit({
     {
      "t": "Chill enough for Monday, and freeze the rest tonight",
      "ok": true,
-     "why": "Monday is inside 48 hours, and the freezer stops the clock for Thursday."
+     "why": "On Monday the beans are still inside the 48 hours. The ones for Thursday are safe in the freezer."
     },
     {
      "t": "Chill it all, and freeze what’s left on Thursday",
-     "why": "By Thursday it’s past the limit."
+     "why": "By Thursday, the beans are already past the limit, so it’s too late to freeze them."
     },
     {
      "t": "Leave the pot on the stove, and boil it every day",
-     "why": "Between boilings it stays warm for hours."
+     "why": "The pot would stay warm for hours each time after you boil it."
     },
     {
      "t": "Chill it all, and smell it on Thursday before you eat it",
-     "why": "Harmful germs often have no smell."
+     "why": "You often can’t smell harmful germs."
     }
    ]
   },
@@ -4428,7 +4428,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Cook all three dinners on Monday",
-     "why": "That adds more old boxes to the fridge."
+     "why": "You’d only have more old boxes in the fridge."
     },
     {
      "t": "Add another soft dish on Thursday",
@@ -4436,12 +4436,12 @@ ICA.addUnit({
     },
     {
      "t": "Buy more potatoes for the weekend too",
-     "why": "The plan has enough of them."
+     "why": "The plan already has enough potatoes in it."
     },
     {
      "t": "Give one dinner a crisp or fresh part",
      "ok": true,
-     "why": "Every dish is soft and mild, so contrast is missing."
+     "why": "All three dishes are soft and mild. Something crisp or fresh would give the plan some contrast."
     }
    ]
   }

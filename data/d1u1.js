@@ -138,48 +138,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l1-x1", after:3, type:"sort", q:"Sort each item by its main aim.", buckets:["Mainly art","Mainly decoration","Mainly design"], items:[
-      {t:"A sculpture in a park that shows a mother and child", b:0, why:"It expresses an idea and invites people to feel something. No one has to use it."},
-      {t:"A pattern of stars printed on wrapping paper", b:1, why:"It makes the paper pleasant. It has no message to understand."},
-      {t:"The labels on the buttons of an elevator", b:2, why:"People must find their floor quickly. You judge the labels by whether they can."},
-      {t:"A medicine label that shows the dose", b:2, why:"Its job is to help people take the right amount safely."},
-      {t:"A carved wooden frame around a mirror", b:1, why:"It makes the mirror look nicer, but it carries no message."},
-      {t:"A self-portrait painted in bright, angry colors", b:0, why:"It expresses the painter’s feelings. Each viewer may read it differently."}
+      {t:"A sculpture in a park that shows a mother and child", b:0, why:"The sculpture expresses an idea and invites people to feel something. Nobody has to use it for a task."},
+      {t:"A pattern of stars printed on wrapping paper", b:1, why:"The stars make the paper pleasant to look at. They don’t carry a message that somebody has to understand."},
+      {t:"The labels on the buttons of an elevator", b:2, why:"People in an elevator need to find their floor quickly. You judge the labels by whether they can do that."},
+      {t:"A medicine label that shows the dose", b:2, why:"The label has to help people take the right amount of medicine safely."},
+      {t:"A carved wooden frame around a mirror", b:1, why:"The carved frame makes the mirror look nicer, but it doesn’t carry a message."},
+      {t:"A self-portrait painted in bright, angry colors", b:0, why:"The portrait expresses the painter’s feelings, and each viewer may read it differently."}
     ]},
     {id:"d1u1-l1-x2", after:2, type:"mcq", q:"Which question best tells design apart from art?", options:[
       {t:"Was it made by hand or on a computer?", why:"Both art and design can be made either way."},
-      {t:"What is it for, and for whom?", ok:true, why:"Design has a job for particular people. Art mainly expresses an idea or feeling."},
-      {t:"Is it colorful?", why:"Color appears in art, decoration and design alike."},
-      {t:"Did it cost a lot of money to make and print?", why:"Cost says nothing about whether something is art or design."}
+      {t:"What is it for, and for whom?", ok:true, why:"Design has a job to do for particular people, so you ask what it’s for and who will use it. Art mainly expresses an idea or a feeling."},
+      {t:"Is it colorful?", why:"You’ll find color in art, in decoration and in design, so it doesn’t help you tell them apart."},
+      {t:"Did it cost a lot of money to make and print?", why:"Art and design can both be cheap or expensive, so the cost doesn’t tell you which one you’re looking at."}
     ]},
     {id:"d1u1-l1-x3", after:4, type:"mcq", q:"On the lantern festival poster, which part is the design work?", options:[
-      {t:"The drawing of the lanterns, because it took the most skill to make", why:"The drawing is art. It sets the mood, but someone else decides how it is used."},
-      {t:"The dotted border", why:"The border is decoration. It makes the poster feel festive."},
-      {t:"Deciding that the event name is biggest and the date comes next", ok:true, why:"Choosing what comes first, what is largest and where things go is design."},
-      {t:"The paper the poster is printed on", why:"Paper matters for printing, but it isn’t the part the lesson called design."}
+      {t:"The drawing of the lanterns, because it took the most skill to make", why:"The drawing is art. It sets the mood of the poster, but someone else decides how it’s used."},
+      {t:"The dotted border", why:"The dotted border is decoration. It makes the poster feel festive."},
+      {t:"Deciding that the event name is biggest and the date comes next", ok:true, why:"A designer chooses what people see first, what is largest and where everything goes."},
+      {t:"The paper the poster is printed on", why:"The paper matters for printing, but it isn’t the part that the lesson called design."}
     ]},
     {id:"d1u1-l1-x4", after:4, type:"mcq", q:"A wedding invitation has a beautiful pattern of leaves. The pattern runs behind the address and makes it hard to read. What should change?", options:[
-      {t:"Nothing, because on an invitation the decoration matters more than any of the details", why:"Guests still need to find the place. Decoration must not stop the design doing its job."},
-      {t:"Remove all decoration from the invitation", why:"That goes too far. The leaves can stay if they don’t cover the facts."},
-      {t:"Move the pattern or calm it behind the address, so guests can read where to go", ok:true, why:"Keep the mood, but let the facts read clearly. The job comes first."},
+      {t:"Nothing, because on an invitation the decoration matters more than any of the details", why:"Guests still need to find the place. If the decoration hides the address, the invitation can’t do its job."},
+      {t:"Remove all decoration from the invitation", why:"You don’t have to remove everything. The leaves can stay if they don’t cover the facts."},
+      {t:"Move the pattern or calm it behind the address, so guests can read where to go", ok:true, why:"The leaves can still set the mood, but guests have to be able to read the address. That matters most on an invitation."},
       {t:"Make the leaves bigger so people look at the card for longer", why:"A bigger pattern would make the address even harder to read."}
     ]},
     {id:"d1u1-l1-x5", after:7, type:"mcq", q:"Look at notices A and B in the part “Judged by the job”. Why does notice B work better?", options:[
-      {t:"It is plainer, and plain design is always better", why:"Plainness isn’t the reason. Notice B works because each choice helps people find the dog."},
+      {t:"It is plainer, and plain design is always better", why:"Notice B is plainer, but that isn’t why it works better. It works because each choice helps people find the dog."},
       {t:"It uses more colors", why:"Notice B doesn’t use more colors than notice A."},
-      {t:"Its subject, photo and phone number are large and quick to find", ok:true, why:"People passing by learn what it is about and whom to call in seconds."},
-      {t:"It has more words than notice A, so people learn more about the dog", why:"It has fewer words. Short facts are faster to read."}
+      {t:"Its subject, photo and phone number are large and quick to find", ok:true, why:"People passing by learn in seconds what the notice is about and whom to call."},
+      {t:"It has more words than notice A, so people learn more about the dog", why:"Notice B has fewer words than notice A. Short facts are faster to read."}
     ]},
     {id:"d1u1-l1-x6", after:7, type:"match", q:"Match each piece to the test that judges it best.", pairs:[
-      ["A road sign showing a sharp bend","Can drivers understand it in a second?","It must work fast, at speed."],
-      ["A painting in a gallery","What does it make viewers think and feel?","Art is judged by its effect and the artist’s vision."],
-      ["A painted pattern on a teacup","Does it look good and suit the cup?","Decoration is judged by how it looks in its place."],
-      ["A form for a library card","Can new members fill it in without help?","A form is design: its job is to be used."]
+      ["A road sign showing a sharp bend","Can drivers understand it in a second?","Drivers pass the sign at speed, so they have to understand it very quickly."],
+      ["A painting in a gallery","What does it make viewers think and feel?","People judge a painting by the effect it has on them and by the artist’s vision."],
+      ["A painted pattern on a teacup","Does it look good and suit the cup?","The pattern is decoration, so you judge it by how it looks on the cup."],
+      ["A form for a library card","Can new members fill it in without help?","A form is design, because people have to use it. A good one lets them fill it in without help."]
     ]},
     {id:"d1u1-l1-x7", after:7, type:"mcq", q:"Paulo says: “I can’t learn design. I can’t even draw a straight line.” What is the best answer, based on this lesson?", options:[
-      {t:"He should take drawing classes for a year before he starts", why:"He doesn’t need to wait. Drawing is useful, but it isn’t the main design skill."},
-      {t:"Most design is choosing and arranging for a job, and simple shapes are enough to plan", ok:true, why:"Design skills are looking, asking, trying and testing. Those can be learned step by step."},
-      {t:"Design needs a special talent, and people either have it from birth or they never will", why:"The lesson says the opposite. Design is a set of skills that anyone can practice."},
-      {t:"He should only design on a computer, where lines are straight", why:"Paper sketches are very useful, and they don’t need straight lines."}
+      {t:"He should take drawing classes for a year before he starts", why:"Paulo doesn’t need to wait a year. Drawing is useful, but it isn’t the main design skill."},
+      {t:"Most design is choosing and arranging for a job, and simple shapes are enough to plan", ok:true, why:"Designers look, ask, try things and test them. Paulo can learn all of that step by step."},
+      {t:"Design needs a special talent, and people either have it from birth or they never will", why:"The lesson says that design is a set of skills, and anyone can practice them."},
+      {t:"He should only design on a computer, where lines are straight", why:"Sketches on paper are very useful, and they don’t need straight lines."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -275,49 +275,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l2-x1", after:0, type:"mcq", q:"Which of these is visual communication but **not** mainly graphic design?", options:[
-      {t:"A photo of a mountain, taken on a walk and kept on a phone", ok:true, why:"It communicates by sight, but no one arranged type, images and space for a job."},
-      {t:"A poster for a concert, with a photo, a headline and the date", why:"Someone arranged the photo and type for a purpose. That is graphic design."},
-      {t:"A printed menu with sections and prices", why:"A menu is planned layout and information design."},
-      {t:"A label on a jar that shows the name, weight and ingredients", why:"Labels are designed so that shoppers find facts quickly."}
+      {t:"A photo of a mountain, taken on a walk and kept on a phone", ok:true, why:"The photo communicates by sight, but nobody arranged type, images and space for a purpose."},
+      {t:"A poster for a concert, with a photo, a headline and the date", why:"Someone arranged the photo, the headline and the date for a purpose, so the poster is graphic design."},
+      {t:"A printed menu with sections and prices", why:"Someone planned how to arrange the sections and prices so that guests can find them. This is layout and information design."},
+      {t:"A label on a jar that shows the name, weight and ingredients", why:"Someone designed the label so that shoppers can find the facts quickly."}
     ]},
     {id:"d1u1-l2-x2", after:1, type:"mcq", q:"What does the lesson say about the term “graphic design”?", options:[
-      {t:"It was invented when the first computers appeared", why:"Dwiggins is credited with using it in 1922, long before personal computers."},
-      {t:"It is often credited to W. A. Dwiggins in 1922, and became common later", ok:true, why:"That matches the lesson. The work itself is much older than the name."},
-      {t:"It is the only correct name; “communication design” is wrong", why:"Both terms are used. Many schools prefer communication design today."},
-      {t:"It means drawing pictures by hand, so it is the same thing as illustration", why:"Graphic design is about arranging type, images, color and space for a job. Illustration is one possible part."}
+      {t:"It was invented when the first computers appeared", why:"Dwiggins is credited with using the term in 1922, long before there were personal computers."},
+      {t:"It is often credited to W. A. Dwiggins in 1922, and became common later", ok:true, why:"Dwiggins is often credited with using the name in 1922, but people were doing this kind of work long before that."},
+      {t:"It is the only correct name; “communication design” is wrong", why:"People use both terms, and many schools prefer “communication design” today."},
+      {t:"It means drawing pictures by hand, so it is the same thing as illustration", why:"Graphic designers arrange type, images, color and space for a purpose. An illustration can be one part of that."}
     ]},
     {id:"d1u1-l2-x3", after:2, type:"match", q:"Match each piece to the kind of design work.", pairs:[
-      ["Arrows and signs in a hospital","Wayfinding","They help people find their way."],
-      ["A train schedule","Information design","It organizes facts so people can find what they need."],
-      ["The logo and colors of a small bakery","Identity and branding","They make the bakery recognizable."],
-      ["A four-page newsletter","Layout and publications","It arranges text and images across pages."],
-      ["A 10-second animated title for a video","Motion","It moves on screen."]
+      ["Arrows and signs in a hospital","Wayfinding","Arrows and signs help patients and visitors find their way through the hospital."],
+      ["A train schedule","Information design","A train schedule organizes a lot of facts so that people can find the one they need."],
+      ["The logo and colors of a small bakery","Identity and branding","The logo and colors help people recognize the bakery."],
+      ["A four-page newsletter","Layout and publications","A newsletter needs text and images arranged across several pages."],
+      ["A 10-second animated title for a video","Motion","The title moves on the screen, so it’s motion design."]
     ]},
     {id:"d1u1-l2-x4", after:3, type:"mcq", q:"In the tea house example, why do the menu and the outside sign need different designs?", options:[
-      {t:"Because each piece must use a different logo", why:"They should share the same identity. The difference is how long people look."},
-      {t:"Because a passer-by has seconds, while a customer at a table has minutes", ok:true, why:"The audience moment decides how much text and detail each piece can carry."},
-      {t:"Because signs are art and menus are decoration", why:"Both are design. They do different jobs."},
-      {t:"Because menus are always printed in color, while signs outside never can be", why:"There is no such rule. The difference is about the reader’s time and need."}
+      {t:"Because each piece must use a different logo", why:"The menu and the sign should share the same identity, including the logo. They differ because people look at them for different lengths of time."},
+      {t:"Because a passer-by has seconds, while a customer at a table has minutes", ok:true, why:"The time people have to look decides how much text and detail each piece can carry."},
+      {t:"Because signs are art and menus are decoration", why:"The menu and the sign are both design, but they have different jobs."},
+      {t:"Because menus are always printed in color, while signs outside never can be", why:"There’s no such rule. The two pieces differ because their readers have different needs and different amounts of time."}
     ]},
     {id:"d1u1-l2-x5", after:6, type:"mcq", q:"A sign at an airport shows only a symbol of a suitcase with a question mark. Some travelers don’t understand it. What is the best fix?", options:[
-      {t:"Remove the symbol and replace it with a long paragraph of text that explains the service", why:"A long paragraph is slow, and some travelers may not read that language."},
-      {t:"Add short words, such as “Lost luggage”, in the main languages travelers use", ok:true, why:"Symbols are learned. Adding words removes doubt and keeps the speed of the symbol."},
+      {t:"Remove the symbol and replace it with a long paragraph of text that explains the service", why:"A long paragraph takes time to read, and some travelers may not know that language."},
+      {t:"Add short words, such as “Lost luggage”, in the main languages travelers use", ok:true, why:"People have to learn what a symbol means. A few words remove the doubt, and travelers can still spot the symbol quickly."},
       {t:"Make the symbol bigger and more colorful", why:"A bigger symbol is easier to see, but it doesn’t become easier to understand."},
-      {t:"Keep it: anyone who doesn’t understand a symbol should ask staff", why:"Good design reduces the need to ask, especially for tired travelers."}
+      {t:"Keep it: anyone who doesn’t understand a symbol should ask staff", why:"Good design means fewer people need to ask. That helps tired travelers most of all."}
     ]},
     {id:"d1u1-l2-x6", after:6, type:"sort", q:"Which is usually the stronger choice for each situation?", buckets:["Words are enough","A symbol plus words"], items:[
-      {t:"A safety warning on a machine used by workers who speak several languages", b:1, why:"Safety matters and readers vary. A standard symbol plus words is safest."},
-      {t:"The opening paragraph of a short story", b:0, why:"It is meant to be read closely, in one language."},
-      {t:"A sign for the restrooms in a busy train station", b:1, why:"Travelers need it fast, in many languages."},
-      {t:"An email to a colleague about a meeting time", b:0, why:"The reader knows the language and has time to read."},
-      {t:"A label for the emergency exit", b:1, why:"It must work in a hurry, for everyone."},
-      {t:"A thank-you note to a friend", b:0, why:"It is personal and read slowly. Words do the job."}
+      {t:"A safety warning on a machine used by workers who speak several languages", b:1, why:"A mistake could hurt someone, and the workers don’t all read the same language. A standard symbol plus words is the safest choice."},
+      {t:"The opening paragraph of a short story", b:0, why:"People read a story closely and in one language, so a symbol wouldn’t add anything."},
+      {t:"A sign for the restrooms in a busy train station", b:1, why:"Travelers are in a hurry and speak many languages. A symbol helps them find the restrooms fast."},
+      {t:"An email to a colleague about a meeting time", b:0, why:"Your colleague knows the language and has time to read the email."},
+      {t:"A label for the emergency exit", b:1, why:"In an emergency, everyone has to understand the label in a hurry, whatever language they speak."},
+      {t:"A thank-you note to a friend", b:0, why:"A thank-you note is personal, and your friend will read it slowly, so words are enough."}
     ]},
     {id:"d1u1-l2-x7", after:6, type:"mcq", q:"Why is a symbol never fully “universal”?", options:[
-      {t:"Because people learn what symbols mean, and that learning differs between places", ok:true, why:"A red circle with a slash or a hand gesture has meaning only for people who learned it."},
-      {t:"Because symbols can only be printed in one color", why:"Color is not the reason. Meaning is learned."},
-      {t:"Because international standards ban the use of symbols on public signs in most countries", why:"The opposite: standards such as ISO 7010 define symbols for safety signs."},
-      {t:"Because symbols are always too small to read", why:"Size is a design choice. It doesn’t change what a symbol means."}
+      {t:"Because people learn what symbols mean, and that learning differs between places", ok:true, why:"A red circle with a slash or a hand gesture only means something to people who have learned it."},
+      {t:"Because symbols can only be printed in one color", why:"Symbols can have more than one color. They aren’t universal because people have to learn what they mean."},
+      {t:"Because international standards ban the use of symbols on public signs in most countries", why:"Standards don’t ban symbols. ISO 7010, for example, defines symbols for safety signs."},
+      {t:"Because symbols are always too small to read", why:"A designer can make a symbol any size, and that doesn’t change what it means."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -425,48 +425,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l3-x1", after:1, type:"mcq", q:"Which is the clearest purpose for a design?", options:[
-      {t:"“A poster about healthy eating for the school”", why:"It names a topic, not who will change or how."},
-      {t:"“After seeing this, students will choose water instead of soda at lunch.”", ok:true, why:"It names the people and one result you can check."},
-      {t:"“To make the school look nicer with some colorful posters about food and health”", why:"That is decoration. It doesn’t say what should change."},
-      {t:"“Healthy eating”", why:"That is only a topic."}
+      {t:"“A poster about healthy eating for the school”", why:"This line names a topic, but it doesn’t say who should change or how."},
+      {t:"“After seeing this, students will choose water instead of soda at lunch.”", ok:true, why:"The sentence names the people (students) and one result that you can check."},
+      {t:"“To make the school look nicer with some colorful posters about food and health”", why:"Making the school look nicer is decoration. The line doesn’t say what should change."},
+      {t:"“Healthy eating”", why:"“Healthy eating” is only a topic. It doesn’t say what the design should achieve."}
     ]},
     {id:"d1u1-l3-x2", after:1, type:"match", q:"Match each design to its main purpose.", pairs:[
-      ["A label that shows how to open a child-safe bottle","To instruct","People must do something correctly."],
-      ["A notice that the swimming pool is closed on Monday","To inform","People need to know a fact."],
-      ["A poster asking people to sign a petition for a new crossing","To persuade","It wants people to agree and act."],
-      ["The name and logo on the front of a store","To identify","It helps people recognize the store."]
+      ["A label that shows how to open a child-safe bottle","To instruct","The label shows people how to open the bottle correctly."],
+      ["A notice that the swimming pool is closed on Monday","To inform","Swimmers need to know one fact: the pool is closed on Monday."],
+      ["A poster asking people to sign a petition for a new crossing","To persuade","The poster wants people to agree with the idea and then sign."],
+      ["The name and logo on the front of a store","To identify","The name and logo help people recognize the store."]
     ]},
     {id:"d1u1-l3-x3", after:2, type:"mcq", q:"Kenji designs a poster for a community health day. His audience is mostly older adults. What is the best way to use that fact?", options:[
-      {t:"Leave out the website, because older adults don’t use the internet", why:"That is a stereotype. Many older adults use the internet every day."},
-      {t:"Treat it as a question to test, such as “Is the text large enough?”", ok:true, why:"Facts about an audience should lead to questions and testing, not fixed guesses."},
-      {t:"Ignore it, because good design is exactly the same for every audience everywhere", why:"Knowing the audience helps you check size, words and where the poster goes."},
-      {t:"Use only big pictures and no words at all", why:"Words are still needed for the date, place and time."}
+      {t:"Leave out the website, because older adults don’t use the internet", why:"This is a stereotype. Many older adults use the internet every day."},
+      {t:"Treat it as a question to test, such as “Is the text large enough?”", ok:true, why:"A fact about the audience gives you good questions to test. It shouldn’t turn into a fixed guess about what they can or can’t do."},
+      {t:"Ignore it, because good design is exactly the same for every audience everywhere", why:"If Kenji knows his audience, he can check the text size, the words and where the poster should go."},
+      {t:"Use only big pictures and no words at all", why:"People still need words to learn the date, the time and the place."}
     ]},
     {id:"d1u1-l3-x4", after:2, type:"sort", q:"Which questions describe the audience, and which describe the message?", buckets:["Audience","Message"], items:[
-      {t:"How long will people look at it?", b:0, why:"That is about the people and their moment."},
-      {t:"What is the one thing they must understand?", b:1, why:"That is the main message."},
+      {t:"How long will people look at it?", b:0, why:"How long people look depends on who they are and what they’re doing at that moment."},
+      {t:"What is the one thing they must understand?", b:1, why:"The one thing people must understand is your main message."},
       {t:"Which languages do they read?", b:0, why:"This is a fact about the people, so it describes the audience."},
-      {t:"What should they do next?", b:1, why:"The call to action is part of the message."},
-      {t:"Where will they see it: on a wall or on a phone?", b:0, why:"That is the audience’s situation."},
-      {t:"Which facts do they need: date, place, cost?", b:1, why:"The facts are part of what you say."}
+      {t:"What should they do next?", b:1, why:"What people should do next is the call to action, and that’s part of the message."},
+      {t:"Where will they see it: on a wall or on a phone?", b:0, why:"Where people see the design is part of their situation, so the question is about the audience."},
+      {t:"Which facts do they need: date, place, cost?", b:1, why:"The date, the place and the cost are part of what you say."}
     ]},
     {id:"d1u1-l3-x5", after:3, type:"mcq", q:"A flyer says: “Join our running club! Every Wednesday at 7 p.m. at Lakeside Park. Free. All levels.” What is missing?", options:[
-      {t:"A main message that says what the flyer is about", why:"“Join our running club” is a main message."},
-      {t:"The day, the time and the place of the meetings", why:"Both are given: Wednesday at 7 p.m., Lakeside Park."},
-      {t:"The cost", why:"“Free” gives the cost."},
-      {t:"How to take part: turn up, or sign up first?", ok:true, why:"People may not know whether to turn up or register first. That is the call to action."}
+      {t:"A main message that says what the flyer is about", why:"“Join our running club” is the main message, so that part is there."},
+      {t:"The day, the time and the place of the meetings", why:"The flyer gives the day, the time and the place: Wednesday at 7 p.m. at Lakeside Park."},
+      {t:"The cost", why:"The flyer says “Free”, so people know the cost."},
+      {t:"How to take part: turn up, or sign up first?", ok:true, why:"People may not know if they can just turn up or have to register first. The flyer needs a call to action that tells them."}
     ]},
     {id:"d1u1-l3-x6", after:4, type:"mcq", q:"Why did Rosa put “step-free entrance” on her concert flyer?", options:[
-      {t:"Some of her audience need to know about access before they come", ok:true, why:"It answers a real question for part of her audience."},
-      {t:"Because every flyer must list every fact about the building it is in", why:"A flyer can’t list everything. Rosa chose this fact for her audience."},
-      {t:"To fill empty space on the flyer", why:"Facts aren’t filler. She included it because it matters to some people."},
-      {t:"Because it is the main message", why:"The main message is the free concert and its date."}
+      {t:"Some of her audience need to know about access before they come", ok:true, why:"Some people need to know if they can get in before they decide to come. The words “step-free entrance” answer their question."},
+      {t:"Because every flyer must list every fact about the building it is in", why:"A flyer can’t list everything. Rosa chose this fact because her audience needs it."},
+      {t:"To fill empty space on the flyer", why:"Rosa didn’t add the fact to fill space. She included it because it matters to some people."},
+      {t:"Because it is the main message", why:"The main message of her flyer is the free concert and its date."}
     ]},
     {id:"d1u1-l3-x7", after:8, type:"order", q:"Put the parts of a flyer in order, from most important (biggest) to least important (smallest).", items:[
-      {t:"The main message: “Free bike repair”", why:"People must get this even if they read nothing else."},
-      {t:"When and where: “Sunday, May 18, 1–4 p.m., Northside Community Center”", why:"The facts people need to come."},
-      {t:"What to do: “Bring your bike. No sign-up needed.”", why:"The call to action follows the facts."},
-      {t:"Extras: “Donations of old bike parts welcome”", why:"This is a secondary request, so it is smallest and must not compete with the main message."}
+      {t:"The main message: “Free bike repair”", why:"People should get the main message even if they read nothing else."},
+      {t:"When and where: “Sunday, May 18, 1–4 p.m., Northside Community Center”", why:"People need the day, the time and the place to be able to come."},
+      {t:"What to do: “Bring your bike. No sign-up needed.”", why:"After the facts, the call to action tells people what to do."},
+      {t:"Extras: “Donations of old bike parts welcome”", why:"The request for old parts is less important, so it’s the smallest. It shouldn’t compete with the main message."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -573,48 +573,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l4-x1", after:1, type:"match", q:"Match each brief line to its part.", pairs:[
-      ["“One A4 poster and one square image, as PNG files”","Deliverables","It says what you hand over."],
-      ["“Must be ready by June 2; printed in black and white”","Constraints","These are limits on time and printing."],
-      ["“At least 40 people register”","Success","It says how you will know it worked."],
-      ["“After seeing this, parents will register their children for swimming lessons”","Purpose","It names the people and the result."]
+      ["“One A4 poster and one square image, as PNG files”","Deliverables","This line lists what the designer has to hand over."],
+      ["“Must be ready by June 2; printed in black and white”","Constraints","The date limits your time, and black and white limits how you can print."],
+      ["“At least 40 people register”","Success","If you count the people who register, you’ll know whether the design worked."],
+      ["“After seeing this, parents will register their children for swimming lessons”","Purpose","This line names the people (parents) and the result you want."]
     ]},
     {id:"d1u1-l4-x2", after:1, type:"mcq", q:"What is a deliverable?", options:[
-      {t:"The exact thing you hand over: its format, size, file type and number", ok:true, why:"For example, “one A5 flyer as a PDF and one square PNG”."},
+      {t:"The exact thing you hand over: its format, size, file type and number", ok:true, why:"“One A5 flyer as a PDF and one square PNG” is an example of deliverables."},
       {t:"The person who delivers printed flyers to stores and libraries around town", why:"In a brief, a deliverable is the finished design file or object, not a person."},
-      {t:"The main message of the design", why:"That is the message part of the brief."},
-      {t:"The deadline", why:"The deadline is a constraint."}
+      {t:"The main message of the design", why:"The main message belongs to the message part of the brief."},
+      {t:"The deadline", why:"A deadline limits your time, so it’s a constraint."}
     ]},
     {id:"d1u1-l4-x3", after:2, type:"mcq", q:"The seed swap flyer will be printed on a black-and-white printer. Which design choice does this constraint lead to?", options:[
-      {t:"Use red for the date so it stands out", why:"Red will print as gray. The date might disappear."},
-      {t:"Plan strong dark-and-light contrast; don’t let color carry meaning", ok:true, why:"In black and white, only lightness differences survive."},
-      {t:"Use a photo with many soft colors as the background behind all the text", why:"In black and white, a busy gray background makes text hard to read."},
-      {t:"Ignore the constraint and design in full color anyway", why:"Then the printed flyer won’t look like the design."}
+      {t:"Use red for the date so it stands out", why:"Red prints as gray on this printer, so the date might disappear."},
+      {t:"Plan strong dark-and-light contrast; don’t let color carry meaning", ok:true, why:"A black-and-white printer turns every color into a shade of gray, so people can only see differences in lightness."},
+      {t:"Use a photo with many soft colors as the background behind all the text", why:"The photo turns into a busy gray background in black and white, and that makes the text hard to read."},
+      {t:"Ignore the constraint and design in full color anyway", why:"If you ignore the constraint, the printed flyer won’t look like your design."}
     ]},
     {id:"d1u1-l4-x4", after:3, type:"mcq", q:"A client says: “Make it modern and eye-catching.” What is the most useful question to ask?", options:[
-      {t:"“Which font do you think looks the most modern?”", why:"That jumps to style before you know the job."},
-      {t:"“Do you want it in color?”", why:"Useful later, but it doesn’t tell you who should look or why."},
-      {t:"“Who should notice it, where, and what should they do next?”", ok:true, why:"It turns a vague style word into a purpose and an audience."},
-      {t:"“Can you send me some designs you don’t like, so I avoid them?”", why:"That can help a little later, but it doesn’t clarify the job."}
+      {t:"“Which font do you think looks the most modern?”", why:"A question about fonts jumps to style before you know what the design has to do."},
+      {t:"“Do you want it in color?”", why:"You’ll need to know this later, but it doesn’t tell you who should look or why."},
+      {t:"“Who should notice it, where, and what should they do next?”", ok:true, why:"“Eye-catching” is vague. This question turns it into a purpose and an audience."},
+      {t:"“Can you send me some designs you don’t like, so I avoid them?”", why:"Those designs may help a little later, but they don’t tell you what the job is."}
     ]},
     {id:"d1u1-l4-x5", after:3, type:"sort", q:"Is each item a question to ask the client, or something to decide yourself as the designer?", buckets:["Ask the client","Decide yourself"], items:[
       {t:"When do you need it?", b:0, why:"Only the client knows the deadline."},
-      {t:"Which typeface works best for the headline?", b:1, why:"That is a design decision, guided by the brief."},
-      {t:"Will it be printed or posted online?", b:0, why:"That is a deliverable the client must confirm."},
-      {t:"How large should the headline be compared with the details?", b:1, why:"That is design work, based on the purpose and audience."},
-      {t:"Who gives the final approval?", b:0, why:"The client decides who approves."},
-      {t:"Where should the photo go on the page?", b:1, why:"Layout is the designer’s job."}
+      {t:"Which typeface works best for the headline?", b:1, why:"The designer chooses the typeface, with the brief as a guide."},
+      {t:"Will it be printed or posted online?", b:0, why:"The client has to confirm what you’ll deliver, and print and online need different files."},
+      {t:"How large should the headline be compared with the details?", b:1, why:"Sizes are the designer’s decision, based on the purpose and the audience."},
+      {t:"Who gives the final approval?", b:0, why:"The client decides who gives the final approval, so you have to ask."},
+      {t:"Where should the photo go on the page?", b:1, why:"Where things go on the page is a layout question, and the designer decides that."}
     ]},
     {id:"d1u1-l4-x6", after:8, type:"mcq", q:"A brief asks for a very big logo, lots of white space and all 24 class times on one poster. What is the best response?", options:[
-      {t:"Do all three as well as you can, and hope the crowded poster still works for people", why:"They can’t all fit well. The result would be crowded."},
-      {t:"Name the conflict and suggest putting the class times online", ok:true, why:"Naming the conflict early lets the client choose what matters most."},
-      {t:"Leave out the logo without asking", why:"Don’t change the brief on your own. Agree on changes with the client."},
-      {t:"Make the class times so small that they fit anywhere", why:"Tiny text that nobody can read doesn’t do its job."}
+      {t:"Do all three as well as you can, and hope the crowded poster still works for people", why:"The three things can’t all fit well on one poster, so it would end up crowded."},
+      {t:"Name the conflict and suggest putting the class times online", ok:true, why:"If you name the conflict early, the client can choose what matters most."},
+      {t:"Leave out the logo without asking", why:"Don’t change the brief on your own. Talk to the client first and agree on the change."},
+      {t:"Make the class times so small that they fit anywhere", why:"Nobody can use the class times if the text is too small to read."}
     ]},
     {id:"d1u1-l4-x7", after:8, type:"mcq", q:"Which line would make a good “Success” part of a brief for a club’s recruitment poster?", options:[
-      {t:"“The poster looks beautiful.”", why:"That is a matter of taste. It doesn’t say whether the poster did its job."},
-      {t:"“The club president likes it a lot.”", why:"Approval is a different part of the brief."},
-      {t:"“At least 10 new people come to the open evening on October 3.”", ok:true, why:"It is linked to the purpose, and you can check it."},
-      {t:"“It uses the club colors, the club logo and the new club slogan.”", why:"That describes content and constraints, not success."}
+      {t:"“The poster looks beautiful.”", why:"Beauty is a matter of taste. This line doesn’t say whether the poster brought in new people."},
+      {t:"“The club president likes it a lot.”", why:"The president’s opinion belongs to the approval part of the brief."},
+      {t:"“At least 10 new people come to the open evening on October 3.”", ok:true, why:"The line fits the purpose of the poster, and you can check it by counting the new people."},
+      {t:"“It uses the club colors, the club logo and the new club slogan.”", why:"This line describes content and constraints. It doesn’t say how you’ll know that the poster worked."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -738,47 +738,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l5-x1", after:0, type:"order", q:"Put the steps of the design loop in order, starting from a new brief.", items:[
-      {t:"Research", why:"Understand the brief, the audience and the place first."},
-      {t:"Sketch", why:"Try many ideas quickly."},
-      {t:"Make", why:"Build the strongest idea properly."},
-      {t:"Test", why:"Show it to real people."},
-      {t:"Revise", why:"Fix what the test showed, then loop again."}
+      {t:"Research", why:"You need to understand the brief, the audience and the place before you start to draw."},
+      {t:"Sketch", why:"Sketching lets you try many ideas quickly."},
+      {t:"Make", why:"Now you build the strongest idea properly."},
+      {t:"Test", why:"Once you’ve made something, you show it to real people."},
+      {t:"Revise", why:"You fix what the test showed, and then you go around the loop again."}
     ]},
     {id:"d1u1-l5-x2", after:1, type:"mcq", q:"In the Double Diamond, what happens in each diamond?", options:[
-      {t:"You choose one idea at the start and then decorate it", why:"Each diamond starts by opening out to many possibilities."},
-      {t:"You first open out to many possibilities, then narrow to one choice", ok:true, why:"Discover then Define; Develop then Deliver."},
-      {t:"You work alone in the first diamond and with a client only in the second one", why:"The model is about exploring and narrowing, not about who you work with."},
-      {t:"You design two different products, one in each diamond", why:"The first diamond finds the right problem; the second finds the right solution."}
+      {t:"You choose one idea at the start and then decorate it", why:"You don’t choose at the start. Each diamond begins by opening out to many possibilities."},
+      {t:"You first open out to many possibilities, then narrow to one choice", ok:true, why:"You open out in Discover and narrow in Define. Then you open out again in Develop and narrow in Deliver."},
+      {t:"You work alone in the first diamond and with a client only in the second one", why:"The model describes how you explore and then narrow. It doesn’t say who you work with."},
+      {t:"You design two different products, one in each diamond", why:"You work on one challenge in both diamonds. The first helps you find the right problem, and the second helps you find the right solution."}
     ]},
     {id:"d1u1-l5-x3", after:1, type:"match", q:"Match each Double Diamond stage to what happens in it.", pairs:[
-      ["Discover","Research what people need and question the challenge","It opens out the first diamond."],
-      ["Define","Make sense of the findings and write a clear brief","It narrows to the right problem."],
-      ["Develop","Create and test several possible solutions","It opens out the second diamond."],
-      ["Deliver","Choose the solution that works and finish it","It narrows to one solution."]
+      ["Discover","Research what people need and question the challenge","Your research opens out the first diamond."],
+      ["Define","Make sense of the findings and write a clear brief","Writing a clear brief narrows all your findings down to the right problem."],
+      ["Develop","Create and test several possible solutions","Trying several solutions opens out the second diamond."],
+      ["Deliver","Choose the solution that works and finish it","Choosing the one that works narrows the second diamond to one solution."]
     ]},
     {id:"d1u1-l5-x4", after:3, type:"mcq", q:"Why is testing your own design on yourself not enough?", options:[
-      {t:"You already know what it says, so you find everything easily", ok:true, why:"A stranger shows you what people really notice in a few seconds."},
-      {t:"Designers are not allowed to look at their own work during a test", why:"There is no such rule. Self-checks help, but they can’t replace a fresh viewer."},
+      {t:"You already know what it says, so you find everything easily", ok:true, why:"You already know where everything is. A stranger shows you what people really notice in a few seconds."},
+      {t:"Designers are not allowed to look at their own work during a test", why:"There’s no such rule. It helps to check your own work, but you still need someone who sees it for the first time."},
       {t:"Your screen is always brighter than other people’s screens", why:"Screens differ, but that isn’t the main reason."},
-      {t:"A test only counts if at least twenty people take part in it", why:"Two or three people catch most big problems."}
+      {t:"A test only counts if at least twenty people take part in it", why:"You don’t need twenty people. Two or three can catch most of the big problems."}
     ]},
     {id:"d1u1-l5-x5", after:3, type:"mcq", q:"You run a five-second test. The person says: “It had a big orange flower… I don’t know what it was for.” What does this tell you?", options:[
-      {t:"The test failed, so you should test with someone else", why:"The test worked. It showed you a real problem."},
-      {t:"The flower is louder than the main message", ok:true, why:"People remembered the decoration, not the message, so the message needs more weight."},
-      {t:"Your design needs more flowers so it looks friendlier", why:"More decoration would make the message even harder to find."},
-      {t:"The person didn’t look carefully enough, so ignore what they said", why:"Real viewers look for a few seconds. Design for that, not for careful readers."}
+      {t:"The test failed, so you should test with someone else", why:"The test worked, because it showed you a real problem."},
+      {t:"The flower is louder than the main message", ok:true, why:"This person remembered the decoration but not the message, so the message needs more weight."},
+      {t:"Your design needs more flowers so it looks friendlier", why:"Even more flowers would make the message harder to find."},
+      {t:"The person didn’t look carefully enough, so ignore what they said", why:"Real viewers only look for a few seconds, so you have to design for them and not for careful readers."}
     ]},
     {id:"d1u1-l5-x6", after:4, type:"mcq", q:"After a test, Lucía finds three problems. What should she do first?", options:[
-      {t:"Fix all three at once to save time", why:"Then she won’t know which change helped."},
-      {t:"Start a completely new design from the beginning", why:"Usually not needed. Fixing the biggest problem may be enough."},
-      {t:"Fix the biggest problem first, after saving the old version", ok:true, why:"One change at a time, with versions kept, shows what works."},
-      {t:"Ask the testers to explain exactly how she should fix each of the problems", why:"Testers show problems. Fixing them is the designer’s job."}
+      {t:"Fix all three at once to save time", why:"If Lucía fixes all three at once, she won’t know which change helped."},
+      {t:"Start a completely new design from the beginning", why:"Lucía probably doesn’t need to start over. Fixing the biggest problem may be enough."},
+      {t:"Fix the biggest problem first, after saving the old version", ok:true, why:"When Lucía changes one thing at a time and keeps the old versions, she can see what works."},
+      {t:"Ask the testers to explain exactly how she should fix each of the problems", why:"Testers can show Lucía where the problems are, but it’s the designer’s job to fix them."}
     ]},
     {id:"d1u1-l5-x7", after:7, type:"mcq", q:"In the example, what did Tomás’s first test show?", options:[
-      {t:"People liked the colors", why:"The test was about what people remembered, not what they liked."},
-      {t:"The photo was winning attention, while “free” and the date were missed", ok:true, why:"All three remembered the toaster; one remembered “free”; none remembered the date."},
-      {t:"The poster was too small for the supermarket bulletin board", why:"Size wasn’t the problem the test found."},
-      {t:"The poster needed many more objects, so he added a long list of everything the volunteers can fix", why:"He did show three objects, but the main fix was making “free” and the date stronger."}
+      {t:"People liked the colors", why:"Tomás tested what people remembered. He didn’t ask what they liked."},
+      {t:"The photo was winning attention, while “free” and the date were missed", ok:true, why:"All three people remembered the toaster. Only one remembered “free”, and nobody remembered the date."},
+      {t:"The poster was too small for the supermarket bulletin board", why:"The test didn’t show any problem with the size of the poster."},
+      {t:"The poster needed many more objects, so he added a long list of everything the volunteers can fix", why:"Tomás did show three objects, but his main fix was to make “free” and the date stronger."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -920,53 +920,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l6-x1", after:0, type:"mcq", q:"Why do designers make many quick sketches instead of one careful drawing?", options:[
-      {t:"Because clients pay more for many sketches", why:"Thumbnails are usually not shown to clients at all."},
-      {t:"Because the first idea is rarely the best one", ok:true, why:"Sketches are a thinking tool. Many cheap ideas give you something to choose from."},
-      {t:"Because careful drawing is not allowed in design", why:"Careful drawing is fine later. It just isn’t the best way to explore."},
-      {t:"Because computers can’t make sketches", why:"Some people sketch digitally. The point is speed and quantity, not the tool."}
+      {t:"Because clients pay more for many sketches", why:"Designers usually don’t show thumbnails to clients at all."},
+      {t:"Because the first idea is rarely the best one", ok:true, why:"Sketches help you think. When you have many quick ideas, you have something to choose from."},
+      {t:"Because careful drawing is not allowed in design", why:"Careful drawing is fine later, but it’s too slow for exploring ideas."},
+      {t:"Because computers can’t make sketches", why:"Some people do sketch digitally. What matters is that you make many sketches quickly."}
     ]},
     {id:"d1u1-l6-x2", after:1, type:"match", q:"Match each sketch mark to what it shows.", pairs:[
-      ["A box with an X through it","A picture or photo","It shows the size and place of an image."],
-      ["A thick zigzag","A headline","It shows big, important words."],
-      ["Several thin lines","Body text","They show a block of smaller text."],
-      ["A rounded box","A button","It shows something to tap or click."]
+      ["A box with an X through it","A picture or photo","The box shows how big an image is and where it goes."],
+      ["A thick zigzag","A headline","A thick zigzag stands for big, important words."],
+      ["Several thin lines","Body text","Several thin lines together stand for a block of smaller text."],
+      ["A rounded box","A button","A rounded box stands for something people can tap or click."]
     ]},
     {id:"d1u1-l6-x3", after:2, type:"order", q:"Put the three stages of drawing a design in order.", items:[
-      {t:"Thumbnails: many tiny, fast sketches for yourself", why:"They come first, to explore many ideas."},
-      {t:"Roughs: larger, cleaner versions of the best ideas", why:"They test sizes and positions of the chosen ideas."},
-      {t:"Comps: close to the final design, shown for approval", why:"They come last, before the finished piece."}
+      {t:"Thumbnails: many tiny, fast sketches for yourself", why:"Thumbnails come first, because they let you explore many ideas."},
+      {t:"Roughs: larger, cleaner versions of the best ideas", why:"With roughs, you test the sizes and positions in the ideas you’ve chosen."},
+      {t:"Comps: close to the final design, shown for approval", why:"Comps come last, just before the finished piece."}
     ]},
     {id:"d1u1-l6-x4", after:2, type:"mcq", q:"According to *Graphic Design and Print Production Fundamentals*, who are thumbnails mainly for?", options:[
       {t:"The client, so they can choose their favorite idea", why:"The textbook says thumbnails are not meant to be shown to clients."},
-      {t:"The designer, to explore and sort ideas", ok:true, why:"They are a private thinking tool. Comps are for clients."},
-      {t:"The printer, to check the sizes of the paper before the job is printed", why:"Printers need final files, not thumbnails."},
+      {t:"The designer, to explore and sort ideas", ok:true, why:"Thumbnails are a private tool that helps the designer think. Clients see the comps."},
+      {t:"The printer, to check the sizes of the paper before the job is printed", why:"A printer needs the final files, so thumbnails wouldn’t help there."},
       {t:"The audience, as an early preview", why:"The audience sees only the finished design."}
     ]},
     {id:"d1u1-l6-x5", after:3, type:"mcq", q:"Look at the six night market thumbnails in the part “Six ways to vary an idea”. Which statement is true?", options:[
-      {t:"They are all the same layout with small changes in the text", why:"Each one changes a big thing: the picture size, the background, the position of the headline."},
-      {t:"Each one changes one big thing", ok:true, why:"Changing one big thing each time gives you ideas that really differ."},
-      {t:"They are finished designs ready to print", why:"They are thumbnails: rough, small and quick."},
-      {t:"The one with three pictures is best because it has the most content", why:"More content isn’t better. The lesson notes it feels crowded."}
+      {t:"They are all the same layout with small changes in the text", why:"Each thumbnail changes something big, such as the picture size, the background or the position of the headline."},
+      {t:"Each one changes one big thing", ok:true, why:"If you change one big thing each time, you get ideas that really differ from each other."},
+      {t:"They are finished designs ready to print", why:"These are thumbnails, so they’re rough, small and quick."},
+      {t:"The one with three pictures is best because it has the most content", why:"More content doesn’t make it better. The lesson says that this one feels crowded."}
     ]},
     {id:"d1u1-l6-x6", after:4, type:"sort", q:"Which habits help when you think you can’t draw, and which get in the way?", buckets:["Helps","Gets in the way"], items:[
-      {t:"Drawing all six empty frames before filling any of them", b:0, why:"Empty frames make it easy to start."},
-      {t:"Erasing every line that isn’t perfect", b:1, why:"It slows you down. Thumbnails are allowed to be messy."},
-      {t:"Using a thick marker", b:0, why:"It stops you from adding detail."},
-      {t:"Shading the pictures so they look real", b:1, why:"Detail wastes time at the thumbnail stage."},
-      {t:"Writing a word label instead of drawing a hard object", b:0, why:"Words are often clearer and faster."},
-      {t:"Spending ten minutes on the first thumbnail", b:1, why:"Aim for about one minute each."}
+      {t:"Drawing all six empty frames before filling any of them", b:0, why:"Once the empty frames are on the paper, it’s easy to start."},
+      {t:"Erasing every line that isn’t perfect", b:1, why:"Erasing slows you down, and thumbnails are allowed to be messy."},
+      {t:"Using a thick marker", b:0, why:"You can’t draw small details with a thick marker, so you focus on the big shapes."},
+      {t:"Shading the pictures so they look real", b:1, why:"At the thumbnail stage, you’d lose time on details that you don’t need yet."},
+      {t:"Writing a word label instead of drawing a hard object", b:0, why:"A word is often clearer than a drawing, and it’s faster to write."},
+      {t:"Spending ten minutes on the first thumbnail", b:1, why:"Ten minutes is too long. Try to spend about one minute on each thumbnail."}
     ]},
     {id:"d1u1-l6-x7", after:7, type:"mcq", q:"In a drawing app such as ibisPaint X, what is a layer?", options:[
-      {t:"A paid upgrade that removes ads", why:"That is a purchase, not a layer."},
-      {t:"A sheet you can draw on, hide or show by itself", ok:true, why:"Layers stack like clear plastic sheets."},
-      {t:"The paper size of the canvas you choose when you start", why:"That is the canvas size."},
-      {t:"A brush that draws thick lines", why:"Brushes are tools. Layers hold what you draw."}
+      {t:"A paid upgrade that removes ads", why:"An upgrade that removes ads is something you buy. You can’t draw on it."},
+      {t:"A sheet you can draw on, hide or show by itself", ok:true, why:"Imagine clear plastic sheets in a stack. You can draw on one, hide it or show it without changing the others."},
+      {t:"The paper size of the canvas you choose when you start", why:"The size you choose at the start is the canvas size."},
+      {t:"A brush that draws thick lines", why:"A brush is a tool that you draw with. A layer holds what you’ve drawn."}
     ]},
     {id:"d1u1-l6-x8", after:12, type:"mcq", q:"Wei’s digital rough looks different from his sketch: the real headline is longer and pushes everything down. What should he do?", options:[
-      {t:"Start again with new thumbnails, because the sketch was wrong", why:"The sketch did its job. This is a normal adjustment."},
-      {t:"Adjust sizes so the order still matches the sketch", ok:true, why:"Roughs exist to find and fix exactly this kind of problem."},
-      {t:"Cut words from the event name so it fits the shape he drew", why:"Changing facts to fit a sketch puts the layout above the message."},
-      {t:"Ignore it and add color and fonts now, because they will fix the problem", why:"Colors and fonts won’t fix a space problem."}
+      {t:"Start again with new thumbnails, because the sketch was wrong", why:"Wei’s sketch wasn’t wrong. It’s normal to adjust things when the real text goes in."},
+      {t:"Adjust sizes so the order still matches the sketch", ok:true, why:"Roughs help you find problems like this one. Wei can fix it now and keep the order he planned."},
+      {t:"Cut words from the event name so it fits the shape he drew", why:"The event name is a fact that people need. Wei should change the layout to fit the name."},
+      {t:"Ignore it and add color and fonts now, because they will fix the problem", why:"The headline needs more room, and colors and fonts won’t change that."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1077,53 +1077,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l7-x1", after:1, type:"order", q:"Put the three steps of critique in the order this track uses.", items:[
-      {t:"Describe what you see", why:"Start by looking, without opinions."},
-      {t:"Analyze how the parts work together", why:"Then explain what is seen first and why."},
-      {t:"Judge whether it does its job, and suggest", why:"Judgment comes last, based on the first two steps."}
+      {t:"Describe what you see", why:"Start by looking at the design, and keep your opinions for later."},
+      {t:"Analyze how the parts work together", why:"Next, explain what people see first and why."},
+      {t:"Judge whether it does its job, and suggest", why:"Your judgment comes last, because it builds on the first two steps."}
     ]},
     {id:"d1u1-l7-x2", after:2, type:"sort", q:"Is each comment a description or an opinion?", buckets:["Description","Opinion"], items:[
       {t:"“The photo fills the top half of the page.”", b:0, why:"Anyone can see and check this."},
-      {t:"“The colors are ugly.”", b:1, why:"That is a judgment of taste, with no reason."},
-      {t:"“There are three different fonts.”", b:0, why:"It can be counted."},
-      {t:"“It looks cheap.”", b:1, why:"This is an opinion. It needs analysis to become useful."},
-      {t:"“The phone number is at the bottom, in small type.”", b:0, why:"It states position and size."},
-      {t:"“The title is too small.”", b:1, why:"“Too” makes it a judgment. Describe its size first."}
+      {t:"“The colors are ugly.”", b:1, why:"“Ugly” is a judgment of taste, and the comment doesn’t give a reason."},
+      {t:"“There are three different fonts.”", b:0, why:"Anyone can count the fonts and check this."},
+      {t:"“It looks cheap.”", b:1, why:"Someone else might not find it cheap at all. The comment needs analysis before the designer can use it."},
+      {t:"“The phone number is at the bottom, in small type.”", b:0, why:"The comment says where the number is and how big it is, and anyone can check that."},
+      {t:"“The title is too small.”", b:1, why:"The word “too” makes this a judgment. For a description, you’d say how big the title is."}
     ]},
     {id:"d1u1-l7-x3", after:2, type:"mcq", q:"Which sentence is analysis, not description?", options:[
-      {t:"“The headline is red and in capital letters.”", why:"That only describes what is there."},
-      {t:"“Because the photo is the largest thing, my eye goes there before the headline.”", ok:true, why:"It explains how the parts work together, using “because”."},
-      {t:"“There is a map in the bottom left corner.”", why:"That describes a position."},
-      {t:"“This is the worst poster I have seen in a very, very long time, and I see a lot of them.”", why:"That is a judgment, and an unhelpful one."}
+      {t:"“The headline is red and in capital letters.”", why:"The sentence only describes what is there."},
+      {t:"“Because the photo is the largest thing, my eye goes there before the headline.”", ok:true, why:"The sentence explains with “because” how the photo and the headline work together."},
+      {t:"“There is a map in the bottom left corner.”", why:"The sentence only describes where the map is."},
+      {t:"“This is the worst poster I have seen in a very, very long time, and I see a lot of them.”", why:"The sentence is a judgment, and it doesn’t help the designer."}
     ]},
     {id:"d1u1-l7-x4", after:3, type:"mcq", q:"What makes a judgment fair in a design critique?", options:[
-      {t:"It matches what most people in the room like", why:"Popular taste isn’t the test. The brief is."},
-      {t:"It is linked to the brief and the audience, with reasons", ok:true, why:"Then even someone with different taste can agree with it."},
-      {t:"It is short, so the designer isn’t hurt", why:"Length isn’t the point. Reasons and kindness are."},
-      {t:"It is made by the most experienced designer present, who has the last word", why:"Experience helps, but a judgment still needs reasons linked to the brief."}
+      {t:"It matches what most people in the room like", why:"What’s popular in the room doesn’t decide it. You have to check the design against the brief."},
+      {t:"It is linked to the brief and the audience, with reasons", ok:true, why:"If you give reasons from the brief, even someone with different taste can agree with you."},
+      {t:"It is short, so the designer isn’t hurt", why:"A judgment isn’t fair just because it’s short. It needs reasons, and you should say it kindly."},
+      {t:"It is made by the most experienced designer present, who has the last word", why:"Experience helps, but even an expert needs reasons that are linked to the brief."}
     ]},
     {id:"d1u1-l7-x5", after:5, type:"mcq", q:"In the critique of poster C, what was the main problem the judgment found?", options:[
-      {t:"The speech bubbles are too playful for the event", why:"The critique said the bubbles work: they show the idea and feel friendly."},
-      {t:"The place is small and light, so people may not find where to go", ok:true, why:"People can’t come without the place. That links the problem to the poster’s job."},
-      {t:"The headline should be in a different color, ideally a darker shade of blue", why:"The critique didn’t mention the headline color."},
-      {t:"The poster has too much empty space", why:"Empty space wasn’t raised as a problem."}
+      {t:"The speech bubbles are too playful for the event", why:"The critique said the speech bubbles work. They show the idea and feel friendly."},
+      {t:"The place is small and light, so people may not find where to go", ok:true, why:"People can’t come if they don’t know the place. The judgment links the problem to the poster’s job."},
+      {t:"The headline should be in a different color, ideally a darker shade of blue", why:"The critique didn’t say anything about the color of the headline."},
+      {t:"The poster has too much empty space", why:"The critique didn’t say that the empty space was a problem."}
     ]},
     {id:"d1u1-l7-x6", after:3, type:"match", q:"Match each sentence starter to its step.", pairs:[
-      ["“At the top, I see…”","Describe","It reports what is visible."],
-      ["“My eye goes first to… because…”","Analyze","It explains how the design works."],
-      ["“For new members, this works because…”","Judge","It decides against the audience and purpose."],
-      ["“Could you try…?”","Suggest (part of judging)","It offers a change as a question."]
+      ["“At the top, I see…”","Describe","With these words, you say what you can see."],
+      ["“My eye goes first to… because…”","Analyze","With these words, you explain how the design works and why."],
+      ["“For new members, this works because…”","Judge","With these words, you say whether the design works for its audience and purpose."],
+      ["“Could you try…?”","Suggest (part of judging)","With these words, you offer a change as a question."]
     ]},
     {id:"d1u1-l7-x7", after:11, type:"mcq", q:"Sione gets critique: “I didn’t understand what the event was.” What is his best response?", options:[
-      {t:"Explain the event in detail so the person understands it", why:"The poster has to explain itself. His explaining shows the poster didn’t."},
-      {t:"Write it down, ask what they saw first, and thank them", ok:true, why:"Listening and asking questions turn critique into useful information."},
-      {t:"Tell them they didn’t look carefully enough at the small text at the bottom", why:"Real viewers don’t look carefully. Design for them."},
-      {t:"Change everything the same day", why:"He should decide calmly, against the brief, what to change first."}
+      {t:"Explain the event in detail so the person understands it", why:"A poster has to work without Sione next to it. If he has to explain the event, the poster isn’t clear enough yet."},
+      {t:"Write it down, ask what they saw first, and thank them", ok:true, why:"When Sione listens and asks questions, he learns what he can improve."},
+      {t:"Tell them they didn’t look carefully enough at the small text at the bottom", why:"Most people don’t look carefully at a poster, so Sione has to design for them."},
+      {t:"Change everything the same day", why:"Sione should take his time, compare the comment with the brief and decide what to change first."}
     ]},
     {id:"d1u1-l7-x8", after:11, type:"mcq", q:"Why are suggestions often given as questions, such as “Could the date be bigger?”", options:[
-      {t:"Because the decision then stays with the designer", ok:true, why:"The designer can check the idea against the brief and choose."},
-      {t:"Because the person giving critique isn’t sure about anything they say", why:"It is not about doubt. It keeps the conversation open."},
-      {t:"Because orders are against the rules of design schools", why:"There are no such rules. Questions simply work better."},
-      {t:"Because a question doesn’t need a reason behind it, so it is quicker to say", why:"A good suggestion still comes from a reason in the analysis."}
+      {t:"Because the decision then stays with the designer", ok:true, why:"The designer can check the idea against the brief and then decide."},
+      {t:"Because the person giving critique isn’t sure about anything they say", why:"People can be sure of their point and still ask a question, because it keeps the conversation open."},
+      {t:"Because orders are against the rules of design schools", why:"Design schools don’t have rules like that. Questions just work better."},
+      {t:"Because a question doesn’t need a reason behind it, so it is quicker to say", why:"A good suggestion still needs a reason, and it comes from your analysis."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1245,54 +1245,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l8-x1", after:1, type:"sort", q:"Is each design choice honest or misleading?", buckets:["Honest","Misleading"], items:[
-      {t:"“Free entry” with “donations welcome” in the same size underneath", b:0, why:"The request is clear and doesn’t hide a cost."},
-      {t:"“50% OFF” in huge text, and “on selected items, today only” in tiny text", b:1, why:"The conditions are hidden by size."},
-      {t:"A real photo of the room, edited only to fix the light", b:0, why:"Fixing light doesn’t change the facts."},
-      {t:"A bright “Accept all” button and a gray, small “Choose settings” link", b:1, why:"A dark pattern: it pushes one choice."},
-      {t:"“Only 3 places left!” on a class that still has 20 places", b:1, why:"False scarcity misleads people."},
-      {t:"A chart with the axis starting at zero", b:0, why:"It shows changes at their real size."}
+      {t:"“Free entry” with “donations welcome” in the same size underneath", b:0, why:"People can read the request clearly, and it doesn’t hide a cost."},
+      {t:"“50% OFF” in huge text, and “on selected items, today only” in tiny text", b:1, why:"The tiny text hides the conditions, so people expect a bigger sale than they get."},
+      {t:"A real photo of the room, edited only to fix the light", b:0, why:"Better light doesn’t change the facts about the room."},
+      {t:"A bright “Accept all” button and a gray, small “Choose settings” link", b:1, why:"The bright button pushes people toward one choice, and the small gray link is easy to miss. This is called a dark pattern."},
+      {t:"“Only 3 places left!” on a class that still has 20 places", b:1, why:"There are still 20 places, so the message puts false pressure on people. This is called false scarcity."},
+      {t:"A chart with the axis starting at zero", b:0, why:"When the axis starts at zero, people see the changes at their real size."}
     ]},
     {id:"d1u1-l8-x2", after:2, type:"mcq", q:"Why does designing for people with disabilities often help everyone?", options:[
-      {t:"Because most people have a disability", why:"The WHO estimate is about 1 in 6, not most people. The benefits reach others too."},
-      {t:"Because clear text also helps in sun, at a distance or when tired", ok:true, why:"Many limits are temporary or situational, so accessible design helps many more people."},
-      {t:"Because accessible designs are always cheaper to print", why:"Cost isn’t the reason."},
-      {t:"Because laws in every country say that each design, printed or digital, must be accessible", why:"Laws vary by country and type of design. The lesson’s point is about who benefits."}
+      {t:"Because most people have a disability", why:"The WHO estimate is about 1 in 6 people, so it isn’t most people. But the benefits reach others too."},
+      {t:"Because clear text also helps in sun, at a distance or when tired", ok:true, why:"Many people have a limit only for a while or only in some situations. Accessible design helps them too."},
+      {t:"Because accessible designs are always cheaper to print", why:"Accessible designs aren’t always cheaper, and cost isn’t the reason they help everyone."},
+      {t:"Because laws in every country say that each design, printed or digital, must be accessible", why:"Laws are different in each country and for each type of design. The lesson is about who benefits."}
     ]},
     {id:"d1u1-l8-x3", after:3, type:"mcq", q:"What minimum contrast ratio does WCAG 2.2 ask for normal-size text?", options:[
-      {t:"2:1", why:"That is too low. Even large text needs at least 3:1."},
-      {t:"3:1", why:"That is the minimum for large text, not normal text."},
-      {t:"4.5:1", ok:true, why:"Success criterion 1.4.3 asks for at least 4.5:1 for normal text."},
-      {t:"21:1", why:"That is the maximum possible (black on white), not the minimum."}
+      {t:"2:1", why:"A ratio of 2:1 is too low. Even large text needs at least 3:1."},
+      {t:"3:1", why:"3:1 is the minimum for large text. Normal text needs more contrast."},
+      {t:"4.5:1", ok:true, why:"WCAG success criterion 1.4.3 asks for at least 4.5:1 for normal text."},
+      {t:"21:1", why:"21:1 is the highest contrast possible (black on white). The minimum is much lower."}
     ]},
     {id:"d1u1-l8-x4", after:3, type:"mcq", q:"A bus map shows the fast lines in red and the slow lines in green, with no other difference. What is the main problem?", options:[
-      {t:"Red and green are not modern colors", why:"Fashion isn’t the problem."},
-      {t:"Color alone carries the meaning, and many people can’t tell red from green", ok:true, why:"Add line patterns, labels or symbols so the meaning doesn’t depend on color."},
-      {t:"Maps should always be printed only in black and white so that everyone sees the same thing", why:"Color is fine as long as it isn’t the only way to show the meaning."},
+      {t:"Red and green are not modern colors", why:"It doesn’t matter whether the colors are modern. Think about who can read the map."},
+      {t:"Color alone carries the meaning, and many people can’t tell red from green", ok:true, why:"Many people can’t tell the two lines apart. Add line patterns, labels or symbols so the meaning doesn’t depend on color."},
+      {t:"Maps should always be printed only in black and white so that everyone sees the same thing", why:"Maps can be in color, as long as color isn’t the only way to show the meaning."},
       {t:"There are too few colors", why:"More colors wouldn’t fix the problem."}
     ]},
     {id:"d1u1-l8-x5", after:3, type:"match", q:"Match each check to the problem it catches.", pairs:[
-      ["Contrast","Pale text that almost disappears on its background","Low lightness difference makes text hard to read."],
-      ["Don’t use color alone","Open and full days shown only by green and red dots","The meaning is lost for people who see colors differently."],
-      ["Size and words","Long, small text on a poster read from across a room","Viewing distance needs larger, shorter text."],
-      ["Text for images","An online flyer where the date appears only inside a picture","Screen readers can’t read text inside an image without alt text."]
+      ["Contrast","Pale text that almost disappears on its background","When the text is almost as light as its background, it’s hard to read."],
+      ["Don’t use color alone","Open and full days shown only by green and red dots","People who see colors differently can’t tell the open days from the full days."],
+      ["Size and words","Long, small text on a poster read from across a room","When people read from far away, the text has to be larger and shorter."],
+      ["Text for images","An online flyer where the date appears only inside a picture","A screen reader can’t read a date inside a picture unless the image has alt text."]
     ]},
     {id:"d1u1-l8-x6", after:6, type:"mcq", q:"On poster E, why is “Last chance! Only today!” a problem?", options:[
-      {t:"It is printed in bold", why:"Bold isn’t the problem. The message is false."},
-      {t:"The class happens every Sunday, so the urgency is false", ok:true, why:"False urgency is a way of misleading people."},
-      {t:"Posters shouldn’t use exclamation marks", why:"There’s no such rule. The issue is honesty."},
-      {t:"It is too short to read, so it should be a full paragraph about the history of the class", why:"Length isn’t the issue."}
+      {t:"It is printed in bold", why:"The bold type isn’t the problem. The message isn’t true."},
+      {t:"The class happens every Sunday, so the urgency is false", ok:true, why:"There’s another class next Sunday, so nobody really has to hurry. False urgency misleads people."},
+      {t:"Posters shouldn’t use exclamation marks", why:"There’s no rule against exclamation marks. The problem is that the message isn’t honest."},
+      {t:"It is too short to read, so it should be a full paragraph about the history of the class", why:"The length isn’t the problem. A short message is fine if it’s true."}
     ]},
     {id:"d1u1-l8-x7", after:11, type:"mcq", q:"Why can white text never pass the contrast check on a bright yellow background like #F2C200?", options:[
-      {t:"Because yellow and white are both very light", ok:true, why:"Contrast is about lightness. Dark text on yellow works well."},
-      {t:"Because yellow is a warm color and white is a cool one", why:"Warm and cool aren’t what the ratio measures."},
-      {t:"Because the checker doesn’t work with yellow", why:"The checker works with any color."},
-      {t:"Because WCAG has a special rule that bans yellow backgrounds on all websites", why:"There is no such rule. Yellow works with dark text."}
+      {t:"Because yellow and white are both very light", ok:true, why:"Contrast compares how light two colors are, and yellow and white are both very light. Dark text on yellow works well."},
+      {t:"Because yellow is a warm color and white is a cool one", why:"The contrast ratio doesn’t measure whether a color is warm or cool."},
+      {t:"Because the checker doesn’t work with yellow", why:"The checker works with any color, yellow too."},
+      {t:"Because WCAG has a special rule that bans yellow backgrounds on all websites", why:"WCAG has no rule like that. A yellow background works well with dark text."}
     ]},
     {id:"d1u1-l8-x8", after:7, type:"mcq", q:"A city is making a poster for a new swimming program for adults. Which choice of people to show fits the lesson best?", options:[
-      {t:"Young, athletic swimmers, because they look attractive", why:"It tells many adults that the program isn’t for them."},
-      {t:"Adults of different ages, bodies and backgrounds", ok:true, why:"It shows the real range of people the program is for."},
-      {t:"No people at all, only water", why:"That avoids the problem, but it misses the chance to show adults like them that they are welcome."},
-      {t:"Famous athletes from television and sports advertising campaigns", why:"It suggests the program is for experts, and may need permission to use their images."}
+      {t:"Young, athletic swimmers, because they look attractive", why:"Many adults would look at these swimmers and think that the program isn’t for them."},
+      {t:"Adults of different ages, bodies and backgrounds", ok:true, why:"With these people on the poster, more adults can see that the program is for them."},
+      {t:"No people at all, only water", why:"With only water, nobody is left out. But the poster misses the chance to show people like them, so adults can see that they’re welcome."},
+      {t:"Famous athletes from television and sports advertising campaigns", why:"Famous athletes suggest that the program is for experts. The city may also need permission to use their images."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1417,60 +1417,60 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l9-x1", after:0, type:"mcq", q:"Which statement about copyright is true in most countries?", options:[
-      {t:"A work is protected only after it is registered with the government", why:"Under the Berne Convention, protection is automatic. Registration is optional where it exists."},
-      {t:"A work is protected as soon as it is made, with or without a © notice", ok:true, why:"That is the Berne Convention rule, explained by WIPO."},
-      {t:"Ideas are protected, but their expression is free for everyone to copy and reuse", why:"The reverse: expression is protected, ideas are not."},
-      {t:"Copyright ends when the creator dies", why:"For most works, it lasts at least 50 years after death in Berne countries, often 70."}
+      {t:"A work is protected only after it is registered with the government", why:"Under the Berne Convention, protection is automatic. Some countries offer registration, but it’s optional."},
+      {t:"A work is protected as soon as it is made, with or without a © notice", ok:true, why:"This rule comes from the Berne Convention, and WIPO explains it."},
+      {t:"Ideas are protected, but their expression is free for everyone to copy and reuse", why:"It’s the other way around. Copyright protects the expression, and everyone is free to use the idea."},
+      {t:"Copyright ends when the creator dies", why:"Copyright lasts longer than that. In Berne countries, most works are protected for at least 50 years after the creator’s death, and often for 70."}
     ]},
     {id:"d1u1-l9-x2", after:1, type:"match", q:"Match each Creative Commons condition to its meaning.", pairs:[
-      ["BY","Give credit to the creator","It is part of all six CC licenses."],
-      ["SA","Share adaptations under the same license","ShareAlike keeps adapted versions open."],
-      ["NC","No uses mainly aimed at money","NonCommercial rules out commercial use."],
-      ["ND","No changes or adaptations","NoDerivatives: use it as it is."]
+      ["BY","Give credit to the creator","BY is part of all six CC licenses, so you always have to give credit."],
+      ["SA","Share adaptations under the same license","SA stands for ShareAlike. If you adapt the work, your version has to stay as open as the original."],
+      ["NC","No uses mainly aimed at money","NC stands for NonCommercial, so you can’t use the work commercially."],
+      ["ND","No changes or adaptations","ND stands for NoDerivatives. You can share the work, but only as it is."]
     ]},
     {id:"d1u1-l9-x3", after:2, type:"mcq", q:"You find an image on a blog. You can’t tell who made it or what license it has. What does the flowchart say?", options:[
-      {t:"Use it, but write “source unknown” under it", why:"That doesn’t give you permission. An unknown source fails every question."},
-      {t:"Use it if your flyer is for a free event", why:"Free events still need permission to use someone else’s work."},
-      {t:"Don’t use it; find another image or make your own", ok:true, why:"Without a known owner or license, you can’t answer any question with yes."},
-      {t:"Use it after changing its colors, so it is different enough to count as a new image", why:"Changing it makes a derivative work. That still needs permission."}
+      {t:"Use it, but write “source unknown” under it", why:"Writing “source unknown” doesn’t give you permission. If you don’t know the source, you can’t answer yes to any question in the flowchart."},
+      {t:"Use it if your flyer is for a free event", why:"You need permission to use someone else’s work, even if your event is free."},
+      {t:"Don’t use it; find another image or make your own", ok:true, why:"If you don’t know the owner or the license, you can’t answer yes to any question in the flowchart."},
+      {t:"Use it after changing its colors, so it is different enough to count as a new image", why:"If you change the image, you make a derivative work, and you still need permission for that."}
     ]},
     {id:"d1u1-l9-x4", after:3, type:"order", q:"Put the four parts of a TASL credit line in order.", items:[
-      {t:"Title", why:"T stands for the title: the name of the work, if it has one."},
-      {t:"Author", why:"A stands for the author: who made it."},
-      {t:"Source", why:"S stands for the source: where you found the work."},
-      {t:"License", why:"L stands for the license that allows your use."}
+      {t:"Title", why:"T stands for the title. Give the name of the work, if it has one."},
+      {t:"Author", why:"A stands for the author, the person who made the work."},
+      {t:"Source", why:"S stands for the source, the place where you found the work."},
+      {t:"License", why:"L stands for the license that allows you to use the work."}
     ]},
     {id:"d1u1-l9-x5", after:6, type:"mcq", q:"Bilal wants to use a CC BY-ND photo on his club’s free flyer. He plans to recolor it purple and draw the club’s mascot into it. Is that OK?", options:[
-      {t:"Yes, because the flyer is free", why:"Free or not, ND forbids sharing adaptations."},
-      {t:"Yes, as long as he gives credit", why:"Credit is required, but it doesn’t remove the ND condition."},
-      {t:"No: ND means no adaptations, and his changes make one", ok:true, why:"He can use the photo unchanged, or ask the photographer for permission."},
-      {t:"No, because CC photos can never be used on any printed flyers or posters", why:"Many CC photos can be used on flyers. Here the problem is ND."}
+      {t:"Yes, because the flyer is free", why:"The ND condition also applies to free flyers. Bilal can’t share an adapted version."},
+      {t:"Yes, as long as he gives credit", why:"Bilal does have to give credit, but the ND condition still applies."},
+      {t:"No: ND means no adaptations, and his changes make one", ok:true, why:"Bilal can use the photo unchanged, or he can ask the photographer for permission to change it."},
+      {t:"No, because CC photos can never be used on any printed flyers or posters", why:"You can use many CC photos on flyers. The problem here is the ND condition."}
     ]},
     {id:"d1u1-l9-x6", after:7, type:"sort", q:"Is each action inspiration or copying?", buckets:["Inspiration","Copying"], items:[
-      {t:"Noticing that good festival posters often use one big image, then trying that with your own photo", b:0, why:"You learned an approach and used your own material."},
-      {t:"Tracing a famous illustrator’s drawing for your poster", b:1, why:"Tracing makes a derivative work without permission."},
-      {t:"Collecting ten event flyers to compare how they show the date", b:0, why:"That is research."},
-      {t:"Putting your own text into someone else’s finished layout file", b:1, why:"You are using their design itself, not an idea from it."},
-      {t:"Using a dark band for the date after seeing one on a concert poster", b:0, why:"A layout idea is not protected."},
-      {t:"Recoloring an artist’s pattern and selling it as your own", b:1, why:"A changed copy is still the artist’s work."}
+      {t:"Noticing that good festival posters often use one big image, then trying that with your own photo", b:0, why:"You learned an approach from other posters and then used your own photo."},
+      {t:"Tracing a famous illustrator’s drawing for your poster", b:1, why:"If you trace a drawing without permission, you make a derivative work that you aren’t allowed to use."},
+      {t:"Collecting ten event flyers to compare how they show the date", b:0, why:"You’re comparing flyers to learn from them, so this is research."},
+      {t:"Putting your own text into someone else’s finished layout file", b:1, why:"The finished layout file is someone else’s design. You’d be using the design itself and not just an idea from it."},
+      {t:"Using a dark band for the date after seeing one on a concert poster", b:0, why:"A dark band for the date is a layout idea, and copyright doesn’t protect ideas."},
+      {t:"Recoloring an artist’s pattern and selling it as your own", b:1, why:"The pattern still belongs to the artist, even in other colors."}
     ]},
     {id:"d1u1-l9-x7", after:7, type:"mcq", q:"What do moral rights give creators in many countries?", options:[
-      {t:"The right to be paid every time someone looks at their work", why:"That isn’t a moral right."},
-      {t:"The right to be named as the author and to object to harmful changes", ok:true, why:"The Berne Convention includes both rights."},
-      {t:"The right to decide which political views their audience may hold about the work they made", why:"Moral rights don’t control the audience’s views."},
-      {t:"The right to ban all photos of their work in public places", why:"Moral rights are about authorship and the work’s integrity, not about banning photos."}
+      {t:"The right to be paid every time someone looks at their work", why:"Moral rights aren’t about being paid for each view."},
+      {t:"The right to be named as the author and to object to harmful changes", ok:true, why:"The Berne Convention includes both of these rights."},
+      {t:"The right to decide which political views their audience may hold about the work they made", why:"Moral rights don’t give creators any control over what their audience thinks."},
+      {t:"The right to ban all photos of their work in public places", why:"Moral rights protect the author’s name and the integrity of the work. They don’t ban photos."}
     ]},
     {id:"d1u1-l9-x8", after:10, type:"mcq", q:"Which credit line is complete for a CC BY photo?", options:[
-      {t:"Photo: found on an image search", why:"A search engine is not the source or the author, and there is no license."},
-      {t:"Photo by Ana Ruiz", why:"It gives only the author. The title, source and license are missing."},
-      {t:"“Morning ferry” by Ana Ruiz, Wikimedia Commons, CC BY 4.0", ok:true, why:"It has title, author, source and license."},
-      {t:"© All rights reserved, used for a free community event so no permission needed", why:"That is wrong: free events still need permission, and it gives no credit."}
+      {t:"Photo: found on an image search", why:"The search engine didn’t make the photo, and it isn’t the source. The line doesn’t name a license either."},
+      {t:"Photo by Ana Ruiz", why:"The line only names the author. The title, source and license are missing."},
+      {t:"“Morning ferry” by Ana Ruiz, Wikimedia Commons, CC BY 4.0", ok:true, why:"The line gives the title, the author, the source and the license."},
+      {t:"© All rights reserved, used for a free community event so no permission needed", why:"A free event still needs permission. The line also doesn’t give anyone credit."}
     ]},
     {id:"d1u1-l9-x9", after:8, type:"mcq", q:"A local running club asks for a flyer for its charity run. The club wants a big sports-drink company’s logo on it “to look official”. The company isn’t involved. What is the main problem?", options:[
-      {t:"It suggests the company supports the run, and the logo is likely a trademark", ok:true, why:"Trademarks protect signs that show which business something comes from. Ask the company, or leave the logo out."},
-      {t:"Logos are always too small to read on a printed flyer", why:"Size isn’t the issue. Using the logo suggests a link that doesn’t exist."},
-      {t:"It is fine as long as the designer redraws the logo by hand first", why:"Redrawing doesn’t remove trademark rights, and it still suggests the company is involved."},
-      {t:"Charity events may use any company’s logo, because nobody earns money from them", why:"There is no such rule. Charity events need permission too."}
+      {t:"It suggests the company supports the run, and the logo is likely a trademark", ok:true, why:"A trademark shows which business something comes from. The club should ask the company or leave the logo out."},
+      {t:"Logos are always too small to read on a printed flyer", why:"The size isn’t the problem. The logo suggests a link between the company and the run that doesn’t exist."},
+      {t:"It is fine as long as the designer redraws the logo by hand first", why:"A redrawn logo is still a trademark, and people would still think that the company is involved."},
+      {t:"Charity events may use any company’s logo, because nobody earns money from them", why:"There’s no such rule. A charity event needs permission too."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1565,48 +1565,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u1-l10-x1", after:0, type:"match", q:"Match each step of this lesson to the habit it uses.", pairs:[
-      ["Writing purpose, audience and main message","Lesson 3: purpose, audience, message","It decides what goes first."],
+      ["Writing purpose, audience and main message","Lesson 3: purpose, audience, message","The purpose, audience and main message help you decide what goes first on the flyer."],
       ["Drawing six quick layouts","Lesson 6: thumbnails","Thumbnails give you many cheap ideas before you choose one."],
-      ["Showing the flyer for five seconds","Lesson 5: testing","It shows what strangers notice."],
-      ["Checking the flyer in gray","Lesson 8: accessibility","It shows contrast problems."]
+      ["Showing the flyer for five seconds","Lesson 5: testing","A five-second look shows you what strangers notice."],
+      ["Checking the flyer in gray","Lesson 8: accessibility","If something disappears in gray, the contrast is too weak."]
     ]},
     {id:"d1u1-l10-x2", after:2, type:"mcq", q:"Which main message is best for a flyer about a free community picnic?", options:[
-      {t:"“Welcome, everyone, to a very special day for all of us!”", why:"It doesn’t say what the event is."},
-      {t:"“Community Picnic: free”", ok:true, why:"It names the event and the main reason to come."},
-      {t:"“Sunday, June 8, 12 noon to 4 p.m., Willow Park, by the lake”", why:"These are facts. They support the main message but aren’t it."},
-      {t:"“Bring a dish to share if you can”", why:"A useful detail, but not what people must get first."}
+      {t:"“Welcome, everyone, to a very special day for all of us!”", why:"This line is friendly, but it doesn’t say what the event is."},
+      {t:"“Community Picnic: free”", ok:true, why:"This line names the event and gives the main reason to come."},
+      {t:"“Sunday, June 8, 12 noon to 4 p.m., Willow Park, by the lake”", why:"People need these facts, but first they have to know what the event is. The facts support the main message."},
+      {t:"“Bring a dish to share if you can”", why:"This detail is useful, but people don’t need to read it first."}
     ]},
     {id:"d1u1-l10-x3", after:5, type:"sort", q:"Does each choice follow the five starter habits?", buckets:["Follows the habits","Breaks them"], items:[
-      {t:"The event name is three times the size of the details", b:0, why:"The one main message is the biggest thing."},
-      {t:"The date is at the top, the time in the middle and the place at the bottom", b:1, why:"The facts should be grouped together."},
-      {t:"All text blocks line up on the left edge", b:0, why:"All the blocks line up on one edge."},
-      {t:"Five different fonts for five lines", b:1, why:"One or two fonts are enough."},
-      {t:"Empty space around the main message", b:0, why:"Space makes the main message stand out."},
-      {t:"Light yellow text on a white background", b:1, why:"The contrast is too weak, so the text almost disappears in the gray test."}
+      {t:"The event name is three times the size of the details", b:0, why:"The event name is the main message, and it’s the biggest thing on the flyer."},
+      {t:"The date is at the top, the time in the middle and the place at the bottom", b:1, why:"The date, time and place belong together, so they should be in one group."},
+      {t:"All text blocks line up on the left edge", b:0, why:"The text blocks share one clear edge, and that’s one of the habits."},
+      {t:"Five different fonts for five lines", b:1, why:"Five fonts are too many. One or two are enough."},
+      {t:"Empty space around the main message", b:0, why:"The empty space makes the main message stand out."},
+      {t:"Light yellow text on a white background", b:1, why:"The contrast is too weak. In the gray test, the text almost disappears."}
     ]},
     {id:"d1u1-l10-x4", after:5, type:"mcq", q:"Look at the “before” and “after” flyers in the part “Five starter habits”. What changed most?", options:[
-      {t:"The facts: the “after” version has new information", why:"The facts are the same. Only how they look and where they go changed."},
-      {t:"The order and size of the text", ok:true, why:"The name is biggest, and the facts are grouped and lined up on the left. The facts themselves are the same."},
-      {t:"The “after” version uses decoration in every corner", why:"It has no decoration. The colored band groups the date and time."},
-      {t:"The “after” version is centered, like the “before” one", why:"It is aligned on the left, not centered."}
+      {t:"The facts: the “after” version has new information", why:"Both versions have the same facts. Only their look and their position changed."},
+      {t:"The order and size of the text", ok:true, why:"In the “after” version, the name is biggest, and the facts are grouped and lined up on the left. The facts themselves are the same."},
+      {t:"The “after” version uses decoration in every corner", why:"The “after” version has no decoration. Its colored band is there to group the date and time."},
+      {t:"The “after” version is centered, like the “before” one", why:"The “after” version is lined up on the left, so it isn’t centered."}
     ]},
     {id:"d1u1-l10-x5", after:7, type:"mcq", q:"Your five-second tester remembers “a big orange star” but not the event. What should you do first?", options:[
-      {t:"Make the event name bigger and the star smaller, then test again", ok:true, why:"The decoration is louder than the message. Fix that one problem first."},
-      {t:"Add a second star on the other side so that the flyer looks more balanced to the eye", why:"More decoration would make the problem worse."},
-      {t:"Ask the tester to look again, more carefully", why:"Real viewers look for only a few seconds."},
-      {t:"Start again from a blank page", why:"That is usually not needed. Fix the biggest problem first."}
+      {t:"Make the event name bigger and the star smaller, then test again", ok:true, why:"The tester noticed the star more than the message, so fix that problem first."},
+      {t:"Add a second star on the other side so that the flyer looks more balanced to the eye", why:"A second star would make the event name even harder to notice."},
+      {t:"Ask the tester to look again, more carefully", why:"Real viewers only look for a few seconds, so a longer look won’t tell you what they’d notice."},
+      {t:"Start again from a blank page", why:"You probably don’t need to start again. Fix the biggest problem first."}
     ]},
     {id:"d1u1-l10-x6", after:8, type:"mcq", q:"When you compare your two flyers, which sentence is a judgment linked to the brief?", options:[
-      {t:"“I like the colors of the second one more.”", why:"That is taste, not a judgment linked to the brief."},
-      {t:"“The second one has the date in a band.”", why:"That is a description."},
-      {t:"“In the second, passers-by see the name and date first, as the purpose needs.”", ok:true, why:"It links what people see to the flyer’s purpose."},
-      {t:"“The first one is bad, and the second one is much, much better in every single way.”", why:"A judgment with no reason helps nobody."}
+      {t:"“I like the colors of the second one more.”", why:"The sentence tells us about your taste. It doesn’t mention the brief."},
+      {t:"“The second one has the date in a band.”", why:"The sentence describes where the date is, but it doesn’t judge anything."},
+      {t:"“In the second, passers-by see the name and date first, as the purpose needs.”", ok:true, why:"The sentence links what people see to the purpose of the flyer."},
+      {t:"“The first one is bad, and the second one is much, much better in every single way.”", why:"The sentence is a judgment, but it doesn’t give a reason, so you can’t learn from it."}
     ]},
     {id:"d1u1-l10-x7", after:8, type:"mcq", q:"Your starting and final flyers look quite similar. What is the most useful way to see this?", options:[
-      {t:"Design is not for you, so stop", why:"One project rarely shows big change. Skills grow over many projects."},
-      {t:"It is useful: compare them and choose one habit to practice", ok:true, why:"The comparison tells you what to work on next."},
-      {t:"The lab must have saved the wrong version of the first flyer, so check the settings", why:"Similar results are normal after one unit."},
-      {t:"You should redo every lesson in this unit before going on to Unit 2", why:"That is not needed. Choose one habit and keep going."}
+      {t:"Design is not for you, so stop", why:"You’ll rarely see a big change after one project. Your skills grow over many projects."},
+      {t:"It is useful: compare them and choose one habit to practice", ok:true, why:"When you compare the flyers, you can see what to work on next."},
+      {t:"The lab must have saved the wrong version of the first flyer, so check the settings", why:"The lab probably saved the right version. It’s normal that the flyers look similar after one unit."},
+      {t:"You should redo every lesson in this unit before going on to Unit 2", why:"You don’t need to redo the lessons. Choose one habit and keep going."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1619,76 +1619,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u1-cp01", lesson:"d1u1-l1", level:2, q:"A train station paints yellow footprints on the floor that lead to the ticket office. How should you judge them?", options:[
-     {t:"By whether they look beautiful on the floor", why:"Looks matter, but this is design. Its test is whether it works."},
-     {t:"By whether travelers find the ticket office more easily", ok:true, why:"They have a job, so they are judged by the job."},
-     {t:"By what feelings they express about travel", why:"That is a test for art."},
-     {t:"By how much paint they used, compared with other ways of marking the route", why:"Cost isn’t the test of whether a design works."}
+     {t:"By whether they look beautiful on the floor", why:"It’s nice if the footprints look good, but they’re design. What matters is whether they work."},
+     {t:"By whether travelers find the ticket office more easily", ok:true, why:"The footprints have a job: they lead travelers to the ticket office. Judge them by how well they do that."},
+     {t:"By what feelings they express about travel", why:"You’d ask about feelings if you were judging art."},
+     {t:"By how much paint they used, compared with other ways of marking the route", why:"The amount of paint doesn’t tell you whether the footprints work."}
    ]},
    {id:"d1u1-cp02", lesson:"d1u1-l2", level:2, q:"A museum’s audio-guide sign uses only a headphones symbol. Many visitors walk past it. What is the most likely fix?", options:[
-     {t:"Add short words such as “Free audio guide” next to the symbol", ok:true, why:"Words make the learned symbol clear and say why it matters."},
-     {t:"Make the symbol rotate", why:"Movement attracts attention but doesn’t explain the meaning."},
-     {t:"Remove the symbol", why:"The symbol helps; it just needs support."},
-     {t:"Move the sign to a less busy place in the museum so it is less crowded", why:"Fewer people would see it."}
+     {t:"Add short words such as “Free audio guide” next to the symbol", ok:true, why:"People have to learn what a symbol means. The words explain it and tell visitors why they might want the guide."},
+     {t:"Make the symbol rotate", why:"A moving symbol gets attention, but it doesn’t explain what it means."},
+     {t:"Remove the symbol", why:"The symbol does help. It just needs something to support it."},
+     {t:"Move the sign to a less busy place in the museum so it is less crowded", why:"In a less busy place, even fewer people would see the sign."}
    ]},
    {id:"d1u1-cp03", lesson:"d1u1-l3", level:2, q:"Which is the best main message for a poster about a free flu-shot day?", options:[
-     {t:"“Health matters!”", why:"It is too vague: it doesn’t say what is offered."},
-     {t:"“Free flu shots, Saturday, November 4”", ok:true, why:"It names the offer and the day."},
-     {t:"“Our pharmacy has served the town for 30 years and cares about every one of you”", why:"That is background, not the main message."},
-     {t:"“Call us”", why:"A call to action without the message."}
+     {t:"“Health matters!”", why:"This line is too vague. It doesn’t say what people can get."},
+     {t:"“Free flu shots, Saturday, November 4”", ok:true, why:"The line says what people can get and on which day."},
+     {t:"“Our pharmacy has served the town for 30 years and cares about every one of you”", why:"This line gives background about the pharmacy, but it doesn’t mention the flu shots."},
+     {t:"“Call us”", why:"This is a call to action, but people don’t know why they should call."}
    ]},
    {id:"d1u1-cp04", lesson:"d1u1-l4", level:2, q:"A brief says: “Deliverable: something for social media.” What is the problem?", options:[
-     {t:"Nothing; that is clear enough", why:"It doesn’t say format, size or how many."},
-     {t:"It is vague: which platform, what size, how many images, which file type?", ok:true, why:"A deliverable should say exactly what to hand over."},
-     {t:"Social media designs don’t need a brief, because they are quick to change", why:"Every design job benefits from a brief."},
-     {t:"Deliverables belong in the purpose part of a brief, not in their own part", why:"They have their own part."}
+     {t:"Nothing; that is clear enough", why:"The line doesn’t give the format, the size or the number of images."},
+     {t:"It is vague: which platform, what size, how many images, which file type?", ok:true, why:"The designer can’t tell from “something” what to hand over. A deliverable should name the platform, size, number and file type."},
+     {t:"Social media designs don’t need a brief, because they are quick to change", why:"Even a small or quick design job goes better with a brief."},
+     {t:"Deliverables belong in the purpose part of a brief, not in their own part", why:"Deliverables do have their own part in a brief."}
    ]},
    {id:"d1u1-cp05", lesson:"d1u1-l5", level:2, q:"Ji-woo finished her flyer and is sure it’s clear. What should she do before printing 200 copies?", options:[
-     {t:"Print them; she knows it best", why:"Knowing it best is the reason she can’t test it alone."},
-     {t:"Do a five-second test with one or two people who haven’t seen it", ok:true, why:"A quick test can catch problems before printing."},
-     {t:"Add more decoration to be safe", why:"Decoration doesn’t make it clearer."},
-     {t:"Make three completely new versions from the start and print all of them", why:"Testing the current one is faster and more useful."}
+     {t:"Print them; she knows it best", why:"Ji-woo knows the flyer so well that she can’t see it like a stranger. She can’t test it alone."},
+     {t:"Do a five-second test with one or two people who haven’t seen it", ok:true, why:"A quick test can catch problems before she prints 200 copies."},
+     {t:"Add more decoration to be safe", why:"More decoration won’t make the flyer any clearer."},
+     {t:"Make three completely new versions from the start and print all of them", why:"It’s faster and more useful to test the flyer she already has."}
    ]},
    {id:"d1u1-cp06", lesson:"d1u1-l6", level:2, q:"Which set of sketches best fits the thumbnail stage?", options:[
-     {t:"One large, shaded drawing with every detail", why:"It is too detailed, and there are too few sketches."},
-     {t:"Eight small, rough layouts, each changing one big thing", ok:true, why:"Many quick, different ideas are what thumbnails are for."},
-     {t:"Three copies of the same layout in different colors", why:"Color changes don’t create new layout ideas."},
-     {t:"A finished digital file ready to send to the client for approval", why:"That is a comp."}
+     {t:"One large, shaded drawing with every detail", why:"The drawing has too much detail, and one sketch isn’t enough."},
+     {t:"Eight small, rough layouts, each changing one big thing", ok:true, why:"At this stage you want many quick ideas that really differ."},
+     {t:"Three copies of the same layout in different colors", why:"New colors don’t give you a new layout idea."},
+     {t:"A finished digital file ready to send to the client for approval", why:"A finished file for the client is a comp, and that comes much later."}
    ]},
    {id:"d1u1-cp07", lesson:"d1u1-l7", level:2, q:"Which comment follows the order describe, analyze, judge?", options:[
-     {t:"“It’s bad. The photo is too big and the colors are too dark. Change both of them before Friday.”", why:"It starts with a judgment and gives no reasons."},
-     {t:"“The photo fills half the page. My eye goes there before the event name. For passers-by, the name may be missed. Could it be larger?”", ok:true, why:"It describes, analyzes, then judges with a suggestion."},
-     {t:"“I love the photo! It’s the best thing on the poster, and the colors are really beautiful.”", why:"It shares only a feeling."},
-     {t:"“Could it be larger?”", why:"It is a suggestion with no description or reason."}
+     {t:"“It’s bad. The photo is too big and the colors are too dark. Change both of them before Friday.”", why:"The comment starts with a judgment and doesn’t give any reasons."},
+     {t:"“The photo fills half the page. My eye goes there before the event name. For passers-by, the name may be missed. Could it be larger?”", ok:true, why:"The comment first describes the photo, then analyzes where the eye goes. Then it judges and adds a suggestion."},
+     {t:"“I love the photo! It’s the best thing on the poster, and the colors are really beautiful.”", why:"The comment only tells the designer how someone feels."},
+     {t:"“Could it be larger?”", why:"The comment is only a suggestion. It doesn’t describe anything or give a reason."}
    ]},
    {id:"d1u1-cp08", lesson:"d1u1-l8", level:2, q:"Which text color passes WCAG’s 4.5:1 minimum on a white background?", options:[
-     {t:"#999999 (light gray), about 2.8:1", why:"It is too light to pass 4.5:1."},
-     {t:"#767676 (mid gray), about 4.5:1", ok:true, why:"It just reaches the minimum for normal text."},
-     {t:"#F2C200 (yellow), about 1.7:1", why:"Yellow is very light."},
-     {t:"#BBBBBB (pale gray), about 1.9:1", why:"It is far too light: 1.9:1 is far below 4.5:1."}
+     {t:"#999999 (light gray), about 2.8:1", why:"This gray is too light. Its ratio is about 2.8:1, and it needs 4.5:1."},
+     {t:"#767676 (mid gray), about 4.5:1", ok:true, why:"This gray just reaches the minimum for normal text."},
+     {t:"#F2C200 (yellow), about 1.7:1", why:"Yellow is very light, so it hardly stands out on white."},
+     {t:"#BBBBBB (pale gray), about 1.9:1", why:"This gray is much too light. Its ratio of 1.9:1 is far below 4.5:1."}
    ]},
    {id:"d1u1-cp09", lesson:"d1u1-l8", level:3, q:"A gym poster shows only slim young men lifting weights, for a program “for all adults”. What is the main problem?", options:[
-     {t:"The photo is too large", why:"Size isn’t the issue."},
-     {t:"It tells many adults that the program isn’t for them", ok:true, why:"Showing a range of people matches the real audience."},
-     {t:"Gyms should never use photos", why:"Photos are fine; the choice of people matters."},
-     {t:"The poster should use more colors to attract more attention from people walking past", why:"Color doesn’t solve who feels welcome."}
+     {t:"The photo is too large", why:"The size of the photo isn’t the problem."},
+     {t:"It tells many adults that the program isn’t for them", ok:true, why:"The program is for all adults, so the poster should show a range of people."},
+     {t:"Gyms should never use photos", why:"Photos are fine on a gym poster, but it matters who is in them."},
+     {t:"The poster should use more colors to attract more attention from people walking past", why:"More colors won’t make more people feel welcome."}
    ]},
    {id:"d1u1-cp10", lesson:"d1u1-l9", level:2, q:"You want to use a CC BY-SA photo, cropped, on a free event flyer. What must you do?", options:[
-     {t:"Nothing, because the flyer is free and the photo is openly licensed", why:"BY still requires credit."},
-     {t:"Give TASL credit, note the crop, and share any adapted photo under CC BY-SA", ok:true, why:"That follows both BY and SA."},
-     {t:"Ask the government’s copyright office for permission first", why:"The license already gives permission on its conditions."},
-     {t:"Use it only as it is, without any cropping at all", why:"SA allows changes; that would be ND."}
+     {t:"Nothing, because the flyer is free and the photo is openly licensed", why:"The BY part of the license still asks you to give credit."},
+     {t:"Give TASL credit, note the crop, and share any adapted photo under CC BY-SA", ok:true, why:"You follow BY when you give credit and note the crop. You follow SA when you share your version under the same license."},
+     {t:"Ask the government’s copyright office for permission first", why:"The license already gives you permission, as long as you follow its conditions."},
+     {t:"Use it only as it is, without any cropping at all", why:"SA lets you make changes. The ND condition is the one that doesn’t."}
    ]},
    {id:"d1u1-cp11", lesson:"d1u1-l9", level:2, q:"Is the idea “a poster with one big photo and very little text” protected by copyright?", options:[
-     {t:"Yes, by whoever used it first", why:"Ideas and general approaches are not protected."},
-     {t:"No: ideas are free; only particular expressions are protected", ok:true, why:"You can use the idea with your own photo and text."},
-     {t:"Only if the idea is written down and dated", why:"Writing an idea down doesn’t make the idea itself protected."},
-     {t:"Yes, unless you first pay a small fee to a national design association", why:"There is no such fee."}
+     {t:"Yes, by whoever used it first", why:"Copyright doesn’t protect ideas or general approaches, so it doesn’t matter who used them first."},
+     {t:"No: ideas are free; only particular expressions are protected", ok:true, why:"You can use the idea with your own photo and your own text."},
+     {t:"Only if the idea is written down and dated", why:"Copyright still doesn’t protect the idea itself, even if someone writes it down."},
+     {t:"Yes, unless you first pay a small fee to a national design association", why:"You don’t have to pay anyone a fee for that."}
    ]},
    {id:"d1u1-cp12", lesson:"d1u1-l10", level:2, q:"When comparing your starting and final flyers, what is the best final question to answer?", options:[
-     {t:"Which one did I spend more time on?", why:"Time doesn’t show what improved."},
-     {t:"Which habit from the unit made the biggest difference?", ok:true, why:"That tells you what to keep doing."},
-     {t:"Which one has more colors?", why:"More colors isn’t a measure of quality."},
-     {t:"Which one would my favorite designer like more, and why?", why:"Taste isn’t the test; the brief is."}
+     {t:"Which one did I spend more time on?", why:"The time you spent doesn’t show what improved."},
+     {t:"Which habit from the unit made the biggest difference?", ok:true, why:"The answer tells you what to keep doing."},
+     {t:"Which one has more colors?", why:"A design doesn’t get better just because it has more colors."},
+     {t:"Which one would my favorite designer like more, and why?", why:"A favorite designer’s taste doesn’t decide it. Compare the flyers with the brief."}
    ]}
   ],
   codex:[
@@ -1904,373 +1904,373 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u1-q01", lesson:"d1u1-l1", level:1, q:"What is the main aim of design, as this unit uses the word?", options:[
-     {t:"To express the designer’s personal feelings", why:"That is closer to the main aim of art."},
-     {t:"To do a job for particular people", ok:true, why:"Design is planned for a purpose and an audience."},
-     {t:"To make any surface look more pleasant", why:"That describes decoration."},
-     {t:"To use as many colors and shapes as the page can hold", why:"Quantity isn’t the aim. The job is."}
+     {t:"To express the designer’s personal feelings", why:"Expressing feelings is closer to the main aim of art."},
+     {t:"To do a job for particular people", ok:true, why:"A designer plans something for a purpose and an audience."},
+     {t:"To make any surface look more pleasant", why:"Making a surface more pleasant is the aim of decoration."},
+     {t:"To use as many colors and shapes as the page can hold", why:"The number of colors and shapes isn’t the aim. The design has to do its job."}
    ]},
    {id:"d1u1-q02", lesson:"d1u1-l1", level:1, q:"How is decoration usually judged?", options:[
-     {t:"By whether people can act on its message quickly", why:"Decoration has no message to act on. That test fits design."},
-     {t:"By whether it looks good and suits its place", ok:true, why:"Decoration aims to make a surface pleasant."},
-     {t:"By how much it sells for at an auction", why:"Price isn’t the test the lesson uses."},
-     {t:"By how many people can read it from far away", why:"That is a design test for signs and posters."}
+     {t:"By whether people can act on its message quickly", why:"Decoration has no message that people should act on. This test fits design."},
+     {t:"By whether it looks good and suits its place", ok:true, why:"Decoration should make a surface pleasant, so you ask whether it looks good in its place."},
+     {t:"By how much it sells for at an auction", why:"The lesson doesn’t judge decoration by its price."},
+     {t:"By how many people can read it from far away", why:"Being readable from far away is a test for design, such as signs and posters."}
    ]},
    {id:"d1u1-q03", lesson:"d1u1-l1", level:2, q:"Hana paints a bright mural on a café wall. It includes the café’s opening hours in small letters inside the pattern. Customers keep asking when the café opens. What is the problem?", options:[
-     {t:"The mural is art, so it shouldn’t contain any text", why:"Art and text can mix. The problem is that the hours don’t do their job."},
-     {t:"The decoration hides information that has a job to do", ok:true, why:"The hours are design content. They need to be readable, not lost in the pattern."},
-     {t:"Murals are always a bad idea for cafés", why:"Murals can be great. The issue is the hours."},
-     {t:"Customers should look at the mural more carefully before asking the staff", why:"Design should work for people as they are, in a hurry."}
+     {t:"The mural is art, so it shouldn’t contain any text", why:"Art can include text. The problem here is that customers can’t find the hours."},
+     {t:"The decoration hides information that has a job to do", ok:true, why:"Customers need the hours, so they have to be easy to read. Here they get lost in the pattern."},
+     {t:"Murals are always a bad idea for cafés", why:"A mural can be great for a café. The problem is the hours."},
+     {t:"Customers should look at the mural more carefully before asking the staff", why:"Customers are often in a hurry, and a design should work for them as they are."}
    ]},
    {id:"d1u1-q04", lesson:"d1u1-l1", level:2, q:"Which item is mainly design?", options:[
-     {t:"A pattern of waves printed on a beach towel", why:"That is decoration."},
-     {t:"A sculpture of a dancer in a city square", why:"That is art."},
-     {t:"The dose instructions on a bottle of children’s medicine", ok:true, why:"Parents must read and follow them correctly: a clear job."},
-     {t:"A watercolor painting of a sunset over the sea, hung in a hallway", why:"That is art."}
+     {t:"A pattern of waves printed on a beach towel", why:"The waves make the towel look nice, so the pattern is decoration."},
+     {t:"A sculpture of a dancer in a city square", why:"The sculpture expresses something and has no practical job, so it’s art."},
+     {t:"The dose instructions on a bottle of children’s medicine", ok:true, why:"Parents must read the instructions and follow them correctly, so the text has a clear job."},
+     {t:"A watercolor painting of a sunset over the sea, hung in a hallway", why:"The painting is there to be looked at and felt, so it’s art."}
    ]},
    {id:"d1u1-q05", lesson:"d1u1-l1", level:3, q:"Two lost-cat notices have the same facts. Notice X has a flowery border and a small photo. Notice Y has “LOST CAT” in large letters, a big photo and a large phone number. Which statement is best?", options:[
-     {t:"X is better because it looks friendlier and more cared for", why:"Looking cared for helps, but X hides what people need: the cat and the number."},
-     {t:"Y, because passers-by can recognize the cat and call quickly", ok:true, why:"Y’s choices help the notice do its job."},
-     {t:"They are equal, because both notices give exactly the same facts", why:"The facts are the same, but the results are different. How facts look changes whether they work."},
-     {t:"Neither works, because notices should only have words", why:"Photos help people recognize a lost animal."}
+     {t:"X is better because it looks friendlier and more cared for", why:"It’s good to look cared for, but notice X hides what people need: the cat and the phone number."},
+     {t:"Y, because passers-by can recognize the cat and call quickly", ok:true, why:"The large title, photo and phone number help people act quickly."},
+     {t:"They are equal, because both notices give exactly the same facts", why:"Both notices give the same facts, but they won’t work equally well. It matters how the facts look."},
+     {t:"Neither works, because notices should only have words", why:"A photo helps people recognize a lost animal, so it belongs on the notice."}
    ]},
    {id:"d1u1-q06", lesson:"d1u1-l1", level:1, q:"What does this unit say about drawing talent?", options:[
-     {t:"It is needed before you can start learning design", why:"The unit says the opposite."},
-     {t:"It is not needed; design is mostly looking, choosing, arranging and testing", ok:true, why:"These skills can be learned step by step."},
-     {t:"Only people who already draw well can make good flyers and posters", why:"Simple shapes and clear choices are enough."},
-     {t:"It can only be learned as a child, so adults should start with drawing classes", why:"Adults can learn to sketch for design, as lesson 6 shows."}
+     {t:"It is needed before you can start learning design", why:"The unit says that you can start without any drawing talent."},
+     {t:"It is not needed; design is mostly looking, choosing, arranging and testing", ok:true, why:"You can learn all of these skills step by step."},
+     {t:"Only people who already draw well can make good flyers and posters", why:"You can make a good flyer with simple shapes and clear choices."},
+     {t:"It can only be learned as a child, so adults should start with drawing classes", why:"Adults can learn to sketch for design too, as lesson 6 shows."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u1-q07", lesson:"d1u1-l2", level:1, q:"What is visual communication?", options:[
-     {t:"Any message people understand by seeing it", ok:true, why:"Signs, charts, photos, icons and screens all count."},
-     {t:"Only printed posters and magazines", why:"It includes screens, signs and much more."},
-     {t:"Only messages without words", why:"Many visual messages use words."},
-     {t:"Another name for advertising on posters and screens", why:"Advertising is one small part of it."}
+     {t:"Any message people understand by seeing it", ok:true, why:"Signs, charts, photos, icons and screens are all examples."},
+     {t:"Only printed posters and magazines", why:"Visual communication also includes screens, signs and much more."},
+     {t:"Only messages without words", why:"Many visual messages use words, such as a road sign or a poster."},
+     {t:"Another name for advertising on posters and screens", why:"Advertising is only a small part of visual communication."}
    ]},
    {id:"d1u1-q08", lesson:"d1u1-l2", level:1, q:"What does a graphic designer mainly do?", options:[
-     {t:"Takes all the photos for a project and edits them for print and screens", why:"Photographers do that. A designer may use their photos."},
-     {t:"Plans how type, images, color and space work together for a purpose", ok:true, why:"That is the core of graphic design."},
-     {t:"Prints the finished posters on large machines", why:"That is printing work."},
-     {t:"Writes the computer code for every website that a company builds", why:"That is web development, a different job."}
+     {t:"Takes all the photos for a project and edits them for print and screens", why:"Photographers take and edit the photos. A designer may then use them."},
+     {t:"Plans how type, images, color and space work together for a purpose", ok:true, why:"Planning how these parts work together is the core of graphic design."},
+     {t:"Prints the finished posters on large machines", why:"Printing the posters is a job for a print shop."},
+     {t:"Writes the computer code for every website that a company builds", why:"Writing the code is web development, and that’s a different job."}
    ]},
    {id:"d1u1-q09", lesson:"d1u1-l2", level:2, q:"A city puts up signs and maps that help visitors walk from the train station to the museum. Which kind of design work is this?", options:[
-     {t:"Identity and branding", why:"Identity makes an organization recognizable. This helps people find their way."},
-     {t:"Motion", why:"These signs don’t move."},
+     {t:"Identity and branding", why:"Identity and branding help people recognize an organization. These signs help people find their way."},
+     {t:"Motion", why:"Motion design moves on a screen, and these signs don’t move."},
      {t:"Wayfinding", ok:true, why:"Wayfinding helps people find their way through a place."},
-     {t:"Layout and publications", why:"That covers flyers, menus and magazines."}
+     {t:"Layout and publications", why:"Layout and publications include flyers, menus and magazines."}
    ]},
    {id:"d1u1-q10", lesson:"d1u1-l2", level:2, q:"A gym wants a sign in the locker room: “Please wipe the machines after use.” Members speak many languages. What is the best approach?", options:[
-     {t:"Words only, in the local language, in small polite text", why:"Many members may not read it quickly."},
-     {t:"A simple symbol of wiping a machine, with short words in the main languages", ok:true, why:"The symbol works fast; the words remove doubt."},
-     {t:"A large photo of the gym’s logo", why:"The logo doesn’t carry the message."},
-     {t:"A long paragraph about hygiene and the reasons for the rule, so members understand it fully", why:"That is too slow for a sign people glance at."}
+     {t:"Words only, in the local language, in small polite text", why:"Many members may not know the language well enough to read the text quickly."},
+     {t:"A simple symbol of wiping a machine, with short words in the main languages", ok:true, why:"Members understand the symbol fast, and the words remove any doubt."},
+     {t:"A large photo of the gym’s logo", why:"The logo doesn’t tell anyone to wipe the machines."},
+     {t:"A long paragraph about hygiene and the reasons for the rule, so members understand it fully", why:"People only glance at a sign, so a long paragraph takes too long to read."}
    ]},
    {id:"d1u1-q11", lesson:"d1u1-l2", level:1, q:"Why do many schools now use the term “communication design”?", options:[
-     {t:"Because graphic design is no longer taught at most universities", why:"It is still taught; the terms overlap."},
-     {t:"Because the work now includes screens and moving images as well as print", ok:true, why:"The newer term covers a wider range of media."},
-     {t:"Because the term “graphic design” is protected by law in many countries", why:"There is no such law."},
-     {t:"Because design no longer uses any pictures at all", why:"Pictures are still central to design."}
+     {t:"Because graphic design is no longer taught at most universities", why:"Universities still teach graphic design. The two terms overlap."},
+     {t:"Because the work now includes screens and moving images as well as print", ok:true, why:"Designers now work on screens and with moving images too, and the newer term covers all of that."},
+     {t:"Because the term “graphic design” is protected by law in many countries", why:"There’s no law like that."},
+     {t:"Because design no longer uses any pictures at all", why:"Designers still use pictures all the time."}
    ]},
    {id:"d1u1-q12", lesson:"d1u1-l2", level:3, q:"A new app uses an icon of a small house for “Home”. In testing, some older users tap it to find their address settings. What does this show?", options:[
-     {t:"The users are wrong and need training before they use the app", why:"Testing shows how real people read the icon. That is useful information."},
-     {t:"Symbols are learned, so a label such as “Home” may be needed", ok:true, why:"A short word under the icon removes the doubt."},
-     {t:"Icons should never be used in apps", why:"Icons are useful; they just may need words."},
-     {t:"The icon must be made bigger and brighter", why:"Size doesn’t change what an icon means to people."}
+     {t:"The users are wrong and need training before they use the app", why:"The users aren’t wrong. The test shows how real people read the icon, and that’s useful to know."},
+     {t:"Symbols are learned, so a label such as “Home” may be needed", ok:true, why:"People have to learn what an icon means. A short word under it removes the doubt."},
+     {t:"Icons should never be used in apps", why:"Icons are useful in apps, but some of them need words."},
+     {t:"The icon must be made bigger and brighter", why:"A bigger icon still means the same thing to the people who see it."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u1-q13", lesson:"d1u1-l3", level:1, q:"Which sentence pattern does the lesson suggest for a purpose?", options:[
-     {t:"“This design is about [topic], and it will be shown at [place] in [month].”", why:"That names a topic, not a purpose."},
-     {t:"“After seeing this, [these people] will [know / feel / do] [one thing].”", ok:true, why:"It names the people and the result."},
-     {t:"“I want this design to look [style] and feel [mood].”", why:"Style comes later; it isn’t a purpose."},
-     {t:"“The client likes [color], so the design will use [color].”", why:"That is a preference, possibly a constraint."}
+     {t:"“This design is about [topic], and it will be shown at [place] in [month].”", why:"This pattern gives a topic, but it doesn’t give a purpose."},
+     {t:"“After seeing this, [these people] will [know / feel / do] [one thing].”", ok:true, why:"This pattern names the people and the result you want."},
+     {t:"“I want this design to look [style] and feel [mood].”", why:"You think about style later. This pattern doesn’t say what the design should achieve."},
+     {t:"“The client likes [color], so the design will use [color].”", why:"A favorite color is a preference. It may be a constraint, but it isn’t a purpose."}
    ]},
    {id:"d1u1-q14", lesson:"d1u1-l3", level:1, q:"What is a call to action?", options:[
-     {t:"The biggest headline on a page", why:"The headline is usually the main message."},
-     {t:"The one thing people should do next, such as “Sign up at…”", ok:true, why:"It tells people how to act on the message."},
-     {t:"A phone call from a client asking for changes", why:"That isn’t what the term means."},
-     {t:"Any picture of a person doing something active, such as running", why:"A picture can support a call to action, but it isn’t one."}
+     {t:"The biggest headline on a page", why:"The biggest headline is usually the main message."},
+     {t:"The one thing people should do next, such as “Sign up at…”", ok:true, why:"A call to action tells people how to act on the message."},
+     {t:"A phone call from a client asking for changes", why:"The word “call” doesn’t mean a phone call here."},
+     {t:"Any picture of a person doing something active, such as running", why:"A picture can support a call to action, but it can’t replace one."}
    ]},
    {id:"d1u1-q15", lesson:"d1u1-l3", level:2, q:"Oluwaseun’s poster says: “Book club! Join us for great books and good company!” What is the most important thing missing?", options:[
-     {t:"A picture of books", why:"A picture is nice, but it is not essential."},
-     {t:"When and where the club meets, and how to join", ok:true, why:"Without these facts, nobody can come."},
-     {t:"A longer list of the books the club has read in the past few years", why:"That is extra, not essential."},
-     {t:"An exclamation mark", why:"It already has two."}
+     {t:"A picture of books", why:"A picture of books would be nice, but people can come without it."},
+     {t:"When and where the club meets, and how to join", ok:true, why:"Nobody can come if they don’t know when and where the club meets."},
+     {t:"A longer list of the books the club has read in the past few years", why:"A list of books is a nice extra, but people don’t need it to come."},
+     {t:"An exclamation mark", why:"The poster already has two exclamation marks."}
    ]},
    {id:"d1u1-q16", lesson:"d1u1-l3", level:2, q:"Which audience note is the most useful for designing a parking sign?", options:[
-     {t:"“Drivers.”", why:"It is too vague: it doesn’t describe their moment."},
-     {t:"“Drivers moving slowly, reading for two seconds from 10 meters away.”", ok:true, why:"It tells you about time and distance, which decide size and how much text."},
-     {t:"“People who like cars and read car magazines, both young and old.”", why:"Their taste doesn’t matter much for a parking sign."},
-     {t:"“Everyone in the city, of every age and background.”", why:"“Everyone” isn’t a useful audience."}
+     {t:"“Drivers.”", why:"“Drivers” is too vague. It doesn’t say anything about the moment when they read the sign."},
+     {t:"“Drivers moving slowly, reading for two seconds from 10 meters away.”", ok:true, why:"The note gives you the time and the distance. They help you decide how big the text should be and how much of it fits."},
+     {t:"“People who like cars and read car magazines, both young and old.”", why:"It doesn’t matter much for a parking sign what the drivers like to read."},
+     {t:"“Everyone in the city, of every age and background.”", why:"A note that says “everyone” doesn’t help you make any decisions."}
    ]},
    {id:"d1u1-q17", lesson:"d1u1-l3", level:3, q:"A community center plans a poster for a free tax-help day. The organizer says: “Our audience is immigrants, so we only need pictures.” What is the best response?", options:[
-     {t:"Agree, and remove all text", why:"Dates, times and places need words or numbers. Pictures alone can’t say them."},
-     {t:"Treat it as a question: ask which languages people read, and test with a few of them", ok:true, why:"Facts about an audience should lead to questions, not stereotypes."},
-     {t:"Use long text in the local language only, since that is the official language", why:"That may exclude the very people the poster is for."},
-     {t:"Make the poster as small as possible, so it fits on more bulletin boards around town", why:"Size doesn’t answer the language question."}
+     {t:"Agree, and remove all text", why:"People need words or numbers for the date, the time and the place. Pictures alone can’t give them."},
+     {t:"Treat it as a question: ask which languages people read, and test with a few of them", ok:true, why:"A fact about the audience should lead to questions. If you guess, you may end up with a stereotype."},
+     {t:"Use long text in the local language only, since that is the official language", why:"Long text in one language may shut out the people the poster is for."},
+     {t:"Make the poster as small as possible, so it fits on more bulletin boards around town", why:"A smaller poster doesn’t solve the question of language."}
    ]},
    {id:"d1u1-q18", lesson:"d1u1-l3", level:2, q:"On a flyer, which should usually be largest?", options:[
-     {t:"The phone number for questions", why:"It is important, but it is usually a supporting fact."},
-     {t:"The main message", ok:true, why:"People should get it even if they read nothing else."},
-     {t:"The organizer’s logo", why:"Usually smaller; people care about the event first."},
-     {t:"A decorative border", why:"Decoration shouldn’t compete with the message."}
+     {t:"The phone number for questions", why:"The phone number is important, but it’s usually a supporting fact."},
+     {t:"The main message", ok:true, why:"People should get the main message even if they read nothing else."},
+     {t:"The organizer’s logo", why:"The logo is usually smaller, because people care about the event first."},
+     {t:"A decorative border", why:"A border is decoration, and it shouldn’t compete with the message."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u1-q19", lesson:"d1u1-l4", level:1, q:"What is a design brief?", options:[
-     {t:"A short written description of a design job and its limits", ok:true, why:"It guides choices and prevents arguments later."},
-     {t:"The finished design file that you send to the client at the end", why:"That is a deliverable."},
-     {t:"A quick sketch of the main idea, made before the real design", why:"That is a thumbnail."},
-     {t:"A bill sent to the client after the job is finished", why:"That is an invoice."}
+     {t:"A short written description of a design job and its limits", ok:true, why:"A brief helps you make choices, and it prevents arguments later."},
+     {t:"The finished design file that you send to the client at the end", why:"The finished file is a deliverable."},
+     {t:"A quick sketch of the main idea, made before the real design", why:"A quick sketch of an idea is a thumbnail."},
+     {t:"A bill sent to the client after the job is finished", why:"A bill for the finished job is an invoice."}
    ]},
    {id:"d1u1-q20", lesson:"d1u1-l4", level:2, q:"Which line belongs in the “constraints” part of a brief?", options:[
-     {t:"“After seeing this, parents will sign up for swimming lessons.”", why:"That is the purpose."},
-     {t:"“Must be printed in black and white by Friday.”", ok:true, why:"Printing and deadline are limits."},
-     {t:"“At least 20 new sign-ups.”", why:"That is a success measure."},
-     {t:"“One A4 poster as a PDF file, plus a square image for the club’s social media page.”", why:"That describes the deliverables."}
+     {t:"“After seeing this, parents will sign up for swimming lessons.”", why:"This line says who should do what after seeing the design, so it’s the purpose."},
+     {t:"“Must be printed in black and white by Friday.”", ok:true, why:"Black-and-white printing and a deadline both limit what you can do."},
+     {t:"“At least 20 new sign-ups.”", why:"This line tells you how to measure success."},
+     {t:"“One A4 poster as a PDF file, plus a square image for the club’s social media page.”", why:"This line lists what you hand over, so it belongs to the deliverables."}
    ]},
    {id:"d1u1-q21", lesson:"d1u1-l4", level:2, q:"Tomasz’s client says: “Make it pop.” What should he ask?", options:[
-     {t:"“Pop for whom, where, and what should they do after seeing it?”", ok:true, why:"It turns a vague word into an audience and a purpose."},
-     {t:"“Do you like neon colors, or do you prefer softer ones?”", why:"That guesses at a style before knowing the job."},
-     {t:"“Can I use a template from a free website for this?”", why:"A template doesn’t answer what the design must do."},
-     {t:"“How many fonts and colors do you want me to use on the poster?”", why:"Fonts are a design decision, made later."}
+     {t:"“Pop for whom, where, and what should they do after seeing it?”", ok:true, why:"“Make it pop” is vague. This question turns it into an audience and a purpose."},
+     {t:"“Do you like neon colors, or do you prefer softer ones?”", why:"With this question, Tomasz would guess at a style before he knows the job."},
+     {t:"“Can I use a template from a free website for this?”", why:"A template doesn’t tell Tomasz what the design has to do."},
+     {t:"“How many fonts and colors do you want me to use on the poster?”", why:"Fonts and colors are design decisions, and Tomasz makes them later."}
    ]},
    {id:"d1u1-q22", lesson:"d1u1-l4", level:3, q:"A brief asks for a flyer that is “for everyone”, with six main messages and no deadline. What is the most likely result if the designer just starts?", options:[
-     {t:"A clear, focused flyer, finished quickly", why:"Without a focus or deadline, that is unlikely."},
-     {t:"A crowded flyer and several rounds of redesign", ok:true, why:"Vague briefs usually lead to crowded designs and repeated changes."},
-     {t:"A flyer the client approves at once, without any changes", why:"Without agreement on the main message, approval is hard."},
-     {t:"No difference: briefs don’t affect the result", why:"Briefs strongly shape the result."}
+     {t:"A clear, focused flyer, finished quickly", why:"The flyer has six main messages and no deadline, so a clear, quick result is unlikely."},
+     {t:"A crowded flyer and several rounds of redesign", ok:true, why:"When the brief is vague, the design often gets crowded and has to be changed again and again."},
+     {t:"A flyer the client approves at once, without any changes", why:"The client and the designer haven’t agreed on a main message, so quick approval is unlikely."},
+     {t:"No difference: briefs don’t affect the result", why:"A brief has a strong effect on the result."}
    ]},
    {id:"d1u1-q23", lesson:"d1u1-l4", level:1, q:"How can constraints help a designer?", options:[
-     {t:"They remove some choices, which makes the remaining choices clearer", ok:true, why:"For example, black-and-white printing points to strong contrast."},
-     {t:"They let the designer ignore the brief", why:"Constraints are part of the brief."},
-     {t:"They always make the design more colorful and more exciting to look at", why:"Constraints can limit color."},
-     {t:"They aren’t helpful; they only slow the work", why:"The lesson shows how they guide decisions early."}
+     {t:"They remove some choices, which makes the remaining choices clearer", ok:true, why:"If you can only print in black and white, for example, you know that you need strong contrast."},
+     {t:"They let the designer ignore the brief", why:"The constraints are part of the brief, so the designer can’t ignore it."},
+     {t:"They always make the design more colorful and more exciting to look at", why:"Some constraints even limit color, such as black-and-white printing."},
+     {t:"They aren’t helpful; they only slow the work", why:"The lesson shows how constraints help you make decisions early."}
    ]},
    {id:"d1u1-q24", lesson:"d1u1-l4", level:2, q:"A friend sends: “Can you make a poster for my garage sale on Saturday?” Which question is most urgent?", options:[
-     {t:"“What is the address, and what time does it start?”", ok:true, why:"Without these facts, nobody can come."},
-     {t:"“What is your favorite color?”", why:"Taste comes later."},
-     {t:"“Do you want a serif or a sans-serif font?”", why:"That is a design decision, not a question for the client now."},
-     {t:"“Would you like a border around the poster, or would you prefer to leave the edges plain?”", why:"Decoration is not urgent."}
+     {t:"“What is the address, and what time does it start?”", ok:true, why:"People need the address and the time, or they can’t come."},
+     {t:"“What is your favorite color?”", why:"Colors can wait until you have the facts."},
+     {t:"“Do you want a serif or a sans-serif font?”", why:"Choosing the font is your decision as the designer. Your friend doesn’t need to answer that now."},
+     {t:"“Would you like a border around the poster, or would you prefer to leave the edges plain?”", why:"A border is decoration, so you can decide about it later."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u1-q25", lesson:"d1u1-l5", level:1, q:"What is iteration in design?", options:[
-     {t:"Making one design and never changing it", why:"That is the opposite of iteration."},
-     {t:"Repeating the loop of making, testing and revising", ok:true, why:"Each round makes the design better."},
-     {t:"Copying a design from another designer and changing it a little", why:"That is copying, not iteration."},
-     {t:"Printing many copies of the same design", why:"That is production."}
+     {t:"Making one design and never changing it", why:"Iteration means that you do change the design, and more than once."},
+     {t:"Repeating the loop of making, testing and revising", ok:true, why:"You make, test and revise, and each round makes the design better."},
+     {t:"Copying a design from another designer and changing it a little", why:"Iteration means working on your own design in several rounds. Here you’d be copying."},
+     {t:"Printing many copies of the same design", why:"Printing many copies is production. The design itself doesn’t change."}
    ]},
    {id:"d1u1-q26", lesson:"d1u1-l5", level:1, q:"What are the four stages of the Double Diamond?", options:[
-     {t:"Define, Design, Develop, Distribute", why:"Close, but the first stage is Discover and the last is Deliver."},
-     {t:"Discover, Define, Develop, Deliver", ok:true, why:"Those are the Design Council’s four stages."},
-     {t:"Research, sketch, make, test", why:"Those are four of this track’s five loop steps."},
-     {t:"Explore, Choose, Build, Launch", why:"These describe a process, but they are not the Design Council’s stage names."}
+     {t:"Define, Design, Develop, Distribute", why:"Two of these are right, but the first stage is Discover and the last is Deliver."},
+     {t:"Discover, Define, Develop, Deliver", ok:true, why:"These are the four stages that the Design Council named."},
+     {t:"Research, sketch, make, test", why:"These are four of the five steps in this track’s design loop."},
+     {t:"Explore, Choose, Build, Launch", why:"These words could describe a process, but the Design Council uses other names."}
    ]},
    {id:"d1u1-q27", lesson:"d1u1-l5", level:2, q:"How do you run a five-second test?", options:[
-     {t:"Look at your own design for five seconds and decide if you like it", why:"You already know your design. Test with someone else."},
-     {t:"Show it to someone for five seconds, hide it, and ask what they remember", ok:true, why:"That shows what a fresh viewer notices."},
-     {t:"Send it to five people by message and wait for their written comments on it", why:"That is a different kind of feedback."},
-     {t:"Spend five seconds on each part of the design while you are making it", why:"That isn’t a test with a viewer."}
+     {t:"Look at your own design for five seconds and decide if you like it", why:"You already know your own design, so you have to test it with someone else."},
+     {t:"Show it to someone for five seconds, hide it, and ask what they remember", ok:true, why:"The answers show what someone notices when they see the design for the first time."},
+     {t:"Send it to five people by message and wait for their written comments on it", why:"Written comments can be useful, but people can look for as long as they like. A five-second test is different."},
+     {t:"Spend five seconds on each part of the design while you are making it", why:"Nobody else sees the design here, so it isn’t a test with a viewer."}
    ]},
    {id:"d1u1-q28", lesson:"d1u1-l5", level:2, q:"Why should you save version 1 before revising?", options:[
-     {t:"So you can compare versions and go back if a change makes things worse", ok:true, why:"Versions show which changes helped."},
-     {t:"Because the lab deletes unsaved work every hour", why:"That isn’t the reason given."},
-     {t:"Because clients always want to see version 1 first", why:"Clients don’t always want that. The reason is your own comparison."},
-     {t:"Because version 1 is always the best one in the end, as research has shown", why:"That is not true. Later versions are usually better."}
+     {t:"So you can compare versions and go back if a change makes things worse", ok:true, why:"When you have both versions, you can see which changes helped."},
+     {t:"Because the lab deletes unsaved work every hour", why:"The lesson doesn’t give this as the reason."},
+     {t:"Because clients always want to see version 1 first", why:"Clients don’t always ask for version 1. You save it so that you can compare."},
+     {t:"Because version 1 is always the best one in the end, as research has shown", why:"Version 1 isn’t always the best. Later versions are usually better."}
    ]},
    {id:"d1u1-q29", lesson:"d1u1-l5", level:3, q:"Fatima tests her poster. Three people remember the photo of a cake, but not the date of the bake sale. What is the best next step?", options:[
-     {t:"Replace the cake photo with a bigger one", why:"That would make the photo even louder."},
-     {t:"Make the date larger and higher, and test again", ok:true, why:"Fix the biggest problem, then check whether it worked."},
-     {t:"Add the date in three more places", why:"Repeating it in small text won’t help as much as one clear, large date."},
-     {t:"Stop testing and print it, since people liked the cake", why:"The test showed a problem with the poster’s job."}
+     {t:"Replace the cake photo with a bigger one", why:"A bigger cake would take even more attention away from the date."},
+     {t:"Make the date larger and higher, and test again", ok:true, why:"Fatima should fix the biggest problem first and then check if it worked."},
+     {t:"Add the date in three more places", why:"One clear, large date helps more than several small ones."},
+     {t:"Stop testing and print it, since people liked the cake", why:"People liked the cake, but they missed the date. Without the date, they can’t come to the sale."}
    ]},
    {id:"d1u1-q30", lesson:"d1u1-l5", level:1, q:"Which is a sensible small-job research step?", options:[
-     {t:"Visit or picture the place where the design will be seen", ok:true, why:"The place tells you about light, distance and competition."},
-     {t:"Copy a design you like exactly", why:"Copying is not research, and it may break copyright."},
-     {t:"Skip research and go straight to the final design", why:"A little research makes the rest faster."},
-     {t:"Survey a thousand people about their favorite colors before starting", why:"That is far too much for a flyer, and it asks the wrong question."}
+     {t:"Visit or picture the place where the design will be seen", ok:true, why:"At the place, you can see how much light there is, how far away people stand and what else competes for attention."},
+     {t:"Copy a design you like exactly", why:"Copying a design isn’t research, and it may break copyright."},
+     {t:"Skip research and go straight to the final design", why:"A little research saves you time in the steps that follow."},
+     {t:"Survey a thousand people about their favorite colors before starting", why:"A thousand people are far too many for a flyer, and favorite colors aren’t what you need to know."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u1-q31", lesson:"d1u1-l6", level:1, q:"What is a thumbnail sketch?", options:[
-     {t:"A small, quick, simple sketch made to explore an idea", ok:true, why:"Thumbnails are many, fast and rough."},
-     {t:"A detailed, finished drawing shown to clients for their approval", why:"That is closer to a comp."},
-     {t:"A small preview photo of a file or video in an app", why:"In this lesson, the word means a design sketch."},
-     {t:"A sketch drawn with your thumb on a phone screen", why:"The name comes from its small size, not from how it is drawn."}
+     {t:"A small, quick, simple sketch made to explore an idea", ok:true, why:"You make many thumbnails, and they can be fast and rough."},
+     {t:"A detailed, finished drawing shown to clients for their approval", why:"A detailed drawing for a client is closer to a comp."},
+     {t:"A small preview photo of a file or video in an app", why:"People do use the word for small preview photos too. In this lesson, it means a design sketch."},
+     {t:"A sketch drawn with your thumb on a phone screen", why:"A thumbnail is called that because it’s small. It doesn’t matter how you draw it."}
    ]},
    {id:"d1u1-q32", lesson:"d1u1-l6", level:2, q:"In a sketch, what does a box with an X through it usually mean?", options:[
-     {t:"Delete this part", why:"It doesn’t mean that in layout sketches. There, it usually means “a picture goes here”."},
-     {t:"An image goes here", ok:true, why:"It shows the size and place of a picture."},
-     {t:"A button", why:"A button is usually a rounded box."},
-     {t:"This idea is wrong and should not be used", why:"It is a standard mark for an image area."}
+     {t:"Delete this part", why:"In layout sketches, the X doesn’t mean “delete”. It usually means “a picture goes here”."},
+     {t:"An image goes here", ok:true, why:"The box shows how big the picture is and where it goes."},
+     {t:"A button", why:"Designers usually draw a button as a rounded box."},
+     {t:"This idea is wrong and should not be used", why:"The X doesn’t say that the idea is bad. It’s a standard mark for an image area."}
    ]},
    {id:"d1u1-q33", lesson:"d1u1-l6", level:2, q:"Ana has made six thumbnails, but all six have the headline at the top and a photo below. What should she change?", options:[
-     {t:"Nothing: six thumbnails is enough", why:"The number is fine, but they aren’t different ideas."},
-     {t:"Change one big thing in some, such as what is biggest", ok:true, why:"Real variety gives real choices."},
-     {t:"Add more detail and color to each one, so they look finished", why:"Detail doesn’t create new ideas."},
-     {t:"Choose the neatest one and move on to the digital version", why:"She hasn’t explored enough yet."}
+     {t:"Nothing: six thumbnails is enough", why:"Six is a good number, but Ana’s sketches all show the same idea."},
+     {t:"Change one big thing in some, such as what is biggest", ok:true, why:"If the sketches really differ, Ana has a real choice."},
+     {t:"Add more detail and color to each one, so they look finished", why:"More detail would only make the same idea look more finished."},
+     {t:"Choose the neatest one and move on to the digital version", why:"Ana hasn’t explored enough ideas yet."}
    ]},
    {id:"d1u1-q34", lesson:"d1u1-l6", level:1, q:"What is a comp (comprehensive layout)?", options:[
-     {t:"A competition between several designers who all want the same job", why:"That is not what “comp” means in design. Here, a comp is a detailed layout that shows how the final piece will look."},
-     {t:"A version close to the final design, shown for approval", ok:true, why:"It comes after thumbnails and roughs."},
-     {t:"The first tiny sketch of an idea, made in a minute", why:"That is a thumbnail."},
-     {t:"A list of the fonts and colors a design uses", why:"That isn’t what the term means."}
+     {t:"A competition between several designers who all want the same job", why:"In design, “comp” doesn’t mean a competition. It’s a detailed layout that shows how the final piece will look."},
+     {t:"A version close to the final design, shown for approval", ok:true, why:"A comp comes after the thumbnails and the roughs."},
+     {t:"The first tiny sketch of an idea, made in a minute", why:"A tiny sketch made in a minute is a thumbnail."},
+     {t:"A list of the fonts and colors a design uses", why:"A list of fonts and colors isn’t a layout, so it isn’t a comp."}
    ]},
    {id:"d1u1-q35", lesson:"d1u1-l6", level:2, q:"Which habit helps most if you feel you can’t draw?", options:[
-     {t:"Erasing until each line is perfect", why:"It slows you down. Thumbnails can be messy."},
-     {t:"Drawing all the empty frames first, then filling them quickly", ok:true, why:"Empty frames make it easy to start, and speed keeps you from detail."},
-     {t:"Waiting until you feel inspired", why:"A timer works better than waiting."},
-     {t:"Drawing every object realistically so that no one can misread what each part is", why:"Labels in words are faster and clearer."}
+     {t:"Erasing until each line is perfect", why:"Erasing slows you down, and thumbnails can be messy."},
+     {t:"Drawing all the empty frames first, then filling them quickly", ok:true, why:"It’s easy to start when the frames are already there. If you work fast, you won’t get lost in details."},
+     {t:"Waiting until you feel inspired", why:"Set a timer and start. That works better than waiting."},
+     {t:"Drawing every object realistically so that no one can misread what each part is", why:"You don’t need realistic drawings. A label in words is faster and clearer."}
    ]},
    {id:"d1u1-q36", lesson:"d1u1-l6", level:3, q:"Kenji builds his thumbnail in the Design Lab. The real event name is much longer than the zigzag he drew, and the layout breaks. What does this show?", options:[
-     {t:"Sketching was a waste of time, and he should have started in the lab", why:"The sketch gave him a plan; the rough found the problem early."},
-     {t:"Roughs help find problems with real text while changes are still cheap", ok:true, why:"That is one reason for a rough stage."},
-     {t:"He should shorten the event’s real name", why:"The facts come first. Adjust the layout."},
-     {t:"He should always draw the full text in every thumbnail", why:"Thumbnails should stay quick. The rough is where real text goes in."}
+     {t:"Sketching was a waste of time, and he should have started in the lab", why:"The sketch gave Kenji a plan, and the rough helped him find the problem early."},
+     {t:"Roughs help find problems with real text while changes are still cheap", ok:true, why:"Finding problems like this one is one reason to make a rough."},
+     {t:"He should shorten the event’s real name", why:"The event’s name is a fact, so Kenji should change the layout to fit it."},
+     {t:"He should always draw the full text in every thumbnail", why:"Thumbnails should stay quick. Kenji can put in the real text when he makes the rough."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u1-q37", lesson:"d1u1-l7", level:1, q:"What is the aim of a design critique?", options:[
-     {t:"To show who in the group has the best taste in design", why:"Taste isn’t the test."},
-     {t:"To check whether a design does its job, and help improve it", ok:true, why:"Critique serves the design and its audience."},
-     {t:"To list everything that is wrong with it", why:"A good critique also names what works, and focuses on the biggest problems."},
-     {t:"To decide whether the designer is talented enough for the job", why:"Critique is about the design, not the person."}
+     {t:"To show who in the group has the best taste in design", why:"A critique doesn’t compare people’s taste."},
+     {t:"To check whether a design does its job, and help improve it", ok:true, why:"A critique should help the design work better for its audience."},
+     {t:"To list everything that is wrong with it", why:"A good critique also says what works, and it focuses on the biggest problems."},
+     {t:"To decide whether the designer is talented enough for the job", why:"You talk about the design in a critique, and you don’t judge the person."}
    ]},
    {id:"d1u1-q38", lesson:"d1u1-l7", level:2, q:"Which comment is a description?", options:[
-     {t:"“The headline is weak.”", why:"“Weak” is a judgment."},
-     {t:"“The headline is about the same size as the body text.”", ok:true, why:"It reports what anyone can see."},
-     {t:"“I don’t like the colors or the font very much.”", why:"That is a feeling."},
-     {t:"“It should be more modern, like the posters in the city.”", why:"That is a judgment and a vague suggestion."}
+     {t:"“The headline is weak.”", why:"The word “weak” is a judgment."},
+     {t:"“The headline is about the same size as the body text.”", ok:true, why:"Anyone can look at the headline and check this."},
+     {t:"“I don’t like the colors or the font very much.”", why:"The comment tells you how someone feels about the design."},
+     {t:"“It should be more modern, like the posters in the city.”", why:"“Should be more modern” is a judgment with a vague suggestion."}
    ]},
    {id:"d1u1-q39", lesson:"d1u1-l7", level:1, q:"Why does judgment come last in a critique?", options:[
-     {t:"So you look carefully first and base your judgment on what you saw", ok:true, why:"Describing and analyzing first make the judgment fair."},
-     {t:"Because judgment is not important", why:"It matters; it just needs a base."},
-     {t:"Because designers don’t like hearing judgments", why:"That isn’t the reason."},
-     {t:"Because there is never enough time left at the end of a meeting", why:"Order isn’t about time."}
+     {t:"So you look carefully first and base your judgment on what you saw", ok:true, why:"If you describe and analyze first, your judgment is fairer."},
+     {t:"Because judgment is not important", why:"Judgment is important, but you need to look carefully before you judge."},
+     {t:"Because designers don’t like hearing judgments", why:"Some designers may not like it, but the order has another reason."},
+     {t:"Because there is never enough time left at the end of a meeting", why:"The order has nothing to do with how much time is left."}
    ]},
    {id:"d1u1-q40", lesson:"d1u1-l7", level:2, q:"Which suggestion is phrased best?", options:[
-     {t:"“Make the date red.”", why:"It is an order with no reason."},
-     {t:"“Could the date be larger? I found it last, and people need it to come.”", ok:true, why:"It gives a reason and leaves the choice with the designer."},
-     {t:"“Everything is wrong.”", why:"It is not specific, and it doesn’t help."},
-     {t:"“Use the same style as my favorite poster from last year’s summer festival.”", why:"That is taste, not a reason linked to the brief."}
+     {t:"“Make the date red.”", why:"The sentence is an order, and it doesn’t give a reason."},
+     {t:"“Could the date be larger? I found it last, and people need it to come.”", ok:true, why:"The comment gives a reason, and the designer can still decide."},
+     {t:"“Everything is wrong.”", why:"The comment doesn’t name a specific problem, so the designer can’t use it."},
+     {t:"“Use the same style as my favorite poster from last year’s summer festival.”", why:"The suggestion comes from someone’s taste. It doesn’t give a reason that’s linked to the brief."}
    ]},
    {id:"d1u1-q41", lesson:"d1u1-l7", level:3, q:"Priya receives critique: “I wasn’t sure if this event was free.” She wants to explain that the price is in the small text at the bottom. What should she do?", options:[
-     {t:"Explain it, so the person understands", why:"Explaining shows the poster doesn’t explain itself."},
-     {t:"Thank them, note it, and consider making the price clearer", ok:true, why:"The comment shows a real problem in the design."},
-     {t:"Ignore it, because the information is there", why:"Information people can’t find doesn’t do its job."},
-     {t:"Remove the price completely so no one asks about it again", why:"That would hide a fact people need."}
+     {t:"Explain it, so the person understands", why:"Priya can’t stand next to every poster. If she has to explain it, the poster isn’t clear enough."},
+     {t:"Thank them, note it, and consider making the price clearer", ok:true, why:"If one person missed the price, others may miss it too. The comment shows a real problem in the design."},
+     {t:"Ignore it, because the information is there", why:"The price is there, but it doesn’t help people if they can’t find it."},
+     {t:"Remove the price completely so no one asks about it again", why:"Without the price, people would miss a fact that they need."}
    ]},
    {id:"d1u1-q42", lesson:"d1u1-l7", level:1, q:"Who proposed the four stages that this track’s critique steps are based on?", options:[
-     {t:"Edmund Feldman, an art educator", ok:true, why:"His stages are description, analysis, interpretation and evaluation."},
-     {t:"Ken Garland, a graphic designer", why:"Garland wrote First Things First (lesson 8)."},
-     {t:"W. A. Dwiggins, a book designer", why:"Dwiggins is linked to the term “graphic design” (lesson 2)."},
-     {t:"The Design Council", why:"The Design Council created the Double Diamond (lesson 5)."}
+     {t:"Edmund Feldman, an art educator", ok:true, why:"Feldman’s stages are description, analysis, interpretation and evaluation."},
+     {t:"Ken Garland, a graphic designer", why:"Garland wrote *First Things First*, which you met in lesson 8."},
+     {t:"W. A. Dwiggins, a book designer", why:"In lesson 2, you met Dwiggins in connection with the term “graphic design”."},
+     {t:"The Design Council", why:"The Design Council created the Double Diamond, which you met in lesson 5."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u1-q43", lesson:"d1u1-l8", level:1, q:"What is a dark pattern?", options:[
-     {t:"A design with a dark background and light text, used for night mode", why:"That is not what “dark pattern” means here. A dark pattern pushes people into choices; it is not a dark color scheme."},
-     {t:"A design that pushes people into choices they wouldn’t otherwise make", ok:true, why:"One example is a hidden “Cancel” button next to a bright “Buy” button."},
-     {t:"A repeating pattern printed in black ink on fabric or paper", why:"That isn’t what the term means."},
-     {t:"A design for use at night", why:"That isn’t what the term means."}
+     {t:"A design with a dark background and light text, used for night mode", why:"The word “dark” isn’t about color here. A dark pattern pushes people into choices."},
+     {t:"A design that pushes people into choices they wouldn’t otherwise make", ok:true, why:"One example is a bright “Buy” button next to a “Cancel” button that’s hard to find."},
+     {t:"A repeating pattern printed in black ink on fabric or paper", why:"The term isn’t about printed patterns or black ink."},
+     {t:"A design for use at night", why:"The term has nothing to do with the time of day."}
    ]},
    {id:"d1u1-q44", lesson:"d1u1-l8", level:2, q:"Which large-text minimum does WCAG 2.2 give for contrast?", options:[
-     {t:"1.5:1", why:"That is far too low. Large text needs at least 3:1."},
-     {t:"3:1", ok:true, why:"Large text (at least 18 point, or 14 point bold) needs at least 3:1."},
-     {t:"4.5:1", why:"That is the minimum for normal text."},
-     {t:"7:1", why:"That is a stricter level (AAA) for normal text, not the large-text minimum."}
+     {t:"1.5:1", why:"A ratio of 1.5:1 is far too low. Large text needs at least 3:1."},
+     {t:"3:1", ok:true, why:"Large text needs at least 3:1. Text counts as large if it’s at least 18 point, or 14 point in bold."},
+     {t:"4.5:1", why:"4.5:1 is the minimum for normal text."},
+     {t:"7:1", why:"7:1 belongs to a stricter level (AAA) for normal text. It isn’t the minimum for large text."}
    ]},
    {id:"d1u1-q45", lesson:"d1u1-l8", level:2, q:"A clinic shows open appointment times in green and full times in red, with no words. What is the best fix?", options:[
-     {t:"Use brighter green and red", why:"Brighter colors don’t help people who can’t tell them apart."},
-     {t:"Add “Open” and “Full”, with a check and a cross", ok:true, why:"The meaning no longer depends on color alone."},
-     {t:"Use blue and purple instead of green and red", why:"Color would still carry the meaning alone."},
-     {t:"Remove the colors completely and use only the clinic’s logo next to each time slot", why:"The logo carries no meaning about open or full."}
+     {t:"Use brighter green and red", why:"Some people can’t tell green and red apart, and brighter colors don’t help them."},
+     {t:"Add “Open” and “Full”, with a check and a cross", ok:true, why:"The words and marks show the meaning even if someone can’t see the colors."},
+     {t:"Use blue and purple instead of green and red", why:"The new colors would still be the only way to see which times are open."},
+     {t:"Remove the colors completely and use only the clinic’s logo next to each time slot", why:"The logo doesn’t tell anyone if a time is open or full."}
    ]},
    {id:"d1u1-q46", lesson:"d1u1-l8", level:3, q:"A store poster says “EVERYTHING 70% OFF!” in huge letters. At the bottom, in tiny gray text: “on selected items while supplies last”. What is wrong?", options:[
-     {t:"Nothing: the conditions are on the poster", why:"They are there, but hidden by size and contrast."},
-     {t:"Only the color: gray is unfashionable", why:"Fashion isn’t the issue."},
-     {t:"The conditions are hidden by size and contrast, so the poster misleads", ok:true, why:"Honest design puts conditions next to the offer, readable."},
-     {t:"The headline should be smaller so it fits better with the rest of the store window", why:"The headline’s size isn’t the main problem; the hidden condition is."}
+     {t:"Nothing: the conditions are on the poster", why:"The conditions are there, but they’re so small and pale that most people will miss them."},
+     {t:"Only the color: gray is unfashionable", why:"It doesn’t matter if gray is in fashion."},
+     {t:"The conditions are hidden by size and contrast, so the poster misleads", ok:true, why:"An honest poster puts the conditions next to the offer, in text that people can read."},
+     {t:"The headline should be smaller so it fits better with the rest of the store window", why:"The headline can be large. The main problem is the hidden condition."}
    ]},
    {id:"d1u1-q47", lesson:"d1u1-l8", level:1, q:"What is inclusive design?", options:[
-     {t:"Designing from the start for the full range of people who might use it", ok:true, why:"It includes people with disabilities, and often helps everyone."},
-     {t:"Adding a separate version for people with disabilities once the main design is finished", why:"Inclusive design starts at the beginning."},
-     {t:"Including as many colors as possible", why:"That isn’t what the term means."},
-     {t:"Designing only for experts", why:"That is the opposite of inclusive design, which tries to include as many people as possible."}
+     {t:"Designing from the start for the full range of people who might use it", ok:true, why:"Inclusive design includes people with disabilities, and it often helps everyone."},
+     {t:"Adding a separate version for people with disabilities once the main design is finished", why:"With inclusive design, you think about everyone from the beginning."},
+     {t:"Including as many colors as possible", why:"“Inclusive” is about people. It doesn’t mean the number of colors."},
+     {t:"Designing only for experts", why:"A design only for experts leaves many people out. Inclusive design tries to include as many people as possible."}
    ]},
    {id:"d1u1-q48", lesson:"d1u1-l8", level:2, q:"You turn your flyer gray with a phone filter. The orange date almost disappears. What does this tell you?", options:[
-     {t:"Orange is a bad color for every design", why:"Orange can work with enough contrast."},
-     {t:"The date has low contrast with its background", ok:true, why:"The gray test shows lightness differences, which is what contrast measures."},
-     {t:"The phone filter is broken", why:"The filter is working; it shows a real problem."},
-     {t:"The date should be removed from the flyer so that the problem no longer appears", why:"The date is essential. Fix its contrast."}
+     {t:"Orange is a bad color for every design", why:"Orange can work well if there’s enough contrast."},
+     {t:"The date has low contrast with its background", ok:true, why:"In gray, you only see differences in lightness. Contrast measures those differences."},
+     {t:"The phone filter is broken", why:"The filter works. It’s showing you a real problem."},
+     {t:"The date should be removed from the flyer so that the problem no longer appears", why:"People need the date, so keep it and fix its contrast."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u1-q49", lesson:"d1u1-l9", level:1, q:"Under the Berne Convention, when is a work protected by copyright?", options:[
-     {t:"Only after it is registered", why:"Protection is automatic, without formalities."},
-     {t:"As soon as it is made", ok:true, why:"No registration or © notice is needed."},
-     {t:"Only if it has a © symbol", why:"The symbol isn’t required."},
-     {t:"Only if it is sold for money", why:"Selling isn’t required."}
+     {t:"Only after it is registered", why:"You don’t have to register or fill in anything, because the protection is automatic."},
+     {t:"As soon as it is made", ok:true, why:"The work is protected without registration or a © notice."},
+     {t:"Only if it has a © symbol", why:"A work is protected without the © symbol too."},
+     {t:"Only if it is sold for money", why:"Works that nobody sells are protected too."}
    ]},
    {id:"d1u1-q50", lesson:"d1u1-l9", level:1, q:"What does copyright protect?", options:[
-     {t:"Ideas, such as “a poster with lanterns”", why:"Ideas are free."},
-     {t:"Expression, such as one particular lantern drawing", ok:true, why:"WIPO explains that copyright protects expressions, not ideas."},
-     {t:"Every layout that uses a large photo at the top and a headline under it", why:"A general layout approach is an idea."},
-     {t:"Colors", why:"Single colors aren’t protected by copyright."}
+     {t:"Ideas, such as “a poster with lanterns”", why:"Everyone is free to use an idea."},
+     {t:"Expression, such as one particular lantern drawing", ok:true, why:"WIPO explains that copyright protects expressions and doesn’t protect ideas."},
+     {t:"Every layout that uses a large photo at the top and a headline under it", why:"A large photo with a headline under it is a general layout approach, so it counts as an idea."},
+     {t:"Colors", why:"Copyright doesn’t protect single colors."}
    ]},
    {id:"d1u1-q51", lesson:"d1u1-l9", level:2, q:"Which use fits a CC BY-NC license?", options:[
-     {t:"An ad for a paid online course sold by a company", why:"That is commercial; NC rules it out."},
-     {t:"A free flyer for a neighborhood cleanup, with credit", ok:true, why:"The use is non-commercial, and it gives credit."},
-     {t:"A T-shirt design sold in a store", why:"Selling is commercial."},
-     {t:"A free flyer for a community event, without any credit to the photographer", why:"BY requires credit."}
+     {t:"An ad for a paid online course sold by a company", why:"An ad for a paid course is commercial, and the NC condition doesn’t allow that."},
+     {t:"A free flyer for a neighborhood cleanup, with credit", ok:true, why:"The flyer isn’t commercial, and it gives credit, so it follows both NC and BY."},
+     {t:"A T-shirt design sold in a store", why:"Selling T-shirts is a commercial use, and NC doesn’t allow it."},
+     {t:"A free flyer for a community event, without any credit to the photographer", why:"The flyer isn’t commercial, but BY also requires credit."}
    ]},
    {id:"d1u1-q52", lesson:"d1u1-l9", level:2, q:"What is a derivative work?", options:[
-     {t:"A new work based on an existing one, such as a traced picture", ok:true, why:"It usually needs permission, like the original."},
-     {t:"Any work made by a beginner while learning from a course", why:"That isn’t the meaning."},
-     {t:"A work in the public domain because its copyright has ended", why:"Public domain is about protection ending."},
-     {t:"A work shared with a CC0 license so that anyone can use it", why:"CC0 is a waiver, not a derivative."}
+     {t:"A new work based on an existing one, such as a traced picture", ok:true, why:"A traced picture is based on someone else’s work, so you usually need permission for it."},
+     {t:"Any work made by a beginner while learning from a course", why:"The term isn’t about how much experience the maker has."},
+     {t:"A work in the public domain because its copyright has ended", why:"When the copyright has ended, a work is in the public domain. It doesn’t have to be based on another work."},
+     {t:"A work shared with a CC0 license so that anyone can use it", why:"With CC0, creators give up their rights. That doesn’t make the work a derivative."}
    ]},
    {id:"d1u1-q53", lesson:"d1u1-l9", level:3, q:"Dmitri finds an illustration on a stock site labeled “free”. He wants to use it on packaging for a product he sells. What should he do first?", options:[
-     {t:"Use it, since the site says free in large letters", why:"“Free” may not cover commercial or packaging use."},
-     {t:"Read the site’s license to see if use on products he sells is allowed", ok:true, why:"Each site sets its own conditions."},
-     {t:"Recolor it and change some of the shapes a little, so that it becomes his own", why:"That makes a derivative work, which doesn’t remove the license."},
-     {t:"Add a credit line with the artist’s name, then use it", why:"Credit doesn’t replace checking the license."}
+     {t:"Use it, since the site says free in large letters", why:"“Free” may not include commercial use or packaging, so Dmitri can’t be sure yet."},
+     {t:"Read the site’s license to see if use on products he sells is allowed", ok:true, why:"Each site sets its own conditions, so Dmitri has to read them."},
+     {t:"Recolor it and change some of the shapes a little, so that it becomes his own", why:"A changed version is a derivative work, and the site’s license still applies to it."},
+     {t:"Add a credit line with the artist’s name, then use it", why:"Credit is good, but Dmitri still has to know what the license allows."}
    ]},
    {id:"d1u1-q54", lesson:"d1u1-l9", level:2, q:"Which credit line follows TASL?", options:[
-     {t:"“Photo from the internet”", why:"It gives no title, author, source or license."},
-     {t:"“Market stalls” by Lucía Pérez, Wikimedia Commons, CC BY 4.0", ok:true, why:"Title, author, source and license are all there."},
-     {t:"© Lucía Pérez", why:"It gives only the author."},
-     {t:"“Thanks to everyone who helped with this flyer and to all of our photographers”", why:"It doesn’t credit a specific work."}
+     {t:"“Photo from the internet”", why:"The line doesn’t give a title, an author, a source or a license."},
+     {t:"“Market stalls” by Lucía Pérez, Wikimedia Commons, CC BY 4.0", ok:true, why:"The line gives the title, the author, the source and the license."},
+     {t:"© Lucía Pérez", why:"The line only names the author."},
+     {t:"“Thanks to everyone who helped with this flyer and to all of our photographers”", why:"The line is friendly, but it doesn’t give credit for a specific work."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u1-q55", lesson:"d1u1-l10", level:1, q:"Which is one of the five starter habits for a clearer flyer?", options:[
-     {t:"Use a different font for each line", why:"One or two fonts are enough."},
-     {t:"Group the date, time and place together", ok:true, why:"Grouped facts are easier to find."},
-     {t:"Fill every empty space", why:"Space helps the main message stand out."},
-     {t:"Center everything and make it the same size", why:"Then nothing comes first."}
+     {t:"Use a different font for each line", why:"A different font for each line is too much. One or two fonts are enough."},
+     {t:"Group the date, time and place together", ok:true, why:"People find the facts more easily when they’re in one group."},
+     {t:"Fill every empty space", why:"Leave some space empty. It helps the main message stand out."},
+     {t:"Center everything and make it the same size", why:"If everything has the same size, people don’t know where to look first."}
    ]},
    {id:"d1u1-q56", lesson:"d1u1-l10", level:2, q:"Why does this unit start and end with the same flyer task?", options:[
-     {t:"So you can compare the two versions and see what changed", ok:true, why:"The comparison shows which habits made a difference."},
-     {t:"Because there are no other tasks available", why:"There are many tasks; this one is chosen for comparison."},
-     {t:"So the lab can grade you", why:"You judge your own work with the rubric and critique."},
-     {t:"Because the first flyer must always be deleted after the unit has finished", why:"Keep it; you will use it again later in the track."}
+     {t:"So you can compare the two versions and see what changed", ok:true, why:"When you compare the versions, you see which habits made a difference."},
+     {t:"Because there are no other tasks available", why:"There are many other tasks. This one comes twice so that you can compare."},
+     {t:"So the lab can grade you", why:"The lab doesn’t grade you. You judge your own work with the rubric and critique."},
+     {t:"Because the first flyer must always be deleted after the unit has finished", why:"Don’t delete your first flyer. You’ll use it again later in the track."}
    ]},
    {id:"d1u1-q57", lesson:"d1u1-l10", level:2, q:"In the comparison step, which sentence is analysis?", options:[
-     {t:"“The final version uses two fonts.”", why:"That is a description."},
-     {t:"“Because the name is three times larger, my eye goes there first.”", ok:true, why:"It explains how the design works."},
-     {t:"“The final version is better.”", why:"That is a judgment without reasons."},
-     {t:"“I spent longer on the final version, about forty minutes in total, compared with twenty.”", why:"That is about time, not how the design works."}
+     {t:"“The final version uses two fonts.”", why:"The sentence describes the fonts, but it doesn’t say how they work."},
+     {t:"“Because the name is three times larger, my eye goes there first.”", ok:true, why:"The sentence explains how the size of the name guides the eye."},
+     {t:"“The final version is better.”", why:"The sentence is a judgment, and it doesn’t give a reason."},
+     {t:"“I spent longer on the final version, about forty minutes in total, compared with twenty.”", why:"The sentence is about your time. It doesn’t say how the design works."}
    ]},
    {id:"d1u1-q58", lesson:"d1u1-l10", level:3, q:"Mei’s final flyer passes the five-second test, but in the gray test the date band and its text become the same gray. What should she do?", options:[
-     {t:"Nothing, since the five-second test passed", why:"The five-second test doesn’t check contrast. People with low vision, and anyone reading in poor light, need the lightness difference that the gray test shows."},
-     {t:"Change the text or band color so they differ more in lightness", ok:true, why:"Contrast depends on lightness, which the gray test shows."},
-     {t:"Remove the date band and the date", why:"The date is essential."},
-     {t:"Add a second color band below it to make the date stand out", why:"More bands don’t fix the contrast problem."}
+     {t:"Nothing, since the five-second test passed", why:"The five-second test doesn’t check contrast. People with low vision, and anyone reading in poor light, need the difference in lightness that the gray test shows."},
+     {t:"Change the text or band color so they differ more in lightness", ok:true, why:"Contrast depends on lightness. When the text and the band differ more in lightness, people can read the date again."},
+     {t:"Remove the date band and the date", why:"People need the date to come to the event, so Mei should keep it."},
+     {t:"Add a second color band below it to make the date stand out", why:"Another band wouldn’t change the contrast between the date and its background."}
    ]},
    {id:"d1u1-q59", lesson:"d1u1-l10", level:1, q:"What should come first when you redesign the plain flyer?", options:[
-     {t:"Choosing colors", why:"Colors come after the brief and sketches."},
-     {t:"Writing a short brief with purpose, audience and main message", ok:true, why:"It guides every later choice."},
-     {t:"Adding decoration", why:"Decoration comes last, if at all."},
-     {t:"Exporting the PNG file first, so you have a copy ready to send to people", why:"Exporting is the last step."}
+     {t:"Choosing colors", why:"You choose colors after you’ve written the brief and made some sketches."},
+     {t:"Writing a short brief with purpose, audience and main message", ok:true, why:"The brief helps you with every choice that comes later."},
+     {t:"Adding decoration", why:"Decoration comes last, and your flyer may not need any."},
+     {t:"Exporting the PNG file first, so you have a copy ready to send to people", why:"You export the file at the end, when the flyer is finished."}
    ]},
    {id:"d1u1-q60", lesson:"d1u1-l10", level:2, q:"Your two flyers look similar. Which is the most useful conclusion?", options:[
-     {t:"The unit didn’t work for you", why:"One project rarely shows big change."},
-     {t:"Choose one habit to practice in the next unit", ok:true, why:"The comparison tells you what to work on."},
-     {t:"Design isn’t a skill that adults can learn", why:"The unit shows design skills can be learned."},
-     {t:"Copy the model answer exactly next time so that your flyer looks the way it should", why:"The model is one example; your design can differ and still work."}
+     {t:"The unit didn’t work for you", why:"You’ll rarely see a big change after one project."},
+     {t:"Choose one habit to practice in the next unit", ok:true, why:"When you compare your flyers, you can see what to work on next."},
+     {t:"Design isn’t a skill that adults can learn", why:"The unit shows that adults can learn design skills."},
+     {t:"Copy the model answer exactly next time so that your flyer looks the way it should", why:"The model answer is one example. Your flyer can look different and still work."}
    ]}
   ]
 });
